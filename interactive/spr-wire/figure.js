@@ -7,13 +7,14 @@
    arrow for L, a double arrow for Delta L, the force F from the lower end, and the cross-section as a circle to the
    right, joined to the wire by two thin lines. The length is drawn to scale (S px for each metre); the extension is
    drawn M times larger, with M the largest of 1, 2, 5, 10, 20, ... that keeps it under DMAX px, and the figure states
-   M. Marks beside the extension arrow are a magnified scale. A stress above the breaking stress of the strongest
-   steels, 2.0e9 Pa (W_BREAK of the helper), breaks the wire. */
+   M. Marks beside the extension arrow are a magnified scale. A strain above BIG, twice the strain 0.001 at which the
+   straight part ends for most materials, is flagged as a rough value. A stress above the breaking stress of the
+   strongest steels, 2.0e9 Pa (W_BREAK of the helper), breaks the wire of any material of the table. */
 phbFigure("spr-wire", (function () {
   var MODULI = [200, 110, 70, 16, 5, 1];                          // GPa: steel, copper, aluminium, bone, nylon, tendon
   var NAMES = [["steel", "thép"], ["copper", "đồng"], ["aluminium", "nhôm"], ["bone, pulled", "xương, khi kéo"],
     ["nylon", "ni lông"], ["tendon", "gân"]];
-  var BREAK = 2.0e9, BIG = 0.01;                                  // Pa; ten times the strain 0.001 of the section
+  var BREAK = 2.0e9, BIG = 0.002;                                 // Pa; twice the strain 0.001 of the section
   var W = 520, H = 340;
   var S = 50, TOP = 34, WX = 150, DMAX = 60, XC = 340, YC = 100;   // px for each metre, the ceiling, the wire, the circle
   var WORDS = {

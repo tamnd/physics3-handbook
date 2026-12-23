@@ -2,7 +2,7 @@
 # and a load pulls its lower end with the force F. The area is A = pi (d/2)^2, the stress F/A, the strain the stress
 # over Young's modulus E, and the extension Delta L = F L / (E A) (eq:spr-stretch), with E from the table of the
 # section (MODULI of figs/S14/_s14_12b.py: 200, 110, 70, 16, 5, 1 GPa). The extension is drawn magnified, and the
-# figure states by how much. Past the breaking stress of the strongest steels, 2.0e9 Pa (W_BREAK), the wire breaks.
+# figure states by how much. A strain above 0.002 is flagged as a rough value. Past the breaking stress of the strongest steels, 2.0e9 Pa (W_BREAK), the wire breaks.
 # The start values are ex:spr-steel-wire and the still figs/S14/s14-12-wire.py: steel, L = 2.0 m, d = 0.50 mm,
 # F = 50 N, so A = 1.963e-7 m^2, stress 2.546e8 Pa, strain 0.001273 and Delta L = 2.546 mm.
 inputs:
@@ -77,8 +77,8 @@ say:
     en: "The wire stretches by ΔL = FL/(EA) = {dl} mm. Double L and ΔL doubles. Double d, and A grows four times, so ΔL falls to a quarter. This holds for a uniform wire below its limit of proportionality."
     vi: "Dây giãn ra một đoạn ΔL = FL/(EA) = {dl} mm. Khi L tăng gấp đôi, ΔL tăng gấp đôi. Khi d tăng gấp đôi, A tăng bốn lần, nên ΔL chỉ còn một phần tư. Điều này đúng với dây có tiết diện đều, dưới giới hạn tỉ lệ của nó."
   big:
-    en: "The strain is {strain}, more than ten times the strain at which the straight part of the graph ends for most materials. The wire is likely past its limit of proportionality, so FL/(EA) gives only a rough value."
-    vi: "Biến dạng tỉ đối là {strain}, lớn hơn mười lần biến dạng tỉ đối ở cuối phần thẳng của đồ thị với hầu hết vật liệu. Dây có lẽ đã qua giới hạn tỉ lệ, nên FL/(EA) chỉ cho một giá trị thô."
+    en: "The strain is {strain}, more than twice the strain at which the straight part of the graph ends for most materials. The wire is likely past its limit of proportionality and may be close to breaking, so FL/(EA) gives only a rough value."
+    vi: "Biến dạng tỉ đối là {strain}, lớn hơn hai lần biến dạng tỉ đối ở cuối phần thẳng của đồ thị với hầu hết vật liệu. Dây có lẽ đã qua giới hạn tỉ lệ và có thể sắp đứt, nên FL/(EA) chỉ cho một giá trị thô."
   breaks:
     en: "The stress is {stress} MPa, more than {brk} MPa, the breaking stress of the strongest steels. No material of the table holds this stress, and the wire breaks."
     vi: "Ứng suất là {stress} MPa, lớn hơn {brk} MPa, ứng suất làm đứt các loại thép bền nhất. Không vật liệu nào trong bảng chịu được ứng suất này, và dây bị đứt."
@@ -90,9 +90,9 @@ checks:
   - in: {d: 1.0}
     out: {A: 0.7853981633974483, stress: 63.66197723675813, dl: 0.6366197723675813, say: rule}
   - in: {mat: 1}
-    out: {E: 110, strain: 0.0023149809904275684, dl: 4.629961980855136, say: rule}
+    out: {E: 110, strain: 0.0023149809904275684, dl: 4.629961980855136, say: big}
   - in: {F: 100}
-    out: {stress: 509.29581789406507, dl: 5.09295817894065, say: rule}
+    out: {stress: 509.29581789406507, dl: 5.09295817894065, say: big}
   - in: {F: 0}
     out: {stress: 0, strain: 0, dl: 0, say: none}
   - in: {mat: 4}
