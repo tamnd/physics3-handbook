@@ -1,0 +1,135 @@
+{
+ "source": "A. A. Michelson, Experimental determination of the velocity of light, made at the U.S. Naval Academy, Annapolis. Astronomical Papers of the American Ephemeris and Nautical Almanac, Vol. I, Part III, pp. 109-145 (1880). Table of the 100 sets: pp. 135-138.",
+ "read_on": "2026-12-23",
+ "unit": "km/s; V is the velocity of light in air as printed in the table",
+ "dates": "1879-06-05 to 1879-07-02, at the U.S. Naval Academy, Annapolis",
+ "computed_here": {
+  "n": 100,
+  "mean_V_air": "299852.4",
+  "sample_sd": "79.01054781905177163132956195232412240279",
+  "standard_uncertainty_of_mean": "7.901054781905177163132956195232412240279",
+  "population_sd": "78.61450247886836305777966298357093034433",
+  "mean_absolute_deviation": "61.24",
+  "probable_error_of_mean_0.6745_sem": "5.329261450395041996533178953684262056068",
+  "min_V": 299620,
+  "max_V": 300070,
+  "sets_where_recomputed_V_differs_from_printed_by_more_than_15_km_s": [
+   2,
+   6,
+   9,
+   10,
+   25,
+   26,
+   29,
+   34,
+   38,
+   47,
+   48,
+   58,
+   72,
+   74,
+   76,
+   95,
+   97,
+   99,
+   100
+  ]
+ },
+ "printed_p139": {
+  "greatest_value": "300070",
+  "least_value": "299650",
+  "mean_value": "299852",
+  "average_difference_from_mean": "60",
+  "value_found_for_pi": "3.26",
+  "probable_error": "± 5"
+ },
+ "michelson_final_p141": {
+  "mean_value_of_V_from_tables": "299852",
+  "correction_for_temperature": "+12",
+  "velocity_in_air": "299864",
+  "correction_for_vacuo": "80",
+  "velocity_in_vacuo": "299944",
+  "uncertainty": "51",
+  "uncertainty_kind": "limiting value of the error: total constant error in the most unfavorable case (.00015) plus the probable error of the result (.00002), = ±.00017 of the result (p. 141). Not a standard uncertainty.",
+  "final_value_rounded": "299940 kilometers per second, or 186380 miles per second"
+ },
+ "michelson_revision_1891": {
+  "source": "A. A. Michelson, Supplementary measures of the velocities of white and colored light in air, water, and carbon disulphide. Astronomical Papers Vol. II, Part IV, pp. 231-258 (1891).",
+  "errors_p243": "In the previous work two errors were committed; 1st, in neglecting to make allowance for the fact that in measuring r the hypothenuse of a triangle was measured instead of the base; 2d, the correction on page 141 for φ should be omitted.",
+  "p244": "The correction for these two errors reduces the result by 34 kilometers, making Previous result 299910 ± 50, Present result 299853 ± 60.",
+  "cleveland_1882_p243": "weighted mean 299771 (air), probable error ± 12; reduction to vacuum +82; final result 299853 ± 60 kilometers; the total error is less than 60 kilometers",
+  "note": "The 1891 text does not split the 34 km between the two errors. The withdrawn correction for φ is the +12 km of Vol. I p. 141, so the hypothenuse error alone would be 22 km (computed here, not printed)."
+ },
+ "newcomb_1891_p202": {
+  "source": "S. Newcomb, Measures of the velocity of light made under the direction of the Secretary of the Navy during the years 1880-1882. Astronomical Papers Vol. II, Part III, pp. 107-230, p. 202.",
+  "text": "Professor Michelson's result at the Naval Academy was given in Vol. I, p. 141, as 299944. But he reports (see post) that two errors were committed, which together made the result too great by 34 kilometers, and that it should have been 299910.",
+  "velocities_in_vacuo_km_s": {
+   "Michelson, at Naval Academy, in 1879": "299910",
+   "Michelson, at Cleveland, 1882": "299853",
+   "Newcomb, at Washington, 1882, using only results supposed to be nearly free from constant errors": "299860",
+   "Newcomb, including all determinations": "299810",
+   "Foucault, at Paris, in 1862": "298000",
+   "Cornu, at Paris, in 1874": "298500",
+   "Cornu, at Paris, second determination, made in 1878": "300400",
+   "This last result, as discussed by Listing": "299990",
+   "Young and Forbes, 1880-'81": "301382",
+   "Newcomb's most probable result, velocity of light in vacuo": "299860 ± 30"
+  }
+ },
+ "modern_value": {
+  "c": "299792.458",
+  "unit": "km/s",
+  "status": "exact, by the definition of the metre of 1983"
+ },
+ "distance_from_c": {
+  "final_299944_minus_c": "151.542",
+  "in_units_of_limiting_error_51": "2.971411764705882352941176470588235294118",
+  "in_units_of_sem": "19.17997079922267766428066714659189794505",
+  "revised_299910_minus_c": "117.542",
+  "revised_in_units_of_50": "2.35084",
+  "revised_in_units_of_sem": "14.87674788297786737679902718549778192354"
+ },
+ "air_comparison": {
+  "histdata_true_value_in_air": "299734.5",
+  "histdata_text": "The \"true\" value is taken to be 734.5, arrived at by taking the \"true\" speed of light in a vacuum to be 299,792.5 km/sec, and adjusting for the velocity in air.",
+  "mean_minus_734.5": "117.9",
+  "in_units_of_sem": "14.92205828897832743806133386508812585106"
+ },
+ "mackay_oldford_2000": {
+  "source": "R. J. MacKay and R. W. Oldford, Scientific method, statistical method and the speed of light, Working Paper 2000-02, University of Waterloo, pp. 27-28 (published in Statistical Science 15(3), doi:10.1214/ss/1009212817; the published version was not read).",
+  "ci95_mean_air": "299852.3 ± 15.7",
+  "ci95_vacuo": "299944.3 ± 15.7",
+  "on_michelson_error": "The error is based on a worse case scenario, combining probable errors based on the estimated standard deviations of replicate determinations and maximal systematic error (p. 27).",
+  "on_why_high": "We can find no reason in the paper as to why there is such a relatively large error in Michelson's final reported speed. Note that the defined true value is well outside both the confidence interval and Michelson's interval of plausible values (p. 28)."
+ },
+ "why_high": [
+  "Michelson himself (Vol. II, pp. 243-244, 1891): r was measured along the hypothenuse instead of the base, and the temperature correction of p. 141 should be omitted; together these lower the result by 34 km/s to 299910 ± 50. Newcomb repeats this (Vol. II, p. 202).",
+  "After the revision 299910 is still 117.542 km/s above c. No source read here names a cause for this rest. MacKay and Oldford (2000, p. 28) say they find no reason in the paper.",
+  "Henrion and Fischhoff (Am. J. Phys. 54 (1986) p. 793) note that the measurements from 1876 to 1902 overestimated c by about 70 km/s; they do not give a cause for the 1879 value."
+ ],
+ "comparison": {
+  "R_morley": "morley (R datasets, from Weekes 1986 and Stigler 1977 Table 6) holds Speed = V - 299000 in 5 experiments of 20 runs; see --compare.",
+  "HistData_Michelson": "HistData::Michelson gives the 100 values in time order; MichelsonSets, Stigler's 5 sets of 20, starts 850 850 1000 810 960 800 830 830 880 720, which is not the time order of the table. Stigler 1977 Table 6 itself was not read."
+ },
+ "source_sha256_as_read": {
+  "https://www.gutenberg.org/ebooks/11753.txt.utf-8": "5b58495b9c65c6b56c727981552ef12de165dc74d1ffb1e079ff5c4e7099cabc",
+  "https://www.gutenberg.org/cache/epub/11753/pg11753-images.html": "eb32fda05729adb62903a78506b734ded7abcdc6deb94d16e19e68d06196f7f0",
+  "https://archive.org/download/01Astronomicalpap00newcgoog/01-astronomicalpap00newcgoog.pdf": "cc00ba80efade0ae3c6eb4388a3a58f9a21b6bf91c19d02b75915149c2df8811",
+  "https://archive.org/download/01Astronomicalpap00newcgoog/01-astronomicalpap00newcgoog_djvu.txt": "a9944b827f6a80074d4f8f487e21d491d419ce34de939f8da328bb6827dc22ce",
+  "https://archive.org/download/02aAstronomicalPapersPreparedForTheUse/02a-Astronomical_Papers_Prepared_for_the_use.pdf": "20955cd4c9f881673352259a3059cbaedc99ba7fff1ec169eea138a4c08ab4a6",
+  "https://archive.org/download/02aAstronomicalPapersPreparedForTheUse/02a-Astronomical_Papers_Prepared_for_the_use_djvu.txt": "c92e3228b1b89ae072e9835b238e9774ab2639644aba75e7e78be5ce021d03f4",
+  "https://vincentarelbundock.github.io/Rdatasets/csv/datasets/morley.csv": "a351aa18c2cc85e25c3f8f2496ac4af35e87c7c0b79304422337f3957df110de",
+  "https://vincentarelbundock.github.io/Rdatasets/doc/datasets/morley.html": "cd5e958a236efaca55bf2669b1ae8b05ea376f5ab2f9c5e103ae5159f9a3001a",
+  "https://search.r-project.org/CRAN/refmans/HistData/html/Michelson.html": "f18560f17cccbd57fe3469227ff591bac7408207ba378c3669d871c9fc08473e",
+  "https://sas.uwaterloo.ca/~rwoldfor/papers/sci-method/paperrev.pdf": "6f0153009ae3f2f0ea04daf43c14d7a6940dba5bc5efe311b7eb7c1dd94643e7"
+ },
+ "notes": [
+  "The table is typed from the Project Gutenberg text and read against the scan set by set; the note column of observations.csv lists every place where they differ and every printed number that disagrees with the other columns.",
+  "Least value: the table has 299620 (set 47, June 18 A.M.), but p. 139 prints least value 299650, which is set 14.",
+  "Speed of rotation 192: the seven sets with n near 193 average 299908.57, but p. 139 prints 299990.",
+  "Average difference from mean: the table gives 61.24 about the mean 299852.4; p. 139 prints 60.",
+  "Value found for π, 3.26 (p. 139): Michelson does not say how he found it, so it is not recomputed.",
+  "Sets 25 and 26 measured the speed of rotation with the micrometer fixed, so their printed n is not the fork rate times a simple ratio, and V recomputed from the printed columns does not give their printed V.",
+  "The last twelve observations (sets 89 to 100) use log c′ = .51603 and tan alpha = 0.015."
+ ]
+}

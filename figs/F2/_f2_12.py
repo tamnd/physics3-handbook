@@ -147,6 +147,122 @@ MI_DAY_S = float(MI_DAY_MEAN.std(ddof=1))
 MI_DAY_U = MI_DAY_S / math.sqrt(len(MI_DAYS))           # u of the mean from the 18 daily means
 
 
+# ---- the constants that moved (sec:sys-history), from data/F2/codata-history ----
+def _rows(name):
+    with open(os.path.join(_DATA, "codata-history", "extract", name), newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+CD_ROWS = _rows("codata.csv")
+CD_BEFORE = _rows("before.csv")
+CD_MILLIKAN = _rows("millikan.csv")
+CD_YEARS = (1973, 1986, 1998, 2002, 2006, 2010, 2014, 2018, 2022)      # the CODATA adjustments
+CD_SYMS = ("h", "e", "G", "N_A", "alpha_inv", "m_e", "R_inf", "k")
+
+
+def cd_value(sym, year):
+    """The value and the standard uncertainty of a constant in an adjustment, from codata.csv (u is 0 if exact)."""
+    r = [r for r in CD_ROWS if r["symbol"] == sym and int(r["year"]) == year]
+    assert len(r) == 1, (sym, year)
+    return float(r[0]["value"]), float(r[0]["u"])
+
+
+def _shifts():
+    out = []
+    for s in CD_SYMS:
+        for a, b in zip(CD_YEARS[:-1], CD_YEARS[1:]):
+            (x0, u0), (x1, u1) = cd_value(s, a), cd_value(s, b)
+            if u0 > 0:
+                out.append((s, a, b, (x1 - x0) / u0, u1 / u0))
+    return out
+
+
+CD_SHIFTS = _shifts()                                # (symbol, from, to, z, u_new/u_old)
+CD_Z = np.array([z for _, _, _, z, _ in CD_SHIFTS])
+CD_NZ = len(CD_Z)
+CD_OVER = [int(np.sum(np.abs(CD_Z) > k)) for k in (1, 2, 3)]
+CD_NORM = [CD_NZ * math.erfc(k / math.sqrt(2)) for k in (1, 2, 3)]      # a standard normal law
+CD_GREW = [(s, a, b, r) for s, a, b, _, r in CD_SHIFTS if r > 1]        # the shifts where the new u is larger
+
+# the worked example: 1/alpha from 2006 to 2010
+AL_X0, AL_U0 = cd_value("alpha_inv", 2006)
+AL_X1, AL_U1 = cd_value("alpha_inv", 2010)
+AL_D = AL_X1 - AL_X0
+AL_Z = AL_D / AL_U0
+AL_P = math.erfc(abs(AL_Z) / math.sqrt(2))           # the chance of a shift at least this large, both signs
+# the Rydberg constant from 2014 to 2018 (an exercise)
+RY_X0, RY_U0 = cd_value("R_inf", 2014)
+RY_X1, RY_U1 = cd_value("R_inf", 2018)
+RY_Z = (RY_X1 - RY_X0) / RY_U0
+# G from 1986 to 1998, where the uncertainty grew
+GG_X0, GG_U0 = cd_value("G", 1986)
+GG_X1, GG_U1 = cd_value("G", 1998)
+
+# the elementary charge for the opening figure: (a) single values and reviews to 1941, in 1e-19 C, with the
+# uncertainty that each source printed (Millikan's limits, Birge's probable errors turned into standard ones);
+# (b) the reviews and adjustments from 1952 to 2014, in parts per million of the exact value of 2019
+E_EXACT = 1.602176634e-19
+E_EARLY = [(int(r["year"]), float(r["value_si"]) * 1e19, float(r["u_stated_si"]) * 1e19, r["source"])
+           for r in CD_MILLIKAN if r["source"] in ("millikan1913", "millikan1917", "bearden1931")
+           or (r["source"] == "birge1929" and "recomputed" not in r["method"])]
+for _r in CD_BEFORE:
+    if _r["symbol"] == "e" and (_r["source"], _r["quantity_printed"]) in (("birge1929", "e"),
+                                                                          ("birge1941", "e = F/N_0")):
+        E_EARLY.append((int(_r["values_as_of"][:4]), float(_r["value_si"]) * 1e19,
+                        float(_r["u_standard_si"]) * 1e19, _r["source"]))
+E_EARLY.sort(key=lambda t: (t[0], t[3]))
+E_LATE = []
+for _r in CD_BEFORE:
+    if _r["symbol"] == "e" and (_r["source"], _r["unit_printed"]) in (("dumond1953", "esu"), ("cohen1955", "esu"),
+                                                                      ("taylor1969", "C")):
+        E_LATE.append((int(_r["values_as_of"][:4]), float(_r["value_si"]), float(_r["u_standard_si"])))
+E_LATE.sort()
+for _y in CD_YEARS:
+    _x, _u = cd_value("e", _y)
+    if _u > 0:
+        E_LATE.append((_y, _x, _u))
+E_LATE_PPM = [(y, (x - E_EXACT) / E_EXACT * 1e6, u / E_EXACT * 1e6) for y, x, u in E_LATE]
+E_MIL_Z = (E_EARLY[1][1] - E_EXACT * 1e19) / E_EARLY[1][2]      # Millikan 1917 in his own uncertainty
+
+# the shifts where the new value is more than three times as accurate, and the root mean square of z
+CD_SHARP = np.array([z for _, _, _, z, r in CD_SHIFTS if r < 1 / 3])
+CD_RMS = float(np.sqrt(np.mean(CD_Z ** 2)))
+CD_SHARP_RMS = float(np.sqrt(np.mean(CD_SHARP ** 2)))
+# the conventional electrical constants of 1990 against the exact ones of 2019
+KJ_SI = 2 * E_EXACT / 6.62607015e-34          # Hz/V
+RK_SI = 6.62607015e-34 / E_EXACT ** 2         # ohm
+KJ_90, RK_90 = 483597.9e9, 25812.807
+
+# Michelson's values against the temperature (exr:sys-michelson-temp): a straight line by least squares, and the
+# slope within the days, from the values less their daily means
+def _line(x, y):
+    xm, ym = x.mean(), y.mean()
+    b = float(((x - xm) * (y - ym)).sum() / ((x - xm) ** 2).sum())
+    a = float(ym - b * xm)
+    s = float(math.sqrt(((y - a - b * x) ** 2).sum() / (len(x) - 2)))
+    return a, b, s / math.sqrt(float(((x - xm) ** 2).sum())), s
+
+
+MT_A, MT_B, MT_UB, MT_S = _line(MI_TF, MI_V)
+_td, _vd = MI_TF.copy(), MI_V.copy()
+for _e in MI_DAYS:
+    _ix = np.array([d == _e for d in MI_DATE])
+    _td[_ix] -= MI_TF[_ix].mean()
+    _vd[_ix] -= MI_V[_ix].mean()
+MT_BW = float((_td * _vd).sum() / (_td ** 2).sum())
+MT_UBW = float(math.sqrt(((_vd - MT_BW * _td) ** 2).sum() / (MI_N - len(MI_DAYS) - 1)) / math.sqrt((_td ** 2).sum()))
+
+# the Rydberg constant from 1998 to 2022 (exr:sys-rydberg), in 1e-6 /m from the value of 2022
+RY_YEARS = (1998, 2002, 2006, 2010, 2014, 2018, 2022)
+RY_REF = cd_value("R_inf", 2022)[0]
+RY_PTS = [(y, (cd_value("R_inf", y)[0] - RY_REF) * 1e6, cd_value("R_inf", y)[1] * 1e6) for y in RY_YEARS]
+
+# Bailey's chances of a disagreement larger than z for the constants, and for a normal law [@bailey2017, p. 5]
+BL_Z = (1, 2, 3, 5, 10)
+BL_P = (0.42, 0.22, 0.14, 0.078, 0.029)
+BL_NORMAL = tuple(math.erfc(z / math.sqrt(2)) for z in BL_Z)
+
+
 # ---- drawing ----
 def numline(c, f, ticks, name, y=0.0, fmt=None):
     """A horizontal number line of the frame f at the data height y, with ticks, their numbers and the name of the
@@ -203,6 +319,36 @@ _is(float((_r1.mean() - _r2.mean()) / math.hypot(_r1.std(ddof=1) / math.sqrt(54)
 assert math.erfc((MI_VAC - C_KMS) / MI_U / math.sqrt(2)) < 1e-80
 _is(MI_REV_GAP, "117.542", 3); _is(150 / C_KMS * 1e4, "5.0", 1); _is(114 * 150 / C_KMS, "0.057", 3)
 assert MI_MEAN + MI_COR_T + MI_COR_VAC - MI_FINAL < 0.5
+
+
+assert CD_NZ == 60 and CD_OVER == [33, 9, 5]
+_is(CD_NORM[0], "19.0", 1); _is(CD_NORM[1], "2.73", 2); _is(CD_NORM[2], "0.16", 2)
+_is(AL_X0, "137.035999679", 9); _is(AL_X1, "137.035999074", 9); _is(AL_D * 1e9, "-605", 0)
+_is(AL_Z, "-6.44", 2); _is(AL_U1 / AL_U0, "0.47", 2); _is(AL_D / AL_U1, "-13.8", 1); _is(AL_D / AL_X0 * 1e9, "-4.41", 2)
+assert 1e-10 < AL_P < 2e-10
+_is(RY_Z, "-5.35", 2); _is(GG_U1 / GG_U0, "11.8", 1)
+assert [t[3] for t in E_EARLY] == ["millikan1913", "millikan1917", "birge1929", "birge1929", "bearden1931",
+                                    "birge1941"], E_EARLY
+_is(E_MIL_Z, "-5.84", 2)
+assert [y for y, _, _ in E_LATE_PPM] == [1952, 1955, 1963, 1969, 1973, 1986, 1998, 2002, 2006, 2010, 2014]
+
+_is(100 * (1 - E_EARLY[1][1] / (E_EXACT * 1e19)), "0.61", 2); _is(100 * (E_EARLY[4][1] / (E_EXACT * 1e19) - 1), "0.058", 3)
+_d = dict((y, (d, u)) for y, d, u in E_LATE_PPM)
+_is(-_d[1955][0], "71.8", 1); _is(-_d[1963][0], "47.8", 1); _is(-_d[1955][0] / _d[1955][1], "3.8", 1)
+_is(-_d[1963][0] / _d[1963][1], "3.8", 1); _is(_d[1969][0] - _d[1963][0], "57.2", 1)
+_is((_d[1969][0] - _d[1963][0]) / _d[1963][1], "4.6", 1)
+_is(KJ_SI / 1e9, "483597.848", 3); _is((KJ_90 - KJ_SI) / KJ_SI * 1e7, "1.07", 2); _is((RK_SI - RK_90) / RK_SI * 1e8, "1.78", 2)
+_is(CD_RMS, "1.87", 2); _is(CD_SHARP_RMS, "1.81", 2); assert len(CD_SHARP) == 31 and len(CD_GREW) == 7
+assert [f"{z:+.2f}" for s, a, _, z, _ in CD_SHIFTS if a == 1973 and s in ("h", "e", "N_A", "m_e")] == ["-2.79", "-2.58",
+                                                                                                   "+2.96", "-3.07"]
+_is((cd_value("G", 2018)[0] - cd_value("G", 2014)[0]) / cd_value("G", 2014)[1], "0.71", 2)
+_is(2 * 0.1861 * (1 / AL_X1 / math.pi) ** 3 * 1e9, "4.66", 2)
+
+_is(MT_B, "2.42", 2); _is(MT_UB, "0.89", 2); _is(MT_BW, "0.34", 2); _is(MT_UBW, "1.08", 2)
+assert MI_TF.min() == 58 and MI_TF.max() == 90; _is(MT_B * 32, "77", 0)
+assert [f"{d:.0f}" for _, d, _ in RY_PTS] == ["392", "368", "370", "382", "351", "3", "0"]
+assert [f"{u:.0f}" for _, _, u in RY_PTS] == ["83", "73", "73", "55", "65", "21", "12"]
+assert [f"{p:.2g}" for p in BL_NORMAL] == ["0.32", "0.046", "0.0027", "5.7e-07", "1.5e-23"]
 
 
 if __name__ == "__main__":

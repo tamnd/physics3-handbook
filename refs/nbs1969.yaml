@@ -1,0 +1,12 @@
+key: nbs1969
+type: report
+authors: [National Bureau of Standards]
+title: "Recommended unit prefixes, Defined values and conversion factors (card 1), General physical constants recommended by NAS-NRC (card 2)"
+publisher: National Bureau of Standards
+year: 1969
+number: NBS Miscellaneous Publication 253
+doi: 10.6028/nbs.mp.253
+url: https://archive.org/download/recommendedunitp253unse/recommendedunitp253unse.pdf
+accessed: 2026-12-23
+open: true
+note: Two cards first issued in 1963. Card 2, revised May 1969, gives the 1963 values of c, e and h with estimated error limits of 3 standard deviations. F2 uses it in Chapter 12 through the data set codata-history.
