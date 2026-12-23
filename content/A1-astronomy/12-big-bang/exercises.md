@@ -75,7 +75,7 @@ Take the Milky Way to have shone at $3 \times 10^{10}$ times the luminosity of t
 :::
 
 ::: exercise exr:bbg-np-freeze (The ratio before the freeze) {level=1 kind=computation}
-(a) Find the ratio $n/p$ of @eq:bbg-np-equilibrium at $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ and $\qty{0.7}{MeV}$. (b) Find the temperature in kelvins for $k_\mathrm{B} T = \qty{0.7}{MeV}$, with $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) Free neutrons decay with a mean life of $\qty{878.4}{s}$. Starting from $n/p = 1/6$, what is the ratio after 200 seconds? Take the number of neutrons to fall as $e^{-t/\tau}$, and the protons to stay nearly the same.
+(a) Find the ratio $n/p$ of @eq:bbg-np-equilibrium at $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ and $\qty{0.7}{MeV}$. (b) Find the temperature in kelvins for $k_\mathrm{B} T = \qty{0.7}{MeV}$, with $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) In @fig:bbg-np-ratio the ratio levels off at $n/p = 0.18$ some 10 seconds after the start. Free neutrons decay with a mean life of $\qty{878.4}{s}$, and each one becomes a proton. Deuterium forms about 190 seconds later. What is the ratio then? Take the number of neutrons to fall as $e^{-t/\tau}$.
 :::
 
 ::: exercise exr:bbg-helium-ratio (From the ratio to the share) {level=1 kind=computation}

@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:bbg-light-elements
 1. After the freeze-out only the slow decay of the neutrons changes the ratio, with a mean life of $\qty{878.4}{s}$. A shift of a minute in the time at which helium forms changes $n/p$ by a few percent only, while the freeze-out sets the ratio in the first place.
 2. $n/p = e^{-1.293/0.7} = 0.158$, about one neutron for every 6.3 protons.
-3. There are about 1.6 billion photons for each nucleon. Until $k_\mathrm{B} T \approx \qty{0.07}{MeV}$ the photons of the hot tail above $\qty{2.22}{MeV}$ still outnumber the nucleons, and they break up each nucleus of deuterium as it forms.
+3. There are about 1.6 billion photons for each nucleon. Until $k_\mathrm{B} T \approx \qty{0.08}{MeV}$ the photons of the hot tail above $\qty{2.22}{MeV}$ still outnumber the nucleons, and they break up each nucleus of deuterium as it forms.
 4. A little more helium, since fewer neutrons decay before deuterium forms. Less deuterium, since more of it is burned on to helium.
 :::
 
@@ -145,11 +145,11 @@ title: Solutions
 :::
 
 ::: answer exr:bbg-np-freeze
-(a) 0.274, 0.199 and 0.158. (b) $\qty{8.1e9}{K}$. (c) About 0.133, or 1 neutron for 7.5 protons.
+(a) 0.274, 0.199 and 0.158. (b) $\qty{8.1e9}{K}$. (c) About 0.140, or 1 neutron for 7.1 protons.
 :::
 
 ::: solution exr:bbg-np-freeze
-(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ and $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) The neutrons fall by $e^{-200/878.4} = 0.796$, so $n/p = 0.796/6 = 0.133$, about $1/7.5$. Counting the decayed neutrons among the protons gives $0.796/(6 + 0.204) = 0.128$, nearly the same.
+(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ and $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) The neutrons fall by the factor $e^{-190/878.4} = 0.806$. For each proton at the start, $0.18 \times 0.806 = 0.145$ neutrons are left, and $0.18 - 0.145 = 0.035$ have become protons. So $n/p = 0.145/1.035 = 0.140$, about $1/7.1$.
 :::
 
 ::: answer exr:bbg-helium-ratio

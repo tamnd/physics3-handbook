@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/12-big-bang/summary.md
-source_hash: 18d3b47c
+source_hash: e925b1b4
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 - Lưỡng cực. Chuyển động của ta làm một nửa bầu trời ấm hơn $\qty{3.36}{mK}$ (@eq:bbg-dipole, @fig:bbg-dipole), nên ta chuyển động với $\qty{370}{km/s}$ qua bức xạ phông (@ex:bbg-dipole).
 - Những gợn sóng. Sau khi bỏ lưỡng cực, CMB đồng đều đến một phần 100 000. Những gợn sóng của nó, được COBE, WMAP và Planck lập bản đồ (@fig:bbg-maps), là hạt giống của các thiên hà. Kích thước mạnh nhất của chúng, khoảng $\qty{1}{\degree}$, cùng phần còn lại của phổ cho biết tuổi và thành phần của vũ trụ (@fig:bbg-power).
 - Heli ở khắp nơi. Chất khí chưa ngôi sao nào chạm tới vẫn chứa một phần tư khối lượng dưới dạng heli, $Y_\mathrm{p} = 0.245$ [@aver2021]. Các ngôi sao còn lâu mới tạo ra đủ lượng đó (@exr:bbg-helium-energy).
-- Nơtron và prôton. Trong giây đầu tiên tỉ số nơtron trên prôton theo $e^{-Q/k_\mathrm{B} T}$, với $Q = \qty{1.293}{MeV}$ (@eq:bbg-np-equilibrium). Nó đóng băng ở khoảng 1/6 gần $\qty{0.7}{MeV}$, rồi giảm xuống khoảng 1/7 khi các nơtron tự do phân rã (@fig:bbg-np-ratio).
-- Nút cổ chai. Với 1,6 tỉ photon cho mỗi nuclôn, đơteri không thể tồn tại cho đến khoảng $\qty{8e8}{K}$, vài phút sau lúc khởi đầu (@fig:bbg-bottleneck). Rồi gần như mọi nơtron đi vào heli 4 (@fig:bbg-bbn-chain).
+- Nơtron và prôton. Trong giây đầu tiên tỉ số nơtron trên prôton theo $e^{-Q/k_\mathrm{B} T}$, với $Q = \qty{1.293}{MeV}$ (@eq:bbg-np-equilibrium). Nó đóng băng gần $\qty{0.7}{MeV}$ và chững lại gần 0,18, rồi giảm xuống khoảng 1/7 khi các nơtron tự do phân rã (@fig:bbg-np-ratio).
+- Nút cổ chai. Với 1,6 tỉ photon cho mỗi nuclôn, đơteri không thể tồn tại cho đến khoảng $\qty{1e9}{K}$, hơn ba phút một chút sau lúc khởi đầu (@fig:bbg-bottleneck). Rồi gần như mọi nơtron đi vào heli 4 (@fig:bbg-bbn-chain).
 - Một phần tư heli. Đếm các nuclôn cho $Y = 2x/(1 + x)$ với $x = n/p$ (@eq:bbg-helium-fraction, @fig:bbg-helium-count), và $x = 1/7$ cho $Y = 0.25$ (@ex:bbg-helium).
 - Đơteri và liti. Tỉ phần đơteri giảm mạnh theo khối lượng riêng của vật chất thường (@fig:bbg-abundances). Giá trị đo được $\mathrm{D/H} = 2.53 \times 10^{-5}$ cho cùng khối lượng riêng như CMB, khoảng 5 phần trăm của vũ trụ. Liti hiếm hơn dự đoán ba lần, một bài toán còn mở.
 - Tuổi. Thời gian Hubble là $1/H_0 = \qty{14.5e9}{yr}$ (@eq:bbg-hubble-time, @ex:bbg-hubble-time). Mô hình đầy đủ cho $\qty{13.79e9}{yr}$ (@fig:bbg-hubble-time), và những ngôi sao già nhất trẻ hơn (@fig:bbg-oldest-stars).

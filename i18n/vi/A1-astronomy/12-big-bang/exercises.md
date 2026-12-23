@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: b35f35a9
+source_hash: 3353c686
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Coi như Ngân Hà đã chiếu sáng với độ trưng gấp $3 \times 10^{10}
 :::
 
 ::: exercise exr:bbg-np-freeze (Tỉ số trước khi đóng băng) {level=1 kind=computation}
-(a) Tìm tỉ số $n/p$ của @eq:bbg-np-equilibrium ở $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ và $\qty{0.7}{MeV}$. (b) Tìm nhiệt độ theo kelvin ứng với $k_\mathrm{B} T = \qty{0.7}{MeV}$, với $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) Nơtron tự do phân rã với thời gian sống trung bình $\qty{878.4}{s}$. Bắt đầu từ $n/p = 1/6$, tỉ số là bao nhiêu sau 200 giây? Coi số nơtron giảm theo $e^{-t/\tau}$, còn số prôton gần như không đổi.
+(a) Tìm tỉ số $n/p$ của @eq:bbg-np-equilibrium ở $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ và $\qty{0.7}{MeV}$. (b) Tìm nhiệt độ theo kelvin ứng với $k_\mathrm{B} T = \qty{0.7}{MeV}$, với $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) Ở @fig:bbg-np-ratio tỉ số chững lại ở $n/p = 0.18$ khoảng 10 giây sau lúc bắt đầu. Nơtron tự do phân rã với thời gian sống trung bình $\qty{878.4}{s}$, và mỗi nơtron thành một prôton. Đơteri hình thành khoảng 190 giây sau đó. Khi ấy tỉ số là bao nhiêu? Coi số nơtron giảm theo $e^{-t/\tau}$.
 :::
 
 ::: exercise exr:bbg-helium-ratio (Từ tỉ số tới tỉ phần) {level=1 kind=computation}

@@ -18,20 +18,20 @@ In the first second the temperature was above $\qty{1e10}{K}$, and $k_\mathrm{B}
 $$ \frac{n}{p} = e^{-Q/k_\mathrm{B} T} . $$ {#eq:bbg-np-equilibrium}
 Here $n/p$ is the number of neutrons for each proton.
 
-The balance did not last. The reactions slow down steeply as the temperature falls. Near $k_\mathrm{B} T = \qty{0.7}{MeV}$, about one second after the start, they became too slow to keep up. From then on the ratio stayed near the value it had, about one neutron for every six protons. This is called the freeze-out of the ratio. A free neutron is not stable, however, and decays into a proton, an electron and an antineutrino with a mean life of $\qty{878.4}{s}$ [@navas2024]. So the ratio kept falling slowly, as @fig:bbg-np-ratio shows.
+The balance did not last. The reactions slow down steeply as the temperature falls. Near $k_\mathrm{B} T = \qty{0.7}{MeV}$, about one second after the start, they became too slow to keep up. Within a few seconds the ratio levelled off near 0.18, about one neutron for every five and a half protons. This is called the freeze-out of the ratio. A free neutron is not stable, however, and decays into a proton, an electron and an antineutrino with a mean life of $\qty{878.4}{s}$ [@navas2024]. So the ratio kept falling slowly, as @fig:bbg-np-ratio shows.
 
 ::: figure fig:bbg-np-ratio {fig=a1-12-np-ratio width=0.8}
-The number of neutrons for each proton against time. At first it follows the balance of @eq:bbg-np-equilibrium (dashed). Near one second the reactions freeze out at about 1/6, and then the free neutrons decay. When deuterium forms, after a few minutes, the ratio is about 1/7.
+The number of neutrons for each proton against time. At first it follows the balance of @eq:bbg-np-equilibrium (dashed). Near one second the reactions freeze out, and the ratio levels off near 0.18. Then the free neutrons decay. When deuterium forms, a little over three minutes after the start, the ratio is about 1/7.
 :::
 
 ## The deuterium bottleneck
 
 Why did the neutrons not join the protons at once? The first step toward helium is a proton and a neutron that stick together as a nucleus of deuterium, with the binding energy $\qty{2.22}{MeV}$. A photon with more energy than that breaks the nucleus apart again. At $\qty{0.7}{MeV}$ most photons were too weak, but there were vast numbers of them. There are about 1.6 billion photons for each proton or neutron (@sec:bbg-hot-past). The few in the far tail of the Planck curve were enough to break up every nucleus of deuterium as soon as it formed.
 
-@fig:bbg-bottleneck counts the photons above $\qty{2.22}{MeV}$ for each nucleon. Their number falls below one only near $k_\mathrm{B} T = \qty{0.07}{MeV}$, or $\qty{8e8}{K}$, a few minutes after the start. Until then deuterium could not last, and without deuterium nothing heavier could form. Astronomers call this wait the deuterium bottleneck. Recombination in @sec:bbg-hot-past waited in the same way, for the photons above $\qty{13.6}{eV}$ to become rare.
+@fig:bbg-bottleneck counts the photons above $\qty{2.22}{MeV}$ for each nucleon. Their number falls below one only near $k_\mathrm{B} T = \qty{0.08}{MeV}$, or about $\qty{1e9}{K}$, a little over three minutes after the start. Until then deuterium could not last, and without deuterium nothing heavier could form. Astronomers call this wait the deuterium bottleneck. Recombination in @sec:bbg-hot-past waited in the same way, for the photons above $\qty{13.6}{eV}$ to become rare.
 
 ::: figure fig:bbg-bottleneck {fig=a1-12-bottleneck width=0.8}
-The number of photons able to break a nucleus of deuterium, for each proton or neutron, against the temperature. With 1.6 billion photons for each nucleon, it falls below one only near $\qty{8e8}{K}$, well below the temperature at which $k_\mathrm{B} T$ equals the binding energy.
+The number of photons able to break a nucleus of deuterium, for each proton or neutron, against the temperature. With 1.6 billion photons for each nucleon, it falls below one only near $\qty{1e9}{K}$, well below the temperature at which $k_\mathrm{B} T$ equals the binding energy.
 :::
 
 Once the bottleneck opened, the rest went fast. @fig:bbg-bbn-chain shows the main steps. Deuterium catches protons, neutrons and other deuterium nuclei, and makes helium 3 and tritium, which go on to helium 4. Helium 4 binds its nucleons more tightly than any lighter nucleus, so nearly every neutron that was still free ended up inside it. No stable nucleus has 5 or 8 nucleons, so the chain almost stops at helium. A little lithium 7 forms, and nothing heavier in any amount worth counting. The carbon, oxygen and iron of the Earth came much later from stars (@sec:die-supernovae) [@burbidge1957].
@@ -57,7 +57,7 @@ When deuterium forms, the ratio of neutrons to protons is $1/7$. What share of t
 
 By @eq:bbg-helium-fraction, with $x = 1/7$,
 $$ Y = \frac{2 \times 1/7}{1 + 1/7} = \frac{2/7}{8/7} = \frac{1}{4} = 0.25 . $$
-That is close to the measured $Y_\mathrm{p} = 0.245$ [@aver2021]. Had the neutrons not decayed during the bottleneck, $x$ would have stayed near $1/6$, and $Y$ would be $2/7 = 0.29$. A few minutes of decay make a difference that astronomers can measure.
+That is close to the measured $Y_\mathrm{p} = 0.245$ [@aver2021]. Had the neutrons not decayed during the bottleneck, $x$ would have stayed near 0.18, and $Y$ would be 0.31. A few minutes of decay make a difference that astronomers can measure.
 :::
 
 ## Deuterium and lithium
@@ -77,6 +77,6 @@ Lithium does not fit so well. The model predicts about 5 atoms of lithium 7 for 
 ::: check chk:bbg-light-elements
 1. Why does the freeze-out of the ratio $n/p$ matter more than the exact time at which helium forms?
 2. Find $n/p$ from @eq:bbg-np-equilibrium at $k_\mathrm{B} T = \qty{0.7}{MeV}$.
-3. Why did deuterium not form until $k_\mathrm{B} T \approx \qty{0.07}{MeV}$, even though its binding energy is $\qty{2.22}{MeV}$?
+3. Why did deuterium not form until $k_\mathrm{B} T \approx \qty{0.08}{MeV}$, even though its binding energy is $\qty{2.22}{MeV}$?
 4. A universe with more ordinary matter forms deuterium a little earlier. Would it end with more or less helium? With more or less deuterium?
 :::

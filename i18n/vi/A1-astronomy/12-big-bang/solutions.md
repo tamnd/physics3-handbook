@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: 4abdd4b3
+source_hash: 20ec7c6d
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:bbg-light-elements
 1. Sau khi đóng băng, chỉ có sự phân rã chậm của nơtron làm thay đổi tỉ số, với thời gian sống trung bình $\qty{878.4}{s}$. Một phút sớm hay muộn trong lúc heli hình thành chỉ đổi $n/p$ vài phần trăm, còn sự đóng băng mới là thứ đặt ra tỉ số ngay từ đầu.
 2. $n/p = e^{-1.293/0.7} = 0.158$, khoảng một nơtron cho 6,3 prôton.
-3. Có khoảng 1,6 tỉ photon cho mỗi nuclôn. Cho đến khi $k_\mathrm{B} T \approx \qty{0.07}{MeV}$, các photon ở đuôi nóng trên $\qty{2.22}{MeV}$ vẫn nhiều hơn các nuclôn, và chúng phá mỗi hạt nhân đơteri ngay khi nó hình thành.
+3. Có khoảng 1,6 tỉ photon cho mỗi nuclôn. Cho đến khi $k_\mathrm{B} T \approx \qty{0.08}{MeV}$, các photon ở đuôi nóng trên $\qty{2.22}{MeV}$ vẫn nhiều hơn các nuclôn, và chúng phá mỗi hạt nhân đơteri ngay khi nó hình thành.
 4. Nhiều heli hơn một chút, vì ít nơtron phân rã hơn trước khi đơteri hình thành. Ít đơteri hơn, vì nhiều đơteri hơn bị đốt tiếp thành heli.
 :::
 
@@ -149,11 +149,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:bbg-np-freeze
-(a) 0,274; 0,199 và 0,158. (b) $\qty{8.1e9}{K}$. (c) Khoảng 0,133, tức 1 nơtron cho 7,5 prôton.
+(a) 0,274; 0,199 và 0,158. (b) $\qty{8.1e9}{K}$. (c) Khoảng 0,140, tức 1 nơtron cho 7,1 prôton.
 :::
 
 ::: solution exr:bbg-np-freeze
-(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ và $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) Số nơtron giảm theo thừa số $e^{-200/878.4} = 0.796$, nên $n/p = 0.796/6 = 0.133$, khoảng $1/7.5$. Nếu tính các nơtron đã phân rã vào số prôton thì được $0.796/(6 + 0.204) = 0.128$, gần như bằng nhau.
+(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ và $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) Số nơtron giảm theo thừa số $e^{-190/878.4} = 0.806$. Với mỗi prôton lúc đầu, còn lại $0.18 \times 0.806 = 0.145$ nơtron, và $0.18 - 0.145 = 0.035$ nơtron đã thành prôton. Vậy $n/p = 0.145/1.035 = 0.140$, khoảng $1/7.1$.
 :::
 
 ::: answer exr:bbg-helium-ratio
