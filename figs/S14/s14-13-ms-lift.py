@@ -1,12 +1,13 @@
-"""S14, Chapter 13, fig:nla-ms-lift (06-nla-milestone, ex:nla-ms-lift). Problem 3 of the milestone (LF_* and LAB_*
-of _s14_13b.py). (a) A person of 60 kg on the floor of a lift that speeds up upward at 1.5 m/s^2: the weight 588.6 N
+"""S14, Chapter 13, fig:nla-ms-lift (06-nla-milestone, ex:nla-ms-lift). Problem 3 of the milestone (LF_* and LAB_* of
+_s14_13b.py). (a) A person of 60 kg on the floor of a lift that speeds up upward at 1.5 m/s^2: the weight 588.6 N
 down and the push of the floor 678.6 N up, to one scale, K units for each newton, and an open arrow for the
 acceleration. (b) The check against lab:wgt-phone-lift (simulated readings): the push of the floor predicted from the
-speed 1.6 m/s and the time 1.8 s, 641.9 +- 4.1 N (hollow), and from the phone, 643.2 +- 0.6 N (filled).
+speed 1.6 m/s and the time 1.8 s, 641.9 N, from 638.1 N to 646.2 N (hollow), and from the phone, 643.2 +- 0.6 N
+(filled).
 """
 
 from _s14_02a import open_arrow
-from _s14_13b import LAB_DAMEAS, LAB_DF, LAB_FMEAS, LAB_FPRED, LF_FN, LF_M, G, check_rows
+from _s14_13b import LAB_DAMEAS, LAB_FHI, LAB_FLO, LAB_FMEAS, LAB_FPRED, LF_FN, LF_M, G, check_rows
 
 from phb.figlib import figure
 from phb.figlib import physics as ph
@@ -39,5 +40,6 @@ def ms_lift(a, b):
     b.caption = "the check"
     f = ph.Frame(b, (630.0, 655.0), (0.0, 3.0), box=(0.0, 0.0, 2.9, 1.3))
     f.axes("F_N", "", "N", "", xticks=(630, 635, 640, 645, 650, 655), yticks=[], over=(0.05, 0.0))
-    check_rows(b, f, [(2.0, LAB_FPRED, LAB_DF, "from the speed", False),
-                      (1.0, LAB_FMEAS, LF_M * LAB_DAMEAS, "phone", True)])
+    du = LF_M * LAB_DAMEAS
+    check_rows(b, f, [(2.0, LAB_FPRED, (LAB_FLO, LAB_FHI), "from the speed", False, "right"),
+                      (1.0, LAB_FMEAS, (LAB_FMEAS - du, LAB_FMEAS + du), "phone", True, "right")])

@@ -1,16 +1,17 @@
 """S14, Chapter 13, sections 04 to 06 (part W2): the numbers of 04-nla-table-pulley, 05-nla-slope-pulley and
-06-nla-milestone, and the drawing helpers of their figures s14-13-*. Run this file to print every number that the text
-gives. g is \\const{g}, 9.81 m/s^2. The masses and coefficients are made up but close to real ones. In all problems the
-string is light, does not stretch and stays tight, the pulley is light and smooth, and the air drag is too small to
-count.
+06-nla-milestone, and the drawing helpers of their figures s14-13-*. Run this file to print every number that the
+text gives. g is \\const{g}, 9.81 m/s^2. The masses and coefficients are made up but close to real ones. In all
+problems the string is light, does not stretch and stays tight, the pulley is light and smooth, and the air drag is
+too small to count.
 
-TABLE (04, ex:nla-table, fig:nla-table-pulley, the still of the moving figure nla-table-pulley): a block of m1 = 2.0 kg
-on a level table, mu_k = 0.20, pulled by a hanging mass of m2 = 1.0 kg. F_N = 19.62 N, friction 3.924 N, the weight of
-the hanging mass 9.81 N. a = (m2 - mu_k m1) g / (m1 + m2) = 1.962 m/s^2, F_T = m2 (g - a) = 7.848 N. Check: F_T - F_f
-= 3.924 N = m1 a. Without friction a = m2 g / (m1 + m2) = 3.27 m/s^2. From rest the mass falls 0.50 m in 0.714 s.
+TABLE (04, ex:nla-table, fig:nla-table-pulley, the still of the moving figure nla-table-pulley): a block of m1 = 2.0
+kg on a level table, mu_k = 0.20, pulled by a hanging mass of m2 = 1.0 kg. F_N = 19.62 N, friction 3.924 N, the
+weight of the hanging mass 9.81 N. a = (m2 - mu_k m1) g / (m1 + m2) = 1.962 m/s^2, F_T = m2 (g - a) = 7.848 N. Check:
+F_T - F_f = 3.924 N = m1 a. Without friction a = m2 g / (m1 + m2) = 3.27 m/s^2. From rest the mass falls 0.50 m in
+0.714 s.
 
-START (04, fig:nla-table-start): the same block with mu_s = 0.30. It starts when m2 > mu_s m1 = 0.60 kg; once it moves
-it keeps moving for m2 > mu_k m1 = 0.40 kg. Just past the start, a = 0.7546 m/s^2 and F_T = 5.433 N, while the
+START (04, fig:nla-table-start): the same block with mu_s = 0.30. It starts when m2 > mu_s m1 = 0.60 kg; once it
+moves it keeps moving for m2 > mu_k m1 = 0.40 kg. Just past the start, a = 0.7546 m/s^2 and F_T = 5.433 N, while the
 weight of the hanging mass is 5.886 N. The graph runs to m2 = 1.5 kg.
 
 SLOPE (05, ex:nla-slope, fig:nla-slope-pulley, fig:nla-slope-example, the still of the moving figure
@@ -19,28 +20,29 @@ The same block, m1 = 2.0 kg, on the slope; a hanging mass m2 = 1.8 kg. F_g1 = 19
 F_perp = F_g1 d/L = 15.696 N, m2 g = 17.658 N. Without friction: a = (m2 - m1 h/L) g / (m1 + m2) = 1.549 m/s^2, F_T =
 14.870 N. With mu_k = 0.20: friction 3.139 N down the slope, a = (m2 - m1 (h + mu_k d)/L) g / (m1 + m2) = 0.7228
 m/s^2, F_T = 16.357 N. With mu_s = 0.30 the block stays at rest for 0.72 kg <= m2 <= 1.68 kg; below 0.72 kg it slides
-down, above 1.68 kg it is pulled up (fig:nla-slope-band). At m2 = 0, a = -4.316 m/s^2 (the block slides down by itself). The three
-cases of fig:nla-slope-pulley use m2 = 1.8 kg (pulled up), 0.4 kg (slides down, a = -1.962 m/s^2) and 1.0 kg (at rest;
-static friction F_par - m2 g = 1.962 N up the slope).
+down, above 1.68 kg it is pulled up (fig:nla-slope-band). At m2 = 0, a = -4.316 m/s^2 (the block slides down by
+itself). The three cases of fig:nla-slope-pulley use m2 = 1.8 kg (pulled up), 0.4 kg (slides down, a = -1.962 m/s^2)
+and 1.0 kg (at rest; static friction F_par - m2 g = 1.962 N up the slope).
 
 MILESTONE (06). Problem 1 (ex:nla-ms-slope, fig:nla-ms-slope): two books of 1.0 kg each on the wooden board of the
 tilt lab (lab:frc-tilt-board), L = 1.000 m. One book gave the mean 0.345 and mu_s = 0.35 +- 0.02; so the pair is
-predicted to slip at h/d = 0.35 +- 0.02, at h = 0.330 m (d = 0.944 m), between 0.313 m and 0.347 m. At the slip
-F_par = 6.481 N, F_perp = 18.519 N and the static friction is 6.481 N up the slope. The two books gave the mean 0.350
-and 0.35 +- 0.02 (simulated): the means differ by 0.005, less than 0.04, and the prediction passes.
+predicted to slip at h/d = 0.35 +- 0.02, at h = 0.330 m (d = 0.944 m), between 0.313 m and 0.347 m. At the slip F_par
+= 6.481 N, F_perp = 18.519 N and the static friction is 6.481 N up the slope. The two books gave the mean 0.350 and
+0.35 +- 0.02 (simulated): the means differ by 0.005, less than 0.04, and the prediction passes.
 
-Problem 2 (ex:nla-ms-atwood, fig:nla-ms-atwood): the heaviest pair of lab:nla-atwood-bottles, m1 = 0.750 kg and
-m2 = 1.250 kg, with the friction F_f = 0.196 N +- 0.049 N (20 g +- 5 g) of the friction run. Without friction a0 =
-2.4525 m/s^2 +- 0.0098 m/s^2. With friction a = ((m2 - m1) g - F_f) / (m1 + m2) = 2.3544 m/s^2 +- 0.0343 m/s^2,
-F_T2 = m2 (g - a) = 9.320 N, F_T1 = m1 (g + a) = 9.123 N, and the fall of 0.75 m takes 0.798 s. The lab measured
-2.360 m/s^2 +- 0.020 m/s^2 (simulated): with friction the gap is 0.0056, less than 0.054 (passes); without friction it
-is 0.0925, more than 0.030 (fails). The bottles start only if (m2 - m1) g > F_f, more than 20 g.
+Problem 2 (ex:nla-ms-atwood, fig:nla-ms-atwood): the heaviest pair of lab:nla-atwood-bottles, m1 = 0.750 kg and m2 =
+1.250 kg, with the friction F_f = 0.196 N +- 0.049 N (20 g +- 5 g) of the friction run. Without friction a0 = 2.4525
+m/s^2 +- 0.0098 m/s^2. With friction a = ((m2 - m1) g - F_f) / (m1 + m2) = 2.3544 m/s^2 +- 0.0343 m/s^2, F_T2 = m2 (g
+- a) = 9.320 N, F_T1 = m1 (g + a) = 9.123 N, and the fall of 0.75 m takes 0.798 s. The lab measured 2.360 m/s^2 +-
+0.020 m/s^2 (simulated): with friction the gap is 0.0056, less than 0.054 (passes); without friction it is 0.0925,
+more than 0.030 (fails). The bottles start only if (m2 - m1) g > F_f, more than 20 g.
 
 Problem 3 (fig:nla-ms-lift): a person of 60 kg in a lift that speeds up from rest to 3.0 m/s in 2.0 s: a = 1.5 m/s^2,
-F_N = m (g + a) = 678.6 N, a scale in kilograms 69.17 kg. Check against lab:wgt-phone-lift (simulated): the speed from
-the pressure, (13.3 m - 3.7 m) / 6.0 s = 1.6 m/s, and the width of the hump, 1.8 s, give a = 0.889 m/s^2 and F_N =
-641.9 N, with an uncertainty of about 4 N (heights to about 0.1 m, the width read to about 0.1 s). The phone gave
-a = 0.91 m/s^2 and F_N = 643.2 N, with the offset known to about 0.01 m/s^2 (0.6 N): the prediction passes.
+F_N = m (g + a) = 678.6 N, a scale in kilograms 69.17 kg. Check against lab:wgt-phone-lift (simulated): the speed
+from the pressure, (13.3 m - 3.7 m) / 6.0 s = 1.6 m/s, and the width of the hump, 1.8 s, give a = 0.889 m/s^2 and F_N
+= 641.9 N. The heights are sure to about 0.1 m and the width to about 0.1 s (taken), so F_N lies between 638.1 N (9.4
+m in 6.0 s, 1.9 s) and 646.2 N (9.8 m, 1.7 s), about 4 N each way. The phone gave a = 0.91 m/s^2 and F_N = 643.2 N,
+with the offset known to about 0.01 m/s^2 (0.6 N): the prediction passes.
 """
 
 import math
@@ -196,6 +198,10 @@ LAB_DF = LF_M * LAB_DA
 LAB_AMEAS = 0.91                     # m/s^2, the phone
 LAB_DAMEAS = 0.01                    # m/s^2, the offset
 LAB_FMEAS = LF_M * (G + LAB_AMEAS)
+LAB_ALO = (13.3 - 3.7 - 2 * LAB_DH) / 6.0 / (LAB_W + LAB_DW)     # the smallest speed and the longest time
+LAB_AHI = (13.3 - 3.7 + 2 * LAB_DH) / 6.0 / (LAB_W - LAB_DW)     # the largest speed and the shortest time
+LAB_FLO, LAB_FHI = LF_M * (G + LAB_ALO), LF_M * (G + LAB_AHI)
+assert round(LAB_FLO, 1) == 638.1 and round(LAB_FHI, 1) == 646.2 and LAB_FLO < LAB_FMEAS < LAB_FHI
 assert abs(LAB_V - 1.6) < 1e-12 and round(LAB_APRED, 3) == 0.889 and round(LAB_FPRED, 1) == 641.9
 assert round(LAB_DF) == 4 and abs(LAB_FMEAS - 643.2) < 1e-9
 assert abs(LAB_FMEAS - LAB_FPRED) < LAB_DF + LF_M * LAB_DAMEAS
@@ -238,12 +244,18 @@ def slope_pulley(c, s, y_rope, r=0.07, over=0.06):
     return ph.pulley(c, tuple(o), r=r)
 
 
-def check_rows(c, f, rows, gap=3):
-    """The check of a milestone problem in the Frame f: one row for each (y, value, uncertainty, text, measured),
-    a point with a level error bar, hollow for a prediction and filled for a measurement, with its text above."""
-    for y, v, u, text, measured in rows:
-        f.errorbars([v], [y], xerr=[u], color="ink" if measured else "muted", hollow=not measured)
-        c.text(f(v, y), text, pos="above", gap=gap + 4)
+def check_rows(c, f, rows, gap=4):
+    """The check of a milestone problem in the Frame f: one row for each (y, value, (low, high), text, measured,
+    side), a point with a level bar from low to high, hollow for a prediction and filled for a measurement, with
+    its text at the end of the bar on the side "right" or "left"."""
+    for y, v, (lo, hi), text, measured, side in rows:
+        color = "ink" if measured else "muted"
+        a, b = f(lo, y), f(hi, y)
+        c.path([a, b], color=color, width=style.CTRL)
+        for t in (a, b):
+            c.tick(t, (0, 1), length=3.0, color=color, width=style.CTRL)
+        c.point(f(v, y), color=color, r=1.8, hollow=not measured)
+        c.text(b if side == "right" else a, text, pos=side, gap=gap)
 
 
 if __name__ == "__main__":
@@ -263,4 +275,5 @@ if __name__ == "__main__":
           f"F_T2 {AT_T2:.4f} N, F_T1 {AT_T1:.4f} N, fall 0.75 m in {AT_FALL:.4f} s; gaps {AT_MEAS - AT_A:.4f}, "
           f"{AT_A0 - AT_MEAS:.4f}")
     print(f"06 p3: a {LF_A} m/s^2, F_N {LF_FN:.2f} N, scale {LF_KG:.3f} kg; lab: v {LAB_V:.3f} m/s, a {LAB_APRED:.4f}"
-          f" m/s^2, F_N {LAB_FPRED:.2f} +- {LAB_DF:.2f} N ({LAB_REL:.4f}), phone {LAB_FMEAS:.2f} N")
+          f" m/s^2, F_N {LAB_FPRED:.2f} +- {LAB_DF:.2f} N ({LAB_REL:.4f}), phone {LAB_FMEAS:.2f} N"
+          f"; range a {LAB_ALO:.4f} to {LAB_AHI:.4f}, F_N {LAB_FLO:.2f} to {LAB_FHI:.2f} N")

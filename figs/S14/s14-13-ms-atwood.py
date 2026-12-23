@@ -46,5 +46,6 @@ def ms_atwood(a, b):
     f = ph.Frame(b, (2.25, 2.50), (0.0, 4.0), box=(0.0, 0.0, 2.9, 1.5))
     xt = (2.25, 2.30, 2.35, 2.40, 2.45, 2.50)
     f.axes("a", "", "m/s^2", "", xticks=xt, xticklabels=[f"{t:.2f}" for t in xt], yticks=[], over=(0.05, 0.0))
-    check_rows(b, f, [(3.0, AT_A0, AT_DA0, "no friction", False), (2.0, AT_A, AT_DA, "with friction", False),
-                      (1.0, AT_MEAS, AT_DMEAS, "measured", True)])
+    rows = [(3.0, AT_A0, AT_DA0, "no friction", False, "left"), (2.0, AT_A, AT_DA, "with friction", False, "right"),
+            (1.0, AT_MEAS, AT_DMEAS, "measured", True, "right")]
+    check_rows(b, f, [(y, v, (v - u, v + u), t, m, side) for y, v, u, t, m, side in rows])

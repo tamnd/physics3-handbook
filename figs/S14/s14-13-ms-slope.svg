@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.82pt" height="135.32pt" viewBox="0 0 355.82 135.32">
-<!-- figure s14-13-ms-slope from figs/S14/s14-13-ms-slope.py, function ms_slope; no label -->
-<metadata id="m3-figure">{"name": "s14-13-ms-slope", "source": "figs/S14/s14-13-ms-slope.py", "function": "ms_slope", "labels": [], "sha256": "d77066b1091134c82c5d023a4146166c50d575293e51bf3f2a915759ae9b16e1", "alt": "Two panels. (a) A board rises to the right from the floor, with a stack of books on it. A long arrow from the middle of the books points straight down, m g. An arrow from their bottom face points away from the board at right angles to it, F N. A short arrow along the bottom face points up the board, F f s. The rise of the board is marked h and its base d. (b) An axis of h over d from 0.30 to 0.40. A hollow point at 0.345, marked prediction, has an error bar from 0.325 to 0.365. Below it, a filled point at 0.350, marked two books, has an error bar from 0.330 to 0.370. The two bars overlap over most of their length."}</metadata>
+<!-- figure s14-13-ms-slope from figs/S14/s14-13-ms-slope.py, function ms_slope; fig:nla-ms-slope -->
+<metadata id="m3-figure">{"name": "s14-13-ms-slope", "source": "figs/S14/s14-13-ms-slope.py", "function": "ms_slope", "labels": ["fig:nla-ms-slope"], "sha256": "a591832de2f35f6f6beeb4b7910011e13aa2ca3f41e0cd2ff6700e75d085f106", "alt": "Two panels. (a) A board rises to the right from the floor, with a stack of books on it. A long arrow from the middle of the books points straight down, m g. An arrow from their bottom face points away from the board at right angles to it, F N. A short arrow along the bottom face points up the board, F f s. The rise of the board is marked h and its base d. (b) An axis of h over d from 0.30 to 0.40. A hollow point at 0.345, marked prediction, has an error bar from 0.325 to 0.365. Below it, a filled point at 0.350, marked two books, has an error bar from 0.330 to 0.370. The two bars overlap over most of their length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,9 +161,6 @@
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 112.06 -46.69 L 124.93 -42.18 " transform="matrix(0.995, 0, 0, -0.995, -0.941, 2.548)"/>
 <path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.939, -0.329, -0.329, -0.939, 121.4, 45.206)"/>
 <path fill="#1f2328" d="M 96.77 49.37 C 96.77 48.49 96.06 47.78 95.18 47.78 C 94.3 47.78 93.6 48.49 93.6 49.37 C 93.6 50.25 94.3 50.95 95.18 50.95 C 96.06 50.95 96.77 50.25 96.77 49.37 Z M 96.77 49.37 "/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="91.997" y="51.282"/>
-</g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="99.857" y="100.893"/>
 </g>
@@ -190,7 +187,7 @@
 <use xlink:href="#glyph-0-3" x="150.824" y="64.585"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="78.963" y="97.135"/>
+<use xlink:href="#glyph-0-4" x="52.987" y="97.135"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="59.259" y="127.271"/>
@@ -280,38 +277,38 @@
 <use xlink:href="#glyph-0-4" x="346.857" y="87.678"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="237.694" y="29.547"/>
-<use xlink:href="#glyph-2-10" x="242.324" y="29.547"/>
+<use xlink:href="#glyph-2-9" x="289.057" y="42.328"/>
+<use xlink:href="#glyph-2-10" x="293.687" y="42.328"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="245.581" y="29.547"/>
+<use xlink:href="#glyph-2-5" x="296.944" y="42.328"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="249.622" y="29.547"/>
-<use xlink:href="#glyph-2-8" x="254.136" y="29.547"/>
-<use xlink:href="#glyph-2-12" x="256.554" y="29.547"/>
-<use xlink:href="#glyph-2-3" x="260.373" y="29.547"/>
-<use xlink:href="#glyph-2-8" x="263.192" y="29.547"/>
-<use xlink:href="#glyph-2-13" x="265.61" y="29.547"/>
-<use xlink:href="#glyph-2-14" x="270.106" y="29.547"/>
+<use xlink:href="#glyph-2-11" x="300.985" y="42.328"/>
+<use xlink:href="#glyph-2-8" x="305.499" y="42.328"/>
+<use xlink:href="#glyph-2-12" x="307.917" y="42.328"/>
+<use xlink:href="#glyph-2-3" x="311.735" y="42.328"/>
+<use xlink:href="#glyph-2-8" x="314.555" y="42.328"/>
+<use xlink:href="#glyph-2-13" x="316.972" y="42.328"/>
+<use xlink:href="#glyph-2-14" x="321.469" y="42.328"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="243.969" y="54.063"/>
-<use xlink:href="#glyph-2-15" x="246.788" y="54.063"/>
+<use xlink:href="#glyph-2-3" x="295.544" y="65.854"/>
+<use xlink:href="#glyph-2-15" x="298.363" y="65.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="253.39" y="54.063"/>
+<use xlink:href="#glyph-2-13" x="304.965" y="65.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="260.108" y="54.063"/>
+<use xlink:href="#glyph-2-16" x="311.683" y="65.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="264.595" y="54.063"/>
+<use xlink:href="#glyph-2-13" x="316.171" y="65.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="269.154" y="54.063"/>
-<use xlink:href="#glyph-2-17" x="273.651" y="54.063"/>
-<use xlink:href="#glyph-2-6" x="278.218" y="54.063"/>
+<use xlink:href="#glyph-2-13" x="320.729" y="65.854"/>
+<use xlink:href="#glyph-2-17" x="325.226" y="65.854"/>
+<use xlink:href="#glyph-2-6" x="329.794" y="65.854"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="245.735" y="127.271"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.14pt" height="155.42pt" viewBox="0 0 321.14 155.42">
-<!-- figure s14-13-ms-lift from figs/S14/s14-13-ms-lift.py, function ms_lift; no label -->
-<metadata id="m3-figure">{"name": "s14-13-ms-lift", "source": "figs/S14/s14-13-ms-lift.py", "function": "ms_lift", "labels": [], "sha256": "315377011dd971b276583589a93c1e22fe37e6da90824483c7464ac2ed156f8c", "alt": "Two panels. (a) A person drawn as a tall block, m, on the floor of a lift. From the middle a long arrow points down, m g. From the floor an arrow points up through the block, F N, longer than m g. Beside the block an open arrow points up, a. (b) An axis of the push of the floor from 630 to 655 newtons. A hollow point at 642, marked from the speed, has an error bar from 638 to 646. Below it, a filled point at 643, marked phone, has a short error bar inside the first one."}</metadata>
+<!-- figure s14-13-ms-lift from figs/S14/s14-13-ms-lift.py, function ms_lift; fig:nla-ms-lift -->
+<metadata id="m3-figure">{"name": "s14-13-ms-lift", "source": "figs/S14/s14-13-ms-lift.py", "function": "ms_lift", "labels": ["fig:nla-ms-lift"], "sha256": "0cb42beec455bda5e13c786dfa62b21386c278d2ecbe32eaa04a8b798352bf9d", "alt": "Two panels. (a) A person drawn as a tall block, m, on the floor of a lift. From the middle a long arrow points down, m g. From the floor an arrow points up through the block, F N, longer than m g. Beside the block an open arrow points up, a. (b) An axis of the push of the floor from 630 to 655 newtons. A hollow point at 642, marked from the speed, has an error bar from 638 to 646. Below it, a filled point at 643, marked phone, has a short error bar inside the first one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -187,9 +187,9 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 232.7 -96.41 L 232.7 -93.4 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 264.48 -96.41 L 264.48 -93.4 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 296.25 -96.41 L 296.25 -93.4 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 187.29 -47.4 L 239.11 -47.4 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 187.29 -48.9 L 187.29 -45.92 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 239.11 -48.9 L 239.11 -45.92 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 188.65 -47.4 L 240.61 -47.4 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 188.65 -48.9 L 188.65 -45.92 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 240.61 -48.9 L 240.61 -45.92 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 217.42 -71.15 L 225.05 -71.15 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 217.42 -72.65 L 217.42 -69.65 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 225.05 -72.65 L 225.05 -69.65 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
@@ -241,37 +241,37 @@
 <use xlink:href="#glyph-0-5" x="313.461" y="99.399"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="174.664" y="39.048"/>
-<use xlink:href="#glyph-2-9" x="177.433" y="39.048"/>
+<use xlink:href="#glyph-2-12" x="234.884" y="51.846"/>
+<use xlink:href="#glyph-2-9" x="237.653" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="180.693" y="39.048"/>
-<use xlink:href="#glyph-2-13" x="185.196" y="39.048"/>
+<use xlink:href="#glyph-2-3" x="240.914" y="51.846"/>
+<use xlink:href="#glyph-2-13" x="245.416" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="194.477" y="39.048"/>
-<use xlink:href="#glyph-2-6" x="197.3" y="39.048"/>
-<use xlink:href="#glyph-2-7" x="202.106" y="39.048"/>
+<use xlink:href="#glyph-2-5" x="254.698" y="51.846"/>
+<use xlink:href="#glyph-2-6" x="257.521" y="51.846"/>
+<use xlink:href="#glyph-2-7" x="262.327" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="208.332" y="39.048"/>
-<use xlink:href="#glyph-2-8" x="211.816" y="39.048"/>
+<use xlink:href="#glyph-2-10" x="268.553" y="51.846"/>
+<use xlink:href="#glyph-2-8" x="272.037" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="216.515" y="39.048"/>
+<use xlink:href="#glyph-2-7" x="276.736" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="220.571" y="39.048"/>
+<use xlink:href="#glyph-2-7" x="280.791" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="224.626" y="39.048"/>
+<use xlink:href="#glyph-2-14" x="284.847" y="51.846"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="198.536" y="62.714"/>
-<use xlink:href="#glyph-2-6" x="203.172" y="62.714"/>
-<use xlink:href="#glyph-2-3" x="207.978" y="62.714"/>
-<use xlink:href="#glyph-2-4" x="212.481" y="62.714"/>
-<use xlink:href="#glyph-2-7" x="217.322" y="62.714"/>
+<use xlink:href="#glyph-2-8" x="219.38" y="75.512"/>
+<use xlink:href="#glyph-2-6" x="224.016" y="75.512"/>
+<use xlink:href="#glyph-2-3" x="228.822" y="75.512"/>
+<use xlink:href="#glyph-2-4" x="233.324" y="75.512"/>
+<use xlink:href="#glyph-2-7" x="238.166" y="75.512"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="193.399" y="147.46"/>

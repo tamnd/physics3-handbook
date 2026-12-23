@@ -32,7 +32,7 @@ def ms_slope(a, b):
     h = LD * hd / (1 + hd * hd) ** 0.5
     d = LD / (1 + hd * hd) ** 0.5
     s = ramp(a, 0.0, LD, h)
-    bx = ph.block_on(a, s, 1.0, w=0.34, h=0.16, label="m")
+    bx = ph.block_on(a, s, 1.0, w=0.34, h=0.16)
     tw = ph.force(a, bx.center, (0.0, -K * MS_FG), kind="weight")
     a.point(tuple(bx.center), r=1.6)
     a.label(tuple(tw), "m g", pos="right", gap=3, color="series1")
@@ -41,11 +41,12 @@ def ms_slope(a, b):
     tf = ph.force(a, bx.corner("bottom right") + 0.025 * s.n, K * MS_PAR * s.u, kind="friction")
     a.label(tuple(tf), "F_{f,s}", pos="above", gap=3, color="series2")
     a.label((d, h / 2), "h", pos="right", gap=3)
-    a.label((d / 2, 0.0), "d", pos="below", gap=5)
+    a.label((0.3 * d, 0.0), "d", pos="below", gap=5)
     a.view(-0.15, LD + 0.1, -0.35, 0.95)
 
     b.caption = "the check"
     f = ph.Frame(b, (0.30, 0.40), (0.0, 3.0), box=(0.0, 0.0, 2.6, 1.3))
     xt = (0.30, 0.32, 0.34, 0.36, 0.38, 0.40)
     f.axes("h/d", "", "", "", xticks=xt, xticklabels=[f"{t:.2f}" for t in xt], yticks=[], over=(0.05, 0.0))
-    check_rows(b, f, [(2.0, MS_ONE, MS_DMU, "prediction", False), (1.0, MS_PAIR, MS_DMU, "two books", True)])
+    check_rows(b, f, [(2.0, MS_ONE, (MS_ONE - MS_DMU, MS_ONE + MS_DMU), "prediction", False, "right"),
+                      (1.0, MS_PAIR, (MS_PAIR - MS_DMU, MS_PAIR + MS_DMU), "two books", True, "right")])

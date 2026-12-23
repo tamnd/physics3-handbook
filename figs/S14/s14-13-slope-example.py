@@ -3,9 +3,10 @@ with friction (SP_* of _s14_13b.py): a block of 2.0 kg pulled up a slope of rise
 mass of 1.8 kg, mu_k = 0.20. (a) The block on the slope: its weight 19.62 N down, the normal force 15.696 N at right
 angles to the slope, the pull of the string 16.357 N up the slope, and the kinetic friction 3.139 N down the slope.
 (b) The forces along the slope on one line, to K2/K times the scale: the pull of the string (16.357 N) up the slope,
-and the part of the weight along the slope (11.772 N) and the friction (3.139 N) head to tail down the slope. The net force,
-1.446 N up the slope, is the small amount by which the first is longer than the other two together. (c) The hanging mass: its weight 17.658 N down, the pull of the
-string 16.357 N up. (a) and (c) are drawn to one scale, K units for each newton.
+and the part of the weight along the slope (11.772 N) and the friction (3.139 N) head to tail down the slope. The net
+force, 1.446 N up the slope, is the small amount by which the first is longer than the other two together. (c) The
+hanging mass: its weight 17.658 N down, the pull of the string 16.357 N up. (a) and (c) are drawn to one scale, K
+units for each newton.
 """
 
 import numpy as np
