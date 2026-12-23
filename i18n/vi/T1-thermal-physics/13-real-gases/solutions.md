@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/13-real-gases/solutions.md
-source_hash: "218aa77b"
+source_hash: "b0689746"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,21 @@ reviewed_by: ""
 3. $154{,}6 \times 300/304{,}1 = \qty{152.5}{K}$.
 4. Không. Trên \qty{31}{°C}, trong bình chỉ có một chất lưu, và nó không có mặt thoáng nào để sóng sánh. Khi bình nguội, chất lỏng trở lại.
 5. Chất khí và chất lỏng là cùng một kiểu mất trật tự ở những mật độ khác nhau. Trong nước đá, các phân tử đứng thành hàng. Một chất hoặc có trật tự ấy hoặc không, và không có con đường liên tục nào giữa hai trường hợp.
+:::
+
+::: answer chk:rgs-andrews-lab
+1. Ở \qty{13.1}{°C}, phần lớn cacbon điôxit là chất lỏng, và áp suất nằm ngang. Đó là chỗ phương trình kém nhất. Ở \qty{48.1}{°C}, với mọi thể tích chỉ có một chất lưu.
+2. Số đọc đặc nhất, với \qty{88.0}{cm^3/mol}. Trong khí loãng, $b$ là một phần nhỏ của thể tích, và một thay đổi của $b$ có thể được $a$ bù lại.
+3. Khí lí tưởng có $RT/V_\mathrm{m} = p$, nên $a$ sẽ bằng không ở mọi dòng.
+4. $V_\mathrm{m} = 232{,}5 \times 1{,}3096 = \qty{304.5}{cm^3/mol}$ và $p = \qty{57.6}{bar}$. Với $T = \qty{308.6}{K}$, dấu ngoặc bằng $97{,}3 - 57{,}6 = \qty{39.7}{bar}$, và $a = \qty{0.368}{Pa.m^6/mol^2}$. Nó lớn hơn giá trị trung bình ở \qty{48.1}{°C} \qty{6}{\%}.
+:::
+
+::: answer chk:rgs-joule-thomson
+1. Van tiết lưu giữ nguyên $H$, và với khí lí tưởng $H$ chỉ phụ thuộc vào nhiệt độ.
+2. Heli và hiđrô. Cả hai đều đi ra ấm hơn.
+3. $T_\mathrm{inv} = \tfrac{27}{4} \times 150{,}7 = \qty{1020}{K}$. Giá trị thật chắc phải thấp hơn, như với nitơ.
+4. Không. Chất lỏng trong bình sôi để bù cho phần hơi thoát ra, và nó lấy nhiệt từ bình.
+5. Nó giảm. Khí mang một phần cái lạnh ra khỏi máy. \qty{10}{K} ấy đáng giá \qty{0.29}{kJ/mol}, và $y$ giảm xuống $(8{,}43 - 7{,}82)/(8{,}43 + 3{,}42) = 0{,}051$.
 :::
 
 ## Bài tập
@@ -216,4 +231,84 @@ Nhân ra, tử số là $-3v^3$. Mẫu số gần bằng 2, nên $p_\mathrm{r} -
 (b) Với $v = -0{,}10$, $p_\mathrm{r} - 1 = 1{,}5 \times 10^{-3}$. Đó là $0{,}0015 \times 73{,}8 = \qty{0.11}{bar}$. Khí lí tưởng ở áp suất này cần áp suất lớn hơn \qty{11}{\%}, tức thêm khoảng \qty{8}{bar}. Gần điểm tới hạn, chất lưu mềm hơn chừng bảy mươi lần.
 
 (c) Từ giữa ống xuống đáy, áp suất tăng $\rho g h = 468 \times 9{,}81 \times 0{,}05 = \qty{230}{Pa}$, tức $3{,}1 \times 10^{-5}$ lần $p_\mathrm{c}$. Vậy $v = -(3{,}1 \times 10^{-5}/1{,}5)^{1/3} = -0{,}027$, và ở đỉnh nó là $+0{,}027$. Các khối lượng riêng chênh nhau khoảng \qty{5}{\%}. Trọng lượng của chính nó ép chất lưu này tới mức nhìn thấy được. Vì thế những thí nghiệm tinh tế nhất về điểm tới hạn được làm trên quỹ đạo.
+:::
+
+::: answer exr:rgs-two-readings
+(a) $b = \qty{43.0}{cm^3/mol}$ và $a = \qty{0.364}{Pa.m^6/mol^2}$. (b) \qty{28}{°C}. (c) \qty{12}{°C}. Các hằng số tuỳ thuộc vào độ đặc của khí.
+:::
+
+::: hint exr:rgs-two-readings
+Lấy hiệu của hai giá trị $a$ ở mỗi $b$. Nó đổi dấu giữa 42 và 44. Vị trí mà nó bằng không suy ra từ hai tam giác đồng dạng.
+:::
+
+::: solution exr:rgs-two-readings
+(a) Với $b = 42$, số đọc thứ hai cho $a = 0{,}3590$ và số đọc thứ ba cho 0,3569. Với $b = 44$, chúng cho 0,3688 và 0,3707. Hiệu đi từ $+0{,}0021$ tới $-0{,}0019$, nên nó bằng không ở gần chính giữa, tại $b = \qty{43.0}{cm^3/mol}$. Ở đó $a = \qty{0.364}{Pa.m^6/mol^2}$.
+
+(b) $T_\mathrm{c} = 8a/(27Rb) = 8 \times 0{,}364/(27 \times 8{,}314 \times 43{,}0\times 10^{-6}) = \qty{301.4}{K}$, tức \qty{28}{°C}.
+
+(c) $8 \times 0{,}403/(27 \times 8{,}314 \times 50{,}4 \times 10^{-6}) = \qty{285}{K}$, tức \qty{12}{°C}. Giá trị ấy sai, vì Andrews thấy mặt phân cách cho tới \qty{30.9}{°C}. Hai cặp số đọc cùng nằm trên một đường đẳng nhiệt, và nếu phương trình đúng tuyệt đối thì một chất chỉ có một $a$ và một $b$. Cặp loãng hơn đòi một $b$ lớn hơn, như trong @lab:rgs-andrews. Trong khí đặc, các quả cầu bị chiếm chồng lên nhau, và $b$ nhỏ đi.
+:::
+
+::: answer exr:rgs-cool-or-warm
+(a) \qty{-2.1}{K}; \qty{-10.8}{K}; \qty{+0.63}{K} và \qty{+0.30}{K}. (b) Khoảng \qty{310}{K}. (c) Không.
+:::
+
+::: solution exr:rgs-cool-or-warm
+(a) Áp suất thay đổi \qty{-10}{bar}, nên $\Delta T = -10\,\mu_\mathrm{JT}$. Đó là \qty{-2.1}{K} với nitơ, \qty{-10.8}{K} với cacbon điôxit, \qty{+0.63}{K} với heli và \qty{+0.30}{K} với hiđrô.
+
+(b) $\Delta T \approx 349 \times 0{,}030 = \qty{10}{K}$, nên luồng khí ở khoảng \qty{310}{K}. Hệ số thay đổi một chút dọc đường, nên chỉ độ lớn của con số là đáng kể.
+
+(c) Không. Luồng khí phải nóng hơn nữa tới hơn \qty{500}{K}. Hiđrô rò ra đôi khi đúng là bốc cháy dù quanh đó không thấy ngọn lửa nào, nhưng nguyên nhân là một tia lửa tĩnh điện hoặc một sóng xung kích.
+:::
+
+::: answer exr:rgs-valve-or-vacuum
+(a) Khoảng \qty{-50}{K}. (b) Khoảng \qty{-31}{K}. (c) Trong van, khí nhận vào nhiều hơn số công nó cho ra \qty{400}{J}. Độ thay đổi đo được cũng là \qty{-31}{K}.
+:::
+
+::: hint exr:rgs-valve-or-vacuum
+Trong (a), $U$ trước và sau bằng nhau. Trong (b), đó là $U + pV$. Ở phía bên kia khí loãng, nên có thể bỏ qua $a/V_\mathrm{m}$ của nó.
+:::
+
+::: solution exr:rgs-valve-or-vacuum
+(a) Năng lượng giữ nguyên, và $a/V_\mathrm{m}$ giảm từ $0{,}137/(131{,}8\times 10^{-6}) = \qty{1040}{J/mol}$ xuống gần bằng không. Vậy $\tfrac52R\,\Delta T = \qty{-1040}{J/mol}$ và $\Delta T = -1040/20{,}8 = \qty{-50}{K}$.
+
+(b) Bây giờ $U + pV$ giữ nguyên. Trước van, $p_1V_1 = 2{,}00\times 10^{7} \times 131{,}8\times 10^{-6} = \qty{2636}{J}$, và sau van $p_2V_2 = RT_2$. Vậy
+$$ \tfrac52R \times 300 - 1040 + 2636 = \tfrac52RT_2 + RT_2 , $$
+suy ra $T_2 = (6236 - 1040 + 2636)/29{,}1 = \qty{269}{K}$, tức là thay đổi \qty{-31}{K}.
+
+(c) Trong van, khí nhận \qty{2636}{J} công từ phía sau và cho đi $8{,}314 \times 269 = \qty{2236}{J}$ về phía trước. \qty{400}{J} còn dư làm nó ấm lên. Trong bình rỗng thì không có công nào được thực hiện. Giá trị đo \qty{269}{K} trùng khớp, tốt hơn mức mà một phương trình đơn giản như thế đáng được hưởng ở mật độ này.
+:::
+
+::: answer exr:rgs-precooling
+(a) 0,23. (b) 4,3 mol, so với 13,5. (c) Một phần âm: không có chất lỏng.
+:::
+
+::: solution exr:rgs-precooling
+(a) $y = (5{,}80 - 3{,}65)/(5{,}80 + 3{,}42) = 0{,}233$.
+
+(b) Để có một mol chất lỏng, $1/y$ mol phải đi qua van. Đó là 4,3 ở đây và $1/0{,}074 = 13{,}5$ trong @ex:rgs-linde. Máy nén phải làm việc ít đi ba lần, nhưng cỗ máy làm lạnh xuống \qty{200}{K} cũng cần công.
+
+(c) Trên nhiệt độ nghịch đảo, khí ở áp suất cao có entanpi lớn hơn khí ở \qty{1}{bar}. Khi đó hiệu ở tử số âm, và $y$ cũng âm. Không phần nào của khí hoá lỏng được. Vì thế hiđrô phải được làm lạnh trước.
+:::
+
+::: answer exr:rgs-inversion-curve
+(c) Tại $T_\mathrm{r} = 6{,}75$ và 0,75. Điểm cao nhất có $p_\mathrm{r} = 9$ tại $T_\mathrm{r} = 3$. (d) 852 và \qty{95}{K}, và \qty{306}{bar} tại \qty{379}{K}. Đường cong đo được kết thúc ở \qty{607}{K} và lên tới khoảng \qty{385}{bar} ở gần \qty{280}{K}.
+:::
+
+::: hint exr:rgs-inversion-curve
+Ở áp suất không đổi, $(\partial V/\partial T)_p = -(\partial p/\partial T)_V/(\partial p/\partial V)_T$. Với (b), viết $s = 1 - b/V_\mathrm{m}$ và biểu diễn cả $T$ lẫn $p$ qua $s$.
+:::
+
+::: solution exr:rgs-inversion-curve
+(a) Trên đường cong, $T(\partial V/\partial T)_p = V$. Với gợi ý và phương trình van der Waals, đó là
+$$ \frac{RT}{V-b} = V\left[\frac{RT}{(V-b)^2} - \frac{2a}{V^3}\right] , \qquad\text{nên}\qquad \frac{RT\,b}{(V-b)^2} = \frac{2a}{V^2} . $$
+Nhân với $(V-b)^2/(2a)$ để được $(1 - b/V)^2 = RTb/(2a)$.
+
+(b) Với $s = 1 - b/V$, phần (a) nói $RTb/a = 2s^2$. Theo đơn vị rút gọn, $RTb/a = 8T_\mathrm{r}/27$, nên $s = 2\sqrt{T_\mathrm{r}/27}$. Áp suất là
+$$ p_\mathrm{r} = \frac{27b^2}{a}\left[\frac{RT}{V-b} - \frac{a}{V^2}\right] = 27\left[2s(1-s) - (1-s)^2\right] = 27\,(1-s)(3s-1) = 108s - 81s^2 - 27 . $$
+Thay $s$ vào: $108s = 24\sqrt{3T_\mathrm{r}}$ và $81s^2 = 12T_\mathrm{r}$.
+
+(c) $p_\mathrm{r} = 0$ với $s = 1$ và $s = \tfrac13$, tức $T_\mathrm{r} = 27/4$ và $3/4$. Giữa hai điểm ấy, parabol cao nhất tại $s = \tfrac23$, ở đó $p_\mathrm{r} = 27 \times \tfrac13 \times 1 = 9$ và $T_\mathrm{r} = 3$.
+
+(d) Hai đầu mút nằm ở $6{,}75 \times 126{,}2 = \qty{852}{K}$ và $0{,}75 \times 126{,}2 = \qty{95}{K}$, còn đỉnh ở $9 \times 34{,}0 = \qty{306}{bar}$ và \qty{379}{K}. Đường cong đo được có cùng hình dạng, nhưng ở đầu nóng nó thấp hơn, và nó lên tới áp suất cao hơn, ở nhiệt độ thấp hơn. Phương trình kể đúng câu chuyện nhưng sai các con số.
 :::

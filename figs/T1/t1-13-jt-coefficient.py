@@ -43,8 +43,8 @@ def coefficient(c):
                 width=style.CURVE if g == "CO2" else style.VECTOR)
         if TI[g]:
             f.point(TI[g], 0, color=col, r=2.0)
-    for g, x, y, pos in (("He", 400, -0.063, "below"), ("H2", 84, 0.19, "right"), ("N2", 150, 0.80, "right"),
-                         ("CO2", 330, 0.86, "right")):
+    for g, x, y, pos in (("He", 400, -0.063, "below"), ("H2", 92, 0.27, "right"), ("N2", 154, 0.88, "right"),
+                         ("CO2", 336, 0.94, "right")):
         c.label(f(x, y), NAME[g], pos=pos, gap=3, color=dict((k, v) for k, v, _ in GASES)[g], size="footnotesize")
     c.text(f(690, 0.75), "cools", pos="left", gap=0, size="footnotesize")
     c.text(f(690, -0.13), "warms", pos="left", gap=0, size="footnotesize")

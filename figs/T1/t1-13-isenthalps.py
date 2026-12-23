@@ -30,7 +30,7 @@ def isenthalps(c):
            yticks=[100, 200, 300, 400, 500, 600, 700], over=0.12)
     low = [(10 * p, N.ends(p)[0]) for p in PS if 2 <= p <= 38]
     high = [(10 * p, N.ends(p)[-1]) for p in PS if p <= 38]
-    rim = [*high, (386, 280), *reversed(low)]
+    rim = [*high, (384.5, 303), (386, 280), (384.5, 257), *reversed(low)]
     c.polygon([f(0, 100), f(0, 608), *(f(*q) for q in rim), f(20, 100)], fill=tint("series5", 0.88), color=None)
     for t in (150, 200, 250, 350, 400, 450, 500, 550, 600, 650):
         d = [(10 * p, N.t_of(p, N.h(20.0, t))) for p in PS]
@@ -42,4 +42,4 @@ def isenthalps(c):
     c.path([f(*q) for q in reversed(d) if q[0] <= 200], color="series1", width=style.CURVE, arrow="->")
     f.point(200, 300, color="series1", r=2.2)
     c.text(f(95, 435), "cools", pos="center")
-    c.text(f(330, 560), "warms", pos="center")
+    c.text(f(330, 573), "warms", pos="center")

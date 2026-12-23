@@ -47,12 +47,13 @@ def lab_fit(a, b):
     f.axes(r"V_\mathrm{m}", "a", r"\mathrm{cm^3/mol}", r"\mathrm{Pa\,m^6/mol^2}", xticks=[100, 200, 300],
            yticks=[0.30, 0.34, 0.38, 0.42], over=0.12)
     a.path([f(60, A), f(320, A)], color="muted", width=style.CONSTR, dash="dashed")
-    for bb, col, y in ((36.0, "series1", 0.323), (40.7, "series5", 0.357), (46.0, "series2", 0.379)):
+    for bb, col, y in ((36.0, "series1", 0.319), (40.7, "series5", 0.359), (46.0, "series2", 0.387)):
         d = [(q[0], a_of(q, bb)) for q in HOT]
         f.curve(([q[0] for q in d], [q[1] for q in d]), color=col, width=style.VECTOR)
         for q in d:
             f.point(*q, color=col, r=1.9)
-        a.label(f(235, y), ("b = 46" if bb == 46 else "36" if bb == 36 else "40.7"), color=col, size="footnotesize")
+        a.label(f(210, y), "b = 46" if bb == 46 else "36" if bb == 36 else "40.7", pos="right", gap=0, color=col,
+                size="footnotesize")
     a.caption = "one value for all six"
     g = ph.Frame(b, (40, 320), (40, 130), box=(0, 0, 2.05, 2.05))
     g.axes(r"V_\mathrm{m}", "p", r"\mathrm{cm^3/mol}", r"\mathrm{bar}", xticks=[100, 200, 300],
@@ -70,7 +71,7 @@ def lab_fit(a, b):
         for q in READ:
             if q[3] == t and q[0] <= 320 and 40 <= q[1] <= 130:
                 g.point(q[0], q[1], color=col, r=1.6)
-    for x, y, col, s in ((165, 95, "series2", r"48.1\ ^\circ\mathrm{C}"), (190, 76, "series5", "35.5"),
+    for x, y, col, s in ((204, 92, "series2", r"48.1\ ^\circ\mathrm{C}"), (104, 71, "series5", "35.5"),
                          (120, 55.5, "series1", "13.1")):
         b.label(g(x, y), s, pos="right", gap=2, color=col, size="footnotesize")
     b.caption = "all with these two numbers"

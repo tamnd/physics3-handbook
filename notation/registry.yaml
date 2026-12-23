@@ -3378,6 +3378,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a corrected result
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the share of the gas that turns to liquid'
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the mass of the large claw of a crab'
@@ -7592,6 +7595,14 @@ symbols:
   - latex: 'V_\mathrm{m}'
     macro: 'V_\mathrm{m}'
     meaning: 'the molar volume, $V/n$'
+    volume: T1
+  - latex: 'T_\mathrm{inv}'
+    macro: 'T_\mathrm{inv}'
+    meaning: 'the inversion temperature, at which the Joule-Thomson coefficient of a thin gas is zero'
+    volume: T1
+  - latex: '\mu_\mathrm{JT}'
+    macro: '\mu_\mathrm{JT}'
+    meaning: 'the Joule-Thomson coefficient'
     volume: T1
   - latex: 'T_\mathrm{B}'
     macro: 'T_\mathrm{B}'

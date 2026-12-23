@@ -26,7 +26,7 @@ def tube(c, y, left, right, gas, fill):
     rect(c, P0, y, P1, y + HIGH, tint("muted", 0.75), color="muted", width=style.CONSTR)
     for k in range(5):
         for m in range(4):
-            c.point((P0 + 0.045 + 0.06 * k + 0.015 * (m % 2), y + 0.07 + 0.12 * m), color="muted", r=0.9)
+            c.point((P0 + 0.035 + 0.052 * k + 0.015 * (m % 2), y + 0.07 + 0.12 * m), color="muted", r=0.9)
     for h in (y, y + HIGH):
         c.path([(X0, h), (X1, h)], color="ink", width=style.VECTOR)
     for x, d in ((left, -1), (right, 1)):
