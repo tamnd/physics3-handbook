@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-04-mixture.py in Vietnamese.
+'(a)~copper': '(a)~đồng'
+'(b)~aluminium': '(b)~nhôm'
+'block': 'khối kim loại'
+'water': 'nước'
+'Two graphs of the temperature, from 0 to 100 degrees Celsius, against the time. In each a block starts at 100 degrees and its water at 20 degrees, and the two curves meet at a final temperature, marked by a dashed line. (a) With copper the final temperature is 26.7 degrees. (b) With aluminium it is 34.1 degrees, higher, because aluminium has more than twice the specific heat capacity of copper.': 'Hai đồ thị nhiệt độ, từ 0 đến 100 độ Celsius, theo thời gian. Trong mỗi đồ thị, khối kim loại bắt đầu ở 100 độ và nước của nó ở 20 độ, rồi hai đường gặp nhau ở nhiệt độ cuối, đánh dấu bằng một đường đứt nét. (a) Với đồng, nhiệt độ cuối là 26,7 độ. (b) Với nhôm, nhiệt độ cuối là 34,1 độ, cao hơn, vì nhiệt dung riêng của nhôm lớn hơn hai lần của đồng.'
