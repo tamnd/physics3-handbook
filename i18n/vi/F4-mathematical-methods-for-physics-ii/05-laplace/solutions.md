@@ -65,9 +65,9 @@ reviewed_by: ""
 
 (b) Bảng cho $3/(s^2 + 9)$ ứng với $\sin 3t$, và quy tắc dịch @eq:lpl-s-shift thay $s$ bằng $s + 2$.
 
-(c) Viết $\cos^2 t = \tfrac{1}{2}(1 + \cos 2t)$. Biến đổi của nó là $1/(2s) + s/\bigl(2(s^2 + 4)\bigr)$. Quy đồng mẫu số, ta được $(2s^2 + 4)/\bigl(2s(s^2 + 4)\bigr) = (s^2 + 2)/\bigl(s(s^2 + 4)\bigr)$.
+(c) Viết $\cos^2 t = \tfrac{1}{2}(1 + \cos 2t)$. Biến đổi là $1/(2s) + s/\bigl(2(s^2 + 4)\bigr)$. Quy đồng mẫu số, ta được $(2s^2 + 4)/\bigl(2s(s^2 + 4)\bigr) = (s^2 + 2)/\bigl(s(s^2 + 4)\bigr)$.
 
-(d) Viết $\sinh at = \tfrac{1}{2}(e^{at} - e^{-at})$. Biến đổi của nó là $\tfrac{1}{2}\bigl(1/(s - a) - 1/(s + a)\bigr) = a/(s^2 - a^2)$. Phần tăng dần đòi hỏi $\operatorname{Re}s > a$.
+(d) Viết $\sinh at = \tfrac{1}{2}(e^{at} - e^{-at})$. Biến đổi là $\tfrac{1}{2}\bigl(1/(s - a) - 1/(s + a)\bigr) = a/(s^2 - a^2)$. Phần tăng dần đòi hỏi $\operatorname{Re}s > a$.
 :::
 
 ::: answer exr:lpl-converge
@@ -191,7 +191,7 @@ Biến đổi phương trình khi hệ đứng yên cho (a), và với giá tr�
 
 (c) $s^2 + 4s + 8 = (s + 2)^2 + 4$, với các nghiệm $-2 \pm 2i$. @fig:lpl-exr-control cho thấy hồi tiếp đã dời các cực khỏi $\pm 2$ thế nào.
 
-(d) Với $\theta(0) = \theta_0$ và $\theta'(0) = 0$, phép biến đổi cho $s^2\Theta - s\theta_0 + 4(s\Theta - \theta_0) + 8\Theta = 0$. Vậy $\Theta = \theta_0(s + 4)/\bigl((s + 2)^2 + 4\bigr)$, và $s + 4 = (s + 2) + 2$. Các hàng tắt dần của bảng cho $\theta = \theta_0 e^{-2t}(\cos 2t + \sin 2t)$. Độ dốc của nó là $-4\theta_0 e^{-2t}\sin 2t$, bằng không lần đầu sau lúc bắt đầu tại $t = \pi/2$. Ở đó $\theta = -\theta_0 e^{-\pi} = \qty{-0.0432}{mrad}$, tức gậy lệch qua phương thẳng đứng \qty{4.3}{\%} của góc ban đầu.
+(d) Với $\theta(0) = \theta_0$ và $\theta'(0) = 0$, phép biến đổi cho $s^2\Theta - s\theta_0 + 4(s\Theta - \theta_0) + 8\Theta = 0$. Vậy $\Theta = \theta_0(s + 4)/\bigl((s + 2)^2 + 4\bigr)$, và $s + 4 = (s + 2) + 2$. Các hàng tắt dần của bảng cho $\theta = \theta_0 e^{-2t}(\cos 2t + \sin 2t)$. Độ dốc là $-4\theta_0 e^{-2t}\sin 2t$, bằng không lần đầu sau lúc bắt đầu tại $t = \pi/2$. Ở đó $\theta = -\theta_0 e^{-\pi} = \qty{-0.0432}{mrad}$, tức gậy lệch qua phương thẳng đứng \qty{4.3}{\%} của góc ban đầu.
 :::
 
 ::: hint exr:lpl-resonance

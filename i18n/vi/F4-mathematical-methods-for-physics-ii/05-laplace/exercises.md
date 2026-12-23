@@ -35,7 +35,7 @@ Dòng điện sau khi khóa nối \qty{5.0}{V} vào cuộn dây \qty{0.10}{H} m�
 :::
 
 ::: exercise exr:lpl-thermometer {level=1 kind=computation}
-Một nhiệt kế ở \qty{20}{°C} được nhúng vào nước \qty{80}{°C} tại $t = 0$. Số chỉ của nó tuân theo $\tau\,T' + T = \qty{80}{°C}$, với $\tau = \qty{20}{s}$. (a) Tìm $T(s)$ và $T(t)$ bằng phép biến đổi. (b) Khi nào số chỉ cách đích không quá \qty{1}{\%} khoảng chênh ban đầu, tức trong khoảng \qty{0.6}{°C} quanh \qty{80}{°C}?
+Một nhiệt kế ở \qty{20}{°C} được nhúng vào nước \qty{80}{°C} tại $t = 0$. Số chỉ tuân theo $\tau\,T' + T = \qty{80}{°C}$, với $\tau = \qty{20}{s}$. (a) Tìm $T(s)$ và $T(t)$ bằng phép biến đổi. (b) Khi nào số chỉ cách đích không quá \qty{1}{\%} khoảng chênh ban đầu, tức trong khoảng \qty{0.6}{°C} quanh \qty{80}{°C}?
 :::
 
 ::: exercise exr:lpl-free-oscillator {level=2 kind=computation}

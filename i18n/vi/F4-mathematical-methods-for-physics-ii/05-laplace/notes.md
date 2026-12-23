@@ -26,7 +26,7 @@ Nửa sau của chương này dịch tín hiệu theo thời gian và viết m�
 
 ## Dữ liệu
 
-Nửa này của chương không dùng tập dữ liệu nào. Mạch ở phần mở đầu, với \qty{200}{\Omega}, \qty{100}{mH} và \qty{1.0}{\mu F}, là mô hình với các giá trị đã nêu. Dòng điện cực đại \qty{10.4}{mA} của nó vừa với đầu ra của vi điều khiển. Dòng nạp ở @ex:lpl-rc-charge, nhiều nhất \qty{0.4}{mA}, cũng vậy. Cây gậy ở @ex:lpl-unstable là chất điểm lí tưởng trên thanh nhẹ.
+Nửa này của chương không dùng tập dữ liệu nào. Mạch ở phần mở đầu, với \qty{200}{\Omega}, \qty{100}{mH} và \qty{1.0}{\mu F}, là mô hình với các giá trị đã nêu. Dòng điện cực đại \qty{10.4}{mA} của mạch vừa với đầu ra của vi điều khiển. Dòng nạp ở @ex:lpl-rc-charge, nhiều nhất \qty{0.4}{mA}, cũng vậy. Cây gậy ở @ex:lpl-unstable là chất điểm lí tưởng trên thanh nhẹ.
 
 ## Các sách khác
 
