@@ -45,7 +45,7 @@ For helium the fraction is $\qty{0.0078}{u} / \qty{12.0078}{u} = 6.5 \times 10^{
 
 The second is the power. The star grows brighter as it ages. In the model it shines with $28\,000\,L_\odot$ while it burns hydrogen, $41\,000\,L_\odot$ while it burns helium and about $85\,000\,L_\odot$ after that [@woosley2002]. The third, from carbon burning on, is the neutrino. The core is so hot that it makes pairs of neutrinos, which leave the star at once and carry energy away. This loss grows about as the ninth power of the temperature, and it hurries each later stage [@woosley2002].
 
-All this happens in the core, and the outer layers hardly notice. In the model the luminosity stays near $85\,000\,L_\odot$ and the radius near $800\,R_\odot$ from the start of carbon burning to the collapse, about two thousand years [@woosley2002]. So from its light alone we could not tell whether Betelgeuse has two thousand years left or a week. Its pulsations tell more. Models of them say that it still burns helium in its core, with more than 100\,000 years left [@joyce2020]. Its dimming of 2020 told us about its dust, not about its core.
+All this happens in the core, and the outer layers hardly notice. In the model the luminosity stays near $85\,000\,L_\odot$ and the radius near $800\,R_\odot$ from the start of carbon burning to the collapse, about two thousand years [@woosley2002]. So its light by itself could not tell us whether Betelgeuse has two thousand years left or a week. Its pulsations tell more. Models of them say that it still burns helium in its core, with more than 100\,000 years left [@joyce2020]. Its dimming of 2020 told us about its dust, not about its core.
 
 ## The onion
 
