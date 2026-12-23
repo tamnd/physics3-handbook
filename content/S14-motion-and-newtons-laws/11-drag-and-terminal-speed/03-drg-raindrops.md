@@ -64,7 +64,7 @@ Check: Gunn and Kinzer measured \qty{6.49}{m/s} for drops \qty{2.0}{mm} across [
 In 1949 Ross Gunn and Gilbert Kinzer let single drops of water fall through still air and timed them [@gunn1949]. They measured drops from \qty{0.1}{mm} to \qty{5.8}{mm} across, with an uncertainty below 0.7 percent. @fig:drg-raindrops plots their terminal speeds with the model of a ball.
 
 ::: figure fig:drg-raindrops {fig=s14-11-raindrops width=1}
-The terminal speed of raindrops against their diameter: the measurements of Gunn and Kinzer [@gunn1949], whose error bars are smaller than the dots, and the model of a ball with $F_D = b v^2$. Look at where the points leave the curve, at the small drops and at the large drops.
+The terminal speed of raindrops against their diameter: the measurements of Gunn and Kinzer [@gunn1949] and the model of a ball with $F_D = b v^2$. The error bars of the measurements are smaller than the dots. Look at where the points leave the curve, at the small drops and at the large drops.
 :::
 
 Where does the model of a ball work, and where does it fail? It fits the drops from about \qty{2}{mm} to \qty{3}{mm} across within a few percent. Large drops fall more slowly than the model says. A large drop flattens into the shape of a bun, which has a larger cross-section than a ball of the same water. So the drag factor grows faster than the model says, and the terminal speed levels off near \qty{9}{m/s}. Drops of more than about \qty{6}{mm} break up in their fall.
