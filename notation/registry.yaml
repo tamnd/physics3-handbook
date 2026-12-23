@@ -1032,6 +1032,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the wavelength
       - scope: E1/13-em-waves
         meaning: the wavelength
       - scope: M2/06-wave-equation
@@ -1756,6 +1759,9 @@ symbols:
         meaning: the pressure of the air, in pascals
       - scope: E1/13-em-waves
         meaning: the momentum that a wave carries
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the power per unit volume
       - scope: F3/05-gradient
         meaning: the pressure
       # Q1 chapter 2, Energy and momentum of light and fast particles
@@ -2340,6 +2346,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the area of the surface of a body
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the mass number, the number of nucleons'
@@ -2489,6 +2498,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the electric field of the waves
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the elongation of the Moon from the Sun
@@ -2746,6 +2758,9 @@ symbols:
       # A1 chapter 6, section 06 (part D)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle of a direction from the axis of a camera
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the radius of the runny core of an egg
       - scope: F3/01-vectors-complex
         meaning: the length of a vector
       # F3 chapter 4, Multiple integrals
@@ -2937,6 +2952,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the heat transfer coefficient
       - scope: E1/07-magnetic-field
         meaning: the thickness of a strip
       - scope: F3/02-series
@@ -3016,6 +3034,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the distance between two hot spots next to each other
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the length of a simple pendulum, pivot to centre of mass'
@@ -3992,6 +4013,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the frequency of the waves
       - scope: F3/06-divergence-curl
         meaning: twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$
       # F3 chapter 14, Fourier series
@@ -4520,6 +4544,9 @@ symbols:
     meaning: the time constant of the fall of a still bicycle
     volume: B1
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the temperature of the fluid away from the food
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a fluid away from a surface
@@ -4641,6 +4668,20 @@ symbols:
   - latex: 'c_{p,\mathrm{w}}'
     macro: 'c_{p,\mathrm{w}}'
     meaning: the specific heat capacity of water
+    volume: B1
+  - latex: '\mathrm{Bi}'
+    macro: '\mathrm{Bi}'
+    meaning: the Biot number, hR/k
+    concept: biot-number
+    volume: B1
+  - latex: '\varepsilon'''
+    macro: '\varepsilon'''
+    meaning: the real part of the relative permittivity
+    volume: B1
+  - latex: '\varepsilon'''''
+    macro: '\varepsilon'''''
+    meaning: the loss part of the relative permittivity
+    concept: dielectric-heating
     volume: B1
   - latex: 'c_{p,\mathrm{d}}'
     macro: 'c_{p,\mathrm{d}}'
