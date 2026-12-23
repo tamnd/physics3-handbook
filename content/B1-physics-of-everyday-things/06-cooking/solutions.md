@@ -113,7 +113,7 @@ title: Solutions
 
 (b) Half the thickness needs a quarter of the time: $\qty{764}{s}/4 = \qty{191}{s}$.
 
-(c) The centre reaches the same $\theta_\mathrm{c} = 5/55 = 0.09$ as in @ex:cok-steak, well below 0.9, so the first term is enough.
+(c) The centre reaches the same $\theta_\mathrm{c} = 5/55 = 0.09$ as in @ex:cok-steak, well below 0.8, so the first term is enough.
 :::
 
 ::: answer exr:cok-frying
@@ -199,7 +199,7 @@ title: Solutions
 
 (b) $\mathrm{Bi} = \qty{1500}{W/(m^2 K)} \times \qty{0.030}{m}/\qty{0.6}{W/(m K)} = 75$.
 
-(c) The model of @sec:cok-egg holds the surface at the temperature of the fluid, so it needs a large $\mathrm{Bi}$. It holds in boiling water. In the oven $\mathrm{Bi}$ is near 1: the surface and the inside resist the flow about equally, and neither the model of @sec:cok-egg nor the lumped model of @eq:cok-lumped-tau is enough alone.
+(c) The model of @sec:cok-egg holds the surface at the temperature of the fluid, so it needs a large $\mathrm{Bi}$. It holds in boiling water. In the oven $\mathrm{Bi}$ is near 1: the surface and the inside resist the flow about equally, and neither the model of @sec:cok-egg nor the lumped model of @eq:cok-lumped-tau is enough by itself.
 :::
 
 ::: answer exr:cok-grape
@@ -256,7 +256,7 @@ $$ \frac{\tau_\mathrm{l}}{\tau_\mathrm{d}} = \frac{kR}{3hD} \times \frac{\pi^2 D
 
 (b) The food takes up $0.70 \times \qty{800}{W} = \qty{560}{W}$, so $t = \qty{1.025e5}{J}/\qty{560}{W} = \qty{183}{s}$.
 
-(c) The heating is uneven across the plate, with hot spots and a cold middle, and stirring mixes the hot parts with the cold ones. The waves heat only a layer a few centimetres deep, and in the minute of standing conduction carries heat from that layer to the centre.
+(c) The heating is uneven across the plate, with hot spots and a cold middle, and stirring mixes the hot parts with the cold ones. The waves heat only a layer a few centimetres thick, and in the minute of standing conduction carries heat from that layer to the centre.
 :::
 
 ::: answer exr:cok-defrost

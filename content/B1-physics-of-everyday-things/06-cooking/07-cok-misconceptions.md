@@ -17,7 +17,7 @@ Cooks learn their times from recipes and from habit, and some ideas about heat c
 :::
 
 ::: misconception mis:cok-inside-out (Microwaves cook food from the inside out)
-"A microwave oven heats the middle of the food first." The waves lose their power as they go into wet food. In water at $\qty{23}{°C}$ the power falls to $1/e$ within $\qty{19}{mm}$ [@gezahegn2021]. So the waves heat an outer layer about $\qty{2}{cm}$ thick, and the middle of a large piece warms by conduction (@sec:cok-microwave). The idea has a grain of truth: the surface loses heat to the cool air of the oven, and water evaporates from it. So the place just under the surface can be hotter than the surface itself.
+"A microwave oven heats the middle of the food first." The waves lose their power as they go into wet food. In water at $\qty{23}{°C}$ the power falls to $1/e$ within $\qty{19}{mm}$ [@gezahegn2021]. So the waves heat an outer layer about $\qty{2}{cm}$ thick, and the middle of a large piece warms by conduction (@sec:cok-microwave). The idea has a grain of truth: the surface loses heat to the cool air of the oven, and water evaporates from it. So the place a little under the surface can be hotter than the surface itself.
 :::
 
 ::: misconception mis:cok-radiation (Microwaves make food radioactive)

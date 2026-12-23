@@ -8,12 +8,12 @@ You can hold your hand in an oven at $\qty{180}{°C}$ for a moment, but not in a
 
 A fluid brings heat to a surface by convection. Warm fluid flows past, and a thin layer next to the surface conducts the heat in. The flux grows with the difference of temperature between the fluid and the surface,
 $$ q = h\,(T_\mathrm{f} - T_\mathrm{s}) , $$ {#eq:cok-surface-flux}
-where $T_\mathrm{f}$ is the temperature of the fluid away from the food and $T_\mathrm{s}$ that of the surface. The *heat transfer coefficient* $h$ has the unit $\unit{W/(m^2 K)}$. It is not a property of a material. It depends on the fluid, on how fast it moves, and on whether it boils or condenses. For a body that cools in the air of a room, @eq:cok-surface-flux is Newton's law of cooling of F3 (@eq:fod-cooling), written for each square metre of the surface.
+where $T_\mathrm{f}$ is the temperature of the fluid away from the food and $T_\mathrm{s}$ that of the surface. The *heat transfer coefficient* $h$ has the unit $\unit{W/(m^2 K)}$. It is not a property of a material. It depends on the fluid, on how fast it moves, and on whether it boils or condenses. For a body cooling in room air, @eq:cok-surface-flux is Newton's law of cooling of F3 (@eq:fod-cooling) for each square metre of surface.
 
 Bergman and his colleagues give typical ranges [@bergman2011]. A gas that moves by itself gives 2 to $\qty{25}{W/(m^2 K)}$, and a liquid 50 to 1000. A fan or a pump raises these to 25 to 250 for a gas and 100 to 20000 for a liquid. Boiling and condensing give 2500 to 100000. @fig:cok-h shows the values that we use in the kitchen, which are model values inside these ranges. The value for still air comes from the body of @sec:bdy-keeping-warm. There convection and radiation together gave $\qty{7.9}{W/(m^2 K)}$.
 
 ::: figure fig:cok-h {fig=b1-06-h width=0.8}
-The heat transfer coefficient $h$ in the kitchen, on a logarithmic axis. The values are model values inside the typical ranges of Bergman and his colleagues [@bergman2011]: still air 8, the air and walls of an oven 20, a fan oven 40, frying oil 400, boiling water 1500 and condensing steam 10000, in $\unit{W/(m^2 K)}$. The values for air include the radiation.
+The heat transfer coefficient $h$ in the kitchen, on a logarithmic axis. The values are model values inside the typical ranges of Bergman and his colleagues [@bergman2011]. They are still air 8, the air and walls of an oven 20, a fan oven 40, frying oil 400, boiling water 1500 and condensing steam 10000, in $\unit{W/(m^2 K)}$. The values for air include the radiation.
 :::
 
 ::: example ex:cok-hand (A hand in the oven and in the pot)
@@ -43,7 +43,7 @@ $$ \tau = \frac{mc}{hA} , $$ {#eq:cok-lumped-tau}
 and for a sphere, with $m/A = \rho R/3$, $\tau = \rho c R/(3h)$. @fig:cok-biot shows the temperature at the centre and at the surface for a small and a large Biot number.
 
 ::: figure fig:cok-biot {fig=b1-06-biot width=1}
-The temperature at the centre (solid) and at the surface (dashed) of a sphere put into a fluid, against $Dt/R^2$, from the series for a sphere with the flux of @eq:cok-surface-flux at its surface. The quantity $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ is the part of the step still to come. (a) $\mathrm{Bi} = 0.1$: the centre and the surface fall together, close to Newton's law (dotted). (b) $\mathrm{Bi} = 10$: the surface reaches the fluid at once, and the centre lags. Mind the different time axes.
+The temperature at the centre (solid) and at the surface (dashed) of a sphere put into a fluid, against $Dt/R^2$. The curves come from the series for a sphere with the flux of @eq:cok-surface-flux at its surface. The quantity $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ is the part of the step still to come. (a) $\mathrm{Bi} = 0.1$: the centre and the surface fall together, close to Newton's law (dotted). (b) $\mathrm{Bi} = 10$: the surface reaches the fluid at once, and the centre lags. Mind the different time axes.
 :::
 
 ::: example ex:cok-pea (A pea in the pot and on the plate)
@@ -83,7 +83,7 @@ A boiled potato is soft all through, and a fried one has a crust. Water cannot h
 That heat boils the water at the surface of the food, and the steam leaves as the bubbles you see in the oil. To boil water at $\qty{100}{°C}$ takes $L_\mathrm{v} = \qty{2.26}{MJ/kg}$ [@lemmon2026]. If the whole flux went into steam, the food would lose $\qty{3.2e4}{W/m^2}/\qty{2.26e6}{J/kg} = \qty{0.0142}{kg/(m^2 s)}$ of water. A potato holds 79 percent water, $\qty{790}{kg}$ in each cubic metre. So a dry layer would grow inward at most at $\qty{0.0142}{kg/(m^2 s)}/\qty{790}{kg/m^3} = \qty{1.8e-5}{m/s}$, about $\qty{1.1}{mm}$ a minute. Real crusts grow more slowly. Part of the flux conducts inward, and the dry crust is full of pores, so it conducts poorly (@fig:cok-crust).
 
 ::: figure fig:cok-crust {fig=b1-06-crust width=0.85}
-A slice through the surface of a potato in hot oil, not to scale. From the left: the oil at $\qty{180}{°C}$ with bubbles of steam, the dry crust above $\qty{100}{°C}$, the front where the water boils at $\qty{100}{°C}$, and the moist inside below $\qty{100}{°C}$. The line shows the temperature across the slice.
+A slice through the surface of a potato in hot oil, not to scale. From the left come the oil at $\qty{180}{°C}$ with bubbles of steam and the dry crust above $\qty{100}{°C}$. Then come the front where the water boils at $\qty{100}{°C}$ and the moist inside below $\qty{100}{°C}$. The line shows the temperature across the slice.
 :::
 
 Once a layer is dry, it no longer holds the temperature at $\qty{100}{°C}$, so it heats further and browns. A crust needs a dry surface, and a dry surface needs more heat than conduction can carry inward. Boiling water cannot do this, and hot oil, a hot pan or the grill of an oven can.

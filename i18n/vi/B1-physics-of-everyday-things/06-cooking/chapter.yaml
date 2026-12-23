@@ -6,6 +6,6 @@ sims: []
 data: [water-properties, usda-roasting]
 sources: [bergman2011, lemmon2026, wagner2002, usda2019sr, usda2019turkey, vega2011, ussa1976, fourier1822, vollmer2004, gezahegn2021, purcell2013]
 source: content/B1-physics-of-everyday-things/06-cooking/chapter.yaml
-source_hash: "190e029c"
+source_hash: "3f32933f"
 translator: agent
 reviewed_by: ""

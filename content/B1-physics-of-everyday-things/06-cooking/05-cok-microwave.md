@@ -37,7 +37,7 @@ A water molecule is an electric dipole, with a positive end and a negative end. 
 $$ p = \omega\varepsilon_0\varepsilon''E^2 , $$ {#eq:cok-dielectric}
 where $E$ is the root mean square of the field in the food and $\varepsilon_0$ is the vacuum permittivity [@vollmer2004]. The number $\varepsilon''$ is the loss part of the relative permittivity, and it measures the lag. The other part, $\varepsilon'$, is the usual relative permittivity, which slows the wave in the food. For water at $\qty{23}{°C}$ and $\qty{2450}{MHz}$, Gezahegn and his colleagues measured $\varepsilon' = 78.0$ and $\varepsilon'' = 9.3$ [@gezahegn2021].
 
-In ice the molecules are held in a crystal and can hardly turn. At $\qty{2.45}{GHz}$ its $\varepsilon''$ is three to four orders of magnitude below that of liquid water [@vollmer2004]. This is why an oven defrosts in short bursts. The parts that have melted take up the waves, and in the pauses their heat melts the ice next to them. Salt adds a second way to take up the waves: its ions move back and forth in the field and collide, so salty food heats faster than pure water [@vollmer2004].
+In ice the molecules are held in a crystal and can hardly turn. At $\qty{2.45}{GHz}$ its $\varepsilon''$ is three to four orders of magnitude below that of liquid water [@vollmer2004]. This is why an oven defrosts in short bursts. The parts that have melted take up the waves, and in the pauses their heat melts the ice next to them. Salt adds a second way to take up the waves. Its ions move back and forth in the field and collide, so salty food heats faster than pure water [@vollmer2004].
 
 ::: example ex:cok-mug-water (A mug of water in the oven)
 A mug holds $\qty{0.25}{kg}$ of water at $\qty{23}{°C}$. The water takes up $\qty{700}{W}$, a model value, for $\qty{60}{s}$. How much does it warm, and what field heats it?
@@ -51,9 +51,9 @@ so $E = \qty{1490}{V/m}$.
 *Check.* A field of $\qty{1.5}{kV/m}$ is far below the $\qty{3e6}{V/m}$ at which dry air breaks down and sparks [@purcell2013]. The water warms by $\qty{0.67}{K}$ each second, and in two minutes it would boil.
 :::
 
-## How deep the waves reach
+## How far the waves reach
 
-The waves lose power as they go into water. In water at $\qty{23}{°C}$ the power falls to $1/e$ of its value at the surface within $\qty{19}{mm}$, and at $\qty{120}{°C}$ within $\qty{118}{mm}$ [@gezahegn2021]. Near $\qty{20}{GHz}$, where $\varepsilon''$ of water is largest, the waves would heat only a thin skin of the food [@vollmer2004]. At $\qty{2.45}{GHz}$ they heat a layer a few centimetres deep.
+The waves lose power as they go into water. In water at $\qty{23}{°C}$ the power falls to $1/e$ of its value at the surface within $\qty{19}{mm}$, and at $\qty{120}{°C}$ within $\qty{118}{mm}$ [@gezahegn2021]. Near $\qty{20}{GHz}$, where $\varepsilon''$ of water is largest, the waves would heat only a thin skin of the food [@vollmer2004]. At $\qty{2.45}{GHz}$ they heat a layer a few centimetres thick.
 
 Food thicker than this layer warms at its centre by conduction. By @eq:cok-diffusion-time a layer of $\qty{2}{cm}$ of food takes $(\qty{0.02}{m})^2/(\qty{1.4e-7}{m^2/s}) = \qty{2860}{s}$, about 48 minutes, to even out. This is why recipes for the microwave oven ask for a few minutes of standing time. The surface does not brown either. It stays wet and near $\qty{100}{°C}$, and only a grill can dry it into a crust (@sec:cok-surface).
 

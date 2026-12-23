@@ -35,7 +35,7 @@ Work with an adult in the kitchen. Boiling water burns, so lower the eggs with t
 What the lab measures, not to scale. (a) An egg cut in half after a short boil: a set rim of white around a runny core of width $2a$. (b) A bar of chocolate after a short heat with the turntable out: soft spots a distance $\ell$ apart.
 :::
 
-*Analysis, part 1.* Find the radius $R$ of each egg from its mass, as in @sec:cok-egg, with the density of water. The edge of the runny core is where the egg has just reached $\qty{63}{°C}$. With $T_0 = \qty{4}{°C}$ and $T_\mathrm{w} = \qty{100}{°C}$ this is $\theta = 37/96 = 0.385$. @eq:cok-sphere-series then gives the ratio $a/R$ as a function of one number, $Dt/R^2$:
+*Analysis, part 1.* Find the radius $R$ of each egg from its mass, as in @sec:cok-egg, with the density of water. The edge of the runny core is where the egg is at $\qty{63}{°C}$ when it leaves the pot. With $T_0 = \qty{4}{°C}$ and $T_\mathrm{w} = \qty{100}{°C}$ this is $\theta = 37/96 = 0.385$. @eq:cok-sphere-series then gives the ratio $a/R$ as a function of one number, $Dt/R^2$:
 
 | $Dt/R^2$ | 0.04 | 0.05 | 0.06 | 0.07 | 0.08 | 0.09 | 0.10 | 0.11 | 0.12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

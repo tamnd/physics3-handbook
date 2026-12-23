@@ -23,7 +23,7 @@ After this chapter you can:
 - use the boiling point of water at a height to find how much longer an egg takes on a mountain;
 - find the heat flux from a fluid with the heat transfer coefficient, and use the Biot number to decide whether the surface or the inside sets the time;
 - explain the hot spots of a microwave oven with a standing wave, and find the power that the field puts into food;
-- find the diffusivity from the cooked radius of eggs and the speed of light from the melted spots on a bar of chocolate, with their uncertainties.
+- find the diffusivity from the runny core of eggs and the speed of light from the melted spots on a bar of chocolate, with their uncertainties.
 
 ## Are you ready?
 

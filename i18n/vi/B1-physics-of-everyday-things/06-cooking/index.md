@@ -1,7 +1,7 @@
 ---
 title: Nấu ăn
 source: content/B1-physics-of-everyday-things/06-cooking/index.md
-source_hash: "a7e13b24"
+source_hash: "3cc9db0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy lấy một quả trứng từ tủ lạnh thả vào nước sôi và vớ
 
 Vậy câu hỏi của chương này là câu hỏi về kích thước. Nếu luộc một quả trứng nhỏ mất năm phút, thì quả trứng rộng gấp đôi cần bao lâu? Phần lớn mọi người đoán mười phút. Đáp án gần hai mươi phút hơn, và lí do cũng giống như vậy với miếng bít tết, tảng thịt quay hay con gà tây. Nhiệt đi vào thức ăn bằng sự dẫn nhiệt, từng bước nhỏ một. Thời gian cần thiết tăng theo bình phương của khoảng cách.
 
-Trước hết ta mô tả dòng nhiệt qua chảo và vào thức ăn bằng độ dẫn nhiệt. Ta cũng tìm xem thức ăn cần bao nhiêu năng lượng để nóng lên. Sau đó ta viết cân bằng năng lượng của một tấm mỏng và thu được phương trình truyền nhiệt. Từ phương trình này có thời gian khuếch tán $L^2/D$ và định luật bình phương, mà ta kiểm tra bằng thời gian quay gà tây. Tiếp theo ta coi quả trứng là hình cầu và tìm thời gian để tâm của nó đông lại, ở mực nước biển và trên núi. Phần B của chương bàn về bề mặt thức ăn, lò vi sóng và một bài thực hành với trứng và sô cô la.
+Trước hết ta mô tả dòng nhiệt qua chảo và vào thức ăn bằng độ dẫn nhiệt. Ta cũng tìm xem thức ăn cần bao nhiêu năng lượng để nóng lên. Sau đó ta viết cân bằng năng lượng của một tấm mỏng và thu được phương trình truyền nhiệt. Từ phương trình này có thời gian khuếch tán $L^2/D$ và định luật bình phương, mà ta kiểm tra bằng thời gian quay gà tây. Tiếp theo ta coi quả trứng là hình cầu và tìm thời gian để tâm của nó đông lại, ở mực nước biển và trên núi. Sau đó nhiệt phải vượt qua bề mặt từ không khí, nước hay dầu, và số Biot cho biết bề mặt hay bên trong quyết định thời gian. Lò vi sóng làm nóng chính nước trong thức ăn, ở những chỗ nóng do một sóng dừng tạo ra. Một bài thực hành với trứng và một thanh sô cô la đo hệ số khuếch tán và tốc độ ánh sáng.
 
 ## Mục tiêu
 
@@ -24,7 +24,10 @@ Sau chương này bạn có thể:
 - rút ra phương trình truyền nhiệt từ cân bằng năng lượng của một tấm, và gộp $k$, $\rho$ và $c_p$ thành hệ số khuếch tán nhiệt;
 - giải thích, từ đơn vị và từ phép đổi tỉ lệ, vì sao thời gian nấu tăng theo bình phương của kích thước;
 - tính thời gian để tâm quả trứng chín từ số hạng đầu của chuỗi cho hình cầu, và nêu các điều kiện của cách tính này;
-- dùng nhiệt độ sôi của nước ở một độ cao để tìm xem luộc trứng trên núi lâu hơn bao nhiêu.
+- dùng nhiệt độ sôi của nước ở một độ cao để tìm xem luộc trứng trên núi lâu hơn bao nhiêu;
+- tìm thông lượng nhiệt từ chất lưu bằng hệ số truyền nhiệt, và dùng số Biot để biết bề mặt hay bên trong quyết định thời gian;
+- giải thích các chỗ nóng của lò vi sóng bằng sóng dừng, và tìm công suất mà trường đưa vào thức ăn;
+- tìm hệ số khuếch tán từ lõi còn lỏng của trứng và tốc độ ánh sáng từ các chỗ chảy trên một thanh sô cô la, cùng với độ bất định của chúng.
 
 ## Bạn đã sẵn sàng chưa?
 
