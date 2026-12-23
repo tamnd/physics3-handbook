@@ -139,6 +139,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the yearly number of earthquakes of magnitude M or more'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the neutron number, the number of nuclei, or a number of counts'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -221,6 +224,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal conductivity
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of decays or counts in one interval'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -504,6 +510,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the distance from the centre of the egg
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the radius of a track in a magnetic field'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -673,6 +682,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the moment of inertia of the front wheel about its axle
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the intensity of a beam of gamma rays, or the current of the thoron chamber'
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -955,6 +967,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the number of points of the data'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of throws of the dice game, or the number of nuclei watched'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1104,6 +1119,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the wavelength of a wave on water'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the decay constant'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1512,6 +1530,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the time constant of the cooling of a body
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mean life'
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1568,6 +1589,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the factor of the length of a tube from one level to the next'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the photon of a gamma ray'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1661,6 +1685,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard deviation of the residuals'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the scatter of points about a fitted line'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1729,6 +1756,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the compressibility factor of a gas
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the charge number, the number of protons'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -1761,6 +1791,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the intensity at the centre of the image of a star
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the intensity before the absorber, or the current at $t = 0$'
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -1824,6 +1857,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the parameter of the hyperbola, $2b^2/d$, or the power in the angle law $N \propto 1/\sin^p(\theta/2)$'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the momentum of a particle, or the probability that one nucleus decays in $\Delta t$'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -2094,6 +2130,9 @@ symbols:
         meaning: the frequency of light
       - scope: F1
         meaning: the kinematic viscosity of a fluid, its viscosity over its density
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the neutrino'
   - latex: '\mathrm{Ma}'
     macro: '\mathrm{Ma}'
     meaning: 'the Mach number'
@@ -2443,6 +2482,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the area that the heat crosses
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass number, or the activity'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2625,6 +2667,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the proper motion of a star
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the attenuation coefficient, or the mean number of counts in one interval'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -3918,6 +3963,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the first quantity of a power law'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the thickness of an absorber'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4829,6 +4877,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the binding energy of a nucleus'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the magnetic field'
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -4877,6 +4928,9 @@ symbols:
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the weighted sum of the squared residuals of a weighted mean'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the sum of $(O_k - E_k)^2/E_k$ over the classes of a table of counts'
   # Q1 Modern Physics, chapter 3
   - latex: '\alpha_\nu'
     macro: '\alpha_\nu'
@@ -5118,6 +5172,32 @@ symbols:
     local:
       - scope: S14
         meaning: the part of the weight across the slope, into it
+  # Q1 Modern Physics, chapter 7
+  - latex: '\bar{\nu}'
+    macro: '\bar{\nu}'
+    meaning: 'the antineutrino'
+    volume: Q1
+  - latex: 'N(t)'
+    macro: 'N(t)'
+    meaning: 'the number of nuclei left at the time $t$'
+    volume: Q1
+  - latex: 'N_0'
+    macro: 'N_0'
+    meaning: 'the number of nuclei at $t = 0$'
+    volume: Q1
+  - latex: 't_{1/2}'
+    macro: 't_{1/2}'
+    meaning: 'the half-life'
+    concept: half-life
+    volume: Q1
+  - latex: 'O_k'
+    macro: 'O_k'
+    meaning: 'the observed number of intervals in the class $k$'
+    volume: Q1
+  - latex: 'E_k'
+    macro: 'E_k'
+    meaning: 'the expected number of intervals in the class $k$'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
