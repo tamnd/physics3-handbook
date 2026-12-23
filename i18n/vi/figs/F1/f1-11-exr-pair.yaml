@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-11-exr-pair.py in Vietnamese.
+'$r$ (nm)': '$r$ (nm)'
+'$E$ (eV)': '$E$ (eV)'
+'A graph of the energy in electronvolts, from minus 2.5 to 2 up, against the distance r in nanometres, from 0.15 to 0.6 across. A curve in the accent comes down steeply from the top near 0.19 nm, reaches its lowest point, minus 2 eV at 0.25 nm, and rises slowly toward zero at large r. A dashed parabola touches the bottom of the curve and rises on both sides, close to the curve only near 0.25 nm.': 'Đồ thị của năng lượng tính bằng electronvôn, từ âm 2,5 đến 2 theo chiều dọc, theo khoảng cách r tính bằng nanômét, từ 0,15 đến 0,6 theo chiều ngang. Một đường màu nhấn đi xuống dốc từ đỉnh gần 0,19 nm, đạt điểm thấp nhất, âm 2 eV tại 0,25 nm, rồi đi lên chậm về phía không khi r lớn. Một parabol nét đứt chạm đáy của đường cong và đi lên ở cả hai bên, chỉ gần đường cong ở gần 0,25 nm.'
