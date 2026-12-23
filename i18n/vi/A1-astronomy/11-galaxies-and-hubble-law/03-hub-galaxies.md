@@ -1,7 +1,7 @@
 ---
 title: Vườn bách thú thiên hà
 source: content/A1-astronomy/11-galaxies-and-hubble-law/03-hub-galaxies.md
-source_hash: "34922c03"
+source_hash: "4a9a811f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các lớp thiên hà của Hubble vẽ thành một chiếc âm thoa [@hubble19
 
 **Thiên hà elip** là thiên hà có hình dạng tròn hoặc bầu dục, mịn, không có đĩa và không có cánh tay. Hubble đặt tên mỗi thiên hà theo hình dạng trên bầu trời, bằng chữ E và một chữ số. Chữ số bằng mười lần độ dẹt, nên một ảnh có trục dài $a$ và trục ngắn $b$ thuộc lớp
 $$ n = 10 \, \frac{a - b}{a} , $$ {#eq:hub-ellipticity}
-làm tròn đến số nguyên. Ảnh tròn là E0, và ảnh dẹt nhất mà Hubble tìm thấy là E7 [@hubble1926, p. 325]. Lớp chỉ cho hình dạng mà ta thấy. Một thiên hà dẹt nhìn chính diện trông tròn, nên khó biết hình dạng thật của từng thiên hà elip [@hubble1926, p. 325].
+làm tròn đến số nguyên. Ảnh tròn là E0, và ảnh dẹt nhất mà Hubble tìm thấy là E7 [@hubble1926, p. 325]. Vậy thiên hà E0 có phải là quả cầu thật không? Không hẳn, vì lớp chỉ cho hình dạng mà ta thấy. Một thiên hà dẹt nhìn chính diện trông tròn, nên khó biết hình dạng thật của từng thiên hà elip [@hubble1926, p. 325].
 
 **Thiên hà xoắn ốc** là thiên hà có một đĩa sao, khí và bụi đang quay, với các cánh tay cuộn ra từ một chỗ phình sáng. Hubble phân loại các thiên hà xoắn ốc theo ba đặc điểm [@hubble1926, p. 325]. Đó là cỡ của chỗ phình, mức độ các cánh tay duỗi ra, và mức độ chúng vỡ thành các nút sao. Ở thiên hà Sa, chỗ phình lớn và các cánh tay mờ, cuộn chặt. Ở thiên hà Sc, chỗ phình nhỏ và các cánh tay lỏng [@fraknoi2022, Section 26.2]. Ở chừng 20 phần trăm thiên hà xoắn ốc, một thanh sáng vắt ngang tâm, và các cánh tay mọc ra từ hai đầu thanh. Đó là các thiên hà xoắn ốc có thanh, từ SBa đến SBc [@hubble1926, p. 327].
 

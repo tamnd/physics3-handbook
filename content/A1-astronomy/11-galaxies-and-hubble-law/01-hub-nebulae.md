@@ -22,7 +22,7 @@ Curtis held to a small Galaxy, about $\qty{10}{kpc}$ across, with the Sun $\qty{
 The two pictures of the Galaxy at the debate of 1920, edge on and to one scale [@trimble1995, p. 1139]. Left, Shapley: a Galaxy at least $\qty{60}{kpc}$ across, with the Sun $\qty{20}{kpc}$ from the centre of the globular clusters. The spirals are small clouds near it. Right, Curtis: a Galaxy $\qty{10}{kpc}$ across, with the Sun $\qty{3}{kpc}$ from the centre, and the spirals as other galaxies like it, far away. The spirals on the right are drawn smaller and nearer than to scale. The thickness of the discs and the dots of the clusters are a sketch.
 :::
 
-The two men disagreed on at least 14 points [@trimble1995, p. 1140]. Each was right on some and wrong on others. Shapley came nearer the truth on the size of the Galaxy, and Curtis on the nature of the spirals [@trimble1995, p. 1133]. Neither had a sure way to measure the distance of a spiral, so the talks could not end the question.
+The two men disagreed on at least 14 points [@trimble1995, p. 1140]. Each was right on some and wrong on others. Shapley came nearer the truth on the size of the Galaxy, and Curtis on the nature of the spirals [@trimble1995, p. 1133]. So who won? Nobody did in 1920, because neither man had a sure way to measure the distance of a spiral.
 
 ## Novae and a rotation that was not there
 

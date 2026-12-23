@@ -14,7 +14,7 @@ Hubble's classes of galaxies drawn as a tuning fork [@hubble1926; @fraknoi2022, 
 
 An **elliptical galaxy** is a galaxy with a smooth, round or oval shape, with no disc and no arms. Hubble named each one by its shape on the sky, with the letter E and one figure. The figure is ten times the ellipticity, so an image with long axis $a$ and short axis $b$ has the class
 $$ n = 10 \, \frac{a - b}{a} , $$ {#eq:hub-ellipticity}
-rounded to a whole number. A round image is E0, and the flattest that Hubble found was E7 [@hubble1926, p. 325]. The class gives only the shape we see. A flat galaxy seen face on looks round, so the true shape of a single elliptical is hard to know [@hubble1926, p. 325].
+rounded to a whole number. A round image is E0, and the flattest that Hubble found was E7 [@hubble1926, p. 325]. Is an E0 galaxy then a true ball? Not always, since the class gives only the shape we see. A flat galaxy seen face on looks round, so the true shape of a single elliptical is hard to know [@hubble1926, p. 325].
 
 A **spiral galaxy** is a galaxy with a turning disc of stars, gas and dust, and arms that wind out from a bright bulge. Hubble sorted the spirals by three features [@hubble1926, p. 325]. They are the size of the bulge, how far the arms are unwound, and how far they break up into knots of stars. In an Sa galaxy the bulge is large and the arms are faint and tightly wound. In an Sc galaxy the bulge is small and the arms are loose [@fraknoi2022, Section 26.2]. In about 20 percent of spirals a bar of light crosses the centre, and the arms spring from its ends. These are the barred spirals, SBa to SBc [@hubble1926, p. 327].
 

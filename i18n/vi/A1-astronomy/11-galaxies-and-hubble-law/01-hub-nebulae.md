@@ -1,7 +1,7 @@
 ---
 title: Những vũ trụ đảo
 source: content/A1-astronomy/11-galaxies-and-hubble-law/01-hub-nebulae.md
-source_hash: "7543db9c"
+source_hash: "91ff91df"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Curtis giữ quan điểm về một Ngân Hà nhỏ, rộng chừng $\qty{10}{k
 Hai bức tranh về Ngân Hà trong cuộc tranh luận năm 1920, nhìn từ cạnh và theo cùng một tỉ lệ [@trimble1995, p. 1139]. Bên trái, Shapley: Ngân Hà rộng ít nhất $\qty{60}{kpc}$, với Mặt Trời cách tâm của các cụm sao cầu $\qty{20}{kpc}$. Các tinh vân xoắn ốc là những đám mây nhỏ ở gần. Bên phải, Curtis: Ngân Hà rộng $\qty{10}{kpc}$, với Mặt Trời cách tâm $\qty{3}{kpc}$, và các tinh vân xoắn ốc là những thiên hà khác giống nó, ở rất xa. Các tinh vân xoắn ốc bên phải được vẽ nhỏ hơn và gần hơn so với tỉ lệ thật. Độ dày của các đĩa và các chấm của cụm sao chỉ là phác họa.
 :::
 
-Hai người bất đồng ở ít nhất 14 điểm [@trimble1995, p. 1140]. Mỗi người đúng ở vài điểm và sai ở những điểm khác. Shapley gần sự thật hơn về kích thước Ngân Hà, còn Curtis gần hơn về bản chất các tinh vân xoắn ốc [@trimble1995, p. 1133]. Không ai có cách chắc chắn để đo khoảng cách đến một tinh vân xoắn ốc, nên hai bài nói không thể kết thúc câu hỏi.
+Hai người bất đồng ở ít nhất 14 điểm [@trimble1995, p. 1140]. Mỗi người đúng ở vài điểm và sai ở những điểm khác. Shapley gần sự thật hơn về kích thước Ngân Hà, còn Curtis gần hơn về bản chất các tinh vân xoắn ốc [@trimble1995, p. 1133]. Vậy ai thắng? Năm 1920 chưa ai thắng cả, vì không người nào có cách chắc chắn để đo khoảng cách đến một tinh vân xoắn ốc.
 
 ## Sao mới và một chuyển động quay không có thật
 
