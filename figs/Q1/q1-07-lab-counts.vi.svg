@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.16pt" height="143.33pt" viewBox="0 0 376.16 143.33">
 <!-- figure q1-07-lab-counts from figs/Q1/q1-07-lab-counts.py, function lab_counts; fig:dcy-lab-counts -->
-<metadata id="m3-figure">{"name": "q1-07-lab-counts", "source": "figs/Q1/q1-07-lab-counts.py", "function": "lab_counts", "labels": ["fig:dcy-lab-counts"], "sha256": "be78b8f4bc63bf11b8228014ab12ebf97b389547b9a9fc34a7d461960132df2d", "sidecar": "672808434f6e86e8f463ce588743c4256a70ef328cd1d2638551082213059e7e", "alt": "Two panels. Panel (a): dots of the counts in each interval of 10 seconds, from 0 to 15, against the time, from 0 to 45 minutes. A dashed vertical line at 30 minutes is labelled salt in. Up to 30 minutes the dots scatter between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with the mean 3.844 lie close to the tops of the bars."}</metadata>
+<metadata id="m3-figure">{"name": "q1-07-lab-counts", "source": "figs/Q1/q1-07-lab-counts.py", "function": "lab_counts", "labels": ["fig:dcy-lab-counts"], "sha256": "53cf26ba00a72cce0d1741f83a3477b9667e3abcbe0dd65bb7006d256072be87", "sidecar": "1b03fa11902ab982cadeb9ebf8bffe4a0dd1fda251dbde7ddfc09f01bd141461", "alt": "Two panels. Panel (a): dots of the counts in each interval of 10 seconds, from 0 to 15, against the time, from 0 to 45 minutes. A dashed vertical line at 30 minutes is labelled salt in. Up to 30 minutes the dots scatter between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with the mean 3.844 scatter about the tops of the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -511,15 +511,15 @@
 <use xlink:href="#glyph-1-3" x="21.223" y="9.637"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="117.041" y="29.361"/>
-<use xlink:href="#glyph-2-4" x="121.557" y="29.361"/>
-<use xlink:href="#glyph-2-5" x="125.635" y="29.361"/>
+<use xlink:href="#glyph-2-3" x="74.235" y="29.361"/>
+<use xlink:href="#glyph-2-4" x="78.751" y="29.361"/>
+<use xlink:href="#glyph-2-5" x="82.83" y="29.361"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="130.686" y="29.361"/>
-<use xlink:href="#glyph-2-6" x="137.737" y="29.361"/>
-<use xlink:href="#glyph-2-7" x="142.476" y="29.361"/>
-<use xlink:href="#glyph-2-1" x="146.974" y="29.361"/>
+<use xlink:href="#glyph-2-0" x="87.881" y="29.361"/>
+<use xlink:href="#glyph-2-6" x="94.931" y="29.361"/>
+<use xlink:href="#glyph-2-7" x="99.67" y="29.361"/>
+<use xlink:href="#glyph-2-1" x="104.168" y="29.361"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 71.39 89.02 L 55.99 89.02 C 55.44 89.02 55 89.47 55 90.02 L 55 97.64 C 55 98.19 55.44 98.63 55.99 98.63 L 71.39 98.63 C 71.95 98.63 72.39 98.19 72.39 97.64 L 72.39 90.02 C 72.39 89.47 71.95 89.02 71.39 89.02 Z M 71.39 89.02 "/>
 <g fill="#1f2328">
