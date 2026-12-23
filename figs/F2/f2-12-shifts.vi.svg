@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.88pt" height="170.69pt" viewBox="0 0 375.88 170.69">
 <!-- figure f2-12-shifts from figs/F2/f2-12-shifts.py, function shifts; fig:sys-shifts -->
-<metadata id="m3-figure">{"name": "f2-12-shifts", "source": "figs/F2/f2-12-shifts.py", "function": "shifts", "labels": ["fig:sys-shifts"], "sha256": "64145d281d2647f6ef04557137c9613487b6788d30ef2f658b71aaf02aecfe4a", "sidecar": "c17dca4563d1fffd1b345857f97d864568eef2d15c011e2afbeba71bbcc12221", "alt": "A histogram of 60 shifts z, in units of the older standard uncertainty, from minus 7 to plus 5, in cells of width 1, with counts from 0 to 25. A bell curve of a normal law is drawn over it, with its top near 24 at zero. The two cells next to zero hold 13 and 14 shifts, below the curve; the cells from minus 2 to minus 1 and from plus 1 to plus 2 hold 9 and 15, above it. Five shifts lie beyond 3 in size, where the curve is near zero: one in each of the cells starting at minus 7, minus 6 and minus 4, and two in the cell from plus 4 to plus 5. Labels name the shift of 1/alpha from 2006 to 2010 at minus 6.4 and that of R_inf from 2014 to 2018 at minus 5.4."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-shifts", "source": "figs/F2/f2-12-shifts.py", "function": "shifts", "labels": ["fig:sys-shifts"], "sha256": "89328da8efec7ed33872641dcb0c2b85d2530056ba0f4cc673a04501b10da0f5", "sidecar": "c17dca4563d1fffd1b345857f97d864568eef2d15c011e2afbeba71bbcc12221", "alt": "A histogram of 60 shifts z, in units of the older standard uncertainty, from minus 7 to plus 5, in cells of width 1, with counts from 0 to 25. A bell curve of a normal law is drawn over it, with its top near 24 at zero. The two cells next to zero hold 13 and 14 shifts, below the curve; the cells from minus 2 to minus 1 and from plus 1 to plus 2 hold 9 and 15, above it. Five shifts lie beyond 3 in size, where the curve is near zero: one in each of the cells starting at minus 7, minus 6 and minus 4, and two in the cell from plus 4 to plus 5. Labels name the shift of 1/alpha from 2006 to 2010 at minus 6.4 and that of R_inf from 2014 to 2018 at minus 5.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,8 +121,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.69 -42.49 L 19.67 -42.49 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.69 -13.75 L 19.67 -13.75 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 18.2 -157.41 L 93.43 -157.41 L 94.85 -157.38 L 101.94 -157.38 L 103.35 -157.35 L 106.22 -157.35 L 109.05 -157.3 L 110.47 -157.3 L 111.88 -157.27 L 113.3 -157.24 L 114.72 -157.21 L 116.14 -157.16 L 117.55 -157.1 L 118.97 -157.04 L 120.39 -156.98 L 121.83 -156.9 L 123.25 -156.82 L 126.08 -156.59 L 127.51 -156.45 L 128.92 -156.27 L 130.34 -156.11 L 131.76 -155.88 L 133.17 -155.63 L 134.59 -155.37 L 136.01 -155.03 L 137.43 -154.69 L 138.87 -154.26 L 140.29 -153.81 L 141.71 -153.3 L 143.12 -152.73 L 144.54 -152.08 L 145.96 -151.37 L 147.37 -150.58 L 148.79 -149.7 L 150.21 -148.71 L 151.63 -147.63 L 153.04 -146.47 L 154.46 -145.19 L 155.88 -143.78 L 157.32 -142.25 L 158.74 -140.6 L 160.16 -138.79 L 161.57 -136.86 L 163 -134.79 L 164.41 -132.55 L 165.83 -130.2 L 167.25 -127.67 L 168.66 -124.98 L 170.08 -122.15 L 171.5 -119.17 L 172.92 -116.02 L 174.36 -112.76 L 175.78 -109.33 L 177.2 -105.79 L 178.61 -102.11 L 180.03 -98.33 L 181.45 -94.45 L 182.86 -90.46 L 184.28 -86.4 L 185.7 -82.29 L 187.12 -78.15 L 189.95 -69.82 L 191.4 -65.68 L 192.82 -61.57 L 194.23 -57.55 L 195.65 -53.58 L 197.06 -49.75 L 198.49 -46.06 L 199.9 -42.52 L 201.32 -39.18 L 202.74 -36.03 L 204.15 -33.11 L 205.57 -30.45 L 206.99 -28.03 L 208.41 -25.91 L 209.85 -24.09 L 211.27 -22.59 L 212.69 -21.4 L 214.1 -20.55 L 215.52 -20.04 L 216.94 -19.87 L 218.36 -20.04 L 219.77 -20.55 L 221.19 -21.4 L 222.61 -22.59 L 224.02 -24.09 L 225.44 -25.91 L 226.89 -28.03 L 228.31 -30.45 L 229.72 -33.11 L 231.14 -36.03 L 232.56 -39.18 L 233.98 -42.52 L 235.39 -46.06 L 236.81 -49.75 L 238.23 -53.58 L 239.64 -57.55 L 241.06 -61.57 L 242.48 -65.68 L 243.92 -69.82 L 245.34 -73.99 L 246.76 -78.15 L 248.18 -82.29 L 249.59 -86.4 L 251.01 -90.46 L 252.43 -94.45 L 253.85 -98.33 L 255.26 -102.11 L 256.68 -105.79 L 258.1 -109.33 L 259.51 -112.76 L 260.93 -116.02 L 262.38 -119.17 L 263.8 -122.15 L 265.21 -124.98 L 266.63 -127.67 L 268.05 -130.2 L 269.47 -132.55 L 270.88 -134.79 L 272.3 -136.86 L 273.72 -138.79 L 275.13 -140.6 L 276.55 -142.25 L 277.97 -143.78 L 279.41 -145.19 L 280.83 -146.47 L 282.25 -147.63 L 283.67 -148.71 L 285.08 -149.7 L 286.5 -150.58 L 287.92 -151.37 L 289.34 -152.08 L 290.75 -152.73 L 292.17 -153.3 L 293.59 -153.81 L 295 -154.26 L 296.45 -154.69 L 297.87 -155.03 L 299.29 -155.37 L 300.7 -155.63 L 302.12 -155.88 L 303.54 -156.11 L 304.96 -156.27 L 306.37 -156.45 L 307.79 -156.59 L 310.62 -156.82 L 312.04 -156.9 L 313.46 -156.98 L 314.9 -157.04 L 316.32 -157.1 L 317.74 -157.16 L 319.16 -157.21 L 320.57 -157.24 L 323.41 -157.3 L 324.83 -157.3 L 327.66 -157.35 L 330.49 -157.35 L 331.94 -157.38 L 339.03 -157.38 L 340.45 -157.41 L 358.9 -157.41 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 32.37 -149.93 L 32.37 -134.42 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 60.77 -149.93 L 60.77 -111.43 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 32.37 -149.93 L 32.37 -88.44 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 60.77 -149.93 L 60.77 -122.94 " transform="matrix(0.998, 0, 0, -0.998, -2.712, 0.524)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="11.027" y="166.799"/>
 <use xlink:href="#glyph-0-1" x="16.182" y="166.799"/>
@@ -204,46 +204,46 @@
 <use xlink:href="#glyph-2-4" x="37.798" y="9.875"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="33.301" y="138.14"/>
+<use xlink:href="#glyph-1-1" x="33.301" y="92.244"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="38.331" y="134.783"/>
-<use xlink:href="#glyph-3-1" x="42.198" y="134.783"/>
+<use xlink:href="#glyph-3-0" x="38.331" y="88.887"/>
+<use xlink:href="#glyph-3-1" x="42.198" y="88.887"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="47.707" y="138.14"/>
-<use xlink:href="#glyph-1-3" x="51.869" y="138.14"/>
-<use xlink:href="#glyph-1-3" x="56.031" y="138.14"/>
-<use xlink:href="#glyph-1-4" x="60.192" y="138.14"/>
+<use xlink:href="#glyph-1-2" x="47.707" y="92.244"/>
+<use xlink:href="#glyph-1-3" x="51.869" y="92.244"/>
+<use xlink:href="#glyph-1-3" x="56.031" y="92.244"/>
+<use xlink:href="#glyph-1-4" x="60.192" y="92.244"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="66.833" y="138.14"/>
+<use xlink:href="#glyph-1-5" x="66.833" y="92.244"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="77.484" y="138.14"/>
-<use xlink:href="#glyph-1-3" x="81.646" y="138.14"/>
-<use xlink:href="#glyph-1-6" x="85.808" y="138.14"/>
-<use xlink:href="#glyph-1-3" x="89.969" y="138.14"/>
+<use xlink:href="#glyph-1-2" x="77.484" y="92.244"/>
+<use xlink:href="#glyph-1-3" x="81.646" y="92.244"/>
+<use xlink:href="#glyph-1-6" x="85.808" y="92.244"/>
+<use xlink:href="#glyph-1-3" x="89.969" y="92.244"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="61.625" y="113.74"/>
+<use xlink:href="#glyph-1-7" x="61.625" y="125.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="66.897" y="115.62"/>
+<use xlink:href="#glyph-3-2" x="66.897" y="127.108"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="74.315" y="113.74"/>
-<use xlink:href="#glyph-1-3" x="78.477" y="113.74"/>
-<use xlink:href="#glyph-1-6" x="82.639" y="113.74"/>
-<use xlink:href="#glyph-1-8" x="86.801" y="113.74"/>
+<use xlink:href="#glyph-1-2" x="74.315" y="125.228"/>
+<use xlink:href="#glyph-1-3" x="78.477" y="125.228"/>
+<use xlink:href="#glyph-1-6" x="82.639" y="125.228"/>
+<use xlink:href="#glyph-1-8" x="86.801" y="125.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="93.442" y="113.74"/>
+<use xlink:href="#glyph-1-5" x="93.442" y="125.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="104.092" y="113.74"/>
-<use xlink:href="#glyph-1-3" x="108.254" y="113.74"/>
-<use xlink:href="#glyph-1-6" x="112.416" y="113.74"/>
-<use xlink:href="#glyph-1-9" x="116.578" y="113.74"/>
+<use xlink:href="#glyph-1-2" x="104.092" y="125.228"/>
+<use xlink:href="#glyph-1-3" x="108.254" y="125.228"/>
+<use xlink:href="#glyph-1-6" x="112.416" y="125.228"/>
+<use xlink:href="#glyph-1-9" x="116.578" y="125.228"/>
 </g>
 </svg>

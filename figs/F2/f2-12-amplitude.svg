@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.49pt" height="164.53pt" viewBox="0 0 375.49 164.53">
 <!-- figure f2-12-amplitude from figs/F2/f2-12-amplitude.py, function amplitude; fig:sys-amplitude -->
-<metadata id="m3-figure">{"name": "f2-12-amplitude", "source": "figs/F2/f2-12-amplitude.py", "function": "amplitude", "labels": ["fig:sys-amplitude"], "sha256": "2c8371ecf9fac9bf5d6f0c9e8a31419b6136127971ed14019b44fac5bcc0f75e", "alt": "A plot of the relative error of g in percent, from -3.6 to 0.4, against the amplitude in degrees from 0 to 30. A red curve, labelled without correction, starts at 0 and bends down to -3.39 at 30 degrees, with a dot at -0.38 at 10 degrees. A black curve, labelled with the correction, stays on the line at 0 and lies a little below it at 30 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-amplitude", "source": "figs/F2/f2-12-amplitude.py", "function": "amplitude", "labels": ["fig:sys-amplitude"], "sha256": "a243f52de41a9cdd21dd0fc1bb768223465355f15ea9f94809fd79f9e446338d", "alt": "A plot of the relative error of g in percent, from -3.6 to 0.4, against the amplitude in degrees from 0 to 30. A red curve, labelled without correction, starts at 0 and bends down to -3.39 at 30 degrees, with a dot at -0.38 at 10 degrees. A black curve, labelled with the correction, stays on the line at 0 and lies a little below it at 30 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -163,29 +163,29 @@
 <use xlink:href="#glyph-1-2" x="54.091" y="10.006"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-0" x="202.701" y="106.012"/>
-<use xlink:href="#glyph-3-1" x="209.38" y="106.012"/>
-<use xlink:href="#glyph-3-2" x="211.803" y="106.012"/>
-<use xlink:href="#glyph-3-3" x="214.628" y="106.012"/>
-<use xlink:href="#glyph-3-4" x="219.438" y="106.012"/>
-<use xlink:href="#glyph-3-5" x="223.944" y="106.012"/>
-<use xlink:href="#glyph-3-2" x="228.692" y="106.012"/>
+<use xlink:href="#glyph-3-0" x="127.428" y="120.343"/>
+<use xlink:href="#glyph-3-1" x="134.107" y="120.343"/>
+<use xlink:href="#glyph-3-2" x="136.53" y="120.343"/>
+<use xlink:href="#glyph-3-3" x="139.355" y="120.343"/>
+<use xlink:href="#glyph-3-4" x="144.165" y="120.343"/>
+<use xlink:href="#glyph-3-5" x="148.672" y="120.343"/>
+<use xlink:href="#glyph-3-2" x="153.419" y="120.343"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-6" x="233.753" y="106.012"/>
-<use xlink:href="#glyph-3-4" x="237.579" y="106.012"/>
-<use xlink:href="#glyph-3-7" x="242.085" y="106.012"/>
-<use xlink:href="#glyph-3-7" x="245.411" y="106.012"/>
+<use xlink:href="#glyph-3-6" x="158.48" y="120.343"/>
+<use xlink:href="#glyph-3-4" x="162.306" y="120.343"/>
+<use xlink:href="#glyph-3-7" x="166.813" y="120.343"/>
+<use xlink:href="#glyph-3-7" x="170.139" y="120.343"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-8" x="248.675" y="106.012"/>
+<use xlink:href="#glyph-3-8" x="173.402" y="120.343"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-6" x="252.725" y="106.012"/>
-<use xlink:href="#glyph-3-2" x="256.552" y="106.012"/>
-<use xlink:href="#glyph-3-1" x="259.377" y="106.012"/>
-<use xlink:href="#glyph-3-4" x="261.8" y="106.012"/>
-<use xlink:href="#glyph-3-9" x="266.306" y="106.012"/>
+<use xlink:href="#glyph-3-6" x="177.452" y="120.343"/>
+<use xlink:href="#glyph-3-2" x="181.279" y="120.343"/>
+<use xlink:href="#glyph-3-1" x="184.104" y="120.343"/>
+<use xlink:href="#glyph-3-4" x="186.527" y="120.343"/>
+<use xlink:href="#glyph-3-9" x="191.033" y="120.343"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="159.255" y="24.807"/>
