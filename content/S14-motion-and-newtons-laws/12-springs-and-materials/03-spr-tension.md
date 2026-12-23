@@ -64,9 +64,9 @@ A lamp of \qty{12}{N} hung from one cord needs a tension of \qty{12}{N}. Hang th
 The lamp is at rest, so the three forces on it add to zero: the weight and the pulls of the two ropes. Drawn head to tail, three forces that add to zero close a triangle, as the three pulls on the ring of @fig:inr-ring did. @fig:spr-lamp (b) shows the method.
 
 ::: example ex:spr-lamp (A lamp on two ropes)
-A lamp of weight $F_g = \qty{12}{N}$ hangs at rest from two equal light ropes. Each rope is $L = \qty{0.50}{m}$ long. From the lamp it rises $h = \qty{0.30}{m}$ and runs $d = \qty{0.40}{m}$ sideways to its hook. Find the tension in each rope with a scale drawing.
+A lamp of weight $F_g = \qty{12}{N}$ hangs at rest from two equal light ropes. Each rope is $L = \qty{0.50}{m}$ long. From the lamp it rises $h = \qty{0.30}{m}$ and runs \qty{0.40}{m} sideways to its hook. Find the tension in each rope with a scale drawing.
 
-Inputs: $F_g = \qty{12}{N}$, $L = \qty{0.50}{m}$, $h = \qty{0.30}{m}$, $d = \qty{0.40}{m}$.
+Inputs: $F_g = \qty{12}{N}$, $L = \qty{0.50}{m}$, $h = \qty{0.30}{m}$, and the run \qty{0.40}{m}.
 
 Estimate: each rope holds half the weight, \qty{6}{N}, but it pulls on a slope, so its tension is more than \qty{6}{N}.
 
