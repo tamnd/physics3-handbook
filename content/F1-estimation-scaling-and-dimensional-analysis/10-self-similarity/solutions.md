@@ -167,6 +167,10 @@ The time for half of the step at the middle is $(L/2)^{2}/(D\eta^{2})$ with $\et
 (a) $E = \frac{2}{3}\pi \rho_0 R^{3} U^{2}$. (b) $\beta = 2/5$ and $K = 1.244\,(E/\rho_0)^{1/5}$. (c) The number 1.244 is 20 % larger than 1.033.
 :::
 
+::: hint exr:ssm-energy-shell
+The kinetic energy is half the mass times the square of the speed. Put the power law into $E$, and find the exponent of $t$ that makes $E$ the same at all times. For (c), compare the number $\alpha$ of the model with 0.851 of @eq:ssm-alpha.
+:::
+
 ::: solution exr:ssm-energy-shell
 (a) The swept mass is $\frac{4}{3}\pi R^{3}\rho_0$, so $E = \frac{1}{2} \times \frac{4}{3}\pi R^{3}\rho_0 U^{2} = \frac{2}{3}\pi\rho_0 R^{3} U^{2}$.
 

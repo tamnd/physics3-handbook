@@ -4,7 +4,7 @@ title: Exercises
 
 ## A problem with no scale
 
-::: exercise exr:ssm-which-scale {level=1 kind=concept}
+::: exercise exr:ssm-which-scale {level=1 kind=derivation}
 Say for each problem whether it has a similarity variable, and give it if it has one. (a) A long cold copper rod, much longer than any spread of the heat, has one end held in boiling water from $t = 0$. (b) A copper rod 10 cm long has one end held in boiling water and the other end in ice. (c) The ground warms and cools with the day, a wave of heat with the period of 24 hours. (d) A drop of dye is put into the middle of a large tank of still water, far from its walls.
 :::
 

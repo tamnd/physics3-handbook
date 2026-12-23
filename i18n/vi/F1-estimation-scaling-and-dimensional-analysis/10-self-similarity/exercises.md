@@ -1,14 +1,14 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/exercises.md
-source_hash: "3b80bee2"
+source_hash: "e1003cc5"
 translator: agent:f1
 reviewed_by: ""
 ---
 
 ## Một bài toán không có thang đo
 
-::: exercise exr:ssm-which-scale {level=1 kind=concept}
+::: exercise exr:ssm-which-scale {level=1 kind=derivation}
 Với mỗi bài toán, hãy cho biết nó có một biến đồng dạng hay không, và nêu biến đó nếu có. (a) Một thanh đồng dài và lạnh, dài hơn nhiều so với mọi độ lan của nhiệt, có một đầu được giữ trong nước sôi từ $t = 0$. (b) Một thanh đồng dài 10 cm có một đầu được giữ trong nước sôi và đầu kia trong nước đá. (c) Mặt đất nóng lên và nguội đi theo ngày, một sóng nhiệt có chu kì 24 giờ. (d) Một giọt thuốc nhuộm được thả vào giữa một bể lớn chứa nước đứng yên, xa các thành bể.
 :::
 

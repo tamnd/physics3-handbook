@@ -42,9 +42,9 @@ và $\alpha$ là tích phân của các phân bố theo $\xi$. Nó chỉ phụ t
 $$ R = \xi_0 \left( \frac{E t^{2}}{\rho_0} \right)^{1/5} , \qquad \xi_0 = \alpha^{-1/5} . $$ {#eq:ssm-blast}
 Vậy $\xi_0 = 0.851^{-1/5} = 1.033$ là hằng số $S$ của @eq:bpi-blast. Mặt sóng của một vụ thả năng lượng tại một điểm, lớn lên theo định luật này, là một **sóng nổ**. Cùng tích phân năng lượng đó cho $\xi_0$ với các giá trị khác của $\gamma$:
 
-| $\gamma$ | 1.2 | 1.3 | 1.4 | 5/3 |
+| $\gamma$ | 1,2 | 1,3 | 1,4 | 5/3 |
 | --- | --- | --- | --- | --- |
-| $\xi_0$ | 0.898 | 0.974 | 1.033 | 1.152 |
+| $\xi_0$ | 0,898 | 0,974 | 1,033 | 1,152 |
 
 Một chất khí có $\gamma$ nhỏ hơn thì dễ nén hơn. Nhiều không khí hơn dồn vào lớp vỏ, mặt sóng chuyển động chậm hơn với cùng một năng lượng, và $\xi_0$ nhỏ hơn. Năng lượng tính từ một bán kính tỉ lệ với $\xi_0^{-5}$. Vậy một thay đổi 6 % của $\xi_0$, khi $\gamma$ đổi từ 1,4 sang 1,3, làm năng lượng thay đổi 34 %.
 

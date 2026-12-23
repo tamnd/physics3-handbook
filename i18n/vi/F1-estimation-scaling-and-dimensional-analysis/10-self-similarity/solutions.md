@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/solutions.md
-source_hash: "3fba3f73"
+source_hash: "bd6f4abe"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -169,6 +169,10 @@ Thời gian để điểm giữa nhận một nửa bước nhảy là $(L/2)^{2
 
 ::: answer exr:ssm-energy-shell
 (a) $E = \frac{2}{3}\pi \rho_0 R^{3} U^{2}$. (b) $\beta = 2/5$ và $K = 1.244\,(E/\rho_0)^{1/5}$. (c) Con số 1,244 lớn hơn 1,033 20 %.
+:::
+
+::: hint exr:ssm-energy-shell
+Động năng bằng một nửa khối lượng nhân với bình phương tốc độ. Hãy đặt luật lũy thừa vào $E$, và tìm số mũ của $t$ làm cho $E$ như nhau tại mọi thời điểm. Với (c), hãy so sánh con số $\alpha$ của mô hình với 0,851 của @eq:ssm-alpha.
 :::
 
 ::: solution exr:ssm-energy-shell
