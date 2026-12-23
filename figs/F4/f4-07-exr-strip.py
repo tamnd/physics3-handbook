@@ -51,4 +51,4 @@ def exr_strip(c):
     f.curve((100 * Y, np.log(first(Y))), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((100 * Y, np.log(closed(Y))), color="accent", width=style.CURVE)
     c.text(f(2.5, math.log(72.0)), "first mode", pos="right", size="small", gap=0)
-    c.text(f(4, math.log(float(closed(0.04)))), "exact", pos="below left", size="small", color="accent", gap=3)
+    c.text(f(8, math.log(float(closed(0.08)))), "exact", pos="below left", size="small", color="accent", gap=3)
