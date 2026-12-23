@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.08pt" height="132.68pt" viewBox="0 0 366.08 132.68">
 <!-- figure f4-07-tent-sum from figs/F4/f4-07-tent-sum.py, function tent_sum; fig:sep-tent-sum -->
-<metadata id="m3-figure">{"name": "f4-07-tent-sum", "source": "figs/F4/f4-07-tent-sum.py", "function": "tent_sum", "labels": ["fig:sep-tent-sum"], "sha256": "d4eff4bf3446e405020fcf6bd598e162a94cf1792df767aee613bbcc374b2fa3", "sidecar": "001a117738d30b49c387524d49edbac71e549c9b9890b51f19db2a5f0abb3d5e", "alt": "(a) Three sine curves along a rod 30 centimetres long: a broad arch 48.6 kelvin high (highlighted), a curve of three half-waves dipping to minus 5.4 kelvin at the middle, and a small curve of five half-waves 1.95 kelvin high. (b) A dashed tent rising from zero at the ends to 60 degrees at the middle, with three smooth curves below its peak; each added mode brings the curve closer to the tent, but all fall short at the sharp corner."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-tent-sum", "source": "figs/F4/f4-07-tent-sum.py", "function": "tent_sum", "labels": ["fig:sep-tent-sum"], "sha256": "80389c1327b0158564fba845bc4c2c6dda80c920b4d98263d45b42b4bccdbbd6", "sidecar": "1bdd658f888765e18ac6a8e6b961f0059c29e0ee89cbf796644dd626f84897ac", "alt": "(a) Three sine curves along a rod 30 centimetres long: a broad arch 48.6 kelvin high (highlighted), a curve of three half-waves dipping to minus 5.4 kelvin at the middle, and a small curve of five half-waves 1.95 kelvin high. (b) A dashed tent rising from zero at the ends to 60 degrees at the middle, with three smooth curves below its peak; each added mode brings the curve closer to the tent, but all fall short at the sharp corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -178,13 +178,13 @@
 <use xlink:href="#glyph-1-6" x="73.782" y="24.692"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="58.809" y="101.761"/>
+<use xlink:href="#glyph-1-4" x="58.809" y="76.041"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="65.499" y="101.761"/>
+<use xlink:href="#glyph-1-5" x="65.499" y="76.041"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="73.782" y="101.761"/>
+<use xlink:href="#glyph-1-7" x="73.782" y="76.041"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="96.077" y="79.821"/>

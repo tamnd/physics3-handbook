@@ -1,7 +1,7 @@
 ---
 title: Phương pháp tách biến
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/index.md
-source_hash: "b2c54378"
+source_hash: "b2419ed8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu trả lời là một cách mới để giải phương trình truyền nhi
 
 Các bước ấy cũng giải được sợi dây được gảy, nơi các mode ngân lên thay vì tắt dần, và một tấm phẳng ở trạng thái dừng có một cạnh nóng. Trong mỗi trường hợp việc tính tách thành hai phần dễ. Một phương trình một biến cho các mode, còn một tích phân cho trọng số của mỗi mode trong trạng thái lúc đầu.
 
-Trước hết chương này tìm các mode của một thanh có hai đầu nhúng nước đá, cùng tốc độ của từng mode (@sec:sep-modes). Chuỗi sin khớp được mọi trạng thái lúc đầu, vì các mode trực giao (@sec:sep-series). Các đầu giữ ở nhiệt độ khác thêm một đường thẳng dừng vào các mode, còn các đầu cách nhiệt biến sin thành cosin (@sec:sep-ends). Thanh ở đầu chương có mỗi loại một đầu, và mode chậm nhất của nó trả lời câu hỏi ở trên. Trên sợi dây các mode trở thành các nốt nhạc, và chỗ gảy quyết định phần năng lượng của mỗi mode (@sec:sep-string).
+Trước hết chương này tìm các mode của một thanh có hai đầu nhúng nước đá, cùng tốc độ của từng mode (@sec:sep-modes). Chuỗi sin khớp được mọi trạng thái lúc đầu, vì các mode trực giao (@sec:sep-series). Các đầu giữ ở nhiệt độ khác thêm một đường thẳng dừng vào các mode, còn các đầu cách nhiệt biến sin thành cosin (@sec:sep-ends). Thanh ở đầu chương có mỗi loại một đầu, và mode chậm nhất của nó trả lời câu hỏi ở trên. Trên sợi dây các mode trở thành các nốt nhạc, và chỗ gảy quyết định phần năng lượng của mỗi mode (@sec:sep-string). Một tấm có một cạnh nóng có các hàm sin dọc theo cạnh và hàm sinh vào trong tấm, và hơi ấm của nó vào sâu chừng nửa bề rộng (@sec:sep-plate). Bài thực hành đo một thanh bằng bốn cảm biến và tách hệ số khuếch tán khỏi độ mất nhiệt qua lớp xốp (@sec:sep-rod-lab).
 
 Math 3.0 cho các chứng minh. Phương pháp tách biến và nghiệm dạng chuỗi của phương trình truyền nhiệt và phương trình sóng có trong math3:N9, còn sự hội tụ của chuỗi Fourier có trong math3:N8. Ở đây mỗi chuỗi được tính tổng cho một thanh hay một sợi dây thật, và mỗi đáp số kết thúc bằng một thời gian hay một nhiệt độ bạn có thể kiểm tra.
 
@@ -27,7 +27,9 @@ Sau chương này bạn có thể:
 - tách phương trình truyền nhiệt trên một thanh thành các mode, và tìm tốc độ tắt dần của từng mode;
 - khớp một phân bố lúc đầu bằng chuỗi sin Fourier, nhờ tính trực giao của các mode;
 - xử lí các đầu giữ ở nhiệt độ cố định bằng một đường thẳng dừng cộng phần quá độ, và các đầu cách nhiệt bằng các mode cosin;
-- giải sợi dây được gảy bằng phương pháp tách biến, và chia năng lượng của nó cho các mode.
+- giải sợi dây được gảy bằng phương pháp tách biến, và chia năng lượng của nó cho các mode;
+- giải phương trình Laplace trong một hình chữ nhật có một cạnh nóng;
+- đo hệ số khuếch tán và độ mất nhiệt của một thanh bằng bốn cảm biến và hai phép khớp.
 
 ## Bạn đã sẵn sàng chưa?
 

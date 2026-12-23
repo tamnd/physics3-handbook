@@ -33,7 +33,7 @@ def tent_sum(a, b):
     for k, y in enumerate(TERMS):
         f.curve((XC, y), color="accent" if k == 0 else "ink", width=style.CURVE if k == 0 else style.VECTOR)
     a.label(f(15, 48.634), "n = 1", pos="above", size="small", color="accent", gap=2)
-    a.label(f(15, -5.4), "n = 3", pos="below", size="small", gap=2)
+    a.label(f(15, 5.4038), "n = 3", pos="above", size="small", gap=2)
     a.label(f(25.5, 1.9454 * math.sin(5 * math.pi * 25.5 / 30)), "n = 5", pos="above", size="small", gap=3)
     a.caption = "three modes"
 
