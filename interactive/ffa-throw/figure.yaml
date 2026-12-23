@@ -1,0 +1,101 @@
+# S14, chapter 4, fig:ffa-throw (sec:ffa-throw-up). A ball thrown straight up from the hand, with no air and
+# g = 9.81 m/s^2. The reader sets the launch speed v0 and the time t since the ball left the hand. On the left the
+# ball on the axis y, up from the hand, with its velocity (open arrow) and its acceleration (thin arrow, the same at
+# every moment). On the right the velocity-time graph, the straight line v_y = v0 - g t with the slope -g, up to the
+# time t. Once the ball is back at the hand, the hand holds it. The start values are the throw of the still
+# figs/S14/s14-04-throw.py, 12 m/s, at the moment it leaves the hand.
+inputs:
+  - key: v0
+    label:
+      en: "Launch speed, <var>v</var><sub>0</sub> (m/s)"
+      vi: "Tốc độ ném, <var>v</var><sub>0</sub> (m/s)"
+    min: 2
+    max: 15
+    step: 0.5
+    start: 12
+  - key: t
+    label:
+      en: "Time since the throw, <var>t</var> (s)"
+      vi: "Thời gian từ lúc ném, <var>t</var> (s)"
+    min: 0
+    max: 3.2
+    step: 0.01
+    start: 0
+readout:
+  - key: vy
+    label:
+      en: "Velocity, <var>v</var><sub>y</sub>"
+      vi: "Vận tốc, <var>v</var><sub>y</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: y
+    label:
+      en: "Height above the hand, <var>y</var>"
+      vi: "Độ cao so với tay, <var>y</var>"
+    unit: "m"
+    digits: 2
+  - key: ttop
+    label:
+      en: "Time to the top, <var>v</var><sub>0</sub>/<var>g</var>"
+      vi: "Thời gian lên điểm cao nhất, <var>v</var><sub>0</sub>/<var>g</var>"
+    unit: "s"
+    digits: 2
+  - key: h
+    label:
+      en: "Height of the top, <var>v</var><sub>0</sub>²/(2<var>g</var>)"
+      vi: "Độ cao của điểm cao nhất, <var>v</var><sub>0</sub>²/(2<var>g</var>)"
+    unit: "m"
+    digits: 2
+  - key: tair
+    label:
+      en: "Time in the air, 2<var>v</var><sub>0</sub>/<var>g</var>"
+      vi: "Thời gian trong không khí, 2<var>v</var><sub>0</sub>/<var>g</var>"
+    unit: "s"
+    digits: 2
+say:
+  start:
+    en: "The ball leaves the hand at {speed} m/s upward. From now on only gravity acts, so the acceleration is g downward."
+    vi: "Quả bóng rời tay với {speed} m/s hướng lên. Từ lúc này chỉ có trọng lực tác dụng, nên gia tốc là g hướng xuống."
+  up:
+    en: "On the way up the velocity points up and gets smaller by 9.81 m/s in each second. The acceleration arrow stays the same."
+    vi: "Trên đường đi lên, vận tốc hướng lên và giảm 9,81 m/s trong mỗi giây. Mũi tên gia tốc vẫn giữ nguyên."
+  top:
+    en: "At the top the velocity is zero for an instant, {ttop} s after the throw. The acceleration is not zero: it is still g downward."
+    vi: "Ở điểm cao nhất, vận tốc bằng 0 trong một khoảnh khắc, {ttop} s sau khi ném. Gia tốc không bằng 0: nó vẫn là g hướng xuống."
+  down:
+    en: "On the way down the velocity points down, and the speed grows by 9.81 m/s in each second. At each height the speed is the same as on the way up."
+    vi: "Trên đường đi xuống, vận tốc hướng xuống, và tốc độ tăng 9,81 m/s trong mỗi giây. Ở mỗi độ cao, tốc độ bằng tốc độ lúc đi lên."
+  caught:
+    en: "The ball is back at the hand after {tair} s, twice the time to the top. It arrives at {speed} m/s, the speed of the throw, but downward."
+    vi: "Quả bóng trở về tay sau {tair} s, gấp đôi thời gian lên điểm cao nhất. Nó tới tay với tốc độ {speed} m/s, bằng tốc độ lúc ném, nhưng hướng xuống."
+# The values, from python3 with the same steps as the model: v_y = v0 - g t and y = v0 t - (1/2) g t^2 while the ball
+# is in the air, the top at v0/g and v0^2/(2 g), and the time in the air 2 v0/g. The say is top at the slider step
+# nearest the top, within 0.005 s of v0/g, and caught from 2 v0/g on, when the hand holds the ball at rest.
+checks:
+  # the start values: the throw of the still, as it leaves the hand
+  - in: {}
+    out: {vy: 12, y: 0, ttop: 1.2232415902140672, h: 7.339449541284403, tair: 2.4464831804281344, say: start}
+  # the still: about 9 m/s at 3.2 m on the way up, and -9 m/s at the same height on the way down
+  - in: {t: 0.31}
+    out: {vy: 8.9589, y: 3.2486295, say: up}
+  - in: {t: 2.14}
+    out: {vy: -8.9934, y: 3.217062, say: down}
+  - in: {t: 0.5}
+    out: {vy: 7.095, y: 4.77375, say: up}
+  - in: {t: 1.22}
+    out: {vy: 0.0318, y: 7.339398, say: top}
+  - in: {t: 1.5}
+    out: {vy: -2.715, y: 6.96375, say: down}
+  - in: {t: 2.5}
+    out: {vy: 0, y: 0, say: caught}
+  # half the speed: a quarter of the height, half the time
+  - in: {v0: 6, t: 0.3}
+    out: {vy: 3.057, y: 1.35855, ttop: 0.6116207951070336, h: 1.8348623853211008, tair: 1.2232415902140672, say: up}
+  - in: {v0: 6, t: 0.61}
+    out: {vy: 0.0159, y: 1.8348495, say: top}
+  - in: {v0: 6, t: 1}
+    out: {vy: -3.81, y: 1.095, say: down}
+  - in: {v0: 15, t: 3.2}
+    out: {vy: 0, y: 0, h: 11.46788990825688, tair: 3.058103975535168, say: caught}
+  - in: {v0: 2, t: 0.1}
+    out: {vy: 1.019, y: 0.15095, ttop: 0.2038735983690112, say: up}

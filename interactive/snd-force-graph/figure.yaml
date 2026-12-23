@@ -1,0 +1,125 @@
+# S14, chapter 7, fig:snd-force-graph (sec:snd-changing). A cart on a level floor with no friction, pushed by a force
+# that changes with time. The reader sets the largest push F, how long it takes to grow from 0 to F, how long it stays
+# at F, how long it takes to fall back to 0, the mass m of the cart and the time t of a cursor. Three graphs share the
+# time axis: the force, the acceleration a = F/m and the velocity, which is the area under the acceleration graph.
+# The start values, 4.0 N for 2.0 s up, 2.0 s steady and a sudden stop on 2.0 kg, are the still
+# figs/S14/s14-07-force-graph.py, with the end velocity 6.0 m/s.
+inputs:
+  - key: F
+    label:
+      en: "Largest push, <var>F</var> (N)"
+      vi: "Lực đẩy lớn nhất, <var>F</var> (N)"
+    min: 0.5
+    max: 6
+    step: 0.5
+    start: 4
+  - key: rise
+    label:
+      en: "Time for the push to grow (s)"
+      vi: "Thời gian lực đẩy tăng lên (s)"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 2
+  - key: hold
+    label:
+      en: "Time the push stays steady (s)"
+      vi: "Thời gian lực đẩy không đổi (s)"
+    min: 0
+    max: 3
+    step: 0.1
+    start: 2
+  - key: fall
+    label:
+      en: "Time for the push to die away (s)"
+      vi: "Thời gian lực đẩy giảm về 0 (s)"
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: m
+    label:
+      en: "Mass of the cart, <var>m</var> (kg)"
+      vi: "Khối lượng xe đẩy, <var>m</var> (kg)"
+    min: 0.5
+    max: 4
+    step: 0.1
+    start: 2
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 6
+    step: 0.1
+    start: 0
+readout:
+  - key: Ft
+    label:
+      en: "Push at the time <var>t</var>"
+      vi: "Lực đẩy tại thời điểm <var>t</var>"
+    unit: "N"
+    digits: 2
+  - key: a
+    label:
+      en: "Acceleration at the time <var>t</var>, <var>a</var>"
+      vi: "Gia tốc tại thời điểm <var>t</var>, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: v
+    label:
+      en: "Velocity at the time <var>t</var>, <var>v</var>"
+      vi: "Vận tốc tại thời điểm <var>t</var>, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: vend
+    label:
+      en: "Velocity when the push ends"
+      vi: "Vận tốc khi lực đẩy ngừng"
+    unit: "m/s"
+    digits: 2
+say:
+  none:
+    en: "With no push there is no acceleration, and the cart stays at rest."
+    vi: "Không có lực đẩy thì không có gia tốc, và xe đẩy đứng yên."
+  growing:
+    en: "The push grows, so the acceleration grows with it. The velocity graph bends upward and gets steeper."
+    vi: "Lực đẩy tăng dần, nên gia tốc cũng tăng theo. Đồ thị vận tốc cong lên và ngày càng dốc hơn."
+  steady:
+    en: "The push stays at {Ft} N, so a = F/m stays at {a} m/s². The velocity rises along a straight line."
+    vi: "Lực đẩy giữ ở {Ft} N, nên a = F/m giữ ở {a} m/s². Vận tốc tăng theo một đường thẳng."
+  dying:
+    en: "The push gets smaller but still points forward, so a is still positive. The velocity still grows, more and more slowly."
+    vi: "Lực đẩy nhỏ dần nhưng vẫn hướng về phía trước, nên a vẫn dương. Vận tốc vẫn tăng, nhưng ngày càng chậm hơn."
+  after:
+    en: "The push has stopped, so a = 0. With no friction the cart keeps the velocity it had when the push ended, {vend} m/s."
+    vi: "Lực đẩy đã ngừng, nên a = 0. Không có ma sát, xe đẩy giữ vận tốc nó có khi lực ngừng, {vend} m/s."
+# The values, from python3 with the same steps as the model. With A = F/m: while the push grows, a = A t/r and
+# v = A t^2/(2 r); while it holds, v = A r/2 + A (t - r); while it falls, with u the time since it began to fall,
+# a = A (1 - u/f) and v grows by A u - A u^2/(2 f). In the end v = A (r/2 + h + f/2), the area under the a graph.
+checks:
+  # the start values: the still, 6.0 m/s in the end
+  - in: {}
+    out: {Ft: 0, a: 0, v: 0, vend: 6, say: growing}
+  - in: {t: 1}
+    out: {Ft: 2, a: 1, v: 0.5, say: growing}
+  - in: {t: 2}
+    out: {Ft: 4, a: 2, v: 2, say: steady}
+  - in: {t: 3}
+    out: {Ft: 4, a: 2, v: 4, say: steady}
+  - in: {t: 5}
+    out: {Ft: 0, a: 0, v: 6, vend: 6, say: after}
+  # chk:snd-changing, question 1: 6.0 N for 0.50 s on 4.0 kg
+  - in: {F: 6, rise: 0, hold: 0.5, fall: 0, m: 4, t: 1}
+    out: {Ft: 0, a: 0, v: 0.75, vend: 0.75, say: after}
+  # the shape of ex:snd-push-area, scaled down: 0.4 s up, 0.6 s steady, 0.4 s down
+  - in: {F: 3, rise: 0.4, hold: 0.6, fall: 0.4, m: 1, t: 1.2}
+    out: {Ft: 1.5, a: 1.5, v: 2.85, vend: 3, say: dying}
+  - in: {F: 3, rise: 0.4, hold: 0.6, fall: 0.4, m: 1, t: 2}
+    out: {Ft: 0, a: 0, v: 3, vend: 3, say: after}
+  - in: {F: 5, rise: 1, hold: 1, fall: 1, m: 2.5, t: 2.5}
+    out: {Ft: 2.5, a: 1, v: 3.75, vend: 4, say: dying}
+  - in: {F: 1.5, rise: 0.5, hold: 0, fall: 1, m: 0.5, t: 0.9}
+    out: {Ft: 0.9, a: 1.8, v: 1.71, vend: 2.25, say: dying}
+  - in: {rise: 0, hold: 0, fall: 0}
+    out: {Ft: 0, a: 0, v: 0, vend: 0, say: none}

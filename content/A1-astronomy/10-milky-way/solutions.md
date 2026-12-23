@@ -39,6 +39,20 @@ title: Solutions
 4. With $v = \Omega R$, the period $2\pi R/v = 2\pi/\Omega$ is the same at every radius.
 :::
 
+::: answer chk:mwy-dark-matter
+1. A round shell of mass pulls a body inside it with no net force, so only the mass inside the orbit sets the speed.
+2. Twice the radius holds twice the mass: $2.0 \times 10^{11}\,M_\odot$.
+3. The mass goes as $v^2$, so the share is $(100/200)^2 = 0.25$, a quarter.
+4. The density goes as $1/r^2$, so at half the radius it is 4 times as dense.
+:::
+
+::: answer chk:mwy-centre
+1. The dust takes more than 30 magnitudes of visible light, but only 2.4 magnitudes in the $K$ band, and radio waves pass with no loss.
+2. $P = \sqrt{a^3/M} = \sqrt{2000^3/(4.3 \times 10^6)} = \qty{43}{yr}$.
+3. The mass goes as the cube of the distance: $1.02^3 = 1.06$, so it grows by 6 percent.
+4. The radial velocity gives the size of the orbit in kilometres, and the motion on the sky gives it in arcseconds. The ratio of the two is the distance.
+:::
+
 ## Problems
 
 ::: answer exr:mwy-gauge-depth
@@ -123,4 +137,80 @@ For (a), put $v_\mathrm{c}(R) = \Omega R$ into @eq:mwy-radial-velocity and compa
 
 ::: solution exr:mwy-solid-wheel
 (a) With $v_\mathrm{c}(R) = \Omega R$, the ratio $v_\mathrm{c}(R)/R = \Omega$ is the same at every radius, and $v_0/R_0 = \Omega$ too. The bracket of @eq:mwy-radial-velocity is $\Omega - \Omega = 0$, so $v_\mathrm{r} = 0$ for every cloud and every $l$. (b) A wheel turns without stretching, so the distance from the Sun to any cloud stays the same. The radial velocity is the rate at which that distance changes, so it is zero. (c) Every cloud is at rest along the line of sight, so the spectrum is one peak at $v_\mathrm{r} = 0$, widened only by the small random motions of the gas. Its edge is at $v_\mathrm{t} \approx 0$, and @eq:mwy-tangent gives $v_\mathrm{c} = v_0 \sin l = \Omega R_0 \sin l$, which is the wheel. But the velocity of a cloud no longer depends on its place, so the line could not map the arms. The real spectra show the gas spread over many velocities, so the disk does not turn like a wheel.
+:::
+
+::: answer exr:mwy-disk-halo
+(a) About $\qty{179}{km/s}$, at $\qty{5.6}{kpc}$. (b) About $\qty{110}{km/s}$ for the disk and $\qty{200}{km/s}$ measured. (c) About $\qty{170}{km/s}$. (d) $1.3 \times 10^{11}\,M_\odot$, more than twice the mass of the disk.
+:::
+
+::: solution exr:mwy-disk-halo
+(a) The curve of the disk on its own peaks at about $\qty{179}{km/s}$, at $\qty{5.6}{kpc}$, a little more than twice the scale length. (b) At $\qty{20}{kpc}$ the disk gives about $\qty{110}{km/s}$, and the measured speed is about $\qty{200}{km/s}$. (c) The squares add, so the halo must give $v_\mathrm{h} = \sqrt{200^2 - 110^2} = \qty{167}{km/s}$, about $\qty{170}{km/s}$. (d) By @eq:mwy-mass, $M = (\qty{1.67e5}{m/s})^2 \times 20 \times \qty{3.086e19}{m} / G = \qty{2.6e41}{kg} = 1.3 \times 10^{11}\,M_\odot$. That is 2.6 times the $5 \times 10^{10}\,M_\odot$ of the whole disk, inside a radius where the disk has almost ended. Even near the Sun the disk falls short: it gives $\qty{170}{km/s}$ there, against the measured $\qty{230}{km/s}$.
+:::
+
+::: answer exr:mwy-mass-radii
+(a) $1.7 \times 10^{11}$ and $1.9 \times 10^{11}\,M_\odot$. (b) $6.6 \times 10^{10}$ and $2.2 \times 10^{10}\,M_\odot$. (c) The outer shell holds mass that gives little or no light.
+:::
+
+::: solution exr:mwy-mass-radii
+(a) By @eq:mwy-mass, $M = (\qty{2.17e5}{m/s})^2 \times 15.2 \times \qty{3.086e19}{m} / G = \qty{3.31e41}{kg} = 1.66 \times 10^{11}\,M_\odot$. In the same way, $\qty{200}{km/s}$ at $\qty{20.3}{kpc}$ gives $1.89 \times 10^{11}\,M_\odot$. (b) The shell from 8.2 to $\qty{15.2}{kpc}$ holds $1.66 \times 10^{11} - 1.01 \times 10^{11} = 6.6 \times 10^{10}\,M_\odot$, and the shell beyond it $2.2 \times 10^{10}\,M_\odot$. (c) The outer shell holds $2.2 \times 10^{10}$ solar masses, where the stars have almost run out. Most of its mass must be dark. The mass inside a radius can only grow outward, so the falling speed does not mean that the mass falls.
+:::
+
+::: answer exr:mwy-ddo154
+(a) $\qty{45.5}{km/s}$ and $\qty{16.3}{km/s}$. (b) $2.9 \times 10^9$ and $3.7 \times 10^8\,M_\odot$. (c) 13 percent, less than the 19 percent of NGC 3198. (d) The gas.
+:::
+
+::: solution exr:mwy-ddo154
+(a) At $\qty{5.9}{kpc}$ the measured speed is $\qty{45.5}{km/s}$, and the gas and stars together give $\qty{16.3}{km/s}$. (b) By @eq:mwy-mass, $M = (\qty{4.55e4}{m/s})^2 \times 5.92 \times \qty{3.086e19}{m} / G = 2.9 \times 10^9\,M_\odot$. The ordinary matter gives $(16.3/45.5)^2$ of that, $3.7 \times 10^8\,M_\odot$. (c) $(16.3/45.5)^2 = 0.13$. In NGC 3198 the share was $0.19$, so the small galaxy is even more dominated by dark matter. (d) At the last point the gas gives $\qty{15.6}{km/s}$, the stars only about $\qty{4}{km/s}$. Most of the ordinary matter of DDO 154 is gas.
+:::
+
+::: answer exr:mwy-halo-edge
+(a) $1.9 \times 10^{12}\,M_\odot$. (b) About $\qty{140}{kpc}$. (c) As $1/\sqrt{r}$, like the planets.
+:::
+
+::: solution exr:mwy-halo-edge
+(a) By @eq:mwy-mass, $M = (\qty{2.00e5}{m/s})^2 \times 200 \times \qty{3.086e19}{m} / G = \qty{3.70e42}{kg} = 1.9 \times 10^{12}\,M_\odot$. (b) The mass grows in proportion to the radius, so the curve needs to reach $\qty{200}{kpc} \times 1.3/1.9 = \qty{140}{kpc}$. (c) Beyond the halo no mass is added, so the speed falls as for a point mass, $v \propto 1/\sqrt{r}$ by @eq:circular-speed. No measured curve reaches so far: the speed there is measured from the orbits of satellite galaxies, and those give only a rough answer.
+:::
+
+::: answer exr:mwy-density-curve
+(a) $M = 4\pi\rho_0 r_0^n\, r^{3-n}/(3-n)$. (b) $v^2 = GM/r \propto r^{2-n}$. (c) $n = 2$ gives a flat curve and $n = 0$ a wheel. (d) For $n = 3$ the mass inside any radius is infinite.
+:::
+
+::: hint exr:mwy-density-curve
+Add up thin shells. A shell of radius $r'$ and thickness $\mathrm{d}r'$ has the volume $4\pi r'^2\,\mathrm{d}r'$, so $M(r) = \int_0^r 4\pi r'^2 \rho(r')\,\mathrm{d}r'$.
+:::
+
+::: solution exr:mwy-density-curve
+(a) $M(r) = \int_0^r 4\pi r'^2 \rho_0 (r_0/r')^n\,\mathrm{d}r' = 4\pi\rho_0 r_0^n \int_0^r r'^{2-n}\,\mathrm{d}r' = \dfrac{4\pi\rho_0 r_0^n}{3-n}\, r^{3-n}$. The integral is finite at $r' = 0$ only for $n < 3$. (b) By @eq:circular-speed, $v^2 = GM/r = \dfrac{4\pi G\rho_0 r_0^n}{3-n}\, r^{2-n}$, so $v \propto r^{1-n/2}$. (c) For $n = 2$ the power is zero and the curve is flat; with $n = 2$ the formula of (b) gives $\rho = v^2/(4\pi G r^2)$, which is @eq:mwy-halo-density. For $n = 0$ the density is the same everywhere, and $v \propto r$, the solid wheel of @exr:mwy-solid-wheel. (d) For $n = 3$ the integral becomes $\int \mathrm{d}r'/r'$, which grows without limit as the lower end goes to zero. So the centre would hold an infinite mass. For $n < 3$, on the other hand, $M$ grows without limit as $r$ grows. A real halo must have a density that falls more slowly than $1/r^3$ near its centre, and faster than $1/r^3$ far out.
+:::
+
+::: answer exr:mwy-s38
+(a) $\qty{1180}{au}$. (b) $4.4 \times 10^6\,M_\odot$. (c) It agrees with S2 to one percent.
+:::
+
+::: solution exr:mwy-s38
+(a) S38 has $a = 0.1416$ arcseconds and $P = \qty{19.2}{yr}$ [@gillessen2017]. At $8300$ parsecs, $a = 0.1416 \times 8300 = \qty{1175}{au}$. (b) By @eq:mwy-kepler-solar, $M = 1175^3/19.2^2 = 4.40 \times 10^6\,M_\odot$. (c) S2 gave $4.36 \times 10^6\,M_\odot$ with the same distance, one percent less. The two orbits have different sizes, shapes and tilts, yet they give the same mass. So the mass sits inside both orbits, at the common focus, and little of it is spread between them. That is what a single compact body would give.
+:::
+
+::: answer exr:mwy-s2-speed
+(a) $\qty{121}{au}$ and $\qty{1960}{au}$. (b) 16.2. (c) $\qty{7770}{km/s}$. (d) 2.6 percent.
+:::
+
+::: solution exr:mwy-s2-speed
+(a) $r_\mathrm{p} = \qty{1040}{au} \times 0.116 = \qty{121}{au}$ and $r_\mathrm{a} = \qty{1040}{au} \times 1.884 = \qty{1960}{au}$. (b) $v_\mathrm{p}/v_\mathrm{a} = r_\mathrm{a}/r_\mathrm{p} = (1+e)/(1-e) = 1.884/0.116 = 16.2$. (c) $GM = \qty{6.674e-11}{N.m^2/kg^2} \times 4.36 \times 10^6 \times \qty{1.988e30}{kg} = \qty{5.78e26}{m^3/s^2}$. With $r_\mathrm{p} = \qty{1.80e13}{m}$ and $a = \qty{1.56e14}{m}$, $v_\mathrm{p}^2 = \qty{5.78e26}{m^3/s^2} \times (2/\qty{1.80e13}{m} - 1/\qty{1.56e14}{m}) = \qty{6.04e13}{m^2/s^2}$, so $v_\mathrm{p} = \qty{7770}{km/s}$, the peak of the figure. At apocentre the speed is 16.2 times less, $\qty{480}{km/s}$. (d) $7770/299\,792 = 0.026$, so 2.6 percent of the speed of light.
+:::
+
+::: answer exr:mwy-redshift
+(a) $\qty{107}{km/s}$. (b) $\qty{101}{km/s}$. (c) The sum, $\qty{208}{km/s}$, agrees with the measured $\qty{200}{km/s}$. (d) Yes, but only about $\qty{4.5}{m/s}$ in all.
+:::
+
+::: solution exr:mwy-redshift
+(a) $GM/(rc) = \qty{5.78e26}{m^3/s^2} / (\qty{1.80e13}{m} \times \qty{3.00e8}{m/s}) = \qty{1.07e5}{m/s} = \qty{107}{km/s}$. (b) $v^2/(2c) = (\qty{7.77e6}{m/s})^2 / (2 \times \qty{3.00e8}{m/s}) = \qty{1.01e5}{m/s} = \qty{101}{km/s}$. (c) $107 + 101 = \qty{208}{km/s}$, close to the measured $\qty{200}{km/s}$. Newton's gravity predicts none of it. (d) For the Earth, $GM_\odot/(\qty{1}{au} \times c) = \qty{3.0}{m/s}$ and $v^2/(2c) = (\qty{29.8}{km/s})^2/(2c) = \qty{1.5}{m/s}$. The effects are the same, but tens of thousands of times smaller.
+:::
+
+::: answer exr:mwy-ring
+(a) $\qty{0.43}{au}$. (b) $\qty{0.0825}{au} = \qty{1.23e10}{m}$, and $4.2 \times 10^6\,M_\odot$. (c) Three percent less, within the error of the ring.
+:::
+
+::: solution exr:mwy-ring
+(a) At $8280$ parsecs an arcsecond spans 8280 au, so the ring is $51.8 \times 10^{-6} \times 8280 = \qty{0.429}{au}$ across. (b) $R_\mathrm{S} = \qty{0.429}{au}/5.2 = \qty{0.0825}{au} = \qty{1.23e10}{m}$. By @eq:die-schwarzschild-radius, $R_\mathrm{S}$ is $\qty{2.95}{km}$ for each solar mass, so $M = \qty{1.23e7}{km}/\qty{2.95}{km} = 4.2 \times 10^6\,M_\odot$. (c) The stars give $4.30 \times 10^6\,M_\odot$, 3 percent more. The ring is uncertain by $2.3/51.8$, or 4 percent, so the two agree. One mass comes from orbits at a thousand astronomical units, the other from light that grazes the black hole.
 :::

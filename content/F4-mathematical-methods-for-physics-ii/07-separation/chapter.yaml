@@ -1,0 +1,6 @@
+title: Separation of variables
+budget: 35
+concepts: [mode-decay-rate, steady-plus-transient]
+figures: [f4-07-opening, f4-07-predict, f4-07-sign, f4-07-modes, f4-07-mix, f4-07-orthogonality, f4-07-tent-sum, f4-07-tent, f4-07-steady, f4-07-cosine, f4-07-quarter, f4-07-string, f4-07-energy, f4-07-exr-decay, f4-07-exr-block, f4-07-exr-half, f4-07-exr-sensors, f4-07-exr-struck]
+sims: []
+sources: [fourier1822, dalembert1747, wilbraham1848, gibbs1899, helmholtz1885, haynes2016, boas2006, riley2006, arfken2013]

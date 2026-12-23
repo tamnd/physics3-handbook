@@ -1,7 +1,7 @@
 ---
 title: Nước ở kích thước nhỏ
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/index.md
-source_hash: "ad41c19f"
+source_hash: "e721adac"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nhúng một góc khăn giấy vào cốc trà. Vệt nâu bò dần lên khăn,
 
 Vậy câu hỏi của chương này là: vì sao nước leo được lên khăn giấy, ngược với trọng lực? Câu trả lời bắt đầu ở mặt nước. Một phân tử ở đó có ít hàng xóm hơn một phân tử ở bên trong, và mặt nước cư xử như thể nó bị kéo căng. Lực kéo này nhỏ, nhưng độ lớn của nó không phụ thuộc vào kích thước của giọt nước. Ở kích thước lớn, trọng lượng thắng, và nước nằm phẳng. Dưới vài milimét, lực kéo của mặt nước thắng, và nước làm những việc mà cả một xô nước không bao giờ làm.
 
-Trước hết ta làm quen với sức căng mặt ngoài, vừa là một lực trên mỗi mét của một mép, vừa là một năng lượng cho mỗi mét vuông mặt ngoài. Sau đó ta tìm áp suất bên trong một mặt cong, như một giọt nước hay một bong bóng xà phòng. Từ đó có được kích thước mà tại đó trọng lực và mặt ngoài ngang sức nhau. Cuối cùng là chính sự leo lên, trong một ống hẹp, giữa hai tấm kính, trong khăn giấy và trong thân cây.
+Trước hết ta làm quen với sức căng mặt ngoài, vừa là một lực trên mỗi mét của một mép, vừa là một năng lượng cho mỗi mét vuông mặt ngoài. Sau đó ta tìm áp suất bên trong một mặt cong, như một giọt nước hay một bong bóng xà phòng. Từ đó có được kích thước mà tại đó trọng lực và mặt ngoài ngang sức nhau. Rồi đến chính sự leo lên, trong một ống hẹp, giữa hai tấm kính, trong khăn giấy và trong thân cây. Nửa sau của chương chuyển sang những dòng chảy chậm, nơi độ nhớt chi phối: mật ong, một giọt sương mù đang rơi và một con vi khuẩn đang bơi. Chương kết thúc với những lá trà trong một cốc đã khuấy, một bài thực hành với hai tấm kính và vài ý nghĩ sai phổ biến.
 
 ## Mục tiêu
 
@@ -26,7 +26,9 @@ Sau chương này bạn có thể:
 - tìm độ dài mao dẫn, và dùng nó để nói khi nào một giọt tròn và khi nào nó phẳng;
 - mô tả góc tiếp xúc, và phân biệt một mặt mà nước dính ướt với một mặt mà nước không dính ướt;
 - tìm độ cao của sự dâng mao dẫn trong một ống hẹp và giữa hai tấm phẳng bằng định luật Jurin, cùng các điều kiện của nó;
-- giải thích vì sao sự dâng mao dẫn làm ướt khăn giấy nhưng không thể nâng nước lên tới ngọn một cây cao.
+- giải thích vì sao sự dâng mao dẫn làm ướt khăn giấy nhưng không thể nâng nước lên tới ngọn một cây cao;
+- dùng số Reynolds để nói khi nào độ nhớt chi phối một dòng chảy, và tìm tốc độ giới hạn của một hình cầu nhỏ bằng định luật Stokes;
+- giải thích vì sao lá trà gom lại ở giữa một cốc đã khuấy, và cùng dòng thứ cấp ấy định hình các khúc quanh của sông như thế nào.
 
 ## Bạn đã sẵn sàng chưa?
 
