@@ -37,7 +37,7 @@ $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{2256430}{373.15 \times 1.67072} = \qt
 @fig:phs-slope repeats the test along the whole line. Over the range from \qty{275}{K} to \qty{645}{K} the two slopes never differ by more than 0.30 percent. The small gaps come from the rounding of the data. The figure also shows how the ideal form fails. It is 1.6 percent low at \qty{100}{°C}, 10 percent low at \qty{200}{°C} and 34 percent low at \qty{300}{°C}. Near the critical point it gives a ninth of the true slope, because there the vapour is almost as dense as the liquid.
 
 ::: figure fig:phs-slope {fig=t1-12-slope width=1}
-The slope of the curve of the vapour pressure of water, from the NIST data [@lemmon2026]. (a) The slope from @eq:phs-clapeyron with the latent heat and the two densities, as a line, on a scale of powers of ten. The dots are the slopes of the pressures between neighbouring rows. (b) The slope of the ideal form @eq:bol-cc-slope divided by the true one.
+The slope of the curve of the vapour pressure of water, from the NIST data [@lemmon2026]. (a) The slope from @eq:phs-clapeyron with the latent heat and the two densities, as a line, on a scale of powers of ten. The dots are the slopes of the pressures between neighbouring rows. (b) The slope of the ideal form @eq:bol-cc-slope divided by the true one, $pM\,\Delta v/(RT)$.
 :::
 
 The NIST values all come from one equation of state for water, and any such equation obeys @eq:phs-clapeyron by its construction. So this test checks the derivation and our arithmetic, not water itself. Its use runs the other way: from a table of vapour pressures and densities, the equation gives the latent heat with no calorimeter.

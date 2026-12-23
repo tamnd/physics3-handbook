@@ -1,7 +1,7 @@
 ---
 title: Giọt và độ dài mao dẫn
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/01-phe-capillary.md
-source_hash: "edcd8dac"
+source_hash: "a74145ab"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Với nước $\ell_\mathrm{c} = \qty{2.7}{mm}$, và với thủy ngân là 1,9 
 
 @fig:phe-drops cho thấy sự thay đổi của hình dạng. Mỗi giọt được thu phóng về một bề rộng, nên chỉ hình dạng của nó thay đổi. Ở $\mathrm{Bo} = 0.03$, mặt ngoài giữ giọt thành một phần của mặt cầu. Ở $\mathrm{Bo} = 54$, đỉnh giọt phẳng, và chỉ có mép, rộng khoảng $\ell_\mathrm{c}$, là cong. @fig:phe-height cho độ cao theo nửa bề rộng. Một giọt nhỏ cao lên theo bề rộng của nó. Một vũng rộng dừng ở bề dày vào khoảng $2\ell_\mathrm{c}\sin(\theta/2)$, tức là 4,3 mm trên sáp [@degennes2004].
 
-::: figure fig:phe-drops {fig=f1-11-drops width=1}
+::: figure fig:phe-drops {fig=f1-11-drops width=1 interactive=phe-drop-shape}
 Các giọt nước trên sáp, với góc tiếp xúc 105°, từ phương trình Young-Laplace. Nửa bề rộng của chúng là 0,5 mm, 2 mm, 5 mm và 20 mm, và mỗi giọt được thu phóng về cùng một bề rộng. Số Bond của mỗi nửa bề rộng ghi dưới giọt. Giọt nhỏ nhất là một phần của mặt cầu, còn giọt lớn nhất là một vũng dẹt.
 :::
 

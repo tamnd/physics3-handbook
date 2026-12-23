@@ -16,7 +16,7 @@ It is measured in joules for each mole. The second form is the extra Gibbs energ
 
 Divide @eq:fre-dg by $n$. With $S_\mathrm{m} = S/n$ and $V_\mathrm{m} = V/n$, the entropy and the volume of one mole,
 $$ \mathrm{d}\mu = -S_\mathrm{m}\,\mathrm{d}T + V_\mathrm{m}\,\mathrm{d}p . $$ {#eq:phs-dmu}
-So $\mu$ falls as the temperature rises, faster for a phase of more entropy. It rises with the pressure, faster for a phase of more volume. For an ideal gas at a fixed temperature, $V_\mathrm{m} = RT/p$, and @eq:phs-dmu adds up to
+So $\mu$ falls as the temperature rises, faster for a phase of more entropy, and rises with the pressure, faster for one of more volume. For an ideal gas at a fixed temperature, $V_\mathrm{m} = RT/p$, and @eq:phs-dmu adds up to
 $$ \mu(T, p) = \mu(T, p_0) + RT\ln\frac{p}{p_0} . $$ {#eq:phs-mu-gas}
 A liquid has a small volume that hardly changes, so its $\mu$ grows by only $V_\mathrm{m}(p - p_0)$. For water, $V_\mathrm{m} = \qty{1.81e-5}{m^3/mol}$, and one more atmosphere adds less than \qty{2}{J/mol}.
 
@@ -45,13 +45,13 @@ Three phases in balance need $\mu_1 = \mu_2$ and $\mu_2 = \mu_3$ together. Those
 
 ## The two curves of water
 
-@eq:phs-dmu says how each curve of $\mu$ bends. At a fixed pressure, the slope of $\mu$ against $T$ is $-S_\mathrm{m}$. A mole of steam at \qty{100}{°C} has $S_\mathrm{m} = \qty{132.5}{J/(mol.K)}$, and a mole of liquid water \qty{23.5}{J/(mol.K)}. So the curve of the vapour falls more than five times as steeply. The two cross once, at the boiling point (@fig:phs-gibbs). Below it the liquid has the lower $\mu$ and is stable; above it the vapour is.
+@eq:phs-dmu says how each curve of $\mu$ bends. At a fixed pressure, the slope of $\mu$ against $T$ is $-S_\mathrm{m}$. A mole of steam at \qty{100}{°C} has $S_\mathrm{m} = \qty{132.5}{J/(mol.K)}$, and a mole of liquid water \qty{23.5}{J/(mol.K)}. So the curve of the vapour falls more than five times as steeply, and the two cross once, at the boiling point (@fig:phs-gibbs). Below it the liquid has the lower $\mu$ and is stable; above it the vapour is.
 
 ::: figure fig:phs-gibbs {fig=t1-12-gibbs width=0.9 interactive=phs-gibbs}
 The chemical potential of liquid water and of its vapour against the temperature, from the NIST data [@lemmon2026]. Both are counted from the reference of the data, in which the liquid at the triple point has zero energy and zero entropy. The solid line of the vapour is at \qty{101.325}{kPa}, and the dashed one at \qty{33.7}{kPa}, the pressure on the top of Everest [@west1983]. The line of the liquid hardly moves. The crossings mark the boiling points, \qty{99.97}{°C} and \qty{71.8}{°C}.
 :::
 
-Lower the pressure, and @eq:phs-mu-gas moves the curve of the vapour down by $RT\ln(p/p_0)$. At \qty{33.7}{kPa} and near \qty{345}{K}, that is \qty{-3.16}{kJ/mol}. The curve of the liquid moves by about a joule. The crossing slides to the left, to a lower temperature, and it slides far because the two curves meet at a shallow angle. This is the first answer to the question of the chapter. On a mountain the vapour is cheaper, so the liquid gives way to it sooner. @sec:phs-clapeyron finds how far the crossing moves.
+Lower the pressure, and @eq:phs-mu-gas moves the curve of the vapour down by $RT\ln(p/p_0)$. At \qty{33.7}{kPa} and near \qty{345}{K}, that is \qty{-3.16}{kJ/mol}, while the curve of the liquid moves by about a joule. The crossing slides to the left, to a lower temperature, and it slides far because the two curves meet at a shallow angle. Here is the first answer to the question of the chapter: on a mountain the vapour is cheaper, so the liquid gives way sooner. @sec:phs-clapeyron finds how far the crossing moves.
 
 ::: example ex:phs-steam-table (Equal potentials in the steam table)
 At \qty{373.15}{K}, the NIST data give for the liquid $h_\mathrm{l} = \qty{419.17}{kJ/kg}$ and $s_\mathrm{l} = \qty{1.3072}{kJ/(kg.K)}$. For the vapour they give $h_\mathrm{v} = \qty{2675.6}{kJ/kg}$ and $s_\mathrm{v} = \qty{7.3541}{kJ/(kg.K)}$ [@lemmon2026]. Test @eq:phs-equal-g on these numbers.
@@ -75,7 +75,7 @@ The vapour at $p_\mathrm{s}$ has the $\mu$ of the liquid. So the vapour of the r
 *Check.* The liquid sits under the air at \qty{101.3}{kPa}, not at $p_\mathrm{s}$. That raises its $\mu$ by $V_\mathrm{m}(p - p_\mathrm{s}) = 1.81 \times 10^{-5} \times 98155 = \qty{1.78}{J/mol}$, a thousandth of the difference.
 :::
 
-At a relative humidity of 100 percent the difference is zero, and a puddle in the shade stays wet. Above it the vapour has the higher $\mu$, and water comes out of the air as dew on a cold glass. The speed of drying is another matter. It depends on how fast the vapour moves away from the surface, and wind helps. The chemical potential sets only the direction and the end.
+At a relative humidity of 100 percent the difference is zero, and a puddle in the shade stays wet. Above it the vapour has the higher $\mu$, and water comes out of the air as dew on a cold glass. The speed of drying is another matter: it depends on how fast the vapour moves away from the surface, which is why wind helps. The chemical potential sets only the direction and the end.
 
 ::: check chk:phs-equilibrium
 1. A cube of ice at \qty{-5}{°C} lies on a block of ice at \qty{-5}{°C}. Which has the higher $\mu$, and does anything happen?

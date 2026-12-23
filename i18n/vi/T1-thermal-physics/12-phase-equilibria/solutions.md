@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/12-phase-equilibria/solutions.md
-source_hash: "8d81d11d"
+source_hash: "9fc9c72f"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,20 @@ reviewed_by: ""
 2. $\mathrm{d}p/\mathrm{d}T = 2453500/(293{,}15 \times 57{,}76) = \qty{144.9}{Pa/K}$.
 3. Gần điểm tới hạn, hơi đặc gần bằng chất lỏng. Thể tích của nó khác xa $RT/(Mp)$, và thể tích chất lỏng không còn nhỏ so với nó.
 4. Nhiệt độ sôi giảm $3000/3619{,}4 = \qty{0.83}{K}$, xuống khoảng \qty{99.2}{°C}.
+:::
+
+::: answer chk:phs-ice
+1. Nước đá Ih kém đặc hơn nước, nên khi nóng chảy $\Delta v < 0$ và độ dốc $L/(T\,\Delta v)$ âm. Cacbon điôxit rắn đặc hơn chất lỏng của nó, nên $\Delta v$ và độ dốc của nó dương.
+2. $50 \times 0{,}0743 = \qty{3.7}{K}$. Độ giảm thật lớn hơn, \qty{4.1}{K}, vì đường thoải dần khi đi xuống.
+3. Ở \qty{-10}{°C}, nước đá cần \qty{110}{MPa} để tan. Giày trượt chỉ cho khoảng \qty{8}{MPa}, và ngay cả một cú rẽ gắt cũng chỉ cho khoảng \qty{23}{MPa}.
+4. Khối nước đá ở thấp hơn nhiều so với nhiệt độ nóng chảy. Dây chỉ hạ nhiệt độ ấy một phần nhỏ của kelvin, nên chẳng có gì tan cho tới khi khối ấm lên gần \qty{0}{°C}.
+:::
+
+::: answer chk:phs-syringe-lab
+1. Bọt không khí lớn dần khi áp suất giảm, và trông như bọt sôi đầu tiên từ lâu trước khi nước sôi. Lượng không khí thừa cũng ngăn cú kéo đạt tới áp suất thấp.
+2. Đẩy pit-tông trở lại. Bọt hơi nước hoá thành nước và biến mất ngay. Bọt không khí co lại, nhưng vẫn còn.
+3. $10 + 31{,}5 \times (100{,}80/62{,}13 - 1) = \qty{29.6}{mL}$, như trong bảng.
+4. Độ dốc phụ thuộc vào hiệu của $1/T$ giữa các số đọc. Dời cả sáu nhiệt độ làm mọi $1/T$ dịch đi gần như cùng một lượng, nên độ dốc chỉ đổi khoảng $2 \times 0{,}9/357 = 0{,}5$ %.
 :::
 
 ## Bài tập
@@ -161,4 +175,77 @@ Với (a), viết $\mathrm{d}h = T\,\mathrm{d}s + v\,\mathrm{d}p$ và $\mathrm{d
 
 ::: answer exr:phs-kirchhoff
 (d) $\mathrm{d}L/\mathrm{d}T \approx 2{,}0800 - 4{,}2157 = \qty{-2.14}{kJ/(kg.K)}$, so với \qty{-2.65}{kJ/(kg.K)} dọc theo đường. Với hơi nước thật, biểu thức trong ngoặc vuông không bằng không. Khi được làm ấm ở áp suất không đổi, hơi nước nở nhiều hơn khí lí tưởng, và điều đó bù vào phần chênh lệch.
+:::
+
+::: answer exr:phs-thomson
+(a) \qty{0.126}{K}. (b) \qty{0.129}{K}, cao hơn dự đoán 2 %.
+:::
+
+::: solution exr:phs-thomson
+(a) Theo @eq:phs-melt-slope, nhiệt độ nóng chảy giảm $1{,}702/13{,}465 = \qty{0.126}{K}$. James Thomson đã dự đoán \qty{0.227}{°F}, cũng chính là \qty{0.126}{K} [@thomson1849].
+
+(b) Một độ Fahrenheit bằng $5/9$ kelvin, nên $0{,}232 \times 5/9 = \qty{0.129}{K}$. Kết quả đo cao hơn dự đoán 2 %. Năm 1850, một độ giảm cỡ một phần mười kelvin rất khó đọc, nên sự phù hợp tới 2 % cho thấy phép đo cẩn thận.
+:::
+
+::: answer exr:phs-glacier
+(a) \qty{27.0}{MPa}. (b) Khoảng \qty{-2.0}{°C}. (c) Khoảng \qty{-2.6}{°C}. (d) Đường thoải dần khi đi xuống, nên mỗi megapascal hạ nhiệt độ nóng chảy nhiều hơn.
+:::
+
+::: solution exr:phs-glacier
+(a) $p = \rho g h = 917 \times 9{,}81 \times 3000 = \qty{26.99}{MPa}$. Không khí thêm \qty{0.1}{MPa}, không đáng kể ở đây.
+
+(b) Thấp hơn điểm ba ở \qty{0.01}{°C} một lượng $26{,}99/13{,}465 = \qty{2.00}{K}$, nên vào khoảng \qty{-2.0}{°C}.
+
+(c) $0{,}098 \times 26{,}99 = \qty{2.64}{K}$, nên vào khoảng \qty{-2.6}{°C}. Không khí hoà tan trong nước cũng hạ nhiệt độ nóng chảy của nó.
+
+(d) Độ dốc của @eq:phs-melt-slope đúng tại điểm ba. Xuống thấp hơn, ẩn nhiệt giảm và $|\Delta v|$ tăng, nên độ dốc thoải hơn. Ở \qty{-2}{°C}, nó gần \qty{-12.2}{MPa/K}, và cùng áp suất ấy hạ nhiệt độ nóng chảy \qty{2.12}{K}.
+:::
+
+::: answer exr:phs-wire
+(a) \qty{0.818}{MPa}. (b) \qty{0.061}{K}. (c) Khối nước đá thấp hơn nhiệt độ nóng chảy \qty{18}{K}, còn dây chỉ hạ nhiệt độ ấy \qty{0.06}{K}.
+:::
+
+::: solution exr:phs-wire
+(a) Cả hai đầu cùng kéo xuống, nên dây ép lên nước đá với lực $2 \times 2{,}0 \times 9{,}81 = \qty{39.24}{N}$. Lực ấy đè lên $0{,}8 \times 60 = \qty{48}{mm^2}$, nên $p = 39{,}24/(48 \times 10^{-6}) = \qty{0.818}{MPa}$.
+
+(b) $0{,}818 \times 0{,}0743 = \qty{0.061}{K}$.
+
+(c) Nước đá ở \qty{-18}{°C} chỉ tan dưới khoảng \qty{178}{MPa}, gấp hơn hai trăm lần áp suất của dây. Trước hết, khối phải ấm lên trong phòng tới khi cách nhiệt độ nóng chảy không quá \qty{0.06}{K}, ở khắp phần dưới dây. Sau đó dây đồng mang nhiệt của sự đông đặc phía trên xuống chỗ đang tan phía dưới.
+:::
+
+::: answer exr:phs-ice-curve
+(a) \qty{-12.0}{MPa/K}; \qty{-10.0}{MPa/K}; \qty{-8.8}{MPa/K} và \qty{-7.9}{MPa/K}. (b) Tất cả đều thoải hơn \qty{-13.465}{MPa/K}, càng xuống thấp càng thoải. (c) Dưới \qty{-21.985}{°C}, không chất lỏng nào bền ở bất kì áp suất nào.
+:::
+
+::: solution exr:phs-ice-curve
+(a) Từ điểm ba, $(60{,}0 - 0{,}0006)/(-5{,}01) = \qty{-12.0}{MPa/K}$. Tiếp đến $(110{,}0 - 60{,}0)/(-5) = \qty{-10.0}{MPa/K}$, $(154{,}0 - 110{,}0)/(-5) = \qty{-8.8}{MPa/K}$ và $(193{,}7 - 154{,}0)/(-5) = \qty{-7.9}{MPa/K}$.
+
+(b) Trong @eq:phs-clapeyron, tử số giảm và mẫu số tăng. Ẩn nhiệt giảm khi hai pha lạnh đi, vì chất lỏng có nhiệt dung lớn hơn. Chất lỏng cũng bị nén nhiều hơn nước đá, nên khoảng chênh $|\Delta v|$ giữa chúng tăng theo áp suất.
+
+(c) Đường của nước đá Ih kết thúc ở \qty{-21.985}{°C} và \qty{208.566}{MPa}. Dưới nhiệt độ ấy, nén lại sẽ biến nước đá Ih thành nước đá III, chứ không thành nước. Màng nước dưới lưỡi giày ở \qty{-25}{°C} phải đến từ ma sát và từ lớp bề mặt của nước đá [@rosenberg2005].
+:::
+
+::: answer exr:phs-syringe-pull
+(a) \qty{43.4}{mL}. (b) \qty{44.4}{kPa}, nên nước dưới \qty{78.4}{°C} không sôi. (c) Làm thể tích ẩn nhỏ hơn khoảng \qty{16.5}{mL}.
+:::
+
+::: solution exr:phs-syringe-pull
+(a) Với \qty{20}{mL} nước, khoảng khí là $V_\mathrm{s} - \qty{20}{mL}$. Định luật Boyle cho $V_\mathrm{s} = 20 + 31{,}5 \times (100{,}80/57{,}87 - 1) = \qty{43.4}{mL}$, muộn hơn mười mililít so với khi có \qty{10}{mL} nước.
+
+(b) Ở \qty{60}{mL}, khoảng khí là \qty{40}{mL}, và $p = 100{,}80 \times 31{,}5/71{,}5 = \qty{44.4}{kPa}$. Nước nguội hơn \qty{78.4}{°C} có áp suất hơi bão hoà thấp hơn, và cú kéo không đạt tới được.
+
+(c) Ở \qty{65}{°C}, áp suất hơi bão hoà là \qty{25.04}{kPa} [@lemmon2026]. Với \qty{10}{mL} nước và kéo hết cỡ, $100{,}80\,V_\mathrm{d}/(V_\mathrm{d} + 50) = 25{,}04$ cho $V_\mathrm{d} = \qty{16.5}{mL}$. Đổ bi thủy tinh hoặc keo epoxy vào một phần chai để bớt không khí bị nhốt. Không khí trong ống nối cũng tính, nên hãy giữ ống ngắn.
+:::
+
+::: answer exr:phs-lab-two
+(a) \qty{2.308}{MJ/kg}. (b) \qty{2.296}{MJ/kg}. (c) Cả hai đều lệch số liệu không quá 0,5 %, như phép khớp. Bốn hàng còn lại cho thấy độ tản, từ đó cho sai số, và kiểm tra rằng các điểm nằm trên một đường thẳng.
+:::
+
+::: solution exr:phs-lab-two
+(a) Với $T_1 = \qty{363.35}{K}$, $p_1 = \qty{67.94}{kPa}$, $T_2 = \qty{351.05}{K}$ và $p_2 = \qty{41.95}{kPa}$,
+$$ L = \frac{R}{M}\,\frac{\ln(p_1/p_2)}{1/T_2 - 1/T_1} = 461.52 \times \frac{0.48215}{9.6430 \times 10^{-5}} = \qty{2.308e6}{J/kg} . $$
+
+(b) Với \qty{362.45}{K} và \qty{350.15}{K}, hiệu của $1/T$ tăng lên $9{,}6919 \times 10^{-5}$, và $L = \qty{2.296e6}{J/kg}$.
+
+(c) Phép khớp cho \qty{2.31(2)}{MJ/kg}, còn số liệu cho \qty{2.298}{MJ/kg}. Hai hàng cho một con số, nhưng không cách nào đánh giá nó. Chỉ một số đọc sai trong hai hàng ấy cũng làm $L$ dời đi vài phần trăm mà chẳng có gì báo hiệu. Sáu hàng cho độ tản quanh đường thẳng, \qty{0.29}{\%}, và từ đó cho sai số của độ dốc.
 :::

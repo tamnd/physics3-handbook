@@ -22,6 +22,9 @@ After this chapter you can:
 - use the reality of the eigenvalues, the orthogonality of the modes with a weight, and the count of their zeros;
 - expand a starting shape in modes, and read the mean-square error of a partial sum;
 - estimate the lowest eigenvalue with the Rayleigh quotient of a trial shape.
+- recognise the Legendre, Hermite and Laguerre polynomials as modes, each orthogonal with its own weight;
+- find the eigenvalues of any such problem by shooting and bisection, and check the step size;
+- measure the period and the second mode of a hanging chain from a video.
 
 ## Are you ready?
 

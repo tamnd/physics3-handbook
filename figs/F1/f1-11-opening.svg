@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.41pt" height="181.84pt" viewBox="0 0 376.41 181.84">
 <!-- figure f1-11-opening from figs/F1/f1-11-opening.py, function opening; fig:phe-opening -->
-<metadata id="m3-figure">{"name": "f1-11-opening", "source": "figs/F1/f1-11-opening.py", "function": "opening", "labels": ["fig:phe-opening"], "sha256": "14d57f990d335d112a9c67ceb459881ef06a86b588f2b1e6358e9fb36a84b004", "alt": "Five mountains side by side on one base line, drawn in light brown against a vertical axis in kilometres from 0 to 20. From left to right they are on Venus, 6.4 km high, the Moon, 7.0 km, the Earth, 10.2 km, Io, 17.5 km, and Mars, 21.9 km. The mountain of the Earth stands with its lower part in a light blue sea. Under each mountain is the name of its body and its gravity: 8.87, 1.61, 9.80, 1.80 and 3.72 metres per second squared."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-opening", "source": "figs/F1/f1-11-opening.py", "function": "opening", "labels": ["fig:phe-opening"], "sha256": "93e6b265b117ceb911725f250941ea7b55570059df9f1137a83536c5f8fdfee3", "alt": "Five mountains side by side on one base line, drawn in light brown against a vertical axis in kilometres from 0 to 20. From left to right they are on Venus, 6.4 km high, the Moon, 7.0 km, the Earth, 10.2 km, Io, 17.5 km, and Mars, 21.9 km. The mountain of the Earth stands with its lower part in a light blue sea. Under each mountain is the name of its body and its gravity: 8.87, 1.61, 9.80, 1.80 and 3.72 metres per second squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

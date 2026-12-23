@@ -20,7 +20,7 @@ For water $\ell_\mathrm{c} = \qty{2.7}{mm}$, and for mercury 1.9 mm, as B1 finds
 
 @fig:phe-drops shows the change of shape. Each drop is scaled to one width, so only its shape changes. At $\mathrm{Bo} = 0.03$ the surface holds the drop into a part of a sphere. At $\mathrm{Bo} = 54$ the top is flat, and only the edge, about $\ell_\mathrm{c}$ wide, is curved. @fig:phe-height gives the height against the half width. A small drop grows in height with its width. A wide puddle stops at a thickness of about $2\ell_\mathrm{c}\sin(\theta/2)$, which is 4.3 mm on wax [@degennes2004].
 
-::: figure fig:phe-drops {fig=f1-11-drops width=1}
+::: figure fig:phe-drops {fig=f1-11-drops width=1 interactive=phe-drop-shape}
 Drops of water on wax, with the contact angle 105°, from the equation of Young and Laplace. Their half widths are 0.5 mm, 2 mm, 5 mm and 20 mm, and each drop is scaled to the same width. The Bond number of each half width is under it. The smallest drop is a part of a sphere, and the largest is a flat puddle.
 :::
 
