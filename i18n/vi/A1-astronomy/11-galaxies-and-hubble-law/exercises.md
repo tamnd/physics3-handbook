@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/11-galaxies-and-hubble-law/exercises.md
-source_hash: "e7d12411"
+source_hash: "fd557502"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -72,4 +72,62 @@ Khoảng cách từ Mặt Trời đến bảy thiên hà, tính bằng kiloparse
 
 ::: exercise exr:hub-ellipticity (Phân loại theo hình dạng) {level=1 kind=computation}
 Ba thiên hà elip có ảnh với các trục (a) 6 và 3, (b) 4 và 4 và (c) 5 và 2, cùng đơn vị. Cho biết lớp của mỗi thiên hà theo @eq:hub-ellipticity. (d) Thiên hà ở (b) có thể dẹt không?
+:::
+
+## Định luật Hubble
+
+::: exercise exr:hub-share (Giãn nở và vận tốc riêng) {level=1 kind=computation}
+Lấy $H_0 = \qty{70}{km/(s Mpc)}$. (a) Tìm vận tốc lùi xa và dịch chuyển đỏ của thiên hà ở $\qty{20}{Mpc}$ và của thiên hà ở $\qty{150}{Mpc}$. (b) Vận tốc riêng $\qty{300}{km/s}$ bằng bao nhiêu phần của mỗi vận tốc? (c) Thiên hà nào trong hai thiên hà cho giá trị $H_0$ tốt hơn?
+:::
+
+::: exercise exr:hub-old-times (Thời gian Hubble trong quá khứ) {level=1 kind=computation}
+Tìm thời gian Hubble ứng với giá trị $\qty{625}{km/(s Mpc)}$ năm 1927 của Lemaître và giá trị $\qty{75}{km/(s Mpc)}$ năm 1958 của Sandage. So sánh mỗi thời gian với tuổi Trái Đất, 4,54 tỉ năm.
+:::
+
+::: exercise exr:hub-sun-motion (Chuyển động của Mặt Trời) {level=2 kind=computation}
+Mặt Trời chuyển động qua các thiên hà lân cận với tốc độ chừng $\qty{300}{km/s}$. Lấy $H_0 = \qty{70}{km/(s Mpc)}$ và hai thiên hà ở $\qty{2}{Mpc}$, thiên hà thứ nhất nằm thẳng phía trước Mặt Trời và thiên hà thứ hai nằm thẳng phía sau. (a) Bạn đo được vận tốc nào cho mỗi thiên hà? (b) Mỗi thiên hà cho giá trị $v/d$ nào? (c) Lặp lại (a) và (b) với hai thiên hà ở $\qty{100}{Mpc}$. (d) Vì sao Hubble phải khớp chuyển động của Mặt Trời, trong khi phép khớp ở @fig:hub-modern-law có thể bỏ qua chuyển động đó?
+:::
+
+::: exercise exr:hub-hand-fit (Khớp bằng tay) {level=2 kind=computation}
+Ba thiên hà của bài thực hành có khoảng cách và vận tốc ($\qty{44.9}{Mpc}$, $\qty{2764}{km/s}$), ($\qty{198.9}{Mpc}$, $\qty{13955}{km/s}$) và ($\qty{240.2}{Mpc}$, $\qty{17029}{km/s}$). (a) Tìm hệ số góc của đường thẳng qua gốc tọa độ và sai số theo @eq:hub-slope. (b) Tìm $v/d$ của mỗi thiên hà. (c) Thiên hà gần nhất có $v/d$ lệch nhiều nhất. Vì sao thiên hà này làm hệ số góc thay đổi ít như vậy?
+:::
+
+## Thang khoảng cách
+
+::: exercise exr:hub-phillips-use (Hiệu chỉnh siêu tân tinh) {level=2 kind=data}
+@fig:hub-exr-phillips trình bày cấp sao tuyệt đối cực đại $M_B$ của 11 siêu tân tinh ở @fig:hub-snia-curves theo độ giảm $\Delta m_{15}$. (a) Đọc trên đường thẳng cực đại của siêu tân tinh có $\Delta m_{15} = 0{,}9$ và của siêu tân tinh có 1,3. (b) Siêu tân tinh loại Ia trong thiên hà xa đạt cực đại ở $m_B = 17{,}0$ và có $\Delta m_{15} = 1{,}35$. Tìm khoảng cách bằng @eq:hub-phillips. (c) Tìm lại khoảng cách với cực đại trung bình $M_B = -18{,}950$ cho mọi siêu tân tinh. Khoảng cách thay đổi theo thừa số nào? Bỏ qua sự tắt sáng do bụi.
+:::
+
+::: figure fig:hub-exr-phillips {fig=a1-11-exr-phillips width=0.8}
+Cấp sao tuyệt đối cực đại $M_B$ của 11 siêu tân tinh ở @fig:hub-snia-curves theo độ giảm $\Delta m_{15}$ trong 15 ngày sau cực đại [@krisciunas2017], càng lên trên càng sáng. Khoảng cách lấy từ dịch chuyển đỏ với $H_0 = \qty{70}{km/(s Mpc)}$. Các đường lưới cách nhau 0,2 theo $\Delta m_{15}$ và theo $M_B$, và đường thẳng là @eq:hub-phillips (@exr:hub-phillips-use).
+:::
+
+::: exercise exr:hub-error-budget (Ngân sách sai số) {level=2 kind=computation}
+Thang có ba bậc với sai số độc lập 0,02; 0,03 và 0,04 cấp sao trong điểm không. (a) Khoảng cách ở đỉnh thang chính xác đến bao nhiêu phần trăm? (b) Sau phép hiệu chỉnh của @eq:hub-phillips, mỗi siêu tân tinh tản 0,087 cấp sao. Bạn phải lấy trung bình bao nhiêu siêu tân tinh để đưa phần sai số này xuống 0,01 cấp sao? (c) Trung bình của 42 siêu tân tinh của SH0ES cho kết quả gì? (d) Những sai số nào không giảm khi có thêm siêu tân tinh?
+:::
+
+::: exercise exr:hub-tension-galaxy (Căng thẳng Hubble với từng thiên hà) {level=1 kind=computation}
+Thiên hà ra xa với $\qty{7000}{km/s}$. (a) Tìm khoảng cách với giá trị Planck $\qty{67.4}{km/(s Mpc)}$ và với giá trị SH0ES $\qty{73.04}{km/(s Mpc)}$. (b) Tỉ số của hai khoảng cách là bao nhiêu? So sánh tỉ số với độ dịch điểm không ở @ex:hub-zero-point.
+:::
+
+## Thực hành: định luật Hubble từ quang phổ SDSS
+
+::: exercise exr:hub-read-halpha (Đọc dịch chuyển đỏ) {level=1 kind=data}
+@fig:hub-exr-halpha trình bày phần gần H-alpha trong quang phổ SDSS của ba thiên hà của bài thực hành. (a) Đọc tâm vạch ở mỗi ô. (b) Tìm dịch chuyển đỏ, vận tốc và khoảng cách của mỗi thiên hà, với H-alpha khi đứng yên ở $\qty{656.46}{nm}$ và $H_0 = \qty{69.68}{km/(s Mpc)}$. (c) Cosmicflows-4 cho $\qty{44.9}{Mpc} \pm \qty{2.1}{Mpc}$ với A, $\qty{136.3}{Mpc} \pm \qty{6.3}{Mpc}$ với B và $\qty{240.2}{Mpc} \pm \qty{11.1}{Mpc}$ với C. Thiên hà nào lệch nhiều hơn sai số, và vì sao? (d) Sai số 0,5 nm khi đọc làm vận tốc thay đổi bao nhiêu?
+:::
+
+::: figure fig:hub-exr-halpha {fig=a1-11-exr-halpha width=1}
+Quang phổ SDSS của ba thiên hà của bài thực hành gần H-alpha, trong bộ dữ liệu `sdss-galaxies` [@almeida2023]. (A) NGC 4332, (B) PGC 3496225 và (C) PGC 214560. Bước sóng tính trong chân không, và mỗi thông lượng được chuẩn hóa theo đỉnh của ô tương ứng. Đường đứt nét đánh dấu H-alpha khi đứng yên, $\qty{656.46}{nm}$, và các đường lưới mảnh cách nhau 1 nm (@exr:hub-read-halpha).
+:::
+
+::: exercise exr:hub-weights (Trọng số trong bài thực hành) {level=2 kind=computation}
+Trong @eq:hub-lab-variance, lấy $\sigma_\mathrm{p} = \qty{300}{km/s}$ và $H = \qty{69.68}{km/(s Mpc)}$. NGC 4332 nằm ở $\qty{44.9}{Mpc} \pm \qty{2.1}{Mpc}$, với $\sigma_v = \qty{2}{km/s}$. PGC 4401478 nằm ở $\qty{225.2}{Mpc} \pm \qty{13.5}{Mpc}$, với $\sigma_v = \qty{3}{km/s}$. (a) Tìm $\sigma_i$ của mỗi thiên hà. (b) Tìm trọng số $d_i^2/\sigma_i^2$ của mỗi thiên hà trong @eq:hub-weighted-slope. (c) Thiên hà nào kéo hệ số góc mạnh hơn, và vì sao?
+:::
+
+::: exercise exr:hub-pulls (Các sai số có đúng không?) {level=3 kind=data}
+Độ kéo của thiên hà là phần dư tính theo đơn vị sai số, $p = (v_i - H d_i)/\sigma_i$, với $\sigma_i$ từ @eq:hub-lab-variance. @fig:hub-exr-pulls trình bày độ kéo của 988 thiên hà trong phép khớp ở @fig:hub-modern-law. Nếu các sai số đúng, các độ kéo tuân theo đường cong chuẩn với trung bình 0 và độ tản 1. (a) Trong 988 độ kéo, 708 nằm giữa $-1$ và 1, 930 nằm giữa $-2$ và 2, và 11 nằm xa 0 hơn 3. Đường cong chuẩn dự kiến bao nhiêu trong mỗi trường hợp? (b) Các độ kéo có độ tản 1,058. Trung bình, các sai số $\sigma_i$ nhỏ quá bao nhiêu? (c) Các độ kéo lệch khỏi đường cong chuẩn nhiều nhất ở đâu? Điều gì có thể gây ra độ kéo lớn nhất, 6,88?
+:::
+
+::: figure fig:hub-exr-pulls {fig=a1-11-exr-pulls width=0.8}
+Độ kéo $p = (v_i - H d_i)/\sigma_i$ của 988 thiên hà có siêu tân tinh ở @fig:hub-modern-law [@tully2023], từ kết quả xuất của `hubblefit`, trong các ngăn rộng 0,5. Đường cong là đường cong chuẩn với trung bình 0 và độ tản 1, được nhân lên cho 988 thiên hà (@exr:hub-pulls).
 :::

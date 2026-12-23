@@ -5721,6 +5721,11 @@ entries:
     home: A1
     source: university textbooks
     note: the explosion of a white dwarf, used as a standard candle
+  - en: Hubble tension
+    vi: căng thẳng Hubble
+    home: A1
+    source: Vietnamese science press
+    note: the gap between the two measured values of H_0, from the distance ladder and from the cosmic microwave background
   - en: separation of variables
     vi: phương pháp tách biến
     home: F4
