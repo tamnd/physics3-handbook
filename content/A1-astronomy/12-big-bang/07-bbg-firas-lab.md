@@ -6,7 +6,7 @@ title: "Lab: the temperature of the universe"
 
 ## The record
 
-The final FIRAS spectrum is Table 4 of Fixsen and his colleagues [@fixsen1996], as NASA LAMBDA publishes it. The book keeps a copy in `data/A1/cobe-firas/`, in the file `extract/firas-monopole.csv`. Each line holds the wavenumber $1/\lambda$ in $\mathrm{cm^{-1}}$, the measured intensity in megajanskys per steradian, and its 1-sigma uncertainty in kilojanskys per steradian. One jansky is $\qty{1e-26}{W/(m^2.Hz)}$, so the intensity is a power for each square metre, each hertz and each steradian of sky. Two more columns give the residual from a curve at $\qty{2.725}{K}$ and the model of the dust of the galaxy that was taken away.
+The final FIRAS spectrum is Table 4 of Fixsen and his colleagues [@fixsen1996], as NASA LAMBDA publishes it. The book keeps a copy in `data/A1/cobe-firas/`, in the file `extract/firas-monopole.csv`. Each line holds the wavenumber $1/\lambda$ in $\mathrm{cm^{-1}}$, the measured intensity in megajanskys per steradian, and its 1-sigma uncertainty in kilojanskys per steradian. One jansky is $\qty{1e-26}{W/(m^2 Hz)}$, so the intensity is a power for each square metre, each hertz and each steradian of sky. Two more columns give the residual from a curve at $\qty{2.725}{K}$ and the model of the dust of the galaxy that was taken away.
 
 Six lines of the table:
 
@@ -25,7 +25,7 @@ The uncertainties are tiny. At the peak, near $\qty{5.45}{cm^{-1}}$, the point i
 
 FIRAS counts the intensity for each unit of frequency, so the lab needs the Planck curve in that form. Multiply the wavenumber by $c$ to get the frequency, $\nu = c/\lambda$, so that $\qty{1}{cm^{-1}}$ is $\qty{29.98}{GHz}$. A black body at the temperature $T$ gives
 $$ I_\nu = \frac{2 h \nu^3}{c^2} \, \frac{1}{e^{h\nu/k_\mathrm{B} T} - 1} , $$ {#eq:bbg-planck-nu}
-in $\mathrm{W/(m^2.Hz)}$ for each steradian. This is the curve of @eq:spc-planck, rewritten for a band of fixed width in frequency.
+in $\mathrm{W/(m^2\,Hz)}$ for each steradian. This is the curve of @eq:spc-planck, rewritten for a band of fixed width in frequency.
 
 How do we judge a curve against points that each have their own uncertainty? A point with a small error should count for more than a point with a large one. For each point, take the gap between the data and the curve, measured in units of that point's uncertainty, and add up the squares:
 $$ \chi^2(T) = \sum_{i=1}^{43} \left( \frac{I_i - I_\nu(\nu_i, T)}{\sigma_i} \right)^2 . $$ {#eq:bbg-chi2}
@@ -43,7 +43,7 @@ The best temperature is the one that makes $\chi^2$ smallest. If the errors are 
 *Analysis.*
 
 1. Turn each wavenumber into a frequency in hertz, and each uncertainty into MJy/sr, by dividing by 1000. Plot the intensity against the frequency.
-2. Write @eq:bbg-planck-nu as a formula in the spreadsheet or program, with the result in MJy/sr. One MJy/sr is $\qty{1e-20}{W/(m^2.Hz)}$ for each steradian.
+2. Write @eq:bbg-planck-nu as a formula in the spreadsheet or program, with the result in MJy/sr. One MJy/sr is $\qty{1e-20}{W/(m^2 Hz)}$ for each steradian.
 3. Compute $\chi^2$ of @eq:bbg-chi2 for temperatures from $\qty{2.70}{K}$ to $\qty{2.75}{K}$ in steps of $\qty{0.001}{K}$. Find the step with the smallest value.
 4. Repeat near that step with a step of $\qty{1e-6}{K}$. Find the best temperature, the lowest $\chi^2$, and the two temperatures where $\chi^2$ is larger by 1.
 5. For each point, compute the residual $(I_i - I_\nu)/\sigma_i$ at the best temperature, and plot it against the frequency. Count the points beyond 1 and beyond 2.

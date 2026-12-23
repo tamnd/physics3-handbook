@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/12-big-bang/summary.md
-source_hash: e925b1b4
+source_hash: ee050918
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -44,5 +44,5 @@ reviewed_by: ""
 | tỉ số nơtron trên prôton khi cân bằng | $n/p$ | $e^{-Q/k_\mathrm{B} T}$ | 1 |
 | tỉ phần khối lượng của heli | $Y$ | $2x/(1 + x)$, $x = n/p$ | 1 |
 | thời gian Hubble | $t_\mathrm{H}$ | $1/H_0$ | $\mathrm{s}$ |
-| đường cong Planck trên mỗi đơn vị tần số | $I_\nu$ | $(2h\nu^3/c^2)/(e^{h\nu/k_\mathrm{B} T} - 1)$ | $\mathrm{W/(m^2.Hz)}$ cho mỗi steradian |
+| đường cong Planck trên mỗi đơn vị tần số | $I_\nu$ | $(2h\nu^3/c^2)/(e^{h\nu/k_\mathrm{B} T} - 1)$ | $\mathrm{W/(m^2\,Hz)}$ cho mỗi steradian |
 | độ tốt của một phép khớp | $\chi^2$ | $\sum ((I_i - I_\nu)/\sigma_i)^2$ | 1 |

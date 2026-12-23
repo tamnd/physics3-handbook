@@ -40,5 +40,5 @@ title: Summary
 | ratio of neutrons to protons in balance | $n/p$ | $e^{-Q/k_\mathrm{B} T}$ | 1 |
 | mass fraction of helium | $Y$ | $2x/(1 + x)$, $x = n/p$ | 1 |
 | Hubble time | $t_\mathrm{H}$ | $1/H_0$ | $\mathrm{s}$ |
-| Planck curve for each unit of frequency | $I_\nu$ | $(2h\nu^3/c^2)/(e^{h\nu/k_\mathrm{B} T} - 1)$ | $\mathrm{W/(m^2.Hz)}$ for each steradian |
+| Planck curve for each unit of frequency | $I_\nu$ | $(2h\nu^3/c^2)/(e^{h\nu/k_\mathrm{B} T} - 1)$ | $\mathrm{W/(m^2\,Hz)}$ for each steradian |
 | goodness of a fit | $\chi^2$ | $\sum ((I_i - I_\nu)/\sigma_i)^2$ | 1 |

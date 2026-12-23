@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nhiệt độ của vũ trụ"
 source: content/A1-astronomy/12-big-bang/07-bbg-firas-lab.md
-source_hash: 5f78f8c3
+source_hash: 93162af1
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Bản ghi
 
-Phổ FIRAS cuối cùng là Bảng 4 của Fixsen và các đồng nghiệp [@fixsen1996], như NASA LAMBDA công bố. Sách giữ một bản sao trong `data/A1/cobe-firas/`, ở tệp `extract/firas-monopole.csv`. Mỗi dòng ghi số sóng $1/\lambda$ theo $\mathrm{cm^{-1}}$, cường độ đo được theo megajansky trên steradian, và sai số 1 sigma của nó theo kilojansky trên steradian. Một jansky là $\qty{1e-26}{W/(m^2.Hz)}$, nên cường độ là công suất trên mỗi mét vuông, mỗi héc và mỗi steradian của bầu trời. Hai cột nữa cho phần dư so với một đường cong ở $\qty{2.725}{K}$ và mô hình bụi của thiên hà đã được trừ đi.
+Phổ FIRAS cuối cùng là Bảng 4 của Fixsen và các đồng nghiệp [@fixsen1996], như NASA LAMBDA công bố. Sách giữ một bản sao trong `data/A1/cobe-firas/`, ở tệp `extract/firas-monopole.csv`. Mỗi dòng ghi số sóng $1/\lambda$ theo $\mathrm{cm^{-1}}$, cường độ đo được theo megajansky trên steradian, và sai số 1 sigma của nó theo kilojansky trên steradian. Một jansky là $\qty{1e-26}{W/(m^2 Hz)}$, nên cường độ là công suất trên mỗi mét vuông, mỗi héc và mỗi steradian của bầu trời. Hai cột nữa cho phần dư so với một đường cong ở $\qty{2.725}{K}$ và mô hình bụi của thiên hà đã được trừ đi.
 
 Sáu dòng của bảng:
 
@@ -29,7 +29,7 @@ Các sai số rất nhỏ. Ở đỉnh, gần $\qty{5.45}{cm^{-1}}$, điểm đo
 
 FIRAS đo cường độ trên mỗi đơn vị tần số, nên bài thực hành cần đường cong Planck ở dạng đó. Nhân số sóng với $c$ để được tần số, $\nu = c/\lambda$, nên $\qty{1}{cm^{-1}}$ ứng với $\qty{29.98}{GHz}$. Một vật đen ở nhiệt độ $T$ cho
 $$ I_\nu = \frac{2 h \nu^3}{c^2} \, \frac{1}{e^{h\nu/k_\mathrm{B} T} - 1} , $$ {#eq:bbg-planck-nu}
-theo $\mathrm{W/(m^2.Hz)}$ cho mỗi steradian. Đây là đường cong của @eq:spc-planck, viết lại cho một dải có bề rộng cố định theo tần số.
+theo $\mathrm{W/(m^2\,Hz)}$ cho mỗi steradian. Đây là đường cong của @eq:spc-planck, viết lại cho một dải có bề rộng cố định theo tần số.
 
 Làm sao đánh giá một đường cong so với các điểm có độ bất định riêng? Một điểm có sai số nhỏ nên được tính nặng hơn một điểm có sai số lớn. Với mỗi điểm, lấy khoảng cách giữa dữ liệu và đường cong, đo theo đơn vị độ bất định của điểm đó, rồi cộng các bình phương:
 $$ \chi^2(T) = \sum_{i=1}^{43} \left( \frac{I_i - I_\nu(\nu_i, T)}{\sigma_i} \right)^2 . $$ {#eq:bbg-chi2}
@@ -47,7 +47,7 @@ Nhiệt độ tốt nhất là nhiệt độ làm $\chi^2$ nhỏ nhất. Nếu c
 *Phân tích.*
 
 1. Đổi mỗi số sóng thành tần số theo héc, và mỗi sai số thành MJy/sr bằng cách chia cho 1000. Vẽ cường độ theo tần số.
-2. Viết @eq:bbg-planck-nu thành một công thức trong bảng tính hoặc chương trình, với kết quả theo MJy/sr. Một MJy/sr là $\qty{1e-20}{W/(m^2.Hz)}$ cho mỗi steradian.
+2. Viết @eq:bbg-planck-nu thành một công thức trong bảng tính hoặc chương trình, với kết quả theo MJy/sr. Một MJy/sr là $\qty{1e-20}{W/(m^2 Hz)}$ cho mỗi steradian.
 3. Tính $\chi^2$ của @eq:bbg-chi2 cho các nhiệt độ từ $\qty{2.70}{K}$ tới $\qty{2.75}{K}$ theo bước $\qty{0.001}{K}$. Tìm bước có giá trị nhỏ nhất.
 4. Lặp lại gần bước đó với bước $\qty{1e-6}{K}$. Tìm nhiệt độ tốt nhất, $\chi^2$ thấp nhất, và hai nhiệt độ ở đó $\chi^2$ lớn hơn 1.
 5. Với mỗi điểm, tính phần dư $(I_i - I_\nu)/\sigma_i$ ở nhiệt độ tốt nhất, rồi vẽ nó theo tần số. Đếm các điểm vượt quá 1 và vượt quá 2.

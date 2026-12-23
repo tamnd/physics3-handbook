@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="171.93pt" viewBox="0 0 300.94 171.93">
 <!-- figure a1-12-lab-chi2 from figs/A1/a1-12-lab-chi2.py, function lab_chi2; fig:bbg-lab-chi2 -->
-<metadata id="m3-figure">{"name": "a1-12-lab-chi2", "source": "figs/A1/a1-12-lab-chi2.py", "function": "lab_chi2", "labels": ["fig:bbg-lab-chi2"], "sha256": "3c91ab8b2910bd396acb6c5d9e24a3b038f3148625ef12980260cc68414aaa59", "alt": "A graph of chi squared against the temperature, given as microkelvins above 2.725 K, from minus 10 to 40. The curve is a parabola with its lowest point, 45.1, at 15 microkelvins, that is 2.725015 K. A level line 1 higher, at 46.1, cuts the parabola at 2.725008 K and 2.725023 K, 8 microkelvins either side, which is the 1-sigma uncertainty of the temperature. At 2.725 K chi squared is 49.2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-lab-chi2", "source": "figs/A1/a1-12-lab-chi2.py", "function": "lab_chi2", "labels": ["fig:bbg-lab-chi2"], "sha256": "306e60cb0195d716fc8f608f1d4bec0d8139a407e5958f9657794fe17ddff086", "alt": "A graph of chi squared against the temperature, given as microkelvins above 2.725 K, from minus 10 to 40. The curve is a parabola with its lowest point, 45.1, at 15 microkelvins, that is 2.725015 K. A level line 1 higher, at 46.1, cuts the parabola at 2.725008 K and 2.725023 K, 8 microkelvins either side, which is the 1-sigma uncertainty of the temperature. At 2.725 K chi squared is 49.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
