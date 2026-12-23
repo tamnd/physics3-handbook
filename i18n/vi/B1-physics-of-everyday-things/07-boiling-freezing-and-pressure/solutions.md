@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/solutions.md
-source_hash: "c30beaa5"
+source_hash: "b1c0f33f"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bol-meter
-(a) $E = \qty{0.154}{kWh} \times \qty{3.6e6}{J/kWh} = \qty{5.544e5}{J}$, và khối lượng nước đã sôi bay đi là $\qty{1.712}{kg} - \qty{1.483}{kg} = \qty{0.229}{kg}$.
+(a) $E = \qty{0.154}{kW.h} \times \qty{3.6e6}{J/(kW.h)} = \qty{5.544e5}{J}$, và khối lượng nước đã sôi bay đi là $\qty{1.712}{kg} - \qty{1.483}{kg} = \qty{0.229}{kg}$.
 
 (b) $L_\mathrm{v} = \qty{5.544e5}{J}/\qty{0.229}{kg} = \qty{2.42e6}{J/kg}$, tức $\qty{2420}{kJ/kg}$. Giá trị này cao hơn $\qty{2256}{kJ/kg}$ 7,3 phần trăm.
 

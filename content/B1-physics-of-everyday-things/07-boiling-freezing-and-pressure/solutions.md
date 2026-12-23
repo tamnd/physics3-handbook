@@ -87,7 +87,7 @@ title: Solutions
 :::
 
 ::: solution exr:bol-meter
-(a) $E = \qty{0.154}{kWh} \times \qty{3.6e6}{J/kWh} = \qty{5.544e5}{J}$, and the mass that boiled away is $\qty{1.712}{kg} - \qty{1.483}{kg} = \qty{0.229}{kg}$.
+(a) $E = \qty{0.154}{kW.h} \times \qty{3.6e6}{J/(kW.h)} = \qty{5.544e5}{J}$, and the mass that boiled away is $\qty{1.712}{kg} - \qty{1.483}{kg} = \qty{0.229}{kg}$.
 
 (b) $L_\mathrm{v} = \qty{5.544e5}{J}/\qty{0.229}{kg} = \qty{2.42e6}{J/kg}$, or $\qty{2420}{kJ/kg}$. This is 7.3 percent above $\qty{2256}{kJ/kg}$.
 

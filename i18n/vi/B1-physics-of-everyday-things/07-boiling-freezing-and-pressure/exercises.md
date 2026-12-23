@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/exercises.md
-source_hash: "b082e227"
+source_hash: "00019834"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Các số đọc mô phỏng của khí áp kế điện thoại trên đường
 ## Nóng chảy, sôi, bay hơi
 
 ::: exercise exr:bol-meter (Nhiệt hóa hơi từ công tơ điện cắm) {level=2 kind=data}
-Một ấm đun nước đặt trên cân nhà bếp, và phích cắm của nó đi qua một công tơ điện cắm. Nước sôi, và nắp ấm được giữ mở để ấm không tự ngắt. Trong $\qty{300}{s}$ sôi, công tơ đếm được $\qty{0.154}{kWh}$, và khối lượng giảm từ $\qty{1.712}{kg}$ xuống $\qty{1.483}{kg}$. Các số đọc này là mô phỏng. (a) Hãy tìm năng lượng tính bằng jun và khối lượng nước đã sôi bay đi. (b) Hãy tìm $L_\mathrm{v}$ từ các số đọc này, và so sánh với $\qty{2256}{kJ/kg}$. (c) Nếu giá trị đúng là $\qty{2256}{kJ/kg}$, hãy tìm công suất trung bình mà ấm mất cho căn phòng khi đang sôi. (d) Vì sao phương pháp này cần nước sôi suốt thời gian đo, chứ không chỉ nóng?
+Một ấm đun nước đặt trên cân nhà bếp, và phích cắm của nó đi qua một công tơ điện cắm. Nước sôi, và nắp ấm được giữ mở để ấm không tự ngắt. Trong $\qty{300}{s}$ sôi, công tơ đếm được $\qty{0.154}{kW.h}$, và khối lượng giảm từ $\qty{1.712}{kg}$ xuống $\qty{1.483}{kg}$. Các số đọc này là mô phỏng. (a) Hãy tìm năng lượng tính bằng jun và khối lượng nước đã sôi bay đi. (b) Hãy tìm $L_\mathrm{v}$ từ các số đọc này, và so sánh với $\qty{2256}{kJ/kg}$. (c) Nếu giá trị đúng là $\qty{2256}{kJ/kg}$, hãy tìm công suất trung bình mà ấm mất cho căn phòng khi đang sôi. (d) Vì sao phương pháp này cần nước sôi suốt thời gian đo, chứ không chỉ nóng?
 :::
 
 ::: exercise exr:bol-iced-tea (Đá trong cốc trà) {level=1 kind=computation}

@@ -31,7 +31,7 @@ Simulated readings of a phone barometer on the road to Đà Lạt (open dots) ag
 ## Melting, boiling, evaporation
 
 ::: exercise exr:bol-meter (The latent heat from an energy meter) {level=2 kind=data}
-A kettle stands on a kitchen scale, and its plug goes through an energy meter. The water boils, and the lid is held open so that the kettle does not switch off. Over $\qty{300}{s}$ of boiling the meter counts $\qty{0.154}{kWh}$, and the mass falls from $\qty{1.712}{kg}$ to $\qty{1.483}{kg}$. These readings are simulated. (a) Find the energy in joules and the mass that boiled away. (b) Find $L_\mathrm{v}$ from these readings, and compare it with $\qty{2256}{kJ/kg}$. (c) If the true value is $\qty{2256}{kJ/kg}$, find the mean power that the kettle loses to the room while it boils. (d) Why does the method need the water to boil all the time, and not only to be hot?
+A kettle stands on a kitchen scale, and its plug goes through an energy meter. The water boils, and the lid is held open so that the kettle does not switch off. Over $\qty{300}{s}$ of boiling the meter counts $\qty{0.154}{kW.h}$, and the mass falls from $\qty{1.712}{kg}$ to $\qty{1.483}{kg}$. These readings are simulated. (a) Find the energy in joules and the mass that boiled away. (b) Find $L_\mathrm{v}$ from these readings, and compare it with $\qty{2256}{kJ/kg}$. (c) If the true value is $\qty{2256}{kJ/kg}$, find the mean power that the kettle loses to the room while it boils. (d) Why does the method need the water to boil all the time, and not only to be hot?
 :::
 
 ::: exercise exr:bol-iced-tea (Ice in a glass of tea) {level=1 kind=computation}
