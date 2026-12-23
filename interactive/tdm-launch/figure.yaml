@@ -46,8 +46,8 @@ say:
     en: "The table has the same height, so the time in the air is still {t} s. The range is proportional to the launch speed: {vv} m/s gives {R} m."
     vi: "Bàn vẫn cao như cũ, nên thời gian bay vẫn là {t} s. Tầm xa tỉ lệ với tốc độ ném: {vv} m/s cho {R} m."
   same-speed:
-    en: "A higher table gives a longer time in the air, {t} s, and so a longer range, {R} m. Four times the height gives twice the range."
-    vi: "Bàn cao hơn cho thời gian bay dài hơn, {t} s, nên tầm xa lớn hơn, {R} m. Chiều cao gấp bốn lần cho tầm xa gấp đôi."
+    en: "The launch speed is still 1.5 m/s, but the new height changes the time in the air to {t} s and the range to {R} m. Four times the height gives twice the range."
+    vi: "Tốc độ ném vẫn là 1,5 m/s, nhưng chiều cao mới làm thời gian bay đổi thành {t} s và tầm xa đổi thành {R} m. Chiều cao gấp bốn lần cho tầm xa gấp đôi."
   other:
     en: "The height sets the time in the air, {t} s. In this time the ball moves across at {vv} m/s, so it lands {R} m from the table."
     vi: "Chiều cao quyết định thời gian bay, {t} s. Trong thời gian đó quả bóng đi theo chiều ngang với {vv} m/s, nên nó chạm sàn cách bàn {R} m."

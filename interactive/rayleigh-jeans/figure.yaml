@@ -1,0 +1,60 @@
+# Q1, chapter 1, fig:cri-firas. The FIRAS spectrum of the cosmic microwave background against the Rayleigh-Jeans
+# law at the temperature that the reader sets, on the axes of the still picture figs/Q1/q1-01-firas.py. At 2.725 K
+# the law lies above all 43 points (1.93, 5.8 and 37 times the measured values of ex:cri-firas-low). A lower T
+# brings the law down to the first points, but it still rises as nu^2 far above the peak and the fall of the
+# measured spectrum: no temperature makes the law fit.
+inputs:
+  - key: T
+    label:
+      en: "Temperature, <var>T</var> (K)"
+      vi: "Nhiệt độ, <var>T</var> (K)"
+    min: 0.2
+    max: 3
+    step: 0.005
+    start: 2.725
+readout:
+  - key: r1
+    label:
+      en: "Law over FIRAS at 68 GHz"
+      vi: "Định luật chia cho FIRAS ở 68 GHz"
+    unit: ""
+    digits: 2
+  - key: rp
+    label:
+      en: "Law over FIRAS at the peak, 163 GHz"
+      vi: "Định luật chia cho FIRAS ở đỉnh, 163 GHz"
+    unit: ""
+    digits: 2
+  - key: r3
+    label:
+      en: "Law over FIRAS at 299 GHz"
+      vi: "Định luật chia cho FIRAS ở 299 GHz"
+    unit: ""
+    digits: 1
+  - key: above
+    label:
+      en: "Points above the curve, of 43"
+      vi: "Số điểm nằm trên đường cong, trong 43"
+    unit: ""
+    digits: 0
+say:
+  over:
+    en: "The law lies above all 43 points. At 299 GHz it is {r3} times the measured value."
+    vi: "Định luật nằm trên cả 43 điểm. Ở 299 GHz nó gấp {r3} lần giá trị đo."
+  across:
+    en: "The law now lies below {above} points at low frequency, but at 299 GHz it is still {r3} times the measured value."
+    vi: "Giờ định luật nằm dưới {above} điểm ở tần số thấp, nhưng ở 299 GHz nó vẫn gấp {r3} lần giá trị đo."
+checks:
+  # the three ratios of ex:cri-firas-low at 2.725 K, B = 2 nu^2 k_B T / c^2 with the CODATA constants against the
+  # points 1, 8 and 18 of data/Q1/cobe-firas, computed in Python; the number of points above the law
+  - in: {}
+    out: {r1: 1.9316763382843523, rp: 5.828171674193175, r3: 36.678799179492685, above: 0, say: over}
+  # the temperature that matches the first point: the peak is still 3 times too high
+  - in: {T: 1.41}
+    out: {r1: 0.9995095915526373, rp: 3.0156778204082118, r3: 18.978754804801714, above: 1, say: across}
+  - in: {T: 1.0}
+    out: {r1: 0.7088720507465514, rp: 2.138778596034193, r3: 13.460109790639518, above: 3, say: across}
+  - in: {T: 0.5}
+    out: {r1: 0.3544360253732757, rp: 1.0693892980170965, r3: 6.730054895319759, above: 7, say: across}
+  - in: {T: 3}
+    out: {r1: 2.1266161522396536, rp: 6.416335788102578, r3: 40.38032937191854, above: 0, say: over}

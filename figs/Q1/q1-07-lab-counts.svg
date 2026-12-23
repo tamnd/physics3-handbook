@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.16pt" height="142.24pt" viewBox="0 0 376.16 142.24">
 <!-- figure q1-07-lab-counts from figs/Q1/q1-07-lab-counts.py, function lab_counts; fig:dcy-lab-counts -->
-<metadata id="m3-figure">{"name": "q1-07-lab-counts", "source": "figs/Q1/q1-07-lab-counts.py", "function": "lab_counts", "labels": ["fig:dcy-lab-counts"], "sha256": "be78b8f4bc63bf11b8228014ab12ebf97b389547b9a9fc34a7d461960132df2d", "alt": "Two panels. Panel (a): dots of the counts in each interval of 10 seconds, from 0 to 15, against the time, from 0 to 45 minutes. A dashed vertical line at 30 minutes is labelled salt in. Up to 30 minutes the dots scatter between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with the mean 3.844 lie close to the tops of the bars."}</metadata>
+<metadata id="m3-figure">{"name": "q1-07-lab-counts", "source": "figs/Q1/q1-07-lab-counts.py", "function": "lab_counts", "labels": ["fig:dcy-lab-counts"], "sha256": "53cf26ba00a72cce0d1741f83a3477b9667e3abcbe0dd65bb7006d256072be87", "alt": "Two panels. Panel (a): dots of the counts in each interval of 10 seconds, from 0 to 15, against the time, from 0 to 45 minutes. A dashed vertical line at 30 minutes is labelled salt in. Up to 30 minutes the dots scatter between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with the mean 3.844 scatter about the tops of the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -496,14 +496,14 @@
 <use xlink:href="#glyph-1-3" x="21.334" y="8.547"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="117.088" y="28.106"/>
-<use xlink:href="#glyph-2-4" x="120.566" y="28.106"/>
-<use xlink:href="#glyph-2-5" x="124.642" y="28.106"/>
-<use xlink:href="#glyph-2-6" x="126.997" y="28.106"/>
+<use xlink:href="#glyph-2-3" x="84.434" y="28.106"/>
+<use xlink:href="#glyph-2-4" x="87.912" y="28.106"/>
+<use xlink:href="#glyph-2-5" x="91.988" y="28.106"/>
+<use xlink:href="#glyph-2-6" x="94.342" y="28.106"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="132.045" y="28.106"/>
-<use xlink:href="#glyph-2-2" x="134.462" y="28.106"/>
+<use xlink:href="#glyph-2-1" x="99.39" y="28.106"/>
+<use xlink:href="#glyph-2-2" x="101.807" y="28.106"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 71.47 88.98 L 56.08 88.98 C 55.53 88.98 55.09 89.42 55.09 89.97 L 55.09 96.49 C 55.09 97.04 55.53 97.48 56.08 97.48 L 71.47 97.48 C 72.02 97.48 72.46 97.04 72.46 96.49 L 72.46 89.97 C 72.46 89.42 72.02 88.98 71.47 88.98 Z M 71.47 88.98 "/>
 <g fill="#1f2328">

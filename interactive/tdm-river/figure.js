@@ -45,7 +45,7 @@ phbFigure("tdm-river", (function () {
     var anchor = nx > 0.35 ? "start" : nx < -0.35 ? "end" : "middle";
     var x = mx + nx * 9, y = my + ny * 9 + 4, k, b;
     // keep the box clear of the slope of the arrow
-    if (anchor === "middle") y += (ny > 0 ? 1 : -1) * (w / 2) * Math.min(Math.abs(dy / (dx || 1e-9)), 3);
+    if (anchor === "middle") y += (ny > 0 ? 0 : -4) + (ny > 0 ? 1 : -1) * (w / 2) * Math.min(Math.abs(dy / (dx || 1e-9)), 3);
     else x += (nx > 0 ? 1 : -1) * 6.5 * Math.min(Math.abs(dx / (dy || 1e-9)), 3);
     for (k = 0; k < 6; k++) {
       b = [anchor === "start" ? x : anchor === "end" ? x - w : x - w / 2, y - 10];

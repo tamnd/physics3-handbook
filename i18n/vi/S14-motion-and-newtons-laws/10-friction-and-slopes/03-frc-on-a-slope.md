@@ -107,7 +107,7 @@ Người công nhân đẩy thùng hàng khối lượng \qty{30}{kg} lên mặt
 
 Dữ kiện: $m = \qty{30}{kg}$; $g = \const{g}$; $L = \qty{2.6}{m}$; $h = \qty{1.0}{m}$; $\mu_k = 0{,}40$.
 
-Ước lượng: trọng lượng khoảng \qty{300}{N}, và mặt dốc lên cao khoảng 0,4 chiều dài của nó. Vậy thành phần dọc theo mặt dốc hơn \qty{100}{N} một chút, và lực ma sát cộng thêm chừng ấy nữa.
+Ước lượng: trọng lượng khoảng \qty{300}{N}, và mặt dốc lên cao khoảng 0,4 chiều dài. Vậy thành phần dọc theo mặt dốc hơn \qty{100}{N} một chút, và lực ma sát cộng thêm chừng ấy nữa.
 
 *Một vật:* thùng hàng. *Các lực tác dụng lên nó:* trọng lượng; phản lực pháp tuyến của mặt dốc; lực ma sát của mặt dốc, hướng xuống dốc; và lực đẩy, hướng lên dốc. *Một trục:* dọc theo mặt dốc, chiều dương hướng lên dốc. Cạnh đáy là
 $$ d = \sqrt{L^2 - h^2} = \qty{2.4}{m} , $$

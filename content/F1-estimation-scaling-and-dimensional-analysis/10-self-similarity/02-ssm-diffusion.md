@@ -77,7 +77,7 @@ The steps are independent, each with the mean 0 and the variance $a^{2}$, and va
 $$ D = \frac{a^{2}}{2\tau} . $$ {#eq:ssm-walk-d}
 Many walkers released at one point spread as the Gaussian of @eq:ssm-gauss. @fig:ssm-walk shows this for 2000 simulated walkers of 1000 steps each.
 
-::: figure fig:ssm-walk {fig=f1-10-walk width=1}
+::: figure fig:ssm-walk {fig=f1-10-walk width=1 interactive=ssm-random-walk}
 Simulated random walks of steps of $\pm 1$. On the left, five walks of 1000 steps against the number of steps, with the curves $\pm\sqrt{N}$. On the right, the histogram of the end points of 2000 walks after 1000 steps, with the Gaussian of the standard deviation $\sqrt{1000}$.
 :::
 

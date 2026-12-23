@@ -67,7 +67,7 @@ Keep the counter closed in its case, and never touch its board when it is on: th
 :::
 :::
 
-::: figure fig:dcy-lab-counts {fig=q1-07-lab-counts width=1 alt="Two panels. Panel (a): dots of the counts in each interval of 10 seconds, from 0 to 15, against the time, from 0 to 45 minutes. A dashed vertical line at 30 minutes is labelled salt in. Up to 30 minutes the dots scatter between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with the mean 3.844 lie close to the tops of the bars."}
+::: figure fig:dcy-lab-counts {fig=q1-07-lab-counts width=1 alt="Two panels. Panel (a): dots of the counts in each interval of 10 seconds, from 0 to 15, against the time, from 0 to 45 minutes. A dashed vertical line at 30 minutes is labelled salt in. Up to 30 minutes the dots scatter between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with the mean 3.844 scatter about the tops of the bars."}
 The simulated sample record of the lab, not a measurement. (a) The counts in each interval of 10 s against the time; the salt goes under the tube at 30 min. (b) The histogram of the 180 background counts (bars) and the Poisson law with the mean 3.844 (dots).
 :::
 

@@ -2,7 +2,7 @@
 title: Two motions at once
 ---
 
-The Predict box asked which of two balls reaches the floor first: one that drops from the edge of a table, or one pushed off sideways at the same instant. This section gives the answer.
+Which ball reaches the floor first: one dropped from the edge of a table, or one pushed off sideways at the same instant? The Predict box asked this, and this section gives the answer.
 
 ## One click or two
 
@@ -28,7 +28,7 @@ $$ x = v_x t . $$ {#eq:tdm-x}
 Down: the ball is in free fall, with $a_y = -g$, as in Chapter 4. It leaves the table horizontally, so its vertical velocity starts at zero, as for a ball dropped from rest. @eq:ffa-drop-v and @eq:ffa-drop-y give
 $$ v_y = -g t , \qquad y = -\frac{1}{2} g t^2 . $$
 
-The two motions share only the time $t$. In @fig:tdm-xy-time the graph of $x$ is a straight line with the slope $v_x$, and the graph of $y$ is the parabola of a fall from rest, the same as for ball A.
+The two motions share only the time $t$. In @fig:tdm-xy-time the graph of $x$ is a straight line with the slope $v_x$. The graph of $y$ is the parabola of a fall from rest, the same as for ball A.
 
 ::: figure fig:tdm-xy-time {fig=s14-05-xy-time width=1}
 The positions of ball B of @fig:tdm-two-balls against the time, with the origin at the edge of the table. (a) The horizontal position $x$, a straight line with the slope \qty{1.5}{m/s}. (b) The vertical position $y$, the parabola of a fall from rest; ball A has the same graph. The dots are the flashes of @fig:tdm-two-balls.

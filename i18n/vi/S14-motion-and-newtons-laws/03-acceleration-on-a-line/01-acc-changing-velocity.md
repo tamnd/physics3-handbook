@@ -1,12 +1,12 @@
 ---
 title: Vận tốc thay đổi
 source: content/S14-motion-and-newtons-laws/03-acceleration-on-a-line/01-acc-changing-velocity.md
-source_hash: "041aea15"
+source_hash: "4b0c61d4"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 2 đã đo vị trí của một vật thay đổi nhanh đến đâu. Mục này đo, theo cùng cách đó, vận tốc của vật thay đổi nhanh đến đâu, có dấu.
+Chương 2 đã đo vị trí của một vật thay đổi nhanh đến đâu. Còn vận tốc của vật thay đổi nhanh đến đâu? Mục này đo điều đó theo cùng cách, có dấu.
 
 ## Tốc độ thay đổi của vận tốc
 
@@ -20,7 +20,7 @@ Vận tốc của chiếc xe ở @fig:acc-opening tại mỗi giây tròn. Các 
 $$ a = \frac{\Delta v}{\Delta t}. $$ {#eq:acc-definition}
 Đơn vị của nó là đơn vị của vận tốc chia cho đơn vị của thời gian, (m/s)/s, được viết là m/s² và đọc là "mét trên giây bình phương". Một gia tốc \qty{2.5}{m/s^2} có nghĩa là vận tốc thay đổi \qty{2.5}{m/s} trong mỗi giây.
 
-Vận tốc của chiếc xe ở @fig:acc-velocity-steps thay đổi những lượng bằng nhau trong những thời gian bằng nhau. Khi đó gia tốc của nó là *không đổi*, và @eq:acc-definition cho cùng một giá trị với mọi khoảng thời gian. Nếu vận tốc thay đổi những lượng không bằng nhau trong những thời gian bằng nhau, thì $\Delta v / \Delta t$ chỉ là gia tốc trung bình trong khoảng thời gian đó, như $\bar v$ là vận tốc trung bình ở @sec:vel-average. @sec:acc-velocity-graphs tìm gia tốc tại một thời điểm.
+Vận tốc của chiếc xe ở @fig:acc-velocity-steps thay đổi những lượng bằng nhau trong những thời gian bằng nhau. Khi đó gia tốc của nó là *không đổi*, và @eq:acc-definition cho cùng một giá trị với mọi khoảng thời gian. Nếu vận tốc thay đổi những lượng không bằng nhau trong những thời gian bằng nhau, thì $\Delta v / \Delta t$ chỉ là gia tốc trung bình trong khoảng thời gian đó, giống như $\bar v$ ở @sec:vel-average. @sec:acc-velocity-graphs tìm gia tốc tại một thời điểm.
 
 Trong lời nói hằng ngày, "tăng tốc" có nghĩa là "đi nhanh hơn". Trong vật lí, một gia tốc là bất kì sự thay đổi nào của vận tốc. Chậm lại cũng là một gia tốc, và một sự đổi hướng cũng vậy; Chương 5 nói về điều đó cho chuyển động trong một mặt phẳng.
 
@@ -50,9 +50,9 @@ Một vật nhanh lên hay chậm lại phụ thuộc vào dấu của cả $v$ 
 Bốn trường hợp về dấu của vận tốc $v$ (mũi tên rỗng) và gia tốc $a$ (mũi tên mảnh) của một chiếc ô tô trên đường, với trục $x$ hướng sang phải. Hãy so sánh hai mũi tên trong mỗi ô với chữ phía trên chúng.
 :::
 
-Quy tắc là: một vật nhanh lên khi $v$ và $a$ cùng dấu, và nó chậm lại khi chúng trái dấu. Quy tắc này đúng tại mỗi thời điểm mà $v$ khác không. Tại một thời điểm có $v = 0$, vật đứng yên trong thời điểm đó, và dấu của $a$ cho biết nó bắt đầu chuyển động theo chiều nào.
+Quy tắc là: một vật nhanh lên khi $v$ và $a$ cùng dấu, và nó chậm lại khi chúng trái dấu. Quy tắc này đúng tại mỗi thời điểm mà $v$ khác không. Tại một thời điểm có $v = 0$, vật đứng yên trong thời điểm đó. Khi đó dấu của $a$ cho biết vật bắt đầu chuyển động theo chiều nào.
 
-Vậy một gia tốc âm không phải lúc nào cũng có nghĩa là chậm lại. Điều này trả lời ô Dự đoán ở đầu chương. Xe A chạy về phía đông, theo chiều dương, và chậm lại: vận tốc của nó giảm về không, và gia tốc của nó là âm. Xe B chạy về phía tây: vận tốc của nó là âm, và khi xe chậm lại thì vận tốc tăng lên về không, nên gia tốc của nó là dương. Dấu của một gia tốc phụ thuộc vào chiều dương mà bạn chọn. Các chữ "nhanh lên" và "chậm lại" thì không.
+Gia tốc âm có phải lúc nào cũng có nghĩa là chậm lại không? Không, và điều này trả lời ô Dự đoán ở đầu chương. Xe A chạy về phía đông, theo chiều dương, và chậm lại: vận tốc của nó giảm về không, và gia tốc của nó là âm. Xe B chạy về phía tây: vận tốc của nó là âm, và khi xe chậm lại thì vận tốc tăng lên về không, nên gia tốc của nó là dương. Dấu của gia tốc phụ thuộc vào chiều dương mà bạn chọn, nhưng các chữ "nhanh lên" và "chậm lại" thì không.
 
 ::: example ex:acc-cyclist (Một người đi xe đạp phanh)
 Một người đi xe đạp chạy trên một con đường thẳng với \qty{8}{m/s} và phanh tới khi dừng hẳn trong \qty{2}{s}, @fig:acc-cyclist. Lấy chiều đi của xe làm chiều dương, và giả sử gia tốc không đổi. Tìm gia tốc và quãng đường mà người đi xe đạp đi được trong lúc phanh.

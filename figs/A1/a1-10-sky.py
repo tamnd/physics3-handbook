@@ -76,7 +76,7 @@ assert band > 2 * high, (band, high)
 assert LAT[TOP] > 44 and LAT[BOTTOM - 1] < -44
 
 STARS = {int(r["hr"]): (float(r["l_deg"]), float(r["b_deg"])) for r in rows(os.path.join(IMAGES, "sky-stars.csv"))}
-NAMES = [("Auriga", 1708, "center"), ("Cygnus", 7924, "left"), ("Sagittarius", 7121, "left"),
+NAMES = [("Auriga", 1708, "left"), ("Cygnus", 7924, "left"), ("Sagittarius", 7121, "left"),
          ("Scorpius", 6134, "right")]
 LTICKS = [(180, r"180^\circ"), (90, r"90^\circ"), (0, r"0^\circ"), (-90, r"270^\circ")]
 BTICKS = [(30, r"30^\circ"), (0, r"0^\circ"), (-30, r"-30^\circ")]
@@ -105,7 +105,7 @@ def frame(c, ticks_below: bool):
 
 @figure("a1-10-sky", size=(FULL, 3.4), panels=2, cols=1, alt=ALT)
 def sky(a, b):
-    a.view(-18, 301, -H - 3, 10)
+    a.view(-24, 301, -H - 3, 10)
     negative(a, VIS[TOP:BOTTOM], EDGES_V)
     frame(a, False)
     for name, hr, pos in NAMES:
@@ -113,7 +113,7 @@ def sky(a, b):
         a.segment((x, 0), (x, 2.5), color="ink", width=style.AXIS)
         a.text((x, 2.5), name, pos="above" if pos == "center" else "above " + pos, gap=1)
     a.caption = "visible light"
-    b.view(-18, 301, -H - 12, 1)
+    b.view(-24, 301, -H - 12, 1)
     negative(b, NIR[TOP:BOTTOM], EDGES_IR)
     frame(b, True)
     x0, y0 = x_of(0), y_of(9)

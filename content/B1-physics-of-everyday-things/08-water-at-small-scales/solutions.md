@@ -30,6 +30,18 @@ title: Solutions
 3. Neither. Water meets silver at $\qty{90}{°}$, so $\cos\theta_\mathrm{c} = 0$ and $h = 0$. The surface meets the wall flat and pulls neither up nor down.
 :::
 
+::: answer chk:srf-viscosity
+1. By @eq:srf-viscosity, $F = \qty{0.08}{Pa.s} \times \qty{0.010}{m^2} \times \qty{0.020}{m/s}/\qty{5.0e-4}{m} = \qty{0.032}{N}$.
+2. The terminal speed grows as $r^2$, so the wider drop falls 4 times faster.
+3. Faster at $\qty{60}{°C}$. The speed goes as $1/\eta$, so it grows by the factor $\qty{1.00e-3}{Pa.s}/\qty{4.66e-4}{Pa.s} = 2.15$.
+:::
+
+::: answer chk:srf-tea-leaves
+1. Now $\Omega = \qty{12.6}{rad/s}$, twice as fast, so by @eq:srf-dip the dip is four times as large: $(\qty{12.6}{rad/s})^2 \times (\qty{0.040}{m})^2/(2 \times \qty{9.81}{m/s^2}) = \qty{0.0129}{m}$, or $\qty{12.9}{mm}$.
+2. The pressure step towards the centre is the same at every depth. The fast water above needs all of it to move on its circle. The slow water near the bottom needs less, so the step pushes it inwards.
+3. By @eq:srf-layer, $\delta = \sqrt{\qty{7e-3}{m^2/s}/\qty{6.28}{rad/s}} = \qty{0.033}{m}$, or $\qty{3.3}{cm}$. That is about the depth of the honey in a cup, so there is no thin layer. The bottom slows the whole cup of honey, and it stops almost at once.
+:::
+
 ## Problems
 
 ::: answer exr:srf-ring
@@ -197,4 +209,121 @@ $$ h x = \frac{2 \times \qty{0.0727}{N/m} \times \qty{0.12}{m}}{\qty{998.2}{kg/m
 (b) $e = 2 \times \qty{2.72}{mm} \times \sin\qty{45}{°} = \qty{3.85}{mm}$.
 
 (c) The area is $\pi \times (\qty{0.10}{m})^2 = \qty{0.0314}{m^2}$, so the volume is $\qty{0.0314}{m^2} \times \qty{4.37e-3}{m} = \qty{1.37e-4}{m^3}$, or $\qty{137}{mL}$. This leaves out the rounded edge, which holds a little less water.
+:::
+
+::: answer exr:srf-honey-plate
+(a) $\qty{1.0}{N}$. (b) $\qty{1.0e-4}{N}$. (c) $\qty{1.0}{cm}$.
+:::
+
+::: solution exr:srf-honey-plate
+(a) By @eq:srf-viscosity,
+$$ F = \frac{\qty{10}{Pa.s} \times \qty{2.0e-3}{m^2} \times \qty{0.050}{m/s}}{\qty{1.0e-3}{m}} = \qty{1.0}{N} . $$
+
+(b) Water has $\eta = \qty{1.00e-3}{Pa.s}$, ten thousand times less, so $F = \qty{1.0e-4}{N}$. You would not feel it.
+
+(c) The force goes as $1/d$. To fall from $\qty{1.0}{N}$ to $\qty{0.10}{N}$ the layer must be ten times thicker, $\qty{10}{mm}$ or $\qty{1.0}{cm}$. A thick layer of honey spreads more easily than a thin one.
+:::
+
+::: answer exr:srf-viscosity-data
+(a) At $\qty{20}{°C}$: $\qty{1.00e-3}{Pa.s}$ and $\qty{998.2}{kg/m^3}$; at $\qty{80}{°C}$: $\qty{3.54e-4}{Pa.s}$ and $\qty{971.8}{kg/m^3}$. (b) 2.82. (c) 2.87.
+:::
+
+::: solution exr:srf-viscosity-data
+(a) The rows at $\qty{19.953}{°C}$ and $\qty{20.576}{°C}$ give $\eta = \qty{1.00e-3}{Pa.s}$ and $\rho = \qty{998.2}{kg/m^3}$ at $\qty{20}{°C}$. The rows at $\qty{79.783}{°C}$ and $\qty{80.406}{°C}$ have $\eta$ from $\qty{3.5500e-4}{Pa.s}$ to $\qty{3.5225e-4}{Pa.s}$. So at $\qty{80}{°C}$, $\eta = \qty{3.54e-4}{Pa.s}$ and $\rho = \qty{971.8}{kg/m^3}$.
+
+(b) $\qty{1.00e-3}{Pa.s}/\qty{3.54e-4}{Pa.s} = 2.82$.
+
+(c) By @eq:srf-terminal the speed goes as $(\rho_\mathrm{s} - \rho_\mathrm{f})/\eta$. The ratio of the speeds is
+$$ \frac{\qty{2650}{kg/m^3} - \qty{971.8}{kg/m^3}}{\qty{2650}{kg/m^3} - \qty{998.2}{kg/m^3}} \times 2.82 = 1.016 \times 2.82 = 2.87 . $$
+Nearly all of the change comes from the viscosity; the lighter hot water adds less than 2 percent.
+:::
+
+::: answer exr:srf-fog-fall
+(a) $\qty{3.00e-3}{m/s}$. (b) $\qty{3.33e5}{s}$, about four days. (c) $\mathrm{Re} = 0.0020$.
+:::
+
+::: solution exr:srf-fog-fall
+(a) By @eq:srf-terminal,
+$$ v_\mathrm{t} = \frac{2 \times (\qty{998.2}{kg/m^3} - \qty{1.20}{kg/m^3}) \times \qty{9.81}{m/s^2} \times (\qty{5.0e-6}{m})^2}{9 \times \qty{1.81e-5}{Pa.s}} = \qty{3.00e-3}{m/s} , $$
+a quarter of the speed of the drop of $\qty{10}{µm}$, since the radius is half as large.
+
+(b) $t = \qty{1000}{m}/\qty{3.00e-3}{m/s} = \qty{3.33e5}{s}$. That is $3.33 \times 10^{5}/86400 = 3.9$ days. Long before that, the faint updrafts in a cloud carry the drop up and down.
+
+(c) $\mathrm{Re} = \qty{1.20}{kg/m^3} \times \qty{3.00e-3}{m/s} \times \qty{1.0e-5}{m}/\qty{1.81e-5}{Pa.s} = 0.0020$, far below 1, so Stokes's law holds.
+:::
+
+::: answer exr:srf-falling-ball
+(a) $\qty{0.0102}{m/s}$. (b) $\qty{1.41}{Pa.s}$. (c) $\mathrm{Re} = 0.018$.
+:::
+
+::: solution exr:srf-falling-ball
+(a) $v_\mathrm{t} = \qty{0.100}{m}/\qty{9.8}{s} = \qty{0.0102}{m/s}$.
+
+(b) Solve @eq:srf-terminal for $\eta$:
+$$ \eta = \frac{2(\rho_\mathrm{s} - \rho_\mathrm{f})g r^2}{9 v_\mathrm{t}} = \frac{2 \times (\qty{7850}{kg/m^3} - \qty{1261}{kg/m^3}) \times \qty{9.81}{m/s^2} \times (\qty{1.0e-3}{m})^2}{9 \times \qty{0.0102}{m/s}} = \qty{1.41}{Pa.s} . $$
+
+(c) With the diameter, $\mathrm{Re} = \qty{1261}{kg/m^3} \times \qty{0.0102}{m/s} \times \qty{2.0e-3}{m}/\qty{1.41}{Pa.s} = 0.018$. That is well below 1, so the law holds. In a real jar the walls slow the ball a little, so the jar should be several centimetres wide.
+:::
+
+::: hint exr:srf-coast
+The mass is the density times the volume $4\pi r^3/3$. The drag at the start is $6\pi\eta r v$, and the time is the momentum over this drag. For (d), write $\mathrm{Re} = \rho v (2r)/\eta$.
+:::
+
+::: answer exr:srf-coast
+(a) $m = 4\pi r^3\rho/3$ and $m v$. (b) $\tau = 2\rho r^2/(9\eta)$. (c) $\qty{2.22e-7}{s}$ and $\qty{6.7e-12}{m}$. (d) The distance is $\mathrm{Re}/18$ diameters.
+:::
+
+::: solution exr:srf-coast
+(a) The volume is $4\pi r^3/3$, so $m = 4\pi r^3\rho/3$ and the momentum is $m v = 4\pi r^3\rho v/3$.
+
+(b) The drag at the start is $6\pi\eta r v$. The momentum over the drag is
+$$ \tau = \frac{4\pi r^3\rho v/3}{6\pi\eta r v} = \frac{2\rho r^2}{9\eta} . $$
+The speed cancels, so the stopping time does not depend on how fast the sphere moves. The drag falls as the sphere slows, so this is a time scale, not the moment it stops.
+
+(c) $\tau = 2 \times \qty{998.2}{kg/m^3} \times (\qty{1.0e-6}{m})^2/(9 \times \qty{1.00e-3}{Pa.s}) = \qty{2.22e-7}{s}$, and $v\tau = \qty{3.0e-5}{m/s} \times \qty{2.22e-7}{s} = \qty{6.7e-12}{m}$.
+
+(d) The distance over the diameter is
+$$ \frac{v\tau}{2r} = \frac{2\rho r^2 v}{9\eta \times 2r} = \frac{\rho v r}{9\eta} = \frac{1}{18}\,\frac{\rho v (2r)}{\eta} = \frac{\mathrm{Re}}{18} . $$
+For the bacterium $\mathrm{Re} = 6.0 \times 10^{-5}$, so it coasts $3.3 \times 10^{-6}$ of its own size, as in (c). At low Reynolds number nothing coasts: a body moves only while it pushes.
+:::
+
+::: answer exr:srf-spin-down
+(a) $\qty{9.42}{rad/s}$ and $\qty{11.3}{mm}$. (b) $\qty{111}{Pa}$. (c) $\qty{0.326}{mm}$ and $\qty{26.1}{s}$. (d) 245 times.
+:::
+
+::: solution exr:srf-spin-down
+(a) $\Omega = 2\pi \times 1.5$ turns each second $= \qty{9.42}{rad/s}$. By @eq:srf-dip,
+$$ \Delta z = \frac{(\qty{9.42}{rad/s})^2 \times (\qty{0.050}{m})^2}{2 \times \qty{9.81}{m/s^2}} = \qty{0.0113}{m} = \qty{11.3}{mm} . $$
+
+(b) $\rho g\,\Delta z = \qty{998.2}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{0.0113}{m} = \qty{111}{Pa}$.
+
+(c) By @eq:srf-layer, $\delta = \sqrt{\qty{1.00e-6}{m^2/s}/\qty{9.42}{rad/s}} = \qty{3.26e-4}{m}$, or $\qty{0.326}{mm}$. Then
+$$ \tau = \frac{H}{\Omega\delta} = \frac{\qty{0.080}{m}}{\qty{9.42}{rad/s} \times \qty{3.26e-4}{m}} = \qty{26.1}{s} . $$
+
+(d) $H^2/\nu = (\qty{0.080}{m})^2/\qty{1.00e-6}{m^2/s} = \qty{6400}{s}$, which is $6400/26.1 = 245$ times longer. The deeper mug spins a little longer than the cup of tea, but still for well under a minute.
+:::
+
+::: answer exr:srf-river-bend
+(a) $\qty{6.9}{cm}$. (b) $\qty{27.5}{cm}$. (c) The beach lies on the inner bank; the water is deepest along the outer bank.
+:::
+
+::: solution exr:srf-river-bend
+(a) $v^2 w/(gR) = (\qty{1.5}{m/s})^2 \times \qty{30}{m}/(\qty{9.81}{m/s^2} \times \qty{100}{m}) = \qty{0.069}{m}$, or $\qty{6.9}{cm}$.
+
+(b) The tilt goes as $v^2$, so twice the speed gives four times the tilt: $(\qty{3.0}{m/s})^2 \times \qty{30}{m}/(\qty{9.81}{m/s^2} \times \qty{100}{m}) = \qty{0.275}{m}$, or $\qty{27.5}{cm}$.
+
+(c) The tilt pushes the slow water near the bed towards the inner bank. It carries sand there and drops it as a point bar, so the beach lies on the inner bank. The fast water at the surface moves to the outer bank and dives down along it. There it scours the bed, so the water is deepest along the outer bank. A flood, with four times the tilt, moves much more sand.
+:::
+
+::: answer exr:srf-lab-fit
+(a) $\qty{8.0}{cm^2}$, $\qty{7.8}{cm^2}$, $\qty{8.0}{cm^2}$, $\qty{8.4}{cm^2}$ and $\qty{8.0}{cm^2}$, with the mean $k = \qty{8.04}{cm^2}$. (b) $\qty{0.0656}{N/m}$. (c) About $\qty{26}{°}$.
+:::
+
+::: solution exr:srf-lab-fit
+(a) The products are $4.0 \times 2 = 8.0$, $2.6 \times 3 = 7.8$, $2.0 \times 4 = 8.0$, $1.4 \times 6 = 8.4$ and $1.0 \times 8 = 8.0$, all in square centimetres. They scatter by a few percent about the mean $k = \qty{8.04}{cm^2}$, so the line is a hyperbola within the errors of reading.
+
+(b) As in the lab,
+$$ \gamma\cos\theta_\mathrm{c} = \frac{k\rho g d_0}{2x_0} = \frac{\qty{8.04e-4}{m^2} \times \qty{998.2}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{2.0e-3}{m}}{2 \times \qty{0.12}{m}} = \qty{0.0656}{N/m} . $$
+
+(c) $\cos\theta_\mathrm{c} = 0.0656/0.0727 = 0.902$, so $\theta_\mathrm{c}$ is about $\qty{26}{°}$. The clean glass of @exr:srf-plates would give $k = \qty{8.91}{cm^2}$. These plates hold a trace of grease.
 :::

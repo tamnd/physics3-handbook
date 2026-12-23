@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.59pt" height="153.36pt" viewBox="0 0 261.59 153.36">
 <!-- figure f1-10-yields from figs/F1/f1-10-yields.py, function yields; fig:ssm-yields -->
-<metadata id="m3-figure">{"name": "f1-10-yields", "source": "figs/F1/f1-10-yields.py", "function": "yields", "labels": ["fig:ssm-yields"], "sha256": "77509caaeaeb4fff616bf550e98c87bd6506be3f107a69e2e02d57e231278bb1", "alt": "A chart of five rows with a dot in each, against the energy E in kilotons, from 10 to 30 across. From the top: blast law with xi 0 = 1, at about 19.5; blast law with xi 0 = 1.033, in the accent, at about 16.6, with a bar from about 15.3 to 17.8; Taylor 1950, at 16.8; Department of Energy, at 21; Selby and colleagues 2021, at 24.8, with a bar from 22.8 to 26.8."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-yields", "source": "figs/F1/f1-10-yields.py", "function": "yields", "labels": ["fig:ssm-yields"], "sha256": "e07d42af0d922f4dc4755d0d1e52ba8e06f92cc993286234261498ecfec70b1d", "alt": "A chart of five rows with a dot in each, against the energy E in kilotons, from 10 to 30 across. From the top: blast law with xi 0 = 1, at about 19.5; blast law with xi 0 = 1.033, in the accent, at about 16.6, with a bar from about 15.3 to 17.8; Taylor 1950, at 16.8; Department of Energy, at 21; Selby and colleagues 2021, at 24.8, with a bar from 22.8 to 26.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

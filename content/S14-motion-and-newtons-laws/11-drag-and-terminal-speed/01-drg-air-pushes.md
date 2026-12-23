@@ -10,7 +10,7 @@ Air is made of molecules that fill the space around a body. A moving body must p
 
 The words "relative to the air" matter: on a still day, the drag on a car points backward along the road. A cyclist who rides into a head wind feels more drag than on a still day at the same speed. A feather in a gust can even feel a drag that pushes it forward. In this chapter the air is still, so the drag points against the velocity of the body.
 
-The drag depends on the shape of the body and on the way it faces the air. @fig:drg-hand-window shows the hand in the window at one speed. Held flat, it slices through the air, and the drag is small. With the palm forward, it must push a large area of air aside, and the drag is much larger.
+The drag depends on the shape of the body and on the way it faces the air. @fig:drg-hand-window shows the hand at one speed: held flat, it slices through the air, and the drag is small. With the palm forward, it must push a large area of air aside, and the drag is much larger.
 
 ::: figure fig:drg-hand-window {fig=s14-11-hand-window width=0.9}
 A hand held out of the window of a car that moves to the right, seen from the side, with the air streaming past it. (a) The hand flat. (b) The palm forward. Look at the length of the arrow of the drag of the air in each panel.
@@ -24,7 +24,7 @@ For a body of everyday size that moves through air at more than about a metre pe
 
 $$ F_D = b v^2 , $$ {#eq:drg-quadratic}
 
-where $v$ is the speed of the body relative to the air. The number $b$ is the **drag factor** of the body. It depends on the size and the shape of the body, and on the air. Its unit is the kilogram per metre, because $\mathrm{kg/m} \times \mathrm{m^2/s^2} = \mathrm{kg\,m/s^2}$, the newton. The drag points against the velocity of the body relative to the air.
+where $v$ is the speed of the body relative to the air. The number $b$ is the **drag factor** of the body, which depends on its size, its shape and the air. Its unit is the kilogram per metre, because $\mathrm{kg/m} \times \mathrm{m^2/s^2} = \mathrm{kg\,m/s^2}$, the newton. The drag points against the velocity of the body relative to the air.
 
 Like the rules of friction in @sec:frc-friction, @eq:drg-quadratic is a model with conditions, not an exact law [@ling2016, Section 6.4]. It holds well for a car, a ball, a cyclist, a skydiver and a raindrop of a millimetre or more. It fails for small and slow bodies, such as dust and the tiny drops of fog, and @sec:drg-raindrops shows how. @fig:drg-drag-speed draws the model for a car as a graph: a curve that starts flat and grows steeper and steeper.
 

@@ -16,7 +16,7 @@ Harlow Shapley noticed this in 1918. If the clusters form a ball around the cent
 
 ## Distances from variable stars
 
-Shapley used the stars in the clusters that change their brightness. In a globular cluster, many of them change with a period of about half a day, and all of them have about the same mean brightness. They are the RR Lyrae stars, named after the first one found. Their mean absolute magnitude is about $M_V = +0.6$ [@harris1996]. So their mean magnitude $V$ in a cluster gives its distance by @eq:mwy-modulus-extinction.
+Shapley used the stars in the clusters that change their brightness. In a globular cluster, many of them change with a period of about half a day. All of them have about the same mean brightness. They are the RR Lyrae stars, named after the first one found. Their mean absolute magnitude is about $M_V = +0.6$ [@harris1996]. So their mean magnitude $V$ in a cluster gives its distance by @eq:mwy-modulus-extinction.
 
 ::: example ex:mwy-m3 (The distance of M3)
 The RR Lyrae stars of the globular cluster M3 have a mean magnitude $V = 15.64$, and the colour excess toward M3 is $E(B-V) = 0.01$ [@harris1996]. Find its distance.

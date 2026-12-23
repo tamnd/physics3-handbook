@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/notes.md
-source_hash: "f487e775"
+source_hash: "02c47aa5"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Robert Hooke giảng bài về lò xo năm 1678 [@hooke1678]. Ông không chỉ thử các lò xo cuộn bằng dây kim loại. Một dây thẳng dài, một dây cót đồng hồ dẹt và một thanh gỗ kẹp chặt một đầu đều tuân theo quy tắc này. Mỗi vật uốn cong hay giãn ra tỉ lệ thuận với tải.
 
-Thomas Young, một bác sĩ và nhà vật lí ở London, đi bước tiếp theo trong các bài giảng năm 1807 [@young1807, Lecture 13]. Ông viết rằng độ giãn của một thanh có tiết diện đều tỉ lệ thuận với lực. Đó là một định luật "do Tiến sĩ Hooke phát hiện". Rồi ông gán cho mỗi vật liệu một con số chỉ độ cứng của nó. Ông gọi số này là môđun đàn hồi của vật liệu. Ông hình dung nó là chiều cao của một cột làm bằng chính vật liệu đó. Ông nhận thấy chiều cao này như nhau với thanh dày và thanh mảnh. Với thép, ông cho con số gần 1500 dặm. Một cột thép cao như vậy sẽ ép lên đế của nó với khoảng 190 gigapascal. Con số này gần với 200 trong bảng ở @sec:spr-materials. Những người viết sau ông đổi cột này thành một ứng suất, và đặt tên ông cho môđun đó.
+Thomas Young, một bác sĩ và nhà vật lí ở London, đi bước tiếp theo trong các bài giảng năm 1807 [@young1807, Lecture 13]. Ông viết rằng độ giãn của một thanh có tiết diện đều tỉ lệ thuận với lực. Đó là một định luật "do Tiến sĩ Hooke phát hiện". Rồi ông gán cho mỗi vật liệu một con số chỉ độ cứng của nó. Ông gọi số này là môđun đàn hồi của vật liệu và hình dung nó là chiều cao của một cột làm bằng chính vật liệu đó. Ông nhận thấy chiều cao này như nhau với thanh dày và thanh mảnh. Với thép, ông cho con số gần 1500 dặm. Một cột thép cao như vậy sẽ ép lên đế với khoảng 190 gigapascal, gần với 200 trong bảng ở @sec:spr-materials. Những người viết sau ông đổi cột này thành một ứng suất, và đặt tên ông cho môđun đó.
 
 ## Ứng dụng ngày nay
 
 Cân nhà bếp và cân hành lý vẫn dùng lò xo, dù nhiều loại nay giấu lò xo bên trong. Cân điện tử có một thanh kim loại ngắn, bị uốn cong một chút xíu dưới tải. Một lá kim loại mỏng dán trên thanh giãn ra cùng thanh. Mạch điện tử đổi biến dạng tỉ đối của lá thành số chỉ.
 
-Kĩ sư giữ ứng suất trong cáp, cầu hay thang máy thấp hơn giới hạn đàn hồi rất nhiều. Khi đó mỗi bộ phận luôn trở về chiều dài cũ. Họ chọn vật liệu theo suất Young và ứng suất làm đứt của nó, và chọn kích thước theo tải. Dây leo núi thì ngược lại. Nó được làm để giãn nhiều, nhờ vậy hãm người leo núi đang rơi một cách êm, không gây lực căng lớn đột ngột.
+Kĩ sư giữ ứng suất trong cáp, cầu hay thang máy thấp hơn giới hạn đàn hồi rất nhiều, để mỗi bộ phận luôn trở về chiều dài cũ. Họ chọn vật liệu theo suất Young và ứng suất làm đứt của nó, và chọn kích thước theo tải. Dây leo núi thì ngược lại. Nó được làm để giãn nhiều, nhờ vậy hãm người leo núi đang rơi một cách êm, không gây lực căng lớn đột ngột.
 
 Cơ thể cũng dùng những ý tưởng này. Gân nối cơ với xương và truyền lực kéo của cơ, như một sợi dây. Với suất Young khoảng \qty{1}{GPa}, gân giãn ra một chút ở mỗi bước chân rồi bật trở lại.
 

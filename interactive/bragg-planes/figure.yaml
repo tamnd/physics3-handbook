@@ -1,0 +1,65 @@
+# Q1, chapter 5, fig:xry-bragg-planes. The extra path 2 d sin theta between neighbouring planes and the intensity
+# of the waves from N planes against the glancing angle, for Mo K-alpha 1 (71.07 pm) on rock salt (d = 0.28194 nm).
+# The intensity is near its whole value only where the extra path is close to a whole number of wavelengths
+# (eq:xry-bragg). With 8 planes the angle 7.5 degrees, a quarter of a degree from the first order, still gives
+# 76 percent; with 30 planes it gives 0.4 percent. A crystal has thousands of planes, so its peaks are narrow.
+inputs:
+  - key: th
+    label:
+      en: "Glancing angle, <var>θ</var> (°)"
+      vi: "Góc trượt, <var>θ</var> (°)"
+    min: 3
+    max: 33
+    step: 0.01
+    start: 7.5
+  - key: N
+    label:
+      en: "Number of planes, <var>N</var>"
+      vi: "Số mặt phẳng, <var>N</var>"
+    min: 2
+    max: 30
+    step: 1
+    start: 8
+readout:
+  - key: path
+    label:
+      en: "Extra path, 2<var>d</var> sin <var>θ</var>"
+      vi: "Hiệu đường đi, 2<var>d</var> sin <var>θ</var>"
+    unit: "<var>λ</var>"
+    digits: 3
+  - key: n
+    label:
+      en: "Nearest whole number"
+      vi: "Số nguyên gần nhất"
+    unit: ""
+    digits: 0
+  - key: I
+    label:
+      en: "Intensity over its value in phase"
+      vi: "Cường độ so với giá trị khi cùng pha"
+    unit: "%"
+    digits: 1
+say:
+  bright:
+    en: "The extra path is {path} wavelengths, close to {n}, and the waves of the planes give {I} percent of the intensity in phase."
+    vi: "Hiệu đường đi là {path} bước sóng, gần với {n}, và sóng từ các mặt phẳng cho {I} phần trăm cường độ khi cùng pha."
+  dark:
+    en: "The extra path is {path} wavelengths, and the waves of the planes nearly cancel: {I} percent of the intensity in phase."
+    vi: "Hiệu đường đi là {path} bước sóng, và sóng từ các mặt phẳng gần như triệt tiêu nhau: {I} phần trăm cường độ khi cùng pha."
+checks:
+  # 2 d sin(theta)/lambda and 100 sin^2(N phi/2)/(N^2 sin^2(phi/2)), phi = 2 pi times the extra path, computed in
+  # Python; the orders of eq:xry-bragg lie at 7.241, 14.600, 22.217 and 30.275 degrees
+  - in: {}
+    out: {path: 1.035614313620975, n: 1, I: 76.30720061006544, say: bright}
+  - in: {N: 30}
+    out: {path: 1.035614313620975, n: 1, I: 0.4056077158864228, say: dark}
+  - in: {th: 7.24}
+    out: {path: 0.999907764809087, n: 1, I: 99.99982367575285, say: bright}
+  - in: {th: 10}
+    out: {path: 1.3777505898808033, n: 1, I: 0.008672768457672545, say: dark}
+  - in: {th: 14.62, N: 20}
+    out: {path: 2.002635943015552, n: 2, I: 99.09125675163651, say: bright}
+  - in: {th: 30.27, N: 2}
+    out: {path: 3.9994101968528804, n: 4, I: 99.99965666868295, say: bright}
+  - in: {th: 3}
+    out: {path: 0.4152412974007482, n: 0, I: 1.205943129664977, say: dark}
