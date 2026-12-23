@@ -1,0 +1,13 @@
+key: carluccio2013
+type: article
+authors: [Giuseppe Carluccio, Danilo Erricolo, Sukhoon Oh, Christopher M. Collins]
+title: An Approach to Rapid Calculation of Temperature Change in Tissue Using Spatial Filters to Approximate Effects of Thermal Conduction
+journal: IEEE Transactions on Biomedical Engineering
+volume: 60
+number: 6
+year: 2013
+pages: 1735-1741
+doi: 10.1109/TBME.2013.2241764
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4040531/
+open: true
+note: A fast method to compute how tissue warms in a medical scanner. T1 Chapter 5 takes from its Table II the properties of skin, a thermal conductivity of 0.37 W/(m K), a density of 1109 kg/m³ and a specific heat capacity of 3391 J/(kg K).

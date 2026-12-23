@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-08-bc.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'Betelgeuse': 'Betelgeuse'
+'Rigel': 'Rigel'
+'main sequence': 'dãy chính'
+'red supergiants': 'sao siêu khổng lồ đỏ'
+'A graph of the bolometric correction, from minus 6 at the bottom to 0.6 at the top, against temperature on a log scale from 50 000 kelvin at the left to 2400 kelvin at the right. A chain of blue dots for main-sequence stars forms an arch: from minus 4 at 45 000 kelvin it rises to a top near 0 between 7000 and 8000 kelvin and falls again to minus 5.6 at 2570 kelvin. The Sun sits near the top at minus 0.07. Five hollow circles for red supergiant models run from minus 0.9 at 4000 kelvin to minus 2.2 at 3500 kelvin, a little below the dwarfs, and Betelgeuse sits among them at minus 1.6. Rigel sits at minus 0.8 at 12 000 kelvin, close to the dwarfs.': 'Đồ thị của hiệu chỉnh toàn phần, từ âm 6 ở dưới đến 0,6 ở trên, theo nhiệt độ trên thang lôgarit từ 50 000 kelvin ở bên trái đến 2400 kelvin ở bên phải. Một chuỗi chấm xanh cho các sao dãy chính tạo thành một vòm: từ âm 4 ở 45 000 kelvin, nó lên tới đỉnh gần 0 giữa 7000 và 8000 kelvin rồi lại xuống âm 5,6 ở 2570 kelvin. Mặt Trời nằm gần đỉnh, ở âm 0,07. Năm vòng tròn rỗng cho các mô hình sao siêu khổng lồ đỏ đi từ âm 0,9 ở 4000 kelvin đến âm 2,2 ở 3500 kelvin, hơi thấp hơn các sao lùn, và Betelgeuse nằm giữa chúng ở âm 1,6. Rigel nằm ở âm 0,8 tại 12 000 kelvin, gần các sao lùn.'

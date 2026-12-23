@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.94pt" height="172.03pt" viewBox="0 0 289.94 172.03">
 <!-- figure q1-06-gm1909-counts from figs/Q1/q1-06-gm1909-counts.py, function gm1909_counts; fig:rth-gm1909-counts -->
-<metadata id="m3-figure">{"name": "q1-06-gm1909-counts", "source": "figs/Q1/q1-06-gm1909-counts.py", "function": "gm1909_counts", "labels": ["fig:rth-gm1909-counts"], "sha256": "0d9908495bfab97d6af54b6e9a0cda04a8df9a4450853de344780e8ee89bfebf", "sidecar": "3a1d0ff00cb6e338c7744a8f2c58cc4793c13103b6be8fd70c79f610b3b1ddaa", "alt": "A plot of the counts per minute, from 0 to 80, against the atomic weight A, from 0 to 220. Eight dots, labelled Al, Fe, Cu, Ag, Sn, Pt, Au and Pb, rise from 3.4 at A equal to 27 to about 62 to 67 at A near 200. A curve that rises ever more steeply, labelled proportional to A to the power three halves, passes from the origin close to all the dots."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-gm1909-counts", "source": "figs/Q1/q1-06-gm1909-counts.py", "function": "gm1909_counts", "labels": ["fig:rth-gm1909-counts"], "sha256": "cf22e66483bc5470cdc9a21617d07c48fb1f3be21abcda93493b91f7d5114394", "sidecar": "3a1d0ff00cb6e338c7744a8f2c58cc4793c13103b6be8fd70c79f610b3b1ddaa", "alt": "A plot of the counts per minute, from 0 to 80, against the atomic weight A, from 0 to 220. Eight dots, labelled Al, Fe, Cu, Ag, Sn, Pt, Au and Pb, rise from 3.4 at A equal to 27 to about 62 to 67 at A near 200. A curve that rises ever more steeply, labelled proportional to A to the power three halves, passes from the origin close to all the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,8 +234,8 @@
 <use xlink:href="#glyph-2-14" x="237.198" y="37.048"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="221.083" y="52.563"/>
-<use xlink:href="#glyph-2-10" x="225.907" y="52.563"/>
+<use xlink:href="#glyph-2-11" x="230.562" y="61.173"/>
+<use xlink:href="#glyph-2-10" x="235.386" y="61.173"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-15" x="135.567" y="95.17"/>

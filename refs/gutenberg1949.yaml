@@ -1,0 +1,10 @@
+key: gutenberg1949
+type: book
+authors: [B. Gutenberg, C. F. Richter]
+title: Seismicity of the Earth and Associated Phenomena
+publisher: Princeton University Press
+address: Princeton
+year: 1949
+url: https://archive.org/details/seismicityofthee009299mbp
+open: true
+note: The catalogue of the large earthquakes of the world from 1904, with their magnitudes, places and depths. The section on frequency and energy fits log N = a + b(8 - M) by least squares to the number of shocks a year in each tenth of magnitude, with b = 0.90 for shallow shocks and b near 0.88 for southern California and New Zealand. It notes that above magnitude 8.5 the number falls off faster than the law. F1 Chapter 9 cites it for the Gutenberg-Richter law.

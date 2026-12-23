@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-09-slope-band.py in Vietnamese.
+'$m$ (kg)': '$m$ (kg)'
+'difference from the line': 'độ lệch so với đường thẳng'
+'blue whale': 'cá voi xanh'
+'A graph of the difference from the fitted line, from minus 0.25 to 0.25 up, against the mass m in kilograms on a log axis from 0.001 to a million across. A shaded band in the accent is about 0.05 wide on each side of zero between 0.1 and 10 kg and widens to both sides, like the inside of two curves that open away from the middle. Five black dots lie inside the band between 0.02 and 350 kg. A dotted vertical line at 136 000 kg is marked blue whale; there the band reaches about 0.16 on each side.': 'Đồ thị độ lệch so với đường đã khớp, từ âm 0,25 đến 0,25 theo chiều dọc, theo khối lượng m tính bằng kilôgam trên trục logarit từ 0,001 đến một triệu theo chiều ngang. Một dải tô màu nhấn rộng khoảng 0,05 về mỗi phía của không giữa 0,1 và 10 kg và rộng dần ra cả hai phía, như phần bên trong của hai đường cong mở ra xa khỏi vùng giữa. Năm chấm đen nằm trong dải, giữa 0,02 và 350 kg. Một đường chấm thẳng đứng tại 136 000 kg được đánh dấu cá voi xanh; ở đó dải đạt khoảng 0,16 về mỗi phía.'

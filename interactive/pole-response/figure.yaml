@@ -1,0 +1,75 @@
+# F4, chapter 5, fig:lpl-pole-response. The poles s = sigma +- i omega of H(s) = 1/((s - sigma)^2 + omega^2) in the
+# s plane, and the impulse response h(t) = e^(sigma t) sin(omega t)/omega (t e^(sigma t) when omega = 0) for t from 0
+# to 20 s, computed from a formula, not simulated. The reader sets sigma and omega. Poles in the left half plane give a
+# ring that decays in 1/|sigma|, poles on the imaginary axis a steady ring, poles on the right a ring that grows. At
+# the start, sigma = -0.3/s and omega = 2 rad/s, the figure is the still picture figs/F4/f4-05-pole-response.py.
+inputs:
+  - key: sigma
+    label:
+      en: "Real part of the poles, <var>σ</var> (1/s)"
+      vi: "Phần thực của các cực điểm, <var>σ</var> (1/s)"
+    min: -1.5
+    max: 0.5
+    step: 0.05
+    start: -0.3
+  - key: omega
+    label:
+      en: "Height of the poles, <var>ω</var> (rad/s)"
+      vi: "Độ cao của các cực điểm, <var>ω</var> (rad/s)"
+    min: 0
+    max: 4
+    step: 0.1
+    start: 2
+readout:
+  - key: decay
+    label:
+      en: "decay time, 1/|<var>σ</var>|"
+      vi: "thời gian tắt dần, 1/|<var>σ</var>|"
+    unit: "s"
+    digits: 3
+  - key: grow
+    label:
+      en: "time to grow by e, 1/<var>σ</var>"
+      vi: "thời gian tăng e lần, 1/<var>σ</var>"
+    unit: "s"
+    digits: 3
+  - key: period
+    label:
+      en: "period of the ring, 2π/<var>ω</var>"
+      vi: "chu kỳ dao động, 2π/<var>ω</var>"
+    unit: "s"
+    digits: 3
+say:
+  decay:
+    en: "Computed from a formula. The poles lie in the left half plane, so the ring decays: h swings with the period {period} s inside the envelope e^(σt)/ω, which falls by a factor e every {decay} s."
+    vi: "Tính từ công thức. Các cực điểm nằm ở nửa mặt phẳng bên trái, nên dao động tắt dần: h dao động với chu kỳ {period} s bên trong đường bao e^(σt)/ω, đường bao này giảm e lần sau mỗi {decay} s."
+  creep:
+    en: "Computed from a formula. The two poles meet on the real axis left of 0, so h(t) = t e^(σt) does not ring: it rises once and dies away, with the decay time {decay} s."
+    vi: "Tính từ công thức. Hai cực điểm trùng nhau trên trục thực, bên trái 0, nên h(t) = t e^(σt) không dao động: nó tăng một lần rồi tắt dần, với thời gian tắt dần {decay} s."
+  edge:
+    en: "Computed from a formula. The poles lie on the imaginary axis, the edge of the stable half plane: h rings with the period {period} s and a steady swing that neither grows nor dies."
+    vi: "Tính từ công thức. Các cực điểm nằm trên trục ảo, biên của nửa mặt phẳng ổn định: h dao động với chu kỳ {period} s và biên độ không đổi, không tăng cũng không tắt."
+  ramp:
+    en: "Computed from a formula. The double pole sits at s = 0, so h(t) = t grows without bound though it does not ring: a double pole on the edge is unstable."
+    vi: "Tính từ công thức. Cực điểm kép nằm tại s = 0, nên h(t) = t tăng không giới hạn dù không dao động: một cực điểm kép trên biên là không ổn định."
+  grow:
+    en: "Computed from a formula. The poles lie in the right half plane, so h rings with the period {period} s and its swing grows by a factor e every {grow} s."
+    vi: "Tính từ công thức. Các cực điểm nằm ở nửa mặt phẳng bên phải, nên h dao động với chu kỳ {period} s và biên độ tăng e lần sau mỗi {grow} s."
+  climb:
+    en: "Computed from a formula. The double pole lies on the real axis right of 0, so h(t) = t e^(σt) grows without ringing, by a factor e every {grow} s in the end."
+    vi: "Tính từ công thức. Cực điểm kép nằm trên trục thực, bên phải 0, nên h(t) = t e^(σt) tăng mà không dao động, về sau tăng e lần sau mỗi {grow} s."
+# 1/0.3 = 3.333333 s and 2 pi/2 = pi = 3.141593 s at the start; 1/0.2 = 5 s and 2 pi/1 = 6.283185 s at (0.2, 1);
+# 1/1 = 1 s at (-1, 0), where there is no ring and so no period.
+checks:
+  - in: {sigma: -0.3, omega: 2}
+    out: {decay: 3.3333333333333335, grow: null, period: 3.141592653589793, say: decay}
+  - in: {sigma: 0.2, omega: 1}
+    out: {decay: null, grow: 5, period: 6.283185307179586, say: grow}
+  - in: {sigma: 0, omega: 2}
+    out: {decay: null, grow: null, period: 3.141592653589793, say: edge}
+  - in: {sigma: -1, omega: 0}
+    out: {decay: 1, grow: null, period: null, say: creep}
+  - in: {sigma: 0, omega: 0}
+    out: {decay: null, period: null, say: ramp}
+  - in: {sigma: 0.5, omega: 0}
+    out: {grow: 2, period: null, say: climb}

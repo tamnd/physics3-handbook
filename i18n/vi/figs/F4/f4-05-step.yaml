@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-05-step.py in Vietnamese.
+'(a)~the capacitor, $H_C(0) = 1$': '(a)~tụ điện, $H_C(0) = 1$'
+'(b)~the resistor, $H_R(0) = 0$': '(b)~điện trở, $H_R(0) = 0$'
+'Two graphs against time from 0 to 6 milliseconds. (a) The capacitor voltage rises, overshoots to about 6.75 volts and settles on a dashed level at 5 volts. (b) The resistor voltage jumps up from 0 to a peak dot near 2.1 volts at 0.4 milliseconds, swings below zero and dies away to 0.': 'Hai đồ thị theo thời gian từ 0 tới 6 mili giây. (a) Điện áp trên tụ tăng, vọt lên khoảng 6,75 vôn rồi ổn định ở mức nét đứt 5 vôn. (b) Điện áp trên điện trở nhảy từ 0 lên một chấm đỉnh gần 2,1 vôn tại 0,4 mili giây, xuống dưới không rồi tắt dần về 0.'

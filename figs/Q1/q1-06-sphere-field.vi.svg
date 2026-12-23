@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.62pt" height="158.19pt" viewBox="0 0 290.62 158.19">
 <!-- figure q1-06-sphere-field from figs/Q1/q1-06-sphere-field.py, function sphere_field; fig:rth-sphere-field -->
-<metadata id="m3-figure">{"name": "q1-06-sphere-field", "source": "figs/Q1/q1-06-sphere-field.py", "function": "sphere_field", "labels": ["fig:rth-sphere-field"], "sha256": "83f8916236e6ee3d1858294235dcf06da4142f16808d1a804aad3dd823f93d3f", "sidecar": "f3ce4dc5009926370958863a9f26adcb4b307681c1518c4a262d24ec96aed69b", "alt": "A plot of the field E over its value at the surface, from 0 to 1.1, against the distance r over R, from 0 to 3. A straight line rises from the origin to the value 1 at r over R equal to 1, then a curve falls from 1 to about 0.11 at r over R equal to 3. A dotted vertical line at r over R equal to 1 is labelled surface. The rising part is labelled inside, proportional to r, and the falling part is labelled outside, proportional to 1 over r squared."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-sphere-field", "source": "figs/Q1/q1-06-sphere-field.py", "function": "sphere_field", "labels": ["fig:rth-sphere-field"], "sha256": "ed428a73b6d73f355de94c877df451cb530720f0713413814027a1b7cbcbcab1", "sidecar": "f3ce4dc5009926370958863a9f26adcb4b307681c1518c4a262d24ec96aed69b", "alt": "A plot of the field E over its value at the surface, from 0 to 1.1, against the distance r over R, from 0 to 3. A straight line rises from the origin to the value 1 at r over R equal to 1, then a curve falls from 1 to about 0.11 at r over R equal to 3. A dotted vertical line at r over R equal to 1 is labelled surface. The rising part is labelled inside, proportional to r, and the falling part is labelled outside, proportional to 1 over r squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,25 +220,25 @@
 <use xlink:href="#glyph-2-4" x="106.467" y="14.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="45.953" y="134.537"/>
-<use xlink:href="#glyph-2-5" x="50.351" y="134.537"/>
-<use xlink:href="#glyph-2-6" x="54.338" y="134.537"/>
+<use xlink:href="#glyph-2-0" x="38" y="137.921"/>
+<use xlink:href="#glyph-2-5" x="42.398" y="137.921"/>
+<use xlink:href="#glyph-2-6" x="46.385" y="137.921"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="61.403" y="134.537"/>
-<use xlink:href="#glyph-2-7" x="64.222" y="134.537"/>
+<use xlink:href="#glyph-2-4" x="53.45" y="137.921"/>
+<use xlink:href="#glyph-2-7" x="56.269" y="137.921"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="67.478" y="134.537"/>
-<use xlink:href="#glyph-2-6" x="71.974" y="134.537"/>
-<use xlink:href="#glyph-2-9" x="76.809" y="134.537"/>
-<use xlink:href="#glyph-2-10" x="81.27" y="134.537"/>
+<use xlink:href="#glyph-2-8" x="59.525" y="137.921"/>
+<use xlink:href="#glyph-2-6" x="64.021" y="137.921"/>
+<use xlink:href="#glyph-2-9" x="68.856" y="137.921"/>
+<use xlink:href="#glyph-2-10" x="73.317" y="137.921"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="85.454" y="134.537"/>
+<use xlink:href="#glyph-1-6" x="77.501" y="137.921"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="93.901" y="134.537"/>
+<use xlink:href="#glyph-1-0" x="85.948" y="137.921"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="156.506" y="98.782"/>

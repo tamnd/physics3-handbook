@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-09-wd-mass-radius.py in Vietnamese.
+'Chandrasekhar limit': 'giới hạn Chandrasekhar'
+'Sirius B': 'Sirius B'
+'Procyon B': 'Procyon B'
+'40 Eridani B': '40 Eridani B'
+'full theory': 'lí thuyết đầy đủ'
+'estimate times 3.8': 'ước lượng nhân 3,8'
+'A plot of the radius of white dwarfs in thousands of kilometres against their mass in solar masses, from 0.2 to 1.5. A curve of theory falls from about 13 000 km at 0.3 solar masses through about 8700 km at 0.6 to about 4000 km at 1.2, then drops steeply towards zero near 1.44, where a dashed vertical line marks the Chandrasekhar limit. A dashed curve, the rough estimate times 3.8, falls more slowly. Hollow grey points with error bars, for white dwarfs in eclipsing binaries, scatter from 0.3 to 0.84 solar masses, most a little above the curve. Three dark points are labelled: 40 Eridani B and Procyon B near 0.6 solar masses and 9000 km, and Sirius B at 1.02 solar masses and 5600 km, all close to the curve.': 'Đồ thị bán kính của các sao lùn trắng, tính bằng nghìn kilômét, theo khối lượng tính bằng khối lượng Mặt Trời, từ 0,2 đến 1,5. Một đường lí thuyết đi xuống từ khoảng 13 000 km ở 0,3 khối lượng Mặt Trời, qua khoảng 8700 km ở 0,6, tới khoảng 4000 km ở 1,2, rồi lao dốc về gần không ở gần 1,44, nơi một đường thẳng đứng nét đứt đánh dấu giới hạn Chandrasekhar. Một đường nét đứt, ước lượng thô nhân 3,8, đi xuống chậm hơn. Các điểm rỗng màu xám có thanh sai số, cho các sao lùn trắng trong hệ đôi che khuất, rải từ 0,3 đến 0,84 khối lượng Mặt Trời, phần lớn nằm hơi cao hơn đường lí thuyết. Ba điểm đậm có tên: 40 Eridani B và Procyon B gần 0,6 khối lượng Mặt Trời và 9000 km, Sirius B ở 1,02 khối lượng Mặt Trời và 5600 km, cả ba đều gần đường lí thuyết.'
