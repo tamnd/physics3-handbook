@@ -7297,6 +7297,18 @@ symbols:
   - latex: 'y_{(r)}'
     meaning: 'the output in place $r$ of the sorted list'
     volume: F2
+  - latex: 'U_p'
+    macro: 'U_p'
+    meaning: 'the half-width of the law''s coverage interval for the probability $p$'
+    volume: F2
+  - latex: 'd_\mathrm{low}'
+    macro: 'd_\mathrm{low}'
+    meaning: 'the distance between the lower ends of the two intervals'
+    volume: F2
+  - latex: 'd_\mathrm{high}'
+    macro: 'd_\mathrm{high}'
+    meaning: 'the distance between the upper ends of the two intervals'
+    volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
     macro: '\ell_\mathrm{c}'
