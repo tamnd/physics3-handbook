@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-08-lab-flow.py in Vietnamese.
+'Gaia DR3: $1\,811\,709\,771$ sources': 'Gaia DR3: $1\,811\,709\,771$ nguồn'
+'$\varpi > 10$ mas: $574\,531$ sources within 100 pc': '$\varpi > 10$ mas: $574\,531$ nguồn trong 100 pc'
+'random\_index $< 4 \times 10^7$: $12\,665$ sources (2.21\,\%)': 'random\_index $< 4 \times 10^7$: $12\,665$ nguồn (2,21\,\%)'
+'$G$ and $G_\mathrm{BP} - G_\mathrm{RP}$ known: $11\,011$ stars': 'đã biết $G$ và $G_\mathrm{BP} - G_\mathrm{RP}$: $11\,011$ sao'
+'$\sigma_\varpi / \varpi < 0.1$: $7765$ stars': '$\sigma_\varpi / \varpi < 0{,}1$: $7765$ sao'
+'$M_G$ and $\sigma_{M_G}$: 6523 MS, 1218 WD, 24 giants': '$M_G$: 6523 dãy chính, 1218 lùn trắng, 24 khổng lồ'
+'1654 have no colour': '1654 không có màu'
+'3246 have a poor parallax': '3246 có thị sai kém'
+'in the Gaia archive': 'trong kho dữ liệu Gaia'
+'on your computer': 'trên máy tính của bạn'
+'A flow diagram: a column of six boxes joined by downward arrows. The top three boxes, marked in the Gaia archive, read: Gaia DR3, 1 811 709 771 sources; parallax above 10 milliarcseconds, 574 531 sources within 100 parsecs; random index below 40 million, 12 665 sources, 2.21 percent. The bottom three, marked on your computer, read: G and BP minus RP known, 11 011 stars; relative parallax error below 0.1, 7765 stars; absolute magnitude and its error, 6523 main-sequence stars, 1218 white dwarfs and 24 giants. Beside the arrows into the fourth and fifth boxes, on the left: 1654 have no colour, and 3246 have a poor parallax.': 'Một sơ đồ các bước: một cột sáu hộp nối với nhau bằng các mũi tên hướng xuống. Ba hộp trên, được đánh dấu là trong kho dữ liệu Gaia, ghi: Gaia DR3, 1 811 709 771 nguồn; thị sai lớn hơn 10 mili giây cung, 574 531 nguồn trong 100 parsec; chỉ số ngẫu nhiên nhỏ hơn 40 triệu, 12 665 nguồn, 2,21 phần trăm. Ba hộp dưới, được đánh dấu là trên máy tính của bạn, ghi: đã biết G và BP trừ RP, 11 011 sao; sai số tương đối của thị sai nhỏ hơn 0,1, 7765 sao; cấp sao tuyệt đối và sai số của nó, 6523 sao dãy chính, 1218 sao lùn trắng và 24 sao khổng lồ. Bên trái các mũi tên đi vào hộp thứ tư và thứ năm: 1654 nguồn không có màu, và 3246 sao có thị sai kém.'

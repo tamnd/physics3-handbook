@@ -16,7 +16,7 @@ Luminosity against mass, both on log scales, for the stars of detached eclipsing
 
 The fit of the lab below gives $a = 3.86 \pm 0.03$ for the 180 stars of the main sequence. It agrees with the value 3.9 of the OpenStax text [@fraknoi2022, Section 18.2]. The line passes the mass of the Sun at $1.2\,L_\odot$, close to the Sun itself. A tenth of the Sun's mass more gives about 45 percent more light, since $1.1^{3.86} = 1.45$.
 
-The stars scatter about the line by a factor of 1.45 in luminosity, one standard deviation. Their luminosities are measured to about 10 percent, so the scatter is real. Stars of the same mass differ in age and in make-up. A star grows slowly brighter as it burns the hydrogen at its centre. A star with more heavy elements in its gas is fainter at the same mass. The relation holds for the stars of the main sequence only. The stars of @fig:hrd-mass-luminosity that are leaving the main sequence lie above it, and Sirius B, at $1.018\,M_\odot$ and $0.024\,L_\odot$ [@bond2017], lies far below.
+The stars scatter about the line by a factor of 1.45 in luminosity, one standard deviation. Their luminosities are measured to about 10 percent, so the scatter is real. Why would two stars of the same mass differ in light? They differ in age and in make-up. A star grows slowly brighter as it burns the hydrogen at its centre. A star with more heavy elements in its gas is fainter at the same mass. The relation holds for the stars of the main sequence only. The stars of @fig:hrd-mass-luminosity that are leaving the main sequence lie above it, and Sirius B, at $1.018\,M_\odot$ and $0.024\,L_\odot$ [@bond2017], lies far below.
 
 No single power fits all masses. Below $1.5\,M_\odot$ the stars of the list give a slope of 4.2, and above $5\,M_\odot$ a slope of 3.2: the line bends. The exponent $a$ is a mean over a range of masses, so a value of $a$ should come with the range it was fitted on.
 
@@ -45,7 +45,7 @@ The 180 stars of the main sequence of @fig:hrd-mass-luminosity on the HR diagram
 | 4 to 10 | 20 | B7 to B1 |
 | 10 to 27 | 17 | B2 to O7 |
 
-The mass sets the place of a star on the main sequence, and the age and the make-up shift it only a little. The same stars give the slope of the main sequence on the diagram. Their radii grow as $R \propto M^{0.67}$ (@sec:hrd-binary-masses) and their luminosities as $L \propto M^{3.86}$. By @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3.86 - 1.34} = M^{2.52}$, so $T_\mathrm{eff} \propto M^{0.63}$. Along the main sequence, then, $L \propto T_\mathrm{eff}^{3.86/0.63} = T_\mathrm{eff}^{6.1}$. The band of the HR diagram climbs about 6 in $\log_{10} L$ for each step of 1 in $\log_{10} T_\mathrm{eff}$. The lines of equal radius climb only 4.
+The mass sets the place of a star on the main sequence, and the age and the make-up shift it only a little. How steeply does the band climb on the diagram, compared with the lines of equal radius? The same stars give the answer. Their radii grow as $R \propto M^{0.67}$ (@sec:hrd-binary-masses) and their luminosities as $L \propto M^{3.86}$. By @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3.86 - 1.34} = M^{2.52}$, so $T_\mathrm{eff} \propto M^{0.63}$. Along the main sequence, then, $L \propto T_\mathrm{eff}^{3.86/0.63} = T_\mathrm{eff}^{6.1}$. The band of the HR diagram climbs about 6 in $\log_{10} L$ for each step of 1 in $\log_{10} T_\mathrm{eff}$. The lines of equal radius climb only 4.
 
 ## From 0.08 to about 150 solar masses
 

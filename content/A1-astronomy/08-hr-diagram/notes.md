@@ -18,6 +18,8 @@ Bessel found the wobble of Sirius in 1844 and the Clarks saw its companion in 18
 
 Gaia made the HR diagram a map with millions of stars. The first diagrams of Gaia DR2, by Gaia Collaboration, Babusiaux and others, show the main sequence, the giants and the white dwarfs in fine detail [@babusiaux2018]. The filters of their paper clean the diagram of @fig:hrd-gaia-100pc.
 
+The archive of Gaia answers queries in ADQL, a form of SQL for tables of the sky, and anyone can send one [@vallenari2023]. Its field `random_index` lets a query draw a fair sample of any size. The lab of @sec:hrd-gaia-lab uses it to fit the stars within $\qty{100}{pc}$ into a small file. The program `hrdiagram` and the version of @fig:hrd-lab-diagram on the site reproduce every count of the lab.
+
 Pecaut and Mamajek list the colours, temperatures and bolometric corrections of the mean dwarf of each spectral type [@pecaut2013]. Many figures of this chapter use their table. The zero point of $M_\mathrm{bol}$, fixed by the IAU in 2015, makes every bolometric magnitude a measure of power in watts [@mamajek2015].
 
 Bond and his colleagues measured the orbit of Sirius A and B with the Hubble Space Telescope and from the ground. With the spectrum of the white dwarf, they give its radius with an internal error of 0.6 percent [@bond2017, Section 8].
@@ -40,6 +42,7 @@ Babusiaux and others also plot the HR diagrams of dozens of open clusters from G
 - Almost every mass of a star comes from a binary. Name another quantity that we can measure only in pairs or groups.
 - The brightest stars of the sky are rare kinds of star. Name another field where the easiest examples to see give a wrong picture of the whole.
 - The HR diagram plots two numbers that we measure. Why should the stars crowd into a band at all, and not fill the graph?
+- A cut on the parallax error keeps clean stars and loses true ones. When would you rather have a clean sample, and when a complete one?
 
 ## Where it goes
 
