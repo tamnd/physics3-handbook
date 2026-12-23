@@ -26,7 +26,7 @@ readout:
     digits: 2
   - key: t1
     label:
-      en: "centre by the first mode alone"
+      en: "centre from the first mode only"
       vi: "tâm theo riêng mode đầu"
     unit: "°C"
     digits: 3
