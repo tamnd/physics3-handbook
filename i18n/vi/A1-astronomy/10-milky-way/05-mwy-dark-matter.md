@@ -31,7 +31,7 @@ Tất cả các ngôi sao của thiên hà, ở trong và ở ngoài quỹ đạ
 @fig:mwy-mass-curve(a) lại cho thấy đường cong quay, cùng với tốc độ mà một khối lượng điểm sẽ tạo ra. Nếu toàn bộ khối lượng nằm ở tâm, tốc độ sẽ giảm theo $1/\sqrt{R}$, theo @eq:circular-speed. Nhưng nó không giảm. Hình (b) đổi mỗi điểm của đường cong thành khối lượng bên trong bán kính của nó, theo @eq:mwy-mass.
 
 ::: figure fig:mwy-mass-curve {fig=a1-10-mass-curve width=1}
-CAPTION.
+(a) Đường cong quay của Ngân Hà, từ các sao khổng lồ đỏ của Gaia và APOGEE (đen) [@eilers2019] và từ vạch 21 cm (xám) [@mccluregriffiths2016]. Đường nét đứt là tốc độ quanh một khối lượng điểm cho $\qty{230}{km/s}$ ở Mặt Trời (vòng tròn rỗng). (b) Khối lượng bên trong mỗi bán kính, theo @eq:mwy-mass. Nó tăng gần như tỉ lệ với $R$, tới $2.3 \times 10^{11}\,M_\odot$ ở $\qty{25}{kpc}$, gấp 4,5 lần khối lượng của tất cả các ngôi sao (đường xám). Các điểm ngoài cùng tản mát, trong phạm vi sai số của chúng.
 :::
 
 Nếu tốc độ như nhau ở mọi bán kính, @eq:mwy-mass cho
@@ -55,7 +55,7 @@ Ngân Hà có gì lạ không? Các thiên hà xoắn ốc khác dễ đo hơn, 
 Khảo sát SPARC thu thập các đường cong như thế cho 175 thiên hà, cùng với ánh sáng hồng ngoại của các ngôi sao của chúng từ kính thiên văn Spitzer [@lelli2016]. @fig:mwy-sparc cho thấy bảy thiên hà trong số đó. Lớn hay nhỏ, tất cả đều đi lên gần tâm rồi giữ phẳng.
 
 ::: figure fig:mwy-sparc {fig=a1-10-sparc width=1}
-CAPTION.
+Đường cong quay của bảy thiên hà trong SPARC, từ thiên hà nhỏ DDO 154 tới thiên hà khổng lồ UGC 2885 [@lelli2016]. Mỗi đường đi lên gần tâm rồi giữ gần như phẳng, ra ngoài phần lớn ánh sáng. NGC 3198, có màu, là thiên hà ở @fig:mwy-ngc3198.
 :::
 
 SPARC cũng cho, ở mỗi bán kính, tốc độ mà riêng các ngôi sao và khí sẽ tạo ra. Khí được đo bằng vạch 21 cm của nó. Các ngôi sao được cân từ ánh sáng của chúng, với khoảng nửa khối lượng Mặt Trời cho mỗi độ trưng Mặt Trời trong hồng ngoại [@lelli2016]. Hai phần cộng theo bình phương, vì theo @eq:mwy-mass bình phương tốc độ tăng theo khối lượng:
@@ -63,7 +63,7 @@ $$ v_\mathrm{bar}^2 = v_\mathrm{gas}^2 + v_\mathrm{stars}^2 . $$
 Ở đây "bar" là baryon, tức các proton và neutron của vật chất thường; "gas" là khí và "stars" là các ngôi sao. @fig:mwy-ngc3198 cho thấy kết quả cho thiên hà NGC 3198.
 
 ::: figure fig:mwy-ngc3198 {fig=a1-10-ngc3198 width=1 interactive=mwy-halo}
-CAPTION.
+Thiên hà NGC 3198 [@lelli2016]. Các chấm đen là tốc độ đo được. Các đường cong cho tốc độ mà các ngôi sao, khí và cả hai cộng lại sẽ tạo ra, còn các chấm có màu là tốc độ mà một quầng tối phải thêm vào. Ở điểm cuối, cách tâm $\qty{44}{kpc}$, khí và các ngôi sao cho $\qty{65}{km/s}$ trong số $\qty{149}{km/s}$. Trong bản động, bạn đặt tốc độ và lõi của quầng, rồi tự khớp với các điểm đo.
 :::
 
 Ở $\qty{10}{kpc}$ các ngôi sao và khí của NGC 3198 cho $\qty{94}{km/s}$ trong số $\qty{152}{km/s}$ đo được. Ở điểm cuối cùng, cách tâm $\qty{44}{kpc}$, chúng cho $\qty{65}{km/s}$ trong số $\qty{149}{km/s}$. Theo @eq:mwy-mass khối lượng tỉ lệ với $v^2$, nên vật chất thường chiếm $(65/149)^2 = 0.19$ khối lượng ở đó. Trong cả bảy thiên hà, tỉ số $v_\mathrm{bar}/v$ ở điểm cuối nằm trong khoảng từ 0,36 tới 0,57 [@lelli2016]. Vậy vật chất thường cho từ một phần tám tới một phần ba khối lượng.
@@ -86,7 +86,7 @@ Theo đơn vị của các nhà thiên văn, đó là $0.015$ khối lượng M�
 @fig:mwy-halo-density so quầng với đĩa. Gần Mặt Trời các ngôi sao của đĩa đặc hơn, nhưng chỉ trong một lớp mỏng. Quầng lấp đầy một hình cầu, và khối lượng riêng của nó chỉ giảm theo $1/r^2$. Vậy ở xa nó nặng hơn đĩa, và trên toàn thiên hà nó chứa phần lớn khối lượng.
 
 ::: figure fig:mwy-halo-density {fig=a1-10-halo-density width=0.8}
-CAPTION.
+Trên thang lôgarit, khối lượng riêng của một quầng giữ cho đường cong phẳng ở $\qty{230}{km/s}$, theo @eq:mwy-halo-density, và một mô hình các ngôi sao trong mặt phẳng của đĩa. Gần Mặt Trời các ngôi sao đặc hơn, nhưng chúng nằm trong một lớp mỏng. Đĩa giảm nhanh, và ra ngoài khoảng $\qty{13}{kpc}$ thì quầng đặc hơn.
 :::
 
 Vật chất tối là gì, chưa ai biết. Nó không phải bụi hay khí, vì những thứ đó sẽ phát sáng trong hồng ngoại, vô tuyến hay tia X. Lực hút của nó là tất cả những gì ta đo được. Bản chất của nó là một trong những câu hỏi còn mở của vật lí.

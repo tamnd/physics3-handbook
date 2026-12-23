@@ -2,7 +2,7 @@
 title: "Lab: weighing the black hole"
 ---
 
-For 25 years two groups have measured where the star S2 stands on the sky, against the radio source Sgr A*. Each night adds one line to a table: the date and two offsets in milliarcseconds. @sec:mwy-centre took the period and the size of the orbit from the papers and found four million suns. Can we find them ourselves, from the table alone, with a ruler and a least squares fit?
+For 25 years two groups have measured where the star S2 stands on the sky, against the radio source Sgr A*. Each night adds one line to a table: the date and two offsets in milliarcseconds. @sec:mwy-centre took the period and the size of the orbit from the papers and found four million suns. Can we find them ourselves, from nothing but the table, with a ruler and a least squares fit?
 
 The orbit on the sky is not the true orbit. The plane of the orbit is tilted, and we see its shadow on the sky, an ellipse of another shape. This lab first fits that ellipse. Then it uses one fact about tilted ellipses to undo the tilt, and the third law in solar units, @eq:mwy-kepler-solar, gives the mass.
 
@@ -56,7 +56,7 @@ a quadratic equation for $a^2$. Its larger root gives $a$.
 
 *Results.* @fig:mwy-lab-s2 shows the positions and the fitted ellipse. The centre of the ellipse lies $83.6\ \mathrm{mas}$ from Sgr A*, and the line through both meets the ellipse $95.5\ \mathrm{mas}$ from the centre. That gives $e = 83.6/95.5 = 0.875$. Then @eq:mwy-deproject gives $a = 121.4\ \mathrm{mas}$, with the orbit tilted 44 degrees to the sky. The NTT points of 1992 to 2000 fall on the VLT track of 16.04 years later, so $P = \qty{16.04}{yr}$. At $\qty{8.3}{kpc}$ the semi-major axis is $0.1214 \times 8300 = \qty{1008}{au}$, and $M = 1008^3/16.04^2 = 4.0 \times 10^6\,M_\odot$.
 
-The full fits give $4.3 \times 10^6\,M_\odot$ [@gravity2022]. Our $a$ falls 3 percent short of the $125.5\ \mathrm{mas}$ of the full fit [@gillessen2017], and the cube makes the mass about 10 percent low. A plain fit to positions alone gets within a tenth of the best value.
+The full fits give $4.3 \times 10^6\,M_\odot$ [@gravity2022]. Our $a$ falls 3 percent short of the $125.5\ \mathrm{mas}$ of the full fit [@gillessen2017], and the cube makes the mass about 10 percent low. A plain fit to the positions gets within a tenth of the best value.
 
 ::: figure fig:mwy-lab-s2 {fig=a1-10-lab-s2 width=1}
 CAPTION.
@@ -68,7 +68,7 @@ CAPTION.
 CAPTION.
 :::
 
-*What the method cannot do.* The positions alone cannot tell which side of the orbit is near us. The two tilts, toward us and away, give the same ellipse on the sky, and the radial velocities of @fig:mwy-s2-rv decide between them. The method also needs the distance. The mass grows as the cube of the distance, so the $\qty{0.1}{kpc}$ between 8.2 and $\qty{8.3}{kpc}$ changes it by 4 percent. The full fits use the radial velocities to find the distance too [@gravity2019]. Finally, Kepler's ellipse is the orbit of Newton's gravity. The turn of 12 minutes of arc in each orbit (@fig:mwy-precession) is too small to show in one and a half orbits.
+*What the method cannot do.* The positions by themselves cannot tell which side of the orbit is near us. The two tilts, toward us and away, give the same ellipse on the sky, and the radial velocities of @fig:mwy-s2-rv decide between them. The method also needs the distance. The mass grows as the cube of the distance, so the $\qty{0.1}{kpc}$ between 8.2 and $\qty{8.3}{kpc}$ changes it by 4 percent. The full fits use the radial velocities to find the distance too [@gravity2019]. Finally, Kepler's ellipse is the orbit of Newton's gravity. The turn of 12 minutes of arc in each orbit (@fig:mwy-precession) is too small to show in one and a half orbits.
 :::
 
 ::: simulation sim:mwy-orbit (An orbit like that of S2) {sim=orbit}

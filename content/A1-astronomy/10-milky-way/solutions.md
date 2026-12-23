@@ -144,7 +144,7 @@ For (a), put $v_\mathrm{c}(R) = \Omega R$ into @eq:mwy-radial-velocity and compa
 :::
 
 ::: solution exr:mwy-disk-halo
-(a) The curve of the disk alone peaks at about $\qty{179}{km/s}$, at $\qty{5.6}{kpc}$, a little more than twice the scale length. (b) At $\qty{20}{kpc}$ the disk alone gives about $\qty{110}{km/s}$, and the measured speed is about $\qty{200}{km/s}$. (c) The squares add, so the halo must give $v_\mathrm{h} = \sqrt{200^2 - 110^2} = \qty{167}{km/s}$, about $\qty{170}{km/s}$. (d) By @eq:mwy-mass, $M = (\qty{1.67e5}{m/s})^2 \times 20 \times \qty{3.086e19}{m} / G = \qty{2.6e41}{kg} = 1.3 \times 10^{11}\,M_\odot$. That is 2.6 times the $5 \times 10^{10}\,M_\odot$ of the whole disk, inside a radius where the disk has almost ended. Even near the Sun the disk alone falls short: it gives $\qty{170}{km/s}$ there, against the measured $\qty{230}{km/s}$.
+(a) The curve of the disk on its own peaks at about $\qty{179}{km/s}$, at $\qty{5.6}{kpc}$, a little more than twice the scale length. (b) At $\qty{20}{kpc}$ the disk gives about $\qty{110}{km/s}$, and the measured speed is about $\qty{200}{km/s}$. (c) The squares add, so the halo must give $v_\mathrm{h} = \sqrt{200^2 - 110^2} = \qty{167}{km/s}$, about $\qty{170}{km/s}$. (d) By @eq:mwy-mass, $M = (\qty{1.67e5}{m/s})^2 \times 20 \times \qty{3.086e19}{m} / G = \qty{2.6e41}{kg} = 1.3 \times 10^{11}\,M_\odot$. That is 2.6 times the $5 \times 10^{10}\,M_\odot$ of the whole disk, inside a radius where the disk has almost ended. Even near the Sun the disk falls short: it gives $\qty{170}{km/s}$ there, against the measured $\qty{230}{km/s}$.
 :::
 
 ::: answer exr:mwy-mass-radii
@@ -160,7 +160,7 @@ For (a), put $v_\mathrm{c}(R) = \Omega R$ into @eq:mwy-radial-velocity and compa
 :::
 
 ::: solution exr:mwy-ddo154
-(a) At $\qty{5.9}{kpc}$ the measured speed is $\qty{45.5}{km/s}$, and the gas and stars together give $\qty{16.3}{km/s}$. (b) By @eq:mwy-mass, $M = (\qty{4.55e4}{m/s})^2 \times 5.92 \times \qty{3.086e19}{m} / G = 2.9 \times 10^9\,M_\odot$. The ordinary matter gives $(16.3/45.5)^2$ of that, $3.7 \times 10^8\,M_\odot$. (c) $(16.3/45.5)^2 = 0.13$. In NGC 3198 the share was $0.19$, so the small galaxy is even more dominated by dark matter. (d) At the last point the gas alone gives $\qty{15.6}{km/s}$, the stars only about $\qty{4}{km/s}$. Most of the ordinary matter of DDO 154 is gas.
+(a) At $\qty{5.9}{kpc}$ the measured speed is $\qty{45.5}{km/s}$, and the gas and stars together give $\qty{16.3}{km/s}$. (b) By @eq:mwy-mass, $M = (\qty{4.55e4}{m/s})^2 \times 5.92 \times \qty{3.086e19}{m} / G = 2.9 \times 10^9\,M_\odot$. The ordinary matter gives $(16.3/45.5)^2$ of that, $3.7 \times 10^8\,M_\odot$. (c) $(16.3/45.5)^2 = 0.13$. In NGC 3198 the share was $0.19$, so the small galaxy is even more dominated by dark matter. (d) At the last point the gas gives $\qty{15.6}{km/s}$, the stars only about $\qty{4}{km/s}$. Most of the ordinary matter of DDO 154 is gas.
 :::
 
 ::: answer exr:mwy-halo-edge

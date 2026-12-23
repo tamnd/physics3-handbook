@@ -21,7 +21,7 @@ Ta sống bên trong thiên hà, nên không bao giờ nhìn thấy nó trọn v
 :::
 
 ::: figure fig:mwy-wheel {fig=a1-10-wheel width=0.8}
-CAPTION.
+Hình phác ba cách mà một đĩa có thể quay, tất cả đều ở $\qty{230}{km/s}$ tại Mặt Trời. Một bánh xe cứng quay với một nhịp, nên tốc độ của nó tăng theo $R$. Các quỹ đạo quanh một khối lượng điểm, như các hành tinh quanh Mặt Trời, chậm dần khi ra xa (nét đứt). Ngân Hà, có màu, giữ tốc độ gần như không đổi.
 :::
 
 ::: misconception mis:mwy-dark-gas (Vật chất tối là khí tối hay bụi)
@@ -33,7 +33,7 @@ CAPTION.
 :::
 
 ::: figure fig:mwy-mass-share {fig=a1-10-mass-share width=0.8}
-CAPTION.
+Các khối lượng của Ngân Hà trên thang lôgarit: lỗ đen Sgr A* [@gravity2022], tất cả các ngôi sao, khối lượng bên trong quỹ đạo của Mặt Trời, khối lượng bên trong $\qty{50}{kpc}$ khi đường cong phẳng, và toàn bộ thiên hà [@blandhawthorn2016]. Các ngôi sao chiếm khoảng 4 phần trăm toàn bộ, còn lỗ đen ba phần triệu.
 :::
 
 ::: misconception mis:mwy-whole-galaxy (Ta nhìn thấy được cả thiên hà)

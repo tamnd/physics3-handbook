@@ -75,7 +75,7 @@ Giả sử đĩa quay như một bánh xe rắn, với $v_\mathrm{c}(R) = \Omega
 :::
 
 ::: figure fig:mwy-exr-halo {fig=a1-10-exr-halo width=0.8}
-CAPTION.
+Đường cong quay đo được của Ngân Hà (các chấm) [@eilers2019], và tốc độ mà riêng một đĩa sao $5 \times 10^{10}\,M_\odot$ với độ dài thang $\qty{2.6}{kpc}$ sẽ tạo ra (đường cong). Dùng cho @exr:mwy-disk-halo.
 :::
 
 ::: exercise exr:mwy-mass-radii (Khối lượng theo từng lớp vỏ) {level=1 kind=computation}
@@ -87,7 +87,7 @@ CAPTION.
 :::
 
 ::: figure fig:mwy-exr-ddo154 {fig=a1-10-exr-ddo154 width=0.8}
-CAPTION.
+Đường cong quay của thiên hà nhỏ DDO 154 (các chấm) và tốc độ mà khí cùng các ngôi sao của nó cộng lại tạo ra (đường cong) [@lelli2016]. Lưới giúp đọc các tốc độ. Dùng cho @exr:mwy-ddo154.
 :::
 
 ::: exercise exr:mwy-halo-edge (Quầng kết thúc ở đâu?) {level=2 kind=estimation}

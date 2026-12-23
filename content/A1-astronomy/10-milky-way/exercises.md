@@ -67,11 +67,11 @@ Suppose that the disk turned like a solid wheel, with $v_\mathrm{c}(R) = \Omega 
 ## Dark matter
 
 ::: exercise exr:mwy-disk-halo (A disk needs a halo) {level=2 kind=data}
-@fig:mwy-exr-halo shows the speed that the stars of the disk would give on their own, for a model disk of $5 \times 10^{10}\,M_\odot$ with the scale length $\qty{2.6}{kpc}$, beside the measured curve. (a) Read off the largest speed of the disk alone, and the radius where it peaks. (b) At $\qty{20}{kpc}$, read the speed of the disk and the measured speed. (c) Speeds from separate masses add in squares, as in @fig:mwy-ngc3198. Find the speed that a halo must add at $\qty{20}{kpc}$. (d) Find the mass of the halo inside $\qty{20}{kpc}$ by @eq:mwy-mass, and compare it with the mass of the disk.
+@fig:mwy-exr-halo shows the speed that the stars of the disk would give on their own, for a model disk of $5 \times 10^{10}\,M_\odot$ with the scale length $\qty{2.6}{kpc}$, beside the measured curve. (a) Read off the largest speed of the disk on its own, and the radius where it peaks. (b) At $\qty{20}{kpc}$, read the speed of the disk and the measured speed. (c) Speeds from separate masses add in squares, as in @fig:mwy-ngc3198. Find the speed that a halo must add at $\qty{20}{kpc}$. (d) Find the mass of the halo inside $\qty{20}{kpc}$ by @eq:mwy-mass, and compare it with the mass of the disk.
 :::
 
 ::: figure fig:mwy-exr-halo {fig=a1-10-exr-halo width=0.8}
-CAPTION.
+The measured rotation curve of the Milky Way (dots) [@eilers2019], and the speed that a disk of $5 \times 10^{10}\,M_\odot$ of stars with the scale length $\qty{2.6}{kpc}$ would give on its own (curve). For @exr:mwy-disk-halo.
 :::
 
 ::: exercise exr:mwy-mass-radii (The mass in shells) {level=1 kind=computation}
@@ -83,7 +83,7 @@ The rotation curve of Gaia and APOGEE gives $\qty{217}{km/s}$ at $\qty{15.2}{kpc
 :::
 
 ::: figure fig:mwy-exr-ddo154 {fig=a1-10-exr-ddo154 width=0.8}
-CAPTION.
+The rotation curve of the small galaxy DDO 154 (dots) and the speed that its gas and stars give together (curve) [@lelli2016]. The grid helps to read the speeds. For @exr:mwy-ddo154.
 :::
 
 ::: exercise exr:mwy-halo-edge (Where does the halo end?) {level=2 kind=estimation}

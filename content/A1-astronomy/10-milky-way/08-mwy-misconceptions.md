@@ -17,7 +17,7 @@ We live inside the galaxy, so we never see it whole, and much of what people say
 :::
 
 ::: figure fig:mwy-wheel {fig=a1-10-wheel width=0.8}
-CAPTION.
+A sketch of three ways a disk could turn, all at $\qty{230}{km/s}$ at the Sun. A solid wheel turns at one rate, so its speed grows with $R$. Orbits around a point mass, like the planets around the Sun, slow down outward (dashed). The Milky Way, in colour, keeps nearly the same speed.
 :::
 
 ::: misconception mis:mwy-dark-gas (Dark matter is dark gas or dust)
@@ -29,7 +29,7 @@ CAPTION.
 :::
 
 ::: figure fig:mwy-mass-share {fig=a1-10-mass-share width=0.8}
-CAPTION.
+The masses of the Milky Way on a log scale: the black hole Sgr A* [@gravity2022], all the stars, the mass inside the orbit of the Sun, the mass inside $\qty{50}{kpc}$ for a flat curve, and the whole galaxy [@blandhawthorn2016]. The stars are about 4 percent of the whole, and the black hole three millionths.
 :::
 
 ::: misconception mis:mwy-whole-galaxy (We can see the whole galaxy)
