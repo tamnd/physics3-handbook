@@ -1,0 +1,88 @@
+# E3, chapter 6, fig:frs-coefficients. The Fresnel coefficients against the angle of incidence (eq:frs-s,
+# eq:frs-p), computed from the formulas, not simulated. The reader sets the angle of incidence theta_1 and the two
+# indices. (a) The light goes from n1 into n2, with theta_1 marked; (b) it goes the other way. A panel from the
+# denser side ends at the critical angle. At the start values, theta_1 = 0, n1 = 1 and n2 = 1.5168 (N-BK7 at
+# 587.6 nm), the picture is the still picture, figs/E3/e3-06-coefficients.py, with the dots at normal incidence.
+inputs:
+  - key: th
+    label:
+      en: "Angle of incidence, <var>θ</var><sub>1</sub> (degrees)"
+      vi: "Góc tới, <var>θ</var><sub>1</sub> (độ)"
+    min: 0
+    max: 89.9
+    step: 0.1
+    start: 0
+  - key: n1
+    label:
+      en: "Index on the side of the light, <var>n</var><sub>1</sub>"
+      vi: "Chiết suất phía ánh sáng tới, <var>n</var><sub>1</sub>"
+    min: 1
+    max: 2.5
+    step: 0.0001
+    start: 1
+  - key: n2
+    label:
+      en: "Index on the other side, <var>n</var><sub>2</sub>"
+      vi: "Chiết suất phía bên kia, <var>n</var><sub>2</sub>"
+    min: 1
+    max: 2.5
+    step: 0.0001
+    start: 1.5168
+readout:
+  - key: Rs
+    label:
+      en: "reflectance <var>R</var><sub>s</sub>"
+      vi: "độ phản xạ <var>R</var><sub>s</sub>"
+    unit: ""
+    digits: 4
+  - key: Rp
+    label:
+      en: "reflectance <var>R</var><sub>p</sub>"
+      vi: "độ phản xạ <var>R</var><sub>p</sub>"
+    unit: ""
+    digits: 4
+  - key: Ts
+    label:
+      en: "transmittance <var>T</var><sub>s</sub>"
+      vi: "độ truyền qua <var>T</var><sub>s</sub>"
+    unit: ""
+    digits: 4
+  - key: Tp
+    label:
+      en: "transmittance <var>T</var><sub>p</sub>"
+      vi: "độ truyền qua <var>T</var><sub>p</sub>"
+    unit: ""
+    digits: 4
+say:
+  out:
+    en: "Into the denser side, n1 = {n1} to n2 = {n2}: the light bends toward the normal, θ₂ = {th2}°. Here rₛ = {rs}, rₚ = {rp}, tₛ = {ts} and tₚ = {tp}."
+    vi: "Sang phía chiết suất lớn hơn, n1 = {n1} sang n2 = {n2}: ánh sáng lệch về phía pháp tuyến, θ₂ = {th2}°. Ở đây rₛ = {rs}, rₚ = {rp}, tₛ = {ts} và tₚ = {tp}."
+  in:
+    en: "Out of the denser side, n1 = {n1} to n2 = {n2}: the light bends away from the normal, θ₂ = {th2}°, and the critical angle is {tc}°. Here rₛ = {rs}, rₚ = {rp}, tₛ = {ts} and tₚ = {tp}."
+    vi: "Ra khỏi phía chiết suất lớn hơn, n1 = {n1} sang n2 = {n2}: ánh sáng lệch xa pháp tuyến, θ₂ = {th2}°, và góc giới hạn là {tc}°. Ở đây rₛ = {rs}, rₚ = {rp}, tₛ = {ts} và tₚ = {tp}."
+  total:
+    en: "θ₁ is past the critical angle, {tc}°. No wave goes on into the second material, and all the light comes back: Rₛ = Rₚ = 1. Here the coefficients are complex numbers, which the second half of the chapter takes up."
+    vi: "θ₁ đã vượt góc giới hạn {tc}°. Không có sóng nào đi tiếp vào môi trường thứ hai, và toàn bộ ánh sáng quay lại: Rₛ = Rₚ = 1. Khi đó các hệ số là số phức, nửa sau của chương sẽ xét chúng."
+  same:
+    en: "The two indices are equal, so the light meets no boundary: nothing reflects, and tₛ = tₚ = 1."
+    vi: "Hai chiết suất bằng nhau, nên ánh sáng không gặp mặt phân cách nào: không có phản xạ, và tₛ = tₚ = 1."
+# The values come from the formulas of figure.js and match the text: glass n = 1.5168 at normal incidence
+# r = -0.20534, t = 0.79466, R = 0.04216; at 60 degrees rs = -0.42702, rp = 0.03962, Rs = 0.18235, Rp = 0.00157,
+# Tp = 0.99843; water n = 1.3334 at 60 degrees Rs = 0.11522, Rp = 0.00431 (ex:frs-water60); glass into air at
+# 40 degrees rp = -0.38875, tp = 2.10645, Tp = 0.84888; the critical angle of the glass is 41.245 degrees.
+checks:
+  - in: {th: 0, n1: 1, n2: 1.5168}
+    out: {th2: 0, rs: -0.20534011443102348, rp: -0.20534011443102348, ts: 0.7946598855689765, tp: 0.7946598855689765,
+          Rs: 0.04216456259454582, Rp: 0.04216456259454582, Ts: 0.9578354374054541, tc: null, say: out}
+  - in: {th: 60, n1: 1, n2: 1.5168}
+    out: {th2: 34.81688724859586, rs: -0.42702075809613865, rp: 0.03962372849288113, ts: 0.5729792419038614,
+          tp: 0.6331594617003684, Rs: 0.18234672784500097, Rp: 0.00157003985967756, Tp: 0.9984299601403224, say: out}
+  - in: {th: 60, n1: 1, n2: 1.3334}
+    out: {th2: 40.50290327078597, Rs: 0.11522378245343616, Rp: 0.004308607818292934, say: out}
+  - in: {th: 40, n1: 1.5168, n2: 1}
+    out: {th2: 77.15633935641591, rs: 0.678822330047413, rp: -0.38874760974140293, tp: 2.1064523744557597,
+          Tp: 0.8488752959203457, tc: 41.245190369612644, say: in}
+  - in: {th: 50, n1: 1.5168, n2: 1}
+    out: {th2: null, rs: null, Rs: 1, Rp: 1, Ts: 0, Tp: 0, tc: 41.245190369612644, say: total}
+  - in: {th: 45, n1: 1.3, n2: 1.3}
+    out: {rs: 0, rp: 0, ts: 1, tp: 1, Rs: 0, say: same}

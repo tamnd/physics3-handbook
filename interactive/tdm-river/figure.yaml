@@ -1,0 +1,101 @@
+# S14, chapter 5, fig:tdm-boat (sec:tdm-relative, ex:tdm-boat). A boat crosses a river 60 m wide. The reader sets the
+# speed of the boat relative to the water, the speed of the current and the angle by which the boat points up the
+# river. Panel (a) is the river from above, to scale; panel (b) adds the velocities head to tail,
+# v_BG = v_BR + v_RG. The time to cross depends only on the part of v_BR straight across. The start values are those
+# of ex:tdm-boat: 3.0 m/s across, a current of 2.0 m/s, 20 s, 40 m of drift and 3.61 m/s over the ground.
+inputs:
+  - key: vb
+    label:
+      en: "Speed of the boat relative to the water (m/s)"
+      vi: "Tốc độ của thuyền so với nước (m/s)"
+    min: 1
+    max: 5
+    step: 0.5
+    start: 3
+  - key: vc
+    label:
+      en: "Speed of the current (m/s)"
+      vi: "Tốc độ của dòng nước (m/s)"
+    min: 0
+    max: 4
+    step: 0.5
+    start: 2
+  - key: th
+    label:
+      en: "Angle the boat points up the river (°)"
+      vi: "Góc thuyền hướng ngược dòng (°)"
+    min: 0
+    max: 80
+    step: 1
+    start: 0
+readout:
+  - key: t
+    label:
+      en: "Time to cross"
+      vi: "Thời gian qua sông"
+    unit: "s"
+    digits: 1
+  - key: d
+    label:
+      en: "Drift down the river"
+      vi: "Độ trôi xuôi dòng"
+    unit: "m"
+    digits: 1
+  - key: vg
+    label:
+      en: "Speed over the ground"
+      vi: "Tốc độ so với bờ"
+    unit: "m/s"
+    digits: 2
+say:
+  example:
+    en: "This is the boat of the example. It crosses in {t} s, and in that time the current carries it {d} m down the river. Over the ground it moves at {vg} m/s."
+    vi: "Đây là chiếc thuyền của ví dụ. Nó qua sông trong {t} s, và trong thời gian đó dòng nước đưa nó trôi {d} m xuôi dòng. So với bờ, nó đi với tốc độ {vg} m/s."
+  still:
+    en: "With no current the boat moves the way it points. It crosses in {t} s at {vg} m/s."
+    vi: "Khi nước đứng yên, thuyền đi theo hướng nó chỉ. Nó qua sông trong {t} s với tốc độ {vg} m/s."
+  straight:
+    en: "The boat points straight across, so the current does not change the time to cross: {t} s. The current carries it {d} m down the river."
+    vi: "Thuyền hướng thẳng sang bờ bên kia, nên dòng nước không làm đổi thời gian qua sông: {t} s. Dòng nước đưa nó trôi {d} m xuôi dòng."
+  across:
+    en: "The part of the boat's velocity up the river cancels the current, so the boat lands straight across. The price is a longer crossing, {t} s."
+    vi: "Thành phần vận tốc ngược dòng của thuyền triệt tiêu dòng nước, nên thuyền cập bờ thẳng bên kia. Cái giá là thời gian qua sông dài hơn, {t} s."
+  upstream:
+    en: "The boat points so far up the river that it beats the current. It lands about {up} m up the river after {t} s."
+    vi: "Thuyền hướng ngược dòng nhiều đến mức thắng được dòng nước. Nó cập bờ ở phía ngược dòng khoảng {up} m sau {t} s."
+  too-weak:
+    en: "The boat is no faster than the current, so no angle takes it straight across. Pointing up the river cuts the drift from {d0} m to {d} m, and the crossing takes {t} s."
+    vi: "Thuyền không nhanh hơn dòng nước, nên không góc nào đưa nó thẳng sang bờ bên kia. Hướng ngược dòng làm độ trôi giảm từ {d0} m còn {d} m, và qua sông mất {t} s."
+  too-far:
+    en: "The boat is no faster than the current. At this angle little of its velocity is across, so the crossing takes {t} s. The drift grows from {d0} m to {d} m."
+    vi: "Thuyền không nhanh hơn dòng nước. Ở góc này phần vận tốc hướng sang bờ bên kia rất nhỏ, nên qua sông mất {t} s. Độ trôi tăng từ {d0} m lên {d} m."
+  less-drift:
+    en: "Pointing up the river cuts the drift to {d} m. Less of the boat's velocity is straight across, so the crossing takes longer, {t} s."
+    vi: "Hướng ngược dòng làm độ trôi giảm còn {d} m. Phần vận tốc của thuyền hướng thẳng sang bờ bên kia nhỏ hơn, nên qua sông lâu hơn, {t} s."
+# The values, from python3: with th the angle up the river, vx = vc - vb sin th, vy = vb cos th, t = 60 / vy,
+# d = vx t and vg = sqrt(vx^2 + vy^2). The say is example at the start values; else still with no current; else
+# straight at th = 0; else across when |d| < 1 m; else upstream when d < 0; else, when vb <= vc, too-weak if the
+# drift is less than the drift d0 at th = 0 and too-far if not; else
+# less-drift.
+checks:
+  # the start values: ex:tdm-boat, 20 s, 40 m and 3.61 m/s
+  - in: {}
+    out: {t: 20.0, d: 40.0, vg: 3.605551275463989, say: example}
+  # check 2: a current of 4.0 m/s, the same 20 s and twice the drift
+  - in: {vc: 4}
+    out: {t: 20.0, d: 80.0, vg: 5.0, say: straight}
+  - in: {vb: 5, vc: 0}
+    out: {t: 12.0, d: 0.0, vg: 5.0, say: still}
+  # sin th = 2/3 near 42 degrees: straight across, in 26.9 s
+  - in: {th: 42}
+    out: {t: 26.91265459212752, d: -0.19893347361535424, vg: 2.22944673040055, say: across}
+  - in: {vb: 4, th: 30}
+    out: {t: 17.32050807568877, vg: 3.464101615137755, say: across}
+  - in: {th: 60}
+    out: {t: 39.999999999999986, d: -23.923048454132633, up: 24, say: upstream}
+  - in: {vb: 2, vc: 3, th: 30}
+    out: {t: 34.64101615137754, d: 69.28203230275508, say: too-weak}
+  - in: {vb: 1, vc: 4, th: 80}
+    out: {t: 345.5262289886179, d: 1041.8280067774092, d0: 240, say: too-far}
+  - in: {th: 20}
+    out: {t: 21.283555449518243, d: 20.728896843064344, vg: 2.982575779438299, say: less-drift}

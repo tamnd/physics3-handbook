@@ -1,0 +1,13 @@
+# The labels of figs/T1/t1-10-room.py in Vietnamese.
+'gas': 'khí'
+'energy fixed': 'năng lượng không đổi'
+'water': 'nước'
+'gives up 251.2 kJ': 'bỏ ra 251,2 kJ'
+'room': 'căn phòng'
+'work': 'công'
+'$5.71\,\mathrm{kJ}$': '$5{,}71\,\mathrm{kJ}$'
+'$228.5\,\mathrm{kJ}$': '$228{,}5\,\mathrm{kJ}$'
+'$22.7\,\mathrm{kJ}$': '$22{,}7\,\mathrm{kJ}$'
+'(a)~gas that expands': '(a)~khí nở ra'
+'(b)~water that cools': '(b)~nước nguội đi'
+'Two drawings, each with a body above and the room below. (a) One mole of gas, whose energy stays the same. A band of 5.71 kilojoules of heat rises from the room into the gas, and a band of the same width, 5.71 kilojoules of work, leaves it to the right. (b) One kilogram of water that gives up 251.2 kilojoules. A wide band of 228.5 kilojoules of heat goes down into the room, and a thin one of 22.7 kilojoules of work leaves to the right.': 'Hai hình vẽ, mỗi hình có một vật ở trên và căn phòng ở dưới. (a) Một mol khí có năng lượng không đổi. Một dải nhiệt 5,71 kilôjun đi từ căn phòng lên khí, và một dải rộng bằng thế, 5,71 kilôjun công, đi ra bên phải. (b) Một kilôgam nước bỏ ra 251,2 kilôjun. Một dải rộng 228,5 kilôjun nhiệt đi xuống căn phòng, còn một dải mảnh 22,7 kilôjun công đi ra bên phải.'

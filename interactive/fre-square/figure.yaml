@@ -1,0 +1,74 @@
+# T1, chapter 10, fig:fre-square. The square of the potentials, worked for one mole of nitrogen at 300 K and 100 kPa:
+# V = R T/p = 24.94 L and S = 191.8 J/K (CODATA: 191.609 J/(mol K) at 298.15 K, warmed by 7/2 R ln(300/298.15)). The
+# potential is 1 U, 2 H, 3 F, 4 G. Its two variables change by a and b percent, and the terms are of first order:
+# T dS, -p dV, V dp, -S dT.
+inputs:
+  - key: e
+    label:
+      en: "Potential: 1 is U, 2 is H, 3 is F, 4 is G"
+      vi: "Thế: 1 là U, 2 là H, 3 là F, 4 là G"
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: a
+    label:
+      en: "Change of S or T, in %"
+      vi: "Biến thiên của S hoặc T, theo %"
+    min: -1
+    max: 1
+    step: 0.1
+    start: 0
+  - key: b
+    label:
+      en: "Change of V or p, in %"
+      vi: "Biến thiên của V hoặc p, theo %"
+    min: -1
+    max: 1
+    step: 0.1
+    start: 1
+readout:
+  - key: one
+    label:
+      en: "Term with S and T"
+      vi: "Số hạng có S và T"
+    unit: "J"
+    digits: 1
+  - key: two
+    label:
+      en: "Term with V and p"
+      vi: "Số hạng có V và p"
+    unit: "J"
+    digits: 1
+  - key: sum
+    label:
+      en: "Change of the potential"
+      vi: "Biến thiên của thế"
+    unit: "J"
+    digits: 1
+say:
+  u:
+    en: "U stands between S and V. From S go along the arrow to T: plus T dS. From V go against the arrow to p: minus p dV."
+    vi: "U đứng giữa S và V. Từ S đi xuôi mũi tên tới T: cộng T dS. Từ V đi ngược mũi tên tới p: trừ p dV."
+  h:
+    en: "H stands between S and p. Both paths run along the arrows, so both signs are plus."
+    vi: "H đứng giữa S và p. Cả hai đường đều đi xuôi mũi tên, nên cả hai đều mang dấu cộng."
+  f:
+    en: "F stands between T and V. Both paths run against the arrows, so both signs are minus."
+    vi: "F đứng giữa T và V. Cả hai đường đều đi ngược mũi tên, nên cả hai đều mang dấu trừ."
+  g:
+    en: "G stands between T and p. From T go against the arrow to S: minus S dT. From p go along the arrow to V: plus V dp."
+    vi: "G đứng giữa T và p. Từ T đi ngược mũi tên tới S: trừ S dT. Từ p đi xuôi mũi tên tới V: cộng V dp."
+checks:
+  # 1 % of 100 kPa is 1 kPa, and V dp = 24.94 J
+  - in: {}
+    out: {one: 0, two: 24.943387854, sum: 24.943387854, say: g}
+  # 1 % of 300 K is 3 K, and -S dT = -575.4 J
+  - in: {a: 1}
+    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: g}
+  - in: {e: 1, a: 0.5}
+    out: {one: 287.6835141291411, two: -24.943387854, sum: 262.7401262751411, say: u}
+  - in: {e: 2, a: -1}
+    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: h}
+  - in: {e: 3, a: 1, b: -1}
+    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: f}

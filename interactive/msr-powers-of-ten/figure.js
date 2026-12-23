@@ -9,7 +9,7 @@ phbFigure("msr-powers-of-ten", (function () {
   var W = 600, H = 220, X0 = 40, X1 = 556, AY = 158, LO = -3, HI = 8;
   var DAY = 86400;
   var EV = [
-    { k: "shutter", t: 1e-3, en: "camera shutter", vi: "màn trập máy ảnh", tier: 1, a: "middle" },
+    { k: "shutter", t: 1e-3, en: "camera shutter", vi: "màn trập máy ảnh", tier: 1, a: "start" },
     { k: "reaction", t: 0.146, en: "reaction at the start", vi: "phản xạ lúc xuất phát", tier: 2, a: "end" },
     { k: "blink", t: 0.3, en: "blink", vi: "chớp mắt", tier: 1, a: "start" },
     { k: "bolt", t: 9.58, en: "100 m of Bolt", vi: "100 m của Bolt", tier: 2, a: "middle" },
@@ -81,7 +81,7 @@ phbFigure("msr-powers-of-ten", (function () {
       EV.forEach(function (e) {
         var L = Math.log10(e.t);
         if (!inside(L)) return;
-        var y = AY - (e.tier === 1 ? 26 : 50), anchor = Z > 6 ? e.a : "middle";
+        var y = AY - (e.tier === 1 ? 26 : 50), anchor = Z > 6 ? e.a : X(L) < 60 ? "start" : X(L) > 540 ? "end" : "middle";
         out.push(ln("alt", X(L), AY, X(L), y + 4));
         out.push('<circle class="dot-a" cx="' + f(X(L)) + '" cy="' + f(AY) + '" r="3"/>');
         labs.push(tx("lab", X(L) + (anchor === "end" ? 4 : anchor === "start" ? -4 : 0), y, vi ? e.vi : e.en, anchor));
