@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-07-binom-poisson.py in Vietnamese.
+'$\mathrm{binomial},\ n = 10$': '$\text{nhị thức},\ n = 10$'
+'$\mathrm{binomial},\ n = 100$': '$\text{nhị thức},\ n = 100$'
+'$\mathrm{Poisson},\ \mu = 3.87$': '$\text{Poisson},\ \mu = 3{,}87$'
+'A bar chart of the probability, from 0 to 0.25, against the number of decays k, from 0 to 11. For each k three bars stand side by side: the binomial with n equal to 10, the binomial with n equal to 100, and the Poisson law with mean 3.87. All three peak at k equal to 3 or 4. The bars for n equal to 10 are taller near the peak and shorter in the tails than the others. The bars for n equal to 100 are close to the Poisson bars everywhere.': 'Biểu đồ cột của xác suất, từ 0 đến 0,25, theo số phân rã k, từ 0 đến 11. Ở mỗi k có ba cột đứng cạnh nhau: phân bố nhị thức với n bằng 10, phân bố nhị thức với n bằng 100, và phân bố Poisson với trung bình 3,87. Cả ba đều đạt đỉnh ở k bằng 3 hoặc 4. Các cột với n bằng 10 cao hơn ở gần đỉnh và thấp hơn ở hai đuôi so với các cột khác. Các cột với n bằng 100 sát các cột Poisson ở mọi chỗ.'
