@@ -17,12 +17,11 @@ import numpy as np
 from phb.figlib import figure, style, tint
 from phb.figlib import physics as ph
 
-from _a1_10 import H_DISK, KPC, MYR, R0, R_EDGE, V0
+from _a1_10 import ARMS, H_DISK, KPC, MYR, PITCH, R0, R_EDGE, V0
 
-PITCH = math.radians(12)
 T_SUN = 2 * math.pi * R0 * KPC / (V0 * 1e3) / MYR
 assert round(T_SUN) == 219
-ARM0 = [math.radians(60) + 0.39 + k * math.pi / 2 for k in range(4)]    # the angles at which the arms start
+ARM0 = [a for a, r0, r1 in ARMS if r1 == 15.0]    # the angles at which the four long arms start
 CROSS = sorted(4.6 * math.exp((math.radians(270) + 2 * math.pi * n - a) * math.tan(PITCH))
                for a in ARM0 for n in range(-1, 3) if math.radians(270) + 2 * math.pi * n >= a)
 assert [round(r, 1) for r in CROSS if r <= 15] == [4.7, 6.6, 9.2, 12.9]
@@ -50,7 +49,8 @@ def orbit(c):
     c.path([-5 * u, 5 * u], color=tint("ink", 0.55), width=7.0)
     for a0 in ARM0:
         c.path(spiral(a0, 4.6, 15.0), color=tint("ink", 0.68), width=2.6)
-    c.path(spiral(math.radians(248), 7.8, 9.0, 30), color=tint("ink", 0.75), width=2.0)
+    a0, r0, r1 = ARMS[4]
+    c.path(spiral(a0, r0, r1, 30), color=tint("ink", 0.75), width=2.0)
     c.circle((0, 0), R0, color="accent", width=style.CTRL, dash="dashed")
     a = np.radians(np.linspace(-115, -140, 20))
     c.path(np.stack([(R0 + 1.0) * np.cos(a), (R0 + 1.0) * np.sin(a)], axis=1), color="accent",

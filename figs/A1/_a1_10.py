@@ -78,3 +78,25 @@ def ccm(x: float, rv: float = 3.1) -> float:
         b = (1.41338 * y + 2.28305 * y ** 2 + 1.07233 * y ** 3 - 5.38434 * y ** 4 - 0.62251 * y ** 5
              + 5.30260 * y ** 6 - 2.09002 * y ** 7)
     return a + b / rv
+
+
+# The sketch of the arms of fig:mwy-orbit, fig:mwy-21cm and the moving figure mwy-galaxy. The galaxy is seen from the
+# north galactic pole with the centre at (0, 0) and the Sun at (0, -R0); it turns clockwise, so the direction of the
+# turn at the Sun (l = 90 degrees) is -x, and the line of sight at longitude l runs from the Sun along (-sin l, cos l).
+# Four trailing logarithmic arms of pitch angle 12 degrees run from 4.6 to 15 kpc, and a short spur (the Local arm)
+# from 7.8 to 9.0 kpc. Each arm is (the angle at which it starts, its first and last radius).
+PITCH = math.radians(12)
+ARMS = [(math.radians(60) + 0.39 + k * math.pi / 2, 4.6, 15.0) for k in range(4)] + [(math.radians(248), 7.8, 9.0)]
+
+
+def arm_distance(x: float, y: float) -> float:
+    """The distance in kpc from the point (x, y) to the nearest arm, across the arm (inf where no arm reaches the
+    radius of the point): an arm at the radius R is a set of angles phi0 + ln(R / r0) / tan(pitch) + 2 pi n, and an
+    angle d phi off it is R |d phi| sin(pitch) across it."""
+    r, phi = math.hypot(x, y), math.atan2(y, x)
+    best = math.inf
+    for a0, r0, r1 in ARMS:
+        if r0 <= r <= r1:
+            d = (phi - a0 - math.log(r / r0) / math.tan(PITCH) + math.pi) % (2 * math.pi) - math.pi
+            best = min(best, r * abs(d) * math.sin(PITCH))
+    return best

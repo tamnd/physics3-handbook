@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.95pt" height="238.46pt" viewBox="0 0 229.95 238.46">
 <!-- figure a1-10-orbit from figs/A1/a1-10-orbit.py, function orbit; fig:mwy-orbit -->
-<metadata id="m3-figure">{"name": "a1-10-orbit", "source": "figs/A1/a1-10-orbit.py", "function": "orbit", "labels": ["fig:mwy-orbit"], "sha256": "f4fb48ec255de4fb678e276833425fc3184486526705a5a5dfe889a26ee47b51", "alt": "The galaxy seen from above, to scale. A disk of stars 30 kiloparsecs across, brighter toward the middle, with a bar across the centre and four spiral arms that wind outward. The Sun is marked 8.2 kiloparsecs below the centre, near a short arm, on a dashed circle that is its orbit. An arrow on the circle shows that the disk turns clockwise in this view, and a label gives one turn of the Sun as about 220 million years. A bar at the bottom marks 5 kiloparsecs."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-orbit", "source": "figs/A1/a1-10-orbit.py", "function": "orbit", "labels": ["fig:mwy-orbit"], "sha256": "a0343c7b462640f553d8e1d3af86decb7f82f72f6a70fe697ced3e1e71b844d9", "alt": "The galaxy seen from above, to scale. A disk of stars 30 kiloparsecs across, brighter toward the middle, with a bar across the centre and four spiral arms that wind outward. The Sun is marked 8.2 kiloparsecs below the centre, near a short arm, on a dashed circle that is its orbit. An arrow on the circle shows that the disk turns clockwise in this view, and a label gives one turn of the Sun as about 220 million years. A bar at the bottom marks 5 kiloparsecs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
