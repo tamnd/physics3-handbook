@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.07pt" height="164.41pt" viewBox="0 0 371.07 164.41">
 <!-- figure f2-12-michelson-days from figs/F2/f2-12-michelson-days.py, function days; fig:sys-michelson-days -->
-<metadata id="m3-figure">{"name": "f2-12-michelson-days", "source": "figs/F2/f2-12-michelson-days.py", "function": "days", "labels": ["fig:sys-michelson-days"], "sha256": "6969dd81cb3c8409c81d5ddcf6dff120007934178caccedddd3d7623c5b7200b", "alt": "Dots of 100 values of the speed of light in air in km/s, from 299600 to 300100, against the number of the set from 1 to 100. Short horizontal bars mark the mean of each of 18 days. Several bars of the first days lie near 299950, a bar near set 15 lies near 299740, and the later bars lie between 299790 and 299900. A dashed horizontal line marks the mean of all 100 values, 299852.4."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-michelson-days", "source": "figs/F2/f2-12-michelson-days.py", "function": "days", "labels": ["fig:sys-michelson-days"], "sha256": "63a625c387ed10d4c517b0880788d7bd2dcb59474f2cd573467abbd8c332f390", "alt": "Dots of 100 values of the speed of light in air in km/s, from 299600 to 300100, against the number of the set from 1 to 100. Short horizontal bars mark the mean of each of 18 days. Several bars of the first days lie near 299950, a bar near set 15 lies near 299740, and the later bars lie between 299790 and 299900. A dashed horizontal line marks the mean of all 100 values, 299852.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

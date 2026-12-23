@@ -1,0 +1,14 @@
+key: albahri2021
+type: article
+authors: [T. Albahri, A. Anastasi, A. Anisenkov, K. Badgley, S. Baeßler, I. Bailey, others]
+title: Measurement of the anomalous precession frequency of the muon in the Fermilab Muon g-2 Experiment
+journal: Physical Review D
+volume: 103
+number: 7
+year: 2021
+pages: "072002"
+doi: 10.1103/PhysRevD.103.072002
+open: true
+url: https://arxiv.org/abs/2104.03247
+accessed: 2026-12-23
+note: The companion paper to abi2021 on the precession frequency. Two Fermilab staff outside the collaboration detuned the 40 MHz clock. Each analysis group also added its own hidden software shift. Both blinds were removed only after the decision to publish. F2 uses it in Chapter 12.

@@ -474,6 +474,26 @@ luminous intensity: cường độ sáng
 distance of the effective source point behind the glass of a lamp: khoảng cách từ điểm nguồn hiệu dụng tới kính của đèn
 inverse square root of an illuminance: nghịch đảo căn bậc hai của độ rọi
 
+# E3 chapter 7, Interference
+
+visibility of fringes: độ rõ của vân
+phase difference of two beams: độ lệch pha của hai chùm
+irradiance of the first beam: độ rọi năng lượng của chùm thứ nhất
+irradiance of the second beam: độ rọi năng lượng của chùm thứ hai
+coherence length: độ dài kết hợp
+distance between two slits, or thickness of a film: khoảng cách giữa hai khe, hoặc độ dày của màng
+distance from the slits to the screen: khoảng cách từ hai khe tới màn
+height on the screen: độ cao trên màn
+height of a slit above a mirror: độ cao của khe trên gương
+spacing of the fringes: khoảng vân
+spacing of the fringes of a wedge: khoảng vân của nêm
+angle of a wedge: góc của nêm
+refractive index of a coating: chiết suất của lớp phủ
+refractive index of glass: chiết suất của thủy tinh
+order of a fringe: bậc của vân
+distance from the axis of a lens: khoảng cách tới trục của thấu kính
+radius of a dark ring: bán kính của vân tối
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời
@@ -771,7 +791,7 @@ length of an edge or size of a drop: độ dài của một cạnh hoặc kích 
 Bond number: số Bond
 density of a liquid, of rock or of a solid: khối lượng riêng của chất lỏng, của đá hoặc của chất rắn
 gravity at the surface of a body: gia tốc trọng trường ở bề mặt một thiên thể
-mass of an insect or of a drop: khối lượng của một con côn trùng hoặc của một giọt
+mass of an insect, a drop, a fuel or a car: khối lượng của một con côn trùng, một giọt, một nhiên liệu hoặc một ô tô
 radius of a tip or of a region: bán kính của một đầu ống hoặc của một vùng
 volume of a drop: thể tích của một giọt
 pressure at the base of a column: áp suất ở chân một cột
@@ -787,6 +807,10 @@ mass number: số khối
 energy of the bonds of one atom: năng lượng liên kết của một nguyên tử
 bulk modulus: suất nén khối
 speed of sound in a solid: tốc độ âm thanh trong chất rắn
+energy of a fuel or of a moving body: năng lượng của một nhiên liệu hoặc của một vật chuyển động
+speed of a car: tốc độ của một ô tô
+power of a person or of the Sun: công suất của một người hoặc của Mặt Trời
+time of an effort or life of the Sun: thời gian của một nỗ lực hoặc thời gian sống của Mặt Trời
 
 # T1 Thermal Physics (the other names of T1 are the names above)
 

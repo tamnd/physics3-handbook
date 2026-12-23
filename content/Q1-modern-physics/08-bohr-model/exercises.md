@@ -119,7 +119,7 @@ Lithium has three electrons, two of them in a core around the nucleus. Its ioniz
 :::
 
 ::: exercise exr:bhr-hotter-flame (A hotter flame) {level=1 kind=computation}
-The level 2p of lithium lies $\qty{1.848}{eV}$ above the ground level 2s and has 6 states against 2. (a) Find the share $N_\mathrm{2p}/N_\mathrm{2s}$ in a candle flame at $\qty{1700}{K}$ and in a gas burner at $\qty{2500}{K}$. (b) With the same number of lithium atoms, how many times brighter is the red line in the burner?
+The level 2p of lithium lies $\qty{1.848}{eV}$ above the ground level 2s and has 6 states against 2. (a) Find the share $N_\mathrm{2p}/N_\mathrm{2s}$ in a candle flame at $\qty{1700}{K}$ and in an acetylene flame at $\qty{2500}{K}$. (b) With the same number of lithium atoms, how many times brighter is the red line in the acetylene flame?
 :::
 
 ::: exercise exr:bhr-balmer-stars (The hottest Balmer lines) {level=2 kind=computation}

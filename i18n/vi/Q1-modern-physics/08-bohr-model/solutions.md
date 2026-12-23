@@ -285,7 +285,7 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: solution exr:bhr-balmer-stars
-(a) Ta cần $4e^{-x} = 10^{-5}$, nên $x = \ln(4 \times 10^5) = 12{,}899$. Lấy bước nhảy là $\qty{10.20}{eV}$ thì $k_\mathrm{B}T = \qty{10.20}{eV}/12{,}899 = \qty{0.7908}{eV}$ và $T = \qty{9176}{K}$, khoảng $\qty{9200}{K}$. (b) Từ $\qty{5800}{K}$ đến $\qty{10000}{K}$, tỉ lệ ở mức $n = 2$ tăng lên nhiều lần, nên các vạch Balmer đậm dần. Trên khoảng $\qty{10000}{K}$, va chạm và ánh sáng giải phóng electron khỏi phần lớn nguyên tử hiđrô. Số nguyên tử ở mức $n = 2$ khi đó giảm, và các vạch lại yếu đi. Tập A1 theo dõi điều này qua các lớp quang phổ của sao.
+(a) Ta cần $4e^{-x} = 10^{-5}$, nên $x = \ln(4 \times 10^5) = 12{,}899$. Lấy bước nhảy là $\qty{10.20}{eV}$ thì $k_\mathrm{B}T = \qty{10.20}{eV}/12{,}899 = \qty{0.7908}{eV}$ và $T = \qty{9176}{K}$, khoảng $\qty{9200}{K}$. (b) Từ $\qty{5800}{K}$ đến $\qty{10000}{K}$, tỉ lệ ở mức $n = 2$ tăng lên nhiều lần, nên các vạch Balmer đậm dần. Trên khoảng $\qty{10000}{K}$, va chạm và ánh sáng giải phóng electron khỏi phần lớn nguyên tử hiđrô. Số nguyên tử ở mức $n = 2$ khi đó giảm, và các vạch lại yếu đi. Tập A1 theo dõi điều này qua các loại quang phổ của sao.
 :::
 
 ::: answer exr:bhr-lamp-width

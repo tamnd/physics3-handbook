@@ -186,6 +186,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the coefficient of $\theta_0^2$ in the period of a pendulum, $1/16$ in theory'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of uranium-238 to uranium-235'
@@ -251,6 +254,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the constant of the fitted hyperbola, the product of height and distance
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the number of steps of equal temperament from A4
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -679,6 +685,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the base of a slope, along the level'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the deflection of the image'
@@ -779,6 +788,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the width of a wire
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the distance between two slits; the thickness of a film'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -885,6 +897,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'a time, or the life of the Sun'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the time of fall of a ball'
@@ -924,6 +939,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the greatest height of a launch'
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the thickness of a coin, or the height of a stack of coins'
@@ -993,7 +1011,7 @@ symbols:
     local:
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
-        meaning: 'the mass of an insect or of a drop'
+        meaning: 'the mass of an insect, a drop, a fuel or a car'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the whole number of the lower level of a line'
@@ -1060,6 +1078,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of intervals in a record'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the mass of the bucket and its water in the lab
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1207,6 +1228,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the speed of sound, or the speed of light in $mc^{2}$'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'a correction, the value added to compensate for a systematic effect'
@@ -1335,6 +1359,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the stretch $L/L_0$ of a band'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the slope of the latent heat against the temperature'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1477,9 +1504,15 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat capacity of a body
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the third virial coefficient'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number in the law of the moving edge'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the number of substances in the phase rule'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1567,6 +1600,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the length of a slope, along the slope'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the length of an edge, or the size of a drop'
@@ -1680,6 +1716,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the distance from the slits to the screen'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -2019,6 +2058,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the specific entropy, the entropy of one kilogram
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the slope of the pitch against the square root of the tension
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2097,6 +2139,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the compressibility factor of a gas
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the compressibility factor of a gas'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the charge number, the number of protons'
@@ -2221,6 +2266,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'a power'
       # A1 chapter 11, sections 01 to 03 (part A)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the period of a Cepheid'
@@ -2271,6 +2319,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the degree of polarization'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the number of phases in the phase rule'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2483,6 +2534,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the pressure of the surroundings'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the pressure at the start of the integration'
   - latex: 't_\text{d}'
     macro: 't_\text{d}'
     meaning: 'the drain time of a bottle'
@@ -3022,8 +3076,14 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the launch speed'
       - scope: B1/02-running-and-jumping
         meaning: the take-off speed
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the volume of one molecule'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the speed of the particle far from the nucleus'
@@ -3031,6 +3091,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'an energy, or the energy of a fuel'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the electric field of the waves
@@ -3105,6 +3168,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the temperature of the surroundings'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the temperature at the start of the integration'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3164,6 +3230,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the shear modulus of rubber'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the chemical potential, the Gibbs energy of a mole'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -3297,6 +3366,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the thickness of the slow layer at the bottom of a cup
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the phase difference of two beams'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -3460,6 +3532,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the side of the cube that one molecule takes up
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the van der Waals constant of the attraction'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the length of a step of a random walk'
@@ -3498,6 +3573,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the speed of a car'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: velocity at an instant
@@ -3670,6 +3748,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the pressure, or the height of a column of liquid'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the height of the slit above the mirror of Lloyd'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3797,6 +3878,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the amount of dissolved substance per kilogram of water
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the van der Waals constant of the size'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of a blur disc'
@@ -4205,6 +4289,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'a trial exponent of the growth, or the exponent of an inward shock'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the pluck point, as a fraction of the length of a string
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -4412,6 +4499,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the change in volume per kilogram in a change of phase
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the change of the volume of a kilogram, from phase 1 to phase 2'
   - latex: 't_r'
     macro: 't_r'
     meaning: thinking time of the driver, from seeing a hazard to the start of braking
@@ -4552,6 +4642,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the range of a launch on level ground'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the number of runs of one sign among the residuals'
@@ -4611,6 +4704,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the resistance of the load'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the reflectance; in the rings of Newton, the radius of the curved face of a lens'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4675,6 +4771,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the distance from the touching edge of two plates
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the share of the moles that is gas'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
@@ -4732,6 +4831,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number in the energy of the blast'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the angle of a wedge'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -4784,6 +4886,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the drop of the centre of mass in the contact
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the spacing of the fringes on the screen'
   # F3 chapter 6, Divergence and curl: new symbols
   - latex: '\nabla \cdot \mathbf{v}'
     macro: '\nabla \cdot \mathbf{v}'
@@ -5328,6 +5433,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the latent heat at the start of the integration'
   - latex: 's_\mathrm{e}'
     macro: 's_\mathrm{e}'
     meaning: the sag of the leg under the weight
@@ -5656,6 +5764,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the binding energy of a nucleus'
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the second virial coefficient'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the magnetic field'
@@ -5698,6 +5809,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the Helmholtz energy, $U - TS$'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the number of free variables in the phase rule'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -6016,6 +6130,9 @@ symbols:
     meaning: 'the force across the line of the particle'
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the component of the weight across a slope, into it'
       - scope: S14
         meaning: the part of the weight across the slope, into it
   # Q1 Modern Physics, chapter 7
@@ -6362,6 +6479,12 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the contact temperature
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the temperature of the critical point'
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the critical temperature'
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
@@ -6455,6 +6578,10 @@ symbols:
     macro: '\mathcal{V}'
     meaning: the volume that radiation fills
     volume: Q1
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the fringe visibility'
   - latex: 'P_\mathrm{s}'
     macro: 'P_\mathrm{s}'
     meaning: the potential of the emitter at which the current stops
@@ -6464,6 +6591,10 @@ symbols:
     meaning: the contact potential of two metals
     concept: contact-potential
     volume: Q1
+    local:
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the critical molar volume'
   - latex: '\phi_\mathrm{E}'
     macro: '\phi_\mathrm{E}'
     meaning: the work function of the emitter
@@ -6867,6 +6998,10 @@ symbols:
     macro: 'b_n'
     meaning: 'the Fourier coefficient of $\sin n\omega t$'
     volume: F3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: 'the amplitude of mode $n$ of a plucked string'
   - latex: 'A_n'
     macro: 'A_n'
     meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
@@ -7091,6 +7226,10 @@ symbols:
     macro: 'n_\mathrm{c}'
     meaning: the pixels that an object of known size spans in a photo
     volume: A1
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the index of a coating'
   - latex: 'd_\mathrm{c}'
     macro: 'd_\mathrm{c}'
     meaning: the distance of an object of known size, for the scale of a camera
@@ -7472,6 +7611,10 @@ symbols:
     macro: 'I_1'
     meaning: 'the image made by the first lens'
     volume: E3
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the irradiance of the first beam by itself'
   - latex: 'm_\mathrm{o}'
     macro: 'm_\mathrm{o}'
     meaning: 'the lateral magnification of the objective'
@@ -7816,6 +7959,34 @@ symbols:
     macro: 'W_\mathrm{av}'
     meaning: 'the available work'
     volume: T1
+  - latex: 'T_\mathrm{B}'
+    macro: 'T_\mathrm{B}'
+    meaning: 'the Boyle temperature, at which the second virial coefficient is zero'
+    volume: T1
+  - latex: 'V_\mathrm{l}'
+    macro: 'V_\mathrm{l}'
+    meaning: 'the molar volume of a liquid in equilibrium with its gas'
+    volume: T1
+  - latex: 'V_\mathrm{g}'
+    macro: 'V_\mathrm{g}'
+    meaning: 'the molar volume of a gas in equilibrium with its liquid'
+    volume: T1
+  - latex: 'Z_\mathrm{c}'
+    macro: 'Z_\mathrm{c}'
+    meaning: 'the compressibility factor at the critical point'
+    volume: T1
+  - latex: 'T_\mathrm{r}'
+    macro: 'T_\mathrm{r}'
+    meaning: 'the reduced temperature, $T/T_\mathrm{c}$'
+    volume: T1
+  - latex: 'p_\mathrm{r}'
+    macro: 'p_\mathrm{r}'
+    meaning: 'the reduced pressure, $p/p_\mathrm{c}$'
+    volume: T1
+  - latex: 'V_\mathrm{r}'
+    macro: 'V_\mathrm{r}'
+    meaning: 'the reduced molar volume, $V_\mathrm{m}/V_\mathrm{c}$'
+    volume: T1
   - latex: 'F_\mathrm{c}'
     macro: 'F_\mathrm{c}'
     meaning: 'the Faraday constant, the charge of one mole of electrons'
@@ -7929,6 +8100,10 @@ symbols:
     macro: 'p_\mathrm{s}'
     meaning: the saturation vapour pressure
     volume: B1
+    local:
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the pressure at which liquid and gas are in equilibrium'
   - latex: 'h_\mathrm{v}'
     macro: 'h_\mathrm{v}'
     meaning: the enthalpy per kilogram of the vapour
@@ -8048,11 +8223,23 @@ symbols:
     macro: 'R_\mathrm{K}'
     meaning: 'the von Klitzing constant $h/e^2$'
     volume: F2
+  - latex: '\tau_\mathrm{n}'
+    macro: '\tau_\mathrm{n}'
+    meaning: 'the mean life of the free neutron'
+    volume: F2
+  - latex: 'h_\mathrm{p}'
+    macro: 'h_\mathrm{p}'
+    meaning: 'the height of the phone above the floor'
+    volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
     macro: '\ell_\mathrm{c}'
     meaning: the capillary length
     volume: B1
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the coherence length'
   - latex: '\gamma_\mathrm{sg}'
     macro: '\gamma_\mathrm{sg}'
     meaning: the tension of the face between a solid and a gas
@@ -8106,10 +8293,18 @@ symbols:
     macro: 'I_\mathrm{max}'
     meaning: 'the largest irradiance behind a turning polarizer'
     volume: E3
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the largest irradiance of the fringes'
   - latex: 'I_\mathrm{min}'
     macro: 'I_\mathrm{min}'
     meaning: 'the smallest irradiance behind a turning polarizer'
     volume: E3
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the smallest irradiance of the fringes'
   - latex: 'I_\mathrm{u}'
     macro: 'I_\mathrm{u}'
     meaning: 'the irradiance of unpolarized light'
@@ -8219,4 +8414,98 @@ symbols:
   - latex: 'C_L'
     macro: 'C_L'
     meaning: 'the heat capacity of a band at a fixed length'
+    volume: T1
+  # E3 chapter 7, Interference
+  - latex: 'I_2'
+    macro: 'I_2'
+    meaning: 'the irradiance of the second beam by itself'
+    volume: E3
+  - latex: '\Delta L_\mathrm{opt}'
+    macro: '\Delta L_\mathrm{opt}'
+    meaning: 'the difference of two optical path lengths'
+    volume: E3
+  - latex: '\theta_\mathrm{t}'
+    macro: '\theta_\mathrm{t}'
+    meaning: 'the angle of the light inside a film'
+    volume: E3
+  - latex: 'r_m'
+    macro: 'r_m'
+    meaning: 'the radius of the dark ring of Newton of order m'
+    volume: E3
+  - latex: 'n_\mathrm{g}'
+    macro: 'n_\mathrm{g}'
+    meaning: 'the index of the glass under a coating'
+    volume: E3
+  # S15 Energy, Momentum and Rotation, chapter 1
+  - latex: '\sin\theta'
+    macro: '\sin\theta'
+    meaning: 'the sine of $\theta$: opposite side over hypotenuse'
+    volume: S15
+  - latex: '\cos\theta'
+    macro: '\cos\theta'
+    meaning: 'the cosine of $\theta$: adjacent side over hypotenuse'
+    volume: S15
+  - latex: '\tan\theta'
+    macro: '\tan\theta'
+    meaning: 'the tangent of $\theta$: opposite side over adjacent side'
+    volume: S15
+  - latex: 'F_x'
+    macro: 'F_x'
+    meaning: 'the component of a force along the axis $x$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'F_y'
+    macro: 'F_y'
+    meaning: 'the component of a force along the axis $y$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'F_{\text{net},x}'
+    macro: 'F_{\text{net},x}'
+    meaning: 'the component of the net force along the axis $x$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'F_{\text{net},y}'
+    macro: 'F_{\text{net},y}'
+    meaning: 'the component of the net force along the axis $y$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'v_{0x}'
+    macro: 'v_{0x}'
+    meaning: 'the horizontal component of the launch velocity'
+    concept: launch-angle
+    volume: S15
+  - latex: 'v_{0y}'
+    macro: 'v_{0y}'
+    meaning: 'the vertical component of the launch velocity'
+    concept: launch-angle
+    volume: S15
+  - latex: 'f_2'
+    macro: 'f_2'
+    meaning: 'the frequency of a second tone, which beats with a tone at $f_1$'
+    volume: B1
+  # T1 Thermal Physics, chapter 12
+  - latex: 'p_\mathrm{c}'
+    macro: 'p_\mathrm{c}'
+    meaning: 'the pressure of the critical point'
+    concept: critical-point
+    volume: T1
+  - latex: 'S_\mathrm{m}'
+    macro: 'S_\mathrm{m}'
+    meaning: 'the entropy of a mole'
+    volume: T1
+  - latex: 'V_\mathrm{m}'
+    macro: 'V_\mathrm{m}'
+    meaning: 'the volume of a mole'
+    volume: T1
+  - latex: 's_\mathrm{l}'
+    macro: 's_\mathrm{l}'
+    meaning: 'the entropy per kilogram of the liquid'
+    volume: T1
+  - latex: 's_\mathrm{v}'
+    macro: 's_\mathrm{v}'
+    meaning: 'the entropy per kilogram of the vapour'
+    volume: T1
+  - latex: '\Delta s'
+    macro: '\Delta s'
+    meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1

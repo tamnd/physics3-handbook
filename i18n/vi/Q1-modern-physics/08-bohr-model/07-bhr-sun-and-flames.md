@@ -80,7 +80,7 @@ Liti phát ánh đỏ tại $\qty{670.8}{nm}$, còn natri phát ánh vàng. Cặ
 
 ## Bề rộng của một vạch tối
 
-Một vạch của Mặt Trời có bề rộng, và bề rộng ấy mang thông tin. Các nguyên tử của lớp khí nóng chuyển động lại gần hay ra xa chúng ta, và mỗi nguyên tử thấy ánh sáng bị dịch đi do hiệu ứng Doppler (@eq:spc-radial-velocity). Các nguyên tử khối lượng $m_\mathrm{a}$ ở nhiệt độ $T$ có tốc độ điển hình $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}}$ dọc theo hướng nhìn. Các độ dịch của chúng làm một vạch hẹp loe ra thành một đường hình chuông, có bề rộng toàn phần tại nửa độ sâu là
+Một vạch của Mặt Trời có bề rộng, và bề rộng ấy mang thông tin. Các nguyên tử của lớp khí nóng chuyển động lại gần hay ra xa chúng ta, và mỗi nguyên tử thấy ánh sáng bị dịch đi do hiệu ứng Doppler (@eq:spc-radial-velocity). Các nguyên tử khối lượng $m_\mathrm{a}$ ở nhiệt độ $T$ có tốc độ điển hình $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}}$ dọc theo đường ngắm. Các độ dịch của chúng làm một vạch hẹp trải rộng thành một đường hình chuông, có bề rộng toàn phần tại nửa độ sâu là
 $$
 \Delta\lambda_\mathrm{D} = 2\sqrt{\ln 2}\;\frac{v}{c}\,\lambda.
 $$ {#eq:bhr-doppler-width}

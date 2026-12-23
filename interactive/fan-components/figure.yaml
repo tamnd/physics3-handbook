@@ -1,0 +1,122 @@
+# S15, chapter 1, fig:fan-components (sec:fan-components). A force F at the angle theta from the positive x axis,
+# turned towards the positive y axis, drawn solid on squared paper with one square for 20 N, and its components
+# F_x = F cos theta and F_y = F sin theta drawn dashed along the axes. The reader sets the size and the angle, all the
+# way round to 360 degrees, so the components take their signs in all four quadrants. The readouts give cos theta,
+# sin theta, the components and the check F_x^2 + F_y^2 = F^2 of eq:fan-size. The start values are the pull of
+# ex:fan-pull, 120 N at 30 degrees: 103.9 N forward and 60.0 N up.
+inputs:
+  - key: F
+    label:
+      en: "Size of the force, <var>F</var> (N)"
+      vi: "Độ lớn của lực, <var>F</var> (N)"
+    min: 20
+    max: 160
+    step: 5
+    start: 120
+  - key: th
+    label:
+      en: "Angle from the positive <var>x</var> axis, <var>θ</var> (°)"
+      vi: "Góc tính từ chiều dương của trục <var>x</var>, <var>θ</var> (°)"
+    min: 0
+    max: 360
+    step: 1
+    start: 30
+readout:
+  - key: c
+    label:
+      en: "cos <var>θ</var>"
+      vi: "cos <var>θ</var>"
+    digits: 3
+  - key: s
+    label:
+      en: "sin <var>θ</var>"
+      vi: "sin <var>θ</var>"
+    digits: 3
+  - key: Fx
+    label:
+      en: "Component along <var>x</var>, <var>F</var><sub><var>x</var></sub> = <var>F</var> cos <var>θ</var>"
+      vi: "Thành phần theo <var>x</var>, <var>F</var><sub><var>x</var></sub> = <var>F</var> cos <var>θ</var>"
+    unit: "N"
+    digits: 1
+  - key: Fy
+    label:
+      en: "Component along <var>y</var>, <var>F</var><sub><var>y</var></sub> = <var>F</var> sin <var>θ</var>"
+      vi: "Thành phần theo <var>y</var>, <var>F</var><sub><var>y</var></sub> = <var>F</var> sin <var>θ</var>"
+    unit: "N"
+    digits: 1
+  - key: sq
+    label:
+      en: "Check, <var>F</var><sub><var>x</var></sub>² + <var>F</var><sub><var>y</var></sub>²"
+      vi: "Kiểm tra, <var>F</var><sub><var>x</var></sub>² + <var>F</var><sub><var>y</var></sub>²"
+    unit: "N²"
+    digits: 0
+  - key: F2
+    label:
+      en: "Square of the force, <var>F</var>²"
+      vi: "Bình phương của lực, <var>F</var>²"
+    unit: "N²"
+    digits: 0
+say:
+  example:
+    en: "This is the rope of the example. A pull of {F} N at {th}° gives {Fx} N forward along x and {Fy} N up along y, half the pull."
+    vi: "Đây là sợi dây của ví dụ. Lực kéo {F} N ở góc {th}° cho {Fx} N về phía trước và {Fy} N hướng lên, bằng nửa lực kéo."
+  px:
+    en: "The force points along the positive x axis. The x component is the whole force, {Fx} N, and the y component is zero."
+    vi: "Lực hướng theo chiều dương của trục x. Thành phần x là toàn bộ lực, {Fx} N, và thành phần y bằng không."
+  full:
+    en: "An angle of {th}° is a full turn. The force points the same way as at the start, along the positive x axis. The x component is the whole force, {Fx} N."
+    vi: "Góc {th}° là một vòng trọn. Lực hướng giống như lúc bắt đầu, theo chiều dương của trục x. Thành phần x là toàn bộ lực, {Fx} N."
+  py:
+    en: "The force points straight up, along the positive y axis. The y component is the whole force, {Fy} N, and the x component is zero."
+    vi: "Lực hướng thẳng lên, theo chiều dương của trục y. Thành phần y là toàn bộ lực, {Fy} N, và thành phần x bằng không."
+  nx:
+    en: "The force points along the negative x axis. The x component is {Fx} N, negative because it points against the axis, and the y component is zero."
+    vi: "Lực hướng theo chiều âm của trục x. Thành phần x là {Fx} N, âm vì nó ngược chiều trục, và thành phần y bằng không."
+  ny:
+    en: "The force points straight down, along the negative y axis. The y component is {Fy} N, negative because it points against the axis, and the x component is zero."
+    vi: "Lực hướng thẳng xuống, theo chiều âm của trục y. Thành phần y là {Fy} N, âm vì nó ngược chiều trục, và thành phần x bằng không."
+  q1:
+    en: "The force points to the right and up, so both components are positive: {Fx} N along x and {Fy} N along y. Their squares add up to {sq} N², the square of {F} N."
+    vi: "Lực hướng sang phải và lên trên, nên cả hai thành phần đều dương: {Fx} N theo x và {Fy} N theo y. Tổng bình phương của chúng là {sq} N², bằng bình phương của {F} N."
+  q2:
+    en: "The force points to the left and up. The x component, {Fx} N, is negative, and the y component, {Fy} N, is positive. With θ measured from the positive x axis, cos {th}° and sin {th}° give these signs."
+    vi: "Lực hướng sang trái và lên trên. Thành phần x, {Fx} N, là âm, còn thành phần y, {Fy} N, là dương. Khi góc θ tính từ chiều dương của trục x, cos {th}° và sin {th}° cho đúng các dấu này."
+  q3:
+    en: "The force points to the left and down, so both components are negative: {Fx} N along x and {Fy} N along y. With θ measured from the positive x axis, cos {th}° and sin {th}° give these signs."
+    vi: "Lực hướng sang trái và xuống dưới, nên cả hai thành phần đều âm: {Fx} N theo x và {Fy} N theo y. Khi góc θ tính từ chiều dương của trục x, cos {th}° và sin {th}° cho đúng các dấu này."
+  q4:
+    en: "The force points to the right and down. The x component, {Fx} N, is positive, and the y component, {Fy} N, is negative. With θ measured from the positive x axis, cos {th}° and sin {th}° give these signs."
+    vi: "Lực hướng sang phải và xuống dưới. Thành phần x, {Fx} N, là dương, còn thành phần y, {Fy} N, là âm. Khi góc θ tính từ chiều dương của trục x, cos {th}° và sin {th}° cho đúng các dấu này."
+# The values, from python3: F_x = F cos theta and F_y = F sin theta, with cos and sin of 0, 90, 180, 270 and 360
+# degrees taken as exact. The say is example at 120 N and 30 degrees; else full at 360 degrees; else px, py, nx or ny
+# on an axis; else q1 to q4 by the quadrant.
+checks:
+  # the start values: ex:fan-pull, 103.9 N and 60.0 N
+  - in: {}
+    out: {c: 0.8660254037844387, s: 0.49999999999999994, Fx: 103.92304845413264, Fy: 59.99999999999999, sq: 14400, F2: 14400, say: example}
+  # along each axis: one component is the whole force, the other is zero
+  - in: {th: 0}
+    out: {c: 1, s: 0, Fx: 120, Fy: 0, sq: 14400, say: px}
+  - in: {th: 90}
+    out: {c: 0, s: 1, Fx: 0, Fy: 120, say: py}
+  - in: {th: 180}
+    out: {c: -1, s: 0, Fx: -120, Fy: 0, say: nx}
+  - in: {th: 270}
+    out: {c: 0, s: -1, Fx: 0, Fy: -120, say: ny}
+  - in: {th: 360}
+    out: {c: 1, s: 0, Fx: 120, Fy: 0, say: full}
+  # close to ex:fan-size, 50 N near 53 degrees: about 30 N and 40 N
+  - in: {F: 50, th: 53}
+    out: {Fx: 30.09075115760242, Fy: 39.931775502364644, sq: 2500.0000000000005, F2: 2500, say: q1}
+  # rope 2 of ex:fan-two-forces, 30 N at 120 degrees: -15.0 N and 26.0 N
+  - in: {F: 30, th: 120}
+    out: {c: -0.4999999999999998, s: 0.8660254037844387, Fx: -14.999999999999993, Fy: 25.98076211353316, sq: 900, say: q2}
+  - in: {F: 160, th: 225}
+    out: {c: -0.7071067811865477, s: -0.7071067811865475, Fx: -113.13708498984764, Fy: -113.1370849898476, sq: 25600, say: q3}
+  - in: {F: 80, th: 300}
+    out: {c: 0.5000000000000001, s: -0.8660254037844386, Fx: 40.00000000000001, Fy: -69.28203230275508, F2: 6400, say: q4}
+  # the ends of the sliders, close to the axes
+  - in: {F: 20, th: 1}
+    out: {Fx: 19.996953903127825, Fy: 0.34904812874567026, sq: 400, say: q1}
+  - in: {F: 160, th: 359}
+    out: {Fx: 159.9756312250226, Fy: -2.7923850299653696, sq: 25600, say: q4}

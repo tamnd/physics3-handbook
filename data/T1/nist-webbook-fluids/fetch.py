@@ -26,6 +26,17 @@ Fetched on 2026-12-23 for T1 Chapter 11, with eight digits, so that the figures 
   water-298K.csv     liquid water at 298.15 K from 0.1 MPa to 10.1 MPa in steps of 0.5 MPa: the density in kg/m3
                      and the specific entropy in J/(kg K), counted from the reference state of the WebBook.
 
+Fetched on 2026-12-23 for T1 Chapter 12:
+
+  water-saturation.csv  water on the line of saturation, from 274.15 K to 646.15 K in steps of 1 K (the triple point
+                        is at 273.16 K and the critical point at 647.096 K): the pressure in MPa, and the density in
+                        kg/m3, the specific enthalpy in kJ/kg, the specific entropy in kJ/(kg K) and the specific heat
+                        capacity c_p in kJ/(kg K) of the liquid and of the vapour. The enthalpy and the entropy count
+                        from the reference state of IAPWS-95 (zero for the liquid at the triple point).
+  co2-saturation.csv    carbon dioxide (C124389) on the line of saturation, from 217 K to 304 K in steps of 1 K (the
+                        triple point is at 216.59 K and the critical point at 304.13 K), with the same columns. The
+                        enthalpy and the entropy count from the reference state of the WebBook.
+
 The extracts of 2026-12-22 keep the values as the WebBook gives them, to five significant digits (the heat capacities of water are
 the WebBook's J/(g K) times 1000; an entropy in J/(g K) is the same number in kJ/(kg K)).
 
@@ -121,6 +132,13 @@ def main():
     assert len(iso) == 21 and all(r["Phase"] == "liquid" for r in iso), len(iso)
     iso_rows = [(r["Pressure (MPa)"], r["Density (kg/m3)"], f"{float(r['Entropy (J/g*K)']) * 1000:.5f}")
                 for r in iso]
+    sat_keys = ["Temperature (K)", "Pressure (MPa)", "Density (l, kg/m3)", "Density (v, kg/m3)", "Enthalpy (l, kJ/kg)",
+                "Enthalpy (v, kJ/kg)", "Entropy (l, J/g*K)", "Entropy (v, J/g*K)", "Cp (l, J/g*K)", "Cp (v, J/g*K)"]
+    wsat = fetch("H2O-saturation", saturation("C7732185", "274.15", "646.15", "1"))
+    csat = fetch("CO2-saturation", saturation("C124389", "217", "304", "1"))
+    assert len(wsat) == 373 and len(csat) == 88, (len(wsat), len(csat))
+    wsat_rows = [tuple(r[k] for k in sat_keys) for r in wsat]
+    csat_rows = [tuple(r[k] for k in sat_keys) for r in csat]
     # the density maximum of water lies between 277 K and 278 K
     dens = [float(r[1]) for r in isobar_rows]
     assert max(range(len(dens)), key=dens.__getitem__) in (2, 3), dens[:6]
@@ -151,6 +169,16 @@ def main():
             " digits, by data/T1/nist-webbook-fluids/fetch.py; p in MPa, rho in kg/m3, s in J/(kg K) from the"
             " reference state of the WebBook",
             ["p_MPa", "rho_kgm3", "s_J_kgK"], iso_rows),
+        "extract/water-saturation.csv": write(
+            "water-saturation.csv", "water on the line of saturation from the NIST Chemistry WebBook (SRD 69;"
+            " IAPWS-95), by data/T1/nist-webbook-fluids/fetch.py; T in K, p in MPa, rho in kg/m3, h in kJ/kg, s and"
+            " c_p in kJ/(kg K), l the liquid and v the vapour",
+            ["T_K", "p_MPa", "rho_l", "rho_v", "h_l", "h_v", "s_l", "s_v", "cp_l", "cp_v"], wsat_rows),
+        "extract/co2-saturation.csv": write(
+            "co2-saturation.csv", "carbon dioxide on the line of saturation from the NIST Chemistry WebBook (SRD 69;"
+            " Span and Wagner 1996), by data/T1/nist-webbook-fluids/fetch.py; T in K, p in MPa, rho in kg/m3, h in"
+            " kJ/kg, s and c_p in kJ/(kg K), l the liquid and v the vapour",
+            ["T_K", "p_MPa", "rho_l", "rho_v", "h_l", "h_v", "s_l", "s_v", "cp_l", "cp_v"], csat_rows),
     }
     path = os.path.join(HERE, "SHA256SUMS")
     old = dict(reversed(ln.split()) for ln in open(path) if ln.strip()) if os.path.exists(path) else {}
@@ -163,7 +191,8 @@ def main():
         with open(path, "a") as f:
             f.writelines(f"{d}  {n}\n" for n, d in new.items())
     print(f"{len(gas_rows)} rows of gases, {len(water_rows)} rows of water, {len(sat_rows)} rows of isobutane, "
-          f"{len(isobar_rows)} rows of the water isobars and {len(iso_rows)} of the isotherm")
+          f"{len(isobar_rows)} rows of the water isobars, {len(iso_rows)} of the isotherm, {len(wsat_rows)} of"
+          f" saturated water and {len(csat_rows)} of saturated carbon dioxide")
 
 
 if __name__ == "__main__":

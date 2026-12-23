@@ -1,0 +1,66 @@
+# T1, chapter 13, fig:rgs-reduced. The densities of liquid and gas in equilibrium for eight fluids and water, from
+# data/T1/nist-webbook-real-gases [@lemmon2026]. The slider s takes the axes from kelvins and moles for each litre to the
+# units of the critical point. At the end the dashed curve is the van der Waals equation.
+inputs:
+  - key: s
+    label:
+      en: "Stretch of the axes, in % of the way to reduced units"
+      vi: "Mức kéo của hai trục, theo % quãng đường tới đơn vị rút gọn"
+    min: 0
+    max: 100
+    step: 1
+    start: 0
+  - key: k
+    label:
+      en: "Fluid: 1 Ne, 2 Ar, 3 Kr, 4 Xe, 5 N₂, 6 O₂, 7 CO, 8 CH₄, 9 H₂O"
+      vi: "Chất lưu: 1 Ne, 2 Ar, 3 Kr, 4 Xe, 5 N₂, 6 O₂, 7 CO, 8 CH₄, 9 H₂O"
+    min: 1
+    max: 9
+    step: 1
+    start: 4
+readout:
+  - key: tc
+    label:
+      en: "Critical temperature"
+      vi: "Nhiệt độ tới hạn"
+    unit: "K"
+    digits: 1
+  - key: rc
+    label:
+      en: "Critical density"
+      vi: "Mật độ tới hạn"
+    unit: "mol/L"
+    digits: 1
+  - key: rl
+    label:
+      en: "Reduced density of the liquid at 0.80 of the critical temperature"
+      vi: "Mật độ rút gọn của chất lỏng ở 0,80 nhiệt độ tới hạn"
+    unit: ""
+    digits: 2
+say:
+  own:
+    en: "In kelvins and moles for each litre every fluid has a hill of its own. Stretch the axes."
+    vi: "Theo kelvin và mol trên lít, mỗi chất lưu có một ngọn đồi riêng. Hãy kéo hai trục."
+  way:
+    en: "Each fluid is being measured more and more by its own critical point. The hills move together."
+    vi: "Mỗi chất lưu dần được đo theo điểm tới hạn của chính nó. Các ngọn đồi tiến lại gần nhau."
+  one:
+    en: "In reduced units the eight hills fall almost on one. The dashed van der Waals curve has the right form but is too narrow."
+    vi: "Theo đơn vị rút gọn, tám ngọn đồi gần như trùng làm một. Đường van der Waals nét đứt có dạng đúng nhưng quá hẹp."
+  hot:
+    en: "Water boils so hot that its hill lies above the picture. Stretch the axes to bring it in."
+    vi: "Nước sôi ở nhiệt độ cao tới mức ngọn đồi của nó nằm phía trên hình. Hãy kéo hai trục để đưa nó vào."
+  water:
+    en: "Water does not join the others. Its molecules hold each other by hydrogen bonds, and its liquid is denser than the law says."
+    vi: "Nước không nhập vào nhóm. Các phân tử của nó giữ nhau bằng liên kết hiđrô, và chất lỏng của nó đặc hơn định luật nói."
+checks:
+  - in: {}
+    out: {tc: 289.733, rc: 8.4, rl: 2.198, say: own}
+  - in: {s: 50}
+    out: {say: way}
+  - in: {s: 100, k: 1}
+    out: {tc: 44.4, rc: 24.1, rl: 2.122, say: one}
+  - in: {k: 9}
+    out: {say: hot}
+  - in: {s: 100, k: 9}
+    out: {tc: 647.096, rl: 2.506, say: water}

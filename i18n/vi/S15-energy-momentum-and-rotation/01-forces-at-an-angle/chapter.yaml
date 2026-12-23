@@ -1,0 +1,11 @@
+title: Lực xiên góc
+budget: 40
+concepts: [component-of-a-force, launch-angle, time-of-flight]
+figures: [s15-01-opening, s15-01-predict, s15-01-triangle, s15-01-slope-ratios, s15-01-set-squares, s15-01-ex-345, s15-01-components, s15-01-ex-pull, s15-01-quadrants, s15-01-ex-size, s15-01-two-forces, s15-01-picture, s15-01-slope-weight, s15-01-book-slip, s15-01-smooth, s15-01-sledge-fbd, s15-01-sledge-net, s15-01-launch-parts, s15-01-ex-kick, s15-01-paths, s15-01-galileo, s15-01-drag, s15-01-lab-setup, s15-01-lab-plot, s15-01-exr-tree, s15-01-exr-ring, s15-01-exr-hammock, s15-01-exr-skier, s15-01-exr-suitcase, s15-01-exr-hose, s15-01-exr-phone, s15-01-exr-claims]
+sims: []
+data: [galileo-1638-range-table]
+sources: [ling2016, urone2022, galilei1914, staacks2018, sokoloff1997, hestenes1992]
+source: content/S15-energy-momentum-and-rotation/01-forces-at-an-angle/chapter.yaml
+source_hash: "1ca65d66"
+translator: agent
+reviewed_by: ""

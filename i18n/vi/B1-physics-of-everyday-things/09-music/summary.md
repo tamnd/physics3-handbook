@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/09-music/summary.md
-source_hash: "0bf7081c"
+source_hash: "c93d16d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,21 @@ reviewed_by: ""
 - Cây sáo hoạt động như một ống hở và clarinet như một ống kín. Cả hai lệch cao trong không khí ấm, 1,7 phần trăm từ $\qty{20}{°C}$ tới $\qty{30}{°C}$.
 - Một cái chai là một bình cộng hưởng Helmholtz. Một cái nút không khí trong cổ chai dao động trên lò xo là không khí trong thân chai, với $f = (v/2\pi)\sqrt{A/(V L_\mathrm{eff})}$ (@eq:mus-helmholtz). Nước trong chai nâng nốt của nó lên.
 
+*Âm sắc.*
+
+- Một nốt lặp lại là một tổng các hoạ âm ở $f_1$, $2f_1$, $3f_1$ và tiếp tục. Độ mạnh của chúng, tức phổ, cho nốt âm sắc của nó.
+- Trên cùng nốt A4, cây sáo được thu âm có ba hoạ âm mạnh, còn cây violin có bảy hoạ âm nằm trong khoảng 15 dB dưới tần số cơ bản của nó (@fig:mus-spectra).
+- Một dây được gảy ở phần $\beta$ của chiều dài có các biên độ $b_n \propto \sin(n\pi\beta)/n^2$ (@eq:mus-pluck). Một cú gảy ở giữa không có hoạ âm chẵn; một cú gảy gần ngựa đàn nghe sáng hơn.
+- Một nốt còn có phần khởi âm và phần tắt dần. Nốt guitar được thu âm giảm khoảng 14 dB mỗi giây, và các hoạ âm cao của nó tắt trước.
+
+*Thang âm.*
+
+- Hai nốt nghe êm khi vang cùng nhau nếu các hoạ âm của chúng trùng nhau: quãng tám $2$, quãng năm $3/2$ và quãng bốn $4/3$.
+- Hai âm có tần số gần bằng nhau tạo phách với $f_\mathrm{b} = \lvert f_2 - f_1\rvert$ (@eq:mus-beats). Người chơi guitar lên dây bằng cách làm cho phách dừng.
+- Mười hai quãng năm thuần vượt bảy quãng tám 1,36 phần trăm, vì $(3/2)^{12} = 129{,}75$ và $2^7 = 128$.
+- Luật bình quân chia quãng tám thành mười hai bước $2^{1/12} = 1{,}059463$. Với A4 ở $\qty{440}{Hz}$, nốt cao hơn nó $k$ bước có $f = \qty{440}{Hz} \times 2^{k/12}$ (@eq:mus-equal). Quãng năm của nó hẹp hơn 0,11 phần trăm.
+- Bài thực hành tìm mật độ khối lượng dài của một dây từ hệ số góc của $f_1$ theo $\sqrt{F_\mathrm{T}}$.
+
 ## Đại lượng
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
@@ -45,6 +60,9 @@ reviewed_by: ""
 | tần số của mode $n$ của một ống kín | $f_n$ | $nv/(4L)$, $n$ lẻ | $\mathrm{Hz}$ |
 | chiều dài phát âm của một ống | $L_\mathrm{eff}$ | $L + 0{,}6r$ với mỗi đầu hở | $\mathrm{m}$ |
 | tần số của một bình cộng hưởng Helmholtz | $f$ | $(v/2\pi)\sqrt{A/(V L_\mathrm{eff})}$ | $\mathrm{Hz}$ |
+| biên độ của mode $n$ của một cú gảy | $b_n$ | $2h\sin(n\pi\beta)/(n^2\pi^2\beta(1 - \beta))$ | $\mathrm{m}$ |
+| tần số phách | $f_\mathrm{b}$ | $\lvert f_2 - f_1\rvert$ | $\mathrm{Hz}$ |
+| tần số trong luật bình quân | $f$ | $\qty{440}{Hz} \times 2^{k/12}$ | $\mathrm{Hz}$ |
 
 ## Kí hiệu
 
@@ -76,3 +94,11 @@ reviewed_by: ""
 | $V$ | thể tích thân của một cái chai | @sec:mus-pipes |
 | $K$ | suất đàn hồi khối của không khí | @sec:mus-pipes |
 | $x$ | khoảng cái nút bị đẩy vào | @sec:mus-pipes |
+| $b_n$ | biên độ của mode $n$ của một dây được gảy | @sec:mus-timbre |
+| $h$ | độ cao của một cú gảy | @sec:mus-timbre |
+| $\beta$ | điểm gảy, tính bằng phần của chiều dài | @sec:mus-timbre |
+| $f_\mathrm{b}$ | tần số phách | @sec:mus-scales |
+| $f_2$ | tần số của một âm thứ hai, tạo phách với một âm ở $f_1$ | @sec:mus-scales |
+| $k$ | số bước tính từ A4 | @sec:mus-scales |
+| $s$ | hệ số góc của $f_1$ theo $\sqrt{F_\mathrm{T}}$ | @sec:mus-string-lab |
+| $m$ | khối lượng của cái xô và nước trong nó | @sec:mus-string-lab |

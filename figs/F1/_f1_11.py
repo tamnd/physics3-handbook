@@ -288,3 +288,134 @@ MORSE_K = 2 * MORSE_D * MORSE_A**2                  # eV/nm^2, the curvature at 
 B_DEPTH = MORSE_D / MORSE_R0**3 * EV * 1e27         # Pa
 B_CURVE = MORSE_K / MORSE_R0 * EV * 1e27            # Pa
 assert round(B_DEPTH / 1e10, 2) == 2.05 and round(B_CURVE / 1e11, 2) == 1.64 and round(B_CURVE / B_DEPTH) == 8
+
+
+# ------------------------------------------------------------------------------------------ energy (part 2)
+C_LIGHT = 299792458.0                              # m/s
+KCAL = 4184.0                                      # J
+YEAR = 365.25 * 86400                              # s, the Julian year
+M_SUN, R_SUN, L_SUN = 1.9884e30, 6.957e8, 3.828e26  # kg, m, W (Williams 2024, Sun fact sheet; IAU 2015 B3)
+MEV = 1e6 * EV
+
+V_CAR, M_CAR = 100 / 3.6, 1500.0                   # 100 km/h, a car of 1500 kg
+E_CAR = 0.5 * M_CAR * V_CAR**2
+assert round(E_CAR / 1e3) == 579 and round(V_CAR**2 / 2) == 386
+
+E_BUTTER = 3000e3 / 0.1                            # J/kg, butter without salt, 3000 kJ in 100 g (USDA SR Legacy 173430)
+FAT_BUTTER = 0.8111                                # kg of fat in a kilogram of butter (the same record)
+E_TNT = 1e3 * KCAL                                 # J/kg, the convention of the ton of TNT, 1 kcal for each gram
+E_PETROL = 43e6                                    # J/kg, the heating value of petrol (Heywood 1988)
+CELL_Q, CELL_V, CELL_M = 2.9, 1.2, 0.023           # A h at 25 mA, a mean voltage, kg (Energizer E91)
+E_CELL = CELL_Q * 3600 * CELL_V / CELL_M
+assert round(E_BUTTER / E_TNT, 1) == 7.2 and round(E_CELL / 1e6, 2) == 0.54 and round(CELL_Q * 3600 * CELL_V) == 12528
+
+# a fat burns with oxygen of the air: tripalmitin C51H98O6 + 72.5 O2 -> 51 CO2 + 49 H2O
+M_C, M_H, M_O = 12.011, 1.008, 15.999
+M_FAT = 51 * M_C + 98 * M_H + 6 * M_O
+O2_PER_FAT = 72.5 * 2 * M_O / M_FAT                # kg of oxygen for each kilogram of fat
+O2_BUTTER = FAT_BUTTER * O2_PER_FAT
+E_BUTTER_O2 = E_BUTTER / (1 + O2_BUTTER)           # J for each kilogram of butter and its oxygen
+assert round(O2_PER_FAT, 2) == 2.87 and round(O2_BUTTER, 2) == 2.33 and round(E_BUTTER_O2 / 1e6, 1) == 9.0
+assert round(E_BUTTER_O2 / E_TNT, 1) == 2.2
+
+# the car and the fuels
+assert round(E_CAR / E_PETROL * 1e3, 1) == 13.5 and round(E_CAR / E_BUTTER * 1e3, 1) == 19.3
+
+# a bond of 1 eV for each 10 u of mass, the rule of thumb of chemistry
+E_EV_10U = EV / (10 * M_U)
+assert round(E_EV_10U / 1e6, 2) == 9.65
+
+# nuclear energy per kilogram: a fission of uranium 235 frees about 200 MeV; four hydrogen atoms make one of helium
+M_U235 = 235.0439                                  # u
+E_FISSION = 200 * MEV / (M_U235 * M_U)
+M_H1, M_HE4, U_MEV = 1.00782503, 4.00260325, 931.49410
+Q_FUSION = (4 * M_H1 - M_HE4) * U_MEV              # MeV
+E_FUSION = Q_FUSION * MEV / (4 * M_H1 * M_U)
+E_MC2 = C_LIGHT**2
+assert round(E_FISSION / 1e13, 1) == 8.2 and round(Q_FUSION, 1) == 26.7 and round(E_FUSION / 1e14, 2) == 6.40
+assert round(100 * E_FUSION / E_MC2, 2) == 0.71 and round(E_FISSION / E_PETROL / 1e6, 1) == 1.9
+
+# the rungs of the ladder of energy per kilogram, J/kg: (key, name)
+LADDER = [("car", "a car at 100 km/h", V_CAR**2 / 2), ("lift", "lifted by 1 km", G_N * 1e3),
+          ("cell", "an AA cell", E_CELL), ("tnt", "TNT", E_TNT), ("butter", "butter", E_BUTTER),
+          ("petrol", "petrol", E_PETROL), ("fission", "uranium 235, fission", E_FISSION),
+          ("fusion", "hydrogen to helium", E_FUSION), ("mc2", "all of the mass, mc^2", E_MC2)]
+
+# a person: 2000 kcal a day
+P_PERSON = 2000 * KCAL / 86400
+assert round(P_PERSON, 1) == 96.9
+
+
+def power_model(t: float, cp: float = 250.0, w: float = 20e3, tau: float = 15.0) -> float:
+    """A model of the most power that a fit adult gives on a bicycle for the time t in s: cp + w / (t + tau), W.
+    Typical values, not a measurement: the critical power 250 W and the store of 20 kJ above it."""
+    return cp + w / (t + tau)
+
+
+assert round(power_model(10)) == 1050 and round(power_model(300)) == 313 and round(power_model(3600)) == 256
+
+# the Sun: three clocks
+CORE = 0.1                                          # the part of the mass that burns in the core
+T_NUC = CORE * E_FUSION * M_SUN / L_SUN / YEAR
+T_CHEM = E_BUTTER * M_SUN / L_SUN / YEAR
+T_GRAV = G * M_SUN**2 / R_SUN / L_SUN / YEAR
+assert round(T_NUC / 1e9, 1) == 10.5 and round(T_CHEM, -2) == 4900 and round(T_GRAV / 1e6) == 31
+MDOT_SUN = L_SUN / C_LIGHT**2
+assert round(MDOT_SUN / 1e9, 2) == 4.26
+
+# ------------------------------------------------------------------------------------------ the lab (part 2)
+# simulated readings of lab:phe-drop-mass: a glass dropper with a tip of outer diameter 2.6 mm; drops of 0.62 of the
+# mass of Tate's law (as in exr:phe-tate-fit) for water, and of 0.64 for soapy water, with a scatter written by hand.
+# Three runs of 100 drops for each liquid on a scale of 0.01 g.
+LAB_R = 1.3e-3
+LAB_N = 100
+LAB_W = (3.71, 3.82, 3.75)                          # g, 100 drops of water
+LAB_S = (1.58, 1.63, 1.60)                          # g, 100 drops of soapy water
+
+
+def mean_se(xs):
+    n = len(xs)
+    m = sum(xs) / n
+    sd = math.sqrt(sum((x - m) ** 2 for x in xs) / (n - 1))
+    return m, sd, sd / math.sqrt(n)
+
+
+LAB_WM, LAB_WSD, LAB_WSE = mean_se(LAB_W)
+LAB_SM, LAB_SSD, LAB_SSE = mean_se(LAB_S)
+M1_W = LAB_WM / LAB_N * 1e-3                        # kg, one drop
+M1_S = LAB_SM / LAB_N * 1e-3
+TATE_LAB_W = tate_mass(LAB_R)
+TATE_LAB_S = tate_mass(LAB_R, GAMMA_SOAP)
+assert round(TATE_LAB_W * 1e6, 1) == 60.6 and round(TATE_LAB_S * 1e6, 1) == 25.0
+assert round(M1_W * 1e6, 1) == 37.6 and round(LAB_WSE / LAB_N * 1e3, 1) == 0.3
+assert round(M1_S * 1e6, 1) == 16.0 and round(LAB_SSE / LAB_N * 1e3, 2) == 0.15
+LAB_FW, LAB_FS = M1_W / TATE_LAB_W, M1_S / TATE_LAB_S
+LAB_RATIO = M1_S / M1_W
+assert round(LAB_FW, 2) == 0.62 and round(LAB_FS, 2) == 0.64 and round(LAB_RATIO, 3) == 0.426
+LAB_RATIO_SE = LAB_RATIO * math.hypot(LAB_WSE / LAB_WM, LAB_SSE / LAB_SM)
+assert round(LAB_RATIO_SE, 3) == 0.005
+LAB_GAMMA_S = GAMMA_W * LAB_RATIO                   # the surface tension of the soapy water from the ratio
+assert round(LAB_GAMMA_S, 4) == 0.031
+LAB_V = M1_W / RHO_W
+LAB_RBALL = (3 * LAB_V / (4 * math.pi)) ** (1 / 3)
+assert round(LAB_V * 1e9, 1) == 37.7 and round(LAB_RBALL * 1e3, 2) == 2.08
+
+# exr:phe-alcohol: made-up runs of 100 drops of rubbing alcohol from the tip of the lab, g
+EXR_ALC = (1.19, 1.22, 1.20)
+EXR_ALC_M, EXR_ALC_SD, EXR_ALC_SE = mean_se(EXR_ALC)
+M1_A = EXR_ALC_M / LAB_N * 1e-3
+GAMMA_ALC = GAMMA_W * M1_A / M1_W
+GAMMA_ALC_SE = GAMMA_ALC * math.hypot(EXR_ALC_SE / EXR_ALC_M, LAB_WSE / LAB_WM)
+assert round(M1_A * 1e6, 1) == 12.0 and round(EXR_ALC_SE / LAB_N * 1e3, 2) == 0.09
+assert round(GAMMA_ALC, 4) == 0.0233 and round(GAMMA_ALC_SE, 4) == 0.0003
+
+# exr:phe-stairs, exr:phe-chocolate, exr:phe-brakes, exr:phe-sun-mass, exr:phe-kelvin
+STAIR_M, STAIR_N, STAIR_H, STAIR_T = 60.0, 20, 0.17, 6.0
+P_STAIRS = STAIR_M * G_N * STAIR_N * STAIR_H / STAIR_T
+assert round(P_STAIRS) == 333 and round(power_model(STAIR_T)) == 1202
+H_CHOC = 0.25 * 2200e3 / (70 * G_N)
+assert round(H_CHOC) == 801
+DT_BRAKES = E_CAR / (4 * 6 * 450)
+assert round(DT_BRAKES, 1) == 53.6
+T_KELVIN = 0.6 * G * M_SUN**2 / R_SUN / L_SUN / YEAR
+assert round(T_KELVIN / 1e6, 1) == 18.8

@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-09-spectra.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'(a)~flute': '(a)~sáo'
+'(b)~clarinet': '(b)~clarinet'
+'(c)~violin': '(c)~violin'
+'(d)~guitar': '(d)~guitar'
+? 'Four bar charts, one for each instrument: a flute, a clarinet, a violin and a guitar. Each has bars for the harmonics 1 to 12, with the level in decibels from minus 60 to 0 on the vertical axis. The flute has its tallest bar at harmonic 2, with harmonics 1 and 3 close to it, and the bars from harmonic 4 on are much shorter. The clarinet starts with its tallest bar at harmonic 1 and the bars fall away towards harmonic 12. The violin keeps tall bars up to harmonic 7, with tall bars at 5 and 7. The guitar has harmonics 1 and 2 equal and tallest, harmonics 3 to 5 about 10 dB lower, and the rest lower still.'
+: 'Bốn biểu đồ cột, mỗi biểu đồ cho một nhạc cụ: sáo, clarinet, violin và guitar. Mỗi biểu đồ có các cột cho các hoạ âm 1 tới 12, với mức tính bằng đêxiben từ âm 60 tới 0 trên trục đứng. Sáo có cột cao nhất ở hoạ âm 2, các hoạ âm 1 và 3 gần bằng nó, và các cột từ hoạ âm 4 trở đi thấp hơn nhiều. Clarinet có cột cao nhất ở hoạ âm 1 và các cột thấp dần về phía hoạ âm 12. Violin giữ các cột cao tới hoạ âm 7, với các cột cao ở 5 và 7. Guitar có hoạ âm 1 và 2 bằng nhau và cao nhất, các hoạ âm 3 tới 5 thấp hơn khoảng 10 dB, và các hoạ âm còn lại thấp hơn nữa.'

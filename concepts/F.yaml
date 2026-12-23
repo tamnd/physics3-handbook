@@ -282,6 +282,18 @@
     vi: giới hạn chảy
   home: F1/11-physics-estimates/02-phe-mountains
   prerequisites: [stress, pressure]
+- id: specific-energy
+  term:
+    en: specific energy
+    vi: năng lượng riêng
+  home: F1/11-physics-estimates/04-phe-energy
+  prerequisites: [energy, mass]
+- id: drop-weight-method
+  term:
+    en: drop weight method
+    vi: phương pháp trọng lượng giọt
+  home: F1/11-physics-estimates/05-phe-drops-lab
+  prerequisites: [tates-law, surface-tension]
 - id: unit-check
   term:
     en: unit check
@@ -1152,12 +1164,14 @@
 - id: weighted-orthogonality
   term:
     en: weighted orthogonality
-  home: F4/08-sturm-liouville
+    vi: tính trực giao có trọng số
+  home: F4/08-sturm-liouville/02-stl-eigen
   prerequisites: [mode-shape]
 - id: rayleigh-quotient-estimate
   term:
     en: Rayleigh quotient estimate
-  home: F4/08-sturm-liouville
+    vi: ước lượng bằng thương Rayleigh
+  home: F4/08-sturm-liouville/04-stl-rayleigh
   prerequisites: [weighted-orthogonality]
 - id: multipole-expansion-method
   term:

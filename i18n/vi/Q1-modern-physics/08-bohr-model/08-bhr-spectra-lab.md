@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ánh nắng và ngọn nến rắc muối"
 source: content/Q1-modern-physics/08-bohr-model/08-bhr-spectra-lab.md
-source_hash: "3a7c77a0"
+source_hash: "497049ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Phép thử năm 1859 của Kirchhoff không cần gì hơn quang phổ kế đi
 
 ## Phép chuẩn hoá vươn tới vùng đỏ
 
-Phép chuẩn hoá của Chương 1 dừng ở vạch vàng của thuỷ ngân, $\qty{579.07}{nm}$. Trong bản ghi mẫu dưới đây, H$\alpha$ rơi vào $X = 2642\ \mathrm{px}$, xa hơn vạch thuỷ ngân cuối cùng $568\ \mathrm{px}$. Hàm bậc hai của @eq:cri-calibration cho ở đó $\qty{667.0}{nm}$, dài hơn thực tế $\qty{10.7}{nm}$, vì một đường khớp chỉ đúng giữa các vạch của nó. Các vạch trong vùng đỏ lấy từ đèn neon, chiếc đèn nhỏ màu cam trong công tắc của một số ổ cắm kéo dài và đèn ngủ. Trong rất nhiều vạch cam và đỏ của nó, bốn vạch dễ nhận ra [@kramida2026]. Vạch $\qty{585.25}{nm}$ là vạch duy nhất trong vùng vàng, vạch $\qty{640.22}{nm}$ là vạch đỏ sáng nhất, còn hai vạch kia là $\qty{650.65}{nm}$ và $\qty{659.90}{nm}$.
+Phép chuẩn hoá của Chương 1 dừng ở vạch vàng của thuỷ ngân, $\qty{579.07}{nm}$. Trong bản ghi mẫu dưới đây, H$\alpha$ rơi vào $X = 2642\ \mathrm{px}$, xa hơn vạch thuỷ ngân cuối cùng $568\ \mathrm{px}$. Hàm bậc hai của @eq:cri-calibration cho ở đó $\qty{667.0}{nm}$, dài hơn thực tế $\qty{10.7}{nm}$, vì một đường khớp chỉ đúng giữa các vạch của nó. Các vạch trong vùng đỏ lấy từ đèn neon, chiếc đèn nhỏ màu cam trong công tắc của một số ổ cắm kéo dài và đèn ngủ. Trong rất nhiều vạch cam và đỏ của nó, bốn vạch dễ nhận ra [@kramida2026]. Vạch $\qty{585.25}{nm}$ là vạch vàng sáng nhất, vạch $\qty{640.22}{nm}$ là vạch đỏ sáng nhất, còn hai vạch kia là $\qty{650.65}{nm}$ và $\qty{659.90}{nm}$.
 
 Chín vạch từ $\qty{404.66}{nm}$ đến $\qty{659.90}{nm}$ trải trên một khoảng rộng hơn, và trên khoảng ấy hàm bậc hai cong quá ít. Khớp với chín vạch của bản ghi mẫu dưới đây, nó để lại các phần dư tới $\qty{1.33}{nm}$, với $s = \qty{0.87}{nm}$. Một hàm bậc ba khớp tốt với chúng:
 $$
@@ -45,7 +45,7 @@ Hai cách lắp đặt. (a) Ánh nắng từ tờ giấy trắng, hộp đặt t
 *Phân tích.*
 
 1. Khớp @eq:bhr-cubic với chín vạch, lấy $X_\mathrm{c} = 1600\ \mathrm{px}$. Như ở Chương 1, ma trận hiệp phương sai là $\mathbf{C} = s^2(\mathbf{A}^\mathsf{T}\mathbf{A})^{-1}$, nay các hàng của $\mathbf{A}$ là $(1, x_i, x_i^2, x_i^3)$.
-2. Với mỗi số đọc, tìm $\lambda$ và $\sigma_\mathrm{fit}^2 = \mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ với $\mathbf{J} = (1, x, x^2, x^3)$. Cộng thêm sai số đọc nhân với độ dốc $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2$ theo kiểu tổng bình phương. Chỗ trũng rộng và nông khó đọc hơn vạch sáng, nên lấy $2\ \mathrm{px}$ cho các chỗ trũng và $1{,}5\ \mathrm{px}$ cho ngọn lửa.
+2. Với mỗi số đọc, tìm $\lambda$ và $\sigma_\mathrm{fit}^2 = \mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ với $\mathbf{J} = (1, x, x^2, x^3)$. Cộng thêm sai số đọc nhân với độ dốc $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2$ theo bình phương. Chỗ trũng rộng và nông khó đọc hơn vạch sáng, nên lấy $2\ \mathrm{px}$ cho các chỗ trũng và $1{,}5\ \mathrm{px}$ cho ngọn lửa.
 3. So H$\beta$ và H$\alpha$ với NIST, tức $\qty{486.135}{nm}$ và $\qty{656.279}{nm}$ trong không khí [@kramida2026]. Quang phổ kế không tách được cặp D, nên hãy so các số đọc D với tâm của cặp. Trong ngọn lửa mỏng, D2 sáng gấp đôi D1, và tâm nằm ở $\qty{589.194}{nm}$. Trong Mặt Trời, chỗ trũng của D2 lấy đi $\qty{105.8}{pm}$ của quang phổ, còn chỗ trũng của D1 lấy đi $\qty{77.0}{pm}$ [@kurucz2005]. Với các trọng số này, tâm nằm ở $\qty{589.247}{nm}$.
 4. Tìm hiệu giữa ngọn lửa và Mặt Trời. Hai số đọc dùng chung các hệ số, nên sai số từ đường khớp của chúng tương quan với nhau. Phần do đường khớp trong hiệu là $(\mathbf{J}_1 - \mathbf{J}_2)\mathbf{C}(\mathbf{J}_1 - \mathbf{J}_2)^\mathsf{T}$, và hai sai số đọc cộng thêm vào đó.
 5. Đổi H$\alpha$ sang bước sóng trong chân không bằng @eq:bhr-edlen, rồi tìm $R_\mathrm{H} = 36/(5\lambda_\mathrm{vac})$ từ @eq:bhr-rydberg.

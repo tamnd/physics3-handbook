@@ -1,0 +1,9 @@
+key: iapws2011
+type: standard
+title: "IAPWS R14-08(2011): Revised Release on the Pressure along the Melting and Sublimation Curves of Ordinary Water Substance"
+publisher: International Association for the Properties of Water and Steam
+year: 2011
+url: https://iapws.org/technical-guidance/release/MeltSub
+accessed: 2026-12-23
+open: true
+note: "The equations for the pressure of ice Ih in balance with liquid water from 251.165 K to 273.16 K and with water vapour from 50 K to 273.16 K, and for the melting of ices III, V, VI and VII up to 715 K, with the triple points between them. The equations for ice Ih come from Wagner, Riethmann, Feistel and Harvey, Journal of Physical and Chemical Reference Data 40, 043103 (2011), doi 10.1063/1.3657937. T1 Chapter 12 draws the lines of ice on the phase diagram of water from them, and takes the sublimation pressures 103.2 Pa at -20 °C and 38.0 Pa at -30 °C, the melting pressure 13.2 MPa at -1 °C and the triple point of ice Ih, ice III and liquid at 251.165 K and 208.566 MPa."

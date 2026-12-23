@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/solutions.md
-source_hash: "b5eb084c"
+source_hash: "8eace09a"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,14 +39,32 @@ reviewed_by: ""
 3. Tự nó thì chưa. Trong các hằng số của Bailey, 14 phần trăm số cặp chênh nhau hơn 3 và 7,8 phần trăm chênh hơn 5, nên một khoảng cách 4 xảy ra khoảng một lần trong mười. Đó là lí do để tìm một sai số, chứ không phải để loại bỏ kết quả.
 :::
 
+::: answer chk:sys-neutron
+1. Quá ngắn. Bình chứa đo tổng tốc độ mất mát, $1/\tau_\mathrm{n}$ cộng với tốc độ của các mất mát khác. Một mất mát không ai hiệu chính làm tổng đó quá lớn.
+2. Một mất mát bị bỏ sót làm bình chứa rỗng nhanh hơn và làm $\tau_\mathrm{n}$ của nó ngắn. Một proton bị bỏ sót, hoặc một bộ giám sát đếm thừa neutron, làm $\tau_\mathrm{n}$ của chùm tia dài. Vậy một hiệu ứng mà một trong hai phương pháp bỏ sót sẽ đẩy bình chứa xuống thấp hoặc chùm tia lên cao.
+3. Không. Bảy kết quả còn lại cho 878,126 s với $u = \qty{0.271}{s}$, và $\zeta = -4{,}79$ so với các chùm tia. Khoảng cách tăng lên một chút.
+:::
+
+::: answer chk:sys-blind
+1. Một hiệu ứng đẩy kết quả ra xa giá trị chờ đợi làm nó trông sai, nên có người đi tìm và hiệu chính nó. Một hiệu ứng đẩy kết quả về phía giá trị chờ đợi thì không ai để ý. Vậy các hiệu chính được thực hiện kéo kết quả về phía điều được chờ đợi.
+2. Họ vẫn có thể xem xét độ tản, các phần dư, $\chi^2$ và sự khớp giữa các phần của dữ liệu với nhau. Họ không thể so $g$ của mình với một kết quả khác hay với giá trị được chấp nhận.
+3. Không. Nó làm việc tìm sai số như nhau ở cả hai phía, nhưng một hiệu ứng mà không ai nghĩ tới vẫn ở lại trong kết quả.
+:::
+
+::: answer chk:sys-lab
+1. Một đồng hồ chạy nhanh theo một thừa số nhân mọi chu kì với thừa số đó. Tung độ gốc $T_0$ và hệ số góc $T_0 k$ thay đổi theo cùng tỉ lệ, nên tỉ số $k$ của chúng không đổi. Bản thân $T_0$ thay đổi, và $g$ tỉ lệ với $1/T_0^2$.
+2. Tại $h_\mathrm{p} = H/2$, nơi tiếng gõ và tiếng chạm sàn cách điện thoại như nhau. Đường thẳng dùng cả 30 lần thả, nên $t_\mathrm{f}$ có $u = \qty{0.367}{ms}$, so với 0,593 ms từ mười lần thả ở nửa độ cao.
+3. Không. Hệ số góc được biết kém, và 279,8 m/s cách 343 m/s 1,73 lần $u$ của nó, trong giới hạn thường dùng là 2. Tại $H/2$ độ trễ bằng không dù $c_\text{s}$ là bao nhiêu, và độ bất định của hệ số góc đã nằm trong $u(t_\mathrm{f})$.
+:::
+
 ## Sai số hệ thống và cách tìm chúng
 
 ::: answer exr:sys-predict-check
-(a) Không. (b) Không: kết quả của ông nằm trên $c$ 151,5 km/s. (c) Không: 33 trong 60 dịch chuyển vượt quá 1, trong khi một phân bố chuẩn dự đoán 19,0.
+(a) Không. (b) Không: kết quả của ông nằm trên $c$ 151,5 km/s. (c) Không: 33 trong 60 dịch chuyển vượt quá 1, trong khi một phân bố chuẩn dự đoán 19,0. (d) Không.
 :::
 
 ::: solution exr:sys-predict-check
-(a) Không. Trung bình của $n$ số đọc tiến tới $\mu + b$, và chỉ độ tản giảm theo $1/\sqrt{n}$ (@sec:sys-what). (b) Không. Giá trị 299 944 km/s của ông nằm trên $c$ 151,5 km/s, gấp ba giới hạn 51 km/s của ông (@sec:sys-michelson). (c) Không. Trong 60 độ dịch, 33 độ dịch vượt quá một độ bất định cũ trong khi luật chuẩn dự đoán 19,0, và 5 độ dịch vượt quá ba, trong khi luật chuẩn dự đoán 0,16 (@sec:sys-history).
+(a) Không. Trung bình của $n$ số đọc tiến tới $\mu + b$, và chỉ độ tản giảm theo $1/\sqrt{n}$ (@sec:sys-what). (b) Không. Giá trị 299 944 km/s của ông nằm trên $c$ 151,5 km/s, gấp ba giới hạn 51 km/s của ông (@sec:sys-michelson). (c) Không. Trong 60 độ dịch, 33 độ dịch vượt quá một độ bất định cũ trong khi luật chuẩn dự đoán 19,0, và 5 độ dịch vượt quá ba, trong khi luật chuẩn dự đoán 0,16 (@sec:sys-history). (d) Không. Một cuộc tìm sai số dừng lại khi kết quả trông có vẻ đúng sẽ để lại những hiệu ứng đẩy về phía giá trị chờ đợi (@sec:sys-blind, @sec:sys-misconceptions).
 :::
 
 ::: answer exr:sys-mse
@@ -146,3 +164,30 @@ Mỗi nửa góp một nửa tỉ lệ của riêng nó. Với nửa có độ l
 ::: solution exr:sys-kj
 (a) Vôn quy ước lớn hơn vôn SI theo thừa số $K_\mathrm{J\text{-}90}/K_\mathrm{J}$, vì $K_\mathrm{J\text{-}90}$ lớn hơn giá trị đúng $1{,}067 \times 10^{-7}$ lần giá trị của nó. Vậy pin có $1{,}018 \times (1 + 1{,}067 \times 10^{-7})$ V $= 1{,}018\,000\,109$ V, nhiều hơn 0,109 µV. (b) $V^2$ tăng $2 \times 1{,}067 \times 10^{-7}$ và $R$ tăng $1{,}78 \times 10^{-8}$, nên công suất tăng $1{,}96 \times 10^{-7}$. (c) Hai hiệu ứng tái tạo vôn và ôm tốt hơn nhiều so với khả năng liên hệ chúng với SI. Mọi phòng thí nghiệm nhận cùng một kết quả từ các giá trị quy ước, và sự thống nhất đó quan trọng hơn độ lệch nhỏ.
 :::
+
+## Neutron, phân tích mù và bài thực hành
+
+::: answer exr:sys-neutron-drop
+(a) 878,126 s với $u = \qty{0.271}{s}$, $\chi^2 = 11{,}4$ với 6 bậc tự do, $R_\mathrm{B} = 1{,}38$. (b) $d = \qty{-9.840}{s}$, $u(d) = \qty{2.056}{s}$, $\zeta = -4{,}79$. (c) Không, nếu không tìm ra một nguyên nhân trong chính thí nghiệm đó.
+:::
+
+::: solution exr:sys-neutron-drop
+(a) Các trọng số là $1/u^2$. Không có SEREBROV 18, giá trị trung bình có trọng số là 878,126 s với $u = \qty{0.271}{s}$. Quanh nó $\chi^2 = 11{,}4$ với $7 - 1 = 6$ bậc tự do, nên $R_\mathrm{B} = \sqrt{11{,}4/6} = 1{,}38$. Một $\chi^2$ lớn như thế hoặc lớn hơn có xác suất 0,076, nên bảy kết quả khớp nhau đủ tốt. (b) $d = 878{,}126 - 887{,}966 = \qty{-9.840}{s}$ và $u(d) = \sqrt{0{,}271^2 + 2{,}038^2}\ \mathrm{s} = \qty{2.056}{s}$, nên $\zeta = -4{,}79$. Khoảng cách tăng lên, vì SEREBROV 18 nằm về phía các chùm tia. (c) Không. Một kết quả chỉ có thể bị bỏ ra vì một lí do tìm thấy trong thí nghiệm, chẳng hạn một lỗi mà chính các tác giả báo cáo. Bỏ đi kết quả lệch nhiều nhất làm phần còn lại khớp nhau theo cách dựng. Nó làm giảm $\chi^2$ và $u$ mà không thêm hiểu biết mới nào.
+:::
+
+::: answer exr:sys-phone-height
+(b) Dài quá $H/c_\text{s} = \qty{2.9155}{ms}$. (c) Có: mọi điểm ở độ cao $H/2$ đều cách tiếng gõ và tiếng chạm sàn như nhau.
+:::
+
+::: solution exr:sys-phone-height
+(a) Đồng hồ khởi động khi âm thanh của tiếng gõ tới. Tiếng gõ ở độ cao $H$, nên âm thanh của nó đi quãng đường $H - h_\mathrm{p}$ và tới sau $(H - h_\mathrm{p})/c_\text{s}$. Đồng hồ dừng khi âm thanh của tiếng chạm sàn tới, tại $t_\mathrm{f} + h_\mathrm{p}/c_\text{s}$. Điện thoại đọc hiệu, $t_\mathrm{f} + h_\mathrm{p}/c_\text{s} - (H - h_\mathrm{p})/c_\text{s} = t_\mathrm{f} + (2h_\mathrm{p} - H)/c_\text{s}$. (b) Với $h_\mathrm{p} = H$, độ trễ là $H/c_\text{s} = 1{,}000/343\ \mathrm{s} = \qty{2.9155}{ms}$, như ở @sec:cmb-free-fall-lab. (c) Tiếng gõ và tiếng chạm sàn nằm trên một đường thẳng đứng, ở các độ cao $H$ và 0. Một điểm ở độ cao $H/2$ và cách đường đó một khoảng $x$ thì cách mỗi nguồn $\sqrt{x^2 + (H/2)^2}$, ở đây là 0,539 m. Vậy hai độ trễ bằng nhau và triệt tiêu nhau. Điều này đúng ở mọi khoảng cách tới đường rơi.
+:::
+
+::: answer exr:sys-blind-plan
+(a) $T_0$ dời đi $\delta$, hệ số góc không đổi, $k$ thay đổi nhiều nhất 0,00018, và $g$ thay đổi nhiều nhất 0,055 m/s², gấp 2,8 lần $u(g)$. (b) Mọi phép kiểm tra không dùng giá trị của $g$. (c) Sau khi phép khớp, bảng ngân sách và mọi hiệu chính đã được ấn định và ghi lại.
+:::
+
+::: solution exr:sys-blind-plan
+(a) Cộng $\delta$ vào mọi chu kì dời đường thẳng lên một lượng $\delta$. Vậy $T_0$ dời đi $\delta$ và hệ số góc giữ nguyên. Tỉ số $k$ thay đổi theo tỉ lệ $\delta/T_0$, nhiều nhất $0{,}005/1{,}798621 = 0{,}278$ phần trăm, tức 0,00018. Đó là 0,14 lần $u(k)$, nên $k$ hầu như không bị giấu. Nhưng $g$ tỉ lệ với $1/T_0^2$ và dời đi tới 0,055 m/s², gấp 2,8 lần $u(g)$, nên $g$ được giấu tốt. (b) Các phần dư, $\chi^2$, các phương sai hiệu dụng và phép thử $k$ so với $1/16$ đều không đổi. Bạn có thể làm mọi phép kiểm tra của Phần A trừ phép so $g$ với viên bi hoặc với một giá trị được chấp nhận. (c) Chỉ hỏi $\delta$ khi phân tích đã được đóng băng. Rồi so với viên bi, và báo cáo kết quả đúng như nó là.
+:::
+

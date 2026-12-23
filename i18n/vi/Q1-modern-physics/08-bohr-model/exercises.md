@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/08-bohr-model/exercises.md
-source_hash: "442c3ade"
+source_hash: "221474da"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Liti có ba electron, hai trong số đó tạo thành lõi quanh hạt nhân. N
 :::
 
 ::: exercise exr:bhr-hotter-flame (Ngọn lửa nóng hơn) {level=1 kind=computation}
-Mức 2p của liti nằm trên mức cơ bản 2s một khoảng $\qty{1.848}{eV}$ và có 6 trạng thái, so với 2 trạng thái của 2s. (a) Tìm tỉ lệ $N_\mathrm{2p}/N_\mathrm{2s}$ trong ngọn nến ở $\qty{1700}{K}$ và trong đèn khí ở $\qty{2500}{K}$. (b) Với cùng số nguyên tử liti, vạch đỏ trong đèn khí sáng gấp bao nhiêu lần?
+Mức 2p của liti nằm trên mức cơ bản 2s một khoảng $\qty{1.848}{eV}$ và có 6 trạng thái, so với 2 trạng thái của 2s. (a) Tìm tỉ lệ $N_\mathrm{2p}/N_\mathrm{2s}$ trong ngọn nến ở $\qty{1700}{K}$ và trong ngọn lửa axetilen ở $\qty{2500}{K}$. (b) Với cùng số nguyên tử liti, vạch đỏ trong ngọn lửa axetilen sáng gấp bao nhiêu lần?
 :::
 
 ::: exercise exr:bhr-balmer-stars (Khi nào các vạch Balmer đậm nhất) {level=2 kind=computation}
