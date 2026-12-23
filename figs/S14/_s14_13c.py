@@ -77,6 +77,9 @@ import math
 
 import numpy as np
 
+from phb.figlib import style
+from phb.figlib import physics as ph
+
 G = 9.81                 # m/s^2, \const{g}
 
 
@@ -308,6 +311,36 @@ CL_CUP = 0.15
 CL_FS = CL_CUP * G
 assert near(CL_T, 412.4) and near(CL_W, 392.4) and round(CL_AA, 4) == 0.5163 and round(CL_TA, 2) == 92.94
 assert near(CL_FS, 1.4715)
+
+
+# ---------------------------------------------------------------- drawing helpers
+def car(c, x, w=1.1, label=None, facing=1):
+    """A car seen from the side on the road y = 0, its middle at x, w long, facing right (facing=1) or left: a body,
+    a cabin with a window, and two wheels. Gives back the points of its front and rear bumpers."""
+    h0, h1, h2, r = 0.1, 0.32, 0.52, 0.09
+    x0, x1 = x - w / 2, x + w / 2
+    c.path([(x0, h0), (x1, h0), (x1, h1), (x0, h1)], color="ink", width=style.VECTOR, closed=True, fill="muted!25")
+    f = facing
+    cab = [(x - 0.32 * f * w, h1), (x - 0.22 * f * w, h2), (x + 0.12 * f * w, h2), (x + 0.26 * f * w, h1)]
+    c.path(cab, color="ink", width=style.VECTOR, closed=True, fill="muted!10")
+    for s in (-0.3, 0.3):
+        c.circle((x + s * w, r), r, color="ink", width=ph.PART, fill="white")
+        c.point((x + s * w, r), r=1.2)
+    if label:
+        c.label((x, (h0 + h1) / 2), label, pos="center")
+    yb = (h0 + h1) / 2
+    return np.array([x + f * w / 2, yb]), np.array([x - f * w / 2, yb])
+
+
+def table_legs(c, x0, x1, top, slab=0.05, inset=0.12, floor=(0.1, 0.5)):
+    """A table top from x0 to x1 at the height `top` with two legs, and the floor from floor[0] before x0 to floor[1]
+    past x1 (the table of _s14_13b.py with a floor of any length)."""
+    c.path([(x0, top), (x1, top), (x1, top - slab), (x0, top - slab)], color="ink", width=style.VECTOR, closed=True,
+           fill="muted!25")
+    for x in (x0 + inset, x1 - inset):
+        c.path([(x - 0.025, top - slab), (x + 0.025, top - slab), (x + 0.025, 0.0), (x - 0.025, 0.0)],
+               color="ink", width=style.CTRL, closed=True, fill="muted!15")
+    ph.ground(c, x0 - floor[0], x1 + floor[1], 0.0)
 
 
 if __name__ == "__main__":

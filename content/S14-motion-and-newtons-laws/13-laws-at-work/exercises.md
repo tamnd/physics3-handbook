@@ -43,7 +43,7 @@ A car of \qty{1200}{kg} tows a broken car of \qty{1000}{kg} on a level road, @fi
 :::
 
 ::: figure fig:nla-exr-tow {fig=s14-13-exr-tow width=1}
-A car tows a broken car with a level rope (@exr:nla-tow). Look at which car the road pushes forward.
+A car tows a broken car with a level rope (@exr:nla-tow). Compare the masses of the two cars.
 :::
 
 ## The Atwood machine
@@ -85,7 +85,7 @@ A crate of \qty{4.0}{kg} sits on a loading ramp with $h = \qty{0.50}{m}$, $d = \
 :::
 
 ::: figure fig:nla-exr-ramp {fig=s14-13-exr-ramp width=1}
-A crate on a loading ramp, tied to a hanging bucket over a pulley at the top (@exr:nla-ramp). The two arrows show the two shoves of the worker.
+A crate on a loading ramp, tied to a hanging bucket over a pulley at the top (@exr:nla-ramp). The sides of the ramp are drawn to scale.
 :::
 
 ::: exercise exr:nla-two-slopes (Two slopes and one string) {level=3 kind=derivation}

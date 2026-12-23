@@ -33,4 +33,4 @@ Cần cẩu, xe cứu hộ và cáp treo ở khu trượt tuyết đều nối c
 
 ## Tiếp theo
 
-Chương này kết thúc tập sách. Tập S15 đặt những câu hỏi mới về chính các vật này. Chai đang rơi truyền cho chai đang đi lên bao nhiêu năng lượng? Động lượng thay đổi ra sao khi hai xe đẩy va chạm? Tập M1 bàn lại về hệ vật liên kết ở Chương 3, với vectơ và một trục cho mỗi vật. Ở Chương 8 của tập này, ròng rọc của máy Atwood có khối lượng và quay. Khi đó lực căng ở hai bên ròng rọc khác nhau.
+Chương này kết thúc tập sách. Tập S15 trở lại với chính các vật này. Tập đó tìm năng lượng mà chai đang rơi truyền cho chai đang đi lên. Tập đó cũng theo dõi động lượng của hai xe đẩy khi va chạm. Tập M1 bàn lại về hệ vật liên kết ở Chương 3, với vectơ và một trục cho mỗi vật. Ở Chương 8 của tập này, ròng rọc của máy Atwood có khối lượng và quay. Khi đó lực căng ở hai bên ròng rọc khác nhau.

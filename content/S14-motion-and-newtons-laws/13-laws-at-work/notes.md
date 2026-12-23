@@ -29,4 +29,4 @@ Cranes, tow trucks and the cable cars of ski slopes link bodies by ropes and pul
 
 ## Where it goes
 
-This chapter ends the volume. Volume S15 asks new questions about the same bodies. How much energy does the falling bottle give to the rising one? What happens to the momentum when two carts collide? Volume M1 treats connected bodies again in its Chapter 3, with vectors and one axis for each body. In its Chapter 8 the pulley of an Atwood machine has a mass and turns. Then the tensions on the two sides differ.
+This chapter ends the volume. Volume S15 returns to the same bodies. It finds the energy that the falling bottle gives to the rising one. It also follows the momentum of two carts that collide. Volume M1 treats connected bodies again in its Chapter 3, with vectors and one axis for each body. In its Chapter 8 the pulley of an Atwood machine has a mass and turns. Then the tensions on the two sides differ.
