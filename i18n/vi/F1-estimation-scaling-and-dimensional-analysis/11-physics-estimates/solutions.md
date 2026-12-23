@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/solutions.md
-source_hash: "ff613d6b"
+source_hash: "8c859790"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -265,7 +265,7 @@ Với $g = GM/R^{2}$, đó là $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-kelvin
-(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) Khoảng $\qty{5.9e14}{s}$, tức 19 triệu năm. (c) Các nhà địa chất: thời Kelvin chưa ai biết các phản ứng hạt nhân trong Mặt Trời.
+(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) Khoảng $\qty{6.0e14}{s}$, tức 19 triệu năm. (c) Các nhà địa chất: thời Kelvin chưa ai biết các phản ứng hạt nhân trong Mặt Trời.
 :::
 
 ::: hint exr:phe-kelvin
@@ -277,7 +277,7 @@ Lớp vỏ có khối lượng $4\pi\rho r^{2}\,\mathrm{d}r$. Nó rơi xuống q
 $$ \mathrm{d}E = \frac{G \cdot \frac{4}{3}\pi\rho r^{3} \cdot 4\pi\rho r^{2}\,\mathrm{d}r}{r} = \frac{16}{3}\pi^{2}G\rho^{2} r^{4}\,\mathrm{d}r . $$
 Từ 0 đến $R$, tích phân là $\frac{16}{15}\pi^{2}G\rho^{2}R^{5}$. Với $M = \frac{4}{3}\pi\rho R^{3}$, $M^{2} = \frac{16}{9}\pi^{2}\rho^{2}R^{6}$, nên năng lượng là $\frac{9}{15}GM^{2}/R = \frac{3}{5}GM^{2}/R$. Với Mặt Trời, nó là $0.6 \times \const{G} \times (\qty{1.99e30}{kg})^{2}/\qty{6.96e8}{m} = \qty{2.3e41}{J}$.
 
-(b) $\qty{2.3e41}{J}/\qty{3.83e26}{W} = \qty{5.9e14}{s}$, tức 19 triệu năm. Mặt Trời ở tâm đặc hơn một quả cầu đồng chất. Vì vậy năng lượng hấp dẫn thật lớn hơn một chút, nhưng không theo hệ số 100.
+(b) $\qty{2.3e41}{J}/\qty{3.83e26}{W} = \qty{6.0e14}{s}$, tức 19 triệu năm. Mặt Trời ở tâm đặc hơn một quả cầu đồng chất. Vì vậy năng lượng hấp dẫn thật lớn hơn một chút, nhưng không theo hệ số 100.
 
 (c) Các nhà địa chất đúng: các khối đá trên Trái Đất có tuổi khoảng 4 tỉ năm. Mặt Trời đốt hydro bằng các phản ứng hạt nhân, và vào thời Kelvin không ai biết đến chúng. Ước lượng của ông đúng với nhiên liệu mà ông biết. Nó cho thấy một ước lượng có thể đúng mà vẫn bỏ sót một nguồn năng lượng.
 :::

@@ -261,7 +261,7 @@ With $g = GM/R^{2}$, this is $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-kelvin
-(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) About $\qty{5.9e14}{s}$, or 19 million years. (c) The geologists: the nuclear reactions in the Sun were not known in Kelvin's time.
+(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) About $\qty{6.0e14}{s}$, or 19 million years. (c) The geologists: the nuclear reactions in the Sun were not known in Kelvin's time.
 :::
 
 ::: hint exr:phe-kelvin
@@ -273,7 +273,7 @@ The shell has the mass $4\pi\rho r^{2}\,\mathrm{d}r$. It falls onto the ball ins
 $$ \mathrm{d}E = \frac{G \cdot \frac{4}{3}\pi\rho r^{3} \cdot 4\pi\rho r^{2}\,\mathrm{d}r}{r} = \frac{16}{3}\pi^{2}G\rho^{2} r^{4}\,\mathrm{d}r . $$
 From 0 to $R$ the integral is $\frac{16}{15}\pi^{2}G\rho^{2}R^{5}$. With $M = \frac{4}{3}\pi\rho R^{3}$, $M^{2} = \frac{16}{9}\pi^{2}\rho^{2}R^{6}$, so the energy is $\frac{9}{15}GM^{2}/R = \frac{3}{5}GM^{2}/R$. For the Sun it is $0.6 \times \const{G} \times (\qty{1.99e30}{kg})^{2}/\qty{6.96e8}{m} = \qty{2.3e41}{J}$.
 
-(b) $\qty{2.3e41}{J}/\qty{3.83e26}{W} = \qty{5.9e14}{s}$, or 19 million years. The Sun is denser in its centre than a uniform ball. So the real energy of gravity is a little larger, but not by a factor of 100.
+(b) $\qty{2.3e41}{J}/\qty{3.83e26}{W} = \qty{6.0e14}{s}$, or 19 million years. The Sun is denser in its centre than a uniform ball. So the real energy of gravity is a little larger, but not by a factor of 100.
 
 (c) The geologists were right: rocks on the Earth are about 4 billion years old. The Sun burns hydrogen by nuclear reactions, and nobody knew of these in Kelvin's time. His estimate was right for the fuel that he knew of. It shows that an estimate can be correct and still miss a source of energy.
 :::
