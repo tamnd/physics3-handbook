@@ -57,7 +57,7 @@ So 31 whole fringes pass the centre, and the centre ends 0.6 of the way to the n
 
 The count gives whole half wavelengths, but the instrument can do far better. A light sensor at the centre reads the irradiance between bright and dark, and by @eq:ifr-two-beam this gives the phase $\delta$ within the fringe. A reading of the phase to a hundredth of a fringe fixes the move to \qty{3}{nm}, a few tens of atoms. Machine tools and the stages that make computer chips measure their moves in this way.
 
-The largest Michelson interferometers are the detectors of gravitational waves. Each arm of LIGO is \qty{4}{km} long, and light runs up and down each arm many times, as Chapter 9 explains. In 2015 a wave from two merging black holes changed the lengths of the arms by about one part in $10^{21}$ [@abbott2016]. This is a change of \qty{4e-18}{m} in each arm, less than a thousandth of the width of a proton. The detector works on the principle of @fig:ifr-michelson, with mirrors that hang from fine fibres.
+The largest Michelson interferometers are the detectors of gravitational waves. Each arm of LIGO is \qty{4}{km} long, and light runs up and down each arm many times, as Chapter 9 explains. In 2015 a wave from two merging black holes stretched one arm and squeezed the other [@abbott2016]. The difference of the two arms changed by about one part in $10^{21}$ of their length. This is \qty{4e-18}{m}, less than a hundredth of the width of a proton. The detector works on the principle of @fig:ifr-michelson, with mirrors that hang from fine fibres.
 
 ## White-light fringes
 

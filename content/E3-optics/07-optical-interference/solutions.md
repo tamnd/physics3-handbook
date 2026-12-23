@@ -35,6 +35,19 @@ title: Solutions
 5. $d = \qty{650}{nm}/(4 \times 1.377) = \qty{118}{nm}$.
 :::
 
+::: answer chk:ifr-michelson
+1. $x = N\lambda/2 = 200 \times \qty{294.5}{nm} = \qty{58.9}{\micro m}$.
+2. $\theta_1 = \sqrt{\qty{632.8e-9}{m}/\qty{0.20e-3}{m}} = 0.056$ rad, or $3.2^\circ$.
+3. Thinner. A ring sinks into the centre each time the film loses $\lambda/2$ of thickness.
+4. Without C the two beams cross different thicknesses of glass. Glass has a different index for each colour, so the paths are equal for one colour at a time. White light has a coherence length of only about a micrometre, so its fringes smear out. A laser has a long coherence length, and a fixed extra path only moves its fringes.
+:::
+
+::: answer chk:ifr-mm
+1. $N = 2 \times \qty{1.2}{m} \times 10^{-8}/\qty{590e-9}{m} = 0.041$.
+2. A turn of $180^\circ$ puts each arm back along the same line of the motion, so the times repeat every half turn. The path difference goes as $\cos 2\varphi$.
+3. The amplitude goes as $v^2$, so $v < \qty{30}{km/s} \times \sqrt{0.005/0.20} = \qty{4.7}{km/s}$.
+:::
+
 ## Two beams
 
 ::: answer exr:ifr-visibility
@@ -179,4 +192,128 @@ Replace the reflection by an image of the dish below the sea. Then treat the dis
 
 ::: hint exr:ifr-coating-design
 In (a), put $e^{-iD} = -1$, write $r_1$ and $r_2$ with the indices, and clear the fractions. Multiply out the products, and the cross terms cancel in pairs.
+:::
+
+## The Michelson interferometer
+
+::: answer exr:ifr-michelson-count
+(a) $x = \qty{66.5}{\micro m}$. (b) $\lambda = \qty{633}{nm}$.
+:::
+
+::: solution exr:ifr-michelson-count
+(a) @eq:ifr-count gives $x = N\lambda/2 = 250 \times \qty{266}{nm} = \qty{66.5}{\micro m}$.
+
+(b) The same equation gives $\lambda = 2x/N = \qty{100.0}{\micro m}/158 = \qty{0.633}{\micro m}$. This is the wavelength of a helium-neon laser.
+:::
+
+::: answer exr:ifr-gas-cell
+(b) $n - 1 = 2.72 \times 10^{-4}$, so $n = 1.000272$. (c) 46 fringes.
+:::
+
+::: solution exr:ifr-gas-cell
+(a) The beam crosses the cell twice, once out and once back. Each crossing has the optical path $nL$ with air and $L$ without it. So emptying the cell shortens the optical path of the arm by $2(n - 1)L$. The windows stay in place and add nothing.
+
+(b) Each fringe is one wavelength of optical path, so $2(n - 1)L = N\lambda$. Then $n - 1 = 43 \times \qty{632.8e-9}{m}/\qty{0.100}{m} = 2.72 \times 10^{-4}$.
+
+(c) $N = 2(n - 1)L/\lambda = \qty{0.100}{m} \times 2.72 \times 10^{-4}/\qty{589e-9}{m} = 46.2$, so 46 whole fringes.
+:::
+
+::: answer exr:ifr-tilt
+(b) $\varepsilon = \qty{1.6e-4}{rad}$. (c) Each fringe moves sideways to the place of its neighbour, by \qty{2.0}{mm}.
+:::
+
+::: solution exr:ifr-tilt
+(a) M1 and M2′ form a wedge of air of angle $\varepsilon$, with the thickness $d = \varepsilon s$ at the distance $s$ from the line where they cross. Near the axis $\cos\theta \approx 1$, so a fringe is bright where $2\varepsilon s = m\lambda$. Each fringe follows a line of constant $s$, so the fringes are straight. Neighbouring fringes differ by $\lambda$ in $2\varepsilon s$, so they lie $\lambda/(2\varepsilon)$ apart, as for the wedge of @eq:ifr-wedge.
+
+(b) $\varepsilon = \lambda/(2\Delta s) = \qty{632.8e-9}{m}/\qty{4.0e-3}{m} = \qty{1.6e-4}{rad}$, about $0.009^\circ$.
+
+(c) A move of $\lambda/2$ changes the thickness by $\lambda/2$ everywhere. Each fringe then moves to the place where its neighbour was, so the pattern moves sideways by one spacing, \qty{2.0}{mm}. If the film grows thicker, each thickness moves towards the thin edge of the wedge.
+:::
+
+::: answer exr:ifr-compensator
+(a) \qty{156}{\micro m}, or 246.5 fringes. (b) M2 moves away from BS by \qty{78}{\micro m}. (c) The move adds a path that is the same for every colour, but the glass adds a different path for each colour.
+:::
+
+::: solution exr:ifr-compensator
+(a) The light crosses the slip twice, and each crossing adds $(n - 1)t$. So the extra optical path is $2 \times 0.52 \times \qty{0.150}{mm} = \qty{0.156}{mm}$. This is $\qty{156e-6}{m}/\qty{632.8e-9}{m} = 246.5$ fringes.
+
+(b) White-light fringes need the two paths to be equal within about \qty{1}{\micro m}. The arm of M1 is now \qty{156}{\micro m} longer in optical path. M2 must move away from BS by half of this, $(n - 1)t = \qty{78}{\micro m}$.
+
+(c) Suppose that $n$ changes by 0.01 across the visible. Then the path through the slip changes by $2 \times 0.01 \times \qty{150}{\micro m} = \qty{3}{\micro m}$ from violet to red. A move of M2 adds a path in air, the same for all colours, so it makes the paths equal for one colour at a time. The other colours stay out of step by up to \qty{3}{\micro m}, more than the coherence length of white light. A second slip in the other arm adds the same glass for each colour, so the paths become equal for all colours at once. This is the work of the compensator C.
+:::
+
+::: answer exr:ifr-ligo
+(a) $\Delta L = \qty{4.0e-18}{m}$ and $\Delta\delta = \qty{4.7e-11}{rad}$. (b) $\Delta\delta = \qty{1.4e-8}{rad}$. (c) $\lvert\Delta I/I\rvert = 1.4 \times 10^{-8}$.
+:::
+
+::: solution exr:ifr-ligo
+(a) One arm grows by $hL/2$ and the other shrinks by $hL/2$, so their difference changes by $\Delta L = hL = 1.0 \times 10^{-21} \times \qty{4.0e3}{m} = \qty{4.0e-18}{m}$. The light goes out and back, so the path difference changes by $2\Delta L$. The phase difference changes by $\Delta\delta = 2\pi \times 2\Delta L/\lambda = 4\pi \times \qty{4.0e-18}{m}/\qty{1064e-9}{m} = \qty{4.7e-11}{rad}$.
+
+(b) Each round trip adds the same change, so 300 round trips give $300 \times \qty{4.7e-11}{rad} = \qty{1.4e-8}{rad}$.
+
+(c) At $\delta = \pi/2$ the irradiance is $I = 2I_1$, and its slope is $\mathrm{d}I/\mathrm{d}\delta = -2I_1\sin\delta = -2I_1$. So $\Delta I = -2I_1\Delta\delta$, and $\Delta I/I = -\Delta\delta = -1.4 \times 10^{-8}$. The light must stay steady to better than about 1 part in $10^8$. The mirrors must not shake by more than \qty{4e-18}{m}, which is why they hang from fine fibres.
+:::
+
+::: hint exr:ifr-ligo
+The phase difference is $2\pi$ times the path difference divided by $\lambda$, and each round trip in an arm counts that arm twice. For (c), the change of $I$ is the slope $\mathrm{d}I/\mathrm{d}\delta$ times the change of $\delta$.
+:::
+
+## Michelson and Morley
+
+::: answer exr:ifr-mm-modern
+(a) $N = 0.95$. (b) $v = \qty{1.4}{km/s}$.
+:::
+
+::: solution exr:ifr-mm-modern
+(a) With $\beta = 10^{-4}$, @eq:ifr-mm-shift gives $N = 2 \times \qty{30}{m} \times 10^{-8}/\qty{633e-9}{m} = 0.95$.
+
+(b) The amplitude of the swing is $L\beta^2/\lambda = N/2 = 0.47$ fringe at \qty{30}{km/s}. It goes as $v^2$, so an amplitude of 0.001 fringe needs $v = \qty{30}{km/s} \times \sqrt{0.001/0.47} = \qty{1.4}{km/s}$.
+:::
+
+::: answer exr:ifr-mm-times
+(a) $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$. (b) The difference is \qty{1.4e-15}{m}. (c) Both times become $(2L/c)/\sqrt{1 - \beta^2}$.
+:::
+
+::: solution exr:ifr-mm-times
+(a) In the frame of the ether, the light travels the distance $ct_\perp/2$ on the way out, while the mirror moves on by $vt_\perp/2$. The arm of length $L$ is at a right angle to the motion, so $(ct_\perp/2)^2 = L^2 + (vt_\perp/2)^2$. This gives $t_\perp = 2L/\sqrt{c^2 - v^2} = (2L/c)/\sqrt{1 - \beta^2}$, and the way back is the same.
+
+(b) Put $x = \beta^2$. Then $1/(1 - x) = 1 + x + x^2 + \ldots$ and $1/\sqrt{1 - x} = 1 + x/2 + 3x^2/8 + \ldots$. Their difference is $x/2 + 5x^2/8$, so $c(t_\parallel - t_\perp) = 2L(x/2 + 5x^2/8) = L\beta^2(1 + \tfrac54\beta^2)$. For the apparatus of 1887, $L\beta^2 = \qty{110}{nm}$, and the extra term is $1.25 \times 10^{-8}$ of it, \qty{1.4e-15}{m}. The approximation is good to eight figures.
+
+(c) Replace $L$ by $L\sqrt{1 - \beta^2}$ in $t_\parallel$. Then $t_\parallel = (2L/c)\sqrt{1 - \beta^2}/(1 - \beta^2) = (2L/c)/\sqrt{1 - \beta^2}$, the same as $t_\perp$. The fringes then do not move as the apparatus turns.
+:::
+
+::: answer exr:ifr-mm-speed
+(a) $v < \qty{9.4}{km/s}$. (b) $v < \qty{10.3}{km/s}$. (c) $\sqrt{1/20} = 0.22$ and $\sqrt{1/40} = 0.16$.
+:::
+
+::: solution exr:ifr-mm-speed
+(a) At noon $A + 2\sigma = 0.008 + 0.012 = 0.020$ fringe. The amplitude goes as $v^2$, so $v < \qty{29.8}{km/s} \times \sqrt{0.020/0.20} = \qty{9.4}{km/s}$.
+
+(b) In the evening $A + 2\sigma = 0.012 + 0.012 = 0.024$ fringe, so $v < \qty{29.8}{km/s} \times \sqrt{0.024/0.20} = \qty{10.3}{km/s}$.
+
+(c) The shift and the amplitude both go as $v^2$, so a fraction $f$ of the expected shift means the fraction $\sqrt{f}$ of the orbital speed. A twentieth gives $\sqrt{0.05} = 0.22$, about a fourth. A fortieth gives $\sqrt{0.025} = 0.16$, about a sixth.
+:::
+
+## The lab
+
+::: answer exr:ifr-lab-metals
+(a) 129 fringes. (b) $\alpha = \qty{16.6e-6}{K^{-1}}$.
+:::
+
+::: solution exr:ifr-lab-metals
+(a) @eq:ifr-lab-alpha gives $N = 2 \times \qty{12e-6}{K^{-1}} \times \qty{0.100}{m} \times \qty{35}{K}/\qty{652e-9}{m} = 128.8$, so about 129 fringes.
+
+(b) The same equation gives $\alpha = \lambda N/(2L\Delta T) = \qty{652e-9}{m} \times 127/(2 \times \qty{0.100}{m} \times \qty{25}{K}) = \qty{16.6e-6}{K^{-1}}$. The tables give \qty{16.5e-6}{K^{-1}} for copper at \qty{25}{°C} [@haynes2016].
+:::
+
+::: answer exr:ifr-lab-air
+(a) $\mathrm{d}n/\mathrm{d}T = -(n - 1)/T$. (b) 1.4 fringes. (c) About 1 percent of the count, as large as the other errors.
+:::
+
+::: solution exr:ifr-lab-air
+(a) Write $n - 1 = k/T$. Then $\mathrm{d}n/\mathrm{d}T = -k/T^2 = -(n - 1)/T = -2.72 \times 10^{-4}/\qty{293}{K} = \qty{-0.93e-6}{K^{-1}}$.
+
+(b) The index of the warm air falls by $5 \times 0.93 \times 10^{-6} = 4.6 \times 10^{-6}$. The light crosses the \qty{10}{cm} twice, so the optical path changes by $2 \times \qty{0.10}{m} \times 4.6 \times 10^{-6} = \qty{0.93}{\micro m}$. This is $\qty{0.93}{\micro m}/\qty{0.652}{\micro m} = 1.4$ fringes.
+
+(c) The rod gives 127 fringes as it cools from 50 to \qty{32}{°C}. The 1.4 fringes of the air are about 1 percent of this, as large as the error from the wavelength. So the warm air matters at this level, and a slow cooling with a shield round the rod keeps it small.
 :::

@@ -1,7 +1,7 @@
 title: Interference
 budget: 29  # the first budget of the plan; the draft build sets it when the chapter is complete
-concepts: [two-beam-interference, fringe-visibility, wavefront-division, amplitude-division, thin-film-interference, newtons-rings, anti-reflection-coating]
-figures: [e3-07-opening, e3-07-predict, e3-07-phasors, e3-07-two-beam, e3-07-phase-jumps, e3-07-young, e3-07-white-fringes, e3-07-lloyd, e3-07-young-table, e3-07-film-rays, e3-07-film-colours, e3-07-wedge, e3-07-newton, e3-07-coating, e3-07-exr-cliff, e3-07-exr-hair]
+concepts: [two-beam-interference, fringe-visibility, wavefront-division, amplitude-division, thin-film-interference, newtons-rings, anti-reflection-coating, michelson-interferometer]
+figures: [e3-07-opening, e3-07-predict, e3-07-phasors, e3-07-two-beam, e3-07-phase-jumps, e3-07-young, e3-07-white-fringes, e3-07-lloyd, e3-07-young-table, e3-07-film-rays, e3-07-film-colours, e3-07-wedge, e3-07-newton, e3-07-coating, e3-07-exr-cliff, e3-07-exr-hair, e3-07-michelson, e3-07-rings, e3-07-count, e3-07-mm-layout, e3-07-mm-data, e3-07-lab-setup, e3-07-lab-count, e3-07-exr-gas-cell, e3-07-exr-tilt, e3-07-exr-compensator, e3-07-exr-ligo]
 sims: []
-data: [cie-vlambda, refractive-index]
-sources: [hecht2017, pedrotti2017, young1802, young1804, newton1704, lloyd1837, cie2019, schott2014nbk7, dodge1984, polyanskiy2024, wyman2013]
+data: [cie-vlambda, refractive-index, michelson-morley-1887]
+sources: [hecht2017, pedrotti2017, young1802, young1804, newton1704, lloyd1837, cie2019, schott2014nbk7, dodge1984, polyanskiy2024, wyman2013, michelson1887, michelson1903, einstein1905d, abbott2016, haynes2016]

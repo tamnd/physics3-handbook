@@ -3,8 +3,9 @@ an undulation in inches times 2.54e7, in nm) set on the photopic sensitivity of 
 from data/E3/cie-vlambda, interpolated between its whole nanometres).
 
 The 15 points sit on the curve: the seven named colours (accent, with their names on leaders) and the intermediate
-values between them (small, ink). Young's two extremes, 424.2 and 675.6 nm, are marked by dotted verticals and the
-word "Extreme"; the eye's sensitivity there is under 1 percent and 4 percent of its peak.
+values between them (small, ink). Young's two extremes, 424.2 and 675.6 nm, are marked by dotted verticals with the
+words "Extreme violet" and "Extreme red" on leaders from the empty top corners; the eye's sensitivity there is under 1
+percent and 4 percent of its peak.
 """
 
 import numpy as np
@@ -27,7 +28,7 @@ assert v(424.2) < 0.01 and 0.02 < v(675.6) < 0.025 and v(555) == 1.0
 # where the name of each colour goes (nm, V), pos "center"
 PLACE = {"Violet": (447, 0.45), "Indigo": (472, 0.62), "Blue": (492, 0.80), "Green": (512, 0.97),
          "Yellow": (603, 0.99), "Orange": (636, 0.70), "Red": (664, 0.47)}
-EXTREME = {424.2: (406, 0.30), 675.6: (697, 0.30)}
+EXTREME = {424.2: ("Extreme violet", (419, 0.93)), 675.6: ("Extreme red", (730, 0.62))}
 assert [n for n, _ in YOUNG_TABLE if n not in ("Intermediate", "Extreme")] == \
     ["Red", "Orange", "Yellow", "Green", "Blue", "Indigo", "Violet"]
 
@@ -35,7 +36,8 @@ ALT = ("A graph of the sensitivity of the eye, V of lambda, from 0 to 1, against
        "nanometres: a hump that peaks at 555 nanometres. Fifteen dots sit on the curve at the wavelengths of Young's "
        "table of 1802. Seven are named: violet at 442, indigo at 469.9, blue at 497.8, green at 535.9, yellow at "
        "576.6, orange at 609.6 and red at 650.2 nanometres, with unnamed intermediate values between them. Dotted "
-       "vertical lines at 424.2 and 675.6 nanometres mark Young's two extremes, where the curve is almost zero.")
+       "vertical lines at 424.2 and 675.6 nanometres mark Young's extreme violet and extreme red, where the curve is almost "
+       "zero.")
 
 
 @figure("e3-07-young-table", size=(W(1.0), 2.3), alt=ALT)
@@ -45,9 +47,10 @@ def young_table(c):
            yticks=[0, 0.25, 0.5, 0.75, 1])
     xs = np.arange(380, 781, 1.0)
     f.curve((xs, [v(x) for x in xs]), color="ink", width=style.CURVE)
-    for lam, (lx, ly) in EXTREME.items():
+    for lam, (word, (lx, ly)) in EXTREME.items():
         c.segment(f(lam, 0), f(lam, 0.25), color="muted", width=style.CTRL, dash="dotted")
-        c.text(f(lx, ly), "Extreme", pos="center")
+        c.text(f(lx, ly), word, pos="center")
+        c.segment(f(lam, 0.27), f(lx, ly) + (0, -0.12), color="muted", width=style.CONSTR)
     for name, lam in YOUNG_TABLE:
         if name == "Intermediate":
             f.point(lam, v(lam), r=1.5)
