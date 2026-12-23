@@ -1,0 +1,22 @@
+{
+ "source": "English Wikipedia, List of tallest mountains in the Solar System, revision 1392363404; infoboxes of 4 Vesta (1392863929), Ceres (dwarf planet) (1391999983), Iapetus (moon) (1390220728)",
+ "peaks.csv": {
+  "body": "the body on which the mountain stands",
+  "peak": "the name of the tallest peak in the list (ASCII spelling)",
+  "height_km": "height from the base to the peak, in km; the lower end where the list gives a range",
+  "low_km": "lower end of the range, in km; empty if the list gives one value",
+  "high_km": "upper end of the range, in km; empty if the list gives one value",
+  "kind": "value, range, upper (the list gives at most this height) or approx (the list marks it approximate)",
+  "origin": "the origin that the list gives: impact, tectonic, volcanic, cryovolcanic or uncertain"
+ },
+ "bodies.csv": {
+  "body": "a small body that is not in data/F1/nasa-planets",
+  "mass_kg": "mass, in kg",
+  "radius_km": "mean radius, in km; for Vesta and Ceres half of the mean diameter",
+  "density_kg_m3": "mean density, in kg/m^3, rounded to 1 kg/m^3"
+ },
+ "rows": {
+  "peaks.csv": 11,
+  "bodies.csv": 3
+ }
+}
