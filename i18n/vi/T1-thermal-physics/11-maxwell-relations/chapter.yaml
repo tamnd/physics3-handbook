@@ -1,9 +1,9 @@
 source: content/T1-thermal-physics/11-maxwell-relations/chapter.yaml
-source_hash: "259f0ea8"
+source_hash: "abfb7836"
 translator: agent
 reviewed_by: ""
 title: Các hệ thức Maxwell
-budget: 20
+budget: 28
 concepts: [maxwell-relations, volume-expansivity, isothermal-compressibility, entropic-elasticity]
 figures: [t1-11-opening, t1-11-predict, t1-11-held, t1-11-water-alpha, t1-11-vessel, t1-11-surface, t1-11-square, t1-11-squeeze, t1-11-water-cp-cv, t1-11-band-tension, t1-11-chain, t1-11-band-warming, t1-11-lab-setup, t1-11-lab-readings]
 sims: []
