@@ -3,7 +3,7 @@ title: Drag
 ---
 
 ::: figure fig:drg-opening {fig=s14-11-opening width=1}
-Rain. (a) Drops on a window, with a few large drops that run down and leave a trail. (b) A small drop and a large drop that fall through still air at a steady speed, with the two forces on each drop: the weight and the drag of the air. Look at the two arrows on each drop: they have the same length.
+Rain. (a) Drops on a window, with a few large drops that run down and leave a trail. (b) A small drop and a large drop fall through still air at a steady speed. Each drop has two forces on it: the weight and the drag of the air. Look at the two arrows on each drop: they have the same length.
 :::
 
 A raindrop starts high in a cloud, often more than a kilometre up. With no air, a drop that falls \qty{1}{km} from rest would hit the ground at \qty{140}{m/s}, faster than a racing car, and rain would hurt. Real rain lands at a few metres per second, and small drops land more slowly than large ones, @fig:drg-opening. So how fast does a raindrop fall, and what stops it from falling faster?
@@ -11,7 +11,7 @@ A raindrop starts high in a cloud, often more than a kilometre up. With no air, 
 This chapter answers with the drag of the air, the push of the air on a body that moves through it. Chapter 4 met it as the cause of the slow fall of a feather. Here you measure it: it grows with the speed, and for a fast body it grows as the square of the speed. A falling body speeds up until the drag on it matches its weight. From then on the net force is zero, and the body falls at a steady speed, its terminal speed. You find this speed with a formula, and you follow the fall from rest step by step in a table. Then you compare raindrops with the data of a famous experiment, and you see how a parachute works. The chapter ends with a lab on falling paper cases.
 
 ::: note {for=teachers}
-Goal: terminal speed is the first law at work, because the weight and the drag balance. Learners bring two wrong ideas. With no net force there is no motion, so at terminal speed "something must still push the body down". And a parachute pulls the skydiver up when it opens. How to help: ask for a prediction first, then drop one paper case and a stack of four from the same height, as an interactive lecture demonstration [@sokoloff1997]. Then ask for the free-body diagram of a case at its terminal speed. The Force Concept Inventory [@hestenes1992] has items on bodies that move at a steady speed. They show whether the class still looks for a force in the direction of the motion.
+Goal: terminal speed is the first law at work, because the weight and the drag balance. Learners bring two wrong ideas. With no net force there is no motion, so at terminal speed "something must still push the body down". And a parachute pulls the skydiver up when it opens. How to help: ask for a prediction first. Then drop one paper case and a stack of four from the same height, as an interactive lecture demonstration [@sokoloff1997]. Then ask for the free-body diagram of a case at its terminal speed. The Force Concept Inventory [@hestenes1992] has items on bodies that move at a steady speed. They show whether the class still looks for a force in the direction of the motion.
 :::
 
 ## Goals
@@ -30,7 +30,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses the weight of Chapter 9, the first law of Chapter 6 and the second law of Chapter 7, with its rule for a force that changes. It also uses the free-body diagrams of Chapter 8. Try the questions, and if an answer is wrong, read again the place named after the question.
+This chapter uses the weight of Chapter 9, the first law of Chapter 6 and the second law of Chapter 7. It also uses the rule of Chapter 7 for a force that changes, and the free-body diagrams of Chapter 8. Try the questions, and if an answer is wrong, read again the place named after the question.
 
 ::: check chk:drg-ready
 1. Find the weight of a bag of \qty{2.5}{kg}. (@sec:wgt-weight)
@@ -42,7 +42,7 @@ This chapter uses the weight of Chapter 9, the first law of Chapter 6 and the se
 
 ## Predict
 
-Take paper cupcake cases of the same kind. Hold one case in one hand and a stack of four nested cases in the other, both at the same height, and let them go together, @fig:drg-predict. The stack has four times the weight of the single case, but the same size and shape. Does the stack fall at the same speed as one case, twice as fast, or four times as fast? Write down your answer and your reason, and find the answer in @sec:drg-raindrops.
+Take paper cupcake cases of the same kind. Hold one case in one hand and a stack of four nested cases in the other, at the same height. Let them go together, @fig:drg-predict. The stack has four times the weight of the single case, but the same size and shape. Does the stack fall at the same speed as one case, twice as fast, or four times as fast? Write down your answer and your reason, and find the answer in @sec:drg-raindrops.
 
 ::: figure fig:drg-predict {fig=s14-11-predict width=0.9}
 Paper cupcake cases of the same kind, released together from the same height. (a) One case. (b) A stack of four cases, nested inside each other. Predict how their speeds compare as they fall.

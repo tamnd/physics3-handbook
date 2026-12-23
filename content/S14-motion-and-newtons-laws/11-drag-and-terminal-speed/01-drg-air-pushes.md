@@ -6,9 +6,9 @@ If you have held your hand out of the window of a moving car, you felt the air p
 
 ## The push of the air
 
-Air is made of molecules that fill the space around a body. When the body moves through the air, it must push the air in front of it out of its way, and the air pushes back on the body (@sec:ffa-air). This force of the air on a body that moves through it is the **drag force**, $F_D$, or the drag for short. It points against the velocity of the body relative to the air.
+Air is made of molecules that fill the space around a body. A moving body must push the air in front of it out of its way, and the air pushes back on the body (@sec:ffa-air). This force of the air on a body that moves through it is the **drag force**, $F_D$, or the drag for short. It points against the velocity of the body relative to the air.
 
-The words "relative to the air" matter. On a still day, the drag on a car points backward along the road. A cyclist who rides into a head wind feels more drag than on a still day at the same speed, and a feather in a gust can feel a drag that pushes it forward. In this chapter the air is still, so the drag points against the velocity of the body.
+The words "relative to the air" matter. On a still day, the drag on a car points backward along the road. A cyclist who rides into a head wind feels more drag than on a still day at the same speed. A feather in a gust can even feel a drag that pushes it forward. In this chapter the air is still, so the drag points against the velocity of the body.
 
 The drag depends on the shape of the body and on the way it faces the air. @fig:drg-hand-window shows the hand in the window at one speed. Held flat, it slices through the air, and the drag is small. With the palm forward, it must push a large area of air aside, and the drag is much larger.
 
@@ -18,7 +18,7 @@ A hand held out of the window of a car that moves to the right, seen from the si
 
 ## Drag grows with speed
 
-Measurements in wind tunnels show how the drag on a car, a ball or a cyclist depends on the speed. At twice the speed, the drag is about four times as large, and at three times the speed it is about nine times as large. So the drag grows with the square of the speed. A rough picture shows why. At twice the speed, the body meets twice as much air in each second, and it must give each bit of air twice the push to get it out of the way.
+Measurements in wind tunnels show how the drag on a car, a ball or a cyclist depends on the speed. At twice the speed, the drag is about four times as large, and at three times the speed it is about nine times as large. So the drag grows with the square of the speed. A rough picture shows why. At twice the speed, the body meets twice as much air in each second. It must also give each bit of air twice the push to get it out of the way.
 
 For a body of everyday size that moves through air at more than about a metre per second, the drag follows the model
 
@@ -51,7 +51,7 @@ Units: $\mathrm{kg/m} \times \mathrm{m^2/s^2} = \mathrm{kg\,m/s^2}$, which is th
 Check: the result in (a) lies close to the estimate. At \qty{100}{km/h} the same model gives about \qty{310}{N}, close to the \qty{320}{N} of @ex:inr-car.
 :::
 
-The example explains a fact of the road. At a steady speed, the engine must push the car forward as hard as the drag and the rolling resistance push it back, as in @ex:inr-car. At high speed the drag is most of this, so a car that drives fast uses much more fuel for each kilometre.
+The example explains a fact of the road. At a steady speed the engine must push the car forward as hard as the drag and the rolling resistance push it back (@ex:inr-car). At high speed the drag is most of this, so a car that drives fast uses much more fuel for each kilometre.
 
 ## Size and shape
 
@@ -63,7 +63,7 @@ A cyclist changes $b$ with her body, @fig:drg-cyclist. Sitting upright, she show
 A cyclist at the same speed in still air, with the drag of the air on her, to one scale. (a) Sitting upright. (b) Crouched low over the handlebars. Look at the area that she shows to the air, and at the length of the drag arrow.
 :::
 
-The drag factor also depends on the air. Thin air at the top of a mountain gives a smaller $b$ than the air at sea level, and water gives a much larger one. Volume M1 writes $b$ in terms of the area of the body, the density of the air and a number for its shape, the drag coefficient, in its Chapter 4. In this volume you find $b$ from a measurement, as in the lab of @sec:drg-cases-lab.
+The drag factor also depends on the air. Thin air at the top of a mountain gives a smaller $b$ than the air at sea level, and water gives a much larger one. Volume M1 builds $b$ in its Chapter 4 from the area, the shape and the density of the air. In this volume you find $b$ from a measurement, as in the lab of @sec:drg-cases-lab.
 
 ::: check chk:drg-air-pushes
 1. A ball flies to the left through still air. Which way does the drag on it point?

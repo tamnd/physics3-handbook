@@ -22,19 +22,19 @@ def hand_window(a, b):
     for p, turn, L, cap in ((a, "down", 0.22, "flat"), (b, "right", 0.7, "palm forward")):
         p.caption = cap
         for y in (0.05, 0.55, 1.05):
-            p.path([(1.05, y), (0.55, y)], color="muted", width=0.6, arrow="->")
-        p.text((1.05, 1.05), "air", pos="right", gap=3)
+            p.path([(1.25, y), (0.75, y)], color="muted", width=0.6, arrow="->")
+        p.text((1.0, 1.05), "air", pos="above", gap=4)
         if turn == "down":
-            hand(p, (0.15, 0.6), turn="down", size=0.9)
-            tail = (-0.3, 0.6)
+            hand(p, (0.3, 0.6), turn="down", size=0.9)
+            tail = (-0.15, 0.6)
         else:
-            hand(p, (0.15, 0.55), turn="right", size=0.9)
-            tail = (0.05, 0.55)
+            hand(p, (0.45, 0.55), turn="right", size=0.9)
+            tail = (0.35, 0.55)
         ph.force(p, tail, (-L, 0.0), kind="drag")
         if turn == "down":
-            p.text((-0.55, 0.52), "drag of the air", pos="below", gap=2, color=ph.FORCES["drag"])
+            p.text((-0.35, 0.52), "drag of the air", pos="below", gap=2, color=ph.FORCES["drag"])
         else:
-            p.text((tail[0] - 0.5 * L, tail[1]), "drag of the air", pos="above", gap=4, color=ph.FORCES["drag"])
+            p.text((0.2, tail[1] + 0.03), "drag of the air", pos="above left", gap=3, color=ph.FORCES["drag"])
         open_arrow(p, (-0.2, 1.45), (0.4, 1.45), color="ink", w=0.03, head=0.12)
         p.text((0.4, 1.45), "the car moves", pos="right", gap=4)
         p.view(-1.15, 1.35, -0.1, 1.6)
