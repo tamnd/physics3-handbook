@@ -16,7 +16,7 @@ title: "Lab: crumpled paper balls"
 3. Crumple each piece into a ball between your hands. Press each ball in the same way, as firmly as you can, for about ten seconds.
 4. Leave all the balls for the same time, such as one hour. A crumpled ball slowly opens a little.
 5. Measure the diameter of each ball in three directions, and take the mean. With set squares, put the ball between them on the ruler and read the distance between them.
-6. Find the mass of each piece from its fraction of a sheet. Plot $\lg d$ against $\lg m$, and fit a line by least squares.
+6. Find the mass of each piece from its fraction of a sheet. Plot $\log_{10} d$ against $\log_{10} m$, and fit a line by least squares.
 
 ::: safety
 Cut away from your fingers. Keep the scissors closed when you do not use them.
@@ -30,7 +30,7 @@ The set-up of @lab:pwl-crumpled-paper. A sheet is cut into pieces, and each piec
 ## Which way to fit
 
 @eq:pwl-mass-diameter gives the mass from the diameter. In the lab, the masses come from the fractions of a sheet and are known to about 1 %. The diameters of balls of one mass scatter by several percent, because no two balls are crumpled in the same way. Least squares asks for the scatter in the quantity on the vertical axis, as @sec:pwl-least-squares showed. So fit
-$$ \lg d = k + s \lg m , \qquad D_\text{f} = \frac{1}{s} , \qquad u(D_\text{f}) = \frac{u(s)}{s^{2}} . $$ {#eq:pwl-lab-fit}
+$$ \log_{10} d = k + s \log_{10} m , \qquad D_\text{f} = \frac{1}{s} , \qquad u(D_\text{f}) = \frac{u(s)}{s^{2}} . $$ {#eq:pwl-lab-fit}
 The last form follows from $\mathrm{d}D_\text{f}/\mathrm{d}s = -1/s^{2}$.
 
 ## The analysis
@@ -57,10 +57,10 @@ The diameter of crumpled balls of paper against their mass, on log axes, from th
 
 Real balls can give a different value, and the difference has causes. Hands do not press a small piece and a whole sheet in the same way. Thick paper folds less than thin paper. A ball keeps opening for days, so the time before you measure matters too. Hayase and colleagues left their balls for seven days, and found $D_\text{f} = 2.7 \pm 0.1$ for tracing paper [@hayase2021].
 
-Check the conditions of the fit too. Plot the residuals against $\lg m$, as in @sec:pwl-least-squares. A curve in the residuals says that one exponent does not fit all five sizes. A single point far from the line is often a misread caliper. Measure that ball again before you leave it out.
+Check the conditions of the fit too. Plot the residuals against $\log_{10} m$, as in @sec:pwl-least-squares. A curve in the residuals says that one exponent does not fit all five sizes. A single point far from the line is often a misread caliper. Measure that ball again before you leave it out.
 
 ::: check chk:pwl-crumpled-lab
 1. A fit gives $s = 0.38 \pm 0.02$. Find $D_\text{f}$ and its uncertainty.
-2. Why should the fit put $\lg d$, and not $\lg m$, on the vertical axis?
+2. Why should the fit put $\log_{10} d$, and not $\log_{10} m$, on the vertical axis?
 3. Your largest balls give a diameter of 70 mm and your smallest 22 mm, for masses in the ratio 16. Find $D_\text{f}$ from these two sizes.
 :::

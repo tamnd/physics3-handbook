@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: các quả bóng giấy vo tròn"
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/06-pwl-crumpled-lab.md
-source_hash: "f56fc41f"
+source_hash: "541f833d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 3. Vo mỗi mảnh thành một quả bóng giữa hai bàn tay. Ép mỗi quả bóng theo cùng một cách, chặt hết sức có thể, trong khoảng mười giây.
 4. Để tất cả các quả bóng trong cùng một khoảng thời gian, chẳng hạn một giờ. Một quả bóng vo tròn từ từ nở ra một chút.
 5. Đo đường kính của mỗi quả bóng theo ba hướng, và lấy trung bình. Với ê ke, đặt quả bóng giữa hai cái ê ke trên cây thước và đọc khoảng cách giữa chúng.
-6. Tìm khối lượng của mỗi mảnh từ phần của nó trong một tờ. Vẽ $\lg d$ theo $\lg m$, và khớp một đường thẳng bằng bình phương tối thiểu.
+6. Tìm khối lượng của mỗi mảnh từ phần của nó trong một tờ. Vẽ $\log_{10} d$ theo $\log_{10} m$, và khớp một đường thẳng bằng bình phương tối thiểu.
 
 ::: safety
 Cắt theo hướng ra xa các ngón tay. Để kéo khép lại khi bạn không dùng nó.
@@ -34,7 +34,7 @@ Cách bố trí của @lab:pwl-crumpled-paper. Một tờ giấy được cắt 
 ## Khớp theo chiều nào
 
 @eq:pwl-mass-diameter cho khối lượng từ đường kính. Trong bài thực hành, các khối lượng đến từ phần của một tờ giấy và được biết chính xác tới khoảng 1 %. Các quả bóng cùng khối lượng có đường kính tản mát vài phần trăm, vì không quả nào được vo giống hệt quả nào. Bình phương tối thiểu đòi độ tản mát nằm ở đại lượng trên trục thẳng đứng, như @sec:pwl-least-squares đã chỉ ra. Vậy hãy khớp
-$$ \lg d = k + s \lg m , \qquad D_\text{f} = \frac{1}{s} , \qquad u(D_\text{f}) = \frac{u(s)}{s^{2}} . $$ {#eq:pwl-lab-fit}
+$$ \log_{10} d = k + s \log_{10} m , \qquad D_\text{f} = \frac{1}{s} , \qquad u(D_\text{f}) = \frac{u(s)}{s^{2}} . $$ {#eq:pwl-lab-fit}
 Dạng cuối suy ra từ $\mathrm{d}D_\text{f}/\mathrm{d}s = -1/s^{2}$.
 
 ## Phân tích
@@ -61,10 +61,10 @@ Giá trị 2,5 của mô phỏng nằm trong khoảng một độ bất định.
 
 Các quả bóng thật có thể cho một giá trị khác, và sự khác biệt đó có nguyên nhân. Hai bàn tay không ép một mảnh nhỏ và một tờ nguyên theo cùng một cách. Giấy dày gấp nếp ít hơn giấy mỏng. Một quả bóng tiếp tục nở ra trong nhiều ngày, nên thời gian trước khi bạn đo cũng có ảnh hưởng. Hayase và các đồng nghiệp đã để các quả bóng của họ trong bảy ngày, và tìm được $D_\text{f} = 2.7 \pm 0.1$ với giấy can [@hayase2021].
 
-Hãy kiểm tra cả các điều kiện của phép khớp. Vẽ các phần dư theo $\lg m$, như ở @sec:pwl-least-squares. Một đường cong trong các phần dư cho thấy một số mũ duy nhất không khớp được cả năm kích thước. Một điểm đơn lẻ nằm xa đường thẳng thường là do đọc sai thước cặp. Hãy đo lại quả bóng đó trước khi bạn bỏ nó ra.
+Hãy kiểm tra cả các điều kiện của phép khớp. Vẽ các phần dư theo $\log_{10} m$, như ở @sec:pwl-least-squares. Một đường cong trong các phần dư cho thấy một số mũ duy nhất không khớp được cả năm kích thước. Một điểm đơn lẻ nằm xa đường thẳng thường là do đọc sai thước cặp. Hãy đo lại quả bóng đó trước khi bạn bỏ nó ra.
 
 ::: check chk:pwl-crumpled-lab
 1. Một phép khớp cho $s = 0.38 \pm 0.02$. Tìm $D_\text{f}$ và độ bất định của nó.
-2. Vì sao phép khớp nên đặt $\lg d$, chứ không phải $\lg m$, trên trục thẳng đứng?
+2. Vì sao phép khớp nên đặt $\log_{10} d$, chứ không phải $\log_{10} m$, trên trục thẳng đứng?
 3. Các quả bóng lớn nhất của bạn có đường kính 70 mm, các quả nhỏ nhất 22 mm. Tỉ số khối lượng của chúng là 16. Tìm $D_\text{f}$ từ hai kích thước này.
 :::

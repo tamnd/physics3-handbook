@@ -265,5 +265,5 @@ title: Solutions
 
 (b) Report $2.43 \pm 0.09$, from the ball measured again. The first fit is nearer to 2.5 only by chance. Its larger uncertainty comes from the wrong point. In a real lab you do not know the true value, so you cannot pick the result that agrees with it.
 
-(c) A residual of $-0.10$ in $\lg d$ is a factor of $10^{-0.10} = 0.79$. The line gives about 45 mm at that mass, so the ball is off by about $0.21 \times 45 = 9$ mm, about 1 cm.
+(c) A residual of $-0.10$ in $\log_{10} d$ is a factor of $10^{-0.10} = 0.79$. The line gives about 45 mm at that mass, so the ball is off by about $0.21 \times 45 = 9$ mm, about 1 cm.
 :::

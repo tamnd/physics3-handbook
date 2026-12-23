@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/solutions.md
-source_hash: "dd3b5627"
+source_hash: "3f511025"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -189,7 +189,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:pwl-b-six
-(a) $1.054 \pm 0.040$. (b) Chúng khớp nhau. (c) 1,20, lớn quá khoảng 0,15.
+(a) $1.054 \pm 0.040$. (b) Chúng khớp nhau. (c) 1,20, lớn hơn khoảng 0,15.
 :::
 
 ::: solution exr:pwl-b-six
@@ -197,7 +197,7 @@ reviewed_by: ""
 
 (b) @ex:pwl-b-mle cho $1.06 \pm 0.02$ từ độ lớn 5,5. Hiệu số nhỏ hơn 0,01, nằm sâu trong các độ bất định.
 
-(c) $b = 0.4343/(6.362 - 6.0) = 1.20$. Giá trị này lớn quá 0,15, gần bốn lần độ bất định. Với độ lớn cho theo phần mười, mép dưới của khoảng một phần mười thấp nhất có ảnh hưởng.
+(c) $b = 0.4343/(6.362 - 6.0) = 1.20$. Giá trị này lớn hơn 0,15, gần bốn lần độ bất định. Với độ lớn cho theo phần mười, mép dưới của khoảng một phần mười thấp nhất có ảnh hưởng.
 :::
 
 ::: answer exr:pwl-ruler
@@ -269,5 +269,5 @@ reviewed_by: ""
 
 (b) Báo cáo $2.43 \pm 0.09$, từ quả bóng đã đo lại. Phép khớp đầu gần 2,5 hơn chỉ là do tình cờ. Độ bất định lớn hơn của nó đến từ điểm sai. Trong một bài thực hành thật bạn không biết giá trị thật, nên bạn không thể chọn kết quả khớp với nó.
 
-(c) Một phần dư $-0.10$ của $\lg d$ là một hệ số $10^{-0.10} = 0.79$. Đường thẳng cho khoảng 45 mm ở khối lượng đó, nên quả bóng lệch khoảng $0.21 \times 45 = 9$ mm, khoảng 1 cm.
+(c) Một phần dư $-0.10$ của $\log_{10} d$ là một hệ số $10^{-0.10} = 0.79$. Đường thẳng cho khoảng 45 mm ở khối lượng đó, nên quả bóng lệch khoảng $0.21 \times 45 = 9$ mm, khoảng 1 cm.
 :::
