@@ -32,7 +32,7 @@ A pulley is a wheel with a groove for a rope, and it turns on an axle. A rope ov
 
 The bucket hangs at rest, so the tension in the rope that holds it equals its weight, $mg = \qty{49}{N}$. A light smooth pulley turns the rope without a change in its tension. "Light" means that the pulley needs almost no force to start it turning, and "smooth" means that its axle has almost no friction. The person must then pull down with \qty{49}{N}, and the tension is \qty{49}{N} on both sides of the pulley.
 
-What holds the pulley up? The pulley itself feels two pulls of the rope, each of \qty{49}{N}. When the two parts of the rope hang straight down, both pulls point down. The pulley is at rest, so its support must pull it up with \qty{98}{N}, twice the tension. A rope over a pulley does not pull twice as hard on the bucket, but it does pull twice as hard on the support. Chapter 13 joins two bodies with a rope over a pulley, and uses these rules to find how fast they move.
+What holds the pulley up? The pulley itself feels two pulls of the rope, each of \qty{49}{N}. When the two parts of the rope hang straight down, both pulls point down. The pulley is at rest, so its support must pull it up with \qty{98}{N}, twice the tension. A rope over a pulley does not pull twice as hard on the bucket, but its two parts pull on the pulley with twice the tension. Chapter 13 joins two bodies with a rope over a pulley, and uses these rules to find how fast they move.
 
 ## A rope that pulls a box
 
@@ -54,12 +54,12 @@ Check: the light rope has the same tension at each point, so it also pulls back 
 :::
 
 ::: figure fig:spr-box {fig=s14-12-box width=1}
-(a) A hand pulls a box along a smooth, level floor with a light rope. (b) The free-body diagram of the box, with the forces to one scale. Look at which force has no partner in the opposite direction.
+(a) A hand pulls a box along a smooth, level floor with a light rope. (b) The free-body diagram of the box, with the forces to one scale. Look at which force is not balanced by a force in the opposite direction.
 :::
 
 ## A lamp on two ropes
 
-A lamp of \qty{12}{N} hung from one cord needs a tension of \qty{12}{N}. Hang the same lamp from two equal ropes that run up to two hooks, @fig:spr-lamp (a). Each rope now holds half the weight, but the ropes slope, and the tension in each one is larger than half the weight. How much larger is it? A scale drawing finds it with no new mathematics.
+A lamp of \qty{12}{N} hung from one cord needs a tension of \qty{12}{N}. Hang the same lamp from two equal ropes that run up to two hooks, @fig:spr-lamp (a). Each rope now holds up half the weight, but the ropes slope, and the tension in each one is larger than half the weight. How much larger is it? A scale drawing finds it with no new mathematics.
 
 The lamp is at rest, so the three forces on it add to zero: the weight and the pulls of the two ropes. Drawn head to tail, three forces that add to zero close a triangle, as the three pulls on the ring of @fig:inr-ring did. @fig:spr-lamp (b) shows the method.
 
@@ -75,14 +75,14 @@ $$ F_T = 5.0 \times \qty{2}{N} = \qty{10}{N} . $$
 
 Units: the drawing turns centimetres into newtons by the scale.
 
-Check: the triangle of forces has the same shape as the triangle of a rope, with its rise and its run. The vertical part of each pull, $F_T h/L = \qty{6.0}{N}$, is half the weight, as it must be.
+Check: each pull, with its vertical and sideways parts, makes a triangle of the same shape as a rope with its rise and its run. The vertical part of each pull, $F_T h/L = \qty{6.0}{N}$, is half the weight, as it must be.
 :::
 
 ::: figure fig:spr-lamp {fig=s14-12-lamp width=1}
-(a) A lamp hangs from two equal ropes, each with its rise and its run. (b) The scale drawing on squared paper, one square of \qty{1}{cm} for \qty{2}{N}. The weight and the two pulls of the ropes, drawn head to tail, close a triangle. Look at the shape of the triangle in (b) and of the ropes in (a).
+(a) A lamp hangs from two equal ropes, each with its rise and its run. (b) The scale drawing on squared paper, one square of \qty{1}{cm} for \qty{2}{N}. The weight and the two pulls of the ropes, drawn head to tail, close a triangle. Compare the slope of each pull in (b) with the slope of its rope in (a).
 :::
 
-The two triangles have the same shape because each rope pulls along its own line. As in @sec:frc-slope-parts, the ratio of matching sides is the same, so the vertical part of each pull is $F_T h / L$. The two ropes hold the weight between them, $2 F_T h/L = F_g$, and so
+Each pull points along its own rope. So the pull with its two parts makes a triangle of the same shape as the rope with its rise and its run. As in @sec:frc-slope-parts, the ratio of matching sides is the same, so the vertical part of each pull is $F_T h / L$. The two ropes hold the weight between them, $2 F_T h/L = F_g$, and so
 $$ F_T = \frac{F_g L}{2 h} . $$ {#eq:spr-two-ropes}
 
 The flatter the ropes, the smaller $h$ and the larger the tension. If the same ropes rise only \qty{0.10}{m}, the tension grows to \qty{30}{N}, more than the weight of the lamp. A washing line pulled almost straight has a large tension for this reason. No pull can make it straight under a load, because then $h$ would be zero and the tension would have no limit.

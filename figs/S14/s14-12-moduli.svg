@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.14pt" height="136.35pt" viewBox="0 0 269.14 136.35">
 <!-- figure s14-12-moduli from figs/S14/s14-12-moduli.py, function moduli; fig:spr-moduli -->
-<metadata id="m3-figure">{"name": "s14-12-moduli", "source": "figs/S14/s14-12-moduli.py", "function": "moduli", "labels": ["fig:spr-moduli"], "sha256": "e56ea82ac1626b66beb3f8e828723d1a79f06e3c2d36d8b41268b474850f961b", "alt": "Six horizontal bars on a log scale of Young's modulus in gigapascals, with marks at 0.1, 1, 10, 100 and 1000. From the top: steel, about 200; copper, about 110; aluminium, about 70; bone, pulled, about 16; nylon, about 5; tendon, 1. All bars start at 0.1. The bars of steel, copper and aluminium are darker; the other three are lighter."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-moduli", "source": "figs/S14/s14-12-moduli.py", "function": "moduli", "labels": ["fig:spr-moduli"], "sha256": "b61e633806ea669500cbd2794276eefe61a72dfe9d247618ff07671bbf1cbd04", "alt": "Six horizontal bars on a log scale of Young's modulus in gigapascals, with marks at 0.1, 1, 10, 100 and 1000. From the top: steel, about 200; copper, about 110; aluminium, about 70; bone, pulled, about 16; nylon, about 5; tendon, 1. All bars start at 0.1. The bars of steel, copper and aluminium are darker; the other three are lighter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

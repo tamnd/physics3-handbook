@@ -87,7 +87,7 @@ The spring of @ex:spr-k with its two loads, next to a ruler. (a) The load of \qt
 ::: check chk:spr-hooke
 1. A spring has $k = \qty{40}{N/m}$. Find its extension under a force of \qty{2.0}{N}.
 2. A spring stretches by \qty{3.0}{cm} under a force of \qty{6.0}{N}. Find its spring constant.
-3. Spring A has $k = \qty{20}{N/m}$ and spring B has $k = \qty{80}{N/m}$. Which one is stiffer, and how much further does the other one stretch under the same force?
+3. Spring A has $k = \qty{20}{N/m}$ and spring B has $k = \qty{80}{N/m}$. Which one is stiffer, and how many times as far does the other one stretch under the same force?
 4. A spring is loaded past its elastic limit and then unloaded. What do you see?
 5. The spring of a forcemeter has $k = \qty{50}{N/m}$. How far apart are the marks for each newton on its scale?
 :::

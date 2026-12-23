@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.83pt" height="137.33pt" viewBox="0 0 278.83 137.33">
 <!-- figure s14-12-moduli from figs/S14/s14-12-moduli.py, function moduli; fig:spr-moduli -->
-<metadata id="m3-figure">{"name": "s14-12-moduli", "source": "figs/S14/s14-12-moduli.py", "function": "moduli", "labels": ["fig:spr-moduli"], "sha256": "e56ea82ac1626b66beb3f8e828723d1a79f06e3c2d36d8b41268b474850f961b", "sidecar": "8acc06a81bae805441d2409fc7121d1383a73cc89c2ff50cb2cd9ebf3a8a7964", "alt": "Six horizontal bars on a log scale of Young's modulus in gigapascals, with marks at 0.1, 1, 10, 100 and 1000. From the top: steel, about 200; copper, about 110; aluminium, about 70; bone, pulled, about 16; nylon, about 5; tendon, 1. All bars start at 0.1. The bars of steel, copper and aluminium are darker; the other three are lighter."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-moduli", "source": "figs/S14/s14-12-moduli.py", "function": "moduli", "labels": ["fig:spr-moduli"], "sha256": "b61e633806ea669500cbd2794276eefe61a72dfe9d247618ff07671bbf1cbd04", "sidecar": "f9cbe1c8432d3f10be65a473311d88d39a50464b058839852fff5d51406a9b06", "alt": "Six horizontal bars on a log scale of Young's modulus in gigapascals, with marks at 0.1, 1, 10, 100 and 1000. From the top: steel, about 200; copper, about 110; aluminium, about 70; bone, pulled, about 16; nylon, about 5; tendon, 1. All bars start at 0.1. The bars of steel, copper and aluminium are darker; the other three are lighter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -83,12 +83,9 @@
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.12 -3.61 "/>
 </g>
 <g id="glyph-2-20">
-<path d="M 1.81 1.42 C 1.97 1.17 2.08 0.92 2.19 0.66 C 2.91 -1.06 3.3 -1.98 3.77 -2.98 C 3.94 -3.36 4.06 -3.5 4.48 -3.55 C 4.55 -3.61 4.55 -3.8 4.48 -3.84 C 4.31 -3.84 4.11 -3.83 3.86 -3.83 C 3.59 -3.83 3.31 -3.84 3.05 -3.84 C 2.98 -3.8 2.98 -3.61 3.05 -3.55 C 3.33 -3.53 3.61 -3.47 3.47 -3.16 L 2.59 -1.11 C 2.53 -0.97 2.44 -0.94 2.38 -1.11 L 1.58 -2.97 C 1.42 -3.34 1.38 -3.52 1.88 -3.55 C 1.92 -3.61 1.92 -3.8 1.88 -3.84 C 1.55 -3.84 1.19 -3.83 0.86 -3.83 C 0.56 -3.83 0.33 -3.84 0.14 -3.84 C 0.09 -3.8 0.09 -3.61 0.14 -3.55 C 0.5 -3.5 0.61 -3.42 0.84 -2.88 L 1.86 -0.53 C 1.94 -0.36 2.06 0.05 1.98 0.3 C 1.88 0.59 1.77 0.84 1.62 1.12 C 1.53 1.3 1.41 1.39 1.19 1.39 C 1.06 1.39 1.03 1.36 0.92 1.36 C 0.67 1.36 0.53 1.62 0.53 1.73 C 0.53 1.92 0.72 2.06 0.95 2.06 C 1.14 2.06 1.5 2 1.81 1.42 Z M 1.81 1.42 "/>
-</g>
-<g id="glyph-2-21">
 <path d="M 0.84 -1.09 C 0.84 -0.34 0.75 -0.3 0.2 -0.28 C 0.16 -0.22 0.16 -0.03 0.2 0.02 C 0.52 0.02 0.84 0 1.2 0 C 1.56 0 1.91 0.02 2.19 0.02 C 2.25 -0.03 2.25 -0.22 2.19 -0.28 C 1.66 -0.3 1.55 -0.34 1.55 -1.09 L 1.55 -5.2 C 1.55 -5.78 1.59 -6.14 1.59 -6.14 C 1.59 -6.2 1.55 -6.23 1.47 -6.23 C 1.25 -6.14 0.58 -6.02 0.22 -5.98 C 0.2 -5.92 0.22 -5.77 0.28 -5.72 C 0.8 -5.69 0.84 -5.66 0.84 -4.98 Z M 0.84 -1.09 "/>
 </g>
-<g id="glyph-2-22">
+<g id="glyph-2-21">
 <path d="M 2.61 -0.42 C 2.67 -0.16 2.77 0.09 3.22 0.09 C 3.55 0.09 3.88 -0.06 4.06 -0.23 C 4.05 -0.34 4 -0.42 3.91 -0.48 C 3.84 -0.42 3.69 -0.34 3.58 -0.34 C 3.31 -0.34 3.31 -0.69 3.31 -1.09 L 3.31 -2.41 C 3.31 -3.67 2.61 -3.92 1.97 -3.92 C 1.23 -3.92 0.48 -3.44 0.48 -2.92 C 0.48 -2.72 0.59 -2.61 0.8 -2.61 C 1.06 -2.61 1.22 -2.8 1.22 -2.91 C 1.22 -2.97 1.22 -3.03 1.2 -3.06 C 1.19 -3.09 1.17 -3.16 1.17 -3.25 C 1.17 -3.53 1.55 -3.62 1.89 -3.62 C 2.19 -3.62 2.61 -3.47 2.61 -2.47 C 2.61 -2.41 2.59 -2.36 2.56 -2.36 L 1.8 -2.17 C 0.94 -1.95 0.33 -1.48 0.33 -0.88 C 0.33 -0.14 0.83 0.09 1.45 0.09 C 1.75 0.09 2.03 0.02 2.42 -0.28 L 2.59 -0.42 Z M 2.61 -2.08 L 2.61 -0.91 C 2.61 -0.78 2.56 -0.72 2.48 -0.67 C 2.25 -0.48 1.95 -0.28 1.7 -0.28 C 1.27 -0.28 1.06 -0.64 1.06 -0.91 C 1.06 -1.31 1.25 -1.72 1.91 -1.89 Z M 2.06 -5.89 C 1.97 -5.92 1.88 -5.91 1.78 -5.89 C 1.52 -5.48 1.11 -5 0.78 -4.64 C 0.84 -4.56 0.91 -4.5 0.98 -4.48 C 1.33 -4.69 1.62 -4.94 1.91 -5.23 C 2.17 -4.95 2.48 -4.7 2.83 -4.48 C 2.91 -4.5 2.98 -4.58 3.03 -4.64 C 2.72 -5 2.31 -5.47 2.06 -5.89 Z M 2.06 -5.89 "/>
 </g>
 </g>
@@ -189,15 +186,18 @@
 <use xlink:href="#glyph-2-19" x="53.771" y="76.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="37.149" y="94.916"/>
-<use xlink:href="#glyph-2-20" x="41.985" y="94.916"/>
-<use xlink:href="#glyph-2-21" x="46.58" y="94.916"/>
-<use xlink:href="#glyph-2-19" x="48.936" y="94.916"/>
-<use xlink:href="#glyph-2-9" x="53.433" y="94.916"/>
+<use xlink:href="#glyph-2-9" x="32.634" y="94.89"/>
+<use xlink:href="#glyph-2-18" x="37.47" y="94.89"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-20" x="42.119" y="94.89"/>
+<use xlink:href="#glyph-2-11" x="44.474" y="94.89"/>
+<use xlink:href="#glyph-2-9" x="48.971" y="94.89"/>
+<use xlink:href="#glyph-2-10" x="53.808" y="94.89"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-10" x="44.894" y="113.605"/>
-<use xlink:href="#glyph-2-22" x="49.355" y="113.605"/>
+<use xlink:href="#glyph-2-21" x="49.355" y="113.605"/>
 <use xlink:href="#glyph-2-9" x="53.433" y="113.605"/>
 </g>
 </svg>
