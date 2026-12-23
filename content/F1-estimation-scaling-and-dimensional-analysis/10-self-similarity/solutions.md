@@ -196,3 +196,111 @@ The kinetic energy is half the mass times the square of the speed. Put the power
 
 (c) The number of the model, 1.244, is 20 % larger than $\xi_0 = 1.033$. The model has $\alpha = 8\pi/75 = 0.335$ in place of 0.851. In the real flow much of the energy is internal energy of the hot air. The air in the shell also moves at $0.83\,U$, not at $U$. So the real blast needs more energy for the same radius, and its front runs out more slowly.
 :::
+
+::: answer exr:ssm-strip-time
+(a) 120 s and 270 s. (b) The time for 4 cm. The true times are longer, about 134 s and 340 s.
+:::
+
+::: solution exr:ssm-strip-time
+(a) By @eq:ssm-washburn, the time goes as $h^{2}$. So 4 cm takes $30 \times 2^{2} = 120$ s, and 6 cm takes $30 \times 3^{2} = 270$ s.
+
+(b) The front at 4 cm is at 27 % of $h_\text{J}$, and the front at 6 cm is at 40 %. The weight of the column matters more at 6 cm, so the time for 4 cm is more reliable. The weight slows the front, so the true times are longer. @eq:ssm-rise-full with $\tau_\text{J} = \qty{3070}{s}$, which puts the front at 2 cm after 30 s, gives 134 s and 340 s.
+:::
+
+::: answer exr:ssm-tanner-wait
+(a) After 178 minutes, about 3.0 hours. (b) 2.4 mm. (c) By 1024.
+:::
+
+::: solution exr:ssm-tanner-wait
+By @eq:ssm-tanner, the time goes as $R^{10}$.
+
+(a) $t = 10 \times (4/3)^{10}$ minutes $= 10 \times 17.8$ minutes, or 178 minutes. That is about 3.0 hours.
+
+(b) $R = 3.0 \times 0.1^{1/10}$ mm $= 3.0 \times 0.794$ mm $= 2.38$ mm.
+
+(c) $2^{10} = 1024$. The radius grows by 33 % from 10 minutes to 3 hours, and it needs a week to double.
+:::
+
+::: answer exr:ssm-tube-data
+(a) About $\qty{7.3e-3}{m^2/s}$. (b) 0.20 mm. (c) $h_\text{J} = \qty{7.4}{cm}$ and $\tau_\text{J} = \qty{1.5}{s}$. (d) Yes.
+:::
+
+::: solution exr:ssm-tube-data
+(a) The points lie on a line through the origin. The point at 10 ms has $h^{2} = \qty{72}{mm^2}$, so the slope is $\qty{7.2}{mm^2/ms}$. A fit through the origin of all five points gives $\qty{7.28e-3}{m^2/s}$.
+
+(b) @eq:ssm-washburn gives $h^{2}/t = \gamma_\mathrm{s} r_\text{t}/(2\mu)$. So $r_\text{t} = 2 \times 10^{-3} \times 7.28 \times 10^{-3}/0.072\ \unit{m} = \qty{2.0e-4}{m}$, or 0.20 mm.
+
+(c) By @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 2 \times 10^{-4})\ \unit{m} = \qty{0.0735}{m}$. By @eq:ssm-tau-jurin, $\tau_\text{J} = 8 \times 10^{-3} \times 0.0735/(9790 \times 4 \times 10^{-8})\ \unit{s} = \qty{1.50}{s}$.
+
+(d) The last reading is 8.5 mm at 10 ms. That is 12 % of $h_\text{J}$, and less than 1 % of $\tau_\text{J}$. The meniscus forms in a time of the order of $\rho r_\text{t}^{2}/\mu = \qty{0.04}{ms}$, far below the first reading. So the readings lie inside the window. At the last point the weight lengthens the time by about 8 %, so a real tube would give a slightly lower point there.
+:::
+
+::: answer exr:ssm-drop-data
+(a) $n = 0.10$. (b) It agrees with $1/10$. (c) 2.9 mm, as in @fig:ssm-tanner.
+:::
+
+::: solution exr:ssm-drop-data
+(a) $n = \log_{10}(4.01/2.27)/\log_{10}(3000/10) = 0.247/2.477 = 0.0998$. A fit of all six points gives 0.099.
+
+(b) @eq:ssm-tanner has the exponent $1/10$. The data agree with it.
+
+(c) At a fixed time, $R$ goes as $V^{3/10}$. Half the volume gives the factor $0.5^{0.3} = 0.812$, so $R = 3.57 \times 0.812$ mm $= 2.90$ mm. @fig:ssm-tanner gives 2.93 mm at 1000 s. The two agree to 1 %, so the oil of the readings has about the same $\gamma_\mathrm{s}/\mu$ as the oil of the figure.
+:::
+
+::: answer exr:ssm-chromatography
+(a) After 25 minutes. (b) Near its height of Jurin the front slows down far more, and it never stops in a time that you can wait.
+:::
+
+::: solution exr:ssm-chromatography
+(a) The time goes as $h^{2}$, so 10 cm takes $1 \times 5^{2} = 25$ minutes.
+
+(b) The front slows as it rises, first as the root law says, and then more as it comes near $h_\text{J}$. By @eq:ssm-rise-full the last few per cent of $h_\text{J}$ take many times $\tau_\text{J}$, so the front never comes to a clear stop. The solvent also evaporates from the wet paper, and the spots spread. A run to about 10 cm gives a good separation in a time of less than an hour.
+:::
+
+::: answer exr:ssm-blast-window
+(a) 0.58 m. (b) 3.5 m. (c) A factor of 3, more than 10 times smaller than for Trinity. (d) 0.13 ms and 2.0 ms. The camera needs about $10^{5}$ frames per second.
+:::
+
+::: solution exr:ssm-blast-window
+(a) $\frac{4}{3}\pi R^{3} \times 1.2 = 1$, so $R = (3/(4\pi \times 1.2))^{1/3}\ \unit{m} = \qty{0.58}{m}$.
+
+(b) $R_0 = (4.2 \times 10^{6}/10^{5})^{1/3}\ \unit{m} = 42^{1/3}\ \unit{m} = \qty{3.48}{m}$.
+
+(c) The window goes from 0.58 m to 1.74 m, a factor of 3. For Trinity the factor is about 40. Both ends of the window go as the cube root of the energy, so their ratio does not depend on the energy. It depends on the energy per mass of the charge. A nuclear charge holds about $10^{6}$ times more energy per mass than TNT, and that makes its window wider.
+
+(d) @eq:ssm-blast gives $t = (R/\xi_0)^{5/2} (\rho_0/E)^{1/2}$, with $(\rho_0/E)^{1/2} = \qty{5.35e-4}{s/m^{5/2}}$. At 0.58 m, $t = \qty{1.3e-4}{s}$, and at 1.74 m, $t = \qty{2.0e-3}{s}$. The window lasts less than 2 ms. A camera with $10^{5}$ frames per second takes about 13 frames before the window opens and about 200 in it.
+:::
+
+::: answer exr:ssm-guderley-data
+(a) $\beta = 0.708$. (b) 1 % below 0.717. (c) About 360 m/s. (d) $U \propto R^{1 - 1/\beta} = R^{-0.41}$.
+:::
+
+::: solution exr:ssm-guderley-data
+(a) $\beta = \log_{10}(15.32/0.96)/\log_{10} 50 = 1.203/1.699 = 0.708$.
+
+(b) It lies 1 % below 0.717. A fit of all six points gives 0.716.
+
+(c) Write $\tau = t_\text{c} - t$, so $R = K\tau^{\beta}$. The front moves inward, and its speed is $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. At $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{357}{m/s}$.
+
+(d) From $R = K\tau^{\beta}$, $\tau = (R/K)^{1/\beta}$. So $U = \beta R/\tau = \beta K^{1/\beta} R^{1 - 1/\beta}$. With $\beta = 0.708$, the exponent is $1 - 1/0.708 = -0.41$. The speed grows as the radius gets smaller, and it has no limit at $R = 0$.
+:::
+
+::: answer exr:ssm-rise-full
+(a) See the solution. (b) $s = -x - \ln(1 - x)$. (c) $s = x^{2}/2$. (d) $s = 1.40$ and $s = 3.61$.
+:::
+
+::: hint exr:ssm-rise-full
+Use $\Delta p = w h_\text{J}$, which is @eq:ssm-jurin. For (b), write $x/(1 - x)$ as $-1 + 1/(1 - x)$. For (c), use $\ln(1 - x) = -x - x^{2}/2 - x^{3}/3$, plus terms of higher order, and keep the first term that does not cancel.
+:::
+
+::: solution exr:ssm-rise-full
+(a) By @eq:ssm-jurin, $\Delta p = w h_\text{J}$. Put $h = h_\text{J} x$ and $t = \tau_\text{J} s$ into the equation:
+$$ \frac{8\mu h_\text{J}^{2}}{r_\text{t}^{2}\tau_\text{J}}\, x \frac{\mathrm{d}x}{\mathrm{d}s} = w h_\text{J} (1 - x) . $$
+By @eq:ssm-tau-jurin, $8\mu h_\text{J}/(r_\text{t}^{2}\tau_\text{J}) = w$. Divide by $w h_\text{J}$, and $x\, \mathrm{d}x/\mathrm{d}s = 1 - x$.
+
+(b) $\mathrm{d}s = x\, \mathrm{d}x/(1 - x) = \left(-1 + 1/(1 - x)\right) \mathrm{d}x$. Integrate from 0, and $s = -x - \ln(1 - x)$. This is @eq:ssm-rise-full.
+
+(c) For small $x$, $-\ln(1 - x) = x + x^{2}/2$, plus terms of higher order. So $s = x^{2}/2$, or $h^{2} = 2 h_\text{J}^{2} t/\tau_\text{J}$. With @eq:ssm-jurin and @eq:ssm-tau-jurin, $2 h_\text{J}^{2}/\tau_\text{J} = 2 h_\text{J} w r_\text{t}^{2}/(8\mu) = \gamma_\mathrm{s} r_\text{t}\cos\theta/(2\mu)$. This is @eq:ssm-washburn.
+
+(d) At 90 %, $s = -0.9 - \ln 0.1 = 1.40$. At 99 %, $s = -0.99 - \ln 0.01 = 3.61$. Each further factor of 10 nearer to $h_\text{J}$ adds about $2.3\,\tau_\text{J}$.
+:::
