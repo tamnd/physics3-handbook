@@ -1,7 +1,7 @@
 /* F1, chapter 10, fig:ssm-profiles. The concentration of sugar above a layer at the bottom of still water, as
    figs/F1/f1-10-profiles.py: c/c_s = erfc(eta/2) with eta = x/sqrt(D t) and D = 1e-9 m^2/s. On the left against the
    height x in millimetres, on the right against eta, with the four curves of 1, 4, 16 and 64 hours of the still in
-   grey with their dashes and a key. The reader sets the time t and a height x. The profile at t is the curve in the
+   grey with their dashes and a legend. The reader sets the time t and a height x. The profile at t is the curve in the
    accent on both sides, and a ring marks the height x on it: at x on the left and at eta = x/sqrt(D t) on the right,
    where all profiles lie on one curve. erfc is the rational form 7.1.26 of Abramowitz and Stegun, to 1.5e-7. At the
    start values, 16 h and 10 mm, the graph is the still with the profile of 16 h in the accent. */
@@ -44,8 +44,8 @@ phbFigure("ssm-collapse", (function () {
     for (var i = 0; i <= 100; i++) pts.push([XR(i / 20), Y(c(i / 20))]);
     return pts;
   }
-  // the key of the four grey profiles at the upper right of the left graph, as the still
-  function key(out, en) {
+  // the legend of the four grey profiles at the upper right of the left graph, as the still
+  function legend(out, en) {
     TS.forEach(function (th, j) {
       var y = Y(0.9 - 0.12 * j);
       out.push(ln("muted", XL(17), y, XL(20.5), y, "stroke-width:1;" + DASH[j]));
@@ -79,7 +79,7 @@ phbFigure("ssm-collapse", (function () {
         out.push(poly("muted", left(th), "stroke-width:1;" + DASH[j]));
         out.push(poly("muted", right(), "stroke-width:1;" + DASH[j]));
       });
-      key(out, en);
+      legend(out, en);
       out.push(tx("lab", XR(1.6) + 5, Y(c(1.6)) - 7, en ? "1, 4, 16 and 64 h" : "1, 4, 16 và 64 giờ", "start",
         "fill:var(--ink-3,#6b6b6b)"));
       // the profile of the reader and the ring at the height x

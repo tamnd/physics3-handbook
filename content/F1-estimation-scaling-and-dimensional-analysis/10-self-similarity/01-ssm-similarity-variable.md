@@ -2,7 +2,7 @@
 title: A problem with no scale
 ---
 
-Most problems bring a size of their own: a pendulum has its length, and a steak has its thickness. The answers are then numbers times these sizes. Some problems bring no size at all, and they have a special kind of solution. Its shape stays the same while it grows, and the dimensions by themselves tell you how fast it grows.
+Most problems bring a size of their own: a pendulum has its length, and a steak has its thickness. The answers are then numbers times these sizes. Some problems bring no size at all, and they have a special form of solution. Its shape stays the same while it grows, and the dimensions by themselves tell you how fast it grows.
 
 ## Sugar at the bottom of a glass
 

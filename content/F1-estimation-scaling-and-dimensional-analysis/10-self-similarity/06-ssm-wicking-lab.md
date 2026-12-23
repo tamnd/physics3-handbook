@@ -16,7 +16,7 @@ title: "Lab: water climbing a paper towel"
 3. Tape the top of the strip to the pencil. Tape the ruler upright to the glass, with its 0 at the surface of the water, as in @fig:ssm-lab-setup.
 4. Start the video. Put the pencil across the glass so that the lower end of the strip goes about 1 cm into the water, and leave it there. The start of the rise is the frame where the strip touches the water.
 5. Film for at least 30 minutes, with the phone fixed. Later you can stop the phone and take one photograph every few minutes.
-6. From the video, read the height of the front against the ruler at about 12 times, closer together at the start. Take the time from the counter of the video. Use the middle of the front, where it is not even.
+6. From the video, read the height of the front against the ruler at about 12 times, closer together at the start. Take the time from the counter of the video. Where the front is not even, use its middle.
 7. Plot $\log_{10} h$ against $\log_{10} t$. Fit a line by least squares to the points below a third of the last height, and then to all the points.
 8. Repeat with two more strips.
 
@@ -54,7 +54,7 @@ The same fit to all 12 points gives $n = 0.41 \pm 0.02$. It is wrong, since the 
 
 ## What your own strips may give
 
-Real paper can give an exponent a little below 1/2, and the difference has causes. Water evaporates from the faces of the strip, and the gaps are not the same at all heights. The start also matters: if you misread the first frame by one second, the time of the early points is wrong by a large fraction. Leave out the points of the first few seconds if they bend away from the line.
+Real paper can give an exponent a little below 1/2, for several reasons. Water evaporates from the faces of the strip, and the gaps are not the same at all heights. The start also matters: if you misread the first frame by one second, the time of the early points is wrong by a large fraction. Leave out the points of the first few seconds if they bend away from the line.
 
 Then test the law with your fit. Read the time for the front to reach 1 cm. By @eq:ssm-washburn, the time for 3 cm is 9 times longer. Compare that with your video. Strips of other kinds of paper, such as filter paper or newspaper, give other values of $h^{2}/t$, but the same exponent.
 

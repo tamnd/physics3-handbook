@@ -8,7 +8,7 @@ Each self-similar solution in this chapter holds for a time and then fails. The 
 
 The law of the blast left out the pressure $p_0$ of the air ahead. With $p_0$ back in the list, the problem has a length of its own. The energy $E$ fills a ball of the radius
 $$ R_0 = \left( \frac{E}{p_0} \right)^{1/3} $$ {#eq:ssm-r0}
-with the pressure $p_0$. For the 16.6 kt of Trinity, $E = \qty{6.9e13}{J}$, and $R_0$ is 890 m. While $R$ is much smaller than $R_0$, the air inside the front holds far more energy per volume than the air ahead, and the shock is strong. At $R = \qty{37}{m}$, 1 ms after the start, @eq:ssm-jump gives $p_2 = 2200\,p_0$. At 25 ms the front is at 134 m, and $p_2 = 46\,p_0$. At 0.1 s it is down to $9\,p_0$, as @ex:ssm-fireball-later found.
+with the pressure $p_0$. For the 16.6 kt of Trinity, $E = \qty{6.9e13}{J}$, and $R_0$ is 890 m. While $R$ is much smaller than $R_0$, the air inside the front holds far more energy per volume than the air ahead. The shock is then strong. At $R = \qty{37}{m}$, 1 ms after the start, @eq:ssm-jump gives $p_2 = 2200\,p_0$. At 25 ms the front is at 134 m, and $p_2 = 46\,p_0$. At 0.1 s it is down to $9\,p_0$, as @ex:ssm-fireball-later found.
 
 Far out, the front is a weak pressure wave, and a weak pressure wave moves at the speed of sound, 343 m/s at 20 °C. Then $R$ grows by about 343 m in each second, and the shape of the wave no longer scales with $R$. By @eq:ssm-blast, $U = \frac{2}{5} R/t$ falls to the speed of sound at 0.53 s and 450 m, about half of $R_0$. The real front passes from one law to the other over this range of times.
 
@@ -25,14 +25,14 @@ $$ \frac{t}{\tau_\text{J}} = -x - \ln(1 - x) , $$ {#eq:ssm-rise-full}
 with $h_\text{J}$ from @eq:ssm-jurin and $\tau_\text{J}$ from @eq:ssm-tau-jurin. For small $x$, the right side is $x^{2}/2$ to the lowest order, and @eq:ssm-washburn comes back. Near $x = 1$, the logarithm grows without a limit, and the column comes close to $h_\text{J}$ but never passes it.
 
 ::: figure fig:ssm-wick-stop {fig=f1-10-wick-stop width=0.8 interactive=ssm-wick-front}
-The height of the wet front in a strip of paper towel against the time, from @eq:ssm-rise-full with $h_\text{J} = \qty{12}{cm}$ and $\tau_\text{J} = \qty{1150}{s}$, values chosen to look like a paper towel. Dashed: the law of Lucas and Washburn. Dotted: $h_\text{J}$.
+The height of the wet front in a strip of paper towel against the time, from @eq:ssm-rise-full. The values $h_\text{J} = \qty{12}{cm}$ and $\tau_\text{J} = \qty{1150}{s}$ are chosen to look like a paper towel. Dashed: the law of Lucas and Washburn. Dotted: $h_\text{J}$.
 :::
 
 @fig:ssm-wick-stop uses values that look like a paper towel. The front reaches 1.2 cm in 6 s and 3 cm in 43 s, close to the root law. At 6 cm, half of $h_\text{J}$, it is 1.2 times below the root law, and at 9 cm it is 1.5 times below. A real strip also loses water by evaporation from its sides, so it can stop below $h_\text{J}$. At the other end, the first millimetres take less than a second. There the mass of the water and the shape of the meniscus still matter, and the root law needs a few seconds to set in.
 
 ## A window of time
 
-The three cases have the same form. The self-similar solution is good when the time is long next to every time of the start, and short next to every time of the walls:
+The three cases have the same form. The solution holds while $t$ is long next to each time of the start and short next to each time of the walls:
 $$ t_\text{start} \ll t \ll t_\text{wall} . $$ {#eq:ssm-window}
 In this window the problem has forgotten how it started, and it has not yet felt where it ends. Barenblatt calls such a solution an **intermediate asymptotic** [@barenblatt2003]. For the sugar, $t_\text{start}$ is the time to dissolve, and $t_\text{wall}$ is $H^{2}/D$. For the blast, they are the times for the front to reach about 10 m and about 400 m. For the tube, they are the time of the meniscus and $\tau_\text{J}$.
 
@@ -40,7 +40,7 @@ The window also tells you how to test a law of growth. On a log-log plot the dat
 
 ## Exponents that the dimensions do not give
 
-In the ink, the blast and the tube, the list of quantities fixed the exponent. Some problems are not like this. A shock that runs inward, into a point, is one of them. Think of a spherical shell of gas pushed inward by a push that has stopped. The front closes on the centre and gets faster and stronger as it goes. Guderley solved this problem in 1942 [@guderley1942]. Near the centre, the radius falls as
+In the ink, the blast and the tube, the list of quantities fixed the exponent. Some problems are not like this. A shock that runs inward, into a point, is one of them. Think of a spherical shell of gas that a short push has sent inward. The front closes on the centre and gets faster and stronger as it goes. Guderley solved this problem in 1942 [@guderley1942]. Near the centre, the radius falls as
 $$ R \propto (t_\text{c} - t)^{\beta} , $$ {#eq:ssm-guderley}
 where $t_\text{c}$ is the time when the front reaches the centre. For $\gamma = 1.4$, $\beta = 0.717$.
 
