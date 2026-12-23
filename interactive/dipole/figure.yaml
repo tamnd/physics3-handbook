@@ -1,0 +1,38 @@
+# F4, chapter 4, fig:dlt-dipole. A pair of Gaussian charges of the width 0.05 with the fixed moment p = qd = 1, for a
+# separation d that the reader sets, against the limit -p delta_eps'; and the energy of the pair in the potential
+# V0 sin(x/a) as a fraction of p V0/a, sin(u/2)/(u/2) with u = d/a. Computed from a formula, not simulated. At the
+# start, d = 0.2, the dot is the pair of ex:dlt-dipole, at 0.998334 of the point-dipole value.
+inputs:
+  - key: d
+    label:
+      en: "Separation of the charges, <var>d</var>/<var>a</var>"
+      vi: "Khoảng cách hai điện tích, <var>d</var>/<var>a</var>"
+    min: 0.05
+    max: 1
+    step: 0.01
+    start: 0.2
+readout:
+  - key: peak
+    label:
+      en: "peak of the pair"
+      vi: "đỉnh của cặp"
+    unit: ""
+    digits: 1
+  - key: frac
+    label: "<var>Ua</var>/(<var>pV</var><sub>0</sub>)"
+    unit: ""
+    digits: 6
+say:
+  apart:
+    en: "Computed from a formula. At d/a = {d} the two spikes stand apart, with the peak {peak} against 96.8 for the limit, and the energy is {frac} of the point-dipole value."
+    vi: "Tính từ công thức. Ở d/a = {d} hai gai còn tách nhau, đỉnh {peak} so với 96,8 của giới hạn, và năng lượng bằng {frac} lần giá trị của lưỡng cực điểm."
+  close:
+    en: "Computed from a formula. At d/a = {d} the pair has closed on the shape of −p δ′, with the peak {peak}, and the energy is {frac} of the point-dipole value."
+    vi: "Tính từ công thức. Ở d/a = {d} cặp điện tích đã gần trùng hình −p δ′, đỉnh {peak}, và năng lượng bằng {frac} lần giá trị của lưỡng cực điểm."
+checks:
+  - in: {d: 0.2}
+    out: {frac: 0.9983341664682815, peak: 39.88084501756678, say: apart}
+  - in: {d: 0.05}
+    out: {frac: 0.9998958365884932, peak: 89.17618576277263, say: close}
+  - in: {d: 1}
+    out: {frac: 0.958851077208406, peak: 7.978845608028654, say: apart}

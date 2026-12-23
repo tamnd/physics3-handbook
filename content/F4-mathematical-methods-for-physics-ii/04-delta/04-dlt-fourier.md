@@ -24,8 +24,8 @@ which is $J$ at $\omega = 0$ and first zero at $\omega\tau = 3\pi$, the frequenc
 *Check.* The lead tap is ten times shorter, so every frequency scales by ten, as the scaling rule @eq:ftr-scaling says. The rubber end gives the note of the glass less than half the push of the lead. A soft tap sounds dull because it starts the high notes weakly (@fig:dlt-click).
 :::
 
-::: figure fig:dlt-click {fig=f4-04-click width=1}
-The flat spectrum of a narrow pulse. (a) Taps of the impulse \qty{0.010}{N s} shaped as half a sine, \qty{1.0}{ms}, \qty{0.30}{ms} and \qty{0.10}{ms} long, with the peaks \qty{15.7}{N}, \qty{52.4}{N} and \qty{157}{N}. (b) The size of their spectra $|\tilde{F}|$ in \unit{mN s} against the frequency up to \qty{5}{kHz}. The shorter the tap, the farther the spectrum stays flat at \qty{10}{mN s}. The dashed line marks \qty{880}{Hz}, where the three give $0.443$, $0.936$ and $0.993$ of $J$.
+::: figure fig:dlt-click {fig=f4-04-click width=1 interactive=click}
+The flat spectrum of a narrow pulse. (a) Taps of the impulse \qty{0.010}{N s} shaped as half a sine, \qty{1.0}{ms}, \qty{0.30}{ms} and \qty{0.10}{ms} long, with the peaks \qty{15.7}{N}, \qty{52.4}{N} and \qty{157}{N}. (b) The size of their spectra $|\tilde{F}|$ in \unit{mN s} against the frequency up to \qty{5}{kHz}. The shorter the tap, the farther the spectrum stays flat at \qty{10}{mN s}. The dashed line marks \qty{880}{Hz}, where the three give $0.443$, $0.936$ and $0.993$ of $J$. In the moving figure, the slider sets the length of the tap.
 :::
 
 ## A flat spectrum gives a delta

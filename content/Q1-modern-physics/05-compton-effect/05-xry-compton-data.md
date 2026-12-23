@@ -6,7 +6,7 @@ A formula with no free constant is easy to test and easy to break. @eq:xry-compt
 
 ## Compton's spectra
 
-Compton had to measure a weak ray with a spectrometer of high resolution, and each of these needs the other to give way. He solved it with a tube of his own design.
+Compton had to measure a weak ray with a spectrometer of high resolution. A finer resolution means narrower slits, and narrower slits let through even less of a ray that was already weak. He solved it with a tube of his own design.
 
 ::: experiment xp:xry-compton1923 (The spectrum of scattered X-rays, 1923)
 Arthur Compton put the water-cooled molybdenum target of a narrow tube about $\qty{2}{cm}$ from a block of graphite [@compton1923]. At $\qty{1.5}{kW}$ the rays on the graphite were 125 times as intense as with a standard Coolidge tube. The scattered rays passed two slits about $\qty{18}{cm}$ apart and $\qty{0.01}{cm}$ wide. A calcite crystal reflected them in the first order into an ionization chamber. His Fig. 4 shows the K-alpha line of the tube and the rays scattered at $45°$, $90°$ and $135°$. Even with this tube the scattered rays were about $25\,000$ times weaker than the primary beam. Compton drew a line P through the primary peak and a line T where his formula puts the shifted peak. Within less than 1 minute of arc, or about $\qty{0.1}{pm}$, the unshifted peaks fall on P and the shifted peaks on T. The extract of the figure is the data set `data/Q1/compton1923`.

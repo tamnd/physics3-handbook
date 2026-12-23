@@ -1,0 +1,66 @@
+# F1, chapter 2, fig:oom-lab-setup. The pinhole camera of lab:oom-pinhole-sun, as panel (a) of
+# figs/F1/f1-02-lab-setup.py, with a graph of the diameter d of the image against the distance L from the pinhole to
+# the card. The reader sets L and the diameter p of the hole. A point hole gives d/L = theta = 9.30 mm/m, the angle of
+# the Sun (eq:oom-pinhole); a hole of diameter p adds the same p at each distance (sec The analysis), so a single
+# ratio d/L is too large, and more so at small L. At the start values, L = 1 m and p = 1 mm, panel (a) is the still
+# picture.
+inputs:
+  - key: L
+    label:
+      en: "Distance from the pinhole to the card, <var>L</var> (m)"
+      vi: "Khoảng cách từ lỗ kim đến tấm bìa, <var>L</var> (m)"
+    min: 0.25
+    max: 2.5
+    step: 0.05
+    start: 1
+  - key: p
+    label:
+      en: "Diameter of the hole, <var>p</var> (mm)"
+      vi: "Đường kính của lỗ, <var>p</var> (mm)"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: d
+    label:
+      en: "diameter of the image, <var>d</var> = θ<var>L</var> + <var>p</var>"
+      vi: "đường kính của ảnh, <var>d</var> = θ<var>L</var> + <var>p</var>"
+    unit: "mm"
+    digits: 1
+  - key: ratio
+    label:
+      en: "ratio <var>d</var>/<var>L</var>"
+      vi: "tỉ số <var>d</var>/<var>L</var>"
+    unit: "mm/m"
+    digits: 2
+  - key: D
+    label:
+      en: "diameter of the Sun from the ratio, in 10<sup>9</sup> m"
+      vi: "đường kính của Mặt Trời theo tỉ số, tính bằng 10<sup>9</sup> m"
+    unit: ""
+    digits: 2
+  - key: err
+    label:
+      en: "error of the ratio"
+      vi: "sai số của tỉ số"
+    unit: "%"
+    digits: 1
+say:
+  exact:
+    en: "With a point hole, d/L is the angle of the Sun at every distance."
+    vi: "Với một lỗ điểm, d/L là góc của Mặt Trời ở mọi khoảng cách."
+  hole:
+    en: "The hole adds the same width at every distance, so d/L is {err} % too large here. A larger L, or a line fitted to several distances, removes this error."
+    vi: "Lỗ cộng thêm cùng một bề rộng ở mọi khoảng cách, nên ở đây d/L lớn quá {err} %. Một L lớn hơn, hay một đường thẳng khớp với nhiều khoảng cách, bỏ được sai số này."
+checks:
+  # The start values: a hole of 1 mm, the intercept of the fit of sec The analysis, adds 1 mm to the 9.30 mm of a
+  # point hole at 1 m
+  - in: {}
+    out: {d: 10.3, ratio: 10.3, D: 1.54088, err: 10.752688172043001, say: hole}
+  # A point hole: d/L = theta = 9.30 mm/m (eq:oom-pinhole), and D = theta r = 1.39 x 10^9 m
+  - in: {p: 0}
+    out: {d: 9.3, ratio: 9.3, D: 1.3912800000000003, err: 0, say: exact}
+  # Twice the distance halves the error of the hole
+  - in: {L: 2, p: 1}
+    out: {d: 19.6, ratio: 9.8, err: 5.376344086021501, say: hole}

@@ -1,0 +1,87 @@
+# T1, chapter 5, fig:htr-contact. Two thick bodies touch. The contact temperature is the mean of their temperatures
+# weighted with the effusivity b = sqrt(k rho c) (eq:htr-contact). The materials have the values of figs/T1/_t1_05.py:
+# 1 skin (b = 1180), 2 foam (42), 3 cork (92), 4 oak (470), 5 concrete (1683), 6 stainless steel (7493),
+# 7 aluminium (24047) and 8 copper (37137), in J/(m² K s^0.5). The start values, skin at 33 °C on steel at 20 °C, are
+# those of ex:htr-spoons and of the panel (a) of figs/T1/t1-05-contact.py: 21.8 °C. The curves are the exact solution
+# for two thick bodies after 0.1, 1 and 3 s.
+inputs:
+  - key: m1
+    label:
+      en: "Material on the left (1 to 8)"
+      vi: "Vật liệu bên trái (1 đến 8)"
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: T1
+    label:
+      en: "Its temperature, <var>T</var><sub>1</sub> (°C)"
+      vi: "Nhiệt độ của nó, <var>T</var><sub>1</sub> (°C)"
+    min: -20
+    max: 100
+    step: 1
+    start: 33
+  - key: m2
+    label:
+      en: "Material on the right (1 to 8)"
+      vi: "Vật liệu bên phải (1 đến 8)"
+    min: 1
+    max: 8
+    step: 1
+    start: 6
+  - key: T2
+    label:
+      en: "Its temperature, <var>T</var><sub>2</sub> (°C)"
+      vi: "Nhiệt độ của nó, <var>T</var><sub>2</sub> (°C)"
+    min: -20
+    max: 100
+    step: 1
+    start: 20
+readout:
+  - key: tc
+    label:
+      en: "Contact temperature, <var>T</var><sub>c</sub>"
+      vi: "Nhiệt độ tiếp xúc, <var>T</var><sub>c</sub>"
+    unit: "°C"
+    digits: 1
+  - key: b1
+    label:
+      en: "Effusivity on the left"
+      vi: "Hệ số thâm nhập nhiệt bên trái"
+    unit: "J/(m²·K·√s)"
+    digits: 0
+  - key: b2
+    label:
+      en: "Effusivity on the right"
+      vi: "Hệ số thâm nhập nhiệt bên phải"
+    unit: "J/(m²·K·√s)"
+    digits: 0
+say:
+  left:
+    en: "The body on the left has the larger effusivity, so the surface of contact stays nearer to its temperature, at {tc} °C."
+    vi: "Vật bên trái có hệ số thâm nhập nhiệt lớn hơn, nên mặt tiếp xúc ở gần nhiệt độ của nó hơn, tại {tc} °C."
+  right:
+    en: "The body on the right has the larger effusivity, so it pulls the surface of contact nearer to its own temperature, to {tc} °C."
+    vi: "Vật bên phải có hệ số thâm nhập nhiệt lớn hơn, nên nó kéo mặt tiếp xúc về gần nhiệt độ của mình hơn, tới {tc} °C."
+  same:
+    en: "Both bodies are of the same material, so the contact is halfway between the two temperatures, at {tc} °C."
+    vi: "Hai vật làm từ cùng một vật liệu, nên mặt tiếp xúc ở đúng giữa hai nhiệt độ, tại {tc} °C."
+  level:
+    en: "Both bodies have the same temperature. No heat flows, so to a finger of this temperature every material feels the same."
+    vi: "Hai vật có cùng nhiệt độ. Không có dòng nhiệt, nên với ngón tay ở nhiệt độ này, vật liệu nào cũng cho cảm giác như nhau."
+checks:
+  # skin on steel and skin on oak, as in ex:htr-spoons
+  - in: {}
+    out: {tc: 21.768138920156932, b1: 1179.5885002830437, b2: 7493.174894529021, say: right}
+  - in: {m2: 4}
+    out: {tc: 29.295624852287744, b2: 470.07472810181997, say: left}
+  # the oak bench of a sauna, exr:htr-sauna
+  - in: {m2: 4, T2: 90}
+    out: {tc: 49.242260263046056, say: left}
+  # two blocks of the same steel, chk:htr-contact
+  - in: {m1: 6, T1: 80, m2: 6}
+    out: {tc: 50, say: same}
+  - in: {m2: 8}
+    out: {tc: 20.40021418232526, say: right}
+  - in: {T2: 33}
+    out: {tc: 33, say: level}

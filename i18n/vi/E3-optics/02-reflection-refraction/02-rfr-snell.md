@@ -1,7 +1,7 @@
 ---
 title: Định luật Snell
 source: content/E3-optics/02-reflection-refraction/02-rfr-snell.md
-source_hash: "9dbd3815"
+source_hash: "166dc201"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $$ \sin\theta_1 = \frac{v_1 t}{AD} , \qquad \sin\theta_2 = \frac{v_2 t}{AD} , \q
 Với $v = c/n$, đây chính là định luật Snell. Vậy tia sáng bị bẻ cong vì sóng chậm hơn ở một phía của mặt phân cách. Chiết suất quy định tốc độ trong Chương 1 cũng quy định sự bẻ cong.
 
 ::: figure fig:rfr-huygens {fig=e3-02-huygens width=0.85 interactive=rfr-snell}
-Cách dựng của Huygens tại mặt phân cách từ không khí vào nước. Đầu $B$ của mặt sóng $AB$ đi quãng $BD$ tới mặt phân cách. Trong cùng thời gian, sóng con từ $A$ lớn tới bán kính $AE = BD/n$. Mặt sóng mới $DE$ tiếp xúc với sóng con, và các tia (mũi tên) vuông góc với các mặt sóng. Góc $\theta_1$ giữa mặt sóng và mặt phân cách bằng góc giữa tia và pháp tuyến. Trong hình động, hãy kéo tia tới. Các mặt sóng và tia khúc xạ chạy theo. Khi tia tới từ phía nước ở góc giới hạn phản xạ toàn phần, tia khúc xạ đi sát mặt nước.
+Cách dựng của Huygens tại mặt phân cách từ không khí vào nước. Đầu $B$ của mặt sóng $AB$ đi quãng $BD$ tới mặt phân cách. Trong cùng thời gian, sóng con từ $A$ lớn tới bán kính $AE = BD/n$. Mặt sóng mới $DE$ tiếp xúc với sóng con, và các tia (mũi tên) vuông góc với các mặt sóng. Góc $\theta_1$ giữa mặt sóng và mặt phân cách bằng góc giữa tia và pháp tuyến. Trong hình động, hãy đổi góc của tia tới. Các mặt sóng và tia khúc xạ chạy theo. Khi tia tới từ phía nước ở góc giới hạn phản xạ toàn phần, tia khúc xạ đi sát mặt nước.
 :::
 
 Hình này cũng cho biết bước sóng thay đổi thế nào. Trong vật liệu thứ hai, các đỉnh sóng cách nhau $\lambda/n$, như Chương 1 đã tìm ra (@eq:lit-lambda-n). Dọc mặt phân cách, các đỉnh sóng ở hai phía phải gặp nhau tại cùng các điểm. Vì vậy khoảng cách giữa các đỉnh dọc mặt phân cách như nhau ở cả hai phía:

@@ -161,3 +161,81 @@ def runs(levels: np.ndarray):
                 out.append((j, i, e, int(s)))
             i = e + 1
     return out
+
+
+# A1 chapter 7, sections 06 and 07 (part C) -----------------------------------------------------------------------
+# The HMI images of 8 May 2024 with the limb darkening and the magnetic field (data/A1/hmi-jsoc), the sunspot number
+# (data/A1/silso-sunspots), the areas of the spots by latitude (data/A1/sunspot-latitudes) and the spot 13664 on five
+# days (data/A1/sdo-hmi/extract/spots.csv). HMI: Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
+JSOC = os.path.join(ROOT, "data", "A1", "hmi-jsoc", "extract")
+SILSO = os.path.join(ROOT, "data", "A1", "silso-sunspots", "extract")
+LATS = os.path.join(ROOT, "data", "A1", "sunspot-latitudes", "extract")
+KM_PER_ARCSEC = R_SUN / 1e3 / 950.89      # km on the Sun per arcsecond at the centre of the disk on 2024-05-08, 731.6
+
+
+def hex_image(path: str, shape: tuple[int, int]) -> np.ndarray:
+    """A grey image written as rows of hex (row, first_col, hex), as an array of 0 to 255, row 0 at the top."""
+    img = np.zeros(shape, dtype=int)
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("#") or line.startswith("row"):
+                continue
+            j, i0, h = line.strip().split(",")
+            v = list(bytes.fromhex(h))
+            img[int(j), int(i0): int(i0) + len(v)] = v
+    return img
+
+
+def jsoc_info() -> dict:
+    """The one row of hmi-jsoc/extract/images.csv: the disk of the GIF and the boxes of the group 13664."""
+    return rows(os.path.join(JSOC, "images.csv"))[0]
+
+
+def magnetogram() -> np.ndarray:
+    """The line-of-sight field around 13664 in gauss, 96 rows (north at the top) of 160 pixels of 2.016 arcsec."""
+    return np.array([[r[f"c{j}"] for j in range(160)] for r in rows(os.path.join(JSOC, "m-spot.csv"))], dtype=float)
+
+
+def eddington(mu):
+    """The limb darkening of the Eddington approximation: I(mu)/I(1) = (2 + 3 mu)/5, mu the cosine of the angle
+    between the line of sight and the vertical (carroll2007)."""
+    return (2 + 3 * np.asarray(mu, float)) / 5
+
+
+def fill_levels(c, lev: np.ndarray, x0: float, y0: float, dx: float, dy: float, shades, over: float = 0.3):
+    """Draw an image of levels as runs of cells: the cell (j, i) has its top left corner at (x0 + i dx, y0 - j dy).
+    Each run is a filled box of the shade of its level, a little larger (over) to close the seams."""
+    for j, i, e, s in runs(lev):
+        y1 = y0 - j * dy
+        c.polygon([(x0 + i * dx, y1 - dy * (1 + over)), (x0 + (e + 1 + over) * dx, y1 - dy * (1 + over)),
+                   (x0 + (e + 1 + over) * dx, y1), (x0 + i * dx, y1)], fill=shades[s], color=None)
+
+
+def butterfly():
+    """The butterfly table: the mid years of the Carrington rotations, the 30 latitude bins of 2 degrees from -59 to
+    +59, and the areas (rotations x bins) in millionths of the hemisphere."""
+    rs = rows(os.path.join(LATS, "butterfly-cr.csv"))
+    lats = [k for k in rs[0] if k not in ("cr", "mid_year")]
+    area = np.array([[r[k] if r[k] != "" else 0.0 for k in lats] for r in rs], dtype=float)
+    return np.array([r["mid_year"] for r in rs]), np.array([float(k) for k in lats]), area
+
+
+# The spot 13664 on the five HMI images of section 07 (sdo-hmi/extract/spots.csv): the time in days from 2024-05-04
+# 00:00 UT, and x, y on the disk in radii, x to the west and y to the north. The lab reads the latitude and the
+# longitude from the central meridian by the simple formulas, with the tilt B0 of the axis taken as zero.
+YEAR_DAYS = 365.25
+
+
+def lab_spots() -> list[dict]:
+    out = []
+    for r in rows(os.path.join(SDO, "spots.csv")):
+        if r["spot"] != "main":
+            continue
+        d, t = str(r["time_utc"]).split("T")
+        hh, mm, _ = (float(v) for v in t.split(":"))
+        day = float(d.split("-")[2]) - 4 + (hh + mm / 60) / 24
+        lat = math.degrees(math.asin(r["y_R"]))
+        lon = math.degrees(math.asin(r["x_R"] / math.cos(math.radians(lat))))
+        out.append(dict(date=d, t=day, x=r["x_R"], y=r["y_R"], lat=lat, lon=lon, lon_exact=r["lon_cm_deg"],
+                        lat_exact=r["lat_deg"]))
+    return out

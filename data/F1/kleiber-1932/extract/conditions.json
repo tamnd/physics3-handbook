@@ -1,0 +1,14 @@
+{
+ "source": "Kleiber (1932), Hilgardia 6:315, Table 1, page 317",
+ "condition": "basal metabolism, as Kleiber took it from the study that each footnote of the table names",
+ "columns": {
+  "group": "the number of the group in Table 1",
+  "animal": "the animal of the group",
+  "class": "mammal or bird",
+  "mass_kg": "W, the average weight of the animals of the group, in kg",
+  "cal_per_day": "the heat production in Calories (kcal) per 24 hours per animal",
+  "cal_per_kg075_printed": "the heat production per kg^0.75 as Table 1 prints it, a check of the typing"
+ },
+ "kcal_J": 4184,
+ "rows": 13
+}

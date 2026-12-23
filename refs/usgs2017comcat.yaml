@@ -1,0 +1,11 @@
+key: usgs2017comcat
+type: web
+authors: [U.S. Geological Survey, Earthquake Hazards Program]
+title: Advanced National Seismic System (ANSS) Comprehensive Catalog of Earthquake Events and Products
+publisher: U.S. Geological Survey
+year: 2017
+doi: 10.5066/F7MS3QZH
+url: https://earthquake.usgs.gov/fdsnws/event/1/
+accessed: 2026-12-22
+open: true
+note: The catalogue of earthquakes of the world (ComCat), with time, place, depth and preferred magnitude, read through the FDSN event service. Its page of terms (https://earthquake.usgs.gov/data/comcat/data-eventterms.php) says that one unit of magnitude is about ten times the amplitude of the waves and about 32 times the energy, and that magnitudes of different types can differ by a unit for very large and very small events. A work of the U.S. government, public domain. The data set usgs-comcat of F1 Chapter 9.

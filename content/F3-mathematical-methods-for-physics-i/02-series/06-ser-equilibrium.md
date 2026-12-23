@@ -2,7 +2,7 @@
 title: Near equilibrium
 ---
 
-A marble in a bowl, a pendulum, two atoms in a molecule and a bridge in the wind all have a stable equilibrium, and all oscillate about it with a small push. Their forces are different, but near the equilibrium their motion is the same. The reason is the Taylor series of the potential energy.
+Give a marble in a bowl a small push, and it rolls to and fro about the bottom. A pendulum, two atoms in a molecule and a bridge in the wind do the same: each has a stable equilibrium and oscillates about it. The forces are different, but near the equilibrium the motion is the same. The reason is the Taylor series of the potential energy.
 
 ## The parabola at the bottom
 
@@ -36,7 +36,7 @@ The potential energy of a pendulum, $U/(mgL) = 1 - \cos\theta$ (solid), and the 
 
 A bead slides without friction in a round bowl of radius $R$. At the horizontal distance $x$ from the bottom, it is at the height $y = R - \sqrt{R^2 - x^2}$. With the binomial series and the small parameter $x/R$:
 $$ y = R\left(1 - \sqrt{1 - x^2/R^2}\right) \approx \frac{x^2}{2R} . $$
-The potential energy is $mgy \approx \tfrac12 (mg/R)\,x^2$, so $k = mg/R$, $\omega = \sqrt{g/R}$, and the period is $2\pi\sqrt{R/g}$: the period of a pendulum of length $R$. For a bowl with $R = \qty{0.10}{m}$, the period is \qty{0.63}{s}. A marble that rolls instead of sliding is slower, because part of its energy goes into its spin: for a solid ball the period is $2\pi\sqrt{7R/(5g)} = \qty{0.75}{s}$. A phone video at 240 frames per second can tell the two apart. Try it with a salad bowl.
+The potential energy is $mgy \approx \tfrac12 (mg/R)\,x^2$, so $k = mg/R$, $\omega = \sqrt{g/R}$, and the period is $2\pi\sqrt{R/g}$: the period of a pendulum of length $R$. For a bowl with $R = \qty{0.10}{m}$, the period is \qty{0.63}{s}. A marble that rolls instead of sliding is slower, because part of its energy goes into its spin. For a solid ball the period is $2\pi\sqrt{7R/(5g)} = \qty{0.75}{s}$. A phone video at 240 frames per second can tell the two apart. Try it with a salad bowl.
 
 ## Two argon atoms
 
@@ -53,7 +53,7 @@ Find the spring constant of the Lennard-Jones potential at its minimum, and the 
 
 *The frequency.* Two atoms move against each other, so the mass in @eq:ser-omega is the reduced mass, half the mass of one atom: $\mu = \qty{3.32e-26}{kg}$. Then $\omega = \sqrt{k/\mu} = \qty{5.0e12}{rad/s}$, which is the value of M1, Chapter 6. The period is about \qty{1.3}{ps}.
 
-*Check.* Is the vibration small enough for the parabola? The lowest energy that quantum mechanics allows is $\tfrac12\hbar\omega = \qty{2.6e-22}{J}$ above the bottom, 16 percent of the depth $U_0$. So even at rest the pair does not stay near the bottom of the well, and the harmonic frequency is good to tens of percent, not better. A stiff molecule as $\mathrm{N_2}$ sits far lower in its well.
+*Check.* Is the vibration small enough for the parabola? The lowest energy that quantum mechanics allows is $\tfrac12\hbar\omega = \qty{2.6e-22}{J}$ above the bottom, 16 percent of the depth $U_0$. So even at rest the pair does not stay near the bottom of the well. The harmonic frequency is good to tens of percent, not better. A stiff molecule as $\mathrm{N_2}$ sits far lower in its well.
 :::
 
 ::: figure fig:ser-lennard-jones {fig=f3-02-lennard-jones width=0.85}
@@ -62,7 +62,7 @@ The Lennard-Jones potential $U/U_0$ against $r/\sigma$ from 0.95 to 2.5 (solid),
 
 ## When the approximation fails
 
-The harmonic approximation needs two things. The term of third or fourth order must be small in the range of the motion, which limits the amplitude, as the pendulum shows. And $U''(x_0)$ must not be zero. If the bottom of the well is flat, as for $U = cx^4$, there is no parabola, and the period depends on the amplitude even for the smallest swings (@exr:ser-quartic-well). The approximation also needs a minimum. At a maximum $U''(x_0) < 0$, and @eq:ser-omega gives an imaginary $\omega$: the body moves away from the equilibrium at a rate that grows as $e^{\lvert\omega\rvert t}$, like a pencil on its point.
+The harmonic approximation needs two things. The term of third or fourth order must be small in the range of the motion, which limits the amplitude, as the pendulum shows. And $U''(x_0)$ must not be zero. If the bottom of the well is flat, as for $U = cx^4$, there is no parabola. Then the period depends on the amplitude even for the smallest swings (@exr:ser-quartic-well). The approximation also needs a minimum. At a maximum $U''(x_0) < 0$, and @eq:ser-omega gives an imaginary $\omega$. The body moves away from the equilibrium at a rate that grows as $e^{\lvert\omega\rvert t}$, like a pencil on its point.
 
 ::: check chk:ser-equilibrium
 1. A mass $m$ moves in the potential $U(x) = -U_0/(1 + x^2/a^2)$, with $U_0 > 0$. Find the frequency of small oscillations about $x = 0$.

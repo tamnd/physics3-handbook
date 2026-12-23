@@ -1,42 +1,42 @@
 ---
 title: Ánh sáng của vật nóng
 source: content/A1-astronomy/05-spectra/02-spc-blackbody.md
-source_hash: "18e39476"
+source_hash: "66b4ab52"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Màu của một ngôi sao cho ta biết điều gì? Mâm bếp điện, dây tóc bóng đèn, Mặt Trời và các ngôi sao đều phát sáng vì cùng một lí do: chúng nóng. Màu của ánh sáng cho biết chúng nóng đến đâu. Vậy ta đọc được nhiệt độ của vật nóng từ phổ của nó, trước hết từ đỉnh phổ, rồi từ tổng công suất. Cuối mục là nhiệt độ bề mặt Mặt Trời.
+Mâm bếp điện, dây tóc bóng đèn, Mặt Trời và các ngôi sao đều phát sáng vì cùng một lí do: chúng nóng. Màu của ánh sáng cho biết chúng nóng đến đâu, nên ta đọc được nhiệt độ của vật nóng từ phổ của nó. Ta đọc nó trước hết từ đỉnh phổ, rồi từ tổng công suất, và cuối mục là nhiệt độ bề mặt Mặt Trời.
 
 ## Màu của bếp điện và của một ngôi sao
 
 Hãy bật bếp điện trong căn bếp tối. Lúc đầu mâm bếp chưa phát ra ánh sáng nào mà mắt thấy được, nhưng tay bạn đã cảm thấy hơi ấm của nó dù chưa chạm vào: nó phát ra ánh sáng hồng ngoại. Ở khoảng $\qty{800}{K}$, mâm bếp đỏ sẫm lên, còn dây tóc bóng đèn ở $\qty{2800}{K}$ thì sáng trắng vàng. Vật nóng hơn sáng trắng, còn vật nóng hơn nữa thì sáng trắng xanh.
 
-Các ngôi sao cũng trải đủ dải màu ấy. Trong chòm Lạp Hộ, Betelgeuse đỏ cam còn Rigel trắng xanh. Chương 4 đã đo sự khác biệt này bằng chỉ số màu: Betelgeuse có $B - V = 1{,}85$ và Rigel có $B - V = -0{,}03$ [@hoffleit1991]. Vậy Betelgeuse, giống như mâm bếp đỏ sẫm, là sao lạnh hơn. @fig:spc-colour-temperature cho thấy màu của vật phát sáng theo nhiệt độ. Màu của vật nóng đi theo chiều ngược với dấu trên vòi nước, nơi đỏ là nóng và xanh là lạnh, @sec:spc-misconceptions.
+Các ngôi sao cũng trải đủ dải màu ấy: trong chòm Lạp Hộ, Betelgeuse đỏ cam còn Rigel trắng xanh. Chương 4 đã đo sự khác biệt này bằng chỉ số màu: Betelgeuse có $B - V = 1{,}85$ và Rigel có $B - V = -0{,}03$ [@hoffleit1991]. Vậy Betelgeuse, giống như mâm bếp đỏ sẫm, là sao lạnh hơn. @fig:spc-colour-temperature cho thấy màu của vật phát sáng theo nhiệt độ. Màu của vật nóng đi theo chiều ngược với dấu trên vòi nước, nơi đỏ là nóng và xanh là lạnh, @sec:spc-misconceptions.
 
 ::: figure fig:spc-colour-temperature {fig=a1-05-colour-temperature width=1}
 Màu ánh sáng của một vật đen theo nhiệt độ của nó, từ 1000 K đến 12 000 K. Các màu được tính từ định luật Planck và các hàm phối màu của mắt (CIE 1931), với độ sáng được đặt bằng nhau dọc theo dải. Các dấu chỉ dây tóc bóng đèn (2800 K), Betelgeuse (3650 K), Mặt Trời (5772 K) và Rigel (12 000 K). Màu in ra gần với màu thật, nhưng không chính xác.
 :::
 
-Hãy nhìn qua cách tử vào dây tóc bóng đèn, hoặc vào ánh nắng trên tờ giấy trắng. Các màu trải liền từ tím đến đỏ, không đứt quãng chỗ nào. Không bao giờ được nhìn vào chính Mặt Trời, kể cả qua cách tử. Phổ có ánh sáng ở mọi bước sóng trên một dải rộng, không đứt quãng và không có vạch sắc nét, gọi là **quang phổ liên tục**. Chất rắn nóng, chất lỏng nóng và chất khí đặc nóng cho quang phổ liên tục. Chất khí loãng thì cho các vạch, chủ đề của @sec:spc-lines.
+Hãy nhìn qua cách tử vào dây tóc bóng đèn, hoặc vào ánh nắng trên tờ giấy trắng. Các màu trải liền từ tím đến đỏ, không đứt quãng chỗ nào. Không bao giờ được nhìn vào chính Mặt Trời, kể cả qua cách tử. Phổ có ánh sáng ở mọi bước sóng trên một dải rộng, không đứt quãng và không có vạch sắc nét, gọi là **quang phổ liên tục**. Chất rắn nóng, chất lỏng nóng và chất khí đặc nóng cho quang phổ liên tục, còn chất khí loãng thì cho các vạch, chủ đề của @sec:spc-lines.
 
 ## Vật đen
 
 Muốn đọc nhiệt độ từ ánh sáng phát ra, ta cần một vật mà ánh sáng của nó không tùy vào chất làm nên nó. Bề mặt hấp thụ toàn bộ ánh sáng chiếu tới, ở mọi bước sóng, là một [[blackbody>]]. Không bề mặt thật nào làm được như vậy, nhưng muội than thì gần được, và lỗ nhỏ trên thành một lò nóng kín còn gần hơn nữa. Ánh sáng lọt vào lỗ phản xạ qua lại bên trong và bị hấp thụ trước khi tìm được đường ra. Tập Q1 cho thấy vì sao vật như vậy đặc biệt. Ánh sáng nó phát ra chỉ phụ thuộc vào nhiệt độ, không phụ thuộc vào gì khác: không vào chất liệu, hình dạng hay kích thước.
 
-Vật đen chỉ đen khi còn lạnh. Nung nóng lên thì nó phát sáng, và ở $\qty{6000}{K}$ nó trắng chói. Điều này liên quan gì đến các ngôi sao? Bề mặt ngôi sao là chất khí đặc và nóng, hấp thụ gần như toàn bộ ánh sáng chiếu tới. Vì thế phổ của nó gần với phổ của vật đen.
+Vật đen chỉ đen khi còn lạnh. Nung nóng lên thì nó phát sáng, và ở $\qty{6000}{K}$ nó trắng chói. Điều này quan trọng với các ngôi sao, vì bề mặt ngôi sao là chất khí đặc và nóng, hấp thụ gần như toàn bộ ánh sáng chiếu tới. Vì thế phổ của ngôi sao gần với phổ của vật đen.
 
-Phổ của vật đen trông như thế nào? Max Planck tìm ra nó năm 1900 [@planck1901]. Tập Q1 rút ra phổ này từ ý tưởng lượng tử, [[planck-law>]], còn ở đây ta phát biểu và dùng nó. Xét một vật đen ở nhiệt độ $T$. Công suất mà nó phát ra trên một đơn vị diện tích bề mặt, trên một đơn vị bước sóng và trên một đơn vị góc khối là độ chói phổ
+Muốn dùng điều này, ta cần phổ của vật đen, mà Max Planck tìm ra năm 1900 [@planck1901]. Tập Q1 rút ra phổ này từ ý tưởng lượng tử, [[planck-law>]], còn ở đây ta phát biểu và dùng nó. Xét một vật đen ở nhiệt độ $T$. Công suất mà nó phát ra trên một đơn vị diện tích bề mặt, trên một đơn vị bước sóng và trên một đơn vị góc khối là độ chói phổ
 $$ B_\lambda(T) = \frac{2 h c^2}{\lambda^5} \, \frac{1}{e^{hc/(\lambda k_\mathrm{B} T)} - 1} , $$ {#eq:spc-planck}
-với hằng số Planck $h = \const{h}$, tốc độ ánh sáng $c$ và hằng số Boltzmann $k_\mathrm{B} = \const{k_B}$. Một mặt phẳng phát ra $\pi B_\lambda$ trên một đơn vị diện tích và trên một đơn vị bước sóng vào nửa không gian phía trước nó. Đây là đại lượng của các đường cong dưới đây.
+với hằng số Planck $h = \const{h}$, tốc độ ánh sáng $c$ và hằng số Boltzmann $k_\mathrm{B} = \const{k_B}$. Một mặt phẳng phát ra $\pi B_\lambda$ trên một đơn vị diện tích và trên một đơn vị bước sóng vào nửa không gian phía trước nó, và đó là đại lượng vẽ trên các đường cong dưới đây.
 
-@fig:spc-planck-linear cho thấy các đường cong ở ba nhiệt độ. Mỗi đường tăng dốc từ gần như bằng không ở bước sóng ngắn, đạt đỉnh rồi giảm chậm vào vùng hồng ngoại. Khi vật nóng lên, có hai điều xảy ra: nó phát ra nhiều hơn ở mọi bước sóng, và đỉnh dịch về phía bước sóng ngắn hơn. Mức tăng rất nhanh. Ở đỉnh, vật ở $\qty{10000}{K}$ phát ra gấp $(10000/3000)^5 = 412$ lần vật ở $\qty{3000}{K}$ tại đỉnh của chính nó.
+@fig:spc-planck-linear cho thấy các đường cong ở ba nhiệt độ. Mỗi đường tăng dốc từ gần như bằng không ở bước sóng ngắn, đạt đỉnh rồi giảm chậm vào vùng hồng ngoại. Khi vật nóng lên, có hai điều xảy ra: nó phát ra nhiều hơn ở mọi bước sóng, và đỉnh dịch về phía bước sóng ngắn hơn. Mức tăng rất nhanh: ở đỉnh, vật ở $\qty{10000}{K}$ phát ra gấp $(10000/3000)^5 = 412$ lần vật ở $\qty{3000}{K}$ tại đỉnh của chính nó.
 
 ::: figure fig:spc-planck-linear {fig=a1-05-planck-linear width=1 interactive=spc-planck}
 Công suất mà một mét vuông của vật đen phát ra trên mỗi nanômét bước sóng, $\pi B_\lambda$, ở 3000 K, 5800 K và 10 000 K, theo @eq:spc-planck, trên các trục tuyến tính. Vùng nhìn thấy được vẽ thành một dải màu dọc theo trục bước sóng. Các chấm đánh dấu các đỉnh, ở 966 nm, 500 nm và 290 nm. Đỉnh của đường 10 000 K cao gấp 412 lần đỉnh của đường 3000 K, và ở thang này đường 3000 K chỉ là một nét mảnh sát trục.
 :::
 
-Vì thế trên các trục tuyến tính, đường cong lạnh biến mất. Thang logarit trên cả hai trục cho thấy cả ba đường cùng lúc, @fig:spc-planck-log. Ở đó ba đường có cùng hình dạng, dịch sang trái và lên trên khi $T$ tăng, và không bao giờ cắt nhau. Về phía bước sóng dài, mỗi đường giảm theo $1/\lambda^4$, tức là một đường thẳng có hệ số góc $-4$.
+Trên các trục tuyến tính, đường cong lạnh biến mất, nhưng thang logarit trên cả hai trục cho thấy cả ba đường cùng lúc, @fig:spc-planck-log. Ở đó ba đường có cùng hình dạng, dịch sang trái và lên trên khi $T$ tăng, và không bao giờ cắt nhau. Về phía bước sóng dài, mỗi đường giảm theo $1/\lambda^4$, tức là một đường thẳng có hệ số góc $-4$.
 
 ::: figure fig:spc-planck-log {fig=a1-05-planck-log width=1}
 Ba đường cong như ở @fig:spc-planck-linear, $\pi B_\lambda$ ở 3000 K, 5800 K và 10 000 K, trên thang logarit của cả bước sóng, từ 100 nm đến 100 µm, và công suất. Ba đường có cùng hình dạng, dịch về phía bước sóng ngắn hơn và lên trên khi nhiệt độ tăng, và chúng không bao giờ cắt nhau. Các chấm đánh dấu các đỉnh. Vùng ánh sáng nhìn thấy được tô bóng.
@@ -46,7 +46,7 @@ Vậy vì sao vật lạnh trông màu cam còn vật nóng lại ngả xanh? M�
 
 ## Định luật Wien
 
-Nhiệt độ càng cao, đỉnh càng dịch về phía bước sóng ngắn. Có quy tắc nào cho biết nó dịch bao xa không? Năm 1893 Wilhelm Wien tìm ra một quy tắc: tích của bước sóng tại đỉnh với nhiệt độ là như nhau với mọi vật đen [@wien1893]. Định luật Planck cho giá trị của tích này.
+Muốn đọc nhiệt độ từ đỉnh phổ, ta cần biết đỉnh dịch bao xa khi nhiệt độ tăng. Năm 1893 Wilhelm Wien tìm ra quy tắc: tích của bước sóng tại đỉnh với nhiệt độ là như nhau với mọi vật đen [@wien1893]. Định luật Planck cho giá trị của tích này.
 
 ::: derivation der:spc-wien (Đỉnh của đường cong Planck)
 Đặt $x = hc/(\lambda k_\mathrm{B} T)$. Khi đó $1/\lambda^5 = (k_\mathrm{B} T x / hc)^5$, và @eq:spc-planck trở thành
@@ -81,9 +81,9 @@ và với Rigel $T = \const{b}/\qty{0.24e-6}{m} = \qty{1.2e4}{K}$. Việc khớp
 
 ## Định luật Stefan-Boltzmann
 
-Định luật Wien chỉ dùng vị trí của đỉnh, nhưng cả đường cong còn cho biết nhiều hơn. Diện tích dưới đường cong $\pi B_\lambda$ là tổng công suất mà một mét vuông bề mặt phát ra, ở mọi bước sóng. Trong @fig:spc-planck-linear, diện tích này tăng nhanh theo nhiệt độ. Nhanh đến mức nào? Năm 1879, từ các phép đo trên vật nóng, Josef Stefan tìm ra rằng công suất tăng theo lũy thừa bậc bốn của nhiệt độ tuyệt đối [@stefan1879]. Ludwig Boltzmann rút ra định luật này từ nhiệt động lực học năm 1884 [@boltzmann1884]. Diện tích dưới đường cong Planck cho đúng định luật đó, kèm theo cả hằng số, [[stefan-boltzmann-law>]]:
+Định luật Wien chỉ dùng vị trí của đỉnh, nhưng cả đường cong còn cho biết nhiều hơn. Diện tích dưới đường cong $\pi B_\lambda$ là tổng công suất mà một mét vuông bề mặt phát ra, ở mọi bước sóng. Trong @fig:spc-planck-linear, diện tích này tăng nhanh theo nhiệt độ. Năm 1879, từ các phép đo trên vật nóng, Josef Stefan tìm ra rằng công suất tăng theo lũy thừa bậc bốn của nhiệt độ tuyệt đối [@stefan1879]. Ludwig Boltzmann rút ra định luật này từ nhiệt động lực học năm 1884 [@boltzmann1884]. Diện tích dưới đường cong Planck cho đúng định luật đó, kèm theo cả hằng số, [[stefan-boltzmann-law>]]:
 $$ M = \sigma T^4 , \qquad \sigma = \const{sigma} . $$ {#eq:spc-stefan}
-Ở đây $M$ là công suất mà một mét vuông bề mặt của một vật đen ở nhiệt độ $T$ phát ra. Định luật đúng cho một vật đen. Một bề mặt thật phát ra ít hơn, một phần của $\sigma T^4$ mà Tập Q1 gọi là hệ số phát xạ của nó. @exr:spc-stefan-program kiểm tra định luật bằng cách cộng diện tích dưới đường cong với một chương trình ngắn.
+Ở đây $M$ là công suất mà một mét vuông bề mặt của một vật đen ở nhiệt độ $T$ phát ra. Định luật đúng cho vật đen, còn bề mặt thật phát ra ít hơn, một phần của $\sigma T^4$ mà Tập Q1 gọi là hệ số phát xạ của nó. @exr:spc-stefan-program kiểm tra định luật bằng cách cộng diện tích dưới đường cong với một chương trình ngắn.
 
 Trên thang logarit, định luật là một đường thẳng có hệ số góc 4, @fig:spc-stefan. Nhiệt độ tăng gấp đôi thì công suất trên mỗi mét vuông tăng $2^4 = 16$ lần. Ngay cả vật ở nhiệt độ phòng, $\qty{300}{K}$, cũng phát ra $\qty{459}{W}$ từ mỗi mét vuông, toàn bộ trong vùng hồng ngoại. Ở đầu kia, mỗi mét vuông của Rigel phát ra gấp $(12000/3650)^4 = 117$ lần một mét vuông của Betelgeuse.
 
@@ -101,7 +101,7 @@ Mỗi mét vuông phát ra khoảng 63 megaoát. Bề mặt có diện tích $4\
 
 ## Nhiệt độ bề mặt Mặt Trời
 
-Mặt Trời có phải là vật đen không? Nó gần với vật đen, nhưng không hoàn toàn là vật đen. @fig:spc-sun-am0 đặt phổ đo được của ánh sáng Mặt Trời phía trên lớp không khí cạnh đường cong của một vật đen. Vật đen ấy ở $\qty{5772}{K}$, có kích thước bằng Mặt Trời và được nhìn từ $\qty{1}{au}$. Hai đường khớp nhau tốt trong vùng đỏ và vùng hồng ngoại. Nhưng trong vùng tử ngoại, Mặt Trời phát ra ít hơn, còn trong vùng lam thì nhiều hơn. Nhiều vạch tối cắt vào đường cong đo được, phần lớn ở vùng lam và tím, và @sec:spc-sun-lines sẽ đọc các vạch này.
+Mặt Trời gần với vật đen, nhưng không hoàn toàn là vật đen. @fig:spc-sun-am0 đặt phổ đo được của ánh sáng Mặt Trời phía trên lớp không khí cạnh đường cong của một vật đen. Vật đen ấy ở $\qty{5772}{K}$, có kích thước bằng Mặt Trời và được nhìn từ $\qty{1}{au}$. Hai đường khớp nhau tốt trong vùng đỏ và vùng hồng ngoại, nhưng trong vùng tử ngoại, Mặt Trời phát ra ít hơn, còn trong vùng lam thì nhiều hơn. Nhiều vạch tối cắt vào đường cong đo được, phần lớn ở vùng lam và tím, và @sec:spc-sun-lines sẽ đọc các vạch này.
 
 ::: figure fig:spc-sun-am0 {fig=a1-05-sun-am0 width=1}
 Phổ của ánh sáng Mặt Trời phía trên lớp không khí ở 1 au, trên mỗi micrômét bước sóng, từ 0,2 µm đến 2,5 µm, theo bảng chuẩn ASTM E-490 [@astm2000]. Đường nét đứt là phổ của một vật đen ở 5772 K có bán kính bằng Mặt Trời, ở cùng khoảng cách. Vùng nhìn thấy được vẽ thành một dải màu dọc theo trục bước sóng. Đường đo được lởm chởm với các vạch tối và có điểm cao nhất ở 0,4505 µm. Đỉnh của vật đen ở 0,502 µm.
@@ -109,7 +109,7 @@ Phổ của ánh sáng Mặt Trời phía trên lớp không khí ở 1 au, trê
 
 Vậy đỉnh phổ có cho ta nhiệt độ của Mặt Trời không? Điểm cao nhất của phổ đo được nằm ở $\qty{0.4505}{\mu m}$ [@astm2000]. Định luật Wien đổi nó thành $\const{b}/\qty{0.4505e-6}{m} = \qty{6432}{K}$, cao hơn nhiều so với $\qty{5772}{K}$. Đỉnh rơi đúng vào chỗ mà các vạch tối và các lớp ở những độ sâu khác nhau của Mặt Trời làm biến dạng đường cong nhiều nhất. Với một ngôi sao thật, đỉnh phổ chỉ là nhiệt kế thô.
 
-Tổng công suất là nhiệt kế tốt hơn. Phía trên lớp không khí, ánh sáng Mặt Trời mang $F = \qty{1361}{W/m^2}$ đến Trái Đất [@kopp2011], và từ đó Chương 4 đã tìm ra độ trưng của Mặt Trời (@eq:tel-luminosity). Chia độ trưng cho diện tích bề mặt Mặt Trời, ta được $M$. Khi đó @eq:spc-stefan cho $T = \qty{5772}{K}$, @exr:spc-sun-from-flux. Nhiệt độ của vật đen phát ra cùng công suất trên mỗi mét vuông như một ngôi sao là [[effective-temperature>]] của ngôi sao đó. Với Mặt Trời, giá trị này là $\qty{5772}{K}$, do IAU ấn định năm 2015 [@prsa2016].
+Tổng công suất là nhiệt kế tốt hơn. Phía trên lớp không khí, ánh sáng Mặt Trời mang $F = \qty{1361}{W/m^2}$ đến Trái Đất [@kopp2011], và từ đó Chương 4 đã tìm ra độ trưng của Mặt Trời (@eq:tel-luminosity). Chia độ trưng cho diện tích bề mặt Mặt Trời, ta được $M$, rồi @eq:spc-stefan cho $T = \qty{5772}{K}$, @exr:spc-sun-from-flux. Nhiệt độ của vật đen phát ra cùng công suất trên mỗi mét vuông như một ngôi sao là [[effective-temperature>]] của ngôi sao đó. Với Mặt Trời, giá trị này là $\qty{5772}{K}$, do IAU ấn định năm 2015 [@prsa2016].
 
 ::: check chk:spc-blackbody
 1. Một vật nóng phát sáng đỏ sẫm, và một vật khác phát sáng trắng vàng. Vật nào nóng hơn?

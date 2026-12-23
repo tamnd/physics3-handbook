@@ -32,8 +32,8 @@ for cd, *_ in CASES:
     b = (45.0, range_2d(V0, 45, None)) if cd is None else best(vt, 36, 45)
     DATA[cd] = (pts, b)
 assert abs(DATA[None][1][1] - 63.71) < 0.01
-assert abs(DATA[0.25][1][0] - 41.5) < 0.25 and abs(DATA[0.25][1][1] - 40.1) < 0.1
-assert abs(DATA[0.5][1][0] - 39.5) < 0.25 and abs(DATA[0.5][1][1] - 30.5) < 0.1
+assert abs(DATA[0.25][1][0] - 41.4) < 0.05 and abs(DATA[0.25][1][1] - 40.1) < 0.1
+assert abs(DATA[0.5][1][0] - 39.4) < 0.05 and abs(DATA[0.5][1][1] - 30.5) < 0.1
 
 ALT = ("A graph of range in metres, from 0 to 70, against the launch angle in degrees, from 0 to 90. A dashed hump "
        "for no air peaks at 45 degrees near 64 metres. Two solid humps lie below it: one for a drag coefficient of "

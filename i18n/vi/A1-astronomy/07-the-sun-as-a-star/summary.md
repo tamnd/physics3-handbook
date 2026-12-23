@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/07-the-sun-as-a-star/summary.md
-source_hash: cc8613c9
+source_hash: 80ecea2e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -17,6 +17,11 @@ reviewed_by: ""
 - Cân đối khối lượng. Heli-4 nhẹ hơn bốn proton 0,685 phần trăm (@eq:str-mass-defect, @fig:str-mass-bar), và tính cả positron thì mỗi hạt nhân heli cho $\qty{26.73}{MeV}$. Mỗi giây Mặt Trời biến $\qty{4.26e9}{kg}$ thành năng lượng và đốt $\qty{6.0e11}{kg}$ hiđrô (@ex:str-mass-loss). Một phần mười khối lượng của nó đủ dùng trong $\qty{1.05e10}{yr}$, đó là thời gian sống trên dãy chính (@ex:str-lifetime). Chu trình CNO cho khoảng 1 phần trăm công suất Mặt Trời, nhưng cho phần lớn công suất của các sao nặng hơn khoảng 1,3 lần khối lượng Mặt Trời (@fig:str-cno).
 - Bên trong Mặt Trời. Áp suất gánh trọng lượng của các lớp phía trên, $\mathrm{d}P/\mathrm{d}r = -Gm\rho/r^2$ (@eq:str-hydrostatic, @fig:str-shell). Các giá trị thô cho $P_\mathrm{c} \approx GM^2/R^4 = \qty{1.1e15}{Pa}$ (@ex:str-central-pressure) và $T_\mathrm{c} \approx GM\bar m/(k_\mathrm{B} R) = \qty{1.4e7}{K}$. Mô hình cho $\qty{2.31e16}{Pa}$, $\qty{1.56e7}{K}$ và $\qty{1.51e5}{kg/m^3}$ ở tâm, với 99 phần trăm công suất sinh ra bên trong $0.26\,R_\odot$ (@fig:str-model).
 - Ánh sáng và neutrino. Photon đi ra theo bước ngẫu nhiên, và sau $N$ bước dài $\ell$ nó chỉ cách điểm xuất phát $\sqrt{N}\,\ell$ (@eq:str-random-walk, @fig:str-random-walk). Ánh sáng cần khoảng 170 000 năm để ra khỏi Mặt Trời. Neutrino thoát ra ngay, với thông lượng $\qty{6.5e10}{cm^-2 s^-1}$ ở Trái Đất (@ex:str-neutrinos, @fig:str-nu-spectrum). Homestake chỉ đếm được một phần ba. SNO đếm đủ thông lượng khi tính cả ba loại, nên neutrino đã đổi loại trên đường đi (@fig:str-nu-experiments).
+- Bề mặt. Ánh sáng rời Mặt Trời từ quang quyển, một lớp dày hơn 400 km một chút, nên mép trông rõ nét. Đĩa mờ dần về phía mép, theo gần đúng Eddington $I/I_\mathrm{c} = (2 + 3\cos\theta)/5$, còn 0,4 ở mép (@eq:str-limb, @fig:str-limb). Các hạt rộng khoảng 1000 km là phần trên cùng của dòng đối lưu (@fig:str-granulation).
+- Vết đen. Vùng tối của một vết có nhiệt độ khoảng $\qty{3800}{K}$, và mỗi mét vuông của nó phát ra 0,18 công suất của quang quyển. Từ trường mạnh, dọc theo đường ngắm lên tới $\qty{0.19}{T}$ trên nhóm 13664, làm chậm dòng khí đi lên bên dưới vết (@fig:str-sunspot).
+- Chu kì. Số vết đen tăng rồi giảm trong khoảng 11 năm (@fig:str-sunspot-number). Các vết của một chu kì bắt đầu ở vĩ độ 25 đến 30 độ và kết thúc ở 5 đến 10 độ, tạo nên biểu đồ cánh bướm (@fig:str-butterfly). Dấu của từ trường đổi chỗ ở mỗi chu kì, nên từ trường lặp lại sau khoảng 22 năm.
+- Vành nhật hoa và gió. Phía trên quang quyển, nhiệt độ tăng lên một triệu kelvin và hơn nữa (@fig:str-atmosphere). Vành nhật hoa loãng chỉ hiện ra khi có nhật thực toàn phần. Nó tràn ra thành gió Mặt Trời với tốc độ khoảng 400 km/s, mang đi một đến hai triệu tấn mỗi giây, ít hơn phần ánh sáng mang đi.
+- Sự quay. Vết ở $(X, Y)$ trên đĩa nằm ở vĩ độ $\phi = \arcsin Y$ và kinh độ $\psi = \arcsin(X/\cos\phi)$ (@eq:str-lab-lat, @eq:str-lab-lon, @fig:str-lab-coords). Đường thẳng khớp $\psi$ theo $t$ cho tốc độ quay $\omega$ (@fig:str-lab-fit), $T_\mathrm{syn} = \qty{360}{°}/\omega$, và chuyển động của Trái Đất cho $1/T_\mathrm{sid} = 1/T_\mathrm{syn} + 1/T_\mathrm{yr}$. Năm ảnh tháng 5 năm 2024 cho $T_\mathrm{sid} = \qty{26.5}{d}$ với nhóm 13664, so với $\qty{26.2}{d}$ khi kể đến độ nghiêng $B_0$ của trục.
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -31,6 +36,11 @@ reviewed_by: ""
 | độ biến thiên của áp suất theo bán kính | $\mathrm{d}P/\mathrm{d}r$ | $-G m \rho / r^2$ | Pa/m |
 | ước tính áp suất ở tâm | $P_\mathrm{c}$ | $G M^2 / R^4$ | Pa |
 | khoảng cách của bước ngẫu nhiên | $d$ | $\sqrt{N}\,\ell$ | m |
+| độ sáng dọc theo đĩa | $I/I_\mathrm{c}$ | $(2 + 3\cos\theta)/5$ | 1 |
+| vĩ độ của vết | $\phi$ | $\arcsin Y$ | $\mathrm{°}$ |
+| kinh độ của vết tính từ kinh tuyến trung tâm | $\psi$ | $\arcsin (X/\cos\phi)$ | $\mathrm{°}$ |
+| chu kì quay giao hội | $T_\mathrm{syn}$ | $\qty{360}{°}/\omega$ | d |
+| chu kì quay thiên văn | $T_\mathrm{sid}$ | $1/(1/T_\mathrm{syn} + 1/T_\mathrm{yr})$ | d |
 
 ## Kí hiệu
 
@@ -66,3 +76,14 @@ reviewed_by: ""
 | $\ell$ | độ dài bước của photon giữa hai lần tán xạ | @sec:str-interior |
 | $N$ | số bước của bước ngẫu nhiên | @sec:str-interior |
 | $\Phi$ | thông lượng neutrino, tức số neutrino đi qua một mét vuông trong mỗi giây | @sec:str-interior |
+| $I$ | độ sáng của đĩa tại một điểm | @sec:str-surface |
+| $I_\mathrm{c}$ | độ sáng ở tâm đĩa | @sec:str-surface |
+| $\theta$ | góc giữa đường ngắm và phương thẳng đứng tại một điểm của bề mặt | @sec:str-surface |
+| $X$ | khoảng cách từ tâm đĩa đến vết về phía tây, lấy bán kính đĩa làm đơn vị | @sec:str-sunspot-lab |
+| $Y$ | khoảng cách từ tâm đĩa đến vết về phía bắc, lấy bán kính đĩa làm đơn vị | @sec:str-sunspot-lab |
+| $\phi$ | vĩ độ của vết trên Mặt Trời | @sec:str-sunspot-lab |
+| $\psi$ | kinh độ của vết tính từ kinh tuyến trung tâm | @sec:str-sunspot-lab |
+| $\omega$ | tốc độ quay của vết, tính bằng độ mỗi ngày | @sec:str-sunspot-lab |
+| $T_\mathrm{syn}$ | chu kì quay giao hội của Mặt Trời, nhìn từ Trái Đất | @sec:str-sunspot-lab |
+| $T_\mathrm{sid}$ | chu kì quay thiên văn của Mặt Trời, so với các ngôi sao | @sec:str-sunspot-lab |
+| $B_0$ | độ nghiêng của trục Mặt Trời về phía Trái Đất | @sec:str-sunspot-lab |

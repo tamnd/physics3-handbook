@@ -1,0 +1,51 @@
+# E3, chapter 1, fig:lit-rays-or-waves. The light of a 650 nm beam on a wall 2.0 m behind a slit of width a, from the
+# Fresnel integral over the slit as in figs/E3/_e3_01.py. The reader sets lg(a/1 mm) on a logarithmic slider. At the
+# start value, 0.699, a = 5.00 mm and the graph is panel (a) of the still picture, figs/E3/e3-01-rays-or-waves.py;
+# -0.301 gives panel (b), 0.50 mm, and -1.301 panel (c), 0.050 mm, with a central band 52 mm wide.
+inputs:
+  - key: la
+    label:
+      en: "Width of the slit, log<sub>10</sub>(<var>a</var>/mm)"
+      vi: "Bề rộng của khe, log<sub>10</sub>(<var>a</var>/mm)"
+    min: -2
+    max: 1
+    step: 0.001
+    start: 0.699
+readout:
+  - key: a
+    label:
+      en: "width of the slit <var>a</var>"
+      vi: "bề rộng của khe <var>a</var>"
+    unit: "mm"
+    digits: 3
+  - key: nf
+    label: "<var>a</var><sup>2</sup>/(<var>λL</var>)"
+    unit: ""
+    digits: 4
+  - key: spread
+    label:
+      en: "spread <var>λL</var>/<var>a</var>"
+      vi: "độ loang <var>λL</var>/<var>a</var>"
+    unit: "mm"
+    digits: 2
+say:
+  rays:
+    en: "The slit is wide, a² = {nf} λL. The patch of light is as wide as the slit and has sharp edges, as the ray model says. Small ripples sit at its edges."
+    vi: "Khe rộng, a² = {nf} λL. Vệt sáng rộng bằng khe và có mép sắc, đúng như mô hình tia. Có những gợn nhỏ ở hai mép."
+  wider:
+    en: "The slit is narrow, a² = {nf} λL. The light spreads past the edges of the shadow, and the patch is wider than the slit."
+    vi: "Khe hẹp, a² = {nf} λL. Ánh sáng loang ra ngoài mép bóng, và vệt sáng rộng hơn khe."
+  band:
+    en: "The slit is much narrower, a² = {nf} λL. The central band is 2λL/a = {band} mm wide, {ratio} times the slit. The ray model fails."
+    vi: "Khe còn hẹp hơn nhiều, a² = {nf} λL. Dải sáng giữa rộng 2λL/a = {band} mm, gấp {ratio} lần khe. Mô hình tia không còn đúng."
+# The text: a^2/(lambda L) is 19, 0.19 and 0.0019 for the slits of 5, 0.5 and 0.05 mm, and at 0.05 mm the central band
+# is 2 lambda L/a = 52 mm wide. The rays hold for a^2 >= lambda L, a >= 1.14 mm.
+checks:
+  - in: {la: 0.699}
+    out: {a: 5.000345349769784, nf: 19.23342585920331, spread: 0.25998204305225675, band: 0.5199640861045135, ratio: 0, say: rays}
+  - in: {la: -0.301}
+    out: {a: 0.5000345349769785, nf: 0.19233425859203318, band: 5.199640861045134, ratio: 10, say: wider}
+  - in: {la: -1.301}
+    out: {a: 0.05000345349769786, nf: 0.0019233425859203326, band: 51.99640861045133, ratio: 1040, say: band}
+  - in: {la: 0}
+    out: {a: 1, nf: 0.7692307692307692, band: 2.6, ratio: 3, say: wider}

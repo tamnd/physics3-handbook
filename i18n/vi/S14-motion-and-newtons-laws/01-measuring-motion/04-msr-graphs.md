@@ -19,7 +19,7 @@ Mỗi điểm đo có một độ bất định. Hãy vẽ nó thành một *tha
 Một chiếc ô tô đồ chơi lăn trên sàn, và một người bạn đánh dấu vị trí của nó mỗi giây bằng phấn. Vị trí $x$ được đo từ vạch xuất phát bằng một thước dây, tới \qty{0.05}{m}. @fig:msr-car-line cho thấy bốn điểm với các thanh sai số của chúng. Chúng nằm gần một đường thẳng.
 
 ::: figure fig:msr-car-line {fig=s14-01-car-line width=0.9}
-Vị trí của một chiếc ô tô đồ chơi theo thời gian, đo mỗi giây (số đọc bịa ra cho ví dụ này). Các thanh sai số cho thấy độ bất định \qty{0.05}{m}. Đường thẳng đi qua cả bốn thanh sai số. Hai điểm rỗng trên đường thẳng, ở \qty{0.5}{s} và \qty{4.5}{s}, được dùng để tìm độ dốc.
+Vị trí của một chiếc ô tô đồ chơi theo thời gian, đo mỗi giây (số đọc giả định cho ví dụ này). Các thanh sai số cho thấy độ bất định \qty{0.05}{m}. Đường thẳng đi qua cả bốn thanh sai số. Hai điểm rỗng trên đường thẳng, ở \qty{0.5}{s} và \qty{4.5}{s}, được dùng để tìm độ dốc.
 :::
 
 Hãy vẽ đường thẳng bằng một cái thước sao cho nó đi qua nhiều thanh sai số nhất có thể, với số điểm ở trên nó gần bằng số điểm ở dưới. Đây là một đường thẳng *vẽ bằng mắt*. Một bảng tính hoặc một máy tính vẽ đồ thị có thể vẽ đường thẳng giúp bạn: nó được gọi là một *đường xu hướng*, và nó cho độ dốc và tung độ gốc dưới dạng số. Hai cách cho gần như cùng một đường thẳng khi dữ liệu tốt.
@@ -41,7 +41,7 @@ Kiểm tra: trong mỗi giây của dữ liệu, chiếc xe đi được khoản
 Đôi khi một điểm nằm xa đường thẳng đi qua các điểm còn lại. Ở @fig:msr-outlier, điểm ở \qty{3.0}{s} nằm trên đường thẳng \qty{0.3}{m}, gấp sáu lần thanh sai số của nó. Đã có điều gì đó sai với điểm này: vết phấn ở sai chỗ, hoặc thước dây bị đọc sai.
 
 ::: figure fig:msr-outlier {fig=s14-01-outlier width=0.9}
-Một lần chạy thứ hai của chiếc ô tô đồ chơi ở @fig:msr-car-line (số đọc bịa ra). Điểm ở \qty{3.0}{s} nằm cao hơn hẳn đường thẳng qua ba điểm kia. Điểm rỗng là vị trí đo lại từ một vết phấn mới, và nó nằm trên đường thẳng.
+Một lần chạy thứ hai của chiếc ô tô đồ chơi ở @fig:msr-car-line (số đọc giả định). Điểm ở \qty{3.0}{s} nằm cao hơn hẳn đường thẳng qua ba điểm kia. Điểm rỗng là vị trí đo lại từ một vết phấn mới, và nó nằm trên đường thẳng.
 :::
 
 Đừng xóa một điểm vì nó không khớp. Trước hết hãy tìm nguyên nhân, và nếu có thể, hãy đo lại. Ở @fig:msr-outlier, một vết phấn mới ở \qty{3.0}{s} cho một điểm nằm trên đường thẳng. Khi đó bạn có thể bỏ điểm cũ, và nói trong báo cáo rằng bạn đã bỏ nó và vì sao. Một điểm lệch khỏi đường thẳng mà bạn không tìm được lí do thì vẫn ở lại trên đồ thị. Nó có thể là dấu hiệu đầu tiên của một điều mới.

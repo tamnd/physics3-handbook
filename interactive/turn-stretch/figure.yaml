@@ -1,0 +1,59 @@
+# F4, chapter 1, fig:anf-turn-stretch. A small square of side s at z0 = x0 + i y0, its image under w = z^2 against
+# the linear map w0 + 2 z0 h (dashed), and its image under the conjugate. The readouts are the stretch |2 z0|, the
+# turn arg 2 z0, and the gap s^2/2, the largest |h^2| on the square, by which the curved image leaves the dashed
+# square. Computed from a formula, not simulated. At the start, z0 = 1 + 0.5i and s = 0.2, the picture is the still
+# figs/F4/f4-01-turn-stretch.py.
+inputs:
+  - key: x0
+    label:
+      en: "Centre of the square, <var>x</var><sub>0</sub>"
+      vi: "Tâm hình vuông, <var>x</var><sub>0</sub>"
+    min: -1.5
+    max: 1.5
+    step: 0.05
+    start: 1
+  - key: y0
+    label:
+      en: "Centre of the square, <var>y</var><sub>0</sub>"
+      vi: "Tâm hình vuông, <var>y</var><sub>0</sub>"
+    min: -1.5
+    max: 1.5
+    step: 0.05
+    start: 0.5
+  - key: s
+    label:
+      en: "Side of the square, <var>s</var>"
+      vi: "Cạnh hình vuông, <var>s</var>"
+    min: 0.02
+    max: 0.5
+    step: 0.02
+    start: 0.2
+readout:
+  - key: stretch
+    label: "|2<var>z</var><sub>0</sub>|"
+    unit: ""
+    digits: 3
+  - key: turn
+    label: "arg 2<var>z</var><sub>0</sub>"
+    unit: "°"
+    digits: 1
+  - key: gap
+    label:
+      en: "gap from the dashed square, <var>s</var><sup>2</sup>/2"
+      vi: "độ lệch khỏi hình vuông nét đứt, <var>s</var><sup>2</sup>/2"
+    unit: ""
+    digits: 4
+say:
+  turn:
+    en: "Computed from a formula. The image under z² is the dashed square, stretched by {stretch} and turned by {turn}°, plus h², which is at most {gap} at the corners. The gap shrinks as s², faster than the square, so the smaller the square, the closer its image is to a square. The conjugate keeps the size and flips the order of h1 and h2."
+    vi: "Tính từ công thức. Ảnh qua z² là hình vuông nét đứt, giãn {stretch} lần và quay {turn}°, cộng thêm h², lớn nhất bằng {gap} ở các góc. Độ lệch giảm theo s², nhanh hơn hình vuông, nên hình vuông càng nhỏ thì ảnh của nó càng gần một hình vuông. Phép liên hợp giữ kích thước và đảo thứ tự của h1 và h2."
+  flat:
+    en: "Computed from a formula. At z0 = 0 the derivative 2z0 is zero, so the linear part is gone and the image is only h², up to {gap} from the origin: the square folds onto itself and its angles double."
+    vi: "Tính từ công thức. Tại z0 = 0 đạo hàm 2z0 bằng không, nên phần tuyến tính biến mất và ảnh chỉ còn h², xa gốc tới {gap}: hình vuông gập lên chính nó và các góc của nó tăng gấp đôi."
+checks:
+  - in: {x0: 1, y0: 0.5, s: 0.2}
+    out: {stretch: 2.23606797749979, turn: 26.56505117707799, gap: 0.020000000000000004, say: turn}
+  - in: {x0: 0, y0: 0, s: 0.3}
+    out: {stretch: 0, turn: 0, gap: 0.045, say: flat}
+  - in: {x0: -1.5, y0: -0.5, s: 0.5}
+    out: {stretch: 3.1622776601683795, turn: -161.56505117707798, gap: 0.125, say: turn}

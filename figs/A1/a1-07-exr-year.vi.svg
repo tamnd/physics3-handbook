@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.27pt" height="157.8pt" viewBox="0 0 296.27 157.8">
 <!-- figure a1-07-exr-year from figs/A1/a1-07-exr-year.py, function year; fig:str-exr-year -->
-<metadata id="m3-figure">{"name": "a1-07-exr-year", "source": "figs/A1/a1-07-exr-year.py", "function": "year", "labels": ["fig:str-exr-year"], "sha256": "3afbfa4178ae3247af287c9db2840a6695f804efc8a5c3ebb6464d807865531d", "sidecar": "16a28ca205a27decf5319c6fdf34efd69bf6832a4870f26263ebc21024885740", "alt": "A plot of the flux of sunlight above the air, from 1300 to 1420 watts per square metre, against the day of the year, with the months marked. The curve is highest, near 1408, in early January, falls to its lowest, near 1317, in early July, and rises again. A dashed line marks 1361."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-exr-year", "source": "figs/A1/a1-07-exr-year.py", "function": "year", "labels": ["fig:str-exr-year"], "sha256": "e8f95076104174888741f99704521b35e3ef3ec2711b1e00e4167fb28c2e93cf", "sidecar": "16a28ca205a27decf5319c6fdf34efd69bf6832a4870f26263ebc21024885740", "alt": "A plot of the flux of sunlight above the air, from 1300 to 1420 watts per square metre, against the day of the year, with the months marked. The curve is highest, near 1408, in early January, falls to its lowest, near 1317, in early July, and rises again. A dashed line marks 1361."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

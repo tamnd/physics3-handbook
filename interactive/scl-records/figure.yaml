@@ -1,0 +1,85 @@
+# F1, chapter 7, fig:scl-records. The world records of the total in weightlifting (data/F1/iwf-records) against the
+# upper limit of the class, on log-log axes, as figs/F1/f1-07-records.py, with the fits by least squares of
+# figs/F1/_f1_07.py: the slope 0.558 +- 0.035 for the nine classes of men and 0.588 +- 0.050 for the eight classes of
+# women. The reader sets the slope k of the dashed line and the set it goes through, at the mean point of the set. The
+# readouts give the sum of the squared residuals, least at the slope of the fit, and the distance of k from that slope
+# in standard uncertainties. At the start values, the slope 2/3 on the men, the graph is the still picture.
+inputs:
+  - key: k
+    label:
+      en: "Slope of the dashed line, <var>k</var>"
+      vi: "Độ dốc của đường nét đứt, <var>k</var>"
+    min: 0.3
+    max: 1
+    step: 0.001
+    start: 0.667
+  - key: set
+    label:
+      en: "Records: men (0) or women (1)"
+      vi: "Kỉ lục: nam (0) hay nữ (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: k
+    label:
+      en: "slope of the dashed line, <var>k</var>"
+      vi: "độ dốc của đường nét đứt, <var>k</var>"
+    unit: ""
+    digits: 3
+  - key: b
+    label:
+      en: "slope of the fit by least squares"
+      vi: "độ dốc của đường khớp bằng bình phương tối thiểu"
+    unit: ""
+    digits: 3
+  - key: z
+    label:
+      en: "<var>k</var> minus the slope of the fit, in standard uncertainties"
+      vi: "<var>k</var> trừ độ dốc của đường khớp, tính bằng độ bất định chuẩn"
+    unit: ""
+    digits: 1
+  - key: S
+    label:
+      en: "sum of the squared residuals of log<sub>10</sub> of the total, × 10<sup>−3</sup>"
+      vi: "tổng bình phương các phần dư của log<sub>10</sub> của tổng cử, × 10<sup>−3</sup>"
+    unit: ""
+    digits: 3
+  - key: rms
+    label:
+      en: "typical distance of a record from the line"
+      vi: "khoảng cách điển hình của một kỉ lục đến đường"
+    unit: "%"
+    digits: 1
+say:
+  steep:
+    en: "The slope {k} is {za} standard uncertainties above the slope of the fit, {b}. The squared residuals add up to {S} × 10⁻³, more than at the slope of the fit."
+    vi: "Độ dốc {k} cao hơn độ dốc của đường khớp, {b}, {za} độ bất định chuẩn. Tổng bình phương các phần dư là {S} × 10⁻³, lớn hơn tại độ dốc của đường khớp."
+  flat:
+    en: "The slope {k} is {za} standard uncertainties below the slope of the fit, {b}. The squared residuals add up to {S} × 10⁻³, more than at the slope of the fit."
+    vi: "Độ dốc {k} thấp hơn độ dốc của đường khớp, {b}, {za} độ bất định chuẩn. Tổng bình phương các phần dư là {S} × 10⁻³, lớn hơn tại độ dốc của đường khớp."
+  near-m:
+    en: "The slope {k} is within one standard uncertainty of the slope of the fit of the men, {b}. At the slope of the fit, the sum of the squared residuals is least."
+    vi: "Độ dốc {k} cách độ dốc của đường khớp của nam, {b}, chưa tới một độ bất định chuẩn. Tại độ dốc của đường khớp, tổng bình phương các phần dư là nhỏ nhất."
+  near-w:
+    en: "The slope {k} is within one standard uncertainty of the slope of the fit of the women, {b}. At the slope of the fit, the sum of the squared residuals is least."
+    vi: "Độ dốc {k} cách độ dốc của đường khớp của nữ, {b}, chưa tới một độ bất định chuẩn. Tại độ dốc của đường khớp, tổng bình phương các phần dư là nhỏ nhất."
+checks:
+  # The start values, the slope 2/3 on the men: sec The records of weightlifting, the men's exponent 0.558 +- 0.035
+  # is 3.1 standard uncertainties below 2/3
+  - in: {}
+    out: {k: 0.6666666666666666, b: 0.5578562093622577, z: 3.105197309610086, S: 1.7452165570960476, rms: 3.2583694995851786, say: steep}
+  # sec The records of weightlifting: the women's exponent 0.588 +- 0.050 is 1.6 standard uncertainties below 2/3
+  - in: {set: 1}
+    out: {k: 0.6666666666666666, b: 0.5875877099121635, z: 1.5743452307295827, S: 1.235557869008646, rms: 2.9028917957271583, say: steep}
+  # sec The records of weightlifting: at the fitted slopes 0.558 (men) and 0.588 (women) the sum is least
+  - in: {k: 0.558}
+    out: {k: 0.558, b: 0.5578562093622577, z: 0.004103450279743474, S: 0.7340681123487244, rms: 2.1012902910401143, say: near-m}
+  - in: {k: 0.588, set: 1}
+    out: {k: 0.588, b: 0.5875877099121635, z: 0.008208086703489655, S: 0.8743734686545135, rms: 2.4364467245307164, say: near-w}
+  # The ends of the slider, far from both fits
+  - in: {k: 0.3}
+    out: {k: 0.3, z: -7.358616326167151, S: 6.412513567305799, say: flat}
+  - in: {k: 1, set: 1}
+    out: {k: 1, z: 8.210519569823198, S: 10.698222762128374, say: steep}

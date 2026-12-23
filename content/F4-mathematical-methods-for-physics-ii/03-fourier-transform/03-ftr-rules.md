@@ -55,7 +55,7 @@ $$ \tau^2\operatorname{sinc}^2\frac{\omega\tau}{2} , $$
 positive everywhere, with the same zeros as the sinc and with tails that fall as $1/\omega^2$ (@fig:ftr-convolution).
 
 ::: figure fig:ftr-convolution {fig=f4-03-convolution width=1 interactive=convolution-slide}
-Two rectangles convolved. (a) A rectangle of the length $\tau$ (ink) and a copy shifted by $t = 0.4\tau$ (accent); their overlap (shaded) has the area $0.6\tau$. (b) The convolution, the overlap against the shift $t/\tau$: a triangle from $-1$ to $1$ with the peak $\tau$, and the point for $t = 0.4\tau$ (dot). (c) The transforms against $\omega\tau/2\pi$, divided by $\tau$ and by $\tau^2$: the sinc of the rectangle (ink), which changes sign, and the sinc squared of the triangle (accent), which does not. In the moving figure, the slider sets the shift.
+Two rectangles convolved. (a) A rectangle of the length $\tau$ (ink) and a copy shifted by $t = 0.4\tau$ (accent); their overlap (shaded) has the area $0.6\tau$. (b) The convolution, the overlap against the shift $t/\tau$: a triangle from $-1$ to $1$ with the peak $\tau$, and the point for $t = 0.4\tau$ (dot). (c) The transforms against $\omega\tau/2\pi$, divided by $\tau$ and by $\tau^2$: the sinc of the rectangle (ink), which changes sign, and the sinc squared of the triangle (accent), which does not. In the moving figure, the slider sets the shift $t$, and the dot traces the triangle as the overlap grows and shrinks. It leaves out panel (c), which does not depend on the shift.
 :::
 
 ::: example ex:ftr-running-mean (Smoothing by a running mean)

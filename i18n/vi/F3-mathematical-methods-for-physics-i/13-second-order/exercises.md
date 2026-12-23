@@ -59,7 +59,7 @@ Một dao động tử với $Q = 5$ được cưỡng bức ở $\omega = 0{,}1
 :::
 
 ::: exercise exr:sod-from-rest {level=2 kind=computation}
-Giải $\ddot x + 2\dot x + 17x = 4\cos 3t$ với $x(0) = 0$ và $\dot x(0) = 0$. (a) Tìm trạng thái ổn định bằng biên độ phức, cùng biên độ và độ trễ pha của nó. (b) Xác định hai hằng số của phần chuyển tiếp. (c) Tìm $x(1)$, và các phần của nó đến từ trạng thái ổn định và từ phần chuyển tiếp. (d) Khi nào phần chuyển tiếp giảm còn một phần trăm biên độ của trạng thái ổn định?
+Giải $\ddot x + 2\dot x + 17x = 4\cos 3t$ với $x(0) = 0$ và $\dot x(0) = 0$. (a) Tìm trạng thái ổn định bằng biên độ phức, cùng biên độ và độ trễ pha của nó. (b) Xác định hai hằng số của phần chuyển tiếp. (c) Tìm $x(1)$, trong đó bao nhiêu là của trạng thái ổn định và bao nhiêu là của phần chuyển tiếp. (d) Khi nào phần chuyển tiếp giảm còn một phần trăm biên độ của trạng thái ổn định?
 :::
 
 ::: exercise exr:sod-lag-read {level=2 kind=data}
@@ -79,7 +79,7 @@ Công suất trung bình do động cơ của @exr:sod-curve-read cung cấp the
 :::
 
 ::: exercise exr:sod-washer {level=2 kind=computation}
-Một máy giặt \qty{80}{kg} đứng trên các chân có độ cứng \qty{8.0e4}{N/m} và có $Q = 4$ cho chuyển động lên xuống của nó. Lồng giặt của nó bị lệch tâm, tạo một lực có biên độ $m_\mathrm{u} e\,\omega^2$, với $m_\mathrm{u} e = \qty{0.010}{kg.m}$. (a) Tìm tần số riêng $f_0$. (b) Tìm biên độ của chuyển động khi lồng giặt quay ở đúng tần số riêng, và ở 1200 vòng một phút, \qty{20}{Hz}. (c) Một chiếc điện thoại nằm trên nóc máy. Tìm biên độ gia tốc của nóc máy trong mỗi trường hợp. Ở tốc độ nào trong hai tốc độ thì chuyển động lớn hơn, và ở tốc độ nào thì cảm thấy rung mạnh hơn?
+Một máy giặt \qty{80}{kg} đứng trên các chân có độ cứng \qty{8.0e4}{N/m} và có $Q = 4$ cho chuyển động lên xuống của nó. Lồng giặt bị lệch tâm, tạo một lực có biên độ $m_\mathrm{u} e\,\omega^2$, với $m_\mathrm{u} e = \qty{0.010}{kg.m}$. (a) Tìm tần số riêng $f_0$. (b) Tìm biên độ của chuyển động khi lồng giặt quay ở đúng tần số riêng, và ở 1200 vòng một phút, \qty{20}{Hz}. (c) Một chiếc điện thoại nằm trên nóc máy. Tìm biên độ gia tốc của nóc máy trong mỗi trường hợp. Ở tốc độ nào trong hai tốc độ thì chuyển động lớn hơn, và ở tốc độ nào thì cảm thấy rung mạnh hơn?
 :::
 
 ::: exercise exr:sod-beats {level=3 kind=derivation}

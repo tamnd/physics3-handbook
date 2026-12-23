@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-06-egg-mass.py in Vietnamese.
+'hard': 'chín'
+'soft': 'lòng đào'
+? 'A graph of the cooking time in minutes, from 0 to 20, against the mass of the egg in grams, from 45 to 70. Two upper curves, hard, rise gently: from 14.0 to 18.8 minutes from 4 °C (solid) and from 13.0 to 17.4 minutes from 20 °C (dashed). Two lower curves, soft, rise from 3.9 to 5.3 minutes (solid) and from 3.1 to 4.2 minutes (dashed).'
+: 'Một đồ thị của thời gian nấu tính bằng phút, từ 0 tới 20, theo khối lượng quả trứng tính bằng gam, từ 45 tới 70. Hai đường cong trên, chín, tăng chậm: từ 14,0 tới 18,8 phút khi bắt đầu từ 4 °C (nét liền) và từ 13,0 tới 17,4 phút khi bắt đầu từ 20 °C (nét đứt). Hai đường cong dưới, lòng đào, tăng từ 3,9 tới 5,3 phút (nét liền) và từ 3,1 tới 4,2 phút (nét đứt).'

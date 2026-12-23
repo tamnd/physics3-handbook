@@ -2,47 +2,47 @@
 title: Unit vectors that turn
 ---
 
-On a flat map, east is the same direction everywhere. Round a centre it is not. Stand on a merry-go-round and point away from its axis: as the ride turns, your arm points to a new direction of the room each moment. Polar coordinates describe a point of the plane by its distance $r$ from the origin and its angle $\varphi$ from the $x$ axis, as in @eq:mul-polar. This section gives each point its own pair of directions, finds how they turn, and uses them to write the velocity and the acceleration of a body that moves on a curve.
+Stand on a merry-go-round and point away from its axis. You keep your arm still, and yet it sweeps round: first it points at the ticket booth, then at the trees, then at the street. "Away from the axis" is one direction for you and a changing one for a friend on the ground. Polar coordinates have the same feature. They fix a point of the plane by its distance $r$ from the origin and its angle $\varphi$ from the $x$ axis (@eq:mul-polar), and at each angle "away from the origin" is another direction. So we give each point its own pair of directions and find how the pair turns. With it you can write the velocity and the acceleration of a body on a curve.
 
 ## Two directions at each point
 
-At a point with the polar coordinates $r$ and $\varphi$, two directions are natural. The first points away from the origin, the way the point moves when $r$ grows and $\varphi$ stays. The second points the way the point moves when $\varphi$ grows and $r$ stays: along the circle through the point, counterclockwise. Their unit vectors are
+Take a point with the polar coordinates $r$ and $\varphi$. Let $r$ grow and keep $\varphi$, and the point moves away from the origin. Let $\varphi$ grow and keep $r$, and it moves along its circle, counterclockwise. These are the two natural directions at the point, and their unit vectors are
 $$ \hat{\mathbf{r}} = \cos\varphi\,\hat{\mathbf{x}} + \sin\varphi\,\hat{\mathbf{y}} , \qquad \hat{\boldsymbol{\varphi}} = -\sin\varphi\,\hat{\mathbf{x}} + \cos\varphi\,\hat{\mathbf{y}} . $$ {#eq:crv-polar-unit}
-Each has the length $\sqrt{\cos^2\varphi + \sin^2\varphi} = 1$, and their dot product is $-\cos\varphi\sin\varphi + \sin\varphi\cos\varphi = 0$, so they are at right angles. They are **local unit vectors**: unit vectors that belong to a point and change with it. At $\varphi = 0$ they are $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$; at $\varphi = 90^\circ$ they are $\hat{\mathbf{y}}$ and $-\hat{\mathbf{x}}$ (@fig:crv-polar-vectors).
+Each has the length $\sqrt{\cos^2\varphi + \sin^2\varphi} = 1$, and their dot product is $-\cos\varphi\sin\varphi + \sin\varphi\cos\varphi = 0$, so they are at right angles. We call them **local unit vectors**, because they belong to one point and change from point to point. At $\varphi = 0$ they are $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$; at $\varphi = 90^\circ$ they are $\hat{\mathbf{y}}$ and $-\hat{\mathbf{x}}$ (@fig:crv-polar-vectors).
 
 ::: figure fig:crv-polar-vectors {fig=f3-09-polar-vectors width=0.8}
 The pair $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\varphi}}$ at four points of the plane. Each pair is at right angles, and the pairs at points with the same $\varphi$ are the same, whatever $r$ is.
 :::
 
-The pair depends on $\varphi$ only. Two points on one ray from the origin have the same $\hat{\mathbf{r}}$ and the same $\hat{\boldsymbol{\varphi}}$, and at the origin itself neither is defined. A vector at the point can be written in the pair as $\mathbf{F} = F_r\,\hat{\mathbf{r}} + F_\varphi\,\hat{\boldsymbol{\varphi}}$, with $F_r = \mathbf{F} \cdot \hat{\mathbf{r}}$ and $F_\varphi = \mathbf{F} \cdot \hat{\boldsymbol{\varphi}}$, because the pair is at right angles. The position of the point itself is $\mathbf{r} = r\,\hat{\mathbf{r}}$: it has no part along $\hat{\boldsymbol{\varphi}}$.
+The pair depends on $\varphi$ only, so all points on one ray from the origin share the same two vectors. At the origin itself neither is defined. Any vector at the point can be written in the pair as $\mathbf{F} = F_r\,\hat{\mathbf{r}} + F_\varphi\,\hat{\boldsymbol{\varphi}}$, with $F_r = \mathbf{F} \cdot \hat{\mathbf{r}}$ and $F_\varphi = \mathbf{F} \cdot \hat{\boldsymbol{\varphi}}$, because the pair is at right angles. The position of the point is $\mathbf{r} = r\,\hat{\mathbf{r}}$, with no part along $\hat{\boldsymbol{\varphi}}$.
 
 ## How the pair turns
 
 Differentiate @eq:crv-polar-unit with respect to $\varphi$. The derivative of $\cos\varphi$ is $-\sin\varphi$ and that of $\sin\varphi$ is $\cos\varphi$, so
 $$ \frac{\mathrm{d}\hat{\mathbf{r}}}{\mathrm{d}\varphi} = -\sin\varphi\,\hat{\mathbf{x}} + \cos\varphi\,\hat{\mathbf{y}} = \hat{\boldsymbol{\varphi}} , \qquad \frac{\mathrm{d}\hat{\boldsymbol{\varphi}}}{\mathrm{d}\varphi} = -\cos\varphi\,\hat{\mathbf{x}} - \sin\varphi\,\hat{\mathbf{y}} = -\hat{\mathbf{r}} . $$ {#eq:crv-unit-derivatives}
-@fig:crv-turning shows why. When the point moves round by the small angle $\mathrm{d}\varphi$, the unit vector $\hat{\mathbf{r}}$ turns by the same angle. Its tip moves along a circle of radius 1, by the small distance $\mathrm{d}\varphi$, in the direction of $\hat{\boldsymbol{\varphi}}$. The tip of $\hat{\boldsymbol{\varphi}}$ moves by $\mathrm{d}\varphi$ too, toward the origin, in the direction of $-\hat{\mathbf{r}}$. A unit vector cannot grow, so each change is at right angles to the vector itself.
+You can see the same thing in @fig:crv-turning, without any derivative. When the point moves round by the small angle $\mathrm{d}\varphi$, the unit vector $\hat{\mathbf{r}}$ turns by the same angle. Its tip moves on a circle of radius 1, so it goes the small distance $\mathrm{d}\varphi$, in the direction of $\hat{\boldsymbol{\varphi}}$. The tip of $\hat{\boldsymbol{\varphi}}$ goes as far, but toward the origin, in the direction of $-\hat{\mathbf{r}}$. A unit vector can turn but cannot grow, so each change is at right angles to the vector itself.
 
 ::: figure fig:crv-turning {fig=f3-09-turning width=1 interactive=turning-vectors}
-(a) A point moves round the origin by the angle $\mathrm{d}\varphi$, and its $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\varphi}}$ turn with it. (b) The two vectors $\hat{\mathbf{r}}$ drawn from one point: their difference $\mathrm{d}\hat{\mathbf{r}}$ has the length $\mathrm{d}\varphi$ and points along $\hat{\boldsymbol{\varphi}}$. On the site you drag the point round the plane, and the pair follows it.
+(a) A point moves round the origin by the angle $\mathrm{d}\varphi$, and its $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\varphi}}$ turn with it. (b) The two vectors $\hat{\mathbf{r}}$ drawn from one point: their difference $\mathrm{d}\hat{\mathbf{r}}$ has the length $\mathrm{d}\varphi$ and points along $\hat{\boldsymbol{\varphi}}$.
 :::
 
-Now let the point move with time, so that $r(t)$ and $\varphi(t)$ change. Write a dot for the derivative with respect to $t$: $\dot r = \mathrm{d}r/\mathrm{d}t$ and $\dot\varphi = \mathrm{d}\varphi/\mathrm{d}t$, the rate of turning. The unit vectors depend on $t$ through $\varphi$ only, so the chain rule and @eq:crv-unit-derivatives give
+Now let the point move, so that $r(t)$ and $\varphi(t)$ change with time. A dot stands for the derivative with respect to $t$: $\dot r = \mathrm{d}r/\mathrm{d}t$, and $\dot\varphi = \mathrm{d}\varphi/\mathrm{d}t$ is the rate of turning. The unit vectors depend on $t$ through $\varphi$ only, so the chain rule and @eq:crv-unit-derivatives give
 $$ \frac{\mathrm{d}\hat{\mathbf{r}}}{\mathrm{d}t} = \dot\varphi\,\hat{\boldsymbol{\varphi}} , \qquad \frac{\mathrm{d}\hat{\boldsymbol{\varphi}}}{\mathrm{d}t} = -\dot\varphi\,\hat{\mathbf{r}} . $$ {#eq:crv-unit-rates}
 
 ## Velocity and acceleration
 
-The position is $\mathbf{r} = r\,\hat{\mathbf{r}}$, a product of two things that change. The rule for the derivative of a product and @eq:crv-unit-rates give the velocity:
+In $\mathbf{r} = r\,\hat{\mathbf{r}}$ both factors change, so the velocity comes from the product rule and @eq:crv-unit-rates:
 $$ \mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\,\frac{\mathrm{d}\hat{\mathbf{r}}}{\mathrm{d}t} = \dot r\,\hat{\mathbf{r}} + r\dot\varphi\,\hat{\boldsymbol{\varphi}} . $$ {#eq:crv-polar-velocity}
-The first part is the speed away from the origin. The second is the speed round it: a point at the distance $r$ that turns at $\dot\varphi$ moves along its circle at $r\dot\varphi$, as a point on a turning wheel does.
+The first part is the speed away from the origin. The second is the speed round it. A point at the distance $r$ that turns at the rate $\dot\varphi$ moves along its circle at $r\dot\varphi$, like a point on a turning wheel.
 
-Differentiate once more, again as products. The first part gives $\ddot r\,\hat{\mathbf{r}} + \dot r\dot\varphi\,\hat{\boldsymbol{\varphi}}$. The second part, $r\dot\varphi\,\hat{\boldsymbol{\varphi}}$, has three factors that change, and gives $\dot r\dot\varphi\,\hat{\boldsymbol{\varphi}} + r\ddot\varphi\,\hat{\boldsymbol{\varphi}} - r\dot\varphi^2\,\hat{\mathbf{r}}$, where the last term comes from $\mathrm{d}\hat{\boldsymbol{\varphi}}/\mathrm{d}t = -\dot\varphi\,\hat{\mathbf{r}}$. Collect the terms along each unit vector:
+Differentiate once more with the same rule. The first part gives $\ddot r\,\hat{\mathbf{r}} + \dot r\dot\varphi\,\hat{\boldsymbol{\varphi}}$. The second part, $r\dot\varphi\,\hat{\boldsymbol{\varphi}}$, has three factors that change, and gives $\dot r\dot\varphi\,\hat{\boldsymbol{\varphi}} + r\ddot\varphi\,\hat{\boldsymbol{\varphi}} - r\dot\varphi^2\,\hat{\mathbf{r}}$, where the last term comes from $\mathrm{d}\hat{\boldsymbol{\varphi}}/\mathrm{d}t = -\dot\varphi\,\hat{\mathbf{r}}$. Now collect the terms along each unit vector:
 $$ \mathbf{a} = \bigl(\ddot r - r\dot\varphi^2\bigr)\,\hat{\mathbf{r}} + \bigl(r\ddot\varphi + 2\dot r\dot\varphi\bigr)\,\hat{\boldsymbol{\varphi}} . $$ {#eq:crv-polar-acceleration}
-Each of the four terms has a meaning. $\ddot r$ is the rate at which the speed away from the origin grows. $-r\dot\varphi^2$ is the *centripetal* term: a body on a circle, with $r$ fixed, still has an acceleration toward the centre, of the size $v^2/r$ with $v = r\dot\varphi$. $r\ddot\varphi$ is the rate at which the speed round the circle grows when $\dot\varphi$ grows. $2\dot r\dot\varphi$ is the *Coriolis term*. It has two equal halves: one $\dot r\dot\varphi$ comes from the turning of $\hat{\mathbf{r}}$, which swings the outward velocity $\dot r\,\hat{\mathbf{r}}$ round, and the other from the growth of $r$, which makes the speed $r\dot\varphi$ round the circle larger at a fixed rate of turning.
+Each of the four terms has a meaning. $\ddot r$ says how fast the speed away from the origin grows. $-r\dot\varphi^2$ is the *centripetal* term. A body on a circle, with $r$ fixed, still has this acceleration toward the centre, and its size is $v^2/r$ with $v = r\dot\varphi$. $r\ddot\varphi$ says how fast the speed round the circle grows when the turning speeds up. $2\dot r\dot\varphi$ is the *Coriolis term*, and it has two equal halves. One $\dot r\dot\varphi$ comes from the turning of $\hat{\mathbf{r}}$, which swings the outward velocity $\dot r\,\hat{\mathbf{r}}$ round. The other comes from the growth of $r$: farther out, the same rate of turning means a larger speed $r\dot\varphi$.
 
 ::: example ex:crv-car (A car that speeds up on a curve)
 A car drives round a curve that is an arc of a circle of radius $R = \qty{50}{m}$. At one moment its speed is $v = \qty{12.0}{m/s}$, and it speeds up at \qty{1.5}{m/s^2} (@fig:crv-car-curve). Find its acceleration at that moment.
 
-*Estimate.* The turn by itself needs $v^2/R$, about $144/50 \approx 3$ in \unit{m/s^2}, toward the centre; the speeding up adds about 1.5 along the road. The total is a little more than 3, pointing inward and a little forward.
+*Estimate.* The turn by itself needs $v^2/R$, about $144/50 \approx 3$ in \unit{m/s^2}, toward the centre. The speeding up adds about 1.5 along the road. So we expect a little more than 3, pointing inward and somewhat forward.
 
 *Rates.* Put the origin at the centre of the arc. Then $r = R$ is constant, so $\dot r = \ddot r = 0$. The speed is $v = R\dot\varphi$, so $\dot\varphi = v/R = \qty{0.240}{rad/s}$, and the rate at which the speed grows is $R\ddot\varphi$, so $\ddot\varphi = (\qty{1.5}{m/s^2})/R = \qty{0.0300}{rad/s^2}$.
 
@@ -54,10 +54,10 @@ The Coriolis term is zero, because $\dot r = 0$. The size is $\sqrt{2.88^2 + 1.5
 :::
 
 ::: figure fig:crv-car-curve {fig=f3-09-car-curve width=1 interactive=car-curve}
-(a) A car on a curve of radius \qty{50}{m}, with its velocity along the road and its acceleration split into the part toward the centre and the part along the road. (b) The two parts and their sum as the car speeds up, against the speed. On the site a slider sets the speed, and the two parts and the angle of the sum follow.
+(a) A car on a curve of radius \qty{50}{m}, with its velocity along the road and its acceleration split into the part toward the centre and the part along the road. (b) The two parts and their sum as the car speeds up, against the speed.
 :::
 
-The car of the example moves on a circle, and two of the four terms vanish. A body that moves out along a turning arm, as a bead on a rod that turns, has $\dot r \ne 0$ and $\dot\varphi \ne 0$ at once, and needs the Coriolis term: the rod must push the bead sideways, at the rate $2\dot r\dot\varphi$ per unit of mass, to keep it on the rod. @exr:crv-turntable-walk asks for this push on a person who walks out on a turning platform.
+The car moves on a circle, so two of the four terms vanish. Now think of a bead that slides out along a turning rod. It has $\dot r \ne 0$ and $\dot\varphi \ne 0$ at once, and the Coriolis term is there. If the rod turns at a steady rate, it must push the bead sideways with the force $2\dot r\dot\varphi$ per unit of mass. In @exr:crv-turntable-walk you find this push for a person who walks out on a turning platform.
 
 ::: check chk:crv-local-vectors
 1. Write $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\varphi}}$ at $\varphi = 180^\circ$ in terms of $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$.

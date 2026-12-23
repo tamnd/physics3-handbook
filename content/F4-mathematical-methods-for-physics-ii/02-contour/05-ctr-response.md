@@ -35,7 +35,7 @@ for $\gamma < \omega_0$, and $\omega = i\bigl(\gamma \pm \sqrt{\gamma^2 - \omega
 Books that write a wave as $e^{-i\omega t}$ have the complex conjugate of this $\chi$. There a causal response is analytic in the upper half plane and its poles lie below the axis. The physics is the same; only the side changes.
 
 ::: figure fig:ctr-response {fig=f4-02-response width=1 interactive=response}
-(a) The poles of @eq:ctr-oscillator-response in the plane of a complex $\omega$ for $\gamma = 0.2\,\omega_0$ (dots), and the paths that they follow as $\gamma$ grows from $0$ to $2\omega_0$ (ink). The lower half plane, where $\chi$ is analytic, is shaded. (b) The two parts $m\omega_0^2\chi'$ (ink) and $m\omega_0^2\chi''$ (accent) of @eq:ctr-oscillator-parts against $\omega/\omega_0$, for the same damping. In the moving figure, sliders set $\omega_0$ and $\gamma$; the poles move, and $\chi'$, $\chi''$ and the answer to a kick follow.
+(a) The poles of @eq:ctr-oscillator-response in the plane of a complex $\omega$ for $\gamma = 0.2\,\omega_0$ (dots), and the paths that they follow as $\gamma$ grows from $0$ to $2\omega_0$ (ink). The lower half plane, where $\chi$ is analytic, is shaded. (b) The two parts $m\omega_0^2\chi'$ (ink) and $m\omega_0^2\chi''$ (accent) of @eq:ctr-oscillator-parts against $\omega/\omega_0$, for the same damping. In the moving figure, the slider sets $\gamma/\omega_0$: the poles move, and $\chi'$, $\chi''$ and the answer to a kick follow.
 :::
 
 ## The answer to a kick by residues

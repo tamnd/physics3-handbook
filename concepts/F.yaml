@@ -167,19 +167,20 @@
 - id: allometric-scaling
   term:
     en: allometric scaling
-  home: F1/08-biological-scaling
+    vi: tỉ lệ dị tốc
+  home: F1/08-biological-scaling/01-bio-allometry
   prerequisites: [isometric-scaling]
 - id: metabolic-rate
   term:
     en: metabolic rate
     vi: tốc độ trao đổi chất
-  home: F1/08-biological-scaling
+  home: F1/08-biological-scaling/02-bio-kleiber
   prerequisites: []
 - id: kleiber-law
   term:
     en: Kleiber's law
     vi: định luật Kleiber
-  home: F1/08-biological-scaling
+  home: F1/08-biological-scaling/02-bio-kleiber
   prerequisites: [allometric-scaling, metabolic-rate]
 - id: power-law
   term:
@@ -187,25 +188,25 @@
     vi: luật lũy thừa
   forms:
     en: [power laws]
-  home: F1/09-power-laws
+  home: F1/09-power-laws/01-pwl-log-log
   prerequisites: [scaling-exponent, logarithmic-scale]
 - id: power-law-tail
   term:
     en: power-law tail
     vi: đuôi lũy thừa
-  home: F1/09-power-laws
+  home: F1/09-power-laws/04-pwl-likelihood
   prerequisites: [power-law]
 - id: gutenberg-richter-law
   term:
     en: Gutenberg-Richter law
     vi: định luật Gutenberg-Richter
-  home: F1/09-power-laws
+  home: F1/09-power-laws/03-pwl-gutenberg-richter
   prerequisites: [power-law-tail]
 - id: fractal-dimension
   term:
     en: fractal dimension
     vi: số chiều fractal
-  home: F1/09-power-laws
+  home: F1/09-power-laws/05-pwl-fractals
   prerequisites: [power-law]
 - id: similarity-variable
   term:
@@ -1011,6 +1012,7 @@
 - id: impulse-response
   term:
     en: impulse response
+    vi: đáp ứng xung
   forms:
     en: [impulse responses]
   home: F4/04-delta/05-dlt-response
@@ -1026,28 +1028,32 @@
 - id: response-by-convolution
   term:
     en: response by convolution
+    vi: đáp ứng bằng tích chập
   home: F4/04-delta/05-dlt-response
   prerequisites: [impulse-response]
 - id: transfer-function
   term:
     en: transfer function
+    vi: hàm truyền
   forms:
     en: [transfer functions]
-  home: F4/05-laplace
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [impulse-response]
 - id: pole-of-a-response
   term:
     en: pole of a response
+    vi: cực của đáp ứng
   forms:
-    en: [poles of a response]
-  home: F4/05-laplace
+    en: [poles of a response, pole of the response, poles of the response]
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
 - id: step-response
   term:
     en: step response
+    vi: đáp ứng bậc thang
   forms:
     en: [step responses]
-  home: F4/05-laplace
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
 - id: square-root-spreading
   term:

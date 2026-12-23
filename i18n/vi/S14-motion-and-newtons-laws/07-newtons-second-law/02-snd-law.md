@@ -64,7 +64,7 @@ Khi bạn tìm một gia tốc từ $a = F_\text{net} / m$, đơn vị của câ
 Các đơn vị cũng giải thích các độ dốc của @sec:snd-pull-and-response. Độ dốc của đồ thị $a$ theo $F$ là \qty{1.98}{m/s^2} cho mỗi niutơn, tức là $1{,}98$ cho mỗi kilôgam. Theo định luật 2 Newton nó phải là $1/m = 1/(\qty{0.500}{kg}) = 2{,}00$ cho mỗi kilôgam, và hai giá trị phù hợp với nhau trong phạm vi sai số.
 
 ::: example ex:snd-car-acceleration (Gia tốc của một ô tô)
-Một ô tô có khối lượng $m = \qty{1200}{kg}$ xuất phát từ trạng thái đứng yên trên một con đường nằm ngang. Lực đẩy về phía trước của mặt đường lên các lốp xe là $F_1 = \qty{3400}{N}$. Lực cản của không khí và các lực khác hướng về phía sau cộng lại thành $F_2 = \qty{400}{N}$ (các giá trị bịa ra). Tìm gia tốc của ô tô, và thời gian nó cần để đạt \qty{100}{km/h} nếu các lực giữ nguyên.
+Một ô tô có khối lượng $m = \qty{1200}{kg}$ xuất phát từ trạng thái đứng yên trên một con đường nằm ngang. Lực đẩy về phía trước của mặt đường lên các lốp xe là $F_1 = \qty{3400}{N}$. Lực cản của không khí và các lực khác hướng về phía sau cộng lại thành $F_2 = \qty{400}{N}$ (các số liệu giả định). Tìm gia tốc của ô tô, và thời gian nó cần để đạt \qty{100}{km/h} nếu các lực giữ nguyên.
 
 Chọn chiều chuyển động là chiều dương, như ở @fig:snd-car-forces. Trọng lượng của ô tô và lực đẩy lên của mặt đường cân bằng nhau, nên chỉ các lực dọc theo mặt đường được tính. Hợp lực là
 $$ F_\text{net} = F_1 - F_2 = \qty{3000}{N}, $$

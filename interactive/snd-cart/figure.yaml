@@ -1,0 +1,75 @@
+# S14, chapter 7, fig:snd-cart. The class cart on a level track with no friction, pulled from rest by a steady pull F
+# (CART of figs/S14/_s14_07a.py). The pull is the net force, so a = F/m, v = a t and x = a t²/2. The reader sets the
+# pull, the mass and the time t; panel (a) draws the cart at 0, t/4, t/2, 3t/4 and t, panel (b) draws its velocity
+# against the time up to t, beside the three lines of the text. At the start values, 0.40 N on 0.50 kg up to 2.0 s,
+# it is the still figs/S14/s14-07-cart.py: 0.80 m/s², the cart at 0, 0.10, 0.40, 0.90 and 1.60 m.
+inputs:
+  - key: F
+    label:
+      en: "Pull on the cart, <var>F</var> (N)"
+      vi: "Lực kéo lên xe đẩy, <var>F</var> (N)"
+    min: 0.1
+    max: 0.8
+    step: 0.01
+    start: 0.4
+  - key: m
+    label:
+      en: "Mass of the cart, <var>m</var> (kg)"
+      vi: "Khối lượng của xe đẩy, <var>m</var> (kg)"
+    min: 0.5
+    max: 1.5
+    step: 0.01
+    start: 0.5
+  - key: t
+    label:
+      en: "Time from the start, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc xuất phát, <var>t</var> (s)"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 2
+readout:
+  - key: a
+    label:
+      en: "Acceleration, <var>a</var> = <var>F</var>/<var>m</var>"
+      vi: "Gia tốc, <var>a</var> = <var>F</var>/<var>m</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: v
+    label:
+      en: "Velocity at the time <var>t</var>, <var>v</var>"
+      vi: "Vận tốc ở thời điểm <var>t</var>, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: x
+    label:
+      en: "Distance from the start, <var>x</var>"
+      vi: "Quãng đường từ lúc xuất phát, <var>x</var>"
+    unit: "m"
+    digits: 2
+say:
+  rest:
+    en: "At t = 0 the cart is at rest. With no friction the pull of {F} N is the net force, and it gives the cart {a} m/s²."
+    vi: "Lúc t = 0 xe đẩy đứng yên. Khi không có ma sát, lực kéo {F} N là hợp lực, và nó cho xe đẩy gia tốc {a} m/s²."
+  moving:
+    en: "With no friction the pull is the net force, so a = F/m = {F}/{m} = {a} m/s². After {t} s the cart moves at {v} m/s and has gone {x} m."
+    vi: "Khi không có ma sát, lực kéo là hợp lực, nên a = F/m = {F}/{m} = {a} m/s². Sau {t} s xe đẩy chuyển động với {v} m/s và đã đi được {x} m."
+checks:
+  # the still and the text: 0.40 N on 0.50 kg gives 0.80 m/s²; after 2.0 s, 1.6 m/s and 1.6 m
+  - in: {}
+    out: {a: 0.8, v: 1.6, x: 1.6, say: moving}
+  # twice the pull: 1.6 m/s²
+  - in: {F: 0.8}
+    out: {a: 1.6, v: 3.2, x: 3.2, say: moving}
+  # twice the mass: 0.40 m/s²
+  - in: {m: 1}
+    out: {a: 0.4, v: 0.8, x: 0.8, say: moving}
+  # ex:snd-proportion: 0.30 N on 0.50 kg gives 0.60 m/s², 0.45 N on 1.00 kg gives 0.45 m/s²
+  - in: {F: 0.3}
+    out: {a: 0.6, v: 1.2, x: 1.2}
+  - in: {F: 0.45, m: 1}
+    out: {a: 0.45, v: 0.9, x: 0.9}
+  - in: {t: 0}
+    out: {a: 0.8, v: 0, x: 0, say: rest}
+  - in: {F: 0.8, t: 1.5}
+    out: {a: 1.6, v: 2.4000000000000004, x: 1.8000000000000003, say: moving}
