@@ -1,7 +1,7 @@
 ---
 title: Phương trình trên lưới
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/06-pde-grids.md
-source_hash: "f5d8abae"
+source_hash: "960fe4c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Nhiệt lan qua nước đứng yên với $D = \qty{1.43e-7}{m^2/s}$, trên lư
 
 $$ \Delta t_\mathrm{max} = \frac{h^2}{2D} = \frac{(\qty{1e-3}{m})^2}{2\times\qty{1.43e-7}{m^2/s}} = \qty{3.4965}{s} . $$
 
-Theo @eq:pde-width, độ rộng \qty{1}{cm} cần $\sigma^2/(2D) = \qty{349.65}{s}$, tức $100$ bước.
+Theo @eq:pde-width, độ rộng \qty{1}{cm} cần $\sigma^2/(2D) = (\qty{1e-2}{m})^2/(2\times\qty{1.43e-7}{m^2/s}) = \qty{349.65}{s}$, tức $100$ bước.
 
 *Kiểm tra.* Số bước là $(\sigma/h)^2 = 100$, với mọi vật liệu. Với lưới \qty{0.5}{mm}, bước giảm còn \qty{0.87413}{s} và lần chạy cần 400 bước trên số điểm gấp đôi, tức gấp tám lần công sức.
 :::

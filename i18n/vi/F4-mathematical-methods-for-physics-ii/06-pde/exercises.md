@@ -107,7 +107,7 @@ Cũng trạm ấy còn ghi được sóng theo ngày. @fig:pde-exr-daily cho th�
 :::
 
 ::: figure fig:pde-exr-daily {fig=f4-06-exr-daily width=1}
-Sóng theo ngày ở Lincoln vào mùa hè năm 2024, nhiệt độ đất theo giờ trừ đi trung bình của từng ngày. Các chấm là trung bình của mỗi giờ theo giờ địa phương ở \qty{5}{cm}, \qty{10}{cm} và \qty{20}{cm}, còn các đường cong là hàm cosin theo ngày khớp được. Biên độ nhỏ dần và đỉnh đến muộn dần theo độ sâu, như sóng theo năm, nhưng trên vài centimét thay vì vài mét.
+Sóng theo ngày ở Lincoln vào mùa hè năm 2024, nhiệt độ đất theo giờ trừ đi trung bình của từng ngày. Các chấm là trung bình của mỗi giờ theo giờ địa phương ở \qty{5}{cm}, \qty{10}{cm} và \qty{20}{cm}, còn các đường cong là hàm cosin theo ngày khớp được. Biên độ nhỏ dần và đỉnh đến muộn dần theo độ sâu, như sóng theo năm, nhưng trên vài xentimét thay vì vài mét.
 :::
 
 ::: exercise exr:pde-point-release {level=1 kind=computation}

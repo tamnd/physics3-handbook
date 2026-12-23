@@ -63,7 +63,7 @@ Heat spreads through still water with $D = \qty{1.43e-7}{m^2/s}$, on a grid of s
 
 *Solution.* By @eq:pde-stability,
 $$ \Delta t_\mathrm{max} = \frac{h^2}{2D} = \frac{(\qty{1e-3}{m})^2}{2\times\qty{1.43e-7}{m^2/s}} = \qty{3.4965}{s} . $$
-By @eq:pde-width, the width \qty{1}{cm} takes $\sigma^2/(2D) = \qty{349.65}{s}$, which is $100$ steps.
+By @eq:pde-width, the width \qty{1}{cm} takes $\sigma^2/(2D) = (\qty{1e-2}{m})^2/(2\times\qty{1.43e-7}{m^2/s}) = \qty{349.65}{s}$, which is $100$ steps.
 
 *Check.* The number of steps is $(\sigma/h)^2 = 100$, whatever the material. For a grid of \qty{0.5}{mm} the step falls to \qty{0.87413}{s} and the run needs 400 steps on twice as many points, eight times the work.
 :::
