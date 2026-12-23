@@ -10,11 +10,11 @@ from _q1_01 import rows
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-ALT = ("A graph of the current to the collector, from 0 to 350 scale divisions, against the accelerating voltage from "
-       "0 to 16 V. The current is zero up to about 1 V, rises to a peak of about 170 divisions near 4.8 V, falls "
-       "steeply to about 40 divisions near 5.8 V, rises again to a peak of 270 divisions near 9.6 V, falls to about 75 "
-       "divisions near 11.2 V and rises to a third peak of about 330 divisions near 14.6 V. Dashed vertical lines mark "
-       "the three peaks, and double arrows between them are labelled 4.79 V and 5.04 V.")
+ALT = ("A graph of a current in scale divisions from 0 to 350 against the accelerating voltage from 0 to 16 V. Dots "
+       "joined by straight lines rise from 0 to a peak of about 168 at 4.76 V, fall to about 40 near 5.8 V, rise to a "
+       "higher peak of about 270 at 9.55 V, fall to about 76 near 11.2 V and rise to a third peak of about 335 at 14.59 "
+       "V before they fall again. Dashed vertical lines mark the three peaks. Double arrows between them are labelled "
+       "4.79 V and 5.04 V.")
 
 PTS = [(float(r["voltage_V"]), float(r["current_div"])) for r in rows("franck-hertz1914", "kurven")
        if r["curve"] == "3"]

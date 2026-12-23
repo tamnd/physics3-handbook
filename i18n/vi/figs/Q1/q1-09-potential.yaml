@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-09-potential.py in Vietnamese.
+'cathode': 'catôt'
+'grid': 'lưới'
+'collector': 'cực góp'
+'turned back': 'quay lại'
+'A graph of the kinetic energy of an electron from 0 to 8 eV against its place in the tube, from the cathode at 0 through the grid at L to the collector a quarter of L further. A dashed horizontal line marks 4.9 eV. Three lines start at 0 at the cathode. The line for 4.5 V rises straight to 4.5 eV at the grid and falls to 3.0 eV at the collector. The line for 5.5 V rises to 4.9 eV, drops to 0, rises to 0.6 eV at the grid and falls to 0 inside the gap, where it is labelled turned back. The line for 8.0 V rises to 4.9 eV, drops to 0, rises to 3.1 eV at the grid and ends at 1.6 eV at the collector. A key at the top left names the three lines.': 'Đồ thị động năng của electron từ 0 tới 8 eV theo vị trí của nó trong ống, từ catôt ở 0 qua lưới ở L tới cực góp xa thêm một phần tư L. Một đường ngang nét đứt đánh dấu 4,9 eV. Ba đường bắt đầu ở 0 tại catôt. Đường ứng với 4,5 V tăng thẳng tới 4,5 eV tại lưới và giảm xuống 3,0 eV tại cực góp. Đường ứng với 5,5 V tăng tới 4,9 eV, rơi về 0, tăng tới 0,6 eV tại lưới và giảm về 0 trong khe, nơi nó được ghi quay lại. Đường ứng với 8,0 V tăng tới 4,9 eV, rơi về 0, tăng tới 3,1 eV tại lưới và kết thúc ở 1,6 eV tại cực góp. Một chú giải ở góc trên bên trái gọi tên ba đường.'

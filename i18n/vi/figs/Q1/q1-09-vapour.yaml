@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-09-vapour.py in Vietnamese.
+'temperature (°C)': 'nhiệt độ (°C)'
+'p (Pa)': 'p (Pa)'
+'(a)~vapour pressure': '(a)~áp suất hơi'
+'mean free path (mm)': 'quãng đường tự do trung bình (mm)'
+'(b)~mean free path': '(b)~quãng đường tự do trung bình'
+'Two panels against the temperature from 100 to 220 degrees Celsius. Panel a: the vapour pressure of mercury on a logarithmic axis from 10 to ten thousand pascal rises as a slightly bent line from about 40 Pa to about 4300 Pa. A narrow band near 112 degrees is labelled 1914, and a wide band from 140 to 200 degrees is labelled 2006. Panel b: the mean free path for exciting collisions on a logarithmic axis from 0.01 to 1 millimetre falls from about 0.6 mm to about 0.008 mm. A dot at 180 degrees marks 0.025 mm.': 'Hai hình theo nhiệt độ từ 100 tới 220 độ C. Hình a: áp suất hơi của thuỷ ngân trên một trục logarit từ 10 tới mười nghìn pascal tăng theo một đường hơi cong từ khoảng 40 Pa tới khoảng 4300 Pa. Một dải hẹp gần 112 độ ghi 1914, và một dải rộng từ 140 tới 200 độ ghi 2006. Hình b: quãng đường tự do trung bình của các va chạm kích thích trên một trục logarit từ 0,01 tới 1 milimét giảm từ khoảng 0,6 mm xuống khoảng 0,008 mm. Một chấm ở 180 độ đánh dấu 0,025 mm.'
