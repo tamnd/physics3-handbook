@@ -187,12 +187,14 @@
 - id: saturation-vapour-pressure
   term:
     en: saturation vapour pressure
-  home: B1/07-boiling-freezing-and-pressure
+    vi: áp suất hơi bão hòa
+  home: B1/07-boiling-freezing-and-pressure/03-bol-boiling-point
   prerequisites: [temperature, ideal-gas]
 - id: boiling-point
   term:
     en: boiling point
-  home: B1/07-boiling-freezing-and-pressure
+    vi: nhiệt độ sôi
+  home: B1/07-boiling-freezing-and-pressure/03-bol-boiling-point
   prerequisites: [saturation-vapour-pressure]
 - id: pressure-cooker
   term:
