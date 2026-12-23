@@ -1,0 +1,55 @@
+# T1, chapter 11, fig:mxr-surface. The energy U(S, V) of one mole of nitrogen, as an ideal gas with C_V = 5R/2
+# (sec:mxr-relations), with its entropy counted from the state A at 300 K and 24.94 L. The sliders set the volume and
+# the entropy of a state on the surface; the readouts give its temperature, pressure and energy. The first two are
+# slopes of the surface. At the start values the state is A, as in the still picture figs/T1/t1-11-surface.py.
+inputs:
+  - key: v
+    label:
+      en: "Volume, <var>V</var> (L)"
+      vi: "Thể tích, <var>V</var> (L)"
+    min: 10
+    max: 40
+    step: 0.01
+    start: 24.94
+  - key: s
+    label:
+      en: "Entropy above that of A, <var>S</var> − <var>S</var><sub>A</sub> (J/K)"
+      vi: "Entropy so với trạng thái A, <var>S</var> − <var>S</var><sub>A</sub> (J/K)"
+    min: -5
+    max: 5
+    step: 0.1
+    start: 0
+readout:
+  - key: t
+    label:
+      en: "Temperature, the slope along the entropy"
+      vi: "Nhiệt độ, độ dốc theo entropy"
+    unit: "K"
+    digits: 1
+  - key: p
+    label:
+      en: "Pressure, minus the slope along the volume"
+      vi: "Áp suất, độ dốc theo thể tích đổi dấu"
+    unit: "kPa"
+    digits: 2
+  - key: u
+    label:
+      en: "Energy"
+      vi: "Năng lượng"
+    unit: "kJ"
+    digits: 3
+say:
+  state:
+    en: "At {v} L and {s} J/K above A, the gas has the temperature {t} K, the pressure {p} kPa and the energy {u} kJ."
+    vi: "Ở {v} L và {s} J/K trên A, khí có nhiệt độ {t} K, áp suất {p} kPa và năng lượng {u} kJ."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # the state A of fig:mxr-held and fig:mxr-surface
+  - in: {}
+    out: {t: 300, p: 100.01358401764234, u: 6.2358469635, say: state}
+  # squeezed to 10 L at the entropy of A
+  - in: {v: 10}
+    out: {t: 432.3941746574894, p: 359.51252014306584, u: 8.987813003576646}
+  # the low corner of the surface
+  - in: {v: 40, s: -5}
+    out: {t: 195.2489008045014, p: 40.584742173615425, u: 4.0584742173615425}

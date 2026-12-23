@@ -1,0 +1,72 @@
+# S14, chapter 5, fig:tdm-two-balls (sec:tdm-independent). Two balls leave the edge of a table 0.80 m high at the same
+# instant, pictured every 0.05 s. Ball A drops from rest, and ball B leaves horizontally at the speed the reader
+# sets. The reader also sets the time, which shows the flashes up to it. At every flash the two balls are at the
+# same height, whatever the speed of B, and they land together at 0.404 s. The start values are those of the still:
+# 1.5 m/s and all nine flashes, to 0.40 s.
+inputs:
+  - key: v
+    label:
+      en: "Launch speed of ball B (m/s)"
+      vi: "Tốc độ ném của quả bóng B (m/s)"
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 0.4
+    step: 0.05
+    start: 0.4
+readout:
+  - key: tt
+    label:
+      en: "Time of the flash"
+      vi: "Thời điểm chớp sáng"
+    unit: "s"
+    digits: 2
+  - key: y
+    label:
+      en: "Fall of each ball"
+      vi: "Độ rơi của mỗi quả bóng"
+    unit: "cm"
+    digits: 1
+  - key: x
+    label:
+      en: "Ball B across"
+      vi: "Quả bóng B theo chiều ngang"
+    unit: "cm"
+    digits: 1
+say:
+  start:
+    en: "At the first flash both balls are at the edge of the table. Move the time to see them fall."
+    vi: "Ở lần chớp sáng đầu tiên, cả hai quả bóng ở mép bàn. Kéo thời gian để xem chúng rơi."
+  zero:
+    en: "With no launch speed ball B drops like ball A, so the two pictures lie on top of each other at every flash."
+    vi: "Khi không có tốc độ ném, quả bóng B rơi như quả bóng A, nên hai hình trùng nhau ở mỗi lần chớp sáng."
+  example:
+    en: "This is the strobe picture of the text. At every flash the two balls are at the same height, and ball B is 7.5 cm farther across each time."
+    vi: "Đây là ảnh hoạt nghiệm trong bài. Ở mỗi lần chớp sáng hai quả bóng cao bằng nhau, và mỗi lần quả bóng B đi thêm 7,5 cm theo chiều ngang."
+  base:
+    en: "At {tt} s both balls have fallen {y} cm, whatever the launch speed. Ball B is {x} cm across. The two balls land together, at 0.404 s."
+    vi: "Ở {tt} s cả hai quả bóng đã rơi {y} cm, dù tốc độ ném là bao nhiêu. Quả bóng B cách mép bàn {x} cm theo chiều ngang. Hai quả bóng chạm sàn cùng lúc, ở 0,404 s."
+# The values, from python3: at the flash n = round(t / 0.05), tt = 0.05 n, the fall y = 100 g tt^2 / 2 cm and
+# ball B is x = 100 v tt cm across. The say is start at the first flash; else zero with no launch speed; else
+# example at 1.5 m/s and the ninth flash; else base.
+checks:
+  # the start values: the still, 60 cm across and 78.5 cm down at 0.40 s
+  - in: {}
+    out: {n: 8, tt: 0.4, y: 78.48, x: 60.0, say: example}
+  # check 1: 3.0 m/s, pictures 15 cm apart, the same fall
+  - in: {v: 3}
+    out: {n: 8, tt: 0.4, y: 78.48, x: 120.0, say: base}
+  - in: {v: 3, t: 0.05}
+    out: {n: 1, x: 15.0, y: 1.22625, say: base}
+  - in: {t: 0.2}
+    out: {n: 4, tt: 0.2, y: 19.62, x: 30.0, say: base}
+  - in: {v: 0}
+    out: {y: 78.48, x: 0, say: zero}
+  - in: {t: 0}
+    out: {n: 0, y: 0, x: 0, say: start}

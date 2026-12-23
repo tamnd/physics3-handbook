@@ -8,9 +8,9 @@ reviewed_by: ""
 
 *Âm thanh.*
 
-- Âm thanh là một sóng dọc của áp suất. Mỗi lớp không khí chuyển động tới lui quanh chỗ của nó, và hình mẫu áp suất cao và thấp truyền đi.
+- Âm thanh là một sóng dọc của áp suất. Mỗi lớp không khí chuyển động tới lui quanh chỗ của nó, và dãy xen kẽ các vùng áp suất cao và thấp truyền đi.
 - Trong không khí khô, tốc độ âm thanh tăng theo $\sqrt{T}$, $v = \qty{331.45}{m/s}\,\sqrt{T/\qty{273.15}{K}}$ (@eq:mus-sound-speed): $\qty{343.36}{m/s}$ ở $\qty{20}{°C}$, và thêm $\qty{0.59}{m/s}$ cho mỗi độ.
-- Một sóng đi được một bước sóng trong mỗi chu kì, nên $v = f\lambda$ (@eq:mus-wave-speed). Nguồn đặt $f$, và không khí đặt $v$.
+- Một sóng đi được một bước sóng trong mỗi chu kì, nên $v = f\lambda$ (@eq:mus-wave-speed). Nguồn âm quyết định $f$, còn không khí quyết định $v$.
 - Tai nghe tần số như cao độ, từ khoảng $\qty{20}{Hz}$ tới $\qty{20}{kHz}$. Một quãng tám là thừa số 2 về tần số.
 - Độ to là biên độ. Mức cường độ âm là $L_p = 20\log_{10}(p/p_0)\ \mathrm{dB}$ với $p_0 = \qty{20}{µPa}$ (@eq:mus-decibel); biên độ gấp đôi thêm 6 dB.
 

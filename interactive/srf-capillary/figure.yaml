@@ -1,0 +1,70 @@
+# B1, chapter 8, fig:srf-tubes. A glass tube of inner radius r in water at 20 °C or in mercury, cut along its axis.
+# The reader sets r, the contact angle theta_c and the liquid (0 water, 1 mercury). The column stands at Jurin's
+# height h = 2 gamma cos(theta_c)/(rho g r) (eq:srf-jurin) above the level outside, and below it when theta_c is
+# above 90°. Water: gamma = 0.0727 N/m and rho = 998.2 kg/m^3 (tbl:srf-gamma), so
+# 2 l_c^2 = 1.4848e-5 m^2 as LC2 in figs/B1/_b1_08.py. Mercury: gamma = 0.465 N/m and rho = 13600 kg/m^3, the values
+# of ex:srf-capillary-lengths and exr:srf-mercury. g = 9.81 m/s^2. The radius stays below 2 mm, under l_c = 2.72 mm,
+# where eq:srf-jurin holds. The heights are drawn to scale; the width of the tube is not.
+inputs:
+  - key: r
+    label:
+      en: "Inner radius of the tube, <var>r</var> (mm)"
+      vi: "Bán kính trong của ống, <var>r</var> (mm)"
+    min: 0.2
+    max: 2
+    step: 0.05
+    start: 0.5
+  - key: theta
+    label:
+      en: "Contact angle, <var>θ</var><sub>c</sub> (°)"
+      vi: "Góc tiếp xúc, <var>θ</var><sub>c</sub> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 0
+  - key: liq
+    label:
+      en: "Liquid: 0 water, 1 mercury"
+      vi: "Chất lỏng: 0 là nước, 1 là thủy ngân"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: cos
+    label: "cos <var>θ</var><sub>c</sub>"
+    digits: 4
+  - key: h
+    label:
+      en: "height above the level outside, <var>h</var>"
+      vi: "độ cao so với mực bên ngoài, <var>h</var>"
+    unit: "mm"
+    digits: 2
+say:
+  rise:
+    en: "The angle θc is below 90°, so the wall pulls the column up. It stands {h} mm above the level outside."
+    vi: "Góc θc nhỏ hơn 90°, nên thành ống kéo cột chất lỏng lên. Cột đứng cao hơn mực bên ngoài {h} mm."
+  flat:
+    en: "At θc = 90° the wall pulls neither up nor down, and the column stays at the level outside."
+    vi: "Khi θc = 90°, thành ống không kéo lên cũng không kéo xuống, và cột đứng ngang mực bên ngoài."
+  fall:
+    en: "The angle θc is above 90°, so the column sinks. It stands {hd} mm below the level outside."
+    vi: "Góc θc lớn hơn 90°, nên cột chất lỏng tụt xuống. Cột đứng thấp hơn mực bên ngoài {hd} mm."
+# ex:srf-tube: water in clean glass (theta_c = 0), r = 0.50 mm, h = 0.0297 m = 2.97 cm. The text after it: h goes as
+# 1/r, so r = 1.0 mm gives 1.48 cm (figs/B1/b1-08-tubes.py draws 0.5, 1 and 2 mm).
+# exr:srf-mercury (a): wax, theta_c = 107°, cos = -0.2924, r = 0.50 mm: 8.68 mm below the level outside.
+# sec:srf-capillary-rise, the paragraph on mercury: theta_c = 140°, r = 0.50 mm: h = -1.07 cm.
+# exr:srf-mercury (b): mercury, r = 1.0 mm: 5.34 mm below the level outside.
+checks:
+  - in: {r: 0.5, theta: 0, liq: 0}
+    out: {h: 29.696675218247073, cos: 1, say: rise}
+  - in: {r: 1, theta: 0, liq: 0}
+    out: {h: 14.848337609123536, say: rise}
+  - in: {r: 0.5, theta: 107, liq: 0}
+    out: {h: -8.682467558156343, hd: 8.682467558156343, cos: -0.29237170472273666, say: fall}
+  - in: {r: 0.5, theta: 140, liq: 1}
+    out: {h: -10.679698568397336, cos: -0.7660444431189779, say: fall}
+  - in: {r: 1, theta: 140, liq: 1}
+    out: {h: -5.339849284198668, hd: 5.339849284198668, say: fall}
+  - in: {r: 0.5, theta: 90, liq: 0}
+    out: {say: flat}

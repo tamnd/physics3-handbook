@@ -1,12 +1,12 @@
 ---
 title: Dây đàn
 source: content/B1-physics-of-everyday-things/09-music/02-mus-strings.md
-source_hash: "c264555a"
+source_hash: "b6657525"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy căng một sợi dây chun giữa ngón cái và ngón trỏ rồi gảy nó. Căng nó thêm và gảy lại, tiếng bựt cao hơn. Giờ hãy giữ sợi chun ở cùng độ căng nhưng kẹp nó ở giữa, để chỉ một nửa của nó dao động được. Nốt nhạc lại vọt lên. Một cây guitar dùng cả hai mẹo. Các khóa đàn đặt độ mạnh mà mỗi dây kéo, và các phím đàn đặt phần dây được dao động. Mẹo thứ ba nằm trong chính các dây, dày ở phía dưới cần đàn và mảnh ở phía trên. Cái gì đặt cao độ của một dây, và ba điều đó thay đổi nó ra sao?
+Hãy căng một sợi dây chun giữa ngón cái và ngón trỏ rồi gảy nó. Căng nó thêm và gảy lại, tiếng bựt cao hơn. Giờ hãy giữ sợi chun ở cùng độ căng nhưng kẹp nó ở giữa, để chỉ một nửa của nó dao động được. Nốt nhạc lại vọt lên. Một cây guitar dùng cả hai mẹo. Các khóa đàn đặt độ mạnh mà mỗi dây kéo, và các phím đàn đặt phần dây được dao động. Mẹo thứ ba nằm trong chính các dây, dày ở phía dưới cần đàn và mảnh ở phía trên. Cái gì quyết định cao độ của một dây, và ba điều đó thay đổi nó ra sao?
 
 ## Một sóng trên dây
 
@@ -16,7 +16,7 @@ Hãy giật một đầu của một sợi dây thừng dài buộc vào cột, 
 Một cái bướu chạy sang phải dọc theo một dây có lực căng $F_\mathrm{T}$. Một đoạn ngắn của dây ở phía trước cái bướu bị lực căng kéo ở mỗi đầu. Hai lực kéo hướng dọc theo dây, và tổng của chúng hướng ngang dây và đẩy đoạn dây sang bên. Độ dốc của cái bướu được vẽ lớn hơn so với trên một dây thật.
 :::
 
-Mỗi đoạn nhỏ của dây bị lực căng kéo ở cả hai đầu. Ở chỗ dây thẳng, hai lực kéo triệt tiêu nhau. Ở chỗ dây cong thì không, và tổng của chúng kéo đoạn dây về phía đường thẳng. Lực căng lớn hơn cho lực kéo lớn hơn, nên mỗi đoạn được đặt vào chuyển động sớm hơn, và cái bướu chạy nhanh hơn. Một dây nặng hơn có nhiều khối lượng hơn trong mỗi đoạn cần đẩy, nên cái bướu chạy chậm hơn. M2 tìm tốc độ từ phương trình sóng (@eq:weq-speed):
+Mỗi đoạn nhỏ của dây bị lực căng kéo ở cả hai đầu. Ở chỗ dây thẳng, hai lực kéo triệt tiêu nhau. Ở chỗ dây cong thì không, và tổng của chúng kéo đoạn dây về phía trong của chỗ cong. Lực căng lớn hơn cho lực kéo lớn hơn, nên mỗi đoạn được đặt vào chuyển động sớm hơn, và cái bướu chạy nhanh hơn. Một dây nặng hơn có nhiều khối lượng hơn trong mỗi đoạn cần đẩy, nên cái bướu chạy chậm hơn. M2 tìm tốc độ từ phương trình sóng (@eq:weq-speed):
 $$ v = \sqrt{\frac{F_\mathrm{T}}{\mu}} , $$ {#eq:mus-string-speed}
 trong đó $\mu$ là khối lượng của mỗi mét dây, tức mật độ khối lượng dài. Định luật đúng cho một dây mảnh, mềm, có độ dốc nhỏ ở mọi chỗ. Các đơn vị khớp nhau: $\mathrm{N}/(\mathrm{kg/m})$ là $\mathrm{m^2/s^2}$.
 
@@ -34,7 +34,7 @@ Bốn mode đầu tiên của một dây có chiều dài $L$ cố định ở h
 
 Mode $n$ có bước sóng $\lambda_n = 2L/n$. Tần số của nó là tốc độ chia cho bước sóng, $f_n = v/\lambda_n$, và cùng với @eq:mus-string-speed điều này cho
 $$ f_n = \frac{n}{2L}\sqrt{\frac{F_\mathrm{T}}{\mu}}, \qquad n = 1, 2, 3, \dots $$ {#eq:mus-string-modes}
-Đây là định luật của dây, như M2 suy ra (@eq:stw-string-frequencies). Nó đúng cho một dây mảnh, mềm, có một mật độ khối lượng dài, cố định ở hai đầu và dao động với biên độ nhỏ. Các tần số là bội nguyên của tần số thấp nhất, tần số cơ bản $f_1$. Các bội này là các [hoạ âm]{.idx} của dây, và [tần số cơ bản]{.idx} là cao độ mà ta nghe.
+Đây là định luật của dây, như M2 suy ra (@eq:stw-string-frequencies). Nó đúng cho một dây mảnh, mềm, có mật độ khối lượng dài như nhau ở mọi chỗ, cố định ở hai đầu và dao động với biên độ nhỏ. Các tần số là bội nguyên của tần số thấp nhất, tần số cơ bản $f_1$. Các bội này là các [hoạ âm]{.idx} của dây, và [tần số cơ bản]{.idx} là cao độ mà ta nghe.
 
 Một dây được gảy dao động ở nhiều mode cùng lúc. @fig:mus-harmonics cho thấy tần số của các mode đầu tiên của dây A trên một cây guitar. Chúng nằm trên một đường thẳng qua gốc. Tai nghe hỗn hợp này như một nốt ở cao độ $f_1$, được các mode khác tô màu. Ở phần sau của chương, hỗn hợp này trở thành âm sắc của nốt.
 
@@ -75,7 +75,7 @@ Phím đàn thay đổi chiều dài. Ấn dây xuống một phím, và chỉ p
 
 ## Sáu dây của một cây guitar
 
-Một cây guitar ở cách lên dây chuẩn có sáu dây cùng chiều dài, $\qty{650}{mm}$, lên ở E2, A2, D3, G3, B3 và E4, từ $\qty{82.41}{Hz}$ tới $\qty{329.63}{Hz}$. Nốt cao nhất gấp bốn lần nốt thấp nhất. Nếu cả sáu dây có cùng mật độ khối lượng dài, dây trên cùng sẽ cần lực căng gấp mười sáu lần dây dưới cùng. Điều đó sẽ uốn cần đàn không đều và làm đứt đầu mảnh. Vì vậy người làm đàn cho các dây lực căng gần bằng nhau, và làm các dây trầm nặng hơn.
+Một cây guitar ở cách lên dây chuẩn có sáu dây cùng chiều dài, $\qty{650}{mm}$, lên ở E2, A2, D3, G3, B3 và E4, từ $\qty{82.41}{Hz}$ tới $\qty{329.63}{Hz}$. Nốt cao nhất gấp bốn lần nốt thấp nhất. Nếu cả sáu dây có cùng mật độ khối lượng dài, dây trên cùng sẽ cần lực căng gấp mười sáu lần dây dưới cùng. Điều đó sẽ uốn cần đàn không đều và làm gãy đầu mảnh của cần. Vì vậy người làm đàn cho các dây lực căng gần bằng nhau, và làm các dây trầm nặng hơn.
 
 @tbl:mus-strings hỏi mỗi dây phải nặng bao nhiêu để có lực căng $\qty{70}{N}$. Theo @eq:mus-fundamental, mật độ khối lượng dài là $\mu = F_\mathrm{T}/(2Lf_1)^2$. Với ba dây trên cùng, bảng cũng cho độ rộng của một sợi thép trơn có khối lượng đó.
 
@@ -89,7 +89,7 @@ Một cây guitar ở cách lên dây chuẩn có sáu dây cùng chiều dài, 
 | E2 | 82,41 | 107,1 | 6,099 | dây quấn |
 : Sáu dây của một cây guitar $\qty{650}{mm}$, mỗi dây có lực căng $\qty{70}{N}$, theo @eq:mus-fundamental. Tốc độ là $2Lf_1$. Cột cuối là độ rộng của một sợi thép trơn có khối lượng riêng $\qty{7850}{kg/m^3}$ với mật độ khối lượng dài đó. {#tbl:mus-strings}
 
-Độ rộng của ba dây trên cùng ra gần với các dây bán ở cửa hàng: 0,254, 0,330 và $\qty{0.432}{mm}$ trong một bộ dây nhẹ. @fig:mus-guitar-strings cho thấy các khối lượng. Dây E trầm phải nặng gấp mười sáu lần dây E cao. Một sợi thép trơn sẽ cần rộng gần $\qty{1}{mm}$, và phần sau cho thấy vì sao một sợi như thế kêu sai. Vì vậy ba dây trầm là dây quấn. Một lõi thép mảnh chịu lực căng, và một vòng xoắn dây quấn quanh nó thêm khối lượng mà không thêm nhiều độ cứng.
+Độ rộng của ba dây trên cùng ra gần với các dây bán ở cửa hàng: 0,254; 0,330 và $\qty{0.432}{mm}$ trong một bộ dây nhẹ. @fig:mus-guitar-strings cho thấy các khối lượng. Dây E trầm phải nặng gấp mười sáu lần dây E cao. Một sợi thép trơn sẽ cần rộng gần $\qty{1}{mm}$, và phần sau cho thấy vì sao một sợi như thế kêu sai. Vì vậy ba dây trầm là dây quấn. Một lõi thép mảnh chịu lực căng, và một vòng xoắn dây quấn quanh nó thêm khối lượng mà không thêm nhiều độ cứng.
 
 ::: figure fig:mus-guitar-strings {fig=b1-09-guitar-strings width=0.85}
 Mật độ khối lượng dài của sáu dây của một cây guitar $\qty{650}{mm}$, mỗi dây ở lực căng $\qty{70}{N}$, theo @tbl:mus-strings, trên một trục lôgarit. Phần lớn các dây nặng gấp 1,78 lần dây kế trên; từ B3 tới G3 thừa số là 1,59. Ba dây trơn và ba dây quấn được đánh dấu.

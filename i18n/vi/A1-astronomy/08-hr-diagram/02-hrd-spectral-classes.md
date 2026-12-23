@@ -1,7 +1,7 @@
 ---
 title: Các loại quang phổ
 source: content/A1-astronomy/08-hr-diagram/02-hrd-spectral-classes.md
-source_hash: "7885d3b6"
+source_hash: "f71432bf"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Tỉ số giữa hai thừa số là $e^{20{,}51 - 12{,}20} = 4{,}1 \times 10^3$
 
 Hai ngôi sao cùng loại quang phổ có thể khác nhau nhiều về độ trưng. Rigel và Regulus đều là sao B muộn, và thị sai của chúng cho $M_V = -6{,}9$ với Rigel và $M_V = -0{,}6$ với Regulus [@vanleeuwen2007]. Vậy trong $V$, Rigel có độ trưng lớn hơn khoảng 350 lần. Loại quang phổ của chúng gần nhau, nên nhiệt độ của chúng cũng gần nhau. Theo @eq:str-luminosity-radius, một ngôi sao có độ trưng lớn hơn ở cùng nhiệt độ thì phải lớn hơn.
 
-Các phổ cho thấy sự khác biệt ấy. Antonia Maury ở Harvard tách riêng các sao có vạch sắc, hẹp vào năm 1897, và năm 1909 Ejnar Hertzsprung chỉ ra rằng các sao ấy có độ trưng lớn [@hearnshaw2010, p. 93]. Một sao khổng lồ trải khối lượng của nó trên một thể tích lớn hơn nhiều, nên chất khí ở bề mặt loãng và có áp suất thấp. Các nguyên tử của nó ít va chạm hơn, nên vạch của nó hẹp hơn ở một sao lùn đặc, nơi các va chạm làm vạch rộng ra. Payne thấy áp suất thấp trong khí quyển của các sao có vạch sắc [@hearnshaw2010, p. 94].
+Phổ có phân biệt được sao lớn với sao nhỏ không? Có, nhờ độ rộng của các vạch. Antonia Maury ở Harvard tách riêng các sao có vạch sắc, hẹp vào năm 1897, và năm 1909 Ejnar Hertzsprung chỉ ra rằng các sao ấy có độ trưng lớn [@hearnshaw2010, p. 93]. Một sao khổng lồ trải khối lượng của nó trên một thể tích lớn hơn nhiều, nên chất khí ở bề mặt loãng và có áp suất thấp. Các nguyên tử của nó ít va chạm hơn, nên vạch của nó hẹp hơn ở một sao lùn đặc, nơi các va chạm làm vạch rộng ra. Payne thấy áp suất thấp trong khí quyển của các sao có vạch sắc [@hearnshaw2010, p. 94].
 
 Năm 1943, William Morgan, Philip Keenan và Edith Kellman thêm vào loại quang phổ một phần thứ hai, viết bằng số La Mã [@morgan1943, Introduction]. Lớp I gồm các sao siêu khổng lồ, II các sao khổng lồ sáng, III các sao khổng lồ thường, IV các sao gần khổng lồ và V các sao dãy chính. **Lớp độ trưng** của một ngôi sao là số La Mã ấy, đọc từ các vạch có độ rộng hay độ mạnh phụ thuộc vào áp suất. Chẳng hạn, với các sao A, nó được đọc từ cánh của các vạch hiđrô [@morgan1943]. Mặt Trời là G2 V, Rigel là B8 Ia và Betelgeuse là M2 Ib [@vanleeuwen2007].
 

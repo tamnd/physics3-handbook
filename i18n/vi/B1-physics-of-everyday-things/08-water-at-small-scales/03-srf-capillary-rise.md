@@ -1,7 +1,7 @@
 ---
 title: Sự dâng mao dẫn
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/03-srf-capillary-rise.md
-source_hash: "cf06f321"
+source_hash: "528e3425"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,8 +45,8 @@ với độ dài mao dẫn của @eq:srf-capillary-length. Một vũng nước t
 
 Bây giờ dựng một ống thủy tinh hẹp có bán kính trong $r$ vào nước. Nước dính ướt thủy tinh, nên gần thành ống mặt nước cong lên. Trong một ống hẹp hơn $\ell_\mathrm{c}$, cả mặt nước ngang qua ống cong thành một chỗ lõm, gọi là *mặt khum*. Mặt nước kéo thành ống xuống dọc khắp đường tiếp xúc, và ngược lại thành ống kéo nước lên. Nước leo lên cho tới khi trọng lượng của cột nước cân bằng với lực kéo này (@fig:srf-tubes).
 
-::: figure fig:srf-tubes {fig=b1-08-tubes width=1}
-Sự dâng mao dẫn trong ba ống thủy tinh có bán kính trong khác nhau. Nước đứng cao nhất trong ống hẹp nhất. Bên phải: các lực lên cột nước được nâng lên, bán kính $r$ và chiều cao $h$. Ở thành ống, cột nước bị kéo lên với $\gamma\cos\theta_\mathrm{c}$ trên mỗi mét của đường tiếp xúc dài $2\pi r$, còn trọng lượng $\rho g\,\pi r^2 h$ kéo xuống. Chiều rộng không vẽ theo tỉ lệ.
+::: figure fig:srf-tubes {fig=b1-08-tubes width=1 interactive=srf-capillary}
+Sự dâng mao dẫn trong ba ống thủy tinh có bán kính trong khác nhau. Nước đứng cao nhất trong ống hẹp nhất. Bên phải: các lực lên cột nước được nâng lên, bán kính $r$ và chiều cao $h$. Ở thành ống, cột nước bị kéo lên với $\gamma\cos\theta_\mathrm{c}$ trên mỗi mét của đường tiếp xúc dài $2\pi r$. Trọng lượng $\rho g\,\pi r^2 h$ kéo xuống. Chiều rộng không vẽ theo tỉ lệ. Trong hình động, các thanh trượt đặt bán kính, góc tiếp xúc và chất lỏng, và cột dâng lên hoặc tụt xuống.
 :::
 
 Đường tiếp xúc chạy vòng bên trong ống, dài $2\pi r$. Trên mỗi mét của nó, mặt nước kéo với $\gamma$ dọc theo chính nó. Mặt nước rời thành ống dưới góc $\theta_\mathrm{c}$, nên phần hướng lên của lực mà thành ống kéo nước là $\gamma\cos\theta_\mathrm{c}$. Cột nước phía trên mức bên ngoài có thể tích $\pi r^2 h$ và trọng lượng $\rho g\,\pi r^2 h$. Khi đứng yên, hai lực bằng nhau: $2\pi r\,\gamma\cos\theta_\mathrm{c} = \rho g\,\pi r^2 h$. Vậy chiều cao dâng lên là

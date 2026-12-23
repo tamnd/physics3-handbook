@@ -1,7 +1,7 @@
 ---
 title: Âm thanh
 source: content/B1-physics-of-everyday-things/09-music/01-mus-sound.md
-source_hash: "dcc2cedc"
+source_hash: "ba12e0cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy ngân một nốt trầm với các ngón tay đặt lên cổ họng, và 
 
 ## Một sóng áp suất
 
-Màng loa chuyển động tới rồi lui. Khi tiến tới, nó ép lớp không khí phía trước, và áp suất ở đó tăng lên một chút. Lớp đó đẩy lớp kế tiếp, lớp kế tiếp lại đẩy lớp sau nữa. Khi màng lùi lại, nó để lại một lớp không khí có áp suất thấp hơn áp suất trong phòng một chút. Vậy một kiểu mẫu áp suất cao và thấp chạy ra từ màng loa. Mỗi lớp không khí chỉ dao động qua lại quanh chỗ của nó. Kiểu mẫu này là một sóng âm, và @fig:mus-wave cho thấy nó tại một thời điểm.
+Màng loa chuyển động tới rồi lui. Khi tiến tới, nó ép lớp không khí phía trước, và áp suất ở đó tăng lên một chút. Lớp đó đẩy lớp kế tiếp, lớp kế tiếp lại đẩy lớp sau nữa. Khi màng lùi lại, nó để lại một lớp không khí có áp suất thấp hơn áp suất trong phòng một chút. Vậy một dãy xen kẽ các vùng áp suất cao và thấp chạy ra từ màng loa. Mỗi lớp không khí chỉ dao động qua lại quanh chỗ của nó. Dãy xen kẽ này là một sóng âm, và @fig:mus-wave cho thấy nó tại một thời điểm.
 
 ::: figure fig:mus-wave {fig=b1-09-wave width=1}
 Một sóng âm tại một thời điểm. Trên: các lớp không khí, dồn lại ở chỗ áp suất cao và giãn ra ở chỗ áp suất thấp. Giữa: độ lệch của áp suất so với áp suất trong phòng dọc theo sóng. Dưới: độ dời của mỗi lớp khỏi chỗ đứng yên của nó. Độ dời bằng không ở chỗ áp suất cao nhất và thấp nhất, và lớn nhất ở giữa. Một bước sóng $\lambda$ được đánh dấu. Các thay đổi được vẽ lớn hơn nhiều so với âm thanh thật.
@@ -67,7 +67,7 @@ Một nốt to và một nốt nhỏ có thể có cùng cao độ. Cái thay đ
 
 Vì thế độ to được cho trên một thang lôgarit, bằng đêxiben. Mức cường độ âm của một âm có biên độ áp suất $p$ là
 $$ L_p = 20\log_{10}\frac{p}{p_0}\ \mathrm{dB}, \qquad p_0 = \qty{20}{µPa} . $$ {#eq:mus-decibel}
-Ở đây $p$ và $p_0$ đều là biên độ cùng một loại, và đây là thang mà các máy đo âm dùng. Âm nhỏ nhất là 0 dB, một cuộc nói chuyện ở $\qty{0.02}{Pa}$ là 60 dB, và âm làm đau tai là 120 dB. Một âm có biên độ áp suất gấp đôi thì to hơn 6 dB. Đêxiben và cách tai đánh giá mỗi tần số thuộc về âm học, và M6 bàn về chúng đầy đủ. Trong chương này, độ to và cao độ là hai chuyện riêng: một là biên độ, cái kia là tần số.
+Ở đây $p$ và $p_0$ đều là biên độ. Máy đo âm lấy giá trị căn quân phương của áp suất thay cho biên độ, nên với một âm đơn nó chỉ thấp hơn 3 dB. Âm nhỏ nhất là 0 dB, một cuộc nói chuyện ở $\qty{0.02}{Pa}$ là 60 dB, và âm làm đau tai là 120 dB. Một âm có biên độ áp suất gấp đôi thì to hơn 6 dB. Đêxiben và cách tai đánh giá mỗi tần số thuộc về âm học, và M6 bàn về chúng đầy đủ. Trong chương này, độ to và cao độ là hai chuyện riêng: một là biên độ, cái kia là tần số.
 
 ::: check chk:mus-sound
 1. Bạn thấy tia chớp và nghe tiếng sấm $\qty{6.0}{s}$ sau đó, trong không khí ở $\qty{20}{°C}$. Tia chớp ở cách bao xa?

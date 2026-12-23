@@ -6,9 +6,9 @@ title: The second law
 A student pulls a toy cart with a rubber band and keeps the stretch of the band the same. A phone in a box on the cart records the acceleration of the cart. Look at the graph on the screen of the phone: it stays flat while the stretch stays the same.
 :::
 
-Tie a rubber band to a toy cart and pull it along the floor. Keep the band stretched to the same length, so that the pull stays the same. You soon find that you cannot walk beside the cart at a steady pace. To keep the stretch, you must walk faster and faster, @fig:snd-opening. A phone in a box on the cart records the acceleration of the cart, and its graph stays flat while the stretch stays the same.
+Tie a rubber band to a toy cart and pull it along the floor. Keep the band stretched to the same length, so that the pull stays the same. You soon find that you cannot walk beside the cart at a steady pace: to keep the stretch, you must walk faster and faster, @fig:snd-opening. A phone in a box on the cart records the acceleration of the cart, and its graph stays flat while the stretch stays the same.
 
-The first law of Chapter 6 says what a body does when the net force on it is zero: its velocity stays the same. Here the net force is not zero, and the velocity grows. The question of this chapter is: how does a cart respond to a pull? The chapter measures the response in a class experiment, with a cart and a force sensor. It finds that the acceleration grows with the pull and shrinks with the mass. From this comes Newton's second law, the unit of force and a meaning for mass. Then the chapter uses the law in a fixed method and follows a force that changes. At the end you pull a cart with a rubber band and measure its acceleration with a phone.
+The first law of Chapter 6 says what a body does when the net force on it is zero: its velocity stays the same. Here the net force is not zero, and the velocity grows. The question of this chapter is: how does a cart respond to a pull? A class experiment with a cart and a force sensor shows that the acceleration grows with the pull and shrinks with the mass. From this comes Newton's second law, the unit of force and a meaning for mass. Then the chapter uses the law in a fixed method and follows a force that changes. At the end you pull a cart with a rubber band and measure its acceleration with a phone.
 
 ::: note {for=teachers}
 Goal: the net force sets the acceleration, not the velocity. Ideas that learners bring: motion needs a force in its direction, and many students keep this idea after a first course [@clement1982]. Many also expect a steady pull to give a steady velocity. How to help: before the class experiment of @sec:snd-pull-and-response, let each student sketch the velocity-time graph of a cart under a steady pull. The straight sloping line of the data surprises many. Run it as an interactive lecture demonstration, as in Chapter 6 [@sokoloff1997].
@@ -18,7 +18,7 @@ Goal: the net force sets the acceleration, not the velocity. Ideas that learners
 
 After this chapter you can:
 
-- find from data that the acceleration of a body is proportional to the net force at a fixed mass, and inversely proportional to the mass at a fixed net force;
+- find from data that the acceleration is proportional to the net force at a fixed mass and to $1/m$ at a fixed net force;
 - state Newton's second law with its conditions, and use it for the size and the direction of the acceleration;
 - define the newton from the law, and check the units of an equation;
 - treat mass as the measure of inertia, and find a mass from a known force and a measured acceleration;

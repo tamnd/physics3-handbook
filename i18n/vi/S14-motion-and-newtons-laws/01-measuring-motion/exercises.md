@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/exercises.md
-source_hash: "1bf23dd8"
+source_hash: "2fcf6aed"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy cho mỗi đáp số kèm đơn vị và với số chữ số có nghĩa mà dữ liệu cho phép. Với một loạt số đọc lặp lại, hãy dùng giá trị trung bình và một nửa khoảng biến thiên, như trong @sec:msr-how-sure. Bài tập mức 1 dùng một ý của chương, bài tập mức 2 nối hai ý trở lên, và bài tập mức 3 yêu cầu bạn lập kế hoạch hoặc đánh giá.
+Hãy cho mỗi đáp số kèm đơn vị và với số chữ số có nghĩa mà dữ liệu cho phép. Với một loạt số đọc lặp lại, hãy dùng giá trị trung bình và một nửa khoảng biến thiên, như trong @sec:msr-how-sure. Bài tập mức 1 dùng một ý của chương, còn bài tập mức 2 nối hai ý trở lên. Bài tập mức 3 yêu cầu bạn lập kế hoạch hoặc đánh giá.
 
 ## Đơn vị và lũy thừa của 10
 
@@ -79,7 +79,7 @@ Một người đi xe đạp đi được \qty{1.50}{km} trong 3 min 12 s. Tìm 
 :::
 
 ::: exercise exr:msr-add (Cộng các độ dài) {level=2 kind=computation}
-Một học sinh đi \qty{12.5}{m} dọc hành lang, đo bằng thước dây, rồi \qty{0.37}{m} qua một cửa ra vào, đo bằng thước kẻ, rồi \qty{104}{m} qua một sân, đo bằng cách đếm bước. Tìm tổng độ dài với đúng số chữ số. Độ dài nào trong ba độ dài giới hạn kết quả?
+Một học sinh đi \qty{12.5}{m} dọc hành lang, đo bằng thước dây, rồi \qty{0.37}{m} qua một cửa ra vào, đo bằng thước kẻ. Sau đó em đi \qty{104}{m} qua một sân, đo bằng cách đếm bước. Tìm tổng độ dài với đúng số chữ số. Độ dài nào trong ba độ dài giới hạn kết quả?
 :::
 
 ::: exercise exr:msr-walk (Một lần đi bộ trên đồ thị) {level=2 kind=data}

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy thổi ngang miệng một cái chai rỗng, và tập một chút thì nó ngân một nốt trầm, êm. Thổi ngang một cái nắp bút ngắn thì nó huýt cao. Một người thổi sáo thổi ngang một cái lỗ theo cùng cách đó, và ống dài của cây sáo hát lên. Trong cây sáo không có dây nào, và không có gì trong nó bị kéo căng. Cái gì dao động để tạo ra nốt nhạc, và cái gì đặt cao độ của nó?
+Hãy thổi ngang miệng một cái chai rỗng, và tập một chút thì nó ngân một nốt trầm, êm. Thổi ngang một cái nắp bút ngắn thì nó huýt cao. Một người thổi sáo thổi ngang một cái lỗ theo cùng cách đó, và ống dài của cây sáo hát lên. Trong cây sáo không có dây nào, và không có gì trong nó bị kéo căng. Cái gì dao động để tạo ra nốt nhạc, và cái gì quyết định cao độ của nó?
 
 ## Không khí trong một ống
 
@@ -22,7 +22,7 @@ Một ống hở cả hai đầu có không khí chuyển động mạnh nhất 
 $$ f_n = \frac{nv}{2L}, \qquad n = 1, 2, 3, \dots $$ {#eq:mus-open-pipe}
 trong đó $v$ là tốc độ âm thanh trong ống. Một ống kín một đầu có một nút của chuyển động ở đầu kín và chuyển động lớn nhất ở đầu hở. Từ đầu này tới đầu kia là một phần tư bước sóng, hoặc ba phần tư, hoặc năm phần tư, nên
 $$ f_n = \frac{nv}{4L}, \qquad n = 1, 3, 5, \dots $$ {#eq:mus-closed-pipe}
-Đây là các định luật của M2 (@eq:stw-open-tube và @eq:stw-closed-tube). Chúng đúng cho một ống hẹp có một độ rộng, với bước sóng dài hơn độ rộng nhiều. Ống hở có mọi hoạ âm. Ống kín chỉ có các hoạ âm lẻ. Nốt thấp nhất của nó bằng một nửa nốt của một ống hở cùng chiều dài, thấp hơn một quãng tám.
+Đây là các định luật của M2 (@eq:stw-open-tube và @eq:stw-closed-tube). Chúng đúng cho một ống hẹp có độ rộng không đổi, với bước sóng dài hơn độ rộng nhiều. Ống hở có mọi hoạ âm. Ống kín chỉ có các hoạ âm lẻ. Nốt thấp nhất của nó bằng một nửa nốt của một ống hở cùng chiều dài, thấp hơn một quãng tám.
 
 ## Hiệu chỉnh đầu ống
 
@@ -53,7 +53,7 @@ $$ f_1 = \frac{v}{4L_\mathrm{eff}} = \frac{\qty{343}{m/s}}{4 \times \qty{0.6057}
 
 Một cây sáo hòa nhạc dài khoảng $\qty{0.67}{m}$, và nốt thấp nhất của nó là C4, ở $\qty{262}{Hz}$. Người chơi thổi ngang lỗ thổi, lỗ này hở ra phòng, và đầu xa cũng hở. Vậy cây sáo là một ống hở, và nó có mọi hoạ âm. Một ống hở cùng chiều dài cho $\qty{252}{Hz}$, trong vòng 4 phần trăm của nốt thật. Hình dạng của đầu sáo và của lỗ thổi bù phần còn lại.
 
-Một cây clarinet dài cỡ như vậy, nhưng nốt thấp nhất của nó gần $\qty{147}{Hz}$, thấp hơn cây sáo nhiều. Lưỡi gà ở đầu trên đóng ống trong phần lớn mỗi chu kì, nên clarinet hoạt động như một ống kín một đầu. Các nốt trầm của nó mạnh ở các hoạ âm lẻ và yếu ở các hoạ âm chẵn, như @eq:mus-closed-pipe cho biết. Đó là một phần lý do clarinet nghe rỗng và tối hơn khi đặt cạnh cây sáo.
+Một cây clarinet dài cỡ như vậy, nhưng nốt thấp nhất của nó gần $\qty{147}{Hz}$, thấp hơn cây sáo nhiều. Lưỡi gà ở đầu trên đóng ống trong phần lớn mỗi chu kì, nên clarinet hoạt động như một ống kín một đầu. Các nốt trầm của nó mạnh ở các hoạ âm lẻ và yếu ở các hoạ âm chẵn, như @eq:mus-closed-pipe cho biết. Đó là một phần lí do clarinet nghe rỗng và tối hơn khi đặt cạnh cây sáo.
 
 Cả hai nhạc cụ đổi nốt bằng các lỗ. Một lỗ mở để áp suất bên trong giảm về áp suất của phòng, nên ống hoạt động như thể nó kết thúc gần lỗ đó. Mở lần lượt các lỗ từ đầu xa rút ngắn ống từng bước và nâng nốt lên.
 
@@ -61,9 +61,9 @@ Cả hai nhạc cụ đổi nốt bằng các lỗ. Một lỗ mở để áp su
 
 ## Một cái chai biết kêu
 
-Một cái chai không phải là một ống có một độ rộng. Nó có thân rộng và cổ hẹp, và nốt của nó thấp hơn nhiều so với nốt của một ống dài bằng cái chai. Không khí của nó dao động theo một cách khác. Không khí trong cổ chai chuyển động ra vào như một cái nút, có khối lượng. Không khí trong thân chai hoạt động như một lò xo: đẩy cái nút vào, và không khí trong thân bị nén và đẩy nó ra. Một vật trên một lò xo dao động với một tần số, như M2 cho thấy (@sec:sho-restoring-force). Loại bộ cộng hưởng này được gọi là bình cộng hưởng Helmholtz, và M6 bàn đầy đủ về nó.
+Một cái chai không phải là một ống có độ rộng không đổi. Nó có thân rộng và cổ hẹp, và nốt của nó thấp hơn nhiều so với nốt của một ống dài bằng cái chai. Không khí của nó dao động theo một cách khác. Không khí trong cổ chai chuyển động ra vào như một cái nút, có khối lượng. Không khí trong thân chai hoạt động như một lò xo: đẩy cái nút vào, và không khí trong thân bị nén và đẩy nó ra. Một vật trên một lò xo dao động với một tần số, như M2 cho thấy (@sec:sho-restoring-force). Loại bộ cộng hưởng này được gọi là bình cộng hưởng Helmholtz, và M6 bàn đầy đủ về nó.
 
-Mô hình cho tần số. @fig:mus-bottle cho thấy các phần của cái chai. Gọi tiết diện của cổ chai là $A$ và chiều dài của nó là $L_\mathrm{n}$, và thể tích của thân chai là $V$. Cái nút dài hơn cổ chai một chút, vì không khí ngay sát mỗi đầu chuyển động cùng nó. Với một cổ tròn bán kính $r$, nó dài khoảng $L_\mathrm{n} + 1{,}4r$, với $0{,}6r$ ở ngoài và khoảng $0{,}8r$ ở trong [@rayleigh1878]. Với độ cứng của không khí, ta dùng một sự thật của âm học. Trong một chất lưu khối lượng riêng $\rho$, tốc độ âm thanh là $\sqrt{K/\rho}$. Suất đàn hồi khối $K$ là mức tăng áp suất ứng với mỗi phần mà thể tích co lại. Vậy $K = \rho v^2$. Đẩy cái nút vào một đoạn $x$ nén thân chai đi $Ax$, và điều đó nâng áp suất của nó thêm $\rho v^2 Ax/V$. Trên cái nút, đó là một lực $\rho v^2 A^2 x/V$, trong khi khối lượng của cái nút là $\rho A L_\mathrm{eff}$. Tỉ số của chúng cho tần số:
+Mô hình cho tần số. @fig:mus-bottle cho thấy các phần của cái chai. Gọi tiết diện của cổ chai là $A$ và chiều dài của nó là $L_\mathrm{n}$, và thể tích của thân chai là $V$. Cái nút dài hơn cổ chai một chút, vì không khí ngay sát mỗi đầu chuyển động cùng nó. Với một cổ tròn bán kính $r$, nó dài khoảng $L_\mathrm{n} + 1{,}4r$, với $0{,}6r$ ở ngoài và khoảng $0{,}8r$ ở trong [@rayleigh1878]. Với độ cứng của không khí, ta dùng một kết quả của âm học. Trong một chất lưu khối lượng riêng $\rho$, tốc độ âm thanh là $\sqrt{K/\rho}$. Suất đàn hồi khối $K$ là mức tăng áp suất ứng với mỗi phần mà thể tích co lại. Vậy $K = \rho v^2$. Đẩy cái nút vào một đoạn $x$ nén thân chai đi $Ax$, và điều đó nâng áp suất của nó thêm $\rho v^2 Ax/V$. Trên cái nút, đó là một lực $\rho v^2 A^2 x/V$, trong khi khối lượng của cái nút là $\rho A L_\mathrm{eff}$. Tỉ số của chúng cho tần số:
 $$ f = \frac{v}{2\pi}\sqrt{\frac{A}{V L_\mathrm{eff}}} . $$ {#eq:mus-helmholtz}
 Mô hình đúng khi cái chai nhỏ hơn bước sóng nhiều, để áp suất trong thân chai như nhau ở mọi chỗ. Khối lượng riêng của không khí bị triệt tiêu.
 

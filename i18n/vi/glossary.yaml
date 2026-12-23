@@ -5430,6 +5430,70 @@ entries:
     vi: màn trập
     home: E3
     source: university textbooks
+  # E3, chapter 6
+  - en: boundary conditions for light
+    vi: điều kiện biên của ánh sáng
+    home: E3
+    source: university textbooks
+    note: the tangential E and H, and the normal D and B, carry across a boundary
+  - en: plane of incidence
+    vi: mặt phẳng tới
+    home: E3
+    source: university textbooks
+    note: the plane that holds the incident ray and the normal
+  - en: normal incidence
+    vi: tới vuông góc
+    home: E3
+    source: university textbooks
+  - en: grazing incidence
+    vi: tới sát mặt
+    home: E3
+    source: university textbooks
+    note: incidence near 90 degrees
+  - en: trace
+    vi: vết
+    home: E3
+    source: translation of the English term
+    note: the spacing of the crests along a boundary
+  - en: sine law
+    vi: định luật sin
+    home: E3
+    source: university textbooks
+    note: Fresnel r_s written with the sines of the angles
+  - en: tangent law
+    vi: định luật tang
+    home: E3
+    source: university textbooks
+    note: Fresnel r_p written with the tangents of the angles
+  - en: phase matching
+    vi: khớp pha
+    home: E3
+    source: university textbooks
+    note: the waves at a boundary keep in step along it
+  - en: reference direction
+    vi: hướng quy chiếu
+    home: E3
+    source: university textbooks
+    note: the arrow that fixes the sign of a field coefficient
+  - en: double glazing
+    vi: kính hai lớp
+    home: E3
+    source: translation of the English term
+  - en: ghost image
+    vi: ảnh ma
+    home: E3
+    source: university textbooks
+    note: a faint image made by stray reflections in a lens
+  - en: evanescent wave
+    vi: sóng phù du
+    home: E3
+    source: university textbooks
+    note: not sóng tắt dần, which clashes with dao động tắt dần
+  - en: polarizing angle
+    vi: góc phân cực
+    home: E3
+    source: university textbooks
+    note: the older name of Brewster angle
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích
@@ -5592,3 +5656,52 @@ entries:
     home: F4
     source: Vietnamese mathematics textbooks
     note: a problem with an answer, only one, that changes little when the data change little (Hadamard)
+  # A1 chapter 11, sections 01 to 03 and index (part A)
+  - en: Cepheid variable
+    vi: sao biến quang Cepheid
+    home: A1
+    source: university textbooks
+    note: a giant or supergiant star that swells and shrinks with a fixed period; short form "sao Cepheid"
+  - en: standard candle
+    vi: ngọn nến chuẩn
+    home: A1
+    source: university textbooks
+    note: an object of known luminosity, whose flux gives its distance
+  - en: spiral galaxy
+    vi: thiên hà xoắn ốc
+    home: A1
+    source: university textbooks
+  - en: elliptical galaxy
+    vi: thiên hà elip
+    home: A1
+    source: university textbooks
+  - en: Local Group
+    vi: Nhóm Địa phương
+    home: A1
+    source: university textbooks
+    note: the group of galaxies to which our Galaxy and Andromeda belong
+  - en: separation of variables
+    vi: phương pháp tách biến
+    home: F4
+    source: university textbooks
+    note: solving a partial differential equation with a product of functions of one variable each
+  - en: separation constant
+    vi: hằng số tách biến
+    home: F4
+    source: university textbooks
+    note: the constant that both sides of a separated equation must equal
+  - en: sine series
+    vi: chuỗi sin
+    home: F4
+    source: university textbooks
+    note: a Fourier series with only sines, which fits a profile on an interval with zero ends
+  - en: decay rate of a mode
+    vi: tốc độ tắt dần của mode
+    home: F4
+    source: university textbooks
+    note: the rate D (n pi/L)^2 at which mode n of a rod fades
+  - en: steady state plus transient
+    vi: trạng thái dừng cộng phần quá độ
+    home: F4
+    source: university textbooks
+    note: the split of a solution with fixed end values into the steady profile and a rest that dies away; F4 Chapter 6 calls the steady state of a field trạng thái dừng

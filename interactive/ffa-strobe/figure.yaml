@@ -1,0 +1,68 @@
+# S14, chapter 4, fig:ffa-strobe-ruler (sec:ffa-g). A ball dropped from rest beside a ruler of 130 cm, with no air and
+# g = 9.81 m/s^2, pictured by a strobe light. The reader sets the time step of the strobe. On the left the places of
+# the ball at the flashes that fit on the ruler, with the gaps between them. On the right a bar for each gap, marked
+# with the gap divided by the first gap. The start value, 0.10 s, is the still figs/S14/s14-04-strobe-ruler.py, with
+# the gaps 4.9, 14.7, 24.5, 34.3 and 44.1 cm of fig:ffa-odd-gaps.
+inputs:
+  - key: dt
+    label:
+      en: "Time step of the strobe, Δ<var>t</var> (s)"
+      vi: "Bước thời gian của đèn chớp, Δ<var>t</var> (s)"
+    min: 0.04
+    max: 0.16
+    step: 0.01
+    start: 0.1
+readout:
+  - key: n
+    label:
+      en: "Gaps on the ruler"
+      vi: "Số khoảng cách trên thước"
+    unit: ""
+    digits: 0
+  - key: first
+    label:
+      en: "First gap, ½<var>g</var>(Δ<var>t</var>)²"
+      vi: "Khoảng cách đầu, ½<var>g</var>(Δ<var>t</var>)²"
+    unit: "cm"
+    digits: 2
+  - key: step
+    label:
+      en: "Growth from gap to gap, <var>g</var>(Δ<var>t</var>)²"
+      vi: "Phần tăng từ khoảng này sang khoảng sau, <var>g</var>(Δ<var>t</var>)²"
+    unit: "cm"
+    digits: 2
+  - key: fallen
+    label:
+      en: "Distance fallen at the last flash"
+      vi: "Quãng đường đã rơi ở lần chớp cuối"
+    unit: "cm"
+    digits: 2
+say:
+  base:
+    en: "These are the flashes of the still, 0.1 s apart. The gaps go as 1, 3, 5, 7 and 9, and each is {step} cm longer than the one before."
+    vi: "Đây là các lần chớp của hình tĩnh, cách nhau 0,1 s. Các khoảng cách tỉ lệ với 1, 3, 5, 7 và 9, mỗi khoảng dài hơn khoảng trước {step} cm."
+  fine:
+    en: "With a shorter step there are more flashes, and {n} gaps fit on the ruler. They still go as the odd numbers, and each is {step} cm longer than the one before."
+    vi: "Với bước ngắn hơn có nhiều lần chớp hơn, và {n} khoảng cách nằm vừa trên thước. Chúng vẫn tỉ lệ với các số lẻ, mỗi khoảng dài hơn khoảng trước {step} cm."
+  coarse:
+    en: "With a longer step only {n} gaps fit on the ruler. They still go as the odd numbers, and each is {step} cm longer than the one before."
+    vi: "Với bước dài hơn chỉ có {n} khoảng cách nằm vừa trên thước. Chúng vẫn tỉ lệ với các số lẻ, mỗi khoảng dài hơn khoảng trước {step} cm."
+# The values, from python3 with the same steps as the model: n is the largest whole number with
+# (1/2) g (n dt)^2 <= 130 cm, the first gap is (1/2) g dt^2, the growth is g dt^2 and the distance fallen is
+# (1/2) g (n dt)^2, all in centimetres with g = 9.81 m/s^2.
+checks:
+  # the start value: the still, 4.9 cm and 9.81 cm, five gaps to 122.6 cm
+  - in: {}
+    out: {n: 5, first: 4.905, step: 9.81, fallen: 122.625, say: base}
+  - in: {dt: 0.05}
+    out: {n: 10, first: 1.22625, step: 2.4525, fallen: 122.625, say: fine}
+  - in: {dt: 0.04}
+    out: {n: 12, first: 0.7848, step: 1.5696, fallen: 113.0112, say: fine}
+  - in: {dt: 0.07}
+    out: {n: 7, first: 2.40345, step: 4.8069, fallen: 117.76905, say: fine}
+  - in: {dt: 0.12}
+    out: {n: 4, first: 7.0632, step: 14.1264, fallen: 113.0112, say: coarse}
+  - in: {dt: 0.15}
+    out: {n: 3, first: 11.03625, step: 22.0725, fallen: 99.32625, say: coarse}
+  - in: {dt: 0.16}
+    out: {n: 3, first: 12.5568, step: 25.1136, fallen: 113.0112, say: coarse}

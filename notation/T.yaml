@@ -658,3 +658,69 @@ symbols:
     concept: ""
     volume: T1/08-entropy
     local: true
+  - latex: 'p_0'
+    macro: ""
+    meaning: pressure of the surroundings
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'W_\mathrm{max}'
+    macro: ""
+    meaning: the most work that a system can give in surroundings of fixed temperature
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'W_\mathrm{use}'
+    macro: ""
+    meaning: useful work, without the work that pushes the air away
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'W_\mathrm{av}'
+    macro: ""
+    meaning: available work of a system in its surroundings
+    concept: available-work
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: Helmholtz energy
+    concept: helmholtz-free-energy
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'G'
+    macro: ""
+    meaning: Gibbs energy
+    concept: gibbs-free-energy
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: the Legendre transform of a function f
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'F_\mathrm{c}'
+    macro: ""
+    meaning: Faraday constant, the charge of one mole of electrons
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'z'
+    macro: ""
+    meaning: moles of electrons that go round for one mole of a reaction
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: resistance of the load of a cell
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: inner resistance of a cell
+    concept: ""
+    volume: T1/10-free-energies
+    local: true

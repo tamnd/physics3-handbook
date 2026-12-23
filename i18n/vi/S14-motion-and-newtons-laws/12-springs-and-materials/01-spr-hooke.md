@@ -1,7 +1,7 @@
 ---
 title: Định luật Hooke
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/01-spr-hooke.md
-source_hash: "7592a874"
+source_hash: "382ee671"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Treo lò xo vào một cái móc, rồi lần lượt treo thêm từng quả n�
 
 Lò xo không treo vật có chiều dài tự nhiên, và nó dài ra khi có vật treo vào. Độ giãn $x$ của lò xo bằng chiều dài mới trừ chiều dài tự nhiên. Trong chương này, kí hiệu $x$ chỉ độ giãn này, không chỉ vị trí.
 
-@fig:spr-loads vẽ lò xo có chiều dài tự nhiên \qty{10.0}{cm}, với tối đa ba quả nặng \qty{100}{g}. Quả nặng thứ nhất làm lò xo giãn \qty{3.9}{cm}. Quả nặng thứ hai làm nó giãn thêm \qty{3.9}{cm}, và quả thứ ba cũng vậy. Vật treo tăng từng bước bằng nhau thì độ giãn cũng tăng từng bước bằng nhau. Vậy độ giãn tăng tỉ lệ thuận với vật treo.
+@fig:spr-loads vẽ lò xo có chiều dài tự nhiên \qty{10.0}{cm}, với tối đa ba quả nặng \qty{100}{g}. Quả nặng thứ nhất làm lò xo giãn \qty{3.9}{cm}, rồi quả thứ hai và quả thứ ba mỗi quả làm nó giãn thêm \qty{3.9}{cm}. Vật treo tăng từng bước bằng nhau thì độ giãn cũng tăng từng bước bằng nhau. Vậy độ giãn tăng tỉ lệ thuận với vật treo.
 
 ::: figure fig:spr-loads {fig=s14-12-loads width=1}
 Cùng một lò xo khi không treo vật và khi treo một, hai, ba quả nặng \qty{100}{g}, vẽ theo tỉ lệ bên cạnh thước. Đường nét đứt đánh dấu đầu dưới của lò xo khi không treo vật. Hãy nhìn khoảng cách giữa các đầu dưới của lò xo: chúng đều bằng nhau.
@@ -34,7 +34,7 @@ $$ F = k x , $$ {#eq:spr-hooke}
 
 trong đó $F$ là độ lớn của lực tác dụng lên lò xo và $x$ là độ giãn của lò xo. Số $k$ là **độ cứng** của lò xo. Nó là lực ứng với mỗi mét độ giãn, nên đơn vị của nó là niutơn trên mét, N/m. Lò xo cứng có $k$ lớn và cần lực lớn cho độ giãn nhỏ, còn lò xo mềm có $k$ nhỏ. Lò xo của @fig:spr-loads có $k = \qty{25}{N/m}$: lực \qty{1}{N} làm nó giãn \qty{4}{cm}.
 
-Định luật cũng đúng khi bạn nén lò xo. Khi đó $x$ là lượng lò xo ngắn đi, và lò xo đẩy lại. Trong cả hai trường hợp, lực của lò xo lên vật ở đầu lò xo hướng về phía chiều dài tự nhiên. Đây là lực đẩy của lò xo ở @sec:wgt-normal, nơi các nguyên tử của mặt bàn hoạt động như những lò xo nhỏ và cứng.
+Định luật cũng đúng khi bạn nén lò xo: khi đó $x$ là lượng lò xo ngắn đi, và lò xo đẩy lại. Trong cả hai trường hợp, lực của lò xo lên vật ở đầu lò xo hướng về phía chiều dài tự nhiên. Đây là lực đẩy của lò xo ở @sec:wgt-normal, nơi các nguyên tử của mặt bàn hoạt động như những lò xo nhỏ và cứng.
 
 Robert Hooke tìm ra quy tắc này vào khoảng năm 1660. Năm 1676, ông in nó dưới dạng câu đố gồm các chữ cái bị xáo trộn, "ceiiinosssttuu". Thời đó, đây là cách thường dùng để giữ quyền với một ý tưởng trước khi công bố. Hai năm sau, ông cho lời giải bằng tiếng Latin: "ut tensio, sic vis", nghĩa là "giãn bao nhiêu, lực bấy nhiêu" [@hooke1678, p. 1]. Ông treo một cuộn dây kim loại lên cây đinh và đặt quả cân vào cái đĩa ở đầu dưới cuộn dây. Nếu một aoxơ làm cuộn dây giãn một line, tức một phần mười hai inch, thì hai aoxơ làm nó giãn hai line. Chữ "tensio" của Hooke nghĩa là độ giãn, không phải lực căng ở @sec:spr-tension.
 
@@ -54,7 +54,7 @@ Trong hình động của @fig:spr-hooke-graph, bạn thêm từng quả nặng 
 
 ## Lực kế
 
-Lực kế, hay cân lò xo, là lò xo đặt trong ống, có thang đo bên cạnh, @fig:spr-forcemeter. Chương 6 đã dùng nó để đo lực (@sec:inr-force). Vì sao thang đo của nó có các vạch cách đều? Định luật Hooke cho câu trả lời. Lò xo của lực kế đo tới \qty{10}{N} có $k = \qty{100}{N/m}$, nên mỗi niutơn làm nó giãn \qty{1}{cm}. Vậy các vạch 1, 2, 3 niutơn, và cứ thế, cách đều nhau \qty{1}{cm}. Cái túi \qty{0.50}{kg} kéo kim chỉ tới \qty{4.9}{N}.
+Lực kế, hay cân lò xo, là lò xo đặt trong ống, có thang đo bên cạnh, @fig:spr-forcemeter. Chương 6 đã dùng nó để đo lực (@sec:inr-force). Vì sao thang đo của nó có các vạch cách đều? Định luật Hooke cho câu trả lời: lò xo của lực kế đo tới \qty{10}{N} có $k = \qty{100}{N/m}$, nên mỗi niutơn làm nó giãn \qty{1}{cm}. Vậy các vạch 1, 2, 3 niutơn, và cứ thế, cách đều nhau \qty{1}{cm}. Cái túi \qty{0.50}{kg} kéo kim chỉ tới \qty{4.9}{N}.
 
 ::: figure fig:spr-forcemeter {fig=s14-12-forcemeter width=0.9}
 (a) Lực kế có vỏ được cắt mở để thấy lò xo, với thang đo chia đều từ 0 tới \qty{10}{N}. (b) Cùng lực kế đó với một cái túi treo trên móc. Hãy nhìn kim chỉ: lò xo dài hơn, và kim chỉ đã đi xuống dọc thang đo.
@@ -71,7 +71,7 @@ Lò xo treo vào một cái móc. Với vật treo \qty{0.200}{kg}, lò xo dài 
 
 Dữ kiện: $m_1 = \qty{0.200}{kg}$, $L_1 = \qty{0.150}{m}$, $m_2 = \qty{0.500}{kg}$, $L_2 = \qty{0.210}{m}$, $g = \const{g}$.
 
-Ước lượng: phần thêm \qty{0.3}{kg} nặng khoảng \qty{3}{N} và làm lò xo dài thêm \qty{6}{cm}. Vậy khoảng \qty{0.5}{N} cho mỗi xentimét, tức \qty{50}{N} cho mỗi mét.
+Ước lượng: phần thêm \qty{0.3}{kg} nặng khoảng \qty{3}{N} và làm lò xo dài thêm \qty{6}{cm}, nghĩa là khoảng \qty{0.5}{N} cho mỗi xentimét, tức \qty{50}{N} cho mỗi mét.
 
 Vật treo thêm làm trọng lượng tăng thêm $(m_2 - m_1) g = \qty{2.943}{N}$, và lò xo dài thêm $L_2 - L_1 = \qty{0.060}{m}$. Theo @eq:spr-hooke, lực thêm chia cho độ giãn thêm bằng $k$:
 $$ k = \frac{(m_2 - m_1) g}{L_2 - L_1} = \qty{49.05}{N/m} \approx \qty{49}{N/m} . $$

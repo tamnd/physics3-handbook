@@ -68,6 +68,10 @@ title: Solutions
 
 ## Exercises
 
+::: answer exr:rfr-mirror-walk
+(a) The heights from \qty{0.50}{m} to \qty{1.50}{m}: from the knees to the eyes. (b) No, the distance does not matter. (c) At \qty{0.75}{m} or lower.
+:::
+
 ::: solution exr:rfr-mirror-walk
 (a) The ray from a point at the height $h$ reaches her eye by way of the point of the mirror at the height $(h + 1.50)/2$. This point must lie on the mirror, between \qty{1.00}{m} and \qty{1.50}{m}. So $h$ lies between $2 \times 1.00 - 1.50 = \qty{0.50}{m}$ and $2 \times 1.50 - 1.50 = \qty{1.50}{m}$: she sees herself from the knees to the eyes. The top of her head, at \qty{1.60}{m}, would need the mirror to reach \qty{1.55}{m}.
 
@@ -76,12 +80,20 @@ title: Solutions
 (c) The ray from her feet, at $h = 0$, reflects at $1.50/2 = \qty{0.75}{m}$. The lower edge must hang at \qty{0.75}{m} or lower.
 :::
 
+::: answer exr:rfr-light-lever
+(a) $\qty{6.0e-3}{rad} = 0.34^\circ$. (b) \qty{2.5e-4}{rad}, about 0.9 minutes of arc. (c) The beam has no mass and does not bend, and it turns by twice the angle of the mirror.
+:::
+
 ::: solution exr:rfr-light-lever
 (a) The beam turns by $0.012/1.00 = \qty{0.012}{rad}$, twice the turn of the mirror, so the mirror turned by $\qty{6.0e-3}{rad} = 0.34^\circ$.
 
 (b) $0.5 \times 10^{-3}/(2 \times 1.00) = \qty{2.5e-4}{rad}$, or about 0.9 minutes of arc.
 
 (c) A beam of light has no mass, so it adds no weight and no inertia to the wire, and it does not bend. It also turns by twice the angle of the mirror, so it doubles the reading of a pointer of the same length.
+:::
+
+::: answer exr:rfr-corner-proof
+(a) $\hat{\mathbf{u}}' = (-u_x, u_y, u_z)$. (b) $-\hat{\mathbf{u}}$. (c) $-\hat{\mathbf{u}}$, in any order. (d) The ray turns by $2\beta$, whatever its direction.
 :::
 
 ::: solution exr:rfr-corner-proof
@@ -98,6 +110,10 @@ title: Solutions
 Choose the axes along the normals of the mirrors. A reflection changes the sign of only one part of the direction.
 :::
 
+::: answer exr:rfr-ptolemy-data
+(a) 1.248, 1.280, 1.307, 1.326, 1.336, 1.333, 1.317 and 1.286. (b) The mean is 1.304 with the standard deviation 0.031; the rows from $30^\circ$ to $60^\circ$ give 1.325, nearer to 1.333. (c) Ptolemy's steps fall by $0.5^\circ$ each, while those of Snell's law fall faster and faster. (d) He computed some rows from a quadratic rule.
+:::
+
 ::: solution exr:rfr-ptolemy-data
 (a) From $10^\circ$ to $80^\circ$: 1.248, 1.280, 1.307, 1.326, 1.336, 1.333, 1.317 and 1.286.
 
@@ -108,6 +124,10 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 (d) Measured angles would scatter about the true curve. Steps that fall by exactly the same amount mean constant second differences. So Ptolemy computed some rows from a rule, a quadratic in the angle. He may have measured a few angles and filled in the rest.
 :::
 
+::: answer exr:rfr-layers
+(a) $25.0^\circ$ in the glass and $28.8^\circ$ in the water. (b) $28.8^\circ$, the same. (c) The product $n\sin\theta$ stays the same at each flat boundary.
+:::
+
 ::: solution exr:rfr-layers
 (a) In the glass, $\sin\theta = \sin 40^\circ/1.52 = 0.4229$, so $\theta = 25.0^\circ$. In the water, $\sin\theta = 1.52 \times 0.4229/1.333 = 0.4822$, so $\theta = 28.8^\circ$.
 
@@ -116,12 +136,20 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 (c) At each flat boundary $n\sin\theta$ stays the same, so the product in the water equals the product in the air, $\sin 40^\circ$. The glass only shifts the ray sideways.
 :::
 
+::: answer exr:rfr-diver
+(a) $48.6^\circ$ from the vertical. (b) A circle, a cone of half-angle $48.6^\circ$ about the vertical. (c) Light from the water below, reflected by the surface.
+:::
+
 ::: solution exr:rfr-diver
 (a) A ray along the surface has $\theta_1 = 90^\circ$, so in the water $\sin\theta_2 = 1/1.333 = 0.750$ and $\theta_2 = 48.6^\circ$. She sees the setting Sun at $48.6^\circ$ from the vertical.
 
 (b) Every ray from the sky reaches her at less than $48.6^\circ$ from the vertical. So she sees the whole sky inside a circle, a cone of half-angle $48.6^\circ$ about the vertical.
 
 (c) No ray from the air reaches her at $60^\circ$. In that direction she sees light from the water below the surface, reflected by the surface like a mirror. @sec:rfr-tir explains this reflection.
+:::
+
+::: answer exr:rfr-snell-from-time
+(a) $L_\mathrm{opt}(x) = n_1\sqrt{a^2 + x^2} + n_2\sqrt{b^2 + (D - x)^2}$. (b) The derivative is zero where $n_1\sin\theta_1 = n_2\sin\theta_2$. (c) The second derivative is positive, so the point is the only minimum. (d) $\sin\theta_\mathrm{i} = \sin\theta_\mathrm{r}$, so the angles are equal.
 :::
 
 ::: solution exr:rfr-snell-from-time
@@ -134,6 +162,10 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 (d) With both points above the mirror, at $(0, a)$ and $(D, b)$, and one index, $L_\mathrm{opt} = n\big(\sqrt{a^2 + x^2} + \sqrt{b^2 + (D - x)^2}\big)$. The derivative is zero where $x/\sqrt{a^2 + x^2} = (D - x)/\sqrt{b^2 + (D - x)^2}$, so $\sin\theta_\mathrm{i} = \sin\theta_\mathrm{r}$ and the two angles are equal.
 :::
 
+::: answer exr:rfr-mirage-road
+(a) $\qty{3.0e-3}{rad} = 0.17^\circ$. (b) $\Delta n = 4.5 \times 10^{-6}$. (c) \qty{298}{K}, about \qty{5}{K} warmer than the air at the eyes. (d) It stays \qty{400}{m} ahead of the car.
+:::
+
 ::: solution exr:rfr-mirage-road
 (a) $\alpha = 1.2/400 = \qty{3.0e-3}{rad}$, or $0.17^\circ$.
 
@@ -144,6 +176,10 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 (d) The mirage starts where the line at the angle $\alpha$ from her eyes meets the road. This angle depends only on the temperatures, so the start of the mirage stays \qty{400}{m} ahead of the car, however far it drives.
 :::
 
+::: answer exr:rfr-block
+(a) \qty{3.3}{cm} below the top. (b) \qty{1.7}{cm}. (c) $s = \qty{1.68}{cm}$.
+:::
+
 ::: solution exr:rfr-block
 (a) $d' = 5.0/1.52 = \qty{3.3}{cm}$ below the top.
 
@@ -152,12 +188,20 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 (c) In the glass $\theta_2 = 27.7^\circ$, as for the window of @sec:rfr-plates-prisms. By @eq:rfr-plate, $s = 5.0 \times \sin 17.3^\circ/\cos 27.7^\circ = \qty{1.68}{cm}$.
 :::
 
+::: answer exr:rfr-thin-prism
+(a) $\delta \approx (n - 1)A$, with no angle of incidence in it. (b) $2.6^\circ$, within 0.2 percent of the exact $2.60^\circ$. (c) 4.5 prism dioptres.
+:::
+
 ::: solution exr:rfr-thin-prism
 (a) For small angles Snell's law is $\theta_1 \approx n\theta_2$ and $\theta_4 \approx n\theta_3$. Then @eq:rfr-deviation gives $\delta \approx n(\theta_2 + \theta_3) - A = nA - A = (n - 1)A$. The angle of incidence has dropped out.
 
 (b) $\delta \approx 0.52 \times 5^\circ = 2.6^\circ$. The exact minimum, $2.60^\circ$, differs by less than 0.2 percent.
 
 (c) $100 \times \tan 2.60^\circ = \qty{4.5}{cm}$ at \qty{1}{m}, so the power is 4.5 prism dioptres. The prism turns the light from an object by a fixed angle. So the image falls on the centre of the retina of an eye that points a little to one side.
+:::
+
+::: answer exr:rfr-prism-index
+(a) $n = 1.5973$. (b) A change of $0.1^\circ$ changes $n$ by $0.0010$ in $\delta_\mathrm{m}$ and by $-0.0014$ in $A$. (c) $n = 1.597 \pm 0.002$. (d) A flint glass.
 :::
 
 ::: solution exr:rfr-prism-index
@@ -174,6 +218,10 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 Compute $n$ again with $\delta_\mathrm{m}$ larger by $0.1^\circ$, and then with $A$ larger by $0.1^\circ$.
 :::
 
+::: answer exr:rfr-critical-angles
+(a) $49.8^\circ$. (b) $61.3^\circ$. (c) $33.4^\circ$. (d) The critical angle grows to $33.4^\circ$, so more light leaves through the back faces.
+:::
+
 ::: solution exr:rfr-critical-angles
 (a) $\sin\theta_\mathrm{c} = 1/1.31 = 0.763$, so $\theta_\mathrm{c} = 49.8^\circ$.
 
@@ -182,6 +230,10 @@ Compute $n$ again with $\delta_\mathrm{m}$ larger by $0.1^\circ$, and then with 
 (c) $\sin\theta_\mathrm{c} = 1.333/2.42 = 0.551$, so $\theta_\mathrm{c} = 33.4^\circ$.
 
 (d) Under water the critical angle of the diamond grows from $24.4^\circ$ to $33.4^\circ$. More of the rays inside the stone meet a back face within the critical angle. They leave through the back and not through the top.
+:::
+
+::: answer exr:rfr-pool-lamp
+(a) \qty{2.27}{m}. (b) At least \qty{4.5}{m} across. (c) \qty{3.40}{m}, in proportion to the depth. (d) Both are the same cone of rays, with the radius $h\tan\theta_\mathrm{c}$.
 :::
 
 ::: solution exr:rfr-pool-lamp
@@ -194,6 +246,10 @@ Compute $n$ again with $\delta_\mathrm{m}$ larger by $0.1^\circ$, and then with 
 (d) The two figures show the same rays with their directions reversed. The rays from the lamp that leave the water are the rays from the air that reach the lamp. Both fill a cone of half-angle $\theta_\mathrm{c}$, so both circles have the radius $h\tan\theta_\mathrm{c}$.
 :::
 
+::: answer exr:rfr-prism-water
+(a) Yes: $45^\circ$ is more than the critical angle $41.1^\circ$. (b) $\theta_\mathrm{c} = 61.3^\circ$, and the light goes on into the water at $\theta_2 = 53.7^\circ$. (c) Any liquid with $n > 1.075$. (d) The ridges let light out and look dark; the air between them keeps the reflection bright.
+:::
+
 ::: solution exr:rfr-prism-water
 (a) The beam meets the long face at $45^\circ$, and the critical angle of glass in air is $41.1^\circ$. Since $45^\circ > 41.1^\circ$, the beam is totally reflected.
 
@@ -202,6 +258,10 @@ Compute $n$ again with $\delta_\mathrm{m}$ larger by $0.1^\circ$, and then with 
 (c) The beam is totally reflected only while $\sin 45^\circ > n/1.52$, that is, $n < 1.52 \times 0.7071 = 1.075$. Any liquid with $n > 1.075$ lets light out. Water, oil and the skin all do.
 
 (d) The ridges of the skin touch the glass, and there light leaves the prism, so the reflected beam is dark. Between the ridges a thin layer of air remains, and the beam is totally reflected and bright. The pattern of the ridges appears in the reflected beam.
+:::
+
+::: answer exr:rfr-bent-jet
+(a) $\sin\theta = r_0/(R + a)$. (b) The ray at the inner surface, $r_0 = R - a$. (c) $R/a \ge (n + 1)/(n - 1)$. (d) $R \ge \qty{14}{mm}$ for water and $R \ge \qty{9.7}{mm}$ for glass.
 :::
 
 ::: solution exr:rfr-bent-jet
@@ -218,6 +278,10 @@ Compute $n$ again with $\delta_\mathrm{m}$ larger by $0.1^\circ$, and then with 
 Draw the line from $O$ to the point where the ray meets the outer surface, and the line from $O$ perpendicular to the ray. The ray stays at the same least distance from $O$ after each reflection.
 :::
 
+::: answer exr:rfr-plastic-fibre
+(a) $\mathrm{NA} = 0.510$ and $\theta_\mathrm{a} = 30.7^\circ$. (b) $22.5^\circ$. (c) $\Delta t = \qty{16.0}{ns}$, about $6 \times 10^7$ pulses in each second. (d) The glass fibre spreads a pulse by \qty{3.4}{ns} in \qty{50}{m}, almost five times less.
+:::
+
 ::: solution exr:rfr-plastic-fibre
 (a) $\mathrm{NA} = \sqrt{1.49^2 - 1.40^2} = \sqrt{0.2601} = 0.510$, so $\theta_\mathrm{a} = 30.7^\circ$.
 
@@ -228,6 +292,10 @@ Draw the line from $O$ to the point where the ray meets the outer surface, and t
 (d) The glass fibre spreads a pulse by \qty{67.6}{ns} in \qty{1000}{m}, so by \qty{3.4}{ns} in \qty{50}{m}, almost five times less. A large numerical aperture comes from a large difference of the indices. It lets in steep rays, whose paths are much longer than the axis.
 :::
 
+::: answer exr:rfr-fibre-loss
+(a) 17 dB. (b) 2.0 percent. (c) \qty{40}{\micro W}, so the link works. (d) \qty{160}{km}.
+:::
+
 ::: solution exr:rfr-fibre-loss
 (a) $80 \times 0.20 + 2 \times 0.5 = 16 + 1 = 17\ \mathrm{dB}$.
 
@@ -236,6 +304,10 @@ Draw the line from $O$ to the point where the ray meets the outer surface, and t
 (c) $\qty{2.0}{mW} \times 0.020 = \qty{40}{\micro W}$, forty times what the receiver needs. The link works.
 
 (d) The ratio $\qty{2.0}{mW}/\qty{1.0}{\micro W} = 2000$ allows $10\log_{10}2000 = 33\ \mathrm{dB}$. Without the 1 dB of the connectors, 32 dB remain for the fibre, or $32/0.20 = \qty{160}{km}$.
+:::
+
+::: answer exr:rfr-lab-data
+(a) The mean is 1.3309, the standard deviation 0.0064 and the standard error 0.0023. (b) 0.08 at $10^\circ$ and 0.010 at $80^\circ$. (c) The fit weights the rows by their errors; here it gives $1.3323 \pm 0.0023$. (d) $\theta_\mathrm{c} = 48.6^\circ$, which agrees with the reading $48.5^\circ \pm 0.5^\circ$.
 :::
 
 ::: solution exr:rfr-lab-data

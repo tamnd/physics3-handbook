@@ -8,7 +8,7 @@ Which forces go into the sum of the second law? Only the forces on one body (@se
 
 A **free-body diagram** is a drawing of one body, cut free from everything around it, with every force on that body as an arrow. It shows the forces on the body and nothing else: no force that the body exerts, no velocity and no other body.
 
-@fig:trd-fbd-steps shows the steps for a book that a hand pushes along a table. The book speeds up to the right.
+@fig:trd-fbd-steps shows the steps for a book that a hand pushes along a table, and the book speeds up to the right.
 
 1. *Choose the body.* Draw a line around it in the sketch, as the dashed oval in (a). The line cuts each body that touches it.
 2. *Find the forces.* Start with the weight: the Earth pulls every body near it. Then follow the line around the body. Each body that touches it can push or pull on it: a surface, a rope, a hand. Apart from the weight, and the pull of a magnet if there is one, each force needs contact. In (a) the line cuts the hand and the table.
@@ -20,7 +20,7 @@ A **free-body diagram** is a drawing of one body, cut free from everything aroun
 The free-body diagram of a book that a hand pushes along a table. (a) The dashed line marks the one body. It cuts the hand and the table, the two bodies that touch the book. (b) The book as a dot, with its four forces. The acceleration is drawn beside the dot, because it is not a force.
 :::
 
-The book has four forces. The Earth pulls it down, and the table touches it, so the table pushes it up and rubs on it. The hand pushes it to the right. The book does not move up or down, so the push of the table and the weight have the same length (@sec:inr-equilibrium). The book speeds up to the right, so the push of the hand is longer than the friction of the table.
+The book has four forces. The Earth pulls it down, the table pushes it up and rubs on it, and the hand pushes it to the right. The book does not move up or down, so the push of the table and the weight have the same length (@sec:inr-equilibrium). The book speeds up to the right, so the push of the hand is longer than the friction of the table.
 
 The push of the table and the friction of the table both come from the table. They are two parts of one force of contact, but we draw them as two arrows. Chapter 9 names the first part, and Chapter 10 studies the second. The diagram is now step 2 of the method of @sec:snd-method, ready for an axis and a sum.
 
@@ -28,11 +28,11 @@ The push of the table and the friction of the table both come from the table. Th
 
 @fig:trd-fbd-errors shows three arrows that do not belong in a free-body diagram.
 
-- *A force of motion.* A puck slides on smooth ice (a). The stick has left it, and nothing pushes it forward. By the first law it keeps its velocity with no net force (@law:inr-first-law). A velocity is not a force.
-- *A force that the body exerts.* A book rests on a table (b). The book pushes down on the table, but this push acts on the table. It belongs in the free-body diagram of the table. The two forces of a pair never appear in one free-body diagram.
-- *A force from a body that has left.* A ball flies through the air after a throw (c). The hand no longer touches it, so the hand cannot push it. Leave out the air: the weight is then the only force, even while the ball still rises.
+- *A force of motion.* A puck slides on smooth ice (a), and since the stick has left it, nothing pushes it forward. By the first law it keeps its velocity with no net force (@law:inr-first-law). A velocity is not a force.
+- *A force that the body exerts.* A book rests on a table (b). The book pushes down on the table, but this push acts on the table, so it belongs in the free-body diagram of the table. The two forces of a pair never appear in one free-body diagram.
+- *A force from a body that has left.* A ball flies through the air after a throw (c), and since the hand no longer touches it, the hand cannot push it. Leave out the air: the weight is then the only force, even while the ball still rises.
 
-A fourth error is to draw $m\mathbf{a}$ as an arrow. The product $m\mathbf{a}$ is not a force. By the second law it is equal to the net force, the sum of the forces of the diagram. Ask of each arrow: which body exerts this force? If no body does, the arrow does not belong.
+A fourth error is to draw $m\mathbf{a}$ as an arrow, but the product $m\mathbf{a}$ is not a force. By the second law it is equal to the net force, the sum of the forces of the diagram. Ask of each arrow: which body exerts this force? If no body does, the arrow does not belong.
 
 ::: figure fig:trd-fbd-errors {fig=s14-08-fbd-errors width=1}
 Three wrong arrows, each drawn dashed and crossed out. (a) A puck that slides to the right has no "force of motion". (b) The push of the book on the table acts on the table, not on the book. (c) A ball in flight has no push of the hand. The air is left out.

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with its unit, its sign where the quantity has one, and the number of significant figures that the data allow. Take the positive direction that the problem gives, or state the one you choose. Level 1 problems use one idea of the chapter, level 2 problems join two or more, and level 3 problems ask you to plan or to judge.
+Give each answer with its unit, its sign where the quantity has one, and the number of significant figures that the data allow. Take the positive direction that the problem gives, or state the one you choose. Level 1 problems use one idea of the chapter, and level 2 problems join two or more. Level 3 problems ask you to plan or to judge.
 
 ## Acceleration and its sign
 
@@ -101,7 +101,7 @@ The table gives a stopping distance of \qty{12}{m} at 20 mph (\qty{8.94}{m/s}) a
 :::
 
 ::: exercise exr:acc-two-second (The two-second gap) {level=3 kind=context}
-Rule 126 of the Highway Code tells drivers to keep a gap of at least two seconds to the vehicle in front on fast roads. (a) Find the length of a two-second gap at 70 mph (\qty{31.29}{m/s}), and compare it with the stopping distance of the table at that speed. (b) The gap is shorter than the stopping distance. Explain why the rule can still keep a driver safe, and find how much of the gap is left when both cars brake in the same way. (c) The rule doubles the gap on wet roads. Find the length of the gap then.
+Rule 126 of the Highway Code tells drivers to keep a gap of at least two seconds to the vehicle in front on fast roads. (a) Find the length of a two-second gap at 70 mph (\qty{31.29}{m/s}), and compare it with the stopping distance of the table at that speed. (b) The gap is shorter than the stopping distance. Explain why the rule can still keep a driver safe. Find how much of the gap is left when both cars brake in the same way. (c) The rule doubles the gap on wet roads. Find the length of the gap then.
 :::
 
 ## The lab
@@ -133,5 +133,5 @@ The distance against the square of the mean time for the steeper board, simulate
 :::
 
 ::: exercise exr:acc-lab-late (A late stopwatch) {level=3 kind=data}
-In the ramp lab a student starts the stopwatch on time but always stops it \qty{0.10}{s} late. The true acceleration of the ball is \qty{0.40}{m/s^2}. (a) Find the times that the student reads at \qty{0.30}{m} and at \qty{1.50}{m}. (b) Explain how the late stop changes the graph of $\Delta x$ against $t^2$. (c) Find the acceleration that the student gets from a trend line through the five marks of the lab, and say how the graph shows that something is wrong.
+In the ramp lab a student starts the stopwatch on time but always stops it \qty{0.10}{s} late. The true acceleration of the ball is \qty{0.40}{m/s^2}. (a) Find the times that the student reads at \qty{0.30}{m} and at \qty{1.50}{m}. (b) Explain how the late stop changes the graph of $\Delta x$ against $t^2$. (c) Find the acceleration that the student gets from a trend line through the five marks of the lab. Say how the graph shows that something is wrong.
 :::

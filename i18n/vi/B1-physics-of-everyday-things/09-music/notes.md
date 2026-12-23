@@ -28,7 +28,7 @@ reviewed_by: ""
 - **Không khí khô.** @eq:mus-sound-speed đúng cho không khí khô coi như một khí lí tưởng. Không khí ẩm nhanh hơn tới 0,66 phần trăm ở $\qty{30}{°C}$, như dữ liệu cho thấy.
 - **Một dao động nhỏ.** @eq:mus-string-modes đúng cho một biên độ nhỏ. Một cú gảy mạnh kéo giãn dây, nên lực căng và cao độ của nó lúc đầu cao hơn một chút và giảm dần khi dao động tắt đi.
 - **Hai đầu của một dây.** @eq:mus-stiff dành cho hai đầu giữ dây nhưng để nó xoay. Một dây bị kẹp chặt ở hai đầu có các mode còn cao hơn một chút. Ngựa đàn của guitar cũng chuyển động, nên đầu đó không cố định hoàn toàn.
-- **Một ống có một độ rộng.** @eq:mus-open-pipe và @eq:mus-closed-pipe đúng cho một ống có một độ rộng. Một ống hình nón, như trong oboe hay saxophone, có mọi hoạ âm, dù lưỡi gà đóng đầu hẹp của nó.
+- **Một ống có độ rộng không đổi.** @eq:mus-open-pipe và @eq:mus-closed-pipe đúng cho một ống có độ rộng không đổi. Một ống hình nón, như trong oboe hay saxophone, có mọi hoạ âm, dù lưỡi gà đóng đầu hẹp của nó.
 - **Hiệu chỉnh đầu ống.** Giá trị $0{,}6r$ đúng cho một ống mảnh có đầu tự do ở tần số thấp. Một đầu gắn vào một tấm phẳng rộng thêm khoảng $0{,}8r$. Ở tần số cao, phần hiệu chỉnh co lại.
 - **Một cái chai nhỏ.** @eq:mus-helmholtz cần một cái chai nhỏ hơn bước sóng nhiều, và phần hiệu chỉnh $1{,}4r$ của nó cho cổ chai là thô. Một cái chai thật có cổ thuôn không có một chiều dài $L_\mathrm{n}$ rõ ràng. Vì vậy mô hình cho cỡ nốt của nó, không cho nốt tới từng phím đàn.
 
@@ -45,9 +45,9 @@ reviewed_by: ""
 - Một dây guitar bị đứt khi bạn lên dây. Nhiều khả năng đó là một dây mảnh hay một dây dày, và vì sao?
 - Vì sao một cây guitar giữ được cao độ khi căn phòng ấm lên, còn một cây sáo lại lệch cao?
 - Hãy đổ nước vào một cái cốc và gõ nó bằng một cái thìa. Rồi thổi ngang một cái chai rỗng và đổ nước vào theo cùng cách đó. Vì sao hai nốt dịch theo hai chiều ngược nhau?
-- Một cây đàn xylophone đồ chơi của trẻ em có các thanh kim loại ngắn dần cho các nốt cao hơn. Một cây sáo pan có các ống cũng ngắn dần. Cái gì đặt cao độ trong mỗi nhạc cụ?
+- Một cây đàn xylophone đồ chơi của trẻ em có các thanh kim loại ngắn dần cho các nốt cao hơn. Một cây sáo pan có các ống cũng ngắn dần. Cái gì quyết định cao độ trong mỗi nhạc cụ?
 - Một ống organ $\qty{10}{m}$ tạo một nốt dưới vùng nghe được. Vì sao người ta lại làm nó?
 
 ## Đi tiếp đến đâu
 
-Một nguồn đặt tần số của một âm, và không khí mang nó đi với một tốc độ tăng theo $\sqrt{T}$. Một dây cố định ở hai đầu có các mode $f_n = (n/2L)\sqrt{F_\mathrm{T}/\mu}$, tất cả là bội nguyên của tần số cơ bản. Một dây căng hơn kêu cao hơn, theo căn bậc hai của mức tăng lực căng. Không khí trong một ống có các mode riêng của nó. Một ống hở cả hai đầu có mọi hoạ âm, và một ống kín một đầu chỉ có các hoạ âm lẻ, thấp hơn một quãng tám. Một cái chai giữ một cái nút không khí trên một lò xo không khí. Phần còn lại của chương hỏi hỗn hợp các hoạ âm làm gì với âm của một nốt. Nó cũng hỏi các tỉ số tần số tạo nên một thang âm ra sao.
+Nguồn âm quyết định tần số của âm, và không khí mang nó đi với một tốc độ tăng theo $\sqrt{T}$. Một dây cố định ở hai đầu có các mode $f_n = (n/2L)\sqrt{F_\mathrm{T}/\mu}$, tất cả là bội nguyên của tần số cơ bản. Một dây căng hơn kêu cao hơn, theo căn bậc hai của mức tăng lực căng. Không khí trong một ống có các mode riêng của nó. Một ống hở cả hai đầu có mọi hoạ âm, và một ống kín một đầu chỉ có các hoạ âm lẻ, thấp hơn một quãng tám. Một cái chai giữ một cái nút không khí trên một lò xo không khí. Phần còn lại của chương hỏi hỗn hợp các hoạ âm làm gì với âm của một nốt. Nó cũng hỏi các tỉ số tần số tạo nên một thang âm ra sao.

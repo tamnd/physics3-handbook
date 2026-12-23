@@ -2,7 +2,7 @@
 title: Displacement and distance
 ---
 
-When an object moves, its position changes. This section gives two ways to say how far it moved. One of them has a sign and the other does not.
+When an object moves, its position changes, and there are two ways to say how far it moved. One of them has a sign and the other does not.
 
 ## The change of position
 
@@ -23,18 +23,18 @@ The first position is $+\qty{4}{m}$ and the last is \qty{-2}{m}, so
 $$ \Delta x = \qty{-2}{m} - (+\qty{4}{m}) = \qty{-6}{m}. $$
 The ball moved \qty{6}{m} in the negative direction.
 
-Check: on the line, from $+4$ to $0$ is \qty{4}{m} and from $0$ to $-2$ is \qty{2}{m} more, so the ball moved $4 + 2 = 6$ metres, toward the negative side.
+Check: on the line, from $+4$ to $0$ is \qty{4}{m} and from $0$ to $-2$ is \qty{2}{m} more. So the ball moved $4 + 2 = 6$ metres, toward the negative side.
 :::
 
 ## The distance travelled
 
 The **distance travelled** $s$ is the length of the path, measured along the path. It counts every metre that the object moves, in either direction, so it is never negative. It has no sign and no direction.
 
-The two quantities agree in size under one condition: the object moves in one direction and does not turn back. Then $s$ equals the size of $\Delta x$. If the object turns back, even once, then $s$ is larger than the size of $\Delta x$. So the distance travelled is never smaller than the size of the displacement.
+When does $s$ equal the size of $\Delta x$? Only when the object moves in one direction and does not turn back. If the object turns back, even once, then $s$ is larger than the size of $\Delta x$. So the distance travelled is never smaller than the size of the displacement.
 
 ## A trip there and back
 
-A dog stands beside its owner. The owner throws a ball \qty{30}{m} along a straight path, and the dog runs to it. On the way back the dog stops after \qty{20}{m} to sniff the grass. @fig:vel-there-and-back shows the trip in a frame with its origin at the owner and the positive direction toward the ball.
+A trip that turns back shows how the two quantities differ. A dog stands beside its owner, who throws a ball \qty{30}{m} along a straight path. The dog runs to the ball, but on the way back it stops after \qty{20}{m} to sniff the grass. @fig:vel-there-and-back shows the trip in a frame with its origin at the owner and the positive direction toward the ball.
 
 ::: figure fig:vel-there-and-back {fig=s14-02-there-and-back width=0.9}
 The trip of the dog, seen from above along the axis $x$. The grey path goes out \qty{30}{m} to the ball and back \qty{20}{m}; it is drawn as two lines only so that both parts show. The accent arrow is the displacement, from the start to the end.

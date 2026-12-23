@@ -39,7 +39,7 @@ title: Solutions
 ::: answer chk:acc-stopping
 1. $\qty{26.82}{m/s} \times \qty{0.67}{s} = \qty{18.0}{m}$. The table gives \qty{18}{m}.
 2. $(\qty{20}{m/s})^2 / (2 \times \qty{5.0}{m/s^2}) = \qty{40}{m}$. From \qty{10}{m/s} it is $(\qty{10}{m/s})^2 / (2 \times \qty{5.0}{m/s^2}) = \qty{10}{m}$, a quarter as far.
-3. The thinking distance doubles, because it is proportional to $v$. The braking distance becomes four times as large, because it is proportional to $v^2$. The total is the sum of the two, so it grows by a factor between 2 and 4, if the thinking time and the deceleration stay the same.
+3. The thinking distance doubles, because it is proportional to $v$. The braking distance becomes four times as large, because it is proportional to $v^2$. The total is the sum of the two. So it grows by a factor between 2 and 4, if the thinking time and the deceleration stay the same.
 :::
 
 ::: answer chk:acc-ramp-lab
@@ -87,7 +87,7 @@ D: the dots go to the left, so $v < 0$. The gaps shrink, so the object slows dow
 
 (b) $a = \Delta v / \Delta t = \qty{-10}{m/s} / \qty{0.050}{s} = \qty{-200}{m/s^2}$. The acceleration points away from the wall, the way the wall pushes the ball.
 
-(c) The friend subtracted the speeds, which have no sign. The ball first loses its \qty{6.0}{m/s} toward the wall and then gains \qty{4.0}{m/s} away from it, so its velocity changes by $\qty{6.0}{m/s} + \qty{4.0}{m/s} = \qty{10}{m/s}$ in all. Check: a ball that stopped dead at the wall would change its velocity by only \qty{6.0}{m/s}, and a ball that comes back changes it by more.
+(c) The friend subtracted the speeds, which have no sign. The ball first loses its \qty{6.0}{m/s} toward the wall and then gains \qty{4.0}{m/s} away from it. So its velocity changes by $\qty{6.0}{m/s} + \qty{4.0}{m/s} = \qty{10}{m/s}$ in all. Check: a ball that stopped dead at the wall would change its velocity by only \qty{6.0}{m/s}. A ball that comes back changes it by more.
 :::
 
 ::: answer exr:acc-graph-read
@@ -121,7 +121,7 @@ D: the dots go to the left, so $v < 0$. The gaps shrink, so the object slows dow
 :::
 
 ::: solution exr:acc-match
-The slope of each position-time graph is the velocity, so compare the slopes of (d), (e) and (f) with the heights of (a), (b) and (c).
+The slope of each position-time graph is the velocity. So compare the slopes of (d), (e) and (f) with the heights of (a), (b) and (c).
 
 (a) The velocity is constant and positive, so the position-time graph has the same positive slope everywhere. It is the straight line (e).
 
@@ -135,7 +135,7 @@ The slope of each position-time graph is the velocity, so compare the slopes of 
 :::
 
 ::: solution exr:acc-train
-(a) Speeding up takes $t = \qty{20}{m/s} / \qty{0.50}{m/s^2} = \qty{40}{s}$, and braking takes $t = \qty{20}{m/s} / \qty{1.0}{m/s^2} = \qty{20}{s}$. The graph rises in a straight line from 0 to \qty{20}{m/s} at \qty{40}{s}, stays flat to \qty{100}{s}, and falls in a straight line to 0 at \qty{120}{s}.
+(a) Speeding up takes $t = \qty{20}{m/s} / \qty{0.50}{m/s^2} = \qty{40}{s}$, and braking takes $t = \qty{20}{m/s} / \qty{1.0}{m/s^2} = \qty{20}{s}$. The graph rises in a straight line from 0 to \qty{20}{m/s} at \qty{40}{s} and stays flat to \qty{100}{s}. Then it falls in a straight line to 0 at \qty{120}{s}.
 
 (b) $\qty{40}{s} + \qty{60}{s} + \qty{20}{s} = \qty{120}{s}$.
 
@@ -161,7 +161,7 @@ The slope of each position-time graph is the velocity, so compare the slopes of 
 
 (b) Use @eq:acc-x with $\Delta x = \qty{2.4}{m}$: $2.4 = 3.0\,t - 0.6\,t^2$, with $t$ in seconds. Move all terms to one side and divide by 0.6: $t^2 - 5t + 4 = 0$. This factors as $(t - 1)(t - 4) = 0$, so $t = \qty{1.0}{s}$ or $t = \qty{4.0}{s}$. Both roots are after the start, so both are answers. The ball passes the point \qty{2.4}{m} up the ramp once on the way up and once more on the way back down.
 
-(c) With @eq:acc-v: at \qty{1.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{1.0}{s} = +\qty{1.8}{m/s}$, up the ramp. At \qty{4.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{4.0}{s} = \qty{-1.8}{m/s}$, down the ramp. Check: the ball has the same speed at the same point on the way up and on the way down, and it is at the top at $t = \qty{3.0}{m/s} / \qty{1.2}{m/s^2} = \qty{2.5}{s}$, halfway between the two times.
+(c) With @eq:acc-v: at \qty{1.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{1.0}{s} = +\qty{1.8}{m/s}$, up the ramp. At \qty{4.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{4.0}{s} = \qty{-1.8}{m/s}$, down the ramp. Check: the ball has the same speed at the same point on the way up and on the way down. It is at the top at $t = \qty{3.0}{m/s} / \qty{1.2}{m/s^2} = \qty{2.5}{s}$, halfway between the two times.
 :::
 
 ::: answer exr:acc-catch-up
@@ -169,7 +169,7 @@ The slope of each position-time graph is the velocity, so compare the slopes of 
 :::
 
 ::: hint exr:acc-catch-up
-Put $x = 0$ at the light and $t = 0$ when it turns green. Write the position of each one as a function of $t$ and set the two equal: one root is the start. For (b), draw both velocity-time graphs on the same axes. When the two have the same displacement, the triangle under the line of the car has the same area as the rectangle under the line of the cyclist.
+Put $x = 0$ at the light and $t = 0$ when it turns green. Write the position of each one as a function of $t$ and set the two equal: one root is the start. For (b), draw both velocity-time graphs on the same axes. The two have the same displacement when two areas are equal. These are the triangle under the line of the car and the rectangle under the line of the cyclist.
 :::
 
 ::: answer exr:acc-think
@@ -179,7 +179,7 @@ Put $x = 0$ at the light and $t = 0$ when it turns green. Write the position of 
 ::: solution exr:acc-think
 (a) The car keeps its speed while the driver reacts, so the thinking distance is $v t_r = \qty{22.35}{m/s} \times \qty{0.67}{s} = \qty{15.0}{m}$. The table gives \qty{15}{m}.
 
-(b) $v t_r = \qty{22.35}{m/s} \times \qty{2.0}{s} = \qty{44.7}{m}$. The car goes almost \qty{45}{m} before the brakes start to work, which is close to the whole stopping distance of the table at this speed, \qty{53}{m}.
+(b) $v t_r = \qty{22.35}{m/s} \times \qty{2.0}{s} = \qty{44.7}{m}$. The car goes almost \qty{45}{m} before the brakes start to work. This is close to the whole stopping distance of the table at this speed, \qty{53}{m}.
 :::
 
 ::: answer exr:acc-stop-graph
@@ -205,7 +205,7 @@ Put $x = 0$ at the light and $t = 0$ when it turns green. Write the position of 
 
 (b) The table gives \qty{18}{m}, \qty{55}{m} and \qty{73}{m}. The predictions agree to \qty{1}{m}, which is the rounding of the table.
 
-(c) The driver must have the same thinking time at both speeds, and the car must brake at the same constant deceleration, on the same road surface in the same weather. The factors 3 and 9 hold only then.
+(c) The driver must have the same thinking time at both speeds. The car must brake at the same constant deceleration, on the same road surface in the same weather. The factors 3 and 9 hold only then.
 :::
 
 ::: answer exr:acc-hazard
@@ -231,11 +231,11 @@ Divide each stopping distance by its speed: $\qty{12}{m} / \qty{8.94}{m/s} = \qt
 
 $$\qty{2.371}{s} - \qty{1.342}{s} = \frac{1}{2a} \times (\qty{22.35}{m/s} - \qty{8.94}{m/s})$$
 
-So $1/(2a) = \qty{1.029}{s} / \qty{13.41}{m/s} = \qty{0.0767}{s^2/m}$ and $a = \qty{6.52}{m/s^2}$. Then $t_r = \qty{1.342}{s} - \qty{0.0767}{s^2/m} \times \qty{8.94}{m/s} = \qty{0.66}{s}$. The trend line through all six rows gives \qty{0.66}{s} and \qty{6.52}{m/s^2}. The two rows for 30 mph and 70 mph in @ex:acc-two-rows gave \qty{0.70}{s} and \qty{6.61}{m/s^2}: two rows give values that depend on the rows that you choose.
+So $1/(2a) = \qty{1.029}{s} / \qty{13.41}{m/s} = \qty{0.0767}{s^2/m}$ and $a = \qty{6.52}{m/s^2}$. Then $t_r = \qty{1.342}{s} - \qty{0.0767}{s^2/m} \times \qty{8.94}{m/s} = \qty{0.66}{s}$. The trend line through all six rows gives \qty{0.66}{s} and \qty{6.52}{m/s^2}. The two rows for 30 mph and 70 mph in @ex:acc-two-rows gave \qty{0.70}{s} and \qty{6.61}{m/s^2}. Two rows give values that depend on the rows that you choose.
 :::
 
 ::: answer exr:acc-two-second
-(a) \qty{62.6}{m}, less than the \qty{96}{m} of the table. (b) The car in front also needs its braking distance; with the same braking, the gap gets shorter only by the thinking distance, \qty{21}{m}, and about \qty{42}{m} is left. (c) \qty{125}{m}.
+(a) \qty{62.6}{m}, less than the \qty{96}{m} of the table. (b) The car in front also needs its braking distance. With the same braking, the gap gets shorter only by the thinking distance, \qty{21}{m}, so about \qty{42}{m} is left. (c) \qty{125}{m}.
 :::
 
 ::: hint exr:acc-two-second

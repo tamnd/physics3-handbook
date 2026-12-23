@@ -12,7 +12,7 @@ Flick one end of a long rope tied to a post, and a hump runs along it. The rope 
 A hump moving to the right along a string with the tension $F_\mathrm{T}$. A short piece of the string at the front of the hump is pulled by the tension at each of its ends. The two pulls point along the string, and their sum points across it and moves the piece sideways. The steepness of the hump is drawn larger than on a real string.
 :::
 
-Each small piece of the string is pulled by the tension at both of its ends. Where the string is straight, the two pulls cancel. Where the string bends, they do not, and the sum pulls the piece towards the straight line. A larger tension gives a larger pull, so each piece is set in motion sooner, and the hump runs faster. A heavier string has more mass in each piece to move, so the hump runs slower. M2 finds the speed from the wave equation (@eq:weq-speed):
+Each small piece of the string is pulled by the tension at both of its ends. Where the string is straight, the two pulls cancel. Where the string bends, they do not, and the sum pulls the piece towards the inside of the bend. A larger tension gives a larger pull, so each piece is set in motion sooner, and the hump runs faster. A heavier string has more mass in each piece to move, so the hump runs slower. M2 finds the speed from the wave equation (@eq:weq-speed):
 $$ v = \sqrt{\frac{F_\mathrm{T}}{\mu}} , $$ {#eq:mus-string-speed}
 where $\mu$ is the mass of each metre of the string. The law holds for a thin, flexible string with a small slope everywhere. The units agree: $\mathrm{N}/(\mathrm{kg/m})$ is $\mathrm{m^2/s^2}$.
 
