@@ -281,7 +281,7 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 :::
 
 ::: solution exr:bhr-balmer-stars
-(a) We need $4e^{-x} = 10^{-5}$, so $x = \ln(4 \times 10^5) = 12.90$. With $\qty{10.20}{eV}$ for the step, $k_\mathrm{B}T = \qty{10.20}{eV}/12.90 = \qty{0.7908}{eV}$ and $T = \qty{9176}{K}$, about $\qty{9200}{K}$. (b) Between 5800 and $\qty{10000}{K}$ the share in $n = 2$ grows by a large factor, so the Balmer lines darken. Above about $\qty{10000}{K}$ collisions and light free the electron from most hydrogen atoms. The number of atoms in $n = 2$ then falls, and the lines grow weaker again. Volume A1 follows this in the spectral classes of stars.
+(a) We need $4e^{-x} = 10^{-5}$, so $x = \ln(4 \times 10^5) = 12.899$. With $\qty{10.20}{eV}$ for the step, $k_\mathrm{B}T = \qty{10.20}{eV}/12.899 = \qty{0.7908}{eV}$ and $T = \qty{9176}{K}$, about $\qty{9200}{K}$. (b) Between 5800 and $\qty{10000}{K}$ the share in $n = 2$ grows by a large factor, so the Balmer lines darken. Above about $\qty{10000}{K}$ collisions and light free the electron from most hydrogen atoms. The number of atoms in $n = 2$ then falls, and the lines grow weaker again. Volume A1 follows this in the spectral classes of stars.
 :::
 
 ::: answer exr:bhr-lamp-width
