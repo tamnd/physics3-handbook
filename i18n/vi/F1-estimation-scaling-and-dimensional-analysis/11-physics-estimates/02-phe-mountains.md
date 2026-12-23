@@ -1,7 +1,7 @@
 ---
 title: Một ngọn núi có thể cao đến đâu?
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/02-phe-mountains.md
-source_hash: "90b8d5aa"
+source_hash: "02479bfa"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -25,9 +25,9 @@ Một cột đá có độ cao $h$ trên mặt đất của một thiên thể c
 ::: example ex:phe-earth-peak (Ngọn núi cao nhất trên Trái Đất và trên Sao Hỏa)
 Hãy tìm $h_\mathrm{max}$ trên Trái Đất và trên Sao Hỏa cho đá có $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ và $\rho = \qty{2700}{kg/m^3}$.
 
-*Dữ liệu vào.* $g = \qty{9.81}{m/s^2}$ trên Trái Đất. Trên Sao Hỏa, $g = GM/R^{2} = \qty{3.72}{m/s^2}$, từ khối lượng và bán kính trong `nasa-planets`.
+*Dữ liệu vào.* $g = \const{g}$ trên Trái Đất. Trên Sao Hỏa, $g = GM/R^{2} = \qty{3.72}{m/s^2}$, từ khối lượng và bán kính trong `nasa-planets`.
 
-*Trái Đất.* Theo @eq:phe-hmax, $h_\mathrm{max} = \qty{3e8}{Pa}/(\qty{2700}{kg/m^3} \times \qty{9.81}{m/s^2}) = \qty{11.3}{km}$.
+*Trái Đất.* Theo @eq:phe-hmax, $h_\mathrm{max} = \qty{3e8}{Pa}/(\qty{2700}{kg/m^3} \times \const{g}) = \qty{11.3}{km}$.
 
 *Sao Hỏa.* Đá như nhau, nên $h_\mathrm{max}$ tăng theo tỉ số của hai gia tốc trọng trường, 2,64. Nó bằng 30 km.
 

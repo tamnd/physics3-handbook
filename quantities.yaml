@@ -323,7 +323,7 @@
   unit: N
   home: F1/11-physics-estimates
 - symbol: \gamma
-  name: surface tension
+  name: surface tension of a liquid
   dim: M T^-2
   unit: N/m
   home: F1/11-physics-estimates

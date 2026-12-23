@@ -1,7 +1,7 @@
 ---
 title: Giọt và độ dài mao dẫn
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/01-phe-capillary.md
-source_hash: "95babb54"
+source_hash: "99b87e6e"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Một giọt treo ở đầu một ống nhỏ giọt có bán kính $r$. Mặt 
 ::: example ex:phe-tate (Khối lượng của một giọt từ ống nhỏ giọt)
 Hãy tìm khối lượng của một giọt nước rơi từ một đầu ống có bán kính 1 mm, và bán kính của nó khi là một quả cầu.
 
-*Dữ liệu vào.* $r = \qty{1e-3}{m}$, $\gamma = \qty{0.0728}{N/m}$, $g = \qty{9.81}{m/s^2}$, $\rho = \qty{998}{kg/m^3}$.
+*Dữ liệu vào.* $r = \qty{1e-3}{m}$, $\gamma = \qty{0.0728}{N/m}$, $g = \const{g}$, $\rho = \qty{998}{kg/m^3}$.
 
 *Khối lượng.* Theo @eq:phe-tate, $m = 2\pi r\gamma/g = \qty{4.7e-5}{kg}$, tức là 0,047 g, khoảng 50 mg.
 

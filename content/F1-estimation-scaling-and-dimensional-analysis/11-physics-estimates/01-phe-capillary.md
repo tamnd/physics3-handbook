@@ -61,7 +61,7 @@ A drop hangs from the tip of a dropper of radius $r$. The surface pulls up all a
 ::: example ex:phe-tate (The mass of a drop from a dropper)
 Find the mass of a drop of water that falls from a tip of radius 1 mm, and its radius as a ball.
 
-*Inputs.* $r = \qty{1e-3}{m}$, $\gamma = \qty{0.0728}{N/m}$, $g = \qty{9.81}{m/s^2}$, $\rho = \qty{998}{kg/m^3}$.
+*Inputs.* $r = \qty{1e-3}{m}$, $\gamma = \qty{0.0728}{N/m}$, $g = \const{g}$, $\rho = \qty{998}{kg/m^3}$.
 
 *The mass.* By @eq:phe-tate, $m = 2\pi r\gamma/g = \qty{4.7e-5}{kg}$, or 0.047 g, about 50 mg.
 

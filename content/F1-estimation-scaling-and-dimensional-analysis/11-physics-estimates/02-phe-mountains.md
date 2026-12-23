@@ -21,9 +21,9 @@ Granite has the density $\qty{2700}{kg/m^3}$. Under a press in a laboratory it b
 ::: example ex:phe-earth-peak (The highest mountain on the Earth and on Mars)
 Find $h_\mathrm{max}$ on the Earth and on Mars for rock with $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ and $\rho = \qty{2700}{kg/m^3}$.
 
-*Inputs.* $g = \qty{9.81}{m/s^2}$ on the Earth. On Mars $g = GM/R^{2} = \qty{3.72}{m/s^2}$, from the mass and the radius of `nasa-planets`.
+*Inputs.* $g = \const{g}$ on the Earth. On Mars $g = GM/R^{2} = \qty{3.72}{m/s^2}$, from the mass and the radius of `nasa-planets`.
 
-*The Earth.* By @eq:phe-hmax, $h_\mathrm{max} = \qty{3e8}{Pa}/(\qty{2700}{kg/m^3} \times \qty{9.81}{m/s^2}) = \qty{11.3}{km}$.
+*The Earth.* By @eq:phe-hmax, $h_\mathrm{max} = \qty{3e8}{Pa}/(\qty{2700}{kg/m^3} \times \const{g}) = \qty{11.3}{km}$.
 
 *Mars.* The rock is the same, so $h_\mathrm{max}$ grows by the ratio of the gravities, 2.64. It is 30 km.
 
