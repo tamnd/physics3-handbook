@@ -4,10 +4,11 @@ that the text gives. g is \\const{g}, 9.81 m/s^2. All values are made up but clo
 
 TEST SPRING (fig:spr-loads, fig:spr-hooke-graph, the still of the moving figure spr-hooke): a spring of natural length
 0.100 m with k = 25 N/m. Loads of 100 g each (weight 0.981 N) stretch it by 0.0392 m each, about 3.9 cm. Below the limit
-of proportionality, F_P = 5.0 N (extension 0.200 m), the extension is F/k. Above it the model is
-x = F/k + BEND (F - F_P)^2 with BEND = 0.05 m/N^2. The elastic limit is F_E = 5.6 N (extension 0.242 m). Five loads
-(4.905 N) stay below F_P; six loads (5.886 N) go past F_E, to an extension of 0.2747 m. When the six loads come off, the
-spring goes back along a line of slope k and keeps a permanent extension of 0.0392 m (BEND times 0.886^2).
+of proportionality, F_P = 5.5 N (extension 0.220 m), the extension is F/k. Above it the model is
+x = F/k + BEND (F - F_P)^2 with BEND = 0.03 m/N^2. The elastic limit is F_E = 6.0 N (extension 0.2475 m). Five loads
+(4.905 N) stay below F_P; six loads (5.886 N) lie between F_P and F_E; seven loads (6.867 N) go past F_E, to an extension
+of 0.3307 m. When the seven loads come off, the spring goes back along a line of slope k and keeps a permanent extension
+of 0.0561 m (BEND times 1.367^2), about 5.6 cm.
 
 FORCEMETER (fig:spr-forcemeter): a scale from 0 to 10 N with k = 100 N/m, so each newton stretches the spring by 1 cm
 and the marks are 1 cm apart; a bag of 0.50 kg reads 4.9 N.
@@ -55,9 +56,9 @@ K = 25.0                 # N/m
 L0 = 0.100               # m, the natural length
 LOAD_M = 0.100           # kg, one load
 LOAD_W = LOAD_M * G      # N
-F_P = 5.0                # N, the limit of proportionality
-F_E = 5.6                # N, the elastic limit
-BEND = 0.05              # m/N^2
+F_P = 5.5                # N, the limit of proportionality
+F_E = 6.0                # N, the elastic limit
+BEND = 0.03              # m/N^2
 
 
 def extension(F, k=K, fp=F_P, bend=BEND):
@@ -67,12 +68,12 @@ def extension(F, k=K, fp=F_P, bend=BEND):
 
 X_P = extension(F_P)
 X_E = extension(F_E)
-LOADS = [n * LOAD_W for n in range(7)]
+LOADS = [n * LOAD_W for n in range(8)]
 X_LOADS = [extension(F) for F in LOADS]
-X_SIX = X_LOADS[6]
-X_SET = X_SIX - LOADS[6] / K             # the permanent extension after six loads come off
-assert LOADS[5] < F_P < F_E < LOADS[6]
-assert abs(X_P - 0.200) < 1e-12 and abs(X_E - 0.242) < 1e-12
+X_SEVEN = X_LOADS[7]
+X_SET = X_SEVEN - LOADS[7] / K           # the permanent extension after seven loads come off
+assert LOADS[5] < F_P < LOADS[6] < F_E < LOADS[7]
+assert abs(X_P - 0.220) < 1e-12 and abs(X_E - 0.2475) < 1e-12
 assert abs(X_LOADS[1] - 0.03924) < 1e-9
 
 # ------------------------------------------------------------------------------------------------ 01: a forcemeter
@@ -182,7 +183,7 @@ def forcemeter(c, top, length=0.9, ext=0.3, w=0.16, marks=10, labels=(0, 5, 10),
     y1 = y0 - length
     c.path([(x - w / 2, y0), (x + w / 2, y0), (x + w / 2, y1), (x - w / 2, y1)], color="ink", width=style.VECTOR,
            closed=True, fill="muted!15")
-    s0, s1 = y0 - 0.08, y1 + 0.18          # the scale: zero at s0, full at s1
+    s0, s1 = y0 - 0.34, y1 + 0.14          # the scale: zero at s0 (under the unstretched spring), full at s1
     for i in range(marks + 1):
         yy = s0 + (s1 - s0) * i / marks
         big = i % 5 == 0
@@ -241,7 +242,7 @@ if __name__ == "__main__":
           f"F_E {F_E} N at x {X_E:.4f}")
     for n, (F, x) in enumerate(zip(LOADS, X_LOADS)):
         print(f"  {n} loads: F {F:.4f} N, x {x:.5f} m, length {L0 + x:.5f} m")
-    print(f"  permanent extension after six loads: {X_SET:.5f} m")
+    print(f"  permanent extension after seven loads: {X_SET:.5f} m")
     print(f"forcemeter: k {FM_K} N/m, {100 / FM_K:.2f} cm per newton, full scale {FM_MAX / FM_K:.3f} m; "
           f"bag {FM_BAG} kg reads {FM_READ:.4f} N")
     print(f"k example: weights {KX_W[0]:.4f} N, {KX_W[1]:.4f} N; dF {KX_W[1] - KX_W[0]:.4f} N, dx "
