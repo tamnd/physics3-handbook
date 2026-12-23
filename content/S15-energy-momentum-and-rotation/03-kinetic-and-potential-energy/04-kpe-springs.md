@@ -55,7 +55,7 @@ A real launcher gives a little less than \qty{4.5}{m/s}. The coils of the spring
 
 A trampoline is a large spring launcher for people. As a jumper lands, the bed sinks and the springs round its edge stretch. The jumper slows down, and the kinetic energy that the jumper loses goes into the stretched springs as elastic energy. At the lowest point the jumper stops for a moment, and the springs hold the most energy they hold in that bounce. Then the springs pull the bed back up, and the elastic energy becomes kinetic energy again.
 
-The jumper also falls and rises as the bed sinks and lifts, so the gravitational potential energy changes too. A real bed does not give back all the energy it takes. Each bounce is a little lower than the one before, unless the jumper pushes down with the legs at the bottom. Chapter 4 follows the energy that the bed does not give back.
+The jumper also falls and rises as the bed sinks and lifts, so the gravitational potential energy changes too. Why do the bounces die away when the jumper keeps still? A real bed does not give back all the energy it takes. So each bounce is a little lower than the one before, unless the jumper pushes down with the legs at the bottom. Chapter 4 follows the energy that the bed does not give back.
 
 ::: check chk:kpe-springs
 1. A spring with $k = \qty{250}{N/m}$ is stretched by \qty{0.20}{m} from its natural length. Find its elastic energy.

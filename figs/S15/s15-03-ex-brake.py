@@ -31,13 +31,15 @@ def ex_brake(a, b):
     y = 0.25
     open_arrow(a, (0.12, y), (0.95, y), w=0.04, head=0.16)
     a.label((0.53, y + 0.05), rf"{BRK_KMH:.0f}\,\mathrm{{km/h}}", pos="above", gap=3)
-    tip = ph.force(a, (-0.5, 0.22), (-0.75, 0.0), kind="friction")
+    tip = ph.force(a, (-0.5, 0.25), (-0.75, 0.0), kind="friction")
     a.label(tip, "F", pos="left", gap=2, color="series2")
     a.path([(D, 0.0), (D, 0.62)], color="muted", width=style.CTRL, dash="dashed")
     a.label((D, 0.62), "v = 0", pos="above", gap=2)
     ph.dimension(a, (D, -0.36), (0.0, -0.36), rf"{BRK_D:.0f}\,\mathrm{{m}}")
     b.caption = "energy bars"
-    vals = {("before", "K"): r"106.7\,\mathrm{kJ}", ("work", "W"): r"-106.7\,\mathrm{kJ}"}
-    bar_chart(
-        b, (0.0, 0.0), {"K": BRK_K}, {"K": 0.0}, work=-BRK_K, scale=S, w=0.4, gap=0.15, sep=0.55, keys=("K",),
-        heads=("at 48 km/h", "at rest"), work_name=r"W_\text{net}", values=vals, head_drop=0.3)
+    vals = {("before", "K"): r"106.7\,\mathrm{kJ}"}
+    tops = bar_chart(
+        b, (0.0, 0.0), {"K": BRK_K}, {"K": 0.0}, work=-BRK_K, scale=S, w=0.4, gap=0.15, sep=0.8, keys=("K",),
+        heads=("at 48 km/h", "at rest"), work_name=r"W_\text{net}", values=vals, head_drop=0.62)
+    # bar_chart sets the name under the end of a falling bar, so its value goes under the name
+    b.label(tops[("work", "W")], r"-106.7\,\mathrm{kJ}", pos="below", gap=14)

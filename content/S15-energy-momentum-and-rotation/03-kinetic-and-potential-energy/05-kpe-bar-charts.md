@@ -86,7 +86,7 @@ On the way up, the two bars are equal at half the top height, \qty{1.631}{m}, wh
 
 ## A ball on a spring
 
-Now combine the two kinds of potential energy. Stand the launcher spring of @ex:kpe-launcher upright, press the ball of \qty{50}{g} down on it by \qty{5.0}{cm}, and let go. Put the level of zero at the lowest point of the ball, @fig:kpe-spring-bars.
+Now combine the two kinds of potential energy. Stand the launcher spring of @ex:kpe-launcher upright, press the ball of \qty{50}{g} down on it by \qty{5.0}{cm}, and let go. How high does the ball rise? Put the level of zero at the lowest point of the ball, @fig:kpe-spring-bars.
 
 At the start the ball is at rest and low, so all the energy is elastic: $U_s = \qty{0.50}{J}$. The spring pushes the ball up until the spring reaches its natural length, and there the ball leaves it. By then the ball has risen \qty{5.0}{cm}, so its gravitational potential energy is
 $$ U_g = m g x = \qty{0.050}{kg} \times \const{g} \times \qty{0.050}{m} = \qty{0.024525}{J} . $$
