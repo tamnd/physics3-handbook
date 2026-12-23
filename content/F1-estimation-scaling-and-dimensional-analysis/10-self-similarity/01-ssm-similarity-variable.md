@@ -24,7 +24,7 @@ so it rises as the square root of the time, and to climb twice as high takes fou
 
 The diffusion equation of @sec:ssm-diffusion gives the function. For this problem it is $F(\eta) = \operatorname{erfc}(\eta/2)$, where erfc is the complementary error function of math3:N1. We state it without proof, and @fig:ssm-profiles shows it at four times, against the height and against $\eta$.
 
-::: figure fig:ssm-profiles {fig=f1-10-profiles width=1}
+::: figure fig:ssm-profiles {fig=f1-10-profiles width=1 interactive=ssm-collapse}
 The concentration of sugar above a layer at the bottom of still water, from the solution $c/c_\mathrm{s} = \operatorname{erfc}(\eta/2)$ with $D = \qty{1e-9}{m^2/s}$. On the left it is plotted against the height at four times. On the right the same four curves are plotted against $\eta = x/\sqrt{Dt}$, and they lie on one curve.
 :::
 

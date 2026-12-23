@@ -81,7 +81,7 @@ Các bước độc lập với nhau, mỗi bước có trung bình 0 và phươ
 $$ D = \frac{a^{2}}{2\tau} . $$ {#eq:ssm-walk-d}
 Nhiều phần tử được thả tại một điểm sẽ lan theo hàm Gauss của @eq:ssm-gauss. @fig:ssm-walk cho thấy điều này với 2000 phần tử mô phỏng, mỗi phần tử đi 1000 bước.
 
-::: figure fig:ssm-walk {fig=f1-10-walk width=1}
+::: figure fig:ssm-walk {fig=f1-10-walk width=1 interactive=ssm-random-walk}
 Các bước đi ngẫu nhiên mô phỏng với các bước $\pm 1$. Bên trái, năm bước đi 1000 bước theo số bước, cùng các đường cong $\pm\sqrt{N}$. Bên phải, biểu đồ tần số của các điểm cuối của 2000 bước đi sau 1000 bước, cùng hàm Gauss có độ lệch chuẩn $\sqrt{1000}$.
 :::
 

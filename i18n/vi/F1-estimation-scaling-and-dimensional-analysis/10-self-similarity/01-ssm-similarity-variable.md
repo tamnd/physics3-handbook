@@ -28,7 +28,7 @@ nên nó tăng theo căn bậc hai của thời gian, và muốn lên cao gấp 
 
 Phương trình khuếch tán của @sec:ssm-diffusion cho ta hàm này. Với bài toán này, $F(\eta) = \operatorname{erfc}(\eta/2)$, trong đó erfc là hàm sai số bù của math3:N1. Ta nêu nó mà không chứng minh, và @fig:ssm-profiles vẽ nó tại bốn thời điểm, theo độ cao và theo $\eta$.
 
-::: figure fig:ssm-profiles {fig=f1-10-profiles width=1}
+::: figure fig:ssm-profiles {fig=f1-10-profiles width=1 interactive=ssm-collapse}
 Nồng độ của đường phía trên một lớp đường ở đáy nước đứng yên, theo nghiệm $c/c_\mathrm{s} = \operatorname{erfc}(\eta/2)$ với $D = \qty{1e-9}{m^2/s}$. Bên trái, nồng độ được vẽ theo độ cao tại bốn thời điểm. Bên phải, cùng bốn đường cong đó được vẽ theo $\eta = x/\sqrt{Dt}$, và chúng nằm trên một đường cong.
 :::
 

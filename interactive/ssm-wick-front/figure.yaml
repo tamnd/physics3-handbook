@@ -61,4 +61,18 @@ say:
   near:
     en: "After {t} min the front is at {h} cm, within 5 % of h_J. It now creeps up, and the last millimetres take many times τ_J."
     vi: "Sau {t} phút, mặt ướt ở {h} cm, cách h_J không quá 5 %. Bây giờ nó nhích lên chậm, và vài milimét cuối cùng cần nhiều lần τ_J."
-checks: []
+checks:
+  # The start values, 4 minutes and 12 cm: the front near 6 cm, as the still
+  - in: {}
+    out: {h: 6.181008601606294, hr: 7.752699389637582, ratio: 1.2542773986146605, tauj: 1150, say: bend}
+  # sec:ssm-limits: 1.2 cm after 6.2 s, where the root law is 4 % high
+  - in: {t: 0.10333333333333333}
+    out: {h: 1.2033200742825567, ratio: 1.0355283819395, say: root}
+  # sec:ssm-limits: at 6 cm the root law is 1.24 times too high, and at 9 cm 1.50 times
+  - in: {t: 3.7019876273989514}
+    out: {h: 5.999999999999999, ratio: 1.2430516660539748, say: bend}
+  - in: {t: 12.195641921464569}
+    out: {h: 8.999999999999998, ratio: 1.5041209893650511, say: bend}
+  # A paper with h_J = 6 cm has tau_J = 1150/8 s and stands at h_J after an hour
+  - in: {t: 60, hj: 6}
+    out: {h: 5.999999999970649, tauj: 143.75, say: near}

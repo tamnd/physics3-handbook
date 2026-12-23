@@ -12,7 +12,7 @@ with the pressure $p_0$. For the 16.6 kt of Trinity, $E = \qty{6.9e13}{J}$, and 
 
 Far out, the front is a weak pressure wave, and a weak pressure wave moves at the speed of sound $c_\mathrm{s}$, 343 m/s at 20 °C. Then $R$ grows by about 343 m in each second, and the shape of the wave no longer scales with $R$. By @eq:ssm-blast, $U = \frac{2}{5} R/t$ falls to $c_\mathrm{s}$ at 0.53 s and 450 m, about half of $R_0$. The real front passes from one law to the other over this range of times.
 
-::: figure fig:ssm-blast-end {fig=f1-10-blast-end width=0.8}
+::: figure fig:ssm-blast-end {fig=f1-10-blast-end width=0.8 interactive=ssm-blast-front}
 The radius of the front of a blast of 16.6 kt against the time, on log scales. Solid: the law of the strong blast, @eq:ssm-blast. Dashed: a front that goes on at the speed of sound from the point where the law gives $U = c_\mathrm{s}$, the hollow dot. Points: the radii of Taylor's table. The dotted line marks $R_0 = (E/p_0)^{1/3}$.
 :::
 
@@ -24,7 +24,7 @@ The tube of @sec:ssm-rising-liquids has the same two limits. With the weight in 
 $$ \frac{t}{\tau_\text{J}} = -x - \ln(1 - x) , $$ {#eq:ssm-rise-full}
 with $h_\text{J}$ from @eq:ssm-jurin and $\tau_\text{J}$ from @eq:ssm-tau-jurin. For small $x$, the right side is $x^{2}/2$ to the lowest order, and @eq:ssm-washburn comes back. Near $x = 1$, the logarithm grows without a limit, and the column comes close to $h_\text{J}$ but never passes it.
 
-::: figure fig:ssm-wick-stop {fig=f1-10-wick-stop width=0.8}
+::: figure fig:ssm-wick-stop {fig=f1-10-wick-stop width=0.8 interactive=ssm-wick-front}
 The height of the wet front in a strip of paper towel against the time, from @eq:ssm-rise-full with $h_\text{J} = \qty{12}{cm}$ and $\tau_\text{J} = \qty{1150}{s}$, values chosen to look like a paper towel. Dashed: the law of Lucas and Washburn. Dotted: $h_\text{J}$.
 :::
 

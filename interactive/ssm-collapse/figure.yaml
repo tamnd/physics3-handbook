@@ -53,4 +53,13 @@ say:
   far:
     en: "At {t} h the half level stands at {xh} mm. The ring lies at η = {eta}, beyond 4, where c/c_s = {c}: the sugar has hardly reached this height yet."
     vi: "Tại {t} giờ, mức một nửa ở độ cao {xh} mm. Vòng tròn nằm tại η = {eta}, quá 4, nơi c/c_s = {c}: đường hầu như chưa tới độ cao này."
-checks: []
+checks:
+  # The start values, 16 h and 10 mm: the half level at 7.24 mm, as _f1_10.sugar_half, and the ring at eta = 1.318
+  - in: {}
+    out: {t: 16, s: 7.58946638440411, xh: 7.239383671445548, eta: 1.3176156917368247, c: 0.351494141951166, say: law}
+  # 1 h: the half level at 1.81 mm, a quarter of the 7.24 mm of 16 h; 10 mm lies beyond eta = 4
+  - in: {t: 1}
+    out: {s: 1.8973665961010275, xh: 1.809845917861387, eta: 5.270462766947299, say: far}
+  # 64 h and 20 mm: four times the time and twice the height give the same eta and the same c as the start
+  - in: {t: 64, x: 20}
+    out: {xh: 14.478767342891096, eta: 1.3176156917368247, c: 0.351494141951166, say: law}
