@@ -1,7 +1,7 @@
 title: Optical instruments
 budget: 28  # the first budget of the plan; the draft build sets it when the chapter is complete
-concepts: [accommodation, near-point, angular-magnification, aperture-stop, exit-pupil, field-of-view]
-figures: [e3-04-opening, e3-04-predict, e3-04-eye, e3-04-accommodation, e3-04-myopia, e3-04-exr-bifocal, e3-04-magnifier, e3-04-microscope, e3-04-exr-immersion, e3-04-telescope, e3-04-galileo, e3-04-reflector, e3-04-exr-erector]
+concepts: [accommodation, near-point, angular-magnification, aperture-stop, exit-pupil, field-of-view, f-number, depth-of-field]
+figures: [e3-04-opening, e3-04-predict, e3-04-eye, e3-04-accommodation, e3-04-myopia, e3-04-exr-bifocal, e3-04-magnifier, e3-04-microscope, e3-04-exr-immersion, e3-04-telescope, e3-04-galileo, e3-04-reflector, e3-04-exr-erector, e3-04-stops, e3-04-f-stops, e3-04-dof, e3-04-airy-cones, e3-04-snellen, e3-04-lab-setup, e3-04-lab-wall, e3-04-lab-record, e3-04-exr-double-star, e3-04-exr-pixels]
 sims: []
 data: []
-sources: [galilei1880, williams2024jupiter, williams2023jovian, atchison2000, newton1704, kepler1611, hecht2017, pedrotti2017]
+sources: [galilei1880, williams2024jupiter, williams2023jovian, atchison2000, newton1704, kepler1611, hecht2017, pedrotti2017, snellen1862, curcio1990]
