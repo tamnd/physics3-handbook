@@ -37,11 +37,11 @@ Chỉ thả quả bóng ở độ cao khi đứng trên sàn: không ai đứng 
 :::
 :::
 
-Bước 7 tìm tốc độ từ hai điểm đánh dấu cách nhau \qty{0.10}{s}, cho vận tốc trung bình trong khoảng thời gian đó. Với gia tốc không đổi, vận tốc thay đổi đều. Vậy vận tốc trung bình trong một khoảng thời gian bằng trung bình của vận tốc ở hai đầu khoảng (@eq:acc-x-mean). Giá trị trung bình đó là vận tốc ở thời điểm giữa, nên tốc độ của mỗi hàng là tốc độ ở thời điểm của hàng đó.
+Bước 7 tìm tốc độ từ hai điểm đánh dấu cách nhau \qty{0.10}{s}, cho vận tốc trung bình trong khoảng thời gian đó. Với gia tốc không đổi, vận tốc thay đổi đều. Vậy vận tốc trung bình trong một khoảng thời gian bằng trung bình của vận tốc ở hai đầu khoảng (@eq:acc-x-mean). Giá trị trung bình đó là vận tốc ở thời điểm giữa. Vậy tốc độ của mỗi hàng là tốc độ ở thời điểm của hàng đó.
 
 ## Kết quả
 
-Các số đọc trong mục này là số đọc mô phỏng: máy tính đã tạo ra chúng để cho thấy bài thực hành loại này cho kết quả gì. Máy lấy quả bóng quần vợt \qty{57.6}{g}, bán kính \qty{3.35}{cm}, thả từ trạng thái đứng yên với tâm cao \qty{2.000}{m} so với sàn. Máy dùng $g = \const{g}$ và lực cản của không khí như ở Tập S14 (@sec:drg-raindrops). Máy cộng độ phân tán khoảng \qty{3}{mm} vào mỗi độ cao, rồi làm tròn các độ cao tới \qty{1}{mm}. Số đọc của chính bạn sẽ khác.
+Các số đọc trong mục này là số đọc mô phỏng. Máy tính đã tạo ra chúng để cho thấy bài thực hành loại này cho kết quả gì. Máy lấy quả bóng quần vợt \qty{57.6}{g}, bán kính \qty{3.35}{cm}, thả từ trạng thái đứng yên với tâm cao \qty{2.000}{m} so với sàn. Máy dùng $g = \const{g}$ và lực cản của không khí như ở Tập S14 (@sec:drg-raindrops). Máy cộng độ phân tán khoảng \qty{3}{mm} vào mỗi độ cao, rồi làm tròn các độ cao tới \qty{1}{mm}. Số đọc của chính bạn sẽ khác.
 
 Ở 60 khung hình mỗi giây, đánh dấu cứ ba khung hình một lần cho 13 độ cao từ $t = 0$ tới \qty{0.60}{s}. Điểm đánh dấu đầu tiên chỉ \qty{1.997}{m}, nên $U_g = \qty{1.128}{J}$ lúc thả. Điểm cuối cùng, ở \qty{0.60}{s}, chỉ \qty{0.246}{m}, ngay trước khi quả bóng chạm đệm. Bảng cho mười một hàng có tốc độ, và mỗi tổng trong bảng cộng hai giá trị đã làm tròn bên cạnh nó.
 
@@ -89,7 +89,7 @@ Trong phạm vi độ bất định, tổng $K + U_g$ giữ nguyên trong khi r�
 
 Lực cản của không khí tác dụng lên quả bóng suốt đường rơi, và lấy bớt năng lượng khỏi tổng. Ảnh hưởng của nó lớn tới mức nào? Lực cản lên quả bóng vào khoảng $b v^2$, với $b \approx \qty{0.30}{kg/m^3}$ nhân tiết diện của quả bóng (@sec:drg-raindrops). Với quả bóng quần vợt, $b = \qty{0.00106}{kg/m}$. Ở \qty{6}{m/s}, lực cản khoảng \qty{0.04}{N}, bằng khoảng 7 phần trăm trọng lượng \qty{0.565}{N}. Tới tốc độ cuối cùng, ở \qty{0.55}{s}, lực cản đã lấy khoảng \qty{0.02}{J} khỏi tổng. Lượng đó cỡ độ bất định ở đó, nên bài thực hành này không thấy được ảnh hưởng của lực cản. Chương 4 theo dõi phần năng lượng mà lực cản lấy đi.
 
-Tốc độ khung hình quan trọng theo hai cách. Ở 60 khung hình mỗi giây, gần cuối đường rơi quả bóng đi gần \qty{10}{cm} giữa hai khung hình, nên ảnh bị nhòe và khó bấm chuột. Ở 240 khung hình mỗi giây, quả bóng đi khoảng \qty{2.4}{cm}, và hình rõ nét hơn. Dù vậy, hãy giữ khoảng thời gian giữa các điểm đánh dấu là \qty{0.05}{s}. Các điểm đánh dấu gần nhau hơn về thời gian cho sai số tốc độ lớn hơn, vì cùng sai số độ cao khi đó bị chia cho khoảng thời gian ngắn hơn.
+Tốc độ khung hình quan trọng theo hai cách. Ở 60 khung hình mỗi giây, gần cuối đường rơi quả bóng đi gần \qty{10}{cm} giữa hai khung hình. Vì vậy ảnh bị nhòe và khó bấm chuột. Ở 240 khung hình mỗi giây, quả bóng đi khoảng \qty{2.4}{cm}, và hình rõ nét hơn. Dù vậy, hãy giữ khoảng thời gian giữa các điểm đánh dấu là \qty{0.05}{s}. Các điểm đánh dấu gần nhau hơn về thời gian cho sai số tốc độ lớn hơn. Lí do là cùng sai số độ cao khi đó bị chia cho khoảng thời gian ngắn hơn.
 
 Ba hiệu ứng có thể làm mọi số đọc thay đổi theo cùng một kiểu. Chúng là sai số hệ thống.
 

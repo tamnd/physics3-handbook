@@ -10,7 +10,7 @@ Bảng số có thể che khuất câu chuyện của chuyển động. Hình v�
 
 ## Vẽ biểu đồ cột
 
-**Biểu đồ cột năng lượng** cho thấy các kho năng lượng của hệ ở những thời điểm được chọn trong chuyển động, mỗi kho một cột. Trong chương này, các kho là động năng $K$, thế năng trọng trường $U_g$ và thế năng đàn hồi $U_s$. Mỗi kho giữ màu riêng trong mọi biểu đồ của chương. Các cột đứng trên cùng một đường đáy, ứng với năng lượng bằng không.
+**Biểu đồ cột năng lượng** cho thấy các kho năng lượng của hệ ở các thời điểm được chọn của chuyển động, mỗi kho một cột. Trong chương này, các kho là động năng $K$, thế năng trọng trường $U_g$ và thế năng đàn hồi $U_s$. Mỗi kho giữ màu riêng trong mọi biểu đồ của chương. Các cột đứng trên cùng một đường đáy, ứng với năng lượng bằng không.
 
 Để vẽ biểu đồ, làm theo các bước sau.
 
@@ -24,7 +24,7 @@ Bắt đầu khi chưa có số, vì độ cao các cột chỉ cần đúng khi
 
 Trái Đất thuộc về hệ vì $U_g$ thuộc về vật và Trái Đất cùng nhau (@sec:kpe-gravity). Vậy công của trọng lực không có cột riêng. Công đó đã có trong biểu đồ dưới dạng độ biến thiên của $U_g$, vì $W_g = -\Delta U_g$ (@eq:kpe-work-gravity). Thêm một cột cho nó nữa sẽ tính trọng lực hai lần.
 
-Trong các biểu đồ của mục này, tổng độ cao các cột giữ nguyên từ thời điểm này sang thời điểm khác. Điều đó chỉ xảy ra khi có đủ hai điều kiện: không có lực cản hay lực ma sát, và không có gì bên ngoài hệ thực hiện công lên hệ. Bàn tay ném, sợi dây kéo hay không khí cản đều phá vỡ điều kiện thứ hai. Chương 4 phát biểu quy tắc này và cho thấy điều gì thay đổi khi các điều kiện không được thỏa mãn.
+Trong các biểu đồ của mục này, tổng độ cao các cột giữ nguyên từ thời điểm này sang thời điểm khác. Điều đó chỉ xảy ra khi có đủ hai điều kiện. Không có lực cản hay lực ma sát, và không có gì bên ngoài hệ thực hiện công lên hệ. Bàn tay ném, sợi dây kéo hay không khí cản đều phá vỡ điều kiện thứ hai. Chương 4 phát biểu quy tắc này và cho thấy điều gì thay đổi khi các điều kiện không được thỏa mãn.
 
 ## Quả bóng rơi
 

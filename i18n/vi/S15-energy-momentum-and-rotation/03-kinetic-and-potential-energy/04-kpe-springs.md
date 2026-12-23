@@ -19,7 +19,7 @@ Quy tắc này đúng với lò xo tuân theo định luật Hooke, @eq:spr-hook
 
 Lò xo xoắn tuân theo định luật Hooke cả khi giãn lẫn khi nén thì có cùng độ cứng $k$ khi bị nén. Vậy độ nén \qty{2}{cm} tích trữ năng lượng bằng độ giãn \qty{2}{cm}. Bình phương trong @eq:kpe-spring làm năng lượng tăng nhanh. Độ nén gấp đôi tích trữ năng lượng gấp bốn, và độ nén gấp ba tích trữ năng lượng gấp chín.
 
-Thế năng đàn hồi có mức không mà không ai cần chọn. Ở chiều dài tự nhiên, lò xo không có thế năng đàn hồi. Mọi độ giãn hay độ nén, theo chiều nào cũng vậy, đều thêm vào một ít. Thế năng trọng trường thì khác, vì bạn chọn mức không của nó (@sec:kpe-gravity). Khi lò xo trở dần về chiều dài tự nhiên, nó thực hiện công dương lên vật, và thế năng đàn hồi giảm đúng bằng lượng đó.
+Thế năng đàn hồi có mức không mà không ai cần chọn. Ở chiều dài tự nhiên, lò xo không có thế năng đàn hồi. Mọi độ giãn hay độ nén, theo chiều nào cũng vậy, đều thêm vào một ít. Thế năng trọng trường thì khác, vì bạn chọn mức không của nó (@sec:kpe-gravity). Khi lò xo trở dần về chiều dài tự nhiên, nó thực hiện công dương lên vật. Thế năng đàn hồi giảm đúng bằng lượng công đó.
 
 ## Bệ phóng đồ chơi
 
