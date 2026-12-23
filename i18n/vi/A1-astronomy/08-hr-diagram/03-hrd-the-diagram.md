@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ Hertzsprung-Russell
 source: content/A1-astronomy/08-hr-diagram/03-hrd-the-diagram.md
-source_hash: "2d805b85"
+source_hash: "25fbef8d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Vì sao hai nhóm khác nhau? Các sao gần là một cuộc điều tra toàn 
 
 @fig:hrd-gaia-100pc đếm các sao trong một thể tích lớn hơn một nghìn lần, quả cầu bán kính $\qty{100}{pc}$ quanh Mặt Trời. Gaia đo thị sai, cấp sao $G$ và chỉ số màu $G_\mathrm{BP} - G_\mathrm{RP}$ của từng ngôi sao (@sec:hrd-colour-temperature). Biểu đồ chứa 227 629 sao có số đo tốt [@vallenari2023; @babusiaux2018], nên nó cho thấy mật độ sao, chứ không phải từng chấm riêng. Ba nhóm nổi bật lên.
 
-**Dãy chính** là dải của biểu đồ HR đi từ các sao nóng, có độ trưng lớn ở phía trên bên trái xuống các sao lạnh, mờ. Khoảng 94 phần trăm số sao của @fig:hrd-gaia-100pc nằm trên đó, trong đó có Mặt Trời. Một sao G2 V có $G_\mathrm{BP} - G_\mathrm{RP} = 0{,}82$ và $M_G = 4{,}64$ [@pecaut2013], ở giữa dải. Dãy chính không phải là con đường mà một ngôi sao đi qua. Các sao trên đó khác nhau về khối lượng, từ các sao nhẹ ở phía dưới bên phải đến các sao nặng ở phía trên bên trái [@fraknoi2022, Section 18.4]. Phần còn lại của chương này cho thấy khối lượng quyết định vị trí như thế nào.
+**Dãy chính** là dải của biểu đồ HR đi từ các sao nóng, có độ trưng lớn ở phía trên bên trái xuống các sao lạnh, mờ. Khoảng 94 phần trăm số sao của @fig:hrd-gaia-100pc nằm trên đó, trong đó có Mặt Trời. Một sao G2 V có $G_\mathrm{BP} - G_\mathrm{RP} = 0{,}82$ và $M_G = 4{,}64$ [@pecaut2013], ở giữa dải. Dãy chính có phải là con đường mà một ngôi sao đi theo khi già đi không? Không phải. Các sao trên đó khác nhau về khối lượng, từ các sao nhẹ ở phía dưới bên phải đến các sao nặng ở phía trên bên trái [@fraknoi2022, Section 18.4]. Phần còn lại của chương này cho thấy khối lượng quyết định vị trí như thế nào.
 
 **Sao khổng lồ** là một ngôi sao có độ trưng lớn hơn nhiều so với một sao dãy chính cùng nhiệt độ, nên nó nằm phía trên dãy chính. Các sao khổng lồ của @fig:hrd-gaia-100pc nằm ở phía trên bên phải, lạnh và có độ trưng lớn, với một cụm dày gần $G_\mathrm{BP} - G_\mathrm{RP} = 1{,}2$ và $M_G = 0{,}5$. Chúng chiếm chưa tới 1 phần trăm số sao trong vòng $\qty{100}{pc}$. Các sao siêu khổng lồ, lớp độ trưng I của @sec:hrd-spectral-classes, còn nằm cao hơn nữa. Chúng hiếm đến mức quả cầu $\qty{100}{pc}$ gần như không có sao nào, nhưng Rigel và Betelgeuse trong @fig:hrd-russell là hai trong số đó.
 

@@ -54,7 +54,7 @@ Hyades, khoảng 790 triệu năm tuổi [@babusiaux2018], đã mất các sao n
 ::: example ex:hrd-cluster-age (Tuổi của M67 từ điểm rẽ)
 Trong @fig:hrd-clusters, dãy chính của M67 kết thúc gần $M_G = 3{,}0$, tại $G_\mathrm{BP} - G_\mathrm{RP} = 0{,}7$. Hãy tìm tuổi của cụm.
 
-Các sao ở điểm rẽ có màu gần như của Mặt Trời, nên có hiệu chỉnh nhiệt xạ gần như nhau. Khi đó độ trưng của chúng suy ra từ hiệu $M_G$ với một sao G2 V, $M_G = 4{,}64$ [@pecaut2013]:
+Các sao ở điểm rẽ có màu gần như của Mặt Trời, nên có hiệu chỉnh toàn phần gần như nhau. Khi đó độ trưng của chúng suy ra từ hiệu $M_G$ với một sao G2 V, $M_G = 4{,}64$ [@pecaut2013]:
 $$ \frac{L}{L_\odot} = 10^{-0.4\,(3.0 - 4.64)} = 10^{0.66} = 4.5 . $$
 Theo @eq:hrd-mass-luminosity với $a = 3{,}5$, khối lượng là $4{,}5^{1/3{,}5}\,M_\odot = 1{,}54\,M_\odot$. Theo @eq:hrd-lifetime, $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 1{,}54/4{,}5 = \qty{3.4e9}{yr}$. Các sao ở điểm rẽ đang kết thúc đời của chúng trên dãy chính lúc này, nên cụm có tuổi khoảng 3,4 tỉ năm.
 
