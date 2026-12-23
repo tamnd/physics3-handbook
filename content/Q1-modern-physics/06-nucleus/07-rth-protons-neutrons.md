@@ -26,8 +26,8 @@ The neutron has no charge, and its mass is $\qty{1.008665}{u}$, a little more th
 
 A nucleus holds $Z$ protons and $N$ neutrons, together called nucleons. The mass number is their total, $A = Z + N$. A nucleus is written ${}^{A}_{Z}\mathrm{X}$, or ${}^{A}\mathrm{X}$, since the symbol X of the element already fixes $Z$. Gold 197 has 79 protons and 118 neutrons. Isotopes have the same $Z$ and different $N$. @fig:rth-nuclide-chart places every nucleus whose mass is known on a chart of $N$ against $Z$. The light nuclei lie near the line $N = Z$, and the heavy ones hold more neutrons than protons: lead 208 has $N/Z = 1.54$.
 
-::: figure fig:rth-nuclide-chart {fig=q1-06-nuclide-chart width=1 alt="A chart of the neutron number N, from 0 to 160, against the proton number Z, from 0 to 110. About 2500 small squares form a band that starts at the origin, follows a dashed line labelled N = Z up to about Z equal to 20, and then bends above it. At Z equal to 82 the band spans N from about 100 to 150, and it ends near Z equal to 110 and N equal to 160. Dots labelled helium 4, iron 56, lead 208 and uranium 238 lie in the band."}
-The chart of the nuclides: the 2550 nuclei whose masses AME2020 gives from measurements, not from estimates [@wang2021]. Each square is one nucleus with $Z$ protons and $N$ neutrons. The data set is `data/Q1/ame2020`.
+::: figure fig:rth-nuclide-chart {fig=q1-06-nuclide-chart width=1 alt="A chart of the neutron number N, from 0 to 160, against the proton number Z, from 0 to 110. About 2500 small dots form a band that starts at the origin, follows a dashed line labelled N = Z up to about Z equal to 20, and then bends above it. At Z equal to 82 the band spans N from 96 to 133, and it ends near Z equal to 110 and N equal to 160. Larger dots labelled helium 4, iron 56, lead 208 and uranium 238 lie in the band."}
+The chart of the nuclides: the 2550 nuclides whose masses AME2020 gives from measurements, not from estimates [@wang2021; @huang2021]. Each dot is one nuclide with $Z$ protons and $N$ neutrons. The data set is `data/Q1/ame2020`.
 :::
 
 ## The mass of a nucleus
@@ -40,7 +40,7 @@ $$
 \Delta m = Zm(^{1}\mathrm{H}) + Nm_\mathrm{n} - m(A, Z).
 $$ {#eq:rth-mass-defect}
 
-The $Z$ electrons of the hydrogen atoms cancel the $Z$ electrons of the atom. The energies that bind the electrons are left out: they are below $\qty{1}{MeV}$ even for uranium. The energy $\Delta m\,c^2$ is the [[binding-energy]] $B$ of the nucleus: the energy needed to take it apart into free protons and neutrons.
+The $Z$ electrons of the hydrogen atoms cancel the $Z$ electrons of the atom. The energies that bind the electrons are left out: they are below $\qty{1}{MeV}$ even for uranium. The energy $\Delta m\,c^2$ is the binding energy $B$ of the nucleus: the energy needed to take it apart into free protons and neutrons.
 
 ::: example ex:rth-helium-binding (The binding energy of helium 4)
 AME2020 gives $m(^{1}\mathrm{H}) = \qty{1.007825031898}{u}$, $m_\mathrm{n} = \qty{1.00866491590}{u}$ and $m(^{4}\mathrm{He}) = \qty{4.00260325413}{u}$ [@wang2021]. Find the binding energy of helium 4 and its share per nucleon.
@@ -50,8 +50,8 @@ AME2020 gives $m(^{1}\mathrm{H}) = \qty{1.007825031898}{u}$, $m_\mathrm{n} = \qt
 
 @fig:rth-binding plots $B/A$ for all the nuclides of AME2020. It rises steeply from $\qty{1.112}{MeV}$ for hydrogen 2 to $\qty{7.074}{MeV}$ for helium 4. Its highest value is $\qty{8.7946}{MeV}$ for nickel 62, a little above iron 56 with $\qty{8.7904}{MeV}$. From there it falls slowly: uranium 238 has $\qty{7.570}{MeV}$. For the nuclei found in nature above carbon 12, $B/A$ lies between 7.4 and $\qty{8.8}{MeV}$.
 
-::: figure fig:rth-binding {fig=q1-06-binding width=1 alt="A plot of the binding energy per nucleon in MeV, from 0 to 9, against the mass number A, from 0 to 270. About 2500 small dots form a curve that rises steeply from about 1 at A equal to 2, with a high point labelled helium 4 near 7.1 at A equal to 4. The curve reaches its top near 8.8 at A between 56 and 62, where iron 56 and nickel 62 are labelled, and falls slowly to about 7.6 at A equal to 238, where uranium 238 is labelled. Below the main curve the dots spread down by up to about 1 MeV."}
-The binding energy per nucleon, $B/A$, of the 2550 nuclides of AME2020 whose masses come from measurements [@wang2021]. The nuclides far from the middle of the band of @fig:rth-nuclide-chart lie below the top of the curve.
+::: figure fig:rth-binding {fig=q1-06-binding width=1 alt="A plot of the binding energy per nucleon in MeV, from 0 to 9, against the mass number A, from 0 to 270. About 2500 small dots form a curve that rises steeply from about 1 at A equal to 2, with a high point labelled helium 4 near 7.1 at A equal to 4. The curve reaches its top near 8.8 at A between 56 and 62, where iron 56 and nickel 62 are labelled, and falls slowly to about 7.6 at A equal to 238, where uranium 238 is labelled. Below the top of the curve the light nuclei spread down by several MeV, and those above A equal to 60 by less than 1 MeV."}
+The binding energy per nucleon, $B/A$, of the 2548 nuclides with $A \ge 2$ whose masses AME2020 gives from measurements [@wang2021]. The nuclides far from the middle of the band of @fig:rth-nuclide-chart lie below the top of the curve.
 :::
 
 That $B/A$ is nearly the same for all nuclei says that a nucleon is bound only to its neighbours. If each nucleon pulled on all the others, $B$ would grow as $A^2$. The force between nucleons has a short reach, a few femtometres, as @sec:rth-size found. The curve also tells where nuclear energy comes from. Light nuclei that join into a heavier one move up the curve, and so do heavy nuclei that split. In both cases energy is set free. H1 treats these processes.

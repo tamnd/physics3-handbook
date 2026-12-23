@@ -46,8 +46,8 @@ POS = {"Au": "below right", "Pt": "above left", "Sn": "above left", "Ag": "below
 @figure("q1-06-gm1913-tests", size=(FULL, 2.2), alt=ALT)
 def gm1913_tests(c):
     g = ph.Frame(c, (0, 1), (0, 160), box=(0, 0, 1.45, 2.4))
-    g.axes(r"T\;(\mathrm{cm\ air})", "N", xticks=[0, 0.5, 1], yticks=[0, 40, 80, 120, 160],
-           xticklabels=["0", "0.5", "1"])
+    g.axes("", "N", xticks=[0, 0.5, 1], yticks=[0, 40, 80, 120, 160], xticklabels=["0", "0.5", "1"])
+    c.label(g(0.5, 0) + (0, -0.3), r"t\;(\mathrm{cm\ air})", pos="below", gap=0)
     g.curve(lambda x: K3 * x, 0, 1, color="muted")
     for x, n in zip(TX, TN, strict=True):
         g.point(x, n, r=1.8)

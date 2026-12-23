@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/06-nucleus/solutions.md
-source_hash: "52335e11"
+source_hash: "c4ac19ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,30 @@ reviewed_by: ""
 1. $(d/4)^2$ là diện tích, còn $\sin^4(\theta/2)$ là số thuần tuý. Góc khối là diện tích trên mặt cầu chia cho bình phương bán kính, nên cũng là số thuần tuý. Đơn vị steradian chỉ được ghi ra để nói rằng diện tích được tính trên một đơn vị góc khối.
 2. Cả hai đều tỉ lệ với $d^2$, tức tỉ lệ với $1/K^2$. Số đếm ở $90°$ và tỉ lệ hạt lệch quá $90°$ đều giảm 4 lần.
 3. Trong lá mỏng, mỗi hạt gặp nhiều nhất một cú đẩy mạnh, nên $nt\sigma \ll 1$ và @eq:rth-count đúng. Hạt cũng mất ít năng lượng trong lá mỏng, nên mọi hạt có cùng $K$.
+:::
+
+::: answer chk:rth-data
+1. Định luật góc so sánh các số đếm ở những góc khác nhau với cùng nguồn và cùng lá. Số hạt trong chùm và số hạt nhân $nt$ có mặt như nhau trong mọi số đếm, nên chúng triệt tiêu trong các tỉ số.
+2. Theo quy tắc thời ấy, một nguyên tử làm chậm hạt alpha tỉ lệ với $\sqrt{A}$. Nguyên tử nặng làm chậm mạnh hơn, nên chỉ cần ít nguyên tử nặng hơn để làm chậm bằng một lớp không khí.
+3. Số đếm $N$ chớp sáng có độ bất định $\sqrt{N}$, nên muốn đạt 5 phần trăm thì cần $1/\sqrt{N} = 0{,}05$, tức $N = 400$. Với 33,1 chớp mỗi phút, việc này mất $400/33{,}1 = 12{,}1$ phút, nếu số đếm khi không có lá là nhỏ.
+:::
+
+::: answer chk:rth-size
+1. Ở $150°$ số đếm vẫn theo đúng công thức, nên tới $\qty{30.07}{fm}$ hạt chỉ chịu lực Coulomb. Hai hạt nhân gộp lại nhỏ hơn khoảng cách này, nhưng số liệu không cho biết nhỏ hơn bao nhiêu.
+2. Hạt alpha cảm nhận lực hạt nhân, nên nó lệch khỏi công thức ở nơi mép hai hạt nhân và tầm của lực gặp nhau. Electron chỉ cảm nhận điện tích, nên chỉ cho bán kính điện tích của chì.
+3. Theo @eq:rth-radius-law, bán kính tăng theo $A^{1/3}$, nên tăng $(216/27)^{1/3} = 8^{1/3} = 2$ lần.
+:::
+
+::: answer chk:rth-protons-neutrons
+1. Urani có $Z = 92$, nên chứa 92 proton và $238 - 92 = 146$ neutron.
+2. $Z$ nguyên tử hiđrô mang theo $Z$ electron, và nguyên tử $m(A, Z)$ cũng có $Z$ electron. Khối lượng của chúng triệt tiêu trong hiệu. Chỉ còn bỏ qua năng lượng liên kết nhỏ của các electron.
+3. $B = 56 \times \qty{8.79}{MeV} = \qty{492}{MeV}$. Với giá trị chưa làm tròn $B/A = \qty{8.7904}{MeV}$, ta có $\qty{492.26}{MeV}$.
+:::
+
+::: answer chk:rth-marble-lab
+1. $f = 30/150 = 0{,}20$. Theo @eq:rth-marble-hits, $2(R + r) = fW = \qty{8}{cm}$, nên $R + r = \qty{4}{cm}$ và $R = \qty{3}{cm}$.
+2. Tỉ lệ chạm chỉ phụ thuộc bề rộng của bia theo phương vuông góc với đường lăn. Đĩa đường kính $\qty{10}{cm}$ và hình vuông cạnh $\qty{10}{cm}$ quay mặt về phía viên bi đều rộng $\qty{10}{cm}$.
+3. Hai cạnh bên. Mỗi cạnh của hình thoi hợp với đường lăn góc $45°$, nên phản xạ như gương làm viên bi lệch $90°$. Chỉ những lần chạm gần các góc được bo tròn mới đi ra cạnh khác.
 :::
 
 ## Bài tập
@@ -144,4 +168,68 @@ Giải @eq:rth-sigma-beyond để tìm $\cot(\theta/2)$ khi biết $nt\sigma$, d
 
 ::: solution exr:rth-single
 Từ @eq:rth-count và @eq:rth-sigma-beyond, $\cot^2(\theta/2) = nt\sigma/(nt\pi(d/2)^2)$, với $nt\pi(d/2)^2 = 1{,}620 \times 10^{-5}$. Khi $nt\sigma = 1$, ta được $\cot(\theta/2) = 248{,}4$ và $\theta = 0{,}46°$. Với 0,1 và 0,01, ta được $\theta = 1{,}46°$ và $4{,}6°$. Đại lượng $nt\sigma(>\theta)$ là số trung bình các cú đẩy làm lệch quá $\theta$ mà một hạt nhận được. Ở chỗ nó bằng 0,01, trong số các hạt đã bị lệch quá $\theta$, khoảng một hạt trong một trăm còn nhận thêm cú đẩy thứ hai như thế. Vậy từ khoảng $5°$ trở lên, công thức đúng tới vài phần trăm. Geiger và Marsden đo từ $5°$ trở lên. Nguyên tử bị che chắn chỉ làm lệch các hạt có $b < R$. Các hạt này phủ kín đĩa $\pi R^2$, nên tiết diện tán xạ toàn phần của nguyên tử vào khoảng $\pi R^2$. Theo @eq:rth-impact, $b = R$ ứng với $\theta = 0{,}0106°$, và $\sigma(>0{,}0106°) = \pi R^2$.
+:::
+
+::: answer exr:rth-z-precision
+(a) $Z \propto K\sqrt{N_\mathrm{c}/N_\mathrm{in}}$ khi lá và màn cố định. (b) 5 phần trăm. (c) 7,1 phần trăm.
+:::
+
+::: solution exr:rth-z-precision
+(a) Gọi số đếm là $N_\mathrm{c}$. Theo @eq:rth-detector, $\mathrm{d}\sigma/\mathrm{d}\Omega = N_\mathrm{c}/(N_\mathrm{in}\,nt\,\Delta\Omega)$. Theo @eq:rth-rutherford, đại lượng này bằng $(d/4)^2/\sin^4(\theta/2)$, và theo @eq:rth-closest thì $d \propto Z/K$. Vậy $Z^2/K^2 \propto N_\mathrm{c}/(N_\mathrm{in}\,nt)$, và $Z \propto K\sqrt{N_\mathrm{c}/(N_\mathrm{in}\,nt)}$. (b) Phép lấy căn bậc hai làm sai số tương đối giảm một nửa, nên 10 phần trăm ở $N_\mathrm{in}$ cho 5 phần trăm ở $Z$. (c) Khi các sai số độc lập, sai số tương đối của tích $N_\mathrm{in}\,nt$ cộng theo bình phương: $\sqrt{0{,}1^2 + 0{,}1^2} = 0{,}141$. Một nửa giá trị này là 7,1 phần trăm. Nếu cả hai cùng do một phép chuẩn hóa đặt ra, các sai số tương quan và có thể cộng lại thành 10 phần trăm ở $Z$. Năng lượng có mặt mà không qua căn: đổi từ $\qty{8.80}{MeV}$ sang $\qty{7.69}{MeV}$ đưa $Z$ từ 97,7 về 85,4.
+:::
+
+::: answer exr:rth-radii
+$R = \qty{3.485}{fm}$, $\qty{4.490}{fm}$ và $\qty{7.102}{fm}$, so với $\qty{3.086}{fm}$, $\qty{4.189}{fm}$ và $\qty{7.257}{fm}$ theo định luật. Oxi 16 lệch xa nhất, cao hơn định luật 12,9 phần trăm.
+:::
+
+::: solution exr:rth-radii
+@eq:rth-equivalent-radius nhân $r_\mathrm{rms}$ với $\sqrt{5/3} = 1{,}2910$. Kết quả là $\qty{3.485}{fm}$ cho oxi 16, $\qty{4.490}{fm}$ cho canxi 40 và $\qty{7.102}{fm}$ cho chì 208. @eq:rth-radius-law cho $1{,}2248 \times 16^{1/3} = \qty{3.086}{fm}$, $1{,}2248 \times 40^{1/3} = \qty{4.189}{fm}$ và $1{,}2248 \times 208^{1/3} = \qty{7.257}{fm}$. Số liệu cao hơn định luật 12,9 phần trăm với oxi, cao hơn 7,2 phần trăm với canxi và thấp hơn 2,1 phần trăm với chì. Định luật được khớp với $A \ge 40$, còn các hạt nhân nhẹ nằm trên đường thẳng, như @fig:rth-charge-radii cho thấy.
+:::
+
+::: answer exr:rth-departure-scaling
+(a) $r_1 = \qty{1.7145}{fm}$. (b) Khoảng $\qty{26.9}{MeV}$ với vàng và $\qty{18.7}{MeV}$ với bạc. (c) Khoảng cách lệch gồm cả tầm của lực hạt nhân và phần mép mềm, chứ không chỉ hai bán kính.
+:::
+
+::: solution exr:rth-departure-scaling
+(a) $208^{1/3} = 5{,}9250$ và $4^{1/3} = 1{,}5874$, nên $r_1 = \qty{12.88}{fm}/7{,}5124 = \qty{1.7145}{fm}$. (b) Ở $60°$, @eq:rth-rmin cho $r_\mathrm{min} = 1{,}5d$ với $d = 2Z \times \qty{1.440}{MeV.fm}/K$, nên $K = 3Z \times \qty{1.440}{MeV.fm}/r_\mathrm{min}$. Với vàng 197, $r_\mathrm{min} = \qty{1.7145}{fm} \times (5{,}8186 + 1{,}5874) = \qty{12.698}{fm}$, và $K = \qty{341.27}{MeV.fm}/\qty{12.698}{fm} = \qty{26.9}{MeV}$. Với bạc 108, $r_\mathrm{min} = \qty{10.886}{fm}$ và $K = \qty{203.03}{MeV.fm}/\qty{10.886}{fm} = \qty{18.7}{MeV}$. Chuyển động giật lùi của hạt nhân, bị bỏ qua ở đây, làm các giá trị này xê dịch vài phần trăm. (c) $r_0$ chỉ cho bán kính của điện tích. Hạt alpha cảm nhận lực hạt nhân từ cách mép vài femtomét, nên riêng tổng hai bán kính là quá nhỏ.
+:::
+
+::: answer exr:rth-neutron-recoil
+(a) $\qty{5.35}{MeV}$; giá trị chính xác lớn hơn 0,9 phần trăm. (b) Ít nhất $\qty{5.35}{MeV}$. (c) $\qty{1.34}{MeV}$, gấp 3,4 lần $\qty{0.4}{MeV}$.
+:::
+
+::: solution exr:rth-neutron-recoil
+(a) Với $m_\mathrm{p}c^2 = \qty{938.27}{MeV}$ và $v/c = 0{,}10674$, $mv^2/2 = \frac{1}{2} \times \qty{938.27}{MeV} \times 0{,}011394 = \qty{5.345}{MeV}$. Công thức tương đối tính $(\gamma - 1)m_\mathrm{p}c^2$ cho $\qty{5.391}{MeV}$, lớn hơn 0,9 phần trăm, nên $mv^2/2$ đúng tới 1 phần trăm. (b) Trong va chạm đàn hồi trực diện, neutron truyền đi phần $4mM/(m + M)^2$ năng lượng của nó. Với $m = \qty{1.008665}{u}$ và $M = \qty{1.007276}{u}$, phần này bằng 0,9999995. Vậy neutron có ít nhất $\qty{5.345}{MeV}$. (c) Với $M = \qty{13.9992}{u}$, phần truyền đi là $4 \times 1{,}008665 \times 13{,}9992/15{,}0079^2 = 0{,}2508$. Hạt nhân nitơ nhận nhiều nhất $0{,}2508 \times \qty{5.345}{MeV} = \qty{1.34}{MeV}$. Con số này gấp 3,4 lần năng lượng mà tia gamma có thể truyền, đúng như các vết nitơ mà Chadwick thấy.
+:::
+
+::: answer exr:rth-deuteron-helium
+(a) $B = \qty{2.2246}{MeV}$, tức $\qty{1.1123}{MeV}$ cho mỗi nucleon. (b) $\qty{20.578}{MeV}$, gấp 2,9 lần $B/A$ của heli 4.
+:::
+
+::: solution exr:rth-deuteron-helium
+(a) Theo @eq:rth-mass-defect, $\Delta m = \qty{1.007825031898}{u} + \qty{1.00866491590}{u} - \qty{2.014101777844}{u} = \qty{0.00238817}{u}$. Nhân với $\qty{931.494}{MeV}$ được $B = \qty{2.2246}{MeV}$, và $B/A = \qty{1.1123}{MeV}$. (b) Sau khi tách, ta có heli 3 và một neutron tự do. Năng lượng cần là $\left(m(^{3}\mathrm{He}) + m_\mathrm{n} - m(^{4}\mathrm{He})\right)c^2$. Các khối lượng cho $\qty{3.01602932197}{u} + \qty{1.00866491590}{u} - \qty{4.00260325413}{u} = \qty{0.02209098}{u}$, tức $\qty{20.578}{MeV}$. Giá trị này gấp 2,9 lần mức trung bình $\qty{7.074}{MeV}$ cho mỗi nucleon. Heli 4 liên kết chặt hơn hẳn các hạt nhân lân cận, nên nó nổi lên trên đường cong của @fig:rth-binding.
+:::
+
+::: answer exr:rth-fission-estimate
+(a) $2 \times 46 = 92$ proton và $2 \times 73 = 146$ neutron. (b) $\qty{190.1}{MeV}$. (c) $\qty{7.71e13}{J/kg}$.
+:::
+
+::: solution exr:rth-fission-estimate
+(a) Paladi có $Z = 46$, nên paladi 119 có 73 neutron. Hai hạt nhân này chứa 92 proton và 146 neutron, đúng như urani 238. (b) Năng lượng tỏa ra là phần năng lượng liên kết tăng thêm: $2 \times 119 \times \qty{8.3690}{MeV} - 238 \times \qty{7.5701}{MeV} = 238 \times \qty{0.7989}{MeV} = \qty{190.1}{MeV}$. (c) Một nguyên tử có khối lượng $238{,}05 \times \qty{1.66054e-27}{kg} = \qty{3.9530e-25}{kg}$. Vậy 1 kg chứa $2{,}530 \times 10^{24}$ nguyên tử, và năng lượng là $2{,}530 \times 10^{24} \times \qty{190.14}{MeV} \times \qty{1.60218e-13}{J/MeV} = \qty{7.71e13}{J/kg}$. Phân hạch thật cho hai hạt nhân không bằng nhau và vài neutron tự do, nhưng năng lượng gần với giá trị này.
+:::
+
+::: answer exr:rth-marble-square
+(a) 0,232. (b) 0,862 số lần chạm.
+:::
+
+::: solution exr:rth-marble-square
+(a) Viên bi chạm bia khi đường đi của tâm cách đường giữa của hình vuông không quá $S/2 + r$. Vậy bia rộng $S + 2r = \qty{11.6}{cm}$, và $f = \qty{11.6}{cm}/\qty{50}{cm} = 0{,}232$. (b) Đường đi của tâm cắt cạnh thẳng trên một bề rộng $S$. Tỉ lệ số lần chạm là $S/(S + 2r) = 10/11{,}6 = 0{,}862$. Những lần chạm còn lại gặp góc bo tròn. Một số trong đó cũng lệch hơn $135°$, nên @tbl:rth-marble-shares cho cạnh gần tỉ lệ lớn hơn, 0,915.
+:::
+
+::: answer exr:rth-marble-rolls
+Khoảng 1230 lần lăn.
+:::
+
+::: solution exr:rth-marble-rolls
+Với $n$ lần lăn, $R = fW/2 - r$ và $u_N = \sqrt{nf(1 - f)}$, nên $u_R = (W/2)\,u_N/n = (W/2)\sqrt{f(1 - f)/n}$. Khi $n = 200$, đây chính là $u_N W/400$ của thí nghiệm. Giải ra $n$ được $n = (W/2)^2 f(1 - f)/u_R^2 = 625 \times 0{,}1771/0{,}09 = 1230$. Độ bất định chỉ giảm theo $1/\sqrt{n}$, nên muốn $u_R$ nhỏ đi 2,5 lần thì phải lăn nhiều gấp khoảng 6 lần.
 :::

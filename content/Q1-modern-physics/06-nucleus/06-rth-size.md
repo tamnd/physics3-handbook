@@ -49,7 +49,7 @@ The law has a plain meaning. The volume $\frac{4}{3}\pi R^3 = \frac{4}{3}\pi r_0
 ::: example ex:rth-uranium (The radius of uranium 238)
 Find the radius of the nucleus of uranium 238 from @eq:rth-radius-law, and compare it with the charge radius $r_\mathrm{rms} = \qty{5.8571}{fm}$ [@angeli2013].
 
-*Solution.* $238^{1/3} = 6.197$, so $R = \qty{1.2248}{fm} \times 6.197 = \qty{7.59}{fm}$. @eq:rth-equivalent-radius gives $R = 1.2910 \times \qty{5.8571}{fm} = \qty{7.56}{fm}$, 0.4 percent less. The nucleus is about $\qty{15}{fm}$ across. An alpha particle of $\qty{7.7}{MeV}$ comes no closer than $\qty{29.5}{fm}$ to a gold nucleus of $\qty{7.0}{fm}$, so the counts of 1913 never saw the size.
+*Solution.* $238^{1/3} = 6.197$, so $R = \qty{1.2248}{fm} \times 6.197 = \qty{7.59}{fm}$. @eq:rth-equivalent-radius gives $R = 1.2910 \times \qty{5.8571}{fm} = \qty{7.56}{fm}$, 0.4 percent less. The nucleus is about $\qty{15}{fm}$ across. An alpha particle of $\qty{7.7}{MeV}$ comes no closer than $\qty{29.5}{fm}$ to a gold nucleus of radius $\qty{7.0}{fm}$, so the counts of 1913 never saw the size.
 :::
 
 ::: check chk:rth-size

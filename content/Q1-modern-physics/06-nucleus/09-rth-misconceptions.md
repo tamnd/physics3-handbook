@@ -9,7 +9,7 @@ They never touched it. An alpha particle of $\qty{7.7}{MeV}$ aimed straight at a
 :::
 
 ::: misconception mis:rth-empty (An almost empty atom lets anything through)
-The atom is almost empty of mass, not of charge. Its electrons fill its whole volume, and they take energy from every charged particle that crosses it. Geiger and Marsden found that $\qty{2.1}{\micro m}$ of gold slows alpha particles as much as $\qty{1}{cm}$ of air [@geiger1913]. Alpha particles of radium C cross about $\qty{7}{cm}$ of air, so about $\qty{15}{\micro m}$ of gold stops them. Their foils were thinner than $\qty{2}{\micro m}$ for this reason. What the empty atom explains is that an alpha particle almost never turns through a large angle.
+The atom is almost empty of mass, not of charge. Its electrons fill its whole volume, and they take energy from every charged particle that crosses it. Geiger and Marsden found that $\qty{2.1}{\micro m}$ of gold slows alpha particles as much as $\qty{1}{cm}$ of air [@geiger1913], @sec:rth-data. Alpha particles of radium C cross about $\qty{7}{cm}$ of air, so about $\qty{15}{\micro m}$ of gold stops them. Their foils were thinner than $\qty{2}{\micro m}$ for this reason. What the empty atom explains is that an alpha particle almost never turns through a large angle.
 :::
 
 ::: misconception mis:rth-area (The cross section is the area of the nucleus)
@@ -25,5 +25,5 @@ Before 1932 the simplest picture of a nucleus of mass number $A$ held $A$ proton
 :::
 
 ::: misconception mis:rth-mass-sum (The mass of a nucleus is the sum of the masses of its nucleons)
-A nucleus weighs less than its parts. Two hydrogen atoms and two neutrons have $\qty{0.0303766}{u}$ more mass than one atom of helium 4. That is the binding energy $\qty{28.296}{MeV}$ divided by $c^2$ (@ex:rth-helium-binding). For uranium 238 the missing mass is $\qty{1.934}{u}$, almost two whole nucleons, and the binding energy is $\qty{1802}{MeV}$. The mass number counts the nucleons; it is not the mass in units of $m_\mathrm{u}$. Each nucleon weighs more than $\qty{1}{u}$, and the binding brings the total back down close to $A$.
+A nucleus weighs less than its parts (@sec:rth-protons-neutrons). Two hydrogen atoms and two neutrons have $\qty{0.0303766}{u}$ more mass than one atom of helium 4. That is the binding energy $\qty{28.296}{MeV}$ divided by $c^2$ (@ex:rth-helium-binding). For uranium 238 the missing mass is $\qty{1.934}{u}$, almost two whole nucleons, and the binding energy is $\qty{1802}{MeV}$. The mass number counts the nucleons; it is not the mass in units of $m_\mathrm{u}$. Each nucleon weighs more than $\qty{1}{u}$, and the binding brings the total back down close to $A$.
 :::
