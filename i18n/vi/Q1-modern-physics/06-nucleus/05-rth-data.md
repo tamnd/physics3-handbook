@@ -1,7 +1,7 @@
 ---
 title: Đối chiếu công thức với số liệu năm 1913
 source: content/Q1-modern-physics/06-nucleus/05-rth-data.md
-source_hash: ""
+source_hash: "d5002b6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,16 +33,18 @@ Số đếm có theo đúng dạng của định luật không? Với năng lư�
 | Vàng $N$ | 33,1 | 43,0 | 51,9 | 69,5 | 211 | 477 | 1435 | 3300 | 7800 | 27 300 | 132 000 |
 | Vàng $N\sin^4(\theta/2)$ | 28,8 | 31,2 | 29,0 | 27,5 | 29,1 | 29,8 | 30,8 | 35,3 | 35,0 | 39,6 | 38,4 |
 
+Các hàng $1/\sin^4(\theta/2)$ và $N\sin^4(\theta/2)$ được chép đúng như in trong bài báo. Người đọc tự tính sẽ được giá trị khác ở vài cột, chẳng hạn 1,37; 1,78; 2,52 và 7,28 ở $135°$, $120°$, $105°$ và $75°$.
+
 *Phân tích.*
 
 1. Lấy logarit của định luật: $\ln N = c + p\ln\left(1/\sin(\theta/2)\right)$. Trên hệ trục này, định luật là một đường thẳng có hệ số góc $p$.
-2. Khớp đường thẳng với mười một điểm bằng phương pháp bình phương tối thiểu (math3:P2, Chương 10). Tìm $p$, sai số chuẩn của nó, và độ tản mát $s$ của các điểm quanh đường thẳng.
+2. Khớp đường thẳng với mười một điểm bằng phương pháp bình phương tối thiểu (math3:P2, Chương 10). Tìm $p$, sai số chuẩn của nó, và độ tản mạn $s$ của các điểm quanh đường thẳng.
 3. Lặp lại phép khớp, chỉ với bảy điểm từ $45°$ đến $150°$.
 4. Làm tương tự với lá bạc, có số đếm nằm trong cùng tệp.
 
 *Kết quả.* Số đếm của vàng giảm 3988 lần, từ 132 000 ở $15°$ xuống 33,1 ở $150°$. Khớp cả mười một điểm cho $p = 4{,}163 \pm 0{,}027$, với $s = 0{,}058$, @fig:rth-gm1913-angle. Bảy điểm từ $45°$ trở lên cho $p = 4{,}039 \pm 0{,}053$, cách 4 chưa tới một sai số chuẩn. Với bạc, hai phép khớp cho $4{,}229 \pm 0{,}046$ và $4{,}089 \pm 0{,}048$. Ở các góc lớn, số mũ của định luật được nghiệm đúng tới khoảng 1 phần trăm.
 
-*Những điểm cần nghi ngờ.* Với vàng, tích $N\sin^4(\theta/2)$ nằm giữa 27,5 và 30,8 từ $45°$ đến $150°$, nhưng tăng lên 39,6 ở $22{,}5°$. Sự tăng này không phải tản mát ngẫu nhiên, và nó kéo số mũ của phép khớp toàn bộ lên trên 4. Ở góc nhỏ, chùm hạt không còn hẹp so với góc đo. Tại đó các tác giả đã hiệu chỉnh số đếm tới 20 phần trăm vì bề rộng của chùm, và chính hiệu chỉnh này cũng bất định. Loạt đo thứ hai dùng lá vàng mỏng hơn và chùm hẹp hơn, xuống tới tận $5°$. Loạt này cho $p = 3{,}91 \pm 0{,}05$ từ $5°$ đến $30°$, thấp hơn 4. Ghép hai loạt đo ở ba góc chung thì số đếm thay đổi khoảng 280 000 lần từ $5°$ đến $150°$; công thức cho 240 000 lần.
+*Những điểm cần nghi ngờ.* Với vàng, tích $N\sin^4(\theta/2)$ nằm giữa 27,5 và 31,2 từ $45°$ đến $150°$, nhưng tăng lên 39,6 ở $22{,}5°$. Sự tăng này không phải tản mạn ngẫu nhiên, và nó kéo số mũ của phép khớp toàn bộ lên trên 4. Ở góc nhỏ, chùm hạt không còn hẹp so với góc đo. Tại đó các tác giả đã hiệu chỉnh số đếm tới 20 phần trăm vì bề rộng của chùm, và chính hiệu chỉnh này cũng bất định. Loạt đo thứ hai dùng lá vàng mỏng hơn và chùm hẹp hơn, xuống tới tận $5°$. Loạt này cho $p = 3{,}91 \pm 0{,}05$ từ $5°$ đến $30°$, thấp hơn 4. Ghép hai loạt đo ở ba góc chung thì số đếm thay đổi khoảng 280 000 lần từ $5°$ đến $150°$; công thức cho 240 000 lần.
 :::
 
 ::: figure fig:rth-gm1913-angle {fig=q1-06-gm1913-angle width=1}

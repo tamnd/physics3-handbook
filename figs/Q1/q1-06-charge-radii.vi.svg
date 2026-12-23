@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.62pt" height="185.95pt" viewBox="0 0 353.62 185.95">
 <!-- figure q1-06-charge-radii from figs/Q1/q1-06-charge-radii.py, function charge_radii; fig:rth-charge-radii -->
-<metadata id="m3-figure">{"name": "q1-06-charge-radii", "source": "figs/Q1/q1-06-charge-radii.py", "function": "charge_radii", "labels": ["fig:rth-charge-radii"], "sha256": "bdf01594d1080a9b824fd2967c77d1473dfded75a66c26b993ce968e2ec19412", "sidecar": "7828c51da8a0fbc146f143538ade1669df1305206696842d44f0fc6ec52e5c6e", "alt": "A plot of the radius R in femtometres, from 0 to 8, against the cube root of the mass number, from 0 to 7. About nine hundred small dots form a narrow band that rises from about 1 at the left to about 7.6 at the right. A straight line from the origin with the slope 1.2248 runs through the band. Labels mark the dots of helium 4, carbon 12, calcium 40, lead 208 and uranium 238. The dots of helium 4 and carbon 12 lie a little above the line."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-charge-radii", "source": "figs/Q1/q1-06-charge-radii.py", "function": "charge_radii", "labels": ["fig:rth-charge-radii"], "sha256": "a3356a34d755692cd4a9300c25df6184401f9d10c3cc128e67d17c41723f1d8f", "sidecar": "e0190529f2dfbd1f21a3cfebf57710ad0101d526166441c70325455fa5de9cd6", "alt": "A plot of the radius R in femtometres, from 0 to 8, against the cube root of the mass number, from 0 to 7. About nine hundred small dots form a narrow band that rises from about 1 at the left to about 7.6 at the right. A straight line from the origin with the slope 1.2248 runs through the band. Labels mark the dots of helium 4, carbon 12, calcium 40, lead 208 and uranium 238. The dots of helium 4 and carbon 12 lie a little above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1147,11 +1147,11 @@
 <use xlink:href="#glyph-3-1" x="231.602" y="100.455"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="62.405" y="123.826"/>
+<use xlink:href="#glyph-2-3" x="87.335" y="142.06"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="65.679" y="127.185"/>
-<use xlink:href="#glyph-3-3" x="72.217" y="127.185"/>
+<use xlink:href="#glyph-3-2" x="90.609" y="145.419"/>
+<use xlink:href="#glyph-3-3" x="97.148" y="145.419"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="94.994" y="104.26"/>

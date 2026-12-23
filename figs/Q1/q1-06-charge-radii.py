@@ -22,7 +22,7 @@ ROWS = rows("charge-radii", "charge-radii")
 PTS = [(int(r["A"]), int(r["Z"]), math.sqrt(5 / 3) * float(r["R_fm"])) for r in ROWS]
 HEAVY = [(a ** (1 / 3), rr) for a, _, rr in PTS if a >= 40]
 R0 = fit_origin([x for x, _ in HEAVY], [y for _, y in HEAVY])
-NAMED = {(4, 2): (r"^{4}\mathrm{He}", "above left"), (12, 6): (r"^{12}\mathrm{C}", "above left"),
+NAMED = {(4, 2): (r"^{4}\mathrm{He}", "below right"), (12, 6): (r"^{12}\mathrm{C}", "above left"),
          (40, 20): (r"^{40}\mathrm{Ca}", "above left"), (208, 82): (r"^{208}\mathrm{Pb}", "above left"),
          (238, 92): (r"^{238}\mathrm{U}", "below right")}
 assert len(PTS) == 908 and len(HEAVY) == 834 and f"{R0:.4f}" == "1.2248"
@@ -39,4 +39,4 @@ def charge_radii(c):
     g.curve(lambda x: R0 * x, 0, 6.5, label=r"R = 1.2248\,A^{1/3}\ \mathrm{fm}", at=0.55, pos="below right")
     for (a, z), (name, pos) in NAMED.items():
         g.point(a ** (1 / 3), RN[(a, z)], r=1.8)
-        c.label(g(a ** (1 / 3), RN[(a, z)]), name, pos=pos, gap=4)
+        c.label(g(a ** (1 / 3), RN[(a, z)]), name, pos=pos, gap=7 if a == 4 else 4)

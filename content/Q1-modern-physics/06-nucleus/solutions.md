@@ -219,7 +219,7 @@ $R = \qty{3.485}{fm}$, $\qty{4.490}{fm}$ and $\qty{7.102}{fm}$, against $\qty{3.
 :::
 
 ::: solution exr:rth-marble-square
-(a) A marble hits when its centre line passes within $S/2 + r$ of the middle line of the square. So the target is $S + 2r = \qty{11.6}{cm}$ wide, and $f = \qty{11.6}{cm}/\qty{50}{cm} = 0.232$. (b) The centre line crosses the flat face over a width $S$. The share of the hits is $S/(S + 2r) = 10/11.6 = 0.862$. The other hits meet a rounded corner. Some of these also turn by more than $135°$, so @tbl:rth-marble-shares gives the near edge the larger share 0.915.
+(a) A marble hits when its centre line passes within $S/2 + r$ of the middle line of the square. So the target is $S + 2r = \qty{11.6}{cm}$ wide, and $f = \qty{11.6}{cm}/\qty{50}{cm} = 0.232$. (b) The centre line crosses the flat face over a width $S$. The share of the hits is $S/(S + 2r) = 10/11.6 = 0.862$. The other hits meet a rounded corner. Some of these also leave by the near edge, so @tbl:rth-marble-shares gives it the larger share 0.916.
 :::
 
 ::: answer exr:rth-marble-rolls

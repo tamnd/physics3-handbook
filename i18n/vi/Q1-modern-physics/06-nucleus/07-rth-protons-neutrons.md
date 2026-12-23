@@ -58,20 +58,20 @@ AME2020 cho $m(^{1}\mathrm{H}) = \qty{1.007825031898}{u}$, $m_\mathrm{n} = \qty{
 Năng lượng liên kết trên mỗi nucleon, $B/A$, của 2548 hạt nhân có $A \ge 2$ mà AME2020 cho khối lượng từ phép đo [@wang2021]. Các hạt nhân ở xa phần giữa của dải trên @fig:rth-nuclide-chart nằm dưới đỉnh đường cong.
 :::
 
-Việc $B/A$ gần như bằng nhau ở mọi hạt nhân cho thấy mỗi nucleon chỉ liên kết với các nucleon lân cận. Nếu mỗi nucleon hút tất cả các nucleon khác, $B$ sẽ tăng theo $A^2$. Lực giữa các nucleon có tầm tác dụng ngắn, vài femtomet, như @sec:rth-size đã tìm ra. Đường cong còn cho biết năng lượng hạt nhân đến từ đâu. Các hạt nhân nhẹ hợp lại thành hạt nhân nặng hơn thì đi lên trên đường cong, và các hạt nhân nặng tách ra cũng vậy. Trong cả hai trường hợp, năng lượng được giải phóng. H1 trình bày các quá trình này.
+Việc $B/A$ gần như bằng nhau ở mọi hạt nhân cho thấy mỗi nucleon chỉ liên kết với các nucleon lân cận. Nếu mỗi nucleon hút tất cả các nucleon khác, $B$ sẽ tăng theo $A^2$. Lực giữa các nucleon có tầm tác dụng ngắn, vài femtômét, như @sec:rth-size đã tìm ra. Đường cong còn cho biết năng lượng hạt nhân đến từ đâu. Các hạt nhân nhẹ hợp lại thành hạt nhân nặng hơn thì đi lên trên đường cong, và các hạt nhân nặng tách ra cũng vậy. Trong cả hai trường hợp, năng lượng được giải phóng. H1 trình bày các quá trình này.
 
-## Mật độ của vật chất hạt nhân
+## Khối lượng riêng của vật chất hạt nhân
 
-Theo @eq:rth-radius-law, thể tích hạt nhân tỉ lệ với $A$, và theo @fig:rth-binding, khối lượng của nó gần bằng $A\,m_\mathrm{u}$. Vậy mọi hạt nhân có mật độ xấp xỉ như nhau.
+Theo @eq:rth-radius-law, thể tích hạt nhân tỉ lệ với $A$, và theo @fig:rth-binding, khối lượng của nó gần bằng $A\,m_\mathrm{u}$. Vậy mọi hạt nhân có khối lượng riêng xấp xỉ như nhau.
 
-::: example ex:rth-density (Mật độ của hạt nhân)
-Tìm mật độ của vật chất hạt nhân với $r_0 = \qty{1.2248}{fm}$ ở @sec:rth-size.
+::: example ex:rth-density (Khối lượng riêng của hạt nhân)
+Tìm khối lượng riêng của vật chất hạt nhân với $r_0 = \qty{1.2248}{fm}$ ở @sec:rth-size.
 
-*Lời giải.* Mỗi nucleon chiếm thể tích $\frac{4}{3}\pi r_0^3 = \qty{7.697}{fm^3}$, nên có 0,130 nucleon trong mỗi $\mathrm{fm^3}$. Mật độ là
+*Lời giải.* Mỗi nucleon chiếm thể tích $\frac{4}{3}\pi r_0^3 = \qty{7.697}{fm^3}$, nên có 0,130 nucleon trong mỗi $\mathrm{fm^3}$. Khối lượng riêng là
 $$
 \rho = \frac{m_\mathrm{u}}{\frac{4}{3}\pi r_0^3} = \frac{\qty{1.6605e-27}{kg}}{\qty{7.697e-45}{m^3}} = \qty{2.16e17}{kg/m^3}.
 $$
-Mật độ này lớn gấp $2{,}2 \times 10^{14}$ lần mật độ nước. Một thìa cà phê $\qty{5}{cm^3}$ vật chất hạt nhân sẽ có khối lượng $\qty{1.1e12}{kg}$. Những vật thể lớn duy nhất có mật độ này là sao neutron.
+Khối lượng riêng này lớn gấp $2{,}2 \times 10^{14}$ lần khối lượng riêng của nước. Một thìa cà phê $\qty{5}{cm^3}$ vật chất hạt nhân sẽ có khối lượng $\qty{1.1e12}{kg}$. Những vật thể lớn duy nhất có khối lượng riêng này là sao neutron.
 :::
 
 Nguyên tử vàng có đường kính khoảng $\qty{0.32}{nm}$, còn hạt nhân của nó khoảng $\qty{14}{fm}$, tỉ số cỡ 23 000. Hạt nhân chứa 99,98 phần trăm khối lượng trong $10^{-13}$ thể tích. Đó là nguyên tử mà các hạt alpha của Rutherford đã tìm thấy.

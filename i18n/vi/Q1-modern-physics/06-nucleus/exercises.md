@@ -95,15 +95,15 @@ AME2020 cho $m(^{2}\mathrm{H}) = \qty{2.014101777844}{u}$ và $m(^{3}\mathrm{He}
 :::
 
 ::: exercise exr:rth-fission-estimate (Năng lượng phân hạch) {level=2 kind=computation}
-Hạt nhân urani 238, có $B/A = \qty{7.5701}{MeV}$, tách thành hai hạt nhân paladi 119, mỗi hạt có $B/A = \qty{8.3690}{MeV}$ [@wang2021]. (a) Kiểm tra rằng số proton và số neutron khớp nhau. (b) Tìm năng lượng tỏa ra. (c) Tìm năng lượng này cho mỗi kilôgam urani, với khối lượng nguyên tử $\qty{238.05}{u}$.
+Hạt nhân urani 238, có $B/A = \qty{7.5701}{MeV}$, tách thành hai hạt nhân paladi 119, mỗi hạt có $B/A = \qty{8.3690}{MeV}$ [@wang2021]. (a) Kiểm tra rằng số proton và số neutron khớp nhau. (b) Tìm năng lượng toả ra. (c) Tìm năng lượng này cho mỗi kilôgam urani, với khối lượng nguyên tử $\qty{238.05}{u}$.
 :::
 
 ## Thí nghiệm với viên bi
 
 ::: exercise exr:rth-marble-square (Hình vuông quay mặt về phía viên bi) {level=1 kind=computation}
-Hình vuông cạnh $S = \qty{10}{cm}$ quay mặt về phía các viên bi của @lab:rth-hidden-shape, với $r = \qty{0.8}{cm}$ và $W = \qty{50}{cm}$. (a) Tìm tỉ lệ số lần lăn chạm bia. (b) Viên bi mà đường đi của tâm cắt cạnh thẳng hướng về phía nó thì bật thẳng trở lại. Tỉ lệ số lần chạm như vậy là bao nhiêu?
+Hình vuông cạnh $S = \qty{10}{cm}$ quay mặt về phía các viên bi của @lab:rth-hidden-shape, với $r = \qty{0.8}{cm}$ và $W = \qty{50}{cm}$. (a) Tìm tỉ lệ số lần lăn trúng bia. (b) Viên bi mà đường đi của tâm cắt cạnh thẳng hướng về phía nó thì bật thẳng trở lại. Tỉ lệ số lần trúng như vậy là bao nhiêu?
 :::
 
 ::: exercise exr:rth-marble-rolls (Cần lăn bao nhiêu lần?) {level=1 kind=computation}
-Trong bản ghi mẫu của @lab:rth-hidden-shape, 200 lần lăn trên tấm ván $W = \qty{50}{cm}$ cho $f = 0{,}230$ và $u_R = \qty{0.74}{cm}$. Cần bao nhiêu lần lăn để có $u_R = \qty{0.3}{cm}$ với cùng tỉ lệ chạm?
+Trong bản ghi mẫu của @lab:rth-hidden-shape, 200 lần lăn trên tấm bìa $W = \qty{50}{cm}$ cho $f = 0{,}230$ và $u_R = \qty{0.74}{cm}$. Cần bao nhiêu lần lăn để có $u_R = \qty{0.3}{cm}$ với cùng tỉ lệ trúng?
 :::

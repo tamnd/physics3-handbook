@@ -29,6 +29,8 @@ Do the counts follow the shape of the law? At a fixed energy and foil, @eq:rth-d
 | Gold $N$ | 33.1 | 43.0 | 51.9 | 69.5 | 211 | 477 | 1435 | 3300 | 7800 | 27300 | 132000 |
 | Gold $N\sin^4(\theta/2)$ | 28.8 | 31.2 | 29.0 | 27.5 | 29.1 | 29.8 | 30.8 | 35.3 | 35.0 | 39.6 | 38.4 |
 
+The rows $1/\sin^4(\theta/2)$ and $N\sin^4(\theta/2)$ are as printed in the paper. A reader who computes them gets other values in some columns, such as 1.37, 1.78, 2.52 and 7.28 at $135°$, $120°$, $105°$ and $75°$.
+
 *Analysis.*
 
 1. Take the logarithm of the law: $\ln N = c + p\ln\left(1/\sin(\theta/2)\right)$. On these axes the law is a straight line with the slope $p$.
@@ -38,7 +40,7 @@ Do the counts follow the shape of the law? At a fixed energy and foil, @eq:rth-d
 
 *Results.* The gold counts fall by a factor of 3988, from 132 000 at $15°$ to 33.1 at $150°$. The fit of all eleven points gives $p = 4.163 \pm 0.027$, with $s = 0.058$, @fig:rth-gm1913-angle. The seven points from $45°$ give $p = 4.039 \pm 0.053$, within one standard error of 4. For silver the two fits give $4.229 \pm 0.046$ and $4.089 \pm 0.048$. Over the large angles the law holds to about 1 percent in the power.
 
-*Doubts.* The product $N\sin^4(\theta/2)$ for gold stays between 27.5 and 30.8 from $45°$ to $150°$, but it rises to 39.6 at $22.5°$. This rise is not random scatter, and it pulls the power of the full fit above 4. At small angles the pencil of particles is not narrow compared with the angle. The authors corrected the counts there by up to 20 percent for the width of the pencil, and this correction is itself uncertain. A second series, with a thinner gold foil and a narrower pencil, reached down to $5°$. It gives $p = 3.91 \pm 0.05$ from $5°$ to $30°$, below 4. Joined at the three common angles, the two series span a factor of about 280 000 from $5°$ to $150°$; the formula gives 240 000.
+*Doubts.* The product $N\sin^4(\theta/2)$ for gold stays between 27.5 and 31.2 from $45°$ to $150°$, but it rises to 39.6 at $22.5°$. This rise is not random scatter, and it pulls the power of the full fit above 4. At small angles the pencil of particles is not narrow compared with the angle. The authors corrected the counts there by up to 20 percent for the width of the pencil, and this correction is itself uncertain. A second series, with a thinner gold foil and a narrower pencil, reached down to $5°$. It gives $p = 3.91 \pm 0.05$ from $5°$ to $30°$, below 4. Joined at the three common angles, the two series span a factor of about 280 000 from $5°$ to $150°$; the formula gives 240 000.
 :::
 
 ::: figure fig:rth-gm1913-angle {fig=q1-06-gm1913-angle width=1 alt="Two panels. Panel a: a plot on logarithmic axes of the counts per minute, from 10 to 1 000 000, against one over the sine to the fourth of half the angle, from 1 to 10 000. Eleven dots for gold and eleven open circles for silver lie close to two parallel straight lines of slope one. The gold dots go from about 33 at the left to 132 000 at the right, and the silver circles lie a little lower. Panel b: the product of the count and the sine to the fourth of half the angle, divided by its mean from 45 to 150 degrees, against the angle from 0 to 150 degrees. A dashed horizontal line is at 1. The points lie near 1 from 45 to 150 degrees and rise to about 1.3 for gold and 1.5 for silver at 15 and 22.5 degrees."}

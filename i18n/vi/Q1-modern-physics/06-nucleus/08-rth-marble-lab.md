@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: bia ẩn và những viên bi lăn"
 source: content/Q1-modern-physics/06-nucleus/08-rth-marble-lab.md
-source_hash: "83f94fe3"
+source_hash: "e565e859"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,18 +26,18 @@ $$ {#eq:rth-marble-disc}
 
 Đây là quy luật của quả cầu cứng, vẽ trong mặt phẳng. Vì $b$ trải đều từ 0 đến $a$, tỉ lệ các lần trúng bị lệch quá $\theta$ là $\cos(\theta/2)$. Một nửa số lần trúng bị lệch quá 120°, và chỉ 3,4 phần trăm lệch dưới 30°.
 
-Hình vuông quay mặt về phía bi hắt gần như mọi viên trúng thẳng trở lại. Hình vuông xoay 45°, tức hình thoi, đẩy gần như mọi viên trúng lệch đi 90°. Chỉ các góc của hình, vốn được bán kính viên bi làm tròn, mới đưa vài viên đi hướng khác. Để phân biệt các hình này, hãy xếp mỗi lần trúng theo cạnh tấm bìa mà bi đi ra (@fig:rth-marble-board). Đặt hình gần chính giữa một tấm bìa vuông. Khi đó cạnh xa nhận các góc dưới 45°, hai cạnh bên nhận các góc từ 45° đến 135°, còn cạnh gần nhận phần còn lại. @tbl:rth-marble-shares cho các tỉ lệ của ba hình với viên bi bán kính $\qty{0.8}{cm}$.
+Hình vuông quay mặt về phía bi hắt gần như mọi viên trúng thẳng trở lại. Hình vuông xoay 45°, tức hình thoi, đẩy gần như mọi viên trúng lệch đi 90°. Chỉ các góc của hình, vốn được bán kính viên bi làm tròn, mới đưa vài viên đi hướng khác. Để phân biệt các hình này, hãy xếp mỗi lần trúng theo cạnh tấm bìa mà bi đi ra (@fig:rth-marble-board). Đặt hình ở chính giữa một tấm bìa vuông. Với đĩa, cạnh xa khi đó nhận các lần trúng lệch dưới khoảng 36°. Hai cạnh bên nhận các góc lệch từ 36° đến 131°, còn cạnh gần nhận phần còn lại. Các giới hạn này khác 45° và 135°, là hướng của các góc tấm bìa nhìn từ chính giữa. Viên bi đổi hướng ở mặt trước của đĩa, gần cạnh gần hơn và lệch sang một bên so với chính giữa. @tbl:rth-marble-shares cho các tỉ lệ của ba hình với viên bi bán kính $\qty{0.8}{cm}$.
 
 | Hình ẩn | Tỉ lệ trúng $f$ trên $W = \qty{50}{cm}$ | Cạnh xa | Hai cạnh bên | Cạnh gần |
 | --- | --- | --- | --- | --- |
-| Đĩa, $R = \qty{5}{cm}$ | 0,232 | 0,076 | 0,541 | 0,383 |
-| Hình vuông, cạnh $\qty{10}{cm}$, quay mặt | 0,232 | 0,010 | 0,075 | 0,915 |
-| Hình vuông, cạnh $\qty{10}{cm}$, quay góc | 0,315 | 0,008 | 0,953 | 0,039 |
+| Đĩa, $R = \qty{5}{cm}$ | 0,232 | 0,049 | 0,537 | 0,414 |
+| Hình vuông, cạnh $\qty{10}{cm}$, quay mặt | 0,232 | 0,006 | 0,079 | 0,916 |
+| Hình vuông, cạnh $\qty{10}{cm}$, quay góc | 0,315 | 0,004 | 0,949 | 0,047 |
 
-: Tỉ lệ số lần lăn trúng trên tổng số lần lăn, và cách các viên trúng rời tấm bìa, với ba hình ẩn và viên bi bán kính $\qty{0.8}{cm}$. Viên bi được coi là bật ra như phản xạ trên gương. {#tbl:rth-marble-shares}
+: Tỉ lệ số lần lăn trúng trên tổng số lần lăn, và tỉ lệ các lần trúng ra theo từng cạnh. Ba hình ẩn nằm ở chính giữa tấm bìa, và viên bi có bán kính $\qty{0.8}{cm}$. Viên bi được coi là bật ra như phản xạ trên gương. {#tbl:rth-marble-shares}
 
 ::: figure fig:rth-marble-board {fig=q1-06-marble-board width=0.8}
-Tấm bìa nhìn từ trên xuống, đúng tỉ lệ, với đĩa bán kính $\qty{5}{cm}$ trên tấm bìa $\qty{50}{cm}$. Các đường chấm từ chính giữa ra bốn góc chia các khoảng góc lệch. Viên bi ra theo cạnh xa đã lệch chưa tới khoảng 45°. Viên bi ra theo cạnh gần đã lệch hơn khoảng 135°.
+Tấm bìa nhìn từ trên xuống, đúng tỉ lệ, với đĩa bán kính $\qty{5}{cm}$ trên tấm bìa $\qty{50}{cm}$. Các đường vẽ là đường đi của tâm viên bi, và tâm này đổi hướng khi còn cách mép đĩa $\qty{0.8}{cm}$. Viên bi ra theo cạnh xa đã lệch chưa tới khoảng 36°. Viên bi ra theo cạnh gần đã lệch hơn khoảng 131°.
 :::
 
 ## Bài thí nghiệm
@@ -62,13 +62,13 @@ Tấm bìa nhìn từ trên xuống, đúng tỉ lệ, với đĩa bán kính $\
 2. Các lần trúng đến một cách ngẫu nhiên, nên $N_\mathrm{h}$ thay đổi từ loạt 200 lần này sang loạt khác vào khoảng $u_N = \sqrt{200 f(1 - f)}$. Khi đó $u_R = u_N W/400$. Chia điểm xuất phát theo dải làm độ tản mạn thật nhỏ hơn một chút, nên đây là một giá trị trên an toàn.
 3. Đếm số lần trúng ra theo từng cạnh. So các số đếm này với số lần trúng nhân với các tỉ lệ trong @tbl:rth-marble-shares.
 
-*Một bản ghi mẫu.* Các số đọc dưới đây là mô phỏng, không phải đo thật. Chúng lấy từ mô hình một đĩa bán kính $\qty{5.0}{cm}$, tâm lệch sang phải chỗ chính giữa $\qty{2}{cm}$. Các viên bi có bán kính $\qty{0.8}{cm}$ và bật ra như phản xạ trên gương. Máy tính chọn 200 điểm xuất phát, 20 điểm trong mỗi dải.
+*Một bản ghi mẫu.* Các số đọc dưới đây là mô phỏng, không phải đo thật. Chúng lấy từ mô hình một đĩa bán kính $\qty{5.0}{cm}$, tâm lệch sang phải chỗ chính giữa $\qty{2}{cm}$. Các viên bi có bán kính $\qty{0.8}{cm}$ và bật ra như phản xạ trên gương. Máy tính chọn 200 điểm xuất phát, 20 điểm trong mỗi dải. Mỗi lần trúng được xếp theo cạnh mà đường đi của bi rời tấm bìa.
 
 | Số lần lăn | Số lần trúng $N_\mathrm{h}$ | Cạnh xa | Hai cạnh bên | Cạnh gần |
 | --- | --- | --- | --- | --- |
-| 200 | 46 | 1 | 27 | 18 |
+| 200 | 46 | 0 | 26 | 20 |
 
-*Kết quả.* Tỉ lệ trúng là $f = 46/200 = 0{,}230$, nên $2a = \qty{11.5}{cm}$ và $R = \qty{5.75}{cm} - \qty{0.80}{cm} = \qty{4.95}{cm}$. Với $u_N = 6{,}0$ lần trúng, $u_R = \qty{0.74}{cm}$, và kết quả $R = (4{,}95 \pm 0{,}74)\ \mathrm{cm}$ phù hợp với $\qty{5.0}{cm}$ của mô hình. Với 46 lần trúng, đĩa dự đoán 3,5; 24,9 và 17,6 lần cho ba cạnh, còn bản ghi có 1, 27 và 18. Hình vuông quay mặt dự đoán 42 lần trúng ra theo cạnh gần, còn hình vuông quay góc dự đoán 44 lần ra theo hai cạnh bên. Bản ghi chỉ khớp với đĩa (@fig:rth-marble-angles).
+*Kết quả.* Tỉ lệ trúng là $f = 46/200 = 0{,}230$, nên $2a = \qty{11.5}{cm}$ và $R = \qty{5.75}{cm} - \qty{0.80}{cm} = \qty{4.95}{cm}$. Với $u_N = 6{,}0$ lần trúng, $u_R = \qty{0.74}{cm}$, và kết quả $R = (4{,}95 \pm 0{,}74)\ \mathrm{cm}$ phù hợp với $\qty{5.0}{cm}$ của mô hình. Với 46 lần trúng, đĩa dự đoán 2,3; 24,7 và 19,0 lần cho ba cạnh, còn bản ghi có 0, 26 và 20. Hình vuông quay mặt dự đoán 42 lần trúng ra theo cạnh gần, còn hình vuông quay góc dự đoán 44 lần ra theo hai cạnh bên. Bản ghi chỉ khớp với đĩa (@fig:rth-marble-angles).
 
 *Những điểm cần nghi ngờ.* Viên bi thật không phải là gương. Nó mất một phần tốc độ theo phương vuông góc với thành bia, nên bật ra sát thành hơn mức mà quy luật gương cho. Chuyển động quay của bi và ma sát ở thành bia cũng làm góc thay đổi đôi chút. Các hiệu ứng này làm các lần trúng lệch ít hơn, và chuyển một số lần từ cạnh gần sang hai cạnh bên. Viên bi trúng ở góc nhỏ rồi ra theo cạnh xa rất dễ bị bỏ sót. Vì thế các lần trúng đếm ở cạnh xa kém chắc chắn nhất. Độ bất định của $R$ do độ tản mạn ngẫu nhiên của số lần trúng quyết định, chứ không do số đọc trên thước.
 
@@ -83,7 +83,7 @@ Bi vương trên sàn dễ làm người ta trượt ngã. Sau mỗi loạt, đ�
 Bản ghi mẫu mô phỏng, không phải số đo: 46 lần trúng xếp theo cạnh mà bi đi ra (các chấm, với thanh sai số $\pm\sqrt{n}$). Các cột rỗng là số đếm mà mỗi hình dự đoán cho 46 lần trúng, lấy từ @tbl:rth-marble-shares. Chỉ đĩa khớp với bản ghi.
 :::
 
-Bài toán của Rutherford khó hơn ở một mặt và dễ hơn ở mặt khác. Bia quá nhỏ, về nguyên tắc cũng không thể nhìn thấy, và không ai nhắm được. Nhưng nguyên tử vàng nào cũng giống hệt nguyên tử khác, nên một lá vàng cho $10^{5}$ lần trúng vào cùng một loại bia. Các số đếm đủ chính xác để kiểm tra một định luật lực, chứ không chỉ một hình dạng.
+Bài toán của Rutherford khó hơn ở một mặt và dễ hơn ở mặt khác. Bia quá nhỏ, về nguyên tắc cũng không thể nhìn thấy, và không ai nhắm được. Nhưng các lá vàng chứa rất nhiều bản sao của cùng một bia là hạt nhân vàng, nên số đếm của rất nhiều lần trúng cộng dồn lại. Các số đếm đủ chính xác để kiểm tra một định luật lực, chứ không chỉ một hình dạng.
 
 ::: check chk:rth-marble-lab
 1. Tấm bìa có $W = \qty{40}{cm}$, và 30 trong 150 viên bi bán kính $\qty{1}{cm}$ trúng một đĩa ẩn. Tìm bán kính của đĩa.

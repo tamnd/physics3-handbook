@@ -37,7 +37,7 @@ Krane trình bày nguyên tử Thomson, quỹ đạo và công thức Rutherford
 - Số đếm năm 1909 đến từ các tấm dày, còn số đếm năm 1913 từ các lá mỏng. Vì sao lá mỏng tốt hơn để kiểm tra một công thức?
 - Không bao giờ đo được tham số va chạm của một hạt alpha riêng lẻ. Vậy làm sao vẫn kiểm tra được một định luật về nó?
 - Nguyên tử hiđrô nhẹ hơn một proton tự do cộng một electron tự do, đúng bằng $\qty{13.6}{eV}$ chia cho $c^2$. Liệu có cái cân nào cho thấy được hiệu này không?
-- Trong thí nghiệm với viên bi, tỉ lệ chạm cho biết kích thước của bia. Các góc lệch cho biết thêm điều gì mà tỉ lệ chạm không cho được?
+- Trong thí nghiệm với viên bi, tỉ lệ trúng cho biết kích thước của bia. Các góc lệch cho biết thêm điều gì mà tỉ lệ trúng không cho được?
 
 ## Đi tiếp đến đâu
 

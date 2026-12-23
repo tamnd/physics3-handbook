@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/06-nucleus/solutions.md
-source_hash: "c4ac19ce"
+source_hash: "eacf1f40"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,8 +52,8 @@ reviewed_by: ""
 
 ::: answer chk:rth-marble-lab
 1. $f = 30/150 = 0{,}20$. Theo @eq:rth-marble-hits, $2(R + r) = fW = \qty{8}{cm}$, nên $R + r = \qty{4}{cm}$ và $R = \qty{3}{cm}$.
-2. Tỉ lệ chạm chỉ phụ thuộc bề rộng của bia theo phương vuông góc với đường lăn. Đĩa đường kính $\qty{10}{cm}$ và hình vuông cạnh $\qty{10}{cm}$ quay mặt về phía viên bi đều rộng $\qty{10}{cm}$.
-3. Hai cạnh bên. Mỗi cạnh của hình thoi hợp với đường lăn góc $45°$, nên phản xạ như gương làm viên bi lệch $90°$. Chỉ những lần chạm gần các góc được bo tròn mới đi ra cạnh khác.
+2. Tỉ lệ trúng chỉ phụ thuộc bề rộng của bia theo phương vuông góc với đường lăn. Đĩa đường kính $\qty{10}{cm}$ và hình vuông cạnh $\qty{10}{cm}$ quay mặt về phía viên bi đều rộng $\qty{10}{cm}$.
+3. Hai cạnh bên. Mỗi cạnh của hình thoi hợp với đường lăn góc $45°$, nên phản xạ như gương làm viên bi lệch $90°$. Chỉ những lần trúng gần các góc được bo tròn mới đi ra cạnh khác.
 :::
 
 ## Bài tập
@@ -175,7 +175,7 @@ Từ @eq:rth-count và @eq:rth-sigma-beyond, $\cot^2(\theta/2) = nt\sigma/(nt\pi
 :::
 
 ::: solution exr:rth-z-precision
-(a) Gọi số đếm là $N_\mathrm{c}$. Theo @eq:rth-detector, $\mathrm{d}\sigma/\mathrm{d}\Omega = N_\mathrm{c}/(N_\mathrm{in}\,nt\,\Delta\Omega)$. Theo @eq:rth-rutherford, đại lượng này bằng $(d/4)^2/\sin^4(\theta/2)$, và theo @eq:rth-closest thì $d \propto Z/K$. Vậy $Z^2/K^2 \propto N_\mathrm{c}/(N_\mathrm{in}\,nt)$, và $Z \propto K\sqrt{N_\mathrm{c}/(N_\mathrm{in}\,nt)}$. (b) Phép lấy căn bậc hai làm sai số tương đối giảm một nửa, nên 10 phần trăm ở $N_\mathrm{in}$ cho 5 phần trăm ở $Z$. (c) Khi các sai số độc lập, sai số tương đối của tích $N_\mathrm{in}\,nt$ cộng theo bình phương: $\sqrt{0{,}1^2 + 0{,}1^2} = 0{,}141$. Một nửa giá trị này là 7,1 phần trăm. Nếu cả hai cùng do một phép chuẩn hóa đặt ra, các sai số tương quan và có thể cộng lại thành 10 phần trăm ở $Z$. Năng lượng có mặt mà không qua căn: đổi từ $\qty{8.80}{MeV}$ sang $\qty{7.69}{MeV}$ đưa $Z$ từ 97,7 về 85,4.
+(a) Gọi số đếm là $N_\mathrm{c}$. Theo @eq:rth-detector, $\mathrm{d}\sigma/\mathrm{d}\Omega = N_\mathrm{c}/(N_\mathrm{in}\,nt\,\Delta\Omega)$. Theo @eq:rth-rutherford, đại lượng này bằng $(d/4)^2/\sin^4(\theta/2)$, và theo @eq:rth-closest thì $d \propto Z/K$. Vậy $Z^2/K^2 \propto N_\mathrm{c}/(N_\mathrm{in}\,nt)$, và $Z \propto K\sqrt{N_\mathrm{c}/(N_\mathrm{in}\,nt)}$. (b) Phép lấy căn bậc hai làm sai số tương đối giảm một nửa, nên 10 phần trăm ở $N_\mathrm{in}$ cho 5 phần trăm ở $Z$. (c) Khi các sai số độc lập, sai số tương đối của tích $N_\mathrm{in}\,nt$ cộng theo bình phương: $\sqrt{0{,}1^2 + 0{,}1^2} = 0{,}141$. Một nửa giá trị này là 7,1 phần trăm. Nếu cả hai cùng do một phép chuẩn hoá đặt ra, các sai số tương quan và có thể cộng lại thành 10 phần trăm ở $Z$. Năng lượng có mặt mà không qua căn: đổi từ $\qty{8.80}{MeV}$ sang $\qty{7.69}{MeV}$ đưa $Z$ từ 97,7 về 85,4.
 :::
 
 ::: answer exr:rth-radii
@@ -191,7 +191,7 @@ $R = \qty{3.485}{fm}$, $\qty{4.490}{fm}$ và $\qty{7.102}{fm}$, so với $\qty{3
 :::
 
 ::: solution exr:rth-departure-scaling
-(a) $208^{1/3} = 5{,}9250$ và $4^{1/3} = 1{,}5874$, nên $r_1 = \qty{12.88}{fm}/7{,}5124 = \qty{1.7145}{fm}$. (b) Ở $60°$, @eq:rth-rmin cho $r_\mathrm{min} = 1{,}5d$ với $d = 2Z \times \qty{1.440}{MeV.fm}/K$, nên $K = 3Z \times \qty{1.440}{MeV.fm}/r_\mathrm{min}$. Với vàng 197, $r_\mathrm{min} = \qty{1.7145}{fm} \times (5{,}8186 + 1{,}5874) = \qty{12.698}{fm}$, và $K = \qty{341.27}{MeV.fm}/\qty{12.698}{fm} = \qty{26.9}{MeV}$. Với bạc 108, $r_\mathrm{min} = \qty{10.886}{fm}$ và $K = \qty{203.03}{MeV.fm}/\qty{10.886}{fm} = \qty{18.7}{MeV}$. Chuyển động giật lùi của hạt nhân, bị bỏ qua ở đây, làm các giá trị này xê dịch vài phần trăm. (c) $r_0$ chỉ cho bán kính của điện tích. Hạt alpha cảm nhận lực hạt nhân từ cách mép vài femtomét, nên riêng tổng hai bán kính là quá nhỏ.
+(a) $208^{1/3} = 5{,}9250$ và $4^{1/3} = 1{,}5874$, nên $r_1 = \qty{12.88}{fm}/7{,}5124 = \qty{1.7145}{fm}$. (b) Ở $60°$, @eq:rth-rmin cho $r_\mathrm{min} = 1{,}5d$ với $d = 2Z \times \qty{1.440}{MeV.fm}/K$, nên $K = 3Z \times \qty{1.440}{MeV.fm}/r_\mathrm{min}$. Với vàng 197, $r_\mathrm{min} = \qty{1.7145}{fm} \times (5{,}8186 + 1{,}5874) = \qty{12.698}{fm}$, và $K = \qty{341.27}{MeV.fm}/\qty{12.698}{fm} = \qty{26.9}{MeV}$. Với bạc 108, $r_\mathrm{min} = \qty{10.886}{fm}$ và $K = \qty{203.03}{MeV.fm}/\qty{10.886}{fm} = \qty{18.7}{MeV}$. Chuyển động giật lùi của hạt nhân, bị bỏ qua ở đây, làm các giá trị này xê dịch vài phần trăm. (c) $r_0$ chỉ cho bán kính của điện tích. Hạt alpha cảm nhận lực hạt nhân từ cách mép vài femtômét, nên riêng tổng hai bán kính là quá nhỏ.
 :::
 
 ::: answer exr:rth-neutron-recoil
@@ -215,15 +215,15 @@ $R = \qty{3.485}{fm}$, $\qty{4.490}{fm}$ và $\qty{7.102}{fm}$, so với $\qty{3
 :::
 
 ::: solution exr:rth-fission-estimate
-(a) Paladi có $Z = 46$, nên paladi 119 có 73 neutron. Hai hạt nhân này chứa 92 proton và 146 neutron, đúng như urani 238. (b) Năng lượng tỏa ra là phần năng lượng liên kết tăng thêm: $2 \times 119 \times \qty{8.3690}{MeV} - 238 \times \qty{7.5701}{MeV} = 238 \times \qty{0.7989}{MeV} = \qty{190.1}{MeV}$. (c) Một nguyên tử có khối lượng $238{,}05 \times \qty{1.66054e-27}{kg} = \qty{3.9530e-25}{kg}$. Vậy 1 kg chứa $2{,}530 \times 10^{24}$ nguyên tử, và năng lượng là $2{,}530 \times 10^{24} \times \qty{190.14}{MeV} \times \qty{1.60218e-13}{J/MeV} = \qty{7.71e13}{J/kg}$. Phân hạch thật cho hai hạt nhân không bằng nhau và vài neutron tự do, nhưng năng lượng gần với giá trị này.
+(a) Paladi có $Z = 46$, nên paladi 119 có 73 neutron. Hai hạt nhân này chứa 92 proton và 146 neutron, đúng như urani 238. (b) Năng lượng toả ra là phần năng lượng liên kết tăng thêm: $2 \times 119 \times \qty{8.3690}{MeV} - 238 \times \qty{7.5701}{MeV} = 238 \times \qty{0.7989}{MeV} = \qty{190.1}{MeV}$. (c) Một nguyên tử có khối lượng $238{,}05 \times \qty{1.66054e-27}{kg} = \qty{3.9530e-25}{kg}$. Vậy 1 kg chứa $2{,}530 \times 10^{24}$ nguyên tử, và năng lượng là $2{,}530 \times 10^{24} \times \qty{190.14}{MeV} \times \qty{1.60218e-13}{J/MeV} = \qty{7.71e13}{J/kg}$. Phân hạch thật cho hai hạt nhân không bằng nhau và vài neutron tự do, nhưng năng lượng gần với giá trị này.
 :::
 
 ::: answer exr:rth-marble-square
-(a) 0,232. (b) 0,862 số lần chạm.
+(a) 0,232. (b) 0,862 số lần trúng.
 :::
 
 ::: solution exr:rth-marble-square
-(a) Viên bi chạm bia khi đường đi của tâm cách đường giữa của hình vuông không quá $S/2 + r$. Vậy bia rộng $S + 2r = \qty{11.6}{cm}$, và $f = \qty{11.6}{cm}/\qty{50}{cm} = 0{,}232$. (b) Đường đi của tâm cắt cạnh thẳng trên một bề rộng $S$. Tỉ lệ số lần chạm là $S/(S + 2r) = 10/11{,}6 = 0{,}862$. Những lần chạm còn lại gặp góc bo tròn. Một số trong đó cũng lệch hơn $135°$, nên @tbl:rth-marble-shares cho cạnh gần tỉ lệ lớn hơn, 0,915.
+(a) Viên bi trúng bia khi đường đi của tâm cách đường giữa của hình vuông không quá $S/2 + r$. Vậy bia rộng $S + 2r = \qty{11.6}{cm}$, và $f = \qty{11.6}{cm}/\qty{50}{cm} = 0{,}232$. (b) Đường đi của tâm cắt cạnh thẳng trên một bề rộng $S$. Tỉ lệ số lần trúng là $S/(S + 2r) = 10/11{,}6 = 0{,}862$. Những lần trúng còn lại gặp góc bo tròn. Một số trong đó cũng ra theo cạnh gần, nên @tbl:rth-marble-shares cho cạnh này tỉ lệ lớn hơn, 0,916.
 :::
 
 ::: answer exr:rth-marble-rolls

@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân lớn cỡ nào?
 source: content/Q1-modern-physics/06-nucleus/06-rth-size.md
-source_hash: "abf5b2d7"
+source_hash: "7814dacd"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Với hạt alpha $\qty{27.5}{MeV}$ trên chì, @eq:rth-closest cho $d = \qty{8.
 
 Hạt alpha chịu lực hạt nhân, nên nó đo chỗ lực này bắt đầu tác dụng. Electron chỉ chịu lực điện của hạt nhân, nên nó có thể đo xem điện tích nằm ở đâu.
 
-Vào những năm 1950, Robert Hofstadter cho tán xạ các electron năng lượng tới $\qty{550}{MeV}$ từ máy gia tốc thẳng ở Stanford [@hofstadter1956]. Electron như vậy có bước sóng $hc/E = \qty{2.25}{fm}$, nhỏ hơn hạt nhân. Ở các góc lớn, electron tới ít hơn so với khi tán xạ trên điện tích điểm, và số đếm theo góc cho biết điện tích phân bố ra sao. Bên trong hạt nhân nặng, mật độ điện tích gần như không đổi. Ở rìa, nó giảm về không trong vài femtomet. Hofstadter thấy mật độ điện tích ở phần giữa của mọi hạt nhân nặng hơn mà ông đo đều xấp xỉ như nhau.
+Vào những năm 1950, Robert Hofstadter cho tán xạ các electron năng lượng tới $\qty{550}{MeV}$ từ máy gia tốc thẳng ở Stanford [@hofstadter1956]. Electron như vậy có bước sóng $hc/E = \qty{2.25}{fm}$, nhỏ hơn hạt nhân. Ở các góc lớn, electron tới ít hơn so với khi tán xạ trên điện tích điểm, và số đếm theo góc cho biết điện tích phân bố ra sao. Bên trong hạt nhân nặng, mật độ điện tích gần như không đổi. Ở rìa, nó giảm về không trong vài femtômét. Hofstadter thấy mật độ điện tích ở phần giữa của mọi hạt nhân nặng hơn mà ông đo đều xấp xỉ như nhau.
 
 Điện tích trải rộng không có bán kính rõ nét, nên dữ liệu cho ta bán kính căn quân phương, $r_\mathrm{rms} = \sqrt{\langle r^2\rangle}$. Quả cầu đều bán kính $R$ có $\langle r^2\rangle = 3R^2/5$, nên quả cầu có cùng $r_\mathrm{rms}$ có
 
@@ -42,13 +42,13 @@ $$
 R = r_0A^{1/3}.
 $$ {#eq:rth-radius-law}
 
-Làm khớp bình phương tối thiểu cho 834 hạt nhân có $A \ge 40$ cho $r_0 = \qty{1.2248}{fm}$. Độ tản mát của các điểm quanh đường thẳng là $\qty{0.091}{fm}$, và 98 phần trăm số điểm lệch khỏi nó không quá 5 phần trăm. Sai số chuẩn của $r_0$ chỉ là $\qty{0.0006}{fm}$, nhưng ở đây con số này ít ý nghĩa. Các điểm lệch khỏi đường thẳng do hình dạng riêng của từng hạt nhân, không do sai số ngẫu nhiên. Hạt nhân nhẹ nằm phía trên đường thẳng: heli 4 có $R = \qty{2.16}{fm}$, lớn hơn $r_0A^{1/3}$ 11 phần trăm. Nhiều sách làm tròn $r_0$ thành $\qty{1.2}{fm}$.
+Làm khớp bình phương tối thiểu cho 834 hạt nhân có $A \ge 40$ cho $r_0 = \qty{1.2248}{fm}$. Độ tản mạn của các điểm quanh đường thẳng là $\qty{0.091}{fm}$, và 98 phần trăm số điểm lệch khỏi nó không quá 5 phần trăm. Sai số chuẩn của $r_0$ chỉ là $\qty{0.0006}{fm}$, nhưng ở đây con số này ít ý nghĩa. Các điểm lệch khỏi đường thẳng do cấu trúc riêng của từng hạt nhân, gồm các lớp vỏ và hình dạng, chứ không do sai số ngẫu nhiên. Hạt nhân nhẹ nằm phía trên đường thẳng: heli 4 có $R = \qty{2.16}{fm}$, lớn hơn $r_0A^{1/3}$ 11 phần trăm. Nhiều sách làm tròn $r_0$ thành $\qty{1.2}{fm}$.
 
 ::: figure fig:rth-charge-radii {fig=q1-06-charge-radii width=1}
 Bán kính của 908 hạt nhân, $R = \sqrt{5/3}\,r_\mathrm{rms}$, tính từ bán kính điện tích của Angeli và Marinova [@angeli2013], vẽ theo $A^{1/3}$. Đường thẳng là @eq:rth-radius-law với $r_0 = \qty{1.2248}{fm}$, làm khớp với các hạt nhân có $A \ge 40$. Bộ dữ liệu là `data/Q1/charge-radii`.
 :::
 
-Định luật này có ý nghĩa đơn giản. Thể tích $\frac{4}{3}\pi R^3 = \frac{4}{3}\pi r_0^3A$ tỉ lệ với $A$. Mỗi nucleon chiếm cùng một thể tích, dù ở hạt nhân nào, giống như các phân tử trong giọt nước. Vậy mọi hạt nhân có mật độ xấp xỉ như nhau, và @sec:rth-protons-neutrons sẽ tính mật độ này.
+Định luật này có ý nghĩa đơn giản. Thể tích $\frac{4}{3}\pi R^3 = \frac{4}{3}\pi r_0^3A$ tỉ lệ với $A$. Mỗi nucleon chiếm cùng một thể tích, dù ở hạt nhân nào, giống như các phân tử trong giọt nước. Vậy mọi hạt nhân có khối lượng riêng xấp xỉ như nhau, và @sec:rth-protons-neutrons sẽ tính khối lượng riêng này.
 
 ::: example ex:rth-uranium (Bán kính của urani 238)
 Tìm bán kính hạt nhân urani 238 từ @eq:rth-radius-law, rồi so sánh với bán kính điện tích $r_\mathrm{rms} = \qty{5.8571}{fm}$ [@angeli2013].

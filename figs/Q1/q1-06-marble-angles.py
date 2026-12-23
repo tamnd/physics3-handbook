@@ -1,5 +1,5 @@
 """Q1, Chapter 6, fig:rth-marble-angles. The simulated sample record of lab:rth-hidden-shape: the 46 hits sorted by
-the edge of the board they leave from, with bars of plus or minus sqrt(n), against the counts that a disc, a square
+the edge of the board by which they leave, with bars of plus or minus sqrt(n), against the counts that a disc, a square
 face on and a square corner on predict for 46 hits (tbl:rth-marble-shares)."""
 
 import math
@@ -14,16 +14,16 @@ from phb.figlib import physics as ph  # noqa: E402
 
 ALT = ("A bar chart with three groups labelled far edge, sides and near edge, and a vertical axis of counts from 0 "
        "to 50. In each group three hollow bars stand for disc, square face on and square corner on. For the far "
-       "edge all three bars are below 4. For the sides they are about 25, 3 and 44. For the near edge they are "
-       "about 18, 42 and 2. Black dots with error bars mark 1, 27 and 18.")
+       "edge all three bars are below 3. For the sides they are about 25, 4 and 44. For the near edge they are "
+       "about 19, 42 and 2. Black dots mark 0, 26 and 20; the last two have error bars.")
 
 NH = RECORD["hits"]
 SHAPES = [("disc", disc_shares(), "series1", "solid"), ("square, face on", square_shares(), "series2", "dashed"),
           ("square, corner on", diamond_shares(), "series3", "dotted")]
 REC = [RECORD["far"], RECORD["sides"], RECORD["near"]]
 PRED = [[NH * s for s in sh] for _, sh, _, _ in SHAPES]
-assert [f"{x:.1f}" for x in PRED[0]] == ["3.5", "24.9", "17.6"]
-assert [f"{x:.0f}" for x in PRED[1]] == ["0", "3", "42"] and [f"{x:.0f}" for x in PRED[2]] == ["0", "44", "2"]
+assert [f"{x:.1f}" for x in PRED[0]] == ["2.3", "24.7", "19.0"]
+assert [f"{x:.0f}" for x in PRED[1]] == ["0", "4", "42"] and [f"{x:.0f}" for x in PRED[2]] == ["0", "44", "2"]
 GROUPS = ["far edge", "sides", "near edge"]
 
 
