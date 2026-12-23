@@ -41,7 +41,7 @@ Water at \qty{25}{°C} sinks fast from the surface of the sea to a depth of \qty
 :::
 
 ::: exercise exr:mxr-aluminium {level=1 kind=computation}
-Aluminium at \qty{25}{°C} has $\alpha_L = \qty{23.1e-6}{K^{-1}}$, $\kappa_T = \qty{1.32e-11}{Pa^{-1}}$, $\rho = \qty{2700}{kg/m^3}$ and $c_p = \qty{897}{J/(kg.K)}$. (a) Find $c_p - c_V$ by @eq:mxr-cp-cv. (b) Find it as a share of $c_p$, and compare it with copper in @ex:mxr-copper.
+Take $\alpha_L = \qty{23.1e-6}{K^{-1}}$, $\kappa_T = \qty{1.32e-11}{Pa^{-1}}$, $\rho = \qty{2700}{kg/m^3}$ and $c_p = \qty{897}{J/(kg.K)}$ for aluminium at \qty{25}{°C}. (a) Find $c_p - c_V$ by @eq:mxr-cp-cv. (b) Find it as a share of $c_p$, and compare it with copper in @ex:mxr-copper.
 :::
 
 ::: exercise exr:mxr-vdw-energy {level=3 kind=derivation}
