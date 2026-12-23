@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.66pt" height="174.18pt" viewBox="0 0 280.66 174.18">
 <!-- figure f1-11-exr-liquids from figs/F1/f1-11-exr-liquids.py, function exr_liquids; fig:phe-exr-liquids -->
-<metadata id="m3-figure">{"name": "f1-11-exr-liquids", "source": "figs/F1/f1-11-exr-liquids.py", "function": "exr_liquids", "labels": ["fig:phe-exr-liquids"], "sha256": "0c07c57759026e617cccce2dbb5cdac0b86e6e6bc8584297ba3e652c39cf52a3", "sidecar": "804ac5fcd17347327335cdbe5f83fdd07dd645245405f4e49a65b7a535174335", "alt": "A graph of the mass of one drop in milligrams, from 0 to 45 up, for three liquids side by side, marked simulated. Water is at 37.6 mg, soapy water at 16.0 mg and rubbing alcohol at 12.0 mg. Each dot is the mean of three runs, with a bar of one standard error, shorter than the dot is wide. Three small open circles beside each dot give the three runs."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-exr-liquids", "source": "figs/F1/f1-11-exr-liquids.py", "function": "exr_liquids", "labels": ["fig:phe-exr-liquids"], "sha256": "1ea526b222abd7a8c5b4b7cf062e8fa7d74963076f8518c5a01e150fb4c77a87", "sidecar": "804ac5fcd17347327335cdbe5f83fdd07dd645245405f4e49a65b7a535174335", "alt": "A graph of the mass of one drop in milligrams, from 0 to 45 up, for three liquids side by side, marked simulated. Water is at 37.6 mg, soapy water at 16.0 mg and rubbing alcohol at 12.0 mg. Each dot is the mean of three runs, with a bar of one standard error, shorter than the dot is wide. Three small open circles beside each dot give the three runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -248,14 +248,14 @@
 <use xlink:href="#glyph-1-2" x="228.761" y="107.537"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-1" x="22.43" y="31.487"/>
-<use xlink:href="#glyph-1-26" x="29.48" y="31.487"/>
+<use xlink:href="#glyph-1-1" x="223.024" y="31.487"/>
+<use xlink:href="#glyph-1-26" x="230.074" y="31.487"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-14" x="36.209" y="31.487"/>
-<use xlink:href="#glyph-1-15" x="40.841" y="31.487"/>
-<use xlink:href="#glyph-1-27" x="45.642" y="31.487"/>
-<use xlink:href="#glyph-1-4" x="50.14" y="31.487"/>
-<use xlink:href="#glyph-1-2" x="54.977" y="31.487"/>
+<use xlink:href="#glyph-1-14" x="236.803" y="31.487"/>
+<use xlink:href="#glyph-1-15" x="241.435" y="31.487"/>
+<use xlink:href="#glyph-1-27" x="246.236" y="31.487"/>
+<use xlink:href="#glyph-1-4" x="250.734" y="31.487"/>
+<use xlink:href="#glyph-1-2" x="255.571" y="31.487"/>
 </g>
 </svg>
