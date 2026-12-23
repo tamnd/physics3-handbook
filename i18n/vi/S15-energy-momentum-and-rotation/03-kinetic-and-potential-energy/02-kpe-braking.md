@@ -6,14 +6,14 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở Tập S14, Bộ luật Giao thông Đường bộ Anh cho thấy ô tô chạy với tốc độ gấp đôi cần quãng đường phanh khoảng gấp bốn (@sec:acc-stopping). Các phương trình chuyển động đã cho lí do: quãng đường phanh là $v^2/(2a)$. Năng lượng cho cùng quy tắc đó chỉ trong một dòng. Năng lượng còn cho biết phanh phải làm gì: lấy đi toàn bộ động năng của ô tô.
+Tập S14 đã dùng bảng của Bộ luật Giao thông Đường bộ Anh (@sec:acc-stopping). Ở tốc độ gấp đôi, ô tô cần quãng đường phanh khoảng gấp bốn. Các phương trình chuyển động đã cho lí do: quãng đường phanh là $v^2/(2a)$. Năng lượng cho cùng quy tắc đó chỉ trong một dòng. Năng lượng còn cho biết phanh phải làm gì: lấy đi toàn bộ động năng của ô tô.
 
 ## Công làm ô tô dừng lại
 
 Người lái phanh gấp trên đường nằm ngang. Mặt đường đẩy ngược lại lốp xe, và lực hãm phanh này làm ô tô chậm lại. Ở tốc độ trong phố, lực cản của không khí nhỏ, nên coi lực hãm phanh là hợp lực tác dụng lên ô tô. Độ lớn $F$ của lực này không đổi. Lực hướng ngược chiều chuyển động, nên trên quãng đường phanh $d$, công của lực là $-F d$. Ô tô bắt đầu với tốc độ $v$ rồi dừng lại, nên động năng giảm từ $\frac{1}{2} m v^2$ xuống không. Định lí động năng, @eq:kpe-work-energy, cho
 $$ -F d = 0 - \frac{1}{2} m v^2 , \qquad \text{nên} \qquad d = \frac{m v^2}{2 F} . $$ {#eq:kpe-braking}
 
-Với $a = F/m$, đây là quãng đường phanh $v^2/(2a)$ ở Tập S14. Ở đây ô tô chuyển động như một khối, và năng lượng của các bánh xe đang quay bị bỏ qua. Dạng mới cho thấy quãng đường phụ thuộc vào những gì. Với cùng lực hãm phanh, quãng đường phanh tăng theo bình phương tốc độ. Cùng lực hãm phanh đòi hỏi cùng mặt đường, cùng lốp xe và cùng phanh, và xe không được trượt bánh ở lần này mà không trượt ở lần kia. Ô tô nặng hơn với cùng lực hãm phanh cũng cần quãng đường dài hơn, tỉ lệ thuận với khối lượng.
+Với $a = F/m$, đây là quãng đường phanh $v^2/(2a)$ ở Tập S14. Ở đây ô tô chuyển động như một khối, và năng lượng của các bánh xe đang quay bị bỏ qua. Dạng mới cho thấy quãng đường phụ thuộc vào những gì. Với cùng lực hãm phanh, quãng đường phanh tăng theo bình phương tốc độ. Cùng lực hãm phanh đòi hỏi cùng mặt đường, cùng lốp xe và cùng phanh. Xe cũng không được trượt bánh ở lần này mà không trượt ở lần kia. Ô tô nặng hơn với cùng lực hãm phanh cũng cần quãng đường dài hơn, tỉ lệ thuận với khối lượng.
 
 ## Tốc độ gấp đôi, quãng đường gấp bốn
 

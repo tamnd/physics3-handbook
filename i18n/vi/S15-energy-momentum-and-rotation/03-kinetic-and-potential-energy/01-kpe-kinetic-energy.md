@@ -68,7 +68,7 @@ $$ K = \frac{1}{2} m v^2 = \frac{1}{2} \times \qty{1200}{kg} \times (\qty{13.889
 
 Đơn vị: kilôgam nhân $\mathrm{m^2/s^2}$ là jun.
 
-Kiểm tra: kết quả gần với ước lượng. Ô tô đứng yên cho động năng bằng không, và ô tô có khối lượng gấp đôi ở cùng tốc độ cho năng lượng gấp đôi.
+Kiểm tra: kết quả gần với ước lượng. Ô tô đứng yên cho động năng bằng không. Ô tô có khối lượng gấp đôi ở cùng tốc độ cho năng lượng gấp đôi.
 :::
 
 ::: figure fig:kpe-ex-car {fig=s15-03-ex-car width=0.6}
