@@ -9,7 +9,7 @@ keeps the tallest peak of eleven bodies: the eight bodies of `data/F1/nasa-plane
 Where the list gives a range, `height_km` is its lower end and `low_km` and `high_km` are its ends; where it gives
 "at most", the kind is `upper`; where it gives "approx." or "~", the kind is `approx`. The mass and the radius of
 the eight large bodies are in `data/F1/nasa-planets`. For the three small bodies, `bodies.csv` gives the mass, the
-mean radius and the mean density of the infobox of each article: "4 Vesta" revision 1392863929, "Ceres (dwarf
+mean radius, the mean density and the three axes of the infobox of each article: "4 Vesta" revision 1392863929, "Ceres (dwarf
 planet)" revision 1391999983 and "Iapetus (moon)" revision 1390220728. For Vesta and Ceres the radius is half of the
 mean diameter.
 
@@ -45,11 +45,11 @@ PEAKS = [
     ("Pluto", "Tenzing Montes T2", 6.2, None, None, "approx", "tectonic"),
 ]
 
-# body, mass in kg, mean radius in km, mean density in kg/m^3, article, revision
+# body, mass in kg, mean radius in km, mean density in kg/m^3, the three axes in km, article, revision
 BODIES = [
-    ("Vesta", 2.59028e20, 261.385, 3460, "4_Vesta", 1392863929),
-    ("Ceres", 9.38392e20, 469.72, 2162, "Ceres_(dwarf_planet)", 1391999983),
-    ("Iapetus", 1.8056591e21, 734.3, 1089, "Iapetus_(moon)", 1390220728),
+    ("Vesta", 2.59028e20, 261.385, 3460, (569.24, 554.48, 452.46), "4_Vesta", 1392863929),
+    ("Ceres", 9.38392e20, 469.72, 2162, (966.42, 962.00, 891.86), "Ceres_(dwarf_planet)", 1391999983),
+    ("Iapetus", 1.8056591e21, 734.3, 1089, (1493.4, 1491.4, 1424.2), "Iapetus_(moon)", 1390220728),
 ]
 
 # the text of each value as the source writes it, for --source
@@ -59,9 +59,9 @@ SOURCE_TEXT = {
     "Pluto": "|6.2|km",
 }
 BODY_TEXT = {
-    "Vesta": ["2.59028|0.00006|e=20", "522.77|0.1|u=km", "3.460|0.005"],
-    "Ceres": ["9.38392|0.00005|e=20", "939.44|0.015|u=km", "2.1616|0.0025"],
-    "Iapetus": ["1.8056591|0.0000544|e=21", "734.3|2.8|u=km", "1.0887|0.0127"],
+    "Vesta": ["2.59028|0.00006|e=20", "522.77|0.1|u=km", "3.460|0.005", "569.24&thinsp;×&thinsp;554.48&thinsp;×&thinsp;452.46"],
+    "Ceres": ["9.38392|0.00005|e=20", "939.44|0.015|u=km", "2.1616|0.0025", "966.42 × 962.00 × 891.86"],
+    "Iapetus": ["1.8056591|0.0000544|e=21", "734.3|2.8|u=km", "1.0887|0.0127", "1493.4 × 1491.4 × 1424.2"],
 }
 
 CONDITIONS = {
@@ -81,6 +81,7 @@ CONDITIONS = {
         "mass_kg": "mass, in kg",
         "radius_km": "mean radius, in km; for Vesta and Ceres half of the mean diameter",
         "density_kg_m3": "mean density, in kg/m^3, rounded to 1 kg/m^3",
+        "axis_a_km, axis_b_km, axis_c_km": "the three axes of the shape, the longest first, in km",
     },
     "rows": {"peaks.csv": len(PEAKS), "bodies.csv": len(BODIES)},
 }
@@ -98,9 +99,9 @@ def peaks() -> str:
 
 
 def bodies() -> str:
-    lines = ["body,mass_kg,radius_km,density_kg_m3"]
-    for body, m, r, rho, _, _ in BODIES:
-        lines.append(f"{body},{m:.8g},{r:g},{rho}")
+    lines = ["body,mass_kg,radius_km,density_kg_m3,axis_a_km,axis_b_km,axis_c_km"]
+    for body, m, r, rho, (a, b, c), _, _ in BODIES:
+        lines.append(f"{body},{m:.8g},{r:g},{rho},{a:.2f},{b:.2f},{c:.2f}")
     return "\n".join(lines) + "\n"
 
 
@@ -114,7 +115,8 @@ def checks():
         assert (kind == "range") == (lo is not None) == (hi is not None)
         assert lo is None or (lo == h and hi > lo)
         assert 1 < h < 30 and kind in ("value", "range", "upper", "approx")
-    for body, m, r, rho, _, _ in BODIES:
+    for body, m, r, rho, (a, b, c), _, _ in BODIES:
+        assert a >= b >= c and c < 2 * r < a
         dens = m / (4 / 3 * 3.141592653589793 * (r * 1e3) ** 3)
         assert abs(dens / rho - 1) < 0.03, (body, dens)
 
@@ -139,7 +141,7 @@ def source():
     assert at == sorted(at), at
     ends = at[1:] + [len(text)]
     bad = [r[0] for r, i, j in zip(PEAKS, at, ends) if SOURCE_TEXT[r[0]] not in text[i:j]]
-    for body, _, _, _, title, rev in BODIES:
+    for body, _, _, _, _, title, rev in BODIES:
         t = wiki(title, rev)
         bad += [f"{body}:{s}" for s in BODY_TEXT[body] if s not in t]
     print("source ok" if not bad else f"not found: {', '.join(bad)}")

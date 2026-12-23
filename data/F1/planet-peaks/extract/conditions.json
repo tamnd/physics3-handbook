@@ -13,7 +13,8 @@
   "body": "a small body that is not in data/F1/nasa-planets",
   "mass_kg": "mass, in kg",
   "radius_km": "mean radius, in km; for Vesta and Ceres half of the mean diameter",
-  "density_kg_m3": "mean density, in kg/m^3, rounded to 1 kg/m^3"
+  "density_kg_m3": "mean density, in kg/m^3, rounded to 1 kg/m^3",
+  "axis_a_km, axis_b_km, axis_c_km": "the three axes of the shape, the longest first, in km"
  },
  "rows": {
   "peaks.csv": 11,

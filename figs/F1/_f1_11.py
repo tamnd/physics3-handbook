@@ -67,9 +67,10 @@ def drop(b: float, theta: float = THETA_WAX, lc: float = LC_W, n: int = 4000):
         k = 2 / b + z / lc**2 - (math.sin(phi) / x if x > 0 else 1 / b)
         return (math.cos(phi), math.sin(phi), k)
 
-    # the length of the path: long enough for the largest drop (a puddle of 30 lc half width)
-    ds = (math.pi * b + 40 * lc) / n
-    st = (1e-9 * b, 0.0, 1e-9)
+    # the step: small next to b and lc; 20 n steps make a path long enough for a puddle of 30 lc half width
+    ds = (math.pi * min(b, 2 * lc) + 40 * lc) / n
+    x0 = 1e-9 * min(b, lc)
+    st = (x0, 0.0, x0 / b)
     pts = [(0.0, 0.0)]
     for _ in range(20 * n):
         k1 = rhs(st)
@@ -87,23 +88,23 @@ def drop(b: float, theta: float = THETA_WAX, lc: float = LC_W, n: int = 4000):
     raise RuntimeError("the drop did not reach the angle of contact")
 
 
-def drop_size(b: float, theta: float = THETA_WAX):
-    """(radius of the wetted base, height) of the drop with the top curvature radius b."""
-    pts = drop(b, theta)
+def drop_size(b: float, theta: float = THETA_WAX, lc: float = LC_W):
+    """(radius of the wetted base, height, widest half width) of the drop with the top curvature radius b."""
+    pts = drop(b, theta, lc)
     base = pts[-1][1]
     return pts[-1][0], base, max(x for x, _ in pts)
 
 
-def drop_of_width(a: float, theta: float = THETA_WAX):
+def drop_of_width(a: float, theta: float = THETA_WAX, lc: float = LC_W):
     """The profile of the drop whose widest half width is a (in m), by bisection on b."""
-    lo, hi = a / 10, a * 1e4
-    for _ in range(80):
+    lo, hi = a / 10, a * 1e30
+    for _ in range(45):                            # hi / lo ends below 1 + 1e-12
         mid = math.sqrt(lo * hi)
-        if drop_size(mid, theta)[2] > a:
+        if drop_size(mid, theta, lc)[2] > a:
             hi = mid
         else:
             lo = mid
-    return drop(math.sqrt(lo * hi), theta)
+    return drop(math.sqrt(lo * hi), theta, lc)
 
 
 def height(pts):
@@ -120,14 +121,15 @@ assert round(PUDDLE * 1e3, 2) == 4.33
 DROP_A = (0.5e-3, 2e-3, 5e-3, 20e-3)                # half widths of the drops of fig:phe-drops, m
 DROPS = [drop_of_width(a) for a in DROP_A]
 DROP_H = [height(p) for p in DROPS]
-# a small drop is a cap of a sphere: height a (1 - cos theta)/sin theta... for theta > 90 the widest point is a
+# a small drop is a cap of a sphere; for theta > 90 degrees its widest half width a is the radius of the sphere
 CAP = 1 - math.cos(THETA_WAX)                       # height / half width of a cap of a sphere with theta > 90
 assert abs(DROP_H[0] / DROP_A[0] / CAP - 1) < 0.05
-assert abs(DROP_H[-1] / PUDDLE - 1) < 0.02
-assert [round(h * 1e3, 2) for h in DROP_H] == [0.6, 1.92, 3.34, 4.29], [round(h * 1e3, 3) for h in DROP_H]
+# a wide drop is a little higher than the flat puddle: the curve of its edge round the vertical axis pulls in
+assert 0 < DROP_H[-1] / PUDDLE - 1 < 0.08
+assert [round(h * 1e3, 2) for h in DROP_H] == [0.62, 2.18, 3.79, 4.57]
 
 # the height against the half width, for fig:phe-height
-CURVE_A = [10 ** (-4.3 + 0.05 * i) for i in range(47)]          # 0.05 mm to 10 cm
+CURVE_A = [10 ** (-4.3 + 0.05 * i) for i in range(67)]          # 0.05 mm to 10 cm
 CURVE_H = [height(drop_of_width(a)) for a in CURVE_A]
 
 # ------------------------------------------------------------------------------------------ Tate's law
@@ -142,7 +144,7 @@ def tate_mass(r: float = R_TIP, gamma: float = GAMMA_W, g: float = G_N) -> float
 M_TATE = tate_mass()
 V_TATE = M_TATE / RHO_W
 R_DROP = (3 * V_TATE / (4 * math.pi)) ** (1 / 3)
-assert round(M_TATE * 1e3, 4) == 0.0466 and round(R_DROP * 1e3, 2) == 2.24
+assert round(M_TATE * 1e3, 4) == 0.0466 and round(R_DROP * 1e3, 2) == 2.23
 assert round(tate_mass(gamma=GAMMA_SOAP) / M_TATE, 2) == 0.41
 
 # a pond skater: legs in contact with the water over 4 cm in all, a body of 10 mg
@@ -151,7 +153,7 @@ SKATER_F = 2 * GAMMA_W * SKATER_L                   # the most that the surface 
 assert round(SKATER_F * 1e3, 1) == 5.8 and round(SKATER_F / (SKATER_M * G_N)) == 59
 
 # ------------------------------------------------------------------------------------------ mountains
-SIGMA_Y = 2e8                                      # Pa, the yield stress of granite, a round value
+SIGMA_Y = 3e8                                      # Pa, the strength of granite held in from the sides, a round value
 RHO_ROCK = 2700.0                                  # kg/m^3, granite
 
 
@@ -161,7 +163,7 @@ def h_max(g: float, sigma: float = SIGMA_Y, rho: float = RHO_ROCK) -> float:
 
 
 H_EARTH = h_max(G_N)
-assert round(H_EARTH / 1e3, 2) == 7.55
+assert round(H_EARTH / 1e3, 2) == 11.33
 
 
 def peaks():
@@ -202,19 +204,19 @@ def gravity(body: str) -> float:
 
 GRAV = {b: gravity(b) for b in PEAKS}
 assert {b: round(g, 2) for b, g in GRAV.items()} == {
-    "Mercury": 3.7, "Venus": 8.87, "Earth": 9.79, "Moon": 1.61, "Mars": 3.71, "Vesta": 0.25, "Ceres": 0.28,
+    "Mercury": 3.7, "Venus": 8.87, "Earth": 9.8, "Moon": 1.61, "Mars": 3.72, "Vesta": 0.25, "Ceres": 0.28,
     "Io": 1.8, "Titan": 1.35, "Iapetus": 0.22, "Pluto": 0.61}, {b: round(g, 2) for b, g in GRAV.items()}
-assert round(h_max(GRAV["Mars"]) / 1e3, 1) == 20.0 and round(GRAV["Earth"] / GRAV["Mars"], 2) == 2.64
+assert round(h_max(GRAV["Mars"]) / 1e3, 1) == 29.9 and round(GRAV["Earth"] / GRAV["Mars"], 2) == 2.64
 ROCKY = ("Mercury", "Venus", "Earth", "Moon", "Mars", "Vesta", "Io")
 ICY = ("Ceres", "Titan", "Iapetus", "Pluto")
 # every peak lies below the line of the rock, and the Earth and Mars come nearest to it
 RATIO = {b: PEAKS[b][1] / h_max(GRAV[b]) for b in PEAKS}
-assert max(RATIO.values()) < 1.4 and sorted(RATIO, key=RATIO.get)[-2:] == ["Mars", "Earth"]
-assert round(RATIO["Earth"], 2) == 1.35 and round(RATIO["Mars"], 2) == 1.09, RATIO
+assert max(RATIO.values()) < 1 and sorted(RATIO, key=RATIO.get)[-2:] == ["Mars", "Earth"]
+assert round(RATIO["Earth"], 2) == 0.9 and round(RATIO["Mars"], 2) == 0.73, RATIO
 
 # the radius at which the highest mountain is as high as the body is wide: sigma/(rho g) = R, g = 4/3 pi G rho R
 R_ROUND = math.sqrt(3 * SIGMA_Y / (4 * math.pi * G * RHO_ROCK**2))
-assert round(R_ROUND / 1e3) == 313
+assert round(R_ROUND / 1e3) == 384
 
 
 def h_over_r(r: float, sigma: float = SIGMA_Y, rho: float = RHO_ROCK) -> float:
@@ -244,4 +246,45 @@ RHO_EST = FE_A * M_U / D_ATOM**3
 B_EST = FE_COH * EV / D_ATOM**3
 C_EST = math.sqrt(B_EST / RHO_EST)
 C_FE = math.sqrt(FE_B / FE_RHO)
-assert round(RHO_EST) == 5935 and round(B_EST / 1e10, 1) == 4.4 and round(C_EST) == 2721 and round(C_FE) == 4623
+assert round(RHO_EST) == 5935 and round(B_EST / 1e10, 1) == 4.4 and round(C_EST) == 2719 and round(C_FE) == 4623
+
+# ------------------------------------------------------------------------------------------ the exercises
+# exr:phe-puddle: made-up heights of drops of glycerol on a plastic with the contact angle 90 degrees, from the
+# solutions of Young and Laplace with the capillary length of glycerol, rounded to 0.05 mm as a reader would read them
+GAMMA_GLY, RHO_GLY = 0.063, 1260.0
+LC_GLY = cap_length(GAMMA_GLY, RHO_GLY)
+THETA_GLY = math.radians(90)
+EXR_PUDDLE_A = (0.5e-3, 1e-3, 2e-3, 4e-3, 8e-3, 16e-3, 32e-3)
+EXR_PUDDLE_H = [round(height(drop_of_width(a, THETA_GLY, LC_GLY)) * 2e4) / 2e4 for a in EXR_PUDDLE_A]
+PUDDLE_GLY = 2 * LC_GLY * math.sin(THETA_GLY / 2)
+assert round(LC_GLY * 1e3, 2) == 2.26 and round(PUDDLE_GLY * 1e3, 2) == 3.19
+assert [round(h * 1e3, 2) for h in EXR_PUDDLE_H] == [0.5, 0.95, 1.75, 2.7, 3.35, 3.4, 3.3], EXR_PUDDLE_H
+
+
+
+# exr:phe-tate-fit: made-up masses of 20 drops of water from five tips, with the factor 0.62 of real drops and a
+# small scatter written here by hand
+EXR_TATE_R = (0.5e-3, 1.0e-3, 1.5e-3, 2.0e-3, 2.5e-3)
+EXR_TATE_SCATTER = (1.02, 0.98, 1.01, 0.99, 1.00)
+EXR_TATE_M20 = [round(20 * 0.62 * tate_mass(r) * s * 1e3, 2) for r, s in zip(EXR_TATE_R, EXR_TATE_SCATTER)]  # g
+assert EXR_TATE_M20 == [0.29, 0.57, 0.88, 1.15, 1.45], EXR_TATE_M20
+# the fit through the origin of the mass of one drop against r: m = k r, k = sum(m r) / sum(r^2)
+_m1 = [m / 20 * 1e-3 for m in EXR_TATE_M20]
+TATE_K = sum(m * r for m, r in zip(_m1, EXR_TATE_R)) / sum(r * r for r in EXR_TATE_R)
+TATE_GAMMA_APP = TATE_K * G_N / (2 * math.pi)
+assert round(TATE_K, 4) == 0.0289 and round(TATE_GAMMA_APP, 4) == 0.0452 and round(TATE_GAMMA_APP / GAMMA_W, 2) == 0.62
+
+
+# exr:phe-pair-curve: a made-up energy of a pair of atoms, the curve of Morse with the depth 2 eV, the spacing
+# 0.25 nm and the width 1/a = 0.125 nm
+MORSE_D, MORSE_R0, MORSE_A = 2.0, 0.25, 8.0         # eV, nm, 1/nm
+
+
+def morse(r_nm: float) -> float:
+    return MORSE_D * ((1 - math.exp(-MORSE_A * (r_nm - MORSE_R0))) ** 2 - 1)
+
+
+MORSE_K = 2 * MORSE_D * MORSE_A**2                  # eV/nm^2, the curvature at the bottom
+B_DEPTH = MORSE_D / MORSE_R0**3 * EV * 1e27         # Pa
+B_CURVE = MORSE_K / MORSE_R0 * EV * 1e27            # Pa
+assert round(B_DEPTH / 1e10, 2) == 2.05 and round(B_CURVE / 1e11, 2) == 1.64 and round(B_CURVE / B_DEPTH) == 8

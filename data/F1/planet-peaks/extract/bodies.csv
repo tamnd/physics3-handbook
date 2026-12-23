@@ -1,4 +1,4 @@
-body,mass_kg,radius_km,density_kg_m3
-Vesta,2.59028e+20,261.385,3460
-Ceres,9.38392e+20,469.72,2162
-Iapetus,1.8056591e+21,734.3,1089
+body,mass_kg,radius_km,density_kg_m3,axis_a_km,axis_b_km,axis_c_km
+Vesta,2.59028e+20,261.385,3460,569.24,554.48,452.46
+Ceres,9.38392e+20,469.72,2162,966.42,962.00,891.86
+Iapetus,1.8056591e+21,734.3,1089,1493.40,1491.40,1424.20
