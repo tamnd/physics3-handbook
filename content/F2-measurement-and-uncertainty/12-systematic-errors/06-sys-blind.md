@@ -8,7 +8,7 @@ Klein and Roodman gave evidence for this pull [@klein2005, pp. 143-144]. They to
 
 ## Hide the answer
 
-A **blind analysis** hides some aspect of the data or the result to prevent the experimenter's bias [@klein2005, p. 147]. The analysts choose the cuts, find the corrections and run the cross-checks without seeing the number they will publish. When every choice is fixed, they remove the blind and publish the result as it stands. @fig:sys-blind shows the steps.
+A blind analysis hides some aspect of the data or the result to prevent the experimenter's bias [@klein2005, p. 147]. The analysts choose the cuts, find the corrections and run the cross-checks without seeing the number they will publish. When every choice is fixed, they remove the blind and publish the result as it stands. @fig:sys-blind shows the steps.
 
 ::: figure fig:sys-blind {fig=f2-12-blind width=1}
 The steps of a blind analysis with a hidden offset, as a time line. The analysts plan the analysis and add a secret offset to the result. They find the corrections and run the checks on the blinded result, then freeze the analysis. Only then do they remove the offset and publish. The shaded span marks the time in which the result is hidden.

@@ -5,7 +5,7 @@ title: Exercises
 ## Systematic errors and how to find them
 
 ::: exercise exr:sys-predict-check {level=1 kind=context}
-Return to your predictions at the start of the chapter. (a) Does the mean of a thousand readings remove an error that is the same in every reading? (b) Did Michelson's interval of 1879 cover the modern speed of light? (c) Did the recommended values of the constants stay inside their earlier intervals?
+Return to your predictions at the start of the chapter. (a) Does the mean of a thousand readings remove an error that is the same in every reading? (b) Did Michelson's interval of 1879 cover the modern speed of light? (c) Did the recommended values of the constants stay inside their earlier intervals? (d) Does agreement with the accepted value show that a result has no systematic error?
 :::
 
 ::: exercise exr:sys-mse {level=2 kind=derivation}
@@ -68,4 +68,18 @@ How often two measurements of the same constant disagree by more than $z$, on a 
 
 ::: exercise exr:sys-kj {level=2 kind=computation}
 From 1990 to 2019 voltages were measured in terms of $K_\mathrm{J\text{-}90} = \qty{483597.9}{GHz/V}$, and resistances in terms of $R_\mathrm{K\text{-}90} = \qty{25812.807}{\Omega}$. Since 2019 the SI gives $K_\mathrm{J} = 2e/h = \qty{483597.848}{GHz/V}$ to nine digits. (a) A Josephson array gives $V = nf/K_\mathrm{J}$. A cell was given $1.018\,000\,00$ V by the conventional value. What is its voltage in the SI? (b) The conventional $R_\mathrm{K\text{-}90}$ was too small by 1.78 parts in $10^8$. By what fraction did a power $V^2/R$ measured with both conventional values change in 2019? (c) Why did the laboratories keep the conventional values for 29 years, although they knew they were not exact?
+:::
+
+## The neutron, blind analysis and the lab
+
+::: exercise exr:sys-neutron-drop {level=2 kind=data}
+The eight bottle results of @sec:sys-neutron, in s, with $u$ as there: GONZALEZ 21 $877.75 \pm 0.339$, EZHOV 18 $878.3 \pm 1.887$ [@ezhov2018], PATTIE 18 $877.7 \pm 0.767$, SEREBROV 18 $881.5 \pm 0.922$ [@serebrov2018], ARZUMANOV 15 $880.2 \pm 1.2$, STEYERL 12 $882.5 \pm 2.052$, PICHLMAIER 10 $880.7 \pm 1.769$ and SEREBROV 05 $878.5 \pm 0.762$ [@serebrov2005]. (a) Leave out SEREBROV 18, which adds most to $\chi^2$. Find the weighted mean of the other seven, its $u$, $\chi^2$ and the Birge ratio. (b) Test the new mean against the beams, $887.966 \pm 2.038$ s. (c) Is it fair to leave out a result because it adds most to $\chi^2$?
+:::
+
+::: exercise exr:sys-phone-height {level=2 kind=derivation}
+(a) Derive @eq:sys-phone-height for a phone at the height $h_\mathrm{p}$ on the line of the fall. (b) The phone of Chapter 8 lay on the table, at $h_\mathrm{p} = H = \qty{1.000}{m}$. By how much was each time too long, for $c_\text{s} = \qty{343}{m/s}$? (c) In the lab the phone sits 20 cm to the side of the line of the fall, at the height $H/2$. Do the two sounds still travel equally far?
+:::
+
+::: exercise exr:sys-blind-plan {level=2 kind=context}
+Plan a blind analysis for Part A of the lab. A friend adds one secret number $\delta$, between $-5$ and $+5$ ms, to all five mean periods before you see them. (a) Which results of Part A change, and by how much at most? Look at $T_0$, the slope, $k$ and $g$. (b) Which checks can you still make? (c) When should you ask your friend for $\delta$?
 :::

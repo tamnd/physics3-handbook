@@ -568,6 +568,17 @@ _is(LC_COV * 1e5, "1.994", 3); _is(LC_R, "0.051", 3); _is(LC_D, "0.029145", 6); 
 _is(LC_ZETA, "1.07", 2); _is(LC_C8_ZETA, "-3.45", 2)
 _is(LC_W[0], "0.526", 3); _is(LC_W[1], "0.474", 3); _is(LC_G, "9.822150", 6); _is(LC_UG, "0.014313", 6)
 _is((LC_G - 9.81) / LC_UG, "0.85", 2)
+# exr:sys-neutron-drop with the rounded inputs it prints, exr:sys-phone-height and exr:sys-blind-plan
+_ri = [(round(v, 3), round(u, 3)) for i, _, v, u in NL_BOTTLE if i != "SEREBROV 18"]
+_rm = wmean([v for v, _ in _ri], [u for _, u in _ri])
+_is(_rm[0], "878.126", 3); _is(_rm[1], "0.271", 3); _is(_rm[2], "11.4", 1); _is(_rm[3], "1.38", 2)
+assert _c8.FF_H_TRUE == 1.0 and _c8.FF_C_SOUND == 343
+_is(1e3 * _c8.FF_H_TRUE / _c8.FF_C_SOUND, "2.9155", 4); _is(math.hypot(0.20, _c8.FF_H_TRUE / 2), "0.539", 3)
+_is(100 * 0.005 / LP_A, "0.278", 3)
+_bg = [LP_G * (LP_A / (LP_A + d)) ** 2 - LP_G for d in (0.005, -0.005)]
+_is(max(abs(x) for x in _bg), "0.055", 3); _is(max(abs(x) for x in _bg) / LP_UG, "2.8", 1)
+_bk = max(abs(LP_K * LP_A / (LP_A + d) - LP_K) for d in (0.005, -0.005))
+_is(_bk, "0.00018", 5); _is(_bk / LP_UK, "0.14", 2)
 
 
 if __name__ == "__main__":
