@@ -54,5 +54,5 @@ def lab_setup(a, b):
     b.rounded_rect(1.3, 0.95, 1.9, 1.35, 0.04, color="ink", width=W, fill="white")
     b.label((1.6, 1.15), r"5\,\mathrm{V}", pos="center")
     b.text((1.3, 1.15), "supply", pos="left", gap=3)
-    b.text((1.65, 0.52), "meter", pos="right", gap=2)
+    b.text((1.35, 0.52), "meter", pos="left", gap=2)
     b.caption = "as a fridge"

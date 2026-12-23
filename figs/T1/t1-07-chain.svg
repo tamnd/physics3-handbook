@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="132.98pt" height="243.83pt" viewBox="0 0 132.98 243.83">
 <!-- figure t1-07-chain from figs/T1/t1-07-chain.py, function chain; fig:sdl-chain -->
-<metadata id="m3-figure">{"name": "t1-07-chain", "source": "figs/T1/t1-07-chain.py", "function": "chain", "labels": ["fig:sdl-chain"], "sha256": "e68289c4c8e57331a1176027c72d3c160c85e22f88d2fff4c41310b57b461310", "alt": "A column of six reservoirs, one above the other, at 400, 320, 240, 160, 80 and 0 kelvins, with an engine between each two. The first engine takes 100 joules from the reservoir at 400 kelvins and gives 80 joules to the one at 320. The next ones give 60, 40 and 20 joules to the reservoirs below. Each engine sends 20 joules of work to the right. The arrows of heat get narrower down the column. The fifth engine, and the reservoir at 0 kelvins below it, are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "t1-07-chain", "source": "figs/T1/t1-07-chain.py", "function": "chain", "labels": ["fig:sdl-chain"], "sha256": "8274c85be5011dcc884b5738771acd9b86d18e94d3f578c1ef4eb3e066c2659a", "alt": "A column of six reservoirs, one above the other, at 400, 320, 240, 160, 80 and 0 kelvins, with an engine between each two. The first engine takes 100 joules from the reservoir at 400 kelvins and gives 80 joules to the one at 320. The next ones give 60, 40 and 20 joules to the reservoirs below. Each engine sends 20 joules of work to the right. The arrows of heat get narrower down the column. The fifth engine, and the reservoir at 0 kelvins below it, are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,68 +128,68 @@
 <use xlink:href="#glyph-1-0" x="115.397" y="240.089"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="37.352" y="18.724"/>
-<use xlink:href="#glyph-0-1" x="41.518" y="18.724"/>
-<use xlink:href="#glyph-0-1" x="45.685" y="18.724"/>
+<use xlink:href="#glyph-0-4" x="30.44" y="20.112"/>
+<use xlink:href="#glyph-0-1" x="34.607" y="20.112"/>
+<use xlink:href="#glyph-0-1" x="38.773" y="20.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="51.345" y="18.724"/>
+<use xlink:href="#glyph-1-1" x="44.433" y="20.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="103.137" y="31.641"/>
-<use xlink:href="#glyph-0-1" x="107.303" y="31.641"/>
+<use xlink:href="#glyph-0-3" x="107.131" y="31.641"/>
+<use xlink:href="#glyph-0-1" x="111.297" y="31.641"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="112.963" y="31.641"/>
+<use xlink:href="#glyph-1-1" x="116.957" y="31.641"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="43.36" y="64.897"/>
-<use xlink:href="#glyph-0-1" x="47.526" y="64.897"/>
+<use xlink:href="#glyph-0-6" x="37.553" y="66.256"/>
+<use xlink:href="#glyph-0-1" x="41.719" y="66.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="53.186" y="64.897"/>
+<use xlink:href="#glyph-1-1" x="47.379" y="66.256"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="103.137" y="77.814"/>
-<use xlink:href="#glyph-0-1" x="107.303" y="77.814"/>
+<use xlink:href="#glyph-0-3" x="107.131" y="77.814"/>
+<use xlink:href="#glyph-0-1" x="111.297" y="77.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="112.963" y="77.814"/>
+<use xlink:href="#glyph-1-1" x="116.957" y="77.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="45.201" y="111.042"/>
-<use xlink:href="#glyph-0-1" x="49.368" y="111.042"/>
+<use xlink:href="#glyph-0-5" x="40.499" y="112.43"/>
+<use xlink:href="#glyph-0-1" x="44.665" y="112.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="55.028" y="111.042"/>
+<use xlink:href="#glyph-1-1" x="50.325" y="112.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="103.137" y="123.959"/>
-<use xlink:href="#glyph-0-1" x="107.303" y="123.959"/>
+<use xlink:href="#glyph-0-3" x="107.131" y="123.959"/>
+<use xlink:href="#glyph-0-1" x="111.297" y="123.959"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="112.963" y="123.959"/>
+<use xlink:href="#glyph-1-1" x="116.957" y="123.959"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="47.071" y="157.215"/>
-<use xlink:href="#glyph-0-1" x="51.237" y="157.215"/>
+<use xlink:href="#glyph-0-0" x="43.445" y="158.574"/>
+<use xlink:href="#glyph-0-1" x="47.611" y="158.574"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="56.897" y="157.215"/>
+<use xlink:href="#glyph-1-1" x="53.271" y="158.574"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="48.912" y="183.049"/>
-<use xlink:href="#glyph-0-1" x="53.078" y="183.049"/>
+<use xlink:href="#glyph-0-3" x="46.419" y="181.661"/>
+<use xlink:href="#glyph-0-1" x="50.586" y="181.661"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="58.738" y="183.049"/>
+<use xlink:href="#glyph-1-1" x="56.246" y="181.661"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="103.137" y="170.132"/>
-<use xlink:href="#glyph-0-1" x="107.303" y="170.132"/>
+<use xlink:href="#glyph-0-3" x="107.131" y="170.132"/>
+<use xlink:href="#glyph-0-1" x="111.297" y="170.132"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="112.963" y="170.132"/>
+<use xlink:href="#glyph-1-1" x="116.957" y="170.132"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="3.522" y="216.21"/>
