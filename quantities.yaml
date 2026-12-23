@@ -5969,3 +5969,18 @@
   dim: M L^2 T^-2 Θ^-1
   unit: J/K
   home: T1/08-entropy
+- symbol: 'F'
+  name: Helmholtz energy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/10-free-energies
+- symbol: 'G'
+  name: Gibbs energy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/10-free-energies
+- symbol: 'W_\mathrm{av}'
+  name: available work
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/10-free-energies

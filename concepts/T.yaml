@@ -501,28 +501,34 @@
 - id: available-work
   term:
     en: available work
-  home: T1/10-free-energies
+    vi: công khả dụng
+  home: T1/10-free-energies/01-fre-available-work
   prerequisites: [entropy]
 - id: helmholtz-free-energy
   term:
     en: Helmholtz free energy
+    vi: năng lượng tự do Helmholtz
   forms:
     en: [Helmholtz energy]
-  home: T1/10-free-energies
+    vi: [năng lượng Helmholtz]
+  home: T1/10-free-energies/02-fre-helmholtz
   prerequisites: [internal-energy, entropy]
 - id: gibbs-free-energy
   term:
     en: Gibbs free energy
+    vi: năng lượng tự do Gibbs
   forms:
     en: [Gibbs energy]
-  home: T1/10-free-energies
+    vi: [năng lượng Gibbs]
+  home: T1/10-free-energies/03-fre-gibbs
   prerequisites: [enthalpy, entropy]
 - id: thermodynamic-potential
   term:
     en: thermodynamic potential
+    vi: thế nhiệt động
   forms:
     en: [thermodynamic potentials]
-  home: T1/10-free-energies
+  home: T1/10-free-energies/03-fre-gibbs
   prerequisites: [helmholtz-free-energy, gibbs-free-energy]
 # Chapter 11, 11-maxwell-relations
 - id: maxwell-relations
