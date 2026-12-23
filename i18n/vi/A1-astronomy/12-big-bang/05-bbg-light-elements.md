@@ -1,7 +1,7 @@
 ---
 title: Ba phút đầu tiên
 source: content/A1-astronomy/12-big-bang/05-bbg-light-elements.md
-source_hash: 1920dd24
+source_hash: 078e36da
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Kết quả gần với giá trị đo được $Y_\mathrm{p} = 0.245$ [@aver202
 Vũ trụ chứa bao nhiêu vật chất thường? Không phải mọi hạt nhân đơteri đều bị đốt, và phần nhỏ còn sót lại cho biết vật chất thường đậm đặc tới đâu. Trong một chất khí đặc hơn các hạt nhân gặp nhau thường xuyên hơn, nên nhiều đơteri đi tiếp tới heli hơn, và phần còn lại ít hơn. @fig:bbg-abundances cho thấy phần heli 4, đơteri và liti 7 theo mật độ của vật chất thường, tính bằng tỉ số giữa số nuclôn và số photon. Phần heli hầu như không đổi, trong khi phần đơteri giảm rất nhanh khi mật độ tăng. Điều đó làm đơteri thành chiếc cân tốt nhất để cân vật chất thường.
 
 ::: figure fig:bbg-abundances {fig=a1-12-abundances width=1 interactive=bbg-abundances}
-Phần heli 4 (theo khối lượng), đơteri và liti 7 (theo số hạt, so với hiđrô) do những phút đầu tiên để lại, theo số nuclôn ứng với mỗi $10^{10}$ photon [@steigman2007]. Các dải cho các giá trị đo được [@aver2021; @cooke2018; @sbordone2010], và dải đứng cho mật độ tìm được từ CMB [@planck2020]. Trong bản động bạn đặt mật độ và đọc ba phần ấy so với các dải của chúng.
+Phần heli 4 (theo khối lượng), đơteri và liti 7 (theo số hạt, so với hiđrô) do những phút đầu tiên để lại, theo số nuclôn ứng với mỗi $10^{10}$ photon [@steigman2012; @kneller2004]. Các dải cho các giá trị đo được [@aver2021; @cooke2018; @sbordone2010], và dải đứng cho mật độ tìm được từ CMB [@planck2020]. Trong bản động bạn đặt mật độ và đọc ba phần ấy so với các dải của chúng.
 :::
 
 Đơteri dễ vỡ, và các ngôi sao phá hủy nó, nên phải đo nó trong chất khí mà các ngôi sao hầu như chưa chạm tới. Chất khí như thế nằm trong những đám mây ở xa, nhìn trên nền ánh sáng của một quasar phía sau chúng. Đám mây hấp thụ ánh sáng ở các vạch của hiđrô, và ngay bên cạnh, ở các vạch hơi lệch của đơteri. Bảy đám mây như thế cho $\mathrm{D/H} = 2.527 \times 10^{-5}$, với độ bất định $0.030 \times 10^{-5}$ [@cooke2018]. Kết quả ấy xác định mật độ của vật chất thường tới khoảng một phần trăm.

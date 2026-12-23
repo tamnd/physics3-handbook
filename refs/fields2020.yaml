@@ -1,0 +1,13 @@
+key: fields2020
+type: article
+authors: [Brian D. Fields, Keith A. Olive, Tsung-Han Yeh, Charles Young]
+title: "Big-Bang Nucleosynthesis after Planck"
+journal: Journal of Cosmology and Astroparticle Physics
+volume: 2020
+number: 3
+year: 2020
+pages: "010"
+doi: 10.1088/1475-7516/2020/03/010
+url: https://arxiv.org/abs/1912.01132
+open: true
+note: "Big bang nucleosynthesis against the Planck 2018 results, with a neutron mean life of 879.4 s. Its eqs. 16 to 19 give the abundances as powers of eta10 around 6.129, Y_p = 0.24696, 1e5 D/H = 2.559, 1e10 Li/H = 4.702; eq. 6 quotes the lithium of the oldest halo stars, Li/H = (1.6 ± 0.3) x 1e-10; eq. A24 gives eta10 = 273.754 Omega_b h^2. A1 Chapter 12 uses these in fig:bbg-abundances and its moving figure."

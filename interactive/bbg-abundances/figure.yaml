@@ -1,0 +1,62 @@
+# A1, chapter 12, fig:bbg-abundances, moving. The amounts of helium 4, deuterium and lithium 7 made in the first
+# minutes against eta10 = 1e10 n_b / n_gamma, from 4 to 8: a line crosses the three panels of the still figure,
+# figs/A1/a1-12-abundances.py, with the same fits (steigman2012, kneller2004, steigman2007): Y_p = 0.2471 + 0.0016
+# (eta10 - 6), 1e5 D/H = 2.60 (6 / eta10)^1.6, 1e10 Li/H = 4.82 (eta10 / 6)^2. The bands: Y_p 0.2453 +- 0.0034
+# (aver2021), 1e5 D/H 2.527 +- 0.030 (cooke2018), 1e10 Li/H 1.6 +- 0.3 (sbordone2010, fields2020); the CMB gives
+# eta10 = 6.124 +- 0.041 (planck2020, with eta10 = 273.754 Omega_b h^2 of fields2020).
+inputs:
+  - key: eta
+    label:
+      en: "Nucleons for each 10<sup>10</sup> photons, <var>η</var><sub>10</sub>"
+      vi: "Số nuclôn ứng với mỗi 10<sup>10</sup> photon, <var>η</var><sub>10</sub>"
+    min: 4
+    max: 8
+    step: 0.01
+    start: 6.12
+readout:
+  - key: Y
+    label:
+      en: "Helium 4, the fraction of the mass, <var>Y</var><sub>p</sub>"
+      vi: "Heli 4, phần khối lượng, <var>Y</var><sub>p</sub>"
+    unit: ""
+    digits: 4
+  - key: D
+    label:
+      en: "Deuterium for each hydrogen, D/H"
+      vi: "Đơteri ứng với mỗi hiđrô, D/H"
+    unit: "× 10⁻⁵"
+    digits: 2
+  - key: L
+    label:
+      en: "Lithium 7 for each hydrogen, <sup>7</sup>Li/H"
+      vi: "Liti 7 ứng với mỗi hiđrô, <sup>7</sup>Li/H"
+    unit: "× 10⁻¹⁰"
+    digits: 2
+say:
+  match:
+    en: "At η₁₀ = {eta_en} helium ({Y_en}) and deuterium ({D_en} × 10⁻⁵) are both inside their measured bands, but lithium ({L_en} × 10⁻¹⁰) is {Lx_en} times the measured value."
+    vi: "Ở η₁₀ = {eta_vi}, heli ({Y_vi}) và đơteri ({D_vi} × 10⁻⁵) đều nằm trong dải đo được, nhưng liti ({L_vi} × 10⁻¹⁰) gấp {Lx_vi} lần giá trị đo được."
+  miss:
+    en: "At η₁₀ = {eta_en} helium ({Y_en}) is {wY_en} its band, deuterium ({D_en} × 10⁻⁵) is {wD_en} its band, and lithium ({L_en} × 10⁻¹⁰) is {wL_en} its band."
+    vi: "Ở η₁₀ = {eta_vi}, heli ({Y_vi}) nằm {wY_vi} dải của nó, đơteri ({D_vi} × 10⁻⁵) nằm {wD_vi} dải của nó, và liti ({L_vi} × 10⁻¹⁰) nằm {wL_vi} dải của nó."
+checks:
+  # the start, near the CMB value: helium and deuterium inside their bands, lithium 3.1 times too high
+  - in: {}
+    out: {eta: 6.12, Y: 0.247272, D: 2.5189124511148013, L: 5.014728, in_Y: true, in_D: true, in_L: false, say: match}
+  # eta10 = 6.13: Y_p = 0.2473, D/H = 2.51e-5, Li/H = 5.03e-10
+  - in: {eta: 6.13}
+    out: {Y: 0.247288, D: 2.512341020286445, L: 5.03112938888889, say: match}
+  # the ends of the range of the fits
+  - in: {eta: 4}
+    out: {Y: 0.24388, D: 4.9741555524405845, L: 2.1422222222222222, in_Y: true, in_D: false, say: miss}
+  - in: {eta: 8}
+    out: {Y: 0.25028, D: 1.6408594002150667, L: 8.568888888888889, in_Y: false, in_D: false, say: miss}
+  # deuterium is inside its band from 6.07 to 6.15 only
+  - in: {eta: 6.2}
+    out: {in_Y: true, in_D: false, say: miss}
+  - in: {eta: 6.06}
+    out: {in_D: false, say: miss}
+  - in: {eta: 6.07}
+    out: {in_D: true, say: match}
+  - in: {eta: 6.15}
+    out: {in_D: true, say: match}

@@ -4,8 +4,8 @@ concepts: [olbers-paradox, big-bang, scale-factor, cosmological-redshift, observ
 figures: [a1-12-opening, a1-12-predict, a1-12-forest, a1-12-olbers-shells, a1-12-olbers-sum, a1-12-scale-factor, a1-12-grid, a1-12-balloon, a1-12-stretch, a1-12-distances, a1-12-observable, a1-12-box, a1-12-density-a, a1-12-temp-time, a1-12-recombination, a1-12-last-scattering, a1-12-horn, a1-12-firas, a1-12-dipole, a1-12-maps, a1-12-power, a1-12-np-ratio, a1-12-bottleneck, a1-12-bbn-chain, a1-12-helium-count, a1-12-abundances, a1-12-hubble-time, a1-12-oldest-stars, a1-12-sn-hubble, a1-12-speed, a1-12-makeup, a1-12-fate, a1-12-tension, a1-12-lab-fit, a1-12-lab-residuals, a1-12-lab-chi2, a1-12-explosion, a1-12-bound, a1-12-recession, a1-12-exr-grid, a1-12-exr-lyman, a1-12-exr-penzias, a1-12-exr-helium, a1-12-exr-ages, a1-12-exr-sn]
 sims: []
 data: [cobe-firas, cmb-maps, planck-tt]
-sources: [harrison1987, olbers1823, poe1848, kelvin1901b, planck2020, davis2004, fixsen2009, penzias1965, dicke1965, alpher1948, mather1990, fixsen1996, planck2020i, smoot1992, bennett2013, crawford1961, planck2014, planck2020v, alpher1948b, burbidge1957, aver2021, navas2024, steigman2007, cooke2018, sbordone2010, fields2020, riess1998, perlmutter1999, riess2022, desi2025]
+sources: [harrison1987, olbers1823, poe1848, kelvin1901b, planck2020, davis2004, fixsen2009, penzias1965, dicke1965, alpher1948, mather1990, fixsen1996, planck2020i, smoot1992, bennett2013, crawford1961, planck2014, planck2020v, alpher1948b, burbidge1957, aver2021, navas2024, steigman2007, cooke2018, sbordone2010, fields2020, riess1998, perlmutter1999, riess2022, desi2025, steigman2012, kneller2004, tiesinga2021]
 source: content/A1-astronomy/12-big-bang/chapter.yaml
-source_hash: "ef2b8e41"
+source_hash: "0234fe54"
 translator: agent:m1ch08
 reviewed_by: ""

@@ -87,7 +87,7 @@ The mass fraction of helium against the ratio of neutrons to protons when deuter
 :::
 
 ::: exercise exr:bbg-deuterium (Weighing the ordinary matter) {level=2 kind=computation}
-Near the measured value, the share of deuterium left by the first minutes is $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, where $\eta_{10}$ is the number of nucleons for each $10^{10}$ photons [@steigman2007]. (a) Find $\eta_{10}$ for the measured $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) The density of ordinary matter is $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Find it. (c) The CMB gives $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. By how many percent do the two differ? (d) By how many percent does $\mathrm{D/H}$ change if $\eta_{10}$ grows by 10 percent?
+Near the measured value, the share of deuterium left by the first minutes is $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, where $\eta_{10}$ is the number of nucleons for each $10^{10}$ photons [@steigman2012]. (a) Find $\eta_{10}$ for the measured $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) The density of ordinary matter is $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Find it. (c) The CMB gives $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. By how many percent do the two differ? (d) By how many percent does $\mathrm{D/H}$ change if $\eta_{10}$ grows by 10 percent?
 :::
 
 ## The age and the fate

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: 3353c686
+source_hash: a6507789
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Tỉ phần khối lượng của heli theo tỉ số nơtron trên prôton lúc
 :::
 
 ::: exercise exr:bbg-deuterium (Cân vật chất thường) {level=2 kind=computation}
-Gần giá trị đo được, tỉ phần đơteri còn lại sau những phút đầu tiên là $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, trong đó $\eta_{10}$ là số nuclôn cho mỗi $10^{10}$ photon [@steigman2007]. (a) Tìm $\eta_{10}$ ứng với giá trị đo được $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) Khối lượng riêng của vật chất thường là $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Hãy tìm nó. (c) CMB cho $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. Hai giá trị khác nhau bao nhiêu phần trăm? (d) $\mathrm{D/H}$ thay đổi bao nhiêu phần trăm nếu $\eta_{10}$ tăng 10 phần trăm?
+Gần giá trị đo được, tỉ phần đơteri còn lại sau những phút đầu tiên là $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, trong đó $\eta_{10}$ là số nuclôn cho mỗi $10^{10}$ photon [@steigman2012]. (a) Tìm $\eta_{10}$ ứng với giá trị đo được $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) Khối lượng riêng của vật chất thường là $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Hãy tìm nó. (c) CMB cho $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. Hai giá trị khác nhau bao nhiêu phần trăm? (d) $\mathrm{D/H}$ thay đổi bao nhiêu phần trăm nếu $\eta_{10}$ tăng 10 phần trăm?
 :::
 
 ## Tuổi và số phận
