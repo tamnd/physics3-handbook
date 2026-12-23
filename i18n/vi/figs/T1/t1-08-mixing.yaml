@@ -1,0 +1,11 @@
+# The labels of figs/T1/t1-08-mixing.py in Vietnamese.
+'hot': 'nóng'
+'cold': 'lạnh'
+'sum': 'tổng'
+'$-125.6$': '$-125{,}6$'
+'$+125.6$': '$+125{,}6$'
+'$-371.6$': '$-371{,}6$'
+'$+407.9$': '$+407{,}9$'
+'$+36.2$': '$+36{,}2$'
+'(a)~heat': '(a)~nhiệt lượng'
+'Two panels of upright bars, above and below a zero line. (a) The heat: the hot water has a bar of minus 125.6 kilojoules below the line, the cold water one of plus 125.6 above it, and their sum is zero. (b) The change of the entropy: the hot water has a bar of minus 371.6 joules per kelvin, the cold water one of plus 407.9, and a third, small bar shows the sum, plus 36.2.': 'Hai hình với các thanh đứng ở trên và dưới một đường số không. (a) Nhiệt lượng: nước nóng có thanh âm 125,6 kilôjun ở dưới đường, nước lạnh có thanh dương 125,6 ở trên, và tổng của chúng bằng không. (b) Độ biến thiên entropy: nước nóng có thanh âm 371,6 jun trên kelvin, nước lạnh có thanh dương 407,9, và thanh nhỏ thứ ba là tổng, dương 36,2.'

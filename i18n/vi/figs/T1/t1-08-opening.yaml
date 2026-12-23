@@ -1,0 +1,12 @@
+# The labels of figs/T1/t1-08-opening.py in Vietnamese.
+'out of the water': 'ra khỏi nước'
+'into the ice': 'vào nước đá'
+'lost by the water': 'nước mất'
+'gained by the ice': 'nước đá được'
+'heat': 'nhiệt lượng'
+'heat over temperature': 'nhiệt lượng chia cho nhiệt độ'
+'$8.9\,^\circ\mathrm{C}$': '$8{,}9\,^\circ\mathrm{C}$'
+'$9.28\,\mathrm{kJ}$': '$9{,}28\,\mathrm{kJ}$'
+'$32.3\,\mathrm{J/K}$': '$32{,}3\,\mathrm{J/K}$'
+'$33.9\,\mathrm{J/K}$': '$33{,}9\,\mathrm{J/K}$'
+'On the left two drawings of a glass. In the first a small ice cube at 0 degrees Celsius floats in water at 20 degrees. In the second the cube has gone and the water is at 8.9 degrees. On the right two pairs of bars. The first pair shows the heat: 9.28 kilojoules out of the water and 9.28 kilojoules into the ice, bars of the same length. The second pair shows the heat divided by the temperature: the water loses 32.3 joules per kelvin and the ice gains 33.9, a slightly longer bar. The excess of 1.6 is marked in a strong colour.': 'Bên trái là hai hình vẽ một cái cốc. Ở hình thứ nhất, một viên nước đá nhỏ ở 0 độ C nổi trong nước ở 20 độ C. Ở hình thứ hai, viên đá đã tan hết và nước ở 8,9 độ C. Bên phải là hai cặp thanh ngang. Cặp thứ nhất là nhiệt lượng: 9,28 kilôjun ra khỏi nước và 9,28 kilôjun vào nước đá, hai thanh dài bằng nhau. Cặp thứ hai là nhiệt lượng chia cho nhiệt độ: nước mất 32,3 jun trên kelvin, nước đá được thêm 33,9, thanh dài hơn một chút. Phần dư 1,6 được tô màu đậm.'
