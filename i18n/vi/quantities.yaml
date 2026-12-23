@@ -744,6 +744,19 @@ mass of the nucleus of helium: khối lượng của hạt nhân heli
 wavelength in air: bước sóng trong không khí
 wave number in inverse micrometres in the formula of Edlén: số sóng tính bằng nghịch đảo micrômét trong công thức Edlén
 charge number of the nucleus: số điện tích của hạt nhân
+energy of the upper level of a line: năng lượng của mức trên của một vạch
+energy of the lower level of a line: năng lượng của mức dưới của một vạch
+number of atoms in the upper level: số nguyên tử ở mức trên
+number of atoms in the lower level: số nguyên tử ở mức dưới
+number of states of a level: số trạng thái của một mức
+energy of the ionization limit: năng lượng của giới hạn ion hoá
+Rydberg constant of sodium: hằng số Rydberg của natri
+quantum defect: độ hụt lượng tử
+mass of an atom: khối lượng của một nguyên tử
+typical speed of the atoms along the line of sight: tốc độ điển hình của các nguyên tử dọc theo hướng nhìn
+Doppler width of a line: độ rộng Doppler của một vạch
+position on a photo from the centre of a calibration, in pixels: vị trí trên ảnh tính từ tâm của phép chuẩn hoá, theo điểm ảnh
+uncertainty of a wavelength from a fit: độ bất định của bước sóng do đường khớp
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng

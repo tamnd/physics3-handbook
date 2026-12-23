@@ -1,0 +1,7 @@
+# Ionization energies of Li I, Na I, K I, Ca I and Sr I from the NIST Atomic Spectra Database, by data/Q1/nist-flame-lines/fetch.py; eV
+Z,spectrum,ionization_energy_eV,unc_eV
+3,Li I,5.391714996,0.000000022
+11,Na I,5.13907696,0.00000025
+19,K I,4.34066373,0.00000009
+20,Ca I,6.1131549210,0.0000000005
+38,Sr I,5.69486745,0.00000012
