@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/09-music/exercises.md
-source_hash: "4cec767b"
+source_hash: "aca5c7d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,46 @@ Nốt thấp nhất của một cây đàn organ lớn trong nhà thờ là C0, 
 
 ::: exercise exr:mus-bottle-organ (Một cái chai lên ở A3) {level=2 kind=computation}
 Một cái chai có thân $\qty{0.50}{L}$ và một cổ thẳng dài $\qty{7.0}{cm}$ với bán kính trong $\qty{9.0}{mm}$. (a) Hãy dùng @eq:mus-helmholtz với chiều dài cái nút $L_\mathrm{n} + 1{,}4r$ để tìm nốt của nó khi chai rỗng. (b) Thể tích không khí nào trong thân chai cho nốt A3, ở $\qty{220}{Hz}$? (c) Bạn phải rót vào bao nhiêu nước? Điều gì xảy ra với nốt nếu bạn rót vào quá nhiều?
+:::
+
+## Âm sắc
+
+::: exercise exr:mus-pluck-fifth (Một cú gảy ở một phần năm) {level=1 kind=computation}
+Một dây guitar dài $\qty{650}{mm}$ được gảy cách ngựa đàn $\qty{130}{mm}$. (a) Những hoạ âm nào trong mười hai hoạ âm đầu tiên của nó bị thiếu? (b) Hãy dùng @eq:mus-pluck để tìm mức của hoạ âm thứ hai và thứ ba, tính bằng đêxiben so với tần số cơ bản. (c) Phải gảy dây ở đâu để hoạ âm thứ ba bị thiếu?
+:::
+
+::: exercise exr:mus-spectra-data (Bốn phổ từ dữ liệu) {level=2 kind=data}
+Hãy dùng bản trích `harmonics.csv` của bộ dữ liệu `instrument-notes` [@fritts2026]. (a) Với mỗi nhạc cụ, hãy đếm số hoạ âm trong mười hai hoạ âm đầu tiên nằm trong khoảng 20 dB dưới hoạ âm mạnh nhất. (b) Với violin, hãy chia mỗi giá trị của `f_Hz` cho `n`. Các kết quả lệch khỏi tần số cơ bản đo được bao xa? (c) Hoạ âm thứ nhất của sáo ở $-5{,}0$ dB. Biên độ của nó bằng bao nhiêu phần biên độ của hoạ âm mạnh nhất?
+:::
+
+::: exercise exr:mus-decay-data (Một nốt guitar tắt nhanh tới đâu) {level=2 kind=data}
+Hãy dùng bản trích `guitar-envelope.csv` của bộ dữ liệu `instrument-notes` [@fritts2026], cũng được vẽ ở @fig:mus-decay. (a) Hãy đọc mức `h1_dB` của tần số cơ bản ở 0,525 s và ở 2,525 s, và tìm tốc độ giảm của nó tính bằng đêxiben mỗi giây. (b) Với tốc độ này, tần số cơ bản cần bao lâu để giảm 60 dB? (c) Hoạ âm thứ hai và thứ ba chạm tới mức nhiễu, ở $-60$ dB, lần đầu vào những lúc nào? Hoạ âm nào kéo dài lâu nhất?
+:::
+
+::: exercise exr:mus-phone (Một phổ trên điện thoại) {level=1 kind=data}
+@fig:mus-exr-phone cho thấy phổ của một nốt ngân dài trên một chiếc điện thoại. (a) Hãy đọc tần số của các đỉnh và tìm tần số cơ bản. (b) Hãy dùng @eq:mus-equal để gọi tên nốt. (c) Các hoạ âm chẵn yếu hơn các hoạ âm lẻ nhiều. Nhạc cụ nào của @sec:mus-pipes có thể đã chơi nốt này, và vì sao?
+:::
+
+::: figure fig:mus-exr-phone {fig=b1-09-exr-phone width=0.85}
+Phổ của một nốt ngân dài như một ứng dụng trên điện thoại cho thấy, với mức tính bằng đêxiben so với đỉnh mạnh nhất. Các đỉnh nằm ở 147, 294, 441, 588, 735, 882, 1029 và $\qty{1176}{Hz}$. Phổ này là mô phỏng, không phải đo được.
+:::
+
+## Thang âm
+
+::: exercise exr:mus-fork-tuning (Lên dây bằng âm thoa) {level=1 kind=computation}
+Một người chơi guitar gõ một âm thoa $\qty{440}{Hz}$ cùng lúc với dây A buông, dây này đáng lẽ ở $\qty{110}{Hz}$. Cô nghe thấy hai phách mỗi giây giữa âm thoa và hoạ âm thứ tư của dây. (a) Tần số cơ bản của dây có thể là bao nhiêu? (b) Cô căng dây thêm một chút, và các phách nhanh hơn. Đáp án nào ở (a) là đúng? (c) Cô phải thay đổi lực căng bao nhiêu phần trăm để đạt $\qty{110.00}{Hz}$?
+:::
+
+::: exercise exr:mus-thirds (Quãng ba gợn và quãng năm êm) {level=2 kind=computation}
+Lấy A3 ở $\qty{220}{Hz}$. (a) Hãy tìm nốt C thăng 4 cách nó một quãng ba trưởng thuần, theo tỉ số $5/4$, và cách nó bốn bước theo luật bình quân. (b) Hoạ âm thứ năm của A3 và hoạ âm thứ tư của C thăng 4 gần trùng nhau. Hãy tìm chúng tạo phách nhanh tới đâu trong mỗi cách lên dây. (c) Hãy làm như vậy cho quãng năm từ A3 tới E4, cao hơn bảy bước, với hoạ âm thứ ba của A3 và hoạ âm thứ hai của E4. Vì sao một cây đàn piano nghe gợn hơn ở một quãng ba trưởng so với ở một quãng năm?
+:::
+
+::: exercise exr:mus-comma (Vì sao các quãng năm không bao giờ khép kín) {level=3 kind=derivation}
+(a) Hãy chứng tỏ rằng không chồng nào gồm $p \ge 1$ quãng năm thuần có thể bằng một số nguyên $q$ quãng tám. (b) Mười hai quãng năm thuần vượt bảy quãng tám theo hệ số $(3/2)^{12}/2^7$. Hãy tìm hệ số này, và biểu diễn nó như một phần của một bước của luật bình quân, $2^{1/12}$. (c) Luật bình quân khép kín vòng tròn: mười hai quãng năm của nó, mỗi quãng $2^{7/12}$, tạo thành đúng bảy quãng tám. Hãy chứng tỏ rằng mỗi quãng năm của nó hẹp hơn $3/2$ theo căn bậc mười hai của hệ số ở (b), và so sánh với 0,11 phần trăm của @sec:mus-scales.
+:::
+
+## Bài thực hành
+
+::: exercise exr:mus-lab-high-e (Bài thực hành với một dây mảnh hơn) {level=2 kind=computation}
+Một người bạn làm lại @lab:mus-tension-pitch với một dây E cao trơn, đường kính $\qty{0.254}{mm}$, và cùng $L = \qty{600}{mm}$. (a) Hãy tìm mật độ khối lượng dài của nó. (b) Phải treo vào nó một khối lượng bao nhiêu để có nốt A3, ở $\qty{220}{Hz}$? Khối lượng này có nằm trong tải an toàn của bài thực hành không? (c) Hãy tìm hệ số góc của $f_1$ theo $\sqrt{F_\mathrm{T}}$ mà người bạn sẽ thu được.
 :::

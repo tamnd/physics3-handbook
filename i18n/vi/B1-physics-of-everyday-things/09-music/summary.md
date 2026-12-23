@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/09-music/summary.md
-source_hash: "0bf7081c"
+source_hash: "c93d16d5"
 translator: agent
 reviewed_by: ""
 ---

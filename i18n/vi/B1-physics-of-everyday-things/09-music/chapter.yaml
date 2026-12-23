@@ -6,6 +6,6 @@ sims: []
 data: [speed-of-sound-air, instrument-notes]
 sources: [cramer1993, fletcher1998, levine1948, rayleigh1877, rayleigh1878, helmholtz1885, mersenne1636, urone2022, ling2016, fritts2026, iso1975]
 source: content/B1-physics-of-everyday-things/09-music/chapter.yaml
-source_hash: "fbf8dc42"
+source_hash: "6ec7831f"
 translator: agent
 reviewed_by: ""

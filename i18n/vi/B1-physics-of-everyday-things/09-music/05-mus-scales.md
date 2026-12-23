@@ -1,7 +1,7 @@
 ---
 title: Thang âm
 source: content/B1-physics-of-everyday-things/09-music/05-mus-scales.md
-source_hash: "0109d99d"
+source_hash: "53320f77"
 translator: agent
 reviewed_by: ""
 ---
