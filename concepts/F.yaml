@@ -1073,7 +1073,8 @@
 - id: square-root-spreading
   term:
     en: square-root spreading
-  home: F4/06-pde
+    vi: sự lan theo căn bậc hai
+  home: F4/06-pde/01-pde-diffusion
   prerequisites: []
 - id: thermal-skin-depth
   term:
@@ -1083,7 +1084,8 @@
 - id: boundary-condition-kinds
   term:
     en: kinds of boundary condition
-  home: F4/06-pde
+    vi: các loại điều kiện biên
+  home: F4/06-pde/04-pde-conditions
   prerequisites: []
 - id: mode-decay-rate
   term:

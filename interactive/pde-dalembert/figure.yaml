@@ -1,0 +1,53 @@
+# F4, chapter 6, fig:pde-dalembert. A Gaussian bump 2.0 mm high (sigma = 1.5 cm) held still at the middle of the
+# guitar string of ex:pde-guitar (c = 427.20 m/s, 64.8 cm long) and let go. Computed from d'Alembert's formula
+# u = [u0(x - ct) + u0(x + ct)] / 2, not simulated. The reader sets the time; the two halves run apart at c with the
+# same shape. At the start, t = 0.3 ms, the figure is the still picture figs/F4/f4-06-dalembert.py.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (ms)"
+      vi: "Thời gian, <var>t</var> (ms)"
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0.3
+readout:
+  - key: run
+    label:
+      en: "run of each half, <var>ct</var>"
+      vi: "quãng chạy của mỗi nửa, <var>ct</var>"
+    unit: "cm"
+    digits: 3
+  - key: gap
+    label:
+      en: "gap between the peaks, 2<var>ct</var>"
+      vi: "khoảng cách giữa hai đỉnh, 2<var>ct</var>"
+    unit: "cm"
+    digits: 3
+  - key: mid
+    label:
+      en: "displacement at the middle"
+      vi: "độ dời tại điểm giữa"
+    unit: "mm"
+    digits: 3
+say:
+  start:
+    en: "Computed from a formula. At t = 0 the bump is 2.0 mm high and held still. Move the slider to let it go."
+    vi: "Tính từ công thức. Tại t = 0 chỗ lồi cao 2,0 mm và được giữ yên. Kéo thanh trượt để thả nó ra."
+  overlap:
+    en: "Computed from a formula. The two halves have each run {run} cm, less than two widths, so they still overlap and the middle is {mid} mm up."
+    vi: "Tính từ công thức. Mỗi nửa đã chạy {run} cm, chưa tới hai lần độ rộng, nên chúng vẫn chồng lên nhau và điểm giữa còn cao {mid} mm."
+  apart:
+    en: "Computed from a formula. The two halves, each 1.0 mm high, have run {run} cm each way at 427 m/s, and the middle is back at rest. Their shape does not change."
+    vi: "Tính từ công thức. Hai nửa, mỗi nửa cao 1,0 mm, đã chạy {run} cm về mỗi phía với tốc độ 427 m/s, và điểm giữa đã trở về vị trí nghỉ. Hình dạng của chúng không đổi."
+# c = 2 * 0.648 * 329.63 = 427.2005 m/s. t = 0.3 ms: ct = 12.816 cm, gap 25.632 cm. t = 0.05 ms: ct = 2.1360 cm,
+# u(0) = 2 exp(-2.1360^2 / 4.5) = 0.72561 mm. t = 0.6 ms: ct = 25.632 cm, clear of the ends at 32.4 cm.
+checks:
+  - in: {t: 0.3}
+    out: {run: 12.8160144, gap: 25.6320288, say: apart}
+  - in: {t: 0}
+    out: {run: 0, gap: 0, mid: 2, say: start}
+  - in: {t: 0.05}
+    out: {run: 2.1360024, gap: 4.2720048, mid: 0.7256096377298191, say: overlap}
+  - in: {t: 0.6}
+    out: {run: 25.6320288, gap: 51.2640576, say: apart}

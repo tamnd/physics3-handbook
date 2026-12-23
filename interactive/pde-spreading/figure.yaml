@@ -1,0 +1,52 @@
+# F4, chapter 6, fig:pde-profiles. A hot spot on a thin copper rod (D = 1.16e-4 m^2/s), a Gaussian bump 40 K high
+# and 2.0 mm wide at t = 0, computed from the formula sigma^2 = sigma0^2 + 2 D t, not simulated. The reader sets the
+# time. The bump widens as sqrt(t), the peak falls as 1/sigma, and the area stays. At the start, t = 0.2 s, the
+# figure is the still picture figs/F4/f4-06-profiles.py.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.2
+readout:
+  - key: sigma
+    label:
+      en: "width, <var>σ</var> = √(<var>σ</var><sub>0</sub><sup>2</sup> + 2<var>Dt</var>)"
+      vi: "độ rộng, <var>σ</var> = √(<var>σ</var><sub>0</sub><sup>2</sup> + 2<var>Dt</var>)"
+    unit: "mm"
+    digits: 3
+  - key: peak
+    label:
+      en: "peak temperature above the rod"
+      vi: "nhiệt độ đỉnh trên mức của thanh"
+    unit: "K"
+    digits: 3
+  - key: area
+    label:
+      en: "area under the bump"
+      vi: "diện tích dưới chỗ lồi"
+    unit: "K mm"
+    digits: 4
+say:
+  start:
+    en: "Computed from a formula. At t = 0 the bump is 40 K high and 2.0 mm wide. Move the slider to let the heat spread."
+    vi: "Tính từ công thức. Tại t = 0 chỗ lồi cao 40 K và rộng 2,0 mm. Kéo thanh trượt để nhiệt lan ra."
+  spread:
+    en: "Computed from a formula. The bump is now {sigma} mm wide and {peak} K high. Its area stays {area} K mm, because no heat leaves the rod; four times the time gives twice the spread."
+    vi: "Tính từ công thức. Chỗ lồi giờ rộng {sigma} mm và cao {peak} K. Diện tích của nó vẫn là {area} K mm, vì nhiệt không rời khỏi thanh; thời gian gấp bốn thì độ lan rộng gấp đôi."
+# t = 0.2: sigma^2 = 50.4 mm^2, sigma = 7.0993 mm, peak 11.269 K. t = 0.05: 3.9497 mm, 20.255 K. t = 0.8: 13.770 mm,
+# 5.8099 K. t = 1: 15.362 mm, 5.2076 K. The area 40 * 2 * sqrt(2 pi) = 200.53 K mm at every t.
+checks:
+  - in: {t: 0.2}
+    out: {sigma: 7.0992957397195395, peak: 11.26872339638022, area: 200.53026197048, say: spread}
+  - in: {t: 0}
+    out: {sigma: 2, peak: 40, area: 200.53026197048, say: start}
+  - in: {t: 0.05}
+    out: {sigma: 3.9496835316263, peak: 20.25478734167333, say: spread}
+  - in: {t: 0.8}
+    out: {sigma: 13.769531582446806, peak: 5.809928937741267, say: spread}
+  - in: {t: 1}
+    out: {sigma: 15.362291495737216, peak: 5.207556439232955, area: 200.53026197048, say: spread}
