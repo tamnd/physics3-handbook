@@ -1,0 +1,11 @@
+key: caratheodory1909
+type: article
+authors: [Constantin Carathéodory]
+title: "Untersuchungen über die Grundlagen der Thermodynamik"
+journal: Mathematische Annalen
+volume: 67
+year: 1909
+pages: 355-386
+doi: 10.1007/BF01450409
+open: false
+note: "Builds thermodynamics on two axioms about states, with no engine: near every state there are states that no process without heat can reach. T1 Chapter 8 follows this form."

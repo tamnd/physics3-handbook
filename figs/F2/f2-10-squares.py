@@ -18,7 +18,7 @@ assert max(PE_SQ) < 1 < 1.25
 
 ALT = ("A bar chart of z squared, from 0 to 1.25, against the length L in m, from 0 to 1.6. Six bars at L = 0.30, "
        "0.54, 0.78, 1.02, 1.26 and 1.50 m, each with its height written above it: 0.41, 0.92, 0.06, 0.03, 0.03 and "
-       "0.13. A dashed line runs across at 1. At the top right: chi-square = 1.58.")
+       "0.13. A dashed line runs across at 1, with a gap for the label 0.92. At the top right: chi-square = 1.58.")
 
 W = 0.07        # half the width of a bar, in m
 
@@ -31,5 +31,8 @@ def squares(c):
         c.polygon([f(x - W, 0), f(x + W, 0), f(x + W, s), f(x - W, s)], color="accent", width=style.CTRL,
                   fill=tint("accent", 0.6))
         c.label(f(x, s), f"{s:.2f}", pos="above", gap=2)
-    c.segment(f(0, 1), f(1.6, 1), color="muted", width=style.CONSTR, dash="dashed")
+    gaps = [x for x, s in zip(PE_L, PE_SQ) if 0.8 < s < 1]      # labels that would sit on the dashed line
+    ends = [0] + [e for x in gaps for e in (x - 2 * W, x + 2 * W)] + [1.6]
+    for a, b in zip(ends[::2], ends[1::2]):
+        c.segment(f(a, 1), f(b, 1), color="muted", width=style.CONSTR, dash="dashed")
     c.label(f(1.6, 1.25), rf"\chi^2 = {PE_CHI2:.2f}", pos="below left", gap=1)

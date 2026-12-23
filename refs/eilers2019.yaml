@@ -1,0 +1,12 @@
+key: eilers2019
+type: article
+authors: [Anna-Christina Eilers, David W. Hogg, Hans-Walter Rix, Melissa K. Ness]
+title: "The Circular Velocity Curve of the Milky Way from 5 to 25 kpc"
+journal: Astrophysical Journal
+volume: 871
+year: 2019
+pages: "120"
+doi: 10.3847/1538-4357/aaf648
+url: https://arxiv.org/abs/1810.09466
+open: true
+note: "The circular velocity of the Milky Way from 5 to 25 kpc, from the Jeans equation for about 23,000 red giants with APOGEE, WISE, 2MASS and Gaia data: 229.0 +- 0.2 km/s at the Sun, falling by 1.7 km/s per kpc, for R_sun = 8.122 kpc. A1 Chapter 10 takes its Table 1 in the data set rotation-curve."

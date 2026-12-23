@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-06-stability.py in Vietnamese.
+'(a)~stable': '(a)~ổn định'
+'(b)~unstable': '(b)~không ổn định'
+'(c)~the zigzag factor': '(c)~hệ số răng cưa'
+'(a) Dots of the temperature on 41 grid points after 50 steps with r equal to 0.45: a smooth bump about 2.4 kelvin high that sits on a bell curve. (b) The same run with r equal to 0.55: the values flip sign from point to point and reach about plus and minus 20 thousand kelvin near the middle. (c) The size of the zigzag factor against r: a V shape that falls from 1 at r equal to 0 to 0 at 0.25 and rises through 1 at 0.5, marked by dotted lines, to 1.8 at 0.7. A dot marks r equal to 0.45.': '(a) Các chấm nhiệt độ trên 41 điểm lưới sau 50 bước với r bằng 0,45: một chỗ lồi trơn cao khoảng 2,4 kelvin nằm trên một đường hình chuông. (b) Cùng lần chạy đó với r bằng 0,55: các giá trị đổi dấu từ điểm này sang điểm kia và đạt khoảng cộng trừ 20 nghìn kelvin gần giữa. (c) Độ lớn của hệ số răng cưa theo r: một hình chữ V giảm từ 1 tại r bằng 0 xuống 0 tại 0,25 rồi tăng qua 1 tại 0,5, đánh dấu bằng các đường chấm chấm, tới 1,8 tại 0,7. Một chấm đánh dấu r bằng 0,45.'

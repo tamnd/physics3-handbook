@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.06pt" height="115.27pt" viewBox="0 0 376.06 115.27">
 <!-- figure f4-06-opening from figs/F4/f4-06-opening.py, function opening; fig:pde-opening -->
-<metadata id="m3-figure">{"name": "f4-06-opening", "source": "figs/F4/f4-06-opening.py", "function": "opening", "labels": ["fig:pde-opening"], "sha256": "d5425c92a2bfeaf09326523d8631de4e18c2281c3c6493d944f46506978f4d9a", "alt": "Three tall glasses drawn side by side, each 70 millimetres wide, with a grey blot of dye at mid height, darkest at its centre. A coloured circle at the width of each blot is 4 millimetres across after 1 hour, 17 after 1 day and 29 after 3 days. Beside them a graph of the width squared in square millimetres against the time in days, from 0 to 3: three dots lie on a straight line that rises from about 1 to about 208."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-opening", "source": "figs/F4/f4-06-opening.py", "function": "opening", "labels": ["fig:pde-opening"], "sha256": "e61320d37cf8b7482f0cc6611a18bbd83ecd10d975c200a18ea6c67c4eeb6ebb", "alt": "Three tall glasses drawn side by side, each 70 millimetres wide, with a grey blot of dye at mid height, darkest at its centre. A coloured circle at the width of each blot is 4 millimetres across after 1 hour, 17 after 1 day and 29 after 3 days. Beside them a graph of the width squared in square millimetres against the time in days, from 0 to 3: three dots lie on a straight line that rises from about 1 to about 208."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,7 @@ A ray makes a nucleus radioactive only if it changes the nucleus. Many centres t
 :::
 
 ::: misconception mis:dcy-meter-error (The scatter of the counts is the error of the counter)
-The counter counts each pulse, and it does not miss or add counts at low rates. The scatter comes from the decays themselves, which happen at random times. In 1910 a human eye counted the flashes. Yet the 2608 intervals have the mean 3.872 and the variance 3.696, close to equal as the Poisson law predicts (@sec:dcy-poisson). In the lab you test the same law on the clicks of a Geiger tube, a counter of another kind (@lab:dcy-background-counts). A better counter cannot shrink the spread $\sqrt{N}$ of a count. Only a longer time or a stronger source makes it small compared to $N$.
+The counter counts each pulse, and at low rates it misses almost none. The scatter comes from the decays themselves, which happen at random times. In 1910 a human eye counted the flashes. Yet the 2608 intervals have the mean 3.872 and the variance 3.696, close to equal as the Poisson law predicts (@sec:dcy-poisson). In the lab you test the same law on the clicks of a Geiger tube, a counter of another kind (@lab:dcy-background-counts). A better counter cannot shrink the spread $\sqrt{N}$ of a count. Only a longer time or a stronger source makes it small compared to $N$.
 :::
 
 ::: misconception mis:dcy-long-half-life (A long half-life makes a source more dangerous)

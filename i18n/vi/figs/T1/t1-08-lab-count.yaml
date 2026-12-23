@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-08-lab-count.py in Vietnamese.
+'ice and its water': 'nước đá và nước từ nó'
+'warm water and flask': 'nước ấm và bình'
+'sum': 'tổng'
+'A graph of the entropy, from minus 150 to 150 joules per kelvin, against the time, from 0 to 7 minutes. The curve of the ice and its water rises fast to 93 in the first minute and flattens at 131. The curve of the warm water and the flask falls in the same way to minus 121. A thick curve near zero is their sum. It rises to 8 in the first minute and ends at 10.': 'Đồ thị entropy, từ âm 150 đến 150 jun trên kelvin, theo thời gian, từ 0 đến 7 phút. Đường của nước đá và nước từ nó tăng nhanh tới 93 trong phút đầu rồi thoải dần ở 131. Đường của nước ấm và bình giảm theo cùng kiểu tới âm 121. Đường đậm ở gần số không là tổng của chúng. Nó lên tới 8 trong phút đầu và kết thúc ở 10.'

@@ -10,11 +10,11 @@ reviewed_by: ""
 
 ## Ống đếm đếm cái gì
 
-Ống Geiger-Müller là một ống kim loại chứa khí ở áp suất thấp, dọc trục có một sợi dây mảnh mang điện thế khoảng $\qty{400}{V}$. Hạt mang điện đi qua chất khí sẽ giải phóng vài electron. Điện trường mạnh gần sợi dây tăng tốc chúng, chúng lại giải phóng thêm electron, cho tới khi một thác điện tử chạy dọc khắp sợi dây. Vì thế mỗi hạt cho một xung có cùng độ lớn, bất kể năng lượng của hạt. Máy đếm biến mỗi xung thành một tiếng lách cách và cộng thêm 1 vào số đếm. Sau mỗi xung, ống có một thời gian chết cỡ $\qty{0.2}{ms}$. Ở tốc độ một số đếm mỗi giây, ống bỏ sót khoảng một trong 5000 số đếm, và ta bỏ qua phần này.
+Ống Geiger-Müller là một ống kim loại chứa khí ở áp suất thấp, dọc trục có một sợi dây mảnh mang điện thế khoảng $\qty{400}{V}$. Hạt mang điện đi qua chất khí sẽ giải phóng vài electron. Điện trường mạnh gần sợi dây tăng tốc chúng, chúng lại giải phóng thêm electron, cho tới khi một thác electron chạy dọc khắp sợi dây. Vì thế mỗi hạt cho một xung có cùng độ lớn, bất kể năng lượng của hạt. Máy đếm biến mỗi xung thành một tiếng lách cách và cộng thêm 1 vào số đếm. Sau mỗi xung, ống có một thời gian chết cỡ $\qty{0.2}{ms}$. Ở tốc độ một số đếm mỗi giây, ống bỏ sót khoảng một trong 5000 số đếm, và ta bỏ qua phần này.
 
 Ống chỉ đếm được những hạt tới được chất khí bên trong. Hạt alpha dừng lại ở thành ống. Phần lớn tia gamma đi xuyên qua chất khí mà không va chạm. Hạt beta trên khoảng $\qty{0.5}{MeV}$ xuyên qua được thành thép mỏng và được đếm khá đủ. Vậy tốc độ đếm chỉ là một phần nhỏ $\varepsilon$ của độ phóng xạ gần ống, và ta gọi $\varepsilon$ là hiệu suất của ống đếm.
 
-Nếu mỗi phân rã gần ống độc lập với các phân rã khác, thì số đếm trong những khoảng thời gian bằng nhau tuân theo định luật Poisson @eq:dcy-poisson. Có hai con số để kiểm tra điều này. Con số thứ nhất là tỉ số giữa phương sai mẫu $s^2$ và giá trị trung bình $\bar{n}$, tỉ số này gần bằng 1 với số đếm Poisson. Với $m$ khoảng, nó tản mạn quanh 1 cỡ $\sqrt{2/(m - 1)}$, tức là 0,11 khi $m = 180$. Con số thứ hai là $\chi^2$ của biểu đồ tần số so với định luật Poisson, theo @eq:dcy-chi2, như trong @ex:dcy-chi2-1910.
+Nếu mỗi phân rã gần ống độc lập với các phân rã khác, thì số đếm trong những khoảng thời gian bằng nhau tuân theo định luật Poisson @eq:dcy-poisson. Có hai con số để kiểm tra điều này. Con số thứ nhất là tỉ số giữa phương sai mẫu $s^2$ và giá trị trung bình $\bar{n}$, tỉ số này gần bằng 1 với số đếm Poisson. Với $m$ khoảng, nó tản mạn quanh 1 cỡ $\sqrt{2/(m - 1)}$, tức là 0,11 khi $m = 180$. Con số thứ hai là $\chi^2$ của biểu đồ tần suất so với định luật Poisson, theo @eq:dcy-chi2, như trong @ex:dcy-chi2-1910.
 
 ## Muối
 
@@ -46,7 +46,7 @@ Bộ dụng cụ của thí nghiệm, hình vẽ phác không theo tỉ lệ. �
 
 *Phân tích.*
 
-1. Với phông, tìm giá trị trung bình $\bar{n}$, phương sai $s^2$ và tỉ số của chúng. Vẽ biểu đồ tần số của số đếm cùng định luật Poisson với trung bình $\bar{n}$.
+1. Với phông, tìm giá trị trung bình $\bar{n}$, phương sai $s^2$ và tỉ số của chúng. Vẽ biểu đồ tần suất của số đếm cùng định luật Poisson với trung bình $\bar{n}$.
 2. Gộp các lớp có ít hơn năm khoảng dự kiến. Tìm $\chi^2$ theo @eq:dcy-chi2 và so sánh với số bậc tự do.
 3. Từ các tổng, tìm hai tốc độ đếm $R = N/T$, mỗi tốc độ có độ bất định $\sqrt{N}/T$. Hai số đếm độc lập với nhau, nên độ bất định của hiệu là căn của tổng các bình phương.
 4. Chia tốc độ tăng thêm cho độ phóng xạ của muối theo @eq:dcy-kcl-activity. Kết quả là hiệu suất $\varepsilon$ của ống với đĩa này.
@@ -60,7 +60,7 @@ Bộ dụng cụ của thí nghiệm, hình vẽ phác không theo tỉ lệ. �
 
 : Bản ghi mẫu mô phỏng của thí nghiệm, không phải số đo. Mỗi khoảng dài $\qty{10}{s}$. {#tbl:dcy-lab-record}
 
-*Kết quả.* Tỉ số của phông, $s^2/\bar{n} = 1{,}00$, nằm gọn trong khoảng $1 \pm 0{,}11$. @fig:dcy-lab-counts (b) so sánh biểu đồ tần số với định luật Poisson. Với bảy lớp 0 hoặc 1, 2, 3, 4, 5, 6 và từ 7 trở lên, $\chi^2 = 8{,}98$ với 5 bậc tự do. Một giá trị lớn như vậy xuất hiện ngẫu nhiên ở 11 phần trăm số bản ghi, nên bản ghi không cho lí do nào để nghi ngờ định luật Poisson. Các tốc độ đếm là $R_\mathrm{b} = 692/\qty{1800}{s} = (0{,}384 \pm 0{,}015)\ \mathrm{s^{-1}}$ và $R_\mathrm{s} = 655/\qty{900}{s} = (0{,}728 \pm 0{,}028)\ \mathrm{s^{-1}}$. Muối làm tốc độ đếm tăng thêm $(0{,}343 \pm 0{,}032)\ \mathrm{s^{-1}}$, lớn hơn mười lần độ bất định. Lượng muối có $200 \times \qty{16.634}{Bq} = \qty{3327}{Bq}$, nên $\varepsilon = 0{,}3433/3327 = 1{,}03 \times 10^{-4}$. Ống đếm được khoảng một trong mười nghìn phân rã.
+*Kết quả.* Tỉ số của phông, $s^2/\bar{n} = 1{,}00$, nằm gọn trong khoảng $1 \pm 0{,}11$. @fig:dcy-lab-counts (b) so sánh biểu đồ tần suất với định luật Poisson. Với bảy lớp 0 hoặc 1, 2, 3, 4, 5, 6 và từ 7 trở lên, $\chi^2 = 8{,}98$ với 5 bậc tự do. Một giá trị lớn như vậy xuất hiện ngẫu nhiên ở 11 phần trăm số bản ghi, nên bản ghi không cho lí do nào để nghi ngờ định luật Poisson. Các tốc độ đếm là $R_\mathrm{b} = 692/\qty{1800}{s} = (0{,}384 \pm 0{,}015)\ \mathrm{s^{-1}}$ và $R_\mathrm{s} = 655/\qty{900}{s} = (0{,}728 \pm 0{,}028)\ \mathrm{s^{-1}}$. Muối làm tốc độ đếm tăng thêm $(0{,}343 \pm 0{,}032)\ \mathrm{s^{-1}}$, gấp hơn mười lần độ bất định. Lượng muối có $200 \times \qty{16.634}{Bq} = \qty{3327}{Bq}$, nên $\varepsilon = 0{,}3433/3327 = 1{,}03 \times 10^{-4}$. Ống đếm được khoảng một trong mười nghìn phân rã.
 
 *Những điều cần lưu ý.* Hiệu suất chỉ đúng cho ống, đĩa và độ cao này, nên thay đổi bất kì thứ nào cũng cần đo lại. Muối ăn kiêng có thể chứa cả muối khác; hãy dùng tỉ lệ KCl ghi trên nhãn. Phông thay đổi theo lượng radon trong phòng, và lượng này tăng khi cửa sổ đóng kín. Hãy đo phông trước và sau khi đo muối, và lấy trung bình hai tốc độ nếu chúng khác nhau.
 

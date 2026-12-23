@@ -5128,6 +5128,40 @@ entries:
     vi: liên hợp phức
     home: E3
     source: university textbooks
+  - en: zero-order plate
+    vi: bản bậc không
+    home: E3
+    source: translation of the English term
+    note: a wave plate whose phase difference is less than one wave
+  - en: multi-order plate
+    vi: bản nhiều bậc
+    home: E3
+    source: translation of the English term
+    note: a wave plate whose phase difference is the design value plus a whole number of waves
+  - en: photoelasticity
+    vi: hiệu ứng quang đàn hồi
+    home: E3
+    source: university textbooks
+    note: the birefringence of a transparent material under stress
+  - en: complementary colour
+    vi: màu bù
+    home: E3
+    source: university textbooks
+  - en: organic light-emitting diode
+    vi: điốt phát quang hữu cơ
+    home: E3
+    source: translation of the English term
+    note: OLED
+  - en: sunstone
+    vi: đá mặt trời
+    home: E3
+    source: translation of the English term
+    note: a crystal that the sagas say showed the Sun to sailors under clouds
+  - en: dark level
+    vi: mức tối
+    home: E3
+    source: translation of the English term
+    note: the reading of a sensor with no signal, from leaks and room light
   - en: s-polarization
     vi: phân cực s
     home: E3
@@ -5509,6 +5543,26 @@ entries:
     home: F4
     source: university textbooks
     note: the constant D of the diffusion equation, in m^2/s, for a solute or for heat
+  - en: heat kernel
+    vi: nhân nhiệt
+    home: F4
+    source: university textbooks
+    note: the spreading Gaussian of a unit point release, from which a sum gives every other start
+  - en: thermal skin depth
+    vi: độ sâu thấm nhiệt
+    home: F4
+    source: university textbooks
+    note: the depth sqrt(2D/omega) over which a periodic swing of temperature falls by the factor e
+  - en: explicit method
+    vi: phương pháp hiện
+    home: F4
+    source: university textbooks
+    note: a step in time that computes each new grid value from old values only, with no equation to solve
+  - en: absorbance
+    vi: độ hấp thụ
+    home: F4
+    source: university textbooks
+    note: minus the logarithm of the fraction of light that passes, in proportion to the dye on the line of sight
   - en: boundary condition
     vi: điều kiện biên
     home: F4

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.16pt" height="76.18pt" viewBox="0 0 378.16 76.18">
 <!-- figure f4-06-predict from figs/F4/f4-06-predict.py, function predict; fig:pde-predict -->
-<metadata id="m3-figure">{"name": "f4-06-predict", "source": "figs/F4/f4-06-predict.py", "function": "predict", "labels": ["fig:pde-predict"], "sha256": "20e19a6418dd1825a171f0feff1dd28c7265d42c42ea5b6693c2869ae6daef84", "alt": "(a) A smooth bell-shaped bump of height 1 on a flat line. (b) Four small graphs side by side, numbered 1 to 4, each with the starting bump dashed. In 1 the bump has the same shape but sits to the right. In 2 there are two bumps of half the height, one to the left and one to the right. In 3 there is one wider, lower bump in the middle. In 4 there is one narrower, taller bump in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-predict", "source": "figs/F4/f4-06-predict.py", "function": "predict", "labels": ["fig:pde-predict"], "sha256": "b5551580404ff3690b0f2b07ca76cd41ec61e12ce294a65f98812bd259c5af50", "alt": "(a) A smooth bell-shaped bump of height 1 on a flat line. (b) Four small graphs side by side, numbered 1 to 4, each with the starting bump dashed. In 1 the bump has the same shape but sits to the right. In 2 there are two bumps of half the height, one to the left and one to the right. In 3 there is one wider, lower bump in the middle. In 4 there is one narrower, taller bump in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

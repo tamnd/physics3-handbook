@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/07-radioactivity/08-dcy-misconceptions.md
-source_hash: "8d8bcb16"
+source_hash: "d167b2c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Hạt nhân không già đi. Xác suất để nó phân rã trong giây tới l
 :::
 
 ::: misconception mis:dcy-glow (Vật phóng xạ thì phát sáng)
-Phần lớn nguồn phóng xạ không phát ra ánh sáng mà mắt thấy được. Lượng muối ăn kiêng $\qty{200}{g}$ trong thí nghiệm có độ phóng xạ khoảng 3300 Bq mà trông vẫn như muối thường (@lab:dcy-background-counts). Những chớp sáng được đếm năm 1910 đến từ một màn hình lóe sáng mỗi khi hạt alpha đập vào, chứ không phải từ poloni (@sec:dcy-poisson). Nguồn phóng xạ chỉ tạo ra ánh sáng qua một chất biến năng lượng của tia thành ánh sáng. Ánh xanh lục trong phim hoạt hình chỉ là hình vẽ, không phải tính chất của hạt nhân.
+Phần lớn nguồn phóng xạ không phát ra ánh sáng mà mắt thấy được. Lượng muối ăn kiêng $\qty{200}{g}$ trong thí nghiệm có độ phóng xạ khoảng 3300 Bq mà trông vẫn như muối thường (@lab:dcy-background-counts). Những chớp sáng được đếm năm 1910 đến từ một tấm màn lóe sáng mỗi khi hạt alpha đập vào, chứ không phải từ poloni (@sec:dcy-poisson). Nguồn phóng xạ chỉ tạo ra ánh sáng qua một chất biến năng lượng của tia thành ánh sáng. Ánh xanh lục trong phim hoạt hình chỉ là hình vẽ, không phải tính chất của hạt nhân.
 :::
 
 ::: misconception mis:dcy-irradiated-food (Thực phẩm chiếu xạ trở nên phóng xạ)
@@ -25,7 +25,7 @@ Một tia chỉ làm hạt nhân trở nên phóng xạ khi nó làm thay đổi
 :::
 
 ::: misconception mis:dcy-meter-error (Độ tản mạn của số đếm là sai số của máy đếm)
-Máy đếm đếm từng xung, và ở tốc độ thấp nó không bỏ sót hay thêm số đếm nào. Độ tản mạn đến từ chính các phân rã, vốn xảy ra vào những lúc ngẫu nhiên. Năm 1910, mắt người đếm các chớp sáng. Vậy mà 2608 khoảng đếm có trung bình 3,872 và phương sai 3,696, gần bằng nhau như định luật Poisson dự đoán (@sec:dcy-poisson). Trong thí nghiệm, bạn kiểm tra cùng định luật ấy với tiếng lách cách của ống Geiger, một máy đếm thuộc loại khác hẳn (@lab:dcy-background-counts). Máy đếm tốt hơn không thể thu nhỏ độ tản mạn $\sqrt{N}$ của số đếm. Chỉ có thời gian đếm dài hơn hoặc nguồn mạnh hơn mới làm nó nhỏ so với $N$.
+Máy đếm đếm từng xung, và ở tốc độ thấp nó hầu như không bỏ sót xung nào. Độ tản mạn đến từ chính các phân rã, vốn xảy ra vào những lúc ngẫu nhiên. Năm 1910, mắt người đếm các chớp sáng. Vậy mà 2608 khoảng đếm có trung bình 3,872 và phương sai 3,696, gần bằng nhau như định luật Poisson dự đoán (@sec:dcy-poisson). Trong thí nghiệm, bạn kiểm tra cùng định luật ấy với tiếng lách cách của ống Geiger, một máy đếm thuộc loại khác hẳn (@lab:dcy-background-counts). Máy đếm tốt hơn không thể thu nhỏ độ tản mạn $\sqrt{N}$ của số đếm. Chỉ có thời gian đếm dài hơn hoặc nguồn mạnh hơn mới làm nó nhỏ so với $N$.
 :::
 
 ::: misconception mis:dcy-long-half-life (Chu kì bán rã dài làm nguồn nguy hiểm hơn)
