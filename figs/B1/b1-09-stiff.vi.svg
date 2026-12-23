@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.2pt" height="178.94pt" viewBox="0 0 265.2 178.94">
 <!-- figure b1-09-stiff from figs/B1/b1-09-stiff.py, function stiff; fig:mus-stiff -->
-<metadata id="m3-figure">{"name": "b1-09-stiff", "source": "figs/B1/b1-09-stiff.py", "function": "stiff", "labels": ["fig:mus-stiff"], "sha256": "3d5daf3f3c4f0609018b501224687bd02b1543d1fbd6abc2e8172637b5136890", "sidecar": "8f14645dfafe60f7dabcf74afac7c4ae3ba1a1a2472eff589ea01411a041cc60", "alt": "A graph of the frequency of mode n over n times the fundamental, from 0.98 to 1.18, against n from 0 to 10. Dots for the high E string lie on a flat line at 1 for all ten modes. Dots for a plain steel wire tuned to low E start near 1 and climb faster and faster, to about 1.15 at mode 10. The two rows are labelled high E, 0.254 mm and steel low E, 0.995 mm."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-stiff", "source": "figs/B1/b1-09-stiff.py", "function": "stiff", "labels": ["fig:mus-stiff"], "sha256": "74dc59635e0cd46124b190b68d9a235620fb215f07517148b8a9b6a845ad27d0", "sidecar": "8f14645dfafe60f7dabcf74afac7c4ae3ba1a1a2472eff589ea01411a041cc60", "alt": "A graph of the frequency of mode n over n times the fundamental, from 0.98 to 1.18, against n from 0 to 10. Dots for the high E string lie on a flat line at 1 for all ten modes. Dots for a plain steel wire tuned to low E start near 1 and climb faster and faster, to about 1.15 at mode 10. The two rows are labelled high E, 0.254 mm and steel low E, 0.995 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

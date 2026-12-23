@@ -10,7 +10,7 @@ Raymond Birge made the first adjustment of the constants in 1929 [@birge1929]. H
 
 ## Where it goes
 
-The second part of this chapter looks at the neutron lifetime, where two methods disagree today. It also looks at blind analysis, which keeps the expected answer from steering the result. Its lab adds the amplitude correction and the delay of the sound to the phone pendulum and the free fall. Chapter 13 reports the corrected value of $g$ with its expanded uncertainty. A systematic error is the bias of an estimator, treated in math3:P2, Chapter 3. Common mistakes in statistics, among them uncertainties that are too small, are collected in math3:S22, Chapter 11.
+Bottle and beam experiments go on measuring the neutron lifetime, and the gap of @sec:sys-neutron is not yet explained. Chapter 13 reports the corrected value of $g$ from the lab with its expanded uncertainty. A systematic error is the bias of an estimator, treated in math3:P2, Chapter 3. Common mistakes in statistics, among them uncertainties that are too small, are collected in math3:S22, Chapter 11.
 
 ## Other books
 

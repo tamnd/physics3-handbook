@@ -16,6 +16,7 @@ conventions:
   - For vertical motion the axis y points up, so a_y = -g in free fall. g > 0 is the size of the acceleration of free fall.
   - \Delta Q = Q_\text{final} - Q_\text{initial} for every quantity Q.
   - A vector is bold upright in an equation, as \mathbf{F}, and an arrow in a figure. Its size is the same letter in italic. The high volumes add vectors by scale drawing and by Pythagoras; S14 uses no sine or cosine.
+  - S15 splits a vector into components with sine and cosine: F_x = F\cos\theta and F_y = F\sin\theta for the angle \theta from the x axis.
   - Each force has a type and two bodies, and its symbol is F with an index for the type, as F_N for the normal force and F_T for a tension.
   - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
 
@@ -271,4 +272,29 @@ symbols:
     meaning: Young's modulus
     concept: "youngs-modulus"
     volume: S14/12-springs-and-materials
+    local: true
+  # S15 Energy, Momentum and Rotation. S15 splits a vector into components with sine and cosine.
+  - latex: \theta
+    macro: ""
+    meaning: the angle of a force or a velocity to a stated axis, or the angle of a slope to the horizontal
+    concept: ""
+    volume: S15/01-forces-at-an-angle
+    local: false
+  - latex: F_x, F_y
+    macro: ""
+    meaning: the components of a force along the x axis and the y axis
+    concept: "component-of-a-force"
+    volume: S15/01-forces-at-an-angle
+    local: false
+  - latex: v_{0x}, v_{0y}
+    macro: ""
+    meaning: the components of the launch velocity, horizontal and vertical
+    concept: "launch-angle"
+    volume: S15/01-forces-at-an-angle
+    local: false
+  - latex: H
+    macro: ""
+    meaning: the greatest height of a launch above the launch point
+    concept: ""
+    volume: S15/01-forces-at-an-angle
     local: true

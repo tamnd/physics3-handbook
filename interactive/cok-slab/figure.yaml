@@ -1,0 +1,63 @@
+# B1, chapter 6, fig:cok-slab-profiles. A slab heated from both faces (sec:cok-diffusion): the steak of
+# ex:cok-steak, from 5 °C, in a water bath at 60 °C, with D = 1.4e-7 m^2/s. The reader sets the thickness L and the
+# time t. The temperature across the slab comes from the series eq:cok-slab-series, and the time for the centre to
+# reach 55 °C from eq:cok-slab-time. Left: T across the slab and the water; right: the centre against the time,
+# with the slab of 2 cm dashed. The readout gives the centre, the time to 55 °C and the diffusion time L^2/D
+# (eq:cok-diffusion-time).
+inputs:
+  - key: L
+    label:
+      en: "Thickness, <var>L</var> (cm)"
+      vi: "Độ dày, <var>L</var> (cm)"
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 2
+  - key: t
+    label:
+      en: "Time, <var>t</var> (min)"
+      vi: "Thời gian, <var>t</var> (min)"
+    min: 0
+    max: 90
+    step: 0.5
+    start: 12.5
+readout:
+  - key: tc
+    label:
+      en: "centre, <var>T</var><sub>c</sub>"
+      vi: "tâm, <var>T</var><sub>c</sub>"
+    unit: "°C"
+    digits: 1
+  - key: t55
+    label:
+      en: "time to 55 °C"
+      vi: "thời gian đến 55 °C"
+    unit: "min"
+    digits: 1
+  - key: td
+    label: "<var>L</var><sup>2</sup>/<var>D</var>"
+    unit: "min"
+    digits: 1
+say:
+  cold:
+    en: "The centre is still below 55 °C; it gets there at {t55} min."
+    vi: "Tâm vẫn dưới 55 °C; nó đạt mức đó lúc {t55} min."
+  done:
+    en: "The centre has passed 55 °C, which it reached at {t55} min."
+    vi: "Tâm đã vượt 55 °C, mức mà nó đạt lúc {t55} min."
+# ex:cok-steak: L = 2.0 cm reaches 55 °C after 289.5 s x 2.640 = 764 s, 12.7 min; L = 4.0 cm takes four times as
+# long, 3060 s or 51 min. sec:cok-diffusion: L^2/D = 2860 s for 2 cm. fig:cok-slab-profiles: at D t / L^2 = 0.2 the
+# centre has risen 0.82 of the step, to 5 + 0.82 x 55 = 50.3 °C (L = 2 cm, t = 9.524 min).
+checks:
+  - in: {L: 2, t: 12.5}
+    out: {t55: 12.734913611935411, td: 47.61904761904761, tc: 54.75053322444347, say: cold}
+  - in: {L: 4, t: 30}
+    out: {t55: 50.939654447741646, td: 190.47619047619045, tc: 45.20286408751132, say: cold}
+  - in: {L: 2, t: 30}
+    out: {tc: 59.860397071654, say: done}
+  - in: {L: 2, t: 9.523809523809524}
+    out: {tc: 50.27230731388113}
+  - in: {L: 2, t: 0}
+    out: {tc: 5, say: cold}
+  - in: {L: 5, t: 90}
+    out: {t55: 79.59321007459634, tc: 56.459282856283444, say: done}

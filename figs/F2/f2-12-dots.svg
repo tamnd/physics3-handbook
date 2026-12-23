@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.08pt" height="124.18pt" viewBox="0 0 383.08 124.18">
 <!-- figure f2-12-dots from figs/F2/f2-12-dots.py, function dots; fig:sys-dots -->
-<metadata id="m3-figure">{"name": "f2-12-dots", "source": "figs/F2/f2-12-dots.py", "function": "dots", "labels": ["fig:sys-dots"], "sha256": "a77f6cd945ade1cdb44df492926fa43c4bfc18d0c2176aee90b4ec3e28c8b9a4", "alt": "Two rows, each a number line in mm from -9 to 5 with a dashed vertical line at 0 labelled true length. (a) Ten dots spread from about -2 to 3 around 0, with a short bar above them centred near 0. (b) Ten dots spread from about -7 to -2.5, with a short bar above them centred near -4.9. The two clouds of dots have the same spread."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-dots", "source": "figs/F2/f2-12-dots.py", "function": "dots", "labels": ["fig:sys-dots"], "sha256": "b29221f3ec84f6ed75e094adefddd0c5b921b41b25df78d73a7208cb68abf3b1", "alt": "Two rows, each a number line in mm from -9 to 5 with a dashed vertical line at 0 labelled true length. (a) Ten dots spread from about -2 to 3 around 0, with a short bar above them centred near 0. (b) Ten dots spread from about -7 to -2.5, with a short bar above them centred near -4.9. The two clouds of dots have the same spread."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,14 @@
+key: abi2021
+type: article
+authors: [B. Abi, T. Albahri, S. Al-Kilani, D. Allspach, L. P. Alonzi, A. Anastasi, others]
+title: Measurement of the positive muon anomalous magnetic moment to 0.46 ppm
+journal: Physical Review Letters
+volume: 126
+number: 14
+year: 2021
+pages: "141801"
+doi: 10.1103/PhysRevLett.126.141801
+open: true
+url: https://arxiv.org/abs/2104.03281
+accessed: 2026-12-23
+note: The first result of the Fermilab Muon g-2 experiment. The 40 MHz clock was offset by a hidden factor within 25 ppm. People outside the collaboration set and watched that factor. The acknowledgments name Greg Bock and Joe Lykken. The software blind is described in albahri2021. F2 uses it in Chapter 12.

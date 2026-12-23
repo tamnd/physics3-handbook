@@ -1,0 +1,13 @@
+key: ezhov2018
+type: article
+authors: [V. F. Ezhov, A. Z. Andreev, G. Ban, B. A. Bazarov, P. Geltenbort, A. G. Glushkov, others]
+title: Measurement of the neutron lifetime with ultra-cold neutrons stored in a magneto-gravitational trap
+journal: JETP Letters
+volume: 107
+year: 2018
+pages: "671"
+doi: 10.1134/S0021364018110024
+open: true
+url: https://arxiv.org/abs/1412.7434
+accessed: 2026-12-23
+note: Ultracold neutrons stored in a trap of permanent magnets. The 2014 preprint gives 878.3(1.9) s; PDG 2024 prints 878.3 s with 1.6 s statistical and 1.0 s systematic uncertainty. F2 uses it in Chapter 12.

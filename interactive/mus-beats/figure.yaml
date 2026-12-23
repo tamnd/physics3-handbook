@@ -1,0 +1,54 @@
+# B1, chapter 9, fig:mus-beats. Two pure tones over one second, of 440 Hz and f_2, the second with the amplitude a
+# times that of the first, and their sum, each drawn as its envelope. By eq:mus-beats the sum swells and fades
+# f_b = |f_2 - 440 Hz| times each second; its envelope goes from (1 + a) down to |1 - a| times the amplitude of
+# the first tone, so the sum falls silent only when a = 1. The reader sets f_2 and a; the readout gives f_b and the
+# time T_b = 1/f_b of one beat, which the picture marks when it is from 0.2 s to 1 s. The still picture is f_2 = 443 Hz
+# and a = 1.
+inputs:
+  - key: f2
+    label:
+      en: "Frequency of the second tone, <var>f</var><sub>2</sub> (Hz)"
+      vi: "Tần số của âm thứ hai, <var>f</var><sub>2</sub> (Hz)"
+    min: 430
+    max: 450
+    step: 0.5
+    start: 443
+  - key: a
+    label:
+      en: "Amplitude of the second tone against the first, <var>a</var>"
+      vi: "Biên độ của âm thứ hai so với âm thứ nhất, <var>a</var>"
+    min: 0.2
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: fb
+    label:
+      en: "beat frequency, <var>f</var><sub>b</sub>"
+      vi: "tần số phách, <var>f</var><sub>b</sub>"
+    unit: "Hz"
+    digits: 1
+  - key: tb
+    label:
+      en: "time of one beat, <var>T</var><sub>b</sub>"
+      vi: "thời gian của một phách, <var>T</var><sub>b</sub>"
+    unit: "s"
+    digits: 2
+say:
+  beat:
+    en: "The sum swells and fades {fb} times each second. Its loudest and its softest amplitudes are {top} and {low} times that of the first tone."
+    vi: "Tổng mạnh lên rồi yếu đi {fb} lần mỗi giây. Biên độ lớn nhất và nhỏ nhất của nó bằng {top} và {low} lần biên độ của âm thứ nhất."
+  same:
+    en: "The two tones have one frequency, so the sum does not beat. Its amplitude stays {top} times that of the first tone."
+    vi: "Hai âm có cùng một tần số, nên tổng không tạo phách. Biên độ của nó giữ ở {top} lần biên độ của âm thứ nhất."
+# sec:mus-scales: 440 Hz and 443 Hz beat at 3 Hz. chk:mus-scales 1: a string at 436 Hz or 444 Hz gives four beats
+# with a fork of 440 Hz. ex:mus-seven-frets: 0.37 Hz is once in 2.7 s.
+checks:
+  - in: {f2: 443}
+    out: {fb: 3, tb: 0.3333333333333333, top: 2, low: 0, say: beat}
+  - in: {f2: 436}
+    out: {fb: 4, tb: 0.25, say: beat}
+  - in: {f2: 444, a: 0.5}
+    out: {fb: 4, top: 1.5, low: 0.5, say: beat}
+  - in: {f2: 440}
+    out: {fb: 0, tb: null, say: same}

@@ -50,13 +50,13 @@ Lực hút lấy đi $a/V_\mathrm{m}^2 = 0{,}366/10^{-8} = \qty{3.66e7}{Pa}$. Hi
 *Kiểm tra.* Áp suất đo được là \qty{67}{bar}. Hai số hạng, số hạng nào cũng lớn hơn áp suất lí tưởng, gần như triệt tiêu nhau, và phần còn lại chỉ lệch vài phần trăm.
 :::
 
-Đó là lời đáp cho bình cacbon điôxit trong câu hỏi về ba cái bình. Áp kế chỉ \qty{282}{bar} với heli, \qty{280}{bar} với nitơ và \qty{67}{bar} với cacbon điôxit. Heli hầu như không hút, nên chỉ có kích thước là đáng kể. Ở nitơ, lực hút mạnh hơn, nhưng ở mật độ này kích thước đã thắng. Phương trình cho 323 và \qty{270}{bar} với hai chất đầu. Nó chỉ đường tốt, nhưng không thay được bảng số.
+Đó là lời đáp cho bình cacbon điôxit trong câu hỏi về ba cái bình. Áp kế chỉ \qty{282}{bar} với heli, \qty{280}{bar} với nitơ và \qty{67}{bar} với cacbon điôxit. Heli hầu như không hút, nên chỉ có kích thước là đáng kể. Ở nitơ, lực hút mạnh hơn, nhưng ở mật độ này kích thước đã thắng. Phương trình cho 323 và \qty{270}{bar} với hai chất đầu. Nó cho ước lượng tốt, nhưng không thay được bảng số.
 
 ## Năng lượng
 
 Khí lí tưởng có cùng một năng lượng ở mọi thể tích. Khí thực thì không, vì kéo các phân tử ra xa nhau phải tốn năng lượng. Phương trình năng lượng @eq:mxr-energy cho biết tốn bao nhiêu. Độ dốc của áp suất là $(\partial p/\partial T)_V = R/(V_\mathrm{m} - b)$, nên
 $$ \left(\frac{\partial U}{\partial V}\right)_T = \frac{RT}{V_\mathrm{m} - b} - p = \frac{a}{V_\mathrm{m}^2} . $$ {#eq:rgs-internal}
-Chỉ có lực hút xuất hiện. Với một mol, năng lượng là $U = C_VT - a/V_\mathrm{m}$ cộng một hằng số, đúng như @exr:mxr-vdw-energy đã yêu cầu bạn chứng minh. Một chất khí giãn ra mà không trao đổi nhiệt và công thì phải lạnh đi, vì các phân tử của nó phải trèo ra khỏi lực hút của nhau. Độ lạnh này nhỏ khi khí loãng và lớn khi khí đặc. Cũng chính lực hút ấy làm lạnh không khí trong các máy sản xuất nitơ lỏng, khi nó chảy qua van tiết lưu ở áp suất cao.
+Chỉ có lực hút xuất hiện. Với một mol, năng lượng là $U = C_VT - a/V_\mathrm{m}$ cộng một hằng số, đúng như @exr:mxr-vdw-energy đã yêu cầu bạn chứng minh. Một chất khí giãn ra mà không trao đổi nhiệt và công thì phải lạnh đi, vì các phân tử của nó phải trèo ra khỏi lực hút của nhau. Mức lạnh đi này nhỏ khi khí loãng và lớn khi khí đặc. Cũng chính lực hút ấy làm lạnh không khí trong các máy sản xuất nitơ lỏng, khi nó chảy qua van tiết lưu ở áp suất cao.
 
 ## Chỗ uốn
 
@@ -110,7 +110,7 @@ nên 0,706 số mol là chất lỏng. Chất lỏng của một mol chiếm $0{
 
 Những phần của chỗ uốn nằm giữa đoạn nằm ngang và cực đại, hoặc cực tiểu, không phải là vô nghĩa. Ở đó áp suất giảm khi thể tích tăng, nên những xáo trộn nhỏ tự tắt đi. Chỉ có việc tách thành hai pha mới hạ thấp được $F$ thêm nữa, và việc ấy cần một khởi đầu: giọt đầu tiên, hoặc bọt đầu tiên. Nếu lượng chất sạch và yên tĩnh, nó có thể chờ ở đó rất lâu. Một trạng thái như thế gọi là *giả bền*.
 
-Bạn đã thấy cả hai loại. Nước sạch trong một chiếc cốc nhẵn đặt trong lò vi sóng có thể vượt quá \qty{100}{°C} mà không sôi, rồi sôi trào lên khi chiếc thìa chạm vào. Không khí ẩm rất sạch có thể bị làm lạnh xuống dưới xa điểm mà đáng lẽ sương phải đọng lại. Đường đi của một hạt chuyển động nhanh hiện ra trong đó thành một vệt giọt nước. Cực tiểu của chỗ uốn thậm chí có thể nằm dưới số không. Một chất lỏng có thể bị kéo căng như sợi dây, và cây cối làm điều đó với nước trong thân của chúng mỗi ngày nắng.
+Bạn đã thấy cả hai loại. Nước sạch trong một chiếc cốc nhẵn đặt trong lò vi sóng có thể vượt quá \qty{100}{°C} mà không sôi, rồi sôi trào lên khi chiếc thìa chạm vào. Không khí ẩm rất sạch có thể bị làm lạnh xuống thấp hơn nhiều so với điểm mà đáng lẽ sương phải đọng lại. Đường đi của một hạt chuyển động nhanh hiện ra trong đó thành một vệt giọt nước. Cực tiểu của chỗ uốn thậm chí có thể nằm dưới số không. Một chất lỏng có thể bị kéo căng như sợi dây, và cây cối làm điều đó với nước trong thân của chúng mỗi ngày nắng.
 
 ::: check chk:rgs-van-der-waals
 1. Bạn sẽ thay đổi hằng số nào để mô tả các phân tử hút nhau mạnh hơn? Khi đó áp suất tăng hay giảm?

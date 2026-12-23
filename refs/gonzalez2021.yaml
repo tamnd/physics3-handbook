@@ -1,0 +1,13 @@
+key: gonzalez2021
+type: article
+authors: [F. M. Gonzalez, E. M. Fries, C. Cude-Woods, T. Bailey, M. Blatnik, L. J. Broussard, others]
+title: "Improved neutron lifetime measurement with UCNτ"
+journal: Physical Review Letters
+volume: 127
+year: 2021
+pages: "162501"
+doi: 10.1103/PhysRevLett.127.162501
+open: true
+url: https://arxiv.org/abs/2106.10375
+accessed: 2026-12-23
+note: The UCNτ experiment at Los Alamos stores ultracold neutrons in an asymmetric magneto-gravitational trap and counts the survivors in situ. It gives 877.75 s with 0.28 s statistical and +0.22/-0.16 s systematic uncertainty, the most precise bottle value that PDG 2024 averages. F2 uses it in Chapter 12.

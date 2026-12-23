@@ -186,6 +186,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the coefficient of $\theta_0^2$ in the period of a pendulum, $1/16$ in theory'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of uranium-238 to uranium-235'
@@ -251,6 +254,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the constant of the fitted hyperbola, the product of height and distance
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the number of steps of equal temperament from A4
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -672,6 +678,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the base of a slope, along the level'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the deflection of the image'
@@ -917,6 +926,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the greatest height of a launch'
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the thickness of a coin, or the height of a stack of coins'
@@ -1053,6 +1065,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of intervals in a record'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the mass of the bucket and its water in the lab
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1569,6 +1584,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the length of a slope, along the slope'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the length of an edge, or the size of a drop'
@@ -2021,6 +2039,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the specific entropy, the entropy of one kilogram
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the slope of the pitch against the square root of the tension
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -3030,6 +3051,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the launch speed'
       - scope: B1/02-running-and-jumping
         meaning: the take-off speed
       # T1 chapter 13, Real gases
@@ -4228,6 +4252,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'a trial exponent of the growth, or the exponent of an inward shock'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the pluck point, as a fraction of the length of a string
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -4578,6 +4605,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the range of a launch on level ground'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the number of runs of one sign among the residuals'
@@ -6051,6 +6081,9 @@ symbols:
     meaning: 'the force across the line of the particle'
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 1
+      - scope: S15/01-forces-at-an-angle
+        meaning: 'the component of the weight across a slope, into it'
       - scope: S14
         meaning: the part of the weight across the slope, into it
   # Q1 Modern Physics, chapter 7
@@ -6872,6 +6905,10 @@ symbols:
     macro: 'b_n'
     meaning: 'the Fourier coefficient of $\sin n\omega t$'
     volume: F3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: 'the amplitude of mode $n$ of a plucked string'
   - latex: 'A_n'
     macro: 'A_n'
     meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
@@ -8090,6 +8127,14 @@ symbols:
     macro: 'R_\mathrm{K}'
     meaning: 'the von Klitzing constant $h/e^2$'
     volume: F2
+  - latex: '\tau_\mathrm{n}'
+    macro: '\tau_\mathrm{n}'
+    meaning: 'the mean life of the free neutron'
+    volume: F2
+  - latex: 'h_\mathrm{p}'
+    macro: 'h_\mathrm{p}'
+    meaning: 'the height of the phone above the floor'
+    volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
     macro: '\ell_\mathrm{c}'
@@ -8262,6 +8307,53 @@ symbols:
     macro: 'C_L'
     meaning: 'the heat capacity of a band at a fixed length'
     volume: T1
+  # S15 Energy, Momentum and Rotation, chapter 1
+  - latex: '\sin\theta'
+    macro: '\sin\theta'
+    meaning: 'the sine of $\theta$: opposite side over hypotenuse'
+    volume: S15
+  - latex: '\cos\theta'
+    macro: '\cos\theta'
+    meaning: 'the cosine of $\theta$: adjacent side over hypotenuse'
+    volume: S15
+  - latex: '\tan\theta'
+    macro: '\tan\theta'
+    meaning: 'the tangent of $\theta$: opposite side over adjacent side'
+    volume: S15
+  - latex: 'F_x'
+    macro: 'F_x'
+    meaning: 'the component of a force along the axis $x$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'F_y'
+    macro: 'F_y'
+    meaning: 'the component of a force along the axis $y$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'F_{\text{net},x}'
+    macro: 'F_{\text{net},x}'
+    meaning: 'the component of the net force along the axis $x$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'F_{\text{net},y}'
+    macro: 'F_{\text{net},y}'
+    meaning: 'the component of the net force along the axis $y$'
+    concept: component-of-a-force
+    volume: S15
+  - latex: 'v_{0x}'
+    macro: 'v_{0x}'
+    meaning: 'the horizontal component of the launch velocity'
+    concept: launch-angle
+    volume: S15
+  - latex: 'v_{0y}'
+    macro: 'v_{0y}'
+    meaning: 'the vertical component of the launch velocity'
+    concept: launch-angle
+    volume: S15
+  - latex: 'f_2'
+    macro: 'f_2'
+    meaning: 'the frequency of a second tone, which beats with a tone at $f_1$'
+    volume: B1
   # T1 Thermal Physics, chapter 12
   - latex: 'p_\mathrm{c}'
     macro: 'p_\mathrm{c}'

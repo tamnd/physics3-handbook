@@ -63,7 +63,9 @@ phbFigure("rgs-corresponding", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var d = D[v.k - 1];
-      return { tc: d[1], rc: d[2], rl: d[3], say: v.k === 9 ? "water" : v.s < 1 ? "own" : v.s < 100 ? "way" : "one" };
+      return { tc: d[1], rc: d[2], rl: d[3], say: v.k === 9 ?
+        // the coolest point of water lies above the picture until the axes are stretched a little
+        (d[4][0][0] / (Math.pow(290, 1 - v.s / 100) * Math.pow(d[1], v.s / 100)) > YM ? "hot" : "water") : v.s < 1 ? "own" : v.s < 100 ? "way" : "one" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", s = v.s / 100;

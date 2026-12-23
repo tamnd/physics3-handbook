@@ -165,7 +165,7 @@ phbFigure("jmp-spring-run", (function () {
       if (lx + 26 > X1) { lx = px - 6; an = "end"; }
       out.push(tx("num", lx, PY(m.fw) - 4, t.num(m.fw, 2), an));
       out.push(tx("lab", PX(r.tc) + 3, YB - 5, it("t") + sub("c"), "start"));
-      out.push(tx("lab", X0 + 4, YT - 12, it("F") + "/" + it("mg"), "start"));
+      out.push(tx("num", X0 + 4, YT - 12, it("F") + "/" + it("mg"), "start"));
       out.push(tx("lab", X1, YB + 28, it("t") + " (s)", "end"));
       return out.join("");
     },

@@ -62,7 +62,7 @@ title: Solutions
 
 (b) For helium $n = 401/1.093 = \qty{367}{mol}$, or \qty{1.47}{kg}.
 
-(c) The dealer thinks that every bottle holds \qty{401}{mol}. The bottle of methane holds \qty{484}{mol}, so he gives away a fifth of the gas. With helium it is the buyer who gets too little.
+(c) The dealer thinks that every bottle holds \qty{401}{mol}. The bottle of methane holds \qty{484}{mol}, so the buyer gets a fifth more than was paid for. With helium it is the buyer who gets too little.
 :::
 
 ::: answer exr:rgs-boyle-data

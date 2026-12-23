@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-09-lab-fit.py in Vietnamese.
+'$\text{slope }24.66\,\mathrm{Hz/N^{1/2}}$': '$\text{hệ số góc }24.66\,\mathrm{Hz/N^{1/2}}$'
+? 'A graph of the frequency in hertz, from 0 to 200, against the square root of the tension in square root newtons, from 0 to 8. Five dots between about 3.7 and 7.3 on the horizontal axis and 91 and 180 hertz lie close to a straight line that starts at the origin. The line is labelled with its slope, 24.66 Hz per square root newton.'
+: 'Một đồ thị của tần số tính bằng héc, từ 0 tới 200, theo căn bậc hai của lực căng tính bằng căn bậc hai niutơn, từ 0 tới 8. Năm chấm nằm trong khoảng từ 3,7 tới 7,3 trên trục ngang và từ 91 tới 180 héc, sát một đường thẳng đi qua gốc toạ độ. Đường thẳng có nhãn là hệ số góc của nó, 24,66 Hz trên căn bậc hai niutơn.'

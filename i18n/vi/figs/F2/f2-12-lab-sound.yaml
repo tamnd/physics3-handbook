@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-12-lab-sound.py in Vietnamese.
+'$h_\mathrm{p}\;(\mathrm{\mathrm{m}})$': '$h_\mathrm{p}\;(\mathrm{\mathrm{m}})$'
+'$\bar{t}\;(\mathrm{\mathrm{ms}})$': '$\bar{t}\;(\mathrm{\mathrm{ms}})$'
+'$H/2$': '$H/2$'
+'Time in milliseconds, from 440 to 460, against the height of the phone in metres, from 0 to 1. At each of the heights 0, 0.5 and 1 ten small grey dots to the left spread over a few milliseconds, and a coloured dot with a short bar marks their mean: 447.1, 451.2 and 454.3. A straight line rises through the three means. A dashed vertical line at 0.5 is labelled H over 2, and a hollow circle on the line there marks 450.9.': 'Thời gian tính bằng mili giây, từ 440 đến 460, theo độ cao của điện thoại tính bằng mét, từ 0 đến 1. Tại mỗi độ cao 0, 0,5 và 1, mười chấm xám nhỏ ở bên trái trải ra trên vài mili giây, và một chấm màu với một thanh ngắn đánh dấu giá trị trung bình của chúng: 447,1, 451,2 và 454,3. Một đường thẳng đi lên qua ba giá trị trung bình. Một đường thẳng đứng nét đứt tại 0,5 có nhãn H trên 2, và một vòng tròn rỗng trên đường thẳng tại đó đánh dấu 450,9.'

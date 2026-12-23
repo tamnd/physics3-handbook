@@ -48,7 +48,7 @@ $$ p_\mathrm{r} = \frac{8T_\mathrm{r}}{3V_\mathrm{r} - 1} - \frac{3}{V_\mathrm{r
 Trong đó không có $a$, cũng không có $b$. Heli và nước có cùng một phương trình.
 
 ::: law law:rgs-corresponding (Định luật các trạng thái tương ứng)
-Hai chất khí có cùng nhiệt độ rút gọn và cùng áp suất rút gọn thì có hệ số nén gần bằng nhau và thể tích rút gọn gần bằng nhau. Đó là **định luật các trạng thái tương ứng**. Nó đúng tốt với các chất khí có phân tử nhỏ, tròn, không có cực điện. Nó kém đúng hơn với phân tử dài và phân tử có cực như nước, và nó sai với heli và hiđrô ở nhiệt độ thấp, nơi vật lí lượng tử lên tiếng.
+Hai chất khí có cùng nhiệt độ rút gọn và cùng áp suất rút gọn thì có hệ số nén gần bằng nhau và thể tích rút gọn gần bằng nhau. Đó là **định luật các trạng thái tương ứng**. Nó đúng tốt với các chất khí có phân tử nhỏ, tròn, không phân cực. Nó kém đúng hơn với phân tử dài và phân tử có cực như nước, và nó sai với heli và hiđrô ở nhiệt độ thấp, nơi vật lí lượng tử lên tiếng.
 :::
 
 Định luật nói nhiều hơn phương trình đã dẫn tới nó. @eq:rgs-reduced chỉ là một trong những phương trình không còn hằng số riêng của chất khí. Phương trình thật có dạng khác, nhưng nó cũng gần như một với argon, krypton, metan và ôxi (@fig:rgs-reduced). Chỉ cần tất cả chúng có phân tử cùng một kiểu hình dạng và cùng một kiểu lực là đủ. Khi đó một chất khí chỉ có hai thang đo của riêng mình, một cho kích thước và một cho độ mạnh của lực, và hai giá trị tới hạn đã dùng hết chúng.
