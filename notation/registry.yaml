@@ -245,6 +245,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of decays or counts in one interval'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the intercept of the line on log scales'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the constant of the fitted hyperbola, the product of height and distance
@@ -400,6 +403,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the voltage of an X-ray tube
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the volume of the drop'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the volume of a drop
@@ -489,6 +495,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle that an object covers at the eye'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the contact angle, or the angle at the edge of a drop'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -814,6 +823,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the wheelbase, the distance between the two contacts
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the weight per unit volume of the liquid'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the width of a river
@@ -1082,6 +1094,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of throws of the dice game, or the number of nuclei watched'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the slope of the line on log scales'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1386,6 +1401,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat capacity of a body
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number in the law of the moving edge'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -2279,6 +2297,10 @@ symbols:
     macro: '\gamma_\mathrm{s}'
     meaning: 'the surface tension of water'
     volume: F1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the surface tension'
   - latex: 'T_1'
     macro: 'T_1'
     meaning: 'the period of the pendulum of 1 m in a fit'
@@ -2317,6 +2339,10 @@ symbols:
     macro: 'r_\text{t}'
     meaning: 'the inner radius of a tube'
     volume: F1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the inner radius of the tube'
   - latex: '\rho_0'
     macro: '\rho_0'
     meaning: 'the density of the air ahead of the shock'
@@ -2498,6 +2524,9 @@ symbols:
     meaning: the pressure difference across a pump
     volume: B1
     local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the pressure difference across the curved surface'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the pressure step across a curved surface
@@ -2978,6 +3007,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the attenuation coefficient, or the mean number of counts in one interval'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the viscosity of the liquid'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -3463,7 +3495,7 @@ symbols:
         meaning: 'the rise of a slope, the height of its top above its foot'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
-        meaning: 'the profile of the pressure'
+        meaning: 'the profile of the pressure, or the height of a column of liquid'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3974,7 +4006,7 @@ symbols:
         meaning: 'the factor of the radius of a tube from one level to the next'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
-        meaning: 'a trial exponent of the growth'
+        meaning: 'a trial exponent of the growth, or the exponent of an inward shock'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -4360,6 +4392,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal resistance
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the radius of the front of a blast, or of a spreading drop'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'a count rate, or the true rate of pulses at a counter'
@@ -4426,7 +4461,7 @@ symbols:
         meaning: the distance from the touching edge of two plates
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
-        meaning: 'the height above the layer, or the place along a line'
+        meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -5091,6 +5126,10 @@ symbols:
     macro: 'R_0'
     meaning: the still reading of the phone
     volume: B1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the radius of the ball that the energy fills at the pressure $p_0$'
   - latex: 'v_k'
     macro: 'v_k'
     meaning: the vertical speed from the sum of the readings
@@ -5158,6 +5197,10 @@ symbols:
     macro: 't_1'
     meaning: the time to fall from one lean to another
     volume: B1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the longest time of the start'
   - latex: 'F_\mathrm{f}'
     macro: 'F_\mathrm{f}'
     meaning: the friction force of the ground across the wheels
@@ -7387,6 +7430,22 @@ symbols:
   - latex: '\xi_0'
     macro: '\xi_0'
     meaning: 'the constant of the blast law'
+    volume: F1
+  - latex: 'h_\text{J}'
+    macro: 'h_\text{J}'
+    meaning: 'the height of Jurin'
+    volume: F1
+  - latex: '\tau_\text{J}'
+    macro: '\tau_\text{J}'
+    meaning: 'the time scale of the rise'
+    volume: F1
+  - latex: 't_2'
+    macro: 't_2'
+    meaning: 'the shortest time of the walls'
+    volume: F1
+  - latex: 't_\text{c}'
+    macro: 't_\text{c}'
+    meaning: 'the time when the inward front reaches the centre'
     volume: F1
   # B1 chapter 7, Boiling, freezing and pressure
   - latex: 'p_\mathrm{s}'
