@@ -1,0 +1,96 @@
+# S14, chapter 11, fig:drg-fall-fbd (sec:drg-terminal). A body falls from rest through still air, down taken as the
+# positive direction. Two forces act: the weight F_g = m g, down, and the drag of the air F_D = b v^2
+# (eq:drg-quadratic, a body of everyday size in air), up. The model steps forward from rest with steps of 0.001 s, the
+# acceleration a = (m g - b v^2) / m taken as constant within each step, as the text does (and as the curve of
+# fig:drg-vt-curve). The terminal speed is v_t = sqrt(m g / b) (eq:drg-terminal). The reader sets the mass, the drag
+# factor and the time. The start values, m = 5.0 g and b = 1.0e-3 kg/m, are the shuttlecock of the still
+# figs/S14/s14-11-fall-fbd.py (SH_M, SH_B of figs/S14/_s14_11a.py), v_t = 7.00 m/s; t = 0.6 s is the time where the
+# text compares the steps, and the steps of 0.001 s give 4.81 m/s there.
+inputs:
+  - key: m
+    label:
+      en: "Mass, <var>m</var> (g)"
+      vi: "Khối lượng, <var>m</var> (g)"
+    min: 1
+    max: 20
+    step: 0.5
+    start: 5
+  - key: b
+    label:
+      en: "Drag factor, <var>b</var> (10<sup>−3</sup> kg/m)"
+      vi: "Thừa số cản, <var>b</var> (10<sup>−3</sup> kg/m)"
+    min: 0.5
+    max: 4
+    step: 0.1
+    start: 1
+  - key: t
+    label:
+      en: "Time since the release, <var>t</var> (s)"
+      vi: "Thời gian từ lúc thả, <var>t</var> (s)"
+    min: 0
+    max: 6
+    step: 0.01
+    start: 0.6
+readout:
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 2
+  - key: v
+    label: "<var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: FD
+    label: "<var>F</var><sub>D</sub> = <var>b</var><var>v</var><sup>2</sup>"
+    unit: "mN"
+    digits: 2
+  - key: Fnet
+    label: "<var>F</var><sub>net</sub> = <var>m</var><var>g</var> − <var>b</var><var>v</var><sup>2</sup>"
+    unit: "mN"
+    digits: 2
+  - key: a
+    label: "<var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: vt
+    label: "<var>v</var><sub><var>t</var></sub> = √(<var>m</var><var>g</var>/<var>b</var>)"
+    unit: "m/s"
+    digits: 2
+say:
+  release:
+    en: "At the release the speed is zero, so there is no drag. The net force is the weight, {Fg} mN, and the acceleration is g."
+    vi: "Lúc thả, tốc độ bằng không, nên không có lực cản. Hợp lực là trọng lượng, {Fg} mN, và gia tốc bằng g."
+  speeds:
+    en: "The drag b v², {FD} mN, is less than the weight, {Fg} mN, so the body still speeds up. The drag grows with the speed, and the speed approaches {vt} m/s."
+    vi: "Lực cản b v², {FD} mN, nhỏ hơn trọng lượng, {Fg} mN, nên vật vẫn nhanh dần. Lực cản tăng theo tốc độ, và tốc độ tiến dần tới {vt} m/s."
+  steady:
+    en: "The speed is within one percent of the terminal speed, {vt} m/s. The drag b v² now nearly equals the weight, so the net force is close to zero."
+    vi: "Tốc độ chỉ còn kém tốc độ giới hạn, {vt} m/s, chưa tới một phần trăm. Lực cản b v² giờ gần bằng trọng lượng, nên hợp lực gần bằng không."
+# The values, from python3 with g = 9.81 m/s^2, m and b as the sliders give them divided by 1000, and the same steps
+# of 0.001 s (n = round(t / 0.001), v += (m g - b v^2) / m * 0.001): at the start values v_t = 7.003570517957251 m/s,
+# the weight 49.050000000000004 mN, and at t = 0.6 s v = 4.8063533055888525 m/s (the 4.81 m/s of the text).
+checks:
+  # the start values: the shuttlecock of 02 at t = 0.6 s, v_t = 7.00 m/s (eq:drg-terminal), and the drag at v_t
+  # equals the weight
+  - in: {}
+    out: {vt: 7.003570517957251, Fg: 49.050000000000004, FDt: 49.050000000000004, v: 4.8063533055888525,
+      FD: 23.10103209814489, Fnet: 25.948967901855113, a: 5.189793580371022, say: speeds}
+  # the release, panel (a) of the still: no drag, a = g
+  - in: {t: 0}
+    out: {v: 0, FD: 0, Fnet: 49.050000000000004, a: 9.81, say: release}
+  # after about 2 s the shuttlecock is within one percent of v_t (fig:drg-vt-curve)
+  - in: {t: 2}
+    out: {v: 6.952414464112369, ratio: 0.9926957180321498, near: true, say: steady}
+  # a long time, 6 s: the speed is v_t to 1e-7
+  - in: {t: 6}
+    out: {v: 7.003569830759395, ratio: 0.9999999018789267, near: true, say: steady}
+  # four times the mass and the same b: v_t doubles, 2 x 7.00 = 14.01 m/s, and the drag at v_t is the new weight
+  - in: {m: 20}
+    out: {vt: 14.007141035914502, Fg: 196.20000000000002, FDt: 196.20000000000002, v: 5.5630971812555945, say: speeds}
+  - in: {m: 20, t: 6}
+    out: {v: 14.000900646494294, ratio: 0.9995544851440985, near: true, say: steady}
+  # the ends of the sliders: the fastest body is within one percent at 6 s; the slowest one is at v_t
+  - in: {m: 20, b: 0.5, t: 6}
+    out: {vt: 19.809088823063014, v: 19.70560236726499, ratio: 0.9947758093912155, near: true, say: steady}
+  - in: {m: 1, b: 4, t: 6}
+    out: {vt: 1.5660459763365826, v: 1.5660459763365737, FD: 9.80999999999989, say: steady}

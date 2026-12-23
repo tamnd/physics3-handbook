@@ -1,22 +1,22 @@
 ---
 title: "Thí nghiệm: đĩa CD như một tinh thể"
 source: content/Q1-modern-physics/05-compton-effect/07-xry-cd-lab.md
-source_hash: "e7160ae6"
+source_hash: "7a571da6"
 translator: agent
 reviewed_by: ""
 ---
 
-Ở Mục 2, tinh thể có khoảng cách mặt phẳng đã biết dùng để đo bước sóng tia X (@sec:xry-bragg). Ở đây vai trò đổi ngược, ở thang lớn hơn: laser đỏ có bước sóng đã biết đo khoảng cách rãnh của đĩa CD. Đĩa là cách tử, và các rãnh đóng vai các mặt phẳng. Rãnh cách nhau $\qty{1.6}{\micro m}$, ánh sáng có $\lambda = \qty{0.65}{\micro m}$, nên tỉ số $\lambda/d$ cùng cỡ như ở Mục 2. Chỉ với thước kẻ và tấm bìa, bạn đo được bước rãnh của đĩa CD và đĩa DVD, rồi so với tiêu chuẩn.
+Ở Mục 2, tinh thể có khoảng cách mặt phẳng đã biết dùng để đo bước sóng tia X (@sec:xry-bragg). Ở đây vai trò đổi ngược, ở thang lớn hơn: laser đỏ có bước sóng đã biết đo khoảng cách rãnh của đĩa CD. Đĩa là cách tử, và các rãnh đóng vai các mặt phẳng. Rãnh cách nhau $\qty{1.6}{\micro m}$, còn ánh sáng có $\lambda = \qty{0.65}{\micro m}$. Vậy tỉ số $\lambda/d$ cùng cỡ với tia X và tinh thể ở Mục 2. Chỉ với thước kẻ và tấm bìa, bạn đo được bước rãnh của đĩa CD và đĩa DVD, rồi so với tiêu chuẩn.
 
 ## Rãnh đĩa như cách tử
 
-Vì sao đĩa CD ánh lên nhiều màu? Mặt dữ liệu của đĩa mang một rãnh xoắn ốc gồm các hố nhỏ, chạy từ trong ra ngoài. Các vòng rãnh cách nhau $\qty{1.6}{\micro m}$, và tiêu chuẩn của đĩa cho phép sai lệch $\pm\qty{0.1}{\micro m}$ [@ecma130]. Đĩa DVD xếp các vòng sít hơn, cách nhau $(0{,}74 \pm 0{,}03)\ \mathrm{\mu m}$ [@ecma267]. Trên bề rộng chùm laser, cỡ một milimét, các vòng rãnh thẳng và song song. Vậy mỗi mảnh nhỏ của đĩa là cách tử phản xạ có khoảng cách vạch $d$.
+Nghiêng đĩa CD dưới ngọn đèn, bạn sẽ thấy nó ánh lên nhiều màu. Lí do nằm ở mặt dữ liệu: mặt này mang một rãnh xoắn ốc gồm các hố nhỏ, chạy từ trong ra ngoài. Các vòng rãnh cách nhau $\qty{1.6}{\micro m}$, và tiêu chuẩn của đĩa cho phép sai lệch $\pm\qty{0.1}{\micro m}$ [@ecma130]. Đĩa DVD xếp các vòng sít hơn, cách nhau $(0{,}74 \pm 0{,}03)\ \mathrm{\mu m}$ [@ecma267]. Trên bề rộng chùm laser, cỡ một milimét, các vòng rãnh thẳng và song song. Vậy mỗi mảnh nhỏ của đĩa là cách tử phản xạ có khoảng cách vạch $d$.
 
 Khi chùm sáng chiếu vuông góc lên cách tử như vậy, mỗi vạch phản xạ lại một sóng nhỏ. Theo hướng lệch góc $\theta$ so với pháp tuyến, sóng từ hai vạch kề nhau đi lệch nhau quãng đường $d\sin\theta$. Chúng cộng lại ở những hướng mà hiệu này bằng số nguyên lần bước sóng. Đây là điều kiện cách tử của máy quang phổ bằng điện thoại, @eq:cri-grating: $d\sin\theta_n = n\lambda$. Các vết sáng của các bậc $n = \pm 1, \pm 2, \ldots$ nằm dọc theo bán kính của đĩa, vuông góc với các rãnh. Bậc $n = 0$ đi thẳng ngược về theo chùm tới.
 
 Các rãnh nằm trong lớp nhựa, sâu khoảng $\qty{1.2}{mm}$ dưới mặt đĩa CD và $\qty{0.6}{mm}$ dưới mặt đĩa DVD. Ánh sáng bị khúc xạ khi ra khỏi lớp nhựa, nhưng điều này không làm đổi góc của các bậc. Trong nhựa có chiết suất $n_\mathrm{p}$, bước sóng là $\lambda/n_\mathrm{p}$, nên bậc $n$ rời các rãnh ở $\sin\theta_\mathrm{in} = n\lambda/(n_\mathrm{p}d)$. Tại mặt phẳng của đĩa, định luật Snell cho $\sin\theta_n = n_\mathrm{p}\sin\theta_\mathrm{in} = n\lambda/d$, và $n_\mathrm{p}$ biến mất.
 
-Ta không đo góc bằng thước đo góc. Tấm bìa có lỗ nhỏ đặt song song với đĩa, cách đĩa $L$, và chùm sáng đi qua lỗ (@fig:xry-cd-setup). Hai vết sáng của bậc $n$ rơi lên tấm bìa cách nhau $D_n$, nên $\tan\theta_n = D_n/(2L)$. Với $\sin\theta_n = D_n/\sqrt{D_n^2 + 4L^2}$, điều kiện cách tử cho khoảng cách rãnh:
+Thước đo góc chỉ đọc được các góc này tới cỡ một độ, nên ta đo hai độ dài thay cho góc. Tấm bìa có lỗ nhỏ đặt song song với đĩa, cách đĩa $L$, và chùm sáng đi qua lỗ (@fig:xry-cd-setup). Hai vết sáng của bậc $n$ rơi lên tấm bìa cách nhau $D_n$, nên $\tan\theta_n = D_n/(2L)$. Với $\sin\theta_n = D_n/\sqrt{D_n^2 + 4L^2}$, điều kiện cách tử cho khoảng cách rãnh:
 
 $$ d = n\lambda\,\frac{\sqrt{D_n^2 + 4L^2}}{D_n} . $$ {#eq:xry-cd-spacing}
 

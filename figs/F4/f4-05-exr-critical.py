@@ -53,5 +53,5 @@ def exr_critical(c):
     f.curve((T * 1e3, VOVER), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((T * 1e3, VCRIT), color="accent", width=style.CURVE)
     c.label(f(1.3, 6.75), "200\\,\\Omega", pos="right", size="small")
-    c.label(f(2.1, 4.2), "632\\,\\Omega", pos="right", size="small", color="accent")
+    c.label(f(1.05, 3.8), "632\\,\\Omega", pos="right", size="small", color="accent")
     c.label(f(3.6, 2.9), "2000\\,\\Omega", pos="right", size="small")

@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-05-pulse.py in Vietnamese.
+'(a)~the input pulse': '(a)~xung đầu vào'
+'step at $d$': 'bậc thang tại $d$'
+'step at $d + T$': 'bậc thang tại $d + T$'
+'(b)~two shifted steps and $v_C$': '(b)~hai bậc thang đã dịch và $v_C$'
+'(a) A graph of the input voltage against time from 0 to 6 milliseconds: a square pulse of 5 volts from 1 to 2 milliseconds. (b) Two dashed curves: a charging curve that starts at 1 millisecond and rises towards 5 volts, and its mirror image below zero that starts at 2 milliseconds and falls towards minus 5 volts. Their sum, a coloured curve, rises to a peak of 3.16 volts at 2 milliseconds and then decays, through 1.16 volts at 3 milliseconds.': '(a) Đồ thị điện áp đầu vào theo thời gian từ 0 tới 6 mili giây: một xung vuông 5 vôn từ 1 tới 2 mili giây. (b) Hai đường nét đứt: một đường nạp bắt đầu tại 1 mili giây và tăng về 5 vôn, và ảnh gương dưới không bắt đầu tại 2 mili giây và giảm về âm 5 vôn. Tổng của chúng, một đường màu, tăng tới đỉnh 3,16 vôn tại 2 mili giây rồi tắt dần, qua 1,16 vôn tại 3 mili giây.'

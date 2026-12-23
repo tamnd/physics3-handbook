@@ -1,7 +1,7 @@
 ---
 title: Hằng số Stefan từ định luật Planck
 source: content/Q1-modern-physics/03-heat-radiation/05-bbr-integrals.md
-source_hash: "ec95e385"
+source_hash: "6572682b"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Nếu độ chói của một vật đen là @eq:bbr-planck-nu ở mọi tần s
 
 ## Các đỉnh
 
-Đỉnh của $B_\lambda$ ở chỗ $\mathrm{d}B_\lambda/\mathrm{d}\lambda = 0$. Với $x = hc/(\lambda k_\mathrm{B}T)$, ở một $T$ cố định @eq:bbr-planck-lambda là một hằng số nhân với $x^5/(e^{x} - 1)$. Đạo hàm của nó theo $x$ bằng 0 khi $5(e^{x} - 1) = x\,e^{x}$, hay
+Hằng số Wien đến từ vị trí của đỉnh, nơi độ dốc của đường cong bằng không. Vậy đỉnh của $B_\lambda$ ở chỗ $\mathrm{d}B_\lambda/\mathrm{d}\lambda = 0$. Với $x = hc/(\lambda k_\mathrm{B}T)$, ở một $T$ cố định @eq:bbr-planck-lambda là một hằng số nhân với $x^5/(e^{x} - 1)$. Đạo hàm của nó theo $x$ bằng 0 khi $5(e^{x} - 1) = x\,e^{x}$, hay
 $$
 x = 5(1 - e^{-x}).
 $$ {#eq:bbr-root-five}
@@ -60,7 +60,7 @@ Giải $f(x) = x - 5(1 - e^{-x}) = 0$ bằng phương pháp Newton từ $x_0 = 5
 Với $f'(x) = 1 - 5e^{-x}$, mỗi bước là $x_{k+1} = x_k - f(x_k)/f'(x_k)$. Các bước cho $4{,}965136$, $4{,}9651142$ và $4{,}965114232$. Số chữ số đúng tăng khoảng gấp đôi sau mỗi bước (math3:N1). Khi đó $\lambda_\mathrm{max}T = hc/(4{,}965114\,k_\mathrm{B}) = \qty{2.897772e-3}{m K}$, tức là $\const{b}$. Với $x = 3(1 - e^{-x})$ nghiệm là $2{,}821439$, nên $\nu_\mathrm{max} = 2{,}821439\,k_\mathrm{B}T/h = \qty{5.879e10}{Hz/K} \times T$.
 :::
 
-Hai đỉnh ở hai giá trị khác nhau của $x$, $4{,}965$ và $2{,}821$, và vì thế các đỉnh của $B_\lambda$ và $B_\nu$ rơi vào các bước sóng khác nhau (@sec:bbr-stefan-wien). Tỉ số $4{,}965/2{,}821 = 1{,}760$ là tỉ số $1{,}76$ của @ex:bbr-cmb-peaks.
+Hai đỉnh ở hai giá trị khác nhau của $x$, $4{,}965$ và $2{,}821$. Vì thế các đỉnh của $B_\lambda$ và $B_\nu$ rơi vào các bước sóng khác nhau (@sec:bbr-stefan-wien). Tỉ số $4{,}965/2{,}821 = 1{,}760$ là tỉ số $1{,}76$ của @ex:bbr-cmb-peaks.
 
 ## Các photon trong một hốc
 

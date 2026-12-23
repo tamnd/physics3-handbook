@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/03-heat-radiation/09-bbr-misconceptions.md
-source_hash: "758466b8"
+source_hash: "41a309a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Sáu ý tưởng sai về bức xạ nhiệt và định luật Planck là phổ biến, trong sách cũng như trên lớp. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:bbr-black-looks-black (Một vật đen trông màu đen)
-Một vật đen hấp thụ mọi ánh sáng chiếu vào nó, nhưng nó cũng phát ra ánh sáng, phổ của định luật Planck ở nhiệt độ của nó (@sec:bbr-black-body). Nó chỉ trông màu đen khi nó nguội. Tại $\qty{295}{K}$ đỉnh của $B_\lambda$ ở $\qty{9.8}{\micro m}$, trong vùng hồng ngoại xa, và phần độ trưng giữa $\qty{400}{nm}$ và $\qty{700}{nm}$ là $1{,}3 \times 10^{-23}\ \mathrm{W/m^2}$, mà không mắt nào thấy được. Phần nhìn thấy tăng nhanh theo nhiệt độ, @fig:bbr-misc-glow: $4{,}7 \times 10^{-4}\ \mathrm{W/m^2}$ tại $\qty{800}{K}$, một ánh đỏ mờ trong một căn phòng tối, và $\qty{1.51e5}{W/m^2}$ tại $\qty{2700}{K}$, dây tóc của một bóng đèn. Mặt Trời gần với một vật đen ở $\qty{5772}{K}$, và nó là vật sáng nhất trên bầu trời. Một lỗ nhỏ trên một lò nung là vật đen tốt nhất trong phòng thí nghiệm, và nó sáng như các thành bên trong.
+Vật đen hấp thụ mọi ánh sáng chiếu vào nó. Nhưng nó cũng phát ra ánh sáng, với phổ của định luật Planck ở nhiệt độ của nó (@sec:bbr-black-body). Nó chỉ trông màu đen khi nguội. Tại $\qty{295}{K}$ đỉnh của $B_\lambda$ ở $\qty{9.8}{\micro m}$, trong vùng hồng ngoại xa. Phần độ trưng giữa $\qty{400}{nm}$ và $\qty{700}{nm}$ là $1{,}3 \times 10^{-23}\ \mathrm{W/m^2}$, mà không mắt nào thấy được. Phần nhìn thấy tăng nhanh theo nhiệt độ, @fig:bbr-misc-glow: $4{,}7 \times 10^{-4}\ \mathrm{W/m^2}$ tại $\qty{800}{K}$ là ánh đỏ mờ trong căn phòng tối. Tại $\qty{2700}{K}$, nhiệt độ dây tóc bóng đèn, nó là $\qty{1.51e5}{W/m^2}$. Mặt Trời gần với vật đen ở $\qty{5772}{K}$, và nó là vật sáng nhất trên bầu trời. Một lỗ nhỏ trên lò nung là vật đen tốt nhất trong phòng thí nghiệm, và nó sáng như các thành bên trong.
 :::
 
 ::: figure fig:bbr-misc-glow {fig=q1-03-misc-glow width=1}
@@ -25,7 +25,7 @@ Planck gán các bậc $h\nu$ cho năng lượng của các dao động tử tro
 :::
 
 ::: misconception mis:bbr-uv-catastrophe (Thảm họa tử ngoại đã được đo)
-Chưa có phép đo nào cho thấy một bức xạ tăng không giới hạn ở các bước sóng ngắn. "Thảm họa" là một tính chất của định luật Rayleigh-Jeans, định luật cho mọi mode năng lượng $k_\mathrm{B}T$ và do đó một tổng vô hạn (@sec:bbr-modes). Paul Ehrenfest đặt tên cho nó năm 1911 [@ehrenfest1911]. Các phép đo năm 1900 khiến Planck thay đổi định luật của ông ở đầu kia của phổ. Rubens và Kurlbaum thấy tại $\qty{51.2}{\micro m}$, trong vùng hồng ngoại xa, rằng bức xạ tăng tỉ lệ với $T$, trong khi định luật Wien cho một giới hạn (@xp:bbr-rubens-kurlbaum). Ở các bước sóng ngắn, trong vùng nhìn thấy và vùng hồng ngoại gần, các phép đo phù hợp với định luật Wien, và sau đó với định luật Planck.
+Chưa có phép đo nào cho thấy bức xạ tăng không giới hạn ở các bước sóng ngắn. "Thảm hoạ" là tính chất của định luật Rayleigh-Jeans, định luật cho mọi mode năng lượng $k_\mathrm{B}T$ và do đó cho tổng vô hạn (@sec:bbr-modes). Paul Ehrenfest đặt tên cho nó năm 1911 [@ehrenfest1911]. Các phép đo năm 1900 khiến Planck thay đổi định luật của ông nằm ở đầu kia của phổ. Tại $\qty{51.2}{\micro m}$, trong vùng hồng ngoại xa, Rubens và Kurlbaum thấy bức xạ tăng tỉ lệ với $T$. Định luật Wien lại cho một giới hạn ở đó (@xp:bbr-rubens-kurlbaum). Ở các bước sóng ngắn, trong vùng nhìn thấy và vùng hồng ngoại gần, các phép đo phù hợp với định luật Wien, và sau đó với định luật Planck.
 :::
 
 ::: misconception mis:bbr-only-peak (Một vật nóng phát ánh sáng chủ yếu ở bước sóng đỉnh của nó)
@@ -37,5 +37,5 @@ Phổ Planck $B_\lambda$ chia cho giá trị đỉnh của nó theo $\lambda/\la
 :::
 
 ::: misconception mis:bbr-cmb-stars (Bức xạ nền là ánh sáng của các ngôi sao xa)
-Ánh sáng của các ngôi sao là phổ của nhiều vật ở nhiều nhiệt độ, từ $\qty{3000}{K}$ đến $\qty{30000}{K}$, nhìn qua bụi, và nó không phải là một vật đen. Bức xạ nền khớp với một đường Planck ở $\qty{2.725}{K}$ đến 5 phần 100 000 của đỉnh (@sec:bbr-cmb). Nó cũng như nhau theo mọi hướng đến 1 phần $10^5$, sau khi chuyển động của Trái Đất được loại bỏ, trong khi các ngôi sao nằm trong mặt phẳng của Ngân Hà. Lượng cũng không khớp: bức xạ nền có khoảng 411 photon trong mỗi xentimét khối (@eq:bbr-photon-number), nhiều hơn xa toàn bộ ánh sáng sao trong không gian giữa các thiên hà. Một vật đen cần vật chất và ánh sáng ở trạng thái cân bằng, và vũ trụ sơ khai, nóng và đặc, cho sự cân bằng đó.
+Ánh sáng của các ngôi sao là phổ của nhiều vật ở nhiều nhiệt độ, từ $\qty{3000}{K}$ đến $\qty{30000}{K}$, nhìn qua bụi. Nó không phải là phổ của một vật đen. Bức xạ nền khớp với một đường Planck ở $\qty{2.725}{K}$ đến 5 phần 100 000 của đỉnh (@sec:bbr-cmb). Sau khi loại bỏ chuyển động của Trái Đất, nó cũng như nhau theo mọi hướng đến 1 phần $10^5$. Nhưng các ngôi sao nằm trong mặt phẳng Ngân Hà. Lượng cũng không khớp. Bức xạ nền có khoảng 411 photon trong mỗi xentimét khối (@eq:bbr-photon-number), nhiều hơn xa toàn bộ ánh sáng sao trong không gian giữa các thiên hà. Vật đen cần vật chất và ánh sáng ở trạng thái cân bằng, và vũ trụ sơ khai, nóng và đặc, cho sự cân bằng đó.
 :::

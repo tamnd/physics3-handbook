@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/02-light-and-fast-particles/exercises.md
-source_hash: "c55da9a1"
+source_hash: "d378dbd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một cánh buồm gương phẳng có diện tích $A$ nằm trong ánh sáng M
 :::
 
 ::: exercise exr:fst-ikaros (Cánh buồm IKAROS) {level=2 kind=computation}
-Cánh buồm của IKAROS là một hình vuông mỗi cạnh $\qty{14}{m}$ [@tsuda2011]. Coi cánh buồm là một gương hoàn hảo hướng về phía Mặt Trời ở khoảng cách của Trái Đất, $I = \qty{1361}{W/m^2}$, và lấy khối lượng của con tàu là $\qty{300}{kg}$. (a) Tìm lực và gia tốc. (b) Tìm thay đổi của tốc độ trong 30 ngày. (c) Nêu hai lí do vì sao thay đổi thực tế nhỏ hơn.
+Cánh buồm của IKAROS là một hình vuông mỗi cạnh $\qty{14}{m}$ [@tsuda2011]. Coi cánh buồm là một gương hoàn hảo hướng về phía Mặt Trời ở khoảng cách của Trái Đất, $I = \qty{1361}{W/m^2}$. Lấy khối lượng của con tàu là $\qty{300}{kg}$. (a) Tìm lực và gia tốc. (b) Tìm thay đổi của tốc độ trong 30 ngày. (c) Nêu hai lí do vì sao thay đổi thực tế nhỏ hơn.
 :::
 
 ## Giới hạn của tốc độ
@@ -75,7 +75,7 @@ Một proton của Máy va chạm Hadron Lớn có $K = \qty{6.8}{TeV}$ và đi 
 :::
 
 ::: exercise exr:fst-which-range (Newton hay thuyết tương đối?) {level=2 kind=context}
-Với mỗi hạt, tìm $K/(mc^2)$ và nói nó nằm trong miền nào trong ba miền của @sec:fst-units: (a) một electron $\qty{100}{eV}$ trong một kính hiển vi điện tử dùng cho bề mặt; (b) một neutron $\qty{2}{MeV}$ từ sự phân hạch của urani; (c) một proton $\qty{200}{MeV}$ trong một máy điều trị ung thư; (d) một electron $\qty{1}{GeV}$ trong một synchrotron.
+Ba miền năng lượng được nêu ở @sec:fst-units: với mỗi hạt dưới đây, tìm $K/(mc^2)$ và nói hạt nằm trong miền nào. (a) Electron $\qty{100}{eV}$ trong kính hiển vi điện tử dùng cho bề mặt. (b) Neutron $\qty{2}{MeV}$ từ phân hạch urani. (c) Proton $\qty{200}{MeV}$ trong máy điều trị ung thư. (d) Electron $\qty{1}{GeV}$ trong synchrotron.
 :::
 
 ## Thí nghiệm dữ liệu

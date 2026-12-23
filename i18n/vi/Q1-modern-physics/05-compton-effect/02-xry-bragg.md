@@ -1,12 +1,12 @@
 ---
 title: Định luật Bragg
 source: content/Q1-modern-physics/05-compton-effect/02-xry-bragg.md
-source_hash: "1818ab98"
+source_hash: "06b01dbe"
 translator: agent
 reviewed_by: ""
 ---
 
-Làm sao đo được bước sóng cỡ $\qty{70}{pm}$? Với ánh sáng nhìn thấy, ta dùng cách tử có các vạch cách nhau cỡ một micrômét, gần bằng bước sóng. Bước sóng tia X ngắn hơn hàng nghìn lần, và không ai kẻ được các vạch sát nhau đến thế. Nhưng tự nhiên đã làm sẵn những cách tử như vậy. Trong tinh thể, các nguyên tử xếp thành hàng và thành mặt phẳng, cách nhau vài phần mười nanômét. Mục này cho thấy vì sao các mặt phẳng trong tinh thể chỉ phản xạ tia X ở một số góc. Rồi nó cho thấy cha con Bragg đã biến sự phản xạ này thành máy quang phổ tia X như thế nào.
+Các vạch của molypđen ở mục trước có bước sóng cỡ $\qty{70}{pm}$, và không cây thước nào đo được độ dài nhỏ đến thế. Với ánh sáng nhìn thấy, ta dùng cách tử có các vạch cách nhau cỡ một micrômét, gần bằng bước sóng. Bước sóng tia X ngắn hơn hàng nghìn lần, và không ai kẻ được các vạch sát nhau như vậy. Nhưng tự nhiên đã làm sẵn những cách tử ấy. Trong tinh thể, các nguyên tử xếp thành hàng và thành mặt phẳng, cách nhau vài phần mười nanômét. Ta sẽ thấy vì sao các mặt phẳng trong tinh thể chỉ phản xạ tia X ở một số góc. Rồi ta xem cha con Bragg đã biến sự phản xạ này thành máy quang phổ tia X ra sao.
 
 ## Các vết của Laue
 
@@ -20,7 +20,7 @@ Nhưng hình của Laue khó đọc. Tinh thể có nhiều hướng mạng, cò
 
 ## Phản xạ trên các mặt phẳng
 
-Sóng do các nguyên tử tán xạ cho thấy vì sao một mặt phẳng nguyên tử hoạt động được như gương. Hãy coi tinh thể là một chồng mặt phẳng nguyên tử song song, cách nhau một khoảng $d$, @fig:xry-bragg-planes. Một chùm tia X song song có bước sóng $\lambda$ chiếu tới các mặt phẳng dưới góc trượt $\theta$. Đó là góc giữa tia và mặt phẳng. Mỗi nguyên tử tán xạ một phần nhỏ của sóng ra mọi hướng. Giờ hãy nhìn theo hướng phản xạ gương. Theo hướng đó, quãng đường đi vào và đi ra là như nhau với mọi nguyên tử trên mặt phẳng. Nên sóng từ tất cả các nguyên tử này tới nơi cùng pha, và mỗi mặt phẳng đóng vai một gương yếu.
+Bragg coi tinh thể là một chồng mặt phẳng nguyên tử song song, cách nhau một khoảng $d$, @fig:xry-bragg-planes. Chùm tia X song song có bước sóng $\lambda$ chiếu tới các mặt phẳng dưới góc trượt $\theta$, tức góc giữa tia và mặt phẳng. Trước hết hãy xét một mặt phẳng. Mỗi nguyên tử trên đó tán xạ một phần nhỏ của sóng ra mọi hướng. Giờ hãy nhìn theo hướng phản xạ gương. Theo hướng này, quãng đường đi vào và đi ra là như nhau với mọi nguyên tử trên mặt phẳng. Nên sóng từ tất cả các nguyên tử ấy tới nơi cùng pha, và mỗi mặt phẳng đóng vai một gương yếu.
 
 Một gương yếu thì chưa đủ, vì chùm tia gặp hàng nghìn mặt phẳng. Các phản xạ của chúng không đi cùng quãng đường. Tia phản xạ trên mặt phẳng thứ hai đi xa hơn tia phản xạ trên mặt phẳng thứ nhất. Trên @fig:xry-bragg-planes, phần đường đi thêm là hai đoạn ngắn ở hai bên nguyên tử phía dưới. Mỗi đoạn dài $d\sin\theta$, nên hiệu đường đi là $2d\sin\theta$. Sóng từ mọi mặt phẳng cộng lại khi hiệu này bằng một số nguyên lần bước sóng.
 
@@ -36,9 +36,9 @@ $$ {#eq:xry-bragg}
 Chùm phản xạ đi ra với cùng góc trượt ở phía bên kia. Nên nó bị lệch một góc $2\theta$ so với hướng chùm tới. Phản xạ bậc $n$ chỉ tồn tại nếu $n\lambda \leq 2d$.
 :::
 
-Chứng minh chính là phần hình học của @fig:xry-bragg-planes. Các đường đứt là mặt sóng. Quãng đường đi thêm của tia phía dưới gồm hai cạnh của các tam giác vuông có cạnh huyền $d$ và góc $\theta$, nên bằng $2d\sin\theta$. Sóng cộng lại cùng pha khi đường đi chênh nhau một số nguyên lần bước sóng. Số nguyên $n$ nào cũng cho cùng một pha, nên mỗi $n$ cho một phản xạ, gọi là phản xạ bậc $n$. Vì $\sin\theta \leq 1$, các bậc dừng lại ở $n\lambda \leq 2d$. Đây là **định luật Bragg**.
+Chứng minh chính là phần hình học của @fig:xry-bragg-planes. Các đường đứt là mặt sóng. Quãng đường đi thêm của tia phía dưới gồm hai cạnh của hai tam giác vuông. Mỗi tam giác có cạnh huyền $d$ và góc $\theta$, nên quãng đường đi thêm bằng $2d\sin\theta$. Sóng cộng lại cùng pha khi đường đi chênh nhau một số nguyên lần bước sóng. Số nguyên $n$ nào cũng cho cùng một pha, nên mỗi $n$ cho một phản xạ, gọi là phản xạ bậc $n$. Vì $\sin\theta \leq 1$, các bậc dừng lại ở $n\lambda \leq 2d$. Đây là **định luật Bragg**.
 
-Định luật có điều kiện của nó. Các mặt phẳng phải phẳng, song song và cách đều nhau qua rất nhiều lớp, và tinh thể tốt thoả mãn điều này. Chùm tia phải song song. Ở một góc cho trước, mỗi bậc chỉ có một bước sóng thoả định luật, nên với phổ liên tục, ở mỗi góc chỉ những bước sóng ấy được phản xạ. Cẩn thận với góc: $\theta$ đo từ mặt phẳng, chứ không đo từ pháp tuyến như trong quang học, @fig:xry-bragg-angle. Định luật cho biết góc phản xạ nhưng không cho biết phản xạ mạnh hay yếu. Độ mạnh phụ thuộc vào loại nguyên tử trên các mặt phẳng.
+Định luật này có điều kiện. Các mặt phẳng phải phẳng, song song và cách đều nhau qua rất nhiều lớp, và tinh thể tốt thoả mãn điều này. Chùm tia phải song song. Ở một góc cho trước, mỗi bậc chỉ có một bước sóng thoả định luật, nên với phổ liên tục, ở mỗi góc chỉ những bước sóng ấy được phản xạ. Cẩn thận với góc: $\theta$ đo từ mặt phẳng, chứ không đo từ pháp tuyến như trong quang học, @fig:xry-bragg-angle. Định luật cho biết góc phản xạ nhưng không cho biết phản xạ mạnh hay yếu. Độ mạnh phụ thuộc vào loại nguyên tử trên các mặt phẳng.
 
 ::: figure fig:xry-bragg-angle {fig=q1-05-bragg-angle width=0.8}
 Các góc trong phản xạ Bragg. Góc trượt $\theta$ đo từ mặt phẳng, và chùm phản xạ lệch $2\theta$ so với hướng chùm tới. Góc đo từ pháp tuyến, dùng cho gương trong quang học, là $90° - \theta$.
@@ -46,7 +46,7 @@ Các góc trong phản xạ Bragg. Góc trượt $\theta$ đo từ mặt phẳng
 
 Phản xạ sắc nét là nhờ số mặt phẳng rất lớn. Nếu chỉ có hai mặt phẳng, cường độ phản xạ sẽ thay đổi chậm theo góc, như với hai khe. Nhưng trên đường đi của chùm tia, tinh thể có hàng nghìn mặt phẳng. Cũng như cách tử có nhiều vạch (@eq:cri-grating), sóng từ chúng chỉ cộng lại khi điều kiện được thoả gần như chính xác. Chỉ cần đổi góc một chút, sóng từ hai mặt phẳng nằm xa nhau trong chồng đã lệch nhau nửa bước sóng. Chúng triệt tiêu nhau từng cặp. Nên tinh thể chỉ phản xạ ở các góc của @eq:xry-bragg và gần như không phản xạ ở góc nào khác. Gương phản xạ ánh sáng nhìn thấy ở mọi góc. Tinh thể phản xạ một bước sóng tia X chỉ ở vài góc.
 
-Vậy sao tinh thể không phản xạ ánh sáng nhìn thấy theo cách này? Giới hạn $n\lambda \leq 2d$ không cho phép. Với $d = \qty{0.28}{nm}$ và $\lambda = \qty{500}{nm}$, bậc thứ nhất sẽ cần $\sin\theta = 900$. Tinh thể là cách tử đối với tia X, và không là cách tử với bất kì bước sóng nào dài hơn $2d$.
+Vậy sao tinh thể không phản xạ ánh sáng nhìn thấy theo cách này? Giới hạn $n\lambda \leq 2d$ không cho phép. Với $d = \qty{0.28}{nm}$ và $\lambda = \qty{500}{nm}$, bậc thứ nhất sẽ cần $\sin\theta = 900$. Tinh thể là cách tử đối với tia X, nhưng không phải cách tử với bất kì bước sóng nào dài hơn $2d$.
 
 ## Khoảng cách mặt phẳng trong muối mỏ
 
@@ -83,7 +83,7 @@ Máy quang phổ tia X của cha con Bragg (1913), nhìn từ trên xuống, sơ
 Vậy ở mỗi vị trí, buồng cho một con số về cường độ, trong khi kính ảnh của Laue chỉ cho các vết. Cha con Bragg xoay tinh thể từng nấc và đọc dòng điện ở mỗi nấc. Bằng cách đó họ ghi được phổ của ống, tức cường độ theo góc.
 
 ::: experiment xp:xry-bragg1913 (Tia từ bia bạch kim ở ba bậc, 1913)
-Cha con Bragg cho tia từ ống có bia bạch kim phản xạ trên mặt lập phương của tinh thể muối mỏ [@bragg1913]. Dòng điện có ba đỉnh nhọn, họ gọi là A, B và C. Các đỉnh nằm ở vị trí buồng $2\theta = \qty{27.3}{°}$, $\qty{23.1}{°}$ và $\qty{19.9}{°}$. Các tia này đến từ ống hay từ tinh thể? Một tấm chắn bằng nhôm hấp thụ tia của mỗi đỉnh như nhau, dù đặt trước hay sau tinh thể. Và các đỉnh không phụ thuộc loại tinh thể. Vậy các tia đến từ ống. Ở các góc lớn hơn, họ lại gặp các đỉnh ấy. Đỉnh B xuất hiện ở
+Cha con Bragg cho tia từ ống có bia bạch kim phản xạ trên mặt lập phương của tinh thể muối mỏ [@bragg1913]. Dòng điện có ba đỉnh nhọn, họ gọi là A, B và C. Các đỉnh nằm ở vị trí buồng $2\theta = \qty{27.3}{°}$, $\qty{23.1}{°}$ và $\qty{19.9}{°}$. Các tia này có thể đến từ ống, cũng có thể đến từ tinh thể. Một tấm chắn bằng nhôm hấp thụ tia của mỗi đỉnh như nhau, dù đặt trước hay sau tinh thể. Và các đỉnh không phụ thuộc loại tinh thể. Vậy các tia đến từ ống. Ở các góc lớn hơn, họ lại gặp các đỉnh ấy. Đỉnh B xuất hiện ở
 
 | Bậc $n$ | 1 | 2 | 3 |
 | --- | --- | --- | --- |

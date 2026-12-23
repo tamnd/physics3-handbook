@@ -1,0 +1,67 @@
+# T1, chapter 5, fig:htr-lab-curves. The simulated readings of lab:htr-cup-cooling, every fifth minute, from
+# figs/T1/_t1_05_lab.py, and Newton's law of cooling T = 21 + (T0 - 21) exp(-t/tau) (eq:htr-cooling) with a tau and a
+# T0 that the reader sets. rms is the root mean square of the distances between the readings and the curve. With a lid
+# the best fit is tau = 75.7 min and T0 = 74.0 °C; for the open mug no curve comes closer than 0.45 K.
+inputs:
+  - key: mug
+    label:
+      en: "Mug (1 with the lid, 2 open)"
+      vi: "Cốc (1 có nắp, 2 để hở)"
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: tau
+    label:
+      en: "Time constant τ (min)"
+      vi: "Hằng số thời gian τ (min)"
+    min: 30
+    max: 120
+    step: 0.5
+    start: 50
+  - key: T0
+    label:
+      en: "Temperature of the curve at the start (°C)"
+      vi: "Nhiệt độ ban đầu của đường cong (°C)"
+    min: 60
+    max: 80
+    step: 0.5
+    start: 74
+readout:
+  - key: rms
+    label:
+      en: "Typical distance of the readings from the curve"
+      vi: "Khoảng cách điển hình từ các số đọc tới đường cong"
+    unit: "K"
+    digits: 2
+  - key: ha
+    label:
+      en: "hA from this τ, with C = 1270 J/K"
+      vi: "hA tính từ τ này, với C = 1270 J/K"
+    unit: "W/K"
+    digits: 3
+say:
+  above:
+    en: "The curve lies above most of the readings. Make τ shorter, or begin lower."
+    vi: "Đường cong nằm trên phần lớn các số đọc. Hãy giảm τ, hoặc bắt đầu thấp hơn."
+  below:
+    en: "The curve lies below most of the readings. Make τ longer, or begin higher."
+    vi: "Đường cong nằm dưới phần lớn các số đọc. Hãy tăng τ, hoặc bắt đầu cao hơn."
+  good:
+    en: "The curve goes through the readings, and in the graph of the logarithm they lie on a straight line. Newton's law holds for the mug with the lid."
+    vi: "Đường cong đi qua các số đọc, và trên đồ thị lôgarit chúng nằm trên một đường thẳng. Định luật Newton đúng cho cốc có nắp."
+  bends:
+    en: "Closer than this hardly any curve comes. The readings of the open mug cross the line and bend away from it, because evaporation does not follow Newton's law."
+    vi: "Khó có đường cong nào tới gần hơn nữa. Các số đọc của cốc để hở cắt qua đường thẳng rồi cong ra khỏi nó, vì sự bay hơi không theo định luật Newton."
+checks:
+  - in: {}
+    out: {rms: 6.66961452036522, ha: 0.42333333333333334, say: below}
+  - in: {tau: 75.5}
+    out: {rms: 0.05891641237253185, ha: 0.2803532008830022, say: good}
+  - in: {tau: 90}
+    out: {say: above}
+  # the open mug: its best curve starts at 72 °C with 50.5 min and still misses the readings by 0.45 K
+  - in: {mug: 2, tau: 50.5, T0: 72}
+    out: {rms: 0.45286666425310745, say: bends}
+  - in: {mug: 2, tau: 75.5}
+    out: {say: above}

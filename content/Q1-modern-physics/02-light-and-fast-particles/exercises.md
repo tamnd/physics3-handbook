@@ -15,7 +15,7 @@ A flat mirror sail of the area $A$ is in sunlight of the intensity $I$. Its norm
 :::
 
 ::: exercise exr:fst-ikaros (The sail IKAROS) {level=2 kind=computation}
-The sail of IKAROS was a square $\qty{14}{m}$ on a side [@tsuda2011]. Take the sail as a perfect mirror that faces the Sun at the distance of the Earth, $I = \qty{1361}{W/m^2}$, and take the mass of the craft as $\qty{300}{kg}$. (a) Find the force and the acceleration. (b) Find the change of speed in 30 days. (c) Give two reasons why the real change was smaller.
+The sail of IKAROS was a square $\qty{14}{m}$ on a side [@tsuda2011]. Take the sail as a perfect mirror that faces the Sun at the distance of the Earth, $I = \qty{1361}{W/m^2}$. Take the mass of the craft as $\qty{300}{kg}$. (a) Find the force and the acceleration. (b) Find the change of speed in 30 days. (c) Give two reasons why the real change was smaller.
 :::
 
 ## The speed limit
@@ -71,7 +71,7 @@ A proton of the Large Hadron Collider has $K = \qty{6.8}{TeV}$ and goes round th
 :::
 
 ::: exercise exr:fst-which-range (Newton or relativity?) {level=2 kind=context}
-For each particle, find $K/(mc^2)$ and say which of the three ranges of @sec:fst-units it is in: (a) an electron of $\qty{100}{eV}$ in an electron microscope for surfaces; (b) a neutron of $\qty{2}{MeV}$ from the fission of uranium; (c) a proton of $\qty{200}{MeV}$ in a machine for the treatment of cancer; (d) an electron of $\qty{1}{GeV}$ in a synchrotron.
+For each particle below, find $K/(mc^2)$ and say which of the three ranges of @sec:fst-units it is in. (a) An electron of $\qty{100}{eV}$ in an electron microscope for surfaces. (b) A neutron of $\qty{2}{MeV}$ from the fission of uranium. (c) A proton of $\qty{200}{MeV}$ in a machine for the treatment of cancer. (d) An electron of $\qty{1}{GeV}$ in a synchrotron.
 :::
 
 ## The data lab

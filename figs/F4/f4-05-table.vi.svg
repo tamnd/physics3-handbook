@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.46pt" height="186.65pt" viewBox="0 0 347.46 186.65">
 <!-- figure f4-05-table from figs/F4/f4-05-table.py, function table; fig:lpl-table -->
-<metadata id="m3-figure">{"name": "f4-05-table", "source": "figs/F4/f4-05-table.py", "function": "table", "labels": ["fig:lpl-table"], "sha256": "25cc82d1a90f14b37c00145d09ef3084ab817d0c4043fe8b7f1cc147e5577a93", "sidecar": "fd67d1d2ad7700b93b53bdf84965c602b170def6cb94ceb7adc30885c90dbbe1", "alt": "Four panels, each with two small graphs side by side, a function of time on the left and its transform, a function of s, on the right. (a) A flat line at 1, and a curve 1 over s that falls steeply from the top. (b) A curve that decays from 1, and a curve that falls from 1 slowly. (c) A sine wave, and a curve that falls from 1 like a bell. (d) A rising straight line, and a curve 1 over s squared that falls more steeply than in (a)."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-table", "source": "figs/F4/f4-05-table.py", "function": "table", "labels": ["fig:lpl-table"], "sha256": "58ad05f160b444d16a77797599842f27840f0c6721e0c083db5a1b58112968e3", "sidecar": "fd67d1d2ad7700b93b53bdf84965c602b170def6cb94ceb7adc30885c90dbbe1", "alt": "Four panels, each with two small graphs side by side, a function of time on the left and its transform, a function of s, on the right. (a) A flat line at 1, and a curve 1 over s that falls steeply from the top. (b) A curve that decays from 1, and a curve that falls from 1 slowly. (c) A sine wave, and a curve that falls from 1 like a bell. (d) A rising straight line, and a curve 1 over s squared that falls more steeply than in (a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,9 +192,9 @@
 <use xlink:href="#glyph-1-2" x="142.556" y="58.78"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="101.023" y="10.01"/>
-<use xlink:href="#glyph-1-3" x="105.184" y="10.01"/>
-<use xlink:href="#glyph-1-2" x="109.883" y="10.01"/>
+<use xlink:href="#glyph-1-1" x="107.19" y="10.01"/>
+<use xlink:href="#glyph-1-3" x="111.352" y="10.01"/>
+<use xlink:href="#glyph-1-2" x="116.05" y="10.01"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="52.057" y="83.711"/>
@@ -294,17 +294,17 @@
 <use xlink:href="#glyph-1-2" x="340.188" y="58.78"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="288.499" y="10.01"/>
-<use xlink:href="#glyph-1-3" x="292.66" y="10.01"/>
-<use xlink:href="#glyph-1-5" x="297.359" y="10.01"/>
-<use xlink:href="#glyph-1-2" x="300.545" y="10.01"/>
+<use xlink:href="#glyph-1-1" x="294.666" y="10.01"/>
+<use xlink:href="#glyph-1-3" x="298.828" y="10.01"/>
+<use xlink:href="#glyph-1-5" x="303.527" y="10.01"/>
+<use xlink:href="#glyph-1-2" x="306.713" y="10.01"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="305.736" y="10.01"/>
+<use xlink:href="#glyph-1-6" x="311.903" y="10.01"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="313.522" y="10.01"/>
-<use xlink:href="#glyph-1-7" x="317.683" y="10.01"/>
+<use xlink:href="#glyph-1-1" x="319.69" y="10.01"/>
+<use xlink:href="#glyph-1-7" x="323.851" y="10.01"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="254.536" y="83.711"/>
@@ -405,20 +405,20 @@
 <use xlink:href="#glyph-1-2" x="142.556" y="154.243"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="89.231" y="105.473"/>
-<use xlink:href="#glyph-1-3" x="93.393" y="105.473"/>
-<use xlink:href="#glyph-1-5" x="98.091" y="105.473"/>
-<use xlink:href="#glyph-1-2" x="101.277" y="105.473"/>
+<use xlink:href="#glyph-1-1" x="95.399" y="105.473"/>
+<use xlink:href="#glyph-1-3" x="99.56" y="105.473"/>
+<use xlink:href="#glyph-1-5" x="104.259" y="105.473"/>
+<use xlink:href="#glyph-1-2" x="107.445" y="105.473"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-2" x="104.481" y="102.116"/>
+<use xlink:href="#glyph-3-2" x="110.649" y="102.116"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="109.742" y="105.473"/>
+<use xlink:href="#glyph-1-6" x="115.909" y="105.473"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="117.528" y="105.473"/>
-<use xlink:href="#glyph-1-7" x="121.689" y="105.473"/>
+<use xlink:href="#glyph-1-1" x="123.696" y="105.473"/>
+<use xlink:href="#glyph-1-7" x="127.857" y="105.473"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="55.534" y="179.174"/>
@@ -512,12 +512,12 @@
 <use xlink:href="#glyph-1-2" x="340.188" y="154.243"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="297.019" y="105.473"/>
-<use xlink:href="#glyph-1-3" x="301.18" y="105.473"/>
-<use xlink:href="#glyph-1-2" x="305.879" y="105.473"/>
+<use xlink:href="#glyph-1-1" x="303.186" y="105.473"/>
+<use xlink:href="#glyph-1-3" x="307.348" y="105.473"/>
+<use xlink:href="#glyph-1-2" x="312.046" y="105.473"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-2" x="309.083" y="102.116"/>
+<use xlink:href="#glyph-3-2" x="315.25" y="102.116"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="251.793" y="179.174"/>

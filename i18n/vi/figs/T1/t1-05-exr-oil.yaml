@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-05-exr-oil.py in Vietnamese.
+'Simulated readings of three mugs that start at 70 degrees Celsius, against the time from 0 to 60 minutes. The open mug falls fastest and passes 50 degrees after 25 minutes. The mug with the lid passes 50 degrees after 40 minutes. The dots of the mug with the oil lie almost on those of the lid and pass 50 degrees after 39 minutes.': 'Số đọc mô phỏng của ba cốc bắt đầu ở 70 độ Celsius, theo thời gian từ 0 đến 60 phút. Cốc để hở giảm nhanh nhất và đi qua 50 độ sau 25 phút. Cốc có nắp đi qua 50 độ sau 40 phút. Các chấm của cốc có dầu gần như nằm trên các chấm của cốc có nắp và đi qua 50 độ sau 39 phút.'
+'open': 'để hở'
+'with a film of oil': 'có màng dầu'
+'with the lid': 'có nắp'

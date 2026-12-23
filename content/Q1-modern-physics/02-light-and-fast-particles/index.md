@@ -10,13 +10,13 @@ In 1964 William Bertozzi sent electrons down an empty tube $\qty{8.4}{m}$ long a
 
 The question of this chapter comes from that measurement. An electron of $\qty{15}{MeV}$ moves only about 0.05 percent slower than light. Where does the energy go, if not into speed?
 
-The answer is that the energy and the momentum of a fast body are not $\frac{1}{2}mv^2$ and $mv$. They grow without limit as the speed nears $c$, and the speed never reaches $c$. The same formulas give light, which has no mass, an energy and a momentum with $E = pc$. The rest of this volume uses these formulas in each chapter: for the photons of Chapter 4, for the X-rays and the Compton scattering of Chapter 5, and for the energy of nuclei in Chapter 6.
+The answer is that the energy and the momentum of a fast body are not $\frac{1}{2}mv^2$ and $mv$. They grow without limit as the speed nears $c$, and the speed never reaches $c$. The same formulas give light, which has no mass, an energy and a momentum with $E = pc$. The rest of this volume uses these formulas in each chapter. Chapter 4 uses them for photons, Chapter 5 for the X-rays and the Compton scattering, and Chapter 6 for the energy of nuclei.
 
 The chapter starts with light, which carries momentum, and with the first measurements of its push (@sec:fst-momentum-of-light). Bertozzi's experiment shows that the speed of an electron has a limit (@sec:fst-speed-limit). The momentum and the energy of relativity explain the data, and Einstein's box shows that energy has mass (@sec:fst-momentum-energy). One relation joins energy, momentum and mass, and with zero mass it gives the momentum of light again (@sec:fst-energy-momentum). The units of particle physics, the electronvolt and its relatives, make the numbers easy (@sec:fst-units). In the data lab you fit Bertozzi's five runs (@sec:fst-bertozzi-lab). The chapter ends with six common wrong ideas about fast particles and light (@sec:fst-misconceptions).
 
 ## Goals
 
-- Show from E1 that a pulse of light with the energy $E$ carries the momentum $E/c$, and compute the force of light on a black surface and on a mirror.
+- Show from E1 that a pulse of light with the energy $E$ carries the momentum $E/c$. Compute the force of light on a black surface and on a mirror.
 - Read Bertozzi's data and show that $K = \frac{1}{2}mv^2$ fails as $v$ nears $c$.
 - Use $p = \gamma mv$, $E = \gamma mc^2$ and $K = (\gamma - 1)mc^2$, with their conditions, and say what Volume R1 adds.
 - Use $E^2 = (pc)^2 + (mc^2)^2$ to go from energy to momentum and back, and $E = pc$ for light.
@@ -31,6 +31,6 @@ You need from M1 Mechanics the momentum, the kinetic energy and the work-energy 
 Before you read on, write down your answers. You check them in the chapter.
 
 1. A mirror of $\qty{1}{m^2}$ faces the Sun. Is the push of the sunlight on it about the weight of a car, of an apple, or of a grain of sand?
-2. An electron has the kinetic energy $\qty{1}{MeV}$. The formula $K = \frac{1}{2}mv^2$ gives a speed. Is it less than $c$, about $c$, or more than $c$?
-3. A force pushes an electron for a long time, always in the direction of its motion. Does the speed grow without limit?
-4. Light has no mass. Can it push a body?
+2. An electron has the kinetic energy $\qty{1}{MeV}$. The formula $K = \frac{1}{2}mv^2$ gives a speed. Say whether it is less than $c$, about $c$, or more than $c$.
+3. A force pushes an electron for a long time, always in the direction of its motion. Say whether the speed grows without limit.
+4. Light has no mass. Say whether it can push a body.

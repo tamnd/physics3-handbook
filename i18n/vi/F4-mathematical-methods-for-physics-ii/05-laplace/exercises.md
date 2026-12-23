@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/exercises.md
-source_hash: "276b8c98"
+source_hash: "fcf6e45f"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,66 @@ Dao động tử không ma sát, $x'' + x = \cos\omega t$, bắt đầu từ tr�
 
 ::: figure fig:lpl-exr-resonance {fig=f4-05-exr-resonance width=1}
 Dao động tử không ma sát được kích thích từ trạng thái nghỉ. Tại $\omega = 1$ (màu nhấn), đáp ứng $\tfrac{1}{2}t\sin t$ tăng dần trong đường bao $\pm t/2$ (nét đứt). Tại $\omega = 1{,}2$ (nét liền), nó tạo phách và không bao giờ vượt $2/0{,}44 = 4{,}55$.
+:::
+
+## Độ trễ và tích chập
+
+::: exercise exr:lpl-delay-practice {level=1 kind=computation}
+Với $t$ tính bằng giây, tìm biến đổi của (a) $3\,\Theta(t - 2)$ và (b) $(t - 1)\,\Theta(t - 1)$. (c) Tìm tín hiệu có biến đổi $e^{-3s}/(s + 1)$. (d) Viết biến đổi của xung \qty{2}{V} từ $t = \qty{1}{s}$ tới $t = \qty{4}{s}$.
+:::
+
+::: exercise exr:lpl-convolution-check {level=2 kind=derivation}
+(a) Tính $e^{-t} * e^{-2t}$ từ tích phân ở @sec:lpl-shifts, rồi kiểm tra kết quả bằng @eq:lpl-convolution. (b) Theo cả hai cách ấy, chứng tỏ $\Theta * e^{-at} = (1 - e^{-at})/a$ khi $t > 0$.
+:::
+
+::: exercise exr:lpl-ramp {level=2 kind=computation}
+Mạch RC của @ex:lpl-rc-pulse, với $\tau = \qty{1.0}{ms}$ và tụ rỗng lúc đầu, được kích bằng hàm dốc $x = kt$ với $k = \qty{1}{V/ms}$. (a) Tìm $v_C(t)$. (b) Tìm $v_C$ tại \qty{5}{ms}, và điện áp trên tụ chậm sau đầu vào bao nhiêu. @fig:lpl-exr-ramp vẽ cả hai.
+:::
+
+::: figure fig:lpl-exr-ramp {fig=f4-05-exr-ramp width=1}
+Hàm dốc \qty{1}{V/ms} (màu mực) đặt vào mạch RC với $\tau = \qty{1.0}{ms}$. Điện áp trên tụ (màu nhấn) xuất phát nằm ngang rồi bám theo, thấp hơn \qty{1}{V}, tức trễ $\tau$ theo thời gian (nét đứt).
+:::
+
+::: exercise exr:lpl-two-pulses {level=2 kind=computation}
+Mạch RC của @ex:lpl-rc-pulse nhận hai xung \qty{5.0}{V}, mỗi xung dài \qty{1.0}{ms}. Chúng bắt đầu tại \qty{1.0}{ms} và \qty{3.0}{ms}. (a) Viết $V_C(s)$. (b) Tìm $v_C$ khi xung thứ hai kết thúc, và so sánh với đỉnh của xung đơn. @fig:lpl-exr-two-pulses vẽ đáp ứng.
+:::
+
+::: figure fig:lpl-exr-two-pulses {fig=f4-05-exr-two-pulses width=1}
+Hai xung \qty{5.0}{V} đặt vào mạch RC với $\tau = \qty{1.0}{ms}$. Đầu vào vẽ bằng màu mực, điện áp trên tụ bằng màu nhấn. Đỉnh thứ hai, \qty{3.59}{V}, cao hơn đỉnh thứ nhất, \qty{3.16}{V} (nét đứt), vì tụ vẫn giữ \qty{0.43}{V} từ xung thứ nhất.
+:::
+
+## Mạch điện trong mặt phẳng s
+
+::: exercise exr:lpl-rl-divider {level=1 kind=computation}
+Điện trở \qty{100}{\Omega} và cuộn cảm \qty{10}{mH} mắc nối tiếp được kích bằng điện áp $x$. (a) Tìm hàm truyền tới điện áp trên điện trở, và cực của hàm ấy. (b) Tìm điện áp ấy sau bậc thang \qty{2.0}{V}. (c) Tìm hàm truyền tới điện áp trên cuộn cảm. Điện áp này dừng ở đâu, và vì sao?
+:::
+
+::: exercise exr:lpl-charged-start {level=2 kind=computation}
+Mạch ở phần mở đầu không có nguồn: một sợi dây thay chỗ nguồn. Tụ bắt đầu ở $v_0 = \qty{5.0}{V}$ và chưa có dòng, rồi khóa đóng tại $t = 0$. (a) Dùng nguồn $v_0/s$ của @sec:lpl-circuits để tìm $V_C(s)$. (b) Tìm $v_C(t)$. (c) Khi nào $v_C$ chạm không lần đầu, và giá trị thấp nhất là bao nhiêu? (d) Chứng tỏ $v_C$ bằng \qty{5}{V} trừ đáp ứng bậc thang của @ex:lpl-rlc-step. @fig:lpl-exr-charged vẽ $v_C$.
+:::
+
+::: figure fig:lpl-exr-charged {fig=f4-05-exr-charged width=1}
+Tụ đã nạp dao động tắt dần qua mạch ở phần mở đầu. Điện áp trên tụ (màu nhấn) bắt đầu ở \qty{5.0}{V}, qua không tại \qty{0.631}{ms} và xuống \qty{-1.75}{V} tại \qty{1.047}{ms}. Điện tích trên hai bản đã đổi dấu. Đường bao $\pm 5\sqrt{10/9}\,e^{-\alpha t}$ (nét đứt) chặn dao động.
+:::
+
+::: exercise exr:lpl-overshoot-design {level=3 kind=derivation}
+Người thiết kế muốn bậc thang của mạch RLC nối tiếp chỉ vượt \qty{10}{\%}. (a) Chứng tỏ độ vượt của đỉnh đầu tiên bằng $e^{-\pi\alpha/\omega_\mathrm{d}}$ lần bậc thang. (b) Viết tỉ lệ này theo $Q = \omega_0/2\alpha$. (c) Với $L = \qty{100}{mH}$ và $C = \qty{1.0}{\mu F}$, tìm $R$ cho độ vượt \qty{10}{\%}, và thời điểm của đỉnh. @fig:lpl-exr-overshoot vẽ độ vượt theo $R$.
+:::
+
+::: figure fig:lpl-exr-overshoot {fig=f4-05-exr-overshoot width=1}
+Độ vượt của bậc thang theo $R$, với $L = \qty{100}{mH}$ và $C = \qty{1.0}{\mu F}$. Độ vượt giảm từ \qty{100}{\%} tại $R = 0$ về không tại $R_\mathrm{c} = \qty{632}{\Omega}$. Các chấm đánh dấu \qty{35.1}{\%} tại \qty{200}{\Omega} và \qty{10}{\%} tại \qty{374}{\Omega}.
+:::
+
+## Bài thực hành
+
+::: exercise exr:lpl-lab-poles {level=2 kind=computation}
+Dùng kết quả của @sec:lpl-rlc-lab. (a) Từ $T_\mathrm{d} = \qty{2.0941}{ms}$ và $\Lambda = 2{,}0943$, tìm $\alpha$, $\omega_\mathrm{d}$, các cực và $Q$. (b) Người đọc khác, với cùng cuộn cảm \qty{100}{mH}, đo được $T_\mathrm{d} = \qty{2.12}{ms}$ và $\Lambda = 2{,}6$. Tìm điện trở tổng và điện dung của mạch ấy.
+:::
+
+::: exercise exr:lpl-lab-sampling {level=3 kind=computation}
+Bài thực hành lấy mẫu sau mỗi $\Delta = \qty{110}{\mu s}$, nên mẫu cao nhất có thể lệch khỏi đỉnh đầu tới $\Delta/2$. (a) Chứng tỏ rằng gần đỉnh tại $t_\mathrm{p} = \pi/\omega_\mathrm{d}$, độ vượt bằng $A_1\bigl[1 - \tfrac{1}{2}\omega_0^2(t - t_\mathrm{p})^2\bigr]$ tới bậc hai. (b) Mẫu cao nhất có thể đọc thấp tới đâu, tính theo phần của $A_1$? (c) Khoảng $\Delta$ nào giữ sai số này dưới \qty{0.1}{\%} mà không cần parabol? @fig:lpl-exr-sampling cho thấy các mẫu gần đỉnh.
+:::
+
+::: figure fig:lpl-exr-sampling {fig=f4-05-exr-sampling width=1}
+Đỉnh đầu tiên của dao động trong bài thực hành, lấy từ mô hình, với các mẫu sau mỗi \qty{110}{\mu s} (chấm). Mẫu cao nhất, tại \qty{1.10}{ms}, đọc \qty{6.731}{V}. Parabol qua mẫu ấy và hai mẫu kề (nét đứt) có đỉnh tại \qty{6.7515}{V}, gần đỉnh thật \qty{6.7546}{V} tại \qty{1.047}{ms}.
 :::

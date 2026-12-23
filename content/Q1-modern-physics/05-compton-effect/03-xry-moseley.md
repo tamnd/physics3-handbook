@@ -2,7 +2,7 @@
 title: "Moseley's law"
 ---
 
-What makes iron different from copper? In 1913 the periodic table put the elements in order, but nobody knew what that order counted. Barkla knew that each element has its own K and L rays. The Braggs had a spectrometer to measure their wavelengths. In 1913 and 1914 Henry Moseley put the two together, and he measured the K and L lines of 39 elements. The frequencies followed a simple rule. It gave each element a whole number, and that number turned out to be the charge of its nucleus. This section fits Moseley's data and compares them with the values of today. Then it reads the gaps in his list.
+In 1913 the periodic table put iron before copper, but nobody knew what the place of an element counted. Barkla knew that each element has its own K and L rays, and the Braggs had a spectrometer to measure their wavelengths. In 1913 and 1914 Henry Moseley put the two together, and he measured the K and L lines of 39 elements. The frequencies followed a simple rule. It gave each element a whole number, and that number turned out to be the charge of its nucleus. We fit Moseley's data and compare them with the values of today. Then we read the gaps in his list.
 
 ## Moseley's method
 

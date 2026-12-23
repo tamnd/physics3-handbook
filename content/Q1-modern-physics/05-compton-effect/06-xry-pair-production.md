@@ -2,7 +2,7 @@
 title: "Pair production and annihilation"
 ---
 
-Can light turn into matter? A photon of $\qty{1.022}{MeV}$ carries the rest energy of two electrons, so energy does not forbid it. But charge must be conserved too, so the photon can only make an electron together with a particle of the opposite charge. This section tells how that particle was found in 1932 and why the photon needs a nucleus nearby. Then it turns to the reverse process, which hospitals use today.
+A photon of $\qty{1.022}{MeV}$ carries the rest energy of two electrons, so energy does not forbid light to turn into matter. But charge must be conserved too, so the photon can only make an electron together with a particle of the opposite charge. We tell how that particle was found in 1932 and why the photon needs a nucleus nearby. Then we turn to the reverse process, which hospitals use today.
 
 ## Anderson's positron
 
@@ -30,7 +30,7 @@ This is Anderson's figure of about $\qty{0.3}{MeV}$, and such a slow proton stop
 
 ## Light into matter
 
-The change of a photon into an electron and a positron is **pair production**. A gamma ray leaves no track in a cloud chamber, so the pair appears as two tracks that start from one point and bend apart.
+A gamma ray leaves no track in a cloud chamber. So when it turns into an electron and a positron, you see two tracks that start from one point and bend apart. This change of a photon into a pair is **pair production**.
 
 A photon cannot do this by itself in empty space. Its energy and momentum obey $E = pc$, and the pair must carry the same momentum $p$. By @eq:fst-energy-momentum, two bodies of the total mass $2m_\mathrm{e}$ and the momentum $p$ have at least the energy $\sqrt{(pc)^2 + (2m_\mathrm{e}c^2)^2}$, more than $pc$. So energy and momentum cannot both be conserved. A nucleus near the path takes up the difference of momentum, @fig:xry-pair.
 
@@ -71,7 +71,7 @@ A scanner for positron emission tomography, PET, uses this back-to-back pair. A 
 A PET scanner seen along the axis of the ring. The two photons of an annihilation reach opposite detectors; the dashed line between them is the line of response. The difference of their arrival times places the point at the distance $\Delta x$ from the middle of the line.
 :::
 
-A modern scanner also times the two photons. If the point is $\Delta x$ from the middle of the line, one photon travels $2\Delta x$ further than the other, so it arrives later by $\Delta t = 2\Delta x/c$. Then
+A modern scanner also times the two photons. If the point is $\Delta x$ from the middle of the line, one photon travels $2\Delta x$ further than the other. So it arrives later by $\Delta t = 2\Delta x/c$. Then
 $$
 \Delta x = \frac{c\,\Delta t}{2}.
 $$ {#eq:xry-pet}
