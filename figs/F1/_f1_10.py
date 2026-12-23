@@ -268,3 +268,96 @@ def spread_profile(x: float, t: float) -> float:
     """A made-up profile whose width grows as t^(1/3) and whose height falls as t^(-1/3)."""
     s = t ** (1 / 3)
     return math.exp(-(x / s) ** 2) / s
+
+# ------------------------------------------------------------------------------------------ rising liquids
+GS_W = 0.072                                       # N/m, the surface tension of water at 20 C
+MU_W = 1.0e-3                                      # Pa s, the viscosity of water at 20 C
+W_W = 998.0 * 9.81                                 # N/m^3, the weight per unit volume of water
+TUBES = (0.25e-3, 0.5e-3)                          # m, the inner radii of the two glass tubes
+
+
+def washburn_k(r: float, gs: float = GS_W, mu: float = MU_W) -> float:
+    """The coefficient of h^2 = k t in the law of Lucas and Washburn, gs r cos(theta) / (2 mu), with theta = 0."""
+    return gs * r / (2 * mu)
+
+
+def jurin(r: float) -> float:
+    return 2 * GS_W / (W_W * r)
+
+
+def tau_jurin(r: float) -> float:
+    return 8 * MU_W * jurin(r) / (W_W * r * r)
+
+
+def rise_time(x: float) -> float:
+    """t / tau_J for the height x = h / h_J, from the flow with the weight of the column."""
+    return -x - math.log1p(-x)
+
+
+def rise_height(t: float, hj: float, tau: float) -> float:
+    """The height at the time t, by bisection of rise_time."""
+    lo, hi = 0.0, 1.0
+    for _ in range(80):
+        mid = (lo + hi) / 2
+        if rise_time(mid) * tau < t:
+            lo = mid
+        else:
+            hi = mid
+    return hj * lo
+
+
+K_TUBE = washburn_k(TUBES[0])
+T_1CM = 0.01 ** 2 / K_TUBE
+H_1S = rise_height(1.0, jurin(TUBES[0]), tau_jurin(TUBES[0]))
+assert abs(K_TUBE - 9.0e-3) < 1e-9 and abs(T_1CM - 0.0111) < 5e-5
+assert abs(jurin(TUBES[0]) - 0.0588) < 5e-4 and abs(jurin(TUBES[1]) - 0.0294) < 5e-4
+assert abs(tau_jurin(TUBES[0]) - 0.77) < 5e-3 and abs(tau_jurin(TUBES[1]) - 0.096) < 5e-4
+assert abs(H_1S - 0.0522) < 5e-4 and abs(math.sqrt(K_TUBE * 1.0) - 0.0949) < 5e-4
+
+PAPER_HJ = 0.12                                    # m, made-up values that look like a paper towel
+PAPER_TAU = 1150.0                                 # s
+PAPER_K = 2 * PAPER_HJ ** 2 / PAPER_TAU            # m^2/s, h^2 = PAPER_K t for small heights
+assert abs(rise_time(0.1) * PAPER_TAU - 6.2) < 0.05 and abs(rise_time(0.25) * PAPER_TAU - 43.3) < 0.1
+assert abs(math.sqrt(PAPER_K * rise_time(0.5) * PAPER_TAU) / 0.06 - 1.24) < 5e-3
+assert abs(math.sqrt(PAPER_K * rise_time(0.75) * PAPER_TAU) / 0.09 - 1.50) < 5e-3
+
+# ------------------------------------------------------------------------------------------ the spreading drop
+DROP_V = 1.0e-9                                    # m^3, one cubic millimetre of silicone oil
+DROP_GM = 0.2                                      # m/s, gs / mu of the oil
+DROP_C = 90.0                                      # the number of the law of the edge
+
+
+def drop_radius(t: float, v: float = DROP_V) -> float:
+    """R^10 = 10 (gs/mu) (4V/pi)^3 t / C, from R^9 dR/dt = (gs/(C mu)) (4V/pi)^3."""
+    return (10 * DROP_GM * (4 * v / math.pi) ** 3 * t / DROP_C) ** 0.1
+
+
+def drop_angle(t: float) -> float:
+    """The angle at the edge, in degrees, of a thin cap: 4V / (pi R^3)."""
+    return math.degrees(4 * DROP_V / (math.pi * drop_radius(t) ** 3))
+
+
+assert abs(drop_radius(100) - 2.32e-3) < 5e-6 and abs(drop_radius(1000) - 2.93e-3) < 5e-6
+assert abs(drop_angle(100) - 5.8) < 0.05 and abs(drop_angle(1000) - 2.9) < 0.05
+
+# ------------------------------------------------------------------------------------------ the end of the blast
+C_SOUND = 343.0                                    # m/s, air at 20 C
+E_J = E_KT * KT
+R0_BLAST = (E_J / P_AIR) ** (1 / 3)
+T_CS = (0.4 * XI0 * (E_J / RHO0) ** 0.2 / C_SOUND) ** (5 / 3)        # U = (2/5) R / t falls to c_s
+R_CS = law_radius(T_CS, E_KT)
+R_START = (5.0e3 / (RHO0 * 4 / 3 * math.pi)) ** (1 / 3)  # m, the air in this ball has 5 t
+assert abs(E_J - 6.9e13) < 0.05e13 and abs(R0_BLAST - 886) < 1 and abs(T_CS - 0.53) < 5e-3 and abs(R_CS - 452) < 1
+assert abs(law_radius(1e-3, E_KT) - 37) < 0.5 and abs(front_pressure(1e-3) / P_AIR - 2170) < 10
+assert abs(law_radius(0.025, E_KT) - 134) < 0.5 and abs(front_pressure(0.025) / P_AIR - 46) < 0.5
+
+# ------------------------------------------------------------------------------------------ the lab, simulated
+LAB = [(2, 0.6), (4, 0.9), (8, 1.3), (15, 1.8), (30, 2.6), (60, 3.3), (120, 4.7), (240, 6.1), (480, 7.8),
+       (900, 9.5), (1800, 11.0), (3600, 12.0)]   # s, cm: rise_height with PAPER_HJ, PAPER_TAU, and a scatter of 1 mm
+LAB_EARLY = LAB[:7]
+LAB_N, LAB_UN, LAB_K, _ = fit([lg(t) for t, _ in LAB_EARLY], [lg(h) for _, h in LAB_EARLY])
+LAB_NA, LAB_UNA, LAB_KA, _ = fit([lg(t) for t, _ in LAB], [lg(h) for _, h in LAB])
+assert abs(LAB_N - 0.498) < 5e-4 and abs(LAB_UN - 0.014) < 5e-4 and abs(10 ** LAB_K - 0.45) < 5e-3
+assert abs(10 ** (2 * LAB_K) - 0.20) < 5e-3 and abs(LAB_NA - 0.41) < 5e-3 and abs(LAB_UNA - 0.02) < 5e-3
+for _t, _h in LAB:
+    assert abs(rise_height(_t, PAPER_HJ * 100, PAPER_TAU) - _h) < 0.25
