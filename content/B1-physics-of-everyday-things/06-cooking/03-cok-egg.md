@@ -34,8 +34,8 @@ The temperature at the centre of the model egg of $\qty{60}{g}$ in boiling water
 
 Egg proteins set at different temperatures. A yolk becomes thick near $\qty{63}{°C}$ to $\qty{65}{°C}$, and it is firm and crumbly when it has reached about $\qty{85}{°C}$ [@vega2011]. We use two rules for the model. An egg is *soft-boiled* when the edge of its yolk, at $r = 0.70\,R$, reaches $\qty{63}{°C}$. The white is then set and the yolk inside is still liquid. An egg is *hard-boiled* when its centre reaches $\qty{85}{°C}$. @fig:cok-egg-profile shows the temperature across the egg at the two moments.
 
-::: figure fig:cok-egg-profile {fig=b1-06-egg-profile width=0.85}
-The temperature across the model egg of $\qty{60}{g}$ in boiling water, from $\qty{4}{°C}$, against the distance from the centre, from @eq:cok-sphere-series. The upper curve is at the hard-boiled time, $\qty{16.9}{min}$, and the lower curve at the soft-boiled time, $\qty{4.8}{min}$. The dashed line marks the edge of the yolk, and the dotted lines $\qty{63}{°C}$ and $\qty{85}{°C}$.
+::: figure fig:cok-egg-profile {fig=b1-06-egg-profile width=0.85 interactive=cok-egg}
+The temperature across the model egg of $\qty{60}{g}$ in boiling water, from $\qty{4}{°C}$, against the distance from the centre, from @eq:cok-sphere-series. The upper curve is at the hard-boiled time, $\qty{16.9}{min}$, and the lower curve at the soft-boiled time, $\qty{4.8}{min}$. The dashed line marks the edge of the yolk, and the dotted lines $\qty{63}{°C}$ and $\qty{85}{°C}$. In the moving figure, sliders set the mass of the egg, its start temperature and the water temperature. The two times come from the full series, and the egg in section shows where it is above $\qty{63}{°C}$ and above $\qty{85}{°C}$ at each.
 :::
 
 ::: example ex:cok-egg-60 (A 60 gram egg)

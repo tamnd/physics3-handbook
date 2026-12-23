@@ -1,7 +1,7 @@
 title: Music
-budget: 40
+budget: 42
 concepts: []
-figures: [b1-09-opening, b1-09-wave, b1-09-sound-speed, b1-09-ranges, b1-09-pulse, b1-09-modes, b1-09-harmonics, b1-09-guitar-strings, b1-09-stiff, b1-09-pipes, b1-09-end-correction, b1-09-bottle, b1-09-exr-frets, b1-09-exr-pulse-frame, b1-09-exr-resonance-tube]
+figures: [b1-09-opening, b1-09-wave, b1-09-sound-speed, b1-09-ranges, b1-09-pulse, b1-09-modes, b1-09-harmonics, b1-09-guitar-strings, b1-09-stiff, b1-09-pipes, b1-09-end-correction, b1-09-bottle, b1-09-spectra, b1-09-pluck, b1-09-decay, b1-09-intervals, b1-09-beats, b1-09-fifths, b1-09-lab-setup, b1-09-lab-fit, b1-09-exr-frets, b1-09-exr-pulse-frame, b1-09-exr-resonance-tube, b1-09-exr-phone]
 sims: []
-data: [speed-of-sound-air]
-sources: [cramer1993, fletcher1998, levine1948, rayleigh1877, rayleigh1878, helmholtz1885, mersenne1636, urone2022, ling2016]
+data: [speed-of-sound-air, instrument-notes]
+sources: [cramer1993, fletcher1998, levine1948, rayleigh1877, rayleigh1878, helmholtz1885, mersenne1636, urone2022, ling2016, fritts2026, iso1975]

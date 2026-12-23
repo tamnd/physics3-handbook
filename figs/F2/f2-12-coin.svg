@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.72pt" height="92.1pt" viewBox="0 0 371.72 92.1">
 <!-- figure f2-12-coin from figs/F2/f2-12-coin.py, function coin; fig:sys-coin -->
-<metadata id="m3-figure">{"name": "f2-12-coin", "source": "figs/F2/f2-12-coin.py", "function": "coin", "labels": ["fig:sys-coin"], "sha256": "619885d75c4deb2ee2d0e26f13af41c4c09a2940f5f36507ff23880b84db9a52", "alt": "A number line of the density in g/cm^3 from 7.0 to 9.2. A dot with a short bar at 7.256, labelled cylinder. A second dot with a short bar at 8.912, labelled water. A dashed vertical line at 8.9, labelled alloy, passes through the bar of the second dot."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-coin", "source": "figs/F2/f2-12-coin.py", "function": "coin", "labels": ["fig:sys-coin"], "sha256": "3780ddd60184450999d78aede295aefc3f1b48803dff3579794b32a86321928d", "alt": "A number line of the density in g/cm^3 from 7.0 to 9.2. A dot with a short bar at 7.256, labelled cylinder. A second dot with a short bar at 8.912, labelled water. A dashed vertical line at 8.9, labelled alloy, passes through the bar of the second dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-09-pluck.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'nut': 'lược đàn'
+'bridge': 'ngựa đàn'
+'(a)~a pluck at the middle': '(a)~gảy ở giữa dây'
+'(b)~a pluck near the bridge': '(b)~gảy gần ngựa đàn'
+? 'Two panels. Each shows a string between a nut on the left and a bridge on the right, pulled aside to a point and drawn as two straight pieces, and under it a bar chart of the levels of the harmonics 1 to 12 in decibels, from minus 50 to 0. Panel a: the string is pulled at the middle into a symmetric triangle; the bars stand only at the odd harmonics and fall fast, to about minus 42 dB at harmonic 11. Panel b: the string is pulled near the bridge; every harmonic but the tenth has a bar, and the bars fall slowly, with harmonic 2 at about minus 6 dB.'
+: 'Hai khung. Mỗi khung cho thấy một dây giữa lược đàn ở bên trái và ngựa đàn ở bên phải, bị kéo lệch ở một điểm và vẽ thành hai đoạn thẳng, và bên dưới là một biểu đồ cột của mức các hoạ âm 1 tới 12 tính bằng đêxiben, từ âm 50 tới 0. Khung a: dây bị kéo ở giữa thành một tam giác cân; các cột chỉ có ở các hoạ âm bậc lẻ và giảm nhanh, tới khoảng âm 42 dB ở hoạ âm 11. Khung b: dây bị kéo gần ngựa đàn; mọi hoạ âm trừ hoạ âm thứ mười đều có cột, và các cột giảm chậm, với hoạ âm 2 ở khoảng âm 6 dB.'

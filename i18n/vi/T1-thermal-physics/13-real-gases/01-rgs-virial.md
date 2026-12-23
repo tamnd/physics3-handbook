@@ -55,7 +55,7 @@ Một mol khí loãng chiếm thể tích lí tưởng cộng thêm $B$. Phần 
 
 ## $B$ nói gì về các phân tử
 
-@fig:rgs-virial vẽ hệ số virial thứ hai của năm chất khí. Cả năm đường có cùng một dạng. Khi lạnh, $B$ âm và có độ lớn lớn. Khi khí ấm lên, $B$ tăng, đi qua số không, rồi giữ gần một giá trị dương nhỏ.
+@fig:rgs-virial vẽ hệ số virial thứ hai của năm chất khí. Cả năm đường có cùng một dạng. Khi lạnh, $B$ âm và rất khác không. Khi khí ấm lên, $B$ tăng, đi qua số không, rồi giữ gần một giá trị dương nhỏ.
 
 ::: figure fig:rgs-virial {fig=t1-13-virial width=0.9}
 Hệ số virial thứ hai của năm chất khí theo nhiệt độ, tính từ mật độ đo được [@lemmon2026]. Các chấm đánh dấu nhiệt độ Boyle, nơi $B = 0$. Chấm của cacbon điôxit nằm ngoài đồ thị, ở trên \qty{700}{K}.

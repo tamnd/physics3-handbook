@@ -1,7 +1,7 @@
 ---
 title: Bề mặt và bên trong
 source: content/B1-physics-of-everyday-things/06-cooking/04-cok-surface.md
-source_hash: "11e033b0"
+source_hash: "1590b734"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,8 +46,8 @@ Khi $\mathrm{Bi}$ nhỏ hơn khoảng 0,1, bề mặt cản dòng nhiệt nhiề
 $$ \tau = \frac{mc}{hA} , $$ {#eq:cok-lumped-tau}
 và với hình cầu, vì $m/A = \rho R/3$, ta có $\tau = \rho c R/(3h)$. @fig:cok-biot cho nhiệt độ ở tâm và ở bề mặt khi số Biot nhỏ và khi số Biot lớn.
 
-::: figure fig:cok-biot {fig=b1-06-biot width=1}
-Nhiệt độ ở tâm (nét liền) và ở bề mặt (nét đứt) của một hình cầu được thả vào chất lưu, theo $Dt/R^2$. Các đường cong tính từ chuỗi cho hình cầu với thông lượng của @eq:cok-surface-flux ở bề mặt. Đại lượng $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ là phần của bước nhảy còn chưa tới. (a) $\mathrm{Bi} = 0{,}1$: tâm và bề mặt cùng giảm, gần với định luật Newton (nét chấm). (b) $\mathrm{Bi} = 10$: bề mặt sớm gần tới nhiệt độ của chất lưu, còn tâm thay đổi chậm hơn. Chú ý rằng hai trục thời gian khác nhau.
+::: figure fig:cok-biot {fig=b1-06-biot width=1 interactive=cok-biot}
+Nhiệt độ ở tâm (nét liền) và ở bề mặt (nét đứt) của một hình cầu được thả vào chất lưu, theo $Dt/R^2$. Các đường cong tính từ chuỗi cho hình cầu với thông lượng của @eq:cok-surface-flux ở bề mặt. Đại lượng $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ là phần của bước nhảy còn chưa tới. (a) $\mathrm{Bi} = 0{,}1$: tâm và bề mặt cùng giảm, gần với định luật Newton (nét chấm). (b) $\mathrm{Bi} = 10$: bề mặt sớm gần tới nhiệt độ của chất lưu, còn tâm thay đổi chậm hơn. Chú ý rằng hai trục thời gian khác nhau. Trong hình động, các thanh trượt đặt $\mathrm{Bi}$ và $Dt/R^2$, cả hai theo thang logarit. Đường nhiệt độ dọc theo hình cầu đi từ gần phẳng khi $\mathrm{Bi}$ nhỏ tới dốc khi $\mathrm{Bi}$ lớn.
 :::
 
 ::: example ex:cok-pea (Hạt đậu trong nồi và trên đĩa)

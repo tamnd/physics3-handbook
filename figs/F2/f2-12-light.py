@@ -60,4 +60,4 @@ def light(a, b):
     x, d, u = BIRGE
     bar(b, g, x, d - u, d + u, color="ink")
     b.point(g(x, d), color="ink", hollow=True, r=2.4)
-    b.label(g(x + 0.8, d), r"\text{Birge}", pos="right", size="small")
+    b.label(g(x + 1.2, d - u - 2.5), r"\text{Birge}", pos="below", size="small", gap=0.5)

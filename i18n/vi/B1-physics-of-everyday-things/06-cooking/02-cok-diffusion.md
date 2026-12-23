@@ -1,7 +1,7 @@
 ---
 title: Thời gian khuếch tán
 source: content/B1-physics-of-everyday-things/06-cooking/02-cok-diffusion.md
-source_hash: "7cbaf0fe"
+source_hash: "2b539915"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,8 +56,8 @@ Miếng bít tết trong nồi nước là một tấm dày $L$. Lúc đầu m�
 $$ \theta = \sum_{n=0}^{\infty} \frac{4\,(-1)^n}{(2n+1)\pi}\,\cos\frac{(2n+1)\pi x}{L}\,e^{-(2n+1)^2\pi^2 Dt/L^2} . $$ {#eq:cok-slab-series}
 Ta nêu nghiệm này mà không chứng minh; nó có được nhờ phương pháp tách biến (math3:N9). Mỗi số hạng là nghiệm của @eq:cok-heat-equation và bằng không ở hai mặt, $x = \pm L/2$, còn lúc $t = 0$ các số hạng cộng lại bằng 1 bên trong tấm. @fig:cok-slab-profiles vẽ $\theta$ ở năm thời điểm.
 
-::: figure fig:cok-slab-profiles {fig=b1-06-slab-profiles width=0.8}
-Nhiệt độ trong một tấm có hai mặt được giữ ở $T_\mathrm{s}$ từ $t = 0$, ở năm thời điểm, theo @eq:cok-slab-series. Trục ngang là vị trí từ mặt này sang mặt kia, tính theo đơn vị $L$. Bước nhảy nhiệt độ tới tâm sau cùng, và các đường cong trở thành những vòm cosin.
+::: figure fig:cok-slab-profiles {fig=b1-06-slab-profiles width=0.8 interactive=cok-slab}
+Nhiệt độ trong một tấm có hai mặt được giữ ở $T_\mathrm{s}$ từ $t = 0$, ở năm thời điểm, theo @eq:cok-slab-series. Trục ngang là vị trí từ mặt này sang mặt kia, tính theo đơn vị $L$. Bước nhảy nhiệt độ tới tâm sau cùng, và các đường cong trở thành những vòm cosin. Trong hình động, các thanh trượt đặt độ dày của miếng bít tết ở @ex:cok-steak và thời gian. Nhiệt độ dọc theo tấm và ở tâm thay đổi theo, cùng với thời điểm tâm đạt $\qty{55}{°C}$ (đường nét đứt).
 :::
 
 Các số hạng bậc cao tắt nhanh, vì tốc độ tắt của chúng tăng theo $(2n+1)^2$. Khi tâm đã nóng lên một chút, chỉ còn lại số hạng đầu. Ở tâm, $x = 0$, số hạng này cho $\theta_\mathrm{c} = (4/\pi)\,e^{-\pi^2 Dt/L^2}$. Giải ra thời điểm tâm đạt $T_\mathrm{c}$:

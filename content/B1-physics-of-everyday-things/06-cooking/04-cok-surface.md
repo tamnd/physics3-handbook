@@ -42,8 +42,8 @@ When $\mathrm{Bi}$ is smaller than about 0.1, the surface resists the flow more 
 $$ \tau = \frac{mc}{hA} , $$ {#eq:cok-lumped-tau}
 and for a sphere, with $m/A = \rho R/3$, $\tau = \rho c R/(3h)$. @fig:cok-biot shows the temperature at the centre and at the surface for a small and a large Biot number.
 
-::: figure fig:cok-biot {fig=b1-06-biot width=1}
-The temperature at the centre (solid) and at the surface (dashed) of a sphere put into a fluid, against $Dt/R^2$. The curves come from the series for a sphere with the flux of @eq:cok-surface-flux at its surface. The quantity $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ is the part of the step still to come. (a) $\mathrm{Bi} = 0.1$: the centre and the surface fall together, close to Newton's law (dotted). (b) $\mathrm{Bi} = 10$: the surface soon gets near the temperature of the fluid, while the centre lags. Mind the different time axes.
+::: figure fig:cok-biot {fig=b1-06-biot width=1 interactive=cok-biot}
+The temperature at the centre (solid) and at the surface (dashed) of a sphere put into a fluid, against $Dt/R^2$. The curves come from the series for a sphere with the flux of @eq:cok-surface-flux at its surface. The quantity $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ is the part of the step still to come. (a) $\mathrm{Bi} = 0.1$: the centre and the surface fall together, close to Newton's law (dotted). (b) $\mathrm{Bi} = 10$: the surface soon gets near the temperature of the fluid, while the centre lags. Mind the different time axes. In the moving figure, sliders set $\mathrm{Bi}$ and $Dt/R^2$, both on logarithmic scales. The profile across the sphere goes from nearly flat at small $\mathrm{Bi}$ to steep at large $\mathrm{Bi}$.
 :::
 
 ::: example ex:cok-pea (A pea in the pot and on the plate)

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/13-real-gases/solutions.md
-source_hash: "e737710e"
+source_hash: "0843509c"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ reviewed_by: ""
 
 (b) Với heli, $n = 401/1{,}093 = \qty{367}{mol}$, tức \qty{1.47}{kg}.
 
-(c) Người bán nghĩ rằng bình nào cũng chứa \qty{401}{mol}. Bình metan chứa \qty{484}{mol}, nên người ấy cho không một phần năm lượng khí. Với heli thì chính người mua nhận được ít hơn.
+(c) Người bán nghĩ rằng bình nào cũng chứa \qty{401}{mol}. Bình metan chứa \qty{484}{mol}, nên người mua nhận nhiều hơn một phần năm so với lượng đã trả tiền. Với heli thì chính người mua nhận được ít hơn.
 :::
 
 ::: answer exr:rgs-boyle-data

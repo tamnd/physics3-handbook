@@ -10,7 +10,7 @@ A sound wave can run along the inside of a tube, as it runs through the open air
 
 At a closed end the air cannot move. So the motion of the air has a node there, as at the fixed end of a string. The pressure swings most at a closed end, because the air piles up against it and thins out again. At an open end the air inside meets the room, which holds the pressure close to the pressure of the room. So the pressure has a node at an open end, and the air moves most there. @fig:mus-pipes shows the first three modes of a pipe open at both ends and of a pipe closed at one end.
 
-::: figure fig:mus-pipes {fig=b1-09-pipes width=1}
+::: figure fig:mus-pipes {fig=b1-09-pipes width=1 interactive=mus-pipes}
 The first three modes of (a) a pipe open at both ends and (b) a pipe closed at the left end. In each mode the ink curve is the largest motion of the air along the pipe. The accent curve is the largest change of the pressure. An open end has no change of pressure, and a closed end has no motion. The open pipe fits $1$, $2$ and $3$ half wavelengths; the closed pipe fits $1$, $3$ and $5$ quarter wavelengths.
 :::
 
