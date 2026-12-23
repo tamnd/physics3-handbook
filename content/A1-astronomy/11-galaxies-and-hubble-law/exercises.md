@@ -19,7 +19,7 @@ A spiral nebula spans $\qty{3}{°}$ on a deep photograph. (a) Find its diameter 
 :::
 
 ::: exercise exr:hub-novae (Novae at three distances) {level=2 kind=computation}
-The novae of M31 peak near $m = 16.5$ [@hubble1929m31, p. 103]. Find their absolute magnitude at the peak (a) if M31 lay at $\qty{20}{kpc}$, within Shapley's Galaxy, (b) with Hubble's distance modulus of 22.2 and (c) at today's $\qty{783}{kpc}$. (d) Which of these would make the novae of M31 much like those of our Galaxy, and which would make them far brighter?
+The novae of M31 peak near $m = 16.5$ [@hubble1929m31, p. 103]. Find their absolute magnitude at the peak (a) if M31 lay at $\qty{20}{kpc}$, within Shapley's Galaxy, (b) with Hubble's distance modulus of 22.2 and (c) at today's $\qty{783}{kpc}$. (d) By what factor is a nova of (c) more luminous at its peak than one of (a)? Why could the novae not settle the debate?
 :::
 
 ::: exercise exr:hub-triangulum (Can you see M33?) {level=2 kind=computation}
