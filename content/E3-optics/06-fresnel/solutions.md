@@ -282,7 +282,7 @@ In (b), treat the first $m$ surfaces as one layer and the new surface as the sec
 
 (b) $n_1\sin\theta_1 = 1.3334 \times 0.86603 = 1.15476$, so $b = \sqrt{1.15476^2 - 1} = 0.57747$. With $a = 1.3334 \times 0.5 = 0.66670$, $\tan(\delta_\mathrm{s}/2) = 0.86616$, so $\delta_\mathrm{s} = 81.8^\circ$. Next, $\tan(\delta_\mathrm{p}/2) = 1.3334 \times 0.57747/0.5 = 1.54000$, so $\delta_\mathrm{p} = 114.0^\circ$. The difference is $\Delta = 32.2^\circ$.
 
-(c) With $n = 1/1.3334 = 0.74997$, $n^2 = 0.56245$, and @eq:frs-tir-delta gives $\tan(\Delta/2) = 0.5 \times \sqrt{0.75 - 0.56245}/0.75 = 0.28871$. So $\Delta/2 = 16.10^\circ$ and $\Delta = 32.2^\circ$.
+(c) With $n = 1/1.3334 = 0.74996$, $n^2 = 0.56245$, and @eq:frs-tir-delta gives $\tan(\Delta/2) = 0.5 \times \sqrt{0.75 - 0.56245}/0.75 = 0.28871$. So $\Delta/2 = 16.10^\circ$ and $\Delta = 32.2^\circ$.
 :::
 
 ::: answer exr:frs-rhomb-silica
@@ -290,7 +290,7 @@ In (b), treat the first $m$ surfaces as one layer and the new surface as the sec
 :::
 
 ::: solution exr:frs-rhomb-silica
-(a) With $n = 1/1.4570 = 0.68634$, $\tan(\Delta_\text{max}/2) = (1 - n^2)/(2n) = 0.52894/1.37268 = 0.38534$. So $\Delta_\text{max}/2 = 21.07^\circ$ and $\Delta_\text{max} = 42.1^\circ$. Setting the derivative of @eq:frs-tir-delta to zero puts the largest value at $\sin^2\theta_1 = 2n^2/(1 + n^2) = 0.64044$, so $\theta_1 = 53.2^\circ$.
+(a) With $n = 1/1.4570 = 0.68634$, $\tan(\Delta_\text{max}/2) = (1 - n^2)/(2n) = 0.52894/1.37268 = 0.38533$. So $\Delta_\text{max}/2 = 21.07^\circ$ and $\Delta_\text{max} = 42.1^\circ$. Setting the derivative of @eq:frs-tir-delta to zero puts the largest value at $\sin^2\theta_1 = 2n^2/(1 + n^2) = 0.64044$, so $\theta_1 = 53.2^\circ$.
 
 (b) Two reflections give at most $2 \times 42.1^\circ = 84.3^\circ$, short of $90^\circ$.
 

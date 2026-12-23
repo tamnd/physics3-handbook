@@ -45,4 +45,3 @@ title: Summary
 | $\kappa$ | the decay constant of the evanescent wave | @sec:frs-tir |
 | $\lambda_0$, $k_0$ | the wavelength in vacuum and $2\pi/\lambda_0$ | @sec:frs-tir |
 | $d$ | the width of the gap in frustrated total internal reflection | @sec:frs-tir |
-| $x$, $h$ | the distance along the table and the height of the eye in the lab | @sec:frs-brewster-lab |

@@ -733,6 +733,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the gap between two plates
+      # E3 chapter 6, The Fresnel equations, part 2
+      - scope: E3/06-fresnel
+        meaning: 'the width of the gap in frustrated total internal reflection'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current

@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E3-optics/06-fresnel/07-frs-misconceptions.md
-source_hash: "9e21713d"
+source_hash: "fae68279"
 translator: agent
 reviewed_by: ""
 ---

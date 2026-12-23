@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: góc Brewster từ màn hình"
 source: content/E3-optics/06-fresnel/06-frs-brewster-lab.md
-source_hash: "5ad95bd9"
+source_hash: "b17ea7e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,6 @@ Số đo mô phỏng ở @tbl:frs-lab-readings, không phải phép đo. (a) $R_
 
 Kính cửa sổ có $n \approx 1{,}52$, nên kết quả khớp trong phạm vi sai số. Ở độ cao tối, xoay tấm phân cực $90^\circ$ làm ảnh phản xạ sáng lên. Khi đó tấm cho qua ánh sáng s, với $R_\mathrm{s} \approx 0{,}15$ ở mỗi mặt.
 
-Ở phần thứ hai, điện thoại mô phỏng đọc được \qty{352}{lx}, \qty{354}{lx} và \qty{351}{lx} khi không có tấm kính. Khi có tấm kính, nó đọc được \qty{324}{lx}, \qty{325}{lx} và \qty{323}{lx}. Vậy $T_\text{tấm} = 324{,}0/352{,}3 = 0{,}9196$, và @eq:frs-lab-t cho $R = 0{,}0419$ và $n = 1{,}515$. Khi $T_\text{tấm}$ thay đổi 0,003, cỡ sai số làm tròn của số đọc, $n$ thay đổi khoảng 0,013.
+Ở phần thứ hai, điện thoại mô phỏng đọc được \qty{352}{lx}, \qty{354}{lx} và \qty{351}{lx} khi không có tấm kính. Khi có tấm kính, nó đọc được \qty{324}{lx}, \qty{325}{lx} và \qty{323}{lx}. Vậy $T_\text{tấm} = 324{,}0/352{,}33 = 0{,}9196$, và @eq:frs-lab-t cho $R = 0{,}0419$ và $n = 1{,}515$. Khi $T_\text{tấm}$ thay đổi 0,003, cỡ sai số làm tròn của số đọc, $n$ thay đổi khoảng 0,013.
 
 *Độ bất định.* Hai phương pháp có điểm yếu khác nhau. Góc tối khá rộng, nên mắt chỉ tìm được nó với sai lệch một hai độ. Bù lại, sự hấp thụ của thủy tinh không ảnh hưởng. Phần thứ hai chính xác hơn, nhưng coi toàn bộ ánh sáng bị mất là ánh sáng phản xạ. Kính cửa sổ có mép xanh lục hấp thụ một ít ánh sáng. Hấp thụ 1 phần trăm làm $T_\text{tấm}$ giảm 0,009 và làm chiết suất ở @eq:frs-lab-t tăng khoảng 0,04. Nếu hai kết quả lệch nhau cỡ đó, thủy tinh có hấp thụ. Ánh sáng đèn cũng tới cảm biến từ nhiều hướng, không chỉ dọc theo pháp tuyến.

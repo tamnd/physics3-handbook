@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/06-fresnel/summary.md
-source_hash: "953bfe7b"
+source_hash: "e2462a0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,4 +49,3 @@ reviewed_by: ""
 | $\kappa$ | hằng số suy giảm của sóng phù du | @sec:frs-tir |
 | $\lambda_0$, $k_0$ | bước sóng trong chân không và $2\pi/\lambda_0$ | @sec:frs-tir |
 | $d$ | bề rộng của khe trong phản xạ toàn phần bị cản trở | @sec:frs-tir |
-| $x$, $h$ | khoảng cách dọc theo mặt bàn và độ cao của mắt trong bài thực hành | @sec:frs-brewster-lab |

@@ -1,7 +1,7 @@
 ---
 title: Góc Brewster
 source: content/E3-optics/06-fresnel/04-frs-brewster.md
-source_hash: "79dbf57c"
+source_hash: "2aad0b56"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Tìm góc Brewster với ánh sáng từ không khí tới nước có $n = 1{,}
 
 *Ước lượng.* $\tan 45^\circ = 1$ và $\tan 60^\circ = 1{,}73$, nên với chiết suất từ 1,3 đến 1,5, góc nằm giữa $50^\circ$ và $60^\circ$. Nước có chiết suất nhỏ hơn, nên có góc nhỏ hơn.
 
-*Lời giải.* Với nước, $\theta_\mathrm{B} = \arctan 1{,}3334 = 53{,}131^\circ$ và $\theta_2 = 90^\circ - \theta_\mathrm{B} = 36{,}869^\circ$. Khi đó $r_\mathrm{s} = \cos 106{,}262^\circ = -0{,}28005$ và $R_\mathrm{s} = 0{,}07843$. Với thủy tinh, $\theta_\mathrm{B} = \arctan 1{,}5168 = 56{,}604^\circ$ và $\theta_2 = 33{,}396^\circ$. Khi đó $r_\mathrm{s} = \cos 113{,}208^\circ = -0{,}39406$ và $R_\mathrm{s} = 0{,}15529$. Ánh sáng không phân cực mang một nửa công suất dưới dạng ánh sáng s, và $R_\mathrm{p} = 0$. Vậy $R = \tfrac12 R_\mathrm{s}$: 0,0392 với nước và 0,0776 với thủy tinh.
+*Lời giải.* Với nước, $\theta_\mathrm{B} = \arctan 1{,}3334 = 53{,}131^\circ$ và $\theta_2 = 90^\circ - \theta_\mathrm{B} = 36{,}869^\circ$. Khi đó $r_\mathrm{s} = \cos 106{,}263^\circ = -0{,}28005$ và $R_\mathrm{s} = 0{,}07843$. Với thủy tinh, $\theta_\mathrm{B} = \arctan 1{,}5168 = 56{,}604^\circ$ và $\theta_2 = 33{,}396^\circ$. Khi đó $r_\mathrm{s} = \cos 113{,}208^\circ = -0{,}39407$ và $R_\mathrm{s} = 0{,}15529$. Ánh sáng không phân cực mang một nửa công suất dưới dạng ánh sáng s, và $R_\mathrm{p} = 0$. Vậy $R = \tfrac12 R_\mathrm{s}$: 0,0392 với nước và 0,0776 với thủy tinh.
 
 *Kiểm tra.* Định luật Snell với nước: $\sin 53{,}131^\circ = 0{,}80000$ và $1{,}3334 \times \sin 36{,}869^\circ = 1{,}3334 \times 0{,}60000 = 0{,}80004$. Các góc này khớp với các điểm không của $R_\mathrm{p}$ ở @fig:frs-reflectance, $53{,}1^\circ$ và $56{,}6^\circ$.
 :::

@@ -23,7 +23,7 @@ Find Brewster's angle for light from air on water with $n = 1.3334$ and on glass
 
 *Estimate.* $\tan 45^\circ = 1$ and $\tan 60^\circ = 1.73$, so for indices of 1.3 to 1.5 the angle lies between $50^\circ$ and $60^\circ$. Water has the smaller index, so it has the smaller angle.
 
-*Solution.* For water, $\theta_\mathrm{B} = \arctan 1.3334 = 53.131^\circ$ and $\theta_2 = 90^\circ - \theta_\mathrm{B} = 36.869^\circ$. Then $r_\mathrm{s} = \cos 106.262^\circ = -0.28005$ and $R_\mathrm{s} = 0.07843$. For glass, $\theta_\mathrm{B} = \arctan 1.5168 = 56.604^\circ$ and $\theta_2 = 33.396^\circ$. Then $r_\mathrm{s} = \cos 113.208^\circ = -0.39406$ and $R_\mathrm{s} = 0.15529$. Unpolarized light carries half of its power as s light, and $R_\mathrm{p} = 0$, so $R = \tfrac12 R_\mathrm{s}$: 0.0392 for water and 0.0776 for glass.
+*Solution.* For water, $\theta_\mathrm{B} = \arctan 1.3334 = 53.131^\circ$ and $\theta_2 = 90^\circ - \theta_\mathrm{B} = 36.869^\circ$. Then $r_\mathrm{s} = \cos 106.263^\circ = -0.28005$ and $R_\mathrm{s} = 0.07843$. For glass, $\theta_\mathrm{B} = \arctan 1.5168 = 56.604^\circ$ and $\theta_2 = 33.396^\circ$. Then $r_\mathrm{s} = \cos 113.208^\circ = -0.39407$ and $R_\mathrm{s} = 0.15529$. Unpolarized light carries half of its power as s light, and $R_\mathrm{p} = 0$, so $R = \tfrac12 R_\mathrm{s}$: 0.0392 for water and 0.0776 for glass.
 
 *Check.* Snell's law for water: $\sin 53.131^\circ = 0.80000$ and $1.3334 \times \sin 36.869^\circ = 1.3334 \times 0.60000 = 0.80004$. The angles agree with the zeros of $R_\mathrm{p}$ in @fig:frs-reflectance, $53.1^\circ$ and $56.6^\circ$.
 :::

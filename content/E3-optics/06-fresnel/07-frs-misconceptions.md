@@ -12,7 +12,7 @@ Clear glass absorbs almost nothing, but each of its faces reflects. At normal in
 A window reflects the same 8 percent of the light of the room by day and by night (@sec:frs-energy). By day the street sends far more light through the glass, and it hides the faint image of the room. At night the street is dark, and the same reflection is the brightest thing on the glass. Nothing in the Fresnel equations depends on the light on the other side.
 :::
 
-::: misconception mis:frs-colour-angle (Brewster's angle changes a lot with the colour)
+::: misconception mis:frs-colour-angle (Brewster's angle changes much with the colour)
 Brewster's angle depends on the index, and the index of glass changes little across the visible range. For N-BK7 it moves from $56.70^\circ$ in blue light to $56.56^\circ$ in red light (@sec:frs-brewster). One polarizing filter and one tilted window work for all colours. The dark angle in @sec:frs-brewster-lab is far broader than this change.
 :::
 

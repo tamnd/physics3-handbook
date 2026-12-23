@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/06-fresnel/solutions.md
-source_hash: "0bc335f1"
+source_hash: "2b6759d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -286,7 +286,7 @@ là công thức cho $m + 1$ bề mặt.
 
 (b) $n_1\sin\theta_1 = 1{,}3334 \times 0{,}86603 = 1{,}15476$, nên $b = \sqrt{1{,}15476^2 - 1} = 0{,}57747$. Với $a = 1{,}3334 \times 0{,}5 = 0{,}66670$, ta có $\tan(\delta_\mathrm{s}/2) = 0{,}86616$, nên $\delta_\mathrm{s} = 81{,}8^\circ$. Tiếp theo, $\tan(\delta_\mathrm{p}/2) = 1{,}3334 \times 0{,}57747/0{,}5 = 1{,}54000$, nên $\delta_\mathrm{p} = 114{,}0^\circ$. Hiệu là $\Delta = 32{,}2^\circ$.
 
-(c) Với $n = 1/1{,}3334 = 0{,}74997$, $n^2 = 0{,}56245$, và @eq:frs-tir-delta cho $\tan(\Delta/2) = 0{,}5 \times \sqrt{0{,}75 - 0{,}56245}/0{,}75 = 0{,}28871$. Vậy $\Delta/2 = 16{,}10^\circ$ và $\Delta = 32{,}2^\circ$.
+(c) Với $n = 1/1{,}3334 = 0{,}74996$, $n^2 = 0{,}56245$, và @eq:frs-tir-delta cho $\tan(\Delta/2) = 0{,}5 \times \sqrt{0{,}75 - 0{,}56245}/0{,}75 = 0{,}28871$. Vậy $\Delta/2 = 16{,}10^\circ$ và $\Delta = 32{,}2^\circ$.
 :::
 
 ::: answer exr:frs-rhomb-silica
@@ -294,7 +294,7 @@ là công thức cho $m + 1$ bề mặt.
 :::
 
 ::: solution exr:frs-rhomb-silica
-(a) Với $n = 1/1{,}4570 = 0{,}68634$, ta có $\tan(\Delta_\text{max}/2) = (1 - n^2)/(2n) = 0{,}52894/1{,}37268 = 0{,}38534$. Vậy $\Delta_\text{max}/2 = 21{,}07^\circ$ và $\Delta_\text{max} = 42{,}1^\circ$. Cho đạo hàm của @eq:frs-tir-delta bằng không, ta thấy giá trị lớn nhất nằm ở $\sin^2\theta_1 = 2n^2/(1 + n^2) = 0{,}64044$. Vậy $\theta_1 = 53{,}2^\circ$.
+(a) Với $n = 1/1{,}4570 = 0{,}68634$, ta có $\tan(\Delta_\text{max}/2) = (1 - n^2)/(2n) = 0{,}52894/1{,}37268 = 0{,}38533$. Vậy $\Delta_\text{max}/2 = 21{,}07^\circ$ và $\Delta_\text{max} = 42{,}1^\circ$. Cho đạo hàm của @eq:frs-tir-delta bằng không, ta thấy giá trị lớn nhất nằm ở $\sin^2\theta_1 = 2n^2/(1 + n^2) = 0{,}64044$. Vậy $\theta_1 = 53{,}2^\circ$.
 
 (b) Hai lần phản xạ cho nhiều nhất $2 \times 42{,}1^\circ = 84{,}3^\circ$, chưa tới $90^\circ$.
 
