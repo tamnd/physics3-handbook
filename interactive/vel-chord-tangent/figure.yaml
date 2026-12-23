@@ -1,0 +1,76 @@
+# S14, chapter 2, fig:vel-chords-tangent (sec:vel-instantaneous). A cart rolls from rest down a slope, x = 0.5 t^2
+# (cart_x of figs/S14/_s14_02b.py). The chord from P, at the time tP, to Q, at tP + Δt, has the slope
+# (x(tP + Δt) - x(tP)) / Δt = tP + Δt / 2, the average velocity over the interval. The tangent at P has the slope
+# tP, the velocity at P. The reader shrinks Δt, and the chord turns into the tangent. The start values, P at 2 s and
+# Δt = 0.5 s, give the still figs/S14/s14-02-chords-tangent.py: the chords to 4 s and 3 s are drawn grey behind.
+inputs:
+  - key: tP
+    label:
+      en: "Time of the point P, <var>t</var><sub>P</sub> (s)"
+      vi: "Thời điểm của điểm P, <var>t</var><sub>P</sub> (s)"
+    min: 0.5
+    max: 2.5
+    step: 0.1
+    start: 2
+  - key: dt
+    label:
+      en: "Interval from P to Q, <var>Δt</var> (s)"
+      vi: "Khoảng thời gian từ P đến Q, <var>Δt</var> (s)"
+    min: 0.01
+    max: 2
+    step: 0.01
+    start: 0.5
+readout:
+  - key: dx
+    label:
+      en: "Change of position, <var>Δx</var>"
+      vi: "Độ thay đổi vị trí, <var>Δx</var>"
+    unit: "m"
+    digits: 3
+  - key: slope
+    label:
+      en: "Slope of the chord PQ"
+      vi: "Độ dốc của dây cung PQ"
+    unit: "m/s"
+    digits: 3
+  - key: v
+    label:
+      en: "Slope of the tangent at P, <var>v</var>"
+      vi: "Độ dốc của tiếp tuyến tại P, <var>v</var>"
+    unit: "m/s"
+    digits: 3
+  - key: gap
+    label:
+      en: "Chord minus tangent"
+      vi: "Dây cung trừ tiếp tuyến"
+    unit: "m/s"
+    digits: 3
+say:
+  chord:
+    en: "From P at {tP} s to Q at {t1} s the cart moves {dx} m, so the chord has the slope {slope} m/s. This is the average velocity over the {dt} s. The tangent at P has the slope {v} m/s. The chord is steeper by {gap} m/s, half of the interval, so a shorter interval brings it closer."
+    vi: "Từ P lúc {tP} s đến Q lúc {t1} s, chiếc xe đi được {dx} m, nên dây cung có độ dốc {slope} m/s. Đây là vận tốc trung bình trong {dt} s đó. Tiếp tuyến tại P có độ dốc {v} m/s. Dây cung dốc hơn {gap} m/s, bằng một nửa khoảng thời gian, nên một khoảng ngắn hơn đưa nó lại gần hơn."
+  close:
+    en: "The interval is only {dt} s, and on the graph the chord lies on the tangent. Its slope, {slope} m/s, differs from {v} m/s by {gap} m/s. The velocity of the cart at {tP} s is the slope of the tangent, {v} m/s."
+    vi: "Khoảng thời gian chỉ còn {dt} s, và trên đồ thị dây cung nằm trên tiếp tuyến. Độ dốc của nó, {slope} m/s, khác {v} m/s là {gap} m/s. Vận tốc của chiếc xe lúc {tP} s là độ dốc của tiếp tuyến, {v} m/s."
+# The values, from python3 with the same steps as the model: P at 2 s gives the slopes of the table of
+# sec:vel-instantaneous, 3.0, 2.5, 2.25 and 2.05 m/s for Δt = 2, 1, 0.5 and 0.1 s (Δx = 6, 2.5, 1.125 and
+# 0.20500000000000007 m), and 2.0049999999999457 m/s for Δt = 0.01 s. The tangent at P has the slope tP.
+checks:
+  # the start values, the chord from 2 s to 2.5 s of the table
+  - in: {}
+    out: {x0: 2, x1: 3.125, dx: 1.125, slope: 2.25, v: 2, gap: 0.25, say: chord}
+  - in: {dt: 2}
+    out: {x1: 8, dx: 6, slope: 3, gap: 1, say: chord}
+  - in: {dt: 1}
+    out: {x1: 4.5, dx: 2.5, slope: 2.5, say: chord}
+  - in: {dt: 0.1}
+    out: {dx: 0.20500000000000007, slope: 2.0500000000000007, gap: 0.05000000000000071, say: close}
+  - in: {dt: 0.01}
+    out: {dx: 0.020049999999999457, slope: 2.0049999999999457, v: 2, say: close}
+  # another point: P at 1 s, where the tangent has the slope 1.0 m/s
+  - in: {tP: 1}
+    out: {x0: 0.5, x1: 1.125, slope: 1.25, v: 1, gap: 0.25}
+  - in: {tP: 2.5, dt: 2}
+    out: {x0: 3.125, x1: 10.125, dx: 7, slope: 3.5, v: 2.5, gap: 1}
+  - in: {tP: 0.5, dt: 0.01}
+    out: {slope: 0.5049999999999999, v: 0.5, gap: 0.004999999999999893, say: close}
