@@ -16,7 +16,7 @@ At a fixed rock, $h_\mathrm{max}$ goes as $1/g$. A planet with half of our gravi
 A column of rock of height $h$ on the ground of a body with the gravity $g$. The weight of the column, $\rho g h$ for each area of its base, presses on the rock under it. Where this pressure is larger than the yield stress $\sigma_\mathrm{y}$, the rock at the base flows to the sides.
 :::
 
-Granite has the density $\qty{2700}{kg/m^3}$. Under a press in a laboratory it breaks at 1 to $\qty{3e8}{Pa}$, and rock deep in a mountain is held in from the sides, which makes it stronger. Take $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ as the round value for strong rock.
+Granite has the density $\qty{2700}{kg/m^3}$. Under a press in a laboratory it breaks at 1 to $\qty{3e8}{Pa}$. Rock deep in a mountain is held in from the sides, and this makes it stronger. Take $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ as the round value for strong rock.
 
 ::: example ex:phe-earth-peak (The highest mountain on the Earth and on Mars)
 Find $h_\mathrm{max}$ on the Earth and on Mars for rock with $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ and $\rho = \qty{2700}{kg/m^3}$.
@@ -32,7 +32,7 @@ Find $h_\mathrm{max}$ on the Earth and on Mars for rock with $\sigma_\mathrm{y} 
 
 ## The mountains of the solar system
 
-The data set `planet-peaks` gives the tallest mountain, from base to peak, on eleven bodies, with the range of each height where the source gives one. With the masses and the radii of `nasa-planets`, each body gets its gravity $g = GM/R^{2}$. @fig:phe-peaks plots the height against $1/g$ on log axes. The line is @eq:phe-hmax for strong rock. On log axes it is a straight line of slope 1.
+The data set `planet-peaks` gives the tallest mountain, from base to peak, on eleven bodies. Where the source gives a range of the height, the data set keeps it. With the masses and the radii of `nasa-planets`, each body gets its gravity $g = GM/R^{2}$. @fig:phe-peaks plots the height against $1/g$ on log axes. The line is @eq:phe-hmax for strong rock. On log axes it is a straight line of slope 1.
 
 ::: figure fig:phe-peaks {fig=f1-11-peaks width=1}
 The tallest mountain from base to peak on eleven bodies, against one over the gravity at the surface, on log axes, from `planet-peaks` and `nasa-planets`. Full dots are bodies of rock, open dots bodies of ice and rock. Bars give the range of the height in the source, and an arrow down marks a height given as an upper limit. The line is the bound $\sigma_\mathrm{y}/(\rho g)$ for strong rock.
@@ -53,7 +53,7 @@ The ratio falls as $1/R^{2}$. It is 1 at the radius
 $$ R_\mathrm{round} = \sqrt{\frac{3\sigma_\mathrm{y}}{4\pi G\rho^{2}}} . $$ {#eq:phe-round}
 :::
 
-With $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ and $\rho = \qty{2700}{kg/m^3}$, @eq:phe-round gives $R_\mathrm{round} = \qty{380}{km}$. A body of rock much smaller than this can hold any shape, and a body much larger must be nearly round. The asteroid Vesta, with a mean radius of 261 km, is below the limit. By `planet-peaks` its three axes are 569 km, 554 km and 452 km, and the central peak of its largest crater rises 20 to 22 km. Ceres, with 470 km, is above the limit and round. @fig:phe-round shows @eq:phe-h-over-r with the tallest peaks of `planet-peaks` as parts of the radius of their bodies.
+With $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ and $\rho = \qty{2700}{kg/m^3}$, @eq:phe-round gives $R_\mathrm{round} = \qty{380}{km}$. A body of rock much smaller than this can hold any shape, and a body much larger must be nearly round. The asteroid Vesta, with a mean radius of 261 km, is below the limit. By `planet-peaks` its three axes are 569 km, 554 km and 452 km. The central peak of its largest crater rises 20 to 22 km. Ceres, with 470 km, is above the limit and round. @fig:phe-round shows @eq:phe-h-over-r with the tallest peaks of `planet-peaks` as parts of the radius of their bodies.
 
 ::: figure fig:phe-round {fig=f1-11-round width=0.8}
 The height of a mountain as a part of the radius of its body, against the radius, on log axes. The line is the bound of @eq:phe-h-over-r for strong rock. It crosses 1 at 380 km. The dots are the tallest peaks of `planet-peaks`, full for rock and open for ice, with bars for the ranges of the heights.
@@ -61,6 +61,6 @@ The height of a mountain as a part of the radius of its body, against the radius
 
 ::: check chk:phe-mountains
 1. A planet has the gravity $\qty{5}{m/s^2}$ and is made of granite. Find $h_\mathrm{max}$.
-2. By @eq:phe-round, how does $R_\mathrm{round}$ change for a body of ice, with a third of the density and a hundredth of the yield stress of rock?
+2. A body of ice has a third of the density and a hundredth of the yield stress of rock. By @eq:phe-round, how does $R_\mathrm{round}$ change?
 3. Why is the Moon's tallest mountain far below its bound?
 :::

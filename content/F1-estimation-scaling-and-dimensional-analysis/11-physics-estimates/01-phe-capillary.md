@@ -22,7 +22,7 @@ For water $\ell_\mathrm{c} = \qty{2.7}{mm}$, and for mercury 1.9 mm, as B1 finds
 Drops of water on wax, with the contact angle 105°, from the equation of Young and Laplace. Their half widths are 0.5 mm, 2 mm, 5 mm and 20 mm, and each drop is scaled to the same width. The Bond number of each half width is under it. The smallest drop is a part of a sphere, and the largest is a flat puddle.
 :::
 
-@fig:phe-drops shows the change of shape. Each drop is scaled to one width, so only its shape changes. At $\mathrm{Bo} = 0.03$ the surface holds the drop into a part of a sphere. At $\mathrm{Bo} = 54$ the top is flat, and only the edge, about $\ell_\mathrm{c}$ wide, is curved. @fig:phe-height gives the height against the half width. A small drop grows in height with its width, but a wide puddle stops at a thickness of about $2\ell_\mathrm{c}\sin(\theta/2)$, which is 4.3 mm on wax [@degennes2004].
+@fig:phe-drops shows the change of shape. Each drop is scaled to one width, so only its shape changes. At $\mathrm{Bo} = 0.03$ the surface holds the drop into a part of a sphere. At $\mathrm{Bo} = 54$ the top is flat, and only the edge, about $\ell_\mathrm{c}$ wide, is curved. @fig:phe-height gives the height against the half width. A small drop grows in height with its width. A wide puddle stops at a thickness of about $2\ell_\mathrm{c}\sin(\theta/2)$, which is 4.3 mm on wax [@degennes2004].
 
 ::: figure fig:phe-height {fig=f1-11-height width=0.8}
 The height of a drop of water on wax against its half width, on log axes, from the same solutions. The dashed line is a part of a sphere, and the dotted line is the thickness of a wide puddle, 4.3 mm. The curve turns from one to the other near the capillary length, 2.7 mm. A wide drop is a little higher than the puddle, and comes down to it slowly. The four dots are the drops of @fig:phe-drops.
@@ -33,7 +33,7 @@ The height of a drop of water on wax against its half width, on log axes, from t
 A pond skater stands on water. Its legs press small dents into the surface, and the surface pulls up on each side of each leg. With all its legs in contact over a length $L$, the force of the surface can be as large as $2\gamma L$.
 
 ::: figure fig:phe-skater {fig=f1-11-skater width=0.8}
-A leg of a pond skater on water, in a cut across the leg. The leg presses a dent into the surface. On each side the surface pulls with the force $\gamma$ per length along the leg, and the upward parts of the two pulls carry the weight.
+A leg of a pond skater on water, in a cut across the leg. The leg presses a dent into the surface. On each side the surface pulls with the force $\gamma$ per length along the leg. The upward parts of the two pulls carry the weight.
 :::
 
 ::: example ex:phe-skater (A pond skater on water)
@@ -70,7 +70,7 @@ Find the mass of a drop of water that falls from a tip of radius 1 mm, and its r
 *Check.* The radius of the drop is near $\ell_\mathrm{c}$. That is no chance: @eq:phe-tate gives $V = 2\pi r \ell_\mathrm{c}^{2}$, so a drop from a narrow tip is a little smaller than $\ell_\mathrm{c}$ and grows as $r^{1/3}$. Soapy water, with $\gamma = \qty{0.03}{N/m}$, gives drops of 0.41 times this mass.
 :::
 
-Real drops are lighter than @eq:phe-tate says, often by a third or more, because a part of the hanging drop stays on the tip when the neck breaks. The law gives the right order of magnitude and the right ratios. Two liquids from the same tip give drops in the ratio of their surface tensions, as long as their densities are near. The lab at the end of this chapter tests this.
+Real drops are lighter than @eq:phe-tate says, often by a third or more. When the neck breaks, a part of the hanging drop stays on the tip. The law gives the right order of magnitude and the right ratios. Two liquids from the same tip give drops in the ratio of their surface tensions, as long as their densities are near. The lab at the end of this chapter tests this.
 
 ::: check chk:phe-capillary
 1. Find the Bond number of a raindrop of radius 1 mm and of a puddle 10 cm wide.

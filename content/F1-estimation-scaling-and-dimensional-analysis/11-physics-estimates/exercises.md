@@ -5,7 +5,7 @@ title: Exercises
 ## Drops and the capillary length
 
 ::: exercise exr:phe-bond-numbers {level=1 kind=computation}
-Ethanol has $\gamma = \qty{0.022}{N/m}$ and $\rho = \qty{789}{kg/m^3}$. (a) Find its capillary length and compare it with that of water. (b) Find the Bond number of a drop of dew of radius 0.1 mm, of a raindrop of radius 2 mm and of a drop of ethanol of radius 2 mm. (c) Which of the three drops are round?
+Ethanol has $\gamma = \qty{0.022}{N/m}$ and $\rho = \qty{789}{kg/m^3}$. (a) Find its capillary length and compare it with that of water. (b) Find the Bond number of a drop of dew of radius 0.1 mm and of a raindrop of radius 2 mm. Find it also for a drop of ethanol of radius 2 mm. (c) Which of the three drops are round?
 :::
 
 ::: exercise exr:phe-moon-drops {level=1 kind=estimation}

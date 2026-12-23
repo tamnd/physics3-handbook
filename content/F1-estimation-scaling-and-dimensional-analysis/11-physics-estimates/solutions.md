@@ -87,7 +87,7 @@ title: Solutions
 
 (b) $\gamma/(\rho g) = \ell_\mathrm{c}^{2}$, so $\ell = \sqrt{200}\,\ell_\mathrm{c} = 14\,\ell_\mathrm{c}$. The largest animal that walks on water is set by the capillary length, times a number that depends on its shape.
 
-(c) A body of a few centimetres agrees. A pond skater spreads its long legs over the water, so its length of contact is larger than $2\ell$, and that lets it be a little larger.
+(c) A body of a few centimetres agrees. A pond skater spreads its long legs over the water. So its length of contact is larger than $2\ell$, and it can be a little larger.
 :::
 
 ::: answer exr:phe-drip-time

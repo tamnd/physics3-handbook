@@ -2,7 +2,7 @@
 title: Estimates from the atom
 ---
 
-Chapter 2 found the size of the hydrogen atom from three constants. The same few constants also fix the properties of ordinary matter: how dense a metal is, how much energy holds it together, how stiff it is and how fast sound runs through it. This section estimates each of them for iron, in a few lines, and compares the estimates with the measured values.
+Chapter 2 found the size of the hydrogen atom from three constants. The same few constants also fix the properties of ordinary matter. They tell how dense a metal is, what energy holds it together, how stiff it is and how fast sound runs in it. This section estimates each of them for iron, in a few lines, and compares the estimates with the measured values.
 
 ## The atom and its energy
 
@@ -12,7 +12,7 @@ An electron held in a region of size $r$ has a kinetic energy of about $\hbar^{2
 The energy of the electron of hydrogen held in a region of size $r$, in electronvolts, against $r$ in units of $a_0$. The dashed curve is the kinetic energy, $\hbar^{2}/(2 m_\mathrm{e} r^{2})$, and the dotted curve the electric energy, $-e^{2}/(4\pi\varepsilon_0 r)$. Their sum has its least value, $-13.6$ eV, at $r = a_0$.
 :::
 
-Two numbers come out of this balance: a length near 0.05 nm and an energy near 10 eV. Atoms with many electrons are larger, because their outer electrons are held more loosely, and their bonds hold with a part of the energy. An estimate of a property of matter from $\hbar$, $m_\mathrm{e}$, $e$, $\varepsilon_0$ and the masses of the nuclei, with the numbers near 1 left out, is a **Weisskopf estimate** [@weisskopf1975]. Its rules are short. The atoms of a solid touch, and they sit a few $a_0$ apart, about 0.25 nm. A bond holds with a few electronvolts.
+Two numbers come out of this balance: a length near 0.05 nm and an energy near 10 eV. Atoms with many electrons are larger, because their outer electrons are held more loosely, and their bonds hold with a part of the energy. A **Weisskopf estimate** finds a property of matter from $\hbar$, $m_\mathrm{e}$, $e$, $\varepsilon_0$ and the masses of the nuclei [@weisskopf1975]. It leaves out the numbers near 1. Its rules are short. The atoms of a solid touch, and they sit a few $a_0$ apart, about 0.25 nm. A bond holds with a few electronvolts.
 
 ## The density of a solid
 
@@ -41,7 +41,7 @@ Estimate the density, the bulk modulus and the speed of sound of iron, and compa
 :::
 
 ::: figure fig:phe-iron {fig=f1-11-iron width=0.8}
-The Weisskopf estimates of the density, the bulk modulus and the speed of sound of iron, as parts of the measured values of Kittel, on a log axis. A dot at 1 would be exact. The shaded band runs from a third to three times the measured value.
+The Weisskopf estimates of the density, the bulk modulus and the speed of sound of iron, on a log axis. Each is a part of the measured value of Kittel. A dot at 1 would be exact. The shaded band runs from a third to three times the measured value.
 :::
 
 @fig:phe-iron puts the three ratios on one log axis. The stiffness is the worst, because @eq:phe-bulk uses the depth of the energy of the bond and not its curvature. The bond is stiffer than its depth says, by a factor of a few, for most solids. The estimates have no free number in them, and they are all near the measured values.

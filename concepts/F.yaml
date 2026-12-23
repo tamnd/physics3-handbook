@@ -234,7 +234,7 @@
   term:
     en: Bond number
     vi: số Bond
-  home: F1/11-physics-estimates
+  home: F1/11-physics-estimates/01-phe-capillary
   prerequisites: [capillary-length, dimensionless-group]
 - id: weisskopf-estimate
   term:
@@ -242,7 +242,7 @@
     vi: ước lượng Weisskopf
   forms:
     en: [Weisskopf estimates]
-  home: F1/11-physics-estimates
+  home: F1/11-physics-estimates/03-phe-atoms
   prerequisites: [order-of-magnitude]
 - id: unit-check
   term:

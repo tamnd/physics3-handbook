@@ -9,7 +9,7 @@ Thomas Tate weighed drops of water that fell from glass tubes, and published his
 :::
 
 ::: note {for=history}
-Victor Weisskopf gave his estimates of atoms, solids, mountains and stars in a lecture, printed in 1975 as "Of atoms, mountains, and stars: a study in qualitative physics" [@weisskopf1975]. He started from the constants of nature and the sizes of atoms, and he kept only the factors that matter for the order of magnitude.
+Victor Weisskopf gave his estimates of atoms, solids, mountains and stars in a lecture. It was printed in 1975 as "Of atoms, mountains, and stars: a study in qualitative physics" [@weisskopf1975]. He started from the constants of nature and the sizes of atoms, and he kept only the factors that matter for the order of magnitude.
 :::
 
 ## Uses today
