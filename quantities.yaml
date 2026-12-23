@@ -4747,6 +4747,217 @@
   dim: T
   unit: s
   home: Q1/07-radioactivity
+- symbol: '\lambda_1'
+  name: decay constant of the parent
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: '\lambda_2'
+  name: decay constant of the daughter
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: N_1
+  name: number of nuclei of the parent
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: N_2
+  name: number of nuclei of the daughter
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: A_1
+  name: activity of the parent
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: A_2
+  name: activity of the daughter
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: 't_{\max}'
+  name: time at which the daughter has the most nuclei
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
+- symbol: 'Q'
+  name: Q value of a decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'Q_\alpha'
+  name: Q value of an alpha decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'Q_{\beta^-}'
+  name: Q value of a beta-minus decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'M'
+  name: mass of a neutral atom
+  dim: M
+  unit: kg
+  home: Q1/07-radioactivity
+- symbol: '\Delta'
+  name: mass excess of an atom
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'K_\alpha'
+  name: kinetic energy of the alpha particle
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'D'
+  name: absorbed dose
+  dim: L^2 T^-2
+  unit: Gy
+  home: Q1/07-radioactivity
+- symbol: 'H'
+  name: equivalent dose
+  dim: L^2 T^-2
+  unit: Sv
+  home: Q1/07-radioactivity
+- symbol: 'w_R'
+  name: radiation weighting factor
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'a_0'
+  name: ratio of lead-206 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'b_0'
+  name: ratio of lead-207 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: '\bar{n}'
+  name: mean number of counts in an interval of a record
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: '\varepsilon'
+  name: efficiency of a counter
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{b}'
+  name: count rate of the background
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{s}'
+  name: count rate of the salt with the background
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{c}'
+  name: counted rate of a counter with a dead time
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'A_\mathrm{KCl}'
+  name: activity per gram of potassium chloride
+  dim: M^-1 T^-1
+  unit: Bq/kg
+  home: Q1/07-radioactivity
+# Q1 Modern Physics, chapter 8
+- symbol: '\tilde{\nu}'
+  name: wave number of a line in vacuum
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{vac}'
+  name: wavelength in vacuum
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: 'n_\mathrm{air}'
+  name: refractive index of air
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{H}'
+  name: Rydberg constant of hydrogen
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: B
+  name: Balmer constant
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: m
+  name: whole number of the lower level of a line
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: n
+  name: principal quantum number
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: k
+  name: whole number of a third level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: T_n
+  name: term of the level n
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: T_m
+  name: term of the level m
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: T_k
+  name: term of the level k
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: n_i
+  name: principal quantum number of the first level of a jump
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: n_f
+  name: principal quantum number of the last level of a jump
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: E_n
+  name: energy of the level n
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: r_n
+  name: radius of the orbit n
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: v_n
+  name: speed of the electron on the orbit n
+  dim: L T^-1
+  unit: m/s
+  home: Q1/08-bohr-model
+- symbol: f_n
+  name: orbit frequency of the orbit n
+  dim: T^-1
+  unit: Hz
+  home: Q1/08-bohr-model
+- symbol: 'r_\mathrm{p}'
+  name: charge radius of the proton
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
 
 # T1 Thermal Physics
 - symbol: T
@@ -5735,7 +5946,7 @@
   unit: N
   home: F4/06-pde
 - symbol: d
-  name: diameter of a string
+  name: diameter of a string; also the thermal skin depth of a periodic wave of heat
   dim: L
   unit: m
   home: F4/06-pde
@@ -5763,6 +5974,31 @@
   name: heat transfer coefficient of a face
   dim: M T^-3 Θ^-1
   unit: W/(m^2 K)
+  home: F4/06-pde
+- symbol: G
+  name: heat kernel, the profile of a unit point release
+  dim: L^-1
+  unit: 1/m
+  home: F4/06-pde
+- symbol: '\omega'
+  name: angular frequency of the swing of the surface temperature
+  dim: T^-1
+  unit: 1/s
+  home: F4/06-pde
+- symbol: 'A_0'
+  name: swing of the surface temperature, half the range from the coldest to the warmest
+  dim: Θ
+  unit: K
+  home: F4/06-pde
+- symbol: 'r'
+  name: ratio of the time step to the time in which heat crosses one grid cell
+  dim: 1
+  unit: 1
+  home: F4/06-pde
+- symbol: 'g'
+  name: factor by which one time step multiplies a pattern on a grid
+  dim: 1
+  unit: 1
   home: F4/06-pde
 - symbol: 'T_\mathrm{a}'
   name: temperature of the air beyond a face
@@ -5824,3 +6060,18 @@
   dim: M L^2 T^-2 Θ^-1
   unit: J/K
   home: T1/08-entropy
+- symbol: 'F'
+  name: Helmholtz energy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/10-free-energies
+- symbol: 'G'
+  name: Gibbs energy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/10-free-energies
+- symbol: 'W_\mathrm{av}'
+  name: available work
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/10-free-energies

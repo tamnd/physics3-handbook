@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-10-minimum.py in Vietnamese.
+'gas': 'khí'
+'energy (J)': 'năng lượng (J)'
+'(a)~the cylinder': '(a)~xilanh'
+'(b)~energy against entropy': '(b)~năng lượng và entropy giằng co'
+'(a) An upright cylinder. A piston with a heavy block on it closes a gas, and the height of the gas is marked h, 20 centimetres. (b) Three curves against the height of the piston, from 0 to 40 centimetres, in joules. The energy U is a straight line that rises from 0 to 50. The term minus T S falls from 34 at 5 centimetres through 0 at 20 to minus 17 at 40. Their sum F falls from 41 at 5 centimetres to a lowest value of 25 at 20 centimetres and then rises slowly to 32.': '(a) Một xilanh đứng. Pit-tông mang một khối nặng đậy kín khối khí, và độ cao của khí được ghi là h, 20 xentimét. (b) Ba đường theo độ cao của pit-tông, từ 0 tới 40 xentimét, tính bằng jun. Năng lượng U là đường thẳng đi lên từ 0 tới 50. Số hạng âm T S giảm từ 34 tại 5 xentimét, qua 0 tại 20, tới âm 17 tại 40. Tổng F của chúng giảm từ 41 tại 5 xentimét tới giá trị thấp nhất 25 tại 20 xentimét, rồi tăng chậm tới 32.'

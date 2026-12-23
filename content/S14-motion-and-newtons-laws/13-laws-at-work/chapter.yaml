@@ -1,0 +1,7 @@
+title: Newton's laws at work
+budget: 44
+concepts: [limiting-case, connected-bodies, atwood-machine]
+figures: [s14-13-opening, s14-13-predict, s14-13-method, s14-13-bucket, s14-13-train, s14-13-two-blocks, s14-13-atwood, s14-13-atwood-graph, s14-13-atwood-1784, s14-13-table-pulley, s14-13-table-start, s14-13-slope-pulley, s14-13-slope-example, s14-13-slope-band, s14-13-ms-slope, s14-13-ms-atwood, s14-13-ms-lift, s14-13-lab-setup, s14-13-lab-track, s14-13-lab-gap, s14-13-mis-tensions, s14-13-exr-mistake, s14-13-exr-two-hang, s14-13-exr-tractor, s14-13-exr-tow, s14-13-exr-lift, s14-13-exr-bench, s14-13-exr-crevasse, s14-13-exr-ramp, s14-13-exr-two-slopes, s14-13-exr-lab-y]
+sims: []
+data: []
+sources: [ling2016, atwood1784, urone2022, sokoloff1997, hestenes1992]

@@ -1,0 +1,83 @@
+# S14, chapter 7, fig:snd-a-against-m (sec:snd-pull-and-response). Part B of the class experiment: the same pull on
+# more and more mass. The reader sets the pull F and the mass m of the cart with its bars. (a) The acceleration
+# against the mass, with the curve a = F/m and the point at m. The shaded rectangle under the point has the area
+# m a, which is the same for every point on the curve. (b) The acceleration against 1/m, with the straight line
+# a = F (1/m) through the origin and the same point. The five dots are the simulated class readings of the still
+# figs/S14/s14-07-a-against-m.py, taken with a pull close to 0.40 N. The start values are 0.40 N and the bare cart,
+# 0.50 kg.
+inputs:
+  - key: F
+    label:
+      en: "Pull, <var>F</var> (N)"
+      vi: "Lực kéo, <var>F</var> (N)"
+    min: 0.1
+    max: 0.5
+    step: 0.01
+    start: 0.4
+  - key: m
+    label:
+      en: "Mass of the cart and its bars, <var>m</var> (kg)"
+      vi: "Khối lượng xe đẩy cùng các thanh kim loại, <var>m</var> (kg)"
+    min: 0.5
+    max: 1.5
+    step: 0.05
+    start: 0.5
+readout:
+  - key: a
+    label:
+      en: "Acceleration, <var>a</var>"
+      vi: "Gia tốc, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: invm
+    label:
+      en: "1/<var>m</var>"
+      vi: "1/<var>m</var>"
+    unit: "1/kg"
+    digits: 2
+  - key: ma
+    label:
+      en: "Product <var>m a</var>"
+      vi: "Tích <var>m a</var>"
+    unit: "kg m/s²"
+    digits: 2
+say:
+  apart:
+    en: "The dots are the class readings, taken with a pull close to 0.40 N. With {pull} N the curve and the line move away from them."
+    vi: "Các chấm là số đo của lớp, với lực kéo gần 0,40 N. Với {pull} N, đường cong và đường thẳng dời ra xa các chấm."
+  base:
+    en: "With no bars the cart has 0.50 kg. The pull of {pull} N gives it the acceleration a = {a} m/s²."
+    vi: "Khi không có thanh nào, xe đẩy nặng 0,50 kg. Lực kéo {pull} N cho nó gia tốc a = {a} m/s²."
+  double:
+    en: "The mass is twice that of the bare cart, so the acceleration is half as large, {a} m/s². The rectangle m a keeps its area, {ma} kg m/s²."
+    vi: "Khối lượng gấp đôi xe đẩy không có thanh, nên gia tốc chỉ còn một nửa, {a} m/s². Hình chữ nhật m a vẫn giữ diện tích {ma} kg m/s²."
+  triple:
+    en: "The mass is three times that of the bare cart, so the acceleration is a third as large, {a} m/s². The rectangle m a keeps its area, {ma} kg m/s²."
+    vi: "Khối lượng gấp ba xe đẩy không có thanh, nên gia tốc chỉ còn một phần ba, {a} m/s². Hình chữ nhật m a vẫn giữ diện tích {ma} kg m/s²."
+  other:
+    en: "On the left the point slides along a curve, and each rectangle m a has the same area, {ma} kg m/s². On the right it slides along a straight line through the origin."
+    vi: "Bên trái, điểm trượt theo một đường cong, và mọi hình chữ nhật m a có cùng diện tích {ma} kg m/s². Bên phải, điểm trượt theo một đường thẳng qua gốc tọa độ."
+# The values, from python3: a = F/m, 1/m and m a = F. The say is apart when the pull differs from 0.40 N by 0.05 N or
+# more; else base at 0.50 kg, double at 1.00 kg, triple at 1.50 kg and other between.
+checks:
+  # the start values: run B1 with the bare cart
+  - in: {}
+    out: {a: 0.8, invm: 2, ma: 0.4, say: base}
+  # run B3: twice the mass, half the acceleration
+  - in: {m: 1}
+    out: {a: 0.4, invm: 1, ma: 0.4, say: double}
+  # run B5: three times the mass, a third of the acceleration
+  - in: {m: 1.5}
+    out: {a: 0.26666666666666666, invm: 0.6666666666666666, ma: 0.4, say: triple}
+  - in: {m: 0.75}
+    out: {a: 0.5333333333333333, invm: 1.3333333333333333, ma: 0.4, say: other}
+  - in: {m: 1.25}
+    out: {a: 0.32, invm: 0.8, ma: 0.4, say: other}
+  - in: {F: 0.3}
+    out: {a: 0.6, invm: 2, ma: 0.3, say: apart}
+  - in: {F: 0.2, m: 0.8}
+    out: {a: 0.25, invm: 1.25, ma: 0.2, say: apart}
+  - in: {F: 0.5, m: 0.55}
+    out: {a: 0.9090909090909091, invm: 1.8181818181818181, ma: 0.5, say: apart}
+  - in: {F: 0.42, m: 1}
+    out: {a: 0.42, ma: 0.42, say: double}

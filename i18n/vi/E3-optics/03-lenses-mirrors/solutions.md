@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/03-lenses-mirrors/solutions.md
-source_hash: "9d7b4eec"
+source_hash: "50ba33ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,10 @@ reviewed_by: ""
 
 ## Bài tập
 
+::: answer exr:lns-fish-bowl
+(a) $s_\mathrm{i} = -\qty{4.09}{cm}$: ảnh ảo ở trong thành bể \qty{4.09}{cm}. (b) $m = 1{,}09$, lớn hơn 9 phần trăm. (c) $s_\mathrm{i} = -\qty{15}{cm}$, ngay chỗ con cá, với $m = 1{,}333$.
+:::
+
 ::: solution exr:lns-fish-bowl
 (a) Ánh sáng đi từ con cá tới mắt. Tâm bể nằm về phía con cá, bên trái thành bể. Vậy $R = -\qty{15}{cm}$, với $n_1 = 1{,}333$, $n_2 = 1$ và $s_\mathrm{o} = \qty{5.0}{cm}$. @eq:lns-surface cho
 $$ \frac{1}{s_\mathrm{i}} = \frac{1 - 1.333}{-15} - \frac{1.333}{5.0} = 0.0222 - 0.2666 = -\qty{0.2444}{cm^{-1}} , $$
@@ -84,6 +88,10 @@ nên $s_\mathrm{i} = -\qty{4.09}{cm}$. Ảnh là ảnh ảo, ở trong thành b�
 (c) Với $s_\mathrm{o} = \qty{15}{cm}$, $1/s_\mathrm{i} = 0{,}0222 - 0{,}0889 = -\qty{0.0667}{cm^{-1}}$, nên $s_\mathrm{i} = -\qty{15}{cm}$. Ảnh ở tâm, đúng chỗ con cá, và $m = 1{,}333 \times 15/15 = 1{,}333$. Các tia từ tâm gặp thành bể theo pháp tuyến và không bị bẻ, nên vị trí giữ nguyên. Nhưng con cá trông lớn hơn một phần ba.
 :::
 
+::: answer exr:lns-glass-rod
+(a) $s_\mathrm{i} = \qty{12.0}{cm}$, ảnh thật ở trong thanh. (b) $s_\mathrm{i} = -\qty{18.0}{cm}$, ảnh ảo ở trong nước. (c) $m = -1{,}0$ trong không khí và $m = +2{,}0$ dưới nước.
+:::
+
 ::: solution exr:lns-glass-rod
 (a) Trong không khí, $n_1 = 1$, $n_2 = 1{,}50$ và $R = +\qty{2.0}{cm}$. Khi đó $1/8{,}0 + 1{,}50/s_\mathrm{i} = 0{,}50/2{,}0 = 0{,}25$, nên $1{,}50/s_\mathrm{i} = 0{,}125$ và $s_\mathrm{i} = \qty{12.0}{cm}$. Ảnh là ảnh thật, ở trong thanh.
 
@@ -92,12 +100,20 @@ nên $s_\mathrm{i} = -\qty{4.09}{cm}$. Ảnh là ảnh ảo, ở trong thành b�
 (c) Trong không khí, $m = -(1 \times 12{,}0)/(1{,}50 \times 8{,}0) = -1{,}0$, ảnh thật và lộn ngược. Dưới nước, $m = -1{,}333 \times (-18{,}0)/(1{,}50 \times 8{,}0) = +2{,}0$, ảnh ảo và cùng chiều. Nước làm mất phần lớn độ bẻ tia ở mặt phân cách.
 :::
 
+::: answer exr:lns-bead
+(a) Ở sau hạt \qty{0.23}{mm}. (b) Ở sau giọt \qty{2.0}{mm}. (c) Ở khoảng tiêu điểm, cách thủy tinh \qty{0.23}{mm}.
+:::
+
 ::: solution exr:lns-bead
 (a) Tiêu điểm cách tâm $1{,}52 \times 1{,}0/(4 \times 0{,}52) = \qty{0.731}{mm}$, nên nằm sau hạt $0{,}731 - 0{,}50 = \qty{0.23}{mm}$.
 
 (b) Với giọt nước, tiêu điểm cách tâm $1{,}333 \times 4{,}0/(4 \times 0{,}333) = \qty{4.0}{mm}$, tức ở sau giọt \qty{2.0}{mm}.
 
 (c) Đảo chiều các tia. Ánh sáng từ một điểm tại tiêu điểm ló ra khỏi hạt thành chùm song song. Mắt hội tụ ánh sáng song song mà không phải điều tiết. Vì vậy vật phải đặt ở khoảng tiêu điểm, cách thủy tinh \qty{0.23}{mm}. Thấu kính tiêu cự ngắn như vậy làm vật nhỏ chiếm một góc lớn ở mắt. Chương 4 tìm số bội giác.
+:::
+
+::: answer exr:lns-ball-formula
+(a) Tiêu điểm cách tâm $nD/\big(4(n - 1)\big)$. (b) $s_\mathrm{i} = D(2 - n)/\big(4(n - 1)\big)$, bằng \qty{2.31}{mm} với quả cầu của @ex:lns-ball; khi $n > 2$ nó âm, và ánh sáng ló ra như từ một điểm trong quả cầu.
 :::
 
 ::: solution exr:lns-ball-formula
@@ -115,10 +131,18 @@ $$ \frac{D}{2} + \frac{D(2 - n)}{4(n - 1)} = \frac{2D(n - 1) + D(2 - n)}{4(n - 1
 Mặt trước có $R = D/2$ và tạo ảnh tại $nD/\big(2(n - 1)\big)$. Với mặt sau, có $R = -D/2$, ảnh đó là vật ảo tại $s_\mathrm{o} = D - nD/\big(2(n - 1)\big)$.
 :::
 
+::: answer exr:lns-lens-flip
+(a) $f = \qty{48.0}{mm}$ và $P = 20{,}8\ \mathrm{D}$. (b) $f = \qty{48.0}{mm}$, như cũ.
+:::
+
 ::: solution exr:lns-lens-flip
 (a) $1/f = 0{,}50 \times (1/40 + 1/60) = \qty{0.02083}{mm^{-1}}$, nên $f = \qty{48.0}{mm}$ và $P = 1/\qty{0.0480}{m} = 20{,}8\ \mathrm{D}$.
 
 (b) Mặt bán kính \qty{60}{mm} giờ đứng trước và lồi về phía ánh sáng, nên $R_1 = +\qty{60}{mm}$. Mặt bán kính \qty{40}{mm} lồi về phía ngược lại, nên $R_2 = -\qty{40}{mm}$. Khi đó $1/f = 0{,}50 \times (1/60 + 1/40)$, cùng tổng như trước, và $f = \qty{48.0}{mm}$.
+:::
+
+::: answer exr:lns-reading-glasses
+(a) $f = \qty{0.40}{m}$. (b) $s_\mathrm{i} = -\qty{0.67}{m}$, ảnh ảo, cùng chiều và lớn gấp 2,7 lần. (c) Mắt nhìn ảnh, và ảnh nằm xa hơn điểm gần nhất mà mắt này nhìn rõ được.
 :::
 
 ::: solution exr:lns-reading-glasses
@@ -129,10 +153,18 @@ Mặt trước có $R = D/2$ và tạo ảnh tại $nD/\big(2(n - 1)\big)$. Vớ
 (c) Mắt nhìn ảnh chứ không nhìn cuốn sách. Ảnh ở \qty{0.67}{m}, xa hơn điểm gần nhất mà mắt này nhìn rõ được, nên mắt thấy trang sách rõ nét.
 :::
 
+::: answer exr:lns-water-lens
+(a) $f = \qty{371}{mm}$. (b) Nước lấy đi phần lớn độ tụ của mặt trước của mắt; kính lặn giữ không khí ở trước mắt.
+:::
+
 ::: solution exr:lns-water-lens
 (a) Trong không khí, thấu kính có $(n - 1) = 0{,}52$. Dưới nước, thừa số là $1{,}52/1{,}333 - 1 = 0{,}140$. Các bán kính giữ nguyên, nên $f$ tăng $0{,}52/0{,}140$ lần: $f = 100 \times 0{,}52/0{,}140 = \qty{371}{mm}$.
 
 (b) Mắt hội tụ phần lớn ở mặt trước, giữa không khí và mắt. Chiết suất của mắt gần bằng chiết suất của nước. Vì vậy dưới nước, mặt này hầu như không bẻ ánh sáng. Mắt mất phần lớn độ tụ, và ảnh rơi xa phía sau võng mạc. Kính lặn giữ không khí ở trước mắt. Mặt kính phẳng không hội tụ, nên mắt làm việc như trong không khí.
+:::
+
+::: answer exr:lns-newton
+(a) $x_\mathrm{o}x_\mathrm{i} = f^2$. (b) $m = -f/x_\mathrm{o} = -x_\mathrm{i}/f$. (c) $x_\mathrm{i} = \qty{2.6}{mm}$ ở sau $F'$.
 :::
 
 ::: solution exr:lns-newton
@@ -145,6 +177,10 @@ Các số hạng $fx_\mathrm{o}$ và $fx_\mathrm{i}$ triệt tiêu, một số h
 (c) $x_\mathrm{o} = 1000 - 50 = \qty{950}{mm}$, nên $x_\mathrm{i} = 50^2/950 = \qty{2.6}{mm}$ ở sau $F'$.
 :::
 
+::: answer exr:lns-phone-close
+(a) $s_\mathrm{i} = \qty{4.439}{mm}$, nên thấu kính dịch \qty{0.189}{mm}. (b) $m = -0{,}0444$, và ảnh rộng \qty{1.02}{mm}. (c) Gấp 31 lần độ dịch khi chụp người ở \qty{3.0}{m}.
+:::
+
 ::: solution exr:lns-phone-close
 (a) $1/s_\mathrm{i} = 1/4{,}25 - 1/100$, nên $s_\mathrm{i} = \qty{4.439}{mm}$. Thấu kính phải dịch ra xa cảm biến \qty{0.189}{mm}.
 
@@ -153,12 +189,20 @@ Các số hạng $fx_\mathrm{o}$ và $fx_\mathrm{i}$ triệt tiêu, một số h
 (c) Với người ở \qty{3.0}{m}, thấu kính dịch \qty{6.0}{\micro m} (@ex:lns-phone), nên ảnh chụp cận cảnh cần độ dịch lớn gấp 31 lần. Điện thoại dùng một động cơ nhỏ để dịch thấu kính.
 :::
 
+::: answer exr:lns-projector-design
+(a) $m = -83{,}3$. (b) $s_\mathrm{o} = \qty{60.0}{mm}$ và $f = \qty{59.3}{mm}$. (c) Ra xa thấu kính.
+:::
+
 ::: solution exr:lns-projector-design
 (a) $m = -2000/24 = -83{,}3$.
 
 (b) $s_\mathrm{i} = \qty{5000}{mm}$, nên $s_\mathrm{o} = 5000/83{,}3 = \qty{60.0}{mm}$. Khi đó $1/f = 1/60{,}0 + 1/5000$, và $f = \qty{59.3}{mm}$.
 
 (c) Màn gần hơn có $s_\mathrm{i}$ nhỏ hơn, nên $1/s_\mathrm{o} = 1/f - 1/s_\mathrm{i}$ nhỏ hơn và $s_\mathrm{o}$ lớn hơn. Tấm tạo ảnh phải dịch ra xa thấu kính.
+:::
+
+::: answer exr:lns-bessel
+(a) $s_\mathrm{o}^2 - Ls_\mathrm{o} + fL = 0$, chỉ có nghiệm thực khi $L \ge 4f$. (b) $f = (L^2 - d^2)/(4L)$. (c) $d = \qty{223.6}{mm}$; thấu kính ở \qty{138.2}{mm} hoặc \qty{361.8}{mm}, với $m = -2{,}62$ và $m = -0{,}382$, có tích bằng 1,00.
 :::
 
 ::: solution exr:lns-bessel
@@ -175,12 +219,20 @@ Các nghiệm chỉ là số thực nếu $L^2 - 4fL \ge 0$, tức $L \ge 4f$.
 Thay $s_\mathrm{i} = L - s_\mathrm{o}$ vào công thức thấu kính mỏng. Bạn được một phương trình bậc hai đối với $s_\mathrm{o}$, phương trình này chỉ có nghiệm thực nếu biệt thức không âm.
 :::
 
+::: answer exr:lns-spoon
+(a) $s_\mathrm{i} = \qty{1.58}{cm}$ và $m = -0{,}053$, ảnh thật và lộn ngược. (b) $s_\mathrm{i} = -\qty{1.43}{cm}$ và $m = +0{,}048$, ảnh ảo và cùng chiều. (c) Mỗi ảnh khoảng 5 phần trăm khuôn mặt; một ảnh lộn ngược, một ảnh cùng chiều.
+:::
+
 ::: solution exr:lns-spoon
 (a) Mặt trong là gương cầu lõm có $f = \qty{1.5}{cm}$. Khi đó $1/s_\mathrm{i} = 1/1{,}5 - 1/30$, nên $s_\mathrm{i} = \qty{1.58}{cm}$ ở trước thìa, và $m = -1{,}58/30 = -0{,}053$. Ảnh là ảnh thật và lộn ngược.
 
 (b) Mặt lưng là gương cầu lồi có $f = -\qty{1.5}{cm}$. Khi đó $1/s_\mathrm{i} = -1/1{,}5 - 1/30$, nên $s_\mathrm{i} = -\qty{1.43}{cm}$, ở sau thìa, và $m = +0{,}048$. Ảnh là ảnh ảo và cùng chiều.
 
 (c) Hai ảnh gần như cùng độ lớn, khoảng 5 phần trăm khuôn mặt. Một ảnh lộn ngược, còn ảnh kia cùng chiều.
+:::
+
+::: answer exr:lns-mirror-surface
+(a) $1/s_\mathrm{o} + 1/s_\mathrm{i} = -2/R$, nên $f = -R/2$. (b) $s_\mathrm{i} = -s_\mathrm{o}$ và $m = +1$.
 :::
 
 ::: solution exr:lns-mirror-surface
@@ -191,12 +243,20 @@ $$ \frac{n_1}{s_\mathrm{o}} + \frac{-n_1}{-s_\mathrm{i}} = \frac{-n_1 - n_1}{R} 
 (b) Với $R \to \infty$, vế phải bằng không, nên $s_\mathrm{i} = -s_\mathrm{o}$ và $m = +1$. Ảnh là ảnh ảo, ở sau gương xa bằng vật ở trước gương, cùng chiều và cùng độ lớn, như ở Chương 2.
 :::
 
+::: answer exr:lns-dentist
+(a) $s_\mathrm{i} = -\qty{3.0}{cm}$. (b) $f = \qty{3.0}{cm}$, bán kính \qty{6.0}{cm}. (c) $s_\mathrm{i} = -\qty{15}{cm}$ và $m = +6{,}0$.
+:::
+
 ::: solution exr:lns-dentist
 (a) Ảnh cùng chiều và lớn gấp đôi có $m = +2{,}0$, nên $s_\mathrm{i} = -2{,}0 \times 1{,}5 = -\qty{3.0}{cm}$, ở sau gương.
 
 (b) $1/f = 1/1{,}5 - 1/3{,}0 = \qty{0.333}{cm^{-1}}$, nên $f = \qty{3.0}{cm}$ và $R = -2f = -\qty{6.0}{cm}$. Bán kính là \qty{6.0}{cm}.
 
 (c) $1/s_\mathrm{i} = 1/3{,}0 - 1/2{,}5 = -\qty{0.0667}{cm^{-1}}$, nên $s_\mathrm{i} = -\qty{15}{cm}$ và $m = +6{,}0$. Ảnh cùng chiều và lớn gấp sáu lần. Gần $F$, ảnh lớn lên rất nhanh.
+:::
+
+::: answer exr:lns-gap-lens
+(a) Ma trận có các hàng $(0{,}375; 50)$ và $(-0{,}0125; 1)$, tính bằng milimét. (b) $h_2 = \qty{1.5}{mm}$ và $\alpha_2 = -0{,}050$. (c) Tia gặp trục ở sau thấu kính \qty{80}{mm}, tại $F'$.
 :::
 
 ::: solution exr:lns-gap-lens
@@ -209,12 +269,20 @@ với độ dài tính bằng milimét.
 (c) Tia hạ xuống \qty{1.5}{mm} với độ dốc $0{,}050$, nên gặp trục sau thêm \qty{30}{mm}. Điểm đó ở sau thấu kính \qty{80}{mm}, tức tại $F'$, đúng như phải thế.
 :::
 
+::: answer exr:lns-order
+(a) $\mathsf{T}(50)\,\mathsf{L}(100)$ có đường chéo $0{,}5$ và $1$, còn $\mathsf{L}(100)\,\mathsf{T}(50)$ có $1$ và $0{,}5$. (b) Tích thứ nhất là thấu kính rồi khoảng không khí; tích thứ hai là khoảng không khí rồi thấu kính. Tia ở \qty{2}{mm} ló ra ở \qty{1}{mm} và ở \qty{2}{mm}.
+:::
+
 ::: solution exr:lns-order
 (a) Tính bằng milimét,
 $$ \mathsf{T}(50)\,\mathsf{L}(100) = \begin{pmatrix} 0.5 & 50 \\ -0.01 & 1 \end{pmatrix} , \qquad \mathsf{L}(100)\,\mathsf{T}(50) = \begin{pmatrix} 1 & 50 \\ -0.01 & 0.5 \end{pmatrix} . $$
 Hai tích khác nhau ở các phần tử trên đường chéo.
 
 (b) $\mathsf{T}(50)\,\mathsf{L}(100)$ biểu diễn ánh sáng gặp thấu kính rồi đi qua \qty{50}{mm} không khí. $\mathsf{L}(100)\,\mathsf{T}(50)$ biểu diễn ánh sáng đi qua \qty{50}{mm} không khí rồi gặp thấu kính. Tia song song ở \qty{2}{mm} rời hệ thứ nhất ở \qty{1}{mm} và rời hệ thứ hai ở \qty{2}{mm}.
+:::
+
+::: answer exr:lns-telephoto
+(a) $f = \qty{250}{mm}$. (b) Ở sau thấu kính thứ hai \qty{100}{mm}. (c) $H'$ nằm trước thấu kính thứ hai \qty{150}{mm}, ở ngoài vật kính. (d) \qty{130}{mm}, khoảng một nửa tiêu cự.
 :::
 
 ::: solution exr:lns-telephoto
@@ -227,12 +295,20 @@ Hai tích khác nhau ở các phần tử trên đường chéo.
 (d) Từ thấu kính thứ nhất tới tiêu điểm dài $30 + 100 = \qty{130}{mm}$, cỡ một nửa tiêu cự \qty{250}{mm}. Đó chính là ưu điểm của ống kính tele.
 :::
 
+::: answer exr:lns-det-one
+(a) $n_1/n_2$. (b) $(1/n) \times 1 \times n = 1$. (c) $M_{22} = 1/M_{11}$, nên ảnh lớn gấp $m$ lần thì các tia tới nó thoải hơn $m$ lần.
+:::
+
 ::: solution exr:lns-det-one
 (a) $\mathsf{S}$ có số không ở góc trên bên phải, nên định thức là tích các phần tử trên đường chéo, $1 \times n_1/n_2$.
 
 (b) Mặt thứ nhất có định thức $1/n$, khoảng trong thủy tinh có định thức 1, và mặt thứ hai có định thức $n/1$. Định thức của một tích bằng tích các định thức, nên thấu kính dày có định thức $(1/n) \times 1 \times n = 1$.
 
 (c) Định thức là $M_{11}M_{22} - M_{12}M_{21} = 1$. Với $M_{12} = 0$, ta có $M_{11}M_{22} = 1$, nên $M_{22} = 1/M_{11}$. Tia từ chân vật, với $h_1 = 0$, tới ảnh với $\alpha_2 = M_{22}\alpha_1 = \alpha_1/M_{11}$. Vậy ảnh lớn gấp $m$ lần thì các tia tới nó thoải hơn $m$ lần.
+:::
+
+::: answer exr:lns-ball-matrix
+(a) Tích của mặt sau, khoảng $2R$ và mặt trước. (b) Cả hai phần tử trên đường chéo bằng $(2 - n)/n$, và $f = nR/\big(2(n - 1)\big) = nD/\big(4(n - 1)\big)$, với định thức bằng 1. (c) Cả hai mặt phẳng chính đi qua tâm.
 :::
 
 ::: solution exr:lns-ball-matrix
@@ -250,10 +326,18 @@ Theo @eq:lns-system-focal, $f = -1/M_{21} = nR/\big(2(n - 1)\big)$. Với $R = D
 Nhân hai ma trận bên phải trước. Với câu (c), tìm chỗ tia đi vào song song với trục gặp trục, rồi lùi lại một khoảng $f$.
 :::
 
+::: answer exr:lns-lsa-scale
+(a) \qty{0.320}{mm} và \qty{1.28}{mm}. (b) Thấp hơn 1,2 phần trăm ở \qty{2.0}{mm} và 9,5 phần trăm ở \qty{4.0}{mm}.
+:::
+
 ::: solution exr:lns-lsa-scale
 (a) Luật $h^2$ cho $0{,}080 \times 4 = \qty{0.320}{mm}$ ở \qty{2.0}{mm} và $0{,}080 \times 16 = \qty{1.28}{mm}$ ở \qty{4.0}{mm}.
 
 (b) Ở \qty{2.0}{mm}, luật cho kết quả thấp hơn $0{,}004/0{,}324 = 1{,}2$ phần trăm. Ở \qty{4.0}{mm}, luật thấp hơn $0{,}135/1{,}415 = 9{,}5$ phần trăm. Luật đúng tốt ở độ cao nhỏ và sai ở rìa quả cầu, nơi các số hạng bậc $h^4$ lớn dần.
+:::
+
+::: answer exr:lns-water-drop
+(a) Ở sau giọt nước \qty{2.00}{mm}. (b) $z = \qty{3.12}{mm}$ tính từ tâm, tức ở sau giọt nước \qty{1.12}{mm}. (c) Các tia cắt trục ở sau giọt nước từ \qty{1.1}{mm} tới \qty{2.0}{mm}, không nằm trên lá. Vì vậy ánh sáng tại mặt lá không tập trung nhiều.
 :::
 
 ::: solution exr:lns-water-drop
@@ -264,12 +348,20 @@ Nhân hai ma trận bên phải trước. Với câu (c), tìm chỗ tia đi và
 (c) Giọt nước nằm trên lá, nên lá ở ngay mặt sau giọt nước. Các tia cắt trục ở sau giọt nước trong khoảng từ \qty{1.1}{mm} tới \qty{2.0}{mm}. Tại mặt lá, ánh sáng còn trải trên phần lớn bề rộng giọt nước, nên không tập trung nhiều. Giọt nước được giữ cao hơn mặt lá, chẳng hạn nhờ lông tơ trên lá, có thể đưa tiêu điểm xuống đúng mặt lá.
 :::
 
+::: answer exr:lns-achromat-design
+(a) $P_1 = +11{,}57\ \mathrm{D}$ và $P_2 = -6{,}57\ \mathrm{D}$, nên $f_1 = \qty{86.5}{mm}$ và $f_2 = -\qty{152.3}{mm}$. (b) $R = \qty{89.4}{mm}$. (c) $R_2 = -\qty{1.67}{m}$, gần như phẳng.
+:::
+
 ::: solution exr:lns-achromat-design
 (a) $P = 1/(\qty{0.200}{m}) = 5{,}00\ \mathrm{D}$ và $V_1 - V_2 = 27{,}74$. Theo @eq:lns-achromat, $P_1 = 5{,}00 \times 64{,}17/27{,}74 = +11{,}57\ \mathrm{D}$ và $P_2 = -5{,}00 \times 36{,}43/27{,}74 = -6{,}57\ \mathrm{D}$. Các tiêu cự là $f_1 = \qty{86.5}{mm}$ và $f_2 = -\qty{152.3}{mm}$.
 
 (b) Với hai mặt bằng nhau, $R_1 = R$ và $R_2 = -R$, @eq:lns-lensmaker cho $P_1 = 2(n - 1)/R$. Vậy, với $P_1$ chưa làm tròn, $R = 2 \times 0{,}5168/(\qty{11.566}{m^{-1}}) = \qty{89.4}{mm}$.
 
 (c) Mặt thứ nhất của thấu kính flint có bán kính $-\qty{89.4}{mm}$. @eq:lns-lensmaker cho $1/R_2 = 1/R_1 - P_2/(n - 1) = -11{,}19 + 6{,}57/0{,}62005 = -0{,}60\ \mathrm{m}^{-1}$. Vậy $R_2 = -\qty{1.67}{m}$, và mặt cuối gần như phẳng.
+:::
+
+::: answer exr:lns-stop-down
+(a) Giảm 8 lần. (b) Dài gấp bốn. (c) $\Delta f$ giữ nguyên, nhưng các viền màu ở chỗ hội tụ tốt nhất hẹp đi một nửa.
 :::
 
 ::: solution exr:lns-stop-down
@@ -280,12 +372,20 @@ Nhân hai ma trận bên phải trước. Với câu (c), tìm chỗ tia đi và
 (c) Độ chênh $\Delta f = f/V_\mathrm{d}$ giữa tiêu điểm lam và tiêu điểm đỏ không đổi, vì nó chỉ phụ thuộc thấu kính. Nhưng các nón sáng hẹp đi một nửa, nên viền màu ở chỗ nét nhất cũng hẹp đi một nửa.
 :::
 
+::: answer exr:lns-lab-intercepts
+(a) $f = \qty{101.1}{mm}$. (b) Hệ số góc khác $-1$ ít hơn sai số của nó; bài thực hành cố định nó ở $-1$ và báo cáo $f = \qty{101.8}{mm} \pm \qty{0.2}{mm}$. (c) Ảnh cao \qty{20.9}{mm} ở \qty{150}{mm} và \qty{1.70}{mm} ở \qty{700}{mm}, cả hai đều lộn ngược.
+:::
+
 ::: solution exr:lns-lab-intercepts
 (a) Đường thẳng $1/s_\mathrm{i} = 9{,}78 - 0{,}989/s_\mathrm{o}$, tính bằng $\mathrm{m}^{-1}$, bằng không tại $1/s_\mathrm{o} = 9{,}78/0{,}989 = 9{,}89\ \mathrm{m}^{-1}$. Điều này cho $f = \qty{101.1}{mm}$.
 
 (b) Hai giao điểm chỉ bằng nhau khi hệ số góc là $-1$. Hệ số góc khớp được khác $-1$ ít hơn sai số của nó. Vậy chênh lệch giữa \qty{102.3}{mm} và \qty{101.1}{mm} đến từ sự phân tán của số đọc. Bài thực hành cố định hệ số góc ở $-1$, như lí thuyết nói, và báo cáo $f = \qty{101.8}{mm} \pm \qty{0.2}{mm}$, nằm giữa hai giá trị.
 
 (c) Ở $s_\mathrm{o} = \qty{150}{mm}$, $m = -314/150 = -2{,}09$, nên ảnh cao \qty{20.9}{mm} và lộn ngược. Ở $s_\mathrm{o} = \qty{700}{mm}$, $m = -119/700 = -0{,}170$, nên ảnh cao \qty{1.70}{mm}.
+:::
+
+::: answer exr:lns-exif
+(a) \qty{9.6}{mm}. (b) \qty{2.8}{mm}.
 :::
 
 ::: solution exr:lns-exif

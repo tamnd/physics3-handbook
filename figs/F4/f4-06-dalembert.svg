@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.22pt" height="141.01pt" viewBox="0 0 378.22 141.01">
 <!-- figure f4-06-dalembert from figs/F4/f4-06-dalembert.py, function dalembert; fig:pde-dalembert -->
-<metadata id="m3-figure">{"name": "f4-06-dalembert", "source": "figs/F4/f4-06-dalembert.py", "function": "dalembert", "labels": ["fig:pde-dalembert"], "sha256": "db5ccbc4d28043620e1e51278ff2493492d24c3fa55f2c87cd5172bfab55b957", "alt": "(a) A string from minus 32.4 to 32.4 cm, with the displacement in millimetres. A dashed narrow bump 2 mm high sits at the middle at time zero. At 0.3 ms two highlighted bumps, each 1 mm high and the same width, sit at about minus 13 and plus 13 cm. (b) The plane of position and time, time upwards to 0.6 ms. Two straight lines start together at the middle at time zero and run apart, one to each side; a dashed level at 0.3 ms crosses them at two dots."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-dalembert", "source": "figs/F4/f4-06-dalembert.py", "function": "dalembert", "labels": ["fig:pde-dalembert"], "sha256": "142ca3c06c6f88a6f65933818d174b1f70e04b26443390472a4a2b6b7c5d7e50", "alt": "(a) A string from minus 32.4 to 32.4 cm, with the displacement in millimetres. A dashed narrow bump 2 mm high sits at the middle at time zero. At 0.3 ms two highlighted bumps, each 1 mm high and the same width, sit at about minus 13 and plus 13 cm. (b) The plane of position and time, time upwards to 0.6 ms. Two straight lines start together at the middle at time zero and run apart, one to each side; a dashed level at 0.3 ms crosses them at two dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

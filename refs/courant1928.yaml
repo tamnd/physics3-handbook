@@ -1,0 +1,11 @@
+key: courant1928
+type: article
+authors: [Richard Courant, Kurt Friedrichs, Hans Lewy]
+title: "Über die partiellen Differenzengleichungen der mathematischen Physik"
+journal: Mathematische Annalen
+volume: 100
+year: 1928
+pages: "32-74"
+doi: 10.1007/BF01448839
+open: false
+note: The paper, in German, that replaces the equations of physics by difference equations on a grid and asks when the grid answer tends to the true one. It finds the condition on the time step for the wave equation that now carries the three names. F4 Chapter 6 uses it for the stable step.

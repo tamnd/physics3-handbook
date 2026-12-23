@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-Newton stated the second law in 1687, as the second of the laws of motion of his *Principia* [@newton1999]. In words, it says that a change of motion is proportional to the force impressed, and that it takes place along the line of that force. For Newton the "motion" of a body was its quantity of motion, the mass times the velocity. So for a body of fixed mass his law says what @sec:snd-law says: the change of velocity follows the net force, in size and in direction. The short form $F_\text{net} = m a$ came later, when the laws were written in algebra.
+Newton stated the second law in 1687, as the second of the laws of motion of his *Principia* [@newton1999]. In words, a change of motion is proportional to the force impressed, and it takes place along the line of that force. For Newton the "motion" of a body was its quantity of motion, the mass times the velocity. So for a body of fixed mass his law matches @sec:snd-law: the change of velocity follows the net force, in size and direction. The short form $F_\text{net} = m a$ came later, when the laws were written in algebra.
 
-Newton also used the idea of mass as inertia that @sec:snd-mass describes. From 1799 to 2019 the unit of mass was a piece of metal. In 1889 a cylinder of platinum and iridium near Paris became the kilogram, and every balance in the world was set, through a chain of copies, against it. Since 20 May 2019 a fixed value of the Planck constant defines the kilogram, and a laboratory can find it with a Kibble balance [@bipm2019].
+Newton also used the idea of mass as inertia that @sec:snd-mass describes. From 1799 to 2019 the unit of mass was a piece of metal. In 1889 a cylinder of platinum and iridium near Paris became the kilogram. Every balance in the world was set against it, through a chain of copies. Since 20 May 2019 a fixed value of the Planck constant defines the kilogram, and a laboratory can find it with a Kibble balance [@bipm2019].
 
-Newton also tested the equality of the mass from a balance and the mass from a push, with pendulums of different materials. The satellite MICROSCOPE tested it in orbit from 2016 to 2018, with bodies of titanium and of platinum, and found no difference to a few parts in $10^{15}$ [@touboul2022].
+Newton also tested the equality of the mass from a balance and the mass from a push, with pendulums of different materials. From 2016 to 2018 the satellite MICROSCOPE tested it in orbit with bodies of titanium and platinum. It found no difference to a few parts in $10^{15}$ [@touboul2022].
 
-The idea that a constant force gives a constant velocity is old, and it is close to the physics of Aristotle. Halloun and Hestenes found it in many students before and after a first course [@halloun1985], and Clement found the related idea that motion needs a force in its direction [@clement1982]. Thornton and Sokoloff showed that demonstrations with written predictions, as in the class experiment and the lab of this chapter, change these ideas more than lectures do [@sokoloff1997].
+The idea that a constant force gives a constant velocity is old, and it is close to the physics of Aristotle. Halloun and Hestenes found it in many students before and after a first course [@halloun1985]. Clement found the related idea that motion needs a force in its direction [@clement1982]. Sokoloff and Thornton showed that demonstrations with written predictions, like the class experiment and the lab here, change these ideas more than lectures do [@sokoloff1997].
 
 ## Uses today
 
@@ -35,4 +35,4 @@ On the space station, SLAMMD measures the mass of the crew with a known force, a
 
 ## Where it goes
 
-Chapter 8 shows that forces come in pairs, and it turns the forces of step 2 of the method into a full free-body diagram. Chapter 9 uses the second law for a falling body: the pull of the Earth gives every mass the acceleration $g$, so the weight is $m g$. Chapter 10 treats the friction of the examples, and Chapter 11 the drag of the air that grows with the speed. Chapter 13 uses the method for two bodies tied by a string. Volume M1 states the laws of motion in its Chapter 3, with the second law for vectors and with momentum.
+Chapter 8 shows that forces come in pairs, and it turns the forces of step 2 of the method into a full free-body diagram. Chapter 9 uses the second law for a falling body. The pull of the Earth gives every mass the acceleration $g$, so the weight is $m g$. Chapter 10 treats the friction of the examples, and Chapter 11 the drag of the air that grows with the speed. Chapter 13 uses the method for two bodies tied by a string. Volume M1 states the laws of motion in its Chapter 3, with the second law for vectors and with momentum.

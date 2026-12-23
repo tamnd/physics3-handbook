@@ -1,0 +1,9 @@
+# The labels of figs/S14/s14-12-k-example.py in Vietnamese.
+'(a)~light load': '(a)~vật nhẹ'
+'(b)~heavy load': '(b)~vật nặng hơn'
+'0.200 kg': '0,200 kg'
+'0.500 kg': '0,500 kg'
+'cm': 'cm'
+'$15.0\,\mathrm{cm}$': '$15{,}0\,\mathrm{cm}$'
+'$21.0\,\mathrm{cm}$': '$21{,}0\,\mathrm{cm}$'
+'Two panels. In each, a spring hangs from a beam beside a ruler in centimetres from 0 to 25, and a dashed line marks the bottom of the spring with no load. (a) A small stack of masses marked 0.200 kg; a dimension arrow to the right of the spring is marked 15.0 cm. (b) A larger stack marked 0.500 kg; the spring is longer, and its dimension arrow is marked 21.0 cm.': 'Hai hình. Ở mỗi hình, một lò xo treo vào một thanh dầm bên cạnh một thước chia xentimét từ 0 đến 25, và một đường nét đứt đánh dấu đầu dưới của lò xo khi không treo vật. (a) Một chồng quả nặng nhỏ ghi 0,200 kg; một mũi tên kích thước bên phải lò xo ghi 15,0 cm. (b) Một chồng lớn hơn ghi 0,500 kg; lò xo dài hơn, và mũi tên kích thước của nó ghi 21,0 cm.'

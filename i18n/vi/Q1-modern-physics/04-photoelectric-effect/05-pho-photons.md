@@ -1,7 +1,7 @@
 ---
 title: "Photon: đếm ánh sáng"
 source: content/Q1-modern-physics/04-photoelectric-effect/05-pho-photons.md
-source_hash: "23a7a686"
+source_hash: "78de706b"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Năm 1909 Geoffrey Taylor, một nhà nghiên cứu trẻ ở Cambridge, chụp 
 
 Máy ảnh hiện đại đếm từng photon cho thấy ảnh được tạo dần như thế nào, @fig:pho-photon-buildup. Mỗi photon cho một chấm, tại một chỗ ngẫu nhiên. Xác suất có một chấm tại một chỗ tỉ lệ với cường độ của sóng tại chỗ đó. Với 20 chấm thì chưa có hình mẫu nào; với 2000 chấm thì các vân hiện ra. Photon và sóng không phải là hai lí thuyết mà một trong hai là sai: sóng cho xác suất, còn photon cho sự kiện. Tập Q2 phát triển quy tắc này.
 
-::: figure fig:pho-photon-buildup {fig=q1-04-photon-buildup width=1 interactive=photon-buildup}
+::: figure fig:pho-photon-buildup {fig=q1-04-photon-buildup width=1}
 Một mô phỏng, không phải một phép đo: ảnh của hai khe, được tạo từ từng photon. Mỗi photon rơi vào một chỗ được chọn ngẫu nhiên với xác suất tỉ lệ với cường độ của sóng. Từ trái sang phải, 20, 200, 2000 và 20000 photon, và biểu đồ tần suất của 20000 photon cùng cường độ của sóng (đường cong).
 :::
 

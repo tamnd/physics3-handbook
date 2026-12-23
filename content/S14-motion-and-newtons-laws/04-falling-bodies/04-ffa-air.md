@@ -2,21 +2,21 @@
 title: When air matters
 ---
 
-@sec:ffa-galileo states that all bodies fall with the same acceleration when there is no air. In a room there is air. Drop a coin and a feather together, and the coin reaches the floor long before the feather. This section shows that the air causes the difference, and not the mass of the body. It ends on the Moon, where there is no air, and finds $g$ of the Moon from a film.
+@sec:ffa-galileo states that all bodies fall with the same acceleration when there is no air, but a room is full of air. Drop a coin and a feather together, and the coin reaches the floor long before the feather. Is the cause the air, or the mass of the body? This section shows that it is the air. It ends on the Moon, where there is no air, and finds $g$ of the Moon from a film.
 
 ## The push of the air
 
-A body that moves through the air pushes the air out of its way, and the air pushes back on the body. This push of the air is the drag. It acts against the motion, so on a falling body it points up. The drag grows with the speed, and it grows with the area of the body that faces the motion. Chapter 11 measures it.
+A body that moves through the air pushes the air out of its way, and the air pushes back on the body. This push of the air is the drag, and it acts against the motion, so on a falling body it points up. The drag grows with the speed, and it grows with the area of the body that faces the motion. Chapter 11 measures it.
 
-A coin is small and heavy for its size. When it falls for a metre or two, the drag on it stays small, and it falls with almost the acceleration $g$. A feather is light and has a large area. The drag on it soon becomes as large as its weight. Then it stops speeding up, and it drifts down at a slow, steady speed. @fig:ffa-feather-coin (a) shows the two falls in air.
+A coin is small and heavy for its size. When it falls for a metre or two, the drag on it stays small, and it falls with almost the acceleration $g$. A feather is light and has a large area, so the drag on it soon becomes as large as its weight. Then it stops speeding up and drifts down at a slow, steady speed. @fig:ffa-feather-coin (a) shows the two falls in air.
 
-To remove the air, put the coin and the feather in a long glass tube and pump the air out. Turn the tube upside down. The coin and the feather now fall together, side by side, as @fig:ffa-feather-coin (b) shows. The weights of the two bodies did not change when the air went out. Only the drag went away.
+To remove the air, put the coin and the feather in a long glass tube and pump the air out. Turn the tube upside down, and the coin and the feather now fall together, side by side, as @fig:ffa-feather-coin (b) shows. The weights of the two bodies did not change when the air went out; only the drag went away.
 
 ::: figure fig:ffa-feather-coin {fig=s14-04-feather-coin width=1}
 A coin and a feather released together from rest, shown at equal times. (a) In air, the coin falls with almost the acceleration $g$, and the feather drifts down slowly. (b) In a glass tube with the air pumped out, the two fall side by side.
 :::
 
-You can see the same effect with a sheet of paper, as in @fig:ffa-paper. Drop a book and a flat sheet of paper from the same height: the book lands first, and the paper slides and flutters. Now crumple the same sheet into a tight ball and drop it with the book. The two land almost together. The mass of the paper is the same in both drops, but the crumpled sheet shows a much smaller area to the air. Last, put the flat sheet on top of the book and drop them. The book pushes the air out of the way of the paper, and the paper stays on the book all the way down.
+You can see the same effect with a sheet of paper, as in @fig:ffa-paper. Drop a book and a flat sheet of paper from the same height: the book lands first, and the paper slides and flutters. Now crumple the same sheet into a tight ball and drop it with the book, and the two land almost together. The mass of the paper is the same in both drops, but the crumpled sheet shows a much smaller area to the air. Last, put the flat sheet on top of the book and drop them. The book pushes the air out of the way of the paper, and the paper stays on the book all the way down.
 
 ::: figure fig:ffa-paper {fig=s14-04-paper width=1}
 Three drops of a sheet of paper with a book, each shown at the instant when the book lands. (a) A flat sheet is still high in the air. (b) The same sheet crumpled into a ball is almost on the floor beside the book. (c) A flat sheet on top of the book lands with it.
@@ -32,13 +32,13 @@ So this book leaves out the air for a stone, a ball, a coin or a phone that fall
 
 The Moon has no air. On 2 August 1971, near the end of the last moonwalk of Apollo 15, the commander David Scott stood in front of the television camera. He held a geological hammer in his right hand and a falcon feather in his left [@jones1996]. He said that the Moon was a good place to confirm a discovery of Galileo about falling bodies. He released the two together, and they hit the ground at the same time. "How about that!", said Scott, and he added that the result agreed with the findings of "Mr. Galileo".
 
-The hammer had a mass of \qty{1.32}{kg} [@jones1996]. A gyrfalcon feather that matches the one Scott used has a mass of \qty{1.19}{g} [@jones1996], so the hammer was about 1100 times heavier than the feather. In air the feather would drift down for many seconds. On the Moon the two fell side by side, as @fig:ffa-apollo-drop shows.
+The hammer had a mass of \qty{1.32}{kg} [@jones1996]. A gyrfalcon feather that matches the one Scott used has a mass of \qty{1.19}{g} [@jones1996], so the hammer was about 1100 times heavier than the feather. In air the feather would drift down for many seconds, but on the Moon the two fell side by side, as @fig:ffa-apollo-drop shows.
 
 ::: figure fig:ffa-apollo-drop {fig=s14-04-apollo-drop width=1}
-The hammer and the feather dropped together on the Moon by David Scott of Apollo 15 in 1971 [@jones1996]. They are shown at five times of the fall of \qty{1.20}{s}: frames 0, 9, 18, 27 and 36 of the film, at 30 frames per second. The release height is 2.9 hammer lengths, each \qty{0.39}{m}. The drawing shows the places that a constant acceleration gives, not places read from the film.
+The hammer and the feather dropped together on the Moon by David Scott of Apollo 15 in 1971 [@jones1996]. They are shown at five times of the fall of \qty{1.20}{s}. These are frames 0, 9, 18, 27 and 36 of the film, at 30 frames per second. The release height is 2.9 hammer lengths, each \qty{0.39}{m}. The drawing shows the places that a constant acceleration gives, not places read from the film.
 :::
 
-The film of the drop also gives the acceleration. The Apollo Lunar Surface Journal reports that the hammer took 36 frames of the film to fall, at 30 frames per second, and that it started 2.9 hammer lengths above the ground [@jones1996]. The hammer is \qty{0.39}{m} long. The worked example uses these values, with the uncertainties that a reader of a film must allow: one frame at each end of the count, and a tenth of a hammer length in the height.
+The film of the drop also gives the acceleration. The Apollo Lunar Surface Journal reports that the hammer took 36 frames of the film to fall, at 30 frames per second. It started 2.9 hammer lengths above the ground [@jones1996], and the hammer is \qty{0.39}{m} long. The worked example uses these values, with the uncertainties that a reader of a film must allow. These are one frame at each end of the count, and a tenth of a hammer length in the height.
 
 ::: example ex:ffa-moon-g (The acceleration of free fall on the Moon)
 The hammer of Apollo 15 falls from rest for 36 frames of a film that takes 30 frames per second. It starts 2.9 hammer lengths above the ground, and the hammer is \qty{0.39}{m} long. Find the acceleration of free fall on the Moon, $g_\mathrm{M}$, with its uncertainty.
@@ -70,13 +70,13 @@ The graph also tests the data. An early NASA report gave the height of the drop 
 
 ## The same drop on the Earth and on the Moon
 
-$g$ on the Earth is \const{g}, about six times $g_\mathrm{M}$. For a drop from rest through a height $h$, the time is $t = \sqrt{2h/g}$ (@sec:ffa-g, math3:S15, Chapter 2). The same drop of \qty{1.13}{m} takes $t = \sqrt{2 \times \qty{1.131}{m} / \const{g}} = \qty{0.480}{s}$ on the Earth, and $\sqrt{2 \times \qty{1.131}{m} / \qty{1.62}{m/s^2}} = \qty{1.18}{s}$ on the Moon. @fig:ffa-moon-earth shows the two drops side by side. In the moving version you set the height and watch the two drops.
+How much longer does the same drop take on the Moon? $g$ on the Earth is \const{g}, about six times $g_\mathrm{M}$. For a drop from rest through a height $h$, the time is $t = \sqrt{2h/g}$ (@sec:ffa-g, math3:S15, Chapter 2). The same drop of \qty{1.13}{m} takes $t = \sqrt{2 \times \qty{1.131}{m} / \const{g}} = \qty{0.480}{s}$ on the Earth, and $\sqrt{2 \times \qty{1.131}{m} / \qty{1.62}{m/s^2}} = \qty{1.18}{s}$ on the Moon. @fig:ffa-moon-earth shows the two drops side by side. In the moving version you set the height and watch the two drops.
 
 ::: figure fig:ffa-moon-earth {fig=s14-04-moon-earth width=1 interactive=ffa-moon-earth}
 The same drop of \qty{1.13}{m} from rest on the Earth and on the Moon, with the place of the body each \qty{0.1}{s}. On the Earth the body lands after \qty{0.480}{s}, and on the Moon after \qty{1.18}{s}. The acceleration on the Moon is about one sixth of $g$, and the time is about 2.5 times longer.
 :::
 
-The ratio of the times is the square root of the ratio of the accelerations: $\sqrt{\const{g} / \qty{1.62}{m/s^2}} = 2.46$. The time does not grow six times, because the time goes as the square root of $1/g$. Astronauts on the Moon saw a dropped tool fall slowly, but it still fell with a constant acceleration, the same for the hammer and the feather.
+The ratio of the times is the square root of the ratio of the accelerations: $\sqrt{\const{g} / \qty{1.62}{m/s^2}} = 2.46$. The time does not grow six times, because the time goes as the square root of $1/g$. Astronauts on the Moon saw a dropped tool fall slowly. It still fell with a constant acceleration, though, the same for the hammer and the feather.
 
 ::: check chk:ffa-air
 1. A coin and a sheet of paper fall in air. Name the force that makes the paper fall more slowly, and say how crumpling the paper changes it.

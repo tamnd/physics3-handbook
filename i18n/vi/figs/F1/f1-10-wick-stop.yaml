@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-10-wick-stop.py in Vietnamese.
+'$t$ (min)': '$t$ (phút)'
+'$h$ (cm)': '$h$ (cm)'
+'$h_\text{J}$': '$h_\text{J}$'
+'root law': 'định luật căn bậc hai'
+'A graph of the height h of the wet front in centimetres, from 0 to 16 up, against the time t in minutes, from 0 to 60 across. A solid curve in the accent rises fast at first, reaches about 6 cm after 4 minutes and comes close to a dotted level line at 12 cm, marked h J, near the end. A dashed curve, marked root law, follows it at first and then rises above it and leaves the top of the graph after about 17 minutes.': 'Đồ thị của độ cao h của mặt ướt tính bằng xentimét, từ 0 đến 16 theo chiều dọc, theo thời gian t tính bằng phút, từ 0 đến 60 theo chiều ngang. Một đường cong liền màu nhấn lúc đầu đi lên nhanh, đạt khoảng 6 cm sau 4 phút, và ở gần cuối thì tới gần một đường ngang chấm chấm tại 12 cm, đánh dấu h J. Một đường cong nét đứt, đánh dấu định luật căn bậc hai, lúc đầu đi theo nó, rồi lên cao hơn nó và ra khỏi đỉnh của đồ thị sau khoảng 17 phút.'

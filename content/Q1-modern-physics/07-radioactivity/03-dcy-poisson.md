@@ -2,7 +2,7 @@
 title: Random decays and Poisson counts
 ---
 
-Hold a Geiger counter near a weak source and listen. The clicks come at uneven times, sometimes three close together and then a long gap. A count over ten seconds gives 38, the next one 45, the next 31. If each nucleus decays at random by the law of Section 2, how much should such counts scatter? F2 gave the answer as a rule for counts, the Poisson law (@sec:dis-poisson). This section derives that law from the decay of single nuclei. Then it tests the law on the counts of 1910 with a single number, the $\chi^2$ of the table.
+Hold a Geiger counter near a weak source and listen. The clicks come at uneven times, sometimes three close together and then a long gap. A count over ten seconds gives 38, the next one 45, the next 31. If each nucleus decays at random by the law of @sec:dcy-decay-law, how much should such counts scatter? F2 gave the answer as a rule for counts, the Poisson law (@sec:dis-poisson). This section derives that law from the decay of single nuclei. Then it tests the law on the counts of 1910 with a single number, the $\chi^2$ of the table.
 
 ## From single decays to a count
 

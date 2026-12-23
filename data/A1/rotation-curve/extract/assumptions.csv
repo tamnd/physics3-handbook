@@ -1,0 +1,10 @@
+paper,quantity,value,where
+Eilers et al. 2019,R_sun (kpc),8.122 +- 0.031,the distance from the Sun to the Galactic center $R_{\odot} = 8.122 \pm 0.031$~kpc \citep{gravity2018}
+Eilers et al. 2019,z_sun (kpc),0.025,its height above the Galactic plane $z_{\odot}\approx0.025$~kpc
+Eilers et al. 2019,"Sun velocity (v_x, v_y, v_z) relative to the Galactic centre (km/s)","-11.1, 245.8, 7.8","$v_{\odot,x}\approx -11.1\,\rm km\,s^{-1}$, $v_{\odot,y}\approx 245.8\,\rm km\,s^{-1}$, and $v_{\odot,z}\approx 7.8\,\rm km\,s^{-1}$"
+Eilers et al. 2019,"v_c(R_sun) (km/s), result",229.0 +- 0.2,"$v_{\rm c}(R_{\odot}) = (229.0 \pm 0.2) {\rm\,km\,s^{-1}}$"
+Eilers et al. 2019,"dv_c/dR (km/s/kpc), result",-1.7 +- 0.1,"with a derivative of $(-1.7\pm0.1)\rm\,km\,s^{-1}\,kpc^{-1}$"
+McClure-Griffiths and Dickey 2016,R_0 (kpc),8.5,where we use IAU standard values of $R_0 = 8.5$ kpc and $\Theta_0 = 220~{\rm km~s^{-1}}$.
+McClure-Griffiths and Dickey 2016,Theta_0 (km/s),220,where we use IAU standard values of $R_0 = 8.5$ kpc and $\Theta_0 = 220~{\rm km~s^{-1}}$.
+McClure-Griffiths and Dickey 2016,"fit Theta(R)/Theta_0 = a R/R_0 + b, both quadrants","a = 0.171, b = 0.889",$\Theta(R)/\Theta_0 = 0.171 (R/R_0) + 0.889$
+McClure-Griffiths and Dickey 2016,"HI data: resolution, channel width","1 arcmin, 0.83 km/s","resolution of $1\arcmin$ with rms noise of 2 K of brightness temperature, $T_b$, in each $0.83~{\rm km~s^{-1}}$ velocity channel"

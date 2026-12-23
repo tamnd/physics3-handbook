@@ -670,6 +670,49 @@ number of nuclei or of counts: số hạt nhân hoặc số đếm
 current or intensity relative to its first value: dòng điện hoặc cường độ so với giá trị ban đầu
 half-life: chu kì bán rã
 mean life: thời gian sống trung bình
+decay constant of the parent: hằng số phóng xạ của hạt nhân mẹ
+decay constant of the daughter: hằng số phóng xạ của hạt nhân con
+number of nuclei of the parent: số hạt nhân mẹ
+number of nuclei of the daughter: số hạt nhân con
+activity of the parent: độ phóng xạ của hạt nhân mẹ
+activity of the daughter: độ phóng xạ của hạt nhân con
+time at which the daughter has the most nuclei: thời điểm hạt nhân con có nhiều hạt nhất
+Q value of a decay: năng lượng toả ra Q của một phân rã
+Q value of an alpha decay: năng lượng toả ra Q của phân rã alpha
+Q value of a beta-minus decay: năng lượng toả ra Q của phân rã beta trừ
+mass of a neutral atom: khối lượng của nguyên tử trung hoà
+mass excess of an atom: độ dư khối của một nguyên tử
+kinetic energy of the alpha particle: động năng của hạt alpha
+absorbed dose: liều hấp thụ
+equivalent dose: liều tương đương
+radiation weighting factor: trọng số bức xạ
+ratio of lead-206 to lead-204 at the start: tỉ số chì 206 trên chì 204 lúc ban đầu
+ratio of lead-207 to lead-204 at the start: tỉ số chì 207 trên chì 204 lúc ban đầu
+mean number of counts in an interval of a record: số đếm trung bình trong một khoảng của bản ghi
+efficiency of a counter: hiệu suất của máy đếm
+count rate of the background: tốc độ đếm của phông
+count rate of the salt with the background: tốc độ đếm của muối cùng phông
+counted rate of a counter with a dead time: tốc độ đếm được của máy đếm có thời gian chết
+activity per gram of potassium chloride: độ phóng xạ trên mỗi gam kali clorua
+# Q1 Modern Physics, chapter 8
+wave number of a line in vacuum: số sóng của một vạch trong chân không
+wavelength in vacuum: bước sóng trong chân không
+refractive index of air: chiết suất của không khí
+Rydberg constant of hydrogen: hằng số Rydberg của hiđrô
+Balmer constant: hằng số Balmer
+whole number of the lower level of a line: số nguyên của mức dưới của một vạch
+principal quantum number: số lượng tử chính
+whole number of a third level: số nguyên của một mức thứ ba
+term of the level n: số hạng của mức n
+term of the level m: số hạng của mức m
+term of the level k: số hạng của mức k
+principal quantum number of the first level of a jump: số lượng tử chính của mức đầu của một bước nhảy
+principal quantum number of the last level of a jump: số lượng tử chính của mức cuối của một bước nhảy
+energy of the level n: năng lượng của mức n
+radius of the orbit n: bán kính của quỹ đạo n
+speed of the electron on the orbit n: tốc độ của electron trên quỹ đạo n
+orbit frequency of the orbit n: tần số quỹ đạo của quỹ đạo n
+charge radius of the proton: bán kính điện tích của proton
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -893,5 +936,28 @@ thermal diffusivity: hệ số khuếch tán nhiệt
 time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
 swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
 depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e
+
+# F4 chapter 6, The equations of physics
+
+"concentration, an amount per volume; also the displacement of a string, which enters each wave equation linearly": nồng độ, lượng trên một đơn vị thể tích; cũng là độ dịch chuyển của sợi dây, vào mỗi phương trình sóng một cách tuyến tính
+flux, an amount that crosses a unit of area in a unit of time: thông lượng, lượng đi qua một đơn vị diện tích trong một đơn vị thời gian
+diffusivity: hệ số khuếch tán
+area of the cross section of a tube or a slab: diện tích tiết diện của ống hoặc tấm
+width of a profile, the root of the mean square distance from its centre: bề rộng của phân bố, căn của trung bình bình phương khoảng cách tới tâm
+length over which a profile spreads, or length of a pipe: chiều dài mà phân bố lan ra, hoặc chiều dài của ống
+speed of a wave: tốc độ sóng
+"diameter of a string; also the thermal skin depth of a periodic wave of heat": đường kính của sợi dây; cũng là độ sâu thấm nhiệt của sóng nhiệt tuần hoàn
+pressure of the still air: áp suất của không khí đứng yên
+rate of change of u at the start, the starting velocity of a string in the units of u per second: tốc độ biến thiên của u lúc đầu, vận tốc ban đầu của sợi dây theo đơn vị của u trên giây
+heat released per unit volume and time: nhiệt toả ra trên một đơn vị thể tích và thời gian
+heat transfer coefficient of a face: hệ số truyền nhiệt của một mặt
+heat kernel, the profile of a unit point release: nhân nhiệt, phân bố của một lượng đơn vị thả tại một điểm
+angular frequency of the swing of the surface temperature: tần số góc của dao động nhiệt độ bề mặt
+swing of the surface temperature, half the range from the coldest to the warmest: biên độ nhiệt độ bề mặt, nửa khoảng từ lạnh nhất tới ấm nhất
+ratio of the time step to the time in which heat crosses one grid cell: tỉ số giữa bước thời gian và thời gian nhiệt đi qua một ô lưới
+factor by which one time step multiplies a pattern on a grid: thừa số mà một bước thời gian nhân vào một dạng trên lưới
+temperature of the air beyond a face: nhiệt độ của không khí bên ngoài một mặt
+angle that a heater strip subtends: góc mà dải đốt chắn
+"time in units of the diffusion time, D t/L^2": thời gian theo đơn vị thời gian khuếch tán, D t/L^2
 entropy: entropy
 change of the entropy: độ biến thiên entropy

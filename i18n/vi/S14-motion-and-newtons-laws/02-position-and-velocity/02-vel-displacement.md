@@ -1,16 +1,16 @@
 ---
 title: Độ dịch chuyển và quãng đường
 source: content/S14-motion-and-newtons-laws/02-position-and-velocity/02-vel-displacement.md
-source_hash: "e7209b88"
+source_hash: "e06268fc"
 translator: agent
 reviewed_by: ""
 ---
 
-Khi một vật chuyển động, vị trí của nó thay đổi. Mục này cho hai cách để nói vật đã đi bao xa. Một cách có dấu và cách kia thì không.
+Khi một vật chuyển động, vị trí của nó thay đổi, và có hai cách để nói vật đã đi bao xa. Một cách có dấu, cách kia thì không.
 
 ## Sự thay đổi của vị trí
 
-Một vật chuyển động từ vị trí $x_\text{initial}$ tới vị trí $x_\text{final}$. **Độ dịch chuyển** của nó là sự thay đổi vị trí của nó:
+Một vật chuyển động từ vị trí $x_\text{initial}$ tới vị trí $x_\text{final}$. **Độ dịch chuyển** là sự thay đổi vị trí của vật:
 $$ \Delta x = x_\text{final} - x_\text{initial}. $$
 Kí hiệu $\Delta$, chữ cái Hi Lạp delta viết hoa, có nghĩa là "sự thay đổi của". Luôn lấy giá trị cuối trừ giá trị đầu, không bao giờ làm ngược lại.
 
@@ -27,18 +27,18 @@ Vị trí đầu là $+\qty{4}{m}$ và vị trí cuối là \qty{-2}{m}, nên
 $$ \Delta x = \qty{-2}{m} - (+\qty{4}{m}) = \qty{-6}{m}. $$
 Quả bóng đã đi \qty{6}{m} theo chiều âm.
 
-Kiểm tra: trên đường thẳng, từ $+4$ tới $0$ là \qty{4}{m} và từ $0$ tới $-2$ là thêm \qty{2}{m}, nên quả bóng đã đi $4 + 2 = 6$ mét, về phía âm.
+Kiểm tra: trên đường thẳng, từ $+4$ tới $0$ là \qty{4}{m} và từ $0$ tới $-2$ là thêm \qty{2}{m}. Vậy quả bóng đã đi $4 + 2 = 6$ mét, về phía âm.
 :::
 
 ## Quãng đường đi được
 
 **Quãng đường đi được** $s$ là độ dài của đường đi, đo dọc theo đường đi. Nó tính mọi mét mà vật đi, theo chiều nào cũng vậy, nên nó không bao giờ âm. Nó không có dấu và không có chiều.
 
-Hai đại lượng này bằng nhau về độ lớn với một điều kiện: vật chuyển động theo một chiều và không quay lại. Khi đó $s$ bằng độ lớn của $\Delta x$. Nếu vật quay lại, dù chỉ một lần, thì $s$ lớn hơn độ lớn của $\Delta x$. Vậy quãng đường đi được không bao giờ nhỏ hơn độ lớn của độ dịch chuyển.
+Khi nào $s$ bằng độ lớn của $\Delta x$? Chỉ khi vật chuyển động theo một chiều và không quay lại. Nếu vật quay lại, dù chỉ một lần, thì $s$ lớn hơn độ lớn của $\Delta x$. Vậy quãng đường đi được không bao giờ nhỏ hơn độ lớn của độ dịch chuyển.
 
 ## Một chuyến đi rồi về
 
-Một con chó đứng cạnh chủ của nó. Người chủ ném một quả bóng đi \qty{30}{m} dọc một lối đi thẳng, và con chó chạy tới chỗ quả bóng. Trên đường về con chó dừng lại sau \qty{20}{m} để đánh hơi bãi cỏ. @fig:vel-there-and-back cho thấy chuyến đi trong một hệ quy chiếu có gốc ở người chủ và chiều dương hướng về phía quả bóng.
+Một chuyến đi có quay lại cho thấy hai đại lượng khác nhau thế nào. Một con chó đứng cạnh chủ, và người chủ ném một quả bóng đi \qty{30}{m} dọc một lối đi thẳng. Con chó chạy tới chỗ quả bóng, nhưng trên đường về nó dừng lại sau \qty{20}{m} để đánh hơi bãi cỏ. @fig:vel-there-and-back cho thấy chuyến đi trong một hệ quy chiếu có gốc ở người chủ và chiều dương hướng về phía quả bóng.
 
 ::: figure fig:vel-there-and-back {fig=s14-02-there-and-back width=0.9}
 Chuyến đi của con chó, nhìn từ trên xuống dọc theo trục $x$. Đường đi màu xám đi ra \qty{30}{m} tới quả bóng và quay về \qty{20}{m}; nó được vẽ thành hai đường chỉ để thấy được cả hai phần. Mũi tên màu nhấn là độ dịch chuyển, từ điểm đầu tới điểm cuối.

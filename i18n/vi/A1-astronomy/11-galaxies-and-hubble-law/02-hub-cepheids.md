@@ -62,7 +62,7 @@ Bây giờ định luật trở nên dễ hiểu: sao Cepheid có bán kính l�
 
 Năm 1913, Ejnar Hertzsprung dùng chuyển động riêng của các sao Cepheid gần thay cho thị sai [@hertzsprung1913]. Tính trung bình, các sao gần hơn chuyển động nhanh hơn trên bầu trời, nên chuyển động của một nhóm sao cho khoảng cách trung bình của nhóm. Với điểm không này, ông đưa ra khoảng cách đầu tiên đến Đám Mây Magellan Nhỏ. Về sau Shapley cũng cố định điểm không theo cùng cách thống kê ấy, từ một nhúm sao Cepheid trong đĩa Ngân Hà [@trimble1995, p. 1140]. Đây là điểm không mà Hubble dùng cho M31.
 
-Điểm không ấy sai, như Walter Baade phát hiện sau khi ông hướng kính thiên văn mới 200 inch vào M31. Các sao Cepheid trong đĩa Ngân Hà hóa ra sáng hơn điểm không cũ hơn một cấp sao [@trimble1995, p. 1141]. Mọi khoảng cách tính từ sao Cepheid đều đã quá nhỏ, kể cả M31, như các ví dụ dưới đây cho thấy.
+Điểm không ấy sai, như Walter Baade phát hiện sau khi ông hướng kính thiên văn mới 200 inch vào M31. Các sao Cepheid trong đĩa Ngân Hà hóa ra sáng hơn mức mà điểm không cũ cho đến hơn một cấp sao [@trimble1995, p. 1141]. Mọi khoảng cách tính từ sao Cepheid đều đã quá nhỏ, kể cả M31, như các ví dụ dưới đây cho thấy.
 
 Ngày nay Gaia đo trực tiếp thị sai của hàng trăm sao Cepheid trong Ngân Hà. @fig:hub-pl-gaia dùng 230 sao trong số đó, mỗi sao có thị sai lớn hơn sai số ít nhất mười lần [@cruzreyes2023; @vallenari2023]. Với thị sai $\varpi$ tính bằng mili giây cung, @eq:dst-parallax và @eq:dst-distance-modulus cho cấp sao tuyệt đối
 $$ M_V = m_V - A_V + 5 \log_{10}\varpi - 10 , $$ {#eq:hub-mv-parallax}

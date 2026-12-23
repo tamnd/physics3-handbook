@@ -16,11 +16,11 @@ A police speed camera that measures the average speed over a stretch of road wor
 
 The speedometer of a car and the speed of a runner in a phone app give values at an instant. The speedometer counts the turns of a wheel in a short time. The app takes positions from GPS about once each second and finds the slope of a short chord.
 
-Air traffic control and ships at sea use relative velocity all the time. A pilot reads the speed of the plane relative to the air, but the time of the trip depends on the speed relative to the ground. With a tail wind the two speeds add, and with a head wind they subtract.
+Air traffic control and ships at sea use relative velocity all the time. A pilot reads the speed of the plane relative to the air. The time of the trip depends on its speed relative to the ground. With a tail wind the two speeds add, and with a head wind they subtract.
 
 ## Other books
 
-- The free OpenStax text treats position, displacement and average and instantaneous velocity at the level of a first course at university [@ling2016, Chapter 3], and relative motion in its Section 4.5.
+- The free OpenStax text treats position, displacement and average and instantaneous velocity at the level of a first course at university [@ling2016, Chapter 3]. Its Section 4.5 treats relative motion.
 - The study of McDermott and her colleagues shows the errors that students make when they read position-time graphs, with tasks that a class can try [@mcdermott1987].
 
 ## Talk about it
@@ -32,4 +32,4 @@ Air traffic control and ships at sea use relative velocity all the time. A pilot
 
 ## Where it goes
 
-The velocity at an instant, read as the slope of a tangent, is the idea on which the rest of the book stands. Chapter 3 reads the slope of a velocity-time graph as an acceleration, with the same tangents and chords. Chapter 5 adds velocities in two dimensions, as arrows, for boats in a current and planes in a wind. The toy car and Tracker return in Chapter 6, where a cart that coasts slows down, and in Chapter 7, where a pull speeds it up. M1 Mechanics writes the slope of the tangent as a derivative, $v = \mathrm{d}x/\mathrm{d}t$, and adds velocities between frames in three dimensions at the level of a first course at university.
+The velocity at an instant, read as the slope of a tangent, is the idea on which the rest of the book stands. Chapter 3 reads the slope of a velocity-time graph as an acceleration, with the same tangents and chords. Chapter 5 adds velocities in two dimensions, as arrows, for boats in a current and planes in a wind. The toy car and Tracker return in Chapter 6, where a coasting cart slows down, and in Chapter 7, where a pull speeds it up. M1 Mechanics writes the slope of the tangent as a derivative, $v = \mathrm{d}x/\mathrm{d}t$. It adds velocities between frames in three dimensions, at the level of a first course at university.

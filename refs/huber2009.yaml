@@ -1,0 +1,12 @@
+key: huber2009
+type: article
+authors: [M. L. Huber, R. A. Perkins, A. Laesecke, D. G. Friend, J. V. Sengers, M. J. Assael, I. N. Metaxa, E. Vogel, R. Mareš, K. Miyagawa]
+title: "New International Formulation for the Viscosity of H2O"
+journal: Journal of Physical and Chemical Reference Data
+volume: 38
+number: 2
+year: 2009
+pages: 101-125
+doi: 10.1063/1.3088050
+open: false
+note: The formulation of the viscosity of water and steam that the IAPWS adopted in 2008, fitted to measurements over a wide range of temperature and pressure. The NIST WebBook computes the viscosity of liquid water from it. B1 Chapter 8 cites it for the viscosity of water in the data set water-properties.

@@ -42,12 +42,12 @@ assert round(RHO["atomic nucleus"] / 1e17, 2) == 2.29
 assert round(RHO["neutron star"] / 1e17, 2) == 3.85
 assert round(RHO["neutron star"] / RHO["white dwarf (Sirius B)"] / 1e8, 1) == 1.4
 
-ALT = ("A vertical scale of density in kilograms per cubic metre, in steps of a factor of a hundred from 100 at "
-       "the bottom to 10 to the power 18 at the top. Dots on the scale, from the bottom: water at 1000, the Sun "
-       "on average just above it at 1410, the centre of the Sun at 150 000, and a white dwarf, Sirius B, at 2.7 "
-       "billion. Then comes a long empty stretch up to an atomic nucleus at 2.3 times 10 to the 17 and a neutron "
-       "star, highlighted, at 3.9 times 10 to the 17. A double arrow beside the stretch runs from the white "
-       "dwarf to the neutron star and is marked times 1.4 times 10 to the 8.")
+ALT = ("A vertical scale of density in kilograms per cubic metre, in steps of a factor of a hundred from 100 at the "
+       "bottom to 10 to the power 18 at the top. Dots on the scale, from the bottom: water at 1000, the Sun on "
+       "average just above it at 1410, the centre of the Sun at 150 000, and a white dwarf, Sirius B, at 2.7 "
+       "billion. Then comes a long empty stretch up to an atomic nucleus at 2.3 times 10 to the 17 and a "
+       "neutron star, highlighted, at 3.9 times 10 to the 17. An arrow from the white dwarf to the neutron star is "
+       "marked as a factor of 1.4 times 10 to the 8.")
 
 LO, HI, K = 2.0, 18.0, 0.42      # the range of the scale (log10 of kg/m^3) and its length per power of ten
 

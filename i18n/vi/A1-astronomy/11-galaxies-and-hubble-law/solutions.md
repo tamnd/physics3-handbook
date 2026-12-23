@@ -88,7 +88,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:hub-trial-period
-(a) Ô (c). (b) 91,84, 90,42 và 91,12 chu trình. (c) Chừng $+0{,}7$ và $-0{,}7$ chu trình.
+(a) Ô (c). (b) 91,84; 90,42 và 91,12 chu trình. (c) Chừng $+0{,}7$ và $-0{,}7$ chu trình.
 :::
 
 ::: solution exr:hub-trial-period

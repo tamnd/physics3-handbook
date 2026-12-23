@@ -1,0 +1,124 @@
+# S14, chapter 13, fig:nla-atwood (sec:nla-atwood). Two bottles, m1 on the left and m2 on the right, on a light string
+# that does not stretch over a light smooth pulley, with no air drag and g = 9.81 m/s^2. With the axis of m1 up and
+# the axis of m2 down, a = (m2 - m1) g / (m1 + m2) (eq:nla-atwood-a) and F_T = 2 m1 m2 g / (m1 + m2)
+# (eq:nla-atwood-t); a negative a means that m1 goes down. The slider x moves the bottles from rest: the heavier one
+# has fallen x, the lighter one has risen x, after t = sqrt(2 x / |a|) with the speed sqrt(2 |a| x). With equal masses
+# nothing moves, and the time is infinite (null). The start values, 0.50 kg and 0.60 kg, are ex:nla-atwood-bottles and
+# the still figs/S14/s14-13-atwood.py (M1, M2, AT_* of figs/S14/_s14_13a.py).
+inputs:
+  - key: m1
+    label:
+      en: "Mass of bottle 1, <var>m</var><sub>1</sub> (kg)"
+      vi: "Khối lượng của chai 1, <var>m</var><sub>1</sub> (kg)"
+    min: 0.1
+    max: 1.5
+    step: 0.01
+    start: 0.5
+  - key: m2
+    label:
+      en: "Mass of bottle 2, <var>m</var><sub>2</sub> (kg)"
+      vi: "Khối lượng của chai 2, <var>m</var><sub>2</sub> (kg)"
+    min: 0.1
+    max: 1.5
+    step: 0.01
+    start: 0.6
+  - key: x
+    label:
+      en: "Fall of the heavier bottle, <var>x</var> (m)"
+      vi: "Quãng rơi của chai nặng hơn, <var>x</var> (m)"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: a
+    label:
+      en: "Acceleration, <var>m</var><sub>2</sub> down, <var>a</var>"
+      vi: "Gia tốc, <var>m</var><sub>2</sub> đi xuống, <var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 3
+  - key: FT
+    label:
+      en: "Tension, <var>F</var><sub>T</sub>"
+      vi: "Lực căng, <var>F</var><sub>T</sub>"
+    unit: "N"
+    digits: 3
+  - key: W1
+    label:
+      en: "Weight of bottle 1"
+      vi: "Trọng lượng của chai 1"
+    unit: "N"
+    digits: 3
+  - key: W2
+    label:
+      en: "Weight of bottle 2"
+      vi: "Trọng lượng của chai 2"
+    unit: "N"
+    digits: 3
+  - key: t
+    label:
+      en: "Time to fall <var>x</var>, <var>t</var>"
+      vi: "Thời gian rơi quãng <var>x</var>, <var>t</var>"
+    unit: "s"
+    digits: 3
+  - key: v
+    label:
+      en: "Speed, <var>v</var>"
+      vi: "Tốc độ, <var>v</var>"
+    unit: "m/s"
+    digits: 3
+  - key: tf
+    label:
+      en: "Free fall over <var>x</var> takes"
+      vi: "Rơi tự do quãng <var>x</var> mất"
+    unit: "s"
+    digits: 3
+say:
+  down2:
+    en: "The heavier bottle, m2, goes down and pulls m1 up, both with a = {a} m/s², less than g. The tension, FT = {FT} N, lies between the two weights, {W1} N and {W2} N. From rest, m2 falls {X} m in {t1} s, where a free fall takes {tf1} s. This holds for a light string that does not stretch, a light smooth pulley and no air drag."
+    vi: "Chai nặng hơn, m2, đi xuống và kéo m1 đi lên, cả hai với a = {a} m/s², nhỏ hơn g. Lực căng FT = {FT} N nằm giữa hai trọng lượng, {W1} N và {W2} N. Từ lúc đứng yên, m2 rơi {X} m trong {t1} s, còn rơi tự do mất {tf1} s. Điều này đúng với dây nhẹ, không giãn, ròng rọc nhẹ và trơn, và không có lực cản của không khí."
+  down1:
+    en: "Now m1 is the heavier bottle, so it goes down and pulls m2 up. With the axis of m2 down, a = {a} m/s² comes out negative. The tension, FT = {FT} N, lies between the two weights, {W2} N and {W1} N. From rest, m1 falls {X} m in {t1} s, where a free fall takes {tf1} s. This holds for a light string that does not stretch, a light smooth pulley and no air drag."
+    vi: "Bây giờ m1 là chai nặng hơn, nên nó đi xuống và kéo m2 đi lên. Với trục của m2 hướng xuống, a = {a} m/s² ra số âm. Lực căng FT = {FT} N nằm giữa hai trọng lượng, {W2} N và {W1} N. Từ lúc đứng yên, m1 rơi {X} m trong {t1} s, còn rơi tự do mất {tf1} s. Điều này đúng với dây nhẹ, không giãn, ròng rọc nhẹ và trơn, và không có lực cản của không khí."
+  equal:
+    en: "The two masses are equal, so a = 0 and the bottles stay at rest. The string holds up each weight: FT = m1 g = m2 g = {FT} N. Nothing falls, so the time to fall any distance is infinite. This holds for a light string that does not stretch, a light smooth pulley and no air drag."
+    vi: "Hai khối lượng bằng nhau, nên a = 0 và hai chai đứng yên. Dây đỡ đúng trọng lượng của mỗi chai: FT = m1 g = m2 g = {FT} N. Không chai nào rơi, nên thời gian rơi một quãng bất kỳ là vô hạn. Điều này đúng với dây nhẹ, không giãn, ròng rọc nhẹ và trơn, và không có lực cản của không khí."
+  big2:
+    en: "Here m2 is much heavier than m1, so m2 falls almost freely: a = {a} m/s² comes close to g = {g} m/s². The tension, FT = {FT} N, comes close to twice the weight of m1, 2 m1 g = {T2} N. This holds for a light string that does not stretch, a light smooth pulley and no air drag."
+    vi: "Ở đây m2 nặng hơn m1 nhiều, nên m2 rơi gần như tự do: a = {a} m/s² gần bằng g = {g} m/s². Lực căng FT = {FT} N gần bằng hai lần trọng lượng của m1, 2 m1 g = {T2} N. Điều này đúng với dây nhẹ, không giãn, ròng rọc nhẹ và trơn, và không có lực cản của không khí."
+  big1:
+    en: "Here m1 is much heavier than m2, so m1 falls almost freely: a = {a} m/s² is negative, and its size comes close to g = {g} m/s². The tension, FT = {FT} N, comes close to twice the weight of m2, 2 m2 g = {T2} N. This holds for a light string that does not stretch, a light smooth pulley and no air drag."
+    vi: "Ở đây m1 nặng hơn m2 nhiều, nên m1 rơi gần như tự do: a = {a} m/s² là số âm, và độ lớn của nó gần bằng g = {g} m/s². Lực căng FT = {FT} N gần bằng hai lần trọng lượng của m2, 2 m2 g = {T2} N. Điều này đúng với dây nhẹ, không giãn, ròng rọc nhẹ và trơn, và không có lực cản của không khí."
+# The values, from python3 with g = 9.81 m/s^2, the same steps as the model. 0.50 and 0.60 kg: a = 0.8918181818181816,
+# F_T = 5.350909090909091, a fall of 1.0 m in 1.4975345011248067 s at 1.3355284960031228 m/s, a free fall of 1.0 m in
+# 0.4515236409857309 s; 0.10 and 1.50 kg: a = 8.58375, F_T = 1.8393750000000002 (2 m1 g = 1.962 N).
+checks:
+  # the start values, ex:nla-atwood-bottles, at rest: a = 0.8918 m/s^2, F_T = 5.351 N, weights 4.905 N and 5.886 N
+  - in: {}
+    out: {a: 0.8918181818181816, FT: 5.350909090909091, W1: 4.905, W2: 5.886, dir: 1, t: 0, v: 0, t1: 1.4975345011248067, tf1: 0.4515236409857309, say: down2}
+  # the fall of 1.0 m: 1.498 s, 1.336 m/s, where a free fall takes 0.452 s
+  - in: {x: 1}
+    out: {t: 1.4975345011248067, v: 1.3355284960031228, tf: 0.4515236409857309, moved: 1, say: down2}
+  - in: {x: 0.5}
+    out: {t: 1.0589168008061642, v: 0.9443612559916791, tf: 0.3192754284070505}
+  # the masses swapped: the same tension, a negative, m1 goes down
+  - in: {m1: 0.6, m2: 0.5}
+    out: {a: -0.8918181818181816, FT: 5.350909090909091, dir: -1, say: down1}
+  - in: {m1: 0.6, m2: 0.5, x: 1}
+    out: {a: -0.8918181818181816, t: 1.4975345011248067, v: 1.3355284960031228, say: down1}
+  # the first limiting case, equal masses: a = 0, F_T = m g, nothing falls
+  - in: {m1: 0.5, m2: 0.5}
+    out: {a: 0, FT: 4.905, W1: 4.905, dir: 0, t: 0, t1: null, say: equal}
+  - in: {m1: 0.5, m2: 0.5, x: 0.4}
+    out: {a: 0, FT: 4.905, moved: 0, t: null, v: 0, say: equal}
+  # the second limiting case, m2 much heavier: a near g, F_T near 2 m1 g = 1.962 N
+  - in: {m1: 0.1, m2: 1.5}
+    out: {a: 8.58375, FT: 1.8393750000000002, T2: 1.9620000000000002, t1: 0.4826990761706643, say: big2}
+  - in: {m1: 1.5, m2: 0.1, x: 1}
+    out: {a: -8.58375, FT: 1.8393750000000002, t: 0.4826990761706643, v: 4.14336819507994, say: big1}
+  # m2 = 3 m1: a = g / 2 and F_T = 1.5 m1 g
+  - in: {m1: 0.5, m2: 1.5}
+    out: {a: 4.905, FT: 7.3575, t1: 0.638550856814101, say: down2}
+  # a ratio a little under 5 is not yet called much heavier
+  - in: {m1: 0.1, m2: 0.49}
+    out: {a: 6.484576271186442, FT: 1.6294576271186443, say: down2}

@@ -498,7 +498,7 @@
   term:
     en: "Hooke's law"
     vi: định luật Hooke
-  home: S14/12-springs-and-materials
+  home: S14/12-springs-and-materials/01-spr-hooke
   prerequisites: [force-s14]
 - id: spring-constant-s14
   term:
@@ -506,53 +506,58 @@
     vi: độ cứng
   forms:
     en: [spring constants]
-  home: S14/12-springs-and-materials
+  home: S14/12-springs-and-materials/01-spr-hooke
   prerequisites: [hookes-law-s14]
 - id: limit-of-proportionality
   term:
     en: limit of proportionality
-  home: S14/12-springs-and-materials
+    vi: giới hạn tỉ lệ
+  home: S14/12-springs-and-materials/01-spr-hooke
   prerequisites: [hookes-law-s14]
 - id: elastic-limit
   term:
     en: elastic limit
     vi: giới hạn đàn hồi
-  home: S14/12-springs-and-materials
+  home: S14/12-springs-and-materials/01-spr-hooke
   prerequisites: [hookes-law-s14]
 - id: tension-s14
   term:
     en: tension
     vi: lực căng
-  home: S14/12-springs-and-materials
+  home: S14/12-springs-and-materials/03-spr-tension
   prerequisites: [force-s14]
 - id: stress
   term:
     en: stress
     vi: ứng suất
-  home: S14/12-springs-and-materials
+  home: S14/12-springs-and-materials/04-spr-materials
   prerequisites: [force-s14]
 - id: strain
   term:
     en: strain
     vi: biến dạng tỉ đối
-  home: S14/12-springs-and-materials
+  home: S14/12-springs-and-materials/04-spr-materials
   prerequisites: []
 - id: youngs-modulus
   term:
     en: "Young's modulus"
-  home: S14/12-springs-and-materials
+    vi: suất Young
+  home: S14/12-springs-and-materials/04-spr-materials
   prerequisites: [stress, strain]
 - id: limiting-case
   term:
     en: limiting case
+    vi: trường hợp giới hạn
   forms:
     en: [limiting cases]
-  home: S14/13-laws-at-work
+    vi: [các trường hợp giới hạn]
+  home: S14/13-laws-at-work/01-nla-method
   prerequisites: []
 - id: connected-bodies
   term:
     en: connected bodies
-  home: S14/13-laws-at-work
+    vi: hệ vật liên kết
+  home: S14/13-laws-at-work/02-nla-connected
   prerequisites: [newtons-second-law-s14, tension-s14]
 - id: atwood-machine
   term:
@@ -560,5 +565,5 @@
     vi: máy Atwood
   forms:
     en: [Atwood machines]
-  home: S14/13-laws-at-work
+  home: S14/13-laws-at-work/03-nla-atwood
   prerequisites: [connected-bodies]

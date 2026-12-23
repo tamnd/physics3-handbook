@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-10-trinity-fits.py in Vietnamese.
+'$t$ (ms)': '$t$ (ms)'
+'exponent 2/5': 'số mũ 2/5'
+'exponent free, 0.390': 'số mũ tự do, 0,390'
+'A graph of R over t to the power 2/5, in metres per second to the power 2/5, from 400 to 700 up, against the time t in milliseconds on a log axis, from 0.05 to 100 across. A hollow dot at 0.1 ms lies near 440. The other dots lie between about 560 and 620: they are highest between 0.4 and 2 ms and fall slowly to about 560 at 60 ms. A level line in the accent near 584 is marked exponent 2/5. A grey line falls slowly from about 610 at 0.2 ms to about 560 at 70 ms, and is marked exponent free, 0.390.': 'Đồ thị của R chia cho t mũ 2/5, theo mét trên giây mũ 2/5, từ 400 đến 700 theo chiều dọc, theo thời gian t theo mili giây trên một trục logarit, từ 0,05 đến 100 theo chiều ngang. Một chấm rỗng tại 0,1 ms nằm gần 440. Các chấm khác nằm giữa khoảng 560 và 620: chúng cao nhất giữa 0,4 và 2 ms và giảm chậm tới khoảng 560 tại 60 ms. Một đường nằm ngang màu nhấn gần 584 ghi số mũ 2/5. Một đường màu xám giảm chậm từ khoảng 610 tại 0,2 ms tới khoảng 560 tại 70 ms, và ghi số mũ tự do, 0,390.'

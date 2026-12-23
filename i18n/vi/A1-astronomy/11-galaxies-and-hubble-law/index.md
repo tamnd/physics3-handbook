@@ -1,7 +1,7 @@
 ---
 title: Thiên hà và định luật Hubble
 source: content/A1-astronomy/11-galaxies-and-hubble-law/index.md
-source_hash: "72be347f"
+source_hash: "ff5252d8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Trường Sâu Đầu Tiên của Webb: đám thiên hà SMACS 0723 trong ánh sáng hồng ngoại gần, chụp bằng Kính viễn vọng Không gian James Webb, công bố ngày 12 tháng 7 năm 2022 [@esawebb2022smacs]. Bên trái là toàn bộ bức ảnh, rộng chừng 2,3′, vẽ ở dạng âm bản để chỗ sáng hiện thành chỗ tối. Bên phải là ô nhỏ của ảnh trái, phóng to. Gần như mọi đốm đều là một thiên hà. Điểm có sáu tia là một ngôi sao trong Ngân Hà, gần hơn rất nhiều. Vòng tròn đánh dấu thiên hà 4590, có dịch chuyển đỏ $z = 8{,}498$ [@carnall2023]. Nguồn ảnh: NASA, ESA, CSA và STScI (CC BY 4.0). Ảnh được chuyển sang xám, lấy trung bình theo khối 16 x 16 điểm ảnh (2 x 2 ở ảnh phóng to) và vẽ ở dạng âm bản.
 :::
 
-@fig:hub-opening phủ một mảng trời rộng chừng 2,3′, nhỏ hơn một hạt cát cầm ở tầm tay. Thế mà nó chứa hàng nghìn đốm, và gần như mỗi đốm là một thiên hà gồm nhiều ngôi sao [@esawebb2022smacs]. Vệt mờ nhỏ trong vòng tròn là thiên hà 4590. Ánh sáng từ nó đến nơi đã bị kéo dãn $1 + z = 9{,}5$ lần (@eq:spc-redshift), và Chương 12 cho thấy độ dãn ấy nói gì về tuổi của thiên hà. Đám thiên hà phía trước bẻ cong ánh sáng ấy và làm thiên hà trông sáng gấp mười lần [@carnall2023].
+@fig:hub-opening phủ một mảng trời rộng chừng 2,3′, cỡ bằng một hạt cát cầm ở tầm tay. Thế mà nó chứa hàng nghìn đốm, và gần như mỗi đốm là một thiên hà gồm nhiều ngôi sao [@esawebb2022smacs]. Vệt mờ nhỏ trong vòng tròn là thiên hà 4590. Ánh sáng từ nó đến nơi đã bị kéo dãn $1 + z = 9{,}5$ lần (@eq:spc-redshift), và Chương 12 cho thấy độ dãn ấy nói gì về tuổi của thiên hà. Đám thiên hà phía trước bẻ cong ánh sáng ấy và làm thiên hà trông sáng gấp mười lần [@carnall2023].
 
 Một trăm năm trước, không ai biết những thiên hà như thế tồn tại. Năm 1920, các nhà thiên văn tranh luận xem các đám mây xoắn mờ trên trời nằm trong Ngân Hà hay ở rất xa bên ngoài. Câu trả lời đến từ một loại sao có ánh sáng tăng giảm theo một nhịp đều. Chu kì của sao cho biết độ trưng, và độ trưng cùng thông lượng cho biết khoảng cách.
 
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 
 - kể câu chuyện về Cuộc Tranh luận Lớn năm 1920, và giải thích các sao Cepheid của Hubble trong Andromeda đã kết thúc nó như thế nào;
 - tìm định luật chu kì-độ trưng trong dữ liệu năm 1912 của Leavitt, và dùng nó để đo khoảng cách đến một thiên hà;
-- giải thích vì sao một sao Cepheid đập nhịp với chu kì do mật độ trung bình quyết định, và các thị sai cố định điểm không của định luật như thế nào;
+- giải thích vì sao một sao Cepheid đập nhịp với chu kì do khối lượng riêng trung bình quyết định, và các thị sai cố định điểm không của định luật như thế nào;
 - xếp các thiên hà vào các lớp của Hubble, và gọi tên Nhóm Địa phương, các đám thiên hà và mạng lưới vũ trụ;
 - khớp định luật Hubble với dữ liệu năm 1929 của Hubble và với dữ liệu hiện đại, và tìm thời gian Hubble;
 - đo dịch chuyển đỏ của các thiên hà từ quang phổ, và tìm hằng số Hubble cùng độ bất định;

@@ -1,7 +1,7 @@
 ---
 title: Vườn bách thú thiên hà
 source: content/A1-astronomy/11-galaxies-and-hubble-law/03-hub-galaxies.md
-source_hash: "4a9a811f"
+source_hash: "36430c34"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các lớp thiên hà của Hubble vẽ thành một chiếc âm thoa [@hubble19
 $$ n = 10 \, \frac{a - b}{a} , $$ {#eq:hub-ellipticity}
 làm tròn đến số nguyên. Ảnh tròn là E0, và ảnh dẹt nhất mà Hubble tìm thấy là E7 [@hubble1926, p. 325]. Vậy thiên hà E0 có phải là quả cầu thật không? Không hẳn, vì lớp chỉ cho hình dạng mà ta thấy. Một thiên hà dẹt nhìn chính diện trông tròn, nên khó biết hình dạng thật của từng thiên hà elip [@hubble1926, p. 325].
 
-**Thiên hà xoắn ốc** là thiên hà có một đĩa sao, khí và bụi đang quay, với các cánh tay cuộn ra từ một chỗ phình sáng. Hubble phân loại các thiên hà xoắn ốc theo ba đặc điểm [@hubble1926, p. 325]. Đó là cỡ của chỗ phình, mức độ các cánh tay duỗi ra, và mức độ chúng vỡ thành các nút sao. Ở thiên hà Sa, chỗ phình lớn và các cánh tay mờ, cuộn chặt. Ở thiên hà Sc, chỗ phình nhỏ và các cánh tay lỏng [@fraknoi2022, Section 26.2]. Ở chừng 20 phần trăm thiên hà xoắn ốc, một thanh sáng vắt ngang tâm, và các cánh tay mọc ra từ hai đầu thanh. Đó là các thiên hà xoắn ốc có thanh, từ SBa đến SBc [@hubble1926, p. 327].
+**Thiên hà xoắn ốc** là thiên hà có một đĩa sao, khí và bụi đang quay, với các cánh tay cuộn ra từ một chỗ phình sáng. Hubble phân loại các thiên hà xoắn ốc theo ba đặc điểm [@hubble1926, p. 325]. Đó là cỡ của chỗ phình, mức độ các cánh tay duỗi ra, và mức độ chúng vỡ thành các nút sao. Ở thiên hà Sa, chỗ phình lớn và các cánh tay mờ, cuộn chặt. Ở thiên hà Sc, chỗ phình nhỏ và các cánh tay lỏng [@fraknoi2022, Section 26.2]. Ở chừng 20 phần trăm thiên hà xoắn ốc trong các ảnh của Hubble, một thanh sáng vắt ngang tâm, và các cánh tay mọc ra từ hai đầu thanh. Đó là các thiên hà xoắn ốc có thanh, từ SBa đến SBc [@hubble1926, p. 327].
 
 Các thiên hà không đều không có tâm nổi bật cũng không có hình dạng đều đặn. Các Đám Mây Magellan là những thiên hà nổi tiếng nhất trong số đó [@hubble1926, p. 328]. Trong 400 thiên hà của Hubble, 93 là elip, 296 là xoắn ốc và 11 là không đều [@hubble1926, p. 338]. Danh sách của ông chỉ chứa thiên hà sáng, nên nó thiên về các thiên hà lớn. Các láng giềng gần dưới đây cho thấy danh sách thiên hà sáng bỏ sót những gì.
 

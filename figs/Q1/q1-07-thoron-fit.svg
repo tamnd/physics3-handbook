@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.06pt" height="142.35pt" viewBox="0 0 370.06 142.35">
 <!-- figure q1-07-thoron-fit from figs/Q1/q1-07-thoron-fit.py, function thoron_fit; fig:dcy-thoron-fit -->
-<metadata id="m3-figure">{"name": "q1-07-thoron-fit", "source": "figs/Q1/q1-07-thoron-fit.py", "function": "thoron_fit", "labels": ["fig:dcy-thoron-fit"], "sha256": "a224d1d1590b3ab0b2c59b43f926378dbe7ef0eba773a8fcfe73ccb0ae676cb4", "alt": "Two panels. Panel (a): the relative current I on a logarithmic axis from 0.01 to 1 against the time from 0 to 400 s. Eight dots fall from 1 at time 0 to 0.018 at 360 s. A straight solid line labelled fit, half-life 60.6 s, passes among them. A dashed line labelled 55.6 s, NUBASE2020, starts at 1 and falls more steeply. Panel (b): the residual, the log of the reading minus the log of the fit, from minus 0.3 to 0.3, against the same time axis, with a horizontal line at zero. The eight residuals lie between about minus 0.22 and plus 0.18; the last one is the highest."}</metadata>
+<metadata id="m3-figure">{"name": "q1-07-thoron-fit", "source": "figs/Q1/q1-07-thoron-fit.py", "function": "thoron_fit", "labels": ["fig:dcy-thoron-fit"], "sha256": "019532dba50fdf4545bb034cbca86c9c234982a26dae809857346c3404d1e342", "alt": "Two panels. Panel (a): the relative current I on a logarithmic axis from 0.01 to 1 against the time from 0 to 400 s. Eight dots fall from 1 at time 0 to 0.018 at 360 s. A straight solid line labelled fit, half-life 60.6 s, passes among them. A dashed line labelled 55.6 s, NUBASE2020, starts at 1 and falls more steeply. Panel (b): the residual, the log of the reading minus the log of the fit, from minus 0.3 to 0.3, against the same time axis, with a horizontal line at zero. The eight residuals lie between about minus 0.22 and plus 0.18; the last one is the highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -290,28 +290,28 @@
 <use xlink:href="#glyph-2-0" x="123.182" y="49.744"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="14.724" y="110.212"/>
-<use xlink:href="#glyph-2-4" x="18.875" y="110.212"/>
-<use xlink:href="#glyph-2-5" x="23.025" y="110.212"/>
-<use xlink:href="#glyph-2-6" x="24.989" y="110.212"/>
+<use xlink:href="#glyph-2-4" x="37.525" y="117.464"/>
+<use xlink:href="#glyph-2-4" x="41.675" y="117.464"/>
+<use xlink:href="#glyph-2-5" x="45.825" y="117.464"/>
+<use xlink:href="#glyph-2-6" x="47.789" y="117.464"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="31.371" y="110.212"/>
-<use xlink:href="#glyph-2-3" x="34.852" y="110.212"/>
+<use xlink:href="#glyph-2-0" x="54.171" y="117.464"/>
+<use xlink:href="#glyph-2-3" x="57.652" y="117.464"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-7" x="39.047" y="110.212"/>
+<use xlink:href="#glyph-2-7" x="61.847" y="117.464"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-8" x="45.5" y="110.212"/>
-<use xlink:href="#glyph-2-9" x="51.4" y="110.212"/>
-<use xlink:href="#glyph-2-10" x="56.648" y="110.212"/>
-<use xlink:href="#glyph-2-11" x="62.851" y="110.212"/>
-<use xlink:href="#glyph-2-12" x="67.18" y="110.212"/>
-<use xlink:href="#glyph-2-13" x="72.152" y="110.212"/>
-<use xlink:href="#glyph-2-14" x="76.302" y="110.212"/>
-<use xlink:href="#glyph-2-13" x="80.453" y="110.212"/>
-<use xlink:href="#glyph-2-14" x="84.603" y="110.212"/>
+<use xlink:href="#glyph-2-8" x="68.3" y="117.464"/>
+<use xlink:href="#glyph-2-9" x="74.2" y="117.464"/>
+<use xlink:href="#glyph-2-10" x="79.448" y="117.464"/>
+<use xlink:href="#glyph-2-11" x="85.652" y="117.464"/>
+<use xlink:href="#glyph-2-12" x="89.981" y="117.464"/>
+<use xlink:href="#glyph-2-13" x="94.952" y="117.464"/>
+<use xlink:href="#glyph-2-14" x="99.103" y="117.464"/>
+<use xlink:href="#glyph-2-13" x="103.253" y="117.464"/>
+<use xlink:href="#glyph-2-14" x="107.403" y="117.464"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-15" x="133.895" y="23.066"/>

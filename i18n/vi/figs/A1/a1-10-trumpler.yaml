@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-10-trumpler.py in Vietnamese.
+'$A_V\;(\mathrm{\mathrm{mag}})$': '$A_V\;(\mathrm{cấp})$'
+'0.68 mag/kpc': '0,68 cấp/kpc'
+'$d_{\mathrm{no\,dust}}\;(\mathrm{\mathrm{kpc}})$': '$d_{\mathrm{không\,bụi}}\;(\mathrm{kpc})$'
+'no dust': 'không bụi'
+'Two graphs of 990 open clusters near the plane of the Milky Way, with the distance on the horizontal axis from 0 to 3 kiloparsecs. Left: the extinction A V, from 0 to 5 magnitudes. The dots rise with the distance in a wide band, around a line of 0.68 magnitudes per kiloparsec. Right: the distance that each cluster would seem to have if the dust were left out, from 0 to 9 kiloparsecs. All the dots lie above a dashed line where the two distances agree, and they move away from it as the distance grows, to about twice the true distance at 2 to 3 kiloparsecs.': 'Hai đồ thị của 990 cụm sao mở gần mặt phẳng Ngân Hà, với khoảng cách trên trục ngang từ 0 đến 3 kiloparsec. Bên trái: độ tắt sáng A V, từ 0 đến 5 cấp. Các chấm tăng theo khoảng cách trong một dải rộng, quanh một đường 0,68 cấp mỗi kiloparsec. Bên phải: khoảng cách mà mỗi cụm có vẻ có nếu bỏ qua bụi, từ 0 đến 9 kiloparsec. Mọi chấm nằm trên một đường nét đứt, nơi hai khoảng cách bằng nhau, và chúng rời xa nó khi khoảng cách tăng, tới khoảng gấp đôi khoảng cách thật ở 2 đến 3 kiloparsec.'

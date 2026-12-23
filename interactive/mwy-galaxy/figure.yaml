@@ -1,0 +1,72 @@
+# A1, chapter 10, fig:mwy-orbit. The galaxy seen from above with the orbit of the Sun, as the still program
+# figs/A1/a1-10-orbit.py. All the stars go around at v0 = 230 km/s (a flat rotation curve), so a star at R takes
+# 2 pi R / v0: 219 million years for the Sun at 8.2 kpc. The reader sets the time t and the radius R of a second
+# star. The accent dots are the stars that lay on one arm at t = 0: carried along their circles, they wind up, the
+# inner end gaining a turn on the outer end every 177 million years.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (millions of years)"
+      vi: "Thời gian, <var>t</var> (triệu năm)"
+    min: 0
+    max: 1000
+    step: 5
+    start: 0
+  - key: R
+    label:
+      en: "Second star: its distance from the centre, <var>R</var> (kpc)"
+      vi: "Sao thứ hai: khoảng cách tới tâm, <var>R</var> (kpc)"
+    min: 2
+    max: 20
+    step: 0.1
+    start: 16.4
+readout:
+  - key: T_sun
+    label:
+      en: "One turn of the Sun"
+      vi: "Một vòng của Mặt Trời"
+    unit:
+      en: "million years"
+      vi: "triệu năm"
+    digits: 0
+  - key: T_star
+    label:
+      en: "One turn of the second star"
+      vi: "Một vòng của sao thứ hai"
+    unit:
+      en: "million years"
+      vi: "triệu năm"
+    digits: 0
+  - key: wind
+    label:
+      en: "Turns the inner end of the arm has gained"
+      vi: "Số vòng đầu trong của nhánh đã vượt"
+    unit: ""
+    digits: 1
+say:
+  outer:
+    en: "The star at {R_en} kpc goes at the same speed as the Sun on a path {ratio_en} times as long, so one turn takes it {Tr_en} million years, against {Ts_en} for the Sun."
+    vi: "Sao ở {R_vi} kpc đi cùng tốc độ với Mặt Trời trên một đường dài gấp {ratio_vi} lần, nên một vòng của nó mất {Tr_vi} triệu năm, so với {Ts_vi} triệu năm của Mặt Trời."
+  inner:
+    en: "The star at {R_en} kpc goes at the same speed as the Sun on a shorter path, {ratio_en} times as long, so it laps the Sun: one turn takes it {Tr_en} million years, against {Ts_en}."
+    vi: "Sao ở {R_vi} kpc đi cùng tốc độ với Mặt Trời trên một đường ngắn hơn, dài bằng {ratio_vi} lần, nên nó vượt Mặt Trời: một vòng của nó mất {Tr_vi} triệu năm, so với {Ts_vi} triệu năm."
+  same:
+    en: "The star goes around with the Sun, once in {Ts_en} million years."
+    vi: "Sao đi vòng cùng Mặt Trời, mỗi vòng {Ts_vi} triệu năm."
+checks:
+  # 230 km/s is 0.23522 kpc per million years; the Sun at 8.2 kpc takes 2 pi 8.2 / 0.23522 = 219.0 million years,
+  # and a star at 16.4 kpc twice as long. At t = 0 nothing has moved.
+  - in: {}
+    out: {T_sun: 219.03605966534235, T_star: 438.0721193306847, n_sun: 0, wind: 0, Ts_en: "219", Tr_vi: "438", ratio_en: "2.00", say: outer}
+  # After 219 million years the Sun has gone once around and the star at 16.4 kpc half around; the inner end of the
+  # arm has gained 1.24 turns on the outer end.
+  - in: {t: 219}
+    out: {n_sun: 0.9998353711010075, n_star: 0.49991768555050375, wind: 1.235738557210057}
+  # A billion years: 4.57 turns of the Sun and 5.6 turns of winding.
+  - in: {t: 1000}
+    out: {n_sun: 4.565458315529715, wind: 5.642641813744553}
+  # A star at 4 kpc, inside the orbit of the Sun, goes around in 107 million years and laps the Sun.
+  - in: {R: 4}
+    out: {T_star: 106.84685837333775, Tr_en: "107", R_vi: "4,0", ratio_vi: "0,49", say: inner}
+  - in: {R: 8.2, t: 500}
+    out: {n_star: 2.2827291577648574, say: same}

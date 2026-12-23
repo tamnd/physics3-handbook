@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: $g$ từ âm thanh của một lần rơi"
 source: content/S14-motion-and-newtons-laws/04-falling-bodies/05-ffa-sound-lab.md
-source_hash: "df1d3b88"
+source_hash: "5e261d0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,34 +15,34 @@ Hệ thức này đúng cho một lần rơi từ trạng thái đứng yên v�
 ## Bài thực hành
 
 ::: lab lab:ffa-acoustic-g (Gia tốc rơi tự do từ âm thanh của một lần rơi) {kind=home kit=phone}
-*Mục tiêu.* Bấm giờ một quả bóng rơi từ trạng thái đứng yên từ năm độ cao bằng đồng hồ bấm giờ âm thanh, vẽ $2h$ theo $t^2$, và tìm $g$ cùng một độ bất định từ độ dốc.
+*Mục tiêu.* Bấm giờ một quả bóng rơi từ trạng thái đứng yên từ năm độ cao bằng đồng hồ bấm giờ âm thanh. Vẽ $2h$ theo $t^2$, và tìm $g$ cùng một độ bất định từ độ dốc.
 
-*Dụng cụ.* Một điện thoại có phyphox và thí nghiệm "Acoustic stopwatch" (đồng hồ bấm giờ âm thanh) của nó. Một quả bóng nhỏ, cứng và nặng so với kích thước của nó, như một quả bóng cao su hoặc một viên bi. Một thước dây. Một cái đệm có một tấm bảng cứng hoặc một cuốn sách đặt lên trên, để tiếng chạm đất thật to. Một cây thước kẻ để gõ quả bóng ra khỏi mép, như trong bài thực hành của Chương 1.
+*Dụng cụ.* Một điện thoại có phyphox và thí nghiệm "Acoustic stopwatch" (đồng hồ bấm giờ âm thanh) của nó. Một quả bóng nhỏ, cứng và nặng so với kích thước, như một quả bóng cao su hoặc một viên bi. Một thước dây. Một cái đệm có một tấm bảng cứng hoặc một cuốn sách đặt lên trên, để tiếng chạm đất thật to. Một cây thước kẻ để gõ quả bóng ra khỏi mép, như trong bài thực hành của Chương 1.
 
-*Lắp đặt.* @fig:ffa-lab-setup cho thấy cách lắp đặt. Hãy tìm năm cái gờ phẳng ở các độ cao từ khoảng \qty{0.3}{m} tới \qty{1.5}{m}, như một cái hộp, một cái ghế đẩu, một cái bàn thấp, một cái bàn và một cái kệ ngang vai bạn. Hãy đặt cái đệm trên sàn bên dưới mép của gờ, với cuốn sách ở trên, và đặt điện thoại trên sàn cạnh cái đệm. Hãy chỉnh ngưỡng của đồng hồ để một cú gõ của cây thước làm nó chạy còn tiếng nói chuyện thì không, và đặt độ trễ tối thiểu là \qty{0.1}{s}. Với mỗi gờ, hãy đo độ cao $h$ từ mặt trên của cuốn sách tới đáy của quả bóng đặt trên gờ.
+*Lắp đặt.* @fig:ffa-lab-setup cho thấy cách lắp đặt. Hãy tìm năm cái gờ phẳng ở các độ cao từ khoảng \qty{0.3}{m} tới \qty{1.5}{m}. Có thể dùng một cái hộp, một cái ghế đẩu, một cái bàn thấp, một cái bàn và một cái kệ ngang vai bạn. Đặt cái đệm trên sàn bên dưới mép gờ, với cuốn sách ở trên. Đặt điện thoại trên sàn cạnh cái đệm. Chỉnh ngưỡng của đồng hồ để một cú gõ của cây thước làm nó chạy còn tiếng nói chuyện thì không. Đặt độ trễ tối thiểu là \qty{0.1}{s}. Với mỗi gờ, hãy đo độ cao $h$ từ mặt trên của cuốn sách tới đáy của quả bóng đặt trên gờ.
 
 ::: figure fig:ffa-lab-setup {fig=s14-04-lab-setup width=1}
-Cách lắp đặt của bài thực hành (không theo tỉ lệ). Một cú gõ mạnh và gọn của cây thước đẩy quả bóng ra khỏi mép một cái gờ, và cú gõ làm đồng hồ bấm giờ âm thanh của điện thoại trên sàn bắt đầu chạy. Quả bóng rơi độ cao $h$ và chạm vào một cuốn sách đặt trên một cái đệm, và tiếng chạm làm đồng hồ dừng.
+Cách lắp đặt của bài thực hành (không theo tỉ lệ). Một cú gõ mạnh và gọn của cây thước đẩy quả bóng ra khỏi mép một cái gờ. Cú gõ làm đồng hồ bấm giờ âm thanh của điện thoại trên sàn bắt đầu chạy. Quả bóng rơi độ cao $h$ và chạm vào một cuốn sách đặt trên một cái đệm, và tiếng chạm làm đồng hồ dừng.
 :::
 
 *Các bước.*
 
-1. Trước khi bắt đầu, hãy ghi lại dự đoán của bạn: nếu quả bóng mất \qty{0.25}{s} để rơi từ gờ thấp nhất, khoảng \qty{0.3}{m}, nó mất bao lâu để rơi từ \qty{1.2}{m}?
-2. Hãy đặt quả bóng ở mép của gờ thấp nhất. Hãy gõ nó ra bằng cây thước, với một cú gõ ngắn và gọn từ bên cạnh. Cú gõ cho quả bóng một tốc độ nhỏ theo phương ngang, nhưng chuyển động theo phương thẳng đứng của nó bắt đầu từ trạng thái đứng yên, và Chương 5 cho thấy chuyển động theo phương ngang không làm thay đổi thời gian rơi.
+1. Trước khi bắt đầu, hãy ghi lại dự đoán của bạn. Nếu quả bóng mất \qty{0.25}{s} để rơi từ gờ thấp nhất, khoảng \qty{0.3}{m}, thì nó mất bao lâu để rơi từ \qty{1.2}{m}?
+2. Đặt quả bóng ở mép gờ thấp nhất. Dùng cây thước gõ nó ra bằng một cú gõ ngắn và gọn từ bên cạnh. Cú gõ cho quả bóng một tốc độ nhỏ theo phương ngang, nhưng chuyển động theo phương thẳng đứng của nó bắt đầu từ trạng thái đứng yên. Chương 5 cho thấy chuyển động theo phương ngang không làm thay đổi thời gian rơi.
 3. Hãy đọc thời gian trên màn hình và ghi lại tới \qty{0.001}{s}. Hãy thả ba lần từ mỗi gờ trong năm gờ.
 4. Hãy tìm thời gian trung bình và một nửa khoảng biến thiên cho mỗi độ cao. Hãy dùng nửa khoảng biến thiên lớn nhất của năm bộ số làm độ bất định $\delta t$ của mọi giá trị trung bình, như trong bài thực hành của Chương 3.
-5. Âm thanh của cú gõ cần thời gian $h/c$ để tới điện thoại trên sàn, trong đó $c = \qty{343}{m/s}$ là tốc độ âm thanh trong không khí ở \qty{20}{°C}. Chỗ chạm đất ở ngay cạnh điện thoại. Vậy đồng hồ bắt đầu chạy muộn một khoảng $h/c$: hãy cộng $h/c$ vào mỗi thời gian trung bình.
+5. Âm thanh của cú gõ cần thời gian $h/c$ để tới điện thoại trên sàn. Ở đây $c = \qty{343}{m/s}$ là tốc độ âm thanh trong không khí ở \qty{20}{°C}. Chỗ chạm đất ở ngay cạnh điện thoại, nên đồng hồ bắt đầu chạy muộn một khoảng $h/c$: hãy cộng $h/c$ vào mỗi thời gian trung bình.
 6. Hãy tính $2h$ và $t^2$ cho mỗi độ cao, và độ bất định $2t\,\delta t$ của $t^2$. Hãy vẽ $2h$ theo $t^2$ với các thanh sai số.
 7. Hãy kẻ đường thẳng tốt nhất đi qua gốc, và tìm độ dốc của nó. Sau đó hãy kẻ đường dốc nhất và đường ít dốc nhất đi qua gốc mà vẫn còn đi qua tất cả các thanh sai số. Độ dốc là $g$, và một nửa hiệu của hai độ dốc giới hạn là độ bất định của nó.
 
 ::: safety
-Chỉ thả quả bóng từ một cái gờ mà bạn với tới khi đứng trên sàn, không bao giờ từ một cái ghế, một cái ghế đẩu hay một bậc cầu thang mà bạn đứng lên. Hãy để quả bóng rơi xuống cuốn sách trên cái đệm, không rơi xuống một mặt bàn kính hay một sàn lát gạch. Hãy giữ chân bạn và chân người khác tránh xa chỗ quả bóng rơi xuống, và để điện thoại cạnh cái đệm, không để bên dưới quả bóng.
+Chỉ thả quả bóng từ một cái gờ mà bạn với tới khi đứng trên sàn. Không bao giờ đứng lên ghế, ghế đẩu hay bậc cầu thang để thả bóng. Hãy để quả bóng rơi xuống cuốn sách trên cái đệm, không rơi xuống một mặt bàn kính hay một sàn lát gạch. Hãy giữ chân bạn và chân người khác tránh xa chỗ quả bóng rơi xuống. Để điện thoại cạnh cái đệm, không để bên dưới quả bóng.
 :::
 :::
 
 ## Kết quả
 
-Các số đọc trong mục này là số đọc mô phỏng: một máy tính đã tạo ra chúng để cho thấy một bài thực hành loại này cho kết quả gì. Nó dùng một giá trị $g$ thật bằng \const{g}, một độ trễ của âm thanh lúc bắt đầu bằng $h/c$, và một độ phân tán khoảng \qty{0.003}{s} ở mỗi thời gian. Các số đọc của chính bạn sẽ khác. Bảng cho các độ cao, ba thời gian, giá trị trung bình của chúng và một nửa khoảng biến thiên của chúng, độ trễ của âm thanh, giá trị trung bình khi đã cộng độ trễ, và bình phương của nó.
+Các số đọc trong mục này là số đọc mô phỏng: một máy tính đã tạo ra chúng để cho thấy một bài thực hành loại này cho kết quả gì. Nó dùng một giá trị $g$ thật bằng \const{g}, một độ trễ của âm thanh lúc bắt đầu bằng $h/c$, và một độ phân tán khoảng \qty{0.003}{s} ở mỗi thời gian. Các số đọc của chính bạn sẽ khác. Bảng cho các độ cao, ba thời gian, giá trị trung bình và nửa khoảng biến thiên của chúng. Bảng cũng cho độ trễ của âm thanh, giá trị trung bình khi đã cộng độ trễ, và bình phương của nó.
 
 | $h$ (m) | 0,315 | 0,452 | 0,628 | 0,786 | 1,497 |
 | --- | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Các số đọc trong mục này là số đọc mô phỏng: một máy tính 
 Nửa khoảng biến thiên lớn nhất là \qty{0.004}{s}, nên mỗi thời gian trung bình có độ bất định $\delta t = \qty{0.004}{s}$. Thước dây cho mỗi độ cao chính xác tới khoảng \qty{3}{mm}, nên $2h$ có độ bất định \qty{6}{mm}. @fig:ffa-lab-graph vẽ $2h$ theo $t^2$.
 
 ::: figure fig:ffa-lab-graph {fig=s14-04-lab-graph width=1}
-Hai lần độ cao rơi theo bình phương của thời gian, cho một quả bóng thả từ trạng thái đứng yên (số đọc mô phỏng, từ một giá trị $g$ thật bằng \const{g}, với các thời gian phân tán khoảng \qty{0.003}{s}). Các thời gian đã gồm độ trễ của âm thanh lúc bắt đầu. Các thanh sai số nằm ngang là độ bất định của $t^2$. Đường liền đi qua gốc có độ dốc \qty{9.83}{m/s^2}. Các đường nét đứt là đường dốc nhất và đường ít dốc nhất đi qua gốc và tất cả các thanh sai số.
+Hai lần độ cao rơi theo bình phương của thời gian, cho một quả bóng thả từ trạng thái đứng yên. Đây là số đọc mô phỏng, từ giá trị $g$ thật bằng \const{g}, với các thời gian phân tán khoảng \qty{0.003}{s}. Các thời gian đã gồm độ trễ của âm thanh lúc bắt đầu. Các thanh sai số nằm ngang là độ bất định của $t^2$. Đường liền đi qua gốc có độ dốc \qty{9.83}{m/s^2}. Các đường nét đứt là đường dốc nhất và đường ít dốc nhất đi qua gốc và tất cả các thanh sai số.
 :::
 
 Các điểm nằm sát một đường thẳng đi qua gốc. Vậy độ cao của một lần rơi từ trạng thái đứng yên tăng theo bình phương của thời gian, và gia tốc không đổi. Đường tốt nhất đi qua gốc có độ dốc \qty{9.832}{m/s^2}.
@@ -74,7 +74,7 @@ Khoảng của kết quả, từ \qty{9.68}{m/s^2} tới \qty{9.98}{m/s^2}, ch�
 
 Độ trễ của âm thanh nhỏ, nhưng nó không ngẫu nhiên: nó làm mọi thời gian đều ngắn đi, và ngắn đi nhiều nhất ở gờ cao nhất. Nếu không có nó, đường tốt nhất đi qua gốc có độ dốc \qty{9.97}{m/s^2}, lớn hơn khoảng 1,4 phần trăm so với khi có hiệu chỉnh. Một sai số như vậy, đẩy mọi số đọc về cùng một phía, là một sai số hệ thống. Thả thêm nhiều lần không loại bỏ được nó; chỉ một phương pháp tốt hơn, hoặc một hiệu chỉnh như ở bước 5, mới làm được. Một điện thoại đặt ở độ cao của gờ sẽ nghe thấy cú gõ ngay lập tức, nhưng khi đó tiếng chạm đất sẽ tới nó muộn.
 
-Không khí gần như không có ảnh hưởng ở đây. Với một quả bóng nhỏ và đặc rơi qua \qty{1.5}{m}, @sec:ffa-air đã thấy rằng không khí làm lần rơi dài thêm khoảng 0,3 phần trăm, nhỏ hơn độ bất định. Đừng dùng quả bóng bàn: nó nhẹ so với kích thước của nó, và không khí làm giá trị $g$ của nó thấp đi vài phần trăm.
+Không khí gần như không có ảnh hưởng ở đây. Với một quả bóng nhỏ và đặc rơi qua \qty{1.5}{m}, @sec:ffa-air đã thấy rằng không khí làm lần rơi dài thêm khoảng 0,3 phần trăm, nhỏ hơn độ bất định. Đừng dùng quả bóng bàn: nó nhẹ so với kích thước, và không khí làm giá trị $g$ của nó thấp đi vài phần trăm.
 
 ::: check chk:ffa-sound-lab
 1. Vì sao bài thực hành vẽ $2h$ theo $t^2$, mà không vẽ $h$ theo $t$?

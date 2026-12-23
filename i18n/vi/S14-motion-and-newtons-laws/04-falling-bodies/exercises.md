@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/04-falling-bodies/exercises.md
-source_hash: "986ea563"
+source_hash: "e4ebd628"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,11 +45,11 @@ Một quả bóng được ném thẳng đứng lên với tốc độ \qty{15}{
 :::
 
 ::: exercise exr:ffa-balcony (Ném từ ban công) {level=2 kind=data}
-Từ một ban công cao \qty{10.0}{m} so với mặt đất, một quả bóng được ném thẳng đứng lên với tốc độ \qty{8.0}{m/s}. Trên đường xuống, nó không rơi vào ban công mà rơi xuống đất. @fig:ffa-exr-balcony là đồ thị vận tốc - thời gian của nó, với trục $y$ hướng lên và gốc tọa độ ở tay trên ban công. (a) Đọc trên đồ thị thời điểm bóng ở điểm cao nhất, và kiểm tra bằng @eq:ffa-throw-v. (b) Điểm cao nhất ở cao bao nhiêu so với mặt đất? (c) Quả bóng chạm đất với vận tốc bao nhiêu, và vào lúc nào? (d) Độ dốc của đường thẳng là bao nhiêu? Vì sao nó như nhau trước và sau điểm cao nhất?
+Từ một ban công cao \qty{10.0}{m} so với mặt đất, một quả bóng được ném thẳng đứng lên với tốc độ \qty{8.0}{m/s}. Trên đường xuống, nó không rơi vào ban công mà rơi xuống đất. @fig:ffa-exr-balcony là đồ thị vận tốc theo thời gian của nó, với trục $y$ hướng lên và gốc tọa độ ở tay trên ban công. (a) Đọc trên đồ thị thời điểm bóng ở điểm cao nhất, và kiểm tra bằng @eq:ffa-throw-v. (b) Điểm cao nhất ở cao bao nhiêu so với mặt đất? (c) Quả bóng chạm đất với vận tốc bao nhiêu, và vào lúc nào? (d) Độ dốc của đường thẳng là bao nhiêu? Vì sao nó như nhau trước và sau điểm cao nhất?
 :::
 
 ::: figure fig:ffa-exr-balcony {fig=s14-04-exr-balcony width=0.9}
-Đồ thị vận tốc - thời gian của một quả bóng ném thẳng đứng lên từ ban công, từ lúc ném đến lúc chạm đất, với trục $y$ hướng lên (@exr:ffa-balcony).
+Đồ thị vận tốc theo thời gian của một quả bóng ném thẳng đứng lên từ ban công, với trục $y$ hướng lên (@exr:ffa-balcony). Đồ thị kéo dài từ lúc ném đến lúc chạm đất.
 :::
 
 ::: exercise exr:ffa-juggler (Người tung hứng) {level=2 kind=context}
@@ -75,7 +75,7 @@ Hai người xem lần lượt từng khung hình của phim ghi lần thả tr�
 :::
 
 ::: figure fig:ffa-exr-video {fig=s14-04-exr-video width=0.9}
-Một quả bóng được thả từ trạng thái đứng yên cạnh một thước mét, ở mỗi khung hình thứ ba của phim quay với 30 khung hình mỗi giây, tức là ở các thời điểm cách nhau \qty{0.1}{s} (@exr:ffa-video). Thang đo cho quãng đường dưới điểm thả. Các số đọc được đặt ra cho bài này.
+Một quả bóng được thả từ trạng thái đứng yên cạnh một thước mét, vẽ ở mỗi khung hình thứ ba của phim quay 30 khung hình mỗi giây (@exr:ffa-video). Vậy các thời điểm cách nhau \qty{0.1}{s}. Thang đo cho quãng đường dưới điểm thả. Các số đọc được đặt ra cho bài này.
 :::
 
 ::: exercise exr:ffa-steel-paper (Quả bóng thép và quả bóng giấy) {level=2 kind=data}
@@ -95,7 +95,7 @@ Một nhóm thứ hai làm bài thực hành của @sec:ffa-sound-lab với cùn
 :::
 
 ::: figure fig:ffa-exr-lab-second {fig=s14-04-exr-lab-second width=0.9}
-Hai lần độ cao rơi theo bình phương thời gian cho lần làm thứ hai của bài thực hành, với độ bất định của $t^2$ vẽ thành thanh sai số (@exr:ffa-lab-second). Các số đọc là số đọc mô phỏng, từ giá trị thật của $g$ bằng \const{g}, với thời gian tản mát khoảng \qty{0.003}{s}.
+Hai lần độ cao rơi theo bình phương thời gian cho lần làm thứ hai của bài thực hành (@exr:ffa-lab-second). Các thanh sai số là độ bất định của $t^2$. Các số đọc là số đọc mô phỏng, từ giá trị thật của $g$ bằng \const{g}, với thời gian tản mát khoảng \qty{0.003}{s}.
 :::
 
 ::: exercise exr:ffa-top (Ở điểm cao nhất) {level=1 kind=context}
@@ -117,7 +117,7 @@ Phép đo thời gian phản xạ bằng một cây thước, rơi từ trạng 
 :::
 
 ::: exercise exr:ffa-report-height (Độ cao trong báo cáo) {level=3 kind=data}
-Một báo cáo sớm của NASA cho độ cao của lần thả trên Apollo 15 là khoảng \qty{1.6}{m}, và phim cho thấy một lần rơi dài 36 khung hình với 30 khung hình mỗi giây. Lấy $g_\mathrm{M} = \qty{1.62}{m/s^2}$. Dùng phim để quyết định xem độ cao trong báo cáo có thể đúng không, và cho biết phim ủng hộ giá trị độ cao nào.
+Một báo cáo sớm của NASA cho độ cao của lần thả trên Apollo 15 là khoảng \qty{1.6}{m}. Phim cho thấy một lần rơi dài 36 khung hình với 30 khung hình mỗi giây. Lấy $g_\mathrm{M} = \qty{1.62}{m/s^2}$. Dùng phim để quyết định xem độ cao trong báo cáo có thể đúng không, và cho biết phim ủng hộ giá trị độ cao nào.
 :::
 
 ::: exercise exr:ffa-phone-ledge (Điện thoại đặt trên gờ) {level=3 kind=computation}

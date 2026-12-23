@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with its unit, its sign where the quantity has one, and the number of significant figures that the data allow. Take the positive direction that the problem gives, or state the one you choose. Level 1 problems use one idea of the chapter, level 2 problems join two or more, and level 3 problems ask you to plan or to judge.
+Give each answer with its unit, its sign where the quantity has one, and the number of significant figures that the data allow. Take the positive direction that the problem gives, or state the one you choose. Level 1 problems use one idea of the chapter, and level 2 problems join two or more. Level 3 problems ask you to plan or to judge.
 
 ## Position and displacement
 
@@ -41,7 +41,7 @@ A student walks \qty{600}{m} east along a straight street in \qty{8.0}{min}. The
 :::
 
 ::: exercise exr:vel-gay (Gay in Berlin) {level=2 kind=data}
-In the same race as Bolt, Tyson Gay reached the 60 m, 80 m, 90 m and 100 m marks at \qty{6.36}{s}, \qty{8.02}{s}, \qty{8.86}{s} and \qty{9.71}{s} after the gun [@graubner2011]. (a) Find his average velocity from 0 to 100 m and from 60 m to 80 m. (b) Bolt finished at \qty{9.58}{s}. Assume that Gay ran his last 10 m at a steady velocity, and find where he was at that time. How far behind Bolt was he?
+Tyson Gay ran in the same race as Bolt. He reached the 60 m, 80 m, 90 m and 100 m marks at \qty{6.36}{s}, \qty{8.02}{s}, \qty{8.86}{s} and \qty{9.71}{s} after the gun [@graubner2011]. (a) Find his average velocity from 0 to 100 m and from 60 m to 80 m. (b) Bolt finished at \qty{9.58}{s}. Assume that Gay ran his last 10 m at a steady velocity, and find where he was at that time. How far behind Bolt was he?
 :::
 
 ::: exercise exr:vel-chords (Two chords) {level=2 kind=data}
@@ -81,7 +81,7 @@ A bus on a straight road starts at a stop and drives at \qty{10}{m/s} for \qty{6
 ## Velocity relative to what?
 
 ::: exercise exr:vel-walkway (A moving walkway) {level=1 kind=computation}
-A moving walkway at an airport is \qty{60}{m} long and moves at \qty{0.8}{m/s} relative to the floor. A traveller walks at \qty{1.2}{m/s} relative to the surface under the feet. How long does the traveller take to go \qty{60}{m} (a) standing on the walkway, (b) walking on the floor beside it, and (c) walking forward on the walkway?
+A moving walkway at an airport is \qty{60}{m} long and moves at \qty{0.8}{m/s} relative to the floor. A traveller walks at \qty{1.2}{m/s} relative to the surface under the feet. How long does the traveller take to go \qty{60}{m}? Find the time (a) standing on the walkway, (b) walking on the floor beside it, and (c) walking forward on the walkway?
 :::
 
 ::: exercise exr:vel-crossing (Two lines that cross) {level=2 kind=data}
@@ -111,5 +111,5 @@ The position of the toy car against the time for a second run, with error bars o
 :::
 
 ::: exercise exr:vel-lab-scale (A stick in the wrong place) {level=3 kind=data}
-In the lab of @sec:vel-tracker-lab a student lays the calibration stick \qty{1.5}{m} from the phone, but the car runs along a line \qty{2.0}{m} from the phone. An object twice as far from the camera looks half as long in the video. (a) Does Tracker give positions that are too large or too small, and by what factor? (b) The true velocity of the car is \qty{0.36}{m/s}. What velocity does the student find? (c) How should the student place the stick?
+In the lab of @sec:vel-tracker-lab a student lays the calibration stick \qty{1.5}{m} from the phone. The car runs along a line \qty{2.0}{m} from the phone. An object twice as far from the camera looks half as long in the video. (a) Does Tracker give positions that are too large or too small, and by what factor? (b) The true velocity of the car is \qty{0.36}{m/s}. What velocity does the student find? (c) How should the student place the stick?
 :::

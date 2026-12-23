@@ -1,0 +1,9 @@
+key: cox1989
+type: book
+authors: [J. D. Cox, D. D. Wagman, V. A. Medvedev]
+title: CODATA Key Values for Thermodynamics
+publisher: Hemisphere Publishing Corporation, New York
+year: 1989
+url: "https://www.codata.info/resources/databases/key1.html"
+open: true
+note: "The recommended enthalpies of formation and entropies at 298.15 K and 1 bar: for H2O (l) -285.830 kJ/mol and 69.95 J/(mol K), for H2O (g) -241.826 and 188.835, for H2 130.680 and for O2 205.152 J/(mol K). T1 Chapter 10 uses them for the vapour of water and for the fuel cell."

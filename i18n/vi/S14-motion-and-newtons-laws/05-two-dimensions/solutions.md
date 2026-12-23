@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/solutions.md
-source_hash: "078c09fb"
+source_hash: "684c815c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 1. $\sqrt{5^2 + 12^2} = \sqrt{169} = \qty{13}{m/s}$.
 2. $v_y^2 = 10^2 - 6^2 = 64$, nên $v_y = \qty{8}{m/s}$ hoặc $v_y = \qty{-8}{m/s}$.
 3. Có: 4 ứng với 6 là cùng tỉ số với 2 ứng với 3. Không: lên 3 ứng với sang ngang 2 là một hướng dốc hơn.
-4. Không. Các thành phần vuông góc của một vectơ nằm dọc theo các trục $x$ và $y$, và một hình vẽ cho thấy hai vectơ không vuông góc với nhau. Thay vào đó, hãy cộng các thành phần: tổng có $v_x = 3 + 1 = \qty{4}{m/s}$ và $v_y = 2 + 4 = \qty{6}{m/s}$, nên độ lớn của nó là $\sqrt{4^2 + 6^2} = \sqrt{52} = \qty{7.21}{m/s}$.
+4. Không. Các thành phần vuông góc của một vectơ nằm dọc theo các trục $x$ và $y$. Hình vẽ cho thấy hai vectơ không vuông góc với nhau. Thay vào đó, hãy cộng các thành phần: tổng có $v_x = 3 + 1 = \qty{4}{m/s}$ và $v_y = 2 + 4 = \qty{6}{m/s}$, nên độ lớn của nó là $\sqrt{4^2 + 6^2} = \sqrt{52} = \qty{7.21}{m/s}$.
 :::
 
 ::: answer chk:tdm-relative
@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:tdm-horizontal-launch
 1. Thời gian bay giữ nguyên, vì nó chỉ phụ thuộc vào $h$ và $g$. Tầm xa tăng gấp đôi.
 2. Cái bàn \qty{1.80}{m} cao gấp bốn lần, nên quả bóng của nó chạm sàn xa gấp đôi.
-3. @eq:tdm-range cần một lần ném ngang, $v_y = 0$ lúc bắt đầu, từ độ cao $h$ so với sàn. Một quả bóng ném xiên lên từ mặt đất có $v_y > 0$ lúc bắt đầu và $h = 0$, nên thời gian bay không phải là $\sqrt{2h/g}$.
+3. @eq:tdm-range cần một lần ném ngang, $v_y = 0$ lúc bắt đầu, từ độ cao $h$ so với sàn. Một quả bóng ném xiên lên từ mặt đất có $v_y > 0$ lúc bắt đầu và $h = 0$. Vậy thời gian bay của nó không phải là $\sqrt{2h/g}$.
 :::
 
 ::: answer chk:tdm-table-lab

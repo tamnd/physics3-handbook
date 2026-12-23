@@ -1,0 +1,11 @@
+title: Ngân Hà
+budget: 48
+concepts: [milky-way, galaxy, interstellar-extinction, interstellar-reddening, open-cluster, globular-cluster, galactic-disk, galactic-halo, rotation-curve, hydrogen-21-cm-line, dark-matter, supermassive-black-hole]
+figures: [a1-10-opening, a1-10-predict, a1-10-sky, a1-10-herschel, a1-10-kapteyn, a1-10-barnard68, a1-10-trumpler, a1-10-extinction, a1-10-disk, a1-10-globulars-sky, a1-10-shapley, a1-10-structure, a1-10-orbit, a1-10-21cm, a1-10-tangent, a1-10-rotation-curve, a1-10-mass-curve, a1-10-sparc, a1-10-ngc3198, a1-10-halo-density, a1-10-centre-zoom, a1-10-s2-orbit, a1-10-s-stars, a1-10-s2-rv, a1-10-precession, a1-10-angles, a1-10-lab-s2, a1-10-lab-kepler, a1-10-wheel, a1-10-mass-share, a1-10-exr-trumpler, a1-10-exr-hi, a1-10-exr-sgr-motion, a1-10-exr-halo, a1-10-exr-ddo154, a1-10-exr-s38, a1-10-exr-s2-speed]
+sims: []
+data: [milky-way-images, herschel-section, open-clusters, globular-clusters, rotation-curve, rotation-galaxies, gravity-s2]
+sources: [eso2025stairs, falchi2016, eso2009panorama, cobe1997dirbe, galilei1880, wright1750, kant1900, herschel1785, kapteyn1922, blandhawthorn2016, google2019night, barnard1927, eso2001b68, eso1999b68, trumpler1930, cantatgaudin2020, carroll2007, bohlin1978, cardelli1989, fritz2011, harris1996, shapley1918, shapley1918b, shapley1919, gravity2019, reid2020, schoenrich2010, gaia2021, eilers2019, gould1994, vandehulst1945, ewen1951, camras2021, muller1951, mccluregriffiths2016, lelli2016, rubin1970, roberts1975, rubin1980, zwicky1933, balick1974, gillessen2017, ghez2008, schoedel2002, gravity2018, gravity2020, gravity2021, gravity2022, eht2022, nobel2020]
+source: content/A1-astronomy/10-milky-way/chapter.yaml
+source_hash: "49b61bd1"
+translator: agent:m1ch08
+reviewed_by: ""

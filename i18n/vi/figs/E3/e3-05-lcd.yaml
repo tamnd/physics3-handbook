@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-05-lcd.py in Vietnamese.
+'polarizer': 'kính phân cực'
+'liquid crystal': 'tinh thể lỏng'
+'light': 'ánh sáng'
+'bright': 'sáng'
+'dark': 'tối'
+'(a)~no voltage': '(a)~không có điện áp'
+'(b)~with a voltage': '(b)~có điện áp'
+'Two panels, each one pixel of a display drawn at a slant, with the light coming up the page from below. At the bottom a star of double arrows is the unpolarized light from the back. It passes a round lower polarizer with its axis along one side of the cell, then a layer of liquid crystal between two glass plates, then a round upper polarizer with its axis at a right angle to the first. (a) No voltage: the rods of the liquid crystal lie flat and turn by 90 degrees from the bottom of the layer to the top; the double arrows of the field at the centre turn with them, and the light passes the upper polarizer: bright. (b) With a voltage from a battery across the layer: the rods stand up, the field keeps its first direction, and the upper polarizer stops the light: dark.': 'Hai hình, mỗi hình là một điểm ảnh của màn hình vẽ nhìn xiên, ánh sáng đi từ dưới lên theo trang. Ở dưới cùng, một hình sao gồm các mũi tên hai đầu là ánh sáng không phân cực từ phía sau. Nó đi qua một kính phân cực tròn ở dưới có trục dọc theo một cạnh của ô, rồi qua một lớp tinh thể lỏng giữa hai tấm thủy tinh, rồi qua một kính phân cực tròn ở trên có trục vuông góc với trục của kính thứ nhất. (a) Không có điện áp: các que của tinh thể lỏng nằm phẳng và xoay dần 90 độ từ đáy lớp lên đỉnh lớp; các mũi tên hai đầu của điện trường ở giữa xoay theo chúng, và ánh sáng đi qua kính phân cực ở trên: sáng. (b) Có điện áp từ một bộ pin đặt qua lớp: các que dựng đứng, điện trường giữ nguyên hướng ban đầu, và kính phân cực ở trên chặn ánh sáng: tối.'

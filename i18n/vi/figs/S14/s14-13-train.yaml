@@ -1,0 +1,9 @@
+# The labels of figs/S14/s14-13-train.py in Vietnamese.
+'rear cart': 'toa sau'
+'middle cart': 'toa giữa'
+'front cart': 'toa đầu'
+'$9.0\,\mathrm{N}$': '$9{,}0\,\mathrm{N}$'
+'$4.5\,\mathrm{N}$': '$4{,}5\,\mathrm{N}$'
+'$1.0\,\mathrm{kg}$': '$1{,}0\,\mathrm{kg}$'
+'$1.5\,\mathrm{kg}$': '$1{,}5\,\mathrm{kg}$'
+'Top: three carts in a row on a level track, linked by short strings. From left to right they are marked 1.5 kg, 1.5 kg and 1.0 kg. A string from the right cart ends in an arrow to the right, marked 12 N. Above the carts a thin arrow to the right is marked a. Below: three free-body diagrams in a row, marked rear cart, middle cart and front cart. Each is a dot with an arrow up, marked F N, and an arrow of the same length down, marked F g. The rear cart has one arrow to the right, marked 4.5 N. The middle cart has an arrow to the right, marked 9.0 N, and a shorter arrow to the left, marked 4.5 N. The front cart has an arrow to the right, marked 12 N, and a shorter arrow to the left, marked 9.0 N.': 'Phía trên: ba xe đẩy xếp thành hàng trên một đường ray nằm ngang, nối với nhau bằng những đoạn dây ngắn. Từ trái sang phải chúng ghi 1,5 kg, 1,5 kg và 1,0 kg. Một sợi dây từ xe bên phải kết thúc bằng một mũi tên sang phải, ghi 12 N. Phía trên các xe có một mũi tên mảnh sang phải, ghi a. Phía dưới: ba giản đồ lực xếp thành hàng, ghi toa sau, toa giữa và toa đầu. Mỗi giản đồ là một chấm có một mũi tên chỉ lên, ghi F N, và một mũi tên dài bằng nó chỉ xuống, ghi F g. Toa sau có một mũi tên sang phải, ghi 4,5 N. Toa giữa có một mũi tên sang phải, ghi 9,0 N, và một mũi tên ngắn hơn sang trái, ghi 4,5 N. Toa đầu có một mũi tên sang phải, ghi 12 N, và một mũi tên ngắn hơn sang trái, ghi 9,0 N.'

@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-10-exr-sgr-motion.py in Vietnamese.
+'$\Delta l\;(\mathrm{\mathrm{mas}})$': '$\Delta l\;(\mathrm{mas})$'
+'$t\;(\mathrm{\mathrm{yr}})$': '$t\;(\text{năm})$'
+'$\Delta b\;(\mathrm{\mathrm{mas}})$': '$\Delta b\;(\mathrm{mas})$'
+'simulated': 'mô phỏng'
+'Two graphs of simulated positions of Sgr A* against the year, from 2000 to 2022, with 15 points in each. Top: the shift in galactic longitude, in thousandths of an arcsecond, from minus 60 to 60. The points fall along a straight line from about plus 58 in 2002 to about minus 58 in 2020. Bottom: the shift in galactic latitude, from minus 3 to 3, on a scale twenty times finer. The points have error bars of 0.4 and scatter about a line that falls slowly, by about 4 over the 18 years.': 'Hai đồ thị vị trí mô phỏng của Sgr A* theo năm, từ 2000 đến 2022, mỗi đồ thị có 15 điểm. Trên: độ dịch theo kinh độ thiên hà, tính bằng phần nghìn giây cung, từ âm 60 đến 60. Các điểm giảm dọc một đường thẳng từ khoảng cộng 58 năm 2002 tới khoảng âm 58 năm 2020. Dưới: độ dịch theo vĩ độ thiên hà, từ âm 3 đến 3, trên một thang mịn hơn hai mươi lần. Các điểm có thanh sai số 0,4 và tản ra quanh một đường giảm chậm, khoảng 4 trong 18 năm.'

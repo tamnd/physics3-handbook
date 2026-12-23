@@ -1296,25 +1296,25 @@
   term:
     en: linear polarization
     vi: phân cực thẳng
-  home: E3/05-polarization
+  home: E3/05-polarization/01-pol-states
   prerequisites: [polarization-of-light]
 - id: circular-polarization
   term:
     en: circular polarization
     vi: phân cực tròn
-  home: E3/05-polarization
+  home: E3/05-polarization/01-pol-states
   prerequisites: [linear-polarization]
 - id: elliptical-polarization
   term:
     en: elliptical polarization
     vi: phân cực elip
-  home: E3/05-polarization
+  home: E3/05-polarization/01-pol-states
   prerequisites: [circular-polarization]
 - id: unpolarized-light
   term:
     en: unpolarized light
     vi: ánh sáng không phân cực
-  home: E3/05-polarization
+  home: E3/05-polarization/01-pol-states
   prerequisites: [polarization-of-light]
 - id: polarizer
   term:
@@ -1322,13 +1322,13 @@
     vi: kính phân cực
   forms:
     en: [polarizers]
-  home: E3/05-polarization
+  home: E3/05-polarization/02-pol-polarizers
   prerequisites: [linear-polarization]
 - id: malus-law
   term:
     en: "Malus's law"
     vi: định luật Malus
-  home: E3/05-polarization
+  home: E3/05-polarization/02-pol-polarizers
   prerequisites: [polarizer]
 - id: jones-vector
   term:
@@ -1336,7 +1336,7 @@
     vi: vectơ Jones
   forms:
     en: [Jones vectors]
-  home: E3/05-polarization
+  home: E3/05-polarization/03-pol-jones
   prerequisites: [elliptical-polarization]
 - id: jones-matrix
   term:
@@ -1344,79 +1344,80 @@
     vi: ma trận Jones
   forms:
     en: [Jones matrices]
-  home: E3/05-polarization
+  home: E3/05-polarization/03-pol-jones
   prerequisites: [jones-vector]
 - id: birefringence
   term:
     en: birefringence
     vi: lưỡng chiết
-  home: E3/05-polarization
+  home: E3/05-polarization/04-pol-birefringence
   prerequisites: [refractive-index, linear-polarization]
 - id: optic-axis
   term:
     en: optic axis
     vi: quang trục của tinh thể
-  home: E3/05-polarization
+  home: E3/05-polarization/04-pol-birefringence
   prerequisites: [birefringence]
 - id: wave-plate
   term:
     en: wave plate
   forms:
     en: [wave plates]
-  home: E3/05-polarization
+  home: E3/05-polarization/05-pol-wave-plates
   prerequisites: [birefringence, jones-matrix]
 - id: boundary-conditions-for-light
   term:
     en: boundary conditions for light
-  home: E3/06-fresnel
+    vi: điều kiện biên của ánh sáng
+  home: E3/06-fresnel/01-frs-boundary
   prerequisites: [plane-wave, refraction]
 - id: s-polarization
   term:
     en: s-polarization
     vi: phân cực s
-  home: E3/06-fresnel
-  prerequisites: [boundary-conditions-for-light]
+  home: E3/06-fresnel/01-frs-boundary
+  prerequisites: [linear-polarization, refraction]
 - id: p-polarization
   term:
     en: p-polarization
     vi: phân cực p
-  home: E3/06-fresnel
-  prerequisites: [boundary-conditions-for-light]
+  home: E3/06-fresnel/01-frs-boundary
+  prerequisites: [linear-polarization, refraction]
 - id: fresnel-equations
   term:
     en: Fresnel equations
     vi: công thức Fresnel
-  home: E3/06-fresnel
-  prerequisites: [s-polarization, p-polarization]
+  home: E3/06-fresnel/02-frs-coefficients
+  prerequisites: [s-polarization, p-polarization, boundary-conditions-for-light]
 - id: reflectance
   term:
     en: reflectance
     vi: độ phản xạ
-  home: E3/06-fresnel
+  home: E3/06-fresnel/03-frs-energy
   prerequisites: [fresnel-equations, irradiance]
 - id: transmittance
   term:
     en: transmittance
     vi: độ truyền qua
-  home: E3/06-fresnel
+  home: E3/06-fresnel/03-frs-energy
   prerequisites: [fresnel-equations, irradiance]
 - id: brewster-angle
   term:
     en: Brewster angle
     vi: góc Brewster
-  home: E3/06-fresnel
+  home: E3/06-fresnel/04-frs-brewster
   prerequisites: [fresnel-equations]
 - id: evanescent-wave
   term:
     en: evanescent wave
   forms:
     en: [evanescent waves]
-  home: E3/06-fresnel
+  home: E3/06-fresnel/05-frs-tir
   prerequisites: [total-internal-reflection, fresnel-equations]
 - id: frustrated-total-internal-reflection
   term:
     en: frustrated total internal reflection
-  home: E3/06-fresnel
+  home: E3/06-fresnel/05-frs-tir
   prerequisites: [evanescent-wave]
 - id: two-beam-interference
   term:
