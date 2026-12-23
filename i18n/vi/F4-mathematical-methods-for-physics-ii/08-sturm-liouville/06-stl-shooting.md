@@ -1,7 +1,7 @@
 ---
 title: Tìm mode bằng phép bắn
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/06-stl-shooting.md
-source_hash: "dad63059"
+source_hash: "45b95a09"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Dùng $u = x/L$ và $\Lambda = \lambda L$, để sợi xích chạy từ $u = 0$
 Với một $\Lambda$ cho trước, đi từ $u = 0$ tới $u = 1$ bằng phương pháp Runge-Kutta bậc bốn cổ điển, qua $N$ bước bằng nhau. Giá trị $X(1)$ tại móc là độ lệch. Một mode là một giá trị $\Lambda$ có độ lệch bằng không. Độ lệch tại $\Lambda = 1{,}2$ là $+0{,}115$, và tại $\Lambda = 1{,}7$ là $-0{,}100$ (@fig:stl-shoot). Vậy có một mode nằm giữa hai giá trị ấy. Phát bắn tại $1{,}2$ không có không điểm nào trên sợi xích, còn phát tại $1{,}7$ có một, nên mode ở giữa là mode 1.
 
 ::: figure fig:stl-shoot {fig=f4-08-shoot width=1 interactive=stl-shoot}
-Bắn tìm các mode của sợi xích treo, độ cao $u = x/L$ hướng lên trên trang. (a) Các phát bắn từ đầu dưới với $X(0) = 1$, cho $\Lambda = 1{,}2$ (nét đứt), $1{,}4458$ (màu nhấn) và $1{,}7$ (nét chấm). Phát đầu trượt qua bên phải móc, phát cuối qua bên trái, và phát giữa rơi đúng vào móc. (b) Độ lệch tính theo phần của biên độ lớn nhất trên phát bắn, $X(1)/X_{\max}$, theo $\Lambda$ từ $0$ tới $12$. Với sợi xích trơn (màu nhấn), biên độ lớn nhất là $X(0) = 1$, nên tỉ số chính là $X(1)$. Đường nét đứt là sợi xích có một hạt nặng bằng chính nó ở đầu dưới. Các không điểm là các giá trị riêng: $1{,}4458$ và $7{,}6178$ cho sợi xích trơn, $1{,}1160$ cho sợi xích có hạt. Trong hình động, thanh trượt đặt $\Lambda$ từ $0{,}5$ tới $12$ và khối lượng hạt từ $0$ tới $2$ lần khối lượng sợi xích, và ô số đọc cho độ lệch, tỉ số của nó với biên độ lớn nhất và số không điểm.
+Bắn tìm các mode của sợi xích treo, độ cao $u = x/L$ hướng lên trên trang. (a) Các phát bắn từ đầu dưới với $X(0) = 1$, cho $\Lambda = 1{,}2$ (nét đứt), $1{,}4458$ (màu nhấn) và $1{,}7$ (nét chấm). Phát đầu trượt qua bên phải móc, phát cuối qua bên trái, và phát giữa rơi đúng vào móc. (b) Độ lệch tính theo phần của biên độ lớn nhất trên phát bắn, $X(1)/X_{\max}$, theo $\Lambda$ từ $0$ tới $12$. Với sợi xích trơn (màu nhấn), biên độ lớn nhất là $X(0) = 1$, nên tỉ số chính là $X(1)$. Đường nét đứt là sợi xích có một hạt nặng bằng chính nó ở đầu dưới. Các không điểm là các giá trị riêng: $1{,}4458$ và $7{,}6178$ cho sợi xích trơn, $1{,}1160$ cho sợi xích có hạt. Trong hình động, thanh trượt đặt $\Lambda$ từ $0{,}5$ tới $12$ và khối lượng hạt từ $0$ tới $2$ lần khối lượng sợi xích. Ô số đọc cho ba số: độ lệch, tỉ số giữa độ lệch và biên độ lớn nhất, và số không điểm.
 :::
 
 ## Chia đôi
