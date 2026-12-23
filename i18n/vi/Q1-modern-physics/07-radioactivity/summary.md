@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/07-radioactivity/summary.md
-source_hash: "765b423e"
+source_hash: "f7f74691"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,5 +43,5 @@ reviewed_by: ""
 | $\mu$ | số đếm trung bình trong một khoảng | @sec:dcy-poisson |
 | $P(k)$ | xác suất có $k$ số đếm | @sec:dcy-poisson |
 | $O_k$, $E_k$ | số khoảng quan sát được và số khoảng dự kiến trong lớp $k$ | @sec:dcy-poisson |
-| $\chi^2$ | khi bình phương, tổng của $(O_k - E_k)^2/E_k$ | @sec:dcy-poisson |
+| $\chi^2$ | tổng $(O_k - E_k)^2/E_k$ trên các lớp của một bảng số đếm | @sec:dcy-poisson |
 | $N$ | số đếm | @sec:dcy-poisson |

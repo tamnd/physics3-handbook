@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/07-radioactivity/notes.md
-source_hash: "76abf532"
+source_hash: "b2c9ae35"
 translator: agent
 reviewed_by: ""
 ---

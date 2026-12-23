@@ -4716,6 +4716,37 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+# Q1 Modern Physics, chapter 7
+- symbol: '\lambda'
+  name: decay constant
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: A
+  name: activity of a sample
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: N
+  name: number of nuclei or of counts
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: I
+  name: current or intensity relative to its first value
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
+- symbol: '\tau'
+  name: mean life
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
 
 # T1 Thermal Physics
 - symbol: T

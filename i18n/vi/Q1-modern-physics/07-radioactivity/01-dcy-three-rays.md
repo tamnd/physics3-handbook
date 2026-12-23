@@ -1,7 +1,7 @@
 ---
 title: Alpha, beta và gamma
 source: content/Q1-modern-physics/07-radioactivity/01-dcy-three-rays.md
-source_hash: "b8d9b3d4"
+source_hash: "36d7824c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chiếc báo khói trên trần nhà chứa một hạt americi nhỏ xíu, và 
 
 ## Chúng đi được bao xa
 
-Trước hết, các tia của một nguồn được phân biệt nhờ thứ chặn được chúng, @fig:dcy-ranges. **Tia alpha** có năng lượng vài MeV dừng lại sau khoảng $\qty{4}{cm}$ không khí. Một tờ giấy chặn được chúng, lớp da chết ngoài cùng cũng vậy. **Tia beta** cỡ $\qty{1}{MeV}$ xuyên qua giấy và đi được vài mét trong không khí, còn vài milimét nhôm thì chặn được chúng. **Tia gamma** hoàn toàn không có quãng chạy xác định. Mỗi lớp vật chất lấy đi cùng một tỉ lệ trong số tia gamma tới nó, bất kể các lớp phía trước đã làm gì.
+Trước hết, các tia của một nguồn được phân biệt nhờ thứ chặn được chúng, @fig:dcy-ranges. Tia alpha có năng lượng vài MeV dừng lại sau khoảng $\qty{4}{cm}$ không khí. Một tờ giấy chặn được chúng, lớp da chết ngoài cùng cũng vậy. Tia beta cỡ $\qty{1}{MeV}$ xuyên qua giấy và đi được vài mét trong không khí, còn vài milimét nhôm thì chặn được chúng. Tia gamma hoàn toàn không có quãng chạy xác định. Mỗi lớp vật chất lấy đi cùng một tỉ lệ trong số tia gamma tới nó, bất kể các lớp phía trước đã làm gì.
 
 Vì thế tia gamma giảm theo hàm mũ. Mỗi lớp mỏng $\mathrm{d}x$ lấy đi phần $\mu\,\mathrm{d}x$ của số tia tới được nó, nên $\mathrm{d}I/\mathrm{d}x = -\mu I$ và
 
@@ -18,7 +18,7 @@ $$
 I(x) = I_0 e^{-\mu x}.
 $$ {#eq:dcy-attenuation}
 
-**Hệ số suy giảm** $\mu$ phụ thuộc vào vật liệu và năng lượng của tia. Với tia gamma của coban 60, cỡ $\qty{1.25}{MeV}$, NIST cho $\mu/\rho = \qty{0.05876}{cm^2/g}$ đối với chì [@hubbell2004]. Với $\rho = \qty{11.35}{g/cm^3}$, ta có $\mu = \qty{0.6669}{cm^{-1}}$. Khi đó một lớp chì dày $\ln 2/\mu = \qty{1.04}{cm}$ làm số tia giảm một nửa. Cũng định luật ấy, với thời gian thay cho bề dày, là chủ đề của Mục 2.
+*Hệ số suy giảm* $\mu$ phụ thuộc vào vật liệu và năng lượng của tia. Với tia gamma của coban 60, cỡ $\qty{1.25}{MeV}$, NIST cho $\mu/\rho = \qty{0.05876}{cm^2/g}$ đối với chì [@hubbell2004]. Với $\rho = \qty{11.35}{g/cm^3}$, ta có $\mu = \qty{0.6669}{cm^{-1}}$. Khi đó một lớp chì dày $\ln 2/\mu = \qty{1.04}{cm}$ làm số tia giảm một nửa. Cũng định luật ấy, với thời gian thay cho bề dày, là chủ đề của Mục 2.
 
 ::: figure fig:dcy-ranges {fig=q1-07-ranges width=1}
 Thứ chặn được ba loại tia, sơ đồ không theo tỉ lệ. Một tờ giấy chặn tia alpha vài MeV, và vài milimét nhôm chặn tia beta cỡ $\qty{1}{MeV}$. Chì làm tia gamma yếu đi cùng một hệ số sau mỗi xentimét, và không bao giờ chặn được hết chúng.

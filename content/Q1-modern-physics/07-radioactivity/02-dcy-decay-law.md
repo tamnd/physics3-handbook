@@ -6,7 +6,7 @@ In 1900 Rutherford blew a gas from thorium salts into a chamber and measured the
 
 ## A constant chance
 
-Suppose that each nucleus of a kind has the same chance to decay in each short time $\mathrm{d}t$, namely $\lambda\,\mathrm{d}t$. The chance does not depend on how long the nucleus has lived, on what the other nuclei do, or on the temperature and the chemistry around it. The constant $\lambda$ is the **decay constant**, with the unit $\mathrm{s^{-1}}$.
+Suppose that each nucleus of a kind has the same chance to decay in each short time $\mathrm{d}t$, namely $\lambda\,\mathrm{d}t$. The chance does not depend on how long the nucleus has lived or on what the other nuclei do. Nor does it depend on the temperature and the chemistry around it. The constant $\lambda$ is the **decay constant**, with the unit $\mathrm{s^{-1}}$.
 
 A game with dice shows what this assumption does. Throw 1000 dice, take away every die that shows a six, and throw the rest again. Each die has the chance $1/6$ to go at each throw, however many throws it has survived. @fig:dcy-dice shows a simulated game. The number left falls by about a sixth at each throw, so it falls as $1000 \times (5/6)^n$ after $n$ throws. It halves in $\ln 2/\ln(6/5) = 3.80$ throws, whatever the number at the start.
 
@@ -17,7 +17,7 @@ A simulated game with 1000 dice, in which every die that shows a six is taken aw
 The same counting for nuclei gives the decay law. Of $N$ nuclei, $\lambda N\,\mathrm{d}t$ decay on average in the time $\mathrm{d}t$.
 
 ::: law law:dcy-constant-chance (The constant chance of decay) {evidence=xp:dcy-thoron lean="none: an empirical law about nuclei; the theorem that follows from it is a target of the Lean list of Q1"}
-Each nucleus of a given kind and state decays in a short time $\mathrm{d}t$ with the probability $\lambda\,\mathrm{d}t$, and $\lambda$ is the same for all nuclei of that kind. The probability does not depend on the age of the nucleus, on the other nuclei, or on the temperature, the pressure and the chemical bond. The chemical bond changes $\lambda$ by less than about 1 percent, and only for nuclei that decay by capturing an electron of their own atom.
+Each nucleus of a given kind and state decays in a short time $\mathrm{d}t$ with the probability $\lambda\,\mathrm{d}t$. The constant $\lambda$ is the same for all nuclei of that kind. The probability does not depend on the age of the nucleus, on the other nuclei, or on the temperature, the pressure and the chemical bond. The chemical bond changes $\lambda$ by less than about 1 percent, and only for nuclei that decay by capturing an electron of their own atom.
 :::
 
 ::: derivation der:dcy-decay-law (The decay law from a constant chance)
@@ -38,7 +38,7 @@ $$ {#eq:dcy-decay-law}
 This is the only solution of @eq:dcy-rate with $N(0) = N_0$.
 :::
 
-This is the **decay law**. It holds for the expected number of nuclei. The real number scatters about it, by about $\sqrt{N}$ as Section 3 shows. So for a sample of $10^{20}$ nuclei the law is exact to about one part in $10^{10}$, and for a sample of ten it is only a guide.
+This is the **decay law**. It holds for the expected number of nuclei. The real number scatters about it, by about $\sqrt{N}$ as Section 3 shows. So for a sample of $10^{20}$ nuclei the law is exact to about one part in $10^{10}$. For a sample of ten it is only a guide.
 
 ## Half-life and mean life
 
@@ -59,7 +59,7 @@ The mean life is longer than the half-life by the factor $1/\ln 2 = 1.443$. In o
 The law has no memory. A nucleus that has already lived the time $t$ survives a further time $s$ with the probability $e^{-\lambda(t + s)}/e^{-\lambda t} = e^{-\lambda s}$. That is the same chance as for a fresh nucleus. So a nucleus does not age, and the half-life is the same at any moment you start the clock.
 
 ::: figure fig:dcy-decay-curve {fig=q1-07-decay-curve width=1 alt="Two panels. Panel (a), linear axes: the share left N over N zero, from 0 to 1, against the time in half-lives, from 0 to 6. A curve falls from 1 through 0.5 at 1, 0.25 at 2 and 0.125 at 3, with dotted lines to both axes at these points, and comes close to zero at 6. Panel (b): the same curve on a logarithmic vertical axis from 0.01 to 1 is a straight falling line. A dotted vertical line at 1.443 half-lives is labelled tau, where the line reaches 1 over e."}
-The decay law against the time in half-lives. (a) On linear axes each half-life halves what is left. (b) On a logarithmic axis the law is a straight line with the slope $-\lambda$; the mean life $\tau$ is where the share falls to $1/e$.
+The decay law against the time in half-lives. (a) On linear axes each half-life halves what is left. (b) On a logarithmic axis the law is a straight line with the slope $-\lambda$. The share falls to $1/e$ at the mean life $\tau$.
 :::
 
 ## The activity
@@ -73,7 +73,7 @@ $$ {#eq:dcy-activity}
 The activity falls with the same half-life as the number of nuclei. Its SI unit is the becquerel, $\qty{1}{Bq}$, one decay per second. The old unit, the curie, is $\qty{3.7e10}{Bq}$, close to the activity of one gram of radium.
 
 ::: example ex:dcy-radium-gram (The activity of one gram of radium)
-Find the activity of $\qty{1.000}{g}$ of radium-226. Its half-life is $\qty{1600}{y}$ [@kondev2021], with $\qty{1}{y} = \qty{3.1557e7}{s}$, and its molar mass is $\qty{226.025}{g/mol}$.
+Find the activity of $\qty{1.000}{g}$ of radium-226. Its half-life is $\qty{1600}{yr}$ [@kondev2021], with $\qty{1}{yr} = \qty{3.1557e7}{s}$, and its molar mass is $\qty{226.025}{g/mol}$.
 
 The number of nuclei is $N = (\qty{1.000}{g}/\qty{226.025}{g/mol}) \times \qty{6.02214e23}{mol^{-1}} = 2.6644 \times 10^{21}$. The decay constant is $\lambda = \ln 2/(1600 \times \qty{3.1557e7}{s}) = \qty{1.3728e-11}{s^{-1}}$. So $A = \lambda N = \qty{3.658e10}{Bq}$, or 0.989 curie. A gram of radium has 37 billion decays each second, and it loses only one atom in 2300 each year.
 :::

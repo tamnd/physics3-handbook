@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/07-radioactivity/solutions.md
-source_hash: "34843827"
+source_hash: "9f5946df"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,14 +35,9 @@ reviewed_by: ""
 ::: solution exr:dcy-equations
 Trong phân rã alpha, $A$ giảm 4 và $Z$ giảm 2. Trong phân rã beta phát electron, $Z$ tăng 1, còn khi phát pozitron thì $Z$ giảm 1. Trong cả hai loại phân rã beta, $A$ giữ nguyên.
 
-$$
-\begin{aligned}
-&{}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}, \qquad
-{}^{234}_{90}\mathrm{Th} \rightarrow {}^{234}_{91}\mathrm{Pa} + \mathrm{e}^- + \bar{\nu},\\
-&{}^{22}_{11}\mathrm{Na} \rightarrow {}^{22}_{10}\mathrm{Ne} + \mathrm{e}^+ + \nu, \qquad
-{}^{40}_{19}\mathrm{K} \rightarrow {}^{40}_{20}\mathrm{Ca} + \mathrm{e}^- + \bar{\nu}.
-\end{aligned}
-$$
+$$ {}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}, \qquad {}^{234}_{90}\mathrm{Th} \rightarrow {}^{234}_{91}\mathrm{Pa} + \mathrm{e}^- + \bar{\nu}, $$
+
+$$ {}^{22}_{11}\mathrm{Na} \rightarrow {}^{22}_{10}\mathrm{Ne} + \mathrm{e}^+ + \nu, \qquad {}^{40}_{19}\mathrm{K} \rightarrow {}^{40}_{20}\mathrm{Ca} + \mathrm{e}^- + \bar{\nu}. $$
 
 Hai phương trình đầu là hai bước đầu tiên trên @fig:dcy-decay-moves. Kali 40 cũng có thể biến thành argon 40, bằng cách phát pozitron hoặc bắt electron, nhưng nhánh phát electron chiếm tỉ lệ lớn hơn.
 :::
@@ -59,16 +54,20 @@ Hai phương trình đầu là hai bước đầu tiên trên @fig:dcy-decay-mov
 Khoảng $4{,}9 \times 10^{15}$ nguyên tử heli, tức $\qty{1.8e-4}{cm^3}$, bằng $\qty{0.18}{mm^3}$.
 :::
 
+::: hint exr:dcy-royds-helium
+Tìm số nguyên tử radon từ độ phóng xạ bằng @eq:dcy-activity. Sau đó tìm phần trong số đó phân rã trong sáu ngày.
+:::
+
 ::: solution exr:dcy-royds-helium
 Độ phóng xạ của radon là $A = 0{,}140 \times \qty{3.658e10}{Bq} = \qty{5.121e9}{Bq}$. Radon 222 có $\lambda = \ln 2/(\qty{3.8215}{d}) = \qty{2.099e-6}{s^{-1}}$, nên theo @eq:dcy-activity ống chứa $N_0 = A/\lambda = 2{,}439 \times 10^{15}$ nguyên tử radon. Trong sáu ngày, một phần $1 - (1/2)^{6/3{,}8215} = 0{,}663$ số nguyên tử đó đã phân rã. Mỗi phân rã cho ba hạt alpha, nên đã có $3 \times 0{,}663 \times 2{,}439 \times 10^{15} = 4{,}85 \times 10^{15}$ nguyên tử heli được tạo ra. Thể tích của chúng là $4{,}85 \times 10^{15}/(2{,}687 \times 10^{19}\ \mathrm{cm^{-3}}) = \qty{1.8e-4}{cm^3}$. Đó chỉ là một bọt khí nhỏ, nhưng thuỷ ngân đã ép nó vào ống hẹp V. Khí ở áp suất thấp trong ống phóng điện chỉ cần rất ít chất là đã cho các vạch phổ, nên phép thử là hợp lí. Thực tế Royds đã thấy vạch vàng của heli sau hai ngày.
 :::
 
 ::: answer exr:dcy-c14-times
-$\lambda = \qty{1.2160e-4}{y^{-1}} = \qty{3.854e-12}{s^{-1}}$, $\tau = \qty{8223}{y}$, và sau $\qty{1000}{y}$ còn lại 0,8855.
+$\lambda = \qty{1.2160e-4}{yr^{-1}} = \qty{3.854e-12}{s^{-1}}$, $\tau = \qty{8223}{yr}$, và sau $\qty{1000}{yr}$ còn lại 0,8855.
 :::
 
 ::: solution exr:dcy-c14-times
-Theo @eq:dcy-half-life, $\lambda = \ln 2/\qty{5700}{y} = \qty{1.2160e-4}{y^{-1}}$. Một năm có $\qty{3.1557e7}{s}$, nên $\lambda = \qty{3.854e-12}{s^{-1}}$. Theo @eq:dcy-mean-life, $\tau = 1/\lambda = \qty{8223}{y}$. Sau $\qty{1000}{y}$, @eq:dcy-decay-law cho $e^{-0{,}12160} = 0{,}8855$. Mẫu mất khoảng 11 phần trăm trong một nghìn năm.
+Theo @eq:dcy-half-life, $\lambda = \ln 2/\qty{5700}{yr} = \qty{1.2160e-4}{yr^{-1}}$. Một năm có $\qty{3.1557e7}{s}$, nên $\lambda = \qty{3.854e-12}{s^{-1}}$. Theo @eq:dcy-mean-life, $\tau = 1/\lambda = \qty{8223}{yr}$. Sau $\qty{1000}{yr}$, @eq:dcy-decay-law cho $e^{-0{,}12160} = 0{,}8855$. Mẫu mất khoảng 11 phần trăm trong một nghìn năm.
 :::
 
 ::: answer exr:dcy-co60-source
@@ -105,6 +104,10 @@ Theo @eq:dcy-half-life, $\lambda = \ln 2/\qty{5700}{y} = \qty{1.2160e-4}{y^{-1}}
 
 ::: answer exr:dcy-thoron-offset
 (a) $\lambda = \qty{0.01318}{s^{-1}}$, $I_0 = 1{,}018$ và $C = 0{,}0094$. (b) $t_{1/2} = \qty{52.6}{s}$. (c) Không chắc chắn.
+:::
+
+::: hint exr:dcy-thoron-offset
+Với mỗi giá trị thử của $\lambda$, hai hàm $e^{-\lambda t}$ và 1 cho một phép khớp tuyến tính với hai ẩn. Một chương trình ngắn có thể quét $\lambda$ từ $\qty{0.010}{s^{-1}}$ đến $\qty{0.015}{s^{-1}}$.
 :::
 
 ::: solution exr:dcy-thoron-offset

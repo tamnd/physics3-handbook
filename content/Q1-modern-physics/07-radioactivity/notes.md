@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Rutherford named the alpha and beta rays in 1899, after he found that a thin foil of aluminium stopped one kind and not the other [@rutherford1899]. Paul Villard found the third kind, which a magnet did not bend, in 1900, and Rutherford later called it gamma. In the same year Rutherford measured the fall of the thoron current and wrote down the exponential law [@rutherford1900]. In 1903 he bent the alpha rays in strong magnetic and electric fields, and found them positive [@rutherford1903].
+Rutherford named the alpha and beta rays in 1899 [@rutherford1899]. He had found that a thin foil of aluminium stopped one kind and not the other. Paul Villard found the third kind, which a magnet did not bend, in 1900, and Rutherford later called it gamma. In the same year Rutherford measured the fall of the thoron current and wrote down the exponential law [@rutherford1900]. In 1903 he bent the alpha rays in strong magnetic and electric fields, and found them positive [@rutherford1903].
 :::
 
 In 1902 and 1903 Rutherford and Frederick Soddy, at McGill University in Montreal, put forward a bold idea. Each atom of a radioactive element changes by itself into an atom of another element. Chemists had thought for a century that elements never change. The law of the constant chance made the idea concrete: a fixed share of the atoms changes in each second.
@@ -18,7 +18,7 @@ A smoke alarm holds a source of americium-241. Its alpha rays make the air in a 
 
 Every count of a detector carries the error of @sec:dcy-poisson. A scan in nuclear medicine, a test for radon in a house and a measurement of a weak source all report $N \pm \sqrt{N}$. The time to count follows from the uncertainty that you need, as in @exr:dcy-count-time.
 
-The half-lives of the nuclides are collected in the evaluated table NUBASE2020 [@kondev2021]. Its file gives measured half-lives for more than 2800 nuclides in their ground states, from far below a microsecond to far beyond the age of the Universe.
+The half-lives of the nuclides are collected in the evaluated table NUBASE2020 [@kondev2021]. Its file gives measured half-lives for more than 2800 nuclides in their ground states. They go from far below a microsecond to far beyond the age of the Universe.
 
 ## Other books
 
@@ -35,4 +35,4 @@ Krane treats the decay law, the activity and the three kinds of decay at the lev
 
 ## Where it goes
 
-This part of the chapter named the three rays, set up the decay law and tested the randomness of single decays. The next sections follow the daughters of a decay down a chain, find the energy of each decay from the masses of AME2020 and use the decay law as a clock. Chapter 8 puts the electrons on orbits around the nucleus. Later volumes treat alpha decay as a tunnel effect and beta decay as an effect of the weak force.
+This part of the chapter named the three rays, set up the decay law and tested the randomness of single decays. The next sections follow the daughters of a decay down a chain and find the energy of each decay from the masses of AME2020. Then they use the decay law as a clock. Chapter 8 puts the electrons on orbits around the nucleus. Later volumes treat alpha decay as a tunnel effect and beta decay as an effect of the weak force.

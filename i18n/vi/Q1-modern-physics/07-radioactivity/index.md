@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng phóng xạ và định luật phóng xạ
 source: content/Q1-modern-physics/07-radioactivity/index.md
-source_hash: "1bcdacbe"
+source_hash: "3b7e36db"
 translator: agent
 reviewed_by: ""
 ---

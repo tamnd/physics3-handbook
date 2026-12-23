@@ -31,14 +31,9 @@ title: Solutions
 ::: solution exr:dcy-equations
 In alpha decay $A$ falls by 4 and $Z$ by 2. In beta decay with an electron $Z$ grows by 1, and with a positron $Z$ falls by 1. In both kinds of beta decay $A$ stays the same.
 
-$$
-\begin{aligned}
-&{}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}, \qquad
-{}^{234}_{90}\mathrm{Th} \rightarrow {}^{234}_{91}\mathrm{Pa} + \mathrm{e}^- + \bar{\nu},\\
-&{}^{22}_{11}\mathrm{Na} \rightarrow {}^{22}_{10}\mathrm{Ne} + \mathrm{e}^+ + \nu, \qquad
-{}^{40}_{19}\mathrm{K} \rightarrow {}^{40}_{20}\mathrm{Ca} + \mathrm{e}^- + \bar{\nu}.
-\end{aligned}
-$$
+$$ {}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}, \qquad {}^{234}_{90}\mathrm{Th} \rightarrow {}^{234}_{91}\mathrm{Pa} + \mathrm{e}^- + \bar{\nu}, $$
+
+$$ {}^{22}_{11}\mathrm{Na} \rightarrow {}^{22}_{10}\mathrm{Ne} + \mathrm{e}^+ + \nu, \qquad {}^{40}_{19}\mathrm{K} \rightarrow {}^{40}_{20}\mathrm{Ca} + \mathrm{e}^- + \bar{\nu}. $$
 
 The first two equations are the first two steps of @fig:dcy-decay-moves. Potassium-40 can also turn into argon-40, by a positron or by the capture of an electron, but the electron branch is the larger.
 :::
@@ -55,16 +50,20 @@ The first two equations are the first two steps of @fig:dcy-decay-moves. Potassi
 About $4.9 \times 10^{15}$ atoms of helium, or $\qty{1.8e-4}{cm^3}$, which is $\qty{0.18}{mm^3}$.
 :::
 
+::: hint exr:dcy-royds-helium
+Find the number of radon atoms from the activity with @eq:dcy-activity. Then find the share of them that decays in six days.
+:::
+
 ::: solution exr:dcy-royds-helium
-The activity of the radon was $A = 0.140 \times \qty{3.658e10}{Bq} = \qty{5.121e9}{Bq}$. Radon-222 has $\lambda = \ln 2/(\qty{3.8215}{d}) = \qty{2.099e-6}{s^{-1}}$, so by @eq:dcy-activity the tube held $N_0 = A/\lambda = 2.439 \times 10^{15}$ atoms of radon. In six days a share $1 - (1/2)^{6/3.8215} = 0.663$ of them decayed. Each decay gives three alpha particles, so $3 \times 0.663 \times 2.439 \times 10^{15} = 4.85 \times 10^{15}$ atoms of helium were made. Their volume is $4.85 \times 10^{15}/(2.687 \times 10^{19}\ \mathrm{cm^{-3}}) = \qty{1.8e-4}{cm^3}$. This is a small bubble, but the mercury pressed it into the narrow tube V. A gas at low pressure in a discharge tube needs very little matter to give its lines, so the test was plausible. In fact Royds saw the yellow line of helium after two days.
+The activity of the radon was $A = 0.140 \times \qty{3.658e10}{Bq} = \qty{5.121e9}{Bq}$. Radon-222 has $\lambda = \ln 2/(\qty{3.8215}{d}) = \qty{2.099e-6}{s^{-1}}$, so by @eq:dcy-activity the tube held $N_0 = A/\lambda = 2.439 \times 10^{15}$ atoms of radon. In six days a share $1 - (1/2)^{6/3.8215} = 0.663$ of them decayed. Each decay gives three alpha particles, so $3 \times 0.663 \times 2.439 \times 10^{15} = 4.85 \times 10^{15}$ atoms of helium were made. Their volume is $4.85 \times 10^{15}/(2.687 \times 10^{19}\ \mathrm{cm^{-3}}) = \qty{1.8e-4}{cm^3}$. This is a small bubble, but the mercury pressed it into the narrow tube V. A gas at low pressure in a discharge tube needs little matter to give its lines, so the test was plausible. In fact Royds saw the yellow line of helium after two days.
 :::
 
 ::: answer exr:dcy-c14-times
-$\lambda = \qty{1.2160e-4}{y^{-1}} = \qty{3.854e-12}{s^{-1}}$, $\tau = \qty{8223}{y}$, and 0.8855 of it is left after $\qty{1000}{y}$.
+$\lambda = \qty{1.2160e-4}{yr^{-1}} = \qty{3.854e-12}{s^{-1}}$, $\tau = \qty{8223}{yr}$, and 0.8855 of it is left after $\qty{1000}{yr}$.
 :::
 
 ::: solution exr:dcy-c14-times
-By @eq:dcy-half-life, $\lambda = \ln 2/\qty{5700}{y} = \qty{1.2160e-4}{y^{-1}}$. A year has $\qty{3.1557e7}{s}$, so $\lambda = \qty{3.854e-12}{s^{-1}}$. By @eq:dcy-mean-life, $\tau = 1/\lambda = \qty{8223}{y}$. After $\qty{1000}{y}$, @eq:dcy-decay-law gives $e^{-0.12160} = 0.8855$. The sample loses about 11 percent in a thousand years.
+By @eq:dcy-half-life, $\lambda = \ln 2/\qty{5700}{yr} = \qty{1.2160e-4}{yr^{-1}}$. A year has $\qty{3.1557e7}{s}$, so $\lambda = \qty{3.854e-12}{s^{-1}}$. By @eq:dcy-mean-life, $\tau = 1/\lambda = \qty{8223}{yr}$. After $\qty{1000}{yr}$, @eq:dcy-decay-law gives $e^{-0.12160} = 0.8855$. The sample loses about 11 percent in a thousand years.
 :::
 
 ::: answer exr:dcy-co60-source
@@ -101,6 +100,10 @@ By @eq:dcy-half-life, $\lambda = \ln 2/\qty{5700}{y} = \qty{1.2160e-4}{y^{-1}}$.
 
 ::: answer exr:dcy-thoron-offset
 (a) $\lambda = \qty{0.01318}{s^{-1}}$, $I_0 = 1.018$ and $C = 0.0094$. (b) $t_{1/2} = \qty{52.6}{s}$. (c) Not with certainty.
+:::
+
+::: hint exr:dcy-thoron-offset
+For each trial value of $\lambda$, the functions $e^{-\lambda t}$ and 1 make a linear fit with two unknowns. A short program can scan $\lambda$ from $\qty{0.010}{s^{-1}}$ to $\qty{0.015}{s^{-1}}$.
 :::
 
 ::: solution exr:dcy-thoron-offset

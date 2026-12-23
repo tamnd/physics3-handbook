@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/07-radioactivity/exercises.md
-source_hash: "bd5cb537"
+source_hash: "2d836d88"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,11 +25,11 @@ Viên gạch chì dày $\qty{5.0}{cm}$ được đặt chắn một chùm hẹp 
 ## Định luật phóng xạ
 
 ::: exercise exr:dcy-c14-times (Các thời gian của cacbon 14) {level=1 kind=computation}
-Cacbon 14 có chu kì bán rã $\qty{5700}{y}$ [@kondev2021]. Tìm hằng số phóng xạ của nó tính theo năm và theo giây, thời gian sống trung bình, và phần còn lại sau $\qty{1000}{y}$.
+Cacbon 14 có chu kì bán rã $\qty{5700}{yr}$ [@kondev2021]. Tìm hằng số phóng xạ của nó tính theo năm và theo giây, thời gian sống trung bình, và phần còn lại sau $\qty{1000}{yr}$.
 :::
 
 ::: exercise exr:dcy-co60-source (Nguồn coban cũ) {level=1 kind=computation}
-Một nguồn coban 60 có độ phóng xạ $\qty{3.7e10}{Bq}$ khi mới chế tạo. Coban 60 có chu kì bán rã $\qty{5.2714}{y}$ [@kondev2021]. (a) Tìm độ phóng xạ của nguồn sau mười năm. (b) Khi mới chế tạo, nguồn chứa bao nhiêu hạt nhân coban 60, và khối lượng của chúng là bao nhiêu? Lấy khối lượng mol $\qty{59.934}{g/mol}$ và $\qty{1}{y} = \qty{3.1557e7}{s}$.
+Một nguồn coban 60 có độ phóng xạ $\qty{3.7e10}{Bq}$ khi mới chế tạo. Coban 60 có chu kì bán rã $\qty{5.2714}{yr}$ [@kondev2021]. (a) Tìm độ phóng xạ của nguồn sau mười năm. (b) Khi mới chế tạo, nguồn chứa bao nhiêu hạt nhân coban 60, và khối lượng của chúng là bao nhiêu? Lấy khối lượng mol $\qty{59.934}{g/mol}$ và $\qty{1}{yr} = \qty{3.1557e7}{s}$.
 :::
 
 ::: exercise exr:dcy-dice-lambda (Xúc xắc và hằng số phóng xạ) {level=2 kind=derivation}

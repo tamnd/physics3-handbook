@@ -21,11 +21,11 @@ Estimate the volume of helium, at $\qty{0}{°C}$ and one atmosphere, that collec
 ## The decay law
 
 ::: exercise exr:dcy-c14-times (The times of carbon-14) {level=1 kind=computation}
-Carbon-14 has the half-life $\qty{5700}{y}$ [@kondev2021]. Find its decay constant per year and per second, its mean life, and the share of it that is left after $\qty{1000}{y}$.
+Carbon-14 has the half-life $\qty{5700}{yr}$ [@kondev2021]. Find its decay constant per year and per second, its mean life, and the share of it that is left after $\qty{1000}{yr}$.
 :::
 
 ::: exercise exr:dcy-co60-source (An old cobalt source) {level=1 kind=computation}
-A source of cobalt-60 had the activity $\qty{3.7e10}{Bq}$ when it was made. Cobalt-60 has the half-life $\qty{5.2714}{y}$ [@kondev2021]. (a) Find its activity ten years later. (b) How many nuclei of cobalt-60 did it hold when it was made, and what was their mass? Take the molar mass $\qty{59.934}{g/mol}$ and $\qty{1}{y} = \qty{3.1557e7}{s}$.
+A source of cobalt-60 had the activity $\qty{3.7e10}{Bq}$ when it was made. Cobalt-60 has the half-life $\qty{5.2714}{yr}$ [@kondev2021]. (a) Find its activity ten years later. (b) How many nuclei of cobalt-60 did it hold when it was made, and what was their mass? Take the molar mass $\qty{59.934}{g/mol}$ and $\qty{1}{yr} = \qty{3.1557e7}{s}$.
 :::
 
 ::: exercise exr:dcy-dice-lambda (Dice and the decay constant) {level=2 kind=derivation}
@@ -37,7 +37,7 @@ Each die of a game is taken away with the probability $p$ at each throw. (a) Sho
 :::
 
 ::: exercise exr:dcy-two-point (A half-life from two readings) {level=1 kind=data}
-Use the table of @xp:dcy-thoron. (a) Find $\lambda$ and $t_{1/2}$ from the readings at $t = 0$ and $t = \qty{155}{s}$ alone. (b) Do the same with the readings at 28 s and 360 s. (c) Why does a fit to all eight points give a better value than either pair?
+Use the table of @xp:dcy-thoron. (a) Find $\lambda$ and $t_{1/2}$ from only the readings at $t = 0$ and $t = \qty{155}{s}$. (b) Do the same with the readings at 28 s and 360 s. (c) Why does a fit to all eight points give a better value than either pair?
 :::
 
 ::: exercise exr:dcy-thoron-offset (A steady current under the decay) {level=3 kind=data}

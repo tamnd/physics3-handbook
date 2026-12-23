@@ -4824,6 +4824,10 @@ symbols:
     meaning: the number of modes of a cavity below the frequency $\nu$
     concept: mode-counting
     volume: Q1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of nuclei left at the time $t$'
   - latex: 'g(\nu)'
     macro: 'g(\nu)'
     meaning: the density of modes, per unit volume and unit frequency
@@ -5176,10 +5180,6 @@ symbols:
   - latex: '\bar{\nu}'
     macro: '\bar{\nu}'
     meaning: 'the antineutrino'
-    volume: Q1
-  - latex: 'N(t)'
-    macro: 'N(t)'
-    meaning: 'the number of nuclei left at the time $t$'
     volume: Q1
   - latex: 'N_0'
     macro: 'N_0'

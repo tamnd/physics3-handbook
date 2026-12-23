@@ -1,7 +1,7 @@
 ---
 title: Định luật phóng xạ
 source: content/Q1-modern-physics/07-radioactivity/02-dcy-decay-law.md
-source_hash: "d13b73c6"
+source_hash: "f241451e"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $$ {#eq:dcy-activity}
 Độ phóng xạ giảm với cùng chu kì bán rã như số hạt nhân. Đơn vị SI của nó là becquerel, $\qty{1}{Bq}$, tức một phân rã mỗi giây. Đơn vị cũ là curi, bằng $\qty{3.7e10}{Bq}$, gần bằng độ phóng xạ của một gam radi.
 
 ::: example ex:dcy-radium-gram (Độ phóng xạ của một gam radi)
-Tìm độ phóng xạ của $\qty{1.000}{g}$ radi 226. Chu kì bán rã của nó là $\qty{1600}{y}$ [@kondev2021], với $\qty{1}{y} = \qty{3.1557e7}{s}$, và khối lượng mol là $\qty{226.025}{g/mol}$.
+Tìm độ phóng xạ của $\qty{1.000}{g}$ radi 226. Chu kì bán rã của nó là $\qty{1600}{yr}$ [@kondev2021], với $\qty{1}{yr} = \qty{3.1557e7}{s}$, và khối lượng mol là $\qty{226.025}{g/mol}$.
 
 Số hạt nhân là $N = (\qty{1.000}{g}/\qty{226.025}{g/mol}) \times \qty{6.02214e23}{mol^{-1}} = 2{,}6644 \times 10^{21}$. Hằng số phóng xạ là $\lambda = \ln 2/(1600 \times \qty{3.1557e7}{s}) = \qty{1.3728e-11}{s^{-1}}$. Vậy $A = \lambda N = \qty{3.658e10}{Bq}$, tức 0,989 curi. Mỗi giây, một gam radi có 37 tỉ phân rã, vậy mà mỗi năm nó chỉ mất một nguyên tử trong 2300.
 :::

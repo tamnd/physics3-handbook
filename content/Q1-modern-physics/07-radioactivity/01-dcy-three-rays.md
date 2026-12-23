@@ -6,7 +6,7 @@ A smoke alarm on the ceiling holds a speck of americium, and a sheet of paper wo
 
 ## How far they go
 
-The rays of a source are told apart first by what stops them, @fig:dcy-ranges. **Alpha rays** of a few MeV stop in about $\qty{4}{cm}$ of air. A sheet of paper stops them, and so does the dead outer layer of the skin. **Beta rays** of about $\qty{1}{MeV}$ go through paper and through air for a few metres, and a few millimetres of aluminium stop them. **Gamma rays** have no range at all. A layer of matter takes away the same share of them, whatever the layers before it have done.
+The rays of a source are told apart first by what stops them, @fig:dcy-ranges. Alpha rays of a few MeV stop in about $\qty{4}{cm}$ of air. A sheet of paper stops them, and so does the dead outer layer of the skin. Beta rays of about $\qty{1}{MeV}$ go through paper and through air for a few metres, and a few millimetres of aluminium stop them. Gamma rays have no range at all. A layer of matter takes away the same share of them, whatever the layers before it have done.
 
 So gamma rays fall off as an exponential. Each thin layer $\mathrm{d}x$ removes the share $\mu\,\mathrm{d}x$ of the rays that reach it, so $\mathrm{d}I/\mathrm{d}x = -\mu I$ and
 
@@ -14,7 +14,7 @@ $$
 I(x) = I_0 e^{-\mu x}.
 $$ {#eq:dcy-attenuation}
 
-The **attenuation coefficient** $\mu$ depends on the material and on the energy of the rays. For the gamma rays of cobalt-60, near $\qty{1.25}{MeV}$, NIST gives $\mu/\rho = \qty{0.05876}{cm^2/g}$ for lead [@hubbell2004]. With $\rho = \qty{11.35}{g/cm^3}$, $\mu = \qty{0.6669}{cm^{-1}}$. A layer of $\ln 2/\mu = \qty{1.04}{cm}$ of lead then halves the rays. The same law with time in place of thickness is the subject of Section 2.
+The *attenuation coefficient* $\mu$ depends on the material and on the energy of the rays. For the gamma rays of cobalt-60, near $\qty{1.25}{MeV}$, NIST gives $\mu/\rho = \qty{0.05876}{cm^2/g}$ for lead [@hubbell2004]. With $\rho = \qty{11.35}{g/cm^3}$, $\mu = \qty{0.6669}{cm^{-1}}$. A layer of $\ln 2/\mu = \qty{1.04}{cm}$ of lead then halves the rays. The same law with time in place of thickness is the subject of Section 2.
 
 ::: figure fig:dcy-ranges {fig=q1-07-ranges width=1 alt="A scheme with a small source on the left and three horizontal arrows going right, labelled alpha, beta and gamma from top to bottom. Three vertical slabs stand side by side: a thin sheet labelled paper, a thicker plate labelled aluminium, a few mm, and a thick block labelled lead, a few cm. The alpha arrow ends at the paper. The beta arrow passes the paper and ends in the aluminium. The gamma arrow passes the paper and the aluminium and enters the lead, where it becomes thinner and fainter, and a weaker arrow leaves the lead on the right."}
 What stops the three kinds of rays, a scheme not to scale. A sheet of paper stops alpha rays of a few MeV, and a few millimetres of aluminium stop beta rays of about $\qty{1}{MeV}$. Lead weakens gamma rays by the same factor in each centimetre and never stops them all.

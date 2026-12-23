@@ -1,7 +1,7 @@
 ---
 title: Phân rã ngẫu nhiên và số đếm Poisson
 source: content/Q1-modern-physics/07-radioactivity/03-dcy-poisson.md
-source_hash: "bbb45d69"
+source_hash: "5413215a"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Thừa số $e^{-3{,}87} = 0{,}020858$, nên @eq:dcy-poisson cho $P(0) = 0{,}020
 
 Năm 1910, Rutherford và Geiger đếm hạt alpha của một nguồn poloni trong 2608 khoảng thời gian, mỗi khoảng 7,5 s [@rutherford1910]. F2 so sánh bảng của họ với định luật Poisson theo từng lớp (@sec:dis-rutherford). Mỗi lớp phù hợp với định luật trong phạm vi khoảng 1,2 độ lệch chuẩn, trừ lớp $k = 8$ lệch tới $-2{,}8$. Vậy toàn bộ bảng có phù hợp với định luật không? Trong khoảng một chục lớp, có một lớp lệch xa như thế thì không hiếm, nên ta cần một con số duy nhất cho cả bảng.
 
-Con số đó là đại lượng **khi bình phương** của bảng. Trong mỗi lớp $k$, ta so sánh số khoảng quan sát được $O_k$ với số khoảng dự kiến $E_k$:
+Con số đó là đại lượng *khi bình phương* của bảng. Trong mỗi lớp $k$, ta so sánh số khoảng quan sát được $O_k$ với số khoảng dự kiến $E_k$:
 
 $$
 \chi^2 = \sum_k \frac{(O_k - E_k)^2}{E_k}.
