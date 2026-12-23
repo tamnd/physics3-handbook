@@ -40,7 +40,8 @@ phbFigure("jmp-fosbury", (function () {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", k;
       var a = v.alpha, R = ELL / (2 * a), top = BY - S * v.back / 100, cy = top + S * m.delta, arc = [];
       // the upright, behind the bar and the body
-      out.push('<rect class="ground" x="' + f(BX - 3) + '" y="' + f(BY) + '" width="6" height="' + f(GY - BY) + '"/>');
+      var uy = Math.max(BY, cy) + 9;   // the upright starts below the bar and the centre of mass, as in the still
+      out.push('<rect class="ground" x="' + f(BX - 2.5) + '" y="' + f(uy) + '" width="5" height="' + f(GY - uy) + '"/>');
       out.push(ln("ground", 8, GY, 306, GY));
       out.push(tx("num", BX + 8, GY - 6, vi ? "cột" : "upright", "start"));
       for (k = -40; k <= 40; k++) {
@@ -60,13 +61,14 @@ phbFigure("jmp-fosbury", (function () {
       out.push(ln("muted", BX + 8, cy, BX + 58, cy));
       out.push(arrow(BX + 54, top, cy), tx("lab", BX + 60, (top + cy) / 2 + 4, it("δ"), "start"));
       out.push(ln("muted", BX - 58, BY, BX - 6, BY));
-      out.push(arrow(BX - 54, BY, top), tx("lab", BX - 60, (BY + top) / 2 + 4, t.num(v.back, 0) + "\u00a0cm", "end"));
+      out.push(arrow(BX - 54, BY, top), tx("lab", BX - 54, top - 6, t.num(v.back, 0) + "\u00a0cm"));
 
       // the plot of delta against alpha
       for (k = 1; k <= 4; k++) out.push(ln("grid", X0, PY(0.05 * k), X1, PY(0.05 * k)));
-      for (k = 0; k <= 4; k += 2) out.push(tx("num", X0 - 4, PY(0.05 * k) + 3.5, t.num(0.05 * k, 1), "end"));
+      for (k = 0; k <= 4; k += 2) out.push(tx("num", X0 - 4, PY(0.05 * k) + 3.5, k ? t.num(0.05 * k, 1) : "0", "end"));
       for (k = 0; k <= 3; k++) {
-        out.push(ln("tick", PX(0.4 * k), YB, PX(0.4 * k), YB + 3), tx("num", PX(0.4 * k), YB + 13, t.num(0.4 * k, 1)));
+        out.push(ln("tick", PX(0.4 * k), YB, PX(0.4 * k), YB + 3));
+        if (k > 0) out.push(tx("num", PX(0.4 * k), YB + 13, t.num(0.4 * k, 1)));   // the 0 of the other axis serves both
       }
       var cur = [];
       for (k = 1; k <= 70; k++) cur.push(f(PX(0.02 * k)) + "," + f(PY(delta(0.02 * k))));

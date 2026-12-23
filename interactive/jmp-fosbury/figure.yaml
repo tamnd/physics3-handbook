@@ -42,8 +42,10 @@ say:
 # 0.063 m below it. chk:jmp-scaling: at 0.6 rad, delta = 0.088 m; figs/B1/b1-02-fosbury.py: at 1.2 rad, 0.167 m.
 checks:
   - in: {alpha: 1, back: 8}
-    out: {delta: 0.14262, cm: -0.06262, say: under}
+    out: {delta: 0.14267611367289315, cm: -0.06267611367289315, say: under}
   - in: {alpha: 0.6, back: 8}
-    out: {say: over}
+    out: {delta: 0.08839381651241146, say: under}
   - in: {alpha: 1.2, back: 8}
-    out: {say: under}
+    out: {delta: 0.16747557127048354, say: under}
+  - in: {alpha: 0.6, back: 10}
+    out: {say: over}

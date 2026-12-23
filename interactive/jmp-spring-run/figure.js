@@ -148,7 +148,7 @@ phbFigure("jmp-spring-run", (function () {
       for (k = 0; k <= 3; k++) out.push(tx("num", X0 - 4, PY(k) + 3.5, String(k), "end"));
       for (k = 0; k <= 5; k++) {
         out.push(ln("tick", PX(0.1 * k), YB, PX(0.1 * k), YB + 3));
-        if (k % 2 === 0 || k === 5) out.push(tx("num", PX(0.1 * k), YB + 13, t.num(0.1 * k, 1)));
+        if (k === 2 || k === 4 || k === 5) out.push(tx("num", PX(0.1 * k), YB + 13, t.num(0.1 * k, 1)));   // the 0 of F serves both
       }
       out.push(ln("ref", X0, PY(1), X1, PY(1)));
       var cur = [], top = 0, tt = 0;

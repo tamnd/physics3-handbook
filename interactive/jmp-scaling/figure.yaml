@@ -20,7 +20,7 @@ inputs:
     min: -7
     max: 2
     step: 0.1
-    start: -2.8
+    start: 0
 readout:
   - key: wp
     label:

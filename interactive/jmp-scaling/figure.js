@@ -43,10 +43,10 @@ phbFigure("jmp-scaling", (function () {
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", k;
       for (k = 1; k <= 5; k++) out.push(ln("grid", X0, PY(0.2 * k), X1, PY(0.2 * k)));
-      for (k = 0; k <= 5; k++) out.push(tx("num", X0 - 4, PY(0.2 * k) + 3.5, t.num(0.2 * k, 1), "end"));
+      for (k = 0; k <= 5; k++) out.push(tx("num", X0 - 4, PY(0.2 * k) + 3.5, k ? t.num(0.2 * k, 1) : "0", "end"));
       for (k = LM0; k <= LM1; k++) {
         out.push(ln("tick", PX(k), YB, PX(k), YB + 3));
-        if ((k - LM0) % 2 === 0) out.push(tx("num", PX(k), YB + 15, k === 0 ? "1" : k === 1 ? "10" : "10" + sup(String(k).replace("-", "−"))));
+        if (k % 2 === 0) out.push(tx("num", PX(k), YB + 15, k === 0 ? "1" : k === 2 ? "100" : "10" + sup(String(k).replace("-", "−"))));
       }
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 6));
       out.push(tx("lab", X0 + 4, YT - 8, it("h") + " (m)", "start"));
@@ -55,7 +55,7 @@ phbFigure("jmp-scaling", (function () {
       var lm = v.lm, x = PX(lm), y = PY(m.h);
       out.push(ln("ref", x, YB, x, YT));
       out.push(ln("path", X0, y, X1, y).replace("/>", ' style="stroke-dasharray:6 4"/>'));   // dashed, as in the still
-      out.push(tx("lab a", X1 - 2, y - 6, it("wφ") + "/" + it("g"), "end"));
+      out.push(tx("lab a", X0 + 6, y - 6, it("wφ") + "/" + it("g"), "start"));
       JUMP.forEach(function (j) {
         var px = PX(Math.log10(j.m)), py = PY(j.h), name = vi ? j.vi : j.en;
         out.push('<circle class="dot" cx="' + f(px) + '" cy="' + f(py) + '" r="3"/>');
