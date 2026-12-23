@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/09-how-stars-die/solutions.md
-source_hash: 5ef2b38e
+source_hash: d9384ddb
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -39,6 +39,30 @@ reviewed_by: ""
 3. Khoảng 7,07 MeV với heli 4 và 7,68 MeV với cacbon 12. Mười hai nucleon thu được $12 \times (7.68 - 7.07) = \qty{7.3}{MeV}$, gần với $\qty{7.27}{MeV}$ tính từ khối lượng.
 4. Từ lúc cacbon bắt đầu cháy đến khi lõi sụp đổ, khoảng hai nghìn năm, độ trưng và bán kính hầu như không đổi. Vì vậy ánh sáng trông vẫn thế, dù lõi còn hai nghìn năm hay chỉ còn một tuần. Dao động cho biết nhiều hơn: theo các mô hình dao động, Betelgeuse vẫn đốt heli, còn hơn 100\,000 năm nữa.
 5. Ánh sáng mạnh của ngôi sao đã đẩy nó khỏi bề mặt thành gió sao, bay vào không gian.
+:::
+
+::: answer chk:die-supernovae
+1. Các electron bị ép vào proton, proton thành neutron, nên còn ít electron hơn để tạo áp suất. Đồng thời nhiệt phá vỡ các hạt nhân sắt, việc này lấy đi năng lượng của nhiệt.
+2. Neutrino rời lõi ngay và đi xuyên qua ngôi sao. Ánh sáng phải đợi sóng xung kích tới bề mặt, vài giờ sau.
+3. $E \propto 1/R$, nên bán kính gấp đôi cho năng lượng bằng một nửa.
+4. Khí đã tăng tốc từ sau vụ nổ. Trước kia nó chuyển động chậm hơn, nên lần ngược với tốc độ hôm nay sẽ cho thời điểm bắt đầu quá muộn.
+5. Phản ứng cháy lan khắp sao lùn trắng và thổi tung nó. Không còn lõi nào để sụp đổ.
+:::
+
+::: answer chk:die-neutron-stars
+1. $\rho \propto R^{-3}$, nên đặc hơn $(6000/12)^3 = 500^3 = 1.25 \times 10^8$ lần.
+2. Một sao lùn trắng sẽ văng tung ra nếu quay nhanh hơn chừng một vòng mỗi bảy giây (@ex:die-breakup). Ba mươi vòng mỗi giây đòi hỏi một ngôi sao nhỏ hơn và đặc hơn nhiều.
+3. Chu kì. Một ngôi sao đang quay mà mất năng lượng thì quay chậm lại, nên chu kì tăng dần. Một ngôi sao dao động thì giữ nguyên chu kì.
+4. Mỗi chùm chỉ quét qua một phần bầu trời. Nếu không chùm nào quét qua Trái Đất, ta không thấy xung nào từ sao xung đó.
+5. $\tau_\mathrm{c} = P/(2\dot P) = \qty{1}{s}/(2 \times 10^{-15}) = \qty{5e14}{s}$, khoảng 16 triệu năm.
+:::
+
+::: answer chk:die-black-holes
+1. $R_\mathrm{S} \propto M$, nên $10 \times \qty{2.95}{km} = \qty{29.5}{km}$.
+2. Nó dùng lực hấp dẫn của Newton và coi ánh sáng như một quả bóng chậm dần. Câu trả lời đúng cần thuyết tương đối rộng, và tình cờ thuyết này cho cùng bán kính.
+3. Khối lượng của nó, $21\,M_\odot$, gấp mười lần khối lượng lớn nhất của một sao neutron, chừng $2\,M_\odot$.
+4. Ánh sáng đi 3000 km trong $\qty{3e6}{m}/\const{c} = \qty{10}{ms}$. Một sóng tới từ hướng xiên so với đường nối hai máy dò thì tới hai máy cách nhau chưa tới 10 ms, nên 7 ms là phù hợp.
+5. Góc giảm theo $1/d$, nên còn một nửa: chừng 21 phần triệu giây cung thay vì 42.
 :::
 
 ## Bài tập
@@ -129,4 +153,114 @@ $$ \hbar\, c \left( \frac{M}{\mu_\mathrm{e} m_\mathrm{p} R^3} \right)^{4/3} = \f
 Cả hai vế tỉ lệ với $R^{-4}$, nên $\hbar c\, M^{4/3} / (\mu_\mathrm{e} m_\mathrm{p})^{4/3} = G M^2$. Khi đó $M^{2/3} = (\hbar c/G) (\mu_\mathrm{e} m_\mathrm{p})^{-4/3}$, và
 $$ M \approx \left( \frac{\hbar c}{G} \right)^{3/2} \frac{1}{(\mu_\mathrm{e} m_\mathrm{p})^2} \propto \mu_\mathrm{e}^{-2} . $$
 Mỗi nucleon có ít electron hơn thì áp suất nhỏ hơn với cùng sức nặng, nên giới hạn giảm. (b) Sắt 56 có 56 nucleon và 26 electron, nên $\mu_\mathrm{e} = 56/26 = 2.154$. Thừa số là $(2/2.154)^2 = 0.862$. Phép ước lượng cho $0.86 \times 0.46\,M_\odot = 0.40\,M_\odot$, còn giá trị đầy đủ thành $0.862 \times 1.44\,M_\odot = 1.24\,M_\odot$. (c) Lõi sắt không lạnh: silic cháy ở khoảng $\qty{3e9}{K}$ (@tbl:die-stages). Nhiệt của lõi cộng thêm vào áp suất của electron, nên lõi nóng đỡ được nhiều hơn lõi lạnh. Lớp vỏ silic tiếp tục thêm sắt vào, cho đến khi cả lõi nóng cũng không còn đứng vững được.
+:::
+
+::: answer exr:die-cobalt-decay
+(a) Chừng 0,98 cấp sao. (b) $1.50 \times 10^{54}$ hạt nhân và $\qty{1.1e35}{W}$, chừng $3 \times 10^8\,L_\odot$. (c) $\qty{4.3e33}{W}$ sau một năm và $\qty{1.6e32}{W}$ sau hai năm. (d) Khí loãng dần khi nở ra, và nhiều tia gamma thoát ra hơn mà không nung nóng nó.
+:::
+
+::: solution exr:die-cobalt-decay
+(a) Mỗi chu kì bán rã làm công suất giảm một nửa, tức thay đổi $2.5 \log_{10} 2 = 0.753$ cấp sao. Trong 100 ngày là $0.753 \times 100/77 = 0.98$ cấp sao. (b) Một hạt nhân có số khối 56 nặng $56 \times \qty{1.661e-27}{kg} = \qty{9.30e-26}{kg}$, nên
+$$ N = \frac{0.07 \times \qty{1.988e30}{kg}}{\qty{9.30e-26}{kg}} = 1.50 \times 10^{54} . $$
+Mỗi giây có một phần $\lambda = \ln 2 / (77 \times \qty{86400}{s}) = \qty{1.04e-7}{s^{-1}}$ số hạt nhân phân rã, tức $\qty{1.56e47}{s^{-1}}$ lần phân rã. Mỗi lần cho $4.566 \times \qty{1.602e-13}{J} = \qty{7.31e-13}{J}$, nên công suất là $\qty{1.1e35}{W}$, hay $3.0 \times 10^8\,L_\odot$. (c) Một năm bằng $365/77 = 4.74$ chu kì bán rã, ứng với thừa số $2^{-4.74} = 0.037$, nên còn $\qty{4.3e33}{W}$, chừng $1.1 \times 10^7\,L_\odot$. Hai năm cho $\qty{1.6e32}{W}$, chừng $4 \times 10^5\,L_\odot$. (d) Các phân rã nung nóng khí qua tia gamma của chúng. Khi khí nở ra và loãng đi, nhiều tia gamma thoát ra ngoài hơn mà không bị hấp thụ, nên ít năng lượng của chúng biến thành ánh sáng hơn. Ngay từ đầu, một phần của 4,566 MeV cũng ra đi theo neutrino.
+:::
+
+::: answer exr:die-ia-distance
+(a) $M_V = -19.2$. (b) Chừng 1,1 Mpc. (c) Chừng 4,4 Gpc. (d) Ánh sáng từ xa như thế đã đi hàng tỉ năm trong khi vũ trụ giãn nở.
+:::
+
+::: solution exr:die-ia-distance
+(a) $M_V = 4.81 - 2.5 \log_{10}(4 \times 10^9) = 4.81 - 24.01 = -19.2$. (b) Theo @eq:dst-distance-modulus, $d = \qty{10}{pc} \times 10^{(m_V - M_V)/5} = \qty{10}{pc} \times 10^{25.2/5} = \qty{1.1e6}{pc}$, chừng 1,1 megaparsec. (c) $d = \qty{10}{pc} \times 10^{43.2/5} = \qty{4.4e9}{pc}$, chừng 4,4 gigaparsec. (d) Ở những khoảng cách ấy ánh sáng đã đi hàng tỉ năm. Trong lúc đó vũ trụ giãn nở, ánh sáng bị dời về phía bước sóng dài, ra khỏi dải $V$, và quy tắc đơn giản của môđun khoảng cách không còn đúng. Bụi cũng có thể làm ánh sáng mờ đi. Chương 11 tính đến các hiệu ứng này.
+:::
+
+::: answer exr:die-wd-program
+(a) Với $M_\mathrm{Ch} = 0.463\,M_\odot$, $R$ giảm từ chừng $\qty{5290}{km}$ ở $0.1\,M_\mathrm{Ch}$ xuống $\qty{290}{km}$ ở $0.99\,M_\mathrm{Ch}$. (b) Từ chừng $0.29\,M_\mathrm{Ch}$, tức $0.13\,M_\odot$, trở lên. (d) $R$ giảm về không tại $M_\mathrm{Ch}$.
+:::
+
+::: hint exr:die-wd-program
+Đặt $\beta = v/c$. Khi đó $p v = \hbar n_\mathrm{e}^{1/3} c \beta$, nên áp suất là $\hbar c\, n_\mathrm{e}^{4/3} \beta$, và bán kính triệt tiêu như trong @eq:die-chandrasekhar.
+:::
+
+::: solution exr:die-wd-program
+(a) Giá trị ước lượng của @eq:die-chandrasekhar là $M_\mathrm{Ch} = 0.463\,M_\odot$. Chương trình cho các bán kính sau:
+
+| $M/M_\mathrm{Ch}$ | 0,1 | 0,3 | 0,5 | 0,7 | 0,9 | 0,99 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $R$ (km) | 5290 | 3360 | 2460 | 1740 | 940 | 290 |
+| $R$ theo @eq:die-wd-radius (km) | 5410 | 3750 | 3170 | 2830 | 2600 | 2520 |
+| $v/c$ | 0,215 | 0,448 | 0,630 | 0,788 | 0,932 | 0,993 |
+
+(b) Tỉ số hai bán kính là 0,98; 0,89; 0,78; 0,62; 0,36 và 0,12. Nó xuống dưới 0,9 ở gần $0.29\,M_\mathrm{Ch}$, chừng $0.13\,M_\odot$. (c) Với $\beta = v/c$, áp suất là $n_\mathrm{e} p v = \hbar c\, n_\mathrm{e}^{4/3} \beta$. Với $n_\mathrm{e} = M/(2 m_\mathrm{p} R^3)$, điều kiện cân bằng là
+$$ \hbar c \left( \frac{M}{2 m_\mathrm{p}} \right)^{4/3} \frac{\beta}{R^4} = \frac{G M^2}{R^4} , $$
+nên $\beta = G M^{2/3} (2 m_\mathrm{p})^{4/3} / (\hbar c)$. Theo @eq:die-chandrasekhar, $M_\mathrm{Ch}^{2/3} = (\hbar c / G)(2 m_\mathrm{p})^{-4/3}$, nên $\beta = (M/M_\mathrm{Ch})^{2/3}$. Chẳng hạn $0.5^{2/3} = 0.630$, đúng như số in ra. (d) $R = (M / (2 m_\mathrm{p} n_\mathrm{e}))^{1/3} = (M/(2 m_\mathrm{p}))^{1/3}\, \hbar / p$, nên với một khối lượng cho trước $R \propto 1/p$. Thuyết tương đối cho $p = m_\mathrm{e} c \beta / \sqrt{1 - \beta^2}$. Quy tắc cho electron chậm, $v = p/m_\mathrm{e}$, cho cùng $\beta$ với $p = m_\mathrm{e} c \beta$, và đó là @eq:die-wd-radius. Vậy $R$ bằng bán kính ấy nhân với $\sqrt{1 - \beta^2} = \sqrt{1 - (M/M_\mathrm{Ch})^{4/3}}$. Khi $M$ tiến tới $M_\mathrm{Ch}$, $\beta$ tiến tới 1 và $R$ giảm về không. Đường đầy đủ trong @fig:die-wd-mass-radius có cùng hình dạng, giảm về không tại $1.44\,M_\odot$. Phép ước lượng cho đúng hình dạng, nhưng khối lượng nhỏ đi chừng ba lần.
+:::
+
+::: answer exr:die-neutrino-mass
+(a) $\qty{5.15e12}{s}$, chừng 163 000 năm. (b) Chừng 2,3 s. (c) Chừng 17 eV. (d) Các neutrino rời lõi trong vài giây, không phải cùng một lúc.
+:::
+
+::: hint exr:die-neutrino-mass
+Ở (a), lấy khoảng cách chia cho $c$ là đủ, vì neutrino đi gần bằng tốc độ ánh sáng. Ở (b), lấy hiệu của hai giá trị $\Delta t$. Ở (c), neutrino chậm nhất và nhanh nhất phải tới cách nhau không quá 13 s.
+:::
+
+::: solution exr:die-neutrino-mass
+(a) $t = 50\,000 \times \qty{3.086e16}{m} / \const{c} = \qty{5.15e12}{s}$, hay 163 000 năm. (b) Mỗi neutrino tụt lại sau ánh sáng một khoảng $\Delta t$ riêng, nên khoảng cách giữa hai lúc tới là
+$$ \frac{t}{2} (mc^2)^2 \left( \frac{1}{E_1^2} - \frac{1}{E_2^2} \right) = \frac{\qty{5.15e12}{s}}{2} \times (\qty{1e-5}{MeV})^2 \times \left( \frac{1}{100} - \frac{1}{900} \right) \unit{MeV^{-2}} = \qty{2.3}{s} . $$
+(c) Khoảng cách giữa hạt 7,5 MeV và hạt 36 MeV không được quá 13 s. Với $1/7.5^2 - 1/36^2 = \qty{0.0170}{MeV^{-2}}$,
+$$ (mc^2)^2 \leq \frac{2 \times \qty{13}{s}}{\qty{5.15e12}{s} \times \qty{0.0170}{MeV^{-2}}} = \qty{3.0e-10}{MeV^2} , $$
+nên $mc^2 \leq \qty{1.7e-5}{MeV} = \qty{17}{eV}$. (d) Lõi phát neutrino trong vài giây khi nguội đi, nên một phần của 13 s là độ dài của đợt phát, và một neutrino chậm có thể đã xuất phát sớm. Chỉ có 11 sự kiện, và mỗi năng lượng có sai số riêng. Giới hạn này là một chặn trên thô, không phải một khối lượng.
+:::
+
+::: answer exr:die-ns-surface
+(a) $\qty{1.86e12}{m/s^2}$, gấp $1.9 \times 10^{11}$ lần trên Trái Đất và $4.4 \times 10^5$ lần trên Sirius B. (b) 0,64. (c) Chừng $\qty{1.9e6}{m/s}$.
+:::
+
+::: solution exr:die-ns-surface
+(a) $M = 1.4 \times \qty{1.988e30}{kg} = \qty{2.78e30}{kg}$, và $g = GM/R^2 = \const{G} \times \qty{2.78e30}{kg} / (\qty{1e4}{m})^2 = \qty{1.86e12}{m/s^2}$. Giá trị này gấp $1.9 \times 10^{11}$ lần $\qty{9.81}{m/s^2}$, và gấp $1.86 \times 10^{12} / 4.26 \times 10^6 = 4.4 \times 10^5$ lần trọng trường của Sirius B. (b) $v = \sqrt{2GM/R} = \sqrt{2 \times \qty{1.86e12}{m/s^2} \times \qty{1e4}{m}} = \qty{1.93e8}{m/s}$, tức 0,64 lần $c$. Ở tốc độ như thế, các quy tắc của Newton chỉ là một chỉ dẫn. (c) $v = \sqrt{2 g h} = \sqrt{2 \times \qty{1.86e12}{m/s^2} \times \qty{1}{m}} = \qty{1.9e6}{m/s}$, gần hai nghìn kilômét mỗi giây.
+:::
+
+::: answer exr:die-fastest-pulsar
+(a) $\qty{4.5e7}{m/s}$, 0,15 lần $c$. (b) $\rho \geq \qty{7.2e16}{kg/m^3}$, bằng một phần chín khối lượng riêng ở @ex:die-ns-density. (c) Chừng 21 km.
+:::
+
+::: solution exr:die-fastest-pulsar
+(a) $v = 2\pi R f = 2\pi \times \qty{1e4}{m} \times \qty{716}{s^{-1}} = \qty{4.5e7}{m/s}$, tức 0,15 lần $c$. (b) Bình phương điều kiện: $P^2 \geq 4\pi^2 R^3/(GM)$, nên $GM/R^3 \geq 4\pi^2/P^2$. Khối lượng riêng trung bình là $\rho = 3M/(4\pi R^3) = (3/(4\pi G)) \times GM/R^3$, nên
+$$ \rho \geq \frac{3}{4\pi G} \times \frac{4\pi^2}{P^2} = \frac{3\pi}{G P^2} . $$
+Với $P = 1/716$ s, $\rho \geq 3\pi \times 716^2 / \const{G} = \qty{7.2e16}{kg/m^3}$. Sao neutron ở @ex:die-ns-density, với $\qty{6.6e17}{kg/m^3}$, thỏa điều kiện này gấp chín lần. Một sao lùn trắng, chừng $\qty{1e9}{kg/m^3}$, thì không. (c) $R \leq (GM P^2/(4\pi^2))^{1/3} = (\const{G} \times \qty{2.78e30}{kg} / (2\pi \times \qty{716}{s^{-1}})^2)^{1/3} = \qty{2.1e4}{m}$, chừng 21 km.
+:::
+
+::: answer exr:die-double-pulsar
+(a) $\qty{8.8e8}{m}$, $1.26\,R_\odot$. (b) $\qty{6.2e5}{m/s}$, 0,002 lần $c$. (c) Chừng 340 triệu năm. (d) Chừng 86 triệu năm, đúng như phép đo cho.
+:::
+
+::: solution exr:die-double-pulsar
+(a) $M = (1.338 + 1.249) \times \qty{1.988e30}{kg} = \qty{5.14e30}{kg}$. Theo định luật thứ ba của Kepler,
+$$ a = \left( \frac{G M P^2}{4\pi^2} \right)^{1/3} = \left( \frac{\const{G} \times \qty{5.14e30}{kg} \times (\qty{8835}{s})^2}{4\pi^2} \right)^{1/3} = \qty{8.8e8}{m} , $$
+hay $1.26\,R_\odot$. Cả quỹ đạo nằm gọn được trong Mặt Trời. (b) $v = 2\pi \times \qty{8.8e8}{m} / \qty{8835}{s} = \qty{6.2e5}{m/s}$, tức 0,0021 lần $c$. (c) Với 7 mm mỗi ngày, $\qty{8.8e8}{m}$ cần $\qty{8.8e8}{m} / \qty{7e-3}{m} = 1.26 \times 10^{11}$ ngày, chừng 340 triệu năm. (d) Một phần tư số đó là 86 triệu năm, như @sec:die-neutron-stars cho. Quỹ đạo co mỗi lúc một nhanh khi hai sao tới gần nhau.
+:::
+
+::: answer exr:die-tidal
+(a) $2GMh/r^3$. (b) $\qty{2.1e8}{m/s^2}$, gấp hai mươi triệu lần $\qty{9.81}{m/s^2}$. (c) $\qty{1.3e-3}{m/s^2}$ ở Sgr A* và $\qty{4.9e-10}{m/s^2}$ ở M87*. (d) Ở cả hai lỗ đen lớn.
+:::
+
+::: solution exr:die-tidal
+(a) Lực hút lên mỗi kilôgam là $g(r) = GM/r^2$. Chân ở khoảng cách $r$ và đầu ở $r + h$, nên hiệu là
+$$ \frac{GM}{r^2} - \frac{GM}{(r+h)^2} \approx h \times \frac{2GM}{r^3} , $$
+từ độ dốc $\mathrm{d}g/\mathrm{d}r = -2GM/r^3$, khi $h \ll r$. (b) Với $10\,M_\odot$, $R_\mathrm{S} = 10 \times \qty{2.95}{km} = \qty{2.95e4}{m}$ và $M = \qty{1.988e31}{kg}$. Khi đó $2GMh/R_\mathrm{S}^3 = 2 \times \const{G} \times \qty{1.988e31}{kg} \times \qty{2}{m} / (\qty{2.95e4}{m})^3 = \qty{2.1e8}{m/s^2}$, gấp hai mươi triệu lần trọng trường Trái Đất. Cơ thể bị kéo đứt từ lâu trước khi tới chân trời. (c) Với $R_\mathrm{S} = 2GM/c^2$, độ kéo dãn tại chân trời là $c^6 h/(4 G^2 M^2)$, nên nó giảm theo $M^{-2}$. Với Sgr A*, $R_\mathrm{S} = \qty{1.18e10}{m}$ và độ kéo dãn là $\qty{1.3e-3}{m/s^2}$. Với M87*, $R_\mathrm{S} = \qty{1.9e13}{m}$ và độ kéo dãn là $\qty{4.9e-10}{m/s^2}$. (d) Ở Sgr A* và M87*, người đó đi qua chân trời mà không cảm thấy gì ở đó. Chỉ sau này, khi vào sâu hơn bên trong, độ kéo dãn mới tăng.
+:::
+
+::: answer exr:die-gw-power
+(a) $\qty{5.4e47}{J}$ và $\qty{2.7e48}{W}$, chừng $7 \times 10^{21}\,L_\odot$. (b) Chừng 4400. (c) $5 \times 10^{-17}$ và $\qty{2e-13}{m}$.
+:::
+
+::: solution exr:die-gw-power
+(a) $E = 3 \times \qty{1.988e30}{kg} \times (\const{c})^2 = \qty{5.4e47}{J}$, và $P = \qty{5.4e47}{J} / \qty{0.2}{s} = \qty{2.7e48}{W}$. Tức là $\qty{2.7e48}{W} / \qty{3.828e26}{W} = 7 \times 10^{21}$ Mặt Trời. (b) Trong cả đời, Mặt Trời phát ra $\qty{3.828e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{1.2e44}{J}$, và $\qty{5.4e47}{J} / \qty{1.2e44}{J} = 4400$. (c) Khoảng cách nhỏ đi $\qty{410e6}{pc} / \qty{8.2e3}{pc} = 50\,000$ lần, nên độ biến dạng tăng lên $50\,000 \times 10^{-21} = 5 \times 10^{-17}$. Trên một cánh tay 4 km, đó là $\qty{2e-13}{m}$, vẫn nhỏ hơn một nguyên tử.
+:::
+
+::: answer exr:die-eht-resolution
+(a) Chừng 21 phần triệu giây cung. (b) Chừng hai lần. (c) Ảnh cho thấy một vòng với tâm tối, nhưng không có chi tiết nhỏ hơn. (d) Đường đáy không thể dài hơn Trái Đất.
+:::
+
+::: solution exr:die-eht-resolution
+(a) $\theta = \lambda/B = \qty{1.3e-3}{m} / \qty{1.2742e7}{m} = \qty{1.02e-10}{rad}$. Một radian bằng $\qty{206265}{″}$, nên $\theta = \qty{2.1e-5}{″}$, chừng 21 phần triệu giây cung. (b) $42/21 = 2$. (c) Vòng chỉ rộng chừng hai phần tử phân giải. Ảnh bị nhòe tới cỡ đó: chúng cho thấy một vòng và tâm tối của nó, nhưng không cho thấy cấu trúc nhỏ. (d) Các chảo trên mặt đất chỉ cách nhau tối đa một đường kính Trái Đất. Muốn ảnh sắc hơn thì cần bước sóng ngắn hơn, mà không khí hấp thụ mạnh hơn, hoặc một chảo ngoài không gian.
 :::

@@ -57,7 +57,7 @@ physics3-handbook/
   data/M1/                   # fetch scripts, checksums, licences, extracts
   labs/M1/                   # sketches for the microcontroller labs, phyphox configurations
   docs/plan/                 # this plan, with roadmap/ and its tools
-  scripts/ci.sh              # the same steps as CI, for a server
+  scripts/ci.sh              # all the checks, for a server
 ```
 
 ## Simulations in Go
@@ -100,4 +100,4 @@ The hourly job of Math 3.0 gets a second entry for Physics 3.0 on server3. Each 
 
 ## CI
 
-Each repository has GitHub Actions workflows in the form of Math 3.0 (pinned actions, read-only permissions by default, concurrency groups, caches for `uv`, Go, Tectonic, Mathlib and Physlib). The workflows run on pull requests. `scripts/ci.sh` runs the same steps on a server, and the body of each pull request names the host and the commit of the run.
+The GitHub Actions workflows are switched off since 23 December 2026, because the shared queue held finished chapters back for hours. The checks run on server3 and server4. Before a pull request opens, its author runs `phb check` for the changed volume in both languages and `scripts/ci.sh`, and names the host and the commit in the body of the pull request. A pull request with 0 faults is read and merged at once. Before each release, `phb check` runs on the whole book in both languages, and `scripts/ci.sh` runs in full. The workflow files stay in the repositories, pinned and with read-only permissions, so that they can be switched on again.

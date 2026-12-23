@@ -16,7 +16,7 @@ phbFigure("cal-mixture", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2">\u200b</tspan>'; }
   function X(u) { return GX0 + (GX1 - GX0) * u / 5; }       // u = time over the time constant, 0 to 5
   function Y(T) { return YB - (YB - YT) * T / 110; }
 

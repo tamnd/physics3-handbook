@@ -1,0 +1,67 @@
+---
+title: Bài tập
+source: content/Q1-modern-physics/07-radioactivity/exercises.md
+source_hash: "2d836d88"
+translator: agent
+reviewed_by: ""
+---
+
+Bài tập mức 1 chỉ dùng một ý trong một mục, còn bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 đòi hỏi bạn tự lập kế hoạch giải. Lời giải nằm ở cuối chương.
+
+## Alpha, beta và gamma
+
+::: exercise exr:dcy-equations (Bốn phân rã) {level=1 kind=computation}
+Viết mỗi phân rã thành phương trình có ghi $Z$ và $A$, và gọi tên hạt nhân được tạo thành. (a) Urani 238 phân rã alpha. (b) Thori 234 phân rã beta. (c) Natri 22 phát ra pozitron. (d) Kali 40 phân rã beta phát ra electron. Số điện tích của các nguyên tố là U 92, Th 90, Pa 91, Na 11, Ne 10, K 19, Ar 18 và Ca 20.
+:::
+
+::: exercise exr:dcy-lead-brick (Viên gạch chì) {level=1 kind=computation}
+Viên gạch chì dày $\qty{5.0}{cm}$ được đặt chắn một chùm hẹp tia gamma của coban 60, với $\mu = \qty{0.6669}{cm^{-1}}$. (a) Bao nhiêu phần tia đi qua được viên gạch? (b) Lớp chì phải dày bao nhiêu để cường độ tia giảm 1000 lần?
+:::
+
+::: exercise exr:dcy-royds-helium (Có đủ heli để thấy không?) {level=3 kind=estimation}
+Ước lượng thể tích heli, ở $\qty{0}{°C}$ và áp suất một atmôtphe, đã tích tụ trong ống T của @xp:dcy-royds sau sáu ngày. Khí phóng xạ của $\qty{140}{mg}$ radi có cùng độ phóng xạ với lượng radi đó, tức $\qty{3.658e10}{Bq}$ cho mỗi gam. Mỗi phân rã của radon nhanh chóng kéo theo hai phân rã alpha nữa của các sản phẩm của nó. Giả sử mọi hạt alpha đều dừng lại trong T, và dùng $2{,}687 \times 10^{19}$ nguyên tử trong mỗi $\mathrm{cm^3}$ khí. Có hợp lí không khi cho rằng ống phóng điện hiện được các vạch phổ của một lượng khí ít ỏi như vậy?
+:::
+
+## Định luật phóng xạ
+
+::: exercise exr:dcy-c14-times (Các thời gian của cacbon 14) {level=1 kind=computation}
+Cacbon 14 có chu kì bán rã $\qty{5700}{yr}$ [@kondev2021]. Tìm hằng số phóng xạ của nó tính theo năm và theo giây, thời gian sống trung bình, và phần còn lại sau $\qty{1000}{yr}$.
+:::
+
+::: exercise exr:dcy-co60-source (Nguồn coban cũ) {level=1 kind=computation}
+Một nguồn coban 60 có độ phóng xạ $\qty{3.7e10}{Bq}$ khi mới chế tạo. Coban 60 có chu kì bán rã $\qty{5.2714}{yr}$ [@kondev2021]. (a) Tìm độ phóng xạ của nguồn sau mười năm. (b) Khi mới chế tạo, nguồn chứa bao nhiêu hạt nhân coban 60, và khối lượng của chúng là bao nhiêu? Lấy khối lượng mol $\qty{59.934}{g/mol}$ và $\qty{1}{yr} = \qty{3.1557e7}{s}$.
+:::
+
+::: exercise exr:dcy-dice-lambda (Xúc xắc và hằng số phóng xạ) {level=2 kind=derivation}
+Trong một trò chơi, sau mỗi lần gieo, mỗi con xúc xắc bị lấy ra với xác suất $p$. (a) Chứng tỏ số con dự kiến còn lại sau $n$ lần gieo là $N_0(1 - p)^n = N_0e^{-\lambda n}$ với $\lambda = -\ln(1 - p)$. (b) Chứng tỏ $\lambda \approx p$ khi $p$ nhỏ. (c) Tìm chu kì bán rã, tính theo số lần gieo, với $p = 1/6$ và $p = 1/20$, rồi so sánh mỗi giá trị với $\ln 2/p$.
+:::
+
+::: exercise exr:dcy-memory (Không có trí nhớ) {level=2 kind=derivation}
+(a) Một hạt nhân đã tồn tại tới thời điểm $t$. Dùng @eq:dcy-decay-law để chứng tỏ xác suất nó tồn tại thêm một khoảng thời gian $s$ nữa không phụ thuộc $t$. (b) Chứng tỏ một nửa số hạt nhân sống ngắn hơn $t_{1/2}$, nên chu kì bán rã là thời gian sống trung vị. (c) Vì sao thời gian sống trung bình dài hơn thời gian sống trung vị?
+:::
+
+::: exercise exr:dcy-two-point (Chu kì bán rã từ hai số đọc) {level=1 kind=data}
+Dùng bảng trong @xp:dcy-thoron. (a) Tìm $\lambda$ và $t_{1/2}$ chỉ từ các số đọc ở $t = 0$ và $t = \qty{155}{s}$. (b) Làm lại với các số đọc ở 28 s và 360 s. (c) Vì sao khớp với cả tám điểm cho giá trị tốt hơn mỗi cặp điểm?
+:::
+
+::: exercise exr:dcy-thoron-offset (Dòng điện không đổi chồng lên phân rã) {level=3 kind=data}
+Giả sử dòng điện trong @xp:dcy-thoron là $I = I_0e^{-\lambda t} + C$, trong đó $C$ là dòng điện không đổi do cặn phóng xạ trên thành buồng. (a) Với $\lambda$ cố định, mô hình tuyến tính theo $I_0$ và $C$. Khớp hai đại lượng này bằng phương pháp bình phương tối thiểu với trọng số $1/I^2$, trọng số này cho mọi số đọc cùng độ bất định tương đối. Sau đó lặp lại với một dải giá trị $\lambda$ và giữ lại giá trị tốt nhất. (b) So sánh chu kì bán rã với $\qty{60.6}{s}$ và với $\qty{55.6}{s}$. (c) Với tám số đọc chỉ có hai chữ số, số liệu có quyết định được $C$ có mặt hay không?
+:::
+
+## Phân rã ngẫu nhiên và số đếm Poisson
+
+::: exercise exr:dcy-zero-count (Khoảng thời gian im lặng) {level=1 kind=computation}
+Nguồn năm 1910 cho trung bình 3,87 số đếm trong 7,5 s. Tìm xác suất không có số đếm nào trong một khoảng 15 s, và số khoảng như thế dự kiến có trong 1304 khoảng 15 s.
+:::
+
+::: exercise exr:dcy-poisson-mean (Tổng, giá trị trung bình và phương sai) {level=2 kind=derivation}
+Dùng chuỗi $e^{\mu} = \sum_{k=0}^{\infty}\mu^k/k!$. Chứng tỏ các xác suất Poisson @eq:dcy-poisson cộng lại bằng 1, giá trị trung bình của chúng là $\mu$, và phương sai của chúng là $\mu$. Để tìm phương sai, trước hết hãy tìm giá trị trung bình của $k(k - 1)$.
+:::
+
+::: exercise exr:dcy-background (Nguồn trên phông nền) {level=2 kind=computation}
+Đặt gần một nguồn, máy đếm cho 1200 số đếm trong $\qty{10}{min}$, còn khi bỏ nguồn đi thì cho 400 số đếm trong $\qty{10}{min}$. (a) Tìm số đếm thực của nguồn trong $\qty{10}{min}$ và độ bất định chuẩn của nó. (b) Hai số đếm độc lập với nhau. Vì sao phương sai của chúng cộng lại, dù các số đếm bị trừ cho nhau?
+:::
+
+::: exercise exr:dcy-count-time (Đếm trong bao lâu?) {level=2 kind=computation}
+Một nguồn cho khoảng 5 số đếm mỗi giây, trên một phông nền có thể bỏ qua. (a) Phải đếm trong bao lâu để đo tốc độ đếm với độ bất định 1 phần trăm? (b) Thật ra phông nền cũng là 5 số đếm mỗi giây, được đo trong thời gian bằng thời gian đếm nguồn. Bây giờ mỗi lần đếm phải kéo dài bao lâu để tốc độ đếm thực có độ bất định 1 phần trăm?
+:::

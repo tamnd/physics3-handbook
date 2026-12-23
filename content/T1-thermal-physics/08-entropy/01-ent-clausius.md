@@ -16,13 +16,13 @@ Start with engines between two reservoirs, where we know the answer. For each on
 Heat over temperature for three engines, in joules per kelvin. The left bar of each pair is the heat in, divided by the temperature of the hot reservoir. The right bar is the heat out, divided by the temperature of the cold one. (a) A Carnot cycle. (b) A coal station, for each \qty{1000}{J} of heat in. (c) The claim of an inventor.
 :::
 
-Before you read on, guess the rule that sorts the engines. In the best possible engine as much goes out as comes in. In a real station more goes out than comes in. The inventor's engine lets less go out, and Carnot's limit forbids it: between \qty{400}{K} and \qty{300}{K} no engine has an efficiency above 0.25, and he claims 0.40.
+Before you read on, guess the rule that sorts the engines. In the best possible engine as much goes out as comes in. In a real station more goes out than comes in. The inventor's engine lets less go out, and Carnot's limit forbids it: between \qty{400}{K} and \qty{300}{K} no engine has an efficiency above 0.25, and the claim is 0.40.
 
 Now give each heat a sign. A heat $Q_i$ that the system takes in counts as positive, and a heat that it gives out counts as negative. The sum of $Q_i/T_i$ is zero for the Carnot cycle, \qty{-1.06}{J/K} for the station and \qty{+0.50}{J/K} for the inventor's engine. The rule seems to be that the sum is never positive.
 
 ## The proof with many reservoirs
 
-Rudolf Clausius proved this rule in 1854, for any cycle and any number of reservoirs [@clausius1854]. His idea was to let all the heat come from one place. The law in the form of Kelvin says that no cycle can take heat from a single reservoir and turn all of it into work. So we must turn a cycle with many reservoirs into a cycle with one. @fig:ent-reservoirs shows the machine that does it.
+Rudolf Clausius proved this rule in 1854, for any cycle and any number of reservoirs [@clausius1854]. The short proof below follows Fermi [@fermi1937]. Its idea is to let all the heat come from one place. The law in the form of Kelvin says that no cycle can take heat from a single reservoir and turn all of it into work. So we must turn a cycle with many reservoirs into a cycle with one. @fig:ent-reservoirs shows the machine that does it.
 
 ::: figure fig:ent-reservoirs {fig=t1-08-reservoirs width=0.85}
 The machine of the proof. The system S goes round a cycle and takes the heats $Q_1$, $Q_2$ and $Q_3$ from bodies at three temperatures. A small Carnot engine C feeds each body from one large reservoir at $T_0$, and replaces exactly the heat that the body gave to S. After one cycle only the reservoir and the works have changed.

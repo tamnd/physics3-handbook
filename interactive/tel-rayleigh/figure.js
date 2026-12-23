@@ -114,7 +114,7 @@ phbFigure("tel-rayleigh", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function thR() { return it("θ") + '<tspan class="sub" dy="3">R</tspan><tspan dy="-3"></tspan>'; }
+  function thR() { return it("θ") + '<tspan class="sub" dy="3">R</tspan><tspan dy="-3">\u200b</tspan>'; }
   // three significant figures, with the decimal mark of the language
   // (spaces between the groups of three digits from 10 000 up, as the text)
   function sig(x, vi) {

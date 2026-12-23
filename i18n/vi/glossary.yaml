@@ -5208,6 +5208,53 @@ entries:
     vi: tần số plasma
     home: E3
     source: university textbooks
+  # E3, chapter 4
+  - en: f-number
+    vi: số f
+    home: E3
+    source: university textbooks
+  - en: exposure
+    vi: độ phơi sáng
+    home: E3
+    source: university textbooks
+    note: the energy that a sensor or a film receives on each unit of area
+  - en: entrance pupil
+    vi: đồng tử vào
+    home: E3
+    source: university textbooks
+  - en: circle of confusion
+    vi: vòng tròn nhòe
+    home: E3
+    source: university textbooks
+    note: the largest blur disc that still looks like a point
+  - en: hyperfocal distance
+    vi: khoảng cách siêu tiêu
+    home: E3
+    source: university textbooks
+  - en: cone cell
+    vi: tế bào nón
+    home: E3
+    source: university textbooks
+  - en: visual acuity
+    vi: thị lực
+    home: E3
+    source: university textbooks
+  - en: image sensor
+    vi: cảm biến ảnh
+    home: E3
+    source: university textbooks
+  - en: pixel
+    vi: điểm ảnh
+    home: E3
+    source: university textbooks
+  - en: Snellen chart
+    vi: bảng Snellen
+    home: E3
+    source: university textbooks
+  - en: shutter
+    vi: màn trập
+    home: E3
+    source: university textbooks
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích
@@ -5310,3 +5357,43 @@ entries:
     home: F4
     source: control engineering textbooks
     note: the path of the poles in the s plane as one parameter of the system changes
+  - en: square-root spreading
+    vi: sự lan theo căn bậc hai
+    home: F4
+    source: university textbooks
+    note: the growth of the width of a diffusing cloud as the square root of the time, sqrt(2Dt) along one axis
+  - en: kinds of boundary condition
+    vi: loại điều kiện biên
+    home: F4
+    source: university textbooks
+    note: a set value on the edge (Dirichlet), a set flux (Neumann), or a mix of the two (Robin)
+  - en: diffusion equation
+    vi: phương trình khuếch tán
+    home: F4
+    source: university textbooks
+    note: the rate of change of a density equals the diffusivity times its Laplacian
+  - en: diffusivity
+    vi: hệ số khuếch tán
+    home: F4
+    source: university textbooks
+    note: the constant D of the diffusion equation, in m^2/s, for a solute or for heat
+  - en: boundary condition
+    vi: điều kiện biên
+    home: F4
+    source: university textbooks
+    note: what a field must do on the edge of its region
+  - en: initial condition
+    vi: điều kiện ban đầu
+    home: F4
+    source: university textbooks
+    note: the state of a field over its region at the start
+  - en: mean-value rule
+    vi: quy tắc giá trị trung bình
+    home: F4
+    source: university textbooks
+    note: a solution of Laplace's equation equals its mean on any circle or sphere round a point
+  - en: well-posed problem
+    vi: bài toán đặt chỉnh
+    home: F4
+    source: Vietnamese mathematics textbooks
+    note: a problem with an answer, only one, that changes little when the data change little (Hadamard)

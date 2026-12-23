@@ -79,8 +79,8 @@ phbFigure("spc-planck", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
-  function sup(s, after) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">' + (after || "") + "</tspan>"; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
+  function sup(s, after) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">' + (after || "\u200b") + "</tspan>"; }
   // a whole number with a space between the groups of three digits from 10 000 up, as the text
   function grp(x) { var s = String(Math.round(x)); return x >= 1e4 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s; }
   // three significant figures, with the decimal mark of the language

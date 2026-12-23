@@ -18,7 +18,7 @@ phbFigure("eng-stirling", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2">\u200b</tspan>'; }
   function X(V) { return GX0 + (GX1 - GX0) * (V - V0) / (V1 - V0); }
   function Y(p) { return YB - (YB - YT) * (p - P0) / (P1 - P0); }      // kPa
   function P(V, T) { return N * R * T / (V * 1e-6) / 1000; }

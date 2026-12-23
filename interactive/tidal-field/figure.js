@@ -7,7 +7,7 @@
    angle between P and the Moon, and GM_Moon = 0.0123000371 x 3.986004e14 m^3/s^2, R = 6.3781e6 m and
    d = 3.844e8 m of _m1_13.py: 1.10 um/s^2 on the line to the Moon and half that across it. */
 phbFigure("tidal-field", (function () {
-  var W = 470, H = 212, U = 30, AX = 48, AY = 82, D = 6, K = 1.4, BX = 352, BY = 96, KT = 0.32;
+  var W = 478, H = 212, U = 30, AX = 48, AY = 82, D = 6, K = 1.4, BX = 352, BY = 96, KT = 0.32;
   var UNIT = 0.0123000371 * 3.986004e14 * 6.3781e6 / Math.pow(3.844e8, 3) * 1e6;   // GM R/d^3 in um/s^2
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {

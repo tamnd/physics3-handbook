@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-09-richardson.py in Vietnamese.
+'$G$ (km)': '$G$ (km)'
+'$L$ (km)': '$L$ (km)'
+'slope $-0.27$': 'độ dốc $-0.27$'
+'A graph on log axes of the length L of the walk in kilometres, from 2000 to 7000 up, against the opening G in kilometres, from 7 to 230 across. Five dots at G = 10, 20, 40, 80 and 160 km fall from about 5400 km to about 2600 km. A straight line in the accent, marked slope minus 0.27, passes close to all five.': 'Đồ thị trên các trục logarit của độ dài L của đường đi tính bằng kilômét, từ 2000 đến 7000 theo chiều dọc, theo độ mở G tính bằng kilômét, từ 7 đến 230 theo chiều ngang. Năm chấm tại G = 10, 20, 40, 80 và 160 km giảm từ khoảng 5400 km xuống khoảng 2600 km. Một đường thẳng màu nhấn, đánh dấu độ dốc âm 0,27, đi gần cả năm chấm.'

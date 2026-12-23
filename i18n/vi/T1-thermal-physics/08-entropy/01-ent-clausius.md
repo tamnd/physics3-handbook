@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Clausius"
 source: content/T1-thermal-physics/08-entropy/01-ent-clausius.md
-source_hash: "73ab87d6"
+source_hash: "5c1516c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ Hãy bắt đầu với những động cơ chạy giữa hai nguồn nhiệt, v
 Nhiệt lượng chia cho nhiệt độ ở ba động cơ, tính bằng jun trên kelvin. Trong mỗi cặp, thanh bên trái là nhiệt lượng nhận vào chia cho nhiệt độ nguồn nóng. Thanh bên phải là nhiệt lượng nhả ra chia cho nhiệt độ nguồn lạnh. (a) Chu trình Carnot. (b) Nhà máy điện than, tính cho mỗi \qty{1000}{J} nhận vào. (c) Động cơ mà nhà phát minh khoe.
 :::
 
-Trước khi đọc tiếp, hãy đoán xem quy tắc nào phân loại được ba động cơ. Ở động cơ tốt nhất có thể có, vào bao nhiêu ra bấy nhiêu. Ở nhà máy thật, ra nhiều hơn vào. Động cơ của nhà phát minh thì ra ít hơn vào, và giới hạn Carnot cấm điều đó: giữa \qty{400}{K} và \qty{300}{K}, không động cơ nào có hiệu suất trên 0,25, mà ông ta khoe 0,40.
+Trước khi đọc tiếp, hãy đoán xem quy tắc nào phân loại được ba động cơ. Ở động cơ tốt nhất có thể có, vào bao nhiêu ra bấy nhiêu. Ở nhà máy thật, ra nhiều hơn vào. Động cơ của nhà phát minh thì ra ít hơn vào, và giới hạn Carnot cấm điều đó: giữa \qty{400}{K} và \qty{300}{K}, không động cơ nào có hiệu suất trên 0,25, mà ở đây người ta khoe 0,40.
 
 Bây giờ hãy gắn dấu cho mỗi nhiệt lượng. Nhiệt lượng $Q_i$ mà hệ nhận vào mang dấu dương, nhiệt lượng hệ nhả ra mang dấu âm. Tổng các $Q_i/T_i$ bằng không với chu trình Carnot, bằng \qty{-1.06}{J/K} với nhà máy điện và \qty{+0.50}{J/K} với động cơ của nhà phát minh. Có vẻ quy tắc là: tổng này không bao giờ dương.
 
 ## Chứng minh với nhiều nguồn nhiệt
 
-Năm 1854, Rudolf Clausius chứng minh quy tắc ấy cho mọi chu trình, với số nguồn nhiệt tuỳ ý [@clausius1854]. Ý của ông là cho toàn bộ nhiệt lượng đến từ một chỗ duy nhất. Phát biểu Kelvin nói rằng không chu trình nào lấy nhiệt từ một nguồn duy nhất rồi biến hết thành công. Vậy ta cần biến một chu trình có nhiều nguồn thành một chu trình chỉ có một nguồn. @fig:ent-reservoirs vẽ cỗ máy làm việc đó.
+Năm 1854, Rudolf Clausius chứng minh quy tắc ấy cho mọi chu trình, với số nguồn nhiệt tuỳ ý [@clausius1854]. Phép chứng minh ngắn dưới đây theo Fermi [@fermi1937]. Ý chính là cho toàn bộ nhiệt lượng đến từ một chỗ duy nhất. Phát biểu Kelvin nói rằng không chu trình nào lấy nhiệt từ một nguồn duy nhất rồi biến hết thành công. Vậy ta cần biến một chu trình có nhiều nguồn thành một chu trình chỉ có một nguồn. @fig:ent-reservoirs vẽ cỗ máy làm việc đó.
 
 ::: figure fig:ent-reservoirs {fig=t1-08-reservoirs width=0.85}
 Cỗ máy của phép chứng minh. Hệ S đi hết một chu trình và nhận các nhiệt lượng $Q_1$, $Q_2$ và $Q_3$ từ những vật ở ba nhiệt độ. Mỗi vật được một động cơ Carnot nhỏ C cấp nhiệt từ một nguồn lớn ở $T_0$, bù lại đúng phần vật đã cho S. Sau một chu trình, chỉ có nguồn lớn và các công là thay đổi.

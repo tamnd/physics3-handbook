@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-06-diffusivities.py in Vietnamese.
+'1 day': '1 ngày'
+'1 min': '1 min'
+'to spread 1 cm': 'để lan 1 cm'
+'a dye in gelatine': 'phẩm màu trong gelatin'
+'sugar in water': 'đường trong nước'
+'oxygen in water': 'oxy trong nước'
+'heat in water': 'nhiệt trong nước'
+'heat in air': 'nhiệt trong không khí'
+'water vapour in air': 'hơi nước trong không khí'
+'heat in copper': 'nhiệt trong đồng'
+'A horizontal scale of the diffusivity D in square metres per second, from ten to the minus 10 to ten to the minus 3, with seven rows of dots. From slow to fast: a dye in gelatine and sugar in water near 5 times ten to the minus 10, oxygen in water near 2 times ten to the minus 9, heat in water near ten to the minus 7, heat in air and water vapour in air near 2 times ten to the minus 5, and heat in copper near ten to the minus 4. An upper scale marks the time to spread one centimetre: 1 day, 1 hour, 1 minute and 1 second, from left to right.': 'Một thang nằm ngang của hệ số khuếch tán D theo mét vuông trên giây, từ mười mũ âm 10 tới mười mũ âm 3, với bảy hàng chấm. Từ chậm tới nhanh: phẩm màu trong gelatin và đường trong nước gần 5 nhân mười mũ âm 10, oxy trong nước gần 2 nhân mười mũ âm 9, nhiệt trong nước gần mười mũ âm 7, nhiệt trong không khí và hơi nước trong không khí gần 2 nhân mười mũ âm 5, và nhiệt trong đồng gần mười mũ âm 4. Một thang phía trên đánh dấu thời gian để lan một xentimét: 1 ngày, 1 giờ, 1 phút và 1 giây, từ trái sang phải.'

@@ -1,5 +1,5 @@
-"""Fetch the density, heat capacity and thermal conductivity of liquid water, and its boiling curve, from the NIST
-Chemistry WebBook (B1 Chapter 6, Cooking).
+"""Fetch the density, heat capacity and thermal conductivity of liquid water, and its saturation curve, from the NIST
+Chemistry WebBook (B1 Chapter 6, Cooking, and Chapter 7, Boiling, freezing and pressure).
 
 Source: E. W. Lemmon, I. H. Bell, M. L. Huber and M. O. McLinden, "Thermophysical Properties of Fluid Systems", in
 NIST Chemistry WebBook, NIST Standard Reference Database Number 69, https://webbook.nist.gov/chemistry/fluid/.
@@ -7,14 +7,16 @@ The WebBook computes the properties of water from the IAPWS-95 formulation of Wa
 Data 31, 387 (2002), and the thermal conductivity from the IAPWS formulation of 2011. Fetched on 2026-12-23:
 
 - an isobar at 0.101325 MPa (one standard atmosphere) from 5 °C to 95 °C in steps of 5 °C;
-- the saturation curve, of which the extract keeps the rows from 80 °C to 101 °C.
+- the saturation curve, of which the extract keeps the rows from 80 °C to 101 °C (water-boiling.csv, Chapter 6) and
+  the rows from 0.01 °C to 150 °C (water-saturation.csv, Chapter 7).
 
 The WebBook gives the saturation curve in fixed steps of about 0.62 °C whatever range the query asks for, so the
 script downloads the whole curve and keeps the rows it needs.
 
 The extract has, on the isobar, the temperature (°C), the density (kg/m³), the heat capacity c_p (J/(g K)) and the
-thermal conductivity (W/(m K)); on the saturation curve, the temperature (°C) and the pressure (kPa). The values are
-as the WebBook gives them, to five significant digits.
+thermal conductivity (W/(m K)); in water-boiling.csv, the temperature (°C) and the pressure (kPa); in water-saturation.csv,
+the temperature (°C), the pressure (kPa), the densities of the liquid and the vapour (kg/m³) and the enthalpies of the
+liquid and the vapour (kJ/kg). The values are as the WebBook gives them, to five significant digits.
 
 Run: python3 -I fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/water-properties.
 """
@@ -33,7 +35,7 @@ URLS = {name: "https://webbook.nist.gov/cgi/fluid.cgi?" + urllib.parse.urlencode
         for name, q in (("isobar", ISOBAR), ("saturation", SATURATION))}
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "water-properties")
-FILES = ("water-isobar.csv", "water-boiling.csv")
+FILES = ("water-isobar.csv", "water-boiling.csv", "water-saturation.csv")
 
 
 def fetch(name: str) -> list[dict]:
@@ -65,9 +67,13 @@ def main():
     assert all(r["Phase"] == "liquid" for r in iso)
     iso = [(r["Temperature (C)"], r["Density (kg/m3)"], r["Cp (J/g*K)"], r["Therm. Cond. (W/m*K)"]) for r in iso]
     assert len(iso) == 19 and iso[0] == ("5.0000", "999.97", "4.2050", "0.56779"), (len(iso), iso[0])
-    sat = fetch("saturation")
-    sat = [(r["Temperature (C)"], r["Pressure (kPa)"]) for r in sat if 80 <= float(r["Temperature (C)"]) <= 101]
+    curve = fetch("saturation")
+    sat = [(r["Temperature (C)"], r["Pressure (kPa)"]) for r in curve if 80 <= float(r["Temperature (C)"]) <= 101]
     assert len(sat) == 34 and ("89.755", "69.530") in sat and ("99.726", "100.43") in sat, (len(sat), sat[:2])
+    wide = [(r["Temperature (C)"], r["Pressure (kPa)"], r["Density (l, kg/m3)"], r["Density (v, kg/m3)"],
+             r["Enthalpy (l, kJ/kg)"], r["Enthalpy (v, kJ/kg)"]) for r in curve if float(r["Temperature (C)"]) <= 150]
+    assert len(wide) == 241 and wide[0][:2] == ("0.010000", "0.61165"), (len(wide), wide[0])
+    assert ("100.35", "102.69", "958.10", "0.60518", "420.64", "2676.1") in wide, wide[161]
     sums = {
         FILES[0]: write(FILES[0], "Liquid water at 0.101325 MPa from the NIST Chemistry WebBook (SRD 69; IAPWS-95), by"
                         " data/B1/water-properties/fetch.py; T in degC, density in kg/m3, c_p in J/(g K),"
@@ -75,17 +81,23 @@ def main():
         FILES[1]: write(FILES[1], "Water on the saturation curve from 80 degC to 101 degC, from the NIST Chemistry"
                         " WebBook (SRD 69; IAPWS-95), by data/B1/water-properties/fetch.py; T in degC, p in kPa",
                         ["T_C", "p_kPa"], sat),
+        FILES[2]: write(FILES[2], "Water on the saturation curve from 0.01 degC to 150 degC, from the NIST Chemistry"
+                        " WebBook (SRD 69; IAPWS-95), by data/B1/water-properties/fetch.py; T in degC, p in kPa,"
+                        " densities of the liquid and the vapour in kg/m3, enthalpies of the liquid and the vapour"
+                        " in kJ/kg", ["T_C", "p_kPa", "rho_l_kg_m3", "rho_v_kg_m3", "h_l_kJ_kg", "h_v_kJ_kg"], wide),
     }
     path = os.path.join(HERE, "SHA256SUMS")
+    old = {}
     if os.path.exists(path):
         old = dict(reversed(line.split()) for line in open(path) if line.strip())
-        same = all(old.get(f"extract/{n}") == d for n, d in sums.items())
-        print("the extract is as before" if same else "the extract changed; check the WebBook")
-    else:
+    same = all(old.get(f"extract/{n}", d) == d for n, d in sums.items())
+    print("the extract is as before" if same else "the extract changed; check the WebBook")
+    if any(f"extract/{n}" not in old for n in sums):
         with open(path, "w") as f:
             for n, d in sums.items():
-                f.write(f"{d}  extract/{n}\n")
-    print(f"{len(iso)} temperatures on the isobar, {len(sat)} points on the boiling curve")
+                f.write(f"{old.get(f'extract/{n}', d)}  extract/{n}\n")
+    print(f"{len(iso)} temperatures on the isobar, {len(sat)} points on the boiling curve, "
+          f"{len(wide)} points on the saturation curve")
 
 
 if __name__ == "__main__":

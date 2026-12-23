@@ -48,7 +48,7 @@ phbFigure("drg-fall", (function () {
       [x + w, y2 - h], [x + w, y1]], ' style="stroke-width:1.1"');
   }
   function sym(s, i) {
-    return '<tspan class="it">' + s + '</tspan><tspan class="sub it" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>';
+    return '<tspan class="it">' + s + '</tspan><tspan class="sub it" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>';
   }
   function shuttle(out, x, y) {   // the shuttlecock of _s14_11a.py, cork down, the middle of the cork at (x, y)
     var w0 = 0.1 * S, w1 = 0.3 * S, top = y - 0.75 * S, y0 = y - 0.05 * S, k;

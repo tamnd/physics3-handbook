@@ -613,19 +613,22 @@
 - id: goodness-of-fit
   term:
     en: goodness of fit
-  home: F2/10-goodness-of-fit
+    vi: độ phù hợp của phép khớp
+  home: F2/10-goodness-of-fit/01-gof-chi-square
   prerequisites: [weighted-least-squares-fit]
 - id: reduced-chi-square
   term:
     en: reduced chi-square
-  home: F2/10-goodness-of-fit
+    vi: khi bình phương rút gọn
+  home: F2/10-goodness-of-fit/02-gof-degrees-of-freedom
   prerequisites: [goodness-of-fit, birge-ratio]
 - id: residual-plot
   term:
     en: residual plot
+    vi: đồ thị phần dư
   forms:
     en: [residual plots]
-  home: F2/10-goodness-of-fit
+  home: F2/10-goodness-of-fit/04-gof-residual-patterns
   prerequisites: [weighted-least-squares-fit]
 - id: monte-carlo-propagation
   term:
@@ -1073,17 +1076,19 @@
 - id: square-root-spreading
   term:
     en: square-root spreading
-  home: F4/06-pde
+    vi: sự lan theo căn bậc hai
+  home: F4/06-pde/01-pde-diffusion
   prerequisites: []
 - id: thermal-skin-depth
   term:
     en: thermal skin depth
-  home: F4/06-pde
+  home: F4/06-pde/05-pde-spreading
   prerequisites: [square-root-spreading]
 - id: boundary-condition-kinds
   term:
     en: kinds of boundary condition
-  home: F4/06-pde
+    vi: loại điều kiện biên
+  home: F4/06-pde/04-pde-conditions
   prerequisites: []
 - id: mode-decay-rate
   term:

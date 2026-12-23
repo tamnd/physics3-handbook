@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/solutions.md
-source_hash: "175edc56"
+source_hash: "3f511025"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -32,6 +32,24 @@ reviewed_by: ""
 3. Dưới một độ lớn nào đó danh mục bỏ sót động đất, nên số đếm ở đó quá nhỏ và chúng sẽ làm cong đường thẳng. Gần các độ lớn nhỏ nhất, danh mục còn trộn lẫn các loại độ lớn.
 :::
 
+::: answer chk:pwl-likelihood
+1. $\hat{\alpha} = 1 + 5/3.0 = 2.67$ và $u(\hat{\alpha}) = 1.67/\sqrt{5} = 0.75$. Năm giá trị ít hơn nhiều so với khoảng 50, nên số mũ được biết kém. Ngay cả độ bất định của nó cũng chỉ là một chỉ dẫn thô.
+2. Trong đuôi, phần lớn các khoảng không chứa giá trị nào hoặc chỉ chứa một giá trị. Các khoảng rỗng bị bỏ đi, và một khoảng có một giá trị cho mật độ cao hơn nhiều so với mật độ thật. Vậy đầu phải của đường thẳng bị nâng lên, và độ dốc của nó quá thoải.
+3. $M_\text{c} = 3.95$, nên $b = 0.4343/(4.40 - 3.95) = 0.97$ và $u(b) = 0.97/\sqrt{400} = 0.05$.
+:::
+
+::: answer chk:pwl-fractals
+1. $L = 4608 \times (5/20)^{1 - 1.27} = 4608 \times 4^{0.27} = 6700$ km.
+2. Đường tròn thì trơn: một cung ngắn của nó gần như thẳng, nên các bước đi theo nó ngày càng sát hơn. Một bờ biển có những vịnh nhỏ hơn bên trong các vịnh của nó. Vậy một độ mở ngắn hơn luôn tìm thêm được độ dài.
+3. $d = 60 \times (1/4)^{1/2.5} = 60 \times 0.574 = 34$ mm.
+:::
+
+::: answer chk:pwl-crumpled-lab
+1. $D_\text{f} = 1/0.38 = 2.63$ và $u(D_\text{f}) = 0.02/0.38^{2} = 0.14$.
+2. Các khối lượng đến từ các phần của một tờ giấy và được biết tới khoảng 1 %. Các đường kính tản mát vài phần trăm. Bình phương tối thiểu đòi hỏi độ tản mát nằm ở đại lượng trên trục dọc.
+3. $D_\text{f} = \ln 16/\ln(70/22) = 2.773/1.157 = 2.40$.
+:::
+
 ## Bài tập
 
 ::: answer exr:pwl-exponents
@@ -53,13 +71,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pwl-close-planets
-(a) Độ chạy là $\log_{10}(1.496/1.082) = 0.1407$ và độ tăng là $\log_{10}(365.2/224.7) = 0.2109$. Vậy $\alpha = 0.2109/0.1407 = 1.499$.
+(a) Độ thay đổi ngang là $\log_{10}(1.496/1.082) = 0.1407$ và độ thay đổi dọc là $\log_{10}(365.2/224.7) = 0.2109$. Vậy $\alpha = 0.2109/0.1407 = 1.499$.
 
-(b) Sai số 1 % ở một chu kì làm độ tăng thay đổi $\log_{10} 1.01 = 0.00432$. Số mũ thay đổi $0.00432/0.1407 = 0.031$.
+(b) Sai số 1 % ở một chu kì làm độ thay đổi dọc lệch đi $\log_{10} 1.01 = 0.00432$. Số mũ thay đổi $0.00432/0.1407 = 0.031$.
 
-(c) Với Trái Đất và Sao Hải Vương, độ chạy là 1,4797, nên độ thay đổi là $0.00432/1.4797 = 0.0029$.
+(c) Với Trái Đất và Sao Hải Vương, độ thay đổi ngang là 1,4797, nên số mũ thay đổi $0.00432/1.4797 = 0.0029$.
 
-(d) Sai số của độ tăng bị chia cho độ chạy. Một độ chạy dài gấp mười lần cho một số mũ kém nhạy với sai số của dữ liệu mười lần.
+(d) Sai số của độ thay đổi dọc bị chia cho độ thay đổi ngang. Một độ thay đổi ngang dài gấp mười lần cho một số mũ ít nhạy với sai số của dữ liệu hơn mười lần.
 :::
 
 ::: answer exr:pwl-local-slopes
@@ -85,7 +103,7 @@ reviewed_by: ""
 
 (b) Các phần dư là 0,0115, $-0.0045$, $-0.0255$ và 0,0185. Tổng bình phương của chúng là 0,001144. Với $n - 2 = 2$, $s = \sqrt{0.001144/2} = 0.0239$, và $u(b) = 0.0239/\sqrt{1.25} = 0.021$.
 
-(c) Hiệu so với $1.030 \pm 0.007$ là 0,004, nằm gọn trong các độ bất định. 21 điểm của ví dụ có $S_{XX} = 7.7$ và 19 bậc tự do, nên chúng xác định độ dốc tốt hơn. Không độ bất định nào trung thực, vì các điểm của một số đếm tích lũy dùng chung dữ liệu.
+(c) Hiệu so với $1.030 \pm 0.007$ là 0,004, nằm gọn trong các độ bất định. 21 điểm của ví dụ có $S_{XX} = 7.7$ và 19 bậc tự do, nên chúng xác định độ dốc tốt hơn. Cả hai độ bất định đều không đáng tin, vì các điểm của một số đếm tích lũy dùng chung dữ liệu.
 :::
 
 ::: answer exr:pwl-residual-patterns
@@ -144,4 +162,112 @@ reviewed_by: ""
 (b) $120 \times 0.113 = 14$.
 
 (c) Định luật được khớp từ 5,5 đến 7,5. Trên 8,5 số đếm giảm nhanh hơn định luật, nên định luật dự đoán quá nhiều trận động đất lớn nhất, và 14 là quá lớn.
+:::
+
+::: answer exr:pwl-mle-ten
+(a) $2.51 \pm 0.48$. (b) $2.67 \pm 0.68$. (c) Chúng khớp nhau, nhưng cả hai dựa trên ít hơn 50 giá trị.
+:::
+
+::: solution exr:pwl-mle-ten
+(a) Tổng logarit của mười giá trị là 6,617. Vậy $\hat{\alpha} = 1 + 10/6.617 = 2.51$, và $u(\hat{\alpha}) = 1.51/\sqrt{10} = 0.48$.
+
+(b) Sáu giá trị từ 1,5 trở lên: 1,5, 3,4, 1,8, 2,6, 7,9 và 2,2. Tổng các $\ln(x_i/1.5)$ là 3,595. Vậy $\hat{\alpha} = 1 + 6/3.595 = 2.67$, và $u(\hat{\alpha}) = 1.67/\sqrt{6} = 0.68$.
+
+(c) Hiệu số, 0,16, nhỏ hơn nhiều so với mỗi độ bất định. Nhưng mười giá trị, hay sáu, ít hơn nhiều so với khoảng 50. Số mũ được biết kém, và công thức của $u(\hat{\alpha})$ chỉ đúng với $n$ lớn. Một $x_\text{min}$ lớn hơn để lại ít giá trị hơn, nên kết quả của nó kém chắc chắn hơn.
+:::
+
+::: answer exr:pwl-tail-moments
+(c) Trung bình là 3 và trung vị là 1,59.
+:::
+
+::: solution exr:pwl-tail-moments
+(a) $\int_x^\infty \frac{\alpha - 1}{x_\text{min}} (x'/x_\text{min})^{-\alpha} \, \mathrm{d}x' = \left[ -(x'/x_\text{min})^{-(\alpha - 1)} \right]_x^\infty = (x/x_\text{min})^{-(\alpha - 1)}$, vì lũy thừa tiến tới 0 ở vô cùng khi $\alpha > 1$.
+
+(b) Trung bình là $\int_{x_\text{min}}^\infty x \, p(x) \, \mathrm{d}x = (\alpha - 1) x_\text{min}^{\alpha - 1} \int_{x_\text{min}}^\infty x^{1 - \alpha} \, \mathrm{d}x$. Với $\alpha > 2$, tích phân bằng $x_\text{min}^{2 - \alpha}/(\alpha - 2)$, nên trung bình là $x_\text{min} (\alpha - 1)/(\alpha - 2)$. Với $\alpha \leq 2$, tích phân không hội tụ.
+
+(c) Trung bình là $1.5/0.5 = 3$. Trung vị có $P(X \geq x) = 1/2$, nên $x^{-1.5} = 1/2$ và $x = 2^{2/3} = 1.59$. Các giá trị lớn hiếm gặp kéo trung bình lên, nhưng không làm trung vị dịch chuyển.
+:::
+
+::: answer exr:pwl-b-six
+(a) $1.054 \pm 0.040$. (b) Chúng khớp nhau. (c) 1,20, lớn hơn khoảng 0,15.
+:::
+
+::: solution exr:pwl-b-six
+(a) $M_\text{c} = 5.95$, nên $b = 0.4343/(6.362 - 5.95) = 0.4343/0.412 = 1.054$ và $u(b) = 1.054/\sqrt{697} = 0.040$.
+
+(b) @ex:pwl-b-mle cho $1.06 \pm 0.02$ từ độ lớn 5,5. Hiệu số nhỏ hơn 0,01, nằm sâu trong các độ bất định.
+
+(c) $b = 0.4343/(6.362 - 6.0) = 1.20$. Giá trị này lớn hơn 0,15, gần bốn lần độ bất định. Với độ lớn cho theo phần mười, mép dưới của khoảng một phần mười thấp nhất có ảnh hưởng.
+:::
+
+::: answer exr:pwl-ruler
+(a) 1,27. (b) Khoảng 10 000 km. (c) Bản đồ không có chi tiết nhỏ hơn khoảng 1 km.
+:::
+
+::: solution exr:pwl-ruler
+(a) Độ dốc là $\log_{10}(2564/5410)/\log_{10}(160/10) = -0.324/1.204 = -0.269$, nên $D_\text{f} = 1.27$.
+
+(b) $L(1) = 5410 \times (1/10)^{-0.269} = 5410 \times 1.86 = 10\,000$ km.
+
+(c) Đường của `coastline-gb` không có chi tiết nhỏ hơn khoảng 1 km, và cả đường chỉ dài 7320 km. Một đường đi dọc theo nó với $G = 1$ km không thể cho hơn số đó. Trên một bờ biển thật, một độ mở ngắn hơn tìm thấy thêm vịnh và đá. Vậy độ dài của một bờ biển chỉ có nghĩa khi đi kèm độ mở đã dùng để đo nó.
+:::
+
+::: answer exr:pwl-cantor
+(a) $2^{k}$ mảnh dài $3^{-k}$. (b) $\ln 2/\ln 3 = 0.63$. (c) $(2/3)^{k}$, tiến tới 0.
+:::
+
+::: solution exr:pwl-cantor
+(a) Mỗi bước nhân đôi số mảnh và chia độ dài của chúng cho 3.
+
+(b) Các ô cạnh $\varepsilon = 3^{-k}$ phủ $2^{k}$ mảnh, nên $N = 2^{k} = \varepsilon^{-\ln 2/\ln 3}$. Vậy $D_\text{f} = \ln 2/\ln 3 = 0.63$, nằm giữa một tập hợp điểm và một đường.
+
+(c) Tổng độ dài là $2^{k} \times 3^{-k} = (2/3)^{k}$, và nó tiến tới 0. Tập hợp không có độ dài, nhưng có vô số điểm.
+:::
+
+::: answer exr:pwl-sierpinski
+(a) $3^{k}$ tam giác cạnh $2^{-k}$. (b) $\ln 3/\ln 2 = 1.58$. (c) Nó tiến tới 0 theo $(3/4)^{k}$.
+:::
+
+::: solution exr:pwl-sierpinski
+(a) Mỗi bước biến mỗi tam giác thành ba tam giác có cạnh bằng một nửa.
+
+(b) $N = 3^{k}$ ở cỡ $\varepsilon = 2^{-k}$, nên $N = \varepsilon^{-\ln 3/\ln 2}$ và $D_\text{f} = 1.58$, nằm giữa một đường và một diện tích.
+
+(c) Mỗi bước giữ lại 3 trong 4 tam giác bằng nhau, nên diện tích giảm theo hệ số 3/4. Sau $k$ bước nó bằng $(3/4)^{k}$ diện tích ban đầu, và nó tiến tới 0.
+:::
+
+::: answer exr:pwl-boxes
+(a) 23 và 46. (b) 1,00. (c) Có: đường này trơn.
+:::
+
+::: solution exr:pwl-boxes
+(a) Đường chạm 23 ô của lưới 8 nhân 8 và 46 ô của lưới 16 nhân 16.
+
+(b) Chia đôi $\varepsilon$ làm $N$ tăng gấp đôi, nên $D = \log_{10}(46/23)/\log_{10} 2 = 1.00$.
+
+(c) Một đường trơn có số chiều 1. Với các ô lớn, ví dụ 2 nhân 2, đường chạm gần như mọi ô. Khi đó số đếm cho thấy kích thước của hình vuông, chứ không cho thấy hình dạng của đường. Phép đếm ô cần các ô nhỏ hơn nhiều so với tập hợp.
+:::
+
+::: answer exr:pwl-big-ball
+(a) 104 mm. (b) $\qty{0.044}{g/cm^3}$, khoảng 5,5 % là giấy. (c) Nó giảm theo hệ số 0,76.
+:::
+
+::: solution exr:pwl-big-ball
+(a) $d = 60 \times 4^{1/2.5} = 60 \times 1.74 = 104$ mm.
+
+(b) Thể tích là $\pi \times (\qty{6.0}{cm})^{3}/6 = \qty{113}{cm^3}$, nên khối lượng riêng trung bình là $4.99/113 = \qty{0.044}{g/cm^3}$. Giá trị đó bằng $0.044/0.8 = 0.055$ lần khối lượng riêng của giấy.
+
+(c) Khối lượng riêng là $m/d^{3}$, và $d \propto m^{1/2.5}$. Vậy nó tăng theo $m^{1 - 3/2.5} = m^{-0.2}$. Bốn tờ cho $4^{-0.2} = 0.76$ lần khối lượng riêng của một tờ.
+:::
+
+::: answer exr:pwl-outlier
+(a) Quả bóng thấp nhất của nửa tờ. (b) $2.43 \pm 0.09$. (c) Khoảng 10 mm.
+:::
+
+::: solution exr:pwl-outlier
+(a) Một quả bóng nửa tờ nằm ở khoảng 35 mm, gần các quả bóng một phần tư tờ. Hai quả kia nằm gần 45 mm. Đọc lệch 1 cm trên thang của thước cặp cho ra một điểm như vậy.
+
+(b) Báo cáo $2.43 \pm 0.09$, từ quả bóng đã đo lại. Phép khớp đầu gần 2,5 hơn chỉ là do tình cờ. Độ bất định lớn hơn của nó đến từ điểm sai. Trong một bài thực hành thật bạn không biết giá trị thật, nên bạn không thể chọn kết quả khớp với nó.
+
+(c) Một phần dư $-0.10$ của $\log_{10} d$ là một hệ số $10^{-0.10} = 0.79$. Đường thẳng cho khoảng 45 mm ở khối lượng đó, nên quả bóng lệch khoảng $0.21 \times 45 = 9$ mm, khoảng 1 cm.
 :::
