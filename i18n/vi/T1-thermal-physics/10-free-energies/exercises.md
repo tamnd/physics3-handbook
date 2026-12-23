@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T1-thermal-physics/10-free-energies/exercises.md
-source_hash: "1705ee57"
+source_hash: "13e2c871"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,4 +71,48 @@ Năng lượng Gibbs của một mol than chì và của một mol kim cương �
 
 ::: exercise exr:fre-spring-transform {level=2 kind=derivation}
 Một lò xo dãn ra một đoạn $x$ thì cất năng lượng $f(x) = \tfrac12 kx^2$. (a) Ở đây độ dốc $m$ có nghĩa là gì? (b) Tìm biến đổi Legendre $g(m)$. (c) Kiểm tra rằng $\mathrm{d}g/\mathrm{d}m = -x$. (d) Một vật nặng treo vào lò xo và kéo với lực $m$. Chứng minh rằng $g$ là năng lượng của cả lò xo và vật khi nằm yên. (e) Biến đổi $g$ thêm một lần nữa, với $x' = \mathrm{d}g/\mathrm{d}m$, để gặp lại $f$.
+:::
+
+## Pin và phản ứng
+
+::: exercise exr:fre-cup {level=1 kind=estimation}
+Một viên pin AA cho khoảng \qty{11}{kJ} trước khi cạn. (a) Hãy đoán xem phải mấy viên mới đun được một cốc nước, \qty{0.25}{kg}, từ \qty{20}{°C} tới \qty{100}{°C} bằng một sợi dây đốt nhỏ. Rồi tính con số ấy. (b) Pin điện thoại chứa \qty{15}{W.h}. Bằng bao nhiêu viên pin AA? (c) Một viên pin nặng \qty{23}{g}. Mỗi kilôgam pin cho bao nhiêu kilôjun? Bơ có \qty{30}{MJ/kg}.
+:::
+
+::: exercise exr:fre-daniell {level=1 kind=computation}
+Loại pin từng nuôi những máy điện báo đầu tiên có một bản kẽm và một bản đồng nhúng trong dung dịch muối của chính chúng. Phản ứng là $\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}$, với $\Delta H = \qty{-218.3}{kJ/mol}$ và $\Delta S = \qty{-20.3}{J/(mol.K)}$ ở \qty{298.15}{K} [@cox1989]. (a) Tìm $\Delta G$ và điện áp. (b) Cứ mỗi mol kẽm, viên pin lí tưởng toả ra phòng bao nhiêu nhiệt? (c) Điện áp thay đổi bao nhiêu nếu đặt pin trong căn hầm lạnh hơn \qty{10}{K}?
+:::
+
+::: exercise exr:fre-recharge {level=1 kind=context}
+Một viên pin sạc nhận vào \qty{2.2}{A.h} ở \qty{1.42}{V}. Sau đó nó cho ra \qty{1.9}{A.h} ở \qty{1.22}{V}. (a) Công đưa vào là bao nhiêu, công lấy ra là bao nhiêu? (b) Phần còn lại ở đâu? (c) Vì sao điện áp của bộ sạc phải cao hơn điện áp lúc nghỉ của pin? (d) Bạn của bạn nói rằng sạc pin là nạp thêm electron. Bạn trả lời thế nào?
+:::
+
+::: exercise exr:fre-button {level=2 kind=data}
+Máy trợ thính chạy bằng một viên pin cúc áo biết thở (@fig:fre-exr-button). Kẽm của nó lấy oxi của không khí: $\mathrm{Zn + \tfrac12\,O_2 \to ZnO}$, với $z = 2$. Entropy của một mol oxi là \qty{205.15}{J/K} [@cox1989], các số khác lấy ở @ex:fre-cell-voltage. (a) Tìm $\Delta G$ và điện áp của viên pin lí tưởng. (b) Một viên pin thật cho \qty{650}{mA.h} ở \qty{1.25}{V}. Nó dùng hết bao nhiêu kẽm? (c) Nó hít vào bao nhiêu oxi, và viên pin nhẹ đi hay nặng thêm? (d) Bao nhiêu phần của $-\Delta G$ tới được máy trợ thính? (e) So với kích cỡ của mình, nó dùng được lâu hơn pin kiềm rất nhiều. Vì sao?
+:::
+
+::: figure fig:fre-exr-button {fig=t1-10-exr-button width=0.75}
+Viên pin kẽm-không khí của @exr:fre-button, bổ đôi và vẽ to hơn thật nhiều lần. Một miếng dán bịt kín các lỗ cho tới khi dùng.
+:::
+
+::: exercise exr:fre-weston {level=2 kind=data}
+Trong phần lớn thế kỉ trước, đơn vị vôn được giữ trong những viên pin thuỷ tinh chứa cađimi và thuỷ ngân, ngâm trong bể có nhiệt độ không đổi (@fig:fre-exr-weston). Phản ứng của chúng đưa $z = 2$ electron đi vòng. Từ \qty{0}{°C} tới \qty{40}{°C}, điện áp lúc nghỉ của một viên pin như thế là
+$$ \mathcal{E} = \qty{1.01830}{V} - (\qty{40.6}{\micro V/K})(\theta - \qty{20}{°C}) - (\qty{0.95}{\micro V/K^2})(\theta - \qty{20}{°C})^2 , $$
+trong đó $\theta$ là nhiệt độ tính bằng độ Celsius [@hamer1965]. (a) Tìm $\mathcal{E}$ và độ dốc của nó ở \qty{25}{°C}. (b) Tìm $\Delta G$, $\Delta S$ và $\Delta H$ của phản ứng ở \qty{25}{°C}. (c) Nhiệt độ của bể lệch đi \qty{0.01}{K} ở gần \qty{25}{°C}. Khi đó vôn sai đi bao nhiêu phần? (d) Ở đây chẳng ai đo nhiệt lượng cả. Vậy làm sao bạn vẫn tìm được $\Delta H$?
+:::
+
+::: figure fig:fre-exr-weston {fig=t1-10-exr-weston width=0.8}
+Điện áp lúc nghỉ của một viên pin cađimi theo nhiệt độ, sau khi trừ đi giá trị ở \qty{20}{°C}, cho @exr:fre-weston. Đường thẳng tiếp xúc với đường cong tại \qty{25}{°C}.
+:::
+
+::: exercise exr:fre-inner {level=2 kind=computation}
+Một viên pin có điện áp lúc nghỉ \qty{1.50}{V} và điện trở trong $r = \qty{0.30}{Ω}$. (a) Chứng minh rằng một tải có điện trở $R$ nhận được phần $R/(R + r)$ của $-\Delta G$. (b) Tìm phần ấy và công suất ở tải với $R = \qty{10}{Ω}$, \qty{1.0}{Ω} và \qty{0.30}{Ω}. (c) Tải \qty{0.30}{Ω} nhận công suất lớn nhất. Vì sao không ai làm đèn pin như vậy? (d) Phần ấy ra sao khi hai cực được nối bằng một sợi dây to?
+:::
+
+::: exercise exr:fre-engine-limit {level=3 kind=derivation}
+Một phản ứng toả nhiệt, $\Delta H < 0$, và entropy của nó giảm, $\Delta S < 0$. Một động cơ và một pin nhiên liệu dùng nó trong căn phòng ở $T_0$. (a) Chứng minh rằng giới hạn của pin là $\Delta G/\Delta H = 1 - T_0\,\Delta S/\Delta H$. (b) Kể từ nhiệt độ $T_\mathrm{h}$ nào của vật nóng thì động cơ có giới hạn cao hơn? Tính nhiệt độ ấy cho hiđro với các số ở @ex:fre-fuel-cell. (c) Coi $\Delta H$ và $\Delta S$ là không đổi. Ở nhiệt độ này $\Delta G$ của phản ứng bằng bao nhiêu, và điều đó có nghĩa gì với ngọn lửa? (d) Ngọn lửa hiđro trong không khí nóng tới khoảng \qty{2400}{K}. Vì sao động cơ dùng ngọn lửa này rốt cuộc vẫn không thắng được pin nhiên liệu?
+:::
+
+::: exercise exr:fre-pressure {level=3 kind=derivation}
+Xe buýt chở hiđro trong những bình có áp suất cao. (a) Đoán trước đã: áp suất tăng từ \qty{1}{bar} lên \qty{100}{bar}. Điện áp của pin nhiên liệu tăng gấp trăm, gấp đôi, hay hầu như không đổi? (b) Dùng $\Delta G = RT\ln(p_2/p_1)$ ở @exr:fre-vapour để chứng minh rằng hiđro ở áp suất $p$ làm điện áp tăng thêm $\dfrac{RT}{2F_\mathrm{c}}\ln\dfrac{p}{\qty{1}{bar}}$. (c) Tính lượng này ở \qty{298.15}{K} với \qty{100}{bar}. (d) Oxi lấy từ không khí, nơi áp suất riêng của nó là \qty{0.21}{bar}. Điện áp giảm đi bao nhiêu vì thế? (e) Bây giờ bỏ oxi đi. Cho hiđro ở \qty{100}{bar} vào một bên màng và hiđro ở \qty{1}{bar} vào bên kia. Có điện áp không? Nếu có thì công từ đâu ra?
 :::

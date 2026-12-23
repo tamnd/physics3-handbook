@@ -573,6 +573,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the distance from the centre of the blast'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the inner resistance of the cell'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -1711,6 +1714,9 @@ symbols:
         meaning: the electromotive force of a source
       - scope: F3/10-matrices
         meaning: the voltage of a battery
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the electromotive force, the voltage of a cell at rest'
   - latex: '\tau'
     macro: '\tau'
     meaning: the time constant L/R of an LR circuit
@@ -4018,6 +4024,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the height above sea level
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the moles of electrons that go round for one mole of the reaction'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -4459,6 +4468,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the reflectance, and its values for s and p light'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the resistance of the load'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -7262,6 +7274,10 @@ symbols:
     meaning: the temperature of the hot reservoir
     concept: heat-reservoir
     volume: T1
+    local:
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the temperature of the hot body of an engine'
   - latex: 'Q_\mathrm{h}'
     macro: 'Q_\mathrm{h}'
     meaning: the heat from the hot reservoir in one cycle
@@ -7544,6 +7560,10 @@ symbols:
   - latex: 'W_\mathrm{av}'
     macro: 'W_\mathrm{av}'
     meaning: 'the available work'
+    volume: T1
+  - latex: 'F_\mathrm{c}'
+    macro: 'F_\mathrm{c}'
+    meaning: 'the Faraday constant, the charge of one mole of electrons'
     volume: T1
   - latex: 'Q_i'
     macro: 'Q_i'
