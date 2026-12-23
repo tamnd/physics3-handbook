@@ -34,9 +34,7 @@ Tables of lines give wavelengths in air above $\qty{200}{nm}$ and in vacuum belo
 
 ## Other books
 
-Krane derives the Bohr model at the level of this chapter, with the series and the energy levels [@krane2019]. Eisberg and Resnick give more on the postulates and on what the model cannot explain [@eisberg1985]. The current values and their correlations are in the CODATA report of 2022 [@mohr2025].
-
-Eisberg and Resnick treat the reduced mass, the ions with one electron, Sommerfeld's model and the correspondence principle [@eisberg1985].
+Krane derives the Bohr model at the level of this chapter, with the series and the energy levels [@krane2019]. Eisberg and Resnick give more on the postulates and on what the model cannot explain. They also treat the reduced mass, the ions with one electron, Sommerfeld's model and the correspondence principle [@eisberg1985]. The current values and their correlations are in the CODATA report of 2022 [@mohr2025].
 
 ## Talk about it
 

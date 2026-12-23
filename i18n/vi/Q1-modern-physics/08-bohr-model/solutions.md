@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "0affd497"
+source_hash: "59bed301"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,24 @@ reviewed_by: ""
 1. Tử số có đơn vị $\mathrm{kg\,C^4}$. Mẫu số có $(\mathrm{C^2\,N^{-1}\,m^{-2}})^2 \times (\mathrm{J\,s})^3 \times \mathrm{m\,s^{-1}} = \mathrm{C^4\,N^{-2}\,m^{-3}\,J^3\,s^2}$. Với $\mathrm{J} = \mathrm{N\,m}$, thương số là $\mathrm{kg\,N^{-1}\,s^{-2}}$. Vì $\mathrm{N} = \mathrm{kg\,m\,s^{-2}}$, đơn vị này là $\mathrm{m^{-1}}$.
 2. Bước sóng là $hc/E = \qty{91.125}{nm}$. Nó gần giới hạn của dãy Lyman, $\qty{91.18}{nm}$. Năng lượng Rydberg là năng lượng mà một electron đứng yên ở rất xa toả ra khi rơi về trạng thái cơ bản.
 3. Tần số đo được chứa nhiều hơn $R_\infty$. Nó còn chứa các độ dịch do điện động lực học lượng tử và do kích thước của proton, và độ dịch sau phụ thuộc vào $r_\mathrm{p}$. Một vạch cho một phương trình, nên không thể xác định hai ẩn. Cần một vạch thứ hai với tỉ phần khác của hai đại lượng này.
+:::
+
+::: answer chk:bhr-reduced-mass
+1. Electron chạy trên đường tròn bán kính $r_\mathrm{e} = Mr/(m_\mathrm{e} + M)$ quanh khối tâm, còn hạt nhân chạy trên đường tròn bán kính $r_M = m_\mathrm{e}r/(m_\mathrm{e} + M)$. Cả hai quay với cùng tốc độ góc $\omega$. Vậy $L = (m_\mathrm{e}r_\mathrm{e}^2 + Mr_M^2)\,\omega = \mu r^2\omega$. Tốc độ tương đối là $v = \omega r$, và $L = \mu rv$.
+2. Hạt nhân nặng hơn đưa $R_M$ lại gần $R_\infty$ hơn, nên T-alpha ngắn hơn D-alpha. Theo @eq:bhr-rm, hai hằng số khác nhau $9{,}05 \times 10^{-5}$, nên T-alpha nằm dưới D-alpha $\qty{0.059}{nm}$.
+3. Hằng số của He⁺ là $R_\mathrm{He}$, không phải $R_\mathrm{H}$, và $4R_\mathrm{He}$ bằng $R_\mathrm{H}$ nhân 4,00163. Vì thế các vạch có $n_i$ chẵn có số sóng lớn hơn 4 phần $10^4$. Chúng nằm lệch về phía bước sóng ngắn so với các vạch Balmer, cỡ $\qty{0.27}{nm}$.
+:::
+
+::: answer chk:bhr-milestone
+1. Với $n = 4$, @eq:bhr-balmer-vac cho $\lambda_\mathrm{vac} = 16/(3R_\mathrm{H}) = \qty{486.2738}{nm}$.
+2. Trong không khí, bước sóng là $\qty{486.2738}{nm}/1{,}000279 = \qty{486.1381}{nm}$. Công thức Edlén cho $\qty{486.1380}{nm}$, vì khi lấy thêm chữ số, chiết suất là $1{,}0002793$.
+3. Mẫu bỏ qua cấu trúc tinh tế. Cấu trúc này dời tâm của mỗi vạch về phía bước sóng ngắn, từ 10 đến 13 phần triệu. Vì thế mỗi vạch của Bohr tính ra dài quá cỡ chừng ấy.
+:::
+
+::: answer chk:bhr-limits
+1. Theo @eq:bhr-ions với $Z = 3$ và khối lượng $12786\,m_\mathrm{e}$, photon có $9 \times \frac{3}{4} \times \qty{13.6057}{eV} \times \mu/m_\mathrm{e} = \qty{91.83}{eV}$. Bước sóng của nó là $hc/E = \qty{13.50}{nm}$, trong vùng tử ngoại xa.
+2. Quỹ đạo thứ nhất chuyển động với $v_1 = Z\alpha c$, nên $v_1 = 0{,}1c$ đòi hỏi $Z = 0{,}1/\alpha = 13{,}7$. Không ion nào có điện tích này. Gần nhất là Si¹³⁺, với $Z = 14$ và $v_1 = 0{,}102c$.
+3. Electron kia nằm ở khoảng cách $2r$, phía bên kia hạt nhân. Nó đẩy ra ngoài với một phần tư lực hút của một điện tích $e$ ở khoảng cách $r$. Vậy lực hút tổng hợp là lực hút của $(2 - \frac{1}{4})e$. Điện tích $2e$ bỏ qua lực đẩy này, còn $e$ đòi hỏi electron kia nằm giữa hạt nhân và electron này.
 :::
 
 ## Bài tập
@@ -150,4 +168,84 @@ $$
 \Delta E = \frac{2}{5} \cdot \frac{e^2}{4\pi\varepsilon_0} \cdot \frac{R^2}{a_0^3} = \frac{2}{3} \cdot \frac{e^2}{4\pi\varepsilon_0a_0}\left(\frac{r_\mathrm{p}}{a_0}\right)^2.
 $$
 Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \times 10^{-5}$. Vậy $\Delta E = \qty{4.586e-9}{eV}$, và $\Delta E/h = \qty{1.109}{MHz}$. Đó là 3,4 phần $10^{10}$ của năng lượng trạng thái cơ bản. (b) Với $r_\mathrm{p} = \qty{0.8768}{fm}$, độ dịch là $\qty{1.204}{MHz}$, nên bán kính mới làm nó giảm $\qty{95}{kHz}$. Viết tần số 1S-2S thành $\frac{3}{4}R_\infty c$ trừ đi $\frac{7}{8}$ độ dịch 1S, vì mức 2S chỉ nâng lên một phần tám chừng ấy. Độ dịch nhỏ hơn làm tần số tính được tăng $\frac{7}{8} \times \qty{95}{kHz} = \qty{83}{kHz}$. Để giữ tần số đo được, $\frac{3}{4}R_\infty c$ phải giảm đúng lượng ấy. Đó là thay đổi tương đối $\qty{83}{kHz}/\qty{2.467e15}{Hz} = 3{,}4 \times 10^{-11}$. CODATA đã dời $R_\infty$ đi $3{,}2 \times 10^{-11}$, @ex:bhr-rinf-shift. Ước lượng này bỏ qua các vạch khác của lần điều chỉnh, nhưng nó cho thấy phần lớn độ dịch đến từ đâu.
+:::
+
+::: answer exr:bhr-muonium
+(a) $\mu = 0{,}995187\,m_\mathrm{e}$, và năng lượng ion hoá là $\qty{13.5402}{eV}$. (b) $\qty{122.0899}{nm}$, dài hơn vạch của hiđrô ở $\qty{121.5684}{nm}$ một khoảng $\qty{0.5215}{nm}$.
+:::
+
+::: solution exr:bhr-muonium
+(a) Theo @eq:bhr-reduced-mass, $\mu = m_\mathrm{e}/(1 + m_\mathrm{e}/m_\mu) = m_\mathrm{e}/(1 + 1/206{,}7683) = 0{,}995187\,m_\mathrm{e}$. Năng lượng ion hoá là $hcR_\infty\,\mu/m_\mathrm{e} = \qty{13.605693}{eV} \times 0{,}995187 = \qty{13.5402}{eV}$. (b) Hằng số là $R_\mathrm{Mu} = 0{,}995187\,R_\infty$, nên vạch có $\lambda = 4/(3R_\mathrm{Mu}) = \qty{122.0899}{nm}$. Hiđrô cho $4/(3R_\mathrm{H}) = \qty{121.5684}{nm}$. Muon nhẹ hơn proton gần chín lần, nên tỉ lệ $m_\mathrm{e}/m_\mu$ của nó lớn hơn gần chín lần. So với vạch ứng với hạt nhân đứng yên, vạch này dài hơn 0,48 phần trăm, còn vạch của hiđrô chỉ dài hơn 0,05 phần trăm.
+:::
+
+::: answer exr:bhr-positronium-size
+(a) $2a_0 = \qty{0.10584}{nm}$. (b) $\alpha c/2 = \qty{1.0938e6}{m/s}$ cho mỗi hạt.
+:::
+
+::: solution exr:bhr-positronium-size
+(a) Với $\mu = m_\mathrm{e}/2$, @eq:bhr-ions cho $r_1 = (m_\mathrm{e}/\mu)a_0 = 2a_0 = \qty{0.10584}{nm}$. Đây là khoảng cách giữa hai hạt, gấp đôi bán kính trạng thái cơ bản của hiđrô. (b) Tốc độ tương đối là $\alpha c = \qty{2.1877e6}{m/s}$. Khối tâm nằm giữa hai khối lượng bằng nhau. Vậy mỗi hạt chạy trên đường tròn bán kính $a_0$ với một nửa tốc độ tương đối, tức $\qty{1.0938e6}{m/s}$.
+:::
+
+::: answer exr:bhr-shift-first-order
+(b) Tỉ lệ đúng là $2{,}72099 \times 10^{-4}$, còn phép gần đúng cho $2{,}72173 \times 10^{-4}$. Sai số là $7{,}41 \times 10^{-8}$, bằng $2{,}72 \times 10^{-4}$ lần kết quả, đúng bằng $m_\mathrm{e}/m_\mathrm{d}$.
+:::
+
+::: solution exr:bhr-shift-first-order
+(a) Đặt $a = m_\mathrm{e}/m_\mathrm{p}$ và $b = m_\mathrm{e}/m_\mathrm{d}$. Theo @eq:bhr-rm, $R_\mathrm{D}/R_\mathrm{H} = (1 + a)/(1 + b)$, nên $R_\mathrm{D}/R_\mathrm{H} - 1 = (a - b)/(1 + b)$. Khi $b$ nhỏ, thừa số $1/(1 + b)$ gần bằng 1, và tỉ lệ gần bằng $a - b$. (b) Với $a = 1/1836{,}153$ và $b = 1/3670{,}483$, tỉ lệ đúng là $2{,}72099 \times 10^{-4}$ và $a - b = 2{,}72173 \times 10^{-4}$. Hiệu của chúng đúng bằng $(a - b)\,b/(1 + b) = 7{,}41 \times 10^{-8}$. So với tỉ lệ, nó bằng $b/(1 + b) = 2{,}72 \times 10^{-4}$, cỡ $m_\mathrm{e}/m_\mathrm{d}$. Phép gần đúng đúng tới bốn chữ số.
+:::
+
+::: answer exr:bhr-dd-1s2s
+(a) Cao hơn $\qty{671.013}{GHz}$. (b) $\qty{335.507}{GHz}$.
+:::
+
+::: solution exr:bhr-dd-1s2s
+(a) Theo @exr:bhr-shift-first-order, các tần số khác nhau theo tỉ lệ $R_\mathrm{D}/R_\mathrm{H} - 1 = 2{,}72099 \times 10^{-4}$. Nhân với $\qty{2466061.413}{GHz}$ ở @eq:bhr-1s2s, ta được $\qty{671.013}{GHz}$. (b) Mỗi photon trong hai photon mang một nửa tần số của vạch. Vậy laser phải dịch đi một nửa độ dịch, tức $\qty{335.507}{GHz}$. Độ dịch đo được còn chứa những hiệu ứng mà mẫu bỏ qua. Trong số đó có cấu trúc tinh tế ở Mục 5 và kích thước của hai hạt nhân.
+:::
+
+::: answer exr:bhr-hepsilon
+(a) $\qty{397.1236}{nm}$ trong chân không và $\qty{397.0113}{nm}$ trong không khí. (b) Độ lệch là $\qty{0.0038}{nm}$, tức 9,5 phần triệu, gấp 6,3 lần độ bất định chuẩn. Nó cùng dấu và cùng cỡ với các vạch khác.
+:::
+
+::: solution exr:bhr-hepsilon
+(a) Với $n_i = 7$, $1/\lambda_\mathrm{vac} = R_\mathrm{H}(1/4 - 1/49)$, nên $\lambda_\mathrm{vac} = 196/(45R_\mathrm{H}) = \qty{397.1236}{nm}$. Khi đó $\sigma = 2{,}51811\,\mathrm{\mu m^{-1}}$, và @eq:bhr-edlen cho $n_\mathrm{air} = 1{,}00028290$. Bước sóng trong không khí là $\qty{397.0113}{nm}$. (b) Mẫu dài hơn NIST $\qty{0.0038}{nm}$, tức 9,5 phần triệu. Độ bất định $\qty{0.0006}{nm}$ bằng 1,5 phần triệu, nên độ lệch gấp 6,3 lần độ bất định chuẩn. Như bốn vạch ở @tbl:bhr-milestone, mẫu dài quá cỡ 10 phần triệu. Cũng như với các vạch đó, nguyên nhân có lẽ là cấu trúc tinh tế ở Mục 5.
+:::
+
+::: answer exr:bhr-air-dispersion
+(a) $2{,}7624 \times 10^{-4}$ và $2{,}8222 \times 10^{-4}$. (b) Dài quá $\qty{0.0025}{nm}$, tức 6,0 phần triệu, gấp 4,1 lần độ bất định NIST.
+:::
+
+::: solution exr:bhr-air-dispersion
+(a) H-alpha nằm ở $\qty{656.4696}{nm}$ trong chân không, nên $\sigma^2 = 2{,}32044\,\mathrm{\mu m^{-2}}$ và $n_\mathrm{air} - 1 = 2{,}7624 \times 10^{-4}$. H-delta nằm ở $\qty{410.2935}{nm}$, nên $\sigma^2 = 5{,}94033\,\mathrm{\mu m^{-2}}$ và $n_\mathrm{air} - 1 = 2{,}8222 \times 10^{-4}$. (b) Với chiết suất của chính nó, H-delta nằm ở $\qty{410.17775}{nm}$ trong không khí. Với chiết suất của H-alpha, nó sẽ nằm ở $\qty{410.18020}{nm}$. Sai số là $\qty{0.00245}{nm}$, tức 6,0 phần triệu. Con số đó gấp 4,1 lần độ bất định NIST, và gần bằng toàn bộ độ lệch của vạch. Một cột mốc ở mức này cần chiết suất ở từng bước sóng.
+:::
+
+::: answer exr:bhr-chi-square
+(a) $\chi^2 = 102{,}4$ với các vạch của Bohr và 2,33 với tâm của cấu trúc tinh tế. (b) Giá trị đầu có xác suất $3 \times 10^{-21}$, giá trị sau có xác suất 0,68.
+:::
+
+::: solution exr:bhr-chi-square
+(a) Với các vạch của Bohr, bốn số hạng là $(14{,}19/4{,}57)^2 = 9{,}64$, $(6{,}14/10{,}29)^2 = 0{,}36$, $(8{,}74/1{,}38)^2 = 39{,}98$ và $(10{,}59/1{,}46)^2 = 52{,}43$. Tổng của chúng là 102,4. Với tâm của cấu trúc tinh tế, các độ lệch là 0,80; $-5{,}15$; $-1{,}97$ và 0,15 phần triệu. Các số hạng là 0,03; 0,25; 2,03 và 0,01, và tổng là 2,33. (b) Với $x = 102{,}4$, xác suất là $e^{-51{,}2} \times 52{,}2 = 3 \times 10^{-21}$. Vậy các độ lệch của các vạch Bohr không phải do ngẫu nhiên: mẫu thiếu một điều gì đó. Với $x = 2{,}33$, xác suất là 0,68, một giá trị bình thường. Khi đã tính cấu trúc tinh tế, bốn vạch khớp với dữ liệu trong phạm vi độ bất định của chúng.
+:::
+
+::: answer exr:bhr-moseley-iron
+(a) $\qty{6377.67}{eV}$ và $\qty{0.19440}{nm}$. (b) Thấp hơn 0,41 phần trăm so với K-alpha 1 và 0,21 phần trăm so với K-alpha 2.
+:::
+
+::: solution exr:bhr-moseley-iron
+(a) Định luật cho $\frac{3}{4}hcR_\infty(Z - 1)^2 = \qty{10.20427}{eV} \times 25^2 = \qty{6377.67}{eV}$. Bước sóng là $hc/E = \qty{0.19440}{nm}$. (b) So với $\qty{6404.006}{eV}$, định luật thấp hơn $\qty{26.34}{eV}$, tức 0,41 phần trăm. So với $\qty{6391.026}{eV}$, nó thấp hơn $\qty{13.36}{eV}$, tức 0,21 phần trăm. Hai vạch khác nhau vì mức $n = 2$ bị tách, một hiệu ứng của cấu trúc tinh tế tăng theo $Z$. Sự che chắn bởi đúng một điện tích $e$ chỉ là một phỏng đoán thô, đúng tới vài phần mười phần trăm.
+:::
+
+::: answer exr:bhr-muonic-lead
+(a) $\qty{3.121}{fm}$ và $\qty{-18.92}{MeV}$. (b) Hạt nhân có bán kính $\qty{7.26}{fm}$, nên quỹ đạo nằm bên trong nó. (c) $0{,}598c$. Cả giả thiết hạt nhân điểm lẫn giả thiết quỹ đạo chậm đều sai, và độ lớn của năng lượng thật nhỏ hơn.
+:::
+
+::: solution exr:bhr-muonic-lead
+(a) Với $\mu = m_\mu$, @eq:bhr-ions cho $r_1 = a_0/(206{,}7683 \times 82) = \qty{3.121}{fm}$. Năng lượng là $-82^2 \times 206{,}7683 \times \qty{13.6057}{eV} = \qty{-18.92}{MeV}$. (b) @eq:rth-radius-law cho $R = \qty{1.2248}{fm} \times 208^{1/3} = \qty{7.26}{fm}$. Quỹ đạo chưa bằng một nửa kích thước hạt nhân. (c) Tốc độ là $Z\alpha c = 0{,}598c$, nên hệ số Lorentz là 1,25. Mẫu coi hạt nhân là một điểm và muon chuyển động chậm, và cả hai điều đều không đúng. Bên trong hạt nhân, muon chỉ cảm nhận điện tích nằm trong bán kính của nó, nên lực yếu hơn lực Coulomb của một điện tích điểm. Do đó độ lớn của năng lượng liên kết thật nhỏ hơn $\qty{18.92}{MeV}$. Riêng thuyết tương đối sẽ làm nó lớn hơn một chút, nhưng kích thước hạt nhân quan trọng hơn nhiều.
+:::
+
+::: answer exr:bhr-lithium-ring
+(a) $2{,}75e$ và $\qty{-205.79}{eV}$. (b) $\qty{83.33}{eV}$. (c) Năng lượng toàn phần đo được là $\qty{-198.09}{eV}$, nên vòng bị liên kết quá mạnh 3,9 phần trăm. Năng lượng ion hoá của nó cao quá 10,2 phần trăm. Cả hai sai số đều nhỏ hơn so với heli.
+:::
+
+::: solution exr:bhr-lithium-ring
+(a) Như với heli, electron kia triệt tiêu một phần tư điện tích $e$. Mỗi electron cảm nhận $(3 - \frac{1}{4})e = 2{,}75e$. Vòng có năng lượng $-2 \times 2{,}75^2 \times \qty{13.6057}{eV} = \qty{-205.79}{eV}$. (b) Khi một electron rời đi, Li²⁺ còn lại ở trạng thái cơ bản tại $-9 \times \qty{13.6057}{eV} = \qty{-122.45}{eV}$. Vậy vòng cần $\qty{83.33}{eV}$. (c) Hai năng lượng NIST cộng lại được $\qty{198.09}{eV}$, và vòng bị liên kết quá mạnh 3,9 phần trăm, so với 5,5 phần trăm ở heli. Năng lượng ion hoá $\qty{83.33}{eV}$ cao hơn 10,2 phần trăm so với $\qty{75.64}{eV}$, so với 18 phần trăm ở heli. Lực đẩy giữa hai electron chiếm phần nhỏ hơn trong lực hút của một hạt nhân lớn hơn. Vì thế sai số của phỏng đoán về nó ít quan trọng hơn.
 :::
