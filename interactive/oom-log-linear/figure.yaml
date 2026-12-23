@@ -1,0 +1,46 @@
+# F1, chapter 2, fig:oom-planets. The mass against the radius of the Sun, the planets, Pluto and six large moons
+# (data/F1/nasa-planets), as figs/F1/f1-02-planets.py, with the lines of one density, M = 4/3 pi rho R^3
+# (eq:oom-mass-radius), for 1000 and 5000 kg/m^3. The reader switches each axis between linear (0) and log (1). On
+# linear axes the Sun sets the scale and the other bodies crowd near zero; on log axes the lines of one density are
+# straight. At the start values, both axes log, the graph is the still picture.
+inputs:
+  - key: lx
+    label:
+      en: "Radius axis: linear (0) or log (1)"
+      vi: "Trục bán kính: tuyến tính (0) hay logarit (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: ly
+    label:
+      en: "Mass axis: linear (0) or log (1)"
+      vi: "Trục khối lượng: tuyến tính (0) hay logarit (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: crowd
+    label:
+      en: "bodies within 2 % of the zero of a linear axis"
+      vi: "số thiên thể nằm trong khoảng 2 % quanh số 0 của một trục tuyến tính"
+    unit: ""
+    digits: 0
+say:
+  log:
+    en: "Both axes are log: each factor of ten has the same length, and the bodies of one density lie on a straight line of slope 3."
+    vi: "Cả hai trục đều là logarit: mỗi thừa số mười có cùng độ dài, và các thiên thể cùng khối lượng riêng nằm trên một đường thẳng hệ số góc 3."
+  crowd:
+    en: "{crowd} of the 16 bodies sit near the zero of a linear axis, because the Sun sets its scale."
+    vi: "{crowd} trong 16 thiên thể nằm sát số 0 của một trục tuyến tính, vì Mặt Trời quyết định thang của trục đó."
+checks:
+  # The start values, both axes log: the still picture, no body crowds a zero
+  - in: {}
+    out: {crowd: 0, say: log}
+  # Both axes linear: all the bodies except the Sun sit in one corner (the text after eq:oom-mass-radius)
+  - in: {lx: 0, ly: 0}
+    out: {crowd: 15, say: crowd}
+  # A linear radius axis alone: the 11 bodies smaller than 2 % of 8 x 10^8 m (all but the Sun and the four giants)
+  - in: {lx: 0, ly: 1}
+    out: {crowd: 11, say: crowd}

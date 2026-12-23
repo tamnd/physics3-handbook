@@ -1,0 +1,59 @@
+# F1, chapter 1, fig:fer-bounds-axes. The bounds a and b of a guess with their arithmetic and geometric means, on a
+# linear axis and on a log axis, as figs/F1/f1-01-bounds-axes.py. The reader sets lg a and lg b. The geometric mean
+# sqrt(a b) (eq:fer-geomean) is the same factor from each bound and the middle of the log axis; the arithmetic mean
+# is near the upper bound when the bounds are far apart. At the start values, a = 10 and b = 1000, the graph is the
+# still picture.
+inputs:
+  - key: la
+    label:
+      en: "Lower bound, lg <var>a</var>"
+      vi: "Cận dưới, lg <var>a</var>"
+    min: -1
+    max: 4
+    step: 0.1
+    start: 1
+  - key: lb
+    label:
+      en: "Upper bound, lg <var>b</var>"
+      vi: "Cận trên, lg <var>b</var>"
+    min: -1
+    max: 4
+    step: 0.1
+    start: 3
+readout:
+  - key: am
+    label:
+      en: "arithmetic mean, (<var>a</var> + <var>b</var>)/2"
+      vi: "trung bình cộng, (<var>a</var> + <var>b</var>)/2"
+    unit: ""
+    digits: 2
+  - key: gm
+    label:
+      en: "geometric mean, √(<var>a</var><var>b</var>)"
+      vi: "trung bình nhân, √(<var>a</var><var>b</var>)"
+    unit: ""
+    digits: 2
+  - key: fg
+    label:
+      en: "factor from each bound to the geometric mean"
+      vi: "hệ số từ mỗi cận đến trung bình nhân"
+    unit: ""
+    digits: 2
+say:
+  means:
+    en: "The arithmetic mean is {fa} times the lower bound, and the upper bound is only {fb} times the arithmetic mean."
+    vi: "Trung bình cộng gấp {fa} lần cận dưới, còn cận trên chỉ gấp {fb} lần trung bình cộng."
+  equal:
+    en: "The two bounds are equal, so both means have their value."
+    vi: "Hai cận bằng nhau, nên cả hai trung bình đều bằng giá trị đó."
+checks:
+  # The start values, the bounds of the figure: the arithmetic mean 505 and the geometric mean 100, a factor of 10
+  # from each bound
+  - in: {}
+    out: {am: 505, gm: 100, fg: 10, say: means}
+  # sec Without a calculator: the geometric mean of 10 and 10^4 is the square root of 10^5, about 316
+  - in: {la: 1, lb: 4}
+    out: {am: 5005, gm: 316.22776601683796, say: means}
+  # Equal bounds: the two means are the bound itself (sqrt(ab) <= (a + b)/2, with equality only when a = b)
+  - in: {la: 2, lb: 2}
+    out: {am: 100, gm: 100, fg: 1, say: equal}
