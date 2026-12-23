@@ -158,7 +158,7 @@ func Cycle(c, h Sat) (qc, w, k float64) {
     return qc, w, qc / w
 }
 
-// Throttle returns the entropy that the throttle makes for each kilogram,
+// Throttle returns the entropy that the throttle makes in each kg of fluid,
 // in kJ/(kg K), and the cooling that it costs, T_c times that, in kJ/kg.
 func Throttle(c, h Sat) (ds, lost float64) {
     x4 := (h.Hl - c.Hl) / (c.Hv - c.Hl)
@@ -215,6 +215,6 @@ For each evaporator temperature it takes $s_1 = s_\mathrm{v}$ and $h_1 = h_\math
 (a) \qty{126}{kW.h}. (b) 3.06 and \qty{41.1}{kW.h}. (c) 2.60 and \qty{48.5}{kW.h}. (d) \qty{7.4}{kW.h}, about \qty{15}{\%}.
 :::
 
-::: solution exr:frg-winter-model
-(a) $250 \times 21 \times 24 = \qty{126000}{W.h}$, or \qty{126}{kW.h}. (b) The hot side is at \qty{40}{°C}, \qty{313.15}{K}, and the cold side at \qty{-6}{°C}, \qty{267.15}{K}. The limit is $313.15/46 = 6.81$, so $K_\mathrm{hp} = 0.45 \times 6.81 = 3.06$. The day needs $126/3.06 = \qty{41.1}{kW.h}$. (c) The hot side is at \qty{323.15}{K}, the limit $323.15/56 = 5.77$ and $K_\mathrm{hp} = 2.60$. The day needs $126/2.60 = \qty{48.5}{kW.h}$. (d) $48.5 - 41.1 = \qty{7.4}{kW.h}$, which is \qty{15}{\%} of the larger use.
+::: hint exr:frg-winter-model
+The house needs its loss for each kelvin times the difference of temperature, for 24 hours. For each flow, find the hot and the cold side in kelvins and the Carnot limit $T_\mathrm{h}/(T_\mathrm{h} - T_\mathrm{c})$. The machine reaches 0.45 of that limit.
 :::

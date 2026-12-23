@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/solutions.md
-source_hash: "95272660"
+source_hash: "2e5b5988"
 translator: agent
 reviewed_by: ""
 ---
@@ -162,7 +162,7 @@ func Cycle(c, h Sat) (qc, w, k float64) {
     return qc, w, qc / w
 }
 
-// Throttle returns the entropy that the throttle makes for each kilogram,
+// Throttle returns the entropy that the throttle makes in each kg of fluid,
 // in kJ/(kg K), and the cooling that it costs, T_c times that, in kJ/kg.
 func Throttle(c, h Sat) (ds, lost float64) {
     x4 := (h.Hl - c.Hl) / (c.Hv - c.Hl)
@@ -219,6 +219,6 @@ Với mỗi nhiệt độ của dàn bay hơi, nó lấy $s_1 = s_\mathrm{v}$ v�
 (a) \qty{126}{kW.h}. (b) 3,06 và \qty{41.1}{kW.h}. (c) 2,60 và \qty{48.5}{kW.h}. (d) \qty{7.4}{kW.h}, khoảng \qty{15}{\%}.
 :::
 
-::: solution exr:frg-winter-model
-(a) $250 \times 21 \times 24 = \qty{126000}{W.h}$, tức \qty{126}{kW.h}. (b) Phía nóng ở \qty{40}{°C}, tức \qty{313.15}{K}, và phía lạnh ở \qty{-6}{°C}, tức \qty{267.15}{K}. Giới hạn là $313{,}15/46 = 6{,}81$, nên $K_\mathrm{hp} = 0{,}45 \times 6{,}81 = 3{,}06$. Ngày ấy cần $126/3{,}06 = \qty{41.1}{kW.h}$. (c) Phía nóng ở \qty{323.15}{K}, giới hạn là $323{,}15/56 = 5{,}77$ và $K_\mathrm{hp} = 2{,}60$. Ngày ấy cần $126/2{,}60 = \qty{48.5}{kW.h}$. (d) $48{,}5 - 41{,}1 = \qty{7.4}{kW.h}$, bằng \qty{15}{\%} mức dùng lớn hơn.
+::: hint exr:frg-winter-model
+Ngôi nhà cần lượng nhiệt mất trên mỗi kelvin nhân với hiệu nhiệt độ, trong 24 giờ. Với mỗi dòng nước, tìm phía nóng và phía lạnh theo kelvin, rồi giới hạn Carnot $T_\mathrm{h}/(T_\mathrm{h} - T_\mathrm{c})$. Cỗ máy đạt 0,45 giới hạn ấy.
 :::

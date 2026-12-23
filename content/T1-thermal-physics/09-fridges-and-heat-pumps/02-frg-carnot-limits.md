@@ -26,7 +26,7 @@ The Carnot limits of @eq:sdl-fridge-limit and @eq:frg-hp-limit against the lift 
 
 A real heat pump faces a larger lift than the house and the air. Heat flows only from warmer to colder, so the fluid must be colder than the outside air to take heat from it. It must also be warmer than the water that it heats. In a typical air source heat pump the cold coils run about \qty{6}{K} below the air. The hot side runs about \qty{5}{K} above the water that flows out to the floors or the radiators of the house. @fig:frg-lifts shows the ladder of temperatures on a day at \qty{-5}{°C}.
 
-::: figure fig:frg-lifts {fig=t1-09-lifts width=0.8}
+::: figure fig:frg-lifts {fig=t1-09-lifts width=1}
 The temperatures of a heat pump on a day at \qty{-5}{°C}, with the house at \qty{21}{°C}. The cold coils run at \qty{-11}{°C}. (a) With underfloor heating, the water flows out at \qty{35}{°C} and the hot side runs at \qty{40}{°C}, a lift of \qty{51}{K}. (b) With small radiators, the water must flow out at \qty{55}{°C}, and the hot side runs at \qty{60}{°C}, a lift of \qty{71}{K}.
 :::
 

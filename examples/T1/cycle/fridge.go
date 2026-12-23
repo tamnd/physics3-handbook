@@ -46,7 +46,7 @@ func Cycle(c, h Sat) (qc, w, k float64) {
 	return qc, w, qc / w
 }
 
-// Throttle returns the entropy that the throttle makes for each kilogram,
+// Throttle returns the entropy that the throttle makes in each kg of fluid,
 // in kJ/(kg K), and the cooling that it costs, T_c times that, in kJ/kg.
 func Throttle(c, h Sat) (ds, lost float64) {
 	x4 := (h.Hl - c.Hl) / (c.Hv - c.Hl)

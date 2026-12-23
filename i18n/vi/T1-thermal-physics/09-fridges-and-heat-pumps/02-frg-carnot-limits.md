@@ -1,7 +1,7 @@
 ---
 title: Các giới hạn Carnot
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/02-frg-carnot-limits.md
-source_hash: "25723257"
+source_hash: "dc9eeb56"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các giới hạn Carnot của @eq:sdl-fridge-limit và @eq:frg-hp-limit theo đ
 
 Bơm nhiệt thật phải chịu độ nâng lớn hơn độ chênh giữa ngôi nhà và không khí. Nhiệt chỉ truyền từ chỗ ấm hơn sang chỗ lạnh hơn, nên chất lỏng phải lạnh hơn không khí ngoài trời mới lấy được nhiệt từ nó. Nó cũng phải ấm hơn dòng nước mà nó đun. Ở bơm nhiệt nguồn không khí thông thường, dàn lạnh chạy thấp hơn không khí khoảng \qty{6}{K}. Phía nóng chạy cao hơn khoảng \qty{5}{K} so với dòng nước chảy tới sàn hoặc bộ tản nhiệt của ngôi nhà. @fig:frg-lifts cho thấy bậc thang nhiệt độ vào một ngày \qty{-5}{°C}.
 
-::: figure fig:frg-lifts {fig=t1-09-lifts width=0.8}
+::: figure fig:frg-lifts {fig=t1-09-lifts width=1}
 Các nhiệt độ của một bơm nhiệt vào một ngày \qty{-5}{°C}, ngôi nhà ở \qty{21}{°C}. Dàn lạnh chạy ở \qty{-11}{°C}. (a) Với sưởi dưới sàn, nước chảy ra ở \qty{35}{°C} và phía nóng chạy ở \qty{40}{°C}, độ nâng \qty{51}{K}. (b) Với các bộ tản nhiệt nhỏ, nước phải chảy ra ở \qty{55}{°C}, phía nóng chạy ở \qty{60}{°C}, độ nâng \qty{71}{K}.
 :::
 
