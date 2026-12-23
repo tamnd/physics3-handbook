@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-11-parachute.py in Vietnamese.
+'parachute closed': 'dù chưa mở'
+'parachute open': 'dù đã mở'
+'the parachute opens': 'dù mở'
+'A graph of the speed in metres per second, from 0 to 60, against the time in seconds, from 0 to 45. The curve rises from zero, bends over, and runs along a dashed line marked parachute closed, near 56. At 30 seconds, marked the parachute opens, it falls steeply, and within a few seconds it runs along a second dashed line, marked parachute open, near 5.': 'Đồ thị của tốc độ, tính bằng mét trên giây, từ 0 đến 60, theo thời gian, tính bằng giây, từ 0 đến 45. Đường cong đi lên từ số không, uốn cong dần, rồi chạy dọc theo một đường nét đứt ghi dù chưa mở, gần 56. Ở giây thứ 30, chỗ ghi dù mở, nó tụt xuống rất dốc, và chỉ sau vài giây nó chạy dọc theo đường nét đứt thứ hai, ghi dù đã mở, gần 5.'

@@ -40,7 +40,7 @@ A falling raindrop is not shaped like a teardrop. A small drop is a round ball o
 The shapes of falling raindrops of three sizes, drawn to one scale. Look at how the base of the drop flattens as the drop gets larger.
 :::
 
-The drag factor of a small ball grows with its cross-section. For a ball in air, $b$ is about \qty{0.30}{kg/m^3} times the area of the cross-section, a value that Volume M1 explains in its Chapter 4. So the drop twice as wide has four times the drag factor and eight times the weight. Its terminal speed is $\sqrt{8/4} = \sqrt{2}$ times larger. In this model, larger drops fall faster.
+The drag factor of a small ball grows with its cross-section. For a ball in air, $b$ is about \qty{0.30}{kg/m^3} times the area of the cross-section. Volume M1 explains this value in its Chapter 4. So the drop twice as wide has four times the drag factor and eight times the weight. Its terminal speed is $\sqrt{8/4} = \sqrt{2}$ times larger. In this model, larger drops fall faster.
 
 ::: example ex:drg-raindrop (The terminal speed of a raindrop)
 A raindrop is a ball of water of radius $r = \qty{1.0}{mm}$. Water has a mass of \qty{1000}{kg} for each cubic metre. Find the terminal speed of the drop in the model of a ball.
@@ -96,7 +96,7 @@ The net force up does not make her move up. Her velocity still points down, and 
 ::: check chk:drg-raindrops
 1. A ball has nine times the mass of another ball of the same size and shape. Compare their terminal speeds.
 2. Why do large raindrops fall more slowly than the model of a ball says?
-3. A skydiver falls at her terminal speed and opens her parachute. Just after it opens, which way does the net force on her point, and which way does she move?
+3. A skydiver falls at her terminal speed and opens her parachute. A moment after it opens, which way does the net force on her point, and which way does she move?
 4. A skydiver of \qty{60}{kg} has $b = \qty{25}{kg/m}$ with her parachute open. Find her terminal speed.
 5. A grain of dust falls slowly through air. Its speed doubles. By what factor does the drag on it grow?
 :::
