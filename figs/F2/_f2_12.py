@@ -1,0 +1,144 @@
+"""F2, Chapter 12: the numbers of the chapter on systematic errors and the history of constants, shared by its figures.
+
+Every number that the text prints is computed here from unrounded inputs and checked at the end by an assert. The
+readings of the tape, of the coin in water and of the lab are simulated, as the text and the captions say. Their
+normal draws are those of _f2_11.normals(seed, n): MT19937 with the Box-Muller rule, which the moving figure of the
+chapter draws in the same way. The values of the history come from the data sets named beside them.
+"""
+
+import math
+
+import numpy as np
+
+import _f2_07 as _c7
+from _f2_11 import normals
+
+DEG = math.pi / 180
+
+
+# ---- a steel tape in the sun (sec:sys-what, ex:sys-tape) ----
+TP_X = 28.4500           # m, the mean of the ten readings in the sun
+TP_S = 1.5e-3            # m, their standard deviation
+TP_N = 10
+TP_A, TP_UA = 11.5e-6, 1.0e-6        # per K, the expansion of steel and its u
+TP_T, TP_UT, TP_T0 = 35.0, 1.0, 20.0  # degrees C: the tape, its u, the calibration
+TP_DT = TP_T - TP_T0
+TP_C = TP_X * TP_A * TP_DT                       # m, the correction
+TP_UC_T = TP_X * TP_A * TP_UT
+TP_UC_A = TP_X * TP_UA * TP_DT
+TP_UC = math.hypot(TP_UC_T, TP_UC_A)
+TP_L = TP_X + TP_C
+TP_UM = TP_S / math.sqrt(TP_N)
+TP_U = math.hypot(TP_UM, TP_UC)
+
+# the dots of fig:sys-dots, in mm from the true length: (a) ten readings at 20 C, (b) the ten readings of the example,
+# whose draws are shifted and scaled to the mean and the s of the example (simulated)
+DOT_SEED_A, DOT_SEED_B = 1240, 1202
+DOTS_A = 1.5 * normals(DOT_SEED_A, TP_N)
+_zb = normals(DOT_SEED_B, TP_N)
+DOTS_B = -TP_C * 1e3 + 1.5 * (_zb - _zb.mean()) / _zb.std(ddof=1)
+DOTS_A_MEAN, DOTS_A_S = float(DOTS_A.mean()), float(DOTS_A.std(ddof=1))
+DOTS_B_MEAN, DOTS_B_S = float(DOTS_B.mean()), float(DOTS_B.std(ddof=1))
+
+# the running mean of fig:sys-offset: up to 1000 readings with sigma = 1.5 mm and b = -TP_C (simulated)
+OFF_SEED, OFF_N, OFF_SIGMA = 1203, 1000, 1.5
+OFF_B = -TP_C * 1e3
+OFF_X = OFF_B + OFF_SIGMA * normals(OFF_SEED, OFF_N)
+OFF_RUN = np.cumsum(OFF_X) / np.arange(1, OFF_N + 1)
+
+
+def band_reaches_zero(sigma=OFF_SIGMA, b=OFF_B, n_max=OFF_N):
+    """Whether the band b +- 2 sigma/sqrt(n) reaches zero for any n from 1 to n_max."""
+    n = np.arange(1, n_max + 1)
+    return bool((np.abs(b) <= 2 * sigma / np.sqrt(n)).any())
+
+
+# ---- the amplitude of a pendulum (sec:sys-finding, fig:sys-amplitude) ----
+def agm(a, b):
+    for _ in range(60):
+        a, b = (a + b) / 2, math.sqrt(a * b)
+    return a
+
+
+def period_ratio(deg):
+    """T/T0 for the amplitude deg, exactly: pi/(2K(sin(theta0/2))) inverted, by the arithmetic-geometric mean."""
+    return 1 / agm(1.0, math.cos(deg * DEG / 2))
+
+
+def amp_series(deg, terms=1):
+    t = deg * DEG
+    return 1 + t ** 2 / 16 + (11 * t ** 4 / 3072 if terms > 1 else 0)
+
+
+def g_err(deg, corrected=False):
+    """The relative error of g = 4 pi^2 L/T^2 from the period at the amplitude deg, in percent, without the
+    correction or with the factor (1 + theta0^2/16)^2."""
+    f = amp_series(deg) ** 2 if corrected else 1.0
+    return 100 * (f / period_ratio(deg) ** 2 - 1)
+
+
+def amp_ucorr(deg, udeg=1.0):
+    """u of the factor (1 + theta0^2/16)^2 for u(theta0) = udeg degrees: its derivative times u."""
+    t = deg * DEG
+    return 2 * amp_series(deg) * t / 8 * udeg * DEG
+
+
+# ---- the coin of Chapter 7 by a second method (ex:sys-coin) ----
+CN_M = _c7.LAB_M                 # g, the stack of ten coins
+CN_MW = 5.6                      # g, the water pushed aside (simulated reading)
+CN_RW = 0.9982                   # g/cm^3, water at 20 C
+CN_UDISP = 0.05 / math.sqrt(3)   # g, the display of the scale as a rectangle
+CN_RHO = CN_M * CN_RW / CN_MW
+CN_UR = math.hypot(CN_UDISP / CN_M, CN_UDISP / CN_MW)
+CN_U = CN_RHO * CN_UR
+CN_VCYL = math.pi * (_c7.LAB_DM / 10) ** 2 / 4 * (_c7.LAB_HM / 10)     # cm^3
+CN_V = CN_MW / CN_RW
+CN_AIR = CN_VCYL - CN_V
+CN_CYL_RHO, CN_CYL_U = _c7.LAB_RHO, _c7.LAB_U_RHO
+CN_ALLOY = _c7.RHO_ALLOY
+
+
+# ---- drawing ----
+def numline(c, f, ticks, name, y=0.0, fmt=None):
+    """A horizontal number line of the frame f at the data height y, with ticks, their numbers and the name of the
+    quantity at the right end."""
+    from phb.figlib import style
+    x0, x1 = f.xr
+    c.path([f(x0, y), f(x1, y) + (0.1, 0)], color="ink", width=style.AXIS, arrow="->")
+    for t in ticks:
+        c.tick(f(t, y), (0, 1))
+        c.label(f(t, y), fmt(t) if fmt else f"{t:g}", pos="below", size="footnotesize", gap=2.6, tick=True)
+    c.label(f(x1, y) + (0.1, 0), name, pos="right", gap=3)
+
+
+def hbar(c, f, lo, hi, y, color="ink", mark=0.05):
+    """A horizontal bar from lo to hi at the data height y, with end marks."""
+    from phb.figlib import style
+    p, q = f(lo, y), f(hi, y)
+    c.segment(p, q, color=color, width=style.VECTOR)
+    for x in (p[0], q[0]):
+        c.segment((x, p[1] - mark), (x, p[1] + mark), color=color, width=style.VECTOR)
+
+
+def _is(x, printed, nd):
+    assert f"{x:.{nd}f}" == printed, (x, printed)
+
+
+_is(TP_C * 1e3, "4.908", 3); _is(TP_L, "28.4549", 4)
+_is(TP_UC_T * 1e3, "0.327", 3); _is(TP_UC_A * 1e3, "0.427", 3); _is(TP_UC * 1e3, "0.538", 3)
+_is(TP_UM * 1e3, "0.474", 3); _is(TP_U * 1e3, "0.717", 3)
+_is(DOTS_A_MEAN, "0.13", 2); _is(DOTS_A_S, "1.5", 1)
+_is(DOTS_B_MEAN, "-4.908", 3); _is(DOTS_B_S, "1.500", 3)
+_is(OFF_B, "-4.908", 3); assert not band_reaches_zero()
+_is(period_ratio(10), "1.0019072", 7); _is(period_ratio(30), "1.0174088", 7)
+_is(g_err(10), "-0.38", 2); _is(g_err(30), "-3.39", 2); _is(g_err(30, True), "-0.054", 3)
+assert abs(g_err(10, True)) < 0.001
+_is(CN_RHO, "8.9125", 4); _is(100 * CN_UR, "0.519", 3); _is(CN_U, "0.046", 3)
+_is(CN_VCYL, "6.891", 3); _is(CN_V, "5.610", 3); _is(CN_AIR, "1.281", 3); _is(100 * CN_AIR / CN_VCYL, "18.6", 1)
+_is(CN_VCYL / CN_V, "1.23", 2); _is(CN_CYL_RHO, "7.2555", 4); _is(CN_CYL_U, "0.025", 3)
+
+if __name__ == "__main__":
+    print("dots a", DOTS_A_MEAN, DOTS_A_S, "b", DOTS_B_MEAN, DOTS_B_S)
+    print("offset band reaches zero", band_reaches_zero(), "run at 10, 100, 1000", OFF_RUN[9], OFF_RUN[99], OFF_RUN[-1])
+    print("amp ucorr 10, 30", amp_ucorr(10), amp_ucorr(30))
+    print("coin", CN_RHO, CN_U, 2 * CN_U, CN_CYL_RHO, 2 * CN_CYL_U)
