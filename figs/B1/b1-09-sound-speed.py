@@ -27,4 +27,4 @@ def sound_speed(c):
         c.point((t, DRY[t]), color="ink", r=1.8)
     c.text((13.0, WET[12] + 0.6), "humid air", pos="above left", halo=True)
     c.text((22.0, DRY[22] - 0.6), "dry air", pos="below right", halo=True)
-    c.text((4.0, model(4.0) + 0.6), "model", pos="above left", halo=True)
+    c.text((9.0, model(9.0) - 0.9), "model", pos="below right", halo=True)
