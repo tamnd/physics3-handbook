@@ -1,12 +1,12 @@
 ---
 title: Trở về thời gian
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/03-lpl-partial-fractions.md
-source_hash: "b4f92a0a"
+source_hash: "db622288"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần đại số của @sec:lpl-derivatives kết thúc bằng phân thức theo $s$, nhưng ta muốn điện áp theo thời gian. Đáp số hiếm khi đúng là một dòng của bảng. Nó là tỉ số của hai đa thức, $F(s) = P(s)/Q(s)$, với $Q$ có bậc cao hơn $P$. Làm sao đưa nó trở về? Ta tách nó thành các phân thức đơn giản, mỗi phân thức là một dòng của bảng, rồi đọc ngược từng cái.
+Phần đại số của @sec:lpl-derivatives kết thúc bằng phân thức theo $s$, nhưng ta muốn điện áp theo thời gian. Đáp số hiếm khi đúng là một dòng của bảng, mà là tỉ số của hai đa thức, $F(s) = P(s)/Q(s)$, với $Q$ có bậc cao hơn $P$. Làm sao đưa nó trở về? Ta tách nó thành các phân thức đơn giản, mỗi phân thức là một dòng của bảng, rồi đọc ngược từng cái.
 
 ## Cực đơn
 
@@ -38,7 +38,7 @@ Các mode của cực tại $s = -1$ bậc một, hai và ba: $e^{-t}$ (nét li�
 
 ## Cực phức
 
-Phương trình của mạch điện có hệ số thực. Vì thế các nghiệm phức của $Q$ đi thành cặp $p$ và $\bar{p}$, và hệ số của chúng cũng liên hợp, $A$ và $\bar{A}$. Hai hàm mũ cộng lại thành dao động thực:
+Vì phương trình của mạch điện có hệ số thực, các nghiệm phức của $Q$ đi thành cặp $p$ và $\bar{p}$, và hệ số của chúng cũng liên hợp, $A$ và $\bar{A}$. Hai hàm mũ cộng lại thành dao động thực:
 $$ A\,e^{pt} + \bar{A}\,e^{\bar{p}t} = 2|A|\,e^{\sigma t}\cos(\omega t + \arg A) , \qquad p = \sigma + i\omega . $$ {#eq:lpl-pair}
 Có cách thứ hai, thường ngắn hơn. Đưa về bình phương đủ, $(s - \sigma)^2 + \omega^2$, rồi đọc các dòng tắt dần của bảng. Ví dụ sau làm cả hai cách.
 

@@ -8,7 +8,7 @@ Why a new transform, when Chapter 3 already turns a signal into its spectrum? Th
 
 For a function $f(t)$, the Laplace transform is
 $$ F(s) = \mathcal{L}\{f\}(s) = \int_{0^-}^{\infty} f(t)\,e^{-st}\,\mathrm{d}t , $$ {#eq:lpl-definition}
-where $s = \sigma + i\omega$ is a complex number. The values of $f$ before $t = 0$ never enter. So the transform treats every signal as switched on at $t = 0$, which is what a circuit with a switch does. The lower limit $0^-$ means the instant before zero, so that a delta at $t = 0$ counts in full. A capital letter marks a transform: $v(t)$ goes to $V(s)$, and $x(t)$ goes to $X(s)$.
+where $s = \sigma + i\omega$ is a complex number. The values of $f$ before $t = 0$ never enter, so the transform treats every signal as switched on at $t = 0$, as a circuit with a switch is. The lower limit $0^-$ means the instant before zero, so that a delta at $t = 0$ counts in full. A capital letter marks a transform: $v(t)$ goes to $V(s)$, and $x(t)$ goes to $X(s)$.
 
 For a real $s > 0$ the transform is an area. Multiply the signal by the weight $e^{-st}$, which starts at $1$ and dies away, and take the area under the product. @fig:lpl-weight does this for $f = \sin t$ at $s = 0.5$. The weighted sine has a large first hump and smaller and smaller dips, and the area under it is $0.8$. A larger $s$ kills the signal sooner, so $F(s)$ falls as $s$ grows.
 
@@ -16,7 +16,7 @@ For a real $s > 0$ the transform is an area. Multiply the signal by the weight $
 The transform as an area. (a) The signal $f = \sin t$ (dashed), the weight $e^{-st}$ for $s = 0.5$ (dotted) and their product (accent). The shaded area under the product is $F(0.5) = 0.8$. (b) The transform $F(s) = 1/(1 + s^2)$ of $\sin t$ for $s$ from $0$ to $4$, with the dot at $s = 0.5$ and the height $0.8$.
 :::
 
-Units follow from the integral. The product $st$ is a pure number, so $s$ is measured in $\unit{s^{-1}}$, like a rate. The integral adds a factor of time, so a voltage in volts has a transform in $\unit{V.s}$.
+What units does $F$ carry? The product $st$ is a pure number, so $s$ is measured in $\unit{s^{-1}}$, like a rate. The integral adds a factor of time, so a voltage in volts has a transform in $\unit{V.s}$.
 
 ## The first transforms
 
@@ -32,7 +32,7 @@ Since $\cos\omega t$ is the average of $e^{i\omega t}$ and $e^{-i\omega t}$, its
 $$ \mathcal{L}\{\cos\omega t\} = \frac{s}{s^2 + \omega^2} , \qquad \mathcal{L}\{\sin\omega t\} = \frac{\omega}{s^2 + \omega^2} . $$ {#eq:lpl-trig}
 An oscillation at $\omega$ gives a pair of poles at $s = \pm i\omega$, on the imaginary axis.
 
-Two rules make the rest of the table. The first is a shift in $s$. A factor $e^{-at}$ under the integral joins the weight and turns $s$ into $s + a$:
+Two rules make the rest of the table. The first, a shift in $s$, comes from a factor $e^{-at}$ under the integral, which joins the weight and turns $s$ into $s + a$:
 $$ \mathcal{L}\{e^{-at}f(t)\} = F(s + a) . $$ {#eq:lpl-s-shift}
 So a damped cosine $e^{-at}\cos\omega t$ goes to $(s + a)/\bigl((s + a)^2 + \omega^2\bigr)$. Its poles sit at $-a \pm i\omega$, moved to the left by the rate of decay.
 

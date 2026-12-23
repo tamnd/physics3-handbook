@@ -2,7 +2,7 @@
 title: Back to time
 ---
 
-The algebra of @sec:lpl-derivatives ends with a fraction in $s$, but we want a voltage in time. The answer is rarely a row of the table as it stands. It is a ratio of two polynomials, $F(s) = P(s)/Q(s)$, with $Q$ of higher degree than $P$. How do we bring it back? We split it into simple fractions, each of which is a row of the table, and read them back one by one.
+The algebra of @sec:lpl-derivatives ends with a fraction in $s$, but we want a voltage in time. The answer is rarely a row of the table as it stands, but a ratio of two polynomials, $F(s) = P(s)/Q(s)$, with $Q$ of higher degree than $P$. How do we bring it back? We split it into simple fractions, each of which is a row of the table, and read them back one by one.
 
 ## Simple poles
 
@@ -34,7 +34,7 @@ The modes of a pole at $s = -1$ of order one, two and three: $e^{-t}$ (solid), $
 
 ## Complex poles
 
-The equations of a circuit have real coefficients. So the complex roots of $Q$ come in pairs $p$ and $\bar{p}$, and their coefficients are conjugate too, $A$ and $\bar{A}$. Their two exponentials add to a real ring:
+Since the equations of a circuit have real coefficients, the complex roots of $Q$ come in pairs $p$ and $\bar{p}$, and their coefficients are conjugate too, $A$ and $\bar{A}$. Their two exponentials add to a real ring:
 $$ A\,e^{pt} + \bar{A}\,e^{\bar{p}t} = 2|A|\,e^{\sigma t}\cos(\omega t + \arg A) , \qquad p = \sigma + i\omega . $$ {#eq:lpl-pair}
 There is a second way, often shorter. Complete the square, $(s - \sigma)^2 + \omega^2$, and read the damped rows of the table. The next example does both.
 

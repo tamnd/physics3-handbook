@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/01-lpl-transform.md
-source_hash: "ac0566e9"
+source_hash: "5b5de109"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Vì sao cần phép biến đổi mới, khi Chương 3 đã biến tín hiệu 
 
 Với hàm $f(t)$, biến đổi Laplace là
 $$ F(s) = \mathcal{L}\{f\}(s) = \int_{0^-}^{\infty} f(t)\,e^{-st}\,\mathrm{d}t , $$ {#eq:lpl-definition}
-trong đó $s = \sigma + i\omega$ là số phức. Các giá trị của $f$ trước $t = 0$ không bao giờ tham gia. Vậy phép biến đổi coi mọi tín hiệu như được bật tại $t = 0$, đúng như mạch điện có khóa. Cận dưới $0^-$ là thời điểm ngay trước số không, để hàm delta tại $t = 0$ được tính trọn vẹn. Chữ in hoa đánh dấu biến đổi: $v(t)$ thành $V(s)$, còn $x(t)$ thành $X(s)$.
+trong đó $s = \sigma + i\omega$ là số phức. Các giá trị của $f$ trước $t = 0$ không bao giờ tham gia, nên phép biến đổi coi mọi tín hiệu như được bật tại $t = 0$, đúng như mạch điện có khóa. Cận dưới $0^-$ là thời điểm ngay trước số không, để hàm delta tại $t = 0$ được tính trọn vẹn. Chữ in hoa đánh dấu biến đổi: $v(t)$ thành $V(s)$, còn $x(t)$ thành $X(s)$.
 
 Với $s > 0$ thực, phép biến đổi là diện tích. Nhân tín hiệu với trọng số $e^{-st}$, bắt đầu từ $1$ rồi tắt dần, và lấy diện tích dưới tích. @fig:lpl-weight làm điều này cho $f = \sin t$ tại $s = 0{,}5$. Hàm sin có trọng số có bướu đầu lớn và các hõm ngày càng nhỏ, còn diện tích dưới nó là $0{,}8$. Khi $s$ lớn hơn, tín hiệu bị dập sớm hơn, nên $F(s)$ giảm khi $s$ tăng.
 
@@ -20,7 +20,7 @@ Với $s > 0$ thực, phép biến đổi là diện tích. Nhân tín hiệu v�
 Phép biến đổi như diện tích. (a) Tín hiệu $f = \sin t$ (nét đứt), trọng số $e^{-st}$ với $s = 0{,}5$ (nét chấm) và tích của chúng (màu nhấn). Diện tích tô dưới tích là $F(0{,}5) = 0{,}8$. (b) Biến đổi $F(s) = 1/(1 + s^2)$ của $\sin t$ với $s$ từ $0$ đến $4$, có dấu chấm tại $s = 0{,}5$ và độ cao $0{,}8$.
 :::
 
-Đơn vị suy ra từ tích phân. Tích $st$ là số thuần túy, nên $s$ đo bằng $\unit{s^{-1}}$, giống như một tốc độ. Tích phân thêm thừa số thời gian, nên điện áp tính bằng vôn có biến đổi tính bằng $\unit{V.s}$.
+$F$ mang đơn vị gì? Tích $st$ là số thuần túy, nên $s$ đo bằng $\unit{s^{-1}}$, giống như một tốc độ. Tích phân thêm thừa số thời gian, nên điện áp tính bằng vôn có biến đổi tính bằng $\unit{V.s}$.
 
 ## Những biến đổi đầu tiên
 
@@ -36,7 +36,7 @@ Vì $\cos\omega t$ là trung bình của $e^{i\omega t}$ và $e^{-i\omega t}$, b
 $$ \mathcal{L}\{\cos\omega t\} = \frac{s}{s^2 + \omega^2} , \qquad \mathcal{L}\{\sin\omega t\} = \frac{\omega}{s^2 + \omega^2} . $$ {#eq:lpl-trig}
 Dao động ở $\omega$ cho cặp cực tại $s = \pm i\omega$, nằm trên trục ảo.
 
-Hai quy tắc lập nên phần còn lại của bảng. Quy tắc thứ nhất là phép dịch theo $s$. Thừa số $e^{-at}$ dưới dấu tích phân nhập vào trọng số và biến $s$ thành $s + a$:
+Hai quy tắc lập nên phần còn lại của bảng. Quy tắc thứ nhất, phép dịch theo $s$, đến từ thừa số $e^{-at}$ dưới dấu tích phân, thừa số này nhập vào trọng số và biến $s$ thành $s + a$:
 $$ \mathcal{L}\{e^{-at}f(t)\} = F(s + a) . $$ {#eq:lpl-s-shift}
 Vậy hàm cos tắt dần $e^{-at}\cos\omega t$ thành $(s + a)/\bigl((s + a)^2 + \omega^2\bigr)$. Các cực nằm tại $-a \pm i\omega$, dời sang trái một đoạn bằng tốc độ tắt dần.
 
