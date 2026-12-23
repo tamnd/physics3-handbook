@@ -76,7 +76,7 @@ Estimate: the ball has fallen about \qty{0.8}{m} of its \qty{2}{m}, so $K$ shoul
 
 Units: kilograms times metres squared per second squared give joules.
 
-Check: the sum differs from the \qty{1.128}{J} at release by \qty{0.006}{J}, well inside the uncertainty. Most of the uncertainty comes from the speed, because a speed found from two heights doubles their error and divides it by a short time.
+Check: the sum differs from the \qty{1.128}{J} at release by \qty{0.006}{J}, well inside the uncertainty. Most of the uncertainty comes from the speed, because a speed comes from the difference of two heights, divided by a short time.
 :::
 
 ## What the lab shows

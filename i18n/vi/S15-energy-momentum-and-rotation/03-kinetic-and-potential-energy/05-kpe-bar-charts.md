@@ -24,7 +24,7 @@ Bắt đầu khi chưa có số, vì độ cao các cột chỉ cần đúng khi
 
 Trái Đất thuộc về hệ vì $U_g$ thuộc về vật và Trái Đất cùng nhau (@sec:kpe-gravity). Vậy công của trọng lực không có cột riêng. Công đó đã có trong biểu đồ dưới dạng độ biến thiên của $U_g$, vì $W_g = -\Delta U_g$ (@eq:kpe-work-gravity). Thêm một cột cho nó nữa sẽ tính trọng lực hai lần.
 
-Trong các biểu đồ của mục này, tổng độ cao các cột giữ nguyên từ thời điểm này sang thời điểm khác. Điều đó chỉ xảy ra khi có đủ hai điều kiện. Không có lực cản hay lực ma sát, và không có gì bên ngoài hệ thực hiện công lên hệ. Bàn tay ném, sợi dây kéo hay không khí cản đều phá vỡ điều kiện thứ hai. Chương 4 phát biểu quy tắc này và cho thấy điều gì thay đổi khi các điều kiện không được thỏa mãn.
+Trong các biểu đồ của mục này, tổng độ cao các cột giữ nguyên từ thời điểm này sang thời điểm khác. Điều đó chỉ xảy ra khi có đủ hai điều kiện. Không có lực cản hay lực ma sát, và không có gì bên ngoài hệ thực hiện công lên hệ. Không khí cản phá vỡ điều kiện thứ nhất, còn bàn tay ném hay sợi dây kéo phá vỡ điều kiện thứ hai. Chương 4 phát biểu quy tắc này và cho thấy điều gì thay đổi khi các điều kiện không được thỏa mãn.
 
 ## Quả bóng rơi
 

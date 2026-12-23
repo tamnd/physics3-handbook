@@ -80,7 +80,7 @@ Dữ kiện: $m = \qty{0.0576}{kg}$; $h = \qty{1.406}{m}$ ở \qty{0.35}{s}, \qt
 
 Đơn vị: kilôgam nhân mét bình phương trên giây bình phương cho jun.
 
-Kiểm tra: tổng chênh lệch \qty{0.006}{J} so với \qty{1.128}{J} lúc thả, nằm gọn trong độ bất định. Phần lớn độ bất định đến từ tốc độ. Tốc độ tìm từ hai độ cao gấp đôi sai số của chúng, rồi chia cho một khoảng thời gian ngắn.
+Kiểm tra: tổng chênh lệch \qty{0.006}{J} so với \qty{1.128}{J} lúc thả, nằm gọn trong độ bất định. Phần lớn độ bất định đến từ tốc độ. Tốc độ được tính từ hiệu hai độ cao, chia cho một khoảng thời gian ngắn.
 :::
 
 ## Bài thực hành cho thấy điều gì

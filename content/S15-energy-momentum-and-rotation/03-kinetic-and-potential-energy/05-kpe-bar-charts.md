@@ -20,7 +20,7 @@ Start with no numbers, because the heights only need to be right compared with e
 
 The Earth belongs to the system because $U_g$ belongs to the body and the Earth together (@sec:kpe-gravity). So the work of gravity does not get a bar of its own. It is already in the chart as the change of $U_g$, since $W_g = -\Delta U_g$ (@eq:kpe-work-gravity). A bar for it as well would count gravity twice.
 
-In the charts of this section, the total height of the bars stays the same from moment to moment. That happens only under two conditions: there is no drag or friction, and nothing outside the system does work on it. A hand that throws, a rope that pulls or the air that drags breaks the second condition. Chapter 4 states the rule and shows what changes when the conditions fail.
+In the charts of this section, the total height of the bars stays the same from moment to moment. That happens only under two conditions: there is no drag or friction, and nothing outside the system does work on it. The air that drags breaks the first condition, and a hand that throws or a rope that pulls breaks the second. Chapter 4 states the rule and shows what changes when the conditions fail.
 
 ## A falling ball
 

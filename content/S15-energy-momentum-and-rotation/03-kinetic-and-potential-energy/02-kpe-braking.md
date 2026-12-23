@@ -9,7 +9,7 @@ In S14 the Highway Code showed that a car at twice the speed needs about four ti
 A driver brakes hard on a level road. The road pushes back on the tyres, and this braking force slows the car. Air drag is small at town speeds, so take the braking force as the net force on the car. Its size $F$ stays the same. The force points against the motion, so over the braking distance $d$ its work is $-F d$. The car starts at the speed $v$ and ends at rest, so its kinetic energy falls from $\frac{1}{2} m v^2$ to zero. The work-energy theorem, @eq:kpe-work-energy, gives
 $$ -F d = 0 - \frac{1}{2} m v^2 , \qquad \text{so} \qquad d = \frac{m v^2}{2 F} . $$ {#eq:kpe-braking}
 
-With $a = F/m$ this is the braking distance $v^2/(2a)$ of S14. Here the car moves as a whole, and the energy of its turning wheels is left out. The new form shows what the distance depends on. For the same braking force, the braking distance grows as the square of the speed. The same force needs the same road, the same tyres and the same brakes, and no skid in one case but not the other. A heavier car with the same braking force needs a longer distance too, in step with its mass.
+With $a = F/m$ this is the braking distance $v^2/(2a)$ of S14. Here the car moves as a whole, and the energy of its turning wheels is left out. The new form shows what the distance depends on. For the same braking force, the braking distance grows as the square of the speed. The same force needs the same road, the same tyres and the same brakes, with the wheels skidding in both cases or in neither. A heavier car with the same braking force needs a longer distance too, in step with its mass.
 
 ## Twice the speed, four times the distance
 

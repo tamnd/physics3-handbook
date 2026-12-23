@@ -44,16 +44,16 @@ readout:
 say:
   example:
     en: "This is the car of the example: {m} kg at {vk} km/h has {K} kJ of kinetic energy. A braking force of {F} kN takes it away in {d} m. With the same braking force, so the same road, tyres and brakes, the braking distance grows as the square of the speed."
-    vi: "Đây là ô tô của ví dụ: {m} kg chạy với tốc độ {vk} km/h có động năng {K} kJ. Lực phanh {F} kN lấy hết động năng đó trên quãng đường {d} m. Với cùng lực phanh, tức là cùng mặt đường, lốp xe và phanh, quãng đường phanh tăng theo bình phương tốc độ."
+    vi: "Đây là ô tô của ví dụ: {m} kg chạy với tốc độ {vk} km/h có động năng {K} kJ. Lực hãm phanh {F} kN lấy hết động năng đó trên quãng đường {d} m. Với cùng lực hãm phanh, tức là cùng mặt đường, lốp xe và phanh, quãng đường phanh tăng theo bình phương tốc độ."
   double:
     en: "At {vk} km/h, twice the speed of the example, the car has four times the kinetic energy, {K} kJ. The same braking force of {F} kN, on the same road with the same tyres and brakes, needs four times the distance, {d} m. The Highway Code gives {dc} m."
-    vi: "Ở tốc độ {vk} km/h, gấp đôi tốc độ của ví dụ, ô tô có động năng gấp bốn lần, {K} kJ. Cùng lực phanh {F} kN, trên cùng mặt đường với cùng lốp xe và cùng phanh, cần quãng đường gấp bốn lần, {d} m. Bộ luật Giao thông Đường bộ Anh cho {dc} m."
+    vi: "Ở tốc độ {vk} km/h, gấp đôi tốc độ của ví dụ, ô tô có động năng gấp bốn lần, {K} kJ. Cùng lực hãm phanh {F} kN, trên cùng mặt đường với cùng lốp xe và cùng phanh, cần quãng đường gấp bốn lần, {d} m. Bộ luật Giao thông Đường bộ Anh cho {dc} m."
   code:
     en: "At {vk} km/h the car has {K} kJ of kinetic energy, and the braking force of {F} kN takes it away in {d} m. The Highway Code gives {dc} m at this speed. With the same braking force, so the same road, tyres and brakes, the braking distance grows as the square of the speed."
-    vi: "Ở {vk} km/h, ô tô có động năng {K} kJ, và lực phanh {F} kN lấy hết động năng đó trên {d} m. Bộ luật Giao thông Đường bộ Anh cho {dc} m ở tốc độ này. Với cùng lực phanh, tức là cùng mặt đường, lốp xe và phanh, quãng đường phanh tăng theo bình phương tốc độ."
+    vi: "Ở {vk} km/h, ô tô có động năng {K} kJ, và lực hãm phanh {F} kN lấy hết động năng đó trên {d} m. Bộ luật Giao thông Đường bộ Anh cho {dc} m ở tốc độ này. Với cùng lực hãm phanh, tức là cùng mặt đường, lốp xe và phanh, quãng đường phanh tăng theo bình phương tốc độ."
   other:
     en: "At {vk} km/h the car has {K} kJ of kinetic energy, and the braking force of {F} kN takes it away in {d} m. With the same braking force, so the same road, tyres and brakes, the braking distance grows as the square of the speed."
-    vi: "Ở {vk} km/h, ô tô có động năng {K} kJ, và lực phanh {F} kN lấy hết động năng đó trên {d} m. Với cùng lực phanh, tức là cùng mặt đường, lốp xe và phanh, quãng đường phanh tăng theo bình phương tốc độ."
+    vi: "Ở {vk} km/h, ô tô có động năng {K} kJ, và lực hãm phanh {F} kN lấy hết động năng đó trên {d} m. Với cùng lực hãm phanh, tức là cùng mặt đường, lốp xe và phanh, quãng đường phanh tăng theo bình phương tốc độ."
 
 # The values, from python3 (~/physics3/s14/mb8/brk_vals.py): v = vk / 3.6, K = m v^2 / 2 in kJ, F = K(48 km/h) / 14 m
 # and d = K / F, the same as 14 m (vk / 48)^2.
