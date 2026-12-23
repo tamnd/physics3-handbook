@@ -117,7 +117,7 @@ Use the results of @lab:sep-heated-rod, $D = \qty{9.799e-5}{m^2/s}$, $m = \qty{3
 :::
 
 ::: exercise exr:sep-lab-noloss {level=2 kind=computation}
-A student ignores the loss of @lab:sep-heated-rod. She takes the rate $\lambda = \qty{3.5864e-3}{s^{-1}}$ of the fit and the rod of perfect foam of @sec:sep-ends, with $\kappa_1 = \qty{5.2360}{m^{-1}}$. (a) What diffusivity does she find? (b) Her model runs from \qty{19.936}{°C} to \qty{69.92}{°C}. With its first mode, find what it predicts for the top at \qty{10}{min} and at \qty{20}{min}. The corrected readings are \qty{49.00}{°C} and \qty{53.94}{°C}. (c) Repeat (b) with the handbook value $D = \qty{9.79e-5}{m^2/s}$, from \qty{20}{°C} to \qty{70}{°C}. (d) What in the readings shows the loss before any fit?
+A student ignores the loss of @lab:sep-heated-rod. She takes the rate $\lambda = \qty{3.5864e-3}{s^{-1}}$ of the fit and the rod of perfect foam of @sec:sep-ends, with $\kappa_1 = \qty{5.2360}{m^{-1}}$. (a) What diffusivity does she find? (b) Her model runs from \qty{19.936}{°C} to \qty{69.92}{°C}. With its first mode, find what it predicts for the top at \qty{10}{min} and at \qty{20}{min}. The corrected readings are \qty{49.00}{°C} and \qty{53.94}{°C} (@fig:sep-exr-noloss). (c) Repeat (b) with the handbook value $D = \qty{9.79e-5}{m^2/s}$, from \qty{20}{°C} to \qty{70}{°C}. (d) What in the readings shows the loss before any fit?
 :::
 
 ::: figure fig:sep-exr-noloss {fig=f4-07-exr-noloss width=0.8}

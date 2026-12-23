@@ -15,7 +15,7 @@ $$ u(x, y) = \sum_n c_n \sin\frac{n\pi x}{a}\,\frac{\sinh\bigl(n\pi(b - y)/a\big
 
 On the hot edge each fraction is $1$, so the weights $c_n$ are the sine weights of the edge. By @eq:sep-coefficients a constant $u_0$ has
 $$ c_n = \frac{2}{a}\int_0^a u_0\sin\frac{n\pi x}{a}\,\mathrm{d}x = \frac{2u_0}{n\pi}\bigl(1 - \cos n\pi\bigr) , $$
-which is $4u_0/(n\pi)$ for odd $n$ and zero for even $n$. This is the series of the rod dipped into ice water in @exr:sep-block. Here it describes a place, the edge of a plate, and not a time.
+which is $4u_0/(n\pi)$ for odd $n$ and zero for even $n$. This is the series of the rod dipped into ice water in @exr:sep-block. Here it describes a place, the edge of a plate, and not a time. @fig:sep-plate shows the sum on a square plate.
 
 ::: figure fig:sep-plate {fig=f4-07-plate width=1 interactive=sep-plate}
 The steady temperature of a square plate \qty{20}{cm} on a side from @eq:sep-plate, with the left edge at \qty{70}{°C} (accent) and the others at \qty{20}{°C}. (a) Grey bands, darker where hotter, between the isotherms 25, 30, 40, 50 and \qty{60}{°C}. The centre (dot) is at \qty{32.5}{°C}. (b) The temperature along the centre line against the distance $y$ from the hot edge. The full series (accent) and the first mode by itself (dashed) differ only near the hot edge. In the moving figure, the slider sets the length of the plate from \qty{5}{cm} to \qty{40}{cm}, and the isotherms and the centre line follow.
@@ -25,7 +25,7 @@ The steady temperature of a square plate \qty{20}{cm} on a side from @eq:sep-pla
 
 The same constant split the rod of @sec:sep-modes into a sine in space and an exponential in time. Here both directions are in space, and the sign decides which one gets the sine. The sine goes along the direction with zero at both ends. The other direction gets $\cosh$ and $\sinh$, which never return to zero once they leave it. If the hot edge were the side $x = 0$, the sines would run along $y$ instead.
 
-Each mode falls off into the plate. In a long plate $\sinh\bigl(n\pi(b - y)/a\bigr)/\sinh(n\pi b/a)$ is close to $e^{-n\pi y/a}$, so mode $n$ falls by the factor $e$ over the depth $a/(n\pi)$. On the plate of width \qty{20}{cm} these depths are \qty{6.37}{cm}, \qty{2.12}{cm} and \qty{1.27}{cm} for $n = 1$, $3$ and $5$. On the rod the rates grew as $n^2$, because time enters the heat equation once and space twice. In the plate both directions enter twice, so the depth shrinks only as $1/n$.
+Each mode falls off into the plate. In a long plate $\sinh\bigl(n\pi(b - y)/a\bigr)/\sinh(n\pi b/a)$ is close to $e^{-n\pi y/a}$, so mode $n$ falls by the factor $e$ over the depth $a/(n\pi)$. On the plate of width \qty{20}{cm} these depths are \qty{6.37}{cm}, \qty{2.12}{cm} and \qty{1.27}{cm} for $n = 1$, $3$ and $5$. On the rod the rates grew as $n^2$, because time enters the heat equation once and space twice. In the plate both directions enter twice, so the depth shrinks only as $1/n$. @fig:sep-plate-factors draws the two factors.
 
 ::: figure fig:sep-plate-factors {fig=f4-07-plate-factors width=1}
 The two factors of @eq:sep-plate. (a) Along the hot edge: the step of \qty{50}{K} (dashed) and the sums of its first one, two and ten odd sine modes, the last in accent. The sums overshoot near the corners. (b) Into the square plate, on a log scale: the factors $\sinh\bigl(n\pi(a - y)/a\bigr)/\sinh(n\pi)$ for $n = 1$ (accent), $3$ and $5$. They are nearly the straight lines of $e^{-n\pi y/a}$, and only the first one bends down to reach $0$ at the far edge.

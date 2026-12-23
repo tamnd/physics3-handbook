@@ -1,7 +1,7 @@
 ---
 title: Một tấm có một cạnh nóng
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/05-sep-plate.md
-source_hash: "4362ef6b"
+source_hash: "cde58972"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ u(x, y) = \sum_n c_n \sin\frac{n\pi x}{a}\,\frac{\sinh\bigl(n\pi(b - y)/a\big
 
 Trên cạnh nóng mỗi phân số bằng $1$, nên các trọng số $c_n$ là trọng số sin của cạnh. Theo @eq:sep-coefficients, một hằng số $u_0$ có
 $$ c_n = \frac{2}{a}\int_0^a u_0\sin\frac{n\pi x}{a}\,\mathrm{d}x = \frac{2u_0}{n\pi}\bigl(1 - \cos n\pi\bigr) , $$
-tức là $4u_0/(n\pi)$ với $n$ lẻ và bằng không với $n$ chẵn. Đây là chuỗi của thanh nhúng vào nước đá ở @exr:sep-block. Ở đây nó mô tả một nơi chốn, cạnh của một tấm, chứ không phải một thời điểm.
+tức là $4u_0/(n\pi)$ với $n$ lẻ và bằng không với $n$ chẵn. Đây là chuỗi của thanh nhúng vào nước đá ở @exr:sep-block. Ở đây nó mô tả một nơi chốn, cạnh của một tấm, chứ không phải một thời điểm. @fig:sep-plate cho tổng này trên một tấm vuông.
 
 ::: figure fig:sep-plate {fig=f4-07-plate width=1 interactive=sep-plate}
 Nhiệt độ dừng của một tấm vuông cạnh \qty{20}{cm}, với cạnh trái ở \qty{70}{°C} (màu nhấn) và ba cạnh kia ở \qty{20}{°C}, theo @eq:sep-plate. (a) Các dải xám, càng nóng càng đậm, nằm giữa các đường đẳng nhiệt 25, 30, 40, 50 và \qty{60}{°C}. Tâm (chấm) ở \qty{32.5}{°C}. (b) Nhiệt độ dọc đường giữa theo khoảng cách $y$ tới cạnh nóng: cả chuỗi (màu nhấn) và riêng mode đầu (nét đứt), hai đường chỉ khác nhau gần cạnh nóng. Trong hình động, thanh trượt đặt chiều dài của tấm từ \qty{5}{cm} tới \qty{40}{cm}, và các đường đẳng nhiệt cùng đường giữa thay đổi theo.
@@ -29,7 +29,7 @@ Nhiệt độ dừng của một tấm vuông cạnh \qty{20}{cm}, với cạnh 
 
 Cũng hằng số ấy đã tách thanh ở @sec:sep-modes thành một hàm sin theo không gian và một hàm mũ theo thời gian. Ở đây cả hai hướng đều là không gian, và dấu quyết định hướng nào nhận hàm sin. Hàm sin đi theo hướng có giá trị không ở cả hai đầu. Hướng kia nhận $\cosh$ và $\sinh$, những hàm không bao giờ trở về không sau khi đã rời khỏi nó. Nếu cạnh nóng là cạnh $x = 0$ thì các hàm sin sẽ chạy theo $y$.
 
-Mỗi mode giảm dần vào trong tấm. Trong một tấm dài, $\sinh\bigl(n\pi(b - y)/a\bigr)/\sinh(n\pi b/a)$ gần bằng $e^{-n\pi y/a}$, nên mode $n$ giảm đi $e$ lần qua độ sâu $a/(n\pi)$. Trên tấm rộng \qty{20}{cm}, các độ sâu này là \qty{6.37}{cm}, \qty{2.12}{cm} và \qty{1.27}{cm} với $n = 1$, $3$ và $5$. Trên thanh, các tốc độ tăng theo $n^2$, vì thời gian vào phương trình nhiệt một lần còn không gian vào hai lần. Trong tấm cả hai hướng đều vào hai lần, nên độ sâu chỉ co lại theo $1/n$.
+Mỗi mode giảm dần vào trong tấm. Trong một tấm dài, $\sinh\bigl(n\pi(b - y)/a\bigr)/\sinh(n\pi b/a)$ gần bằng $e^{-n\pi y/a}$, nên mode $n$ giảm đi $e$ lần qua độ sâu $a/(n\pi)$. Trên tấm rộng \qty{20}{cm}, các độ sâu này là \qty{6.37}{cm}, \qty{2.12}{cm} và \qty{1.27}{cm} với $n = 1$, $3$ và $5$. Trên thanh, các tốc độ tăng theo $n^2$, vì thời gian vào phương trình nhiệt một lần còn không gian vào hai lần. Trong tấm cả hai hướng đều vào hai lần, nên độ sâu chỉ co lại theo $1/n$. @fig:sep-plate-factors vẽ hai thừa số.
 
 ::: figure fig:sep-plate-factors {fig=f4-07-plate-factors width=1}
 Hai thừa số của @eq:sep-plate. (a) Dọc cạnh nóng: bậc \qty{50}{K} (nét đứt) và tổng của một, hai và mười mode sin lẻ đầu tiên, tổng cuối có màu nhấn. Các tổng vọt lố gần các góc. (b) Vào trong tấm vuông, trên thang logarit: các thừa số $\sinh\bigl(n\pi(a - y)/a\bigr)/\sinh(n\pi)$ với $n = 1$ (màu nhấn), $3$ và $5$. Chúng gần như các đường thẳng của $e^{-n\pi y/a}$, và chỉ đường đầu cong xuống để về $0$ ở cạnh xa.

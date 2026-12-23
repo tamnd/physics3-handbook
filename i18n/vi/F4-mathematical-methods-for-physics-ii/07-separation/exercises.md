@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/exercises.md
-source_hash: "2dc51751"
+source_hash: "88fc8f7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,7 +121,7 @@ Dùng kết quả của @lab:sep-heated-rod, $D = \qty{9.799e-5}{m^2/s}$, $m = \
 :::
 
 ::: exercise exr:sep-lab-noloss {level=2 kind=computation}
-Một sinh viên bỏ qua độ mất nhiệt trong @lab:sep-heated-rod. Cô lấy tốc độ $\lambda = \qty{3.5864e-3}{s^{-1}}$ của phép khớp và thanh có lớp xốp lí tưởng của @sec:sep-ends, với $\kappa_1 = \qty{5.2360}{m^{-1}}$. (a) Cô tìm được hệ số khuếch tán nào? (b) Mô hình của cô chạy từ \qty{19.936}{°C} tới \qty{69.92}{°C}. Dùng mode đầu của nó, tìm nhiệt độ nó dự đoán cho đỉnh lúc \qty{10}{min} và lúc \qty{20}{min}. Các số đọc đã hiệu chỉnh là \qty{49.00}{°C} và \qty{53.94}{°C}. (c) Làm lại (b) với giá trị sổ tay $D = \qty{9.79e-5}{m^2/s}$, từ \qty{20}{°C} tới \qty{70}{°C}. (d) Điều gì trong các số đọc cho thấy độ mất nhiệt trước mọi phép khớp?
+Một sinh viên bỏ qua độ mất nhiệt trong @lab:sep-heated-rod. Cô lấy tốc độ $\lambda = \qty{3.5864e-3}{s^{-1}}$ của phép khớp và thanh có lớp xốp lí tưởng của @sec:sep-ends, với $\kappa_1 = \qty{5.2360}{m^{-1}}$. (a) Cô tìm được hệ số khuếch tán nào? (b) Mô hình của cô chạy từ \qty{19.936}{°C} tới \qty{69.92}{°C}. Dùng mode đầu của nó, tìm nhiệt độ nó dự đoán cho đỉnh lúc \qty{10}{min} và lúc \qty{20}{min}. Các số đọc đã hiệu chỉnh là \qty{49.00}{°C} và \qty{53.94}{°C} (@fig:sep-exr-noloss). (c) Làm lại (b) với giá trị sổ tay $D = \qty{9.79e-5}{m^2/s}$, từ \qty{20}{°C} tới \qty{70}{°C}. (d) Điều gì trong các số đọc cho thấy độ mất nhiệt trước mọi phép khớp?
 :::
 
 ::: figure fig:sep-exr-noloss {fig=f4-07-exr-noloss width=0.8}

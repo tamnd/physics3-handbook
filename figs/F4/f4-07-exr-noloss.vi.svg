@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.07pt" height="128.31pt" viewBox="0 0 239.07 128.31">
-<!-- figure f4-07-exr-noloss from figs/F4/f4-07-exr-noloss.py, function exr_noloss; no label -->
-<metadata id="m3-figure">{"name": "f4-07-exr-noloss", "source": "figs/F4/f4-07-exr-noloss.py", "function": "exr_noloss", "labels": [], "sha256": "9ef5027dc699333f900923e98b54c1b8c84514ff909c32d5ff04f20a20ee421b", "sidecar": "47037d4d742465e8d7b78a0ce7e974efc940480db6ce8283245aa339f887aa04", "alt": "The reading of the top sensor in degrees Celsius against the time from 0 to 20 minutes, with a thin line at 70. The dots rise from 20 and level off near 54, on the highlighted curve of the model with the loss. A dashed curve rises faster and reaches 69 by 20 minutes; a dotted curve rises more slowly than the dashed one and reaches 67. Both lie well above the dots after 5 minutes."}</metadata>
+<!-- figure f4-07-exr-noloss from figs/F4/f4-07-exr-noloss.py, function exr_noloss; fig:sep-exr-noloss -->
+<metadata id="m3-figure">{"name": "f4-07-exr-noloss", "source": "figs/F4/f4-07-exr-noloss.py", "function": "exr_noloss", "labels": ["fig:sep-exr-noloss"], "sha256": "9ef5027dc699333f900923e98b54c1b8c84514ff909c32d5ff04f20a20ee421b", "sidecar": "47037d4d742465e8d7b78a0ce7e974efc940480db6ce8283245aa339f887aa04", "alt": "The reading of the top sensor in degrees Celsius against the time from 0 to 20 minutes, with a thin line at 70. The dots rise from 20 and level off near 54, on the highlighted curve of the model with the loss. A dashed curve rises faster and reaches 69 by 20 minutes; a dotted curve rises more slowly than the dashed one and reaches 67. Both lie well above the dots after 5 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
