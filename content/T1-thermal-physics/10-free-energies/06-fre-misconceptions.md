@@ -25,5 +25,5 @@ That limit is for engines that take in heat at a high temperature. A cell takes 
 :::
 
 ::: misconception mis:fre-electrons (A cell is a tank full of electrons, and a flat cell is empty)
-As many electrons come in at one end as go out at the other. A flat cell has the same number as a new one, and to a millionth of a gram the same weight. The substances have changed. The charger does not fill in electrons. It drives them backwards and turns the reaction round.
+As many electrons come in at one end as go out at the other. A flat cell has the same number as a new one, and to a millionth of a gram the same weight. The substances have changed. The charger does not fill in electrons. It drives them backwards and turns the reaction round (@sec:fre-cells).
 :::

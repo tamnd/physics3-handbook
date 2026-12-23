@@ -1,7 +1,7 @@
 ---
 title: "Hiểu lầm thường gặp"
 source: content/T1-thermal-physics/10-free-energies/06-fre-misconceptions.md
-source_hash: "27e2e187"
+source_hash: "40701f8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,5 +29,5 @@ Giới hạn ấy dành cho động cơ nhận nhiệt ở nhiệt độ cao. Pi
 :::
 
 ::: misconception mis:fre-electrons (Viên pin là bình chứa đầy electron, pin cạn là bình rỗng)
-Bao nhiêu electron đi ra ở đầu này thì bấy nhiêu đi vào ở đầu kia. Pin cạn có đúng số electron như pin mới, và khối lượng cũng như nhau tới một phần triệu gam. Thứ đã thay đổi là các chất bên trong. Bộ sạc không rót thêm electron. Nó đẩy electron đi ngược lại và làm phản ứng quay đầu.
+Bao nhiêu electron đi ra ở đầu này thì bấy nhiêu đi vào ở đầu kia. Pin cạn có đúng số electron như pin mới, và khối lượng cũng như nhau tới một phần triệu gam. Thứ đã thay đổi là các chất bên trong. Bộ sạc không rót thêm electron. Nó đẩy electron đi ngược lại và làm phản ứng quay đầu (@sec:fre-cells).
 :::
