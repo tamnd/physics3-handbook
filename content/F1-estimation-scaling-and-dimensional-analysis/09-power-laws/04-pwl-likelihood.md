@@ -2,7 +2,7 @@
 title: The maximum-likelihood exponent
 ---
 
-Many data sets are not a law $y(x)$ but a list of sizes: the energies of earthquakes, the sizes of cities, the areas of forest fires. Often the large values of such a list follow a power law. This section finds the exponent of such a list, and it shows why the usual plot gives a wrong exponent.
+Many data sets are not a law $y(x)$ but a list of sizes. Examples are the energies of earthquakes, the sizes of cities and the areas of forest fires. Often the large values of such a list follow a power law. This section finds the exponent of such a list, and it shows why the usual plot gives a wrong exponent.
 
 ## A power-law tail
 
@@ -18,7 +18,7 @@ A tail has no typical size. Its mean is $x_\text{min} (\alpha - 1)/(\alpha - 2)$
 
 ## The trap of the histogram
 
-How would you find $\alpha$ from a list? The obvious method is a histogram: count the values in bins, divide each count by the size of the sample and by the width of its bin, and fit a line to the logarithms by least squares, as in @sec:pwl-least-squares.
+How would you find $\alpha$ from a list? The usual method is a histogram. Count the values in bins, and divide each count by the size of the sample and by the width of its bin. Then fit a line to the logarithms by least squares, as in @sec:pwl-least-squares.
 
 @fig:pwl-hist-bins tries this on a simulated sample of 1000 values. A computer drew them from @eq:pwl-tail with $\alpha = 2.5$ and $x_\text{min} = 1$, so the answer is known.
 
@@ -32,8 +32,8 @@ Bins that grow with $x$ hold more values in the tail, and the fit gives 2.38. Th
 
 ## The method of maximum likelihood
 
-A better question is this: for which $\alpha$ is the sample that you have the most probable? For independent values the probability of the sample is the product of the densities $p(x_i)$. This product is the *likelihood* $L$. Its logarithm is
-$$ \ln L = n \ln(\alpha - 1) - n \ln x_\text{min} - \alpha \sum_{i=1}^{n} \ln \frac{x_i}{x_\text{min}} . $$
+A better question is this: for which $\alpha$ is the sample that you have the most probable? For independent values the probability of the sample is the product of the densities $p(x_i)$. This product is the *likelihood* $\mathcal{L}$. Its logarithm is
+$$ \ln \mathcal{L} = n \ln(\alpha - 1) - n \ln x_\text{min} - \alpha \sum_{i=1}^{n} \ln \frac{x_i}{x_\text{min}} . $$
 Set the derivative with respect to $\alpha$ to zero: $n/(\alpha - 1) - \sum \ln(x_i/x_\text{min}) = 0$. This gives the maximum-likelihood exponent
 $$ \hat{\alpha} = 1 + n \left[ \sum_{i=1}^{n} \ln \frac{x_i}{x_\text{min}} \right]^{-1} , \qquad u(\hat{\alpha}) = \frac{\hat{\alpha} - 1}{\sqrt{n}} , $$ {#eq:pwl-mle}
 where $u(\hat{\alpha})$ is its standard uncertainty for large $n$ [@clauset2009]. No bins and no plot are needed, only the sum of the logarithms.
@@ -59,7 +59,7 @@ The fraction of the values of the sample of @fig:pwl-hist-bins that are $x$ or m
 One sample can be lucky. @fig:pwl-hundred repeats the test on 100 simulated samples of 1000 values each. Linear bins give $1.51 \pm 0.27$ on average, with the standard deviation of the 100 results. Log bins give $2.34 \pm 0.16$. The maximum likelihood gives $2.51 \pm 0.05$, and the spread of 0.05 agrees with $u(\hat{\alpha}) = 1.5/\sqrt{1000} = 0.047$. Only this method finds the exponent of the samples, and only its uncertainty is right.
 
 ::: figure fig:pwl-hundred {fig=f1-09-hundred width=0.8}
-The exponents of 100 simulated samples of 1000 values with the exponent 2.5, from least squares on histograms with linear and with log bins, and from the maximum likelihood. One dot for each sample.
+The exponents of 100 simulated samples of 1000 values with the exponent 2.5. They come from least squares on histograms with linear and with log bins, and from the maximum likelihood. One dot for each sample.
 :::
 
 ## The b-value by maximum likelihood
@@ -77,12 +77,12 @@ where $\bar{M}$ is the mean magnitude of the $n$ earthquakes of magnitude $M_\te
 
 *The uncertainty.* $u(b) = 1.06/\sqrt{2377} = 0.02$.
 
-*Meaning.* The least-squares fit of @ex:pwl-b-value gave $1.030 \pm 0.007$. The two results differ by 0.03, about four times the uncertainty of least squares but only 1.5 times the uncertainty of @eq:pwl-b-mle.
+*Meaning.* The least-squares fit of @ex:pwl-b-value gave $1.030 \pm 0.007$. The two results differ by 0.03. That is more than four times the uncertainty of least squares, but only about 1.5 times the uncertainty of @eq:pwl-b-mle.
 :::
 
 Is the new uncertainty right? Fit each year by itself again. The five years give $b$ from 1.03 to 1.09 by @eq:pwl-b-mle, each with an uncertainty near 0.05. Their standard deviation is 0.03. The spread of the years is no larger than the uncertainty of one year, so the uncertainty of @eq:pwl-b-mle can be trusted. For least squares the spread was five times the uncertainty.
 
-Where should the fit start? @fig:pwl-b-cutoff gives $b$ from @eq:pwl-b-mle for each lowest magnitude from 4.0 to 7.0.
+The same method also shows where the fit should start. @fig:pwl-b-cutoff gives $b$ from @eq:pwl-b-mle for each lowest magnitude from 4.0 to 7.0.
 
 ::: figure fig:pwl-b-cutoff {fig=f1-09-b-cutoff width=0.8}
 The $b$-value by the maximum likelihood from the earthquakes of magnitude $M_\text{c}$ or more of `usgs-comcat`, against $M_\text{c}$. The bars show the standard uncertainty. The dot in the accent is the start of the fit of @sec:pwl-gutenberg-richter.
