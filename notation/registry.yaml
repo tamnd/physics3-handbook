@@ -709,6 +709,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the depth of a bubble under the surface
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the base of a slope, the level distance from its foot to below its top'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the gap between two plates
@@ -1547,6 +1550,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the rate at which the standard air cools with height
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the length of a slope, along its surface'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the length of a needle
@@ -1626,6 +1632,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the mass of a neutral atom'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the total mass of the two bottles of an Atwood machine'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the amount of a point release'
@@ -3418,6 +3427,9 @@ symbols:
       # S14 chapter 12, Springs, ropes and materials
       - scope: S14/12-springs-and-materials
         meaning: 'the rise of a sloping rope from the lamp to its hook'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the rise of a slope, the height of its top above its foot'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the pressure'
@@ -6183,6 +6195,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the constant term of the maximum permissible error of a tape
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the acceleration of an Atwood machine predicted for a light smooth pulley, with no friction'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the ratio of lead-206 to lead-204 at the start'
@@ -6474,6 +6489,9 @@ symbols:
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the first star of a binary'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
@@ -6482,6 +6500,9 @@ symbols:
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the second star of a binary'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'
@@ -7378,6 +7399,39 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure right behind the front'
+  # S14 Motion and Newton's Laws, chapter 13
+  - latex: 'm_3'
+    macro: 'm_3'
+    meaning: the third of three masses, the rear cart of a train
+    volume: S14
+  - latex: 'F_{T1}'
+    macro: 'F_{T1}'
+    meaning: the tension in the first of two strings, or at the first end of a string over a pulley with friction
+    volume: S14
+  - latex: 'F_{T2}'
+    macro: 'F_{T2}'
+    meaning: the tension in the second of two strings, or at the second end of a string over a pulley with friction
+    volume: S14
+  - latex: 'F_{g1}'
+    macro: 'F_{g1}'
+    meaning: the weight of the first of two bodies
+    volume: S14
+  - latex: 'F_{g2}'
+    macro: 'F_{g2}'
+    meaning: the weight of the second of two bodies
+    volume: S14
+  - latex: '\Delta m_0'
+    macro: '\Delta m_0'
+    meaning: the extra mass that keeps two bottles over a pulley moving at a steady speed
+    volume: S14
+  - latex: '\Delta a'
+    macro: '\Delta a'
+    meaning: the gap between a predicted and a measured acceleration
+    volume: S14
+  - latex: '\delta a'
+    macro: '\delta a'
+    meaning: the uncertainty of a measured acceleration
+    volume: S14
   # F2 Measurement and Uncertainty, chapter 11
   - latex: 'y_r'
     macro: 'y_r'
