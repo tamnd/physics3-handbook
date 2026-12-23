@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/02-work-done-by-a-force/notes.md
-source_hash: "52d6f7ff"
+source_hash: "01e5ea65"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Máy tập thể dục đếm kilôjun cũng dùng quy tắc này. Máy nhân l�
 ## Thảo luận
 
 - Học sinh giữ yên cái thùng nặng và nói rằng mình đang làm việc rất vất vả. Nhà vật lí nói rằng học sinh đó không thực hiện công lên thùng. Ai đúng, và làm sao cả hai cùng đúng?
-- Hai người thợ chuyển nhà lần lượt một mình khiêng cùng chiếc ghế xô pha lên cùng cầu thang, người nhanh, người chậm. Ai thực hiện nhiều công hơn lên ghế, và ai mệt hơn?
+- Hai người thợ chuyển nhà lần lượt mang cùng chiếc ghế xô pha lên cùng cầu thang, người nhanh, người chậm. Ai thực hiện nhiều công hơn lên ghế, và ai mệt hơn?
 - Đường dốc không giúp tiết kiệm công. Vì sao đường dốc vẫn phổ biến đến vậy?
 - Lên xe trượt tuyết, công của sợi dây và công của lực ma sát cộng như các số thông thường. Còn hai lực thì phải cộng như các mũi tên. Vì sao?
 - Vệ tinh chuyển động tròn quanh Trái Đất. Lực hút của Trái Đất có thực hiện công lên vệ tinh không?

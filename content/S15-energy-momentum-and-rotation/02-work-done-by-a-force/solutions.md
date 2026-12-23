@@ -89,7 +89,7 @@ title: Solutions
 ::: solution exr:wrk-handle
 (a) By @eq:wrk-angle, $W = \qty{30}{N} \times \qty{150}{m} \times \cos\qty{50}{°} = \qty{2893}{J}$, or \qty{2.89}{kJ}.
 
-(b) $F\cos\theta = \qty{30}{N} \times \cos\qty{50}{°} = \qty{19.3}{N}$. As a check, $\qty{19.28}{N} \times \qty{150}{m} = \qty{2893}{J}$, the work of (a).
+(b) $F\cos\theta = \qty{30}{N} \times \cos\qty{50}{°} = \qty{19.3}{N}$. As a check, $\qty{19.284}{N} \times \qty{150}{m} = \qty{2893}{J}$, the work of (a).
 
 (c) $W = \qty{30}{N} \times \qty{150}{m} \times \cos\qty{35}{°} = \qty{3686}{J}$, or \qty{3.69}{kJ}. A lower handle sends more of the pull along the motion.
 

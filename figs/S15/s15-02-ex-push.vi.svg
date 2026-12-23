@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.44pt" height="158.08pt" viewBox="0 0 324.44 158.08">
 <!-- figure s15-02-ex-push from figs/S15/s15-02-ex-push.py, function ex_push; fig:wrk-ex-push -->
-<metadata id="m3-figure">{"name": "s15-02-ex-push", "source": "figs/S15/s15-02-ex-push.py", "function": "ex_push", "labels": ["fig:wrk-ex-push"], "sha256": "934c22705c54ecdc2d26284bf1e056e906e240a3f5a3bf6e1fc14a215fb5e3ee", "sidecar": "67134a73c1f589c591146473677a382a9a4d220c87a626852976a6ab179bae67", "alt": "A graph of the push F in newtons, from 0 to 40, against the distance in metres, from 0 to 2. The line rises straight from 0 at the origin to 40 newtons at 0.5 metres, then runs level at 40 newtons to 2 metres. The triangle under the rising part is shaded and marked 10 J. The rectangle under the level part is shaded in a second colour and marked 60 J."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-ex-push", "source": "figs/S15/s15-02-ex-push.py", "function": "ex_push", "labels": ["fig:wrk-ex-push"], "sha256": "afe8c9a6e7176124184d18a192dd314051a753cf22e9a5f341966ab50b953bcf", "sidecar": "67134a73c1f589c591146473677a382a9a4d220c87a626852976a6ab179bae67", "alt": "A graph of the push F in newtons, from 0 to 40, against the distance in metres, from 0 to 2. The line rises straight from 0 at the origin to 40 newtons at 0.5 metres, then runs level at 40 newtons to 2 metres. The triangle under the rising part is shaded and marked 10 J. The rectangle under the level part is shaded in a second colour and marked 60 J."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
