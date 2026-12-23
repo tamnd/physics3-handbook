@@ -4867,6 +4867,97 @@
   dim: M^-1 T^-1
   unit: Bq/kg
   home: Q1/07-radioactivity
+# Q1 Modern Physics, chapter 8
+- symbol: '\tilde{\nu}'
+  name: wave number of a line in vacuum
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{vac}'
+  name: wavelength in vacuum
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: 'n_\mathrm{air}'
+  name: refractive index of air
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{H}'
+  name: Rydberg constant of hydrogen
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: B
+  name: Balmer constant
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: m
+  name: whole number of the lower level of a line
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: n
+  name: principal quantum number
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: k
+  name: whole number of a third level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: T_n
+  name: term of the level n
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: T_m
+  name: term of the level m
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: T_k
+  name: term of the level k
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: n_i
+  name: principal quantum number of the first level of a jump
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: n_f
+  name: principal quantum number of the last level of a jump
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: E_n
+  name: energy of the level n
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: r_n
+  name: radius of the orbit n
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: v_n
+  name: speed of the electron on the orbit n
+  dim: L T^-1
+  unit: m/s
+  home: Q1/08-bohr-model
+- symbol: f_n
+  name: orbit frequency of the orbit n
+  dim: T^-1
+  unit: Hz
+  home: Q1/08-bohr-model
+- symbol: 'r_\mathrm{p}'
+  name: charge radius of the proton
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
 
 # T1 Thermal Physics
 - symbol: T

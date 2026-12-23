@@ -945,6 +945,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the whole number of the lower level of a line'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the mass inside the radius $r$'
@@ -1025,6 +1028,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the whole number of a level, the principal quantum number'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the number of points of a fit'
@@ -1491,6 +1497,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the angular momentum of the electron'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the luminosity of a star'
@@ -3851,6 +3860,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the energy of the level $n$'
       # A1 chapter 5, sections 03 and 04 (part B)
       - scope: A1/05-spectra
         meaning: the energy of the level n of hydrogen
@@ -4489,6 +4501,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the fine-structure constant'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the fine-structure constant'
@@ -5889,6 +5904,71 @@ symbols:
   - latex: '\tau_\mathrm{d}'
     macro: '\tau_\mathrm{d}'
     meaning: 'the dead time of a counter'
+    volume: Q1
+  # Q1 Modern Physics, chapter 8
+  - latex: 'n_\mathrm{air}'
+    macro: 'n_\mathrm{air}'
+    meaning: 'the refractive index of air'
+    volume: Q1
+  - latex: '\lambda_\mathrm{vac}'
+    macro: '\lambda_\mathrm{vac}'
+    meaning: 'the wavelength in vacuum'
+    volume: Q1
+  - latex: '\tilde{\nu}'
+    macro: '\tilde{\nu}'
+    meaning: 'the wave number, $1/\lambda_\mathrm{vac}$'
+    volume: Q1
+  - latex: 'R_\mathrm{H}'
+    macro: 'R_\mathrm{H}'
+    meaning: 'the Rydberg constant of hydrogen, from the lines'
+    volume: Q1
+  - latex: 'T_n'
+    macro: 'T_n'
+    meaning: 'the term of the level $n$, a wave number'
+    volume: Q1
+  - latex: 'r_n'
+    macro: 'r_n'
+    meaning: 'the radius of the orbit $n$'
+    volume: Q1
+  - latex: 'v_n'
+    macro: 'v_n'
+    meaning: 'the speed on the orbit $n$'
+    volume: Q1
+  - latex: 'E_i'
+    macro: 'E_i'
+    meaning: 'the energy of the first state of a jump'
+    volume: Q1
+  - latex: 'E_f'
+    macro: 'E_f'
+    meaning: 'the energy of the last state of a jump'
+    volume: Q1
+  - latex: 'n_i'
+    macro: 'n_i'
+    meaning: 'the whole number of the first level of a jump'
+    volume: Q1
+  - latex: 'n_f'
+    macro: 'n_f'
+    meaning: 'the whole number of the last level of a jump'
+    volume: Q1
+  - latex: 'f_n'
+    macro: 'f_n'
+    meaning: 'the orbit frequency of the orbit $n$'
+    volume: Q1
+  - latex: 'R_\infty'
+    macro: 'R_\infty'
+    meaning: 'the Rydberg constant'
+    concept: rydberg-constant
+    volume: Q1
+  - latex: 'r_\mathrm{p}'
+    macro: 'r_\mathrm{p}'
+    meaning: 'the radius of the charge of the proton'
+    volume: Q1
+    local:
+      - scope: E3
+        meaning: the reflection coefficient of the field for p light
+  - latex: '\nu_\mathrm{1S\text{-}2S}'
+    macro: '\nu_\mathrm{1S\text{-}2S}'
+    meaning: 'the frequency of the 1S-2S line'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -7731,10 +7811,6 @@ symbols:
   - latex: 'r_\mathrm{s}'
     macro: 'r_\mathrm{s}'
     meaning: 'the reflection coefficient of the field for s light'
-    volume: E3
-  - latex: 'r_\mathrm{p}'
-    macro: 'r_\mathrm{p}'
-    meaning: 'the reflection coefficient of the field for p light'
     volume: E3
   - latex: "r'"
     macro: "r'"
