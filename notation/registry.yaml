@@ -1806,6 +1806,22 @@ symbols:
     macro: 'F_\perp'
     meaning: the part of the weight across the slope, into it
     volume: S14
+  # S14 Motion and Newton's Laws, chapter 11
+  - latex: 'F_D'
+    macro: 'F_D'
+    meaning: the drag force of the air on a body, against its velocity relative to the air
+    concept: drag-force-s14
+    volume: S14
+  - latex: 'b'
+    macro: 'b'
+    meaning: the drag factor in F_D = b v^2, in kg/m
+    concept: drag-factor
+    volume: S14
+  - latex: 'v_t'
+    macro: 'v_t'
+    meaning: the terminal speed, at which the drag balances the weight
+    concept: terminal-speed-s14
+    volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
     macro: 'J'

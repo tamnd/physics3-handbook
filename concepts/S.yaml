@@ -481,6 +481,7 @@
 - id: drag-factor
   term:
     en: drag factor
+    vi: thừa số cản
   forms:
     en: [drag factors]
   home: S14/11-drag-and-terminal-speed
