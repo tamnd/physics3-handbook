@@ -61,7 +61,7 @@ For (b), subtract the two equations. The constant $b$ drops out, and what is lef
 ::: solution exr:rgs-boyle-data
 (a) Between 300 and \qty{400}{K} the line rises by $9.1 + 4.6 = \qty{13.7}{cm^3/mol}$. It reaches zero after $4.6/13.7 = 0.34$ of the way, at \qty{334}{K}. The real curve is bent, and its zero is at \qty{326}{K}.
 
-(b) The two equations are $-35.7 = b - (a/R)/200$ and $9.1 = b - (a/R)/400$, in \unit{cm^3/mol} and kelvins. The difference is $44.8 = (a/R)(1/200 - 1/400)$, so $a/R = \qty{17900}{cm^3.K/mol}$. This gives $a = 0.0179 \times 8.314 = \qty{0.149}{Pa.m^6/mol^2}$ and $b = 9.1 + 44.8 = \qty{53.9}{cm^3/mol}$.
+(b) The two equations are $-35.7 = b - (a/R)/200$ and $9.1 = b - (a/R)/400$, in \unit{cm^3/mol} and kelvins. The difference is $44.8 = (a/R)(1/200 - 1/400)$, so $a/R = \qty{17900}{K.cm^3/mol}$. This gives $a = 0.0179 \times 8.314 = \qty{0.149}{Pa.m^6/mol^2}$ and $b = 9.1 + 44.8 = \qty{53.9}{cm^3/mol}$.
 
 (c) $53.9 - 17920/300 = \qty{-5.8}{cm^3/mol}$ and $53.9 - 17920/600 = \qty{24.0}{cm^3/mol}$. The measured values are $-4.6$ and \qty{21.1}{cm^3/mol}. Two constants that fit the cold gas come close in the hot gas too. But they are not the constants of @tbl:rgs-ab, which fit the critical point. No single pair fits everything.
 :::

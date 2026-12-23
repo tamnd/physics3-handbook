@@ -651,12 +651,12 @@
 - id: joule-thomson-effect
   term:
     en: Joule-Thomson effect
-  home: T1/13-real-gases
+  home: T1/13-real-gases/05-rgs-joule-thomson
   prerequisites: [enthalpy]
 - id: inversion-temperature
   term:
     en: inversion temperature
-  home: T1/13-real-gases
+  home: T1/13-real-gases/05-rgs-joule-thomson
   prerequisites: [joule-thomson-effect]
 # Chapter 14, 14-statistics
 - id: microstate

@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "379d07b9"
+source_hash: "b9a139ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ nên 0,706 số mol là chất lỏng. Chất lỏng của một mol chiếm $0{
 
 ## Ở lại trên chỗ uốn một lúc
 
-Những phần của chỗ uốn nằm giữa đoạn nằm ngang và cực đại, hoặc cực tiểu, không phải là vô nghĩa. Ở đó áp suất giảm khi thể tích tăng, nên những xáo trộn nhỏ tự tắt đi. Chỉ có việc tách thành hai pha mới hạ thấp được $F$ thêm nữa, và việc ấy cần một khởi đầu: giọt đầu tiên, hoặc bọt đầu tiên. Nếu lượng chất sạch và yên tĩnh, nó có thể chờ ở đó rất lâu. Một trạng thái như thế gọi là **giả bền**.
+Những phần của chỗ uốn nằm giữa đoạn nằm ngang và cực đại, hoặc cực tiểu, không phải là vô nghĩa. Ở đó áp suất giảm khi thể tích tăng, nên những xáo trộn nhỏ tự tắt đi. Chỉ có việc tách thành hai pha mới hạ thấp được $F$ thêm nữa, và việc ấy cần một khởi đầu: giọt đầu tiên, hoặc bọt đầu tiên. Nếu lượng chất sạch và yên tĩnh, nó có thể chờ ở đó rất lâu. Một trạng thái như thế gọi là *giả bền*.
 
 Bạn đã thấy cả hai loại. Nước sạch trong một chiếc cốc nhẵn đặt trong lò vi sóng có thể vượt quá \qty{100}{°C} mà không sôi, rồi sôi trào lên khi chiếc thìa chạm vào. Không khí ẩm rất sạch có thể bị làm lạnh xuống dưới xa điểm mà đáng lẽ sương phải đọng lại. Đường đi của một hạt chuyển động nhanh hiện ra trong đó thành một vệt giọt nước. Cực tiểu của chỗ uốn thậm chí có thể nằm dưới số không. Một chất lỏng có thể bị kéo căng như sợi dây, và cây cối làm điều đó với nước trong thân của chúng mỗi ngày nắng.
 

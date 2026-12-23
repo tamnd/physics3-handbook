@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/13-real-gases/solutions.md
-source_hash: "218aa77b"
+source_hash: "143c741f"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ reviewed_by: ""
 ::: solution exr:rgs-boyle-data
 (a) Giữa 300 và \qty{400}{K}, đoạn thẳng tăng $9{,}1 + 4{,}6 = \qty{13.7}{cm^3/mol}$. Nó tới số không sau $4{,}6/13{,}7 = 0{,}34$ quãng đường, ở \qty{334}{K}. Đường cong thật bị uốn, và nó qua số không ở \qty{326}{K}.
 
-(b) Hai phương trình là $-35{,}7 = b - (a/R)/200$ và $9{,}1 = b - (a/R)/400$, tính theo \unit{cm^3/mol} và kelvin. Hiệu của chúng là $44{,}8 = (a/R)(1/200 - 1/400)$, nên $a/R = \qty{17900}{cm^3.K/mol}$. Từ đó $a = 0{,}0179 \times 8{,}314 = \qty{0.149}{Pa.m^6/mol^2}$ và $b = 9{,}1 + 44{,}8 = \qty{53.9}{cm^3/mol}$.
+(b) Hai phương trình là $-35{,}7 = b - (a/R)/200$ và $9{,}1 = b - (a/R)/400$, tính theo \unit{cm^3/mol} và kelvin. Hiệu của chúng là $44{,}8 = (a/R)(1/200 - 1/400)$, nên $a/R = \qty{17900}{K.cm^3/mol}$. Từ đó $a = 0{,}0179 \times 8{,}314 = \qty{0.149}{Pa.m^6/mol^2}$ và $b = 9{,}1 + 44{,}8 = \qty{53.9}{cm^3/mol}$.
 
 (c) $53{,}9 - 17920/300 = \qty{-5.8}{cm^3/mol}$ và $53{,}9 - 17920/600 = \qty{24.0}{cm^3/mol}$. Các giá trị đo được là $-4{,}6$ và \qty{21.1}{cm^3/mol}. Hai hằng số khớp với khí lạnh cũng cho kết quả gần đúng ở khí nóng. Nhưng chúng không phải là các hằng số của @tbl:rgs-ab, vốn khớp với điểm tới hạn. Không có một cặp nào khớp với mọi thứ.
 :::

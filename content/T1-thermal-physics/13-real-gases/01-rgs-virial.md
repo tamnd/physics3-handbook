@@ -6,7 +6,7 @@ A hydrogen car carries its fuel in a tank of \qty{125}{L} at \qty{700}{bar}. The
 
 ## One number for the deviation
 
-Everything in this chapter concerns one mole, so we use the **molar volume** $V_\mathrm{m} = V/n$. For an ideal gas $pV_\mathrm{m} = RT$. For a real gas we measure the ratio of the two sides.
+Everything in this chapter concerns one mole, so we use the *molar volume* $V_\mathrm{m} = V/n$. For an ideal gas $pV_\mathrm{m} = RT$. For a real gas we measure the ratio of the two sides.
 
 ::: definition def:rgs-compressibility (Compressibility factor)
 The **compressibility factor** of a gas is
@@ -34,7 +34,7 @@ How should $Z$ depend on the density? An effect that needs two molecules close t
 ::: definition def:rgs-virial (Virial expansion)
 The **virial expansion** of a gas is the series
 $$ \frac{pV_\mathrm{m}}{RT} = 1 + \frac{B}{V_\mathrm{m}} + \frac{C}{V_\mathrm{m}^2} + \cdots $$ {#eq:rgs-virial}
-The coefficients $B$, $C$ and so on depend on the gas and on the temperature, but not on the density. $B$ is the **second virial coefficient**. It is a volume for each mole.
+The coefficients $B$, $C$ and so on depend on the gas and on the temperature, but not on the density. $B$ is the *second virial coefficient*. It is a volume for each mole.
 :::
 
 You have met $B$ in Chapter 2, where the law read $Z = 1 + Bp/(RT)$. That is the first step of the same series, since at low density $1/V_\mathrm{m}$ is nearly $p/(RT)$. It gives $B$ a plain meaning. Multiply by $RT/p$ and the first step becomes
@@ -60,7 +60,7 @@ The second virial coefficient of five gases against the temperature, worked out 
 Slow molecules stay near one another for longer, and the attraction has time to act. That is the cold side of the graph. Fast molecules hardly notice the attraction, but they cannot run through each other. That is the warm side. In between lies a temperature at which the two effects cancel.
 
 ::: definition def:rgs-boyle (Boyle temperature)
-The **Boyle temperature** $T_\mathrm{B}$ of a gas is the temperature at which its second virial coefficient is zero.
+The *Boyle temperature* $T_\mathrm{B}$ of a gas is the temperature at which its second virial coefficient is zero.
 :::
 
 At its Boyle temperature a gas follows the ideal law up to fairly high pressures. For nitrogen $T_\mathrm{B} = \qty{326}{K}$, not far from the temperature of your room, and that is a piece of luck for all who weigh and measure air. For helium it is \qty{24}{K}, and for methane \qty{509}{K}.

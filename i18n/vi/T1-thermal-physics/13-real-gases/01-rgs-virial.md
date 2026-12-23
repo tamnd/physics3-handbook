@@ -1,7 +1,7 @@
 ---
 title: Khác khí lí tưởng bao xa
 source: content/T1-thermal-physics/13-real-gases/01-rgs-virial.md
-source_hash: "77f7f5e0"
+source_hash: "93ea962b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một chiếc xe chạy hiđrô mang nhiên liệu trong bình \qty{125}{L} ở 
 
 ## Một con số cho độ lệch
 
-Mọi điều trong chương này đều tính cho một mol, nên ta dùng **thể tích mol** $V_\mathrm{m} = V/n$. Với khí lí tưởng, $pV_\mathrm{m} = RT$. Với khí thực, ta đo tỉ số của hai vế.
+Mọi điều trong chương này đều tính cho một mol, nên ta dùng *thể tích mol* $V_\mathrm{m} = V/n$. Với khí lí tưởng, $pV_\mathrm{m} = RT$. Với khí thực, ta đo tỉ số của hai vế.
 
 ::: definition def:rgs-compressibility (Hệ số nén)
 **Hệ số nén** của một chất khí là
@@ -38,7 +38,7 @@ $Z$ phải phụ thuộc vào mật độ như thế nào? Một tác động c�
 ::: definition def:rgs-virial (Khai triển virial)
 **Khai triển virial** của một chất khí là chuỗi
 $$ \frac{pV_\mathrm{m}}{RT} = 1 + \frac{B}{V_\mathrm{m}} + \frac{C}{V_\mathrm{m}^2} + \cdots $$ {#eq:rgs-virial}
-Các hệ số $B$, $C$ và tiếp theo phụ thuộc vào chất khí và nhiệt độ, nhưng không phụ thuộc vào mật độ. $B$ là **hệ số virial thứ hai**. Nó là một thể tích tính cho mỗi mol.
+Các hệ số $B$, $C$ và tiếp theo phụ thuộc vào chất khí và nhiệt độ, nhưng không phụ thuộc vào mật độ. $B$ là *hệ số virial thứ hai*. Nó là một thể tích tính cho mỗi mol.
 :::
 
 Bạn đã gặp $B$ ở Chương 2, trong công thức $Z = 1 + Bp/(RT)$. Đó là bước đầu của cùng chuỗi này, vì khi khí loãng, $1/V_\mathrm{m}$ gần bằng $p/(RT)$. Nó cho $B$ một ý nghĩa rõ ràng. Nhân với $RT/p$, bước đầu trở thành
@@ -64,7 +64,7 @@ Hệ số virial thứ hai của năm chất khí theo nhiệt độ, tính từ
 Phân tử chậm ở gần nhau lâu hơn, và lực hút có thời gian để tác động. Đó là phía lạnh của đồ thị. Phân tử nhanh hầu như không để ý tới lực hút, nhưng chúng không thể chạy xuyên qua nhau. Đó là phía ấm. Ở giữa có một nhiệt độ mà hai tác động bù nhau.
 
 ::: definition def:rgs-boyle (Nhiệt độ Boyle)
-**Nhiệt độ Boyle** $T_\mathrm{B}$ của một chất khí là nhiệt độ mà ở đó hệ số virial thứ hai của nó bằng không.
+*Nhiệt độ Boyle* $T_\mathrm{B}$ của một chất khí là nhiệt độ mà ở đó hệ số virial thứ hai của nó bằng không.
 :::
 
 Ở nhiệt độ Boyle, chất khí tuân theo phương trình khí lí tưởng tới tận những áp suất khá cao. Với nitơ, $T_\mathrm{B} = \qty{326}{K}$, không xa nhiệt độ căn phòng của bạn, và đó là điều may cho tất cả những ai cân đo không khí. Với heli, nó là \qty{24}{K}, còn với metan là \qty{509}{K}.
