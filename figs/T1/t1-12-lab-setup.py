@@ -68,15 +68,15 @@ def lab_setup(a, b):
     a.polygon([(0.78, 1.82), (0.86, 1.82), (0.86, 1.98), (0.78, 1.98)], fill=PLASTIC, color="ink",
               width=style.CTRL)
     top = syringe(a, 1.0, 0.85, 2.25, 1.2, 0.3, bubbles=True)
-    tube(a, [top, (1.0, 2.7), (1.8, 2.7), (1.8, 2.3)])
-    a.rounded_rect(1.6, 1.55, 2.3, 2.25, 0.06, fill=AIR, color="ink", width=style.VECTOR)
-    a.polygon([(1.57, 2.25), (2.33, 2.25), (2.33, 2.33), (1.57, 2.33)], fill=tint("muted", 0.5), color="ink",
+    tube(a, [top, (1.0, 2.7), (1.7, 2.7), (1.7, 2.3)])
+    a.rounded_rect(1.52, 1.55, 2.38, 2.25, 0.06, fill=AIR, color="ink", width=style.VECTOR)
+    a.polygon([(1.49, 2.25), (2.41, 2.25), (2.41, 2.33), (1.49, 2.33)], fill=tint("muted", 0.5), color="ink",
               width=style.CTRL)
-    a.path([(2.08, 2.25), (2.08, 2.05)], color="ink", width=style.CTRL)
-    a.polygon([(1.98, 1.88), (2.18, 1.88), (2.18, 2.05), (1.98, 2.05)], fill="white", color="ink",
+    a.path([(1.95, 2.25), (1.95, 2.05)], color="ink", width=style.CTRL)
+    a.polygon([(1.85, 1.88), (2.05, 1.88), (2.05, 2.05), (1.85, 2.05)], fill="white", color="ink",
               width=style.VECTOR)
-    a.text((2.08, 1.88), "BMP280", pos="below", gap=2, size="footnotesize")
-    a.path([(2.08, 2.33), (2.08, 2.6), (2.6, 2.6)], color="ink", width=style.CTRL)
+    a.text((1.95, 1.88), "BMP280", pos="below", gap=2, size="footnotesize")
+    a.path([(1.95, 2.33), (1.95, 2.6), (2.6, 2.6)], color="ink", width=style.CTRL)
     a.rounded_rect(2.6, 2.4, 3.3, 2.8, 0.05, fill=tint("muted", 0.85), color="ink", width=style.VECTOR)
     a.text((2.95, 2.6), "Arduino")
     a.polygon([(2.4, 0.0), (3.1, 0.0), (3.1, 0.7), (2.4, 0.7)], fill=WATER, color=WATER, width=style.CTRL)
@@ -85,7 +85,7 @@ def lab_setup(a, b):
     a.polygon([(2.72, 0.15), (2.78, 0.15), (2.78, 0.45), (2.72, 0.45)], fill=tint("muted", 0.45), color="ink",
               width=style.CTRL)
     a.text((1.15, 1.35), "hot water", pos="right", gap=3)
-    a.text((2.78, 0.95), "probe", pos="right", gap=3)
+    a.text((2.72, 1.12), "probe", pos="left", gap=3)
     a.text((0.78, 1.6), "syringe", pos="left", gap=3)
     a.caption = "the kit"
     t1 = syringe(b, 0.5, 0.3, 2.0, 1.63, 0.3)
