@@ -1,7 +1,7 @@
 ---
 title: Những sai lầm thường gặp về thiên hà và định luật Hubble
 source: content/A1-astronomy/11-galaxies-and-hubble-law/07-hub-misconceptions.md
-source_hash: "798a530a"
+source_hash: "ca0021aa"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: misconception mis:hub-andromeda (Andromeda ra xa như các thiên hà khác)
-"Mọi thiên hà đều ra xa ta, nên Andromeda cũng vậy." Tinh vân xoắn ốc đầu tiên được đo vận tốc lại tiến về phía ta. Các tấm kính ảnh năm 1912 của Slipher cho M31 tiến lại với vận tốc 284 đến $\qty{308}{km/s}$ [@slipher1913], và giá trị ngày nay là $\qty{300}{km/s}$ [@mcconnachie2012]. Vận tốc ấy có phần đến từ chuyển động của Mặt Trời quanh Ngân Hà. Khi bỏ phần đó đi, M31 tiến về Ngân Hà với $\qty{109.3}{km/s} \pm \qty{4.4}{km/s}$, gần như trực diện [@vandermarel2012]. Định luật Hubble đúng ở bên ngoài Nhóm Địa phương. Ở khoảng cách của M31, định luật chỉ cho chừng $\qty{55}{km/s}$, và lực hút giữa hai thiên hà thắng thế.
+"Mọi thiên hà đều ra xa ta, nên Andromeda cũng vậy." Tinh vân xoắn ốc đầu tiên được đo vận tốc lại tiến về phía ta, @sec:hub-hubble-law. Các tấm kính ảnh năm 1912 của Slipher cho M31 tiến lại với vận tốc 284 đến $\qty{308}{km/s}$ [@slipher1913], và giá trị ngày nay là $\qty{300}{km/s}$ [@mcconnachie2012]. Vận tốc ấy có phần đến từ chuyển động của Mặt Trời quanh Ngân Hà. Khi bỏ phần đó đi, M31 tiến về Ngân Hà với $\qty{109.3}{km/s} \pm \qty{4.4}{km/s}$, gần như trực diện [@vandermarel2012]. Định luật Hubble đúng ở bên ngoài Nhóm Địa phương. Ở khoảng cách của M31, định luật chỉ cho chừng $\qty{55}{km/s}$, và lực hút giữa hai thiên hà thắng thế.
 :::
 
 ::: misconception mis:hub-inside (Các thiên hà là những cụm sao bên trong Ngân Hà)
@@ -25,9 +25,9 @@ reviewed_by: ""
 :::
 
 ::: misconception mis:hub-doppler (Dịch chuyển đỏ là dịch chuyển Doppler ở mọi khoảng cách)
-"Dịch chuyển đỏ luôn đo tốc độ xuyên qua không gian, $v = c z$." Với các thiên hà của chương này, có $z$ dưới chừng 0,1, công thức $v = c z$ của @eq:spc-radial-velocity dùng tốt. Xa hơn, công thức thất bại. Ở $z = 0{,}1$, hiệu chỉnh bậc nhất đã là 8 phần trăm, và hiệu chỉnh này nâng kết quả khớp của @fig:hub-modern-law từ 73,39 lên 75,77. Thiên hà 4590 của @fig:hub-opening có $z = 8{,}50$ [@carnall2023], nên $c z$ sẽ gấp 8,5 lần tốc độ ánh sáng. Chương 12 hiểu $1 + z$ là thừa số mà không gian đã giãn ra trong lúc ánh sáng đi.
+"Dịch chuyển đỏ luôn đo tốc độ xuyên qua không gian, $v = c z$." Với các thiên hà của chương này, có $z$ dưới chừng 0,1, công thức $v = c z$ của @eq:spc-radial-velocity dùng tốt. Xa hơn, công thức thất bại, @sec:hub-hubble-law. Ở $z = 0{,}1$, hiệu chỉnh bậc nhất đã là 8 phần trăm, và hiệu chỉnh này nâng kết quả khớp của @fig:hub-modern-law từ 73,39 lên 75,77. Thiên hà 4590 của @fig:hub-opening có $z = 8{,}50$ [@carnall2023], nên $c z$ sẽ gấp 8,5 lần tốc độ ánh sáng. Chương 12 hiểu $1 + z$ là thừa số mà không gian đã giãn ra trong lúc ánh sáng đi.
 :::
 
 ::: misconception mis:hub-first (Hubble là người đầu tiên thấy sự giãn nở)
-"Hubble đã phát hiện ra rằng vũ trụ giãn nở." Những người khác đã đi trước ông. Đến năm 1917, Slipher đã thấy 21 trong 25 tinh vân xoắn ốc của ông ra xa [@slipher1917, p. 405]. Năm 1927, Lemaître suy ra vũ trụ giãn nở từ lí thuyết của Einstein. Ông thấy vận tốc tỉ lệ với khoảng cách, với $\qty{625}{km/(s Mpc)}$ từ 42 tinh vân [@lemaitre1927; @lemaitre2013, p. 1643]. Năm 1929, Hubble thêm khoảng cách, với các vận tốc phần lớn do Slipher đo, và định luật trở nên vững chắc [@hubble1929; @luminet2013]. Năm 1931, Lemaître tự dịch bài báo của mình sang tiếng Anh và bỏ đoạn chứa giá trị hằng số của ông [@luminet2013]. Hubble không khẳng định vũ trụ giãn nở vào năm 1929, và ông còn hoài nghi điều đó trong nhiều năm [@luminet2013].
+"Hubble đã phát hiện ra rằng vũ trụ giãn nở." Những người khác đã đi trước ông. Đến năm 1917, Slipher đã thấy 21 trong 25 tinh vân xoắn ốc của ông ra xa [@slipher1917, p. 405]. Năm 1927, Lemaître suy ra vũ trụ giãn nở từ lí thuyết của Einstein, @sec:hub-hubble-law. Ông thấy vận tốc tỉ lệ với khoảng cách, với $\qty{625}{km/(s Mpc)}$ từ 42 tinh vân [@lemaitre1927; @lemaitre2013, p. 1643]. Năm 1929, Hubble thêm khoảng cách, với các vận tốc phần lớn do Slipher đo, và định luật trở nên vững chắc [@hubble1929; @luminet2013]. Năm 1931, Lemaître tự dịch bài báo của mình sang tiếng Anh và bỏ đoạn chứa giá trị hằng số của ông [@luminet2013]. Hubble không khẳng định vũ trụ giãn nở vào năm 1929, và ông còn hoài nghi điều đó trong nhiều năm [@luminet2013].
 :::
