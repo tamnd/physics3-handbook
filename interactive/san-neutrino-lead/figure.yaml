@@ -1,0 +1,47 @@
+# F1, chapter 12, fig:san-bounds. The part (v - c)/c on a log axis, as figs/F1/f1-12-bounds.py, with a second axis
+# of the time by which a neutrino faster than light by this part would arrive before the light of SN 1987A, after
+# T = 5.10e12 s (pietrzynski2019). The reader moves a marker along the axis. The shaded region is ruled out: there
+# the lead is more than the 3.04 h from the first neutrino to the photographs (fiorillo2023, kunkel1987). At the
+# start the marker is at the first claim of OPERA, 2.48e-5 (opera2011).
+inputs:
+  - key: lg
+    label:
+      en: "Power of ten, log<sub>10</sub> of (<var>v</var> − <var>c</var>)/<var>c</var>"
+      vi: "Lũy thừa của 10, log<sub>10</sub> của (<var>v</var> − <var>c</var>)/<var>c</var>"
+    min: -10
+    max: -4
+    step: 0.01
+    start: -4.61
+readout:
+  - key: h
+    label:
+      en: "lead over the light"
+      vi: "thời gian đi trước ánh sáng"
+    unit: "h"
+    digits: 1
+  - key: d
+    label:
+      en: "in days"
+      vi: "tính bằng ngày"
+    unit: ""
+    digits: 1
+say:
+  opera:
+    en: "This is the first claim of OPERA. The neutrinos of SN 1987A would have come {d} days, about 4 years, before the light. They came about 3 hours before it."
+    vi: "Đây là kết quả ban đầu của OPERA. Các neutrino của SN 1987A lẽ ra đã đến trước ánh sáng {d} ngày, khoảng 4 năm. Thực tế chúng đến trước nó khoảng 3 giờ."
+  ruled:
+    en: "Neutrinos faster than light by this part would come {h} h before the light. The first neutrinos came only 3.04 h before the photographs, so SN 1987A rules this speed out."
+    vi: "Các neutrino nhanh hơn ánh sáng một phần như vậy sẽ đến trước ánh sáng {h} giờ. Các neutrino đầu tiên chỉ đến trước các bức ảnh 3,04 giờ, nên SN 1987A loại trừ tốc độ này."
+  allowed:
+    en: "Neutrinos faster than light by this part would come {h} h before the light, within the 3.04 h before the photographs. SN 1987A cannot rule this speed out."
+    vi: "Các neutrino nhanh hơn ánh sáng một phần như vậy sẽ đến trước ánh sáng {h} giờ, trong khoảng 3,04 giờ trước các bức ảnh. SN 1987A không loại trừ được tốc độ này."
+checks:
+  # The start, near the claim of OPERA, 2.48e-5: about 1450 days, 4 years
+  - in: {}
+    out: {h: 34803.38211918233, d: 1450.140921632597, say: opera}
+  # 1e-8: 14 h, more than the 3.04 h, so ruled out
+  - in: {lg: -8}
+    out: {h: 14.178211476235198, say: ruled}
+  # 1e-9: 1.4 h, inside the bound of eq:san-lab-light, 2.1e-9
+  - in: {lg: -9}
+    out: {h: 1.4178211476235196, d: 0.05907588115097999, say: allowed}
