@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-03-lab-plot.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$\text{energy}\;(\mathrm{J})$': '$\text{năng lượng}\;(\mathrm{J})$'
+'$K$': '$K$'
+'$U_g$': '$U_g$'
+'$K + U_g$': '$K + U_g$'
+'A graph of energy in joules, from 0 to 1.25, against the time t in seconds, from 0 to 0.6. Eleven dots of K rise along a curve from near 0 at 0.05 seconds to about 0.84 joules at 0.55 seconds. Eleven dots of U_g fall from about 1.12 to 0.30 joules. Eleven squares of K + U_g lie along a dashed horizontal line at 1.128 joules, with error bars that grow from about 0.005 to 0.025 joules; every error bar reaches the dashed line.': 'Đồ thị năng lượng tính bằng jun, từ 0 đến 1,25, theo thời gian t tính bằng giây, từ 0 đến 0,6. Mười một chấm của K đi lên theo một đường cong từ gần 0 ở 0,05 giây đến khoảng 0,84 jun ở 0,55 giây. Mười một chấm của U_g đi xuống từ khoảng 1,12 đến 0,30 jun. Mười một ô vuông của K + U_g nằm dọc theo một đường nằm ngang nét đứt ở 1,128 jun, với các thanh sai số lớn dần từ khoảng 0,005 đến 0,025 jun; mọi thanh sai số đều chạm tới đường nét đứt.'

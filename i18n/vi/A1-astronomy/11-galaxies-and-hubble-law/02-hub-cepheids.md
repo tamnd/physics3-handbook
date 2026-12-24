@@ -66,10 +66,10 @@ Năm 1913, Ejnar Hertzsprung dùng chuyển động riêng của các sao Cephei
 
 Ngày nay Gaia đo trực tiếp thị sai của hàng trăm sao Cepheid trong Ngân Hà. @fig:hub-pl-gaia dùng 230 sao trong số đó, mỗi sao có thị sai lớn hơn sai số ít nhất mười lần [@cruzreyes2023; @vallenari2023]. Với thị sai $\varpi$ tính bằng mili giây cung, @eq:dst-parallax và @eq:dst-distance-modulus cho cấp sao tuyệt đối
 $$ M_V = m_V - A_V + 5 \log_{10}\varpi - 10 , $$ {#eq:hub-mv-parallax}
-trong đó $A_V$ là độ mờ đi do bụi. Ở đây $A_V = 3{,}1\,E(B-V)$, từ độ đỏ hóa $E(B-V)$ của mỗi sao, là lượng mà bụi đã làm tăng chỉ số màu $B - V$ (@sec:hrd-colour-temperature) [@groenewegen2018].
+trong đó $A_V$ là độ tắt sáng do bụi. Ở đây $A_V = 3{,}1\,E(B-V)$, từ độ dư màu $E(B-V)$ của mỗi sao, là lượng mà bụi đã làm tăng chỉ số màu $B - V$ (@sec:hrd-colour-temperature) [@groenewegen2018].
 
 ::: figure fig:hub-pl-gaia {fig=a1-11-pl-gaia width=0.8}
-Định luật Leavitt cho 230 sao Cepheid của Ngân Hà: cấp sao tuyệt đối $M_V$ theo @eq:hub-mv-parallax, vẽ theo $\log_{10}(P/\qty{1}{d})$, sáng hơn ở phía trên. Các thị sai là của Gaia DR3 [@vallenari2023] với hiệu chỉnh mà Cruz Reyes và Anderson dùng [@cruzreyes2023], mỗi thị sai lớn ít nhất gấp mười lần sai số. Các cấp sao và độ đỏ hóa lấy từ Groenewegen [@groenewegen2018], trong bộ dữ liệu `cepheids-gaia`. Các thanh là sai số chỉ do thị sai. Đường liền là đường khớp @eq:hub-period-luminosity, và đường nét đứt là định luật của Cruz Reyes và Anderson [@cruzreyes2023, Table 11]. Z Lac được đánh dấu.
+Định luật Leavitt cho 230 sao Cepheid của Ngân Hà: cấp sao tuyệt đối $M_V$ theo @eq:hub-mv-parallax, vẽ theo $\log_{10}(P/\qty{1}{d})$, sáng hơn ở phía trên. Các thị sai là của Gaia DR3 [@vallenari2023] với hiệu chỉnh mà Cruz Reyes và Anderson dùng [@cruzreyes2023], mỗi thị sai lớn ít nhất gấp mười lần sai số. Các cấp sao và độ dư màu lấy từ Groenewegen [@groenewegen2018], trong bộ dữ liệu `cepheids-gaia`. Các thanh là sai số chỉ do thị sai. Đường liền là đường khớp @eq:hub-period-luminosity, và đường nét đứt là định luật của Cruz Reyes và Anderson [@cruzreyes2023, Table 11]. Z Lac được đánh dấu.
 :::
 
 Các điểm nằm dọc một đường thẳng với độ tản 0,32 cấp sao. Một đường khớp bình phương tối thiểu có trọng số cho một định luật nay đã được đo, chứ không phải giả định.
