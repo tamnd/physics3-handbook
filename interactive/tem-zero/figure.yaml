@@ -1,0 +1,63 @@
+# T1, chapter 1, fig:tem-absolute-zero. The pressure of a gas at a fixed volume is p = p0 (1 + θ/273.15), where p0 is
+# its pressure in melting ice. The start value, 80 kPa, is the middle filling of the still picture
+# figs/T1/t1-01-absolute-zero.py; the fillings of 40 and 120 kPa stay in the picture as thin lines. The pressures from
+# 0 to 100 °C are the measured range.
+inputs:
+  - key: p0
+    label:
+      en: "Pressure in melting ice (kPa)"
+      vi: "Áp suất trong nước đá đang tan (kPa)"
+    min: 20
+    max: 120
+    step: 5
+    start: 80
+  - key: th
+    label:
+      en: "Celsius temperature, <var>θ</var> (°C)"
+      vi: "Nhiệt độ Celsius, <var>θ</var> (°C)"
+    min: -273
+    max: 100
+    step: 1
+    start: 100
+readout:
+  - key: p
+    label:
+      en: "Pressure on the line"
+      vi: "Áp suất trên đường thẳng"
+    unit: "kPa"
+    digits: 1
+  - key: slope
+    label:
+      en: "Slope of the line"
+      vi: "Độ dốc của đường thẳng"
+    unit: "kPa/K"
+    digits: 3
+  - key: zero
+    label:
+      en: "The line meets zero pressure at"
+      vi: "Đường thẳng tới áp suất không tại"
+    unit: "°C"
+    digits: 2
+say:
+  measured:
+    en: "From melting ice to boiling water the pressure can be measured. It rises by {slope} kPa for each kelvin."
+    vi: "Từ nước đá đang tan tới nước sôi, áp suất đo được. Nó tăng {slope} kPa cho mỗi kelvin."
+  below:
+    en: "Below the measured range we follow the line down, here to {p} kPa. A real gas condenses somewhere on the way."
+    vi: "Dưới khoảng đã đo, ta kéo dài đường thẳng xuống, ở đây tới {p} kPa. Khí thực sẽ ngưng tụ ở đâu đó trên đường xuống."
+  zero:
+    en: "The line has all but reached its end. It meets zero pressure at {zero} °C, and a change of the filling does not move that point."
+    vi: "Đường thẳng đã gần chạm điểm cuối. Nó tới áp suất không tại {zero} °C, và đổi lượng khí nạp không làm điểm đó xê dịch."
+checks:
+  # 80 kPa in melting ice gives 80 x 373.15/273.15 = 109.3 kPa in boiling water
+  - in: {}
+    out: {p: 109.2879370309354, slope: 0.29287937030935385, zero: -273.15, say: measured}
+  # a filling of 40 kPa, half of the first: half of the pressure and of the slope, and the same zero
+  - in: {p0: 40}
+    out: {p: 54.6439685154677, slope: 0.14643968515467692, zero: -273.15, say: measured}
+  # 80 kPa at -100 °C: 80 x 173.15/273.15 = 50.7 kPa
+  - in: {th: -100}
+    out: {p: 50.71206296906461, say: below}
+  # one step from the end of the line
+  - in: {th: -273, p0: 120}
+    out: {p: 0.06589785831959905, zero: -273.15, say: zero}

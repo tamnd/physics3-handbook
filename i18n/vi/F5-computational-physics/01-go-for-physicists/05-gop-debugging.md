@@ -88,7 +88,7 @@ func TestLateLanding(t *testing.T) {
 
 ## Những lỗi mà vet tìm ra
 
-Lệnh `go vet ./F5/...` đọc mã để tìm những chỗ sai biên dịch được nhưng gần như luôn là sai. Một lỗi hay gặp là một động từ của `Printf` không hợp với giá trị của nó. Hãy viết `%d` cho tỉ số `r` trong `TestOrder`, và vet đáp lại
+Lệnh `go vet ./F5/...` đọc mã để tìm những chỗ sai biên dịch được nhưng gần như luôn là sai. Một lỗi hay gặp là một mã định dạng của `Printf` không hợp với giá trị của nó. Hãy viết `%d` cho tỉ số `r` trong `TestOrder`, và vet đáp lại
 
 ```text
 F5/fall/fall_test.go:73:45: (*testing.common).Errorf format %d has arg r of wrong type float64

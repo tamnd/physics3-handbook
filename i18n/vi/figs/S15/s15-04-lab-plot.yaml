@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-04-lab-plot.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$\text{energy}\;(\mathrm{mJ})$': '$\text{năng lượng}\;(\mathrm{mJ})$'
+'$88.7\,\mathrm{mJ}$': '$88{,}7\,\mathrm{mJ}$'
+'$K$': '$K$'
+'$U_g$': '$U_g$'
+'$K + U_g$': '$K + U_g$'
+'A graph of energy in millijoules, from 0 to 120, against the time t in seconds, from 0 to 4. Dots of K rise and fall between 0 and about 88 millijoules, with peaks at about 0.5, 1.5, 2.5 and 3.5 seconds. Dots of U_g rise and fall between 0 and about 88 millijoules, with peaks at about 0, 1, 2, 3 and 4 seconds. Squares of K + U_g, with error bars, stay between about 82 and 89 millijoules, close to a dashed line at 88.7 millijoules, and dip a little near each peak of K. A key above the graph names the dots and the squares.': 'Đồ thị năng lượng tính bằng milijun, từ 0 đến 120, theo thời gian t tính bằng giây, từ 0 đến 4. Các chấm của K tăng rồi giảm giữa 0 và khoảng 88 milijun, với các đỉnh ở khoảng 0,5, 1,5, 2,5 và 3,5 giây. Các chấm của U_g tăng rồi giảm giữa 0 và khoảng 88 milijun, với các đỉnh ở khoảng 0, 1, 2, 3 và 4 giây. Các ô vuông của K + U_g, có thanh sai số, nằm giữa khoảng 82 và 89 milijun, gần một đường nét đứt ở 88,7 milijun, và hơi trũng xuống gần mỗi đỉnh của K. Một chú giải phía trên đồ thị gọi tên các chấm và các ô vuông.'

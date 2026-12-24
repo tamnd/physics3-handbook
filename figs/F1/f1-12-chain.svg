@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="83.34pt" viewBox="0 0 377.57 83.34">
 <!-- figure f1-12-chain from figs/F1/f1-12-chain.py, function chain; fig:san-chain -->
-<metadata id="m3-figure">{"name": "f1-12-chain", "source": "figs/F1/f1-12-chain.py", "function": "chain", "labels": ["fig:san-chain"], "sha256": "a799253e5c38c271f9eb3a206b9a16dc7752acbe0489ffff7c7d550c085ecc34", "alt": "Four rounded boxes in a row joined by arrows. The first box reads program Small Forces. An arrow marked lbf s goes to the second box, the file, with numbers and no units. Under the file a note reads: the interface asked for N s. An arrow in the accent marked as N s goes to the third box, the navigation software. Above this arrow a label in the accent reads each push 4.45 times too small. An arrow goes on to the fourth box, the predicted path, too high."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-chain", "source": "figs/F1/f1-12-chain.py", "function": "chain", "labels": ["fig:san-chain"], "sha256": "1a9f7f9a6284055b0c755653536f5ef855d877312afde4f0527bcc2fefc042fa", "alt": "Four rounded boxes in a row joined by arrows. The first box reads program Small Forces. An arrow marked lbf s goes to the second box, the file, with numbers and no units. Under the file a note reads: the interface asked for N s. An arrow in the accent marked as N s goes to the third box, the navigation software. Above this arrow a label in the accent reads each push 4.45 times too small. An arrow goes on to the fourth box, the predicted path, too high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

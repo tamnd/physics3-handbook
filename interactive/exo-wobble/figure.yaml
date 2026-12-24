@@ -1,0 +1,87 @@
+# A1, chapter 13, fig:exo-velocity-curve (sec:exo-wobble). The radial velocity of a star of one solar mass with one
+# planet on a circular orbit. The reader sets the mass of the planet, the period and the inclination; the mass and the
+# period move on log scales. The model is eq:exo-k with Kepler's third law; the start values are Jupiter, which gives
+# K = 12.5 m/s as in ex:exo-sun-k.
+inputs:
+  - key: lm
+    label:
+      en: "Mass of the planet, log<sub>10</sub>(<var>m</var> / <var>M</var><sub>J</sub>)"
+      vi: "Khối lượng hành tinh, log<sub>10</sub>(<var>m</var> / <var>M</var><sub>J</sub>)"
+    min: -2.5
+    max: 1
+    step: 0.01
+    start: 0
+  - key: lP
+    label:
+      en: "Period, log<sub>10</sub>(<var>P</var> / 1 day)"
+      vi: "Chu kì, log<sub>10</sub>(<var>P</var> / 1 ngày)"
+    min: 0
+    max: 4
+    step: 0.01
+    start: 3.637
+  - key: i
+    label:
+      en: "Inclination, <var>i</var> (°)"
+      vi: "Độ nghiêng, <var>i</var> (°)"
+    min: 5
+    max: 90
+    step: 1
+    start: 90
+readout:
+  - key: K
+    label:
+      en: "Semi-amplitude, <var>K</var>"
+      vi: "Bán biên độ, <var>K</var>"
+    unit: "m/s"
+    digits: 3
+  - key: P_d
+    label:
+      en: "Period, <var>P</var>"
+      vi: "Chu kì, <var>P</var>"
+    unit: "d"
+    digits: 1
+  - key: a
+    label:
+      en: "Radius of the orbit, <var>a</var>"
+      vi: "Bán kính quỹ đạo, <var>a</var>"
+    unit: "au"
+    digits: 3
+  - key: msini
+    label:
+      en: "Minimum mass, <var>m</var> sin <var>i</var>"
+      vi: "Khối lượng tối thiểu, <var>m</var> sin <var>i</var>"
+    unit: "M<sub>J</sub>"
+    digits: 4
+say:
+  big:
+    en: "The star swings by {K_en}. A spectrograph good to a few metres per second sees this swing well."
+    vi: "Ngôi sao lắc lư với {K_vi}. Một máy quang phổ chính xác tới vài mét trên giây thấy rõ sự lắc lư này."
+  mid:
+    en: "The star swings by {K_en}. HARPS, good to about 1 m/s, can find it from many nights of data."
+    vi: "Ngôi sao lắc lư với {K_vi}. HARPS, chính xác tới khoảng 1 m/s, có thể tìm ra nó từ dữ liệu của nhiều đêm."
+  small:
+    en: "The star swings by {K_en}, less than 1 m/s. This needs a spectrograph such as ESPRESSO, built for 0.1 m/s."
+    vi: "Ngôi sao lắc lư với {K_vi}, nhỏ hơn 1 m/s. Cần một máy quang phổ như ESPRESSO, được làm cho mức 0,1 m/s."
+  lost:
+    en: "The star swings by {K_en}, less than 0.1 m/s. The moving surface of the star hides a swing this small."
+    vi: "Ngôi sao lắc lư với {K_vi}, nhỏ hơn 0,1 m/s. Bề mặt chuyển động của ngôi sao che lấp một sự lắc lư nhỏ như vậy."
+# The values come from running the model of figure.js in node: K from eq:exo-k and a from Kepler's third law, with
+# G = 6.674e-11 N m^2/kg^2, M_sun = 1.989e30 kg, M_J = 1.898e27 kg, 1 au = 1.496e11 m and 1 d = 86400 s.
+checks:
+  # Jupiter seen edge on: K = 12.5 m/s, a = 5.20 au (ex:exo-sun-k)
+  - in: {lP: 3.636747}
+    out: {K: 12.455618865515595, a: 5.203162546358814, msini: 1, say: big}
+  # the Earth: K = 0.089 m/s, too small for today's spectrographs
+  - in: {lm: -2.502, lP: 2.562547}
+    out: {K: 0.08947614385357183, a: 0.9999917549391651, say: lost}
+  # 51 Peg b: 0.48 M_J on a 4.23 day orbit, K = 60 m/s
+  - in: {lm: -0.32, lP: 0.626422}
+    out: {K: 60.110580419530955, a: 0.05120496669487212, P_d: 4.230795171186602, say: big}
+  # Jupiter at i = 30 degrees: K and m sin i fall by half
+  - in: {lP: 3.636747, i: 30}
+    out: {K: 6.227809432757796, msini: 0.49999999999999994, say: mid}
+  # the corners of the inputs
+  - in: {lm: 1, lP: 0}
+    out: {K: 2019.020501873121, a: 0.019633882348694204, P_d: 1, say: big}
+  - in: {lm: -2.5, lP: 4, i: 5}
+    out: {K: 0.0025992752014017315, a: 9.08444544549487, say: lost}

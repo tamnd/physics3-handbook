@@ -7,7 +7,7 @@
    the range after the runs done. The commit axis runs from 0 to n + 1, so no bar or mark sits on the edge of the
    panel. */
 phbFigure("gop-bisect", (function () {
-  var W = 400, H = 300, XL = 30, XR = 360, YT = 44, DY = 16, YB = 192;
+  var W = 400, H = 300, XL = 30, XR = 350, YT = 44, DY = 16, YB = 192;
   function f(x) { return Number(x).toFixed(2); }
   function tx(c, x, y, s, anchor) {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +

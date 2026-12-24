@@ -72,7 +72,7 @@ Các phép kiểm thử qua được ở commit 1 và thất bại ở commit 10
 Với một bộ kiểm thử chạy mười phút, phép chia đôi mất 70 phút còn cách tìm chậm mất tới 16 giờ. Với 1000 commit, phép chia đôi cần 10 lần chạy.
 :::
 
-Phép chia đôi dựa trên ba điều kiện. Lỗi phải vào ở một commit và ở lại trong mọi commit sau đó. Phép kiểm thử phải cho cùng một kết luận mỗi lần chạy trên cùng một commit. Và mọi commit phải biên dịch được. Một phép kiểm thử thất bại ngẫu nhiên sẽ đẩy lần tìm đi sai hướng, còn một lỗi lúc có lúc không thì không có commit đầu tiên. Một commit không biên dịch được thì được bỏ qua bằng `git bisect skip`, hoặc bằng một tập lệnh thoát với mã 125. Bản chuyển động của @fig:gop-bisect cho bạn đặt độ dài lịch sử và commit hỏng đầu tiên. Rồi nó cho thấy các commit còn nghi ngờ sau mỗi lần chạy. Nó thử commit ở giữa, làm tròn xuống, nên với 100 commit nó thử 63 trước 64; git chọn ngược lại ở chỗ hoà đó.
+Phép chia đôi dựa trên ba điều kiện. Lỗi phải vào ở một commit và ở lại trong mọi commit sau đó. Phép kiểm thử phải cho cùng một kết luận mỗi lần chạy trên cùng một commit. Và mọi commit phải biên dịch được. Một phép kiểm thử thất bại ngẫu nhiên sẽ đẩy lần tìm đi sai hướng, còn một lỗi lúc có lúc không thì không có commit đầu tiên. Một commit không biên dịch được thì được bỏ qua bằng `git bisect skip`, hoặc bằng một tập lệnh thoát với mã 125. Bản động của @fig:gop-bisect cho bạn đặt độ dài lịch sử và commit hỏng đầu tiên. Rồi nó cho thấy các commit còn nghi ngờ sau mỗi lần chạy. Nó thử commit ở giữa, làm tròn xuống, nên với 100 commit nó thử 63 trước 64; git chọn ngược lại ở chỗ hoà đó.
 
 ## Những lần chạy lặp lại được
 

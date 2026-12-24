@@ -1,7 +1,7 @@
 ---
 title: Nhiệt kế và thang đo của chúng
 source: content/T1-thermal-physics/01-temperature/03-tem-thermometers.md
-source_hash: "c49b3fa4"
+source_hash: "7a58c229"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Một cặp nhiệt điện loại K cho \qty{2.023}{mV} ở \qty{50}{°C} và \
 @fig:tem-scales-disagree cho thấy hiệu giữa mỗi thang và thang của nhiệt kế khí trên toàn khoảng từ 0 đến 100. Mỗi hiệu bằng không tại cả hai điểm cố định, do cách xây dựng các thang, và không hiệu nào bằng không ở giữa chúng. Thang bạch kim đọc cao đến \qty{0.37}{K}, cặp nhiệt điện đọc thấp đến \qty{0.65}{K}, và các thang của điện trở nhiệt lệch hàng chục kelvin. Chất lỏng trong ống thủy tinh cũng mắc cùng lỗi đó: thủy ngân và rượu, chỉnh ở cùng hai điểm, lệch nhau khoảng một kelvin ở giữa.
 
 ::: figure fig:tem-scales-disagree {fig=t1-01-scales-disagree width=1 interactive=tem-scales}
-Số đọc của ba thang hai điểm trừ đi số đọc của thang khí, từ \qty{0}{°C} đến \qty{100}{°C}. (a) Một cảm biến bạch kim (IEC 60751) và một cặp nhiệt điện loại K (NIST Monograph 175). Các số đọc ở \qty{50}{°C} là \qty{50.37}{°C} và \qty{49.39}{°C}. (b) Một điện trở nhiệt với $\beta = \qty{3950}{K}$, trên thang tuyến tính theo điện trở của nó và theo lôgarit của điện trở của nó. Mọi đường cong đều bằng không tại hai điểm cố định.
+Số đọc của bốn thang hai điểm trừ đi số đọc của thang khí, từ \qty{0}{°C} đến \qty{100}{°C}. (a) Một cảm biến bạch kim (IEC 60751) và một cặp nhiệt điện loại K (NIST Monograph 175). Các số đọc ở \qty{50}{°C} là \qty{50.37}{°C} và \qty{49.39}{°C}. (b) Một điện trở nhiệt với $\beta = \qty{3950}{K}$, trên thang tuyến tính theo điện trở của nó và theo lôgarit của điện trở của nó. Mọi đường cong đều bằng không tại hai điểm cố định.
 :::
 
 Thang nào đúng? Với bằng chứng của mục này, không thang nào đúng hơn các thang khác. Mỗi thang là một quy tắc hợp lệ để gắn nhãn các lớp cân bằng, vì mỗi thang cho một con số cho mỗi lớp. Chúng thống nhất về thứ tự của các lớp, nóng hơn hay lạnh hơn, và khác nhau về các con số giữa các điểm cố định. Vật lí cần một thang không phụ thuộc vào việc chọn chất, và mục sau tìm ra thang đó.
