@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/13-exoplanets/solutions.md
-source_hash: b93f8f64
+source_hash: a5cf1d72
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:exo-read-transit
-(a) Thông lượng giảm xuống 0,995, và các lần sụt cách nhau 5,4 ngày. (b) $k = \sqrt{0.005} = 0.0707$, nên $R_\mathrm{p} = 0.0707 \times 0.80 \times \qty{6.957e8}{m} = \qty{3.94e7}{m} = 6.2\,R_\oplus$. (c) $P = \qty{0.01478}{yr}$, nên $a^3 = 0.85 \times 0.01478^2$ và $a = \qty{0.0571}{au} = \qty{8.54e9}{m}$. (d) Với $b = 0$, $T_{14} = P R_\star (1 + k)/(\pi a) = 129.6\,\mathrm{h} \times \qty{5.57e8}{m} \times 1.0707/(\pi \times \qty{8.54e9}{m}) = 2.9$ giờ, gần bằng bề rộng của các lần sụt.
+(a) Thông lượng giảm xuống 0,995, và các lần sụt cách nhau 5,4 ngày. (b) $k = \sqrt{0.005} = 0.07071$, nên $R_\mathrm{p} = 0.07071 \times 0.80 \times \qty{6.957e8}{m} = \qty{3.94e7}{m} = 6.2\,R_\oplus$. (c) $P = \qty{0.01478}{yr}$, nên $a^3 = 0.85 \times 0.01478^2$ và $a = \qty{0.0571}{au} = \qty{8.54e9}{m}$. (d) Với $b = 0$, $T_{14} = P R_\star (1 + k)/(\pi a) = 129.6\,\mathrm{h} \times \qty{5.57e8}{m} \times 1.0707/(\pi \times \qty{8.54e9}{m}) = 2.9$ giờ, gần bằng bề rộng của các lần sụt.
 :::
 
 ::: answer exr:exo-red-dwarf
@@ -81,11 +81,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:exo-star-density
-(a) $a/R_\star = 10.1$. (b) $\qty{2160}{kg/m^3}$, gấp 1,5 lần của Mặt Trời. (c) Một sao lùn lớp K.
+(a) $a/R_\star = 10.1$. (b) $\qty{2150}{kg/m^3}$, gấp 1,5 lần của Mặt Trời. (c) Một sao lùn lớp K.
 :::
 
 ::: solution exr:exo-star-density
-(a) Với $b = 0$, @eq:exo-duration cho $a/R_\star = P (1 + k)/(\pi T_{14}) = 72\,\mathrm{h} \times 1.10/(\pi \times 2.5\,\mathrm{h}) = 10.1$. (b) $P = \qty{2.592e5}{s}$, nên $\rho_\star = 3\pi \times 10.08^3/(\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{2.592e5}{s})^2) = \qty{2160}{kg/m^3}$, tức gấp 1,5 lần của Mặt Trời. (c) Các sao lùn nhỏ hơn Mặt Trời thì đặc hơn nó, còn một sao khổng lồ có khối lượng riêng thấp hơn hàng nghìn lần. Ngôi sao là một sao lùn lớp K.
+(a) Với $b = 0$, @eq:exo-duration cho $a/R_\star = P (1 + k)/(\pi T_{14}) = 72\,\mathrm{h} \times 1.10/(\pi \times 2.5\,\mathrm{h}) = 10.1$. (b) $P = \qty{2.592e5}{s}$, nên $\rho_\star = 3\pi \times 10.08^3/(\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{2.592e5}{s})^2) = \qty{2150}{kg/m^3}$, tức gấp 1,5 lần của Mặt Trời. (c) Các sao lùn nhỏ hơn Mặt Trời thì đặc hơn nó, còn một sao khổng lồ có khối lượng riêng thấp hơn hàng nghìn lần. Ngôi sao là một sao lùn lớp K.
 :::
 
 ::: answer exr:exo-program
