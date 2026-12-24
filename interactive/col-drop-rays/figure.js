@@ -57,7 +57,9 @@ phbFigure("col-drop-rays", (function () {
         pts.map(function (q) { return f(q[0]) + "," + f(q[1]); }).join(" ") + " " + f(ex + 84 * ux) + "," +
         f(ey + 84 * uy) + '"/>');
       out.push(tx("lab", 16, pts[0][1] - 7, vi ? "ánh sáng Mặt Trời" : "sunlight", "start"));
-      out.push(tx("lab", ex - 56, m.a < 15 ? ey - 6 : ey + 4, vi ? "hướng về Mặt Trời" : "back toward the Sun",
+      // a small angle: under the ray near the axis, above the line at the edge of the drop
+      var ly = m.a >= 15 ? ey + 4 : v.b < 0.5 ? ey + 84 * uy + 18 : ey - 6;
+      out.push(tx("lab", ex - 56, ly, vi ? "hướng về Mặt Trời" : "back toward the Sun",
         "end"));
       if (m.a >= 8) {                  // the angle 180° - D at the point where the ray leaves
         var ra = 30, a2 = (180 + m.a) * Math.PI / 180, am = (180 + m.a / 2) * Math.PI / 180;

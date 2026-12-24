@@ -784,6 +784,12 @@ linear coefficient of the parabola through the dips: hệ số bậc nhất củ
 quadratic coefficient of the parabola through the dips: hệ số bậc hai của parabol qua các đáy
 intercept of the line through the spacings: tung độ gốc của đường thẳng qua các khoảng cách
 slope of the line through the spacings: hệ số góc của đường thẳng qua các khoảng cách
+intercept of the line through the layer voltages: tung độ gốc của đường thẳng qua các hiệu điện thế của lớp sáng
+slope of the line through the layer voltages: hệ số góc của đường thẳng qua các hiệu điện thế của lớp sáng
+first ionization energy: năng lượng ion hoá thứ nhất
+effective charge number of the outer electron: số điện tích hiệu dụng của electron ngoài cùng
+energy of a photon: năng lượng của một photon
+depth of a trap: độ sâu của một bẫy
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -838,6 +844,23 @@ energy of a fuel or of a moving body: năng lượng của một nhiên liệu h
 speed of a car: tốc độ của một ô tô
 power of a person or of the Sun: công suất của một người hoặc của Mặt Trời
 time of an effort or life of the Sun: thời gian của một nỗ lực hoặc thời gian sống của Mặt Trời
+
+# F1 chapter 12, Checking answers
+
+range of a projectile on level ground: tầm xa của vật ném trên mặt đất phẳng
+speed of a projectile at launch or of a neutrino: tốc độ ném của vật hoặc tốc độ của neutrino
+angle of launch above the horizontal: góc ném so với phương ngang
+acceleration of free fall at the surface of the Earth: gia tốc rơi tự do ở mặt đất
+first mass of an Atwood machine: khối lượng thứ nhất của máy Atwood
+second mass of an Atwood machine: khối lượng thứ hai của máy Atwood
+acceleration of the masses of an Atwood machine: gia tốc của các vật của máy Atwood
+tension of the string of an Atwood machine: lực căng dây của máy Atwood
+focal length of a lens: tiêu cự của thấu kính
+distance of an object from a lens: khoảng cách từ vật đến thấu kính
+distance of an image from a lens: khoảng cách từ ảnh đến thấu kính
+distance from CERN to the detector of OPERA: khoảng cách từ CERN đến máy dò OPERA
+time of light over a distance: thời gian ánh sáng đi hết một quãng đường
+fractional difference of a speed from the speed of light: độ lệch tương đối của một tốc độ so với tốc độ ánh sáng
 
 # T1 Thermal Physics (the other names of T1 are the names above)
 
@@ -1061,3 +1084,11 @@ angle that a heater strip subtends: góc mà dải đốt chắn
 "time in units of the diffusion time, D t/L^2": thời gian theo đơn vị thời gian khuếch tán, D t/L^2
 entropy: entropy
 change of the entropy: độ biến thiên entropy
+
+# R1 Special Relativity (the other names of R1 are the names above)
+
+velocity of a body: vận tốc của một vật
+velocity of a body after a collision: vận tốc của một vật sau va chạm
+speed of sound in air: tốc độ âm thanh trong không khí
+time of a round trip of light along the ether wind: thời gian ánh sáng đi và về dọc theo gió ête
+time of a round trip of light across the ether wind: thời gian ánh sáng đi và về ngang qua gió ête

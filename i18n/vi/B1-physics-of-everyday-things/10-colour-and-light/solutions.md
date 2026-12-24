@@ -307,7 +307,7 @@ Các giọt nằm khắp xung quanh máy bay, nên cả vòng tròn đều sáng
 
 (b) Dải trên $\qty{600}{nm}$ chủ yếu kích thích tế bào nón L và trông màu đỏ. Dải dưới $\qty{500}{nm}$ chủ yếu kích thích tế bào nón S và trông màu lam.
 
-(c) Sơn đỏ chỉ trả lại ánh sáng trên $\qty{600}{nm}$, và sơn lục hấp thụ hết phần đó. Sơn lục chỉ trả lại ánh sáng từ $\qty{500}{nm}$ tới $\qty{570}{nm}$, và sơn đỏ hấp thụ hết phần đó. Không có gì được cả hai trả lại, nên hỗn hợp hoàn hảo sẽ màu đen. Sơn thật để lọt một chút, nên hỗn hợp trông nâu sẫm. Nếu trộn như ánh sáng trên màn hình, cùng hai màu đó sẽ cho màu vàng.
+(c) Sơn đỏ chỉ trả lại ánh sáng trên $\qty{600}{nm}$, và sơn lục hấp thụ hết phần đó. Sơn lục chỉ trả lại ánh sáng từ $\qty{500}{nm}$ tới $\qty{570}{nm}$, và sơn đỏ hấp thụ hết phần đó. Không có gì được cả hai trả lại, nên hỗn hợp hoàn hảo sẽ có màu đen. Sơn thật để lọt một chút, nên hỗn hợp trông nâu sẫm. Nếu trộn như ánh sáng trên màn hình, cùng hai màu đó sẽ cho màu vàng.
 :::
 
 ::: answer exr:col-yellow-gap
@@ -332,5 +332,5 @@ $$ y = 0.3009 + 0.3427 \times (0.8062 - 0.3009) = 0.4741 . $$
 
 (b) $\arctan((15{,}0 - 4{,}0)/12) = \arctan(11{,}0/12) = 42{,}5^\circ$.
 
-(c) Góc thứ hai gần với góc cầu vồng $\qty{42.4}{°}$ của màu đỏ. Tia không rời cốc từ tâm, nên đường thẳng của $s$ theo $d$ không đi qua gốc không. Góc thứ nhất coi như nó đi qua, và kết quả lớn hơn nhiều so với thực tế. Đường khớp của @fig:col-lab-fit tìm hằng số từ cả năm số đo, nên nó không cần biết kích thước của cốc.
+(c) Góc thứ hai gần với góc cầu vồng $\qty{42.4}{°}$ của màu đỏ. Tia không rời cốc từ tâm, nên đường thẳng của $s$ theo $d$ không đi qua gốc tọa độ. Góc thứ nhất coi như nó đi qua, và kết quả lớn hơn nhiều so với thực tế. Đường khớp của @fig:col-lab-fit tìm hằng số từ cả năm số đọc, nên nó không cần biết kích thước của cốc.
 :::

@@ -48,7 +48,7 @@ reviewed_by: ""
 | $M_G$ | cấp sao tuyệt đối của một ngôi sao trong dải $G$ của Gaia | @sec:hrd-colour-temperature |
 | $M_\mathrm{bol}$ | cấp sao tuyệt đối toàn phần, của ánh sáng ở mọi bước sóng | @sec:hrd-colour-temperature |
 | $BC_V$ | hiệu chỉnh toàn phần của dải $V$ | @sec:hrd-colour-temperature |
-| $A_V$ | độ mờ đi do bụi trong dải $V$, tính bằng cấp sao | @sec:hrd-colour-temperature |
+| $A_V$ | độ tắt sáng do bụi trong dải $V$, tính bằng cấp sao | @sec:hrd-colour-temperature |
 | $\Delta E$ | năng lượng của một mức so với trạng thái cơ bản | @sec:hrd-spectral-classes |
 | $T_\odot$ | nhiệt độ hiệu dụng của Mặt Trời | @sec:hrd-the-diagram |
 | $m_1$, $m_2$ | khối lượng của hai sao trong một sao đôi | @sec:hrd-binary-masses |

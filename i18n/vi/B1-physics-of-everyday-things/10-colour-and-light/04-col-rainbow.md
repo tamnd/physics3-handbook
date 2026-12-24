@@ -10,13 +10,13 @@ Một buổi sáng nắng, một giọt sương treo trên đầu một chiếc 
 
 ## Một tia sáng trong giọt nước
 
-Giọt mưa nhỏ có dạng cầu, được sức căng bề mặt giữ hình (@sec:srf-pressure-in-drops). Lấy một giọt và chiếu một tia nắng vào nó. @fig:col-drop-ray dõi theo tia đó. Tia đi vào ở mặt trước và bị bẻ về phía pháp tuyến, theo định luật khúc xạ. Nó đi qua giọt và gặp mặt sau. Ở đó phần lớn ánh sáng đi ra ngoài, nhưng một phần nhỏ bị phản xạ. Phần này đi qua giọt lần nữa, gặp mặt trước và đi ra, bị bẻ ra xa pháp tuyến.
+Giọt mưa nhỏ có dạng cầu, được sức căng mặt ngoài giữ hình (@sec:srf-pressure-in-drops). Lấy một giọt và chiếu một tia nắng vào nó. @fig:col-drop-ray dõi theo tia đó. Tia đi vào ở mặt trước và bị bẻ về phía pháp tuyến, theo định luật khúc xạ. Nó đi qua giọt và gặp mặt sau. Ở đó phần lớn ánh sáng đi ra ngoài, nhưng một phần nhỏ bị phản xạ. Phần này đi qua giọt lần nữa, gặp mặt trước và đi ra, bị bẻ ra xa pháp tuyến.
 
 Chỗ tia chạm vào giọt quyết định toàn bộ đường đi của nó. Gọi $b$ là khoảng cách từ tia tới đường thẳng qua tâm, tính theo phần của bán kính. Tia có $b = 0$ đập thẳng vào giọt, còn tia có $b = 1$ lướt qua mép giọt. Bán kính tại điểm tới là pháp tuyến, nên tia gặp nó ở góc $\theta_\mathrm{i}$ với $\sin\theta_\mathrm{i} = b$. Bên trong, tia đi tiếp ở góc $\theta_\mathrm{r}$, với $\sin\theta_\mathrm{i} = n\sin\theta_\mathrm{r}$ theo @eq:rfr-snell.
 
 Đường đi bên trong có một tính chất gọn gàng. Hai bán kính tới hai đầu mỗi dây cung tạo thành một tam giác có hai cạnh bằng nhau. Vì vậy tia gặp mặt sau của giọt ở góc $\theta_\mathrm{r}$ một lần nữa, và gặp mặt trước ở góc $\theta_\mathrm{r}$ thêm lần nữa. Nó đi ra ở góc $\theta_\mathrm{i}$, đúng góc mà nó đã đi vào.
 
-Giờ hãy đếm xem tia quay bao nhiêu. Ở chỗ vào, nó quay một góc $\theta_\mathrm{i} - \theta_\mathrm{r}$. Ở mặt sau, nó quay $180^\circ - 2\theta_\mathrm{r}$, như ở bất kì tấm gương nào. Ở chỗ ra, nó lại quay $\theta_\mathrm{i} - \theta_\mathrm{r}$. Cả ba lần quay đều cùng một chiều, nên tổng góc quay $D$ là
+Giờ hãy đếm xem tia quay bao nhiêu. Ở chỗ vào, nó quay một góc $\theta_\mathrm{i} - \theta_\mathrm{r}$. Ở mặt sau, nó quay $180^\circ - 2\theta_\mathrm{r}$, như ở bất kì tấm gương nào. Ở chỗ ra, nó lại quay $\theta_\mathrm{i} - \theta_\mathrm{r}$. Cả ba lần quay đều cùng một chiều, nên tổng góc lệch $D$ là
 $$ D = 180^\circ + 2\theta_\mathrm{i} - 4\theta_\mathrm{r} . $$ {#eq:col-deviation}
 Một tia quay thẳng trở lại sẽ có $D = 180^\circ$. Vì vậy $180^\circ - D$ là góc giữa tia đi ra và hướng ngược về phía Mặt Trời.
 
@@ -52,9 +52,9 @@ Góc giữa một tia rời giọt và hướng ngược về phía Mặt Trời
 Hai mươi tia nắng song song, cách đều nhau trên nửa trên của một giọt, mỗi tia được dõi theo qua một lần phản xạ bên trong rồi ra ngoài. Bốn tia đi vào giữa $b = 0{,}78$ và $b = 0{,}93$ đi ra gần như song song, giữa $\qty{40.4}{°}$ và $\qty{42.0}{°}$ so với hướng ngược về phía Mặt Trời. Chúng được vẽ đậm hơn. Các tia đi vào gần tâm hơn hoặc gần mép hơn thì đi ra trải trên nhiều góc. Bên ngoài giọt chỉ vẽ đường đi sau lần phản xạ.
 :::
 
-Đỉnh đường cong là chỗ $D$ nhỏ nhất, nên độ dốc ở đó bằng không. Theo @eq:col-deviation, độ dốc là $\mathrm{d}D/\mathrm{d}\theta_\mathrm{i} = 2 - 4\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. Nó bằng không khi $\theta_\mathrm{r}$ thay đổi chậm bằng một nửa $\theta_\mathrm{i}$. Định luật khúc xạ, xét từng bước nhỏ một, cho $\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. Tại góc quay nhỏ nhất, hệ thức này thành $2\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}$. Bình phương hai vế và thay $n^2\cos^2\theta_\mathrm{r} = n^2 - \sin^2\theta_\mathrm{i}$, cũng từ định luật khúc xạ. Khi đó $4\cos^2\theta_\mathrm{i} = n^2 - 1 + \cos^2\theta_\mathrm{i}$, nên
+Đỉnh đường cong là chỗ $D$ nhỏ nhất, nên độ dốc ở đó bằng không. Theo @eq:col-deviation, độ dốc là $\mathrm{d}D/\mathrm{d}\theta_\mathrm{i} = 2 - 4\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. Nó bằng không khi $\theta_\mathrm{r}$ thay đổi chậm bằng một nửa $\theta_\mathrm{i}$. Định luật khúc xạ, xét từng bước nhỏ một, cho $\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. Tại góc lệch nhỏ nhất, hệ thức này thành $2\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}$. Bình phương hai vế và thay $n^2\cos^2\theta_\mathrm{r} = n^2 - \sin^2\theta_\mathrm{i}$, cũng từ định luật khúc xạ. Khi đó $4\cos^2\theta_\mathrm{i} = n^2 - 1 + \cos^2\theta_\mathrm{i}$, nên
 $$ \cos^2\theta_\mathrm{i} = \frac{n^2 - 1}{3} . $$ {#eq:col-rainbow-min}
-Tia có góc quay nhỏ nhất này là tia cầu vồng. Góc nó hợp với hướng ngược về phía Mặt Trời là **góc cầu vồng**.
+Tia có góc lệch nhỏ nhất này là tia cầu vồng. Góc nó hợp với hướng ngược về phía Mặt Trời là **góc cầu vồng**.
 
 ::: example ex:col-rainbow-angle (Góc của cung cầu vồng)
 Hãy tìm góc cầu vồng của nước với $n = 1{,}333$.
@@ -96,7 +96,7 @@ Mặt Trời cao nhất bao nhiêu thì bạn còn thấy được cầu vồng 
 
 ## Cầu vồng thứ hai và dải tối
 
-Một phần ánh sáng bị phản xạ hai lần bên trong giọt trước khi đi ra. @fig:col-second-bow dõi theo một tia như thế. Mỗi lần phản xạ ở mặt sau làm nó quay $180^\circ - 2\theta_\mathrm{r}$, nên với hai lần phản xạ, góc quay là
+Một phần ánh sáng bị phản xạ hai lần bên trong giọt trước khi đi ra. @fig:col-second-bow dõi theo một tia như thế. Mỗi lần phản xạ ở mặt sau làm nó quay $180^\circ - 2\theta_\mathrm{r}$, nên với hai lần phản xạ, góc lệch là
 $$ D = 360^\circ + 2\theta_\mathrm{i} - 6\theta_\mathrm{r} . $$
 Tia này quay hơn $180^\circ$. Nó đi ra ở phía bên kia của đường thẳng ngược về phía Mặt Trời, ở góc $D - 180^\circ$. Các bước giống như với @eq:col-rainbow-min, giờ với $\theta_\mathrm{r}$ thay đổi chậm bằng một phần ba $\theta_\mathrm{i}$, cho $\cos^2\theta_\mathrm{i} = (n^2 - 1)/8$. Với số lần phản xạ $k$ bất kì,
 $$ \cos^2\theta_\mathrm{i} = \frac{n^2 - 1}{k^2 + 2k} . $$ {#eq:col-bow-k}
@@ -105,7 +105,7 @@ $$ \cos^2\theta_\mathrm{i} = \frac{n^2 - 1}{k^2 + 2k} . $$ {#eq:col-bow-k}
 Một tia nắng đi vào giọt gần mép dưới và bị phản xạ hai lần bên trong trước khi đi ra. Nó quay hơn $180^\circ$. Nó đi ra từ phần trên của giọt và cắt đường của ánh sáng tới. Nó đi xuống ở góc khoảng $\qty{51}{°}$ so với hướng ngược về phía Mặt Trời. Hãy so sánh với tia của @fig:col-drop-ray, đi vào phía trên tâm và đi ra ở phía dưới.
 :::
 
-Với $n = 1{,}333$ và $k = 2$, công thức này cho $\theta_\mathrm{i} = 71{,}84^\circ$ và $\theta_\mathrm{r} = 45{,}47^\circ$. Khi đó $D = 230{,}9^\circ$, và cầu vồng thứ hai nằm cách điểm đối Mặt Trời $\qty{50.9}{°}$. Ở đây góc quay có giá trị nhỏ nhất, nên góc $D - 180^\circ$ cũng có giá trị nhỏ nhất. Tia phản xạ hai lần tới được mọi góc lớn hơn nó và không tới góc nào nhỏ hơn. Với màu đỏ, $\theta_\mathrm{i} = 71{,}92^\circ$ và $\theta_\mathrm{r} = 45{,}60^\circ$ cho $\qty{50.2}{°}$. Với màu tím, $\theta_\mathrm{i} = 71{,}50^\circ$ và $\theta_\mathrm{r} = 44{,}90^\circ$ cho $\qty{53.6}{°}$. Vì vậy các màu của cầu vồng thứ hai xếp theo chiều ngược lại, với màu đỏ ở mép trong. Lần phản xạ thêm để nhiều ánh sáng thoát ra hơn, và cung mờ hơn.
+Với $n = 1{,}333$ và $k = 2$, công thức này cho $\theta_\mathrm{i} = 71{,}84^\circ$ và $\theta_\mathrm{r} = 45{,}47^\circ$. Khi đó $D = 230{,}9^\circ$, và cầu vồng thứ hai nằm cách điểm đối Mặt Trời $\qty{50.9}{°}$. Ở đây góc lệch có giá trị nhỏ nhất, nên góc $D - 180^\circ$ cũng có giá trị nhỏ nhất. Tia phản xạ hai lần tới được mọi góc lớn hơn nó và không tới góc nào nhỏ hơn. Với màu đỏ, $\theta_\mathrm{i} = 71{,}92^\circ$ và $\theta_\mathrm{r} = 45{,}60^\circ$ cho $\qty{50.2}{°}$. Với màu tím, $\theta_\mathrm{i} = 71{,}50^\circ$ và $\theta_\mathrm{r} = 44{,}90^\circ$ cho $\qty{53.6}{°}$. Vì vậy các màu của cầu vồng thứ hai xếp theo chiều ngược lại, với màu đỏ ở mép trong. Lần phản xạ thêm để nhiều ánh sáng thoát ra hơn, và cung mờ hơn.
 
 Hãy nhìn lại @fig:col-deviation. Tia phản xạ một lần không bao giờ đi ra ở góc lớn hơn $\qty{42.4}{°}$, và tia phản xạ hai lần không bao giờ ở góc nhỏ hơn $\qty{50.2}{°}$. Bầu trời giữa hai cung không nhận ánh sáng từ loại tia nào, chỉ có ánh sáng yếu do không khí và các giọt tán xạ theo những cách khác. Vì vậy dải giữa hai cung tối hơn bầu trời bên trong cầu vồng thứ nhất, nơi các tia phản xạ một lần cũng rơi tới. Nó được gọi là **dải tối Alexander**, theo tên Alexander xứ Aphrodisias, người đã mô tả nó vào khoảng năm 200 [@boyer1959].
 
@@ -113,7 +113,7 @@ Cung thứ ba, với ba lần phản xạ, nằm cách chính Mặt Trời kho�
 
 ## Đôi lời về sóng
 
-Nhìn kĩ một cầu vồng sáng, bên trong mép tím của nó bạn có thể thấy những dải hồng và lục mờ. Đó là các cung cầu vồng phụ. Mô hình tia sáng không giải thích được chúng. Gần tia cầu vồng, hai tia có $b$ khác nhau rời giọt theo cùng một hướng sau những quãng đường dài ngắn khác nhau. Sóng của chúng cộng vào hoặc triệt tiêu nhau, như hai âm gần nhau tạo ra phách (@sec:mus-scales). Thomas Young đã thấy điều này vào năm 1803. Các dải rộng nhất với những giọt nhỏ cùng một cỡ [@nussenzveig1977]. Lí thuyết sóng đầy đủ của cầu vồng, với hàm Airy, thuộc về Tập F10. Trong phần còn lại của cuốn sách này, mô hình tia sáng là đủ.
+Nhìn kĩ một cầu vồng sáng, bên trong mép tím của nó bạn có thể thấy những dải hồng và lục mờ. Đó là các cung giao thoa của cầu vồng. Mô hình tia sáng không giải thích được chúng. Gần tia cầu vồng, hai tia có $b$ khác nhau rời giọt theo cùng một hướng sau những quãng đường dài ngắn khác nhau. Sóng của chúng cộng vào hoặc triệt tiêu nhau, như hai âm gần nhau tạo ra phách (@sec:mus-scales). Thomas Young đã thấy điều này vào năm 1803. Các dải rộng nhất với những giọt nhỏ cùng một cỡ [@nussenzveig1977]. Lí thuyết sóng đầy đủ của cầu vồng, với hàm Airy, thuộc về Tập F10. Trong phần còn lại của cuốn sách này, mô hình tia sáng là đủ.
 
 ::: check chk:col-rainbow
 1. Một tia đi vào giọt ở $b = 1$, lướt qua mép giọt. Theo @eq:col-deviation, sau một lần phản xạ nó đi ra ở góc bao nhiêu so với hướng ngược về phía Mặt Trời?

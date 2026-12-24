@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.92pt" height="160.54pt" viewBox="0 0 234.92 160.54">
 <!-- figure t1-13-predict from figs/T1/t1-13-predict.py, function predict; fig:rgs-predict -->
-<metadata id="m3-figure">{"name": "t1-13-predict", "source": "figs/T1/t1-13-predict.py", "function": "predict", "labels": ["fig:rgs-predict"], "sha256": "adb3cf6271133fd6df5f4ede8464dc1d61931dd10ac056ab6cab47dae3b2b7fa", "sidecar": "ce3f39b5f8747b938686015f4230a5146515ed03baac4ed684ad34ef040c5894", "alt": "Three equal steel bottles side by side, labelled helium, nitrogen and carbon dioxide. Each has a round gauge on its neck, and the gauge shows a question mark instead of a needle. Under the bottles: 10 moles for each litre, 300 kelvin, and the ideal pressure of 249 bar."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-predict", "source": "figs/T1/t1-13-predict.py", "function": "predict", "labels": ["fig:rgs-predict"], "sha256": "6e8dc0192150be1ba8e74032800f90347836fb0dd2c6c80c92d2a606d4c47fc4", "sidecar": "ce3f39b5f8747b938686015f4230a5146515ed03baac4ed684ad34ef040c5894", "alt": "Three equal steel bottles side by side, labelled helium, nitrogen and carbon dioxide. Each has a round gauge on its neck, and the gauge shows a question mark instead of a needle. Under the bottles: 10 moles for each litre, 300 kelvin, and the ideal pressure of 249 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -120,6 +120,6 @@ Trên biểu đồ của @fig:col-gamut, vạch ở $\qty{630}{nm}$ nằm tại 
 
 ## Thí nghiệm: cầu vồng tại nhà
 
-::: exercise exr:col-lab-single (Một số đo là chưa đủ) {level=1 kind=data}
+::: exercise exr:col-lab-single (Một số đọc là chưa đủ) {level=1 kind=data}
 Trong thí nghiệm của @sec:col-rainbow-lab, tấm bìa ở $d = \qty{12}{cm}$ cho $s = \qty{15.0}{cm}$. (a) Hãy tìm $\arctan(s/d)$. (b) Hãy trừ hằng số $s_0 = \qty{4.0}{cm}$ của đường khớp khỏi $s$ và tìm lại góc. (c) Góc nào là góc cầu vồng, và vì sao góc thứ nhất không đúng?
 :::
