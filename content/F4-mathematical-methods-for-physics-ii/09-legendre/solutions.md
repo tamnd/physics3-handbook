@@ -36,6 +36,24 @@ title: Solutions
 3. $-qa/d = \qty{-0.05}{nC}$, or \qty{-50}{pC}.
 :::
 
+::: answer chk:lgd-harmonics
+1. Five, the degree. Two are circles of latitude, $\ell - m = 2$, and three are great circles through the poles.
+2. $3 + 5 + \dots + 21 = 10 \times 12 = 120$.
+3. $g/0.489 = 2.05\,g$, since $g\cos\theta = c\,Y_1^0 = 0.489\,c\cos\theta$.
+:::
+
+::: answer chk:lgd-earth
+1. The term $n = 0$ would be a monopole, a magnetic charge. No magnetic charge has been found, and the flux of $\mathbf{B}$ out of any closed surface is zero.
+2. Stronger. With the same small $g_1^1$ and $h_1^1$, $B_0$ was about \qty{31.5}{\mu T} or more, against \qty{29.7}{\mu T} in 2025.
+3. At $i = \qty{90}{°}$, a polar orbit, where $\cos i = 0$.
+:::
+
+::: answer chk:lgd-compass-lab
+1. $X = \tfrac{1}{2}(30.0 + 34.0) = \qty{32.0}{\mu T}$, and the offset is $\tfrac{1}{2}(30.0 - 34.0) = \qty{-2.0}{\mu T}$.
+2. A tilt turns the frame of the phone. A turn trades part of $H$ for part of $Z$ but keeps the length $F$ of the vector.
+3. The compass app reads the same magnetometer, with the same offset. A board lined up with it would carry the error that the lab sets out to measure.
+:::
+
 ## The opening
 
 ::: answer exr:lgd-predict-check
@@ -217,4 +235,134 @@ With the image at the centre, $F = kq^2a/d^3 = \qty{4.49e-7}{N}$, \qty{44}{\%} l
 (c) Add $+qa/d$ at the centre. It pushes on $q$ with $kq^2a/d^3$, so
 $$ F = k\,q^2\,a\left(\frac{d}{(d^2 - a^2)^2} - \frac{1}{d^3}\right) = \qty{3.50e-7}{N} . $$
 Far away, $d/(d^2 - a^2)^2 \approx (1 + 2a^2/d^2)/d^3$, and $F \approx 2kq^2a^3/d^5$. The field of $q$ at the ball falls as $1/d^2$ and makes a dipole in proportion to it. The pull of a dipole on a charge falls as $1/d^3$ more, so the force falls as $1/d^5$.
+:::
+
+## Spherical harmonics
+
+::: answer exr:lgd-nodal
+(a) $m = 2$, $4$, $0$, $3$ and $1$. (c) $m = 2$ and $m = 3$, with 12 patches each.
+:::
+
+::: solution exr:lgd-nodal
+(a) Count the two kinds of nodal lines; there are always 4. Sphere (a) has two circles of latitude and two great circles, so $m = 2$. Sphere (b) has only great circles, four of them, so $m = 4$. Sphere (c) has only circles of latitude, so $m = 0$. Sphere (d) has the equator and three great circles, so $m = 3$. Sphere (e) has three circles and one great circle, so $m = 1$.
+
+(b) For $m = 0$ the $\ell$ circles of latitude cut the sphere into $\ell + 1$ bands. For $m \ge 1$ the $m$ great circles through the poles cut it into $2m$ slices. Each of the $\ell - m$ circles of latitude crosses every slice once, so each slice falls into $\ell - m + 1$ pieces, $2m(\ell - m + 1)$ in all.
+
+(c) For $\ell = 4$ the counts are $5$, $8$, $12$, $12$ and $8$ for $m = 0$ to $4$. The product $2m(5 - m)$ is largest for $m = 2$ and $m = 3$, at $12$.
+:::
+
+::: answer exr:lgd-mean-square
+(a) $1/(2\ell + 1)$ in both cases. (b) $1/(4\pi) = 0.0796$, for every $\ell$ and $m$. (c) $\qty{1000}{nT}/\sqrt{7} = \qty{378}{nT}$.
+:::
+
+::: solution exr:lgd-mean-square
+(a) The mean over the sphere is the integral over $\mathrm{d}\Omega$ divided by $4\pi$. With $x = \cos\theta$, $\sin\theta\,\mathrm{d}\theta = -\mathrm{d}x$, so the integral splits into one over $x$ and one over $\varphi$. For $m \ge 1$ the turn gives $\int_0^{2\pi}\cos^2 m\varphi\,\mathrm{d}\varphi = \pi$, and by @eq:lgd-schmidt and @eq:lgd-assoc-norm
+$$ \int_{-1}^{1}\left(S_\ell^m\right)^2\mathrm{d}x = \frac{2\,(\ell - m)!}{(\ell + m)!}\,\frac{2}{2\ell + 1}\,\frac{(\ell + m)!}{(\ell - m)!} = \frac{4}{2\ell + 1} . $$
+The mean is $\pi \times 4/(2\ell + 1)/(4\pi) = 1/(2\ell + 1)$. For $m = 0$ the turn gives $2\pi$ and the integral over $x$ is $2/(2\ell + 1)$, so the mean is again $1/(2\ell + 1)$. The factor $2$ in @eq:lgd-schmidt makes up for the half that $\cos^2 m\varphi$ loses.
+
+(b) The integral of $\lvert Y_\ell^m\rvert^2$ over the sphere is $1$, so its mean is $1/(4\pi)$. Quantum mechanics scales each pattern to the same total, whatever $\ell$; geomagnetism lets the mean fall with $\ell$.
+
+(c) The mean square of $g\,S_3^m\cos m\varphi$ is $g^2/7$, so the root mean square is $g/\sqrt{7} = \qty{378}{nT}$.
+:::
+
+::: hint exr:lgd-lowes-dipole
+On the sphere the mean of $\cos^2\theta$ is $\tfrac{1}{3}$ and that of $\sin^2\theta$ is $\tfrac{2}{3}$. For (b), write $V = a^3\,\mathbf{g}\cdot\hat{\mathbf{r}}/r^2$ and split $\mathbf{B}$ into its parts along $\hat{\mathbf{r}}$ and across it.
+:::
+
+::: answer exr:lgd-lowes-dipole
+(a) $B_r = 2g\cos\theta$, $B_\theta = g\sin\theta$, and the mean of $B^2$ is $2g^2$, equal to $R_1 = (1 + 1)g^2$. (c) $R_1 = 2B_0^2 = \qty{1.768e9}{nT^2}$.
+:::
+
+::: solution exr:lgd-lowes-dipole
+(a) From $V = a^3 g\cos\theta/r^2$,
+$$ B_r = -\frac{\partial V}{\partial r} = \frac{2a^3 g\cos\theta}{r^3} , \qquad B_\theta = -\frac{1}{r}\frac{\partial V}{\partial\theta} = \frac{a^3 g\sin\theta}{r^3} . $$
+At $r = a$ these are $2g\cos\theta$ and $g\sin\theta$. The mean of $B^2$ is $4g^2 \times \tfrac{1}{3} + g^2 \times \tfrac{2}{3} = 2g^2$. With only $g_1^0 = g$, @eq:lgd-lowes gives $R_1 = 2g^2$ too.
+
+(b) On $r = a$ the part along $\hat{\mathbf{r}}$ is $2\,\mathbf{g}\cdot\hat{\mathbf{r}}$, and the part across it is $\mathbf{g} - (\mathbf{g}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}$, of square $g^2 - (\mathbf{g}\cdot\hat{\mathbf{r}})^2$. So $B^2 = g^2 + 3(\mathbf{g}\cdot\hat{\mathbf{r}})^2$. The mean of $(\mathbf{g}\cdot\hat{\mathbf{r}})^2$ is $g^2/3$ for any direction of $\mathbf{g}$, so the mean of $B^2$ is $2\lvert\mathbf{g}\rvert^2 = 2\left[(g_1^0)^2 + (g_1^1)^2 + (h_1^1)^2\right]$, which is $R_1$.
+
+(c) $R_1 = 2 \times (\qty{29733}{nT})^2 = \qty{1.768e9}{nT^2}$, the value in @sec:lgd-earth. The root mean square of the dipole field at the ground is $\sqrt{2}\,B_0 = \qty{42.0}{\mu T}$.
+:::
+
+## The field and the shape of the Earth
+
+::: answer exr:lgd-dipole-height
+(a) \qty{29.7}{\mu T} and \qty{59.5}{\mu T}. (b) \qty{24.6}{\mu T} and \qty{49.1}{\mu T}. (c) To $0.384$ of its value at the ground, while the dipole keeps $0.826$.
+:::
+
+::: solution exr:lgd-dipole-height
+(a) On the equator of the dipole the field is $B_0 = \qty{29.7}{\mu T}$, and at its poles $2B_0 = \qty{59.5}{\mu T}$.
+
+(b) At \qty{420}{km} the radius is $r = \qty{6791.2}{km}$, and $(a/r)^3 = (6371.2/6791.2)^3 = 0.826$. The field is \qty{24.6}{\mu T} on the equator of the dipole and \qty{49.1}{\mu T} at its poles.
+
+(c) For $n = 13$ the factor is $(a/r)^{15} = 0.384$. The fine patterns lose more than half their strength in the first \qty{420}{km}, while the dipole loses only a sixth. A satellite sees a smoother field than a ship, and a ship on the sea sees the rocks of the crust as well.
+:::
+
+::: answer exr:lgd-pole
+(a) \qty{78.61}{°} N, \qty{68.79}{°} W. (b) An angle of \qty{2.29}{°}, or \qty{254}{km}. (c) Near its pole the dipole has a weak horizontal field, so the faster changes of the higher degrees move the point where $H = 0$ far.
+:::
+
+::: solution exr:lgd-pole
+(a) $B_0 = \sqrt{31543^2 + 2298^2 + 5922^2}\ \unit{nT} = \qty{32176}{nT}$, and $\cos\theta_0 = 31543/32176 = 0.98033$, so the tilt is \qty{11.39}{°} and the pole lies at \qty{78.61}{°} N. The longitude is the angle of $(-g_1^1, -h_1^1) = (2298, -5922)$, which is \qty{-68.79}{°}.
+
+(b) For two points at the latitudes $\beta_1$, $\beta_2$ and the longitudes $\lambda_1$, $\lambda_2$, the angle $\psi$ between them has
+$$ \cos\psi = \sin\beta_1\sin\beta_2 + \cos\beta_1\cos\beta_2\cos(\lambda_1 - \lambda_2) . $$
+With \qty{78.61}{°} N, \qty{68.79}{°} W and \qty{80.79}{°} N, \qty{72.76}{°} W, $\psi = \qty{2.29}{°}$. On the ground that is $\qty{6371.2}{km} \times 0.0399 = \qty{254}{km}$.
+
+(c) The geomagnetic pole depends only on the dipole. From 1900 to 2025 the dipole changed by \qty{8.5}{\%} of its size, in the measure of @eq:lgd-lowes. The degrees 2 to 10 changed by \qty{85}{\%} of theirs. The dip pole is where the horizontal field of all the degrees vanishes. At an angle $\psi$ from its pole the dipole gives $H = B_0\sin\psi$, only \qty{6.7}{\mu T} at \qty{13}{°}. There the higher degrees, which change fast, decide where $H$ vanishes. Since $H$ of the dipole grows by $B_0/a = \qty{4.7}{nT/km}$, a change of \qty{1}{\mu T} in the higher degrees moves the zero by about \qty{210}{km}.
+:::
+
+::: answer exr:lgd-core-power
+(a) $R_1 = \qty{6.6e10}{nT^2}$ and $R_2 = \qty{1.06e10}{nT^2}$, so the dipole is 6.2 times stronger in power. (b) At $r = \qty{1400}{km}$. (c) That radius lies inside the core, among the sources, where the series does not hold.
+:::
+
+::: solution exr:lgd-core-power
+(a) The ratio is $a/c = 6371.2/3485 = 1.8282$. Then $R_1(c) = R_1 \times 1.8282^6 = R_1 \times 37.33 = \qty{6.6e10}{nT^2}$ and $R_2(c) = R_2 \times 1.8282^8 = R_2 \times 124.8 = \qty{1.06e10}{nT^2}$. The dipole still stands out at the top of the core, 6.2 times the quadrupole.
+
+(b) The two powers grow as $(a/r)^6$ and $(a/r)^8$. They are equal where $(a/r)^2 = R_1/R_2 = 20.7$, at $r = a/4.55 = \qty{1400}{km}$.
+
+(c) The series of @eq:lgd-igrf holds only where there are no sources, outside the sphere that holds them all. The currents that make the field flow in the liquid core, below $r = c$. At \qty{1400}{km} the series has no meaning, as for the charge on the axis inside $r < d$ in @sec:lgd-multipoles.
+:::
+
+::: answer exr:lgd-sun-height
+(a) \qty{97.03}{°} at \qty{400}{km} and \qty{99.48}{°} at \qty{1000}{km}. (b) The radius $a = \qty{12352}{km}$, \qty{5974}{km} above the equator. (c) The plane must turn east with the Sun, and only an orbit with $i > 90°$ turns east.
+:::
+
+::: solution exr:lgd-sun-height
+(a) At \qty{400}{km}, $a = \qty{6778.1}{km}$ and the factor $\tfrac{3}{2}nJ_2(R/a)^2$ is \qty{8.053}{°/d}. Then $\cos i = -0.98565/8.053 = -0.1224$, and $i = \qty{97.03}{°}$. At \qty{1000}{km}, $a = \qty{7378.1}{km}$, the factor is \qty{5.985}{°/d}, and $\cos i = -0.1647$, so $i = \qty{99.48}{°}$.
+
+(b) $n = \sqrt{GM/a^3}$ goes as $a^{-3/2}$ and $(R/a)^2$ as $a^{-2}$, so the factor goes as $a^{-7/2}$. The highest orbit has $\cos i = -1$, where the factor equals \qty{0.98565}{°/d}. From \qty{6.589}{°/d} at $a = \qty{7178.1}{km}$,
+$$ a_\mathrm{max} = \qty{7178.1}{km} \times \left(\frac{6.589}{0.98565}\right)^{2/7} = \qty{12352}{km} , $$
+or \qty{5974}{km} above the equator. That orbit lies in the plane of the equator and goes west.
+
+(c) The Sun moves east among the stars, \qty{0.98565}{°} a day. By @eq:lgd-precession $\dot\Omega$ is positive only when $\cos i < 0$, that is $i > 90°$.
+:::
+
+## The lab
+
+::: answer exr:lgd-lab-flips
+(a) $X = \qty{38.0}{\mu T}$, $Y = \qty{-1.5}{\mu T}$, $Z = \qty{24.4}{\mu T}$; offset $(0.3, -3.0, 6.0)$ in microtesla. (b) $H = \qty{38.03}{\mu T}$, $F = \qty{45.18}{\mu T}$, $D = \qty{-2.3}{°}$, $I = \qty{32.68}{°}$. (c) Both agree.
+:::
+
+::: solution exr:lgd-lab-flips
+(a) By @eq:lgd-lab-flips, $X = \tfrac{1}{2}(35.0 + 41.0) = \qty{38.0}{\mu T}$, $Y = \tfrac{1}{2}(-1.2 - 1.8) = \qty{-1.5}{\mu T}$ and $Z = \tfrac{1}{2}(30.4 + 18.4) = \qty{24.4}{\mu T}$. The half sums give the offset: $\tfrac{1}{2}(-1.2 + 1.8) = 0.3$ along $x$, $\tfrac{1}{2}(35.0 - 41.0) = -3.0$ along $y$ and $\tfrac{1}{2}(-18.4 + 30.4) = 6.0$ along $z$.
+
+(b) $H = \sqrt{38.0^2 + 1.5^2} = \qty{38.03}{\mu T}$ and $F = \sqrt{H^2 + 24.4^2} = \qty{45.18}{\mu T}$. The declination is the angle of $(X, Y)$, $\arctan(-1.5/38.0) = \qty{-2.3}{°}$, and $I = \arctan(24.4/38.03) = \qty{32.68}{°}$.
+
+(c) In C the phone reads $-Y + 0.3 = 1.8$ along $x$ and $X - 3.0 = 35.0$ along $y$, as measured.
+:::
+
+::: hint exr:lgd-lab-tilt
+Write the axes $y$ and $z$ of the tilted phone in terms of north and up. In A the axis $y$ points north and up by $\alpha$. In B it points south and down by $\alpha$. In C the axis $z$ points into the board.
+:::
+
+::: answer exr:lgd-lab-tilt
+(b) $H$ falls by \qty{0.43}{\mu T}, $Z$ grows by \qty{0.67}{\mu T}, $F$ stays at \qty{45.70}{\mu T}, and $I$ grows by \qty{1.00}{°}. (c) Mostly: a tilt of \qty{1.16}{°} gives the inclination of the sample, and the rest is the disturbance.
+:::
+
+::: solution exr:lgd-lab-tilt
+(a) The field has the part $X$ to the north and $-Z$ upward. In A the axis $y$ is $(\cos\alpha, \sin\alpha)$ in north and up, so $y_\mathrm{A} = X\cos\alpha - Z\sin\alpha$ plus the offset. In B it is $(-\cos\alpha, -\sin\alpha)$, so $y_\mathrm{B} = -X\cos\alpha + Z\sin\alpha$ plus the offset. Half the difference is $X' = X\cos\alpha - Z\sin\alpha$. The axis $z$ is the normal of the board, $(-\sin\alpha, \cos\alpha)$, in A and the opposite in C. Then $z_\mathrm{A} = -X\sin\alpha - Z\cos\alpha$ and $z_\mathrm{C} = X\sin\alpha + Z\cos\alpha$, plus the offset, and $Z' = X\sin\alpha + Z\cos\alpha$. The axis $x$ stays level and east or west, so $Y$ is unchanged. The pair $(X', Z')$ is $(X, Z)$ turned by $\alpha$.
+
+(b) With $X = \qty{38.77}{\mu T}$, $Y = \qty{-1.17}{\mu T}$, $Z = \qty{24.17}{\mu T}$ and $\alpha = \qty{1}{°}$, $X' = \qty{38.34}{\mu T}$ and $Z' = \qty{24.84}{\mu T}$. So $H' = \qty{38.36}{\mu T}$, \qty{0.43}{\mu T} low, and $Z$ is \qty{0.67}{\mu T} high. A turn keeps the length, so $F = \qty{45.70}{\mu T}$ as before. The inclination becomes \qty{32.93}{°}, \qty{1.00}{°} higher.
+
+(c) The sample has $I$ high by \qty{1.16}{°}. A tilt of \qty{1.16}{°} gives $H$ low by \qty{0.50}{\mu T} and $Z$ high by \qty{0.78}{\mu T}, close to the \qty{0.58}{\mu T} and \qty{0.73}{\mu T} of the sample. A tilt cannot change $F$, so the \qty{0.09}{\mu T} by which $F$ is low comes from the disturbance. A level check better than \qty{1}{°} is worth more than a longer record.
 :::

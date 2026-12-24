@@ -1,0 +1,11 @@
+source: content/R1-special-relativity/01-the-problem/chapter.yaml
+source_hash: "56613fc6"
+translator: agent
+reviewed_by: ""
+title: Vấn đề
+budget: 28
+concepts: [principle-of-relativity, ether, ether-wind]
+figures: [r1-01-opening, r1-01-predict, r1-01-ship, r1-01-plane, r1-01-frames, r1-01-carts, r1-01-maxwell-1865, r1-01-wave-frames, r1-01-sound, r1-01-river, r1-01-arms, r1-01-beta-squared, r1-01-exr-swimmer, r1-01-exr-arms]
+sims: []
+data: []
+sources: [galilei1967, newton1999, maxwell1865, navas2024, ashby2003, einstein1905a, taylor1992, morin2017, feynman1963, purcell2013, griffiths2017]

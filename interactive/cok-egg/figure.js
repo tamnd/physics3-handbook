@@ -3,8 +3,9 @@
    water temperature Tw from t = 0. With theta = (T - Tw)/(T0 - Tw) and tau = R^2/(pi^2 D),
        theta(r, t) = sum_{n >= 1} 2 (-1)^(n + 1) (R/(n pi r)) sin(n pi r/R) exp(-n^2 t/tau)
    (eq:cok-sphere-series), summed to n = 200 or until the exponent passes 45. The egg is soft-boiled when the edge of
-   the yolk, r = 0.34^(1/3) R = 0.70 R, reaches 63 °C, and hard-boiled when the centre reaches 85 °C; both times come
-   from the full series by bisection, as figs/B1/_b1_06.py. The reader sets m, T0 and Tw. Left: the egg in section,
+   the yolk, r = 0.34^(1/3) R = 0.70 R, reaches 63 °C, from the full series by bisection, as figs/B1/_b1_06.py. It
+   is hard-boiled when the centre reaches 85 °C, at t = tau ln(2 (Tw - T0)/(Tw - 85 °C)) by the first term
+   (eq:cok-egg-time), as the text and its exercises use; the full series differs by 2 s at most. The reader sets m, T0 and Tw. Left: the egg in section,
    the left half at the soft time and the right half at the hard time, shaded where it is above 63 °C and darker
    above 85 °C, with the yolk dashed. Right: the temperature against r at the two times. */
 phbFigure("cok-egg", (function () {
@@ -57,7 +58,7 @@ phbFigure("cok-egg", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var R = Math.pow(3 * v.m / 1000 / (4 * Math.PI * RHO), 1 / 3), tau = R * R / (Math.PI * Math.PI * D);
-      var ss = stime(YOLK, (v.tw - TSOFT) / (v.tw - v.t0)), sh = stime(0, (v.tw - THARD) / (v.tw - v.t0));
+      var ss = stime(YOLK, (v.tw - TSOFT) / (v.tw - v.t0)), sh = Math.log(2 * (v.tw - v.t0) / (v.tw - THARD));
       return { R: 100 * R, ts: tau * ss / 60, th: tau * sh / 60, tau: tau / 60, ss: ss, sh: sh,
         say: v.tw < 95 ? "slow" : "boil" };
     },

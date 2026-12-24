@@ -1,0 +1,77 @@
+# S15, chapter 3, fig:kpe-launcher (04-kpe-springs.md). The level toy launcher of ex:kpe-launcher: a spring of
+# k = 400 N/m, squashed by the compression x, from 0 to 10 cm, behind a ball of m = 50 g. The spring stores
+# U_s = k x^2 / 2 (eq:kpe-spring). With the spring's own mass, the friction in the tube and the change of height left
+# out, as the example does, all of U_s becomes the kinetic energy of the ball, so it leaves at v = sqrt(2 U_s / m),
+# which is x sqrt(k / m). The start values are those of the example, 5.0 cm: 0.50 J and 4.47 m/s; at 10 cm, 2.0 J
+# and 8.94 m/s, twice the speed.
+inputs:
+  - key: xc
+    label:
+      en: "Compression of the spring, <var>x</var> (cm)"
+      vi: "Độ nén của lò xo, <var>x</var> (cm)"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 5
+readout:
+  - key: x
+    label:
+      en: "Compression, <var>x</var>"
+      vi: "Độ nén, <var>x</var>"
+    unit: "m"
+    digits: 3
+  - key: Us
+    label:
+      en: "Elastic energy, <var>U</var><sub>s</sub> = ½<var>k</var><var>x</var>²"
+      vi: "Thế năng đàn hồi, <var>U</var><sub>s</sub> = ½<var>k</var><var>x</var>²"
+    unit: "J"
+    digits: 3
+  - key: v
+    label:
+      en: "Launch speed, <var>v</var> = √(2<var>U</var><sub>s</sub>/<var>m</var>)"
+      vi: "Tốc độ phóng, <var>v</var> = √(2<var>U</var><sub>s</sub>/<var>m</var>)"
+    unit: "m/s"
+    digits: 2
+# The say is zero at x = 0; else example at 5.0 cm; else double at 10 cm; else squash. Every case names what the model
+# leaves out, as the text does: the spring's own mass, the friction in the tube and the change of height.
+say:
+  zero:
+    en: "The spring is at its natural length, so it stores no elastic energy, and the ball does not move when the catch opens. The model leaves out the spring's own mass, the friction in the tube and any change of height."
+    vi: "Lò xo ở chiều dài tự nhiên, nên không có thế năng đàn hồi, và quả bóng đứng yên khi mở chốt. Mô hình bỏ qua khối lượng lò xo, ma sát trong ống và sự thay đổi độ cao."
+  example:
+    en: "This is the launcher of the example: the spring of {k} N/m, squashed by {x} m, stores {Us} J. With the spring's own mass, the friction in the tube and any change of height left out, all of it becomes kinetic energy. The ball of {mg} g leaves at {v} m/s."
+    vi: "Đây là bệ phóng lò xo của ví dụ: lò xo {k} N/m bị nén {x} m có thế năng đàn hồi {Us} J. Bỏ qua khối lượng lò xo, ma sát trong ống và sự thay đổi độ cao, thì toàn bộ năng lượng biến thành động năng. Quả bóng {mg} g rời bệ phóng với tốc độ {v} m/s."
+  double:
+    en: "At twice the compression of the example, {x} m, the spring stores four times the energy, {Us} J. With the spring's own mass, the friction in the tube and any change of height left out, all of it becomes kinetic energy. The ball leaves at twice the speed, {v} m/s."
+    vi: "Với độ nén gấp đôi ví dụ, {x} m, lò xo có thế năng đàn hồi gấp bốn lần, {Us} J. Bỏ qua khối lượng lò xo, ma sát trong ống và sự thay đổi độ cao, thì toàn bộ năng lượng biến thành động năng. Quả bóng rời bệ phóng với tốc độ gấp đôi, {v} m/s."
+  squash:
+    en: "Squashed by {x} m, the spring stores {Us} J. With the spring's own mass, the friction in the tube and any change of height left out, all of it becomes kinetic energy. The ball leaves at {v} m/s."
+    vi: "Khi bị nén {x} m, lò xo có thế năng đàn hồi {Us} J. Bỏ qua khối lượng lò xo, ma sát trong ống và sự thay đổi độ cao, thì toàn bộ năng lượng biến thành động năng. Quả bóng rời bệ phóng với tốc độ {v} m/s."
+
+# The values, from python3 (~/physics3/s14/mb8/spr_vals.py): x = xc / 100 m, U_s = k x^2 / 2 and v = sqrt(2 U_s / m),
+# the same as x sqrt(k / m).
+checks:
+  # the start values: ex:kpe-launcher, 0.050 m stores 0.50 J and the ball leaves at 4.472 m/s
+  - in: {}
+    out: {x: 0.05, Us: 0.5, K: 0.5, v: 4.47213595499958, say: example}
+  # twice the compression: four times the energy and twice the speed, 8.944 m/s
+  - in: {xc: 10}
+    out: {x: 0.1, Us: 2, K: 2, v: 8.94427190999916, say: double}
+  # no compression: no energy, and the ball does not move
+  - in: {xc: 0}
+    out: {x: 0, Us: 0, K: 0, v: 0, say: zero}
+  # the first step and the last step below the top
+  - in: {xc: 0.5}
+    out: {x: 0.005, Us: 0.005, v: 0.4472135954999579, say: squash}
+  - in: {xc: 9.5}
+    out: {x: 0.095, Us: 1.805, v: 8.497058314499201, say: squash}
+  # on both sides of the example
+  - in: {xc: 4.5}
+    out: {Us: 0.40499999999999997, v: 4.024922359499621, say: squash}
+  - in: {xc: 5.5}
+    out: {Us: 0.605, v: 4.919349550499537, say: squash}
+  # half the compression: a quarter of the energy and half the speed
+  - in: {xc: 2.5}
+    out: {Us: 0.125, v: 2.23606797749979, say: squash}
+  - in: {xc: 7}
+    out: {Us: 0.9800000000000002, v: 6.260990336999411, say: squash}

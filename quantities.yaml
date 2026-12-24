@@ -456,6 +456,79 @@
   unit: s
   home: F1/11-physics-estimates
 
+# F1 chapter 12, Checking answers
+
+- symbol: R
+  name: range of a projectile on level ground
+  dim: L
+  unit: m
+  home: F1/12-checking-answers
+- symbol: v
+  name: speed of a projectile at launch or of a neutrino
+  dim: L T^-1
+  unit: m/s
+  home: F1/12-checking-answers
+- symbol: '\theta'
+  name: angle of launch above the horizontal
+  dim: 1
+  unit: rad
+  home: F1/12-checking-answers
+- symbol: g
+  name: acceleration of free fall at the surface of the Earth
+  dim: L T^-2
+  unit: m/s^2
+  home: F1/12-checking-answers
+- symbol: m_1
+  name: first mass of an Atwood machine
+  dim: M
+  unit: kg
+  home: F1/12-checking-answers
+- symbol: m_2
+  name: second mass of an Atwood machine
+  dim: M
+  unit: kg
+  home: F1/12-checking-answers
+- symbol: a
+  name: acceleration of the masses of an Atwood machine
+  dim: L T^-2
+  unit: m/s^2
+  home: F1/12-checking-answers
+- symbol: T
+  name: tension of the string of an Atwood machine
+  dim: M L T^-2
+  unit: N
+  home: F1/12-checking-answers
+- symbol: f
+  name: focal length of a lens
+  dim: L
+  unit: m
+  home: F1/12-checking-answers
+- symbol: d_\mathrm{o}
+  name: distance of an object from a lens
+  dim: L
+  unit: m
+  home: F1/12-checking-answers
+- symbol: d_\mathrm{i}
+  name: distance of an image from a lens
+  dim: L
+  unit: m
+  home: F1/12-checking-answers
+- symbol: L
+  name: distance from CERN to the detector of OPERA
+  dim: L
+  unit: m
+  home: F1/12-checking-answers
+- symbol: t_c
+  name: time of light over a distance
+  dim: T
+  unit: s
+  home: F1/12-checking-answers
+- symbol: '\epsilon'
+  name: fractional difference of a speed from the speed of light
+  dim: 1
+  unit: 1
+  home: F1/12-checking-answers
+
 # F3 Mathematical Methods for Physics I
 
 - symbol: r
@@ -5367,6 +5440,167 @@
   dim: L
   unit: m
   home: Q1/08-bohr-model
+# Q1 Modern Physics, chapter 9
+- symbol: q
+  name: mass ratio of the atom and the electron
+  dim: 1
+  unit: 1
+  home: Q1/09-franck-hertz
+- symbol: M
+  name: mass of the atom that the electron hits
+  dim: M
+  unit: kg
+  home: Q1/09-franck-hertz
+- symbol: K
+  name: kinetic energy of the electron before the collision
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{x}'
+  name: excitation energy of a level
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'K_\mathrm{th}'
+  name: threshold kinetic energy of an inelastic collision
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: '\sigma'
+  name: cross-section of the exciting collisions
+  dim: L^2
+  unit: m^2
+  home: Q1/09-franck-hertz
+- symbol: n
+  name: number of atoms per unit volume
+  dim: L^-3
+  unit: 1/m^3
+  home: Q1/09-franck-hertz
+- symbol: x
+  name: distance along the path of an electron
+  dim: L
+  unit: m
+  home: Q1/09-franck-hertz
+- symbol: '\ell'
+  name: mean free path of an electron
+  dim: L
+  unit: m
+  home: Q1/09-franck-hertz
+- symbol: p
+  name: pressure of the mercury vapour
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: Q1/09-franck-hertz
+- symbol: T
+  name: temperature of the vapour
+  dim: Θ
+  unit: K
+  home: Q1/09-franck-hertz
+- symbol: L
+  name: distance from the cathode to the grid
+  dim: L
+  unit: m
+  home: Q1/09-franck-hertz
+- symbol: 'V_\mathrm{a}'
+  name: accelerating voltage of a Franck-Hertz tube
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: 'V_\mathrm{r}'
+  name: retarding voltage of a Franck-Hertz tube
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: I
+  name: current to the collector
+  dim: I
+  unit: A
+  home: Q1/09-franck-hertz
+- symbol: 'V_\mathrm{c}'
+  name: contact potential between the grid and the cathode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: '\phi_\mathrm{G}'
+  name: work function of the grid
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: '\phi_\mathrm{K}'
+  name: work function of the cathode
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: V_k
+  name: accelerating voltage of the peak or dip k
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: k
+  name: order of a peak or a dip
+  dim: 1
+  unit: 1
+  home: Q1/09-franck-hertz
+- symbol: '\delta_k'
+  name: energy gained over one mean free path at the dip k
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: a_0
+  name: constant term of the parabola through the dips
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: a_1
+  name: linear coefficient of the parabola through the dips
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: a_2
+  name: quadratic coefficient of the parabola through the dips
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: A
+  name: intercept of the line through the spacings
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: S
+  name: slope of the line through the spacings
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: V_0
+  name: intercept of the line through the layer voltages
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: '\Delta V'
+  name: slope of the line through the layer voltages
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{i}'
+  name: first ionization energy
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'Z_\mathrm{eff}'
+  name: effective charge number of the outer electron
+  dim: 1
+  unit: 1
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{ph}'
+  name: energy of a photon
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{t}'
+  name: depth of a trap
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
 
 # T1 Thermal Physics
 - symbol: T
@@ -6484,3 +6718,75 @@
   dim: M L^2 T^-2
   unit: J
   home: T1/10-free-energies
+
+# M3 Analytical Mechanics, chapter 1
+
+- symbol: 'n'
+  name: number of degrees of freedom of a system
+  dim: 1
+  unit: 1
+  home: M3/01-constraints
+- symbol: 'k'
+  name: number of independent equations of constraint
+  dim: 1
+  unit: 1
+  home: M3/01-constraints
+- symbol: '\psi'
+  name: heading of a rolling coin or of a car
+  dim: 1
+  unit: rad
+  home: M3/01-constraints
+
+# F5 Computational Physics, chapter 1
+
+- symbol: e
+  name: error of the landing time
+  dim: T
+  unit: s
+  home: F5/01-go-for-physicists
+
+# R1 Special Relativity
+
+- symbol: 'u'
+  name: velocity of a body
+  dim: L T^-1
+  unit: m/s
+  home: R1
+- symbol: '\beta'
+  name: speed in units of the speed of light
+  dim: 1
+  unit: 1
+  home: R1
+- symbol: 'L'
+  name: length
+  dim: L
+  unit: m
+  home: R1
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: R1
+
+# R1 chapter 1, The problem
+
+- symbol: 'w'
+  name: velocity of a body after a collision
+  dim: L T^-1
+  unit: m/s
+  home: R1/01-the-problem
+- symbol: 'c_\mathrm{s}'
+  name: speed of sound in air
+  dim: L T^-1
+  unit: m/s
+  home: R1/01-the-problem
+- symbol: 't_\parallel'
+  name: time of a round trip of light along the ether wind
+  dim: T
+  unit: s
+  home: R1/01-the-problem
+- symbol: 't_\perp'
+  name: time of a round trip of light across the ether wind
+  dim: T
+  unit: s
+  home: R1/01-the-problem

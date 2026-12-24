@@ -1,0 +1,11 @@
+key: cie2006
+type: web
+authors: [International Commission on Illumination (CIE)]
+title: "CIE 2006 LMS cone fundamentals (2 degree field size), terms of energy"
+publisher: CIE, Vienna
+year: 2006
+doi: 10.25039/CIE.DS.tijidesg
+url: https://files.cie.co.at/Publications-datasets/CIE_lms_cf_2deg.csv
+accessed: 2026-12-24
+open: true
+note: The relative responses of the long, middle and short wavelength cones from 390 to 830 nm in steps of 5 nm, each scaled to a peak of 1, from Table 6.7 of CIE 170-1:2006; licence CC BY-SA 4.0. The data set cone-fundamentals of B1 Chapter 10.

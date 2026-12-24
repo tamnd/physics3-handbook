@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-01-csv.py in Vietnamese.
+'exact': 'chính xác'
+'(a)~height': '(a)~độ cao'
+'(b)~velocity': '(b)~vận tốc'
+'(a) A graph of height against time from 0 to 2.2 s. Twenty-two dots, one every tenth of a second, run from 20 m down to just below the ground, close above a smooth curve that falls from 20 m to the ground at 2.02 s. (b) A graph of velocity against time. Twenty-two dots fall in a straight row from 0 to minus 20.6 m/s, all on a straight line that falls from 0.': '(a) Một đồ thị độ cao theo thời gian từ 0 đến 2,2 s. Hai mươi hai chấm, cứ một phần mười giây một chấm, đi từ 20 m xuống tới ngay dưới mặt đất, sát phía trên một đường cong trơn rơi từ 20 m xuống mặt đất tại 2,02 s. (b) Một đồ thị vận tốc theo thời gian. Hai mươi hai chấm đi xuống thành một hàng thẳng từ 0 đến âm 20,6 m/s, tất cả nằm trên một đường thẳng đi xuống từ 0.'

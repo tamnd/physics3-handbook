@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-13-linde.py in Vietnamese.
+'cooler': 'bộ làm mát'
+'compressor': 'máy nén'
+'valve': 'van'
+'liquid': 'chất lỏng'
+'A loop of tubes. At the left a compressor sends gas at 200 bar through a cooler. It enters the inner tube of a long double tube at 300 kelvin and flows to the right. It leaves at 165 kelvin, passes a valve and drops to 1 bar and 77 kelvin in a vessel, with liquid at the bottom. The rest of the gas goes back to the left through the outer tube, warms to 300 kelvin and returns to the compressor.': 'Một vòng ống. Ở bên trái, một máy nén đẩy khí ở 200 bar qua một bộ làm mát. Khí đi vào ống trong của một ống kép dài ở 300 kelvin và chảy sang phải. Nó đi ra ở 165 kelvin, qua một chiếc van và hạ xuống 1 bar và 77 kelvin trong một bình có chất lỏng ở đáy. Phần khí còn lại quay về bên trái qua ống ngoài, ấm lên tới 300 kelvin và trở lại máy nén.'

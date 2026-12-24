@@ -123,6 +123,21 @@ entries:
     home: S15
     source: GDPT 2018
     note: the part of a vector along a stated axis, as F_x = F cos θ; S14 says thành phần vuông góc for two perpendicular parts
+  - en: joule
+    vi: jun
+    home: S15
+    source: GDPT 2018
+    note: the unit of work and energy, J; 1 J = 1 N m
+  - en: negative work
+    vi: công âm
+    home: S15
+    source: GDPT 2018
+    note: the work of a force at more than 90° to the displacement, such as kinetic friction
+  - en: net work
+    vi: tổng công
+    home: S15
+    source: university textbooks
+    note: the sum of the works of all the forces on a body, equal to the work of the net force
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -3550,6 +3565,30 @@ entries:
     vi: năng lượng nghỉ
     home: R1
     source: university textbooks
+  - en: special relativity
+    vi: thuyết tương đối hẹp
+    home: R1
+    source: university textbooks
+  - en: principle of relativity
+    vi: nguyên lí tương đối
+    home: R1
+    source: university textbooks
+  - en: ether wind
+    vi: gió ête
+    home: R1
+    source: university textbooks
+  - en: interference fringe
+    vi: vân giao thoa
+    home: R1
+    source: university textbooks
+  - en: time dilation
+    vi: sự giãn thời gian
+    home: R1
+    source: university textbooks
+  - en: length contraction
+    vi: sự co độ dài
+    home: R1
+    source: university textbooks
   - en: fine-structure constant
     vi: hằng số cấu trúc tinh tế
     home: Q4
@@ -5713,6 +5752,52 @@ entries:
     home: A1
     source: university textbooks
     note: the group of galaxies to which our Galaxy and Andromeda belong
+  - en: period-luminosity relation
+    vi: hệ thức chu kì-độ trưng
+    home: A1
+    source: university textbooks
+    note: the law that ties the period of a Cepheid to its luminosity (Leavitt's law)
+  - en: cluster of galaxies
+    vi: đám thiên hà
+    home: A1
+    source: university textbooks
+    note: a group of hundreds to thousands of galaxies held together by gravity
+  # A1 chapter 11, sections 04 to 07 (part B)
+  - en: Hubble law
+    vi: định luật Hubble
+    home: A1
+    source: university textbooks
+    note: the velocity of recession of a galaxy is in proportion to its distance, v = H_0 d
+  - en: Hubble constant
+    vi: hằng số Hubble
+    home: A1
+    source: university textbooks
+    note: the constant H_0 of the Hubble law, in km/(s Mpc)
+  - en: Hubble time
+    vi: thời gian Hubble
+    home: A1
+    source: university textbooks
+    note: the inverse of the Hubble constant, 1/H_0
+  - en: peculiar velocity
+    vi: vận tốc riêng
+    home: A1
+    source: university textbooks
+    note: the motion of a galaxy through space, on top of its share of the expansion
+  - en: distance ladder
+    vi: thang khoảng cách
+    home: A1
+    source: university textbooks
+    note: the chain of methods of measuring distance, each calibrated by the one below
+  - en: type Ia supernova
+    vi: siêu tân tinh loại Ia
+    home: A1
+    source: university textbooks
+    note: the explosion of a white dwarf, used as a standard candle
+  - en: Hubble tension
+    vi: căng thẳng Hubble
+    home: A1
+    source: Vietnamese science press
+    note: the gap between the two measured values of H_0, from the distance ladder and from the cosmic microwave background
   - en: separation of variables
     vi: phương pháp tách biến
     home: F4
@@ -5773,3 +5858,99 @@ entries:
     home: F4
     source: university textbooks
     note: an upper bound on the lowest frequency from a guessed shape
+  # M3, chapter 1
+  - en: number of degrees of freedom
+    vi: số bậc tự do
+    home: M3
+    source: university textbooks
+    note: the number of coordinates of a system that remain free to change
+  - en: equation of constraint
+    vi: phương trình liên kết
+    home: M3
+    source: university textbooks
+  - en: generalized coordinate
+    vi: tọa độ suy rộng
+    home: M3
+    source: university textbooks
+    note: one of the n numbers that fix the positions of all the particles of a system
+  - en: generalized velocity
+    vi: vận tốc suy rộng
+    home: M3
+    source: university textbooks
+  - en: configuration space
+    vi: không gian cấu hình
+    home: M3
+    source: university textbooks
+  - en: holonomic constraint
+    vi: liên kết holonom
+    home: M3
+    source: university textbooks
+    note: a constraint that is an equation between the positions, and perhaps the time
+  - en: nonholonomic constraint
+    vi: liên kết không holonom
+    home: M3
+    source: university textbooks
+    note: a constraint on the velocities that no equation between the coordinates can replace
+  - en: rheonomic constraint
+    vi: liên kết không dừng
+    home: M3
+    source: university textbooks
+    note: a constraint whose equation contains the time
+  - en: scleronomic constraint
+    vi: liên kết dừng
+    home: M3
+    source: university textbooks
+    note: a constraint whose equation does not contain the time
+  - en: virtual displacement
+    vi: dịch chuyển ảo
+    home: M3
+    source: university textbooks
+  - en: principle of virtual work
+    vi: nguyên lí công ảo
+    home: M3
+    source: university textbooks
+  - en: "d'Alembert's principle"
+    vi: "nguyên lí d'Alembert"
+    home: M3
+    source: university textbooks
+  - en: Lagrange multiplier
+    vi: nhân tử Lagrange
+    home: M3
+    source: university textbooks
+  - en: double pendulum
+    vi: con lắc kép
+    home: M3
+    source: university textbooks
+  - en: spherical pendulum
+    vi: con lắc cầu
+    home: M3
+    source: university textbooks
+  - en: dumbbell
+    vi: quả tạ đôi
+    home: M3
+    source: university textbooks
+    note: two small balls joined by a thin rod
+  - en: torus
+    vi: mặt xuyến
+    home: M3
+    source: university textbooks
+  - en: four-bar linkage
+    vi: cơ cấu bốn thanh
+    home: M3
+    source: university textbooks
+  # F5, chapter 1
+  - en: time step
+    vi: bước thời gian
+    home: F5
+    source: university textbooks
+    note: the interval by which a numerical method moves a model forward in time, Delta t
+  - en: unit test
+    vi: kiểm thử đơn vị
+    home: F5
+    source: translation of the English term
+    note: a check of one small part of a program against an answer known from outside the code; kiểm thử as in software testing
+  - en: convergence test
+    vi: kiểm thử hội tụ
+    home: F5
+    source: translation of the English term
+    note: a check that the error of a model falls at the rate of the order of its method when the step is halved

@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-03-exr-overtake.py in Vietnamese.
+'$v\;(\mathrm{km/h})$': '$v\;(\mathrm{km/h})$'
+'$K\;(\mathrm{kJ})$': '$K\;(\mathrm{kJ})$'
+'A graph of the kinetic energy K of a car in kilojoules, from 0 to 900, against its speed v in kilometres per hour, from 0 to 125. A curve rises from the origin, slowly at first and then more and more steeply, to about 830 kilojoules at 120 kilometres per hour. Dashed vertical lines go up from 60, 80 and 100 kilometres per hour to dots on the curve.': 'Đồ thị động năng K của một ô tô tính bằng kilôjun, từ 0 đến 900, theo tốc độ v của nó tính bằng kilômét trên giờ, từ 0 đến 125. Một đường cong đi lên từ gốc tọa độ, lúc đầu chậm rồi ngày càng dốc, đến khoảng 830 kilôjun ở 120 kilômét trên giờ. Các đường thẳng đứng nét đứt đi lên từ 60, 80 và 100 kilômét trên giờ đến các chấm trên đường cong.'

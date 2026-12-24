@@ -253,39 +253,46 @@
 - id: colour-vision
   term:
     en: colour vision
-  home: B1/10-colour-and-light
+    vi: thị giác màu
+  home: B1/10-colour-and-light/01-col-light-and-colour
   prerequisites: [wavelength, spectrum]
 - id: metamer
   term:
     en: metamer
+    vi: cặp đồng màu
   forms:
     en: [metamers]
-  home: B1/10-colour-and-light
+  home: B1/10-colour-and-light/01-col-light-and-colour
   prerequisites: [colour-vision]
 - id: additive-colour-mixing
   term:
     en: additive colour mixing
-  home: B1/10-colour-and-light
+    vi: trộn màu cộng
+  home: B1/10-colour-and-light/05-col-screens
   prerequisites: [colour-vision]
 - id: subtractive-colour-mixing
   term:
     en: subtractive colour mixing
-  home: B1/10-colour-and-light
+    vi: trộn màu trừ
+  home: B1/10-colour-and-light/05-col-screens
   prerequisites: [additive-colour-mixing]
 - id: rainbow
   term:
     en: rainbow
-  home: B1/10-colour-and-light
+    vi: cầu vồng
+  home: B1/10-colour-and-light/04-col-rainbow
   prerequisites: [dispersion]
 - id: rainbow-angle
   term:
     en: rainbow angle
-  home: B1/10-colour-and-light
+    vi: góc cầu vồng
+  home: B1/10-colour-and-light/04-col-rainbow
   prerequisites: [rainbow]
 - id: alexanders-dark-band
   term:
     en: Alexander's dark band
-  home: B1/10-colour-and-light
+    vi: dải tối Alexander
+  home: B1/10-colour-and-light/04-col-rainbow
   prerequisites: [rainbow-angle]
 - id: relative-humidity
   term:

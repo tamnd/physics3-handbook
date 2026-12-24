@@ -1,12 +1,12 @@
 ---
 title: Độ bất định của hệ số góc
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/04-lsq-parameter-uncertainty.md
-source_hash: "3a811925"
+source_hash: "dc36f963"
 translator: agent
 reviewed_by: ""
 ---
 
-Phép khớp cho một hệ số góc và một tung độ gốc, nhưng một kết quả cần có độ bất định. Nếu lặp lại sáu lần dao động, bạn sẽ có sáu chu kì mới và một đường thẳng mới. Hệ số góc và tung độ gốc của nó sẽ dịch đi bao xa, và chúng có dịch chuyển cùng nhau không?
+Phép khớp cho một hệ số góc và một tung độ gốc, nhưng một kết quả cần có độ bất định. Nếu lặp lại sáu lần dao động, bạn sẽ có sáu chu kì mới và một đường thẳng mới. Độ lớn của những dịch chuyển đó, và cách hai thông số dịch chuyển cùng nhau, chính là độ bất định của phép khớp.
 
 ## Hệ số góc là một tổng có trọng số của các số đọc
 

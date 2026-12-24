@@ -1,0 +1,77 @@
+# S15, chapter 2, fig:wrk-spring (04-wrk-graphs.md). A hand stretches a spring of stiffness k, from 50 to 400 N/m,
+# slowly from its natural length by the extension x, from 0 to 0.20 m. By Hooke's law the hand pulls with F = k x,
+# and its work is the area of the triangle under the graph of F against x, W = k x^2 / 2 (eq:wrk-spring). The axes of
+# the graph stay fixed, x to 0.20 m and F to 80 N, so the shaded triangle grows as the spring stretches. The
+# readouts give the pull and the work. The start values are the spring of ex:wrk-spring, 200 N/m stretched by
+# 0.10 m: F = 20 N and W = 1.0 J; at 0.20 m the pull is 40 N and the work 4.0 J.
+inputs:
+  - key: k
+    label:
+      en: "Stiffness of the spring, <var>k</var> (N/m)"
+      vi: "Độ cứng của lò xo, <var>k</var> (N/m)"
+    min: 50
+    max: 400
+    step: 10
+    start: 200
+  - key: x
+    label:
+      en: "Extension, <var>x</var> (m)"
+      vi: "Độ giãn, <var>x</var> (m)"
+    min: 0
+    max: 0.20
+    step: 0.01
+    start: 0.10
+readout:
+  - key: F
+    label:
+      en: "Pull of the hand, <var>F</var> = <var>k</var><var>x</var>"
+      vi: "Lực kéo của tay, <var>F</var> = <var>k</var><var>x</var>"
+    unit: "N"
+    digits: 1
+  - key: W
+    label:
+      en: "Work of the hand, <var>W</var> = ½<var>k</var><var>x</var>²"
+      vi: "Công của lực kéo, <var>W</var> = ½<var>k</var><var>x</var>²"
+    unit: "J"
+    digits: 3
+# The say is zero at x = 0; else example at 200 N/m and 0.10 m; else double at 200 N/m and 0.20 m; else stretch.
+say:
+  zero:
+    en: "The spring is at its natural length, so the hand pulls with no force. The triangle has no area, and the work is zero."
+    vi: "Lò xo đang ở chiều dài tự nhiên, nên lực kéo của tay bằng không. Tam giác không có diện tích, và công bằng không."
+  example:
+    en: "This is the spring of the example. The pull grows to {F} N, and the shaded area is the work of the hand, {W} J."
+    vi: "Đây là lò xo của ví dụ. Lực kéo tăng đến {F} N, và diện tích phần tô màu là công của tay, {W} J."
+  double:
+    en: "At twice the extension of the example, the pull is twice as large, {F} N. The triangle is twice as wide and twice as tall, so the work is four times as large, {W} J."
+    vi: "Với độ giãn gấp đôi ví dụ, lực kéo cũng gấp đôi, {F} N. Tam giác rộng gấp đôi và cao gấp đôi, nên công gấp bốn lần, {W} J."
+  stretch:
+    en: "The pull grows steadily from zero to {F} N as the spring stretches {x} m. The work is the area of the triangle, ½ × {x} m × {F} N = {W} J."
+    vi: "Lực kéo tăng đều từ không đến {F} N khi lò xo giãn {x} m. Công là diện tích tam giác, ½ × {x} m × {F} N = {W} J."
+
+checks:
+  # the start values: the still, k = 200 N/m and x = 0.10 m, F = 20 N and W = 1.00 J
+  - in: {}
+    out: {F: 20, W: 1, say: example}
+  # twice the extension: twice the force, four times the work
+  - in: {x: 0.2}
+    out: {F: 40, W: 4, say: double}
+  # no extension, no force, no work
+  - in: {x: 0}
+    out: {F: 0, W: 0, say: zero}
+  - in: {k: 50, x: 0}
+    out: {F: 0, W: 0, say: zero}
+  - in: {k: 400, x: 0}
+    out: {F: 0, W: 0, say: zero}
+  # the low ends of both sliders
+  - in: {k: 50, x: 0.01}
+    out: {F: 0.5, W: 0.0025, say: stretch}
+  # the high ends of both sliders: 80 N, the top of the axis, and 8 J
+  - in: {k: 400, x: 0.2}
+    out: {F: 80, W: 8, say: stretch}
+  - in: {k: 50, x: 0.2}
+    out: {F: 10, W: 1, say: stretch}
+  - in: {k: 400, x: 0.01}
+    out: {F: 4, W: 0.02, say: stretch}
+  - in: {k: 120, x: 0.07}
+    out: {F: 8.4, W: 0.29400000000000004, say: stretch}

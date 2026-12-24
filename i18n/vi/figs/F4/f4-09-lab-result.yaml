@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-09-lab-result.py in Vietnamese.
+'Three rows, H, Z and F, against the field from 0 to 50 microtesla. In each row the dot of the sample with its short bar sits on or next to the highlighted mark of the model: H near 38.2 against 38.8, Z near 24.9 against 24.2, F near 45.6 against 45.7. The open circles of the dipole by itself lie far to the left, near 29, 12 and 31.': 'Ba hàng H, Z và F, theo từ trường từ 0 tới 50 micrôtesla. Ở mỗi hàng, chấm của mẫu đo cùng thanh ngắn của nó nằm trên hoặc sát dấu tô màu của mô hình: H gần 38,2 so với 38,8, Z gần 24,9 so với 24,2, F gần 45,6 so với 45,7. Các vòng tròn rỗng của riêng lưỡng cực nằm xa về bên trái, gần 29, 12 và 31.'
+'dipole': 'lưỡng cực'
+'model': 'mô hình'
+'sample': 'mẫu đo'

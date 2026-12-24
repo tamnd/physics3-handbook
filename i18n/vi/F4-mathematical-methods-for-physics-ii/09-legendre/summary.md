@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/summary.md
-source_hash: "0108f596"
+source_hash: "5d5cbb69"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,3 +21,10 @@ reviewed_by: ""
 - Hình thế $f(\theta)$ trên mặt cầu đưa mỗi trọng số vào trong thành $c_\ell(r/a)^\ell$ và ra ngoài thành $c_\ell(a/r)^{\ell+1}$. Các dải mịn tắt dần ở cả hai phía, nên thế ở ngoài mặt cầu trơn hơn.
 - Quả cầu kim loại trong điện trường đều $E_0$ thêm vào một lưỡng cực $4\pi\varepsilon_0a^3E_0$. Điện trường tại mặt cầu là $3E_0\cos\theta$: gấp ba $E_0$ nơi điện trường đâm thẳng vào, bằng không ở hai bên.
 - Quả cầu nối đất gần điện tích $q$ ở khoảng cách $d$ có điện tích ảnh $-qa/d$ tại $a^2/d$, tìm từ chuỗi mà không cần đoán. Với $a = \qty{5}{cm}$ và $d = \qty{10}{cm}$, điện tích ở phía gần dày đặc gấp 27 lần ở phía xa.
+- Khi không có trục đối xứng, góc quay quanh trục cũng tách biến, thành $\cos m\varphi$ và $\sin m\varphi$ với $m$ nguyên. Phần góc trở thành $P_\ell^m(\cos\theta)$, và mỗi bậc $\ell$ có $2\ell + 1$ hàm điều hòa cầu thực.
+- Hàm điều hòa bậc $\ell$ có $\ell$ đường nút: $\ell - m$ vòng vĩ tuyến và $m$ vòng tròn lớn qua hai cực.
+- Địa từ học chia thang các hàm điều hòa theo Schmidt, để mọi hình cùng bậc có bình phương trung bình $1/(2\ell + 1)$. Cơ học lượng tử chia thang $Y_\ell^m$ cho tích phân bằng một; $Y_1^0 = 0{,}489\cos\theta$, trong khi hàm Schmidt là $\cos\theta$.
+- IGRF-14 viết từ trường Trái Đất bằng các hệ số Gauss $g_n^m$, $h_n^m$ tới bậc 13, gồm 195 con số. Ba hệ số bậc 1 là một lưỡng cực đặt ở tâm: năm 2025, $B_0 = \qty{29733}{nT}$, mômen \qty{7.69e22}{A.m^2} và độ nghiêng \qty{9.21}{°}.
+- Công suất của bậc $n$ là $R_n = (n + 1)\sum\left[(g_n^m)^2 + (h_n^m)^2\right]$. Ở mặt đất lưỡng cực chiếm \qty{92.9}{\%}; tại mặt trên của lõi, các bậc từ 2 tới 13 mang công suất xấp xỉ nhau.
+- Chỗ phình của Trái Đất là số hạng đới $J_2 = \qty{1.0826e-3}{}$. Nó làm mặt phẳng quỹ đạo quay với $\dot\Omega = -\tfrac{3}{2}nJ_2(R/a)^2\cos i$, và quỹ đạo ở độ cao \qty{800}{km} giữ nhịp với Mặt Trời khi $i = \qty{98.60}{°}$.
+- Tại Hà Nội cuối năm 2026, mô hình cho $F = \qty{45.70}{\mu T}$ và $I = \qty{31.93}{°}$, còn riêng lưỡng cực cho \qty{31.4}{\mu T}. Ba tư thế của điện thoại khử được độ lệch của con chip, và tấm ván nghiêng làm dịch $H$ và $Z$ nhưng không dịch $F$.
