@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.75pt" height="128.31pt" viewBox="0 0 237.75 128.31">
 <!-- figure f4-07-exr-strip from figs/F4/f4-07-exr-strip.py, function exr_strip; fig:sep-exr-strip -->
-<metadata id="m3-figure">{"name": "f4-07-exr-strip", "source": "figs/F4/f4-07-exr-strip.py", "function": "exr_strip", "labels": ["fig:sep-exr-strip"], "sha256": "b7eb191aa2451769cf93138b1670a2f6a349774dde11a8c1923a403b22655016", "sidecar": "9ed4dc71ef4f3b8af350948dd66a1043cebfc23e410ae1782ef3cd55dd32cbb3", "alt": "The excess temperature on the centre line of a long strip in kelvin, on a logarithmic scale from 1 to 100, against the depth from 0 to 20 centimetres. The exact curve (highlighted) starts at 50 at the hot end and bends into a straight falling line. The dashed first mode is a straight line from 64 at the end; it lies well above the exact curve for the first few centimetres and on it beyond about 11."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-exr-strip", "source": "figs/F4/f4-07-exr-strip.py", "function": "exr_strip", "labels": ["fig:sep-exr-strip"], "sha256": "f66604cbcb8bbfc8d1b8d68b2b66a78cb1017665689496f87a07a833be2ee572", "sidecar": "9ed4dc71ef4f3b8af350948dd66a1043cebfc23e410ae1782ef3cd55dd32cbb3", "alt": "The excess temperature on the centre line of a long strip in kelvin, on a logarithmic scale from 1 to 100, against the depth from 0 to 20 centimetres. The exact curve (highlighted) starts at 50 at the hot end and bends into a straight falling line. The dashed first mode is a straight line from 64 at the end; it lies well above the exact curve for the first few centimetres and on it beyond about 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,15 +159,15 @@
 <use xlink:href="#glyph-2-8" x="70.003" y="31.829"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="11.525" y="55.584"/>
-<use xlink:href="#glyph-2-9" x="15.342" y="55.584"/>
-<use xlink:href="#glyph-2-10" x="20.14" y="55.584"/>
-<use xlink:href="#glyph-2-11" x="22.557" y="55.584"/>
-<use xlink:href="#glyph-2-9" x="27.391" y="55.584"/>
+<use xlink:href="#glyph-2-0" x="46.374" y="67.059"/>
+<use xlink:href="#glyph-2-9" x="50.191" y="67.059"/>
+<use xlink:href="#glyph-2-10" x="54.989" y="67.059"/>
+<use xlink:href="#glyph-2-11" x="57.406" y="67.059"/>
+<use xlink:href="#glyph-2-9" x="62.24" y="67.059"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-12" x="34.418" y="55.584"/>
-<use xlink:href="#glyph-2-13" x="38.788" y="55.584"/>
-<use xlink:href="#glyph-2-0" x="42.864" y="55.584"/>
+<use xlink:href="#glyph-2-12" x="69.267" y="67.059"/>
+<use xlink:href="#glyph-2-13" x="73.637" y="67.059"/>
+<use xlink:href="#glyph-2-0" x="77.713" y="67.059"/>
 </g>
 </svg>

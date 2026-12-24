@@ -1,0 +1,63 @@
+# B1, chapter 6, fig:cok-biot. A sphere put into a fluid, with the flux of eq:cok-surface-flux at its surface
+# (sec:cok-surface). The reader sets the Biot number Bi = h R / k (eq:cok-biot) and the time Fo = D t / R^2, both on
+# logarithmic sliders. Left: theta = (T - Tf)/(T0 - Tf) across the sphere; right: the centre and the surface
+# against the time, with Newton's law, theta = exp(-3 Bi Fo) from eq:cok-lumped-tau, for Bi <= 1. At Bi = 0.1 and
+# Bi = 10 the right panel is panel (a) and panel (b) of the still picture.
+inputs:
+  - key: lb
+    label:
+      en: "Biot number, log<sub>10</sub> Bi"
+      vi: "Số Biot, log<sub>10</sub> Bi"
+    min: -2
+    max: 2
+    step: 0.05
+    start: -1
+  - key: lf
+    label:
+      en: "Time, log<sub>10</sub>(<var>Dt</var>/<var>R</var><sup>2</sup>)"
+      vi: "Thời gian, log<sub>10</sub>(<var>Dt</var>/<var>R</var><sup>2</sup>)"
+    min: -3
+    max: 2
+    step: 0.05
+    start: 0
+readout:
+  - key: thc
+    label:
+      en: "centre, <var>θ</var><sub>c</sub>"
+      vi: "tâm, <var>θ</var><sub>c</sub>"
+    unit: ""
+    digits: 3
+  - key: ths
+    label:
+      en: "surface, <var>θ</var><sub>s</sub>"
+      vi: "bề mặt, <var>θ</var><sub>s</sub>"
+    unit: ""
+    digits: 3
+  - key: z1
+    label: "<var>z</var><sub>1</sub>"
+    unit: ""
+    digits: 4
+say:
+  small:
+    en: "Bi is small: the surface resists the flow more than the inside, so the sphere warms nearly as a whole, close to Newton's law."
+    vi: "Bi nhỏ: bề mặt cản dòng nhiệt nhiều hơn bên trong, nên hình cầu nóng lên gần như đồng đều, gần với định luật Newton."
+  mid:
+    en: "Bi is between 0.1 and 10: the surface and the inside both slow the flow."
+    vi: "Bi nằm giữa 0,1 và 10: cả bề mặt lẫn bên trong đều làm chậm dòng nhiệt."
+  large:
+    en: "Bi is large: the surface soon gets near the temperature of the fluid, while the centre lags."
+    vi: "Bi lớn: bề mặt sớm gần tới nhiệt độ của chất lưu, còn tâm thay đổi chậm hơn."
+# b1-06-biot.py and sec:cok-surface: z_1 = 0.5423 for Bi = 0.1 and 2.836 for Bi = 10; at Bi = 0.1 and Fo = 1 the
+# centre is at 0.767 and the surface at 0.730, against exp(-0.3) = 0.741 for Newton's law; at Bi = 10 and Fo = 0.1
+# the centre is at 0.796 and the surface at 0.098. At Bi = 1, z_1 = pi/2.
+checks:
+  - in: {lb: -1, lf: 0}
+    out: {thc: 0.7674314046899811, ths: 0.7303676791983229, z1: 0.5422808854161554, say: small}
+  - in: {lb: 1, lf: -1}
+    out: {thc: 0.7957590820737415, ths: 0.09752130883213908, z1: 2.8363003893485033, say: large}
+  - in: {lb: 0, lf: 0}
+    out: {thc: 0.10797704444410902, ths: 0.0687403215366663, z1: 1.5707963267948966, say: mid}
+  - in: {lb: -2, lf: 2}
+    out: {thc: 0.05023650724938576, ths: 0.04998620150661283, z1: 0.17303198713330503, say: small}
+  - in: {lb: 2, lf: -3}
+    out: {thc: 0.999999999999998, ths: 0.16379662714160986, z1: 3.110186953171107, say: large}

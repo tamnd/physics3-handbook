@@ -53,7 +53,7 @@ $$ F_\text{net} = F_T\cos\theta - F_{f,k} = \qty{85.40}{N} \approx \qty{85.4}{N}
 | \qty{30}{°} | 103,9 | 60,0 | 185,3 | 18,5 | 85,4 |
 | \qty{45}{°} | 84,9 | 84,9 | 160,4 | 16,0 | 68,8 |
 
-Hợp lực lớn nhất ở một góc nhỏ, giữa \qty{0}{°} và \qty{15}{°}. Bảng chi tiết hơn từ \qty{0}{°} đến \qty{12}{°}, mỗi bước \qty{2}{°}, cho 95,5, 95,8, 96,0, 96,1, 96,0, 95,7 và 95,3 niutơn, @fig:fan-sledge-net. Góc tốt nhất nằm gần \qty{6}{°}, và hợp lực ở đó là \qty{96.1}{N}.
+Hợp lực lớn nhất ở một góc nhỏ, giữa \qty{0}{°} và \qty{15}{°}. Bảng chi tiết hơn từ \qty{0}{°} đến \qty{12}{°}, mỗi bước \qty{2}{°}, cho 95,5; 95,8; 96,0; 96,1; 96,0; 95,7 và 95,3 niutơn, @fig:fan-sledge-net. Góc tốt nhất nằm gần \qty{6}{°}, và hợp lực ở đó là \qty{96.1}{N}.
 
 Đơn vị: $\mu_k$ không có đơn vị, nên mỗi số hạng của @eq:fan-pull-net tính bằng niutơn.
 

@@ -82,7 +82,7 @@ Kiểm tra: giá trị thường dùng, $g = \qty{9.81}{m/s^2}$, nằm trong kho
 
 Điện thoại nằm yên trên tấm ván chỉ lực đẩy của tấm ván tính trên mỗi kilôgam. Dọc theo tấm ván, giá trị này là $g\sin\theta$, và vuông góc với tấm ván, nó là $g\cos\theta$. Số đọc dọc theo tấm ván tăng theo $h/L$ trên một đường thẳng có độ dốc $g = \qty{9.8}{m/s^2} \pm \qty{0.2}{m/s^2}$. Hai số đọc ghép theo định lí Pythagoras cho trung bình \qty{9.79}{m/s^2}, đúng như @eq:fan-size nói về mọi lực và các thành phần của nó.
 
-Độ dốc đo $g$ tốt hơn một số đọc chia cho $h/L$ của nó. Ở độ nghiêng thấp nhất, $\qty{0.81}{m/s^2} / 0{,}079$ cho \qty{10.25}{m/s^2}, cao quá nhiều. Độ lệch không \qty{0.03}{m/s^2} là một phần lớn của một số đọc nhỏ. Độ lệch không dời cả đường thẳng lên, nhưng không làm thay đổi độ dốc.
+Độ dốc đo $g$ tốt hơn một số đọc chia cho $h/L$ của nó. Ở độ nghiêng thấp nhất, $\qty{0.81}{m/s^2} / 0{,}079$ cho \qty{10.25}{m/s^2}, cao hơn giá trị đúng khá nhiều. Độ lệch không \qty{0.03}{m/s^2} là một phần lớn của một số đọc nhỏ. Độ lệch không dời cả đường thẳng lên, nhưng không làm thay đổi độ dốc.
 
 Bốn hiệu ứng có thể làm mọi số đọc lệch theo cùng một kiểu. Chúng là sai số hệ thống, và đo thêm nhiều lần cũng không loại bỏ được.
 

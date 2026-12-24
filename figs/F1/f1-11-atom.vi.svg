@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.66pt" height="210.24pt" viewBox="0 0 269.66 210.24">
 <!-- figure f1-11-atom from figs/F1/f1-11-atom.py, function atom; fig:phe-atom -->
-<metadata id="m3-figure">{"name": "f1-11-atom", "source": "figs/F1/f1-11-atom.py", "function": "atom", "labels": ["fig:phe-atom"], "sha256": "03bea19ecb65d6a722d6ff8d98482d3436f3835ebb0be308dbebe997918477ac", "sidecar": "2acae0f02cd5f3649ff94e07e5b4137e89d08a103118de4db4a7d2382ce62ba4", "alt": "A graph of the energy in electronvolts, from minus 30 to 30 up, against r over a_0, from 0 to 4 across. A dashed curve, marked kinetic, falls from the top near r = 0.7 a_0 toward zero. A dotted curve, marked electric, rises from the bottom near r = 0.9 a_0 toward zero from below. A curve in the accent, marked sum, comes down from the top, reaches its lowest point, minus 13.6 eV at r = a_0, marked with a dot, and rises slowly toward zero."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-atom", "source": "figs/F1/f1-11-atom.py", "function": "atom", "labels": ["fig:phe-atom"], "sha256": "35f56dd83872834e7af2769be2feca3e824262dbc7c8c78cb2eb22f5241cd00c", "sidecar": "2acae0f02cd5f3649ff94e07e5b4137e89d08a103118de4db4a7d2382ce62ba4", "alt": "A graph of the energy in electronvolts, from minus 30 to 30 up, against r over a_0, from 0 to 4 across. A dashed curve, marked kinetic, falls from the top near r = 0.7 a_0 toward zero. A dotted curve, marked electric, rises from the bottom near r = 0.9 a_0 toward zero from below. A curve in the accent, marked sum, comes down from the top, reaches its lowest point, minus 13.6 eV at r = a_0, marked with a dot, and rises slowly toward zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -203,15 +203,15 @@
 <use xlink:href="#glyph-2-3" x="51.06" y="9.799"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="85.097" y="148.867"/>
-<use xlink:href="#glyph-0-1" x="90.886" y="148.867"/>
-<use xlink:href="#glyph-0-3" x="95.041" y="148.867"/>
-<use xlink:href="#glyph-0-10" x="99.195" y="148.867"/>
-<use xlink:href="#glyph-0-11" x="101.161" y="148.867"/>
+<use xlink:href="#glyph-0-5" x="43.859" y="148.867"/>
+<use xlink:href="#glyph-0-1" x="49.649" y="148.867"/>
+<use xlink:href="#glyph-0-3" x="53.803" y="148.867"/>
+<use xlink:href="#glyph-0-10" x="57.957" y="148.867"/>
+<use xlink:href="#glyph-0-11" x="59.923" y="148.867"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="107.548" y="148.867"/>
-<use xlink:href="#glyph-2-2" x="111.542" y="148.867"/>
+<use xlink:href="#glyph-2-1" x="66.311" y="148.867"/>
+<use xlink:href="#glyph-2-2" x="70.304" y="148.867"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="120.177" y="79.797"/>

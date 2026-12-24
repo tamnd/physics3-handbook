@@ -1,0 +1,11 @@
+key: press2007
+type: book
+authors: [William H. Press, Saul A. Teukolsky, William T. Vetterling, Brian P. Flannery]
+title: "Numerical Recipes: The Art of Scientific Computing"
+edition: 3
+publisher: Cambridge University Press
+address: Cambridge
+year: 2007
+isbn: 978-0-521-88068-8
+open: false
+note: A handbook of numerical methods with working code. Chapter 9 finds roots by bisection and by the secant rule, Chapter 17 integrates ordinary differential equations with the Runge-Kutta step, and Chapter 18 solves two-point boundary value problems by shooting. F4 Chapter 8 cites it for the shooting method of the hanging chain.

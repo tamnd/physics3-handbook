@@ -1,0 +1,15 @@
+# Shifts of the Balmer lines from H1 to H2 in Urey, Brickwedde and Murphy, Phys. Rev. 39, 164 (1932), by data/Q1/urey1932/fetch.py; angstrom; readings within about 0.02 angstrom
+line,n_upper,sample,shift_angstrom,note
+H-alpha,3,calculated,1.793,
+H-beta,4,calculated,1.326,
+H-gamma,5,calculated,1.185,
+H-delta,6,calculated,1.119,
+H-beta,4,ordinary hydrogen,1.346,
+H-gamma,5,ordinary hydrogen,1.206,
+H-delta,6,ordinary hydrogen,1.145,
+H-beta,4,first sample,1.330,
+H-gamma,5,first sample,1.119,as printed; 0.06 angstrom below the other readings of H-gamma
+H-delta,6,first sample,1.103,
+H-alpha,3,second sample,1.820,
+H-beta,4,second sample,1.315,
+H-gamma,5,second sample,1.176,
