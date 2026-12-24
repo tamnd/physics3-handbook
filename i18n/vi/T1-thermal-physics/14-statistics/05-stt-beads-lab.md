@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hạt cườm trên khay lắc"
 source: content/T1-thermal-physics/14-statistics/05-stt-beads-lab.md
-source_hash: "a103b718"
+source_hash: "4947f980"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bạn không quay phim được các phân tử của không khí, nhưng quay phim được các hạt cườm. Trên một cái khay bị lắc, chúng chạy khắp nơi, va vào nhau và chia nhau năng lượng một cách ngẫu nhiên. Một chiếc điện thoại nhìn từ trên xuống ghi lại từng hạt đi đâu. Tốc độ của chúng phân bố ra sao? @fig:stt-lab-setup vẽ bộ dụng cụ.
 
 ::: figure fig:stt-lab-setup {fig=t1-14-lab-setup width=1}
-Bộ dụng cụ của @lab:stt-beads, hình không theo tỉ lệ. (a) Điện thoại gác ngang hai chồng sách và nhìn xuống một khay hạt cườm. (b) Hai khung hình của đoạn phim, chồng lên nhau. Mỗi mũi tên nối hai vị trí của một hạt, và chiều dài của nó cho biết tốc độ.
+Bộ dụng cụ của @lab:stt-beads, hình không theo tỉ lệ. (a) Hai thanh gỗ gác ngang hai chồng sách. Chúng đỡ một điện thoại nhìn xuống khay hạt cườm. (b) Hai khung hình của đoạn phim, chồng lên nhau. Mỗi mũi tên nối hai vị trí của một hạt, và chiều dài của nó cho biết tốc độ.
 :::
 
 Hạt cườm trên khay chuyển động trong một mặt phẳng, và điều này làm thay đổi định luật. Giờ đây vận tốc có hai thành phần chứ không phải ba.
@@ -26,11 +26,11 @@ Tỉ số này là một phép thử nhanh. Nó không phụ thuộc vào việc
 ::: lab lab:stt-beads (Tốc độ của các hạt cườm bị lắc) {kind=home kit=phone}
 *Mục tiêu.* Đo tốc độ của 240 hạt cườm trên một cái khay bị lắc. So sánh phân bố của chúng với @eq:stt-lab-plane, và so tỉ số giữa tốc độ căn quân phương và tốc độ trung bình với 1,128.
 
-*Dụng cụ.* Dùng một cái khay phẳng có thành, cỡ \qty{30}{cm} nhân \qty{20}{cm}, và 30 hạt cườm nhựa tròn cùng cỡ, đường kính khoảng \qty{6}{mm}. Tốt nhất là hạt có hai hoặc ba màu, vì khi đó bạn phân biệt được các hạt nằm cạnh nhau. Bạn còn cần một điện thoại, hai chồng sách, một cây thước và băng dính. Chương trình miễn phí Tracker chạy trên máy tính và đọc các vị trí từ đoạn phim.
+*Dụng cụ.* Dùng một cái khay phẳng có thành, cỡ \qty{30}{cm} nhân \qty{20}{cm}, và 30 hạt cườm nhựa tròn cùng cỡ, đường kính khoảng \qty{6}{mm}. Tốt nhất là hạt có hai hoặc ba màu, vì khi đó bạn phân biệt được các hạt nằm cạnh nhau. Bạn còn cần một điện thoại, hai chồng sách, hai thanh gỗ dài khoảng \qty{60}{cm}, một cây thước và băng dính. Chương trình miễn phí Tracker chạy trên máy tính và đọc các vị trí từ đoạn phim.
 
 *Các bước.*
 
-1. Đặt khay lên một cái bàn nhẵn và dán thước vào thành khay. Gác điện thoại ngang hai chồng sách, cách khay khoảng \qty{40}{cm}, camera nhìn thẳng xuống.
+1. Đặt khay lên một cái bàn nhẵn và dán thước vào thành khay. Gác hai thanh gỗ cạnh nhau, ngang qua hai chồng sách, cao hơn khay khoảng \qty{40}{cm}, và chừa một khe hở ở giữa. Dán điện thoại lên trên bằng băng dính, sao cho camera nhìn thẳng xuống qua khe.
 2. Thả các hạt vào. Dùng tay lắc khay qua lại vài xentimét, khoảng ba lần trong một giây, và luôn đổi hướng. Lắc tới khi các hạt chạy khắp mặt khay.
 3. Bắt đầu quay phim với 30 khung hình trong một giây, ở chỗ đủ sáng. Lắc trong mười giây, rồi giữ khay đứng yên thật nhanh. Chỉ dùng các khung hình trong nửa giây đầu sau đó.
 4. Lặp lại bước 3 cho tới khi bạn có tám đoạn phim tốt.

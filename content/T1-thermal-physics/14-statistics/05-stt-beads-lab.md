@@ -5,7 +5,7 @@ title: "Lab: beads on a shaken tray"
 You cannot film the molecules of the air, but you can film beads. On a shaken tray they run about, hit one another and share out their energy by chance. A phone that looks down on them records where each one goes. How are their speeds spread? @fig:stt-lab-setup shows the kit.
 
 ::: figure fig:stt-lab-setup {fig=t1-14-lab-setup width=1}
-The kit of @lab:stt-beads, not to scale. (a) A phone lies across two stacks of books and looks down on a tray with beads. (b) Two frames of the film, laid on each other. Each arrow joins the two places of one bead, and its length gives the speed.
+The kit of @lab:stt-beads, not to scale. (a) Two strips of wood lie across two stacks of books. They carry a phone that looks down on a tray with beads. (b) Two frames of the film, laid on each other. Each arrow joins the two places of one bead, and its length gives the speed.
 :::
 
 Beads on a tray move in a plane, and this changes the law. A velocity now has two components, not three.
@@ -22,11 +22,11 @@ This ratio is a quick test. It does not depend on how hard you shake. If all bea
 ::: lab lab:stt-beads (The speeds of shaken beads) {kind=home kit=phone}
 *Goal.* Measure the speeds of 240 beads on a shaken tray. Compare their spread with @eq:stt-lab-plane, and the ratio of their root-mean-square speed to their mean speed with 1.128.
 
-*Kit.* Take a flat tray with a rim, about \qty{30}{cm} by \qty{20}{cm}, and 30 round plastic beads of one size, about \qty{6}{mm} across. Beads of two or three colours are best, for then you can tell neighbours apart. You also need a phone, two stacks of books, a ruler and tape. The free program Tracker runs on a computer and reads places from a film.
+*Kit.* Take a flat tray with a rim, about \qty{30}{cm} by \qty{20}{cm}, and 30 round plastic beads of one size, about \qty{6}{mm} across. Beads of two or three colours are best, for then you can tell neighbours apart. You also need a phone, two stacks of books, two strips of wood about \qty{60}{cm} long, a ruler and tape. The free program Tracker runs on a computer and reads places from a film.
 
 *Steps.*
 
-1. Lay the tray on a smooth table and tape the ruler to its rim. Put the phone across the books, about \qty{40}{cm} above the tray, with its camera looking straight down.
+1. Lay the tray on a smooth table and tape the ruler to its rim. Lay the two strips side by side across the books, about \qty{40}{cm} above the tray, with a gap between them. Tape the phone on top, so that its camera looks straight down through the gap.
 2. Put the beads in. Shake the tray by hand over a few centimetres, about three times in a second, and change the direction all the time. Go on until the beads run all over the tray.
 3. Start the film at 30 frames in a second, with good light. Shake for ten seconds, then hold the tray still at once. Use only the frames of the first half second after that.
 4. Repeat step 3 until you have eight good films.

@@ -1,8 +1,9 @@
 """T1, Chapter 14, fig:stt-lab-setup. The kit of lab:stt-beads, not to scale.
 
-(a) From the side: a tray with beads on a table, and a phone on two stacks of books looks down on it. (b) Two frames of
-the film, 1/15 s apart, laid on each other: open circles are the beads of the first frame, filled ones those of the
-second, and an arrow joins the two places of a bead. Places and velocities by lot, with the generator of _t1_14, seed 7.
+(a) From the side: a tray with beads on a table, and a phone looks down on it from two strips of wood that lie across
+two stacks of books. (b) Two frames of the film, 1/15 s apart, laid on each other: open circles are the beads of the
+first frame, filled ones those of the second, and an arrow joins the two places of a bead. Places and velocities by lot,
+with the generator of _t1_14, seed 7.
 A drawing: the only numbers are the 1/15 s and the ruler of 10 cm, which is drawn to the scale of the tray of 30 cm.
 """
 
@@ -14,8 +15,8 @@ from phb.figlib import FULL, figure, style, tint
 
 TRAY, S = 30.0, 0.09                # the tray in cm, and the scale of panel (b)
 
-ALT = ("(a) From the side: two stacks of books stand on a table, and a phone lies across them with its camera looking "
-       "down. Between the stacks lies a tray with a low rim and a layer of small beads. A double arrow shows "
+ALT = ("(a) From the side: two stacks of books stand on a table, and two strips of wood lie across them. "
+       "A phone on the strips looks down. Between the stacks lies a tray with a low rim and a layer of small beads. A double arrow shows "
        "that the tray is shaken from side to side. (b) A tray from above with a ruler of 10 centimetres along one "
        "side. Twelve open circles are joined by arrows of different lengths and directions to twelve filled circles.")
 
@@ -43,8 +44,11 @@ def lab_setup(a, b):
             a.polygon([(x - w, 0.27 * k), (x + w, 0.27 * k), (x + w, 0.27 * (k + 1)), (x - w, 0.27 * (k + 1))],
                       fill=tint(("series2", "series3", "series4")[k % 3], 0.65), color="ink", width=style.CTRL)
     a.text((-1.5, 0), "books", pos="below", gap=4)
-    a.rounded_rect(-1.45, 1.63, 1.45, 1.77, 0.03, fill=tint("muted", 0.6), color="ink", width=style.VECTOR)
-    a.text((0, 1.77), "phone", pos="above", gap=3)
+    a.polygon([(-1.6, 1.62), (1.6, 1.62), (1.6, 1.70), (-1.6, 1.70)], fill=tint("series2", 0.7), color="ink",
+              width=style.CTRL)
+    a.text((-1.0, 1.70), "strips of wood", pos="above", gap=3)
+    a.rounded_rect(-0.12, 1.70, 0.78, 1.80, 0.03, fill=tint("muted", 0.6), color="ink", width=style.VECTOR)
+    a.text((0.33, 1.80), "phone", pos="above", gap=3)
     a.point((0, 1.6), color="ink", r=2)
     for s in (-1, 1):
         a.path([(0, 1.58), (0.8 * s, 0.25)], color="muted", width=style.CTRL, dash="dashed")
