@@ -49,14 +49,14 @@ Kiểm tra: với $\theta = 0$, quả nặng treo yên, $h = 0$ và $v_2 = 0$. V
 Con lắc của @ex:cen-pendulum lúc thả, ở góc $\theta$ so với phương thẳng đứng, và ở điểm thấp nhất, vẽ nét đứt. Lúc thả, quả nặng ở dưới giá đỡ một khoảng $L\cos\theta$, nên ở trên điểm thấp nhất một khoảng $h$.
 :::
 
-## Con lắc có chốt của Galileo
+## Con lắc có đinh của Galileo
 
 Galileo đã kiểm tra sự đi lên này bằng một cái đinh trên tường, @fig:cen-galileo [@galileo1638, Third Day, pp. 169 to 172]. Ông treo quả cầu chì nặng một hoặc hai ounce vào sợi dây mảnh dài bốn đến sáu feet, từ cái đinh A. Ông kẻ một đường nằm ngang CD trên tường. Thả từ C, quả cầu đi qua B, điểm thấp nhất, rồi lên gần tới D. Ông cho rằng phần hụt nhỏ đó là do không khí và sợi dây.
 
 Điều gì xảy ra nếu một cái đinh vướng vào sợi dây trên đường đi lên? Galileo đóng cái đinh thứ hai ở E, trên đường AB. Khi quả cầu đi qua B, sợi dây vướng vào E, và quả cầu chuyển động trên một cung ngắn hơn, BG. Quả cầu vẫn lên tới đường CD. Khi đóng đinh thấp hơn, ở F, quả cầu chuyển động trên cung BI và lại dừng trên CD. Nếu đinh thấp tới mức phần dây còn lại không với tới CD, sợi dây tự quấn quanh đinh.
 
 ::: figure fig:cen-galileo {fig=s15-04-galileo width=0.6}
-Con lắc có chốt của Galileo, vẽ lại theo hình của ông. Quả cầu, thả từ C, đi qua B. Cái đinh ở E hoặc ở F vướng sợi dây, và quả cầu đi lên trên một cung ngắn hơn. Mỗi cung đều kết thúc trên đường nằm ngang CD.
+Con lắc có đinh của Galileo, vẽ lại theo hình của ông. Quả cầu, thả từ C, đi qua B. Cái đinh ở E hoặc ở F vướng sợi dây, và quả cầu đi lên trên một cung ngắn hơn. Mỗi cung đều kết thúc trên đường nằm ngang CD.
 :::
 
 Galileo dùng thí nghiệm này để ủng hộ một quy tắc của ông. Vật rơi qua cùng một độ cao thì được cùng một tốc độ, dù đi theo đường nào. Theo ngôn ngữ năng lượng, quả cầu tới B với tốc độ của vật rơi từ đường CD. Sau B, quả cầu đi lên cho tới khi toàn bộ động năng lại là thế năng, ở cùng độ cao đó. Hình dạng của cung không làm thay đổi độ cao đó. Cũng vậy, hình dạng cầu trượt không làm thay đổi tốc độ ở chân.

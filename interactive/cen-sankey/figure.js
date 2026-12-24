@@ -10,7 +10,8 @@
    and bends down as thermal energy and sound. The widths are to one scale for every bounce, 60 px for each joule,
    so the bands narrow from bounce to bounce. The lower edge of the band that comes in stays in place, the band that
    bends down turns about a centre r = W / 4 + 11 px below the split (W the width that comes in, as the still), and
-   each band ends in an arrow head 15 px long whose barbs reach 6 px past the band. A band of zero is not drawn.
+   each band ends in an arrow head 15 px long whose barbs reach 6 px past the band. A band of zero is not drawn,
+   nor its name.
    The colours are those of BAR_COLORS in figs/S15/_s15_03a.py, put in the colours of the page as the chapter 3
    figures do: U_g in the grey of the ground (blue in the still) and thermal energy and sound hatched in grey (amber
    in the still), as kpe-spring and cen-pendulum draw the third store. */
@@ -84,8 +85,10 @@ phbFigure("cen-sankey", (function () {
       out.push(tx("lab", X0 - 8, ym + 12, sym("U", "g") + " = " + J(m.Ein), "end"));
       out.push(tx("lab", XE + HEAD + 8, yk - 3, WORDS.top[vi] + (m.n === 1 ? "" : " " + m.n)));
       out.push(tx("lab", XE + HEAD + 8, yk + 12, sym("U", "g") + " = " + J(m.Eback) + " (" + m.p + " %)"));
-      out.push(tx("lab", xo + BARB + 10, yb + 2, WORDS.th[vi]));
-      out.push(tx("lab", xo + BARB + 10, yb + 16, J(m.Eth) + " (" + m.q + " %)"));
+      if (wr > 0.05) {   // with a perfect bounce the band does not split, and the readout gives the 0 J
+        out.push(tx("lab", xo + BARB + 10, yb + 2, WORDS.th[vi]));
+        out.push(tx("lab", xo + BARB + 10, yb + 16, J(m.Eth) + " (" + m.q + " %)"));
+      }
       return out.join("");
     }
   };
