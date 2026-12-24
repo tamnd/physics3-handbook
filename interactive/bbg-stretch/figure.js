@@ -83,7 +83,7 @@ phbFigure("bbg-stretch", (function () {
       out.push(tx("lab", WX, 26, (vi ? "hệ số tỉ lệ " : "scale factor ") + '<tspan class="it">a</tspan> = ' +
         (vi ? m.a.toPrecision(3).replace(".", ",") : m.a.toPrecision(3)) + ", " + '<tspan class="it">z</tspan> = ' +
         m[vi ? "z_vi" : "z_en"] + ", " + '<tspan class="it">T</tspan> = ' + m[vi ? "T_vi" : "T_en"], "start"));
-      out.push(tx("muted", W - 20, 160, vi ? "thước giãn theo không gian; độ giãn vẽ trên thang logarit" :
+      out.push(tx("num", W - 20, 160, vi ? "thước giãn theo không gian; độ giãn vẽ trên thang logarit" :
         "the ruler stretches with space; the stretch is drawn on a log scale", "end"));
       // the bands and the wavelength axis
       var bands = [[0.1, 0.38, "uv"], [0.38, 0.75, "vis"], [0.75, 1000, "ir"], [1000, 10000, "mw"]];

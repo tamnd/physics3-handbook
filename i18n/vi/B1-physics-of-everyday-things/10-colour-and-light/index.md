@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 ::: figure fig:col-opening {fig=b1-10-opening width=1}
-Một cầu vồng kép nhìn thấy khi Mặt Trời ở thấp sau lưng người quan sát. Bóng đầu của người quan sát rơi vào điểm đối Mặt Trời, dưới đường chân trời. Cung chính sáng là một đường tròn quanh điểm này ở góc $\qty{42}{°}$, với màu đỏ ở phía ngoài. Cung phụ mờ hơn ở góc $\qty{51}{°}$, với màu đỏ ở phía trong. Dải trời giữa hai cung tối hơn vùng trời bên trong cung chính. Hình được vẽ từ hình học của các cung, không phải từ một bức ảnh.
+Một cầu vồng kép nhìn thấy khi Mặt Trời ở thấp sau lưng người quan sát. Bóng đầu của người quan sát rơi vào điểm đối Mặt Trời, dưới đường chân trời. Cung chính sáng là một đường tròn quanh điểm này ở góc $\qty{42}{°}$, với màu đỏ ở phía ngoài. Cung phụ mờ hơn ở góc $\qty{51}{°}$, với màu đỏ ở phía trong. Dải trời giữa hai cung tối hơn vùng trời bên trong cầu vồng chính. Hình được vẽ từ hình học của các cung, không phải từ một bức ảnh.
 :::
 
-Sau một cơn mưa rào mùa hè, Mặt Trời ló ra ở thấp sau lưng bạn, và một cung nhiều màu hiện lên trên màn mưa phía trước. Thường có một cung thứ hai, mờ hơn, nằm bên ngoài cung thứ nhất, với các màu theo thứ tự ngược lại. Vùng trời giữa hai cung trông tối hơn vùng trời xung quanh. Bây giờ hãy nhìn xuống và tìm bóng đầu của bạn. Chỉ một tay vào cái bóng và tay kia vào đỉnh cung. Góc giữa hai tay bạn khoảng $\qty{42}{°}$, dù bạn đứng ở đâu và dù cơn mưa lớn đến đâu. @fig:col-opening đánh dấu góc này.
+Sau một cơn mưa rào mùa hè, Mặt Trời ló ra ở thấp sau lưng bạn, và một cung nhiều màu hiện lên trên màn mưa phía trước. Thường có một cầu vồng thứ hai, mờ hơn, nằm bên ngoài cầu vồng thứ nhất, với các màu theo thứ tự ngược lại. Vùng trời giữa hai cung trông tối hơn vùng trời xung quanh. Bây giờ hãy nhìn xuống và tìm bóng đầu của bạn. Chỉ một tay vào cái bóng và tay kia vào đỉnh cung. Góc giữa hai tay bạn khoảng $\qty{42}{°}$, dù bạn đứng ở đâu và dù cơn mưa lớn đến đâu. @fig:col-opening đánh dấu góc này.
 
 Vậy câu hỏi của chương này là: vì sao cầu vồng luôn ở cùng một góc tính từ bóng đầu của bạn? Câu trả lời ghép ba sự thật. Ánh sáng Mặt Trời là hỗn hợp của nhiều màu. Nước làm lệch mỗi màu một lượng hơi khác nhau. Và ánh sáng đi vào một giọt tròn, phản xạ một lần bên trong rồi đi ra lại sẽ dồn lại gần một góc. Góc đó chỉ phụ thuộc vào việc nước làm lệch ánh sáng mạnh đến đâu, không phụ thuộc vào kích thước của giọt.
 
@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 - giải thích bầu trời lam và hoàng hôn đỏ bằng sự tán xạ tăng theo $1/\lambda^4$, và màu trắng của mây;
 - tìm mức không khí làm Mặt Trời mờ đi từ độ sâu quang học và khối khí quyển;
 - dùng định luật Snell và chiết suất của nước để theo một tia qua một mặt phân cách, và tìm góc giới hạn;
-- suy ra góc cầu vồng từ độ lệch nhỏ nhất của một tia trong một giọt, và giải thích cung thứ hai và dải tối;
+- suy ra góc cầu vồng từ độ lệch nhỏ nhất của một tia trong một giọt, và giải thích cầu vồng thứ hai và dải tối;
 - giải thích một màn hình tạo màu từ đỏ, lục và lam như thế nào, và vì sao sơn trộn theo một cách khác.
 
 ## Bạn đã sẵn sàng chưa?

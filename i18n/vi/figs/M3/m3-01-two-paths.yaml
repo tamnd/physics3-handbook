@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-01-two-paths.py in Vietnamese.
+'path 1': 'đường 1'
+'path 2': 'đường 2'
+'4.12 turns': '4,12 vòng'
+'8.43 turns': '8,43 vòng'
+'Two rows, seen from above. In the upper row a straight line runs from A to B, marked path 1, 4.12 turns. In the lower row the line runs from A toward B but makes one round loop on the way, and is marked path 2, 8.43 turns. A small bar, the coin seen from above, lies along the line at each A and each B.': 'Hai hàng, nhìn từ trên xuống. Ở hàng trên một đường thẳng đi từ A tới B, ghi đường 1, 4,12 vòng. Ở hàng dưới đường đi từ A về phía B nhưng lượn một vòng tròn trên đường đi, và được ghi đường 2, 8,43 vòng. Một vạch nhỏ, đồng xu nhìn từ trên xuống, nằm dọc theo đường tại mỗi điểm A và mỗi điểm B.'

@@ -1,7 +1,7 @@
 ---
 title: Trời xanh và hoàng hôn đỏ
 source: content/B1-physics-of-everyday-things/10-colour-and-light/02-col-scattering.md
-source_hash: "7b6ea17c"
+source_hash: "d99bc65e"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,8 +64,8 @@ $$ e^{-8.93} = 1.3 \times 10^{-4} , \qquad e^{-4.00} = 0.018 , \qquad e^{-1.52} 
 
 @fig:col-airmass cho thấy toàn bộ phổ của Mặt Trời sau một khối khí quyển và sau bốn mươi khối, theo cùng mô hình đó. Sau bốn mươi khối khí quyển, gần như không còn gì dưới $\qty{500}{nm}$. Khi đó đĩa Mặt Trời chỉ được chiếu sáng bởi đầu cam và đỏ. Hoàng hôn thật còn mờ hơn nữa, vì bụi, khói và giọt nước trong lớp không khí thấp cũng tán xạ, và ôzôn hấp thụ một phần màu cam.
 
-::: figure fig:col-airmass {fig=b1-10-airmass width=1}
-Phổ của Mặt Trời phía trên khí quyển, lấy từ bộ dữ liệu `solar-g173`. Bên dưới là các phổ mô hình sau một và sau bốn mươi khối khí quyển, với độ sâu quang học của @eq:col-tau. Trục đứng theo thang logarit, tính bằng oát trên mỗi mét vuông cho mỗi nanômét. Sau một khối khí quyển, đường cong thấp hơn một chút so với phía trên khí quyển, nhiều nhất ở đầu tím. Sau bốn mươi khối khí quyển, nó thấp hơn nhiều, và rơi dốc về phía màu lam.
+::: figure fig:col-airmass {fig=b1-10-airmass width=1 interactive=col-sunset}
+Phổ của Mặt Trời phía trên khí quyển, lấy từ bộ dữ liệu `solar-g173`. Bên dưới là các phổ mô hình sau một và sau bốn mươi khối khí quyển, với độ sâu quang học của @eq:col-tau. Trục đứng theo thang logarit, tính bằng oát trên mỗi mét vuông cho mỗi nanômét. Sau một khối khí quyển, đường cong thấp hơn một chút so với phía trên khí quyển, nhiều nhất ở đầu tím. Sau bốn mươi khối khí quyển, nó thấp hơn nhiều, và rơi dốc về phía màu lam. Trong hình động, một thanh trượt đặt độ cao của Mặt Trời trên đường chân trời, và đường cong phía dưới đi theo khối khí quyển của @eq:col-air-mass.
 :::
 
 ## Bầu trời phân cực
@@ -78,7 +78,7 @@ Lí do nằm ở dao động của các electron. Ánh sáng Mặt Trời dao đ
 Độ phân cực của ánh sáng bầu trời theo góc $\gamma$ tính từ Mặt Trời. Đường cong là mô hình của E3 cho ánh sáng tán xạ một lần, $\sin^2\gamma/(1 + \cos^2\gamma)$, với đỉnh bằng 1 ở $\qty{90}{°}$. Điểm là giá trị lớn nhất đo được trên bầu trời quang, 0,66 ở $\qty{450}{nm}$ và $\qty{90}{°}$ cách Mặt Trời.
 :::
 
-Kính râm phân cực dùng điều này. Chúng cho qua ánh sáng dao động lên xuống và chặn ánh sáng dao động ngang. Bài thực hành ở cuối chương tìm thấy cùng hiệu ứng ấy trong một cốc nước pha sữa.
+Kính râm phân cực dùng điều này. Chúng cho qua ánh sáng dao động lên xuống và chặn ánh sáng dao động ngang. Bài thực hành ở @sec:col-rainbow-lab tìm thấy cùng hiệu ứng ấy trong một cốc nước pha sữa.
 
 ## Mây trắng
 

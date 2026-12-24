@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-A simulation prints its results to as many digits as you ask, and that invites trust. Six wrong ideas about Monte Carlo propagation turn up in lab reports and in software manuals. Each comes here with the evidence that settles it, and together they answer the Predict.
+A simulation prints its results to as many digits as you ask, and that invites trust. Six wrong ideas about Monte Carlo propagation turn up in lab reports and in software manuals. We take them one at a time, with the evidence, and together they answer the Predict.
 
 ::: misconception mis:mcp-exact (A Monte Carlo result is exact)
 A Monte Carlo result comes from a finite sample, so it scatters from run to run. The first 100 trials of the tower give $u(\tilde{y}) = \qty{5.59}{m}$ and the first $10^4$ give 6.03 m (@sec:mcp-method). Even $10^6$ trials leave the upper end of the speed of the ball uncertain by about 0.06 m/s over six seeds. The result is also no better than its inputs. It follows the model and the distributions you assign, and it cannot correct either. State $M$ with the result, and give no more digits than the numerical tolerance allows.

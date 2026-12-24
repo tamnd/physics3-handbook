@@ -1116,3 +1116,34 @@ symbols:
     concept: ""
     volume: M2/05-many-oscillators
     local: false
+  # M3 Analytical Mechanics, chapter 1
+  - latex: n
+    macro: ""
+    meaning: number of degrees of freedom of a system
+    concept: number-of-degrees-of-freedom
+    volume: M3/01-constraints
+    local: false
+  - latex: k
+    macro: ""
+    meaning: number of independent equations of constraint
+    concept: holonomic-constraint
+    volume: M3/01-constraints
+    local: true
+  - latex: q_j
+    macro: ""
+    meaning: a generalized coordinate, one of q_1 to q_n
+    concept: generalized-coordinates
+    volume: M3/01-constraints
+    local: false
+  - latex: \dot q_j
+    macro: ""
+    meaning: a generalized velocity, the rate of change of q_j
+    concept: generalized-coordinates
+    volume: M3/01-constraints
+    local: false
+  - latex: \psi
+    macro: ""
+    meaning: heading of a rolling coin or of a car
+    concept: nonholonomic-constraint
+    volume: M3/01-constraints
+    local: true

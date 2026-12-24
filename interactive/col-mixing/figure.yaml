@@ -1,0 +1,73 @@
+# B1, chapter 10, fig:col-gamut. Three pure lines at 630 nm, 530 nm and 465 nm, as the corners of the triangle of
+# the still picture, each with the power that, with the other two at full power, makes white (equal power at every
+# wavelength, the point W). The reader sets the share of that power for each light; the mix has
+# X = sum of the shares times X of each light, and so on for Y and Z, with X, Y and Z of each line from the cone
+# curves of data/B1/cone-fundamentals and the matrix of CIE 170-2 (_b1_10.xyz). The readout gives the point
+# (x, y) = (X, Y)/(X + Y + Z) of the mix. Left: three discs of red, green and blue light on a dark wall, drawn in the
+# colours of the reader's own screen. Right: the chart of the still picture with the point of the mix.
+inputs:
+  - key: red
+    label:
+      en: "Red light, 630 nm (share of full power)"
+      vi: "Ánh sáng đỏ, 630 nm (phần của công suất đầy đủ)"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 1
+  - key: green
+    label:
+      en: "Green light, 530 nm (share of full power)"
+      vi: "Ánh sáng lục, 530 nm (phần của công suất đầy đủ)"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 1
+  - key: blue
+    label:
+      en: "Blue light, 465 nm (share of full power)"
+      vi: "Ánh sáng lam, 465 nm (phần của công suất đầy đủ)"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: x
+    label:
+      en: "<var>x</var> of the mix"
+      vi: "<var>x</var> của hỗn hợp"
+    digits: 3
+  - key: y
+    label:
+      en: "<var>y</var> of the mix"
+      vi: "<var>y</var> của hỗn hợp"
+    digits: 3
+say:
+  white:
+    en: "The three lights at the same share of full power give white, the point W."
+    vi: "Ba ánh sáng ở cùng một phần của công suất đầy đủ cho màu trắng, điểm W."
+  inside:
+    en: "The mix lies inside the triangle. No setting of the three lights reaches a point outside it."
+    vi: "Hỗn hợp nằm trong tam giác. Không cách đặt nào của ba ánh sáng đưa tới được một điểm ở ngoài nó."
+  edge:
+    en: "With one light off, the mix lies on the edge of the triangle, on the line between the other two."
+    vi: "Khi tắt một ánh sáng, hỗn hợp nằm trên cạnh của tam giác, trên đường nối hai ánh sáng kia."
+  corner:
+    en: "Only one light is on, so the mix is the pure line at its corner."
+    vi: "Chỉ một ánh sáng được bật, nên hỗn hợp là vạch đơn sắc ở góc của nó."
+  dark:
+    en: "All three lights are off, and the wall is dark."
+    vi: "Cả ba ánh sáng đều tắt, và bức tường tối."
+# sec:col-screens: all three lights at full power look white; red and green make yellow (fig:col-pixel), on the
+# edge between 630 nm and 530 nm; the corners are the lines of fig:col-gamut, (0.699, 0.301) at 630 nm,
+# (0.171, 0.806) at 530 nm and (0.126, 0.060) at 465 nm; W is (0.333, 0.333).
+checks:
+  - in: {red: 1}
+    out: {x: 0.3333165049665674, y: 0.33329786996645744, say: white}
+  - in: {blue: 0}
+    out: {x: 0.4728486190515546, y: 0.5173343569840925, say: edge}
+  - in: {green: 0, blue: 0}
+    out: {x: 0.699071700309646, y: 0.30092829969035395, say: corner}
+  - in: {red: 0.5}
+    out: {x: 0.25801894363391686, y: 0.33996175262406453, say: inside}
+  - in: {red: 0, green: 0, blue: 0}
+    out: {x: null, y: null, say: dark}

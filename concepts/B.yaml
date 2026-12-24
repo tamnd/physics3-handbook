@@ -267,26 +267,31 @@
 - id: additive-colour-mixing
   term:
     en: additive colour mixing
+    vi: trộn màu cộng
   home: B1/10-colour-and-light/05-col-screens
   prerequisites: [colour-vision]
 - id: subtractive-colour-mixing
   term:
     en: subtractive colour mixing
+    vi: trộn màu trừ
   home: B1/10-colour-and-light/05-col-screens
   prerequisites: [additive-colour-mixing]
 - id: rainbow
   term:
     en: rainbow
+    vi: cầu vồng
   home: B1/10-colour-and-light/04-col-rainbow
   prerequisites: [dispersion]
 - id: rainbow-angle
   term:
     en: rainbow angle
+    vi: góc cầu vồng
   home: B1/10-colour-and-light/04-col-rainbow
   prerequisites: [rainbow]
 - id: alexanders-dark-band
   term:
     en: Alexander's dark band
+    vi: dải tối Alexander
   home: B1/10-colour-and-light/04-col-rainbow
   prerequisites: [rainbow-angle]
 - id: relative-humidity

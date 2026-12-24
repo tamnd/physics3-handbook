@@ -1,7 +1,7 @@
 ---
 title: Độ lớn có đúng không?
 source: content/F1-estimation-scaling-and-dimensional-analysis/12-checking-answers/03-san-size.md
-source_hash: "cfe531c9"
+source_hash: "47b7bc68"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Bài báo OPERA cho cùng cận đó, $|v - c|/c < 2 \times 10^{-9}$ [@opera2012
 *Kiểm tra.* Hai giá trị của $\epsilon$ khác nhau một hệ số $10^{4}$. @fig:san-bounds đặt chúng trên cùng một trục.
 :::
 
-::: figure fig:san-bounds {fig=f1-12-bounds width=1}
+::: figure fig:san-bounds {fig=f1-12-bounds width=1 interactive=san-neutrino-lead}
 Phần $|v - c|/c$ mà tốc độ của neutrino khác $c$, trên cùng một trục logarit. Tuyên bố đầu tiên của OPERA năm 2011 là $2.48 \times 10^{-5}$ [@opera2011]. Kết quả đã sửa năm 2012 là $(2.7 \pm 4.6) \times 10^{-6}$, với hai độ bất định gộp lại [@opera2012], và vạch của nó kéo xuống tới không. Cận từ SN 1987A là $2 \times 10^{-9}$, và vùng tô bóng phía trên nó bị loại trừ.
 :::
 
