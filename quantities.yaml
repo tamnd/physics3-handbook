@@ -6719,6 +6719,14 @@
   unit: J
   home: T1/10-free-energies
 
+# F5 Computational Physics, chapter 1
+
+- symbol: e
+  name: error of the landing time
+  dim: T
+  unit: s
+  home: F5/01-go-for-physicists
+
 # R1 Special Relativity
 
 - symbol: 'u'

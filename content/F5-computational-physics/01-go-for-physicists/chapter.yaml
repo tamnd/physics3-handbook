@@ -1,0 +1,8 @@
+title: Go for physicists
+budget: 30  # the first budget of docs/plan/volumes/F5.md, section 2.3; set to the draft pages at the last PR of the chapter
+concepts: [time-step, unit-test, convergence-test]
+figures: [f5-01-opening, f5-01-fall, f5-01-loop, f5-01-euler-steps, f5-01-units, f5-01-module, f5-01-csv,
+  f5-01-table-test, f5-01-convergence, f5-01-ratio]
+sims: [gop-euler-fall]
+data: []
+sources: [mcomib1999, donovan2015, newman2013, press2007]

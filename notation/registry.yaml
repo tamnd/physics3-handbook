@@ -86,6 +86,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the error of the landing, $t_\mathrm{L} - T$'
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the eccentricity of an orbit
@@ -644,6 +647,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the exact time of the fall'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the temperature'
@@ -1568,6 +1574,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the coefficient of the leading error, $e \approx C\,\Delta t^p$'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the coefficient of the quadratic term'
@@ -2363,6 +2372,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the order of a method'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the coverage probability of an interval'
@@ -6613,6 +6625,10 @@ symbols:
     macro: 'v_n'
     meaning: 'the speed on the orbit $n$'
     volume: Q1
+    local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the velocity after $n$ steps'
   - latex: 'E_i'
     macro: 'E_i'
     meaning: 'the energy of the first state of a jump'
@@ -9106,6 +9122,19 @@ symbols:
     macro: '\Delta s'
     meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
+  # F5 Computational Physics, chapter 1
+  - latex: 't_n'
+    macro: 't_n'
+    meaning: 'the time after $n$ steps'
+    volume: F5
+  - latex: 'y_n'
+    macro: 'y_n'
+    meaning: 'the height after $n$ steps'
+    volume: F5
+  - latex: 't_\mathrm{L}'
+    macro: 't_\mathrm{L}'
+    meaning: 'the time at which the steps meet the ground'
+    volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'
     macro: 'U_g'
