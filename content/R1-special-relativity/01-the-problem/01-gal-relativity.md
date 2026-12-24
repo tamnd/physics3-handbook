@@ -31,7 +31,7 @@ The phone measures acceleration, not velocity. A change of velocity shows up as 
 
 *Solution.* The take-off run gives a speed of about $2.5 \times 30 = \qty{75}{m/s}$, the speed at which the plane leaves the ground. The climb adds more, at accelerations too small to read well. Each second the offset adds \qty{0.02}{m/s} of false speed, and in an hour of cruise, $0.02 \times 3600 = \qty{72}{m/s}$. So the sum of the readings drifts by a speed that is a third of the true speed in an hour. And the sum only works because the phone was on the ground at the start. Shut in the cabin during cruise, with no record of the start, it has nothing to add up.
 
-*Check.* Navigation systems on planes do add up their accelerations, with sensors whose offsets are a thousand times smaller. Even they are reset from outside, by radio beacons or satellites. The cabin alone cannot tell its speed.
+*Check.* Navigation systems on planes do add up their accelerations, with sensors whose offsets are a thousand times smaller. Even they are reset from outside, by radio beacons or satellites. Nothing inside the cabin can tell its speed.
 :::
 
 ## Inertial frames
