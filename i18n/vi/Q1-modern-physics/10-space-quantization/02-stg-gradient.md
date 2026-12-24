@@ -1,7 +1,7 @@
 ---
 title: Lực trong từ trường không đều
 source: content/Q1-modern-physics/10-space-quantization/02-stg-gradient.md
-source_hash: "a20d3ece"
+source_hash: "d0161a45"
 translator: agent
 reviewed_by: ""
 ---

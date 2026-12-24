@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.68pt" height="161.65pt" viewBox="0 0 381.68 161.65">
 <!-- figure q1-10-pole-pieces from figs/Q1/q1-10-pole-pieces.py, function pole_pieces; fig:stg-pole-pieces -->
-<metadata id="m3-figure">{"name": "q1-10-pole-pieces", "source": "figs/Q1/q1-10-pole-pieces.py", "function": "pole_pieces", "labels": ["fig:stg-pole-pieces"], "sha256": "03f977e93496e8f8abd55b24d474acc6c4e70b2a94f00044e1a2c1c90a3eece4", "alt": "Two panels. Panel a: a cross section of two iron pole pieces, the upper one ending downwards in a sharp wedge labelled knife edge, the lower one with a rectangular groove facing it. Field lines run from the wedge to the lower pole, crowded near the wedge and spread out near the groove. A small dot below the edge marks the beam, and a bar marks 1 mm. Panel b: the field gradient in T per mm against the distance from the edge in mm, four points with error bars that fall from 2.35 at 0.15 mm to 1.12 at 0.40 mm."}</metadata>
+<metadata id="m3-figure">{"name": "q1-10-pole-pieces", "source": "figs/Q1/q1-10-pole-pieces.py", "function": "pole_pieces", "labels": ["fig:stg-pole-pieces"], "sha256": "947edc87047b9e604d0458049a8626223d5d6557a1d51184b873a0695c8586c8", "alt": "Two panels. Panel a: a cross section of two iron pole pieces, the upper one ending downwards in a sharp wedge labelled knife edge, the lower one with a rectangular groove facing it. Field lines run from the wedge to the lower pole, crowded near the wedge and spread out near the groove. A small dot below the edge marks the beam, and a bar marks 1 mm. Panel b: the field gradient in T per mm against the distance from the edge in mm, four points that fall from 2.35 at 0.15 mm to 1.12 at 0.40 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -167,20 +167,20 @@
 <use xlink:href="#glyph-0-1" x="114.926" y="17.416"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="102.391" y="130.69"/>
-<use xlink:href="#glyph-0-10" x="106.865" y="130.69"/>
+<use xlink:href="#glyph-0-9" x="102.024" y="130.69"/>
+<use xlink:href="#glyph-0-10" x="106.497" y="130.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="110.131" y="130.69"/>
+<use xlink:href="#glyph-0-11" x="109.763" y="130.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="114.694" y="130.69"/>
+<use xlink:href="#glyph-0-11" x="114.326" y="130.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="119.149" y="130.69"/>
+<use xlink:href="#glyph-0-12" x="118.781" y="130.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="123.524" y="130.69"/>
+<use xlink:href="#glyph-0-1" x="123.157" y="130.69"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="157.184" y="114.743"/>

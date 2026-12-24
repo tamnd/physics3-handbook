@@ -6,8 +6,8 @@ obeys Laplace's equation in two dimensions. It is solved by red-black over-relax
 flux through the edges of the window. The field lines follow B = -grad psi from points on the faces of the wedge. The
 beam (a dot) runs 0.22 mm below the edge, the distance of the simulation of 2024. (b) The field gradient measured in
 1922 at four distances below the edge (data/Q1/gerlach-stern1922, read from Fig. 4 of Mostafaeipour and co-workers,
-with the reading errors 0.003 mm and 0.02 T/mm as error bars). The program checks that the model field along the
-centre line falls away from the edge.
+with assumed reading errors of 0.003 mm and 0.02 T/mm as error bars, smaller than the dots). The program checks that
+the model field along the centre line falls away from the edge.
 """
 
 import math
@@ -22,7 +22,7 @@ ALT = ("Two panels. Panel a: a cross section of two iron pole pieces, the upper 
        "labelled knife edge, the lower one with a rectangular groove facing it. Field lines run from the wedge to the "
        "lower pole, crowded near the wedge and spread out near the groove. A small dot below the edge marks the beam, "
        "and a bar marks 1 mm. Panel b: the field gradient in T per mm against the distance from the edge in mm, four "
-       "points with error bars that fall from 2.35 at 0.15 mm to 1.12 at 0.40 mm.")
+       "points that fall from 2.35 at 0.15 mm to 1.12 at 0.40 mm.")
 
 H = 0.04
 XS = np.arange(-2.6, 2.6 + H / 2, H)
@@ -102,7 +102,7 @@ def pole_pieces(a, b):
     a.point((0, -0.22), color="ink", r=2.2)
     a.text((0.05, -0.22), "beam", pos="right", size="footnotesize", gap=4, halo=True)
     a.text((0, 1.15), "knife edge", pos="center", size="footnotesize")
-    a.text((0.33, -1.9), "groove", pos="center", size="footnotesize")
+    a.text((0.39, -1.9), "groove", pos="center", size="footnotesize")
     a.segment((1.3, -1.6), (2.3, -1.6), color="ink", width=style.VECTOR)
     a.label((1.8, -1.6), r"1\ \mathrm{mm}", pos="above", size="footnotesize", gap=2)
     a.caption = "field lines (model)"

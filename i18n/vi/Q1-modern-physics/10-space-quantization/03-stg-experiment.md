@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm Stern-Gerlach
 source: content/Q1-modern-physics/10-space-quantization/03-stg-experiment.md
-source_hash: "22e3fa1c"
+source_hash: "ffa26183"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Bộ dữ liệu `gerlach-stern1922` chứa các số liệu của bài báo đ�
 Hai vết tháng Hai năm 1922, vẽ đúng tỉ lệ theo các số liệu của bài báo [@gerlach1922]. (a) Không có từ trường, khe cho một đường mảnh. (b) Có từ trường, đường ấy tách thành hai dải, gặp nhau ở hai đầu vết.
 :::
 
-Vậy $\mu_z$ có hai giá trị và không có gì ở giữa. Hai đầu vết giải thích hình đôi môi. Khe nằm ngang và lưỡi dao nằm phía trên điểm giữa của khe. Vì thế các nguyên tử ở hai đầu khe bay xa lưỡi dao hơn. Ở đó gradient yếu hơn và hai dải gặp nhau. Nguyên tử bị kéo lên phía lưỡi dao đi vào vùng gradient mạnh hơn, điều này giải thích vì sao dải trên cong ra xa hơn.
+Vậy $\mu_z$ có hai giá trị và không có gì ở giữa. Vết còn có hình một đôi môi, và hình học của nam châm giải thích điều đó. Khe nằm ngang và lưỡi dao nằm phía trên điểm giữa của khe. Vì thế các nguyên tử ở hai đầu khe bay xa lưỡi dao hơn. Ở đó gradient yếu hơn và hai dải gặp nhau. Nguyên tử bị kéo lên phía lưỡi dao đi vào vùng gradient mạnh hơn, điều này giải thích vì sao dải trên cong ra xa hơn.
 
 ## Độ lớn của độ tách
 
@@ -56,7 +56,7 @@ $$
 $$ {#eq:stg-splitting}
 Quy tắc này đúng khi nguyên tử ở trong vùng có gradient gần như không đổi, và khi tấm kính nằm ở cuối nam châm. Gradient thay đổi theo phương ngang chùm, nên quy tắc chỉ cho một ước lượng.
 
-Nên dùng động năng nào? Trong lò, động năng trung bình là $\tfrac32k_\mathrm{B}T$. Nhưng nguyên tử nhanh tới lỗ thường hơn nguyên tử chậm, tỉ lệ với tốc độ của chúng. Vì vậy chùm chứa nhiều nguyên tử nhanh hơn lò. Nếu nguyên tử thoát qua một lỗ nhỏ mà không va chạm trên đường ra, động năng trung bình trong chùm là $2k_\mathrm{B}T$. @fig:stg-speed (a) cho thấy độ tách phụ thuộc mạnh đến đâu vào tốc độ.
+Động năng cần được chọn cẩn thận. Trong lò, động năng trung bình là $\tfrac32k_\mathrm{B}T$. Nhưng nguyên tử nhanh tới lỗ thường hơn nguyên tử chậm, tỉ lệ với tốc độ của chúng. Vì vậy chùm chứa nhiều nguyên tử nhanh hơn lò. Nếu nguyên tử thoát qua một lỗ nhỏ mà không va chạm trên đường ra, động năng trung bình trong chùm là $2k_\mathrm{B}T$. @fig:stg-speed (a) cho thấy độ tách phụ thuộc mạnh đến đâu vào tốc độ.
 
 ::: example ex:stg-splitting-1922 (Độ tách dự kiến năm 1922)
 Lấy $\mu = \mu_\mathrm{B}$, gradient $G = \qty{1.81}{T/mm}$ đo ở cách lưỡi dao $\qty{0.201}{mm}$, $D = \qty{3.5}{cm}$ và $K = 2k_\mathrm{B}T$ ở $\qty{1323}{K}$. Tìm $\Delta$.
@@ -72,7 +72,7 @@ Kết quả này gần với $b = \qty{0.20}{mm}$ trên tấm kính. Với một
 Độ tách ứng với mômen từ một magneton Bohr, @eq:stg-splitting. (a) Ở gradient $\qty{1.81}{T/mm}$, nguyên tử chậm tách nhiều hơn, theo $1/v^2$. Chấm đánh dấu động năng trung bình $2k_\mathrm{B}T$ của chùm. (b) Độ tách với $K = 2k_\mathrm{B}T$ ở bốn gradient năm 1922 [@gerlach1922b], theo khoảng cách tới lưỡi dao. Đường nét đứt là giá trị $b$ đo được.
 :::
 
-Các dải trên tấm kính không phải là những đường mảnh. Mỗi dải chứa nguyên tử đủ mọi tốc độ, và bị nhoè bởi bề rộng ảnh của khe. Dải dày nhất ở đâu? Trong chùm, số nguyên tử có động năng $K$ tăng theo $K e^{-K/(k_\mathrm{B}T)}$. Vì mỗi độ lệch tỉ lệ với $1/K$, phần dày nhất của mỗi dải chứa các nguyên tử có $K = 3k_\mathrm{B}T$, như bạn sẽ chứng minh ở @exr:stg-peak. Đường giữa của nó nằm ở hai phần ba độ lệch ứng với $2k_\mathrm{B}T$. Sự nhoè của ảnh khe đẩy hai đỉnh ra xa nhau thêm một chút. @fig:stg-bands gộp các điều này lại cho $\mu = \mu_\mathrm{B}$ ở cách lưỡi dao $\qty{0.201}{mm}$. Hai đỉnh cách nhau $\qty{0.209}{mm}$, lệch khỏi $b$ không quá 5 phần trăm. Một chùm cổ điển có cùng mômen từ sẽ cho một dải duy nhất, cao nhất ở giữa.
+Các dải trên tấm kính không phải là những đường mảnh. Mỗi dải chứa nguyên tử đủ mọi tốc độ, và bị nhoè bởi bề rộng ảnh của khe. Trong chùm, số nguyên tử có động năng $K$ tăng theo $K e^{-K/(k_\mathrm{B}T)}$. Vì mỗi độ lệch tỉ lệ với $1/K$, phần dày nhất của mỗi dải chứa các nguyên tử có $K = 3k_\mathrm{B}T$, như bạn sẽ chứng minh ở @exr:stg-peak. Phần dày nhất ấy nằm ở hai phần ba độ lệch ứng với $2k_\mathrm{B}T$. Sự nhoè của ảnh khe đẩy hai đỉnh ra xa nhau thêm một chút. @fig:stg-bands gộp các điều này lại cho $\mu = \mu_\mathrm{B}$ ở cách lưỡi dao $\qty{0.201}{mm}$. Hai đỉnh cách nhau $\qty{0.209}{mm}$, lệch khỏi $b$ không quá 5 phần trăm. Một chùm cổ điển có cùng mômen từ sẽ cho một dải duy nhất, cao nhất ở giữa.
 
 ::: figure fig:stg-bands {fig=q1-10-bands width=0.9}
 Vết cắt ngang qua giữa tấm kính trong một mô hình, với $\mu = \mu_\mathrm{B}$ và gradient $\qty{1.81}{T/mm}$ ở cách lưỡi dao $\qty{0.201}{mm}$. Các tốc độ trong chùm làm mỗi dải trải ra, và ảnh khe rộng $\qty{0.08}{mm}$ làm nó nhoè. Đường liền, ứng với hai giá trị của $\mu_z$, có hai đỉnh cách nhau $\qty{0.209}{mm}$. Đường nét đứt là dải cổ điển. Các vạch cho giá trị $b$ đo được.
