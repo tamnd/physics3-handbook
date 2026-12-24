@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/T1-thermal-physics/99-back/01-t1-answers.md
-source_hash: "a2b85e7f"
+source_hash: "065cc853"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,8 @@ reviewed_by: ""
 2. Năng lượng được bảo toàn khi rơi, nên $v = \sqrt{2gh} = \qty{4.4}{m/s}$, và động năng là $mgh = \qty{4.9}{J}$. Một khoảnh khắc sau, cát nằm yên. Năng lượng giờ nằm trong chuyển động hỗn loạn của các phân tử cát và sàn, vốn ấm lên một chút. Chương 3 đo điều này bằng bi thép. (@sec:conservation-of-energy.)
 3. $\tfrac12 m v^2 = \qty{5.8e-21}{J}$. (@sec:kinetic-energy.)
 4. Vận tốc đổi chiều, nên động lượng thay đổi $2mv = \qty{2.4}{kg.m/s}$ chứ không phải bằng không. Ba mươi quả bóng mỗi giây tác dụng lên tường $30 \times 2{,}4 = \qty{72}{N}$. Chương 2 tìm áp suất của một chất khí theo cách này. (@sec:impulse-and-momentum.)
-5. $2000 \times 180 = \qty{3.6e5}{J}$. Một kilôoát giờ là \qty{3.6e6}{J}, nên đây là \qty{0.10}{kWh}. (@sec:power.)
-6. Một lít là $\qty{e-3}{m^3}$, nên \qty{0.50}{L} là \qty{5.0e-4}{m^3}. Một mét khối chứa một triệu xentimét khối, nên \qty{1.0}{g/cm^3} là \qty{1000}{kg/m^3}. (Vật lí phổ thông.)
+5. $2000 \times 180 = \qty{3.6e5}{J}$. Một kilôoát giờ là \qty{3.6e6}{J}, nên đây là \qty{0.10}{kW.h}. (@sec:power.)
+6. Một lít là \qty{0.001}{m^3}, nên \qty{0.50}{L} là \qty{5.0e-4}{m^3}. Một mét khối chứa một triệu xentimét khối, nên \qty{1.0}{g/cm^3} là \qty{1000}{kg/m^3}. (Vật lí phổ thông.)
 7. $\qty{20}{cm^2} = \qty{2.0e-3}{m^2}$, nên áp suất là $80/(2{,}0 \times 10^{-3}) = \qty{4.0e4}{Pa}$. (Vật lí phổ thông.)
 8. Độ dốc là $38{,}5/100 = \qty{0.385}{ohm/K}$. Ở \qty{37}{°C} đường thẳng cho \qty{114.2}{ohm}, và nó xuống tới không ở $-100/0{,}385 = \qty{-260}{°C}$. Một đường thẳng qua hai số đo có thể sai ở xa hai điểm ấy, và Chương 1 hỏi bạn tin được nó đến đâu. (Đại số phổ thông.)
 9. Đạo hàm của $e^{-t/\tau}$ là $-e^{-t/\tau}/\tau$, nên phương trình đúng. Từ $e^{-t/\tau} = 0{,}10$ ta có $t = \tau\ln 10 = 15 \times 2{,}303 = \qty{34.5}{min}$. (math3:N1, Chương 16 và 17.)
