@@ -1,12 +1,12 @@
 ---
 title: Bình phương tối thiểu
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/02-lsq-least-squares.md
-source_hash: "50884317"
+source_hash: "d07cbdc9"
 translator: agent
 reviewed_by: ""
 ---
 
-Có nhiều đường thẳng đi gần các điểm của đồ thị, mỗi đường một hệ số góc. Ta cần một quy tắc chọn ra một đường duy nhất, ai dùng cũng ra như nhau, và dùng đến mọi điểm. Quy tắc nào, và vì sao lại là nó?
+Có nhiều đường thẳng đi gần các điểm của đồ thị, mỗi đường một hệ số góc. Ta cần một quy tắc chọn ra một đường duy nhất, ai dùng cũng ra như nhau, và dùng đến mọi điểm. Quy tắc ấy có thật, và có lí do chính đáng để chọn nó.
 
 ## Tổng bình phương các phần dư
 

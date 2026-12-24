@@ -1,0 +1,32 @@
+code: F5
+title: Vật lí tính toán
+description: >-
+  Một chương trình mô hình hoá một hệ vật lí là một dụng cụ đo, và như mọi dụng cụ, nó phải được kiểm thử trước khi ta tin các con số của nó. Cuốn sách này dạy bạn viết những chương trình như vậy bằng Go, từ một quả bóng rơi đến một chất lỏng gồm một nghìn nguyên tử. Bạn học cách máy tính lưu các số và chỗ nó làm tròn chúng, cách tìm nghiệm và cực tiểu, cách lấy đạo hàm, nội suy và tích phân các hàm và dữ liệu, cách theo một sao chổi trong mười năm bằng các phương pháp Runge-Kutta và một hành tinh trong một triệu năm bằng một phương pháp tích phân giữ được năng lượng. Tiếp theo là ma trận, các mức năng lượng của một giếng lượng tử, biến đổi Fourier nhanh, và các phương trình truyền nhiệt, Poisson và sóng trên một lưới, mỗi phương trình với giới hạn ổn định của nó. Phần cuối dùng các số ngẫu nhiên: tích phân Monte Carlo, thuật toán Metropolis và động lực học phân tử. Mỗi phương pháp đi kèm một phép kiểm thử với một đáp số đã biết và một phép kiểm thử hội tụ đo bậc của nó. Cuối sách, chương trình Monte Carlo của chính bạn tìm nhiệt độ tới hạn của mô hình Ising hai chiều bằng phép co giãn kích thước hữu hạn, và bạn so sánh nó với giá trị chính xác của Onsager.
+slug: computational-physics
+level: undergraduate
+year: 2
+budget: 432  # the first budget of docs/plan/volumes/F5.md, section 2.3: 394 pages of chapters and 38 of apparatus
+prerequisites: [F3, M1]
+math3: [C1]
+units: SI
+status: draft
+# lean_lib: F5 waits until physics3-lean exports its ties of Physics3.F5 to lean/book.json.
+chapters:
+  - 01-go-for-physicists
+  - 02-numbers-in-a-computer
+  - 03-roots-and-minima
+  - 04-derivatives-and-interpolation
+  - 05-integration
+  - 06-ordinary-differential-equations
+  - 07-hamiltonian-integrators
+  - 08-linear-algebra
+  - 09-boundary-value-problems
+  - 10-fast-fourier-transform
+  - 11-partial-differential-equations
+  - 12-random-numbers
+  - 13-metropolis
+  - 14-molecular-dynamics
+source: content/F5-computational-physics/volume.yaml
+source_hash: "bb0d3cc6"
+translator: agent
+reviewed_by: ""

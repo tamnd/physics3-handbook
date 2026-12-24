@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-13-chance.py in Vietnamese.
+'hot Jupiter, 1 in 11': 'Sao Mộc nóng, 1 trên 11'
+'Mercury, 1 in 83': 'Sao Thủy, 1 trên 83'
+'Earth, 1 in 215': 'Trái Đất, 1 trên 215'
+'Jupiter, 1 in 1100': 'Sao Mộc, 1 trên 1100'
+'A graph of the chance that a planet transits its star, against the radius of its orbit, for a star like the Sun, both on logarithmic axes: the radius from 0.01 to 10 astronomical units, the chance from 10 to the minus 4 to 1. A straight line falls with slope minus 1. Dots mark a hot Jupiter at 0.05 astronomical units with a chance of 1 in 11, Mercury with 1 in 83, the Earth with 1 in 215 and Jupiter with 1 in 1100.': 'Đồ thị xác suất để một hành tinh đi qua trước sao của nó, theo bán kính quỹ đạo, với một sao giống Mặt Trời, cả hai trục đều logarit: bán kính từ 0,01 đến 10 đơn vị thiên văn, xác suất từ 10 mũ âm 4 đến 1. Một đường thẳng đi xuống với hệ số góc âm 1. Các chấm đánh dấu một Sao Mộc nóng ở 0,05 đơn vị thiên văn với xác suất 1 trên 11, Sao Thủy với 1 trên 83, Trái Đất với 1 trên 215 và Sao Mộc với 1 trên 1100.'

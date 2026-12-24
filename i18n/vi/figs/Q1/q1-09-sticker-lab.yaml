@@ -1,0 +1,9 @@
+# The labels of figs/Q1/q1-09-sticker-lab.py in Vietnamese.
+'sticker': 'miếng dán'
+'LED': 'LED'
+'phone': 'điện thoại'
+'(a)~dark box': '(a)~hộp tối'
+'pixel value': 'giá trị điểm ảnh'
+'simulated': 'mô phỏng'
+'(b)~glow 5 s later': '(b)~ánh sáng sau 5 s'
+'Two panels. Panel a: a sketch of a box drawn in outline. A green sticker lies on its floor. An LED on a short stand shines down on it from 3 cm above, and a phone at a hole in the lid looks down at the sticker. Panel b, marked simulated: the pixel value from 0 to 140 against the photon energy from 1.8 to 3.2 eV. Three small dots for each LED: near the dashed dark level of about 5 at 1.97 eV and 2.36 eV, near 63 at 2.76 eV and near 124 at 3.06 eV.': 'Hai hình. Hình a: phác hoạ một chiếc hộp vẽ bằng nét viền. Một miếng dán màu lục nằm trên đáy hộp. Một LED trên một giá ngắn chiếu xuống miếng dán từ độ cao 3 cm, và một điện thoại đặt ở một lỗ trên nắp nhìn xuống miếng dán. Hình b, có ghi mô phỏng: giá trị điểm ảnh từ 0 tới 140 theo năng lượng photon từ 1,8 tới 3,2 eV. Mỗi LED có ba chấm nhỏ: sát mức tối nét đứt, khoảng 5, ở 1,97 eV và ở 2,36 eV, gần 63 ở 2,76 eV và gần 124 ở 3,06 eV.'

@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-01-opening.py in Vietnamese.
+'$\text{date in September 1999}$': '$\text{ngày, tháng 9 năm 1999}$'
+'$\text{height}\;(\mathrm{km})$': '$\text{độ cao}\;(\mathrm{km})$'
+'lowest survivable height': 'độ cao thấp nhất còn an toàn'
+'estimates of the last week': 'ước tính của tuần cuối'
+'planned, 226 km': 'dự kiến, 226 km'
+'one hour before arrival': 'một giờ trước khi tới'
+'found after the loss': 'tìm ra sau khi mất tàu'
+'A graph of height in kilometres, from 0 to 250, against the date in September 1999, from the 6th to the 25th. A dot at the 8th stands at 226 km, labelled planned. A shaded band from the 16th to the 22nd covers 150 to 170 km, labelled estimates of the last week. A dot on the 23rd stands at 110 km, labelled one hour before arrival. A dashed horizontal line at 80 km is labelled lowest survivable height. A hollow dot on the 23rd at 57 km is labelled found after the loss.': 'Một đồ thị độ cao tính bằng kilômét, từ 0 đến 250, theo ngày trong tháng 9 năm 1999, từ ngày 6 đến ngày 25. Một chấm tại ngày 8 ở 226 km, ghi dự kiến. Một dải tô bóng từ ngày 16 đến ngày 22 phủ từ 150 đến 170 km, ghi ước tính của tuần cuối. Một chấm tại ngày 23 ở 110 km, ghi một giờ trước khi tới. Một đường nằm ngang nét đứt ở 80 km ghi độ cao thấp nhất còn an toàn. Một chấm rỗng tại ngày 23 ở 57 km ghi tìm ra sau khi mất tàu.'

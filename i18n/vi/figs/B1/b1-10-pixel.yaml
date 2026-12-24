@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-10-pixel.py in Vietnamese.
+'(a)~white': '(a)~trắng'
+'(b)~yellow': '(b)~vàng'
+'red': 'đỏ'
+'green': 'lục'
+'blue': 'lam'
+? 'Two panels, each with six square pixels in two rows of three. Each pixel holds three upright stripes side by side. In panel a all the stripes are filled. Under the first pixel of panel a, the stripes are labelled red, green and blue from left to right. In panel b the left and middle stripes of each pixel are filled and the right stripe is only an outline. Under panel b a double arrow across one pixel is labelled 55 µm.'
+: 'Hai khung, mỗi khung có sáu điểm ảnh vuông xếp thành hai hàng ba. Mỗi điểm ảnh chứa ba sọc đứng cạnh nhau. Trong khung a, mọi sọc đều được tô. Dưới điểm ảnh đầu tiên của khung a, các sọc có nhãn đỏ, lục và lam từ trái sang phải. Trong khung b, sọc trái và sọc giữa của mỗi điểm ảnh được tô, còn sọc phải chỉ có đường viền. Dưới khung b, một mũi tên hai đầu ngang qua một điểm ảnh có nhãn 55 µm.'

@@ -17,7 +17,7 @@ reviewed_by: ""
 5. $2000 \times 180 = \qty{3.6e5}{J}$. Một kilôoát giờ là \qty{3.6e6}{J}, nên đây là \qty{0.10}{kW.h}. (@sec:power.)
 6. Một lít là \qty{0.001}{m^3}, nên \qty{0.50}{L} là \qty{5.0e-4}{m^3}. Một mét khối chứa một triệu xentimét khối, nên \qty{1.0}{g/cm^3} là \qty{1000}{kg/m^3}. (Vật lí phổ thông.)
 7. $\qty{20}{cm^2} = \qty{2.0e-3}{m^2}$, nên áp suất là $80/(2{,}0 \times 10^{-3}) = \qty{4.0e4}{Pa}$. (Vật lí phổ thông.)
-8. Độ dốc là $38{,}5/100 = \qty{0.385}{ohm/K}$. Ở \qty{37}{°C} đường thẳng cho \qty{114.2}{ohm}, và nó xuống tới không ở $-100/0{,}385 = \qty{-260}{°C}$. Một đường thẳng qua hai số đo có thể sai ở xa hai điểm ấy, và Chương 1 hỏi bạn tin được nó đến đâu. (Đại số phổ thông.)
+8. Độ dốc là $38{,}5/100 = \qty{0.385}{ohm/K}$. Ở \qty{37}{°C} đường thẳng cho \qty{114.2}{ohm}, và nó xuống tới không ở $-100/0{,}385 = \qty{-260}{°C}$. Một đường thẳng qua hai số đọc có thể sai ở xa hai điểm ấy, và Chương 1 hỏi bạn tin được nó đến đâu. (Đại số phổ thông.)
 9. Đạo hàm của $e^{-t/\tau}$ là $-e^{-t/\tau}/\tau$, nên phương trình đúng. Từ $e^{-t/\tau} = 0{,}10$ ta có $t = \tau\ln 10 = 15 \times 2{,}303 = \qty{34.5}{min}$. (math3:N1, Chương 16 và 17.)
 10. Áp suất trung bình là \qty{150}{kPa} và thể tích tăng \qty{2.0}{L}, nên diện tích là $\qty{300}{kPa.L}$. Một kilôpascal nhân một lít là $10^3 \times 10^{-3} = \qty{1}{J}$, nên diện tích là \qty{300}{J}. Đó là một công, như Chương 3 cho thấy. (math3:N1, Chương 10.)
 11. Tích phân là $\ln(V_2/V_1) = \ln 3 = 1{,}10$. Chỉ tỉ số của hai thể tích là quan trọng, nên đổi đơn vị không làm kết quả thay đổi. (math3:N1, Chương 11 và 16.)
