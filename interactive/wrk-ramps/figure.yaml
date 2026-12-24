@@ -1,0 +1,88 @@
+# S15, chapter 2, fig:wrk-ramps (03-wrk-net-work.md). The bag of ex:wrk-ramps, m = 12 kg, so F_g = 117.72 N with
+# g = 9.81 m/s^2, is pushed at a steady speed up a smooth ramp at the angle alpha, from 10 to 90 degrees, to a table
+# of height h, from 0.20 to 1.20 m. The push along the ramp balances the part of the weight down the ramp,
+# F = m g sin alpha (eq:fan-slope-parts), over the length L = h / sin alpha, so its work F L is m g h at every angle.
+# Gravity does W_g = -m g h (eq:wrk-gravity), and the net work is zero. At 90 degrees the ramp is a straight lift.
+# The start values are the ramp at 30 degrees of ex:wrk-ramps, 0.80 m high: 58.86 N over 1.600 m, 94.18 J.
+inputs:
+  - key: al
+    label:
+      en: "Angle of the ramp, <var>α</var> (°)"
+      vi: "Góc nghiêng của mặt phẳng nghiêng, <var>α</var> (°)"
+    min: 10
+    max: 90
+    step: 1
+    start: 30
+  - key: h
+    label:
+      en: "Height of the table, <var>h</var> (m)"
+      vi: "Độ cao của mặt bàn, <var>h</var> (m)"
+    min: 0.20
+    max: 1.20
+    step: 0.05
+    start: 0.80
+readout:
+  - key: F
+    label:
+      en: "Push along the ramp, <var>F</var> = <var>m</var><var>g</var> sin <var>α</var>"
+      vi: "Lực đẩy dọc theo mặt phẳng nghiêng, <var>F</var> = <var>m</var><var>g</var> sin <var>α</var>"
+    unit: "N"
+    digits: 2
+  - key: L
+    label:
+      en: "Length of the ramp, <var>L</var> = <var>h</var> / sin <var>α</var>"
+      vi: "Chiều dài của mặt phẳng nghiêng, <var>L</var> = <var>h</var> / sin <var>α</var>"
+    unit: "m"
+    digits: 3
+  - key: Wp
+    label:
+      en: "Work of the push, <var>W</var> = <var>F</var><var>L</var>"
+      vi: "Công của lực đẩy, <var>W</var> = <var>F</var><var>L</var>"
+    unit: "J"
+    digits: 2
+  - key: Wg
+    label:
+      en: "Work of gravity, <var>W</var><sub>g</sub> = −<var>m</var><var>g</var><var>h</var>"
+      vi: "Công của trọng lực, <var>W</var><sub>g</sub> = −<var>m</var><var>g</var><var>h</var>"
+    unit: "J"
+    digits: 2
+# The say is lift at 90 degrees; else example at 0.80 m and 15, 30 or 60 degrees; else ramp.
+say:
+  example:
+    en: "This is the ramp at {al}° of the example. The push of {F} N acts over {L} m and does {Wp} J, as a straight lift does. Gravity does {Wg} J, so the net work is zero."
+    vi: "Đây là mặt phẳng nghiêng {al}° của ví dụ. Lực đẩy {F} N tác dụng trên quãng đường {L} m và thực hiện công {Wp} J, bằng công nâng thẳng lên. Trọng lực thực hiện công {Wg} J, nên tổng công bằng không."
+  ramp:
+    en: "At {al}° the push, {F} N, is less than the weight, {Fg} N, but it acts over {L} m. Its work is {Wp} J, as for a straight lift by {h} m. Gravity does {Wg} J, so the net work is zero."
+    vi: "Ở góc {al}°, lực đẩy {F} N nhỏ hơn trọng lượng {Fg} N, nhưng tác dụng trên quãng đường dài hơn, {L} m. Công của lực đẩy là {Wp} J, bằng công nâng thẳng túi lên {h} m. Trọng lực thực hiện công {Wg} J, nên tổng công bằng không."
+  lift:
+    en: "At {al}° the ramp is a straight lift. The push equals the weight, {F} N, and acts over the height, {L} m, so its work is {Wp} J. Gravity does {Wg} J, so the net work is zero."
+    vi: "Ở góc {al}°, mặt phẳng nghiêng dựng đứng, nên đẩy túi lên chính là nâng thẳng túi lên. Lực đẩy bằng trọng lượng, {F} N, và tác dụng trên độ cao {L} m, nên công của lực đẩy là {Wp} J. Trọng lực thực hiện công {Wg} J, nên tổng công bằng không."
+
+checks:
+  # the start values: ex:wrk-ramps at 30 degrees, 58.86 N over 1.600 m, the push does m g h = 94.18 J
+  - in: {}
+    out: {F: 58.85999999999999, L: 1.6000000000000003, Wp: 94.176, Wg: -94.176, say: example}
+  # the other ramps of ex:wrk-ramps: the push is smaller and the ramp longer, the work the same
+  - in: {al: 15}
+    out: {F: 30.468177989468742, L: 3.090962644125019, Wp: 94.176, Wg: -94.176, say: example}
+  - in: {al: 60}
+    out: {F: 101.9485105335041, L: 0.9237604307034013, Wp: 94.176, Wg: -94.176, say: example}
+  # a straight lift: the push equals the weight, 117.72 N, over 0.800 m
+  - in: {al: 90}
+    out: {F: 117.72, L: 0.8, Wp: 94.176, Wg: -94.176, say: lift}
+  # the low ends of both sliders
+  - in: {al: 10, h: 0.2}
+    out: {F: 20.441863474951038, L: 1.151754096628727, Wp: 23.544000000000004, Wg: -23.544, say: ramp}
+  # the lowest angle and the highest table
+  - in: {al: 10, h: 1.2}
+    out: {F: 20.441863474951038, L: 6.9105245797723605, Wp: 141.26399999999998, Wg: -141.26399999999998, say: ramp}
+  # a lift at both ends of the height
+  - in: {al: 90, h: 0.2}
+    out: {F: 117.72, L: 0.2, Wp: 23.544, Wg: -23.544, say: lift}
+  - in: {al: 90, h: 1.2}
+    out: {F: 117.72, L: 1.2, Wp: 141.26399999999998, Wg: -141.26399999999998, say: lift}
+  # just below the lift it is still a ramp
+  - in: {al: 89, h: 1.2}
+    out: {F: 117.70207067381038, L: 1.2001827936526892, Wp: 141.264, Wg: -141.26399999999998, say: ramp}
+  - in: {al: 45, h: 0.5}
+    out: {F: 83.24061028128037, L: 0.7071067811865476, Wp: 58.86, Wg: -58.86, say: ramp}
