@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/14-statistics/06-stt-misconceptions.md
-source_hash: "47aa8fdd"
+source_hash: "270d4e4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ Tự nhiên chẳng thích gì cả. Mỗi trạng thái vi mô của một hệ
 :::
 
 ::: misconception mis:stt-peak-is-mean (Tốc độ dễ gặp nhất là tốc độ trung bình)
-Điều đó đúng nếu hai bên đỉnh của đường cong giống nhau. Nhưng bên trái nó dừng ở số không, còn bên phải nó có một cái đuôi dài. Cái đuôi kéo tốc độ trung bình lên $1{,}128\,v_\mathrm{p}$, và kéo tốc độ căn quân phương lên $1{,}225\,v_\mathrm{p}$. Năng lượng đi theo tốc độ cuối cùng trong ba tốc độ ấy, nên $\tfrac12mv_\mathrm{p}^2$ chỉ bằng $k_\mathrm{B}T$ chứ không phải $\tfrac32k_\mathrm{B}T$.
+Điều đó đúng nếu hai bên đỉnh của đường cong giống nhau. Nhưng bên trái nó dừng ở số không, còn bên phải nó có một cái đuôi dài. Cái đuôi kéo tốc độ trung bình lên $1{,}128\,v_\mathrm{p}$, và kéo tốc độ căn quân phương lên $1{,}225\,v_\mathrm{p}$ (@sec:stt-maxwell-boltzmann). Năng lượng đi theo tốc độ cuối cùng trong ba tốc độ ấy, nên $\tfrac12mv_\mathrm{p}^2$ chỉ bằng $k_\mathrm{B}T$ chứ không phải $\tfrac32k_\mathrm{B}T$.
 :::
 
 ::: misconception mis:stt-molecule-temperature (Phân tử nhanh là phân tử nóng)
-Một phân tử riêng lẻ có tốc độ và năng lượng, nhưng nó không có nhiệt độ. Nhiệt độ là độ dốc của một entropy, và nó thuộc về một vật có rất nhiều phần. @fig:stt-one-molecule theo dõi một phân tử qua 60 va chạm. Tốc độ của nó nhảy từ chậm sang nhanh rồi trở lại, trong khi nhiệt độ của chất khí vẫn ở nguyên chỗ cũ. Qua một thời gian dài, phân tử ấy đi hết cả đường cong.
+Một phân tử riêng lẻ có tốc độ và năng lượng, nhưng nó không có nhiệt độ. Nhiệt độ là độ dốc của một entropy, và nó thuộc về một vật có rất nhiều phần (@sec:stt-boltzmann-entropy). @fig:stt-one-molecule theo dõi một phân tử qua 60 va chạm. Tốc độ của nó nhảy từ chậm sang nhanh rồi trở lại, trong khi nhiệt độ của chất khí vẫn ở nguyên chỗ cũ. Qua một thời gian dài, phân tử ấy đi hết cả đường cong.
 :::
 
 ::: figure fig:stt-one-molecule {fig=t1-14-one-molecule width=0.95}
@@ -33,5 +33,5 @@ Một phân tử trong một chất khí ở nhiệt độ không đổi, lấy 
 :::
 
 ::: misconception mis:stt-beam-is-gas (Chùm phân tử bay ra từ một lỗ là một mẫu công bằng của chất khí)
-Các phân tử nhanh tới lỗ thường xuyên hơn các phân tử chậm. Theo @der:stt-beam, chùm chứa $vf(v)$ chứ không phải $f(v)$. Trung bình mỗi phân tử của chùm mang $2k_\mathrm{B}T$, nhiều hơn một phần ba so với các phân tử trong lò (@exr:stt-stern). Otto Stern đã mắc vào cái bẫy này năm 1920, và Einstein chỉ nó ra cho ông [@toennies2011].
+Các phân tử nhanh tới lỗ thường xuyên hơn các phân tử chậm. Theo @der:stt-beam, chùm chứa $vf(v)$ chứ không phải $f(v)$ (@sec:stt-miller-kusch). Trung bình mỗi phân tử của chùm mang $2k_\mathrm{B}T$, nhiều hơn một phần ba so với các phân tử trong lò (@exr:stt-stern). Otto Stern đã mắc vào cái bẫy này năm 1920, và Einstein chỉ nó ra cho ông [@toennies2011].
 :::

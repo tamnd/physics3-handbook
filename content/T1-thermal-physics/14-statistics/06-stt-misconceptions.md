@@ -17,11 +17,11 @@ Nature prefers nothing. Each microstate of an isolated system is as likely as an
 :::
 
 ::: misconception mis:stt-peak-is-mean (The most likely speed is the mean speed)
-It would be so if the curve were the same on both sides of its peak. But it ends at zero on the left and has a long tail on the right. The tail pulls the mean up to $1.128\,v_\mathrm{p}$, and the root-mean-square speed to $1.225\,v_\mathrm{p}$. The energy goes with the last of the three, so $\tfrac12mv_\mathrm{p}^2$ is only $k_\mathrm{B}T$ and not $\tfrac32k_\mathrm{B}T$.
+It would be so if the curve were the same on both sides of its peak. But it ends at zero on the left and has a long tail on the right. The tail pulls the mean up to $1.128\,v_\mathrm{p}$, and the root-mean-square speed to $1.225\,v_\mathrm{p}$ (@sec:stt-maxwell-boltzmann). The energy goes with the last of the three, so $\tfrac12mv_\mathrm{p}^2$ is only $k_\mathrm{B}T$ and not $\tfrac32k_\mathrm{B}T$.
 :::
 
 ::: misconception mis:stt-molecule-temperature (A fast molecule is a hot molecule)
-A single molecule has a speed and an energy, but it has no temperature. The temperature is the slope of an entropy, and it belongs to a body with many parts. @fig:stt-one-molecule follows one molecule through 60 hits. Its speed jumps from slow to fast and back, while the temperature of the gas stays where it is. Over a long time the molecule goes through the whole curve.
+A single molecule has a speed and an energy, but it has no temperature. The temperature is the slope of an entropy, and it belongs to a body with many parts (@sec:stt-boltzmann-entropy). @fig:stt-one-molecule follows one molecule through 60 hits. Its speed jumps from slow to fast and back, while the temperature of the gas stays where it is. Over a long time the molecule goes through the whole curve.
 :::
 
 ::: figure fig:stt-one-molecule {fig=t1-14-one-molecule width=0.95}
@@ -29,5 +29,5 @@ One molecule in a gas at a fixed temperature, from a simulation. Its speed, in u
 :::
 
 ::: misconception mis:stt-beam-is-gas (A beam from a hole is a fair sample of the gas)
-Fast molecules reach the hole more often than slow ones. By @der:stt-beam the beam holds $vf(v)$ and not $f(v)$. Its molecules carry $2k_\mathrm{B}T$ each on average, a third more than those in the oven (@exr:stt-stern). Otto Stern fell into this trap in 1920, and Einstein pointed it out to him [@toennies2011].
+Fast molecules reach the hole more often than slow ones. By @der:stt-beam the beam holds $vf(v)$ and not $f(v)$ (@sec:stt-miller-kusch). Its molecules carry $2k_\mathrm{B}T$ each on average, a third more than those in the oven (@exr:stt-stern). Otto Stern fell into this trap in 1920, and Einstein pointed it out to him [@toennies2011].
 :::
