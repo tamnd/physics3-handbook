@@ -2,8 +2,9 @@
 
 The height x up the page from the lower end, 0 to 80 cm. The second mode S(lam2 x) (accent), zero at
 x = 80 lam1/lam2 = 15.18 cm (asserted), and the first mode S(lam1 x) (dashed), with no zero below the hook. The still
-point read from the sample video, 15.5 cm (good to 0.5 cm, less than the dot), is a dot to the left of the chain;
-the node is the tick 15.18 on the height axis, with a light line across to the chain.
+point read from the sample video, 15.5 cm (good to 0.5 cm, less than the dot), is a dot to the left of the chain,
+labelled below it, clear of the curves; the node is the tick 15.18 on the height axis, with a light line across to
+the chain.
 """
 
 import numpy as np
@@ -35,4 +36,4 @@ def lab_node(c):
     f.curve((S(Z[1] * XS / LCM), XS), color="accent", width=style.CURVE)
     f.point(0.0, NODE, r=1.8)
     f.point(-0.42, READ, r=1.8)
-    c.label(f(-0.42, READ), "15.5", pos="above right", size="small", gap=3)
+    c.label(f(-0.42, READ), "15.5", pos="below", size="small", gap=4)
