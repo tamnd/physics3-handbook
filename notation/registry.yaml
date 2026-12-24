@@ -458,6 +458,9 @@ symbols:
       # F3 chapter 6, Divergence and curl
       - scope: F3/06-divergence-curl
         meaning: the volume of a small box
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the slope of the line through the voltages at which the glowing layers appear'
   - latex: '\nabla V'
     macro: '\nabla V'
     meaning: the gradient of the potential
@@ -1163,7 +1166,7 @@ symbols:
     local:
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
-        meaning: 'the number of atoms per unit volume'
+        meaning: 'the number of atoms per unit volume; in section 05, the whole number of a shell'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the rate of turning of Michelson''s mirror, in turns per second'
@@ -1441,6 +1444,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the slope of the latent heat against the temperature'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the wavelength'
       # R1 Special Relativity
       - scope: R1
         meaning: 'the wavelength'
@@ -2284,6 +2290,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the charge number, the number of protons'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the atomic number'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -2305,6 +2314,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the least voltage for a wavelength
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the intercept of the line through the voltages at which the glowing layers appear'
   - latex: 'I_0'
     macro: 'I_0'
     meaning: the amplitude of a current
@@ -4888,6 +4900,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the impulse of a kick'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the number that labels a level by its angular momentum'
   - latex: 'R'
     macro: 'R'
     meaning: the radius of a body
@@ -6730,6 +6745,22 @@ symbols:
   - latex: '\Delta V_{1/2}'
     macro: '\Delta V_{1/2}'
     meaning: 'the value of the line through the spacings at $k = 1/2$'
+    volume: Q1
+  - latex: 'E_\mathrm{i}'
+    macro: 'E_\mathrm{i}'
+    meaning: 'the first ionization energy of an atom'
+    volume: Q1
+  - latex: 'Z_\mathrm{eff}'
+    macro: 'Z_\mathrm{eff}'
+    meaning: 'the effective charge number that the outer electron feels'
+    volume: Q1
+  - latex: 'E_\mathrm{ph}'
+    macro: 'E_\mathrm{ph}'
+    meaning: 'the energy of a photon'
+    volume: Q1
+  - latex: 'E_\mathrm{t}'
+    macro: 'E_\mathrm{t}'
+    meaning: 'the depth of a trap in a crystal'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
