@@ -1,7 +1,7 @@
 ---
 title: Năng lượng ion hoá và sự hấp thụ
 source: content/Q1-modern-physics/09-franck-hertz/05-frh-ionization.md
-source_hash: "7fef301f"
+source_hash: "fcc6dfed"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Natri có 11 electron, 10 trong số đó ở các lớp đầy. Hãy đoán nă
 Khi được che chắn hoàn toàn, electron ngoài cùng thấy điện tích $e$, như trong hiđrô. Mẫu Bohr khi đó cho $\qty{13.606}{eV}/3^2 = \qty{1.512}{eV}$, chỉ bằng 29 phần trăm giá trị đo. Thay vào đó, hãy viết năng lượng là $E_\mathrm{i} = \qty{13.606}{eV} \times Z_\mathrm{eff}^2/n^2$ với $n = 3$. Điều này cho $Z_\mathrm{eff} = 3\sqrt{5{,}13908/13{,}6057} = 1{,}844$: sự che chắn còn xa mới hoàn toàn. Với hằng số Rydberg của natri, $R_\mathrm{Na}hc = \qty{13.6054}{eV}$, và $Z_\mathrm{eff} = 1$, cùng giá trị ấy cho $n^* = \sqrt{13{,}6054/5{,}13908} = 1{,}627$ và độ hụt lượng tử $3 - 1{,}627 = 1{,}373$. Đây chính là độ hụt của mức cơ bản 3s trong @tbl:bhr-sodium-defects.
 :::
 
-Electron ngoài cùng của natri không ở yên bên ngoài lõi. Như Q2 sẽ cho thấy, electron 3s dành một phần thời gian ở bên trong các lớp đầy, nơi nó cảm nhận nhiều điện tích hạt nhân hơn. Điều này giữ nó chặt hơn mức che chắn hoàn toàn cho phép. Ví dụ trên diễn tả cùng một sự thật ấy theo hai cách: một điện tích lớn hơn 1, hoặc một số nguyên nhỏ hơn 3.
+Electron ngoài cùng của natri không ở yên bên ngoài lõi. Như Q2 sẽ cho thấy, electron 3s dành một phần thời gian ở bên trong các lớp đầy, nơi nó cảm nhận nhiều điện tích hạt nhân hơn. Điều này giữ nó chặt hơn mức che chắn hoàn toàn cho phép. Ví dụ trên diễn tả cùng một sự thật ấy theo hai cách: một điện tích hiệu dụng lớn hơn 1, hoặc một số hiệu dụng $n^*$ nhỏ hơn 3.
 
 ## Kích thích bằng ánh sáng và bằng electron
 

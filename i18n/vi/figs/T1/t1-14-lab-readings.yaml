@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-14-lab-readings.py in Vietnamese.
+'beads': 'số hạt'
+'law of a gas': 'định luật của chất khí'
+'law of the plane': 'định luật trên mặt phẳng'
+'A bar chart of the number of beads against the speed from 0 to 36 centimetres per second, in steps of 4. The bars are 21, 71, 63, 45, 30, 6, 3 and 1 high. A solid curve, the law for a plane, follows them with its top near 8. A dashed curve, the law for a gas, starts lower and has a higher top near 10.': 'Biểu đồ cột của số hạt theo tốc độ từ 0 tới 36 xentimét trên giây, mỗi cột rộng 4. Các cột cao 21, 71, 63, 45, 30, 6, 3 và 1. Một đường cong liền nét, định luật trên mặt phẳng, đi theo các cột và có đỉnh gần 8. Một đường đứt nét, định luật của chất khí, bắt đầu thấp hơn và có đỉnh cao hơn ở gần 10.'

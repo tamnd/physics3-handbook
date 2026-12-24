@@ -1,7 +1,7 @@
 ---
 title: Thiên hà và định luật Hubble
 source: content/A1-astronomy/11-galaxies-and-hubble-law/index.md
-source_hash: "ff5252d8"
+source_hash: "c3498bb7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trường Sâu Đầu Tiên của Webb: đám thiên hà SMACS 0723 trong ánh s
 
 Một trăm năm trước, không ai biết những thiên hà như thế tồn tại. Năm 1920, các nhà thiên văn tranh luận xem các đám mây xoắn mờ trên trời nằm trong Ngân Hà hay ở rất xa bên ngoài. Câu trả lời đến từ một loại sao có ánh sáng tăng giảm theo một nhịp đều. Chu kì của sao cho biết độ trưng, và độ trưng cùng thông lượng cho biết khoảng cách.
 
-Chương này lần theo sợi chỉ ấy. @sec:hub-nebulae kể các tinh vân xoắn ốc đã trở thành thiên hà như thế nào, và cách bạn tự nhìn thấy thiên hà lớn gần nhất bằng mắt thường. @sec:hub-cepheids tìm định luật của các sao đập nhịp trong dữ liệu năm 1912 của Leavitt và cố định thang đo của nó bằng Gaia. @sec:hub-galaxies xếp các thiên hà theo hình dạng và vẽ bản đồ các láng giềng của ta. Các mục sau phát hiện rằng các thiên hà lao ra xa nhau, và đo xem chúng lao đi nhanh đến đâu.
+Chương này lần theo sợi chỉ ấy. @sec:hub-nebulae kể các tinh vân xoắn ốc đã trở thành thiên hà như thế nào, và cách bạn tự nhìn thấy thiên hà lớn gần nhất bằng mắt thường. @sec:hub-cepheids tìm định luật của các sao đập nhịp trong dữ liệu năm 1912 của Leavitt và cố định thang đo của nó bằng Gaia. @sec:hub-galaxies xếp các thiên hà theo hình dạng và vẽ bản đồ các láng giềng của ta. @sec:hub-hubble-law phát hiện rằng các thiên hà ra xa nhau, trong dữ liệu năm 1929 của Hubble và trong dữ liệu hiện đại. @sec:hub-distance-ladder leo lên thang khoảng cách và gặp hai giá trị của hằng số Hubble. Trong @sec:hub-sdss-lab, bạn đo hằng số từ quang phổ SDSS, và @sec:hub-misconceptions làm rõ vài hình dung sai.
 
 ## Mục tiêu
 
@@ -25,6 +25,7 @@ Sau chương này, bạn có thể:
 - giải thích vì sao một sao Cepheid đập nhịp với chu kì do khối lượng riêng trung bình quyết định, và các thị sai cố định điểm không của định luật như thế nào;
 - xếp các thiên hà vào các lớp của Hubble, và gọi tên Nhóm Địa phương, các đám thiên hà và mạng lưới vũ trụ;
 - khớp định luật Hubble với dữ liệu năm 1929 của Hubble và với dữ liệu hiện đại, và tìm thời gian Hubble;
+- giải thích vì sao mọi thiên hà đều thấy cùng định luật, nên định luật không đánh dấu tâm nào;
 - đo dịch chuyển đỏ của các thiên hà từ quang phổ, và tìm hằng số Hubble cùng độ bất định;
 - giải thích chiếc thang khoảng cách từ thị sai đến siêu tân tinh, và vì sao hai phương pháp cho hai giá trị của hằng số Hubble.
 

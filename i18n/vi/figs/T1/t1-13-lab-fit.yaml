@@ -1,0 +1,12 @@
+# The labels of figs/T1/t1-13-lab-fit.py in Vietnamese.
+'(a)~one value for all six': '(a)~một giá trị cho cả sáu'
+'(b)~all with these two numbers': '(b)~tất cả với hai con số này'
+'$40.7$': '$40{,}7$'
+'$35.5$': '$35{,}5$'
+'$13.1$': '$13{,}1$'
+'$48.1\ ^\circ\mathrm{C}$': '$48{,}1\ ^\circ\mathrm{C}$'
+'$0.3$': '$0{,}3$'
+'$0.34$': '$0{,}34$'
+'$0.38$': '$0{,}38$'
+'$0.42$': '$0{,}42$'
+'(a) The constant a, from 0.30 to 0.42, against the molar volume from 80 to 310 cubic centimetres. For b of 36 the six points fall from 0.335 on the right to 0.312 on the left. For 40.7 they stay between 0.342 and 0.352. For 46 they stay near 0.370 and jump to 0.407 at the densest. (b) The pressure in bar against the molar volume. The curve at 48.1 degrees Celsius runs through its six points. At 35.5 degrees the curve follows the points down to a volume near 110, and then leaves them upwards. At 13.1 degrees the level line lies at 60 bar and the points at 50.': '(a) Hằng số a, từ 0,30 tới 0,42, theo thể tích mol từ 80 tới 310 xentimét khối. Với b bằng 36, sáu điểm hạ từ 0,335 ở bên phải xuống 0,312 ở bên trái. Với 40,7, chúng nằm giữa 0,342 và 0,352. Với 46, chúng ở gần 0,370 rồi nhảy lên 0,407 ở điểm đặc nhất. (b) Áp suất theo bar vẽ theo thể tích mol. Đường cong ở 48,1 độ C đi qua sáu điểm của nó. Ở 35,5 độ, đường cong đi theo các điểm xuống tới thể tích gần 110, rồi rời chúng đi lên. Ở 13,1 độ, đoạn nằm ngang ở 60 bar còn các điểm ở 50.'

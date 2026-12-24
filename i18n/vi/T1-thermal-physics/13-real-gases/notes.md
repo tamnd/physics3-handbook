@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/13-real-gases/notes.md
-source_hash: "43bdbca8"
+source_hash: "91272bf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,10 @@ Thomas Andrews là bác sĩ và giáo sư hoá học ở Belfast. Bài giảng B
 
 ::: note {for=history}
 Van der Waals là con một người thợ mộc, và lúc đầu không có quyền lấy bằng đại học, vì ông không biết tiếng Latinh và tiếng Hi Lạp. Ông dạy học nhiều năm và nhận học vị tiến sĩ ở tuổi 35. Maxwell tìm ra những chỗ sai trong luận án, nhưng gọi nó là một công trình tài giỏi và can đảm tới mức hẳn sẽ thúc đẩy mạnh mẽ khoa học về phân tử [@maxwell1875]. Van der Waals nhận giải Nobel năm 1910. Trong bài diễn văn của mình, ông nói có một câu hỏi chưa bao giờ buông tha ông: $b$ thay đổi thế nào theo thể tích. Nó theo ông vào cả trong giấc mơ [@vanderwaals1910].
+:::
+
+::: note {for=history}
+Joule là người nấu bia ở Manchester, còn Thomson là giáo sư ở Glasgow. Họ cùng làm việc với nút bông từ năm 1852 tới năm 1862. Nút bông ấy là để trả lời một câu hỏi của Thomson: thang đo của nhiệt kế khí lệch khỏi thang nhiệt động lực học thật bao xa? Độ lạnh đi nhỏ của không khí cho ông số hiệu chỉnh [@joule1854]. Lần đầu tiên hiệu ứng được dùng để tạo ra cái lạnh ở quy mô lớn là bốn mươi năm sau, với Linde ở München và William Hampson ở London.
 :::
 
 ## Đi tiếp về đâu

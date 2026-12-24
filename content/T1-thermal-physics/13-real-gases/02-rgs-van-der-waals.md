@@ -8,7 +8,7 @@ In 1873 Johannes Diderik van der Waals, a schoolteacher in The Hague, handed in 
 
 *The size.* The centres of the molecules cannot move in all of $V_\mathrm{m}$. As in @der:rgs-pair, a volume $b$ for each mole is closed to them. Without attraction the pressure is then $RT/(V_\mathrm{m} - b)$, which is more than in an ideal gas.
 
-*The attraction.* A molecule deep inside the gas is pulled equally from all sides. One that is about to hit the wall has neighbours only behind it. They pull it back, and it hits the wall more softly. The pull on one molecule grows with the density of its neighbours. The number of molecules that hit the wall grows with the density too. So the pressure is reduced by an amount that goes with the square of the density, $a/V_\mathrm{m}^2$.
+*The attraction.* A molecule in the middle of the gas is pulled equally from all sides. One that is about to hit the wall has neighbours only behind it. They pull it back, and it hits the wall more softly. The pull on one molecule grows with the density of its neighbours. The number of molecules that hit the wall grows with the density too. So the pressure is reduced by an amount that goes with the square of the density, $a/V_\mathrm{m}^2$.
 
 ::: definition def:rgs-vdw (Van der Waals equation)
 The **van der Waals equation** for one mole of a gas is
@@ -54,13 +54,13 @@ An ideal gas has the same energy in any volume. A real gas does not, since it co
 $$ \left(\frac{\partial U}{\partial V}\right)_T = \frac{RT}{V_\mathrm{m} - b} - p = \frac{a}{V_\mathrm{m}^2} . $$ {#eq:rgs-internal}
 Only the attraction appears. For one mole the energy is $U = C_VT - a/V_\mathrm{m}$ plus a constant, as @exr:mxr-vdw-energy asked you to show. A gas that expands with no heat and no work must get cooler, because its molecules climb out of each other's pull. This cooling is small in a rare gas and large in a dense one. The same pull cools the air in the machines that make liquid nitrogen, when it streams through a throttle at a high pressure.
 
-::: figure fig:rgs-isotherms {fig=t1-13-isotherms width=1 interactive=rgs-vdw}
-Isotherms of carbon dioxide. (a) Measured [@lemmon2026]. Under the dashed curve gas and liquid lie together, and the pressure stays level. (b) From the van der Waals equation at the same temperatures. Below the critical temperature the isotherm has a loop. In the moving figure you choose $a$, $b$ and the temperature.
-:::
-
 ## The loop
 
 Now draw isotherms from @eq:rgs-vdw (@fig:rgs-isotherms). At high temperature they look like those of an ideal gas. Below \qty{304}{K} those of carbon dioxide have a loop. Come from the right, with a thin gas, and make it denser. The pressure rises to a maximum, falls to a minimum, and then rises steeply. The steep part at the left hardly gives way when it is pressed. That is how a liquid behaves. One equation describes both the gas and the liquid.
+
+::: figure fig:rgs-isotherms {fig=t1-13-isotherms width=1 interactive=rgs-vdw}
+Isotherms of carbon dioxide. (a) Measured [@lemmon2026]. Under the dashed curve gas and liquid lie together, and the pressure stays level. (b) From the van der Waals equation at the same temperatures. Below the critical temperature the isotherm has a loop. In the moving figure you choose $a$, $b$ and the temperature.
+:::
 
 But the part between the maximum and the minimum cannot be true. There the pressure rises when the volume grows. Suppose that one half of the substance shrinks a little by chance, and the other half swells. The pressure falls in the half that shrank and rises in the half that swelled. So the swollen half pushes the other together still more, and the difference grows. Such a state falls apart at once. In Andrews's tube it falls apart into a liquid and a gas.
 
