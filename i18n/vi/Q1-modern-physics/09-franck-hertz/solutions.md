@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/09-franck-hertz/solutions.md
-source_hash: "38484c75"
+source_hash: "308970c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,24 @@ reviewed_by: ""
 1. Năng lượng là $\qty{1239.842}{eV.nm}/\qty{184.9}{nm} = \qty{6.705}{eV}$. Electron đã rơi qua $\qty{5.5}{V}$ chỉ có $\qty{5.5}{eV}$, nên không thể nâng nguyên tử lên mức $6^1P_1$.
 2. Khoảng cách giữa đáy 9 và đáy 10 là $\Delta V_{10}$, còn khoảng cách giữa đáy 1 và đáy 2 là $\Delta V_2$. Tỉ số của chúng là $(1 + 19 \times 0{,}005)/(1 + 3 \times 0{,}005) = 1{,}079$, nên khoảng cách thứ nhất lớn hơn 7,9 phần trăm.
 3. Hệ số góc giảm. Lò nóng hơn cho hơi đặc hơn, do đó $\ell$ ngắn hơn, mà $S = 2(E_\mathrm{x}/e)\,\ell/L$. Trong bài thí nghiệm, nó giảm từ $\qty{0.0479}{V}$ xuống $\qty{0.0200}{V}$.
+:::
+
+::: answer chk:frh-neon
+1. Nó chỉ kích thích được nhóm 3s, từ 16,619 đến $\qty{16.848}{eV}$, vì nhóm 3p bắt đầu từ $\qty{18.382}{eV}$. Nó giữ lại ít nhất $\qty{17.5}{eV} - \qty{16.848}{eV} = \qty{0.65}{eV}$. Ngưỡng ở @eq:frh-threshold chỉ thêm chưa tới $\qty{0.001}{eV}$.
+2. Trong chân không, bước sóng là $\qty{640.22}{nm} \times 1{,}00028 = \qty{640.399}{nm}$, nên photon mang $\qty{1239.842}{eV.nm}/\qty{640.399}{nm} = \qty{1.9360}{eV}$. Vạch xuất phát từ $\qty{16.6191}{eV} + \qty{1.9360}{eV} = \qty{18.5551}{eV}$, tức mức 3p ở $\qty{149657.0392}{cm^{-1}}$.
+3. Nguyên tử neon ở một mức 3p rơi xuống 3s và phát ánh sáng đỏ, cam hay vàng, thứ ánh sáng đi qua được thuỷ tinh. Mức thuỷ ngân mà va chạm đạt tới phát ánh sáng tử ngoại $\qty{253.7}{nm}$, mắt không thấy được. Thuỷ ngân cũng có vạch nhìn thấy, nhưng chúng xuất phát từ các mức gần $\qty{7.7}{eV}$. Electron đã mất năng lượng ở 4,7 đến $\qty{4.9}{eV}$ từ lâu trước khi đạt tới những năng lượng ấy.
+:::
+
+::: answer chk:frh-ionization
+1. Ion hoá natri cần $\qty{5.139}{eV}$, còn kích thích neon lên mức 3p cao nhất cần $\qty{18.966}{eV}$. Bậc của neon lớn hơn 3,69 lần.
+2. $Z_\mathrm{eff} = 2\sqrt{5{,}392/13{,}606} = 1{,}259$.
+3. Photon thì không. Không có mức nào ở $\qty{4.80}{eV}$: mức $6^3P_1$ nằm ở $\qty{4.886}{eV}$, còn mức $6^3P_0$ ở $\qty{4.667}{eV}$ thì một photon không thể đưa nguyên tử từ trạng thái cơ bản lên được. Electron thì được. Nó kích thích mức $6^3P_0$ và giữ lại khoảng $\qty{0.13}{eV}$.
+:::
+
+::: answer chk:frh-sticker
+1. Xét riêng về năng lượng thì được. Photon xanh lục $\qty{525}{nm}$ mang $\qty{2.36}{eV}$, nhiều hơn $\qty{2.07}{eV}$ của photon cam $\qty{600}{nm}$. Nó có nạp được thật hay không còn tuỳ phổ kích thích của vật liệu ấy.
+2. Phần các lần thử nâng được electron ra khỏi bẫy tỉ lệ với $e^{-E_\mathrm{t}/(k_\mathrm{B}T)}$. Với $\qty{0.65}{eV}$, phần ấy là $e^{-26} \approx 5 \times 10^{-12}$, còn với $\qty{0.2}{eV}$ là $e^{-8} \approx 3 \times 10^{-4}$. Bẫy nông cạn nhanh hơn khoảng $7 \times 10^{7}$ lần, nên ánh sáng của nó tắt trong chưa tới một giây.
+3. LED lam cho $58{,}7/119{,}7 = 0{,}49$ ánh sáng của LED tím. Tỉ số này đến từ phổ kích thích, có giá trị 40,2 ở $\qty{450}{nm}$ và 80,2 ở $\qty{405}{nm}$, tức tỉ số 0,50.
 :::
 
 ## Bài tập
@@ -90,4 +108,68 @@ Electron thu $eV_\mathrm{a}$ đều trên độ dài $L$, nên nó đạt $\qty{
 
 ::: solution exr:frh-sigma-175
 (a) Theo bước 2 của bài thí nghiệm, $\ell = LS/(2E_\mathrm{x}/e) = \qty{7}{mm} \times 0{,}0380/(2 \times 4{,}67) = \qty{0.0285}{mm}$. (b) Ở $T = \qty{448.15}{K}$, công thức ở @ex:frh-free-path cho $p = \qty{999.7}{Pa}$. Khi đó $n = p/(k_\mathrm{B}T) = \qty{1.616e23}{m^{-3}}$ và $\sigma = 1/(n\ell) = \qty{2.17e-19}{m^2}$. (c) Với $L = \qty{10}{mm}$, $\ell$ tăng theo cùng tỉ lệ lên $\qty{0.0407}{mm}$, giá trị mà Bảng I của bài báo in là $\qty{0.041}{mm}$. Khi đó $\sigma = 1/(n\ell) = \qty{1.52e-19}{m^2}$. Tiết diện phụ thuộc vào $L$, và bài báo cho hai giá trị của $L$.
+:::
+
+::: answer exr:frh-neon-uv
+(a) $\qty{16.6708}{eV}$ và $\qty{16.8481}{eV}$. (b) $\qty{74.372}{nm}$ và $\qty{73.590}{nm}$. (c) Chính khí neon và mọi vật liệu làm cửa sổ đều hấp thụ ánh sáng ấy.
+:::
+
+::: solution exr:frh-neon-uv
+(a) Năng lượng của một mức bằng $hc$ nhân số sóng của nó, với $hc = \qty{1.239842e-4}{eV.cm}$. Điều này cho $\qty{134459.2871}{cm^{-1}} \times hc = \qty{16.6708}{eV}$ và $\qty{135888.7173}{cm^{-1}} \times hc = \qty{16.8481}{eV}$. (b) Bước sóng trong chân không là nghịch đảo của số sóng: $1/\qty{134459.2871}{cm^{-1}} = \qty{74.372}{nm}$ và $1/\qty{135888.7173}{cm^{-1}} = \qty{73.590}{nm}$. (c) Các nguyên tử neon ở trạng thái cơ bản hấp thụ những photon này rồi phát lại, nên ánh sáng chỉ rời chất khí một cách chậm chạp (@sec:frh-neon). Phần tới được thành ống thì bị thuỷ tinh hấp thụ. Không cửa sổ nào cho ánh sáng ngắn như vậy đi qua: ngay cả liti florua, vật liệu trong suốt nhất, cũng chặn ánh sáng dưới khoảng $\qty{105}{nm}$.
+:::
+
+::: answer exr:frh-layer-places
+(b) Ở $\qty{40}{V}$: 0,648. Ở $\qty{60}{V}$: 0,385 và 0,770. Ở $\qty{80}{V}$: 0,274; 0,548 và 0,822. (c) $\qty{48.67}{V}$ và $\qty{67.67}{V}$.
+:::
+
+::: solution exr:frh-layer-places
+(a) Trong điện trường đều, năng lượng electron nhận được tăng tỉ lệ với quãng đường nó đi. Trên cả khoảng giữa hai lưới nó sẽ nhận $e(V_\mathrm{a} - V_0)$, nên nó đạt $e\,\Delta V$ sau phần $\Delta V/(V_\mathrm{a} - V_0)$ của khoảng cách. Ở đó nó kích thích một nguyên tử, lớp sáng thứ nhất hiện ra, và electron bắt đầu lại từ trạng thái nghỉ. Mỗi lớp sau nằm xa thêm đúng một quãng như thế, nên lớp thứ $k$ nằm ở $k\,\Delta V/(V_\mathrm{a} - V_0)$, chừng nào giá trị này còn không quá 1. (b) Ở $\qty{40}{V}$, $V_\mathrm{a} - V_0 = \qty{29.33}{V}$, và có một lớp ở $19{,}00/29{,}33 = 0{,}648$. Ở $\qty{60}{V}$, khoảng giữa hai lưới chứa $\qty{49.33}{V}$, và các lớp nằm ở 0,385 và 0,770. Ở $\qty{80}{V}$, nó chứa $\qty{69.33}{V}$, và các lớp nằm ở 0,274; 0,548 và 0,822. (c) Lớp thứ nhất nằm ở giữa khi $V_\mathrm{a} - V_0 = 2\,\Delta V$, tức ở $\qty{48.67}{V}$. Hai lớp nằm ở một phần ba và hai phần ba khi $V_\mathrm{a} - V_0 = 3\,\Delta V$, tức ở $\qty{67.67}{V}$. Ở những điện áp này, một lớp mới vừa hình thành tại lưới. Vậy đó là các điểm của đường thẳng, gần các số đọc 48 và $\qty{68}{V}$.
+:::
+
+::: answer exr:frh-neon-mix
+(a) Khoảng 8 phần trăm với $\qty{18.5}{V}$ và 23 phần trăm với $\qty{18.2}{V}$. (b) Năng lượng nhận thêm sau khi vượt ngưỡng làm khoảng cách lớn quá, nên phần thật lớn hơn. (c) Giả thiết rằng mọi va chạm có năng lượng trung bình của nhóm mình.
+:::
+
+::: hint exr:frh-neon-mix
+Viết năng lượng mất trung bình bằng $f$ nhân năng lượng 3s cộng $1 - f$ nhân năng lượng 3p, rồi giải ra $f$. Với câu (b), hãy nhớ lại vì sao các khoảng cách của thuỷ ngân tăng theo bậc (@eq:frh-spacing).
+:::
+
+::: solution exr:frh-neon-mix
+(a) Gọi $f$ là phần va chạm kết thúc ở 3s. Năng lượng mất trung bình khi đó là $f \times \qty{16.713}{eV} + (1 - f) \times \qty{18.656}{eV}$. Cho nó bằng $e$ nhân khoảng cách, ta được $f = (18{,}656 - 18{,}5)/(18{,}656 - 16{,}713) = 0{,}080$ với $\qty{18.5}{V}$ và $f = (18{,}656 - 18{,}2)/1{,}943 = 0{,}235$ với $\qty{18.2}{V}$. (b) Trong thuỷ ngân, electron còn đi thêm chừng một quãng đường tự do trung bình sau khi vượt ngưỡng, và nhận thêm năng lượng trên quãng ấy (@eq:frh-spacing). Vì thế khoảng cách lớn hơn năng lượng mất trung bình. Năng lượng mất trung bình thật thấp hơn khoảng cách, nên phần 3s thật lớn hơn các ước lượng trên. Các ước lượng ấy là cận dưới. (c) Giả thiết yếu nhất là các mức trong mỗi nhóm được đạt tới thường xuyên như nhau. Các mức 3p trải trên $\qty{0.58}{eV}$, nên một cách gán trọng số khác dời năng lượng mất trung bình tới khoảng $\qty{0.3}{eV}$. Điều đó làm $f$ thay đổi tới khoảng 0,15. Hai lần đo cũng khác nhau ở điện áp điều khiển và điện áp hãm, nên hai phần ấy không nhất thiết phải bằng nhau.
+:::
+
+::: answer exr:frh-photo-ionize
+(a) $\qty{241.26}{nm}$. (b) $\qty{1.060}{eV}$. (c) Không. Photon của nó chỉ mang $\qty{2.10}{eV}$, nhưng chúng bị hấp thụ và nâng nguyên tử từ 3s lên 3p.
+:::
+
+::: solution exr:frh-photo-ionize
+(a) Photon phải mang ít nhất $E_\mathrm{i}$, nên $\lambda \le hc/E_\mathrm{i} = \qty{1239.842}{eV.nm}/\qty{5.13908}{eV} = \qty{241.26}{nm}$. (b) Photon mang $\qty{1239.842}{eV.nm}/\qty{200}{nm} = \qty{6.1992}{eV}$, và electron giữ $\qty{6.1992}{eV} - \qty{5.1391}{eV} = \qty{1.060}{eV}$. (c) Photon $\qty{589}{nm}$ mang $\qty{1239.842}{eV.nm}/\qty{589}{nm} = \qty{2.10}{eV}$, thấp hơn nhiều so với $E_\mathrm{i}$. Nó khớp với bậc từ mức cơ bản 3s lên mức 3p, nên hơi natri lạnh hấp thụ nó. Đó là vạch vàng tối của natri trong phổ Mặt Trời (@sec:bhr-sun-and-flames).
+:::
+
+::: answer exr:frh-zeff-alkali
+(a) 1,259; 1,844; 2,259; 2,770 và 3,210. (b) $n^*$ lần lượt bằng 1,589; 1,627; 1,770; 1,805 và 1,869, với độ hụt 0,411; 1,373; 2,230; 3,195 và 4,131. (c) $Z_\mathrm{eff}$ và độ hụt tăng dần xuống cột, còn $n^*$ luôn dưới 2.
+:::
+
+::: solution exr:frh-zeff-alkali
+(a) Từ $E_\mathrm{i} = \qty{13.6057}{eV} \times Z_\mathrm{eff}^2/n^2$, ta có $Z_\mathrm{eff} = n\sqrt{E_\mathrm{i}/\qty{13.6057}{eV}}$. Với liti, giá trị này là $2\sqrt{5{,}39172/13{,}6057} = 1{,}259$. Natri, kali, rubiđi và xesi cho 1,844; 2,259; 2,770 và 3,210. (b) Với $Z_\mathrm{eff} = 1$, $n^* = \sqrt{\qty{13.6057}{eV}/E_\mathrm{i}}$. Điều này cho 1,589; 1,627; 1,770; 1,805 và 1,869. Các độ hụt lượng tử $n - n^*$ là 0,411; 1,373; 2,230; 3,195 và 4,131. Khối lượng rút gọn làm các giá trị này thay đổi chưa tới một đơn vị ở chữ số cuối. (c) Dọc xuống cột, năng lượng ion hoá chỉ giảm từ 5,4 xuống $\qty{3.9}{eV}$, dù $n$ tăng từ 2 lên 6. Một điện tích trần $e$ sẽ cho mức giảm từ 3,4 xuống $\qty{0.38}{eV}$. Mỗi nguyên tử nặng hơn có phần lõi lớn hơn, chứa nhiều điện tích hơn. Electron s ngoài cùng dành một phần thời gian ở bên trong lõi ấy và cảm nhận nhiều điện tích hạt nhân hơn, nên $Z_\mathrm{eff}$ tăng. Độ hụt tăng gần một đơn vị với mỗi lớp mới, nên $n^*$ vẫn dưới 2.
+:::
+
+::: answer exr:frh-sticker-leds
+(a) $\qty{2.049}{eV}$ và $\qty{2.101}{eV}$. (b) Không. (c) $\qty{2.638}{eV}$. Giá trị này nằm trong khoảng từ 2,36 đến $\qty{2.76}{eV}$ mà bản ghi đặt ngưỡng vào, và nằm ngoài đường cong đã đo.
+:::
+
+::: solution exr:frh-sticker-leds
+(a) $E_\mathrm{ph} = \qty{1239.842}{eV.nm}/\qty{605}{nm} = \qty{2.049}{eV}$ với LED cam và $\qty{1239.842}{eV.nm}/\qty{590}{nm} = \qty{2.101}{eV}$ với LED vàng. (b) Cả hai đều thấp hơn $\qty{2.36}{eV}$ của LED xanh lục, vốn đã không cho ánh sáng nào. Chúng cũng thấp hơn $\qty{2.38}{eV}$ của photon xanh lục sẽ thoát ra. Vậy không LED nào trong hai LED này nạp được miếng dán, dù sáng đến đâu. (c) LED lam cho $\qty{1239.842}{eV.nm}/\qty{470}{nm} = \qty{2.638}{eV}$. Bản ghi chỉ đặt ngưỡng trong khoảng từ 2,36 đến $\qty{2.76}{eV}$, còn $\qty{470}{nm}$ nằm ngoài $\qty{450}{nm}$, nơi đường cong kích thích ở @fig:frh-sticker-spectra kết thúc. Chỉ một phép đo với chính LED ấy mới trả lời được.
+:::
+
+::: answer exr:frh-sticker-freezer
+(a) Khoảng 46 lần. (b) Khoảng 92 giờ, gần bốn ngày. (c) Khoảng 84 phần trăm. Khi ấm lên, nó sáng gần bằng lúc nửa giờ sau một lần nạp mới. (d) Các bẫy có nhiều độ sâu khác nhau.
+:::
+
+::: hint exr:frh-sticker-freezer
+Tỉ số của hai tốc độ là $\exp[(E_\mathrm{t}/k_\mathrm{B})(1/T_1 - 1/T_2)]$, với nhiệt độ tính bằng kelvin. Thời gian giảm một nửa tăng theo đúng tỉ số mà tốc độ giảm.
+:::
+
+::: solution exr:frh-sticker-freezer
+(a) Tỉ số của hai tốc độ là $\exp[(E_\mathrm{t}/k_\mathrm{B})(1/T_1 - 1/T_2)]$ với $T_1 = \qty{255.15}{K}$ và $T_2 = \qty{293.15}{K}$. Ở đây $E_\mathrm{t}/k_\mathrm{B} = \qty{0.65}{eV}/k_\mathrm{B} = \qty{7543}{K}$ và $1/T_1 - 1/T_2 = \qty{5.081e-4}{K^{-1}}$, nên tỉ số là $e^{3{,}832} = 46{,}2$. (b) Thời gian giảm một nửa tăng theo cùng tỉ số, thành $\qty{2}{h} \times 46{,}2 = \qty{92}{h}$. (c) Sau 24 giờ với thời gian giảm một nửa $\qty{92.3}{h}$, phần còn lại là $2^{-24/92{,}3} = 0{,}835$. Trong ngăn đá, độ sáng mờ hơn 46 lần so với ở nhiệt độ phòng và khó thấy. Khi miếng dán ấm trở lại, độ sáng quay về bằng 0,835 độ sáng lúc mới nạp. Ở $\qty{20}{°C}$, nó đạt phần ấy sau $\qty{2}{h} \times 24/92{,}3 = \qty{0.52}{h}$, khoảng nửa giờ. (d) Một độ sâu cho một hàm mũ. Các bẫy nông cạn trước và cho đoạn giảm nhanh lúc đầu, còn các bẫy sâu cho phần đuôi chậm. Vì thế miếng dán thật có bẫy với nhiều độ sâu, và $\qty{0.65}{eV}$ là một độ sâu điển hình.
 :::

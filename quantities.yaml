@@ -5571,6 +5571,36 @@
   dim: M L^2 T^-3 I^-1
   unit: V
   home: Q1/09-franck-hertz
+- symbol: V_0
+  name: intercept of the line through the layer voltages
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: '\Delta V'
+  name: slope of the line through the layer voltages
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{i}'
+  name: first ionization energy
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'Z_\mathrm{eff}'
+  name: effective charge number of the outer electron
+  dim: 1
+  unit: 1
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{ph}'
+  name: energy of a photon
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{t}'
+  name: depth of a trap
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
 
 # T1 Thermal Physics
 - symbol: T
@@ -6688,6 +6718,14 @@
   dim: M L^2 T^-2
   unit: J
   home: T1/10-free-energies
+
+# F5 Computational Physics, chapter 1
+
+- symbol: e
+  name: error of the landing time
+  dim: T
+  unit: s
+  home: F5/01-go-for-physicists
 
 # R1 Special Relativity
 

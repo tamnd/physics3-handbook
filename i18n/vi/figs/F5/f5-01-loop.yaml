@@ -1,0 +1,12 @@
+# The labels of figs/F5/f5-01-loop.py in Vietnamese.
+'edit': 'sửa'
+'compile': 'biên dịch'
+'run': 'chạy'
+'test': 'kiểm thử'
+'stops': 'chặn được'
+'a wrong type': 'kiểu sai'
+'a crash': 'lỗi sập'
+'a wrong number': 'số sai'
+'results': 'kết quả'
+'a fault that passes all three': 'lỗi lọt qua cả ba'
+'Four rounded boxes in a row, labelled edit, compile, run and test, with arrows from each to the next and a long arrow above them from test back to edit. Under compile is written: stops a wrong type. Under run: stops a crash. Under test: stops a wrong number. To the right a dashed arrow leads from test to a fifth box, labelled results, with the words: a fault that passes all three.': 'Bốn hộp bo góc xếp thành hàng, ghi sửa, biên dịch, chạy và kiểm thử, có mũi tên từ mỗi hộp sang hộp kế tiếp và một mũi tên dài phía trên đi từ kiểm thử về sửa. Dưới biên dịch ghi: chặn được kiểu sai. Dưới chạy: chặn được lỗi sập. Dưới kiểm thử: chặn được số sai. Bên phải, một mũi tên nét đứt đi từ kiểm thử tới hộp thứ năm, ghi kết quả, kèm dòng chữ: lỗi lọt qua cả ba.'

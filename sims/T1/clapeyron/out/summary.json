@@ -1,0 +1,9 @@
+{
+  "slope_J_kg_K": -2650,
+  "largest_error_fixed": 0.3604546320144417,
+  "largest_error_linear": 0.016191903331098434,
+  "largest_error_table": 0.0020168302366858626,
+  "error_fixed_20C": 0.2139431730077732,
+  "error_linear_20C": 0.012608995257833655,
+  "boiling_point_70kPa_C": 89.79124292229056
+}

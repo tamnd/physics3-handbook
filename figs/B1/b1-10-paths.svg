@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="120.86pt" viewBox="0 0 370.9 120.86">
 <!-- figure b1-10-paths from figs/B1/b1-10-paths.py, function paths; fig:col-paths -->
-<metadata id="m3-figure">{"name": "b1-10-paths", "source": "figs/B1/b1-10-paths.py", "function": "paths", "labels": ["fig:col-paths"], "sha256": "c26bc7827490030c059e946469e1bff1ccde4507715f507a2be83e90027b6d80", "alt": "A wide, gently curved band, the air, lies over a shaded cap of the Earth. A dot on top of the Earth is labelled you. A vertical arrow comes straight down through the band to the dot, labelled Sun overhead and 8 km. A horizontal arrow comes from the left, enters the band far away where the band meets the line, and runs along the band to the dot, labelled Sun on the horizon and 319 km."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-paths", "source": "figs/B1/b1-10-paths.py", "function": "paths", "labels": ["fig:col-paths"], "sha256": "ff0d632972d1ede7cb573e61857614d8cee2b688defea950ea96bf990880f0fe", "alt": "A wide, gently curved band, the air, lies over a shaded cap of the Earth. A dot on top of the Earth is labelled you. A vertical arrow comes straight down through the band to the dot, labelled Sun overhead and 8 km. A horizontal arrow comes from the left, enters the band far away where the band meets the line, and runs along the band to the dot, labelled Sun on the horizon and 319 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,15 @@
+# The labels of figs/F5/f5-01-module.py in Vietnamese.
+# File, folder and package names stay as they are in the code.
+'examples/': 'examples/'
+'go.mod': 'go.mod'
+'fall/': 'fall/'
+'fall.go': 'fall.go'
+'fall\_test.go': 'fall\_test.go'
+'fallcsv/': 'fallcsv/'
+'fallcsv.go': 'fallcsv.go'
+'module github.com/tamnd/physics3-handbook/examples': 'module github.com/tamnd/physics3-handbook/examples'
+'package fall': 'package fall'
+'package main, a command': 'package main, một lệnh'
+'tests': 'kiểm thử'
+'imports': 'nhập'
+'A tree of folders and files. At the top is the folder examples, with the note: the module github.com/tamnd/physics3-handbook/examples. Under it are the file go.mod and the folder F5. Under F5 are two folders: fall, marked package fall, holding fall.go and fall_test.go; and fallcsv, marked package main, a command, holding fallcsv.go. An arrow labelled tests runs from fall_test.go to fall.go, and an arrow labelled imports runs from fallcsv.go to the folder fall.': 'Một cây thư mục và tệp. Trên cùng là thư mục examples, kèm ghi chú: module github.com/tamnd/physics3-handbook/examples. Dưới nó là tệp go.mod và thư mục F5. Dưới F5 có hai thư mục: fall, ghi package fall, chứa fall.go và fall_test.go; và fallcsv, ghi package main, một lệnh, chứa fallcsv.go. Một mũi tên ghi kiểm thử đi từ fall_test.go tới fall.go, và một mũi tên ghi nhập đi từ fallcsv.go tới thư mục fall.'

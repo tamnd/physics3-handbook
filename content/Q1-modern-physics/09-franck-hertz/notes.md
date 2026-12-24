@@ -16,11 +16,15 @@ The curve of the modern tube in this chapter comes from a paper in the American 
 
 A fluorescent lamp is a Franck-Hertz tube on a large scale. Electrons in mercury vapour at low pressure excite the atoms, and most of the light that the vapour gives out is the line at $\qty{253.7}{nm}$. A coating on the inside of the glass turns this ultraviolet into visible light. Without the coating the same lamp gives ultraviolet light that kills germs, and such lamps clean water and air.
 
+A neon sign is a tube of neon with electrodes at its ends and a voltage of some kilovolts. Electrons excite the 3p levels, and the falls to 3s give its red and orange light. Signs of other colours use other gases, or a coating like that of a fluorescent lamp.
+
+Strontium aluminate came out in 1996 [@matsuzawa1996]. Its afterglow was more than ten times brighter than that of zinc sulfide with copper and cobalt, the material of older watch dials. It also lasted far longer. It now lights emergency signs, traffic signs, dials and displays [@vandeneeckhout2010].
+
 Electron energy loss spectroscopy follows the same idea. A beam of electrons of one energy passes through a gas or a thin film. The energies that the electrons lose show the levels of the atoms, molecules or solids. Electron microscopes use it to tell elements apart in a sample.
 
 ## Other books
 
-Krane describes the experiment beside Bohr's model [@krane2019]. Eisberg and Resnick give the tube and the curve in more detail [@eisberg1985]. The level energies and the lines of mercury are in the NIST Atomic Spectra Database [@kramida2026].
+Krane describes the experiment beside Bohr's model [@krane2019]. Eisberg and Resnick give the tube and the curve in more detail [@eisberg1985]. The NIST Atomic Spectra Database lists the levels and the lines of mercury and neon and the ionization energies of the elements [@kramida2026]. The review of Van den Eeckhout and co-workers describes the glow of strontium aluminate and the open questions about its traps [@vandeneeckhout2010].
 
 ## Talk about it
 
@@ -32,4 +36,4 @@ Krane describes the experiment beside Bohr's model [@krane2019]. Eisberg and Res
 
 ## Where it goes
 
-The first three sections followed electrons through mercury vapour and read the spacing of the peaks. They linked it to the levels of mercury and to the line at $\qty{253.7}{nm}$. The slow rise of the spacing measured the mean free path. The later sections turn to the glow bands of neon and to the ionization energies of the elements. A home lab with a glow-in-the-dark sticker ends the chapter. Volume Q2 explains the names of the levels and the rules that forbid some jumps.
+The first three sections followed electrons through mercury vapour and read the spacing of the peaks. They linked it to the levels of mercury and to the line at $\qty{253.7}{nm}$. The slow rise of the spacing measured the mean free path. In neon the same steps became visible as glowing layers. The ionization energies of the elements showed the shells, and the sticker lab found a threshold for light. Volume Q2 explains the names of the levels, the rules that forbid some jumps and the subshells behind the small dips of $E_\mathrm{i}$. Chapter 10 sends silver atoms through a magnet and finds that the direction of an atom is quantized as well as its energy.
