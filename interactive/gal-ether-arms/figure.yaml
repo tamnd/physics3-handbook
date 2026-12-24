@@ -1,0 +1,78 @@
+# R1, chapter 1, fig:gal-arms. The two arms of length L of the apparatus in an ether wind of speed beta c, seen from
+# above in the frame of the laboratory, as der:gal-arms. The reader sets beta (0 to 0.6, the speed of the still
+# picture is 0.3) and turns the apparatus by phi, the angle between arm 1 and the wind; arm 2 is at phi + 90 degrees.
+# An arm at the angle a to the wind takes (2L/c) sqrt(1 - beta^2 sin^2 a) / (1 - beta^2) for its round trip, which
+# is eq:gal-t-parallel at a = 0 and eq:gal-t-perp at a = 90 degrees. The times are in units of 2L/c. The start
+# values beta = 0.3, phi = 0 give the still picture: 1.0989 and 1.0483.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the ether wind, <var>β</var> (units of <var>c</var>)"
+      vi: "Tốc độ gió ête, <var>β</var> (đơn vị <var>c</var>)"
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0.3
+  - key: phi
+    label:
+      en: "Angle of arm 1 to the wind, <var>φ</var> (°)"
+      vi: "Góc giữa nhánh 1 và gió, <var>φ</var> (°)"
+    min: 0
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: t1
+    label:
+      en: "Arm 1, <var>t</var><sub>1</sub>"
+      vi: "Nhánh 1, <var>t</var><sub>1</sub>"
+    unit: "× 2L/c"
+    digits: 4
+  - key: t2
+    label:
+      en: "Arm 2, <var>t</var><sub>2</sub>"
+      vi: "Nhánh 2, <var>t</var><sub>2</sub>"
+    unit: "× 2L/c"
+    digits: 4
+  - key: diff
+    label:
+      en: "Difference, <var>t</var><sub>1</sub> − <var>t</var><sub>2</sub>"
+      vi: "Hiệu, <var>t</var><sub>1</sub> − <var>t</var><sub>2</sub>"
+    unit: "× 2L/c"
+    digits: 4
+say:
+  still:
+    en: "No ether wind: both round trips take {t1} times 2L/c, and turning the apparatus changes nothing."
+    vi: "Không có gió ête: cả hai chuyến khứ hồi đều mất {t1} lần 2L/c, và xoay dụng cụ không làm thay đổi gì."
+  along:
+    en: "Arm 1 lies along a wind of {beta}c and takes {t1} times 2L/c; arm 2, across the wind, takes {t2}. The trip along the wind is longer by {diff} times 2L/c."
+    vi: "Nhánh 1 nằm dọc theo gió có tốc độ {beta}c và mất {t1} lần 2L/c; nhánh 2, nằm ngang gió, mất {t2}. Chuyến dọc theo gió dài hơn {diff} lần 2L/c."
+  turned:
+    en: "Turned by 90°: arm 2 now lies along the wind and takes {t2} times 2L/c, arm 1 takes {t1}. The difference {diff} has changed sign, so the fringes should move."
+    vi: "Xoay 90°: giờ nhánh 2 nằm dọc theo gió và mất {t2} lần 2L/c, nhánh 1 mất {t1}. Hiệu {diff} đã đổi dấu, nên các vân phải dịch đi."
+  equal:
+    en: "At 45° both arms make the same angle with the wind: both take {t1} times 2L/c, and the difference is zero."
+    vi: "Ở góc 45°, hai nhánh hợp với gió cùng một góc: cả hai đều mất {t1} lần 2L/c, và hiệu bằng không."
+  between:
+    en: "Arm 1 at {phi}° to the wind takes {t1} times 2L/c, arm 2 takes {t2}; the difference is {diff} times 2L/c."
+    vi: "Nhánh 1 hợp với gió góc {phi}° và mất {t1} lần 2L/c, nhánh 2 mất {t2}; hiệu là {diff} lần 2L/c."
+checks:
+  # the still picture, beta = 0.3 along: 1/0.91 and 1/sqrt(0.91)
+  - in: {}
+    out: {t1: 1.0989010989010988, t2: 1.0482848367219182, diff: 0.05061626217918058, say: along}
+  # the low end of the speed: no wind, at both ends of the angle
+  - in: {beta: 0}
+    out: {t1: 1, t2: 1, diff: 0, say: still}
+  - in: {beta: 0, phi: 90}
+    out: {t1: 1, t2: 1, diff: 0, say: still}
+  # the high end of the speed, beta = 0.6, at both ends of the angle: 1/0.64 and 0.8/0.64
+  - in: {beta: 0.6}
+    out: {t1: 1.5625, t2: 1.25, diff: 0.3125, say: along}
+  - in: {beta: 0.6, phi: 90}
+    out: {t1: 1.25, t2: 1.5625, diff: -0.3125, say: turned}
+  # at 45 degrees the two arms take the same time
+  - in: {beta: 0.6, phi: 45}
+    out: {t1: 1.4149039278339715, t2: 1.4149039278339715, diff: 0, say: equal}
+  # an angle in between
+  - in: {beta: 0.3, phi: 30}
+    out: {t1: 1.0864681282024828, t2: 1.0611652701004377, diff: 0.025302858102045134, say: between}

@@ -1,0 +1,95 @@
+# A1, chapter 11, fig:hub-ladder. The rungs of the distance ladder on one logarithmic scale of distance, as the still
+# program figs/A1/a1-11-ladder.py with the same data: radar of Venus (data/A1/planet-orbits), the Gaia parallaxes of
+# the 230 Cepheids of fig:hub-pl-gaia (data/A1/cepheids-gaia), and seven methods of the galaxies of Cosmicflows-4
+# (tully2023), from cf4-methods.csv of data/A1/cf4-hubble. The reader chooses a rung, from 1 at the bottom to 9 at
+# the top, and sees the rungs that it calibrates (red, with arrows) and those that give it its zero point (black).
+# The links follow sec:hub-distance-ladder and sec:hub-hubble-law; figure.js lists them. At the start the type Ia
+# supernovae are chosen: 1004 galaxies from 4.23 to 488.2 Mpc, with their zero point from the Cepheids and the tip
+# of the red giant branch.
+inputs:
+  - key: rung
+    label:
+      en: "Rung, from the bottom: 1 radar, 2 parallaxes, 3 Cepheids, 4 type Ia supernovae, 5 tip of the red giant branch, 6 masers, 7 surface brightness fluctuations, 8 Tully-Fisher, 9 fundamental plane"
+      vi: "Bậc, từ dưới lên: 1 radar, 2 thị sai, 3 sao Cepheid, 4 siêu tân tinh loại Ia, 5 đỉnh nhánh sao khổng lồ đỏ, 6 maser, 7 thăng giáng độ sáng bề mặt, 8 Tully-Fisher, 9 mặt phẳng cơ bản"
+    min: 1
+    max: 9
+    step: 1
+    start: 4
+readout:
+  - key: n
+    label:
+      en: "Objects measured"
+      vi: "Số thiên thể đo được"
+    unit: ""
+    digits: 0
+  - key: lglo
+    label:
+      en: "Nearest, log<sub>10</sub>(<var>d</var>/pc)"
+      vi: "Gần nhất, log<sub>10</sub>(<var>d</var>/pc)"
+    unit: ""
+    digits: 2
+  - key: lghi
+    label:
+      en: "Farthest, log<sub>10</sub>(<var>d</var>/pc)"
+      vi: "Xa nhất, log<sub>10</sub>(<var>d</var>/pc)"
+    unit: ""
+    digits: 2
+  - key: ncal
+    label:
+      en: "Rungs that it calibrates"
+      vi: "Số bậc mà nó hiệu chuẩn"
+    unit: ""
+    digits: 0
+say:
+  radar:
+    en: "Radar of Venus covers 0.28 to 1.72 au. It gives the astronomical unit in metres, the base line of every parallax. It calibrates the Gaia parallaxes."
+    vi: "Radar tới Sao Kim phủ từ 0,28 đến 1,72 au. Nó cho đơn vị thiên văn theo mét, đường đáy của mọi thị sai. Nó hiệu chuẩn các thị sai Gaia."
+  parallax:
+    en: "Gaia parallaxes put 230 Cepheids of the Galaxy at 0.71 to 8.8 kpc, the middle 90 percent at 0.97 to 5.0 kpc. Their base line comes from radar. With the masers they anchor the Cepheids and the tip of the red giant branch."
+    vi: "Thị sai Gaia đặt 230 sao Cepheid của Ngân Hà ở 0,71 đến 8,8 kpc, 90 phần trăm ở giữa ở 0,97 đến 5,0 kpc. Đường đáy của chúng đến từ radar. Cùng với maser, chúng neo sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
+  cepheids:
+    en: "Cosmicflows-4 has Cepheids in 69 galaxies, from 0.05 to 80 Mpc, the middle 90 percent at 0.71 to 43 Mpc. Their zero point comes from the anchors: the parallaxes, the masers and the eclipsing binaries of the Large Magellanic Cloud. They calibrate the type Ia supernovae and, through the zero point of Cosmicflows-4, three more rungs."
+    vi: "Cosmicflows-4 có sao Cepheid trong 69 thiên hà, từ 0,05 đến 80 Mpc, 90 phần trăm ở giữa ở 0,71 đến 43 Mpc. Điểm không của chúng đến từ các mốc neo: thị sai, maser và các sao đôi che khuất của Đám Mây Magellan Lớn. Chúng hiệu chuẩn siêu tân tinh loại Ia và, qua điểm không của Cosmicflows-4, ba bậc nữa."
+  snia:
+    en: "Type Ia supernovae give 1004 galaxies from 4.2 to 488 Mpc, the middle 90 percent at 29 to 330 Mpc. Their zero point comes from the Cepheids and the tip of the red giant branch. They reach far enough for H₀."
+    vi: "Siêu tân tinh loại Ia cho 1004 thiên hà từ 4,2 đến 488 Mpc, 90 phần trăm ở giữa ở 29 đến 330 Mpc. Điểm không của chúng đến từ sao Cepheid và đỉnh nhánh sao khổng lồ đỏ. Chúng đủ xa để đo H₀."
+  trgb:
+    en: "The tip of the red giant branch gives 446 galaxies from 0.24 to 21.6 Mpc, the middle 90 percent at 0.81 to 10.9 Mpc. It can replace the Cepheids: it takes its zero point from the anchors and calibrates the same rungs."
+    vi: "Đỉnh nhánh sao khổng lồ đỏ cho 446 thiên hà từ 0,24 đến 21,6 Mpc, 90 phần trăm ở giữa ở 0,81 đến 10,9 Mpc. Nó có thể thay sao Cepheid: nó lấy điểm không từ các mốc neo và hiệu chuẩn cùng các bậc đó."
+  masers:
+    en: "Water masers give the distances of 6 galaxies by geometry, from 7.6 to 132 Mpc. One of them, NGC 4258, is an anchor of the Cepheids and the tip of the red giant branch."
+    vi: "Maser hơi nước cho khoảng cách của 6 thiên hà bằng hình học, từ 7,6 đến 132 Mpc. Trong số đó, NGC 4258 là mốc neo của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
+  sbf:
+    en: "Surface brightness fluctuations give 469 galaxies from 0.58 to 97 Mpc, the middle 90 percent at 10.7 to 67.5 Mpc. Cosmicflows-4 puts them on the zero point of the Cepheids and the tip of the red giant branch."
+    vi: "Thăng giáng độ sáng bề mặt cho 469 thiên hà từ 0,58 đến 97 Mpc, 90 phần trăm ở giữa ở 10,7 đến 67,5 Mpc. Cosmicflows-4 đặt chúng lên điểm không của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
+  tf:
+    en: "The Tully-Fisher relation gives 12222 spirals from 1.6 to 500 Mpc, the middle 90 percent at 19 to 182 Mpc. Cosmicflows-4 puts them on the zero point of the Cepheids and the tip of the red giant branch."
+    vi: "Hệ thức Tully-Fisher cho 12222 thiên hà xoắn ốc từ 1,6 đến 500 Mpc, 90 phần trăm ở giữa ở 19 đến 182 Mpc. Cosmicflows-4 đặt chúng lên điểm không của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
+  fp:
+    en: "The fundamental plane gives 42223 galaxies from 7.8 to 804 Mpc, the middle 90 percent at 89 to 467 Mpc. Cosmicflows-4 puts them on the zero point of the Cepheids and the tip of the red giant branch."
+    vi: "Mặt phẳng cơ bản cho 42223 thiên hà từ 7,8 đến 804 Mpc, 90 phần trăm ở giữa ở 89 đến 467 Mpc. Cosmicflows-4 đặt chúng lên điểm không của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
+checks:
+  # The start, fig:hub-ladder and sec:hub-distance-ladder: 1004 supernovae from 4.23 to 488.2 Mpc, calibrated by the
+  # Cepheids (3) and the tip of the red giant branch (5).
+  - in: {}
+    out: {n: 1004, lo: 4230000, hi: 488200000, cal: "", from: "3,5", ncal: 0, say: snia}
+  # The caption: radar of Venus covers 0.28 to 1.72 au, and calibrates the parallaxes.
+  - in: {rung: 1}
+    out: {n: 1, cal: "2", from: "", ncal: 1, say: radar}
+  # The 230 Cepheids by parallax, from 0.71 to 8.8 kpc; they calibrate the Cepheids and the tip.
+  - in: {rung: 2}
+    out: {n: 230, lo: 709.72, hi: 8771.93, cal: "3,5", from: "1", say: parallax}
+  # The 69 Cepheid galaxies: 95 percent within 43 Mpc, the farthest at 80 Mpc.
+  - in: {rung: 3}
+    out: {n: 69, p95: 43390000, hi: 80430000, cal: "4,7,8,9", from: "2,6", ncal: 4, say: cepheids}
+  - in: {rung: 5}
+    out: {n: 446, cal: "4,7,8,9", from: "2,6", say: trgb}
+  - in: {rung: 6}
+    out: {n: 6, lo: 7590000, hi: 131830000, cal: "3,5", from: "", say: masers}
+  - in: {rung: 7}
+    out: {n: 469, from: "3,5", say: sbf}
+  - in: {rung: 8}
+    out: {n: 12222, from: "3,5", say: tf}
+  # The fundamental plane reaches 800 Mpc, the top of the ladder.
+  - in: {rung: 9}
+    out: {n: 42223, hi: 803900000, from: "3,5", say: fp}

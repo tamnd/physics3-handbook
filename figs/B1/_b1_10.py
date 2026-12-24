@@ -149,3 +149,79 @@ def air_mass(z_deg: float) -> float:
 
 assert round(air_mass(0), 6) == 1 and round(air_mass(90), 1) == 39.9 and round(air_mass(90) * H_KM) == 319
 assert round(tau(450), 3) == 0.223 and round(math.exp(-40 * tau(550)), 4) == 0.0183
+
+
+def ray_turn(b: float, n: float, k: int = 1) -> float:
+    """The turning D in degrees of a ray that enters a round drop at the height b (a fraction of the radius) and is
+    reflected k times inside, eq:col-deviation for k = 1."""
+    ti = math.asin(b)
+    tr = math.asin(b / n)
+    return math.degrees(k * math.pi + 2 * ti - 2 * (k + 1) * tr)
+
+
+def bow(n: float, k: int = 1) -> tuple[float, float, float]:
+    """The rainbow ray of k reflections, eq:col-bow-k: (theta_i, theta_r, angle from the antisolar point) in degrees.
+    For k = 1 the angle is 180 - D; for k = 2 it is D - 180."""
+    ti = math.acos(math.sqrt((n * n - 1) / (k * k + 2 * k)))
+    tr = math.asin(math.sin(ti) / n)
+    d = math.degrees(k * math.pi + 2 * ti - 2 * (k + 1) * tr)
+    return math.degrees(ti), math.degrees(tr), abs(180.0 - d) if k < 3 else 360.0 - d
+
+
+assert round(ray_turn(0.5, 1.333), 1) == 151.9 and round(180 - ray_turn(0.3, 1.333), 1) == 17.1
+assert round(180 - ray_turn(0.8, 1.333), 1) == 41.3 and round(180 - ray_turn(1.0, 1.333), 1) == 14.4
+assert round(bow(1.333)[2], 1) == 42.1 and round(bow(n_water(700))[2], 1) == 42.4
+assert round(bow(n_water(400))[2], 1) == 40.6
+assert round(bow(1.333, 2)[2], 1) == 50.9 and round(bow(n_water(700), 2)[2], 1) == 50.2
+assert round(bow(n_water(400), 2)[2], 1) == 53.6 and round(bow(1.333, 3)[2], 1) == 41.7
+assert round(bow(1.33151)[2], 1) == 42.3 and round(bow(1.33749)[2], 1) == 41.4
+
+
+def drop_path(b: float, n: float, k: int = 1, r: float = 1.0, centre=(0.0, 0.0), flip: bool = False):
+    """The path of a ray of sunlight that travels in +x at the height b r above the centre of a round drop and is
+    reflected k times inside: the k + 2 points where it meets the surface, and the unit vector of the ray that
+    leaves. flip mirrors the drawing in the line y = 0 through the centre (a ray that enters below the centre)."""
+    ti = math.asin(b)
+    tr = math.asin(b / n)
+    s = -1.0 if flip else 1.0
+    pts = []
+    for j in range(k + 2):
+        a = math.pi - ti - j * (math.pi - 2 * tr)
+        pts.append((centre[0] + r * math.cos(a), centre[1] + s * r * math.sin(a)))
+    d = math.radians(ray_turn(b, n, k))
+    return pts, (math.cos(d), -s * math.sin(d))
+
+
+_p, _u = drop_path(0.8608, 1.333)
+assert abs(_p[0][1] - 0.8608) < 1e-9 and round(math.degrees(math.atan2(-_u[1], -_u[0])), 1) == 42.1
+
+
+def xyz(lam: int) -> tuple[float, float, float]:
+    """The CIE colour matching functions of 2 degrees from the cone curves, with the matrix of CIE 170-2 (equation
+    14 of Stockman and Rider 2023)."""
+    l, m, s = CONES[lam]
+    return (1.94735469 * l - 1.41445123 * m + 0.36476327 * s, 0.68990272 * l + 0.34832189 * m, 1.93485343 * s)
+
+
+def chroma(lam: int) -> tuple[float, float]:
+    """The chromaticity (x, y) of a pure line at lam nm."""
+    X, Y, Z = xyz(lam)
+    return X / (X + Y + Z), Y / (X + Y + Z)
+
+
+_W = [sum(xyz(k)[i] for k in CONES) for i in range(3)]
+WHITE = (_W[0] / sum(_W), _W[1] / sum(_W))
+assert abs(WHITE[0] - 1 / 3) < 0.001 and abs(WHITE[1] - 1 / 3) < 0.001
+assert [round(v, 4) for v in chroma(630) + chroma(530) + chroma(465)] == [0.6991, 0.3009, 0.1709, 0.8062, 0.1264,
+                                                                          0.0604]
+assert [round(v, 4) for v in chroma(580)] == [0.5181, 0.4818]
+
+
+def band(lo: int, hi: int) -> tuple[float, float, float]:
+    """The responses of the L, M and S cones to equal power at each wavelength from lo to hi nm (rows of the table),
+    as fractions of their responses to the whole table."""
+    tot = [sum(CONES[k][i] for k in CONES) for i in range(3)]
+    return tuple(sum(CONES[k][i] for k in CONES if lo <= k <= hi) / tot[i] for i in range(3))
+
+
+assert [round(v, 3) for v in band(500, 595)] == [0.689, 0.806, 0.034]

@@ -1,0 +1,51 @@
+# B1, chapter 10, fig:col-cone. The Sun at the height h above the horizon puts the antisolar point h below it. The
+# first bow is a circle about that point, from 40.6° (violet) to 42.4° (red), and the second bow from 50.2° (red) to
+# 53.6° (violet) (sec:col-rainbow). The top of each stands above the horizon by its outer angle less h, and sinks out
+# of sight when h passes it. The reader sets h; the readout gives the height of the top of each bow, or nothing when
+# it is below the horizon. Left: the side view of the still picture, with the upper edges of the two cones. Right:
+# the sky as the observer sees it, angles from the antisolar point drawn to scale. The still picture is h = 20°.
+inputs:
+  - key: h
+    label:
+      en: "Height of the Sun above the horizon, <var>h</var> (°)"
+      vi: "Độ cao của Mặt Trời trên đường chân trời, <var>h</var> (°)"
+    min: 0
+    max: 60
+    step: 1
+    start: 20
+readout:
+  - key: top
+    label:
+      en: "top of the first bow"
+      vi: "đỉnh của cầu vồng thứ nhất"
+    unit: "°"
+    digits: 1
+  - key: top2
+    label:
+      en: "top of the second bow"
+      vi: "đỉnh của cầu vồng thứ hai"
+    unit: "°"
+    digits: 1
+say:
+  both:
+    en: "The top of the first bow stands {top}° above the horizon, and the second bow reaches {top2}°. Between them lies the dark band."
+    vi: "Đỉnh của cầu vồng thứ nhất ở cao {top}° trên đường chân trời, và cầu vồng thứ hai lên tới {top2}°. Giữa chúng là dải tối."
+  second:
+    en: "The first bow lies below the horizon. Only the top of the faint second bow shows, {top2}° up."
+    vi: "Cầu vồng thứ nhất nằm dưới đường chân trời. Chỉ còn thấy đỉnh của cầu vồng thứ hai mờ, ở cao {top2}°."
+  none:
+    en: "Both bows lie below the horizon, so from flat ground you see no rainbow."
+    vi: "Cả hai cầu vồng nằm dưới đường chân trời, nên từ mặt đất phẳng bạn không thấy cầu vồng nào."
+# fig:col-cone: the Sun 20° up. chk:col-rainbow 2: the Sun 30° up puts the top of the first bow 12.4° up.
+# ex:col-sun-height: at sunset the top is 42.4° up; the noon Sun of Hanoi in winter, 45.6° up, leaves no first bow.
+checks:
+  - in: {h: 20}
+    out: {top: 22.4, top2: 33.6, say: both}
+  - in: {h: 30}
+    out: {top: 12.4, say: both}
+  - in: {h: 0}
+    out: {top: 42.4, top2: 53.6, say: both}
+  - in: {h: 45.6}
+    out: {top: null, top2: 8, say: second}
+  - in: {h: 55}
+    out: {top: null, top2: null, say: none}

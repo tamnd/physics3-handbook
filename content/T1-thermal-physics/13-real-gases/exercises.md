@@ -63,3 +63,33 @@ Three sealed tubes of carbon dioxide stand in a bath at \qty{20}{°C}, where the
 ::: exercise exr:rgs-flat {level=3 kind=derivation}
 Near the critical point put $V_\mathrm{r} = 1 + v$ with a small $v$. (a) Show from @eq:rgs-reduced that on the critical isotherm $p_\mathrm{r} - 1 \approx -\tfrac32v^3$. (b) How much must the pressure of carbon dioxide rise to squeeze it by \qty{10}{\%} from the critical point? What would an ideal gas need? (c) A tube of carbon dioxide at its critical point is \qty{10}{cm} high. Its own weight makes the pressure at the bottom higher. By about how much do the densities at the top and at the bottom differ?
 :::
+
+## Two numbers from measurements
+
+::: exercise exr:rgs-two-readings {level=2 kind=data}
+Three readings of Andrews at \qty{35.5}{°C} are, as molar volume and pressure, \qty{304.5}{cm^3/mol} at \qty{57.6}{bar}, \qty{156.2}{cm^3/mol} at \qty{77.6}{bar} and \qty{110.5}{cm^3/mol} at \qty{82.4}{bar}. The gas was at \qty{308.7}{K}. (a) Use @eq:rgs-a-of-b with $b = 42$ and \qty{44}{cm^3/mol} for the second and the third reading. Find by a straight line the $b$ at which the two give the same $a$. (b) Find the critical temperature from this pair of constants. (c) The first and the second reading give $b = \qty{50.4}{cm^3/mol}$ and $a = \qty{0.403}{Pa.m^6/mol^2}$ in the same way. Which critical temperature do they predict? What do you learn from the difference?
+:::
+
+## The Joule-Thomson effect
+
+::: exercise exr:rgs-cool-or-warm {level=1 kind=computation}
+At \qty{300}{K} and low pressure $\mu_\mathrm{JT}$ is 0.21 for nitrogen, 1.08 for carbon dioxide, $-0.063$ for helium and $-0.030$ for hydrogen, in kelvins per bar. (a) Each gas goes through a valve from 11 to \qty{1}{bar}. Find the change of the temperature. (b) Hydrogen at \qty{350}{bar} and \qty{300}{K} leaks from the tank of a car. Estimate the temperature of the jet. (c) Hydrogen needs about \qty{850}{K} to catch fire in air without a spark. Can the Joule-Thomson effect light the leak?
+:::
+
+::: exercise exr:rgs-valve-or-vacuum {level=2 kind=computation}
+One mole of nitrogen at \qty{300}{K} and \qty{200}{bar} fills \qty{131.8}{cm^3}. It expands to about \qty{1}{bar} without taking in heat. Use $U = \tfrac52RT - a/V_\mathrm{m}$. (a) It rushes into an empty vessel. Find the change of its temperature. (b) It flows through a valve instead. Find the change now, with $p_2V_2 = RT_2$ on the far side. (c) Why is the gas from the valve the warmer one? Compare (b) with the measured \qty{269}{K}.
+:::
+
+::: exercise exr:rgs-precooling {level=2 kind=computation}
+A liquefier like that in @fig:rgs-linde takes in nitrogen at \qty{200}{bar} that another machine has cooled to \qty{200}{K}. The gas that flows back leaves at the same \qty{200}{K} and \qty{1}{bar}. The enthalpies at \qty{200}{K} are \qty{3.65}{kJ/mol} at \qty{200}{bar} and \qty{5.80}{kJ/mol} at \qty{1}{bar}. (a) Find the share that turns to liquid. (b) How many moles must be squeezed for one mole of liquid, here and in @ex:rgs-linde? (c) What would the same balance say for a gas that is warmer than its inversion temperature?
+:::
+
+::: exercise exr:rgs-inversion-curve {level=3 kind=derivation}
+The peaks of the lines in @fig:rgs-isenthalps form the inversion curve. (a) Show from @eq:rgs-jt-state that for a van der Waals gas it obeys $(1 - b/V_\mathrm{m})^2 = RTb/(2a)$. (b) Show that in reduced units the curve is
+$$ p_\mathrm{r} = 24\sqrt{3T_\mathrm{r}} - 12T_\mathrm{r} - 27 . $$
+(c) Where does it meet $p = 0$, and where is its highest point? (d) Put in nitrogen, with $T_\mathrm{c} = \qty{126.2}{K}$ and $p_\mathrm{c} = \qty{34.0}{bar}$, and compare with the measured curve in @fig:rgs-exr-inversion.
+:::
+
+::: figure fig:rgs-exr-inversion {fig=t1-13-exr-inversion width=0.85}
+The inversion curve of nitrogen, for @exr:rgs-inversion-curve. The dots are measured [@lemmon2026]. The line is the van der Waals equation.
+:::

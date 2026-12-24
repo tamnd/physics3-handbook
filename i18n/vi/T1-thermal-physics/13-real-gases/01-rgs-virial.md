@@ -1,7 +1,7 @@
 ---
 title: Khác khí lí tưởng bao xa
 source: content/T1-thermal-physics/13-real-gases/01-rgs-virial.md
-source_hash: "93ea962b"
+source_hash: "ddbc1575"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ $$ Z = \frac{pV_\mathrm{m}}{RT} . $$ {#eq:rgs-z}
 Nó không có đơn vị, và bằng 1 với khí lí tưởng. Ở áp suất và nhiệt độ cho trước, chất khí chiếm thể tích gấp $Z$ lần khí lí tưởng.
 :::
 
-Cái tên này có từ lâu và hơi không may. $Z$ không cho biết chất khí dễ nén tới đâu, như hệ số nén đẳng nhiệt của Chương 11. Nó chỉ so sánh chất khí với khí lí tưởng. Hiđrô trong bình nói trên có $Z = 1{,}47$. Nó cần chỗ rộng gấp 1,47 lần so với phương trình đơn giản, nên bình chứa được ít hơn.
+Cái tên này có từ lâu và hơi không may. $Z$ không cho biết chất khí dễ nén tới đâu, như hệ số nén đẳng nhiệt của Chương 11. Nó chỉ so sánh chất khí với khí lí tưởng. Hiđrô trong bình nói trên có $Z = 1{,}47$. Nó cần chỗ rộng gấp 1,47 lần so với phương trình đơn giản, nên bình chứa được ít hơn. @fig:rgs-z so sánh năm chất khí ở cùng một nhiệt độ.
 
 ::: figure fig:rgs-z {fig=t1-13-z width=1}
 Hệ số nén của năm chất khí ở \qty{300}{K} theo áp suất [@lemmon2026]. (a) Tới \qty{600}{bar}. Đường của cacbon điôxit rơi thẳng xuống ở \qty{67}{bar}, nơi khí hoá lỏng. (b) Khoảng \qty{50}{bar} đầu tiên, vẽ với thang lớn hơn. Mọi đường đều xuất phát từ 1.
 :::
 
-@fig:rgs-z cho thấy hai kiểu diễn biến. Đường của heli và hiđrô đi lên ngay từ đầu. Đường của nitơ, metan và cacbon điôxit thoạt tiên đi xuống, rồi ở áp suất cao cũng đi lên. Có hai nguyên nhân cùng tác động, theo hai chiều ngược nhau.
+Có hai kiểu diễn biến. Đường của heli và hiđrô đi lên ngay từ đầu. Đường của nitơ, metan và cacbon điôxit thoạt tiên đi xuống, rồi ở áp suất cao cũng đi lên. Hai nguyên nhân cùng tác động, theo hai chiều ngược nhau.
 
 - *Lực hút.* Hai phân tử đi ngang qua nhau ở khoảng cách ngắn thì hút nhau. Các phân tử níu nhau lại một chút, nên chúng ép lên thành bình yếu hơn. Điều này làm $Z$ nhỏ đi.
 - *Kích thước.* Một phân tử chiếm chỗ, và không phân tử nào khác vào được chỗ ấy. Khoảng trống còn lại nhỏ hơn thể tích của bình, nên các phân tử đập vào thành thường xuyên hơn. Điều này làm $Z$ lớn lên.

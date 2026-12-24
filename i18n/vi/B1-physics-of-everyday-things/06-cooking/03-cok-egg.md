@@ -1,7 +1,7 @@
 ---
 title: Luộc trứng
 source: content/B1-physics-of-everyday-things/06-cooking/03-cok-egg.md
-source_hash: "5864fa1b"
+source_hash: "b30295ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Nhiệt độ ở tâm quả trứng mô hình $\qty{60}{g}$ trong nước sôi,
 Các protein của trứng đông lại ở những nhiệt độ khác nhau. Lòng đỏ sánh lại ở gần $\qty{63}{°C}$ tới $\qty{65}{°C}$, và trở nên cứng, bở khi đã đạt khoảng $\qty{85}{°C}$ [@vega2011]. Ta dùng hai quy ước cho mô hình. Quả trứng *luộc lòng đào* khi mép lòng đỏ, ở $r = 0{,}70\,R$, đạt $\qty{63}{°C}$. Lúc đó lòng trắng đã đông còn lòng đỏ bên trong vẫn lỏng. Quả trứng *luộc chín* khi tâm của nó đạt $\qty{85}{°C}$. @fig:cok-egg-profile vẽ nhiệt độ dọc theo quả trứng ở hai thời điểm đó.
 
 ::: figure fig:cok-egg-profile {fig=b1-06-egg-profile width=0.85 interactive=cok-egg}
-Nhiệt độ dọc theo quả trứng mô hình $\qty{60}{g}$ trong nước sôi, bắt đầu từ $\qty{4}{°C}$, theo khoảng cách tới tâm, tính từ @eq:cok-sphere-series. Đường trên ứng với thời gian luộc chín, $\qty{16.9}{min}$, và đường dưới ứng với thời gian luộc lòng đào, $\qty{4.8}{min}$. Đường nét đứt đánh dấu mép lòng đỏ, còn các đường chấm đánh dấu $\qty{63}{°C}$ và $\qty{85}{°C}$. Trong hình động, các thanh trượt đặt khối lượng quả trứng, nhiệt độ ban đầu của nó và nhiệt độ nước. Hai thời gian tính từ chuỗi đầy đủ, và mặt cắt quả trứng cho thấy chỗ nào đã trên $\qty{63}{°C}$ và trên $\qty{85}{°C}$ ở mỗi thời điểm.
+Nhiệt độ dọc theo quả trứng mô hình $\qty{60}{g}$ trong nước sôi, bắt đầu từ $\qty{4}{°C}$, theo khoảng cách tới tâm, tính từ @eq:cok-sphere-series. Đường trên ứng với thời gian luộc chín, $\qty{16.9}{min}$, và đường dưới ứng với thời gian luộc lòng đào, $\qty{4.8}{min}$. Đường nét đứt đánh dấu mép lòng đỏ, còn các đường chấm đánh dấu $\qty{63}{°C}$ và $\qty{85}{°C}$. Trong hình động, các thanh trượt đặt khối lượng quả trứng, nhiệt độ ban đầu của nó và nhiệt độ nước. Thời gian luộc lòng đào tính từ chuỗi đầy đủ, còn thời gian luộc chín tính từ @eq:cok-egg-time, như trong bài. Mặt cắt quả trứng cho thấy chỗ nào đã trên $\qty{63}{°C}$ và trên $\qty{85}{°C}$ ở mỗi thời điểm.
 :::
 
 ::: example ex:cok-egg-60 (Quả trứng 60 gam)

@@ -1,0 +1,101 @@
+# The notation of shelf R, Relativity and gravitation (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has the fields of notation/M.yaml and notation/T.yaml: latex, macro, meaning (in the words of the name of
+# its entry in quantities.yaml), concept (an id of concepts/R.yaml, or ""), volume (the volume and the chapter folder
+# where the symbol is first used) and local (true when the meaning holds only in that chapter).
+#
+# The source of the R1 entries is the notation table of docs/plan/volumes/R1.md, section 1. The symbols of each chapter
+# come in the pull request of the chapter. Several letters of R1 have other meanings on other shelves: beta, the
+# Lorentz factor gamma, lambda, L and u. notation/registry.yaml gives each of them a local meaning with the scope R1.
+# R1 writes the rapidity phi and uses eta only for the Minkowski metric, always with its two indices.
+
+conventions:
+  - The speed of light is c, from constants.yaml, and it is never set to 1 in a formula that gives a number.
+  - A boost is along the x axis unless the text says otherwise. The frame S' moves at +v along x relative to S, the axes are parallel, the origins meet at t = t' = 0, and the primed coordinates belong to S'.
+  - The letter v is the velocity of a frame and u the velocity of a body, so that a velocity in S' is u' and never v'.
+  - The interval has the signature (+,-,-,-), as in Taylor and Wheeler.
+  - Mass is the invariant mass; R1 never uses a mass that grows with speed.
+  - A spacetime diagram has x across and ct up, with equal scales, so that light runs at 45 degrees.
+  - Numbers use SI units with a space between the number and the unit. Particle energies are in electronvolts, as in the tables of the PDG.
+  - Readings that a lab did not measure are marked as simulated readings, in the text and in the caption.
+
+symbols:
+  # R1 Special Relativity, chapter 1
+  - latex: 'c'
+    macro: ""
+    meaning: speed of light in vacuum
+    concept: speed-of-light
+    volume: R1/01-the-problem
+    local: false
+  - latex: 'v'
+    macro: ""
+    meaning: velocity of one frame relative to another
+    concept: ""
+    volume: R1/01-the-problem
+    local: false
+  - latex: "x'"
+    macro: ""
+    meaning: position of an event on the x' axis of the frame S'
+    concept: galilean-transformation
+    volume: R1/01-the-problem
+    local: false
+  - latex: "t'"
+    macro: ""
+    meaning: time of an event in the frame S'
+    concept: galilean-transformation
+    volume: R1/01-the-problem
+    local: false
+  - latex: 'u'
+    macro: ""
+    meaning: velocity of a body
+    concept: ""
+    volume: R1/01-the-problem
+    local: false
+  - latex: "u'"
+    macro: ""
+    meaning: velocity of a body in the frame S'
+    concept: relative-velocity
+    volume: R1/01-the-problem
+    local: false
+  - latex: 'w'
+    macro: ""
+    meaning: velocity of a body after a collision
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'c_\mathrm{s}'
+    macro: ""
+    meaning: speed of sound in air
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: speed in units of the speed of light
+    concept: ""
+    volume: R1/01-the-problem
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: length
+    concept: ""
+    volume: R1/01-the-problem
+    local: false
+  - latex: 't_\parallel'
+    macro: ""
+    meaning: time of a round trip of light along the ether wind
+    concept: ether-wind
+    volume: R1/01-the-problem
+    local: true
+  - latex: 't_\perp'
+    macro: ""
+    meaning: time of a round trip of light across the ether wind
+    concept: ether-wind
+    volume: R1/01-the-problem
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: R1/01-the-problem
+    local: false

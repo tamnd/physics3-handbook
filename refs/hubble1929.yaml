@@ -1,0 +1,13 @@
+key: hubble1929
+type: article
+authors: [Edwin Hubble]
+title: "A relation between distance and radial velocity among extra-galactic nebulae"
+journal: Proceedings of the National Academy of Sciences
+volume: 15
+number: 3
+year: 1929
+pages: 168-173
+doi: 10.1073/pnas.15.3.168
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC522427/
+open: true
+note: The paper of the Hubble law. Table 1 (p. 169) gives the distances and velocities of 24 nebulae; the fit with the motion of the Sun gives K = 465 ± 50 km/s per million parsecs (p. 170), and Hubble takes 500 in round numbers. A1 Chapter 11 fits the table again (data set hubble1929).
