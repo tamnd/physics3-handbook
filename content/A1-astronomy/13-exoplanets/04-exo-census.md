@@ -31,7 +31,7 @@ Most planets found by Kepler are smaller than Neptune, which has four Earth radi
 The gap splits the small planets into two kinds. Below it are super-Earths, made of rock and iron. Above it are mini-Neptunes, with a core wrapped in a thick layer of hydrogen and helium. The likely cause is the heat of the star. Close to their stars, planets that start with a thin layer of gas lose it, and shrink below the gap.
 
 ::: figure fig:exo-valley {fig=a1-13-valley width=0.8}
-The number of planets in bins of radius, for the planets of Kepler with well measured stars, redrawn from the histogram of @fulton2017. Few planets lie between 1.5 and 2 Earth radii.
+The number of planets in bins of radius, for the 900 planets of Kepler with well measured stars in the sample of @fulton2017. Few planets lie between 1.5 and 2 Earth radii. Data: VizieR, catalogue J/AJ/154/109.
 :::
 
 ## Biases
