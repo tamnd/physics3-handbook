@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.16pt" height="140.61pt" viewBox="0 0 342.16 140.61">
-<!-- figure f4-09-harmonic from figs/F4/f4-09-harmonic.py, function harmonic_fig; no label -->
-<metadata id="m3-figure">{"name": "f4-09-harmonic", "source": "figs/F4/f4-09-harmonic.py", "function": "harmonic_fig", "labels": [], "sha256": "739c94db769bc3c51114b0e875ba5398e27b5c0d1abebdcdfffec389b51ea826", "sidecar": "84775efa4d00a8169a8db028e88f7c197594eb60855e1bf7cbfc5a95ff69ed1a", "alt": "(a) A sphere seen from a little above its equator, divided into eight patches by the equator and by two great circles through the poles; the patches are highlighted and grey by turns, like a beach ball of four panels cut also round its middle. (b) A curve against theta from 0 to 180 degrees: it starts at zero at the north pole, rises to 0.745, falls through zero at 90 degrees to -0.745 and returns to zero at the south pole."}</metadata>
+<!-- figure f4-09-harmonic from figs/F4/f4-09-harmonic.py, function harmonic_fig; fig:lgd-harmonic -->
+<metadata id="m3-figure">{"name": "f4-09-harmonic", "source": "figs/F4/f4-09-harmonic.py", "function": "harmonic_fig", "labels": ["fig:lgd-harmonic"], "sha256": "739c94db769bc3c51114b0e875ba5398e27b5c0d1abebdcdfffec389b51ea826", "sidecar": "84775efa4d00a8169a8db028e88f7c197594eb60855e1bf7cbfc5a95ff69ed1a", "alt": "(a) A sphere seen from a little above its equator, divided into eight patches by the equator and by two great circles through the poles; the patches are highlighted and grey by turns, like a beach ball of four panels cut also round its middle. (b) A curve against theta from 0 to 180 degrees: it starts at zero at the north pole, rises to 0.745, falls through zero at 90 degrees to -0.745 and returns to zero at the south pole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.76pt" height="114.77pt" viewBox="0 0 283.76 114.77">
-<!-- figure f4-09-lab-result from figs/F4/f4-09-lab-result.py, function result; no label -->
-<metadata id="m3-figure">{"name": "f4-09-lab-result", "source": "figs/F4/f4-09-lab-result.py", "function": "result", "labels": [], "sha256": "7b516f8bc114ed4d39d838c83b881daf2de9b0e5a53c325e4e663c92853f058e", "alt": "Three rows, H, Z and F, against the field from 0 to 50 microtesla. In each row the dot of the sample with its short bar sits on or next to the highlighted mark of the model: H near 38.2 against 38.8, Z near 24.9 against 24.2, F near 45.6 against 45.7. The open circles of the dipole by itself lie far to the left, near 29, 12 and 31."}</metadata>
+<!-- figure f4-09-lab-result from figs/F4/f4-09-lab-result.py, function result; fig:lgd-lab-result -->
+<metadata id="m3-figure">{"name": "f4-09-lab-result", "source": "figs/F4/f4-09-lab-result.py", "function": "result", "labels": ["fig:lgd-lab-result"], "sha256": "7b516f8bc114ed4d39d838c83b881daf2de9b0e5a53c325e4e663c92853f058e", "alt": "Three rows, H, Z and F, against the field from 0 to 50 microtesla. In each row the dot of the sample with its short bar sits on or next to the highlighted mark of the model: H near 38.2 against 38.8, Z near 24.9 against 24.2, F near 45.6 against 45.7. The open circles of the dipole by itself lie far to the left, near 29, 12 and 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
