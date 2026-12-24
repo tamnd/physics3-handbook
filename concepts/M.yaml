@@ -1611,3 +1611,39 @@
     vi: nhiễu xạ
   home: M2/12-interference/04-itf-diffraction
   prerequisites: [huygens-principle]
+- id: number-of-degrees-of-freedom
+  term:
+    en: number of degrees of freedom
+    vi: số bậc tự do
+  home: M3/01-constraints/01-cns-degrees-of-freedom
+  prerequisites: [degree-of-freedom, constraint]
+- id: generalized-coordinates
+  term:
+    en: generalized coordinates
+    vi: tọa độ suy rộng
+  forms:
+    en: [generalized coordinate]
+  home: M3/01-constraints/02-cns-generalized-coordinates
+  prerequisites: [number-of-degrees-of-freedom, position-vector]
+- id: configuration-space
+  term:
+    en: configuration space
+    vi: không gian cấu hình
+  home: M3/01-constraints/02-cns-generalized-coordinates
+  prerequisites: [generalized-coordinates]
+- id: holonomic-constraint
+  term:
+    en: holonomic constraint
+    vi: liên kết holonom
+  forms:
+    en: [holonomic constraints]
+  home: M3/01-constraints/03-cns-holonomic
+  prerequisites: [constraint, generalized-coordinates]
+- id: nonholonomic-constraint
+  term:
+    en: nonholonomic constraint
+    vi: liên kết không holonom
+  forms:
+    en: [nonholonomic constraints]
+  home: M3/01-constraints/04-cns-rolling
+  prerequisites: [holonomic-constraint, rolling-without-slipping]

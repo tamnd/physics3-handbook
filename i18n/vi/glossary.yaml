@@ -5788,3 +5788,83 @@ entries:
     home: F4
     source: university textbooks
     note: an upper bound on the lowest frequency from a guessed shape
+  # M3, chapter 1
+  - en: number of degrees of freedom
+    vi: số bậc tự do
+    home: M3
+    source: university textbooks
+    note: the number of coordinates of a system that remain free to change
+  - en: equation of constraint
+    vi: phương trình liên kết
+    home: M3
+    source: university textbooks
+  - en: generalized coordinate
+    vi: tọa độ suy rộng
+    home: M3
+    source: university textbooks
+    note: one of the n numbers that fix the positions of all the particles of a system
+  - en: generalized velocity
+    vi: vận tốc suy rộng
+    home: M3
+    source: university textbooks
+  - en: configuration space
+    vi: không gian cấu hình
+    home: M3
+    source: university textbooks
+  - en: holonomic constraint
+    vi: liên kết holonom
+    home: M3
+    source: university textbooks
+    note: a constraint that is an equation between the positions, and perhaps the time
+  - en: nonholonomic constraint
+    vi: liên kết không holonom
+    home: M3
+    source: university textbooks
+    note: a constraint on the velocities that no equation between the coordinates can replace
+  - en: rheonomic constraint
+    vi: liên kết không dừng
+    home: M3
+    source: university textbooks
+    note: a constraint whose equation contains the time
+  - en: scleronomic constraint
+    vi: liên kết dừng
+    home: M3
+    source: university textbooks
+    note: a constraint whose equation does not contain the time
+  - en: virtual displacement
+    vi: dịch chuyển ảo
+    home: M3
+    source: university textbooks
+  - en: principle of virtual work
+    vi: nguyên lí công ảo
+    home: M3
+    source: university textbooks
+  - en: "d'Alembert's principle"
+    vi: "nguyên lí d'Alembert"
+    home: M3
+    source: university textbooks
+  - en: Lagrange multiplier
+    vi: nhân tử Lagrange
+    home: M3
+    source: university textbooks
+  - en: double pendulum
+    vi: con lắc kép
+    home: M3
+    source: university textbooks
+  - en: spherical pendulum
+    vi: con lắc cầu
+    home: M3
+    source: university textbooks
+  - en: dumbbell
+    vi: quả tạ đôi
+    home: M3
+    source: university textbooks
+    note: two small balls joined by a thin rod
+  - en: torus
+    vi: mặt xuyến
+    home: M3
+    source: university textbooks
+  - en: four-bar linkage
+    vi: cơ cấu bốn thanh
+    home: M3
+    source: university textbooks

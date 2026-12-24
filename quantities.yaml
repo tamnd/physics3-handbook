@@ -6615,3 +6615,21 @@
   dim: M L^2 T^-2
   unit: J
   home: T1/10-free-energies
+
+# M3 Analytical Mechanics, chapter 1
+
+- symbol: 'n'
+  name: number of degrees of freedom of a system
+  dim: 1
+  unit: 1
+  home: M3/01-constraints
+- symbol: 'k'
+  name: number of independent equations of constraint
+  dim: 1
+  unit: 1
+  home: M3/01-constraints
+- symbol: '\psi'
+  name: heading of a rolling coin or of a car
+  dim: 1
+  unit: rad
+  home: M3/01-constraints

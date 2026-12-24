@@ -1061,3 +1061,9 @@ angle that a heater strip subtends: góc mà dải đốt chắn
 "time in units of the diffusion time, D t/L^2": thời gian theo đơn vị thời gian khuếch tán, D t/L^2
 entropy: entropy
 change of the entropy: độ biến thiên entropy
+
+# M3 Analytical Mechanics
+
+number of degrees of freedom of a system: số bậc tự do của một hệ
+number of independent equations of constraint: số phương trình liên kết độc lập
+heading of a rolling coin or of a car: hướng của một đồng xu lăn hay của một chiếc ô tô
