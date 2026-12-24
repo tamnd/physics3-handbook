@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F1 chapter 12, "Checking answers", part 1 (en, vi): the opening with the lowest point of the path of the Mars Climate Orbiter, as the navigators predicted it and as the board of inquiry found it, and three sections. The unit check: the small pushes of the orbiter filed in pound-force seconds and read as newton seconds, a factor of 4.45, and the fuel of the Gimli Glider of 1983, weighed with 1.77 pounds a litre in place of 0.805 kilograms, with the rule to convert at the start. Limiting cases, symmetry and sign: the range of a projectile at 0, 45 and 90 degrees and its symmetry about 45 degrees, the Atwood machine at its limits, the thin lens and the sign of a result. Is the size right?: the energy of a car checked by an estimate first, the neutrinos of OPERA that arrived 60.7 ns early, the bound of about $2 \times 10^{-9}$ from the neutrinos and the light of SN 1987A, and the loose cable that OPERA found in 2012. With 11 exercises, their solutions, the summary, the notes, 9 figures with their Vietnamese labels and 10 sources. The concepts `unit-check`, `limiting-case-check` and `order-of-magnitude-check` have their homes here, the symbols of the chapter are in notation/registry.yaml and quantities.yaml, and the plan of the chapter in docs/plan/volumes/F1.md gives the cases and the sources. The budget stays at the 16 pages of the plan until part 2. Part of #56.
+
 ## [0.1.23] - 2026-12-24
 
 ### Added

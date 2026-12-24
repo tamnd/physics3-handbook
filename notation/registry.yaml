@@ -287,6 +287,9 @@ symbols:
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the shift of a line of deuterium over the wavelength of hydrogen'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the part $(v - c)/c$'
   # E1 Electricity and Magnetism, chapter 3
   - latex: '\hat{\mathbf{n}}'
     macro: '\hat{\mathbf{n}}'
@@ -529,6 +532,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the contact angle, or the angle at the edge of a drop'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the angle of launch above the horizontal'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -675,6 +681,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmittance, and its values for s and p light'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the tension of the string, or the time of travel of light from a supernova'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -1299,6 +1308,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the concentration of the sugar'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the speed of light'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1761,6 +1773,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the distance from the slits to the screen'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the distance from CERN to the detector of OPERA'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3616,6 +3631,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the length of a step of a random walk'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the acceleration of the masses'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the power of the green line of a metamer
@@ -3693,6 +3711,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the speed of a plate or of a body in a fluid
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the speed of a projectile at launch, or the speed of a neutrino'
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -4812,6 +4833,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the reflectance; in the rings of Newton, the radius of the curved face of a lens'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the range of a projectile on level ground'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -5108,6 +5132,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the tension of a rubber band'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the focal length of a lens'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the frequency of light
@@ -7256,6 +7283,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the density'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the acceleration of free fall'
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
@@ -7311,6 +7341,9 @@ symbols:
       # S14 chapter 13, Newton's laws at work
       - scope: S14/13-laws-at-work
         meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the two masses of an Atwood machine'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
@@ -7322,6 +7355,9 @@ symbols:
       # S14 chapter 13, Newton's laws at work
       - scope: S14/13-laws-at-work
         meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the two masses of an Atwood machine'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'
@@ -8549,6 +8585,19 @@ symbols:
     volume: F1
   - latex: 'R_\mathrm{round}'
     meaning: 'the radius at which $h_\mathrm{max} = R$'
+    volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 12
+  - latex: 'd_\mathrm{o}'
+    meaning: 'the distance of the object from a lens'
+    volume: F1
+  - latex: 'd_\mathrm{i}'
+    meaning: 'the distance of the image from a lens'
+    volume: F1
+  - latex: 't_c'
+    meaning: 'the time that light takes over $L$'
+    volume: F1
+  - latex: '\delta t'
+    meaning: 'the time by which the neutrinos arrive early'
     volume: F1
   # E3 chapter 6, The Fresnel equations
   - latex: 'E_\parallel'
