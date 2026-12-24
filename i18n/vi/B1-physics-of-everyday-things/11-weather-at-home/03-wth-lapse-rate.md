@@ -1,7 +1,7 @@
 ---
 title: Không khí bốc lên
 source: content/B1-physics-of-everyday-things/11-weather-at-home/03-wth-lapse-rate.md
-source_hash: "cc8457aa"
+source_hash: "27483c18"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một khối khí bốc lên từ mặt đất ấm. Áp suất xung quanh nó g
 
 ## Gradien đoạn nhiệt khô
 
-Khối khí nguội nhanh tới đâu? T1 đã thấy rằng một khí lí tưởng biến đổi mà không trao đổi nhiệt thì giữ $pV^\gamma$ không đổi (@eq:hwk-adiabat). Dùng phương trình trạng thái khí lí tưởng $pV = nRT$ để khử $V$, điều này có nghĩa là $T$ tỉ lệ với $p^{(\gamma - 1)/\gamma}$. Khi đó một thay đổi nhỏ của áp suất làm nhiệt độ thay đổi
+Tốc độ đó suy ra từ T1. T1 đã thấy rằng một khí lí tưởng biến đổi mà không trao đổi nhiệt thì giữ $pV^\gamma$ không đổi (@eq:hwk-adiabat). Dùng phương trình trạng thái khí lí tưởng $pV = nRT$ để khử $V$, điều này có nghĩa là $T$ tỉ lệ với $p^{(\gamma - 1)/\gamma}$. Khi đó một thay đổi nhỏ của áp suất làm nhiệt độ thay đổi
 $$ \frac{\mathrm{d}T}{T} = \frac{\gamma - 1}{\gamma}\,\frac{\mathrm{d}p}{p} . $$
 Áp suất xung quanh khối khí giảm theo độ cao theo @eq:bol-hydrostatic, mà với không khí có một nhiệt độ thì có dạng $\mathrm{d}p/p = -Mg\,\mathrm{d}z/(RT)$. Khối khí và không khí xung quanh có nhiệt độ gần như nhau, nên hai $T$ triệt tiêu nhau:
 $$ \mathrm{d}T = -\frac{\gamma - 1}{\gamma}\,\frac{Mg}{R}\,\mathrm{d}z . $$

@@ -16,7 +16,7 @@ A parcel of air rises from warm ground. The pressure around it falls, so it expa
 
 ## The dry lapse rate
 
-How fast does it cool? T1 found that an ideal gas that changes without heat keeps $pV^\gamma$ fixed (@eq:hwk-adiabat). With the ideal gas law $pV = nRT$ to remove $V$, this means $T$ is proportional to $p^{(\gamma - 1)/\gamma}$. A small change of the pressure then changes the temperature by
+The rate comes from T1. It found that an ideal gas that changes without heat keeps $pV^\gamma$ fixed (@eq:hwk-adiabat). With the ideal gas law $pV = nRT$ to remove $V$, this means $T$ is proportional to $p^{(\gamma - 1)/\gamma}$. A small change of the pressure then changes the temperature by
 $$ \frac{\mathrm{d}T}{T} = \frac{\gamma - 1}{\gamma}\,\frac{\mathrm{d}p}{p} . $$
 The pressure around the parcel falls with the height by @eq:bol-hydrostatic, which for air of one temperature reads $\mathrm{d}p/p = -Mg\,\mathrm{d}z/(RT)$. The parcel and the air around it are at nearly the same temperature, so the two $T$ cancel:
 $$ \mathrm{d}T = -\frac{\gamma - 1}{\gamma}\,\frac{Mg}{R}\,\mathrm{d}z . $$

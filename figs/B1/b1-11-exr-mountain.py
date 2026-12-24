@@ -62,6 +62,6 @@ def mountain(c):
     c.text((-0.8, 1.12), "dew point 23 °C", pos="right")
     c.point((3.6, CREST * K), r=1.6)
     c.text((3.68, CREST * K - 0.04), "1700 m", pos="right")
-    c.text((6.3, 0.0), "0 m, ? °C", pos="below")
+    c.text((6.3, -0.17), "0 m, ? °C", pos="below")
     c.text((0.12, 0.62), "wind", pos="left")
     c.view(-0.95, 7.1, -0.5, 3.8)

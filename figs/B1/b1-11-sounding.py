@@ -22,7 +22,7 @@ L930 = [lev for lev in EVE if lev[0] == 930.0][0]
 DRY930 = G0[2] - GAMMA_D * (L930[1] - G0[1]) / 1000
 assert round(L930[1]) == 688 and L930[2] == 24.4 and round(DRY930, 1) == 24.3
 GD = dew_lapse(25.0, 28.0)
-STD = [(z, t) for z, t in STANDARD if z <= 18]
+STD = [(z, t) for z, t in STANDARD if z <= 16.3]
 
 ALT = ("Two graphs side by side. Left: height in kilometres, from 0 to 18, against temperature from minus 90 to 40 "
        "degrees Celsius. A solid line for the air over Hanoi on 15 July 2024 slopes up to the left from about 28 at "
@@ -43,7 +43,7 @@ def sounding(a, b):
     a.point((TROP[1], TROP[0]), r=1.5)
     a.text((TROP[1], TROP[0]), "tropopause", pos="right", halo=True)
     a.text((8, 9.0), "Hanoi", pos="right", halo=True)
-    a.text((-50, 9.0), "standard", pos="left", halo=True)
+    a.text((-8, 2.0), "standard", pos="left", halo=True)
     a.caption = "15 July 2024, 7:00"
     ph.plot_frame(b, 15, 35, 0, 2.0, x="T", xunit="°C", y="z", yunit="km", xticks=[15, 20, 25, 30, 35],
                   yticks=[0, 0.5, 1, 1.5, 2], yticklabels=["0", "0.5", "1", "1.5", "2"], grid=False)

@@ -53,5 +53,5 @@ def yagi(a, b):
         if r["gust"] is not None:
             b.point((d, r["gust"]), r=1.3, color="accent")
     b.text((7.97, 22.5), "gusts", pos="right", halo=True)
-    b.text((8.3, 9.0), "mean wind", pos="right", halo=True)
+    b.text((6.78, 8.0), "mean wind", pos="right", halo=True)
     b.caption = "the wind, 6 to 9 September 2024"
