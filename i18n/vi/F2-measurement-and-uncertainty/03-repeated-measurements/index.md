@@ -1,7 +1,7 @@
 ---
 title: Các phép đo lặp lại
 source: content/F2-measurement-and-uncertainty/03-repeated-measurements/index.md
-source_hash: "f4af3dd1"
+source_hash: "bda40368"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Treo một chiếc điện thoại trong túi zip vào một sợi dây, cho nó
 
 Chương 2 tìm độ bất định của một số đọc từ những gì bạn biết về dụng cụ. Độ phân giải của đồng hồ bấm giây, 0,01 s, gần như không cho bạn biết gì ở đây: độ tản lớn hơn nhiều, và nó đến từ bạn. Để biết độ lớn của nó, bạn phải lặp lại số đọc và nhìn vào độ trải.
 
-Chương này lấy giá trị trung bình làm kết quả và mô tả độ trải bằng độ lệch chuẩn thực nghiệm. Chương cho thấy khi nào giá trị trung bình của $n$ số đọc tốt hơn một số đọc $\sqrt{n}$ lần, như trong hình (b) của @fig:rep-opening. Đó là đánh giá loại A của độ bất định. Chương kết thúc với 29 giá trị khối lượng riêng của Trái Đất do Cavendish đo. Sau đó là một bài thực hành trong đó bạn bấm giờ một con lắc bằng tay và kiểm tra với điện thoại.
+Vì vậy ta lấy giá trị trung bình làm kết quả và mô tả độ trải bằng độ lệch chuẩn thực nghiệm. Khi nào giá trị trung bình của $n$ số đọc tốt hơn một số đọc $\sqrt{n}$ lần, như trong hình (b) của @fig:rep-opening? Ta tìm ra các điều kiện, và cùng với chúng là đánh giá loại A của độ bất định. Cuối chương là 29 giá trị khối lượng riêng của Trái Đất do Cavendish đo, và một bài thực hành trong đó bạn bấm giờ một con lắc bằng tay rồi đối chiếu với điện thoại.
 
 ## Mục tiêu
 

@@ -1,12 +1,12 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/T1-thermal-physics/00-front/01-t1-how-to-use.md
-source_hash: "574f9af7"
+source_hash: "8758afb8"
 translator: agent
 reviewed_by: ""
 ---
 
-Đậy kín một lọ thủy tinh chứa không khí ấm rồi để nó nguội. Nhiệt độ giảm thì áp suất trong lọ giảm theo một đường thẳng. Kéo dài đường ấy trên giấy tới áp suất bằng không, nó kết thúc gần \qty{-273}{°C}, một nhiệt độ mà chưa căn bếp nào từng có. Một cái lọ, một cảm biến rẻ tiền và một cây thước đã tìm ra nhiệt độ thấp nhất có thể có. Cuốn sách này bắt đầu từ những thí nghiệm như vậy, mà bạn làm được ở nhà. Từ đó nó dựng nên hai định luật: năng lượng không bao giờ mất đi, và entropy của tất cả những gì tham gia không bao giờ giảm. Hai định luật ấy cho biết vì sao cà phê nguội, vì sao một động cơ bỏ phí phần lớn nhiên liệu, và vì sao trên núi nước sôi sớm hơn. @fig:t1-chapter-graph cho thấy ba phần của cuốn sách và cách chúng phụ thuộc vào nhau.
+Đậy kín một lọ thủy tinh chứa không khí ấm rồi để nó nguội. Nhiệt độ giảm thì áp suất trong lọ giảm theo một đường thẳng. Kéo dài đường ấy trên giấy tới áp suất bằng không, nó kết thúc gần \qty{-273}{°C}, một nhiệt độ mà chưa căn bếp nào từng có. Một cái lọ, một cảm biến rẻ tiền và một cây thước đã tìm ra nhiệt độ thấp nhất có thể có. Cuốn sách này bắt đầu từ những thí nghiệm như vậy, mà bạn làm được ở nhà. Từ đó nó dựng nên hai nguyên lí: năng lượng không bao giờ mất đi, và entropy của tất cả những gì tham gia không bao giờ giảm. Hai nguyên lí ấy cho biết vì sao cà phê nguội, vì sao một động cơ bỏ phí phần lớn nhiên liệu, và vì sao trên núi nước sôi sớm hơn. @fig:t1-chapter-graph cho thấy ba phần của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:t1-chapter-graph {fig=t1-front-chapter-graph width=1 alt="Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Temperature and energy, with Chapters 1 to 5, is on the left, Part II The second law, with Chapters 6 to 9, in the middle, and Part III Thermodynamic potentials, with Chapters 10 to 14, on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}
 Mười bốn chương của cuốn sách này, chia làm ba phần. Một mũi tên từ phần này đến phần kia cho biết có một chương của phần sau dùng một chương của phần trước. Phần II cho chất khí của Phần I chạy qua các động cơ. Phần III dựa trên entropy của Phần II, và Chương 14 trở lại với các phân tử của Chương 2.
@@ -58,13 +58,13 @@ Trên trang web của cuốn sách, một số hình chuyển động được. 
 
 ## Các bài thực hành và bộ dụng cụ
 
-Bạn làm mười ba bài thực hành ở nhà, với đồ dùng trong bếp và một bộ dụng cụ nhỏ. @fig:t1-kit-map cho biết chương nào dùng món nào. Dụng cụ chính là DS18B20, một đầu đo nhiệt độ có vỏ thép. Nó nối với một mạch Arduino hoặc ESP32, và mạch gửi mỗi giây một số đo về máy tính của bạn. Bài thực hành của Chương 1 chỉ cách nối, và phần lớn các bài sau dùng nó theo cùng cách ấy. Bài thực hành của Chương 13 không cần dụng cụ nào: nó đọc các số đo mà Thomas Andrews công bố năm 1869 (@lab:rgs-andrews).
+Bạn làm mười ba bài thực hành ở nhà, với đồ dùng trong bếp và một bộ dụng cụ nhỏ. @fig:t1-kit-map cho biết chương nào dùng món nào. Dụng cụ chính là DS18B20, một đầu đo nhiệt độ có vỏ thép. Nó nối với một mạch Arduino hoặc ESP32, và mạch gửi mỗi giây một số đọc về máy tính của bạn. Bài thực hành của Chương 1 chỉ cách nối, và phần lớn các bài sau dùng nó theo cùng cách ấy. Bài thực hành của Chương 13 không cần dụng cụ nào: nó đọc các số đo mà Thomas Andrews công bố năm 1869 (@lab:rgs-andrews).
 
 ::: figure fig:t1-kit-map {fig=t1-front-kit-map width=1 alt="A grid with the nineteen items of the kit in rows and the fourteen chapters in columns. A dot marks each chapter that uses an item. The Arduino or ESP32 board and the temperature probes are used in Chapters 1 to 8, 11 and 12, and the board also in Chapter 10. The kettle is used in Chapters 1, 4 to 9 and 12. Chapter 13 has a data lab and uses no item."}
 Bộ dụng cụ của cuốn sách và các chương dùng mỗi món. Mạch, đầu đo, ấm đun nước và cái cân làm phần lớn công việc.
 :::
 
-Cả bộ dụng cụ giá khoảng 130 đô la Mỹ vào năm 2026. Ba món chiếm một nửa số tiền ấy: động cơ Stirling đồ chơi, công tơ cắm ổ điện và nhiệt kế hồng ngoại. Bạn có thể mượn chúng, hoặc cả nhóm dùng chung một bộ. Nếu bạn bỏ qua một bài thực hành, mục của nó vẫn cho một bộ số đo để bạn phân tích. Các số đo ấy là mô phỏng, và lần nào sách cũng nói rõ như vậy.
+Cả bộ dụng cụ giá khoảng 130 đô la Mỹ vào năm 2026. Ba món chiếm một nửa số tiền ấy: động cơ Stirling đồ chơi, công tơ cắm ổ điện và nhiệt kế hồng ngoại. Bạn có thể mượn chúng, hoặc cả nhóm dùng chung một bộ. Nếu bạn bỏ qua một bài thực hành, mục của nó vẫn cho một bộ số đọc để bạn phân tích. Các số đọc ấy là mô phỏng, và lần nào sách cũng nói rõ như vậy.
 
 Đây là những bài thực hành đầu tiên của bộ sách làm việc với nhiệt. Các quy tắc dưới đây áp dụng cho mọi bài, và mỗi bài thực hành tại nhà còn có hộp an toàn riêng:
 

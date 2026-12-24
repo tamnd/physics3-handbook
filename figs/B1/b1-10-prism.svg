@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.7pt" height="138.74pt" viewBox="0 0 327.7 138.74">
 <!-- figure b1-10-prism from figs/B1/b1-10-prism.py, function prism; fig:col-prism -->
-<metadata id="m3-figure">{"name": "b1-10-prism", "source": "figs/B1/b1-10-prism.py", "function": "prism", "labels": ["fig:col-prism"], "sha256": "02ee5a619720f92e3033225f5e80d981eda12bce69870844b404029e1215a8bf", "alt": "A triangle with its point up, a glass prism. A single line labelled white light comes from the lower left and enters the left face. Inside the prism it splits into three lines that leave the right face as a fan spreading down to the right. The top line is labelled red, 38.3°, and the bottom line is labelled violet, 39.8°; a middle line is labelled green."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-prism", "source": "figs/B1/b1-10-prism.py", "function": "prism", "labels": ["fig:col-prism"], "sha256": "3e4af132bc1223115dc1e0b78fb9d46c96df94b316c5c3e8f144198c84b71fa5", "alt": "A triangle with its point up, a glass prism. A single line labelled white light comes from the lower left and enters the left face. Inside the prism it splits into three lines that leave the right face as a fan spreading down to the right. The top line is labelled red, 38.3°, and the bottom line is labelled violet, 39.8°; a middle line is labelled green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
