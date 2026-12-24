@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the mass ratio $M/m_\mathrm{e}$'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the number of sorted outputs that a coverage interval holds, $pM$'
@@ -186,6 +189,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the order of a peak or a dip'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the coefficient of $\theta_0^2$ in the period of a pendulum, $1/16$ in theory'
@@ -614,6 +620,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the temperature'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the temperature'
@@ -1107,6 +1116,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the number of atoms per unit volume'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the rate of turning of Michelson''s mirror, in turns per second'
@@ -1544,6 +1556,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the cross-section of the exciting collisions'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the wave number of a line, in inverse micrometres in the formula of Edlén'
@@ -1609,6 +1624,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the distance from the cathode to the grid'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the length of a ramp or a board along it'
@@ -1747,6 +1765,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the mass of the atom'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the mass of the nucleus'
@@ -2215,6 +2236,9 @@ symbols:
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the coverage probability of an interval'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the pressure of the vapour'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the pressure at the base of a column'
@@ -2918,6 +2942,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the intercept of the line through the spacings'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the mass number'
@@ -3038,6 +3065,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the slope of the line through the spacings'
       - scope: B1/01-kicks-and-throws
         meaning: the spin parameter
       - scope: M2/07-travelling-waves
@@ -3782,6 +3812,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the mean free path'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the distance between the rotating and the fixed mirror'
@@ -4739,6 +4772,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the distance along the path of the electron'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the extension of a spring from its natural length'
@@ -5262,6 +5298,10 @@ symbols:
   - latex: 'P(k)'
     meaning: 'the probability of $k$ events in one interval'
     volume: F2
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the share of the electrons that go the distance $x$ without a hit'
   - latex: '\bar{k}'
     meaning: 'the mean of a set of counts'
     volume: F2
@@ -6084,10 +6124,18 @@ symbols:
     macro: 'a_1'
     meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
     volume: A1
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the linear coefficient of the parabola through the dips'
   - latex: 'a_2'
     macro: 'a_2'
     meaning: 'the semi-major axis of the orbit of the second star of a binary around the centre of mass'
     volume: A1
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the quadratic coefficient of the parabola through the dips'
   - latex: 't_{14}'
     macro: 't_{14}'
     meaning: 'the time from the first to the fourth contact of an eclipse'
@@ -6418,6 +6466,48 @@ symbols:
   - latex: '\sigma_\mathrm{fit}'
     macro: '\sigma_\mathrm{fit}'
     meaning: 'the uncertainty of a wavelength from the fit'
+    volume: Q1
+  # Q1 Modern Physics, chapter 9
+  - latex: '\Delta K'
+    macro: '\Delta K'
+    meaning: 'the kinetic energy given to the atom'
+    volume: Q1
+  - latex: 'E_\mathrm{x}'
+    macro: 'E_\mathrm{x}'
+    meaning: 'the excitation energy of the level that the collisions reach'
+    concept: excitation-energy
+    volume: Q1
+  - latex: 'K_\mathrm{th}'
+    macro: 'K_\mathrm{th}'
+    meaning: 'the threshold of an inelastic collision'
+    volume: Q1
+  - latex: 'V_\mathrm{a}'
+    macro: 'V_\mathrm{a}'
+    meaning: 'the accelerating voltage'
+    volume: Q1
+  - latex: '\phi_\mathrm{G}'
+    macro: '\phi_\mathrm{G}'
+    meaning: 'the work function of the grid'
+    volume: Q1
+  - latex: '\phi_\mathrm{K}'
+    macro: '\phi_\mathrm{K}'
+    meaning: 'the work function of the cathode'
+    volume: Q1
+  - latex: 'V_k'
+    macro: 'V_k'
+    meaning: 'the accelerating voltage of the peak or dip $k$'
+    volume: Q1
+  - latex: '\delta_k'
+    macro: '\delta_k'
+    meaning: 'the energy gained over one mean free path at the dip $k$'
+    volume: Q1
+  - latex: '\Delta V_k'
+    macro: '\Delta V_k'
+    meaning: 'the spacing of the dips $k - 1$ and $k$'
+    volume: Q1
+  - latex: '\Delta V_{1/2}'
+    macro: '\Delta V_{1/2}'
+    meaning: 'the value of the line through the spacings at $k = 1/2$'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -6865,6 +6955,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the ratio of lead-206 to lead-204 at the start'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the constant term of the parabola through the dips'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -8023,6 +8116,10 @@ symbols:
     macro: 'V_\mathrm{r}'
     meaning: 'the reduced molar volume, $V_\mathrm{m}/V_\mathrm{c}$'
     volume: T1
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the retarding voltage'
   - latex: 'F_\mathrm{c}'
     macro: 'F_\mathrm{c}'
     meaning: 'the Faraday constant, the charge of one mole of electrons'
