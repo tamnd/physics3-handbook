@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.86pt" height="167.97pt" viewBox="0 0 376.86 167.97">
-<!-- figure t1-14-miller-kusch from figs/T1/t1-14-miller-kusch.py, function miller_kusch; no label -->
-<metadata id="m3-figure">{"name": "t1-14-miller-kusch", "source": "figs/T1/t1-14-miller-kusch.py", "function": "miller_kusch", "labels": [], "sha256": "ce3b324e78403635b05bf1b9bcfcb15c660521bf0341bf96cb3c6fbba548f108", "sidecar": "b77804a51e07ef38449eee590f1c4a8e9ef74877c41f8d7a0b019dce7f913af2", "alt": "Two charts of the intensity from 0 to 20 against the speed over the speed at the peak, from 0 to 1.8. (a) Potassium: the points of runs 57 and 60 lie on a solid hill with its top at 1. The open points of run 31 lie a little to the right of it. (b) Thallium: the points of runs 99 and 97 lie on the same solid hill. In both charts a dashed and a dotted hill are wider, and the points miss them on both sides."}</metadata>
+<!-- figure t1-14-miller-kusch from figs/T1/t1-14-miller-kusch.py, function miller_kusch; fig:stt-miller-kusch -->
+<metadata id="m3-figure">{"name": "t1-14-miller-kusch", "source": "figs/T1/t1-14-miller-kusch.py", "function": "miller_kusch", "labels": ["fig:stt-miller-kusch"], "sha256": "ce3b324e78403635b05bf1b9bcfcb15c660521bf0341bf96cb3c6fbba548f108", "sidecar": "b77804a51e07ef38449eee590f1c4a8e9ef74877c41f8d7a0b019dce7f913af2", "alt": "Two charts of the intensity from 0 to 20 against the speed over the speed at the peak, from 0 to 1.8. (a) Potassium: the points of runs 57 and 60 lie on a solid hill with its top at 1. The open points of run 31 lie a little to the right of it. (b) Thallium: the points of runs 99 and 97 lie on the same solid hill. In both charts a dashed and a dotted hill are wider, and the points miss them on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

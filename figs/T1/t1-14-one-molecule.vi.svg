@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.5pt" height="145.95pt" viewBox="0 0 310.5 145.95">
-<!-- figure t1-14-one-molecule from figs/T1/t1-14-one-molecule.py, function one_molecule; no label -->
-<metadata id="m3-figure">{"name": "t1-14-one-molecule", "source": "figs/T1/t1-14-one-molecule.py", "function": "one_molecule", "labels": [], "sha256": "c9475534293c6fdf2bd9f37909ff1cfa269a0426cb0becc1d23daaa9182dce71", "sidecar": "e4a715a1fc35429b7b14e953abbd3ca179562c2063dee8fc49267f2be56bb454", "alt": "A line of steps against the number of hits from 0 to 60. It starts at 1 and jumps up or down at every hit, between 0.26 and 2.10 times the most likely speed. A dashed line marks the root-mean-square speed at 1.22, and the steps lie now above it and now below."}</metadata>
+<!-- figure t1-14-one-molecule from figs/T1/t1-14-one-molecule.py, function one_molecule; fig:stt-one-molecule -->
+<metadata id="m3-figure">{"name": "t1-14-one-molecule", "source": "figs/T1/t1-14-one-molecule.py", "function": "one_molecule", "labels": ["fig:stt-one-molecule"], "sha256": "c9475534293c6fdf2bd9f37909ff1cfa269a0426cb0becc1d23daaa9182dce71", "sidecar": "e4a715a1fc35429b7b14e953abbd3ca179562c2063dee8fc49267f2be56bb454", "alt": "A line of steps against the number of hits from 0 to 60. It starts at 1 and jumps up or down at every hit, between 0.26 and 2.10 times the most likely speed. A dashed line marks the root-mean-square speed at 1.22, and the steps lie now above it and now below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

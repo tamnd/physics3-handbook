@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.53pt" height="159.09pt" viewBox="0 0 300.53 159.09">
-<!-- figure t1-14-lab-readings from figs/T1/t1-14-lab-readings.py, function readings; no label -->
-<metadata id="m3-figure">{"name": "t1-14-lab-readings", "source": "figs/T1/t1-14-lab-readings.py", "function": "readings", "labels": [], "sha256": "d91e39dddb016dd5f62832dc34e0da247052049bd34f24047c244e7fc4da710f", "alt": "A bar chart of the number of beads against the speed from 0 to 36 centimetres per second, in steps of 4. The bars are 21, 71, 63, 45, 30, 6, 3 and 1 high. A solid curve, the law for a plane, follows them with its top near 8. A dashed curve, the law for a gas, starts lower and has a higher top near 10."}</metadata>
+<!-- figure t1-14-lab-readings from figs/T1/t1-14-lab-readings.py, function readings; fig:stt-lab-readings -->
+<metadata id="m3-figure">{"name": "t1-14-lab-readings", "source": "figs/T1/t1-14-lab-readings.py", "function": "readings", "labels": ["fig:stt-lab-readings"], "sha256": "d91e39dddb016dd5f62832dc34e0da247052049bd34f24047c244e7fc4da710f", "alt": "A bar chart of the number of beads against the speed from 0 to 36 centimetres per second, in steps of 4. The bars are 21, 71, 63, 45, 30, 6, 3 and 1 high. A solid curve, the law for a plane, follows them with its top near 8. A dashed curve, the law for a gas, starts lower and has a higher top near 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.56pt" height="152.11pt" viewBox="0 0 378.56 152.11">
-<!-- figure t1-14-lab-setup from figs/T1/t1-14-lab-setup.py, function lab_setup; no label -->
-<metadata id="m3-figure">{"name": "t1-14-lab-setup", "source": "figs/T1/t1-14-lab-setup.py", "function": "lab_setup", "labels": [], "sha256": "77abb182ce944c31ec890c850178913516e4d12327c4998b70068dfebe3c3283", "sidecar": "0a0d688fea695e33b0ff8f3603bbf5b7ae703215601536dfa48684c118eb5306", "alt": "(a) From the side: two stacks of books stand on a table, and two strips of wood lie across them. A phone on the strips looks down. Between the stacks lies a tray with a low rim and a layer of small beads. A double arrow shows that the tray is shaken from side to side. (b) A tray from above with a ruler of 10 centimetres along one side. Twelve open circles are joined by arrows of different lengths and directions to twelve filled circles."}</metadata>
+<!-- figure t1-14-lab-setup from figs/T1/t1-14-lab-setup.py, function lab_setup; fig:stt-lab-setup -->
+<metadata id="m3-figure">{"name": "t1-14-lab-setup", "source": "figs/T1/t1-14-lab-setup.py", "function": "lab_setup", "labels": ["fig:stt-lab-setup"], "sha256": "77abb182ce944c31ec890c850178913516e4d12327c4998b70068dfebe3c3283", "sidecar": "0a0d688fea695e33b0ff8f3603bbf5b7ae703215601536dfa48684c118eb5306", "alt": "(a) From the side: two stacks of books stand on a table, and two strips of wood lie across them. A phone on the strips looks down. Between the stacks lies a tray with a low rim and a layer of small beads. A double arrow shows that the tray is shaken from side to side. (b) A tray from above with a ruler of 10 centimetres along one side. Twelve open circles are joined by arrows of different lengths and directions to twelve filled circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.26pt" height="161.6pt" viewBox="0 0 297.26 161.6">
-<!-- figure t1-14-beam-law from figs/T1/t1-14-beam-law.py, function beam_law; no label -->
-<metadata id="m3-figure">{"name": "t1-14-beam-law", "source": "figs/T1/t1-14-beam-law.py", "function": "beam_law", "labels": [], "sha256": "e31a645f0702114c21c9f50252bee703cc2bd432c0ea0012008aae656316daef", "alt": "Three hills of the same height 1 against the speed in units of the most likely speed, from 0 to 3. The solid one, in the oven, has its top at 1. The dashed one, in the beam, has its top at 1.22. The dash-dotted one, behind the drum, has its top at 1.41 and lies to the right of the others. A dotted line runs down from each top."}</metadata>
+<!-- figure t1-14-beam-law from figs/T1/t1-14-beam-law.py, function beam_law; fig:stt-beam-law -->
+<metadata id="m3-figure">{"name": "t1-14-beam-law", "source": "figs/T1/t1-14-beam-law.py", "function": "beam_law", "labels": ["fig:stt-beam-law"], "sha256": "e31a645f0702114c21c9f50252bee703cc2bd432c0ea0012008aae656316daef", "alt": "Three hills of the same height 1 against the speed in units of the most likely speed, from 0 to 3. The solid one, in the oven, has its top at 1. The dashed one, in the beam, has its top at 1.22. The dash-dotted one, behind the drum, has its top at 1.41 and lies to the right of the others. A dotted line runs down from each top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
