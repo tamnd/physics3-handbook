@@ -28,6 +28,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - T1 Thermal Physics, chapters 1 to 3 (en, vi) (Part of #101): six moving figures that the text named and the book did not have. `tem-zero` follows the pressure of a gas down to absolute zero for any filling, `gas-isotherms` moves a piston on an isotherm, `gas-box` ties a pressure gauge to the number and the speed of the molecules, `gas-wall-hits` turns single hits into a steady push, `gas-tyre` reads a tyre on the next morning, and `hwk-pv-path` compares the work and the heat on many paths between the same two states.
 - T1 Thermal Physics, chapters 1 and 3 (en, vi) (Part of #101): the other seven moving figures. `tem-probe-lag` shows how long to wait for a probe, `tem-isotherms` moves two systems that stay in equilibrium, `tem-scales` compares four thermometers with the gas scale, and `tem-gas-limit` brings five gas thermometers together. `hwk-stirred-cup` warms one cup by heat and one by work, `hwk-paddle` runs Joule's falling weights, and `hwk-four-processes` keeps the account of the energy along four paths. Every moving figure that the volume names now has its folder.
 
+### Fixed
+
+- T1 Thermal Physics, chapters 1 to 4 (en, vi) (Part of #101), after a reading of both languages from the first page to the last solution. Three physics statements are corrected: helium at 1000 K leaves the Moon at once for about four atoms in ten, not for most of them; helium in a fire piston gets hotter than air because its molar heat capacity is smaller; and the jar of chapter 1 is below the pressure of the room, so a leak lets air in. The rest are counts, captions and sentences that did not read well.
+
 ### Changed
 
 - A1 chapters 8 and 11 (vi): the terms of chapter 10 (vùng phình, nhánh xoắn ốc, độ tắt sáng, độ dư màu) in the text and the figure labels of chapter 11, part 1, and "độ tắt sáng" in the summary of chapter 8.

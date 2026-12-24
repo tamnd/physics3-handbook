@@ -22,7 +22,7 @@ trong đó con số $T_\mathrm{tp}$ là một lựa chọn, được chọn đ�
 
 ## Mọi chất khí, mọi lượng khí nạp
 
-Bây giờ hãy làm phép thử mà @sec:tem-thermometers đã làm với bạch kim và cặp nhiệt điện. Nạp khí nitơ vào bầu đến áp suất $p_\mathrm{tp} = \qty{100}{kPa}$ tại điểm ba và đặt bầu vào một bể dầu được khuấy, giữ ở một nhiệt độ ổn định gần \qty{100}{°C}. Rồi làm như vậy với các chất khí khác, và với ít khí hơn trong bầu, để $p_\mathrm{tp}$ là 50 hoặc \qty{25}{kPa}. Bảng cho các số đọc $T^*$. Chúng được tính từ các hệ số virial thứ hai đo được của các chất khí, mà Chương 13 giải thích [@dymond1980]. Một nhiệt kế khí cẩn thận cho cùng các con số đó.
+Bây giờ hãy làm phép thử mà @sec:tem-thermometers đã làm với bạch kim và cặp nhiệt điện. Nạp khí nitơ vào bầu đến áp suất $p_\mathrm{tp} = \qty{100}{kPa}$ tại điểm ba và đặt bầu vào một bể dầu được khuấy, giữ ở một nhiệt độ ổn định gần \qty{100}{°C}. Rồi làm như vậy với các chất khí khác, và với ít khí hơn trong bầu, để $p_\mathrm{tp}$ là 50 hoặc \qty{25}{kPa}. Bảng cho các số đọc $T^*$. Chúng được tính từ các hệ số virial thứ hai đo được của các chất khí, mà Chương 13 giải thích [@dymond1980]. Một phép đo cẩn thận bằng nhiệt kế khí cho cùng các con số đó.
 
 | Chất khí | $p_\mathrm{tp} = \qty{100}{kPa}$ | $p_\mathrm{tp} = \qty{50}{kPa}$ | $p_\mathrm{tp} = \qty{25}{kPa}$ |
 | --- | --- | --- | --- |
