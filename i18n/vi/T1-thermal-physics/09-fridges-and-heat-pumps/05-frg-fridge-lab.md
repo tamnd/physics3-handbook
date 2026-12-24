@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hệ số hiệu năng của tủ lạnh gia đình"
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/05-frg-fridge-lab.md
-source_hash: "e59a5329"
+source_hash: "7e908ac3"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Số đọc mô phỏng của @lab:frg-fridge-cop. (a) Nhiệt độ của nư�
 
 *Các sai số.* Công tơ đọc theo bước \qty{0.01}{kW.h}, nên phần thêm \qty{0.24}{kW.h} có thể lệch khoảng \qty{0.01}{kW.h}, cỡ \qty{4}{\%}. Mức dùng nền là chỗ đáng ngờ hơn. Nó thay đổi theo căn bếp và theo số lần mở cửa, và chênh \qty{0.02}{kW.h} trong một ngày làm $K_\mathrm{fr}$ lệch khoảng 0,1. Vậy tủ lạnh có $K_\mathrm{fr} = 1{,}6 \pm 0{,}1$.
 
-*So với giới hạn.* Khoang tủ ở gần \qty{5}{°C} và căn bếp ở gần \qty{21}{°C}. Theo @eq:sdl-fridge-limit, tủ lạnh thuận nghịch giữa hai nhiệt độ ấy sẽ đạt $278{,}15/16 = 17{,}4$. Chất lỏng của tủ lạnh thật chạy lạnh hơn khoang tủ và ấm hơn căn bếp nhiều. Với chất lỏng như thế, chu trình lí tưởng của @ex:frg-isobutane cho 2,75. Tủ lạnh đạt khoảng \qty{57}{\%} mức ấy. Phần còn lại mất ở máy nén, động cơ của nó và hơi ấm của @sec:frg-vapour-compression.
+*So với giới hạn.* Khoang tủ ở \qty{4}{°C} và căn bếp ở gần \qty{20}{°C}. Theo @eq:sdl-fridge-limit, tủ lạnh thuận nghịch giữa hai nhiệt độ ấy sẽ đạt $277{,}15/16 = 17{,}3$. Chất lỏng của tủ lạnh thật chạy lạnh hơn khoang tủ và ấm hơn căn bếp nhiều. Với chất lỏng như thế, chu trình lí tưởng của @ex:frg-isobutane cho 2,75. Tủ lạnh đạt khoảng \qty{57}{\%} mức ấy. Phần còn lại mất ở máy nén, động cơ của nó và hơi ấm của @sec:frg-vapour-compression.
 
 ::: check chk:frg-fridge-lab
 1. Vì sao phải đo mức dùng nền của tủ lạnh trước khi cho nước vào?

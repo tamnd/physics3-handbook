@@ -49,7 +49,7 @@ Find the chance that 100 coins show exactly 50 heads, and the chance that they s
 $$ \Omega(100, 50) = \frac{100!}{50!\,50!} = 1.009 \times 10^{29} , $$
 so $P = 1.009 \times 10^{29}/(1.268 \times 10^{30}) = 0.0796$. About one throw in 13 has exactly 50 heads. A hundred heads are a single microstate, and $P = 1/2^{100} = 7.9 \times 10^{-31}$.
 
-*Check.* The Universe is about $4.4 \times 10^{17}$ seconds old. Throw all the coins once in each of those seconds, and the chance to see 100 heads at least once is $3.5 \times 10^{-13}$. No law forbids it. It just does not happen.
+*Check.* The Universe is about $4.4 \times 10^{17}$ seconds old. Throw all the coins once in each of those seconds, and the chance to see 100 heads at least once is $3.5 \times 10^{-13}$. No law forbids it. It does not happen.
 :::
 
 ## Why large numbers look certain
