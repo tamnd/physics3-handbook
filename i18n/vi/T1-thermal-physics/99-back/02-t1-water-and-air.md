@@ -1,7 +1,7 @@
 ---
 title: Nước, không khí và các thang nhiệt độ
 source: content/T1-thermal-physics/99-back/02-t1-water-and-air.md
-source_hash: "32dd5b7d"
+source_hash: "279b0cf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Các bài thực hành và ví dụ của cuốn sách này dùng nước và kh
 | áp suất hơi bão hòa | \qty{2.339}{kPa} | dưới \qty{0.02}{\%} | [@lemmon2026; @iapws2018] |
 | nhiệt hóa hơi riêng $L_\mathrm{v}$ | \qty{2453.5}{kJ/kg} | \qty{0.4}{kJ/kg} | [@lemmon2026; @iapws2003unc] |
 
-Nhiệt dung thay đổi một chút theo nhiệt độ. Phần lớn các ví dụ của cuốn sách lấy \qty{4186}{J/(kg.K)}, giá trị ở gần \qty{17}{°C}, khác với bảng \qty{0.05}{\%}. Chương 5 lấy độ dẫn nhiệt ở \qty{300}{K}, nơi nó bằng \qty{0.613}{W/(m.K)} [@bergman2011].
+Nhiệt dung thay đổi một chút theo nhiệt độ. Phần lớn các ví dụ của cuốn sách lấy \qty{4186}{J/(kg.K)}, giá trị ở gần \qty{17}{°C}, khác với bảng \qty{0.05}{\%}.
 
 Vài tính chất thuộc về những trạng thái khác:
 

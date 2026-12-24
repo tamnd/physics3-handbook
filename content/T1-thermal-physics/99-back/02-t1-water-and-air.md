@@ -17,7 +17,7 @@ The labs and the examples of this book use water and air again and again. This p
 | vapour pressure | \qty{2.339}{kPa} | below \qty{0.02}{\%} | [@lemmon2026; @iapws2018] |
 | latent heat of vaporisation $L_\mathrm{v}$ | \qty{2453.5}{kJ/kg} | \qty{0.4}{kJ/kg} | [@lemmon2026; @iapws2003unc] |
 
-The heat capacity changes a little with the temperature. Most examples of the book take \qty{4186}{J/(kg.K)}, the value near \qty{17}{°C}, which differs from the table by \qty{0.05}{\%}. Chapter 5 takes the conductivity at \qty{300}{K}, where it is \qty{0.613}{W/(m.K)} [@bergman2011].
+The heat capacity changes a little with the temperature. Most examples of the book take \qty{4186}{J/(kg.K)}, the value near \qty{17}{°C}, which differs from the table by \qty{0.05}{\%}.
 
 Some properties belong to another state:
 
