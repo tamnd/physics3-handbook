@@ -38,7 +38,7 @@ phbFigure("pst-light-clock", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", b = v.beta;
-      function n(x, d) { var s = Number(x).toFixed(d); return vi ? s.replace(".", ",") : s; }
+      var n = t.num;                                   // the decimal mark and the minus sign of the page
       var top = Y0 - S * L, half = S * b * C * m.T / 2;   // px, the shift of the clock in half a tick
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       // the clock at rest
