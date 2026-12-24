@@ -355,6 +355,9 @@ symbols:
     concept: electric-potential-energy
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the potential energy of a system, $U_g + U_s$'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'a uniform random number between 0 and 1'
@@ -1075,6 +1078,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the mass of a body'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the mass of a body'
@@ -1721,6 +1727,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the length of a pendulum'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the distance from the cathode to the grid'
@@ -3312,6 +3321,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the mechanical energy of a system, $K + U_g + U_s$'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'an energy, or the energy of a fuel'
@@ -3615,6 +3627,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the kinetic energy of a body'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the slope of the Hubble law that Hubble fitted together with the motion of the Sun'
@@ -9171,3 +9186,13 @@ symbols:
     macro: 't_\perp'
     meaning: 'the time of a round trip of light across the ether wind'
     volume: R1
+  # S15 Energy, Momentum and Rotation, chapter 4
+  - latex: 'E_\text{th}'
+    macro: 'E_\text{th}'
+    meaning: 'the thermal energy of a system'
+    concept: thermal-energy-s15
+    volume: S15
+  - latex: '\Delta E_\text{th}'
+    macro: '\Delta E_\text{th}'
+    meaning: 'the change of the thermal energy of a system'
+    volume: S15
