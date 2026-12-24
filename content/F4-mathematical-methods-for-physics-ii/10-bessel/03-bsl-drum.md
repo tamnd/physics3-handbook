@@ -8,7 +8,7 @@ A string has its frequencies set by its two ends. A drum head has one rim, a cir
 
 The angle part is $\cos n\varphi$ or $\sin n\varphi$, and the radial part must be finite at the centre, so it is $J_n(kr)$. The rim $r = a$ is held still, so $J_n(ka) = 0$. Then $ka$ must be a zero of $J_n$, $ka = j_{n,k}$. With $k = \omega/c$ the modes of the head are
 $$ u_{n,k} = J_n\!\left(\frac{j_{n,k}\,r}{a}\right)\bigl(A\cos n\varphi + B\sin n\varphi\bigr)\cos\omega_{n,k}t , \qquad \omega_{n,k} = \frac{j_{n,k}\,c}{a} . $$ {#eq:bsl-drum-modes}
-Each of them is a **membrane mode**: the whole head swings at one frequency, with the shape fixed and only its height changing in time. The frequency is $f_{n,k} = j_{n,k}c/(2\pi a)$. A larger head or a slacker one is lower, as a longer or slacker string is. The ratios of the frequencies do not depend on $a$ or $c$. They are the ratios of the zeros, $1$, $1.593$, $2.136$, $2.295$ and so on, the odd numbers of @fig:bsl-opening.
+Each of them is a **membrane mode**: the whole head swings at one frequency, with the shape fixed and only its height changing in time. The frequency is $f_{n,k} = j_{n,k}c/(2\pi a)$. A larger head or a slacker one is lower, as a longer or slacker string is. The ratios of the frequencies do not depend on $a$ or $c$. They are the ratios of the zeros, $1$, $1.593$, $2.136$, $2.295$ and so on, the strange numbers of @fig:bsl-opening.
 
 For $n \ge 1$ each frequency holds two modes, with $\cos n\varphi$ and with $\sin n\varphi$. The second is the first turned by half the angle between two neighbouring nodal diameters. On a perfect head the two have the same frequency. On a real head a small unevenness splits the pair into two close frequencies, and the tone beats.
 

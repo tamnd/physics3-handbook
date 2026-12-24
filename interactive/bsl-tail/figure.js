@@ -70,7 +70,7 @@ phbFigure("bsl-tail", (function () {
         out.push(ln("tick", X(t), YB, X(t), YB - 4), tx("num", X(t), YB + 13, String(t)));
       });
       [-0.5, 0, 0.5, 1].forEach(function (t) {
-        out.push(ln("tick", X0, Y(t), X0 + 4, Y(t)), tx("num", X0 - 4, Y(t) + 3.5, minus(String(t)), "end"));
+        out.push(ln("tick", X0, Y(t), X0 + 4, Y(t)), tx("num", X0 - 4, Y(t) + 3.5, minus(String(t)).replace(".", tr.lang === "vi" ? "," : "."), "end"));
       });
       for (k = 0; k <= 1200; k++) {
         s = 30 * k / 1200; xs.push(s); js.push(jn(n, s)); fs.push(s > 0 ? far(n, s) : 1e9);

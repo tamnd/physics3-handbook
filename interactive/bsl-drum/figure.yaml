@@ -5,7 +5,7 @@ inputs:
   - key: n
     label:
       en: "Order <var>n</var>"
-      vi: "Bậc <var>n</var>"
+      vi: "Cấp <var>n</var>"
     min: 0
     max: 3
     step: 1

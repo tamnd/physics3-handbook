@@ -1,7 +1,7 @@
 ---
 title: Sợi xích và cái lon
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/04-bsl-chain-cylinder.md
-source_hash: "30552770"
+source_hash: "6950619e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với sợi xích dài \qty{80}{cm}, tần số thấp nhất là $f_1 = (2{,}40
 
 Tỉ số $f_2/f_1 = 5{,}5201/2{,}4048 = 2{,}295$ là tỉ số giữa hai mode $(0, 2)$ và $(0, 1)$ của trống. Đó không phải chuyện tình cờ. Đặt $x = Lr^2/a^2$ vào @eq:stl-chain. Khi đó $x\,\partial_x = \tfrac{1}{2}r\,\partial_r$, và phương trình của sợi xích trở thành
 $$ \frac{\partial^2 u}{\partial t^2} = \frac{ga^2}{4L}\,\frac{1}{r}\frac{\partial}{\partial r}\Bigl(r\,\frac{\partial u}{\partial r}\Bigr) , $$
-tức phương trình sóng của một mặt trống tròn có chuyển động không phụ thuộc góc. Sợi xích là một mặt trống nhìn dọc theo một bán kính, với độ cao trên sợi xích tăng theo bình phương khoảng cách tới tâm (@fig:bsl-chain). Chân sợi xích là tâm mặt trống, còn cái móc là vành. Gần chân, sợi xích chùng, và độ lệch của nó đổi chậm theo độ cao. Căn bậc hai trong @eq:bsl-chain kéo giãn đoạn đổi chậm ấy ra.
+tức phương trình sóng của một mặt trống tròn có chuyển động không phụ thuộc góc. Sợi xích là một mặt trống nhìn dọc theo một bán kính, với độ cao trên sợi xích tăng theo bình phương khoảng cách tới tâm (@fig:bsl-chain). Chân sợi xích là tâm mặt trống, còn cái móc là vành. Gần chân, sợi xích chùng và cong nhiều nhất. Căn bậc hai trong @eq:bsl-chain kéo giãn đoạn ấy ra, nên khi vẽ theo $r$, chân sợi xích phẳng như tâm của mặt trống.
 
 ::: figure fig:bsl-chain {fig=f4-10-chain width=1}
 Sợi xích treo như một mặt trống. (a) Mode 1 (màu nhấn) và mode 2 (nét đứt) của một sợi xích dài \qty{80}{cm}, với độ cao tính từ đầu dưới vẽ theo chiều dọc và độ lệch sang ngang. Mode 2 đứng yên tại \qty{15.2}{cm} (chấm). (b) Cũng hai hình dạng ấy theo $r/a = \sqrt{x/L}$: đó là phần theo bán kính $J_0(2{,}4048\,r/a)$ và $J_0(5{,}5201\,r/a)$ của hai mode $(0, 1)$ và $(0, 2)$ của trống, với điểm đứng yên tại $r/a = 0{,}436$.

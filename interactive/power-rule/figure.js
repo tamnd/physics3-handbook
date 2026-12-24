@@ -45,7 +45,7 @@ phbFigure("power-rule", (function () {
       out.push(tx("lab", 8, 16, "(a) " + it("y") + " = " + it("x") + '<tspan class="sup" dy="-4">' + it("p") +
         '</tspan><tspan dy="4">' + (vi ? ", trục logarit" : ", log axes") + "</tspan>", "start"));
       out.push(ln("axis", AX0, AY0, AX1, AY0), ln("axis", AX0, AY0, AX0, AY1));
-      [[-1, "0.5"], [0, "1"], [1, "2"]].forEach(function (k) {
+      [[-1, t.num(0.5, 1)], [0, "1"], [1, "2"]].forEach(function (k) {
         out.push(ln("tick", AX(k[0]), AY0, AX(k[0]), AY0 + 4), tx("num", AX(k[0]), AY0 + 15, k[1]));
       });
       [[-3, "1/8"], [-2, "1/4"], [-1, "1/2"], [0, "1"], [1, "2"], [2, "4"], [3, "8"]].forEach(function (k) {

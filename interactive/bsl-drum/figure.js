@@ -105,7 +105,7 @@ phbFigure("bsl-drum", (function () {
       // (b) the shape along phi = 0
       out.push(ln("axis", BX0, BB, BX1 + 6, BB), ln("axis", BX0, BB, BX0, BT - 6), ln("grid", BX0, PY(0), BX1, PY(0)));
       [0, 0.5, 1].forEach(function (t) {
-        out.push(ln("tick", PX(t), BB, PX(t), BB - 4), tx("num", PX(t), BB + 13, String(t)));
+        out.push(ln("tick", PX(t), BB, PX(t), BB - 4), tx("num", PX(t), BB + 13, String(t).replace(".", tr.lang === "vi" ? "," : ".")));
       });
       [-1, 0, 1].forEach(function (t) {
         out.push(ln("tick", BX0, PY(t), BX0 + 4, PY(t)), tx("num", BX0 - 4, PY(t) + 3.5, minus(String(t)), "end"));

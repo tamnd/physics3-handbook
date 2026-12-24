@@ -1,0 +1,33 @@
+source: content/M3-analytical-mechanics/volume.yaml
+source_hash: "2295dd60"
+translator: agent
+reviewed_by: ""
+code: M3
+title: Cơ học giải tích
+description: >-
+  Một hạt cườm trên vòng dây, một con quay và một hành tinh đều tuân theo các định luật Newton, nhưng viết các lực tác dụng lên mỗi vật sớm trở thành việc nặng nhọc. Lagrange và Hamilton đã tìm ra một cách tốt hơn. Trong tập sách này bạn mô tả một hệ bằng đúng số con số mà nó cần, viết một hàm của các con số đó, và đọc chuyển động từ hàm ấy. Những lực chỉ có việc giữ hạt cườm trên sợi dây không bao giờ xuất hiện. Bạn sẽ thấy rằng mỗi đối xứng của một hệ cho một đại lượng không đổi, rằng một vật chuyển động theo con đường làm cho tác dụng dừng, và rằng chuyển động của nhiều hạt là một dòng chảy trong không gian pha giữ nguyên thể tích. Bạn kiểm tra các ý tưởng ở nhà, với một cân treo hành lí và các ròng rọc, một con lắc kép làm từ thước kẻ, một cái vòng gắn trên máy khoan cầm tay, một con quay hồi chuyển đồ chơi và các cảm biến của điện thoại, hay với dữ liệu thật về sự tán xạ của hạt alpha và sự lắc lư của Trái Đất. Cuối sách, cùng các phương pháp đó mô tả các trường, và dẫn tới cơ học lượng tử.
+slug: analytical-mechanics
+level: undergraduate
+year: 2
+budget: 540
+# The budget of the plan, docs/plan/volumes/M3.md: chapters of 486 pages and an apparatus of 54 pages, against the 460 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [M2, F4]
+math3: [N4, A2]
+units: SI
+status: draft
+# lean_lib: M3 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-constraints
+  - 02-the-lagrangian
+  - 03-hamiltons-principle
+  - 04-symmetry-and-conservation
+  - 05-central-forces-and-scattering
+  - 06-small-oscillations
+  - 07-rigid-bodies
+  - 08-tops-and-gyroscopes
+  - 09-hamiltons-equations
+  - 10-poisson-brackets
+  - 11-liouvilles-theorem
+  - 12-hamilton-jacobi
+  - 13-adiabatic-invariants
+  - 14-from-particles-to-fields

@@ -1,0 +1,12 @@
+key: pepe2021
+type: article
+authors: [F. Pepe, S. Cristiani, R. Rebolo, others]
+title: ESPRESSO at VLT. On-sky performance and first results
+journal: Astronomy & Astrophysics
+volume: 645
+year: 2021
+pages: A96
+doi: 10.1051/0004-6361/202038306
+url: "https://arxiv.org/abs/2010.00316"
+open: true
+note: "The spectrograph ESPRESSO on the Very Large Telescope, which aims at a precision of 0.1 m/s. A1 Chapter 13 cites it in sec:exo-wobble."

@@ -2,7 +2,7 @@
 title: Bessel functions
 ---
 
-Pluck a guitar string and you hear one clear note. Its overtones sit at 2, 3 and 4 times the lowest frequency, and the ear hears them as one pitch. Tap a drum head of the same size and you hear a thud with only a hint of pitch. The overtones of an ideal drum head sit at 1.593, 2.136 and 2.295 times the lowest (@fig:bsl-opening). Where do these odd numbers come from? And why does a telescope with a round mirror spread each star into a small disc with faint rings?
+Pluck a guitar string and you hear one clear note. Its overtones sit at 2, 3 and 4 times the lowest frequency, and the ear hears them as one pitch. Tap a drum head of the same size and you hear a thud with only a hint of pitch. The overtones of an ideal drum head sit at 1.593, 2.136 and 2.295 times the lowest (@fig:bsl-opening). Where do these numbers come from? And why does a telescope with a round mirror spread each star into a small disc with faint rings?
 
 ::: figure fig:bsl-opening {fig=f4-10-opening width=1}
 The first six modes of an ideal drum head, a round membrane held at its rim. (a) Each mode seen from above at one moment: the parts that are up (accent) and down (grey), with the nodal lines between them (thin). Under each mode are its numbers $(n, k)$ and its frequency over the lowest. (b) The frequencies of the first ten modes over the lowest (accent dots), against the harmonics 1, 2, 3 and 4 of a string with the same lowest note (grey lines). No mode above the lowest falls on a harmonic.

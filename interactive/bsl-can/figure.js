@@ -70,10 +70,10 @@ phbFigure("bsl-can", (function () {
   function AY(T) { return AB - (AB - AT) * (T - 60) / 65; }
   function BXt(t) { return BX0 + (BX1 - BX0) * t / 100; }
   function BY(T) { return BB - (BB - BT) * (T - 60) / 65; }
-  function frame(out, x0, x1, top, bot, ticks, X, unit) {
+  function frame(out, x0, x1, top, bot, ticks, X, unit, tr) {
     out.push(ln("axis", x0, bot, x1 + 6, bot), ln("axis", x0, bot, x0, top - 6));
     ticks.forEach(function (t) {
-      out.push(ln("tick", X(t), bot, X(t), bot - 4), tx("num", X(t), bot + 13, String(t).replace("-", "−")));
+      out.push(ln("tick", X(t), bot, X(t), bot - 4), tx("num", X(t), bot + 13, String(t).replace("-", "−").replace(".", tr.lang === "vi" ? "," : ".")));
     });
     [60, 80, 100, 120].forEach(function (T) {
       out.push(ln("tick", x0, AY(T), x0 + 4, AY(T)), tx("num", x0 - 4, AY(T) + 3.5, String(T), "end"));
@@ -93,7 +93,7 @@ phbFigure("bsl-can", (function () {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       var t = get(v, "t", 1, 100, 69), pts = [], q, s, T, e, one = [];
       // (a) across the can
-      frame(out, AX0, AX1, AT, AB, [-3.7, 0, 3.7], AXr, it("r") + " (cm)");
+      frame(out, AX0, AX1, AT, AB, [-3.7, 0, 3.7], AXr, it("r") + " (cm)", tr);
       e = []; for (q = 0; q < NM; q++) { e.push(CF[q] * decay(q, t)); }
       for (i = -NP; i <= NP; i++) {
         s = 0;
@@ -104,7 +104,7 @@ phbFigure("bsl-can", (function () {
       out.push('<circle class="dot-a" cx="' + f(AXr(0)) + '" cy="' + f(AY(m.centre)) + '" r="3"/>');
       out.push('<circle class="body" cx="' + f(AXr(1.85)) + '" cy="' + f(AY(m.half)) + '" r="3"/>');
       // (b) the centre against time
-      frame(out, BX0, BX1, BT, BB, [0, 25, 50, 75, 100], BXt, it("t") + " (min)");
+      frame(out, BX0, BX1, BT, BB, [0, 25, 50, 75, 100], BXt, it("t") + " (min)", tr);
       pts = [];
       for (i = 0; i <= 200; i++) {
         s = i / 2; pts.push(f(BXt(s)) + "," + f(BY(i === 0 ? T0 : centre(s))));

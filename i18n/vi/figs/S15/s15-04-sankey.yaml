@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-04-sankey.py in Vietnamese.
+'let go': 'thả ra'
+'$U_g = 1.96\,\mathrm{J}$': '$U_g = 1{,}96\,\mathrm{J}$'
+'top of rebound': 'đỉnh lần nảy lên'
+'$U_g = 1.18\,\mathrm{J}\;(60\,\%)$': '$U_g = 1{,}18\,\mathrm{J}\;(60\,\%)$'
+'thermal energy and sound': 'nhiệt năng và âm thanh'
+'$0.78\,\mathrm{J}\;(40\,\%)$': '$0{,}78\,\mathrm{J}\;(40\,\%)$'
+'A Sankey diagram drawn as broad bands. A band of U_g, 1.96 J wide, enters from the left, marked let go. Part way along it splits. The upper part, 1.18 J or 60 %, runs straight on to an arrow head on the right, marked top of rebound. The lower part, 0.78 J or 40 %, bends down through a quarter turn to an arrow head at the bottom, marked thermal energy and sound. The widths of the two bands that leave add up to the width of the band that enters.': 'Một biểu đồ Sankey vẽ bằng các dải rộng. Một dải U_g rộng 1,96 J đi vào từ bên trái, ghi thả ra. Đến giữa đường nó tách làm hai. Phần trên, 1,18 J hay 60 %, chạy thẳng tới một đầu mũi tên bên phải, ghi đỉnh lần nảy lên. Phần dưới, 0,78 J hay 40 %, uốn xuống một phần tư vòng tới một đầu mũi tên ở dưới, ghi nhiệt năng và âm thanh. Bề rộng của hai dải đi ra cộng lại bằng bề rộng của dải đi vào.'

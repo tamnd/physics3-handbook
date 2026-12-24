@@ -1,7 +1,7 @@
 ---
 title: Tương quan
 source: content/F2-measurement-and-uncertainty/07-correlation/index.md
-source_hash: "e4679145"
+source_hash: "821e9f6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bạn đo một cái giá và một cái hộp bằng một thước dây vải:
 
 Chương 6 giả thiết rằng không có hai đầu vào nào chung sai số. Ở đây thì có, và câu trả lời thay đổi. Tổng hai chiều dài nhận sai số chung hai lần, nên được biết kém hơn mức Chương 6 nói. Hiệu thì mất hẳn sai số đó và được biết tốt hơn nhiều. @fig:cov-opening cho thấy vì sao: qua nhiều thước dây, các cặp sai số xếp dọc theo một đường thẳng chứ không tụ thành đám tròn.
 
-Phần chung ấy lớn đến đâu, và nó làm gì với kết quả? Chương này trả lời cả hai câu hỏi. Ta bắt đầu từ những nguyên nhân chung hay gặp trong phòng thí nghiệm: cùng một thước dây, cùng một cái cân, cùng một nhiệt kế. Sau đó ta gắn cho phần chung một con số, gọi là hiệp phương sai ước lượng của hai ước lượng. Chia nó cho hai độ bất định, ta được hệ số tương quan. Cả hai đều tìm được từ các số đọc theo cặp hoặc từ một đầu vào chung. Có hiệp phương sai, định luật lan truyền được thêm một số hạng chéo cho mỗi cặp đầu vào. Dấu của số hạng này quyết định sai số chung tăng lên hay triệt tiêu. Vì thế với tỉ số và tích, cũng quy tắc ấy cho biết khi nào hiệu chuẩn chung có lợi, khi nào có hại. Viết dưới dạng ma trận, định luật đưa ta trở lại con lắc của Chương 5. Tiếp đó, các hằng số CODATA cho thấy một tỉ số có thể được biết tốt hơn từng thành phần. Cuối cùng, bài thực hành đo khối lượng riêng của đồng xu, dùng một thước cặp cho hai chiều dài.
+Phần chung ấy lớn đến đâu, và nó làm gì với kết quả? Ta sẽ trả lời cả hai, bắt đầu từ những nguyên nhân chung hay gặp trong phòng thí nghiệm: cùng một thước dây, cùng một cái cân, cùng một nhiệt kế. Sau đó ta gắn cho phần chung một con số, gọi là hiệp phương sai ước lượng của hai ước lượng. Chia nó cho hai độ bất định, ta được hệ số tương quan. Cả hai đều tìm được từ các số đọc theo cặp hoặc từ một đầu vào chung. Có hiệp phương sai, định luật lan truyền được thêm một số hạng chéo cho mỗi cặp đầu vào. Dấu của số hạng này quyết định sai số chung tăng lên hay triệt tiêu. Vì thế với tỉ số và tích, cũng quy tắc ấy cho biết khi nào hiệu chuẩn chung có lợi, khi nào có hại. Viết dưới dạng ma trận, định luật đưa ta trở lại con lắc của Chương 5. Tiếp đó, các hằng số CODATA cho thấy một tỉ số có thể được biết tốt hơn từng thành phần. Cuối cùng, bài thực hành đo khối lượng riêng của đồng xu, dùng một thước cặp cho hai chiều dài.
 
 ## Mục tiêu
 

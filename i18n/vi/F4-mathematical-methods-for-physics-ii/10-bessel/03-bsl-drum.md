@@ -1,7 +1,7 @@
 ---
 title: Các mode của trống
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/03-bsl-drum.md
-source_hash: "d54c4444"
+source_hash: "65604d9e"
 translator: agent
 reviewed_by: ""
 ---

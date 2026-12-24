@@ -1,7 +1,7 @@
 ---
 title: Hàm Bessel
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/index.md
-source_hash: "299f402b"
+source_hash: "90a2ebfc"
 translator: agent
 reviewed_by: ""
 ---

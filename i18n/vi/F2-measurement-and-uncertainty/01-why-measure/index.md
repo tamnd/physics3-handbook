@@ -1,7 +1,7 @@
 ---
 title: Vì sao phải đo
 source: content/F2-measurement-and-uncertainty/01-why-measure/index.md
-source_hash: "84f092ca"
+source_hash: "49fc0a0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,9 @@ Hãy đặt một túi bột lần lượt lên ba chiếc cân nhà bếp. Cân
 
 Giả sử bạn biết nhiều hơn. Giả sử mỗi cân đã được kiểm tra với các khối lượng đã biết, và mỗi lần kiểm tra cho thấy một số đọc có thể lệch khoảng 3 g về một trong hai phía. Khi đó ba số đọc trở thành ba phát biểu có cùng một dạng. Khối lượng ở gần 497 g, xê dịch 3 g; gần 500 g, xê dịch 3 g; gần 503 g, xê dịch 3 g. Vẽ trên một trục, với một vạch 3 g về mỗi phía của mỗi điểm, ba phát biểu chồng lên nhau (@fig:msr-three-scales b). Các cân không mâu thuẫn với nhau. Chúng phù hợp với nhau đến mức mà các cân có chất lượng như thế có thể phù hợp, và túi bột rất có thể nặng 500 g.
 
-Phần "xê dịch 3 g" là chủ đề của cuốn sách này. Nó có một tên gọi, độ bất định, và một phương pháp cho bạn biết cách tìm nó, cách mang nó qua một phép tính và cách báo cáo nó. Phương pháp đó là phương pháp mà các viện đo lường quốc gia, các phòng thí nghiệm hiệu chuẩn và các bài báo công bố các hằng số của tự nhiên sử dụng. Nó được trình bày trong hai tài liệu, Hướng dẫn biểu thị độ bất định của phép đo (GUM) [@jcgm2008gum] và Từ vựng quốc tế về đo lường học (VIM) [@jcgm2012vim]. Cuốn sách này dùng các từ ngữ của chúng.
+Cái "xê dịch 3 g" ấy là chủ đề của cuốn sách này. Nó có tên là độ bất định, và có một phương pháp chỉ cho bạn cách tìm nó, cách mang nó qua một phép tính và cách báo cáo nó. Các viện đo lường quốc gia, các phòng thí nghiệm hiệu chuẩn và các bài báo công bố hằng số của tự nhiên đều dùng phương pháp này. Nó được trình bày trong hai tài liệu, Hướng dẫn biểu thị độ bất định của phép đo (GUM) [@jcgm2008gum] và Từ vựng quốc tế về đo lường học (VIM) [@jcgm2012vim]. Cuốn sách này dùng đúng các từ ngữ của hai tài liệu ấy.
 
-Chương này đặt ra các từ ngữ và khung chung. Nó nói một phép đo là gì và một kết quả đầy đủ là gì: một giá trị, một độ bất định và một đơn vị. Nó tách sai số của một phép đo, điều bạn không bao giờ biết, khỏi độ bất định của nó, điều bạn có thể nêu ra. Nó cho thấy các đơn vị đến từ đâu: từ năm 2019, SI cố định giá trị của bảy hằng số của tự nhiên, và kilôgam đến từ hằng số Planck. Nó đi theo một chuỗi các phép hiệu chuẩn từ các hằng số đó đến chiếc cân trong bếp nhà bạn. Và nó đặt ra câu hỏi mà cả cuốn sách trả lời, từng bước một: một chiếc điện thoại có thể đo gia tốc rơi tự do $g$ tốt đến đâu? Trong bài thực hành, bạn kiểm tra một cân nhà bếp với các đồng xu có khối lượng đã biết, và bạn viết kết quả đầu tiên của cuốn sách bằng lời.
+Ta bắt đầu với các từ ngữ và khung chung: phép đo là gì, và điều gì làm cho một kết quả trở nên đầy đủ. Một kết quả đầy đủ có ba phần: một giá trị, một độ bất định và một đơn vị. Sai số của một phép đo thì không bao giờ biết được, còn độ bất định của nó thì nêu ra được, và sự khác biệt ấy đi suốt cuốn sách. Sau đó ta hỏi các đơn vị từ đâu mà có. Từ năm 2019, SI cố định giá trị của bảy hằng số của tự nhiên, và kilôgam được suy ra từ hằng số Planck. Một chuỗi các phép hiệu chuẩn dẫn từ các hằng số ấy tới chiếc cân trong bếp nhà bạn, và ta lần theo từng mắt xích của nó. Trên đường đi, ta gặp câu hỏi mà cả cuốn sách sẽ trả lời từng bước: một chiếc điện thoại đo được gia tốc rơi tự do $g$ tốt đến đâu? Trong bài thực hành, bạn kiểm tra một cân nhà bếp bằng các đồng xu có khối lượng đã biết, và viết kết quả đầu tiên của cuốn sách bằng lời.
 
 ## Mục tiêu
 
