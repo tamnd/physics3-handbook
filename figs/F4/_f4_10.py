@@ -1,7 +1,7 @@
 """Shared numbers of F4, Chapter 10: Bessel functions, their zeros and the modes of a drum head.
 
-jn(n, x)          J_n(x) for a whole order n, by Bessel's integral, the mean over tau in [0, 2 pi) of cos(n tau - x sin tau)
-                  on 256 equal steps; the sum is exact to about 1e-15 for x below 100.
+jn(n, x)          J_n(x) for a whole order n, by Bessel's integral, the mean over tau in [0, 2 pi) of
+                  cos(n tau - x sin tau) on 256 equal steps; the sum is exact to about 1e-15 for x below 100.
 y0(x)             Y_0(x) by its series, (2/pi)(ln(x/2) + gamma) J_0(x) + (2/pi) sum (-1)^(k+1) H_k (x/2)^(2k)/(k!)^2,
                   for 0 < x <= 20.
 far(n, x)         the far form sqrt(2/(pi x)) cos(x - n pi/2 - pi/4).
