@@ -95,7 +95,7 @@ A catapult fires a stone of \qty{50}{g} straight up. The stretched band holds \q
 ::: exercise exr:cen-bounces (Bounce after bounce) {level=2 kind=data}
 A tennis ball of \qty{58}{g} is dropped from rest \qty{2.00}{m} above a hard floor. A video gives the height of the top of each rebound, @fig:cen-exr-bounces. The readings are simulated, each to within \qty{0.01}{m}. Take the ball, the floor and the Earth as the system, with the level of zero at the floor.
 
-| rebound | drop | 1 | 2 | 3 | 4 |
+| rebound $n$ | 0 (drop) | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- | --- |
 | height (m, simulated) | 2.00 | 1.48 | 1.10 | 0.81 | 0.60 |
 
@@ -103,7 +103,7 @@ A tennis ball of \qty{58}{g} is dropped from rest \qty{2.00}{m} above a hard flo
 :::
 
 ::: figure fig:cen-exr-bounces {fig=s15-04-exr-bounces width=0.9}
-The heights of the drop and of the first four rebounds of the ball of @exr:cen-bounces, with error bars of \qty{0.01}{m}. The readings are simulated.
+The heights of the drop and of the first four rebounds of the ball of @exr:cen-bounces. The error bars of \qty{0.01}{m} are smaller than the dots. The readings are simulated.
 :::
 
 ## Energy or forces
