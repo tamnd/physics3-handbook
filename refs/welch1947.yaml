@@ -1,0 +1,12 @@
+key: welch1947
+type: article
+authors: [B. L. Welch]
+title: "The Generalization of 'Student's' Problem When Several Different Population Variances Are Involved"
+journal: Biometrika
+volume: 34
+number: 1-2
+year: 1947
+pages: "28-35"
+doi: 10.1093/biomet/34.1-2.28
+open: false
+note: The approximate degrees of freedom of a combination of variances with different degrees of freedom, the Welch-Satterthwaite formula. F2 uses it in Chapter 13 for the effective degrees of freedom of a budget.

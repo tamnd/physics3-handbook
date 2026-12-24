@@ -79,6 +79,14 @@
   unit: N
   home: S14
 
+# S15 Energy, Momentum and Rotation
+
+- symbol: \theta
+  name: angle
+  dim: 1
+  unit: rad
+  home: S15
+
 # F2 Measurement and Uncertainty
 
 - symbol: m
@@ -314,6 +322,139 @@
   dim: 1
   unit: 1
   home: F1/01-fermi-problems
+
+# F1 chapter 11, Estimation with physics
+
+- symbol: F
+  name: force of a surface on an edge
+  dim: M L T^-2
+  unit: N
+  home: F1/11-physics-estimates
+- symbol: \gamma
+  name: surface tension of a liquid
+  dim: M T^-2
+  unit: N/m
+  home: F1/11-physics-estimates
+- symbol: L
+  name: length of an edge or size of a drop
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: \mathrm{Bo}
+  name: Bond number
+  dim: 1
+  unit: 1
+  home: F1/11-physics-estimates
+- symbol: \rho
+  name: density of a liquid, of rock or of a solid
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1/11-physics-estimates
+- symbol: g
+  name: gravity at the surface of a body
+  dim: L T^-2
+  unit: m/s^2
+  home: F1/11-physics-estimates
+- symbol: m
+  name: mass of an insect, a drop, a fuel or a car
+  dim: M
+  unit: kg
+  home: F1/11-physics-estimates
+- symbol: r
+  name: radius of a tip or of a region
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: V
+  name: volume of a drop
+  dim: L^3
+  unit: m^3
+  home: F1/11-physics-estimates
+- symbol: p
+  name: pressure at the base of a column
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: h
+  name: height of a column or a mountain
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: \sigma_\mathrm{y}
+  name: yield stress of rock
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: h_\mathrm{max}
+  name: highest column that does not crush its base
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: G
+  name: constant of gravitation
+  dim: L^3 M^-1 T^-2
+  unit: m^3/(kg s^2)
+  home: F1/11-physics-estimates
+- symbol: M
+  name: mass of a body of the solar system
+  dim: M
+  unit: kg
+  home: F1/11-physics-estimates
+- symbol: R
+  name: radius of a body of the solar system
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: R_\mathrm{round}
+  name: radius at which a body becomes round
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: d
+  name: distance between atoms in a solid
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: A
+  name: mass number
+  dim: 1
+  unit: 1
+  home: F1/11-physics-estimates
+- symbol: E_\mathrm{b}
+  name: energy of the bonds of one atom
+  dim: M L^2 T^-2
+  unit: J
+  home: F1/11-physics-estimates
+- symbol: B
+  name: bulk modulus
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: c
+  name: speed of sound in a solid
+  dim: L T^-1
+  unit: m/s
+  home: F1/11-physics-estimates
+- symbol: E
+  name: energy of a fuel or of a moving body
+  dim: M L^2 T^-2
+  unit: J
+  home: F1/11-physics-estimates
+- symbol: v
+  name: speed of a car
+  dim: L T^-1
+  unit: m/s
+  home: F1/11-physics-estimates
+- symbol: P
+  name: power of a person or of the Sun
+  dim: M L^2 T^-3
+  unit: W
+  home: F1/11-physics-estimates
+- symbol: t
+  name: time of an effort or life of the Sun
+  dim: T
+  unit: s
+  home: F1/11-physics-estimates
 
 # F3 Mathematical Methods for Physics I
 
@@ -3514,6 +3655,104 @@
   unit: lx^-1/2
   home: E3/01-what-light-is
 
+# E3 chapter 7, Interference
+
+- symbol: '\mathcal{V}'
+  name: visibility of fringes
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: '\delta'
+  name: phase difference of two beams
+  dim: 1
+  unit: rad
+  home: E3/07-optical-interference
+- symbol: 'I_1'
+  name: irradiance of the first beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/07-optical-interference
+- symbol: 'I_2'
+  name: irradiance of the second beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/07-optical-interference
+- symbol: '\lambda'
+  name: wavelength in vacuum
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\ell_\mathrm{c}'
+  name: coherence length
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'd'
+  name: distance between two slits, or thickness of a film
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'L'
+  name: distance from the slits to the screen
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'y'
+  name: height on the screen
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'h'
+  name: height of a slit above a mirror
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\Delta y'
+  name: spacing of the fringes
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\Delta x'
+  name: spacing of the fringes of a wedge
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\alpha'
+  name: angle of a wedge
+  dim: 1
+  unit: rad
+  home: E3/07-optical-interference
+- symbol: 'n'
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'n_\mathrm{c}'
+  name: refractive index of a coating
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'n_\mathrm{g}'
+  name: refractive index of glass
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'm'
+  name: order of a fringe
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'r'
+  name: distance from the axis of a lens
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'r_m'
+  name: radius of a dark ring
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+
 # A1 Astronomy
 
 - symbol: h
@@ -4955,6 +5194,176 @@
   home: Q1/08-bohr-model
 - symbol: 'r_\mathrm{p}'
   name: charge radius of the proton
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: M
+  name: mass of the nucleus
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: \mu
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: 'R_M'
+  name: Rydberg constant for a nucleus of mass M
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: 'm_\mathrm{d}'
+  name: mass of the deuteron
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{D}'
+  name: Rydberg constant of deuterium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{H}'
+  name: wavelength of a line of hydrogen
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{D}'
+  name: wavelength of the same line of deuterium
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{He}'
+  name: Rydberg constant of ionized helium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: 'm_\alpha'
+  name: mass of the nucleus of helium
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{air}'
+  name: wavelength in air
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\sigma'
+  name: wave number in inverse micrometres in the formula of Edlén
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: Z
+  name: charge number of the nucleus
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: '\alpha'
+  name: fine-structure constant
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'E_\mathrm{u}'
+  name: energy of the upper level of a line
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'E_\mathrm{l}'
+  name: energy of the lower level of a line
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'N_\mathrm{u}'
+  name: number of atoms in the upper level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'N_\mathrm{l}'
+  name: number of atoms in the lower level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: g
+  name: number of states of a level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: T
+  name: absolute temperature
+  dim: Θ
+  unit: K
+  home: Q1/08-bohr-model
+- symbol: 'E_\infty'
+  name: energy of the ionization limit
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{Na}'
+  name: Rydberg constant of sodium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\delta'
+  name: quantum defect
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'm_\mathrm{a}'
+  name: mass of an atom
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: v
+  name: typical speed of the atoms along the line of sight
+  dim: L T^-1
+  unit: m/s
+  home: Q1/08-bohr-model
+- symbol: '\Delta\lambda_\mathrm{D}'
+  name: Doppler width of a line
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: X
+  name: position of a line on a photo, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'X_\mathrm{c}'
+  name: centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: x
+  name: position on a photo from the centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: b_0
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_1
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_2
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_3
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: s
+  name: standard deviation of the residuals of a fit
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\sigma_\mathrm{fit}'
+  name: uncertainty of a wavelength from a fit
   dim: L
   unit: m
   home: Q1/08-bohr-model

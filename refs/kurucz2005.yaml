@@ -8,4 +8,4 @@ year: 2005
 pages: 189-191
 url: "https://adsabs.harvard.edu/abs/2005MSAIS...8..189K"
 open: true
-note: "A new reduction of the Kitt Peak Fourier transform scans of the Sun seen as a star, of 1980 and 1981, with the lines of the Earth's air divided out: the residual flux from 300 to 1000 nm in steps of 0.0005 nm, served at kurucz.harvard.edu/sun/fluxatlas2005. A1 takes 380 to 700 nm of it as data/A1/solar-spectrum."
+note: "A new reduction of the Kitt Peak Fourier transform scans of the Sun seen as a star, of 1980 and 1981, with the lines of the Earth's air divided out: the residual flux from 300 to 1000 nm in steps of 0.0005 nm, served at kurucz.harvard.edu/sun/fluxatlas2005. A1 takes 380 to 700 nm of it as data/A1/solar-spectrum. Q1 Chapter 8 reads H-alpha and the D lines from it."

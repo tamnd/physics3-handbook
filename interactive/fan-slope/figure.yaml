@@ -1,0 +1,114 @@
+# S15, chapter 1, fig:fan-slope-weight (sec:fan-slopes). The block of the still figs/S15/s15-01-slope-weight.py,
+# m = 2.0 kg, so F_g = 19.62 N with g = 9.81 m/s^2, on a board that the reader tilts to the angle theta, from 0 to
+# 45 degrees, with the coefficient of static friction mu_s. The parts of the weight are F_par = F_g sin theta down
+# the slope and F_perp = F_g cos theta into it (eq:fan-slope-parts), and the normal force is F_N = F_perp
+# (eq:fan-normal). At rest, static friction equals F_par up the slope, with the limit mu_s F_N. So the block rests
+# while tan theta <= mu_s and slips when tan theta > mu_s (eq:fan-slip); the model takes tan theta within 1e-9 of
+# mu_s as the edge, where the block still rests. The text gives no coefficient of kinetic friction, so for a block
+# that slips on a rough board the figure says only that it slips. With mu_s = 0 the board is smooth and the block
+# slides with a = g sin theta (eq:fan-smooth). The start values are the still, 30 degrees (F_par = 9.81 N,
+# F_perp = 16.99 N), and mu_s = 0.35 of ex:fan-slip, which slips at 19.29 degrees: so at the start the block slips.
+inputs:
+  - key: th
+    label:
+      en: "Angle of the board, <var>θ</var> (°)"
+      vi: "Góc nghiêng của tấm ván, <var>θ</var> (°)"
+    min: 0
+    max: 45
+    step: 1
+    start: 30
+  - key: mus
+    label:
+      en: "Coefficient of static friction, <var>μ</var><sub>s</sub>"
+      vi: "Hệ số ma sát nghỉ, <var>μ</var><sub>s</sub>"
+    min: 0
+    max: 1.0
+    step: 0.01
+    start: 0.35
+readout:
+  - key: tan
+    label:
+      en: "tan <var>θ</var>"
+      vi: "tan <var>θ</var>"
+    digits: 4
+  - key: Fpar
+    label:
+      en: "Part down the slope, <var>F</var><sub>∥</sub> = <var>F</var><sub>g</sub> sin <var>θ</var>"
+      vi: "Thành phần dọc theo mặt dốc, <var>F</var><sub>∥</sub> = <var>F</var><sub>g</sub> sin <var>θ</var>"
+    unit: "N"
+    digits: 2
+  - key: Fperp
+    label:
+      en: "Part into the slope, <var>F</var><sub>⊥</sub> = <var>F</var><sub>g</sub> cos <var>θ</var>"
+      vi: "Thành phần vuông góc với mặt dốc, <var>F</var><sub>⊥</sub> = <var>F</var><sub>g</sub> cos <var>θ</var>"
+    unit: "N"
+    digits: 2
+  - key: FN
+    label:
+      en: "Normal force, <var>F</var><sub>N</sub> = <var>F</var><sub>⊥</sub>"
+      vi: "Phản lực pháp tuyến, <var>F</var><sub>N</sub> = <var>F</var><sub>⊥</sub>"
+    unit: "N"
+    digits: 2
+  - key: lim
+    label:
+      en: "Limit of static friction, <var>μ</var><sub>s</sub><var>F</var><sub>N</sub>"
+      vi: "Giới hạn của lực ma sát nghỉ, <var>μ</var><sub>s</sub><var>F</var><sub>N</sub>"
+    unit: "N"
+    digits: 2
+  - key: ts
+    label:
+      en: "Slip angle, tan<sup>−1</sup> <var>μ</var><sub>s</sub>"
+      vi: "Góc bắt đầu trượt, tan<sup>−1</sup> <var>μ</var><sub>s</sub>"
+    unit: "°"
+    digits: 2
+# The say is flat at 0 degrees; else smooth when mu_s = 0; else rest, edge or slip as tan theta is less than mu_s,
+# equal to it or more.
+say:
+  flat:
+    en: "The board is level, so the whole weight, {Fperp} N, presses into it and the normal force is {FN} N. Nothing acts along the board, so no friction is needed."
+    vi: "Tấm ván nằm ngang, nên cả trọng lượng, {Fperp} N, ép vào ván và phản lực pháp tuyến bằng {FN} N. Không có lực nào dọc theo tấm ván, nên không cần lực ma sát."
+  rest:
+    en: "At {th}°, tan θ = {tan} is less than μs, so the block stays at rest while nothing else pushes it. Static friction holds it with {Fs} N up the slope, as large as F∥, within its limit of {lim} N."
+    vi: "Ở góc {th}°, tan θ = {tan} nhỏ hơn μs, nên khối vật đứng yên khi không có lực nào khác đẩy. Lực ma sát nghỉ giữ khối vật với {Fs} N hướng lên dốc, bằng F∥, trong giới hạn {lim} N."
+  edge:
+    en: "At {th}°, tan θ = {tan} equals μs, so the block is on the point of slipping. Static friction, {Fs} N up the slope, has reached its limit of {lim} N."
+    vi: "Ở góc {th}°, tan θ = {tan} bằng μs, nên khối vật sắp trượt. Lực ma sát nghỉ, {Fs} N hướng lên dốc, đã đạt tới giới hạn {lim} N."
+  slip:
+    en: "At {th}°, tan θ = {tan} is more than μs, so the block slips. The part down the slope, {Fpar} N, is more than the limit of static friction, μsFN. With this μs, a board tilted slowly from level lets the block slip above {ts}°."
+    vi: "Ở góc {th}°, tan θ = {tan} lớn hơn μs, nên khối vật trượt. Thành phần dọc theo mặt dốc, {Fpar} N, lớn hơn giới hạn của lực ma sát nghỉ, μsFN. Với μs này, khi nghiêng tấm ván từ từ, khối vật trượt ở góc lớn hơn {ts}°."
+  smooth:
+    en: "At {th}° with μs at zero, the board is smooth and nothing holds the block. It slides down the slope with a = g sin θ = {a} m/s², whatever its mass."
+    vi: "Ở góc {th}° với μs bằng không, tấm ván nhẵn và không có gì giữ khối vật. Khối vật trượt xuống dốc với a = g sin θ = {a} m/s², dù khối lượng bao nhiêu."
+# The values, from python3 with F_g = 2.0 * 9.81 = 19.62 N: the slip angle for mu_s = 0.35 is
+# atan(0.35) = 19.290046219188735 degrees.
+checks:
+  # the start values: the still at 30 degrees, F_par = 9.81 N and F_perp = 16.99 N; mu_s = 0.35 of ex:fan-slip slips
+  - in: {}
+    out: {tan: 0.5773502691896256, Fpar: 9.809999999999999, Fperp: 16.99141842225069, FN: 16.99141842225069, lim: 5.946996447787741, ts: 19.290046219188735, Fs: null, say: slip}
+  # a level board: the whole weight into it, no friction
+  - in: {th: 0}
+    out: {tan: 0, Fpar: 0, Fperp: 19.62, FN: 19.62, lim: 6.867, Fs: 0, say: flat}
+  # ex:fan-slip: the slip angle atan(0.35) = 19.29 degrees, where static friction reaches its limit
+  - in: {th: 19.290046219188735}
+    out: {tan: 0.35, Fpar: 6.481475333165442, FN: 18.518500951901263, lim: 6.4814753331654416, Fs: 6.481475333165442, say: edge}
+  # below the slip angle the block rests, and static friction equals F_par
+  - in: {th: 15}
+    out: {tan: 0.2679491924311227, Fpar: 5.078029664911457, FN: 18.95146471179152, lim: 6.633012649127031, Fs: 5.078029664911457, say: rest}
+  # past the slip angle it slips
+  - in: {th: 20}
+    out: {tan: 0.36397023426620234, Fpar: 6.710435212049621, lim: 6.4528692269368335, Fs: null, say: slip}
+  - in: {th: 45}
+    out: {tan: 0.9999999999999999, Fpar: 13.873435046880061, FN: 13.873435046880065, lim: 4.855702266408023, say: slip}
+  # mu_s = 1 at 45 degrees: tan theta = mu_s, the edge at the ends of both sliders
+  - in: {th: 45, mus: 1.0}
+    out: {lim: 13.873435046880065, ts: 45, Fs: 13.873435046880061, say: edge}
+  # ex:fan-smooth: no friction at 30 degrees, a = g sin theta = 4.905 m/s^2
+  - in: {mus: 0}
+    out: {lim: 0, ts: 0, a: 4.904999999999999, say: smooth}
+  - in: {th: 45, mus: 0}
+    out: {a: 6.936717523440031, say: smooth}
+  # the low ends of both sliders, and a level board with the most friction
+  - in: {th: 0, mus: 0}
+    out: {Fpar: 0, FN: 19.62, lim: 0, ts: 0, say: flat}
+  - in: {th: 0, mus: 1.0}
+    out: {lim: 19.62, ts: 45, say: flat}

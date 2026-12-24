@@ -1,0 +1,14 @@
+key: mohr2008
+type: article
+authors: [Peter J. Mohr, Barry N. Taylor, David B. Newell]
+title: "CODATA recommended values of the fundamental physical constants: 2006"
+journal: Reviews of Modern Physics
+volume: 80
+number: 2
+year: 2008
+pages: "633-730"
+doi: 10.1103/RevModPhys.80.633
+url: https://arxiv.org/abs/0801.0028
+accessed: 2026-12-23
+open: true
+note: The CODATA 2006 adjustment, read as arXiv:0801.0028v1. Tables 49 and 50 on pp. 94 and 95 of the preprint give the recommended values. F2 uses it in Chapter 12 through the data set codata-history.

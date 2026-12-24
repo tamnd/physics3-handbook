@@ -1,0 +1,65 @@
+# F4, chapter 9, fig:lgd-three-charges. The linear quadrupole of ex:lgd-three-charges on a circle round the charges.
+# The reader sets the radius r and the last term L of the series; the figure draws the exact potential, the
+# quadrupole term and the sum up to L against theta, and their errors in percent of the exact value on the axis. At
+# the start, r = 5 cm and L = 4, it is the still picture figs/F4/f4-09-three-charges.py.
+inputs:
+  - key: r
+    label:
+      en: "Radius of the circle, <var>r</var>, in cm"
+      vi: "Bán kính đường tròn, <var>r</var>, theo cm"
+    min: 1.2
+    max: 10
+    step: 0.1
+    start: 5
+  - key: L
+    label:
+      en: "Last term of the sum, <var>ℓ</var>"
+      vi: "Số hạng cuối của tổng, <var>ℓ</var>"
+    min: 2
+    max: 10
+    step: 2
+    start: 4
+readout:
+  - key: exact
+    label:
+      en: "exact potential on the axis"
+      vi: "thế chính xác trên trục"
+    unit: "V"
+    digits: 3
+  - key: sum
+    label:
+      en: "sum of the series on the axis"
+      vi: "tổng của chuỗi trên trục"
+    unit: "V"
+    digits: 3
+  - key: worst
+    label:
+      en: "largest error of the sum, in percent of the exact value on the axis"
+      vi: "sai số lớn nhất của tổng, theo phần trăm giá trị chính xác trên trục"
+    unit: "%"
+    digits: 3
+say:
+  close:
+    en: "Computed from the formula. The sum lies on the exact curve. On the axis each term is (d/r)² times the one before, so the terms left out are small."
+    vi: "Tính từ công thức. Tổng nằm trên đường chính xác. Trên trục, mỗi số hạng bằng (d/r)² nhân số hạng trước, nên phần bỏ đi nhỏ."
+  fair:
+    en: "Computed from the formula. The sum misses by a few percent. On the axis the miss is (d/r) to the power ℓ: add terms or move out."
+    vi: "Tính từ công thức. Tổng lệch vài phần trăm. Trên trục, độ lệch bằng d/r mũ ℓ: thêm số hạng hoặc ra xa hơn."
+  poor:
+    en: "Computed from the formula. Close to the charges each term is not much smaller than the one before, so the terms left out add up to a large miss. On the axis it is (d/r) to the power ℓ, and at r = d the series stops converging."
+    vi: "Tính từ công thức. Gần các điện tích, mỗi số hạng không nhỏ hơn số hạng trước bao nhiêu, nên phần bỏ đi cộng lại thành độ lệch lớn. Trên trục độ lệch bằng d/r mũ ℓ, và tại r = d chuỗi thôi hội tụ."
+# On the axis the sum up to L misses the share (d/r)^L of the exact value: 0.16 % at r = 5 cm and L = 4, 4 % with L = 2,
+# 1 % at r = 10 cm with L = 2, 16.2 % at r = 1.2 cm with L = 10.
+checks:
+  - in: {r: 5, L: 4}
+    out: {exact: 14.97925297899998, sum: 14.955286174233597, worst: 0.15999999999988687, say: close}
+  - in: {r: 5, L: 2}
+    out: {exact: 14.97925297899998, sum: 14.380082859839998, worst: 3.999999999999887, say: fair}
+  - in: {r: 1.2, L: 2}
+    out: {exact: 3404.375677045455, sum: 1040.2259013194446, worst: 69.44444444444444, say: poor}
+  - in: {r: 1.2, L: 10}
+    out: {exact: 3404.375677045455, sum: 2854.549998948215, worst: 16.150558288984595, say: poor}
+  - in: {r: 2, L: 4}
+    out: {exact: 299.58505958000006, sum: 280.86099335625, worst: 6.250000000000042, say: poor}
+  - in: {r: 3, L: 6}
+    out: {exact: 74.89626489500003, sum: 74.79352653437589, worst: 0.1371742112482875, say: close}

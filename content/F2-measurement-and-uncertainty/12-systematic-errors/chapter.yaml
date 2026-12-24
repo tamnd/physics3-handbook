@@ -1,0 +1,7 @@
+title: Systematic errors and the history of constants
+budget: 38
+concepts: [systematic-error, unknown-systematic-effect, blind-analysis]
+figures: [f2-12-opening, f2-12-dots, f2-12-offset, f2-12-correction, f2-12-amplitude, f2-12-coin, f2-12-michelson-setup, f2-12-michelson-hist, f2-12-michelson-days, f2-12-shifts, f2-12-light, f2-12-exr-drift, f2-12-exr-temp, f2-12-exr-rydberg, f2-12-exr-tails, f2-12-neutron-methods, f2-12-neutron, f2-12-blind, f2-12-lab-amplitude, f2-12-lab-sound]
+sims: []
+data: [michelson-1879, codata-history, light-speed-history, neutron-lifetime]
+sources: [jcgm2012vim, jcgm2008gum, michelson1880, michelson1891, mackay2000, millikan1913, millikan1917, bearden1931, birge1929, birge1941, dumond1953, taylor1969, bipm2019, mohr2000, mohr2008, mohr2012, tiesinga2021, mohr2025, henrion1986, bailey2017, aslakson1964, taylor1997, czarnecki2018, navas2024, yue2013, pattie2018, gonzalez2021, takahashi2026, klein2005, maccoun2015, abi2021, albahri2021, serebrov2018, serebrov2005, ezhov2018]

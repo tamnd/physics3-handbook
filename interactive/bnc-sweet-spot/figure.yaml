@@ -1,0 +1,61 @@
+# B1, chapter 3, fig:bnc-percussion. A uniform rod held by a hand that lets it turn (ex:bnc-rod-percussion). The
+# reader sets the point of the hit and the place of the hand, both from the handle end in units of the length L.
+# The readout gives the impulse at the hand over the impulse of the ball (eq:bnc-hand-impulse), the centre of
+# percussion (eq:bnc-percussion) and the vibration of the first bending mode of the free bar, as a fraction of that
+# from a hit at the end. With the hand at the end it is the still picture.
+inputs:
+  - key: s
+    label:
+      en: "Point of the hit from the handle end, <var>s</var>/<var>L</var>"
+      vi: "Điểm đánh tính từ đầu cán, <var>s</var>/<var>L</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.5
+  - key: p
+    label:
+      en: "Place of the hand from the handle end, <var>p</var>/<var>L</var>"
+      vi: "Chỗ cầm tính từ đầu cán, <var>p</var>/<var>L</var>"
+    min: 0
+    max: 0.3
+    step: 0.01
+    start: 0
+readout:
+  - key: jp
+    label: "<var>J</var><sub>P</sub>/<var>J</var>"
+    unit: ""
+    digits: 2
+  - key: sc
+    label:
+      en: "centre of percussion, from the handle end"
+      vi: "tâm va chạm, tính từ đầu cán"
+    unit: "<var>L</var>"
+    digits: 3
+  - key: vib
+    label:
+      en: "vibration of the first mode"
+      vi: "dao động của mode thứ nhất"
+    unit: ""
+    digits: 2
+say:
+  back:
+    en: "The hit is nearer to the hand than the centre of percussion, so the hand must hold the handle back."
+    vi: "Điểm đánh gần bàn tay hơn tâm va chạm, nên bàn tay phải giữ cán lại."
+  at:
+    en: "The hit is at the centre of percussion: the rod turns about the hand with almost no push or pull on it."
+    vi: "Điểm đánh ở tâm va chạm: thanh quay quanh bàn tay mà hầu như không đẩy hay kéo bàn tay."
+  forward:
+    en: "The hit is beyond the centre of percussion, so the handle pushes forward against the hand."
+    vi: "Điểm đánh ở xa hơn tâm va chạm, nên cán đẩy về phía trước vào bàn tay."
+# ex:bnc-rod-percussion: held at one end, q_c = 2L/3; J_P = -0.25 J at the middle, +0.5 J at the far end and -J at
+# the hand. fig:bnc-bat-mode: a hit at the end gives the full vibration of the first mode, one at a node 0.224 L
+# from an end almost none.
+checks:
+  - in: {s: 0.5, p: 0}
+    out: {jp: -0.25, sc: 0.6666666666666666, say: back}
+  - in: {s: 1, p: 0}
+    out: {jp: 0.5, vib: 1, say: forward}
+  - in: {s: 0, p: 0}
+    out: {jp: -1, vib: 1, say: back}
+  - in: {s: 0.67, p: 0}
+    out: {jp: 0.0050000000000001155, say: at}

@@ -1,0 +1,81 @@
+# F1, chapter 11, fig:phe-ladder. The energy for each kilogram of nine stores of energy on one log axis, as
+# figs/F1/f1-11-ladder.py. The reader moves a marker along the axis, as the power of ten of the energy for each
+# kilogram in J/kg. A ring marks the store within a factor of 3 of the marker, and the sentence names it with its
+# value. At the start value, 7.48, the marker is at butter.
+inputs:
+  - key: lg
+    label:
+      en: "Power of ten, log<sub>10</sub> of the energy for each kilogram in J/kg"
+      vi: "Lũy thừa của 10, log<sub>10</sub> của năng lượng cho mỗi kilôgam tính bằng J/kg"
+    min: 2
+    max: 17
+    step: 0.01
+    start: 7.48
+readout:
+  - key: lg
+    label:
+      en: "power of ten at the marker"
+      vi: "lũy thừa của 10 tại vạch"
+    unit: ""
+    digits: 2
+  - key: above
+    label:
+      en: "powers of ten above petrol"
+      vi: "số bậc lũy thừa của 10 trên xăng"
+    unit: ""
+    digits: 2
+say:
+  car:
+    en: "The ring marks a car at 100 km/h. Its motion holds 386 J for each kilogram, about 100 000 times less than petrol."
+    vi: "Vòng tròn đánh dấu ô tô ở 100 km/h. Chuyển động của nó chứa 386 J cho mỗi kilôgam, ít hơn xăng khoảng 100 000 lần."
+  lift:
+    en: "The ring marks a mass lifted by 1 km. It gains 9.8 kJ for each kilogram, 4400 times less than petrol."
+    vi: "Vòng tròn đánh dấu một vật được nâng lên 1 km. Nó nhận 9,8 kJ cho mỗi kilôgam, ít hơn xăng 4400 lần."
+  cell:
+    en: "The ring marks an AA cell. It holds 0.54 MJ for each kilogram, 80 times less than petrol."
+    vi: "Vòng tròn đánh dấu pin AA. Nó chứa 0,54 MJ cho mỗi kilôgam, ít hơn xăng 80 lần."
+  tnt:
+    en: "The ring marks TNT. It holds 4.2 MJ for each kilogram, 10 times less than petrol, but it frees the energy in a short time."
+    vi: "Vòng tròn đánh dấu TNT. Nó chứa 4,2 MJ cho mỗi kilôgam, ít hơn xăng 10 lần, nhưng nó giải phóng năng lượng trong một thời gian ngắn."
+  butter:
+    en: "The ring marks butter. It holds 30 MJ for each kilogram, about 3 eV for each 10 u."
+    vi: "Vòng tròn đánh dấu bơ. Nó chứa 30 MJ cho mỗi kilôgam, khoảng 3 eV cho mỗi 10 u."
+  petrol:
+    en: "The ring marks petrol. It holds 43 MJ for each kilogram, the most of the chemical stores of the list."
+    vi: "Vòng tròn đánh dấu xăng. Nó chứa 43 MJ cho mỗi kilôgam, nhiều nhất trong các nguồn hóa học của danh sách."
+  fission:
+    en: "The ring marks the fission of uranium 235. It frees 82 TJ for each kilogram, 1.9 million times as much as petrol."
+    vi: "Vòng tròn đánh dấu sự phân hạch urani 235. Nó giải phóng 82 TJ cho mỗi kilôgam, gấp 1,9 triệu lần xăng."
+  fusion:
+    en: "The ring marks hydrogen to helium, the fuel of the Sun. It frees 640 TJ for each kilogram, 0.71 % of mc²."
+    vi: "Vòng tròn đánh dấu hydro thành heli, nhiên liệu của Mặt Trời. Nó giải phóng 640 TJ cho mỗi kilôgam, 0,71 % của mc²."
+  mc2:
+    en: "The ring marks all of the mass, mc², 90 PJ for each kilogram. No fuel of the list frees more than 1 % of it."
+    vi: "Vòng tròn đánh dấu toàn bộ khối lượng, mc², 90 PJ cho mỗi kilôgam. Không nhiên liệu nào của danh sách giải phóng quá 1 % của nó."
+  gap:
+    en: "Between the chemical and the nuclear stores lies a gap of a factor of about a million. No store of the list lies here."
+    vi: "Giữa các nguồn hóa học và các nguồn hạt nhân có một khoảng trống, một hệ số khoảng một triệu. Không nguồn nào của danh sách nằm ở đây."
+  none:
+    en: "No store of the list lies within a factor of 3 of the marker."
+    vi: "Không nguồn nào của danh sách nằm trong phạm vi một hệ số 3 quanh vạch."
+checks:
+  # The start value: the marker at butter, 3.0e7 J/kg
+  - in: {}
+    out: {lg: 7.48, say: butter}
+  # sec:phe-energy: petrol at 4.3e7 J/kg is the zero of the second readout
+  - in: {lg: 7.633468455579586}
+    out: {above: 0, say: petrol}
+  # The car at 386 J/kg, five powers of ten under petrol
+  - in: {lg: 2.59}
+    out: {say: car}
+  # Fission is 1.9 million times petrol: 6.28 powers of ten
+  - in: {lg: 13.91}
+    out: {above: 6.276531544420414, say: fission}
+  # The gap between chemistry and nuclear physics, and the empty space between the lift and the cell
+  - in: {lg: 11}
+    out: {say: gap}
+  - in: {lg: 4.9}
+    out: {say: none}
+  # mc^2 at 9.0e16 J/kg
+  - in: {lg: 16.95}
+    out: {say: mc2}

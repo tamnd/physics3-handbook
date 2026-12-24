@@ -5,6 +5,14 @@ title: Notes
 ## History
 
 ::: note {for=history}
+In the year 1800 Alessandro Volta wrote to London that he had piled up discs of silver and zinc with wet card between them [@volta1800]. The pile gave shocks, and it gave them again and again. He thought that the touch of two metals drove the current, and that it could go on without end. It took two laws of heat to see who pays. The zinc does, and when it is used up, the pile is dead.
+:::
+
+::: note {for=history}
+In 1842 William Robert Grove filled glass tubes with hydrogen and oxygen over strips of platinum in thin acid [@grove1842]. Fifty pairs of such tubes gave a shock that five people felt when they joined hands. With 26 pairs he could split water into the same two gases. He called it a gas battery, and today we call it a fuel cell. The ships that took people to the Moon carried them, and the crew drank the water.
+:::
+
+::: note {for=history}
 The idea that one function holds everything about a gas came from a French mining engineer, François Massieu, in 1869 [@massieu1869]. He found two *characteristic functions* and showed how to get the pressure, the energy and the heat capacities from their slopes. In our letters they are $-F/T$ and $-G/T$.
 :::
 

@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-07-coating.py in Vietnamese.
+'half a wave out of step': 'lệch nhau nửa bước sóng'
+'air': 'không khí'
+'glass': 'thủy tinh'
+'$99.75\ \mathrm{nm}$': '$99{,}75\ \mathrm{nm}$'
+'bare N-BK7': 'N-BK7 không phủ'
+'coated': 'có lớp phủ'
+'(a)~the layer': '(a)~lớp phủ'
+'(b)~the reflectance': '(b)~hệ số phản xạ'
+'Two panels. (a) A sketch, not to scale, of a thin layer of magnesium fluoride, 99.75 nanometres thick, on glass, with air above. Light comes in from the upper left. One wave reflects at the top of the layer, the other at the glass below it; the two come back up side by side, drawn as waves, and a crest of one lies beside a trough of the other: they are half a wave out of step. (b) A graph of the reflectance in percent, 0 to 5, against the wavelength from 400 to 700 nanometres. Bare glass reflects a little over 4 percent everywhere. Coated glass reflects about 1.2 percent at 550 nanometres, rising to about 2.3 percent at 400 and 1.6 percent at 700.': 'Hai hình. (a) Một hình phác, không theo tỉ lệ, của một lớp magie florua mỏng, dày 99,75 nanômét, trên thủy tinh, phía trên là không khí. Ánh sáng đi tới từ phía trên bên trái. Một sóng phản xạ ở mặt trên của lớp, sóng kia ở mặt thủy tinh bên dưới; hai sóng đi ngược lên cạnh nhau, vẽ thành các đường sóng, và một đỉnh của sóng này nằm cạnh một hõm của sóng kia: chúng lệch nhau nửa bước sóng. (b) Đồ thị hệ số phản xạ tính theo phần trăm, từ 0 đến 5, theo bước sóng từ 400 đến 700 nanômét. Thủy tinh không phủ phản xạ hơn 4 phần trăm một chút ở mọi bước sóng. Thủy tinh có lớp phủ phản xạ khoảng 1,2 phần trăm ở 550 nanômét, tăng lên khoảng 2,3 phần trăm ở 400 và 1,6 phần trăm ở 700.'

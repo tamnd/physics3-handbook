@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T1-thermal-physics/10-free-energies/solutions.md
-source_hash: "5fd489e8"
+source_hash: "62da4012"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,21 @@ reviewed_by: ""
 3. $H$ đứng giữa $S$ và $p$. Cả hai đường chéo đều đi xuôi mũi tên, nên $\mathrm{d}H = T\,\mathrm{d}S + V\,\mathrm{d}p$.
 4. Theo @eq:fre-dg, đó là thể tích của nước: \qty{1.0}{L} với một kilôgam, tức \qty{100}{J} cho mỗi bar.
 5. Hơi nước. Trên \qty{100}{°C} nước tự sôi và bay hơi hết, và điều gì tự xảy ra thì làm $G$ giảm.
+:::
+
+::: answer chk:fre-cells
+1. Điện tích là $2{,}0 \times 3600 = \qty{7200}{C}$, nên công là $7200 \times 1{,}2 = \qty{8.6}{kJ}$.
+2. Khi mắc nối tiếp, electron qua cả hai viên pin, nên có hai phản ứng lần lượt đẩy nó. Khi mắc song song, nó chỉ qua một trong hai viên. Điện áp đếm số phản ứng trên đường đi của một electron.
+3. Mọi thứ đếm được đều gấp đôi: $\Delta G = \qty{-474.2}{kJ}$ và $z = 4$. Điện áp vẫn là \qty{1.23}{V}.
+4. Độ dốc của $\mathcal{E}$ âm, nên $\Delta S < 0$, và $T\,\Delta S$ cũng âm. Viên pin toả nhiệt ra phòng.
+5. Bằng không. Phản ứng đã dừng, $G$ ở mức thấp nhất, và điện áp bằng không.
+:::
+
+::: answer chk:fre-cell-lab
+1. Trên dây dẫn có dòng điện, một phần điện áp bị mất. Hai sợi dây riêng gần như không có dòng điện, nên chúng đưa tới đúng điện áp của điện trở. Nếu đo cả dây của đế pin, bạn tính luôn phần mất trên những sợi dây ấy.
+2. Chương trình coi mỗi điện áp lớn bằng $5{,}00/4{,}75 = 1{,}053$ lần giá trị thật. Công tỉ lệ với bình phương điện áp, nên kết quả lớn hơn \qty{11}{\%}.
+3. $1{,}426^2/10{,}1 \times 3600 = \qty{725}{J}$, tức khoảng \qty{0.72}{kJ}.
+4. Một viên pin cho \qty{11.2}{kJ}, tức \qty{0.0031}{kW.h}. Vậy cần khoảng 320 viên, giá chừng 160 euro. Đắt gấp khoảng năm trăm lần điện ở ổ cắm.
 :::
 
 ## Bài tập
@@ -202,4 +217,124 @@ khoảng mười lăm nghìn lần áp suất của không khí. Kim cương x�
 (d) Vật nặng kéo với lực $m$ và treo thấp hơn một đoạn $x$, nên năng lượng của nó là $-mx$. Cộng với lò xo, ta được $f - mx = g$. Entanpi cũng có dạng ấy: ở đó tải ép vào, nên năng lượng của nó mang dấu cộng.
 
 (e) $x' = -m/k$, và $g - mx' = -m^2/(2k) + m^2/k = m^2/(2k)$. Với $m = kx$, đó là $\tfrac12 kx^2$, đúng năng lượng ban đầu.
+:::
+
+::: answer exr:fre-cup
+(a) Khoảng 8. (b) Khoảng 5. (c) Khoảng \qty{0.5}{MJ/kg}, một phần sáu mươi so với bơ.
+:::
+
+::: solution exr:fre-cup
+(a) Nước nhận $0{,}25 \times 4186 \times 80 = \qty{84}{kJ}$. Vậy là $84/11 = 7{,}6$, tức 8 viên, nếu không mất chút nhiệt nào. Thực tế phải nhiều hơn, vì cái cốc và không khí cũng ấm lên.
+
+(b) $15 \times 3600 = \qty{54}{kJ}$, và $54/11 = 4{,}9$, nên khoảng 5 viên.
+
+(c) $11/0{,}023 = \qty{480}{kJ/kg}$, tức khoảng \qty{0.5}{MJ/kg}. Bơ có nhiều gấp sáu mươi lần. Một lí do là bơ lấy oxi từ không khí, còn viên pin phải mang oxi theo trong lớp bột đen.
+:::
+
+::: answer exr:fre-daniell
+(a) \qty{-212.2}{kJ/mol}, \qty{1.10}{V}. (b) \qty{6.1}{kJ}. (c) Tăng \qty{1.1}{mV}.
+:::
+
+::: solution exr:fre-daniell
+(a) $T\,\Delta S = 298{,}15 \times (-20{,}3) = \qty{-6.1}{kJ/mol}$, nên $\Delta G = -218{,}3 + 6{,}1 = \qty{-212.2}{kJ/mol}$. Điện áp là $212\,200/(2 \times 96\,485) = \qty{1.10}{V}$.
+
+(b) Cứ mỗi mol kẽm, nhiệt lượng $-T\,\Delta S = \qty{6.1}{kJ}$ toả ra phòng. \qty{212.2}{kJ} kia đi theo dây dẫn.
+
+(c) Độ dốc là $\Delta S/(zF_\mathrm{c}) = -20{,}3/192\,970 = \qty{-1.05e-4}{V/K}$. Khi nhiệt độ thay đổi \qty{-10}{K}, điện áp tăng \qty{1.1}{mV}, một phần nghìn giá trị của nó.
+:::
+
+::: answer exr:fre-recharge
+(a) Đưa vào \qty{11.2}{kJ}, lấy ra \qty{8.3}{kJ}. (b) \qty{2.9}{kJ} đã thành nhiệt.
+:::
+
+::: solution exr:fre-recharge
+(a) Đưa vào: $2{,}2 \times 3600 \times 1{,}42 = \qty{11.2}{kJ}$. Lấy ra: $1{,}9 \times 3600 \times 1{,}22 = \qty{8.3}{kJ}$. Khoảng ba phần tư quay trở lại.
+
+(b) \qty{2.9}{kJ} thiếu đi đã làm ấm viên pin, phần lớn là trong lúc sạc. Một phần điện tích không làm phản ứng quay đầu mà tách nước ra. Về sau nước hình thành trở lại và toả nhiệt.
+
+(c) Ở điện áp lúc nghỉ, chẳng có gì chạy theo chiều nào. Muốn đẩy dòng điện đi ngược, bộ sạc còn phải trả cho phần công bị mất bên trong viên pin.
+
+(d) Bao nhiêu electron rời viên pin ở đầu này thì bấy nhiêu đi vào ở đầu kia. Bộ sạc sinh công lên chúng, và công ấy đưa các chất trở về như cũ.
+:::
+
+::: answer exr:fre-button
+(a) \qty{-320.4}{kJ/mol}, \qty{1.66}{V}. (b) \qty{0.79}{g}. (c) \qty{0.19}{g}; nặng thêm. (d) Khoảng \qty{75}{\%}.
+:::
+
+::: solution exr:fre-button
+(a) Oxi là nguyên tố, nên entanpi của nó tính bằng không, và $\Delta H = \qty{-350.5}{kJ/mol}$. Entropy biến thiên $43{,}2 - 41{,}63 - 205{,}15/2 = \qty{-101.0}{J/(mol.K)}$. Vậy $\Delta G = -350{,}5 + 298{,}15 \times 0{,}1010 = \qty{-320.4}{kJ/mol}$, và $\mathcal{E} = 320\,400/(2 \times 96\,485) = \qty{1.66}{V}$.
+
+(b) Điện tích là $0{,}650 \times 3600 = \qty{2340}{C}$. Nó ứng với $2340/(2 \times 96\,485) = \qty{0.01213}{mol}$ kẽm, tức $0{,}01213 \times 65{,}38 = \qty{0.79}{g}$.
+
+(c) Mỗi mol kẽm cần nửa mol oxi, \qty{16.0}{g}. Vậy viên pin hít vào $0{,}01213 \times 16{,}0 = \qty{0.19}{g}$ và nặng thêm đúng chừng ấy. Đây là loại pin mà bạn có thể dùng một cái cân tốt để biết còn nhiều hay ít.
+
+(d) $1{,}25/1{,}66 = 0{,}75$.
+
+(e) Trong viên pin kiềm, phần lớn chỗ là bột đen, mà bột ấy chỉ để mang oxi. Viên pin cúc áo lấy oxi từ bên ngoài, nên gần như toàn bộ chỗ của nó dành cho kẽm.
+:::
+
+::: answer exr:fre-weston
+(a) \qty{1.01807}{V}, \qty{-50.1}{\micro V/K}. (b) \qty{-196.5}{kJ/mol}, \qty{-9.67}{J/(mol.K)}, \qty{-199.3}{kJ/mol}. (c) Năm phần mười triệu.
+:::
+
+::: solution exr:fre-weston
+(a) Ở \qty{25}{°C}, độ chênh là \qty{5}{K}. Số hạng thứ hai là $40{,}6 \times 5 = \qty{203}{\micro V}$, số hạng thứ ba là $0{,}95 \times 25 = \qty{24}{\micro V}$, nên $\mathcal{E} = 1{,}01830 - 0{,}00023 = \qty{1.01807}{V}$. Độ dốc là $-40{,}6 - 2 \times 0{,}95 \times 5 = \qty{-50.1}{\micro V/K}$.
+
+(b) $\Delta G = -2 \times 96\,485 \times 1{,}01807 = \qty{-196.46}{kJ/mol}$. Theo @eq:fre-cell-slope, $\Delta S = 2 \times 96\,485 \times (-50{,}1 \times 10^{-6}) = \qty{-9.67}{J/(mol.K)}$. Khi đó $T\,\Delta S = \qty{-2.88}{kJ/mol}$, và $\Delta H = \Delta G + T\,\Delta S = -196{,}46 - 2{,}88 = \qty{-199.3}{kJ/mol}$.
+
+(c) Điện áp thay đổi $50{,}1 \times 0{,}01 = \qty{0.50}{\micro V}$ trên khoảng \qty{1}{V}, tức năm phần mười triệu. Vì thế người ta mới giữ các bể ổn định đến vậy.
+
+(d) Điện áp cho $\Delta G$, độ dốc của nó cho $\Delta S$. Hai thứ gộp lại cho $\Delta H$. Một vôn kế và một nhiệt kế đã làm thay việc của nhiệt lượng kế.
+:::
+
+::: answer exr:fre-inner
+(b) 0,97 và \qty{0.21}{W}; 0,77 và \qty{1.3}{W}; 0,50 và \qty{1.9}{W}.
+:::
+
+::: solution exr:fre-inner
+(a) Dòng điện là $I = \mathcal{E}/(R + r)$. Với điện tích $q$, phản ứng cho $q\mathcal{E}$, còn tải nhận $qIR = q\mathcal{E}\,R/(R + r)$. Phần ấy là $R/(R + r)$.
+
+(b) Với \qty{10}{Ω}, phần ấy là $10/10{,}3 = 0{,}97$, dòng điện là \qty{0.146}{A}, và công suất là $0{,}146^2 \times 10 = \qty{0.21}{W}$. Với \qty{1.0}{Ω}, đó là 0,77; \qty{1.15}{A} và \qty{1.3}{W}. Với \qty{0.30}{Ω}, đó là 0,50; \qty{2.5}{A} và \qty{1.9}{W}.
+
+(c) Một nửa công sẽ làm nóng chính viên pin. Chiếc đèn sáng chưa tới một giờ, và nóng tới mức không cầm được. Muốn dùng pin cho tốt, tải phải có điện trở lớn hơn điện trở của pin rất nhiều.
+
+(d) $R$ tiến tới không, và phần ấy cũng vậy. Toàn bộ $-\Delta G$ thành nhiệt trong viên pin, y như trong cốc kín.
+:::
+
+::: hint exr:fre-engine-limit
+(b) So sánh $T_0/T_\mathrm{h}$ với $T_0\,\Delta S/\Delta H$. (d) Hỏi xem khí cháy toả nhiệt ở những nhiệt độ nào trong lúc nguội đi, và khi nào hơi nước ngưng thành nước.
+:::
+
+::: answer exr:fre-engine-limit
+(b) Kể từ $T_\mathrm{h} = \Delta H/\Delta S$, với hiđro là \qty{1750}{K}. (c) Bằng không.
+:::
+
+::: solution exr:fre-engine-limit
+(a) Chia $\Delta G = \Delta H - T_0\,\Delta S$ cho $\Delta H$.
+
+(b) Động cơ có giới hạn $1 - T_0/T_\mathrm{h}$. Nó cao hơn nếu $T_0/T_\mathrm{h} < T_0\,\Delta S/\Delta H$, tức là nếu $T_\mathrm{h} > \Delta H/\Delta S$. Với hiđro, đó là $285\,800/163{,}3 = \qty{1750}{K}$.
+
+(c) Tại $T_\mathrm{h} = \Delta H/\Delta S$, năng lượng Gibbs $\Delta H - T_\mathrm{h}\,\Delta S$ bằng không. Với $\Delta H$ và $\Delta S$ không đổi, ở đó phản ứng chẳng còn gì thúc đẩy, và cao hơn nữa thì nước tự tách ra. Vậy không ngọn lửa nào của phản ứng này giữ được một vật nóng hơn thế.
+
+(d) Ngọn lửa nóng hơn \qty{1750}{K}, vì nước thật trong ngọn lửa là hơi, và với hơi thì $\Delta S$ nhỏ hơn nhiều. Nhưng khi đó nhiệt không toả ra hết ở \qty{2400}{K}. Khí cháy nguội dần trên đường qua động cơ, và phần lớn nhiệt của nó đến ở những nhiệt độ thấp hơn. \qty{15}{\%} cuối cùng chỉ đến khi hơi ngưng thành nước, dưới \qty{100}{°C}. Tính từng phần theo đúng nhiệt độ của nó thì tổng vẫn dưới $-\Delta G$. Không con đường nào từ cùng điểm đầu tới cùng điểm cuối cho được nhiều hơn.
+:::
+
+::: hint exr:fre-pressure
+(b) Một mol hiđro ở áp suất $p$ có năng lượng Gibbs nhiều hơn ở \qty{1}{bar} một lượng $RT\ln(p/\qty{1}{bar})$. Vậy phản ứng có nhiều hơn để cho. (d) Một mol nước cần nửa mol oxi. (e) Bây giờ phản ứng là gì, và năng lượng của khí lí tưởng thay đổi thế nào theo áp suất?
+:::
+
+::: answer exr:fre-pressure
+(a) Hầu như không đổi. (c) \qty{59}{mV}. (d) \qty{10}{mV}. (e) Có, \qty{59}{mV}; từ nhiệt của căn phòng.
+:::
+
+::: solution exr:fre-pressure
+(a) Nó tăng \qty{5}{\%}. Lôgarit biến thừa số một trăm thành một bước nhỏ.
+
+(b) Các chất ban đầu có thêm $RT\ln(p/\qty{1}{bar})$ năng lượng Gibbs cho mỗi mol, nên $-\Delta G$ lớn thêm chừng ấy. Chia cho $zF_\mathrm{c} = 2F_\mathrm{c}$.
+
+(c) $RT/(2F_\mathrm{c}) = 8{,}314 \times 298{,}15/192\,970 = \qty{12.85}{mV}$, và $\ln 100 = 4{,}605$. Tích là \qty{59}{mV}, cộng thêm vào \qty{1.23}{V}.
+
+(d) Năng lượng Gibbs của nửa mol oxi ở \qty{0.21}{bar} khác đi một lượng $\tfrac12RT\ln 0{,}21$. Lượng này âm, nên điện áp giảm $\tfrac12 \times 12{,}85 \times 1{,}561 = \qty{10}{mV}$.
+
+(e) Hiđro đi từ \qty{100}{bar} sang \qty{1}{bar}, và $\Delta G = -RT\ln 100$. Nó để electron lại ở một bên và nhận electron ở bên kia, nên điện áp là \qty{59}{mV}. Năng lượng của khí lí tưởng không phụ thuộc áp suất. Vậy toàn bộ công đến từ nhiệt của căn phòng, y như ở @ex:fre-gas-work. Viên pin này là một xilanh có pit-tông, làm bằng một tấm màng và hai bản.
 :::

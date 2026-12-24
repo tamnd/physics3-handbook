@@ -1,0 +1,56 @@
+# B1, chapter 3, fig:bnc-spring-damper. The spring and damper model of a bounce (eq:bnc-spring-damper) for the model
+# tennis ball of ex:bnc-tennis-contact: 57.7 g, dropped from 2.54 m. The reader sets the stiffness k and the damping
+# b. The readout gives e, the contact time, the peak force and the largest squash. Left: the model at its largest
+# squash; right: the force of the floor against the time, with no damper dashed. At the start values it is the still
+# picture.
+inputs:
+  - key: k
+    label:
+      en: "Stiffness of the spring, <var>k</var> (kN/m)"
+      vi: "Độ cứng của lò xo, <var>k</var> (kN/m)"
+    min: 5
+    max: 50
+    step: 0.1
+    start: 24.6
+  - key: b
+    label:
+      en: "Damping, <var>b</var> (N s/m)"
+      vi: "Hệ số cản, <var>b</var> (N s/m)"
+    min: 0
+    max: 20
+    step: 0.1
+    start: 6.9
+readout:
+  - key: e
+    label: "<var>e</var>"
+    unit: ""
+    digits: 2
+  - key: tc
+    label: "<var>t</var><sub>c</sub>"
+    unit: "ms"
+    digits: 2
+  - key: fp
+    label:
+      en: "peak force"
+      vi: "lực đỉnh"
+    unit: "N"
+    digits: 0
+  - key: xm
+    label: "<var>x</var><sub>m</sub>"
+    unit: "mm"
+    digits: 1
+say:
+  run:
+    en: "The ball leaves at {e} of its speed of arrival, and the loop takes {loss} of its kinetic energy."
+    vi: "Quả bóng rời sàn với tốc độ bằng {e} lần tốc độ lúc tới, và vòng trễ lấy đi {loss} động năng của nó."
+  elastic:
+    en: "With no damper the force is symmetric, and the ball leaves at its speed of arrival."
+    vi: "Không có bộ giảm chấn, lực đối xứng, và quả bóng rời sàn với tốc độ lúc tới."
+# ex:bnc-tennis-contact: k = 24.6 kN/m and e = 0.75 give t_c = 4.83 ms and a peak of 236 N; the squash is 9.4 mm
+# (figs/B1/_b1_03.py) and the loop takes 1 - e^2 = 0.44 of the energy (fig:bnc-hysteresis). Here b = 6.9 N s/m is
+# m gamma = 0.0577 kg x 119.2 /s to two figures. With no damper the peak is v sqrt(k m) = 266 N and e = 1.
+checks:
+  - in: {k: 24.6, b: 6.9}
+    out: {e: 0.7490898389260923, tc: 4.831686906528833, fp: 236.0888887460847, xm: 9.436608207587666, say: run}
+  - in: {k: 24.6, b: 0}
+    out: {e: 1, fp: 265.9633655524761, say: elastic}

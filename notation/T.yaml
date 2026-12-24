@@ -700,3 +700,27 @@ symbols:
     concept: ""
     volume: T1/10-free-energies
     local: true
+  - latex: 'F_\mathrm{c}'
+    macro: ""
+    meaning: Faraday constant, the charge of one mole of electrons
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'z'
+    macro: ""
+    meaning: moles of electrons that go round for one mole of a reaction
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: resistance of the load of a cell
+    concept: ""
+    volume: T1/10-free-energies
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: inner resistance of a cell
+    concept: ""
+    volume: T1/10-free-energies
+    local: true

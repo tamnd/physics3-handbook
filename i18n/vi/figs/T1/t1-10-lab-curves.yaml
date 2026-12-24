@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-10-lab-curves.py in Vietnamese.
+'(a)~against the time': '(a)~theo thời gian'
+'(b)~against the charge': '(b)~theo điện tích'
+'at rest': 'lúc nghỉ'
+'$11.2\,\mathrm{kJ}$': '$11{,}2\,\mathrm{kJ}$'
+'Two graphs of the voltage, from 0 to 1.6 volts. (a) Against the time, from 0 to 24 hours. The points start at 1.56, fall fast to 1.44 in the first two hours, then steadily through 1.15 at 12 hours to 0.80 at 22.4 hours. (b) Against the charge, from 0 to 3 ampere-hours. The same curve ends at 2.6 ampere-hours. The area under it is shaded and marked 11.2 kilojoules. A dashed curve lies a little above it, and the strip between them widens to the right.': 'Hai đồ thị của điện áp, từ 0 tới 1,6 vôn. (a) Theo thời gian, từ 0 tới 24 giờ. Các điểm bắt đầu ở 1,56, giảm nhanh xuống 1,44 trong hai giờ đầu, rồi giảm đều qua 1,15 lúc 12 giờ tới 0,80 lúc 22,4 giờ. (b) Theo điện tích, từ 0 tới 3 ampe giờ. Vẫn đường cong ấy, kết thúc ở 2,6 ampe giờ. Diện tích dưới nó được tô và ghi 11,2 kilôjun. Một đường đứt nét nằm cao hơn nó một chút, và dải giữa hai đường rộng dần về bên phải.'

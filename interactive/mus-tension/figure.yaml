@@ -1,0 +1,54 @@
+# B1, chapter 9, fig:mus-lab-fit. The pitch of a string against the square root of its tension. The reader sets the
+# tension F_T, the length L and the mass per length mu of the string. By eq:mus-fundamental, f_1 =
+# sqrt(F_T)/(2 L sqrt(mu)): a line through zero with the slope 1/(2 L sqrt(mu)), drawn up to 60 N, with a dot at the
+# tension of the slider. The open circles are the five simulated readings of the lab. The readout gives f_1 and the
+# slope, and the sentence names the nearest note of equal temperament (eq:mus-equal). At L = 600 mm and
+# mu = 1.150 g/m the line is the model of the lab; the still picture draws the fitted line, 24.66 Hz/N^(1/2).
+inputs:
+  - key: F
+    label:
+      en: "Tension, <var>F</var><sub>T</sub> (N)"
+      vi: "Lực căng, <var>F</var><sub>T</sub> (N)"
+    min: 2
+    max: 60
+    step: 0.1
+    start: 33.5
+  - key: L
+    label:
+      en: "Length between the pencils, <var>L</var> (mm)"
+      vi: "Chiều dài giữa hai bút chì, <var>L</var> (mm)"
+    min: 400
+    max: 800
+    step: 5
+    start: 600
+  - key: mu
+    label:
+      en: "Mass per length, <var>μ</var> (g/m)"
+      vi: "Mật độ khối lượng dài, <var>μ</var> (g/m)"
+    min: 0.3
+    max: 2
+    step: 0.005
+    start: 1.15
+readout:
+  - key: f
+    label: "<var>f</var><sub>1</sub>"
+    unit: "Hz"
+    digits: 1
+  - key: s
+    label:
+      en: "slope"
+      vi: "hệ số góc"
+    unit: "Hz/N<sup>1/2</sup>"
+    digits: 2
+say:
+  note:
+    en: "The nearest note of equal temperament is {note}, at {fn} Hz, with k = {k} in the rule of equal temperament."
+    vi: "Nốt gần nhất của luật bình quân là {note}, ở {fn} Hz, với k = {k} trong quy tắc của luật bình quân."
+# The lab: mu = 1.150 g/m and L = 600 mm give the slope 24.57 Hz/N^(1/2); the third reading, 3.41 kg or 33.45 N,
+# has the model pitch 142.2 Hz. The question of the lab: 110 Hz needs 19.9 N (2.03 kg), the note A2. exr:mus-lab-high-e:
+# mu = 0.398 g/m needs 27.7 N for A3 at 220 Hz, with the slope 41.8 Hz/N^(1/2).
+checks:
+  - in: {F: 19.9}
+    out: {f: 109.62165941345893, s: 24.573659359149524, note: A2, k: -24, fn: 110, say: note}
+  - in: {F: 27.7, mu: 0.398}
+    out: {f: 219.84525800003806, s: 41.771225593090456, note: A3, k: -12, fn: 220}

@@ -1,0 +1,63 @@
+# T1, chapter 12, fig:phs-lab-setup. Hot water in the syringe of lab:phs-syringe-boil (sec:phs-syringe-lab). The
+# syringe holds 10 mL of water when it is joined to the bottle, whose 31.5 mL of air is at the 100.80 kPa of the room.
+# Pulled to the reading vs, the air falls to 100.80 x 31.5/(31.5 + vs - 10) kPa by Boyle's law; the water boils when
+# that reaches the vapour pressure of Wagner and Pruss [@wagner2002], and the vapour then holds the pressure there.
+# At the start, 85 °C and 40 mL, the water boils; it began to at 33.37 mL, as in exr:phs-syringe-pull. The model
+# leaves out the vapour that mixes into the air before the water boils.
+inputs:
+  - key: theta
+    label:
+      en: "Temperature of the water, <var>θ</var> (°C)"
+      vi: "Nhiệt độ của nước, <var>θ</var> (°C)"
+    min: 70
+    max: 95
+    step: 0.1
+    start: 85
+  - key: vs
+    label:
+      en: "Reading of the scale, <var>V</var><sub>s</sub> (mL)"
+      vi: "Số chỉ trên thang, <var>V</var><sub>s</sub> (mL)"
+    min: 10
+    max: 60
+    step: 0.5
+    start: 40
+readout:
+  - key: p
+    label:
+      en: "Pressure in the syringe"
+      vi: "Áp suất trong xilanh"
+    unit: "kPa"
+    digits: 2
+  - key: ps
+    label:
+      en: "Vapour pressure of the water"
+      vi: "Áp suất hơi bão hoà của nước"
+    unit: "kPa"
+    digits: 2
+  - key: vb
+    label:
+      en: "Reading at which it starts to boil"
+      vi: "Số chỉ tại đó nước bắt đầu sôi"
+    unit: "mL"
+    digits: 1
+say:
+  calm:
+    en: "The trapped air presses with {p} kPa, more than the {ps} kPa of the vapour. The water at {theta} °C starts to boil at {vb} mL."
+    vi: "Không khí bị nhốt ép với áp suất {p} kPa, lớn hơn {ps} kPa của hơi. Nước ở {theta} °C bắt đầu sôi khi số chỉ là {vb} mL."
+  boil:
+    en: "The pressure has fallen to the vapour pressure, {ps} kPa, so the water at {theta} °C boils. It began to at {vb} mL."
+    vi: "Áp suất đã giảm tới áp suất hơi bão hoà, {ps} kPa, nên nước ở {theta} °C sôi. Nó bắt đầu sôi khi số chỉ là {vb} mL."
+  never:
+    en: "Even at 60 mL the air presses with more than {ps} kPa, so water at {theta} °C never boils in this syringe."
+    vi: "Ngay cả ở 60 mL, không khí vẫn ép mạnh hơn {ps} kPa, nên nước ở {theta} °C không bao giờ sôi trong xilanh này."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # the start: water at 85 °C boils, and began to at 33.37 mL, with 57.87 kPa
+  - in: {}
+    out: {theta: 85, vs: 40, p: 57.868145136113355, ps: 57.868145136113355, vb: 33.36956584717756, say: boil}
+  # just joined: the air of the room, and nothing boils
+  - in: {vs: 10}
+    out: {p: 100.8, ps: 57.868145136113355, vb: 33.36956584717756, say: calm}
+  # at 60 mL the air falls only to 38.96 kPa, so water at 72 °C never boils
+  - in: {theta: 72, vs: 60}
+    out: {p: 38.95950920245399, ps: 34.001618318264256, vb: 71.88379045018615, say: never}

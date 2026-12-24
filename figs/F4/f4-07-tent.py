@@ -40,8 +40,8 @@ def tent(a, b):
     f.curve((XC, tent0(X)), color="ink", width=style.VECTOR, dash="dashed")
     for t in (10, 30, 120):
         f.curve((XC, PROF[t]), color="accent" if t == 30 else "ink", width=style.CURVE if t == 30 else style.VECTOR)
-    a.label(f(15, float(PROF[10][600])), "10\\,\\mathrm{s}", pos="above", size="small", gap=2)
-    a.label(f(15, float(PROF[30][600])), "30\\,\\mathrm{s}", pos="above", size="small", color="accent", gap=2)
+    a.label(f(15, float(PROF[10][600])), "10\\,\\mathrm{s}", pos="below", size="small", gap=4)
+    a.label(f(15, float(PROF[30][600])), "30\\,\\mathrm{s}", pos="below", size="small", color="accent", gap=3)
     a.label(f(15, float(PROF[120][600])), "120\\,\\mathrm{s}", pos="above", size="small", gap=2)
     a.caption = "the profile"
 

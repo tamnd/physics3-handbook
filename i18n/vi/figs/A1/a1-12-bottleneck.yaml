@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-12-bottleneck.py in Vietnamese.
+'photons above 2.22 MeV': 'số photon trên 2,22 MeV'
+'for each nucleon': 'ứng với mỗi nucleon'
+'deuterons broken': 'đơteri bị phá vỡ'
+'as they form': 'ngay khi hình thành'
+'deuterium survives': 'đơteri tồn tại được'
+'A graph of the number of photons with enough energy to break a deuteron, more than 2.22 MeV, for each nucleon, on a scale of powers of ten from 10^-8 to 10^9, against the temperature kT, from 1 MeV on the left down to 0.05 MeV on the right, with the time in seconds along the top. The curve starts near a billion at 1 MeV, about one second, and falls ever more steeply. It crosses one photon per nucleon at kT = 0.082 MeV, a temperature of 9.6 × 10^8 kelvin, about 190 seconds after the Big Bang, marked by a dot. To the left deuterons are broken as fast as they form; to the right deuterium survives.': 'Đồ thị số photon đủ năng lượng để phá vỡ một hạt nhân đơteri, trên 2,22 MeV, ứng với mỗi nucleon, theo thang lũy thừa của mười từ 10^-8 đến 10^9, theo nhiệt độ kT, từ 1 MeV ở bên trái xuống 0,05 MeV ở bên phải, với thời gian tính bằng giây dọc theo cạnh trên. Đường cong bắt đầu gần một tỉ ở 1 MeV, khoảng một giây, rồi giảm ngày càng dốc. Nó đi qua mức một photon cho mỗi nucleon ở kT = 0,082 MeV, tức nhiệt độ 9,6 × 10^8 kelvin, khoảng 190 giây sau Vụ Nổ Lớn, đánh dấu bằng một chấm. Bên trái, đơteri bị phá vỡ nhanh như khi chúng hình thành; bên phải, đơteri tồn tại được.'

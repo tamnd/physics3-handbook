@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-11-exr-liquids.py in Vietnamese.
+'$m$ (mg)': '$m$ (mg)'
+'water': 'nước'
+'soapy water': 'nước xà phòng'
+'rubbing alcohol': 'cồn sát trùng'
+'37.6 mg': '37,6 mg'
+'16.0 mg': '16,0 mg'
+'12.0 mg': '12,0 mg'
+'simulated': 'mô phỏng'
+'A graph of the mass of one drop in milligrams, from 0 to 45 up, for three liquids side by side, marked simulated. Water is at 37.6 mg, soapy water at 16.0 mg and rubbing alcohol at 12.0 mg. Each dot is the mean of three runs, with a bar of one standard error, shorter than the dot is wide. Three small open circles beside each dot give the three runs.': 'Đồ thị của khối lượng của một giọt tính bằng miligam, từ 0 đến 45 theo chiều dọc, cho ba chất lỏng cạnh nhau, ghi mô phỏng. Nước ở 37,6 mg, nước xà phòng ở 16,0 mg và cồn sát trùng ở 12,0 mg. Mỗi điểm là trung bình của ba lần đo, với một thanh một sai số chuẩn, ngắn hơn bề rộng của điểm. Ba vòng tròn rỗng nhỏ cạnh mỗi điểm cho ba lần đo.'

@@ -1,0 +1,50 @@
+# T1, chapter 11, fig:mxr-chain. A toy chain of 20 links, each to the right or the left (sec:mxr-rubber). The
+# slider sets the number n of links to the right; the ends then lie 2n - 20 links apart, and the number of shapes
+# is Omega = 20!/(n! (20 - n)!). At the start value, n = 10, Omega = 184756, as in the still picture
+# figs/T1/t1-11-chain.py and der:mxr-chain.
+inputs:
+  - key: n
+    label:
+      en: "Links to the right, <var>n</var>"
+      vi: "Số mắt hướng sang phải, <var>n</var>"
+    min: 10
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: ends
+    label:
+      en: "Distance between the ends"
+      vi: "Khoảng cách giữa hai đầu"
+    unit: "links"
+    digits: 0
+  - key: omega
+    label:
+      en: "Number of shapes, Ω"
+      vi: "Số hình dạng, Ω"
+    unit: ""
+    digits: 0
+  - key: lnomega
+    label:
+      en: "ln Ω"
+      vi: "ln Ω"
+    unit: ""
+    digits: 3
+say:
+  chain:
+    en: "With {n} links to the right the ends lie {ends} links apart, and the chain has {omega} shapes."
+    vi: "Với {n} mắt hướng sang phải, hai đầu cách nhau {ends} mắt, và chuỗi có {omega} hình dạng."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # the coiled chain of the still picture
+  - in: {}
+    out: {ends: 0, omega: 184756, lnomega: 12.126791314602455, say: chain}
+  # the stretched chain of the still picture
+  - in: {n: 16}
+    out: {ends: 12, omega: 4845, lnomega: 8.485702524324866}
+  # the check of der:mxr-chain
+  - in: {n: 15}
+    out: {ends: 10, omega: 15504, lnomega: 9.648853334130548}
+  # all links to the right
+  - in: {n: 20}
+    out: {ends: 20, omega: 1, lnomega: 0}
