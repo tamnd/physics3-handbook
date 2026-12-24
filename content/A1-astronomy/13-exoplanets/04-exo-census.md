@@ -6,16 +6,16 @@ Each method finds some planets easily and misses others. A count of all known pl
 
 ## The archive
 
-The NASA Exoplanet Archive keeps the list of all planets that have been confirmed, with their measured properties [@akeson2013]. The book keeps a copy taken on 23 December 2026, in `data/A1/exoplanet-archive/`. It lists 6488 planets. Of these, 4803 were found by transits, 1207 by the wobble, 296 by microlensing and 99 by imaging. Pulsar timing found 8, and the positions on the sky 17. Only 46 planets were known by the end of 2000, and 498 by the end of 2010. Kepler and TESS brought the rest.
+The NASA Exoplanet Archive keeps the list of all planets that have been confirmed, with their measured properties [@akeson2013; @christiansen2025]. The book keeps a copy taken on 23 December 2026, in `data/A1/exoplanet-archive/`. It lists 6488 planets. Of these, 4803 were found by transits, 1207 by the wobble, 296 by microlensing and 99 by imaging. Pulsar timing found 8, and the positions on the sky 17. Only 46 planets were known by the end of 2000, and 498 by the end of 2010. Kepler and TESS brought the rest.
 
 @fig:exo-census-mass draws the mass of each planet against its period, coloured by the method that found it. @fig:exo-census-radius draws the radius against the period for the planets that transit. The planets of the Solar System are marked for comparison. Switch the methods on one at a time in the moving figure, and watch each one fill its own corner.
 
 ::: figure fig:exo-census-mass {fig=a1-13-census-mass width=1 interactive=exo-census}
-The mass of each confirmed planet against its period, on logarithmic axes, coloured by the method that found it. For planets found by the wobble alone, the mass is the minimum mass. The letters mark the planets of the Solar System. Data: NASA Exoplanet Archive, 23 December 2026 [@akeson2013].
+The mass of each confirmed planet against its period, on logarithmic axes, coloured by the method that found it. For planets found by the wobble alone, the mass is the minimum mass. The letters mark the planets of the Solar System. Data: NASA Exoplanet Archive, 23 December 2026 [@christiansen2025].
 :::
 
 ::: figure fig:exo-census-radius {fig=a1-13-census-radius width=1}
-The radius of each planet found by its transit against its period, on logarithmic axes, with the planets of the Solar System marked. Data: NASA Exoplanet Archive, 23 December 2026 [@akeson2013].
+The radius of each planet found by its transit against its period, on logarithmic axes, with the planets of the Solar System marked. Data: NASA Exoplanet Archive, 23 December 2026 [@christiansen2025].
 :::
 
 ## Hot Jupiters

@@ -14,7 +14,7 @@ The first images of several planets around one star came in 2008 and 2010 [@maro
 
 Perryman's handbook covers every method of this chapter with its formulas and its history [@perryman2018]. Winn's chapter is the standard account of the geometry of a transit, and @sec:exo-transits follows it [@winn2010]. For a gentler view, see the sections on planets of other stars in OpenStax *Astronomy 2e* [@fraknoi2022]. Carroll and Ostlie treat them at the next level [@carroll2007].
 
-The census of @sec:exo-census is a copy of the table of the NASA Exoplanet Archive, taken on 23 December 2026 [@akeson2013]. The archive grows by a few hundred planets each year, so a new copy will give larger numbers. The light curve of the lab is from TESS, sector 56, through the archive MAST [@ricker2015]. The parameters of HD 209458 come from Torres and his colleagues [@torres2008].
+The census of @sec:exo-census is a copy of the table of the NASA Exoplanet Archive, taken on 23 December 2026 [@christiansen2025]. The archive grows by a few hundred planets each year, so a new copy will give larger numbers. The light curve of the lab is from TESS, sector 56, through the archive MAST [@ricker2015]. The parameters of HD 209458 come from Torres and his colleagues [@torres2008].
 
 All the results of 2020 and later cited here are from refereed papers. They include the velocities of Proxima Centauri from ESPRESSO [@faria2022; @pepe2021], the share of rocky planets in the habitable zone [@bryson2021], and the masses of the planets of TRAPPIST-1 [@agol2021]. They also include the first spectra of rocky and giant planets from JWST [@greene2023; @zieba2023; @jwst2023; @rustamkulov2023].
 

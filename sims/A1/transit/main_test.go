@@ -62,6 +62,19 @@ func TestOutput(t *testing.T) {
 			t.Errorf("profile at k %.4f: chi2 %.3f below the fit %.3f", q.K, q.Chi2, s.Chi2)
 		}
 	}
+	// with b and aR of Torres et al. the linear law gives their k but fits far worse; the quadratic law, with one
+	// more coefficient, fits at least as well as the linear law with a smaller k, and holds their b and aR at a
+	// small cost
+	tl, tq, q := s.TorresLinear, s.TorresQuad, s.Quad
+	if math.Abs(tl.K-TorresK) > 0.0005 || tl.B != TorresB || tl.AR != TorresAR || s.Chi2TorresLinear < s.Chi2+50 {
+		t.Errorf("Torres geometry, linear law: %+v, chi2 %.1f", tl, s.Chi2TorresLinear)
+	}
+	if s.Chi2Quad > s.Chi2+0.01 || !(q.K < p.K) || q.U1+q.U2 > 1 {
+		t.Errorf("quadratic law: %+v, chi2 %.1f", q, s.Chi2Quad)
+	}
+	if tq.B != TorresB || tq.AR != TorresAR || s.Chi2TorresQuad > s.Chi2Quad+20 || math.Abs(tq.K-TorresK) > 0.001 {
+		t.Errorf("Torres geometry, quadratic law: %+v, chi2 %.1f", tq, s.Chi2TorresQuad)
+	}
 	fold, _ := os.ReadFile(filepath.Join(dir, "fold.csv"))
 	lines := strings.Split(strings.TrimSpace(string(fold)), "\n")
 	if len(lines) != 203+2 || !strings.HasPrefix(lines[0], "# go run ./A1/transit") {

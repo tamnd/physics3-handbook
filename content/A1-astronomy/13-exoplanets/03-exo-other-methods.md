@@ -21,7 +21,7 @@ A picture of a planet must pick out a faint point beside a bright one. Seen from
 Taking a picture of the planet itself is **direct imaging**. In 2008 Christian Marois and his colleagues photographed three giant planets around the young star HR 8799, $\qty{41}{pc}$ away [@marois2008]. A fourth, closer to the star, followed in 2010 [@marois2010]. All four have masses of 5 to 10 Jupiters and orbit 15 to 70 au from the star (@fig:exo-hr8799). Over the years their motion around the star can be seen. Imaging finds young, heavy planets far from their stars, the opposite of what the wobble and the transit find.
 
 ::: figure fig:exo-hr8799 {fig=a1-13-hr8799 width=0.8}
-The four planets of HR 8799, labelled b to e, seen by the James Webb Space Telescope at wavelengths from 4.1 to 4.6 micrometres, shown in grey. A coronagraph blocks the light of the star, marked by the star symbol. Credit: NASA, ESA, CSA, STScI, W. Balmer (JHU), L. Pueyo (STScI), M. Perrin (STScI); CC BY 4.0.
+The four planets of HR 8799, labelled b to e, seen by the James Webb Space Telescope at wavelengths from 4.1 to 4.6 micrometres, shown in grey [@balmer2025]. A coronagraph blocks the light of the star, marked by the star symbol. Credit: NASA, ESA, CSA, STScI, W. Balmer (JHU), L. Pueyo (STScI), M. Perrin (STScI); CC BY 4.0. Made grey and averaged in blocks of 3 x 3 pixels.
 :::
 
 ## Lenses of gravity

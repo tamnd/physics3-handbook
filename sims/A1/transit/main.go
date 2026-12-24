@@ -10,6 +10,8 @@
 // transit with that shape, fits a straight line to the middles for the period, and folds again, three times over.
 // It writes fold.csv (the bins, the two models and the residuals), times.csv (the middles), profile.csv (the least
 // chi^2 at fixed k), curves.csv (model curves for the figures) and summary.json. With no -out it prints the summary.
+// For the comparison with Torres, Winn and Holman (2008) it also fits with their b and a/R* held, and with the
+// quadratic law of limb darkening.
 package main
 
 import (
@@ -42,6 +44,14 @@ const (
 	ProfN    = 4        // the profile runs from k - ProfN ProfStep to k + ProfN ProfStep
 	MidSpan  = 0.02     // days: the search for the middle of a transit, +- 29 minutes
 	RoundsEp = 3        // the rounds of fold, fit and ephemeris
+)
+
+// The shape of the transit of HD 209458 b from Torres, Winn and Holman (2008), Table 4 (refs/torres2008.yaml), for
+// the comparison: the fit is done again with their b and aR held.
+const (
+	TorresK  = 0.12086
+	TorresB  = 0.507
+	TorresAR = 8.76
 )
 
 // Transit is a middle of a transit in times.csv and summary.json.
@@ -82,6 +92,14 @@ type Summary struct {
 	SigRpJ      float64              `json:"sigma_rp_rjup"`
 	RhoStar     float64              `json:"rho_star"` // kg/m^3
 	Profile     []model.ProfilePoint `json:"profile"`
+	// the fit with b and aR held at the values of Torres et al., for the linear law (k and u fitted) and for the
+	// quadratic law (k, u1 and u2 fitted), and the quadratic law with all five free
+	TorresLinear     model.Params `json:"torres_geometry_linear"`
+	Chi2TorresLinear float64      `json:"chi2_torres_geometry_linear"`
+	Quad             model.Quad   `json:"quadratic"`
+	Chi2Quad         float64      `json:"chi2_quadratic"`
+	TorresQuad       model.Quad   `json:"torres_geometry_quadratic"`
+	Chi2TorresQuad   float64      `json:"chi2_torres_geometry_quadratic"`
 }
 
 func main() {
@@ -212,6 +230,11 @@ func analyse(obs []model.Obs, T0, P, bw float64) (Summary, model.Fitter, model.P
 	s.RpJ = s.RpM / RJup
 	s.SigRpJ = s.RpJ * math.Hypot(SigRStar/RStar, s.SigK/p.K)
 	s.RhoStar = model.StarDensity(p.AR, P*Day)
+	s.TorresLinear, s.Chi2TorresLinear = fit.Fit(model.Params{K: p.K, B: TorresB, AR: TorresAR, U: p.U}, "b", "aR")
+	s.Quad, s.Chi2Quad = fit.FitQuad(model.Quad{K: p.K, B: p.B, AR: p.AR, U1: p.U, U2: 0})
+	q := s.Quad
+	q.B, q.AR = TorresB, TorresAR
+	s.TorresQuad, s.Chi2TorresQuad = fit.FitQuad(q, "b", "aR")
 	return s, fit, s.Uniform
 }
 

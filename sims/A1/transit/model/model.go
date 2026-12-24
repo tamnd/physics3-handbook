@@ -10,7 +10,8 @@
 // integral of I over the part of the star it covers. The model takes it ring by ring: the ring of radius r loses the
 // arc 2 r kappa(r) dr, where kappa is the half-angle of the arc inside the planet. The rule of the midpoint after the
 // change of variable r = r1 + (r2 - r1)(1 - cos(phi))/2 puts more points near the ends, where kappa changes fast.
-// With u = 0 the result is the exact area of the overlap of two circles.
+// With u = 0 the result is the exact area of the overlap of two circles. FluxQuad does the same for the quadratic
+// law I(mu)/I(1) = 1 - u1 (1 - mu) - u2 (1 - mu)^2, used to test how much the law moves the fit.
 //
 // The planet moves on a circle of radius a = aR R* in the period P, seen at the impact parameter b = aR cos(i). At the
 // time t from the middle of the transit, z = aR sqrt(sin^2(2 pi t/P) + cos^2(i) cos^2(2 pi t/P)).
@@ -86,19 +87,55 @@ func coveredMu(z, k float64) float64 {
 		sum = 2 * math.Pi / 3 * (1 - math.Pow(1-a*a, 1.5))
 		r1 = a
 	}
+	return sum + edgeRings(z, k, r1, func(r float64) float64 { return math.Sqrt(math.Max(0, 1-r*r)) })
+}
+
+// edgeRings sums g(r) over the rings from r1 to min(1, z + k) that the edge of the planet crosses, each ring giving
+// g(r) 2 r kappa(r) dr, with Steps points.
+func edgeRings(z, k, r1 float64, g func(float64) float64) float64 {
 	r2 := math.Min(1, z+k)
 	if r2 <= r1 {
-		return sum
+		return 0
 	}
 	L := r2 - r1
+	sum := 0.0
 	for j := 0; j < Steps; j++ {
 		phi := math.Pi * (float64(j) + 0.5) / Steps
 		r := r1 + L*(1-math.Cos(phi))/2
 		dr := L * math.Sin(phi) * math.Pi / (2 * Steps)
 		kappa := math.Acos(clamp((r*r + z*z - k*k) / (2 * r * z)))
-		sum += math.Sqrt(math.Max(0, 1-r*r)) * 2 * r * kappa * dr
+		sum += g(r) * 2 * r * kappa * dr
 	}
 	return sum
+}
+
+// coveredR2 is the integral of r^2 over the part of the star covered by the disk of radius k at the distance z. The
+// rings inside the planet give pi a^4/2.
+func coveredR2(z, k float64) float64 {
+	sum := 0.0
+	r1 := z - k
+	if r1 < 0 {
+		a := math.Min(1, -r1)
+		sum = math.Pi * a * a * a * a / 2
+		r1 = a
+	}
+	return sum + edgeRings(z, k, r1, func(r float64) float64 { return r * r })
+}
+
+// FluxQuad is the flux of the star, in units of its whole light, for the quadratic law of limb darkening
+// I(mu)/I(1) = 1 - u1 (1 - mu) - u2 (1 - mu)^2. With mu^2 = 1 - r^2 the law is split as
+// I = (1 - u1 - 2 u2) + (u1 + 2 u2) mu + u2 r^2, and the whole star gives pi (1 - u1/3 - u2/6). With u2 = 0 it is
+// Flux.
+func FluxQuad(z, k, u1, u2 float64) float64 {
+	z = math.Abs(z)
+	if z >= 1+k {
+		return 1
+	}
+	if z <= k-1 {
+		return 0
+	}
+	hidden := (1-u1-2*u2)*math.Pi*Overlap(z, k) + (u1+2*u2)*coveredMu(z, k) + u2*coveredR2(z, k)
+	return 1 - hidden/(math.Pi*(1-u1/3-u2/6))
 }
 
 // Params are the shape of a transit: the ratio of the radii k = Rp/R*, the impact parameter b, the radius of the
@@ -108,6 +145,15 @@ type Params struct {
 	B  float64 `json:"b"`
 	AR float64 `json:"a_over_rstar"`
 	U  float64 `json:"u"`
+}
+
+// Quad is the shape of a transit for the quadratic law: k, b, aR and the two coefficients u1 and u2.
+type Quad struct {
+	K  float64 `json:"k"`
+	B  float64 `json:"b"`
+	AR float64 `json:"a_over_rstar"`
+	U1 float64 `json:"u1"`
+	U2 float64 `json:"u2"`
 }
 
 // Z is the distance between the centres of the planet and the star, in units of the radius of the star, at the time
@@ -132,6 +178,19 @@ func Model(t float64, p Params, P, w float64, sub int) float64 {
 	for i := 0; i < sub; i++ {
 		dt := w * ((float64(i)+0.5)/float64(sub) - 0.5)
 		m += Flux(Z(t+dt, P, p.AR, p.B), p.K, p.U)
+	}
+	return m / float64(sub)
+}
+
+// ModelQuad is Model for the quadratic law.
+func ModelQuad(t float64, q Quad, P, w float64, sub int) float64 {
+	if w <= 0 || sub < 2 {
+		return FluxQuad(Z(t, P, q.AR, q.B), q.K, q.U1, q.U2)
+	}
+	m := 0.0
+	for i := 0; i < sub; i++ {
+		dt := w * ((float64(i)+0.5)/float64(sub) - 0.5)
+		m += FluxQuad(Z(t+dt, P, q.AR, q.B), q.K, q.U1, q.U2)
 	}
 	return m / float64(sub)
 }
@@ -360,33 +419,60 @@ func (f Fitter) Chi2(p Params) float64 {
 // from its best point until chi^2 stops falling. The parameters named in fixed ("k", "b", "aR", "u") keep their
 // values from p0.
 func (f Fitter) Fit(p0 Params, fixed ...string) (Params, float64) {
+	v, c := fitFree([]float64{p0.K, p0.B, p0.AR, p0.U}, []float64{0.003, 0.05, 0.3, 0.05},
+		[]string{"k", "b", "aR", "u"}, fixed, func(v []float64) float64 { return f.Chi2(Params{v[0], v[1], v[2], v[3]}) })
+	return Params{v[0], v[1], v[2], v[3]}, c
+}
+
+// Chi2Quad is Chi2 for the quadratic law, or +Inf outside 0 < k < 0.5, 0 <= b < 1 + k, 1.5 < aR < 100,
+// -1 <= u1 <= 2, -1 <= u2 <= 1.5 and u1 + u2 <= 1 (the limb not darker than black).
+func (f Fitter) Chi2Quad(q Quad) float64 {
+	if !(q.K > 0 && q.K < 0.5 && q.B >= 0 && q.B < 1+q.K && q.AR > 1.5 && q.AR < 100 && q.U1 >= -1 && q.U1 <= 2 &&
+		q.U2 >= -1 && q.U2 <= 1.5 && q.U1+q.U2 <= 1) {
+		return math.Inf(1)
+	}
+	c := 0.0
+	for _, b := range f.Bins {
+		d := (b.F - ModelQuad(b.T, q, f.P, f.W, f.Sub)) / f.Sigma
+		c += d * d
+	}
+	return c
+}
+
+// FitQuad is Fit for the quadratic law; fixed may name "k", "b", "aR", "u1" and "u2".
+func (f Fitter) FitQuad(q0 Quad, fixed ...string) (Quad, float64) {
+	v, c := fitFree([]float64{q0.K, q0.B, q0.AR, q0.U1, q0.U2}, []float64{0.003, 0.05, 0.3, 0.05, 0.05},
+		[]string{"k", "b", "aR", "u1", "u2"}, fixed,
+		func(v []float64) float64 { return f.Chi2Quad(Quad{v[0], v[1], v[2], v[3], v[4]}) })
+	return Quad{v[0], v[1], v[2], v[3], v[4]}, c
+}
+
+// fitFree minimises chi2 over the parameters v0 whose names are not in fixed, with the first steps of the simplex,
+// by rounds of NelderMead that halve the steps, until a round gains less than 1e-6.
+func fitFree(v0, steps []float64, names, fixed []string, chi2 func([]float64) float64) ([]float64, float64) {
 	fix := map[string]bool{}
 	for _, s := range fixed {
 		fix[s] = true
 	}
-	names := []string{"k", "b", "aR", "u"}
-	steps := []float64{0.003, 0.05, 0.3, 0.05}
-	get := func(p Params) []float64 { return []float64{p.K, p.B, p.AR, p.U} }
 	var idx []int
 	for i, n := range names {
 		if !fix[n] {
 			idx = append(idx, i)
 		}
 	}
-	put := func(x []float64) Params {
-		v := get(p0)
+	put := func(x []float64) []float64 {
+		v := append([]float64(nil), v0...)
 		for j, i := range idx {
 			v[i] = x[j]
 		}
-		return Params{v[0], v[1], v[2], v[3]}
+		return v
 	}
 	x := make([]float64, len(idx))
 	st := make([]float64, len(idx))
 	for j, i := range idx {
-		x[j] = get(p0)[i]
-		st[j] = steps[i]
+		x[j], st[j] = v0[i], steps[i]
 	}
-	fn := func(x []float64) float64 { return f.Chi2(put(x)) }
+	fn := func(x []float64) float64 { return chi2(put(x)) }
 	best := fn(x)
 	for round := 0; round < 8; round++ {
 		y, c := NelderMead(fn, x, st, 1500, 1e-7)

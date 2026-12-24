@@ -65,6 +65,47 @@ func TestDarkened(t *testing.T) {
 	}
 }
 
+// The quadratic law: with u2 = 0 it is Flux; the integral of r^2 over a planet inside the disk is
+// pi k^2 (z^2 + k^2/2), to 1e-5 of itself with the Steps rings; and it agrees with the polar grid of TestDarkened to 2e-6.
+func TestQuad(t *testing.T) {
+	for _, z := range []float64{0, 0.05, 0.5, 0.88, 0.95, 1.05, 1.11} {
+		if d := math.Abs(FluxQuad(z, 0.12, 0.42, 0) - Flux(z, 0.12, 0.42)); d > 1e-15 {
+			t.Errorf("z %g: u2 = 0 differs from Flux by %g", z, d)
+		}
+	}
+	for _, c := range [][2]float64{{0.5, 0.12}, {0.05, 0.12}, {0.3, 0.6}} {
+		z, k := c[0], c[1]
+		if got, want := coveredR2(z, k), math.Pi*k*k*(z*z+k*k/2); math.Abs(got/want-1) > 1e-5 {
+			t.Errorf("z %g, k %g: integral of r^2 %.12f, want %.12f", z, k, got, want)
+		}
+	}
+	if FluxQuad(0.2, 1.5, 0.3, 0.2) != 0 || FluxQuad(1.2, 0.1, 0.3, 0.2) != 1 {
+		t.Error("a planet larger than the star, or off it")
+	}
+	brute := func(z, k, u1, u2 float64) float64 {
+		const nr, nt = 1500, 3000
+		sum := 0.0
+		for i := 0; i < nr; i++ {
+			rho := k * (float64(i) + 0.5) / nr
+			for j := 0; j < nt; j++ {
+				th := 2 * math.Pi * (float64(j) + 0.5) / nt
+				x, y := z+rho*math.Cos(th), rho*math.Sin(th)
+				if r2 := x*x + y*y; r2 < 1 {
+					m := 1 - math.Sqrt(1-r2)
+					sum += (1 - u1*m - u2*m*m) * rho
+				}
+			}
+		}
+		return 1 - sum*(k/nr)*(2*math.Pi/nt)/(math.Pi*(1-u1/3-u2/6))
+	}
+	for _, c := range [][4]float64{{0.5, 0.12, 0.3, 0.2}, {0.05, 0.12, 0.2, 0.36}, {0.95, 0.12, 0.3, 0.2},
+		{1.05, 0.12, 0.3, 0.2}, {0.1, 0.3, 0.5, 0.4}} {
+		if got, want := FluxQuad(c[0], c[1], c[2], c[3]), brute(c[0], c[1], c[2], c[3]); math.Abs(got-want) > 2e-6 {
+			t.Errorf("%v: flux %.9f, grid %.9f", c, got, want)
+		}
+	}
+}
+
 // A small planet hides the light of the patch it covers. At the distance r from the centre the depth is
 // k^2 (I(r) + (k^2/8) lap I(r)) / (1 - u/3), where lap I = -u ((1 - r^2)^(-3/2) + (1 - r^2)^(-1/2)) is the
 // Laplacian of the law; the second term is the mean of the curvature of I over the planet. For k = 0.01 the two
