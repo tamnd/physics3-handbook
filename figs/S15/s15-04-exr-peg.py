@@ -35,7 +35,7 @@ def peg(c):
     low = P + (0.0, -L)
     c.angle(tuple(P), tuple(bob), tuple(low), None, r=30)
     t = math.radians(PG_TH / 2)
-    c.label((-0.75 * math.sin(t), -0.75 * math.cos(t)), r"40^\circ", pos="center")
+    c.label((-0.6 * math.sin(t), -0.6 * math.cos(t)), r"40^\circ", pos="center")
     c.label(tuple(bob / 2), r"1.20\,\mathrm{m}", pos="left", gap=4)
     nail = (0.0, -SC * PG_D)
     c.point(nail, r=2.6)

@@ -159,6 +159,8 @@ assert near(RO_FN, 606.44, 1e-4) and near(RO_F, 36.386, 1e-4) and near(RO_ETH1, 
 assert near(RO_K, 6426.5, 1e-4) and near(RO_V, 14.062, 1e-4) and near(RO_F2, 38.259, 1e-4)
 assert near(RO_D, 167.97, 1e-4) and near(RO_TOTAL, RO_H / RO_MU, 1e-12) and near(RO_TOTAL, 206.02, 1e-4)
 assert near(RO_X30, 21.410, 1e-4) and RO_MU < math.tan(math.radians(RO_TH))
+RO_E = RO_TOTAL - RO_X30  # (e): from the foot of the 30 degree slope
+assert near(RO_E, 184.60, 1e-4) and round(RO_E) == 185
 
 # ---- exr:cen-playground: up the ladder, down the slide ---------------------------------------------------------
 PL_M, PL_H, PL_V, PL_CHEM = 25.0, 2.5, 4.0, 2500.0
@@ -177,6 +179,8 @@ CT_AIR = CT_K - CT_U
 CT_HFREE = CT_V**2 / (2 * G)
 assert near(CT_K, 4.9) and near(CT_LOST1, 1.1) and near(CT_U, 3.924) and near(CT_AIR, 0.976)
 assert near(CT_HFREE, 9.9898, 1e-4)
+CT_WIDTHS = [round(e, 1) for e in (CT_US, CT_K, CT_LOST1, CT_U, CT_AIR)]  # (c): 1 cm for each joule
+assert CT_WIDTHS == [6.0, 4.9, 1.1, 3.9, 1.0]
 
 # ---- exr:cen-bounces: bounce after bounce (simulated) -----------------------------------------------------------
 BN_M = 0.058

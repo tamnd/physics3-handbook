@@ -43,6 +43,7 @@ def hills(c):
     c.label((xa * S + 0.72, ha * S + 0.12), r"4.0\,\mathrm{m/s}", pos="right", gap=3)
     for name, (x, h) in POINTS.items():
         if h > 0:
-            ph.dimension(c, (x * S, 0.0), (x * S, h * S - 0.03), rf"{h:.1f}\,\mathrm{{m}}", offset=0.0)
+            ph.dimension(c, (x * S, 0.0), (x * S, h * S - 0.03), None, offset=0.0)
+            c.label((x * S, 0.3), rf"{h:.1f}\,\mathrm{{m}}", pos="right", gap=3)
         pos = "below" if h == 0 else "above"
         c.label((x * S, h * S + (0.22 if name == "A" else 0.0)), rf"\mathrm{{{name}}}", pos=pos, gap=4)

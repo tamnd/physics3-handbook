@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.07pt" height="147.11pt" viewBox="0 0 273.07 147.11">
 <!-- figure s15-04-exr-hills from figs/S15/s15-04-exr-hills.py, function hills; fig:cen-exr-hills -->
-<metadata id="m3-figure">{"name": "s15-04-exr-hills", "source": "figs/S15/s15-04-exr-hills.py", "function": "hills", "labels": ["fig:cen-exr-hills"], "sha256": "56e954bd9d9b59f8a3d71d7ef0ad426765d73cec7c85795cd97fd87bad032e16", "alt": "A roller coaster track over hatched ground. From the left it rises to the top of a hill at A, where a small cart stands with an open arrow to the right marked 4.0 m/s. The track falls to the ground at B, rises over a lower hill at C, dips, and rises to a hill at D, a little higher than A, then falls away to the right. Double arrows from the ground up to A, C and D are marked 35.0 m, 28.0 m and 36.0 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-04-exr-hills", "source": "figs/S15/s15-04-exr-hills.py", "function": "hills", "labels": ["fig:cen-exr-hills"], "sha256": "d55d5bd2b89db7e9921038f00c29e5073f242b535f83dfff6dea26ed826ea3db", "alt": "A roller coaster track over hatched ground. From the left it rises to the top of a hill at A, where a small cart stands with an open arrow to the right marked 4.0 m/s. The track falls to the ground at B, rises over a lower hill at C, dips, and rises to a hill at D, a little higher than A, then falls away to the right. Double arrows from the ground up to A, C and D are marked 35.0 m, 28.0 m and 36.0 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,13 +133,13 @@
 <use xlink:href="#glyph-1-1" x="106.091" y="22.651"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="12.788" y="82.516"/>
-<use xlink:href="#glyph-0-5" x="16.933" y="82.516"/>
-<use xlink:href="#glyph-0-1" x="21.077" y="82.516"/>
-<use xlink:href="#glyph-0-2" x="23.038" y="82.516"/>
+<use xlink:href="#glyph-0-4" x="44.232" y="118.019"/>
+<use xlink:href="#glyph-0-5" x="48.376" y="118.019"/>
+<use xlink:href="#glyph-0-1" x="52.521" y="118.019"/>
+<use xlink:href="#glyph-0-2" x="54.481" y="118.019"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="28.668" y="82.516"/>
+<use xlink:href="#glyph-1-0" x="60.111" y="118.019"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="36.465" y="9.334"/>
@@ -148,25 +148,25 @@
 <use xlink:href="#glyph-1-3" x="96.731" y="142.743"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="123.381" y="92.97"/>
-<use xlink:href="#glyph-0-7" x="127.525" y="92.97"/>
-<use xlink:href="#glyph-0-1" x="131.669" y="92.97"/>
-<use xlink:href="#glyph-0-2" x="133.63" y="92.97"/>
+<use xlink:href="#glyph-0-6" x="154.796" y="118.019"/>
+<use xlink:href="#glyph-0-7" x="158.94" y="118.019"/>
+<use xlink:href="#glyph-0-1" x="163.084" y="118.019"/>
+<use xlink:href="#glyph-0-2" x="165.045" y="118.019"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="139.26" y="92.97"/>
+<use xlink:href="#glyph-1-0" x="170.675" y="118.019"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="147.275" y="41.92"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="198.076" y="81.023"/>
-<use xlink:href="#glyph-0-8" x="202.221" y="81.023"/>
-<use xlink:href="#glyph-0-1" x="206.365" y="81.023"/>
-<use xlink:href="#glyph-0-2" x="208.326" y="81.023"/>
+<use xlink:href="#glyph-0-4" x="229.52" y="118.019"/>
+<use xlink:href="#glyph-0-8" x="233.664" y="118.019"/>
+<use xlink:href="#glyph-0-1" x="237.808" y="118.019"/>
+<use xlink:href="#glyph-0-2" x="239.769" y="118.019"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="213.955" y="81.023"/>
+<use xlink:href="#glyph-1-0" x="245.399" y="118.019"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="221.754" y="18.097"/>

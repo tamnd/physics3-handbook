@@ -13,12 +13,13 @@ from phb.figlib import physics as ph
 assert TR_N == (0, 2, 4, 6, 8, 10) and abs(TR_DH - 0.6e-3) < 1e-12
 
 ALT = ("A graph of the height h in millimetres, from 40 to 54, against the number of full swings n, from 0 to 10. "
-       "Six blue points with error bars fall almost in a straight line, from 52.4 mm at n = 0 to 42.0 mm at n = 10.")
+       "Six blue points with error bars fall almost in a straight line, from 52.4 mm at n = 0 to 42.0 mm at n = 10. "
+       "The readings are simulated.")
 
 
 @figure("s15-04-exr-tracker", size=(4.4, 2.4), alt=ALT)
 def tracker(c):
-    f = ph.Frame(c, (0, 10.5), (40, 54), box=(0, 0, 3.8, 2.3))
+    f = ph.Frame(c, (-0.8, 10.6), (40, 54), box=(0, 0, 3.8, 2.3))
     f.axes("n", "h", "", "mm", xticks=list(range(0, 11, 2)), yticks=[40, 42, 44, 46, 48, 50, 52, 54],
            over=(0.3, 0.3))
     hs = [1000 * h for h in TR_H]
