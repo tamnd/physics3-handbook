@@ -15,7 +15,7 @@ reviewed_by: ""
 
 *Dụng cụ.* Cân treo hành lý hoặc lực kế lò xo đo được ít nhất \qty{20}{N}. Túi vải đựng vài quyển sách, khối lượng từ \qty{1.5}{kg} tới \qty{2}{kg}. Tấm ván cứng dài khoảng \qty{1.5}{m}, chẳng hạn tấm kệ. Một chồng sách. Thước dây. Tấm nhựa nhẵn, chẳng hạn túi đựng rác được cắt mở ra, và băng dính giấy. Sổ và bút.
 
-*Lắp đặt.* @fig:wrk-lab-setup vẽ cách lắp đặt. Kẻ vạch ngang tấm ván, cách đầu dưới $L = \qty{1.200}{m}$. Đặt đầu dưới tựa trên sàn, còn chỗ vạch tựa trên chồng sách. Nhiều cân treo hành lý chỉ số đo bằng kilôgam. Khi đó hãy nhân mỗi số chỉ với $g = \qty{9.81}{m/s^2}$ để được niutơn.
+*Lắp đặt.* @fig:wrk-lab-setup vẽ cách lắp đặt. Kẻ vạch ngang tấm ván, cách đầu dưới $L = \qty{1.200}{m}$. Đặt đầu dưới tựa trên sàn, còn chỗ vạch tựa trên chồng sách. Nhiều cân treo hành lý cho số đọc bằng kilôgam. Khi đó hãy nhân mỗi số chỉ với $g = \qty{9.81}{m/s^2}$ để được niutơn.
 
 ::: figure fig:wrk-lab-setup {fig=s15-02-lab-setup width=0.9}
 Cách lắp đặt bài thực hành (không theo tỉ lệ). Đầu dưới của tấm ván tựa trên sàn, còn chỗ vạch tựa trên chồng sách, ở độ cao $h$. Bàn tay kéo túi lên tấm ván bằng cân treo hành lý giữ dọc theo tấm ván.
@@ -41,9 +41,9 @@ Giữ tấm ván ở thấp, với đầu dưới tựa trên sàn, và xếp s�
 
 ## Kết quả
 
-Các số đo trong mục này là số đo mô phỏng. Máy tính tạo ra chúng để cho thấy bài thực hành loại này cho kết quả ra sao. Máy lấy túi \qty{1.80}{kg}, vạch ở $L = \qty{1.200}{m}$ và $g = \qty{9.81}{m/s^2}$. Máy lấy $\mu_k = 0{,}30$ cho túi trên tấm ván trần và $\mu_k = 0{,}12$ cho túi trên tấm nhựa. Máy cộng độ phân tán khoảng \qty{2}{mm} vào mỗi độ cao và khoảng \qty{0.15}{N} vào mỗi số chỉ. Rồi máy làm tròn các số chỉ tới \qty{0.1}{N}. Số đo của chính bạn sẽ khác.
+Các số đọc trong mục này là số đọc mô phỏng. Máy tính tạo ra chúng để cho thấy bài thực hành loại này cho kết quả ra sao. Máy lấy túi \qty{1.80}{kg}, vạch ở $L = \qty{1.200}{m}$ và $g = \qty{9.81}{m/s^2}$. Máy lấy $\mu_k = 0{,}30$ cho túi trên tấm ván trần và $\mu_k = 0{,}12$ cho túi trên tấm nhựa. Máy cộng độ phân tán khoảng \qty{2}{mm} vào mỗi độ cao và khoảng \qty{0.15}{N} vào mỗi số chỉ. Rồi máy làm tròn các số chỉ tới \qty{0.1}{N}. Số đọc của chính bạn sẽ khác.
 
-Lần nâng chậm cho $F_\text{lift} = \qty{17.7}{N}$. Bảng dưới đây cho các số đo mô phỏng ở bốn độ cao, với các công tính bằng jun. Công thêm là $W_\text{board} - W_\text{lift}$.
+Lần nâng chậm cho $F_\text{lift} = \qty{17.7}{N}$. Bảng dưới đây cho các số đọc mô phỏng ở bốn độ cao, với các công tính bằng jun. Công thêm là $W_\text{board} - W_\text{lift}$.
 
 | $h$ (m) | 0,200 | 0,301 | 0,398 | 0,502 |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Lần nâng chậm cho $F_\text{lift} = \qty{17.7}{N}$. Bảng dưới đây cho
 @fig:wrk-lab-plot vẽ công kéo túi lên tấm ván theo công nâng túi. Mọi điểm đều nằm phía trên đường nét đứt ứng với hai công bằng nhau. Các điểm của tấm ván trần cao hơn đường này khoảng \qty{6}{J}, còn các điểm của tấm nhựa cao hơn khoảng \qty{2.4}{J}.
 
 ::: figure fig:wrk-lab-plot {fig=s15-02-lab-plot width=1}
-Các số đo của bài thực hành (số đo mô phỏng). Công kéo túi lên tấm ván được vẽ theo công nâng túi lên cùng độ cao. Chấm tròn: tấm ván trần. Hình vuông: tấm nhựa. Đường nét đứt ứng với hai công bằng nhau. Hãy nhìn khoảng cách giữa mỗi nhóm điểm và đường nét đứt.
+Các số đọc của bài thực hành (số đọc mô phỏng). Công kéo túi lên tấm ván được vẽ theo công nâng túi lên cùng độ cao. Chấm tròn: tấm ván trần. Hình vuông: tấm nhựa. Đường nét đứt ứng với hai công bằng nhau. Hãy nhìn khoảng cách giữa mỗi nhóm điểm và đường nét đứt.
 :::
 
 ::: example ex:wrk-lab (Lực ma sát từ công thêm)
@@ -84,9 +84,9 @@ Kiểm tra: giá trị trung bình khớp với giá trị 0,30 mà máy tính �
 
 Kéo túi lên tấm ván luôn cần nhiều công hơn nâng túi lên cùng độ cao. Công thêm dùng để thắng lực ma sát, và trên tấm ván trần nó khoảng \qty{6}{J} ở mỗi độ nghiêng. Trên tấm nhựa, công thêm giảm xuống khoảng \qty{2.4}{J}, và hai công gần nhau hơn. Nếu hoàn toàn không có ma sát, các điểm sẽ nằm trên đường nét đứt, như @ex:wrk-ramps đã cho thấy với mặt phẳng nghiêng nhẵn.
 
-Theo lí thuyết, công thêm phải giảm một chút khi tấm ván dốc hơn, vì phản lực pháp tuyến giảm theo $\cos\alpha$. Từ độ nghiêng thấp nhất tới cao nhất, $\cos\alpha$ giảm từ 0,986 xuống 0,908, tức 8 %. Độ phân tán của các số đo che mất thay đổi nhỏ này.
+Theo lí thuyết, công thêm phải giảm một chút khi tấm ván dốc hơn, vì phản lực pháp tuyến giảm theo $\cos\alpha$. Từ độ nghiêng thấp nhất tới cao nhất, $\cos\alpha$ giảm từ 0,986 xuống 0,908, tức 8 %. Độ phân tán của các số đọc che mất thay đổi nhỏ này.
 
-Ba hiệu ứng có thể làm mọi số đo thay đổi theo cùng một kiểu. Chúng là sai số hệ thống.
+Ba hiệu ứng có thể làm mọi số đọc thay đổi theo cùng một kiểu. Chúng là sai số hệ thống.
 
 - Lực kéo xiên góc so với tấm ván có thành phần vuông góc với tấm ván. Thành phần này nâng túi lên một chút và làm giảm lực ma sát. Cân vẫn chỉ toàn bộ lực kéo, nhưng chỉ thành phần dọc theo tấm ván thực hiện công trên quãng đường $L$, nên $F L$ lớn hơn công thật của lực kéo.
 - Lực kéo làm túi tăng tốc cho số chỉ cao hơn lực kéo lúc kéo đều. Chỉ đọc số chỉ của cân khi túi chuyển động đều.
@@ -95,7 +95,7 @@ Ba hiệu ứng có thể làm mọi số đo thay đổi theo cùng một kiể
 ::: check chk:wrk-ramp-lab
 1. Vì sao túi phải chuyển động với tốc độ không đổi khi bạn đọc số chỉ của cân?
 2. Cân treo hành lý chỉ \qty{1.25}{kg}. Tìm lực kéo tính bằng niutơn.
-3. Trong số đo mô phỏng, tấm ván trần ở $h = \qty{0.502}{m}$ cho $F = \qty{12.1}{N}$. Tìm công kéo túi lên tấm ván và công thêm.
+3. Trong các số đọc mô phỏng, tấm ván trần ở $h = \qty{0.502}{m}$ cho $F = \qty{12.1}{N}$. Tìm công kéo túi lên tấm ván và công thêm.
 4. Vì sao các điểm của tấm nhựa nằm gần đường nét đứt hơn các điểm của tấm ván trần?
 5. Với tấm ván nhẵn hoàn toàn, các điểm ở @fig:wrk-lab-plot sẽ nằm ở đâu?
 :::

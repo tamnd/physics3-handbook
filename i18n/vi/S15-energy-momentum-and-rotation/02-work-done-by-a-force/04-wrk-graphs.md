@@ -56,7 +56,7 @@ Kiểm tra: cả quá trình kéo giãn tới \qty{0.20}{m} cần $\tfrac12 \tim
 Lực kéo của bàn tay lên lò xo ở @ex:wrk-spring theo độ giãn. Tam giác từ 0 tới \qty{0.10}{m} có diện tích \qty{1.0}{J}. Hình thang từ \qty{0.10}{m} tới \qty{0.20}{m} có diện tích \qty{3.0}{J}.
 :::
 
-Mỗi xentimét giãn thêm cần nhiều công hơn xentimét trước, vì lực kéo tăng khi lò xo giãn. Công thay đổi thế nào khi độ giãn tăng gấp đôi? Công tăng gấp bốn, vì $x$ được bình phương trong @eq:wrk-spring. Chương 3 trở lại với công này, được lò xo tích trữ dưới dạng năng lượng đàn hồi.
+Mỗi xentimét giãn thêm cần nhiều công hơn xentimét trước, vì lực kéo tăng khi lò xo giãn. Công thay đổi thế nào khi độ giãn tăng gấp đôi? Công tăng gấp bốn, vì $x$ được bình phương trong @eq:wrk-spring. Chương 3 trở lại với công này, được lò xo tích trữ dưới dạng thế năng đàn hồi.
 
 ## Lực đẩy thay đổi
 

@@ -9,7 +9,7 @@ inputs:
   - key: th
     label:
       en: "Angle between the pull and the displacement, <var>θ</var> (°)"
-      vi: "Góc giữa lực kéo và độ dời, <var>θ</var> (°)"
+      vi: "Góc giữa lực kéo và độ dịch chuyển, <var>θ</var> (°)"
     min: 0
     max: 180
     step: 1
@@ -37,7 +37,7 @@ readout:
   - key: W
     label:
       en: "Work of the pull over 50 m, <var>W</var> = <var>F</var><var>d</var> cos <var>θ</var>"
-      vi: "Công của lực kéo trên độ dời 50 m, <var>W</var> = <var>F</var><var>d</var> cos <var>θ</var>"
+      vi: "Công của lực kéo trên độ dịch chuyển 50 m, <var>W</var> = <var>F</var><var>d</var> cos <var>θ</var>"
     unit: "J"
     digits: 0
   - key: Wk
@@ -51,25 +51,25 @@ readout:
 say:
   example:
     en: "This is the rope of the sledge example. A pull of {F} N at {th}° does {W} J of work over {d} m, about {Wk} kJ."
-    vi: "Đây là sợi dây của ví dụ về xe trượt. Lực kéo {F} N ở góc {th}° thực hiện công {W} J trên độ dời {d} m, khoảng {Wk} kJ."
+    vi: "Đây là sợi dây của ví dụ về xe trượt. Lực kéo {F} N ở góc {th}° thực hiện công {W} J trên độ dịch chuyển {d} m, khoảng {Wk} kJ."
   none:
     en: "With no pull, the work is zero whatever the angle. A force must act to do work."
     vi: "Khi không có lực kéo, công bằng không dù góc bằng bao nhiêu. Phải có lực tác dụng thì mới có công."
   along:
     en: "The pull points along the displacement, so the whole pull, {Fd} N, acts along the motion. The work is F d = {W} J, the most for this pull."
-    vi: "Lực kéo hướng theo độ dời, nên toàn bộ lực kéo, {Fd} N, tác dụng dọc theo chuyển động. Công bằng F d = {W} J, lớn nhất với lực kéo này."
+    vi: "Lực kéo hướng theo độ dịch chuyển, nên toàn bộ lực kéo, {Fd} N, tác dụng dọc theo chuyển động. Công bằng F d = {W} J, lớn nhất với lực kéo này."
   pos:
     en: "At {th}° the pull has a component of {Fd} N along the motion. The pull does positive work, F d cos θ = {W} J."
     vi: "Ở góc {th}°, lực kéo có thành phần {Fd} N dọc theo chuyển động. Lực kéo thực hiện công dương, F d cos θ = {W} J."
   right:
     en: "At {th}° the pull is perpendicular to the displacement. Its component along the motion is zero, so the pull does no work."
-    vi: "Ở góc {th}°, lực kéo vuông góc với độ dời. Thành phần dọc theo chuyển động bằng không, nên lực kéo không thực hiện công."
+    vi: "Ở góc {th}°, lực kéo vuông góc với độ dịch chuyển. Thành phần dọc theo chuyển động bằng không, nên lực kéo không thực hiện công."
   neg:
     en: "At {th}° the component along the motion, {Fd} N, points back against the motion. The pull does negative work, F d cos θ = {W} J."
     vi: "Ở góc {th}°, thành phần dọc theo chuyển động, {Fd} N, hướng ngược chiều chuyển động. Lực kéo thực hiện công âm, F d cos θ = {W} J."
   back:
     en: "The pull points straight back, against the displacement. The whole pull acts against the motion, and the work is −F d = {W} J."
-    vi: "Lực kéo hướng ngược chiều độ dời. Toàn bộ lực kéo chống lại chuyển động, và công bằng −F d = {W} J."
+    vi: "Lực kéo hướng ngược chiều độ dịch chuyển. Toàn bộ lực kéo chống lại chuyển động, và công bằng −F d = {W} J."
 
 checks:
   # the start values: the still, 120 N at 30 degrees over 50 m, W = 5196 J = 5.20 kJ
