@@ -4601,6 +4601,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the rms duration of a pulse'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the time from the first neutrino of SN 1987A to the first photographs'
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
