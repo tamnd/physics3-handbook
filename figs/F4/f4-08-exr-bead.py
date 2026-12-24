@@ -35,7 +35,7 @@ def exr_bead(a, b):
     f.curve((1 - US, US), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((XS, US), color="accent", width=style.CURVE)
     ph.ball(a, f(1.0, 0.0), r=0.06)
-    a.caption = "m = 1"
+    a.caption = "$m = 1$"
 
     g = ph.Frame(b, (0, 10), (0.9, 1.55), box=(0, 0, 2.4, 1.4))
     g.axes("m", "\\lambda_1 L", "", "", xticks=[0, 2, 4, 6, 8, 10], yticks=[1.0, 1.2, 1.4], grid=False)

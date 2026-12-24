@@ -64,7 +64,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rpt-predict-check
-(a) Không. Quy tắc cần một đầu ra gần phân bố chuẩn và một $u_\mathrm{c}$ được biết rõ (@sec:rpt-expanded). Một phân bố $t$ với bốn bậc tự do chỉ cho 88,4 phần trăm với $\pm 2u$, còn một phân bố chữ nhật nằm trọn trong $\pm 2u$. (b) Nhiều nhất hai chữ số có nghĩa, vì bản thân một độ bất định chuẩn bất định khoảng $1/\sqrt{2\nu}$ (@sec:rpt-rounding). (c) Không nhất thiết. Các thanh $\pm u$ thôi chạm nhau tại $\zeta = 1{,}41$, nhưng phép kiểm định của @eq:cmb-compatible cho phép $\lvert \zeta \rvert$ tới 2 (@sec:rpt-plots). (d) Không. Dải $g \pm U$ của cột mốc gặp đường cong $\gamma_0$ ở mọi vĩ độ từ 30,4° đến cực. Một bảng ngân sách lớn gấp đôi cũng qua được (@sec:rpt-milestone-lab).
+(a) Không. Quy tắc cần một đầu ra gần phân bố chuẩn và một $u_\mathrm{c}$ được biết rõ (@sec:rpt-expanded). Một phân bố $t$ với bốn bậc tự do chỉ cho 88,4 phần trăm với $\pm 2u$, còn một phân bố chữ nhật nằm trọn trong $\pm 2u$. (b) Nhiều nhất hai chữ số có nghĩa, vì bản thân một độ bất định chuẩn bất định khoảng $1/\sqrt{2\nu}$ (@sec:rpt-rounding). (c) Không nhất thiết. Các thanh $\pm u$ thôi chạm nhau tại $\zeta = 1{,}41$, nhưng phép kiểm tra của @eq:cmb-compatible cho phép $\lvert \zeta \rvert$ tới 2 (@sec:rpt-plots). (d) Không. Dải $g \pm U$ của cột mốc gặp đường cong $\gamma_0$ ở mọi vĩ độ từ 30,4° đến cực. Một bảng ngân sách lớn gấp đôi cũng qua được (@sec:rpt-milestone-lab).
 :::
 
 ::: answer exr:rpt-rectangular
@@ -92,7 +92,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rpt-five-readings
-(a) Giá trị trung bình là 18,010 s và $s = \qty{0.0354}{s}$, nên $u_\mathrm{A} = 0{,}0354/\sqrt{5}\ \mathrm{s} = \qty{0.0158}{s}$. Màn hình làm tròn tới 0,01 s, một phân bố chữ nhật có nửa độ rộng 0,005 s, nên $u_\mathrm{B} = 0{,}005/\sqrt{3}\ \mathrm{s} = \qty{0.0029}{s}$. (b) $u_\mathrm{c} = \sqrt{0{,}0158^2 + 0{,}0029^2}\ \mathrm{s} = \qty{0.0161}{s}$. Chỉ số hạng Loại A có $\nu$ hữu hạn, nên $\nu_\mathrm{eff} = 4\,(u_\mathrm{c}/u_\mathrm{A})^4 = 4{,}27$, hạ xuống 4. Khi đó $k = t_{95}(4) = 2{,}776$ và $U = \qty{0.045}{s}$. (c) Một chu kì là một phần mười của thời gian: $T = (1{,}8010 \pm 0{,}0045)$ s với $k = 2{,}78$ và $p = 95$ phần trăm. (d) Số hạng của màn hình nhỏ: $u_\mathrm{B}^2/u_\mathrm{A}^2 = 0{,}0333$. Vậy $(u_\mathrm{c}/u_\mathrm{A})^4 = 1{,}0333^2 = 1{,}068$, và bảng ngân sách giữ gần trọn bốn bậc tự do của độ tản mạn.
+(a) Giá trị trung bình là 18,010 s và $s = \qty{0.0354}{s}$, nên $u_\mathrm{A} = 0{,}0354/\sqrt{5}\ \mathrm{s} = \qty{0.0158}{s}$. Màn hình làm tròn tới 0,01 s, một phân bố chữ nhật có nửa độ rộng 0,005 s, nên $u_\mathrm{B} = 0{,}005/\sqrt{3}\ \mathrm{s} = \qty{0.0029}{s}$. (b) $u_\mathrm{c} = \sqrt{0{,}0158^2 + 0{,}0029^2}\ \mathrm{s} = \qty{0.0161}{s}$. Chỉ số hạng Loại A có $\nu$ hữu hạn, nên $\nu_\mathrm{eff} = 4\,(u_\mathrm{c}/u_\mathrm{A})^4 = 4{,}27$, hạ xuống 4. Khi đó $k = t_{95}(4) = 2{,}776$ và $U = \qty{0.045}{s}$. (c) Một chu kì là một phần mười của thời gian: $T = (1{,}8010 \pm 0{,}0045)$ s với $k = 2{,}78$ và $p = 95$ phần trăm. (d) Số hạng của màn hình nhỏ: $u_\mathrm{B}^2/u_\mathrm{A}^2 = 0{,}0333$. Vậy $(u_\mathrm{c}/u_\mathrm{A})^4 = 1{,}0333^2 = 1{,}068$, và bảng ngân sách giữ gần trọn bốn bậc tự do của độ tản.
 :::
 
 ::: answer exr:rpt-budget
@@ -134,7 +134,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rpt-overlap
-(a) Các thanh $\pm ku$ quanh hai giá trị cách nhau một khoảng $\Delta$ chồng lên nhau khi $\lvert \Delta \rvert < 2ku$. Với $\zeta = \Delta/(\sqrt{2}\,u)$, điều này thành $\lvert \zeta \rvert < 2k/\sqrt{2} = k\sqrt{2}$. (b) Các thanh $\pm u$ chồng lên nhau khi $\lvert \Delta \rvert < u_1 + u_2$. Vì $(u_1 + u_2)^2 \le 2(u_1^2 + u_2^2)$, điều này cho $\lvert \Delta \rvert < \sqrt{2}\sqrt{u_1^2 + u_2^2}$, nên $\lvert \zeta \rvert < \sqrt{2}$. (c) Một chỉ dẫn lỏng hơn. Theo @eq:cmb-u-difference, $u^2(d) = u_1^2 + u_2^2 - 2u(x_1, x_2)$, nhỏ hơn so với các kết quả độc lập. Vậy $\zeta$ lớn hơn mức các thanh gợi ý, và các thanh chồng lên nhau có thể che giấu một khác biệt không qua phép kiểm định.
+(a) Các thanh $\pm ku$ quanh hai giá trị cách nhau một khoảng $\Delta$ chồng lên nhau khi $\lvert \Delta \rvert < 2ku$. Với $\zeta = \Delta/(\sqrt{2}\,u)$, điều này thành $\lvert \zeta \rvert < 2k/\sqrt{2} = k\sqrt{2}$. (b) Các thanh $\pm u$ chồng lên nhau khi $\lvert \Delta \rvert < u_1 + u_2$. Vì $(u_1 + u_2)^2 \le 2(u_1^2 + u_2^2)$, điều này cho $\lvert \Delta \rvert < \sqrt{2}\sqrt{u_1^2 + u_2^2}$, nên $\lvert \zeta \rvert < \sqrt{2}$. (c) Một chỉ dẫn lỏng hơn. Theo @eq:cmb-u-difference, $u^2(d) = u_1^2 + u_2^2 - 2u(x_1, x_2)$, nhỏ hơn so với các kết quả độc lập. Vậy $\zeta$ lớn hơn mức các thanh gợi ý, và các thanh chồng lên nhau có thể che giấu một khác biệt không qua phép kiểm tra.
 :::
 
 ## Sổ ghi chép, trọng lực và cột mốc

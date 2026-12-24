@@ -1,7 +1,7 @@
 ---
 title: Cân bằng pha
 source: content/T1-thermal-physics/12-phase-equilibria/index.md
-source_hash: "29f1f726"
+source_hash: "679a0f14"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chương 7 của B1 đã trả lời nửa sau của câu hỏi. Chương ấy l
 
 Riêng điều kiện ấy đã vẽ nên một tấm bản đồ. Với mỗi chất, mặt phẳng nhiệt độ và áp suất chia thành các vùng rắn, lỏng và khí, ngăn cách bởi các đường. Các đường gặp nhau tại một điểm, và một trong số chúng dừng lại ở một điểm khác. Độ dốc của mỗi đường cũng suy ra từ điều kiện ấy, chỉ với ba dòng đại số. Trên đường giữa nước và hơi nước, độ dốc cho nhiệt độ sôi trên núi. Trên đường giữa nước đá và nước, nó cho biết nước đá tan khi bị nén, dù chỉ một chút.
 
-Chương bắt đầu với bản đồ của nước và của cacbon điôxit. Sau đó chương biến điều kiện năng lượng Gibbs bằng nhau thành một quy tắc và suy ra từ đó độ dốc của mỗi đường. Độ dốc ấy được thử trên số liệu NIST của nước, từ điểm nóng chảy tới gần cuối đường. Cuối cùng, chương lấy tích phân nó để tìm nhiệt độ sôi trên Everest, chính xác tới vài phần mười kelvin. Chương dùng ẩn nhiệt của @sec:cal-latent-heat, entropy nóng chảy của @sec:ent-changes và năng lượng Gibbs của @sec:fre-gibbs.
+Chương bắt đầu với bản đồ của nước và của cacbon điôxit. Sau đó chương biến điều kiện năng lượng Gibbs bằng nhau thành một quy tắc và suy ra từ đó độ dốc của mỗi đường. Độ dốc ấy được thử trên số liệu NIST của nước, từ điểm nóng chảy tới gần cuối đường. Rồi chương lấy tích phân nó để tìm nhiệt độ sôi trên Everest, chính xác tới vài phần mười kelvin. Tiếp đến là đường giữa nước đá và nước, với người trượt băng, sông băng và sợi dây cắt nước đá. Cuối cùng, một bài thực hành làm nước nóng sôi trong một xilanh và đo đường áp suất hơi bão hoà. Chương dùng ẩn nhiệt của @sec:cal-latent-heat, entropy nóng chảy của @sec:ent-changes và năng lượng Gibbs của @sec:fre-gibbs.
 
 ## Mục tiêu
 
@@ -26,7 +26,9 @@ Sau chương này bạn có thể:
 - giải thích vì sao một bình cacbon điôxit lỏng giữ nguyên áp suất cho tới khi gần cạn;
 - định nghĩa thế hóa học của một chất tinh khiết và dùng nó để biết chất đi theo chiều nào giữa hai pha;
 - suy ra phương trình Clausius-Clapeyron từ đẳng thức của các thế hóa học, và thử nó trên số liệu của nước;
-- lấy tích phân phương trình ấy với một ẩn nhiệt thay đổi theo nhiệt độ, và tìm nhiệt độ sôi ở áp suất bất kì.
+- lấy tích phân phương trình ấy với một ẩn nhiệt thay đổi theo nhiệt độ, và tìm nhiệt độ sôi ở áp suất bất kì;
+- tìm xem áp suất hạ nhiệt độ nóng chảy của nước đá bao nhiêu, và đánh giá liệu áp suất có giải thích được giày trượt, sông băng và sợi dây;
+- đo áp suất hơi bão hoà của nước bằng một xilanh và một cảm biến áp suất, và tìm ẩn nhiệt từ các số đọc.
 
 ## Bạn đã sẵn sàng chưa?
 

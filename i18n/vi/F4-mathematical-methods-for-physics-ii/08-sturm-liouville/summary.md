@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/summary.md
-source_hash: "1880b80a"
+source_hash: "c2aaf2fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,3 +19,8 @@ reviewed_by: ""
 - Các mode là đầy đủ: sai số bình phương trung bình của các tổng riêng tiến tới không với mọi dạng có $\int w f^2\,\mathrm{d}x$ hữu hạn.
 - Thương Rayleigh $R[Y] = \int(pY'^2 + qY^2)\,\mathrm{d}x/\int wY^2\,\mathrm{d}x$ của mọi dạng thử triệt tiêu ở các đầu bị giữ thì không nhỏ hơn $\lambda_1$. Sai số của nó là vô cùng bé bậc hai theo sai số của dạng.
 - Dạng thử thẳng cho sợi xích, tức thanh cứng, cho $\lambda_1 L \le 1{,}5$, và \qty{0.6826}{Hz} so với \qty{0.6701}{Hz}. Dạng thử $(1 - u)(1 - 0{,}39u)$ cho $1{,}44603$, chỉ cao hơn \qty{0.016}{\%}.
+- Các đa thức Legendre, Hermite và Laguerre là các mode của những bài toán Sturm-Liouville với $p = 1 - x^2$, $p = w = e^{-x^2}$ và $p = x\,e^{-x}$, $w = e^{-x}$. Giá trị riêng của chúng là $n(n + 1)$, $2n$ và $n$, và mỗi họ trực giao với hàm trọng riêng.
+- Một toán tử giữ nguyên bậc của đa thức thì có các mode là đa thức. Làm cho $1$, $x$, $x^2$, $\dots$ trực giao theo hàm trọng dựng ra đúng họ ấy, nên hàm trọng quyết định họ.
+- Phép bắn tìm được các mode của mọi sợi xích: đi từng bước $X' = Z/p$, $Z' = (q - \lambda w)X$ từ một đầu bằng Runge-Kutta, và đổi $\lambda$ tới khi điều kiện ở đầu xa được thoả. Chia đôi theo độ lệch cho $\lambda_1 L = 1{,}4458$ với sợi xích trơn và $1{,}1160$ khi có một hạt nặng bằng sợi xích.
+- Số không điểm của một phát bắn cho biết khoảng kẹp chứa mode nào. Runge-Kutta bậc bốn với $20$ bước chính xác tới $4 \times 10^{-6}$, còn Euler với $160$ bước vẫn lệch $0{,}012$.
+- Bài thực hành quay video một sợi xích bi ở năm chiều dài. Chu kì theo đúng $T = \qty{1.6684}{s/m^{1/2}} \times \sqrt{L}$, cho $g$ chính xác tới chừng \qty{0.05}{\%}, và nút của mode 2 nằm ở $\lambda_1/\lambda_2 = 0{,}1898$ chiều dài.

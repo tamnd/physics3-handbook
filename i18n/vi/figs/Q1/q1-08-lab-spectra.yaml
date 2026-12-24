@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-08-lab-spectra.py in Vietnamese.
+'brightness': 'độ sáng'
+'(a)~sunlit paper': '(a)~giấy dưới nắng'
+'(b)~candle with salt': '(b)~nến có muối'
+'Two panels against the wavelength from 420 to 680 nm. Panel a: the brightness of the sunlit paper, a broad hump that rises steeply from the left, is highest near 480 nm, falls slowly to 600 nm and steeply above 640 nm. Four shallow dips are marked: H beta at 486 nm, Mg b at 517 nm, Na D at 589 nm and H alpha at 656 nm. Panel b: the brightness of the candle flame with salt, a low curve that rises towards the red and falls above 640 nm, with one tall narrow peak at 589 nm labelled Na D.': 'Hai hình theo bước sóng từ 420 nm đến 680 nm. Hình a: độ sáng của tờ giấy dưới nắng, một bướu rộng tăng nhanh từ bên trái, cao nhất gần 480 nm, giảm chậm tới 600 nm rồi giảm nhanh sau 640 nm. Bốn chỗ trũng nông được đánh dấu: H beta tại 486 nm, Mg b tại 517 nm, Na D tại 589 nm và H alpha tại 656 nm. Hình b: độ sáng của ngọn nến có muối, một đường thấp tăng dần về phía đỏ và giảm sau 640 nm, với một đỉnh cao và hẹp tại 589 nm ghi Na D.'

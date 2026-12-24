@@ -10,7 +10,7 @@ Hệ số $k = 1{,}960$ cho 95 phần trăm giả định rằng $u_\mathrm{c}$ 
 
 ## Một đầu vào: hệ số t
 
-Lấy giá trị trung bình $\bar{q}$ của $n$ số đọc với sai số Gauss. Theo @eq:dis-student-t, tỉ số $(\bar{q} - \mu)/s(\bar{q})$ tuân theo phân bố $t$ Student với $\nu = n - 1$ bậc tự do. Vậy khoảng $\bar{q} \pm t_p(\nu)\, s(\bar{q})$ chứa $\mu$ với xác suất $p$, trong đó $t_p(\nu)$ là hệ số $t$. Với 95 phần trăm, nó bằng 12,71 khi $\nu = 1$, 2,776 khi $\nu = 4$ và 2,042 khi $\nu = 30$. Nó giảm dần về 1,960 khi $\nu$ tăng (@fig:rpt-tfactor). @fig:rpt-coverage cho thấy độ rộng thêm đến từ đâu. Các đuôi của mật độ $t$ chứa nhiều xác suất hơn đuôi của phân bố Gauss, nên $\pm 2$ chứa 88,4 phần trăm khi $\nu = 4$, so với 95,45 phần trăm.
+Lấy giá trị trung bình $\bar{q}$ của $n$ số đọc với sai số Gauss. Theo @eq:dis-student-t, tỉ số $(\bar{q} - \mu)/s(\bar{q})$ tuân theo phân bố $t$ Student với $\nu = n - 1$ bậc tự do. Vậy khoảng $\bar{q} \pm t_p(\nu)\, s(\bar{q})$ chứa $\mu$ với xác suất $p$, trong đó $t_p(\nu)$ là hệ số $t$. Với 95 phần trăm, nó bằng 12,71 khi $\nu = 1$; 2,776 khi $\nu = 4$ và 2,042 khi $\nu = 30$. Nó giảm dần về 1,960 khi $\nu$ tăng (@fig:rpt-tfactor). @fig:rpt-coverage cho thấy độ rộng thêm đến từ đâu. Các đuôi của mật độ $t$ chứa nhiều xác suất hơn đuôi của phân bố Gauss, nên $\pm 2$ chứa 88,4 phần trăm khi $\nu = 4$, so với 95,45 phần trăm.
 
 ::: figure fig:rpt-coverage {fig=f2-13-coverage width=1 interactive=rpt-coverage}
 Mật độ $t$ Student với bốn bậc tự do, một đường liền, và mật độ Gauss, một đường nét đứt, từ $-5$ đến 5. Diện tích dưới đường $t$ giữa $-2$ và 2 được tô và chứa 0,884 của xác suất. Phân bố Gauss chứa 0,954 giữa cùng các giới hạn đó. Đường $t$ thấp hơn ở giữa và cao hơn ở các đuôi. Trong hình trực tuyến, bạn đặt hệ số phủ $k$ và số bậc tự do $\nu$, và hai xác suất thay đổi theo.
@@ -46,12 +46,12 @@ Một thước kẹp đọc bề dày của một cuốn sách năm lần: 24,31
 
 ## Số bậc tự do của cột mốc
 
-@tbl:rpt-welch áp dụng @eq:rpt-welch cho con lắc của Chương 5. Các chiều dài, biên độ và đồng hồ dựa trên những giới hạn mà bảng ngân sách coi là chính xác. Ba số hạng có $\nu_i$ hữu hạn: độ tản mạn của năm lần chạy, và hai đánh giá của $r_\mathrm{g}^2$ và $C_\mathrm{b}$, mỗi đánh giá đáng tin tới khoảng 25 phần trăm.
+@tbl:rpt-welch áp dụng @eq:rpt-welch cho con lắc của Chương 5. Các chiều dài, biên độ và đồng hồ dựa trên những giới hạn mà bảng ngân sách coi là chính xác. Ba số hạng có $\nu_i$ hữu hạn: độ tản của năm lần chạy, và hai đánh giá của $r_\mathrm{g}^2$ và $C_\mathrm{b}$, mỗi đánh giá đáng tin tới khoảng 25 phần trăm.
 
 | Đầu vào | $u_i(g)$ theo m/s² | $\nu_i$ | $u_i^4/\nu_i$ theo m⁴/s⁸ |
 | --- | --- | --- | --- |
 | $\ell$, $d$, $\theta_0$, đồng hồ | 0,006081; 0,015303; 0,001738; 0,000566 | $\infty$ | 0 |
-| $T$, độ tản mạn của năm lần chạy | 0,001208 | 4 | $5{,}33 \times 10^{-13}$ |
+| $T$, độ tản của năm lần chạy | 0,001208 | 4 | $5{,}33 \times 10^{-13}$ |
 | $r_\mathrm{g}^2$ | 0,007943 | 8 | $4{,}977 \times 10^{-10}$ |
 | $C_\mathrm{b}$ | 0,002970 | 8 | $9{,}73 \times 10^{-12}$ |
 | tổng | | | $5{,}080 \times 10^{-10}$ |

@@ -21,7 +21,7 @@ Dùng @eq:rpt-welch với $u_\mathrm{c}^2 = \sum u_i^2$ và mọi $\nu_i$ hữu 
 :::
 
 ::: exercise exr:rpt-five-readings {level=1 kind=computation}
-Một đồng hồ bấm giờ đo mười dao động của một con lắc năm lần: 18,02; 17,96; 18,05; 17,99 và 18,03 s. Màn hình của nó hiện 0,01 s, và các lần bấm bắt đầu và dừng của tay nằm trong độ tản mạn. (a) Tìm giá trị trung bình, độ bất định Loại A của nó, và độ bất định Loại B của màn hình coi như một phân bố chữ nhật. (b) Tìm $u_\mathrm{c}$, $\nu_\mathrm{eff}$ và $U$ cho 95 phần trăm. (c) Hãy cho chu kì cùng độ bất định mở rộng của nó. (d) Vì sao $\nu_\mathrm{eff}$ chỉ vừa trên 4?
+Một đồng hồ bấm giờ đo mười dao động của một con lắc năm lần: 18,02; 17,96; 18,05; 17,99 và 18,03 s. Màn hình của nó hiện 0,01 s, và các lần bấm bắt đầu và dừng của tay nằm trong độ tản. (a) Tìm giá trị trung bình, độ bất định Loại A của nó, và độ bất định Loại B của màn hình coi như một phân bố chữ nhật. (b) Tìm $u_\mathrm{c}$, $\nu_\mathrm{eff}$ và $U$ cho 95 phần trăm. (c) Hãy cho chu kì cùng độ bất định mở rộng của nó. (d) Vì sao $\nu_\mathrm{eff}$ chỉ vừa trên 4?
 :::
 
 ::: exercise exr:rpt-budget {level=2 kind=computation}

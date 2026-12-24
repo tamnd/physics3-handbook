@@ -15,3 +15,8 @@ title: Summary
 - The modes are complete: the mean-square error of the partial sums goes to zero for every shape with a finite $\int w f^2\,\mathrm{d}x$.
 - The Rayleigh quotient $R[Y] = \int(pY'^2 + qY^2)\,\mathrm{d}x/\int wY^2\,\mathrm{d}x$ of any trial that vanishes at the held ends is at least $\lambda_1$. Its error is of the second order in the error of the shape.
 - The straight trial for the chain gives $\lambda_1 L \le 1.5$, the stiff rod, and \qty{0.6826}{Hz} against \qty{0.6701}{Hz}. The trial $(1 - u)(1 - 0.39u)$ gives $1.44603$, only \qty{0.016}{\%} high.
+- The Legendre, Hermite and Laguerre polynomials are the modes of Sturm-Liouville problems with $p = 1 - x^2$, $p = w = e^{-x^2}$ and $p = x\,e^{-x}$, $w = e^{-x}$. Their eigenvalues are $n(n + 1)$, $2n$ and $n$, and each family is orthogonal with its own weight.
+- An operator that keeps the degree of a polynomial has polynomial modes. Making $1$, $x$, $x^2$, $\dots$ orthogonal with the weight builds the same family, so the weight fixes it.
+- Shooting finds the modes of any chain: step $X' = Z/p$, $Z' = (q - \lambda w)X$ from one end with Runge-Kutta, and change $\lambda$ until the far condition holds. Bisection on the miss gives $\lambda_1 L = 1.4458$ for the plain chain and $1.1160$ with a bead of the mass of the chain.
+- The count of zeros of a shot tells which mode a bracket holds. Runge-Kutta of order four with $20$ steps is good to $4 \times 10^{-6}$, and Euler with $160$ steps is still off by $0.012$.
+- The lab films a ball chain at five lengths. The period follows $T = \qty{1.6684}{s/m^{1/2}} \times \sqrt{L}$, which gives $g$ to about \qty{0.05}{\%}, and the node of mode 2 sits at $\lambda_1/\lambda_2 = 0.1898$ of the length.

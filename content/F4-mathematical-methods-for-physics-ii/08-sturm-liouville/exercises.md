@@ -75,3 +75,45 @@ A bead of the mass $M = m\,\mu L$ hangs at the lower end of the chain (@fig:stl-
 ::: figure fig:stl-exr-bead {fig=f4-08-exr-bead width=0.8}
 A hanging chain with a bead at its lower end, as in @exr:stl-bead. (a) The first mode for $m = 1$ (accent) and the straight trial (dashed). (b) The exact $\lambda_1 L$ (accent) and the straight bound $(1/2 + m)/(1/3 + m)$ (dashed) against the mass ratio $m$ from $0$ to $10$; both fall toward $1$, the simple pendulum.
 :::
+
+## Polynomial modes
+
+::: exercise exr:stl-legendre-p3 {level=1 kind=computation}
+(a) Put $P_3 = \tfrac{1}{2}(5x^3 - 3x)$ into @eq:stl-legendre, and find its eigenvalue. (b) Find the three zeros of $P_3$, and check that they lie between the zeros $\pm 0.3400$ and $\pm 0.8611$ of $P_4$. (c) Show that $P_3$ and $P_1$ are orthogonal with the weight $1$.
+:::
+
+::: exercise exr:stl-laguerre {level=1 kind=computation}
+(a) Check that $L_2 = \tfrac{1}{2}(x^2 - 4x + 2)$ solves $xX'' + (1 - x)X' + \lambda X = 0$ with $\lambda = 2$. (b) Show that $L_1$ and $L_2$ are orthogonal with the weight $e^{-x}$ on $0 < x < \infty$. Use $\int_0^\infty x^n e^{-x}\,\mathrm{d}x = n!$. (c) Find the two zeros of $L_2$.
+:::
+
+::: exercise exr:stl-gram-legendre {level=2 kind=derivation}
+(a) Make $x^3$ orthogonal to $1$, $x$ and $x^2$ with the weight $1$ on $-1 < x < 1$, as in @ex:stl-gram. Which overlaps are zero by symmetry? (b) Scale the result so that it is $1$ at $x = 1$, and compare with $P_3$. (c) Repeat (a) with the weight $e^{-x^2}$ on the whole line, and compare with $H_3$. (d) Why do the two answers differ only in the coefficient of $x$?
+:::
+
+## Shooting
+
+::: exercise exr:stl-secant {level=2 kind=computation}
+The secant rule replaces bisection by the zero of the straight line through the last two shots (@fig:stl-exr-secant). (a) The plain chain misses by $+0.11543$ at $\Lambda = 1.2$ and by $-0.10041$ at $\Lambda = 1.7$. Find the next $\Lambda$. (b) The next shots give $1.443777$ and $1.445812$, with misses of $8.7 \times 10^{-4}$ and $-6.5 \times 10^{-6}$. By what factor does the error fall from step to step? (c) How many secant steps and how many halvings reach an error below $10^{-8}$? (d) When can the secant rule fail where bisection cannot?
+:::
+
+::: figure fig:stl-exr-secant {fig=f4-08-exr-secant width=0.8}
+The secant rule of @exr:stl-secant for the plain chain. The miss $X(1)$ against $\Lambda$ from $1.1$ to $1.8$ (accent), the shots at $1.2$ and $1.7$ (dots), and the straight line through them (dashed), which crosses zero at $1.4674$. The true eigenvalue $1.4458$ lies a little to the left.
+:::
+
+::: exercise exr:stl-shoot-bead {level=3 kind=computation}
+Take the chain of @ex:stl-shoot-bead, with a bead of the mass of the chain. (a) Shots at $\Lambda = 10$ and $\Lambda = 20$ cross zero once and twice on the chain. What does that tell you about $\lambda_2 L$? (b) Bisection gives $\lambda_2 L = 16.660$. Find $f_2$ for $L = \qty{80}{cm}$ and the ratio $f_2/f_1$. (c) In mode 2 the chain swings up to $3.75$ times as wide as the bead, with its node \qty{4.85}{cm} above the bead. Explain why the bead nearly stands still. (d) Why is the ratio $f_2/f_1$ so much larger than for the plain chain?
+:::
+
+## The lab
+
+::: exercise exr:stl-lab-g {level=2 kind=computation}
+Use the sample frame counts of @sec:stl-chain-lab. (a) Fit a straight line $T^2 = sL + b$ to the five points, with a free intercept $b$. Find $g$ from $s$ with $\lambda_1 L = 1.4458$. (b) A student uses the pendulum law $T = 2\pi\sqrt{L/g}$ with the same slope. What $g$ does that give, and why is it wrong by the factor $1.4458$? (c) Each length was measured \qty{5}{mm} too short. Which of $s$ and $b$ changes, and which value of $g$ is safe?
+:::
+
+::: exercise exr:stl-lab-node {level=2 kind=computation}
+The zeros of mode $n$ of the chain lie where $\lambda_n x$ equals one of the smaller eigenvalues $\lambda_k L$ (@fig:stl-exr-node). (a) Show this from the shape $S(\lambda_n x)$ and the condition at the hook. (b) Find the two nodes of mode 3 on the chain of \qty{80}{cm}. (c) Find $f_3$, and the setting of a metronome that brings mode 3 up with one push of the hand on each beat. (d) Why is mode 3 harder to film than mode 2?
+:::
+
+::: figure fig:stl-exr-node {fig=f4-08-exr-node width=0.8}
+The nodes of the chain of @exr:stl-lab-node, with the height up the page. Mode 2 (dashed) crosses zero at $0.1898\,L$, and mode 3 (accent) at $0.0772\,L$ and $0.4069\,L$. Each node of a mode lies where $\lambda_n x$ equals a smaller eigenvalue.
+:::

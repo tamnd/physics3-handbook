@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "633840ee"
+source_hash: "1aacc4b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,12 @@ reviewed_by: ""
 1. Theo @eq:bhr-ions với $Z = 3$ và khối lượng $12786\,m_\mathrm{e}$, photon có $9 \times \frac{3}{4} \times \qty{13.6057}{eV} \times \mu/m_\mathrm{e} = \qty{91.83}{eV}$. Bước sóng của nó là $hc/E = \qty{13.50}{nm}$, trong vùng tử ngoại xa.
 2. Electron trên quỹ đạo thứ nhất chuyển động với $v_1 = Z\alpha c$, nên $v_1 = 0{,}1c$ đòi hỏi $Z = 0{,}1/\alpha = 13{,}7$. Không ion nào có điện tích này. Gần nhất là Si¹³⁺, với $Z = 14$ và $v_1 = 0{,}102c$.
 3. Electron kia nằm ở khoảng cách $2r$, phía bên kia hạt nhân. Nó đẩy ra ngoài với một phần tư lực hút của một điện tích $e$ ở khoảng cách $r$. Vậy lực hút tổng hợp là lực hút của $(2 - \frac{1}{4})e$. Điện tích $2e$ bỏ qua lực đẩy này, còn $e$ đòi hỏi electron kia nằm giữa hạt nhân và electron này.
+:::
+
+::: answer chk:bhr-sun-and-flames
+1. Có, cả hai. Ở nhiệt độ phòng, gần như mọi nguyên tử natri đều ở mức cơ bản 3s. Cả hai cặp vạch đều kết thúc ở 3s, nên cả hai đều là vạch cộng hưởng. Ở nhiệt độ phòng hơi natri rất loãng, nên trong thực tế người ta làm ấm bình để hơi hấp thụ mạnh.
+2. Với $n^* = 7 - 1{,}35 = 5{,}65$, @eq:bhr-quantum-defect cho $\qty{13.6054}{eV}/5{,}65^2 = \qty{0.4262}{eV}$. Kết quả khớp với giá trị của NIST tới cả bốn chữ số.
+3. Trong ngọn lửa, phần lớn nguyên tử stronti kết hợp với OH thành phân tử SrOH. Các dải rộng của chúng gần $\qty{606}{nm}$ và $\qty{682}{nm}$ cho màu đỏ, và còn lại rất ít nguyên tử tự do cho vạch lam.
 :::
 
 ## Bài tập
@@ -248,4 +254,60 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 
 ::: solution exr:bhr-lithium-ring
 (a) Như với heli, electron kia triệt tiêu một phần tư điện tích $e$. Mỗi electron cảm nhận $(3 - \frac{1}{4})e = 2{,}75e$. Vòng có năng lượng $-2 \times 2{,}75^2 \times \qty{13.6057}{eV} = \qty{-205.79}{eV}$. (b) Khi một electron rời đi, Li²⁺ còn lại ở trạng thái cơ bản tại $-9 \times \qty{13.6057}{eV} = \qty{-122.45}{eV}$. Vậy vòng cần $\qty{83.33}{eV}$. (c) Hai năng lượng NIST cộng lại được $\qty{198.09}{eV}$, và vòng liên kết mạnh hơn thực tế 3,9 phần trăm, so với 5,5 phần trăm ở heli. Năng lượng ion hoá $\qty{83.33}{eV}$ cao hơn 10,2 phần trăm so với $\qty{75.64}{eV}$, so với 18 phần trăm ở heli. Lực đẩy giữa hai electron chiếm phần nhỏ hơn trong lực hút của một hạt nhân lớn hơn. Vì thế sai số của phỏng đoán về nó ít quan trọng hơn.
+:::
+
+::: answer exr:bhr-na-uv-pair
+(a) $\qty{330.3319}{nm}$ và $\qty{330.3929}{nm}$, mỗi bước sóng dài hơn trong không khí $\qty{0.0950}{nm}$, nên $n_\mathrm{air} = 1{,}000288$. (b) $1{,}3 \times 10^{-5}$.
+:::
+
+::: solution exr:bhr-na-uv-pair
+(a) Các vạch kết thúc ở 3s, tại mốc không, nên $\lambda_\mathrm{vac} = 1/(\qty{30272.58}{cm^{-1}}) = \qty{330.3319}{nm}$ và $1/(\qty{30266.99}{cm^{-1}}) = \qty{330.3929}{nm}$. Cả hai đều lớn hơn giá trị trong không khí $\qty{0.0950}{nm}$. Chiết suất là $330{,}3319/330{,}2369 = 1{,}000288$, cao hơn một chút so với 1,000276 tại H$\alpha$, vì chiết suất của không khí tăng dần về phía tử ngoại (@eq:bhr-edlen). (b) Các giá trị trung bình có trọng số là $\qty{16967.63}{cm^{-1}}$ cho 3p và $\qty{30270.72}{cm^{-1}}$ cho 4p, nên 4p nằm trên 3p một khoảng $\qty{1.6494}{eV}$. Cả hai cặp mức đều có 6 trạng thái, và $k_\mathrm{B}T = \qty{0.1465}{eV}$, nên $N_\mathrm{4p}/N_\mathrm{3p} = e^{-11{,}26} = 1{,}3 \times 10^{-5}$. Mỗi photon ở $\qty{330}{nm}$ cần một nguyên tử ở 4p, mà số nguyên tử ở 4p ít hơn ở 3p khoảng $8 \times 10^4$ lần. Thuỷ tinh của đèn và mắt cũng chặn phần lớn ánh sáng ở $\qty{330}{nm}$.
+:::
+
+::: answer exr:bhr-lithium-defects
+(a) $R_\mathrm{Li} = \qty{109728.74}{cm^{-1}}$. (b) Với 2s thì $n^* = 1{,}5885$ và $\delta = 0{,}411$; với 2p thì $n^* = 1{,}9593$ và $\delta = 0{,}041$. (c) Các độ hụt này bằng khoảng một phần ba và một phần hai mươi độ hụt của natri.
+:::
+
+::: solution exr:bhr-lithium-defects
+(a) Lõi có khối lượng $\qty{7.016003}{u} - m_\mathrm{e} = \qty{7.015455}{u}$, nên $m_\mathrm{e}/M = 7{,}8196 \times 10^{-5}$. @eq:bhr-rm cho $R_\mathrm{Li} = \qty{109737.316}{cm^{-1}}/1{,}0000782 = \qty{109728.74}{cm^{-1}}$, tức $hcR_\mathrm{Li} = \qty{13.60463}{eV}$. (b) Năng lượng liên kết của 2s chính là năng lượng ion hoá, nên $n^* = \sqrt{13{,}60463/5{,}391715} = 1{,}5885$ và $\delta = 0{,}411$. Trung bình có trọng số của 2p là $\qty{14903.89}{cm^{-1}}$, tức $\qty{1.84785}{eV}$, nên 2p liên kết với năng lượng $\qty{3.54387}{eV}$. Khi đó $n^* = 1{,}9593$ và $\delta = 0{,}041$. (c) Natri có độ hụt 1,373 cho 3s và 0,883 cho 3p. Lõi của liti chỉ có hai electron và nhỏ hơn. Electron s vẫn đi sâu vào lõi và chịu nhiều hơn điện tích $3e$, nhưng electron p hầu như không tới được lõi.
+:::
+
+::: answer exr:bhr-hotter-flame
+(a) $1{,}0 \times 10^{-5}$ ở $\qty{1700}{K}$ và $5{,}6 \times 10^{-4}$ ở $\qty{2500}{K}$. (b) Khoảng 57 lần.
+:::
+
+::: solution exr:bhr-hotter-flame
+(a) Ở $\qty{1700}{K}$ thì $k_\mathrm{B}T = \qty{0.14649}{eV}$, và @eq:bhr-populations cho $3e^{-12{,}615} = 1{,}0 \times 10^{-5}$. Ở $\qty{2500}{K}$ thì $k_\mathrm{B}T = \qty{0.21543}{eV}$, và tỉ lệ là $3e^{-8{,}578} = 5{,}6 \times 10^{-4}$. (b) Mỗi photon của vạch đỏ đến từ một nguyên tử ở 2p, nên độ sáng tăng theo $N_\mathrm{2p}$. Tỉ số là $e^{4{,}037} = 57$. Nhiệt độ thay đổi ít mà ánh sáng thay đổi nhiều, vì thế các máy quang kế ngọn lửa phải giữ ngọn lửa ổn định.
+:::
+
+::: answer exr:bhr-balmer-stars
+(a) Khoảng $\qty{9200}{K}$. (b) Ở các sao nóng hơn, phần lớn nguyên tử hiđrô mất electron, nên còn ít nguyên tử để hấp thụ.
+:::
+
+::: solution exr:bhr-balmer-stars
+(a) Ta cần $4e^{-x} = 10^{-5}$, nên $x = \ln(4 \times 10^5) = 12{,}899$. Lấy bước nhảy là $\qty{10.20}{eV}$ thì $k_\mathrm{B}T = \qty{10.20}{eV}/12{,}899 = \qty{0.7908}{eV}$ và $T = \qty{9176}{K}$, khoảng $\qty{9200}{K}$. (b) Từ $\qty{5800}{K}$ đến $\qty{10000}{K}$, tỉ lệ ở mức $n = 2$ tăng lên nhiều lần, nên các vạch Balmer đậm dần. Trên khoảng $\qty{10000}{K}$, va chạm và ánh sáng giải phóng electron khỏi phần lớn nguyên tử hiđrô. Số nguyên tử ở mức $n = 2$ khi đó giảm, và các vạch lại yếu đi. Tập A1 theo dõi điều này qua các loại quang phổ của sao.
+:::
+
+::: answer exr:bhr-lamp-width
+(a) $v = \qty{0.62}{km/s}$ và $\Delta\lambda_\mathrm{D} = \qty{0.0020}{nm}$. (b) Khoảng 295 lần. (c) Không: cả hai đều nhỏ hơn $\qty{1}{nm}$.
+:::
+
+::: solution exr:bhr-lamp-width
+(a) Khối lượng của một nguyên tử natri là $22{,}990\,m_\mathrm{u} = \qty{3.8176e-26}{kg}$. Vậy $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}} = \qty{619}{m/s}$. @eq:bhr-doppler-width cho $\Delta\lambda_\mathrm{D} = 1{,}6651 \times (v/c) \times \qty{588.995}{nm} = \qty{0.0020}{nm}$. (b) Khoảng cách là $\qty{589.592}{nm} - \qty{588.995}{nm} = \qty{0.597}{nm}$, gấp khoảng 295 lần bề rộng. (c) Quang phổ kế cho thấy mỗi vạch với bề rộng riêng của nó, khoảng $\qty{1}{nm}$. Nó không thấy được bề rộng $\qty{0.002}{nm}$, và nó cho thấy cặp vạch thành một vạch.
+:::
+
+::: answer exr:bhr-lab-rydberg
+(a) $\qty{5973}{m^{-1}}$. (b) 1,3 độ lệch chuẩn. Bản ghi cách $R_\infty$ khoảng nửa độ lệch chuẩn và cách $R_\mathrm{H}$ khoảng ba phần tư, nên không quyết định được gì. (c) Khoảng 2 độ lệch chuẩn, chưa đủ.
+:::
+
+::: solution exr:bhr-lab-rydberg
+(a) $R_\mathrm{H} = R_\infty/(1 + 1/1836{,}1527) = \qty{10967758}{m^{-1}}$, nên $R_\infty - R_\mathrm{H} = \qty{5973}{m^{-1}}$, tức 5,4 phần $10^4$. (b) $5973/4700 = 1{,}3$. Bản ghi cho $\qty{10971300}{m^{-1}}$, thấp hơn $R_\infty$ một lượng $\qty{2400}{m^{-1}}$ và cao hơn $R_\mathrm{H}$ một lượng $\qty{3500}{m^{-1}}$. Cả hai hiệu đều nhỏ hơn một độ lệch chuẩn, nên bản ghi hợp với cả hai hằng số. (c) Lấy trung bình $N$ ảnh làm phần sai số đọc nhỏ đi, còn $\qty{0.22}{nm}/\sqrt{N}$, nhưng mọi ảnh dùng chung phép chuẩn hoá. Độ bất định không thể nhỏ hơn $\qty{0.17}{nm}$ của đường khớp, tức $\qty{0.17}{nm}/\qty{656.26}{nm} = 2{,}6 \times 10^{-4}$ của $R_\mathrm{H}$, hay $\qty{2840}{m^{-1}}$. Khi đó hiệu số bằng $5973/2840 = 2{,}1$ độ lệch chuẩn. Muốn có câu trả lời rõ ràng, cần một phép chuẩn hoá tốt hơn, với nhiều vạch hơn trong vùng đỏ và nhiều lần khớp.
+:::
+
+::: answer exr:bhr-lab-d-pair
+(a) $0.1546\ \mathrm{nm/px}$. (b) 3,9 px. (c) $\qty{0.93}{nm}$; độ nhoè phải nhỏ hơn khoảng 4 px.
+:::
+
+::: solution exr:bhr-lab-d-pair
+(a) Với $x = 542\ \mathrm{px}$ thì $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2 = 0{,}18513 - 0{,}02062 - 0{,}00988 = 0.1546\ \mathrm{nm/px}$. (b) Hai vạch cách nhau $\qty{0.597}{nm}$, tức $0{,}597/0{,}1546 = 3{,}9$ px. (c) Độ nhoè là $6 \times 0{,}1546 = \qty{0.93}{nm}$, rộng hơn khoảng cách, nên hai đỉnh nhập làm một. Chúng hiện ra tách biệt khi độ nhoè hẹp hơn khoảng 3,9 px. Một khe hẹp hơn, một cách tử có nhiều vạch hơn trên mỗi milimét hoặc một hộp dài hơn sẽ làm được điều đó, nhưng ánh sáng sẽ yếu đi.
 :::

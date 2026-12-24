@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/notes.md
-source_hash: "c65a3768"
+source_hash: "34815847"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,12 @@ Lord Rayleigh tìm tần số từ năng lượng [@rayleigh1877]. Ông đoán d
 
 ## Đi tiếp đến đâu
 
-Phần còn lại của chương này gặp các đa thức Legendre, Hermite và Laguerre như các mode của những bài toán Sturm-Liouville khác, và tìm các mode của bất kì sợi xích nào bằng phương pháp bắn. Chương 9 dùng các mode Legendre trên mặt cầu, còn Chương 10 dùng các mode Bessel của mặt trống, trong đó có chuỗi $S$ của sợi xích. Ở Q1 và Q2, phương trình Schrödinger không phụ thuộc thời gian có dạng Sturm-Liouville, với năng lượng là giá trị riêng, nên các trạng thái của hạt trực giao và năng lượng của chúng là thực. Thương Rayleigh trở thành phương pháp biến phân, cho cận trên của năng lượng trạng thái cơ bản của nguyên tử.
+Chương 9 dùng các mode Legendre trên mặt cầu, còn Chương 10 dùng các mode Bessel của mặt trống, trong đó có chuỗi $S$ của sợi xích. Ở Q1 và Q2, phương trình Schrödinger không phụ thuộc thời gian có dạng Sturm-Liouville, với năng lượng là giá trị riêng, nên các trạng thái của hạt trực giao và năng lượng của chúng là thực. Thương Rayleigh trở thành phương pháp biến phân, cho cận trên của năng lượng trạng thái cơ bản của nguyên tử. F5, Vật lí tính toán, bàn về việc tích phân phương trình từng bước, và phép bắn của @sec:stl-shooting là một ứng dụng.
 
 ## Dữ liệu
 
-Sợi xích trong bài là lí tưởng: mềm hoàn toàn, không có độ cứng và không có lực cản của không khí. Loại xích bi dùng cho nút bồn tắm gần với lí tưởng, vì các viên bi quay tự do trên mắt xích. Sợi xích có mắt cứng, chẳng hạn xích dây chuyền nhỏ, có tần số cao hơn một chút. Các sợi dây của sợi dây có hai mật độ lấy giá trị tròn cho một sợi dây bện nhẹ và một sợi nặng hơn. Giá trị $g = \qty{9.81}{m/s^2}$ và $D = \qty{1.16e-4}{m^2/s}$ của đồng lấy như ở Chương 7.
+Sợi xích trong bài là lí tưởng: mềm hoàn toàn, không có độ cứng và không có lực cản của không khí. Loại xích bi dùng cho nút bồn tắm gần với lí tưởng, vì các viên bi quay tự do trên mắt xích. Sợi xích có mắt cứng, chẳng hạn xích dây chuyền nhỏ, có tần số cao hơn một chút. Các sợi dây của sợi dây có hai mật độ lấy giá trị tròn cho một sợi dây bện nhẹ và một sợi nặng hơn. Các số khung hình của bài thực hành được dựng từ mô hình, như bài thực hành đã nói. Khi đủ sáng, điện thoại quay với tốc độ khung hình gần con số trên nhãn, nhưng một số máy để tốc độ trôi đi khi thiếu sáng, vì thế bài thực hành kiểm tra nó bằng đồng hồ bấm giờ. Giá trị $g = \qty{9.81}{m/s^2}$ và $D = \qty{1.16e-4}{m^2/s}$ của đồng lấy như ở Chương 7.
 
 ## Các sách khác
 
-Boas [@boas2006, Chương 12] trình bày dạng Sturm-Liouville, tính trực giao có trọng số và chuỗi các hàm đặc biệt, với nhiều bài giải mẫu. Riley, Hobson và Bence [@riley2006, Chương 17] trình bày các toán tử tự liên hợp, khai triển theo hàm riêng và phương pháp Rayleigh-Ritz. Arfken, Weber và Harris [@arfken2013, Chương 8] trình bày lí thuyết Sturm-Liouville cùng ước lượng biến phân. Phương trình loa kèn của Webster [@webster1919] là bài toán Sturm-Liouville của @exr:stl-horn. math3:N12 cho các chứng minh, còn math3:N9 cho định lí phổ đứng sau chúng.
+Boas [@boas2006, Chương 12] trình bày dạng Sturm-Liouville, tính trực giao có trọng số và chuỗi các hàm đặc biệt, với nhiều bài giải mẫu. Riley, Hobson và Bence [@riley2006, Chương 17] trình bày các toán tử tự liên hợp, khai triển theo hàm riêng và phương pháp Rayleigh-Ritz. Arfken, Weber và Harris [@arfken2013, Chương 8] trình bày lí thuyết Sturm-Liouville cùng ước lượng biến phân. Press, Teukolsky, Vetterling và Flannery [@press2007, Chương 9, 17 và 18] trình bày phép chia đôi và quy tắc cát tuyến, bước Runge-Kutta và phương pháp bắn, kèm mã chương trình. Phương trình loa kèn của Webster [@webster1919] là bài toán Sturm-Liouville của @exr:stl-horn. math3:N12 cho các chứng minh, còn math3:N9 cho định lí phổ đứng sau chúng.
