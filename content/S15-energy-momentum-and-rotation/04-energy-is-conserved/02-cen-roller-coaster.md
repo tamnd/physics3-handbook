@@ -67,7 +67,7 @@ This also answers the question of the chapter. The chain gives the cart all of i
 
 ## The loop
 
-Many coasters have a loop. The cart moves fastest at the bottom of the loop, and slowest at the top. The energy rule needs only the height to give its speed at each point of the loop. But a speed is not enough to keep the cart on the track. At the top it must still move fast enough to follow the curve. So the start must be higher than the top of the loop, not level with it. S17 finds how much higher, from the forces on a body that moves in a circle.
+Many coasters have a loop. The cart moves fastest at the bottom of the loop, and slowest at the top. The energy rule needs only the height to give its speed at each point of the loop. Does any speed keep the cart on the track? No: at the top it must still move fast enough to follow the curve. So the start must be higher than the top of the loop, not level with it. S17 finds how much higher, from the forces on a body that moves in a circle.
 
 ::: check chk:cen-roller-coaster
 1. A cart starts from rest on the top of a hill \qty{30}{m} high and runs down to the ground with no friction. Find its speed on the ground.

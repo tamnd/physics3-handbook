@@ -2,7 +2,7 @@
 title: Mechanical energy
 ---
 
-Watch a skateboarder roll down one side of a half-pipe and up the other. On the way down she loses height and gains speed. On the way up she trades the speed back for height, and she rises almost to the level where she started. Something stays the same through the trade. This section names it, and states when it stays the same.
+Watch a skateboarder roll down one side of a half-pipe and up the other. On the way down she loses height and gains speed. On the way up she trades the speed back for height, and she rises almost to the level where she started. Something stays the same through the trade, and this section names it and states when it stays the same.
 
 ## The energy of a system
 
@@ -28,7 +28,7 @@ When only gravity and springs inside a system do work, the mechanical energy of 
 $$ K_1 + U_1 = K_2 + U_2 . $$ {#eq:cen-conservation}
 :::
 
-This rule is the **conservation of mechanical energy**. The subscript 1 marks the first moment, and 2 marks the second; you choose both. The rule says nothing about the path between them. Read its condition with care.
+This rule is the **conservation of mechanical energy**. The subscript 1 marks the first moment, and 2 marks the second; you choose both. The rule says nothing about the path between them, but read its condition with care.
 
 - Gravity and springs may do work, if they are inside the system. Their work is already in the equation, as the change of $U$. Do not count it a second time.
 - Other forces may act if they do no work. The normal force of a smooth fixed track is perpendicular to the motion at every point, so its work is zero (@sec:wrk-angle). The tension of a pendulum string acts in the same way, @sec:cen-pendulum.
@@ -51,7 +51,7 @@ Inputs: $m = \qty{25}{kg}$; $h = \qty{3.0}{m}$, the drop from the top to the bot
 
 Estimate: with $g \approx \qty{10}{m/s^2}$, $v^2 \approx 2 \times 10 \times 3 = 60$ in SI units. Since $8^2 = 64$, the speed is a little under \qty{8}{m/s}.
 
-*The system and the moments.* The system is the child and the Earth, with the level of zero at the bottom of the slide. Moment 1 is at the top, and moment 2 is at the bottom. Only gravity does work, so @eq:cen-conservation holds.
+*The system and the moments.* The system is the child and the Earth, with the level of zero at the bottom of the slide. Moment 1 is at the top and moment 2 at the bottom, and only gravity does work, so @eq:cen-conservation holds.
 
 *The energies.* At the top $K_1 = 0$ and
 $$ U_1 = m g h = \qty{25}{kg} \times \const{g} \times \qty{3.0}{m} = \qty{735.75}{J} . $$
@@ -71,7 +71,7 @@ The child of @ex:cen-slide at rest at the top of the slide, drawn dashed, and at
 
 ## Any shape, any mass
 
-The shape of the slide did not enter the working. On any smooth shape the normal force does no work. The work of gravity depends only on the drop, as the ramps of @ex:wrk-ramps showed. So every smooth slide with a drop of \qty{3.0}{m} gives \qty{7.67}{m/s} at the bottom, @fig:cen-shapes.
+The shape of the slide did not enter the working, since on any smooth shape the normal force does no work. The work of gravity depends only on the drop, as the ramps of @ex:wrk-ramps showed. So every smooth slide with a drop of \qty{3.0}{m} gives \qty{7.67}{m/s} at the bottom, @fig:cen-shapes.
 
 ::: figure fig:cen-shapes {fig=s15-04-shapes width=1}
 Three smooth slides with the same drop. (a) A straight slide. (b) A slide that is steep at the top. (c) A slide that starts gently. The open arrows show the same speed at the bottom of each slide.
@@ -79,7 +79,7 @@ Three smooth slides with the same drop. (a) A straight slide. (b) A slide that i
 
 The mass dropped out too. An adult on the same smooth slide reaches the same speed as the child, with twice the kinetic energy if twice the mass. The slides do take different times, and the one that is steep at the top wins. Energy gives speeds, but not times, as @sec:cen-choosing shows.
 
-A spring fits into the same bookkeeping. @sec:kpe-bar-charts followed a ball that a spring launched up into the air. In each of its bar charts, $K + U_g + U_s$ kept the same total.
+A spring fits into the same bookkeeping, as the ball that a spring launched up into the air in @sec:kpe-bar-charts showed. In each of its bar charts, $K + U_g + U_s$ kept the same total.
 
 ::: check chk:cen-mechanical
 1. Name the stores in the mechanical energy of a system of a ball, a spring and the Earth.

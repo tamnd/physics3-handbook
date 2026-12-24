@@ -12,7 +12,7 @@ from _s15_04b import store_box
 
 from phb.figlib import figure, style
 
-BW, BH = 1.45, 0.46            # the size of a box
+BW, BH, BT = 1.45, 0.46, 0.62  # the size of a box (BT: the height of a box of the top row)
 X0, X1, X2 = 0.0, 2.05, 4.1    # the three columns
 Y1, Y0 = 1.05, 0.0             # the two rows
 
@@ -29,10 +29,10 @@ def arrow(c, p, q):
     c.arrow(p, q, color="ink", width=style.VECTOR)
 
 
-@figure("s15-04-stores", size=(5.2, 1.8), alt=ALT)
+@figure("s15-04-stores", size=(5.2, 2.1), alt=ALT)
 def stores(c):
-    store_box(c, (X0, Y1), BW, BH, ("chemical energy", "of the rider"))
-    store_box(c, (X2, Y1), BW, BH, ("kinetic and gravitational", "rider, bike and Earth"))
+    store_box(c, (X0, Y1), BW, BT, ("chemical energy", "of the rider"))
+    store_box(c, (X2, Y1), BW, BT, ("kinetic and", "gravitational energy", "of rider, bike, Earth"))
     store_box(c, (X0, Y0), BW, BH, ("thermal energy", "of the body"), key="Eth")
     store_box(c, (X1, Y0), BW, BH, ("thermal energy", "of the air"), key="Eth")
     store_box(c, (X2, Y0), BW, BH, ("thermal energy", "of the brakes"), key="Eth")
@@ -40,11 +40,13 @@ def stores(c):
     arrow(c, (X0 + h, Y1), (X2 - h, Y1))
     c.text(((X0 + X2) / 2, Y1 + 0.05), "work of the muscles", pos="above")
     v = BH / 2 + 0.05
-    arrow(c, (X0, Y1 - v), (X0, Y0 + v))
+    arrow(c, (X0, Y1 - BT / 2 - 0.05), (X0, Y0 + v))
     c.text((X0 + 0.06, (Y0 + Y1) / 2), "muscles warm", pos="right")
-    arrow(c, (X2, Y1 - v), (X2, Y0 + v))
+    arrow(c, (X2, Y1 - BT / 2 - 0.05), (X2, Y0 + v))
     c.text((X2 - 0.06, (Y0 + Y1) / 2), "friction", pos="left")
-    arrow(c, (X0 + h, Y0), (X1 - h, Y0))
-    arrow(c, (X2 - h, Y0), (X1 + h, Y0))
-    c.text(((X0 + X1) / 2, Y0 - 0.05), "heating", pos="below")
-    c.text(((X1 + X2) / 2, Y0 - 0.05), "heating", pos="below")
+    # the two heating arrows run under the boxes, from the body and from the brakes up into the air
+    yb, yl = Y0 - v, Y0 - BH / 2 - 0.24
+    for xa, xb in ((X0, X1 - 0.25), (X2, X1 + 0.25)):
+        c.path([(xa, yb), (xa, yl), (xb, yl)], color="ink", width=style.VECTOR)
+        arrow(c, (xb, yl), (xb, yb))
+        c.text(((xa + xb) / 2, yl - 0.04), "heating", pos="below")
