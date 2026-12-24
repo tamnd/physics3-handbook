@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-12-helium-count.py in Vietnamese.
+'neutron': 'neutron'
+'proton': 'proton'
+'Counting nucleons. Left: 16 dots in a square, 2 filled dots for neutrons and 14 open dots for protons, marked 2 n + 14 p. An arrow points right. Right: the 2 neutrons and 2 of the protons are drawn together inside a circle as one helium-4 nucleus, beside 12 open dots for the free protons, marked helium-4 + 12 p. Below: Y = 4/16 = 0.25.': 'Đếm các nucleon. Bên trái: 16 chấm xếp thành hình vuông, 2 chấm đặc cho neutron và 14 chấm rỗng cho proton, ghi 2 n + 14 p. Một mũi tên chỉ sang phải. Bên phải: 2 neutron và 2 trong số các proton được vẽ chung trong một vòng tròn thành một hạt nhân heli 4, bên cạnh 12 chấm rỗng cho các proton tự do, ghi heli 4 + 12 p. Bên dưới: Y = 4/16 = 0,25.'

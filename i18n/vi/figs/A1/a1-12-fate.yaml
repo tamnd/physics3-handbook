@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-12-fate.py in Vietnamese.
+'$t\;(\mathrm{Gyr})$': '$t\;(\text{tỉ năm})$'
+'today': 'ngày nay'
+'12.2 Gyr': '12,2 tỉ năm'
+'crunch': 'co sụp'
+'matter and dark energy': 'vật chất và năng lượng tối'
+'matter only': 'chỉ có vật chất'
+'closed, $\Omega_\mathrm{m} = 2$': 'đóng, $\Omega_\mathrm{m} = 2$'
+'A graph of the scale factor a, on a scale of powers of ten from 0.1 to 300, against the time since the Big Bang, from 0 to 100 billion years, for three models that all have a = 1 today, marked with dots. The model of the Planck satellite, with matter and dark energy, rises steeply at first and then settles into a straight line, which on this scale means exponential growth: a doubles every 12 billion years and reaches about 150 at 100 billion years. The model with matter only keeps growing ever more slowly and reaches about 5. The closed model with twice the matter reaches a = 2 at 46 billion years, falls back, and ends in a crunch at 91 billion years.': 'Đồ thị hệ số tỉ lệ a, theo thang lũy thừa của mười từ 0,1 đến 300, theo thời gian kể từ Vụ Nổ Lớn, từ 0 đến 100 tỉ năm, cho ba mô hình đều có a = 1 ngày nay, đánh dấu bằng các chấm. Mô hình của vệ tinh Planck, có vật chất và năng lượng tối, lúc đầu đi lên dốc rồi chuyển thành một đường thẳng, mà trên thang này nghĩa là lớn lên theo hàm mũ: a tăng gấp đôi sau mỗi 12 tỉ năm và đạt khoảng 150 ở 100 tỉ năm. Mô hình chỉ có vật chất vẫn lớn lên nhưng ngày càng chậm và đạt khoảng 5. Mô hình đóng, với lượng vật chất gấp đôi, đạt a = 2 ở 46 tỉ năm, co lại, và kết thúc bằng một cú co sụp ở 91 tỉ năm.'

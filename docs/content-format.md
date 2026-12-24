@@ -157,6 +157,21 @@ The kinds of Math 3.0 work in `phb` from the start. The physics kinds and their 
 
 Statements, laws, models, derivations, examples, estimates, experiments, labs and simulations share one counter for each chapter: Law 12.1, Example 12.2, Lab 12.3. Figures, tables, equations and problems have their own counters.
 
+A table that the text refers to has a caption with a label. The caption is a paragraph of its own under the table and starts with a colon, and the text refers to it with `@tbl:`:
+
+```markdown
+@tbl:water-heat gives the heat for each step.
+
+| Step | Heat (kJ) |
+|---|---|
+| Warm the ice | 21 |
+| Melt the ice | 334 |
+
+: The heat that turns \qty{1}{kg} of ice at \qty{-10}{°C} into water at \qty{0}{°C}. {#tbl:water-heat}
+```
+
+The books print "Table 6.1." before the caption ("Bảng 6.1." in Vietnamese), and the reference becomes a link with the same number. A label is lower case, starts with the prefix of the chapter like the label of a figure, and is the same in both languages. A small table that no sentence refers to needs no caption.
+
 ### Labs and safety
 
 ```markdown

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="84.23pt" viewBox="0 0 377.47 84.23">
 <!-- figure f1-11-drops from figs/F1/f1-11-drops.py, function drops; fig:phe-drops -->
-<metadata id="m3-figure">{"name": "f1-11-drops", "source": "figs/F1/f1-11-drops.py", "function": "drops", "labels": ["fig:phe-drops"], "sha256": "dab7e2c63771f1b3a86b1b1da4e6565c6e168b54f00577208bc246ab8eda9ce5", "sidecar": "c7546154f207b76919975a455912e5a59ac8c659581211f2ac10e9bc0800e9be", "alt": "Four drops in light blue sit on a grey strip of wax, each drawn the same width. Above them are their half widths, 0.5 mm, 2 mm, 5 mm and 20 mm, and under them their Bond numbers, 0.03, 0.54, 3.4 and 54. The first drop is a round bead, nearly a full ball that touches the wax at its foot. The second is a little flat at the top. The third is a low dome with a flat top. The fourth is a thin flat puddle with curved edges."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-drops", "source": "figs/F1/f1-11-drops.py", "function": "drops", "labels": ["fig:phe-drops"], "sha256": "ca12421b5a093f1516e2d9ea1129b74dc3b15cef2645338335486fdbe060d91e", "sidecar": "c7546154f207b76919975a455912e5a59ac8c659581211f2ac10e9bc0800e9be", "alt": "Four drops in light blue sit on a grey strip of wax, each drawn the same width. Above them are their half widths, 0.5 mm, 2 mm, 5 mm and 20 mm, and under them their Bond numbers, 0.03, 0.54, 3.4 and 54. The first drop is a round bead, nearly a full ball that touches the wax at its foot. The second is a little flat at the top. The third is a low dome with a flat top. The fourth is a thin flat puddle with curved edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

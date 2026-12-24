@@ -1,7 +1,7 @@
 ---
 title: Bài toán Sturm-Liouville
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/index.md
-source_hash: "46c68778"
+source_hash: "59ea82ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,10 @@ Sau chương này bạn có thể:
 - đưa phương trình của sợi dây có mật độ thay đổi, sợi xích treo và thanh có tiết diện thay đổi về dạng Sturm-Liouville;
 - dùng tính thực của các giá trị riêng, tính trực giao có trọng số của các mode và số không điểm của chúng;
 - khai triển một dạng lúc đầu theo các mode, và đọc sai số bình phương trung bình của một tổng riêng;
-- ước lượng giá trị riêng thấp nhất bằng thương Rayleigh của một dạng thử.
+- ước lượng giá trị riêng thấp nhất bằng thương Rayleigh của một dạng thử;
+- nhận ra các đa thức Legendre, Hermite và Laguerre là các mode, mỗi họ trực giao với hàm trọng riêng;
+- tìm các giá trị riêng của mọi bài toán như thế bằng phép bắn và phép chia đôi, và kiểm tra cỡ bước;
+- đo chu kì và mode thứ hai của một sợi xích treo từ video.
 
 ## Bạn đã sẵn sàng chưa?
 

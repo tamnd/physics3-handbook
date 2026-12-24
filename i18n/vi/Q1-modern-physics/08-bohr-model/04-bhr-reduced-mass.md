@@ -1,7 +1,7 @@
 ---
 title: Khối lượng rút gọn và hiđrô nặng
 source: content/Q1-modern-physics/08-bohr-model/04-bhr-reduced-mass.md
-source_hash: "fd3bb2b5"
+source_hash: "8f0889a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,8 +71,8 @@ Các vạch này không phải vạch phân tử, cũng không phải bóng ma c
 
 *Phân tích.*
 
-1. Với mỗi lần đọc, tính tỉ lệ $s = \Delta\lambda/\lambda_\mathrm{H}$.
-2. Giải @eq:bhr-rm để tìm khối lượng chưa biết. Với $R_M/R_\mathrm{H} = 1/(1 - s)$, ta được $m_\mathrm{e}/M = (1 - s)(1 + m_\mathrm{e}/m_\mathrm{p}) - 1$.
+1. Với mỗi lần đọc, tính tỉ lệ $\epsilon = \Delta\lambda/\lambda_\mathrm{H}$.
+2. Giải @eq:bhr-rm để tìm khối lượng chưa biết. Với $R_M/R_\mathrm{H} = 1/(1 - \epsilon)$, ta được $m_\mathrm{e}/M = (1 - \epsilon)(1 + m_\mathrm{e}/m_\mathrm{p}) - 1$.
 3. Tính $M/m_\mathrm{p}$ cho mỗi lần đọc. Rồi tìm giá trị trung bình, độ lệch chuẩn và sai số chuẩn của giá trị trung bình.
 
 *Kết quả.* Chín giá trị của $M/m_\mathrm{p}$ là 2,035; 2,043; 2,053; 2,011; 1,900; 1,976; 2,039; 1,988 và 1,991. Trung bình của chúng là 2,004, với độ lệch chuẩn 0,048 và sai số chuẩn 0,016. Hạt nhân này nặng gấp đôi proton. Tỉ số ngày nay $m_\mathrm{d}/m_\mathrm{p} = 1{,}9990$ chỉ cách giá trị trung bình 0,3 sai số chuẩn. Một hạt nhân số khối 3 sẽ làm H-alpha dịch $\qty{0.238}{nm}$ thay vì $\qty{0.179}{nm}$, nằm xa ngoài dữ liệu.

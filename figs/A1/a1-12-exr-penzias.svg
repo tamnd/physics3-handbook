@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.96pt" height="157.6pt" viewBox="0 0 300.96 157.6">
 <!-- figure a1-12-exr-penzias from figs/A1/a1-12-exr-penzias.py, function penzias; fig:bbg-exr-penzias -->
-<metadata id="m3-figure">{"name": "a1-12-exr-penzias", "source": "figs/A1/a1-12-exr-penzias.py", "function": "penzias", "labels": ["fig:bbg-exr-penzias"], "sha256": "dfe7e0d541643ab8e1b5ae880a835fc37b84bce8f1fba6b2bb87a3e2b54147fe", "alt": "A graph on log scales of the brightness of the cosmic microwave background at each wavelength, relative to its peak, against the wavelength from 0.1 millimetre to 30 centimetres. The curve rises steeply from the left, peaks at a dot at 1.063 millimetres, and then falls along a straight line in the long-wavelength tail. A second dot on the tail marks 7.35 centimetres, the wavelength of Penzias and Wilson, far below the peak."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-exr-penzias", "source": "figs/A1/a1-12-exr-penzias.py", "function": "penzias", "labels": ["fig:bbg-exr-penzias"], "sha256": "4625703c1d9b30e5d5e6229d1de571de388c4fc0cf874b9aad83f6cea04a829f", "alt": "A graph on log scales of the brightness of the cosmic microwave background at each wavelength, relative to its peak, against the wavelength from 0.1 millimetre to 30 centimetres. The curve rises steeply from the left, peaks at a dot at 1.063 millimetres, and then falls along a straight line in the long-wavelength tail. A second dot on the tail marks 7.35 centimetres, the wavelength of Penzias and Wilson, far below the peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

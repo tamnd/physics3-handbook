@@ -155,3 +155,85 @@ def sight(trunks: np.ndarray, angle: float) -> float:
     if not near.any():
         return math.inf
     return float(np.min(s[near] - np.sqrt(FOREST_R ** 2 - d2[near])))
+
+
+# The first minutes, section 05. Energies in MeV, times in s. The mass difference of the neutron and the proton,
+# Q = 1.29333 MeV, and the binding energy of the deuteron, B_D = 2.22457 MeV, are those of CODATA 2018 (tiesinga2021);
+# the mean life of the neutron, 878.4 s, is that of the Particle Data Group (navas2024). eta = n_b / n_gamma = 6.1e-10
+# is the number of baryons per photon of Planck, eta = 273.9e-10 Omega_b h^2 with Omega_b h^2 = 0.0224 (planck2020).
+# The time in the radiation era is t = C / (kT)^2, with C = 2.42 s / sqrt(g*) (navas2024, the review of Big-Bang
+# cosmology): C = 0.74 s with photons, three kinds of neutrino and the electron and positron pairs (g* = 10.75), and
+# C = 1.32 s after the pairs are gone, kT being that of the photons, so that T = 1e9 K comes at 177 s. The program
+# joins the two by the smooth step 1 / (1 + (kT / 0.25 MeV)^4), a choice of this book that keeps the two ends right
+# and does not follow the pairs in detail.
+Q_NP = 1.29333                           # MeV, m_n - m_p
+B_D = 2.224566                           # MeV
+TAU_N = 878.4                            # s
+ETA = 6.1e-10
+K_MEV = 8.617333262e-11                  # MeV/K, the Boltzmann constant
+C_PAIRS, C_LATE, KT_PAIRS = 0.74, 1.32, 0.25
+ZETA3 = 1.2020569031595942
+
+
+def t_of_kT(kT):
+    """The time in s at which the photons have the temperature kT (MeV)."""
+    return (C_PAIRS + (C_LATE - C_PAIRS) / (1 + (kT / KT_PAIRS) ** 4)) / kT ** 2
+
+
+_LKT = np.linspace(math.log(30.0), math.log(0.003), 20001)
+_LT = np.log(t_of_kT(np.exp(_LKT)))
+
+
+def kT_of_t(t):
+    """The temperature kT (MeV) of the photons at the time t (s)."""
+    return np.exp(np.interp(np.log(t), _LT, _LKT))
+
+
+def above(x: float) -> float:
+    """The fraction of the photons of black-body radiation with an energy above x kT: the integral from x to
+    infinity of u^2 / (e^u - 1) du over 2 zeta(3), by the trapezoid rule."""
+    u = np.linspace(x, x + 120, 120001)
+    f = u ** 2 / np.expm1(u)
+    return float(np.sum((f[1:] + f[:-1]) / 2 * np.diff(u))) / (2 * ZETA3)
+
+
+def splitters(kT: float) -> float:
+    """The photons with an energy above B_D for each baryon at the temperature kT (MeV): above(B_D / kT) / eta."""
+    return above(B_D / kT) / ETA
+
+
+def bottleneck() -> float:
+    """The kT (MeV) at which there is one photon above B_D for each baryon, by bisection."""
+    lo, hi = 0.02, 0.5
+    for _ in range(60):
+        mid = math.sqrt(lo * hi)
+        lo, hi = (lo, mid) if splitters(mid) > 1 else (mid, hi)
+    return math.sqrt(lo * hi)
+
+
+# The neutrons, a model of this book. X = n / (n + p) obeys dX/dt = -l_np X + l_pn (1 - X) - X / tau, with the
+# weak rates l_np = H (kT / KT_F)^5, H = 1 / (2t) the expansion rate of the radiation era, and l_pn = l_np exp(-Q/kT)
+# (detailed balance). The rates equal H at kT = KT_F: the freeze-out. KT_F = 0.64 MeV is set so that n/p = 1/7 when
+# deuterium forms, at the kT of bottleneck(), as the observed helium asks (Y = 2 (n/p) / (1 + n/p) = 0.25). Each step
+# of a geometric grid of times is solved exactly with the rates frozen at its middle.
+KT_F = 0.64
+
+
+def neutrons(t0: float = 0.01, t1: float = 2000.0, n: int = 4000, decay: bool = True):
+    """(t, n/p) from t0 to t1 s on a geometric grid, from the equilibrium value at t0."""
+    ts = np.geomspace(t0, t1, n + 1)
+    x = np.empty_like(ts)
+    x[0] = 1 / (1 + math.exp(Q_NP / float(kT_of_t(t0))))
+    for i in range(n):
+        tm = math.sqrt(ts[i] * ts[i + 1])
+        k = float(kT_of_t(tm))
+        lnp = (k / KT_F) ** 5 / (2 * tm)
+        lpn = lnp * math.exp(-Q_NP / k)
+        rate = lnp + lpn + (1 / TAU_N if decay else 0.0)
+        xe = lpn / rate
+        x[i + 1] = xe + (x[i] - xe) * math.exp(-rate * (ts[i + 1] - ts[i]))
+    return ts, x / (1 - x)
+
+
+assert abs(t_of_kT(1e9 * K_MEV) - 177) < 0.5 and abs(1 / float(kT_of_t(t_of_kT(0.7))) - 1 / 0.7) < 1e-5
+assert abs(above(1.0) - 0.852778) < 1e-5 and abs(above(30.0) / (962 * math.exp(-30) / (2 * ZETA3)) - 1) < 1e-6
