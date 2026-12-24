@@ -24,6 +24,6 @@ def macrostates(*cs):
     for c, (n, top, yt) in zip(cs, ((4, 0.4, [0, 0.1, 0.2, 0.3, 0.4]), (20, 0.2, [0, 0.05, 0.10, 0.15, 0.20]),
                                     (100, 0.09, [0, 0.02, 0.04, 0.06, 0.08]))):
         f = ph.Frame(c, (-0.13, 1.13), (0, top), box=(0, 0, 1.5, 1.6))
-        f.axes("n/N", "P", "", "", xticks=[0, 0.5, 1], yticks=yt, over=(0.0, 0.12))
+        f.axes("n/N", "P", "", "", xticks=[0, 0.5, 1], yticks=yt, over=(0.15, 0.12))
         bars(c, f, [k / n for k in range(n + 1)], P[n], 0.8 / n if n < 50 else 0.0085)
         c.caption = {4: "4 coins", 20: "20 coins", 100: "100 coins"}[n]

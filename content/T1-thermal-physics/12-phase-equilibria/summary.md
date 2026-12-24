@@ -12,6 +12,9 @@ title: Summary
 - Along any line, $\mathrm{d}p/\mathrm{d}T = L/(T\,\Delta v)$, the Clausius-Clapeyron equation. At \qty{100}{°C} it gives \qty{3619.4}{Pa/K}, and the data \qty{3619}{Pa/K}. The ideal form is 1.6 percent low there and 34 percent low at \qty{300}{°C}.
 - With a latent heat that falls by \qty{2.65}{kJ/(kg.K)}, the integrated curve stays within 1.6 percent of the data from \qty{1}{°C} to \qty{120}{°C}. A fixed latent heat is 21 percent off at \qty{20}{°C}. Two points at \qty{80}{°C} and \qty{90}{°C} give the latent heat to 0.35 percent.
 - On Everest, at the measured \qty{33.7}{kPa}, water boils at \qty{71.51}{°C} by the integrated form and at \qty{71.79}{°C} by the data. Near sea level the boiling point falls by \qty{0.276}{K} for each kilopascal, or \qty{3.3}{K} for each kilometre.
+- Ice Ih takes 8.3 percent more room than water at the triple point, so its melting line leans to the left: \qty{-13.465}{MPa/K}, or \qty{0.0743}{K} for each megapascal. The line bends as it goes down and ends at \qty{-21.985}{°C} and \qty{208.566}{MPa}, where ice III begins.
+- A skate presses with about \qty{8}{MPa} and lowers the melting point by \qty{0.6}{K}, too little for a rink at \qty{-5}{°C}. Under \qty{1}{km} of ice the melting point is \qty{-0.7}{°C}, or \qty{-0.9}{°C} with dissolved air. Melting and freezing again let a glacier slide past small bumps and a wire pass through a block of ice.
+- In a syringe, hot water boils when the pull lowers the pressure to its vapour pressure. Simulated readings from \qty{90}{°C} to \qty{78}{°C} lie 3.6 percent low, a gap of \qty{0.9}{K}, and their slope gives $L = \qty{2.31(2)}{MJ/kg}$ against \qty{2.298}{MJ/kg}.
 
 ## Symbols
 

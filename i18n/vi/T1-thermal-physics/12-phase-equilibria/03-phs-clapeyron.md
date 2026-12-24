@@ -1,7 +1,7 @@
 ---
 title: Phương trình Clausius-Clapeyron
 source: content/T1-thermal-physics/12-phase-equilibria/03-phs-clapeyron.md
-source_hash: "b1bfc201"
+source_hash: "f6f890a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{2256430}{373.15 \times 1.67072} = \qt
 @fig:phs-slope lặp lại phép thử dọc cả đường. Trong khoảng từ \qty{275}{K} tới \qty{645}{K}, hai độ dốc không bao giờ lệch nhau quá 0,30 %. Các chênh lệch nhỏ đến từ sự làm tròn của số liệu. Hình cũng cho thấy dạng lí tưởng sai ra sao. Nó thấp hơn 1,6 % ở \qty{100}{°C}, 10 % ở \qty{200}{°C} và 34 % ở \qty{300}{°C}. Gần điểm tới hạn, nó chỉ cho một phần chín độ dốc thật, vì ở đó hơi đặc gần bằng chất lỏng.
 
 ::: figure fig:phs-slope {fig=t1-12-slope width=1}
-Độ dốc của đường áp suất hơi của nước, từ số liệu NIST [@lemmon2026]. (a) Độ dốc theo @eq:phs-clapeyron với ẩn nhiệt và hai khối lượng riêng, vẽ thành đường, theo thang lũy thừa của mười. Các chấm là độ dốc của áp suất giữa hai hàng liền nhau. (b) Độ dốc của dạng lí tưởng @eq:bol-cc-slope chia cho độ dốc thật.
+Độ dốc của đường áp suất hơi của nước, từ số liệu NIST [@lemmon2026]. (a) Độ dốc theo @eq:phs-clapeyron với ẩn nhiệt và hai khối lượng riêng, vẽ thành đường, theo thang lũy thừa của mười. Các chấm là độ dốc của áp suất giữa hai hàng liền nhau. (b) Độ dốc của dạng lí tưởng @eq:bol-cc-slope chia cho độ dốc thật, $pM\,\Delta v/(RT)$.
 :::
 
 Các giá trị NIST đều lấy từ một phương trình trạng thái của nước, và mọi phương trình như thế đều thoả @eq:phs-clapeyron do cách chúng được dựng. Vậy phép thử này kiểm tra phần suy ra và phép tính của ta, chứ không kiểm tra bản thân nước. Công dụng của nó đi theo chiều ngược lại: từ một bảng áp suất hơi và khối lượng riêng, phương trình cho ẩn nhiệt mà không cần nhiệt lượng kế.

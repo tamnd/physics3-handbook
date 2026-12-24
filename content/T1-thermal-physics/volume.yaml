@@ -5,8 +5,8 @@ description: >-
 slug: thermal-physics
 level: undergraduate
 year: 2
-budget: 468
-# The budget of the plan, docs/plan/volumes/T1.md: chapters of 434 pages and an apparatus of 34 pages. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build: chapter 1 has 40 pages, from 39 in the draft build of 2026-12-22, chapter 2 has 34 pages, from 33 in the draft build of 2026-12-22, chapter 3 has 34 pages, from 34 in the draft build of 2026-12-22, chapter 4 has 34 pages, from 33 in the draft build of 2026-12-23, chapter 5 has 42 pages, from 42 in the draft build of 2026-12-23, chapter 6 has 30 pages, from 29 in the draft build of 2026-12-23, chapter 7 has 26 pages, from 26 in the draft build of 2026-12-23, chapter 8 has 38 pages, from 37 in the draft build of 2026-12-23, chapter 9 has 26 pages, from 26 in the draft build of 2026-12-23, chapter 10 has 34 pages, from 33 in the draft build of 2026-12-23, and chapter 11 has 28 pages, from 28 in the draft build of 2026-12-23.
+budget: 476
+# The budget of the plan, docs/plan/volumes/T1.md: chapters of 442 pages and an apparatus of 34 pages. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build: chapter 1 has 40 pages, from 39 in the draft build of 2026-12-22, chapter 2 has 34 pages, from 33 in the draft build of 2026-12-22, chapter 3 has 34 pages, from 34 in the draft build of 2026-12-22, chapter 4 has 34 pages, from 33 in the draft build of 2026-12-23, chapter 5 has 42 pages, from 42 in the draft build of 2026-12-23, chapter 6 has 30 pages, from 29 in the draft build of 2026-12-23, chapter 7 has 26 pages, from 26 in the draft build of 2026-12-23, chapter 8 has 38 pages, from 37 in the draft build of 2026-12-23, chapter 9 has 26 pages, from 26 in the draft build of 2026-12-23, chapter 10 has 34 pages, from 33 in the draft build of 2026-12-23, chapter 11 has 28 pages, from 28 in the draft build of 2026-12-23, and chapter 12 has 32 pages, from 32 in the draft build of 2026-12-23.
 prerequisites: [M1]
 math3: [N2, P1]
 units: SI

@@ -38,8 +38,8 @@ def shell(a, b):
             a.point(p, color="series1", r=0.75)
     a.label((2.45, 0), r"v_x", pos="right", gap=2)
     a.label((0, 2.45), r"v_y", pos="right", gap=3)
-    a.arrow((0, 0), (0.707, 0.707), width=style.VECTOR)
-    a.label((0.4, 0.4), "v", pos="above left", gap=2, halo=True)
+    a.arrow((0, 0), (0.866, 0.5), width=style.VECTOR)
+    a.label((1.16, 0.7), "v", pos="right", gap=0, halo=True)
     a.caption = "the space of velocities"
     f = ph.Frame(b, (0, 3), (0, 1.2), box=(0, 0, 4.6, 4.2))
     f.axes(r"v/v_\mathrm{p}", "", "", "", xticks=[0, 1, 2, 3], yticks=[0, 0.5, 1], over=(0.15, 0.2))
@@ -47,7 +47,7 @@ def shell(a, b):
     f.curve(lambda u: math.exp(-u * u), 0, 3, color="series3", width=style.VECTOR, dash="dash dot")
     f.curve(mb, 0, 3, color="series1")
     b.label(f(1.09, 1.18), r"v^2", pos="right", gap=4, color="series2")
-    b.label(f(0.12, 0.985), r"e^{-mv^2/(2k_\mathrm{B}T)}", pos="above right", gap=2, color="series3",
+    b.label(f(0, 1), r"e^{-mv^2/(2k_\mathrm{B}T)}", pos="above right", gap=2, color="series3",
             size="footnotesize", halo=True)
     b.text(f(1.45, mb(1.45)), "their product", pos="above right", gap=3, color="series1")
     b.caption = "two factors, one peak"

@@ -7,4 +7,4 @@ year: 2026
 url: "https://physics.nist.gov/asd"
 accessed: 2026-12-22
 open: true
-note: "The database of the lines of atoms and ions. Q1 takes the lines of hydrogen and of mercury from it, as data/Q1/nist-h-lines and data/Q1/nist-hg-lines. A1 takes the visible lines of He I, Na I, Mg I, Ca II and Fe I from it, as data/A1/nist-lines."
+note: "The database of the lines of atoms and ions. Q1 takes the lines of hydrogen and of mercury from it, as data/Q1/nist-h-lines and data/Q1/nist-hg-lines, and the resonance lines and levels of Li I, Na I, K I, Ca I and Sr I, their ionization energies and the red lines of Ne I, as data/Q1/nist-flame-lines. A1 takes the visible lines of He I, Na I, Mg I, Ca II and Fe I from it, as data/A1/nist-lines."

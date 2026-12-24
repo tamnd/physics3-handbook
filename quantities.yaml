@@ -356,7 +356,7 @@
   unit: m/s^2
   home: F1/11-physics-estimates
 - symbol: m
-  name: mass of an insect or of a drop
+  name: mass of an insect, a drop, a fuel or a car
   dim: M
   unit: kg
   home: F1/11-physics-estimates
@@ -434,6 +434,26 @@
   name: speed of sound in a solid
   dim: L T^-1
   unit: m/s
+  home: F1/11-physics-estimates
+- symbol: E
+  name: energy of a fuel or of a moving body
+  dim: M L^2 T^-2
+  unit: J
+  home: F1/11-physics-estimates
+- symbol: v
+  name: speed of a car
+  dim: L T^-1
+  unit: m/s
+  home: F1/11-physics-estimates
+- symbol: P
+  name: power of a person or of the Sun
+  dim: M L^2 T^-3
+  unit: W
+  home: F1/11-physics-estimates
+- symbol: t
+  name: time of an effort or life of the Sun
+  dim: T
+  unit: s
   home: F1/11-physics-estimates
 
 # F3 Mathematical Methods for Physics I
@@ -3635,6 +3655,104 @@
   unit: lx^-1/2
   home: E3/01-what-light-is
 
+# E3 chapter 7, Interference
+
+- symbol: '\mathcal{V}'
+  name: visibility of fringes
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: '\delta'
+  name: phase difference of two beams
+  dim: 1
+  unit: rad
+  home: E3/07-optical-interference
+- symbol: 'I_1'
+  name: irradiance of the first beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/07-optical-interference
+- symbol: 'I_2'
+  name: irradiance of the second beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/07-optical-interference
+- symbol: '\lambda'
+  name: wavelength in vacuum
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\ell_\mathrm{c}'
+  name: coherence length
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'd'
+  name: distance between two slits, or thickness of a film
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'L'
+  name: distance from the slits to the screen
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'y'
+  name: height on the screen
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'h'
+  name: height of a slit above a mirror
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\Delta y'
+  name: spacing of the fringes
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\Delta x'
+  name: spacing of the fringes of a wedge
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\alpha'
+  name: angle of a wedge
+  dim: 1
+  unit: rad
+  home: E3/07-optical-interference
+- symbol: 'n'
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'n_\mathrm{c}'
+  name: refractive index of a coating
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'n_\mathrm{g}'
+  name: refractive index of glass
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'm'
+  name: order of a fringe
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'r'
+  name: distance from the axis of a lens
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'r_m'
+  name: radius of a dark ring
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+
 # A1 Astronomy
 
 - symbol: h
@@ -5143,6 +5261,111 @@
   name: fine-structure constant
   dim: 1
   unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'E_\mathrm{u}'
+  name: energy of the upper level of a line
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'E_\mathrm{l}'
+  name: energy of the lower level of a line
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'N_\mathrm{u}'
+  name: number of atoms in the upper level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'N_\mathrm{l}'
+  name: number of atoms in the lower level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: g
+  name: number of states of a level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: T
+  name: absolute temperature
+  dim: Θ
+  unit: K
+  home: Q1/08-bohr-model
+- symbol: 'E_\infty'
+  name: energy of the ionization limit
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{Na}'
+  name: Rydberg constant of sodium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\delta'
+  name: quantum defect
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'm_\mathrm{a}'
+  name: mass of an atom
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: v
+  name: typical speed of the atoms along the line of sight
+  dim: L T^-1
+  unit: m/s
+  home: Q1/08-bohr-model
+- symbol: '\Delta\lambda_\mathrm{D}'
+  name: Doppler width of a line
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: X
+  name: position of a line on a photo, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'X_\mathrm{c}'
+  name: centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: x
+  name: position on a photo from the centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: b_0
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_1
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_2
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_3
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: s
+  name: standard deviation of the residuals of a fit
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\sigma_\mathrm{fit}'
+  name: uncertainty of a wavelength from a fit
+  dim: L
+  unit: m
   home: Q1/08-bohr-model
 
 # T1 Thermal Physics

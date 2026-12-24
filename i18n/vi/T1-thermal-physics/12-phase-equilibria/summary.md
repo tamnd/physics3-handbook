@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/12-phase-equilibria/summary.md
-source_hash: "e953a236"
+source_hash: "f87ff415"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 - Dọc theo mọi đường, $\mathrm{d}p/\mathrm{d}T = L/(T\,\Delta v)$, phương trình Clausius-Clapeyron. Ở \qty{100}{°C}, nó cho \qty{3619.4}{Pa/K}, còn số liệu cho \qty{3619}{Pa/K}. Dạng lí tưởng thấp hơn 1,6 % ở đó và thấp hơn 34 % ở \qty{300}{°C}.
 - Với ẩn nhiệt giảm \qty{2.65}{kJ/(kg.K)}, đường đã lấy tích phân lệch không quá 1,6 % so với số liệu từ \qty{1}{°C} tới \qty{120}{°C}. Ẩn nhiệt không đổi lệch 21 % ở \qty{20}{°C}. Hai điểm ở \qty{80}{°C} và \qty{90}{°C} cho ẩn nhiệt chính xác tới 0,35 %.
 - Trên Everest, ở áp suất đo được \qty{33.7}{kPa}, nước sôi ở \qty{71.51}{°C} theo dạng đã lấy tích phân và ở \qty{71.79}{°C} theo số liệu. Gần mực nước biển, nhiệt độ sôi giảm \qty{0.276}{K} cho mỗi kilôpascal, tức \qty{3.3}{K} cho mỗi kilômét.
+- Ở điểm ba, nước đá Ih chiếm chỗ nhiều hơn nước 8,3 %, nên đường nóng chảy của nó nghiêng sang trái: \qty{-13.465}{MPa/K}, tức \qty{0.0743}{K} cho mỗi megapascal. Đường cong dần khi đi xuống và kết thúc ở \qty{-21.985}{°C} và \qty{208.566}{MPa}, nơi nước đá III bắt đầu.
+- Giày trượt ép với khoảng \qty{8}{MPa} và hạ nhiệt độ nóng chảy \qty{0.6}{K}, quá ít cho một sân băng ở \qty{-5}{°C}. Dưới \qty{1}{km} băng, nhiệt độ nóng chảy là \qty{-0.7}{°C}, hay \qty{-0.9}{°C} khi có không khí hoà tan. Sự tan rồi đông lại giúp sông băng trượt qua những mỏm nhỏ và giúp sợi dây đi xuyên qua khối nước đá.
+- Trong một xilanh, nước nóng sôi khi cú kéo hạ áp suất xuống tới áp suất hơi bão hoà của nó. Các số đọc mô phỏng từ \qty{90}{°C} tới \qty{78}{°C} thấp hơn 3,6 %, tức chênh \qty{0.9}{K}, và độ dốc của chúng cho $L = \qty{2.31(2)}{MJ/kg}$, so với \qty{2.298}{MJ/kg}.
 
 ## Kí hiệu
 
