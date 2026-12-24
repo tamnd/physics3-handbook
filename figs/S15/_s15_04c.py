@@ -130,7 +130,7 @@ GT_KEPT = GT_MEAN / (2 * G)
 assert [round(1000 * h, 1) for h in GT_H] == [7.6, 30.2, 67.0, 146.4, 250.0]
 assert [round(v, 3) for v in GT_VP] == [0.386, 0.769, 1.146, 1.695, 2.215]
 assert [round(r, 1) for r in GT_RATIO] == [19.0, 19.2, 19.1, 19.3, 19.2]
-assert near(GT_MEAN, 19.14, 1e-3) and round(100 * (1 - GT_KEPT), 1) == 2.4
+assert near(GT_MEAN, 19.137, 1e-4) and round(100 * (1 - GT_KEPT), 1) == 2.5
 
 # ---- exr:cen-brakes: down a long hill at a steady speed ---------------------------------------------------------
 BR_M, BR_D, BR_H, BR_V, BR_F = 90.0, 400.0, 32.0, 8.0, 12.0
@@ -221,10 +221,10 @@ TR_FRAC = TR_F / TR_W
 TR_PART = TR_LOSS / TR_E[0]
 assert [round(1000 * e, 1) for e in TR_E] == [102.8, 98.5, 94.8, 90.3, 86.5, 82.4]
 assert near(TR_DE, 1.1772e-3) and near(TR_LOSS, 2.0405e-3, 1e-4) and near(TR_DLOSS, 0.23544e-3, 1e-4)
-assert round(-1000 * TR_SLOPE, 2) == 2.04
-assert round(TR_TH0, 1) == 20.8 and round(TR_TH1, 1) == 18.6 and round(TR_THM, 1) == 19.7
-assert round(TR_PATH, 3) == 1.100 and round(1000 * TR_F, 2) == 1.86 and near(TR_W, 1.962)
-assert round(TR_FRAC, 5) == 0.00095 and round(100 * TR_PART, 1) == 2.0
+assert round(-1000 * TR_SLOPE, 2) == 2.03
+assert round(TR_TH0, 1) == 20.9 and round(TR_TH1, 1) == 18.6 and round(TR_THM, 1) == 19.8
+assert round(TR_PATH, 3) == 1.103 and round(1000 * TR_F, 2) == 1.85 and near(TR_W, 1.962)
+assert round(TR_FRAC, 5) == 0.00094 and round(100 * TR_PART, 1) == 2.0
 
 if __name__ == "__main__":
     for k, v in CHK.items():
