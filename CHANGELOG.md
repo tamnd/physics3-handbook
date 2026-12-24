@@ -4,6 +4,16 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- A1 chapter 11, "Galaxies and the Hubble law", part 2 (en, vi), which completes the chapter (Part of #172): four sections. The Hubble law: Slipher's velocities of 1912 to 1917, Lemaître's 625 km/(s Mpc) of 1927, Hubble's 24 nebulae of 1929 refitted (424 ± 42 km/(s Mpc) through the origin, and his K = 465 ± 56 with the motion of the Sun), his velocities against the distances of Cosmicflows-4 (51 ± 4, his distances short by a factor near 8), today's law from 988 galaxies with a type Ia supernova (73.39 ± 0.17 by the weighted fit, 74.6 from Cosmicflows-4 itself, with a zero point good to about 4 percent), the Hubble time and the raisin loaf. The distance ladder: radar, parallaxes, Cepheids, the tip of the red giant branch and the three geometric anchors, the Phillips relation from 11 normal supernovae of the Carnegie Supernova Project (spread 0.142 to 0.087 mag), the error budget and the Hubble tension of about 5 standard deviations. Lab: the Hubble law from SDSS spectra (`lab:hub-sdss`), H-alpha in 11 star-forming galaxies from 45 to 240 Mpc with supernova distances, a weighted fit of 69.68 ± 1.24 km/(s Mpc) with chi-squared, residuals and pulls. Misconceptions (six). Also 11 more exercises with solutions, the summary, notes with the SDSS acknowledgement, 13 figures, the data sets `hubble1929`, `h0-2022`, `cf4-hubble`, `csp-snia` and `sdss-galaxies`, 20 new refs, nine vi glossary terms and the local symbols in the notation registry.
+- A1 chapter 11, three moving figures (en, vi): `hub-hubble-law` on fig:hub-modern-law (a trial line H against the 988 supernova galaxies, with the weighted fit redone for a chosen largest distance and spread of peculiar velocities), `hub-raisin` on fig:hub-raisin (the loaf at a chosen time seen from a chosen raisin, the same H = v/d from each) and `hub-ladder` on fig:hub-ladder (a chosen rung of the distance ladder, its reach and the rungs it calibrates).
+- Simulation `A1/hubblefit` (A1, 11): the fit of the Hubble law through the origin, plain and with the effective variance by iteration, and Hubble's fit of 1929 with the motion of the Sun, with tests on fits by hand, 300 synthetic sets and Hubble's own K = 465.
+
+### Changed
+
+- A1 chapters 8 and 11 (vi): the terms of chapter 10 (vùng phình, nhánh xoắn ốc, độ tắt sáng, độ dư màu) in the text and the figure labels of chapter 11, part 1, and "độ tắt sáng" in the summary of chapter 8.
+
 ## [0.1.20] - 2026-12-23
 
 ### Added
