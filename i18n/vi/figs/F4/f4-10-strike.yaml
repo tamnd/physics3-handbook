@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-10-strike.py in Vietnamese.
+'Two bar charts of the energy of the six modes after a strike, over that of the lowest mode. (a) A strike at the centre: only two bars, 1 for (0, 1) and 2.33 for (0, 2); the other four are zero. (b) A strike halfway out: 1, 2.50, 2.16, 0.15, 1.57 and 0.24 for the modes in the same order, so (0, 2) is weak. A small disc in each chart marks where the stick hits.': 'Hai biểu đồ cột về năng lượng của sáu mode sau một cú gõ, chia cho năng lượng của mode thấp nhất. (a) Gõ ở tâm: chỉ có hai cột, 1 cho (0, 1) và 2,33 cho (0, 2); bốn cột kia bằng không. (b) Gõ ở nửa đường ra vành: 1, 2,50, 2,16, 0,15, 1,57 và 0,24 cho các mode theo cùng thứ tự, nên (0, 2) yếu. Một đĩa nhỏ trong mỗi biểu đồ đánh dấu chỗ dùi gõ.'
+'(a)~a strike at the centre': '(a)~gõ ở tâm'
+'(b)~a strike halfway out': '(b)~gõ ở nửa đường ra vành'
