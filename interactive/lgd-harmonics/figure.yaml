@@ -1,0 +1,60 @@
+# F4, chapter 9, fig:lgd-harmonic. The real spherical harmonic S_l^m(cos theta) cos(m phi) on the sphere and its
+# factor in latitude. The reader sets l and m and counts the nodal lines: l - m circles of latitude and m great circles
+# through the poles, l in all. At the start, l = 3 and m = 2, it is the still picture figs/F4/f4-09-harmonic.py.
+inputs:
+  - key: l
+    label:
+      en: "Degree <var>ℓ</var>"
+      vi: "Bậc <var>ℓ</var>"
+    min: 0
+    max: 6
+    step: 1
+    start: 3
+  - key: m
+    label:
+      en: "Order <var>m</var>, at most <var>ℓ</var>"
+      vi: "Hạng <var>m</var>, không quá <var>ℓ</var>"
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: circles
+    label:
+      en: "nodal circles of latitude"
+      vi: "đường tròn nút theo vĩ tuyến"
+    unit: ""
+    digits: 0
+  - key: meridians
+    label:
+      en: "nodal great circles through the poles"
+      vi: "đường tròn lớn nút qua hai cực"
+    unit: ""
+    digits: 0
+say:
+  zonal:
+    en: "Computed from the formula. With m = 0 the pattern does not turn round the axis: it is a zonal harmonic, bands of latitude cut by ℓ circles."
+    vi: "Tính từ công thức. Với m = 0 hình không đổi khi quay quanh trục: đó là hàm điều hòa đới, các dải vĩ độ ngăn bởi ℓ đường tròn."
+  sectoral:
+    en: "Computed from the formula. With m = ℓ the factor in latitude has no zero between the poles: a sectoral harmonic, 2ℓ slices like an orange."
+    vi: "Tính từ công thức. Với m = ℓ thừa số theo vĩ độ không có không điểm nào giữa hai cực: hàm điều hòa múi, 2ℓ múi như quả cam."
+  tesseral:
+    en: "Computed from the formula. Circles of latitude and great circles through the poles cut the sphere into tiles, ℓ nodal lines in all."
+    vi: "Tính từ công thức. Các đường tròn vĩ tuyến và các đường tròn lớn qua hai cực chia mặt cầu thành từng ô, tổng cộng ℓ đường nút."
+  cut:
+    en: "Computed from the formula. The order m cannot exceed ℓ, so the figure uses m = ℓ."
+    vi: "Tính từ công thức. Hạng m không thể vượt quá ℓ, nên hình dùng m = ℓ."
+# The zeros of S_l^m between the poles number l - m (asserted in figs/F4/f4-09-harmonics.py for l <= 3).
+checks:
+  - in: {l: 3, m: 2}
+    out: {circles: 1, meridians: 2, say: tesseral}
+  - in: {l: 0, m: 0}
+    out: {circles: 0, meridians: 0, say: zonal}
+  - in: {l: 6, m: 0}
+    out: {circles: 6, meridians: 0, say: zonal}
+  - in: {l: 4, m: 4}
+    out: {circles: 0, meridians: 4, say: sectoral}
+  - in: {l: 6, m: 3}
+    out: {circles: 3, meridians: 3, say: tesseral}
+  - in: {l: 2, m: 5}
+    out: {circles: 0, meridians: 2, say: cut}

@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-09-exr-pole.py in Vietnamese.
+'A map of the Arctic seen from above the North Pole, which is marked by a cross, with circles at 70 and 80 degrees north. A short highlighted chain of dots, the geomagnetic pole, moves from 78.6 degrees north in 1900 a little toward the pole by 2025, staying west of Greenland. A long chain of dark dots, the dip pole, starts near 70 degrees north in northern Canada in 1900, creeps north for most of the century, then speeds up after 1990, passes close to the North Pole and ends on the Siberian side in 2025.': 'Bản đồ vùng Bắc Cực nhìn từ phía trên Bắc Cực, đánh dấu bằng một dấu chữ thập, với các đường tròn ở 70 và 80 độ bắc. Một chuỗi chấm ngắn tô màu, cực địa từ, đi từ 78,6 độ bắc năm 1900 hơi về phía cực vào năm 2025, vẫn ở phía tây Greenland. Một chuỗi dài chấm sẫm, cực từ, bắt đầu gần 70 độ bắc ở miền bắc Canada năm 1900, nhích dần lên phía bắc trong phần lớn thế kỉ, rồi đi nhanh hơn sau 1990, qua sát Bắc Cực và kết thúc ở phía Siberia năm 2025.'
+'\text{dip pole}': '\text{cực từ}'
+'\text{geomagnetic pole}': '\text{cực địa từ}'
+'70^\circ\mathrm{N}': '70^\circ\mathrm{B}'
+'80^\circ\mathrm{N}': '80^\circ\mathrm{B}'
+'90^\circ\mathrm{W}': '90^\circ\mathrm{T}'
+'90^\circ\mathrm{E}': '90^\circ\mathrm{Đ}'

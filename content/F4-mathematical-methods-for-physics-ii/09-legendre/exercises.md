@@ -75,3 +75,57 @@ The grounded ball of @ex:lgd-image pulls on the charge $q$. (a) Find the force w
 ::: figure fig:lgd-exr-force {fig=f4-09-exr-force width=1}
 The pull of a ball of radius \qty{5}{cm} on a charge of \qty{1}{nC} at the distance $d$ from its centre, on log scales, as in @exr:lgd-image-force. A grounded ball (accent) and an insulated neutral ball (dashed). Far away they fall as $1/d^3$ and $1/d^5$ (thin lines). Near the ball both grow without bound.
 :::
+
+## Spherical harmonics
+
+::: exercise exr:lgd-nodal {level=1 kind=computation}
+@fig:lgd-exr-nodal shows the five real harmonics $S_4^m(\cos\theta)\cos m\varphi$ of degree 4 in a mixed order. (a) Give $m$ for each sphere. (b) Show that a harmonic of degree $\ell$ has $\ell + 1$ patches for $m = 0$ and $2m(\ell - m + 1)$ for $m \ge 1$. (c) Which orders of degree 4 cut the sphere into the most patches?
+:::
+
+::: figure fig:lgd-exr-nodal {fig=f4-09-exr-nodal width=1}
+The five real spherical harmonics of degree 4, labelled (a) to (e) in a mixed order, for @exr:lgd-nodal. Positive patches are accent and negative ones grey, all seen from \qty{20}{°} above the equator.
+:::
+
+::: exercise exr:lgd-mean-square {level=2 kind=derivation}
+(a) Use @eq:lgd-assoc-norm to show that $S_\ell^m(\cos\theta)\cos m\varphi$ has the mean square $1/(2\ell + 1)$ over the sphere, for $m = 0$ and for every $m \ge 1$. (b) What is the mean of $\lvert Y_\ell^m\rvert^2$ over the sphere, with $Y_\ell^m$ from @eq:lgd-ylm? (c) A coefficient of degree 3 in a Schmidt table is $\qty{1000}{nT}$. What is the root mean square over the sphere of its pattern?
+:::
+
+::: exercise exr:lgd-lowes-dipole {level=3 kind=derivation}
+(a) A dipole along $z$ has $V = a^3 g\cos\theta/r^2$. Find $B_r$ and $B_\theta$ on the sphere $r = a$, and the mean of $B^2$ over it. Compare with $R_1$ of @eq:lgd-lowes. (b) Show that a dipole in any direction gives the mean $2\lvert\mathbf{g}\rvert^2$. (c) Find $R_1$ for 2025 from $B_0 = \qty{29733}{nT}$ of @ex:lgd-earth-dipole.
+:::
+
+## The field and the shape of the Earth
+
+::: exercise exr:lgd-dipole-height {level=1 kind=computation}
+Take the dipole of @ex:lgd-earth-dipole, with $B_0 = \qty{29733}{nT}$. (a) What field does it give on its equator and at its poles at the ground? (b) What does it give there at the height of the space station, \qty{420}{km}? (c) By @eq:lgd-igrf the field of degree $n$ falls as $(a/r)^{n+2}$. By what factor does the field of degree 13 fall between the ground and \qty{420}{km}? Why does a satellite see a smoother field than a ship?
+:::
+
+::: exercise exr:lgd-pole {level=2 kind=computation}
+In 1900 IGRF-14 gives $g_1^0 = \qty{-31543}{nT}$, $g_1^1 = \qty{-2298}{nT}$ and $h_1^1 = \qty{5922}{nT}$. (a) Find the north geomagnetic pole of 1900. (b) How far, in kilometres on the ground, had it moved by 2025 (@ex:lgd-earth-dipole)? (c) Over the same years the dip pole moved \qty{2524}{km}, ten times farther (@fig:lgd-exr-pole). Use the dipole field near its pole to explain why.
+:::
+
+::: figure fig:lgd-exr-pole {fig=f4-09-exr-pole width=0.6}
+The north geomagnetic pole (accent) and the north dip pole (dark) from the 26 models of IGRF-14, one dot every five years from 1900 to 2025, on a map centred on the North Pole (cross) out to \qty{68}{°N}. The geomagnetic pole moves \qty{254}{km}; the dip pole crosses from Canada to the Siberian side of the pole.
+:::
+
+::: exercise exr:lgd-core-power {level=2 kind=computation}
+(a) From $R_1 = \qty{1.768e9}{nT^2}$ and $R_2 = \qty{8.53e7}{nT^2}$ at the ground, find $R_1$ and $R_2$ at the top of the core, $r = c = \qty{3485}{km}$. How many times stronger is the dipole there? (b) If @eq:lgd-igrf held all the way down, at what radius would $R_1 = R_2$? (c) Why does that radius say nothing about the core?
+:::
+
+::: exercise exr:lgd-sun-height {level=2 kind=computation}
+The orbit of @ex:lgd-sun-sync keeps the Sun at \qty{800}{km}. (a) Find the inclination that keeps the Sun at \qty{400}{km} and at \qty{1000}{km}. (b) Show that the factor $\tfrac{3}{2}nJ_2(R/a)^2$ falls as $a^{-7/2}$. Find the highest circular orbit that can keep the Sun (@fig:lgd-exr-orbit). (c) Why must every such orbit have $i > 90°$?
+:::
+
+::: figure fig:lgd-exr-orbit {fig=f4-09-exr-orbit width=0.7}
+The inclination of a circular orbit that turns once a year with the Sun, against its height, from @eq:lgd-precession. The dot is the orbit of @ex:lgd-sun-sync. The curve ends where it meets \qty{180}{°} (thin line).
+:::
+
+## The lab
+
+::: exercise exr:lgd-lab-flips {level=1 kind=computation}
+A phone in another town reads, in microtesla, $(-1.2, 35.0, -18.4)$ in position A, $(1.8, -41.0, -18.4)$ in B and $(1.8, 35.0, 30.4)$ in C of @sec:lgd-compass-lab. (a) Find $X$, $Y$, $Z$ and the offset of the chip. (b) Find $H$, $F$, $D$ and $I$. (c) Check the readings of C along $x$ and $y$ against the other two positions.
+:::
+
+::: exercise exr:lgd-lab-tilt {level=3 kind=derivation}
+In the lab the board is tilted: its north edge is raised by a small angle $\alpha$. (a) Show that the flips of @eq:lgd-lab-flips then give $X' = X\cos\alpha - Z\sin\alpha$ and $Z' = X\sin\alpha + Z\cos\alpha$, with $Y$ unchanged. (b) For the model of @eq:lgd-lab-model and $\alpha = \qty{1}{°}$, find the changes in $H$, $Z$, $F$ and $I$. (c) Can a tilt by itself explain the sample of the lab, with $H$ low by \qty{0.58}{\mu T}, $Z$ high by \qty{0.73}{\mu T} and $F$ low by \qty{0.09}{\mu T}?
+:::
