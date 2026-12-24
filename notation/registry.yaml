@@ -166,6 +166,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number of steps'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the number of fringes that pass; the expected shift of Michelson and Morley'
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the number of coins, of molecules or of oscillators'
@@ -708,6 +711,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmittance, and its values for s and p light'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the temperature of the rod'
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the tension of the string, or the time of travel of light from a supernova'
@@ -1156,6 +1162,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the mass of the bucket and its water in the lab
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the order of a fringe'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the air mass, the path through the air as a multiple of the path straight up
@@ -3228,6 +3237,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the polar angle around the nucleus'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the angle between an arm and the motion'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the angle of the rainbow ray from the direction back toward the light
@@ -5110,6 +5122,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: how far the plug is pushed in
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the move of a mirror'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the first of the two numbers that place a colour on the chart of the CIE
@@ -9134,6 +9149,11 @@ symbols:
     macro: '\Delta s'
     meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
+  # E3 Optics, chapter 7
+  - latex: '\theta_p'
+    macro: '\theta_p'
+    meaning: 'the angle of the $p$-th bright ring from the centre'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
