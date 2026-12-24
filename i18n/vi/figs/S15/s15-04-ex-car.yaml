@@ -1,7 +1,7 @@
 # The labels of figs/S15/s15-04-ex-car.py in Vietnamese.
 '(a)~a skid': '(a)~một lần trượt bánh'
 '(b)~energy bars': '(b)~các cột năng lượng'
-'wheels lock': 'bánh xe bị khóa'
+'wheels lock': 'bánh xe bị bó cứng'
 '$v$': '$v$'
 '$F_{f,k}$': '$F_{f,k}$'
 '$v = 0$': '$v = 0$'
@@ -11,4 +11,4 @@
 '$E_\text{th}$': '$E_\text{th}$'
 'at 50 km/h': 'ở 50 km/h'
 'at rest': 'khi dừng'
-'Two parts. (a) A small car skids to the right on a level road. Behind its wheels a thick dark skid mark runs back along the road to a dashed upright line marked wheels lock. An open arrow v points forward above the car. A solid arrow at the road under the car points backward, to the left. Ahead, a dashed upright line marked v = 0 shows where the car stops, and a dimension line below the road marks 14.05 m between the two dashed lines. (b) An energy bar chart. Before, at 50 km/h, the bar of K rises to 115.7 kJ. After, at rest, K has no bar and the bar of E_th rises to 115.7 kJ.': 'Hai phần. (a) Một chiếc ô tô nhỏ trượt sang phải trên một con đường phẳng. Phía sau bánh xe, một vệt trượt đậm màu chạy ngược trên mặt đường tới một đường thẳng đứng nét đứt ghi bánh xe bị khóa. Một mũi tên rỗng v chỉ về phía trước, phía trên ô tô. Một mũi tên đặc ở mặt đường dưới ô tô chỉ về phía sau, sang trái. Phía trước, một đường thẳng đứng nét đứt ghi v = 0 cho biết chỗ ô tô dừng, và một đường kích thước dưới mặt đường ghi 14,05 m giữa hai đường nét đứt. (b) Một biểu đồ cột năng lượng. Lúc trước, ở 50 km/h, cột K cao tới 115,7 kJ. Lúc sau, khi dừng, K không có cột và cột E_th cao tới 115,7 kJ.'
+'Two parts. (a) A small car skids to the right on a level road. Behind its wheels a thick dark skid mark runs back along the road to a dashed upright line marked wheels lock. An open arrow v points forward above the car. A solid arrow at the road under the car points backward, to the left. Ahead, a dashed upright line marked v = 0 shows where the car stops, and a dimension line below the road marks 14.05 m between the two dashed lines. (b) An energy bar chart. Before, at 50 km/h, the bar of K rises to 115.7 kJ. After, at rest, K has no bar and the bar of E_th rises to 115.7 kJ.': 'Hai phần. (a) Một chiếc ô tô nhỏ trượt sang phải trên một con đường phẳng. Phía sau bánh xe, một vệt trượt đậm màu chạy ngược trên mặt đường tới một đường thẳng đứng nét đứt ghi bánh xe bị bó cứng. Một mũi tên rỗng v chỉ về phía trước, phía trên ô tô. Một mũi tên đặc ở mặt đường dưới ô tô chỉ về phía sau, sang trái. Phía trước, một đường thẳng đứng nét đứt ghi v = 0 cho biết chỗ ô tô dừng, và một đường kích thước dưới mặt đường ghi 14,05 m giữa hai đường nét đứt. (b) Một biểu đồ cột năng lượng. Lúc trước, ở 50 km/h, cột K cao tới 115,7 kJ. Lúc sau, khi dừng, K không có cột và cột E_th cao tới 115,7 kJ.'
