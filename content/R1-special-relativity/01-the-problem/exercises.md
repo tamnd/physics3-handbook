@@ -13,7 +13,7 @@ A pendulum \qty{0.50}{m} long hangs in the cabin of a plane. (a) Find its period
 :::
 
 ::: exercise exr:gal-earth-frame {level=2 kind=estimation}
-A laboratory on the Earth is not exactly an inertial frame. (a) Find the acceleration of the Earth toward the Sun, from its speed of \qty{29.8}{km/s} and its distance $\const{au}$. (b) Find the acceleration of a point on the equator toward the axis of the Earth, which turns once in \qty{86164}{s} with a radius of $\const{R_E_mean}$. (c) Give both as fractions of $g$. Why can a lab on a table treat its frame as inertial?
+A laboratory on the Earth is not exactly an inertial frame. (a) Find the acceleration of the Earth toward the Sun, from its speed of \qty{29.8}{km/s} and its distance $\const{au}$. (b) Find the acceleration of a point on the equator toward the axis of the Earth. It turns once in \qty{86164}{s}, with a radius of $\const{R_E_mean}$. (c) Give both as fractions of $g$. Why can a lab on a table treat its frame as inertial?
 :::
 
 ## The Galilean transformation
@@ -27,7 +27,7 @@ Two flashes happen in the frame $S$ at $x = 0$, $t = 0$ and at $x = \qty{900}{m}
 :::
 
 ::: exercise exr:gal-elastic {level=2 kind=computation}
-A puck of \qty{0.20}{kg} slides at \qty{3.0}{m/s} on an air table and hits a puck of the same mass at rest, head on. The collision is elastic, so the first puck stops and the second moves on at \qty{3.0}{m/s}. (a) Check the momentum and the kinetic energy before and after in the frame of the table. (b) Do the same in a frame moving at \qty{1.5}{m/s} along the line. (c) In which frame do the two pucks simply swap their velocities with a change of sign? What is that frame called in M1?
+A puck of \qty{0.20}{kg} slides at \qty{3.0}{m/s} on an air table and hits a puck of the same mass at rest, head on. The collision is elastic, so the first puck stops and the second moves on at \qty{3.0}{m/s}. (a) Check the momentum and the kinetic energy before and after in the frame of the table. (b) Do the same in a frame moving at \qty{1.5}{m/s} along the line. (c) In which frame do the two pucks swap their velocities with a change of sign? What is that frame called in M1?
 :::
 
 ## Light and the ether

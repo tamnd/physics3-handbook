@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi Galilei
 source: content/R1-special-relativity/01-the-problem/02-gal-transformation.md
-source_hash: "c808d745"
+source_hash: "88f0f573"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/01-the-problem/exercises.md
-source_hash: "4dfbf3ac"
+source_hash: "821baaae"
 translator: agent
 reviewed_by: ""
 ---

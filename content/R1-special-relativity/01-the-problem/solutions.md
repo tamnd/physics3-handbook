@@ -13,9 +13,9 @@ title: Solutions
 :::
 
 ::: answer chk:gal-relativity
-1. Back into the child's hand. The ball keeps the forward velocity of the train while it flies, so it moves forward with the coach, as the drops in Galileo's cabin do.
+1. Back into the child's hand. The ball keeps the forward velocity of the train while it flies. So it moves forward with the coach, as the drops in Galileo's cabin do.
 2. No. It accelerates at $g$ relative to the ground, which is an inertial frame to a good approximation. Yet the phone reads zero, because an accelerometer cannot tell free fall from floating far from all masses. M1, Chapter 13, and Chapter 12 of this volume return to this.
-3. $a = v^2/r = (2.98 \times 10^4)^2/(1.5 \times 10^{11}) = 5.9 \times 10^{-3}$ m/s², about $6 \times 10^{-4}$ of $g$. Over the few seconds of an experiment on a table it changes no result that we can see, so the frame is inertial to a good approximation.
+3. $a = v^2/r = (2.98 \times 10^4)^2/(1.5 \times 10^{11}) = 5.9 \times 10^{-3}$ m/s², about $6 \times 10^{-4}$ of $g$. Over the few seconds of an experiment on a table it changes no result that we can see. So the frame is inertial to a good approximation.
 4. No. The principle says that the laws have the same form in every inertial frame, not that every quantity has the same value. The kinetic energy differs from frame to frame, but in each frame energy is conserved, and the laws of motion hold.
 :::
 
@@ -30,7 +30,7 @@ title: Solutions
 1. The units of $\mu_0\varepsilon_0$ are N/A² times C²/(N m²), which is C²/(A² m²). One coulomb is one ampere second, so this is s²/m², and $1/\sqrt{\mu_0\varepsilon_0}$ has the unit m/s.
 2. For a function of the argument $x' - (c - v)t'$, the derivatives are $\partial^2/\partial x'^2 \to f''$, $\partial^2/\partial x'\partial t' \to -(c - v)f''$ and $\partial^2/\partial t'^2 \to (c - v)^2 f''$. The left side becomes $f''$ times $[c^2 - v^2 - 2v(c - v) - (c - v)^2]/c^2$, and the bracket is $c^2 - v^2 - 2vc + 2v^2 - c^2 + 2cv - v^2 = 0$.
 3. $500/363 + 500/323 = 1.3774 + 1.5480 = \qty{2.9254}{s}$, against $1000/343 = \qty{2.9155}{s}$ in still air. The fraction is $3.4 \times 10^{-3}$, which is $(20/343)^2$.
-4. Every wave that they knew was a wave in a medium. The medium had to fill the space between the stars, it had to be stiff to carry such fast waves, and the planets had to move through it without drag.
+4. Every wave that they knew was a wave in a medium. The medium had to fill the space between the stars and be stiff to carry such fast waves. Yet the planets had to move through it without drag.
 :::
 
 ::: answer chk:gal-ether-wind
@@ -63,7 +63,7 @@ title: Solutions
 :::
 
 ::: solution exr:gal-earth-frame
-(a) $a = v^2/r$ with $r = \const{au}$ gives $5.94 \times 10^{-3}$ m/s². (b) $\omega = 2\pi/86164 = 7.29 \times 10^{-5}$ rad/s, and $a = \omega^2 R = 3.39 \times 10^{-2}$ m/s². (c) These are $6.1 \times 10^{-4}$ and $3.5 \times 10^{-3}$ of $g$. The first is the same for the whole lab and for every body in it, since the Sun pulls them all alike, so it does not show in the lab. The second is part of the measured $g$ and changes only over large distances. Over a table and a few seconds neither moves a body measurably from a straight line.
+(a) $a = v^2/r$ with $r = \const{au}$ gives $5.94 \times 10^{-3}$ m/s². (b) $\omega = 2\pi/86164 = 7.29 \times 10^{-5}$ rad/s, and $a = \omega^2 R = 3.39 \times 10^{-2}$ m/s². (c) These are $6.1 \times 10^{-4}$ and $3.5 \times 10^{-3}$ of $g$. The first is the same for the whole lab and for every body in it, since the Sun pulls them all alike. So it does not show in the lab. The second is part of the measured $g$ and changes only over large distances. Over a table and a few seconds neither moves a body measurably from a straight line.
 :::
 
 ::: answer exr:gal-two-boosts
@@ -95,7 +95,7 @@ From $S$ to $S'$: $x' = x - v_1 t$ and $t' = t$. From $S'$ to $S''$: $x'' = x' -
 :::
 
 ::: solution exr:gal-cabin-sound
-(a) Relative to the air of the cabin, which moves with the plane. (b) $30/343 = \qty{87.5}{ms}$. (c) The same, \qty{87.5}{ms}. The air of the cabin is at rest in the frame of the cabin, and in that inertial frame sound behaves as it does in a room on the ground. Sound has a frame of its own, the air, and in the cabin that frame moves with the passengers.
+(a) Relative to the air of the cabin, which moves with the plane. (b) $30/343 = \qty{87.5}{ms}$. (c) The same, \qty{87.5}{ms}. The air of the cabin is at rest in the frame of the cabin. In that inertial frame sound behaves as it does in a room on the ground. Sound has a frame of its own, the air, and in the cabin that frame moves with the passengers.
 :::
 
 ::: answer exr:gal-wave-back
@@ -119,7 +119,7 @@ For a function of the argument $x' + (c + v)t'$, the three derivatives give $f''
 :::
 
 ::: solution exr:gal-swimmer
-(a) Her velocity relative to the water must cancel the flow, so she heads upstream at the angle whose sine is $0.75/1.25 = 0.60$, which is $36.9^\circ$ from straight across. (b) Her speed straight across is $\sqrt{1.25^2 - 0.75^2} = \qty{1.00}{m/s}$, so the round trip takes $120/1.00 = \qty{120}{s}$. (c) Upstream at \qty{0.50}{m/s} and back at \qty{2.00}{m/s}: $120 + 30 = \qty{150}{s}$. The trip across is shorter by a fifth; the ratio $120/150 = 0.8$ is $\sqrt{1 - (0.75/1.25)^2}$, as for the arms of @eq:gal-t-parallel and @eq:gal-t-perp.
+(a) Her velocity relative to the water must cancel the flow. So she heads upstream at the angle whose sine is $0.75/1.25 = 0.60$, which is $36.9^\circ$ from straight across. (b) Her speed straight across is $\sqrt{1.25^2 - 0.75^2} = \qty{1.00}{m/s}$, so the round trip takes $120/1.00 = \qty{120}{s}$. (c) Upstream at \qty{0.50}{m/s} and back at \qty{2.00}{m/s}: $120 + 30 = \qty{150}{s}$. The trip across is shorter by a fifth; the ratio $120/150 = 0.8$ is $\sqrt{1 - (0.75/1.25)^2}$, as for the arms of @eq:gal-t-parallel and @eq:gal-t-perp.
 :::
 
 ::: answer exr:gal-unequal-arms

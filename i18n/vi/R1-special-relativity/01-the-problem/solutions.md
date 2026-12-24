@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/01-the-problem/solutions.md
-source_hash: "02f3b98a"
+source_hash: "4337302e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Con tàu của Galilei
 source: content/R1-special-relativity/01-the-problem/01-gal-relativity.md
-source_hash: "b50962a3"
+source_hash: "d7ea7b72"
 translator: agent
 reviewed_by: ""
 ---

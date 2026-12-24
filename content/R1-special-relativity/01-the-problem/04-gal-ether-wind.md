@@ -8,7 +8,7 @@ If light is a wave in the ether, a laboratory on the moving Earth sits in an eth
 
 The Earth goes round the Sun on a nearly round orbit of radius $r = \const{au}$, once in a year of $T = \qty{3.156e7}{s}$. Its speed in the orbit is $v = 2\pi r/T = \qty{29.8}{km/s}$.
 
-Suppose the ether is at rest relative to the Sun. Then the Earth moves through it at \qty{29.8}{km/s}, and in the frame of a laboratory on the Earth the ether streams past at that speed: an **ether wind**. Even if the ether moved in some other way, the velocity of the Earth through it would change by twice \qty{29.8}{km/s} in half a year, as the Earth goes to the far side of its orbit. So at some time of year the wind must be at least that strong. The turning of the Earth adds less than \qty{0.5}{km/s}, at the equator.
+Suppose the ether is at rest relative to the Sun. Then the Earth moves through it at \qty{29.8}{km/s}. In the frame of a laboratory on the Earth the ether streams past at that speed: an **ether wind**. Even if the ether moved in some other way, the velocity of the Earth through it would change by twice \qty{29.8}{km/s} in half a year. In that time the Earth goes to the far side of its orbit. So at some time of year the wind must be at least that strong. The turning of the Earth adds less than \qty{0.5}{km/s}, at the equator.
 
 The size of the effect on light depends on the speed of the wind in units of the speed of light. We call that ratio
 
@@ -28,13 +28,13 @@ Two boats on a river that flows to the right at \qty{1}{m/s}. Each boat moves at
 
 The boat along the river moves at $2 - 1 = \qty{1}{m/s}$ over the bank upstream, and at $2 + 1 = \qty{3}{m/s}$ downstream. It takes $100/1 + 100/3 = \qty{133.3}{s}$.
 
-The boat across must head a little upstream, or the river carries it down. Its velocity relative to the water, \qty{2}{m/s}, is the sum of the velocity of the river, \qty{1}{m/s} downstream, and its velocity over the bank, straight across. These three make a right triangle, so the speed straight across is $\sqrt{2^2 - 1^2} = \qty{1.73}{m/s}$, the same on the way back. It takes $200/1.73 = \qty{115.5}{s}$.
+The boat across must head a little upstream, or the river carries it down. Relative to the water it moves at \qty{2}{m/s}. That velocity is the sum of the velocity of the river, \qty{1}{m/s} downstream, and its velocity over the bank, straight across. These three make a right triangle, so the speed straight across is $\sqrt{2^2 - 1^2} = \qty{1.73}{m/s}$, the same on the way back. It takes $200/1.73 = \qty{115.5}{s}$.
 
-The boat across wins. In still water both would take \qty{100}{s}, and the current slows both, but the boat along the river more. A person on the bank who knows only the speed of the boats in still water can time the two trips and find the speed of the river.
+The boat across wins. In still water both would take \qty{100}{s}, and the current slows both, but the boat along the river more. Suppose a person on the bank knows only the speed of the boats in still water. By timing the two trips, she can find the speed of the river.
 
 ## Two arms in an ether wind
 
-Now let light make the two trips. A lamp sends light to a mirror at the distance $L$ along the ether wind and back, and to a mirror at the same distance across the wind and back. In the frame of the laboratory, light moves at $c$ relative to the ether, which streams past at $v$.
+Now let light make the two trips. A lamp sends light to a mirror at the distance $L$ along the ether wind and back. It also sends light to a mirror at the same distance across the wind and back. In the frame of the laboratory, light moves at $c$ relative to the ether, which streams past at $v$.
 
 ::: derivation der:gal-arms (The round trips of light along and across an ether wind)
 *Along the wind.* Against the wind, light moves at $c - v$ over the laboratory, and with it at $c + v$, by @eq:gal-velocity. The round trip takes
@@ -59,12 +59,12 @@ $$ {#eq:gal-t-perp}
 Both times exceed the time $2L/c$ that light would take with no wind, and the trip along the wind takes longest, as for the boats. @fig:gal-arms draws the two paths in the frame of the ether, where the apparatus moves and the light moves at $c$ in every direction. Michelson and Morley drew them in the same way in 1887.
 
 ::: figure fig:gal-arms {fig=r1-01-arms width=1 interactive=gal-ether-arms}
-The two arms of the apparatus in the frame of the ether, where the apparatus moves to the right at $v$ and light moves at $c$. The speed is drawn at $v = 0.3c$ to make the effect visible. (a) Along the motion, the far mirror runs away from the light on the way out, and the near end runs toward it on the way back. (b) Across the motion, the light runs on a slant to meet the mirror and on a slant back. The round trip along takes $t_\parallel = (2L/c)/(1 - \beta^2)$, the one across $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$. In the moving figure, set the speed of the ether wind from 0 to $0.6c$ and turn the apparatus; the two times and their difference follow, in units of $2L/c$.
+The two arms of the apparatus in the frame of the ether. There the apparatus moves to the right at $v$ and light moves at $c$. The speed is drawn at $v = 0.3c$ to make the effect visible. (a) Along the motion, the far mirror runs away from the light on the way out. The near end runs toward it on the way back. (b) Across the motion, the light runs on a slant to meet the mirror and on a slant back. The round trip along takes $t_\parallel = (2L/c)/(1 - \beta^2)$, the one across $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$. In the moving figure, set the speed of the ether wind from 0 to $0.6c$ and turn the apparatus. The two times and their difference follow, in units of $2L/c$.
 :::
 
 ## Why a round trip gives only the square
 
-The two times differ from $2L/c$ by factors that depend on $\beta^2$, not on $\beta$. That is no accident. On the way out against the wind the light loses time in proportion to $\beta$, and on the way back it gains time in proportion to $\beta$. The two first-order terms cancel, and what is left is of second order. The echo of @ex:gal-sound-wind showed the same thing.
+The two times differ from $2L/c$ by factors that depend on $\beta^2$, not on $\beta$. That is no accident. On the way out against the wind the light loses time in proportion to $\beta$. On the way back it gains time in proportion to $\beta$. The two first-order terms cancel, and what is left is of second order. The echo of @ex:gal-sound-wind showed the same thing.
 
 For a small $\beta$ the binomial series of math3:N1, $1/(1 - x) \approx 1 + x$ and $1/\sqrt{1 - x} \approx 1 + x/2$, gives with $x = \beta^2$
 
@@ -108,7 +108,7 @@ The period of the light is its wavelength divided by its speed, $\qty{550e-9}{m}
 *Check.* No clock could time \qty{0.37}{fs} in 1887, and few can today. But two beams of light that meet after the two trips compare their delays for free. A delay of a fifth of a period moves their pattern of interference by a fifth of a fringe. Turn the apparatus by $90^\circ$, and the two arms change places, so the pattern should move by twice as much, 0.40 fringe.
 :::
 
-The light itself is the clock. Two beams that leave the lamp in step and return a fifth of a period apart make a pattern of bright and dark bands, the fringes, that shifts by a fifth of a band. E3, Chapter 7, explains how a Michelson interferometer splits one beam into two, sends them along the two arms and brings them back together; R1 uses the result and does not repeat the instrument. A shift of 0.40 fringe as the apparatus turns is easy to see. Michelson and Morley built the apparatus to see it in 1887, and Part 2 of this chapter tells what they found.
+The light itself is the clock. Two beams leave the lamp in step and return a fifth of a period apart. They make a pattern of bright and dark bands, the fringes, that shifts by a fifth of a band. E3, Chapter 7, explains how a Michelson interferometer splits one beam into two, sends them along the two arms and brings them back together. R1 uses the result and does not describe the instrument again. A shift of 0.40 fringe as the apparatus turns is easy to see. Michelson and Morley built the apparatus to see it in 1887, and Part 2 of this chapter tells what they found.
 
 ::: check chk:gal-ether-wind
 1. A boat moves at \qty{5}{m/s} relative to the water in a river that flows at \qty{3}{m/s}. Find the round-trip times over \qty{200}{m} along and across the river.

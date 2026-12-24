@@ -28,7 +28,7 @@ $$
 \frac{\partial^2 E_y}{\partial x^2} - \frac{1}{c^2} \frac{\partial^2 E_y}{\partial t^2} = 0 .
 $$ {#eq:gal-wave}
 
-E1 wrote the same equation for a wave along $z$ (@eq:emw-wave-1d). Every wave of the form $f(x - ct)$ or $f(x + ct)$ solves it, for any shape $f$: the equation sends every shape at the speed $c$, one way or the other. The principle of relativity asks whether the equation keeps its form in the frame $S'$ of a train, the way $F = ma$ did in @sec:gal-transformation.
+E1 wrote the same equation for a wave along $z$ (@eq:emw-wave-1d). Every wave of the form $f(x - ct)$ or $f(x + ct)$ solves it, for any shape $f$. The equation sends every shape at the speed $c$, one way or the other. The principle of relativity asks whether the equation keeps its form in the frame $S'$ of a train, the way $F = ma$ did in @sec:gal-transformation.
 
 ::: derivation der:gal-wave (The wave equation in a moving frame)
 Write the field as a function of the coordinates of $S'$, with $x' = x - vt$ and $t' = t$ from @eq:gal-transformation. A change of $x$ at a fixed $t$ changes only $x'$, so
@@ -83,16 +83,16 @@ $$
 
 In still air the round trip takes $2000/343 = \qty{5.831}{s}$. The wind adds \qty{5}{ms}, a fraction of $8.5 \times 10^{-4}$.
 
-*Check.* The wind gains \qty{10}{m/s} on the way out and loses it on the way back, but the slow leg lasts longer, so the losses win. The fraction $8.5 \times 10^{-4}$ equals $(10/343)^2$: the effect depends on the square of the ratio of the speeds, not on the ratio itself. @sec:gal-ether-wind shows why.
+*Check.* The wind gains \qty{10}{m/s} on the way out and loses it on the way back. But the slow leg lasts longer, so the losses win. The fraction $8.5 \times 10^{-4}$ equals $(10/343)^2$: the effect depends on the square of the ratio of the speeds, not on the ratio itself. @sec:gal-ether-wind shows why.
 :::
 
-The echo carries a lesson. A person at the whistle, with only a clock, can find the wind from the round trip by itself, without a weather vane. If light behaves as sound does, a person in a laboratory can find the motion of the laboratory through the frame of light in the same way.
+The echo carries a lesson. A person at the whistle, with only a clock, can find the wind from the round trip by itself, without a weather vane. If light behaves as sound does, a person in a laboratory can find the motion of the laboratory through the frame of light.
 
 ## The ether
 
 Every wave that physicists knew in 1865 had a medium: water for waves on a pond, air for sound, the string for a guitar. So they took for granted that light was a wave in a medium too, and they named it the **ether**. Maxwell wrote of "an ethereal medium filling space and permeating bodies" [@maxwell1865]. The ether had to fill the space between the stars, since starlight crosses it. It had to be stiff, for the waves were fast, and yet the planets moved through it with no drag that anyone could find.
 
-With the ether the puzzle of the wave equation goes away. Maxwell's equations hold in the frame of the ether, as the equation of sound holds in the frame of the air. In any frame that moves through the ether, light should go faster one way than the other, by the rule of @eq:gal-velocity. The ether is the one frame that differs from all the others: it is at rest in an absolute sense, and the principle of relativity fails for light.
+With the ether the puzzle of the wave equation goes away. Maxwell's equations hold in the frame of the ether, as the equation of sound holds in the frame of the air. In any frame that moves through the ether, light should go faster one way than the other, by the rule of @eq:gal-velocity. The ether is the one frame that differs from all the others. It is at rest in an absolute sense, and the principle of relativity fails for light.
 
 ::: example ex:gal-headlamp (The headlamp of a car)
 *Estimate.* Return to the car of @fig:gal-predict, at \qty{30}{m/s}. Suppose the ether is at rest relative to the road. By how much does the light of the headlamp beat the light of a lamp at rest by the road, over \qty{100}{m}?

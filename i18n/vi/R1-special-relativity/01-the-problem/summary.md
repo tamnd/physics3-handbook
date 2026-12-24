@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/01-the-problem/summary.md
-source_hash: "0b6b9633"
+source_hash: "e80a86ca"
 translator: agent
 reviewed_by: ""
 ---

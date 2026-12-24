@@ -1,7 +1,7 @@
 ---
 title: Một tốc độ duy nhất cho ánh sáng
 source: content/R1-special-relativity/01-the-problem/03-gal-light-speed.md
-source_hash: "c46ce7b9"
+source_hash: "68a9ed69"
 translator: agent
 reviewed_by: ""
 ---

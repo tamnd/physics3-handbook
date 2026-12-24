@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/01-the-problem/notes.md
-source_hash: "e834ce5f"
+source_hash: "6436c402"
 translator: agent
 reviewed_by: ""
 ---

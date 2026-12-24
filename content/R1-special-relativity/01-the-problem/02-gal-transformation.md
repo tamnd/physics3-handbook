@@ -2,14 +2,14 @@
 title: The Galilean transformation
 ---
 
-If every inertial frame is as good as every other, a physicist in the cabin and one on the ground must be able to turn each other's measurements into their own. What rule does that? M1 gave one, the Galilean transformation, and this section puts it in the form R1 will change in Chapter 3. It then checks that the laws of mechanics come out the same in both frames, as the principle of relativity demands.
+Suppose every inertial frame is as good as every other. Then a physicist in the cabin and one on the ground must be able to turn each other's measurements into their own. What rule does that? M1 gave one, the Galilean transformation, and this section puts it in the form R1 will change in Chapter 3. It then checks that the laws of mechanics come out the same in both frames, as the principle of relativity demands.
 
 ## Two frames on one line
 
 Take two frames, $S$ on the ground and $S'$ in a train. The train moves along the $x$ axis of $S$ at a constant speed $v$. The axes of the two frames are parallel, and their origins pass each other at the time zero, so both clocks start then (@fig:gal-frames). An event, a flash of a lamp or the click of a switch, has the place and time $(x, y, z, t)$ in $S$ and $(x', y', z', t')$ in $S'$.
 
 ::: figure fig:gal-frames {fig=r1-01-frames width=0.8}
-The two frames of this chapter. The frame $S'$ moves along the $x$ axis of $S$ at the speed $v$; at the time zero the two origins coincide. After a time $t$ the origin of $S'$ has moved a distance $vt$, so an event at the place $x$ in $S$ lies at $x' = x - vt$ in $S'$.
+The two frames of this chapter. The frame $S'$ moves along the $x$ axis of $S$ at the speed $v$; at the time zero the two origins coincide. After a time $t$ the origin of $S'$ has moved a distance $vt$. So an event at the place $x$ in $S$ lies at $x' = x - vt$ in $S'$.
 :::
 
 After a time $t$ the origin of $S'$ lies at $x = vt$ in $S$. An event at the place $x$ is then a distance $x - vt$ ahead of that origin. The other two coordinates do not change, since the motion is along $x$. And Newton took it for granted that the two clocks, once set together, agree for ever. So
@@ -22,7 +22,7 @@ This is M1's Galilean transformation (@eq:galilean-transformation) with the velo
 
 ## What the rule takes for granted
 
-The last equation, $t' = t$, looks too plain to write down. It says that time is the same for everyone: the time between two events, and the order of two events, do not depend on the frame. Newton put it in the *Principia* in strong words: absolute time flows uniformly "without reference to anything external" [@newton1999, Scholium to the Definitions].
+The last equation, $t' = t$, looks too plain to write down. It says that time is the same for everyone. The time between two events, and the order of two events, do not depend on the frame. Newton put it in the *Principia* in strong words: absolute time flows uniformly "without reference to anything external" [@newton1999, Scholium to the Definitions].
 
 The first equation hides a second assumption. Take a rod at rest in $S'$, with its ends at $x'_1$ and $x'_2$. To measure its length in $S$, find its two ends at one time $t$. Then $x'_2 - x'_1 = (x_2 - vt) - (x_1 - vt) = x_2 - x_1$. The length is the same in both frames. Both results follow from the rule, and the rule was built on everyday experience, where every speed is tiny next to the speed of light. Chapters 2 to 4 test the two assumptions again, and both fail.
 
@@ -41,7 +41,7 @@ This is M1's rule for adding velocities (@eq:velocity-transformation) along one 
 
 *Solution.* Let $S$ be the road and $S'$ the car, so $v = \qty{30}{m/s}$ and $u' = \qty{20}{m/s}$. The inverse of @eq:gal-velocity gives $u = u' + v = \qty{50}{m/s}$. For the cyclist, take $S'$ to move at $v = \qty{10}{m/s}$: then $u' = 50 - 10 = \qty{40}{m/s}$.
 
-*Check.* The ball gains on the cyclist by $\qty{40}{m/s}$, which is $\qty{20}{m/s}$ relative to the car plus the $\qty{20}{m/s}$ by which the car gains on the cyclist. The three frames agree.
+*Check.* The ball gains on the cyclist by $\qty{40}{m/s}$. That is $\qty{20}{m/s}$ relative to the car plus the $\qty{20}{m/s}$ by which the car gains on the cyclist. The three frames agree.
 :::
 
 This is the rule that @fig:gal-predict put to the test with a lamp in place of the ball. If light obeys it, the light of the headlamp moves at $c + \qty{30}{m/s}$ over the road.
@@ -54,14 +54,14 @@ $$
 a' = a ,
 $$ {#eq:gal-acceleration}
 
-as M1 showed in @prop:same-acceleration. The mass of a body does not depend on the frame, in Newton's mechanics. Forces depend on the distances between bodies, as gravity and the force of a spring do, or on the relative velocities of bodies, as friction and drag do. Distances and relative velocities are the same in both frames, so the forces are too. Then $F = ma$ in $S$ gives $F = ma'$ in $S'$. The second law has the same form in every inertial frame.
+as M1 showed in @prop:same-acceleration. The mass of a body does not depend on the frame, in Newton's mechanics. Some forces depend on the distances between bodies, as gravity and the force of a spring do. Others depend on the relative velocities of bodies, as friction and drag do. Distances and relative velocities are the same in both frames, so the forces are too. Then $F = ma$ in $S$ gives $F = ma'$ in $S'$. The second law has the same form in every inertial frame.
 
 ## Momentum in two frames
 
 The conservation of momentum must hold in every inertial frame, too. The values of the momenta change from frame to frame; the conservation stays. An example shows how.
 
 ::: example ex:gal-carts (A collision seen from two frames)
-*Problem.* On a level track a cart of mass \qty{1.0}{kg} at \qty{2.0}{m/s} hits a cart of \qty{2.0}{kg} at rest, and the two stick together (@fig:gal-carts). Find the velocity after the collision, and check the momentum and the kinetic energy in the frame of the track and in a frame moving at \qty{1.0}{m/s} along the track.
+*Problem.* On a level track a cart of mass \qty{1.0}{kg} at \qty{2.0}{m/s} hits a cart of \qty{2.0}{kg} at rest, and the two stick together (@fig:gal-carts). Find the velocity after the collision. Check the momentum and the kinetic energy in the frame of the track and in a frame moving at \qty{1.0}{m/s} along the track.
 
 *Solution.* In the frame of the track, the momentum before is $1.0 \times 2.0 = \qty{2.0}{kg.m/s}$. After, the \qty{3.0}{kg} pair carries the same momentum, so it moves at $2.0 / 3.0 = \qty{0.67}{m/s}$.
 
@@ -73,7 +73,7 @@ The kinetic energy in the frame of the track is \qty{2.0}{J} before and $\tfrac1
 :::
 
 ::: figure fig:gal-carts {fig=r1-01-carts width=1}
-One collision in two frames. (a) In the frame of the track: a \qty{1.0}{kg} cart at \qty{2.0}{m/s} hits a \qty{2.0}{kg} cart at rest, and the pair moves on at \qty{0.67}{m/s}. (b) In a frame moving at \qty{1.0}{m/s}: the velocities are \qty{1.0}{m/s} and \qty{-1.0}{m/s} before, \qty{-0.33}{m/s} after. The bars give the momentum before and after, \qty{2.0}{kg.m/s} in (a) and \qty{-1.0}{kg.m/s} in (b): it changes from frame to frame and is conserved in each.
+One collision in two frames. (a) In the frame of the track: a \qty{1.0}{kg} cart at \qty{2.0}{m/s} hits a \qty{2.0}{kg} cart at rest, and the pair moves on at \qty{0.67}{m/s}. (b) In a frame moving at \qty{1.0}{m/s}: the velocities are \qty{1.0}{m/s} and \qty{-1.0}{m/s} before, \qty{-0.33}{m/s} after. The bars give the momentum before and after, \qty{2.0}{kg.m/s} in (a) and \qty{-1.0}{kg.m/s} in (b). It changes from frame to frame and is conserved in each.
 :::
 
 The example is not special. The derivation below shows that it holds for every collision.

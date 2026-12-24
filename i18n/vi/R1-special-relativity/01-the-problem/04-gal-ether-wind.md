@@ -1,7 +1,7 @@
 ---
 title: Ête lẽ ra phải làm gì
 source: content/R1-special-relativity/01-the-problem/04-gal-ether-wind.md
-source_hash: "73f9c50f"
+source_hash: "96317733"
 translator: agent
 reviewed_by: ""
 ---

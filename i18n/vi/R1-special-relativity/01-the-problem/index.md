@@ -1,7 +1,7 @@
 ---
 title: Vấn đề
 source: content/R1-special-relativity/01-the-problem/index.md
-source_hash: "09f45b3c"
+source_hash: "18f2370f"
 translator: agent
 reviewed_by: ""
 ---
