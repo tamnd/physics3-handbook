@@ -35,6 +35,24 @@ title: Solutions
 3. The ratios are $0.0800/0.0201 = 3.98$ and $0.0201/0.0050 = 4.02$, close to $2^2$, so the order is 2.
 :::
 
+::: answer chk:gop-debugging
+1. The size is right and the sign is wrong, which points at the order of the two updates, as in version C. A wrong constant or a lost factor would change the size.
+2. A small case fails for one reason, runs in a moment, and its few steps can be checked by hand. When it fails, the reader sees at once which fault came back.
+3. 395 ns, the fastest, because other work on the machine can only slow a run down. Report it with the machine, the version of Go and the spread from 395 to 520 ns.
+:::
+
+::: answer chk:gop-history
+1. 9 runs, since $2^8 = 256$ and $2^9 = 512$.
+2. A run that fails by chance marks a good commit as bad. The search then goes into the wrong half and names the wrong commit.
+3. The hash of the commit, the version of Go, the inputs with the checksums of their files, and the seed of any random numbers.
+:::
+
+::: answer chk:gop-lab
+1. Each end of the run is late by up to one period, 10 ms. So the interval can be off by up to 10 ms either way.
+2. A knock at rest can bring a reading or two below the threshold before the drop. A bounce on the cushion can do the same after it. The fall is the longest run.
+3. $u(T) = T\,u(h)/(2h) = 0.403924 \times 0.001/1.6 = \qty{0.25}{ms}$.
+:::
+
 ## Programs, functions and types
 
 ::: answer exr:gop-predict-check
@@ -143,4 +161,34 @@ Write out $x(\Delta t)$, $x(\Delta t/2)$ and $x(\Delta t/4)$ with the leading te
 
 ::: hint exr:gop-chord
 The difference $P - \ell$ is a quadratic in $t$ that is zero at both ends of the step. Write it as a product of two factors.
+:::
+
+## Faults, history and the lab
+
+::: answer exr:gop-bisect-count
+(a) 5, 10 and 20 runs. (b) 30 minutes against up to 2997 minutes, about 50 hours.
+:::
+
+::: solution exr:gop-bisect-count
+(a) The number of runs is the least $k$ with $2^k \ge N$. For $N = 20$, $2^5 = 32$ and $2^4 = 16$, so 5 runs. For $N = 1000$, $2^{10} = 1024$, so 10 runs. For $N = 10^6$, $2^{20} = 1\,048\,576$, so 20 runs. (b) Bisection takes $10 \times 3 = 30$ minutes. One commit at a time takes up to 999 runs, since the last commit is known to fail, and $999 \times 3 = 2997$ minutes, about 50 hours.
+:::
+
+::: answer exr:gop-version-a
+(a) It returns 0.6 s against $T = \qty{0.403924}{s}$. (b) Its error of 0.196076 s passes the tolerance of 0.2 s and fails the window from 0.1 to 0.112379 s. (c) Test the window for this case; the ratios of `TestOrder` jump about and fail by chance, not by design.
+:::
+
+::: solution exr:gop-version-a
+(a) The states are $(0, 0.8, 0)$, then $(0.2, 0.8, -1.96133)$, then $(0.4, 0.407734, -3.92266)$, then $(0.6, -0.376798, -5.88399)$, in s, m and m/s. The first state at or below the ground is at 0.6 s. (b) $T = \sqrt{1.6/9.80665} = \qty{0.403924}{s}$, so $e = \qty{0.196076}{s}$. That is less than $\Delta t = \qty{0.2}{s}$, so the tolerance passes. The window of @eq:gop-bound runs from 0.1 s to $0.1 + 0.04/(8 \times 0.403924) = \qty{0.112379}{s}$, so the window fails. (c) Copy `TestLateLanding` and give it both ends of the window: with `T := FallTime(h, gn)`, fail when `e < dt/2 || e > dt/2+dt*dt/(8*T)`, for $h = 0.8$ m and $\Delta t = 0.2$ s. Name the fault in its comment. The error of version A depends on where the ground falls inside the last step, so the ratios of `TestOrder` jump between 1.000 and 3.323. It fails `TestOrder` only because some ratio happens to leave the band around 2. A regression test should fail for the reason it names.
+:::
+
+::: answer exr:gop-drop-air
+(a) The drag adds the acceleration $k g^2 t^2$, so the velocity gains $k g^2 t^3/3$ and the height $k g^2 t^4/12$. (b) Divide that height at $T$ by the speed $gT$. (c) $v_\mathrm{t} = \qty{16.1}{m/s}$ and the delay is 2.04 ms; the speed at the cushion, 3.96 m/s, is small against $v_\mathrm{t}$.
+:::
+
+::: solution exr:gop-drop-air
+(a) With $\dot{y} = -gt$ the drag term is $k g^2 t^2$, upward. Integrating twice from rest, the change of velocity is $k g^2 t^3/3$ and the change of height is $k g^2 t^4/12$. (b) At the time $T$ of free fall the phone is still $k g^2 T^4/12$ above the cushion. It moves at the speed $gT$, so it needs $\delta T = k g T^3/12 = g^2 T^3/(12 v_\mathrm{t}^2)$ more. (c) At the terminal speed the drag $\tfrac12 \rho C_\mathrm{d} A v_\mathrm{t}^2$ equals $mg$, so $v_\mathrm{t} = \sqrt{2mg/(\rho C_\mathrm{d} A)} = \sqrt{2 \times 0.2 \times 9.80665/(1.2 \times 1.2 \times 0.0105)} = \qty{16.107}{m/s}$. With $T = \qty{0.403924}{s}$, $\delta T = 9.80665^2 \times 0.403924^3/(12 \times 16.107^2) = \qty{2.04}{ms}$. The step (a) needs the drag to be small against the weight, that is $\lvert \dot{y} \rvert \ll v_\mathrm{t}$. The phone reaches $\sqrt{2gh} = \qty{3.96}{m/s}$, where the drag is $(3.96/16.107)^2 = 0.06$ of the weight, so the estimate holds to a few percent.
+:::
+
+::: hint exr:gop-drop-air
+The drag term is small, so in it you may use the velocity of free fall. Integrate the extra acceleration twice, then ask how long the phone needs to cover the extra height.
 :::
