@@ -9,7 +9,7 @@ The rule holds when the output is close to normal and $u_\mathrm{c}$ is well kno
 :::
 
 ::: misconception mis:rpt-digits (Printing more digits makes a result more precise)
-The digits of an uncertainty mean something only as far as the uncertainty is itself known. This answers the second question of the Predict. An uncertainty from $\nu$ degrees of freedom is uncertain by about $1/\sqrt{2\nu}$: 24 percent for ten readings and 4.3 percent for the milestone (@sec:rpt-rounding). So 0.014312944 m/s² carries two digits of information, and the other seven are noise that looks like precision. Print $u_\mathrm{c}$ and $U$ with at most two significant digits, and round the value to the same place.
+The digits of an uncertainty mean something only as far as the uncertainty is itself known. This answers the second question of the Predict. An uncertainty from $\nu$ degrees of freedom is uncertain by about $1/\sqrt{2\nu}$: 24 percent for ten readings and 4.3 percent for the milestone (@sec:rpt-rounding). So 0.014312944 m/s² carries two digits of information, and the other six are noise that looks like precision. Print $u_\mathrm{c}$ and $U$ with at most two significant digits, and round the value to the same place.
 :::
 
 ::: misconception mis:rpt-round-early (Rounding the intermediate steps to three digits does no harm)

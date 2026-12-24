@@ -24,8 +24,8 @@ inputs:
     label:
       en: "Measured value, <var>g</var>, in m/s²"
       vi: "Giá trị đo được, <var>g</var>, tính bằng m/s²"
-    min: 9.7
-    max: 9.9
+    min: 9.76
+    max: 9.86
     step: 0.00001
     start: 9.82215
   - key: u

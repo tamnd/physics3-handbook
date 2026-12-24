@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="233.99pt" viewBox="0 0 376.97 233.99">
 <!-- figure a1-12-opening from figs/A1/a1-12-opening.py, function opening; fig:bbg-opening -->
-<metadata id="m3-figure">{"name": "a1-12-opening", "source": "figs/A1/a1-12-opening.py", "function": "opening", "labels": ["fig:bbg-opening"], "sha256": "d61c61d15887359b0784d9515b3b70e1cbf8e08ffca9838f66d61d48ea74092d", "alt": "An oval map of the whole sky, mottled all over with small blue, cream, orange and red blotches: the cosmic microwave background as the Planck satellite saw it, its cold spots blue and its warm spots red. A key below runs from about minus 150 to plus 150 microkelvin around the mean of 2.7 K. A note credits the map to ESA and the Planck Collaboration."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-opening", "source": "figs/A1/a1-12-opening.py", "function": "opening", "labels": ["fig:bbg-opening"], "sha256": "f6527fb8b3af07bd32cbc2389d0ddafa82a2a03add307bdeb4e32a48f431370f", "alt": "An oval map of the whole sky, mottled all over with small blue, cream, orange and red blotches: the cosmic microwave background as the Planck satellite saw it, its cold spots blue and its warm spots red. A key below runs from about minus 150 to plus 150 microkelvin around the mean of 2.7 K. A note credits the map to ESA and the Planck Collaboration."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

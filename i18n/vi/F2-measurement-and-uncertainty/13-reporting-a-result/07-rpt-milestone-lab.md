@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: báo cáo cột mốc"
 source: content/F2-measurement-and-uncertainty/13-reporting-a-result/07-rpt-milestone-lab.md
-source_hash: "d1a923a1"
+source_hash: "42dc84cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Theo cách viết gọn, nó là $g = 9{,}822(14)\ \mathrm{m/s^2}$. Độ bất 
 
 ## Phép so sánh
 
-Mô phỏng dùng $g = \qty{9.8100}{m/s^2}$, trọng lực chuẩn ở 49,21° trên elipxoit. Vậy người đọc mô phỏng đứng ở 49,21° Bắc và ở độ cao 0. Ở đó $\gamma = \qty{9.810000}{m/s^2}$, và khoảng cách là $g - \gamma = \qty{0.012150}{m/s^2}$. Với $u_\mathrm{d} = \qty{0.00048}{m/s^2}$, mẫu số của @eq:rpt-zeta-model là $\sqrt{0{,}014313^2 + 0{,}00048^2} = \qty{0.014321}{m/s^2}$, chỉ cao hơn $u_\mathrm{c}$ 0,06 phần trăm. Vậy $\zeta = 0{,}85$, và kết quả tương thích với mô hình.
+Mô phỏng dùng $g = \qty{9.8100}{m/s^2}$, trọng lực chuẩn ở 49,2146° trên elipxoit. Vậy người đọc mô phỏng đứng ở 49,21° Bắc và ở độ cao 0. Ở đó $\gamma = \qty{9.810000}{m/s^2}$, và khoảng cách là $g - \gamma = \qty{0.012150}{m/s^2}$. Với $u_\mathrm{d} = \qty{0.00048}{m/s^2}$, mẫu số của @eq:rpt-zeta-model là $\sqrt{0{,}014313^2 + 0{,}00048^2} = \qty{0.014321}{m/s^2}$, chỉ cao hơn $u_\mathrm{c}$ 0,06 phần trăm. Vậy $\zeta = 0{,}85$, và kết quả tương thích với mô hình.
 
 Một người đọc ở Hà Nội, tại 21,03° và 10 m, có $\gamma = \qty{9.786947}{m/s^2}$. Cùng giá trị $g$ đó sẽ nằm trên nó 0,035203 m/s², với $\zeta = 2{,}46$. Phép kiểm tra không qua, và nó sẽ đưa cô ấy trở lại sổ ghi chép để tìm một lỗi. Mô hình không giúp tìm ra lỗi đó. Nó chỉ nói rằng có một lỗi, hoặc rằng bảng ngân sách quá nhỏ.
 

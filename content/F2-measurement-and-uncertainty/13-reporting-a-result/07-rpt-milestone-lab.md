@@ -78,7 +78,7 @@ In the concise form it is $g = 9.822(14)\ \mathrm{m/s^2}$. The relative standard
 
 ## The comparison
 
-The simulation used $g = \qty{9.8100}{m/s^2}$, the normal gravity at 49.21° on the ellipsoid. So the simulated reader stands at 49.21° N and at the height 0. There $\gamma = \qty{9.810000}{m/s^2}$, and the gap is $g - \gamma = \qty{0.012150}{m/s^2}$. With $u_\mathrm{d} = \qty{0.00048}{m/s^2}$, the denominator of @eq:rpt-zeta-model is $\sqrt{0.014313^2 + 0.00048^2} = \qty{0.014321}{m/s^2}$, only 0.06 percent above $u_\mathrm{c}$. So $\zeta = 0.85$, and the result is compatible with the model.
+The simulation used $g = \qty{9.8100}{m/s^2}$, the normal gravity at 49.2146° on the ellipsoid. So the simulated reader stands at 49.21° N and at the height 0. There $\gamma = \qty{9.810000}{m/s^2}$, and the gap is $g - \gamma = \qty{0.012150}{m/s^2}$. With $u_\mathrm{d} = \qty{0.00048}{m/s^2}$, the denominator of @eq:rpt-zeta-model is $\sqrt{0.014313^2 + 0.00048^2} = \qty{0.014321}{m/s^2}$, only 0.06 percent above $u_\mathrm{c}$. So $\zeta = 0.85$, and the result is compatible with the model.
 
 A reader in Hanoi, at 21.03° and 10 m, has $\gamma = \qty{9.786947}{m/s^2}$. The same value of $g$ would lie 0.035203 m/s² above it, with $\zeta = 2.46$. That fails, and it would send her back to the notebook to look for an error. The model is no help in finding it. It only says that one is there, or that the budget is too small.
 

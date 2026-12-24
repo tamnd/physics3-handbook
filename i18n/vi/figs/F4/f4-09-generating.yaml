@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-09-generating.py in Vietnamese.
+'The exact function, highlighted, and three dashed partial sums, against x = cos theta from -1 to 1. (a) For t = 0.5 the exact curve rises from 0.67 at x = -1 to 2 at x = 1; the sums up to l = 1, 2 and 4 come closer and closer, and the last one is within about 3 percent everywhere. (b) For t = 0.8 the exact curve rises from 0.56 to 5, steeply near x = 1; the sums end at 1.8, 2.44 and 3.36 at x = 1, all well below it.': 'Hàm chính xác, tô màu, và ba tổng riêng nét đứt, theo x = cos theta từ -1 tới 1. (a) Với t = 0,5, đường chính xác tăng từ 0,67 tại x = -1 tới 2 tại x = 1; các tổng tới l = 1, 2 và 4 tiến lại gần dần, và tổng cuối lệch không quá khoảng 3 phần trăm ở mọi nơi. (b) Với t = 0,8, đường chính xác tăng từ 0,56 tới 5, dốc đứng gần x = 1; các tổng kết thúc ở 1,8, 2,44 và 3,36 tại x = 1, đều thấp hơn hẳn.'
+'(a)~$t = 0.5$': '(a)~$t = 0{,}5$'
+'(b)~$t = 0.8$': '(b)~$t = 0{,}8$'

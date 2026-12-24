@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-12-lab-chi2.py in Vietnamese.
+'$T - 2.725\,\mathrm{K}\;(\mu\mathrm{K})$': '$T - 2{,}725\,\mathrm{K}\;(\mu\mathrm{K})$'
+'$\chi^2_{\min} = 45.1$': '$\chi^2_{\min} = 45{,}1$'
+'2.725023 K': '2,725023 K'
+'2.725008 K': '2,725008 K'
+'best fit 2.725015 K': 'khớp tốt nhất 2,725015 K'
+'42 degrees of freedom': '42 bậc tự do'
+'A graph of chi squared against the temperature, given as microkelvins above 2.725 K, from minus 10 to 40. The curve is a parabola with its lowest point, 45.1, at 15 microkelvins, that is 2.725015 K. A level line 1 higher, at 46.1, cuts the parabola at 2.725008 K and 2.725023 K, 8 microkelvins either side, which is the 1-sigma uncertainty of the temperature. At 2.725 K chi squared is 49.2.': 'Đồ thị khi bình phương theo nhiệt độ, tính bằng micrôkelvin trên 2,725 K, từ âm 10 đến 40. Đường cong là một parabol có điểm thấp nhất 45,1 ở 15 micrôkelvin, tức 2,725015 K. Một đường ngang cao hơn 1, ở 46,1, cắt parabol tại 2,725008 K và 2,725023 K, cách 8 micrôkelvin về mỗi bên, đó là độ bất định 1 sigma của nhiệt độ. Ở 2,725 K, khi bình phương bằng 49,2.'

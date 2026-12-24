@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/13-reporting-a-result/08-rpt-misconceptions.md
-source_hash: "40efb43e"
+source_hash: "b1ef7964"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Quy tắc này đúng khi đầu ra gần với phân bố chuẩn và $u_\mathr
 :::
 
 ::: misconception mis:rpt-digits (In nhiều chữ số hơn làm một kết quả chính xác hơn)
-Các chữ số của một độ bất định chỉ có nghĩa vào mức độ mà chính độ bất định đó được biết rõ. Điều này trả lời câu hỏi thứ hai của phần Dự đoán. Một độ bất định từ $\nu$ bậc tự do có độ bất định khoảng $1/\sqrt{2\nu}$: 24 phần trăm cho mười số đọc và 4,3 phần trăm cho cột mốc (@sec:rpt-rounding). Vậy 0,014312944 m/s² mang hai chữ số thông tin, và bảy chữ số còn lại là nhiễu trông giống độ chính xác. Hãy in $u_\mathrm{c}$ và $U$ với nhiều nhất hai chữ số có nghĩa, và làm tròn giá trị tới cùng vị trí đó.
+Các chữ số của một độ bất định chỉ có nghĩa vào mức độ mà chính độ bất định đó được biết rõ. Điều này trả lời câu hỏi thứ hai của phần Dự đoán. Một độ bất định từ $\nu$ bậc tự do có độ bất định khoảng $1/\sqrt{2\nu}$: 24 phần trăm cho mười số đọc và 4,3 phần trăm cho cột mốc (@sec:rpt-rounding). Vậy 0,014312944 m/s² mang hai chữ số thông tin, và sáu chữ số còn lại là nhiễu trông giống độ chính xác. Hãy in $u_\mathrm{c}$ và $U$ với nhiều nhất hai chữ số có nghĩa, và làm tròn giá trị tới cùng vị trí đó.
 :::
 
 ::: misconception mis:rpt-round-early (Làm tròn các bước trung gian tới ba chữ số không gây hại gì)

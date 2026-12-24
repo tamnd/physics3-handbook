@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.57pt" height="205.59pt" viewBox="0 0 301.57 205.59">
 <!-- figure a1-12-balloon from figs/A1/a1-12-balloon.py, function balloon_fig; fig:bbg-balloon -->
-<metadata id="m3-figure">{"name": "a1-12-balloon", "source": "figs/A1/a1-12-balloon.py", "function": "balloon_fig", "labels": ["fig:bbg-balloon"], "sha256": "410543deb9f22be004b58bbdf4fa0cafc0ce35a08d4a2b2c52939d117be8cec4", "alt": "Two balloons with dots on them. Left, before: a small balloon with 14 dots, two of them joined by a short line marked d. Right, after: the balloon blown up to twice the size, with the same 14 dots in the same pattern, each dot as small as before, and the same two dots now 2d apart. Notes under the small balloon: what the picture gets wrong: the surface is the whole of space; there is no inside or outside."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-balloon", "source": "figs/A1/a1-12-balloon.py", "function": "balloon_fig", "labels": ["fig:bbg-balloon"], "sha256": "08f0c55e9b72f9b1a8259be1e2638e430180ad9a66f92173fad9ab7fd5e061af", "alt": "Two balloons with dots on them. Left, before: a small balloon with 14 dots, two of them joined by a short line marked d. Right, after: the balloon blown up to twice the size, with the same 14 dots in the same pattern, each dot as small as before, and the same two dots now 2d apart. Notes under the small balloon: what the picture gets wrong: the surface is the whole of space; there is no inside or outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,11 +126,11 @@
 <path fill="#1f2328" d="M 159.43 57.45 C 159.43 56.57 158.72 55.86 157.84 55.86 C 156.96 55.86 156.25 56.57 156.25 57.45 C 156.25 58.33 156.96 59.04 157.84 59.04 C 158.72 59.04 159.43 58.33 159.43 57.45 Z M 159.43 57.45 "/>
 <path fill="#1f2328" d="M 269.79 142.71 C 269.79 141.84 269.08 141.12 268.2 141.12 C 267.32 141.12 266.61 141.84 266.61 142.71 C 266.61 143.59 267.32 144.31 268.2 144.31 C 269.08 144.31 269.79 143.59 269.79 142.71 Z M 269.79 142.71 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="59.157" y="51.482"/>
+<use xlink:href="#glyph-0-0" x="60.712" y="57.726"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="233.199" y="54.113"/>
-<use xlink:href="#glyph-0-0" x="237.36" y="54.113"/>
+<use xlink:href="#glyph-0-1" x="233.906" y="53.406"/>
+<use xlink:href="#glyph-0-0" x="238.067" y="53.406"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="39.495" y="27.389"/>

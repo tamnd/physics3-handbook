@@ -49,7 +49,7 @@ ALT = ("Two balloons with dots on them. Left, before: a small balloon with 14 do
        "what the picture gets wrong: the surface is the whole of space; there is no inside or outside.")
 
 
-def balloon(c, ctr, r, dots, label: str):
+def balloon(c, ctr, r, dots, label: str, pos: str):
     t = np.linspace(0, 2 * math.pi, 181)
     c.path(np.stack([ctr[0] + r * np.cos(t), ctr[1] + r * np.sin(t)], axis=1), color="ink", width=style.VECTOR,
            closed=True, fill=tint("accent", 0.9))
@@ -62,13 +62,13 @@ def balloon(c, ctr, r, dots, label: str):
         c.point(p, color="ink", r=DOT)
     p, q = dots[PAIR[0]], dots[PAIR[1]]
     c.path([p, q], color="accent", width=style.VECTOR)
-    c.label((p + q) / 2, label, pos="above right", gap=2, color="accent")
+    c.label((p + q) / 2, label, pos=pos, gap=3, color="accent")
 
 
 @figure("a1-12-balloon", size=(WIDE, 3.0), alt=ALT)
 def balloon_fig(c):
-    balloon(c, C1, R1, BEFORE, "d")
-    balloon(c, C2, R2, AFTER, "2d")
+    balloon(c, C1, R1, BEFORE, "d", "right")
+    balloon(c, C2, R2, AFTER, "2d", "above right")
     c.text(C1 + (0, R1 + 0.08), "before", pos="above", gap=2)
     c.text(C2 + (0, R2 + 0.08), "after", pos="above", gap=2)
     x, y = C1[0] - 1.25, -1.45

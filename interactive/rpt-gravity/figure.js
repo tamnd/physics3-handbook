@@ -33,7 +33,7 @@ phbFigure("rpt-gravity", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var phi = clamp(v.phi, 0, 90), h = clamp(v.h, 0, 3000), g = clamp(v.g, 9.7, 9.9), u = clamp(v.u, 0.0005, 0.05);
+      var phi = clamp(v.phi, 0, 90), h = clamp(v.h, 0, 3000), g = clamp(v.g, 9.76, 9.86), u = clamp(v.u, 0.0005, 0.05);
       var g0 = gamma0(phi), gam = gammaH(phi, h), zeta = (g - gam) / Math.sqrt(u * u + UD * UD);
       return { phi: phi, h: h, g: g, u: u, g0: g0, gam: gam, gap: g - gam, zeta: zeta,
         say: Math.abs(zeta) <= 2 ? "agree" : "differ" };
@@ -62,7 +62,7 @@ phbFigure("rpt-gravity", (function () {
         out.push(ln("tick", XL - 4, Y(p), XL, Y(p)), tx("num", XL - 6, Y(p) + 4, t.num(p, 2), "end"));
       }
       out.push(tx("lab", XR + 6, YB + 4, it("φ") + " (°)", "start"));
-      out.push(tx("lab", XL, YT - 6, it("γ") + " (m/s²)", "middle"));
+      out.push(tx("lab", XL, YT - 11, it("γ") + " (m/s²)", "middle"));
       out.push(ln("line", X(m.phi), YB, X(m.phi), Y(m.gam)));
       out.push('<circle class="dot" cx="' + f(X(m.phi)) + '" cy="' + f(Y(m.gam)) + '" r="3"/>');
       out.push(tx("num", 8, 236, it("φ") + " = " + t.num(m.phi, 2) + "°,  " + it("h") + " = " + t.num(m.h, 0) +

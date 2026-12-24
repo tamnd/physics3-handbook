@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-02-lab-plot.py in Vietnamese.
+'$W_\text{lift}\;(\mathrm{J})$': '$W_\text{lift}\;(\mathrm{J})$'
+'$W_\text{board}\;(\mathrm{J})$': '$W_\text{board}\;(\mathrm{J})$'
+'equal works': 'công bằng nhau'
+'bare board': 'tấm ván trần'
+'plastic sheet': 'tấm nhựa'
+'A graph of simulated readings. The work up the board in joules, from 0 to 16, against the work to lift in joules, from 0 to 10. A dashed line through the origin marks equal works. Four dots for the bare board rise from about 10 to 14.5 joules, about 6 joules above the dashed line. Four squares for the plastic sheet rise from about 6 to 11 joules, about 2.4 joules above the dashed line.': 'Đồ thị của các số đọc mô phỏng. Công kéo lên tấm ván tính bằng jun, từ 0 đến 16, theo công nâng tính bằng jun, từ 0 đến 10. Một đường nét đứt qua gốc tọa độ ứng với hai công bằng nhau. Bốn chấm tròn của tấm ván trần đi lên từ khoảng 10 đến 14,5 jun, cao hơn đường nét đứt khoảng 6 jun. Bốn hình vuông của tấm nhựa đi lên từ khoảng 6 đến 11 jun, cao hơn đường nét đứt khoảng 2,4 jun.'

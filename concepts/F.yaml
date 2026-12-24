@@ -1180,19 +1180,22 @@
 - id: multipole-expansion-method
   term:
     en: multipole expansion
+    vi: khai triển đa cực
   forms:
     en: [multipole expansions]
-  home: F4/09-legendre
+  home: F4/09-legendre/03-lgd-multipoles
   prerequisites: []
 - id: geomagnetic-gauss-coefficients
   term:
     en: geomagnetic Gauss coefficients
-  home: F4/09-legendre
+    vi: hệ số Gauss địa từ
+  home: F4/09-legendre/06-lgd-earth
   prerequisites: [multipole-expansion-method]
 - id: zonal-coefficient-j2
   term:
     en: zonal coefficient J2
-  home: F4/09-legendre
+    vi: hệ số đới J2
+  home: F4/09-legendre/06-lgd-earth
   prerequisites: [multipole-expansion-method]
 - id: membrane-mode
   term:

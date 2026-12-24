@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-12-tension.py in Vietnamese.
+'Planck 2018, CMB': 'Planck 2018, phông vi sóng'
+'DESI 2025, BAO + BBN': 'DESI 2025, BAO + BBN'
+'CCHP 2025, red giants': 'CCHP 2025, sao khổng lồ đỏ'
+'SH0ES 2022, Cepheids': 'SH0ES 2022, sao Cepheid'
+'$67.4 \pm 0.5$': '$67{,}4 \pm 0{,}5$'
+'$68.51 \pm 0.58$': '$68{,}51 \pm 0{,}58$'
+'$70.39 \pm 1.94$': '$70{,}39 \pm 1{,}94$'
+'$73.04 \pm 1.04$': '$73{,}04 \pm 1{,}04$'
+'$\text{gap}\ 5.64 = 4.9\,\sigma$': '$\text{chênh lệch}\ 5{,}64 = 4{,}9\,\sigma$'
+'A chart of four measurements of the Hubble constant in kilometres per second per megaparsec, on a scale from 64 to 77. From the early universe: Planck 2018, from the cosmic microwave background, 67.4 plus or minus 0.5, and DESI 2025, from baryon acoustic oscillations, 68.5 plus or minus 0.6. From the nearby universe: CCHP 2025, with red giants, 70.4 plus or minus 1.9, and SH0ES 2022, with Cepheids, 73.0 plus or minus 1.0. Two bands mark the Planck and SH0ES values; the gap between them is 4.9 standard deviations.': 'Biểu đồ bốn phép đo hằng số Hubble, tính bằng kilômét trên giây trên mêgaparsec, trên thang từ 64 đến 77. Từ vũ trụ sơ khai: Planck 2018, từ bức xạ phông vi sóng vũ trụ, 67,4 cộng trừ 0,5, và DESI 2025, từ dao động âm baryon, 68,5 cộng trừ 0,6. Từ vũ trụ gần: CCHP 2025, dùng sao khổng lồ đỏ, 70,4 cộng trừ 1,9, và SH0ES 2022, dùng sao Cepheid, 73,0 cộng trừ 1,0. Hai dải đánh dấu giá trị của Planck và SH0ES; khoảng chênh giữa chúng là 4,9 độ lệch chuẩn.'

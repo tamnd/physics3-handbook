@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-12-hubble-time.py in Vietnamese.
+'$t - t_0\;(\mathrm{Gyr})$': '$t - t_0\;(\text{tỉ năm})$'
+'today': 'ngày nay'
+"today's rate": 'tốc độ ngày nay'
+'Planck model': 'mô hình Planck'
+'Hubble time, $1/H_0$ = 14.5 Gyr': 'thời gian Hubble, $1/H_0$ = 14,5 tỉ năm'
+'age, 13.8 Gyr': 'tuổi, 13,8 tỉ năm'
+"A graph of the scale factor a, from 0 to 1.3, against the time from today, from 16 billion years ago to 4 billion years ahead. The curve of the Planck model passes through a = 1 today, marked with a dot. A straight dashed line touches the curve there: the growth at today's rate. Going back in time, the line reaches a = 0 14.5 billion years ago, the Hubble time 1/H0. The curve stays above the line for most of the way back, then drops steeply and reaches a = 0 later, 13.8 billion years ago, the age of the universe.": 'Đồ thị hệ số tỉ lệ a, từ 0 đến 1,3, theo thời gian tính từ ngày nay, từ 16 tỉ năm trước đến 4 tỉ năm sau. Đường của mô hình Planck đi qua a = 1 ngày nay, đánh dấu bằng một chấm. Một đường thẳng nét đứt tiếp xúc với đường cong tại đó: sự lớn lên với tốc độ ngày nay. Lùi về quá khứ, đường thẳng chạm a = 0 cách đây 14,5 tỉ năm, thời gian Hubble 1/H0. Đường cong nằm trên đường thẳng gần suốt quãng lùi về, rồi đổ dốc xuống và chạm a = 0 muộn hơn, cách đây 13,8 tỉ năm, tuổi của vũ trụ.'
