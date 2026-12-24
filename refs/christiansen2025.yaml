@@ -1,0 +1,13 @@
+key: christiansen2025
+type: article
+authors: [Jessie L. Christiansen, Douglas L. McElroy, Marcy Harbut, others]
+title: "The NASA Exoplanet Archive and Exoplanet Follow-up Observing Program: Data, Tools, and Usage"
+journal: The Planetary Science Journal
+volume: 6
+number: 8
+year: 2025
+pages: "186"
+doi: 10.3847/PSJ/ade3c2
+url: "https://iopscience.iop.org/article/10.3847/PSJ/ade3c2"
+open: true
+note: "The paper that the NASA Exoplanet Archive asks its users to cite, in place of Akeson et al. (2013). It describes the tables of the archive, among them pscomppars, the composite parameters of the confirmed planets. A1 Chapter 13 uses that table (data/A1/exoplanet-archive) for the census of sec:exo-census."

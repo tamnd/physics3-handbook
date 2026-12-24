@@ -17,4 +17,4 @@ The acknowledgement that MAST asks for (<https://archive.stsci.edu/publishing/mi
 
 The median flux of the good rows is 225 077 e/s, and the median error is 52.5 e/s, 2.3 parts in 10 000. The light curve holds eight transits of HD 209458 b.
 
-In the book: `refs/ricker2015.yaml`. Used in A1, Chapter 13 (`figs/A1/a1-13-opening.py`).
+In the book: `refs/ricker2015.yaml`. Used in A1, Chapter 13 (lab:exo-tess-transit, `figs/A1/a1-13-opening.py`, `figs/A1/a1-13-lab-fold.py`) and by `sims/A1/transit`.

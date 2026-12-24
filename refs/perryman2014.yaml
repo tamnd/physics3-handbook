@@ -1,0 +1,13 @@
+key: perryman2014
+type: article
+authors: [Michael Perryman, Joel Hartman, Gáspár Á. Bakos, Lennart Lindegren]
+title: Astrometric Exoplanet Detection with Gaia
+journal: The Astrophysical Journal
+volume: 797
+number: 1
+year: 2014
+pages: "14"
+doi: 10.1088/0004-637X/797/1/14
+url: "https://arxiv.org/abs/1411.1173"
+open: true
+note: "How many giant planets Gaia should find from the circles of their stars on the sky. A1 Chapter 13 cites it in sec:exo-other-methods."
