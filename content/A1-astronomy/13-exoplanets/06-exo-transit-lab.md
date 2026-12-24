@@ -81,16 +81,18 @@ A light curve is noisy, and one dip is never perfect. Two steps make the most of
 5. Fit the model of `transit` to the folded curve, and compare its $k$ with that of step 4. Look at the residuals, the data less the model.
 6. Find $R_\mathrm{p}$ from $k$ and $R_\star = 1.155\,R_\odot$, which has an uncertainty of 1.3 percent [@torres2008]. Find $\rho_\star$ from $a/R_\star$ by @eq:exo-star-density.
 
-*A sample analysis.* The record holds 18 791 good points and eight dips. The times of the eight middles fit a line with $P = \qty{3.52472}{d}$, with an uncertainty of $\qty{0.00001}{d}$, or about 1 second. Each middle lies within 0.2 minutes of the line. The folded curve has a rounded floor. At the middle the light is down by 1.61 percent, and the dip lasts about 3.0 hours. Step 4 then gives $k = \sqrt{0.0161} = 0.127$.
+*A sample analysis.* The record holds 18 791 good points and eight dips. The times of the eight middles fit a line with $P = \qty{3.52473}{d}$, with an uncertainty of $\qty{0.00001}{d}$, or about 1 second. Each middle lies within 0.14 minutes of the line. The folded curve has a rounded floor. At the middle the light is down by 1.61 percent, and the dip lasts about 3.1 hours. Step 4 then gives $k = \sqrt{0.0161} = 0.127$.
 
-The fit of `transit` gives $k = 0.1220$, $b = 0.54$, $a/R_\star = 8.69$ and $u = 0.41$. Its $\chi^2$ is 208 for 199 degrees of freedom, so the model leaves only noise. A uniform disk, with $u = 0$, fits far worse: its $\chi^2$ is 1588. The darkened disk makes the middle of the dip deeper than $k^2$, so step 4 put $k$ 4 percent too high. @fig:exo-lab-fold shows the folded curve, the fit and the residuals.
+The fit of `transit` gives $k = 0.1219$, $b = 0.53$, $a/R_\star = 8.70$ and $u = 0.42$. Its $\chi^2$ is 200 for 199 degrees of freedom, so the model leaves only noise. A uniform disk, with $u = 0$, fits far worse: its $\chi^2$ is 1606. The darkened disk makes the middle of the dip deeper than $k^2$, so step 4 put $k$ 4 percent too high. @fig:exo-lab-fold shows the folded curve, the fit and the residuals.
+
+A careful fit of many light curves by @torres2008 found $k = 0.12086$, $b = 0.507$ and $a/R_\star = 8.76$. The $k$ found here is larger by 0.9 percent, $b$ by 0.03, and $a/R_\star$ is smaller by 0.6 percent. The gap in $k$ is six times the error of the fit, so noise does not explain it. It probably comes from the linear law of darkening, which is too simple for a real star. In the fit, $k$, $b$ and $u$ trade against one another, so an error in the law moves all three.
 
 The radius of the planet is
-$$ R_\mathrm{p} = k R_\star = 0.1220 \times 1.155 \times \qty{6.957e8}{m} = \qty{9.80e7}{m} , $$
-or 1.37 times the radius of Jupiter. The uncertainty of $k$ from the fit is about 0.2 percent, far smaller than the 1.3 percent of $R_\star$. Together they give $R_\mathrm{p} = (1.37 \pm 0.02)\,R_\mathrm{J}$. By @eq:exo-star-density the star has $\rho_\star = \qty{1000}{kg/m^3}$.
+$$ R_\mathrm{p} = k R_\star = 0.1219 \times 1.155 \times \qty{6.957e8}{m} = \qty{9.80e7}{m} , $$
+or 1.37 times the radius of Jupiter. The uncertainty of $k$ from the fit is about 0.15 percent, far smaller than the 1.3 percent of $R_\star$. Together they give $R_\mathrm{p} = (1.37 \pm 0.02)\,R_\mathrm{J}$. By @eq:exo-star-density the star has $\rho_\star = \qty{1000}{kg/m^3}$.
 
 ::: figure fig:exo-lab-fold {fig=a1-13-lab-fold width=1 interactive=exo-transit}
-Top: the TESS light curve of HD 209458 folded on the period of 3.52472 days, in bins of 5 minutes, with the fit of a limb-darkened disk (solid) and the best uniform disk (dashed). Bottom: the residuals of the limb-darkened fit, in parts in a million. Data: TESS, sector 56, from MAST [@ricker2015].
+Top: the TESS light curve of HD 209458 folded on the period of 3.52473 days, in bins of 5 minutes, with the fit of a limb-darkened disk (solid) and the best uniform disk (dashed). Bottom: the residuals of the limb-darkened fit, in parts in a million. Data: TESS, sector 56, from MAST [@ricker2015].
 :::
 
 *Your record.* Give your period with its uncertainty, the depth, $k$ from the depth and from the fit, the radius of the planet with its uncertainty, and the density of the star.

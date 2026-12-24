@@ -162,19 +162,19 @@ title: Solutions
 :::
 
 ::: answer exr:exo-lab-times
-(a) $\qty{3.52473}{d}$. (b) $P = \qty{3.524721}{d}$, $T_0 = \qty{2826.7810}{d}$. (c) The residuals lie within 0.2 minutes. (d) The errors of single times average out over all eight.
+(a) $\qty{3.52474}{d}$. (b) $P = \qty{3.524734}{d}$, $T_0 = \qty{2826.78099}{d}$. (c) The residuals lie within 0.14 minutes. (d) The errors of single times average out over all eight.
 :::
 
 ::: solution exr:exo-lab-times
-(a) $(2851.4541 - 2826.7810)/7 = \qty{3.52473}{d}$. (b) A least squares line gives $P = \qty{3.524721}{d}$ and $T_0 = \qty{2826.7810}{d}$, with $P$ uncertain by about $\qty{0.000015}{d}$. (c) The residuals are $-0.07$, $0.19$, $-0.13$, $0.12$, $-0.20$, $0.06$, $0.03$ and $0.00$ minutes, with a scatter of 0.14 minutes. (d) Each time is uncertain by about 0.14 minutes. The first and the last alone give $P$ to $\sqrt{2} \times 0.14/7 = 0.028$ minutes, or $\qty{0.000020}{d}$. The fit uses all eight times, so the errors partly cancel. The middle times weigh least, so the gain is only a factor of 1.3.
+(a) $(2851.45407 - 2826.78091)/7 = \qty{3.52474}{d}$. (b) A least squares line gives $P = \qty{3.524734}{d}$ and $T_0 = \qty{2826.78099}{d}$, with $P$ uncertain by about $\qty{0.00001}{d}$. (c) The residuals are $-0.12$, $0.14$, $-0.03$, $0.03$, $-0.08$, $0.10$, $0.04$ and $-0.08$ minutes, with a scatter of 0.10 minutes. (d) Each time is uncertain by about 0.09 minutes. The first and the last alone give $P$ to $\sqrt{2} \times 0.09/7 = 0.018$ minutes, or $\qty{0.000013}{d}$. The fit uses all eight times, so the errors partly cancel. The middle times weigh least, so the gain is only a factor of 1.3.
 :::
 
 ::: answer exr:exo-lab-limb
-(a) 0.935. (b) 1.083. (c) 1.61 percent, as measured. (d) The planet covers the bright middle of the disk.
+(a) 0.936. (b) 1.088. (c) 1.62 percent, close to the 1.61 percent measured. (d) The planet covers the bright middle of the disk.
 :::
 
 ::: solution exr:exo-lab-limb
-(a) $\cos\theta = \sqrt{1 - 0.54^2} = 0.842$, so the brightness is $1 - 0.41 \times 0.158 = 0.935$. (b) The mean is $1 - 0.41/3 = 0.863$, so the ratio is $0.935/0.863 = 1.083$. (c) $0.1220^2 \times 1.083 = 0.01612$, or 1.61 percent, as the light curve shows. (d) Step 4 took the depth to be $k^2$, as for a disk of even brightness. At the middle of the transit the planet hides a part brighter than the mean, so the dip is 8 percent deeper than $k^2$. The square root of the depth then gives $k$ too large, 0.127 for 0.122.
+(a) $\cos\theta = \sqrt{1 - 0.53^2} = 0.848$, so the brightness is $1 - 0.42 \times 0.152 = 0.936$. (b) The mean is $1 - 0.42/3 = 0.860$, so the ratio is $0.936/0.860 = 1.088$. (c) $0.1219^2 \times 1.088 = 0.01617$, or 1.62 percent, close to the 1.61 percent of the light curve. (d) Step 4 took the depth to be $k^2$, as for a disk of even brightness. At the middle of the transit the planet hides a part brighter than the mean, so the dip is 9 percent deeper than $k^2$. The square root of the depth then gives $k$ too large, 0.127 for 0.122.
 :::
 
 ::: answer exr:exo-program

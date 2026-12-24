@@ -53,7 +53,7 @@ Left: an orbit seen at the inclination $i$. Only the part $v_\star \sin i$ of th
 The first hint of a planet from the wobble came in 1988. Bruce Campbell, Gordon Walker and Stephenson Yang saw a slow swing in the star $\gamma$ Cephei, but they could not be sure of it [@campbell1988]. The planet was confirmed only in 2003. In 1995 Michel Mayor and Didier Queloz, in Geneva, found a swing of $\qty{59}{m/s}$ in the star 51 Pegasi, with a period of only 4.23 days [@mayor1995]. Within weeks, Geoffrey Marcy and Paul Butler saw the same swing from California [@marcy1997]. Mayor and Queloz shared the Nobel Prize in Physics for it in 2019. @fig:exo-51peg shows a later record of the same star, with the sine of @eq:exo-velocity-curve.
 
 ::: figure fig:exo-51peg {fig=a1-13-51peg width=1}
-The radial velocity of 51 Pegasi against the phase of the orbit, with the fitted sine of $K = \qty{56}{m/s}$ and $P = \qty{4.2308}{d}$. Each point carries its error bar. Data: Lick Observatory [@butler2006].
+The radial velocity of 51 Pegasi against the phase of the orbit, with the fitted sine of $K = \qty{56}{m/s}$ and $P = \qty{4.2308}{d}$. Each point carries its error bar. The spectrograph used three detectors in turn, and the fit gives each its own zero. Data: Lick Observatory, 1995 to 2011 [@fischer2014].
 :::
 
 ::: example ex:exo-51peg (The minimum mass of 51 Pegasi b)

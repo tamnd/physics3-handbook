@@ -97,7 +97,7 @@ The habitable zones of three stars of $0.20$, $1.0$ and $25\,L_\odot$, on one lo
 ## The lab
 
 ::: exercise exr:exo-lab-times (The period from the times) {level=1 kind=data}
-The eight middles of the transits of HD 209458 b in the lab come at the times, in days, 2826.7810, 2830.3059, 2833.8304, 2837.3553, 2840.8798, 2844.4047, 2847.9294 and 2851.4541. (a) Find the period from the first and the last time alone. (b) Fit a straight line $t_n = T_0 + nP$ to all eight. (c) Plot the residuals in minutes, as in @fig:exo-exr-times. (d) Why does the fit of all eight times give a smaller uncertainty than the first and the last alone?
+The eight middles of the transits of HD 209458 b in the lab come at the times, in days, 2826.78091, 2830.30582, 2833.83044, 2837.35521, 2840.87987, 2844.40473, 2847.92942 and 2851.45407. (a) Find the period from the first and the last time alone. (b) Fit a straight line $t_n = T_0 + nP$ to all eight. (c) Plot the residuals in minutes, as in @fig:exo-exr-times. (d) Why does the fit of all eight times give a smaller uncertainty than the first and the last alone?
 :::
 
 ::: figure fig:exo-exr-times {fig=a1-13-exr-times width=0.8}
@@ -105,7 +105,7 @@ The residuals of the eight transit times of HD 209458 b from a straight line, in
 :::
 
 ::: exercise exr:exo-lab-limb (Why the uniform fit fails) {level=2 kind=computation}
-The lab found $k = 0.1220$, $b = 0.54$ and $u = 0.41$. (a) At the middle of the transit, the planet lies at the distance $b$ from the centre of the disk, where $\cos\theta = \sqrt{1 - b^2}$. Find the brightness there, $1 - u\,(1 - \cos\theta)$. (b) The mean brightness of the whole disk is $1 - u/3$. Find the ratio of the brightness at the planet to the mean. (c) The depth at the middle is about $k^2$ times this ratio. Compare it with the 1.61 percent of the lab. (d) Why did step 4 of the lab give too large a $k$?
+The lab found $k = 0.1219$, $b = 0.53$ and $u = 0.42$. (a) At the middle of the transit, the planet lies at the distance $b$ from the centre of the disk, where $\cos\theta = \sqrt{1 - b^2}$. Find the brightness there, $1 - u\,(1 - \cos\theta)$. (b) The mean brightness of the whole disk is $1 - u/3$. Find the ratio of the brightness at the planet to the mean. (c) The depth at the middle is about $k^2$ times this ratio. Compare it with the 1.61 percent of the lab. (d) Why did step 4 of the lab give too large a $k$?
 :::
 
 ::: exercise exr:exo-program (A light curve by program) {level=3 kind=computation}
