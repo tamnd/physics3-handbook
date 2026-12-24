@@ -54,7 +54,7 @@ The ring-shaped head of @exr:bsl-annulus. (a) The head seen from above, held at 
 A drum head of radius \qty{17.5}{cm} has the mass $\sigma = \qty{0.26}{kg/m^2}$ per area. (a) What tension $S$ puts its lowest mode at \qty{147}{Hz}? (b) Find the frequencies of the modes $(1, 1)$ and $(0, 2)$. (c) By how many percent must $S$ rise to raise every frequency by a semitone, a factor of $2^{1/12}$?
 :::
 
-::: exercise exr:bsl-patterns {level=1 kind=concept}
+::: exercise exr:bsl-patterns {level=1 kind=computation}
 @fig:bsl-exr-patterns shows the nodal lines of four modes of a drum head, (a) to (d), in a mixed order. (a) Name the mode $(n, k)$ of each pattern. (b) Put them in order of rising frequency with @tbl:bsl-zeros. (c) Find the radius of each nodal circle as a fraction of $a$.
 :::
 

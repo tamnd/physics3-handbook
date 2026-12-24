@@ -1212,7 +1212,8 @@
 - id: airy-resolution-limit
   term:
     en: Airy resolution limit
-  home: F4/10-bessel
+    vi: giới hạn phân giải Airy
+  home: F4/10-bessel/06-bsl-airy
   prerequisites: [diffraction-as-a-transform]
 - id: point-load-response
   term:

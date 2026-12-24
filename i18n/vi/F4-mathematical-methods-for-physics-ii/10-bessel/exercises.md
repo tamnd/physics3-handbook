@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/exercises.md
-source_hash: "34cbb78a"
+source_hash: "5093f921"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Mặt trống hình vành khăn của @exr:bsl-annulus. (a) Mặt trống nhìn 
 Một mặt trống bán kính \qty{17.5}{cm} có khối lượng trên một đơn vị diện tích $\sigma = \qty{0.26}{kg/m^2}$. (a) Lực căng $S$ nào đặt mode thấp nhất của nó ở \qty{147}{Hz}? (b) Tìm tần số của các mode $(1, 1)$ và $(0, 2)$. (c) $S$ phải tăng bao nhiêu phần trăm để nâng mọi tần số lên nửa cung, tức một hệ số $2^{1/12}$?
 :::
 
-::: exercise exr:bsl-patterns {level=1 kind=concept}
+::: exercise exr:bsl-patterns {level=1 kind=computation}
 @fig:bsl-exr-patterns cho thấy các đường nút của bốn mode của một mặt trống, từ (a) tới (d), theo thứ tự xáo trộn. (a) Gọi tên mode $(n, k)$ của mỗi hình. (b) Xếp chúng theo tần số tăng dần nhờ @tbl:bsl-zeros. (c) Tìm bán kính của mỗi đường tròn nút theo tỉ lệ với $a$.
 :::
 
