@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.57pt" height="186.29pt" viewBox="0 0 329.57 186.29">
 <!-- figure t1-13-virial from figs/T1/t1-13-virial.py, function virial; fig:rgs-virial -->
-<metadata id="m3-figure">{"name": "t1-13-virial", "source": "figs/T1/t1-13-virial.py", "function": "virial", "labels": ["fig:rgs-virial"], "sha256": "9afbd432b56e68aa8901e11827d0f772074346557ba1e8e3f350a45385876865", "alt": "The second virial coefficient of helium, hydrogen, nitrogen, methane and carbon dioxide in cubic centimetres for each mole, from minus 200 to 40, against the temperature from 0 to 700 kelvin. Each line rises steeply from a large negative value and then flattens. Helium crosses zero at 24 kelvin, hydrogen at 107, nitrogen at 326 and methane at 509, each marked by a dot. Carbon dioxide reaches minus 2 at 700 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-virial", "source": "figs/T1/t1-13-virial.py", "function": "virial", "labels": ["fig:rgs-virial"], "sha256": "3873a65493209f1f6da586042313193bd969dec9c70af6e7df8190d724f3a130", "alt": "The second virial coefficient of helium, hydrogen, nitrogen, methane and carbon dioxide in cubic centimetres for each mole, from minus 200 to 40, against the temperature from 0 to 700 kelvin. Each line rises steeply from a large negative value and then flattens. Helium crosses zero at 24 kelvin, hydrogen at 107, nitrogen at 326 and methane at 509, each marked by a dot. Carbon dioxide reaches minus 2 at 700 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

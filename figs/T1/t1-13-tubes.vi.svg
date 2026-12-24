@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.28pt" height="148.23pt" viewBox="0 0 376.28 148.23">
 <!-- figure t1-13-tubes from figs/T1/t1-13-tubes.py, function tubes; fig:rgs-tubes -->
-<metadata id="m3-figure">{"name": "t1-13-tubes", "source": "figs/T1/t1-13-tubes.py", "function": "tubes", "labels": ["fig:rgs-tubes"], "sha256": "e0cd5e6063f89ab4d88084b85e368512108b78c45e647842e895580d60a1c246", "sidecar": "5e13e30d5e8480a88c3d5b4114efc70038f20b1590f4b62dcaf2490b35bbdffe", "alt": "Four sealed glass tubes side by side. At 5 degrees Celsius a dark liquid of 895 kilograms per cubic metre fills the lower 45 per cent under a pale vapour of 115. At 19 degrees the numbers are 786 and 185, and the tones are closer. At 28 degrees they are 657 and 288, and the surface is faint. At 31 degrees the whole tube has one tone, 468."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-tubes", "source": "figs/T1/t1-13-tubes.py", "function": "tubes", "labels": ["fig:rgs-tubes"], "sha256": "75b0e83050220d03f6a728c2a0ba0f1506bac105978a5e3a688d71af5fed7992", "sidecar": "5e13e30d5e8480a88c3d5b4114efc70038f20b1590f4b62dcaf2490b35bbdffe", "alt": "Four sealed glass tubes side by side. At 5 degrees Celsius a dark liquid of 895 kilograms per cubic metre fills the lower 45 per cent under a pale vapour of 115. At 19 degrees the numbers are 786 and 185, and the tones are closer. At 28 degrees they are 657 and 288, and the surface is faint. At 31 degrees the whole tube has one tone, 468."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

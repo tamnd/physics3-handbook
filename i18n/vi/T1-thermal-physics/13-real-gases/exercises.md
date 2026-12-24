@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/13-real-gases/exercises.md
-source_hash: "7810b598"
+source_hash: "5a99d6c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,4 +66,34 @@ Ba ống hàn kín chứa cacbon điôxit đứng trong một bể nước ở \
 
 ::: exercise exr:rgs-flat {level=3 kind=derivation}
 Gần điểm tới hạn, đặt $V_\mathrm{r} = 1 + v$ với $v$ nhỏ. (a) Từ @eq:rgs-reduced, chứng tỏ rằng trên đường đẳng nhiệt tới hạn $p_\mathrm{r} - 1 \approx -\tfrac32v^3$. (b) Áp suất của cacbon điôxit phải tăng bao nhiêu để ép nó nhỏ lại \qty{10}{\%} từ điểm tới hạn? Khí lí tưởng cần bao nhiêu? (c) Một ống cacbon điôxit ở điểm tới hạn cao \qty{10}{cm}. Trọng lượng của chính nó làm áp suất ở đáy cao hơn. Khối lượng riêng ở đỉnh và ở đáy chênh nhau khoảng bao nhiêu?
+:::
+
+## Hai con số từ phép đo
+
+::: exercise exr:rgs-two-readings {level=2 kind=data}
+Ba số đọc của Andrews ở \qty{35.5}{°C}, viết theo thể tích mol và áp suất, là \qty{304.5}{cm^3/mol} ở \qty{57.6}{bar}, \qty{156.2}{cm^3/mol} ở \qty{77.6}{bar} và \qty{110.5}{cm^3/mol} ở \qty{82.4}{bar}. Khí ở \qty{308.7}{K}. (a) Dùng @eq:rgs-a-of-b với $b = 42$ và \qty{44}{cm^3/mol} cho số đọc thứ hai và thứ ba. Bằng một đường thẳng, hãy tìm $b$ mà ở đó cả hai cho cùng một $a$. (b) Tìm nhiệt độ tới hạn từ cặp hằng số này. (c) Cũng cách ấy, số đọc thứ nhất và thứ hai cho $b = \qty{50.4}{cm^3/mol}$ và $a = \qty{0.403}{Pa.m^6/mol^2}$. Chúng dự đoán nhiệt độ tới hạn nào? Bạn học được gì từ sự khác nhau ấy?
+:::
+
+## Hiệu ứng Joule-Thomson
+
+::: exercise exr:rgs-cool-or-warm {level=1 kind=computation}
+Ở \qty{300}{K} và áp suất thấp, $\mu_\mathrm{JT}$ bằng 0,21 với nitơ; 1,08 với cacbon điôxit; $-0{,}063$ với heli và $-0{,}030$ với hiđrô, tính theo kelvin trên bar. (a) Mỗi chất khí đi qua một chiếc van từ 11 xuống \qty{1}{bar}. Tìm độ thay đổi nhiệt độ. (b) Hiđrô ở \qty{350}{bar} và \qty{300}{K} rò ra từ bình chứa của một chiếc ô tô. Ước tính nhiệt độ của luồng khí. (c) Hiđrô cần khoảng \qty{850}{K} để bốc cháy trong không khí mà không có tia lửa. Hiệu ứng Joule-Thomson có thể châm lửa cho chỗ rò không?
+:::
+
+::: exercise exr:rgs-valve-or-vacuum {level=2 kind=computation}
+Một mol nitơ ở \qty{300}{K} và \qty{200}{bar} chiếm \qty{131.8}{cm^3}. Nó giãn nở tới khoảng \qty{1}{bar} mà không nhận nhiệt. Dùng $U = \tfrac52RT - a/V_\mathrm{m}$. (a) Nó ùa vào một bình rỗng. Tìm độ thay đổi nhiệt độ của nó. (b) Thay vào đó, nó chảy qua một chiếc van. Bây giờ tìm độ thay đổi ấy, với $p_2V_2 = RT_2$ ở phía bên kia. (c) Vì sao khí ra từ van lại ấm hơn? So sánh (b) với giá trị đo được \qty{269}{K}.
+:::
+
+::: exercise exr:rgs-precooling {level=2 kind=computation}
+Một máy hoá lỏng như trong @fig:rgs-linde nhận vào nitơ \qty{200}{bar} đã được một máy khác làm lạnh xuống \qty{200}{K}. Khí chảy ngược về rời máy cũng ở \qty{200}{K} và \qty{1}{bar}. Entanpi ở \qty{200}{K} là \qty{3.65}{kJ/mol} dưới \qty{200}{bar} và \qty{5.80}{kJ/mol} dưới \qty{1}{bar}. (a) Tìm phần hoá lỏng. (b) Phải nén bao nhiêu mol để có một mol chất lỏng, ở đây và ở @ex:rgs-linde? (c) Cũng phép cân bằng ấy sẽ nói gì với một chất khí nóng hơn nhiệt độ nghịch đảo của nó?
+:::
+
+::: exercise exr:rgs-inversion-curve {level=3 kind=derivation}
+Đỉnh của các đường trong @fig:rgs-isenthalps làm thành đường cong nghịch đảo. (a) Từ @eq:rgs-jt-state, chứng tỏ rằng với khí van der Waals nó thoả mãn $(1 - b/V_\mathrm{m})^2 = RTb/(2a)$. (b) Chứng tỏ rằng theo đơn vị rút gọn, đường cong là
+$$ p_\mathrm{r} = 24\sqrt{3T_\mathrm{r}} - 12T_\mathrm{r} - 27 . $$
+(c) Nó gặp $p = 0$ ở đâu, và điểm cao nhất của nó ở đâu? (d) Thay số cho nitơ, với $T_\mathrm{c} = \qty{126.2}{K}$ và $p_\mathrm{c} = \qty{34.0}{bar}$, và so sánh với đường cong đo được trong @fig:rgs-exr-inversion.
+:::
+
+::: figure fig:rgs-exr-inversion {fig=t1-13-exr-inversion width=0.85}
+Đường cong nghịch đảo của nitơ, cho @exr:rgs-inversion-curve. Các chấm là số đo [@lemmon2026]. Đường liền là phương trình van der Waals.
 :::

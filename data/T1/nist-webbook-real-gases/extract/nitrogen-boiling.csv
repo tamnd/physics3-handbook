@@ -1,0 +1,4 @@
+# liquid nitrogen and its vapour in equilibrium from the NIST Chemistry WebBook (SRD 69), by data/T1/nist-webbook-real-gases/fetch.py; T in K, p in MPa, rho in mol/L, H in kJ/mol
+T_K,p_MPa,rho_l,rho_v,H_l,H_v
+77.243501,0.10000000,28.792937,0.16265316,-3.4245593,2.1590787
+77.354995,0.10132500,28.774876,0.16463992,-3.4181580,2.1614563
