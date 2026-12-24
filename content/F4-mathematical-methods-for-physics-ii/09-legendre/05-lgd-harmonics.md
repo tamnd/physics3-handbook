@@ -30,15 +30,15 @@ Where is a harmonic zero? The factor $\cos m\varphi$ vanishes on $2m$ half merid
 The harmonic $\ell = 3$, $m = 2$. (a) The sphere seen from \qty{20}{°} above its equator, with the pattern $P_3^2(\cos\theta)\cos 2\varphi$ positive (accent) and negative (grey). Its three nodal lines are two great circles through the poles and the equator. (b) The factor in latitude, $P_3^2(\cos\theta)$ in the Schmidt scale of @eq:lgd-schmidt, against $\theta$: zero at both poles and once in between. In the moving figure, you set $\ell$ and $m$ and count the nodal lines.
 :::
 
-The same count gives the harmonics a shape in Cartesian coordinates. On the unit sphere, $r^\ell$ times a harmonic of degree $\ell$ is a polynomial of degree $\ell$ in $x$, $y$ and $z$ that solves the Laplace equation. @ex:lgd-degree-two lists the five of degree 2. @fig:lgd-harmonics shows all the patterns up to $\ell = 3$.
+The same count gives the harmonics a shape in Cartesian coordinates. Times $r^\ell$, a harmonic of degree $\ell$ becomes a polynomial of degree $\ell$ in $x$, $y$ and $z$. That polynomial solves the Laplace equation. @ex:lgd-degree-two lists the five of degree 2. @fig:lgd-harmonics shows all the patterns up to $\ell = 3$.
 
 ::: figure fig:lgd-harmonics {fig=f4-09-harmonics width=1}
-The real spherical harmonics $P_\ell^m(\cos\theta)\cos m\varphi$ for $\ell = 0$ to $3$, one row for each $\ell$ and $m = 0$ to $\ell$ from left to right, all seen from \qty{20}{°} above the equator. Positive patches are accent and negative ones grey. The first column holds the zonal bands; the last ones of each row are slices.
+The real spherical harmonics $P_\ell^m(\cos\theta)\cos m\varphi$ for $\ell = 0$ to $3$, seen from \qty{20}{°} above the equator. Each row holds one $\ell$, with $m = 0$ to $\ell$ from left to right. Positive patches are accent and negative ones grey. The first column holds the zonal bands; the last ones of each row are slices.
 :::
 
 ## Orthogonal on the sphere
 
-Two different harmonics are orthogonal on the sphere: the integral of their product over $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\varphi$ is zero. The turn round the axis does half the work, since $\cos m\varphi$ and $\cos m'\varphi$ are orthogonal on a full turn when $m \ne m'$. For the same $m$, two functions $P_\ell^m$ and $P_{\ell'}^m$ solve one Sturm-Liouville problem with two eigenvalues, so Chapter 8 makes them orthogonal with the weight $1$. Their norms grow fast with $m$:
+Two different harmonics are orthogonal on the sphere: the integral of their product over $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\varphi$ is zero. The turn round the axis does half the work, since $\cos m\varphi$ and $\cos m'\varphi$ are orthogonal on a full turn when $m \ne m'$. For the same $m$, two functions $P_\ell^m$ and $P_{\ell'}^m$ solve one Sturm-Liouville problem with two eigenvalues. Chapter 8 then makes them orthogonal with the weight $1$. Their norms grow fast with $m$:
 $$ \int_{-1}^{1}\left(P_\ell^m\right)^2\mathrm{d}x = \frac{2}{2\ell + 1}\,\frac{(\ell + m)!}{(\ell - m)!} . $$ {#eq:lgd-assoc-norm}
 For $\ell = m = 13$ the ratio of factorials is $26!$, about $4 \times 10^{26}$. Raw functions of such sizes are no use in a table of coefficients, so each field scales them.
 
@@ -46,12 +46,12 @@ Geomagnetism uses the Schmidt semi-normalized functions,
 $$ S_\ell^0 = P_\ell , \qquad S_\ell^m = \sqrt{\frac{2\,(\ell - m)!}{(\ell + m)!}}\;P_\ell^m \quad (m \ge 1) . $$ {#eq:lgd-schmidt}
 With them, every pattern $S_\ell^m\cos m\varphi$ of one degree has the same mean square over the sphere, $1/(2\ell + 1)$. So the coefficients of one degree compare directly, and a large one means a strong part of the field.
 
-Quantum mechanics uses complex patterns, $e^{im\varphi}$ with $m$ from $-\ell$ to $\ell$, and scales each one so that the integral of its square over the sphere is $1$:
+Quantum mechanics uses complex patterns, $e^{im\varphi}$ with $m$ from $-\ell$ to $\ell$. It scales each one so that the integral of its square over the sphere is $1$:
 $$ Y_\ell^m(\theta, \varphi) = (-1)^m\sqrt{\frac{2\ell + 1}{4\pi}\,\frac{(\ell - m)!}{(\ell + m)!}}\;P_\ell^m(\cos\theta)\,e^{im\varphi} , \qquad \int\lvert Y_\ell^m\rvert^2\,\mathrm{d}\Omega = 1 . $$ {#eq:lgd-ylm}
-The patterns are the same in both, but the scales differ. For $\ell = 1$, $m = 0$ the Schmidt function is $\cos\theta$, while $Y_1^0 = \sqrt{3/(4\pi)}\cos\theta = 0.489\cos\theta$. A coefficient copied from one table into a formula of the other is wrong by such a factor. In Q2 the patterns $Y_\ell^m$ are the angular parts of the states of the hydrogen atom, with $\ell$ the angular momentum and $m$ its part along $z$.
+The patterns are the same in both, but the scales differ. For $\ell = 1$, $m = 0$ the Schmidt function is $\cos\theta$, while $Y_1^0 = \sqrt{3/(4\pi)}\cos\theta = 0.489\cos\theta$. A coefficient copied from one table into a formula of the other is wrong by such a factor. In Q2 the patterns $Y_\ell^m$ are the angular parts of the states of the hydrogen atom. There $\ell$ labels the angular momentum and $m$ its part along $z$.
 
 ::: example ex:lgd-degree-two (The five patterns of degree 2)
-Write the five Schmidt harmonics of degree 2 as polynomials in $x$, $y$ and $z$ on the unit sphere, and check that two of them have the mean square $1/5$.
+Write the five Schmidt harmonics of degree 2 as polynomials in $x$, $y$ and $z$ on the unit sphere. Check that two of them have the mean square $1/5$.
 
 *Estimate.* A polynomial of degree 2 has six terms, $x^2$, $y^2$, $z^2$, $xy$, $yz$ and $zx$. The Laplace equation removes one combination, so five should be left.
 

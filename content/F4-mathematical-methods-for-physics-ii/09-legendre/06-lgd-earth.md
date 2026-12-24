@@ -12,7 +12,7 @@ with the reference radius $a = \qty{6371.2}{km}$ and the Schmidt functions of @e
 
 The field at a place follows by differentiation. Its part to the north is $X = -B_\theta$, to the east $Y = B_\varphi$ and down $Z = -B_r$, with
 $$ B_r = -\frac{\partial V}{\partial r} , \qquad B_\theta = -\frac{1}{r}\frac{\partial V}{\partial\theta} , \qquad B_\varphi = -\frac{1}{r\sin\theta}\frac{\partial V}{\partial\varphi} . $$
-From these come the strength $F$, the horizontal part $H = \sqrt{X^2 + Y^2}$, the declination $D$, the angle of $H$ east of true north, and the inclination $I$, the angle of the field below the horizontal.
+From these come the strength $F$ and the horizontal part $H = \sqrt{X^2 + Y^2}$. The declination $D$ is the angle of $H$ east of true north, and the inclination $I$ is the angle of the field below the horizontal.
 
 ## The dipole and its tilt
 
@@ -47,7 +47,7 @@ For 2025 the dipole gives $R_1 = \qty{1.768e9}{nT^2}$, \qty{92.9}{\%} of the who
 The fall comes from distance, as in @sec:lgd-multipoles. The sources lie in the liquid core, below the radius $c = \qty{3485}{km}$. By @eq:lgd-igrf each coefficient grows by $(a/c)^{n+2}$ as one goes down to $r = c$, so $R_n$ grows by $(a/c)^{2n+4}$. At the top of the core all the degrees from 2 to 13 carry about the same power, between $4.5 \times 10^9$ and $1.6 \times 10^{10}$ in $\unit{nT^2}$. The 2900 km of mantle filter the fine patterns out, as half the radius filtered the band $\ell = 9$ in @sec:lgd-spheres. Above degree 13 the field of magnetized rocks in the crust takes over at the ground, and the model stops there.
 
 ::: figure fig:lgd-lowes {fig=f4-09-lowes width=1}
-The power of the field of the Earth in each degree $n$, from @eq:lgd-lowes, on a log scale. (a) At the ground, $r = a$, for 2025 (dots), from \qty{1.768e9}{nT^2} for the dipole to \qty{127.5}{nT^2} for $n = 13$. (b) The same numbers at the top of the core, $r = \qty{3485}{km}$, multiplied by $(a/c)^{2n+4}$: from $n = 2$ on they lie within a factor of 4 of each other.
+The power of the field of the Earth in each degree $n$, from @eq:lgd-lowes, on a log scale. (a) At the ground, $r = a$, for 2025 (dots), from \qty{1.768e9}{nT^2} for the dipole to \qty{127.5}{nT^2} for $n = 13$. (b) The same numbers times $(a/c)^{2n+4}$, at the top of the core, $r = \qty{3485}{km}$. From $n = 2$ on they lie within a factor of 4 of each other.
 :::
 
 The truncation shows on a map (@fig:lgd-degrees). The field to degree 2 already has a weak patch, at \qty{11}{°S}, \qty{53}{°W} over Brazil; the whole model puts it at \qty{26}{°S}, \qty{60}{°W}. Yet degree 2 misses the whole model by \qty{5.1}{\mu T} as a root mean square. To degree 4 the miss is \qty{1.1}{\mu T}, and to degree 8 it is \qty{91}{nT}. In Hanoi the dipole gives \qty{31.5}{\mu T}, degree 2 gives \qty{40.6}{\mu T}, and the whole model \qty{45.8}{\mu T}.
@@ -79,7 +79,7 @@ The year of the seasons has \qty{365.2422}{days}, so the rate needed is $\dot\Om
 :::
 
 ::: figure fig:lgd-precession {fig=f4-09-precession width=1}
-The turn of an orbit plane by the bulge of the Earth. (a) A tilted orbit round the flattened Earth (the flattening drawn 40 times too large); the bulge pulls the orbit toward the equator, and the node $\Omega$ moves round the axis. (b) The rate $\dot\Omega$ from @eq:lgd-precession against the inclination $i$, for circular orbits \qty{800}{km} up (accent) and \qty{400}{km} up (dashed). The thin line is \qty{0.98565}{°/day}, the rate that keeps the Sun; the \qty{800}{km} orbit meets it at \qty{98.60}{°} (dot).
+The turn of an orbit plane by the bulge of the Earth. (a) A tilted orbit round the flattened Earth, with the flattening drawn 40 times too large. The bulge pulls the orbit toward the equator, and the node $\Omega$ moves round the axis. (b) The rate $\dot\Omega$ from @eq:lgd-precession against the inclination $i$, for circular orbits \qty{800}{km} up (accent) and \qty{400}{km} up (dashed). The thin line is \qty{0.98565}{°/day}, the rate that keeps the Sun; the \qty{800}{km} orbit meets it at \qty{98.60}{°} (dot).
 :::
 
 ::: check chk:lgd-earth

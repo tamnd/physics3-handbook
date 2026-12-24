@@ -2,7 +2,7 @@
 title: "Lab: the field at home against IGRF"
 ---
 
-A phone has a magnetometer chip that reads the field along three axes, and a compass app is built on it. So a phone can test @eq:lgd-igrf at your own place. Hanoi is the example here: the model gives a field of \qty{45.7}{\mu T}, and the dipole alone gives \qty{31.4}{\mu T}. A phone that reads to about a microtesla can tell the two apart.
+A phone has a magnetometer chip that reads the field along three axes, and a compass app is built on it. So a phone can test @eq:lgd-igrf at your own place. Hanoi is the example here: the model gives a field of \qty{45.7}{\mu T}, and the dipole by itself gives \qty{31.4}{\mu T}. A phone that reads to about a microtesla can tell the two apart.
 
 ## The model at the place
 
@@ -10,9 +10,9 @@ Hanoi lies at \qty{21.03}{°N}, \qty{105.85}{°E}. For a date late in 2026 the c
 $$ X = \qty{38.77}{\mu T} , \qquad Y = \qty{-1.17}{\mu T} , \qquad Z = \qty{24.17}{\mu T} , $$ {#eq:lgd-lab-model}
 so $H = \qty{38.79}{\mu T}$, $F = \qty{45.70}{\mu T}$, $D = \qty{-1.73}{°}$ and $I = \qty{31.93}{°}$. These are on the true, flattened shape of the Earth, at the height of the city. On the sphere $r = a$ of the maps, $Z$ would come out \qty{0.35}{\mu T} larger. Most of the difference comes from latitude. The angle at the centre of the Earth is \qty{0.13}{°} less than the latitude on a map, and $Z$ grows fast with latitude here.
 
-The phone reads the field in its own axes (@fig:lgd-lab-setup). With the phone held upright in front of you, $x$ points to the right edge of the screen, $y$ to its top, and $z$ out of the screen toward you. Lying flat with the screen up and its top to the north, the phone reads $(Y, X, -Z)$. The chip also adds an offset of its own. Magnets and steel parts inside the phone, and the calibration of the system, leave a few microtesla on each axis, and these move with the phone.
+The phone reads the field in its own axes (@fig:lgd-lab-setup). Hold the phone upright in front of you. Then $x$ points to the right edge of the screen, $y$ to its top, and $z$ out of the screen toward you. Lying flat with the screen up and its top to the north, the phone reads $(Y, X, -Z)$. The chip also adds an offset of its own. Magnets and steel parts inside the phone, and the calibration of the system, leave a few microtesla on each axis. This offset moves with the phone.
 
-Three positions remove the offset. In A the phone lies screen up with its top to the north. In B it is turned half round on the spot, top to the south, so its $x$ and $y$ readings change sign while the offset stays. In C it lies screen down with its top to the north, so $x$ and $z$ change sign. Then
+Three positions remove the offset. In A the phone lies screen up with its top to the north. In B it is turned half round on the spot, top to the south. Its $x$ and $y$ readings change sign, while the offset stays. In C it lies screen down with its top to the north, so $x$ and $z$ change sign. Then
 $$ X = \tfrac{1}{2}(y_\mathrm{A} - y_\mathrm{B}) , \qquad Y = \tfrac{1}{2}(x_\mathrm{A} - x_\mathrm{B}) , \qquad Z = \tfrac{1}{2}(z_\mathrm{C} - z_\mathrm{A}) , $$ {#eq:lgd-lab-flips}
 and the half sums give the offsets.
 
@@ -41,7 +41,7 @@ Choose a place away from traffic, and do not stand in a road to line up the boar
 :::
 
 ::: figure fig:lgd-lab-setup {fig=f4-09-lab-setup width=1}
-The set-up of the lab, seen from above. (a) The phone flat on a board with a ruler as a fence along the north-south line; its axes $x$ (to the right edge), $y$ (to the top) and $z$ (out of the screen). (b) The three positions: A screen up with the top to the north, B turned half round, C turned over. The signs show which readings change between them.
+The set-up of the lab, seen from above. (a) The phone flat on a board, with a ruler as a fence along the north-south line. Its axes are $x$ to the right edge, $y$ to the top and $z$ out of the screen. (b) The three positions: A screen up with the top to the north, B turned half round, C turned over. The signs show which readings change between them.
 :::
 
 ## Results
@@ -56,17 +56,17 @@ This page has no measured data set. The readings below are a sample made from th
 
 @eq:lgd-lab-flips gives $X = \qty{38.2}{\mu T}$, $Y = \qty{-1.0}{\mu T}$ and $Z = \qty{24.9}{\mu T}$. So $H = \qty{38.21}{\mu T}$, $F = \qty{45.61}{\mu T}$, $I = \qty{33.09}{°}$ and $D = \qty{-1.5}{°}$. The half sums give the offset $(3.0, -1.5, 4.7)$ back. The readings of C along $x$ and $y$, $4.2$ and $36.5$, check the other two: they should be $-Y + 3.0 = 4.0$ and $X - 1.5 = 36.7$.
 
-The strength agrees with the model to \qty{0.09}{\mu T}, or \qty{0.2}{\%} (@fig:lgd-lab-result). The parts do less well: $H$ is low by \qty{0.58}{\mu T} and $Z$ high by \qty{0.73}{\mu T}, so the inclination is high by \qty{1.2}{°}. The dipole alone would give $F = \qty{31.4}{\mu T}$ and $I = \qty{22.5}{°}$, far outside these differences.
+The strength agrees with the model to \qty{0.09}{\mu T}, or \qty{0.2}{\%} (@fig:lgd-lab-result). The parts do less well: $H$ is low by \qty{0.58}{\mu T} and $Z$ high by \qty{0.73}{\mu T}, so the inclination is high by \qty{1.2}{°}. The dipole by itself would give $F = \qty{31.4}{\mu T}$ and $I = \qty{22.5}{°}$, far outside these differences.
 
 ::: figure fig:lgd-lab-result {fig=f4-09-lab-result width=0.8}
-The field in Hanoi from the sample readings of the lab, not from a measurement, against the model. For $H$, $Z$ and $F$ the dot is the sample with a bar of \qty{0.7}{\mu T}, the accent mark is IGRF-14 to degree 13 at the epoch 2026.9, and the open mark is the dipole alone. The phone sees the higher degrees: the dipole misses $F$ by \qty{14.3}{\mu T}.
+The field in Hanoi from the sample readings of the lab, not from a measurement, against the model. For $H$, $Z$ and $F$ the dot is the sample, with a bar of \qty{0.7}{\mu T}. The accent mark is IGRF-14 to degree 13 at the epoch 2026.9, and the open mark is the dipole by itself. The phone sees the higher degrees: the dipole misses $F$ by \qty{14.3}{\mu T}.
 :::
 
 ## What the lab shows
 
-Why does $F$ agree better than its parts? A tilt of the board turns the frame of the phone, and a turn keeps the length of a vector. So a tilt of \qty{1}{°} moves $H$ and $Z$ by up to $F\sin\qty{1}{°} = \qty{0.8}{\mu T}$ in opposite senses but leaves $F$ alone. The sample has exactly this pattern: $H$ low and $Z$ high, with $F$ right. The line to the north does not enter $H$, $Z$ or $F$ at all. It enters only $D$, and there an error of \qty{2}{°} in the line is an error of \qty{2}{°} in $D$. The model puts $D$ at \qty{-1.73}{°}, inside that error, so this set-up cannot measure the declination of Hanoi.
+Why does $F$ agree better than its parts? A tilt of the board turns the frame of the phone, and a turn keeps the length of a vector. So a tilt of \qty{1}{°} moves $H$ and $Z$ by up to $F\sin\qty{1}{°} = \qty{0.8}{\mu T}$ in opposite senses but does not change $F$. The sample has exactly this pattern: $H$ low and $Z$ high, with $F$ right. The line to the north does not enter $H$, $Z$ or $F$ at all. It enters only $D$, and there an error of \qty{2}{°} in the line is an error of \qty{2}{°} in $D$. The model puts $D$ at \qty{-1.73}{°}, inside that error, so this set-up cannot measure the declination of Hanoi.
 
-The flips cannot remove everything. They remove an offset that turns with the phone, but not an error in the scale of the chip. A scale off by \qty{1}{\%} moves $F$ by \qty{0.46}{\mu T}, and only a known field can find it. The system may also change its calibration while the phone turns, so a reading that jumps between positions should be taken again. The ground adds its own small field. Rocks and buried pipes give a few hundred nanotesla in most places, from degrees far above 13. A phone at the level of a microtesla tests the model to degree 13, and it shows plainly that the field of the Earth is not a dipole.
+The flips cannot remove everything. They remove an offset that turns with the phone, but not an error in the scale of the chip. A scale off by \qty{1}{\%} moves $F$ by \qty{0.46}{\mu T}, and only a known field can find it. The system may also change its calibration while the phone turns, so a reading that jumps between positions should be taken again. The ground adds its own small field. Rocks and buried pipes give a few hundred nanotesla in most places, from degrees far above 13. A phone good to a microtesla tests the model to degree 13. It shows plainly that the field of the Earth is not a dipole.
 
 ::: check chk:lgd-compass-lab
 1. In position A a phone reads $y = \qty{30.0}{\mu T}$, and in B it reads $y = \qty{-34.0}{\mu T}$. Find $X$ and the offset along $y$.

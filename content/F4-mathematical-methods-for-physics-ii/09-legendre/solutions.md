@@ -43,7 +43,7 @@ title: Solutions
 :::
 
 ::: answer chk:lgd-earth
-1. The term $n = 0$ would be a monopole, a magnetic charge, and no magnetic charge has been found: the flux of $\mathbf{B}$ out of any closed surface is zero.
+1. The term $n = 0$ would be a monopole, a magnetic charge. No magnetic charge has been found, and the flux of $\mathbf{B}$ out of any closed surface is zero.
 2. Stronger. With the same small $g_1^1$ and $h_1^1$, $B_0$ was about \qty{31.5}{\mu T} or more, against \qty{29.7}{\mu T} in 2025.
 3. At $i = \qty{90}{°}$, a polar orbit, where $\cos i = 0$.
 :::
@@ -308,7 +308,7 @@ At $r = a$ these are $2g\cos\theta$ and $g\sin\theta$. The mean of $B^2$ is $4g^
 $$ \cos\psi = \sin\beta_1\sin\beta_2 + \cos\beta_1\cos\beta_2\cos(\lambda_1 - \lambda_2) . $$
 With \qty{78.61}{°N}, \qty{68.79}{°W} and \qty{80.79}{°N}, \qty{72.76}{°W}, $\psi = \qty{2.29}{°}$. On the ground that is $\qty{6371.2}{km} \times 0.0399 = \qty{254}{km}$.
 
-(c) The geomagnetic pole depends only on the dipole, and from 1900 to 2025 the dipole changed by \qty{8.5}{\%} of its size, in the measure of @eq:lgd-lowes. The degrees 2 to 10 changed by \qty{85}{\%} of theirs. The dip pole is where the horizontal field of all the degrees vanishes. At an angle $\psi$ from its pole the dipole gives $H = B_0\sin\psi$, only \qty{6.7}{\mu T} at \qty{13}{°}. There the higher degrees, which change fast, decide where $H$ vanishes. Since $H$ of the dipole grows by $B_0/a = \qty{4.7}{nT/km}$, a change of \qty{1}{\mu T} in the higher degrees moves the zero by about \qty{210}{km}.
+(c) The geomagnetic pole depends only on the dipole. From 1900 to 2025 the dipole changed by \qty{8.5}{\%} of its size, in the measure of @eq:lgd-lowes. The degrees 2 to 10 changed by \qty{85}{\%} of theirs. The dip pole is where the horizontal field of all the degrees vanishes. At an angle $\psi$ from its pole the dipole gives $H = B_0\sin\psi$, only \qty{6.7}{\mu T} at \qty{13}{°}. There the higher degrees, which change fast, decide where $H$ vanishes. Since $H$ of the dipole grows by $B_0/a = \qty{4.7}{nT/km}$, a change of \qty{1}{\mu T} in the higher degrees moves the zero by about \qty{210}{km}.
 :::
 
 ::: answer exr:lgd-core-power
@@ -352,7 +352,7 @@ or \qty{5974}{km} above the equator. That orbit lies in the plane of the equator
 :::
 
 ::: hint exr:lgd-lab-tilt
-Write the axes $y$ and $z$ of the tilted phone in terms of north and up. In A the axis $y$ points north and up by $\alpha$; in B it points south and down by $\alpha$; in C the axis $z$ points into the board.
+Write the axes $y$ and $z$ of the tilted phone in terms of north and up. In A the axis $y$ points north and up by $\alpha$. In B it points south and down by $\alpha$. In C the axis $z$ points into the board.
 :::
 
 ::: answer exr:lgd-lab-tilt

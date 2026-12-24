@@ -105,7 +105,7 @@ In 1900 IGRF-14 gives $g_1^0 = \qty{-31543}{nT}$, $g_1^1 = \qty{-2298}{nT}$ and 
 :::
 
 ::: figure fig:lgd-exr-pole {fig=f4-09-exr-pole width=0.6}
-The north geomagnetic pole (accent) and the north dip pole (dark) from the 26 models of IGRF-14, one dot every five years from 1900 to 2025, on a map centred on the North Pole (cross) out to \qty{68}{°N}. The geomagnetic pole moves \qty{254}{km}; the dip pole crosses from Canada to the Siberian side of the pole.
+The north geomagnetic pole (accent) and the north dip pole (dark) from the 26 models of IGRF-14, one dot every five years from 1900 to 2025. The map is centred on the North Pole (cross) and reaches out to \qty{68}{°N}. The geomagnetic pole moves \qty{254}{km}; the dip pole crosses from Canada to the Siberian side of the pole.
 :::
 
 ::: exercise exr:lgd-core-power {level=2 kind=computation}
@@ -127,5 +127,5 @@ A phone in another town reads, in microtesla, $(-1.2, 35.0, -18.4)$ in position 
 :::
 
 ::: exercise exr:lgd-lab-tilt {level=3 kind=derivation}
-In the lab the board is tilted: its north edge is raised by a small angle $\alpha$. (a) Show that the flips of @eq:lgd-lab-flips then give $X' = X\cos\alpha - Z\sin\alpha$ and $Z' = X\sin\alpha + Z\cos\alpha$, with $Y$ unchanged. (b) For the model of @eq:lgd-lab-model and $\alpha = \qty{1}{°}$, find the changes in $H$, $Z$, $F$ and $I$. (c) Can a tilt by itself explain the sample of the lab, with $H$ low by \qty{0.58}{\mu T}, $Z$ high by \qty{0.73}{\mu T} and $F$ low by \qty{0.09}{\mu T}?
+In the lab the board is tilted: its north edge is raised by a small angle $\alpha$. (a) Show that the flips of @eq:lgd-lab-flips then give $X' = X\cos\alpha - Z\sin\alpha$ and $Z' = X\sin\alpha + Z\cos\alpha$, with $Y$ unchanged. (b) For the model of @eq:lgd-lab-model and $\alpha = \qty{1}{°}$, find the changes in $H$, $Z$, $F$ and $I$. (c) The sample of the lab has $H$ low by \qty{0.58}{\mu T}, $Z$ high by \qty{0.73}{\mu T} and $F$ low by \qty{0.09}{\mu T}. Can a tilt by itself explain it?
 :::
