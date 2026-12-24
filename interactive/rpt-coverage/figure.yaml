@@ -45,8 +45,8 @@ say:
     en: "The interval from −k to +k holds at least 95 percent of the t distribution for this ν."
     vi: "Khoảng từ −k đến +k chứa ít nhất 95 phần trăm của phân bố t với ν này."
   short:
-    en: "The interval holds less than 95 percent. For this ν the coverage factor must be at least t95(ν)."
-    vi: "Khoảng này chứa chưa tới 95 phần trăm. Với ν này, hệ số phủ phải ít nhất là t95(ν)."
+    en: "The interval holds less than 95 percent. For this ν the coverage factor must be at least t₉₅(ν)."
+    vi: "Khoảng này chứa chưa tới 95 phần trăm. Với ν này, hệ số phủ phải ít nhất là t₉₅(ν)."
 checks:
   # the start: five readings, nu = 4, as the still picture
   - in: {}

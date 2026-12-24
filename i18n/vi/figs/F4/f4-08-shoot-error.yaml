@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-08-shoot-error.py in Vietnamese.
+'Euler': 'Euler'
+'Runge-Kutta': 'Runge-Kutta'
+'Two lines of dots on logarithmic scales, the error against the number of steps from 10 to 160. The dashed line for the Euler step starts near 0.2 and falls gently to about 0.01. The highlighted line for Runge-Kutta starts near 0.0001 and falls steeply to about 0.000000002.': 'Hai dãy chấm trên thang logarit, sai số theo số bước từ 10 tới 160. Đường nét đứt cho bước Euler bắt đầu gần 0,2 và giảm chậm tới khoảng 0,01. Đường tô màu cho Runge-Kutta bắt đầu gần 0,0001 và giảm dốc tới khoảng 0,000000002.'

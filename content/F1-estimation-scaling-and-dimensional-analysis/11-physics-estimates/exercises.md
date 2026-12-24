@@ -75,3 +75,47 @@ Estimate the densities of lithium ($A = 7$), aluminium ($A = 27$), copper ($A = 
 ::: figure fig:phe-exr-pair {fig=f1-11-exr-pair width=0.8}
 The energy of a made-up pair of atoms against their distance, for @exr:phe-pair-curve. The dashed curve is a parabola that fits the bottom.
 :::
+
+## Estimates of energy
+
+::: exercise exr:phe-chocolate {level=1 kind=estimation}
+The label of a bar of chocolate gives 2200 kJ for 100 g. A climber of 70 kg eats the bar. Muscles turn about a quarter of the energy of food into work. (a) How high can the climber go on the energy of the bar? (b) How many bars does a climb of Everest from its base camp at 5400 m need, for the work against gravity only?
+:::
+
+::: exercise exr:phe-phone {level=1 kind=computation}
+The battery of a phone stores $\qty{15}{W.h}$ and has a mass of 45 g. (a) Find its energy in joules and for each kilogram. (b) Compare it with the AA cell and with petrol on @fig:phe-ladder. (c) By @eq:phe-chem-rule, how many electronvolts does each group of 10 u of the battery give?
+:::
+
+::: exercise exr:phe-stairs {level=2 kind=estimation}
+@fig:phe-exr-stairs shows a person of 60 kg who runs up a stair of 20 steps, each 17 cm high, in 6 s. (a) Find the power of the work against gravity. (b) Compare it with @fig:phe-power at 6 s. Give two reasons why the two can differ. (c) Find the power of the food that the run uses.
+:::
+
+::: figure fig:phe-exr-stairs {fig=f1-11-exr-stairs width=1}
+A person runs up a stair of 20 steps, each 17 cm high, in 6 s, for @exr:phe-stairs.
+:::
+
+::: exercise exr:phe-brakes {level=2 kind=estimation}
+A car of 1500 kg at 100 km/h stops with its brakes. Each of its four wheels has a brake disc of steel of 6 kg, with the heat capacity $\qty{450}{J/(kg.K)}$. (a) Find the rise of the temperature of the discs, if they keep all the energy. (b) A car stops ten times in a short time on a hill road. What does (a) say about the brakes?
+:::
+
+::: exercise exr:phe-sun-mass {level=2 kind=computation}
+The Sun gives the power $L_\odot = \qty{3.83e26}{W}$. (a) By $E = mc^{2}$, find the mass that it loses each second as light. (b) Find the mass that it loses in 10 billion years, as a part of its mass. (c) Compare this with the mass that the reactions lose when a tenth of the Sun burns. Use 0.71 % from @sec:phe-energy.
+:::
+
+::: exercise exr:phe-kelvin {level=3 kind=derivation}
+Kelvin took the energy of gravity as the fuel of the Sun. (a) Build a uniform ball of density $\rho$ shell by shell. A shell of radius $r$ and thickness $\mathrm{d}r$ comes from far away onto a ball of mass $\frac{4}{3}\pi\rho r^{3}$. Show that the energy freed by the whole ball is $\frac{3}{5}GM^{2}/R$. (b) Find the life of the Sun at its present power with this energy. (c) Kelvin found tens of millions of years. Geologists of his time asked for hundreds of millions. Who was right, and why could Kelvin not know it?
+:::
+
+## Lab: weighing drops
+
+::: exercise exr:phe-eye-drops {level=1 kind=data}
+Use your mass of one drop of water from @lab:phe-drop-mass, or the 37.6 mg of the simulated readings. (a) A bottle of eye drops holds 10 mL of a liquid like water. How many drops does it give from your tip? (b) The tip of the bottle has half the radius of yours. How many drops does it give? (c) Why does a bottle of eye drops have a narrow tip?
+:::
+
+::: exercise exr:phe-alcohol {level=2 kind=data}
+A student uses the tip of the simulated readings of @lab:phe-drop-mass, which give 37.6 mg for one drop of water. The student then lets three runs of 100 drops of rubbing alcohol fall. @fig:phe-exr-liquids shows the mass of one drop of the three liquids. (a) Find the mass of one drop of the alcohol and its standard error. (b) Find the surface tension of the alcohol by the drop weight method. (c) Tables give $\qty{0.023}{N/m}$. Does your value agree? (d) The alcohol has a density of $\qty{786}{kg/m^3}$. Why does Tate's law not need it?
+:::
+
+::: figure fig:phe-exr-liquids {fig=f1-11-exr-liquids width=0.8}
+The mass of one drop from one tip for three liquids, for @exr:phe-alcohol. Water and soapy water are the simulated readings of @sec:phe-drops-lab. The three runs of the alcohol, 1.19 g, 1.22 g and 1.20 g for 100 drops, are made up. The bars are one standard error.
+:::

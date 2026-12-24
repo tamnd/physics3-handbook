@@ -33,6 +33,20 @@ title: Solutions
 4. The boiling point falls by $3000/3619.4 = \qty{0.83}{K}$, to about \qty{99.2}{°C}.
 :::
 
+::: answer chk:phs-ice
+1. Ice Ih is less dense than water, so $\Delta v < 0$ on melting and the slope $L/(T\,\Delta v)$ is negative. Solid carbon dioxide is denser than its liquid, so its $\Delta v$ and its slope are positive.
+2. $50 \times 0.0743 = \qty{3.7}{K}$. The true fall is larger, \qty{4.1}{K}, since the line becomes shallower as it goes down.
+3. At \qty{-10}{°C} ice needs \qty{110}{MPa} to melt. A skate gives about \qty{8}{MPa}, and even a hard turn gives only about \qty{23}{MPa}.
+4. The block is far below its melting point. The wire lowers that point by a fraction of a kelvin, so nothing melts until the block has warmed to near \qty{0}{°C}.
+:::
+
+::: answer chk:phs-syringe-lab
+1. A bubble of air grows as the pressure falls, and it would look like the first bubble of boiling long before the water boils. The extra air also stops the pull from reaching low pressures.
+2. Push the plunger back. A bubble of vapour turns into water and vanishes at once. A bubble of air shrinks, but it stays.
+3. $10 + 31.5 \times (100.80/62.13 - 1) = \qty{29.6}{mL}$, as in the table.
+4. The slope depends on the differences of $1/T$ between the readings. A shift of all six temperatures moves every $1/T$ by nearly the same amount, so the slope changes by only about $2 \times 0.9/357 = 0.5$ percent.
+:::
+
 ## Exercises
 
 ::: answer exr:phs-read-water
@@ -157,4 +171,77 @@ For (a), write $\mathrm{d}h = T\,\mathrm{d}s + v\,\mathrm{d}p$ and $\mathrm{d}s 
 
 ::: answer exr:phs-kirchhoff
 (d) $\mathrm{d}L/\mathrm{d}T \approx 2.0800 - 4.2157 = \qty{-2.14}{kJ/(kg.K)}$, against \qty{-2.65}{kJ/(kg.K)} along the line. The bracket is not zero for real steam. Warmed at a fixed pressure, it grows more than an ideal gas, and that makes up the difference.
+:::
+
+::: answer exr:phs-thomson
+(a) \qty{0.126}{K}. (b) \qty{0.129}{K}, 2 percent more than the prediction.
+:::
+
+::: solution exr:phs-thomson
+(a) By @eq:phs-melt-slope the melting point falls by $1.702/13.465 = \qty{0.126}{K}$. James Thomson had predicted \qty{0.227}{°F}, which is the same \qty{0.126}{K} [@thomson1849].
+
+(b) A step of one degree Fahrenheit is $5/9$ of a kelvin, so $0.232 \times 5/9 = \qty{0.129}{K}$. The measurement lies 2 percent above the prediction. A fall of a tenth of a kelvin was hard to read in 1850, so an agreement to 2 percent speaks well for the measurement.
+:::
+
+::: answer exr:phs-glacier
+(a) \qty{27.0}{MPa}. (b) About \qty{-2.0}{°C}. (c) About \qty{-2.6}{°C}. (d) The line becomes shallower as it goes down, so each megapascal lowers the melting point more.
+:::
+
+::: solution exr:phs-glacier
+(a) $p = \rho g h = 917 \times 9.81 \times 3000 = \qty{26.99}{MPa}$. The air adds \qty{0.1}{MPa}, which does not matter here.
+
+(b) $26.99/13.465 = \qty{2.00}{K}$ below the triple point at \qty{0.01}{°C}, so about \qty{-2.0}{°C}.
+
+(c) $0.098 \times 26.99 = \qty{2.64}{K}$, so about \qty{-2.6}{°C}. The air that dissolves in the water lowers its melting point too.
+
+(d) The slope of @eq:phs-melt-slope holds at the triple point. Lower down the latent heat falls and $|\Delta v|$ grows, so the slope is shallower. At \qty{-2}{°C} it is near \qty{-12.2}{MPa/K}, and the same pressure lowers the melting point by \qty{2.12}{K}.
+:::
+
+::: answer exr:phs-wire
+(a) \qty{0.818}{MPa}. (b) \qty{0.061}{K}. (c) The block is \qty{18}{K} below its melting point, and the wire lowers that point by \qty{0.06}{K}.
+:::
+
+::: solution exr:phs-wire
+(a) Both ends pull down, so the wire presses on the ice with $2 \times 2.0 \times 9.81 = \qty{39.24}{N}$. It rests on $0.8 \times 60 = \qty{48}{mm^2}$, so $p = 39.24/(48 \times 10^{-6}) = \qty{0.818}{MPa}$.
+
+(b) $0.818 \times 0.0743 = \qty{0.061}{K}$.
+
+(c) Ice at \qty{-18}{°C} melts only under about \qty{178}{MPa}, more than two hundred times the pressure of the wire. The block must first warm in the room until it is within \qty{0.06}{K} of its melting point, all through the part under the wire. After that the copper carries the heat of the freezing above to the melting below.
+:::
+
+::: answer exr:phs-ice-curve
+(a) \qty{-12.0}{MPa/K}, \qty{-10.0}{MPa/K}, \qty{-8.8}{MPa/K} and \qty{-7.9}{MPa/K}. (b) All are shallower than \qty{-13.465}{MPa/K}, more so lower down. (c) Below \qty{-21.985}{°C} no liquid is stable at any pressure.
+:::
+
+::: solution exr:phs-ice-curve
+(a) From the triple point, $(60.0 - 0.0006)/(-5.01) = \qty{-12.0}{MPa/K}$. Then $(110.0 - 60.0)/(-5) = \qty{-10.0}{MPa/K}$, $(154.0 - 110.0)/(-5) = \qty{-8.8}{MPa/K}$ and $(193.7 - 154.0)/(-5) = \qty{-7.9}{MPa/K}$.
+
+(b) In @eq:phs-clapeyron the top falls and the bottom grows. The latent heat falls as the two phases cool, since the liquid has the larger heat capacity. The liquid is also squeezed more than the ice, so the gap $|\Delta v|$ between them grows with the pressure.
+
+(c) The line of ice Ih ends at \qty{-21.985}{°C} and \qty{208.566}{MPa}. Below that temperature a squeeze turns ice Ih into ice III, not into water. The film under a blade at \qty{-25}{°C} must come from friction and from the surface layer of the ice [@rosenberg2005].
+:::
+
+::: answer exr:phs-syringe-pull
+(a) \qty{43.4}{mL}. (b) \qty{44.4}{kPa}, so water below \qty{78.4}{°C} does not boil. (c) Make the hidden volume smaller than about \qty{16.5}{mL}.
+:::
+
+::: solution exr:phs-syringe-pull
+(a) With \qty{20}{mL} of water, the gas space is $V_\mathrm{s} - \qty{20}{mL}$. Boyle's law gives $V_\mathrm{s} = 20 + 31.5 \times (100.80/57.87 - 1) = \qty{43.4}{mL}$, ten millilitres later than with \qty{10}{mL} of water.
+
+(b) At \qty{60}{mL} the gas space is \qty{40}{mL}, and $p = 100.80 \times 31.5/71.5 = \qty{44.4}{kPa}$. Water cooler than \qty{78.4}{°C} has a lower vapour pressure, and the pull cannot reach it.
+
+(c) At \qty{65}{°C} the vapour pressure is \qty{25.04}{kPa} [@lemmon2026]. With \qty{10}{mL} of water and the full pull, $100.80\,V_\mathrm{d}/(V_\mathrm{d} + 50) = 25.04$ gives $V_\mathrm{d} = \qty{16.5}{mL}$. Fill part of the bottle with glass beads or epoxy, so that less air is trapped. The air in the tube counts too, so keep it short.
+:::
+
+::: answer exr:phs-lab-two
+(a) \qty{2.308}{MJ/kg}. (b) \qty{2.296}{MJ/kg}. (c) Both lie within 0.5 percent of the data, like the fit. The other four rows show the scatter, which gives the error, and test that the points lie on a line.
+:::
+
+::: solution exr:phs-lab-two
+(a) With $T_1 = \qty{363.35}{K}$, $p_1 = \qty{67.94}{kPa}$, $T_2 = \qty{351.05}{K}$ and $p_2 = \qty{41.95}{kPa}$,
+$$ L = \frac{R}{M}\,\frac{\ln(p_1/p_2)}{1/T_2 - 1/T_1} = 461.52 \times \frac{0.48215}{9.6430 \times 10^{-5}} = \qty{2.308e6}{J/kg} . $$
+
+(b) With \qty{362.45}{K} and \qty{350.15}{K} the difference of $1/T$ grows to $9.6919 \times 10^{-5}$, and $L = \qty{2.296e6}{J/kg}$.
+
+(c) The fit gave \qty{2.31(2)}{MJ/kg}, and the data give \qty{2.298}{MJ/kg}. Two rows give a number, but no way to judge it. One bad reading among them would move $L$ by several percent, and nothing would show it. Six rows give the scatter about the line, \qty{0.29}{\%}, and so the error of the slope.
 :::

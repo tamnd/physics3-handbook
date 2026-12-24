@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-13-exr-stretch.py in Vietnamese.
+'$T_\mathrm{r} = 0.95$': '$T_\mathrm{r} = 0{,}95$'
+'$0.75$': '$0{,}75$'
+'Three isotherms of the van der Waals equation, the reduced pressure from minus 1 to 1.5 against the reduced volume from 0.4 to 3. At a reduced temperature of 0.95 the loop stays above zero. At 27 over 32 its minimum touches zero at two thirds. At 0.75 the minimum lies below zero, at about minus 0.8, and that part is shaded.': 'Ba đường đẳng nhiệt của phương trình van der Waals, áp suất rút gọn từ âm 1 tới 1,5 theo thể tích rút gọn từ 0,4 tới 3. Ở nhiệt độ rút gọn 0,95, chỗ uốn nằm trên số không. Ở 27 phần 32, cực tiểu của nó chạm số không tại hai phần ba. Ở 0,75, cực tiểu nằm dưới số không, vào khoảng âm 0,8, và phần ấy được tô màu.'

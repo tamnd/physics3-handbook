@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/exercises.md
-source_hash: "dead5396"
+source_hash: "237d1f36"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,4 +78,46 @@ Một hạt có khối lượng $M = m\,\mu L$ treo ở đầu dưới sợi xí
 
 ::: figure fig:stl-exr-bead {fig=f4-08-exr-bead width=0.8}
 Sợi xích treo có một hạt ở đầu dưới, như trong @exr:stl-bead. (a) Mode thứ nhất khi $m = 1$ (màu nhấn) và dạng thử thẳng (nét đứt). (b) Giá trị chính xác của $\lambda_1 L$ (màu nhấn) và cận theo dạng thử thẳng $(1/2 + m)/(1/3 + m)$ (nét đứt) theo tỉ số khối lượng $m$ từ $0$ tới $10$; cả hai giảm dần về $1$, tức con lắc đơn.
+:::
+
+## Các mode đa thức
+
+::: exercise exr:stl-legendre-p3 {level=1 kind=computation}
+(a) Thay $P_3 = \tfrac{1}{2}(5x^3 - 3x)$ vào @eq:stl-legendre và tìm giá trị riêng của nó. (b) Tìm ba không điểm của $P_3$, và kiểm tra rằng chúng nằm xen giữa các không điểm $\pm 0{,}3400$ và $\pm 0{,}8611$ của $P_4$. (c) Chứng tỏ rằng $P_3$ và $P_1$ trực giao với hàm trọng $1$.
+:::
+
+::: exercise exr:stl-laguerre {level=1 kind=computation}
+(a) Kiểm tra rằng $L_2 = \tfrac{1}{2}(x^2 - 4x + 2)$ là nghiệm của $xX'' + (1 - x)X' + \lambda X = 0$ với $\lambda = 2$. (b) Chứng tỏ rằng $L_1$ và $L_2$ trực giao với hàm trọng $e^{-x}$ trên $0 < x < \infty$. Dùng $\int_0^\infty x^n e^{-x}\,\mathrm{d}x = n!$. (c) Tìm hai không điểm của $L_2$.
+:::
+
+::: exercise exr:stl-gram-legendre {level=2 kind=derivation}
+(a) Làm cho $x^3$ trực giao với $1$, $x$ và $x^2$ theo hàm trọng $1$ trên $-1 < x < 1$, như trong @ex:stl-gram. Tích phân chồng nào bằng không nhờ tính đối xứng? (b) Nhân kết quả với một hệ số để nó bằng $1$ tại $x = 1$, rồi so với $P_3$. (c) Làm lại (a) với hàm trọng $e^{-x^2}$ trên cả trục số, rồi so với $H_3$. (d) Vì sao hai đáp số chỉ khác nhau ở hệ số của $x$?
+:::
+
+## Phép bắn
+
+::: exercise exr:stl-secant {level=2 kind=computation}
+Quy tắc cát tuyến thay phép chia đôi bằng không điểm của đường thẳng đi qua hai phát bắn gần nhất (@fig:stl-exr-secant). (a) Với sợi xích trơn, phát bắn lệch $+0{,}11543$ tại $\Lambda = 1{,}2$ và $-0{,}10041$ tại $\Lambda = 1{,}7$. Tìm $\Lambda$ kế tiếp. (b) Các phát bắn sau đó cho $1{,}443777$ và $1{,}445812$, với độ lệch $8{,}7 \times 10^{-4}$ và $-6{,}5 \times 10^{-6}$. Sai số giảm bao nhiêu lần sau mỗi bước? (c) Cần bao nhiêu bước cát tuyến, và bao nhiêu lần chia đôi, để sai số xuống dưới $10^{-8}$? (d) Khi nào quy tắc cát tuyến có thể hỏng ở chỗ phép chia đôi không hỏng?
+:::
+
+::: figure fig:stl-exr-secant {fig=f4-08-exr-secant width=0.8}
+Quy tắc cát tuyến của @exr:stl-secant cho sợi xích trơn. Độ lệch $X(1)$ theo $\Lambda$ từ $1{,}1$ đến $1{,}8$ (màu nhấn), hai phát bắn tại $1{,}2$ và $1{,}7$ (chấm tròn), và đường thẳng qua chúng (nét đứt), cắt trục không tại $1{,}4674$. Giá trị riêng thật $1{,}4458$ nằm hơi lệch về bên trái.
+:::
+
+::: exercise exr:stl-shoot-bead {level=3 kind=computation}
+Xét sợi xích của @ex:stl-shoot-bead, với hạt nặng bằng cả sợi xích. (a) Các phát bắn tại $\Lambda = 10$ và $\Lambda = 20$ cắt trục không một lần và hai lần trên sợi xích. Điều đó cho biết gì về $\lambda_2 L$? (b) Phép chia đôi cho $\lambda_2 L = 16{,}660$. Tìm $f_2$ khi $L = \qty{80}{cm}$, và tỉ số $f_2/f_1$. (c) Ở mode 2, sợi xích đung đưa rộng gấp tới $3{,}75$ lần hạt, và nút của nó nằm cao hơn hạt \qty{4.85}{cm}. Giải thích vì sao hạt gần như đứng yên. (d) Vì sao tỉ số $f_2/f_1$ lớn hơn nhiều so với sợi xích trơn?
+:::
+
+## Bài thực hành
+
+::: exercise exr:stl-lab-g {level=2 kind=computation}
+Dùng các số khung hình mẫu của @sec:stl-chain-lab. (a) Khớp đường thẳng $T^2 = sL + b$ với năm điểm, để tung độ gốc $b$ tự do. Tìm $g$ từ $s$ với $\lambda_1 L = 1{,}4458$. (b) Một bạn dùng định luật con lắc $T = 2\pi\sqrt{L/g}$ với cùng hệ số góc. Bạn ấy được $g$ bằng bao nhiêu, và vì sao giá trị đó sai đúng $1{,}4458$ lần? (c) Mỗi chiều dài đều bị đo ngắn đi \qty{5}{mm}. Trong $s$ và $b$, đại lượng nào thay đổi, và giá trị $g$ nào vẫn đáng tin?
+:::
+
+::: exercise exr:stl-lab-node {level=2 kind=computation}
+Các không điểm của mode $n$ trên sợi xích nằm ở chỗ $\lambda_n x$ bằng một trong các giá trị riêng nhỏ hơn $\lambda_k L$ (@fig:stl-exr-node). (a) Chứng minh điều này từ dạng $S(\lambda_n x)$ và điều kiện tại móc. (b) Tìm hai nút của mode 3 trên sợi xích dài \qty{80}{cm}. (c) Tìm $f_3$, và nhịp đặt cho máy đếm nhịp để tay đẩy mỗi nhịp một lần mà dựng được mode 3. (d) Vì sao quay mode 3 khó hơn mode 2?
+:::
+
+::: figure fig:stl-exr-node {fig=f4-08-exr-node width=0.8}
+Các nút của sợi xích trong @exr:stl-lab-node, với độ cao hướng lên trên trang. Mode 2 (nét đứt) cắt trục không tại $0{,}1898\,L$, còn mode 3 (màu nhấn) tại $0{,}0772\,L$ và $0{,}4069\,L$. Mỗi nút của một mode nằm ở chỗ $\lambda_n x$ bằng một giá trị riêng nhỏ hơn.
 :::

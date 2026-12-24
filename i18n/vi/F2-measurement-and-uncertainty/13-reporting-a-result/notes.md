@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Bernard Welch đưa ra số bậc tự do gần đúng của một tổ hợp các phương sai vào năm 1947 [@welch1947]. Ông mở rộng phép so sánh hai giá trị trung bình sang trường hợp nhiều phương sai khác nhau. Franklin Satterthwaite đã tìm ra cùng công thức đó một năm trước, cho các ước lượng của các thành phần phương sai [@satterthwaite1946]. GUM tiếp nhận nó năm 1993 cho hệ số phủ của một bảng ngân sách [@jcgm2008gum]. Phụ lục năm 2008 của GUM về phương pháp Monte Carlo cho các khoảng phủ mà không cần $k$ nào [@jcgm2008mc].
+Bernard Welch đưa ra số bậc tự do gần đúng của một tổ hợp các phương sai vào năm 1947 [@welch1947]. Ông mở rộng phép so sánh hai giá trị trung bình sang trường hợp nhiều phương sai khác nhau. Franklin Satterthwaite đã tìm ra cùng công thức đó một năm trước, cho các ước lượng của các thành phần phương sai [@satterthwaite1946]. GUM tiếp nhận nó năm 1993 cho hệ số phủ của một bảng ngân sách [@jcgm2008gum]. Bản bổ sung năm 2008 của GUM về phương pháp Monte Carlo cho các khoảng phủ mà không cần $k$ nào [@jcgm2008mc].
 :::
 
 ## Đi tiếp về đâu

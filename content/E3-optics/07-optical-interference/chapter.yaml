@@ -1,0 +1,7 @@
+title: Interference
+budget: 29  # the first budget of the plan; the draft build sets it when the chapter is complete
+concepts: [two-beam-interference, fringe-visibility, wavefront-division, amplitude-division, thin-film-interference, newtons-rings, anti-reflection-coating]
+figures: [e3-07-opening, e3-07-predict, e3-07-phasors, e3-07-two-beam, e3-07-phase-jumps, e3-07-young, e3-07-white-fringes, e3-07-lloyd, e3-07-young-table, e3-07-film-rays, e3-07-film-colours, e3-07-wedge, e3-07-newton, e3-07-coating, e3-07-exr-cliff, e3-07-exr-hair]
+sims: []
+data: [cie-vlambda, refractive-index]
+sources: [hecht2017, pedrotti2017, young1802, young1804, newton1704, lloyd1837, cie2019, schott2014nbk7, dodge1984, polyanskiy2024, wyman2013]

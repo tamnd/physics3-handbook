@@ -1,0 +1,63 @@
+# B1, chapter 6, fig:cok-hotspots. The heating in the plane of the plate of a model oven 29 cm wide, from the two
+# modes (2, 4, 1) and (4, 2, 1) of sec:cok-microwave, after Vollmer (2004), as figs/B1/b1-06-hotspots.py. The food
+# fills the turntable, a disc of radius 13 cm (a model value). The reader turns the turntable off or on and sets
+# the angle that it has turned. The map shows the heating that each part of the food has had, darker where hotter;
+# the right panel shows it along a diameter of the food, with the mean round each circle dashed. The readout gives
+# the spread of the heating over the food, sigma/mean, and the hottest part over the mean.
+inputs:
+  - key: tt
+    label:
+      en: "Turntable: off (0) or on (1)"
+      vi: "Đĩa xoay: tắt (0) hay bật (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: ang
+    label:
+      en: "Angle turned (°)"
+      vi: "Góc đã quay (°)"
+    min: 0
+    max: 90
+    step: 1
+    start: 30
+readout:
+  - key: sp
+    label:
+      en: "spread, <var>σ</var>/mean"
+      vi: "độ chênh, <var>σ</var>/trung bình"
+    unit: "%"
+    digits: 0
+  - key: pm
+    label:
+      en: "hottest/mean"
+      vi: "nóng nhất/trung bình"
+    unit: ""
+    digits: 2
+say:
+  fixed:
+    en: "Without the turntable the pattern stays put: the food under the hot spots heats, the food between them much less."
+    vi: "Không có đĩa xoay, hình mẫu đứng yên: thức ăn dưới các chỗ nóng nóng lên, thức ăn giữa chúng nóng ít hơn nhiều."
+  zero:
+    en: "The turntable has not turned yet, so the food has had the hot spots as without it."
+    vi: "Đĩa xoay chưa quay, nên thức ăn nhận các chỗ nóng như khi không có đĩa xoay."
+  part:
+    en: "The turntable has turned {ang}°: each hot spot is smeared along an arc."
+    vi: "Đĩa xoay đã quay {ang}°: mỗi chỗ nóng bị trải ra dọc một cung tròn."
+  ring:
+    en: "The pattern of the model repeats after a quarter turn, so each part of the food has had the mean round its circle; the centre stays cold."
+    vi: "Hình mẫu của mô hình lặp lại sau một phần tư vòng, nên mỗi phần thức ăn đã nhận giá trị trung bình dọc vòng tròn của nó; giữa đĩa vẫn nguội."
+# sec:cok-microwave: 16 hot spots without the turntable; with it, food on one circle heats alike and the middle stays
+# cold. H(x, y) does not change when the plate turns by 90° about the centre, so at 90° the map is the mean round
+# each circle: the spread falls from 69 % to 29 % of the mean, the value of the mean round each circle.
+checks:
+  - in: {tt: 0, ang: 45}
+    out: {sp: 68.87846166055907, pm: 2.0966898764222592, say: fixed}
+  - in: {tt: 1, ang: 0}
+    out: {sp: 68.87846166055907, pm: 2.0966898764222592, say: zero}
+  - in: {tt: 1, ang: 10}
+    out: {sp: 65.92680706940992, pm: 2.0575031988049255, say: part}
+  - in: {tt: 1, ang: 45}
+    out: {sp: 38.98912561094666, pm: 1.869487122100752, say: part}
+  - in: {tt: 1, ang: 90}
+    out: {sp: 28.622714589364662, pm: 1.2338486125303552, say: ring}

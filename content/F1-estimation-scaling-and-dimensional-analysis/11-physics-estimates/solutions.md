@@ -28,6 +28,18 @@ title: Solutions
 3. $B \approx \qty{1.6e-19}{J}/(\qty{3e-10}{m})^{3} = \qty{5.9e9}{Pa}$.
 :::
 
+::: answer chk:phe-energy
+1. $\qty{1.7e7}{J/kg}/\qty{9.6e6}{J/kg} = 1.8$, so each group of 10 u gives about 1.8 eV.
+2. $v = \qty{13.9}{m/s}$, so $\frac{1}{2}mv^{2} = \qty{96}{kJ}$. That is the energy of $\qty{96e3}{J}/\qty{3.0e7}{J/kg} = \qty{3.2}{g}$ of butter.
+3. $mgh/t = 70 \times 9.8 \times 1000\ \unit{J}/\qty{7200}{s} = \qty{95}{W}$, about the power of the food of a day.
+:::
+
+::: answer chk:phe-drops-lab
+1. $\qty{2.45}{g}/100 = \qty{24.5}{mg}$.
+2. $\gamma = \qty{0.0728}{N/m} \times 23.0/37.6 = \qty{0.0445}{N/m}$.
+3. The part of the drop that stays on the tip is nearly the same for both liquids, so it cancels in the ratio. Each mass by itself is low by this unknown part.
+:::
+
 ## Exercises
 
 ::: answer exr:phe-bond-numbers
@@ -190,4 +202,104 @@ With $g = GM/R^{2}$, this is $\rho g h R/(R + h)$.
 (c) The parabola is at $-1.68$ eV at $r = \qty{0.3}{nm}$, so $\frac{1}{2}k\,(\qty{0.05}{nm})^{2} = \qty{0.32}{eV}$ and $k = \qty{256}{eV/nm^2}$. Then $k/d = \qty{1020}{eV/nm^3}$, which is $\qty{1.6e11}{Pa}$.
 
 (d) The ratio is 8. The stiffness is the force for a small change of the distance, and the curvature at the bottom gives it. The depth gives it only if the width of the well is about $d$. This well is narrow: its width is half of $d$, so the curvature is larger than $E_\mathrm{b}/d^{2}$.
+:::
+
+::: answer exr:phe-chocolate
+(a) About 800 m. (b) Five bars, for 3450 m.
+:::
+
+::: solution exr:phe-chocolate
+(a) The work is a quarter of the energy, $0.25 \times \qty{2.2e6}{J} = \qty{5.5e5}{J}$. The height is $\qty{5.5e5}{J}/(70 \times 9.81\ \unit{N}) = \qty{801}{m}$.
+
+(b) From 5400 m to the top at 8849 m is 3450 m. That is 4.3 times 801 m, so the climber needs five bars. Cold and the thin air make the real need much larger.
+:::
+
+::: answer exr:phe-phone
+(a) $\qty{5.4e4}{J}$ and $\qty{1.2e6}{J/kg}$. (b) 2.2 times the AA cell, 36 times less than petrol. (c) About 0.12 eV.
+:::
+
+::: solution exr:phe-phone
+(a) $\qty{15}{W.h} = 15 \times \qty{3600}{J} = \qty{5.4e4}{J}$. For each kilogram it is $\qty{5.4e4}{J}/\qty{0.045}{kg} = \qty{1.2e6}{J/kg}$.
+
+(b) The AA cell has $\qty{5.4e5}{J/kg}$, so the battery of the phone has 2.2 times more. Petrol has $\qty{4.3e7}{J/kg}$, 36 times more than the battery.
+
+(c) By @eq:phe-chem-rule, $\qty{1.2e6}{J/kg}/\qty{9.6e6}{J/kg} = 0.12$ eV for each group of 10 u. A battery also carries a case, a liquid and the metals that hold the charge, so it is far below the energy of its bonds.
+:::
+
+::: answer exr:phe-stairs
+(a) About 330 W. (b) The model gives about 1200 W at 6 s. (c) About 1.3 kW.
+:::
+
+::: solution exr:phe-stairs
+(a) The height is $20 \times \qty{0.17}{m} = \qty{3.4}{m}$. The work is $60 \times 9.81 \times 3.4\ \unit{J} = \qty{2000}{J}$, and the power is $\qty{2000}{J}/\qty{6}{s} = \qty{333}{W}$.
+
+(b) @fig:phe-power gives $250 + 20000/(6 + 15)\ \unit{W} = \qty{1200}{W}$ at 6 s. The person may not run at full effort. The legs also lift and swing in each step, and the body moves forward, so the muscles do more work than $mgh$. The model is also for a bicycle, not for a stair.
+
+(c) With a quarter of the energy of food as work, the food gives $\qty{333}{W}/0.25 = \qty{1.3}{kW}$.
+:::
+
+::: answer exr:phe-brakes
+(a) About 54 K. (b) The discs get too hot unless they cool between the stops.
+:::
+
+::: solution exr:phe-brakes
+(a) The kinetic energy is $\qty{5.8e5}{J}$, from @sec:phe-energy. The four discs have $4 \times 6 \times 450\ \unit{J/K} = \qty{10800}{J/K}$. The rise is $\qty{5.8e5}{J}/\qty{10800}{J/K} = \qty{54}{K}$.
+
+(b) Ten stops without cooling give about 540 K. The discs would glow, and the brakes lose their grip when they are too hot. On a long hill a driver uses a low gear, so that the engine takes a part of the energy.
+:::
+
+::: answer exr:phe-sun-mass
+(a) $\qty{4.26e9}{kg}$ each second. (b) $\qty{1.3e27}{kg}$, or $6.8 \times 10^{-4}$ of its mass. (c) They agree within the round values: 0.71 % of a tenth of the mass is $\qty{1.4e27}{kg}$.
+:::
+
+::: solution exr:phe-sun-mass
+(a) Each second the Sun gives $\qty{3.83e26}{J}$. By $E = mc^{2}$ this is the mass $\qty{3.83e26}{J}/(\qty{3.00e8}{m/s})^{2} = \qty{4.26e9}{kg}$.
+
+(b) 10 billion years are $\qty{3.16e17}{s}$. The mass is $\qty{4.26e9}{kg/s} \times \qty{3.16e17}{s} = \qty{1.3e27}{kg}$. As a part of $\qty{1.99e30}{kg}$ it is $6.8 \times 10^{-4}$.
+
+(c) The Sun burns a tenth of its mass, $\qty{2.0e29}{kg}$, and 0.71 % of it becomes energy, $\qty{1.4e27}{kg}$. This is the mass of (b), since the light carries away the mass that the reactions lose. The two differ only because 10.5 billion years are not 10.
+:::
+
+::: answer exr:phe-kelvin
+(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) About $\qty{6.0e14}{s}$, or 19 million years. (c) The geologists: the nuclear reactions in the Sun were not known in Kelvin's time.
+:::
+
+::: hint exr:phe-kelvin
+The shell has the mass $4\pi\rho r^{2}\,\mathrm{d}r$. It falls onto the ball inside it and frees $G(\frac{4}{3}\pi\rho r^{3})(4\pi\rho r^{2}\,\mathrm{d}r)/r$. Integrate from 0 to $R$, and write the result with $M$.
+:::
+
+::: solution exr:phe-kelvin
+(a) The shell falls onto the ball of mass $\frac{4}{3}\pi\rho r^{3}$ and frees
+$$ \mathrm{d}E = \frac{G \cdot \frac{4}{3}\pi\rho r^{3} \cdot 4\pi\rho r^{2}\,\mathrm{d}r}{r} = \frac{16}{3}\pi^{2}G\rho^{2} r^{4}\,\mathrm{d}r . $$
+From 0 to $R$ the integral is $\frac{16}{15}\pi^{2}G\rho^{2}R^{5}$. With $M = \frac{4}{3}\pi\rho R^{3}$, $M^{2} = \frac{16}{9}\pi^{2}\rho^{2}R^{6}$, so the energy is $\frac{9}{15}GM^{2}/R = \frac{3}{5}GM^{2}/R$. For the Sun it is $0.6 \times \const{G} \times (\qty{1.99e30}{kg})^{2}/\qty{6.96e8}{m} = \qty{2.3e41}{J}$.
+
+(b) $\qty{2.3e41}{J}/\qty{3.83e26}{W} = \qty{6.0e14}{s}$, or 19 million years. The Sun is denser in its centre than a uniform ball. So the real energy of gravity is a little larger, but not by a factor of 100.
+
+(c) The geologists were right: rocks on the Earth are about 4 billion years old. The Sun burns hydrogen by nuclear reactions, and nobody knew of these in Kelvin's time. His estimate was right for the fuel that he knew of. It shows that an estimate can be correct and still miss a source of energy.
+:::
+
+::: answer exr:phe-eye-drops
+(a) About 270 drops. (b) About 530 drops. (c) Small drops give a small dose, and the eye holds little liquid.
+:::
+
+::: solution exr:phe-eye-drops
+(a) 10 mL of a liquid like water has a mass of 10 g. With 37.6 mg for one drop, the bottle gives $\qty{10}{g}/\qty{37.6}{mg} = 266$ drops.
+
+(b) By Tate's law the mass is in proportion to $r$, so the drops have half the mass, and the bottle gives about 530 drops.
+
+(c) The eye holds only some tens of milligrams of liquid. A larger drop runs out onto the face, and a smaller drop gives a smaller dose for each drop.
+:::
+
+::: answer exr:phe-alcohol
+(a) $\qty{12.0}{mg}$, with a standard error of 0.09 mg. (b) $\qty{0.0233}{N/m}$, within $\qty{0.0003}{N/m}$. (c) Yes. (d) The mass of the drop in Tate's law has no density in it.
+:::
+
+::: solution exr:phe-alcohol
+(a) The three runs give 11.9 mg, 12.2 mg and 12.0 mg for one drop. The mean is 12.03 mg, the standard deviation 0.15 mg, and the standard error $0.15/\sqrt{3} = \qty{0.09}{mg}$.
+
+(b) From one tip the masses are in the ratio of the surface tensions, so $\gamma = \qty{0.0728}{N/m} \times 12.03/37.6 = \qty{0.0233}{N/m}$. The two masses have parts of their errors of 0.7 % and 0.9 %. Together they give 1.1 %, or $\qty{0.0003}{N/m}$.
+
+(c) $\qty{0.023}{N/m}$ is within about one standard error of $\qty{0.0233}{N/m}$, so the two agree.
+
+(d) Tate's law sets the weight equal to the pull of the surface, $mg = 2\pi r \gamma$. The density does not come in, since the law gives a mass and not a volume. The density changes the volume of the drop, and so a little the part that stays on the tip.
 :::

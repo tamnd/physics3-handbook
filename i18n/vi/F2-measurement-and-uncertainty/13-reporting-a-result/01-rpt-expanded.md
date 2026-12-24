@@ -12,7 +12,7 @@ Một bảng ngân sách kết thúc với một độ bất định chuẩn t�
 
 GUM lập khoảng đó bằng cách kéo giãn $u_\mathrm{c}$ theo một hệ số:
 $$ U = k\, u_\mathrm{c}(y) , \qquad y - U \le Y \le y + U . $$ {#eq:rpt-expanded}
-Ở đây $y$ là ước lượng và $Y$ là đại lượng cần đo. VIM gọi $U$ là độ bất định mở rộng, tích của một độ bất định chuẩn tổng hợp với một hệ số lớn hơn một [@jcgm2012vim]. Hệ số $k$ đó là **hệ số phủ**. Khoảng từ $y - U$ đến $y + U$ là một khoảng phủ (@sec:mcp-coverage), và xác suất để nó chứa giá trị là xác suất phủ $p$ của nó. Một báo cáo cho $U$, $k$ và $p$ cùng nhau, vì $U$ không có nghĩa gì nếu thiếu hai đại lượng kia [@jcgm2008gum].
+Ở đây $y$ là ước lượng và $Y$ là đại lượng đo. VIM gọi $U$ là độ bất định mở rộng, tích của một độ bất định chuẩn tổng hợp với một hệ số lớn hơn một [@jcgm2012vim]. Hệ số $k$ đó là **hệ số phủ**. Khoảng từ $y - U$ đến $y + U$ là một khoảng phủ (@sec:mcp-coverage), và xác suất để nó chứa giá trị là xác suất phủ $p$ của nó. Một báo cáo cho $U$, $k$ và $p$ cùng nhau, vì $U$ không có nghĩa gì nếu thiếu hai đại lượng kia [@jcgm2008gum].
 
 Mối liên hệ giữa $k$ và $p$ đến từ phân bố của đầu ra. Với một đầu ra chuẩn, $p = \operatorname{erf}(k/\sqrt{2})$, quy tắc đứng sau @eq:dis-gaussian-fractions. Vậy $k = 1$, 2 và 3 cho 68,27; 95,45 và 99,73 phần trăm. Một xác suất phủ đúng 95 phần trăm cần $k = 1{,}960$, và 99 phần trăm cần $k = 2{,}576$. Phần lớn các phòng thí nghiệm và giấy chứng nhận dùng $k = 2$ và nói "khoảng 95 phần trăm".
 
@@ -42,7 +42,7 @@ Chương 7 cho con lắc của Chương 5 ước lượng $g = \qty{9.808494}{m/
 
 GUM đòi hỏi một phát biểu không để người đọc phải đoán điều gì [@jcgm2008gum]. Với cột mốc, phát biểu đó như sau. "$g = (9{,}808 \pm 0{,}039)\ \mathrm{m/s^2}$, trong đó số sau $\pm$ là độ bất định mở rộng $U = k u_\mathrm{c}$. Nó dựa trên $u_\mathrm{c} = \qty{0.019}{m/s^2}$ và $k = 2$. Khoảng được ước tính có xác suất phủ khoảng 95 phần trăm." Một dạng ngắn hơn giữ nguyên các dữ kiện: $g = (9{,}808 \pm 0{,}039)\ \mathrm{m/s^2}$, $k = 2$, $p \approx 95$ phần trăm.
 
-Dấu $\pm$ thuộc về độ bất định mở rộng. GUM khuyên không dùng nó cho một độ bất định chuẩn, vì người đọc hiểu $\pm$ là một khoảng có xác suất cao. Chương 1 đã hứa chỉ ra rắc rối của câu "sai số là $\pm 3$ g" (@sec:msr-error-uncertainty). 3 g đó có thể là một độ bất định chuẩn, một độ bất định mở rộng với $k = 2$, hay một giới hạn sai số. Nó cũng có thể là một sai số xác suất, như trong các bài báo cũ của Chương 12. Các cách hiểu đó chứa giá trị với khoảng 68, 95, 100 và 50 phần trăm. Một câu cho phép bốn nghĩa, và chỉ người viết biết nghĩa nào là nghĩa định nói.
+Dấu $\pm$ thuộc về độ bất định mở rộng. GUM khuyên không dùng nó cho một độ bất định chuẩn, vì người đọc hiểu $\pm$ là một khoảng có xác suất cao. Chương 1 đã hứa chỉ ra rắc rối của câu "sai số là $\pm 3$ g" (@sec:msr-error-uncertainty). 3 g đó có thể là một độ bất định chuẩn, một độ bất định mở rộng với $k = 2$, hay một giới hạn sai số. Nó cũng có thể là một sai số xác suất, như trong các bài báo cũ của Chương 12. Các cách hiểu đó chứa giá trị với khoảng 68, 95, 100 và 50 phần trăm. Một câu cho phép bốn nghĩa, và chỉ người viết biết mình muốn nói nghĩa nào.
 
 ::: check chk:rpt-expanded
 1. Một giấy chứng nhận hiệu chuẩn cho $U = \qty{0.06}{mm}$ với $k = 2$. Bạn đưa độ bất định chuẩn nào vào bảng ngân sách của mình?
