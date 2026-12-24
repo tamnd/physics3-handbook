@@ -1,7 +1,7 @@
 ---
 title: Ête lẽ ra phải làm gì
 source: content/R1-special-relativity/01-the-problem/04-gal-ether-wind.md
-source_hash: "fd56c7bb"
+source_hash: "07068db1"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Chu kì của ánh sáng bằng bước sóng chia cho tốc độ, $\qty{550e-9
 *Kiểm tra.* Năm 1887 không đồng hồ nào đo được \qty{0.37}{fs}, và ngày nay cũng ít đồng hồ làm được. Nhưng hai chùm sáng gặp nhau sau hai chuyến đi tự so sánh độ trễ của chúng mà không tốn gì. Độ trễ một phần năm chu kì làm hệ vân giao thoa của chúng dịch đi một phần năm vân. Xoay dụng cụ $90^\circ$ thì hai nhánh đổi chỗ cho nhau, nên hệ vân phải dịch gấp đôi, 0,40 vân.
 :::
 
-Chính ánh sáng là đồng hồ. Hai chùm sáng rời ngọn đèn cùng pha và trở về lệch nhau một phần năm chu kì tạo nên một hệ dải sáng và dải tối, các vân giao thoa, dịch đi một phần năm vân. E3, Chương 7, giải thích cách giao thoa kế Michelson tách một chùm sáng thành hai, gửi chúng dọc theo hai nhánh rồi đưa chúng gặp lại nhau; R1 dùng kết quả và không trình bày lại dụng cụ. Độ dịch vân 0,40 vân khi xoay dụng cụ là dễ thấy. Michelson và Morley chế tạo dụng cụ để thấy nó năm 1887, và Phần còn lại của chương này kể họ đã tìm thấy gì.
+Chính ánh sáng là đồng hồ. Hai chùm sáng rời ngọn đèn cùng pha và trở về lệch nhau một phần năm chu kì tạo nên một hệ dải sáng và dải tối, các vân giao thoa, dịch đi một phần năm vân. E3, Chương 7, giải thích cách giao thoa kế Michelson tách một chùm sáng thành hai, gửi chúng dọc theo hai nhánh rồi đưa chúng gặp lại nhau; R1 dùng kết quả và không trình bày lại dụng cụ. Độ dịch vân 0,40 vân khi xoay dụng cụ là dễ thấy. Michelson và Morley chế tạo dụng cụ để thấy nó năm 1887, và phần còn lại của chương này kể họ đã tìm thấy gì.
 
 ::: check chk:gal-ether-wind
 1. Thuyền chạy với tốc độ \qty{5}{m/s} so với nước trên dòng sông chảy với tốc độ \qty{3}{m/s}. Hãy tìm thời gian đi và về trên quãng \qty{200}{m} dọc sông và ngang sông.

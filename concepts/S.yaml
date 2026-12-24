@@ -595,3 +595,37 @@
     vi: thời gian bay
   home: S15/01-forces-at-an-angle/05-fan-launch-angle
   prerequisites: [projectile, launch-angle]
+- id: work-s15
+  term:
+    en: work
+    vi: công
+  home: S15/02-work-done-by-a-force/01-wrk-force-and-distance
+  prerequisites: [force-s14, displacement-s14]
+- id: joule
+  term:
+    en: joule
+    vi: jun
+  forms:
+    en: [joules]
+  home: S15/02-work-done-by-a-force/01-wrk-force-and-distance
+  prerequisites: [work-s15]
+- id: positive-and-negative-work
+  term:
+    en: negative work
+    vi: công âm
+  home: S15/02-work-done-by-a-force/02-wrk-angle
+  prerequisites: [work-s15, component-of-a-force]
+- id: net-work
+  term:
+    en: net work
+    vi: tổng công
+  home: S15/02-work-done-by-a-force/03-wrk-net-work
+  prerequisites: [work-s15, net-force-s14]
+- id: work-from-a-graph
+  term:
+    en: force against distance graph
+    vi: đồ thị lực theo quãng đường
+  forms:
+    en: [force against distance graphs]
+  home: S15/02-work-done-by-a-force/04-wrk-graphs
+  prerequisites: [work-s15, hookes-law-s14]

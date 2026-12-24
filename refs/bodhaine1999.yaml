@@ -1,0 +1,12 @@
+key: bodhaine1999
+type: article
+authors: [Barry A. Bodhaine, Norman B. Wood, Ellsworth G. Dutton, James R. Slusser]
+title: On Rayleigh optical depth calculations
+journal: Journal of Atmospheric and Oceanic Technology
+volume: 16
+number: 11
+year: 1999
+pages: 1854-1861
+doi: "10.1175/1520-0426(1999)016<1854:ORODC>2.0.CO;2"
+open: true
+note: Careful values of the Rayleigh optical depth of the whole atmosphere at each wavelength, with a fitting formula. B1 Chapter 10 takes from it the optical depth of about 0.1 at 550 nm.
