@@ -1,0 +1,10 @@
+key: grandinetti2025
+type: web
+authors: [P. J. Grandinetti]
+title: "Chapter 3: Kinetic Theory of Gases (lecture notes of Chemistry 4300)"
+publisher: Ohio State University
+year: 2025
+url: https://www.grandinetti.org/teaching/physical/resources/LectureCh3.pdf
+accessed: 2026-12-23
+open: true
+note: "Page 26 draws the two plots of Miller and Kusch again, as vector graphics. The data set miller-kusch-1955 of T1 Chapter 14 holds the points. The unit of the speed on the axes is printed too small by a factor of the square root of 2."

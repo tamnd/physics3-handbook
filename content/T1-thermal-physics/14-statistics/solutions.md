@@ -36,6 +36,21 @@ title: Solutions
 5. Nitrogen. Its molecules are heavier and slower, so their speeds share a smaller range. The area is the same, and the curve must be higher.
 :::
 
+::: answer chk:stt-miller-kusch
+1. The speed goes with the rate of turning, so $400 \times 3000/1667 = \qty{720}{m/s}$.
+2. An atom flies straight, but the groove winds. Before the atom reaches the end it meets the wall of the groove.
+3. The speeds go as $\sqrt T$, so the factor is $\sqrt{500/450} = 1.054$.
+4. Fast atoms reach the slit more often, which gives a factor of $v$. The band of speeds that a groove passes is wider for fast atoms, which gives another one.
+5. $v_\mathrm{m} = \sqrt{4 \times 8.314 \times 900/0.2044} = \qty{383}{m/s}$.
+:::
+
+::: answer chk:stt-beads-lab
+1. The law expects $240\,e^{-(20/11.7)^2} = 13$, and $6 + 3 + 1 = 10$ were counted. The scatter is about $\sqrt{13} = 3.6$, so the two agree.
+2. $0.90/0.0667 = \qty{13.5}{cm/s}$.
+3. Nothing. Both speeds double, and their ratio stays 1.128.
+4. Without the hand the beads get no new energy. They lose what they have by rolling and in hits, so later frames show slower beads.
+:::
+
 ## Exercises
 
 ::: answer exr:stt-six-coins
@@ -242,4 +257,91 @@ That is $E = \qty{8.9e-20}{J} = \qty{0.56}{eV}$, or $6446/300 = 21$ times $k_\ma
 (c) From 298 to \qty{277}{K} the rate falls by the factor
 $$ \exp\left[6446\left(\frac{1}{277} - \frac{1}{298}\right)\right] = e^{1.64} = 5.2 . $$
 The milk keeps about five days. The germs in it are alive and more complicated than one reaction, but the estimate is close to what your fridge can do.
+:::
+
+::: answer exr:stt-drum
+(a) \qty{1580}{m/s}. (b) 6300. (c) From about 1500 to \qty{1660}{m/s}. (d) 3160.
+:::
+
+::: solution exr:stt-drum
+(a) $v_\mathrm{m} = \sqrt{4 \times 8.314 \times 300/0.004003} = \qty{1579}{m/s}$.
+
+(b) $\varphi = 6.0° = 0.1047$ in radians. @eq:stt-selector gives $\omega = 1579 \times 0.1047/0.25 = \qty{661}{rad/s}$. Divide by $2\pi$ and multiply by 60, and it is 6300 turns per minute.
+
+(c) The angle may be from $5.7°$ to $6.3°$. The speeds that pass lie from $1579 \times 6.0/6.3 = \qty{1504}{m/s}$ to $1579 \times 6.0/5.7 = \qty{1662}{m/s}$. This is a band of 10 %.
+
+(d) At a quarter of the temperature all speeds are halved. So 3160 turns per minute are enough.
+:::
+
+::: answer exr:stt-stern
+(a) \qty{534}{m/s}. His result was 22 % larger. (c) \qty{617}{m/s}, and his result is 5 % larger. (d) It gets colder.
+:::
+
+::: hint exr:stt-stern
+For (b), use the integrals $\int_0^\infty u^3e^{-u^2}\,\mathrm{d}u = \tfrac12$ and $\int_0^\infty u^5e^{-u^2}\,\mathrm{d}u = 1$.
+:::
+
+::: solution exr:stt-stern
+(a) With $T = \qty{1234}{K}$, $v_\mathrm{rms} = \sqrt{3 \times 8.314 \times 1234/0.1079} = \qty{534}{m/s}$. The ratio is $650/534 = 1.22$.
+
+(b) With $u = v/v_\mathrm{p}$ the mean of $u^2$ in the beam is
+$$ \frac{\int_0^\infty u^5e^{-u^2}\,\mathrm{d}u}{\int_0^\infty u^3e^{-u^2}\,\mathrm{d}u} = \frac{1}{1/2} = 2 . $$
+So the mean of $v^2$ is $2v_\mathrm{p}^2 = 4k_\mathrm{B}T/m$, and the mean kinetic energy is $2k_\mathrm{B}T$.
+
+(c) $\sqrt{4 \times 8.314 \times 1234/0.1079} = \qty{617}{m/s}$, and $650/617 = 1.05$. The factor of $v$ explains most of the gap. The rest may come from the temperature, for Stern did not measure it well. Silver at \qty{1370}{K} would give \qty{650}{m/s}.
+
+(d) Each atom that leaves takes $2k_\mathrm{B}T$ with it on average, but the gas has only $\tfrac32k_\mathrm{B}T$ for each atom. So the mean energy of those that stay falls, and the gas gets colder.
+:::
+
+::: answer exr:stt-exponent
+(b) $n = 4.05$ from both. (c) 6.9 and 3.4.
+:::
+
+::: hint exr:stt-exponent
+For (a), find where the slope is zero. It gives $v_\mathrm{m}^2 = \tfrac12nv_\mathrm{p}^2$. For (b), take the logarithm of both sides.
+:::
+
+::: solution exr:stt-exponent
+(a) The slope of $v^ne^{-v^2/v_\mathrm{p}^2}$ is zero where $n/v = 2v/v_\mathrm{p}^2$, so $v_\mathrm{m}^2 = \tfrac12nv_\mathrm{p}^2$. Then $v^2/v_\mathrm{p}^2 = \tfrac12ny^2$. Divide by the value at the peak:
+$$ \frac{I}{I_\mathrm{m}} = y^n e^{-\frac12ny^2 + \frac12n} = \left(y^2e^{1 - y^2}\right)^{n/2} . $$
+
+(b) The logarithm gives $n = 2\ln(I/I_\mathrm{m})/(\ln y^2 + 1 - y^2)$. At $y = 0.477$ it is $2 \times (-1.433)/(-0.708) = 4.05$. At $y = 1.514$ it is $2 \times (-0.936)/(-0.463) = 4.05$. One point from each side of the peak gives the same power.
+
+(c) For $n = 3$ it is $20 \times e^{-0.708 \times 1.5} = 6.9$, and for $n = 5$ it is 3.4. The measured 4.77 is far from both.
+
+(d) At $y = 1$ the bracket is $e^0 = 1$, and any power of 1 is 1. All the curves touch at the peak, so only the flanks can tell them apart.
+:::
+
+::: answer exr:stt-tray
+(a) 1.8 % and 0.74 %. (b) About \qty{27}{cm/s}. (c) $5 \times 10^{16}$ K.
+:::
+
+::: hint exr:stt-tray
+For (b), at which speed does the law expect one bead out of 240 to be faster? For (c), the mean of $\tfrac12mv^2$ in a plane is $k_\mathrm{B}T$, one half for each direction.
+:::
+
+::: solution exr:stt-tray
+(a) In the plane the fraction above $v$ is $e^{-v^2/v_\mathrm{p}^2}$, and $v_\mathrm{p} = v_\mathrm{rms}$. Twice this speed gives $e^{-4} = 0.018$. In space $2v_\mathrm{rms} = 2.45\,v_\mathrm{p}$, and @eq:stt-tail gives $F(2.45) = 0.0074$.
+
+(b) $240\,e^{-u^2} = 1$ gives $u = \sqrt{\ln 240} = 2.34$, so the speed is $2.34 \times 11.7 = \qty{27}{cm/s}$. In @tbl:stt-lab the fastest bead has between 28 and \qty{32}{cm/s}.
+
+(c) The mean energy is $\tfrac12 \times 1.0 \times 10^{-4} \times 0.117^2 = \qty{6.8e-7}{J}$. This is $k_\mathrm{B}T$, so $T = 6.8 \times 10^{-7}/(1.381 \times 10^{-23}) = \qty{5e16}{K}$.
+
+(d) That number describes only how the beads run about, as if each bead were one molecule. The atoms inside the beads are at the temperature of your room. If all of the energy of its flight went into a bead as heat, the bead would warm by a few millionths of a kelvin.
+:::
+
+::: answer exr:stt-neon-leak
+(a) The light kind, by a factor of 1.049. (b) 49. (c) No.
+:::
+
+::: hint exr:stt-neon-leak
+How often an atom reaches a hole depends on its mean speed. At each wall the ratio of the two kinds is multiplied by the same factor.
+:::
+
+::: solution exr:stt-neon-leak
+(a) The number of atoms that reach a hole in a second is proportional to $vf(v)$, summed over all speeds, and this sum is $\bar{v}$. At one temperature $\bar{v}$ goes as $1/\sqrt M$. So the light atoms leak faster by $\sqrt{22.0/20.0} = 1.049$.
+
+(b) A share of 99 % means 99 light atoms for each heavy one. After $j$ walls the ratio is $9.8 \times 1.049^j$. So $j = \ln(99/9.8)/\ln 1.0488 = 48.5$, and it takes 49 walls.
+
+(c) No. Heat speeds up both kinds by the same factor, and the ratio stays $\sqrt{22.0/20.0}$. More gas would leak in a second, but its mixture would be the same.
 :::

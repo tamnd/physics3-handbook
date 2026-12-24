@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/14-statistics/exercises.md
-source_hash: "e34751a1"
+source_hash: "50221d33"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,4 +66,28 @@ Tốc độ trong bốn khí hiếm ở \qty{300}{K}, cho @exr:stt-name-the-gas.
 
 ::: exercise exr:stt-reaction {level=2 kind=estimation}
 Người nấu bếp và nhà hoá học có một quy tắc: gần nhiệt độ phòng, nhiều phản ứng chạy nhanh khoảng gấp đôi khi ấm thêm \qty{10}{K}. Giả sử một phản ứng chỉ xảy ra khi một va chạm mang tới năng lượng $E$, và tốc độ phản ứng tỉ lệ với thừa số Boltzmann $e^{-E/(k_\mathrm{B}T)}$. (a) $E$ nào làm tốc độ phản ứng tăng gấp đôi từ 300 lên \qty{310}{K}? Viết nó theo electronvôn, và so sánh với $k_\mathrm{B}T$. (b) Thừa số Boltzmann ở \qty{300}{K} bằng bao nhiêu? (c) Sữa chua đi trong một ngày ở \qty{25}{°C}. Nó giữ được bao lâu trong tủ lạnh ở \qty{4}{°C}, nếu cùng $E$ ấy đúng cho nó?
+:::
+
+## Chùm nguyên tử và hạt cườm
+
+::: exercise exr:stt-drum {level=1 kind=computation}
+Một cái trống có $L = \qty{0.25}{m}$ và các rãnh quấn một góc $\varphi = 6{,}0°$. Heli, $M = \qty{4.003}{g/mol}$, đi ra từ một bình ở \qty{300}{K}. (a) Đỉnh phía sau trống nằm ở tốc độ nào? (b) Khi đó trống phải quay bao nhiêu vòng trong một phút? (c) Các rãnh cho một nguyên tử lọt qua nếu góc lệch không quá $0{,}30°$. Ở tốc độ quay này, những tốc độ nào lọt qua? (d) Bình được làm lạnh xuống \qty{75}{K}. Bây giờ đỉnh nằm ở bao nhiêu vòng trong một phút?
+:::
+
+::: exercise exr:stt-stern {level=2 kind=derivation}
+Năm 1920, Otto Stern đo tốc độ của các nguyên tử bạc, $M = \qty{107.9}{g/mol}$, rời khỏi một sợi dây nóng. Ông tìm được khoảng \qty{650}{m/s}. Ông coi bạc ở đúng điểm nóng chảy của nó, \qty{961}{°C} [@toennies2011]. (a) Tìm tốc độ căn quân phương trong một chất khí bạc ở nhiệt độ này. Kết quả của ông lệch bao nhiêu? (b) Trong một chùm, các tốc độ phân bố như $v^3e^{-v^2/v_\mathrm{p}^2}$. Chứng tỏ rằng động năng trung bình của các nguyên tử trong chùm là $2k_\mathrm{B}T$. (c) Tìm tốc độ căn quân phương trong chùm, và so với kết quả của ông. (d) Một chất khí rò qua một lỗ nhỏ vào chân không, và không có nhiệt truyền vào. Phần khí ở lại ấm lên hay lạnh đi?
+:::
+
+::: exercise exr:stt-exponent {level=2 kind=data}
+Số mũ của $v$ trong @eq:stt-beam có đúng là bốn, như phép đếm nói không? Giả sử cường độ thay đổi như $v^n e^{-v^2/v_\mathrm{p}^2}$. (a) Chứng tỏ rằng với $y = v/v_\mathrm{m}$, đường cong là
+$$ \frac{I}{I_\mathrm{m}} = \left(y^2e^{1 - y^2}\right)^{n/2} . $$
+(b) Lần đo 57 của Miller và Kusch có $I = 4{,}77$ ở $y = 0{,}477$ và $I = 7{,}84$ ở $y = 1{,}514$, với $I_\mathrm{m} = 20$. Tìm $n$ từ mỗi điểm. (c) Điểm thứ nhất sẽ là bao nhiêu nếu $n = 3$, và nếu $n = 5$? (d) Vì sao một điểm ở gần $y = 1$ không cho biết gì về $n$?
+:::
+
+::: exercise exr:stt-tray {level=2 kind=estimation}
+Các hạt cườm của @lab:stt-beads tuân theo @eq:stt-lab-plane với $v_\mathrm{rms} = \qty{11.7}{cm/s}$. (a) Bao nhiêu phần trong số chúng nhanh hơn gấp đôi tốc độ này? Với một chất khí trong không gian thì tỉ lệ ấy là bao nhiêu? (b) Ước lượng tốc độ cao nhất trong 240 hạt. (c) Mỗi hạt có khối lượng \qty{0.10}{g}. Một chất khí trong mặt phẳng phải ở nhiệt độ nào để mỗi hạt của nó có năng lượng trung bình như thế? (d) Vì sao cái khay không phát sáng?
+:::
+
+::: exercise exr:stt-neon-leak {level=2 kind=estimation}
+Neon có hai loại nguyên tử thường gặp, với 20,0 và \qty{22.0}{g/mol}. Trong không khí, cứ mỗi nguyên tử nặng có 9,8 nguyên tử nhẹ. Neon rò qua một cái vách có những lỗ rất nhỏ vào một bình rỗng. (a) Loại nào rò nhanh hơn, và theo thừa số nào? (b) Người ta cho một ít khí đi qua, rồi cho một ít của phần ấy qua vách kế tiếp, và cứ thế. Cần bao nhiêu vách để 99 % số nguyên tử thuộc loại nhẹ? (c) Thừa số ấy có lớn hơn không nếu chất khí nóng hơn?
 :::

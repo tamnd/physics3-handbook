@@ -863,6 +863,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the intensity of a beam of gamma rays, or the current of the thoron chamber'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the intensity of the beam at the detector'
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -1279,6 +1282,10 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the angular speed of the turning mirror; the angular frequency of light'
+  # E1 Electricity and Magnetism, chapter 13
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the angular speed of the drum'
   # E1 Electricity and Magnetism, chapter 13
   - latex: 'c'
     meaning: the speed of light in vacuum
@@ -1803,6 +1810,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the distance from the slits to the screen'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the length of the drum'
       # R1 Special Relativity
       - scope: R1
         meaning: 'a length'
@@ -3145,6 +3155,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the polar angle around the nucleus'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the angle by which a groove winds around the drum'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -3222,6 +3235,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the speed of the particle far from the nucleus'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the speed that the drum passes'
   - latex: 'E'
     meaning: the energy of the oscillator
     volume: M2
@@ -3507,6 +3523,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the phase difference of two beams'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'half the angle of the width of a groove'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -8264,6 +8283,14 @@ symbols:
   - latex: 'v_\mathrm{p}'
     macro: 'v_\mathrm{p}'
     meaning: 'the most likely speed of a molecule'
+    volume: T1
+  - latex: 'v_\mathrm{m}'
+    macro: 'v_\mathrm{m}'
+    meaning: 'the speed at the peak of the intensity behind the drum'
+    volume: T1
+  - latex: 'I_\mathrm{m}'
+    macro: 'I_\mathrm{m}'
+    meaning: 'the intensity at the peak of a beam'
     volume: T1
   - latex: 'q_\mathrm{A}'
     macro: 'q_\mathrm{A}'

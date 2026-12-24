@@ -16,6 +16,10 @@ In 1876 Josef Loschmidt, a friend of Boltzmann, asked a hard question. The laws 
 Boltzmann never wrote the equation on his gravestone in that form. Max Planck did, when he counted the ways to share energy among oscillators in 1900. He also gave the constant its name $k$ and its first value [@planck1901]. In Planck's count the steps of energy would not shrink to zero, and quantum physics began.
 :::
 
+::: note {for=history}
+Otto Stern made the first direct test in Frankfurt in 1920 [@stern1920]. He heated a platinum wire with silver on it in a vacuum. Silver atoms flew through narrow slits to a cold plate, and the slits and the plate turned together around the wire. While an atom was on its way the plate moved on, so the spot of silver was shifted. Stern found about \qty{650}{m/s} and had expected 534. Einstein told him what was missing: fast atoms pass a slit more often. Stern printed the correction in the same year, and it brought the two numbers close together [@toennies2011]. He won the Nobel Prize in 1943, for other work with beams.
+:::
+
 ## Where it goes
 
 Volume T2 is built on the Boltzmann factor. It finds the energy, the entropy and the heat capacity of a system from one sum over its states. Volume Q1 follows Planck and Einstein from the count to the quantum. The same tail that lets hydrogen leave the Earth also lights the Sun, where only the fastest nuclei in the tail can fuse. Volume A2 tells that story.
