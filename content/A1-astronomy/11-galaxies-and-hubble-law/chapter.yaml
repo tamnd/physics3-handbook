@@ -1,5 +1,5 @@
 title: Galaxies and the Hubble law
-budget: 54
+budget: 50
 concepts: [cepheid-variable, period-luminosity-relation, standard-candle, spiral-galaxy, elliptical-galaxy, local-group, galaxy-cluster, hubble-law, hubble-constant, hubble-time, distance-ladder]
 figures: [a1-11-opening, a1-11-debate, a1-11-andromeda-finder, a1-11-light-curve, a1-11-leavitt, a1-11-pl-gaia, a1-11-andromeda-distance, a1-11-tuning-fork, a1-11-local-group, a1-11-cosmic-web, a1-11-exr-leavitt, a1-11-exr-period, a1-11-exr-local, a1-11-slipher, a1-11-hubble1929, a1-11-hubble-vs-modern, a1-11-modern-law, a1-11-raisin, a1-11-ladder, a1-11-snia-curves, a1-11-h0-history, a1-11-sdss-spectrum, a1-11-lab-fit, a1-11-exr-phillips, a1-11-exr-halpha, a1-11-exr-pulls]
 sims: [hubblefit]
