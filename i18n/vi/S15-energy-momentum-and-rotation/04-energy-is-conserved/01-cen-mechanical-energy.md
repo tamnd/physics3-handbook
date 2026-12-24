@@ -1,7 +1,7 @@
 ---
 title: Cơ năng
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/01-cen-mechanical-energy.md
-source_hash: "00000000"
+source_hash: "126f1081"
 translator: agent
 reviewed_by: ""
 ---

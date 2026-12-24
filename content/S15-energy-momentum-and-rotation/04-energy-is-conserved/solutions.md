@@ -241,7 +241,7 @@ On the slope, $F_N = m g \cos\theta$. A slope of length $L$ covers a level dista
 
 (d) On the slope, $\Delta E_\text{th} = \mu_k m g \cos\theta \times L$. The product $L \cos\theta$ is the level distance $x$ of the slope, so $\Delta E_\text{th} = \mu_k m g x$. On the run-out, $\Delta E_\text{th} = \mu_k m g d$. She is at rest at both ends, so all of $m g h$ becomes thermal energy:
 $$ \mu_k m g (x + d) = m g h , \quad x + d = \frac{h}{\mu_k} . $$
-The mass and the angle cancel. Here $\qty{12.36}{m} / 0.060 = \qty{206}{m}$, and $\qty{38.0}{m} + \qty{168}{m}$ agrees. She starts to slide only if $\mu_k < \tan\theta$.
+The mass and the angle cancel. Here $h / \mu_k = \qty{12.36}{m} / 0.060 = \qty{206}{m}$. The level distance of the slope is $x = \qty{40.0}{m} \times \cos 18.0^\circ = \qty{38.0}{m}$, and $\qty{38.0}{m} + \qty{168}{m}$ agrees. She starts to slide only if $\mu_k < \tan\theta$.
 
 (e) She still stops \qty{206.0}{m} from the start, measured on the level. The new slope covers $\qty{12.36}{m} / \tan 30^\circ = \qty{21.4}{m}$ on the level. So she stops $\qty{206.0}{m} - \qty{21.4}{m} = \qty{185}{m}$ from its foot.
 :::
@@ -317,7 +317,7 @@ At a turning point $K = 0$, so $E = m g h$. Use the first and the last rows for 
 
 (b) Over ten swings, the loss is $\qty{102.81}{mJ} - \qty{82.40}{mJ} = \qty{20.41}{mJ}$, with an error of $2 \times \qty{1.18}{mJ} = \qty{2.4}{mJ}$. In one swing, that is $\qty{2.04}{mJ} \pm \qty{0.24}{mJ}$. The best straight line through all six points gives \qty{2.03}{mJ}, which agrees.
 
-(c) $\cos\theta_0 = 1 - \qty{0.0524}{m} / \qty{0.800}{m} = 0.9345$, so $\theta_0 = \qty{20.9}{°}$. In the same way, $\theta_{10} = \qty{18.6}{°}$. The mean is \qty{19.75}{°}. In one full swing the bob goes four times through that angle, so the path is $4 \times (19.75^\circ / 360^\circ) \times 2\pi \times \qty{0.800}{m} = \qty{1.103}{m}$.
+(c) $\cos\theta_0 = 1 - \qty{0.0524}{m} / \qty{0.800}{m} = 0.9345$, so $\theta_0 = \qty{20.9}{°}$. In the same way, $\theta_{10} = \qty{18.6}{°}$. The mean is \qty{19.75}{°}. In one full swing the bob turns through that angle four times, out and back on each side, so the path is $4 \times (19.75^\circ / 360^\circ) \times 2\pi \times \qty{0.800}{m} = \qty{1.103}{m}$.
 
 (d) The energy taken is the force times the path. So $F = \qty{2.04}{mJ} / \qty{1.103}{m} = \qty{1.85}{mN}$. That is $\qty{1.85}{mN} / \qty{1.962}{N} = 0.00094$ of the weight.
 

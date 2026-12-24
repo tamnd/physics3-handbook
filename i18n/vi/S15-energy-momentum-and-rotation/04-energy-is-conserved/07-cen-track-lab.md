@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: con lắc trong Tracker"
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/07-cen-track-lab.md
-source_hash: "00000000"
+source_hash: "3e75bc4a"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lực hay năng lượng?
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/06-cen-choosing.md
-source_hash: "00000000"
+source_hash: "4c06ae7b"
 translator: agent
 reviewed_by: ""
 ---

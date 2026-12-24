@@ -1,7 +1,7 @@
 ---
 title: Tàu lượn siêu tốc
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/02-cen-roller-coaster.md
-source_hash: "00000000"
+source_hash: "b811530f"
 translator: agent
 reviewed_by: ""
 ---

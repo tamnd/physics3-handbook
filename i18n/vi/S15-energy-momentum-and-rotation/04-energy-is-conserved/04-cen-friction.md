@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát và nhiệt năng
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/04-cen-friction.md
-source_hash: "00000000"
+source_hash: "e2aca9db"
 translator: agent
 reviewed_by: ""
 ---

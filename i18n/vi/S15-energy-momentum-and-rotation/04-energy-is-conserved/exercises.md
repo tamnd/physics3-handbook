@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/exercises.md
-source_hash: "00000000"
+source_hash: "c77609be"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,12 +46,12 @@ Toa tàu lượn \qty{600}{kg} đi qua điểm A với tốc độ \qty{4.0}{m/s
 Bảo tàng có con lắc với dây kim loại dài \qty{20.0}{m} và quả nặng \qty{28}{kg}. Ở mỗi điểm quay lui, dây hợp với phương thẳng đứng góc \qty{3.0}{°}. Lấy hệ là quả nặng, dây và Trái Đất, với mức không ở điểm thấp nhất. (a) Dùng @eq:cen-pendulum-height để tìm độ cao của quả nặng so với điểm thấp nhất khi quả nặng ở điểm quay lui. (b) Tìm thế năng trọng trường của quả nặng ở đó. (c) Tìm tốc độ của quả nặng ở điểm thấp nhất. (d) Nam châm dưới sàn đẩy nhẹ quả nặng trong mỗi lần dao động. Vì sao bảo tàng cần nam châm đó?
 :::
 
-::: exercise exr:cen-peg (Cái chốt dưới điểm treo) {level=2 kind=computation}
-Quả nặng \qty{0.50}{kg} treo trên sợi dây dài \qty{1.20}{m}. Cái chốt nhô ra từ tường, ở ngay dưới điểm treo \qty{0.90}{m}, như trong thí nghiệm của Galileo (@sec:cen-pendulum). Quả nặng được kéo sang bên tới khi sợi dây hợp với phương thẳng đứng góc \qty{40}{°}. Rồi quả nặng được thả từ trạng thái đứng yên, @fig:cen-exr-peg. Khi quả nặng đi qua điểm thấp nhất, sợi dây vướng vào cái chốt. Lấy hệ là quả nặng, sợi dây, cái chốt và Trái Đất, với mức không ở điểm thấp nhất. (a) Tìm độ cao của quả nặng lúc thả và tốc độ của quả nặng ở điểm thấp nhất. (b) Quả nặng dừng lại trong chốc lát ở phía bên kia. Tìm góc giữa đoạn dây ngắn và phương thẳng đứng lúc đó. (c) Nếu không có cái chốt, sợi dây sẽ đạt góc bao nhiêu ở phía bên kia? (d) Khối lượng của quả nặng có làm thay đổi các đáp số của bạn không, và vì sao?
+::: exercise exr:cen-peg (Cái đinh dưới điểm treo) {level=2 kind=computation}
+Quả nặng \qty{0.50}{kg} treo trên sợi dây dài \qty{1.20}{m}. Cái đinh nhô ra từ tường, ở ngay dưới điểm treo \qty{0.90}{m}, như trong thí nghiệm của Galileo (@sec:cen-pendulum). Quả nặng được kéo sang bên tới khi sợi dây hợp với phương thẳng đứng góc \qty{40}{°}. Rồi quả nặng được thả từ trạng thái đứng yên, @fig:cen-exr-peg. Khi quả nặng đi qua điểm thấp nhất, sợi dây vướng vào cái đinh. Lấy hệ là quả nặng, sợi dây, cái đinh và Trái Đất, với mức không ở điểm thấp nhất. (a) Tìm độ cao của quả nặng lúc thả và tốc độ của quả nặng ở điểm thấp nhất. (b) Quả nặng dừng lại trong chốc lát ở phía bên kia. Tìm góc giữa đoạn dây ngắn và phương thẳng đứng lúc đó. (c) Nếu không có cái đinh, sợi dây sẽ đạt góc bao nhiêu ở phía bên kia? (d) Khối lượng của quả nặng có làm thay đổi các đáp số của bạn không, và vì sao?
 :::
 
 ::: figure fig:cen-exr-peg {fig=s15-04-exr-peg width=0.9}
-Con lắc ở @exr:cen-peg lúc thả, với cái chốt ở dưới điểm treo \qty{0.90}{m}. Quả nặng vẽ nét đứt treo ở điểm thấp nhất, nơi sợi dây chạm cái chốt.
+Con lắc ở @exr:cen-peg lúc thả, với cái đinh ở dưới điểm treo \qty{0.90}{m}. Quả nặng vẽ nét đứt treo ở điểm thấp nhất, nơi sợi dây chạm cái đinh.
 :::
 
 ::: exercise exr:cen-gate (Tốc độ ở điểm thấp nhất từ cổng quang) {level=2 kind=data}

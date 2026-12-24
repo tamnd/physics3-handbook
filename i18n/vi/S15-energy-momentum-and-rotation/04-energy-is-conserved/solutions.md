@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/solutions.md
-source_hash: "00000000"
+source_hash: "7eddb8a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -179,7 +179,7 @@ Vậy $v = \sqrt{2 \times \qty{11984.63}{J} / \qty{70}{kg}} = \qty{18.5}{m/s}$.
 ::: solution exr:cen-peg
 (a) Theo @eq:cen-pendulum-height, $h = \qty{1.20}{m} \times (1 - \cos 40^\circ) = \qty{0.28075}{m} \approx \qty{0.281}{m}$. Vậy $v = \sqrt{2 \times \const{g} \times \qty{0.28075}{m}} = \qty{2.35}{m/s}$.
 
-(b) Cái chốt không chuyển động, nên không thực hiện công, và lực căng vẫn không thực hiện công. Vậy quả nặng lên tới cùng độ cao, \qty{0.28075}{m}. Phần ngắn của sợi dây dài $\qty{1.20}{m} - \qty{0.90}{m} = \qty{0.30}{m}$. Vậy $\qty{0.30}{m} \times (1 - \cos\phi) = \qty{0.28075}{m}$, cho $\cos\phi = 0{,}0642$ và $\phi = \qty{86.3}{°}$.
+(b) Cái đinh không chuyển động, nên không thực hiện công, và lực căng vẫn không thực hiện công. Vậy quả nặng lên tới cùng độ cao, \qty{0.28075}{m}. Phần ngắn của sợi dây dài $\qty{1.20}{m} - \qty{0.90}{m} = \qty{0.30}{m}$. Vậy $\qty{0.30}{m} \times (1 - \cos\phi) = \qty{0.28075}{m}$, cho $\cos\phi = 0{,}0642$ và $\phi = \qty{86.3}{°}$.
 
 (c) Quả nặng lên tới cùng độ cao, nên sợi dây lại hợp với phương thẳng đứng góc \qty{40}{°}.
 
@@ -245,7 +245,7 @@ Trên mặt dốc, $F_N = m g \cos\theta$. Mặt dốc dài $L$ trải ra một 
 
 (d) Trên mặt dốc, $\Delta E_\text{th} = \mu_k m g \cos\theta \times L$. Tích $L \cos\theta$ là khoảng cách nằm ngang $x$ của mặt dốc, nên $\Delta E_\text{th} = \mu_k m g x$. Trên đoạn tuyết phẳng, $\Delta E_\text{th} = \mu_k m g d$. Chị đứng yên ở cả hai đầu, nên toàn bộ $m g h$ trở thành nhiệt năng:
 $$ \mu_k m g (x + d) = m g h , \quad x + d = \frac{h}{\mu_k} . $$
-Khối lượng và góc bị triệt tiêu. Ở đây $\qty{12.36}{m} / 0{,}060 = \qty{206}{m}$, và $\qty{38.0}{m} + \qty{168}{m}$ khớp với kết quả đó. Chị chỉ bắt đầu trượt được nếu $\mu_k < \tan\theta$.
+Khối lượng và góc bị triệt tiêu. Ở đây $h / \mu_k = \qty{12.36}{m} / 0{,}060 = \qty{206}{m}$. Khoảng cách theo phương ngang của dốc là $x = \qty{40.0}{m} \times \cos 18{,}0^\circ = \qty{38.0}{m}$, và $\qty{38.0}{m} + \qty{168}{m}$ khớp với kết quả đó. Chị chỉ bắt đầu trượt được nếu $\mu_k < \tan\theta$.
 
 (e) Chị vẫn dừng cách điểm xuất phát \qty{206.0}{m}, đo theo phương nằm ngang. Mặt dốc mới trải ra $\qty{12.36}{m} / \tan 30^\circ = \qty{21.4}{m}$ theo phương nằm ngang. Vậy chị dừng cách chân dốc mới $\qty{206.0}{m} - \qty{21.4}{m} = \qty{185}{m}$.
 :::
@@ -321,7 +321,7 @@ Khối lượng và góc bị triệt tiêu. Ở đây $\qty{12.36}{m} / 0{,}060
 
 (b) Qua mười lần dao động, năng lượng mất đi là $\qty{102.81}{mJ} - \qty{82.40}{mJ} = \qty{20.41}{mJ}$, với sai số $2 \times \qty{1.18}{mJ} = \qty{2.4}{mJ}$. Trong một lần dao động, đó là $\qty{2.04}{mJ} \pm \qty{0.24}{mJ}$. Đường thẳng khớp nhất qua cả sáu điểm cho \qty{2.03}{mJ}, khớp với kết quả trên.
 
-(c) $\cos\theta_0 = 1 - \qty{0.0524}{m} / \qty{0.800}{m} = 0{,}9345$, nên $\theta_0 = \qty{20.9}{°}$. Tương tự, $\theta_{10} = \qty{18.6}{°}$. Giá trị trung bình là \qty{19.75}{°}. Trong một dao động toàn phần, quả nặng quét qua góc đó bốn lần, nên đường đi là $4 \times (19{,}75^\circ / 360^\circ) \times 2\pi \times \qty{0.800}{m} = \qty{1.103}{m}$.
+(c) $\cos\theta_0 = 1 - \qty{0.0524}{m} / \qty{0.800}{m} = 0{,}9345$, nên $\theta_0 = \qty{20.9}{°}$. Tương tự, $\theta_{10} = \qty{18.6}{°}$. Giá trị trung bình là \qty{19.75}{°}. Trong một dao động toàn phần, quả nặng quét qua góc đó bốn lần, ra và về ở mỗi bên, nên đường đi là $4 \times (19{,}75^\circ / 360^\circ) \times 2\pi \times \qty{0.800}{m} = \qty{1.103}{m}$.
 
 (d) Năng lượng bị lấy đi bằng lực nhân đường đi. Vậy $F = \qty{2.04}{mJ} / \qty{1.103}{m} = \qty{1.85}{mN}$. Lực này bằng $\qty{1.85}{mN} / \qty{1.962}{N} = 0{,}00094$ trọng lượng.
 

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về năng lượng
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/08-cen-misconceptions.md
-source_hash: "00000000"
+source_hash: "f6f139c7"
 translator: agent
 reviewed_by: ""
 ---

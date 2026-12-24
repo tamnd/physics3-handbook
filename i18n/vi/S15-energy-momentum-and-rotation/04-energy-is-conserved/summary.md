@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/04-energy-is-conserved/summary.md
-source_hash: "00000000"
+source_hash: "05c2a96b"
 translator: agent
 reviewed_by: ""
 ---
