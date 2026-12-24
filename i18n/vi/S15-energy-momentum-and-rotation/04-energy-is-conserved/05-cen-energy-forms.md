@@ -16,7 +16,7 @@ Thả quả bóng cao su xuống sàn cứng và xem quả bóng nảy. Quả b�
 - thế năng trọng trường $U_g$, năng lượng của vật và Trái Đất, phụ thuộc vào độ cao của vật;
 - thế năng đàn hồi $U_s$, năng lượng của lò xo, dây chun hay quả bóng bị kéo giãn hoặc bị nén;
 - nhiệt năng $E_\text{th}$, năng lượng của chuyển động hỗn loạn của các hạt trong vật, tăng khi vật ấm lên;
-- năng lượng hóa học, năng lượng do nhiên liệu, thức ăn và tế bào cơ chứa, mà phản ứng hóa học có thể giải phóng.
+- năng lượng hóa học, năng lượng chứa trong nhiên liệu, thức ăn và tế bào cơ, mà phản ứng hóa học giải phóng được.
 
 Ba kho đầu là các kho của Chương 3, và tổng của chúng là cơ năng (@eq:cen-mechanical). Chương này chỉ theo dõi năng lượng hóa học bằng lời, nên không cần kí hiệu cho nó. Kho là tên gọi một phần năng lượng của hệ, không phải một vật riêng nằm trong hệ. Cùng những jun ấy có thể được tính vào $U_g$ ở thời điểm này và vào $K$ ở thời điểm sau.
 

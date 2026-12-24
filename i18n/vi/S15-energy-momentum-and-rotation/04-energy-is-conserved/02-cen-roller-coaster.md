@@ -18,7 +18,7 @@ Tàu lượn siêu tốc ở @fig:cen-opening với bốn điểm được đán
 
 Ở B, trên mặt đất, thế năng bằng không, và toàn bộ năng lượng là động năng. Ở C toa cao \qty{25}{m}, nên $U_g$ bằng $25/40$ tổng, và $K$ giữ $15/40$ còn lại. Ở D, cao \qty{18}{m}, toa chuyển động nhanh hơn ở C, vì toa thấp hơn. Cột $E_\text{th}$ để trống ở mọi điểm, vì trong mô hình này không có gì cọ xát. Tổng các cột không bao giờ thay đổi.
 
-Trong hình động của @fig:cen-coaster, bạn vẽ đường ray bằng cách kéo các điểm, và các cột cùng tốc độ thay đổi theo toa.
+Trong hình động của @fig:cen-coaster, các thanh trượt đặt độ cao của đồi C và đồi D và di chuyển toa, còn các cột và tốc độ thay đổi theo toa.
 
 ## Tốc độ trên đồi thứ hai
 

@@ -14,7 +14,7 @@ The roller coaster of @fig:cen-opening with four marked points, and the bars of 
 
 At B, on the ground, the potential energy is zero, and all of the energy is kinetic. At C the cart is \qty{25}{m} up, so $U_g$ is $25/40$ of the total, and $K$ holds the other $15/40$. At D, \qty{18}{m} up, the cart moves faster than at C, since it is lower. The bar of $E_\text{th}$ stays empty at every point, because nothing rubs in this model. The total of the bars never changes.
 
-In the moving version of @fig:cen-coaster, you draw the track by dragging points, and the bars and the speed follow the cart.
+In the moving version of @fig:cen-coaster, sliders set the heights of hills C and D and move the cart, and the bars and the speed follow it.
 
 ## The speed on the second hill
 

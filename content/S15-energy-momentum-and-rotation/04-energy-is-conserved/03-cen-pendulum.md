@@ -45,14 +45,14 @@ Check: at $\theta = 0$ the bob hangs at rest, $h = 0$ and $v_2 = 0$. At $\theta 
 The pendulum of @ex:cen-pendulum at the release, at the angle $\theta$ from the vertical, and at its lowest point, drawn dashed. The bob at the release is $L\cos\theta$ below the support, so it is $h$ above the lowest point.
 :::
 
-## Galileo's pegged pendulum
+## Galileo's pendulum with a nail
 
 Galileo tested this rise with a nail in a wall, @fig:cen-galileo [@galileo1638, Third Day, pp. 169 to 172]. He hung a lead ball of one or two ounces on a fine thread, four to six feet long, from a nail A. He drew a level line CD on the wall. Let go from C, the ball swung through B, its lowest point, and rose almost to D. He put the small shortfall down to the air and the string.
 
 What happens if a nail catches the thread on the way up? Galileo drove a second nail at E, on the line AB. As the ball passed B, the thread caught on E, and the ball swung on a shorter arc, BG. It still rose to the line CD. With the nail lower, at F, the ball swung on the arc BI and again stopped on CD. If the nail was so low that the rest of the thread could not reach CD, the thread wound itself round the nail.
 
 ::: figure fig:cen-galileo {fig=s15-04-galileo width=0.6}
-Galileo's pegged pendulum, redrawn from his figure. The ball, let go from C, swings through B. A nail at E or at F catches the thread, and the ball rises on a shorter arc. Each arc ends on the level line CD.
+Galileo's pendulum with a nail, redrawn from his figure. The ball, let go from C, swings through B. A nail at E or at F catches the thread, and the ball rises on a shorter arc. Each arc ends on the level line CD.
 :::
 
 Galileo used the experiment to support his rule that a body gains the same speed in falling through the same height, whatever its path. In the language of energy, the ball reaches B with the speed of a drop from the line CD. After B it rises until all of its kinetic energy is potential energy again, at the same height. The shape of the arc does not change that height. In the same way, the shape of a slide does not change the speed at the bottom.
