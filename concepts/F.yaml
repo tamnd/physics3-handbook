@@ -1203,9 +1203,11 @@
 - id: membrane-mode
   term:
     en: membrane mode
+    vi: mode của màng
   forms:
     en: [membrane modes]
-  home: F4/10-bessel
+    vi: [các mode của màng]
+  home: F4/10-bessel/03-bsl-drum
   prerequisites: [mode-shape]
 - id: airy-resolution-limit
   term:
