@@ -79,6 +79,11 @@ OV_V3 = math.sqrt(100**2 + 60**2)
 assert abs(OV_D1 - OV_D2) < 1e-6 and f(OV_D1, ".0f") == "208333"
 assert (f(OV_K[80], ".0f"), f(OV_K[100], ".0f")) == ("370370", "578704") and f(OV_V3, ".1f") == "116.6"
 
+# the rise of K for the first and the last 20 km/h (part d)
+OV_FIRST20 = kin(OV_M, 20 * KMH)
+OV_LAST20 = kin(OV_M, 120 * KMH) - OV_K[100]
+assert (f(OV_FIRST20 / 1000, ".1f"), f(OV_LAST20 / 1000, ".1f")) == ("23.1", "254.6")
+
 # ---- PUSH ----
 PU_F, PU_D, PU_M1, PU_M2 = 2.0, 0.50, 0.25, 1.00
 PU_K = PU_F * PU_D
@@ -103,6 +108,10 @@ assert [f(p, ".1f") for p in HC_PRED] == ["6.0", "13.5", "24.0", "37.5", "54.0",
 # the 20 mph row could be 5.5 to 6.5 m: the 70 mph prediction then runs from 67.4 to 79.6 m
 HC_LOHI = [d * (70 / 20) ** 2 for d in (5.5, 6.5)]
 assert [f(x, ".1f") for x in HC_LOHI] == ["67.4", "79.6"]
+
+# with the speeds of the table, rounded to 0.01 m/s, the forces round the same
+_vr = [8.94, 13.41, 17.88, 22.35, 26.82, 31.29]
+assert [f(kin(HC_M, v) / d / 1000, ".1f") for v, d in zip(_vr, HC_BRAKE)] == ["10.0", "9.6", "10.0", "9.9", "9.8", "9.8"]
 
 # ---- WET ----
 WE_M, WE_V, WE_DRY, WE_WET = 1300.0, 30.0, 9000.0, 4500.0
@@ -253,6 +262,18 @@ FO_DSUM = [FO_M * v * FO_DV + FO_M * G * FO_DY for _, _, v, *_ in FO_ROWS]
 FO_LOSS_HIT = FO_M * G * fo_fallen(FO_THIT) - kin(FO_M, fo_speed(FO_THIT))
 assert f(FO_VT, ".1f") == "10.1" and f(FO_U0, ".3f") == "0.392"
 
+# the six rows of the problem, and the sum at 0.55 s with its uncertainty
+FO_SHOW = [r for r in FO_ROWS if round(r[0] * 100) % 10 == 5]
+assert [(r[1], r[2]) for r in FO_SHOW] == [(1.989, 0.57), (1.889, 1.4), (1.7, 2.45), (1.411, 3.29), (1.037, 4.16),
+                                           (0.578, 4.94)]
+assert [f(r[5], ".3f") for r in FO_SHOW] == ["0.393", "0.391", "0.394", "0.385", "0.376", "0.357"]
+FO_DK_END = FO_M * FO_SHOW[-1][2] * FO_DV
+FO_DU_END = FO_M * G * FO_DY
+assert (f(FO_DK_END, ".3f"), f(FO_DU_END, ".3f"), f(FO_DK_END + FO_DU_END, ".3f")) == ("0.007", "0.001", "0.008")
+FO_BM = FO_B / FO_M                                   # drag constant over mass, per metre
+TEN_BM = 0.30 * math.pi * 0.0335**2 / 0.0576          # the tennis ball of the lab
+assert f(FO_BM, ".4f") == "0.0954" and f(TEN_BM, ".4f") == "0.0184" and f(FO_BM / TEN_BM, ".1f") == "5.2"
+
 
 if __name__ == "__main__":
     print(f"everyday: ball {EV_BALL:.4f} J, bike {EV_BIKE:.4f} J, lorry {EV_LORRY:.2f} J, ball speed {EV_VBALL:.4f} m/s")
@@ -282,3 +303,5 @@ if __name__ == "__main__":
           f"loss at hit {FO_LOSS_HIT:.5f} J, dv {FO_DV:.5f}")
     for r, d in zip(FO_ROWS, FO_DSUM, strict=True):
         print("   ", r, f"+-{d:.4f}")
+    print(f"overtake: first 20 km/h {OV_FIRST20:.1f} J, 100 to 120 km/h {OV_LAST20:.1f} J")
+    print(f"foam at 0.55 s: dK {FO_DK_END:.5f}, dU {FO_DU_END:.5f} J; b/m foam {FO_BM:.5f}, tennis {TEN_BM:.5f} per m")

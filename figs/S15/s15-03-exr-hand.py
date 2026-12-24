@@ -31,5 +31,5 @@ def hand_throw(c):
         ph.ball(c, (0.0, y + R), r=R, fill="muted", k=k)
     c.text((0.3, R), "start of the push", pos="right")
     c.text((0.3, HA_D + R), "leaves the hand", pos="right")
-    c.label((0.0, HA_TOP + R), "v = 0", pos="right", gap=8)
+    c.label((R, HA_TOP + R), "v = 0", pos="right", gap=4)
     ph.dimension(c, (-0.35, HA_D), (-0.35, 0.0), r"0.50\,\mathrm{m}")

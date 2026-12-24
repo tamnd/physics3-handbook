@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="111.03pt" height="198.01pt" viewBox="0 0 111.03 198.01">
 <!-- figure s15-03-exr-hand from figs/S15/s15-03-exr-hand.py, function hand_throw; fig:kpe-exr-hand -->
-<metadata id="m3-figure">{"name": "s15-03-exr-hand", "source": "figs/S15/s15-03-exr-hand.py", "function": "hand_throw", "labels": ["fig:kpe-exr-hand"], "sha256": "dc81422311aaba34fb1cdf59adfb7a5bc939bd95ee6be2300bbc2962ac248803", "sidecar": "b3c9fcbffaec6647205b8a0d00442711cea059bdc6ae298817b076d2ed1e68a7", "alt": "A ball rests in a cupped hand at the bottom, marked start of the push. A dashed grey hand holds the ball again 0.50 m higher, marked leaves the hand, with a double arrow of 0.50 m beside it. A dashed vertical line rises from there to a third ball at the top, marked v = 0."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-exr-hand", "source": "figs/S15/s15-03-exr-hand.py", "function": "hand_throw", "labels": ["fig:kpe-exr-hand"], "sha256": "7d047dd214db33e8ea0fb024482ce7504725b35502a207867f7f816af020f41b", "sidecar": "b3c9fcbffaec6647205b8a0d00442711cea059bdc6ae298817b076d2ed1e68a7", "alt": "A ball rests in a cupped hand at the bottom, marked start of the push. A dashed grey hand holds the ball again 0.50 m higher, marked leaves the hand, with a double arrow of 0.50 m beside it. A dashed vertical line rises from there to a third ball at the top, marked v = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -113,13 +113,13 @@
 <use xlink:href="#glyph-0-7" x="83.758" y="137.915"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="43.814" y="14.264"/>
+<use xlink:href="#glyph-1-0" x="48.675" y="14.264"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="50.525" y="14.264"/>
+<use xlink:href="#glyph-1-1" x="55.386" y="14.264"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="58.756" y="14.264"/>
+<use xlink:href="#glyph-1-2" x="63.617" y="14.264"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="7.254" y="168.906"/>
