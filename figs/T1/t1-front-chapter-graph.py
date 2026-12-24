@@ -25,7 +25,7 @@ ORDER = ["I", "II", "III"]
 assert all(ORDER.index(a) < ORDER.index(b) for a, b in ARROWS)   # no cycle: every arrow goes forward
 assert all(u < c for c, us in USES.items() for u in us)            # each chapter uses only earlier chapters
 
-W, LINE, TOP, GAP = 5.9, 0.62, 1.5, 0.7
+W, LINE, TOP, GAP = 6.1, 0.62, 1.5, 0.55
 X = {p: i * (W + GAP) for i, p in enumerate(ORDER)}
 
 
