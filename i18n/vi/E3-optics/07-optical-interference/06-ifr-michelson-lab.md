@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: giao thoa kế Michelson trên bàn bếp"
 source: content/E3-optics/07-optical-interference/06-ifr-michelson-lab.md
-source_hash: "05b46fd8"
+source_hash: "fa4b5e6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cách bố trí nhìn từ trên xuống, không theo tỉ lệ. Laser và thấ
 
 Bộ giao thoa kế Michelson có giá khoảng 60 đô la Mỹ. Bộ có bản chia chùm, bản bù, hai gương với vít chỉnh nghiêng tinh, và vít trắc vi dịch một gương. Trong nhiều bộ, một đòn bẩy chia độ dịch của vít theo hệ số mà tờ hướng dẫn cho. Ở đây ta lấy bộ có vít dịch gương \qty{1}{\micro m} cho mỗi vạch chia. Hãy đọc tờ hướng dẫn của bộ dụng cụ của bạn và đổi theo cách tương tự.
 
-Bản tự làm có giá khoảng 10 đô la. Phiến kính hiển vi đóng vai bản chia chùm, và hai gương nhỏ trong hộp trang điểm đóng vai M1 và M2. Dán chúng bằng vài giọt keo nến lên tấm ván nặng, như thớt dày hoặc viên gạch lát. Thủy tinh trơn của phiến kính chỉ phản xạ khoảng 4 phần trăm ở mỗi mặt, nên hai chùm không bằng nhau. Nhưng ngay cả một phần trăm công suất cũng cho vân có $\mathcal{V} = 0{,}2$ (@sec:ifr-two-beams). Bản tự làm không có vít tinh chỉnh, nên không làm được phần 1. Với phần 2, nó dùng bước sóng ghi trên nhãn laser, thường là \qty{650}{nm}, có thể sai tới \qty{10}{nm}.
+Bản tự làm có giá khoảng 10 đô la. Phiến kính hiển vi đóng vai bản chia chùm, và hai gương nhỏ trong hộp trang điểm đóng vai M1 và M2. Dán chúng bằng vài giọt keo nến lên tấm ván nặng, như thớt dày hoặc viên gạch lát. Thủy tinh trơn của phiến kính chỉ phản xạ khoảng 4 phần trăm ở mỗi mặt, nên các vân tròn mờ nhạt. Nhưng mỗi chùm phản xạ một lần ở phiến kính và đi qua nó một lần. Vậy hai chùm trên tấm bìa bằng nhau, và vân vẫn rõ. Bản tự làm không có vít tinh chỉnh, nên không làm được phần 1. Với phần 2, nó dùng bước sóng ghi trên nhãn laser, thường là \qty{650}{nm}, có thể sai tới \qty{10}{nm}.
 
 ## Mô hình
 

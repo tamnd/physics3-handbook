@@ -12,7 +12,7 @@ The set-up seen from above, not to scale. The laser and a short lens light the b
 
 A Michelson kit costs about 60 US dollars. It has a beam splitter, a compensator, two mirrors with fine tilt screws, and a micrometer screw that moves one mirror. On many kits a lever divides the move of the screw by a factor that the kit sheet gives. Here we take a kit whose screw moves the mirror by \qty{1}{\micro m} for each division. Read the sheet of your own kit and convert in the same way.
 
-The home build costs about 10 dollars. A microscope slide serves as the beam splitter, and two small mirrors from a make-up kit serve as M1 and M2. Glue them with dabs of hot glue to a heavy board, such as a thick chopping board or a paving slab. The plain glass of the slide reflects only about 4 percent at each face, so the beams are unequal. But even one percent of the power gives fringes with $\mathcal{V} = 0.2$ (@sec:ifr-two-beams). The home build has no fine screw, so it cannot do part 1. For part 2 it uses the wavelength on the label of the laser, often \qty{650}{nm}, which can be off by \qty{10}{nm}.
+The home build costs about 10 dollars. A microscope slide serves as the beam splitter, and two small mirrors from a make-up kit serve as M1 and M2. Glue them with dabs of hot glue to a heavy board, such as a thick chopping board or a paving slab. The plain glass of the slide reflects only about 4 percent at each face, so the rings are faint. But each beam reflects once at the slide and passes through it once. So the two beams at the card are equal, and the fringes stay clear. The home build has no fine screw, so it cannot do part 1. For part 2 it uses the wavelength on the label of the laser, often \qty{650}{nm}, which can be off by \qty{10}{nm}.
 
 ## The model
 

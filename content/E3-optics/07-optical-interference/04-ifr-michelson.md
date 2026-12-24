@@ -6,7 +6,7 @@ A film splits a wave into two beams, but both beams stay inside the film, and no
 
 ## Two arms
 
-Light from the source S meets the beam splitter BS at $45^\circ$ (@fig:ifr-michelson (a)). BS is a glass plate with a thin layer of metal on one face. The layer reflects about half of the amplitude and passes the rest, so BS splits the wave by amplitude division, as a film does. One beam goes to the mirror M1 and back, the other to the mirror M2 and back. At BS each returning beam splits again, and half of each goes on to the screen, where the two beams meet. This instrument is the **Michelson interferometer**.
+Light from the source S meets the beam splitter BS at $45^\circ$ (@fig:ifr-michelson (a)). BS is a glass plate with a thin layer of metal on one face. The layer reflects about half of the power and passes the rest, so BS splits the wave by amplitude division, as a film does. One beam goes to the mirror M1 and back, the other to the mirror M2 and back. At BS each returning beam splits again, and half of each goes on to the screen, where the two beams meet. This instrument is the **Michelson interferometer**.
 
 ::: figure fig:ifr-michelson {fig=e3-07-michelson width=1}
 The Michelson interferometer, seen from above, not to scale. (a) The beam splitter BS sends half of the light from S to the mirror M1 and half to the mirror M2. The compensator C is a plate of the same glass as BS. The screen receives the two returning beams. (b) Seen from the screen, M2 lies at its image M2′ in BS. The two beams reflect as if from M1 and M2′, which form a film of air of thickness $d$.

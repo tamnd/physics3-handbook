@@ -1,6 +1,6 @@
 # The labels of figs/E3/e3-07-lab-setup.py in Vietnamese.
 'board': 'tấm ván'
-'laser': 'laze'
+'laser': 'laser'
 'lens': 'thấu kính'
 'screw': 'vít'
 'rod': 'thanh'
@@ -9,4 +9,4 @@
 'card': 'tấm bìa'
 'phone': 'điện thoại'
 'not to scale': 'không theo tỉ lệ'
-'A sketch, from above and not to scale, of a Michelson interferometer on a heavy board. A laser and a short lens send the beam to a beam splitter BS at 45 degrees. One beam goes up to the mirror M 2, which a screw moves. The other beam goes straight on to the mirror M 1, on the end of an aluminium rod of length L. The far end of the rod is clamped to the board, and a thermometer is taped to its middle. The returning beams go down to a white card. A phone lies against the card with its light sensor at the centre of the rings.': 'Sơ đồ nhìn từ trên xuống, không theo tỉ lệ, của giao thoa kế Michelson trên tấm ván nặng. Laze và thấu kính ngắn chiếu chùm tia vào bản chia chùm BS đặt nghiêng 45 độ. Chùm thứ nhất đi lên gương M 2, gương này dịch chuyển nhờ vít. Chùm thứ hai đi thẳng tới gương M 1, gắn ở đầu thanh nhôm dài L. Đầu xa của thanh được kẹp vào tấm ván, và nhiệt kế được dán vào giữa thanh. Các chùm trở về đi xuống tấm bìa trắng. Điện thoại áp vào tấm bìa, với cảm biến ánh sáng ở tâm các vân tròn.'
+'A sketch, from above and not to scale, of a Michelson interferometer on a heavy board. A laser and a short lens send the beam to a beam splitter BS at 45 degrees. One beam goes up to the mirror M 2, which a screw moves. The other beam goes straight on to the mirror M 1, on the end of an aluminium rod of length L. The far end of the rod is clamped to the board, and a thermometer is taped to its middle. The returning beams go down to a white card. A phone lies against the card with its light sensor at the centre of the rings.': 'Sơ đồ nhìn từ trên xuống, không theo tỉ lệ, của giao thoa kế Michelson trên tấm ván nặng. Laser và thấu kính ngắn chiếu chùm tia vào bản chia chùm BS đặt nghiêng 45 độ. Chùm thứ nhất đi lên gương M 2, gương này dịch chuyển nhờ vít. Chùm thứ hai đi thẳng tới gương M 1, gắn ở đầu thanh nhôm dài L. Đầu xa của thanh được kẹp vào tấm ván, và nhiệt kế được dán vào giữa thanh. Các chùm trở về đi xuống tấm bìa trắng. Điện thoại áp vào tấm bìa, với cảm biến ánh sáng ở tâm các vân tròn.'

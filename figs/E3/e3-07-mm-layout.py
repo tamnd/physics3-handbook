@@ -98,8 +98,11 @@ def mm_layout(a, b):
     tn = np.array([-u2[1], u2[0]])
     tube = [pt + 0.09 * tn, pt - 0.55 * u2 + 0.09 * tn, pt - 0.55 * u2 - 0.09 * tn, pt - 0.09 * tn]
     a.polygon(tube, color="ink", width=style.CTRL, fill="muted!45")
-    a.label((0.0, -0.22), "b", pos="below", gap=2)
-    a.text((0.32 + 0.035, 0.32 + 0.17), "compensator", pos="right", gap=2)
+    # the labels of the plates sit in the empty wedge to the right of b, with thin leader lines
+    a.segment((0.05, -0.03), (0.55, -0.32), color="muted", width=style.CONSTR)
+    a.label((0.55, -0.32), "b", pos="right", gap=2)
+    a.segment((0.37, 0.2), (0.75, 0.2), color="muted", width=style.CONSTR)
+    a.text((0.75, 0.2), "compensator", pos="right", gap=2)
     a.text(pl, "lamp", pos="left", gap=8)
     a.text(pt - 0.55 * u2, "telescope", pos="below", gap=3)
     a.text((0.0, -H), "not to scale", pos="below", gap=4)

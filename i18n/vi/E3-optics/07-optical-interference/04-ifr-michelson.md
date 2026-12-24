@@ -1,7 +1,7 @@
 ---
 title: Giao thoa kế Michelson
 source: content/E3-optics/07-optical-interference/04-ifr-michelson.md
-source_hash: "5fc2274f"
+source_hash: "15dcc567"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Màng mỏng tách sóng thành hai chùm, nhưng cả hai chùm đều ở bên
 
 ## Hai nhánh
 
-Ánh sáng từ nguồn S gặp bản chia chùm BS dưới góc $45^\circ$ (@fig:ifr-michelson (a)). BS là bản thủy tinh có lớp kim loại mỏng trên một mặt. Lớp này phản xạ khoảng một nửa biên độ và cho phần còn lại đi qua, nên BS tách sóng bằng cách chia biên độ, như màng mỏng. Một chùm đi tới gương M1 rồi trở lại, chùm kia đi tới gương M2 rồi trở lại. Ở BS mỗi chùm trở về lại tách ra, và một nửa của mỗi chùm đi tiếp tới màn, nơi hai chùm gặp nhau. Dụng cụ này là **giao thoa kế Michelson**.
+Ánh sáng từ nguồn S gặp bản chia chùm BS dưới góc $45^\circ$ (@fig:ifr-michelson (a)). BS là bản thủy tinh có lớp kim loại mỏng trên một mặt. Lớp này phản xạ khoảng một nửa công suất và cho phần còn lại đi qua, nên BS tách sóng bằng cách chia biên độ, như màng mỏng. Một chùm đi tới gương M1 rồi trở lại, chùm kia đi tới gương M2 rồi trở lại. Ở BS mỗi chùm trở về lại tách ra, và một nửa của mỗi chùm đi tiếp tới màn, nơi hai chùm gặp nhau. Dụng cụ này là **giao thoa kế Michelson**.
 
 ::: figure fig:ifr-michelson {fig=e3-07-michelson width=1}
 Giao thoa kế Michelson nhìn từ trên xuống, không theo tỉ lệ. (a) Bản chia chùm BS gửi một nửa ánh sáng từ S tới gương M1 và một nửa tới gương M2. Bản bù C là bản cùng loại thủy tinh với BS. Màn nhận hai chùm trở về. (b) Nhìn từ màn, M2 nằm ở ảnh M2′ của nó qua BS. Hai chùm phản xạ như thể từ M1 và M2′, hai gương tạo thành màng không khí có độ dày $d$.
