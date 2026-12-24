@@ -1,8 +1,8 @@
 # B1, chapter 6, fig:cok-egg-profile. The model egg of sec:cok-egg: a sphere of water of the mass m with
 # D = 1.5e-7 m^2/s, from T0, in water at Tw. The reader sets m, T0 and Tw. Soft-boiled when the edge of the yolk,
 # 0.70 R, reaches 63 °C, by the full series eq:cok-sphere-series; hard-boiled when the centre reaches 85 °C, by its
-# first term eq:cok-egg-time, as the text. Left: the egg in section at the two times; right: the temperature against r at the two times. At
-# 60 g, 4 °C and 100 °C it is the still picture.
+# first term eq:cok-egg-time, as the text. Left: the egg in section at the two times; right: the temperature
+# against r at the two times. At 60 g, 4 °C and 100 °C it is the still picture.
 inputs:
   - key: m
     label:
