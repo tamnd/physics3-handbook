@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/10-colour-and-light/exercises.md
-source_hash: "147ed440"
+source_hash: "1ddd07e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Hai tia nắng đi vào một giọt ở $b = 0{,}3$ và ở $b = 0{,}8$, và m�
 :::
 
 ::: exercise exr:col-bow-width (Độ rộng của cầu vồng) {level=2 kind=data}
-Hãy dùng phần trích `indices.csv` của bộ dữ liệu `refractive-index` [@polyanskiy2024]. (a) Hãy đọc chiết suất của nước ở $\qty{656.3}{nm}$ (đỏ) và ở $\qty{486.1}{nm}$ (lam). (b) Hãy dùng @eq:col-rainbow-min và @eq:col-deviation để tìm góc cầu vồng của mỗi màu. (c) Dải đỏ và dải lam cách nhau bao xa? Hãy so sánh với bề rộng của Mặt Trời, $\qty{0.5}{°}$.
+Phần trích `indices.csv` của bộ dữ liệu `refractive-index` cho chiết suất của nước [@polyanskiy2024]. (a) Hãy đọc chiết suất của nước ở $\qty{656.3}{nm}$ (đỏ) và ở $\qty{486.1}{nm}$ (lam). (b) Hãy dùng @eq:col-rainbow-min và @eq:col-deviation để tìm góc cầu vồng của mỗi màu. (c) Dải đỏ và dải lam cách nhau bao xa? Hãy so sánh với bề rộng của Mặt Trời, $\qty{0.5}{°}$.
 :::
 
 ::: exercise exr:col-third-bow (Cầu vồng thứ ba) {level=3 kind=derivation}

@@ -54,7 +54,7 @@ def cone(c):
     c.segment(EYE, (-low, 0), color="accent", width=1.2)
     c.segment((-low, 0), ray(180 + SUN + HALF, 2.6), color="accent", width=0.8, dash="dashed")
     c.angle(EYE, top, ray(180 + SUN, 1), r=46)
-    c.text(ray(8, 2.1), "42°", pos="center")  # outside the arc, in the wedge above the horizon
+    c.text(ray(170, 2.1), "42°", pos="center")  # outside the arc, in the wedge above the horizon
     c.angle(EYE, top, (-1, 1.0), label=r"22^\circ", r=24)
     c.angle(EYE, (1, 1.0), ray(SUN, 1), label=r"20^\circ", r=30)
     c.angle(EYE, ray(180 + SUN, 1), ray(180 + SUN + HALF, 1), r=22)

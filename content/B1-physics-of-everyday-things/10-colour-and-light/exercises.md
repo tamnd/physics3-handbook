@@ -81,7 +81,7 @@ Two rays of sunlight enter a drop at $b = 0.3$ and at $b = 0.8$, and each is ref
 :::
 
 ::: exercise exr:col-bow-width (The width of the bow) {level=2 kind=data}
-Use the extract `indices.csv` of the data set `refractive-index` [@polyanskiy2024]. (a) Read the index of water at $\qty{656.3}{nm}$ (red) and at $\qty{486.1}{nm}$ (blue). (b) Use @eq:col-rainbow-min and @eq:col-deviation to find the rainbow angle of each. (c) How far apart are the red and the blue band? Compare with the width of the Sun, $\qty{0.5}{°}$.
+The extract `indices.csv` of the data set `refractive-index` gives the index of water [@polyanskiy2024]. (a) Read the index of water at $\qty{656.3}{nm}$ (red) and at $\qty{486.1}{nm}$ (blue). (b) Use @eq:col-rainbow-min and @eq:col-deviation to find the rainbow angle of each. (c) How far apart are the red and the blue band? Compare with the width of the Sun, $\qty{0.5}{°}$.
 :::
 
 ::: exercise exr:col-third-bow (The third bow) {level=3 kind=derivation}

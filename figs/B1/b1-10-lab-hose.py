@@ -46,7 +46,7 @@ def lab_hose(c):
     c.text((XS - SHADOW + 3.9, 3.9 * t), "sunlight", pos="above left")
     c.angle((XS - SHADOW, 0), (XS, 0), (XS, STICK), label="h", r=28)
     c.segment(EYE, (-5.0, EYE[1]), color="muted", width=0.6, dash="dashed")
-    c.text((-3.8, EYE[1]), "horizontal", pos="below")
+    c.text((-4.1, EYE[1]), "horizontal", pos="below")
     top = (-5.0, EYE[1] + 5.0 * math.tan(math.radians(TOP)))
     c.segment(EYE, top, color="accent", width=1.2)
     c.point(top, r=2.4, color="accent")
@@ -55,8 +55,9 @@ def lab_hose(c):
     c.segment(EYE, (-g, 0), color="ink", width=0.8)
     c.segment((-g, 0), ray(180 + H, 5.5), color="ink", width=0.8, dash="dashed")
     c.text(ray(180 + H, 5.5), "toward the antisolar point", pos="below right")
-    c.angle(EYE, top, (-1, EYE[1]), label=r"17.2^\circ", r=40)
+    c.angle(EYE, top, (-1, EYE[1]), r=110)  # far out, where the wedge is wide
+    c.text(ray(171.4, 4.0), "17.2°", pos="center")
     c.angle(EYE, top, ray(180 + H, 1), r=58)
-    c.text(ray(192, 2.2), "42.2°", pos="center")  # outside the arc, clear of the horizontal
+    c.text(ray(192, 2.6), "42.2°", pos="center")  # outside the arc, clear of the horizontal
     c.angle(EYE, (-1, EYE[1]), ray(180 + H, 1), label="h", r=24)
     c.view(-6.7, 4.7, -1.2, 4.0)
