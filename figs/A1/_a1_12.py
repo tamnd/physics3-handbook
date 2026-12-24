@@ -301,3 +301,89 @@ def bands(t: np.ndarray, width: float, n: int) -> np.ndarray:
     """The level 0 .. n - 1 of each cell, bands of `width` uK with the middle one centred on 0; -1 for NaN."""
     lev = np.clip(np.rint(np.nan_to_num(t) / width) + n // 2, 0, n - 1).astype(int)
     return np.where(np.isnan(t), -1, lev)
+
+
+# A1 chapter 12, the FIRAS lab (section 07) ------------------------------------------------------------------------
+# The 43 points of data/A1/cobe-firas (Table 4 of fixsen1996, from NASA LAMBDA) and the least-squares fit of the
+# Planck law B_nu(T) to them with T the only free value (the amplitude fixed at 1) and the 1-sigma errors of the table
+# (diagonal only).  chi2(T) = sum ((I_i - B_nu(nu_i, T)) / sigma_i)^2 is found by Gauss-Newton steps, with dB/dT
+# exact; sigma_T = 1 / sqrt(sum (dB/dT / sigma)^2), the half width of chi2 <= chi2_min + 1.
+#
+#   firas()            the table as (k in cm^-1, I in MJy/sr, sigma in MJy/sr)
+#   firas_bnu(k, T)    B_nu in MJy/sr at the wavenumber k (cm^-1)
+#   firas_chi2(T)      chi2 of the 43 points at the temperature T
+#   firas_fit()        (T_best, sigma_T, chi2_min)
+GHZ_PER_CM = C_SI * 100 / 1e9                     # 29.9792458 GHz per cm^-1
+
+
+def firas():
+    """The 43 FIRAS points: wavenumber (cm^-1), intensity (MJy/sr) and its 1-sigma error (MJy/sr)."""
+    with open(os.path.join(DATA, "cobe-firas", "extract", "firas-monopole.csv"), newline="") as f:
+        rows_ = list(csv.DictReader(line for line in f if not line.startswith("#")))
+    k = np.array([float(r["wavenumber_per_cm"]) for r in rows_])
+    i = np.array([float(r["intensity_MJy_sr"]) for r in rows_])
+    sig = np.array([float(r["sigma_kJy_sr"]) for r in rows_]) / 1000
+    return k, i, sig
+
+
+def firas_bnu(k, t):
+    """B_nu at the temperature t in MJy/sr, at the wavenumber k in cm^-1."""
+    return planck_nu(np.asarray(k, float) * GHZ_PER_CM * 1e9, t) / 1e-20
+
+
+def firas_chi2(t) -> float:
+    """chi2 of the 43 FIRAS points against B_nu(t)."""
+    k, i, sig = firas()
+    return float(np.sum(((i - firas_bnu(k, t)) / sig) ** 2))
+
+
+def firas_fit():
+    """The least-squares temperature of the 43 FIRAS points: (T_best, sigma_T, chi2_min), T in K."""
+    k, i, sig = firas()
+    t = 2.7
+    for _ in range(30):
+        b = firas_bnu(k, t)
+        x = H_SI * k * GHZ_PER_CM * 1e9 / (K_SI * t)
+        db = b * x / -np.expm1(-x) / t                # dB/dT
+        step = np.sum((i - b) * db / sig ** 2) / np.sum((db / sig) ** 2)
+        t += step
+        if abs(step) < 1e-12:
+            break
+    x = H_SI * k * GHZ_PER_CM * 1e9 / (K_SI * t)
+    db = firas_bnu(k, t) * x / -np.expm1(-x) / t
+    return t, float(1 / np.sqrt(np.sum((db / sig) ** 2))), firas_chi2(t)
+
+
+# A1 chapter 12, the supernovae (section 06 and the exercises) -----------------------------------------------------
+# The luminosity distance d_L = (c/H0) D(z) of a Friedmann universe of matter Omega_m, a cosmological constant
+# Omega_L and curvature Omega_k = 1 - Omega_m - Omega_L (radiation left out, as it is below 1e-4 at these z):
+#   D(z) = (1 + z) S(integral from 0 to z of dz' / E(z')),  E(z)^2 = Omega_m (1+z)^3 + Omega_k (1+z)^2 + Omega_L,
+# with S(x) = sinh(sqrt(Omega_k) x) / sqrt(Omega_k) for an open universe, sin for a closed one, x for a flat one.
+# The empty universe (0, 0) gives D = z (1 + z/2) and matter only (1, 0) D = 2 (1 + z)(1 - 1/sqrt(1 + z)).
+#
+#   lum_distance(z, om, ol)      D(z), d_L in units of c/H0 (Gauss-Legendre, 64 nodes)
+#   dist_modulus(z, om, ol, h0)  5 log10(d_L / 10 pc) for H0 = h0 km/s/Mpc
+C_KMS = C_SI / 1000
+
+
+def lum_distance(z, om: float, ol: float):
+    """d_L in units of c/H0 at the redshift z (a number or an array)."""
+    x, w = np.polynomial.legendre.leggauss(64)
+    zz = np.atleast_1d(np.asarray(z, float))
+    zp = 0.5 * zz[:, None] * (x[None, :] + 1)
+    ok = 1 - om - ol
+    e = np.sqrt(om * (1 + zp) ** 3 + ok * (1 + zp) ** 2 + ol)
+    dc = 0.5 * zz * np.sum(w[None, :] / e, axis=1)
+    if ok > 1e-9:
+        dm = np.sinh(math.sqrt(ok) * dc) / math.sqrt(ok)
+    elif ok < -1e-9:
+        dm = np.sin(math.sqrt(-ok) * dc) / math.sqrt(-ok)
+    else:
+        dm = dc
+    d = (1 + zz) * dm
+    return d if np.ndim(z) else float(d[0])
+
+
+def dist_modulus(z, om: float, ol: float, h0: float = 67.4):
+    """The distance modulus 5 log10(d_L / 10 pc) for H0 = h0 km/s/Mpc."""
+    return 5 * np.log10(C_KMS / h0 * 1e6 * lum_distance(z, om, ol)) - 5

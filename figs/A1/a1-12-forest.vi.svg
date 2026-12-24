@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.5pt" height="167.81pt" viewBox="0 0 298.5 167.81">
 <!-- figure a1-12-forest from figs/A1/a1-12-forest.py, function forest_view; fig:bbg-forest -->
-<metadata id="m3-figure">{"name": "a1-12-forest", "source": "figs/A1/a1-12-forest.py", "function": "forest_view", "labels": ["fig:bbg-forest"], "sha256": "46197817ed6ba45fc7d0363cf9df729b4205324b76cf7eef9e5d643c7e2cd7cb", "sidecar": "c483a23c81e9a1c8d60dea9c6e46f291549ca323f19c53c9d992bd12cdbb825e", "alt": "A view from above of a forest: about three hundred small dark discs, the trunks, scattered at random over a rectangle 24 metres wide and 12 metres high. At the centre a dot marks the observer, and 48 straight lines of sight go out from it in all directions. Each line stops at the first trunk it meets, most within a few metres, a few after 5 to 10 metres. A scale bar shows 5 metres."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-forest", "source": "figs/A1/a1-12-forest.py", "function": "forest_view", "labels": ["fig:bbg-forest"], "sha256": "355d9ef3e18b46e20bbf3e5b0331485df96a3aeb7cd31301e9b22455ca7b8a90", "sidecar": "c483a23c81e9a1c8d60dea9c6e46f291549ca323f19c53c9d992bd12cdbb825e", "alt": "A view from above of a forest: about three hundred small dark discs, the trunks, scattered at random over a rectangle 24 metres wide and 12 metres high. At the centre a dot marks the observer, and 48 straight lines of sight go out from it in all directions. Each line stops at the first trunk it meets, most within a few metres, a few after 5 to 10 metres. A scale bar shows 5 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

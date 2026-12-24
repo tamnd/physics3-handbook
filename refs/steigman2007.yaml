@@ -1,0 +1,12 @@
+key: steigman2007
+type: article
+authors: [Gary Steigman]
+title: "Primordial Nucleosynthesis in the Precision Cosmology Era"
+journal: Annual Review of Nuclear and Particle Science
+volume: 57
+year: 2007
+pages: "463-491"
+doi: 10.1146/annurev.nucl.56.080805.140437
+url: https://arxiv.org/abs/0712.1100
+open: true
+note: "A review of big bang nucleosynthesis. After its eq. 9 it gives the change of the helium fraction with the neutron mean life, 2e-4 for each second, which A1 Chapter 12 uses to bring the helium fit of steigman2012 to a mean life of 878.4 s in fig:bbg-abundances."

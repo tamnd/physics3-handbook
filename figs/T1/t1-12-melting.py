@@ -54,7 +54,8 @@ ALT = ("Two graphs of the melting pressure of ice in megapascals against the tem
        "it, reaching 220 megapascals near minus 16 degrees. (b) From minus 1.2 to 0 degrees and from 0 to 15 "
        "megapascals. The curve and the dashed line nearly coincide. Dots on the curve mark the skate, 7.6 "
        "megapascals at minus 0.57 degrees, the bed of a glacier 1 kilometre thick, 9.0 megapascals at minus 0.68 "
-       "degrees, and 13.2 megapascals at minus 1 degree.")
+       "degrees, and 13.2 megapascals at minus 1 degree. In (a) the words ice III stand right of the top of the "
+       "steep line, with a thin leader across it to a small dot in the region of ice III on its left.")
 
 
 @figure("t1-12-melting", size=(FULL, 2.3), panels=2, alt=ALT)
@@ -69,7 +70,11 @@ def melting(a, b):
     f.point(T3 - 273.15, melt_ice3(T3) / 1e6, color="series1", r=1.9)
     a.text(f(-15, 40), "ice Ih", pos="center")
     a.text(f(-5, 170), "liquid", pos="center")
-    a.text(f(-24.4, 228), "ice III", pos="center", size="footnotesize")
+    # ice III lies left of its steep line, too narrow for the words: they stand right of the line, with a thin
+    # leader across it to a small dot in the region of ice III
+    a.segment(f(-19.4, 233.5), f(-23.5, 228), color="muted", width=style.CONSTR)
+    f.point(-23.5, 228, color="muted", r=1.0)
+    a.text(f(-19.4, 233.5), "ice III", pos="right", gap=2, size="footnotesize", halo=True)
     a.caption = "the whole line"
     g = ph.Frame(b, (-1.2, 0), (0, 15), box=(0, 0, 2.0, 1.6))
     g.axes(r"\theta", "p", r"^\circ\mathrm{C}", r"\mathrm{MPa}", xticks=[-1.2, -0.8, -0.4, 0],

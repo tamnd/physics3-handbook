@@ -277,6 +277,10 @@ symbols:
   - latex: '\epsilon'
     meaning: the change of the exponent in 1/r^(2+epsilon)
     volume: E1
+    local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the shift of a line of deuterium over the wavelength of hydrogen'
   # E1 Electricity and Magnetism, chapter 3
   - latex: '\hat{\mathbf{n}}'
     macro: '\hat{\mathbf{n}}'
@@ -523,6 +527,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'a correlation coefficient'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the radius from the mirror to the slit'
@@ -607,6 +614,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the temperature'
       - scope: M2/03-resonance
         meaning: the transmissibility of a mount
       - scope: F3/03-integrals
@@ -1960,7 +1970,7 @@ symbols:
     local:
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
-        meaning: 'the shift of a line of deuterium over the wavelength of hydrogen'
+        meaning: 'the standard deviation of the residuals of a fit'
       - scope: B1/02-running-and-jumping
         meaning: the shortening of the leg
       # S14 Motion and Newton's Laws
@@ -2078,6 +2088,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the position of a line on the photo, in pixels'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the distance of a spot west of the centre of the disk, in radii of the disk'
@@ -2190,6 +2203,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the coverage probability of an interval'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the pressure at the base of a column'
@@ -2876,6 +2892,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the gap between two results'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the width of a bin'
@@ -3314,6 +3333,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the quantum defect'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the numerical tolerance of a Monte Carlo result'
@@ -3529,6 +3551,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the estimate'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of lead-207 to lead-204 in a body'
@@ -3608,6 +3633,9 @@ symbols:
     meaning: Young's modulus
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the measurand'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the distance of a spot north of the centre of the disk, in radii of the disk'
@@ -4699,6 +4727,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the position on the photo from the centre of the calibration'
       # A1 chapter 11, sections 01 to 03 (part A)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the logarithm of the period of a Cepheid in days'
@@ -4920,6 +4951,9 @@ symbols:
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the gap between two results in units of its standard uncertainty'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the normalized difference, $d/u(d)$'
@@ -6327,6 +6361,46 @@ symbols:
     macro: '\lambda_M'
     meaning: 'the wavelength of a line for a nucleus of mass $M$'
     volume: Q1
+  - latex: 'E_\mathrm{u}'
+    macro: 'E_\mathrm{u}'
+    meaning: 'the energy of the upper level of a line'
+    volume: Q1
+  - latex: 'E_\mathrm{l}'
+    macro: 'E_\mathrm{l}'
+    meaning: 'the energy of the lower level of a line'
+    volume: Q1
+  - latex: 'N_\mathrm{u}'
+    macro: 'N_\mathrm{u}'
+    meaning: 'the number of atoms in the upper level'
+    volume: Q1
+  - latex: 'N_\mathrm{l}'
+    macro: 'N_\mathrm{l}'
+    meaning: 'the number of atoms in the lower level'
+    volume: Q1
+  - latex: 'E_\infty'
+    macro: 'E_\infty'
+    meaning: 'the energy of the ionization limit'
+    volume: Q1
+  - latex: 'R_\mathrm{Na}'
+    macro: 'R_\mathrm{Na}'
+    meaning: 'the Rydberg constant of sodium'
+    volume: Q1
+  - latex: 'n^*'
+    macro: 'n^*'
+    meaning: 'the effective whole number of a level'
+    volume: Q1
+  - latex: '\Delta\lambda_\mathrm{D}'
+    macro: '\Delta\lambda_\mathrm{D}'
+    meaning: 'the Doppler width of a line, the full width at half depth'
+    volume: Q1
+  - latex: 'b_3'
+    macro: 'b_3'
+    meaning: 'the coefficient of $x^3$ in a cubic calibration'
+    volume: Q1
+  - latex: '\sigma_\mathrm{fit}'
+    macro: '\sigma_\mathrm{fit}'
+    meaning: 'the uncertainty of a wavelength from the fit'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -7007,6 +7081,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the number of states of a level'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the gravity at the surface'
@@ -8171,6 +8248,15 @@ symbols:
   - latex: 'h_\mathrm{p}'
     macro: 'h_\mathrm{p}'
     meaning: 'the height of the phone above the floor'
+    volume: F2
+  - latex: 't_p(\nu)'
+    meaning: 'the factor of the $t$ distribution for the probability $p$'
+    volume: F2
+  - latex: '\nu_\mathrm{eff}'
+    meaning: 'the effective degrees of freedom of a budget'
+    volume: F2
+  - latex: 'u_\mathrm{r}'
+    meaning: 'a relative standard uncertainty, $u/\lvert y \rvert$'
     volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'

@@ -40,6 +40,20 @@ title: Solutions
 4. $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{600}{2.998 \times 10^{5}} = \qty{5.45}{mK}$.
 :::
 
+::: answer chk:bbg-light-elements
+1. After the freeze-out only the slow decay of the neutrons changes the ratio, with a mean life of $\qty{878.4}{s}$. A shift of a minute in the time at which helium forms changes $n/p$ by a few percent only, while the freeze-out sets the ratio in the first place.
+2. $n/p = e^{-1.293/0.7} = 0.158$, about one neutron for every 6.3 protons.
+3. There are about 1.6 billion photons for each nucleon. Until $k_\mathrm{B} T \approx \qty{0.08}{MeV}$ the photons of the hot tail above $\qty{2.22}{MeV}$ still outnumber the nucleons, and they break up each nucleus of deuterium as it forms.
+4. A little more helium, since fewer neutrons decay before deuterium forms. Less deuterium, since more of it is burned on to helium.
+:::
+
+::: answer chk:bbg-age-and-fate
+1. $t_\mathrm{H} = \qty{3.086e19}{km}/\qty{73.0}{km/s} = \qty{4.23e17}{s} = \qty{13.4e9}{yr}$, shorter than 14.5 billion years.
+2. Gravity slows the expansion, so in the past the galaxies moved apart faster than today. They reached their distances in less time than at today's speed, two thirds of the Hubble time for matter only.
+3. A magnitude difference of 0.25 is a factor of $10^{0.25/2.5} = 1.259$ in flux. The flux falls as the square of the distance, so the distance is larger by $\sqrt{1.259} = 1.122$, or 12 percent.
+4. The density of matter falls as $1/a^3$, while that of dark energy stays the same. Matter ruled while $a$ was small, and since $a = 0.77$ dark energy has been the denser.
+:::
+
 ## Problems
 
 ::: answer exr:bbg-shells
@@ -120,4 +134,88 @@ title: Solutions
 
 ::: solution exr:bbg-dipole-year
 (a) $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{29.8}{2.998 \times 10^{5}} = \qty{2.7e-4}{K} = \qty{0.27}{mK}$. (b) The velocity of the Earth adds to the velocity of the Sun, $\qty{370}{km/s}$. When the Earth moves along with the Sun, the dipole grows. Half a year later the Earth moves the other way, and the dipole shrinks. The change is up to $\qty{0.27}{mK}$, less where the orbit is tilted to the direction of the dipole. (c) The size and timing of the change follow from the orbit of the Earth, which is known to great accuracy. If the instrument finds them, its scale of temperature is right.
+:::
+
+::: answer exr:bbg-helium-energy
+(a) $\qty{3.6e54}{J}$. (b) $\qty{5.9e39}{kg}$, or $3 \times 10^9$ solar masses. (c) About 5 percent, a fifth of $Y_\mathrm{p}$. (d) Most of the helium was there before the stars.
+:::
+
+::: solution exr:bbg-helium-energy
+(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.63e54}{J}$. (b) Each kilogram of helium made releases $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.17e14}{J}$. So the mass of helium is $\qty{3.63e54}{J}/\qty{6.17e14}{J/kg} = \qty{5.88e39}{kg}$, or $5.88 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ solar masses. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, about a fifth of $Y_\mathrm{p} = 0.245$. (d) Even a galaxy five times brighter in the past would barely make the helium, and much of what stars make stays locked in their remains. Most of the helium must come from before the stars, from the first minutes.
+:::
+
+::: answer exr:bbg-np-freeze
+(a) 0.274, 0.199 and 0.158. (b) $\qty{8.1e9}{K}$. (c) About 0.140, or 1 neutron for 7.1 protons.
+:::
+
+::: solution exr:bbg-np-freeze
+(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ and $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) The neutrons fall by the factor $e^{-190/878.4} = 0.806$. For each proton at the start, $0.18 \times 0.806 = 0.145$ neutrons are left, and $0.18 - 0.145 = 0.035$ have become protons. So $n/p = 0.145/1.035 = 0.140$, about $1/7.1$.
+:::
+
+::: answer exr:bbg-helium-ratio
+(a) 0.33, 0.29 and 0.25. (b) $x = Y/(2 - Y)$. (c) $n/p = 0.140$, one neutron for 7.2 protons.
+:::
+
+::: solution exr:bbg-helium-ratio
+(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ and $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, so $Y = x(2 - Y)$ and $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, and $1.755/0.245 = 7.16$ protons for each neutron.
+:::
+
+::: answer exr:bbg-deuterium
+(a) $\eta_{10} = 6.11$. (b) $\Omega_\mathrm{b} h^2 = 0.0223$. (c) About 0.3 percent. (d) It falls by 14 percent.
+:::
+
+::: solution exr:bbg-deuterium
+(a) $(6/\eta_{10})^{1.6} = 2.527/2.6 = 0.972$, so $6/\eta_{10} = 0.972^{1/1.6} = 0.982$ and $\eta_{10} = 6.11$. (b) $\Omega_\mathrm{b} h^2 = 6.11/273.9 = 0.0223$. (c) $(0.02237 - 0.02230)/0.02237 = 0.003$, or 0.3 percent. Other choices of the nuclear rates move the result from deuterium by a few percent, still in agreement [@cooke2018]. (d) $\mathrm{D/H}$ goes as $\eta_{10}^{-1.6}$, so it changes by $1.1^{-1.6} = 0.86$, a fall of 14 percent. A small change in the density makes a large change in the deuterium, which is why deuterium weighs the ordinary matter so well.
+:::
+
+::: answer exr:bbg-ages
+(a) 14.5, 14.0 and 13.4 billion years. (b) 13.8, 13.3 and 12.7 billion years. (c) The first two. (d) A larger $H_0$ gives a shorter Hubble time, and so a younger universe.
+:::
+
+::: solution exr:bbg-ages
+(a) $1/H_0 = \qty{3.086e19}{km}/(\qty{67.4}{km/s}) = \qty{4.58e17}{s} = \qty{14.5e9}{yr}$. In the same way, 70 gives 14.0 and 73 gives 13.4 billion years. (b) $0.951 \times 14.5 = 13.8$, $0.951 \times 14.0 = 13.3$ and $0.951 \times 13.4 = 12.7$ billion years. (c) The cluster may be as young as 12.8 billion years. The ages for 67.4 and 70 leave room for it, the second barely. The age for 73 is younger than the cluster by more than its uncertainty. (d) The age scales as $1/H_0$ for a fixed make-up. The make-up could change the factor 0.951, but the oldest stars set a floor under the age.
+:::
+
+::: answer exr:bbg-sn
+(a) 42.33, and $\qty{2920}{Mpc}$. (b) $\qty{2450}{Mpc}$, and $m = 22.64$. (c) By 0.39 magnitudes.
+:::
+
+::: solution exr:bbg-sn
+(a) $m - M = 23.03 + 19.3 = 42.33$, so $d = \qty{10}{pc} \times 10^{42.33/5} = \qty{2.92e9}{pc} = \qty{2920}{Mpc}$. (b) $1/\sqrt{1.5} = 0.8165$, so $d = 2 \times \qty{4448}{Mpc} \times 1.5 \times 0.1835 = \qty{2450}{Mpc}$. Its distance modulus is $5 \log_{10}(\qty{2.45e9}{pc}/\qty{10}{pc}) = 41.94$, so $m = 41.94 - 19.3 = 22.64$. (c) $23.03 - 22.64 = 0.39$ magnitudes. The supernova lies about 19 percent farther than a universe of matter only allows.
+:::
+
+::: answer exr:bbg-doubling
+(a) 17.5 billion years. (b) 12.2 billion years. (c) A factor of 17 in 50 billion years, and of 300 in 100 billion years.
+:::
+
+::: solution exr:bbg-doubling
+(a) $1/H_\Lambda = (1/H_0)/\sqrt{0.685} = \qty{14.51e9}{yr}/0.8276 = \qty{17.53e9}{yr}$. (b) $a$ doubles when $H_\Lambda t = \ln 2$, so $t = 0.6931 \times \qty{17.53e9}{yr} = \qty{12.15e9}{yr}$. (c) $e^{50/17.5} = e^{2.85} = 17$ and $e^{100/17.5} = e^{5.70} = 300$.
+:::
+
+::: answer exr:bbg-program
+(b) $2/3$. (c) $0.951/H_0$, or 13.8 billion years. (d) About 6.1 billion years ago.
+:::
+
+::: hint exr:bbg-program
+Step in $\ln a$ rather than in time: a step $h$ in $\ln a$ takes the time $h\,a/\dot a$. For (d), stop the sum at the $a$ where $\dot a$ is smallest.
+:::
+
+::: solution exr:bbg-program
+(a) A simple way steps in $\ln a$ rather than in time. Each step of size $h$ in $\ln a$ takes the time $h\, a/\dot a$, so add up $h\, a/\dot a$ from $\ln a = 0$ down to $\ln 10^{-4}$. A step of $h = 10^{-4}$ gives four figures. (b) For matter only, $a/\dot a = a^{3/2}$, and the sum tends to $\int_0^1 a^{1/2}\,\mathrm{d}a = 2/3$. (c) The program gives 0.951, and $0.951 \times \qty{14.5e9}{yr} = \qty{13.8e9}{yr}$. (d) $\dot a$ is smallest at $a = (\Omega_\mathrm{m}/2\Omega_\Lambda)^{1/3} = 0.613$. The sum up to that $a$ gives 7.7 billion years after the start, so 6.1 billion years ago.
+:::
+
+::: answer exr:bbg-sensitive
+(a) $\qty{160.2}{GHz}$, or $\qty{5.34}{cm^{-1}}$, nearest to the point at $\qty{5.45}{cm^{-1}}$. (b) 1.1 percent. (c) About 236 times.
+:::
+
+::: solution exr:bbg-sensitive
+(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, and $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. The points near it lie at 4.99 and $\qty{5.45}{cm^{-1}}$, and the second is nearer. (b) $(2.735/2.725)^3 = 1.01105$, a rise of 1.1 percent. (c) $0.01105 \times 383.5 = 4.24$ megajanskys per steradian, which is 4240 kilojanskys per steradian, and $4240/18 = 236$. A change of 10 millikelvins would stand out at once, which is why the fit pins the temperature to a few microkelvins.
+:::
+
+::: answer exr:bbg-chi2-errors
+(a) 1.07. (b) 11.3, and $\qty{16}{\micro K}$. (c) 4.3 for each degree of freedom: the curve would not fit. (d) An error of the thermometer moves all the points together.
+:::
+
+::: solution exr:bbg-chi2-errors
+(a) $45.1/42 = 1.07$. (b) Each term of @eq:bbg-chi2 falls by 4, so the lowest $\chi^2$ is $45.1/4 = 11.3$. The parabola becomes 4 times flatter, and it rises by 1 over twice the step in $T$, so the uncertainty doubles to $\qty{16}{\micro K}$. (c) $\chi^2 = 4 \times 45.1 = 180$, or $180/42 = 4.3$ for each degree of freedom. Either the errors would be too small, or the spectrum would not be a black body. (d) The fit sees only the scatter of the points about the curve. An error of the scale of temperature moves every point by the same factor, and the curve moves with them.
 :::

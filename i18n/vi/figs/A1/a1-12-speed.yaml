@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-12-speed.py in Vietnamese.
+'$t\;(\mathrm{Gyr})$': '$t\;(\text{tỉ năm})$'
+'slowest, 7.7 Gyr': 'chậm nhất, 7,7 tỉ năm'
+'today': 'ngày nay'
+'slowing down': 'chậm dần'
+'speeding up': 'nhanh dần'
+"A graph of the rate of growth of the scale factor, in units of today's Hubble constant, from 0 to 2.5, against the time since the Big Bang, from 0 to 30 billion years. The curve comes down steeply from the top left: the expansion slows. It reaches its lowest value, 0.88, at 7.7 billion years, at a redshift of 0.63, marked with a dot. Then it rises: the expansion speeds up. A second dot marks today, at 13.8 billion years, where the rate is 1. At 30 billion years the rate is 2.2.": 'Đồ thị tốc độ lớn lên của hệ số tỉ lệ, theo đơn vị hằng số Hubble ngày nay, từ 0 đến 2,5, theo thời gian kể từ Vụ Nổ Lớn, từ 0 đến 30 tỉ năm. Đường cong đi xuống dốc từ góc trên bên trái: sự giãn nở chậm dần. Nó đạt giá trị thấp nhất, 0,88, ở 7,7 tỉ năm, ứng với dịch chuyển đỏ 0,63, đánh dấu bằng một chấm. Sau đó nó đi lên: sự giãn nở nhanh dần. Một chấm thứ hai đánh dấu ngày nay, ở 13,8 tỉ năm, nơi tốc độ bằng 1. Ở 30 tỉ năm tốc độ là 2,2.'
