@@ -55,7 +55,7 @@ phbFigure("stt-speeds", (function () {
     model: function (v) {
       var c = count(v), off = 0;
       c.n.forEach(function (x, k) { off += Math.abs(x - law(BW * (k + 0.5))) / 2; });
-      return { top: Math.max.apply(null, c.n), mean: c.mean, off: 100 * off / N,
+      return { top: Math.max.apply(null, c.n), mean: c.mean, miss: 100 * off / N,
         say: v.h === 0 ? "start" : v.h < 4 ? "way" : "law" };
     },
     draw: function (v, m, t) {
