@@ -105,7 +105,7 @@ The residuals of the eight transit times of HD 209458 b from a straight line, in
 :::
 
 ::: exercise exr:exo-lab-limb (Why the uniform fit fails) {level=2 kind=computation}
-The lab found $k = 0.1214$, $b = 0.51$ and $u = 0.42$. (a) At the middle of the transit, the planet lies at the distance $b$ from the centre of the disk, where $\cos\theta = \sqrt{1 - b^2}$. Find the brightness there, $1 - u\,(1 - \cos\theta)$. (b) The mean brightness of the whole disk is $1 - u/3$. Find the ratio of the brightness at the planet to the mean. (c) The depth at the middle is about $k^2$ times this ratio. Compare it with the 1.60 percent of the lab. (d) Why did step 4 of the lab give too large a $k$?
+The lab found $k = 0.1220$, $b = 0.54$ and $u = 0.41$. (a) At the middle of the transit, the planet lies at the distance $b$ from the centre of the disk, where $\cos\theta = \sqrt{1 - b^2}$. Find the brightness there, $1 - u\,(1 - \cos\theta)$. (b) The mean brightness of the whole disk is $1 - u/3$. Find the ratio of the brightness at the planet to the mean. (c) The depth at the middle is about $k^2$ times this ratio. Compare it with the 1.61 percent of the lab. (d) Why did step 4 of the lab give too large a $k$?
 :::
 
 ::: exercise exr:exo-program (A light curve by program) {level=3 kind=computation}

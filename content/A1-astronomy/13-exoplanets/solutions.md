@@ -170,11 +170,11 @@ title: Solutions
 :::
 
 ::: answer exr:exo-lab-limb
-(a) 0.941. (b) 1.0945. (c) 1.613 percent, close to 1.60. (d) The planet covers the bright middle of the disk.
+(a) 0.935. (b) 1.083. (c) 1.61 percent, as measured. (d) The planet covers the bright middle of the disk.
 :::
 
 ::: solution exr:exo-lab-limb
-(a) $\cos\theta = \sqrt{1 - 0.51^2} = 0.860$, so the brightness is $1 - 0.42 \times 0.140 = 0.941$. (b) The mean is $1 - 0.42/3 = 0.86$, so the ratio is $0.941/0.86 = 1.0945$. (c) $0.1214^2 \times 1.0945 = 0.01613$, or 1.613 percent, against 1.60 percent from the light curve. (d) Step 4 took the depth to be $k^2$, as for a disk of even brightness. At the middle of the transit the planet hides a part brighter than the mean, so the dip is 9 percent deeper than $k^2$. The square root of the depth then gives $k$ too large, 0.126 for 0.121.
+(a) $\cos\theta = \sqrt{1 - 0.54^2} = 0.842$, so the brightness is $1 - 0.41 \times 0.158 = 0.935$. (b) The mean is $1 - 0.41/3 = 0.863$, so the ratio is $0.935/0.863 = 1.083$. (c) $0.1220^2 \times 1.083 = 0.01612$, or 1.61 percent, as the light curve shows. (d) Step 4 took the depth to be $k^2$, as for a disk of even brightness. At the middle of the transit the planet hides a part brighter than the mean, so the dip is 8 percent deeper than $k^2$. The square root of the depth then gives $k$ too large, 0.127 for 0.122.
 :::
 
 ::: answer exr:exo-program

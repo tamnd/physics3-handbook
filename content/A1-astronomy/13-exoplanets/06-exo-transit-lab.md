@@ -81,13 +81,13 @@ A light curve is noisy, and one dip is never perfect. Two steps make the most of
 5. Fit the model of `transit` to the folded curve, and compare its $k$ with that of step 4. Look at the residuals, the data less the model.
 6. Find $R_\mathrm{p}$ from $k$ and $R_\star = 1.155\,R_\odot$, which has an uncertainty of 1.3 percent [@torres2008]. Find $\rho_\star$ from $a/R_\star$ by @eq:exo-star-density.
 
-*A sample analysis.* The record holds 18 791 good points and eight dips. The times of the eight middles fit a line with $P = \qty{3.52472}{d}$, with an uncertainty of $\qty{0.00001}{d}$, or about 1 second. Each middle lies within 0.2 minutes of the line. The folded curve has a rounded floor. At the middle the light is down by 1.60 percent, and the dip lasts about 3.0 hours. Step 4 then gives $k = \sqrt{0.0160} = 0.126$.
+*A sample analysis.* The record holds 18 791 good points and eight dips. The times of the eight middles fit a line with $P = \qty{3.52472}{d}$, with an uncertainty of $\qty{0.00001}{d}$, or about 1 second. Each middle lies within 0.2 minutes of the line. The folded curve has a rounded floor. At the middle the light is down by 1.61 percent, and the dip lasts about 3.0 hours. Step 4 then gives $k = \sqrt{0.0161} = 0.127$.
 
-The fit of `transit` gives $k = 0.1214$, $b = 0.51$, $a/R_\star = 8.81$ and $u = 0.42$. A uniform disk, with $u = 0$, fits far worse: its $\chi^2$ is 2418 for 199 degrees of freedom, against 277 with the limb darkening. The darkened disk makes the middle of the dip deeper than $k^2$, so step 4 put $k$ 4 percent too high. @fig:exo-lab-fold shows the folded curve, the fit and the residuals.
+The fit of `transit` gives $k = 0.1220$, $b = 0.54$, $a/R_\star = 8.69$ and $u = 0.41$. Its $\chi^2$ is 208 for 199 degrees of freedom, so the model leaves only noise. A uniform disk, with $u = 0$, fits far worse: its $\chi^2$ is 1588. The darkened disk makes the middle of the dip deeper than $k^2$, so step 4 put $k$ 4 percent too high. @fig:exo-lab-fold shows the folded curve, the fit and the residuals.
 
 The radius of the planet is
-$$ R_\mathrm{p} = k R_\star = 0.1214 \times 1.155 \times \qty{6.957e8}{m} = \qty{9.75e7}{m} , $$
-or 1.36 times the radius of Jupiter. The uncertainty of $k$ from the fit is about 0.4 percent, smaller than the 1.3 percent of $R_\star$. Together they give $R_\mathrm{p} = (1.36 \pm 0.02)\,R_\mathrm{J}$. By @eq:exo-star-density the star has $\rho_\star = \qty{1040}{kg/m^3}$.
+$$ R_\mathrm{p} = k R_\star = 0.1220 \times 1.155 \times \qty{6.957e8}{m} = \qty{9.80e7}{m} , $$
+or 1.37 times the radius of Jupiter. The uncertainty of $k$ from the fit is about 0.2 percent, far smaller than the 1.3 percent of $R_\star$. Together they give $R_\mathrm{p} = (1.37 \pm 0.02)\,R_\mathrm{J}$. By @eq:exo-star-density the star has $\rho_\star = \qty{1000}{kg/m^3}$.
 
 ::: figure fig:exo-lab-fold {fig=a1-13-lab-fold width=1 interactive=exo-transit}
 Top: the TESS light curve of HD 209458 folded on the period of 3.52472 days, in bins of 5 minutes, with the fit of a limb-darkened disk (solid) and the best uniform disk (dashed). Bottom: the residuals of the limb-darkened fit, in parts in a million. Data: TESS, sector 56, from MAST [@ricker2015].
@@ -95,5 +95,5 @@ Top: the TESS light curve of HD 209458 folded on the period of 3.52472 days, in 
 
 *Your record.* Give your period with its uncertainty, the depth, $k$ from the depth and from the fit, the radius of the planet with its uncertainty, and the density of the star.
 
-*What the method cannot do.* The transit gives the radius of the planet only in units of the radius of the star. The size of the star must come from elsewhere, here from its spectrum and its distance, and its error passes into the radius of the planet. The mass of the planet must come from the wobble. With the mass of 0.69 Jupiters from @torres2008, the density of HD 209458 b is $\qty{340}{kg/m^3}$, as in @sec:exo-transits. The 28 days of one sector catch only planets with periods of less than about two weeks. TESS returns to the same field only every year or two.
+*What the method cannot do.* The transit gives the radius of the planet only in units of the radius of the star. The size of the star must come from elsewhere, here from its spectrum and its distance, and its error passes into the radius of the planet. The mass of the planet must come from the wobble. With the mass of 0.69 Jupiters from @torres2008, the radius found here gives HD 209458 b a density of $\qty{330}{kg/m^3}$, close to that of @sec:exo-transits. The 28 days of one sector catch only planets with periods of less than about two weeks. TESS returns to the same field only every year or two.
 :::
