@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/05-heat-transfer/solutions.md
-source_hash: "f3f8c1fc"
+source_hash: "8b939aa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Với một mét vuông, các nhiệt trở là \qty{0.13}{m^2 K/W} ở phía tr
 :::
 
 ::: answer exr:htr-tongue
-(a) \qty{-12.5}{°C} với thép và \qty{19}{°C} với gỗ sồi. (b) Trên thép nước đóng băng, trên gỗ nước vẫn lỏng.
+(a) \qty{-12.5}{°C} với thép và \qty{19}{°C} với gỗ sồi. (b) Trên thép nước đóng băng, trên gỗ nước vẫn lỏng. (c) Băng bám vào các chỗ lõm của kim loại và các gai lưỡi, và nó bền hơn da.
 :::
 
 ::: solution exr:htr-tongue

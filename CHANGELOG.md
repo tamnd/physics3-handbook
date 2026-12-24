@@ -32,6 +32,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Fixed
 
 - T1 Thermal Physics, chapters 1 to 4 (en, vi) (Part of #101), after a reading of both languages from the first page to the last solution. Three physics statements are corrected: helium at 1000 K leaves the Moon at once for about four atoms in ten, not for most of them; helium in a fire piston gets hotter than air because its molar heat capacity is smaller; and the jar of chapter 1 is below the pressure of the room, so a leak lets air in. The rest are counts, captions and sentences that did not read well.
+- T1 Thermal Physics, chapters 5 to 14 (en, vi) (Part of #101), after a reading of both languages from the first page to the last solution. No physics statement is wrong. Two numbers did not agree with their own chapter and are mended: the lab with the fridge now compares with a box at 4 °C and a kitchen at 20 °C, as its readings do, and the bottle of carbon dioxide in chapter 13 is at 23.4 °C, the temperature of its row in the data. The answer about the tongue on the pole now covers all three parts, one pointer names its chapter, and some sentences and Vietnamese terms are made the same from chapter to chapter.
 
 ## [0.1.23] - 2026-12-24
 

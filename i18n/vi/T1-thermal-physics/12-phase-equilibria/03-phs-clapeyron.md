@@ -1,7 +1,7 @@
 ---
 title: Phương trình Clausius-Clapeyron
 source: content/T1-thermal-physics/12-phase-equilibria/03-phs-clapeyron.md
-source_hash: "741288cb"
+source_hash: "c683dee9"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Xuất phát từ nhiệt độ sôi thường, $T_0 = \qty{373.124}{K}$ và $p_
 :::
 
 ::: simulation sim:phs-clapeyron (Đường áp suất hơi, từng bước một) {sim=clapeyron}
-Làm sao biết chắc sai số còn lại là do ta coi hơi là khí lí tưởng? Chương trình `sims/T1/clapeyron` lấy tích phân phương trình theo từng bước nhỏ, nên không cần công thức nghiệm. Nó xuất phát từ cùng một điểm, \qty{373.124}{K} và \qty{101.325}{kPa}. Với ẩn nhiệt không đổi, hoặc giảm theo một đường thẳng, nó cho lại hai đường của @fig:phs-curve. Sau đó nó lấy $L$ và $\Delta v$ ở từng nhiệt độ từ bảng số liệu, không cần khí lí tưởng hay đường thẳng nào. Đường thứ ba này chỉ lệch khoảng 0,2 % so với số liệu từ \qty{1}{°C} tới \qty{100}{°C}. Đường có ẩn nhiệt giảm dần lệch nhiều nhất 1,6 %, còn đường có ẩn nhiệt không đổi lệch tới 36 %. Vậy @eq:phs-clapeyron đúng, và các sai số đến từ hai mô hình. Trong 1,6 % ấy, đó chủ yếu là mô hình hơi lí tưởng. Chương trình còn đọc ngược đường cong và liệt kê nhiệt độ sôi ở các áp suất từ 20 tới \qty{200}{kPa}: ở \qty{70}{kPa}, nước sôi ở \qty{89.8}{°C}. Bạn đổi độ dốc $\lambda$ bằng cờ `-slope`.
+Làm sao biết chắc sai số còn lại là do ta coi hơi là khí lí tưởng? Chương trình `sims/T1/clapeyron` lấy tích phân phương trình theo từng bước nhỏ, nên không cần công thức nghiệm. Nó xuất phát từ cùng một điểm, \qty{373.124}{K} và \qty{101.325}{kPa}. Với ẩn nhiệt không đổi, hoặc giảm theo một đường thẳng, nó cho lại hai đường của @fig:phs-curve. Sau đó nó lấy $L$ và $\Delta v$ ở từng nhiệt độ từ bảng số liệu, không cần khí lí tưởng hay đường thẳng nào. Đường thứ ba này chỉ lệch khoảng 0,2 % so với số liệu từ \qty{1}{°C} tới \qty{100}{°C}. Đường có ẩn nhiệt giảm dần lệch nhiều nhất 1,6 %, còn đường có ẩn nhiệt không đổi lệch tới 36 %. Vậy @eq:phs-clapeyron đúng, và các sai số đến từ hai mô hình. Phần 1,6 % chủ yếu đến từ mô hình hơi lí tưởng. Chương trình còn đọc ngược đường cong và liệt kê nhiệt độ sôi ở các áp suất từ 20 tới \qty{200}{kPa}: ở \qty{70}{kPa}, nước sôi ở \qty{89.8}{°C}. Bạn đổi độ dốc $\lambda$ bằng cờ `-slope`.
 :::
 
 Đọc theo chiều ngược lại, hai điểm của đường cho ra ẩn nhiệt. Người ta thường đo ẩn nhiệt theo cách ấy: áp kế và nhiệt kế dễ dùng hơn nhiệt lượng kế đặt trên một chất lỏng đang sôi.

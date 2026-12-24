@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "3e488427"
+source_hash: "a546cf91"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Chương trình `sims/T1/vdw` tìm đoạn nằm ngang bằng cách thử dần.
 :::
 
 ::: example ex:rgs-lever (Bao nhiêu phần là chất lỏng?)
-Trong một bình ở \qty{23}{°C} (\qty{296.5}{K}), cacbon điôxit có $V_\mathrm{m} = \qty{100}{cm^3/mol}$. Theo phép đo, chất lỏng và chất khí cân bằng ở nhiệt độ này có thể tích mol lần lượt là \qty{60.0}{cm^3/mol} và \qty{196.1}{cm^3/mol}. Bao nhiêu phần số mol là chất lỏng, và chất lỏng chiếm bao nhiêu phần của bình?
+Trong một bình ở \qty{23.4}{°C} (\qty{296.5}{K}), cacbon điôxit có $V_\mathrm{m} = \qty{100}{cm^3/mol}$. Theo phép đo, chất lỏng và chất khí cân bằng ở nhiệt độ này có thể tích mol lần lượt là \qty{60.0}{cm^3/mol} và \qty{196.1}{cm^3/mol}. Bao nhiêu phần số mol là chất lỏng, và chất lỏng chiếm bao nhiêu phần của bình?
 
 *Giải.* Theo @eq:rgs-lever, phần khí là
 $$ x = \frac{V_\mathrm{m} - V_\mathrm{l}}{V_\mathrm{g} - V_\mathrm{l}} = \frac{100 - 60.0}{196.1 - 60.0} = 0.294 , $$

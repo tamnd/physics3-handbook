@@ -1,7 +1,7 @@
 ---
 title: Cân bằng pha
 source: content/T1-thermal-physics/12-phase-equilibria/index.md
-source_hash: "679a0f14"
+source_hash: "71612a68"
 translator: agent
 reviewed_by: ""
 ---

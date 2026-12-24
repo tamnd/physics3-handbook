@@ -97,7 +97,7 @@ The program `sims/T1/vdw` finds the level line by trial. It takes $a$ and $b$ fr
 :::
 
 ::: example ex:rgs-lever (How much of it is liquid?)
-In a bottle at \qty{23}{°C} (\qty{296.5}{K}) carbon dioxide has $V_\mathrm{m} = \qty{100}{cm^3/mol}$. Measured liquid and gas in equilibrium at this temperature have the molar volumes 60.0 and \qty{196.1}{cm^3/mol}. Which share of the moles is liquid, and which share of the bottle does the liquid fill?
+In a bottle at \qty{23.4}{°C} (\qty{296.5}{K}) carbon dioxide has $V_\mathrm{m} = \qty{100}{cm^3/mol}$. Measured liquid and gas in equilibrium at this temperature have the molar volumes 60.0 and \qty{196.1}{cm^3/mol}. Which share of the moles is liquid, and which share of the bottle does the liquid fill?
 
 *Solve.* By @eq:rgs-lever the share of the gas is
 $$ x = \frac{V_\mathrm{m} - V_\mathrm{l}}{V_\mathrm{g} - V_\mathrm{l}} = \frac{100 - 60.0}{196.1 - 60.0} = 0.294 , $$

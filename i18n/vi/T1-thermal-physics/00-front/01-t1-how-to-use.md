@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần, theo thứ tự này:
 9. Bài tập theo ba mức độ khó. Một sao (★) dùng một mục, hai sao (★★) cần chọn một phương pháp, và ba sao (★★★) cần một ý tưởng. Lời giải các bài ★ và ★★ và gợi ý cho các bài ★★★ nằm ở cuối chương.
 10. Ghi chú: lịch sử của các ý tưởng, các ứng dụng ngày nay và các sách khác.
 
-Trên trang web của cuốn sách, một số hình chuyển động được. Ở đó bạn có thể pha nước nóng với nước lạnh, cho một động cơ Carnot chạy hoặc kéo dãn một sợi dây chun, và xem các con số thay đổi. Sách in cho thấy một trạng thái của mỗi hình chuyển động.
+Trên trang web của cuốn sách, một số hình chuyển động được. Ở đó bạn có thể pha nước nóng với nước lạnh, cho một động cơ Carnot chạy hoặc kéo giãn một sợi dây chun, và xem các con số thay đổi. Sách in cho thấy một trạng thái của mỗi hình chuyển động.
 
 ## Các bài thực hành và bộ dụng cụ
 
@@ -76,7 +76,7 @@ Cả bộ dụng cụ giá khoảng 130 đô la Mỹ vào năm 2026. Ba món chi
 - Một ống tiêm bịt kín sẽ đẩy ngược lại. Hãy giữ chắc, hướng đầu ống ra xa mọi người, và để pít-tông trở về từ từ.
 - Không bao giờ cho một tấm Peltier chạy khi bộ tản nhiệt của nó không ngâm trong nước, và giữ điện áp ở \qty{5}{V} trở xuống (Chương 7).
 - Không bao giờ nối hai cực của một viên pin bằng một sợi dây trần. Hãy dùng pin kiềm, không bao giờ dùng pin lithium (Chương 10).
-- Khi kéo dãn dây chun, hướng nó ra xa mặt và đeo kính (Chương 11).
+- Khi kéo giãn dây chun, hướng nó ra xa mặt và đeo kính (Chương 11).
 - Không bao giờ đốt nóng động cơ đồ chơi trên ngọn lửa hay trên bếp (Chương 6). Không bao giờ chiếu tia laser của nhiệt kế hồng ngoại vào mắt (Chương 5).
 - Dùng bi thép, không bao giờ dùng bi chì (Chương 3). Nhặt ngay các viên bi và hạt nhựa bị rơi: chúng dễ làm trượt chân, và trẻ nhỏ có thể nuốt phải.
 

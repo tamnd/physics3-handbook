@@ -22,7 +22,7 @@ After this chapter you can:
 - explain why a cylinder of liquid carbon dioxide keeps its pressure until it is nearly empty;
 - define the chemical potential of a pure substance and use it to say which way matter goes between two phases;
 - derive the Clausius-Clapeyron equation from the equality of the chemical potentials, and test it on the data of water;
-- integrate it with a latent heat that changes with the temperature, and find the boiling point at any pressure.
+- integrate it with a latent heat that changes with the temperature, and find the boiling point at any pressure;
 - find how much pressure lowers the melting point of ice, and judge whether pressure explains the skate, the glacier and the wire;
 - measure the vapour pressure of water with a syringe and a pressure sensor, and find the latent heat from the readings.
 
