@@ -27,7 +27,7 @@ The radial velocity of the Sun seen edge on over 60 years, from Jupiter and Satu
 :::
 
 ::: exercise exr:exo-proxima (The nearest planet) {level=2 kind=computation}
-The star Proxima Centauri, $\qty{1.30}{pc}$ away, has the mass $0.122\,M_\odot$ and the luminosity $0.00155\,L_\odot$. The spectrograph ESPRESSO found a swing with $K = \qty{1.24}{m/s}$ and $P = \qty{11.19}{d}$ [@faria2022]. (a) Find the minimum mass of the planet Proxima b. (b) Find the radius of its orbit. (c) What flux does it get, in units of the flux of the Earth? (d) Find its equilibrium temperature for $A = 0.30$, and decide whether it lies in the habitable zone of @eq:exo-hz.
+The star Proxima Centauri, $\qty{1.30}{pc}$ away, has the mass $0.122\,M_\odot$ and the luminosity $0.00155\,L_\odot$. The spectrograph ESPRESSO found a swing with $K = \qty{1.24}{m/s}$ and $P = \qty{11.19}{d}$ [@faria2022]. (a) Find the minimum mass of the planet Proxima b. (b) Find the radius of its orbit. (c) What flux does it get, in units of the flux of the Earth?
 :::
 
 ## Transits
@@ -54,58 +54,6 @@ Kepler watched about 150 000 stars. Take them all to be like the Sun. (a) A hot 
 
 ::: exercise exr:exo-star-density (Weighing a star with a clock) {level=2 kind=computation}
 A planet with $k = R_\mathrm{p}/R_\star = 0.10$ makes central transits ($b = 0$) every 3.0 days, each lasting 2.5 hours. (a) Use @eq:exo-duration to find $a/R_\star$. (b) Find the density of the star by @eq:exo-star-density, and compare it with that of the Sun, $\qty{1410}{kg/m^3}$. (c) Is the star more likely a dwarf of class K or a giant?
-:::
-
-## Other ways to find planets
-
-::: exercise exr:exo-pulsar-mass (The planets of a pulsar) {level=2 kind=computation}
-The pulses of PSR B1257+12 run early and late by $\pm\qty{1.31}{ms}$ with the period 66.54 days [@konacki2003]. Take the mass of the pulsar to be $1.4\,M_\odot$. (a) How far does the pulsar move along the line of sight from its mean place? This is $a_\star \sin i$. (b) Find the radius $a$ of the planet's orbit. (c) Find $m \sin i$ in Earth masses. (d) The orbit is inclined by $i = \qty{53}{°}$. Find the true mass.
-:::
-
-::: exercise exr:exo-contrast (How faint is a planet?) {level=2 kind=estimation}
-A planet of radius $R_\mathrm{p}$ at the distance $a$ reflects toward us about $p\,(R_\mathrm{p}/a)^2$ of the light of its star, where the factor $p$ is about 0.5 for Jupiter and 0.37 for the Earth. (a) Find this ratio for Jupiter and for the Earth. (b) Find the angle between each and the Sun, seen from $\qty{10}{pc}$. (c) A young planet of $1.2\,R_\mathrm{J}$ glows at $\qty{1000}{K}$ beside a star of $1.5\,R_\odot$ at $\qty{7400}{K}$. Find the ratio of their luminosities by @eq:str-luminosity-radius. (d) Why do direct images use the infrared?
-:::
-
-## The census
-
-::: exercise exr:exo-archive (The bias of the transits) {level=2 kind=data}
-Use the file of the NASA Exoplanet Archive in `data/A1/exoplanet-archive/`. (a) Among the planets found by transits, what share have periods shorter than 10 days? (b) Compute the chance of a transit, $R_\star/a$, for a planet at the period of 4 days and at 400 days around a star like the Sun. (c) A search of 27 days needs at least two transits. Which periods can it find? (d) Explain the share of (a) with (b) and (c).
-:::
-
-::: exercise exr:exo-hot-jupiters (Why hot Jupiters came first) {level=1 kind=computation}
-Compare a planet of the mass of Jupiter at $\qty{0.05}{au}$ from a star like the Sun with Jupiter itself. (a) Find the period of each. (b) Find the ratio of their semi-amplitudes by @eq:exo-k. (c) Find the ratio of their chances of a transit. (d) Why were the first planets found around stars like the Sun hot Jupiters, although they are rare?
-:::
-
-## Could there be life?
-
-::: exercise exr:exo-teq-giants (Hot giants) {level=1 kind=computation}
-(a) 51 Pegasi has the luminosity $1.37\,L_\odot$, and its planet orbits at $\qty{0.052}{au}$. Find the equilibrium temperature of the planet for $A = 0.10$. (b) HD 209458 has $T_\star = \qty{6091}{K}$, and its planet has $a/R_\star = 8.76$. Find the equilibrium temperature of HD 209458 b for $A = 0$, by the second form of @eq:exo-teq.
-:::
-
-::: exercise exr:exo-zones (Three zones) {level=1 kind=computation}
-@fig:exo-exr-zones shows three stars of the luminosities $0.20$, $1.0$ and $25\,L_\odot$. (a) Find the edges of the habitable zone of each by @eq:exo-hz. (b) The star of $0.20\,L_\odot$ has the mass $0.70\,M_\odot$. Find the period of a planet in the middle of its zone. (c) The star of $25\,L_\odot$ will leave the main sequence after about 1 billion years. Why does that matter for life on its planets?
-:::
-
-::: figure fig:exo-exr-zones {fig=a1-13-exr-zones width=1}
-The habitable zones of three stars of $0.20$, $1.0$ and $25\,L_\odot$, on one logarithmic scale of distance from 0.1 to 20 au.
-:::
-
-::: exercise exr:exo-scale-height (Air in transit) {level=2 kind=computation}
-(a) WASP-39 b has the mass $89.3\,M_\oplus$ and the radius $14.3\,R_\oplus$. Its air of hydrogen and helium, with $\mu = 2.3$, is at about $\qty{1100}{K}$. Find its gravity and its scale height by @eq:exo-scale-height. (b) Find the change of depth for each scale height, $2 R_\mathrm{p} H/R_\star^2$, with $R_\star = 0.939\,R_\odot$. (c) Repeat for TRAPPIST-1 e, with $0.692\,M_\oplus$, $0.920\,R_\oplus$, an air of nitrogen with $\mu = 28$ at $\qty{250}{K}$, and $R_\star = 0.119\,R_\odot$. (d) Which air is easier to study, and why?
-:::
-
-## The lab
-
-::: exercise exr:exo-lab-times (The period from the times) {level=1 kind=data}
-The eight middles of the transits of HD 209458 b in the lab come at the times, in days, 2826.78091, 2830.30582, 2833.83044, 2837.35521, 2840.87987, 2844.40473, 2847.92942 and 2851.45407. (a) Find the period from the first and the last time alone. (b) Fit a straight line $t_n = T_0 + nP$ to all eight. (c) Plot the residuals in minutes, as in @fig:exo-exr-times. (d) Why does the fit of all eight times give a smaller uncertainty than the first and the last alone?
-:::
-
-::: figure fig:exo-exr-times {fig=a1-13-exr-times width=0.8}
-The residuals of the eight transit times of HD 209458 b from a straight line, in minutes, against the number of the transit. Data: TESS, sector 56.
-:::
-
-::: exercise exr:exo-lab-limb (Why the uniform fit fails) {level=2 kind=computation}
-The lab found $k = 0.1219$, $b = 0.53$ and $u = 0.42$. (a) At the middle of the transit, the planet lies at the distance $b$ from the centre of the disk, where $\cos\theta = \sqrt{1 - b^2}$. Find the brightness there, $1 - u\,(1 - \cos\theta)$. (b) The mean brightness of the whole disk is $1 - u/3$. Find the ratio of the brightness at the planet to the mean. (c) The depth at the middle is about $k^2$ times this ratio. Compare it with the 1.61 percent of the lab. (d) Why did step 4 of the lab give too large a $k$?
 :::
 
 ::: exercise exr:exo-program (A light curve by program) {level=3 kind=computation}

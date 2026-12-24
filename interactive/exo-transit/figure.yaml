@@ -1,0 +1,85 @@
+# A1, chapter 13, fig:exo-transit (sec:exo-transits). A planet crosses the disk of its star, with the light curve
+# below. The reader sets the ratio of the radii k = R_p / R_star, the impact parameter b and the limb darkening u of the
+# linear law. The period is 3 d and a / R_star = 10, as in exr:exo-program.
+inputs:
+  - key: k
+    label:
+      en: "Ratio of the radii, <var>R</var><sub>p</sub> / <var>R</var><sub>⋆</sub>"
+      vi: "Tỉ số bán kính, <var>R</var><sub>p</sub> / <var>R</var><sub>⋆</sub>"
+    min: 0.02
+    max: 0.25
+    step: 0.005
+    start: 0.12
+  - key: b
+    label:
+      en: "Impact parameter, <var>b</var>"
+      vi: "Tham số va chạm, <var>b</var>"
+    min: 0
+    max: 0.95
+    step: 0.01
+    start: 0.5
+  - key: u
+    label:
+      en: "Limb darkening, <var>u</var>"
+      vi: "Sự tối rìa, <var>u</var>"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.6
+readout:
+  - key: k2
+    label:
+      en: "Share of the disk covered, <var>k</var>²"
+      vi: "Phần đĩa bị che, <var>k</var>²"
+    unit: ""
+    digits: 4
+  - key: depth
+    label:
+      en: "Depth at mid-transit, <var>δ</var>"
+      vi: "Độ sâu ở giữa lần đi qua, <var>δ</var>"
+    unit: ""
+    digits: 4
+  - key: ratio
+    label:
+      en: "Depth over <var>k</var>²"
+      vi: "Độ sâu chia cho <var>k</var>²"
+    unit: ""
+    digits: 2
+  - key: T14
+    label:
+      en: "Duration, <var>T</var><sub>14</sub>"
+      vi: "Thời gian kéo dài, <var>T</var><sub>14</sub>"
+    unit: "h"
+    digits: 2
+say:
+  graze:
+    en: "With b > 1 − k the planet covers only the edge of the star. The dip is shallow and V-shaped, {depth_en} deep."
+    vi: "Với b > 1 − k, hành tinh chỉ che phần rìa của ngôi sao. Lần sụt nông và có dạng chữ V, sâu {depth_vi}."
+  flat:
+    en: "With no limb darkening the floor of the dip is flat, and its depth is k² = {depth_en}."
+    vi: "Khi không có sự tối rìa, đáy của lần sụt phẳng, và độ sâu của nó là k² = {depth_vi}."
+  round:
+    en: "The limb is darker than the centre, so the floor of the dip is round. In the middle it is {depth_en} deep, {ratio_en} times k²."
+    vi: "Rìa tối hơn tâm, nên đáy của lần sụt cong. Ở giữa nó sâu {depth_vi}, gấp {ratio_vi} lần k²."
+# The values come from running the model of figure.js in node: the overlap of two circles, weighted by the linear
+# law at the middle of the covered part over the mean brightness 1 - u/3, and eq:exo-duration for T14.
+checks:
+  # the start values
+  - in: {}
+    out: {depth: 0.016553074360871944, k2: 0.0144, T14: 2.296867675057245, say: round}
+  # no limb darkening: the depth is k^2
+  - in: {k: 0.1, b: 0, u: 0}
+    out: {depth: 0.010000000000000009, ratio: 1.0000000000000007, T14: 2.5210142985756225, say: flat}
+  # exr:exo-program: 0.0125 here, 0.01248 from the full program
+  - in: {k: 0.1, b: 0, u: 0.6}
+    out: {depth: 0.012499999999999956, ratio: 1.2499999999999953, say: round}
+  - in: {k: 0.1, b: 0.5, u: 0.6}
+    out: {depth: 0.011495190528383326, T14: 2.2455267875529876, say: round}
+  # grazing transits: the dip is shallower than k^2
+  - in: {k: 0.2, b: 0.9, u: 0.6}
+    out: {depth: 0.028269528821683654, ratio: 0.7067382205420912, T14: 1.819084605182463, say: graze}
+  - in: {k: 0.25, b: 0.95, u: 1}
+    out: {depth: 0.02965631044378436, ratio: 0.4745009671005498, say: graze}
+  # an Earth-size planet of a red dwarf
+  - in: {k: 0.02, b: 0, u: 0}
+    out: {depth: 0.00039999999999995595, T14: 2.337667804133759, say: flat}

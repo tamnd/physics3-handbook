@@ -64,7 +64,7 @@ The chance is low, so a search must watch many stars at once, and for a long tim
 Kepler's stars were faint and far, which made the planets hard to study further. The satellite TESS, launched in 2018, looks at bright stars nearby instead [@ricker2015]. Its four cameras watch a strip of 24 by 96 degrees for 27 days, and then turn to the next strip. In two years they covered most of the sky (@fig:exo-fields). The light curve that opens this chapter is from TESS.
 
 ::: figure fig:exo-fields {fig=a1-13-fields width=1}
-The sky in galactic coordinates, with the field of Kepler in Cygnus and Lyra, and the 26 strips that TESS watched in its first two years. The strips overlap near the poles of the ecliptic, where TESS watched for a whole year.
+The sky in galactic coordinates, with the field of Kepler in Cygnus and Lyra, and the 26 strips that TESS was planned to watch in its first two years [@ricker2015]. The strips overlap near the poles of the ecliptic, where TESS watched the same stars for up to a year.
 :::
 
 ## Density

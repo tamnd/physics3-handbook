@@ -64,7 +64,7 @@ $$ m \sin i = \qty{56}{m/s} \times \left( \frac{\qty{3.655e5}{s}}{2\pi \times \q
 That is $0.48$ of the mass of Jupiter, or 152 Earth masses. By @eq:hrd-third-law the orbit has $a = (1.11 \times (4.23/365.25)^2)^{1/3}\ \mathrm{au} = \qty{0.053}{au}$. That is seven times closer to its star than Mercury is to the Sun. At that distance the planet must be heated to more than $\qty{1000}{K}$.
 :::
 
-Nobody had expected such a world. A giant planet of the mass of Jupiter, on an orbit of a few days, is a **hot Jupiter**. In the Solar System the giants lie far out, beyond $\qty{5}{au}$. The models of how planets form put the giants there, where ice can freeze. So hot Jupiters most likely formed far out and moved inward later. @sec:exo-census asks how common they are.
+Nobody had expected such a world. A giant planet of the mass of Jupiter, on an orbit of a few days, is a **hot Jupiter**. In the Solar System the giants lie far out, beyond $\qty{5}{au}$. The models of how planets form put the giants there, where ice can freeze. So hot Jupiters most likely formed far out and moved inward later. Later in this chapter we ask how common they are.
 
 ## A metre per second
 
@@ -73,7 +73,7 @@ How small a shift can a spectrograph measure? A speed of $\qty{1}{m/s}$ shifts a
 @fig:exo-sun-wobble sets the Sun's swing against these limits. Jupiter's $\qty{12.5}{m/s}$ stands far above them. The Earth's $\qty{0.09}{m/s}$ lies below even ESPRESSO's aim. The star itself is a worse limit than the instrument. Its surface boils, and its spots turn with it, and both move the lines by about $\qty{1}{m/s}$. An Earth around a star like the Sun is still beyond the radial velocity method.
 
 ::: figure fig:exo-sun-wobble {fig=a1-13-sun-wobble width=1}
-The radial velocity of the Sun seen edge on over 24 years, from Jupiter alone (large swing) and from the Earth alone (small swing, drawn 10 times larger as well). The dashed lines mark $\pm\qty{1}{m/s}$, near the best precision of HARPS, and $\pm\qty{0.1}{m/s}$, the aim of ESPRESSO.
+The radial velocity of the Sun seen edge on over 24 years. Top: from Jupiter alone. Bottom: from the Earth alone, and the same swing drawn 10 times larger. The dashed lines mark $\pm\qty{1}{m/s}$, near the best precision of HARPS, and $\pm\qty{0.1}{m/s}$, the aim of ESPRESSO.
 :::
 
 ::: check chk:exo-wobble
