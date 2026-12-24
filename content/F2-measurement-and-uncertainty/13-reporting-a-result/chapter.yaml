@@ -1,0 +1,7 @@
+title: Reporting a result
+budget: 18
+concepts: [expanded-uncertainty, coverage-factor, effective-degrees-of-freedom, concise-notation]
+figures: [f2-13-opening, f2-13-shapes, f2-13-coverage, f2-13-tfactor, f2-13-uu, f2-13-bars, f2-13-overlap, f2-13-plot]
+sims: []
+data: [codata-g]
+sources: [jcgm2008gum, jcgm2012vim, jcgm2008mc, mohr2025, welch1947, satterthwaite1946, taylor1997]
