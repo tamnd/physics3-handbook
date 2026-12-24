@@ -1,7 +1,7 @@
 ---
 title: Đa thức Legendre và hàm điều hòa cầu
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/index.md
-source_hash: "cea2d15b"
+source_hash: "e39b6314"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ La bàn chỉ hướng bắc vì Trái Đất là một nam châm, nhưng không
 
 Câu trả lời bắt đầu từ phương trình Laplace. Phía trên mặt đất hầu như không có dòng điện, nên từ trường là gradien của một thế thỏa mãn $\nabla^2 V = 0$. Trên mặt cầu, phương trình tách biến được trong tọa độ cầu. Mỗi nghiệm tách biến là một lũy thừa của khoảng cách nhân với một hình trên mặt cầu. Những hình có trục đối xứng là các đa thức Legendre, mà Chương 8 đã gặp dưới dạng các mode của một bài toán Sturm-Liouville.
 
-Trước hết chương này tách biến phương trình (@sec:lgd-spherical) và dựng các đa thức từ một hàm sinh duy nhất (@sec:lgd-polynomials). Hàm ấy cũng khai triển được $1/\lvert\mathbf{r} - \mathbf{r}'\rvert$. Khi đó mọi nhóm điện tích, nhìn từ xa, giống tổng của một đơn cực, một lưỡng cực và một tứ cực, mỗi phần giảm theo khoảng cách nhanh hơn phần trước (@sec:lgd-multipoles). Tiếp theo là các mặt cầu giữ ở một thế cho trước, nằm trong điện trường đều và nằm gần một điện tích (@sec:lgd-spheres). Hàm điều hòa cầu thêm vào chiều quay quanh trục, và cùng với chúng là từ trường và hình dạng Trái Đất. Một bài thực hành dùng điện thoại so sánh từ trường trong nhà bạn với mô hình.
+Trước hết chương này tách biến phương trình (@sec:lgd-spherical) và dựng các đa thức từ một hàm sinh duy nhất (@sec:lgd-polynomials). Hàm ấy cũng khai triển được $1/\lvert\mathbf{r} - \mathbf{r}'\rvert$. Khi đó mọi nhóm điện tích, nhìn từ xa, giống tổng của một đơn cực, một lưỡng cực và một tứ cực, mỗi phần giảm theo khoảng cách nhanh hơn phần trước (@sec:lgd-multipoles). Tiếp theo là các mặt cầu giữ ở một thế cho trước, nằm trong điện trường đều và nằm gần một điện tích (@sec:lgd-spheres). Hàm điều hòa cầu thêm vào chiều quay quanh trục (@sec:lgd-harmonics), và cùng với chúng là từ trường và hình dạng Trái Đất (@sec:lgd-earth). Một bài thực hành dùng điện thoại so sánh từ trường nơi bạn sống với mô hình (@sec:lgd-compass-lab), và @sec:lgd-misconceptions gom lại sáu sai lầm phổ biến.
 
 Math 3.0 cho các chứng minh. Hàm Legendre và hàm điều hòa cầu có trong math3:N23, còn phương trình Laplace trong quả cầu có trong math3:N9. Ở đây mỗi kết quả kết thúc bằng một thế, một điện tích hay một từ trường mà bạn đo được.
 

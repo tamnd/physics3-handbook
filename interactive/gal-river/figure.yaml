@@ -1,0 +1,43 @@
+# R1, chapter 1, fig:gal-river. Two boats at u = 2 m/s relative to the water race over d = 100 m and back on a river
+# that flows at w, as figs/R1/r1-01-river.py: one along the river, d/(u - w) + d/(u + w), and one across it,
+# 2d/sqrt(u^2 - w^2), heading upstream at the angle asin(w/u). The reader sets w. The start value w = 1 m/s is the
+# still picture: 133.3 s and 115.5 s. With w = 0 both take 100 s.
+inputs:
+  - key: w
+    label:
+      en: "Speed of the river, <var>w</var> (m/s)"
+      vi: "Tốc độ dòng sông, <var>w</var> (m/s)"
+    min: 0
+    max: 1.6
+    step: 0.1
+    start: 1
+readout:
+  - key: ta
+    label:
+      en: "Trip along the river"
+      vi: "Chuyến dọc sông"
+    unit: "s"
+    digits: 1
+  - key: tc
+    label:
+      en: "Trip across the river"
+      vi: "Chuyến ngang sông"
+    unit: "s"
+    digits: 1
+say:
+  still:
+    en: "Still water: both boats move at 2 m/s over the bank, and both round trips take {ta} s."
+    vi: "Nước đứng yên: cả hai thuyền đi với tốc độ 2 m/s so với bờ, và cả hai chuyến khứ hồi đều mất {ta} s."
+  current:
+    en: "The river flows at {w} m/s. The boat along it takes {ta} s, the boat across {tc} s. The current slows both, and the boat along the river more."
+    vi: "Dòng sông chảy với tốc độ {w} m/s. Thuyền đi dọc sông mất {ta} s, thuyền đi ngang sông mất {tc} s. Dòng nước làm chậm cả hai, nhưng làm chậm thuyền dọc sông nhiều hơn."
+checks:
+  # fig:gal-river: 100/1 + 100/3 = 133.3 s; 200/sqrt(3) = 115.5 s
+  - in: {}
+    out: {ta: 133.33333333333334, tc: 115.47005383792516, say: current}
+  # still water, the low end of the slider: 100 s each
+  - in: {w: 0}
+    out: {ta: 100, tc: 100, say: still}
+  # the high end of the slider, w = 1.6 m/s: 100/0.4 + 100/3.6 and 200/sqrt(1.44)
+  - in: {w: 1.6}
+    out: {ta: 277.7777777777778, tc: 166.6666666666667, say: current}

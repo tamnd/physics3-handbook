@@ -44,7 +44,7 @@ reviewed_by: ""
 1. Ở \qty{13.1}{°C}, phần lớn cacbon điôxit là chất lỏng, và áp suất nằm ngang. Đó là chỗ phương trình kém nhất. Ở \qty{48.1}{°C}, với mọi thể tích chỉ có một chất lưu.
 2. Số đọc đặc nhất, với \qty{88.0}{cm^3/mol}. Trong khí loãng, $b$ là một phần nhỏ của thể tích, và một thay đổi của $b$ có thể được $a$ bù lại.
 3. Khí lí tưởng có $RT/V_\mathrm{m} = p$, nên $a$ sẽ bằng không ở mọi dòng.
-4. $V_\mathrm{m} = 232{,}5 \times 1{,}3096 = \qty{304.5}{cm^3/mol}$ và $p = \qty{57.6}{bar}$. Với $T = \qty{308.6}{K}$, dấu ngoặc bằng $97{,}3 - 57{,}6 = \qty{39.7}{bar}$, và $a = \qty{0.368}{Pa.m^6/mol^2}$. Nó lớn hơn giá trị trung bình ở \qty{48.1}{°C} \qty{6}{\%}.
+4. $V_\mathrm{m} = 232{,}5 \times 1{,}3096 = \qty{304.5}{cm^3/mol}$ và $p = \qty{57.6}{bar}$. Với $T = \qty{308.6}{K}$, dấu ngoặc bằng $97{,}3 - 57{,}6 = \qty{39.7}{bar}$, và $a = \qty{0.368}{Pa.m^6/mol^2}$. So với giá trị trung bình ở \qty{48.1}{°C}, nó lớn hơn \qty{6}{\%}.
 :::
 
 ::: answer chk:rgs-joule-thomson
