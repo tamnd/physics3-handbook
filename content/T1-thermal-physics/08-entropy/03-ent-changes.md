@@ -49,6 +49,10 @@ Each term now holds one variable. Integrate from $(T_1, V_1)$ to $(T_2, V_2)$, w
 $$ \Delta S = C_V \ln\frac{T_2}{T_1} + nR \ln\frac{V_2}{V_1} . $$ {#eq:ent-ideal-gas}
 :::
 
+::: lean der:ent-ideal-gas
+Lean checks this derivation for a fixed $C_V$ and any smooth path of $T > 0$ and $V > 0$. With the integral of Mathlib it adds up $C_V\,\mathrm{d}T/T + p\,\mathrm{d}V/T$ along the path. The result is @eq:ent-ideal-gas and does not depend on the path. The gas law is an assumption here.
+:::
+
 The result depends on the two end states and on nothing else, as it should. In @fig:ent-two-paths we found the two terms one after the other, \qty{0.843}{J/K} for the warming and \qty{0.576}{J/K} for the room.
 
 A quick test is a slow expansion with no heat. It is reversible, so $\Delta S = 0$, and the gas must pay for its room by getting colder: $C_V \ln(T_2/T_1) = -nR\ln(V_2/V_1)$. With $nR = (\gamma - 1)\,C_V$ this says $T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1}$. That is the adiabat of @eq:cal-adiabat-temp, found here with no new work.

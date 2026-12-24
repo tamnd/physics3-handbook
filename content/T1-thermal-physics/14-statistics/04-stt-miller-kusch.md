@@ -51,6 +51,10 @@ Its slope is zero where $4/v = 2v/v_\mathrm{p}^2$, so the peak lies at $v_\mathr
 $$ \frac{I}{I_\mathrm{m}} = \left(\frac{v}{v_\mathrm{m}}\right)^4 e^{2(1 - v^2/v_\mathrm{m}^2)} , \qquad v_\mathrm{m} = \sqrt{\frac{4k_\mathrm{B}T}{m}} . $$ {#eq:stt-beam}
 :::
 
+::: lean der:stt-beam
+Lean checks this derivation for the distribution of @eq:stt-maxwell-boltzmann. With the two factors $v$ as assumptions, it shows that the intensity has its largest value at $v_\mathrm{m}$ and finds the curve $I/I_\mathrm{m}$. Lean also checks @der:stt-selector, with the exact width of the band of speeds.
+:::
+
 ::: figure fig:stt-beam-law {fig=t1-14-beam-law width=0.9}
 From the gas to the detector. The solid curve is the distribution of the speeds in the oven. The dashed curve is the beam behind the slit, with one more factor of $v$. The dash-dotted curve is what a turning drum passes, with two. All three are drawn with the same height. The speed is in units of $v_\mathrm{p}$, and the peaks lie at 1, 1.22 and 1.41.
 :::

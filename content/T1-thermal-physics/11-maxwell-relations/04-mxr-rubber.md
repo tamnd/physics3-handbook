@@ -53,6 +53,10 @@ The links turn freely, so the energy does not depend on $L$. By @eq:mxr-band-df,
 $$ f = -T\left(\frac{\partial S}{\partial L}\right)_T = \frac{k_\mathrm{B} T L}{N b^2} . $$ {#eq:mxr-chain-f}
 :::
 
+::: lean der:mxr-chain
+Lean checks four steps of this derivation: the length of the chain, the factor $(N - n + 1)/n$ for one more link, the sum of the small steps, and the slope of $S(L)$. The entropy $S = k_\mathrm{B}\ln\Omega$ and the short form of the logarithm for a long chain are not proved in Lean.
+:::
+
 The chain pulls like a spring, in proportion to the stretch, but its stiffness grows with the temperature. Check the Maxwell relation @eq:mxr-band-maxwell: the slope of the entropy is $-k_\mathrm{B}L/(Nb^2)$, and $-(\partial f/\partial T)_L$ is the same. The approximation holds well even for a short chain. For $N = 20$ and $n = 15$, the exact count gives $\ln(15504/184756) = -2.48$, against $-2m^2/N = -2.50$.
 
 A chain does not pull because its links attract. It pulls because the heat shakes it, and a shaken chain is far more likely to be found coiled than straight. A hotter chain is shaken harder, so it pulls harder. The gas of @sec:ent-changes is the same at heart. It pushes because its molecules have more room in a larger volume, and its pressure grows with $T$ at a fixed volume.

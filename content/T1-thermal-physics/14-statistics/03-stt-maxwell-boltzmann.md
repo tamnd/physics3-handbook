@@ -41,6 +41,10 @@ $$ f(v)\,\mathrm{d}v = C\,4\pi v^2\,e^{-mv^2/(2k_\mathrm{B}T)}\,\mathrm{d}v . $$
 All the fractions add up to 1, and this fixes the constant. The Gaussian integral (math3:N2) gives $C = \left(m/(2\pi k_\mathrm{B}T)\right)^{3/2}$.
 :::
 
+::: lean der:stt-maxwell-boltzmann
+Lean checks the constant of this derivation. With the Gaussian integral of Mathlib, all fractions add up to 1 exactly for the $C$ of @eq:stt-maxwell-boltzmann. Lean also checks @der:stt-factor for a large body at a fixed $T$. The three speeds of @der:stt-three-speeds come from the same integrals.
+:::
+
 ::: figure fig:stt-shell {fig=t1-14-shell width=1}
 (a) The velocities of 600 molecules as points, seen in the plane of $v_x$ and $v_y$. The ring holds all the velocities with nearly the same speed. (b) Where the peak comes from. The volume of the shell grows as $v^2$, the Boltzmann factor falls, and their product has a peak. The speed is in units of $v_\mathrm{p} = \sqrt{2k_\mathrm{B}T/m}$.
 :::

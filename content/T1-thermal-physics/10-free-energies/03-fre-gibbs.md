@@ -79,6 +79,10 @@ $$ \mathrm{d}g = -x\,\mathrm{d}m . $$
 The height $g$ is thus a function of $m$, and its slope gives back $-x$. This $g(m)$ is the Legendre transform of $f(x)$.
 :::
 
+::: lean der:fre-legendre
+Lean checks this derivation near a slope $m$ of the curve. The point $x(m)$ with this slope must have a derivative, which is an assumption here. Then the tangent meets the vertical axis at $f - mx$, and the derivative of $g(m) = f - mx$ is $-x$.
+:::
+
 Now read $U$ for $f$ and $S$ for $x$. The slope is $T$, and the height where the tangent meets the axis is $U - TS$. So $F$ is what the tangents of $U$ cut off on the axis. In @fig:fre-legendre the tangent at \qty{400}{K} touches the curve at \qty{8.31}{kJ} and meets the axis at \qty{5.92}{kJ}.
 
 ::: figure fig:fre-legendre {fig=t1-10-legendre width=1 interactive=fre-legendre}

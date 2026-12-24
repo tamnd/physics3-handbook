@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hạt cườm trên khay lắc"
 source: content/T1-thermal-physics/14-statistics/05-stt-beads-lab.md
-source_hash: "2226a693"
+source_hash: "743697f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Trong mặt phẳng $v_x$, $v_y$, mật độ của các điểm vận tốc gi�
 $$ f(v) = \frac{2v}{v_\mathrm{p}^2}\,e^{-v^2/v_\mathrm{p}^2} . $$ {#eq:stt-lab-plane}
 Tỉ lệ các hạt nhanh hơn $v$ là tích phân từ $v$ trở đi, bằng $e^{-v^2/v_\mathrm{p}^2}$. Giá trị trung bình của $v^2$ là $v_\mathrm{p}^2$, nên $v_\mathrm{rms} = v_\mathrm{p}$. Tốc độ trung bình là $\bar{v} = \tfrac12\sqrt\pi\,v_\mathrm{p}$. Gộp lại,
 $$ \frac{v_\mathrm{rms}}{\bar{v}} = \frac{2}{\sqrt\pi} = 1.128 . $$ {#eq:stt-lab-ratio}
+:::
+
+::: lean der:stt-lab-plane
+Lean kiểm tra các tích phân của phép suy ra này với $v_\mathrm{p} > 0$. Mật độ @eq:stt-lab-plane có tổng bằng 1. Phần nhanh hơn $v$ là $e^{-v^2/v_\mathrm{p}^2}$, và tỉ số của hai tốc độ là $2/\sqrt\pi$. Việc các hạt cườm tuân theo quy luật này là giả thiết, và bài thí nghiệm kiểm tra giả thiết đó.
 :::
 
 Tỉ số này là một phép thử nhanh. Nó không phụ thuộc vào việc bạn lắc mạnh hay nhẹ. Nếu mọi hạt có cùng một tốc độ, nó bằng 1. Với một chất khí trong không gian, nó bằng $1{,}225/1{,}128 = 1{,}085$.

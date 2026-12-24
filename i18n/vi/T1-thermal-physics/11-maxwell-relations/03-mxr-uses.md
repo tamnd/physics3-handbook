@@ -1,7 +1,7 @@
 ---
 title: "Dùng các hệ thức"
 source: content/T1-thermal-physics/11-maxwell-relations/03-mxr-uses.md
-source_hash: "b00c9364"
+source_hash: "fa7ee542"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,10 @@ Lấy một bước ở áp suất không đổi rồi chia cho $\mathrm{d}T$:
 $$ \left(\frac{\partial S}{\partial T}\right)_p = \left(\frac{\partial S}{\partial T}\right)_V + \left(\frac{\partial S}{\partial V}\right)_T \left(\frac{\partial V}{\partial T}\right)_p . $$
 Nhân với $T$. Vế trái là $C_p$, số hạng đầu ở vế phải là $C_V$. Trong số hạng cuối, hệ thức Maxwell từ $F$ đổi $(\partial S/\partial V)_T$ thành $(\partial p/\partial T)_V$. Đó là $\alpha_V/\kappa_T$, như trong @ex:mxr-vessel, còn $(\partial V/\partial T)_p = V\alpha_V$. Vậy
 $$ C_p - C_V = T \cdot \frac{\alpha_V}{\kappa_T} \cdot V\alpha_V = \frac{TV\alpha_V^2}{\kappa_T} . $$ {#eq:mxr-cp-cv}
+:::
+
+::: lean der:mxr-cp-cv
+Lean kiểm tra phép suy ra này chỉ từ năng lượng Helmholtz, tại một trạng thái có $V \ne 0$ và $(\partial p/\partial V)_T \ne 0$. Theo giả thiết, năng lượng này khả vi liên tục hai lần ở lân cận trạng thái đó. Với cùng các giả thiết, Lean cũng kiểm tra phương trình năng lượng của @der:mxr-energy.
 :::
 
 Với khí lí tưởng, $\alpha_V = 1/T$ và $\kappa_T = 1/p$, nên vế phải là $TV p/T^2 = pV/T = nR$, đúng kết quả của @sec:cal-cp-cv. Công thức còn nói nhiều hơn thế. Mọi vật bền đều có $\kappa_T > 0$, và $\alpha_V$ có mặt dưới dạng bình phương, nên $C_p$ không bao giờ nhỏ hơn $C_V$. Hai nhiệt dung bằng nhau khi $\alpha_V = 0$, như với nước ở \qty{3.98}{°C}.

@@ -1,7 +1,7 @@
 ---
 title: Tốc độ của các phân tử
 source: content/T1-thermal-physics/14-statistics/03-stt-maxwell-boltzmann.md
-source_hash: "ee7ca8f7"
+source_hash: "a28272d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,10 @@ Năng lượng của một phân tử đang bay là $\tfrac12 mv^2$. Vẽ vận 
 Nhưng ta hỏi về tốc độ chứ không hỏi về vận tốc. Tất cả các vận tốc có tốc độ từ $v$ tới $v + \mathrm{d}v$ lấp đầy một vỏ cầu mỏng bán kính $v$. Thể tích của vỏ là $4\pi v^2\,\mathrm{d}v$. Tỉ lệ phân tử nằm trong vỏ này bằng mật độ nhân với thể tích,
 $$ f(v)\,\mathrm{d}v = C\,4\pi v^2\,e^{-mv^2/(2k_\mathrm{B}T)}\,\mathrm{d}v . $$
 Mọi tỉ lệ cộng lại bằng 1, và điều này định ra hằng số. Tích phân Gauss (math3:N2) cho $C = \left(m/(2\pi k_\mathrm{B}T)\right)^{3/2}$.
+:::
+
+::: lean der:stt-maxwell-boltzmann
+Lean kiểm tra hằng số trong phép suy ra này. Bằng tích phân Gauss của Mathlib, tổng mọi phần bằng 1 khi và chỉ khi $C$ có giá trị trong @eq:stt-maxwell-boltzmann. Lean cũng kiểm tra @der:stt-factor cho một vật lớn ở $T$ không đổi. Ba tốc độ của @der:stt-three-speeds được tính từ chính các tích phân đó.
 :::
 
 ::: figure fig:stt-shell {fig=t1-14-shell width=1}

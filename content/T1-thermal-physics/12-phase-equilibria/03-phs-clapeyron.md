@@ -17,6 +17,10 @@ where the last form divides the top and the bottom by the molar mass. So $\Delta
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{L}{T\,\Delta v} . $$ {#eq:phs-clapeyron}
 :::
 
+::: lean der:phs-clapeyron
+Lean checks this derivation for two phases with different volumes. Along the line the two chemical potentials are equal, by assumption. With the chain rule of Mathlib it finds both forms of the slope. Lean also checks @der:phs-cc-linear: it integrates the slope for an ideal vapour and a latent heat that falls along a line.
+:::
+
 This is the **Clausius-Clapeyron equation**. It holds on every line of a phase diagram, with $L$ the latent heat of a kilogram and $\Delta v = v_2 - v_1$ the change of its volume. Nothing in it is approximate. B1 gave two forms of it: @eq:bol-clapeyron, which turns it upside down for melting, and @eq:bol-cc-slope, which drops the liquid and treats the vapour as ideal.
 
 The signs explain the shapes of @fig:phs-water-diagram and @fig:phs-co2-diagram. Melting, boiling and sublimation all take in heat, so $L > 0$. Boiling and sublimation make a much larger volume, so their lines rise steeply to the right. When ice Ih melts, the volume shrinks, $\Delta v < 0$, and its line leans to the left. When dry ice melts, the volume grows, and its line leans to the right.

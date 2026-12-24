@@ -1,7 +1,7 @@
 ---
 title: Trạng thái vi mô và trạng thái vĩ mô
 source: content/T1-thermal-physics/14-statistics/01-stt-microstates.md
-source_hash: "b74ba8fc"
+source_hash: "d98ba997"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,10 @@ $$ N(N - 1)\cdots(N - n + 1) = \frac{N!}{(N - n)!} $$
 cách chọn theo thứ tự. Nhưng thứ tự không quan trọng. Cùng $n$ đồng xu ấy có thể được chọn theo $n!$ thứ tự, và tất cả cho cùng một trạng thái vi mô. Vậy ta chia cho $n!$:
 $$ \Omega(N, n) = \frac{N!}{n!\,(N - n)!} . $$ {#eq:stt-binomial}
 Đó là *hệ số nhị thức* (math3:P1). Ở @der:mxr-chain, nó đã đếm số hình dạng của một chuỗi.
+:::
+
+::: lean der:stt-binomial
+Lean kiểm tra phép suy ra này bằng cách đếm các tập hợp. Một trạng thái vi mô là tập hợp gồm $n$ đồng xu ngửa. Lean chỉ ra rằng số tập hợp này nhân với $n!$ bằng $N(N - 1)\cdots(N - n + 1)$. Vậy số tập hợp là @eq:stt-binomial, với mọi $n \le N$.
 :::
 
 Với bốn đồng xu và hai mặt ngửa, nó cho $24/(2 \times 2) = 6$, đúng như trong hình.

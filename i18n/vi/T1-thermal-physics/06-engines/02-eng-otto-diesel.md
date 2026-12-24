@@ -1,7 +1,7 @@
 ---
 title: Chu trình Otto và chu trình Diesel
 source: content/T1-thermal-physics/06-engines/02-eng-otto-diesel.md
-source_hash: "0c649538"
+source_hash: "d0334a85"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,10 @@ Hai bước còn lại là những đường đoạn nhiệt nối cùng hai th�
 $$ T_2 = T_1\,r^{\gamma - 1} , \qquad T_3 = T_4\,r^{\gamma - 1} . $$
 Lấy đẳng thức thứ hai trừ đẳng thức thứ nhất. Khi đó $T_3 - T_2 = r^{\gamma - 1}(T_4 - T_1)$, nên $Q_\mathrm{c}/Q_\mathrm{h} = r^{1 - \gamma}$. Theo @eq:eng-efficiency,
 $$ \eta = 1 - \frac{1}{r^{\gamma - 1}} . $$ {#eq:eng-otto}
+:::
+
+::: lean der:eng-otto
+Lean kiểm tra phép suy ra này với $C_V \ne 0$ bất kì và tỉ số $r > 0$ bất kì. Hai đường đoạn nhiệt, trên mỗi đường $TV^{\gamma-1}$ không đổi, là giả thiết ở đây. Từ đó và từ hai nhiệt lượng ở thể tích không đổi, Lean chỉ ra rằng $1 - Q_\mathrm{c}/Q_\mathrm{h} = 1 - 1/r^{\gamma-1}$.
 :::
 
 Hiệu suất của chu trình Otto chỉ phụ thuộc vào tỉ số nén và $\gamma$. Nó không phụ thuộc vào việc sự cháy làm khí nóng đến đâu, cũng không phụ thuộc vào nhiên liệu. Tỉ số nén $r$ càng lớn thì hiệu suất càng lớn.

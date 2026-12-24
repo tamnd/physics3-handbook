@@ -1,7 +1,7 @@
 ---
 title: Đối lưu
 source: content/T1-thermal-physics/05-heat-transfer/03-htr-convection.md
-source_hash: "fab44908"
+source_hash: "c443d815"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,10 @@ $$ \tau = \frac{C}{hA} . $$ {#eq:htr-tau}
 Nếu $h$ giữ nguyên, phần vượt so với không khí giảm theo hàm mũ,
 $$ T - T_\mathrm{a} = (T_0 - T_\mathrm{a})\,e^{-t/\tau} , $$ {#eq:htr-cooling}
 trong đó $T_0$ là nhiệt độ lúc đầu.
+:::
+
+::: lean der:htr-newton
+Lean kiểm tra phép suy ra này với $C$, $h$ và $A$ lớn hơn không. Nó xét một hàm $T(t)$ bất kì thoả $C\,\mathrm{d}T/\mathrm{d}t = -hA(T - T_\mathrm{a})$ tại mọi thời điểm, và chỉ ra rằng hàm đó là @eq:htr-cooling với $\tau = C/(hA)$. Vậy không có đường cong nào khác tuân theo định luật này. Định luật đối lưu là giả thiết ở đây.
 :::
 
 Vậy vật có nhiệt dung lớn mà ít bề mặt để tỏa nhiệt thì nguội chậm. Vì thế nồi đầy ấm lâu hơn cốc nước. Hằng số thời gian còn viết được là $\tau = RC$ với $R = 1/(hA)$, cùng dạng với tụ điện phóng điện qua điện trở. Định luật dựa trên hai điều kiện. Vật phải có một nhiệt độ duy nhất bên trong, nên nhiệt phải đi qua vật dễ hơn là rời khỏi bề mặt. Và $h$ không được thay đổi, điều này đúng khi có quạt hay gió, và gần đúng với đối lưu tự nhiên trong một khoảng nhiệt độ hẹp.

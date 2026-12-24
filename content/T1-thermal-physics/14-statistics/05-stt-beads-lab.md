@@ -17,6 +17,10 @@ The fraction that is faster than $v$ is the integral from $v$ on, $e^{-v^2/v_\ma
 $$ \frac{v_\mathrm{rms}}{\bar{v}} = \frac{2}{\sqrt\pi} = 1.128 . $$ {#eq:stt-lab-ratio}
 :::
 
+::: lean der:stt-lab-plane
+Lean checks the integrals of this derivation for $v_\mathrm{p} > 0$. The density @eq:stt-lab-plane adds up to 1. The fraction faster than $v$ is $e^{-v^2/v_\mathrm{p}^2}$, and the ratio of the two speeds is $2/\sqrt\pi$. That the beads follow this law is an assumption, which the lab tests.
+:::
+
 This ratio is a quick test. It does not depend on how hard you shake. If all beads had one speed, it would be 1. For a gas in space it is $1.225/1.128 = 1.085$.
 
 ::: simulation sim:stt-gasbox (From one speed to a spread, in a plane) {sim=gasbox}

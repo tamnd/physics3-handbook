@@ -29,6 +29,10 @@ Turn the slope at the bottom over with @eq:mxr-reciprocal, and move everything t
 $$ \left(\frac{\partial x}{\partial y}\right)_z \left(\frac{\partial y}{\partial z}\right)_x \left(\frac{\partial z}{\partial x}\right)_y = -1 . $$ {#eq:mxr-cyclic}
 :::
 
+::: lean der:mxr-cyclic
+Lean checks both rules at a point where the two slopes of $z$ are not zero. Each quantity is written as a function of the other two near this point. The derivatives of these functions exist, by assumption. With the chain rule of Mathlib, Lean shows @eq:mxr-reciprocal and that the three slopes have the product $-1$.
+:::
+
 The minus sign surprises everyone once, so check it on an ideal gas, with $p = nRT/V$. At a fixed $T$, $(\partial p/\partial V)_T = -p/V$. At a fixed $p$, $V = nRT/p$, so $(\partial V/\partial T)_p = V/T$. At a fixed $V$, $(\partial T/\partial p)_V = T/p$, and the product is $(-p/V)(V/T)(T/p) = -1$.
 
 ## How a body answers heat and pressure

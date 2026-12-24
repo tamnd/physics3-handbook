@@ -33,6 +33,10 @@ Write each microstate as a row of signs. Put a dot for each quantum, and a bar w
 $$ \Omega(N, q) = \frac{(q + N - 1)!}{q!\,(N - 1)!} . $$ {#eq:stt-einstein}
 :::
 
+::: lean der:stt-einstein
+Lean checks this derivation by a count, for any $N \ge 1$ and $q$. A microstate is a list of $N$ whole numbers with the sum $q$. Lean also checks @der:stt-temperature at a peak of the entropy, and @der:stt-solid with the short form $1 + N/q$ as an assumption.
+:::
+
 ::: figure fig:stt-einstein-ten {fig=t1-14-einstein-ten width=0.85}
 Three oscillators share three quanta in ten ways. Each box is one microstate, each column in it an oscillator, and each dot a quantum. Below: the same microstates written with dots and bars.
 :::

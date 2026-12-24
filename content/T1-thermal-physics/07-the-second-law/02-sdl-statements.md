@@ -36,6 +36,10 @@ At first sight the two statements are about different things, since Kelvin speak
 So a machine against either statement gives a machine against the other. If one statement is true, the other is true as well.
 :::
 
+::: lean der:sdl-equivalence
+Lean checks the logic of this derivation. A cycle is written as three numbers: the heat from the hot reservoir, the heat from the cold one, and the work. Lean assumes that cycles can be added and scaled, and that one ordinary engine and one ordinary fridge exist. Then each of the two forms follows from the other.
+:::
+
 @fig:sdl-joined draws the two joined machines, and its moving figure lets you change the work that the fridge needs, from none at all upward. As long as the fridge needs less work than the engine gives, the pair breaks the Kelvin statement.
 
 ::: figure fig:sdl-joined {fig=t1-07-joined width=1 interactive=sdl-joined}

@@ -38,6 +38,10 @@ $$ \left(\frac{\partial T}{\partial V}\right)_S = -\left(\frac{\partial p}{\part
 From $\mathrm{d}H$, the slopes are $T$ and $V$, and the same step gives $(\partial T/\partial p)_S = (\partial V/\partial S)_p$. From $\mathrm{d}F$ they are $-S$ and $-p$, so $-(\partial S/\partial V)_T = -(\partial p/\partial T)_V$. From $\mathrm{d}G$ they are $-S$ and $V$, so $-(\partial S/\partial p)_T = (\partial V/\partial T)_p$. These are the four lines of @eq:mxr-maxwell-us and @eq:mxr-maxwell-ft.
 :::
 
+::: lean der:mxr-maxwell
+Lean checks the four relations at one state. The four energies must be twice continuously differentiable near it, and they must change by their equations $\mathrm{d}U$, $\mathrm{d}H$, $\mathrm{d}F$ and $\mathrm{d}G$. These are assumptions here. The equality of the two mixed derivatives comes from Mathlib.
+:::
+
 Test the third relation on an ideal gas. By @eq:ent-ideal-gas the entropy grows with the volume as $nR\ln V$, so $(\partial S/\partial V)_T = nR/V$. From $p = nRT/V$, $(\partial p/\partial T)_V = nR/V$ as well. The fourth works the same way. The entropy changes as $-nR\ln p$ at a fixed $T$, so $(\partial S/\partial p)_T = -nR/p$, and $-(\partial V/\partial T)_p = -nR/p$.
 
 ## What the relations are good for

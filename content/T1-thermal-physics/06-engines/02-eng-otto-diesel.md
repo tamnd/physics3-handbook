@@ -43,6 +43,10 @@ Subtract the first from the second. Then $T_3 - T_2 = r^{\gamma - 1}(T_4 - T_1)$
 $$ \eta = 1 - \frac{1}{r^{\gamma - 1}} . $$ {#eq:eng-otto}
 :::
 
+::: lean der:eng-otto
+Lean checks this derivation for any $C_V \ne 0$ and any ratio $r > 0$. The two adiabats, with $TV^{\gamma-1}$ fixed on each, are assumptions here. From them and the two heats at a fixed volume, Lean shows that $1 - Q_\mathrm{c}/Q_\mathrm{h} = 1 - 1/r^{\gamma-1}$.
+:::
+
 The efficiency of the Otto cycle depends on the compression ratio and on $\gamma$, and on nothing else. It does not depend on how hot the burning makes the gas, nor on the fuel. A larger $r$ gives a larger efficiency.
 
 ::: example ex:eng-otto-ten (A petrol engine with a compression ratio of 10)

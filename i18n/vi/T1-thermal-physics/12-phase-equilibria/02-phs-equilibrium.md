@@ -1,7 +1,7 @@
 ---
 title: Điều kiện cân bằng
 source: content/T1-thermal-physics/12-phase-equilibria/02-phs-equilibrium.md
-source_hash: "31fad08c"
+source_hash: "d0c375a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,10 @@ Giờ cho $\mathrm{d}n$ mol đi từ pha 1 sang pha 2. Khi đó $n_1$ giảm $\m
 $$ \mathrm{d}G = (\mu_2 - \mu_1)\,\mathrm{d}n . $$
 Theo @eq:fre-dg-rule, năng lượng Gibbs chỉ có thể giảm, nên $\mathrm{d}n$ cùng dấu với $\mu_1 - \mu_2$. Chất đi từ pha có thế hóa học cao hơn sang pha có thế hóa học thấp hơn. Nó chỉ ngừng đi theo cả hai chiều khi
 $$ \mu_1(T, p) = \mu_2(T, p) . $$ {#eq:phs-equal-g}
+:::
+
+::: lean der:phs-flow
+Lean kiểm tra phép suy ra này cho lượng chất chuyển đi bất kì, không chỉ lượng nhỏ. Hai thế hóa học được giữ không đổi. Lean chỉ ra rằng $G$ chỉ giảm khi chất đi về phía có $\mu$ thấp hơn. Nó cũng chỉ ra rằng $G$ không đổi với mọi lượng chất khi và chỉ khi $\mu_1 = \mu_2$.
 :::
 
 Hai pha thoả mãn điều kiện này thì ở **cân bằng pha**. Chúng có thể chung một lọ bao lâu cũng được, theo tỉ lệ nào cũng được, và đưa nhiệt vào hay rút nhiệt ra chỉ biến pha này thành pha kia. Nếu hai thế khác nhau, pha có thế cao hơn co lại cho tới khi biến mất.

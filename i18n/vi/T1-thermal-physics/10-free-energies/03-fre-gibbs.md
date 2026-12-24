@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng Gibbs và entanpi"
 source: content/T1-thermal-physics/10-free-energies/03-fre-gibbs.md
-source_hash: "76222d66"
+source_hash: "95f63f81"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,10 @@ $$ g = f - mx . $$ {#eq:fre-legendre}
 $$ \mathrm{d}g = -x\,\mathrm{d}m . $$
 
 Độ cao $g$ như thế là một hàm của $m$, và độ dốc của nó trả lại $-x$. Hàm $g(m)$ này là biến đổi Legendre của $f(x)$.
+:::
+
+::: lean der:fre-legendre
+Lean kiểm tra phép suy ra này ở lân cận một độ dốc $m$ của đường cong. Điểm $x(m)$ có độ dốc đó phải có đạo hàm; đây là giả thiết. Khi đó tiếp tuyến cắt trục đứng tại $f - mx$, và đạo hàm của $g(m) = f - mx$ là $-x$.
 :::
 
 Bây giờ hãy đọc $U$ thay cho $f$ và $S$ thay cho $x$. Độ dốc là $T$, và độ cao mà tiếp tuyến cắt trục là $U - TS$. Vậy $F$ là đoạn mà các tiếp tuyến của $U$ cắt trên trục đứng. Ở @fig:fre-legendre, tiếp tuyến ứng với \qty{400}{K} chạm đường cong ở \qty{8.31}{kJ} và cắt trục ở \qty{5.92}{kJ}.

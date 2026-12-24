@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm riêng trong nhiệt động lực học"
 source: content/T1-thermal-physics/11-maxwell-relations/01-mxr-derivatives.md
-source_hash: "2bbeb1a3"
+source_hash: "4ed64e69"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,10 @@ Giờ thay vào đó giữ $z$ cố định, để $\mathrm{d}z = 0$ trong khi c
 $$ 0 = \left(\frac{\partial z}{\partial x}\right)_y \mathrm{d}x + \left(\frac{\partial z}{\partial y}\right)_x \mathrm{d}y , \qquad\text{nên}\qquad \left(\frac{\partial y}{\partial x}\right)_z = -\frac{(\partial z/\partial x)_y}{(\partial z/\partial y)_x} . $$
 Lật độ dốc ở mẫu số bằng @eq:mxr-reciprocal, rồi chuyển tất cả về một vế:
 $$ \left(\frac{\partial x}{\partial y}\right)_z \left(\frac{\partial y}{\partial z}\right)_x \left(\frac{\partial z}{\partial x}\right)_y = -1 . $$ {#eq:mxr-cyclic}
+:::
+
+::: lean der:mxr-cyclic
+Lean kiểm tra cả hai quy tắc tại một điểm mà hai độ dốc của $z$ khác không. Ở lân cận điểm này, mỗi đại lượng được viết thành hàm của hai đại lượng kia. Theo giả thiết, các hàm này có đạo hàm. Bằng quy tắc đạo hàm của hàm hợp trong Mathlib, Lean chỉ ra @eq:mxr-reciprocal và tích của ba độ dốc bằng $-1$.
 :::
 
 Dấu trừ làm ai cũng ngạc nhiên một lần. Hãy kiểm tra nó với khí lí tưởng, $p = nRT/V$. Ở $T$ không đổi, $(\partial p/\partial V)_T = -p/V$. Ở $p$ không đổi, $V = nRT/p$, nên $(\partial V/\partial T)_p = V/T$. Ở $V$ không đổi, $(\partial T/\partial p)_V = T/p$. Tích của chúng là $(-p/V)(V/T)(T/p) = -1$.

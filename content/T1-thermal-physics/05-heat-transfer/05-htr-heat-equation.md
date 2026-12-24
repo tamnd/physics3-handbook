@@ -65,6 +65,10 @@ Its derivative in time is $-\omega a\,e^{-x/\ell}\sin(\omega t - x/\ell)$. The f
 $$ \ell = \sqrt{\frac{2D}{\omega}} . $$ {#eq:htr-ell}
 :::
 
+::: lean der:htr-ground
+Lean checks that @eq:htr-ground solves the heat equation at each depth and time, for any $\ell \ne 0$ with $\omega\ell^2 = 2D$. It also checks the arch of @der:htr-arch with $\tau_d = d^2/(\pi^2 D)$. From the balance of the energy and Fourier's law it derives @eq:htr-heat-equation itself. Those two laws are assumptions here.
+:::
+
 One length, $\ell$, does two jobs. At the depth $\ell$ the swing has fallen to $1/e$ of that at the surface, or \qty{37}{\%}. And it comes later by $\ell/\ell = 1$ radian, about a sixth of the period. For dry soil $k = \qty{1.0}{W/(m.K)}$, $\rho = \qty{1500}{kg/m^3}$ and $c = \qty{1840}{J/(kg.K)}$ [@lienhard2024, Appendix A], so $D = \qty{3.6e-7}{m^2/s}$. Then $\ell$ is \qty{10}{cm} for the day and \qty{1.9}{m} for the year.
 
 ::: example ex:htr-cellar (A cellar in summer)

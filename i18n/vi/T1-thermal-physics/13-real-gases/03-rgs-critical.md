@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/T1-thermal-physics/13-real-gases/03-rgs-critical.md
-source_hash: "cbeb5bac"
+source_hash: "c8beb837"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Viết phương trình thứ nhất thành $RT/(V_\mathrm{m}-b)^2 = 2a/V_\mathrm
 $$ \frac{V_\mathrm{m} - b}{2} = \frac{V_\mathrm{m}}{3} , \qquad\text{nên}\qquad V_\mathrm{c} = 3b . $$
 Đặt vào phương trình thứ nhất: $RT_\mathrm{c} = 2a(2b)^2/(27b^3)$. Sau đó phương trình van der Waals cho áp suất. Gộp lại,
 $$ V_\mathrm{c} = 3b , \qquad T_\mathrm{c} = \frac{8a}{27Rb} , \qquad p_\mathrm{c} = \frac{a}{27b^2} . $$ {#eq:rgs-critical}
+:::
+
+::: lean der:rgs-critical
+Lean kiểm tra phép suy ra này với $a > 0$ và $b > 0$. Nó tìm hai đạo hàm của đường đẳng nhiệt. Sau đó nó chỉ ra rằng, với thể tích lớn hơn $b$, cả hai bằng không khi và chỉ khi $V_\mathrm{m} = 3b$ và $T = 8a/(27Rb)$. Vậy chỉ có một điểm tới hạn. Áp suất tại đó là $a/(27b^2)$.
 :::
 
 $T_\mathrm{c}$ tăng theo lực hút và giảm theo kích thước. Điều này dễ tin. Một chất lỏng chỉ giữ được mình nếu lực hút níu nổi các phân tử trước chuyển động nhiệt của chúng, và ở $T_\mathrm{c}$ nó vừa vặn không níu nổi.

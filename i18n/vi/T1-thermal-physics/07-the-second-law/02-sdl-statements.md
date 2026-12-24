@@ -1,7 +1,7 @@
 ---
 title: Kelvin và Clausius
 source: content/T1-thermal-physics/07-the-second-law/02-sdl-statements.md
-source_hash: "5d94e7e0"
+source_hash: "5f3c609c"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,10 @@ Thoạt nhìn, hai phát biểu nói về hai chuyện khác nhau, vì Kelvin n�
 *Nếu Kelvin sai thì Clausius sai.* Giả sử cỗ máy K lấy nhiệt lượng $Q$ từ nguồn nóng và sinh công $W = Q$, ngoài ra không có gì thay đổi. Dùng công ấy chạy một tủ lạnh F giữa nguồn nóng và nguồn lạnh. F lấy $Q_\mathrm{c}$ từ nguồn lạnh và nhả $Q_\mathrm{c} + W$ cho nguồn nóng. Gộp lại, nguồn nóng nhận $Q_\mathrm{c} + W - Q = Q_\mathrm{c}$, nguồn lạnh mất $Q_\mathrm{c}$, và không còn công thừa. Cặp máy chuyển nhiệt từ lạnh sang nóng và không làm gì khác, trái với Clausius.
 
 Vậy cỗ máy trái với một trong hai phát biểu cho ra cỗ máy trái với phát biểu kia. Nếu một phát biểu đúng thì phát biểu kia cũng đúng.
+:::
+
+::: lean der:sdl-equivalence
+Lean kiểm tra phần lô-gic của phép suy ra này. Mỗi chu trình được viết bằng ba số: nhiệt lấy từ nguồn nóng, nhiệt lấy từ nguồn lạnh, và công. Lean giả thiết rằng các chu trình có thể cộng với nhau và nhân theo tỉ lệ, và rằng có một động cơ thường và một máy lạnh thường. Khi đó mỗi cách phát biểu suy ra được cách kia.
 :::
 
 @fig:sdl-joined vẽ hai cặp máy ghép, và hình động của nó cho bạn thay đổi công mà tủ lạnh cần, từ không có gì trở lên. Chừng nào tủ lạnh cần ít công hơn công mà động cơ sinh ra, cặp máy còn vi phạm phát biểu Kelvin.

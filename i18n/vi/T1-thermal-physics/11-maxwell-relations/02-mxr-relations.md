@@ -1,7 +1,7 @@
 ---
 title: "Bốn hệ thức"
 source: content/T1-thermal-physics/11-maxwell-relations/02-mxr-relations.md
-source_hash: "42225c78"
+source_hash: "41fb8038"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,10 @@ $$ \mathrm{d}F = -S\,\mathrm{d}T - p\,\mathrm{d}V , \qquad \mathrm{d}G = -S\,\ma
 So mỗi dòng với @eq:mxr-dz thì hệ số đứng trước mỗi vi phân là một độ dốc. Từ $\mathrm{d}U$, $(\partial U/\partial S)_V = T$ và $(\partial U/\partial V)_S = -p$. Theo @eq:mxr-mixed, độ dốc của cái thứ nhất theo $V$ bằng độ dốc của cái thứ hai theo $S$:
 $$ \left(\frac{\partial T}{\partial V}\right)_S = -\left(\frac{\partial p}{\partial S}\right)_V . $$
 Từ $\mathrm{d}H$, các độ dốc là $T$ và $V$, và cùng bước ấy cho $(\partial T/\partial p)_S = (\partial V/\partial S)_p$. Từ $\mathrm{d}F$, chúng là $-S$ và $-p$, nên $-(\partial S/\partial V)_T = -(\partial p/\partial T)_V$. Từ $\mathrm{d}G$, chúng là $-S$ và $V$, nên $-(\partial S/\partial p)_T = (\partial V/\partial T)_p$. Đó là bốn dòng của @eq:mxr-maxwell-us và @eq:mxr-maxwell-ft.
+:::
+
+::: lean der:mxr-maxwell
+Lean kiểm tra bốn hệ thức tại một trạng thái. Bốn năng lượng phải khả vi liên tục hai lần ở lân cận trạng thái đó, và phải biến thiên theo các phương trình của $\mathrm{d}U$, $\mathrm{d}H$, $\mathrm{d}F$ và $\mathrm{d}G$. Đây là các giả thiết. Sự bằng nhau của hai đạo hàm hỗn hợp lấy từ Mathlib.
 :::
 
 Thử hệ thức thứ ba với khí lí tưởng. Theo @eq:ent-ideal-gas, entropy tăng theo thể tích như $nR\ln V$, nên $(\partial S/\partial V)_T = nR/V$. Từ $p = nRT/V$ cũng có $(\partial p/\partial T)_V = nR/V$. Hệ thức thứ tư kiểm tra tương tự. Ở $T$ không đổi entropy thay đổi như $-nR\ln p$, nên $(\partial S/\partial p)_T = -nR/p$, và $-(\partial V/\partial T)_p = -nR/p$.

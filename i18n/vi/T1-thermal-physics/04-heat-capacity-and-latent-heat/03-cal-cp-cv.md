@@ -1,7 +1,7 @@
 ---
 title: Hai nhiệt dung của chất khí
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/03-cal-cp-cv.md
-source_hash: "808dac00"
+source_hash: "a53c0f73"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,10 @@ $$ \frac{\mathrm{d}T}{T} = -(\gamma - 1)\,\frac{\mathrm{d}V}{V} . $$
 Đây là một phương trình vi phân tách biến (math3:N1). Lấy tích phân mỗi vế từ trạng thái 1 đến trạng thái 2. Mỗi vế cho một hàm lôgarit, $\ln(T_2/T_1) = -(\gamma - 1)\ln(V_2/V_1)$. Vậy với hai trạng thái bất kì trên một đường đoạn nhiệt
 $$ T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} . $$ {#eq:cal-adiabat-temp}
 Thay $T = pV/(nR)$ vào mỗi vế rồi nhân với $nR$. Ta được $p_1 V_1^\gamma = p_2 V_2^\gamma$, chính là @eq:hwk-adiabat.
+:::
+
+::: lean der:cal-adiabat
+Lean kiểm tra phép suy ra này cho khí lí tưởng có $C_V \ne 0$ không đổi. Từ nguyên lí thứ nhất khi không có nhiệt, tại mọi thể tích $V > 0$, nó chỉ ra rằng $TV^{\gamma-1}$ và $pV^\gamma$ có cùng giá trị ở hai thể tích bất kì. Phương trình trạng thái, $U = C_V T$ và @eq:cal-cp-cv là giả thiết ở đây. Lean cũng kiểm tra @der:cal-cp-cv từ chính các định luật đó.
 :::
 
 Phép suy luận cần $\gamma$ không đổi trong suốt quá trình. Theo @fig:cal-gas-heat-capacities, điều đó đúng tốt với heli ở mọi nhiệt độ, và với không khí trong khoảng từ \qty{250}{K} đến \qty{500}{K}.

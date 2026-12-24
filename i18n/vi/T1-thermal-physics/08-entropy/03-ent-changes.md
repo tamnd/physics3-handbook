@@ -1,7 +1,7 @@
 ---
 title: "Tính độ biến thiên entropy"
 source: content/T1-thermal-physics/08-entropy/03-ent-changes.md
-source_hash: "cc5f6584"
+source_hash: "84ed6d82"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,10 @@ Rút $\mathrm{d}S$ từ @eq:ent-fundamental. Với $n$ mol khí lí tưởng, $\
 $$ \mathrm{d}S = \frac{\mathrm{d}U}{T} + \frac{p}{T}\,\mathrm{d}V = C_V\,\frac{\mathrm{d}T}{T} + nR\,\frac{\mathrm{d}V}{V} . $$
 Bây giờ mỗi số hạng chỉ chứa một biến. Lấy tích phân từ $(T_1, V_1)$ đến $(T_2, V_2)$, với $C_V$ không đổi:
 $$ \Delta S = C_V \ln\frac{T_2}{T_1} + nR \ln\frac{V_2}{V_1} . $$ {#eq:ent-ideal-gas}
+:::
+
+::: lean der:ent-ideal-gas
+Lean kiểm tra phép suy ra này với $C_V$ không đổi và một đường trơn bất kì của $T > 0$ và $V > 0$. Bằng tích phân của Mathlib, nó cộng $C_V\,\mathrm{d}T/T + p\,\mathrm{d}V/T$ dọc theo đường. Kết quả là @eq:ent-ideal-gas và không phụ thuộc vào đường đi. Phương trình trạng thái là giả thiết ở đây.
 :::
 
 Kết quả chỉ phụ thuộc vào hai trạng thái đầu và cuối, đúng như phải thế. Ở @fig:ent-two-paths ta đã tìm lần lượt từng số hạng: \qty{0.843}{J/K} cho phần nóng lên và \qty{0.576}{J/K} cho phần thêm chỗ.

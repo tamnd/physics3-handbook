@@ -1,7 +1,7 @@
 ---
 title: "Entropy luôn tăng"
 source: content/T1-thermal-physics/08-entropy/04-ent-increase.md
-source_hash: "b2c21962"
+source_hash: "958c1e3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,10 @@ $$ W_\mathrm{out} = \left(T_0\,\Delta S - \Delta U\right) - T_0\,S_\mathrm{made}
 
 Phần trong ngoặc chỉ phụ thuộc vào hai trạng thái A và B. Vậy công lớn nhất khi không có entropy nào sinh ra, và mọi cách khác đi từ A đến B đều cho ít hơn một lượng
 $$ W_\mathrm{lost} = T_0\,S_\mathrm{made} . $$ {#eq:ent-lost-work}
+:::
+
+::: lean der:ent-lost-work
+Lean kiểm tra phép suy ra này với môi trường xung quanh ở $T_0 > 0$ không đổi. Nó chỉ ra rằng công sinh ra bằng $T_0\,\Delta S - \Delta U$ trừ đi $T_0 S_\mathrm{made}$. Với $S_\mathrm{made} \ge 0$, công lớn nhất khi và chỉ khi không có entropy sinh ra. Nguyên lí thứ nhất và $S_\mathrm{made} \ge 0$ là giả thiết ở đây. Lean cũng kiểm tra @der:ent-increase, với @eq:ent-clausius là giả thiết.
 :::
 
 ::: example ex:ent-lost-work (Cái giá của một chiếc van mở)

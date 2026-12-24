@@ -1,7 +1,7 @@
 ---
 title: Dẫn nhiệt
 source: content/T1-thermal-physics/05-heat-transfer/01-htr-conduction.md
-source_hash: "c50fa4f1"
+source_hash: "70465c3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,10 @@ $$ T_1 - T_2 = \Phi R_1 + \Phi R_2 + \Phi R_3 + \dots = \Phi\,(R_1 + R_2 + R_3 +
 Vậy các lớp hoạt động như một lớp duy nhất có nhiệt trở
 $$ R = R_1 + R_2 + R_3 + \dots $$ {#eq:htr-series}
 Mỗi lớp chiếm một phần của hiệu nhiệt độ, tỉ lệ với nhiệt trở của nó.
+:::
+
+::: lean der:htr-series
+Lean kiểm tra phép suy ra này cho số lớp bất kì. Theo giả thiết, độ chênh nhiệt độ qua mỗi lớp là $\Phi R_i$. Khi đó độ chênh toàn phần bằng $\Phi$ nhân với tổng các nhiệt trở. Nếu tổng này khác không, mỗi lớp chiếm phần $R_i/(R_1 + R_2 + \dots)$ của độ chênh toàn phần.
 :::
 
 ::: example ex:htr-window (Cửa sổ một lớp kính và hai lớp kính)

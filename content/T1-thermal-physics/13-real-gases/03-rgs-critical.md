@@ -17,6 +17,10 @@ Put this into the first equation: $RT_\mathrm{c} = 2a(2b)^2/(27b^3)$. The van de
 $$ V_\mathrm{c} = 3b , \qquad T_\mathrm{c} = \frac{8a}{27Rb} , \qquad p_\mathrm{c} = \frac{a}{27b^2} . $$ {#eq:rgs-critical}
 :::
 
+::: lean der:rgs-critical
+Lean checks this derivation for $a > 0$ and $b > 0$. It finds the two derivatives of the isotherm. Then it shows that both are zero at a volume above $b$ exactly at $V_\mathrm{m} = 3b$ and $T = 8a/(27Rb)$. So there is only one critical point. The pressure there is $a/(27b^2)$.
+:::
+
 $T_\mathrm{c}$ grows with the attraction and falls with the size. That is easy to believe. A liquid holds together only if the attraction can hold the molecules against their heat motion, and at $T_\mathrm{c}$ it just fails.
 
 Turn @eq:rgs-critical round, and a measured critical point gives the two constants:

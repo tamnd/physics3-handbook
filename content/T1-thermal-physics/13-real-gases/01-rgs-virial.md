@@ -75,6 +75,10 @@ $$ b = 4N_\mathrm{A}v_0 . $$ {#eq:rgs-b}
 The centres can move only in $V_\mathrm{m} - b$, so the pressure is $p = RT/(V_\mathrm{m} - b)$, as long as the gas is thin. Then $V_\mathrm{m} = RT/p + b$. Compare with @eq:rgs-shift: for hard balls $B = b$.
 :::
 
+::: lean der:rgs-pair
+Lean checks the algebra of this derivation. The closed ball of the pair has the volume $8v_0$. The share of a mole of molecules is $b = 4N_\mathrm{A}v_0$, and $p = RT/(V_\mathrm{m} - b)$ gives $V_\mathrm{m} = RT/p + b$. That the closed volumes of the pairs add up is an assumption of the model.
+:::
+
 ::: figure fig:rgs-pair {fig=t1-13-pair width=0.8}
 Two hard balls of radius $r$ that touch. The centre of the second ball cannot enter the dashed sphere of radius $2r$, which has eight times the volume of a ball.
 :::

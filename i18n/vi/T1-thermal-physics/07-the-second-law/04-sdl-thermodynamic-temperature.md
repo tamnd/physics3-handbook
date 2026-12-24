@@ -1,7 +1,7 @@
 ---
 title: Nhiệt độ nhiệt động lực học
 source: content/T1-thermal-physics/07-the-second-law/04-sdl-thermodynamic-temperature.md
-source_hash: "2dcd58ae"
+source_hash: "5457dedd"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ $$ F(\theta_1, \theta_3) = F(\theta_1, \theta_2)\, F(\theta_2, \theta_3) . $$
 Đẳng thức này đúng với mọi $\theta_2$ nằm giữa hai số đọc kia. Giữ $\theta_2$ ở một mốc cố định $\theta_0$ và đặt $\phi(\theta) = F(\theta_0, \theta)$, một hàm của một số đọc. Động cơ thuận nghịch cũng chạy ngược được, điều này lật ngược tỉ số của nó, nên $F(\theta_1, \theta_0) = 1/\phi(\theta_1)$. Do đó
 $$ \frac{Q_\mathrm{c}}{Q_\mathrm{h}} = F(\theta_\mathrm{h}, \theta_\mathrm{c}) = \frac{\phi(\theta_\mathrm{c})}{\phi(\theta_\mathrm{h})} . $$ {#eq:sdl-ratio}
 Tỉ số các nhiệt lượng là tỉ số giá trị của một hàm ở hai nhiệt độ.
+:::
+
+::: lean der:sdl-ratio
+Lean kiểm tra bước cuối của phép suy ra này. Nó xét một hàm $F$ bất kì, luôn khác không và thoả $F(\theta_1, \theta_3) = F(\theta_1, \theta_2)\,F(\theta_2, \theta_3)$. Nó chỉ ra rằng $F$ là tỉ số giữa hai giá trị của cùng một hàm tại hai số đọc. Việc hai động cơ nối tiếp hoạt động như một động cơ là giả thiết ở đây.
 :::
 
 ## Thang đo từ động cơ

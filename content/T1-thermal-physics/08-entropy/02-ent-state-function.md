@@ -33,6 +33,10 @@ $$ \int_{\mathrm{A},\,1}^{\mathrm{B}} \frac{\delta Q}{T} = \int_{\mathrm{A},\,2}
 Paths 1 and 2 were any two reversible paths. So the integral has one value for all of them, set only by A and B.
 :::
 
+::: lean der:ent-state-function
+Lean checks the logic of this derivation for any set of states and reversible paths. It assumes that a path run backward changes the sign of the sum, and that the sum round a reversible cycle is zero. Then the sum of $\delta Q/T$ is the same on any two reversible paths between two states.
+:::
+
 A quantity whose change depends only on the two end states is a function of state. The internal energy was the first that we met, in @sec:hwk-first-law. Here is a second one.
 
 ::: definition def:ent-entropy (Entropy)

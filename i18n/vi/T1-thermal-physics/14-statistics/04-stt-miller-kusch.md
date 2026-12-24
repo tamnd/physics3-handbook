@@ -1,7 +1,7 @@
 ---
 title: Đo các tốc độ
 source: content/T1-thermal-physics/14-statistics/04-stt-miller-kusch.md
-source_hash: "17e18134"
+source_hash: "16015f20"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,10 @@ Cùng với $v^2$ đã có sẵn trong $f(v)$, cường độ khi trống đặt
 $$ I \propto v \cdot v \cdot f(v) \propto v^4 e^{-v^2/v_\mathrm{p}^2} . $$
 Độ dốc của nó bằng không khi $4/v = 2v/v_\mathrm{p}^2$, nên đỉnh nằm ở $v_\mathrm{m} = \sqrt2\,v_\mathrm{p}$. Gọi $I_\mathrm{m}$ là cường độ ở đỉnh. Khi đó
 $$ \frac{I}{I_\mathrm{m}} = \left(\frac{v}{v_\mathrm{m}}\right)^4 e^{2(1 - v^2/v_\mathrm{m}^2)} , \qquad v_\mathrm{m} = \sqrt{\frac{4k_\mathrm{B}T}{m}} . $$ {#eq:stt-beam}
+:::
+
+::: lean der:stt-beam
+Lean kiểm tra phép suy ra này cho phân bố @eq:stt-maxwell-boltzmann. Với hai thừa số $v$ là giả thiết, nó chỉ ra rằng cường độ lớn nhất tại $v_\mathrm{m}$ và tìm ra đường cong $I/I_\mathrm{m}$. Lean cũng kiểm tra @der:stt-selector, với bề rộng chính xác của dải tốc độ.
 :::
 
 ::: figure fig:stt-beam-law {fig=t1-14-beam-law width=0.9}

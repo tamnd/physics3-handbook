@@ -1,7 +1,7 @@
 ---
 title: Cái lạnh từ một chiếc van
 source: content/T1-thermal-physics/13-real-gases/05-rgs-joule-thomson.md
-source_hash: "e1dc9c69"
+source_hash: "ebea449d"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,10 @@ Theo @eq:rgs-shift, khí loãng có $V_\mathrm{m} = RT/p + B$. Phần lí tưở
 $$ \mu_\mathrm{JT} = \frac{1}{C_p}\left(T\frac{\mathrm{d}B}{\mathrm{d}T} - B\right) . $$ {#eq:rgs-jt-virial}
 Với khí van der Waals, $B = b - a/(RT)$ theo @eq:rgs-b-vdw, nên
 $$ \mu_\mathrm{JT} = \frac{1}{C_p}\left(\frac{2a}{RT} - b\right) . $$ {#eq:rgs-jt-vdw}
+:::
+
+::: lean der:rgs-jt
+Lean kiểm tra phép suy ra này từ năng lượng Gibbs của khí, với $C_p \ne 0$. Theo giả thiết, entanpi không đổi khi khí qua van tiết lưu. Lean tìm độ dốc của nhiệt độ cho một phương trình trạng thái bất kì. Sau đó nó tìm @eq:rgs-jt-virial và @eq:rgs-jt-vdw cho hai dạng của $V_\mathrm{m}$.
 :::
 
 Cách đếm ở trên hiện lại ở đây: trong dấu ngoặc, $a$ có mặt hai lần, còn $b$ một lần. Khi lạnh, số hạng thứ nhất thắng, và khí lạnh đi. Khi nóng, $b$ thắng, và khí nóng lên.

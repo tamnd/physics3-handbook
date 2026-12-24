@@ -45,6 +45,10 @@ Write the difference of fourth powers as a product, $T_\mathrm{s}^4 - T_\mathrm{
 $$ \Phi \approx h_\mathrm{r} A\,(T_\mathrm{s} - T_\mathrm{w}) , \qquad h_\mathrm{r} = 4\varepsilon\sigma T_\mathrm{m}^3 . $$ {#eq:htr-linear}
 :::
 
+::: lean der:htr-linear
+Lean checks the algebra of this derivation for $T_\mathrm{m} \ne 0$. It shows that the exact flow is $h_\mathrm{r} A(T_\mathrm{s} - T_\mathrm{w})$ times $1 + \bigl((T_\mathrm{s} - T_\mathrm{w})/(2T_\mathrm{m})\bigr)^2$. So the size of the part left out is exact here, not an estimate.
+:::
+
 So near room temperature radiation behaves like convection, with the coefficient $h_\mathrm{r}$. For $\varepsilon = 0.9$ and $T_\mathrm{m} = \qty{293}{K}$ it is \qty{5.1}{W/(m^2 K)}. Add the \qty{2.5}{W/(m^2 K)} of the air beside a wall, and the sum is \qty{7.6}{W/(m^2 K)}. Its inverse is \qty{0.13}{m^2 K/W}, the resistance that the builders use indoors. We borrowed that number in @sec:htr-conduction, and now we know what is in it: two thirds radiation, one third convection.
 
 ::: example ex:htr-cold-wall (Cold walls in a warm room)

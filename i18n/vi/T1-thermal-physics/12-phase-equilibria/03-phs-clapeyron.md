@@ -1,7 +1,7 @@
 ---
 title: Phương trình Clausius-Clapeyron
 source: content/T1-thermal-physics/12-phase-equilibria/03-phs-clapeyron.md
-source_hash: "c683dee9"
+source_hash: "b3120cc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Gom các số hạng chứa $\mathrm{d}p$ về một vế và các số hạng c
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{S_{\mathrm{m}2} - S_{\mathrm{m}1}}{V_{\mathrm{m}2} - V_{\mathrm{m}1}} = \frac{\Delta s}{\Delta v} , $$
 trong đó dạng cuối chia cả tử và mẫu cho khối lượng mol. Vậy $\Delta s$ và $\Delta v$ là độ biến thiên entropy và thể tích của một kilôgam. Một kilôgam đi từ pha 1 sang pha 2 ở nhiệt độ $T$ nhận ẩn nhiệt $L$, nên $\Delta s = L/T$ theo @eq:ent-melting. Do đó
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{L}{T\,\Delta v} . $$ {#eq:phs-clapeyron}
+:::
+
+::: lean der:phs-clapeyron
+Lean kiểm tra phép suy ra này cho hai pha có thể tích khác nhau. Theo giả thiết, hai thế hóa học bằng nhau dọc theo đường giữa hai pha. Bằng quy tắc đạo hàm của hàm hợp trong Mathlib, nó tìm ra cả hai dạng của độ dốc. Lean cũng kiểm tra @der:phs-cc-linear: nó lấy tích phân độ dốc cho hơi lí tưởng và ẩn nhiệt giảm theo đường thẳng.
 :::
 
 Đây là **phương trình Clausius-Clapeyron**. Nó đúng trên mọi đường của giản đồ pha, với $L$ là ẩn nhiệt của một kilôgam và $\Delta v = v_2 - v_1$ là độ biến thiên thể tích của kilôgam ấy. Trong phương trình không có gì gần đúng. B1 đã đưa ra hai dạng của nó: @eq:bol-clapeyron, lật ngược phương trình cho sự nóng chảy, và @eq:bol-cc-slope, bỏ qua chất lỏng và coi hơi là lí tưởng.

@@ -43,6 +43,10 @@ Put in $\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$ from @eq:ent-fundamental.
 $$ \mathrm{d}F = -S\,\mathrm{d}T - p\,\mathrm{d}V . $$ {#eq:fre-df}
 :::
 
+::: lean der:fre-df
+Lean checks this derivation along any path on which $T$, $S$ and $V$ have derivatives. It assumes @eq:ent-fundamental on this path. With the product rule of Mathlib it shows that the derivative of $U - TS$ is $-S$ times that of $T$, less $p$ times that of $V$.
+:::
+
 The temperature and the volume are the variables that go with $F$. These two are what you can set with a water bath and a piston. Change one and hold the other, and @eq:fre-df gives the slopes:
 $$ p = -\frac{\partial F}{\partial V} \ \text{at fixed } T , \qquad S = -\frac{\partial F}{\partial T} \ \text{at fixed } V . $$ {#eq:fre-f-slopes}
 

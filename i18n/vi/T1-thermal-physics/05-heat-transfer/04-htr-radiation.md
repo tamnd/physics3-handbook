@@ -1,7 +1,7 @@
 ---
 title: Bức xạ
 source: content/T1-thermal-physics/05-heat-transfer/04-htr-radiation.md
-source_hash: "7917e034"
+source_hash: "bd909927"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,10 @@ Các lũy thừa bậc bốn đứng cạnh những hiệu đơn giản của @e
 ::: derivation der:htr-linear (Hệ số truyền nhiệt bức xạ)
 Viết hiệu của hai lũy thừa bậc bốn thành tích, $T_\mathrm{s}^4 - T_\mathrm{w}^4 = (T_\mathrm{s} - T_\mathrm{w})(T_\mathrm{s} + T_\mathrm{w})(T_\mathrm{s}^2 + T_\mathrm{w}^2)$. Gọi $T_\mathrm{m}$ là trung bình của hai nhiệt độ. Thừa số thứ hai bằng $2T_\mathrm{m}$. Khi hai nhiệt độ chênh nhau ít, thừa số thứ ba gần bằng $2T_\mathrm{m}^2$. Vậy
 $$ \Phi \approx h_\mathrm{r} A\,(T_\mathrm{s} - T_\mathrm{w}) , \qquad h_\mathrm{r} = 4\varepsilon\sigma T_\mathrm{m}^3 . $$ {#eq:htr-linear}
+:::
+
+::: lean der:htr-linear
+Lean kiểm tra phần đại số của phép suy ra này với $T_\mathrm{m} \ne 0$. Nó chỉ ra rằng thông lượng đúng bằng $h_\mathrm{r} A(T_\mathrm{s} - T_\mathrm{w})$ nhân với $1 + \bigl((T_\mathrm{s} - T_\mathrm{w})/(2T_\mathrm{m})\bigr)^2$. Vậy độ lớn của phần bị bỏ đi ở đây là chính xác, không phải ước lượng.
 :::
 
 Vậy gần nhiệt độ phòng, bức xạ cư xử như đối lưu, với hệ số $h_\mathrm{r}$. Với $\varepsilon = 0{,}9$ và $T_\mathrm{m} = \qty{293}{K}$, hệ số này là \qty{5.1}{W/(m^2 K)}. Cộng thêm \qty{2.5}{W/(m^2 K)} của không khí cạnh tường, ta được \qty{7.6}{W/(m^2 K)}. Nghịch đảo của nó là \qty{0.13}{m^2 K/W}, nhiệt trở mà người làm nhà dùng cho mặt tường trong nhà. Ở @sec:htr-conduction ta đã mượn con số ấy, và giờ ta biết trong đó có gì: hai phần ba là bức xạ, một phần ba là đối lưu.

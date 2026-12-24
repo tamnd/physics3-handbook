@@ -1,7 +1,7 @@
 ---
 title: "Entropy là hàm trạng thái"
 source: content/T1-thermal-physics/08-entropy/02-ent-state-function.md
-source_hash: "03cd9aa9"
+source_hash: "5ce4d108"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,10 @@ $$ \int_{\mathrm{A},\,1}^{\mathrm{B}} \frac{\delta Q}{T} + \int_{\mathrm{B},\,2}
 Trên đường thuận nghịch, mỗi phần nhiệt nhỏ đổi dấu khi đường ấy chạy ngược. Vậy tích phân thứ hai bằng trừ tích phân từ A tới B theo đường 2, và
 $$ \int_{\mathrm{A},\,1}^{\mathrm{B}} \frac{\delta Q}{T} = \int_{\mathrm{A},\,2}^{\mathrm{B}} \frac{\delta Q}{T} . $$
 Đường 1 và đường 2 là hai đường thuận nghịch bất kì. Vậy tích phân có cùng một giá trị trên mọi đường như thế, và giá trị ấy chỉ do A và B quyết định.
+:::
+
+::: lean der:ent-state-function
+Lean kiểm tra phần lô-gic của phép suy ra này cho một tập bất kì các trạng thái và các đường thuận nghịch. Nó giả thiết rằng đi ngược một đường thì tổng đổi dấu, và tổng theo một chu trình thuận nghịch bằng không. Khi đó tổng các $\delta Q/T$ như nhau trên hai đường thuận nghịch bất kì nối hai trạng thái.
 :::
 
 Một đại lượng mà độ biến thiên chỉ phụ thuộc vào hai trạng thái đầu và cuối thì gọi là hàm trạng thái. Nội năng là hàm trạng thái đầu tiên ta gặp, ở @sec:hwk-first-law. Đây là hàm thứ hai.

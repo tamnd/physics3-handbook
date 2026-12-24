@@ -31,6 +31,10 @@ Divide the first by the second. The temperatures cancel, and $(V_\mathrm{B}/V_\m
 $$ \frac{Q_\mathrm{h}}{T_\mathrm{h}} = \frac{Q_\mathrm{c}}{T_\mathrm{c}} . $$ {#eq:eng-carnot-ratio}
 :::
 
+::: lean der:eng-carnot
+Lean checks this derivation for $\gamma > 1$. With the integral of Mathlib it finds the two heats on the isotherms. With the two adiabats it shows that $Q_\mathrm{h}/T_\mathrm{h} = Q_\mathrm{c}/T_\mathrm{c}$ and that the efficiency is $1 - T_\mathrm{c}/T_\mathrm{h}$. The gas law and the adiabats of Chapter 4 are assumptions here.
+:::
+
 The two adiabats add nothing to the net work. On the way down the gas does the work $C_V(T_\mathrm{h} - T_\mathrm{c})$, and on the way up the same work is done on it. The net work comes from the isotherms, and @eq:eng-first-law gives $W_\mathrm{out} = Q_\mathrm{h} - Q_\mathrm{c}$.
 
 ## The Carnot efficiency

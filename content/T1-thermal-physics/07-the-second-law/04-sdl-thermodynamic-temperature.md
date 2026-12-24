@@ -20,6 +20,10 @@ $$ \frac{Q_\mathrm{c}}{Q_\mathrm{h}} = F(\theta_\mathrm{h}, \theta_\mathrm{c}) =
 The ratio of the heats is a ratio of one function at the two temperatures.
 :::
 
+::: lean der:sdl-ratio
+Lean checks the last step of this derivation. It takes any $F$ that is never zero and obeys $F(\theta_1, \theta_3) = F(\theta_1, \theta_2)\,F(\theta_2, \theta_3)$. It shows that $F$ is a ratio of the values of one function at the two readings. That two engines in a row act as one is an assumption here.
+:::
+
 ## The scale from the engine
 
 The function $\phi$ grows with the temperature, since a reversible engine gives out less heat than it takes in. So $\phi$ can itself serve as a temperature, and it is the one that Thomson chose.

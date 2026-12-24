@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Clausius"
 source: content/T1-thermal-physics/08-entropy/01-ent-clausius.md
-source_hash: "db367a96"
+source_hash: "50cbd090"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,10 @@ $$ Q_0 = \sum_{i=1}^{n} Q_{0i} = T_0 \sum_{i=1}^{n} \frac{Q_i}{T_i} . $$
 4. Theo nguyên lí thứ nhất, cả cỗ máy đã sinh công $W_\mathrm{out} = Q_0$. Nếu $Q_0$ dương, một chu trình sẽ biến nhiệt lượng của một nguồn duy nhất thành công mà không gây ra gì khác. Phát biểu Kelvin của nguyên lí thứ hai cấm điều đó. Vậy $Q_0 \le 0$.
 5. Nhiệt độ $T_0$ dương, nên chính tổng ấy thoả mãn
 $$ \sum_{i=1}^{n} \frac{Q_i}{T_i} \le 0 . $$ {#eq:ent-clausius-sum}
+:::
+
+::: lean der:ent-clausius
+Lean kiểm tra tổng trong phép suy ra này với số vật hữu hạn bất kì. Theo giả thiết, mỗi động cơ Carnot thoả $Q_{0i}/T_0 = Q_i/T_i$. Nguyên lí thứ hai theo cách phát biểu của Kelvin được đưa vào dưới dạng $Q_0 \le 0$. Khi đó tổng các $Q_i/T_i$ không lớn hơn không. Bước chuyển từ tổng sang tích phân không có trong Lean.
 :::
 
 Khi nào xảy ra dấu bằng? Giả sử chu trình của S thuận nghịch, tức là chạy ngược lại được. Khi chạy ngược, mọi $Q_i$ đều đổi dấu, mà chu trình ngược cũng phải tuân theo bất đẳng thức. Tổng không thể âm theo một chiều, vì theo chiều kia nó sẽ dương. Vậy với chu trình thuận nghịch, tổng ấy đúng bằng không.

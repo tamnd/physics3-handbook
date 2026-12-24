@@ -1,7 +1,7 @@
 ---
 title: Chu trình nén hơi
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/03-frg-vapour-compression.md
-source_hash: "8ab10362"
+source_hash: "32b43a47"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,10 @@ $$ u_2 - u_1 = q + w + p_1 v_1 - p_2 v_2 . $$
 Chuyển các số hạng $pv$ sang vế trái và viết $h = u + pv$:
 $$ q + w = h_2 - h_1 . $$ {#eq:frg-steady-flow}
 Ta bỏ qua động năng của dòng chảy và độ chênh độ cao, vốn nhỏ trong tủ lạnh.
+:::
+
+::: lean der:frg-steady-flow
+Lean kiểm tra phần đại số của phép suy ra này. Từ nguyên lí thứ nhất với hai công $p_1 v_1$ và $p_2 v_2$ của phần chất lưu bên cạnh, nó chỉ ra rằng $q + w = h_2 - h_1$ với $h = u + pv$. Chuyển động và độ cao của chất lưu được bỏ qua, như trong bài.
 :::
 
 Bốn phần giờ là bốn phép tính ngắn. Trong dàn bay hơi không có công, nên nhiệt lấy từ khoang tủ là $q_\mathrm{c} = h_1 - h_4$. Máy nén làm việc nhanh, ít trao đổi nhiệt, nên công của nó trên mỗi kilôgam là $w = h_2 - h_1$. Trong dàn ngưng, nhiệt nhả cho căn bếp là $q_\mathrm{h} = h_2 - h_3$. Van tiết lưu không có bộ phận chuyển động, và chất lỏng đi qua nó quá nhanh để nhận nhiều nhiệt. Với $q = 0$ và $w = 0$,

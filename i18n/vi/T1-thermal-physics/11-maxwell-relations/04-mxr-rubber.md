@@ -1,7 +1,7 @@
 ---
 title: "Dây cao su"
 source: content/T1-thermal-physics/11-maxwell-relations/04-mxr-rubber.md
-source_hash: "b671e334"
+source_hash: "52fcd072"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,10 @@ trong đó $\Omega_0$ là số hình dạng khi $L = 0$. Chương 14 chứng t�
 $$ S = S_0 - \frac{k_\mathrm{B} L^2}{2Nb^2} . $$
 Các mắt xích quay tự do, nên năng lượng không phụ thuộc vào $L$. Theo @eq:mxr-band-df, $f = (\partial F/\partial L)_T$, và với $F = U - TS$,
 $$ f = -T\left(\frac{\partial S}{\partial L}\right)_T = \frac{k_\mathrm{B} T L}{N b^2} . $$ {#eq:mxr-chain-f}
+:::
+
+::: lean der:mxr-chain
+Lean kiểm tra bốn bước của phép suy ra này: chiều dài của chuỗi, thừa số $(N - n + 1)/n$ khi thêm một mắt xích, tổng các bước nhỏ, và độ dốc của $S(L)$. Công thức $S = k_\mathrm{B}\ln\Omega$ và dạng gần đúng của lôgarit cho chuỗi dài không được chứng minh trong Lean.
 :::
 
 Chuỗi kéo như một lò xo, tỉ lệ với độ giãn, nhưng độ cứng của nó tăng theo nhiệt độ. Kiểm tra hệ thức Maxwell @eq:mxr-band-maxwell: độ dốc của entropy là $-k_\mathrm{B}L/(Nb^2)$, và $-(\partial f/\partial T)_L$ cũng bằng chừng ấy. Phép gần đúng vẫn tốt ngay cả với chuỗi ngắn. Với $N = 20$ và $n = 15$, phép đếm chính xác cho $\ln(15504/184756) = -2{,}48$, so với $-2m^2/N = -2{,}50$.

@@ -33,6 +33,10 @@ By @eq:fre-dg-rule the Gibbs energy can only fall, so $\mathrm{d}n$ has the sign
 $$ \mu_1(T, p) = \mu_2(T, p) . $$ {#eq:phs-equal-g}
 :::
 
+::: lean der:phs-flow
+Lean checks this derivation for any amount that moves, not only a small one. The two chemical potentials stay fixed. Lean shows that a fall of $G$ needs matter to move to the lower $\mu$. It also shows that $G$ stays the same for each amount exactly when $\mu_1 = \mu_2$.
+:::
+
 Two phases that meet this condition are in **phase equilibrium**. They can share a jar for any time, in any proportion, and moving heat in or out only turns one into the other. If the two potentials differ, the phase of the higher one shrinks until it is gone.
 
 In a lake in winter, the ice on top has a lower $\mu$ than the water below it. The water freezes at the boundary, as fast as the cold air takes away the latent heat. In spring the order reverses, and the ice melts. The rule also sets the pressure of the vapour over a liquid. If the vapour has the higher $\mu$, it condenses; if lower, more liquid evaporates. With @eq:phs-mu-gas, that fixes its pressure at the value $p_\mathrm{s}(T)$ where the two are equal.

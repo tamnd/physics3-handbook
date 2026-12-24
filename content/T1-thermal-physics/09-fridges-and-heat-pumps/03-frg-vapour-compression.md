@@ -28,6 +28,10 @@ $$ q + w = h_2 - h_1 . $$ {#eq:frg-steady-flow}
 We neglect the kinetic energy of the flow and the changes of height, which are small in a fridge.
 :::
 
+::: lean der:frg-steady-flow
+Lean checks the algebra of this derivation. From the first law with the two works $p_1 v_1$ and $p_2 v_2$ of the neighbouring fluid, it shows that $q + w = h_2 - h_1$ with $h = u + pv$. The motion and the height of the fluid are left out, as in the text.
+:::
+
 The four parts are now four short sums. In the evaporator there is no work, so the heat taken from the box is $q_\mathrm{c} = h_1 - h_4$. The compressor works fast, with little heat, so its work on each kilogram is $w = h_2 - h_1$. In the condenser the heat given to the kitchen is $q_\mathrm{h} = h_2 - h_3$. The throttle has no moving parts, and the fluid passes through it too fast to take in much heat. With $q = 0$ and $w = 0$,
 $$ h_4 = h_3 . $$ {#eq:frg-throttle}
 The enthalpy does not change, though the pressure falls and part of the liquid boils.

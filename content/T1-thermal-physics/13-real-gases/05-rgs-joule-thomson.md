@@ -42,6 +42,10 @@ For a van der Waals gas $B = b - a/(RT)$ by @eq:rgs-b-vdw, so
 $$ \mu_\mathrm{JT} = \frac{1}{C_p}\left(\frac{2a}{RT} - b\right) . $$ {#eq:rgs-jt-vdw}
 :::
 
+::: lean der:rgs-jt
+Lean checks this derivation from the Gibbs energy of the gas, with $C_p \ne 0$. The enthalpy stays the same along the throttle, by assumption. Lean finds the slope of the temperature for any equation of state. Then it finds @eq:rgs-jt-virial and @eq:rgs-jt-vdw for the two forms of $V_\mathrm{m}$.
+:::
+
 Here is the same count as above: $a$ stands twice in the bracket, and $b$ once. In the cold the first term wins, and the gas cools. In the heat $b$ wins, and the gas warms.
 
 ::: example ex:rgs-jt-nitrogen (Nitrogen in a valve)

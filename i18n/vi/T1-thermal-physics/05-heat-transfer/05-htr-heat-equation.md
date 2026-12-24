@@ -1,7 +1,7 @@
 ---
 title: Phương trình truyền nhiệt
 source: content/T1-thermal-physics/05-heat-transfer/05-htr-heat-equation.md
-source_hash: "8951630c"
+source_hash: "15eda677"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,10 @@ Cho mặt đất $x = 0$ có nhiệt độ $T_0 + a\cos\omega t$, với $\omega 
 $$ T = T_0 + a\,e^{-x/\ell}\cos\!\left(\omega t - \frac{x}{\ell}\right) . $$ {#eq:htr-ground}
 Đạo hàm theo thời gian của nó là $-\omega a\,e^{-x/\ell}\sin(\omega t - x/\ell)$. Đạo hàm thứ nhất theo $x$ là $(a/\ell)\,e^{-x/\ell}\bigl(\sin(\omega t - x/\ell) - \cos(\omega t - x/\ell)\bigr)$. Ở đạo hàm thứ hai, các số hạng chứa cos triệt tiêu, và còn lại $-(2a/\ell^2)\,e^{-x/\ell}\sin(\omega t - x/\ell)$. Vậy phương trình truyền nhiệt được thỏa mãn nếu $\omega = 2D/\ell^2$, tức là
 $$ \ell = \sqrt{\frac{2D}{\omega}} . $$ {#eq:htr-ell}
+:::
+
+::: lean der:htr-ground
+Lean kiểm tra rằng @eq:htr-ground là nghiệm của phương trình truyền nhiệt tại mọi độ sâu và mọi thời điểm, với $\ell \ne 0$ bất kì thoả $\omega\ell^2 = 2D$. Nó cũng kiểm tra nhịp vòm của @der:htr-arch với $\tau_d = d^2/(\pi^2 D)$. Từ cân bằng năng lượng và định luật Fourier, nó suy ra chính @eq:htr-heat-equation. Hai định luật đó là giả thiết ở đây.
 :::
 
 Một độ dài $\ell$ làm hai việc. Ở độ sâu $\ell$, biên độ đã giảm còn $1/e$ so với mặt đất, tức \qty{37}{\%}. Và dao động đến trễ $\ell/\ell = 1$ radian, khoảng một phần sáu chu kì. Đất khô có $k = \qty{1.0}{W/(m.K)}$, $\rho = \qty{1500}{kg/m^3}$ và $c = \qty{1840}{J/(kg.K)}$ [@lienhard2024, Appendix A], nên $D = \qty{3.6e-7}{m^2/s}$. Khi đó $\ell$ bằng \qty{10}{cm} với chu kì một ngày và \qty{1.9}{m} với chu kì một năm.

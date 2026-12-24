@@ -40,6 +40,10 @@ $$ \Omega(N, n) = \frac{N!}{n!\,(N - n)!} . $$ {#eq:stt-binomial}
 This is the *binomial coefficient* (math3:P1). In @der:mxr-chain it counted the shapes of a chain.
 :::
 
+::: lean der:stt-binomial
+Lean checks this derivation by a count of sets. A microstate is the set of the $n$ coins that show heads. Lean shows that the number of these sets times $n!$ is $N(N - 1)\cdots(N - n + 1)$. So their number is @eq:stt-binomial, for each $n \le N$.
+:::
+
 For four coins and two heads it gives $24/(2 \times 2) = 6$, as in the figure.
 
 ::: example ex:stt-hundred (One hundred coins)

@@ -58,6 +58,10 @@ $$ T - T_\mathrm{a} = (T_0 - T_\mathrm{a})\,e^{-t/\tau} , $$ {#eq:htr-cooling}
 where $T_0$ is the temperature at the start.
 :::
 
+::: lean der:htr-newton
+Lean checks this derivation for $C$, $h$ and $A$ greater than zero. It takes any function $T(t)$ that obeys $C\,\mathrm{d}T/\mathrm{d}t = -hA(T - T_\mathrm{a})$ at each time, and shows that it is @eq:htr-cooling with $\tau = C/(hA)$. So no other curve obeys this law. The law of convection is an assumption here.
+:::
+
 So a body cools slowly if it stores much heat and has little surface to lose it through. That is why a full pot stays warm longer than a cup. The time constant is also $\tau = RC$ with $R = 1/(hA)$, the same form as for a capacitor that empties through a resistor. Two conditions stand behind the law. The body must have one temperature inside, so the heat must cross the body more easily than it leaves the surface. And $h$ must not change, which is true for a fan or a wind, and nearly true for natural convection over a small range of temperature.
 
 ::: example ex:htr-tea (The time constant of a mug of tea)

@@ -76,6 +76,10 @@ $$ R = R_1 + R_2 + R_3 + \dots $$ {#eq:htr-series}
 Each layer takes a share of the difference in proportion to its own resistance.
 :::
 
+::: lean der:htr-series
+Lean checks this derivation for any number of layers. The difference across each layer is $\Phi R_i$, by assumption. Then the whole difference is $\Phi$ times the sum of the resistances. When this sum is not zero, each layer takes the share $R_i/(R_1 + R_2 + \dots)$ of the whole difference.
+:::
+
 ::: example ex:htr-window (A window with one pane and with two)
 A window of \qty{2.0}{m^2} parts a room at \qty{20}{°C} from a night at \qty{0}{°C}. Find the heat flow rate and the temperature of the inner face of the glass, (a) with one pane of \qty{4.0}{mm} and (b) with two such panes and \qty{15}{mm} of air between them. The standard gives this air gap \qty{0.17}{m^2 K/W}.
 

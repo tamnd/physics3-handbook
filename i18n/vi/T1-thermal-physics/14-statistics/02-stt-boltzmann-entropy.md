@@ -1,7 +1,7 @@
 ---
 title: Entropy là một phép đếm
 source: content/T1-thermal-physics/14-statistics/02-stt-boltzmann-entropy.md
-source_hash: "2ff51832"
+source_hash: "1a964dbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,10 @@ Trong tinh thể, mỗi nguyên tử bị giữ ở chỗ của nó, và nó có
 ::: derivation der:stt-einstein (Số trạng thái vi mô của chất rắn Einstein)
 Viết mỗi trạng thái vi mô thành một hàng kí hiệu. Đặt một chấm cho mỗi lượng tử, và một vạch ở chỗ một dao động tử kết thúc và dao động tử kế tiếp bắt đầu. Với ba dao động tử, hai chấm, một vạch, không chấm nào, một vạch rồi một chấm nghĩa là chúng giữ 2, 0 và 1 lượng tử (@fig:stt-einstein-ten). Với $N$ dao động tử có $q$ chấm và $N - 1$ vạch. Mỗi thứ tự của các kí hiệu này là một trạng thái vi mô, và mỗi trạng thái vi mô là một thứ tự như thế. Vậy ta chọn xem $q$ chỗ nào trong $q + N - 1$ chỗ có chấm:
 $$ \Omega(N, q) = \frac{(q + N - 1)!}{q!\,(N - 1)!} . $$ {#eq:stt-einstein}
+:::
+
+::: lean der:stt-einstein
+Lean kiểm tra phép suy ra này bằng cách đếm, với mọi $N \ge 1$ và $q$. Một trạng thái vi mô là một dãy $N$ số tự nhiên có tổng $q$. Lean cũng kiểm tra @der:stt-temperature tại đỉnh của entropy, và @der:stt-solid với dạng gần đúng $1 + N/q$ là giả thiết.
 :::
 
 ::: figure fig:stt-einstein-ten {fig=t1-14-einstein-ten width=0.85}

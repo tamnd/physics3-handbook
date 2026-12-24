@@ -40,6 +40,10 @@ $$ Q_0 = \sum_{i=1}^{n} Q_{0i} = T_0 \sum_{i=1}^{n} \frac{Q_i}{T_i} . $$
 $$ \sum_{i=1}^{n} \frac{Q_i}{T_i} \le 0 . $$ {#eq:ent-clausius-sum}
 :::
 
+::: lean der:ent-clausius
+Lean checks the sum of this derivation for any finite number of bodies. Each Carnot engine obeys $Q_{0i}/T_0 = Q_i/T_i$, by assumption. Kelvin's form of the second law enters as $Q_0 \le 0$. Then the sum of $Q_i/T_i$ is at most zero. The step from the sum to the integral is not in Lean.
+:::
+
 When does the equals sign hold? Suppose that the cycle of S is reversible, so that it can run backward. Then every $Q_i$ changes its sign, and the backward cycle must obey the inequality as well. The sum cannot be negative in one direction, since it would then be positive in the other. So for a reversible cycle it is exactly zero.
 
 In a real cycle the temperature often changes smoothly. A system may take in each small heat $\delta Q$ at a slightly different temperature. Then the bodies become many and their steps small, and the sum becomes an integral round the cycle.

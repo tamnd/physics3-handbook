@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "a546cf91"
+source_hash: "b1a33190"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,10 @@ $$ F_\mathrm{l} - F_\mathrm{g} = p_\mathrm{s}\,(V_\mathrm{g} - V_\mathrm{l}) . $
 Mặt khác, dọc theo đường cong, $F$ hạ một lượng bằng diện tích dưới đường đẳng nhiệt:
 $$ F_\mathrm{l} - F_\mathrm{g} = \int_{V_\mathrm{l}}^{V_\mathrm{g}} p\,\mathrm{d}V_\mathrm{m} . $$
 Hình chữ nhật dưới đoạn nằm ngang và diện tích dưới chỗ uốn bằng nhau. Vậy đoạn thẳng ở $p_\mathrm{s}$ cắt chỗ uốn thành hai mảnh có cùng diện tích, một mảnh ở dưới và một mảnh ở trên nó.
+:::
+
+::: lean der:rgs-maxwell
+Lean kiểm tra phép suy ra này cho một đường cong $F$ bất kì có độ dốc $-p$. Theo giả thiết, đường thẳng có độ dốc $-p_\mathrm{s}$ tiếp xúc với đường cong tại $V_\mathrm{l}$ và $V_\mathrm{g}$. Lean chỉ ra @eq:rgs-tangent và tích phân của $p - p_\mathrm{s}$ giữa hai thể tích bằng không. Vậy hai diện tích bằng nhau.
 :::
 
 ::: definition def:rgs-maxwell (Phép dựng Maxwell)

@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng Helmholtz"
 source: content/T1-thermal-physics/10-free-energies/02-fre-helmholtz.md
-source_hash: "38c36b94"
+source_hash: "a5979435"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,10 @@ Lấy một biến thiên nhỏ của $F = U - TS$. Cả hai thừa số của t
 $$ \mathrm{d}F = \mathrm{d}U - T\,\mathrm{d}S - S\,\mathrm{d}T . $$
 Thay $\mathrm{d}U = T\,\mathrm{d}S - p\,\mathrm{d}V$ từ @eq:ent-fundamental. Hai số hạng chứa $T\,\mathrm{d}S$ triệt tiêu:
 $$ \mathrm{d}F = -S\,\mathrm{d}T - p\,\mathrm{d}V . $$ {#eq:fre-df}
+:::
+
+::: lean der:fre-df
+Lean kiểm tra phép suy ra này dọc theo một đường bất kì mà trên đó $T$, $S$ và $V$ có đạo hàm. Nó giả thiết @eq:ent-fundamental đúng trên đường này. Bằng quy tắc đạo hàm của tích trong Mathlib, nó chỉ ra rằng đạo hàm của $U - TS$ bằng $-S$ nhân với đạo hàm của $T$, trừ đi $p$ nhân với đạo hàm của $V$.
 :::
 
 Nhiệt độ và thể tích là hai biến đi với $F$. Đó cũng là hai thứ bạn chỉnh được bằng một bể nước và một pit-tông. Thay đổi một biến và giữ biến kia, @eq:fre-df cho các độ dốc:

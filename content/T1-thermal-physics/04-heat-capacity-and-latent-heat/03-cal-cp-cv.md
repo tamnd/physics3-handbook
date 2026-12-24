@@ -72,6 +72,10 @@ $$ T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} . $$ {#eq:cal-adiabat-temp}
 Put $T = pV/(nR)$ into each side, and multiply by $nR$. Then $p_1 V_1^\gamma = p_2 V_2^\gamma$, which is @eq:hwk-adiabat.
 :::
 
+::: lean der:cal-adiabat
+Lean checks this derivation for an ideal gas with a fixed $C_V \ne 0$. From the first law with no heat, at each volume $V > 0$, it shows that $TV^{\gamma-1}$ and $pV^\gamma$ have the same values at any two volumes. The gas law, $U = C_V T$ and @eq:cal-cp-cv are assumptions here. Lean also checks @der:cal-cp-cv from the same laws.
+:::
+
 The derivation needs $\gamma$ to stay fixed over the process. That holds well for helium at any temperature, and for air between about \qty{250}{K} and \qty{500}{K}, by @fig:cal-gas-heat-capacities.
 
 @fig:cal-adiabat draws an adiabat and an isotherm of air through the same state. The adiabat is the steeper. When we squeeze the gas with no heat out, the work done on it warms it, and the warmer gas pushes back harder. At half the volume the isotherm reaches \qty{200}{kPa}, while the adiabat reaches \qty{264}{kPa}.

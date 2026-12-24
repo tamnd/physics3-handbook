@@ -47,6 +47,10 @@ Multiply by $T$: on the left stands $C_p$, and the first term on the right is $C
 $$ C_p - C_V = T \cdot \frac{\alpha_V}{\kappa_T} \cdot V\alpha_V = \frac{TV\alpha_V^2}{\kappa_T} . $$ {#eq:mxr-cp-cv}
 :::
 
+::: lean der:mxr-cp-cv
+Lean checks this derivation from the Helmholtz energy alone, at a state with $V \ne 0$ and $(\partial p/\partial V)_T \ne 0$. The energy is twice continuously differentiable near this state, by assumption. With the same assumptions Lean also checks the energy equation of @der:mxr-energy.
+:::
+
 For an ideal gas, $\alpha_V = 1/T$ and $\kappa_T = 1/p$, so the right side is $TV p/T^2 = pV/T = nR$, the result of @sec:cal-cp-cv. The formula says more: every stable body has $\kappa_T > 0$, and $\alpha_V$ enters squared, so $C_p$ is never below $C_V$. The two are equal when $\alpha_V = 0$, as for water at \qty{3.98}{°C}.
 
 For one kilogram of water at \qty{25}{°C}, with the numbers of @ex:mxr-squeeze,

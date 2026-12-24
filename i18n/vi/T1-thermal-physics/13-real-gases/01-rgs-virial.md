@@ -1,7 +1,7 @@
 ---
 title: Khác khí lí tưởng bao xa
 source: content/T1-thermal-physics/13-real-gases/01-rgs-virial.md
-source_hash: "ddbc1575"
+source_hash: "eee3def1"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,10 @@ $$ \tfrac43\pi(2r)^3 = 8v_0 . $$
 Nó thuộc về cả hai quả cầu của cặp. Chia đều ra, mỗi phân tử chiếm mất của các phân tử khác $4v_0$. Với một mol, thể tích đó là
 $$ b = 4N_\mathrm{A}v_0 . $$ {#eq:rgs-b}
 Các tâm chỉ có thể chuyển động trong $V_\mathrm{m} - b$, nên áp suất là $p = RT/(V_\mathrm{m} - b)$, chừng nào khí còn loãng. Khi đó $V_\mathrm{m} = RT/p + b$. So với @eq:rgs-shift: với các quả cầu cứng, $B = b$.
+:::
+
+::: lean der:rgs-pair
+Lean kiểm tra phần đại số của phép suy ra này. Quả cầu bị chiếm bởi một cặp có thể tích $8v_0$. Phần của một mol phân tử là $b = 4N_\mathrm{A}v_0$, và $p = RT/(V_\mathrm{m} - b)$ cho $V_\mathrm{m} = RT/p + b$. Việc cộng các thể tích bị chiếm của các cặp là giả thiết của mô hình.
 :::
 
 ::: figure fig:rgs-pair {fig=t1-13-pair width=0.8}

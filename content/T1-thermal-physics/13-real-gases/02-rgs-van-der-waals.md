@@ -80,6 +80,10 @@ $$ F_\mathrm{l} - F_\mathrm{g} = \int_{V_\mathrm{l}}^{V_\mathrm{g}} p\,\mathrm{d
 The rectangle under the level line and the area under the loop are equal. So the line at $p_\mathrm{s}$ cuts off two pieces of the loop with the same area, one below the line and one above it.
 :::
 
+::: lean der:rgs-maxwell
+Lean checks this derivation for any curve $F$ with the slope $-p$. The line of the slope $-p_\mathrm{s}$ touches the curve at $V_\mathrm{l}$ and $V_\mathrm{g}$, by assumption. Lean shows @eq:rgs-tangent and that the integral of $p - p_\mathrm{s}$ between the two volumes is zero. So the two areas are equal.
+:::
+
 ::: definition def:rgs-maxwell (Maxwell construction)
 The **Maxwell construction** replaces the loop of an isotherm by a level line that cuts off equal areas below and above. The line lies at the pressure $p_\mathrm{s}$ at which the gas and the liquid are in equilibrium. It ends at their molar volumes $V_\mathrm{l}$ and $V_\mathrm{g}$.
 :::

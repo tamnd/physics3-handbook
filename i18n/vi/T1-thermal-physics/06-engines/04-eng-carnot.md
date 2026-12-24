@@ -1,7 +1,7 @@
 ---
 title: Chu trình Carnot
 source: content/T1-thermal-physics/06-engines/04-eng-carnot.md
-source_hash: "d1974ad2"
+source_hash: "b1420c30"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,10 @@ $$ Q_\mathrm{h} = nRT_\mathrm{h}\ln\frac{V_\mathrm{B}}{V_\mathrm{A}} , \qquad Q_
 $$ T_\mathrm{h} V_\mathrm{B}^{\gamma - 1} = T_\mathrm{c} V_\mathrm{C}^{\gamma - 1} , \qquad T_\mathrm{h} V_\mathrm{A}^{\gamma - 1} = T_\mathrm{c} V_\mathrm{D}^{\gamma - 1} . $$
 Chia đẳng thức thứ nhất cho đẳng thức thứ hai. Các nhiệt độ bị giản ước, và $(V_\mathrm{B}/V_\mathrm{A})^{\gamma - 1} = (V_\mathrm{C}/V_\mathrm{D})^{\gamma - 1}$, nên $V_\mathrm{B}/V_\mathrm{A} = V_\mathrm{C}/V_\mathrm{D}$. Vậy hai lôgarit (math3:N1) bằng nhau, và chia mỗi nhiệt lượng cho nhiệt độ tương ứng ta được
 $$ \frac{Q_\mathrm{h}}{T_\mathrm{h}} = \frac{Q_\mathrm{c}}{T_\mathrm{c}} . $$ {#eq:eng-carnot-ratio}
+:::
+
+::: lean der:eng-carnot
+Lean kiểm tra phép suy ra này với $\gamma > 1$. Bằng tích phân của Mathlib, nó tìm hai nhiệt lượng trên hai đường đẳng nhiệt. Cùng với hai đường đoạn nhiệt, nó chỉ ra rằng $Q_\mathrm{h}/T_\mathrm{h} = Q_\mathrm{c}/T_\mathrm{c}$ và hiệu suất là $1 - T_\mathrm{c}/T_\mathrm{h}$. Phương trình trạng thái và các đường đoạn nhiệt của Chương 4 là giả thiết ở đây.
 :::
 
 Hai đường đoạn nhiệt không góp gì vào công thực. Khi đi xuống, khí sinh công $C_V(T_\mathrm{h} - T_\mathrm{c})$, và khi đi lên, khí nhận đúng công ấy. Công thực đến từ các đường đẳng nhiệt, và @eq:eng-first-law cho $W_\mathrm{out} = Q_\mathrm{h} - Q_\mathrm{c}$.

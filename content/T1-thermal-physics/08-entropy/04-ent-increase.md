@@ -66,6 +66,10 @@ The bracket depends only on the states A and B. So the work is largest when no e
 $$ W_\mathrm{lost} = T_0\,S_\mathrm{made} . $$ {#eq:ent-lost-work}
 :::
 
+::: lean der:ent-lost-work
+Lean checks this derivation for surroundings at a fixed $T_0 > 0$. It shows that the work out is $T_0\,\Delta S - \Delta U$ less $T_0 S_\mathrm{made}$. With $S_\mathrm{made} \ge 0$ the work is the largest exactly when no entropy is made. The first law and $S_\mathrm{made} \ge 0$ are assumptions here. Lean also checks @der:ent-increase, with @eq:ent-clausius as an assumption.
+:::
+
 ::: example ex:ent-lost-work (The price of an open valve)
 One mole of an ideal gas at \qty{300}{K} doubles its volume through a valve, in a room at \qty{300}{K}. How much work is lost? Do the same for \qty{1000}{J} of heat that leaks from a body at \qty{400}{K} into that room.
 
