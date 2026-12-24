@@ -66,10 +66,10 @@ readout:
     unit: ""
     digits: 2
 say:
-  toA:
+  fill:
     en: "A gains more ways from a quantum than B loses. A is the colder one, and energy tends to flow into it."
     vi: "Nhờ một lượng tử, A được thêm nhiều cách hơn số cách mà B mất. A lạnh hơn, và năng lượng có xu hướng chảy vào nó."
-  toB:
+  drain:
     en: "B gains more ways from a quantum than A loses. B is the colder one, and energy tends to flow into it."
     vi: "Nhờ một lượng tử, B được thêm nhiều cách hơn số cách mà A mất. B lạnh hơn, và năng lượng có xu hướng chảy vào nó."
   peak:
@@ -77,12 +77,12 @@ say:
     vi: "Đây là đỉnh đồi. Không bước nào cho thêm cách, và hai vật rắn có cùng nhiệt độ."
 checks:
   - in: {}
-    out: {k: 0, top: 3, lp: -1.21748394421391, say: toA}
+    out: {k: 0, top: 3, lp: -1.21748394421391, say: fill}
   - in: {s: 50}
     out: {k: 3, lp: -0.664641975556125, say: peak}
   - in: {a: 60, b: 40, q: 100, s: 20}
-    out: {k: 20, top: 60, say: toA}
+    out: {k: 20, top: 60, say: fill}
   - in: {a: 60, b: 40, q: 100, s: 60}
     out: {k: 60, say: peak}
   - in: {a: 60, b: 40, q: 100, s: 100}
-    out: {k: 100, say: toB}
+    out: {k: 100, say: drain}
