@@ -1,0 +1,85 @@
+# Chapter 1, fig:gop-bisect. Bisection in a history of n commits (sec:gop-version-control). Commit 1 passes, commit
+# n fails, and b is the first bad commit, so N = n - 1 commits are in doubt at the start. The sliders set n, b and
+# the number of runs done. Each run tests the middle commit of the range in doubt, rounding down. At the start, 100
+# commits, b = 64 and 7 runs, the search has ended at commit 64, as in the still picture; git broke the tie at the
+# sixth run the other way and tested 64 before 63. The figure gives the commits still in doubt, the runs this search
+# needs and the most runs, ceil(log2 N), of ex:gop-bisect. The check values come from the same rule in Python, as in
+# ranges() of figs/F5/f5-01-bisect.py.
+inputs:
+  - key: n
+    label:
+      en: "Commits in the history"
+      vi: "Số commit trong lịch sử"
+    min: 10
+    max: 200
+    step: 1
+    start: 100
+  - key: b
+    label:
+      en: "First bad commit, <var>b</var>"
+      vi: "Commit hỏng đầu tiên, <var>b</var>"
+    min: 2
+    max: 200
+    step: 1
+    start: 64
+  - key: k
+    label:
+      en: "Runs done"
+      vi: "Số lần chạy đã làm"
+    min: 0
+    max: 8
+    step: 1
+    start: 7
+readout:
+  - key: doubt
+    label:
+      en: "commits still in doubt"
+      vi: "số commit còn nghi ngờ"
+    digits: 0
+  - key: next
+    label:
+      en: "commit the next run tests (0 when the search has ended)"
+      vi: "commit mà lần chạy sau thử (0 khi đã tìm xong)"
+    digits: 0
+  - key: total
+    label:
+      en: "runs this search needs"
+      vi: "số lần chạy mà lần tìm này cần"
+    digits: 0
+  - key: worst
+    label:
+      en: "most runs, ⌈log<sub>2</sub> <var>N</var>⌉, for <var>N</var> commits in doubt at the start"
+      vi: >-
+        số lần chạy nhiều nhất, ⌈log<sub>2</sub> <var>N</var>⌉, với <var>N</var> commit nghi ngờ lúc đầu
+    digits: 0
+say:
+  searching:
+    en: "Each run tests the middle commit and keeps the half that holds the first bad one."
+    vi: "Mỗi lần chạy thử commit ở giữa và giữ lại nửa có chứa commit hỏng đầu tiên."
+  found:
+    en: "One commit is left in doubt: it is the first bad commit."
+    vi: "Chỉ còn một commit nghi ngờ: đó là commit hỏng đầu tiên."
+checks:
+  # the start: the still picture, 100 commits, b = 64, all seven runs
+  - in: {}
+    out: {doubt: 1, next: 0, total: 7, worst: 7, say: found}
+  # before the first run: commits 2 to 100 in doubt, the first test at 50
+  - in: {k: 0}
+    out: {doubt: 99, next: 50, total: 7, say: searching}
+  # after 50 passes, 75 fails and 62 passes: commits 63 to 75
+  - in: {k: 3}
+    out: {doubt: 13, next: 68, say: searching}
+  - in: {k: 5}
+    out: {doubt: 3, next: 63, say: searching}
+  # the ends of the sliders
+  - in: {n: 10, b: 2, k: 0}
+    out: {doubt: 9, next: 5, total: 3, worst: 4, say: searching}
+  - in: {n: 10, b: 10, k: 8}
+    out: {doubt: 1, next: 0, total: 4, worst: 4, say: found}
+  - in: {n: 200, b: 200, k: 8}
+    out: {doubt: 1, next: 0, total: 8, worst: 8, say: found}
+  - in: {n: 200, b: 2, k: 0}
+    out: {doubt: 199, next: 100, total: 7, worst: 8, say: searching}
+  # b past the end of a short history is taken as N
+  - in: {n: 10, b: 200, k: 1}
+    out: {doubt: 5, next: 7, total: 4, say: searching}

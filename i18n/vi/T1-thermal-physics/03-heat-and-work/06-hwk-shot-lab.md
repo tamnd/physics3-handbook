@@ -26,7 +26,7 @@ Joule cần quả nặng rơi, bánh guồng và nhiệt kế đọc tới vài 
 5. Đổ bi vào ống, đậy nắp lại và dán băng dính. Lật ngược ống 25 lần. Lật nhanh, đầu này qua đầu kia, mỗi lần chừng nửa giây, và đếm to số lần lật.
 6. Đổ bi trở lại cốc và đọc như ở bước 4. Lặp lại bước 5 và 6 đến khi bi đã rơi đủ 100 lần.
 
-Sao phải đổ bi ra ở mỗi lần dừng? Đầu dò đặt trong ống sẽ bị bi đập vào ở mỗi cú rơi. Trong cốc, đầu dò chạm nhiều viên bi cùng lúc, và lớp xốp giữ nhiệt lại. Buổi đo bắt đầu lạnh hơn phòng cũng có lí do. Nhờ vậy bi ở dưới nhiệt độ phòng nửa đầu buổi đo, và ở trên nó nửa sau. Phần nhiệt bi nhận từ không khí trong nửa đầu, nó trả lại trong nửa sau. Đây chính là hao hụt mà Joule đo bằng các lần đo bức xạ.
+Sao phải đổ bi ra ở mỗi lần dừng? Đầu dò đặt trong ống sẽ bị bi đập vào ở mỗi cú rơi. Trong cốc, đầu dò chạm nhiều viên bi cùng lúc, và lớp xốp giữ nhiệt lại. Để bi lúc đầu lạnh hơn phòng cũng có lí do. Nhờ vậy bi ở dưới nhiệt độ phòng nửa đầu buổi đo, và ở trên nó nửa sau. Phần nhiệt bi nhận từ không khí trong nửa đầu, nó trả lại trong nửa sau. Đây chính là hao hụt mà Joule đo bằng các lần đo bức xạ.
 
 ::: safety
 Nắp mà bung ra thì nửa kilôgam bi văng khắp phòng. Dán thật chắc cả hai nắp, và lật ống hướng ra xa mặt người và cửa kính. Bi rơi vãi lăn rất xa và làm sàn trơn: hãy gom lại bằng nam châm. Để bi xa tầm tay trẻ nhỏ, kẻo các em nuốt phải. Dùng bi thép, đừng bao giờ dùng bi chì. Chì ấm lên nhiều hơn, nhưng bụi chì là chất độc và bám vào tay.

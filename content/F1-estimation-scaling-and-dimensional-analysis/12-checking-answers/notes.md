@@ -12,6 +12,10 @@ When the engines of the Boeing 767 stopped, the crew could not reach Winnipeg. T
 Kamiokande II in Japan and IMB in the United States were large tanks of water, built to look for the decay of the proton. On 23 February 1987 they caught 11 and 8 neutrinos from SN 1987A, within 13 and 6 seconds [@hirata1987; @bionta1987]. No neutrinos from a supernova had been seen before. The burst showed that the collapse of a star sends most of its energy out as neutrinos. The few events have been used ever since to test the speed, the mass and the lifetime of the neutrino.
 :::
 
+::: note {for=history}
+The team of Kamiokande II set the clock of its computer by a wrist watch, and stated a doubt of one minute. A power cut in the mine on 26 February stopped them from checking the clock again. The burst arrived at 4:35 pm local time on a public holiday. On a working day the crew would have changed the magnetic tape at 4:30 pm, and the detector might have missed the burst [@fiorillo2023].
+:::
+
 ## Uses today
 
 Many programming languages now have libraries that attach a unit to each number. Such a library turns a number in pound-force seconds into newton seconds before it is added, and it stops a program that adds a length to a time. Engineers use them in software for spacecraft and aircraft, where a wrong unit costs the most. In medicine, doses for children are given for each kilogram, and many hospitals weigh children only in kilograms so that no one has to convert. The detectors of neutrinos around the world are linked in an early warning system for supernovae. The neutrinos of a collapse in our galaxy arrive hours before its light, and an alert lets telescopes turn towards the star in time to see it brighten.

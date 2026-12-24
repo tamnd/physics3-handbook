@@ -88,13 +88,13 @@ say:
     vi: "Quả nặng cao {h} m và chuyển động với tốc độ {v} m/s. Quả nặng có thế năng trọng trường {Ug} J và động năng {K} J. Khi không có ma sát và lực cản, tổng hai dạng năng lượng này giữ nguyên {tot} J."
   release-f:
     en: "The bob is at rest at A, {h} m above the level of zero at B, and all {tot} J is gravitational potential energy. Friction and drag have made no thermal energy yet. With friction, the kinetic, potential and thermal energy together stay at {tot} J, as the section on friction explains."
-    vi: "Quả nặng đứng yên ở A, cao {h} m so với mức không ở B, và toàn bộ {tot} J là thế năng trọng trường. Ma sát và lực cản chưa tạo ra nhiệt năng nào. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát đã giải thích."
+    vi: "Quả nặng đứng yên ở A, cao {h} m so với mức không ở B, và toàn bộ {tot} J là thế năng trọng trường. Ma sát và lực cản chưa tạo ra nhiệt năng nào. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát giải thích."
   end-f:
     en: "The bob stops for an instant at {h} m, lower than A, then swings back. Friction and drag have turned {Eth} J into thermal energy. With friction, the kinetic, potential and thermal energy together stay at {tot} J, as the section on friction explains."
-    vi: "Quả nặng dừng lại trong một khoảnh khắc ở độ cao {h} m, thấp hơn A, rồi chuyển động ngược lại. Ma sát và lực cản đã chuyển {Eth} J thành nhiệt năng. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát đã giải thích."
+    vi: "Quả nặng dừng lại trong một khoảnh khắc ở độ cao {h} m, thấp hơn A, rồi chuyển động ngược lại. Ma sát và lực cản đã chuyển {Eth} J thành nhiệt năng. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát giải thích."
   swing-f:
     en: "The bob is {h} m up and moves at {v} m/s. Friction and drag have turned {Eth} J into thermal energy, so the kinetic and potential energy together are down to {E} J. With friction, the kinetic, potential and thermal energy together stay at {tot} J, as the section on friction explains."
-    vi: "Quả nặng cao {h} m và chuyển động với tốc độ {v} m/s. Ma sát và lực cản đã chuyển {Eth} J thành nhiệt năng, nên tổng động năng và thế năng chỉ còn {E} J. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát đã giải thích."
+    vi: "Quả nặng cao {h} m và chuyển động với tốc độ {v} m/s. Ma sát và lực cản đã chuyển {Eth} J thành nhiệt năng, nên tổng động năng và thế năng chỉ còn {E} J. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát giải thích."
 
 # The values, from python3 (~/physics3/s14/mb9/pend_vals.py): the end angle of each swing from
 # m g L (1 - cos theta) = E, the angle and E in step with the share of the arc, h = L (1 - cos theta), U_g = m g h,

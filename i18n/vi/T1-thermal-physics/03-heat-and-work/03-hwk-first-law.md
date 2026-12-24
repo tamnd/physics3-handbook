@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí thứ nhất của nhiệt động lực học
 source: content/T1-thermal-physics/03-heat-and-work/03-hwk-first-law.md
-source_hash: "d12950de"
+source_hash: "69ca0fc3"
 translator: agent
 reviewed_by: ""
 ---

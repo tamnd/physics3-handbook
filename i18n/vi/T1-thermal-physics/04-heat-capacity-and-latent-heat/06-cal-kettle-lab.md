@@ -81,7 +81,7 @@ Một bước của đầu dò làm giá trị này đổi \qty{2.8}{J/K}, nên 
 Phần 2 của @lab:cal-kettle. (a) Đồng xu ở \qty{100}{°C} được đổ vào \qty{0.150}{kg} nước trong bình giữ nhiệt, đầu dò đọc nhiệt độ qua nút bình. (b) Số đọc mô phỏng, mỗi \qty{15}{s} một lần; đồng xu được thả vào ở giây thứ 60. Đường liền là đường khớp các số đọc từ giây thứ 120 trở đi. Đường nét đứt kéo nó ngược về thời điểm thả, cho ra $\theta_\mathrm{f}$.
 :::
 
-Số đọc cao nhất là quá thấp. Trong lúc đồng xu làm nước ấm lên, bình đã hao hụt nhiệt. Hãy dùng cách hiệu chỉnh nguội của @sec:cal-calorimetry. Khớp đường thẳng với các số đọc từ giây thứ 120 trở đi. Đường này giảm \qty{0.125}{K/min}. Kéo ngược về lúc thả ở giây thứ 60, nó cho $\theta_\mathrm{f} = \qty{24.58(1)}{°C}$. Đó là nhiệt độ hỗn hợp sẽ đạt nếu không có hao hụt.
+Số đọc cao nhất vẫn còn quá thấp. Trong lúc đồng xu làm nước ấm lên, bình đã hao hụt nhiệt. Hãy dùng cách hiệu chỉnh nguội của @sec:cal-calorimetry. Khớp đường thẳng với các số đọc từ giây thứ 120 trở đi. Đường này giảm \qty{0.125}{K/min}. Kéo ngược về lúc thả ở giây thứ 60, nó cho $\theta_\mathrm{f} = \qty{24.58(1)}{°C}$. Đó là nhiệt độ hỗn hợp sẽ đạt nếu không có hao hụt.
 
 Đồng xu toả nhiệt khi nguội từ \qty{100}{°C} xuống $\theta_\mathrm{f}$. Nước và bình thu nhiệt khi ấm từ \qty{20.00}{°C} lên $\theta_\mathrm{f}$. Gọi $m_\mathrm{x}$ và $c_\mathrm{x}$ là khối lượng và nhiệt dung riêng của đồng xu, ta có
 $$ c_\mathrm{x} = \frac{(m_\mathrm{w} c + C)(\theta_\mathrm{f} - 20.00)}{m_\mathrm{x}(100 - \theta_\mathrm{f})} = \frac{657.7 \times 4.58}{0.100 \times 75.42} = \qty{399}{J/(kg.K)} . $$

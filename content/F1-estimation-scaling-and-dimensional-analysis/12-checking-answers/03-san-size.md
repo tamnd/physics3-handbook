@@ -59,7 +59,7 @@ The OPERA paper gives the same bound, $|v - c|/c < 2 \times 10^{-9}$ [@opera2012
 *Check.* The two values of $\epsilon$ differ by a factor of $10^{4}$. @fig:san-bounds puts them on one axis.
 :::
 
-::: figure fig:san-bounds {fig=f1-12-bounds width=1}
+::: figure fig:san-bounds {fig=f1-12-bounds width=1 interactive=san-neutrino-lead}
 The part $|v - c|/c$ by which the speed of neutrinos differs from $c$, on one log axis. The first claim of OPERA in 2011 is $2.48 \times 10^{-5}$ [@opera2011]. The corrected result of 2012 is $(2.7 \pm 4.6) \times 10^{-6}$, with the two uncertainties put together [@opera2012], and its bar reaches down to zero. The bound from SN 1987A is $2 \times 10^{-9}$, and the shaded region above it is ruled out.
 :::
 

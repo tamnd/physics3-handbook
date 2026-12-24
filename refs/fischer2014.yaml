@@ -1,0 +1,13 @@
+key: fischer2014
+type: article
+authors: [Debra A. Fischer, Geoffrey W. Marcy, Julien F. P. Spronck]
+title: The Twenty-five Year Lick Planet Search
+journal: The Astrophysical Journal Supplement Series
+volume: 210
+number: 1
+year: 2014
+pages: "5"
+doi: 10.1088/0067-0049/210/1/5
+url: "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/ApJS/210/5"
+open: true
+note: "The radial velocities of 383 stars measured at Lick Observatory up to 2011, with the Hamilton spectrograph and a cell of iodine; the tables are in the VizieR catalogue J/ApJS/210/5. A1 Chapter 13 uses its 354 velocities of 51 Pegasi (data/A1/51peg-rv) for fig:exo-51peg and ex:exo-51peg."

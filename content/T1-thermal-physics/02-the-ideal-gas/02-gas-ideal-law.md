@@ -51,7 +51,7 @@ The tyre of the opening reads \qty{220}{kPa} on its gauge at \qty{30}{°C}, with
 $$ p_2 = p_1 \frac{T_2}{T_1} = \qty{321.3}{kPa} \times \frac{268.15}{303.15} = \qty{284.2}{kPa} . $$
 The gauge reads $284.2 - 101.3 = \qty{183}{kPa}$. At \qty{0}{°C}, $p = \qty{321.3}{kPa} \times 273.15/303.15 = \qty{289.5}{kPa}$, and the gauge reads \qty{188}{kPa}, not zero.
 
-*Check.* The pressure fell by 12 %, as the kelvin temperature did. Had the gauge followed the Celsius temperature, it would read below zero at \qty{-5}{°C}. That would mean the air outside pushed its way into the tyre. So the line of your prediction in @fig:gas-predict should meet zero absolute pressure at \qty{-273}{°C}, not zero gauge pressure at \qty{0}{°C}.
+*Check.* The pressure fell by 12 %, as the kelvin temperature did. Had the gauge followed the Celsius temperature, it would read below zero at \qty{-5}{°C}. The tyre would then hold air at a lower pressure than the air around it. So the line of your prediction in @fig:gas-predict should meet zero absolute pressure at \qty{-273}{°C}, not zero gauge pressure at \qty{0}{°C}.
 :::
 
 ::: example ex:gas-breath (The molecules in a breath)
