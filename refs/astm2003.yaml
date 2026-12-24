@@ -1,0 +1,9 @@
+key: astm2003
+type: standard
+title: "ASTM G173-03: Standard Tables for Reference Solar Spectral Irradiances: Direct Normal and Hemispherical on 37 Degree Tilted Surface"
+publisher: ASTM International
+year: 2003
+url: "https://www.nlr.gov/media/docs/libraries/grid/zip/astmg173.zip?sfvrsn=1ef05e45_5"
+accessed: 2026-12-24
+open: true
+note: "The spectrum of sunlight above the air and at the ground under air mass 1.5, from 280 to 4000 nm, in 2002 rows. The table is served by the National Laboratory of the Rockies, formerly NREL. B1 Chapter 10 uses it as data/B1/solar-g173; its integrals are 1347.9 W/m^2 above the air and 1000.4 W/m^2 at the ground."

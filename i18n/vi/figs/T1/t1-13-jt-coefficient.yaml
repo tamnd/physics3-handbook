@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-13-jt-coefficient.py in Vietnamese.
+'cools': 'lạnh đi'
+'warms': 'nóng lên'
+'$0.4$': '$0{,}4$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'$1.6$': '$1{,}6$'
+'The Joule-Thomson coefficient in kelvins for each bar, from minus 0.2 to 1.6, against the temperature from 0 to 700 kelvin. All lines fall as the temperature grows. Carbon dioxide falls from 1.6 near 260 kelvin to 0.14 at 700. Nitrogen falls from 1.6 at 100 kelvin to 0.21 at 300 and crosses zero at 607. Hydrogen crosses zero at 200 kelvin and helium at 45, and both stay a little below zero after that.': 'Hệ số Joule-Thomson theo kelvin cho mỗi bar, từ âm 0,2 tới 1,6, vẽ theo nhiệt độ từ 0 tới 700 kelvin. Mọi đường đều hạ xuống khi nhiệt độ tăng. Cacbon điôxit hạ từ 1,6 ở gần 260 kelvin xuống 0,14 ở 700. Nitơ hạ từ 1,6 ở 100 kelvin xuống 0,21 ở 300 và cắt số không ở 607. Hiđrô cắt số không ở 200 kelvin và heli ở 45, và sau đó cả hai nằm dưới số không một chút.'

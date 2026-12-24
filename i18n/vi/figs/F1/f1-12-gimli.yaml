@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-12-gimli.py in Vietnamese.
+'fuel (1000 kg)': 'nhiên liệu (1000 kg)'
+'pounds, not kg': 'pound, không phải kg'
+'needed': 'cần có'
+'as computed': 'như đã tính'
+'true, in kg': 'thật, tính bằng kg'
+'in the tanks': 'trong bình'
+'added': 'đổ thêm'
+'Three vertical bars of fuel against an axis in thousands of kilograms from 0 to 25. The first bar, the minimum of the flight plan, reaches 22 300 kg. The second bar, the fuel on board as the crew computed it, also reaches 22 300; its lower part, 13 597, was in the tanks and its upper part, 8703, was added, and a note says these were pounds. The third bar, in the accent, is the same fuel in kilograms and reaches only 10 140 kg, with 6180 in the tanks and 3960 added. A dashed line at 22 300 runs across the graph.': 'Ba cột nhiên liệu thẳng đứng theo một trục tính bằng nghìn kilôgam từ 0 đến 25. Cột thứ nhất, mức tối thiểu của kế hoạch bay, cao tới 22 300 kg. Cột thứ hai, nhiên liệu trên máy bay như tổ bay đã tính, cũng cao tới 22 300; phần dưới của nó, 13 597, đã có trong bình và phần trên, 8703, được đổ thêm, và một ghi chú nói rằng đó là pound. Cột thứ ba, màu nhấn, là cùng lượng nhiên liệu đó tính bằng kilôgam và chỉ cao tới 10 140 kg, với 6180 trong bình và 3960 đổ thêm. Một đường nét đứt ở 22 300 chạy ngang đồ thị.'

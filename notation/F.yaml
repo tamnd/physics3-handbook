@@ -976,7 +976,7 @@ symbols:
   # The source is the notation table of docs/plan/volumes/F1.md, where the chapter of the first use of each symbol
   # is given. Each F1 meaning is local with the scope F1, so that it does not change the units check of the other
   # volumes of the shelf. The last entries are the meanings local to one chapter: lambda is the scale factor in
-  # Chapters 6 and 7, and sigma is a stress in Chapter 7.
+  # Chapters 6 and 7, sigma is a stress in Chapter 7, and R, a, T, f and L have the meanings of Chapter 12 there.
   - latex: 'N'
     macro: ""
     meaning: count that a Fermi estimate gives
@@ -1408,4 +1408,34 @@ symbols:
     meaning: stress
     concept: ""
     volume: F1/07-scaling-laws
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: range of a projectile on level ground
+    concept: ""
+    volume: F1/12-checking-answers
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: acceleration of the masses of an Atwood machine
+    concept: ""
+    volume: F1/12-checking-answers
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: tension of the string of an Atwood machine
+    concept: ""
+    volume: F1/12-checking-answers
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: focal length of a lens
+    concept: ""
+    volume: F1/12-checking-answers
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: distance from CERN to the detector of OPERA
+    concept: ""
+    volume: F1/12-checking-answers
     local: true

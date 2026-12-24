@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-14-selector.py in Vietnamese.
+'oven': 'lò'
+'slit': 'khe'
+'drum': 'trống'
+'detector': 'máy đếm'
+'(a)~the oven, the drum and the detector': '(a)~lò, trống và máy đếm'
+'slower': 'chậm hơn'
+'faster': 'nhanh hơn'
+'(b)~one groove, laid out flat': '(b)~một rãnh, trải phẳng'
+'(a) From left to right: a box, the oven, with an opening in its right wall, a plate with a slit, a drum on an axle with slanted lines on its side, and a detector. A dashed line, the beam, runs from the oven through the slit and along the top of the drum to the detector. A curved arrow shows that the drum turns, and its length is marked L. (b) A slanted band between two walls. A solid line runs up its middle to the far end and is marked v zero. A steeper dashed line, marked slower, ends at the upper wall after a third of the way. A flatter dashed line, marked faster, ends at the lower wall before the middle.': '(a) Từ trái sang phải: một cái hộp là lò, có một lỗ ở thành bên phải, một tấm chắn có khe, một cái trống trên trục với các đường nghiêng trên thân, và một máy đếm. Một đường đứt nét là chùm nguyên tử, đi từ lò qua khe, dọc theo mép trên của trống tới máy đếm. Một mũi tên cong cho thấy trống quay, và chiều dài của nó ghi là L. (b) Một dải nghiêng giữa hai thành. Một đường liền đi lên theo chính giữa tới đầu kia và ghi là v không. Một đường đứt nét dốc hơn, ghi là chậm hơn, dừng ở thành trên sau một phần ba quãng đường. Một đường đứt nét thoải hơn, ghi là nhanh hơn, dừng ở thành dưới trước điểm giữa.'
