@@ -35,7 +35,7 @@ phbFigure("stt-einstein", (function () {
       var c = chances(v.a, v.b, v.q), k = Math.round(v.s * v.q / 100), l = c.l;
       var up = k < v.q && l[k + 1] > l[k] + 1e-9, down = k > 0 && l[k - 1] > l[k] + 1e-9;
       return { k: k, top: c.top, lp: l[k] / Math.LN10, ga: gain(v.a, k), gb: gain(v.b, v.q - k),
-        say: up ? "toA" : down ? "toB" : "peak" };
+        say: up ? "fill" : down ? "drain" : "peak" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", c = chances(v.a, v.b, v.q), max = Math.exp(c.l[c.top]);
@@ -55,7 +55,7 @@ phbFigure("stt-einstein", (function () {
         else if (p > 0.002 * max) out.push(bar("soft", sx(i) - w / 2, sy(p), w));
       });
       out.push(ln("axis", X0, Y0, X1 + 8, Y0), ln("axis", X0, Y0, X0, Y1 - 12));
-      var x = sx(m.k), d = m.say === "toA" ? 1 : m.say === "toB" ? -1 : 0;
+      var x = sx(m.k), d = m.say === "fill" ? 1 : m.say === "drain" ? -1 : 0;
       out.push(ln("ref", x, Y0, x, 30));
       if (d) {
         out.push(ln("force", x, 30, x + 22 * d, 30),
