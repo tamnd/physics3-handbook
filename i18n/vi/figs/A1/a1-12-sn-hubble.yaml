@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-12-sn-hubble.py in Vietnamese.
+'$\mu\;(\mathrm{mag})$': '$\mu\;(\mathrm{cấp})$'
+'$\mu - \mu_\text{empty}\;(\mathrm{mag})$': '$\mu - \mu_\text{rỗng}\;(\mathrm{cấp})$'
+'$\Omega_\mathrm{m} = 0.3,\ \Omega_\Lambda = 0.7$': '$\Omega_\mathrm{m} = 0{,}3;\ \Omega_\Lambda = 0{,}7$'
+'$\text{empty}$': '$\text{vũ trụ rỗng}$'
+'$\text{matter only},\ \Omega_\mathrm{m} = 1$': '$\text{chỉ có vật chất},\ \Omega_\mathrm{m} = 1$'
+'38 far: Supernova Cosmology Project': '38 siêu tân tinh xa: Supernova Cosmology Project'
+'16 near: Calán/Tololo': '16 siêu tân tinh gần: Calán/Tololo'
+'$H_0 = 67.4\ \mathrm{km/s/Mpc},\ M_B = -19.29$': '$H_0 = 67{,}4\ \mathrm{km/s/Mpc};\ M_B = -19{,}29$'
+'A graph in two panels of the type Ia supernovae of Perlmutter and his colleagues, 1999, against the redshift on a logarithmic scale from 0.01 to 1. Top: the distance modulus, from 33 to 44, rises along three model curves that nearly coincide: a flat universe with 30 percent matter and 70 percent dark energy, an empty universe, and a universe of matter only. Sixteen near supernovae, open dots below z = 0.1, and 38 far ones, filled dots from z = 0.17 to 0.83, follow the curves. Bottom: the same points less the empty universe. The near ones scatter around 0, and the far ones lie on average 0.12 magnitudes above it, with the curve of 70 percent dark energy, while the curve of matter only falls to 0.3 below 0 at z = 0.5.': 'Đồ thị hai ô về các siêu tân tinh loại Ia của Perlmutter và cộng sự, năm 1999, theo độ dịch chuyển đỏ trên thang lôgarit từ 0,01 đến 1. Ô trên: môđun khoảng cách, từ 33 đến 44, tăng dọc theo ba đường cong mô hình gần như trùng nhau: một vũ trụ phẳng với 30 phần trăm vật chất và 70 phần trăm năng lượng tối, một vũ trụ rỗng, và một vũ trụ chỉ có vật chất. Mười sáu siêu tân tinh gần, chấm rỗng dưới z = 0,1, và 38 siêu tân tinh xa, chấm đặc từ z = 0,17 đến 0,83, bám theo các đường cong. Ô dưới: cũng các điểm đó trừ đi vũ trụ rỗng. Các điểm gần phân tán quanh 0, còn các điểm xa trung bình nằm cao hơn 0,12 cấp, theo đường cong 70 phần trăm năng lượng tối, trong khi đường cong chỉ có vật chất xuống thấp hơn 0 tới 0,3 ở z = 0,5.'

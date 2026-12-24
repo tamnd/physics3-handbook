@@ -1,0 +1,12 @@
+key: satterthwaite1946
+type: article
+authors: [F. E. Satterthwaite]
+title: "An Approximate Distribution of Estimates of Variance Components"
+journal: Biometrics Bulletin
+volume: 2
+number: 6
+year: 1946
+pages: "110-114"
+doi: 10.2307/3002019
+open: false
+note: The distribution of a linear combination of estimated variances approximated by a scaled chi-squared with matched variance, the formula of Welch and Satterthwaite. F2 uses it in Chapter 13.

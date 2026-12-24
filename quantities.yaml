@@ -5262,6 +5262,111 @@
   dim: 1
   unit: 1
   home: Q1/08-bohr-model
+- symbol: 'E_\mathrm{u}'
+  name: energy of the upper level of a line
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'E_\mathrm{l}'
+  name: energy of the lower level of a line
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'N_\mathrm{u}'
+  name: number of atoms in the upper level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'N_\mathrm{l}'
+  name: number of atoms in the lower level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: g
+  name: number of states of a level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: T
+  name: absolute temperature
+  dim: Θ
+  unit: K
+  home: Q1/08-bohr-model
+- symbol: 'E_\infty'
+  name: energy of the ionization limit
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{Na}'
+  name: Rydberg constant of sodium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\delta'
+  name: quantum defect
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'm_\mathrm{a}'
+  name: mass of an atom
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: v
+  name: typical speed of the atoms along the line of sight
+  dim: L T^-1
+  unit: m/s
+  home: Q1/08-bohr-model
+- symbol: '\Delta\lambda_\mathrm{D}'
+  name: Doppler width of a line
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: X
+  name: position of a line on a photo, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'X_\mathrm{c}'
+  name: centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: x
+  name: position on a photo from the centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: b_0
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_1
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_2
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: b_3
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: s
+  name: standard deviation of the residuals of a fit
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\sigma_\mathrm{fit}'
+  name: uncertainty of a wavelength from a fit
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
 
 # T1 Thermal Physics
 - symbol: T

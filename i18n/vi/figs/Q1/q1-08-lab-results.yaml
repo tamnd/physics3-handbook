@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-08-lab-results.py in Vietnamese.
+'H$\beta$, Sun': 'H$\beta$, Mặt Trời'
+'D, Sun': 'D, Mặt Trời'
+'H$\alpha$, Sun': 'H$\alpha$, Mặt Trời'
+'D, flame': 'D, ngọn lửa'
+'A plot with four rows, labelled H beta Sun, D Sun, H alpha Sun and D flame. Each row has a dot with a horizontal error bar for the measured minus the reference wavelength, on an axis from minus 1 to plus 1 nm. The dots lie at minus 0.05, plus 0.23, minus 0.20 and plus 0.13 nm, with bars of 0.47, 0.34, 0.28 and 0.27 nm on each side. A vertical dashed line marks zero, and every bar crosses it.': 'Một đồ thị có bốn hàng, ghi H beta Mặt Trời, D Mặt Trời, H alpha Mặt Trời và D ngọn lửa. Mỗi hàng có một chấm với một thanh sai số nằm ngang cho hiệu của bước sóng đo được và bước sóng tham chiếu, trên một trục từ âm 1 nm đến cộng 1 nm. Các chấm nằm tại âm 0,05; cộng 0,23; âm 0,20 và cộng 0,13 nm, với các thanh dài 0,47; 0,34; 0,28 và 0,27 nm về mỗi phía. Một đường nét đứt thẳng đứng đánh dấu số không, và mọi thanh đều cắt qua nó.'

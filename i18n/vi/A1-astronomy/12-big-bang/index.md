@@ -1,7 +1,7 @@
 ---
 title: Vụ Nổ Lớn
 source: content/A1-astronomy/12-big-bang/index.md
-source_hash: 1d5a3488
+source_hash: 9ac09c78
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy nhìn lên bầu trời vào một đêm quang, xa ánh đèn thành phố.
 
 Chương 11 cho thấy các thiên hà đang rời xa nhau, càng xa thì rời đi càng nhanh. Cho cuốn phim ấy chạy ngược, và chúng xích lại gần nhau hơn. Khoảng 13,8 tỉ năm trước, toàn bộ vật chất mà ta thấy bị dồn lại với nhau, nóng và đặc. Lí thuyết về quá khứ nóng và đặc ấy là **Vụ Nổ Lớn**. Đó không phải lí thuyết về một vụ nổ ở một chỗ. Nó mô tả một vũ trụ từng nóng và đặc ở khắp nơi, rồi từ đó loãng dần và nguội dần. Câu hỏi của chương này là: bằng chứng ở đâu?
 
-@sec:bbg-dark-night bắt đầu với bầu trời tối. @sec:bbg-expansion mô tả sự giãn nở bằng một con số, hệ số tỉ lệ, và đọc dịch chuyển đỏ của một thiên hà ở xa như sự kéo giãn ánh sáng của nó. @sec:bbg-hot-past theo ánh sáng của vũ trụ sơ khai khi nó nguội đi, cho đến lúc khí trở nên trong suốt. @sec:bbg-cmb tìm thấy ánh sáng ấy ngày nay, dưới dạng bức xạ phông vi sóng vũ trụ. Các mục sau cân nhắc những nguyên tố nhẹ được tạo ra trong vài phút đầu, rồi tuổi và số phận của vũ trụ. Bài thực hành khớp phổ của bức xạ phông vi sóng vũ trụ và tìm nhiệt độ của nó.
+@sec:bbg-dark-night bắt đầu với bầu trời tối. @sec:bbg-expansion mô tả sự giãn nở bằng một con số, hệ số tỉ lệ, và đọc dịch chuyển đỏ của một thiên hà ở xa như sự kéo giãn ánh sáng của nó. @sec:bbg-hot-past theo ánh sáng của vũ trụ sơ khai khi nó nguội đi, cho đến lúc khí trở nên trong suốt. @sec:bbg-cmb tìm thấy ánh sáng ấy ngày nay, dưới dạng bức xạ phông vi sóng vũ trụ. @sec:bbg-light-elements cân những nguyên tố nhẹ được tạo ra trong vài phút đầu, và @sec:bbg-age-and-fate tìm tuổi của vũ trụ rồi theo sự giãn nở của nó vào tương lai. Ở @sec:bbg-firas-lab bạn tự khớp phổ của bức xạ phông vi sóng vũ trụ và tìm nhiệt độ của nó. @sec:bbg-misconceptions sửa sáu lỗi thường gặp về Vụ Nổ Lớn.
 
 ## Mục tiêu
 
