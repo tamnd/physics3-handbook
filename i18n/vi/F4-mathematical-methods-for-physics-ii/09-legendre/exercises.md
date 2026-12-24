@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/exercises.md
-source_hash: "abc478e4"
+source_hash: "4638f0ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,4 +78,58 @@ Quả cầu nối đất của @ex:lgd-image hút điện tích $q$. (a) Tìm l�
 
 ::: figure fig:lgd-exr-force {fig=f4-09-exr-force width=1}
 Lực hút của quả cầu bán kính \qty{5}{cm} lên điện tích \qty{1}{nC} cách tâm khoảng $d$, trên thang logarit, như trong @exr:lgd-image-force. Quả cầu nối đất (màu nhấn) và quả cầu cách điện trung hòa (nét đứt). Ở xa chúng giảm như $1/d^3$ và $1/d^5$ (đường mảnh). Gần quả cầu cả hai tăng không giới hạn.
+:::
+
+## Hàm điều hòa cầu
+
+::: exercise exr:lgd-nodal {level=1 kind=computation}
+@fig:lgd-exr-nodal vẽ năm hàm điều hòa thực bậc 4, $S_4^m(\cos\theta)\cos m\varphi$, theo thứ tự xáo trộn. (a) Cho biết $m$ của mỗi mặt cầu. (b) Chứng tỏ rằng hàm điều hòa bậc $\ell$ có $\ell + 1$ mảng khi $m = 0$ và $2m(\ell - m + 1)$ mảng khi $m \ge 1$. (c) Những bậc $m$ nào của bậc 4 chia mặt cầu thành nhiều mảng nhất?
+:::
+
+::: figure fig:lgd-exr-nodal {fig=f4-09-exr-nodal width=1}
+Năm hàm điều hòa cầu thực bậc 4, đánh dấu (a) tới (e) theo thứ tự xáo trộn, cho @exr:lgd-nodal. Mảng dương tô màu nhấn, mảng âm tô xám, tất cả nhìn từ \qty{20}{°} phía trên xích đạo.
+:::
+
+::: exercise exr:lgd-mean-square {level=2 kind=derivation}
+(a) Dùng @eq:lgd-assoc-norm chứng tỏ rằng $S_\ell^m(\cos\theta)\cos m\varphi$ có bình phương trung bình $1/(2\ell + 1)$ trên mặt cầu, với $m = 0$ và với mọi $m \ge 1$. (b) Trung bình của $\lvert Y_\ell^m\rvert^2$ trên mặt cầu bằng bao nhiêu, với $Y_\ell^m$ lấy từ @eq:lgd-ylm? (c) Một hệ số bậc 3 trong bảng Schmidt là $\qty{1000}{nT}$. Căn bình phương trung bình trên mặt cầu của hình đi kèm nó là bao nhiêu?
+:::
+
+::: exercise exr:lgd-lowes-dipole {level=3 kind=derivation}
+(a) Một lưỡng cực dọc theo $z$ có $V = a^3 g\cos\theta/r^2$. Tìm $B_r$ và $B_\theta$ trên mặt cầu $r = a$, và trung bình của $B^2$ trên mặt cầu ấy. So sánh với $R_1$ của @eq:lgd-lowes. (b) Chứng tỏ rằng lưỡng cực theo hướng bất kì cho trung bình $2\lvert\mathbf{g}\rvert^2$. (c) Tìm $R_1$ năm 2025 từ $B_0 = \qty{29733}{nT}$ của @ex:lgd-earth-dipole.
+:::
+
+## Từ trường và hình dạng Trái Đất
+
+::: exercise exr:lgd-dipole-height {level=1 kind=computation}
+Lấy lưỡng cực của @ex:lgd-earth-dipole, với $B_0 = \qty{29733}{nT}$. (a) Ở mặt đất, nó cho từ trường bao nhiêu trên xích đạo và tại hai cực của nó? (b) Ở độ cao của trạm vũ trụ, \qty{420}{km}, các giá trị ấy là bao nhiêu? (c) Theo @eq:lgd-igrf, từ trường bậc $n$ giảm như $(a/r)^{n+2}$. Từ mặt đất lên \qty{420}{km}, từ trường bậc 13 giảm bao nhiêu lần? Vì sao vệ tinh thấy từ trường trơn hơn tàu thủy?
+:::
+
+::: exercise exr:lgd-pole {level=2 kind=computation}
+Năm 1900, IGRF-14 cho $g_1^0 = \qty{-31543}{nT}$, $g_1^1 = \qty{-2298}{nT}$ và $h_1^1 = \qty{5922}{nT}$. (a) Tìm cực địa từ bắc năm 1900. (b) Tới năm 2025 nó đã dời bao xa, tính bằng kilômét trên mặt đất (@ex:lgd-earth-dipole)? (c) Cũng trong những năm ấy cực từ dời \qty{2524}{km}, xa gấp mười lần (@fig:lgd-exr-pole). Dùng từ trường lưỡng cực gần cực của nó để giải thích vì sao.
+:::
+
+::: figure fig:lgd-exr-pole {fig=f4-09-exr-pole width=0.6}
+Cực địa từ bắc (màu nhấn) và cực từ bắc (màu đậm) theo 26 mô hình của IGRF-14, năm năm một chấm từ 1900 tới 2025. Bản đồ lấy Bắc Cực (dấu chữ thập) làm tâm và trải tới \qty{68}{°} vĩ bắc. Cực địa từ dời \qty{254}{km}; cực từ đi từ Canada sang phía Siberia của Bắc Cực.
+:::
+
+::: exercise exr:lgd-core-power {level=2 kind=computation}
+(a) Từ $R_1 = \qty{1.768e9}{nT^2}$ và $R_2 = \qty{8.53e7}{nT^2}$ ở mặt đất, tìm $R_1$ và $R_2$ tại mặt trên của lõi, $r = c = \qty{3485}{km}$. Ở đó lưỡng cực mạnh gấp bao nhiêu lần? (b) Nếu @eq:lgd-igrf đúng suốt xuống dưới, tại bán kính nào thì $R_1 = R_2$? (c) Vì sao bán kính ấy không nói gì về lõi?
+:::
+
+::: exercise exr:lgd-sun-height {level=2 kind=computation}
+Quỹ đạo của @ex:lgd-sun-sync giữ nhịp với Mặt Trời ở độ cao \qty{800}{km}. (a) Tìm góc nghiêng giữ nhịp với Mặt Trời ở độ cao \qty{400}{km} và \qty{1000}{km}. (b) Chứng tỏ rằng thừa số $\tfrac{3}{2}nJ_2(R/a)^2$ giảm như $a^{-7/2}$. Tìm quỹ đạo tròn cao nhất còn giữ nhịp được với Mặt Trời (@fig:lgd-exr-orbit). (c) Vì sao mọi quỹ đạo như thế đều phải có $i > 90°$?
+:::
+
+::: figure fig:lgd-exr-orbit {fig=f4-09-exr-orbit width=0.7}
+Góc nghiêng của quỹ đạo tròn quay mỗi năm một vòng theo Mặt Trời, vẽ theo độ cao, tính từ @eq:lgd-precession. Chấm là quỹ đạo của @ex:lgd-sun-sync. Đường cong dừng ở chỗ gặp \qty{180}{°} (đường mảnh).
+:::
+
+## Bài thực hành
+
+::: exercise exr:lgd-lab-flips {level=1 kind=computation}
+Một điện thoại ở thành phố khác đọc được, tính bằng micrôtesla, $(-1{,}2; 35{,}0; -18{,}4)$ ở tư thế A, $(1{,}8; -41{,}0; -18{,}4)$ ở B và $(1{,}8; 35{,}0; 30{,}4)$ ở C của @sec:lgd-compass-lab. (a) Tìm $X$, $Y$, $Z$ và độ lệch của con chip. (b) Tìm $H$, $F$, $D$ và $I$. (c) Kiểm tra số đo của C theo $x$ và $y$ với hai tư thế kia.
+:::
+
+::: exercise exr:lgd-lab-tilt {level=3 kind=derivation}
+Trong bài thực hành, tấm ván bị nghiêng: cạnh phía bắc của nó nâng lên một góc nhỏ $\alpha$. (a) Chứng tỏ rằng các phép lật của @eq:lgd-lab-flips khi đó cho $X' = X\cos\alpha - Z\sin\alpha$ và $Z' = X\sin\alpha + Z\cos\alpha$, còn $Y$ không đổi. (b) Với mô hình của @eq:lgd-lab-model và $\alpha = \qty{1}{°}$, tìm độ thay đổi của $H$, $Z$, $F$ và $I$. (c) Mẫu đo của bài thực hành có $H$ thấp \qty{0.58}{\mu T}, $Z$ cao \qty{0.73}{\mu T} và $F$ thấp \qty{0.09}{\mu T}. Riêng độ nghiêng có giải thích được điều đó không?
 :::

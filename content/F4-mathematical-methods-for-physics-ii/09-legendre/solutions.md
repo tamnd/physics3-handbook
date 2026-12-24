@@ -328,9 +328,9 @@ With \qty{78.61}{°N}, \qty{68.79}{°W} and \qty{80.79}{°N}, \qty{72.76}{°W}, 
 :::
 
 ::: solution exr:lgd-sun-height
-(a) At \qty{400}{km}, $a = \qty{6778.1}{km}$ and the factor $\tfrac{3}{2}nJ_2(R/a)^2$ is \qty{8.053}{°/day}. Then $\cos i = -0.98565/8.053 = -0.1224$, and $i = \qty{97.03}{°}$. At \qty{1000}{km}, $a = \qty{7378.1}{km}$, the factor is \qty{5.985}{°/day}, and $\cos i = -0.1647$, so $i = \qty{99.48}{°}$.
+(a) At \qty{400}{km}, $a = \qty{6778.1}{km}$ and the factor $\tfrac{3}{2}nJ_2(R/a)^2$ is \qty{8.053}{°/d}. Then $\cos i = -0.98565/8.053 = -0.1224$, and $i = \qty{97.03}{°}$. At \qty{1000}{km}, $a = \qty{7378.1}{km}$, the factor is \qty{5.985}{°/d}, and $\cos i = -0.1647$, so $i = \qty{99.48}{°}$.
 
-(b) $n = \sqrt{GM/a^3}$ goes as $a^{-3/2}$ and $(R/a)^2$ as $a^{-2}$, so the factor goes as $a^{-7/2}$. The highest orbit has $\cos i = -1$, where the factor equals \qty{0.98565}{°/day}. From \qty{6.589}{°/day} at $a = \qty{7178.1}{km}$,
+(b) $n = \sqrt{GM/a^3}$ goes as $a^{-3/2}$ and $(R/a)^2$ as $a^{-2}$, so the factor goes as $a^{-7/2}$. The highest orbit has $\cos i = -1$, where the factor equals \qty{0.98565}{°/d}. From \qty{6.589}{°/d} at $a = \qty{7178.1}{km}$,
 $$ a_\mathrm{max} = \qty{7178.1}{km} \times \left(\frac{6.589}{0.98565}\right)^{2/7} = \qty{12352}{km} , $$
 or \qty{5974}{km} above the equator. That orbit lies in the plane of the equator and goes west.
 

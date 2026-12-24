@@ -72,14 +72,14 @@ A weather satellite flies \qty{800}{km} above the equator on a circular orbit. I
 *Estimate.* The plane must turn east, so the orbit must be past the poles, $i > 90°$. The rate needed, about \qty{1}{°} a day, is small, so $i$ should be close to \qty{90}{°}.
 
 *Solution.* The radius is $a = \qty{7178.1}{km}$, so $n = \sqrt{GM/a^3} = \qty{1.0381e-3}{rad/s}$ and the period is \qty{100.9}{min}. With these numbers
-$$ \frac{3}{2}\,n\,J_2\left(\frac{R}{a}\right)^2 = \qty{1.3310e-6}{rad/s} = \qty{6.589}{°/day} . $$
-The year of the seasons has \qty{365.2422}{days}, so the rate needed is $\dot\Omega = \qty{0.98565}{°/day}$. Then $\cos i = -0.98565/6.589 = -0.14959$, and $i = \qty{98.60}{°}$.
+$$ \frac{3}{2}\,n\,J_2\left(\frac{R}{a}\right)^2 = \qty{1.3310e-6}{rad/s} = \qty{6.589}{°/d} . $$
+The year of the seasons has \qty{365.2422}{d}, so the rate needed is $\dot\Omega = \qty{0.98565}{°/d}$. Then $\cos i = -0.98565/6.589 = -0.14959$, and $i = \qty{98.60}{°}$.
 
-*Check.* The space station, \qty{420}{km} up at \qty{51.64}{°}, has $\dot\Omega = \qty{-4.95}{°/day}$ by @eq:lgd-precession. The plane of its orbit does turn west by about \qty{5}{°} a day.
+*Check.* The space station, \qty{420}{km} up at \qty{51.64}{°}, has $\dot\Omega = \qty{-4.95}{°/d}$ by @eq:lgd-precession. The plane of its orbit does turn west by about \qty{5}{°} a day.
 :::
 
 ::: figure fig:lgd-precession {fig=f4-09-precession width=1}
-The turn of an orbit plane by the bulge of the Earth. (a) A tilted orbit round the flattened Earth, with the flattening drawn 40 times too large. The bulge pulls the orbit toward the equator, and the node $\Omega$ moves round the axis. (b) The rate $\dot\Omega$ from @eq:lgd-precession against the inclination $i$, for circular orbits \qty{800}{km} up (accent) and \qty{400}{km} up (dashed). The thin line is \qty{0.98565}{°/day}, the rate that keeps the Sun; the \qty{800}{km} orbit meets it at \qty{98.60}{°} (dot).
+The turn of an orbit plane by the bulge of the Earth. (a) A tilted orbit round the flattened Earth, with the flattening drawn 40 times too large. The bulge pulls the orbit toward the equator, and the node $\Omega$ moves round the axis. (b) The rate $\dot\Omega$ from @eq:lgd-precession against the inclination $i$, for circular orbits \qty{800}{km} up (accent) and \qty{400}{km} up (dashed). The thin line is \qty{0.98565}{°/d}, the rate that keeps the Sun; the \qty{800}{km} orbit meets it at \qty{98.60}{°} (dot).
 :::
 
 ::: check chk:lgd-earth
