@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-09-neon-bands.py in Vietnamese.
+'first grid': 'lưới thứ nhất'
+'second grid': 'lưới thứ hai'
+'model': 'mô hình'
+'(a)~glowing layers': '(a)~các lớp sáng'
+'(b)~voltage and layers': '(b)~hiệu điện thế và số lớp'
+'Two panels. Panel a: three horizontal strips, one above the other, labelled 40 V, 60 V and 80 V. Each strip has a vertical line at its left labelled first grid and one at its right labelled second grid. Orange bands cross the strips: one band at 40 V, two at 60 V and three at 80 V, and the bands sit closer to the left grid as the voltage rises. A note says model. Panel b: the voltage from 0 to 90 V against the number of layers k from 0 to 4. Three dots at 30, 48 and 68 V for k equal to 1, 2 and 3 lie on a straight line. A dashed horizontal line at 80 V meets the line at k equal to 3.65.': 'Hai hình. Hình a: ba dải nằm ngang xếp chồng lên nhau, ghi 40 V, 60 V và 80 V. Mỗi dải có một vạch thẳng đứng bên trái ghi lưới thứ nhất và một vạch bên phải ghi lưới thứ hai. Các vạch màu cam cắt ngang các dải: một vạch ở 40 V, hai vạch ở 60 V và ba vạch ở 80 V, và hiệu điện thế càng cao thì các vạch càng dồn về phía lưới bên trái. Một dòng chữ ghi mô hình. Hình b: hiệu điện thế từ 0 tới 90 V theo số lớp k từ 0 tới 4. Ba chấm ở 30; 48 và 68 V ứng với k bằng 1; 2 và 3 nằm trên một đường thẳng. Một đường nằm ngang nét đứt ở 80 V gặp đường thẳng ấy ở k bằng 3,65.'

@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/08-mcp-misconceptions.md
-source_hash: "a2c2cddd"
+source_hash: "0b41d978"
 translator: agent
 reviewed_by: ""
 ---
 
-Một mô phỏng in kết quả ra với bao nhiêu chữ số tùy bạn yêu cầu, và điều đó gợi nên lòng tin. Sáu ý tưởng sai về lan truyền Monte Carlo thường gặp trong các báo cáo thực hành và trong sách hướng dẫn phần mềm. Mỗi ý tưởng được nêu ở đây cùng bằng chứng bác bỏ nó, và gộp lại, chúng trả lời phần Dự đoán.
+Một mô phỏng in kết quả ra với bao nhiêu chữ số tùy bạn yêu cầu, và điều đó gợi nên lòng tin. Sáu ý tưởng sai về lan truyền Monte Carlo thường gặp trong các báo cáo thực hành và trong sách hướng dẫn phần mềm. Ta xét lần lượt từng ý cùng bằng chứng, và gộp lại, chúng trả lời phần Dự đoán.
 
 ::: misconception mis:mcp-exact (Một kết quả Monte Carlo là chính xác)
 Một kết quả Monte Carlo đến từ một mẫu hữu hạn, nên nó tản từ lượt chạy này sang lượt chạy khác. 100 lần thử mô phỏng đầu tiên của tòa tháp cho $u(\tilde{y}) = \qty{5.59}{m}$, và $10^4$ lần thử đầu tiên cho 6,03 m (@sec:mcp-method). Ngay cả $10^6$ lần thử vẫn để đầu trên của tốc độ viên bi bất định khoảng 0,06 m/s qua sáu hạt giống. Kết quả cũng không tốt hơn các đầu vào của nó. Nó đi theo mô hình và các phân bố bạn gán, và không thể sửa cái nào trong hai thứ đó. Hãy nêu $M$ cùng kết quả, và đừng đưa nhiều chữ số hơn mức dung sai số trị cho phép.

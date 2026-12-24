@@ -1,12 +1,12 @@
 ---
 title: Định luật với hiệp phương sai
 source: content/F2-measurement-and-uncertainty/07-correlation/03-cov-law.md
-source_hash: "874eec88"
+source_hash: "3522cf71"
 translator: agent
 reviewed_by: ""
 ---
 
-Hai chiều dài đo bằng cùng một thước dây có chung một sai số, và @sec:cov-covariance đã đo sự dùng chung ấy bằng một con số. Nó ảnh hưởng thế nào đến kết quả? Chương 6 đã tìm phương sai của tổng tuyến tính các sai số (@eq:prp-var-linear). Rồi chương đó bỏ tổng thứ hai, vì giả thiết các đầu vào độc lập. Ở đây ta giữ lại tổng ấy.
+Hai chiều dài đo bằng cùng một thước dây có chung một sai số, và @sec:cov-covariance đã đo sự dùng chung ấy bằng một con số. Giờ ta xem con số ấy tác động lên kết quả ra sao. Chương 6 đã tìm phương sai của tổng tuyến tính các sai số (@eq:prp-var-linear). Rồi chương đó bỏ tổng thứ hai, vì giả thiết các đầu vào độc lập. Ở đây ta giữ lại tổng ấy.
 
 ## Các số hạng chéo
 

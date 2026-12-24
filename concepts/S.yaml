@@ -667,3 +667,43 @@
     en: [energy bar charts]
   home: S15/03-kinetic-and-potential-energy/05-kpe-bar-charts
   prerequisites: [kinetic-energy-s15, gravitational-potential-energy-s15, elastic-potential-energy-s15]
+- id: mechanical-energy-s15
+  term:
+    en: mechanical energy
+    vi: cơ năng
+  home: S15/04-energy-is-conserved/01-cen-mechanical-energy
+  prerequisites: [kinetic-energy-s15, gravitational-potential-energy-s15, elastic-potential-energy-s15]
+- id: conservation-of-mechanical-energy-s15
+  term:
+    en: conservation of mechanical energy
+    vi: bảo toàn cơ năng
+  home: S15/04-energy-is-conserved/01-cen-mechanical-energy
+  prerequisites: [mechanical-energy-s15, work-energy-theorem-s15]
+- id: thermal-energy-s15
+  term:
+    en: thermal energy
+    vi: nhiệt năng
+  home: S15/04-energy-is-conserved/04-cen-friction
+  prerequisites: [energy-s15, kinetic-friction-s14, work-s15]
+- id: conservation-of-energy-s15
+  term:
+    en: conservation of energy
+    vi: bảo toàn năng lượng
+  home: S15/04-energy-is-conserved/04-cen-friction
+  prerequisites: [conservation-of-mechanical-energy-s15, thermal-energy-s15]
+- id: energy-store
+  term:
+    en: energy store
+    vi: kho năng lượng
+  forms:
+    en: [energy stores]
+  home: S15/04-energy-is-conserved/05-cen-energy-forms
+  prerequisites: [energy-s15]
+- id: sankey-diagram
+  term:
+    en: Sankey diagram
+    vi: biểu đồ Sankey
+  forms:
+    en: [Sankey diagrams]
+  home: S15/04-energy-is-conserved/05-cen-energy-forms
+  prerequisites: [energy-store, conservation-of-energy-s15]

@@ -2,7 +2,7 @@
 title: The uncertainty of the slope
 ---
 
-A fit gives a slope and an intercept, but a result needs an uncertainty. If you repeated the six swings, you would get six new periods and a new line. How far would its slope and its intercept move, and do they move together?
+A fit gives a slope and an intercept, but a result needs an uncertainty. If you repeated the six swings, you would get six new periods and a new line. The size of those moves, and the way the two parameters move together, is the uncertainty of the fit.
 
 ## The slope is a weighted sum of the readings
 

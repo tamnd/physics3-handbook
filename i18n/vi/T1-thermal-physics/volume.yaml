@@ -1,11 +1,11 @@
 source: content/T1-thermal-physics/volume.yaml
-source_hash: "dc606a5f"
+source_hash: "3100c1e0"
 translator: agent
 reviewed_by: ""
 code: T1
 title: Vật lí nhiệt
 description: >-
-  Vì sao một cốc cà phê nguội đi, một động cơ phí phần lớn nhiên liệu của nó và một tủ lạnh cần điện? Cuốn sách này xây dựng các định luật của nhiệt từ những phép đo mà bạn làm được trong bếp. Bạn bắt đầu với câu hỏi nhiệt kế đo cái gì, và bạn tìm độ không tuyệt đối với một lọ thủy tinh đậy kín. Bạn tìm tốc độ của các phân tử khí từ áp suất của nó, theo nhiệt lượng và công đến nguyên lí thứ nhất, và đo nhiệt dung của nước và nhiệt nóng chảy của nước đá. Rồi bạn theo dòng nhiệt qua một bức tường, quanh một cái nồi và từ Mặt Trời tới. Tiếp theo là các động cơ và nguyên lí thứ hai: giới hạn Carnot, entropy như một đại lượng mà bạn đo được bằng một nhiệt kế và một cái cân, và các tủ lạnh và máy bơm nhiệt chuyển nhiệt từ nơi lạnh sang nơi nóng. Các thế nhiệt động và các hệ thức Maxwell nối các đại lượng đo được với nhau, và giải thích vì sao nước sôi ở nhiệt độ thấp hơn trên núi cao và vì sao một khí thực lạnh đi khi giãn nở. Cuối sách, bạn đếm các trạng thái của phân tử và thấy nguyên lí thứ hai hiện ra từ thống kê. Mỗi chương có một bài thực hành ở nhà, với một ấm đun nước, một đầu đo nhiệt độ, một cảm biến áp suất, nước đá, một sợi dây chun hay một cái bơm xe đạp.
+  Vì sao một cốc cà phê nguội đi, một động cơ phí phần lớn nhiên liệu của nó và một tủ lạnh cần điện? Cuốn sách này xây dựng các định luật của nhiệt từ những phép đo mà bạn làm được trong bếp. Bạn bắt đầu với câu hỏi nhiệt kế đo cái gì, và bạn tìm độ không tuyệt đối với một lọ thủy tinh đậy kín. Bạn tìm tốc độ của các phân tử khí từ áp suất của nó, theo nhiệt lượng và công đến nguyên lí thứ nhất, và đo nhiệt dung của nước và nhiệt nóng chảy của nước đá. Rồi bạn theo dòng nhiệt qua một bức tường, quanh một cái nồi và từ Mặt Trời tới. Tiếp theo là các động cơ và nguyên lí thứ hai: giới hạn Carnot, entropy như một đại lượng mà bạn đo được bằng một nhiệt kế và một cái cân, và các tủ lạnh và bơm nhiệt chuyển nhiệt từ nơi lạnh sang nơi nóng. Các thế nhiệt động và các hệ thức Maxwell nối các đại lượng đo được với nhau, và giải thích vì sao nước sôi ở nhiệt độ thấp hơn trên núi cao và vì sao một khí thực lạnh đi khi giãn nở. Cuối sách, bạn đếm các trạng thái của phân tử và thấy nguyên lí thứ hai hiện ra từ thống kê. Mười ba chương có một bài thực hành ở nhà, với những thứ như ấm đun nước, đầu đo nhiệt độ, cảm biến áp suất, nước đá và dây chun. Một chương có bài thực hành với các số đo đã công bố.
 slug: thermal-physics
 level: undergraduate
 year: 2

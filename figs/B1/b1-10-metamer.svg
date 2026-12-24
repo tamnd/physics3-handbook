@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.81pt" height="183.95pt" viewBox="0 0 360.81 183.95">
 <!-- figure b1-10-metamer from figs/B1/b1-10-metamer.py, function metamer; fig:col-metamer -->
-<metadata id="m3-figure">{"name": "b1-10-metamer", "source": "figs/B1/b1-10-metamer.py", "function": "metamer", "labels": ["fig:col-metamer"], "sha256": "74c437f4c1c051fa90cbdb5acc6c3b21448a57de61b99d03e3727f94c396f2c9", "alt": "Two panels. Each has, at the top, an axis of wavelength from 500 to 660 nanometres with thick vertical lines on it, and below, three bars labelled L, M and S. Panel a: one line at 580 nanometres labelled power 1. Panel b: a shorter line at 540 labelled 0.586 and a taller line at 630 labelled 1.131. In both panels the L bar is labelled 0.97, the M bar 0.65, and the S bar is too small to see."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-metamer", "source": "figs/B1/b1-10-metamer.py", "function": "metamer", "labels": ["fig:col-metamer"], "sha256": "c321ee68bf3e698008499c4b89cd8fca5c1ea4beced673b3b80b620c149acdf5", "alt": "Two panels. Each has, at the top, an axis of wavelength from 500 to 660 nanometres with thick vertical lines on it, and below, three bars labelled L, M and S. Panel a: one line at 580 nanometres labelled power 1. Panel b: a shorter line at 540 labelled 0.586 and a taller line at 630 labelled 1.131. In both panels the L bar is labelled 0.97, the M bar 0.65, and the S bar is too small to see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

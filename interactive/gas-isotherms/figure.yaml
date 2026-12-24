@@ -1,0 +1,56 @@
+# T1, chapter 2, fig:gas-isotherms. One mole of an ideal gas under a piston, p = R T/V (eq:gas-ideal-law) with R =
+# 8.314 J/(mol K). A kilopascal times a litre is a joule. At the start values, 300 K and 24.9 L, the pressure is 100
+# kPa, as in the still picture figs/T1/t1-02-isotherms.py.
+inputs:
+  - key: V
+    label:
+      en: "Volume, <var>V</var> (L)"
+      vi: "Thể tích, <var>V</var> (L)"
+    min: 10
+    max: 30
+    step: 0.1
+    start: 24.9
+  - key: T
+    label:
+      en: "Temperature, <var>T</var> (K)"
+      vi: "Nhiệt độ, <var>T</var> (K)"
+    min: 200
+    max: 400
+    step: 10
+    start: 300
+readout:
+  - key: p
+    label:
+      en: "Pressure, <var>p</var>"
+      vi: "Áp suất, <var>p</var>"
+    unit: "kPa"
+    digits: 0
+  - key: pv
+    label:
+      en: "Pressure times volume, <var>pV</var>"
+      vi: "Áp suất nhân thể tích, <var>pV</var>"
+    unit: "J"
+    digits: 0
+say:
+  start:
+    en: "At 300 K the product pV is {pv} J at every volume. Move the piston, and the state stays on its isotherm."
+    vi: "Ở 300 K, tích pV bằng {pv} J ở mọi thể tích. Hãy dời pit-tông: trạng thái vẫn nằm trên đường đẳng nhiệt của nó."
+  warm:
+    en: "At {T} K the isotherm lies farther out than at 300 K: at each volume the pressure is higher, and pV is {pv} J."
+    vi: "Ở {T} K, đường đẳng nhiệt nằm xa gốc hơn đường 300 K: ở mỗi thể tích áp suất đều cao hơn, và pV bằng {pv} J."
+  cold:
+    en: "At {T} K the isotherm lies closer in than at 300 K: at each volume the pressure is lower, and pV is {pv} J."
+    vi: "Ở {T} K, đường đẳng nhiệt nằm gần gốc hơn đường 300 K: ở mỗi thể tích áp suất đều thấp hơn, và pV bằng {pv} J."
+checks:
+  # the point of the still picture: 2494 J over 24.9 L is 100 kPa
+  - in: {}
+    out: {p: 100.17424840963857, pv: 2494.3387854000002, say: start}
+  # squeezed to 12.5 L, about half: twice the pressure and the same product
+  - in: {V: 12.5}
+    out: {p: 199.547102832, pv: 2494.3387854000002, say: start}
+  # 400 K at the same volume: 4/3 of the pressure
+  - in: {T: 400}
+    out: {p: 133.56566454618473, pv: 3325.7850472, say: warm}
+  # 200 K at the same volume: 2/3 of the pressure
+  - in: {T: 200}
+    out: {p: 66.78283227309237, pv: 1662.8925236, say: cold}

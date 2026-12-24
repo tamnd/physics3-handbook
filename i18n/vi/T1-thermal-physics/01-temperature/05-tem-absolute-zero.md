@@ -1,16 +1,16 @@
 ---
 title: Độ không tuyệt đối và kelvin
 source: content/T1-thermal-physics/01-temperature/05-tem-absolute-zero.md
-source_hash: "be960a98"
+source_hash: "2a7f66d4"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần Dự đoán của chương này đã yêu cầu bạn vẽ một đường thẳng đi qua hai số đọc của một bình kín và kéo nó xuống đến áp suất bằng không. Mục này vẽ đường thẳng đó, tìm chỗ nó gặp không, và theo dõi ý tưởng này từ thang của Kelvin năm 1848 đến kelvin ngày nay.
+Phần Dự đoán của chương này đã yêu cầu bạn vẽ một đường thẳng đi qua hai số đọc của một bình kín và kéo nó xuống đến áp suất bằng không. Mục này vẽ đường thẳng đó, tìm chỗ áp suất bằng không, và theo dõi ý tưởng này từ thang của Kelvin năm 1848 đến kelvin ngày nay.
 
 ## Đường thẳng đi qua hai số đọc
 
-Giữ một chất khí ở thể tích cố định và thay đổi nhiệt độ của nó. Trên thang khí lí tưởng của @sec:tem-gas-thermometer, áp suất tỉ lệ với $T$, nên trên mọi thang có cùng bước, như thang Celsius, áp suất là một đường thẳng theo số đọc. Trong những năm 1840, Henri Victor Regnault đã đo rất cẩn thận đường thẳng này cho không khí. Giữa nước đá đang tan và nước đang sôi, áp suất của không khí tăng lên 1,366 lần, gần như như nhau với mọi chất khí mà ông thử.
+Giữ một chất khí ở thể tích cố định và thay đổi nhiệt độ của nó. Trên thang khí lí tưởng của @sec:tem-gas-thermometer, áp suất tỉ lệ với $T$, nên trên mọi thang có cùng bước, như thang Celsius, áp suất là một đường thẳng theo số đọc. Trong những năm 1840, Henri Victor Regnault đã đo rất cẩn thận đường thẳng này cho không khí. Giữa nước đá đang tan và nước đang sôi, áp suất của không khí tăng lên 1,366 lần, gần như bằng nhau với mọi chất khí mà ông thử.
 
 Hãy vẽ đường thẳng cho ba bầu khí với các lượng khí nạp khác nhau (@fig:tem-absolute-zero). Mỗi đường thẳng có hệ số góc riêng, vì mỗi bầu chứa một lượng khí khác nhau. Kéo mỗi đường thẳng xuống quá khoảng của các phép đo. Cả ba đạt áp suất bằng không tại một điểm, \qty{-273.15}{°C}. Điểm này không phụ thuộc vào lượng khí nạp, cũng không phụ thuộc vào chất khí, miễn là áp suất thấp.
 

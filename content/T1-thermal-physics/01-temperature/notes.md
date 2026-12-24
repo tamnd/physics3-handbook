@@ -14,7 +14,7 @@ The kelvin of 2019 came from measurements of the Boltzmann constant by several m
 
 ## Where it goes
 
-Chapter 2 explains the gas thermometer: the pressure of an ideal gas is $p V = n R T$, and the mean kinetic energy of a molecule is $\tfrac32 k_\mathrm{B} T$. @sec:tem-molecules states the second result without a proof. Chapter 5 derives the exponential approach of a probe from the flow of heat through its surface. Chapter 7 finds the thermodynamic scale from the efficiency of an ideal engine, with no reference to any substance, and shows that it agrees with the ideal-gas scale. Chapter 8 gives temperature its deepest definition, through the change of entropy with energy. Chapter 13 explains the small differences between the gas thermometers of @sec:tem-gas-thermometer with the virial coefficients. Chapter 14 shows what absolute zero means for the molecules.
+Chapter 2 explains the gas thermometer: the pressure of an ideal gas is $p V = n R T$, and the mean kinetic energy of a molecule is $\tfrac32 k_\mathrm{B} T$. @sec:tem-molecules states the second result without a proof. Chapter 5 derives the exponential approach of a probe from the flow of heat through its surface. Chapter 7 finds the thermodynamic scale from the efficiency of an ideal engine, with no reference to any substance, and shows that it agrees with the ideal-gas scale. Chapter 8 gives temperature its most general definition, through the change of entropy with energy. Chapter 13 explains the small differences between the gas thermometers of @sec:tem-gas-thermometer with the virial coefficients. Chapter 14 shows what absolute zero means for the molecules.
 
 ## Other books
 

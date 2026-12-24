@@ -73,3 +73,49 @@ A glass fibre in section: a core of index 1.48 between two layers of a coat of i
 ::: exercise exr:col-diamond (Why a diamond sparkles) {level=1 kind=computation}
 Diamond has $n = 2.42$. (a) Find its critical angle. (b) Compare it with water. (c) Use the answer to explain why light that enters a cut diamond often leaves through the top, after several reflections inside.
 :::
+
+## The rainbow
+
+::: exercise exr:col-two-rays (Two rays in one drop) {level=1 kind=computation}
+Two rays of sunlight enter a drop at $b = 0.3$ and at $b = 0.8$, and each is reflected once inside. (a) Use @eq:col-deviation to find the turning $D$ of each ray. (b) At what angle from the direction back toward the Sun does each leave? (c) Which of the two helps to make the bright bow, and why?
+:::
+
+::: exercise exr:col-bow-width (The width of the bow) {level=2 kind=data}
+The extract `indices.csv` of the data set `refractive-index` gives the index of water [@polyanskiy2024]. (a) Read the index of water at $\qty{656.3}{nm}$ (red) and at $\qty{486.1}{nm}$ (blue). (b) Use @eq:col-rainbow-min and @eq:col-deviation to find the rainbow angle of each. (c) How far apart are the red and the blue band? Compare with the width of the Sun, $\qty{0.5}{°}$.
+:::
+
+::: exercise exr:col-third-bow (The third bow) {level=3 kind=derivation}
+(a) Show that a ray reflected $k$ times inside a drop turns through $D = k \times 180^\circ + 2\theta_\mathrm{i} - 2(k + 1)\theta_\mathrm{r}$. (b) Derive @eq:col-bow-k from the least value of $D$. (c) For $k = 3$ and $n = 1.333$, find $\theta_\mathrm{i}$, $\theta_\mathrm{r}$ and $D$. (d) A ray that turns by $D$ leaves at $360^\circ - D$ from the direction of the Sun itself. Where in the sky is the third bow, and why is it so seldom seen?
+:::
+
+::: exercise exr:col-bow-plane (A full circle from the air) {level=2 kind=computation}
+A plane flies $\qty{1.0}{km}$ above the flat top of a layer of cloud, with the Sun straight overhead, as in @fig:col-exr-plane. (a) Where is the antisolar point? (b) The drops on the top of the cloud send the bow to the eye. What is the shape of the bow, and what is its radius on the cloud top? Take the rainbow angle as $\qty{42.1}{°}$. (c) Why does a person on flat ground never see the whole circle?
+:::
+
+::: figure fig:col-exr-plane {fig=b1-10-exr-plane width=0.75}
+A plane $\qty{1.0}{km}$ above the flat top of a cloud, with the Sun straight overhead. The lines from the eye at $\qty{42}{°}$ from the straight-down direction meet the cloud top on a circle of radius $r$, drawn in section. The shadow of the plane falls at the centre of the circle.
+:::
+
+## Screens and paints
+
+::: exercise exr:col-tv (How far from the television) {level=1 kind=computation}
+A television of the 4K kind has 3840 pixels across a picture $\qty{1.21}{m}$ wide. (a) How far apart are its pixels? (b) Use the limit of one minute of arc of @ex:col-pixel to find the distance beyond which a sharp eye cannot see them. (c) Would a sofa $\qty{3}{m}$ from the screen be close enough to tell 4K from a screen with half as many pixels across?
+:::
+
+::: exercise exr:col-filters (Inks and paints as filters) {level=2 kind=computation}
+@fig:col-exr-filters shows the perfect filters of @ex:col-yellow-cyan. Magenta passes all light below $\qty{500}{nm}$ and above $\qty{600}{nm}$. (a) Which band passes both magenta and yellow, and which passes both cyan and magenta? (b) What colours are these two mixes? (c) A red paint returns only light above $\qty{600}{nm}$, and a green paint only light from $\qty{500}{nm}$ to $\qty{570}{nm}$. What does a mix of the two return, and how does it look?
+:::
+
+::: figure fig:col-exr-filters {fig=b1-10-exr-filters width=0.9}
+The bands of the spectrum, from $\qty{400}{nm}$ to $\qty{700}{nm}$, that three perfect inks let through, drawn as bars. Yellow passes from $\qty{500}{nm}$ up, cyan below $\qty{600}{nm}$, and magenta below $\qty{500}{nm}$ and above $\qty{600}{nm}$. The lines at $\qty{500}{nm}$ and $\qty{600}{nm}$ split the spectrum into thirds that look blue, green and red.
+:::
+
+::: exercise exr:col-yellow-gap (Can a screen show pure yellow?) {level=2 kind=data}
+On the chart of @fig:col-gamut the line at $\qty{630}{nm}$ lies at $(x, y) = (0.6991, 0.3009)$, the line at $\qty{530}{nm}$ at $(0.1709, 0.8062)$ and the line at $\qty{580}{nm}$ at $(0.5181, 0.4818)$. (a) Find $y$ on the straight line from the first point to the second at $x = 0.5181$. (b) Is the yellow line inside or outside the triangle of the screen? (c) What does the screen show when it tries to match pure yellow?
+:::
+
+## Lab: a rainbow at home
+
+::: exercise exr:col-lab-single (One reading is not enough) {level=1 kind=data}
+In the lab of @sec:col-rainbow-lab the card at $d = \qty{12}{cm}$ gives $s = \qty{15.0}{cm}$. (a) Find $\arctan(s/d)$. (b) Subtract the constant $s_0 = \qty{4.0}{cm}$ of the fit from $s$ and find the angle again. (c) Which angle is the rainbow angle, and why does the first one fail?
+:::

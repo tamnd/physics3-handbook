@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about repeated readings turn up in lab reports, each with the evidence against it.
+Repeated readings invite six wrong ideas, and lab reports hold all six. Each is answered below with the results of this chapter.
 
 ::: misconception mis:rep-s-falls (The standard deviation falls as you take more readings)
 The experimental standard deviation $s(q_k)$ estimates the spread $\sigma$ of single readings, which is a property of the process: your thumb, the stopwatch, the swing. More readings do not change the process, so $s$ settles near $\sigma$ rather than falling (@sec:rep-standard-deviation, @fig:rep-s-spread). In the lab, twenty timings of one swing have $s = 0.073$ s, close to the 0.079 s of the first ten. What falls is the standard deviation of the mean, $s/\sqrt{n}$.
