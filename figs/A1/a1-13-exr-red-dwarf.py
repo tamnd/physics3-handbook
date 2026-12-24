@@ -29,6 +29,6 @@ def exr_red_dwarf(c):
     cx = 3.3
     c.circle((cx, 0), RT, color="ink", width=style.VECTOR, fill=tint("accent", 0.18))
     c.circle((cx + 0.01, -0.02), KE, color="ink", width=0.2, fill="ink")
-    c.path([(cx + 0.02, -0.04), (cx + 0.45, -0.6)], color="ink", width=style.CONSTR)
-    c.text((cx + 0.45, -0.6), "Earth", pos="below right", size="footnotesize")
+    c.path([(cx, -0.04), (cx - 0.45, -0.6)], color="ink", width=style.CONSTR)
+    c.text((cx - 0.45, -0.6), "Earth", pos="below left", size="footnotesize")
     c.text((cx, RT), "TRAPPIST-1", pos="above")

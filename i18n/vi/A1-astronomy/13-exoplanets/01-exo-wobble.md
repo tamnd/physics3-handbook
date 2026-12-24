@@ -1,7 +1,7 @@
 ---
 title: Sự lắc lư
 source: content/A1-astronomy/13-exoplanets/01-exo-wobble.md
-source_hash: 00000000
+source_hash: 3f7e01c4
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Với Sao Mộc, $m/M$ vào khoảng 1/1000, và $a = \qty{5.20}{au}$. Mặt Tr�
 Mặt Trời và Sao Mộc quay quanh khối tâm của chúng (dấu chữ thập) trong 11,86 năm. Các mũi tên cho vận tốc của chúng tại một thời điểm, ngược hướng nhau. Bên trái: quỹ đạo của Sao Mộc, với đường tròn của Mặt Trời quá nhỏ để thấy. Bên phải: đường tròn của Mặt Trời, phóng to, nằm ngay bên ngoài bề mặt của nó.
 :::
 
-Ngôi sao chuyển động trên đường tròn của nó với tốc độ $v_\star = 2\pi a_\star/P$. Ta chỉ thấy phần tốc độ ấy dọc theo hướng nhìn, nhờ dịch chuyển Doppler của @eq:spc-radial-velocity. Gọi $i$ là độ nghiêng giữa mặt phẳng quỹ đạo và mặt phẳng bầu trời, sao cho $i = \qty{90}{°}$ nghĩa là quỹ đạo được nhìn từ cạnh. Với quỹ đạo tròn, vận tốc xuyên tâm của ngôi sao dao động theo hình sin,
+Ngôi sao chuyển động trên đường tròn của nó với tốc độ $v_\star = 2\pi a_\star/P$. Ta chỉ thấy phần tốc độ ấy dọc theo hướng nhìn, nhờ dịch chuyển Doppler của @eq:spc-radial-velocity. Gọi $i$ là độ nghiêng giữa mặt phẳng quỹ đạo và mặt phẳng bầu trời. Khi đó $i = \qty{90}{°}$ nghĩa là quỹ đạo được nhìn từ cạnh. Với quỹ đạo tròn, vận tốc xuyên tâm của ngôi sao dao động theo hình sin,
 $$ v_\mathrm{r}(t) = \gamma + K \sin \frac{2\pi (t - t_0)}{P} , \qquad K = \frac{2\pi a_\star \sin i}{P} , $$ {#eq:exo-velocity-curve}
 trong đó $\gamma$ là vận tốc của khối tâm và $t_0$ là một thời điểm ngôi sao đi qua $\gamma$ trên đường ra xa. Nửa dao động $K$ là *bán biên độ*. Tìm hành tinh từ một dao động như thế trong quang phổ của ngôi sao là **phương pháp vận tốc xuyên tâm**. @fig:exo-velocity-curve cho bạn chọn hành tinh và quỹ đạo, và xem đường cong thay đổi.
 
@@ -64,7 +64,7 @@ Vận tốc xuyên tâm của 51 Pegasi theo pha của quỹ đạo, với đư�
 51 Pegasi có khối lượng $M = 1.11\,M_\odot = \qty{2.21e30}{kg}$ [@butler2006]. Hành tinh của nó cho $K = \qty{56}{m/s}$ với $P = \qty{4.23}{d} = \qty{3.655e5}{s}$. Tìm khối lượng tối thiểu của hành tinh và bán kính quỹ đạo của nó.
 
 Theo @eq:exo-min-mass,
-$$ m \sin i = \qty{56}{m/s} \times \left( \frac{\qty{3.655e5}{s}}{2\pi \times \qty{6.674e-11}{N.m^2/kg^2}} \right)^{1/3} \times (\qty{2.21e30}{kg})^{2/3} = \qty{9.07e26}{kg} . $$
+$$ m \sin i = \qty{56}{m/s} \times \left( \frac{\qty{3.655e5}{s}}{2\pi \times \qty{6.674e-11}{N.m^2/kg^2}} \right)^{1/3} \times (\qty{2.21e30}{kg})^{2/3} = \qty{9.08e26}{kg} . $$
 Đó là $0.48$ khối lượng Sao Mộc, hay 152 khối lượng Trái Đất. Theo @eq:hrd-third-law, quỹ đạo có $a = (1.11 \times (4.23/365.25)^2)^{1/3}\ \mathrm{au} = \qty{0.053}{au}$. Tức là gần ngôi sao của nó gấp bảy lần so với Sao Thủy gần Mặt Trời. Ở khoảng cách ấy, hành tinh hẳn bị nung nóng tới hơn $\qty{1000}{K}$.
 :::
 

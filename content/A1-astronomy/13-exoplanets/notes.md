@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The search by the wobble began with Campbell, Walker and Yang, who measured the spectra of their stars through a cell of hydrogen fluoride, so that each spectrum carried its own ruler [@campbell1988]. Their swing of $\gamma$ Cephei was too small to be sure of at the time. Mayor and Queloz's paper on 51 Pegasi is five pages long, and it already asks how a giant planet could orbit so close to its star [@mayor1995]. Marcy and Butler's longer paper of 1997 sets out their own velocities of the same star from Lick [@marcy1997].
+The search by the wobble began with Campbell, Walker and Yang [@campbell1988]. They passed the light of their stars through a cell of hydrogen fluoride, so that each spectrum carried its own ruler. Their swing of $\gamma$ Cephei was too small to be sure of at the time. Mayor and Queloz's paper on 51 Pegasi is five pages long [@mayor1995]. It already asks how a giant planet could orbit so close to its star. Marcy and Butler's longer paper of 1997 sets out their own velocities of the same star from Lick [@marcy1997].
 
 The first planets of another star were found in 1992, around a pulsar, from the timing of its pulses [@wolszczan1992]. The first transits, of HD 209458 b, were found by two teams within weeks of each other in 1999 [@charbonneau2000; @henry2000]. Kepler, launched in 2009, turned the search into a census [@borucki2010].
 

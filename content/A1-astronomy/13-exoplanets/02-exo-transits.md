@@ -42,7 +42,7 @@ The light curve of a transit with $R_\mathrm{p}/R_\star = 0.1$ across a disk of 
 
 ## The chance of a transit
 
-Most planets never transit, because their orbits are not lined up with our line of sight. How likely is it that one does? The planet passes in front of the disk only if we lie within the angle $R_\star/a$ of the plane of its orbit. Seen from the star, all the places from which a transit is seen form a band around the sky, as wide as $R_\star/a$ on each side of the plane. For orbits turned at random, the chance of a transit is the share of the whole sphere that the band covers:
+Most planets never transit, because their orbits are not lined up with our line of sight. How likely is it that one does? The planet passes in front of the disk only if we lie within the angle $R_\star/a$ of the plane of its orbit. Seen from the star, the places that see a transit form a band around the sky. It reaches $R_\star/a$ on each side of the plane. For orbits turned at random, the chance of a transit is the share of the whole sphere that the band covers:
 $$ p = \frac{R_\star}{a} . $$ {#eq:exo-chance}
 Neglect the small width that the planet adds to the band. @fig:exo-chance draws $p$ against the size of the orbit.
 
@@ -71,7 +71,7 @@ The sky in galactic coordinates, with the field of Kepler in Cygnus and Lyra, an
 
 A transit gives two more things. First, the shape of the dip gives $a/R_\star$, and the period gives the mass of the star by Kepler's third law. Put $M = 4\pi^2 a^3/(G P^2)$ into $\rho = M/(\tfrac43 \pi R^3)$, @eq:kep-density:
 $$ \rho_\star = \frac{3\pi}{G P^2} \left( \frac{a}{R_\star} \right)^3 . $$ {#eq:exo-star-density}
-The light curve alone weighs the star, by its density. For HD 209458, with $a/R_\star = 8.76$ and $P = \qty{3.525}{d}$, it gives $\qty{1020}{kg/m^3}$ [@torres2008]. That is 0.73 of the density of the Sun, as the star's spectrum predicts.
+The light curve by itself weighs the star, by its density. For HD 209458, with $a/R_\star = 8.76$ and $P = \qty{3.525}{d}$, it gives $\qty{1020}{kg/m^3}$ [@torres2008]. That is 0.73 of the density of the Sun, as the star's spectrum predicts.
 
 Second, a planet that transits has $i$ close to $\qty{90}{°}$. Its wobble then gives its true mass, not only the minimum. The mass and the radius together give the density of the planet, and so a first clue to what it is made of.
 

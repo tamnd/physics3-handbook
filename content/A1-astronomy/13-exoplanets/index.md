@@ -21,7 +21,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses Kepler's third law and the centre of mass of a binary from Chapter 8, the Doppler shift of Chapter 5 and the luminosity of a star from Chapter 7. Try the questions, and if an answer is wrong, read again the place named after the question.
+This chapter uses Kepler's third law and the centre of mass of a binary from Chapter 8. It also uses the Doppler shift of Chapter 5 and the luminosity of a star from Chapter 7. Try the questions, and if an answer is wrong, read again the place named after the question.
 
 ::: check chk:exo-ready
 1. A planet circles a star of 2 solar masses at $\qty{1}{au}$. Find its period in years. (@eq:hrd-third-law)

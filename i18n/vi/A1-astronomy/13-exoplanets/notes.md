@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/13-exoplanets/notes.md
-source_hash: 00000000
+source_hash: 1d03e230
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Cuộc tìm kiếm bằng sự lắc lư bắt đầu với Campbell, Walker và Yang, những người đo phổ của các ngôi sao qua một ống chứa hiđrô florua, để mỗi phổ mang theo cây thước của riêng nó [@campbell1988]. Dao động của $\gamma$ Cephei mà họ thấy quá nhỏ để chắc chắn vào thời đó. Bài báo của Mayor và Queloz về 51 Pegasi dài năm trang, và nó đã hỏi làm sao một hành tinh khổng lồ lại có thể quay sát ngôi sao của nó đến thế [@mayor1995]. Bài báo dài hơn của Marcy và Butler năm 1997 trình bày các vận tốc của chính họ cho cùng ngôi sao đó, đo ở Lick [@marcy1997].
+Cuộc tìm kiếm bằng sự lắc lư bắt đầu với Campbell, Walker và Yang [@campbell1988]. Họ cho ánh sáng của các ngôi sao đi qua một ống chứa hiđrô florua, để mỗi phổ mang theo cây thước của riêng nó. Dao động của $\gamma$ Cephei mà họ thấy quá nhỏ để chắc chắn vào thời đó. Bài báo của Mayor và Queloz về 51 Pegasi dài năm trang [@mayor1995]. Nó đã hỏi làm sao một hành tinh khổng lồ lại có thể quay sát ngôi sao của nó đến thế. Bài báo dài hơn của Marcy và Butler năm 1997 trình bày các vận tốc của chính họ cho cùng ngôi sao đó, đo ở Lick [@marcy1997].
 
 Những hành tinh đầu tiên của một ngôi sao khác được tìm ra năm 1992, quanh một sao xung, từ thời điểm của các xung của nó [@wolszczan1992]. Những lần đi qua đầu tiên, của HD 209458 b, được hai nhóm tìm ra cách nhau vài tuần vào năm 1999 [@charbonneau2000; @henry2000]. Kepler, phóng lên năm 2009, đã biến cuộc tìm kiếm thành một cuộc điều tra [@borucki2010].
 

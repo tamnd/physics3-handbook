@@ -8,13 +8,13 @@ A planet is too faint to see beside its star, but it cannot hide its pull. Jupit
 
 A planet that orbits a star other than the Sun is an **exoplanet**. The planet does not circle a star that stands still. Star and planet both circle their centre of mass, the barycentre, as the two stars of a binary do in Chapter 8. By @eq:hrd-orbit-ratio their distances from the barycentre go inversely as their masses. If the planet of mass $m$ orbits at the distance $a$ from a star of mass $M$, the star circles at
 $$ a_\star = \frac{m}{M + m}\, a . $$ {#eq:exo-barycentre}
-For Jupiter, $m/M$ is about 1/1000, and $a = \qty{5.20}{au}$. The Sun circles at $\qty{7.42e8}{m}$ from the barycentre, a little more than its own radius (@fig:exo-barycentre). The centre of mass of the Solar System lies just outside the surface of the Sun. The star covers its small circle in the same period $P$ as the planet covers its large one.
+For Jupiter, $m/M$ is about 1/1000, and $a = \qty{5.20}{au}$. The Sun circles at $\qty{7.42e8}{m}$ from the barycentre, a little more than its own radius (@fig:exo-barycentre). The centre of mass of the Solar System lies a little outside the surface of the Sun. The star covers its small circle in the same period $P$ as the planet covers its large one.
 
 ::: figure fig:exo-barycentre {fig=a1-13-barycentre width=0.8}
-The Sun and Jupiter circle their centre of mass (cross) in 11.86 years. The arrows give their velocities at one moment, opposite to each other. Left: the orbit of Jupiter, with the Sun's circle too small to see. Right: the Sun's circle, magnified, which lies just outside its surface.
+The Sun and Jupiter circle their centre of mass (cross) in 11.86 years. The arrows give their velocities at one moment, opposite to each other. Left: the orbit of Jupiter, with the Sun's circle too small to see. Right: the Sun's circle, magnified, which lies a little outside its surface.
 :::
 
-The star moves on its circle at the speed $v_\star = 2\pi a_\star/P$. We see only the part of that speed along the line of sight, by the Doppler shift of @eq:spc-radial-velocity. Let the plane of the orbit make the inclination $i$ with the plane of the sky, so that $i = \qty{90}{°}$ means an orbit seen edge on. For a circular orbit the radial velocity of the star swings as a sine,
+The star moves on its circle at the speed $v_\star = 2\pi a_\star/P$. We see only the part of that speed along the line of sight, by the Doppler shift of @eq:spc-radial-velocity. Let $i$ be the inclination between the plane of the orbit and the plane of the sky. Then $i = \qty{90}{°}$ means an orbit seen edge on. For a circular orbit the radial velocity of the star swings as a sine,
 $$ v_\mathrm{r}(t) = \gamma + K \sin \frac{2\pi (t - t_0)}{P} , \qquad K = \frac{2\pi a_\star \sin i}{P} , $$ {#eq:exo-velocity-curve}
 where $\gamma$ is the velocity of the barycentre and $t_0$ is a moment when the star crosses $\gamma$ on its way out. The half swing $K$ is the *semi-amplitude*. Finding planets from such a swing in the spectrum of the star is the **radial-velocity method**. @fig:exo-velocity-curve lets you set the planet and the orbit, and watch the curve change.
 
@@ -29,7 +29,7 @@ $$ K = \left( \frac{2\pi G}{P} \right)^{1/3} \frac{m \sin i}{(M + m)^{2/3}} . $$
 A heavier planet gives a larger swing, and so does a shorter period. That is why planets close to their star are the easiest to find by this method.
 
 ::: example ex:exo-sun-k (The Sun's own wobble)
-Find the semi-amplitude of the Sun's swing seen edge on, from Jupiter and from the Earth alone.
+Find the semi-amplitude of the Sun's swing seen edge on, from Jupiter by itself and from the Earth by itself.
 
 Jupiter has $m = \qty{1.898e27}{kg}$ at $a = \qty{5.204}{au} = \qty{7.785e11}{m}$, and $P = \qty{11.86}{yr} = \qty{3.743e8}{s}$. With $M = \qty{1.989e30}{kg}$, @eq:exo-barycentre gives
 $$ a_\star = \frac{\qty{1.898e27}{kg}}{\qty{1.991e30}{kg}} \times \qty{7.785e11}{m} = \qty{7.42e8}{m} , \qquad K = \frac{2\pi \times \qty{7.42e8}{m}}{\qty{3.743e8}{s}} = \qty{12.5}{m/s} . $$
@@ -60,7 +60,7 @@ The radial velocity of 51 Pegasi against the phase of the orbit, with the fitted
 51 Pegasi has the mass $M = 1.11\,M_\odot = \qty{2.21e30}{kg}$ [@butler2006]. Its planet gives $K = \qty{56}{m/s}$ with $P = \qty{4.23}{d} = \qty{3.655e5}{s}$. Find the minimum mass of the planet and the radius of its orbit.
 
 By @eq:exo-min-mass,
-$$ m \sin i = \qty{56}{m/s} \times \left( \frac{\qty{3.655e5}{s}}{2\pi \times \qty{6.674e-11}{N.m^2/kg^2}} \right)^{1/3} \times (\qty{2.21e30}{kg})^{2/3} = \qty{9.07e26}{kg} . $$
+$$ m \sin i = \qty{56}{m/s} \times \left( \frac{\qty{3.655e5}{s}}{2\pi \times \qty{6.674e-11}{N.m^2/kg^2}} \right)^{1/3} \times (\qty{2.21e30}{kg})^{2/3} = \qty{9.08e26}{kg} . $$
 That is $0.48$ of the mass of Jupiter, or 152 Earth masses. By @eq:hrd-third-law the orbit has $a = (1.11 \times (4.23/365.25)^2)^{1/3}\ \mathrm{au} = \qty{0.053}{au}$. That is seven times closer to its star than Mercury is to the Sun. At that distance the planet must be heated to more than $\qty{1000}{K}$.
 :::
 
@@ -73,7 +73,7 @@ How small a shift can a spectrograph measure? A speed of $\qty{1}{m/s}$ shifts a
 @fig:exo-sun-wobble sets the Sun's swing against these limits. Jupiter's $\qty{12.5}{m/s}$ stands far above them. The Earth's $\qty{0.09}{m/s}$ lies below even ESPRESSO's aim. The star itself is a worse limit than the instrument. Its surface boils, and its spots turn with it, and both move the lines by about $\qty{1}{m/s}$. An Earth around a star like the Sun is still beyond the radial velocity method.
 
 ::: figure fig:exo-sun-wobble {fig=a1-13-sun-wobble width=1}
-The radial velocity of the Sun seen edge on over 24 years. Top: from Jupiter alone. Bottom: from the Earth alone, and the same swing drawn 10 times larger. The dashed lines mark $\pm\qty{1}{m/s}$, near the best precision of HARPS, and $\pm\qty{0.1}{m/s}$, the aim of ESPRESSO.
+The radial velocity of the Sun seen edge on over 24 years. Top: from Jupiter only. Bottom: from the Earth only, and the same swing drawn 10 times larger. The dashed lines mark $\pm\qty{1}{m/s}$, near the best precision of HARPS, and $\pm\qty{0.1}{m/s}$, the aim of ESPRESSO.
 :::
 
 ::: check chk:exo-wobble

@@ -53,8 +53,8 @@ readout:
     digits: 2
 say:
   graze:
-    en: "With b > 1 − k the planet covers only the edge of the star. The dip is shallow and V-shaped, {depth_en} deep."
-    vi: "Với b > 1 − k, hành tinh chỉ che phần rìa của ngôi sao. Lần sụt nông và có dạng chữ V, sâu {depth_vi}."
+    en: "When b is more than 1 − k, the planet covers only the edge of the star. The dip is shallow and V-shaped, {depth_en} deep."
+    vi: "Khi b lớn hơn 1 − k, hành tinh chỉ che phần rìa của ngôi sao. Lần sụt nông và có dạng chữ V, sâu {depth_vi}."
   flat:
     en: "With no limb darkening the floor of the dip is flat, and its depth is k² = {depth_en}."
     vi: "Khi không có sự tối rìa, đáy của lần sụt phẳng, và độ sâu của nó là k² = {depth_vi}."

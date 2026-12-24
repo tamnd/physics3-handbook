@@ -19,11 +19,11 @@ The radial velocity of a star of $0.95\,M_\odot$, with the velocity of its baryc
 :::
 
 ::: exercise exr:exo-saturn (Jupiter and Saturn together) {level=2 kind=computation}
-Saturn has the mass $\qty{5.683e26}{kg}$, at $\qty{9.537}{au}$ from the Sun, with the period 29.46 years. (a) Find the semi-amplitude of the Sun's swing from Saturn alone, seen edge on. (b) What is the largest swing that Jupiter and Saturn give together? (c) The pattern of @fig:exo-exr-saturn repeats when Jupiter and Saturn line up again. Find that time from their periods, as in @eq:kep-synodic-inner. (d) How long must astronomers far away watch the Sun to find both planets?
+Saturn has the mass $\qty{5.683e26}{kg}$, at $\qty{9.537}{au}$ from the Sun, with the period 29.46 years. (a) Find the semi-amplitude of the Sun's swing from Saturn only, seen edge on. (b) What is the largest swing that Jupiter and Saturn give together? (c) The pattern of @fig:exo-exr-saturn repeats when Jupiter and Saturn line up again. Find that time from their periods, as in @eq:kep-synodic-inner. (d) How long must astronomers far away watch the Sun to find both planets?
 :::
 
 ::: figure fig:exo-exr-saturn {fig=a1-13-exr-saturn width=1}
-The radial velocity of the Sun seen edge on over 60 years, from Jupiter and Saturn together. The thin line is the swing from Jupiter alone.
+The radial velocity of the Sun seen edge on over 60 years, from Jupiter and Saturn together. The thin line is the swing from Jupiter only.
 :::
 
 ::: exercise exr:exo-proxima (The nearest planet) {level=2 kind=computation}
@@ -57,5 +57,5 @@ A planet with $k = R_\mathrm{p}/R_\star = 0.10$ makes central transits ($b = 0$)
 :::
 
 ::: exercise exr:exo-program (A light curve by program) {level=3 kind=computation}
-Write a program that draws the light curve of a transit. Cover the disk of the planet with a grid of small squares, add up the brightness $1 - u\,(1 - \cos\theta)$ of the star behind each square that lies on the disk of the star, and divide by the light of the whole star. (a) For $u = 0$ and $k = 0.1$, check that the depth is $k^2$ when the planet lies fully on the disk. (b) For $u = 0.6$ and $b = 0$, find the depth at the middle and compare it with $k^2$. (c) Find the duration from the first to the fourth contact for $a/R_\star = 10$, $P = \qty{3}{d}$ and $b = 0.5$, and compare it with @eq:exo-duration.
+Write a program that draws the light curve of a transit. Cover the disk of the planet with a grid of small squares. Add up the brightness $1 - u\,(1 - \cos\theta)$ of the star behind each square that lies on the disk of the star, and divide by the light of the whole star. (a) For $u = 0$ and $k = 0.1$, check that the depth is $k^2$ when the planet lies fully on the disk. (b) For $u = 0.6$ and $b = 0$, find the depth at the middle and compare it with $k^2$. (c) Find the duration from the first to the fourth contact for $a/R_\star = 10$, $P = \qty{3}{d}$ and $b = 0.5$, and compare it with @eq:exo-duration.
 :::

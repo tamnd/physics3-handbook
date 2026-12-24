@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/13-exoplanets/summary.md
-source_hash: 00000000
+source_hash: 00bbd10a
 translator: agent:m1ch08
 reviewed_by: ""
 ---

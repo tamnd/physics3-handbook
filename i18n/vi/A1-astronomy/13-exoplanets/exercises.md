@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/13-exoplanets/exercises.md
-source_hash: 00000000
+source_hash: c0e2ba40
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -61,5 +61,5 @@ Một hành tinh với $k = R_\mathrm{p}/R_\star = 0.10$ đi qua chính giữa (
 :::
 
 ::: exercise exr:exo-program (Đường cong ánh sáng bằng chương trình) {level=3 kind=computation}
-Viết một chương trình vẽ đường cong ánh sáng của một lần đi qua. Phủ đĩa hành tinh bằng một lưới ô vuông nhỏ, cộng độ sáng $1 - u\,(1 - \cos\theta)$ của ngôi sao phía sau mỗi ô nằm trên đĩa sao, và chia cho ánh sáng của cả ngôi sao. (a) Với $u = 0$ và $k = 0.1$, kiểm tra rằng độ sâu bằng $k^2$ khi hành tinh nằm trọn trên đĩa. (b) Với $u = 0.6$ và $b = 0$, tìm độ sâu ở giữa và so sánh với $k^2$. (c) Tìm thời gian từ tiếp xúc thứ nhất đến tiếp xúc thứ tư với $a/R_\star = 10$, $P = \qty{3}{d}$ và $b = 0.5$, và so sánh với @eq:exo-duration.
+Viết một chương trình vẽ đường cong ánh sáng của một lần đi qua. Phủ đĩa hành tinh bằng một lưới ô vuông nhỏ. Cộng độ sáng $1 - u\,(1 - \cos\theta)$ của ngôi sao phía sau mỗi ô nằm trên đĩa sao, và chia cho ánh sáng của cả ngôi sao. (a) Với $u = 0$ và $k = 0.1$, kiểm tra rằng độ sâu bằng $k^2$ khi hành tinh nằm trọn trên đĩa. (b) Với $u = 0.6$ và $b = 0$, tìm độ sâu ở giữa và so sánh với $k^2$. (c) Tìm thời gian từ tiếp xúc thứ nhất đến tiếp xúc thứ tư với $a/R_\star = 10$, $P = \qty{3}{d}$ và $b = 0.5$, và so sánh với @eq:exo-duration.
 :::

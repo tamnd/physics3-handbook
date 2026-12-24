@@ -73,7 +73,7 @@ title: Solutions
 :::
 
 ::: solution exr:exo-kepler-count
-(a) $p = \qty{6.957e8}{m}/(0.05 \times \qty{1.496e11}{m}) = 0.093$, so $150\,000 \times 0.01 \times 0.093 = 140$. (b) $p = 0.0047$, so $150\,000 \times 0.30 \times 0.0047 = 210$. (c) The planet transits once a year, so four times, or three if the first falls just before the start. (d) The depth is $84$ parts in a million, for 13 hours. Over 13 hours the scatter falls to $30/\sqrt{13/6} = 20$ parts in a million, so one transit stands about 4 times above the noise. That is too weak to trust. Kepler asked for three transits, which together stand about 7 times above it.
+(a) $p = \qty{6.957e8}{m}/(0.05 \times \qty{1.496e11}{m}) = 0.093$, so $150\,000 \times 0.01 \times 0.093 = 140$. (b) $p = 0.0047$, so $150\,000 \times 0.30 \times 0.0047 = 210$. (c) The planet transits once a year, so four times, or three if the first falls shortly before the start. (d) The depth is $84$ parts in a million, for 13 hours. Over 13 hours the scatter falls to $30/\sqrt{13/6} = 20$ parts in a million, so one transit stands about 4 times above the noise. That is too weak to trust. Kepler asked for three transits, which together stand about 7 times above it.
 :::
 
 ::: answer exr:exo-star-density

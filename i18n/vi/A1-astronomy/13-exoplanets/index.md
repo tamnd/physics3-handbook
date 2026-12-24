@@ -1,7 +1,7 @@
 ---
 title: Hành tinh của những ngôi sao khác
 source: content/A1-astronomy/13-exoplanets/index.md
-source_hash: 00000000
+source_hash: 277691f0
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Chương này dùng định luật thứ ba của Kepler và khối tâm của một hệ đôi ở Chương 8, hiệu ứng Doppler ở Chương 5 và độ trưng của một ngôi sao ở Chương 7. Hãy thử các câu hỏi, và nếu trả lời sai, hãy đọc lại chỗ được ghi sau câu hỏi.
+Chương này dùng định luật thứ ba của Kepler và khối tâm của một hệ đôi ở Chương 8. Nó cũng dùng hiệu ứng Doppler ở Chương 5 và độ trưng của một ngôi sao ở Chương 7. Hãy thử các câu hỏi, và nếu trả lời sai, hãy đọc lại chỗ được ghi sau câu hỏi.
 
 ::: check chk:exo-ready
 1. Một hành tinh quay quanh một ngôi sao 2 lần khối lượng Mặt Trời ở khoảng cách $\qty{1}{au}$. Tìm chu kì của nó theo năm. (@eq:hrd-third-law)

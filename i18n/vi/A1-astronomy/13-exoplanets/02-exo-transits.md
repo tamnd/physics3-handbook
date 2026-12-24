@@ -1,7 +1,7 @@
 ---
 title: Các lần đi qua
 source: content/A1-astronomy/13-exoplanets/02-exo-transits.md
-source_hash: 00000000
+source_hash: dd6af89d
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Rìa ngôi sao tối hơn phần giữa, theo @eq:str-limb. Vì thế hành tinh
 
 ## Xác suất của một lần đi qua
 
-Phần lớn các hành tinh không bao giờ đi qua trước sao, vì quỹ đạo của chúng không thẳng hàng với hướng nhìn của ta. Khả năng một hành tinh đi qua là bao nhiêu? Hành tinh đi qua trước đĩa chỉ khi ta nằm trong góc $R_\star/a$ tính từ mặt phẳng quỹ đạo của nó. Nhìn từ ngôi sao, mọi nơi có thể thấy lần đi qua tạo thành một vành quanh bầu trời, rộng $R_\star/a$ về mỗi phía của mặt phẳng. Với các quỹ đạo định hướng ngẫu nhiên, xác suất của một lần đi qua là phần của cả mặt cầu mà vành ấy phủ:
+Phần lớn các hành tinh không bao giờ đi qua trước sao, vì quỹ đạo của chúng không thẳng hàng với hướng nhìn của ta. Khả năng một hành tinh đi qua là bao nhiêu? Hành tinh đi qua trước đĩa chỉ khi ta nằm trong góc $R_\star/a$ tính từ mặt phẳng quỹ đạo của nó. Nhìn từ ngôi sao, những nơi thấy được lần đi qua tạo thành một vành quanh bầu trời. Vành ấy trải rộng $R_\star/a$ về mỗi phía của mặt phẳng. Với các quỹ đạo định hướng ngẫu nhiên, xác suất của một lần đi qua là phần của cả mặt cầu mà vành ấy phủ:
 $$ p = \frac{R_\star}{a} . $$ {#eq:exo-chance}
 Bỏ qua bề rộng nhỏ mà hành tinh thêm vào vành. @fig:exo-chance vẽ $p$ theo kích thước quỹ đạo.
 
