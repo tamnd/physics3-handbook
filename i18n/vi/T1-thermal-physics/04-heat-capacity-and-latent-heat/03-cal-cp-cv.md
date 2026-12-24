@@ -95,7 +95,7 @@ tức \qty{113.7}{°C}.
 :::
 
 ::: check chk:cal-cp-cv
-1. Tìm $C_V$ và $C_p$ của \qty{2.0}{mol} agon, một khí đơn nguyên tử.
+1. Tìm $C_V$ và $C_p$ của \qty{2.0}{mol} argon, một khí đơn nguyên tử.
 2. Bạn làm nóng \qty{1.0}{mol} không khí thêm \qty{20}{K}, một lần ở thể tích không đổi và một lần ở áp suất không đổi. Tìm nhiệt lượng trong mỗi trường hợp, với $C_V = \tfrac52 nR$.
 3. Dùng các giá trị NIST của cacbon điôxit ở \qty{300}{K} để tìm $C_p - C_V$. So sánh với $R$.
 4. Heli bị nén nhanh từ \qty{300}{K} xuống còn một phần ba thể tích. Tìm nhiệt độ cuối của nó.

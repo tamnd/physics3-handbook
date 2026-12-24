@@ -1,7 +1,7 @@
 ---
 title: Định luật khí lí tưởng
 source: content/T1-thermal-physics/02-the-ideal-gas/02-gas-ideal-law.md
-source_hash: "1f166696"
+source_hash: "62801f1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Không có khí thực nào là lí tưởng, nhưng ở áp suất thấp chấ
 
 Định luật này cho ta biết gì về không khí trong phòng? Trước hết, nó cho khối lượng riêng của chất khí. Thể tích $V$ chứa khối lượng $nM$, nên khối lượng riêng là
 $$ \rho = \frac{nM}{V} = \frac{pM}{RT} . $$ {#eq:gas-density}
-Với không khí khô ở \qty{20}{°C} và \qty{101.325}{kPa}, công thức cho \qty{1.204}{kg/m^3}. Định luật còn cho biết các phân tử đứng dày đến đâu. Số phân tử trong mỗi đơn vị thể tích là $N/V = p/(k_\mathrm{B}T) = \qty{2.50e25}{m^{-3}}$. Lấy nghịch đảo căn bậc ba của số này, ta được \qty{3.4}{nm}, là khoảng cách trung bình giữa các phân tử. Khoảng cách ấy gấp chừng mười lần kích thước phân tử.
+Với không khí khô ở \qty{20}{°C} và \qty{101.325}{kPa}, công thức cho \qty{1.204}{kg/m^3}. Định luật còn cho biết các phân tử dày đặc đến đâu. Số phân tử trong mỗi đơn vị thể tích là $N/V = p/(k_\mathrm{B}T) = \qty{2.50e25}{m^{-3}}$. Lấy nghịch đảo căn bậc ba của số này, ta được \qty{3.4}{nm}, là khoảng cách trung bình giữa các phân tử. Khoảng cách ấy gấp chừng mười lần kích thước phân tử.
 
 ::: example ex:gas-tyre (Một lốp xe vào buổi sáng có sương giá)
 Lốp xe ở đầu chương chỉ \qty{220}{kPa} trên đồng hồ đo ở \qty{30}{°C}, với không khí xung quanh ở \qty{101.3}{kPa}. Tìm số chỉ của đồng hồ đo ở \qty{-5}{°C} và ở \qty{0}{°C}, nếu không có không khí nào bị rò ra và thể tích của lốp không đổi.
@@ -55,7 +55,7 @@ Lốp xe ở đầu chương chỉ \qty{220}{kPa} trên đồng hồ đo ở \qt
 $$ p_2 = p_1 \frac{T_2}{T_1} = \qty{321.3}{kPa} \times \frac{268.15}{303.15} = \qty{284.2}{kPa} . $$
 Đồng hồ đo chỉ $284{,}2 - 101{,}3 = \qty{183}{kPa}$. Ở \qty{0}{°C}, $p = \qty{321.3}{kPa} \times 273{,}15/303{,}15 = \qty{289.5}{kPa}$, và đồng hồ đo chỉ \qty{188}{kPa}, không phải số không.
 
-*Kiểm tra.* Áp suất giảm 12 %, đúng bằng mức giảm của nhiệt độ kelvin. Nếu đồng hồ đi theo nhiệt độ Celsius thì ở \qty{-5}{°C} nó đã chỉ dưới không. Như thế nghĩa là không khí bên ngoài tự chui vào lốp. Vậy đường dự đoán của bạn trên @fig:gas-predict phải về áp suất tuyệt đối bằng không tại \qty{-273}{°C}, chứ không về áp suất dư bằng không tại \qty{0}{°C}.
+*Kiểm tra.* Áp suất giảm 12 %, đúng bằng mức giảm của nhiệt độ kelvin. Nếu đồng hồ đi theo nhiệt độ Celsius thì ở \qty{-5}{°C} nó đã chỉ dưới không. Khi đó áp suất trong lốp thấp hơn áp suất không khí xung quanh. Vậy đường dự đoán của bạn trên @fig:gas-predict phải về áp suất tuyệt đối bằng không tại \qty{-273}{°C}, chứ không về áp suất dư bằng không tại \qty{0}{°C}.
 :::
 
 ::: example ex:gas-breath (Các phân tử trong một hơi thở)

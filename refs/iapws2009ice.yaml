@@ -1,0 +1,9 @@
+key: iapws2009ice
+type: standard
+title: "IAPWS R10-06(2009): Revised Release on the Equation of State 2006 for H2O Ice Ih"
+publisher: International Association for the Properties of Water and Steam
+year: 2009
+url: https://iapws.org/technical-guidance/release/Ice-2009
+accessed: 2026-12-24
+open: true
+note: "The equation of state of ice of Feistel and Wagner as a standard. Table 5 (p. 9) gives the combined standard uncertainties, among them 200 J/kg for the melting enthalpy at 273.15 K and 0.1 MPa. The back matter of T1 takes it for the latent heat and the entropy of fusion."
