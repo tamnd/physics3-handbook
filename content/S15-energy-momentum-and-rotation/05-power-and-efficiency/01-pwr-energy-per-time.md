@@ -75,7 +75,7 @@ The kettle of @ex:pwr-kettle and an electricity meter. The plate on the kettle g
 
 ## A sprinter's first second
 
-The same idea gives the power of a sprinter. The split times of the 100 m final in Berlin in 2009 give the speed of Usain Bolt over each 10 m [@graubner2011], as in @fig:msr-bolt-splits. Each split time has an uncertainty of \qty{0.02}{s}.
+The same idea gives the power of a sprinter. The 10 m split times of the Berlin final of 2009 give the speed of Usain Bolt [@graubner2011], as in @fig:msr-bolt-splits. Each split time has an uncertainty of \qty{0.02}{s}.
 
 ::: example ex:pwr-bolt (Bolt's first second)
 Bolt reached the mark at 10 m \qty{1.734}{s} after he pushed off the blocks. Take his mass as \qty{94}{kg}, the estimate of @ex:snd-bolt, since the data do not give it. Find his kinetic energy near the end of his first second, and the mean power that gave it, @fig:pwr-bolt.
@@ -96,7 +96,7 @@ $$ P = \frac{\Delta K}{\Delta t} = \frac{\qty{1563}{J}}{\qty{0.867}{s}} = \qty{1
 
 Units: $\mathrm{kg\,m^2/s^2} = \mathrm{J}$, and $\mathrm{J/s} = \mathrm{W}$.
 
-Check: the result agrees with the estimate, and it is about four times the power of the pupil on the stairs. It leaves out the work against drag, the rise and fall of his body, the swing of his legs and the thermal energy in his muscles. His acceleration falls during the split, so his speed at \qty{0.867}{s} is a little more than the mean speed. All of these make the true power of his legs larger than \qty{1.8}{kW}.
+Check: the result agrees with the estimate, and it is about four times the power of the pupil on the stairs. It leaves out the work against drag, the rise and fall of his body and the swing of his legs. It also leaves out the thermal energy in his muscles. His acceleration falls during the split, so his speed at \qty{0.867}{s} is a little more than the mean speed. All of these make the true power of his legs larger than \qty{1.8}{kW}.
 :::
 
 ::: figure fig:pwr-bolt {fig=s15-05-bolt width=0.8}
