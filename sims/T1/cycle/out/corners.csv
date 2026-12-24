@@ -1,0 +1,22 @@
+# cycle -gamma 1.4 -r 10 -t3 2500 -rd 18 -rho 2
+cycle,step,kind,p_Pa,V_m3,T_K,W_J,Q_J
+otto,1,adiabat,100000,0.0005,300,188.986,0
+otto,2,isochore,2.51189e+06,5e-05,753.566,0,727.681
+otto,3,adiabat,8.33333e+06,5e-05,2500,-626.972,0
+otto,4,isochore,331756,0.0005,995.268,0,-289.695
+diesel,1,adiabat,100000,0.0005,300,272.209,0
+diesel,2,isobar,5.71981e+06,2.77778e-05,953.301,-158.884,556.093
+diesel,3,adiabat,5.71981e+06,5.55556e-05,1906.6,-464.541,0
+diesel,4,isochore,263902,0.0005,791.705,0,-204.877
+stirling,1,isotherm,111664,8e-05,343,-0.220582,0.220582
+stirling,2,isochore,108940,8.2e-05,343,0,-3.2555
+stirling,3,isotherm,93059.7,8.2e-05,293,0.188427,-0.188427
+stirling,4,isochore,95386.2,8e-05,293,0,3.2555
+stirling-no-regenerator,1,isotherm,111664,8e-05,343,-0.220582,0.220582
+stirling-no-regenerator,2,isochore,108940,8.2e-05,343,0,-3.2555
+stirling-no-regenerator,3,isotherm,93059.7,8.2e-05,293,0.188427,-0.188427
+stirling-no-regenerator,4,isochore,95386.2,8e-05,293,0,3.2555
+carnot,1,isotherm,400000,0.001,500,-277.259,277.259
+carnot,2,adiabat,200000,0.002,500,-400,0
+carnot,3,isotherm,33462.6,0.00717219,300,166.355,-166.355
+carnot,4,adiabat,66925.2,0.0035861,300,400,0
