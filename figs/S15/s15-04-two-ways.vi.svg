@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.32pt" height="108.32pt" viewBox="0 0 335.32 108.32">
 <!-- figure s15-04-two-ways from figs/S15/s15-04-two-ways.py, function two_ways; fig:cen-two-ways -->
-<metadata id="m3-figure">{"name": "s15-04-two-ways", "source": "figs/S15/s15-04-two-ways.py", "function": "two_ways", "labels": ["fig:cen-two-ways"], "sha256": "6c2f9bdcca378a555835a411c857520a87282eaeab8b88b366dcbb48dd7a7092", "sidecar": "76103c7de0079731cfe9c0a32759790eb31354d6ef6e347481b330e86a6124f1", "alt": "Two parts. (a) A ramp rises to the left at 30 degrees, marked 30 degrees at its foot. A block sits on the slope. Three solid arrows act on it: F_g straight down from its centre, F_N out of the slope at right angles to it, and a short arrow F_f,k up the slope along its bottom face. (b) Two groups of bars, K, U_g and E_th, headed top and foot. At the top U_g is 19.6 J and the other two have no bar. At the foot K is 12.8 J, U_g has no bar and E_th is 6.8 J."}</metadata>
+<metadata id="m3-figure">{"name": "s15-04-two-ways", "source": "figs/S15/s15-04-two-ways.py", "function": "two_ways", "labels": ["fig:cen-two-ways"], "sha256": "558889dec6f1661187484a3347a4d63425b0ec60bff23684da670333b6181923", "sidecar": "76103c7de0079731cfe9c0a32759790eb31354d6ef6e347481b330e86a6124f1", "alt": "Two parts. (a) A ramp rises to the left at 30 degrees, marked 30 degrees at its foot. A block sits on the slope. Three solid arrows act on it: F_g straight down from its centre, F_N out of the slope at right angles to it, and a short arrow F_f,k up the slope along its bottom face. (b) Two groups of bars, K, U_g and E_th, headed top and foot. At the top U_g is 19.6 J and the other two have no bar. At the foot K is 12.8 J, U_g has no bar and E_th is 6.8 J."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,10 +181,10 @@
 <use xlink:href="#glyph-1-0" x="84.379" y="77.419"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-2" x="34.939" y="81.803"/>
+<use xlink:href="#glyph-0-2" x="52.149" y="67.295"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="39.082" y="83.674"/>
+<use xlink:href="#glyph-1-1" x="56.292" y="69.167"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-0-2" x="68.657" y="9.248"/>

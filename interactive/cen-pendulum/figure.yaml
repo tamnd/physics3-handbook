@@ -1,0 +1,142 @@
+# S15, chapter 4, fig:cen-pendulum (03-cen-pendulum.md). The pendulum of ex:cen-pendulum: a bob of m = 0.20 kg on a
+# string of L = 1.00 m, let go from rest at A, 30 degrees from the vertical, with the level of zero at B, the lowest
+# point. At the angle theta the bob is h = L (1 - cos theta) above B (eq:cen-pendulum-height), so it starts with
+# m g h = 0.26286 J, all of it U_g. The slider n moves the bob through six half swings: in each half swing it goes
+# from one end of its swing to the other. The slider f sets friction and drag, from zero. The model of the loss:
+# in each half swing friction and drag turn the share f of the mechanical energy E = K + U_g into thermal energy,
+# so the k-th half swing starts with E = (0.26286 J) (1 - f)^k at rest. Within a half swing the loss is spread
+# evenly over the arc, as F d grows with the distance slid (sec:cen-friction): E falls in step with the share of
+# the arc travelled, from one end, where K = 0, to the next. Then U_g = m g h, K = E - U_g, E_th = 0.26286 J - E
+# and v = sqrt(2 K / m). The total K + U_g + E_th stays at 0.26286 J. With f = 0 the bob swings between A and C
+# at the height of A, and the start values show the bob at A, as in the still.
+inputs:
+  - key: n
+    label:
+      en: "Half swings since the release, <var>n</var>"
+      vi: "Số nửa chu kì kể từ lúc thả, <var>n</var>"
+    min: 0
+    max: 6
+    step: 0.05
+    start: 0
+  - key: f
+    label:
+      en: "Share of the mechanical energy turned into thermal energy in each half swing (%)"
+      vi: "Phần cơ năng chuyển thành nhiệt năng trong mỗi nửa chu kì (%)"
+    min: 0
+    max: 20
+    step: 1
+    start: 0
+readout:
+  - key: h
+    label:
+      en: "Height above B, <var>h</var> = <var>L</var>(1 − cos <var>θ</var>)"
+      vi: "Độ cao so với B, <var>h</var> = <var>L</var>(1 − cos <var>θ</var>)"
+    unit: "m"
+    digits: 3
+  - key: Ug
+    label:
+      en: "Gravitational potential energy, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var>"
+      vi: "Thế năng trọng trường, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var>"
+    unit: "J"
+    digits: 4
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var>"
+      vi: "Động năng, <var>K</var>"
+    unit: "J"
+    digits: 4
+  - key: E
+    label:
+      en: "Mechanical energy, <var>K</var> + <var>U</var><sub>g</sub>"
+      vi: "Cơ năng, <var>K</var> + <var>U</var><sub>g</sub>"
+    unit: "J"
+    digits: 4
+  - key: Eth
+    label:
+      en: "Thermal energy, <var>E</var><sub>th</sub>"
+      vi: "Nhiệt năng, <var>E</var><sub>th</sub>"
+    unit: "J"
+    digits: 4
+  - key: tot
+    label:
+      en: "Total, <var>K</var> + <var>U</var><sub>g</sub> + <var>E</var><sub>th</sub>"
+      vi: "Tổng, <var>K</var> + <var>U</var><sub>g</sub> + <var>E</var><sub>th</sub>"
+    unit: "J"
+    digits: 4
+  - key: v
+    label:
+      en: "Speed, <var>v</var> = √(2<var>K</var>/<var>m</var>)"
+      vi: "Tốc độ, <var>v</var> = √(2<var>K</var>/<var>m</var>)"
+    unit: "m/s"
+    digits: 2
+# With f = 0 the say is release at n = 0; else end at a whole number of half swings; else bottom at B, half way
+# through a half swing; else swing. With f > 0 it is release-f at n = 0; else end-f at a whole number of half
+# swings; else swing-f. With f = 0 each case states that with no friction and no drag K + U_g stays the same; with
+# f > 0, that with friction K + U_g + E_th stays the same, and points to the section on friction.
+say:
+  release:
+    en: "The bob is at rest at A, {h} m above the level of zero at B. All {tot} J is gravitational potential energy. With no friction and no drag, the kinetic and potential energy together stay at {tot} J."
+    vi: "Quả nặng đứng yên ở A, cao {h} m so với mức không ở B. Toàn bộ {tot} J là thế năng trọng trường. Khi không có ma sát và lực cản, tổng động năng và thế năng giữ nguyên {tot} J."
+  bottom:
+    en: "The bob passes B, the lowest point, at {v} m/s, and all {tot} J is kinetic energy. With no friction and no drag, the kinetic and potential energy together stay at {tot} J. No thermal energy appears."
+    vi: "Quả nặng đi qua B, điểm thấp nhất, với tốc độ {v} m/s, và toàn bộ {tot} J là động năng. Khi không có ma sát và lực cản, tổng động năng và thế năng giữ nguyên {tot} J. Không có nhiệt năng nào xuất hiện."
+  end:
+    en: "The bob stops for an instant at {h} m, the height of A, then swings back. With no friction and no drag, the kinetic and potential energy together stay at {tot} J. So each swing rises as high as A."
+    vi: "Quả nặng dừng lại trong một khoảnh khắc ở độ cao {h} m, bằng độ cao của A, rồi chuyển động ngược lại. Khi không có ma sát và lực cản, tổng động năng và thế năng giữ nguyên {tot} J. Vì vậy, quả nặng luôn lên tới độ cao của A."
+  swing:
+    en: "The bob is {h} m up and moves at {v} m/s, with {Ug} J of gravitational potential energy and {K} J of kinetic energy. With no friction and no drag, the two together stay at {tot} J."
+    vi: "Quả nặng cao {h} m và chuyển động với tốc độ {v} m/s. Quả nặng có thế năng trọng trường {Ug} J và động năng {K} J. Khi không có ma sát và lực cản, tổng hai dạng năng lượng này giữ nguyên {tot} J."
+  release-f:
+    en: "The bob is at rest at A, {h} m above the level of zero at B, and all {tot} J is gravitational potential energy. Friction and drag have made no thermal energy yet. With friction, the kinetic, potential and thermal energy together stay at {tot} J, as the section on friction explains."
+    vi: "Quả nặng đứng yên ở A, cao {h} m so với mức không ở B, và toàn bộ {tot} J là thế năng trọng trường. Ma sát và lực cản chưa tạo ra nhiệt năng nào. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát đã giải thích."
+  end-f:
+    en: "The bob stops for an instant at {h} m, lower than A, then swings back. Friction and drag have turned {Eth} J into thermal energy. With friction, the kinetic, potential and thermal energy together stay at {tot} J, as the section on friction explains."
+    vi: "Quả nặng dừng lại trong một khoảnh khắc ở độ cao {h} m, thấp hơn A, rồi chuyển động ngược lại. Ma sát và lực cản đã chuyển {Eth} J thành nhiệt năng. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát đã giải thích."
+  swing-f:
+    en: "The bob is {h} m up and moves at {v} m/s. Friction and drag have turned {Eth} J into thermal energy, so the kinetic and potential energy together are down to {E} J. With friction, the kinetic, potential and thermal energy together stay at {tot} J, as the section on friction explains."
+    vi: "Quả nặng cao {h} m và chuyển động với tốc độ {v} m/s. Ma sát và lực cản đã chuyển {Eth} J thành nhiệt năng, nên tổng động năng và thế năng chỉ còn {E} J. Khi có ma sát, tổng động năng, thế năng và nhiệt năng giữ nguyên {tot} J, như mục về ma sát đã giải thích."
+
+# The values, from python3 (~/physics3/s14/mb9/pend_vals.py): the end angle of each swing from
+# m g L (1 - cos theta) = E, the angle and E in step with the share of the arc, h = L (1 - cos theta), U_g = m g h,
+# K = E - U_g (zero at an end), E_th = 0.26286 J - E and v = sqrt(2 K / m), with m = 0.20 kg, L = 1.00 m and
+# g = 9.81 m/s^2.
+checks:
+  # the start values: at rest at A, h = 0.13397 m and U_g = 0.26286 J, as in ex:cen-pendulum
+  - in: {}
+    out: {h: 0.1339745962155613, Ug: 0.26285815777493127, K: 0, E: 0.26285815777493127, Eth: 0, tot: 0.26285815777493127, v: 0, say: release}
+  # at B with no friction: all of it K, and v = 1.6213 m/s, as in ex:cen-pendulum
+  - in: {n: 0.5}
+    out: {h: 0, Ug: 0, K: 0.26285815777493127, Eth: 0, v: 1.6212900967283161, say: bottom}
+  # at C, and back at A after six half swings: the height of A again
+  - in: {n: 1}
+    out: {th: 29.999999999999993, h: 0.1339745962155613, K: 0, Eth: 0, say: end}
+  - in: {n: 6}
+    out: {h: 0.1339745962155613, Ug: 0.26285815777493127, K: 0, Eth: 0, say: end}
+  - in: {n: 5.5}
+    out: {h: 0, K: 0.26285815777493127, v: 1.6212900967283161, say: bottom}
+  # a quarter of the first half swing, at 15 degrees, and the first step
+  - in: {n: 0.25}
+    out: {th: 14.999999999999996, h: 0.03407417371093169, Ug: 0.06685352882084798, K: 0.19600462895408327, v: 1.4000165318812605, say: swing}
+  - in: {n: 0.05}
+    out: {h: 0.1089934758116321, Ug: 0.2138451995424222, K: 0.04901295823250906, v: 0.7000925526850651, say: swing}
+  # the top of the friction slider, 20 %: at the release no thermal energy yet
+  - in: {f: 20}
+    out: {h: 0.1339745962155613, K: 0, Eth: 0, tot: 0.26285815777493127, say: release-f}
+  # after one half swing at 20 %: 0.0526 J is thermal, and the bob stops lower, at 26.8 degrees
+  - in: {n: 1, f: 20}
+    out: {th: 26.77018470396622, h: 0.10717967697244901, Ug: 0.21028652621994498, K: 0, E: 0.21028652621994504, Eth: 0.05257163155498623, tot: 0.26285815777493127, say: end-f}
+  # after six half swings at 20 %: 0.8^6 of the energy is left, the bob stops at 15.2 degrees
+  - in: {n: 6, f: 20}
+    out: {th: 15.229938234639512, h: 0.03512063655033215, K: 0, E: 0.06890668891175161, Eth: 0.19395146886317965, tot: 0.26285815777493127, say: end-f}
+  - in: {n: 5.95, f: 20}
+    out: {h: 0.02810646630439817, K: 0.014623135633919294, Eth: 0.19309013525178276, v: 0.38240208725789265, say: swing-f}
+  # half way through the first half swing at 20 %: the bob has not yet reached B
+  - in: {n: 0.5, f: 20}
+    out: {th: 1.6149076480168874, h: 0.0003971836576823762, K: 0.23579306766106534, Eth: 0.026285815777493116, v: 1.5355554944744436, say: swing-f}
+  # the smallest friction, 1 %: the first step, and the end of the six half swings
+  - in: {n: 0.05, f: 1}
+    out: {h: 0.10905444891223148, K: 0.0487618999302456, Eth: 0.00013142907888746835, v: 0.6982972141591688, say: swing-f}
+  - in: {n: 6, f: 1}
+    out: {th: 29.088999939074114, h: 0.12613442286096532, K: 0, Eth: 0.015382420121717338, say: end-f}
+  - in: {n: 3, f: 10}
+    out: {th: 25.533619262386793, h: 0.09766748064114417, E: 0.19162359701792492, Eth: 0.07123456075700635, say: end-f}
