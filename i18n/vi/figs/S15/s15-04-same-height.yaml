@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-04-same-height.py in Vietnamese.
+'$30^\circ$': '$30^\circ$'
+'$60^\circ$': '$60^\circ$'
+'$4.43\,\mathrm{m/s}$': '$4{,}43\,\mathrm{m/s}$'
+'$1.0\,\mathrm{m}$': '$1{,}0\,\mathrm{m}$'
+'$t = 0.90\,\mathrm{s}$': '$t = 0{,}90\,\mathrm{s}$'
+'$t = 0.52\,\mathrm{s}$': '$t = 0{,}52\,\mathrm{s}$'
+'Two smooth ramps of the same height, 1.0 m, side by side on the same floor, each rising to the left with a small block at its top. The left ramp is gentle, at 30 degrees, and long; the right ramp is steep, at 60 degrees, and short. At the foot of each an open arrow points to the right, marked 4.43 m/s on both. Below the left ramp is written t = 0.90 s, and below the right ramp t = 0.52 s.': 'Hai mặt dốc nhẵn có cùng độ cao 1,0 m, đặt cạnh nhau trên cùng một sàn, mỗi mặt đi lên về bên trái và có một khối nhỏ ở đỉnh. Mặt dốc bên trái thoai thoải, nghiêng 30 độ, và dài; mặt dốc bên phải dốc đứng, nghiêng 60 độ, và ngắn. Ở chân mỗi dốc có một mũi tên rỗng chỉ sang phải, cả hai đều ghi 4,43 m/s. Dưới dốc bên trái ghi t = 0,90 s, và dưới dốc bên phải ghi t = 0,52 s.'
