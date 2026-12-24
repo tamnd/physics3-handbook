@@ -1,0 +1,7 @@
+# The labels of figs/R1/r1-01-plane.py in Vietnamese.
+'(a)~the flight': '(a)~cả chuyến bay'
+'(b)~ten minutes of cruise': '(b)~mười phút bay bằng'
+'cruise': 'bay bằng'
+'take-off': 'cất cánh'
+'landing': 'hạ cánh'
+'Two graphs of simulated readings of acceleration against time. The first covers a flight of about 90 minutes: a sharp spike up to about 2.5 metres per second squared at the take-off, a small positive reading during the climb, a long flat stretch near zero in cruise, a small negative stretch in the descent and a sharp dip to about minus 3 at the landing. The second shows ten minutes of cruise on a finer scale: the readings scatter about zero by about 0.05.': 'Hai đồ thị số đọc gia tốc mô phỏng theo thời gian. Đồ thị thứ nhất gồm chuyến bay khoảng 90 phút: một đỉnh nhọn lên khoảng 2,5 mét trên giây bình phương lúc cất cánh, số đọc dương nhỏ trong lúc lên cao, một đoạn dài phẳng gần không khi bay bằng, một đoạn âm nhỏ khi hạ độ cao và một đáy nhọn xuống khoảng âm 3 lúc hạ cánh. Đồ thị thứ hai cho mười phút bay bằng trên thang chia mịn hơn: các số đọc tản mạn quanh không khoảng 0,05.'
