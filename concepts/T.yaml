@@ -671,33 +671,38 @@
 - id: microstate
   term:
     en: microstate
+    vi: trạng thái vi mô
   forms:
     en: [microstates]
-  home: T1/14-statistics
+  home: T1/14-statistics/01-stt-microstates
   prerequisites: []
 - id: macrostate
   term:
     en: macrostate
+    vi: trạng thái vĩ mô
   forms:
     en: [macrostates]
-  home: T1/14-statistics
+  home: T1/14-statistics/01-stt-microstates
   prerequisites: [microstate]
 - id: multiplicity
   term:
     en: multiplicity
-  home: T1/14-statistics
+    vi: số trạng thái vi mô
+  home: T1/14-statistics/01-stt-microstates
   prerequisites: [microstate, macrostate]
 - id: boltzmann-entropy
   term:
     en: Boltzmann entropy
+    vi: entropy Boltzmann
   forms:
     en: ["Boltzmann's entropy formula"]
-  home: T1/14-statistics
+  home: T1/14-statistics/02-stt-boltzmann-entropy
   prerequisites: [multiplicity, entropy]
 - id: maxwell-boltzmann-distribution
   term:
     en: Maxwell-Boltzmann distribution
+    vi: phân bố Maxwell-Boltzmann
   forms:
     en: [Maxwell distribution]
-  home: T1/14-statistics
+  home: T1/14-statistics/03-stt-maxwell-boltzmann
   prerequisites: [kinetic-theory-of-gases]
