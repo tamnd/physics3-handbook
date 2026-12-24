@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-12-recession.py in Vietnamese.
+'speed of light': 'tốc độ ánh sáng'
+'CMB, $z = 1100$: 3.1': 'CMB, $z = 1100$: 3,1'
+'faster than light': 'nhanh hơn ánh sáng'
+'slower than light': 'chậm hơn ánh sáng'
+'A graph of the speed of recession today, in units of the speed of light, from 0 to 3.5, against the redshift, from 0 to 10. The curve rises from zero, steeply at first and then more and more slowly, and reaches 2.2 at a redshift of 10. A dot marks where it crosses the speed of light, at a redshift of 1.48: every galaxy beyond it recedes faster than light today. A dashed line near the top marks 3.1, the speed of recession of the gas that sent out the cosmic microwave background, at a redshift of 1100.': 'Đồ thị tốc độ lùi xa ngày nay, tính theo đơn vị tốc độ ánh sáng, từ 0 đến 3,5, theo độ dịch đỏ, từ 0 đến 10. Đường cong đi lên từ không, lúc đầu dốc rồi chậm dần, và đạt 2,2 ở độ dịch đỏ 10. Một chấm đánh dấu chỗ nó cắt tốc độ ánh sáng, ở độ dịch đỏ 1,48: mọi thiên hà xa hơn chỗ đó ngày nay đang lùi xa nhanh hơn ánh sáng. Một đường đứt nét gần đỉnh đánh dấu 3,1, tốc độ lùi xa của khối khí đã phát ra bức xạ nền vi sóng vũ trụ, ở độ dịch đỏ 1100.'
