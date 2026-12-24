@@ -1,0 +1,70 @@
+# Chapter 13, fig:rpt-coverage. The coverage probability of -k to +k for Student's t with nu degrees of freedom and
+# for the Gaussian (sec:rpt-dof). The first slider sets k, the second nu = 10^x, rounded to a whole number. At the
+# start, k = 2 and nu = 4, the still picture figs/F2/f2-13-coverage.py: p_t = 0.884 against 0.954. The check values
+# come from t_cover() and t_factor() of figs/F2/_f2_13.py.
+inputs:
+  - key: k
+    label:
+      en: "Coverage factor, <var>k</var>"
+      vi: "Hệ số phủ, <var>k</var>"
+    min: 0
+    max: 4
+    step: 0.01
+    start: 2
+  - key: lg
+    label:
+      en: "Degrees of freedom, <var>ν</var> = 10<sup>x</sup>, with x"
+      vi: "Số bậc tự do, <var>ν</var> = 10<sup>x</sup>, với x"
+    min: 0
+    max: 3
+    step: 0.01
+    start: 0.6
+readout:
+  - key: nu
+    label:
+      en: "degrees of freedom, <var>ν</var>"
+      vi: "số bậc tự do, <var>ν</var>"
+    digits: 0
+  - key: pt
+    label:
+      en: "coverage probability for <var>t</var>"
+      vi: "xác suất phủ với <var>t</var>"
+    digits: 4
+  - key: pn
+    label:
+      en: "coverage probability for the normal law"
+      vi: "xác suất phủ với phân bố chuẩn"
+    digits: 4
+  - key: k95
+    label:
+      en: "coverage factor for 95 %, <var>t</var><sub>95</sub>(<var>ν</var>)"
+      vi: "hệ số phủ cho 95 %, <var>t</var><sub>95</sub>(<var>ν</var>)"
+    digits: 3
+say:
+  enough:
+    en: "The interval from −k to +k holds at least 95 percent of the t distribution for this ν."
+    vi: "Khoảng từ −k đến +k chứa ít nhất 95 phần trăm của phân bố t với ν này."
+  short:
+    en: "The interval holds less than 95 percent. For this ν the coverage factor must be at least t₉₅(ν)."
+    vi: "Khoảng này chứa chưa tới 95 phần trăm. Với ν này, hệ số phủ phải ít nhất là t₉₅(ν)."
+checks:
+  # the start: five readings, nu = 4, as the still picture
+  - in: {}
+    out: {nu: 4, pt: 0.8838834764831844, pn: 0.9544997361036416, k95: 2.7764451051977925, say: short}
+  - in: {k: 2.78}
+    out: {nu: 4, say: enough}
+  # one reading of the scatter: k = 2 covers 70 percent
+  - in: {lg: 0}
+    out: {nu: 1, pt: 0.7048327646991337, k95: 12.70620473617467, say: short}
+  # k = 2 reaches 95 percent between nu = 60 and 62
+  - in: {lg: 1.78}
+    out: {nu: 60, pt: 0.9499669563485428, k95: 2.0002978220142573, say: short}
+  - in: {lg: 1.79}
+    out: {nu: 62, pt: 0.950114160712357, k95: 1.998971517033377, say: enough}
+  # many degrees of freedom: t is close to the Gaussian
+  - in: {lg: 3}
+    out: {nu: 1000, pt: 0.9542296535067452, k95: 1.9623390808264358, say: enough}
+  - in: {k: 1.96, lg: 3}
+    out: {pt: 0.9497268150442445, pn: 0.9500042097035591, say: short}
+  - in: {k: 1, lg: 1}
+    out: {nu: 10, pt: 0.6591068676979407, pn: 0.6826894921370859, k95: 2.228138851986274}

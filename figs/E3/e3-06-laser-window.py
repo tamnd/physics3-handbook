@@ -82,7 +82,9 @@ def laser_window(a, b):
     a.text(top[0] + 0.04 * U, "window", pos="above", gap=3)
     n0 = ends[1] + 0.55 * NRM
     a.segment(ends[1] - 0.15 * NRM, n0, color="muted", width=style.CONSTR, dash="dashed")
-    a.angle(ends[1], n0, ends[1] + (-0.6, 0), f"{TB:.1f}^\\circ", r=15)
+    # the label in the wedge between the beam and the normal, but farther out than the arc, clear of the tube
+    a.angle(ends[1], n0, ends[1] + (-0.6, 0), r=12)
+    a.label(ends[1] + (-0.78, 0.2), f"{TB:.1f}^\\circ", pos="center")
     a.caption = "the laser"
     # ------------------------------------------------------------------------------------- (b) one window
     th, length = 0.42, 2.1

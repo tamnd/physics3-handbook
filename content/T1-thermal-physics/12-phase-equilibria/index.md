@@ -12,7 +12,7 @@ Chapter 7 of B1 answered the second half. It took the slope of the curve of the 
 
 That one condition draws a map. For each substance, a plane of temperature and pressure splits into regions of solid, liquid and gas, with lines between them. The lines meet at one point and one of them stops at another. The slope of each line follows from the same condition, and it takes three lines of algebra. On the line between water and steam the slope gives the boiling point on a mountain. On the line between ice and water it says that ice melts when it is squeezed, though only a little.
 
-The chapter starts with the maps of water and of carbon dioxide. It then turns the condition of equal Gibbs energy into a rule and derives the slope of each line from it. That slope is tested on the NIST data for water, from the melting point to near the end of the line. Last, it is integrated to find the boiling point on Everest to a few tenths of a kelvin. The chapter uses the latent heat of @sec:cal-latent-heat, the entropy of melting of @sec:ent-changes and the Gibbs energy of @sec:fre-gibbs.
+The chapter starts with the maps of water and of carbon dioxide. It then turns the condition of equal Gibbs energy into a rule and derives the slope of each line from it. That slope is tested on the NIST data for water, from the melting point to near the end of the line. It is then integrated to find the boiling point on Everest to a few tenths of a kelvin. The line between ice and water follows, with the skater, the glacier and the wire that cuts ice. Last, a lab makes hot water boil in a syringe and measures the curve of the vapour pressure. The chapter uses the latent heat of @sec:cal-latent-heat, the entropy of melting of @sec:ent-changes and the Gibbs energy of @sec:fre-gibbs.
 
 ## Goals
 
@@ -23,6 +23,8 @@ After this chapter you can:
 - define the chemical potential of a pure substance and use it to say which way matter goes between two phases;
 - derive the Clausius-Clapeyron equation from the equality of the chemical potentials, and test it on the data of water;
 - integrate it with a latent heat that changes with the temperature, and find the boiling point at any pressure.
+- find how much pressure lowers the melting point of ice, and judge whether pressure explains the skate, the glacier and the wire;
+- measure the vapour pressure of water with a syringe and a pressure sensor, and find the latent heat from the readings.
 
 ## Are you ready?
 

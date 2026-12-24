@@ -1,7 +1,7 @@
 ---
 title: Một ngọn núi có thể cao đến đâu?
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/02-phe-mountains.md
-source_hash: "172a509e"
+source_hash: "a2e56148"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hãy tìm $h_\mathrm{max}$ trên Trái Đất và trên Sao Hỏa cho đá có $
 
 Bộ dữ liệu `planet-peaks` cho ngọn núi cao nhất, từ chân đến đỉnh, trên mười một thiên thể. Ở nơi nguồn cho một khoảng độ cao, bộ dữ liệu giữ khoảng đó. Với khối lượng và bán kính trong `nasa-planets`, mỗi thiên thể có gia tốc trọng trường $g = GM/R^{2}$. @fig:phe-peaks vẽ độ cao theo $1/g$ trên các trục logarit. Đường thẳng là @eq:phe-hmax cho đá bền. Trên các trục logarit, nó là một đường thẳng có hệ số góc 1.
 
-::: figure fig:phe-peaks {fig=f1-11-peaks width=1}
+::: figure fig:phe-peaks {fig=f1-11-peaks width=1 interactive=phe-mountain-gravity}
 Ngọn núi cao nhất từ chân đến đỉnh trên mười một thiên thể, theo nghịch đảo của gia tốc trọng trường ở bề mặt, trên các trục logarit, từ `planet-peaks` và `nasa-planets`. Điểm đặc là các thiên thể bằng đá, điểm rỗng là các thiên thể bằng băng và đá. Các thanh cho khoảng độ cao trong nguồn, và một mũi tên hướng xuống đánh dấu một độ cao được cho như một giới hạn trên. Đường thẳng là cận $\sigma_\mathrm{y}/(\rho g)$ cho đá bền.
 :::
 

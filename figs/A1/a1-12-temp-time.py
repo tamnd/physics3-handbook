@@ -56,7 +56,7 @@ EVENTS = [  # time (s), T, label lines, label position
     (T_HE, 1e9, ["helium forms", "3 min, $10^{9}$ K"], "above right"),
     (T_EQ, s.T0 / A_EQ, ["matter = radiation", "50 000 yr"], "below left"),
     (T_REC, 3000.0, ["light set free", "370 000 yr, 3000 K"], "above right"),
-    (T_STARS, s.T0 / A_STARS, ["first stars", "200 Myr"], "low left"),  # under the curve, clear of the line
+    (T_STARS, s.T0 / A_STARS, ["first stars", "200 Myr"], "low left"),  # under the curve, clear of "today"
     (AGE, s.T0, ["today", "13.8 Gyr, 2.73 K"], "below left"),
 ]
 
@@ -80,7 +80,7 @@ def temp_time(c):
     for t, temp, lines, pos in EVENTS:
         p = f(math.log10(t), math.log10(temp))
         c.point(p, color="ink", r=2.0)
-        dx = 0.15 if "right" in pos else -0.15
+        dx = 0.15 if "right" in pos else (-0.55 if pos == "low left" else -0.15)
         dy = 0.62 if "above" in pos else (-0.2 if pos == "low left" else -0.28)
         side = "right" if "right" in pos else "left"
         for k, line in enumerate(lines):

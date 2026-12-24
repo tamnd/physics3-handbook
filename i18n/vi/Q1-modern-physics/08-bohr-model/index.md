@@ -1,7 +1,7 @@
 ---
 title: Quang phổ hiđrô và mẫu nguyên tử Bohr
 source: content/Q1-modern-physics/08-bohr-model/index.md
-source_hash: "47749e49"
+source_hash: "ec71deb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,8 @@ Mục 1 xếp các vạch của hiđrô thành dãy và tìm ra quy tắc của 
 - Dùng khối lượng rút gọn để có các hằng số $R_\mathrm{H}$ và $R_\mathrm{D}$, và giải thích Urey đã tìm ra đơteri như thế nào.
 - Dự đoán các vạch Balmer với khối lượng rút gọn, khớp với NIST tới bốn chữ số có nghĩa, và gọi tên phần còn dư.
 - Dùng mẫu cho các ion có một electron, và nói nó thất bại ở đâu.
+- Giải thích vì sao chất khí chỉ hấp thụ những vạch bắt đầu từ mức có nguyên tử nằm, và khớp các mức của natri bằng độ hụt lượng tử.
+- Đo các vạch trong ánh nắng và trong ngọn lửa có muối bằng phép chuẩn hoá bậc ba, và kết hợp các độ bất định có tương quan.
 
 ## Kiến thức cần có
 

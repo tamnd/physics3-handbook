@@ -1,0 +1,7 @@
+title: Real gases
+budget: 22
+concepts: [compressibility-factor, virial-expansion, van-der-waals-equation, maxwell-construction, law-of-corresponding-states]
+figures: [t1-13-opening, t1-13-predict, t1-13-z, t1-13-pair, t1-13-virial, t1-13-isotherms, t1-13-maxwell, t1-13-around, t1-13-reduced, t1-13-tubes, t1-13-exr-stretch, t1-13-exr-krypton]
+sims: []
+data: [andrews-1869, nist-webbook-real-gases]
+sources: [andrews1869, vanderwaals1890, vanderwaals1910, maxwell1875, lemmon2026, schroeder2000, blundell2010]

@@ -68,7 +68,7 @@ phbFigure("jmp-force-plate", (function () {
       out.push(ln("ref", X0, PY(1), X1, PY(1)), tx("num", PX(0.2), PY(1) - 4, vi ? "trọng lượng" : "weight"));
       out.push('<polyline class="line" fill="none" points="' + cur.join(" ") + '"/>');
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 6));
-      out.push(tx("lab", X0 + 4, YT - 8, '<tspan class="it">F</tspan><tspan class="sub" dy="3">N</tspan><tspan dy="-3">/</tspan><tspan class="it">mg</tspan>', "start"));
+      out.push(tx("num", X0 + 4, YT - 8, '<tspan class="it">F</tspan><tspan class="sub" dy="3">N</tspan><tspan dy="-3">/</tspan><tspan class="it">mg</tspan>', "start"));
       out.push(tx("lab", X1, YB + 28, '<tspan class="it">t</tspan> (s)', "end"));
       // the impulses: the negative total left of the dip, under the line; the positive part in the push
       out.push(tx("lab", PX(0.30), PY(0.55), t.num(m.jneg, 1).replace("-", "−") + " N s"));

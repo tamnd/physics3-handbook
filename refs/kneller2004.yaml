@@ -1,0 +1,12 @@
+key: kneller2004
+type: article
+authors: [James P. Kneller, Gary Steigman]
+title: "BBN for pedestrians"
+journal: New Journal of Physics
+volume: 6
+year: 2004
+pages: "117"
+doi: 10.1088/1367-2630/6/1/117
+url: https://arxiv.org/abs/astro-ph/0406320
+open: true
+note: "Simple fits to the abundances of the light elements from big bang nucleosynthesis, as powers of eta10 (D and Li) and a line in eta10 (helium), made over 4 < eta10 < 8. A1 Chapter 12 draws the fits of this form over that range in fig:bbg-abundances, with the newer numbers of steigman2012."

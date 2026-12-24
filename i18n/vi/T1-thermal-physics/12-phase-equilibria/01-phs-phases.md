@@ -1,7 +1,7 @@
 ---
 title: Pha và giản đồ pha
 source: content/T1-thermal-physics/12-phase-equilibria/01-phs-phases.md
-source_hash: "a6892d95"
+source_hash: "46cbaa2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ Nước đá, nước lỏng và hơi nước đều gồm cùng những phân t
 Một **pha** là một phần của hệ đồng nhất ở mọi chỗ, về thành phần lẫn trạng thái. Một ranh giới sắc nét ngăn nó với phần còn lại. Một chất tinh khiết có thể có một pha khí, một hoặc nhiều pha lỏng và nhiều pha rắn.
 :::
 
-Nước đá trong tủ đông là một pha rắn của nước, gọi là nước đá Ih, với các phân tử nằm trên một mạng lục giác. Bị nén tới vài trăm megapascal, nước đông thành những chất rắn khác: nước đá III, V, VI và VII. Mỗi loại có một kiểu mạng và một khối lượng riêng khác nhau. Nước đá VII vẫn rắn ở \qty{100}{°C} dưới \qty{2.45}{GPa}. Cacbon cũng có hai pha rắn quen thuộc, than chì và kim cương. Pha không đồng nghĩa với chất: một cốc nước đá chứa một chất ở hai pha.
+Nước đá trong tủ đông là một pha rắn của nước, gọi là nước đá Ih, với các phân tử nằm trên một mạng lục giác. Bị nén tới vài trăm megapascal, nước đông thành những chất rắn khác: nước đá III, V, VI và VII. Mỗi loại có kiểu mạng và khối lượng riêng của mình, và nước đá VII vẫn rắn ở \qty{100}{°C} dưới \qty{2.45}{GPa}. Cacbon cũng có hai pha rắn quen thuộc, than chì và kim cương. Pha không đồng nghĩa với chất: một cốc nước đá chứa một chất ở hai pha.
 
 ## Bản đồ của nước
 
-Ở một nhiệt độ và áp suất cho trước, nước có pha nào? Lời đáp là một tấm bản đồ trên mặt phẳng $T$ và $p$. Mỗi điểm của mặt phẳng là một trạng thái, và mỗi vùng chứa các trạng thái mà ở đó một pha là bền. Bản đồ này là **giản đồ pha** của chất. @fig:phs-water-diagram vẽ giản đồ pha của nước, với thang áp suất trải qua mười hai lũy thừa của mười.
+Ở một nhiệt độ và áp suất cho trước, nước có pha nào? Lời đáp là một tấm bản đồ. Mỗi điểm trên mặt phẳng $T$ và $p$ là một trạng thái, và mỗi vùng chứa các trạng thái mà ở đó một pha là bền. Bản đồ này là **giản đồ pha** của chất. @fig:phs-water-diagram vẽ giản đồ pha của nước, với thang áp suất trải qua mười hai lũy thừa của mười.
 
 ::: figure fig:phs-water-diagram {fig=t1-12-water-diagram width=1 interactive=phs-diagram}
 Giản đồ pha của nước, với áp suất theo thang lũy thừa của mười. Đường giữa lỏng và hơi là áp suất hơi bão hoà theo số liệu NIST [@lemmon2026], lên tới điểm tới hạn C. Các đường của nước đá Ih với hơi và với lỏng, và của các nước đá áp suất cao với lỏng, lấy từ các phương trình IAPWS [@iapws2011]. Chúng gặp đường của hơi tại điểm ba T. Đường nét đứt đánh dấu áp suất không khí ở mực nước biển.
@@ -28,19 +28,19 @@ Giản đồ pha của nước, với áp suất theo thang lũy thừa của m�
 
 Ba đường cắt ngang bản đồ. Đường giữa lỏng và hơi là đường $p_\mathrm{s}(T)$ của @def:bol-saturation, mà B1 đã vẽ từ \qty{0}{°C} tới \qty{150}{°C}. Trên bản đồ, nó tiếp tục lên tới những áp suất cao hơn nhiều. Ở \qty{20}{°C} nó qua \qty{2.34}{kPa}, ở \qty{100}{°C} qua \qty{101.4}{kPa}, và ở \qty{300}{°C} qua \qty{8.59}{MPa}. Đường giữa nước đá và hơi nằm ở vùng áp suất thấp. Ở \qty{-20}{°C}, nước đá cân bằng với hơi ở \qty{103.2}{Pa}, và dưới áp suất này nó biến thành hơi mà không tan. Lớp sương giá trên xe hơi biến mất theo cách ấy vào một buổi sáng khô, nắng, dưới điểm đông.
 
-Đường thứ ba, giữa nước đá và lỏng, đi lên gần như thẳng đứng. Nó hơi nghiêng sang trái. Áp suất cao hơn khiến nước đá tan ở nhiệt độ thấp hơn, dù chỉ một chút: nước đá ở \qty{-1}{°C} tan ở \qty{13.2}{MPa}, hơn một trăm atmôtphe. Ở khoảng \qty{209}{MPa}, đường này gặp nước đá III, và các nước đá áp suất cao nối tiếp nó về bên phải.
+Đường thứ ba, giữa nước đá và lỏng, đi lên gần như thẳng đứng và hơi nghiêng sang trái. Áp suất cao hơn khiến nước đá tan ở nhiệt độ thấp hơn, dù chỉ một chút: nước đá ở \qty{-1}{°C} tan ở \qty{13.2}{MPa}, hơn một trăm atmôtphe. Ở khoảng \qty{209}{MPa}, đường này gặp nước đá III, và các nước đá áp suất cao nối tiếp nó về bên phải.
 
-Ba đường gặp nhau tại một điểm. Ở đó, và chỉ ở đó, nước đá, nước lỏng và hơi nước cùng nằm cân bằng.
+Ba đường gặp nhau tại một điểm duy nhất, trạng thái duy nhất mà nước đá, nước lỏng và hơi nước cùng nằm cân bằng.
 
 ::: definition def:phs-triple-point (Điểm ba)
 Một **điểm ba** của một chất là trạng thái mà ở đó ba pha của chất cùng cân bằng với nhau. Một chất tinh khiết chỉ có ba pha ấy cùng nhau ở một nhiệt độ và một áp suất duy nhất. Với nước đá Ih, nước lỏng và hơi nước, đó là \qty{273.16}{K} và \qty{611.657}{Pa} [@wagner2002].
 :::
 
-Đây là điểm ba mà Chương 1 dùng để dựng nhiệt kế khí (@sec:tem-gas-thermometer). Một bình kín giữ nó ở một nhiệt độ duy nhất, vì ba pha không để lại chút tự do nào. Ở bất kì nhiệt độ hay áp suất nào khác, một trong ba pha sẽ biến mất. @sec:phs-equilibrium chỉ ra vì sao. Nước còn có những điểm ba khác ở áp suất cao, nơi hai loại nước đá gặp chất lỏng, hoặc ba loại nước đá gặp nhau.
+Đây là điểm ba mà Chương 1 dùng để dựng nhiệt kế khí (@sec:tem-gas-thermometer). Một bình kín giữ nó ở một nhiệt độ duy nhất, vì ba pha không để lại chút tự do nào. Dời nhiệt độ hay áp suất đi là một trong ba pha biến mất, vì những lí do mà @sec:phs-equilibrium sẽ nêu. Nước còn có những điểm ba khác ở áp suất cao, nơi hai loại nước đá gặp chất lỏng, hoặc ba loại nước đá gặp nhau.
 
 ## Nơi đường sôi kết thúc
 
-Đường của hơi có kéo dài mãi không? Hãy lần theo nó từ điểm ba lên trên. Khi nhiệt độ tăng, chất lỏng nở ra và loãng dần, còn hơi phía trên bị chính áp suất đang tăng của nó nén lại và đặc dần. Ở \qty{100}{°C}, chất lỏng đặc gấp 1602 lần hơi. Ở \qty{300}{°C} nó chỉ đặc gấp 15,4 lần, và ở \qty{370}{°C} chỉ còn 2,2 lần (@fig:phs-densities). Hai khối lượng riêng gặp nhau ở \qty{322}{kg/m^3}, và đường dừng lại ở đó.
+Đường của hơi có kéo dài mãi không? Hãy lần theo nó từ điểm ba lên trên. Khi nhiệt độ tăng, chất lỏng nở ra và loãng dần, còn hơi phía trên bị chính áp suất đang tăng của nó nén lại và đặc dần. Ở \qty{100}{°C}, chất lỏng đặc gấp 1602 lần hơi, ở \qty{300}{°C} gấp 15,4 lần, và ở \qty{370}{°C} chỉ còn 2,2 lần (@fig:phs-densities). Hai khối lượng riêng gặp nhau ở \qty{322}{kg/m^3}, và đường dừng lại ở đó.
 
 ::: definition def:phs-critical-point (Điểm tới hạn)
 **Điểm tới hạn** là đầu mút của đường giữa lỏng và hơi. Ở nhiệt độ $T_\mathrm{c}$ và áp suất $p_\mathrm{c}$ của nó, hai pha có cùng khối lượng riêng và hoà làm một. Với nước, $T_\mathrm{c} = \qty{647.096}{K}$ và $p_\mathrm{c} = \qty{22.064}{MPa}$ [@wagner2002]. Trên $T_\mathrm{c}$, không áp suất nào làm xuất hiện được một chất lỏng có ranh giới với hơi.
@@ -50,11 +50,11 @@ Một **điểm ba** của một chất là trạng thái mà ở đó ba pha c�
 Khối lượng riêng của lỏng và của hơi trên đường bão hoà, theo số liệu NIST [@lemmon2026]. (a) Nước, từ \qty{1}{°C} tới \qty{373}{°C}. (b) Cacbon điôxit, từ điểm ba của nó tới \qty{31}{°C}. Trong mỗi hình, hai đường gặp nhau tại điểm tới hạn, đánh dấu bằng một chấm.
 :::
 
-Vậy một chất lỏng có thể thành chất khí mà không hề sôi. Đun nước trong một bình chắc, đổ đầy tới miệng và đậy kín, tới \qty{400}{°C}, khi đó áp suất vượt $p_\mathrm{c}$. Rồi, vẫn ở trên $T_\mathrm{c}$, để nó giãn tới vài kilôpascal. Nó bắt đầu là một chất lỏng đặc và kết thúc là một thứ hơi loãng. Dọc đường không có bọt nào, vì đường đi vòng qua đầu mút của đường sôi. Trên điểm tới hạn, chất được gọi là chất lưu siêu tới hạn. Nước siêu tới hạn hoà tan được dầu, và các nhà máy điện cho nồi hơi chạy trên $p_\mathrm{c}$ để tránh sự sôi trong ống. Chương 13 cho thấy một mô hình khí thực tạo ra điểm tới hạn như thế nào.
+Vậy một chất lỏng có thể thành chất khí mà không hề sôi. Đun nước trong một bình chắc, đổ đầy tới miệng và đậy kín, tới \qty{400}{°C}, khi đó áp suất vượt $p_\mathrm{c}$. Rồi, vẫn ở trên $T_\mathrm{c}$, để nó giãn tới vài kilôpascal. Nó bắt đầu là một chất lỏng đặc và kết thúc là một thứ hơi loãng. Dọc đường không một bọt nào hình thành: đường đi vòng qua đầu mút của đường sôi. Trên điểm tới hạn, chất được gọi là chất lưu siêu tới hạn. Nước siêu tới hạn hoà tan được dầu, và các nhà máy điện cho nồi hơi chạy trên $p_\mathrm{c}$ để tránh sự sôi trong ống. Chương 13 cho thấy một mô hình khí thực tạo ra điểm tới hạn như thế nào.
 
 ## Cacbon điôxit
 
-Bản đồ của cacbon điôxit trong @fig:phs-co2-diagram có cùng ba đường, nhưng điểm ba của nó nằm ở \qty{216.59}{K} và \qty{0.51795}{MPa}. Áp suất ấy gấp 5,11 lần áp suất không khí. Dưới áp suất này, cacbon điôxit hoàn toàn không có pha lỏng. Ngoài không khí ở \qty{101.325}{kPa}, cacbon điôxit rắn chuyển thẳng thành khí ở \qty{194.69}{K}, tức \qty{-78.46}{°C}. Đó là đá khô, và nó khô vì không bao giờ tan chảy. Đường nóng chảy của nó nghiêng sang phải, khác với của nước: chất rắn đặc hơn chất lỏng, nên nén lại giúp nó đông.
+Bản đồ của cacbon điôxit trong @fig:phs-co2-diagram có cùng ba đường, nhưng điểm ba của nó nằm ở \qty{216.59}{K} và \qty{0.51795}{MPa}. Áp suất ấy gấp 5,11 lần áp suất không khí, và dưới nó cacbon điôxit hoàn toàn không có pha lỏng. Ngoài không khí ở \qty{101.325}{kPa}, cacbon điôxit rắn chuyển thẳng thành khí ở \qty{194.69}{K}, tức \qty{-78.46}{°C}. Đó là đá khô, và nó khô vì không bao giờ tan chảy. Đường nóng chảy của nó nghiêng sang phải, khác với của nước: chất rắn đặc hơn chất lỏng, nên nén lại giúp nó đông.
 
 ::: figure fig:phs-co2-diagram {fig=t1-12-co2-diagram width=1}
 Giản đồ pha của cacbon điôxit, với áp suất theo thang lũy thừa của mười. Các đường của chất rắn với hơi và với lỏng lấy từ các phương trình của Span và Wagner [@span1996]. Đường của hơi lấy từ số liệu NIST, lên tới điểm tới hạn C [@lemmon2026]. Đường nét đứt đánh dấu áp suất không khí ở mực nước biển. Nó chỉ gặp đường của chất rắn, ở \qty{-78.5}{°C}.

@@ -22,6 +22,8 @@ Section 1 collects the lines of hydrogen into series and finds the rules of Rydb
 - Use the reduced mass to get the constants $R_\mathrm{H}$ and $R_\mathrm{D}$, and explain how Urey found deuterium.
 - Predict the Balmer lines with the reduced mass and match NIST to four significant figures, and name what is left over.
 - Use the model for ions with one electron, and say where it fails.
+- Explain why a gas absorbs only the lines that start on a filled level, and fit the levels of sodium with the quantum defect.
+- Measure lines in sunlight and in a salted flame with a cubic calibration, and combine correlated uncertainties.
 
 ## Prerequisites
 

@@ -67,8 +67,8 @@ The lines were not molecular lines, and they were not ghosts of the strong lines
 
 *Analysis.*
 
-1. For each reading compute the share $s = \Delta\lambda/\lambda_\mathrm{H}$.
-2. Solve @eq:bhr-rm for the unknown mass. With $R_M/R_\mathrm{H} = 1/(1 - s)$ you get $m_\mathrm{e}/M = (1 - s)(1 + m_\mathrm{e}/m_\mathrm{p}) - 1$.
+1. For each reading compute the share $\epsilon = \Delta\lambda/\lambda_\mathrm{H}$.
+2. Solve @eq:bhr-rm for the unknown mass. With $R_M/R_\mathrm{H} = 1/(1 - \epsilon)$ you get $m_\mathrm{e}/M = (1 - \epsilon)(1 + m_\mathrm{e}/m_\mathrm{p}) - 1$.
 3. Compute $M/m_\mathrm{p}$ for each reading. Then find the mean, the standard deviation and the standard error of the mean.
 
 *Results.* The nine values of $M/m_\mathrm{p}$ are 2.035, 2.043, 2.053, 2.011, 1.900, 1.976, 2.039, 1.988 and 1.991. Their mean is 2.004, with the standard deviation 0.048 and the standard error 0.016. The nucleus has twice the mass of the proton. The modern ratio $m_\mathrm{d}/m_\mathrm{p} = 1.9990$ lies 0.3 standard errors from the mean. A nucleus of mass 3 would shift H-alpha by $\qty{0.238}{nm}$ instead of $\qty{0.179}{nm}$, far outside the data.

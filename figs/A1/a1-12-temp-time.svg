@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.23pt" height="209.84pt" viewBox="0 0 378.23 209.84">
 <!-- figure a1-12-temp-time from figs/A1/a1-12-temp-time.py, function temp_time; fig:bbg-temp-time -->
-<metadata id="m3-figure">{"name": "a1-12-temp-time", "source": "figs/A1/a1-12-temp-time.py", "function": "temp_time", "labels": ["fig:bbg-temp-time"], "sha256": "661acc2d7452adf9457291bac410ce2189c1ee089a29cec40b784ca936a4b493", "alt": "A graph on log scales of the temperature of the radiation, from a hundredth of a kelvin to 10 to the 10 K, against the time since the Big Bang, from 1 second to 13.8 billion years, with ticks at 1 second, 1 minute, 1 day, 1 year, 1000 years, 1 million years and 1 billion years. The temperature falls along a nearly straight line, a little more steeply after matter takes over. Dots on the line mark: helium forms at 3 minutes and 10 to the 9 K; matter equals radiation at 50 000 years; the light is set free at 370 000 years and 3000 K; the first stars at 200 million years; and today at 13.8 billion years and 2.73 K."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-temp-time", "source": "figs/A1/a1-12-temp-time.py", "function": "temp_time", "labels": ["fig:bbg-temp-time"], "sha256": "b2bf093caf96ee7601c895db39d799dcff55a4235ba3a7bdc40f80c70e3c87e0", "alt": "A graph on log scales of the temperature of the radiation, from a hundredth of a kelvin to 10 to the 10 K, against the time since the Big Bang, from 1 second to 13.8 billion years, with ticks at 1 second, 1 minute, 1 day, 1 year, 1000 years, 1 million years and 1 billion years. The temperature falls along a nearly straight line, a little more steeply after matter takes over. Dots on the line mark: helium forms at 3 minutes and 10 to the 9 K; matter equals radiation at 50 000 years; the light is set free at 370 000 years and 3000 K; the first stars at 200 million years; and today at 13.8 billion years and 2.73 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -426,27 +426,27 @@
 <use xlink:href="#glyph-3-0" x="334.857" y="106.003"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-26" x="273.463" y="148.64"/>
-<use xlink:href="#glyph-3-9" x="278.474" y="148.64"/>
-<use xlink:href="#glyph-3-2" x="281.802" y="148.64"/>
-<use xlink:href="#glyph-3-21" x="285.292" y="148.64"/>
+<use xlink:href="#glyph-3-26" x="259.346" y="148.64"/>
+<use xlink:href="#glyph-3-9" x="264.357" y="148.64"/>
+<use xlink:href="#glyph-3-2" x="267.686" y="148.64"/>
+<use xlink:href="#glyph-3-21" x="271.176" y="148.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="290.357" y="148.64"/>
-<use xlink:href="#glyph-3-21" x="293.847" y="148.64"/>
-<use xlink:href="#glyph-3-7" x="296.674" y="148.64"/>
-<use xlink:href="#glyph-3-9" x="300.764" y="148.64"/>
-<use xlink:href="#glyph-3-2" x="304.092" y="148.64"/>
+<use xlink:href="#glyph-3-2" x="276.24" y="148.64"/>
+<use xlink:href="#glyph-3-21" x="279.73" y="148.64"/>
+<use xlink:href="#glyph-3-7" x="282.558" y="148.64"/>
+<use xlink:href="#glyph-3-9" x="286.647" y="148.64"/>
+<use xlink:href="#glyph-3-2" x="289.976" y="148.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-27" x="277.418" y="160.884"/>
-<use xlink:href="#glyph-3-10" x="281.579" y="160.884"/>
-<use xlink:href="#glyph-3-10" x="285.74" y="160.884"/>
+<use xlink:href="#glyph-3-27" x="263.301" y="160.884"/>
+<use xlink:href="#glyph-3-10" x="267.462" y="160.884"/>
+<use xlink:href="#glyph-3-10" x="271.623" y="160.884"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="292.138" y="160.884"/>
-<use xlink:href="#glyph-3-8" x="299.645" y="160.884"/>
-<use xlink:href="#glyph-3-9" x="304.253" y="160.884"/>
+<use xlink:href="#glyph-3-11" x="278.021" y="160.884"/>
+<use xlink:href="#glyph-3-8" x="285.529" y="160.884"/>
+<use xlink:href="#glyph-3-9" x="290.137" y="160.884"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-21" x="321.243" y="168.382"/>

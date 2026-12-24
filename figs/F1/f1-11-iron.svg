@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.05pt" height="131.07pt" viewBox="0 0 274.05 131.07">
 <!-- figure f1-11-iron from figs/F1/f1-11-iron.py, function iron; fig:phe-iron -->
-<metadata id="m3-figure">{"name": "f1-11-iron", "source": "figs/F1/f1-11-iron.py", "function": "iron", "labels": ["fig:phe-iron"], "sha256": "8f9b9ba69ecee1153a52b8b3b655f1028738688015793011d071390d4f781759", "alt": "A chart with three rows, marked density, bulk modulus and speed of sound, and a log axis across from 0.1 to 10, marked estimate over measured value. A vertical line stands at 1, and a shaded band runs from a third to 3. The dot of the density is at 0.75, the dot of the bulk modulus at 0.26, just left of the band, and the dot of the speed of sound at 0.59."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-iron", "source": "figs/F1/f1-11-iron.py", "function": "iron", "labels": ["fig:phe-iron"], "sha256": "9c4accc608cc1c349ebb79be910ca297a0959204e4c9478693c0e33205f2b9a0", "alt": "A chart with three rows, marked density, bulk modulus and speed of sound, and a log axis across from 0.1 to 10, marked estimate over measured value. A vertical line stands at 1, and a shaded band runs from a third to 3. The dot of the density is at 0.75, the dot of the bulk modulus at 0.26, just left of the band, and the dot of the speed of sound at 0.59."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
