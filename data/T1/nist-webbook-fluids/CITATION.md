@@ -4,4 +4,12 @@ E. W. Lemmon, I. H. Bell, M. L. Huber and M. O. McLinden, "Thermophysical Proper
 
 The WebBook computes the values from the reference equation of state of each fluid; for isobutane it is the equation of Bücker and Wagner, Journal of Physical and Chemical Reference Data 35, 929-1019 (2006), and for water the IAPWS-95 formulation of W. Wagner and A. Pruß, Journal of Physical and Chemical Reference Data 31, 387-535 (2002), and for carbon dioxide the equation of R. Span and W. Wagner, Journal of Physical and Chemical Reference Data 25, 1509-1596 (1996).
 
+The uncertainty. The WebBook states it with each equation of state, below the table of results, and the extract has no column for it.
+
+- Water: 0.0001 % in the density of the liquid at 1 atm and 0.001 % at other liquid states up to 10 MPa, 0.05 % or less in the density of the vapour, 0.1 % in $c_p$ of the liquid and 0.2 % in $c_p$ of the vapour. On the line of saturation it is 0.025 % in the pressure, 0.0025 % in the density of the liquid and 0.1 % in the density of the vapour. It is larger near the critical point.
+- Carbon dioxide: 0.03 % to 0.05 % in the density up to 30 MPa and 523 K, and 0.15 % (vapour) to 1.5 % (liquid) in the heat capacity.
+- Nitrogen: 0.02 % in the density, 0.3 % in the heat capacity of the gas and up to 0.8 % in that of the liquid.
+- Helium: 0.03 % in the density between 200 K and 500 K and about 2 % in the heat capacity.
+- Isobutane: 0.02 % in the density below 340 K and 12 MPa, 0.1 % in the density of the vapour above 340 K, and 1 % to 2 % in the heat capacity.
+
 In the book: `refs/lemmon2026.yaml`, `refs/wagner2002.yaml` and `refs/span1996.yaml`. Used in T1, Chapter 4 (the two heat capacities of a gas, and the specific heat capacity of water), in T1, Chapter 9 (the vapour-compression cycle of an isobutane fridge), and in T1, Chapter 11 (the expansivity, the compressibility and the two heat capacities of water, and the entropy of water against the pressure), and in T1, Chapter 12 (the lines of saturation of water and of carbon dioxide, the slope of the vapour pressure and the latent heat).
