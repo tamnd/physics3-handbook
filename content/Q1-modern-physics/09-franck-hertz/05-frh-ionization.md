@@ -22,7 +22,7 @@ Sodium has 11 electrons, 10 of them in full shells. Guess its ionization energy 
 With full screening the outer electron sees the charge $e$, as in hydrogen. Bohr's model then gives $\qty{13.606}{eV}/3^2 = \qty{1.512}{eV}$, only 29 percent of the measured value. Write the energy instead as $E_\mathrm{i} = \qty{13.606}{eV} \times Z_\mathrm{eff}^2/n^2$ with $n = 3$. This gives $Z_\mathrm{eff} = 3\sqrt{5.13908/13.6057} = 1.844$: the screening is far from complete. With the Rydberg constant of sodium, $R_\mathrm{Na}hc = \qty{13.6054}{eV}$, and $Z_\mathrm{eff} = 1$, the same value gives $n^* = \sqrt{13.6054/5.13908} = 1.627$ and the quantum defect $3 - 1.627 = 1.373$. This is the defect of the ground level 3s in @tbl:bhr-sodium-defects.
 :::
 
-The outer electron of sodium does not stay outside the core. As Q2 shows, a 3s electron spends part of its time inside the full shells, where it feels more of the nuclear charge. This binds it more strongly than full screening would. The example puts that one fact in two forms, as a charge larger than 1 or as a whole number smaller than 3.
+The outer electron of sodium does not stay outside the core. As Q2 shows, a 3s electron spends part of its time inside the full shells, where it feels more of the nuclear charge. This binds it more strongly than full screening would. The example puts that one fact in two forms, as a charge larger than 1 or as an effective number $n^*$ smaller than 3.
 
 ## Excitation by light and by electrons
 
