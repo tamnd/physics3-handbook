@@ -38,7 +38,7 @@ def lg(v):
 
 @figure("b1-10-airmass", size=(4.8, 2.8), aspect="auto", alt=ALT)
 def airmass(c):
-    ph.plot_frame(c, 350, 1020, -4, 1.3, x=r"\lambda", xunit="nm", y=r"E_\lambda", yunit=r"W/(m^2 nm)",
+    ph.plot_frame(c, 350, 1020, -4, 1.3, x=r"\lambda", xunit="nm", y=r"E_\lambda", yunit=r"W/(m^2\,nm)",
                   xticks=[400, 500, 600, 700, 800, 900, 1000], yticks=[-4, -3, -2, -1, 0, 1],
                   yticklabels=[r"10^{-4}", r"10^{-3}", r"10^{-2}", r"10^{-1}", "1", "10"], grid=True)
     c.curve([(x, lg(v)) for x, v in ETR], color="ink", width=0.8, dash="dashed")

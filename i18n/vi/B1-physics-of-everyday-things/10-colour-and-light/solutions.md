@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/10-colour-and-light/solutions.md
-source_hash: "db0534d7"
+source_hash: "3948e492"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:col-refraction
 1. Theo @eq:rfr-snell, $\sin\theta_2 = \sin 30^\circ/1{,}50 = 0{,}333$, nên $\theta_2 = 19{,}5^\circ$.
 2. Theo @eq:rfr-apparent-depth, độ sâu thật bằng $n$ lần độ sâu trông thấy, $1{,}333 \times \qty{0.9}{m} = \qty{1.2}{m}$.
-3. Theo @eq:col-critical, $\sin\theta_\mathrm{c} = 1/1{,}50 = 0{,}667$, nên $\theta_\mathrm{c} = 41{,}8^\circ$. Góc này nhỏ hơn góc $48{,}6^\circ$ của nước, vì thuỷ tinh có chiết suất lớn hơn.
+3. Theo @eq:col-critical, $\sin\theta_\mathrm{c} = 1/1{,}50 = 0{,}667$, nên $\theta_\mathrm{c} = 41{,}8^\circ$. Góc này nhỏ hơn góc $48{,}6^\circ$ của nước, vì thủy tinh có chiết suất lớn hơn.
 :::
 
 ## Bài tập
@@ -49,7 +49,7 @@ $$ f_{400} = \frac{\const{c}}{\qty{400e-9}{m}} = \qty{7.49e14}{Hz} , \qquad f_{7
 :::
 
 ::: answer exr:col-sun-data
-(a) 2,069 và 1,422 $\mathrm{W/(m^2\,nm)}$. (b) 1,5595 và 1,2823; tỉ lệ 0,754 và 0,902. (c) Màu lam, do tán xạ. (d) 0,123; oxy hấp thụ ở đó.
+(a) 2,069 và 1,422 $\mathrm{W/(m^2\,nm)}$. (b) 1,5595 và 1,2823; tỉ lệ 0,754 và 0,902. (c) Màu lam, do tán xạ. (d) 0,123; ôxi hấp thụ ở đó.
 :::
 
 ::: solution exr:col-sun-data
@@ -123,7 +123,7 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 
 (b) Giờ màu đỏ mạnh gấp $0{,}67/0{,}093 = 7{,}2$ lần màu lam, so với ánh sáng lúc rời Mặt Trời.
 
-(c) Màu lục ở $\qty{550}{nm}$ lọt qua được $e^{-1{,}07} = 0{,}34$. Màu lam bị cắt nhiều nhất và màu lục mất một nửa, nên Mặt Trời trông màu cam. Nó chưa đỏ bằng lúc ở đường chân trời, khi @ex:col-sunset cho hệ số 1600.
+(c) Màu lục ở $\qty{550}{nm}$ lọt qua được $e^{-1{,}07} = 0{,}34$. Màu lam bị cắt nhiều nhất và màu lục mất khoảng hai phần ba, nên Mặt Trời trông màu cam. Nó chưa đỏ bằng lúc ở đường chân trời, khi @ex:col-sunset cho hệ số 1600.
 :::
 
 ::: answer exr:col-airliner
@@ -169,7 +169,7 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 
 (b) Con cá thấy con chim theo tia sáng trong nước, lệch $\qty{40.5}{°}$ so với phương thẳng đứng. Tức là $90^\circ - 40{,}5^\circ = 49{,}5^\circ$ trên đường chân trời. Trong không khí, con chim chỉ cao $90^\circ - 60^\circ = 30^\circ$ trên đường đó, nên cá thấy chim cao hơn thực tế.
 
-(c) Mép của cửa sổ là chỗ các tia từ đường chân trời đi xuống dưới góc giới hạn, $\qty{48.6}{°}$. Bán kính của nó là $\qty{1.0}{m} \times \tan 48{,}6^\circ = \qty{1.13}{m}$.
+(c) Mép của ô cửa là chỗ các tia từ đường chân trời đi xuống dưới góc giới hạn, $\qty{48.6}{°}$. Bán kính của nó là $\qty{1.0}{m} \times \tan 48{,}6^\circ = \qty{1.13}{m}$.
 :::
 
 ::: answer exr:col-prism-data
@@ -193,7 +193,7 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 
 (b) Tia sáng gặp thành sợi dưới góc $\qty{85}{°}$, lớn hơn góc giới hạn, nên nó bị phản xạ toàn phần và ở lại trong lõi.
 
-(c) Một thành thuỷ tinh trần trong không khí sẽ để thoát ánh sáng ở bất cứ chỗ nào bụi, nước hay ngón tay chạm vào. Có lớp vỏ bọc, thành phản xạ nằm bên trong thuỷ tinh, kín khỏi tất cả những thứ đó. Bước nhảy nhỏ của chiết suất cũng chỉ giữ lại các tia chạy gần như dọc theo sợi. Các tia này đi những quãng đường gần như bằng nhau, nên một chớp sáng ngắn vẫn ngắn sau một sợi dài.
+(c) Một thành thủy tinh trần trong không khí sẽ để thoát ánh sáng ở bất cứ chỗ nào bụi, nước hay ngón tay chạm vào. Có lớp vỏ bọc, thành phản xạ nằm bên trong thủy tinh, kín khỏi tất cả những thứ đó. Bước nhảy nhỏ của chiết suất cũng chỉ giữ lại các tia chạy gần như dọc theo sợi. Các tia này đi những quãng đường gần như bằng nhau, nên một chớp sáng ngắn vẫn ngắn sau một sợi dài.
 :::
 
 ::: answer exr:col-diamond

@@ -32,7 +32,7 @@ def opening(c):
     c.region(arc(42.4) + arc(40.6)[::-1], color="accent", k=0.6)
     c.region(arc(53.6) + arc(50.4)[::-1], color="accent", k=0.75)
     c.segment((-62, 0), (62, 0), color="ink", width=1.0)
-    c.text((60, 0), "horizon", pos="above left")
+    c.text((60, 0), "horizon", pos="below left")
     c.circle(O, 2.2, color="ink", fill="ink")
     c.text((O[0] + 3, O[1]), "shadow of your head, antisolar point", pos="right")
     a42 = math.radians(120)

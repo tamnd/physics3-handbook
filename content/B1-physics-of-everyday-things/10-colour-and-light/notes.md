@@ -9,7 +9,7 @@ title: Notes
 
 **Young and three kinds of sensor.** In 1802 Thomas Young argued that the retina cannot hold a separate sensor for every colour. He proposed only three kinds, each tuned to one main colour, and every colour we see would be a mix of their three signals [@young1802]. The three cones of @sec:col-light-and-colour were measured more than 150 years later. Their curves in @fig:col-cones are those of the CIE of 2006 [@cie2006].
 
-**Rayleigh and the blue sky.** In 1871 the young John William Strutt, later Lord Rayleigh, worked out how a particle much smaller than the wavelength scatters light [@rayleigh1871]. The scattered power came out as one over the fourth power of the wavelength, and the light scattered at a right angle came out polarised. He first thought of fine dust in the air. Later work showed that the molecules of the air themselves do the scattering, as in @sec:col-scattering.
+**Rayleigh and the blue sky.** In 1871 John William Strutt, later Lord Rayleigh, worked out how a particle much smaller than the wavelength scatters light [@rayleigh1871]. The scattered power came out as one over the fourth power of the wavelength, and the light scattered at a right angle came out polarised. He first thought of fine dust in the air. Later work showed that the molecules of the air themselves do the scattering, as in @sec:col-scattering.
 :::
 
 ## Sources and further reading
@@ -36,7 +36,7 @@ title: Notes
 
 - **Screens and cameras.** A phone screen makes every colour from three kinds of light, red, green and blue. It works because the eye has only three kinds of cone, as metamers show.
 - **Matching paint.** A shop that mixes paint measures the spectrum of a sample and finds a mix that gives the same three cone responses. Two such paints can still look different under another lamp, because their spectra differ.
-- **Sunglasses.** Polarising sunglasses block light that swings sideways. They darken the glare from water and roads, and the blue sky \qty{90}{°} from the Sun.
+- **Sunglasses.** Polarising sunglasses block light that swings sideways. They darken the glare from water and roads, and the blue sky $\qty{90}{°}$ from the Sun.
 - **Optical fibres.** A glass fibre carries light for many kilometres by total internal reflection. Most of the data of the internet travel this way.
 - **Solar power.** Engineers rate solar panels with the standard spectrum at the ground, the global curve of `solar-g173`. Its total is close to $\qty{1000}{W/m^2}$.
 - **Measuring the index.** A refractometer measures the critical angle at a thin layer of liquid. From it, the tool finds the sugar in fruit juice or the salt in sea water.
@@ -46,7 +46,7 @@ title: Notes
 - A friend says the sky is blue because it reflects the sea. What would you ask to test the idea?
 - Why is the sky on the Moon black even at noon?
 - Why does smoke from a cigarette look blue against a dark wall, while the smoke that a person breathes out looks white?
-- A swimmer under water looks up and sees the whole sky in a round window. What does he see outside the window?
+- A swimmer under water looks up and sees the whole sky in a round window. What can the swimmer see outside the window?
 - Two shirts look the same colour in the shop and different in daylight. How can that happen?
 - Why does a diamond sparkle more than a piece of glass of the same shape?
 

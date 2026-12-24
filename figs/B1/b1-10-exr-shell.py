@@ -37,7 +37,7 @@ def shell(c):
     c.label((B[0] / 2, B[1] / 2), "R + H", pos="right")
     c.segment(A, B, color="accent", width=1.3)
     c.label(((A[0] + B[0]) / 2, (A[1] + B[1]) / 2), "s", pos="below right")
-    c.point(A, "A", pos="left")
+    c.point(A, "A", pos="below left")
     c.point(B, "B", pos="right")
     c.angle(A, B, (0, R + 1.5), label="z", r=16)
     c.view(-3.9, 3.9, -0.4, R + 1.6)

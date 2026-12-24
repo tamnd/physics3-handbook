@@ -36,7 +36,7 @@ ALT = ("A graph of the power of sunlight on each square metre for each nanometre
 
 @figure("b1-10-sun", size=(5.0, 2.9), aspect="auto", alt=ALT)
 def sun(c):
-    ph.plot_frame(c, 280, 1230, 0, 2.35, x=r"\lambda", xunit="nm", y=r"E_\lambda", yunit=r"W/(m^2 nm)",
+    ph.plot_frame(c, 280, 1230, 0, 2.35, x=r"\lambda", xunit="nm", y=r"E_\lambda", yunit=r"W/(m^2\,nm)",
                   xticks=[300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200], yticks=[0, 0.5, 1, 1.5, 2],
                   yticklabels=["0", "0.5", "1", "1.5", "2"], grid=False)
     c.region([(380, 0), (750, 0), (750, 2.3), (380, 2.3)], color="muted", k=0.85)

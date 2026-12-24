@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="176.56pt" viewBox="0 0 370.9 176.56">
 <!-- figure b1-10-opening from figs/B1/b1-10-opening.py, function opening; fig:col-opening -->
-<metadata id="m3-figure">{"name": "b1-10-opening", "source": "figs/B1/b1-10-opening.py", "function": "opening", "labels": ["fig:col-opening"], "sha256": "97987efe31e170a5a9a1728d5b104e1f28dfdbd52c9e34ab6360c80dff3415e7", "alt": "A view of the sky above a horizontal line labelled horizon. Below the line, in the middle, a small dark head shape is labelled shadow of your head, antisolar point. Two arcs of circles centred on it rise above the horizon. The inner arc is a wide band labelled 42° with red on its outer edge and violet on its inner edge. The outer, thinner arc is labelled 51° with red on its inner edge and violet on its outer edge. The sky between the two arcs is shaded darker and labelled dark band. Arrows from the antisolar point reach each arc. A note says the Sun is behind you, 15° up."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-opening", "source": "figs/B1/b1-10-opening.py", "function": "opening", "labels": ["fig:col-opening"], "sha256": "7a134f981e2d6d3c9d10d0a43d1522241099e7cfe2305a482b93676062c424d4", "alt": "A view of the sky above a horizontal line labelled horizon. Below the line, in the middle, a small dark head shape is labelled shadow of your head, antisolar point. Two arcs of circles centred on it rise above the horizon. The inner arc is a wide band labelled 42° with red on its outer edge and violet on its inner edge. The outer, thinner arc is labelled 51° with red on its inner edge and violet on its outer edge. The sky between the two arcs is shaded darker and labelled dark band. Arrows from the antisolar point reach each arc. A note says the Sun is behind you, 15° up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,13 +112,13 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 187.2 -157.16 L 253.48 -32.49 " transform="matrix(0.998, 0, 0, -0.998, -1.334, 2.555)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.468, -0.881, -0.881, -0.468, 250.64, 36.613)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="324.983" y="113.231"/>
-<use xlink:href="#glyph-0-1" x="329.795" y="113.231"/>
-<use xlink:href="#glyph-0-2" x="334.303" y="113.231"/>
-<use xlink:href="#glyph-0-3" x="337.63" y="113.231"/>
-<use xlink:href="#glyph-0-4" x="340.054" y="113.231"/>
-<use xlink:href="#glyph-0-1" x="343.846" y="113.231"/>
-<use xlink:href="#glyph-0-5" x="348.354" y="113.231"/>
+<use xlink:href="#glyph-0-0" x="324.983" y="126.053"/>
+<use xlink:href="#glyph-0-1" x="329.795" y="126.053"/>
+<use xlink:href="#glyph-0-2" x="334.303" y="126.053"/>
+<use xlink:href="#glyph-0-3" x="337.63" y="126.053"/>
+<use xlink:href="#glyph-0-4" x="340.054" y="126.053"/>
+<use xlink:href="#glyph-0-1" x="343.846" y="126.053"/>
+<use xlink:href="#glyph-0-5" x="348.354" y="126.053"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="197.837" y="161.394"/>

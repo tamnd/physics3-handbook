@@ -41,7 +41,7 @@ $$ P = P_0\,e^{-\tau m} . $$ {#eq:col-extinction}
 $$ \tau(\lambda) = 0.1 \times \left(\frac{\qty{550}{nm}}{\lambda}\right)^4 . $$ {#eq:col-tau}
 Công thức này cho 0,22 ở $\qty{450}{nm}$ và 0,038 ở $\qty{700}{nm}$.
 
-Với Mặt Trời ở cao trên trời, cách thiên đỉnh một góc $z$, quãng đường dài hơn quãng đường thẳng đứng theo hệ số $m = 1/\cos z$. Ở $z = \qty{60}{°}$, ánh sáng đi qua hai khối khí quyển. Gần đường chân trời quy tắc này không còn đúng, vì nó sẽ làm quãng đường dài vô tận. Trái Đất tròn, nên quãng đường vẫn hữu hạn. Hãy hình dung không khí như một lớp vỏ có mật độ đều và độ cao $H = \qty{8}{km}$ trên một Trái Đất bán kính $R = \const{R_E_mean}$. Hình học của hai đường tròn cho
+Với Mặt Trời ở cao trên trời, cách thiên đỉnh một góc $z$, quãng đường dài hơn quãng đường thẳng đứng theo hệ số $m = 1/\cos z$. Ở $z = \qty{60}{°}$, ánh sáng đi qua hai khối khí quyển. Gần đường chân trời quy tắc này không còn đúng, vì nó sẽ làm quãng đường dài vô tận. Trái Đất tròn, nên quãng đường vẫn hữu hạn. Hãy hình dung không khí như một lớp vỏ có khối lượng riêng đều và độ cao $H = \qty{8}{km}$ trên một Trái Đất bán kính $R = \const{R_E_mean}$. Hình học của hai đường tròn cho
 $$ m = \sqrt{\left(\frac{R}{H}\cos z\right)^2 + \frac{2R}{H} + 1} - \frac{R}{H}\cos z . $$ {#eq:col-air-mass}
 Với $z = 0$ biểu thức này bằng 1. Với Mặt Trời ở đường chân trời, $z = \qty{90}{°}$, nó bằng $\sqrt{2R/H + 1} = 39{,}9$. Khi đó ánh sáng đi qua $\qty{319}{km}$ của lớp vỏ, so với $\qty{8}{km}$ lúc trưa. @fig:col-paths vẽ hai quãng đường ấy. Không khí thật loãng dần theo độ cao, và các bảng tính cho một khí quyển thật cho 38 ở đường chân trời [@kasten1989], gần với mô hình.
 

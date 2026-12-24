@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.72pt" height="193.53pt" viewBox="0 0 342.72 193.53">
 <!-- figure b1-10-airmass from figs/B1/b1-10-airmass.py, function airmass; fig:col-airmass -->
-<metadata id="m3-figure">{"name": "b1-10-airmass", "source": "figs/B1/b1-10-airmass.py", "function": "airmass", "labels": ["fig:col-airmass"], "sha256": "34cbdbdc448553d54047bfa751d5509b1cf178a41303f2c4f0bfe187c259de28", "alt": "A graph with a logarithmic vertical axis, from ten to the minus four to ten, of the power of sunlight for each nanometre, against the wavelength from 350 to 1000 nanometres. The dashed curve labelled above the air runs between about 1 and 2, and falls to about 0.75 at 1000. The curve labelled m = 1 lies just under it, about a third lower at the violet end. The curve labelled m = 40 starts at the bottom of the graph near 440 nanometres, rises steeply, and levels off above 800 nanometres at a little over half of the curve above the air."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-airmass", "source": "figs/B1/b1-10-airmass.py", "function": "airmass", "labels": ["fig:col-airmass"], "sha256": "a0aaaadebb92f253d65291475cf80879ad9fbff2195876cfe3630a63ea3d525a", "alt": "A graph with a logarithmic vertical axis, from ten to the minus four to ten, of the power of sunlight for each nanometre, against the wavelength from 350 to 1000 nanometres. The dashed curve labelled above the air runs between about 1 and 2, and falls to about 0.75 at 1000. The curve labelled m = 1 lies just under it, about a third lower at the violet end. The curve labelled m = 40 starts at the bottom of the graph near 440 nanometres, rises steeply, and levels off above 800 nanometres at a little over half of the curve above the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -266,12 +266,12 @@
 <use xlink:href="#glyph-4-0" x="65.715" y="7.12"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="68.985" y="10.475"/>
-<use xlink:href="#glyph-3-1" x="73.833" y="10.475"/>
+<use xlink:href="#glyph-3-0" x="70.476" y="10.475"/>
+<use xlink:href="#glyph-3-1" x="75.324" y="10.475"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="80.899" y="10.475"/>
-<use xlink:href="#glyph-2-2" x="84.084" y="10.475"/>
+<use xlink:href="#glyph-2-2" x="82.39" y="10.475"/>
+<use xlink:href="#glyph-2-2" x="85.575" y="10.475"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 85.71 32.7 L 37.37 32.7 C 36.82 32.7 36.38 33.14 36.38 33.69 L 36.38 41.04 C 36.38 41.58 36.82 42.03 37.37 42.03 L 85.71 42.03 C 86.27 42.03 86.71 41.58 86.71 41.04 L 86.71 33.69 C 86.71 33.14 86.27 32.7 85.71 32.7 Z M 85.71 32.7 "/>
 <g fill="#1f2328">

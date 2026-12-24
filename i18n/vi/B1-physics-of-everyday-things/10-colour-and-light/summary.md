@@ -26,7 +26,7 @@ reviewed_by: ""
 
 - Ánh sáng đi chậm hơn trong nước, theo thừa số $n = 1{,}333$. Ở một mặt phân cách, nó lệch theo định luật khúc xạ, $n_1\sin\theta_1 = n_2\sin\theta_2$ (@eq:rfr-snell). Một tia trong không khí ở góc $\qty{50}{°}$ đi tiếp trong nước ở góc $\qty{35.1}{°}$.
 - Nhìn từ trên xuống, nước trông nông hơn theo thừa số $1/n$, ba phần tư. Cũng sự lệch đó làm một đồng xu khuất trong cốc hiện ra trở lại.
-- Chiết suất của nước giảm từ 1,3436 ở $\qty{400}{nm}$ xuống 1,3305 ở $\qty{700}{nm}$. Sự tán sắc này làm ánh sáng tím lệch nhiều hơn ánh sáng đỏ. Một lăng kính thuỷ tinh trải các màu trên khoảng $\qty{1.5}{°}$.
+- Chiết suất của nước giảm từ 1,3436 ở $\qty{400}{nm}$ xuống 1,3305 ở $\qty{700}{nm}$. Sự tán sắc này làm ánh sáng tím lệch nhiều hơn ánh sáng đỏ. Một lăng kính thủy tinh trải các màu trên khoảng $\qty{1.5}{°}$.
 - Ánh sáng tìm cách rời khỏi nước ở góc lớn hơn góc giới hạn, $\sin\theta_\mathrm{c} = 1/n$ (@eq:col-critical), bị phản xạ trở lại hoàn toàn. Với nước $\theta_\mathrm{c} = \qty{48.6}{°}$, nên một người bơi thấy cả bầu trời trong một hình nón $\qty{97.2}{°}$.
 
 ## Đại lượng
@@ -55,7 +55,7 @@ reviewed_by: ""
 | $\tau$ | độ sâu quang học của không khí theo phương thẳng đứng | @sec:col-scattering |
 | $m$ | khối khí quyển, quãng đường qua không khí tính theo bội số của quãng đường thẳng đứng | @sec:col-scattering |
 | $z$ | góc của Mặt Trời tính từ điểm thiên đỉnh | @sec:col-scattering |
-| $H$ | chiều cao của một lớp vỏ không khí có mật độ đều | @sec:col-scattering |
+| $H$ | chiều cao của một lớp vỏ không khí có khối lượng riêng đều | @sec:col-scattering |
 | $R$ | bán kính Trái Đất | @sec:col-scattering |
 | $\gamma$ | góc tính từ Mặt Trời | @sec:col-scattering |
 | $n$ | chiết suất | @sec:col-refraction |

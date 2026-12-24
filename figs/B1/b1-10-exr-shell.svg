@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.7pt" height="165.73pt" viewBox="0 0 255.7 165.73">
 <!-- figure b1-10-exr-shell from figs/B1/b1-10-exr-shell.py, function shell; fig:col-exr-shell -->
-<metadata id="m3-figure">{"name": "b1-10-exr-shell", "source": "figs/B1/b1-10-exr-shell.py", "function": "shell", "labels": ["fig:col-exr-shell"], "sha256": "403c558440b926984dd64aa8b39cd2e3d043538ec0a5b997d52b8dd8392f4789", "alt": "Two arcs of circles about a centre O at the bottom: the inner arc is the ground and the outer arc the top of the air. A point A sits on top of the inner arc. A line from O to A is labelled R and continues up as a dashed line. A line from A goes up to the right and meets the outer arc at B; it is labelled s, and the angle between it and the dashed line is labelled z. A line from O to B is labelled R + H."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-exr-shell", "source": "figs/B1/b1-10-exr-shell.py", "function": "shell", "labels": ["fig:col-exr-shell"], "sha256": "95040f1afca20cecf0902b14f820a21dcaf0d1b6acb9e01ef8ac0c131b03958b", "alt": "Two arcs of circles about a centre O at the bottom: the inner arc is the ground and the outer arc the top of the air. A point A sits on top of the inner arc. A line from O to A is labelled R and continues up as a dashed line. A line from A goes up to the right and meets the outer arc at B; it is labelled s, and the angle between it and the dashed line is labelled z. A line from O to B is labelled R + H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -68,7 +68,7 @@
 <use xlink:href="#glyph-0-5" x="152.345" y="48.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="116.435" y="56.801"/>
+<use xlink:href="#glyph-0-6" x="117.398" y="63.767"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="175.495" y="32.017"/>

@@ -119,7 +119,7 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 
 (b) The red is now $0.67/0.093 = 7.2$ times stronger than the blue, against the light that left the Sun.
 
-(c) Green at $\qty{550}{nm}$ gets $e^{-1.07} = 0.34$ through. The blue is cut most and the green by half, so the Sun looks orange. It is not yet as red as on the horizon, where @ex:col-sunset gave a factor of 1600.
+(c) Green at $\qty{550}{nm}$ gets $e^{-1.07} = 0.34$ through. The blue is cut most, and the green by two thirds, so the Sun looks orange. It is not yet as red as on the horizon, where @ex:col-sunset gave a factor of 1600.
 :::
 
 ::: answer exr:col-airliner
@@ -153,7 +153,7 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 ::: solution exr:col-pool
 (a) By @eq:rfr-apparent-depth the depth seems divided by $n$, so the true depth is $1.333 \times \qty{1.2}{m} = \qty{1.6}{m}$.
 
-(b) The water has a depth of $\qty{1.6}{m}$ and the child $\qty{1.4}{m}$ tall. The head would be $\qty{0.2}{m}$ under the surface. The pool looks shallow enough to stand in, but it is not.
+(b) The water has a depth of $\qty{1.6}{m}$, and the child is $\qty{1.4}{m}$ tall. The head would be $\qty{0.2}{m}$ under the surface. The pool looks shallow enough to stand in, but it is not.
 :::
 
 ::: answer exr:col-fish
