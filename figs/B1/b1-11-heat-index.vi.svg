@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.08pt" height="207.51pt" viewBox="0 0 325.08 207.51">
 <!-- figure b1-11-heat-index from figs/B1/b1-11-heat-index.py, function heat; fig:wth-heat-index -->
-<metadata id="m3-figure">{"name": "b1-11-heat-index", "source": "figs/B1/b1-11-heat-index.py", "function": "heat", "labels": ["fig:wth-heat-index"], "sha256": "31d316e4b9c02f2247d0bb01dcc901822a0de65d3f463258574eb6f20c32b486", "sidecar": "12d5e6e344d053af63beb91b641aa6662ccb57e6d7feb826d9e1db9a2bf26295", "alt": "A graph of the heat index in degrees Celsius, from 25 to 65, against the air temperature from 27 to 38. A dashed straight line shows heat index equal to temperature. Three curves rise above it, labelled 40, 60 and 80 percent; the higher the humidity, the steeper the curve. The 80 percent curve leaves the top of the graph near 36 degrees. A dot at 34 degrees and 41 is labelled 13:00."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-heat-index", "source": "figs/B1/b1-11-heat-index.py", "function": "heat", "labels": ["fig:wth-heat-index"], "sha256": "31d316e4b9c02f2247d0bb01dcc901822a0de65d3f463258574eb6f20c32b486", "sidecar": "8ad5999809744189d9726dee4bf7d507b0967fa4d6557861d3ae50dfaf1400c6", "alt": "A graph of the heat index in degrees Celsius, from 25 to 65, against the air temperature from 27 to 38. A dashed straight line shows heat index equal to temperature. Three curves rise above it, labelled 40, 60 and 80 percent; the higher the humidity, the steeper the curve. The 80 percent curve leaves the top of the graph near 36 degrees. A dot at 34 degrees and 41 is labelled 13:00."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

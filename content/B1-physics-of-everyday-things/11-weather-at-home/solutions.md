@@ -39,7 +39,7 @@ title: Solutions
 (a) At $T = \qty{291.15}{K}$,
 $$ H = \frac{RT}{Mg} = \frac{\const{R} \times \qty{291.15}{K}}{\qty{0.02896}{kg/mol} \times \qty{9.807}{m/s^2}} = \qty{8520}{m} . $$
 
-(b) By @eq:wth-sea-level, $p_0 = \qty{850}{hPa} \times e^{1500/8520} = \qty{850}{hPa} \times 1.192 = \qty{1014}{hPa}$. That is a normal reading for a calm day.
+(b) By @eq:wth-sea-level, $p_0 = \qty{850}{hPa} \times e^{1500/8520} = \qty{850}{hPa} \times 1.1925 = \qty{1014}{hPa}$. That is a normal reading for a calm day.
 
 (c) The column above Đà Lạt presses with $\qty{850}{hPa}$ out of $\qty{1014}{hPa}$. So $1 - 850/1014 = 0.16$ of the air, $16\,\%$, lies below the town.
 :::
@@ -200,7 +200,7 @@ $$ \rho_\mathrm{v} = \frac{p_\mathrm{v}M_\mathrm{w}}{RT} = \frac{\qty{2966}{Pa} 
 (a) From $\gamma = c_p/c_V$, $c_V = c_p/\gamma$. Then $c_p - c_p/\gamma = R/M$, so $c_p(\gamma - 1)/\gamma = R/M$ and
 $$ c_p = \frac{\gamma}{\gamma - 1}\,\frac{R}{M} = 3.5 \times \frac{\const{R}}{\qty{0.02896}{kg/mol}} = \qty{1005}{J/(kg.K)} . $$
 
-(b) For argon $\gamma/(\gamma - 1) = 2.5$, so $c_p = 2.5 \times \const{R}/\qty{0.03995}{kg/mol} = \qty{520}{J/(kg.K)}$. By @eq:wth-dry-lapse, $\Gamma_\mathrm{d} = \qty{9.807}{m/s^2}/\qty{520}{J/(kg.K)} = \qty{18.8}{K/km}$.
+(b) For argon $\gamma/(\gamma - 1) = 2.5$, so $c_p = 2.5 \times \const{R}/\qty{0.03995}{kg/mol} = \qty{520.3}{J/(kg.K)}$. By @eq:wth-dry-lapse, $\Gamma_\mathrm{d} = \qty{9.807}{m/s^2}/\qty{520.3}{J/(kg.K)} = \qty{18.8}{K/km}$.
 
 (c) The energy to lift a mole by one metre is $Mg$, so a heavier mole costs more. Each mole of gas stores heat in the motion of its particles. A molecule of air also spins about two axes. So at constant pressure a mole of air takes up $7R/2$ for each kelvin, and a mole of argon $5R/2$. Argon pays more energy for each metre and has less heat to pay it with, so its temperature falls faster.
 :::

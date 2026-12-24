@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/11-weather-at-home/solutions.md
-source_hash: "71dcabd6"
+source_hash: "cea3487a"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ reviewed_by: ""
 (a) Ở $T = \qty{291.15}{K}$,
 $$ H = \frac{RT}{Mg} = \frac{\const{R} \times \qty{291.15}{K}}{\qty{0.02896}{kg/mol} \times \qty{9.807}{m/s^2}} = \qty{8520}{m} . $$
 
-(b) Theo @eq:wth-sea-level, $p_0 = \qty{850}{hPa} \times e^{1500/8520} = \qty{850}{hPa} \times 1{,}192 = \qty{1014}{hPa}$. Đó là một số đọc bình thường của một ngày yên tĩnh.
+(b) Theo @eq:wth-sea-level, $p_0 = \qty{850}{hPa} \times e^{1500/8520} = \qty{850}{hPa} \times 1{,}1925 = \qty{1014}{hPa}$. Đó là một số đọc bình thường của một ngày yên tĩnh.
 
 (c) Cột khí phía trên Đà Lạt ép với $\qty{850}{hPa}$ trong tổng số $\qty{1014}{hPa}$. Vậy $1 - 850/1014 = 0{,}16$ lượng không khí, tức $16\,\%$, nằm thấp hơn thành phố.
 :::
@@ -204,7 +204,7 @@ $$ \rho_\mathrm{v} = \frac{p_\mathrm{v}M_\mathrm{w}}{RT} = \frac{\qty{2966}{Pa} 
 (a) Từ $\gamma = c_p/c_V$, ta có $c_V = c_p/\gamma$. Khi đó $c_p - c_p/\gamma = R/M$, nên $c_p(\gamma - 1)/\gamma = R/M$ và
 $$ c_p = \frac{\gamma}{\gamma - 1}\,\frac{R}{M} = 3.5 \times \frac{\const{R}}{\qty{0.02896}{kg/mol}} = \qty{1005}{J/(kg.K)} . $$
 
-(b) Với argon, $\gamma/(\gamma - 1) = 2{,}5$, nên $c_p = 2{,}5 \times \const{R}/\qty{0.03995}{kg/mol} = \qty{520}{J/(kg.K)}$. Theo @eq:wth-dry-lapse, $\Gamma_\mathrm{d} = \qty{9.807}{m/s^2}/\qty{520}{J/(kg.K)} = \qty{18.8}{K/km}$.
+(b) Với argon, $\gamma/(\gamma - 1) = 2{,}5$, nên $c_p = 2{,}5 \times \const{R}/\qty{0.03995}{kg/mol} = \qty{520.3}{J/(kg.K)}$. Theo @eq:wth-dry-lapse, $\Gamma_\mathrm{d} = \qty{9.807}{m/s^2}/\qty{520.3}{J/(kg.K)} = \qty{18.8}{K/km}$.
 
 (c) Năng lượng để nâng một mol lên một mét là $Mg$, nên một mol nặng hơn tốn nhiều năng lượng hơn. Mỗi mol khí tích trữ nhiệt trong chuyển động của các hạt của nó. Một phân tử không khí còn quay quanh hai trục. Vậy ở áp suất không đổi, một mol không khí nhận $7R/2$ cho mỗi kelvin, còn một mol argon nhận $5R/2$. Argon phải trả nhiều năng lượng hơn cho mỗi mét và có ít nhiệt hơn để trả, nên nhiệt độ của nó giảm nhanh hơn.
 :::
