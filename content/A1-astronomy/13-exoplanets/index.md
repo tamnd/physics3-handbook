@@ -3,7 +3,7 @@ title: Planets of other stars
 ---
 
 ::: figure fig:exo-opening {fig=a1-13-opening width=1}
-Top: the light of the star HD 209458 over 25 days, as the TESS satellite recorded it, with the planet HD 209458 b passing in front of it every 3.52 days. Bottom: all the dips folded onto one period. Each dot is the mean of 30 minutes of data. Data: TESS, from MAST [@ricker2015].
+Top: the light of the star HD 209458 over 28 days, as the TESS satellite recorded it, with the planet HD 209458 b passing in front of it every 3.52 days. Bottom: all the dips folded onto one period. Each dot is the mean of 30 minutes of data. Data: TESS, from MAST [@ricker2015].
 :::
 
 For most of history, nobody knew whether the Sun was the only star with planets. Philosophers had guessed for centuries that the stars have worlds of their own. Yet a planet shines only by the light it reflects, and it sits close to a star a billion times brighter. Until 1992 no planet of another star had been confirmed.
