@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-01-cost.py in Vietnamese.
+'$\text{passes}$': '$\text{số lần lặp}$'
+'$\text{time of a call}\;(\mathrm{ns})$': '$\text{thời gian một lời gọi}\;(\mathrm{ns})$'
+'4.66 ns per pass': '4,66 ns mỗi lần lặp'
+'A graph with logarithmic scales of the time of one call, from 10 ns to 1 ms, against the number of passes of the loop, from 10 to 100000. Three dots stand at each of 21, 203, 2021 and 20197 passes, close together, most spread at 21 passes. A straight line rising to the right, labelled 4.66 ns per pass, runs through the lowest dot at 20197 passes and close to the others.': 'Một đồ thị với các thang lôgarit, biểu diễn thời gian của một lời gọi, từ 10 ns đến 1 ms, theo số lần lặp của vòng lặp, từ 10 đến 100000. Ba chấm đứng ở mỗi giá trị 21, 203, 2021 và 20197 lần lặp, sát nhau, phân tán nhiều nhất ở 21 lần lặp. Một đường thẳng đi lên về bên phải, ghi 4,66 ns mỗi lần lặp, đi qua chấm thấp nhất ở 20197 lần lặp và gần các chấm khác.'

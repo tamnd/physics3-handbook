@@ -20,7 +20,10 @@ After this chapter you can:
 - write functions, loops and slices, step a fall by Euler's method with a stated order of the updates, and find where the steps meet the ground;
 - give two physical units two Go types, so that the compiler refuses to add them;
 - split a program into a package and a command, return errors as values, read flags and write a table in CSV;
-- test a function against an exact result, choose the tolerance from the error of the method, test many cases from one table, and measure the order of a method by halving its step.
+- test a function against an exact result, choose the tolerance from the error of the method, test many cases from one table, and measure the order of a method by halving its step;
+- find a fault with a print line or a debugger, keep it out with a regression test, and use `go vet` and a benchmark;
+- keep code in git, read a difference, find the commit that broke a test by bisection, and record what a run needs to be repeated;
+- time a fall with the accelerometer of a phone and a tested function, and compare it with $\sqrt{2h/g}$ within its uncertainty.
 
 ## Are you ready?
 

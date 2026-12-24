@@ -26,8 +26,8 @@ ALT = ("(a) A graph of height against time. A smooth curve falls from 20 m and m
 
 @figure("f5-01-euler-steps", size=(FULL, 2.3), panels=2, share=False, alt=ALT)
 def euler_steps(a, b):
-    f = ph.Frame(a, (0, 2.5), (-1, 22), box=(0, 0, 2.3, 1.7))
-    f.axes("t", "y", "s", "m", xticks=[0, 0.5, 1, 1.5, 2, 2.5], yticks=[0, 5, 10, 15, 20], grid=False, xat=-1)
+    f = ph.Frame(a, (0, 2.5), (-3, 22), box=(0, 0, 2.3, 1.7))
+    f.axes("t", "y", "s", "m", xticks=[0, 0.5, 1, 1.5, 2, 2.5], yticks=[0, 5, 10, 15, 20], grid=False, xat=-3)
     a.segment(f(0, 0), f(2.5, 0), color="muted", width=style.CONSTR)
     f.curve(lambda t: H - G * t * t / 2, 0, T20, color="accent")
     xs = [s[0] for s in ABOVE] + [TL]
