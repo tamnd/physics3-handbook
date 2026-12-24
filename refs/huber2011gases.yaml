@@ -1,0 +1,12 @@
+key: huber2011gases
+type: chapter
+authors: [Marcia L. Huber, Allan H. Harvey]
+title: Thermal Conductivity of Gases
+booktitle: CRC Handbook of Chemistry and Physics, 92nd edition
+publisher: CRC Press
+address: Boca Raton
+year: 2011
+url: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=907540
+accessed: 2026-12-24
+open: true
+note: "The table gives the thermal conductivity of air as 18.5, 26.4 and 33.5 mW/(m K) at 200 K, 300 K and 400 K, with uncertainties generally below 3 percent. The back matter of T1 interpolates 25.9 mW/(m K) at 293.15 K."

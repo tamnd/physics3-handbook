@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-13-depth.py in Vietnamese.
+'Earth': 'Trái Đất'
+'Neptune': 'Sao Hải Vương'
+'Jupiter': 'Sao Mộc'
+'slope 2': 'hệ số góc 2'
+'A graph of the transit depth against the ratio of the radius of the planet to that of the star, both on logarithmic axes, the ratio from 0.003 to 0.3 and the depth from 10 to the minus 5 to 10 to the minus 1. A straight line of slope 2 rises across the graph. Three dots on it mark the Earth at a ratio of 0.009 and a depth of 84 parts in a million, Neptune at 0.035 and 0.13 percent, and Jupiter at 0.10 and 1 percent.': 'Đồ thị độ sâu của lần đi qua theo tỉ số bán kính hành tinh với bán kính sao, cả hai trục đều logarit, tỉ số từ 0,003 đến 0,3 và độ sâu từ 10 mũ âm 5 đến 10 mũ âm 1. Một đường thẳng hệ số góc 2 đi lên qua đồ thị. Ba chấm trên đó đánh dấu Trái Đất ở tỉ số 0,009 và độ sâu 84 phần triệu, Sao Hải Vương ở 0,035 và 0,13 phần trăm, và Sao Mộc ở 0,10 và 1 phần trăm.'

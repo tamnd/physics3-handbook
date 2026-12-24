@@ -2,7 +2,7 @@
 title: The law with covariance
 ---
 
-Two lengths on one tape share an error, and @sec:cov-covariance gave that sharing a number. What does it do to a result? Chapter 6 found the variance of a linear sum of errors (@eq:prp-var-linear). Then it dropped the second sum, because it assumed independent inputs. Here we keep that sum.
+Two lengths on one tape share an error, and @sec:cov-covariance gave that sharing a number. Now we follow that number into a result. Chapter 6 found the variance of a linear sum of errors (@eq:prp-var-linear). Then it dropped the second sum, because it assumed independent inputs. Here we keep that sum.
 
 ## The cross terms
 

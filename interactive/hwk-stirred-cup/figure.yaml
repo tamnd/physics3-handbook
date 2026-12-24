@@ -1,0 +1,65 @@
+# T1, chapter 3, fig:hwk-cups. Two cups of 0.25 kg of tea at 20 °C. Heat Q goes into the first and the work W of a
+# stirrer into the second. By the first law (eq:hwk-first-law) each warms by its energy over m c, with c = 4186 J/(kg
+# K), so 1.05 kJ warms a cup by 1.00 K. The start values are those of the still picture figs/T1/t1-03-cups.py.
+inputs:
+  - key: Q
+    label:
+      en: "Heat into the first cup, <var>Q</var> (kJ)"
+      vi: "Nhiệt truyền vào cốc thứ nhất, <var>Q</var> (kJ)"
+    min: 0
+    max: 5
+    step: 0.05
+    start: 1.05
+  - key: W
+    label:
+      en: "Work on the second cup, <var>W</var> (kJ)"
+      vi: "Công thực hiện lên cốc thứ hai, <var>W</var> (kJ)"
+    min: 0
+    max: 5
+    step: 0.05
+    start: 1.05
+readout:
+  - key: ta
+    label:
+      en: "Temperature of the heated cup"
+      vi: "Nhiệt độ của cốc được đun"
+    unit: "°C"
+    digits: 2
+  - key: tb
+    label:
+      en: "Temperature of the stirred cup"
+      vi: "Nhiệt độ của cốc được khuấy"
+    unit: "°C"
+    digits: 2
+  - key: gap
+    label:
+      en: "Difference between the cups"
+      vi: "Chênh lệch giữa hai cốc"
+    unit: "K"
+    digits: 2
+say:
+  same:
+    en: "The same energy went into both cups, and both are at {ta} °C. No test on the tea can tell which one was heated."
+    vi: "Hai cốc nhận cùng một năng lượng, và cả hai ở {ta} °C. Không phép thử nào trên trà cho biết cốc nào đã được đun."
+  none:
+    en: "No energy has gone into either cup. Both are at {ta} °C, in the same state."
+    vi: "Chưa có năng lượng nào đi vào cốc nào. Cả hai ở {ta} °C, cùng một trạng thái."
+  heated:
+    en: "The heated cup took in more energy, so it is warmer by {gap} K. Give the other cup the missing energy as work, and the two are in the same state again."
+    vi: "Cốc được đun nhận nhiều năng lượng hơn, nên ấm hơn {gap} K. Hãy bù cho cốc kia phần năng lượng còn thiếu dưới dạng công, và hai cốc lại ở cùng một trạng thái."
+  stirred:
+    en: "The stirred cup took in more energy, so it is warmer by {gap} K. Give the other cup the missing energy as heat, and the two are in the same state again."
+    vi: "Cốc được khuấy nhận nhiều năng lượng hơn, nên ấm hơn {gap} K. Hãy bù cho cốc kia phần năng lượng còn thiếu dưới dạng nhiệt, và hai cốc lại ở cùng một trạng thái."
+checks:
+  # 1.05 kJ into each cup: 21.00 °C in both, as in the text
+  - in: {}
+    out: {ta: 21.00334448160535, tb: 21.00334448160535, say: same}
+  # 5 kJ of heat against 1.05 kJ of work: 3.95 kJ over 1046.5 J/K is 3.77 K
+  - in: {Q: 5}
+    out: {ta: 24.777830864787386, tb: 21.00334448160535, gap: 3.7744863831820368, say: heated}
+  # no heat: only the stirred cup warms
+  - in: {Q: 0}
+    out: {ta: 20, tb: 21.00334448160535, gap: 1.0033444816053496, say: stirred}
+  # nothing goes in, nothing warms
+  - in: {Q: 0, W: 0}
+    out: {ta: 20, tb: 20, say: none}

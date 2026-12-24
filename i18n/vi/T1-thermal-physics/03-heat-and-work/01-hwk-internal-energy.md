@@ -24,7 +24,7 @@ Nội năng gồm những gì. (a) Các nguyên tử heli bay từ chỗ này sa
 
 ## Nội năng của khí lí tưởng
 
-Có một loại hệ mà ta đã tính được $U$ ngay. Vì sao khí lí tưởng là trường hợp dễ? Trong khí lí tưởng đơn nguyên tử, như heli hay agon, mỗi phân tử là một nguyên tử. Chúng không quay hay dao động theo cách nào tích năng lượng, và không tác dụng lực lên nhau giữa các va chạm. Vậy $U$ là động năng của các nguyên tử khi chúng chuyển động từ chỗ này sang chỗ khác, và không gì hơn. @sec:gas-kinetic-temperature đã tìm ra giá trị trung bình của nó cho một nguyên tử, $\tfrac32 k_\mathrm{B} T$ (@eq:gas-mean-energy). Với $N$ nguyên tử, tức $n$ mol,
+Có một loại hệ mà ta đã tính được $U$ ngay. Vì sao khí lí tưởng là trường hợp dễ? Trong khí lí tưởng đơn nguyên tử, như heli hay argon, mỗi phân tử là một nguyên tử. Chúng không quay hay dao động theo cách nào tích năng lượng, và không tác dụng lực lên nhau giữa các va chạm. Vậy $U$ là động năng của các nguyên tử khi chúng chuyển động từ chỗ này sang chỗ khác, và không gì hơn. @sec:gas-kinetic-temperature đã tìm ra giá trị trung bình của nó cho một nguyên tử, $\tfrac32 k_\mathrm{B} T$ (@eq:gas-mean-energy). Với $N$ nguyên tử, tức $n$ mol,
 $$ U = \tfrac32 N k_\mathrm{B} T = \tfrac32 nRT . $$ {#eq:hwk-u-monatomic}
 
 Vậy nội năng của một lượng khí lí tưởng cho trước chỉ phụ thuộc vào nhiệt độ. Nén khí xuống còn nửa thể tích mà giữ nguyên nhiệt độ thì $U$ không đổi. Tăng gấp đôi nhiệt độ kelvin, từ 300 lên \qty{600}{K}, thì $U$ cũng tăng gấp đôi. Theo định luật khí lí tưởng, $nRT = pV$, nên ta cũng có thể viết $U = \tfrac32 pV$.
@@ -69,7 +69,7 @@ $$ U = 2.5 \times \qty{101300}{Pa} \times \qty{50}{m^3} = \qty{12.7}{MJ} $$
 :::
 
 ::: check chk:hwk-internal-energy
-1. Tìm nội năng của \qty{2.0}{mol} agon ở \qty{400}{K}.
+1. Tìm nội năng của \qty{2.0}{mol} argon ở \qty{400}{K}.
 2. Một khí lí tưởng đơn nguyên tử bị nén còn nửa thể tích, và áp suất tăng gấp đôi. Nội năng của khí có thay đổi không?
 3. Tìm nội năng của \qty{1.0}{mol} nitơ ở \qty{300}{K}. Nội năng tăng thêm bao nhiêu khi khí ấm lên tới \qty{310}{K}?
 4. Xét một chất khí trong một xilanh. Trong các đại lượng sau, đại lượng nào là hàm trạng thái: nhiệt độ của khí, công thực hiện lên khí trong một giờ vừa qua, thể tích của khí, nội năng của khí?
