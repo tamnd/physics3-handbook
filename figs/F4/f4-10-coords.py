@@ -3,7 +3,8 @@
 The rim r = a is the unit circle, drawn thick, with its name at the upper left. The line phi = 0 runs from the centre
 O to the right, thin. P is at r = 0.55, phi = 32 degrees, on the radius drawn from O; the angle phi is an arc of
 radius 0.2. The piece between r = 0.55 and 0.75 and phi = 32 and 46 degrees is filled with a tint of accent; its
-radial side is labelled Delta r (outside, below right) and its arc side r Delta phi (above, outside the piece).
+radial side is labelled Delta r (at its outer end, to the right, clear of P) and its inner arc, of length r Delta phi
+with r = OP, is labelled r Delta phi (above left, inside the rim).
 """
 
 import math
@@ -41,6 +42,6 @@ def coords(c):
     c.label((0, 0), "\\mathrm{O}", pos="left", gap=2.5)
     c.point(pt(R0, A0), color="ink", r=1.7)
     c.label(pt(R0, A0), "\\mathrm{P}", pos="below right", gap=2)
-    c.label(pt((R0 + R1) / 2, A0), "\\Delta r", pos="below right", size="small", gap=2.5)
-    c.label(pt(R1, (A0 + A1) / 2), "r\\,\\Delta\\varphi", pos="right", size="small", gap=3)
+    c.label(pt(R1, A0), "\\Delta r", pos="right", size="small", gap=3)
+    c.label(pt(R0, (A0 + A1) / 2), "r\\,\\Delta\\varphi", pos="above left", size="small", gap=2)
     c.label(pt(1.0, math.radians(135)), "r = a", pos="above left", gap=2)

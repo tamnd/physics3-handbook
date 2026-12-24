@@ -3,7 +3,9 @@
 a = 18 cm, F = 15 N, coin radius 1 cm. With S = 2.02e3 N/m from the difference of the two readings, the dip is
 u = (F/2 pi S) ln(a/r) outside the coin and flat under it: 2.11 mm at 3 cm and 1.11 mm at 7 cm (asserted), 3.41 mm
 under the coin. Drawn with r in cm and u in mm, so the dip looks far deeper than it is. A coin with the force arrow
-on it, short walls of the shell at the rim, a dashed level line, and the two readings as dimensions.
+on it, short walls of the shell at the rim, a dashed level line, and the two readings as double arrows from the level
+line down to the head: the distance from the centre above the line, the dip below right of the head, in the empty
+space under the curve. The force label sits left of the arrow under the level line; a is marked on the right half.
 """
 
 import math
@@ -43,9 +45,10 @@ def press(c):
     c.path([f(-R0, -d), f(R0, -d), f(R0, -d + 0.35), f(-R0, -d + 0.35)], color="ink", width=style.CTRL, closed=True,
            fill=tint("ink", 0.7))
     c.arrow(f(0, 1.3), f(0, -d + 0.4), color="ink", width=style.VECTOR)
-    c.label(f(0, 1.0), "F = 15\\,\\mathrm{N}", pos="left", size="small", gap=4)
-    ph.dimension(c, f(3, 0), f(3, -float(dip(3))), "2.1\\,\\mathrm{mm}", offset=0.0)
-    ph.dimension(c, f(7, 0), f(7, -float(dip(7))), "1.1\\,\\mathrm{mm}", offset=0.0)
-    c.label(f(3, -float(dip(3))), "3\\,\\mathrm{cm}", pos="below", size="small", gap=2.5)
-    c.label(f(7, -float(dip(7))), "7\\,\\mathrm{cm}", pos="below", size="small", gap=2.5)
-    ph.dimension(c, f(-A, 1.0), f(0, 1.0), "a = 18\\,\\mathrm{cm}", offset=0.0)
+    c.label(f(0, -0.7), "F = 15\\,\\mathrm{N}", pos="left", size="small", gap=4)
+    for r in (3, 7):
+        u = float(dip(r))
+        c.path([f(r, 0), f(r, -u)], color="muted", width=style.CONSTR, arrow="<->")
+        c.label(f(r, 0), f"{r}\\,\\mathrm{{cm}}", pos="above", size="small", gap=2.5)
+        c.label(f(r, -u), f"{u:.1f}\\,\\mathrm{{mm}}", pos="below right", size="small", gap=2.5)
+    ph.dimension(c, f(0, 1.0), f(A, 1.0), "a = 18\\,\\mathrm{cm}", offset=0.0)

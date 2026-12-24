@@ -32,5 +32,5 @@ def tail(c):
     f.curve((XF, far(0, XF)), color="ink", width=style.VECTOR, dash="dashed")
     f.point(5, float(jn(0, 5.0)), color="accent", r=1.8)
     f.point(5, float(far(0, 5.0)), color="ink", hollow=True, r=2.2)
-    c.label(f(1.0, float(jn(0, 1.0))), "J_0", pos="below left", size="small", gap=2, color="accent")
+    c.label(f(2.0, float(jn(0, 2.0))), "J_0", pos="below left", size="small", gap=2, color="accent")
     c.label(f(0.5, float(far(0, 0.5))), "\\sqrt{2/(\\pi x)}\\,\\cos(x - \\pi/4)", pos="right", size="small", gap=3)

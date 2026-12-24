@@ -3,7 +3,8 @@
 The slice of the unit disc between ph = 0 and ph = 2 pi/3, turned so that it stands upright about the vertical. The
 mode J_{3/2}(j r) sin(3 ph/2) with j = 4.4934 (asserted) is up over the whole slice: a tint of accent, with its
 contours at 0.25, 0.5 and 0.75 of the crest; the crest (dot) at r = 0.548 (asserted), ph = pi/3. The radius a on
-one straight edge and the angle 120° at the corner.
+one straight edge and the angle 120° at the corner: a small arc inside, clear of the lowest contour, and the
+number under the corner, outside the slice.
 """
 
 import math
@@ -58,5 +59,5 @@ def sector(c):
     c.point((RC * math.cos(math.pi / 2), RC * math.sin(math.pi / 2)), color="ink", r=1.8)
     e = (math.cos(TURN), math.sin(TURN))
     c.label((0.5 * e[0], 0.5 * e[1]), "a", pos="below right", size="small", gap=2)
-    c.arc((0.0, 0.0), 0.16, math.degrees(TURN), math.degrees(TURN) + 120, color="ink", width=style.CTRL)
-    c.label((0.0, 0.16), "120^\\circ", pos="above", size="small", gap=2)
+    c.arc((0.0, 0.0), 0.11, math.degrees(TURN), math.degrees(TURN) + 120, color="ink", width=style.CTRL)
+    c.label((0.0, 0.0), "120^\\circ", pos="below", size="small", gap=3)
