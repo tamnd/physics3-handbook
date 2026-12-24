@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-01-sound.py in Vietnamese.
+'(a)~still air': '(a)~không khí lặng'
+'(b)~wind $10\ \mathrm{m/s}$': '(b)~gió $10\ \mathrm{m/s}$'
+'whistle': 'còi'
+'wind': 'gió'
+'Two drawings of a whistle on the left and a wall on the right, 1 kilometre apart, with an arrow for the pulse going out and an arrow for the echo coming back. In still air both arrows are marked 343 metres per second and the round trip takes 5.831 seconds. In a wind of 10 metres per second blowing toward the wall, the outgoing arrow is marked 353 and the returning arrow 333 metres per second, and the round trip takes 5.836 seconds.': 'Hai hình vẽ chiếc còi bên trái và bức tường bên phải, cách nhau 1 kilômét, với một mũi tên cho xung đi ra và một mũi tên cho tiếng vọng quay về. Trong không khí lặng, cả hai mũi tên ghi 343 mét trên giây và chuyến đi và về mất 5,831 giây. Trong gió 10 mét trên giây thổi về phía tường, mũi tên đi ra ghi 353 và mũi tên quay về ghi 333 mét trên giây, và chuyến đi và về mất 5,836 giây.'

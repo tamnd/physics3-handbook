@@ -11,7 +11,7 @@ Van der Waals không có phòng thí nghiệm. Ông có một cái bàn, một p
 ::: lab lab:rgs-andrews (Van der Waals đối chiếu với các bảng của Andrews) {kind=data data=andrews-1869}
 *Mục tiêu.* Tìm các hằng số van der Waals của cacbon điôxit từ đường đẳng nhiệt ở \qty{48.1}{°C}. Dự đoán điểm tới hạn, và so sánh với điểm mà Andrews đã thấy. Sau đó thử phương trình trên các đường đẳng nhiệt khác của ông.
 
-*Số liệu.* Tệp `isotherms.csv` trong bộ số liệu `andrews-1869` chứa sáu bảng trong bài báo của ông [@andrews1869], tổng cộng 67 số đọc. Phần mềm bảng tính nào cũng làm được việc này. Với phần đầu, một máy tính bỏ túi là đủ.
+*Số liệu.* Tệp `isotherms.csv` trong bộ dữ liệu `andrews-1869` chứa sáu bảng trong bài báo của ông [@andrews1869], tổng cộng 67 số đọc. Phần mềm bảng tính nào cũng làm được việc này. Với phần đầu, một máy tính bỏ túi là đủ.
 
 *Các bước.*
 
