@@ -3,11 +3,14 @@ Taylor and Wheeler (1992), drawn in an oblique view: 4 by 3 by 3 corners. A spar
 nearest to it records its time.
 """
 
+import math
+
 from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph
 
 NX, NY, NZ = 4, 3, 3
-SPARK = (2.3, 1.4, 1.1)           # the event, nearest to the corner (2, 1, 1)
+SPARK = (2.75, 1.48, 1.0)         # the event, nearest to the corner (3, 1, 1); its dot lies clear of every rod
+NEAR = (3, 1, 1)
 
 
 def P(x, y, z):
@@ -44,8 +47,10 @@ def lattice(c):
                 clock(c, P(x, y, z))
     s = P(*SPARK)
     c.point(s, color="accent", r=3.0)
-    c.text(s, "event", pos="above right", color="accent", gap=3)
-    near = P(2, 1, 1)
-    c.arrow(s, (near[0] + 0.12, near[1] + 0.05), color="accent", width=style.VECTOR)
+    c.text(s, "event", pos="above right", color="accent", gap=3, halo=True)
+    near = P(*NEAR)
+    dx, dy = near[0] - s[0], near[1] - s[1]
+    n = math.hypot(dx, dy)
+    c.arrow(s, (near[0] - 0.13 * dx / n, near[1] - 0.13 * dy / n), color="accent", width=style.VECTOR)
     c.text(P(NX - 1, 0, 0), "clock", pos="below right", gap=6)
     c.text(P(1.5, 0, 0), "rod", pos="below", gap=4)

@@ -28,10 +28,10 @@ $$
 \delta = t_2 - \frac{t_1 + t_4}{2} .
 $$ {#eq:pst-offset}
 
-Đồng hồ A chỉ cần biết ba số đọc. Nó không bao giờ cần khoảng cách tới B, hay tốc độ ánh sáng theo một chiều. @fig:pst-sync đi theo quy tắc từng bước một.
+Khi $\delta > 0$, ta nói B nhanh hơn A, tức là mặt đồng hồ B chỉ số lớn hơn. Chữ "nhanh" ở đây nói về số chỉ, không nói về nhịp chạy của B. Đồng hồ A chỉ cần biết ba số đọc. Nó không bao giờ cần khoảng cách tới B, hay tốc độ ánh sáng theo một chiều. @fig:pst-sync đi theo quy tắc từng bước một.
 
 ::: figure fig:pst-sync {fig=r1-02-sync width=1 interactive=pst-sync}
-Từng bước của quy tắc Einstein, cho hai đồng hồ cách nhau \qty{3.0}{km}. Lúc đầu đồng hồ B chỉ sớm hơn A \qty{4.0}{\micro s}, và ánh sáng đi mỗi chiều mất \qty{10.0}{\micro s}. (a) A gửi chớp sáng lúc $t_1 = 0$. (b) Chớp sáng tới B, và B chỉ $t_2 = \qty{14.0}{\micro s}$. (c) Chớp sáng trở về A lúc $t_4 = \qty{20.0}{\micro s}$. (d) Điểm giữa của $t_1$ và $t_4$ là \qty{10.0}{\micro s}, nên B sớm hơn $\delta = \qty{4.0}{\micro s}$, và B được chỉnh lùi lại chừng ấy. Trong hình động, hãy chọn khoảng cách và độ lệch của B.
+Từng bước của quy tắc Einstein, cho hai đồng hồ cách nhau \qty{3.0}{km}. Lúc đầu đồng hồ B nhanh hơn A \qty{4.0}{\micro s}, và ánh sáng đi mỗi chiều mất \qty{10.0}{\micro s}. (a) A gửi chớp sáng lúc $t_1 = 0$. (b) Chớp sáng tới B, và B chỉ $t_2 = \qty{14.0}{\micro s}$. (c) Chớp sáng trở về A lúc $t_4 = \qty{20.0}{\micro s}$. (d) Điểm giữa của $t_1$ và $t_4$ là \qty{10.0}{\micro s}, nên B nhanh hơn $\delta = \qty{4.0}{\micro s}$, và B được chỉnh lùi lại chừng ấy. Trong hình động, hãy chọn khoảng cách và độ lệch của B.
 :::
 
 Hãy theo dõi bốn khung của @fig:pst-sync. Ở khung (a), A gửi chớp sáng lúc $t_1 = 0$. Lúc đó B đã chỉ \qty{4.0}{\micro s}, nhưng chưa ai biết điều này. Ở khung (b), chớp sáng tới B sau \qty{10.0}{\micro s}, và B đọc mặt đồng hồ của chính nó: $t_2 = 4{,}0 + 10{,}0 = \qty{14.0}{\micro s}$. Ở khung (c), chớp sáng về tới A sau \qty{10.0}{\micro s} nữa: $t_4 = \qty{20.0}{\micro s}$. Ở khung (d), A tính điểm giữa, $(0 + 20{,}0)/2 = \qty{10.0}{\micro s}$, và @eq:pst-offset cho $\delta = 14{,}0 - 10{,}0 = \qty{4.0}{\micro s}$. Đồng hồ B được chỉnh lùi \qty{4.0}{\micro s}, và giờ hai đồng hồ khớp nhau.
@@ -61,7 +61,7 @@ $$
 \delta = \frac{(250.3 - 100.0) - (107.4 - 255.3)}{2} = \frac{150.3 + 147.9}{2} = \qty{149.1}{\micro s} .
 $$
 
-Máy chủ chỉ sớm hơn máy tính \qty{149.1}{\micro s}.
+Máy chủ nhanh hơn máy tính \qty{149.1}{\micro s}.
 
 *Kiểm tra.* Bỏ độ lệch ra, máy chủ nhận gói tin lúc $250{,}3 - 149{,}1 = \qty{101.2}{\micro s}$ theo giờ của máy tính. Đó là \qty{1.2}{\micro s} sau khi gói tin rời đi, rồi câu trả lời rời đi lúc \qty{106.2}{\micro s} và tới nơi \qty{1.2}{\micro s} sau đó, lúc \qty{107.4}{\micro s}.
 :::
@@ -79,7 +79,7 @@ Quy tắc Einstein mặc nhiên coi rằng ánh sáng đi và về mất cùng m
 Điều mà các thí nghiệm kiểm tra được là chuyến đi và về. Ánh sáng đi ra rồi quay về theo bất kì đường nào, theo bất kì hướng nào, vào bất kì mùa nào, đều mất cùng một thời gian cho cùng một chiều dài. Đó là kết quả của Chương 1, và nó không phụ thuộc vào quy tắc chỉnh đồng hồ nào.
 
 ::: check chk:pst-sync
-1. Đồng hồ A gửi chớp sáng lúc $t_1 = \qty{2.0}{\micro s}$, B phản xạ nó lúc $t_2 = \qty{5.0}{\micro s}$ theo mặt đồng hồ của B, và chớp sáng trở về A lúc $t_4 = \qty{8.0}{\micro s}$. B chỉ sớm hơn A, muộn hơn A, hay khớp với A? Hai đồng hồ cách nhau bao xa?
+1. Đồng hồ A gửi chớp sáng lúc $t_1 = \qty{2.0}{\micro s}$, B phản xạ nó lúc $t_2 = \qty{5.0}{\micro s}$ theo mặt đồng hồ của B, và chớp sáng trở về A lúc $t_4 = \qty{8.0}{\micro s}$. B nhanh hơn A, chậm hơn A, hay khớp với A? Hai đồng hồ cách nhau bao xa?
 2. Với cùng hai đồng hồ ấy, A gửi một chớp sáng khác lúc $t_1 = \qty{50.0}{\micro s}$. B sẽ chỉ bao nhiêu khi chớp sáng tới, và chớp sáng sẽ trở về A lúc nào?
 3. Trong @ex:pst-ntp, giả sử chuyến tới máy chủ mất \qty{2.0}{\micro s} và chuyến về mất \qty{0.4}{\micro s}, với cùng các số đọc. Độ lệch thật của máy chủ là bao nhiêu, và quy tắc mắc sai số bao nhiêu?
 4. Thí nghiệm của Chương 1 đo thời gian ánh sáng đi và về dọc theo mỗi nhánh. Vì sao nó không thể cho biết ánh sáng đi theo chiều này nhanh hơn chiều kia hay không?

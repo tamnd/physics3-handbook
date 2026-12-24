@@ -46,18 +46,18 @@ Cả hai người quan sát đều đúng. Với hành khách, ánh sáng tới 
 
 Phép biến đổi Galilei có $t' = t$, nên hai sự kiện cùng lúc trong một hệ thì cùng lúc trong mọi hệ. Hai tiên đề gộp lại không cho phép điều đó. Quy tắc $t' = t$ chưa bao giờ được kiểm tra ở tốc độ gần $c$. Người ta mặc nhiên chấp nhận nó, vì mọi tốc độ trong đời thường đều rất nhỏ so với $c$.
 
-## Đồng hồ ở cửa sau chỉ sớm hơn
+## Đồng hồ ở cửa sau nhanh hơn
 
 Hành khách chỉnh hai đồng hồ ở hai cửa bằng chính chớp sáng. Ánh sáng từ giữa toa tới hai cửa cùng một lúc trong hệ của họ. Vậy hai đồng hồ được chỉnh về cùng một số đọc, chẳng hạn số không, khi ánh sáng tới. Quy tắc Einstein cũng sẽ chỉnh chúng theo cách ấy. Người trên sân ga nghĩ gì về hai đồng hồ này?
 
 ::: derivation der:pst-lag (Độ trễ của đồng hồ cửa trước, tới bậc nhất theo v/c)
-Trên sân ga, cửa sau nhận ánh sáng trước, và đồng hồ ở đó chỉ số không vào lúc ấy. Đồng hồ cửa trước chỉ số không muộn hơn, khi ánh sáng tới nó, theo @eq:pst-arrivals:
+Trên sân ga, cửa sau nhận ánh sáng trước, và đồng hồ ở đó chỉ số không vào lúc ấy. Đồng hồ cửa trước chỉ số không sau đó, khi ánh sáng tới nó, theo @eq:pst-arrivals:
 
 $$
 t_\mathrm{f} - t_\mathrm{r} = \frac{L/2}{c - v} - \frac{L/2}{c + v} = \frac{Lv}{c^2 - v^2} .
 $$
 
-Trong khoảng thời gian đó đồng hồ cửa sau vẫn chạy. Nếu nó giữ nguyên nhịp, nó chỉ $t_\mathrm{f} - t_\mathrm{r}$ vào lúc đồng hồ cửa trước chỉ số không. Vậy trên sân ga, tại cùng một thời điểm, đồng hồ cửa sau chỉ sớm hơn đồng hồ cửa trước $Lv/(c^2 - v^2)$. Khi $v$ nhỏ so với $c$, có thể bỏ số hạng $v^2$ ở mẫu số, và độ trễ là
+Trong khoảng thời gian đó đồng hồ cửa sau vẫn chạy. Nếu nó giữ nguyên nhịp, nó chỉ $t_\mathrm{f} - t_\mathrm{r}$ vào lúc đồng hồ cửa trước chỉ số không. Vậy trên sân ga, tại cùng một thời điểm, đồng hồ cửa sau nhanh hơn đồng hồ cửa trước $Lv/(c^2 - v^2)$. Khi $v$ nhỏ so với $c$, có thể bỏ số hạng $v^2$ ở mẫu số, và độ trễ là
 
 $$
 \Delta t = \frac{Lv}{c^2} .
@@ -67,7 +67,7 @@ $$ {#eq:pst-lag}
 Phép suy luận dùng hai giả thiết đúng tới bậc nhất theo $v/c$. Các đồng hồ của toa giữ nguyên nhịp khi chuyển động, và chiều dài toa như nhau trong cả hai hệ. Chương 3 hiệu chỉnh cả hai, và thấy rằng hai hiệu chỉnh triệt tiêu nhau. @eq:pst-lag là chính xác khi $L$ là chiều dài toa trong hệ của chính nó, chiều dài mà hành khách đo được.
 
 ::: example ex:pst-train-lag (Độ trễ trên tàu cao tốc)
-*Bài toán.* Một đoàn tàu dài \qty{200}{m} chạy với tốc độ \qty{300}{km/h}. Các đồng hồ ở đầu và ở cuối tàu được chỉnh theo quy tắc Einstein trong hệ quy chiếu của tàu. Theo các đồng hồ dưới mặt đất, đồng hồ ở cuối tàu chỉ sớm hơn đồng hồ ở đầu tàu bao nhiêu?
+*Bài toán.* Một đoàn tàu dài \qty{200}{m} chạy với tốc độ \qty{300}{km/h}. Các đồng hồ ở đầu và ở cuối tàu được chỉnh theo quy tắc Einstein trong hệ quy chiếu của tàu. Theo các đồng hồ dưới mặt đất, đồng hồ ở cuối tàu nhanh hơn đồng hồ ở đầu tàu bao nhiêu?
 
 *Lời giải.* Tốc độ là $300/3{,}6 = \qty{83.3}{m/s}$. Khi đó @eq:pst-lag cho
 
