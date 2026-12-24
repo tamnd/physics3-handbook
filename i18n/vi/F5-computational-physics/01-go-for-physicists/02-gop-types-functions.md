@@ -113,7 +113,7 @@ func (p PoundForceSecond) NewtonSeconds() NewtonSecond {
 Cả hai kiểu đều chứa một `float64`, nhưng trình biên dịch coi chúng là khác nhau. Với `a` kiểu `NewtonSecond` và `b` kiểu `PoundForceSecond`, dòng `a + b` làm dừng quá trình biên dịch với thông báo `invalid operation: a + b (mismatched types units.NewtonSecond and units.PoundForceSecond)`. Cách duy nhất để trộn chúng là qua phép đổi. `NewtonSeconds` là một phương thức: một hàm gắn với một kiểu, được gọi dưới dạng `b.NewtonSeconds()`. Hệ số là chính xác, vì pound được định nghĩa là 0,45359237 kg và pound-lực là trọng lượng của một pound trong trường chuẩn $g_\mathrm{n}$.
 
 ::: example ex:gop-impulse (Một lần đốt theo hai đơn vị)
-Giả sử một lần đốt nhỏ của các động cơ cho xung lượng $J = 10$ lbf s. (Giá trị này được đặt ra cho ví dụ; báo cáo của hội đồng cho hệ số, không cho các lần đốt [@mcomib1999].) Tìm $J$ theo newton giây, và sai số của một chương trình đọc số 10 thành newton giây.
+Giả sử một lần đốt nhỏ của các động cơ cho xung lượng $J = 10$ lbf s. (Giá trị này được đặt ra cho ví dụ; báo cáo của hội đồng cho hệ số, không cho các lần đốt [@mcomib1999].) Tìm $J$ theo niutơn giây, và sai số của một chương trình đọc số 10 thành niutơn giây.
 
 *Đổi đơn vị.* $J = 10 \times 4{,}4482216 = \qty{44.482216}{N s}$.
 
@@ -123,7 +123,7 @@ Giả sử một lần đốt nhỏ của các động cơ cho xung lượng $J 
 :::
 
 ::: figure fig:gop-units {fig=f5-01-units width=1}
-Một xung lượng theo hai đơn vị. Thanh trên là một xung lượng 1 lbf s, dài tới 4,448 trên thang newton giây bên dưới và tới 1 trên thang pound-lực giây bên trên. Thanh dưới là thứ một chương trình vẽ ra khi nó đọc số 1 thành newton giây: một thanh 1 N s, bằng 0,225 xung lượng thật.
+Một xung lượng theo hai đơn vị. Thanh trên là một xung lượng 1 lbf s, dài tới 4,448 trên thang niutơn giây bên dưới và tới 1 trên thang pound-lực giây bên trên. Thanh dưới là thứ một chương trình vẽ ra khi nó đọc số 1 thành niutơn giây: một thanh 1 N s, bằng 0,225 xung lượng thật.
 :::
 
 Một kiểu định nghĩa là một hàng rào rẻ tiền, và nó không che được mọi trường hợp. Trình biên dịch không biết gì về mét, nên `NewtonSecond(3.0)` được chấp nhận dù 3.0 có nghĩa gì. Các kiểu canh giữ ranh giới giữa các phần của chương trình, nơi các con số được trao tay. Bên trong một hàm, các chú thích và các phép kiểm thử phải làm việc đó.
