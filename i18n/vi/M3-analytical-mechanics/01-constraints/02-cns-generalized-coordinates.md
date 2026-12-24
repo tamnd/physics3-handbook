@@ -1,7 +1,7 @@
 ---
 title: Những tọa độ phù hợp
 source: content/M3-analytical-mechanics/01-constraints/02-cns-generalized-coordinates.md
-source_hash: "f84fdbbd"
+source_hash: "b9e347bb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Không gian cấu hình không phải là không gian mà các quả nặng chuy
 
 ## Vận tốc và động năng
 
-Hãy lấy đạo hàm @eq:cns-positions dọc theo một chuyển động. Theo quy tắc đạo hàm hàm hợp (math3:N2),
+Mỗi hạt chuyển động nhanh thế nào khi các $q_j$ thay đổi? Hãy lấy đạo hàm @eq:cns-positions dọc theo một chuyển động. Theo quy tắc đạo hàm hàm hợp (math3:N2),
 
 $$
 \dot{\mathbf{r}}_i = \sum_{j=1}^{n} \frac{\partial\mathbf{r}_i}{\partial q_j}\,\dot q_j + \frac{\partial\mathbf{r}_i}{\partial t} .

@@ -50,7 +50,7 @@ The tension did zero net work, and that made the energy method work. The same wa
 
 ## Constraints that move
 
-Mount the hoop on a vertical axle and let a motor turn it at a steady rate $\Omega$ about its vertical diameter (@fig:cns-turning-hoop). The bead still lies on a circle, but the circle moves. With the angle $\theta$ from the bottom and the axle along $z$, the position of the bead is
+What changes when the wire itself moves? Mount the hoop on a vertical axle and let a motor turn it at a steady rate $\Omega$ about its vertical diameter (@fig:cns-turning-hoop). The bead still lies on a circle, but the circle moves. With the angle $\theta$ from the bottom and the axle along $z$, the position of the bead is
 
 $$
 \mathbf{r} = R\,(\sin\theta\cos\Omega t,\ \sin\theta\sin\Omega t,\ -\cos\theta) .

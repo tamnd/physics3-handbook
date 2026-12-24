@@ -44,7 +44,7 @@ For a holonomic system the two counts agree. For a nonholonomic one they do not,
 
 ## Parking a car
 
-A car shows the same thing on a larger scale. Fix its position by the point $(x, y)$ at the middle of its rear axle, and its heading by $\psi$. Its rear wheels roll and do not slide sideways, so the rear axle moves only along the heading:
+How can a car park sideways in a gap if its wheels never slide? A car shows the same thing as the coin, on a larger scale. Fix its position by the point $(x, y)$ at the middle of its rear axle, and its heading by $\psi$. Its rear wheels roll and do not slide sideways, so the rear axle moves only along the heading:
 
 $$
 \dot x\sin\psi - \dot y\cos\psi = 0 .

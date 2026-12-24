@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động lăn: một liên kết đối với vận tốc"
 source: content/M3-analytical-mechanics/01-constraints/04-cns-rolling.md
-source_hash: "7b513178"
+source_hash: "56d8ec3c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Với một hệ holonom hai phép đếm trùng nhau. Với một hệ không h
 
 ## Đỗ một chiếc ô tô
 
-Một chiếc ô tô cho thấy cùng điều đó ở quy mô lớn hơn. Hãy xác định vị trí của nó bằng điểm $(x, y)$ ở giữa trục sau, và hướng của nó bằng $\psi$. Các bánh sau của nó lăn và không trượt ngang, nên trục sau chỉ chuyển động theo hướng của xe:
+Làm sao một chiếc ô tô đỗ ngang được vào một khe trống khi bánh của nó không bao giờ trượt? Ô tô cho thấy cùng điều đó như đồng xu, ở quy mô lớn hơn. Hãy xác định vị trí của nó bằng điểm $(x, y)$ ở giữa trục sau, và hướng của nó bằng $\psi$. Các bánh sau của nó lăn và không trượt ngang, nên trục sau chỉ chuyển động theo hướng của xe:
 
 $$
 \dot x\sin\psi - \dot y\cos\psi = 0 .

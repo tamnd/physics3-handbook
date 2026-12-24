@@ -46,7 +46,7 @@ A dumbbell, two small balls on a thin rod, has $6 - 1 = 5$. All its mass lies on
 
 ## Triangles and squares
 
-Bridges and cranes are built of triangles. The count of degrees of freedom says why (@fig:cns-frames). Take rods joined at their ends by pins that let them turn, all in one plane. A triangle has three joints, $2 \times 3 = 6$ coordinates, and three rods: $6 - 3 = 3$. Those three are the motions of the whole triangle in the plane: two shifts and one turn. So the triangle cannot change its shape.
+Why are bridges and cranes built of triangles? The count of degrees of freedom gives the answer (@fig:cns-frames). Take rods joined at their ends by pins that let them turn, all in one plane. A triangle has three joints, $2 \times 3 = 6$ coordinates, and three rods: $6 - 3 = 3$. Those three are the motions of the whole triangle in the plane: two shifts and one turn. So the triangle cannot change its shape.
 
 ::: figure fig:cns-frames {fig=m3-01-frames width=0.9}
 Frames of rods joined by pins, in a plane. (a) A triangle: three joints, three rods, three degrees of freedom, all of them motions of the whole frame. (b) A square: four joints, four rods, four degrees of freedom. The fourth is a shear that turns the square into a rhombus. (c) A diagonal rod removes the shear.

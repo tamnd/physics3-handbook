@@ -48,7 +48,7 @@ The configuration space is not the space in which the bobs move. The bobs move i
 
 ## Velocities and kinetic energy
 
-Differentiate @eq:cns-positions along a motion. By the chain rule (math3:N2),
+How fast does each particle move when the $q_j$ change? Differentiate @eq:cns-positions along a motion. By the chain rule (math3:N2),
 
 $$
 \dot{\mathbf{r}}_i = \sum_{j=1}^{n} \frac{\partial\mathbf{r}_i}{\partial q_j}\,\dot q_j + \frac{\partial\mathbf{r}_i}{\partial t} .

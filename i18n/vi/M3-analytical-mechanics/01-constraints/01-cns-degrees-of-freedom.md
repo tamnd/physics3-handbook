@@ -1,7 +1,7 @@
 ---
 title: Đếm các cách chuyển động
 source: content/M3-analytical-mechanics/01-constraints/01-cns-degrees-of-freedom.md
-source_hash: "e0ce3491"
+source_hash: "a5aecc7a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Một quả tạ đôi, hai quả cầu nhỏ trên một thanh mảnh, có $6 -
 
 ## Tam giác và hình vuông
 
-Cầu và cần cẩu được dựng từ các tam giác. Phép đếm bậc tự do cho biết vì sao (@fig:cns-frames). Hãy lấy các thanh nối ở hai đầu bằng các chốt cho phép chúng quay, tất cả trong một mặt phẳng. Một tam giác có ba khớp, $2 \times 3 = 6$ tọa độ, và ba thanh: $6 - 3 = 3$. Ba bậc đó là các chuyển động của cả tam giác trong mặt phẳng: hai phép dời và một phép quay. Vậy tam giác không thể đổi hình dạng.
+Vì sao cầu và cần cẩu được dựng từ các tam giác? Phép đếm bậc tự do cho câu trả lời (@fig:cns-frames). Hãy lấy các thanh nối ở hai đầu bằng các chốt cho phép chúng quay, tất cả trong một mặt phẳng. Một tam giác có ba khớp, $2 \times 3 = 6$ tọa độ, và ba thanh: $6 - 3 = 3$. Ba bậc đó là các chuyển động của cả tam giác trong mặt phẳng: hai phép dời và một phép quay. Vậy tam giác không thể đổi hình dạng.
 
 ::: figure fig:cns-frames {fig=m3-01-frames width=0.9}
 Các khung gồm các thanh nối bằng chốt, trong một mặt phẳng. (a) Một tam giác: ba khớp, ba thanh, ba bậc tự do, tất cả là chuyển động của cả khung. (b) Một hình vuông: bốn khớp, bốn thanh, bốn bậc tự do. Bậc thứ tư là một sự xô lệch biến hình vuông thành hình thoi. (c) Một thanh chéo loại bỏ sự xô lệch.

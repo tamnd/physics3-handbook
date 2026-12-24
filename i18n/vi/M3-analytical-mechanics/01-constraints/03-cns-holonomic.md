@@ -1,7 +1,7 @@
 ---
 title: Liên kết dưới dạng phương trình
 source: content/M3-analytical-mechanics/01-constraints/03-cns-holonomic.md
-source_hash: "c1e6474e"
+source_hash: "8fd7aae7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Lực căng sinh công tổng bằng không, và điều đó làm cho phương 
 
 ## Liên kết chuyển động
 
-Hãy gắn cái vòng lên một trục thẳng đứng và cho một động cơ quay nó với tốc độ góc không đổi $\Omega$ quanh đường kính thẳng đứng (@fig:cns-turning-hoop). Hạt cườm vẫn nằm trên một đường tròn, nhưng đường tròn chuyển động. Với góc $\theta$ tính từ đáy và trục dọc theo $z$, vị trí của hạt cườm là
+Điều gì thay đổi khi chính sợi dây chuyển động? Hãy gắn cái vòng lên một trục thẳng đứng và cho một động cơ quay nó với tốc độ góc không đổi $\Omega$ quanh đường kính thẳng đứng (@fig:cns-turning-hoop). Hạt cườm vẫn nằm trên một đường tròn, nhưng đường tròn chuyển động. Với góc $\theta$ tính từ đáy và trục dọc theo $z$, vị trí của hạt cườm là
 
 $$
 \mathbf{r} = R\,(\sin\theta\cos\Omega t,\ \sin\theta\sin\Omega t,\ -\cos\theta) .
