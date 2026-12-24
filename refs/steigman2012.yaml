@@ -1,0 +1,12 @@
+key: steigman2012
+type: article
+authors: [Gary Steigman]
+title: "Neutrinos and Big Bang Nucleosynthesis"
+journal: Advances in High Energy Physics
+volume: 2012
+year: 2012
+pages: "268321"
+doi: 10.1155/2012/268321
+url: https://arxiv.org/abs/1208.0032
+open: true
+note: "A review of big bang nucleosynthesis with extra neutrinos and a lepton asymmetry. Its eqs. 16 to 18 are simple fits to the BBN abundances, 1e5 D/H = 2.60 (6 / eta10)^1.6, Y_p = 0.2477 + 0.0016 (eta10 - 6) for a neutron mean life of 881.5 s, and 1e10 Li/H = 4.82 (eta10 / 6)^2, which agree with the codes within their errors for 5.5 < eta10 < 6.5. A1 Chapter 12 draws them in fig:bbg-abundances."

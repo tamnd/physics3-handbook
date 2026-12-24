@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-12-exr-ages.py in Vietnamese.
+'$\text{time}\;(\mathrm{Gyr})$': '$\text{thời gian}\;(\text{tỉ năm})$'
+'$67.4$': '$67{,}4$'
+'$14.51$': '$14{,}51$'
+'$13.97$': '$13{,}97$'
+'$13.39$': '$13{,}39$'
+'cluster': 'cụm sao'
+'$13.3 \pm 0.5$': '$13{,}3 \pm 0{,}5$'
+'age 13.79': 'tuổi 13,79'
+'A bar chart of the Hubble time in billions of years for three values of the Hubble constant: 14.51 for 67.4, 13.97 for 70 and 13.39 for 73. A tick on each bar marks 0.951 of it, the age of the universe for that constant: 13.80, 13.28 and 12.74. A vertical line marks the age of the universe, 13.79, and the last row shows a globular cluster of 13.3 plus or minus 0.5.': 'Biểu đồ cột của thời gian Hubble, tính bằng tỉ năm, cho ba giá trị của hằng số Hubble: 14,51 với 67,4, 13,97 với 70 và 13,39 với 73. Một vạch trên mỗi cột đánh dấu 0,951 của nó, tuổi của vũ trụ với hằng số đó: 13,80, 13,28 và 12,74. Một đường thẳng đứng đánh dấu tuổi của vũ trụ, 13,79, và hàng cuối cho một cụm sao cầu có tuổi 13,3 cộng trừ 0,5.'
