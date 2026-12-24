@@ -1,0 +1,63 @@
+# A1, chapter 12, fig:bbg-lab-fit, moving. The 43 COBE FIRAS points against Planck's law at a temperature T that
+# the reader sets from 2.60 to 2.85 K, with chi^2 and its log10 against T. The best value, 2.725015 K with
+# chi^2 = 45.1 for 42 degrees of freedom, is that of the still picture figs/A1/a1-12-lab-fit.py; it lies between two
+# steps of the slider, and the start, 2.725 K, gives the chi^2 = 49.2 of the text. At 2.725 K the curve peaks at
+# 5.344 /cm with 383.7 MJy/sr and passes 383.48 MJy/sr at 5.45 /cm, where the brightest point is 383.478.
+inputs:
+  - key: T
+    label:
+      en: "Temperature <var>T</var> (K)"
+      vi: "Nhiệt độ <var>T</var> (K)"
+    min: 2.6
+    max: 2.85
+    step: 0.0001
+    start: 2.725
+readout:
+  - key: T
+    label: "<var>T</var>"
+    unit: "K"
+    digits: 4
+  - key: chi2
+    label: "<var>χ</var><sup>2</sup>"
+    unit: ""
+    digits: 1
+  - key: kpeak
+    label:
+      en: "Peak of the curve, 1/<var>λ</var>"
+      vi: "Đỉnh của đường cong, 1/<var>λ</var>"
+    unit: "cm⁻¹"
+    digits: 3
+  - key: ipeak
+    label:
+      en: "Radiance at the peak"
+      vi: "Độ chói phổ tại đỉnh"
+    unit: "MJy/sr"
+    digits: 1
+say:
+  best:
+    en: "At T = {T_en} K the curve runs through the 43 points: chi squared is {c_en} for 42 degrees of freedom. The best fit, 2.725015 K, lies between two steps of the slider."
+    vi: "Ở T = {T_vi} K đường cong đi qua 43 điểm: khi bình phương là {c_vi} với 42 bậc tự do. Giá trị khớp nhất, 2,725015 K, nằm giữa hai nấc của thanh trượt."
+  cold:
+    en: "At T = {T_en} K the curve is too cold: it runs below the points and peaks at too low a frequency. Chi squared is {c_en}."
+    vi: "Ở T = {T_vi} K đường cong quá lạnh: nó nằm dưới các điểm và đạt đỉnh ở tần số quá thấp. Khi bình phương là {c_vi}."
+  hot:
+    en: "At T = {T_en} K the curve is too hot: it runs above the points and peaks at too high a frequency. Chi squared is {c_en}."
+    vi: "Ở T = {T_vi} K đường cong quá nóng: nó nằm trên các điểm và đạt đỉnh ở tần số quá cao. Khi bình phương là {c_vi}."
+checks:
+  # chi^2 = sum ((I - B_nu(T))/sigma)^2 of the 43 points, computed in Python with the same arithmetic as figure.js.
+  # The start, 2.725 K: chi^2 49.19 (the text), the curve 383.48 MJy/sr at 5.45 /cm against the point 383.478,
+  # peak at 5.344 /cm with 383.7 MJy/sr; the best value 2.7250153 K with chi^2 45.096 (still: 2.725015, 45.1).
+  - in: {}
+    out: {T: 2.725, chi2: 49.190068860143455, tbest: 2.7250153321561994, cmin: 45.09642191601287, kpeak: 5.343721051710916, ipeak: 383.66576488346294, i545: 383.480947983222, say: best}
+  # one step of the slider either side: chi^2 rises far above the minimum, so the minimum lies near 2.725015 K
+  - in: {T: 2.7249}
+    out: {chi2: 276.7114803738841, say: cold}
+  - in: {T: 2.7251}
+    out: {chi2: 169.94363674954215, say: hot}
+  # 2.72548 K, the best value today (fixsen2009), tested on the 43 points of 1996 only
+  - in: {T: 2.72548}
+    out: {chi2: 3806.6848401347124, say: hot}
+  - in: {T: 2.6}
+    out: {chi2: 243486780.63738498, kpeak: 5.098596232825093, say: cold}
+  - in: {T: 2.85}
+    out: {chi2: 302792781.94397324, kpeak: 5.588845870596737, say: hot}

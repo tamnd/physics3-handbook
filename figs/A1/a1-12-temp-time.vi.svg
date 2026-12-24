@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.23pt" height="209.86pt" viewBox="0 0 378.23 209.86">
 <!-- figure a1-12-temp-time from figs/A1/a1-12-temp-time.py, function temp_time; fig:bbg-temp-time -->
-<metadata id="m3-figure">{"name": "a1-12-temp-time", "source": "figs/A1/a1-12-temp-time.py", "function": "temp_time", "labels": ["fig:bbg-temp-time"], "sha256": "661acc2d7452adf9457291bac410ce2189c1ee089a29cec40b784ca936a4b493", "sidecar": "7eef2e154f6bfd57dfbd03077e6c9c4e707d73d960d32304375425e9e30d19ad", "alt": "A graph on log scales of the temperature of the radiation, from a hundredth of a kelvin to 10 to the 10 K, against the time since the Big Bang, from 1 second to 13.8 billion years, with ticks at 1 second, 1 minute, 1 day, 1 year, 1000 years, 1 million years and 1 billion years. The temperature falls along a nearly straight line, a little more steeply after matter takes over. Dots on the line mark: helium forms at 3 minutes and 10 to the 9 K; matter equals radiation at 50 000 years; the light is set free at 370 000 years and 3000 K; the first stars at 200 million years; and today at 13.8 billion years and 2.73 K."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-temp-time", "source": "figs/A1/a1-12-temp-time.py", "function": "temp_time", "labels": ["fig:bbg-temp-time"], "sha256": "b2bf093caf96ee7601c895db39d799dcff55a4235ba3a7bdc40f80c70e3c87e0", "sidecar": "60b4f1930995438a37cf06affae1cc906b061734fe557b6b2a96e1715e9d5c02", "alt": "A graph on log scales of the temperature of the radiation, from a hundredth of a kelvin to 10 to the 10 K, against the time since the Big Bang, from 1 second to 13.8 billion years, with ticks at 1 second, 1 minute, 1 day, 1 year, 1000 years, 1 million years and 1 billion years. The temperature falls along a nearly straight line, a little more steeply after matter takes over. Dots on the line mark: helium forms at 3 minutes and 10 to the 9 K; matter equals radiation at 50 000 years; the light is set free at 370 000 years and 3000 K; the first stars at 200 million years; and today at 13.8 billion years and 2.73 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,7 +119,7 @@
 <path d="M 1.62 -1.09 L 1.62 -2.88 C 1.62 -3.33 1.66 -3.89 1.66 -3.89 C 1.66 -3.94 1.61 -3.95 1.55 -3.95 C 1.3 -3.86 0.94 -3.78 0.31 -3.7 C 0.3 -3.64 0.31 -3.5 0.33 -3.45 C 0.83 -3.41 0.91 -3.34 0.91 -2.84 L 0.91 -1.09 C 0.91 -0.34 0.81 -0.33 0.27 -0.28 C 0.22 -0.22 0.22 -0.03 0.27 0.02 C 0.56 0.02 0.91 0 1.27 0 C 1.62 0 1.97 0.02 2.27 0.02 C 2.31 -0.03 2.31 -0.22 2.27 -0.28 C 1.72 -0.31 1.62 -0.34 1.62 -1.09 Z M 1.86 -5.36 C 1.86 -5.52 1.72 -5.88 1.23 -5.88 C 0.84 -5.88 0.56 -5.56 0.56 -5.38 C 0.56 -5.27 0.62 -5.12 0.8 -5.12 C 0.88 -5.12 1 -5.22 1 -5.31 C 1 -5.39 0.97 -5.44 0.95 -5.47 C 0.95 -5.48 0.94 -5.5 0.94 -5.55 C 0.94 -5.59 0.98 -5.64 1.16 -5.64 C 1.34 -5.64 1.42 -5.55 1.42 -5.34 C 1.42 -5.23 1.38 -5.12 1.3 -5.02 C 1.2 -4.88 1.08 -4.67 1.08 -4.38 L 1.33 -4.38 C 1.34 -4.61 1.44 -4.75 1.58 -4.89 C 1.73 -5.05 1.86 -5.19 1.86 -5.36 Z M 1.86 -5.36 "/>
 </g>
 <g id="glyph-3-19">
-<path d="M 3.45 -0.83 C 3.12 -0.5 2.86 -0.34 2.34 -0.34 C 2.02 -0.34 1.64 -0.53 1.38 -1 C 1.19 -1.3 1.08 -1.7 1.08 -2.22 L 3.47 -2.2 C 3.58 -2.2 3.64 -2.25 3.64 -2.36 C 3.64 -3.11 3.36 -3.91 2.12 -3.91 C 1.34 -3.91 0.33 -3.17 0.33 -1.81 C 0.33 -1.31 0.45 -0.83 0.75 -0.48 C 1.06 -0.12 1.48 0.09 2.12 0.09 C 2.8 0.09 3.28 -0.22 3.64 -0.69 C 3.61 -0.78 3.56 -0.83 3.45 -0.83 Z M 1.11 -2.53 C 1.28 -3.53 1.91 -3.61 2.12 -3.61 C 2.47 -3.61 2.86 -3.42 2.86 -2.67 C 2.86 -2.59 2.83 -2.55 2.73 -2.55 Z M 2.42 -6 L 1.73 -4.94 C 1.67 -4.83 1.64 -4.8 1.64 -4.69 C 1.64 -4.62 1.7 -4.58 1.77 -4.58 C 1.83 -4.58 1.89 -4.61 2.03 -4.75 L 3.06 -5.72 L 3.03 -5.81 C 2.83 -6.02 2.59 -6.03 2.55 -6.03 C 2.5 -6.03 2.44 -6.02 2.42 -6 Z M 2.42 -6 "/>
+<path d="M 3.45 -0.83 C 3.12 -0.5 2.86 -0.34 2.34 -0.34 C 2.02 -0.34 1.64 -0.53 1.38 -1 C 1.19 -1.3 1.08 -1.7 1.08 -2.22 L 3.47 -2.2 C 3.58 -2.2 3.64 -2.25 3.64 -2.36 C 3.64 -3.11 3.36 -3.91 2.12 -3.91 C 1.34 -3.91 0.33 -3.17 0.33 -1.81 C 0.33 -1.31 0.45 -0.83 0.75 -0.48 C 1.06 -0.12 1.48 0.09 2.12 0.09 C 2.8 0.09 3.28 -0.22 3.64 -0.69 C 3.61 -0.78 3.56 -0.83 3.45 -0.83 Z M 1.11 -2.53 C 1.28 -3.53 1.91 -3.61 2.12 -3.61 C 2.47 -3.61 2.86 -3.42 2.86 -2.67 C 2.86 -2.59 2.83 -2.55 2.73 -2.55 Z M 1.11 -2.53 "/>
 </g>
 <g id="glyph-3-20">
 <path d="M 0.84 -1.09 C 0.84 -0.34 0.75 -0.3 0.2 -0.28 C 0.16 -0.22 0.16 -0.03 0.2 0.02 C 0.52 0.02 0.84 0 1.2 0 C 1.56 0 1.91 0.02 2.2 0.02 C 2.25 -0.03 2.25 -0.22 2.2 -0.28 C 1.66 -0.3 1.56 -0.34 1.56 -1.09 L 1.56 -5.22 C 1.56 -5.8 1.59 -6.16 1.59 -6.16 C 1.59 -6.22 1.56 -6.25 1.48 -6.25 C 1.25 -6.16 0.58 -6.03 0.22 -6 C 0.2 -5.94 0.22 -5.8 0.28 -5.73 C 0.8 -5.7 0.84 -5.67 0.84 -5 Z M 0.84 -1.09 "/>
@@ -489,42 +489,42 @@
 <use xlink:href="#glyph-3-0" x="343.6" y="106.458"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-26" x="249.562" y="148.714"/>
-<use xlink:href="#glyph-3-34" x="253.392" y="148.714"/>
-<use xlink:href="#glyph-3-26" x="257.481" y="148.714"/>
+<use xlink:href="#glyph-3-26" x="235.445" y="148.714"/>
+<use xlink:href="#glyph-3-34" x="239.275" y="148.714"/>
+<use xlink:href="#glyph-3-26" x="243.364" y="148.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="263.548" y="148.714"/>
-<use xlink:href="#glyph-3-36" x="267.038" y="148.714"/>
-<use xlink:href="#glyph-3-35" x="271.127" y="148.714"/>
+<use xlink:href="#glyph-3-2" x="249.431" y="148.714"/>
+<use xlink:href="#glyph-3-36" x="252.921" y="148.714"/>
+<use xlink:href="#glyph-3-35" x="257.01" y="148.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-38" x="277.874" y="148.714"/>
-<use xlink:href="#glyph-3-39" x="282.402" y="148.714"/>
-<use xlink:href="#glyph-3-17" x="286.491" y="148.714"/>
+<use xlink:href="#glyph-3-38" x="263.757" y="148.714"/>
+<use xlink:href="#glyph-3-39" x="268.285" y="148.714"/>
+<use xlink:href="#glyph-3-17" x="272.374" y="148.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="293.479" y="148.714"/>
-<use xlink:href="#glyph-3-15" x="296.307" y="148.714"/>
-<use xlink:href="#glyph-3-40" x="298.732" y="148.714"/>
-<use xlink:href="#glyph-3-7" x="302.732" y="148.714"/>
+<use xlink:href="#glyph-3-6" x="279.363" y="148.714"/>
+<use xlink:href="#glyph-3-15" x="282.191" y="148.714"/>
+<use xlink:href="#glyph-3-40" x="284.616" y="148.714"/>
+<use xlink:href="#glyph-3-7" x="288.615" y="148.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-41" x="257.284" y="161.075"/>
-<use xlink:href="#glyph-3-13" x="261.445" y="161.075"/>
-<use xlink:href="#glyph-3-13" x="265.606" y="161.075"/>
+<use xlink:href="#glyph-3-41" x="243.168" y="161.075"/>
+<use xlink:href="#glyph-3-13" x="247.329" y="161.075"/>
+<use xlink:href="#glyph-3-13" x="251.49" y="161.075"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="272.004" y="161.075"/>
-<use xlink:href="#glyph-3-14" x="274.832" y="161.075"/>
-<use xlink:href="#glyph-3-15" x="278.16" y="161.075"/>
-<use xlink:href="#glyph-3-16" x="280.585" y="161.075"/>
-<use xlink:href="#glyph-3-17" x="284.585" y="161.075"/>
+<use xlink:href="#glyph-3-6" x="257.887" y="161.075"/>
+<use xlink:href="#glyph-3-14" x="260.715" y="161.075"/>
+<use xlink:href="#glyph-3-15" x="264.044" y="161.075"/>
+<use xlink:href="#glyph-3-16" x="266.469" y="161.075"/>
+<use xlink:href="#glyph-3-17" x="270.469" y="161.075"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="291.574" y="161.075"/>
-<use xlink:href="#glyph-3-11" x="296.424" y="161.075"/>
-<use xlink:href="#glyph-3-12" x="300.513" y="161.075"/>
+<use xlink:href="#glyph-3-7" x="277.457" y="161.075"/>
+<use xlink:href="#glyph-3-11" x="282.307" y="161.075"/>
+<use xlink:href="#glyph-3-12" x="286.396" y="161.075"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-7" x="308.062" y="168.256"/>
