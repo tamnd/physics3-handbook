@@ -5601,6 +5601,127 @@
   dim: M L^2 T^-2
   unit: J
   home: Q1/09-franck-hertz
+# Q1 Modern Physics, chapter 10
+- symbol: '\mu'
+  name: magnetic moment of an atom or an orbit
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\mu_z'
+  name: component of a magnetic moment along the field
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\mu_s'
+  name: magnetic moment of the spin of the electron
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\gamma'
+  name: gyromagnetic ratio of an orbit
+  dim: M^-1 T I
+  unit: C/kg
+  home: Q1/10-space-quantization
+- symbol: I
+  name: current of an orbiting charge
+  dim: I
+  unit: A
+  home: Q1/10-space-quantization
+- symbol: A
+  name: area enclosed by an orbit
+  dim: L^2
+  unit: m^2
+  home: Q1/10-space-quantization
+- symbol: T
+  name: temperature of the oven
+  dim: Θ
+  unit: K
+  home: Q1/10-space-quantization
+- symbol: 'T_\mathrm{p}'
+  name: period of an orbit
+  dim: T
+  unit: s
+  home: Q1/10-space-quantization
+- symbol: '\omega_\mathrm{L}'
+  name: Larmor angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: Q1/10-space-quantization
+- symbol: G
+  name: magnetic field gradient along the field
+  dim: M T^-2 I^-1 L^-1
+  unit: T/m
+  home: Q1/10-space-quantization
+- symbol: D
+  name: length of the magnet of a beam experiment
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: K
+  name: kinetic energy of an atom of the beam
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: '\Delta'
+  name: distance between two beams at the plate
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: a
+  name: gap between the two bands of the trace
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: b
+  name: distance between the middles of the two bands
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: d
+  name: distance of the beam from the knife edge
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: P
+  name: fraction of the moments in a range
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: n
+  name: number of a Bohr orbit
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: l
+  name: orbital quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: m_l
+  name: magnetic quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: s
+  name: spin quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: m_s
+  name: spin magnetic quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: g
+  name: g-factor of a magnetic moment
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: S
+  name: spin angular momentum of the electron
+  dim: M L^2 T^-1
+  unit: J s
+  home: Q1/10-space-quantization
 
 # T1 Thermal Physics
 - symbol: T

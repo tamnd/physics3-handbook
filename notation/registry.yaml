@@ -557,6 +557,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the radius of the orbit'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: "the distance of a nebula in Hubble's table of 1929"
@@ -647,6 +650,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the temperature'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the exact time of the fall'
@@ -1075,6 +1081,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the mass of an orbiting particle'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the mass of a body'
@@ -1176,6 +1185,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the number of a Bohr orbit'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the number of atoms per unit volume; in section 05, the whole number of a shell'
@@ -1527,6 +1539,10 @@ symbols:
     meaning: the Poynting vector
     concept: poynting-vector
     volume: E1
+    local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the spin of the electron'
   # E1 Electricity and Magnetism, chapter 9
   - latex: '\mathbf{m}'
     macro: '\mathbf{m}'
@@ -2045,6 +2061,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the gyromagnetic ratio'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the normal gravity at a latitude and a height'
@@ -2116,6 +2135,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the spin quantum number'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the spread of the residuals of a fit, with $n - 1$ in its mean'
@@ -2447,6 +2469,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the fraction of the moments'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'a power'
@@ -3077,6 +3102,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the distance between the two beams at the plate'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the gap between two results'
@@ -3094,6 +3122,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the area of the orbit'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the intercept of the line through the spacings'
@@ -3674,6 +3705,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the gap between the bands'
       # A1 chapter 11, sections 01 to 03 (part A)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the long axis of the image of an elliptical galaxy'
@@ -4631,6 +4665,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the field gradient $\partial B_z/\partial z$'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the constant of gravitation'
@@ -6806,6 +6843,55 @@ symbols:
     macro: 'E_\mathrm{t}'
     meaning: 'the depth of a trap in a crystal'
     volume: Q1
+  # Q1 Modern Physics, chapter 10
+  - latex: '\boldsymbol{\mu}'
+    macro: '\boldsymbol{\mu}'
+    meaning: 'the magnetic moment of an atom or an orbit'
+    volume: Q1
+  - latex: '\mu_z'
+    macro: '\mu_z'
+    meaning: 'the component of a magnetic moment along the field'
+    volume: Q1
+  - latex: '\mathbf{L}'
+    macro: '\mathbf{L}'
+    meaning: 'the orbital angular momentum of an electron'
+    volume: Q1
+  - latex: '\omega_\mathrm{L}'
+    macro: '\omega_\mathrm{L}'
+    meaning: 'the Larmor angular frequency'
+    volume: Q1
+  - latex: 'F_z'
+    macro: 'F_z'
+    meaning: 'the component along the field of the force on a magnetic moment'
+    volume: Q1
+  - latex: 'B_z'
+    macro: 'B_z'
+    meaning: 'the component of the magnetic field along $z$'
+    volume: Q1
+  - latex: 'm_\mathrm{Ag}'
+    macro: 'm_\mathrm{Ag}'
+    meaning: 'the mass of a silver atom'
+    volume: Q1
+  - latex: 'm_l'
+    macro: 'm_l'
+    meaning: 'the magnetic quantum number'
+    volume: Q1
+  - latex: 'L_z'
+    macro: 'L_z'
+    meaning: 'the component of the orbital angular momentum along the field'
+    volume: Q1
+  - latex: 'S_z'
+    macro: 'S_z'
+    meaning: 'the component of the spin along the field'
+    volume: Q1
+  - latex: 'm_s'
+    macro: 'm_s'
+    meaning: 'the spin magnetic quantum number'
+    volume: Q1
+  - latex: '\boldsymbol{\mu}_s'
+    macro: '\boldsymbol{\mu}_s'
+    meaning: 'the magnetic moment of the spin of the electron'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -7167,6 +7253,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the length of the magnet'
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the diameter of a coin'
@@ -7496,6 +7585,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the g-factor'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the number of states of a level'
@@ -8359,6 +8451,10 @@ symbols:
     macro: 'l'
     meaning: 'the length of a limb or of a tube'
     volume: F1
+    local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the orbital quantum number'
   - latex: 'r_k'
     macro: 'r_k'
     meaning: 'the radius of a tube of level k'

@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-10-bands.py in Vietnamese.
+'classical': 'cổ điển'
+'b, 1922': 'b, 1922'
+'A graph of the number of atoms, in arbitrary units, against the position across the trace from minus 0.4 to 0.4 mm. A solid curve has two peaks at minus 0.104 and plus 0.104 mm and falls nearly to zero at the centre. A dashed curve, labelled classical, has one maximum at the centre, higher than the peaks of the solid curve. Two short vertical lines at minus 0.10 and plus 0.10 mm are labelled b, 1922.': 'Đồ thị số nguyên tử, theo đơn vị tuỳ ý, theo vị trí cắt ngang vết từ âm 0,4 đến 0,4 mm. Một đường liền có hai đỉnh ở âm 0,104 và cộng 0,104 mm, và giảm gần tới không ở chính giữa. Một đường nét đứt ghi cổ điển có một cực đại ở chính giữa, cao hơn các đỉnh của đường liền. Hai vạch ngắn thẳng đứng ở âm 0,10 và cộng 0,10 mm được ghi b, năm 1922.'

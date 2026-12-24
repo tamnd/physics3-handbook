@@ -99,7 +99,7 @@ The integrand is positive, and the upper limit shrinks as $|z|$ grows. So $n(z)$
 :::
 
 ::: solution exr:stg-moment-data
-(a) By @ex:stg-moment-1922, $\mu = 6k_\mathrm{B}Tb/(GD^2)$. With $6k_\mathrm{B}Tb = \qty{2.192e-23}{J}$ and $D^2 = \qty{1.225e-3}{m^2}$ this is $\mu = \qty{1.789e-20}{J.T^{-1}.m^{-1}}/G$. The four gradients 2350, 1810, 1360 and $\qty{1120}{T/m}$ give 0.82, 1.07, 1.42 and $1.72\,\mu_\mathrm{B}$. (b) Setting $\mu = \mu_\mathrm{B}$ gives $G = \qty{1.789e-20}{J.T^{-1}.m^{-1}}/\mu_\mathrm{B} = \qty{1929}{T/m}$. (c) It lies between $\qty{2.35}{T/mm}$ at $\qty{0.150}{mm}$ and $\qty{1.81}{T/mm}$ at $\qty{0.201}{mm}$. A straight line between them reaches $\qty{1.93}{T/mm}$ at $\qty{0.190}{mm}$.
+(a) By @ex:stg-moment-1922, $\mu = 6k_\mathrm{B}Tb/(GD^2)$. With $6k_\mathrm{B}Tb = \qty{2.192e-23}{J}$ and $D^2 = \qty{1.225e-3}{m^2}$ this is $\mu = \qty{1.789e-20}{J/(T.m)}/G$. The four gradients 2350, 1810, 1360 and $\qty{1120}{T/m}$ give 0.82, 1.07, 1.42 and $1.72\,\mu_\mathrm{B}$. (b) Setting $\mu = \mu_\mathrm{B}$ gives $G = \qty{1.789e-20}{J/(T.m)}/\mu_\mathrm{B} = \qty{1929}{T/m}$. (c) It lies between $\qty{2.35}{T/mm}$ at $\qty{0.150}{mm}$ and $\qty{1.81}{T/mm}$ at $\qty{0.201}{mm}$. A straight line between them reaches $\qty{1.93}{T/mm}$ at $\qty{0.190}{mm}$.
 :::
 
 ::: answer exr:stg-peak
