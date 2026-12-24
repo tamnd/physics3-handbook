@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/02-the-two-postulates/solutions.md
-source_hash: "00000000"
+source_hash: "ff7ab83f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ và hệ quy chiếu
 source: content/R1-special-relativity/02-the-two-postulates/02-pst-clocks.md
-source_hash: "00000000"
+source_hash: "69d3288e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,0 +1,70 @@
+# R1, chapter 2, fig:pst-sync. Einstein's rule for two clocks A and B a distance d apart, as figs/R1/r1-02-sync.py
+# and eq:pst-offset. Clock B starts with the offset b from A. A sends a flash at t1 = 0; light takes T = d/c each way,
+# so B reflects it at t2 = b + T on its own face and A receives it at t4 = 2T. The midpoint (t1 + t4)/2 = T, and the
+# offset found by the rule is t2 - T = b. The reader sets d and b. The start values d = 3.0 km, b = 4.0 us give the
+# still picture: 14.0, 20.0, 10.0 and 4.0 us.
+inputs:
+  - key: d
+    label:
+      en: "Distance from A to B, <var>d</var> (km)"
+      vi: "Khoảng cách từ A tới B, <var>d</var> (km)"
+    min: 0.3
+    max: 3
+    step: 0.1
+    start: 3
+  - key: b
+    label:
+      en: "Offset of clock B at the start (µs)"
+      vi: "Độ lệch lúc đầu của đồng hồ B (µs)"
+    min: -5
+    max: 5
+    step: 0.5
+    start: 4
+readout:
+  - key: t2
+    label:
+      en: "B at the reflection, <var>t</var><sub>2</sub>"
+      vi: "B lúc phản xạ, <var>t</var><sub>2</sub>"
+    unit: "µs"
+    digits: 1
+  - key: t4
+    label:
+      en: "A at the return, <var>t</var><sub>4</sub>"
+      vi: "A lúc trở về, <var>t</var><sub>4</sub>"
+    unit: "µs"
+    digits: 1
+  - key: mid
+    label:
+      en: "Midpoint, (<var>t</var><sub>1</sub> + <var>t</var><sub>4</sub>)/2"
+      vi: "Điểm giữa, (<var>t</var><sub>1</sub> + <var>t</var><sub>4</sub>)/2"
+    unit: "µs"
+    digits: 1
+  - key: delta
+    label:
+      en: "Offset, <var>δ</var>"
+      vi: "Độ lệch, <var>δ</var>"
+    unit: "µs"
+    digits: 1
+say:
+  synced:
+    en: "B reads {t2} µs when the flash arrives, which is the midpoint of 0 and {t4} µs. The two clocks are in step, and nothing is set."
+    vi: "B chỉ {t2} µs khi chớp sáng tới, đúng bằng điểm giữa của 0 và {t4} µs. Hai đồng hồ khớp nhau, và không phải chỉnh gì."
+  ahead:
+    en: "B reads {t2} µs when the flash arrives, but the midpoint of 0 and {t4} µs is {mid} µs. B is ahead by {delta} µs, so it is set back by that much."
+    vi: "B chỉ {t2} µs khi chớp sáng tới, nhưng điểm giữa của 0 và {t4} µs là {mid} µs. B sớm hơn {delta} µs, nên được chỉnh lùi chừng ấy."
+  behind:
+    en: "B reads {t2} µs when the flash arrives, but the midpoint of 0 and {t4} µs is {mid} µs. The offset is {delta} µs: B is behind, so it is set forward."
+    vi: "B chỉ {t2} µs khi chớp sáng tới, nhưng điểm giữa của 0 và {t4} µs là {mid} µs. Độ lệch là {delta} µs: B chậm hơn, nên được chỉnh tiến lên."
+checks:
+  # fig:pst-sync: T = 3000/c = 10.007 us; t2 = 14.007, t4 = 20.014, midpoint 10.007, offset 4
+  - in: {}
+    out: {t2: 14.006922855944561, t4: 20.013845711889122, mid: 10.006922855944561, delta: 4, say: ahead}
+  # clocks in step at 3.0 km
+  - in: {b: 0}
+    out: {t2: 10.006922855944561, delta: 0, say: synced}
+  # the low end of each slider: d = 0.3 km, T = 1.0007 us; b = -5 us, B behind
+  - in: {d: 0.3, b: -5}
+    out: {t2: -3.999307714405544, t4: 2.0013845711889122, mid: 1.0006922855944561, delta: -5, say: behind}
+  # the high end of each slider: b = 5 us
+  - in: {b: 5}
+    out: {t2: 15.006922855944561, delta: 5, say: ahead}

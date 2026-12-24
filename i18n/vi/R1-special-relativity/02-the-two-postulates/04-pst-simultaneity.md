@@ -1,7 +1,7 @@
 ---
 title: Tính tương đối của sự đồng thời
 source: content/R1-special-relativity/02-the-two-postulates/04-pst-simultaneity.md
-source_hash: "00000000"
+source_hash: "e5f3c8ba"
 translator: agent
 reviewed_by: ""
 ---

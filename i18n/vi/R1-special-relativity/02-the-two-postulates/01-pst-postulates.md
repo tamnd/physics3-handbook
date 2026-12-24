@@ -1,7 +1,7 @@
 ---
 title: Hai tiên đề
 source: content/R1-special-relativity/02-the-two-postulates/01-pst-postulates.md
-source_hash: "00000000"
+source_hash: "1fb60471"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Chương 1 để lại cho vật lí hai quy tắc không thể cùng đúng. C�
 Bài báo "Về điện động lực học của các vật chuyển động" của Einstein không mở đầu bằng ête [@einstein1905d]. Nó mở đầu bằng một nam châm và một cuộn dây. Đưa nam châm lại gần cuộn dây thì có dòng điện chạy trong cuộn dây. Giữ nam châm đứng yên và đưa cuộn dây lại gần nó với cùng tốc độ thì cũng có dòng điện ấy (@fig:pst-magnet-coil). Dòng điện chỉ phụ thuộc vào chuyển động của vật này so với vật kia.
 
 ::: figure fig:pst-magnet-coil {fig=r1-02-magnet-coil width=1}
-Hai trường hợp trong bài báo năm 1905 của Einstein [@einstein1905d]. (a) Nam châm chuyển động lại gần cuộn dây với tốc độ $v$, cuộn dây đứng yên. (b) Cuộn dây chuyển động lại gần nam châm với tốc độ $v$, nam châm đứng yên. Đồng hồ đo trên cuộn dây chỉ cùng một dòng điện trong cả hai trường hợp.
+Hai trường hợp trong bài báo năm 1905 của Einstein [@einstein1905d]. (a) Nam châm chuyển động lại gần cuộn dây với tốc độ $v$, cuộn dây đứng yên. (b) Cuộn dây chuyển động lại gần nam châm với tốc độ $v$, nam châm đứng yên. Điện kế nối với cuộn dây chỉ cùng một dòng điện trong cả hai trường hợp.
 :::
 
 Lí thuyết thời ấy kể hai trường hợp bằng hai lời khác nhau. Trong trường hợp (a), nam châm chuyển động làm từ trường tại cuộn dây thay đổi. Từ trường biến thiên sinh ra điện trường, và điện trường ấy đẩy các điện tích chạy quanh dây. Trong trường hợp (b), từ trường tại cuộn dây không đổi, và không có điện trường nào. Các điện tích trong dây chuyển động cùng cuộn dây qua từ trường, và lực từ $q\mathbf{v}\times\mathbf{B}$ đẩy chúng dọc theo dây. Một cách kể dùng điện trường, cách kia dùng lực từ. Thế nhưng hai cách cho đúng cùng một dòng điện.

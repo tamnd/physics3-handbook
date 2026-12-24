@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/02-the-two-postulates/summary.md
-source_hash: "00000000"
+source_hash: "d0c1743c"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Hai tiên đề của Einstein
 source: content/R1-special-relativity/02-the-two-postulates/index.md
-source_hash: "00000000"
+source_hash: "6e504f71"
 translator: agent
 reviewed_by: ""
 ---
