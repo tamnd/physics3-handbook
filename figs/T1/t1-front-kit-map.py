@@ -44,7 +44,7 @@ ALT = ("A grid with the nineteen items of the kit in rows and the fourteen chapt
        "a data lab and uses no item.")
 
 
-@figure("t1-front-kit-map", size=(FULL, 3.8), alt=ALT)
+@figure("t1-front-kit-map", size=(FULL, 3.6), alt=ALT)
 def kit_map(c):
     n = len(KIT)
     top = n * DY
