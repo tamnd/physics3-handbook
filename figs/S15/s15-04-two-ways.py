@@ -16,7 +16,7 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 KF = 0.05                      # units of the drawing for each newton
-LD = 2.2                       # the slope as drawn
+LD = 2.6                       # the slope as drawn
 XF = 2.2                       # the foot of the ramp
 BW, BH = 0.42, 0.28            # the block
 c30, s30 = math.cos(math.radians(TW_T)), math.sin(math.radians(TW_T))
@@ -44,12 +44,12 @@ def two_ways(a, b):
     a.path([top, (XF, 0.0), (top[0], 0.0)], color="ink", width=style.CURVE, closed=True, fill="muted!20")
     a.arc((XF, 0.0), 0.42, 150, 180, color="ink", width=style.CTRL)
     a.label((XF - 0.5, 0.1), r"30^\circ", pos="left", gap=1)
-    p = at(top, 0.85)                       # the middle of the bottom face of the block
+    p = at(top, 0.8)                       # the middle of the bottom face of the block
     corners = [at(p, -BW / 2), at(p, BW / 2), at(p, BW / 2, BH), at(p, -BW / 2, BH)]
     a.path(corners, color="ink", width=style.CURVE, closed=True, fill="muted")
     centre = at(p, 0.0, BH / 2)
     tip = ph.force(a, centre, (0.0, -KF * TW_M * G), kind="weight")
-    a.label(tuple(tip), "F_g", pos="right", gap=3, color="series1")
+    a.label(((centre[0] + tip[0]) / 2, (centre[1] + tip[1]) / 2 - 0.15), "F_g", pos="right", gap=3, color="series1")
     tip = ph.force(a, at(p, 0.08), (KF * TW_FN * N[0], KF * TW_FN * N[1]), kind="normal")
     a.label(tuple(tip), "F_N", pos="above right", gap=2, color="series3")
     back = at(p, -BW / 2, 0.02)

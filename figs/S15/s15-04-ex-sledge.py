@@ -28,7 +28,7 @@ ALT = ("Two parts. (a) On the left a snowy hill curves down to level snow. A chi
        "across at the top of the full bars.")
 
 
-@figure("s15-04-ex-sledge", size=(5.2, 2.0), panels=2, ratios=(1.3, 1), alt=ALT)
+@figure("s15-04-ex-sledge", size=(5.2, 2.0), panels=2, ratios=(1.1, 1.2), alt=ALT)
 def ex_sledge(a, b):
     a.caption = "sliding to rest"
     hill = [(-0.75, 0.0), (-0.75, 0.7)] + [(-0.75 + 0.06 * i, 0.7 * (1 - i / 12) ** 2) for i in range(1, 13)]
@@ -47,9 +47,9 @@ def ex_sledge(a, b):
     a.label((xs, 0.6), "v = 0", pos="above", gap=2)
     ph.dimension(a, (xs, -0.32), (xf, -0.32), r"18.3\,\mathrm{m}")
     b.caption = "energy bars"
-    xs3 = [0.0, 1.3, 2.6]
+    xs3 = [0.0, 1.5, 3.0]
     vals = [{"K": r"450\,\mathrm{J}"}, {"K": r"225\,\mathrm{J}", "Eth": r"225\,\mathrm{J}"}, {"Eth": r"450\,\mathrm{J}"}]
-    stage_bars(b, xs3, 0.0, list(SL_STAGES), keys=("K", "Eth"), scale=S, w=0.3, gap=0.28, values=vals,
+    stage_bars(b, xs3, 0.0, list(SL_STAGES), keys=("K", "Eth"), scale=S, w=0.3, gap=0.38, values=vals,
                heads=("foot of hill", "halfway", "stop"), head_y=-0.36)
     b.path([(xs3[0] - 0.4, 1.0), (xs3[-1] + 0.6, 1.0)], color="muted", width=style.CONSTR, dash="dashed")
     b.label((xs3[-1] + 0.6, 1.0), r"450\,\mathrm{J}", pos="right", color="muted")
