@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.58pt" height="186.67pt" viewBox="0 0 366.58 186.67">
 <!-- figure t1-12-lab-setup from figs/T1/t1-12-lab-setup.py, function lab_setup; fig:phs-lab-setup -->
-<metadata id="m3-figure">{"name": "t1-12-lab-setup", "source": "figs/T1/t1-12-lab-setup.py", "function": "lab_setup", "labels": ["fig:phs-lab-setup"], "sha256": "ce9d46a70ca27961f4a4fe069fa4d0573d83ec53dc0dee9d38bf2d86f95b3674", "sidecar": "1453d55ec4af7af5896508c76ca46b3d557490adeaa066e94fe45c3751912eb8", "alt": "Two drawings, not to scale. (a) A syringe stands tip up in a clamp on a stand. A layer of hot water sits on its plunger, with a few bubbles in it, and a gas space above. A short tube runs from the tip up and over into the lid of a small bottle. Inside the bottle a pressure sensor board hangs from its cable, which leaves through the lid to an Arduino board. On the right a jar of hot water stands on the table with a probe in it, whose cable runs up to the Arduino. (b) The syringe twice. Joined: the plunger is high and the syringe holds only water up to its tip. Pulled: the plunger is low, an arrow marks the pull, the water sits on the plunger with bubbles in it, and a large space of air lies above it."}</metadata>
+<metadata id="m3-figure">{"name": "t1-12-lab-setup", "source": "figs/T1/t1-12-lab-setup.py", "function": "lab_setup", "labels": ["fig:phs-lab-setup"], "sha256": "2289cbe2679fc6092ef80b761d52099d12a3a20dea91d81c902d0f34d888b625", "sidecar": "1453d55ec4af7af5896508c76ca46b3d557490adeaa066e94fe45c3751912eb8", "alt": "Two drawings, not to scale. (a) A syringe stands tip up in a clamp on a stand. A layer of hot water sits on its plunger, with a few bubbles in it, and a gas space above. A short tube runs from the tip up and over into the lid of a small bottle. Inside the bottle a pressure sensor board hangs from its cable, which leaves through the lid to an Arduino board. On the right a jar of hot water stands on the table with a probe in it, whose cable runs up to the Arduino. (b) The syringe twice. Joined: the plunger is high and the syringe holds only water up to its tip. Pulled: the plunger is low, an arrow marks the pull, the water sits on the plunger with bubbles in it, and a large space of air lies above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,25 +149,25 @@
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 73.59 -73.33 L 77.39 -73.33 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 73.59 -84.19 L 77.39 -84.19 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 73.59 -95.05 L 77.39 -95.05 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="none" stroke-width="5.978" stroke="#1f2328" stroke-miterlimit="10" d="M 81.73 -20.1 L 81.73 -5.44 L 125.18 -5.44 L 125.18 -27.16 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="none" stroke-width="3.786" stroke="#eff3fc" stroke-miterlimit="10" d="M 81.73 -20.1 L 81.73 -5.44 L 125.18 -5.44 L 125.18 -27.16 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="#eff3fc" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 149.07 -67.89 L 149.93 -67.78 L 150.69 -67.47 L 151.37 -66.93 L 151.88 -66.27 L 152.22 -65.48 L 152.33 -64.63 L 152.33 -33.14 L 152.22 -32.29 L 151.88 -31.52 L 151.37 -30.84 L 150.69 -30.3 L 149.93 -29.99 L 149.07 -29.88 L 117.58 -29.88 L 116.73 -29.99 L 115.94 -30.3 L 115.26 -30.84 L 114.75 -31.52 L 114.44 -32.29 L 114.32 -33.14 L 114.32 -64.63 L 114.44 -65.48 L 114.75 -66.27 L 115.26 -66.93 L 115.94 -67.47 L 116.73 -67.78 L 117.58 -67.89 Z M 149.07 -67.89 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="#b5b8bf" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 112.68 -29.88 L 153.95 -29.88 L 153.95 -25.54 L 112.68 -25.54 Z M 112.68 -29.88 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 140.37 -29.88 L 140.37 -40.74 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 134.96 -49.98 L 145.81 -49.98 L 145.81 -40.74 L 134.96 -40.74 Z M 134.96 -49.98 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 140.37 -25.54 L 140.37 -10.89 L 168.61 -10.89 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="none" stroke-width="5.978" stroke="#1f2328" stroke-miterlimit="10" d="M 81.73 -20.1 L 81.73 -5.44 L 119.74 -5.44 L 119.74 -27.16 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="none" stroke-width="3.786" stroke="#eff3fc" stroke-miterlimit="10" d="M 81.73 -20.1 L 81.73 -5.44 L 119.74 -5.44 L 119.74 -27.16 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="#eff3fc" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 153.41 -67.89 L 154.26 -67.78 L 155.06 -67.47 L 155.71 -66.93 L 156.25 -66.27 L 156.56 -65.48 L 156.67 -64.63 L 156.67 -33.14 L 156.56 -32.29 L 156.25 -31.52 L 155.71 -30.84 L 155.06 -30.3 L 154.26 -29.99 L 153.41 -29.88 L 113.22 -29.88 L 112.4 -29.99 L 111.6 -30.3 L 110.92 -30.84 L 110.41 -31.52 L 110.07 -32.29 L 109.99 -33.14 L 109.99 -64.63 L 110.07 -65.48 L 110.41 -66.27 L 110.92 -66.93 L 111.6 -67.47 L 112.4 -67.78 L 113.22 -67.89 Z M 153.41 -67.89 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="#b5b8bf" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 108.34 -29.88 L 158.29 -29.88 L 158.29 -25.54 L 108.34 -25.54 Z M 108.34 -29.88 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 133.32 -29.88 L 133.32 -40.74 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 127.9 -49.98 L 138.76 -49.98 L 138.76 -40.74 L 127.9 -40.74 Z M 127.9 -49.98 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 133.32 -25.54 L 133.32 -10.89 L 168.61 -10.89 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="#e9eaec" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 203.93 -21.74 L 204.61 -21.63 L 205.29 -21.37 L 205.83 -20.95 L 206.28 -20.38 L 206.54 -19.73 L 206.62 -19.02 L 206.62 -2.72 L 206.54 -2.01 L 206.28 -1.36 L 205.83 -0.79 L 205.29 -0.37 L 204.61 -0.11 L 203.93 0 L 171.33 0 L 170.62 -0.11 L 169.97 -0.37 L 169.43 -0.79 L 168.98 -1.36 L 168.72 -2.01 L 168.61 -2.72 L 168.61 -19.02 L 168.72 -19.73 L 168.98 -20.38 L 169.43 -20.95 L 169.97 -21.37 L 170.62 -21.63 L 171.33 -21.74 Z M 203.93 -21.74 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="#d2dcf7" stroke-width="0.498" stroke="#d2dcf7" stroke-miterlimit="10" d="M 157.75 -152.05 L 195.76 -152.05 L 195.76 -114.04 L 157.75 -114.04 Z M 157.75 -152.05 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 157.75 -103.18 L 157.75 -152.05 L 195.76 -152.05 L 195.76 -103.18 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 176.77 -138.48 L 176.77 -81.47 L 190.35 -81.47 L 190.35 -21.74 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <path fill="#aeb1b9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 175.13 -143.92 L 178.39 -143.92 L 178.39 -127.62 L 175.13 -127.62 Z M 175.13 -143.92 " transform="matrix(0.998, 0, 0, -0.998, -8.62, 4.969)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="116.455" y="64.363"/>
-<use xlink:href="#glyph-0-1" x="121.718" y="64.363"/>
-<use xlink:href="#glyph-0-2" x="129.227" y="64.363"/>
-<use xlink:href="#glyph-0-3" x="134.07" y="64.363"/>
-<use xlink:href="#glyph-0-4" x="138.232" y="64.363"/>
-<use xlink:href="#glyph-0-5" x="142.394" y="64.363"/>
+<use xlink:href="#glyph-0-0" x="109.409" y="64.363"/>
+<use xlink:href="#glyph-0-1" x="114.672" y="64.363"/>
+<use xlink:href="#glyph-0-2" x="122.182" y="64.363"/>
+<use xlink:href="#glyph-0-3" x="127.024" y="64.363"/>
+<use xlink:href="#glyph-0-4" x="131.186" y="64.363"/>
+<use xlink:href="#glyph-0-5" x="135.348" y="64.363"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="163.402" y="18.9"/>
@@ -193,13 +193,13 @@
 <use xlink:href="#glyph-0-17" x="120.141" y="85.524"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="174.142" y="108.394"/>
-<use xlink:href="#glyph-0-19" x="178.671" y="108.394"/>
-<use xlink:href="#glyph-0-9" x="182.761" y="108.394"/>
+<use xlink:href="#glyph-0-18" x="136.885" y="99.198"/>
+<use xlink:href="#glyph-0-19" x="141.414" y="99.198"/>
+<use xlink:href="#glyph-0-9" x="145.505" y="99.198"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="189.752" y="108.394"/>
-<use xlink:href="#glyph-0-12" x="194.281" y="108.394"/>
+<use xlink:href="#glyph-0-18" x="152.495" y="99.198"/>
+<use xlink:href="#glyph-0-12" x="157.024" y="99.198"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="33.425" y="73.102"/>
