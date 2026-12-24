@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-12-bound.py in Vietnamese.
+'time 1': 'thời điểm 1'
+'time 2': 'thời điểm 2'
+'bound pair': 'cặp liên kết'
+'Two pictures of the same square grid of nine places, at time 1 and at time 2. Between them the grid doubles in size: the distance between neighbouring places goes from one unit to two. At each place sits a small galaxy, which has the same size in both pictures. At the centre sits a pair of galaxies inside a dashed circle, bound by their gravity; the pair has the same separation in both pictures.': 'Hai hình của cùng một lưới vuông chín vị trí, ở thời điểm 1 và thời điểm 2. Giữa hai lúc, lưới lớn gấp đôi: khoảng cách giữa hai vị trí cạnh nhau tăng từ một đơn vị lên hai. Ở mỗi vị trí có một thiên hà nhỏ, có cùng kích thước trong cả hai hình. Ở giữa có một cặp thiên hà trong một đường tròn đứt nét, được liên kết bởi lực hấp dẫn của chúng; khoảng cách giữa hai thiên hà của cặp như nhau trong cả hai hình.'

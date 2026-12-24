@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-12-exr-sn.py in Vietnamese.
+'$\mu\;(\mathrm{mag})$': '$\mu\;(\mathrm{cấp})$'
+'$\mu - \mu_\text{empty}\;(\mathrm{mag})$': '$\mu - \mu_\text{rỗng}\;(\mathrm{cấp})$'
+'$\text{Planck},\ \Omega_\mathrm{m} = 0.315,\ \Omega_\Lambda = 0.685$': '$\text{Planck};\ \Omega_\mathrm{m} = 0{,}315;\ \Omega_\Lambda = 0{,}685$'
+'$\text{empty}$': '$\text{vũ trụ rỗng}$'
+'$\text{matter only},\ \Omega_\mathrm{m} = 1$': '$\text{chỉ có vật chất},\ \Omega_\mathrm{m} = 1$'
+'$\text{supernova: } z = 0.5,\ \mu = 42.33$': '$\text{siêu tân tinh: } z = 0{,}5;\ \mu = 42{,}33$'
+'$H_0 = 67.4\ \mathrm{km/s/Mpc},\ c/H_0 = 4448\ \mathrm{Mpc}$': '$H_0 = 67{,}4\ \mathrm{km/s/Mpc};\ c/H_0 = 4448\ \mathrm{Mpc}$'
+'$42.33$': '$42{,}33$'
+'$42.22$': '$42{,}22$'
+'$41.94$': '$41{,}94$'
+'A graph in two panels of the distance modulus against the redshift on a logarithmic scale from 0.01 to 1, for a Hubble constant of 67.4. Top: three model curves, the Planck universe, an empty universe and a universe of matter only, rise together from 33 to 44, and one supernova sits at z = 0.5 and distance modulus 42.33. Bottom: the same curves less the empty universe. At z = 0.5 the Planck curve is 42.33, the empty universe 42.22 and matter only 41.94; the supernova lies on the Planck curve.': 'Đồ thị hai ô của môđun khoảng cách theo độ dịch chuyển đỏ trên thang lôgarit từ 0,01 đến 1, với hằng số Hubble 67,4. Ô trên: ba đường cong mô hình, vũ trụ Planck, một vũ trụ rỗng và một vũ trụ chỉ có vật chất, cùng đi lên từ 33 đến 44, và một siêu tân tinh nằm ở z = 0,5 với môđun khoảng cách 42,33. Ô dưới: cùng các đường cong đó trừ đi vũ trụ rỗng. Tại z = 0,5 đường cong Planck là 42,33, vũ trụ rỗng 42,22 và vũ trụ chỉ có vật chất 41,94; siêu tân tinh nằm trên đường cong Planck.'

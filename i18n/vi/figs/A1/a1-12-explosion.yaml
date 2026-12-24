@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-12-explosion.py in Vietnamese.
+'centre': 'tâm'
+'edge': 'rìa'
+'empty space': 'không gian trống'
+'explosion': 'vụ nổ'
+'earlier': 'trước'
+'later': 'sau'
+'expansion: no centre, no edge': 'giãn nở: không tâm, không rìa'
+'Two pictures side by side. Left, an explosion: a dot at the centre and pieces on two rings around it, each with an arrow pointing away from the centre, longer for the pieces farther out. A dashed circle marks the edge of the cloud, with empty space outside. Right, the expansion of the universe: two square windows on the same part of space, earlier and later. Earlier, dots fill the window in a close grid; later, the dots are twice as far apart. In both the grid runs past the window on every side. Two neighbouring galaxies, marked in colour, are a distance d apart earlier and 2d apart later. There is no centre and no edge.': 'Hai hình cạnh nhau. Bên trái, một vụ nổ: một chấm ở tâm và các mảnh trên hai vòng quanh nó, mỗi mảnh có một mũi tên chỉ ra xa tâm, dài hơn với các mảnh ở xa hơn. Một đường tròn đứt nét đánh dấu rìa của đám mảnh, bên ngoài là không gian trống. Bên phải, sự giãn nở của vũ trụ: hai ô vuông nhìn vào cùng một vùng không gian, lúc trước và lúc sau. Lúc trước, các chấm lấp đầy ô thành một lưới dày; lúc sau, các chấm cách nhau xa gấp đôi. Ở cả hai lúc, lưới chạy ra ngoài ô về mọi phía. Hai thiên hà cạnh nhau, được tô màu, cách nhau một khoảng d lúc trước và 2d lúc sau. Không có tâm và không có rìa.'

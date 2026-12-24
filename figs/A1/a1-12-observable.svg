@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.96pt" height="168.94pt" viewBox="0 0 168.96 168.94">
 <!-- figure a1-12-observable from figs/A1/a1-12-observable.py, function observable; fig:bbg-observable -->
-<metadata id="m3-figure">{"name": "a1-12-observable", "source": "figs/A1/a1-12-observable.py", "function": "observable", "labels": ["fig:bbg-observable"], "sha256": "c2296a83097124d92b8799d51481ae722b880294520b6513b4667d750189f926", "alt": "A circle stands for a sphere around us, with a dot marked us at the centre. An arrow from the centre to the edge is marked 46 billion light-years, now. A wavy arrow comes in from the edge to us, marked: light from the edge, left 13.8 billion years ago."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-observable", "source": "figs/A1/a1-12-observable.py", "function": "observable", "labels": ["fig:bbg-observable"], "sha256": "e139f0637944b1da49e8dcc494402c24faeca01f8c38c6e343a325afceb501f1", "alt": "A circle stands for a sphere around us, with a dot marked us at the centre. An arrow from the centre to the edge is marked 46 billion light-years, now. A wavy arrow comes in from the edge to us, marked: light from the edge, left 13.8 billion years ago."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

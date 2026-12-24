@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-13-overlap.py in Vietnamese.
+'$\text{units of } u$': '$\text{đơn vị } u$'
+'$\text{compatible}$': '$\text{tương thích}$'
+'$\text{not compatible}$': '$\text{không tương thích}$'
+'Two panels, one above the other, each a horizontal line marked from -2 to 6 in units of u with two dots on it. (a) Dots at 0 and 2.4, each with a bar of plus or minus 1; the bars leave a gap. The panel reads zeta = 1.70, compatible. (b) Dots at 0 and 3.4, each with a bar of plus or minus 2; the bars overlap. The panel reads zeta = 2.40, not compatible.': 'Hai khung, khung này trên khung kia, mỗi khung là một đường nằm ngang đánh dấu từ -2 đến 6 theo đơn vị u với hai chấm trên đó. (a) Các chấm tại 0 và 2,4, mỗi chấm có một thanh cộng trừ 1; hai thanh để lại một khe hở. Khung ghi zeta = 1,70, tương thích. (b) Các chấm tại 0 và 3,4, mỗi chấm có một thanh cộng trừ 2; hai thanh chồng lên nhau. Khung ghi zeta = 2,40, không tương thích.'

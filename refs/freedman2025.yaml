@@ -1,0 +1,12 @@
+key: freedman2025
+type: article
+authors: [W. L. Freedman, B. F. Madore, I. S. Jang]
+title: "Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes"
+journal: The Astrophysical Journal
+volume: 985
+year: 2025
+pages: 203
+doi: 10.3847/1538-4357/adce78
+url: "https://arxiv.org/abs/2408.06153"
+open: true
+note: "The tip of the red giant branch, calibrated with the Hubble and James Webb telescopes, gives H0 = 70.39 ± 1.22 (stat) ± 1.33 (sys) ± 0.70 (supernovae) km/s/Mpc, between Planck and SH0ES. An erratum is ApJ 993, 252 (2025). A1 Chapter 12, fig:bbg-tension."
