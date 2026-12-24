@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-11-crossing.py in Vietnamese.
+'cloud base': 'chân mây'
+'temperature of the parcel': 'nhiệt độ của khối khí'
+'dew point of the parcel': 'điểm sương của khối khí'
+? 'A graph of the height in kilometres, from 0 to 2, against the temperature in degrees Celsius, from 10 to 35. A steep solid line, labelled temperature of the parcel, falls from 32 at the ground. A nearly upright line, labelled dew point of the parcel, falls slowly from 24. They meet at a dot at about 1 kilometre and 22 degrees, where a dashed horizontal line is labelled cloud base. Above the dot the steep line goes on dotted.'
+: 'Đồ thị độ cao tính bằng kilômét, từ 0 tới 2, theo nhiệt độ tính bằng độ C, từ 10 tới 35. Một đường liền dốc, có nhãn nhiệt độ của khối khí, đi xuống từ 32 ở mặt đất. Một đường gần thẳng đứng, có nhãn điểm sương của khối khí, giảm chậm từ 24. Hai đường gặp nhau ở một chấm ở khoảng 1 kilômét và 22 độ, nơi một đường nét đứt nằm ngang có nhãn chân mây. Phía trên chấm, đường dốc tiếp tục bằng nét chấm chấm.'

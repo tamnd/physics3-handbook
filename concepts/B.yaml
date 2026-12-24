@@ -297,27 +297,31 @@
 - id: relative-humidity
   term:
     en: relative humidity
-  home: B1/11-weather-at-home
+    vi: độ ẩm tương đối
+  home: B1/11-weather-at-home/02-wth-humidity
   prerequisites: [saturation-vapour-pressure]
 - id: dew-point
   term:
     en: dew point
-  home: B1/11-weather-at-home
+    vi: điểm sương
+  home: B1/11-weather-at-home/02-wth-humidity
   prerequisites: [relative-humidity]
 - id: cloud-base
   term:
     en: cloud base
-  home: B1/11-weather-at-home
+    vi: chân mây
+  home: B1/11-weather-at-home/03-wth-lapse-rate
   prerequisites: [dew-point]
 - id: heat-index
   term:
     en: heat index
-  home: B1/11-weather-at-home
+    vi: chỉ số nhiệt
+  home: B1/11-weather-at-home/02-wth-humidity
   prerequisites: [relative-humidity, evaporative-cooling]
 - id: weather-front
   term:
     en: weather front
-  home: B1/11-weather-at-home
+  home: B1/11-weather-at-home/05-wth-storms
   prerequisites: [temperature]
 - id: crumple-zone
   term:

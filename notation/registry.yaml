@@ -708,6 +708,9 @@ symbols:
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the tension of the string, or the time of travel of light from a supernova'
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the temperature of the air
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -1052,6 +1055,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the height of a shell of air of even density
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the scale height of the air
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1522,6 +1528,9 @@ symbols:
       # R1 Special Relativity
       - scope: R1
         meaning: 'the velocity of a body'
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: 'the logarithm of $p_\mathrm{v}/\qty{6.1094}{hPa}$ in the dew point formula'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1946,6 +1955,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the amount of a point release'
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the molar mass of dry air
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -2098,6 +2110,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the angle from the Sun
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: 'the ratio of the heat capacities $c_p/c_V$'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -2442,6 +2457,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the pressure amplitude of a sound
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the pressure of the air where the barometer stands
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -3225,6 +3243,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the angle by which a groove winds around the drum'
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the relative humidity
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -3470,6 +3491,10 @@ symbols:
     macro: 'T_\mathrm{d}'
     meaning: the period of a damped oscillator
     volume: M2
+    local:
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the dew point
   - latex: 'b_\mathrm{c}'
     macro: 'b_\mathrm{c}'
     meaning: the drag constant of critical damping
@@ -4542,6 +4567,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the angle of the Sun from the point overhead
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the height
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -8800,6 +8828,23 @@ symbols:
   - latex: 'P_0'
     macro: 'P_0'
     meaning: the power of a beam before it crosses the air
+    volume: B1
+  # B1 chapter 11, Weather at home
+  - latex: 'p_\mathrm{v}'
+    macro: 'p_\mathrm{v}'
+    meaning: the partial pressure of the water vapour
+    volume: B1
+  - latex: '\Gamma_\mathrm{d}'
+    macro: '\Gamma_\mathrm{d}'
+    meaning: the dry lapse rate
+    volume: B1
+  - latex: '\Gamma_\mathrm{dp}'
+    macro: '\Gamma_\mathrm{dp}'
+    meaning: the rate at which the dew point of a rising parcel falls
+    volume: B1
+  - latex: 'z_\mathrm{b}'
+    macro: 'z_\mathrm{b}'
+    meaning: the height of the cloud base
     volume: B1
   # E3 chapter 5, Polarization
   - latex: 'E_{0x}'

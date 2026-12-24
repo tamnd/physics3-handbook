@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-11-tide.py in Vietnamese.
+'April': 'tháng 4'
+'January': 'tháng 1'
+'July': 'tháng 7'
+? 'A graph of the change of pressure in hectopascals, from minus 3 to plus 3, against the local hour from 0 to 24, with three wavy curves labelled January, April and July. All three rise in the morning to a high near 9 hours, fall to a low near 16 hours, rise to a smaller second high near 22 hours and dip a little before dawn. The April curve swings most, from about plus 2.5 to minus 2.7; the July curve swings least.'
+: 'Đồ thị độ thay đổi áp suất tính bằng héctôpascan, từ âm 3 tới dương 3, theo giờ địa phương từ 0 tới 24, với ba đường lượn sóng có nhãn tháng 1, tháng 4 và tháng 7. Cả ba đều tăng vào buổi sáng tới một đỉnh gần 9 giờ, giảm tới một đáy gần 16 giờ, tăng tới một đỉnh thứ hai nhỏ hơn gần 22 giờ và hơi trũng xuống trước rạng sáng. Đường tháng 4 dao động mạnh nhất, từ khoảng dương 2,5 tới âm 2,7; đường tháng 7 dao động yếu nhất.'

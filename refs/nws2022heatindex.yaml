@@ -1,0 +1,10 @@
+key: nws2022heatindex
+type: web
+authors: [NOAA Weather Prediction Center]
+title: The Heat Index Equation
+publisher: National Weather Service
+year: 2022
+url: https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml
+accessed: 2026-12-24
+open: true
+note: The heat index as the National Weather Service computes it, the simple formula below 80 °F and the regression of Rothfusz with its two adjustments above. B1 Chapter 11 follows these steps for its heat index figure and exercises.

@@ -1,0 +1,12 @@
+key: smith2011
+type: article
+authors: [Adam Smith, Neal Lott, Russ Vose]
+title: "The Integrated Surface Database: recent developments and partnerships"
+journal: Bulletin of the American Meteorological Society
+volume: 92
+number: 6
+year: 2011
+pages: 704-708
+doi: 10.1175/2011BAMS3015.1
+open: true
+note: The paper of the Integrated Surface Database of NOAA, the hourly and half-hourly weather reports of more than 20000 stations, METAR reports of airports among them. B1 Chapter 11 takes the reports of 2024 of the airport of Noi Bai, Hanoi, from it, as data/B1/hanoi-weather.
