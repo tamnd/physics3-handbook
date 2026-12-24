@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-03-ex-launcher.py in Vietnamese.
+'$x\;(\mathrm{m})$': '$x\;(\mathrm{m})$'
+'$F\;(\mathrm{N})$': '$F\;(\mathrm{N})$'
+'$F = k x$': '$F = k x$'
+'$U_s = 0.50\,\mathrm{J}$': '$U_s = 0{,}50\,\mathrm{J}$'
+'$k = 400\,\mathrm{N/m}$': '$k = 400\,\mathrm{N/m}$'
+'A graph of the push F of the spring in newtons, from 0 to 25, against the compression x in metres, from 0 to 0.060. A straight line, marked F = k x above it, rises from the origin through a dot at 0.050 metres and 20 newtons, with dashed lines from the dot to both axes. The triangle under the line from 0 to 0.050 metres is shaded and marked U_s = 0.50 J. The words k = 400 N/m stand at the top left.': 'Đồ thị lực đẩy F của lò xo tính bằng niutơn, từ 0 đến 25, theo độ nén x tính bằng mét, từ 0 đến 0,060. Một đường thẳng, có ghi F = k x phía trên, đi lên từ gốc tọa độ qua một chấm ở 0,050 mét và 20 niutơn, với các đường nét đứt từ chấm đến hai trục. Tam giác dưới đường thẳng từ 0 đến 0,050 mét được tô màu và ghi U_s = 0,50 J. Dòng chữ k = 400 N/m đứng ở góc trên bên trái.'

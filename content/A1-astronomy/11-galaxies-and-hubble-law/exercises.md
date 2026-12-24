@@ -69,3 +69,61 @@ The distances of seven galaxies from the Sun, in kiloparsecs on a logarithmic sc
 ::: exercise exr:hub-ellipticity (Classify by shape) {level=1 kind=computation}
 Three elliptical galaxies show images with axes of (a) 6 and 3, (b) 4 and 4 and (c) 5 and 2, in the same units. Give the class of each from @eq:hub-ellipticity. (d) Could the galaxy of (b) be flat?
 :::
+
+## The Hubble law
+
+::: exercise exr:hub-share (Expansion and peculiar velocity) {level=1 kind=computation}
+Take $H_0 = \qty{70}{km/(s Mpc)}$. (a) Find the velocity of recession and the redshift of a galaxy at $\qty{20}{Mpc}$ and of one at $\qty{150}{Mpc}$. (b) A peculiar velocity of $\qty{300}{km/s}$ is what fraction of each velocity? (c) Which of the two galaxies gives the better value of $H_0$?
+:::
+
+::: exercise exr:hub-old-times (Hubble times of the past) {level=1 kind=computation}
+Find the Hubble time for Lemaître's $\qty{625}{km/(s Mpc)}$ of 1927 and for Sandage's $\qty{75}{km/(s Mpc)}$ of 1958. Compare each with the age of the Earth, 4.54 billion years.
+:::
+
+::: exercise exr:hub-sun-motion (The motion of the Sun) {level=2 kind=computation}
+The Sun moves through the nearby galaxies at about $\qty{300}{km/s}$. Take $H_0 = \qty{70}{km/(s Mpc)}$ and two galaxies at $\qty{2}{Mpc}$, one straight ahead of the Sun and one straight behind it. (a) Which velocities do you measure for them? (b) Which value of $v/d$ does each give? (c) Repeat (a) and (b) for two galaxies at $\qty{100}{Mpc}$. (d) Why did Hubble have to fit the motion of the Sun, while the fit of @fig:hub-modern-law can leave it out?
+:::
+
+::: exercise exr:hub-hand-fit (A fit by hand) {level=2 kind=computation}
+Three galaxies of the lab have the distances and velocities ($\qty{44.9}{Mpc}$, $\qty{2764}{km/s}$), ($\qty{198.9}{Mpc}$, $\qty{13955}{km/s}$) and ($\qty{240.2}{Mpc}$, $\qty{17029}{km/s}$). (a) Find the slope of the line through the origin and its error by @eq:hub-slope. (b) Find $v/d$ for each galaxy. (c) The nearest galaxy has the most deviant $v/d$. Why does it change the slope so little?
+:::
+
+## The distance ladder
+
+::: exercise exr:hub-phillips-use (Correct a supernova) {level=2 kind=data}
+@fig:hub-exr-phillips shows the peak absolute magnitude $M_B$ of the 11 supernovae of @fig:hub-snia-curves against their fall $\Delta m_{15}$. (a) Read from the line the peak of a supernova with $\Delta m_{15} = 0.9$ and of one with 1.3. (b) A type Ia supernova in a far galaxy peaks at $m_B = 17.0$ and has $\Delta m_{15} = 1.35$. Find its distance with @eq:hub-phillips. (c) Find the distance again with the mean peak $M_B = -18.950$ for every supernova. By what factor does it change? Leave out the dimming by dust.
+:::
+
+::: figure fig:hub-exr-phillips {fig=a1-11-exr-phillips width=0.8}
+The peak absolute magnitude $M_B$ of the 11 supernovae of @fig:hub-snia-curves against the fall $\Delta m_{15}$ in the 15 days after the peak [@krisciunas2017], brighter upwards. The distances come from the redshifts with $H_0 = \qty{70}{km/(s Mpc)}$. The grid lines are 0.2 apart in $\Delta m_{15}$ and in $M_B$, and the line is @eq:hub-phillips (@exr:hub-phillips-use).
+:::
+
+::: exercise exr:hub-error-budget (An error budget) {level=2 kind=computation}
+A ladder has three rungs with independent errors of 0.02, 0.03 and 0.04 magnitudes in their zero points. (a) How good is a distance at the top, in percent? (b) After the correction of @eq:hub-phillips, one supernova scatters by 0.087 magnitudes. How many supernovae must you average to bring this part of the error down to 0.01 magnitudes? (c) What does the mean of the 42 supernovae of SH0ES give? (d) Which errors do more supernovae not reduce?
+:::
+
+::: exercise exr:hub-tension-galaxy (The tension for one galaxy) {level=1 kind=computation}
+A galaxy moves away at $\qty{7000}{km/s}$. (a) Find its distance with the Planck value $\qty{67.4}{km/(s Mpc)}$ and with the SH0ES value $\qty{73.04}{km/(s Mpc)}$. (b) What is the ratio of the two distances? Compare it with the shift of the zero point in @ex:hub-zero-point.
+:::
+
+## Lab: the Hubble law from SDSS spectra
+
+::: exercise exr:hub-read-halpha (Read the redshift) {level=1 kind=data}
+@fig:hub-exr-halpha shows the part near H-alpha of the SDSS spectra of three galaxies of the lab. (a) Read the centre of the line in each panel. (b) Find the redshift, the velocity and the distance of each galaxy, with H-alpha at rest at $\qty{656.46}{nm}$ and $H_0 = \qty{69.68}{km/(s Mpc)}$. (c) Cosmicflows-4 gives $\qty{44.9}{Mpc} \pm \qty{2.1}{Mpc}$ for A, $\qty{136.3}{Mpc} \pm \qty{6.3}{Mpc}$ for B and $\qty{240.2}{Mpc} \pm \qty{11.1}{Mpc}$ for C. Which galaxy disagrees by more than its error, and why? (d) By how much does an error of 0.5 nm in your reading change the velocity?
+:::
+
+::: figure fig:hub-exr-halpha {fig=a1-11-exr-halpha width=1}
+The SDSS spectra of three galaxies of the lab near H-alpha, in the data set `sdss-galaxies` [@almeida2023]. (A) NGC 4332, (B) PGC 3496225 and (C) PGC 214560. The wavelengths are in vacuum, and each flux is scaled to the peak of its panel. The dashed line marks H-alpha at rest, $\qty{656.46}{nm}$, and the thin grid lines are 1 nm apart (@exr:hub-read-halpha).
+:::
+
+::: exercise exr:hub-weights (Weights in the lab) {level=2 kind=computation}
+In @eq:hub-lab-variance take $\sigma_\mathrm{p} = \qty{300}{km/s}$ and $H = \qty{69.68}{km/(s Mpc)}$. NGC 4332 lies at $\qty{44.9}{Mpc} \pm \qty{2.1}{Mpc}$, with $\sigma_v = \qty{2}{km/s}$. PGC 4401478 lies at $\qty{225.2}{Mpc} \pm \qty{13.5}{Mpc}$, with $\sigma_v = \qty{3}{km/s}$. (a) Find $\sigma_i$ for each galaxy. (b) Find the weight $d_i^2/\sigma_i^2$ of each in @eq:hub-weighted-slope. (c) Which galaxy pulls harder on the slope, and why?
+:::
+
+::: exercise exr:hub-pulls (Are the errors right?) {level=3 kind=data}
+The pull of a galaxy is its residual in units of its error, $p = (v_i - H d_i)/\sigma_i$, with $\sigma_i$ from @eq:hub-lab-variance. @fig:hub-exr-pulls shows the pulls of the 988 galaxies in the fit of @fig:hub-modern-law. If the errors are right, the pulls follow a normal curve with mean 0 and spread 1. (a) Of the 988 pulls, 708 lie between $-1$ and 1, 930 between $-2$ and 2, and 11 lie farther than 3 from 0. How many does the normal curve expect in each case? (b) The pulls have a spread of 1.058. By how much are the errors $\sigma_i$ too small, on average? (c) Where do the pulls depart most from the normal curve? What might cause the largest pull, 6.88?
+:::
+
+::: figure fig:hub-exr-pulls {fig=a1-11-exr-pulls width=0.8}
+The pulls $p = (v_i - H d_i)/\sigma_i$ of the 988 supernova galaxies of @fig:hub-modern-law [@tully2023], from the output of `hubblefit`, in bins of 0.5. The curve is the normal curve with mean 0 and spread 1, scaled to 988 galaxies (@exr:hub-pulls).
+:::

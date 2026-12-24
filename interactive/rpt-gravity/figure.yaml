@@ -1,0 +1,88 @@
+# Chapter 13, fig:rpt-gravity. A measured g against the normal gravity of the WGS 84 ellipsoid (sec:rpt-gravity-model).
+# The sliders set the latitude, the height above the ellipsoid, the measured value g and its standard uncertainty
+# u_c. The figure gives gamma_0 by eq:rpt-somigliana, gamma by eq:rpt-gamma-h and zeta by eq:rpt-zeta-model, with
+# u_d = 0.00048 m/s^2. At the start, 49.21 degrees, 0 m and the g = 9.82215 m/s^2, u_c = 0.014313 m/s^2 of the lab
+# of Chapter 12, zeta = 0.85. The check values come from gamma0() and gamma_h() of figs/F2/_f2_13b.py.
+inputs:
+  - key: phi
+    label:
+      en: "Latitude, <var>φ</var>, in degrees"
+      vi: "Vĩ độ, <var>φ</var>, tính bằng độ"
+    min: 0
+    max: 90
+    step: 0.01
+    start: 49.21
+  - key: h
+    label:
+      en: "Height, <var>h</var>, in m"
+      vi: "Độ cao, <var>h</var>, tính bằng m"
+    min: 0
+    max: 3000
+    step: 1
+    start: 0
+  - key: g
+    label:
+      en: "Measured value, <var>g</var>, in m/s²"
+      vi: "Giá trị đo được, <var>g</var>, tính bằng m/s²"
+    min: 9.76
+    max: 9.86
+    step: 0.00001
+    start: 9.82215
+  - key: u
+    label:
+      en: "Standard uncertainty, <var>u</var><sub>c</sub>, in m/s²"
+      vi: "Độ bất định chuẩn, <var>u</var><sub>c</sub>, tính bằng m/s²"
+    min: 0.0005
+    max: 0.05
+    step: 0.000001
+    start: 0.014313
+readout:
+  - key: g0
+    label:
+      en: "normal gravity on the ellipsoid, <var>γ</var><sub>0</sub>, in m/s²"
+      vi: "trọng lực chuẩn trên elipxoit, <var>γ</var><sub>0</sub>, tính bằng m/s²"
+    digits: 6
+  - key: gam
+    label:
+      en: "normal gravity at the height <var>h</var>, <var>γ</var>, in m/s²"
+      vi: "trọng lực chuẩn ở độ cao <var>h</var>, <var>γ</var>, tính bằng m/s²"
+    digits: 6
+  - key: gap
+    label:
+      en: "gap, <var>g</var> − <var>γ</var>, in m/s²"
+      vi: "độ chênh, <var>g</var> − <var>γ</var>, tính bằng m/s²"
+    digits: 6
+  - key: zeta
+    label:
+      en: "<var>ζ</var>, with <var>u</var><sub>d</sub> = 0.00048 m/s²"
+      vi: "<var>ζ</var>, với <var>u</var><sub>d</sub> = 0,00048 m/s²"
+    digits: 2
+say:
+  agree:
+    en: "|ζ| ≤ 2: the measured value is compatible with normal gravity at this place."
+    vi: "|ζ| ≤ 2: giá trị đo được tương thích với trọng lực chuẩn tại nơi này."
+  differ:
+    en: "|ζ| is above 2: the measured value is not compatible with normal gravity here. Look for a missing effect or a budget that is too small."
+    vi: "|ζ| lớn hơn 2: giá trị đo được không tương thích với trọng lực chuẩn tại đây. Hãy tìm một hiệu ứng bị bỏ sót hoặc một bảng ngân sách quá nhỏ."
+checks:
+  # the start: the simulated reader of the lab, as the still picture
+  - in: {}
+    out: {g0: 9.809995834762757, gam: 9.809995834762757, gap: 0.01215416523724322, zeta: 0.8486925415314696, say: agree}
+  # the same value in Hanoi, 21.03 degrees and 10 m
+  - in: {phi: 21.03, h: 10}
+    out: {g0: 9.786978026003966, gam: 9.786947154668164, gap: 0.035202845331836485, zeta: 2.4581196396990923, say: differ}
+  # the band g +- 2u meets the curve near 30.4 degrees
+  - in: {phi: 30}
+    out: {gam: 9.793247269215307, zeta: 2.018199651564488, say: differ}
+  - in: {phi: 30.5}
+    out: {gam: 9.793640293899498, zeta: 1.9907557990579465, say: agree}
+  # 2 km of height take off about 0.0062 m/s^2
+  - in: {h: 2000}
+    out: {g0: 9.809995834762757, gam: 9.803828260849059, zeta: 1.2793575751004156, say: agree}
+  - in: {phi: 0, g: 9.78}
+    out: {g0: 9.7803253359, gap: -0.0003253359000012779, zeta: -0.022717327470375845, say: agree}
+  # a small u_c: the same gap is now far too large
+  - in: {u: 0.0005}
+    out: {zeta: 17.535721399724814, say: differ}
+  - in: {phi: 90, h: 3000, g: 9.8, u: 0.002}
+    out: {g0: 9.832184937859008, gam: 9.822941296836596, gap: -0.022941296836595626, zeta: -11.1539128674357, say: differ}

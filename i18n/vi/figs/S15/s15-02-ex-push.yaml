@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-02-ex-push.py in Vietnamese.
+'$\text{distance}\;(\mathrm{m})$': '$\text{quãng đường}\;(\mathrm{m})$'
+'$F\;(\mathrm{N})$': '$F\;(\mathrm{N})$'
+'$10\,\mathrm{J}$': '$10\,\mathrm{J}$'
+'$60\,\mathrm{J}$': '$60\,\mathrm{J}$'
+'A graph of the push F in newtons, from 0 to 40, against the distance in metres, from 0 to 2. The line rises straight from 0 at the origin to 40 newtons at 0.5 metres, then runs level at 40 newtons to 2 metres. The triangle under the rising part is shaded and marked 10 J. The rectangle under the level part is shaded in a second colour and marked 60 J.': 'Đồ thị lực đẩy F tính bằng niutơn, từ 0 đến 40, theo quãng đường tính bằng mét, từ 0 đến 2. Đường đồ thị đi lên thẳng từ 0 ở gốc tọa độ đến 40 niutơn ở 0,5 mét, rồi nằm ngang ở 40 niutơn đến 2 mét. Tam giác dưới phần đi lên được tô màu và ghi 10 J. Hình chữ nhật dưới phần nằm ngang được tô màu thứ hai và ghi 60 J.'

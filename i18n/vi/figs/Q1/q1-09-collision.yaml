@@ -1,0 +1,9 @@
+# The labels of figs/Q1/q1-09-collision.py in Vietnamese.
+'before': 'trước'
+'after': 'sau'
+'electron': 'electron'
+'mercury atom': 'nguyên tử thuỷ ngân'
+'(a)~elastic': '(a)~đàn hồi'
+'excited, 4.89 eV': 'bị kích thích, 4.89 eV'
+'(b)~inelastic': '(b)~không đàn hồi'
+'Two panels, each with an upper row labelled before and a lower row labelled after. In each upper row a small dark dot, the electron, moves right towards a large shaded circle, the mercury atom, with a long arrow. Panel a, elastic: in the lower row the electron moves left with an arrow as long as before, and the atom has a tiny arrow to the right. Panel b, inelastic: in the lower row the electron moves on to the right with an arrow less than half as long, and the atom has a ring around it labelled excited, 4.89 eV.': 'Hai hình, mỗi hình có một hàng trên ghi trước và một hàng dưới ghi sau. Ở mỗi hàng trên, một chấm nhỏ màu đậm là electron chuyển động sang phải về phía một hình tròn lớn tô bóng là nguyên tử thuỷ ngân, với một mũi tên dài. Hình a, đàn hồi: ở hàng dưới, electron chuyển động sang trái với mũi tên dài như trước, còn nguyên tử có một mũi tên rất nhỏ hướng sang phải. Hình b, không đàn hồi: ở hàng dưới, electron tiếp tục sang phải với mũi tên ngắn chưa bằng một nửa, còn nguyên tử có một vòng bao quanh ghi bị kích thích, 4,89 eV.'

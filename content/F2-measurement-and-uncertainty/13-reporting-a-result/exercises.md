@@ -5,7 +5,7 @@ title: Exercises
 ## Coverage and degrees of freedom
 
 ::: exercise exr:rpt-predict-check {level=1 kind=context}
-Return to your predictions at the start of the chapter. (a) Does an interval of $\pm 2u_\mathrm{c}$ always hold the value with 95 percent probability? (b) How many digits of a standard uncertainty should you print? (c) Do two results whose bars of one standard uncertainty do not overlap disagree?
+Return to your predictions at the start of the chapter. (a) Does an interval of $\pm 2u_\mathrm{c}$ always hold the value with 95 percent probability? (b) How many digits of a standard uncertainty should you print? (c) Do two results whose bars of one standard uncertainty do not overlap disagree? (d) Does agreement with the normal gravity of your town show that your budget is right?
 :::
 
 ::: exercise exr:rpt-rectangular {level=2 kind=derivation}
@@ -40,4 +40,22 @@ A student repeats @ex:rpt-book but rounds the mean to 24.4 mm and $s$ to 0.05 mm
 
 ::: exercise exr:rpt-overlap {level=2 kind=derivation}
 Two independent results have the gap $\Delta$. (a) With equal $u$, show that bars of $\pm k u$ overlap exactly when $\lvert \zeta \rvert < k\sqrt{2}$. (b) With unequal $u_1$ and $u_2$, show that bars of $\pm u$ that overlap always have $\lvert \zeta \rvert < \sqrt{2}$. (c) Two results share an input, so that $u(x_1, x_2) > 0$. Does the overlap of their bars become a stricter or a looser guide than $\zeta$? Use @eq:cmb-u-difference.
+:::
+
+## The notebook, gravity and the milestone
+
+::: exercise exr:rpt-normal-data {level=1 kind=data}
+Use the table of `normal-gravity` (in `data/S14/normal-gravity/extract/`). (a) Find the difference of $\gamma_0$ between Hanoi and Oslo, in m/s² and as a fraction of the value at Hanoi. (b) A pendulum 1 m long is carried from Hanoi to Oslo. By how much does its period change? (c) Near 45°, $\gamma_0$ grows by 0.00091 m/s² per degree. What error of the latitude moves it by $u_\mathrm{d} = \qty{0.00048}{m/s^2}$?
+:::
+
+::: exercise exr:rpt-free-air {level=2 kind=derivation}
+Take the Earth as a sphere of radius $R$ and mass $M$, with no spin, so that $g(h) = GM/(R + h)^2$. (a) Expand $g(h)$ to second order in $h/R$. (b) With $g = \qty{9.806198}{m/s^2}$ and $R = \qty{6371}{km}$, find the two terms at $h = \qty{1}{km}$, and compare them with the $\qty{3.086e-6}{s^{-2}}$ and the $\qty{7.2e-7}{m/s^2}$ of @sec:rpt-gravity-model. (c) The tower Burj Khalifa in Dubai, at 25.2° N, is 828 m high. Use @eq:rpt-gamma-h to find how much less a gravimeter reads at its top than at its foot.
+:::
+
+::: exercise exr:rpt-improve {level=2 kind=computation}
+The final budget of @tbl:rpt-final misses the aim $u_\mathrm{r} = 10^{-3}$. (a) The balance point of the phone is found to within $\pm 0.5$ mm instead of $\pm 2$ mm. The row of $d$ falls from 0.007840 to 0.003201 m/s². Find the new $u_\mathrm{c}$, $u_\mathrm{r}$, $\nu_\mathrm{eff}$ and $U$ for $k = 2$. (b) A tape of a better class halves the row of the tape class as well. Find $u_\mathrm{c}$, $u_\mathrm{r}$ and $\nu_\mathrm{eff}$ again. (c) Is the aim reached? Which row would you work on next?
+:::
+
+::: exercise exr:rpt-mc-spread {level=3 kind=derivation}
+The trials of @sec:rpt-milestone-lab have a standard deviation of 0.014908 m/s², 4 percent above $u_\mathrm{c}$. (a) A scaled $t$ variable is $s\,T$, where $T$ has Student's $t$ distribution with $\nu$ degrees of freedom. Show that its variance is $s^2 \nu/(\nu - 2)$ for $\nu > 2$. (b) Use @tbl:rpt-final to predict the standard deviation of the trials. (c) Compare your answer with the trials. Why does the Welch-Satterthwaite formula give $t_{95}$ below 2 while the trials need a factor above 2?
 :::

@@ -11,6 +11,10 @@ title: Summary
 - A van der Waals gas has the critical point $V_\mathrm{c} = 3b$, $T_\mathrm{c} = 8a/(27Rb)$ and $p_\mathrm{c} = a/(27b^2)$. Its $Z_\mathrm{c}$ is 0.375. Real gases have about 0.29, nearly the same for all simple ones.
 - In reduced units the van der Waals equation has no constants. The law of corresponding states says that all simple gases are nearly alike in these units. From argon it finds the boiling point of methane to within \qty{1}{K}.
 - The line between liquid and gas ends at the critical point, and a substance can go around it. So gas and liquid are not two kinds of matter. Near the critical point the fluid is soft, turns milky, and shows no surface above \qty{31}{°C} if it is carbon dioxide.
+- Six readings of Andrews at \qty{48}{°C} give $a$, $b$ and a critical temperature of \qty{32}{°C}. Fewer readings give between 16 and \qty{33}{°C}, since $b$ gets smaller in a dense gas.
+- A throttle keeps the enthalpy. An ideal gas keeps its temperature there. In a real gas the attraction cools and the size warms, and $\mu_\mathrm{JT} = (2a/(RT) - b)/C_p$ for a thin van der Waals gas.
+- Below the inversion temperature, $2a/(Rb)$ in the van der Waals equation, a thin gas cools in a throttle. Nitrogen at room temperature cools, and hydrogen and helium warm.
+- Linde's machine sends the cold gas back past the gas that comes in, until the valve gives drops of liquid. Its yield follows from the enthalpies at the warm end.
 
 ## Symbols
 
@@ -28,3 +32,6 @@ title: Summary
 | $T_\mathrm{c}$, $p_\mathrm{c}$, $V_\mathrm{c}$ | temperature, pressure and molar volume of the critical point | @sec:rgs-critical |
 | $Z_\mathrm{c}$ | compressibility factor at the critical point | @sec:rgs-critical |
 | $T_\mathrm{r}$, $p_\mathrm{r}$, $V_\mathrm{r}$ | reduced temperature, pressure and volume | @sec:rgs-critical |
+| $\mu_\mathrm{JT}$ | Joule-Thomson coefficient, $(\partial T/\partial p)_H$ | @sec:rgs-joule-thomson |
+| $T_\mathrm{inv}$ | inversion temperature, where $\mu_\mathrm{JT} = 0$ | @sec:rgs-joule-thomson |
+| $y$ | share of the gas that turns to liquid | @sec:rgs-joule-thomson |
