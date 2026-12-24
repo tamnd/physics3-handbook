@@ -19,7 +19,9 @@ After this chapter you can:
 - form an expanded uncertainty $U = k\,u_\mathrm{c}$, and state the coverage probability that it carries and the conditions under which that probability holds;
 - find the effective degrees of freedom of a budget by the Welch-Satterthwaite formula, and choose the coverage factor from the $t$ distribution;
 - round an uncertainty to two significant digits and the value to match, write a result in the concise notation, and keep all digits in the intermediate steps;
-- draw a plot whose error bars say what they are, and judge two results by $\zeta$ rather than by whether their bars overlap.
+- draw a plot whose error bars say what they are, and judge two results by $\zeta$ rather than by whether their bars overlap;
+- keep a notebook from which someone else can check a result: the conditions, the raw readings, the mistakes struck out, the model and the versions of the files;
+- find the normal gravity at a latitude and a height, and report a measured $g$ with its final budget, its expanded uncertainty checked by simulation, and its $\zeta$ against the model.
 
 ## Are you ready?
 
@@ -34,4 +36,4 @@ This chapter uses the combined standard uncertainty (@sec:bdg-combining), the $t
 
 ## Predict
 
-Before you read on, write down your answers. (1) Does an interval of $\pm 2u_\mathrm{c}$ always hold the value with 95 percent probability? (2) A standard uncertainty comes out of the calculator as 0.014312944 m/s². How many of its digits should you print? (3) Two results are plotted with bars of one standard uncertainty, and the bars do not overlap. Do the results disagree? @sec:rpt-expanded, @sec:rpt-rounding and @sec:rpt-plots give the answers, and @exr:rpt-predict-check asks you to check yours.
+Before you read on, write down your answers. (1) Does an interval of $\pm 2u_\mathrm{c}$ always hold the value with 95 percent probability? (2) A standard uncertainty comes out of the calculator as 0.014312944 m/s². How many of its digits should you print? (3) Two results are plotted with bars of one standard uncertainty, and the bars do not overlap. Do the results disagree? (4) Your value of $g$ agrees with the normal gravity of your town. Does that show that your budget is right? @sec:rpt-expanded, @sec:rpt-rounding, @sec:rpt-plots and @sec:rpt-milestone-lab give the answers, and @exr:rpt-predict-check asks you to check yours.

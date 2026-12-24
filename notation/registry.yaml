@@ -1948,6 +1948,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the normal gravity at a latitude and a height'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the surface tension'
@@ -3059,6 +3062,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the geodetic latitude'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the angle by which the returning light is turned'
@@ -3752,6 +3758,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the height above the ellipsoid'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the change of height of a body'
@@ -8422,6 +8431,12 @@ symbols:
     volume: F2
   - latex: 'u_\mathrm{r}'
     meaning: 'a relative standard uncertainty, $u/\lvert y \rvert$'
+    volume: F2
+  - latex: '\gamma_0'
+    meaning: 'the normal gravity on the ellipsoid'
+    volume: F2
+  - latex: 'u_\mathrm{d}'
+    meaning: 'the standard uncertainty of normal gravity for the disturbance it leaves out'
     volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
