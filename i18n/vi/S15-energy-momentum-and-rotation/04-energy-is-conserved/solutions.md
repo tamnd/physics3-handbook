@@ -169,7 +169,7 @@ Vậy $v = \sqrt{2 \times \qty{11984.63}{J} / \qty{70}{kg}} = \qty{18.5}{m/s}$.
 
 (c) Ở điểm thấp nhất, toàn bộ năng lượng đó là động năng, nên $v = \sqrt{2 \times \const{g} \times \qty{0.027409}{m}} = \qty{0.733}{m/s}$.
 
-(d) Lực cản của không khí và sự cọ xát ở điểm treo biến một phần cơ năng thành nhiệt năng trong mỗi lần dao động. Nếu không được đẩy, các dao động sẽ nhỏ dần. Nam châm bù lại phần năng lượng mà mỗi lần dao động mất đi.
+(d) Lực cản của không khí và sự cọ xát ở điểm treo biến một phần cơ năng thành nhiệt năng mỗi lần dao động. Nếu không được đẩy, các dao động sẽ nhỏ dần. Nam châm bù lại phần năng lượng mà mỗi lần dao động mất đi.
 :::
 
 ::: answer exr:cen-peg
@@ -200,4 +200,146 @@ Vậy $v = \sqrt{2 \times \qty{11984.63}{J} / \qty{70}{kg}} = \qty{18.5}{m/s}$.
 (d) Giá trị trung bình là \qty{19.14}{m/s^2}. Động năng ở đáy tỉ lệ thuận với $v^2 / h$. Vậy hệ giữ lại $19{,}14 / 19{,}62 = 0{,}975$ năng lượng, và khoảng 2,5 phần trăm bị mất.
 
 (e) Khối lượng bị triệt tiêu trong $\tfrac12 m v^2 = m g h$. Vậy $v^2 / h$ và phần năng lượng bị mất không phụ thuộc vào khối lượng.
+:::
+
+::: answer exr:cen-match-bars
+(a) Biểu đồ (a) ứng với 3, (b) với 1, (c) với 2. (b) Biểu đồ (c). (c) Một cột $K$ lúc đầu, và một cột $U_g$ cao bằng nó lúc cuối.
+:::
+
+::: solution exr:cen-match-bars
+(a) Biểu đồ (a) bắt đầu với $U_g$ và kết thúc với $K$ và $E_\text{th}$, tức em bé trên cầu trượt nhám. Biểu đồ (b) biến toàn bộ $K$ thành $E_\text{th}$, tức quyển sách. Biểu đồ (c) biến $U_s$ thành $K$, tức lò xo và xe.
+
+(b) Chỉ ở biểu đồ (c). Ở đó cột $K$ lúc cuối cao bằng cột $U_s$ lúc đầu, và $E_\text{th}$ không tăng.
+
+(c) Đặt mức không ở tay. Lúc đầu có một cột $K$ và không có cột nào khác. Ở đỉnh có một cột $U_g$, cao bằng cột $K$ đó. Cột $E_\text{th}$ để trống.
+:::
+
+::: answer exr:cen-brakes
+(a) \qty{-28.3}{kJ} và 0; thành nhiệt năng. (b) \qty{4.8}{kJ} vào không khí, \qty{23.5}{kJ} vào phanh. (c) Trọng lực thực hiện $+\qty{28.3}{kJ}$ và lực cản thực hiện \qty{-4.8}{kJ}. (d) \qty{26.3}{m/s}.
+:::
+
+::: solution exr:cen-brakes
+(a) $\Delta U_g = -\qty{90}{kg} \times \const{g} \times \qty{32}{m} = \qty{-28252.8}{J} \approx \qty{-28.3}{kJ}$. Tốc độ của chị giữ nguyên, nên $\Delta K = 0$. Phần $U_g$ mất đi trở thành nhiệt năng của không khí và phanh.
+
+(b) Không khí nhận $\qty{12}{N} \times \qty{400}{m} = \qty{4800}{J} = \qty{4.8}{kJ}$. Phanh nhận phần còn lại, $\qty{28252.8}{J} - \qty{4800}{J} = \qty{23.5}{kJ}$.
+
+(c) Giờ Trái Đất ở bên ngoài, nên trọng lực thực hiện công lên hệ, $+\qty{28.3}{kJ}$. Lực cản thực hiện $-\qty{4.8}{kJ}$. Phản lực pháp tuyến của mặt đường vuông góc với chuyển động, nên không thực hiện công. Lốp không trượt, nên lực bám của mặt đường cũng không thực hiện công. Tổng công đưa vào là \qty{23.5}{kJ}, còn $K$ giữ nguyên. Vậy năng lượng của hệ tăng \qty{23.5}{kJ}, dưới dạng nhiệt năng của phanh.
+
+(d) Hệ gồm Hoa, xe đạp và Trái Đất. Khi đó $\tfrac12 m v^2 = \tfrac12 m v_0^2 + m g h$, nên $v = \sqrt{(\qty{8.0}{m/s})^2 + 2 \times \const{g} \times \qty{32}{m}} = \qty{26.3}{m/s}$.
+:::
+
+::: answer exr:cen-runout
+(a) \qty{12.4}{m}, \qty{606}{N}. (b) \qty{1.46}{kJ}, \qty{14.1}{m/s}. (c) \qty{168}{m}. (d) Xem lời giải. (e) Cách chân dốc \qty{185}{m}.
+:::
+
+::: hint exr:cen-runout
+Trên mặt dốc, $F_N = m g \cos\theta$. Mặt dốc dài $L$ trải ra một khoảng cách nằm ngang $L \cos\theta$. Chị đứng yên lúc xuất phát và lúc dừng.
+:::
+
+::: solution exr:cen-runout
+(a) $h = \qty{40.0}{m} \times \sin 18{,}0^\circ = \qty{12.36}{m} \approx \qty{12.4}{m}$. Theo @eq:fan-normal, $F_N = \qty{65}{kg} \times \const{g} \times \cos 18{,}0^\circ = \qty{606}{N}$.
+
+(b) $F_{f,k} = 0{,}060 \times \qty{606.44}{N} = \qty{36.39}{N}$. Theo @eq:cen-thermal, $\Delta E_\text{th} = \qty{36.39}{N} \times \qty{40.0}{m} = \qty{1455}{J} \approx \qty{1.46}{kJ}$. Ở đỉnh dốc, $U_g = \qty{65}{kg} \times \const{g} \times \qty{12.36}{m} = \qty{7882}{J}$. Vậy ở chân dốc $K = \qty{7882}{J} - \qty{1455}{J} = \qty{6426}{J}$, và $v = \sqrt{2 \times \qty{6426}{J} / \qty{65}{kg}} = \qty{14.1}{m/s}$.
+
+(c) Trên đoạn tuyết phẳng, $F_N = m g$ và $F_{f,k} = 0{,}060 \times \qty{65}{kg} \times \const{g} = \qty{38.26}{N}$. Toàn bộ $K$ trở thành nhiệt năng, nên $d = \qty{6426}{J} / \qty{38.26}{N} = \qty{168}{m}$.
+
+(d) Trên mặt dốc, $\Delta E_\text{th} = \mu_k m g \cos\theta \times L$. Tích $L \cos\theta$ là khoảng cách nằm ngang $x$ của mặt dốc, nên $\Delta E_\text{th} = \mu_k m g x$. Trên đoạn tuyết phẳng, $\Delta E_\text{th} = \mu_k m g d$. Chị đứng yên ở cả hai đầu, nên toàn bộ $m g h$ trở thành nhiệt năng:
+$$ \mu_k m g (x + d) = m g h , \quad x + d = \frac{h}{\mu_k} . $$
+Khối lượng và góc bị triệt tiêu. Ở đây $\qty{12.36}{m} / 0{,}060 = \qty{206}{m}$, và $\qty{38.0}{m} + \qty{168}{m}$ khớp với kết quả đó. Chị chỉ bắt đầu trượt được nếu $\mu_k < \tan\theta$.
+
+(e) Chị vẫn dừng cách điểm xuất phát \qty{206.0}{m}, đo theo phương nằm ngang. Mặt dốc mới trải ra $\qty{12.36}{m} / \tan 30^\circ = \qty{21.4}{m}$ theo phương nằm ngang. Vậy chị dừng cách chân dốc mới $\qty{206.0}{m} - \qty{21.4}{m} = \qty{185}{m}$.
+:::
+
+::: answer exr:cen-playground
+(a) Năng lượng hóa học giảm; $U_g$ và nhiệt năng tăng. (b) \qty{613}{J}; khoảng \qty{1.9}{kJ} rời đi bằng truyền nhiệt. (c) \qty{200}{J}, \qty{413}{J}. (d) Xem lời giải.
+:::
+
+::: solution exr:cen-playground
+(a) Năng lượng hóa học trong cơ thể em giảm. $U_g$ của em tăng, nhiệt năng của cơ thể em cũng vậy. $K$ của em vẫn nhỏ và không đổi.
+
+(b) $\Delta U_g = \qty{25}{kg} \times \const{g} \times \qty{2.5}{m} = \qty{613}{J}$. Phần còn lại, $\qty{2500}{J} - \qty{613}{J} = \qty{1887}{J}$, khoảng \qty{1.9}{kJ}, làm ấm cơ thể em. Phần này rời cơ thể em bằng truyền nhiệt, đi vào không khí.
+
+(c) $K = \tfrac12 \times \qty{25}{kg} \times (\qty{4.0}{m/s})^2 = \qty{200}{J}$. Nhiệt năng tạo ra trên đường xuống là $\qty{613}{J} - \qty{200}{J} = \qty{413}{J}$.
+
+(d) Ở đỉnh có một cột, $U_g = \qty{613}{J}$. Ở chân có một cột $K$ \qty{200}{J} và một cột $E_\text{th}$ \qty{413}{J}, không có $U_g$. Tổng độ cao các cột như nhau ở cả hai biểu đồ.
+:::
+
+::: answer exr:cen-catapult
+(a) \qty{4.9}{J}; \qty{1.1}{J} chuyển thành nhiệt năng và âm thanh. (b) \qty{3.92}{J}; \qty{0.98}{J}. (c) 6,0; 4,9; 1,1; 3,9 và \qty{1.0}{cm}. (d) Khoảng \qty{10}{m}.
+:::
+
+::: solution exr:cen-catapult
+(a) $K = \tfrac12 \times \qty{0.050}{kg} \times (\qty{14}{m/s})^2 = \qty{4.9}{J}$. Phần \qty{1.1}{J} còn lại trở thành nhiệt năng của dây chun và âm thanh.
+
+(b) $U_g = \qty{0.050}{kg} \times \const{g} \times \qty{8.0}{m} = \qty{3.92}{J}$. Trên đường đi lên, không khí lấy đi $\qty{4.9}{J} - \qty{3.924}{J} = \qty{0.98}{J}$, dưới dạng nhiệt năng của không khí.
+
+(c) Một dải thế năng đàn hồi rộng \qty{6.0}{cm} đi vào. Dải này tách thành một dải $K$ rộng \qty{4.9}{cm} và một dải nhiệt năng và âm thanh rộng \qty{1.1}{cm}. Sau đó dải $K$ tách thành một dải $U_g$ rộng \qty{3.9}{cm} và một dải nhiệt năng của không khí rộng \qty{1.0}{cm}. Ở mỗi chỗ tách, tổng bề rộng các dải đi ra bằng bề rộng dải đi vào.
+
+(d) Khi không có không khí, cả \qty{4.9}{J} trở thành $U_g$. Vậy $h = (\qty{14}{m/s})^2 / (2 \times \const{g}) = \qty{9.99}{m}$, khoảng \qty{10}{m}.
+:::
+
+::: answer exr:cen-bounces
+(a) 0,740; 0,743; 0,736 và 0,741, khoảng 0,74. (b) 0,296; 0,216; 0,165 và \qty{0.119}{J}. (c) \qty{0.44}{m} và \qty{0.33}{m}. (d) \qty{1.14}{J}. (e) Xem lời giải.
+:::
+
+::: solution exr:cen-bounces
+(a) Ở mỗi đỉnh $K = 0$, nên cơ năng là $m g h$. Cơ năng tỉ lệ thuận với độ cao. Vậy phần năng lượng mà hệ giữ lại là tỉ số của hai độ cao: $1{,}48 / 2{,}00 = 0{,}740$, $1{,}10 / 1{,}48 = 0{,}743$, $0{,}81 / 1{,}10 = 0{,}736$ và $0{,}60 / 0{,}81 = 0{,}741$. Giá trị trung bình là 0,74.
+
+(b) Trọng lượng là $m g = \qty{0.058}{kg} \times \const{g} = \qty{0.569}{N}$. Mỗi lần nảy mất $m g$ nhân độ giảm độ cao. Các độ giảm \qty{0.52}{m}, \qty{0.38}{m}, \qty{0.29}{m} và \qty{0.21}{m} cho \qty{0.296}{J}, \qty{0.216}{J}, \qty{0.165}{J} và \qty{0.119}{J}.
+
+(c) $h_5 = 0{,}74 \times \qty{0.60}{m} = \qty{0.44}{m}$ và $h_6 = 0{,}74 \times \qty{0.444}{m} = \qty{0.33}{m}$.
+
+(d) Toàn bộ $U_g$ lúc đầu mất đi, nên $\qty{0.569}{N} \times \qty{2.00}{m} = \qty{1.14}{J}$.
+
+(e) Mỗi lần nảy mất khoảng 26 phần trăm năng lượng mà quả bóng mang tới lần nảy đó. Năng lượng đó nhỏ dần sau mỗi lần nảy, nên 26 phần trăm của nó là ít jun hơn.
+:::
+
+::: answer exr:cen-routes
+(a) Năng lượng; \qty{0.459}{m}. (b) Không. (c) \qty{7.34}{m} bằng năng lượng; \qty{1.22}{s} bằng lực. (d) \qty{12}{m/s}, bằng năng lượng.
+:::
+
+::: solution exr:cen-routes
+(a) Năng lượng, vì độ dốc của máng thay đổi. $\tfrac12 m v^2 = m g h$ cho $h = (\qty{3.0}{m/s})^2 / (2 \times \const{g}) = \qty{0.459}{m}$.
+
+(b) Không. Độ dốc thay đổi, nên gia tốc của em không cố định, và @eq:acc-v không áp dụng được. Năng lượng không cho thời gian.
+
+(c) Hệ gồm quả bóng và Trái Đất. Năng lượng cho $h = (\qty{12}{m/s})^2 / (2 \times \const{g}) = \qty{7.34}{m}$. Thời gian thì cần lực. Gia tốc luôn bằng $\const{g}$ hướng xuống, nên @eq:acc-v cho $t = \qty{12}{m/s} / \const{g} = \qty{1.22}{s}$.
+
+(d) Khi về lại tay, $U_g$ như lúc ném. Vậy $K$ cũng như lúc ném, và quả bóng đi xuống với tốc độ \qty{12}{m/s}.
+:::
+
+::: answer exr:cen-tracker
+(a) 102,8; 98,5; 94,8; 90,3; 86,5 và \qty{82.4}{mJ}, mỗi giá trị với sai số trong khoảng \qty{1.2}{mJ}. (b) $\qty{2.04}{mJ} \pm \qty{0.24}{mJ}$. (c) \qty{20.9}{°}, \qty{18.6}{°}; \qty{1.103}{m}. (d) \qty{1.85}{mN}, bằng 0,00094 trọng lượng. (e) Khoảng 2,0 phần trăm; khoảng 10 lần dao động.
+:::
+
+::: hint exr:cen-tracker
+Ở điểm quay lui $K = 0$, nên $E = m g h$. Dùng hàng đầu và hàng cuối để tìm năng lượng mất đi, và cộng sai số của chúng. Với góc, $\cos\theta = 1 - h / L$.
+:::
+
+::: solution exr:cen-tracker
+(a) Trọng lượng là $m g = \qty{0.200}{kg} \times \const{g} = \qty{1.962}{N}$. Vậy $E = \qty{1.962}{N} \times h$, cho \qty{102.8}{mJ}, \qty{98.5}{mJ}, \qty{94.8}{mJ}, \qty{90.3}{mJ}, \qty{86.5}{mJ} và \qty{82.4}{mJ}. Sai số \qty{0.6}{mm} ở $h$ cho $\qty{1.962}{N} \times \qty{0.6}{mm} = \qty{1.2}{mJ}$.
+
+(b) Qua mười lần dao động, năng lượng mất đi là $\qty{102.81}{mJ} - \qty{82.40}{mJ} = \qty{20.41}{mJ}$, với sai số $2 \times \qty{1.18}{mJ} = \qty{2.4}{mJ}$. Trong một lần dao động, đó là $\qty{2.04}{mJ} \pm \qty{0.24}{mJ}$. Đường thẳng khớp nhất qua cả sáu điểm cho \qty{2.03}{mJ}, khớp với kết quả trên.
+
+(c) $\cos\theta_0 = 1 - \qty{0.0524}{m} / \qty{0.800}{m} = 0{,}9345$, nên $\theta_0 = \qty{20.9}{°}$. Tương tự, $\theta_{10} = \qty{18.6}{°}$. Giá trị trung bình là \qty{19.75}{°}. Trong một dao động toàn phần, quả nặng quét qua góc đó bốn lần, nên đường đi là $4 \times (19{,}75^\circ / 360^\circ) \times 2\pi \times \qty{0.800}{m} = \qty{1.103}{m}$.
+
+(d) Năng lượng bị lấy đi bằng lực nhân đường đi. Vậy $F = \qty{2.04}{mJ} / \qty{1.103}{m} = \qty{1.85}{mN}$. Lực này bằng $\qty{1.85}{mN} / \qty{1.962}{N} = 0{,}00094$ trọng lượng.
+
+(e) $\qty{2.04}{mJ} / \qty{102.8}{mJ} = 0{,}020$, nên khoảng 2,0 phần trăm trong mỗi lần dao động. Một phần năm là 20 phần trăm, nên cần khoảng 10 lần dao động. Bảng khớp với kết quả đó: sau mười lần dao động, $42{,}0 / 52{,}4 = 0{,}80$.
+:::
+
+::: answer exr:cen-claims
+Cả năm khẳng định đều sai. Xem lời giải để biết lí do.
+:::
+
+::: solution exr:cen-claims
+(a) Sai. Hệ gồm quả bóng, mặt cỏ và không khí. Động năng của quả bóng trở thành nhiệt năng của mặt cỏ, quả bóng và không khí. Năng lượng của hệ giữ nguyên.
+
+(b) Sai. Hệ gồm em bé, xích đu và Trái Đất. Lực cản của không khí và sự cọ xát ở các móc treo biến một phần cơ năng thành nhiệt năng trong mỗi lần đu. Nếu không được đẩy, các lần đu nhỏ dần.
+
+(c) Sai. Hệ gồm xe trượt tuyết, mặt băng và Trái Đất. Khối lượng bị triệt tiêu trong $\tfrac12 m v^2 = m g h$, nên hai xe trượt tuyết đạt cùng tốc độ. Xe nặng có nhiều động năng hơn.
+
+(d) Sai. Hệ gồm quả nặng, sợi dây và Trái Đất, không có lực cản. Cơ năng như nhau ở mọi điểm. Ở điểm thấp nhất, $K$ lớn nhất và $U_g$ nhỏ nhất.
+
+(e) Sai. Hệ gồm đĩa, hai mặt phẳng nghiêng và Trái Đất. Khi không có ma sát, đĩa lên tới độ cao lúc xuất phát trên mặt phẳng nghiêng nào cũng vậy. Trên mặt phẳng nghiêng thoải, đĩa trượt xa hơn, nhưng không lên cao hơn.
 :::
