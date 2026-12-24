@@ -548,6 +548,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: "the distance of a nebula in Hubble's table of 1929"
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'a correlation coefficient'
@@ -715,6 +718,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the distance of a galaxy'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the displacement of the point where a force acts, or its size'
@@ -978,6 +984,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the slope of a fit of the velocities of galaxies against their distances'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the greatest height of a launch'
@@ -1617,6 +1626,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the error of a distance modulus in magnitudes'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the cross-section of the exciting collisions'
@@ -2080,6 +2092,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the spread of the residuals of a fit, with $n - 1$ in its mean'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the standard deviation of the residuals of a fit'
@@ -2203,6 +2218,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the part of the motion of the Sun along the axis to $\alpha = 0$, $\delta = 0$, in the fit of Hubble'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the position of a line on the photo, in pixels'
@@ -2232,6 +2250,9 @@ symbols:
     concept: impedance
     volume: E1
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the part of the motion of the Sun along the axis to the north pole of the sky, in the fit of Hubble'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the charge number of the nucleus'
@@ -2473,6 +2494,10 @@ symbols:
     meaning: the hour angle of rising and setting
     concept: hour-angle
     volume: A1
+    local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the Hubble constant'
   - latex: 'T_\mathrm{sid}'
     macro: 'T_\mathrm{sid}'
     meaning: the length of the sidereal day
@@ -3484,6 +3509,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the declination of a galaxy'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the quantum defect'
@@ -3548,6 +3576,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the slope of the Hubble law that Hubble fitted together with the motion of the Sun'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the kinetic energy of a body'
@@ -3751,6 +3782,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the velocity of recession of a galaxy'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the speed of a car'
@@ -3805,6 +3839,9 @@ symbols:
     meaning: Young's modulus
     volume: M2
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the part of the motion of the Sun along the axis to $\alpha = 90°$, $\delta = 0$, in the fit of Hubble'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the measurand'
@@ -4411,6 +4448,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the redshift of a galaxy'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the shift of a recommended value in units of the old uncertainty'
@@ -5014,6 +5054,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # A1 chapter 11, sections 04 to 07 (part B)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the right ascension of a galaxy'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the angle of a ramp or a board to the level'
@@ -8784,6 +8827,51 @@ symbols:
     macro: 'R_\mathrm{p}'
     meaning: 'the reflectance for p light'
     volume: E3
+  # A1 chapter 11, sections 04 to 07 (part B)
+  - latex: 't_H'
+    macro: 't_H'
+    meaning: 'the Hubble time, $1/H_0$'
+    volume: A1
+  - latex: '\sigma_H'
+    macro: '\sigma_H'
+    meaning: 'the error of the slope $H$ of a fit'
+    volume: A1
+  - latex: 'M_B'
+    macro: 'M_B'
+    meaning: 'the absolute magnitude in B of a type Ia supernova at its peak'
+    volume: A1
+  - latex: '\Delta m_{15}'
+    macro: '\Delta m_{15}'
+    meaning: 'the fall of the B magnitude of a type Ia supernova in the 15 days after its peak'
+    volume: A1
+  - latex: '\sigma_d'
+    macro: '\sigma_d'
+    meaning: 'the error of a distance'
+    volume: A1
+  - latex: '\Delta M'
+    macro: '\Delta M'
+    meaning: 'the shift of the zero point of the Cepheids, in magnitudes'
+    volume: A1
+  - latex: "H_0'"
+    macro: "H_0'"
+    meaning: 'the Hubble constant after a shift of the zero point of the Cepheids'
+    volume: A1
+  - latex: '\sigma_i'
+    macro: '\sigma_i'
+    meaning: 'the spread of the velocity of galaxy $i$ about the line of a fit'
+    volume: A1
+  - latex: '\sigma_{v,i}'
+    macro: '\sigma_{v,i}'
+    meaning: 'the error of the measured velocity of galaxy $i$'
+    volume: A1
+  - latex: '\sigma_{d,i}'
+    macro: '\sigma_{d,i}'
+    meaning: 'the error of the distance of galaxy $i$'
+    volume: A1
+  - latex: '\sigma_\mathrm{p}'
+    macro: '\sigma_\mathrm{p}'
+    meaning: 'the spread of the velocities of galaxies from their peculiar velocities'
+    volume: A1
   # E3 chapter 6, The Fresnel equations, part 2
   - latex: '\theta''_\mathrm{B}'
     macro: '\theta''_\mathrm{B}'
