@@ -23,7 +23,7 @@ ALT = ("A graph of the ratio of the error to the step, from 0.499 to 0.506, agai
 
 @figure("f5-01-ratio", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def ratio(c):
-    f = ph.Frame(c, (-3, -0.8), (0.499, 0.5075), box=(0, 0, 3.6, 1.9))
+    f = ph.Frame(c, (-3, -0.8), (0.4984, 0.5075), box=(0, 0, 3.6, 1.9))
     f.axes("\\Delta t", "e/\\Delta t", "s", "", xticks=[-3, -2, -1], xticklabels=["0.001", "0.01", "0.1"],
            yticks=[0.499, 0.5, 0.501, 0.502, 0.503, 0.504, 0.505, 0.506], grid=False)
     xs = np.linspace(-2.95, -0.98, 81)
