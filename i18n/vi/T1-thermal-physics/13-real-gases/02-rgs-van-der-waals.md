@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "20bc9b7d"
+source_hash: "3e488427"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,10 @@ Cacbon điôxit ở \qty{280}{K} theo phương trình van der Waals. (a) Đườ
 @eq:rgs-tangent còn có thể đọc là $F_\mathrm{l} + p_\mathrm{s}V_\mathrm{l} = F_\mathrm{g} + p_\mathrm{s}V_\mathrm{g}$. Hai pha có cùng năng lượng Gibbs. Đó chính là quy tắc cho hai pha nằm cạnh nhau, @eq:phs-equal-g của Chương 12, nên mọi thứ khớp với nhau.
 
 Maxwell đưa ra quy tắc hai diện tích bằng nhau trong một bài giảng năm 1875 [@maxwell1875]. Ông hình dung lượng chất đi ra dọc theo chỗ uốn rồi trở về dọc theo đoạn thẳng. Đó là một chu trình ở một nhiệt độ duy nhất, nên theo nguyên lí thứ hai nó không thể sinh công, và hai diện tích phải triệt tiêu nhau.
+
+::: simulation sim:rgs-vdw (Đoạn nằm ngang cho một chất khí bất kì) {sim=vdw}
+Chương trình `sims/T1/vdw` tìm đoạn nằm ngang bằng cách thử dần. Nó lấy $a$ và $b$ từ điểm tới hạn đo được của chất khí. Sau đó nó thử một áp suất nằm giữa cực tiểu và cực đại của chỗ uốn, rồi so hai diện tích. Nó cứ chia đôi khoảng áp suất như thế cho tới khi hai diện tích bằng nhau. Với cacbon điôxit ở \qty{13.1}{°C}, đường đẳng nhiệt lạnh nhất của @fig:rgs-isotherms, đoạn này nằm ở \qty{57.6}{bar}. Nó chạy từ 85,6 tới \qty{235.2}{cm^3/mol}, và mỗi mảnh của chỗ uốn có diện tích \qty{20.0}{J/mol}. Đoạn đo được nằm ở \qty{48.6}{bar} và chạy từ 52,6 tới \qty{292.8}{cm^3/mol} [@lemmon2026]. Vậy phương trình cho một bức tranh đúng, nhưng chất lỏng của nó chiếm quá nhiều chỗ. Gần điểm tới hạn, hai mảnh co lại: ở \qty{21.5}{°C}, mỗi mảnh chỉ còn \qty{5.6}{J/mol}. Bạn chọn chất khí khác trong @tbl:rgs-ab bằng cờ `-gas`, ví dụ `-gas N2`, và các nhiệt độ bằng `-t`.
+:::
 
 ::: example ex:rgs-lever (Bao nhiêu phần là chất lỏng?)
 Trong một bình ở \qty{23}{°C} (\qty{296.5}{K}), cacbon điôxit có $V_\mathrm{m} = \qty{100}{cm^3/mol}$. Theo phép đo, chất lỏng và chất khí cân bằng ở nhiệt độ này có thể tích mol lần lượt là \qty{60.0}{cm^3/mol} và \qty{196.1}{cm^3/mol}. Bao nhiêu phần số mol là chất lỏng, và chất lỏng chiếm bao nhiêu phần của bình?

@@ -60,6 +60,10 @@ Start from the normal boiling point, $T_0 = \qty{373.124}{K}$ and $p_0 = \qty{10
 The saturation vapour pressure of water from the integrated forms, against the NIST data [@lemmon2026]. Both start at the normal boiling point. (a) The pressure of the data (dots) and of the two forms (lines), from \qty{1}{°C} to \qty{200}{°C}, on a scale of powers of ten. (b) The error of each form in percent: @eq:bol-cc with $L_0 = \qty{2256.4}{kJ/kg}$, dashed, and @eq:phs-cc-linear with $\lambda = \qty{-2.65}{kJ/(kg.K)}$, solid.
 :::
 
+::: simulation sim:phs-clapeyron (The curve of the vapour pressure, step by step) {sim=clapeyron}
+How sure can we be that the ideal vapour is to blame for the error that is left? The program `sims/T1/clapeyron` integrates the equation in small steps, so it needs no closed form. It starts from the same point, \qty{373.124}{K} and \qty{101.325}{kPa}. With a latent heat that is fixed, or that falls along a line, it gives back the two curves of @fig:phs-curve. Then it takes $L$ and $\Delta v$ at each temperature from the table of the data, with no ideal gas and no line. This third curve stays within about 0.2 percent of the data from \qty{1}{°C} to \qty{100}{°C}. The curve with the falling latent heat errs by up to 1.6 percent, and the fixed one by up to 36 percent. So @eq:phs-clapeyron holds, and the errors come from the two models. In the 1.6 percent that model is the ideal vapour above all. The program also turns the curve round and lists the boiling point for pressures from 20 to \qty{200}{kPa}: at \qty{70}{kPa} water boils at \qty{89.8}{°C}. Change the slope $\lambda$ with the flag `-slope`.
+:::
+
 Read the other way, two points of the curve give the latent heat. That is how latent heats are often measured: a manometer and a thermometer are easier to use than a calorimeter on a boiling liquid.
 
 ::: example ex:phs-latent-two (The latent heat from two pressures)

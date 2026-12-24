@@ -92,6 +92,10 @@ Carbon dioxide at \qty{280}{K} in the van der Waals equation. (a) The isotherm. 
 
 Maxwell gave the rule of equal areas in a lecture in 1875 [@maxwell1875]. He imagined the substance going out along the loop and back along the line. That is a cycle at one temperature, so by the second law it can give no work, and the two areas must cancel.
 
+::: simulation sim:rgs-vdw (The level line for any gas) {sim=vdw}
+The program `sims/T1/vdw` finds the level line by trial. It takes $a$ and $b$ from the measured critical point of a gas. Then it tries a pressure between the minimum and the maximum of the loop and compares the two areas. It halves the range of pressures until the areas are equal. For carbon dioxide at \qty{13.1}{°C}, the coldest isotherm of @fig:rgs-isotherms, the line lies at \qty{57.6}{bar}. It runs from 85.6 to \qty{235.2}{cm^3/mol}, and each piece of the loop has an area of \qty{20.0}{J/mol}. The measured line lies at \qty{48.6}{bar} and runs from 52.6 to \qty{292.8}{cm^3/mol} [@lemmon2026]. So the equation gives the right picture, but its liquid takes up far too much room. Near the critical point the two pieces shrink: at \qty{21.5}{°C} each has \qty{5.6}{J/mol} left. Choose another gas of @tbl:rgs-ab with the flag `-gas`, for example `-gas N2`, and the temperatures with `-t`.
+:::
+
 ::: example ex:rgs-lever (How much of it is liquid?)
 In a bottle at \qty{23}{°C} (\qty{296.5}{K}) carbon dioxide has $V_\mathrm{m} = \qty{100}{cm^3/mol}$. Measured liquid and gas in equilibrium at this temperature have the molar volumes 60.0 and \qty{196.1}{cm^3/mol}. Which share of the moles is liquid, and which share of the bottle does the liquid fill?
 

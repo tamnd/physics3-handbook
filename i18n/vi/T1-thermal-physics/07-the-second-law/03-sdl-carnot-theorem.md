@@ -1,7 +1,7 @@
 ---
 title: Định lí Carnot
 source: content/T1-thermal-physics/07-the-second-law/03-sdl-carnot-theorem.md
-source_hash: "c2010358"
+source_hash: "df53ee8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,10 @@ Không có công đi vào hay đi ra, nên theo nguyên lí thứ nhất nguồn
 Phần (b) nói một điều mạnh: hiệu suất của động cơ thuận nghịch không thể phụ thuộc vào chất khí, kích thước hay hình dạng chu trình của nó. Nó chỉ có thể phụ thuộc vào hai nguồn nhiệt, tức chỉ vào nhiệt độ của chúng. Chương 6 đã tính hiệu suất ấy cho một động cơ thuận nghịch, chu trình Carnot của khí lí tưởng, và được $1 - T_\mathrm{c}/T_\mathrm{h}$. Vậy mọi động cơ thuận nghịch giữa $T_\mathrm{h}$ và $T_\mathrm{c}$ có hiệu suất này, và phần (a) biến @eq:eng-limit thành một định lí:
 $$ \eta \le \eta_\mathrm{C} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} , $$ {#eq:sdl-limit}
 dấu bằng chỉ xảy ra với động cơ thuận nghịch. Ở đây $T$ vẫn là nhiệt độ đo bằng nhiệt kế khí lí tưởng. @sec:sdl-thermodynamic-temperature sẽ giải phóng nó khỏi chất khí.
+
+::: simulation sim:sdl-cycle (Định lí Carnot với một chất khí khác) {sim=cycle}
+Chất khí có quan trọng không? Chương trình `sims/T1/cycle` của Chương 6 (@sim:eng-cycle) cho bạn đổi nó bằng cờ `-gamma`. Hãy thay không khí có $\gamma = 1{,}4$ trong chu trình Carnot ở @fig:eng-carnot-pv bằng heli có $\gamma = 1{,}667$. Các đường đoạn nhiệt dốc hơn, nên khí nguội tới \qty{300}{K} sau một quãng ngắn hơn: C dời từ \qty{7.17}{L} về \qty{4.30}{L}. Hiệu suất vẫn là 0,400 tới chữ số cuối cùng, đúng như phần (b) của định lí. Chu trình Stirling có bộ hồi nhiệt hoàn hảo mang hình dạng khác, mà cũng đạt $1 - T_\mathrm{c}/T_\mathrm{h}$. Chu trình Otto thì nhận nhiệt ở nhiều nhiệt độ. Chạy giữa hai nguồn, nó không thuận nghịch, và với nó chất khí lại quan trọng: hiệu suất đi từ 0,602 lên 0,785. Cả hai giá trị đều nằm dưới giới hạn 0,880, đúng như phần (a). Những lần chạy này là ví dụ của định lí, không phải chứng minh.
+:::
 
 Lập luận ấy cũng giới hạn tủ lạnh. Giả sử có tủ lạnh lấy $Q_\mathrm{c}$ từ nguồn lạnh với ít công hơn tủ lạnh thuận nghịch. Ghép với động cơ thuận nghịch, nó sẽ vi phạm phát biểu Kelvin. Tủ lạnh tốt nhất là một động cơ thuận nghịch chạy ngược. Với nó, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ vẫn đúng, và công nó nhận vào là $W_\mathrm{in} = Q_\mathrm{h} - Q_\mathrm{c}$. Vậy nhiệt lượng lớn nhất mà một tủ lạnh bất kì chuyển được cho mỗi jun công là
 $$ \frac{Q_\mathrm{c}}{W_\mathrm{in}} \le \frac{T_\mathrm{c}}{T_\mathrm{h} - T_\mathrm{c}} . $$ {#eq:sdl-fridge-limit}
