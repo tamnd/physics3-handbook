@@ -32,7 +32,7 @@ title: Summary
 | $L$ | the length of a pendulum, in metres | @sec:cen-pendulum |
 | $\theta$ | the angle of a pendulum from the vertical, or the angle of a ramp, in degrees | @sec:cen-pendulum |
 | $E_\text{th}$ | the thermal energy of a system, in joules | @sec:cen-friction |
-| $\Delta E_\text{th}$ | the thermal energy that friction makes, in joules | @sec:cen-friction |
+| $\Delta E_\text{th}$ | the change of the thermal energy of a system, in joules | @sec:cen-friction |
 | $F_{f,k}$ | the size of the kinetic friction force, in newtons (N) | @sec:cen-friction |
 | $\mu_k$ | the coefficient of kinetic friction, with no unit | @sec:cen-friction |
 | $F_N$ | the size of the normal force, in newtons | @sec:cen-friction |
@@ -42,7 +42,8 @@ title: Summary
 | $F_\text{net}$ | the net force along the motion, in newtons | @sec:cen-choosing |
 | $v_0$ | the speed of a body at the start, in metres per second | @sec:cen-choosing |
 | $t$ | a time, in seconds (s) | @sec:cen-choosing |
-| $x$, $y$ | the coordinates of the bob from the pivot in Tracker, in metres | @sec:cen-track-lab |
+| $x$ | the horizontal coordinate of the bob from the pivot in Tracker, in metres | @sec:cen-track-lab |
+| $y$ | the vertical coordinate of the bob from the pivot in Tracker, in metres | @sec:cen-track-lab |
 | $n$ | the number of full swings since the release | @sec:cen-track-lab |
 | $\delta v$ | the uncertainty of a speed, in metres per second | @sec:cen-track-lab |
 | $F$ | the mean force of the air on the bob, in newtons | @sec:cen-track-lab |

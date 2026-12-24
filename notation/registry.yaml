@@ -1182,6 +1182,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the number of full swings since the release'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the number of atoms per unit volume; in section 05, the whole number of a shell'
@@ -3300,6 +3303,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the speed of a body at the start'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the speed of a body at the start'
@@ -3689,6 +3695,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the size of an acceleration'
       # A1 chapter 11, sections 01 to 03 (part A)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the long axis of the image of an elliptical galaxy'
@@ -3799,6 +3808,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the vertical coordinate of the bob from the pivot in Tracker'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the estimate'
@@ -4910,6 +4922,10 @@ symbols:
     macro: 'F_N'
     meaning: the normal force, the push of a surface perpendicular to it
     volume: S14
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the size of the normal force'
   - latex: 'g_\text{ISS}'
     macro: 'g_\text{ISS}'
     meaning: the gravitational field strength at the height of the space station
@@ -4938,6 +4954,10 @@ symbols:
     macro: 'F_{f,k}'
     meaning: kinetic friction, while the surfaces slide
     volume: S14
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the size of the kinetic friction force'
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
     macro: 'J'
@@ -5036,6 +5056,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 4
+      - scope: S15/04-energy-is-conserved
+        meaning: 'the horizontal coordinate of the bob from the pivot in Tracker'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the stretch or squash of a spring from its natural length'
@@ -9195,4 +9218,12 @@ symbols:
   - latex: '\Delta E_\text{th}'
     macro: '\Delta E_\text{th}'
     meaning: 'the change of the thermal energy of a system'
+    volume: S15
+  - latex: 'U_1'
+    macro: 'U_1'
+    meaning: 'the potential energy of a system at moment 1'
+    volume: S15
+  - latex: 'U_2'
+    macro: 'U_2'
+    meaning: 'the potential energy of a system at moment 2'
     volume: S15
