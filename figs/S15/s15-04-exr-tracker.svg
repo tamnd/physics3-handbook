@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.66pt" height="164.31pt" viewBox="0 0 254.66 164.31">
 <!-- figure s15-04-exr-tracker from figs/S15/s15-04-exr-tracker.py, function tracker; fig:cen-exr-tracker -->
-<metadata id="m3-figure">{"name": "s15-04-exr-tracker", "source": "figs/S15/s15-04-exr-tracker.py", "function": "tracker", "labels": ["fig:cen-exr-tracker"], "sha256": "90cc9de6bca13a3a2f17dad29040d3b68566bf4377a70f8b304cad6c4677e440", "alt": "A graph of the height h in millimetres, from 40 to 54, against the number of full swings n, from 0 to 10. Six blue points with error bars fall almost in a straight line, from 52.4 mm at n = 0 to 42.0 mm at n = 10. The readings are simulated."}</metadata>
+<metadata id="m3-figure">{"name": "s15-04-exr-tracker", "source": "figs/S15/s15-04-exr-tracker.py", "function": "tracker", "labels": ["fig:cen-exr-tracker"], "sha256": "c636aca671d85b48bd489e3801eea6eeb140748a60972b18c4168225ac71807a", "alt": "A graph of the height h in millimetres, from 40 to 54, against the number of full swings n, from 0 to 10. Six blue points with error bars fall almost in a straight line, from 52.4 mm at n = 0 to 42.0 mm at n = 10. The readings are simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

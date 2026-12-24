@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.75pt" height="157.09pt" viewBox="0 0 242.75 157.09">
 <!-- figure s15-04-exr-bounces from figs/S15/s15-04-exr-bounces.py, function bounces; fig:cen-exr-bounces -->
-<metadata id="m3-figure">{"name": "s15-04-exr-bounces", "source": "figs/S15/s15-04-exr-bounces.py", "function": "bounces", "labels": ["fig:cen-exr-bounces"], "sha256": "dfdd4918ff8528f8ba8c4b6047a442527d11a8a7c10299d9bae91d202445526b", "alt": "A graph of the height h in metres, from 0 to 2.2, against the number of the rebound n, from 0 to 4. Five blue points fall from 2.00 m at n = 0 to 1.48, 1.10, 0.81 and 0.60 m at n = 1 to 4. Each fall is smaller than the one before. The readings are simulated."}</metadata>
+<metadata id="m3-figure">{"name": "s15-04-exr-bounces", "source": "figs/S15/s15-04-exr-bounces.py", "function": "bounces", "labels": ["fig:cen-exr-bounces"], "sha256": "88fd0f6fe451376a1669850311dcb2b1aa4ae5f6259172e586f94188c61e603b", "alt": "A graph of the height h in metres, from 0 to 2.2, against the number of the rebound n, from 0 to 4. Five blue points fall from 2.00 m at n = 0 to 1.48, 1.10, 0.81 and 0.60 m at n = 1 to 4. Each fall is smaller than the one before. The readings are simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

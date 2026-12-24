@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.86pt" height="183.19pt" viewBox="0 0 194.86 183.19">
 <!-- figure s15-04-exr-peg from figs/S15/s15-04-exr-peg.py, function peg; fig:cen-exr-peg -->
-<metadata id="m3-figure">{"name": "s15-04-exr-peg", "source": "figs/S15/s15-04-exr-peg.py", "function": "peg", "labels": ["fig:cen-exr-peg"], "sha256": "de1159960f6d5b999fd4f598e17985b58f4457940e63631643c599cb286cc788", "alt": "A pendulum hangs from a hatched ceiling. A solid bob on a solid thread marked 1.20 m is drawn up to the left, at an angle marked 40 degrees from a dashed vertical line. A grey bob on the dashed vertical line hangs at the lowest point. On the vertical line, part of the way down, a dot is marked nail. A double arrow on the right, from the ceiling down to the level of the nail, is marked 0.90 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-04-exr-peg", "source": "figs/S15/s15-04-exr-peg.py", "function": "peg", "labels": ["fig:cen-exr-peg"], "sha256": "c4425c97a90cc66b263abcb9b4ab6f524d3545506e8d1281bf5b744d7eb9863f", "alt": "A pendulum hangs from a hatched ceiling. A solid bob on a solid thread marked 1.20 m is drawn up to the left, at an angle marked 40 degrees from a dashed vertical line. A grey bob on the dashed vertical line hangs at the lowest point. On the vertical line, part of the way down, a dot is marked nail. A double arrow on the right, from the ceiling down to the level of the nail, is marked 0.90 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
