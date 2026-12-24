@@ -2,7 +2,8 @@
 
 (a) J_0 from x = 0 to 12 (accent, jn() of _f4_10) and the sums of its first 2, 4 and 8 terms (dashed ink), each cut
 where it leaves the frame at |y| = 1.5. The sum of 8 terms follows J_0 to within 0.01 up to x = 5.7 (asserted from 5.5
-to 6); the sums of 2 and 4 terms leave earlier. Each sum is labelled with its number of terms where it leaves.
+to 6); the sums of 2 and 4 terms leave earlier. Each sum is labelled with its number of terms, left of where it
+crosses y = -1.
 (b) The size of the terms (x/2)^(2j)/(j!)^2 for j = 0 to 8 on a log scale, at x = 1 (accent dots) and x = 8 (ink
 dots), joined by thin lines. At x = 8 the largest are j = 3 and 4, both 113.8 (asserted).
 """
@@ -52,7 +53,8 @@ def series(a, b):
     for m in (2, 4, 8):
         xs, ys = clipped(m)
         f.curve((xs, ys), color="ink", width=style.VECTOR, dash="dashed")
-        a.label(f(xs[-1], ys[-1]), str(m), pos="right" if ys[-1] > 0 else "left", size="small", gap=2)
+        k = int(np.argmax(ys < -1.0))
+        a.label(f(xs[k], -1.0), str(m), pos="left", size="small", gap=2)
     a.caption = "the sums"
 
     g = ph.Frame(b, (0, 8), (-15, 3), box=(0, 0, 2.4, 1.7))
@@ -63,6 +65,6 @@ def series(a, b):
         g.curve((list(range(9)), ys), color=col, width=style.CONSTR)
         for j, y in enumerate(ys):
             g.point(j, y, color=col, r=1.5)
-    b.label(g(8, math.log10(TERMS[1][8])), "x = 1", pos="above left", size="small", gap=3, color="accent")
+    b.label(g(4, math.log10(TERMS[1][4])), "x = 1", pos="below left", size="small", gap=3, color="accent")
     b.label(g(4, math.log10(TERMS[8][4])), "x = 8", pos="above", size="small", gap=3)
     b.caption = "the terms"

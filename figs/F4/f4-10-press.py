@@ -2,8 +2,8 @@
 
 F = 10 N, a = 15 cm, b = 8 mm, d = 2.3 mm, so S = F ln(a/b)/(2 pi d) = 2.03e3 N/m (asserted 2.0e3 to two digits) and
 A = F/(2 pi S) = d/ln(a/b) = 0.785 mm. (a) u = -A ln(a/|r|) for b < |r| < a and u = -d under the finger, across the
-whole cut from r = -15 to 15 cm, the depth drawn 10 times deeper than it is (the y axis is in mm, the curve at true mm
-but the frame is short); the finger is a grey round end over the flat part. (b) The dip d(r) = A ln(a/r) in mm
+whole cut from r = -15 to 15 cm, the depth drawn 50 times deeper than it is (10 cm across and 2 mm down to the inch of
+paper); the finger is a grey round end over the flat part. (b) The dip d(r) = A ln(a/r) in mm
 against r on a log scale from 0.8 to 15 cm: a straight line from 2.3 mm to 0.
 """
 
@@ -39,7 +39,7 @@ def press(a, b):
     xs = np.concatenate([np.linspace(-15, -0.8, 300), [-0.8, 0.8], np.linspace(0.8, 15, 300)])
     f.curve((xs, [-dip(x) for x in xs]), color="accent")
     a.circle(f(0, -2.3 + 0.55), 0.13, color="muted", width=style.CTRL, fill=tint("ink", 0.85))
-    a.label(f(0, -2.3), "2.3\\,\\mathrm{mm}", pos="below right", size="small", gap=3)
+    a.label(f(0.8, -2.3), "2.3\\,\\mathrm{mm}", pos="right", size="small", gap=4)
     a.caption = "the dip"
 
     g = ph.Frame(b, (math.log10(0.8), math.log10(15)), (0, 2.6), box=(0, 0, 2.6, 1.6))
