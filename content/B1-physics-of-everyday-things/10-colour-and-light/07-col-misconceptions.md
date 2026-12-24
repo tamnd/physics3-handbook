@@ -25,5 +25,5 @@ Colour is what we see first in the world, so we form ideas about it long before 
 :::
 
 ::: misconception mis:col-screen-wavelength (Each colour on a screen is one wavelength)
-"A yellow dot on a screen sends out yellow light at $\qty{580}{nm}$." The screen has no yellow dot at all. It shows yellow with red and green light together, which gives the cones the same signals as a pure yellow line (@sec:col-screens). Look at a yellow patch through a drop of water, as in the opening of @sec:col-screens, and you see red and green dots, never yellow ones.
+"A yellow dot on a screen sends out yellow light at $\qty{580}{nm}$." The screen has no yellow dot at all. It shows yellow with red and green light together, which gives the cones the same signals as a pure yellow line (@sec:col-screens). Look at a yellow patch through a drop of water, as in the opening of @sec:col-screens. You see red and green dots, never yellow ones.
 :::

@@ -27,13 +27,13 @@ $$ L = \frac{\qty{0.0552}{mm}}{2.909 \times 10^{-4}} = \qty{190}{mm} . $$
 
 ## The colours a screen can show
 
-Not every colour can be made from three fixed lights. To see why, the CIE draws all colours on one chart, from the three cone curves of @fig:col-cones [@stockman2023]. It mixes the curves into three new ones, $\bar x$, $\bar y$ and $\bar z$, and gives each light two numbers, $x$ and $y$, its shares of the first two. The brightness drops out, so each colour is one point. The pure lines of the spectrum lie on a curved edge shaped like a horseshoe, as @fig:col-gamut shows. Every real light lies inside it, and white sits near the middle.
+Not every colour can be made from three fixed lights. To see why, the CIE draws all colours on one chart, from the three cone curves of @fig:col-cones [@stockman2023]. It mixes the curves into three new ones, $\bar x$, $\bar y$ and $\bar z$. Each light gets two numbers, $x$ and $y$, its shares of the first two. The brightness drops out, so each colour is one point. The pure lines of the spectrum lie on a curved edge shaped like a horseshoe, as @fig:col-gamut shows. Every real light lies inside it, and white sits near the middle.
 
 ::: figure fig:col-gamut {fig=b1-10-gamut width=0.8 interactive=col-mixing}
 The chart of colours, computed from the cone curves of the data set `cone-fundamentals` with the formulas of the CIE. The curved edge holds the pure lines from $\qty{390}{nm}$ to $\qty{700}{nm}$, marked every few tens of nanometres. The straight line at the bottom joins violet and red. The triangle joins three pure lines, at $\qty{630}{nm}$, $\qty{530}{nm}$ and $\qty{465}{nm}$, and holds every colour that a screen with those three lights can show. The point W is white, equal power at every wavelength. In the moving version sliders set the power of the three lights. Discs of light show the mix on your own screen, and a dot marks its point on the chart.
 :::
 
-A mix of two lights lies on the straight line between their points, nearer the stronger one. A mix of three lies inside their triangle. So a screen with red, green and blue lamps can show only the colours inside its triangle. Even with three pure lines, at $\qty{630}{nm}$, $\qty{530}{nm}$ and $\qty{465}{nm}$, the triangle covers about two thirds of the area of the chart. The rich blue-greens near $\qty{500}{nm}$ lie outside it. The dots of a real screen give bands of colour, not pure lines, so their points sit inside the edge and the triangle is smaller still. That is why a photo of a peacock or a kingfisher never looks as bright on a screen as the bird does.
+A mix of two lights lies on the straight line between their points, nearer the stronger one. A mix of three lies inside their triangle. So a screen with red, green and blue lamps can show only the colours inside its triangle. Even with three pure lines, at $\qty{630}{nm}$, $\qty{530}{nm}$ and $\qty{465}{nm}$, the triangle covers about two thirds of the area of the chart. The rich blue-greens near $\qty{500}{nm}$ lie outside it. The dots of a real screen give bands of colour, not pure lines. So their points sit inside the edge, and the triangle is smaller still. That is why a photo of a peacock or a kingfisher never looks as bright on a screen as the bird does.
 
 ## Paints take colours away
 
@@ -50,7 +50,7 @@ Model the inks as perfect filters. Yellow passes all light from $\qty{500}{nm}$ 
 
 *Estimate.* Only the band from $\qty{500}{nm}$ to $\qty{600}{nm}$ passes both filters. That band sits near the peaks of the M and L cones and far from the S cone, so the colour should be green.
 
-*Solution.* Add up the rows of the data set `cone-fundamentals` from $\qty{500}{nm}$ to $\qty{595}{nm}$, and divide each cone sum by its sum over the whole table, for white light. The L cone gets 0.689 of its response to white, the M cone 0.806 and the S cone 0.034. The M response is the largest and the S response almost nothing. By @fig:col-cones that pattern is green.
+*Solution.* Add up the rows of the data set `cone-fundamentals` from $\qty{500}{nm}$ to $\qty{595}{nm}$. Divide each cone sum by its sum over the whole table, which stands for white light. The L cone gets 0.689 of its response to white, the M cone 0.806 and the S cone 0.034. The M response is the largest and the S response almost nothing. By @fig:col-cones that pattern is green.
 
 *Check.* White gives 1 to each cone. The mix gives less to each, as a filter must, and least to S, as the estimate said. The colour is darker than the white paper, as any print is.
 :::

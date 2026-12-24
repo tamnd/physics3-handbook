@@ -316,7 +316,7 @@ $$ y = 0.3009 + 0.3427 \times (0.8062 - 0.3009) = 0.4741 . $$
 
 (b) The yellow line has $y = 0.4818$, above the line at the same $x$. The edge of the chart bulges outward between $\qty{530}{nm}$ and $\qty{630}{nm}$, so the yellow line lies a little outside the triangle of the screen.
 
-(c) The screen can match the brightness and the hue of the yellow, but its best match lies on the edge of the triangle, nearer to white. It shows a slightly paler yellow. The gap is small, $0.008$ in $y$, and few people notice it.
+(c) The screen can match the brightness and the hue of the yellow. But its best match lies on the edge of the triangle, nearer to white. It shows a slightly paler yellow. The gap is small, $0.008$ in $y$, and few people notice it.
 :::
 
 ::: answer exr:col-lab-single

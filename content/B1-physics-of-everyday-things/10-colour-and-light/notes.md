@@ -11,7 +11,7 @@ title: Notes
 
 **Rayleigh and the blue sky.** In 1871 John William Strutt, later Lord Rayleigh, worked out how a particle much smaller than the wavelength scatters light [@rayleigh1871]. The scattered power came out as one over the fourth power of the wavelength, and the light scattered at a right angle came out polarised. He first thought of fine dust in the air. Later work showed that the molecules of the air themselves do the scattering, as in @sec:col-scattering.
 
-**The drop of Theodoric and Descartes.** Alexander of Aphrodisias noticed the dark sky between the two bows around the year 200. Around 1304 Theodoric of Freiberg followed light through a round flask of water and saw that each drop sends back one colour by refraction, reflection and refraction again [@boyer1959]. In 1637 René Descartes worked out the paths of many rays through a drop by hand. He found that they bunch near $\qty{42}{°}$, as @fig:col-deviation shows, and near $\qty{51}{°}$ for the second bow. Newton later added the colours, from the index of each.
+**The drop of Theodoric and Descartes.** Alexander of Aphrodisias noticed the dark sky between the two bows around the year 200. Around 1304 Theodoric of Freiberg followed light through a round flask of water [@boyer1959]. He saw that each drop sends back one colour by refraction, reflection and refraction again. In 1637 René Descartes worked out the paths of many rays through a drop by hand. He found that they bunch near $\qty{42}{°}$, as @fig:col-deviation shows, and near $\qty{51}{°}$ for the second bow. Newton later added the colours, from the index of each.
 
 **Young and the extra bands.** The faint bands inside a bright bow puzzled Descartes and Newton. In 1803 Thomas Young explained them as two rays that leave a drop in the same direction and add or cancel. It was one of his proofs that light is a wave [@nussenzveig1977].
 :::
@@ -25,7 +25,7 @@ title: Notes
 - **The air.** Bodhaine and his co-workers give the optical depth of clean air at each wavelength [@bodhaine1999]. Kasten and Young give the air mass of a real atmosphere at each height of the Sun [@kasten1989].
 - **The index of water.** Daimon and Masumura measured the refractive index of water from the ultraviolet to the infrared [@daimon2007]. The database refractiveindex.info collects such data for water, glass and many other materials [@polyanskiy2024].
 - **The rainbow.** Boyer tells the history of the rainbow, from the myths to the wave theory [@boyer1959]. Nussenzveig explains in a short article why rays are not enough near the edges of the bow [@nussenzveig1977].
-- **The chart of colours.** Stockman and Rider give the cone curves as formulas, with the matrix that turns them into the chart of @fig:col-gamut [@stockman2023]. Their paper is free to read.
+- **The chart of colours.** Stockman and Rider give the cone curves as formulas [@stockman2023]. They also give the matrix that turns them into the chart of @fig:col-gamut. Their paper is free to read.
 
 ## Model limits
 
