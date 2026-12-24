@@ -23,6 +23,24 @@
     vi: gió ête
   home: R1/01-the-problem/04-gal-ether-wind
   prerequisites: [ether, relative-velocity]
+- id: postulates-of-special-relativity
+  term:
+    en: postulates of special relativity
+    vi: tiên đề Einstein
+  home: R1/02-the-two-postulates/01-pst-postulates
+  prerequisites: [principle-of-relativity, speed-of-light, inertial-frame]
+- id: clock-synchronisation
+  term:
+    en: clock synchronisation
+    vi: đồng bộ hoá đồng hồ
+  home: R1/02-the-two-postulates/03-pst-synchronising
+  prerequisites: [postulates-of-special-relativity, frame-of-reference]
+- id: relativity-of-simultaneity
+  term:
+    en: relativity of simultaneity
+    vi: tính tương đối của sự đồng thời
+  home: R1/02-the-two-postulates/04-pst-simultaneity
+  prerequisites: [clock-synchronisation, postulates-of-special-relativity]
 - id: time-dilation
   term:
     en: time dilation

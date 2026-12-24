@@ -1,0 +1,5 @@
+# The labels of figs/R1/r1-02-lattice.py in Vietnamese.
+'event': 'sự kiện'
+'clock': 'đồng hồ'
+'rod': 'thanh'
+'A lattice of straight rods in three directions, drawn in perspective, with a small clock face at every corner where the rods meet. A dot inside the lattice marks a spark, an event, and an arrow points from it to the nearest clock, which records the time of the event.': 'Một mạng các thanh thẳng theo ba hướng, vẽ phối cảnh, với một mặt đồng hồ nhỏ ở mỗi góc nơi các thanh gặp nhau. Một chấm bên trong mạng đánh dấu một tia lửa, một sự kiện, và một mũi tên chỉ từ đó tới đồng hồ gần nhất, đồng hồ ghi lại thời điểm của sự kiện.'
