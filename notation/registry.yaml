@@ -917,6 +917,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the work for each kilogram of a steady flow
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the velocity of a body after a collision'
   - latex: 't'
     meaning: time
     volume: E1
@@ -1404,6 +1407,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the slope of the latent heat against the temperature'
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the wavelength'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the wavelength of light
@@ -1458,6 +1464,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the amount per unit length, or the speed of the air'
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the velocity of a body'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1773,6 +1782,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the distance from the slits to the screen'
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'a length'
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the distance from CERN to the detector of OPERA'
@@ -3711,6 +3723,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the speed of a plate or of a body in a fluid
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the velocity of one frame relative to another'
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the speed of a projectile at launch, or the speed of a neutrino'
@@ -4415,6 +4430,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the pluck point, as a fraction of the length of a string
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'a speed in units of $c$'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -8287,6 +8305,10 @@ symbols:
     macro: 'c_\mathrm{s}'
     meaning: 'the concentration at the layer'
     volume: F1
+    local:
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the speed of sound in air'
   - latex: '\eta_{1/2}'
     macro: '\eta_{1/2}'
     meaning: 'the value of $\eta$ at the level of one half'
@@ -8632,6 +8654,10 @@ symbols:
     macro: "t'"
     meaning: 'the transmission coefficient for light that goes the other way'
     volume: E3
+    local:
+      # R1 Special Relativity
+      - scope: R1
+        meaning: "the time of an event in the frame $S'$"
   - latex: 'R_\mathrm{p}'
     macro: 'R_\mathrm{p}'
     meaning: 'the reflectance for p light'
@@ -8800,3 +8826,20 @@ symbols:
     macro: '\Delta s'
     meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
+  # R1 Special Relativity, chapter 1
+  - latex: "x'"
+    macro: "x'"
+    meaning: "the position of an event on the $x'$ axis of the frame $S'$"
+    volume: R1
+  - latex: "u'"
+    macro: "u'"
+    meaning: "the velocity of a body in the frame $S'$"
+    volume: R1
+  - latex: 't_\parallel'
+    macro: 't_\parallel'
+    meaning: 'the time of a round trip of light along the ether wind'
+    volume: R1
+  - latex: 't_\perp'
+    macro: 't_\perp'
+    meaning: 'the time of a round trip of light across the ether wind'
+    volume: R1

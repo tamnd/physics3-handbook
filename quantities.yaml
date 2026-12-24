@@ -6688,3 +6688,49 @@
   dim: M L^2 T^-2
   unit: J
   home: T1/10-free-energies
+
+# R1 Special Relativity
+
+- symbol: 'u'
+  name: velocity of a body
+  dim: L T^-1
+  unit: m/s
+  home: R1
+- symbol: '\beta'
+  name: speed in units of the speed of light
+  dim: 1
+  unit: 1
+  home: R1
+- symbol: 'L'
+  name: length
+  dim: L
+  unit: m
+  home: R1
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: R1
+
+# R1 chapter 1, The problem
+
+- symbol: 'w'
+  name: velocity of a body after a collision
+  dim: L T^-1
+  unit: m/s
+  home: R1/01-the-problem
+- symbol: 'c_\mathrm{s}'
+  name: speed of sound in air
+  dim: L T^-1
+  unit: m/s
+  home: R1/01-the-problem
+- symbol: 't_\parallel'
+  name: time of a round trip of light along the ether wind
+  dim: T
+  unit: s
+  home: R1/01-the-problem
+- symbol: 't_\perp'
+  name: time of a round trip of light across the ether wind
+  dim: T
+  unit: s
+  home: R1/01-the-problem
