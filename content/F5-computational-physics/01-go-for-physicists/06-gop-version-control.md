@@ -6,7 +6,7 @@ The swapped update of @sec:gop-debugging came from an edit. Whoever finds such a
 
 ## Commits and differences
 
-The command `git init` turns a folder into a repository. A **commit** is a snapshot of the files with a message, an author, a time and a hash that names it. After an edit, `git add fall.go` marks the file for the next commit, and `git commit -m "fall: land inside the last step"` makes it. The command `git log --oneline` lists the commits, newest first, by the first seven digits of their hashes.
+The command `git init` turns a folder into a repository. A *commit* is a snapshot of the files with a message, an author, a time and a hash that names it. After an edit, `git add fall.go` marks the file for the next commit, and `git commit -m "fall: land inside the last step"` makes it. The command `git log --oneline` lists the commits, newest first, by the first seven digits of their hashes.
 
 The command `git diff` shows what has changed since the last commit, line by line. For the swapped update of version C it prints
 
@@ -32,7 +32,7 @@ A line that starts with `-` was removed and a line with `+` was added. The first
 
 A commit should hold one change and say why. The message "fall: move the velocity update" names the change. The message "fix" names nothing, and in a year nobody will know what it fixed. Run the tests before each commit, so that every commit in the history passes them.
 
-A **branch** is a line of commits that can grow apart from the main one. The command `git switch -c midpoint` starts a branch for a trial, say a new method of stepping. If the trial works and its tests pass, `git merge` brings it into the main line. If not, the branch is deleted and the main line never saw it.
+A *branch* is a line of commits that can grow apart from the main one. The command `git switch -c midpoint` starts a branch for a trial, say a new method of stepping. If the trial works and its tests pass, `git merge` brings it into the main line. If not, the branch is deleted and the main line never saw it.
 
 ## Finding the commit that broke a test
 

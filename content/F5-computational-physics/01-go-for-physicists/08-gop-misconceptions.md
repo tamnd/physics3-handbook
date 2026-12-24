@@ -9,7 +9,7 @@ A program that compiles and runs has passed the checks of the compiler, which kn
 :::
 
 ::: misconception mis:gop-smaller-step (A smaller step always gives a better answer)
-A smaller step lowers the error of the method, but at a price, and only down to a floor. The error of Euler's method falls in proportion to the step, and the time of the run grows as its inverse. An error of 1 µs for the drop of 20 m costs about 1 million passes, and 1 ns about 1000 million (@ex:gop-step-cost). Each step also adds a rounding error of the `float64`, and Chapter 2 shows that these errors win once the step is short enough. A method of higher order buys accuracy more cheaply than a shorter step.
+A smaller step lowers the error of the method, but at a price, and only down to a floor. The error of Euler's method falls in proportion to the step, and the time of the run grows as its inverse. An error of 1 µs for the drop of 20 m costs about 1 million passes, and 1 ns about 1000 million (@sec:gop-debugging, @ex:gop-step-cost). Each step also adds a rounding error of the `float64`, and Chapter 2 shows that these errors win once the step is short enough. A method of higher order buys accuracy more cheaply than a shorter step.
 :::
 
 ::: misconception mis:gop-passing-test (A test that passes shows that the code is right)

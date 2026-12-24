@@ -1,7 +1,7 @@
 ---
 title: Lưu giữ lịch sử
 source: content/F5-computational-physics/01-go-for-physicists/06-gop-version-control.md
-source_hash: "f0379e44"
+source_hash: "8ad6c453"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lệnh cập nhật bị đảo của @sec:gop-debugging đến từ một lần
 
 ## Commit và phần khác biệt
 
-Lệnh `git init` biến một thư mục thành một kho. Một **commit** là một ảnh chụp các tệp kèm một lời nhắn, một tác giả, một thời điểm và một mã băm làm tên cho nó. Sau một lần sửa, `git add fall.go` đánh dấu tệp cho commit tiếp theo, và `git commit -m "fall: land inside the last step"` tạo commit đó. Lệnh `git log --oneline` liệt kê các commit, mới nhất trước, bằng bảy chữ số đầu của mã băm.
+Lệnh `git init` biến một thư mục thành một kho. Một *commit* là một ảnh chụp các tệp kèm một lời nhắn, một tác giả, một thời điểm và một mã băm làm tên cho nó. Sau một lần sửa, `git add fall.go` đánh dấu tệp cho commit tiếp theo, và `git commit -m "fall: land inside the last step"` tạo commit đó. Lệnh `git log --oneline` liệt kê các commit, mới nhất trước, bằng bảy chữ số đầu của mã băm.
 
 Lệnh `git diff` cho thấy những gì đã đổi từ commit gần nhất, từng dòng một. Với lệnh cập nhật bị đảo của phiên bản C, nó in ra
 
@@ -36,7 +36,7 @@ Một dòng bắt đầu bằng `-` đã bị xoá, còn một dòng bắt đầ
 
 Một commit nên chứa một thay đổi và nói vì sao. Lời nhắn "fall: move the velocity update" gọi tên thay đổi. Lời nhắn "fix" không gọi tên gì cả, và một năm sau không ai biết nó đã sửa cái gì. Hãy chạy các phép kiểm thử trước mỗi commit, để mọi commit trong lịch sử đều qua được chúng.
 
-Một **nhánh** là một dãy commit có thể phát triển tách khỏi dãy chính. Lệnh `git switch -c midpoint` mở một nhánh để thử, chẳng hạn một phương pháp bước mới. Nếu thử thành công và các phép kiểm thử của nó qua được, `git merge` đưa nó vào dãy chính. Nếu không, nhánh bị xoá và dãy chính không bao giờ thấy nó.
+Một *nhánh* là một dãy commit có thể phát triển tách khỏi dãy chính. Lệnh `git switch -c midpoint` mở một nhánh để thử, chẳng hạn một phương pháp bước mới. Nếu thử thành công và các phép kiểm thử của nó qua được, `git merge` đưa nó vào dãy chính. Nếu không, nhánh bị xoá và dãy chính không bao giờ thấy nó.
 
 ## Tìm commit đã làm hỏng một phép kiểm thử
 

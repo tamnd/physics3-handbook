@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/F5-computational-physics/01-go-for-physicists/08-gop-misconceptions.md
-source_hash: "41fc94a4"
+source_hash: "b78ce844"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một chương trình biên dịch và chạy được mới chỉ qua được 
 :::
 
 ::: misconception mis:gop-smaller-step (Bước nhỏ hơn luôn cho đáp số tốt hơn)
-Bước nhỏ hơn làm giảm sai số của phương pháp, nhưng phải trả giá, và chỉ giảm tới một mức sàn. Sai số của phương pháp Euler giảm tỉ lệ với bước, còn thời gian chạy tăng theo nghịch đảo của nó. Sai số 1 µs cho lần thả từ 20 m tốn khoảng 1 triệu lần lặp, còn 1 ns tốn khoảng 1000 triệu lần (@ex:gop-step-cost). Mỗi bước còn thêm một sai số làm tròn của `float64`, và Chương 2 cho thấy các sai số này thắng thế khi bước đủ ngắn. Một phương pháp bậc cao hơn mua độ chính xác rẻ hơn một bước ngắn hơn.
+Bước nhỏ hơn làm giảm sai số của phương pháp, nhưng phải trả giá, và chỉ giảm tới một mức sàn. Sai số của phương pháp Euler giảm tỉ lệ với bước, còn thời gian chạy tăng theo nghịch đảo của nó. Sai số 1 µs cho lần thả từ 20 m tốn khoảng 1 triệu lần lặp, còn 1 ns tốn khoảng 1000 triệu lần (@sec:gop-debugging, @ex:gop-step-cost). Mỗi bước còn thêm một sai số làm tròn của `float64`, và Chương 2 cho thấy các sai số này thắng thế khi bước đủ ngắn. Một phương pháp bậc cao hơn mua độ chính xác rẻ hơn một bước ngắn hơn.
 :::
 
 ::: misconception mis:gop-passing-test (Một phép kiểm thử qua được chứng tỏ mã đúng)

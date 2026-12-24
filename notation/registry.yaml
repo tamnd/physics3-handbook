@@ -102,6 +102,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the number of commits in doubt'
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the number of nuclei in a white dwarf'
@@ -198,6 +201,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the number of runs of a bisection'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the order of a peak or a dip'
@@ -2116,6 +2122,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F5 chapter 1, Go for physicists
+      - scope: F5/01-go-for-physicists
+        meaning: 'the standard deviation of the intervals'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the spread of the residuals of a fit, with $n - 1$ in its mean'
@@ -9134,6 +9143,10 @@ symbols:
   - latex: 't_\mathrm{L}'
     macro: 't_\mathrm{L}'
     meaning: 'the time at which the steps meet the ground'
+    volume: F5
+  - latex: '\bar{t}'
+    macro: '\bar{t}'
+    meaning: 'the mean of the intervals of free fall'
     volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'

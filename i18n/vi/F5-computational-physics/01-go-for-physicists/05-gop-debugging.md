@@ -1,7 +1,7 @@
 ---
 title: Tìm lỗi
 source: content/F5-computational-physics/01-go-for-physicists/05-gop-debugging.md
-source_hash: "83b3cb50"
+source_hash: "ed0e3c1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ t 0.2  y 0.407734  v -1.961330
 
 và chạm đất tại 0,303943 s. Theo @eq:gop-euler-path, độ cao sau một bước là $h - g t_1 (t_1 - \Delta t)/2 = h$, vì một quả bóng đứng yên không di chuyển trong bước đầu tiên. Phiên bản C đã dời nó đi 0,392266 m. Lỗi nằm ở lần lặp đầu tiên, trước cả khi mặt đất xuất hiện. Hãy bỏ dòng in đi khi nó đã xong việc. Nếu không, nó sẽ lẫn vào kết quả của `fallcsv` và làm hỏng tệp.
 
-Một **trình gỡ lỗi** dừng một chương trình đang chạy tại một dòng đã chọn và cho xem các biến của nó, không cần sửa mã. Trình gỡ lỗi của Go là Delve. Lệnh `dlv test ./F5/fall -- -test.run TestLateLanding` chạy các phép kiểm thử dưới nó. Sau đó `break` đặt một điểm dừng tại một dòng, `continue` chạy tới đó, `print y` cho xem một giá trị và `next` bước một dòng. Một điểm dừng có thể kèm điều kiện, như `y < 0.5`, rất có ích khi vòng lặp chạy 20 000 lần. Với một vòng lặp ba lần, dòng in nhanh hơn. Với một lỗi nằm sâu trong một chương trình lớn, trình gỡ lỗi đỡ được nhiều lần sửa.
+Một *trình gỡ lỗi* dừng một chương trình đang chạy tại một dòng đã chọn và cho xem các biến của nó, không cần sửa mã. Trình gỡ lỗi thường dùng cho Go là chương trình `dlv`. Lệnh `dlv test ./F5/fall -- -test.run TestLateLanding` chạy các phép kiểm thử dưới nó. Sau đó `break` đặt một điểm dừng tại một dòng, `continue` chạy tới đó, `print y` cho xem một giá trị và `next` bước một dòng. Một điểm dừng có thể kèm điều kiện, như `y < 0.5`, rất có ích khi vòng lặp chạy 20 000 lần. Với một vòng lặp ba lần, dòng in nhanh hơn. Với một lỗi nằm sâu trong một chương trình lớn, trình gỡ lỗi đỡ được nhiều lần sửa.
 
 ## Một phép kiểm thử giữ lỗi ở ngoài
 
@@ -116,18 +116,18 @@ Mỗi `b.Run` tạo một trường hợp mang tên bước của nó. Vòng l�
 
 ```text
 $ go test -run '^$' -bench Land -count 3 ./F5/fall
-BenchmarkLand/0.1-8         	10763901	       126.5 ns/op
-BenchmarkLand/0.1-8         	17809684	        71.60 ns/op
-BenchmarkLand/0.1-8         	11749918	       101.1 ns/op
-BenchmarkLand/0.01-8        	 1000000	      1135 ns/op
-BenchmarkLand/0.01-8        	 1000000	      1406 ns/op
-BenchmarkLand/0.01-8        	 1000000	      1018 ns/op
-BenchmarkLand/0.001-8       	  364732	     10697 ns/op
-BenchmarkLand/0.001-8       	  122007	     10779 ns/op
-BenchmarkLand/0.001-8       	  107722	      9996 ns/op
-BenchmarkLand/0.0001-8      	   15078	     94069 ns/op
-BenchmarkLand/0.0001-8      	   10000	    117176 ns/op
-BenchmarkLand/0.0001-8      	   11236	    100881 ns/op
+BenchmarkLand/0.1-8          10763901        126.5 ns/op
+BenchmarkLand/0.1-8          17809684         71.60 ns/op
+BenchmarkLand/0.1-8          11749918        101.1 ns/op
+BenchmarkLand/0.01-8          1000000       1135 ns/op
+BenchmarkLand/0.01-8          1000000       1406 ns/op
+BenchmarkLand/0.01-8          1000000       1018 ns/op
+BenchmarkLand/0.001-8          364732      10697 ns/op
+BenchmarkLand/0.001-8          122007      10779 ns/op
+BenchmarkLand/0.001-8          107722       9996 ns/op
+BenchmarkLand/0.0001-8          15078      94069 ns/op
+BenchmarkLand/0.0001-8          10000     117176 ns/op
+BenchmarkLand/0.0001-8          11236     100881 ns/op
 ```
 
 Cột giữa là số lời gọi đã đo, cột cuối là thời gian của mỗi lời gọi. Vòng lặp của `Land` chạy 21, 203, 2021 và 20 197 lần với bốn bước. Thời gian tăng theo tỉ lệ thuận, như @fig:gop-cost cho thấy.

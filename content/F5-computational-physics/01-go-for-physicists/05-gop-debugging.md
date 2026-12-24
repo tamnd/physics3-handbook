@@ -54,7 +54,7 @@ t 0.2  y 0.407734  v -1.961330
 
 and lands at 0.303943 s. By @eq:gop-euler-path the height after one step is $h - g t_1 (t_1 - \Delta t)/2 = h$, since a ball at rest does not move in its first step. Version C has moved it by 0.392266 m. The fault lies in the first pass of the loop, before the ground enters at all. Remove the print line once it has done its work. It would otherwise mix with the output of `fallcsv` and spoil the file.
 
-A **debugger** stops a running program at a chosen line and shows its variables, with no edit of the code. The debugger for Go is Delve. The command `dlv test ./F5/fall -- -test.run TestLateLanding` starts the tests under it. Then `break` sets a stop at a line, `continue` runs to it, `print y` shows a value and `next` steps one line. A stop can carry a condition, such as `y < 0.5`, which helps when the loop runs 20 000 times. For a loop of three passes the print line is faster. For a fault deep in a large program the debugger saves many edits.
+A *debugger* stops a running program at a chosen line and shows its variables, with no edit of the code. The usual debugger for Go is the program `dlv`. The command `dlv test ./F5/fall -- -test.run TestLateLanding` starts the tests under it. Then `break` sets a stop at a line, `continue` runs to it, `print y` shows a value and `next` steps one line. A stop can carry a condition, such as `y < 0.5`, which helps when the loop runs 20 000 times. For a loop of three passes the print line is faster. For a fault deep in a large program the debugger saves many edits.
 
 ## A test that keeps the fault out
 
@@ -112,18 +112,18 @@ Each `b.Run` makes a case named after its step. The loop `for b.Loop()` repeats 
 
 ```text
 $ go test -run '^$' -bench Land -count 3 ./F5/fall
-BenchmarkLand/0.1-8         	10763901	       126.5 ns/op
-BenchmarkLand/0.1-8         	17809684	        71.60 ns/op
-BenchmarkLand/0.1-8         	11749918	       101.1 ns/op
-BenchmarkLand/0.01-8        	 1000000	      1135 ns/op
-BenchmarkLand/0.01-8        	 1000000	      1406 ns/op
-BenchmarkLand/0.01-8        	 1000000	      1018 ns/op
-BenchmarkLand/0.001-8       	  364732	     10697 ns/op
-BenchmarkLand/0.001-8       	  122007	     10779 ns/op
-BenchmarkLand/0.001-8       	  107722	      9996 ns/op
-BenchmarkLand/0.0001-8      	   15078	     94069 ns/op
-BenchmarkLand/0.0001-8      	   10000	    117176 ns/op
-BenchmarkLand/0.0001-8      	   11236	    100881 ns/op
+BenchmarkLand/0.1-8          10763901        126.5 ns/op
+BenchmarkLand/0.1-8          17809684         71.60 ns/op
+BenchmarkLand/0.1-8          11749918        101.1 ns/op
+BenchmarkLand/0.01-8          1000000       1135 ns/op
+BenchmarkLand/0.01-8          1000000       1406 ns/op
+BenchmarkLand/0.01-8          1000000       1018 ns/op
+BenchmarkLand/0.001-8          364732      10697 ns/op
+BenchmarkLand/0.001-8          122007      10779 ns/op
+BenchmarkLand/0.001-8          107722       9996 ns/op
+BenchmarkLand/0.0001-8          15078      94069 ns/op
+BenchmarkLand/0.0001-8          10000     117176 ns/op
+BenchmarkLand/0.0001-8          11236     100881 ns/op
 ```
 
 The middle column is the number of calls timed, and the last is the time per call. The loop of `Land` runs 21, 203, 2021 and 20 197 times for the four steps. The time grows in proportion, as @fig:gop-cost shows.
