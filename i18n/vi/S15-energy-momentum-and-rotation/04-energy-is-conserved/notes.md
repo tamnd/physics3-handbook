@@ -42,7 +42,7 @@ Trường học quay phim con lắc, chuyển động rơi và nảy bằng đi�
 - Vật lí không nói được năng lượng là gì, nhưng vẫn đếm được năng lượng chính xác tới từng jun. Như vậy có đủ để năng lượng là có thật không?
 - Lực ma sát có thể biến toàn bộ động năng của xe trượt tuyết thành nhiệt năng. Tuyết ấm có thể trả năng lượng đó lại cho xe dưới dạng chuyển động không?
 - Khi bạn phanh xe đạp, phanh nên ở bên trong hay bên ngoài hệ của bạn? Lựa chọn đó làm thay đổi vật lí, hay chỉ thay đổi cách ghi sổ?
-- Tàu lượn được phóng đi có thể có đồi phía sau cao hơn điểm xuất phát, còn tàu lượn đứng yên lúc đầu thì không. Vì sao?
+- Tàu lượn được phóng đi có thể có đồi sau cao hơn điểm xuất phát, còn tàu lượn đứng yên lúc đầu thì không. Vì sao?
 
 ## Tiếp theo
 
