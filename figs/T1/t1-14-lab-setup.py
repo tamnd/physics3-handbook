@@ -16,8 +16,8 @@ from phb.figlib import FULL, figure, style, tint
 TRAY, S = 30.0, 0.09                # the tray in cm, and the scale of panel (b)
 
 ALT = ("(a) From the side: two stacks of books stand on a table, and two strips of wood lie across them. "
-       "A phone on the strips looks down. Between the stacks lies a tray with a low rim and a layer of small beads. A double arrow shows "
-       "that the tray is shaken from side to side. (b) A tray from above with a ruler of 10 centimetres along one "
+       "A phone on the strips looks down. Between the stacks lies a tray with a low rim and a layer of small beads. "
+       "A double arrow shows that the tray is shaken from side to side. (b) A tray from above with a ruler of 10 centimetres along one "
        "side. Twelve open circles are joined by arrows of different lengths and directions to twelve filled circles.")
 
 
