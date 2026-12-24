@@ -35,7 +35,7 @@ def cone(c):
     c.segment((-9.5, 0), (3.4, 0), color="ink", width=1.0)
     c.text((3.4, 0), "ground", pos="below left")
     c.segment((-7.6, 1.0), (3.4, 1.0), color="muted", width=0.6, dash="dashed")
-    c.text((3.4, 1.0), "horizon", pos="above left")
+    c.text((-7.4, 1.0), "horizon", pos="above right")
     c.segment((0, 0), EYE, color="ink", width=1.2)
     c.point(EYE, r=2.4)
     for dy in (0.0, 0.5):

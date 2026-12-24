@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="250.83pt" viewBox="0 0 370.9 250.83">
 <!-- figure b1-10-cone from figs/B1/b1-10-cone.py, function cone; fig:col-cone -->
-<metadata id="m3-figure">{"name": "b1-10-cone", "source": "figs/B1/b1-10-cone.py", "function": "cone", "labels": ["fig:col-cone"], "sha256": "01ce72744d1afe6453a6b0a2125d029d649974b4229c264b42d0d5daedd30818", "alt": "A side view of flat ground with an observer standing near the right. Parallel arrows labelled sunlight come down from the upper right at 20° above the horizontal to the eye. A dashed horizontal line through the eye is labelled horizon. A line from the eye goes on down to the left, through the ground, labelled toward the antisolar point. On the left a tall shaded band is labelled rain. A line from the eye rises at 22° to the rain and is labelled top of the bow; the angle between it and the line to the antisolar point is labelled 42°. A second line at 42° on the other side of the line to the antisolar point goes steeply down and meets the ground near the observer."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-cone", "source": "figs/B1/b1-10-cone.py", "function": "cone", "labels": ["fig:col-cone"], "sha256": "e5f505d201d2f1ab5560c61958b82ce2e21f9dec28bc63f7d967ff972c49dacb", "alt": "A side view of flat ground with an observer standing near the right. Parallel arrows labelled sunlight come down from the upper right at 20° above the horizontal to the eye. A dashed horizontal line through the eye is labelled horizon. A line from the eye goes on down to the left, through the ground, labelled toward the antisolar point. On the left a tall shaded band is labelled rain. A line from the eye rises at 22° to the rain and is labelled top of the bow; the angle between it and the line to the antisolar point is labelled 42°. A second line at 42° on the other side of the line to the antisolar point goes steeply down and meets the ground near the observer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,13 +146,13 @@
 <use xlink:href="#glyph-2-7" x="357.583" y="190.644"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="333.848" y="149.896"/>
-<use xlink:href="#glyph-2-5" x="338.668" y="149.896"/>
-<use xlink:href="#glyph-2-0" x="343.184" y="149.896"/>
-<use xlink:href="#glyph-2-2" x="346.517" y="149.896"/>
-<use xlink:href="#glyph-2-9" x="348.946" y="149.896"/>
-<use xlink:href="#glyph-2-5" x="352.745" y="149.896"/>
-<use xlink:href="#glyph-2-3" x="357.261" y="149.896"/>
+<use xlink:href="#glyph-2-8" x="67.27" y="149.896"/>
+<use xlink:href="#glyph-2-5" x="72.09" y="149.896"/>
+<use xlink:href="#glyph-2-0" x="76.606" y="149.896"/>
+<use xlink:href="#glyph-2-2" x="79.939" y="149.896"/>
+<use xlink:href="#glyph-2-9" x="82.368" y="149.896"/>
+<use xlink:href="#glyph-2-5" x="86.167" y="149.896"/>
+<use xlink:href="#glyph-2-3" x="90.683" y="149.896"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-10" x="302.721" y="86.467"/>
