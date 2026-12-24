@@ -9,4 +9,4 @@ year: 1993
 pages: 2510-2516
 doi: 10.1121/1.405827
 open: false
-note: Formulas and tables for the speed of sound in real air. Chapter 11 takes from it the value 343 m/s for dry air at 20 degrees Celsius. M2 Chapter 8 uses its formula for the speed of sound at room temperature. B1 Chapter 9 uses its formula, through the data set of M2, for the speed of sound against the temperature.
+note: Formulas and tables for the speed of sound in real air. Chapter 11 takes from it the value 343 m/s for dry air at 20 degrees Celsius. M2 Chapter 8 uses its formula for the speed of sound at room temperature. B1 Chapter 9 uses its formula, through the data set of M2, for the speed of sound against the temperature. The back matter of T1 compares it with the speed of sound of the equation of state of dry air, 343.4 m/s at 20 degrees Celsius.
