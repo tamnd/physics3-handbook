@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-09-free-paths.py in Vietnamese.
+'electron': 'electron'
+'(a)~path through a gas': '(a)~đường đi qua chất khí'
+'share with no collision': 'phần không va chạm'
+'(b)~flight without a collision': '(b)~bay không va chạm'
+'Two panels. Panel a: a strip with many small grey dots, the atoms, and a zigzag path of straight steps of different lengths from the left edge to the right edge; each step ends on a dot. Panel b: a falling curve of the share of electrons that go at least the distance x without a collision, from 1 at x equal to 0 down towards 0, against x in units of the mean free path from 0 to 5. A dashed line marks x equal to 1 mean free path, where the curve has fallen to 0.37.': 'Hai hình. Hình a: một dải có nhiều chấm xám nhỏ là các nguyên tử, và một đường gấp khúc gồm các bước thẳng dài ngắn khác nhau đi từ mép trái sang mép phải; mỗi bước kết thúc ở một chấm. Hình b: một đường cong đi xuống của phần electron đi được ít nhất quãng x mà không va chạm, từ 1 khi x bằng 0 giảm dần về 0, theo x tính bằng quãng đường tự do trung bình từ 0 tới 5. Một đường nét đứt đánh dấu x bằng một quãng đường tự do trung bình, nơi đường cong đã giảm xuống 0,37.'
