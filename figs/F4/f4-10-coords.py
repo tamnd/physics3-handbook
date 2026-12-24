@@ -34,7 +34,7 @@ def coords(c):
     c.path([(0, 0), (1.25, 0)], color="muted", width=style.CONSTR)
     c.label((1.25, 0), "\\varphi = 0", pos="right", size="small", gap=2)
     c.path([(0, 0), pt(R0, A0)], color="ink", width=style.VECTOR)
-    c.label(pt(R0 / 2, A0), "r", pos="below right", gap=1.5)
+    c.label(pt(R0 * 0.6, A0), "r", pos="above left", gap=1.5)
     c.arc((0, 0), 0.2, 0, 32, color="ink", width=style.CTRL)
     c.label(pt(0.2, A0 / 2), "\\varphi", pos="right", size="small", gap=2)
     c.point((0, 0), color="ink", r=1.5)
