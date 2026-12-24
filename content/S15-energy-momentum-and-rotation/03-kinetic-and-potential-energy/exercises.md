@@ -36,7 +36,7 @@ The table gives the braking distances $d$ of the Highway Code [@dft-highway-code
 | $v$ (m/s) | 8.94 | 13.41 | 17.88 | 22.35 | 26.82 | 31.29 |
 | $d$ (m) | 6 | 14 | 24 | 38 | 55 | 75 |
 
-(a) Find the kinetic energy of the car at each speed. (b) The braking force does the work that stops the car. Find the braking force $K/d$ for each speed. (c) What do your forces show? Explain why one braking force for every speed makes $d$ grow as $v^2$. (d) Use the 20 mph row and the rule of $v^2$ to predict the distances at 50 mph and 70 mph. Compare them with the table. (e) The table gives each distance to the nearest metre, so the 20 mph distance can be anywhere from \qty{5.5}{m} to \qty{6.5}{m}. Find the range of your prediction for 70 mph.
+(a) Find the kinetic energy of the car at each speed. (b) The braking force does the work that stops the car. Find the braking force $K/d$ for each speed. (c) What do your forces show? Explain why one braking force for every speed makes $d$ grow as $v^2$. (d) Use the 20 mph column and the rule of $v^2$ to predict the distances at 50 mph and 70 mph. Compare them with the table. (e) The table gives each distance to the nearest metre, so the 20 mph distance can be anywhere from \qty{5.5}{m} to \qty{6.5}{m}. Find the range of your prediction for 70 mph.
 :::
 
 ::: exercise exr:kpe-wet (A wet road) {level=2 kind=context}
