@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.85pt" height="231.05pt" viewBox="0 0 185.85 231.05">
 <!-- figure s15-03-exr-tower from figs/S15/s15-03-exr-tower.py, function tower; fig:kpe-exr-tower -->
-<metadata id="m3-figure">{"name": "s15-03-exr-tower", "source": "figs/S15/s15-03-exr-tower.py", "function": "tower", "labels": ["fig:kpe-exr-tower"], "sha256": "040d8a453748a292260faa41619e60475d66516676d7ae2b530037bca08df9d8", "sidecar": "e54127e20320165a7c39d4928c09b9a92cb0c42963b337dde8707ba94c7b2029", "alt": "A tall building seen from the side, standing on the ground, with thin lines for its floors. A dashed lift shaft runs from a car park below the ground up to the roof. A person stands in the car park and another on the floor of a flat. Double arrows on the right mark 3.0 m from the ground floor down to the car park, 15.0 m up to the flat and 21.0 m up to the roof."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-exr-tower", "source": "figs/S15/s15-03-exr-tower.py", "function": "tower", "labels": ["fig:kpe-exr-tower"], "sha256": "da9a7ad7fc0bbcade4d0de83a760548e8287f7c0fe7a2e25f48af9023b7e1a76", "sidecar": "e54127e20320165a7c39d4928c09b9a92cb0c42963b337dde8707ba94c7b2029", "alt": "A tall building seen from the side, standing on the ground, with thin lines for its floors. A dashed lift shaft runs from a car park below the ground up to the roof. A person stands in the car park and another on the floor of a flat. Double arrows on the right mark 3.0 m from the ground floor down to the car park, 15.0 m up to the flat and 21.0 m up to the roof."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

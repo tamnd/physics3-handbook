@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/exercises.md
-source_hash: "00000000"
+source_hash: "0d290022"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hãy cho mỗi đáp số kèm đơn vị, với số chữ số có nghĩa mà 
 ## Động năng
 
 ::: exercise exr:kpe-everyday (Năng lượng khi chuyển động) {level=1 kind=computation}
-Tìm động năng của mỗi vật. (a) Quả bóng quần vợt \qty{58}{g} được giao với tốc độ \qty{50}{m/s}. (b) Người đi xe đạp cùng chiếc xe, tổng cộng \qty{75}{kg}, chuyển động với tốc độ \qty{6.0}{m/s}. (c) Xe tải \qty{40000}{kg} chạy với tốc độ \qty{80}{km/h}. Cho đáp số tính bằng mêgajun. (d) Quả bóng quần vợt cần tốc độ bao nhiêu để có động năng bằng người đi xe đạp ở (b)?
+Tìm động năng của mỗi vật. (a) Quả bóng quần vợt \qty{58}{g} được giao với tốc độ \qty{50}{m/s}. (b) Người đi xe đạp cùng chiếc xe, tổng cộng \qty{75}{kg}, chuyển động với tốc độ \qty{6.0}{m/s}. (c) Xe tải \qty{40000}{kg} chạy với tốc độ \qty{80}{km/h}. Cho đáp số tính bằng megajun. (d) Quả bóng quần vợt cần tốc độ bao nhiêu để có động năng bằng người đi xe đạp ở (b)?
 :::
 
 ::: exercise exr:kpe-crate (Thùng hàng trên sàn nhám) {level=2 kind=computation}

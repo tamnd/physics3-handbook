@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/summary.md
-source_hash: "00000000"
+source_hash: "aca2f6e3"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Thế năng trọng trường
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/03-kpe-gravity.md
-source_hash: "00000000"
+source_hash: "e53bfd0d"
 translator: agent
 reviewed_by: ""
 ---

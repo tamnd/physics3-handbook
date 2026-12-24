@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/notes.md
-source_hash: "00000000"
+source_hash: "87fa7b03"
 translator: agent
 reviewed_by: ""
 ---

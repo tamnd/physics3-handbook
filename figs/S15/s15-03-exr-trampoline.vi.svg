@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.31pt" height="192.6pt" viewBox="0 0 312.31 192.6">
 <!-- figure s15-03-exr-trampoline from figs/S15/s15-03-exr-trampoline.py, function trampoline; fig:kpe-exr-trampoline -->
-<metadata id="m3-figure">{"name": "s15-03-exr-trampoline", "source": "figs/S15/s15-03-exr-trampoline.py", "function": "trampoline", "labels": ["fig:kpe-exr-trampoline"], "sha256": "13c3f871e17f1f699033f41540cd547dcd7347a9c3312ea0002f4390163386ba", "sidecar": "5b9c206cfebd182ba258e54469bb943e45ff0813bd0bc54721ac54db29e3fa82", "alt": "Two views of a trampoline whose bed is 1.0 m above the ground. Left, headed start: the bed is flat, and a person with his arms out is at rest in the air, his feet 1.5 m above the bed. Right, headed lowest point: the bed is pressed down into a V, 0.50 m below a dashed line at the level of the flat bed, and the person stands at its lowest point."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-exr-trampoline", "source": "figs/S15/s15-03-exr-trampoline.py", "function": "trampoline", "labels": ["fig:kpe-exr-trampoline"], "sha256": "874bbe28682b590f72055b81c4a2a45473470352ded40ab02c774f4edaa82e5c", "sidecar": "5b9c206cfebd182ba258e54469bb943e45ff0813bd0bc54721ac54db29e3fa82", "alt": "Two views of a trampoline whose bed is 1.0 m above the ground. Left, headed start: the bed is flat, and a person with his arms out is at rest in the air, his feet 1.5 m above the bed. Right, headed lowest point: the bed is pressed down into a V, 0.50 m below a dashed line at the level of the flat bed, and the person stands at its lowest point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

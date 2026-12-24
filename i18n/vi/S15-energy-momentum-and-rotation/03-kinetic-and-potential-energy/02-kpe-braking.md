@@ -1,7 +1,7 @@
 ---
 title: Quãng đường phanh
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/02-kpe-braking.md
-source_hash: "00000000"
+source_hash: "3f85fd32"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Thế năng đàn hồi
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/04-kpe-springs.md
-source_hash: "00000000"
+source_hash: "24f246af"
 translator: agent
 reviewed_by: ""
 ---

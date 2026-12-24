@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.02pt" height="205.18pt" viewBox="0 0 284.02 205.18">
 <!-- figure s15-03-exr-swing from figs/S15/s15-03-exr-swing.py, function swing; fig:kpe-exr-swing -->
-<metadata id="m3-figure">{"name": "s15-03-exr-swing", "source": "figs/S15/s15-03-exr-swing.py", "function": "swing", "labels": ["fig:kpe-exr-swing"], "sha256": "618c044935164a709e78457a86be8137eb453010a9eb3619eb436a0f0b97ce8c", "sidecar": "01bde15f1c7d0b932764fdae048057068566574ed5a48fcf87149d122e9200e0", "alt": "A swing hangs from a beam. A dashed rope 2.5 m long hangs straight down to a dashed outline of the child on a seat at the lowest point. A second, solid rope makes an angle of 40 degrees with the vertical and holds a child, drawn as a ball on a seat, pulled back to the left and higher than the lowest point. A dashed arc joins the two places."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-exr-swing", "source": "figs/S15/s15-03-exr-swing.py", "function": "swing", "labels": ["fig:kpe-exr-swing"], "sha256": "618c044935164a709e78457a86be8137eb453010a9eb3619eb436a0f0b97ce8c", "sidecar": "783b9fabb43328463d8450b0a2cf6cb8a4f273aedf2904171910dfa76d308b97", "alt": "A swing hangs from a beam. A dashed rope 2.5 m long hangs straight down to a dashed outline of the child on a seat at the lowest point. A second, solid rope makes an angle of 40 degrees with the vertical and holds a child, drawn as a ball on a seat, pulled back to the left and higher than the lowest point. A dashed arc joins the two places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

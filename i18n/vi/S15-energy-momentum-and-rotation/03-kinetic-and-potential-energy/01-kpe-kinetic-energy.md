@@ -1,7 +1,7 @@
 ---
 title: Động năng
 source: content/S15-energy-momentum-and-rotation/03-kinetic-and-potential-energy/01-kpe-kinetic-energy.md
-source_hash: "00000000"
+source_hash: "71e71687"
 translator: agent
 reviewed_by: ""
 ---

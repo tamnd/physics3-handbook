@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.58pt" height="171.51pt" viewBox="0 0 298.58 171.51">
 <!-- figure s15-03-exr-overtake from figs/S15/s15-03-exr-overtake.py, function overtake; fig:kpe-exr-overtake -->
-<metadata id="m3-figure">{"name": "s15-03-exr-overtake", "source": "figs/S15/s15-03-exr-overtake.py", "function": "overtake", "labels": ["fig:kpe-exr-overtake"], "sha256": "701ab115b5d33710c84407e200414f07fe7dc2961dc7ec46dd5aa6b9f65c6284", "sidecar": "e1fd4c3931344226b57580dc4f69f502a32ffa2783d801fd57d1f7b9f77472cc", "alt": "A graph of the kinetic energy K of a car in kilojoules, from 0 to 900, against its speed v in kilometres per hour, from 0 to 125. A curve rises from the origin, slowly at first and then more and more steeply, to about 830 kilojoules at 120 kilometres per hour. Dashed vertical lines go up from 60, 80 and 100 kilometres per hour to dots on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-exr-overtake", "source": "figs/S15/s15-03-exr-overtake.py", "function": "overtake", "labels": ["fig:kpe-exr-overtake"], "sha256": "20bc06803e23fd06877338b2073e9519fb6082fad45cf34226f95216d1d3a77b", "sidecar": "e1fd4c3931344226b57580dc4f69f502a32ffa2783d801fd57d1f7b9f77472cc", "alt": "A graph of the kinetic energy K of a car in kilojoules, from 0 to 900, against its speed v in kilometres per hour, from 0 to 125. A curve rises from the origin, slowly at first and then more and more steeply, to about 830 kilojoules at 120 kilometres per hour. Dashed vertical lines go up from 60, 80 and 100 kilometres per hour to dots on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
