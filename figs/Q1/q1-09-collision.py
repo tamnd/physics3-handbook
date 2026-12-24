@@ -43,4 +43,4 @@ def collision(a, b):
         p.caption = kind
     row(a, 0.1, 2.25, -LONG, atom_arrow=0.12)
     row(b, 0.1, 3.75, LONG * SHORT, ring=True)
-    b.text((3.0, 0.1), "excited, 4.89 eV", pos="below", size="footnotesize", gap=17)
+    b.text((3.0, 0.1), "excited, 4.89 eV", pos="below", size="footnotesize", gap=22)

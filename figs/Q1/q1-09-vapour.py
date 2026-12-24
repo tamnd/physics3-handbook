@@ -47,7 +47,7 @@ def vapour(a, b):
     a.text(g(160, 1) + (0, -0.45), "temperature (°C)", pos="below", size="footnotesize")
     log_ticks(a, g, 1, 4, 100, "y")
     bands(a, g, 1, 4)
-    a.text(g(100, 4) + (0.15, 0.25), "p (Pa)", pos="right", size="footnotesize")
+    a.text(g(100, 4) + (0.15, 0.25), "$p$ (Pa)", pos="right", size="footnotesize")
     g.curve(lambda t: math.log10(p_hg(t)), 100, 220, color="series1", width=style.CURVE)
     a.caption = "vapour pressure"
     h = ph.Frame(b, (100, 220), (-2.3, 0), box=(0, 0, 4.0, 3.0))

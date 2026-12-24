@@ -66,5 +66,6 @@ def potential(c):
         c.segment(g(0.06, y), g(0.14, y), color=col, width=style.CURVE)
         c.label(g(0.14, y), rf"V_\mathrm{{a}} = {va:.1f}\ \mathrm{{V}}", pos="right", size="footnotesize",
                 color=col, gap=3)
-    x_back = T[5.5][-1][0]
-    c.text(g(x_back, 0), "turned back", pos="above right", size="footnotesize", color="series2", gap=8)
+    x_mid = 1 + GAP / 2 + 0.01
+    c.text(g(x_mid, 1.3), "turned", pos="center", size="footnotesize", color="series2", gap=0)
+    c.text(g(x_mid, 0.75), "back", pos="center", size="footnotesize", color="series2", gap=0)

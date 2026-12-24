@@ -79,7 +79,7 @@ Các khoảng cách khử được độ dịch, và khi đổi nhiệt độ th
 2. Tính $\ell = LS/(2E_\mathrm{x}/e)$ với $L = \qty{7}{mm}$ và $E_\mathrm{x} = \qty{4.67}{eV}$.
 3. Tính áp suất hơi $p$ theo công thức ở @ex:frh-free-path và mật độ $n = p/(k_\mathrm{B}T)$. Theo @eq:frh-free-path, ở mỗi nhiệt độ $\sigma = 1/(n\ell)$. Sau đó khớp $1/\ell = \sigma n$, một đường thẳng qua gốc toạ độ, với bốn điểm.
 
-*Kết quả.* @tbl:frh-spacing-fits cho các kết quả khớp. Mỗi sai số chuẩn lấy từ độ tản mát của các điểm quanh đường thẳng của chính chúng.
+*Kết quả.* @tbl:frh-spacing-fits cho các kết quả khớp. Mỗi sai số chuẩn lấy từ độ tản mạn của các điểm quanh đường thẳng của chính chúng.
 
 | $T$ (°C) | số khoảng cách | $S$ (V) | $\Delta V_{1/2}$ (V) | $\ell$ (mm) | $\sigma$ ($10^{-19}\ \mathrm{m^2}$) |
 |---|---|---|---|---|---|

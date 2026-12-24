@@ -18,7 +18,7 @@ ALT = ("A sketch of a glass tube inside a dashed box labelled oven. At the left 
        "side towards the collector.")
 
 RNG = random.Random(14)
-ATOMS = [(RNG.uniform(1.3, 3.8), RNG.uniform(0.75, 2.25)) for _ in range(26)]
+ATOMS = [(RNG.uniform(1.3, 3.8), RNG.uniform(0.75, 1.95)) for _ in range(26)]
 
 
 def cell(c, x, y, plus_right=True, label=""):
@@ -46,7 +46,7 @@ def tube(c):
     c.segment((4.5, 0.8), (4.5, 2.2), color="ink", width=2.4)
     c.text((4.65, 2.55), "collector", pos="above", size="footnotesize", gap=3)
     c.path([(1.0, 2.35), (4.0, 2.35)], color="ink", width=style.CTRL, arrow="<->")
-    c.label((2.5, 2.35), "L", pos="above", size="footnotesize", gap=1)
+    c.label((2.5, 2.35), "L", pos="below", size="footnotesize", gap=2)
     c.polygon([(2.1, 0.45), (2.25, 0.58), (2.6, 0.62), (2.95, 0.58), (3.1, 0.45)], fill="muted", color="ink",
               width=style.CTRL)
     c.text((2.6, 0.45), "mercury", pos="below", size="footnotesize", gap=3)

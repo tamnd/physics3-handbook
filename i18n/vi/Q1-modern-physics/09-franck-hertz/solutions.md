@@ -65,7 +65,7 @@ Electron thu $eV_\mathrm{a}$ đều trên độ dài $L$, nên nó đạt $\qty{
 :::
 
 ::: solution exr:frh-kurve3-fit
-(a) Với $k = 1, 2, 3$, bậc trung bình là 2 và điện áp trung bình là $\qty{9.633}{V}$. Hệ số góc là $S = \sum(k - 2)(V_k - 9{,}633)/\sum(k - 2)^2 = (14{,}59 - 4{,}76)/2\ \mathrm{V} = \qty{4.915}{V}$, và $A = 9{,}633 - 2 \times 4{,}915 = \qty{-0.197}{V}$. (b) Đường thẳng cho 4,718; 9,633 và $\qty{14.548}{V}$, nên các phần dư là $+0{,}042$; $-0{,}083$ và $\qty{+0.042}{V}$. Đường thẳng qua ba điểm để lại một bậc tự do, nên $s = \sqrt{0{,}0104/1}\ \mathrm{V} = \qty{0.102}{V}$. Sai số chuẩn của hệ số góc là $s/\sqrt{\sum(k - 2)^2} = 0{,}102/\sqrt{2}\ \mathrm{V} = \qty{0.072}{V}$. (c) Riêng sai số đọc $\qty{0.03}{V}$ sẽ cho $0{,}03/\sqrt{2}\ \mathrm{V} = \qty{0.021}{V}$. Độ tản mát lớn hơn cỡ ba lần. Tuy vậy, với một bậc tự do, chính $s$ cũng được biết rất kém.
+(a) Với $k = 1, 2, 3$, bậc trung bình là 2 và điện áp trung bình là $\qty{9.633}{V}$. Hệ số góc là $S = \sum(k - 2)(V_k - 9{,}633)/\sum(k - 2)^2 = (14{,}59 - 4{,}76)/2\ \mathrm{V} = \qty{4.915}{V}$, và $A = 9{,}633 - 2 \times 4{,}915 = \qty{-0.197}{V}$. (b) Đường thẳng cho 4,718; 9,633 và $\qty{14.548}{V}$, nên các phần dư là $+0{,}042$; $-0{,}083$ và $\qty{+0.042}{V}$. Đường thẳng qua ba điểm để lại một bậc tự do, nên $s = \sqrt{0{,}0104/1}\ \mathrm{V} = \qty{0.102}{V}$. Sai số chuẩn của hệ số góc là $s/\sqrt{\sum(k - 2)^2} = 0{,}102/\sqrt{2}\ \mathrm{V} = \qty{0.072}{V}$. (c) Riêng sai số đọc $\qty{0.03}{V}$ sẽ cho $0{,}03/\sqrt{2}\ \mathrm{V} = \qty{0.021}{V}$. Độ tản mạn lớn hơn cỡ ba lần. Tuy vậy, với một bậc tự do, chính $s$ cũng được biết rất kém.
 :::
 
 ::: answer exr:frh-which-levels

@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm Franck-Hertz
 source: content/Q1-modern-physics/09-franck-hertz/02-frh-experiment.md
-source_hash: "402e7895"
+source_hash: "b866ec08"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Hãy tìm khoảng cách giữa các đỉnh và sai số chuẩn của nó từ
 
 Hai khoảng cách của Kurve 3 có chung đỉnh giữa. Một sai số đọc ở đó làm khoảng cách này tăng và khoảng cách kia giảm, nên hai khoảng cách không độc lập. Giá trị trung bình của chúng, $(\qty{14.59}{V} - \qty{4.76}{V})/2 = \qty{4.915}{V}$, hoàn toàn không phụ thuộc vào đỉnh giữa. Vậy ta lấy cho mỗi đường cong một khoảng cách trung bình: $\qty{4.915}{V}$, $\qty{4.97}{V}$ và $\qty{4.81}{V}$. Trung bình của chúng là $\qty{4.898}{V}$, với độ lệch chuẩn $\qty{0.081}{V}$. Sai số chuẩn là $\qty{0.081}{V}/\sqrt{3} = \qty{0.047}{V}$, nên khoảng cách là $\qty{4.90(5)}{V}$.
 
-Sai số đọc $\qty{0.03}{V}$ trên mỗi đỉnh chỉ gây ra $\qty{0.02}{V}$ trên khoảng cách của Kurve 3. Các đường cong chênh nhau nhiều hơn thế, nên điều kiện đo của chúng cũng khác nhau, và chính độ tản mát, chứ không phải sai số đọc, quyết định độ bất định.
+Sai số đọc $\qty{0.03}{V}$ trên mỗi đỉnh chỉ gây ra $\qty{0.02}{V}$ trên khoảng cách của Kurve 3. Các đường cong chênh nhau nhiều hơn thế, nên điều kiện đo của chúng cũng khác nhau, và chính độ tản mạn, chứ không phải sai số đọc, quyết định độ bất định.
 :::
 
 ## Một đường cong hiện đại
