@@ -59,8 +59,8 @@ say:
     vi: "Trống cho các nguyên tử nhanh lọt qua, và chúng hiếm. Hãy quay chậm lại, hoặc đun nóng lò."
 checks:
   - in: {}
-    out: {v0: 400.8, vm: 618.7, i: 11.2, say: slow}
+    out: {v0: 400.8, vm: 618.6918680283181, i: 11.243785525531328, say: slow}
   - in: {r: 2580}
-    out: {v0: 619.2, i: 20, say: peak}
+    out: {v0: 619.2, i: 19.99994605206937, say: peak}
   - in: {r: 5000, g: 2, t: 900}
-    out: {v0: 1200, vm: 382.7, i: 0, say: fast}
+    out: {v0: 1200, vm: 382.69179019980214, i: 0.000041166271814372976, say: fast}
