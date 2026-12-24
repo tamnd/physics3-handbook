@@ -993,6 +993,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 3
+      - scope: S15/03-kinetic-and-potential-energy
+        meaning: 'the mass of a body'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the mass of a body'
@@ -3018,6 +3021,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 3
+      - scope: S15/03-kinetic-and-potential-energy
+        meaning: 'the speed of a body at the start'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the launch speed'
@@ -3309,6 +3315,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 3
+      - scope: S15/03-kinetic-and-potential-energy
+        meaning: 'the kinetic energy of a body'
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the kinetic energy
@@ -4512,6 +4521,9 @@ symbols:
     meaning: the height of a ride, from the fall of the air pressure
     volume: S14
     local:
+      # S15 Energy, Momentum and Rotation, chapter 3
+      - scope: S15/03-kinetic-and-potential-energy
+        meaning: 'the change of height, final minus initial'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the latent heat of a change of phase, per kilogram
@@ -4614,6 +4626,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 3
+      - scope: S15/03-kinetic-and-potential-energy
+        meaning: 'the stretch or squash of a spring from its natural length'
       # S15 Energy, Momentum and Rotation, chapter 2
       - scope: S15/02-work-done-by-a-force
         meaning: 'the extension of a spring from its natural length'
@@ -8225,4 +8240,27 @@ symbols:
   - latex: 'W_\text{board}'
     macro: 'W_\text{board}'
     meaning: 'the work to drag the bag up the board to the mark'
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 3
+  - latex: '\Delta K'
+    macro: '\Delta K'
+    meaning: 'the change of the kinetic energy, final minus initial'
+    volume: S15
+  - latex: 'U_g'
+    macro: 'U_g'
+    meaning: 'the gravitational potential energy of a body and the Earth'
+    concept: gravitational-potential-energy-s15
+    volume: S15
+  - latex: '\Delta U_g'
+    macro: '\Delta U_g'
+    meaning: 'the change of the gravitational potential energy'
+    volume: S15
+  - latex: 'U_s'
+    macro: 'U_s'
+    meaning: 'the elastic energy of a spring'
+    concept: elastic-potential-energy-s15
+    volume: S15
+  - latex: '\delta v'
+    macro: '\delta v'
+    meaning: 'the uncertainty of a speed'
     volume: S15
