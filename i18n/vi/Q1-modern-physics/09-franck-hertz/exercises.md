@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/09-franck-hertz/exercises.md
-source_hash: "6c9f3ffd"
+source_hash: "acb41403"
 translator: agent
 reviewed_by: ""
 ---

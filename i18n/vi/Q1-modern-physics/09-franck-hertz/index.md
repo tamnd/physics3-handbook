@@ -1,7 +1,7 @@
 ---
 title: Các mức năng lượng nhìn thấy qua va chạm
 source: content/Q1-modern-physics/09-franck-hertz/index.md
-source_hash: "c25244c5"
+source_hash: "3d64d601"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,4 +42,4 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời. Bạn sẽ kiểm t
 2. Một electron có $\qty{4.0}{eV}$ va vào các nguyên tử thuỷ ngân, mà mức kích thích thấp nhất cần $\qty{4.67}{eV}$. Nó có thể để lại $\qty{2}{eV}$ trong một nguyên tử không?
 3. Dòng điện giảm đúng tại $\qty{4.9}{V}$, $\qty{9.8}{V}$ và $\qty{14.7}{V}$, hay cả đường cong có thể bị dịch đi?
 4. Nếu bạn nung ống cho hơi đặc hơn, các đỉnh sẽ sít lại hay giãn ra?
-5. Một miếng dán dạ quang phát sáng xanh lục. Ánh sáng đỏ thật mạnh có nạp được nó không?
+5. Một miếng dán dạ quang phát sáng xanh lục. Ánh sáng đỏ có nạp được nó không, nếu đủ mạnh?

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/09-franck-hertz/07-frh-misconceptions.md
-source_hash: ""
+source_hash: "dbc0e856"
 translator: agent
 reviewed_by: ""
 ---

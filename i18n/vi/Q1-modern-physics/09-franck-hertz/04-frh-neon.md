@@ -1,7 +1,7 @@
 ---
 title: Neon và các dải sáng của nó
 source: content/Q1-modern-physics/09-franck-hertz/04-frh-neon.md
-source_hash: ""
+source_hash: "332f225e"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Tờ hướng dẫn thấy một lớp sáng ở $\qty{30}{V}$, hai lớp ở $\
 Viết điện áp tại đó thấy $k$ lớp sáng là $V_k = V_0 + k\,\Delta V$. Giá trị trung bình của $k$ là 2, còn điện áp trung bình là $\qty{48.667}{V}$. Hệ số góc bình phương tối thiểu là $\Delta V = [(-1)(30 - 48{,}667) + (1)(68 - 48{,}667)]\ \mathrm{V}/2 = \qty{19.00}{V}$, và tung độ gốc là $V_0 = (48{,}667 - 2 \times 19{,}00)\ \mathrm{V} = \qty{10.67}{V}$. Ở $\qty{80}{V}$, đường thẳng cho $k = (80 - 10{,}67)/19{,}00 = 3{,}65$, nên có ba lớp sáng, còn lớp thứ tư cần $(10{,}67 + 4 \times 19{,}00)\ \mathrm{V} = \qty{86.67}{V}$.
 :::
 
-Hệ số góc $\qty{19.0}{V}$ khớp với khoảng cách giữa các cực đại dòng điện và với nhóm 3p. Tung độ gốc $\qty{10.67}{V}$ không phải là một năng lượng của neon. Nó chứa hiệu điện thế tiếp xúc của các điện cực. Nó còn chứa một thực tế khác: lớp sáng mới hình thành rất mờ, nên chỉ thấy được sau khi điện áp tăng thêm vài vôn. Giống như độ dịch $V_\mathrm{c}$ của thuỷ ngân, nó không ảnh hưởng tới hệ số góc. Ba điểm không cho một độ bất định đáng nêu: chúng nằm cách đường thẳng không quá $\qty{0.7}{V}$, và mỗi số đọc là một ước đoán của mắt.
+Hệ số góc $\qty{19.0}{V}$ khớp với khoảng cách giữa các cực đại dòng điện và với nhóm 3p. Tung độ gốc $\qty{10.67}{V}$ không phải là một năng lượng của neon. Nó chứa hiệu điện thế tiếp xúc và một độ trễ: lớp sáng mới hình thành rất mờ, nên chỉ thấy được sau khi điện áp tăng thêm vài vôn. Giống như độ dịch $V_\mathrm{c}$ của thuỷ ngân, nó không ảnh hưởng tới hệ số góc. Ba điểm không cho một độ bất định đáng nêu: chúng nằm cách đường thẳng không quá $\qty{0.7}{V}$, và mỗi số đọc là một ước đoán của mắt.
 
 ::: check chk:frh-neon
 1. Một electron $\qty{17.5}{eV}$ va vào một nguyên tử neon ở trạng thái cơ bản. Nó có thể kích thích nhóm mức nào, và giữ lại ít nhất bao nhiêu động năng?

@@ -38,4 +38,4 @@ Before you read on, write down your answers. You check them in the chapter.
 2. An electron with $\qty{4.0}{eV}$ hits mercury atoms, whose lowest excitation needs $\qty{4.67}{eV}$. Can it leave $\qty{2}{eV}$ inside an atom?
 3. Does the current fall at $\qty{4.9}{V}$, $\qty{9.8}{V}$ and $\qty{14.7}{V}$ exactly, or can the whole curve be shifted?
 4. If you heat the tube so that the vapour gets denser, do the peaks move closer together or further apart?
-5. A glow-in-the-dark sticker shines green. Can very bright red light charge it?
+5. A glow-in-the-dark sticker shines green. Can red light charge it if it is bright enough?

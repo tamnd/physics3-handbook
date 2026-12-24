@@ -1,7 +1,7 @@
 ---
 title: Năng lượng ion hoá và sự hấp thụ
 source: content/Q1-modern-physics/09-franck-hertz/05-frh-ionization.md
-source_hash: ""
+source_hash: "7fef301f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,9 +30,9 @@ Electron ngoài cùng của natri không ở yên bên ngoài lõi. Như Q2 sẽ
 
 ## Kích thích bằng ánh sáng và bằng electron
 
-Khí lạnh cũng nhận năng lượng từ ánh sáng. Chương 8 đã chỉ ra ánh sáng nào: chất khí hấp thụ những vạch xuất phát từ mức mà nguyên tử của nó đang ở (@sec:bhr-sun-and-flames). Ánh sáng và electron kích thích cùng những mức ấy, nhưng theo những quy tắc khác nhau. Photon bị hấp thụ trọn vẹn. Năng lượng của nó phải khớp với bậc từ trạng thái cơ bản lên một mức, trong phạm vi độ rộng của vạch. Có những bậc mà một photon hoàn toàn không được phép đi. Electron thì không cần khớp. Nó trao cho nguyên tử đúng một bậc và giữ phần còn lại, nên mọi electron vượt ngưỡng của một mức đều kích thích được mức ấy.
+Khí lạnh cũng nhận năng lượng từ ánh sáng. Chương 8 đã chỉ ra ánh sáng nào: chất khí hấp thụ những vạch xuất phát từ mức mà nguyên tử của nó đang ở (@sec:bhr-sun-and-flames). Ánh sáng và electron kích thích cùng những mức ấy, nhưng theo những quy tắc khác nhau. Photon bị hấp thụ trọn vẹn, nên năng lượng của nó phải khớp với bậc từ trạng thái cơ bản lên một mức, trong phạm vi độ rộng của vạch. Có những bậc mà một photon hoàn toàn không được phép đi. Electron thì không cần khớp. Nó trao cho nguyên tử đúng một bậc và giữ phần còn lại, nên mọi electron vượt ngưỡng của một mức đều kích thích được mức ấy.
 
-Vì thế va chạm đạt tới những mức mà ánh sáng không đạt tới. Không ánh sáng nào từ trạng thái cơ bản đưa được nguyên tử thuỷ ngân lên mức $6^3P_0$, hay nguyên tử neon lên hai mức 3s có $J = 0$ và $J = 2$. Electron vẫn kích thích được tất cả các mức đó, và ống của Rapior đã đọc ra mức $6^3P_0$ từ các khoảng cách của nó (@sec:frh-meaning). Về phần mình, ánh sáng là công cụ dò sắc nét hơn. Các mức của NIST suy ra từ bước sóng của các vạch, đo chính xác tới một phần $10^7$ hoặc hơn. Một đường cong Franck-Hertz chỉ xác định một mức chính xác tới khoảng một phần trăm. Trên $E_\mathrm{i}$, cả hai quy tắc đều thay đổi. Photon hay electron có năng lượng lớn hơn $E_\mathrm{i}$ sẽ giải phóng một electron, và electron này mang đi phần năng lượng còn lại, như ở Chương 4.
+Vì thế va chạm đạt tới những mức mà ánh sáng không đạt tới. Không ánh sáng nào từ trạng thái cơ bản đưa được nguyên tử thuỷ ngân lên mức $6^3P_0$, hay nguyên tử neon lên hai mức 3s có $J = 0$ và $J = 2$. Electron vẫn kích thích được tất cả các mức đó, và ống của Rapior đã đọc ra mức $6^3P_0$ từ các khoảng cách của nó (@sec:frh-meaning). Về phần mình, ánh sáng là công cụ dò sắc nét hơn. Các mức của NIST suy ra từ bước sóng của các vạch, đo chính xác tới một phần $10^7$ hoặc hơn. Một đường cong Franck-Hertz chỉ xác định một mức chính xác tới khoảng một phần trăm. Trên $E_\mathrm{i}$, cả hai quy tắc đều thay đổi. Photon hay electron có năng lượng lớn hơn $E_\mathrm{i}$ có thể giải phóng một electron, và electron này mang đi phần năng lượng còn lại, như ở Chương 4.
 
 ::: check chk:frh-ionization
 1. Việc nào cần nhiều năng lượng hơn: kích thích nguyên tử neon lên mức 3p cao nhất, hay ion hoá nguyên tử natri? Gấp bao nhiêu lần?

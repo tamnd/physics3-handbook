@@ -40,7 +40,7 @@ The leaflet sees one layer at $\qty{30}{V}$, two at $\qty{48}{V}$ and three at $
 Write the voltage at which $k$ layers are seen as $V_k = V_0 + k\,\Delta V$. The mean of $k$ is 2, and the mean voltage is $\qty{48.667}{V}$. The least-squares slope is $\Delta V = [(-1)(30 - 48.667) + (1)(68 - 48.667)]\ \mathrm{V}/2 = \qty{19.00}{V}$, and the intercept is $V_0 = (48.667 - 2 \times 19.00)\ \mathrm{V} = \qty{10.67}{V}$. At $\qty{80}{V}$ the line gives $k = (80 - 10.67)/19.00 = 3.65$, so three layers glow, and a fourth would need $(10.67 + 4 \times 19.00)\ \mathrm{V} = \qty{86.67}{V}$.
 :::
 
-The slope of $\qty{19.0}{V}$ agrees with the spacing of the current maxima and with the 3p group. The intercept of $\qty{10.67}{V}$ is not an energy of neon. It holds the contact potential of the electrodes. It also holds the fact that a new layer is faint, so it is seen only some volts after it forms. Like the offset $V_\mathrm{c}$ of mercury, it drops out of the slope. Three points give no uncertainty worth quoting: they lie within $\qty{0.7}{V}$ of the line, and each reading is a judgement of the eye.
+The slope of $\qty{19.0}{V}$ agrees with the spacing of the current maxima and with the 3p group. The intercept of $\qty{10.67}{V}$ is not an energy of neon. It holds the contact potential and a delay: a new layer is faint and is seen only some volts after it forms. Like the offset $V_\mathrm{c}$ of mercury, it drops out of the slope. Three points give no uncertainty worth quoting: they lie within $\qty{0.7}{V}$ of the line, and each reading is a judgement of the eye.
 
 ::: check chk:frh-neon
 1. An electron of $\qty{17.5}{eV}$ hits a neon atom in the ground state. Which group of levels can it excite, and how much kinetic energy does it keep at the least?

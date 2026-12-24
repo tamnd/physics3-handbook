@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: màu nào làm miếng dán phát sáng?"
 source: content/Q1-modern-physics/09-franck-hertz/06-frh-sticker-lab.md
-source_hash: ""
+source_hash: "b3d1884e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Miếng dán dạ quang còn sáng xanh lục nhiều phút sau khi tắt đèn.
 
 Phần lớn miếng dán dạ quang ngày nay chứa stronti aluminat, $\mathrm{SrAl_2O_4}$, với một chút europi và dysprosi trong tinh thể [@matsuzawa1996]. Ion europi hấp thụ ánh sáng tím hay lam và phát ra ánh sáng xanh lục gần $\qty{520}{nm}$, tức là nó phát huỳnh quang. Ánh sáng mà một chất còn phát ra rất lâu sau khi ánh sáng kích thích nó đã tắt được gọi là **lân quang**. Ở vật liệu này, ánh sáng còn lại kéo dài hàng giờ, và những mẫu tốt nhất vẫn còn thấy được sau hơn 30 giờ [@vandeneeckhout2010].
 
-Hai quá trình khác nhau ở chỗ năng lượng chờ ở đâu, @fig:frh-fluor-phos. Trong huỳnh quang, electron bị kích thích rơi về ngay. Trong lân quang, trước hết nó rơi vào một cái bẫy, một trạng thái của tinh thể nằm thấp hơn mức kích thích một chút. Từ bẫy, nó không thể rơi về bằng cách phát sáng. Chuyển động nhiệt của tinh thể nâng nó ra khỏi bẫy vào một lúc ngẫu nhiên. Sau đó nó rơi về như trong huỳnh quang. Độ sâu $E_\mathrm{t}$ của các bẫy trong những miếng dán này được cho là khoảng $\qty{0.65}{eV}$. Với độ sâu ấy, nhiệt độ phòng làm bẫy cạn dần trong nhiều giờ [@vandeneeckhout2010]. Bẫy nông hơn nhiều sẽ cạn quá nhanh, còn bẫy sâu hơn nhiều thì ở nhiệt độ phòng hầu như không cạn.
+Hai quá trình khác nhau ở chỗ năng lượng chờ ở đâu, @fig:frh-fluor-phos. Trong huỳnh quang, electron bị kích thích rơi về ngay. Trong lân quang, trước hết nó rơi vào một cái bẫy, một trạng thái của tinh thể nằm thấp hơn mức kích thích một chút. Từ bẫy, nó không thể phát sáng mà rơi về, nên phải chờ tới khi chuyển động nhiệt của tinh thể ngẫu nhiên nâng nó ra. Sau đó nó rơi về như trong huỳnh quang. Độ sâu $E_\mathrm{t}$ của các bẫy trong những miếng dán này được cho là khoảng $\qty{0.65}{eV}$. Với độ sâu ấy, nhiệt độ phòng làm bẫy cạn dần trong nhiều giờ [@vandeneeckhout2010]. Bẫy nông hơn nhiều sẽ cạn quá nhanh, còn bẫy sâu hơn nhiều thì ở nhiệt độ phòng hầu như không cạn.
 
 ::: figure fig:frh-fluor-phos {fig=q1-09-fluor-phos width=1}
 Hai cách mà ánh sáng bị hấp thụ thoát ra trở lại, vẽ thành giản đồ mức đơn giản. (a) Huỳnh quang: electron mất một phần năng lượng thành nhiệt rồi rơi về ngay, phát một photon xanh lục. (b) Lân quang: electron rơi vào một cái bẫy. Chuyển động nhiệt của tinh thể nâng nó ra sau đó, và chỉ khi ấy photon xanh lục mới thoát ra. Độ sâu bẫy $\qty{0.65}{eV}$ là giá trị được đề xuất cho stronti aluminat [@vandeneeckhout2010].
 :::
 
-Ánh sáng nào nạp được miếng dán? @fig:frh-sticker-spectra cho hai phổ của vật liệu do Matsuzawa và cộng sự đo. Phổ kích thích cho độ mạnh của ánh sáng xanh lục ứng với từng bước sóng của ánh sáng kích thích. Trong tinh thể, các trạng thái kích thích của europi tạo thành một dải rộng chứ không phải các mức sắc nét. Vì thế mọi photon đủ năng lượng để lên tới dải đều bị hấp thụ, giống như mọi electron vượt ngưỡng đều kích thích được nguyên tử. Phổ kích thích cao trong vùng tử ngoại và giảm mạnh khi bước sóng vượt quá $\qty{430}{nm}$. Ở $\qty{450}{nm}$, nơi đường cong đã công bố kết thúc, nó chỉ còn 40 phần trăm giá trị đỉnh. Phổ phát xạ chính là ánh sáng xanh lục ấy, với đỉnh ở $\qty{525}{nm}$ theo cách đọc hình này.
+Ánh sáng nào nạp được miếng dán? @fig:frh-sticker-spectra cho hai phổ của vật liệu do Matsuzawa và cộng sự đo. Phổ kích thích cho độ mạnh của ánh sáng xanh lục ứng với từng bước sóng của ánh sáng kích thích. Trong tinh thể, các trạng thái kích thích của europi tạo thành một dải rộng chứ không phải các mức sắc nét. Vì thế photon nào đủ năng lượng để lên tới dải cũng có thể bị hấp thụ, giống như electron nào vượt ngưỡng cũng có thể kích thích nguyên tử. Đường cong kích thích cao trong vùng tử ngoại và giảm mạnh khi bước sóng vượt quá $\qty{430}{nm}$. Ở $\qty{450}{nm}$, nơi đường cong đã công bố kết thúc, nó chỉ còn 40 phần trăm giá trị đỉnh. Phổ phát xạ chính là ánh sáng xanh lục ấy, với đỉnh ở $\qty{525}{nm}$ theo cách đọc hình này.
 
 ::: figure fig:frh-sticker-spectra {fig=q1-09-sticker-spectra width=1}
 Phổ kích thích và phổ phát xạ của $\mathrm{SrAl_2O_4}$ pha europi và dysprosi, đọc từ Hình 3 của Matsuzawa và cộng sự [@matsuzawa1996]. Cả hai đều là giá trị tương đối, với đỉnh đặt bằng 100. Đường cong kích thích được đo tới $\qty{450}{nm}$. Các vạch thẳng đứng đánh dấu đỉnh của bốn LED, và thang phía trên cho năng lượng photon $E_\mathrm{ph} = hc/\lambda$.

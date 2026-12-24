@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/09-franck-hertz/solutions.md
-source_hash: "38484c75"
+source_hash: "a5aec3b8"
 translator: agent
 reviewed_by: ""
 ---

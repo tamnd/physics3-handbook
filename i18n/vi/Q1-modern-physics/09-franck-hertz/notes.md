@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/09-franck-hertz/notes.md
-source_hash: "58fa76fc"
+source_hash: "8113d56b"
 translator: agent
 reviewed_by: ""
 ---

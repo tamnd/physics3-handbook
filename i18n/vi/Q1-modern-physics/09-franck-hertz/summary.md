@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/09-franck-hertz/summary.md
-source_hash: "eb8108ae"
+source_hash: "47d0362e"
 translator: agent
 reviewed_by: ""
 ---
