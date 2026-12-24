@@ -1282,3 +1282,9 @@
     vi: kiểm thử hội tụ
   home: F5/01-go-for-physicists/04-gop-tests
   prerequisites: [time-step, unit-test]
+- id: regression-test
+  term:
+    en: regression test
+    vi: kiểm thử hồi quy
+  home: F5/01-go-for-physicists/05-gop-debugging
+  prerequisites: [unit-test]

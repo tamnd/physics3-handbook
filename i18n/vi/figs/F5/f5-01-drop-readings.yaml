@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-01-drop-readings.py in Vietnamese.
+'threshold': 'ngưỡng'
+'free fall': 'rơi tự do'
+'$\text{drop}$': '$\text{lần thả}$'
+'$\text{interval}\;(\mathrm{s})$': '$\text{khoảng}\;(\mathrm{s})$'
+'(a)~readings of drop 1': '(a)~số đọc của lần thả 1'
+'(b)~five intervals': '(b)~năm khoảng'
+'Two graphs. (a) The magnitude of the acceleration, from 0 to 50 m/s², against time from 0 to 1.5 s. A trace runs level at about 10 until 0.59 s, drops to near zero until 0.99 s, where a shaded strip marks the fall, then rises to a peak near 45 and rings down to about 10. A dashed line at 3 is labelled threshold. (b) The interval of free fall, from 0.400 to 0.410 s, against the drop, 1 to 5. Five dots stand at 0.4075, 0.4025, 0.4050, 0.4050 and 0.4050 s. A straight line at 0.4039 s runs inside a narrow shaded band; the dot at 0.4025 s lies below the band and the other four above it.': 'Hai đồ thị. (a) Độ lớn gia tốc, từ 0 đến 50 m/s², theo thời gian từ 0 đến 1,5 s. Một đường đi ngang ở khoảng 10 cho tới 0,59 s, rơi xuống gần không cho tới 0,99 s, nơi một dải tô đánh dấu chuyển động rơi, rồi tăng tới một đỉnh gần 45 và dao động tắt dần về khoảng 10. Một đường nét đứt ở 3 ghi ngưỡng. (b) Khoảng rơi tự do, từ 0,400 đến 0,410 s, theo lần thả, từ 1 đến 5. Năm chấm đứng ở 0,4075; 0,4025; 0,4050; 0,4050 và 0,4050 s. Một đường thẳng ở 0,4039 s chạy bên trong một dải tô hẹp; chấm ở 0,4025 s nằm dưới dải còn bốn chấm kia nằm trên.'
