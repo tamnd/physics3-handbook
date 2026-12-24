@@ -2,7 +2,7 @@
 title: The uncertainty matrix
 ---
 
-The pendulum of Chapter 5 has six inputs, and so fifteen pairs. Written out, @eq:cov-law then has twenty-one terms. How do we keep them in order? With a table. Put the variance of each input on the diagonal of a square array, and the covariance of each pair off it. This array of $u(x_i, x_j)$, $N$ rows by $N$ columns, is the **uncertainty matrix** $\mathsf{V}$ of the estimates [@jcgm2011gum2]. The GUM calls it the covariance matrix. Now put the sensitivity coefficients in a column $\mathbf{c}$. Then @eq:cov-law becomes one product of a row, a matrix and a column:
+The pendulum of Chapter 5 has six inputs, and so fifteen pairs. Written out, @eq:cov-law then has twenty-one terms. A table keeps them in order. Put the variance of each input on the diagonal of a square array, and the covariance of each pair off it. This array of $u(x_i, x_j)$, $N$ rows by $N$ columns, is the **uncertainty matrix** $\mathsf{V}$ of the estimates [@jcgm2011gum2]. The GUM calls it the covariance matrix. Now put the sensitivity coefficients in a column $\mathbf{c}$. Then @eq:cov-law becomes one product of a row, a matrix and a column:
 $$ u_\mathrm{c}^2(y) = \mathbf{c}^\mathsf{T} \mathsf{V}\, \mathbf{c} = \sum_{i=1}^{N} \sum_{j=1}^{N} c_i\, u(x_i, x_j)\, c_j . $$ {#eq:cov-matrix-law}
 The double sum takes each pair twice, once as $(i, j)$ and once as $(j, i)$. That is where the factor 2 of @eq:cov-law comes from. The law in this form needs the same conditions as @eq:cov-law.
 

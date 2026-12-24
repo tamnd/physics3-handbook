@@ -272,6 +272,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the number of steps of equal temperament from A4
+      # M3 Analytical Mechanics, chapter 1
+      - scope: M3/01-constraints
+        meaning: 'the number of independent equations of constraint'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the number of reflections inside a drop
@@ -1281,6 +1284,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the refractive index
+      # M3 Analytical Mechanics, chapter 1
+      - scope: M3/01-constraints
+        meaning: 'the number of degrees of freedom of a system'
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the number of coins that show heads'
@@ -2602,6 +2608,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the tilt of the major axis of the ellipse from the $x$ axis'
+      # M3 Analytical Mechanics, chapter 1
+      - scope: M3/01-constraints
+        meaning: 'the heading of a rolling coin or of a car'
   - latex: 'T_\mathrm{syn}'
     macro: 'T_\mathrm{syn}'
     meaning: the synodic month
@@ -4812,6 +4821,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the rms duration of a pulse'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the time from the first neutrino of SN 1987A to the first photographs'
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
@@ -9218,6 +9230,11 @@ symbols:
     macro: '\Delta s'
     meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
+  # M3 Analytical Mechanics, chapter 1
+  - latex: 'q_j'
+    macro: 'q_j'
+    meaning: 'a generalized coordinate'
+    volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
     macro: 't_n'

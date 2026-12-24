@@ -1,0 +1,9 @@
+key: hertz1894
+type: book
+authors: [Heinrich Hertz]
+title: Die Prinzipien der Mechanik in neuem Zusammenhange dargestellt
+publisher: Johann Ambrosius Barth
+address: Leipzig
+year: 1894
+open: true
+note: Hertz's book on the foundations of mechanics, published after his death. It builds mechanics on the geometry of constrained systems, with no force as a basic idea, and names holonomic constraints (holonome Systeme) and the constraints that are not.

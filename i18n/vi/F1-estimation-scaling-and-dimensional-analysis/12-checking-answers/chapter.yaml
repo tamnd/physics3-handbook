@@ -1,11 +1,11 @@
 source: content/F1-estimation-scaling-and-dimensional-analysis/12-checking-answers/chapter.yaml
-source_hash: "186fe7bc"
+source_hash: "2e8841d4"
 translator: agent:f1
 reviewed_by: ""
 title: Kiểm tra đáp số
-budget: 16
+budget: 24
 concepts: [unit-check, limiting-case-check, order-of-magnitude-check]
-figures: [f1-12-opening, f1-12-chain, f1-12-gimli, f1-12-range, f1-12-atwood, f1-12-opera, f1-12-bounds, f1-12-exr-pendulum, f1-12-exr-drag]
+figures: [f1-12-opening, f1-12-chain, f1-12-gimli, f1-12-range, f1-12-atwood, f1-12-opera, f1-12-bounds, f1-12-sn-events, f1-12-exr-springs, f1-12-exr-incline, f1-12-exr-pendulum, f1-12-exr-drag, f1-12-exr-square]
 sims: []
-data: []
-sources: [mcomib1999, lockwood1985, opera2011, opera2012, antonello2012, hirata1987, bionta1987, kunkel1987, pietrzynski2019, mahajan2010]
+data: [sn1987a-neutrinos]
+sources: [mcomib1999, lockwood1985, opera2011, opera2012, antonello2012, hirata1987, bionta1987, kunkel1987, pietrzynski2019, mahajan2010, hirata1988, bratton1988, fiorillo2023, loredo2002]
