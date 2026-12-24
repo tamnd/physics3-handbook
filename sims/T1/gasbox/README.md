@@ -4,7 +4,7 @@ Hard discs fly about in a square box and hit each other and the walls. The progr
 
 The method is event-driven molecular dynamics. Between two hits all discs run along straight lines, so the program works out the time of the next hit and goes there at once. There is no time step and no error from one. The hits are elastic and the discs are smooth, so they do not turn. The mass of a disc, the side of the box and the mean energy of a disc are all 1. A gas in a plane has the mean energy kT for each molecule, so kT = 1 as well.
 
-All discs start with the same speed, in directions picked by lot. After two or three hits for each disc the speeds have the two-dimensional Maxwell-Boltzmann distribution, (v/kT) e^(-v^2/2kT).
+All discs start with the same speed, in directions picked by lot. After about eight hits for each disc the speeds have the two-dimensional Maxwell-Boltzmann distribution, (v/kT) e^(-v^2/2kT).
 
 ## The pressure
 
