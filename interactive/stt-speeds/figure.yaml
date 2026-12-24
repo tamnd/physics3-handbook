@@ -31,7 +31,7 @@ readout:
       vi: "Tốc độ trung bình, theo tốc độ căn quân phương (định luật cho 0,921)"
     unit: ""
     digits: 3
-  - key: off
+  - key: miss
     label:
       en: "Share of the molecules in a wrong bar"
       vi: "Phần phân tử nằm sai cột"
