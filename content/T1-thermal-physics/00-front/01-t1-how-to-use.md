@@ -99,7 +99,7 @@ Part I, Chapters 1 to 5, asks what temperature is and follows energy as heat and
 
 ## Ideas shared with other books
 
-Each idea of the series has one home, and other books use it by reference. M1 is the home of work and energy, and this book does not derive them again. Newton's law of cooling is at home in F3 Mathematical Methods for Physics I, and Chapter 5 tests it on a mug of tea. The black body and the law of Stefan and Boltzmann belong to Q1 Modern Physics. Q1 also gives the reason for the law of Dulong and Petit. B1 Physics of Everyday Life boils and cooks with the ideas of Chapters 4, 5 and 12. This book is the home of the temperature scales, the ideal gas and the two laws. It is also the home of the entropy, the free energies and the Maxwell relations. T2 Statistical Mechanics carries the count of Chapter 14 much further.
+Each idea of the series has one home, and other books use it by reference. M1 is the home of work and energy, and this book does not derive them again. Newton's law of cooling is at home in F3 Mathematical Methods for Physics I, and Chapter 5 tests it on a mug of tea. The black body and the law of Stefan and Boltzmann belong to Q1 Modern Physics. Q1 also gives the reason for the law of Dulong and Petit. B1 Physics of Everyday Things boils and cooks with the ideas of Chapters 4, 5 and 12. This book is the home of the temperature scales, the ideal gas and the two laws. It is also the home of the entropy, the free energies and the Maxwell relations. T2 Statistical Mechanics carries the count of Chapter 14 much further.
 
 ## Reading paths
 

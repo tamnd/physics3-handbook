@@ -1,0 +1,76 @@
+# Chapter 1, fig:gop-euler-steps. The Euler steps of a drop from rest against the exact fall (sec:gop-types-functions).
+# The sliders set the time step dt and the height h. The figure gives T by eq:gop-fall and the landing t_L of the
+# Euler steps of eq:gop-euler, as Land in examples/F5/fall/fall.go, and their difference e. At the start, 20 m and
+# 0.25 s, the still picture: t_L = 2.145 s, e = 0.125 s. The check values come from land() and fall_time() of
+# figs/F5/_f5_01.py.
+inputs:
+  - key: dt
+    label:
+      en: "Time step, Δ<var>t</var>, in s"
+      vi: "Bước thời gian, Δ<var>t</var>, tính bằng s"
+    min: 0.01
+    max: 0.5
+    step: 0.01
+    start: 0.25
+  - key: h
+    label:
+      en: "Height of the drop, <var>h</var>, in m"
+      vi: "Độ cao thả rơi, <var>h</var>, tính bằng m"
+    min: 1
+    max: 50
+    step: 1
+    start: 20
+readout:
+  - key: T
+    label:
+      en: "exact time of the fall, <var>T</var>, in s"
+      vi: "thời gian rơi chính xác, <var>T</var>, tính bằng s"
+    digits: 6
+  - key: tl
+    label:
+      en: "landing of the Euler steps, <var>t</var><sub>L</sub>, in s"
+      vi: "thời điểm chạm đất của các bước Euler, <var>t</var><sub>L</sub>, tính bằng s"
+    digits: 6
+  - key: e
+    label:
+      en: "error, <var>e</var> = <var>t</var><sub>L</sub> − <var>T</var>, in s"
+      vi: "sai số, <var>e</var> = <var>t</var><sub>L</sub> − <var>T</var>, tính bằng s"
+    digits: 6
+  - key: r
+    label:
+      en: "error per step, <var>e</var>/Δ<var>t</var>"
+      vi: "sai số trên một bước, <var>e</var>/Δ<var>t</var>"
+    digits: 4
+  - key: n
+    label:
+      en: "number of straight pieces"
+      vi: "số đoạn thẳng"
+    digits: 0
+say:
+  few:
+    en: "Fewer than 10 straight pieces: the broken line is far from the parabola, yet the landing is late by close to half a step."
+    vi: "Ít hơn 10 đoạn thẳng: đường gấp khúc ở xa đường parabol, nhưng thời điểm chạm đất chỉ muộn gần nửa bước."
+  many:
+    en: "Shorter steps: the broken line hugs the parabola, and the landing is still late by about half a step."
+    vi: "Bước ngắn hơn: đường gấp khúc bám sát đường parabol, và thời điểm chạm đất vẫn muộn khoảng nửa bước."
+checks:
+  # the start: the still picture, 20 m and 0.25 s
+  - in: {}
+    out: {T: 2.0196199771025523, tl: 2.1447162129779285, e: 0.12509623587537622, r: 0.5003849435015049, n: 9, say: few}
+  # the run of the text, 0.1 s
+  - in: {dt: 0.1}
+    out: {tl: 2.0697162129779287, e: 0.05009623587537648, r: 0.5009623587537648, n: 21, say: many}
+  - in: {dt: 0.5}
+    out: {tl: 2.2697162129779285, e: 0.2500962358753762, n: 5, say: few}
+  # the window of the text, 5 m and 0.01 s
+  - in: {h: 5, dt: 0.01}
+    out: {T: 1.0098099885512761, tl: 1.014810006424718, e: 0.005000017873441953, n: 102, say: many}
+  # the ends of the sliders
+  - in: {h: 1, dt: 0.5}
+    out: {T: 0.45160075575178754, tl: 0.7039432425955856, r: 0.5046849736875961, n: 2, say: few}
+  - in: {h: 1, dt: 0.01}
+    out: {tl: 0.4566036028839843, e: 0.005002847132196786, n: 46, say: many}
+  - in: {h: 50, dt: 0.01}
+    out: {T: 3.193299567810587, tl: 3.198301274260047, e: 0.005001706449459853, n: 320, say: many}
+  - in: {h: 50, dt: 0.5}
+    out: {tl: 3.449527021629881, r: 0.5124549076385874, n: 7, say: few}

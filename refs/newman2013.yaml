@@ -1,0 +1,10 @@
+key: newman2013
+type: book
+authors: [Mark Newman]
+title: Computational Physics
+publisher: CreateSpace Independent Publishing Platform
+address: Scotts Valley, CA
+year: 2013
+isbn: 978-1-4801-4551-1
+open: false
+note: The revised and expanded edition. An undergraduate course of computational physics in Python, from integrals and derivatives through linear and nonlinear equations, Fourier transforms and ordinary and partial differential equations to random processes and Monte Carlo methods. F5 Chapter 1 cites it as the Python counterpart of this volume.

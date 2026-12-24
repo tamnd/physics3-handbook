@@ -1,7 +1,7 @@
 ---
 title: Trường hợp giới hạn, tính đối xứng và dấu
 source: content/F1-estimation-scaling-and-dimensional-analysis/12-checking-answers/02-san-limits.md
-source_hash: "15910210"
+source_hash: "1f2caad5"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Công thức cũng có một tính đối xứng. Các góc $\theta$ và $90° -
 
 Bây giờ hãy lấy công thức của học sinh trong phần dự đoán ở đầu chương, $R = v^{2}\sin\theta/g$. Đơn vị của nó đúng. Tại $\theta = 0$ nó cho không. Tại $\theta = 90°$ nó cho $v^{2}/g$, tầm xa lớn nhất trong tất cả, cho một quả bóng đi thẳng lên. Công thức không qua được phép kiểm tra này, và phép kiểm tra không cần biến đổi gì. @fig:san-range vẽ hai công thức đó và một công thức thứ ba, $R = v^{2}\sin\theta\cos\theta/g$. Công thức thứ ba qua được mọi phép kiểm tra ở trên mà vẫn sai: nó bằng một nửa @eq:san-range ở mọi góc. Một giới hạn, cũng như một đơn vị, không thấy được một hệ số giống nhau ở mọi góc. Một phép kiểm tra mà công thức qua được làm cho nó có nhiều khả năng đúng hơn. Nó không chứng minh công thức đúng.
 
-::: figure fig:san-range {fig=f1-12-range width=0.8}
+::: figure fig:san-range {fig=f1-12-range width=0.8 interactive=san-limit-check}
 Tầm xa của một vật bị ném trên mặt đất phẳng, theo đơn vị $v^{2}/g$, theo góc ném. Đường cong màu nhấn là @eq:san-range, và hai điểm của nó ở 30° và 60° có cùng độ cao, như tính đối xứng quanh 45° đòi hỏi. Đường cong nét đứt, $\sin\theta$, không bằng không ở 90°, nên nó không qua được một giới hạn. Đường cong chấm chấm, $\sin\theta\cos\theta$, qua được các giới hạn ở 0° và 90° và tính đối xứng quanh 45°, mà vẫn nhỏ đi một hệ số 2.
 :::
 

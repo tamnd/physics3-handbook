@@ -1,0 +1,48 @@
+# B1, chapter 10, fig:col-airmass. The spectrum of the Sun above the air, from data/B1/solar-g173 (etr, averaged
+# over bins of 10 nm from 350 nm to 1000 nm), and the same spectrum after the air mass m of eq:col-air-mass for the
+# Sun at the height h above the horizon, z = 90° - h: etr exp(-tau m) with tau of eq:col-tau. The reader sets h;
+# the readout gives m, the fraction exp(-0.1 m) of the green light at 550 nm that reaches the ground, and how many
+# times better the red light at 700 nm gets through than the blue at 450 nm, exp((tau(450) - tau(700)) m). The still
+# picture draws m = 1 and m = 40; the moving one starts with the Sun on the horizon, m = 39.9.
+inputs:
+  - key: h
+    label:
+      en: "Height of the Sun above the horizon, <var>h</var> (°)"
+      vi: "Độ cao của Mặt Trời trên đường chân trời, <var>h</var> (°)"
+    min: 0
+    max: 90
+    step: 1
+    start: 0
+readout:
+  - key: m
+    label:
+      en: "air mass, <var>m</var>"
+      vi: "khối khí quyển, <var>m</var>"
+    digits: 1
+  - key: g
+    label:
+      en: "fraction of the green light that gets through"
+      vi: "phần ánh sáng lục đi qua được"
+    digits: 3
+  - key: rb
+    label:
+      en: "red against blue"
+      vi: "đỏ so với lam"
+    digits: 0
+say:
+  sun:
+    en: "The light crosses {m} air masses. The green light at 550 nm keeps {g} of its power, and the red light at 700 nm gets through {rb} times better than the blue at 450 nm."
+    vi: "Ánh sáng đi qua {m} khối khí quyển. Ánh sáng lục ở 550 nanômét giữ lại {g} công suất của nó, và ánh sáng đỏ ở 700 nanômét đi qua tốt hơn ánh sáng lam ở 450 nanômét {rb} lần."
+  high:
+    en: "The light crosses {m} air masses. The green light at 550 nm keeps {g} of its power. The red light at 700 nm gets through only a little better than the blue at 450 nm, so the Sun looks almost white."
+    vi: "Ánh sáng đi qua {m} khối khí quyển. Ánh sáng lục ở 550 nanômét giữ lại {g} công suất của nó. Ánh sáng đỏ ở 700 nanômét chỉ đi qua tốt hơn ánh sáng lam ở 450 nanômét một chút, nên Mặt Trời trông gần như trắng."
+# sec:col-scattering: the Sun on the horizon crosses 39.9 air masses, and the red light gets through about 1600
+# times better than the blue (ex:col-sunset); at z = 60° the light crosses two air masses; with the Sun overhead
+# 0.90 of the green light reaches the ground, and 0.82 at z = 60° (question 2 of chk:col-scattering).
+checks:
+  - in: {h: 0}
+    out: {m: 39.92179855667823, g: 0.018459431334422287, rb: 1615.07868698696, say: sun}
+  - in: {h: 30}
+    out: {m: 1.9962517394353085, g: 0.8190376922182683, rb: 1.4468472654333313, say: high}
+  - in: {h: 90}
+    out: {m: 1, g: 0.9048374180359595, rb: 1.203266851706779, say: high}

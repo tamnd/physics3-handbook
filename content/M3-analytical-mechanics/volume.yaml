@@ -1,0 +1,29 @@
+code: M3
+title: Analytical Mechanics
+description: >-
+  A bead on a hoop, a spinning top and a planet obey Newton's laws, but writing the forces on each of them soon becomes hard work. Lagrange and Hamilton found a better way. In this volume you describe a system by as few numbers as it needs, write one function of them, and read the motion off that function. The forces that only keep a bead on its wire never appear. You find that each symmetry of a system gives a quantity that stays constant, that a body moves along the path that makes the action stationary, and that the motion of many particles is a flow in phase space that keeps its volume. You test the ideas at home, with a luggage scale and pulleys, a double pendulum of rulers, a hoop on a cordless drill, a toy gyroscope and the sensors of your phone, or with real data on the scattering of alpha particles and the wobble of the Earth. At the end, the same methods describe fields, and lead to quantum mechanics.
+slug: analytical-mechanics
+level: undergraduate
+year: 2
+budget: 540
+# The budget of the plan, docs/plan/volumes/M3.md: chapters of 486 pages and an apparatus of 54 pages, against the 460 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [M2, F4]
+math3: [N4, A2]
+units: SI
+status: draft
+# lean_lib: M3 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-constraints
+  - 02-the-lagrangian
+  - 03-hamiltons-principle
+  - 04-symmetry-and-conservation
+  - 05-central-forces-and-scattering
+  - 06-small-oscillations
+  - 07-rigid-bodies
+  - 08-tops-and-gyroscopes
+  - 09-hamiltons-equations
+  - 10-poisson-brackets
+  - 11-liouvilles-theorem
+  - 12-hamilton-jacobi
+  - 13-adiabatic-invariants
+  - 14-from-particles-to-fields

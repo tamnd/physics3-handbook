@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about distributions turn up in lab reports, each with the evidence against it.
+A histogram looks simple, and that is how six wrong ideas about distributions get into lab reports. Each is set out below with the evidence against it.
 
 ::: misconception mis:dis-all-gaussian (All errors are Gaussian)
 A rounding error is rectangular, a count is Poisson, and a blunder belongs to no tidy law (@sec:dis-uniform, @sec:dis-poisson). The Gaussian arises when many small independent errors add, none dominating (@sec:dis-clt). The counts of a background of 0.5 per second, in @fig:dis-opening (b), are not a bell at all. Look at the shape before you use the Gaussian fractions.

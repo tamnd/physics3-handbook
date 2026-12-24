@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: chiều cao của một cái cây"
 source: content/F2-measurement-and-uncertainty/06-propagation/07-prp-height-lab.md
-source_hash: "9998e585"
+source_hash: "4fb2840e"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra thiết kế của @sec:prp-design trên một vật thật. Bạn ngắm ngọn của một cái cây, hoặc nóc của một tòa nhà, từ ba khoảng cách bằng chức năng đo độ nghiêng của điện thoại. Ở mỗi khoảng cách, bạn tìm chiều cao và độ bất định chuẩn tổng hợp của nó theo định luật lan truyền, và xem khoảng cách nào cho độ bất định nhỏ nhất (@fig:prp-lab-setup).
+Bây giờ hãy đem thiết kế của @sec:prp-design áp dụng cho một vật thật. Bạn ngắm ngọn của một cái cây, hoặc nóc của một tòa nhà, từ ba khoảng cách bằng chức năng đo độ nghiêng của điện thoại. Ở mỗi khoảng cách, bạn tìm chiều cao và độ bất định chuẩn tổng hợp của nó theo định luật lan truyền, và xem khoảng cách nào cho độ bất định nhỏ nhất (@fig:prp-lab-setup).
 
 ::: figure fig:prp-lab-setup {fig=f2-06-lab-setup width=1}
 Bố trí của bài thực hành. (a) Một cái cây trên mặt đất bằng phẳng, với ba chỗ đứng cách gốc cây 8, 15 và 40 m, đo dọc theo mặt đất bằng một thước dây. Từ mỗi chỗ đứng, một đường ngắm đi từ điện thoại ở độ cao của mắt $h_\mathrm{e}$ tới ngọn cây. (b) Chiếc điện thoại giữ ngang tầm mắt với cạnh dài dọc theo đường ngắm tới ngọn cây, và góc $\theta$ giữa cạnh đó và phương nằm ngang. (c) Phép thử số không: điện thoại nằm trên một cái bàn, được đọc, xoay ngược đầu, rồi đọc lại.
