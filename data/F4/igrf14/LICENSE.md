@@ -1,0 +1,6 @@
+# Licence
+
+The coefficients of IGRF-14 are made by the International Association of Geomagnetism and Aeronomy (IAGA), Division V, Working Group V-MOD, from the models of several institutes, and NOAA NCEI distributes them. The coefficient table is printed in the paper of the model, which is open access under the Creative Commons Attribution 4.0 licence (CC BY 4.0), so a copy may be made with credit to the source. NCEI says of its geomagnetic models and software that they "may be used freely by the public", and asks that the institutes and organisations that run magnetic survey satellites, observatories, survey programmes and World Data Centers be thanked for their support of the IGRF project. The credit of this folder is: International Geomagnetic Reference Field, 14th generation, IAGA Working Group V-MOD, distributed by NOAA NCEI, with the citation in `CITATION.md`.
+
+The table `extract/igrf14-coefficients.csv` holds the coefficients of the NCEI file `igrf14coeffs.txt`, unchanged, as comma-separated values. The file itself is not in the repository; `fetch.py` downloads it for a check.
+The files `fetch.py` and `SHA256SUMS` are part of Physics 3.0 and have the licence of this repository.
