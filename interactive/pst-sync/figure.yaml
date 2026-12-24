@@ -51,7 +51,7 @@ say:
     vi: "B chỉ {t2} µs khi chớp sáng tới, đúng bằng điểm giữa của 0 và {t4} µs. Hai đồng hồ khớp nhau, và không phải chỉnh gì."
   ahead:
     en: "B reads {t2} µs when the flash arrives, but the midpoint of 0 and {t4} µs is {mid} µs. B is ahead by {delta} µs, so it is set back by that much."
-    vi: "B chỉ {t2} µs khi chớp sáng tới, nhưng điểm giữa của 0 và {t4} µs là {mid} µs. B sớm hơn {delta} µs, nên được chỉnh lùi chừng ấy."
+    vi: "B chỉ {t2} µs khi chớp sáng tới, nhưng điểm giữa của 0 và {t4} µs là {mid} µs. B nhanh hơn {delta} µs, nên được chỉnh lùi chừng ấy."
   behind:
     en: "B reads {t2} µs when the flash arrives, but the midpoint of 0 and {t4} µs is {mid} µs. The offset is {delta} µs: B is behind, so it is set forward."
     vi: "B chỉ {t2} µs khi chớp sáng tới, nhưng điểm giữa của 0 và {t4} µs là {mid} µs. Độ lệch là {delta} µs: B chậm hơn, nên được chỉnh tiến lên."

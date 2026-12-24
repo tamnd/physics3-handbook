@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.67pt" height="179.89pt" viewBox="0 0 252.67 179.89">
 <!-- figure r1-02-lattice from figs/R1/r1-02-lattice.py, function lattice; fig:pst-lattice -->
-<metadata id="m3-figure">{"name": "r1-02-lattice", "source": "figs/R1/r1-02-lattice.py", "function": "lattice", "labels": ["fig:pst-lattice"], "sha256": "14561245ed8800c458e23cc37f37f92ddf1a8c46dd686831358b111ca64c0cf8", "alt": "A lattice of straight rods in three directions, drawn in perspective, with a small clock face at every corner where the rods meet. A dot inside the lattice marks a spark, an event, and an arrow points from it to the nearest clock, which records the time of the event."}</metadata>
+<metadata id="m3-figure">{"name": "r1-02-lattice", "source": "figs/R1/r1-02-lattice.py", "function": "lattice", "labels": ["fig:pst-lattice"], "sha256": "35418392d18182bda619dd1f40d4cc45a2db7907593791861279bfed48d84f42", "alt": "A lattice of straight rods in three directions, drawn in perspective, with a small clock face at every corner where the rods meet. A dot inside the lattice marks a spark, an event, and an arrow points from it to the nearest clock, which records the time of the event."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -228,21 +228,22 @@
 <path fill="#ffffff" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 218.04 -43.74 C 218.04 -40.47 215.39 -37.81 212.12 -37.81 C 208.85 -37.81 206.2 -40.47 206.2 -43.74 C 206.2 -47.01 208.85 -49.66 212.12 -49.66 C 215.39 -49.66 218.04 -47.01 218.04 -43.74 Z M 218.04 -43.74 " transform="matrix(0.999, 0, 0, -0.999, -26.63, 2.254)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 212.12 -43.74 L 212.12 -39.6 " transform="matrix(0.999, 0, 0, -0.999, -26.63, 2.254)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 212.12 -43.74 L 215.07 -42.58 " transform="matrix(0.999, 0, 0, -0.999, -26.63, 2.254)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 203.25 -58.39 L 191.11 -78.56 " transform="matrix(0.999, 0, 0, -0.999, -26.63, 2.254)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.07 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.515, 0.856, 0.856, 0.515, 165.185, 79.112)"/>
-<path fill="#a1381b" d="M 179.34 60.57 C 179.34 58.92 178 57.59 176.35 57.59 C 174.7 57.59 173.37 58.92 173.37 60.57 C 173.37 62.22 174.7 63.56 176.35 63.56 C 178 63.56 179.34 62.22 179.34 60.57 Z M 179.34 60.57 "/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 226.89 -55.56 L 236.8 -74.61 " transform="matrix(0.999, 0, 0, -0.999, -26.63, 2.254)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.461, 0.886, 0.886, -0.461, 209.005, 75.119)"/>
+<path fill="#a1381b" d="M 202.95 57.74 C 202.95 56.09 201.61 54.76 199.96 54.76 C 198.31 54.76 196.98 56.09 196.98 57.74 C 196.98 59.39 198.31 60.73 199.96 60.73 C 201.61 60.73 202.95 59.39 202.95 57.74 Z M 202.95 57.74 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 224.25 47.14 L 203.25 47.14 C 202.7 47.14 202.25 47.59 202.25 48.14 L 202.25 54.45 C 202.25 55 202.7 55.45 203.25 55.45 L 224.25 55.45 C 224.8 55.45 225.25 55 225.25 54.45 L 225.25 48.14 C 225.25 47.59 224.8 47.14 224.25 47.14 Z M 224.25 47.14 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="180.138" y="56.679"/>
+<use xlink:href="#glyph-0-0" x="203.748" y="53.847"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="184.087" y="56.679"/>
+<use xlink:href="#glyph-0-1" x="207.697" y="53.847"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="188.466" y="56.679"/>
+<use xlink:href="#glyph-0-0" x="212.076" y="53.847"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="192.459" y="56.679"/>
-<use xlink:href="#glyph-0-3" x="197.313" y="56.679"/>
+<use xlink:href="#glyph-0-2" x="216.07" y="53.847"/>
+<use xlink:href="#glyph-0-3" x="220.923" y="53.847"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="191.122" y="176.148"/>

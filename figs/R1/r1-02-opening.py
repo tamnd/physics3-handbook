@@ -14,6 +14,7 @@ S = 0.25                          # drawing units per metre
 X0 = 0.4                          # the rear end of the coach
 X1 = X0 + S * L_COACH             # the front end
 XM = (X0 + X1) / 2
+YL = 1.47                         # the height of the two pulses, above the head of the passenger
 assert abs(X1 - X0 - 6.0) < 1e-12
 
 ALT = ("A railway coach 24 metres long on a platform, with an arrow v that shows it moving to the right. A lamp at the "
@@ -38,11 +39,11 @@ def opening(c):
     c.circle(lamp, 0.09, color="accent", width=style.CONSTR, fill=tint("accent", 0.4))
     c.text(lamp, "lamp", pos="above", gap=8)
     for sgn in (-1, 1):
-        c.arrow((XM + sgn * 0.3, 1.2), (XM + sgn * 2.1, 1.2), color="accent", width=1.1)
-    c.text((XM - 1.2, 1.2), "light", pos="below", color="accent", gap=4)
-    c.text((XM + 1.2, 1.2), "light", pos="below", color="accent", gap=4)
+        c.arrow((XM + sgn * 0.3, YL), (XM + sgn * 2.1, YL), color="accent", width=1.1)
+    c.text((XM - 1.2, YL), "light", pos="above", color="accent", gap=2)
+    c.text((XM + 1.2, YL), "light", pos="above", color="accent", gap=2)
     # the passenger in the coach
-    ph.person(c, (X0 + 1.5, 0.4), h=1.0)
+    ph.person(c, (X0 + 1.5, 0.4), h=0.92)
     c.text((X0 + 1.72, 0.75), "passenger", pos="right", gap=2)
     # the motion of the coach
     c.arrow((XM - 0.5, 2.45), (XM + 0.7, 2.45), color="ink", width=style.VECTOR)

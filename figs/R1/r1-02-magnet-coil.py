@@ -31,14 +31,14 @@ def scene(c, moving: str):
         ph.ellipse(c, (x, 0.0), 0.07, 0.36, color="ink", width=style.VECTOR)
     # the meter and its wires
     m = (2.25, -1.05)
-    c.path([(xs[0], -0.36), (xs[0], -0.6), (m[0] - 0.36, -0.6), (m[0] - 0.36, m[1])], color="ink",
-           width=style.CONSTR)
-    c.path([(xs[-1], -0.36), (xs[-1], -0.6), (m[0] + 0.36, -0.6), (m[0] + 0.36, m[1])], color="ink",
-           width=style.CONSTR)
-    c.circle(m, 0.27, color="ink", width=ph.PART, fill="white")
+    r = 0.27
+    for x, ang in ((xs[0], 135.0), (xs[-1], 45.0)):     # each lead runs straight to the rim of the meter
+        t = math.radians(ang)
+        c.segment((x, -0.36), (m[0] + r * math.cos(t), m[1] + r * math.sin(t)), color="ink", width=style.CONSTR)
+    c.circle(m, r, color="ink", width=ph.PART, fill="white")
     a = math.radians(NEEDLE)
     c.segment(m, (m[0] + 0.22 * math.cos(a), m[1] + 0.22 * math.sin(a)), color="accent", width=1.1)
-    c.text((m[0] + 0.3, m[1]), "meter", pos="right", gap=4)
+    c.text((m[0] + r, m[1]), "meter", pos="right", gap=3)
     # who moves
     if moving == "magnet":
         c.arrow((0.25, 0.55), (0.95, 0.55), color="accent", width=1.1)
@@ -49,7 +49,7 @@ def scene(c, moving: str):
         c.label((2.25, 0.62), "v", pos="above", color="accent")
         c.text((0.6, 0.18), "at rest", pos="above", gap=6)
     c.text((0.6, -0.18), "magnet", pos="below", gap=4)
-    c.text((xs[-1] + 0.1, 0.0), "coil", pos="right", gap=3)
+    c.text((xs[-1] + 0.07, 0.0), "coil", pos="right", gap=2)
 
 
 @figure("r1-02-magnet-coil", size=(FULL, 2.0), panels=2, cols=2, alt=ALT)

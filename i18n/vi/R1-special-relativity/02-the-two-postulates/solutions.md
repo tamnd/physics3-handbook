@@ -93,11 +93,11 @@ khoảng 73 ngày. (b) Với quỹ đạo dài vài ngày, ánh sáng phát ra k
 :::
 
 ::: answer exr:pst-three-clocks
-(a) B sớm hơn \qty{2.5}{\micro s}. (b) C muộn hơn \qty{3.0}{\micro s}. (c) C chỉ \qty{15.5}{\micro s}, B chỉ \qty{22.0}{\micro s} khi chớp sáng trở về; C muộn hơn B \qty{5.5}{\micro s}. (d) $-3{,}0 - 2{,}5 = -5{,}5$.
+(a) B nhanh hơn \qty{2.5}{\micro s}. (b) C chậm hơn \qty{3.0}{\micro s}. (c) C chỉ \qty{15.5}{\micro s}, B chỉ \qty{22.0}{\micro s} khi chớp sáng trở về; C chậm hơn B \qty{5.5}{\micro s}. (d) $-3{,}0 - 2{,}5 = -5{,}5$.
 :::
 
 ::: solution exr:pst-three-clocks
-(a) Điểm giữa của 0 và 2,0 là 1,0, nên B sớm hơn $3{,}5 - 1{,}0 = \qty{2.5}{\micro s}$. (b) Điểm giữa của 10,0 và 14,0 là 12,0, nên C muộn hơn: $9{,}0 - 12{,}0 = \qty{-3.0}{\micro s}$. (c) Số đọc \qty{20.0}{\micro s} trên B là \qty{17.5}{\micro s} trên A. Chớp sáng tới C sau \qty{1.0}{\micro s}, lúc \qty{18.5}{\micro s} trên A, khi C chỉ $18{,}5 - 3{,}0 = \qty{15.5}{\micro s}$. Nó trở về B lúc \qty{19.5}{\micro s} trên A, tức \qty{22.0}{\micro s} trên B. Theo quy tắc, so với B thì C chỉ $15{,}5 - (20{,}0 + 22{,}0)/2 = \qty{-5.5}{\micro s}$. (d) Độ lệch của C so với B bằng độ lệch của C so với A trừ độ lệch của B: $-3{,}0 - 2{,}5 = -5{,}5$. Quy tắc cho cả hệ quy chiếu một thời gian duy nhất.
+(a) Điểm giữa của 0 và 2,0 là 1,0, nên B nhanh hơn $3{,}5 - 1{,}0 = \qty{2.5}{\micro s}$. (b) Điểm giữa của 10,0 và 14,0 là 12,0, nên C chậm hơn: $9{,}0 - 12{,}0 = \qty{-3.0}{\micro s}$. (c) Số đọc \qty{20.0}{\micro s} trên B là \qty{17.5}{\micro s} trên A. Chớp sáng tới C sau \qty{1.0}{\micro s}, lúc \qty{18.5}{\micro s} trên A, khi C chỉ $18{,}5 - 3{,}0 = \qty{15.5}{\micro s}$. Nó trở về B lúc \qty{19.5}{\micro s} trên A, tức \qty{22.0}{\micro s} trên B. Theo quy tắc, so với B thì C chỉ $15{,}5 - (20{,}0 + 22{,}0)/2 = \qty{-5.5}{\micro s}$. (d) Độ lệch của C so với B bằng độ lệch của C so với A trừ độ lệch của B: $-3{,}0 - 2{,}5 = -5{,}5$. Quy tắc cho cả hệ quy chiếu một thời gian duy nhất.
 :::
 
 ::: answer exr:pst-ntp-path
