@@ -1,7 +1,8 @@
 """F4, Chapter 9, fig:lgd-harmonics. The real spherical harmonics S_l^m(cos theta) cos(m phi) for l = 0 to 3.
 
 One row for each l, from l = 0 at the top, and m = 0 to l from left to right; each sphere is drawn by harmonic() of
-_f4_09 in the orthographic view from latitude 20 degrees and east longitude 15 degrees, as in fig:lgd-harmonic:
+_f4_09b in the orthographic view from latitude 20 degrees and east longitude 15 degrees (45 degrees for m = 1, so that
+its nodal meridian is not on the rim):
 positive patches in a tint of accent, negative ones grey, the nodal lines thin. Each has l nodal lines in all, l - m
 circles of latitude and m great circles through the poles (asserted from the zeros). The row labels l = 0 to 3 stand
 at the left and the column labels m = 0 to 3 above the top sphere of each column.
@@ -10,7 +11,7 @@ at the left and the column labels m = 0 to 3 above the top sphere of each column
 import math
 
 import numpy as np
-from _f4_09 import harmonic, nodes_theta
+from _f4_09b import harmonic, nodes_theta
 
 from phb.figlib import WIDE, figure, style, tint
 

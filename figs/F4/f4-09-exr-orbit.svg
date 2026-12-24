@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.55pt" height="135.51pt" viewBox="0 0 229.55 135.51">
-<!-- figure f4-09-exr-orbit from figs/F4/f4-09-exr-orbit.py, function exr_orbit; no label -->
-<metadata id="m3-figure">{"name": "f4-09-exr-orbit", "source": "figs/F4/f4-09-exr-orbit.py", "function": "exr_orbit", "labels": [], "sha256": "2434e47bd67c41ffba6a1b05f0a40e6585887054a8473407f9a646251e954519", "alt": "The inclination of an orbit that turns once a year with the Sun, from 90 to 180 degrees, against the height from 0 to 7000 kilometres. The highlighted curve starts near 96 degrees at 200 kilometres, rises slowly through a dot at 800 kilometres and 98.60 degrees, then ever faster, and meets a thin line at 180 degrees near 6000 kilometres, where it ends."}</metadata>
+<!-- figure f4-09-exr-orbit from figs/F4/f4-09-exr-orbit.py, function exr_orbit; fig:lgd-exr-orbit -->
+<metadata id="m3-figure">{"name": "f4-09-exr-orbit", "source": "figs/F4/f4-09-exr-orbit.py", "function": "exr_orbit", "labels": ["fig:lgd-exr-orbit"], "sha256": "2434e47bd67c41ffba6a1b05f0a40e6585887054a8473407f9a646251e954519", "alt": "The inclination of an orbit that turns once a year with the Sun, from 90 to 180 degrees, against the height from 0 to 7000 kilometres. The highlighted curve starts near 96 degrees at 200 kilometres, rises slowly through a dot at 800 kilometres and 98.60 degrees, then ever faster, and meets a thin line at 180 degrees near 6000 kilometres, where it ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

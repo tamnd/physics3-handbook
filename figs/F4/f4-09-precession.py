@@ -1,6 +1,6 @@
 """F4, Chapter 9, fig:lgd-precession. The turn of an orbit plane by the bulge of the Earth, eq:lgd-precession.
 
-(a) A sketch in the orthographic view (view() of _f4_09) from latitude 15 degrees: the Earth as an ellipse with its
+(a) A sketch in the orthographic view (view() of _f4_09b) from latitude 15 degrees: the Earth as an ellipse with its
 flattening drawn 40 times too large (1/298.26 x 40, so the polar radius is 0.866 of the equatorial one), its axis,
 its equator (thin) and a circular orbit of radius 1.6 Earth radii at the inclination i = 50 degrees (accent; dashed
 where it runs behind the Earth). The ascending node is marked Omega, and an arrow along the equator shows its drift
@@ -14,7 +14,7 @@ it at i = 98.60 degrees (dot, asserted).
 import math
 
 import numpy as np
-from _f4_09 import view
+from _f4_09b import view
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph

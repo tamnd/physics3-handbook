@@ -1,20 +1,26 @@
 /* F4, chapter 9, fig:lgd-harmonic. The real spherical harmonic S_l^m(cos theta) cos(m phi) of eq:lgd-general, with
-   S_l^m the Schmidt function of eq:lgd-schmidt. The reader sets l from 0 to 6 and m from 0 to 6; an m above l is
-   taken as l. (a) The sphere in the orthographic view from latitude 20 degrees and east longitude 15 degrees, as in
-   figs/F4/_f4_09.py harmonic(): the patches where the pattern is positive in accent, the negative ones grey, and
-   the nodal lines thin (class axis), l - m circles of latitude (the zeros of S_l^m) and m great circles through the poles (the
-   zeros of cos m phi). Each patch is a rectangle in theta and phi, sampled every 3 degrees; a vertex on the far
-   side is pushed along the view to the rim, with the exact crossing added. (b) S_l^m against theta from 0 to 180
-   degrees, with dots at its zeros. The readout counts the two kinds of nodal lines. At the start, l = 3 and m = 2:
-   the still picture figs/F4/f4-09-harmonic.py. */
+   S_l^m the Schmidt function of eq:lgd-schmidt. The reader sets l from 0 to 6 and m from 0 to 6; an m above l is taken
+   as l. (a) The sphere in the orthographic view from latitude 20 degrees and east longitude 15 degrees, as in
+   figs/F4/_f4_09.py harmonic(): the patches where the pattern is positive in accent, the negative ones grey, and the
+   nodal lines thin (class axis), l - m circles of latitude (the zeros of S_l^m) and m great circles through the poles
+   (the zeros of cos m phi). For m = 1 the view is from east longitude 45 degrees, so that the meridian at 90 degrees
+   is not on the rim. Each patch is a rectangle in theta and phi, cut into pieces no wider than 30 degrees and clipped
+   to the near half of the sphere as in harmonic(): where an edge passes behind, the outline follows the rim by the
+   shorter arc. All the pieces of one sign go in one path, so no seam shows. (b) S_l^m against theta from 0 to 180
+   degrees, with dots at its zeros. The readout counts the two kinds of nodal lines. At the start, l = 3 and m = 2: the
+   still picture figs/F4/f4-09-harmonic.py. */
 phbFigure("lgd-harmonics", (function () {
   var W = 400, H = 240;
   var CX = 100, CY = 122, RS = 84;                           // (a) the sphere
   var BX0 = 232, BX1 = 388, BT = 40, BB = 200;               // (b) theta from 0 to 180, S from -1 to 1
-  var EL = 20 * Math.PI / 180, AZ = 15 * Math.PI / 180, ST = 3 * Math.PI / 180;
-  var D = [Math.cos(EL) * Math.cos(AZ), Math.cos(EL) * Math.sin(AZ), Math.sin(EL)];
-  var U = [-Math.sin(AZ), Math.cos(AZ), 0];
-  var V = [D[1] * U[2] - D[2] * U[1], D[2] * U[0] - D[0] * U[2], D[0] * U[1] - D[1] * U[0]];
+  var EL = 20 * Math.PI / 180, ST = 3 * Math.PI / 180, CUT = 30 * Math.PI / 180;
+  var D, U, V;
+  function look(m) {                                         // the view: toward the reader D, screen axes U, V
+    var az = (m === 1 ? 45 : 15) * Math.PI / 180;
+    D = [Math.cos(EL) * Math.cos(az), Math.cos(EL) * Math.sin(az), Math.sin(EL)];
+    U = [-Math.sin(az), Math.cos(az), 0];
+    V = [D[1] * U[2] - D[2] * U[1], D[2] * U[0] - D[0] * U[2], D[0] * U[1] - D[1] * U[0]];
+  }
 
   function f(x) { return Number(x).toFixed(2); }
   function tx(c, x, y, s, anchor) {
@@ -61,17 +67,55 @@ phbFigure("lgd-harmonics", (function () {
   function xyz(th, ph) { return [Math.sin(th) * Math.cos(ph), Math.sin(th) * Math.sin(ph), Math.cos(th)]; }
   function dot(p, q) { return p[0] * q[0] + p[1] * q[1] + p[2] * q[2]; }
   function flat(p) { return f(CX + RS * dot(p, U)) + "," + f(CY - RS * dot(p, V)); }
-  function push(p) {
-    var s = dot(p, D), q = [p[0] - s * D[0], p[1] - s * D[1], p[2] - s * D[2]], n = Math.sqrt(dot(q, q));
-    return n > 1e-12 ? [q[0] / n, q[1] / n, q[2] / n] : U;
+  function rim(e1, e2) {                                      // the rim from e1 to e2 by the shorter arc
+    var a1 = Math.atan2(dot(e1, V), dot(e1, U)), a2 = Math.atan2(dot(e2, V), dot(e2, U)), out = [], k, n, a;
+    var turn = ((a2 - a1 + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI;
+    n = Math.max(Math.ceil(Math.abs(turn) / ST), 1);
+    for (k = 1; k < n; k++) {
+      a = a1 + turn * k / n;
+      out.push(f(CX + RS * Math.cos(a)) + "," + f(CY - RS * Math.sin(a)));
+    }
+    return out;
+  }
+  function cuts(a, b) {
+    var n = Math.max(Math.ceil((b - a) / CUT - 1e-9), 1), out = [], k;
+    for (k = 0; k < n; k++) { out.push([a + (b - a) * k / n, a + (b - a) * (k + 1) / n]); }
+    return out;
   }
   function seq(a, b) {
     var n = Math.max(Math.ceil(Math.abs(b - a) / ST), 1), out = [], k;
     for (k = 0; k <= n; k++) { out.push(a + (b - a) * k / n); }
     return out;
   }
+  function piece(t0, t1, p0, p1) {                           // the outline of one piece, clipped to the near side
+    var ring = [], pts, side, k0 = 0, k, n, a, b, sa, sb, c, w, ex = null, poly = [];
+    seq(p0, p1).forEach(function (p) { ring.push([t0, p]); });
+    seq(t0, t1).slice(1).forEach(function (t) { ring.push([t, p1]); });
+    seq(p1, p0).slice(1).forEach(function (p) { ring.push([t1, p]); });
+    seq(t1, t0).slice(1).forEach(function (t) { ring.push([t, p0]); });
+    pts = ring.map(function (q) { return xyz(q[0], q[1]); });
+    side = pts.map(function (p) { return dot(p, D); });
+    for (k = 1; k < side.length; k++) { if (side[k] > side[k0]) { k0 = k; } }
+    if (side[k0] <= 0) { return null; }
+    pts = pts.slice(k0).concat(pts.slice(0, k0)); side = side.slice(k0).concat(side.slice(0, k0));
+    n = pts.length;
+    for (k = 1; k <= n; k++) {
+      a = pts[k - 1]; b = pts[k % n]; sa = side[k - 1]; sb = side[k % n];
+      if ((sa > 0) !== (sb > 0)) {
+        w = sa / (sa - sb);
+        c = [a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w, a[2] + (b[2] - a[2]) * w];
+        w = dot(c, D); c = [c[0] - w * D[0], c[1] - w * D[1], c[2] - w * D[2]];
+        w = Math.sqrt(dot(c, c)); c = [c[0] / w, c[1] / w, c[2] / w];
+        if (sa > 0) { ex = c; } else { poly = poly.concat(rim(ex, c)); }
+        poly.push(flat(c));
+      }
+      if (sb > 0) { poly.push(flat(b)); }
+    }
+    return "M" + poly.join(" L") + " Z";
+  }
   function sphere(l, m, ths) {
-    var out = [], phs = [], i, j, k, t0, t1, p0, p1, ring, pts, side, sign, poly, a, b, c, n, s, edge;
+    var out = [], phs = [], pos = [], neg = [], i, j, k, t0, t1, p0, p1, sign;
+    look(m);
     if (m === 0) { phs = [0, 2 * Math.PI]; }
     else { for (k = 0; k <= 2 * m; k++) { phs.push((k + 0.5) * Math.PI / m); } }
     for (i = 0; i < ths.length - 1; i++) {
@@ -79,30 +123,16 @@ phbFigure("lgd-harmonics", (function () {
       for (j = 0; j < phs.length - 1; j++) {
         p0 = phs[j]; p1 = phs[j + 1];
         sign = schmidt(l, m, 0.5 * (t0 + t1)) * Math.cos(m * 0.5 * (p0 + p1));
-        ring = [];
-        seq(p0, p1).forEach(function (p) { ring.push([t0, p]); });
-        seq(t0, t1).slice(1).forEach(function (t) { ring.push([t, p1]); });
-        seq(p1, p0).slice(1).forEach(function (p) { ring.push([t1, p]); });
-        seq(t1, t0).slice(1).forEach(function (t) { ring.push([t, p0]); });
-        pts = ring.map(function (q) { return xyz(q[0], q[1]); });
-        side = pts.map(function (p) { return dot(p, D); });
-        if (Math.max.apply(null, side) <= 0) { continue; }
-        poly = [];
-        for (k = 0; k < pts.length; k++) {
-          a = pts[(k + pts.length - 1) % pts.length]; b = pts[k];
-          s = side[(k + pts.length - 1) % pts.length];
-          if ((s > 0) !== (side[k] > 0)) {
-            edge = s / (s - side[k]);
-            c = [a[0] + (b[0] - a[0]) * edge, a[1] + (b[1] - a[1]) * edge, a[2] + (b[2] - a[2]) * edge];
-            n = Math.sqrt(dot(c, c));
-            poly.push(flat([c[0] / n, c[1] / n, c[2] / n]));
-          }
-          poly.push(flat(side[k] > 0 ? b : push(b)));
-        }
-        out.push('<polygon class="' + (sign > 0 ? "fill-a" : "fill-ink") + '" fill-opacity="' +
-          (sign > 0 ? "0.55" : "0.3") + '" points="' + poly.join(" ") + '"/>');
+        cuts(t0, t1).forEach(function (tt) {
+          cuts(p0, p1).forEach(function (pp) {
+            var d = piece(tt[0], tt[1], pp[0], pp[1]);
+            if (d) { (sign > 0 ? pos : neg).push(d); }
+          });
+        });
       }
     }
+    if (pos.length) { out.push('<path class="fill-a" fill-opacity="0.55" d="' + pos.join(" ") + '"/>'); }
+    if (neg.length) { out.push('<path class="fill-ink" fill-opacity="0.3" d="' + neg.join(" ") + '"/>'); }
     function thin(run) {
       if (run.length > 1) { out.push('<polyline class="axis" points="' + run.join(" ") + '"/>'); }
     }

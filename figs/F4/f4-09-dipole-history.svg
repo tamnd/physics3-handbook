@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.46pt" height="139.98pt" viewBox="0 0 356.46 139.98">
 <!-- figure f4-09-dipole-history from figs/F4/f4-09-dipole-history.py, function history; fig:lgd-dipole-history -->
-<metadata id="m3-figure">{"name": "f4-09-dipole-history", "source": "figs/F4/f4-09-dipole-history.py", "function": "history", "labels": ["fig:lgd-dipole-history"], "sha256": "66ac8a022c66d3b8b9cbb883cf3b85ce33c89d907cb39a9a3242fcdb07ea2238", "alt": "(a) The field on the equator of the Earth's dipole against the year from 1900 to 2025, one dot every five years: it falls steadily from 32176 nanotesla to 29733, by 7.6 percent, a little faster in recent decades. (b) The tilt of the dipole axis from the axis of spin over the same years: nearly level near 11.4 to 11.5 degrees until a peak of 11.54 degrees in 1955, then falling ever faster to 9.21 degrees in 2025."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-dipole-history", "source": "figs/F4/f4-09-dipole-history.py", "function": "history", "labels": ["fig:lgd-dipole-history"], "sha256": "a783b61d62095eb7f20a01a9c7377c6d5a5387a343eb39b64796be2b474802e5", "alt": "(a) The field on the equator of the Earth's dipole against the year from 1900 to 2025, one dot every five years: it falls steadily from 32176 nanotesla to 29733, by 7.6 percent, a little faster in recent decades. (b) The tilt of the dipole axis from the axis of spin over the same years: nearly level near 11.4 to 11.5 degrees until a peak of 11.54 degrees in 1955, then falling ever faster to 9.21 degrees in 2025."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -233,11 +233,11 @@
 <use xlink:href="#glyph-2-7" x="36.649" y="26.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="107.648" y="94.231"/>
-<use xlink:href="#glyph-2-8" x="111.811" y="94.231"/>
-<use xlink:href="#glyph-2-5" x="115.974" y="94.231"/>
-<use xlink:href="#glyph-2-9" x="117.944" y="94.231"/>
-<use xlink:href="#glyph-2-3" x="122.107" y="94.231"/>
+<use xlink:href="#glyph-2-4" x="120.065" y="95.816"/>
+<use xlink:href="#glyph-2-8" x="124.228" y="95.816"/>
+<use xlink:href="#glyph-2-5" x="128.391" y="95.816"/>
+<use xlink:href="#glyph-2-9" x="130.361" y="95.816"/>
+<use xlink:href="#glyph-2-3" x="134.524" y="95.816"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="32.861" y="132.466"/>
@@ -381,10 +381,10 @@
 <use xlink:href="#glyph-2-11" x="265.013" y="29.235"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="307.433" y="94.891"/>
-<use xlink:href="#glyph-2-5" x="311.596" y="94.891"/>
-<use xlink:href="#glyph-2-4" x="313.565" y="94.891"/>
-<use xlink:href="#glyph-2-6" x="317.728" y="94.891"/>
+<use xlink:href="#glyph-2-8" x="317.768" y="96.448"/>
+<use xlink:href="#glyph-2-5" x="321.931" y="96.448"/>
+<use xlink:href="#glyph-2-4" x="323.901" y="96.448"/>
+<use xlink:href="#glyph-2-6" x="328.064" y="96.448"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="240.938" y="132.466"/>

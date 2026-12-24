@@ -1,7 +1,7 @@
 """F4, Chapter 9, fig:lgd-harmonic. The real spherical harmonic l = 3, m = 2 of eq:lgd-general.
 
 (a) S_3^2(cos theta) cos(2 phi) on the unit sphere in the orthographic view from latitude 20 degrees and east
-longitude 15 degrees, by harmonic() of _f4_09: the patches where it is positive are filled with a tint of accent,
+longitude 15 degrees, by harmonic() of _f4_09b: the patches where it is positive are filled with a tint of accent,
 the negative ones with grey, and the nodal lines are thin ink lines, the equator and the two great circles through
 the poles at phi = 45 and 135 degrees. The rim is an ink circle. (b) The factor in latitude, the Schmidt function
 S_3^2 = (1/60)^(1/2) P_3^2 = 1.936 sin^2(theta) cos(theta) of eq:lgd-schmidt (asserted against schmidt() of _f4_09),
@@ -12,7 +12,8 @@ against theta from 0 to 180 degrees: zero at both poles and at 90 degrees, large
 import math
 
 import numpy as np
-from _f4_09 import harmonic, schmidt
+from _f4_09 import schmidt
+from _f4_09b import harmonic
 
 from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph

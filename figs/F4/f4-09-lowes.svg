@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.75pt" height="140.81pt" viewBox="0 0 350.75 140.81">
 <!-- figure f4-09-lowes from figs/F4/f4-09-lowes.py, function lowes; fig:lgd-lowes -->
-<metadata id="m3-figure">{"name": "f4-09-lowes", "source": "figs/F4/f4-09-lowes.py", "function": "lowes", "labels": ["fig:lgd-lowes"], "sha256": "411483ed38f2a2255be65c5f25370d9b0f6b87451dc4c3ab7f1965ccad463124", "alt": "Two plots of the power of the Earth's field in each degree n from 1 to 13, on a logarithmic scale. (a) At the ground: the highlighted dipole is near 2 times 10 to the 9 nanotesla squared, and the higher degrees fall almost on a straight line down to about 100 at n = 13. (b) The same powers carried down to the top of the core: from n = 2 on the dots lie in a level band between about 5 times 10 to the 9 and 2 times 10 to the 10, and only the dipole stands above it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-lowes", "source": "figs/F4/f4-09-lowes.py", "function": "lowes", "labels": ["fig:lgd-lowes"], "sha256": "f3abeb0be842938fb5a814e2294db82c33fe71a5fcbc150fa9f1fb4d75577ab4", "alt": "Two plots of the power of the Earth's field in each degree n from 1 to 13, on a logarithmic scale. (a) At the ground: the highlighted dipole is near 2 times 10 to the 9 nanotesla squared, and the higher degrees fall almost on a straight line down to about 100 at n = 13. (b) The same powers carried down to the top of the core: from n = 2 on the dots lie in a level band between about 5 times 10 to the 9 and 2 times 10 to the 10, and only the dipole stands above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

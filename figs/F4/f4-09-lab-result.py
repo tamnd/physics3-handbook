@@ -2,7 +2,7 @@
 
 The sample readings of the lab (a sample made from the model, not a measurement): A (2.0, 36.7, -20.2), B (4.0,
 -39.7, -20.0), C (4.2, 36.5, 29.6) microtesla give by eq:lgd-lab-flips X = (yA - yB)/2 = 38.2, Y = (xA - xB)/2 =
--1.0 and Z = (zC - zA)/2 = 24.9, so H = 38.21 and F = 45.61 (asserted). The model is at_place() of _f4_09 at the
+-1.0 and Z = (zC - zA)/2 = 24.9, so H = 38.21 and F = 45.61 (asserted). The model is at_place() of _f4_09b at the
 epoch 2026.9, at 21.03 N, 105.85 E on the WGS84 ellipsoid: to degree 13, H = 38.79, Z = 24.17, F = 45.70; the dipole
 only (degree 1), H = 29.05, Z = 12.03, F = 31.44 (asserted). One row each for H, Z and F against microtesla from 0 to
 50: the sample is a dot with a bar of +-0.7, the model to degree 13 an accent diamond, the dipole an open circle.
@@ -10,7 +10,7 @@ only (degree 1), H = 29.05, Z = 12.03, F = 31.44 (asserted). One row each for H,
 
 import math
 
-from _f4_09 import at_epoch, at_place
+from _f4_09b import at_epoch, at_place
 
 from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph

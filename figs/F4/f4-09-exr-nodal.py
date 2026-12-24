@@ -1,7 +1,8 @@
 """F4, Chapter 9, fig:lgd-exr-nodal. The five real spherical harmonics of degree 4, in a mixed order, for exr:lgd-nodal.
 
-Each sphere is S_4^m(cos theta) cos(m phi) drawn by harmonic() of _f4_09 in the view of fig:lgd-harmonic (latitude
-20 degrees, east longitude 15 degrees): positive patches in a tint of accent, negative ones grey, the nodal lines thin.
+Each sphere is S_4^m(cos theta) cos(m phi) drawn by harmonic() of _f4_09b from latitude 20 degrees and east longitude
+15 degrees (45 degrees for m = 1, so that its nodal meridian is not on the rim): positive patches in a tint of
+accent, negative ones grey, the nodal lines thin.
 From left to right the orders are m = 2, 4, 0, 3, 1, labelled (a) to (e); the exercise asks the reader to find them.
 The patches number l + 1 = 5 for m = 0 and 2m(l - m + 1) for m >= 1: 8, 12, 12 and 8 (asserted from the zeros).
 """
@@ -9,7 +10,7 @@ The patches number l + 1 = 5 for m = 0 and 2m(l - m + 1) for m >= 1: 8, 12, 12 a
 import math
 
 import numpy as np
-from _f4_09 import harmonic, nodes_theta
+from _f4_09b import harmonic, nodes_theta
 
 from phb.figlib import FULL, figure, style, tint
 
