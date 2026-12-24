@@ -18,7 +18,7 @@ F_z = \mu_z\,\frac{\partial B_z}{\partial z}.
 $$ {#eq:stg-force-z}
 A field cannot change along $z$ only. Magnetic field lines never begin or end, so $\nabla\cdot\mathbf{B} = 0$ and $\partial B_x/\partial x + \partial B_y/\partial y = -\partial B_z/\partial z$. The field also changes sideways, but those changes push on $\mu_x$ and $\mu_y$, and the precession averages them away. The force depends on the component of the moment along the field and on the gradient $G = \partial B_z/\partial z$, and on nothing else. @fig:stg-dipole-gradient shows the two extreme cases.
 
-::: figure fig:stg-dipole-gradient {fig=q1-10-dipole-gradient width=0.85 alt="Two panels. Each shows field lines that come up from the bottom and crowd together towards the top, so the field is stronger higher up. Panel a, moment up: a small arrow labelled mu points up, and a thick arrow labelled F points up from it. Panel b, moment down: the small arrow points down, and the thick arrow F points down. An axis arrow labelled z points up beside the panels."}
+::: figure fig:stg-dipole-gradient {fig=q1-10-dipole-gradient width=0.93 alt="Two panels. Each shows field lines that come up from the bottom and crowd together towards the top, so the field is stronger higher up. Panel a, moment up: a small arrow labelled mu points up, and a thick arrow labelled F points up from it. Panel b, moment down: the small arrow points down, and the thick arrow F points down. An axis arrow labelled z points up beside the panels."}
 A small magnet in a field that grows upwards. (a) A moment along the field moves up, towards the stronger field. (b) A moment against the field moves down. The force is $F_z = \mu_z G$, @eq:stg-force-z.
 :::
 

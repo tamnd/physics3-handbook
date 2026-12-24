@@ -1,7 +1,7 @@
 ---
 title: Lực trong từ trường không đều
 source: content/Q1-modern-physics/10-space-quantization/02-stg-gradient.md
-source_hash: "d0161a45"
+source_hash: "203c7e08"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nam châm có mômen từ cố định $\boldsymbol{\mu}$ thì có năng lượn
 $$
 \mathbf{F} = \nabla(\boldsymbol{\mu}\cdot\mathbf{B}).
 $$ {#eq:stg-force}
-Quy tắc này cần hai điều kiện. Mômen từ phải giữ nguyên độ lớn và hướng khi nam châm chuyển động. Nam châm cũng phải nhỏ so với khoảng cách mà trên đó từ trường thay đổi. Nguyên tử rộng một phần mười nanomét, còn từ trường thay đổi trên một phần mười milimét. Điều kiện thứ hai được thoả với hệ số một triệu. Trong từ trường đều, gradient bằng không và lực cũng bằng không, như với kim la bàn.
+Quy tắc này cần hai điều kiện. Mômen từ phải giữ nguyên độ lớn và hướng khi nam châm chuyển động. Nam châm cũng phải nhỏ so với khoảng cách mà trên đó từ trường thay đổi. Nguyên tử rộng một phần mười nanômét, còn từ trường thay đổi trên một phần mười milimét. Điều kiện thứ hai được thoả với hệ số một triệu. Trong từ trường đều, gradient bằng không và lực cũng bằng không, như với kim la bàn.
 
 Trong nam châm của Gerlach và Stern, từ trường chủ yếu hướng theo một phương, trục $z$, và độ lớn của nó thay đổi nhanh nhất dọc theo $z$. Khi đó @eq:stg-force cho $F_z$ ba số hạng, mỗi số hạng ứng với một thành phần của $\boldsymbol{\mu}$. Mômen từ tuế sai quanh từ trường (@sec:stg-atomic-magnets), nên $\mu_x$ và $\mu_y$ quay nhiều vòng trong lúc nguyên tử bay. Nguyên tử ở trong nam châm khoảng $\qty{5e-5}{s}$, nên trong từ trường một tesla, mômen từ quỹ đạo quay khoảng $8 \times 10^5$ vòng. Các số hạng chứa $\mu_x$ và $\mu_y$ có trung bình bằng không, chỉ còn lại $\mu_z$:
 $$
@@ -22,7 +22,7 @@ F_z = \mu_z\,\frac{\partial B_z}{\partial z}.
 $$ {#eq:stg-force-z}
 Từ trường không thể chỉ thay đổi dọc theo $z$. Đường sức từ không bao giờ bắt đầu hay kết thúc, nên $\nabla\cdot\mathbf{B} = 0$ và $\partial B_x/\partial x + \partial B_y/\partial y = -\partial B_z/\partial z$. Từ trường cũng thay đổi theo phương ngang, nhưng các thay đổi ấy tác dụng lên $\mu_x$ và $\mu_y$, và chuyển động tuế sai làm chúng triệt tiêu khi lấy trung bình. Lực chỉ phụ thuộc vào thành phần của mômen từ dọc theo từ trường và vào gradient $G = \partial B_z/\partial z$. @fig:stg-dipole-gradient cho thấy hai trường hợp cực biên.
 
-::: figure fig:stg-dipole-gradient {fig=q1-10-dipole-gradient width=0.85}
+::: figure fig:stg-dipole-gradient {fig=q1-10-dipole-gradient width=0.93}
 Nam châm nhỏ trong từ trường tăng dần lên phía trên. (a) Mômen hướng theo từ trường đi lên, về phía từ trường mạnh hơn. (b) Mômen hướng ngược từ trường đi xuống. Lực là $F_z = \mu_z G$, @eq:stg-force-z.
 :::
 

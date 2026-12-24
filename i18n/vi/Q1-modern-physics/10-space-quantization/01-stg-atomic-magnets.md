@@ -44,7 +44,7 @@ với giá trị CODATA 2022 [@mohr2025]. Jun trên tesla cũng là đơn vị a
 ::: example ex:stg-bohr-orbit (Quỹ đạo thứ nhất của hiđrô coi như một vòng dòng điện)
 Trên quỹ đạo thứ nhất của Bohr, electron chuyển động với tốc độ $v_1 = \qty{2.188e6}{m/s}$ trên đường tròn bán kính $a_0 = \qty{5.29177e-11}{m}$ (@eq:bhr-speed, @eq:bhr-radius). Tìm dòng điện, diện tích và mômen từ.
 
-Mỗi vòng mất $2\pi a_0/v_1 = \qty{1.520e-16}{s}$, nên dòng điện là $I = e/(\qty{1.520e-16}{s}) = \qty{1.054}{mA}$. Diện tích là $\pi a_0^2 = \qty{8.797e-21}{m^2}$. Mômen từ là $IA = \qty{9.274e-24}{A.m^2}$, đúng một magneton Bohr, như phải thế khi $L = \hbar$. Một dòng điện cỡ miliampe chạy quanh một vòng rộng một phần mười nanomét.
+Mỗi vòng mất $2\pi a_0/v_1 = \qty{1.520e-16}{s}$, nên dòng điện là $I = e/(\qty{1.520e-16}{s}) = \qty{1.054}{mA}$. Diện tích là $\pi a_0^2 = \qty{8.797e-21}{m^2}$. Mômen từ là $IA = \qty{9.274e-24}{A.m^2}$, đúng một magneton Bohr, như phải thế khi $L = \hbar$. Một dòng điện cỡ miliampe chạy quanh một vòng rộng một phần mười nanômét.
 :::
 
 Từ trường một tesla giữ một nam châm như vậy chặt đến đâu? Năng lượng của mômen từ trong từ trường là $U = -\boldsymbol{\mu}\cdot\mathbf{B}$ (@eq:mag-dipole-energy). Hiệu năng lượng giữa mômen hướng theo từ trường và mômen hướng ngược lại là $2\mu B$.
