@@ -157,6 +157,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number of steps'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the number of fringes that pass; the expected shift of Michelson and Morley'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -666,6 +669,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmittance, and its values for s and p light'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the temperature of the rod'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -1084,6 +1090,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the mass of the bucket and its water in the lab
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the order of a fringe'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -3025,6 +3034,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the polar angle around the nucleus'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the angle between an arm and the motion'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -4795,6 +4807,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: how far the plug is pushed in
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the move of a mirror'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -8536,3 +8551,8 @@ symbols:
     macro: '\Delta s'
     meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
+  # E3 Optics, chapter 7
+  - latex: '\theta_p'
+    macro: '\theta_p'
+    meaning: 'the angle of the $p$-th bright ring from the centre'
+    volume: E3

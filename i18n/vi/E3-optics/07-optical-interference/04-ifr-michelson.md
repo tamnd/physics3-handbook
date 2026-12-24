@@ -53,7 +53,7 @@ Giao thoa kế Michelson được chiếu bằng laser heli-neon \qty{632.8}{nm}
 *Ước lượng.* Nửa bước sóng vào khoảng \qty{0.3}{\micro m}, và \qty{10}{\micro m} chứa khoảng 30 bước như vậy.
 
 *Lời giải.* @eq:ifr-count cho
-$$ N = \frac{2x}{\lambda} = \frac{2 \times \qty{10.0e-6}{m}}{\qty{632.8e-9}{m}} = 31{,}6 . $$
+$$ N = \frac{2x}{\lambda} = \frac{2 \times \qty{10.0e-6}{m}}{\qty{632.8e-9}{m}} = 31.6 . $$
 Vậy 31 vân trọn vẹn đi qua tâm, và tâm dừng ở 0,6 quãng tới vân kế tiếp. Nếu chỉ đếm vân trọn vẹn, mỗi lần đếm xác định độ dịch trong phạm vi nửa vân, tức \qty{0.16}{\micro m}.
 
 *Kiểm tra.* Độ dịch bằng một phần năm mươi bề dày sợi tóc, và số vân đủ nhỏ để đếm bằng mắt. Độ dịch \qty{1}{mm} cho 3161 vân, nên các độ dịch dài cần cảm biến ánh sáng và bộ đếm.
@@ -65,7 +65,7 @@ Giao thoa kế Michelson lớn nhất là các máy dò sóng hấp dẫn. Mỗi
 
 ## Vân ánh sáng trắng
 
-Làm sao tìm được vị trí hai nhánh bằng nhau? Ánh sáng đơn sắc cho cùng các vân tròn với mọi $d$ trong phạm vi độ dài kết hợp của nó, nên không phân biệt được. Ánh sáng trắng thì làm được. Độ dài kết hợp của nó chỉ khoảng một micrÃ´mÃ©t (@sec:ifr-two-beams), nên nó chỉ tạo vân ở chỗ $d$ cách không trong phạm vi khoảng một micrÃ´mÃ©t. Ở đó các vân có màu, với một vân tối hoặc sáng ở giữa, nơi đường đi bằng nhau với mọi màu.
+Làm sao tìm được vị trí hai nhánh bằng nhau? Ánh sáng đơn sắc cho cùng các vân tròn với mọi $d$ trong phạm vi độ dài kết hợp của nó, nên không phân biệt được. Ánh sáng trắng thì làm được. Độ dài kết hợp của nó chỉ khoảng một micrômét (@sec:ifr-two-beams), nên nó chỉ tạo vân ở chỗ $d$ cách không trong phạm vi khoảng một micrômét. Ở đó các vân có màu, với một vân tối hoặc sáng ở giữa, nơi đường đi bằng nhau với mọi màu.
 
 Ở đây bản bù trở nên quan trọng. Thủy tinh có chiết suất khác nhau với mỗi màu, nên một đường đi qua thủy tinh là quang lộ khác nhau với mỗi màu. Không có C, hai nhánh chỉ bằng nhau với từng màu một, và vân ánh sáng trắng bị nhòe. Có C, cả hai chùm đi qua cùng một lượng thủy tinh, và một vị trí của M2 làm đường đi bằng nhau với mọi màu.
 

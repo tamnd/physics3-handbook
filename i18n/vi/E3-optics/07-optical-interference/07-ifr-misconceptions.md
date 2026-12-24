@@ -21,7 +21,7 @@ Dung dịch xà phòng và dầu đều trong suốt, vậy mà màng của chú
 :::
 
 ::: misconception mis:ifr-thick-bright (Màng dày hơn cho màu tươi hơn)
-Màu tươi nhất đến từ màng mỏng nhất, dày vài trăm nanÃ´mÃ©t. Trong màng dày hơn, nhiều bước sóng cùng phản xạ mạnh, nên màu của chúng trộn lại thành trắng. Khi dày trên khoảng \qty{1}{\micro m}, màng xà phòng trông trắng nhạt (@sec:ifr-films). Độ dài kết hợp của ánh sáng trắng, khoảng một micrÃ´mÃ©t, cũng đặt giới hạn. Hai lần phản xạ thôi giao thoa khi hiệu đường đi vượt quá nó (@sec:ifr-two-beams).
+Màu tươi nhất đến từ màng mỏng nhất, dày vài trăm nanômét. Trong màng dày hơn, nhiều bước sóng cùng phản xạ mạnh, nên màu của chúng trộn lại thành trắng. Khi dày trên khoảng \qty{1}{\micro m}, màng xà phòng trông trắng nhạt (@sec:ifr-films). Độ dài kết hợp của ánh sáng trắng, khoảng một micrômét, cũng đặt giới hạn. Hai lần phản xạ thôi giao thoa khi hiệu đường đi vượt quá nó (@sec:ifr-two-beams).
 :::
 
 ::: misconception mis:ifr-michelson-lambda (Giao thoa kế Michelson đo trực tiếp bước sóng)

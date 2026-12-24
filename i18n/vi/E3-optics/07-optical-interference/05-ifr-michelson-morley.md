@@ -35,7 +35,7 @@ Michelson và Morley gấp mỗi nhánh bằng gương tới độ dài $L = \qt
 *Ước lượng.* Ở đây $\beta^2 = 10^{-8}$, và $10^{-8}$ của $2 \times 10^7$ bước sóng là 0,2 bước sóng. Quay dụng cụ làm con số này gấp đôi.
 
 *Lời giải.* Bước sóng là $\lambda = \qty{11}{m}/(2 \times 10^7) = \qty{550}{nm}$. @eq:ifr-mm-shift cho
-$$ N = \frac{2 \times \qty{11}{m} \times 10^{-8}}{\qty{550e-9}{m}} = 0{,}40 . $$
+$$ N = \frac{2 \times \qty{11}{m} \times 10^{-8}}{\qty{550e-9}{m}} = 0.40 . $$
 Hiệu đường đi ở mỗi vị trí là $L\beta^2 = \qty{110}{nm}$, bằng một phần năm bước sóng.
 
 *Kiểm tra.* Với $v = \qty{29.8}{km/s}$, $\beta = 0{,}994 \times 10^{-4}$ và $N = 0{,}395$, như nhau tới hai chữ số. Trong dụng cụ đầu tiên năm 1881, Michelson có các nhánh dài 2 triệu bước sóng, và độ dịch chỉ là 0,04 vân.

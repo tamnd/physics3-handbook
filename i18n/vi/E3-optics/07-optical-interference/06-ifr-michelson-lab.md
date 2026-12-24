@@ -34,7 +34,7 @@ Nhôm có $\alpha = \qty{23.1e-6}{K^{-1}}$ gần nhiệt độ phòng [@haynes20
 *Các bước.*
 
 1. Đặt tấm ván lên bàn vững trong phòng yên tĩnh, tránh gió lùa và xa cốc nước. Kẹp đầu xa của thanh vào tấm ván, với gương của thanh quay về phía BS làm M1.
-2. Dùng thước làm hai nhánh bằng nhau trong phạm vi một hai centimet. Bật laser và chiếu vào BS, thấp hơn tầm mắt.
+2. Dùng thước làm hai nhánh bằng nhau trong phạm vi một hai xentimét. Bật laser và chiếu vào BS, thấp hơn tầm mắt.
 3. Chưa đặt thấu kính, chỉnh nghiêng M1 và M2 cho tới khi hai đốm sáng trên tấm bìa trùng nhau. Sau đó đặt thấu kính trước laser. Các vân tròn hiện ra trên tấm bìa; chỉnh nghiêng M2 một chút cho tới khi thấy tâm của chúng.
 4. Mở phép đo *Light* của phyphox, và giữ điện thoại sao cho cảm biến ánh sáng ở tâm các vân tròn. Dán cố định điện thoại.
 5. Với phần 1, bắt đầu ghi, và vặn vít chậm theo một chiều 20 vạch chia. Dừng lại, ghi số đọc của vít, và đếm các đỉnh trên đồ thị. Tiếp tục theo từng bước 20 vạch chia tới 100 vạch chia, luôn theo cùng một chiều, để độ rơ của vít không ảnh hưởng.
@@ -56,7 +56,7 @@ Laser là bút đỏ loại 2, dưới 1 mW. Không bao giờ nhìn vào chùm t
 
 : Số vân mô phỏng với các độ dịch của vít, tính từ đầu lần đo. {#tbl:ifr-lab-screw}
 
-Đường thẳng qua gốc tọa độ khớp với các số vân của @tbl:ifr-lab-screw có hệ số góc $3{,}068$ vân trên micrÃ´mÃ©t. Các số vân tản mát quanh nó dưới một vân. Vậy $\lambda = 2/(\qty{3.068}{\micro m^{-1}}) = \qty{651.9}{nm}$ (@fig:ifr-lab-count (a)). Độ tản mát chỉ cho sai số \qty{0.9}{nm}. Vít là điểm yếu: đọc tới nửa vạch chia và bước ren biết tới 1 phần trăm cho $\lambda = (652 \pm 7)\ \mathrm{nm}$. Bút laser đỏ được bán với bước sóng 635 tới \qty{660}{nm}, và nhãn của chiếc này ghi \qty{650}{nm}.
+Đường thẳng qua gốc tọa độ khớp với các số vân của @tbl:ifr-lab-screw có hệ số góc $3{,}068$ vân trên micrômét. Các số vân tản mát quanh nó dưới một vân. Vậy $\lambda = 2/(\qty{3.068}{\micro m^{-1}}) = \qty{651.9}{nm}$ (@fig:ifr-lab-count (a)). Độ tản mát chỉ cho sai số \qty{0.9}{nm}. Vít là điểm yếu: đọc tới nửa vạch chia và bước ren biết tới 1 phần trăm cho $\lambda = (652 \pm 7)\ \mathrm{nm}$. Bút laser đỏ được bán với bước sóng 635 tới \qty{660}{nm}, và nhãn của chiếc này ghi \qty{650}{nm}.
 
 | $T$ (°C) | 50 | 47 | 44 | 41 | 38 | 35 | 32 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

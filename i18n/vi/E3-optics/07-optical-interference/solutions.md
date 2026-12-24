@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/07-optical-interference/solutions.md
-source_hash: "66524059"
+source_hash: "b4a1a298"
 translator: agent
 reviewed_by: ""
 ---
@@ -317,7 +317,7 @@ Thay sự phản xạ bằng ảnh của chảo ăng-ten dưới mặt biển. S
 ::: solution exr:ifr-lab-air
 (a) Viết $n - 1 = k/T$. Khi đó $\mathrm{d}n/\mathrm{d}T = -k/T^2 = -(n - 1)/T = -2{,}72 \times 10^{-4}/\qty{293}{K} = \qty{-0.93e-6}{K^{-1}}$.
 
-(b) Chiết suất của không khí ấm giảm $5 \times 0{,}93 \times 10^{-6} = 4{,}6 \times 10^{-6}$. Ánh sáng đi qua đoạn \qty{10}{cm} hai lần, nên quang lộ thay đổi $2 \times \qty{0.10}{m} \times 4{,}6 \times 10^{-6} = \qty{0.93}{\micro m}$. Lượng này bằng $\qty{0.93}{\micro m}/\qty{0.652}{\micro m} = 1{,}4$ vân.
+(b) Chiết suất của không khí ấm giảm $5 \times 0{,}93 \times 10^{-6} = 4{,}64 \times 10^{-6}$. Ánh sáng đi qua đoạn \qty{10}{cm} hai lần, nên quang lộ thay đổi $2 \times \qty{0.10}{m} \times 4{,}64 \times 10^{-6} = \qty{0.93}{\micro m}$. Lượng này bằng $\qty{0.93}{\micro m}/\qty{0.652}{\micro m} = 1{,}4$ vân.
 
 (c) Thanh cho 127 vân khi nguội từ 50 xuống \qty{32}{°C}. 1,4 vân của không khí bằng khoảng 1 phần trăm số này, lớn ngang sai số do bước sóng. Vậy ở mức này không khí ấm có đáng kể, và để thanh nguội chậm với tấm chắn quanh thanh giữ cho sai số nhỏ.
 :::

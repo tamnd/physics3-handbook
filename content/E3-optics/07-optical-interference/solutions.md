@@ -313,7 +313,7 @@ The phase difference is $2\pi$ times the path difference divided by $\lambda$, a
 ::: solution exr:ifr-lab-air
 (a) Write $n - 1 = k/T$. Then $\mathrm{d}n/\mathrm{d}T = -k/T^2 = -(n - 1)/T = -2.72 \times 10^{-4}/\qty{293}{K} = \qty{-0.93e-6}{K^{-1}}$.
 
-(b) The index of the warm air falls by $5 \times 0.93 \times 10^{-6} = 4.6 \times 10^{-6}$. The light crosses the \qty{10}{cm} twice, so the optical path changes by $2 \times \qty{0.10}{m} \times 4.6 \times 10^{-6} = \qty{0.93}{\micro m}$. This is $\qty{0.93}{\micro m}/\qty{0.652}{\micro m} = 1.4$ fringes.
+(b) The index of the warm air falls by $5 \times 0.93 \times 10^{-6} = 4.64 \times 10^{-6}$. The light crosses the \qty{10}{cm} twice, so the optical path changes by $2 \times \qty{0.10}{m} \times 4.64 \times 10^{-6} = \qty{0.93}{\micro m}$. This is $\qty{0.93}{\micro m}/\qty{0.652}{\micro m} = 1.4$ fringes.
 
 (c) The rod gives 127 fringes as it cools from 50 to \qty{32}{°C}. The 1.4 fringes of the air are about 1 percent of this, as large as the error from the wavelength. So the warm air matters at this level, and a slow cooling with a shield round the rod keeps it small.
 :::
