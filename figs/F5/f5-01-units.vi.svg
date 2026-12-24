@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.46pt" height="125.96pt" viewBox="0 0 371.46 125.96">
 <!-- figure f5-01-units from figs/F5/f5-01-units.py, function units; fig:gop-units -->
-<metadata id="m3-figure">{"name": "f5-01-units", "source": "figs/F5/f5-01-units.py", "function": "units", "labels": ["fig:gop-units"], "sha256": "c0904a1dbcbd778d3182e3b18b13af039c0628d408e200abfd6e12b47b850098", "sidecar": "dcf58f2ad9c6a79fdebd0a530f89e29cdc2826739ac74cbd77d4fe6baf384680", "alt": "Two horizontal bars over a scale in newton seconds from 0 to 5. The upper bar, labelled 1 lbf s, reaches 4.448. Above it a second scale in pound-force seconds marks 0, 0.5 and 1, with 1 above the end of the bar. The lower bar, labelled read as 1 N s, reaches 1, about a quarter of the upper one."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-units", "source": "figs/F5/f5-01-units.py", "function": "units", "labels": ["fig:gop-units"], "sha256": "c0904a1dbcbd778d3182e3b18b13af039c0628d408e200abfd6e12b47b850098", "sidecar": "ecf0a91bdbb1a0455abd36d40ca6d6251f9d72bb92c358bc2af6765673d9548c", "alt": "Two horizontal bars over a scale in newton seconds from 0 to 5. The upper bar, labelled 1 lbf s, reaches 4.448. Above it a second scale in pound-force seconds marks 0, 0.5 and 1, with 1 above the end of the bar. The lower bar, labelled read as 1 N s, reaches 1, about a quarter of the upper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
