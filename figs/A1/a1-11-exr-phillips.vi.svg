@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.61pt" height="179.92pt" viewBox="0 0 234.61 179.92">
 <!-- figure a1-11-exr-phillips from figs/A1/a1-11-exr-phillips.py, function plot; fig:hub-exr-phillips -->
-<metadata id="m3-figure">{"name": "a1-11-exr-phillips", "source": "figs/A1/a1-11-exr-phillips.py", "function": "plot", "labels": ["fig:hub-exr-phillips"], "sha256": "f862ea13456b48d60bda9a521d4225f4041f4f05f34d425f575c4d7a2af735c3", "sidecar": "323da9bf06efa30f108253c8d483db1d6ee35623561f2362b9610ff5d2f24626", "alt": "A graph of the peak absolute magnitude in blue light, from minus 19.4 at the top to minus 18.4 at the bottom, against the decline in 15 days from 0.7 to 1.7 magnitudes, with a grid. Eleven dots between decline 0.83 and 1.39 scatter about a straight line that falls to the right, from minus 19.18 at 0.7 to minus 18.59 at 1.7: the supernovae that fade faster are fainter."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-exr-phillips", "source": "figs/A1/a1-11-exr-phillips.py", "function": "plot", "labels": ["fig:hub-exr-phillips"], "sha256": "28b2af276a1ce866fb633340ac4bb903eb080d1a3f00062bfe863e6494a2576c", "sidecar": "323da9bf06efa30f108253c8d483db1d6ee35623561f2362b9610ff5d2f24626", "alt": "A graph of the peak absolute magnitude in blue light, from minus 19.4 at the top to minus 18.4 at the bottom, against the decline in 15 days from 0.7 to 1.7 magnitudes, with a grid. Eleven dots between decline 0.83 and 1.39 scatter about a straight line that falls to the right, from minus 19.18 at 0.7 to minus 18.59 at 1.7: the supernovae that fade faster are fainter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

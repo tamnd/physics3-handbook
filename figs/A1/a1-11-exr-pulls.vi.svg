@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.88pt" height="163.19pt" viewBox="0 0 300.88 163.19">
 <!-- figure a1-11-exr-pulls from figs/A1/a1-11-exr-pulls.py, function plot; fig:hub-exr-pulls -->
-<metadata id="m3-figure">{"name": "a1-11-exr-pulls", "source": "figs/A1/a1-11-exr-pulls.py", "function": "plot", "labels": ["fig:hub-exr-pulls"], "sha256": "40ba1427e40b35656c6e65c7e8374983f089dbdd87c18d05e5754b00ee0cf42e", "sidecar": "188ed551a71230c569f4f6699472080ae554ba0dc6753cd4538542637b6ee922", "alt": "A histogram of 988 pulls in bins of 0.5, from minus 4 to plus 7, with a smooth bell curve over it. The bars rise to a peak of 219 just below zero and fall on both sides, close to the curve, which peaks near 197. Low bars go on to the right beyond 3, out to a last galaxy near 7, where the curve is already at zero."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-exr-pulls", "source": "figs/A1/a1-11-exr-pulls.py", "function": "plot", "labels": ["fig:hub-exr-pulls"], "sha256": "2fff9a2a83d59c362cad4784c78901f39f27606d3b79de35af263b70b54436e0", "sidecar": "188ed551a71230c569f4f6699472080ae554ba0dc6753cd4538542637b6ee922", "alt": "A histogram of 988 pulls in bins of 0.5, from minus 4 to plus 7, with a smooth bell curve over it. The bars rise to a peak of 219 just below zero and fall on both sides, close to the curve, which peaks near 197. Low bars go on to the right beyond 3, out to a last galaxy near 7, where the curve is already at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

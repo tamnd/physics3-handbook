@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.46pt" height="178.8pt" viewBox="0 0 302.46 178.8">
 <!-- figure a1-11-modern-law from figs/A1/a1-11-modern-law.py, function plot; fig:hub-modern-law -->
-<metadata id="m3-figure">{"name": "a1-11-modern-law", "source": "figs/A1/a1-11-modern-law.py", "function": "plot", "labels": ["fig:hub-modern-law"], "sha256": "869b0212965210c9016ffbbad86e0cf0479a8a57e92adf9ac3d2aa6b9666699c", "alt": "A graph of velocity, from 0 to 30 000 kilometres per second, against distance from 0 to 400 megaparsecs. About a thousand small dots with short horizontal error bars form a narrow band that rises from the origin to the upper right. The band is densest below 150 megaparsecs and thins out beyond 300. A straight line from the origin with a slope of 73 runs through the middle of the band, reaching 29 000 kilometres per second at 400 megaparsecs."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-modern-law", "source": "figs/A1/a1-11-modern-law.py", "function": "plot", "labels": ["fig:hub-modern-law"], "sha256": "e1254ac4c3deaadb679d102b62b67d199b6c0eeaeb2ba4630e82f9bb64cecdcf", "alt": "A graph of velocity, from 0 to 30 000 kilometres per second, against distance from 0 to 400 megaparsecs. About a thousand small dots with short horizontal error bars form a narrow band that rises from the origin to the upper right. The band is densest below 150 megaparsecs and thins out beyond 300. A straight line from the origin with a slope of 73 runs through the middle of the band, reaching 29 000 kilometres per second at 400 megaparsecs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

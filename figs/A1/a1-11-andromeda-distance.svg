@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.73pt" height="129.17pt" viewBox="0 0 297.73 129.17">
 <!-- figure a1-11-andromeda-distance from figs/A1/a1-11-andromeda-distance.py, function distances; fig:hub-distances -->
-<metadata id="m3-figure">{"name": "a1-11-andromeda-distance", "source": "figs/A1/a1-11-andromeda-distance.py", "function": "distances", "labels": ["fig:hub-distances"], "sha256": "36baad6cbb2d03cf66fa58a47192df0045138d2c2daf9bb07d5950681c30ef34", "alt": "A bar chart of four distances of the Andromeda Galaxy, in kiloparsecs on a scale from 0 to 900. From the top: Öpik 1922, 450; Hubble 1929, 275, the shortest; this chapter, 817; McConnachie 2012, 783, with a small error bar of 25. The last two bars are nearly equal, and almost three times as long as Hubble's."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-andromeda-distance", "source": "figs/A1/a1-11-andromeda-distance.py", "function": "distances", "labels": ["fig:hub-distances"], "sha256": "c4d4253ba59cda63dfd48b789a299c8a5ade19066e3e056a974d7a2e7605af1e", "alt": "A bar chart of four distances of the Andromeda Galaxy, in kiloparsecs on a scale from 0 to 900. From the top: Öpik 1922, 450; Hubble 1929, 275, the shortest; this chapter, 817; McConnachie 2012, 783, with a small error bar of 25. The last two bars are nearly equal, and almost three times as long as Hubble's."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
