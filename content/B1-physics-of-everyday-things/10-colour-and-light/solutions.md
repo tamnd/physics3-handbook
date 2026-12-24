@@ -29,6 +29,18 @@ title: Solutions
 3. By @eq:col-critical, $\sin\theta_\mathrm{c} = 1/1.50 = 0.667$, so $\theta_\mathrm{c} = 41.8^\circ$. That is smaller than the $48.6^\circ$ of water, since glass has the larger index.
 :::
 
+::: answer chk:col-rainbow
+1. At $b = 1$, $\theta_\mathrm{i} = 90^\circ$ and $\sin\theta_\mathrm{r} = 1/1.333 = 0.7502$, so $\theta_\mathrm{r} = 48.61^\circ$. By @eq:col-deviation, $D = 180^\circ + 180^\circ - 4 \times 48.61^\circ = 165.56^\circ$. The ray leaves at $\qty{14.4}{°}$ from the direction back toward the Sun.
+2. The antisolar point lies $\qty{30}{°}$ below the horizon. The top of the bow stands $\qty{42.1}{°} - \qty{30}{°} = \qty{12.1}{°}$ above it.
+3. On the inside, since the turning of two reflections has a least value and red has the smallest. Part of the light leaves the drop at each reflection, so after two reflections less is left than after one.
+:::
+
+::: answer chk:col-screens
+1. Cyan, a blue-green.
+2. A mix of three lights lies inside their triangle on the chart of @fig:col-gamut. The pure line at $\qty{500}{nm}$ lies on the curved edge far outside the side of the triangle from $\qty{530}{nm}$ to $\qty{465}{nm}$.
+3. Yellow and magenta. Yellow takes away blue and magenta takes away green, so only red is left.
+:::
+
 ## Problems
 
 ::: answer exr:col-octave
@@ -202,4 +214,119 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 (b) Water has $\qty{48.6}{°}$, so the critical angle of diamond is half as large.
 
 (c) Light inside a diamond can leave only if it meets a face within $\qty{24.4}{°}$ of the normal. Most rays meet the back faces at larger angles and are reflected. The faces of a cut diamond are set so that these rays bounce back to the top and leave there, close to the normal. So a diamond sends much of the light that enters it back toward the viewer, and it sparkles.
+:::
+
+::: answer exr:col-two-rays
+(a) $\qty{162.9}{°}$ and $\qty{138.7}{°}$. (b) $\qty{17.1}{°}$ and $\qty{41.3}{°}$. (c) The ray at $b = 0.8$, near the flat top of the curve.
+:::
+
+::: solution exr:col-two-rays
+(a) For $b = 0.3$, $\theta_\mathrm{i} = 17.46^\circ$ and $\sin\theta_\mathrm{r} = 0.3/1.333 = 0.2251$, so $\theta_\mathrm{r} = 13.01^\circ$. By @eq:col-deviation,
+$$ D = 180^\circ + 2 \times 17.46^\circ - 4 \times 13.01^\circ = 162.9^\circ . $$
+For $b = 0.8$, $\theta_\mathrm{i} = 53.13^\circ$ and $\sin\theta_\mathrm{r} = 0.8/1.333 = 0.6002$, so $\theta_\mathrm{r} = 36.88^\circ$, and
+$$ D = 180^\circ + 2 \times 53.13^\circ - 4 \times 36.88^\circ = 138.7^\circ . $$
+
+(b) The rays leave at $180^\circ - 162.9^\circ = 17.1^\circ$ and $180^\circ - 138.7^\circ = 41.3^\circ$.
+
+(c) The ray at $b = 0.8$ leaves less than a degree from the rainbow angle of $\qty{42.1}{°}$. It lies near the flat top of the curve of @fig:col-deviation, where many rays leave together. The ray at $b = 0.3$ lies on the steep part, where its neighbours spread out, so it adds only to the faint glow inside the bow.
+:::
+
+::: answer exr:col-bow-width
+(a) 1.33151 and 1.33749. (b) $\qty{42.3}{°}$ and $\qty{41.4}{°}$. (c) $\qty{0.9}{°}$, almost twice the width of the Sun.
+:::
+
+::: solution exr:col-bow-width
+(a) The column `water_20C` gives 1.33151 at $\qty{656.3}{nm}$ and 1.33749 at $\qty{486.1}{nm}$.
+
+(b) For red, by @eq:col-rainbow-min, $\cos^2\theta_\mathrm{i} = 0.77292/3 = 0.25764$, so $\cos\theta_\mathrm{i} = 0.5076$ and $\theta_\mathrm{i} = 59.50^\circ$. Then $\sin\theta_\mathrm{r} = 0.8616/1.33151 = 0.6471$ and $\theta_\mathrm{r} = 40.32^\circ$. By @eq:col-deviation,
+$$ D = 180^\circ + 2 \times 59.50^\circ - 4 \times 40.32^\circ = 137.72^\circ , $$
+and the rainbow angle is $\qty{42.3}{°}$. For blue, $\cos^2\theta_\mathrm{i} = 0.78888/3 = 0.26296$, so $\cos\theta_\mathrm{i} = 0.5128$ and $\theta_\mathrm{i} = 59.15^\circ$. Then $\sin\theta_\mathrm{r} = 0.8585/1.33749 = 0.6419$ and $\theta_\mathrm{r} = 39.93^\circ$, so
+$$ D = 180^\circ + 2 \times 59.15^\circ - 4 \times 39.93^\circ = 138.58^\circ , $$
+and the rainbow angle is $\qty{41.4}{°}$.
+
+(c) The bands lie $42.3^\circ - 41.4^\circ = 0.9^\circ$ apart. The Sun smears each band over $\qty{0.5}{°}$, almost half that gap, so the red and the blue are still told apart, but their edges blur.
+:::
+
+::: hint exr:col-third-bow
+Each turn at a surface adds to the total: $\theta_\mathrm{i} - \theta_\mathrm{r}$ at the entry and at the exit, and $180^\circ - 2\theta_\mathrm{r}$ at each of the $k$ reflections. For (b), set $\mathrm{d}D/\mathrm{d}\theta_\mathrm{i} = 0$, so that $\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i} = 1/(k + 1)$, and follow the steps that lead to @eq:col-rainbow-min.
+:::
+
+::: answer exr:col-third-bow
+(a) $D = 2(\theta_\mathrm{i} - \theta_\mathrm{r}) + k(180^\circ - 2\theta_\mathrm{r})$. (c) $\theta_\mathrm{i} = 76.85^\circ$, $\theta_\mathrm{r} = 46.93^\circ$, $D = 318.26^\circ$. (d) $\qty{41.7}{°}$ from the Sun, in its glare.
+:::
+
+::: solution exr:col-third-bow
+(a) The ray turns by $\theta_\mathrm{i} - \theta_\mathrm{r}$ where it enters and again where it leaves. At each of the $k$ reflections it turns by $180^\circ - 2\theta_\mathrm{r}$. All turns go the same way, so
+$$ D = 2(\theta_\mathrm{i} - \theta_\mathrm{r}) + k(180^\circ - 2\theta_\mathrm{r}) = k \times 180^\circ + 2\theta_\mathrm{i} - 2(k + 1)\theta_\mathrm{r} . $$
+
+(b) The slope is $\mathrm{d}D/\mathrm{d}\theta_\mathrm{i} = 2 - 2(k + 1)\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. It is zero when $\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i} = 1/(k + 1)$. The law of refraction, $\sin\theta_\mathrm{i} = n\sin\theta_\mathrm{r}$, changed by one small step, gives $\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. So $(k + 1)\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}$. Squaring, with $n^2\cos^2\theta_\mathrm{r} = n^2 - \sin^2\theta_\mathrm{i} = n^2 - 1 + \cos^2\theta_\mathrm{i}$,
+$$ (k + 1)^2\cos^2\theta_\mathrm{i} = n^2 - 1 + \cos^2\theta_\mathrm{i} , \qquad \cos^2\theta_\mathrm{i} = \frac{n^2 - 1}{k^2 + 2k} . $$
+
+(c) For $k = 3$, $\cos^2\theta_\mathrm{i} = 0.7769/15 = 0.0518$, so $\cos\theta_\mathrm{i} = 0.2276$ and $\theta_\mathrm{i} = 76.85^\circ$. Then $\sin\theta_\mathrm{r} = 0.9738/1.333 = 0.7305$ and $\theta_\mathrm{r} = 46.93^\circ$. So
+$$ D = 3 \times 180^\circ + 2 \times 76.85^\circ - 8 \times 46.93^\circ = 318.26^\circ . $$
+
+(d) The ray leaves at $360^\circ - 318.26^\circ = 41.7^\circ$ from the direction of the Sun. So the third bow is a ring about the Sun itself, in front of the observer, not behind. It gets only the light left after three reflections, and it lies in the bright glare of the sky near the Sun. That is why it is so seldom seen.
+:::
+
+::: answer exr:col-bow-plane
+(a) Straight down, where the shadow of the plane falls. (b) A full circle of radius $\qty{0.90}{km}$. (c) The ground cuts off the part below the horizon.
+:::
+
+::: solution exr:col-bow-plane
+(a) The antisolar point lies straight opposite the Sun. With the Sun overhead it lies straight down, on the cloud top under the plane. The shadow of the plane falls there.
+
+(b) The drops that send the bow lie on a cone of half angle $\qty{42.1}{°}$ about the line straight down. The cone meets the flat cloud top on a circle. Its radius is
+$$ r = \qty{1.0}{km} \times \tan 42.1^\circ = \qty{0.90}{km} . $$
+Drops lie all round the plane, so the whole circle is lit.
+
+(c) On flat ground the antisolar point lies below the horizon, or at it when the Sun sets. There are no drops below the ground, so the lower part of the cone is empty. At most a half circle remains.
+:::
+
+::: answer exr:col-tv
+(a) $\qty{0.315}{mm}$. (b) $\qty{1.1}{m}$. (c) No.
+:::
+
+::: solution exr:col-tv
+(a) $\qty{1.21}{m}/3840 = \qty{3.15e-4}{m} = \qty{0.315}{mm}$.
+
+(b) As in @ex:col-pixel, $L = \qty{3.15e-4}{m}/(2.909 \times 10^{-4}) = \qty{1.1}{m}$.
+
+(c) A screen with half as many pixels across, 1920, has pixels $\qty{0.630}{mm}$ apart. They merge beyond $\qty{6.30e-4}{m}/(2.909 \times 10^{-4}) = \qty{2.2}{m}$. A sofa at $\qty{3}{m}$ is beyond both limits, so a sharp eye sees no pixels on either screen and cannot tell them apart.
+:::
+
+::: answer exr:col-filters
+(a) Above $\qty{600}{nm}$; below $\qty{500}{nm}$. (b) Red and blue. (c) Almost nothing: the mix looks black or dark brown.
+:::
+
+::: solution exr:col-filters
+(a) Yellow passes from $\qty{500}{nm}$ up, and magenta passes above $\qty{600}{nm}$ in that range, so both pass the band above $\qty{600}{nm}$. Cyan passes below $\qty{600}{nm}$, and magenta passes below $\qty{500}{nm}$ in that range, so both pass the band below $\qty{500}{nm}$.
+
+(b) The band above $\qty{600}{nm}$ excites mainly the L cones and looks red. The band below $\qty{500}{nm}$ excites mainly the S cones and looks blue.
+
+(c) The red paint returns light only above $\qty{600}{nm}$, and the green paint absorbs all of that. The green paint returns light only from $\qty{500}{nm}$ to $\qty{570}{nm}$, and the red paint absorbs all of that. Nothing is returned by both, so the perfect mix would be black. Real paints leak a little, so the mix looks a dark brown. Mixed as lights on a screen, the same two colours would make yellow.
+:::
+
+::: answer exr:col-yellow-gap
+(a) $y = 0.4741$. (b) Outside, since the yellow line lies above the edge of the triangle. (c) A slightly paler yellow.
+:::
+
+::: solution exr:col-yellow-gap
+(a) Along the line, $x$ falls from 0.6991 to 0.1709 while $y$ rises from 0.3009 to 0.8062. At $x = 0.5181$ the fraction of the way is $(0.6991 - 0.5181)/(0.6991 - 0.1709) = 0.3427$. So
+$$ y = 0.3009 + 0.3427 \times (0.8062 - 0.3009) = 0.4741 . $$
+
+(b) The yellow line has $y = 0.4818$, above the line at the same $x$. The edge of the chart bulges outward between $\qty{530}{nm}$ and $\qty{630}{nm}$, so the yellow line lies a little outside the triangle of the screen.
+
+(c) The screen can match the brightness and the hue of the yellow, but its best match lies on the edge of the triangle, nearer to white. It shows a slightly paler yellow. The gap is small, $0.008$ in $y$, and few people notice it.
+:::
+
+::: answer exr:col-lab-single
+(a) $\qty{51.3}{°}$. (b) $\qty{42.5}{°}$. (c) The second; the first ignores that the ray leaves near the edge of the glass.
+:::
+
+::: solution exr:col-lab-single
+(a) $\arctan(15.0/12) = 51.3^\circ$.
+
+(b) $\arctan((15.0 - 4.0)/12) = \arctan(11.0/12) = 42.5^\circ$.
+
+(c) The second angle is close to the rainbow angle of $\qty{42.4}{°}$ for red. The ray does not leave from the centre of the glass, so the straight line of $s$ against $d$ does not pass through zero. The first angle treats it as if it did, and it comes out far too large. The fit of @fig:col-lab-fit finds the constant from all five readings, so it does not need to know the size of the glass.
 :::

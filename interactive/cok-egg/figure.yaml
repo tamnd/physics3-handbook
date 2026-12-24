@@ -1,7 +1,7 @@
 # B1, chapter 6, fig:cok-egg-profile. The model egg of sec:cok-egg: a sphere of water of the mass m with
-# D = 1.5e-7 m^2/s, from T0, in water at Tw. The reader sets m, T0 and Tw. The times come from the full series
-# eq:cok-sphere-series: soft-boiled when the edge of the yolk, 0.70 R, reaches 63 °C, hard-boiled when the centre
-# reaches 85 °C. Left: the egg in section at the two times; right: the temperature against r at the two times. At
+# D = 1.5e-7 m^2/s, from T0, in water at Tw. The reader sets m, T0 and Tw. Soft-boiled when the edge of the yolk,
+# 0.70 R, reaches 63 °C, by the full series eq:cok-sphere-series; hard-boiled when the centre reaches 85 °C, by its
+# first term eq:cok-egg-time, as the text. Left: the egg in section at the two times; right: the temperature against r at the two times. At
 # 60 g, 4 °C and 100 °C it is the still picture.
 inputs:
   - key: m
@@ -55,19 +55,19 @@ say:
 # sec:cok-egg: R = 2.43 cm for 60 g. ex:cok-egg-60: from 4 °C hard 16.9 min (1016 s by the first term), soft
 # 4.8 min; from 20 °C hard 15.7 min and soft 3.8 min. sec:cok-egg, large and small eggs: hard 14.0 min at 45 g and
 # 18.8 min at 70 g. ex:cok-fansipan: Tw = 89.5 °C gives hard 24.2 min and soft 6.0 min. exr:cok-pressure-cooker:
-# 120 °C gives 754 s, 12.6 min, by the first term; the full series gives 752 s, which rounds to 12.5 min.
+# 120 °C gives 754 s, 12.6 min.
 checks:
   - in: {m: 60, t0: 4, tw: 100}
-    out: {R: 2.4285900630052812, ts: 4.778151514253087, th: 16.925070136908595, say: boil}
+    out: {R: 2.4285900630052812, ts: 4.778151514253087, th: 16.928241609848314, say: boil}
   - in: {m: 60, t0: 20, tw: 100}
-    out: {ts: 3.800732589518647, th: 15.712144813858572}
+    out: {ts: 3.800732589518647, th: 15.717631788037071}
   - in: {m: 45, t0: 4, tw: 100}
-    out: {th: 13.971337568627801}
+    out: {th: 13.9739555618575}
   - in: {m: 70, t0: 4, tw: 100}
-    out: {th: 18.756926220970588}
+    out: {th: 18.7604409528719}
   - in: {m: 60, t0: 4, tw: 89.5}
-    out: {ts: 6.0391858547502, th: 24.153345036352583, say: slow}
+    out: {ts: 6.0391858547502, th: 24.153466052432414, say: slow}
   - in: {m: 60, t0: 4, tw: 120}
-    out: {ts: 3.494225951504701, th: 12.535694220317351, say: boil}
+    out: {ts: 3.494225951504701, th: 12.558769879069335, say: boil}
   - in: {m: 40, t0: 25, tw: 86}
-    out: {R: 2.121568835894111, ts: 3.7401317004893313, th: 24.343154267025685, say: slow}
+    out: {R: 2.121568835894111, ts: 3.7401317004893313, th: 24.343157057598415, say: slow}

@@ -60,8 +60,8 @@ $$ e^{-8.93} = 1.3 \times 10^{-4} , \qquad e^{-4.00} = 0.018 , \qquad e^{-1.52} 
 
 @fig:col-airmass shows the whole spectrum of the Sun after one air mass and after forty, by the same model. After forty air masses almost nothing below $\qty{500}{nm}$ is left. The disc of the Sun is then lit only by the orange and red end. Real sunsets are dimmer still, since dust, smoke and water drops in the low air scatter too, and ozone absorbs some of the orange.
 
-::: figure fig:col-airmass {fig=b1-10-airmass width=1}
-The spectrum of the Sun above the air, from the data set `solar-g173`. Below it are the model spectra after one and after forty air masses, with the optical depth of @eq:col-tau. The vertical axis is logarithmic, in watts on each square metre for each nanometre. After one air mass the curve is a little lower than above the air, most at the violet end. After forty air masses it is far lower, and it falls steeply toward the blue.
+::: figure fig:col-airmass {fig=b1-10-airmass width=1 interactive=col-sunset}
+The spectrum of the Sun above the air, from the data set `solar-g173`. Below it are the model spectra after one and after forty air masses, with the optical depth of @eq:col-tau. The vertical axis is logarithmic, in watts on each square metre for each nanometre. After one air mass the curve is a little lower than above the air, most at the violet end. After forty air masses it is far lower, and it falls steeply toward the blue. In the moving version a slider sets the height of the Sun above the horizon, and the lower curve follows the air mass of @eq:col-air-mass.
 :::
 
 ## The polarised sky

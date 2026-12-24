@@ -2,7 +2,7 @@
 drawn in degrees of the sky: x is the angle to the side, y the height above the horizon. The Sun is 15 degrees up
 behind the observer, so the antisolar point, where the shadow of the head falls, is 15 degrees below the horizon.
 The primary bow is a band about it from 40.6 to 42.4 degrees (violet inside, red outside), the secondary bow from
-50.4 to 53.6 degrees (red inside, violet outside); the dark band of Alexander lies between them. Only the parts above
+50.2 to 53.6 degrees (red inside, violet outside); the dark band of Alexander lies between them. Only the parts above
 the horizon are drawn. Made from the geometry, not from a photograph."""
 
 import math
@@ -28,9 +28,9 @@ def arc(r, n=120):
 
 @figure("b1-10-opening", size=(5.2, 2.9), alt=ALT)
 def opening(c):
-    c.region(arc(51.0) + arc(42.4)[::-1], color="muted", k=0.7)
+    c.region(arc(50.2) + arc(42.4)[::-1], color="muted", k=0.7)
     c.region(arc(42.4) + arc(40.6)[::-1], color="accent", k=0.6)
-    c.region(arc(53.6) + arc(50.4)[::-1], color="accent", k=0.75)
+    c.region(arc(53.6) + arc(50.2)[::-1], color="accent", k=0.75)
     c.segment((-62, 0), (62, 0), color="ink", width=1.0)
     c.text((60, 0), "horizon", pos="below left")
     c.circle(O, 2.2, color="ink", fill="ink")
@@ -39,7 +39,7 @@ def opening(c):
     c.arrow(O, (40.6 * math.cos(a42), -SUN + 40.6 * math.sin(a42)), color="ink", width=0.8)
     c.label((21 * math.cos(a42), -SUN + 21 * math.sin(a42)), r"42^\circ", pos="left", halo=True)
     a51 = math.radians(62)
-    c.arrow(O, (50.4 * math.cos(a51), -SUN + 50.4 * math.sin(a51)), color="ink", width=0.8)
+    c.arrow(O, (50.2 * math.cos(a51), -SUN + 50.2 * math.sin(a51)), color="ink", width=0.8)
     c.label((30 * math.cos(a51), -SUN + 30 * math.sin(a51)), r"51^\circ", pos="right", halo=True)
     c.text((0, -SUN + 46.5), "dark band", pos="center", halo=True)
     for r, a, word in ((46.5, 140, "red"), (36.0, 140, "violet"), (46.5, 35, "red"), (57.5, 35, "violet")):
