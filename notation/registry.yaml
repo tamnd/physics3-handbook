@@ -6575,7 +6575,6 @@ symbols:
   - latex: 'E_\mathrm{i}'
     macro: 'E_\mathrm{i}'
     meaning: 'the first ionization energy of an atom'
-    concept: ionization-energy
     volume: Q1
   - latex: 'Z_\mathrm{eff}'
     macro: 'Z_\mathrm{eff}'

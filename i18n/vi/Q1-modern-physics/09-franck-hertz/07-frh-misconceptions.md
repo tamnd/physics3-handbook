@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/09-franck-hertz/07-frh-misconceptions.md
-source_hash: "dbc0e856"
+source_hash: "ebc0f1ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: misconception mis:frh-every-collision (Electron mất năng lượng sau mỗi va chạm)
-Dưới ngưỡng của mức thấp nhất, electron chỉ có thể nảy đi. Mỗi lần nảy khỏi một nguyên tử thuỷ ngân, nó trao đi $1{,}0939 \times 10^{-5}$ động năng của mình, nên electron $\qty{4}{eV}$ mất $\qty{4.4e-5}{eV}$ (@ex:frh-four-ev). Ngay cả hàng nghìn lần nảy vẫn để lại cho nó phần lớn năng lượng. Vì thế dòng điện tăng đều giữa các lần giảm. Chỉ một va chạm không đàn hồi, trên $K_\mathrm{th}$ (@eq:frh-threshold), mới lấy đi một phần lớn, và khi ấy lấy đúng $E_\mathrm{x}$.
+Dưới ngưỡng của mức thấp nhất, electron chỉ có thể nảy đi (@sec:frh-collisions). Mỗi lần nảy khỏi một nguyên tử thuỷ ngân, nó trao đi $1{,}0939 \times 10^{-5}$ động năng của mình, nên electron $\qty{4}{eV}$ mất $\qty{4.4e-5}{eV}$ (@ex:frh-four-ev). Ngay cả hàng nghìn lần nảy vẫn để lại cho nó phần lớn năng lượng. Vì thế dòng điện tăng đều giữa các lần giảm. Chỉ một va chạm không đàn hồi, trên $K_\mathrm{th}$ (@eq:frh-threshold), mới lấy đi một phần lớn, và khi ấy lấy đúng $E_\mathrm{x}$.
 :::
 
 ::: misconception mis:frh-first-peak (Đỉnh thứ nhất nằm ở 4,9 V)

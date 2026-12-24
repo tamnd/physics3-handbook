@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/09-franck-hertz/solutions.md
-source_hash: "a5aec3b8"
+source_hash: "308970c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,6 +130,10 @@ Electron thu $eV_\mathrm{a}$ đều trên độ dài $L$, nên nó đạt $\qty{
 (a) Khoảng 8 phần trăm với $\qty{18.5}{V}$ và 23 phần trăm với $\qty{18.2}{V}$. (b) Năng lượng nhận thêm sau khi vượt ngưỡng làm khoảng cách lớn quá, nên phần thật lớn hơn. (c) Giả thiết rằng mọi va chạm có năng lượng trung bình của nhóm mình.
 :::
 
+::: hint exr:frh-neon-mix
+Viết năng lượng mất trung bình bằng $f$ nhân năng lượng 3s cộng $1 - f$ nhân năng lượng 3p, rồi giải ra $f$. Với câu (b), hãy nhớ lại vì sao các khoảng cách của thuỷ ngân tăng theo bậc (@eq:frh-spacing).
+:::
+
 ::: solution exr:frh-neon-mix
 (a) Gọi $f$ là phần va chạm kết thúc ở 3s. Năng lượng mất trung bình khi đó là $f \times \qty{16.713}{eV} + (1 - f) \times \qty{18.656}{eV}$. Cho nó bằng $e$ nhân khoảng cách, ta được $f = (18{,}656 - 18{,}5)/(18{,}656 - 16{,}713) = 0{,}080$ với $\qty{18.5}{V}$ và $f = (18{,}656 - 18{,}2)/1{,}943 = 0{,}235$ với $\qty{18.2}{V}$. (b) Trong thuỷ ngân, electron còn đi thêm chừng một quãng đường tự do trung bình sau khi vượt ngưỡng, và nhận thêm năng lượng trên quãng ấy (@eq:frh-spacing). Vì thế khoảng cách lớn hơn năng lượng mất trung bình. Năng lượng mất trung bình thật thấp hơn khoảng cách, nên phần 3s thật lớn hơn các ước lượng trên. Các ước lượng ấy là cận dưới. (c) Giả thiết yếu nhất là các mức trong mỗi nhóm được đạt tới thường xuyên như nhau. Các mức 3p trải trên $\qty{0.58}{eV}$, nên một cách gán trọng số khác dời năng lượng mất trung bình tới khoảng $\qty{0.3}{eV}$. Điều đó làm $f$ thay đổi tới khoảng 0,15. Hai lần đo cũng khác nhau ở điện áp điều khiển và điện áp hãm, nên hai phần ấy không nhất thiết phải bằng nhau.
 :::
@@ -160,6 +164,10 @@ Electron thu $eV_\mathrm{a}$ đều trên độ dài $L$, nên nó đạt $\qty{
 
 ::: answer exr:frh-sticker-freezer
 (a) Khoảng 46 lần. (b) Khoảng 92 giờ, gần bốn ngày. (c) Khoảng 84 phần trăm. Khi ấm lên, nó sáng gần bằng lúc nửa giờ sau một lần nạp mới. (d) Các bẫy có nhiều độ sâu khác nhau.
+:::
+
+::: hint exr:frh-sticker-freezer
+Tỉ số của hai tốc độ là $\exp[(E_\mathrm{t}/k_\mathrm{B})(1/T_1 - 1/T_2)]$, với nhiệt độ tính bằng kelvin. Thời gian giảm một nửa tăng theo đúng tỉ số mà tốc độ giảm.
 :::
 
 ::: solution exr:frh-sticker-freezer

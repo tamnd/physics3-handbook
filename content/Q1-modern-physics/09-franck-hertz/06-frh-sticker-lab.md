@@ -64,10 +64,10 @@ The scale along the top of the figure turns each wavelength into a photon energy
 *Doubts.* Real LEDs give different numbers of photons, and the record assumes that they are equal. This changes the ratio of violet to blue, but not the threshold, since red at twice the current still gives nothing. The light of an LED spreads over 20 to $\qty{30}{nm}$, so a green LED sends a few photons at shorter wavelengths. Many blue LEDs peak near $\qty{470}{nm}$, beyond the measured excitation curve, and such a blue LED may charge the sticker only weakly. A sticker of zinc sulfide, the older material, has a different curve. The camera adds noise of its own. An exposure of $\qty{1}{s}$ in the dark may show some hot pixels, so read the mean over the whole sticker.
 
 *Your record.* Make the same table with your own photos. Add the orange and yellow LEDs, and find whether your threshold lies between the same two colours. Then take a photo every minute after a violet charge and plot the glow against time.
-:::
 
 ::: safety
 Always put a resistor of at least $\qty{220}{\ohm}$ in series with the LED. Do not look into the violet LED from a short distance. The eye sees its light at $\qty{405}{nm}$ as dim, so you do not notice that it is bright. Do not use a UV lamp or a UV LED, even though it charges the sticker best.
+:::
 :::
 
 ::: check chk:frh-sticker

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: màu nào làm miếng dán phát sáng?"
 source: content/Q1-modern-physics/09-franck-hertz/06-frh-sticker-lab.md
-source_hash: "b3d1884e"
+source_hash: "e81a4e5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,10 +68,10 @@ Thang dọc cạnh trên của hình đổi mỗi bước sóng thành một nă
 *Những điều cần lưu ý.* Các LED thật cho số photon khác nhau, còn bản ghi giả thiết chúng bằng nhau. Điều này làm thay đổi tỉ số giữa tím và lam, nhưng không làm thay đổi ngưỡng, vì LED đỏ với dòng điện gấp đôi vẫn không cho gì. Ánh sáng của một LED trải rộng trên 20 đến $\qty{30}{nm}$, nên LED xanh lục cũng phát vài photon ở bước sóng ngắn hơn. Nhiều LED lam có đỉnh gần $\qty{470}{nm}$, ngoài vùng đã đo của đường cong kích thích, và một LED lam như vậy có thể chỉ nạp miếng dán yếu. Miếng dán bằng kẽm sunfua, loại vật liệu cũ hơn, có đường cong khác. Camera cũng thêm nhiễu của riêng nó. Ảnh phơi sáng $\qty{1}{s}$ trong bóng tối có thể có vài điểm ảnh nóng, nên hãy đọc giá trị trung bình trên cả miếng dán.
 
 *Bản ghi của bạn.* Lập bảng tương tự với ảnh của chính bạn. Thêm các LED cam và vàng, và xem ngưỡng của bạn có nằm giữa cùng hai màu ấy không. Sau đó, sau một lần nạp bằng LED tím, cứ mỗi phút chụp một ảnh và vẽ độ sáng theo thời gian.
-:::
 
 ::: safety
 Luôn mắc nối tiếp với LED một điện trở ít nhất $\qty{220}{\ohm}$. Đừng nhìn vào LED tím ở khoảng cách gần. Mắt thấy ánh sáng $\qty{405}{nm}$ của nó mờ, nên bạn không nhận ra rằng nó rất mạnh. Đừng dùng đèn UV hay LED UV, dù chúng nạp miếng dán tốt nhất.
+:::
 :::
 
 ::: check chk:frh-sticker

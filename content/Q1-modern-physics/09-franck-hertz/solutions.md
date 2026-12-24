@@ -126,6 +126,10 @@ The electron gains $eV_\mathrm{a}$ evenly over the length $L$, so it reaches $\q
 (a) About 8 percent for $\qty{18.5}{V}$ and 23 percent for $\qty{18.2}{V}$. (b) The energy gained after the threshold makes the spacing too large, so the true shares are larger. (c) That every collision has the mean energy of its group.
 :::
 
+::: hint exr:frh-neon-mix
+Write the mean loss as $f$ times the 3s energy plus $1 - f$ times the 3p energy, and solve for $f$. For (b), recall why the spacings of mercury grow with the order (@eq:frh-spacing).
+:::
+
 ::: solution exr:frh-neon-mix
 (a) Let $f$ be the share of collisions that end in 3s. The mean loss is then $f \times \qty{16.713}{eV} + (1 - f) \times \qty{18.656}{eV}$. Setting it equal to $e$ times the spacing gives $f = (18.656 - 18.5)/(18.656 - 16.713) = 0.080$ for $\qty{18.5}{V}$ and $f = (18.656 - 18.2)/1.943 = 0.235$ for $\qty{18.2}{V}$. (b) In mercury an electron goes on for about one mean free path after it passes the threshold, and gains energy there (@eq:frh-spacing). So the spacing is larger than the mean loss. The true mean loss is lower than the spacing, and so the true share of 3s is larger than these estimates. They are lower limits. (c) The weakest assumption is that the levels within each group are reached equally often. The 3p levels spread over $\qty{0.58}{eV}$, so a different weighting moves the mean loss by up to about $\qty{0.3}{eV}$. That changes $f$ by up to about 0.15. The two runs also differ in their control and retarding voltages, so the shares need not agree.
 :::
@@ -139,7 +143,7 @@ The electron gains $eV_\mathrm{a}$ evenly over the length $L$, so it reaches $\q
 :::
 
 ::: answer exr:frh-zeff-alkali
-(a) 1.259, 1.844, 2.259, 2.770 and 3.210. (b) $n^* = $ 1.589, 1.627, 1.770, 1.805 and 1.869, with the defects 0.411, 1.373, 2.230, 3.195 and 4.131. (c) $Z_\mathrm{eff}$ and the defect grow down the column, while $n^*$ stays below 2.
+(a) 1.259, 1.844, 2.259, 2.770 and 3.210. (b) The values of $n^*$ are 1.589, 1.627, 1.770, 1.805 and 1.869, with the defects 0.411, 1.373, 2.230, 3.195 and 4.131. (c) $Z_\mathrm{eff}$ and the defect grow down the column, while $n^*$ stays below 2.
 :::
 
 ::: solution exr:frh-zeff-alkali
@@ -156,6 +160,10 @@ The electron gains $eV_\mathrm{a}$ evenly over the length $L$, so it reaches $\q
 
 ::: answer exr:frh-sticker-freezer
 (a) About 46. (b) About 92 hours, nearly four days. (c) About 84 percent. When it warms up it glows about as brightly as half an hour after a fresh charge. (d) The traps have a spread of depths.
+:::
+
+::: hint exr:frh-sticker-freezer
+The ratio of the two rates is $\exp[(E_\mathrm{t}/k_\mathrm{B})(1/T_1 - 1/T_2)]$, with the temperatures in kelvin. The half-life grows in the same ratio as the rate falls.
 :::
 
 ::: solution exr:frh-sticker-freezer

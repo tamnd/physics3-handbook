@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="178.44pt" viewBox="0 0 376.68 178.44">
-<!-- figure q1-09-sticker-lab from figs/Q1/q1-09-sticker-lab.py, function sticker_lab; no label -->
-<metadata id="m3-figure">{"name": "q1-09-sticker-lab", "source": "figs/Q1/q1-09-sticker-lab.py", "function": "sticker_lab", "labels": [], "sha256": "4e11e5e0a18744ac5783d67a5b43f35dd67a12f31cadf1b92b1c1a54ce5dcbd6", "alt": "Two panels. Panel a: a sketch of a box drawn in outline. A green sticker lies on its floor. An LED on a short stand shines down on it from 3 cm above, and a phone at a hole in the lid looks down at the sticker. Panel b, marked simulated: the pixel value from 0 to 140 against the photon energy from 1.8 to 3.2 eV. Three small dots for each LED: near the dashed dark level of about 5 at 1.97 eV and 2.36 eV, near 63 at 2.76 eV and near 124 at 3.06 eV."}</metadata>
+<!-- figure q1-09-sticker-lab from figs/Q1/q1-09-sticker-lab.py, function sticker_lab; fig:frh-sticker-lab -->
+<metadata id="m3-figure">{"name": "q1-09-sticker-lab", "source": "figs/Q1/q1-09-sticker-lab.py", "function": "sticker_lab", "labels": ["fig:frh-sticker-lab"], "sha256": "4e11e5e0a18744ac5783d67a5b43f35dd67a12f31cadf1b92b1c1a54ce5dcbd6", "alt": "Two panels. Panel a: a sketch of a box drawn in outline. A green sticker lies on its floor. An LED on a short stand shines down on it from 3 cm above, and a phone at a hole in the lid looks down at the sticker. Panel b, marked simulated: the pixel value from 0 to 140 against the photon energy from 1.8 to 3.2 eV. Three small dots for each LED: near the dashed dark level of about 5 at 1.97 eV and 2.36 eV, near 63 at 2.76 eV and near 124 at 3.06 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,7 +9,7 @@ This was the reading of 1914 [@franck1914], and the level table rules it out. Th
 :::
 
 ::: misconception mis:frh-every-collision (An electron loses energy at every collision)
-Below the threshold of the lowest level an electron can only bounce. In each bounce off a mercury atom it gives away $1.0939 \times 10^{-5}$ of its kinetic energy, so a $\qty{4}{eV}$ electron loses $\qty{4.4e-5}{eV}$ (@ex:frh-four-ev). Even thousands of bounces leave it most of its energy. That is why the current rises smoothly between the falls. Only an inelastic collision, above $K_\mathrm{th}$ (@eq:frh-threshold), takes a large portion, and then exactly $E_\mathrm{x}$.
+Below the threshold of the lowest level an electron can only bounce (@sec:frh-collisions). In each bounce off a mercury atom it gives away $1.0939 \times 10^{-5}$ of its kinetic energy, so a $\qty{4}{eV}$ electron loses $\qty{4.4e-5}{eV}$ (@ex:frh-four-ev). Even thousands of bounces leave it most of its energy. That is why the current rises smoothly between the falls. Only an inelastic collision, above $K_\mathrm{th}$ (@eq:frh-threshold), takes a large portion, and then exactly $E_\mathrm{x}$.
 :::
 
 ::: misconception mis:frh-first-peak (The first peak lies at 4.9 V)
