@@ -41,7 +41,7 @@ def deviation(c):
     for n, dash in ((NR, "solid"), (NV, "dashed")):
         c.curve([(b, one(b, n)) for b in BS], color="accent", width=1.2, dash=dash)
         c.curve([(b, two(b, n)) for b in BS if two(b, n) <= 90], color="accent", width=1.2, dash=dash)
-    c.text((0.42, 22), "one reflection", pos="above left", halo=True)
-    c.text((0.70, 80), "two reflections", pos="left", halo=True)
-    c.text((0.80, bow(NR)[2]), "red 42.4°", pos="below left", halo=True)
+    c.text((0.25, 30), "one reflection", pos="center", halo=True)
+    c.text((0.58, 80), "two reflections", pos="left", halo=True)
+    c.text((0.86, 34), "red 42.4°", pos="center", halo=True)
     c.text((0.80, bow(NR, 2)[2]), "red 50.2°", pos="above left", halo=True)

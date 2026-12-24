@@ -1,11 +1,11 @@
 title: Màu sắc và ánh sáng
 budget: 44
-concepts: [colour-vision, metamer]
-figures: [b1-10-opening, b1-10-spectrum, b1-10-sun, b1-10-cones, b1-10-metamer, b1-10-scatter, b1-10-paths, b1-10-airmass, b1-10-polar, b1-10-drops, b1-10-snell, b1-10-coin, b1-10-index, b1-10-prism, b1-10-window, b1-10-exr-shell, b1-10-exr-fish, b1-10-exr-fibre]
+concepts: [colour-vision, metamer, rainbow, rainbow-angle, alexanders-dark-band, additive-colour-mixing, subtractive-colour-mixing]
+figures: [b1-10-opening, b1-10-spectrum, b1-10-sun, b1-10-cones, b1-10-metamer, b1-10-scatter, b1-10-paths, b1-10-airmass, b1-10-polar, b1-10-drops, b1-10-snell, b1-10-coin, b1-10-index, b1-10-prism, b1-10-window, b1-10-drop-ray, b1-10-deviation, b1-10-drop-fan, b1-10-cone, b1-10-second-bow, b1-10-pixel, b1-10-gamut, b1-10-mixing, b1-10-lab-setup, b1-10-lab-fit, b1-10-lab-hose, b1-10-exr-shell, b1-10-exr-fish, b1-10-exr-fibre, b1-10-exr-plane, b1-10-exr-filters]
 sims: []
 data: [solar-g173, cone-fundamentals, refractive-index]
-sources: [astm2003, cie2006, young1802, rayleigh1871, bodhaine1999, kasten1989, pust2008, newton1704, daimon2007, polyanskiy2024, urone2022, hecht2017]
+sources: [astm2003, cie2006, young1802, rayleigh1871, bodhaine1999, kasten1989, pust2008, newton1704, daimon2007, polyanskiy2024, urone2022, hecht2017, boyer1959, nussenzveig1977, stockman2023]
 source: content/B1-physics-of-everyday-things/10-colour-and-light/chapter.yaml
-source_hash: "8a95b6fc"
+source_hash: "3cae095c"
 translator: agent
 reviewed_by: ""

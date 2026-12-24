@@ -12,7 +12,7 @@ ALT = ("Two panels, each with three overlapping circles, one at the top and two 
        "background; the circles are lighter, and the overlaps lighter still. The circles are labelled red at the "
        "top left, green at the top right and blue at the bottom; their overlaps in pairs are labelled yellow, cyan "
        "and magenta, and the middle, the lightest region, is labelled white. Panel b has a white background; the "
-       "circles are grey, and the overlaps darker. The circles are labelled yellow, cyan and magenta; their "
+       "circles are tinted, and the overlaps darker. The circles are labelled yellow, cyan and magenta; their "
        "overlaps in pairs are labelled red, green and blue, and the middle, the darkest region, is labelled black.")
 
 R, D = 1.0, 0.62
@@ -29,19 +29,19 @@ def at(a_deg, r):
 
 def panel(c, additive, singles, pairs, middle):
     bg = tint("ink", 0.25) if additive else "white"
-    c.polygon([(-2.0, -1.95), (2.0, -1.95), (2.0, 1.75), (-2.0, 1.75)], color="muted", width=0.5, fill=bg)
+    c.polygon([(-1.72, -1.78), (1.72, -1.78), (1.72, 1.48), (-1.72, 1.48)], color="muted", width=0.5, fill=bg)
     fill = "white" if additive else tint("accent", 0.55)
     for p in CEN:
         c.path(disc(p), color="ink", width=0.6, closed=True, fill=fill, opacity=0.4)
     for a, word in zip((150, 30, 270), singles):
         c.text(at(a, 1.05), word, pos="center", halo=True)
     for a, word in zip((90, 210, 330), pairs):
-        c.text(at(a, 0.62), word, pos="center", halo=True)
+        c.text(at(a, 0.55), word, pos="center", halo=True)
     c.text((0, 0), middle, pos="center", halo=True)
-    c.view(-2.05, 2.05, -2.0, 1.8)
+    c.view(-1.76, 1.76, -1.82, 1.52)
 
 
-@figure("b1-10-mixing", size=(5.2, 2.6), panels=2, share=False, alt=ALT)
+@figure("b1-10-mixing", size=(5.2, 2.85), panels=2, share=False, alt=ALT)
 def mixing(a, b):
     panel(a, True, ("red", "green", "blue"), ("yellow", "magenta", "cyan"), "white")
     a.caption = "lights add"

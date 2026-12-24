@@ -11,8 +11,8 @@ from phb.figlib import figure
 
 ALT = ("A view of the sky above a horizontal line labelled horizon. Below the line, in the middle, a small dark "
        "head shape is labelled shadow of your head, antisolar point. Two arcs of circles centred on it rise above "
-       "the horizon. The inner arc is a wide band labelled 42° with red on its outer edge and violet on its inner "
-       "edge. The outer, thinner arc is labelled 51° with red on its inner edge and violet on its outer edge. The "
+       "the horizon. The inner arc is a narrow band labelled 42° with red on its outer edge and violet on its inner "
+       "edge. The outer, wider arc is labelled 51° with red on its inner edge and violet on its outer edge. The "
        "sky between the two arcs is shaded darker and labelled dark band. Arrows from the antisolar point reach "
        "each arc. A note says the Sun is behind you, 15° up.")
 

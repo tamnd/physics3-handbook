@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/10-colour-and-light/solutions.md
-source_hash: "3948e492"
+source_hash: "52d1092a"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,18 @@ reviewed_by: ""
 1. Theo @eq:rfr-snell, $\sin\theta_2 = \sin 30^\circ/1{,}50 = 0{,}333$, nên $\theta_2 = 19{,}5^\circ$.
 2. Theo @eq:rfr-apparent-depth, độ sâu thật bằng $n$ lần độ sâu trông thấy, $1{,}333 \times \qty{0.9}{m} = \qty{1.2}{m}$.
 3. Theo @eq:col-critical, $\sin\theta_\mathrm{c} = 1/1{,}50 = 0{,}667$, nên $\theta_\mathrm{c} = 41{,}8^\circ$. Góc này nhỏ hơn góc $48{,}6^\circ$ của nước, vì thủy tinh có chiết suất lớn hơn.
+:::
+
+::: answer chk:col-rainbow
+1. Tại $b = 1$, $\theta_\mathrm{i} = 90^\circ$ và $\sin\theta_\mathrm{r} = 1/1{,}333 = 0{,}7502$, nên $\theta_\mathrm{r} = 48{,}61^\circ$. Theo @eq:col-deviation, $D = 180^\circ + 180^\circ - 4 \times 48{,}61^\circ = 165{,}56^\circ$. Tia rời giọt ở góc $\qty{14.4}{°}$ so với hướng ngược về phía Mặt Trời.
+2. Điểm đối Mặt Trời nằm dưới đường chân trời $\qty{30}{°}$. Đỉnh cầu vồng ở cao $\qty{42.1}{°} - \qty{30}{°} = \qty{12.1}{°}$ trên đường chân trời.
+3. Ở phía trong, vì góc lệch sau hai lần phản xạ có một giá trị nhỏ nhất, và giá trị đó bé nhất với màu đỏ. Một phần ánh sáng thoát khỏi giọt ở mỗi lần phản xạ, nên sau hai lần phản xạ còn lại ít ánh sáng hơn sau một lần.
+:::
+
+::: answer chk:col-screens
+1. Màu lục lam, một màu lam ngả lục.
+2. Hỗn hợp của ba ánh sáng nằm trong tam giác của chúng trên biểu đồ của @fig:col-gamut. Vạch thuần ở $\qty{500}{nm}$ nằm trên mép cong, xa bên ngoài cạnh của tam giác đi từ $\qty{530}{nm}$ tới $\qty{465}{nm}$.
+3. Mực vàng và mực hồng sẫm. Mực vàng lấy đi màu lam và mực hồng sẫm lấy đi màu lục, nên chỉ còn lại màu đỏ.
 :::
 
 ## Bài tập
@@ -206,4 +218,119 @@ $$ e^{-0.223 \times 10.66} = e^{-2.38} = 0.093 , \qquad e^{-0.0381 \times 10.66}
 (b) Nước có $\qty{48.6}{°}$, nên góc giới hạn của kim cương chỉ bằng một nửa.
 
 (c) Ánh sáng bên trong viên kim cương chỉ thoát ra được nếu nó gặp một mặt trong phạm vi $\qty{24.4}{°}$ quanh pháp tuyến. Phần lớn các tia gặp các mặt sau dưới góc lớn hơn và bị phản xạ. Các mặt của viên kim cương đã mài được đặt sao cho những tia này dội ngược lên đỉnh và ló ra ở đó, gần pháp tuyến. Vì vậy viên kim cương gửi phần lớn ánh sáng đi vào nó ngược về phía người xem, và nó lấp lánh.
+:::
+
+::: answer exr:col-two-rays
+(a) $\qty{162.9}{°}$ và $\qty{138.7}{°}$. (b) $\qty{17.1}{°}$ và $\qty{41.3}{°}$. (c) Tia ở $b = 0{,}8$, gần phần đỉnh phẳng của đường cong.
+:::
+
+::: solution exr:col-two-rays
+(a) Với $b = 0{,}3$, $\theta_\mathrm{i} = 17{,}46^\circ$ và $\sin\theta_\mathrm{r} = 0{,}3/1{,}333 = 0{,}2251$, nên $\theta_\mathrm{r} = 13{,}01^\circ$. Theo @eq:col-deviation,
+$$ D = 180^\circ + 2 \times 17.46^\circ - 4 \times 13.01^\circ = 162.9^\circ . $$
+Với $b = 0{,}8$, $\theta_\mathrm{i} = 53{,}13^\circ$ và $\sin\theta_\mathrm{r} = 0{,}8/1{,}333 = 0{,}6002$, nên $\theta_\mathrm{r} = 36{,}88^\circ$, và
+$$ D = 180^\circ + 2 \times 53.13^\circ - 4 \times 36.88^\circ = 138.7^\circ . $$
+
+(b) Các tia rời giọt ở $180^\circ - 162{,}9^\circ = 17{,}1^\circ$ và $180^\circ - 138{,}7^\circ = 41{,}3^\circ$.
+
+(c) Tia ở $b = 0{,}8$ rời giọt cách góc cầu vồng $\qty{42.1}{°}$ chưa tới một độ. Nó nằm gần phần đỉnh phẳng của đường cong trên @fig:col-deviation, nơi nhiều tia rời giọt cùng nhau. Tia ở $b = 0{,}3$ nằm trên phần dốc, nơi các tia lân cận xòe ra, nên nó chỉ góp vào quầng sáng mờ bên trong cầu vồng.
+:::
+
+::: answer exr:col-bow-width
+(a) 1,33151 và 1,33749. (b) $\qty{42.3}{°}$ và $\qty{41.4}{°}$. (c) $\qty{0.9}{°}$, gần gấp đôi bề rộng của Mặt Trời.
+:::
+
+::: solution exr:col-bow-width
+(a) Cột `water_20C` cho 1,33151 ở $\qty{656.3}{nm}$ và 1,33749 ở $\qty{486.1}{nm}$.
+
+(b) Với màu đỏ, theo @eq:col-rainbow-min, $\cos^2\theta_\mathrm{i} = 0{,}77292/3 = 0{,}25764$, nên $\cos\theta_\mathrm{i} = 0{,}5076$ và $\theta_\mathrm{i} = 59{,}50^\circ$. Khi đó $\sin\theta_\mathrm{r} = 0{,}8616/1{,}33151 = 0{,}6471$ và $\theta_\mathrm{r} = 40{,}32^\circ$. Theo @eq:col-deviation,
+$$ D = 180^\circ + 2 \times 59.50^\circ - 4 \times 40.32^\circ = 137.72^\circ , $$
+và góc cầu vồng là $\qty{42.3}{°}$. Với màu lam, $\cos^2\theta_\mathrm{i} = 0{,}78888/3 = 0{,}26296$, nên $\cos\theta_\mathrm{i} = 0{,}5128$ và $\theta_\mathrm{i} = 59{,}15^\circ$. Khi đó $\sin\theta_\mathrm{r} = 0{,}8585/1{,}33749 = 0{,}6419$ và $\theta_\mathrm{r} = 39{,}93^\circ$, nên
+$$ D = 180^\circ + 2 \times 59.15^\circ - 4 \times 39.93^\circ = 138.58^\circ , $$
+và góc cầu vồng là $\qty{41.4}{°}$.
+
+(c) Hai dải cách nhau $42{,}3^\circ - 41{,}4^\circ = 0{,}9^\circ$. Mặt Trời làm nhòe mỗi dải trên $\qty{0.5}{°}$, gần bằng một nửa khoảng cách đó, nên vẫn phân biệt được màu đỏ với màu lam, nhưng các mép của chúng bị nhòe.
+:::
+
+::: hint exr:col-third-bow
+Mỗi lần đổi hướng ở một mặt cộng thêm vào tổng: $\theta_\mathrm{i} - \theta_\mathrm{r}$ ở chỗ vào và ở chỗ ra, và $180^\circ - 2\theta_\mathrm{r}$ ở mỗi lần trong $k$ lần phản xạ. Với (b), hãy đặt $\mathrm{d}D/\mathrm{d}\theta_\mathrm{i} = 0$, để $\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i} = 1/(k + 1)$, rồi làm theo các bước dẫn tới @eq:col-rainbow-min.
+:::
+
+::: answer exr:col-third-bow
+(a) $D = 2(\theta_\mathrm{i} - \theta_\mathrm{r}) + k(180^\circ - 2\theta_\mathrm{r})$. (c) $\theta_\mathrm{i} = 76{,}85^\circ$, $\theta_\mathrm{r} = 46{,}93^\circ$, $D = 318{,}26^\circ$. (d) Cách Mặt Trời $\qty{41.7}{°}$, trong vùng chói của nó.
+:::
+
+::: solution exr:col-third-bow
+(a) Tia đổi hướng một góc $\theta_\mathrm{i} - \theta_\mathrm{r}$ ở chỗ nó đi vào và một lần nữa ở chỗ nó đi ra. Ở mỗi lần trong $k$ lần phản xạ, nó đổi hướng một góc $180^\circ - 2\theta_\mathrm{r}$. Mọi lần đổi hướng đều theo cùng một chiều, nên
+$$ D = 2(\theta_\mathrm{i} - \theta_\mathrm{r}) + k(180^\circ - 2\theta_\mathrm{r}) = k \times 180^\circ + 2\theta_\mathrm{i} - 2(k + 1)\theta_\mathrm{r} . $$
+
+(b) Độ dốc là $\mathrm{d}D/\mathrm{d}\theta_\mathrm{i} = 2 - 2(k + 1)\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. Nó bằng không khi $\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i} = 1/(k + 1)$. Định luật khúc xạ, $\sin\theta_\mathrm{i} = n\sin\theta_\mathrm{r}$, khi thay đổi một bước nhỏ, cho $\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}\,\mathrm{d}\theta_\mathrm{r}/\mathrm{d}\theta_\mathrm{i}$. Vậy $(k + 1)\cos\theta_\mathrm{i} = n\cos\theta_\mathrm{r}$. Bình phương lên, với $n^2\cos^2\theta_\mathrm{r} = n^2 - \sin^2\theta_\mathrm{i} = n^2 - 1 + \cos^2\theta_\mathrm{i}$,
+$$ (k + 1)^2\cos^2\theta_\mathrm{i} = n^2 - 1 + \cos^2\theta_\mathrm{i} , \qquad \cos^2\theta_\mathrm{i} = \frac{n^2 - 1}{k^2 + 2k} . $$
+
+(c) Với $k = 3$, $\cos^2\theta_\mathrm{i} = 0{,}7769/15 = 0{,}0518$, nên $\cos\theta_\mathrm{i} = 0{,}2276$ và $\theta_\mathrm{i} = 76{,}85^\circ$. Khi đó $\sin\theta_\mathrm{r} = 0{,}9738/1{,}333 = 0{,}7305$ và $\theta_\mathrm{r} = 46{,}93^\circ$. Vậy
+$$ D = 3 \times 180^\circ + 2 \times 76.85^\circ - 8 \times 46.93^\circ = 318.26^\circ . $$
+
+(d) Tia rời giọt ở góc $360^\circ - 318{,}26^\circ = 41{,}7^\circ$ so với hướng của Mặt Trời. Vậy cầu vồng thứ ba là một vòng quanh chính Mặt Trời, ở phía trước người quan sát chứ không ở phía sau. Nó chỉ nhận phần ánh sáng còn lại sau ba lần phản xạ, và nó nằm trong vùng trời chói sáng gần Mặt Trời. Vì thế hiếm khi thấy nó.
+:::
+
+::: answer exr:col-bow-plane
+(a) Ngay bên dưới, nơi bóng của máy bay rơi xuống. (b) Một vòng tròn trọn vẹn bán kính $\qty{0.90}{km}$. (c) Mặt đất che mất phần nằm dưới đường chân trời.
+:::
+
+::: solution exr:col-bow-plane
+(a) Điểm đối Mặt Trời nằm ngay đối diện Mặt Trời. Khi Mặt Trời ở trên đỉnh đầu, điểm đó nằm ngay bên dưới, trên đỉnh mây dưới máy bay. Bóng của máy bay rơi vào đó.
+
+(b) Các giọt gửi cầu vồng tới mắt nằm trên một hình nón có nửa góc ở đỉnh $\qty{42.1}{°}$ quanh đường thẳng hướng xuống. Hình nón cắt mặt phẳng đỉnh mây theo một vòng tròn. Bán kính của nó là
+$$ r = \qty{1.0}{km} \times \tan 42.1^\circ = \qty{0.90}{km} . $$
+Các giọt nằm khắp xung quanh máy bay, nên cả vòng tròn đều sáng.
+
+(c) Trên mặt đất phẳng, điểm đối Mặt Trời nằm dưới đường chân trời, hoặc ngay trên đường chân trời khi Mặt Trời lặn. Không có giọt nước nào bên dưới mặt đất, nên phần dưới của hình nón trống. Nhiều nhất chỉ còn lại nửa vòng tròn.
+:::
+
+::: answer exr:col-tv
+(a) $\qty{0.315}{mm}$. (b) $\qty{1.1}{m}$. (c) Không.
+:::
+
+::: solution exr:col-tv
+(a) $\qty{1.21}{m}/3840 = \qty{3.15e-4}{m} = \qty{0.315}{mm}$.
+
+(b) Như trong @ex:col-pixel, $L = \qty{3.15e-4}{m}/(2{,}909 \times 10^{-4}) = \qty{1.1}{m}$.
+
+(c) Một màn hình có số điểm ảnh theo bề ngang bằng một nửa, 1920, có các điểm ảnh cách nhau $\qty{0.630}{mm}$. Chúng hòa vào nhau khi xa hơn $\qty{6.30e-4}{m}/(2{,}909 \times 10^{-4}) = \qty{2.2}{m}$. Một chiếc sofa ở $\qty{3}{m}$ nằm xa hơn cả hai giới hạn, nên một con mắt tinh không thấy điểm ảnh trên màn hình nào và không phân biệt được hai màn hình.
+:::
+
+::: answer exr:col-filters
+(a) Trên $\qty{600}{nm}$; dưới $\qty{500}{nm}$. (b) Đỏ và lam. (c) Gần như không gì cả: hỗn hợp trông đen hoặc nâu sẫm.
+:::
+
+::: solution exr:col-filters
+(a) Mực vàng cho qua từ $\qty{500}{nm}$ trở lên, và mực hồng sẫm cho qua phần trên $\qty{600}{nm}$ trong khoảng đó, nên cả hai cùng cho qua dải trên $\qty{600}{nm}$. Mực lục lam cho qua dưới $\qty{600}{nm}$, và mực hồng sẫm cho qua phần dưới $\qty{500}{nm}$ trong khoảng đó, nên cả hai cùng cho qua dải dưới $\qty{500}{nm}$.
+
+(b) Dải trên $\qty{600}{nm}$ chủ yếu kích thích tế bào nón L và trông màu đỏ. Dải dưới $\qty{500}{nm}$ chủ yếu kích thích tế bào nón S và trông màu lam.
+
+(c) Sơn đỏ chỉ trả lại ánh sáng trên $\qty{600}{nm}$, và sơn lục hấp thụ hết phần đó. Sơn lục chỉ trả lại ánh sáng từ $\qty{500}{nm}$ tới $\qty{570}{nm}$, và sơn đỏ hấp thụ hết phần đó. Không có gì được cả hai trả lại, nên hỗn hợp hoàn hảo sẽ màu đen. Sơn thật để lọt một chút, nên hỗn hợp trông nâu sẫm. Nếu trộn như ánh sáng trên màn hình, cùng hai màu đó sẽ cho màu vàng.
+:::
+
+::: answer exr:col-yellow-gap
+(a) $y = 0{,}4741$. (b) Bên ngoài, vì vạch vàng nằm phía trên cạnh của tam giác. (c) Một màu vàng nhạt hơn một chút.
+:::
+
+::: solution exr:col-yellow-gap
+(a) Dọc theo đoạn thẳng, $x$ giảm từ 0,6991 xuống 0,1709 trong khi $y$ tăng từ 0,3009 lên 0,8062. Tại $x = 0{,}5181$, phần quãng đường đã đi là $(0{,}6991 - 0{,}5181)/(0{,}6991 - 0{,}1709) = 0{,}3427$. Vậy
+$$ y = 0.3009 + 0.3427 \times (0.8062 - 0.3009) = 0.4741 . $$
+
+(b) Vạch vàng có $y = 0{,}4818$, cao hơn đoạn thẳng tại cùng giá trị $x$. Mép của biểu đồ phồng ra ngoài giữa $\qty{530}{nm}$ và $\qty{630}{nm}$, nên vạch vàng nằm hơi ra ngoài tam giác của màn hình.
+
+(c) Màn hình có thể khớp độ sáng và sắc độ của màu vàng. Nhưng màu khớp nhất của nó nằm trên cạnh của tam giác, gần màu trắng hơn. Nó hiện một màu vàng nhạt hơn một chút. Khoảng chênh nhỏ, $0{,}008$ theo $y$, và ít người nhận ra.
+:::
+
+::: answer exr:col-lab-single
+(a) $\qty{51.3}{°}$. (b) $\qty{42.5}{°}$. (c) Góc thứ hai; góc thứ nhất bỏ qua việc tia rời cốc ở gần mép cốc.
+:::
+
+::: solution exr:col-lab-single
+(a) $\arctan(15{,}0/12) = 51{,}3^\circ$.
+
+(b) $\arctan((15{,}0 - 4{,}0)/12) = \arctan(11{,}0/12) = 42{,}5^\circ$.
+
+(c) Góc thứ hai gần với góc cầu vồng $\qty{42.4}{°}$ của màu đỏ. Tia không rời cốc từ tâm, nên đường thẳng của $s$ theo $d$ không đi qua gốc không. Góc thứ nhất coi như nó đi qua, và kết quả lớn hơn nhiều so với thực tế. Đường khớp của @fig:col-lab-fit tìm hằng số từ cả năm số đo, nên nó không cần biết kích thước của cốc.
 :::

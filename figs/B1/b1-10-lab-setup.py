@@ -15,7 +15,7 @@ ALT = ("A view from above. A horizontal line across the bottom is the card, with
        "slot. Arrows labelled light come up from below through the slot. Above the slot, 12 units up, a circle "
        "is labelled glass of water. A vertical double arrow from the card to the centre of the circle is labelled "
        "d. A ray enters the left side of the circle, crosses it, is reflected at the far side and comes back out "
-       "near the bottom, going down to the right to meet the card well to the right of the slot. A horizontal "
+       "on the right side, going down to the right to meet the card well to the right of the slot. A horizontal "
        "double arrow under the card from the middle of the slot to that point is labelled s. The angle at that "
        "point between the ray and the vertical is labelled 42.4°. A thinner ray does the same on the other side, "
        "meeting the card to the left of the slot.")

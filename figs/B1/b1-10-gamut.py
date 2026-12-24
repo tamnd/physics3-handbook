@@ -44,7 +44,7 @@ def gamut(c):
     for lam in (480, 490, 500, 510, 520, 540, 560, 580, 600):
         p = chroma(lam)
         c.point(p, r=1.4)
-        c.text(p, str(lam), pos=out(p))
+        c.text(p, str(lam), pos="right" if lam in (490, 500, 510) else out(p))  # inside, clear of the y axis
     for lam, p in zip((630, 530, 465), TRI):
         c.point(p, r=2.0, color="accent")
         c.text(p, str(lam), pos=out(p), color="accent")

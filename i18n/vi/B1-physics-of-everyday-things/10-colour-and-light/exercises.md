@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/10-colour-and-light/exercises.md
-source_hash: "c1bbdc3e"
+source_hash: "147ed440"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,50 @@ Mặt cắt dọc của một sợi thủy tinh: lõi chiết suất 1,48 nằm 
 
 ::: exercise exr:col-diamond (Vì sao kim cương lấp lánh) {level=1 kind=computation}
 Kim cương có $n = 2{,}42$. (a) Hãy tìm góc giới hạn của nó. (b) Hãy so sánh với nước. (c) Hãy dùng kết quả để giải thích vì sao ánh sáng đi vào một viên kim cương đã mài thường đi ra qua mặt trên, sau vài lần phản xạ bên trong.
+:::
+
+## Cầu vồng
+
+::: exercise exr:col-two-rays (Hai tia trong một giọt) {level=1 kind=computation}
+Hai tia nắng đi vào một giọt ở $b = 0{,}3$ và ở $b = 0{,}8$, và mỗi tia bị phản xạ một lần bên trong. (a) Hãy dùng @eq:col-deviation để tìm góc lệch $D$ của mỗi tia. (b) Mỗi tia rời giọt ở góc nào so với hướng ngược về phía Mặt Trời? (c) Tia nào trong hai tia góp phần tạo nên cầu vồng sáng, và vì sao?
+:::
+
+::: exercise exr:col-bow-width (Độ rộng của cầu vồng) {level=2 kind=data}
+Hãy dùng phần trích `indices.csv` của bộ dữ liệu `refractive-index` [@polyanskiy2024]. (a) Hãy đọc chiết suất của nước ở $\qty{656.3}{nm}$ (đỏ) và ở $\qty{486.1}{nm}$ (lam). (b) Hãy dùng @eq:col-rainbow-min và @eq:col-deviation để tìm góc cầu vồng của mỗi màu. (c) Dải đỏ và dải lam cách nhau bao xa? Hãy so sánh với bề rộng của Mặt Trời, $\qty{0.5}{°}$.
+:::
+
+::: exercise exr:col-third-bow (Cầu vồng thứ ba) {level=3 kind=derivation}
+(a) Hãy chứng tỏ rằng một tia phản xạ $k$ lần bên trong một giọt lệch đi một góc $D = k \times 180^\circ + 2\theta_\mathrm{i} - 2(k + 1)\theta_\mathrm{r}$. (b) Hãy suy ra @eq:col-bow-k từ giá trị nhỏ nhất của $D$. (c) Với $k = 3$ và $n = 1{,}333$, hãy tìm $\theta_\mathrm{i}$, $\theta_\mathrm{r}$ và $D$. (d) Một tia lệch đi $D$ rời giọt ở góc $360^\circ - D$ so với hướng của chính Mặt Trời. Cầu vồng thứ ba nằm ở đâu trên bầu trời, và vì sao hiếm khi thấy nó?
+:::
+
+::: exercise exr:col-bow-plane (Một vòng tròn trọn vẹn nhìn từ trên không) {level=2 kind=computation}
+Một máy bay bay cao $\qty{1.0}{km}$ phía trên mặt phẳng của một lớp mây, với Mặt Trời ở ngay trên đỉnh đầu, như trên @fig:col-exr-plane. (a) Điểm đối Mặt Trời ở đâu? (b) Các giọt nước trên đỉnh mây gửi cầu vồng tới mắt. Cầu vồng có hình gì, và bán kính của nó trên đỉnh mây là bao nhiêu? Hãy lấy góc cầu vồng là $\qty{42.1}{°}$. (c) Vì sao một người đứng trên mặt đất phẳng không bao giờ thấy trọn vòng tròn?
+:::
+
+::: figure fig:col-exr-plane {fig=b1-10-exr-plane width=0.75}
+Một máy bay ở cao $\qty{1.0}{km}$ phía trên mặt phẳng của đỉnh mây, với Mặt Trời ở ngay trên đỉnh đầu. Các đường từ mắt hợp với phương thẳng đứng hướng xuống một góc $\qty{42}{°}$ gặp đỉnh mây trên một vòng tròn bán kính $r$, vẽ theo mặt cắt. Bóng của máy bay rơi vào tâm vòng tròn.
+:::
+
+## Màn hình và sơn
+
+::: exercise exr:col-tv (Ngồi cách tivi bao xa) {level=1 kind=computation}
+Một tivi loại 4K có 3840 điểm ảnh trên bề ngang một hình rộng $\qty{1.21}{m}$. (a) Các điểm ảnh của nó cách nhau bao xa? (b) Hãy dùng giới hạn một phút góc của @ex:col-pixel để tìm khoảng cách mà xa hơn thì một con mắt tinh không thấy được chúng. (c) Một chiếc ghế sofa cách màn hình $\qty{3}{m}$ có đủ gần để phân biệt 4K với một màn hình có số điểm ảnh theo bề ngang chỉ bằng một nửa không?
+:::
+
+::: exercise exr:col-filters (Mực và sơn như những bộ lọc) {level=2 kind=computation}
+@fig:col-exr-filters cho thấy các bộ lọc hoàn hảo của @ex:col-yellow-cyan. Mực hồng sẫm cho qua mọi ánh sáng dưới $\qty{500}{nm}$ và trên $\qty{600}{nm}$. (a) Dải nào lọt qua cả mực hồng sẫm lẫn mực vàng, và dải nào lọt qua cả mực lục lam lẫn mực hồng sẫm? (b) Hai hỗn hợp này có màu gì? (c) Một loại sơn đỏ chỉ trả lại ánh sáng trên $\qty{600}{nm}$, và một loại sơn lục chỉ trả lại ánh sáng từ $\qty{500}{nm}$ tới $\qty{570}{nm}$. Hỗn hợp của hai loại sơn trả lại gì, và trông nó thế nào?
+:::
+
+::: figure fig:col-exr-filters {fig=b1-10-exr-filters width=0.9}
+Các dải phổ, từ $\qty{400}{nm}$ tới $\qty{700}{nm}$, mà ba loại mực hoàn hảo cho lọt qua, vẽ thành các thanh. Mực vàng cho qua từ $\qty{500}{nm}$ trở lên, mực lục lam cho qua dưới $\qty{600}{nm}$, và mực hồng sẫm cho qua dưới $\qty{500}{nm}$ và trên $\qty{600}{nm}$. Các đường ở $\qty{500}{nm}$ và $\qty{600}{nm}$ chia phổ thành ba phần trông có màu lam, lục và đỏ.
+:::
+
+::: exercise exr:col-yellow-gap (Màn hình có hiện được màu vàng thuần không?) {level=2 kind=data}
+Trên biểu đồ của @fig:col-gamut, vạch ở $\qty{630}{nm}$ nằm tại $(x, y) = (0{,}6991; 0{,}3009)$, vạch ở $\qty{530}{nm}$ tại $(0{,}1709; 0{,}8062)$ và vạch ở $\qty{580}{nm}$ tại $(0{,}5181; 0{,}4818)$. (a) Hãy tìm $y$ trên đoạn thẳng từ điểm thứ nhất tới điểm thứ hai tại $x = 0{,}5181$. (b) Vạch vàng nằm trong hay ngoài tam giác của màn hình? (c) Màn hình hiện gì khi nó cố khớp với màu vàng thuần?
+:::
+
+## Thí nghiệm: cầu vồng tại nhà
+
+::: exercise exr:col-lab-single (Một số đo là chưa đủ) {level=1 kind=data}
+Trong thí nghiệm của @sec:col-rainbow-lab, tấm bìa ở $d = \qty{12}{cm}$ cho $s = \qty{15.0}{cm}$. (a) Hãy tìm $\arctan(s/d)$. (b) Hãy trừ hằng số $s_0 = \qty{4.0}{cm}$ của đường khớp khỏi $s$ và tìm lại góc. (c) Góc nào là góc cầu vồng, và vì sao góc thứ nhất không đúng?
 :::

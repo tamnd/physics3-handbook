@@ -53,8 +53,10 @@ def cone(c):
     low = 1.0 / math.tan(math.radians(SUN + HALF))
     c.segment(EYE, (-low, 0), color="accent", width=1.2)
     c.segment((-low, 0), ray(180 + SUN + HALF, 2.6), color="accent", width=0.8, dash="dashed")
-    c.angle(EYE, top, ray(180 + SUN, 1), label=r"42^\circ", r=46)
+    c.angle(EYE, top, ray(180 + SUN, 1), r=46)
+    c.text(ray(8, 2.1), "42°", pos="center")  # outside the arc, in the wedge above the horizon
     c.angle(EYE, top, (-1, 1.0), label=r"22^\circ", r=24)
     c.angle(EYE, (1, 1.0), ray(SUN, 1), label=r"20^\circ", r=30)
-    c.angle(EYE, ray(180 + SUN, 1), ray(180 + SUN + HALF, 1), label=r"42^\circ", r=34)
+    c.angle(EYE, ray(180 + SUN, 1), ray(180 + SUN + HALF, 1), r=22)
+    c.text(ray(222, 1.12), "42°", pos="center")  # outside the arc, above the ground
     c.view(-9.6, 3.5, -2.4, 6.4)

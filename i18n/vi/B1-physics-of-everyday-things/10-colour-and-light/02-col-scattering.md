@@ -1,7 +1,7 @@
 ---
 title: Trời xanh và hoàng hôn đỏ
 source: content/B1-physics-of-everyday-things/10-colour-and-light/02-col-scattering.md
-source_hash: "7b6ea17c"
+source_hash: "d30dc1d6"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-10-lab-fit.py in Vietnamese.
+'$\text{slope } 0.920$': '$\text{hệ số góc } 0.920$'
+'simulated readings': 'số đo mô phỏng'
+? 'A graph of the distance s in centimetres, from 0 to 21, against the distance d in centimetres, from 0 to 18. A note at the top left says simulated readings. Five dots with short error bars, at d equal to 8, 10, 12, 14 and 16 and y from 11.4 to 18.7, lie close to a straight line. The line is labelled slope 0.920 and meets the vertical axis at 4.0 centimetres, labelled s zero.'
+: 'Một đồ thị của khoảng cách s theo xentimét, từ 0 tới 21, theo khoảng cách d theo xentimét, từ 0 tới 18. Một ghi chú ở phía trên bên trái viết số đo mô phỏng. Năm chấm với các thanh sai số ngắn, tại d bằng 8, 10, 12, 14 và 16 và y từ 11,4 tới 18,7, nằm sát một đường thẳng. Đường thẳng có nhãn hệ số góc 0,920 và gặp trục đứng ở 4,0 xentimét, có nhãn s không.'

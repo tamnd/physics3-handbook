@@ -34,9 +34,9 @@ def pixel(a, b):
     for k, (word, y) in enumerate((("red", -0.2), ("green", -0.55), ("blue", -0.9))):
         x = XS[k] + W / 2
         a.segment((x, 0.08), (x, y), color="ink", width=0.4)
-        a.text((x, y), word, pos="right")
+        a.text((x, y), word, pos="below")  # under the end of its leader, clear of the next one
     a.caption = "white"
     pixels(b, (True, True, False))
     b.path([(0, -0.35), (1, -0.35)], color="ink", width=0.6, arrow="<->")
-    b.label((0.5, -0.35), r"55\,\mu\mathrm{m}", pos="below")
+    b.text((0.5, -0.35), "55 µm", pos="below")
     b.caption = "yellow"
