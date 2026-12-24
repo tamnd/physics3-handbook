@@ -14,13 +14,13 @@ $$ Z = \frac{pV_\mathrm{m}}{RT} . $$ {#eq:rgs-z}
 It has no unit, and it is 1 for an ideal gas. At a given pressure and temperature, the gas takes up $Z$ times the volume of an ideal gas.
 :::
 
-The name is an old one and a little unlucky. $Z$ does not say how easily a gas is compressed, as the isothermal compressibility of Chapter 11 does. It only compares the gas with an ideal one. For the hydrogen in the tank $Z = 1.47$. It needs 1.47 times the room that the simple law gives it, so the tank holds less.
+The name is an old one and a little unlucky. $Z$ does not say how easily a gas is compressed, as the isothermal compressibility of Chapter 11 does. It only compares the gas with an ideal one. For the hydrogen in the tank $Z = 1.47$. It needs 1.47 times the room that the simple law gives it, so the tank holds less. @fig:rgs-z compares five gases at one temperature.
 
 ::: figure fig:rgs-z {fig=t1-13-z width=1}
 The compressibility factor of five gases at \qty{300}{K} against the pressure [@lemmon2026]. (a) Up to \qty{600}{bar}. The line of carbon dioxide falls straight down at \qty{67}{bar}, where the gas turns to liquid. (b) The first \qty{50}{bar}, on a finer scale. All lines start at 1.
 :::
 
-@fig:rgs-z shows two kinds of behaviour. The lines of helium and hydrogen rise from the start. Those of nitrogen, methane and carbon dioxide first fall, and at high pressure they rise too. Two causes are at work, and they pull in opposite directions.
+There are two kinds of behaviour. The lines of helium and hydrogen rise from the start. Those of nitrogen, methane and carbon dioxide first fall, and at high pressure they rise too. Two causes are at work, and they pull in opposite directions.
 
 - *Attraction.* Two molecules that pass each other at a short distance pull on one another. The molecules hold together a little, so they press less on the walls. This makes $Z$ smaller.
 - *Size.* A molecule takes up room, and no other molecule can be there. The room that is left is less than the volume of the bottle, so the molecules hit the walls more often. This makes $Z$ larger.
