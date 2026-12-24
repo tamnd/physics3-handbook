@@ -1,0 +1,6 @@
+# Rapior, Sengstock and Baev (2006), Table I as printed; the mean free path follows from their Eq. 5 with E_a = 4.67 eV and L = 10 mm (the text gives L = 7 mm)
+temperature_C,slope_V,mean_free_path_mm
+145,0.091,0.097
+160,0.049,0.052
+175,0.039,0.041
+190,0.02,0.022
