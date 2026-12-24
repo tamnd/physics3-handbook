@@ -6,7 +6,7 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Không có phương pháp nào đo được mọi khoảng cách. Radar vươn khắp Hệ Mặt Trời, thị sai vươn tới phần Ngân Hà, và sao Cepheid tới vài chục megaparsec. Để vươn tới các thiên hà có chuyển động chủ yếu là sự giãn nở, các nhà thiên văn chồng các phương pháp lên nhau. Mỗi phương pháp lấy thang đo từ phương pháp ngay dưới, như các bậc của chiếc thang. Mục này leo lên thang và lần theo sai số mà mỗi bậc thêm vào. Mục kết thúc với hai giá trị $H_0$ không khớp nhau.
+Không có phương pháp nào đo được mọi khoảng cách. Radar vươn khắp Hệ Mặt Trời, thị sai vươn tới một phần của Ngân Hà, và sao Cepheid tới vài chục megaparsec. Để vươn tới các thiên hà có chuyển động chủ yếu là sự giãn nở, các nhà thiên văn chồng các phương pháp lên nhau. Mỗi phương pháp lấy thang đo từ phương pháp ngay dưới, như các bậc của chiếc thang. Mục này leo lên thang và lần theo sai số mà mỗi bậc thêm vào. Mục kết thúc với hai giá trị $H_0$ không khớp nhau.
 
 ## Vì sao thang phải vươn xa
 

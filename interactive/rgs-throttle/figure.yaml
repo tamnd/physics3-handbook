@@ -1,0 +1,75 @@
+# T1, chapter 13, fig:rgs-isenthalps. Nitrogen in a throttle, from the table of the NIST Chemistry WebBook. T is the
+# temperature before the valve in K, p1 and p2 are the pressures before and after it in bar. The enthalpy stays the
+# same. top is the highest temperature on the way down. If p2 is not below p1, no gas goes through the valve.
+inputs:
+  - key: T
+    label:
+      en: "Temperature before the valve, in K"
+      vi: "Nhiệt độ trước van, theo K"
+    min: 200
+    max: 640
+    step: 5
+    start: 300
+  - key: p1
+    label:
+      en: "Pressure before the valve, in bar"
+      vi: "Áp suất trước van, theo bar"
+    min: 20
+    max: 400
+    step: 5
+    start: 200
+  - key: p2
+    label:
+      en: "Pressure after the valve, in bar"
+      vi: "Áp suất sau van, theo bar"
+    min: 1
+    max: 200
+    step: 1
+    start: 100
+readout:
+  - key: T2
+    label:
+      en: "Temperature after the valve"
+      vi: "Nhiệt độ sau van"
+    unit: "K"
+    digits: 0
+  - key: d
+    label:
+      en: "Change of temperature"
+      vi: "Độ thay đổi nhiệt độ"
+    unit: "K"
+    digits: 1
+  - key: per
+    label:
+      en: "Mean cooling per bar"
+      vi: "Độ lạnh đi trung bình trên mỗi bar"
+    unit: "K/bar"
+    digits: 2
+say:
+  cools:
+    en: "The gas cools. Take the end of this path as a new start at high pressure and it cools even more."
+    vi: "Khí lạnh đi. Hãy lấy nhiệt độ cuối của đường này làm nhiệt độ đầu mới ở áp suất cao, khí sẽ còn lạnh đi nhiều hơn."
+  warms:
+    en: "The gas comes out warmer. Outside the shaded region the push between the molecules wins."
+    vi: "Khí ra khỏi van nóng hơn. Ngoài vùng tô màu, lực đẩy giữa các phân tử thắng."
+  both:
+    en: "The gas first warms, up to {top} K, and cools as soon as its path enters the shaded region."
+    vi: "Khí lúc đầu nóng lên, tới {top} K, rồi lạnh đi ngay khi đường của nó vào vùng tô màu."
+  none:
+    en: "The pressure behind the valve is not lower, so no gas flows. Choose a lower pressure after the valve."
+    vi: "Áp suất sau van không thấp hơn nên không có khí chảy qua. Hãy chọn áp suất sau van thấp hơn."
+checks:
+  - in: {}
+    out: {T2: 289.35483870967744, d: -10.645161290322562, per: 0.10645161290322562, say: cools}
+  # from 200 bar to the open air, 269 K in the text
+  - in: {p2: 1}
+    out: {T2: 269.17808219178085, d: -30.821917808219155, h: 7819, say: cools}
+  # the second portion of Linde's machine leaves at about 230 K
+  - in: {T: 270, p2: 1}
+    out: {T2: 230.58219178082192, say: cools}
+  - in: {T: 450, p1: 400, p2: 1}
+    out: {T2: 443.9795918367347, top: 452, say: both}
+  - in: {T: 640, p1: 200, p2: 1}
+    out: {T2: 644.3421052631579, d: 4.342105263157919, say: warms}
+  - in: {T: 300, p1: 50, p2: 60}
+    out: {T2: 300, d: 0, per: 0, say: none}

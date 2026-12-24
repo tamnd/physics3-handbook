@@ -59,7 +59,7 @@ phbFigure("hub-raisin", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       var k = Math.round(v.home) - 1, s = m.s;
-      out.push(tx("lab", 12, TOP - 34, vi ? "lúc đầu, các nho khô cách nhau 1 cm" : "at the start, the raisins 1 cm apart", "start"));
+      out.push(tx("lab", 12, TOP - 34, vi ? "lúc đầu, các hạt nho khô cách nhau 1 cm" : "at the start, the raisins 1 cm apart", "start"));
       out = out.concat(loaf(TOP, 1));
       out.push(tx("lab", 12, LOW - 50, (vi ? "sau " : "after ") + it("t") + " = " + (vi ? m.t_vi : m.t_en) + " h, " +
         (vi ? "nhìn từ " : "seen from ") + m.home, "start"));

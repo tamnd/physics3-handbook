@@ -1,0 +1,9 @@
+key: opera2011
+type: preprint
+authors: [OPERA Collaboration, T. Adam, N. Agafonova, others]
+title: "Measurement of the neutrino velocity with the OPERA detector in the CNGS beam (version 1)"
+year: 2011
+url: https://arxiv.org/abs/1109.4897v1
+accessed: 2026-12-24
+open: true
+note: The first version, of 22 September 2011. Muon neutrinos from CERN reached the OPERA detector at Gran Sasso, about 730 km away, (60.7 plus or minus 6.9 (stat.) plus or minus 7.4 (sys.)) ns earlier than light would, so that (v - c)/c = (2.48 plus or minus 0.28 plus or minus 0.30) x 10^-5. F1 Chapter 12 takes the claim from it; opera2012 is the corrected result.

@@ -25,7 +25,7 @@ inputs:
   - key: pec
     label:
       en: "Spread of the peculiar velocities, <var>σ</var><sub>p</sub> (km/s)"
-      vi: "Độ phân tán của vận tốc riêng, <var>σ</var><sub>p</sub> (km/s)"
+      vi: "Độ tản của vận tốc riêng, <var>σ</var><sub>p</sub> (km/s)"
     min: 0
     max: 1000
     step: 50
@@ -46,7 +46,7 @@ readout:
   - key: sH
     label:
       en: "Its error from the scatter, <var>σ</var><sub><var>H</var></sub>"
-      vi: "Sai số của nó từ độ tản mát, <var>σ</var><sub><var>H</var></sub>"
+      vi: "Sai số của nó từ độ tản, <var>σ</var><sub><var>H</var></sub>"
     unit: "km/(s Mpc)"
     digits: 2
   - key: Hplain
@@ -69,14 +69,14 @@ readout:
     digits: 2
 say:
   all:
-    en: "All {n} galaxies give H0 = {Hfit} ± {sH} km/(s Mpc), a Hubble time of {tfit} Gyr. Your line, H0 = {H_en}, gives {tline} Gyr. The error counts only the scatter, not the zero point of the distances."
-    vi: "Cả {n} thiên hà cho H0 = {Hfit} ± {sH} km/(s Mpc), thời gian Hubble {tfit} Gyr. Đường của bạn, H0 = {H_vi}, cho {tline} Gyr. Sai số chỉ tính độ tản mát, không tính điểm không của các khoảng cách."
+    en: "All {n} galaxies give H₀ = {Hfit} ± {sH} km/(s Mpc), a Hubble time of {tfit} Gyr. Your line, H₀ = {H_en}, gives {tline} Gyr. The error counts only the scatter, not the zero point of the distances."
+    vi: "Cả {n} thiên hà cho H₀ = {Hfit} ± {sH} km/(s Mpc), thời gian Hubble {tfit} Gyr. Đường của bạn, H₀ = {H_vi}, cho {tline} Gyr. Sai số chỉ tính độ tản, không tính điểm không của các khoảng cách."
   cut:
-    en: "The {n} galaxies within {dmax_en} Mpc give H0 = {Hfit} ± {sH} km/(s Mpc), a Hubble time of {tfit} Gyr. Your line, H0 = {H_en}, gives {tline} Gyr."
-    vi: "{n} thiên hà trong phạm vi {dmax_vi} Mpc cho H0 = {Hfit} ± {sH} km/(s Mpc), thời gian Hubble {tfit} Gyr. Đường của bạn, H0 = {H_vi}, cho {tline} Gyr."
+    en: "The {n} galaxies within {dmax_en} Mpc give H₀ = {Hfit} ± {sH} km/(s Mpc), a Hubble time of {tfit} Gyr. Your line, H₀ = {H_en}, gives {tline} Gyr."
+    vi: "{n} thiên hà trong phạm vi {dmax_vi} Mpc cho H₀ = {Hfit} ± {sH} km/(s Mpc), thời gian Hubble {tfit} Gyr. Đường của bạn, H₀ = {H_vi}, cho {tline} Gyr."
   near:
-    en: "Within {dmax_en} Mpc only {n} galaxies remain, and peculiar velocities of a few hundred km/s are a large share of their speeds. The fit gives H0 = {Hfit} ± {sH} km/(s Mpc)."
-    vi: "Trong phạm vi {dmax_vi} Mpc chỉ còn {n} thiên hà, và vận tốc riêng vài trăm km/s chiếm phần lớn trong tốc độ của chúng. Phép khớp cho H0 = {Hfit} ± {sH} km/(s Mpc)."
+    en: "Within {dmax_en} Mpc only {n} galaxies remain, and peculiar velocities of a few hundred km/s are a large share of their speeds. The fit gives H₀ = {Hfit} ± {sH} km/(s Mpc)."
+    vi: "Trong phạm vi {dmax_vi} Mpc chỉ còn {n} thiên hà, và vận tốc riêng vài trăm km/s chiếm phần lớn trong tốc độ của chúng. Phép khớp cho H₀ = {Hfit} ± {sH} km/(s Mpc)."
 checks:
   # The start, fig:hub-modern-law and sec:hub-hubble-law: 988 galaxies, the weighted fit 73.39 with an error of
   # 0.17 and the plain fit 72.88 (fits.csv of hubblefit, set cf4-snia), Hubble time 13.32 Gyr (13.324 in fits.csv);

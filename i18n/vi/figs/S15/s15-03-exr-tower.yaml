@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-03-exr-tower.py in Vietnamese.
+'lift': 'thang máy'
+'flat': 'căn hộ'
+'roof': 'mái'
+'ground floor': 'tầng trệt'
+'car park': 'bãi đỗ xe'
+'$15.0\,\mathrm{m}$': '$15{,}0\,\mathrm{m}$'
+'$21.0\,\mathrm{m}$': '$21{,}0\,\mathrm{m}$'
+'$3.0\,\mathrm{m}$': '$3{,}0\,\mathrm{m}$'
+'A tall building seen from the side, standing on the ground, with thin lines for its floors. A dashed lift shaft runs from a car park below the ground up to the roof. A person stands in the car park and another on the floor of a flat. Double arrows on the right mark 3.0 m from the ground floor down to the car park, 15.0 m up to the flat and 21.0 m up to the roof.': 'Một tòa nhà cao nhìn từ bên cạnh, đứng trên mặt đất, với các đường mảnh cho các tầng. Một giếng thang máy nét đứt chạy từ bãi đỗ xe dưới mặt đất lên tới mái. Một người đứng trong bãi đỗ xe và một người khác đứng trên sàn của một căn hộ. Các mũi tên hai đầu bên phải ghi 3,0 m từ tầng trệt xuống bãi đỗ xe, 15,0 m lên tới căn hộ và 21,0 m lên tới mái.'
