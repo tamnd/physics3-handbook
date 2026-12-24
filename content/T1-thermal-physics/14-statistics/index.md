@@ -24,7 +24,9 @@ After this chapter you can:
 - say why heat flows from hot to cold and why a gas spreads out, by counting;
 - find an entropy from a count with Boltzmann's formula, and a temperature from the slope of the entropy;
 - find the most likely speed, the mean speed and the root-mean-square speed of the molecules of a gas;
-- find the fraction of the molecules that are faster than a given speed, and use it to say which gases a planet keeps.
+- find the fraction of the molecules that are faster than a given speed, and use it to say which gases a planet keeps;
+- say how a turning drum sorts atoms by speed, and why it does not see the curve of the gas itself;
+- measure how the speeds of shaken beads spread, with a phone.
 
 ## Are you ready?
 

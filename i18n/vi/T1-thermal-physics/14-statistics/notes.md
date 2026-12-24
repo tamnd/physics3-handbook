@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/14-statistics/notes.md
-source_hash: "fe3d187f"
+source_hash: "b03f8ef1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,10 @@ Năm 1876, Josef Loschmidt, một người bạn của Boltzmann, đặt ra mộ
 
 ::: note {for=history}
 Boltzmann chưa bao giờ viết phương trình trên bia mộ mình dưới dạng ấy. Người viết là Max Planck, khi ông đếm số cách chia năng lượng giữa các dao động tử vào năm 1900. Ông cũng đặt cho hằng số ấy tên gọi $k$ và cho nó giá trị đầu tiên [@planck1901]. Trong phép đếm của Planck, các bậc năng lượng không chịu co về không, và vật lí lượng tử bắt đầu.
+:::
+
+::: note {for=history}
+Otto Stern làm phép thử trực tiếp đầu tiên ở Frankfurt năm 1920 [@stern1920]. Ông nung một sợi dây platin có phủ bạc trong chân không. Các nguyên tử bạc bay qua những khe hẹp tới một tấm kim loại lạnh, còn các khe và tấm kim loại cùng quay quanh sợi dây. Trong lúc nguyên tử đang bay thì tấm kim loại đã đi tiếp, nên vết bạc bị lệch. Stern tìm được khoảng \qty{650}{m/s}, trong khi ông chờ đợi 534. Einstein cho ông biết điều còn thiếu: nguyên tử nhanh đi qua một cái khe thường xuyên hơn. Stern in lời đính chính ngay trong năm ấy, và nó đưa hai con số lại gần nhau [@toennies2011]. Ông được trao giải Nobel năm 1943, cho những công trình khác với các chùm nguyên tử.
 :::
 
 ## Đi tiếp về đâu

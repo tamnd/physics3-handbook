@@ -1,7 +1,7 @@
 ---
 title: Bước đầu với thống kê
 source: content/T1-thermal-physics/14-statistics/index.md
-source_hash: "3b616456"
+source_hash: "4598d0a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,9 @@ Sau chương này bạn có thể:
 - giải thích bằng phép đếm vì sao nhiệt truyền từ nóng sang lạnh và vì sao chất khí tản ra;
 - tìm entropy từ một phép đếm bằng công thức Boltzmann, và tìm nhiệt độ từ độ dốc của entropy;
 - tìm tốc độ dễ gặp nhất, tốc độ trung bình và tốc độ căn quân phương của các phân tử khí;
-- tìm tỉ lệ các phân tử nhanh hơn một tốc độ cho trước, và nhờ đó cho biết một hành tinh giữ được những khí nào.
+- tìm tỉ lệ các phân tử nhanh hơn một tốc độ cho trước, và nhờ đó cho biết một hành tinh giữ được những khí nào;
+- giải thích một cái trống quay phân loại nguyên tử theo tốc độ như thế nào, và vì sao nó không thấy đúng đường cong của chất khí;
+- đo phân bố tốc độ của các hạt cườm bị lắc bằng một chiếc điện thoại.
 
 ## Bạn đã sẵn sàng chưa?
 

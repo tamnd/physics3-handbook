@@ -63,3 +63,27 @@ The speeds in four noble gases at \qty{300}{K}, for @exr:stt-name-the-gas.
 ::: exercise exr:stt-reaction {level=2 kind=estimation}
 Cooks and chemists have a rule: near room temperature, many reactions run about twice as fast when it is \qty{10}{K} warmer. Suppose that a reaction happens only when a hit brings the energy $E$, and that its rate goes as the Boltzmann factor $e^{-E/(k_\mathrm{B}T)}$. (a) Which $E$ makes the rate double from 300 to \qty{310}{K}? Give it in electronvolts, and compare it with $k_\mathrm{B}T$. (b) What fraction is the Boltzmann factor at \qty{300}{K}? (c) Milk turns sour in one day at \qty{25}{°C}. How long does it keep in a fridge at \qty{4}{°C}, if the same $E$ holds for it?
 :::
+
+## Beams and beads
+
+::: exercise exr:stt-drum {level=1 kind=computation}
+A drum has $L = \qty{0.25}{m}$ and grooves that wind by $\varphi = 6.0°$. Helium, $M = \qty{4.003}{g/mol}$, comes from a vessel at \qty{300}{K}. (a) At which speed is the peak behind the drum? (b) How many turns per minute does the drum need there? (c) The grooves let an atom pass if the angle is right to within $0.30°$. Which speeds pass at this setting? (d) The vessel is cooled to \qty{75}{K}. At how many turns per minute is the peak now?
+:::
+
+::: exercise exr:stt-stern {level=2 kind=derivation}
+In 1920 Otto Stern measured the speed of silver atoms, $M = \qty{107.9}{g/mol}$, that left a hot wire. He found about \qty{650}{m/s}. He took the silver to be at its melting point, \qty{961}{°C} [@toennies2011]. (a) Find the root-mean-square speed in a gas of silver at this temperature. By how much did his result miss it? (b) In a beam the speeds go as $v^3e^{-v^2/v_\mathrm{p}^2}$. Show that the mean kinetic energy of its atoms is $2k_\mathrm{B}T$. (c) Find the root-mean-square speed in the beam, and compare it with his result. (d) A gas leaks through a small hole into a vacuum, and no heat flows in. Does the gas that stays behind get warmer or colder?
+:::
+
+::: exercise exr:stt-exponent {level=2 kind=data}
+Is the power of $v$ in @eq:stt-beam four, as the count says? Suppose the intensity goes as $v^n e^{-v^2/v_\mathrm{p}^2}$. (a) Show that with $y = v/v_\mathrm{m}$ the curve is
+$$ \frac{I}{I_\mathrm{m}} = \left(y^2e^{1 - y^2}\right)^{n/2} . $$
+(b) Run 57 of Miller and Kusch has $I = 4.77$ at $y = 0.477$ and $I = 7.84$ at $y = 1.514$, with $I_\mathrm{m} = 20$. Find $n$ from each point. (c) What would the first point be for $n = 3$ and for $n = 5$? (d) Why does a point near $y = 1$ tell nothing about $n$?
+:::
+
+::: exercise exr:stt-tray {level=2 kind=estimation}
+The beads of @lab:stt-beads follow @eq:stt-lab-plane with $v_\mathrm{rms} = \qty{11.7}{cm/s}$. (a) What fraction of them is faster than twice this speed? What is the fraction in a gas in space? (b) Estimate the highest speed among 240 beads. (c) Each bead has a mass of \qty{0.10}{g}. Which temperature would a gas in a plane need for this mean energy in each of its particles? (d) Why does the tray not glow?
+:::
+
+::: exercise exr:stt-neon-leak {level=2 kind=estimation}
+Neon has two common kinds of atoms, with 20.0 and \qty{22.0}{g/mol}. In the air there are 9.8 light ones for each heavy one. Neon leaks through a wall with fine holes into an empty vessel. (a) Which kind leaks faster, and by what factor? (b) A little of the gas is let through, and then a little of that through the next wall, and so on. How many walls does it take until 99 % of the atoms are of the light kind? (c) Would the factor be larger if the gas were hotter?
+:::
