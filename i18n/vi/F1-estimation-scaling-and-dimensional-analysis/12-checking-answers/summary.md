@@ -21,7 +21,7 @@ reviewed_by: ""
 | $g$ | gia tốc rơi tự do | @sec:san-limits |
 | $m_1$, $m_2$ | hai khối lượng của một máy Atwood | @sec:san-limits |
 | $a$ | gia tốc của các khối lượng | @sec:san-limits |
-| $T$ | lực căng của dây, hoặc thời gian ánh sáng đi từ một sao siêu mới | @sec:san-limits |
+| $T$ | lực căng của dây, hoặc thời gian ánh sáng đi từ một siêu tân tinh | @sec:san-limits |
 | $f$ | tiêu cự của một thấu kính | @sec:san-limits |
 | $d_\mathrm{o}$, $d_\mathrm{i}$ | khoảng cách từ vật và từ ảnh tới một thấu kính | @sec:san-limits |
 | $c$ | tốc độ ánh sáng | @sec:san-size |

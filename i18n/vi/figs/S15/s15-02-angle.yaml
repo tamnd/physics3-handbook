@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-02-angle.py in Vietnamese.
+'$d = 50\,\mathrm{m}$': '$d = 50\,\mathrm{m}$'
+'$F$': '$F$'
+'$F\cos\theta$': '$F\cos\theta$'
+'$F\sin\theta$': '$F\sin\theta$'
+'$\theta$': '$\theta$'
+'A box sits on level snow. A solid arrow from the middle of the box points up and to the right, marked F. A dotted line runs to the right from the same point, and a small arc between it and the arrow is marked theta. Two dashed arrows start at the middle of the box: one along the snow to the right, marked F cos theta, and one straight up, marked F sin theta. Thin dotted lines join the tip of the solid arrow to their tips. Under the snow an open arrow points to the right, marked d equals 50 m.': 'Một hộp nằm trên tuyết phẳng. Một mũi tên liền từ giữa hộp chỉ lên trên và sang phải, ghi F. Một đường chấm chạy sang phải từ cùng điểm ấy, và cung nhỏ giữa đường này với mũi tên ghi theta. Hai mũi tên nét đứt bắt đầu ở giữa hộp: một mũi dọc theo mặt tuyết sang phải, ghi F cos theta, và một mũi thẳng lên, ghi F sin theta. Các đường chấm mảnh nối đầu mũi tên liền với đầu hai mũi tên ấy. Dưới mặt tuyết có mũi tên rỗng chỉ sang phải, ghi d bằng 50 m.'

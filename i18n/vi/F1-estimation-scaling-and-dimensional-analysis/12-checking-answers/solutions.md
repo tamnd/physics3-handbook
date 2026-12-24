@@ -147,7 +147,7 @@ Lấy đạo hàm mỗi công thức theo $t$, và viết kết quả chỉ theo
 :::
 
 ::: answer exr:san-far-sources
-(a) 12,4 ms. (b) 0,248 năm, tức khoảng 91 ngày. (c) Sao siêu mới.
+(a) 12,4 ms. (b) 0,248 năm, tức khoảng 91 ngày. (c) Siêu tân tinh.
 :::
 
 ::: solution exr:san-far-sources
@@ -155,11 +155,11 @@ Lấy đạo hàm mỗi công thức theo $t$, và viết kết quả chỉ theo
 
 (b) $10\,000\ \text{năm} \times 2.48 \times 10^{-5} = 0.248$ năm, tức 91 ngày.
 
-(c) Mặt Trời chiếu sáng và gửi neutrino không ngừng, nên không có thời điểm nào trong ánh sáng của nó để so với một thời điểm trong neutrino của nó. Một sao siêu mới gửi một loạt neutrino ngắn rồi mới tới ánh sáng, và có thể đo khoảng thời gian giữa chúng. Neutrino tới trước ánh sáng ba tháng sẽ dễ thấy.
+(c) Mặt Trời chiếu sáng và gửi neutrino không ngừng, nên không có thời điểm nào trong ánh sáng của nó để so với một thời điểm trong neutrino của nó. Một siêu tân tinh gửi một loạt neutrino ngắn rồi mới tới ánh sáng, và có thể đo khoảng thời gian giữa chúng. Neutrino tới trước ánh sáng ba tháng sẽ dễ thấy.
 :::
 
 ::: answer exr:san-neutrino-mass
-(a) $\Delta t = T\, \frac{m^{2}c^{4}}{2}\left(\frac{1}{E_1^{2}} - \frac{1}{E_2^{2}}\right)$, với $T = \qty{5.10e12}{s}$. (b) Khoảng 17 eV. (c) Bản thân loạt neutrino ở ngôi sao kéo dài nhiều giây.
+(a) $\Delta t = T\, \frac{m^{2}c^{4}}{2}\left(\frac{1}{E_1^{2}} - \frac{1}{E_2^{2}}\right)$, với $T = \qty{5.10e12}{s}$. (b) Khoảng 17 eV. (c) Bản thân loạt neutrino ở ngôi sao đã kéo dài vài giây.
 :::
 
 ::: solution exr:san-neutrino-mass
@@ -171,7 +171,7 @@ với $T = 162\,000\ \text{năm} = \qty{5.10e12}{s}$.
 $$ m^{2}c^{4} \le \frac{2 \times \qty{13}{s}}{\qty{5.10e12}{s} \times \qty{0.01701}{MeV^{-2}}} = \qty{3.0e-10}{MeV^2} , $$
 nên $mc^{2} \le \qty{1.7e-5}{MeV}$, tức khoảng 17 eV.
 
-(c) Các neutrino không rời ngôi sao cùng một lúc. Sự co sập gửi chúng ra trong vài giây, nên một phần của 13 s đến từ ngôi sao, và khối lượng có thể nhỏ hơn. Dữ liệu cho một giá trị lớn nhất, không cho một giá trị.
+(c) Các neutrino không rời ngôi sao cùng một lúc. Sự sụp đổ gửi chúng ra trong vài giây, nên một phần của 13 s đến từ ngôi sao, và khối lượng có thể nhỏ hơn. Dữ liệu cho một giá trị lớn nhất, không cho một giá trị.
 :::
 
 ::: hint exr:san-neutrino-mass

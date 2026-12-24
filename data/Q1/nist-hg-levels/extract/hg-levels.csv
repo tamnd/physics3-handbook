@@ -1,0 +1,18 @@
+# Hg I levels of the configurations 6s2, 6s6p, 6s7s, 6s7p and 6s6d and the first ionization limit, from the NIST Atomic Spectra Database, by data/Q1/nist-hg-levels/fetch.py; cm-1 above 6s2 1S0
+configuration,term,J,level_cm-1,unc_cm-1
+5d10.6s2,1S,0,0.000,0.006
+5d10.6s.6p,3P*,0,37644.982,0.009
+5d10.6s.6p,3P*,1,39412.237,0.007
+5d10.6s.6p,3P*,2,44042.909,0.007
+5d10.6s.6p,1P*,1,54068.6829,0.005
+5d10.6s.7s,3S,1,62350.325,0.007
+5d10.6s.7s,1S,0,63928.120,0.008
+5d10.6s.7p,3P*,0,69516.576,0.013
+5d10.6s.7p,3P*,1,69661.803,0.020
+5d10.6s.7p,3P*,2,71207.296,0.011
+5d10.6s.7p,1P*,1,71294.86,0.05
+5d10.6s.6d,1D,2,71333.053,0.006
+5d10.6s.6d,3D,1,71336.005,0.009
+5d10.6s.6d,3D,2,71396.073,0.006
+5d10.6s.6d,3D,3,71431.180,0.010
+Hg II 6s,limit,,84184.15,0.05

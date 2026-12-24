@@ -47,9 +47,9 @@ $$ \frac{v - c}{c} = \frac{\delta t}{t_c - \delta t} \approx \frac{\delta t}{t_c
 
 Kết quả bằng 6 lần độ bất định của nó, và bài báo gọi nó là một dị thường [@opera2011]. Độ lớn của nó có phải là một điều ngạc nhiên không? Thuyết tương đối, đã được kiểm nghiệm theo nhiều cách trong một thế kỉ, nói rằng không gì có khối lượng đi nhanh hơn ánh sáng. Riêng điều đó đã làm cho tuyên bố trở thành một điều ngạc nhiên lớn. Nhưng còn có một phép kiểm tra thuộc loại khác, từ một ngôi sao.
 
-## Một phép kiểm tra từ một sao siêu mới
+## Một phép kiểm tra từ một siêu tân tinh
 
-Ngày 23 tháng 2 năm 1987, một ngôi sao nổ trong Đám Mây Magellan Lớn, một thiên hà nhỏ gần thiên hà của chúng ta. Hai máy dò đặt trong hầm mỏ, Kamiokande II ở Nhật Bản và IMB ở Hoa Kỳ, bắt được một loạt neutrino từ nó. Kamiokande II thấy 11 sự kiện trong 13 s, lúc 7:35:35 UT [@hirata1987], và IMB thấy 8 sự kiện trong 6 s vào cùng lúc đó [@bionta1987]. Ánh sáng của vụ nổ được thấy muộn hơn. Những tấm ảnh sớm nhất cho thấy nó trong báo cáo đầu tiên về sao siêu mới được chụp ở Siding Spring, Úc, vào ngày 23,443 tháng 2 UT [@kunkel1987], tức 10:38 UT. Đó là khoảng 3,0 h sau các neutrino. Đám Mây Magellan Lớn cách chúng ta $49.59$ kpc [@pietrzynski2019], nên ánh sáng mất khoảng 162 000 năm để tới chúng ta. Các neutrino và ánh sáng đã chạy đua trong 162 000 năm và tới nơi cách nhau chỉ vài giờ.
+Ngày 23 tháng 2 năm 1987, một ngôi sao nổ trong Đám Mây Magellan Lớn, một thiên hà nhỏ gần thiên hà của chúng ta. Hai máy dò đặt trong hầm mỏ, Kamiokande II ở Nhật Bản và IMB ở Hoa Kỳ, bắt được một loạt neutrino từ nó. Kamiokande II thấy 11 sự kiện trong 13 s, lúc 7:35:35 UT [@hirata1987], và IMB thấy 8 sự kiện trong 6 s vào cùng lúc đó [@bionta1987]. Ánh sáng của vụ nổ được thấy muộn hơn. Những tấm ảnh sớm nhất cho thấy nó trong báo cáo đầu tiên về siêu tân tinh được chụp ở Siding Spring, Úc, vào ngày 23,443 tháng 2 UT [@kunkel1987], tức 10:38 UT. Đó là khoảng 3,0 h sau các neutrino. Đám Mây Magellan Lớn cách chúng ta $49.59$ kpc [@pietrzynski2019], nên ánh sáng mất khoảng 162 000 năm để tới chúng ta. Các neutrino và ánh sáng đã chạy đua trong 162 000 năm và tới nơi cách nhau chỉ vài giờ.
 
 ::: example ex:san-sn1987a-bound (Cận từ SN 1987A)
 Đặt cận cho $|v - c|/c$ của các neutrino của SN 1987A. Sau đó tìm xem các neutrino sẽ tới trước ánh sáng bao lâu nếu chúng có tốc độ của OPERA.
@@ -67,7 +67,7 @@ Bài báo OPERA cho cùng cận đó, $|v - c|/c < 2 \times 10^{-9}$ [@opera2012
 Phần $|v - c|/c$ mà tốc độ của neutrino khác $c$, trên cùng một trục logarit. Tuyên bố đầu tiên của OPERA năm 2011 là $2.48 \times 10^{-5}$ [@opera2011]. Kết quả đã sửa năm 2012 là $(2.7 \pm 4.6) \times 10^{-6}$, với hai độ bất định gộp lại [@opera2012], và vạch của nó kéo xuống tới không. Cận từ SN 1987A là $2 \times 10^{-9}$, và vùng tô bóng phía trên nó bị loại trừ.
 :::
 
-Phép kiểm tra mạnh, nhưng nó không phải là một chứng minh. Các neutrino của sao siêu mới có năng lượng khoảng 10 MeV, còn các neutrino của OPERA khoảng 17 GeV, lớn hơn gần 2000 lần [@opera2012]. Một tốc độ tăng theo năng lượng về nguyên tắc có thể qua được phép thử thứ nhất mà không qua được phép thử thứ hai. Vậy cận không giải quyết được câu hỏi. Nó nói điều ngạc nhiên lớn đến mức nào. Một tuyên bố cần một ngoại lệ một hệ số $10^{4}$ đối với một cận thì cần bằng chứng mạnh.
+Phép kiểm tra mạnh, nhưng nó không phải là một chứng minh. Các neutrino của siêu tân tinh có năng lượng khoảng 10 MeV, còn các neutrino của OPERA khoảng 17 GeV, lớn hơn gần 2000 lần [@opera2012]. Một tốc độ tăng theo năng lượng về nguyên tắc có thể qua được phép thử thứ nhất mà không qua được phép thử thứ hai. Vậy cận không giải quyết được câu hỏi. Nó nói điều ngạc nhiên lớn đến mức nào. Một tuyên bố cần một ngoại lệ một hệ số $10^{4}$ đối với một cận thì cần bằng chứng mạnh.
 
 ## Sợi cáp lỏng
 

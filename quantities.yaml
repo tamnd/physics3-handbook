@@ -5440,6 +5440,137 @@
   dim: L
   unit: m
   home: Q1/08-bohr-model
+# Q1 Modern Physics, chapter 9
+- symbol: q
+  name: mass ratio of the atom and the electron
+  dim: 1
+  unit: 1
+  home: Q1/09-franck-hertz
+- symbol: M
+  name: mass of the atom that the electron hits
+  dim: M
+  unit: kg
+  home: Q1/09-franck-hertz
+- symbol: K
+  name: kinetic energy of the electron before the collision
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'E_\mathrm{x}'
+  name: excitation energy of a level
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: 'K_\mathrm{th}'
+  name: threshold kinetic energy of an inelastic collision
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: '\sigma'
+  name: cross-section of the exciting collisions
+  dim: L^2
+  unit: m^2
+  home: Q1/09-franck-hertz
+- symbol: n
+  name: number of atoms per unit volume
+  dim: L^-3
+  unit: 1/m^3
+  home: Q1/09-franck-hertz
+- symbol: x
+  name: distance along the path of an electron
+  dim: L
+  unit: m
+  home: Q1/09-franck-hertz
+- symbol: '\ell'
+  name: mean free path of an electron
+  dim: L
+  unit: m
+  home: Q1/09-franck-hertz
+- symbol: p
+  name: pressure of the mercury vapour
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: Q1/09-franck-hertz
+- symbol: T
+  name: temperature of the vapour
+  dim: Θ
+  unit: K
+  home: Q1/09-franck-hertz
+- symbol: L
+  name: distance from the cathode to the grid
+  dim: L
+  unit: m
+  home: Q1/09-franck-hertz
+- symbol: 'V_\mathrm{a}'
+  name: accelerating voltage of a Franck-Hertz tube
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: 'V_\mathrm{r}'
+  name: retarding voltage of a Franck-Hertz tube
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: I
+  name: current to the collector
+  dim: I
+  unit: A
+  home: Q1/09-franck-hertz
+- symbol: 'V_\mathrm{c}'
+  name: contact potential between the grid and the cathode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: '\phi_\mathrm{G}'
+  name: work function of the grid
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: '\phi_\mathrm{K}'
+  name: work function of the cathode
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: V_k
+  name: accelerating voltage of the peak or dip k
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: k
+  name: order of a peak or a dip
+  dim: 1
+  unit: 1
+  home: Q1/09-franck-hertz
+- symbol: '\delta_k'
+  name: energy gained over one mean free path at the dip k
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/09-franck-hertz
+- symbol: a_0
+  name: constant term of the parabola through the dips
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: a_1
+  name: linear coefficient of the parabola through the dips
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: a_2
+  name: quadratic coefficient of the parabola through the dips
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: A
+  name: intercept of the line through the spacings
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
+- symbol: S
+  name: slope of the line through the spacings
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/09-franck-hertz
 
 # T1 Thermal Physics
 - symbol: T

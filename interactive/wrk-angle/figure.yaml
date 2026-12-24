@@ -1,0 +1,114 @@
+# S15, chapter 2, fig:wrk-angle (02-wrk-angle.md). The sledge of ex:fan-sledge, drawn as a box, moves d = 50 m along
+# level snow while the rope pulls on it with the force F at the angle theta to the displacement. The reader turns the
+# pull from 0 to 180 degrees and sets its size from 0 to 200 N. The pull is drawn solid, and its components F cos theta
+# along the motion and F sin theta across it are drawn dashed. The readouts give cos theta, the component along the
+# motion and the work W = F d cos theta of eq:wrk-angle, in joules and in kilojoules. The work is positive below
+# 90 degrees, zero at 90 degrees and negative above it. The start values are the rope of ex:wrk-sledge, 120 N at
+# 30 degrees: 103.9 N along the motion and 5196 J, or 5.20 kJ.
+inputs:
+  - key: th
+    label:
+      en: "Angle between the pull and the displacement, <var>θ</var> (°)"
+      vi: "Góc giữa lực kéo và độ dịch chuyển, <var>θ</var> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 30
+  - key: F
+    label:
+      en: "Size of the pull, <var>F</var> (N)"
+      vi: "Độ lớn của lực kéo, <var>F</var> (N)"
+    min: 0
+    max: 200
+    step: 5
+    start: 120
+readout:
+  - key: c
+    label:
+      en: "cos <var>θ</var>"
+      vi: "cos <var>θ</var>"
+    digits: 3
+  - key: Fd
+    label:
+      en: "Component along the motion, <var>F</var> cos <var>θ</var>"
+      vi: "Thành phần dọc theo chuyển động, <var>F</var> cos <var>θ</var>"
+    unit: "N"
+    digits: 1
+  - key: W
+    label:
+      en: "Work of the pull over 50 m, <var>W</var> = <var>F</var><var>d</var> cos <var>θ</var>"
+      vi: "Công của lực kéo trên độ dịch chuyển 50 m, <var>W</var> = <var>F</var><var>d</var> cos <var>θ</var>"
+    unit: "J"
+    digits: 0
+  - key: Wk
+    label:
+      en: "The same work in kilojoules"
+      vi: "Công đó tính theo kJ"
+    unit: "kJ"
+    digits: 2
+# The say is none when the pull is zero; else example at 120 N and 30 degrees; else along at 0 degrees, back at
+# 180 degrees, right at 90 degrees, and pos or neg by the sign of cos theta.
+say:
+  example:
+    en: "This is the rope of the sledge example. A pull of {F} N at {th}° does {W} J of work over {d} m, about {Wk} kJ."
+    vi: "Đây là sợi dây của ví dụ về xe trượt. Lực kéo {F} N ở góc {th}° thực hiện công {W} J trên độ dịch chuyển {d} m, khoảng {Wk} kJ."
+  none:
+    en: "With no pull, the work is zero whatever the angle. A force must act to do work."
+    vi: "Khi không có lực kéo, công bằng không dù góc bằng bao nhiêu. Phải có lực tác dụng thì mới có công."
+  along:
+    en: "The pull points along the displacement, so the whole pull, {Fd} N, acts along the motion. The work is F d = {W} J, the most for this pull."
+    vi: "Lực kéo hướng theo độ dịch chuyển, nên toàn bộ lực kéo, {Fd} N, tác dụng dọc theo chuyển động. Công bằng F d = {W} J, lớn nhất với lực kéo này."
+  pos:
+    en: "At {th}° the pull has a component of {Fd} N along the motion. The pull does positive work, F d cos θ = {W} J."
+    vi: "Ở góc {th}°, lực kéo có thành phần {Fd} N dọc theo chuyển động. Lực kéo thực hiện công dương, F d cos θ = {W} J."
+  right:
+    en: "At {th}° the pull is perpendicular to the displacement. Its component along the motion is zero, so the pull does no work."
+    vi: "Ở góc {th}°, lực kéo vuông góc với độ dịch chuyển. Thành phần dọc theo chuyển động bằng không, nên lực kéo không thực hiện công."
+  neg:
+    en: "At {th}° the component along the motion, {Fd} N, points back against the motion. The pull does negative work, F d cos θ = {W} J."
+    vi: "Ở góc {th}°, thành phần dọc theo chuyển động, {Fd} N, hướng ngược chiều chuyển động. Lực kéo thực hiện công âm, F d cos θ = {W} J."
+  back:
+    en: "The pull points straight back, against the displacement. The whole pull acts against the motion, and the work is −F d = {W} J."
+    vi: "Lực kéo hướng ngược chiều độ dịch chuyển. Toàn bộ lực kéo chống lại chuyển động, và công bằng −F d = {W} J."
+
+checks:
+  # the start values: the still, 120 N at 30 degrees over 50 m, W = 5196 J = 5.20 kJ
+  - in: {}
+    out: {c: 0.8660254037844387, Fd: 103.92304845413264, W: 5196.152422706632, Wk: 5.196152422706632, say: example}
+  # at right angles the pull does no work
+  - in: {th: 90}
+    out: {c: 0, Fd: 0, W: 0, Wk: 0, say: right}
+  # against the motion: W = -F d = -6000 J
+  - in: {th: 180}
+    out: {c: -1, Fd: -120, W: -6000, Wk: -6, say: back}
+  # along the motion: W = F d = 6000 J
+  - in: {th: 0}
+    out: {c: 1, Fd: 120, W: 6000, Wk: 6, say: along}
+  # no pull, no work, at any angle
+  - in: {F: 0}
+    out: {c: 0.8660254037844387, Fd: 0, W: 0, Wk: 0, say: none}
+  - in: {th: 90, F: 0}
+    out: {c: 0, Fd: 0, W: 0, Wk: 0, say: none}
+  - in: {th: 180, F: 0}
+    out: {c: -1, Fd: 0, W: 0, Wk: 0, say: none}
+  # cos 60 = 0.5: half of F d
+  - in: {th: 60}
+    out: {c: 0.5000000000000001, Fd: 60.000000000000014, W: 3000.000000000001, Wk: 3.000000000000001, say: pos}
+  # cos 120 = -0.5: the work is negative
+  - in: {th: 120}
+    out: {c: -0.4999999999999998, Fd: -59.99999999999997, W: -2999.9999999999986, Wk: -2.9999999999999987, say: neg}
+  # the high ends of both sliders
+  - in: {th: 0, F: 200}
+    out: {c: 1, Fd: 200, W: 10000, Wk: 10, say: along}
+  - in: {th: 180, F: 200}
+    out: {c: -1, Fd: -200, W: -10000, Wk: -10, say: back}
+  # just below and just above 90 degrees
+  - in: {th: 89, F: 200}
+    out: {c: 0.017452406437283376, Fd: 3.4904812874566753, W: 174.52406437283378, Wk: 0.17452406437283377, say: pos}
+  - in: {th: 91, F: 200}
+    out: {c: -0.017452406437283477, Fd: -3.4904812874566953, W: -174.52406437283477, Wk: -0.17452406437283477, say: neg}
+  # the smallest pull near both ends of the angle
+  - in: {th: 1, F: 5}
+    out: {c: 0.9998476951563913, Fd: 4.999238475781956, W: 249.9619237890978, Wk: 0.2499619237890978, say: pos}
+  - in: {th: 179, F: 5}
+    out: {c: -0.9998476951563913, Fd: -4.999238475781956, W: -249.9619237890978, Wk: -0.2499619237890978, say: neg}

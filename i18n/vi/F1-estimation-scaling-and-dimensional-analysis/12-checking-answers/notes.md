@@ -13,12 +13,12 @@ Khi các động cơ của chiếc Boeing 767 tắt, tổ bay không thể tới
 :::
 
 ::: note {for=history}
-Kamiokande II ở Nhật Bản và IMB ở Hoa Kỳ là những bể nước lớn, xây để tìm sự phân rã của proton. Ngày 23 tháng 2 năm 1987, chúng bắt được 11 và 8 neutrino từ SN 1987A, trong vòng 13 và 6 giây [@hirata1987; @bionta1987]. Trước đó chưa từng thấy neutrino nào từ một sao siêu mới. Loạt neutrino cho thấy sự co sập của một ngôi sao gửi phần lớn năng lượng của nó ra dưới dạng neutrino. Từ đó tới nay vài sự kiện này được dùng để thử tốc độ, khối lượng và thời gian sống của neutrino.
+Kamiokande II ở Nhật Bản và IMB ở Hoa Kỳ là những bể nước lớn, xây để tìm sự phân rã của proton. Ngày 23 tháng 2 năm 1987, chúng bắt được 11 và 8 neutrino từ SN 1987A, trong vòng 13 và 6 giây [@hirata1987; @bionta1987]. Trước đó chưa từng thấy neutrino nào từ một siêu tân tinh. Loạt neutrino cho thấy sự sụp đổ của một ngôi sao gửi phần lớn năng lượng của nó ra dưới dạng neutrino. Từ đó tới nay vài sự kiện này được dùng để thử tốc độ, khối lượng và thời gian sống của neutrino.
 :::
 
 ## Ứng dụng ngày nay
 
-Nhiều ngôn ngữ lập trình ngày nay có các thư viện gắn một đơn vị vào mỗi con số. Một thư viện như vậy đổi một con số theo pound-lực giây ra niutơn giây trước khi cộng, và dừng một chương trình cộng một độ dài với một thời gian. Các kĩ sư dùng chúng trong phần mềm cho tàu vũ trụ và máy bay, nơi một đơn vị sai gây tốn kém nhất. Trong y học, liều thuốc cho trẻ em được cho theo mỗi kilôgam, và nhiều bệnh viện chỉ cân trẻ em theo kilôgam để không ai phải đổi đơn vị. Các máy dò neutrino trên khắp thế giới được nối với nhau trong một hệ thống cảnh báo sớm sao siêu mới. Neutrino của một vụ co sập trong thiên hà của chúng ta tới nhiều giờ trước ánh sáng của nó, và một cảnh báo cho phép các kính thiên văn quay về phía ngôi sao kịp lúc để thấy nó sáng lên.
+Nhiều ngôn ngữ lập trình ngày nay có các thư viện gắn một đơn vị vào mỗi con số. Một thư viện như vậy đổi một con số theo pound-lực giây ra niutơn giây trước khi cộng, và dừng một chương trình cộng một độ dài với một thời gian. Các kĩ sư dùng chúng trong phần mềm cho tàu vũ trụ và máy bay, nơi một đơn vị sai gây tốn kém nhất. Trong y học, liều thuốc cho trẻ em được cho theo mỗi kilôgam, và nhiều bệnh viện chỉ cân trẻ em theo kilôgam để không ai phải đổi đơn vị. Các máy dò neutrino trên khắp thế giới được nối với nhau trong một hệ thống cảnh báo sớm siêu tân tinh. Neutrino của một vụ sụp đổ trong thiên hà của chúng ta tới nhiều giờ trước ánh sáng của nó, và một cảnh báo cho phép các kính thiên văn quay về phía ngôi sao kịp lúc để thấy nó sáng lên.
 
 ## Đi tiếp đến đâu
 

@@ -57,7 +57,7 @@ Dùng đường cơ sở $L = \qty{730534.61}{m}$ của OPERA. (a) Tìm $(v - c)
 :::
 
 ::: exercise exr:san-far-sources {level=1 kind=computation}
-Giả sử neutrino nhanh hơn ánh sáng một phần $2.48 \times 10^{-5}$, như OPERA tuyên bố lúc đầu. (a) Neutrino từ Mặt Trời sẽ tới trước ánh sáng của nó bao lâu, biết ánh sáng mất 500 s? (b) Neutrino của một sao siêu mới cách 10 000 năm ánh sáng trong thiên hà của chúng ta sẽ tới trước ánh sáng của nó bao lâu? (c) Với nguồn nào trong hai nguồn, các máy dò trên Trái Đất có thể thử tuyên bố đó, và vì sao?
+Giả sử neutrino nhanh hơn ánh sáng một phần $2.48 \times 10^{-5}$, như OPERA tuyên bố lúc đầu. (a) Neutrino từ Mặt Trời sẽ tới trước ánh sáng của nó bao lâu, biết ánh sáng mất 500 s? (b) Neutrino của một siêu tân tinh cách 10 000 năm ánh sáng trong thiên hà của chúng ta sẽ tới trước ánh sáng của nó bao lâu? (c) Với nguồn nào trong hai nguồn, các máy dò trên Trái Đất có thể thử tuyên bố đó, và vì sao?
 :::
 
 ::: exercise exr:san-neutrino-mass {level=3 kind=estimation}
