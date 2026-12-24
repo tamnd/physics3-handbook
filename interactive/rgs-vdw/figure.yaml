@@ -1,0 +1,71 @@
+# T1, chapter 13, fig:rgs-isotherms. An isotherm of the van der Waals equation for one mole, with the level line that
+# cuts off equal areas (the Maxwell construction), the critical isotherm (dashed) and the hill of the ends of the level
+# lines. a is in Pa m^6/mol^2 and b in cm^3/mol. The start values are those of carbon dioxide, tbl:rgs-ab, at 280 K.
+inputs:
+  - key: T
+    label:
+      en: "Temperature, in K"
+      vi: "Nhiệt độ, theo K"
+    min: 220
+    max: 400
+    step: 1
+    start: 280
+  - key: a
+    label:
+      en: "Pull of the molecules a, in Pa m⁶/mol²"
+      vi: "Lực hút giữa các phân tử a, theo Pa m⁶/mol²"
+    min: 0.1
+    max: 0.45
+    step: 0.002
+    start: 0.366
+  - key: b
+    label:
+      en: "Room of the molecules b, in cm³/mol"
+      vi: "Chỗ mà các phân tử chiếm b, theo cm³/mol"
+    min: 38
+    max: 60
+    step: 0.1
+    start: 42.8
+readout:
+  - key: tc
+    label:
+      en: "Critical temperature"
+      vi: "Nhiệt độ tới hạn"
+    unit: "K"
+    digits: 0
+  - key: pc
+    label:
+      en: "Critical pressure"
+      vi: "Áp suất tới hạn"
+    unit: "bar"
+    digits: 0
+  - key: gap
+    label:
+      en: "Length of the level line"
+      vi: "Độ dài của đoạn nằm ngang"
+    unit: "cm³/mol"
+    digits: 0
+say:
+  below:
+    en: "Below the critical temperature the curve has a loop. The level line at {p} bar cuts off equal areas, and at its ends liquid and gas lie together."
+    vi: "Dưới nhiệt độ tới hạn, đường cong có một chỗ uốn. Đoạn nằm ngang ở {p} bar cắt ra hai diện tích bằng nhau, và ở hai đầu của nó chất lỏng và chất khí nằm cùng nhau."
+  wide:
+    en: "Far below the critical temperature the loop is deep. The gas end of the level line lies outside the picture on the right."
+    vi: "Ở xa dưới nhiệt độ tới hạn, chỗ uốn rất sâu. Đầu bên khí của đoạn nằm ngang nằm ngoài hình, về phía bên phải."
+  near:
+    en: "At the critical temperature the loop shrinks to one point where the curve is flat. Liquid and gas have become the same."
+    vi: "Ở nhiệt độ tới hạn, chỗ uốn co lại thành một điểm, nơi đường cong nằm ngang. Chất lỏng và chất khí đã trở thành một."
+  above:
+    en: "Above the critical temperature the pressure falls all the way as the gas expands. No pressure splits it into liquid and gas."
+    vi: "Trên nhiệt độ tới hạn, áp suất giảm suốt dọc đường khi khí giãn ra. Không áp suất nào tách nó thành chất lỏng và chất khí."
+checks:
+  # carbon dioxide of fig:rgs-maxwell: 52.3 bar, 81 and 270 cm³/mol at 280 K
+  - in: {}
+    out: {tc: 304.7399234783596, pc: 73.99967003425822, gap: 189.1753902353855, p: 52, say: below}
+  - in: {T: 240}
+    out: {gap: 511.1221251224554, p: 26, say: wide}
+  - in: {T: 305}
+    out: {gap: 0, say: near}
+  # nitrogen has no level line at 280 K
+  - in: {a: 0.138, b: 38.7}
+    out: {tc: 127.07501193378961, pc: 34.12662908286169, gap: 0, say: above}

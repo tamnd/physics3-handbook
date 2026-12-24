@@ -44,5 +44,5 @@ def handle(c):
     angle_mark(c, edge, edge + (0.5, 0.0), edge + 0.5 * e, r"50^\circ", r=16.0, at=0.33)
     y = b + H + 0.32
     open_arrow(c, (-0.5, y), (0.08, y), w=0.035, head=0.13)
-    c.label((-0.21, y + 0.05), r"d = 150\,\mathrm{m}", pos="above")
+    c.label((-0.26, y + 0.12), r"d = 150\,\mathrm{m}", pos="above")
     ph.ground(c, -0.75, x + 0.45, 0.0)

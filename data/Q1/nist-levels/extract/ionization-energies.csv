@@ -1,0 +1,8 @@
+# Ionization energies of H I, He I, He II, Li I, Li II and Li III from the NIST Atomic Spectra Database, by data/Q1/nist-levels/fetch.py; eV
+Z,spectrum,ionization_energy_eV,unc_eV
+1,H I,13.598434599702,0.000000000012
+2,He I,24.587389011,0.000000025
+2,He II,54.4177655282,0.0000000010
+3,Li I,5.391714996,0.000000022
+3,Li II,75.6400970,0.0000012
+3,Li III,122.45435913,0.00000011

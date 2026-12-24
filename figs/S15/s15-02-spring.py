@@ -51,6 +51,6 @@ def spring(c):
     c.path([f(0, 0), f(0.20, SPRING_K * 0.20)], color="accent", width=style.CURVE)
     c.path([(XE, SY - GH / 2 - 0.05), f(SPRING_X1, F1)], color="muted", width=style.CTRL, dash="dashed")
     c.point(f(SPRING_X1, F1), r=2.0)
-    c.label(f(0.17, SPRING_K * 0.17), "F = k x", pos="above left", color="accent")
+    c.label(f(0.20, SPRING_K * 0.20), "F = k x", pos="right", color="accent")
     c.label(f(0.072, 6), "W", pos="center")
-    c.label(f(0.20, 76), r"k = 200\,\mathrm{N/m}", pos="left")
+    c.label(f(0.195, 70), r"k = 200\,\mathrm{N/m}", pos="left")

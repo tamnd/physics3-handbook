@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-07-lloyd.py in Vietnamese.
+'direct': 'trực tiếp'
+'reflected': 'phản xạ'
+'mirror': 'gương'
+'screen': 'màn'
+'$0.633\ \mathrm{mm}$': '$0{,}633\ \mathrm{mm}$'
+'(a)~the layout': '(a)~sơ đồ bố trí'
+'(b)~the fringes': '(b)~các vân'
+'Two panels. (a) A sketch, not to scale. A source S sits a height h above the plane of a flat mirror; its image S prime lies as far below. A screen stands a distance L away. A direct ray goes from S to a point P on the screen at a height y; a reflected ray goes from S down to the mirror and up to P, as if it came from S prime, shown by a dashed line. (b) The irradiance on the screen against y, from 0 at the mirror to 3 millimetres: it is zero at the mirror and rises and falls in equal fringes 0.633 millimetres apart, with a grey strip above that shows the same fringes, dark at the mirror.': 'Hai hình. (a) Một hình phác, không theo tỉ lệ. Một nguồn S nằm ở độ cao h phía trên mặt phẳng của một gương phẳng; ảnh S phẩy của nó nằm thấp hơn mặt gương một khoảng như thế. Một màn đặt ở cách một khoảng L. Một tia trực tiếp đi từ S tới một điểm P trên màn ở độ cao y; một tia phản xạ đi từ S xuống gương rồi lên P, như thể nó đến từ S phẩy, vẽ bằng một đường nét đứt. (b) Độ rọi trên màn theo y, từ 0 ở mặt gương đến 3 milimét: nó bằng không ở mặt gương rồi tăng giảm thành các vân đều nhau cách nhau 0,633 milimét, phía trên là một dải xám cho thấy cũng các vân đó, tối ở mặt gương.'

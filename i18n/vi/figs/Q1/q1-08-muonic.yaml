@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-08-muonic.py in Vietnamese.
+'proton': 'proton'
+'muonic hydrogen, first orbit': 'hiđrô muon, quỹ đạo thứ nhất'
+'hydrogen, first orbit': 'hiđrô, quỹ đạo thứ nhất'
+'A horizontal logarithmic axis of length from 0.1 to 100000 femtometres. A short bar at 0.84 fm is labelled proton. A bar at 284.7 fm is labelled muonic hydrogen, first orbit. A bar at 52918 fm is labelled hydrogen, first orbit. Arrows between the bars are labelled times 339 and times 186.': 'Một trục chiều dài nằm ngang theo thang logarit, từ 0,1 đến 100000 femtômét. Một thanh ngắn ở 0,84 fm ghi proton. Một thanh ở 284,7 fm ghi hiđrô muon, quỹ đạo thứ nhất. Một thanh ở 52918 fm ghi hiđrô, quỹ đạo thứ nhất. Các mũi tên giữa các thanh ghi nhân 339 và nhân 186.'

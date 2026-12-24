@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.5pt" height="191pt" viewBox="0 0 326.5 191">
 <!-- figure s15-02-spring from figs/S15/s15-02-spring.py, function spring; fig:wrk-spring -->
-<metadata id="m3-figure">{"name": "s15-02-spring", "source": "figs/S15/s15-02-spring.py", "function": "spring", "labels": ["fig:wrk-spring"], "sha256": "a54ea6364b3102d7e6f7b16a8e73c79714ee4ee6e0c15d98eaf2df81213d3f3e", "alt": "Two parts, one above the other. (a) A spring runs from a hatched wall on the left to a small grip marked hand. A dotted vertical line marks the natural length of the spring, and a double arrow marks the extension x from that line to the grip. An arrow F points right from the grip. (b) A graph of the pull F in newtons, from 0 to 80, against x in metres, from 0 to 0.20, with k = 200 N/m written at the top right. The origin lies under the dotted line. A straight line F = k x rises from the origin to 40 newtons at 0.20 metres. The triangle under it from 0 to 0.10 metres is shaded and marked W. A dashed line drops from the grip to a dot at 20 newtons and 0.10 metres, the corner of the triangle."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-spring", "source": "figs/S15/s15-02-spring.py", "function": "spring", "labels": ["fig:wrk-spring"], "sha256": "25728c3a53e330a1138e314559511b68211dd1a850be42a44629357c4762b516", "alt": "Two parts, one above the other. (a) A spring runs from a hatched wall on the left to a small grip marked hand. A dotted vertical line marks the natural length of the spring, and a double arrow marks the extension x from that line to the grip. An arrow F points right from the grip. (b) A graph of the pull F in newtons, from 0 to 80, against x in metres, from 0 to 0.20, with k = 200 N/m written at the top right. The origin lies under the dotted line. A straight line F = k x rises from the origin to 40 newtons at 0.20 metres. The triangle under it from 0 to 0.10 metres is shaded and marked W. A dashed line drops from the grip to a dot at 20 newtons and 0.10 metres, the corner of the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -232,38 +232,38 @@
 <use xlink:href="#glyph-1-3" x="137.056" y="78.333"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="233.357" y="135.309"/>
+<use xlink:href="#glyph-1-0" x="291.668" y="134.764"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-4" x="241.038" y="135.309"/>
+<use xlink:href="#glyph-1-4" x="299.349" y="134.764"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="249.328" y="135.309"/>
+<use xlink:href="#glyph-1-5" x="307.639" y="134.764"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="253.661" y="135.309"/>
+<use xlink:href="#glyph-1-1" x="311.972" y="134.764"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="172.472" y="174.047"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="236.778" y="92.179"/>
+<use xlink:href="#glyph-1-5" x="232.447" y="99.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="243.591" y="92.179"/>
+<use xlink:href="#glyph-1-4" x="239.26" y="99.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="251.881" y="92.179"/>
-<use xlink:href="#glyph-1-8" x="256.044" y="92.179"/>
-<use xlink:href="#glyph-1-8" x="260.207" y="92.179"/>
+<use xlink:href="#glyph-1-7" x="247.55" y="99.142"/>
+<use xlink:href="#glyph-1-8" x="251.713" y="99.142"/>
+<use xlink:href="#glyph-1-8" x="255.876" y="99.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="265.867" y="92.179"/>
+<use xlink:href="#glyph-0-8" x="261.537" y="99.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="272.125" y="92.179"/>
+<use xlink:href="#glyph-1-9" x="267.795" y="99.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="276.825" y="92.179"/>
+<use xlink:href="#glyph-0-7" x="272.495" y="99.142"/>
 </g>
 </svg>

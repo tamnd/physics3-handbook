@@ -1,0 +1,11 @@
+# hydrogen at 288.15 K from the NIST Chemistry WebBook (SRD 69), by data/T1/nist-webbook-real-gases/fetch.py; p in MPa, rho in mol/L
+p_MPa,rho_mol_L
+10.000000,3.9320194
+20.000000,7.4111027
+30.000000,10.492561
+40.000000,13.235697
+50.000000,15.693996
+60.000000,17.912401
+70.000000,19.927873
+80.000000,21.770686
+90.000000,23.465677

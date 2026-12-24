@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.82pt" height="183.36pt" viewBox="0 0 193.82 183.36">
 <!-- figure s15-02-exr-well from figs/S15/s15-02-exr-well.py, function well; fig:wrk-exr-well -->
-<metadata id="m3-figure">{"name": "s15-02-exr-well", "source": "figs/S15/s15-02-exr-well.py", "function": "well", "labels": ["fig:wrk-exr-well"], "sha256": "d07ca93ee080c0156ef27f01a8df1d7af2a7a21c0ec9c86ec5a553e32cccf672", "alt": "A well seen in cut: a shaft between two walls goes down into the ground, with water at the bottom. A bucket hangs in the shaft on a rope. The rope goes straight up to a pulley that hangs from a beam on a post, runs over the top of the pulley, and goes to the hands of a person on the right, who walks away from the well. An open arrow beside the shaft points up, marked 7.5 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-exr-well", "source": "figs/S15/s15-02-exr-well.py", "function": "well", "labels": ["fig:wrk-exr-well"], "sha256": "95aefbfe9fb0e68110740138ac8fa09c3802c15a527755763b43d9b36141dd0f", "alt": "A well seen in cut: a shaft between two walls goes down into the ground, with water at the bottom. A bucket hangs in the shaft on a rope. The rope goes straight up to a pulley that hangs from a beam on a post, runs over the top of the pulley, and goes to the hands of a person on the right, who walks away from the well. An open arrow beside the shaft points up, marked 7.5 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -26,8 +26,6 @@
 </defs>
 <path fill="#bbcaf3" d="M 60.65 180.34 L 97.38 180.34 L 97.38 163.11 L 60.65 163.11 Z M 60.65 180.34 "/>
 <path fill="#e9eaec" d="M 84.75 25.37 C 84.75 22.21 82.18 19.64 79.01 19.64 C 75.84 19.64 73.28 22.21 73.28 25.37 C 73.28 28.54 75.84 31.11 79.01 31.11 C 82.18 31.11 84.75 28.54 84.75 25.37 Z M 84.75 25.37 "/>
-<path fill="#c4c7cc" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 79.31 -178.56 L 86.23 -178.56 L 86.23 -77.75 L 79.31 -77.75 Z M 79.31 -178.56 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
-<path fill="#c4c7cc" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 123.08 -178.56 L 130 -178.56 L 130 -77.75 L 123.08 -77.75 Z M 123.08 -178.56 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 32.65 -92.16 L 79.31 -92.16 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 32.65 -92.16 L 27.81 -99.07 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
@@ -51,6 +49,8 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 217 -92.16 L 212.15 -99.07 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
 </g>
+<path fill="#c4c7cc" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 79.31 -178.56 L 86.23 -178.56 L 86.23 -77.75 L 79.31 -77.75 Z M 79.31 -178.56 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
+<path fill="#c4c7cc" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 123.08 -178.56 L 130 -178.56 L 130 -77.75 L 123.08 -77.75 Z M 123.08 -178.56 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
 <path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 68.94 -92.16 L 68.94 -8.65 L 109.28 -8.65 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 104.66 -8.65 L 104.66 -23.04 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 110.41 -23.04 C 110.41 -19.87 107.83 -17.29 104.66 -17.29 C 101.48 -17.29 98.9 -19.87 98.9 -23.04 C 98.9 -26.22 101.48 -28.8 104.66 -28.8 C 107.83 -28.8 110.41 -26.22 110.41 -23.04 Z M 110.41 -23.04 " transform="matrix(0.997, 0, 0, -0.997, -25.28, 2.406)"/>

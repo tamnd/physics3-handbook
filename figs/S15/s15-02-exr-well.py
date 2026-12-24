@@ -28,12 +28,13 @@ PH, ARM, LEAN = 1.6, 180.0, 0.03
 @figure("s15-02-exr-well", size=(3.4, 2.6), alt=ALT)
 def well(c):
     c.region([(-IN, -DEEP), (IN, -DEEP), (IN, -1.2), (-IN, -1.2)], color="series1", k=0.7)
+    # the ground first, so that the walls cover the first hatch stroke on the right
+    ph.ground(c, -1.25, -IN - WALL, 0.0)
+    ph.ground(c, IN + WALL, 1.95, 0.0)
     for s in (-1, 1):
         x0, x1 = sorted((s * IN, s * (IN + WALL)))
         c.path([(x0, -DEEP), (x1, -DEEP), (x1, RIM), (x0, RIM)], color="ink", width=style.VECTOR, closed=True,
                fill="muted!40")
-    ph.ground(c, -1.25, -IN - WALL, 0.0)
-    ph.ground(c, IN + WALL, 1.95, 0.0)
     post = -0.62
     c.path([(post, 0.0), (post, 1.45), (0.08, 1.45)], color="ink", width=2.0)
     pul = ph.pulley(c, PUL, PR, support=(0.0, 1.45))

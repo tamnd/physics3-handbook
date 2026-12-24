@@ -1,0 +1,75 @@
+# F4, chapter 8, fig:stl-two-density. The string of ex:stl-two-densities, 1.0 m long at the tension 4.0 N, with the
+# density mu1 on the left half and mu2 on the right half. The reader sets the two densities. The frequencies are the
+# roots of the condition at the knot, found by a scan and bisection. Computed from the formula, not simulated. At the
+# start, 1 g/m and 4 g/m, the figure is the still picture figs/F4/f4-08-two-density.py.
+inputs:
+  - key: mu1
+    label:
+      en: "Density of the left half, <var>μ</var><sub>1</sub> (g/m)"
+      vi: "Mật độ nửa trái, <var>μ</var><sub>1</sub> (g/m)"
+    min: 0.5
+    max: 8
+    step: 0.1
+    start: 1
+  - key: mu2
+    label:
+      en: "Density of the right half, <var>μ</var><sub>2</sub> (g/m)"
+      vi: "Mật độ nửa phải, <var>μ</var><sub>2</sub> (g/m)"
+    min: 0.5
+    max: 8
+    step: 0.1
+    start: 4
+readout:
+  - key: f1
+    label:
+      en: "first frequency, <var>f</var><sub>1</sub>"
+      vi: "tần số thứ nhất, <var>f</var><sub>1</sub>"
+    unit: "Hz"
+    digits: 3
+  - key: f2
+    label:
+      en: "second frequency, <var>f</var><sub>2</sub>"
+      vi: "tần số thứ hai, <var>f</var><sub>2</sub>"
+    unit: "Hz"
+    digits: 3
+  - key: f3
+    label:
+      en: "third frequency, <var>f</var><sub>3</sub>"
+      vi: "tần số thứ ba, <var>f</var><sub>3</sub>"
+    unit: "Hz"
+    digits: 3
+  - key: ratio
+    label:
+      en: "ratio <var>f</var><sub>2</sub>/<var>f</var><sub>1</sub>"
+      vi: "tỉ số <var>f</var><sub>2</sub>/<var>f</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+say:
+  uniform:
+    en: "Computed from the formula. With equal halves the string is uniform: the modes are sines and the frequencies go 1 : 2 : 3."
+    vi: "Tính từ công thức. Hai nửa như nhau thì dây đồng đều: các mode là hàm sin và các tần số theo tỉ lệ 1 : 2 : 3."
+  right:
+    en: "Computed from the formula. The right half is heavier, so its waves are shorter and the hump of mode 1 leans into it. The second frequency is {ratio} times the first, not twice."
+    vi: "Tính từ công thức. Nửa phải nặng hơn, nên sóng trên đó ngắn hơn và cái bướu của mode 1 nghiêng về phía nó. Tần số thứ hai gấp {ratio} lần tần số thứ nhất, không phải gấp đôi."
+  left:
+    en: "Computed from the formula. The left half is heavier, so its waves are shorter and the hump of mode 1 leans into it. The second frequency is {ratio} times the first, not twice."
+    vi: "Tính từ công thức. Nửa trái nặng hơn, nên sóng trên đó ngắn hơn và cái bướu của mode 1 nghiêng về phía nó. Tần số thứ hai gấp {ratio} lần tần số thứ nhất, không phải gấp đôi."
+# 1 and 4 g/m: 19.232, 44.013 and 63.246 Hz, a node at the knot in mode 3. Swapping the halves mirrors the shapes and
+# keeps the frequencies. Equal halves of 1 g/m: 31.623 Hz and its multiples.
+checks:
+  - in: {mu1: 1, mu2: 4}
+    out: {f1: 19.232133080211867, f2: 44.013420123155726, f3: 63.24555320336759, ratio: 2.2885355430720042, say: right}
+  - in: {mu1: 1, mu2: 1}
+    out: {f1: 31.622776601683796, f2: 63.24555320336759, f3: 94.86832980505139, ratio: 2.0, say: uniform}
+  - in: {mu1: 4, mu2: 1}
+    out: {f1: 19.232133080211867, f2: 44.01342012315571, f3: 63.24555320336759, ratio: 2.288535543072004, say: left}
+  - in: {mu1: 0.5, mu2: 8}
+    out: {f1: 14.235079702552266, f2: 34.22625923620653, f3: 55.216459863785076, ratio: 2.4043602109280755, say: right}
+  - in: {mu1: 8, mu2: 0.5}
+    out: {f1: 14.235079702552266, f2: 34.22625923620653, f3: 55.216459863785076, ratio: 2.4043602109280755, say: left}
+  - in: {mu1: 8, mu2: 8}
+    out: {f1: 11.180339887498949, f2: 22.360679774997898, f3: 33.54101966249685, ratio: 2.0, say: uniform}
+  - in: {mu1: 0.5, mu2: 0.5}
+    out: {f1: 44.721359549995796, f2: 89.44271909999159, f3: 134.1640786499874, ratio: 2.0, say: uniform}
+  - in: {mu1: 2, mu2: 3}
+    out: {f1: 19.901982861461747, f2: 40.590274283822765, f3: 59.78134083383422, ratio: 2.039509056277095, say: right}

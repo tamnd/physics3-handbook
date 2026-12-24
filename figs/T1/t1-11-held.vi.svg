@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.94pt" height="144.68pt" viewBox="0 0 372.94 144.68">
 <!-- figure t1-11-held from figs/T1/t1-11-held.py, function held; fig:mxr-held -->
-<metadata id="m3-figure">{"name": "t1-11-held", "source": "figs/T1/t1-11-held.py", "function": "held", "labels": ["fig:mxr-held"], "sha256": "20329becd822e83bf574e96a993f14018c3c8dfd85815838dcf80fea4c747bdb", "sidecar": "3d13cacf22559a18c70b6f52447221cd47b2babef00ddbd3e3d4ae846c53eecd", "alt": "Two graphs for one mole of nitrogen against the volume in litres, from 10 to 50, through the point A at about 25 litres. (a) The pressure in kilopascals. Two falling curves cross at A, at 100 kilopascals. The curve at a fixed temperature falls gently, from about 250 at 10 litres to 50 at 50 litres. The curve at a fixed entropy falls more steeply, from about 360 to 38. (b) The energy in kilojoules. At a fixed temperature it is a flat line at 6.24. At a fixed entropy it falls from about 9.0 at 10 litres to 4.7 at 50 litres, and a short line at A shows its slope, minus 100 joules per litre."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-held", "source": "figs/T1/t1-11-held.py", "function": "held", "labels": ["fig:mxr-held"], "sha256": "7fa9f50753b3188514043e0855efaf23aa96bc651cf57eeda7da13d3c605300c", "sidecar": "3d13cacf22559a18c70b6f52447221cd47b2babef00ddbd3e3d4ae846c53eecd", "alt": "Two graphs for one mole of nitrogen against the volume in litres, from 10 to 50, through the point A at about 25 litres. (a) The pressure in kilopascals. Two falling curves cross at A, at 100 kilopascals. The curve at a fixed temperature falls gently, from about 250 at 10 litres to 50 at 50 litres. The curve at a fixed entropy falls more steeply, from about 360 to 38. (b) The energy in kilojoules. At a fixed temperature it is a flat line at 6.24. At a fixed entropy it falls from about 9.0 at 10 litres to 4.7 at 50 litres, and a short line at A shows its slope, minus 100 joules per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -405,27 +405,27 @@
 <use xlink:href="#glyph-1-2" x="243.724" y="10.248"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="273.384" y="67.833"/>
-<use xlink:href="#glyph-2-5" x="278.233" y="67.833"/>
-<use xlink:href="#glyph-2-6" x="283.047" y="67.833"/>
-<use xlink:href="#glyph-2-7" x="285.471" y="67.833"/>
-<use xlink:href="#glyph-2-8" x="289.47" y="67.833"/>
+<use xlink:href="#glyph-2-4" x="264.627" y="68.709"/>
+<use xlink:href="#glyph-2-5" x="269.476" y="68.709"/>
+<use xlink:href="#glyph-2-6" x="274.289" y="68.709"/>
+<use xlink:href="#glyph-2-7" x="276.714" y="68.709"/>
+<use xlink:href="#glyph-2-8" x="280.713" y="68.709"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-9" x="294.534" y="67.833"/>
-<use xlink:href="#glyph-2-10" x="299.061" y="67.833"/>
+<use xlink:href="#glyph-2-9" x="285.776" y="68.709"/>
+<use xlink:href="#glyph-2-10" x="290.303" y="68.709"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-1" x="305.807" y="67.833"/>
-<use xlink:href="#glyph-2-5" x="310.387" y="67.833"/>
-<use xlink:href="#glyph-2-11" x="315.201" y="67.833"/>
-<use xlink:href="#glyph-2-4" x="319.71" y="67.833"/>
-<use xlink:href="#glyph-2-12" x="324.559" y="67.833"/>
+<use xlink:href="#glyph-2-1" x="297.049" y="68.709"/>
+<use xlink:href="#glyph-2-5" x="301.63" y="68.709"/>
+<use xlink:href="#glyph-2-11" x="306.443" y="68.709"/>
+<use xlink:href="#glyph-2-4" x="310.952" y="68.709"/>
+<use xlink:href="#glyph-2-12" x="315.801" y="68.709"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-9" x="331.269" y="67.833"/>
-<use xlink:href="#glyph-2-13" x="335.796" y="67.833"/>
-<use xlink:href="#glyph-2-6" x="340.305" y="67.833"/>
+<use xlink:href="#glyph-2-9" x="322.511" y="68.709"/>
+<use xlink:href="#glyph-2-13" x="327.038" y="68.709"/>
+<use xlink:href="#glyph-2-6" x="331.547" y="68.709"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-2-14" x="227.893" y="35.815"/>
@@ -453,7 +453,7 @@
 <use xlink:href="#glyph-2-6" x="293.256" y="35.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="267.293" y="70.623"/>
+<use xlink:href="#glyph-1-4" x="252.985" y="84.546"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="260.211" y="98.532"/>

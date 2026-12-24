@@ -34,7 +34,7 @@ Find $h_\mathrm{max}$ on the Earth and on Mars for rock with $\sigma_\mathrm{y} 
 
 The data set `planet-peaks` gives the tallest mountain, from base to peak, on eleven bodies. Where the source gives a range of the height, the data set keeps it. With the masses and the radii of `nasa-planets`, each body gets its gravity $g = GM/R^{2}$. @fig:phe-peaks plots the height against $1/g$ on log axes. The line is @eq:phe-hmax for strong rock. On log axes it is a straight line of slope 1.
 
-::: figure fig:phe-peaks {fig=f1-11-peaks width=1}
+::: figure fig:phe-peaks {fig=f1-11-peaks width=1 interactive=phe-mountain-gravity}
 The tallest mountain from base to peak on eleven bodies, against one over the gravity at the surface, on log axes, from `planet-peaks` and `nasa-planets`. Full dots are bodies of rock, open dots bodies of ice and rock. Bars give the range of the height in the source, and an arrow down marks a height given as an upper limit. The line is the bound $\sigma_\mathrm{y}/(\rho g)$ for strong rock.
 :::
 

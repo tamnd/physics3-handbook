@@ -1,0 +1,54 @@
+# Q1, chapter 8, fig:bhr-rydberg-mass. The reader sets the mass M of the nucleus, from one electron mass
+# (positronium) to a million. The two bodies circle their centre of mass at a fixed separation; the circle of the
+# nucleus shrinks as M grows. The constant R_M = R_inf/(1 + m_e/M) of eq:bhr-rm sets the line n = 3 to 2 in vacuum,
+# 1/lambda = R_M (1/4 - 1/9), with R_inf = 10973731.568157 /m (CODATA 2022): 1312.22 nm for positronium, 656.47 nm
+# near hydrogen and 656.11 nm for a nucleus at rest. The share (lambda_M - lambda_inf)/lambda_inf = m_e/M falls on the
+# line of slope -1 of the still figure.
+inputs:
+  - key: lgM
+    label:
+      en: "Mass of the nucleus, log<sub>10</sub>(<var>M</var>/<var>m</var><sub>e</sub>)"
+      vi: "Khối lượng hạt nhân, log<sub>10</sub>(<var>M</var>/<var>m</var><sub>e</sub>)"
+    min: 0
+    max: 6
+    step: 0.01
+    start: 3.26
+readout:
+  - key: M
+    label:
+      en: "<var>M</var>/<var>m</var><sub>e</sub>"
+      vi: "<var>M</var>/<var>m</var><sub>e</sub>"
+    unit: ""
+    digits: 0
+  - key: RM
+    label:
+      en: "<var>R</var><sub><var>M</var></sub>/<var>R</var><sub>∞</sub>"
+      vi: "<var>R</var><sub><var>M</var></sub>/<var>R</var><sub>∞</sub>"
+    unit: ""
+    digits: 6
+  - key: lam
+    label:
+      en: "Line <var>n</var> = 3 to 2 in vacuum"
+      vi: "Vạch <var>n</var> = 3 về 2 trong chân không"
+    unit: "nm"
+    digits: 3
+say:
+  rm:
+    en: "A nucleus of {M} electron masses gives the constant {RM} times R∞, and the line from n = 3 to 2 lies at {lam} nm in vacuum."
+    vi: "Với hạt nhân nặng {M} lần electron, hằng số bằng {RM} lần R∞, và vạch từ n = 3 về 2 nằm ở {lam} nm trong chân không."
+checks:
+  # M = 10^lgM, RM = 1/(1 + 1/M) and lam = 1e9/(R_inf RM (1/4 - 1/9)) nm, computed in Python
+  - in: {}
+    out: {M: 1819.7008586099826, RM: 0.9994507609554469, lam: 656.4728369332305, say: rm}
+  - in: {lgM: 0}
+    out: {M: 1, RM: 0.5, lam: 1312.2245528389965, say: rm}
+  - in: {lgM: 2.32}
+    out: {M: 208.92961308540387, RM: 0.9952364986277893, lam: 659.252627213865, say: rm}
+  - in: {lgM: 3.26}
+    out: {M: 1819.7008586099826, RM: 0.9994507609554469, lam: 656.4728369332305, say: rm}
+  - in: {lgM: 3.56}
+    out: {M: 3630.780547701014, RM: 0.9997246529665365, lam: 656.292984745931, say: rm}
+  - in: {lgM: 4}
+    out: {M: 10000, RM: 0.9999000099990001, lam: 656.1778876471401, say: rm}
+  - in: {lgM: 6}
+    out: {M: 1000000, RM: 0.9999990000010001, lam: 656.1129325317746, say: rm}

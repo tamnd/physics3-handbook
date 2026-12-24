@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="82.1pt" viewBox="0 0 372.15 82.1">
 <!-- figure f2-12-correction from figs/F2/f2-12-correction.py, function correction; fig:sys-correction -->
-<metadata id="m3-figure">{"name": "f2-12-correction", "source": "figs/F2/f2-12-correction.py", "function": "correction", "labels": ["fig:sys-correction"], "sha256": "a01affc57061c26da367989827cc4b9aa7fdbf66febb1d7d9a7edd4dd41e2f0a", "alt": "A number line in m from 28.448 to 28.458. A dot at 28.4500 with a short bar labelled mean of the readings. An arrow labelled c = 4.91 mm runs right from it to a second dot at 28.4549 with a longer bar, labelled corrected length."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-correction", "source": "figs/F2/f2-12-correction.py", "function": "correction", "labels": ["fig:sys-correction"], "sha256": "4a1222d7b74c639860212284a7da60a647010019895e18fb3ac85135d5b3eccf", "alt": "A number line in m from 28.448 to 28.458. A dot at 28.4500 with a short bar labelled mean of the readings. An arrow labelled c = 4.91 mm runs right from it to a second dot at 28.4549 with a longer bar, labelled corrected length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

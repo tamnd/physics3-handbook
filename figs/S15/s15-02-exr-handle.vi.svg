@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.54pt" height="154.34pt" viewBox="0 0 188.54 154.34">
 <!-- figure s15-02-exr-handle from figs/S15/s15-02-exr-handle.py, function handle; fig:wrk-exr-handle -->
-<metadata id="m3-figure">{"name": "s15-02-exr-handle", "source": "figs/S15/s15-02-exr-handle.py", "function": "handle", "labels": ["fig:wrk-exr-handle"], "sha256": "91756f92163df56dcecf2b65fc99e862a9c94ebf75933585e2b9d6d7e666aed3", "sidecar": "db134a179942945b8a672a5d4a096f9bad61cccfcbe041f14c12ac9ab45afc4c", "alt": "A person walks to the right on a level platform. Behind her a suitcase stands upright on two small wheels. A straight handle runs from the top right corner of the suitcase up to the right, to her back hand, at an angle marked 50 degrees above a dotted level line. An open arrow above the suitcase points right, marked d = 150 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-exr-handle", "source": "figs/S15/s15-02-exr-handle.py", "function": "handle", "labels": ["fig:wrk-exr-handle"], "sha256": "2289e0236941cdb1261251d0040b259cc01abe0a28f390a2695729e2c506def0", "sidecar": "db134a179942945b8a672a5d4a096f9bad61cccfcbe041f14c12ac9ab45afc4c", "alt": "A person walks to the right on a level platform. Behind her a suitcase stands upright on two small wheels. A straight handle runs from the top right corner of the suitcase up to the right, to her back hand, at an angle marked 50 degrees above a dotted level line. An open arrow above the suitcase points right, marked d = 150 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -155,17 +155,17 @@
 <use xlink:href="#glyph-1-0" x="115.271" y="80.501"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="35.371" y="58.237"/>
+<use xlink:href="#glyph-0-2" x="31.278" y="52.478"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="42.361" y="58.237"/>
+<use xlink:href="#glyph-0-3" x="38.269" y="52.478"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="50.629" y="58.237"/>
-<use xlink:href="#glyph-0-0" x="54.781" y="58.237"/>
-<use xlink:href="#glyph-0-1" x="58.932" y="58.237"/>
+<use xlink:href="#glyph-0-4" x="46.536" y="52.478"/>
+<use xlink:href="#glyph-0-0" x="50.688" y="52.478"/>
+<use xlink:href="#glyph-0-1" x="54.839" y="52.478"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="64.577" y="58.237"/>
+<use xlink:href="#glyph-2-0" x="60.484" y="52.478"/>
 </g>
 </svg>

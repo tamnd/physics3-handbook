@@ -26,6 +26,21 @@ title: Summary
 - A flute acts as an open pipe and a clarinet as a closed one. Both go sharp in warm air, by 1.7 percent from $\qty{20}{°C}$ to $\qty{30}{°C}$.
 - A bottle is a Helmholtz resonator. A plug of air in the neck swings on the spring of the air in the body, with $f = (v/2\pi)\sqrt{A/(V L_\mathrm{eff})}$ (@eq:mus-helmholtz). Water in the bottle raises its note.
 
+*Timbre.*
+
+- A note that repeats is a sum of harmonics at $f_1$, $2f_1$, $3f_1$ and on. Their strengths, the spectrum, give the note its timbre.
+- On the same A4, the recorded flute has three strong harmonics, while the violin has seven within 15 dB of its fundamental (@fig:mus-spectra).
+- A string plucked at the fraction $\beta$ of its length has the amplitudes $b_n \propto \sin(n\pi\beta)/n^2$ (@eq:mus-pluck). A pluck at the middle has no even harmonics; a pluck near the bridge sounds brighter.
+- A note also has an attack and a decay. The recorded guitar note falls by about 14 dB each second, and its high harmonics die first.
+
+*Scales.*
+
+- Two notes sound smooth together when their harmonics coincide: the octave $2$, the fifth $3/2$ and the fourth $4/3$.
+- Two tones of nearly the same frequency beat at $f_\mathrm{b} = \lvert f_2 - f_1\rvert$ (@eq:mus-beats). Guitarists tune by making the beats stop.
+- Twelve pure fifths overshoot seven octaves by 1.36 percent, since $(3/2)^{12} = 129.75$ and $2^7 = 128$.
+- Equal temperament splits the octave into twelve steps of $2^{1/12} = 1.059463$. With A4 at $\qty{440}{Hz}$, the note $k$ steps above it has $f = \qty{440}{Hz} \times 2^{k/12}$ (@eq:mus-equal). Its fifth is 0.11 percent narrow.
+- The lab finds the mass per length of a string from the slope of $f_1$ against $\sqrt{F_\mathrm{T}}$.
+
 ## Quantities
 
 | Quantity | Symbol | Formula | Unit |
@@ -41,6 +56,9 @@ title: Summary
 | frequency of mode $n$ of a closed pipe | $f_n$ | $nv/(4L)$, $n$ odd | $\mathrm{Hz}$ |
 | sounding length of a pipe | $L_\mathrm{eff}$ | $L + 0.6r$ for each open end | $\mathrm{m}$ |
 | frequency of a Helmholtz resonator | $f$ | $(v/2\pi)\sqrt{A/(V L_\mathrm{eff})}$ | $\mathrm{Hz}$ |
+| amplitude of mode $n$ of a pluck | $b_n$ | $2h\sin(n\pi\beta)/(n^2\pi^2\beta(1 - \beta))$ | $\mathrm{m}$ |
+| beat frequency | $f_\mathrm{b}$ | $\lvert f_2 - f_1\rvert$ | $\mathrm{Hz}$ |
+| frequency in equal temperament | $f$ | $\qty{440}{Hz} \times 2^{k/12}$ | $\mathrm{Hz}$ |
 
 ## Symbols
 
@@ -72,3 +90,11 @@ title: Summary
 | $V$ | the volume of the body of a bottle | @sec:mus-pipes |
 | $K$ | the bulk modulus of air | @sec:mus-pipes |
 | $x$ | how far the plug is pushed in | @sec:mus-pipes |
+| $b_n$ | the amplitude of mode $n$ of a plucked string | @sec:mus-timbre |
+| $h$ | the height of a pluck | @sec:mus-timbre |
+| $\beta$ | the pluck point, as a fraction of the length | @sec:mus-timbre |
+| $f_\mathrm{b}$ | the beat frequency | @sec:mus-scales |
+| $f_2$ | the frequency of a second tone, which beats with a tone at $f_1$ | @sec:mus-scales |
+| $k$ | the number of steps from A4 | @sec:mus-scales |
+| $s$ | the slope of $f_1$ against $\sqrt{F_\mathrm{T}}$ | @sec:mus-string-lab |
+| $m$ | the mass of the bucket and its water | @sec:mus-string-lab |

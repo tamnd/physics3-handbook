@@ -1,0 +1,69 @@
+# F4, chapter 8, fig:stl-shoot. Shooting for the modes of the hanging chain, with a bead at its lower end. The
+# reader sets the tried eigenvalue Lam = lam L and the mass ratio m of the bead. Each shot steps the equation up
+# from the lower end by Runge-Kutta of order four, as figs/F4/_f4_08b.py. At the start, Lam = 1.2 and m = 0, the
+# shot is the dashed one of the still picture figs/F4/f4-08-shoot.py.
+inputs:
+  - key: lam
+    label:
+      en: "Tried eigenvalue, <var>Λ</var> = <var>λL</var>"
+      vi: "Giá trị riêng thử, <var>Λ</var> = <var>λL</var>"
+    min: 0.5
+    max: 12
+    step: 0.01
+    start: 1.2
+  - key: m
+    label:
+      en: "Mass of the bead over the mass of the chain, <var>m</var>"
+      vi: "Khối lượng hạt chia cho khối lượng sợi xích, <var>m</var>"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 0
+readout:
+  - key: miss
+    label:
+      en: "miss at the hook, <var>X</var>(1)"
+      vi: "độ lệch tại móc, <var>X</var>(1)"
+    unit: ""
+    digits: 5
+  - key: share
+    label:
+      en: "miss over the widest swing"
+      vi: "độ lệch chia cho biên độ lớn nhất"
+    unit: ""
+    digits: 4
+  - key: zeros
+    label:
+      en: "zeros inside the chain"
+      vi: "số không điểm trong sợi xích"
+    unit: ""
+    digits: 0
+say:
+  lands:
+    en: "Computed by stepping the equation. The shot lands on the hook: this value of Λ is a mode. Zeros of its shape inside the chain: {zeros}."
+    vi: "Tính bằng cách đi từng bước theo phương trình. Phát bắn rơi đúng vào móc: giá trị Λ này là một mode. Số không điểm của nó trong sợi xích: {zeros}."
+  right:
+    en: "Computed by stepping the equation. The shot passes the hook on the right. Change Λ until the miss changes sign: a mode lies in between."
+    vi: "Tính bằng cách đi từng bước theo phương trình. Phát bắn đi qua bên phải móc. Đổi Λ tới khi độ lệch đổi dấu: giữa hai giá trị đó có một mode."
+  left:
+    en: "Computed by stepping the equation. The shot passes the hook on the left. Change Λ until the miss changes sign: a mode lies in between."
+    vi: "Tính bằng cách đi từng bước theo phương trình. Phát bắn đi qua bên trái móc. Đổi Λ tới khi độ lệch đổi dấu: giữa hai giá trị đó có một mode."
+# Lam = 1.2 and 1.7 miss by 0.11543 and -0.10041 on the two sides of the first mode 1.4458; 7.6178 is the second
+# mode. With a bead of the mass of the chain the first mode is 1.1160, and at Lam = 4 the widest swing is at the hook.
+checks:
+  - in: {lam: 1.2, m: 0}
+    out: {miss: 0.11543282267739227, share: 0.11543282267739227, zeros: 0, say: right}
+  - in: {lam: 1.7, m: 0}
+    out: {miss: -0.10041307408413416, share: -0.10041307408413416, zeros: 1, say: left}
+  - in: {lam: 1.4458, m: 0}
+    out: {miss: -1.5148502525530287e-06, share: -1.5148502525530287e-06, zeros: 0, say: lands}
+  - in: {lam: 10, m: 0}
+    out: {miss: 0.2288448190984261, share: 0.2288448190984261, zeros: 2, say: right}
+  - in: {lam: 1.116, m: 1}
+    out: {miss: 2.264597809913116e-05, share: 2.264597809913116e-05, zeros: 0, say: lands}
+  - in: {lam: 4, m: 1}
+    out: {miss: -1.6420893609025036, share: -1, zeros: 1, say: left}
+  - in: {lam: 12, m: 2}
+    out: {miss: -4.061836099506093, share: -0.8917995643715158, zeros: 1, say: left}
+  - in: {lam: 0.5, m: 2}
+    out: {miss: 0.5150846828333951, share: 0.5150846828333951, zeros: 0, say: right}

@@ -5,15 +5,16 @@
    (eq:wrk-gravity), so the net work is zero. The ramp and the table are drawn to scale, 80 px per metre, with the top
    of the ramp fixed at the left edge of the table, so a gentle ramp reaches far to the left; at 90 degrees the ramp
    is the side of the table and the push is a straight lift. The bag is a box on the ramp, not to scale, and the push
-   is a solid ink arrow up the ramp from the middle of the front face of the bag, 0.35 px per newton. A steep ramp
+   is a solid ink arrow up the ramp from the middle of the front face of the bag, 0.525 px per newton. A steep ramp
    on a low table is shorter than the bag and the push together, so the arrow starts on the bag, never behind it,
    and no part of it or of its label goes below the floor. The arc of alpha is at
    the foot of the ramp, L is marked beside the ramp, and h on a measure right of the table. Each label takes the
    first free place from a short list, clear of the other labels and of the lines. At 0.80 m and 15, 30 and
-   60 degrees the drawing is one ramp of the still figs/S15/s15-02-ramps.py. */
+   60 degrees the drawing is one ramp of the still figs/S15/s15-02-ramps.py, but the push is 1.5 times as long as
+   there (0.35 px per newton in the still), so that at 10 degrees it is more than its head. */
 phbFigure("wrk-ramps", (function () {
   var G = 9.81, M = 12, FG = M * G, TOL = 1e-9;
-  var SW = 640, SH = 236, Y0 = 180, PX = 566, PR = 596, HX = 610, K = 80, BW = 20, BH = 14, KF = 0.35, AR = 30;
+  var SW = 640, SH = 236, Y0 = 180, PX = 566, PR = 596, HX = 610, K = 80, BW = 20, BH = 14, KF = 0.525, AR = 30;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2, extra) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"' +

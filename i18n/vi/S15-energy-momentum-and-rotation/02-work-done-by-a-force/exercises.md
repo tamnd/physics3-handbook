@@ -99,15 +99,15 @@ Lực của tay theo quãng đường cho xe đẩy ở @exr:wrk-trolley. Lực 
 ## Bài thực hành
 
 ::: exercise exr:wrk-lab-sheet (Tấm nhựa) {level=2 kind=data}
-Dùng các số đo mô phỏng của tấm nhựa trong bảng ở @sec:wrk-ramp-lab, với $L = \qty{1.200}{m}$ và $F_\text{lift} = \qty{17.7}{N}$. (a) Với mỗi hàng, tìm $\sin\alpha = h/L$ và $\cos\alpha$. (b) Với mỗi hàng, tìm $\mu_k$ từ công thêm, như trong bài thực hành. Tìm trung bình của bốn giá trị, và so sánh với giá trị 0,12 mà máy tính đã dùng. (c) Mỗi số chỉ phân tán khoảng \qty{0.15}{N}. Tìm độ phân tán mà điều này gây ra cho công thêm và cho $\mu_k$. Bốn giá trị của bạn có khớp nhau trong độ phân tán đó không? (d) @fig:wrk-exr-lab vẽ công thêm theo $h$ cho cả tấm ván trần và tấm nhựa. Vì sao các điểm của mỗi mặt gần như thẳng hàng theo phương ngang? (e) Dự đoán số chỉ của cân cho tấm nhựa ở $h = \qty{0.600}{m}$.
+Dùng các số đọc mô phỏng của tấm nhựa trong bảng ở @sec:wrk-ramp-lab, với $L = \qty{1.200}{m}$ và $F_\text{lift} = \qty{17.7}{N}$. (a) Với mỗi hàng, tìm $\sin\alpha = h/L$ và $\cos\alpha$. (b) Với mỗi hàng, tìm $\mu_k$ từ công thêm, như trong bài thực hành. Tìm trung bình của bốn giá trị, và so sánh với giá trị 0,12 mà máy tính đã dùng. (c) Mỗi số chỉ phân tán khoảng \qty{0.15}{N}. Tìm độ phân tán mà điều này gây ra cho công thêm và cho $\mu_k$. Bốn giá trị của bạn có khớp nhau trong độ phân tán đó không? (d) @fig:wrk-exr-lab vẽ công thêm theo $h$ cho cả tấm ván trần và tấm nhựa. Vì sao các điểm của mỗi mặt gần như thẳng hàng theo phương ngang? (e) Dự đoán số chỉ của cân cho tấm nhựa ở $h = \qty{0.600}{m}$.
 :::
 
 ::: figure fig:wrk-exr-lab {fig=s15-02-exr-lab width=0.9}
-Công thêm $W_\text{board} - W_\text{lift}$ theo độ cao $h$ cho bài thực hành ở @exr:wrk-lab-sheet (số đo mô phỏng). Chấm tròn: tấm ván trần. Hình vuông: tấm nhựa. Các thanh sai số cho độ phân tán \qty{0.18}{J}. Hãy tự vẽ đường nằm ngang qua mỗi tập điểm.
+Công thêm $W_\text{board} - W_\text{lift}$ theo độ cao $h$ cho bài thực hành ở @exr:wrk-lab-sheet (số đọc mô phỏng). Chấm tròn: tấm ván trần. Hình vuông: tấm nhựa. Các thanh sai số cho độ phân tán \qty{0.18}{J}. Hãy tự vẽ đường nằm ngang qua mỗi tập điểm.
 :::
 
 ::: exercise exr:wrk-lab-tilt (Gấp đôi công) {level=3 kind=derivation}
-Trong bài thực hành, cân kéo túi lên tấm ván với tốc độ không đổi. (a) Chứng tỏ rằng $W_\text{board}/W_\text{lift} = 1 + \mu_k/\tan\alpha$. (b) Với tấm ván trần, $\mu_k = 0{,}30$. Tìm độ nghiêng mà ở đó công kéo lên tấm ván gấp đôi công nâng. Tìm độ cao $h$ của vạch khi $L = \qty{1.200}{m}$. (c) Tìm tỉ số $W_\text{board}/W_\text{lift}$ cho mỗi hàng số đo mô phỏng của tấm ván trần. Đáp số của bạn ở (b) nằm giữa hai độ cao nào? (d) Tỉ số thay đổi thế nào khi tấm ván tiến dần tới nằm ngang?
+Trong bài thực hành, cân kéo túi lên tấm ván với tốc độ không đổi. (a) Chứng tỏ rằng $W_\text{board}/W_\text{lift} = 1 + \mu_k/\tan\alpha$. (b) Với tấm ván trần, $\mu_k = 0{,}30$. Tìm độ nghiêng mà ở đó công kéo lên tấm ván gấp đôi công nâng. Tìm độ cao $h$ của vạch khi $L = \qty{1.200}{m}$. (c) Tìm tỉ số $W_\text{board}/W_\text{lift}$ cho mỗi hàng số đọc mô phỏng của tấm ván trần. Đáp số của bạn ở (b) nằm giữa hai độ cao nào? (d) Tỉ số thay đổi thế nào khi tấm ván tiến dần tới nằm ngang?
 :::
 
 ## Các quan niệm sai

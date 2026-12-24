@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-12-olbers-shells.py in Vietnamese.
+'you': 'bạn'
+'shell at $r$: $N$ stars, each $F$': 'lớp vỏ ở $r$: $N$ ngôi sao, mỗi sao $F$'
+'shell at $2r$: $4N$ stars, each $F/4$': 'lớp vỏ ở $2r$: $4N$ ngôi sao, mỗi sao $F/4$'
+'number $\propto r^2$, brightness $\propto 1/r^2$': 'số sao $\propto r^2$, độ sáng $\propto 1/r^2$'
+'so each shell gives us the same light': 'nên mỗi lớp vỏ cho cùng lượng ánh sáng'
+'A diagram not to scale: an observer at the centre of two thin rings of the same thickness, the slices of two shells of stars. The inner ring, at distance r, holds 6 large dots for bright stars. The outer ring, at distance 2r, holds 24 dots of a quarter of the area. Text beside it reads: the shell at r has N stars, each giving light F; the shell at 2r has 4N stars, each giving F/4; the number grows as r squared and the brightness falls as 1 over r squared, so each shell gives the same light.': 'Hình vẽ không theo tỉ lệ: một người quan sát ở tâm của hai vành mỏng có cùng độ dày, là lát cắt của hai lớp vỏ sao. Vành trong, ở khoảng cách r, có 6 chấm lớn cho các sao sáng. Vành ngoài, ở khoảng cách 2r, có 24 chấm với diện tích bằng một phần tư. Chữ bên cạnh ghi: lớp vỏ ở r có N ngôi sao, mỗi sao cho ánh sáng F; lớp vỏ ở 2r có 4N ngôi sao, mỗi sao cho F/4; số sao tăng theo r bình phương còn độ sáng giảm theo 1 trên r bình phương, nên mỗi lớp vỏ cho cùng một lượng ánh sáng.'

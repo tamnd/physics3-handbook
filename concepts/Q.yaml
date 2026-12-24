@@ -629,6 +629,22 @@
     vi: nguyên lí tương ứng
   home: Q1/08-bohr-model/06-bhr-limits
   prerequisites: [bohr-model, classical-physics]
+- id: resonance-line
+  term:
+    en: resonance line
+    vi: vạch cộng hưởng
+  forms:
+    en: [resonance lines]
+  home: Q1/08-bohr-model/07-bhr-sun-and-flames
+  prerequisites: [ground-state, absorption-spectrum]
+- id: quantum-defect
+  term:
+    en: quantum defect
+    vi: độ hụt lượng tử
+  forms:
+    en: [quantum defects]
+  home: Q1/08-bohr-model/07-bhr-sun-and-flames
+  prerequisites: [energy-level, rydberg-formula]
 - id: mean-free-path
   term:
     en: mean free path
