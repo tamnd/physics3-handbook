@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-10-index.py in Vietnamese.
+'violet, 1.3436': 'tím (1.3436)'
+'yellow, 1.3333': 'vàng (1.3333)'
+'red, 1.3305': 'đỏ (1.3305)'
+? 'A graph of the refractive index of water, from 1.328 to 1.346, against the wavelength from 380 to 750 nanometres. A smooth curve falls steeply at the left and more slowly at the right. Three dots on it are labelled violet at 400 nanometres and 1.3436, yellow at 589 and 1.3333, and red at 700 and 1.3305.'
+: 'Một đồ thị của chiết suất của nước, từ 1,328 tới 1,346, theo bước sóng từ 380 tới 750 nanômét. Một đường cong trơn giảm dốc ở bên trái và chậm hơn ở bên phải. Ba chấm trên đường có nhãn tím ở 400 nanômét và 1,3436, vàng ở 589 và 1,3333, và đỏ ở 700 và 1,3305.'

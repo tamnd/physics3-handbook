@@ -1,0 +1,12 @@
+# The labels of figs/S15/s15-02-spring.py in Vietnamese.
+'(a)': '(a)'
+'(b)': '(b)'
+'hand': 'tay'
+'$F$': '$F$'
+'$x$': '$x$'
+'$x\;(\mathrm{m})$': '$x\;(\mathrm{m})$'
+'$F\;(\mathrm{N})$': '$F\;(\mathrm{N})$'
+'$F = k x$': '$F = k x$'
+'$W$': '$W$'
+'$k = 200\,\mathrm{N/m}$': '$k = 200\,\mathrm{N/m}$'
+'Two parts, one above the other. (a) A spring runs from a hatched wall on the left to a small grip marked hand. A dotted vertical line marks the natural length of the spring, and a double arrow marks the extension x from that line to the grip. An arrow F points right from the grip. (b) A graph of the pull F in newtons, from 0 to 80, against x in metres, from 0 to 0.20, with k = 200 N/m written at the top right. The origin lies under the dotted line. A straight line F = k x rises from the origin to 40 newtons at 0.20 metres. The triangle under it from 0 to 0.10 metres is shaded and marked W. A dashed line drops from the grip to a dot at 20 newtons and 0.10 metres, the corner of the triangle.': 'Hai phần, phần này trên phần kia. (a) Một lò xo nối từ bức tường có gạch chéo bên trái đến một tay cầm nhỏ ghi tay. Một đường chấm thẳng đứng đánh dấu chiều dài tự nhiên của lò xo, và một mũi tên hai đầu đánh dấu độ giãn x từ đường đó đến tay cầm. Một mũi tên F hướng sang phải từ tay cầm. (b) Đồ thị lực kéo F tính bằng niutơn, từ 0 đến 80, theo x tính bằng mét, từ 0 đến 0,20, với k = 200 N/m ghi ở góc trên bên phải. Gốc tọa độ nằm dưới đường chấm. Một đường thẳng F = k x đi lên từ gốc tọa độ đến 40 niutơn ở 0,20 mét. Tam giác dưới đường này từ 0 đến 0,10 mét được tô màu và ghi W. Một đường nét đứt đi xuống từ tay cầm đến một chấm ở 20 niutơn và 0,10 mét, là đỉnh của tam giác.'

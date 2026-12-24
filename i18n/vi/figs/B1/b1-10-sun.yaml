@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-10-sun.py in Vietnamese.
+'visible': 'nhìn thấy'
+'above the air': 'trên lớp không khí'
+'on the ground': 'trên mặt đất'
+'oxygen': 'ôxi'
+'water': 'nước'
+? 'A graph of the power of sunlight on each square metre for each nanometre, from 0 to 2.2, against the wavelength from 280 to 1200 nanometres. A shaded strip from 380 to 750 is labelled visible. The upper curve, labelled above the air, rises steeply from the left, peaks near 450 nanometres at about 2.1, and falls slowly to about 0.5 at 1200. The lower curve, labelled on the ground, starts at zero below 300, peaks near 1.5 around 500, and has sharp dips labelled oxygen near 760 and water near 940 and 1130.'
+: 'Một đồ thị của công suất ánh nắng trên mỗi mét vuông cho mỗi nanômét, từ 0 tới 2,2, theo bước sóng từ 280 tới 1200 nanômét. Một dải tô bóng từ 380 tới 750 có nhãn nhìn thấy. Đường cong trên, có nhãn trên lớp không khí, đi lên dốc từ bên trái, đạt đỉnh gần 450 nanômét ở khoảng 2,1, rồi giảm chậm tới khoảng 0,5 ở 1200. Đường cong dưới, có nhãn trên mặt đất, bắt đầu từ không dưới 300, đạt đỉnh gần 1,5 quanh 500, và có những chỗ lõm sâu có nhãn ôxi gần 760 và nước gần 940 và 1130.'

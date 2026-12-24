@@ -1,0 +1,12 @@
+# The labels of figs/F2/f2-13-gravity.py in Vietnamese.
+'$\text{Hanoi}$': '$\text{Hà Nội}$'
+'$\text{Oslo}$': '$\text{Oslo}$'
+'$\text{simulation}$': '$\text{mô phỏng}$'
+'$\text{size}\;(\mathrm{m/s^2})$': '$\text{độ lớn}\;(\mathrm{m/s^2})$'
+'$\text{equator to pole}$': '$\text{xích đạo đến cực}$'
+'$U \text{ of the lab}$': '$U \text{ của bài thực hành}$'
+'$1\ \mathrm{km} \text{ of height}$': '$1\ \mathrm{km} \text{ độ cao}$'
+'$\text{disturbance, rms on land}$': '$\text{nhiễu, căn quân phương trên đất liền}$'
+'$10\ \mathrm{m} \text{ of height}$': '$10\ \mathrm{m} \text{ độ cao}$'
+'$\text{second order at } 1\ \mathrm{km}$': '$\text{bậc hai ở } 1\ \mathrm{km}$'
+'Two panels. (a) Normal gravity in m/s^2, marked 9.78, 9.80 and 9.82, against latitude in degrees, from 0 to 90: a curve that rises slowly from 9.780 at 0, more steeply in the middle, and flattens to 9.832 at 90. Dots on the curve mark Hanoi at 21 degrees and Oslo at 60 degrees, and a hollow dot marks the simulation at 49.2 degrees and 9.810. (b) Six horizontal bars on a logarithmic axis of size in m/s^2, marked from 10^-7 to 10^-1, from the top: equator to pole, 0.052; U of the lab, 0.029, in colour; 1 km of height, 0.0031; disturbance, rms on land, 0.00048; 10 m of height, 0.000031; second order at 1 km, 0.00000072.': 'Hai khung. (a) Trọng lực chuẩn tính bằng m/s^2, đánh dấu 9,78; 9,80 và 9,82, theo vĩ độ tính bằng độ, từ 0 đến 90: một đường cong tăng chậm từ 9,780 ở 0, dốc hơn ở giữa, và phẳng dần tới 9,832 ở 90. Các chấm trên đường cong đánh dấu Hà Nội ở 21 độ và Oslo ở 60 độ, và một chấm rỗng đánh dấu mô phỏng ở 49,2 độ và 9,810. (b) Sáu thanh nằm ngang trên một trục lôgarit của độ lớn tính bằng m/s^2, đánh dấu từ 10^-7 đến 10^-1, từ trên xuống: xích đạo đến cực, 0,052; U của bài thực hành, 0,029, có màu; 1 km độ cao, 0,0031; nhiễu, căn quân phương trên đất liền, 0,00048; 10 m độ cao, 0,000031; bậc hai ở 1 km, 0,00000072.'

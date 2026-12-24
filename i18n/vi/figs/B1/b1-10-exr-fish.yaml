@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-10-exr-fish.py in Vietnamese.
+'air': 'không khí'
+'water': 'nước'
+'bird': 'chim'
+'fish': 'cá'
+? 'A horizontal line, with air above and water below. A dot below the line is labelled fish, and a dimension line from the surface down to it is labelled 1.0 m. A ray comes from a dot labelled bird at the upper left, meets the surface at an angle labelled 60° from a dashed normal, and bends down to the fish, closer to the normal. A dashed line goes on from the surface along the line of the ray in the water, up and to the left, steeper than the true ray.'
+: 'Một đường nằm ngang, với không khí ở trên và nước ở dưới. Một chấm dưới đường có nhãn cá, và một đường kích thước từ mặt nước xuống tới nó có nhãn 1,0 m. Một tia đến từ một chấm có nhãn chim ở phía trên bên trái, gặp mặt nước với góc có nhãn 60° so với một pháp tuyến nét đứt, và gãy xuống tới cá, gần pháp tuyến hơn. Một đường nét đứt đi tiếp từ mặt nước theo phương của tia trong nước, lên trên và về bên trái, dốc hơn tia thật.'

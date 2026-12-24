@@ -1,0 +1,3 @@
+# The labels of figs/S15/s15-02-exr-bow.py in Vietnamese.
+'$\text{draw}\;(\mathrm{m})$': '$\text{độ kéo}\;(\mathrm{m})$'
+'A graph of the force F in newtons, from 0 to 300, against the draw in metres, from 0 to 0.5. The line rises straight from the origin to 250 newtons at 0.10 metres, runs level at 250 newtons to 0.35 metres, and falls straight to 100 newtons at 0.45 metres, where it ends.': 'Đồ thị của lực F tính bằng niutơn, từ 0 đến 300, theo độ kéo tính bằng mét, từ 0 đến 0,5. Đường đồ thị đi lên thẳng từ gốc tọa độ tới 250 niutơn tại 0,10 mét, chạy ngang ở 250 niutơn tới 0,35 mét, rồi đi xuống thẳng tới 100 niutơn tại 0,45 mét, nơi nó kết thúc.'
