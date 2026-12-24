@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-10-polar.py in Vietnamese.
+'scattered once': 'tán xạ một lần'
+'measured, 0.66': 'đo được (0.66)'
+? 'A graph of the degree of polarisation, from 0 to 1, against the angle from the Sun, from 0 to 180 degrees. A smooth hump-shaped curve starts at 0, rises to 1 at 90 degrees and falls back to 0 at 180; it is labelled scattered once. A dot at 90 degrees and 0.66 is labelled measured.'
+: 'Một đồ thị của độ phân cực, từ 0 tới 1, theo góc tính từ Mặt Trời, từ 0 tới 180 độ. Một đường cong hình bướu trơn bắt đầu ở 0, lên tới 1 ở 90 độ và giảm về 0 ở 180; nó có nhãn tán xạ một lần. Một chấm ở 90 độ và 0,66 có nhãn đo được.'

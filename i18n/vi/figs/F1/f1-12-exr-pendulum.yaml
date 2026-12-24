@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-12-exr-pendulum.py in Vietnamese.
+'$\theta_0$ (degrees)': '$\theta_0$ (độ)'
+'0.5': '0,5'
+'1.5': '1,5'
+'2.5': '2,5'
+'A graph of the period in units of T0, from 0 to 3 up, against the amplitude from 0 to 180 degrees across, with light vertical lines at 0 and 180 degrees. Eight dots of the exact period rise slowly from 1.00 at 10 degrees to 1.18 at 90 degrees and then steeply to 2.44 at 170 degrees. A solid curve, 1 plus theta0 squared over 16, rises gently to 1.62 at 180 degrees. A dashed curve, 1 minus theta0 squared over 16, falls to 0.38. A dotted curve, 1 over the root of cos theta0 over 2, stays near the dots and rises past 3 just before 180 degrees.': 'Đồ thị của chu kì theo đơn vị T0, từ 0 đến 3 theo chiều dọc, theo biên độ từ 0 đến 180 độ theo chiều ngang, với các đường thẳng đứng nhạt ở 0 và 180 độ. Tám điểm của chu kì chính xác đi lên chậm từ 1,00 ở 10 độ tới 1,18 ở 90 độ rồi đi lên dốc tới 2,44 ở 170 độ. Một đường cong liền, 1 cộng theta0 bình phương chia 16, đi lên nhẹ tới 1,62 ở 180 độ. Một đường cong nét đứt, 1 trừ theta0 bình phương chia 16, đi xuống tới 0,38. Một đường cong chấm chấm, 1 chia căn của cos theta0 chia 2, nằm gần các điểm và vượt quá 3 ngay trước 180 độ.'

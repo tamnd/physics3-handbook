@@ -1,0 +1,12 @@
+# The labels of figs/S15/s15-03-ex-drop.py in Vietnamese.
+'$2.0\,\mathrm{m}$': '$2{,}0\,\mathrm{m}$'
+'level of zero': 'mức không'
+'$K$': '$K$'
+'$U_g$': '$U_g$'
+'top': 'trên cùng'
+'halfway': 'nửa đường'
+'at the floor': 'sát sàn'
+'$K + U_g$': '$K + U_g$'
+'$9.81\,\mathrm{J}$': '$9{,}81\,\mathrm{J}$'
+'$4.905\,\mathrm{J}$': '$4{,}905\,\mathrm{J}$'
+'Left: a ball drawn at three heights on a dashed vertical path above a hatched floor, marked level of zero, with a double arrow of 2.0 m from the floor to the top ball. Right: three groups of two bars, K and U_g, headed top, halfway and at the floor. At the top U_g is 9.81 J and K has no bar. Halfway K and U_g are 4.905 J each. At the floor K is 9.81 J and U_g has no bar. A dashed grey line marked K + U_g runs across at the height of 9.81 J.': 'Bên trái: một quả bóng vẽ ở ba độ cao trên một đường thẳng đứng nét đứt, phía trên mặt sàn có gạch chéo ghi mức không, với một mũi tên hai đầu 2,0 m từ sàn đến quả bóng trên cùng. Bên phải: ba nhóm hai cột, K và U_g, có tiêu đề trên cùng, nửa đường và sát sàn. Ở trên cùng U_g là 9,81 J và K không có cột. Ở nửa đường K và U_g mỗi cái 4,905 J. Sát sàn K là 9,81 J và U_g không có cột. Một đường nét đứt màu xám ghi K + U_g chạy ngang ở độ cao 9,81 J.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.23pt" height="177.87pt" viewBox="0 0 287.23 177.87">
 <!-- figure t1-13-exr-stretch from figs/T1/t1-13-exr-stretch.py, function stretch; fig:rgs-exr-stretch -->
-<metadata id="m3-figure">{"name": "t1-13-exr-stretch", "source": "figs/T1/t1-13-exr-stretch.py", "function": "stretch", "labels": ["fig:rgs-exr-stretch"], "sha256": "614fee2536583a47e0fcd55cabf3226874c79b2dc9f3160442fba9af25c3b7a7", "alt": "Three isotherms of the van der Waals equation, the reduced pressure from minus 1 to 1.5 against the reduced volume from 0.4 to 3. At a reduced temperature of 0.95 the loop stays above zero. At 27 over 32 its minimum touches zero at two thirds. At 0.75 the minimum lies below zero, at about minus 0.8, and that part is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-exr-stretch", "source": "figs/T1/t1-13-exr-stretch.py", "function": "stretch", "labels": ["fig:rgs-exr-stretch"], "sha256": "a7b79d1c1cdcd7000af4da69f6343ca0cea4d28831c86ee898161c7ed23e60d2", "alt": "Three isotherms of the van der Waals equation, the reduced pressure from minus 1 to 1.5 against the reduced volume from 0.4 to 3. At a reduced temperature of 0.95 the loop stays above zero. At 27 over 32 its minimum touches zero at two thirds. At 0.75 the minimum lies below zero, at about minus 0.8, and that part is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

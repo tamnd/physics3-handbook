@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-03-shelf.py in Vietnamese.
+'(a)~zero at the floor': '(a)~mức không ở sàn'
+'(b)~zero at the table top': '(b)~mức không ở mặt bàn'
+'(c)~zero at the shelf': '(c)~mức không ở giá sách'
+'$h = 0$': '$h = 0$'
+'$15.696$': '$15{,}696$'
+'$39.24$': '$39{,}24$'
+'$0$': '$0$'
+'$23.544$': '$23{,}544$'
+'$-23.544$': '$-23{,}544$'
+'Three drawings of the same room, side by side. In each, a shelf is fixed to a wall 2.00 m above the floor and a table top stands 0.80 m above the floor. A book lies on the shelf, and a dashed outline shows where it lay on the table. A dashed line marks the level of zero, h = 0, and the value of U_g in joules stands above each book. (a) Zero at the floor: 15.696 on the table, 39.24 on the shelf. (b) Zero at the table top: 0 on the table, 23.544 on the shelf. (c) Zero at the shelf: minus 23.544 on the table, 0 on the shelf.': 'Ba hình vẽ cùng một căn phòng, đặt cạnh nhau. Trong mỗi hình, một giá sách gắn vào tường ở độ cao 2,00 m so với sàn và một mặt bàn cao 0,80 m so với sàn. Một quyển sách nằm trên giá, và một đường viền nét đứt cho biết chỗ nó đã nằm trên bàn. Một đường nét đứt đánh dấu mức không, h = 0, và giá trị của U_g tính bằng jun ghi phía trên mỗi quyển sách. (a) Mức không ở sàn: 15,696 trên bàn, 39,24 trên giá. (b) Mức không ở mặt bàn: 0 trên bàn, 23,544 trên giá. (c) Mức không ở giá: âm 23,544 trên bàn, 0 trên giá.'

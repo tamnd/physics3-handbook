@@ -1,0 +1,12 @@
+# The labels of figs/F1/f1-12-opening.py in Vietnamese.
+'height above Mars (km)': 'độ cao trên Sao Hỏa (km)'
+'lowest height it could survive': 'độ cao thấp nhất mà tàu chịu được'
+'226 km': '226 km'
+'150 to 170 km': '150 đến 170 km'
+'110 km': '110 km'
+'57 km': '57 km'
+'planned': 'theo kế hoạch'
+'a week before': 'một tuần trước'
+'an hour before': 'một giờ trước'
+'found afterward': 'tìm ra sau đó'
+'A graph of height above Mars, in kilometres, from 0 to 250 up, against four stages across. The planned height after the last correction is a dot at 226 km. A week before the burn the prediction is a bar from 150 to 170 km. An hour before it is a dot at 110 km. The height found afterward is a dot in the accent at 57 km. A dashed line at 80 km is marked as the lowest height the orbiter could survive, and the band under it is shaded. The four dots are joined by a thin line that falls from left to right.': 'Đồ thị của độ cao trên Sao Hỏa, tính bằng kilômét, từ 0 đến 250 theo chiều dọc, theo bốn giai đoạn theo chiều ngang. Độ cao theo kế hoạch sau lần hiệu chỉnh cuối cùng là một điểm ở 226 km. Một tuần trước lần đốt động cơ, dự đoán là một vạch từ 150 đến 170 km. Một giờ trước, đó là một điểm ở 110 km. Độ cao tìm ra sau đó là một điểm màu nhấn ở 57 km. Một đường nét đứt ở 80 km được ghi là độ cao thấp nhất mà tàu chịu được, và dải bên dưới nó được tô bóng. Bốn điểm được nối bằng một đường mảnh đi xuống từ trái sang phải.'

@@ -1,0 +1,13 @@
+# The labels of figs/F2/f2-13-notebook.py in Vietnamese.
+'Lab of Ch. 12, Part B, phone on the stool': 'Thực hành Chương 12, Phần B, điện thoại trên ghế'
+'14 March 2026, 20:40, kitchen, 22 °C, phone A': '14/3/2026, 20:40, bếp, 22 °C, điện thoại A'
+'49.21° N, 0 m; simulated readings': '49,21° B, 0 m; số đọc mô phỏng'
+'Drops, in s:': 'Các lần thả, tính bằng s:'
+'4th: ball hit the stool, repeated': 'Lần 4: bi chạm ghế, làm lại'
+'Files: drops-2026-03-14.csv, budget-v2.ods': 'Tệp: drops-2026-03-14.csv, budget-v2.ods'
+'date, place, conditions': 'ngày, nơi, điều kiện'
+'raw readings, as read': 'số đọc thô, như đã đọc'
+'mistake struck out, kept': 'lỗi gạch đi, giữ lại'
+'the model used': 'mô hình đã dùng'
+'files with versions': 'tệp có phiên bản'
+'A page of a notebook with ruled lines and, on its right, five notes with arrows that point to lines of the page. The page reads: Lab of Ch. 12, Part B, phone on the stool. 14 March 2026, 20:40, kitchen, 22 degrees C, phone A. 49.21 degrees N, 0 m; simulated readings. H = 1.000 m, h_p = 0.5 m. Drops, in s, then eleven times in two rows: 0.452, 0.451, 0.449, 0.471 struck out with a line, 0.453, 0.450, and 0.451, 0.449, 0.452, 0.455, 0.450. Under them: 4th, ball hit the stool, repeated. Then t bar = 451.2 ms, s = 1.9 ms. The model t bar = t_f + (2 h_p - H)/c_s. Files: drops-2026-03-14.csv, budget-v2.ods. The notes read: date, place, conditions; raw readings, as read; mistake struck out, kept; the model used; files with versions.': 'Một trang sổ ghi chép có kẻ dòng và, ở bên phải, năm ghi chú với các mũi tên chỉ vào các dòng của trang. Trang ghi: Thực hành Chương 12, Phần B, điện thoại trên ghế. 14/3/2026, 20:40, bếp, 22 độ C, điện thoại A. 49,21 độ B, 0 m; số đọc mô phỏng. H = 1,000 m, h_p = 0,5 m. Các lần thả, tính bằng s, rồi mười một thời gian trên hai hàng: 0,452; 0,451; 0,449; 0,471 bị gạch bằng một đường; 0,453; 0,450; và 0,451; 0,449; 0,452; 0,455; 0,450. Bên dưới chúng: Lần 4, bi chạm ghế, làm lại. Rồi t gạch ngang = 451,2 ms, s = 1,9 ms. Mô hình t gạch ngang = t_f + (2 h_p - H)/c_s. Tệp: drops-2026-03-14.csv, budget-v2.ods. Các ghi chú ghi: ngày, nơi, điều kiện; số đọc thô, như đã đọc; lỗi gạch đi, giữ lại; mô hình đã dùng; tệp có phiên bản.'

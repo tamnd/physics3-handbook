@@ -123,6 +123,21 @@ entries:
     home: S15
     source: GDPT 2018
     note: the part of a vector along a stated axis, as F_x = F cos θ; S14 says thành phần vuông góc for two perpendicular parts
+  - en: joule
+    vi: jun
+    home: S15
+    source: GDPT 2018
+    note: the unit of work and energy, J; 1 J = 1 N m
+  - en: negative work
+    vi: công âm
+    home: S15
+    source: GDPT 2018
+    note: the work of a force at more than 90° to the displacement, such as kinetic friction
+  - en: net work
+    vi: tổng công
+    home: S15
+    source: university textbooks
+    note: the sum of the works of all the forces on a body, equal to the work of the net force
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -3550,6 +3565,30 @@ entries:
     vi: năng lượng nghỉ
     home: R1
     source: university textbooks
+  - en: special relativity
+    vi: thuyết tương đối hẹp
+    home: R1
+    source: university textbooks
+  - en: principle of relativity
+    vi: nguyên lí tương đối
+    home: R1
+    source: university textbooks
+  - en: ether wind
+    vi: gió ête
+    home: R1
+    source: university textbooks
+  - en: interference fringe
+    vi: vân giao thoa
+    home: R1
+    source: university textbooks
+  - en: time dilation
+    vi: sự giãn thời gian
+    home: R1
+    source: university textbooks
+  - en: length contraction
+    vi: sự co độ dài
+    home: R1
+    source: university textbooks
   - en: fine-structure constant
     vi: hằng số cấu trúc tinh tế
     home: Q4
@@ -5713,6 +5752,52 @@ entries:
     home: A1
     source: university textbooks
     note: the group of galaxies to which our Galaxy and Andromeda belong
+  - en: period-luminosity relation
+    vi: hệ thức chu kì-độ trưng
+    home: A1
+    source: university textbooks
+    note: the law that ties the period of a Cepheid to its luminosity (Leavitt's law)
+  - en: cluster of galaxies
+    vi: đám thiên hà
+    home: A1
+    source: university textbooks
+    note: a group of hundreds to thousands of galaxies held together by gravity
+  # A1 chapter 11, sections 04 to 07 (part B)
+  - en: Hubble law
+    vi: định luật Hubble
+    home: A1
+    source: university textbooks
+    note: the velocity of recession of a galaxy is in proportion to its distance, v = H_0 d
+  - en: Hubble constant
+    vi: hằng số Hubble
+    home: A1
+    source: university textbooks
+    note: the constant H_0 of the Hubble law, in km/(s Mpc)
+  - en: Hubble time
+    vi: thời gian Hubble
+    home: A1
+    source: university textbooks
+    note: the inverse of the Hubble constant, 1/H_0
+  - en: peculiar velocity
+    vi: vận tốc riêng
+    home: A1
+    source: university textbooks
+    note: the motion of a galaxy through space, on top of its share of the expansion
+  - en: distance ladder
+    vi: thang khoảng cách
+    home: A1
+    source: university textbooks
+    note: the chain of methods of measuring distance, each calibrated by the one below
+  - en: type Ia supernova
+    vi: siêu tân tinh loại Ia
+    home: A1
+    source: university textbooks
+    note: the explosion of a white dwarf, used as a standard candle
+  - en: Hubble tension
+    vi: căng thẳng Hubble
+    home: A1
+    source: Vietnamese science press
+    note: the gap between the two measured values of H_0, from the distance ladder and from the cosmic microwave background
   - en: separation of variables
     vi: phương pháp tách biến
     home: F4

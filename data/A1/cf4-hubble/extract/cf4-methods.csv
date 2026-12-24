@@ -1,0 +1,10 @@
+# The distances of the 55877 galaxies of table 2 of Cosmicflows-4 (Tully et al. 2023) by method: number of galaxies with a modulus from the method, and the least, 5th percentile, median, 95th percentile and largest distance in Mpc
+method,n,d_min,d_p05,d_med,d_p95,d_max
+snIa,1004,4.23,28.88,119.84,330.07,488.20
+tf,12222,1.63,19.45,78.52,182.39,500.03
+fp,42223,7.82,88.55,255.39,466.87,803.90
+sbf,469,0.58,10.69,20.17,67.51,96.92
+snII,94,4.35,10.20,48.13,230.36,411.53
+trgb,446,0.24,0.81,5.15,10.91,21.58
+ceph,69,0.05,0.71,18.09,43.39,80.43
+mas,6,7.59,7.59,109.14,131.83,131.83
