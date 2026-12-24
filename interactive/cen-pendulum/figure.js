@@ -50,10 +50,10 @@ phbFigure("cen-pendulum", (function () {
   // the place of the bob at the angle a from the vertical (positive to the right)
   function bob(a) { return [PX + LP * Math.sin(a), PY + LP * Math.cos(a)]; }
   // a bar from the base line up to the height h: K in the accent, U_g in grey, E_th hatched in grey
-  function bar(key, x, h) {
+  function bar(name, x, h) {
     if (h < 0.5) return "";
-    if (key === "K") return rect("soft", x, FY - h, BW, h);
-    if (key === "Ug") return rect("ground", x, FY - h, BW, h);
+    if (name === "K") return rect("soft", x, FY - h, BW, h);
+    if (name === "Ug") return rect("ground", x, FY - h, BW, h);
     var s = rect("body", x, FY - h, BW, h, THIN), c;
     for (c = -h + 3; c < BW; c += 6) {
       var t0 = Math.max(0, -c), t1 = Math.min(h, BW - c);
