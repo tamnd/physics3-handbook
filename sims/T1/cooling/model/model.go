@@ -1,7 +1,6 @@
 // Package model is the model of the cooling simulation: a cup of hot water that loses heat by Newton's law of
 // cooling and, if it is open, by radiation and by evaporation, and the least-squares fits of these models to a
-// logged curve. The command in the folder above writes the data of the figures with it, and the WebAssembly bundle
-// of T1 (sims/web/T1) runs it.
+// logged curve. The command in the folder above writes the data of the figures with it.
 //
 // Temperatures are in degrees Celsius, times in seconds, and all other quantities in SI units.
 package model

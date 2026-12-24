@@ -1,6 +1,6 @@
 // Package model is the model of the gasbox simulation: smooth hard discs in a box with hard walls. It gives the
 // pressure on the walls and the distribution of the speeds. The command in the folder above writes the data of the
-// figures with it, and the WebAssembly bundle of T1 (sims/web/T1) runs it.
+// figures with it.
 //
 // The discs have the mass 1, the box has the side 1, and the mean energy of a disc is 1. A gas in a plane has the
 // energy k T for each molecule, so k T = 1. There is no time step: the program goes from one hit to the next, and in

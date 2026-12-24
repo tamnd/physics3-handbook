@@ -1,8 +1,7 @@
 // Package model is the model of the cycle simulation: the Otto, Diesel, Stirling and Carnot cycles of an ideal gas
 // with a fixed ratio of the heat capacities. Each cycle is given by the states at its corners. Between them the gas
 // goes along an isochore, an isobar, an isotherm or an adiabat, and the work, the heat and the entropy of each step
-// follow from its two ends. The command in the folder above writes the data of the figures with it, and the
-// WebAssembly bundle of T1 (sims/web/T1) runs it.
+// follow from its two ends. The command in the folder above writes the data of the figures with it.
 //
 // The signs are those of the book: Q is the heat that the gas takes in and W the work done on the gas, so
 // dU = Q + W. All quantities are in SI units.

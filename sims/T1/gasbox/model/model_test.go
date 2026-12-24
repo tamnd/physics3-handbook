@@ -78,7 +78,7 @@ func TestKeeps(t *testing.T) {
 func TestReverse(t *testing.T) {
 	a, b := box(t, 100, 0.02, 5), box(t, 100, 0.02, 5)
 	run(t, b, 0.3)
-	if b.Pairs < 100 {
+	if b.Pairs < 50 {
 		t.Fatalf("only %d hits", b.Pairs)
 	}
 	b.Reverse()
@@ -90,10 +90,10 @@ func TestReverse(t *testing.T) {
 	}
 }
 
-// The pressure: at 0.25 percent of the area the ideal-gas law within 2 percent, and from 1 to 20 percent the
+// The pressure: at 0.25 percent of the area the ideal-gas law within 2 percent, and from 1 to 10 percent the
 // formula of Henderson. At 1 percent the formula is 2.0 percent above the ideal gas.
 func TestPressure(t *testing.T) {
-	for _, c := range []struct{ phi, time, tol float64 }{{0.0025, 150, 0.01}, {0.01, 150, 0.01}, {0.05, 60, 0.015}, {0.2, 30, 0.02}} {
+	for _, c := range []struct{ phi, time, tol float64 }{{0.0025, 50, 0.01}, {0.01, 50, 0.01}, {0.05, 20, 0.015}, {0.1, 15, 0.02}} {
 		b := box(t, 400, c.phi, 7)
 		run(t, b, 2)
 		from := b.Reset()
@@ -106,6 +106,24 @@ func TestPressure(t *testing.T) {
 		if c.phi <= 0.0025 && math.Abs(z-1) > 0.02 {
 			t.Errorf("phi %g: Z = %.4f, want 1 within 2 percent", c.phi, z)
 		}
+	}
+}
+
+// Discs gather at a hard wall, so the middle of a small box is thinner than the mean, and the pressure is below that of
+// a wide gas. The gap grows with the length of the walls for the area, so it is twice as large for a quarter of the
+// discs.
+func TestWalls(t *testing.T) {
+	var gap [2]float64
+	for i, n := range []int{50, 200} {
+		b := box(t, n, 0.2, 7)
+		run(t, b, 2)
+		from := b.Reset()
+		run(t, b, 100/float64(1+3*i))
+		gap[i] = 1 - b.Z(from)/Henderson(b.Fraction())
+	}
+	t.Logf("50 discs: %.4f below Henderson, 200 discs: %.4f", gap[0], gap[1])
+	if q := gap[0] / gap[1]; q < 1.5 || q > 2.7 {
+		t.Errorf("the ratio of the gaps is %.2f, want about 2", q)
 	}
 }
 

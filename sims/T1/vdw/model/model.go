@@ -1,6 +1,6 @@
 // Package model is the model of the vdw simulation: the isotherms of the van der Waals gas, the Maxwell
 // construction and the curve of coexistence. The command in the folder above writes the data of the figures with
-// it, and the WebAssembly bundle of T1 (sims/web/T1) runs it.
+// it.
 //
 // The work is done in reduced units: the pressure, the molar volume and the temperature over their values at the
 // critical point. The functions of a Gas give SI units for one mole.

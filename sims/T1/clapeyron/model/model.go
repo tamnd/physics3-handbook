@@ -1,6 +1,6 @@
 // Package model is the model of the clapeyron simulation: the curve of the vapour pressure from the
 // Clausius-Clapeyron equation dp/dT = L/(T dv), integrated step by step. The command in the folder above writes the
-// data of the figures with it, and the WebAssembly bundle of T1 (sims/web/T1) runs it.
+// data of the figures with it.
 //
 // Pressures are in Pa, temperatures in K, latent heats in J/kg and volumes in m^3/kg.
 package model
