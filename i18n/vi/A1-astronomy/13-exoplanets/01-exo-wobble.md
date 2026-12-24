@@ -1,7 +1,7 @@
 ---
 title: Sự lắc lư
 source: content/A1-astronomy/13-exoplanets/01-exo-wobble.md
-source_hash: 3f7e01c4
+source_hash: 03783a10
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ v_\mathrm{r}(t) = \gamma + K \sin \frac{2\pi (t - t_0)}{P} , \qquad K = \frac
 trong đó $\gamma$ là vận tốc của khối tâm và $t_0$ là một thời điểm ngôi sao đi qua $\gamma$ trên đường ra xa. Nửa dao động $K$ là *bán biên độ*. Tìm hành tinh từ một dao động như thế trong quang phổ của ngôi sao là **phương pháp vận tốc xuyên tâm**. @fig:exo-velocity-curve cho bạn chọn hành tinh và quỹ đạo, và xem đường cong thay đổi.
 
 ::: figure fig:exo-velocity-curve {fig=a1-13-velocity-curve width=1 interactive=exo-wobble}
-Vận tốc xuyên tâm của một ngôi sao có một hành tinh trên quỹ đạo tròn, qua hai chu kì. Đường cong dao động $\pm K$ quanh vận tốc $\gamma$ của khối tâm, và lặp lại sau chu kì $P$. Trong hình động, người đọc chọn khối lượng và quỹ đạo của hành tinh.
+Vận tốc xuyên tâm của một ngôi sao có một hành tinh trên quỹ đạo tròn, qua hai chu kì. Đường cong dao động $\pm K$ quanh vận tốc $\gamma$ của khối tâm, và lặp lại sau chu kì $P$. Trong hình động, bạn chọn khối lượng và quỹ đạo của hành tinh.
 :::
 
 ## Bán biên độ

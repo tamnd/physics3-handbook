@@ -27,7 +27,7 @@ The transit depth against the ratio of the radii $R_\mathrm{p}/R_\star$, on loga
 A transit has four moments, called contacts, shown in @fig:exo-transit. At the first contact the edge of the planet touches the edge of the star, and the light starts to fall. At the second the planet lies fully inside the disk, and the dip reaches its floor. At the third the planet touches the far edge from inside, and at the fourth it leaves. The light rises back to its level.
 
 ::: figure fig:exo-transit {fig=a1-13-transit width=1 interactive=exo-transit}
-Top: a planet crosses the disk of its star, at the four contacts 1 to 4. The impact parameter $b$ is the distance of its path from the centre, in units of $R_\star$. Bottom: the light curve, with the depth $\delta$ and the duration from the first to the fourth contact. In the moving figure the reader sets $R_\mathrm{p}/R_\star$, $b$ and the limb darkening.
+Top: a planet crosses the disk of its star, at the four contacts 1 to 4. The impact parameter $b$ is the distance of its path from the centre, in units of $R_\star$. Bottom: the light curve, with the depth $\delta$ and the duration from the first to the fourth contact. In the moving figure you set $R_\mathrm{p}/R_\star$, $b$ and the limb darkening.
 :::
 
 The planet moves at the speed $2\pi a/P$ along its orbit. If it crosses the middle of the disk, it travels $2(R_\star + R_\mathrm{p})$ from the first to the fourth contact. A path that misses the middle by $b R_\star$ is shorter, as a chord of a circle is shorter than its diameter [@winn2010]. For $R_\mathrm{p}$ and $R_\star$ much smaller than $a$, the duration of the transit is
@@ -71,12 +71,12 @@ The sky in galactic coordinates, with the field of Kepler in Cygnus and Lyra, an
 
 A transit gives two more things. First, the shape of the dip gives $a/R_\star$, and the period gives the mass of the star by Kepler's third law. Put $M = 4\pi^2 a^3/(G P^2)$ into $\rho = M/(\tfrac43 \pi R^3)$, @eq:kep-density:
 $$ \rho_\star = \frac{3\pi}{G P^2} \left( \frac{a}{R_\star} \right)^3 . $$ {#eq:exo-star-density}
-The light curve by itself weighs the star, by its density. For HD 209458, with $a/R_\star = 8.76$ and $P = \qty{3.525}{d}$, it gives $\qty{1020}{kg/m^3}$ [@torres2008]. That is 0.73 of the density of the Sun, as the star's spectrum predicts.
+The light curve by itself gives the density of the star. For HD 209458, with $a/R_\star = 8.76$ and $P = \qty{3.525}{d}$, it gives $\qty{1020}{kg/m^3}$ [@torres2008]. That is 0.73 of the density of the Sun, as the star's spectrum predicts.
 
 Second, a planet that transits has $i$ close to $\qty{90}{°}$. Its wobble then gives its true mass, not only the minimum. The mass and the radius together give the density of the planet, and so a first clue to what it is made of.
 
 ::: example ex:exo-radius (A planet from a dip)
-TESS sees a dip of 1.2 percent in a star of $0.90$ solar radii. Its wobble has $K$ for a mass of 0.80 Jupiter masses. Find the radius and the density of the planet.
+TESS sees a dip of 1.2 percent in a star of $0.90$ solar radii. The swing of the star gives a mass of 0.80 Jupiter masses. Find the radius and the density of the planet.
 
 By @eq:exo-depth, $R_\mathrm{p}/R_\star = \sqrt{0.012} = 0.1095$, and
 $$ R_\mathrm{p} = 0.1095 \times 0.90 \times \qty{6.957e8}{m} = \qty{6.86e7}{m} , $$

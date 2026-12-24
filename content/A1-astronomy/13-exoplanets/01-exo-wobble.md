@@ -19,7 +19,7 @@ $$ v_\mathrm{r}(t) = \gamma + K \sin \frac{2\pi (t - t_0)}{P} , \qquad K = \frac
 where $\gamma$ is the velocity of the barycentre and $t_0$ is a moment when the star crosses $\gamma$ on its way out. The half swing $K$ is the *semi-amplitude*. Finding planets from such a swing in the spectrum of the star is the **radial-velocity method**. @fig:exo-velocity-curve lets you set the planet and the orbit, and watch the curve change.
 
 ::: figure fig:exo-velocity-curve {fig=a1-13-velocity-curve width=1 interactive=exo-wobble}
-The radial velocity of a star with one planet on a circular orbit, over two periods. The curve swings by $\pm K$ about the velocity $\gamma$ of the barycentre, and repeats after the period $P$. In the moving figure the reader sets the mass and the orbit of the planet.
+The radial velocity of a star with one planet on a circular orbit, over two periods. The curve swings by $\pm K$ about the velocity $\gamma$ of the barycentre, and repeats after the period $P$. In the moving figure you set the mass and the orbit of the planet.
 :::
 
 ## The semi-amplitude

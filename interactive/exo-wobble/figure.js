@@ -10,7 +10,7 @@
 phbFigure("exo-wobble", (function () {
   var W = 640, H = 300;
   var G = 6.674e-11, MSUN = 1.989e30, MJ = 1.898e27, AU = 1.496e11, DAY = 86400;
-  var X0 = 90, X1 = 600, Y0 = 40, Y1 = 250, YM = (Y0 + Y1) / 2;
+  var X0 = 90, X1 = 500, Y0 = 40, Y1 = 250, YM = (Y0 + Y1) / 2;
   var SCALES = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000];
 
   function f2(x) { return Number(x).toFixed(2); }
@@ -53,10 +53,10 @@ phbFigure("exo-wobble", (function () {
       var X = function (s) { return X0 + s / 2 * (X1 - X0); };
       // the levels of the spectrographs
       [[1, "HARPS"], [0.1, "ESPRESSO"]].forEach(function (q) {
-        if (q[0] < top) {
+        if (q[0] < top && q[0] >= 0.05 * top) {
           out.push(ln("ref", X0, Y(q[0]), X1, Y(q[0]), "stroke-dasharray:4 3"),
             ln("ref", X0, Y(-q[0]), X1, Y(-q[0]), "stroke-dasharray:4 3"),
-            tx("muted", X1 + 4, Y(q[0]) + 4, q[1] + " ±" + (vi ? String(q[0]).replace(".", ",") : String(q[0])), "start"));
+            tx("num", X1 + 30, Y(q[0]) + 4, q[1] + " ±" + (vi ? String(q[0]).replace(".", ",") : String(q[0])), "start"));
         }
       });
       // the axes
@@ -66,9 +66,10 @@ phbFigure("exo-wobble", (function () {
           tx("num", X0 - 8, Y(u) + 4, vi ? String(u).replace(".", ",") : String(u), "end"));
       });
       [0.5, 1, 1.5, 2].forEach(function (s) {
-        out.push(ln("tick", X(s), YM, X(s), YM + 4), tx("num", X(s), YM + 17, String(s) + '<tspan class="it">P</tspan>'));
+        out.push(ln("tick", X(s), YM, X(s), YM + 4), tx("num", X(s) + (s % 1 ? -5 : 5), YM + 17,
+          (vi ? String(s).replace(".", ",") : String(s)) + '<tspan class="it">P</tspan>', s % 1 ? "end" : "start"));
       });
-      out.push(tx("lab", X0, Y0 - 16, '<tspan class="it">v</tspan><tspan class="sub">r</tspan> (m/s)', "middle"),
+      out.push(tx("num", X0, Y0 - 16, '<tspan class="it">v</tspan><tspan class="sub" dy="3">r</tspan><tspan dy="-3"> (m/s)</tspan>', "middle"),
         tx("lab", X1 + 16, YM + 4, '<tspan class="it">t</tspan>', "start"));
       // the curve
       var d = "";
@@ -79,7 +80,7 @@ phbFigure("exo-wobble", (function () {
       out.push('<path class="path" d="' + d + '"/>');
       out.push(ln("tick", X(0.25), YM, X(0.25), Y(m.K)), tx("lab", X(0.25) + 6, Y(m.K) - 6,
         '<tspan class="it">K</tspan> = ' + m[vi ? "K_vi" : "K_en"], "start"));
-      out.push(tx("muted", X0, H - 12, (vi ? "chu kì " : "period ") + sig(m.P_d, vi) + (vi ? " ngày, " : " d, ") +
+      out.push(tx("num", X0, H - 12, (vi ? "chu kì " : "period ") + sig(m.P_d, vi) + (vi ? " ngày, " : " d, ") +
         (vi ? "quỹ đạo " : "orbit ") + sig(m.a, vi) + " au", "start"));
       return out.join("");
     },

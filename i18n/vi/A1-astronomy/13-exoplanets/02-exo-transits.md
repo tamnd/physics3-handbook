@@ -1,7 +1,7 @@
 ---
 title: Các lần đi qua
 source: content/A1-astronomy/13-exoplanets/02-exo-transits.md
-source_hash: dd6af89d
+source_hash: 1a7a39c5
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Các phỏng đoán trong mục Dự đoán là một nửa, một phần mườ
 Một lần đi qua có bốn thời điểm, gọi là các tiếp xúc, cho trên @fig:exo-transit. Ở tiếp xúc thứ nhất, rìa hành tinh chạm rìa ngôi sao, và ánh sáng bắt đầu giảm. Ở tiếp xúc thứ hai, hành tinh nằm trọn trong đĩa, và lần sụt chạm đáy. Ở tiếp xúc thứ ba, hành tinh chạm rìa bên kia từ bên trong, và ở tiếp xúc thứ tư nó rời đi. Ánh sáng tăng trở lại mức cũ.
 
 ::: figure fig:exo-transit {fig=a1-13-transit width=1 interactive=exo-transit}
-Trên: một hành tinh đi ngang qua đĩa của ngôi sao, ở bốn tiếp xúc 1 đến 4. Tham số va chạm $b$ là khoảng cách từ đường đi của nó đến tâm, tính theo đơn vị $R_\star$. Dưới: đường cong ánh sáng, với độ sâu $\delta$ và thời gian từ tiếp xúc thứ nhất đến tiếp xúc thứ tư. Trong hình động, người đọc chọn $R_\mathrm{p}/R_\star$, $b$ và sự tối rìa.
+Trên: một hành tinh đi ngang qua đĩa của ngôi sao, ở bốn tiếp xúc 1 đến 4. Tham số va chạm $b$ là khoảng cách từ đường đi của nó đến tâm, tính theo đơn vị $R_\star$. Dưới: đường cong ánh sáng, với độ sâu $\delta$ và thời gian từ tiếp xúc thứ nhất đến tiếp xúc thứ tư. Trong hình động, bạn chọn $R_\mathrm{p}/R_\star$, $b$ và sự tối rìa.
 :::
 
 Hành tinh chuyển động với tốc độ $2\pi a/P$ dọc theo quỹ đạo. Nếu nó đi qua giữa đĩa, nó đi được $2(R_\star + R_\mathrm{p})$ từ tiếp xúc thứ nhất đến tiếp xúc thứ tư. Một đường đi lệch khỏi tâm một khoảng $b R_\star$ thì ngắn hơn, như một dây cung của đường tròn ngắn hơn đường kính [@winn2010]. Với $R_\mathrm{p}$ và $R_\star$ nhỏ hơn nhiều so với $a$, thời gian của lần đi qua là
@@ -75,12 +75,12 @@ Bầu trời theo tọa độ thiên hà, với trường nhìn của Kepler tro
 
 Một lần đi qua cho thêm hai điều. Thứ nhất, hình dạng của lần sụt cho $a/R_\star$, và chu kì cho khối lượng của ngôi sao theo định luật thứ ba Kepler. Đưa $M = 4\pi^2 a^3/(G P^2)$ vào $\rho = M/(\tfrac43 \pi R^3)$, @eq:kep-density:
 $$ \rho_\star = \frac{3\pi}{G P^2} \left( \frac{a}{R_\star} \right)^3 . $$ {#eq:exo-star-density}
-Chỉ riêng đường cong ánh sáng đã cân được ngôi sao, qua khối lượng riêng của nó. Với HD 209458, có $a/R_\star = 8.76$ và $P = \qty{3.525}{d}$, công thức cho $\qty{1020}{kg/m^3}$ [@torres2008]. Đó là 0,73 khối lượng riêng của Mặt Trời, đúng như quang phổ của ngôi sao dự đoán.
+Chỉ riêng đường cong ánh sáng đã cho khối lượng riêng của ngôi sao. Với HD 209458, có $a/R_\star = 8.76$ và $P = \qty{3.525}{d}$, công thức cho $\qty{1020}{kg/m^3}$ [@torres2008]. Đó là 0,73 khối lượng riêng của Mặt Trời, đúng như quang phổ của ngôi sao dự đoán.
 
 Thứ hai, một hành tinh có lần đi qua thì có $i$ gần $\qty{90}{°}$. Khi đó sự lắc lư của nó cho khối lượng thật, không chỉ khối lượng tối thiểu. Khối lượng và bán kính cùng nhau cho khối lượng riêng của hành tinh, và từ đó là manh mối đầu tiên về thành phần của nó.
 
 ::: example ex:exo-radius (Một hành tinh từ một lần sụt)
-TESS thấy một lần sụt 1,2 phần trăm ở một ngôi sao có bán kính $0.90$ bán kính Mặt Trời. Sự lắc lư của nó có $K$ ứng với khối lượng 0,80 khối lượng Sao Mộc. Tìm bán kính và khối lượng riêng của hành tinh.
+TESS thấy một lần sụt 1,2 phần trăm ở một ngôi sao có bán kính $0.90$ bán kính Mặt Trời. Sự lắc lư của ngôi sao cho khối lượng 0,80 khối lượng Sao Mộc. Tìm bán kính và khối lượng riêng của hành tinh.
 
 Theo @eq:exo-depth, $R_\mathrm{p}/R_\star = \sqrt{0.012} = 0.1095$, và
 $$ R_\mathrm{p} = 0.1095 \times 0.90 \times \qty{6.957e8}{m} = \qty{6.86e7}{m} , $$

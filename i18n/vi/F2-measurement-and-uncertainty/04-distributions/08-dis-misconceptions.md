@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/04-distributions/08-dis-misconceptions.md
-source_hash: "2edddab0"
+source_hash: "a5775d5d"
 translator: agent
 reviewed_by: ""
 ---
 
-Sáu ý tưởng sai về các phân bố thường gặp trong các báo cáo thực hành. Mỗi ý tưởng đi kèm với bằng chứng chống lại nó.
+Biểu đồ tần số trông đơn giản, và chính vì thế mà sáu ý sai về phân bố lọt vào các báo cáo thực hành. Dưới đây là từng ý, cùng bằng chứng bác bỏ nó.
 
 ::: misconception mis:dis-all-gaussian (Mọi sai số đều theo phân bố Gauss)
 Một sai số làm tròn theo phân bố chữ nhật, một số đếm theo phân bố Poisson, và một sơ suất không thuộc về quy luật gọn gàng nào (@sec:dis-uniform, @sec:dis-poisson). Phân bố Gauss xuất hiện khi nhiều sai số nhỏ độc lập cộng lại, không sai số nào chiếm ưu thế (@sec:dis-clt). Các số đếm của một phông 0,5 lần mỗi giây, trong @fig:dis-opening (b), hoàn toàn không phải hình chuông. Hãy nhìn hình dạng trước khi bạn dùng các tỉ lệ của phân bố Gauss.

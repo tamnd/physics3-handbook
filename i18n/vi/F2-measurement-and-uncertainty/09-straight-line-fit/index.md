@@ -1,7 +1,7 @@
 ---
 title: Khớp một đường thẳng
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/index.md
-source_hash: "452af8e8"
+source_hash: "77a843d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ Con lắc điện thoại ở sáu chiều dài, từ các số đọc mô phỏ
 
 Bạn treo điện thoại vào một sợi chỉ, cho nó dao động, rồi đổi chiều dài sáu lần trong khi điện thoại tự đo chu kì của mình. Đồ thị chu kì theo chiều dài thì cong, nhưng đồ thị bình phương chu kì lại là một đường thẳng (@fig:lsq-opening). Hệ số góc của nó là $4\pi^2/g$, nên đường thẳng ấy chứa một giá trị của $g$.
 
-Nhưng đường thẳng nào? Sáu điểm có độ tản thì không bao giờ nằm trên cùng một đường. Đặt thước bằng mắt cho một hệ số góc, thước của bạn cùng lớp cho một hệ số góc khác. Mỗi điểm có độ bất định riêng, và những lần dao động dài nhất lại kém chắc chắn nhất. Đường thẳng cũng không đi qua gốc, vì điện thoại treo thấp hơn đầu sợi chỉ. Vậy chương này hỏi ba điều: hệ số góc tốt nhất, ta biết nó chắc đến đâu, và nó nói gì về $g$.
+Nhưng đường thẳng nào? Sáu điểm có độ tản thì không bao giờ nằm trên cùng một đường. Đặt thước bằng mắt cho một hệ số góc, thước của bạn cùng lớp cho một hệ số góc khác. Mỗi điểm có độ bất định riêng, và những lần dao động dài nhất lại kém chắc chắn nhất. Đường thẳng cũng không đi qua gốc, vì điện thoại treo thấp hơn đầu sợi chỉ. Vậy có ba điều cần tìm: hệ số góc tốt nhất, ta biết nó chắc đến đâu, và nó nói gì về $g$.
 
 Câu trả lời là phương pháp bình phương tối thiểu, chọn đường thẳng có tổng bình phương các phần dư nhỏ nhất. Chương 8 đã dùng chính quy tắc này cho một giá trị đơn lẻ, vì trung bình có trọng số là phép khớp bình phương tối thiểu có trọng số đơn giản nhất. Ở đây quy tắc cho cùng lúc hai tham số, hệ số góc và tung độ gốc. Độ bất định của chúng suy ra từ độ bất định của các điểm theo định luật lan truyền. Hai tham số còn chung nhau sai số, nên chúng có hiệp phương sai, và mọi kết quả dùng cả hai đều cần đến nó.
 
-Chương mở đầu với những định luật trở thành đường thẳng khi ta chọn trục. Tiếp theo là hệ phương trình chuẩn và nghiệm của nó, trước hết với trọng số bằng nhau, sau đó với trọng số $1/u^2$. Rồi đến độ bất định của hệ số góc và tung độ gốc, hiệp phương sai của chúng, và dải của đường thẳng. Các phần dư kiểm tra phép khớp và cho thấy khi nào một đường thẳng qua gốc là sai. Hai trường hợp thật theo sau: hằng số Planck từ các số đọc năm 1916 của Millikan, và một bộ dữ liệu của NIST có đáp số được chứng nhận. Bài thực hành khớp chính con lắc của bạn và tìm cả $g$ lẫn vị trí của điện thoại.
+Ta mở đầu với những định luật trở thành đường thẳng khi ta chọn trục. Tiếp theo là hệ phương trình chuẩn và nghiệm của nó, trước hết với trọng số bằng nhau, sau đó với trọng số $1/u^2$. Rồi đến độ bất định của hệ số góc và tung độ gốc, hiệp phương sai của chúng, và dải của đường thẳng. Các phần dư kiểm tra phép khớp và cho thấy khi nào một đường thẳng qua gốc là sai. Sau đó hai trường hợp thật thử phương pháp: hằng số Planck từ các số đọc năm 1916 của Millikan, và một bộ dữ liệu của NIST có đáp số được chứng nhận. Bài thực hành khớp chính con lắc của bạn và tìm cả $g$ lẫn vị trí của điện thoại.
 
 ## Mục tiêu
 

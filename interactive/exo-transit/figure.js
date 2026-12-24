@@ -10,7 +10,7 @@
    The picture: the star shaded by its limb darkening, the path of the planet at the height b with the planet at
    mid-transit and at the four contacts, and the light curve against the position along the path. */
 phbFigure("exo-transit", (function () {
-  var W = 640, H = 340;
+  var W = 640, H = 360;
   var P_H = 72, AR = 10;                                  // the period (h) and a / R_star
   var CX = 320, CY = 105, R = 75;                          // the star (px)
   var LX0 = 80, LX1 = 560, LY0 = 220, LY1 = 320, XS = 1.6; // the light curve: positions -XS..XS
@@ -91,12 +91,12 @@ phbFigure("exo-transit", (function () {
       }
       out.push(ln("axis", LX0, LY0 - 10, LX0, LY1 + 6), ln("axis", LX0, LY1 + 6, LX1 + 10, LY1 + 6));
       out.push(ln("ref", LX0, Y(1 - m.k2), LX1, Y(1 - m.k2), "stroke-dasharray:4 3"),
-        tx("muted", LX1 + 4, Y(1 - m.k2) + 4, '<tspan class="it">k</tspan><tspan class="sup">2</tspan>', "start"));
+        tx("num", LX1 + 4, Y(1 - m.k2) + 4, '<tspan class="it">k</tspan><tspan class="sup" dy="-4">2</tspan>', "start"));
       out.push('<path class="path" d="' + d + '"/>');
       out.push(tx("num", LX0 - 6, Y(1) + 4, "1", "end"),
         tx("lab", LX0, LY0 - 16, (vi ? "ánh sáng" : "light"), "middle"),
         tx("lab", LX1 + 14, LY1 + 10, '<tspan class="it">t</tspan>', "start"));
-      out.push(tx("muted", LX0 + 4, H - 4, (vi ? "độ sâu ở giữa " : "depth at the middle ") + m[vi ? "depth_vi" : "depth_en"] +
+      out.push(tx("num", LX0 + 4, H - 14, (vi ? "độ sâu ở giữa " : "depth at the middle ") + m[vi ? "depth_vi" : "depth_en"] +
         (vi ? ", thời gian " : ", duration ") + (vi ? m.T14.toFixed(2).replace(".", ",") : m.T14.toFixed(2)) +
         (vi ? " giờ với P = 3 ngày, a/R = 10" : " h for P = 3 d, a/R = 10"), "start"));
       return out.join("");
