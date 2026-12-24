@@ -40,16 +40,16 @@ readout:
 say:
   high:
     en: "The curve at 48.1 °C lies above most readings. Give the molecules more pull, or less room."
-    vi: "Đường ở 48,1 °C nằm trên phần lớn các số đo. Hãy cho các phân tử hút nhau mạnh hơn, hoặc chiếm ít chỗ hơn."
+    vi: "Đường ở 48,1 °C nằm trên phần lớn các số đọc. Hãy cho các phân tử hút nhau mạnh hơn, hoặc chiếm ít chỗ hơn."
   low:
     en: "The curve at 48.1 °C lies below most readings. Give the molecules less pull, or more room."
-    vi: "Đường ở 48,1 °C nằm dưới phần lớn các số đo. Hãy cho các phân tử hút nhau yếu hơn, hoặc chiếm nhiều chỗ hơn."
+    vi: "Đường ở 48,1 °C nằm dưới phần lớn các số đọc. Hãy cho các phân tử hút nhau yếu hơn, hoặc chiếm nhiều chỗ hơn."
   near:
     en: "The six readings lie close to the curve. Change a and b together and see how far the critical temperature can move."
-    vi: "Sáu số đo nằm sát đường cong. Hãy đổi a và b cùng lúc và xem nhiệt độ tới hạn có thể dời đi bao xa."
+    vi: "Sáu số đọc nằm sát đường cong. Hãy đổi a và b cùng lúc và xem nhiệt độ tới hạn có thể dời đi bao xa."
   best:
     en: "The curve now runs through all six readings. These two constants, from a gas at 48.1 °C, put the end of the liquid at {t} °C. Andrews saw it at 30.9 °C."
-    vi: "Đường cong nay đi qua cả sáu số đo. Hai hằng số này, lấy từ khí ở 48,1 °C, đặt chỗ kết thúc của chất lỏng ở {t} °C. Andrews thấy nó ở 30,9 °C."
+    vi: "Đường cong nay đi qua cả sáu số đọc. Hai hằng số này, lấy từ khí ở 48,1 °C, đặt chỗ kết thúc của chất lỏng ở {t} °C. Andrews thấy nó ở 30,9 °C."
 checks:
   - in: {}
     out: {tc: 13.919818625789219, miss: 12.344071833964984, cold: 12.454703103903995, say: high}
