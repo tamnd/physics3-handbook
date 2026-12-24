@@ -49,7 +49,7 @@ The NIST Chemistry WebBook gives these molar heat capacities, in \unit{J/(mol.K)
 :::
 
 ::: exercise exr:cal-gamma-degrees {level=2 kind=derivation}
-A molecule of an ideal gas stores energy in $f$ ways, each with $\tfrac12 kT$ on average. (a) Show that $C_V = \tfrac{f}{2} nR$ and $\gamma = 1 + 2/f$. (b) Find $\gamma$ for a monatomic gas and for a diatomic gas at room temperature. (c) Show that $\gamma$ lies between 1 and $5/3$ for every ideal gas, and say what a value near 1 tells you about the molecule.
+A molecule of an ideal gas stores energy in $f$ ways, each with $\tfrac12 k_\mathrm{B}T$ on average. (a) Show that $C_V = \tfrac{f}{2} nR$ and $\gamma = 1 + 2/f$. (b) Find $\gamma$ for a monatomic gas and for a diatomic gas at room temperature. (c) Show that $\gamma$ lies between 1 and $5/3$ for every ideal gas, and say what a value near 1 tells you about the molecule.
 :::
 
 ::: exercise exr:cal-fire-piston {level=2 kind=computation}
@@ -59,7 +59,7 @@ A fire piston is a closed tube with a tight plunger and a bit of cotton at its e
 ## Latent heat
 
 ::: exercise exr:cal-ice-cubes {level=1 kind=computation}
-You want to cool \qty{0.40}{kg} of lemonade from \qty{25}{°C} to \qty{5}{°C}. Your ice cubes have \qty{25}{g} each and come from a freezer at \qty{-10}{°C}. Treat the lemonade as water, and take \qty{2100}{J/(kg.K)} for ice. (a) How much heat must the lemonade lose? (b) How much heat does one cube take in, as it warms, melts and warms to \qty{5}{°C}? (c) How many cubes do you need?
+You want to cool \qty{0.40}{kg} of lemonade from \qty{25}{°C} to \qty{5}{°C}. Your ice cubes weigh \qty{25}{g} each and come from a freezer at \qty{-10}{°C}. Treat the lemonade as water, and take \qty{2100}{J/(kg.K)} for ice. (a) How much heat must the lemonade lose? (b) How much heat does one cube take in, as it warms, melts and warms to \qty{5}{°C}? (c) How many cubes do you need?
 :::
 
 ::: exercise exr:cal-ice-in-water {level=2 kind=derivation}
