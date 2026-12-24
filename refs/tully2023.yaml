@@ -1,0 +1,13 @@
+key: tully2023
+type: article
+authors: [R. Brent Tully, Ehsan Kourkchi, Hélène M. Courtois et al.]
+title: "Cosmicflows-4"
+journal: The Astrophysical Journal
+volume: 944
+number: 1
+year: 2023
+pages: 94
+doi: 10.3847/1538-4357/ac94d8
+url: https://arxiv.org/abs/2209.11238
+open: true
+note: Distances of 55 877 galaxies by eight methods on one zero point, with the tables in VizieR (J/ApJ/944/94). The Hubble constant is 74.6 ± 0.8 km/s/Mpc with a possible systematic error of about 3 (abstract). A1 Chapter 11 takes its distances for Hubble's nebulae, the SN Ia galaxies and the lab (data sets cf4-hubble and sdss-galaxies).

@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-03-exr-foam.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$h\;(\mathrm{m})$': '$h\;(\mathrm{m})$'
+'no drag': 'không có lực cản'
+'readings': 'số đọc mô phỏng'
+'A graph of the height h in metres, from 0 to 2.2, against the time t in seconds, from 0 to 0.65. Thirteen dots start at 2.0 metres and fall along a curve to about 0.3 metres at 0.6 seconds. A dashed grey curve for a fall with no drag starts at the same point and falls a little faster, so that the dots lie above it by more and more, by about 0.1 metres at 0.6 seconds.': 'Đồ thị độ cao h tính bằng mét, từ 0 đến 2,2, theo thời gian t tính bằng giây, từ 0 đến 0,65. Mười ba chấm bắt đầu ở 2,0 mét và đi xuống theo một đường cong tới khoảng 0,3 mét ở 0,6 giây. Một đường cong nét đứt màu xám cho chuyển động rơi không có lực cản bắt đầu ở cùng điểm và đi xuống nhanh hơn một chút, nên các chấm nằm trên nó một khoảng lớn dần, khoảng 0,1 mét ở 0,6 giây.'

@@ -1,0 +1,30 @@
+source: content/R1-special-relativity/volume.yaml
+source_hash: "16a52e5c"
+translator: agent
+reviewed_by: ""
+code: R1
+title: Thuyết tương đối hẹp
+description: >-
+  Các hạt muon do tia vũ trụ sinh ra trên cao chỉ sống chừng hai micrô giây, vậy mà chúng tới được mặt đất với số lượng lớn. Đồng hồ trên các vệ tinh dẫn đường sẽ làm chiếc điện thoại của bạn lệch vị trí hàng kilômét chỉ sau một ngày nếu không ai hiệu chỉnh. Cả hai điều ấy đến từ một phát hiện về ánh sáng và thời gian. Cuốn sách bắt đầu từ chỗ cơ học Newton và ánh sáng của Maxwell không thể cùng đúng, rồi theo hai tiên đề của Einstein tới tận cùng. Bạn thấy đồng hồ chuyển động chạy chậm, thước chuyển động ngắn lại, và kiểm tra điều đó bằng một máy đếm muon ở hai tầng nhà. Bạn vẽ các sự kiện trong không thời gian, giải nghịch lí anh em sinh đôi bằng số, và gặp những đại lượng mà mọi người quan sát đều đồng ý. Rồi bạn suy ra E = mc², tính năng lượng của phản ứng hạt nhân từ khối lượng nguyên tử, và tìm hạt J/ψ và hạt Z trong dữ liệu mở của máy va chạm. Hiệu ứng Doppler của ánh sáng, lực từ nhìn như lực điện từ một hệ chuyển động, và các đồng hồ trên một tòa tháp khép lại cuốn sách và dẫn tới thuyết tương đối rộng. Mỗi chương có một bài thực hành, với một vi điều khiển và một đoạn cáp, một máy dò muon, một điện thoại, một cuộn dây và một nam châm, hay dữ liệu thật từ các thí nghiệm.
+slug: special-relativity
+level: undergraduate
+year: 2
+budget: 350
+# The budget of the plan, docs/plan/volumes/R1.md: chapters of 316 pages and an apparatus of 34 pages, against the 300 pages of the roadmap; the sizes measured in T1 and S15 give the reason. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [E1]
+math3: [A1, N1]
+units: SI
+status: draft
+chapters:
+  - 01-the-problem
+  - 02-the-two-postulates
+  - 03-time-dilation-and-length-contraction
+  - 04-the-lorentz-transformation
+  - 05-spacetime-diagrams
+  - 06-the-twin-paradox
+  - 07-four-vectors
+  - 08-energy-and-momentum
+  - 09-collisions-and-decays
+  - 10-light-and-doppler
+  - 11-electromagnetism-and-relativity
+  - 12-towards-gravity

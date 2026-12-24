@@ -1,0 +1,201 @@
+{
+  "pec_kms": 300,
+  "q0": -0.55,
+  "sets": [
+    {
+      "name": "hubble1929",
+      "source": "Hubble (1929), Table 1: his distances and velocities",
+      "fits": [
+        {
+          "method": "plain",
+          "n": 24,
+          "h": 423.9373232316303,
+          "sigma_h": 42.154143047617346,
+          "sigma_h_scatter": 42.154143047617346,
+          "chi2": 23,
+          "dof": 23,
+          "rms_kms": 224.2025347354266,
+          "pec_kms": 0,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 1,
+          "hubble_time_gyr": 2.3064546764299507
+        }
+      ]
+    },
+    {
+      "name": "hubble1929-cf4",
+      "source": "the velocities of Hubble (1929) against the distances of Cosmicflows-4",
+      "fits": [
+        {
+          "method": "weighted",
+          "n": 24,
+          "h": 50.993333116080734,
+          "sigma_h": 6.457671136628503,
+          "sigma_h_scatter": 3.995098832287593,
+          "chi2": 8.803006901590486,
+          "dof": 23,
+          "rms_kms": 182.52095533547032,
+          "pec_kms": 300,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 5,
+          "hubble_time_gyr": 19.17490310850935
+        },
+        {
+          "method": "plain",
+          "n": 24,
+          "h": 51.091512031870046,
+          "sigma_h": 3.9857191175365188,
+          "sigma_h_scatter": 3.9857191175365188,
+          "chi2": 23,
+          "dof": 23,
+          "rms_kms": 182.51854781830198,
+          "pec_kms": 0,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 1,
+          "hubble_time_gyr": 19.138056064397905
+        }
+      ]
+    },
+    {
+      "name": "cf4-snia",
+      "source": "Cosmicflows-4, the galaxies with a SN Ia distance: cz in the CMB frame",
+      "fits": [
+        {
+          "method": "weighted",
+          "n": 988,
+          "h": 73.38553286602071,
+          "sigma_h": 0.17490203976397656,
+          "sigma_h_scatter": 0.18511339199631863,
+          "chi2": 1105.6128600127358,
+          "dof": 987,
+          "rms_kms": 965.8998145319067,
+          "pec_kms": 300,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 5,
+          "hubble_time_gyr": 13.324046082297112
+        },
+        {
+          "method": "plain",
+          "n": 988,
+          "h": 72.87772179738718,
+          "sigma_h": 0.1875990213454996,
+          "sigma_h_scatter": 0.1875990213454996,
+          "chi2": 987,
+          "dof": 987,
+          "rms_kms": 962.3343327072962,
+          "pec_kms": 0,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 1,
+          "hubble_time_gyr": 13.416887871429662
+        },
+        {
+          "method": "weighted",
+          "n": 988,
+          "h": 75.77127175970024,
+          "sigma_h": 0.17935830452597556,
+          "sigma_h_scatter": 0.19253781336182882,
+          "chi2": 1137.3817184836905,
+          "dof": 987,
+          "rms_kms": 1022.3314421173088,
+          "pec_kms": 300,
+          "q0": -0.55,
+          "corrected": true,
+          "iterations": 5,
+          "hubble_time_gyr": 12.904524352999424
+        }
+      ]
+    },
+    {
+      "name": "cf4-snia-200",
+      "source": "the same galaxies within 200 Mpc",
+      "fits": [
+        {
+          "method": "weighted",
+          "n": 771,
+          "h": 73.83022684059546,
+          "sigma_h": 0.21677872513724353,
+          "sigma_h_scatter": 0.23688840092516883,
+          "chi2": 919.485747860776,
+          "dof": 770,
+          "rms_kms": 841.4639682565663,
+          "pec_kms": 300,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 5,
+          "hubble_time_gyr": 13.24379273264201
+        }
+      ]
+    },
+    {
+      "name": "lab",
+      "source": "the galaxies of the lab: v = cz from the heliocentric SDSS redshift",
+      "fits": [
+        {
+          "method": "weighted",
+          "n": 11,
+          "h": 69.6750762751988,
+          "sigma_h": 1.235014487567563,
+          "sigma_h_scatter": 1.028496474563847,
+          "chi2": 6.935240248347407,
+          "dof": 10,
+          "rms_kms": 486.92728770636137,
+          "pec_kms": 300,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 5,
+          "hubble_time_gyr": 14.033601022821403
+        },
+        {
+          "method": "plain",
+          "n": 11,
+          "h": 70.21191273000812,
+          "sigma_h": 0.9325416188999575,
+          "sigma_h_scatter": 0.9325416188999575,
+          "chi2": 10,
+          "dof": 10,
+          "rms_kms": 479.0541475647578,
+          "pec_kms": 0,
+          "q0": 0,
+          "corrected": false,
+          "iterations": 1,
+          "hubble_time_gyr": 13.92630087490676
+        }
+      ]
+    }
+  ],
+  "solar_hubble1929": {
+    "n": 24,
+    "k": 465.20647410325364,
+    "x": -69.44706197194705,
+    "y": 235.465837560565,
+    "z": -199.91416999782814,
+    "sigma": [
+      55.65179515457949,
+      78.82499090532342,
+      151.76117247851667,
+      81.93427097039505
+    ],
+    "speed_kms": 316.59553130225066,
+    "rms_kms": 186.59238634165334
+  },
+  "solar_hubble1929_cf4": {
+    "n": 24,
+    "k": 52.89759869022134,
+    "x": -103.51622959466926,
+    "y": 189.2241321082422,
+    "z": -179.3206872964442,
+    "sigma": [
+      4.534713969841201,
+      57.10174049359865,
+      115.36949878020293,
+      60.84465568478499
+    ],
+    "speed_kms": 280.49472518049765,
+    "rms_kms": 141.5969225592349
+  }
+}

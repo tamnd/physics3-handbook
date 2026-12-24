@@ -1,0 +1,13 @@
+key: opera2012
+type: article
+authors: [OPERA Collaboration, T. Adam, N. Agafonova, others]
+title: "Measurement of the neutrino velocity with the OPERA detector in the CNGS beam"
+journal: Journal of High Energy Physics
+volume: 2012
+number: 10
+year: 2012
+pages: "093"
+doi: 10.1007/JHEP10(2012)093
+url: https://arxiv.org/abs/1109.4897
+open: true
+note: The corrected result, (6.5 plus or minus 7.4 (stat.) +8.3/-8.0 (sys.)) ns, so that (v - c)/c = (2.7 plus or minus 3.1 (stat.) +3.4/-3.3 (sys.)) x 10^-6, with a mean energy of 17 GeV and a baseline of (730 534.61 plus or minus 0.20) m. Section 6.1 tells how, in December 2011, the delay in the 8.3 km optical fibre to the master clock was 73.2 ns larger than in 2006, because an optical cable was not properly connected, and how the oscillator of the master clock ran 0.124 ppm fast. The introduction gives the bound |v - c|/c < 2 x 10^-9 from SN 1987A. F1 Chapter 12 takes these numbers from it.
