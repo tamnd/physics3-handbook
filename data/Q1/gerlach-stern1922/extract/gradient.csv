@@ -1,0 +1,6 @@
+# Gerlach and Stern, Z. Phys. 9, 353 (1922): the field gradient near the knife edge, read from Fig. 4 of Mostafaeipour et al., arXiv:2408.14530 by data/Q1/gerlach-stern1922/fetch.py; distance in mm (about 0.003 mm), gradient in T/mm (about 0.02 T/mm)
+distance_mm,gradient_T_per_mm
+0.150,2.35
+0.201,1.81
+0.300,1.36
+0.400,1.12
