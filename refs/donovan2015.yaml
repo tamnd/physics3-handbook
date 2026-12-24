@@ -1,0 +1,10 @@
+key: donovan2015
+type: book
+authors: [Alan A. A. Donovan, Brian W. Kernighan]
+title: The Go Programming Language
+publisher: Addison-Wesley
+address: New York
+year: 2015
+isbn: 978-0-13-419044-0
+open: false
+note: The standard book on Go, by one of its team at Google and a coauthor of the book on C. Its preface tells the history of the language, and its Chapter 11 covers tests, tables of cases, coverage and benchmarks. F5 Chapter 1 cites it for the language and its test tool.

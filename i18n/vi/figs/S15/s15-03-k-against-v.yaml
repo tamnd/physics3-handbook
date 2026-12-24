@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-03-k-against-v.py in Vietnamese.
+'$v\;(\mathrm{m/s})$': '$v\;(\mathrm{m/s})$'
+'$K\;(\mathrm{J})$': '$K\;(\mathrm{J})$'
+'A graph of the kinetic energy K in joules, from 0 to 18, against the speed v in metres per second, from 0 to 4.4. A curve rises from the origin, slowly at first and then more and more steeply. Dashed lines go up from the speeds 1, 2 and 3 metres per second to dots on the curve, and across to the energies 1, 4 and 9 joules on the vertical axis, which has ticks at 0, 1, 4, 9 and 16.': 'Đồ thị động năng K tính bằng jun, từ 0 đến 18, theo tốc độ v tính bằng mét trên giây, từ 0 đến 4,4. Một đường cong đi lên từ gốc tọa độ, lúc đầu chậm rồi ngày càng dốc. Các đường nét đứt đi lên từ các tốc độ 1, 2 và 3 mét trên giây đến các chấm trên đường cong, rồi sang ngang đến các năng lượng 1, 4 và 9 jun trên trục đứng, trục này có vạch ở 0, 1, 4, 9 và 16.'

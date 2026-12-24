@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Khoảng năm 1304, Theodoric xứ Freiberg đổ đầy nước vào một bình thủy tinh tròn và theo dõi ánh sáng đi qua nó [@boyer1959]. Ông muốn biết một giọt mưa hoạt động ra sao. Một cốc nước tròn trong bếp cũng làm được như vậy. Trong một mặt phẳng cắt ngang cốc, nó bẻ cong và phản xạ ánh sáng như một giọt nước, nên nó ném một cầu vồng nhỏ lên tấm bìa. Với một cây thước, bạn có thể đo góc cầu vồng của @sec:col-rainbow. Sau đó một vòi tưới vườn tạo một cầu vồng thật ngoài trời, và một cốc nước pha sữa tạo một hoàng hôn trong lòng bàn tay.
+Khoảng năm 1304, Theodoric xứ Freiberg đổ đầy nước vào một bình thủy tinh tròn và theo dõi ánh sáng đi qua nó [@boyer1959]. Ông muốn biết một giọt mưa hoạt động ra sao. Một cốc nước tròn trong bếp cũng làm được như vậy. Trong một mặt phẳng cắt ngang cốc, nó bẻ cong và phản xạ ánh sáng như một giọt nước, nên nó hắt một cầu vồng nhỏ lên tấm bìa. Với một cây thước, bạn có thể đo góc cầu vồng của @sec:col-rainbow. Sau đó một vòi tưới vườn tạo một cầu vồng thật ngoài trời, và một cốc nước pha sữa tạo một hoàng hôn trong lòng bàn tay.
 
 ::: lab lab:col-rainbow (Cầu vồng tại nhà) {kind=home kit=phone}
-*Mục tiêu.* Ném cầu vồng của một cốc nước tròn lên một tấm bìa, và đo vị trí mép đỏ của nó ở năm khoảng cách. Tìm góc cầu vồng từ hệ số góc của một đường thẳng. Đo cầu vồng của một vòi tưới vườn theo độ cao của Mặt Trời. Xem màu sắc và sự phân cực của ánh sáng tán xạ bởi nước pha sữa.
+*Mục tiêu.* Hắt cầu vồng của một cốc nước tròn lên một tấm bìa, và đo vị trí mép đỏ của nó ở năm khoảng cách. Tìm góc cầu vồng từ hệ số góc của một đường thẳng. Đo cầu vồng của một vòi tưới vườn theo độ cao của Mặt Trời. Xem màu sắc và sự phân cực của ánh sáng tán xạ bởi nước pha sữa.
 
 *Dụng cụ.* Một cốc thủy tinh tròn, thành thẳng, bề ngang khoảng $\qty{7}{cm}$, đổ đầy nước. Một tấm bìa trắng cỡ A3, giữa có cắt một khe rộng $\qty{8}{cm}$ và cao $\qty{2}{cm}$. Ánh nắng qua cửa sổ, hoặc một đèn pin sáng đặt cách xa ít nhất $\qty{2}{m}$. Một cây thước, một thước dây và một quyển sách để dựng tấm bìa. Cho phần thứ hai, một vòi tưới vườn có đầu phun, một cây gậy dài $\qty{1}{m}$ và một chiếc điện thoại có ứng dụng miễn phí phyphox. Công cụ Inclination của nó đọc góc. Cho phần thứ ba, một cốc nước trong có vài giọt sữa, và một màng phân cực hoặc kính râm phân cực.
 

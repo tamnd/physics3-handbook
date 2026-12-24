@@ -17,7 +17,7 @@ reviewed_by: ""
 
 **Giọt nước của Theodoric và Descartes.** Alexander xứ Aphrodisias nhận thấy bầu trời tối giữa hai cầu vồng vào khoảng năm 200. Khoảng năm 1304, Theodoric xứ Freiberg theo dõi ánh sáng đi qua một bình cầu tròn đựng nước [@boyer1959]. Ông thấy mỗi giọt gửi lại một màu nhờ khúc xạ, phản xạ rồi lại khúc xạ. Năm 1637, René Descartes tính bằng tay đường đi của nhiều tia qua một giọt. Ông thấy chúng dồn lại gần $\qty{42}{°}$, như @fig:col-deviation cho thấy, và gần $\qty{51}{°}$ với cầu vồng thứ hai. Về sau Newton thêm các màu, từ chiết suất của từng màu.
 
-**Young và các dải phụ.** Các dải mờ ở phía trong một cầu vồng sáng từng làm Descartes và Newton bối rối. Năm 1803, Thomas Young giải thích chúng là hai tia rời một giọt theo cùng một hướng rồi cộng vào nhau hoặc triệt tiêu nhau. Đó là một trong các bằng chứng của ông rằng ánh sáng là một sóng [@nussenzveig1977].
+**Young và các dải phụ.** Các dải mờ ở phía trong một cầu vồng sáng từng làm Descartes và Newton bối rối. Năm 1803, Thomas Young giải thích chúng bằng hai tia rời một giọt theo cùng một hướng rồi cộng vào nhau hoặc triệt tiêu nhau. Đó là một trong các bằng chứng của ông rằng ánh sáng là một sóng [@nussenzveig1977].
 :::
 
 ## Nguồn và tài liệu đọc thêm

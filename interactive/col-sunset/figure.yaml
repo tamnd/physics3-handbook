@@ -33,6 +33,9 @@ say:
   sun:
     en: "The light crosses {m} air masses. The green light at 550 nm keeps {g} of its power, and the red light at 700 nm gets through {rb} times better than the blue at 450 nm."
     vi: "Ánh sáng đi qua {m} khối khí quyển. Ánh sáng lục ở 550 nanômét giữ lại {g} công suất của nó, và ánh sáng đỏ ở 700 nanômét đi qua tốt hơn ánh sáng lam ở 450 nanômét {rb} lần."
+  high:
+    en: "The light crosses {m} air masses. The green light at 550 nm keeps {g} of its power. The red light at 700 nm gets through only a little better than the blue at 450 nm, so the Sun looks almost white."
+    vi: "Ánh sáng đi qua {m} khối khí quyển. Ánh sáng lục ở 550 nanômét giữ lại {g} công suất của nó. Ánh sáng đỏ ở 700 nanômét chỉ đi qua tốt hơn ánh sáng lam ở 450 nanômét một chút, nên Mặt Trời trông gần như trắng."
 # sec:col-scattering: the Sun on the horizon crosses 39.9 air masses, and the red light gets through about 1600
 # times better than the blue (ex:col-sunset); at z = 60° the light crosses two air masses; with the Sun overhead
 # 0.90 of the green light reaches the ground, and 0.82 at z = 60° (question 2 of chk:col-scattering).
@@ -40,6 +43,6 @@ checks:
   - in: {h: 0}
     out: {m: 39.92179855667823, g: 0.018459431334422287, rb: 1615.07868698696, say: sun}
   - in: {h: 30}
-    out: {m: 1.9962517394353085, g: 0.8190376922182683, rb: 1.4468472654333313}
+    out: {m: 1.9962517394353085, g: 0.8190376922182683, rb: 1.4468472654333313, say: high}
   - in: {h: 90}
-    out: {m: 1, g: 0.9048374180359595, rb: 1.203266851706779}
+    out: {m: 1, g: 0.9048374180359595, rb: 1.203266851706779, say: high}

@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-14-predict.py in Vietnamese.
+'(a)~50 heads': '(a)~50 mặt ngửa'
+'(b)~100 heads': '(b)~100 mặt ngửa'
+'Two square trays with ten rows of ten coins each. (a) Half of the coins are filled circles, for heads, and half are open, for tails, and they lie in no visible order. (b) All 100 circles are filled.': 'Hai khay vuông, mỗi khay có mười hàng, mỗi hàng mười đồng xu. (a) Một nửa số đồng xu là hình tròn đặc, tức mặt ngửa, một nửa là hình tròn rỗng, tức mặt sấp, và chúng nằm không theo trật tự nào nhìn thấy được. (b) Cả 100 hình tròn đều đặc.'

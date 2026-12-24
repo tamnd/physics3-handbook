@@ -1,11 +1,11 @@
 source: content/T1-thermal-physics/13-real-gases/chapter.yaml
-source_hash: "373c1465"
+source_hash: "0a3664b9"
 translator: agent
 reviewed_by: ""
 title: Khí thực
-budget: 22
-concepts: [compressibility-factor, virial-expansion, van-der-waals-equation, maxwell-construction, law-of-corresponding-states]
-figures: [t1-13-opening, t1-13-predict, t1-13-z, t1-13-pair, t1-13-virial, t1-13-isotherms, t1-13-maxwell, t1-13-around, t1-13-reduced, t1-13-tubes, t1-13-exr-stretch, t1-13-exr-krypton]
+budget: 32
+concepts: [compressibility-factor, virial-expansion, van-der-waals-equation, maxwell-construction, law-of-corresponding-states, joule-thomson-effect, inversion-temperature]
+figures: [t1-13-opening, t1-13-predict, t1-13-z, t1-13-pair, t1-13-virial, t1-13-isotherms, t1-13-maxwell, t1-13-around, t1-13-reduced, t1-13-tubes, t1-13-lab-fit, t1-13-throttle, t1-13-jt-coefficient, t1-13-isenthalps, t1-13-linde, t1-13-exr-stretch, t1-13-exr-krypton, t1-13-exr-inversion]
 sims: []
 data: [andrews-1869, nist-webbook-real-gases]
-sources: [andrews1869, vanderwaals1890, vanderwaals1910, maxwell1875, lemmon2026, schroeder2000, blundell2010]
+sources: [andrews1869, vanderwaals1890, vanderwaals1910, maxwell1875, lemmon2026, joule1854, joule1862, linde2019, schroeder2000, blundell2010]

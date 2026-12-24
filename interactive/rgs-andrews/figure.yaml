@@ -1,0 +1,63 @@
+# T1, chapter 13, fig:rgs-lab-fit. The readings of Andrews for carbon dioxide at 48.1, 35.5 and 13.1 °C and the van der
+# Waals isotherms for the constants of the reader. a is in Pa m^6/mol^2 and b in cm^3/mol. The start values fit badly.
+# miss is the mean distance of the six readings at 48.1 °C from the curve, and cold that of the readings at 35.5 °C.
+inputs:
+  - key: a
+    label:
+      en: "Pull of the molecules a, in Pa m⁶/mol²"
+      vi: "Lực hút giữa các phân tử a, theo Pa m⁶/mol²"
+    min: 0.2
+    max: 0.45
+    step: 0.001
+    start: 0.29
+  - key: b
+    label:
+      en: "Room of the molecules b, in cm³/mol"
+      vi: "Chỗ mà các phân tử chiếm b, theo cm³/mol"
+    min: 30
+    max: 50
+    step: 0.1
+    start: 36
+readout:
+  - key: tc
+    label:
+      en: "Critical temperature"
+      vi: "Nhiệt độ tới hạn"
+    unit: "°C"
+    digits: 1
+  - key: miss
+    label:
+      en: "Mean miss at 48.1 °C"
+      vi: "Độ lệch trung bình ở 48,1 °C"
+    unit: "bar"
+    digits: 1
+  - key: cold
+    label:
+      en: "Mean miss at 35.5 °C, thin gas"
+      vi: "Độ lệch trung bình ở 35,5 °C, khí loãng"
+    unit: "bar"
+    digits: 1
+say:
+  high:
+    en: "The curve at 48.1 °C lies above most readings. Give the molecules more pull, or less room."
+    vi: "Đường ở 48,1 °C nằm trên phần lớn các số đọc. Hãy cho các phân tử hút nhau mạnh hơn, hoặc chiếm ít chỗ hơn."
+  low:
+    en: "The curve at 48.1 °C lies below most readings. Give the molecules less pull, or more room."
+    vi: "Đường ở 48,1 °C nằm dưới phần lớn các số đọc. Hãy cho các phân tử hút nhau yếu hơn, hoặc chiếm nhiều chỗ hơn."
+  near:
+    en: "The six readings lie close to the curve. Change a and b together and see how far the critical temperature can move."
+    vi: "Sáu số đọc nằm sát đường cong. Hãy đổi a và b cùng lúc và xem nhiệt độ tới hạn có thể dời đi bao xa."
+  best:
+    en: "The curve now runs through all six readings. These two constants, from a gas at 48.1 °C, put the end of the liquid at {t} °C. Andrews saw it at 30.9 °C."
+    vi: "Đường cong nay đi qua cả sáu số đọc. Hai hằng số này, lấy từ khí ở 48,1 °C, đặt chỗ kết thúc của chất lỏng ở {t} °C. Andrews thấy nó ở 30,9 °C."
+checks:
+  - in: {}
+    out: {tc: 13.919818625789219, miss: 12.344071833964984, cold: 12.454703103903995, say: high}
+  # the constants of the lab, 31.6 °C and 77.8 bar
+  - in: {a: 0.348, b: 40.7}
+    out: {tc: 31.553099868159563, pc: 77.80843161678543, miss: 1.6554099221112526, t: 32, say: best}
+  # the best pair of the first five readings
+  - in: {a: 0.367, b: 45.2}
+    out: {tc: 16.197455270363662, miss: 6.795875668559931, say: high}
+  - in: {a: 0.42, b: 36}
+    out: {tc: 142.60628904424647, say: low}

@@ -46,7 +46,7 @@ reviewed_by: ""
 
 *Thí nghiệm: cầu vồng tại nhà.*
 
-- Một cốc nước tròn chiếu một cầu vồng nhỏ lên tấm bìa. Khoảng cách tới mép đỏ tăng tuyến tính theo khoảng cách tới tấm bìa, và hệ số góc là $\tan\varphi$. Các số đo mô phỏng cho $\qty{42.6}{°}$, với độ bất định $\qty{0.4}{°}$.
+- Một cốc nước tròn chiếu một cầu vồng nhỏ lên tấm bìa. Khoảng cách tới mép đỏ tăng tuyến tính theo khoảng cách tới tấm bìa, và hệ số góc là $\tan\varphi$. Các số đọc mô phỏng cho $\qty{42.6}{°}$, với độ bất định $\qty{0.4}{°}$.
 - Với cầu vồng của vòi tưới, độ cao của đỉnh cầu vồng cộng độ cao của Mặt Trời bằng góc cầu vồng.
 
 ## Đại lượng

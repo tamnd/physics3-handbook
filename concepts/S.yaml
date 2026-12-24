@@ -629,3 +629,41 @@
     en: [force against distance graphs]
   home: S15/02-work-done-by-a-force/04-wrk-graphs
   prerequisites: [work-s15, hookes-law-s14]
+- id: energy-s15
+  term:
+    en: energy
+    vi: năng lượng
+  home: S15/03-kinetic-and-potential-energy/01-kpe-kinetic-energy
+  prerequisites: [work-s15, joule]
+- id: kinetic-energy-s15
+  term:
+    en: kinetic energy
+    vi: động năng
+  home: S15/03-kinetic-and-potential-energy/01-kpe-kinetic-energy
+  prerequisites: [energy-s15, mass-s14, speed-s14]
+- id: work-energy-theorem-s15
+  term:
+    en: work-energy theorem
+    vi: định lí động năng
+  home: S15/03-kinetic-and-potential-energy/01-kpe-kinetic-energy
+  prerequisites: [kinetic-energy-s15, net-work, constant-acceleration-s14]
+- id: gravitational-potential-energy-s15
+  term:
+    en: gravitational potential energy
+    vi: thế năng trọng trường
+  home: S15/03-kinetic-and-potential-energy/03-kpe-gravity
+  prerequisites: [energy-s15, weight-s14, work-s15]
+- id: elastic-potential-energy-s15
+  term:
+    en: elastic potential energy
+    vi: thế năng đàn hồi
+  home: S15/03-kinetic-and-potential-energy/04-kpe-springs
+  prerequisites: [energy-s15, hookes-law-s14, work-from-a-graph]
+- id: energy-bar-chart
+  term:
+    en: energy bar chart
+    vi: biểu đồ cột năng lượng
+  forms:
+    en: [energy bar charts]
+  home: S15/03-kinetic-and-potential-energy/05-kpe-bar-charts
+  prerequisites: [kinetic-energy-s15, gravitational-potential-energy-s15, elastic-potential-energy-s15]

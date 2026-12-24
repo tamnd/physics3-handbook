@@ -44,7 +44,8 @@ phbFigure("col-sunset", (function () {
     model: function (v) {
       var k = RH * Math.cos((90 - v.h) * Math.PI / 180);
       var m = Math.sqrt(k * k + 2 * RH + 1) - k;
-      return { m: m, g: Math.exp(-0.1 * m), rb: Math.exp((tau(450) - tau(700)) * m), say: "sun" };
+      return { m: m, g: Math.exp(-0.1 * m), rb: Math.exp((tau(450) - tau(700)) * m),
+        say: (tau(450) - tau(700)) * m < Math.log(1.5) ? "high" : "sun" };
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", k, g;

@@ -1,7 +1,7 @@
 ---
 title: Màn hình và sơn
 source: content/B1-physics-of-everyday-things/10-colour-and-light/05-col-screens.md
-source_hash: "20b887a0"
+source_hash: "1b5ff4c2"
 translator: agent
 reviewed_by: ""
 ---
