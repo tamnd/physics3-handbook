@@ -12,7 +12,7 @@ A full turn round the axis brings a point back to itself, so $\Phi$ must repeat 
 $$ \frac{\mathrm{d}}{\mathrm{d}x}\left((1 - x^2)\frac{\mathrm{d}\Theta}{\mathrm{d}x}\right) + \left(\ell(\ell + 1) - \frac{m^2}{1 - x^2}\right)\Theta = 0 . $$ {#eq:lgd-assoc-eq}
 For $m = 0$ it is the Legendre equation. For each $m$ it is again a Sturm-Liouville problem on $-1 < x < 1$, and the poles again ask for a finite solution. The new term blows up at the poles, so the solution must vanish there, like $(1 - x^2)^{m/2}$.
 
-Differentiate the Legendre equation $m$ times and multiply by $(1 - x^2)^{m/2}$. The result solves @eq:lgd-assoc-eq. These finite solutions are called the associated Legendre functions:
+Differentiate the polynomial $P_\ell$ $m$ times and multiply by $(1 - x^2)^{m/2}$. The result solves @eq:lgd-assoc-eq. These finite solutions are called the associated Legendre functions:
 $$ P_\ell^m(x) = (1 - x^2)^{m/2}\,\frac{\mathrm{d}^m P_\ell}{\mathrm{d}x^m} , \qquad m = 0, 1, \dots, \ell . $$ {#eq:lgd-assoc}
 For $m > \ell$ the derivative of the polynomial $P_\ell$ is zero, and nothing is left. The first ones, with $\sin\theta = (1 - x^2)^{1/2}$, are
 $$ P_1^1 = \sin\theta , \qquad P_2^1 = 3\cos\theta\sin\theta , \qquad P_2^2 = 3\sin^2\theta , \qquad P_3^2 = 15\cos\theta\sin^2\theta . $$

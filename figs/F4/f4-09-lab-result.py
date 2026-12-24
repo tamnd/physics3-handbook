@@ -44,7 +44,7 @@ ALT = ("Three rows, H, Z and F, against the field from 0 to 50 microtesla. In ea
 @figure("f4-09-lab-result", size=(WIDE, 1.7), alt=ALT)
 def result(c):
     f = ph.Frame(c, (0, 50), (0.4, 3.6), box=(0, 0, 3.2, 1.2))
-    f.axes("B", "", "\\mu\\mathrm{T}", "", xticks=[0, 10, 20, 30, 40, 50], yticks=[1, 2, 3],
+    f.axes("B\\;(\\mu\\mathrm{T})", "", "", "", xticks=[0, 10, 20, 30, 40, 50], yticks=[1, 2, 3],
            yticklabels=["F", "Z", "H"], grid=False, xat=0.4)
     for k, y in ROWS.items():
         c.path([f(0, y), f(50, y)], color="light", width=style.GRID)

@@ -83,7 +83,7 @@ Lực hút của quả cầu bán kính \qty{5}{cm} lên điện tích \qty{1}{n
 ## Hàm điều hòa cầu
 
 ::: exercise exr:lgd-nodal {level=1 kind=computation}
-@fig:lgd-exr-nodal vẽ năm hàm điều hòa thực bậc 4, $S_4^m(\cos\theta)\cos m\varphi$, theo thứ tự xáo trộn. (a) Cho biết $m$ của mỗi mặt cầu. (b) Chứng tỏ rằng hàm điều hòa bậc $\ell$ có $\ell + 1$ mảng khi $m = 0$ và $2m(\ell - m + 1)$ mảng khi $m \ge 1$. (c) Những bậc $m$ nào của bậc 4 chia mặt cầu thành nhiều mảng nhất?
+@fig:lgd-exr-nodal vẽ năm hàm điều hòa thực bậc 4, $S_4^m(\cos\theta)\cos m\varphi$, theo thứ tự xáo trộn. (a) Cho biết $m$ của mỗi mặt cầu. (b) Chứng tỏ rằng hàm điều hòa bậc $\ell$ có $\ell + 1$ mảng khi $m = 0$ và $2m(\ell - m + 1)$ mảng khi $m \ge 1$. (c) Với bậc 4, những giá trị $m$ nào chia mặt cầu thành nhiều mảng nhất?
 :::
 
 ::: figure fig:lgd-exr-nodal {fig=f4-09-exr-nodal width=1}
@@ -127,7 +127,7 @@ Góc nghiêng của quỹ đạo tròn quay mỗi năm một vòng theo Mặt Tr
 ## Bài thực hành
 
 ::: exercise exr:lgd-lab-flips {level=1 kind=computation}
-Một điện thoại ở thành phố khác đọc được, tính bằng micrôtesla, $(-1{,}2; 35{,}0; -18{,}4)$ ở tư thế A, $(1{,}8; -41{,}0; -18{,}4)$ ở B và $(1{,}8; 35{,}0; 30{,}4)$ ở C của @sec:lgd-compass-lab. (a) Tìm $X$, $Y$, $Z$ và độ lệch của con chip. (b) Tìm $H$, $F$, $D$ và $I$. (c) Kiểm tra số đo của C theo $x$ và $y$ với hai tư thế kia.
+Một điện thoại ở thành phố khác đọc được, tính bằng micrôtesla, $(-1{,}2; 35{,}0; -18{,}4)$ ở tư thế A, $(1{,}8; -41{,}0; -18{,}4)$ ở B và $(1{,}8; 35{,}0; 30{,}4)$ ở C của @sec:lgd-compass-lab. (a) Tìm $X$, $Y$, $Z$ và độ lệch của con chip. (b) Tìm $H$, $F$, $D$ và $I$. (c) Kiểm tra số đọc của C theo $x$ và $y$ với hai tư thế kia.
 :::
 
 ::: exercise exr:lgd-lab-tilt {level=3 kind=derivation}

@@ -34,7 +34,7 @@ ALT = ("(a) The field on the equator of the Earth's dipole against the year from
 @figure("f4-09-dipole-history", size=(FULL, 2.0), panels=2, share=False, alt=ALT)
 def history(a, b):
     f = ph.Frame(a, (1895, 2030), (29.5, 32.5), box=(0, 0, 2.0, 1.6))
-    f.axes("\\text{year}", "B_0", "", "\\mu\\mathrm{T}", xticks=[1900, 1950, 2000], yticks=[30, 31, 32],
+    f.axes("\\text{year}", "B_0\\;(\\mu\\mathrm{T})", "", "", xticks=[1900, 1950, 2000], yticks=[30, 31, 32],
            grid=False, xat=29.5, yat=1895)
     f.curve((YEARS, [v / 1000 for v in B0]), color="ink", width=style.CONSTR)
     for y, v in zip(YEARS, B0):

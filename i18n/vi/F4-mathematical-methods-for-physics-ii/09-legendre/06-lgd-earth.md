@@ -1,7 +1,7 @@
 ---
 title: Từ trường và hình dạng Trái Đất
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/06-lgd-earth.md
-source_hash: "90925e1e"
+source_hash: "105349f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Có thể so các bậc theo công suất. Trung bình của $B^2$ trên mặt c
 $$ R_n = (n + 1)\sum_{m=0}^{n}\left[\left(g_n^m\right)^2 + \left(h_n^m\right)^2\right] . $$ {#eq:lgd-lowes}
 Với năm 2025, lưỡng cực cho $R_1 = \qty{1.768e9}{nT^2}$, chiếm \qty{92.9}{\%} tổng số. Tứ cực cho $R_2 = \qty{8.53e7}{nT^2}$, còn $R_{13}$ chỉ có \qty{127.5}{nT^2}. Trên thang logarit, công suất giảm dọc một đường gần thẳng (@fig:lgd-lowes).
 
-Sự giảm này đến từ khoảng cách, như ở @sec:lgd-multipoles. Các nguồn nằm trong lõi lỏng, dưới bán kính $c = \qty{3485}{km}$. Theo @eq:lgd-igrf, khi đi xuống tới $r = c$, mỗi hệ số tăng theo $(a/c)^{n+2}$, nên $R_n$ tăng theo $(a/c)^{2n+4}$. Tại mặt trên của lõi, mọi bậc từ 2 tới 13 mang công suất xấp xỉ nhau, trong khoảng $4{,}5 \times 10^9$ tới $1{,}6 \times 10^{10}$ tính bằng $\unit{nT^2}$. Lớp manti dày 2900 km lọc bỏ các hình mịn, giống như nửa bán kính đã lọc dải $\ell = 9$ ở @sec:lgd-spheres. Trên bậc 13, tại mặt đất, từ trường của đá nhiễm từ trong vỏ trội hơn, và mô hình dừng ở đó.
+Sự giảm này đến từ khoảng cách, như ở @sec:lgd-multipoles. Các nguồn nằm trong lõi lỏng, dưới bán kính $c = \qty{3485}{km}$. Theo @eq:lgd-igrf, khi đi xuống tới $r = c$, mỗi hệ số tăng theo $(a/c)^{n+2}$, nên $R_n$ tăng theo $(a/c)^{2n+4}$. Tại mặt trên của lõi, mọi bậc từ 2 tới 13 mang công suất xấp xỉ nhau, trong khoảng $4{,}5 \times 10^9$ tới $1{,}6 \times 10^{10}$ tính bằng $\unit{nT^2}$. Lớp manti dày \qty{2900}{km} lọc bỏ các hình mịn, giống như nửa bán kính đã lọc dải $\ell = 9$ ở @sec:lgd-spheres. Trên bậc 13, tại mặt đất, từ trường của đá nhiễm từ trong vỏ trội hơn, và mô hình dừng ở đó.
 
 ::: figure fig:lgd-lowes {fig=f4-09-lowes width=1}
 Công suất của từ trường Trái Đất theo từng bậc $n$, tính từ @eq:lgd-lowes, trên thang logarit. (a) Tại mặt đất, $r = a$, năm 2025 (chấm), từ \qty{1.768e9}{nT^2} của lưỡng cực tới \qty{127.5}{nT^2} của $n = 13$. (b) Cũng các số ấy nhân với $(a/c)^{2n+4}$, tại mặt trên của lõi, $r = \qty{3485}{km}$. Từ $n = 2$ trở đi chúng chênh nhau không quá 4 lần.
@@ -64,11 +64,11 @@ Từ trường Trái Đất năm 2025 tính từ các hệ số tới bậc 2, t
 
 Trọng trường bên ngoài Trái Đất tuân theo cùng phương trình Laplace, và trắc địa học khai triển nó theo cùng cách. Trái Đất quay nên phình ra ở xích đạo: độ dẹt của nó là $1/298{,}26$ [@petit2010]. Chỗ phình có trục đối xứng, nên số hạng chính của nó là số hạng đới, một $P_2$:
 $$ U = -\frac{GM}{r}\left[1 - J_2\left(\frac{R}{r}\right)^2 P_2(\cos\theta) - \dots\right] , \qquad J_2 = \qty{1.0826e-3}{} , $$ {#eq:lgd-j2}
-với $GM = \qty{3.986004e14}{m^3/s^2}$ và $R = \qty{6378.137}{km}$. Số $J_2$ là **hệ số đới $J_2$**. Nó dương vì phần khối lượng dư nằm quanh xích đạo, nơi $P_2(\cos\theta) = -\tfrac{1}{2}$.
+với $GM = \qty{3.986004e14}{m^3/s^2}$ và $R = \qty{6378.137}{km}$. Số này là **hệ số đới $J_2$**. Nó dương vì phần khối lượng dư nằm quanh xích đạo, nơi $P_2(\cos\theta) = -\tfrac{1}{2}$.
 
 Vệ tinh trên quỹ đạo nghiêng bay qua chỗ phình, và chỗ phình kéo nó về phía mặt phẳng xích đạo. Lực kéo tạo một mômen lên quỹ đạo, và quỹ đạo quay như con quay hồi chuyển: mặt phẳng của nó tuế sai quanh trục Trái Đất. Lấy trung bình trên một vòng, @eq:lgd-j2 cho tốc độ quay của nút, tức điểm vệ tinh cắt xích đạo khi đi lên phía bắc:
 $$ \dot\Omega = -\frac{3}{2}\,n\,J_2\left(\frac{R}{a}\right)^2\cos i , \qquad n = \sqrt{\frac{GM}{a^3}} , $$ {#eq:lgd-precession}
-cho quỹ đạo tròn bán kính $a$ và góc nghiêng $i$. Quỹ đạo đi về phía đông, với $i < 90°$, quay về phía tây. Quỹ đạo cực không quay, còn quỹ đạo vượt qua hai cực, $i > 90°$, quay về phía đông (@fig:lgd-precession).
+cho quỹ đạo tròn bán kính $a$ và góc nghiêng $i$. Ở đây $n$ là tốc độ góc của vệ tinh và $a$ là bán kính quỹ đạo của nó, không phải bậc và bán kính quy chiếu của @eq:lgd-igrf. Quỹ đạo đi về phía đông, với $i < 90°$, quay về phía tây. Quỹ đạo cực không quay, còn quỹ đạo vượt qua hai cực, $i > 90°$, quay về phía đông (@fig:lgd-precession).
 
 ::: example ex:lgd-sun-sync (Quỹ đạo giữ nhịp với Mặt Trời)
 Một vệ tinh khí tượng bay ở độ cao \qty{800}{km} trên quỹ đạo tròn. Mặt phẳng quỹ đạo phải quay về phía đông \qty{360}{°} mỗi năm, để vệ tinh bay qua mỗi nơi vào cùng một giờ địa phương. Tìm góc nghiêng.
@@ -77,7 +77,7 @@ Một vệ tinh khí tượng bay ở độ cao \qty{800}{km} trên quỹ đạo
 
 *Lời giải.* Bán kính là $a = \qty{7178.1}{km}$, nên $n = \sqrt{GM/a^3} = \qty{1.0381e-3}{rad/s}$ và chu kì là \qty{100.9}{min}. Với các số này
 $$ \frac{3}{2}\,n\,J_2\left(\frac{R}{a}\right)^2 = \qty{1.3310e-6}{rad/s} = \qty{6.589}{°/d} . $$
-Năm mùa có \qty{365.2422}{d}, nên tốc độ cần là $\dot\Omega = \qty{0.98565}{°/d}$. Khi đó $\cos i = -0{,}98565/6{,}589 = -0{,}14959$, và $i = \qty{98.60}{°}$.
+Năm tính theo các mùa dài \qty{365.2422}{d}, nên tốc độ cần là $\dot\Omega = \qty{0.98565}{°/d}$. Khi đó $\cos i = -0{,}98565/6{,}589 = -0{,}14959$, và $i = \qty{98.60}{°}$.
 
 *Kiểm tra.* Trạm vũ trụ, ở độ cao \qty{420}{km} và góc nghiêng \qty{51.64}{°}, có $\dot\Omega = \qty{-4.95}{°/d}$ theo @eq:lgd-precession. Mặt phẳng quỹ đạo của trạm quả thật quay về phía tây chừng \qty{5}{°} mỗi ngày.
 :::

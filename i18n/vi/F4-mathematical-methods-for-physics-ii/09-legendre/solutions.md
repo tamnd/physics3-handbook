@@ -352,7 +352,7 @@ tức cao \qty{5974}{km} trên xích đạo. Quỹ đạo đó nằm trong mặt
 
 (b) $H = \sqrt{38{,}0^2 + 1{,}5^2} = \qty{38.03}{\mu T}$ và $F = \sqrt{H^2 + 24{,}4^2} = \qty{45.18}{\mu T}$. Độ lệch từ là góc của $(X, Y)$, $\arctan(-1{,}5/38{,}0) = \qty{-2.3}{°}$, và $I = \arctan(24{,}4/38{,}03) = \qty{32.68}{°}$.
 
-(c) Ở C điện thoại đọc $-Y + 0{,}3 = 1{,}8$ theo $x$ và $X - 3{,}0 = 35{,}0$ theo $y$, đúng như số đo.
+(c) Ở C điện thoại đọc $-Y + 0{,}3 = 1{,}8$ theo $x$ và $X - 3{,}0 = 35{,}0$ theo $y$, đúng như số đọc.
 :::
 
 ::: hint exr:lgd-lab-tilt

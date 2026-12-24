@@ -1,7 +1,7 @@
 ---
 title: Hàm điều hòa cầu
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/05-lgd-harmonics.md
-source_hash: "af0289ce"
+source_hash: "05e7f9ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Quay trọn một vòng quanh trục thì một điểm trở về chính nó, n
 $$ \frac{\mathrm{d}}{\mathrm{d}x}\left((1 - x^2)\frac{\mathrm{d}\Theta}{\mathrm{d}x}\right) + \left(\ell(\ell + 1) - \frac{m^2}{1 - x^2}\right)\Theta = 0 . $$ {#eq:lgd-assoc-eq}
 Với $m = 0$ đây là phương trình Legendre. Với mỗi $m$ nó vẫn là một bài toán Sturm-Liouville trên $-1 < x < 1$, và hai cực vẫn đòi nghiệm hữu hạn. Số hạng mới tăng vô hạn ở hai cực, nên nghiệm phải bằng không ở đó, như $(1 - x^2)^{m/2}$.
 
-Lấy đạo hàm phương trình Legendre $m$ lần rồi nhân với $(1 - x^2)^{m/2}$. Kết quả là nghiệm của @eq:lgd-assoc-eq. Các nghiệm hữu hạn này gọi là hàm Legendre liên kết:
+Lấy đạo hàm đa thức $P_\ell$ $m$ lần rồi nhân với $(1 - x^2)^{m/2}$. Kết quả là nghiệm của @eq:lgd-assoc-eq. Các nghiệm hữu hạn này gọi là hàm Legendre liên kết:
 $$ P_\ell^m(x) = (1 - x^2)^{m/2}\,\frac{\mathrm{d}^m P_\ell}{\mathrm{d}x^m} , \qquad m = 0, 1, \dots, \ell . $$ {#eq:lgd-assoc}
 Khi $m > \ell$, đạo hàm của đa thức $P_\ell$ bằng không và không còn gì. Vài hàm đầu, với $\sin\theta = (1 - x^2)^{1/2}$, là
 $$ P_1^1 = \sin\theta , \qquad P_2^1 = 3\cos\theta\sin\theta , \qquad P_2^2 = 3\sin^2\theta , \qquad P_3^2 = 15\cos\theta\sin^2\theta . $$

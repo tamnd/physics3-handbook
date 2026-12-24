@@ -25,9 +25,9 @@ và các nửa tổng cho độ lệch.
 ::: lab lab:lgd-home-field (Từ trường tại nhà so với mô hình) {kind=home kit=phone}
 *Mục tiêu.* Đo ba thành phần của từ trường Trái Đất tại một chỗ bằng điện thoại, sau khi khử độ lệch của con chip. So sánh $F$, $H$, $Z$ và $I$ với @eq:lgd-lab-model, hoặc với mô hình tại chỗ bạn ở.
 
-*Dụng cụ.* Một điện thoại có phyphox [@staacks2018] hoặc ứng dụng khác hiện và ghi được ba số đo của từ kế theo micrôtesla. Một ghế đẩu gỗ hoặc bàn nhựa, một tấm ván phẳng cứng dài chừng \qty{30}{cm}, và một cây thước hoặc quyển sách có cạnh thẳng. Một bản đồ trên điện thoại hay máy tính có vẽ một con phố hoặc bức tường thẳng gần bạn.
+*Dụng cụ.* Một điện thoại có phyphox [@staacks2018] hoặc ứng dụng khác hiện và ghi được ba số đọc của từ kế theo micrôtesla. Một ghế đẩu gỗ hoặc bàn nhựa, một tấm ván phẳng cứng dài chừng \qty{30}{cm}, và một cây thước hoặc quyển sách có cạnh thẳng. Một bản đồ trên điện thoại hay máy tính có vẽ một con phố hoặc bức tường thẳng gần bạn.
 
-*Lắp đặt.* Làm ngoài trời, trong công viên hay sân, cách ô tô, xe máy, cổng sắt và cột đèn ít nhất \qty{5}{m}. Sàn và tường bê tông cốt thép, bàn thép và lò sưởi làm cong từ trường trong nhà tới vài micrôtesla. Tháo điện thoại khỏi mọi ốp lưng có nam châm, tấm kim loại hay chân đế. Đặt tấm ván lên ghế, và dán thước dọc một cạnh ván làm thanh chặn (@fig:lgd-lab-setup). Xoay tấm ván tới khi thanh chặn nằm theo hướng bắc nam. Hãy so nó với một con phố hay bức tường thẳng mà bạn đọc được hướng trên bản đồ; cách này chính xác tới chừng \qty{2}{°}. Đừng dùng la bàn của điện thoại, vì nó đọc chính từ kế mà bạn muốn kiểm tra.
+*Lắp đặt.* Làm ngoài trời, trong công viên hay sân, cách ô tô, xe máy, cổng sắt và cột đèn ít nhất \qty{5}{m}. Sàn và tường bê tông cốt thép, bàn thép và lò sưởi làm cong từ trường trong nhà tới vài micrôtesla. Tháo điện thoại khỏi mọi ốp lưng có nam châm, tấm kim loại hay chân đế. Đặt tấm ván lên ghế, và dán thước dọc một cạnh ván làm thanh chặn (@fig:lgd-lab-setup). Xoay tấm ván tới khi thanh chặn nằm theo hướng bắc nam. Hãy căn nó theo một con phố hay bức tường thẳng mà bạn đọc được hướng trên bản đồ; cách này chính xác tới chừng \qty{2}{°}. Đừng dùng la bàn của điện thoại, vì nó đọc chính từ kế mà bạn muốn kiểm tra.
 
 *Các bước.*
 
@@ -36,7 +36,7 @@ và các nửa tổng cho độ lệch.
 3. Tư thế A: màn hình ngửa, mép trên hướng bắc. Ghi trong \qty{10}{s}, tay để xa máy, và ghi lại trung bình của $x$, $y$ và $z$.
 4. Tư thế B: xoay điện thoại nửa vòng, vẫn áp vào thanh chặn, màn hình ngửa và mép trên hướng nam. Ghi và chép lại các trung bình.
 5. Tư thế C: lật điện thoại quanh cạnh dài, màn hình úp và mép trên hướng bắc, vẫn áp vào thanh chặn. Ghi và chép lại các trung bình.
-6. Dời tấm ván sang một bên \qty{30}{cm} và đo lại tư thế A. Nếu số đo đổi quá \qty{0.5}{\mu T}, có vật gì gần đó làm cong từ trường: hãy dời xa nó hơn.
+6. Dời tấm ván sang một bên \qty{30}{cm} và đo lại tư thế A. Nếu số đọc đổi quá \qty{0.5}{\mu T}, có vật gì gần đó làm cong từ trường: hãy dời xa nó hơn.
 7. Tính $X$, $Y$ và $Z$ bằng @eq:lgd-lab-flips, rồi từ đó tính $H$, $F$, $D$ và $I$.
 
 ::: safety
@@ -45,12 +45,12 @@ Chọn chỗ tránh xa xe cộ, và đừng đứng giữa đường để ngắ
 :::
 
 ::: figure fig:lgd-lab-setup {fig=f4-09-lab-setup width=1}
-Cách bố trí bài thực hành, nhìn từ trên xuống. (a) Điện thoại nằm phẳng trên tấm ván, với cây thước làm thanh chặn dọc đường bắc nam. Các trục của nó là $x$ về mép phải, $y$ lên mép trên và $z$ ra khỏi màn hình. (b) Ba tư thế: A màn hình ngửa với mép trên hướng bắc, B xoay nửa vòng, C lật úp. Các dấu cho biết số đo nào đổi giữa các tư thế.
+Cách bố trí bài thực hành, nhìn từ trên xuống. (a) Điện thoại nằm phẳng trên tấm ván, với cây thước làm thanh chặn dọc đường bắc nam. Các trục của nó là $x$ về mép phải, $y$ lên mép trên và $z$ ra khỏi màn hình. (b) Ba tư thế: A màn hình ngửa với mép trên hướng bắc, B xoay nửa vòng, C lật úp. Các dấu cho biết số đọc nào đổi giữa các tư thế.
 :::
 
 ## Kết quả
 
-Trang này không có bộ dữ liệu đo thật. Các số đo dưới đây là một mẫu dựng từ mô hình, với độ lệch của con chip là $(3{,}0; -1{,}5; 4{,}7)$ tính bằng micrôtesla. Chúng cũng mang một độ nghiêng và một nhiễu cỡ như một lần đo thật gặp phải. Lần đo thật sẽ cho số của riêng nó.
+Trang này không có bộ dữ liệu đo thật. Các số đọc dưới đây là một mẫu dựng từ mô hình, với độ lệch của con chip là $(3{,}0; -1{,}5; 4{,}7)$ tính bằng micrôtesla. Chúng cũng mang một độ nghiêng và một nhiễu cỡ như một lần đo thật gặp phải. Lần đo thật sẽ cho số của riêng nó.
 
 | Tư thế | $x$ ($\unit{\mu T}$) | $y$ ($\unit{\mu T}$) | $z$ ($\unit{\mu T}$) |
 | --- | --- | --- | --- |
@@ -63,14 +63,14 @@ Trang này không có bộ dữ liệu đo thật. Các số đo dưới đây l
 Độ lớn khớp với mô hình tới \qty{0.09}{\mu T}, tức \qty{0.2}{\%} (@fig:lgd-lab-result). Các thành phần khớp kém hơn: $H$ thấp \qty{0.58}{\mu T} và $Z$ cao \qty{0.73}{\mu T}, nên độ từ khuynh cao \qty{1.2}{°}. Riêng lưỡng cực sẽ cho $F = \qty{31.4}{\mu T}$ và $I = \qty{22.5}{°}$, vượt xa các chênh lệch này.
 
 ::: figure fig:lgd-lab-result {fig=f4-09-lab-result width=0.8}
-Từ trường tại Hà Nội tính từ các số đo mẫu của bài thực hành, không phải từ một phép đo, so với mô hình. Với $H$, $Z$ và $F$, chấm là mẫu đo, kèm thanh sai số \qty{0.7}{\mu T}. Dấu màu nhấn là IGRF-14 tới bậc 13 tại thời điểm 2026,9, còn dấu rỗng là riêng lưỡng cực. Điện thoại nhận ra các bậc cao: lưỡng cực lệch $F$ tới \qty{14.3}{\mu T}.
+Từ trường tại Hà Nội tính từ các số đọc mẫu của bài thực hành, không phải từ một phép đo, so với mô hình. Với $H$, $Z$ và $F$, chấm là mẫu đo, kèm thanh sai số \qty{0.7}{\mu T}. Dấu màu nhấn là IGRF-14 tới bậc 13 tại thời điểm 2026,9, còn dấu rỗng là riêng lưỡng cực. Điện thoại nhận ra các bậc cao: lưỡng cực lệch $F$ tới \qty{14.3}{\mu T}.
 :::
 
 ## Bài thực hành cho thấy gì
 
 Vì sao $F$ khớp tốt hơn các thành phần của nó? Tấm ván nghiêng thì hệ trục của điện thoại quay theo, và phép quay giữ nguyên độ dài của vectơ. Do đó độ nghiêng \qty{1}{°} dịch $H$ và $Z$ tới $F\sin\qty{1}{°} = \qty{0.8}{\mu T}$ theo hai chiều ngược nhau, nhưng không đổi $F$. Mẫu đo có đúng dạng này: $H$ thấp và $Z$ cao, còn $F$ đúng. Đường hướng bắc hoàn toàn không đi vào $H$, $Z$ hay $F$. Nó chỉ đi vào $D$, và ở đó sai \qty{2}{°} trong đường ngắm là sai \qty{2}{°} trong $D$. Mô hình cho $D$ bằng \qty{-1.73}{°}, nằm trong sai số ấy, nên cách bố trí này không đo được độ lệch từ của Hà Nội.
 
-Các phép lật không khử được mọi thứ. Chúng khử độ lệch quay theo điện thoại, nhưng không khử sai số thang đo của con chip. Thang lệch \qty{1}{\%} làm $F$ dịch \qty{0.46}{\mu T}, và chỉ một từ trường đã biết mới tìm ra nó. Hệ thống cũng có thể đổi phép hiệu chuẩn trong lúc điện thoại xoay, nên số đo nào nhảy giữa các tư thế thì nên đo lại. Mặt đất góp thêm từ trường nhỏ của riêng nó. Đá và ống chôn dưới đất cho vài trăm nanôtesla ở hầu hết mọi nơi, từ những bậc cao hơn 13 nhiều. Điện thoại chính xác tới một micrôtesla kiểm tra được mô hình tới bậc 13. Nó cho thấy rõ từ trường Trái Đất không phải là một lưỡng cực.
+Các phép lật không khử được mọi thứ. Chúng khử độ lệch quay theo điện thoại, nhưng không khử sai số thang đo của con chip. Thang lệch \qty{1}{\%} làm $F$ dịch \qty{0.46}{\mu T}, và chỉ một từ trường đã biết mới tìm ra nó. Hệ thống cũng có thể đổi phép hiệu chuẩn trong lúc điện thoại xoay, nên số đọc nào nhảy giữa các tư thế thì nên đo lại. Mặt đất góp thêm từ trường nhỏ của riêng nó. Đá và ống chôn dưới đất cho vài trăm nanôtesla ở hầu hết mọi nơi, từ những bậc cao hơn 13 nhiều. Điện thoại chính xác tới một micrôtesla kiểm tra được mô hình tới bậc 13. Nó cho thấy rõ từ trường Trái Đất không phải là một lưỡng cực.
 
 ::: check chk:lgd-compass-lab
 1. Ở tư thế A một điện thoại đọc $y = \qty{30.0}{\mu T}$, ở B nó đọc $y = \qty{-34.0}{\mu T}$. Tìm $X$ và độ lệch theo $y$.

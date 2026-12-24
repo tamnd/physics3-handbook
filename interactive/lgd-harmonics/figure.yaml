@@ -40,7 +40,7 @@ say:
     vi: "Tính từ công thức. Với m = ℓ thừa số theo vĩ độ không có không điểm nào giữa hai cực: hàm điều hòa múi, 2ℓ múi như quả cam."
   tesseral:
     en: "Computed from the formula. Circles of latitude and great circles through the poles cut the sphere into tiles, ℓ nodal lines in all."
-    vi: "Tính từ công thức. Các đường tròn vĩ tuyến và các đường tròn lớn qua hai cực chia mặt cầu thành từng ô, tổng cộng ℓ đường nút."
+    vi: "Tính từ công thức. Các đường tròn vĩ tuyến và các đường tròn lớn qua hai cực chia mặt cầu thành từng mảng, tổng cộng ℓ đường nút."
   cut:
     en: "Computed from the formula. The order m cannot exceed ℓ, so the figure uses m = ℓ."
     vi: "Tính từ công thức. Hạng m không thể vượt quá ℓ, nên hình dùng m = ℓ."

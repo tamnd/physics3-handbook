@@ -44,7 +44,7 @@ The degrees can be compared by power. The mean of $B^2$ over the sphere $r = a$ 
 $$ R_n = (n + 1)\sum_{m=0}^{n}\left[\left(g_n^m\right)^2 + \left(h_n^m\right)^2\right] . $$ {#eq:lgd-lowes}
 For 2025 the dipole gives $R_1 = \qty{1.768e9}{nT^2}$, \qty{92.9}{\%} of the whole. The quadrupole gives $R_2 = \qty{8.53e7}{nT^2}$, and $R_{13}$ is only \qty{127.5}{nT^2}. On a log scale the power falls along a nearly straight line (@fig:lgd-lowes).
 
-The fall comes from distance, as in @sec:lgd-multipoles. The sources lie in the liquid core, below the radius $c = \qty{3485}{km}$. By @eq:lgd-igrf each coefficient grows by $(a/c)^{n+2}$ as one goes down to $r = c$, so $R_n$ grows by $(a/c)^{2n+4}$. At the top of the core all the degrees from 2 to 13 carry about the same power, between $4.5 \times 10^9$ and $1.6 \times 10^{10}$ in $\unit{nT^2}$. The 2900 km of mantle filter the fine patterns out, as half the radius filtered the band $\ell = 9$ in @sec:lgd-spheres. Above degree 13 the field of magnetized rocks in the crust takes over at the ground, and the model stops there.
+The fall comes from distance, as in @sec:lgd-multipoles. The sources lie in the liquid core, below the radius $c = \qty{3485}{km}$. By @eq:lgd-igrf each coefficient grows by $(a/c)^{n+2}$ as one goes down to $r = c$, so $R_n$ grows by $(a/c)^{2n+4}$. At the top of the core all the degrees from 2 to 13 carry about the same power, between $4.5 \times 10^9$ and $1.6 \times 10^{10}$ in $\unit{nT^2}$. The \qty{2900}{km} of mantle filter the fine patterns out, as half the radius filtered the band $\ell = 9$ in @sec:lgd-spheres. Above degree 13 the field of magnetized rocks in the crust takes over at the ground, and the model stops there.
 
 ::: figure fig:lgd-lowes {fig=f4-09-lowes width=1}
 The power of the field of the Earth in each degree $n$, from @eq:lgd-lowes, on a log scale. (a) At the ground, $r = a$, for 2025 (dots), from \qty{1.768e9}{nT^2} for the dipole to \qty{127.5}{nT^2} for $n = 13$. (b) The same numbers times $(a/c)^{2n+4}$, at the top of the core, $r = \qty{3485}{km}$. From $n = 2$ on they lie within a factor of 4 of each other.
@@ -60,11 +60,11 @@ The field of the Earth in 2025 from the coefficients up to degree 2, on the map 
 
 Gravity outside the Earth obeys the same Laplace equation, and geodesy expands it the same way. The Earth spins, so it bulges at the equator: its flattening is $1/298.26$ [@petit2010]. The bulge has an axis of symmetry, so its main term is zonal, a $P_2$:
 $$ U = -\frac{GM}{r}\left[1 - J_2\left(\frac{R}{r}\right)^2 P_2(\cos\theta) - \dots\right] , \qquad J_2 = \qty{1.0826e-3}{} , $$ {#eq:lgd-j2}
-with $GM = \qty{3.986004e14}{m^3/s^2}$ and $R = \qty{6378.137}{km}$. The number $J_2$ is the **zonal coefficient $J_2$**. It is positive because the extra mass lies round the equator, where $P_2(\cos\theta) = -\tfrac{1}{2}$.
+with $GM = \qty{3.986004e14}{m^3/s^2}$ and $R = \qty{6378.137}{km}$. This number is the **zonal coefficient $J_2$**. It is positive because the extra mass lies round the equator, where $P_2(\cos\theta) = -\tfrac{1}{2}$.
 
 A satellite on a tilted orbit passes over the bulge, which pulls it toward the plane of the equator. The pull makes a torque on the orbit, and the orbit turns like a gyroscope: its plane precesses round the axis of the Earth. Averaged over one turn, @eq:lgd-j2 gives the rate at which the node, the point where the satellite crosses the equator going north, moves round:
 $$ \dot\Omega = -\frac{3}{2}\,n\,J_2\left(\frac{R}{a}\right)^2\cos i , \qquad n = \sqrt{\frac{GM}{a^3}} , $$ {#eq:lgd-precession}
-for a circular orbit of radius $a$ and inclination $i$. An orbit that goes east, with $i < 90°$, turns west. A polar orbit does not turn, and an orbit past the poles, $i > 90°$, turns east (@fig:lgd-precession).
+for a circular orbit of radius $a$ and inclination $i$. Here $n$ is the angular speed of the satellite and $a$ the radius of its orbit, not the degree and the reference radius of @eq:lgd-igrf. An orbit that goes east, with $i < 90°$, turns west. A polar orbit does not turn, and an orbit past the poles, $i > 90°$, turns east (@fig:lgd-precession).
 
 ::: example ex:lgd-sun-sync (An orbit that keeps the Sun)
 A weather satellite flies \qty{800}{km} above the equator on a circular orbit. Its plane should turn east by \qty{360}{°} a year, so that it passes over each place at the same local time. Find the inclination.

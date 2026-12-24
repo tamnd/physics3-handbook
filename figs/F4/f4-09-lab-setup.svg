@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.91pt" height="169.5pt" viewBox="0 0 349.91 169.5">
 <!-- figure f4-09-lab-setup from figs/F4/f4-09-lab-setup.py, function setup; fig:lgd-lab-setup -->
-<metadata id="m3-figure">{"name": "f4-09-lab-setup", "source": "figs/F4/f4-09-lab-setup.py", "function": "setup", "labels": ["fig:lgd-lab-setup"], "sha256": "5372389277f45b1d0c3b6ad57ee96f9c59bd720fc8cfd879f44872326cb8f480", "alt": "(a) Seen from above, a phone lies screen up on a board, its long left edge against a ruler that runs north and south, its top to the north. Arrows from the middle of the screen show its axes: x to the right, y toward the top, and z out of the screen as a dot in a circle. An arrow beside the board points north. (b) Three small phones against the ruler: A screen up with the top north, B turned half round with the top south, C turned over with the screen down and the top north. Under them are the field parts their readings hold: Y, X, minus Z for A; minus Y, minus X, minus Z for B; minus Y, X, Z for C."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-lab-setup", "source": "figs/F4/f4-09-lab-setup.py", "function": "setup", "labels": ["fig:lgd-lab-setup"], "sha256": "e709202f6ff2fbbce6ecef35dd064bbc42310089a8f59e53828b78917f95a927", "alt": "(a) Seen from above, a phone lies screen up on a board, its long left edge against a ruler that runs north and south, its top to the north. Arrows from the middle of the screen show its axes: x to the right, y toward the top, and z out of the screen as a dot in a circle. An arrow beside the board points north. (b) Three small phones against the ruler: A screen up with the top north, B turned half round with the top south, C turned over with the screen down and the top north. Under them are the field parts their readings hold: Y, X, minus Z for A; minus Y, minus X, minus Z for B; minus Y, X, Z for C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,8 +97,8 @@
 <path fill="#a5a7a9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 39.32 -132.29 L 47.93 -132.29 L 47.93 0 L 39.32 0 Z M 39.32 -132.29 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 47.93 -117.92 L 105.45 -117.92 L 105.45 -14.4 L 47.93 -14.4 Z M 47.93 -117.92 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 52.55 -105.51 L 100.86 -105.51 L 100.86 -26.82 L 52.55 -26.82 Z M 52.55 -105.51 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 76.71 -71.92 L 95.44 -71.92 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.997, 0, 0, -0.997, 63.468, 73.941)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 76.71 -71.92 L 89.69 -71.92 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.997, 0, 0, -0.997, 57.731, 73.941)"/>
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 76.71 -71.92 L 76.71 -53.18 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
 <path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, -0.997, -0.997, 0, 46.648, 57.121)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 139.97 -57.51 L 139.97 -25.86 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
@@ -107,7 +107,7 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 79.9 -71.92 C 79.9 -70.15 78.47 -68.73 76.71 -68.73 C 74.94 -68.73 73.52 -70.15 73.52 -71.92 C 73.52 -73.68 74.94 -75.11 76.71 -75.11 C 78.47 -75.11 79.9 -73.68 79.9 -71.92 Z M 79.9 -71.92 " transform="matrix(0.997, 0, 0, -0.997, -29.833, 2.236)"/>
 <path fill="#a1381b" d="M 47.74 73.94 C 47.74 73.34 47.25 72.85 46.65 72.85 C 46.04 72.85 45.55 73.34 45.55 73.94 C 45.55 74.54 46.04 75.04 46.65 75.04 C 47.25 75.04 47.74 74.54 47.74 73.94 Z M 47.74 73.94 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="71.824" y="75.858"/>
+<use xlink:href="#glyph-0-0" x="66.086" y="75.858"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="44.234" y="46.645"/>
