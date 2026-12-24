@@ -1,0 +1,73 @@
+# F4, chapter 10, fig:bsl-drum-mode. The membrane mode (n, k) of a drum head at the time t of its swing. The reader
+# chooses n from 0 to 3 and k from 1 to 3 and counts the nodal lines: n diameters and k - 1 circles inside the rim.
+# At the start, n = 1, k = 2 and t = 0, it is the still picture figs/F4/f4-10-drum-mode.py.
+inputs:
+  - key: n
+    label:
+      en: "Order <var>n</var>"
+      vi: "Bậc <var>n</var>"
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: k
+    label:
+      en: "Zero <var>k</var>"
+      vi: "Không điểm thứ <var>k</var>"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: t
+    label:
+      en: "Time <var>t</var>, in periods"
+      vi: "Thời điểm <var>t</var>, theo chu kì"
+    min: 0
+    max: 1
+    step: 0.025
+    start: 0
+readout:
+  - key: ratio
+    label:
+      en: "<var>f</var>/<var>f</var><sub>0,1</sub>"
+      vi: "<var>f</var>/<var>f</var><sub>0,1</sub>"
+    unit: ""
+    digits: 3
+  - key: f
+    label:
+      en: "<var>f</var> on the head of the example"
+      vi: "<var>f</var> trên mặt trống của ví dụ"
+    unit: "Hz"
+    digits: 0
+  - key: diam
+    label:
+      en: "nodal diameters"
+      vi: "đường kính nút"
+    unit: ""
+    digits: 0
+  - key: circ
+    label:
+      en: "nodal circles inside the rim"
+      vi: "đường tròn nút bên trong vành"
+    unit: ""
+    digits: 0
+say:
+  low:
+    en: "Computed from the formula. Mode (0, 1) is the lowest. Only the rim is still, and the whole head moves up and down together."
+    vi: "Tính từ công thức. Mode (0, 1) là mode thấp nhất. Chỉ có vành đứng yên, cả mặt trống cùng lên và xuống."
+  mode:
+    en: "Computed from the formula. In mode ({n}, {k}) the count of nodal diameters is {diam}, and of nodal circles inside the rim {circ}. On the two sides of each line the head moves in opposite directions."
+    vi: "Tính từ công thức. Mode ({n}, {k}) có số đường kính nút là {diam}, số đường tròn nút bên trong vành là {circ}. Ở hai bên mỗi đường, mặt trống chuyển động ngược chiều nhau."
+# ex:bsl-drum-frequencies: c/(2 pi a) = 93.06 Hz, and j = 2.4048, 3.8317, 5.1356, 5.5201, 6.3802, 7.0156 give 224, 357,
+# 478, 514, 594 and 653 Hz for (0, 1), (1, 1), (2, 1), (0, 2), (3, 1), (1, 2). The ratios 1.593 and 2.295 of the text.
+checks:
+  - in: {n: 1, k: 2, t: 0}
+    out: {j: 7.015586669815619, f: 652.8616986540642, diam: 1, circ: 1, say: mode}
+  - in: {n: 0, k: 1, t: 0}
+    out: {j: 2.404825557695773, ratio: 1, f: 223.79005099016646, diam: 0, circ: 0, say: low}
+  - in: {n: 1, k: 1, t: 0.5}
+    out: {ratio: 1.5933405056951118, f: 356.57375301420666}
+  - in: {n: 0, k: 2, t: 0.25}
+    out: {ratio: 2.2954172674276943, f: 513.6915473213522, diam: 0, circ: 1, say: mode}
+  - in: {n: 3, k: 3, t: 0}
+    out: {j: 13.015200721698434, diam: 3, circ: 2}

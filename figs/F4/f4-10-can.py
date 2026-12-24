@@ -2,9 +2,9 @@
 
 a = 3.7 cm, D = 1.5e-7 m^2/s, so a^2/D = 9127 s; the can starts at 70 °C in a retort at 121 °C. T = 121 - 51
 theta/theta_0 with thirty modes. (a) T across the can, r from -3.7 to 3.7 cm, at 5, 20, 40 and 69 min (accent), each
-labelled at the centre. The centre is at 70.0, 83.8, 103.2 and 115.1 °C (asserted). (b) T at the centre against t from 0
-to 100 min (accent) and the first mode alone (dashed, drawn from 62 °C up); a dot where the centre reaches 115 °C, at
-68.7 min (asserted). A dotted line at 121 °C in both panels.
+labelled at the centre. The centre is at 70.0, 83.8, 103.2 and 115.1 °C (asserted). (b) T at the centre against t from
+0 to 100 min (accent), at t = 0 the start, 70 °C, which thirty modes miss, and the first mode alone (dashed, drawn
+from 62 °C up); a dot where the centre reaches 115 °C, at 68.7 min (asserted). A dotted line at 121 °C in both panels.
 """
 
 import math
@@ -39,7 +39,7 @@ assert abs(float(temp(0.0, 30)) - float(temp(0.0, 30, terms=1))) < 0.2
 
 S = np.linspace(-1, 1, 801)
 TT = np.linspace(0, 100, 501)
-TC = np.array([float(temp(0.0, t)) for t in TT])
+TC = np.array([T0] + [float(temp(0.0, t)) for t in TT[1:]])
 T1 = TR - (TR - T0) * C[0] * np.exp(-Z[0] ** 2 * TT * 60 / TAU)
 K1 = T1 >= 62
 
