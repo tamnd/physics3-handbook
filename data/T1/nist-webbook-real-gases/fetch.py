@@ -19,6 +19,8 @@ The WebBook computes each property from the reference equation of state of the f
   co2-andrews.csv     carbon dioxide at the six temperatures of Andrews's tables of 1869, from 1 MPa to 12 MPa.
   nitrogen-isobars.csv  nitrogen from 100 K to 700 K and from 0.1 MPa to 40 MPa: the enthalpy and the Joule-Thomson
                       coefficient.
+  nitrogen-boiling.csv  liquid nitrogen and its vapour at one atmosphere: temperature, densities and enthalpies, on the
+                      same zero of enthalpy as nitrogen-isobars.csv.
   hydrogen-tank.csv   the density of hydrogen at 288.15 K (15 °C) from 10 MPa to 90 MPa.
   jt-low-pressure.csv  the Joule-Thomson coefficient of helium, hydrogen, nitrogen and carbon dioxide at 0.1 MPa.
 
@@ -125,6 +127,15 @@ def second_virial(formula, low, high, inc):
     return out
 
 
+def boiling():
+    rows = table("N2-boiling", url("N2", "Data", "SatT", PLow="0.1", PHigh="0.101325", PInc="0.001325"))
+    return [(r["Temperature (K)"], r["Pressure (MPa)"], r["Density (l, mol/l)"], r["Density (v, mol/l)"],
+             r["Enthalpy (l, kJ/mol)"], r["Enthalpy (v, kJ/mol)"]) for r in rows]
+
+
+HEAD = "from the NIST Chemistry WebBook (SRD 69), by data/T1/nist-webbook-real-gases/fetch.py; "
+
+
 def main():
     os.makedirs(RAW, exist_ok=True)
     os.makedirs(os.path.join(HERE, "extract"), exist_ok=True)
@@ -173,7 +184,7 @@ def main():
     vir = {(g, t): float(b) for g, t, b in vir_rows}
     assert abs(vir["N2", "300"] + 4.5) < 0.5 and abs(vir["CO2", "300"] + 122) < 2, (vir["N2", "300"], vir["CO2", "300"])
     assert abs(vir["He", "300"] - 11.8) < 0.3 and abs(vir["CH4", "300"] + 42) < 1, (vir["He", "300"], vir["CH4", "300"])
-    head = "from the NIST Chemistry WebBook (SRD 69), by data/T1/nist-webbook-real-gases/fetch.py; "
+    head = HEAD
     sums = {
         "constants.csv": write("constants.csv", "critical constants " + head + "T in K, p in MPa, rho in mol/L, M in"
                                " g/mol", ["formula", "Tc_K", "pc_MPa", "rhoc_mol_L", "M_g_mol", "Zc", "Tb_K",
@@ -189,6 +200,9 @@ def main():
                                  and_rows),
         "nitrogen-isobars.csv": write("nitrogen-isobars.csv", "nitrogen " + head + "p in MPa, T in K, H in kJ/mol,"
                                       " mu_JT in K/MPa", ["p_MPa", "T_K", "H_kJ_mol", "mu_K_MPa", "phase"], n2_rows),
+        "nitrogen-boiling.csv": write("nitrogen-boiling.csv", "liquid nitrogen and its vapour in equilibrium " + head
+                                      + "T in K, p in MPa, rho in mol/L, H in kJ/mol",
+                                      ["T_K", "p_MPa", "rho_l", "rho_v", "H_l", "H_v"], boiling()),
         "hydrogen-tank.csv": write("hydrogen-tank.csv", "hydrogen at 288.15 K " + head + "p in MPa, rho in mol/L",
                                    ["p_MPa", "rho_mol_L"], tank_rows),
         "jt-low-pressure.csv": write("jt-low-pressure.csv", "Joule-Thomson coefficient at 0.1 MPa " + head

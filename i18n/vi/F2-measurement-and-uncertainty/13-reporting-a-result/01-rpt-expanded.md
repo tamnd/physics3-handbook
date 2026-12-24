@@ -12,7 +12,7 @@ Một bảng ngân sách kết thúc với một độ bất định chuẩn t�
 
 GUM lập khoảng đó bằng cách kéo giãn $u_\mathrm{c}$ theo một hệ số:
 $$ U = k\, u_\mathrm{c}(y) , \qquad y - U \le Y \le y + U . $$ {#eq:rpt-expanded}
-Ở đây $y$ là ước lượng và $Y$ là đại lượng đo. VIM gọi $U$ là độ bất định mở rộng, tích của một độ bất định chuẩn tổng hợp với một hệ số lớn hơn một [@jcgm2012vim]. Hệ số $k$ đó là **hệ số phủ**. Khoảng từ $y - U$ đến $y + U$ là một khoảng phủ (@sec:mcp-coverage), và xác suất để nó chứa giá trị là xác suất phủ $p$ của nó. Một báo cáo cho $U$, $k$ và $p$ cùng nhau, vì $U$ không có nghĩa gì nếu thiếu hai đại lượng kia [@jcgm2008gum].
+Ở đây $y$ là ước lượng và $Y$ là đại lượng đo. VIM gọi $U$ là độ bất định mở rộng, tích của một độ bất định chuẩn tổng hợp với một hệ số lớn hơn một [@jcgm2012vim]. TCVN 6165:2009 gọi nó là *độ không đảm bảo đo mở rộng*. Hệ số $k$ đó là **hệ số phủ**. Khoảng từ $y - U$ đến $y + U$ là một khoảng phủ (@sec:mcp-coverage), và xác suất để nó chứa giá trị là xác suất phủ $p$ của nó. Một báo cáo cho $U$, $k$ và $p$ cùng nhau, vì $U$ không có nghĩa gì nếu thiếu hai đại lượng kia [@jcgm2008gum].
 
 Mối liên hệ giữa $k$ và $p$ đến từ phân bố của đầu ra. Với một đầu ra chuẩn, $p = \operatorname{erf}(k/\sqrt{2})$, quy tắc đứng sau @eq:dis-gaussian-fractions. Vậy $k = 1$, 2 và 3 cho 68,27; 95,45 và 99,73 phần trăm. Một xác suất phủ đúng 95 phần trăm cần $k = 1{,}960$, và 99 phần trăm cần $k = 2{,}576$. Phần lớn các phòng thí nghiệm và giấy chứng nhận dùng $k = 2$ và nói "khoảng 95 phần trăm".
 

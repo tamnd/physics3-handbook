@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.32pt" height="192.31pt" viewBox="0 0 290.32 192.31">
 <!-- figure t1-13-exr-krypton from figs/T1/t1-13-exr-krypton.py, function krypton; fig:rgs-exr-krypton -->
-<metadata id="m3-figure">{"name": "t1-13-exr-krypton", "source": "figs/T1/t1-13-exr-krypton.py", "function": "krypton", "labels": ["fig:rgs-exr-krypton"], "sha256": "76e5df48222ace390c547515ff8405403335c8c18c59fea7764bfabec01c41d4", "alt": "The reduced vapour pressure of argon on a logarithmic axis from 0.02 to 1 against the reduced temperature from 0.55 to 1. A smooth, slightly bent line rises from 0.013 at 0.55 through 0.1 at 0.70 and 0.27 at 0.80 to 1 at 1. A fine grid helps the reading."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-exr-krypton", "source": "figs/T1/t1-13-exr-krypton.py", "function": "krypton", "labels": ["fig:rgs-exr-krypton"], "sha256": "890aa631fbf2011b9323f0f382541773b41db458b0e25e24c070f8025a8c3e81", "alt": "The reduced vapour pressure of argon on a logarithmic axis from 0.02 to 1 against the reduced temperature from 0.55 to 1. A smooth, slightly bent line rises from 0.013 at 0.55 through 0.1 at 0.70 and 0.27 at 0.80 to 1 at 1. A fine grid helps the reading."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

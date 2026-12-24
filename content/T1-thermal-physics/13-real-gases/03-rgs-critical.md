@@ -47,11 +47,11 @@ There is no $a$ in it and no $b$. It is the same equation for helium and for wat
 Two gases that have the same reduced temperature and the same reduced pressure have nearly the same compressibility factor and the same reduced volume. This is the **law of corresponding states**. It holds well for gases of small, round molecules without electric poles. It holds less well for long molecules and for polar ones such as water. It fails for helium and hydrogen in the cold, where quantum physics counts.
 :::
 
+The law says more than the equation that led to it. @eq:rgs-reduced is only one law that has no constants of the gas left. The real one has another shape, but it too is nearly the same for argon, krypton, methane and oxygen (@fig:rgs-reduced). It is enough that all of them have molecules of one kind of shape and one kind of force. Then a gas has only two scales of its own, one for the size and one for the strength of the force. Two critical values use them up.
+
 ::: figure fig:rgs-reduced {fig=t1-13-reduced width=1 interactive=rgs-corresponding}
 The law of corresponding states [@lemmon2026]. (a) The densities of liquid and gas in equilibrium against the temperature, for eight fluids. (b) The same points in reduced units. They fall almost on one curve. The dashed curve is the van der Waals equation. In the moving figure you choose the fluids and stretch the axes yourself.
 :::
-
-The law says more than the equation that led to it. @eq:rgs-reduced is only one law that has no constants of the gas left. The real one has another shape, but it too is nearly the same for argon, krypton, methane and oxygen (@fig:rgs-reduced). It is enough that all of them have molecules of one kind of shape and one kind of force. Then a gas has only two scales of its own, one for the size and one for the strength of the force. Two critical values use them up.
 
 ::: example ex:rgs-methane (Methane from argon)
 Argon and methane have the critical points \qty{150.7}{K}, \qty{4.863}{MPa} and \qty{190.6}{K}, \qty{4.599}{MPa}. The boiling point of argon is known at every pressure. Predict the boiling point of methane at \qty{1}{atm}.

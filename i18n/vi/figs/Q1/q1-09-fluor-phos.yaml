@@ -1,0 +1,12 @@
+# The labels of figs/Q1/q1-09-fluor-phos.py in Vietnamese.
+'ground': 'cơ bản'
+'excited': 'kích thích'
+'violet in': 'tím vào'
+'heat': 'nhiệt'
+'green out': 'lục ra'
+'at once': 'ngay'
+'(a)~fluorescence': '(a)~huỳnh quang'
+'trap': 'bẫy'
+'later': 'về sau'
+'(b)~phosphorescence': '(b)~lân quang'
+'Two level diagrams side by side. Panel a: a lower line labelled ground and an upper line labelled excited. A violet arrow goes up from ground to excited, labelled violet in. A short dashed arrow goes down a little below the excited line, labelled heat. A green arrow goes down from there to ground, labelled green out, at once. Panel b: the same two lines and, a little below the excited line, a short line labelled trap. The violet arrow goes up, a dashed arrow takes the electron down into the trap, a dashed arrow labelled heat lifts it back up, and then a green arrow goes down to ground, labelled green out, later. A small double arrow between the trap and the excited line is labelled 0.65 eV.': 'Hai giản đồ mức đặt cạnh nhau. Hình a: một đường dưới ghi cơ bản và một đường trên ghi kích thích. Một mũi tên tím đi lên từ cơ bản tới kích thích, ghi tím vào. Một mũi tên nét đứt ngắn đi xuống tới một chút dưới đường kích thích, ghi nhiệt. Từ đó một mũi tên lục đi xuống tới cơ bản, ghi lục ra, ngay. Hình b: cũng hai đường ấy và, hơi thấp hơn đường kích thích, một đường ngắn ghi bẫy. Mũi tên tím đi lên, một mũi tên nét đứt đưa electron xuống bẫy, một mũi tên nét đứt ghi nhiệt nâng nó trở lên, rồi một mũi tên lục đi xuống tới cơ bản, ghi lục ra, về sau. Một mũi tên hai đầu nhỏ giữa bẫy và đường kích thích ghi 0,65 eV.'

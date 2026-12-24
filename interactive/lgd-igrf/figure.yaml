@@ -1,0 +1,55 @@
+# F4, chapter 9, fig:lgd-degrees. The field of the Earth in 2025 from the coefficients of eq:lgd-igrf up to the degree
+# N that the reader sets. The map of the strength gains its fine patterns as N grows, and the miss against the whole
+# model to degree 13 shrinks. At the start, N = 2, it is the still picture figs/F4/f4-09-degrees.py.
+inputs:
+  - key: N
+    label:
+      en: "Largest degree <var>N</var>"
+      vi: "Bậc lớn nhất <var>N</var>"
+    min: 1
+    max: 13
+    step: 1
+    start: 2
+readout:
+  - key: rms
+    label:
+      en: "miss, root mean square over the sphere"
+      vi: "độ lệch, căn bình phương trung bình trên mặt cầu"
+    unit: "µT"
+    digits: 2
+  - key: hanoi
+    label:
+      en: "strength at Hanoi"
+      vi: "cường độ tại Hà Nội"
+    unit: "µT"
+    digits: 1
+  - key: count
+    label:
+      en: "coefficients used"
+      vi: "số hệ số đã dùng"
+    unit: ""
+    digits: 0
+say:
+  dipole:
+    en: "Computed from the IGRF coefficients of 2025. Degree 1 is the tilted dipole: three coefficients, and it misses the whole model by about 8 µT."
+    vi: "Tính từ các hệ số IGRF năm 2025. Bậc 1 là lưỡng cực nghiêng: ba hệ số, và nó lệch khỏi cả mô hình khoảng 8 µT."
+  part:
+    en: "Computed from the IGRF coefficients of 2025. Each added degree brings finer patterns, and the miss shrinks: from degree 2 to degree 12 it falls by a factor of about 700."
+    vi: "Tính từ các hệ số IGRF năm 2025. Mỗi bậc thêm vào mang các hình mịn hơn, và độ lệch nhỏ dần: từ bậc 2 đến bậc 12 nó giảm khoảng 700 lần."
+  whole:
+    en: "Computed from the IGRF coefficients of 2025. Degree 13 is the whole model, 195 coefficients, so there is no miss left to draw."
+    vi: "Tính từ các hệ số IGRF năm 2025. Bậc 13 là cả mô hình, 195 hệ số, nên không còn độ lệch nào để vẽ."
+# The values come from node and agree with figs/F4/_f4_09.py strength() and field() on the same grid of 2 degrees.
+# The text, sec:lgd-earth: the miss is 5.1 microtesla to degree 2, 1.1 to degree 4 and 91 nT to degree 8; in Hanoi
+# the dipole gives 31.5 microtesla, degree 2 gives 40.6 and the whole model 45.8.
+checks:
+  - in: {N: 2}
+    out: {rms: 5.1121685008633575, hanoi: 40.60120733864275, count: 8, say: part}
+  - in: {N: 1}
+    out: {rms: 8.382463947329812, hanoi: 31.549831185366507, count: 3, say: dipole}
+  - in: {N: 4}
+    out: {rms: 1.104940478722917, hanoi: 46.144400331269594, count: 24, say: part}
+  - in: {N: 8}
+    out: {rms: 0.09050532500937843, hanoi: 45.781665591075104, count: 80, say: part}
+  - in: {N: 13}
+    out: {rms: 0, hanoi: 45.81868857445946, count: 195, say: whole}
