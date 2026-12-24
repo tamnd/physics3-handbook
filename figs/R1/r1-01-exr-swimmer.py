@@ -24,11 +24,11 @@ ALT = ("A river 60 metres wide between two banks, flowing to the right at 0.75 m
 @figure("r1-01-exr-swimmer", size=(0.8 * WIDE, 1.8), alt=ALT)
 def swimmer(c):
     h = D * S
-    c.polygon([(-0.4, 0), (3.6, 0), (3.6, h), (-0.4, h)], color=None, fill=tint("series1", 0.85))
+    c.polygon([(-0.4, 0), (3.25, 0), (3.25, h), (-0.4, h)], color=None, fill=tint("series1", 0.85))
     for y in (0.0, h):
-        c.segment((-0.4, y), (3.6, y), color="ink", width=ph.PART)
-    c.arrow((2.5, h - 0.25), (3.1, h - 0.25), color="series1", width=style.VECTOR)
-    c.label((2.8, h - 0.25), r"0.75\ \mathrm{m/s}", pos="below", color="series1")
+        c.segment((-0.4, y), (3.25, y), color="ink", width=ph.PART)
+    c.arrow((0.0, h - 0.3), (0.6, h - 0.3), color="series1", width=style.VECTOR)
+    c.label((0.3, h - 0.3), r"0.75\ \mathrm{m/s}", pos="below", color="series1")
     A, B, C = (3.0, 0.0), (3.0, h), (3.0 - D * S, 0.0)
     c.point(A, "A", pos="below", r=2.2)
     c.point(B, "B", pos="above", r=2.2)
@@ -38,4 +38,4 @@ def swimmer(c):
     c.path([(A[0] - 0.05, 0.18), (C[0] + 0.05, 0.18)], color="series2", width=1.1, arrow="<->", dash="dashed")
     c.label(((A[0] + C[0]) / 2, 0.18), "2", pos="above", color="series2")
     ph.dimension(c, (A[0], -0.35), (C[0], -0.35), r"60\ \mathrm{m}", offset=0.0)
-    ph.dimension(c, (3.4, h), (3.4, 0.0), r"60\ \mathrm{m}", offset=0.0)
+    ph.dimension(c, (3.5, h), (3.5, 0.0), r"60\ \mathrm{m}", offset=0.0)

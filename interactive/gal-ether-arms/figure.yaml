@@ -45,8 +45,8 @@ say:
     en: "No ether wind: both round trips take {t1} times 2L/c, and turning the apparatus changes nothing."
     vi: "Không có gió ête: cả hai chuyến khứ hồi đều mất {t1} lần 2L/c, và xoay dụng cụ không làm thay đổi gì."
   along:
-    en: "Arm 1 lies along a wind of {beta}c and takes {t1} times 2L/c; arm 2, across the wind, takes {t2}. The trip along the wind is longer by {diff}."
-    vi: "Nhánh 1 nằm dọc theo gió có tốc độ {beta}c và mất {t1} lần 2L/c; nhánh 2, nằm ngang gió, mất {t2}. Chuyến dọc theo gió dài hơn {diff}."
+    en: "Arm 1 lies along a wind of {beta}c and takes {t1} times 2L/c; arm 2, across the wind, takes {t2}. The trip along the wind is longer by {diff} times 2L/c."
+    vi: "Nhánh 1 nằm dọc theo gió có tốc độ {beta}c và mất {t1} lần 2L/c; nhánh 2, nằm ngang gió, mất {t2}. Chuyến dọc theo gió dài hơn {diff} lần 2L/c."
   turned:
     en: "Turned by 90°: arm 2 now lies along the wind and takes {t2} times 2L/c, arm 1 takes {t1}. The difference {diff} has changed sign, so the fringes should move."
     vi: "Xoay 90°: giờ nhánh 2 nằm dọc theo gió và mất {t2} lần 2L/c, nhánh 1 mất {t1}. Hiệu {diff} đã đổi dấu, nên các vân phải dịch đi."
@@ -54,8 +54,8 @@ say:
     en: "At 45° both arms make the same angle with the wind: both take {t1} times 2L/c, and the difference is zero."
     vi: "Ở góc 45°, hai nhánh hợp với gió cùng một góc: cả hai đều mất {t1} lần 2L/c, và hiệu bằng không."
   between:
-    en: "Arm 1 at {phi}° to the wind takes {t1} times 2L/c, arm 2 takes {t2}; the difference is {diff}."
-    vi: "Nhánh 1 hợp với gió góc {phi}° và mất {t1} lần 2L/c, nhánh 2 mất {t2}; hiệu là {diff}."
+    en: "Arm 1 at {phi}° to the wind takes {t1} times 2L/c, arm 2 takes {t2}; the difference is {diff} times 2L/c."
+    vi: "Nhánh 1 hợp với gió góc {phi}° và mất {t1} lần 2L/c, nhánh 2 mất {t2}; hiệu là {diff} lần 2L/c."
 checks:
   # the still picture, beta = 0.3 along: 1/0.91 and 1/sqrt(0.91)
   - in: {}

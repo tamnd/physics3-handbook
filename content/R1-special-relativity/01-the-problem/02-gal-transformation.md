@@ -2,7 +2,7 @@
 title: The Galilean transformation
 ---
 
-Suppose every inertial frame is as good as every other. Then a physicist in the cabin and one on the ground must be able to turn each other's measurements into their own. What rule does that? M1 gave one, the Galilean transformation, and this section puts it in the form R1 will change in Chapter 3. It then checks that the laws of mechanics come out the same in both frames, as the principle of relativity demands.
+Suppose every inertial frame is as good as every other. Then a physicist in the cabin and one on the ground must be able to turn each other's measurements into their own. What rule does that? M1 gave one, the Galilean transformation, and this section puts it in the form R1 will change in Chapter 4. It then checks that the laws of mechanics come out the same in both frames, as the principle of relativity demands.
 
 ## Two frames on one line
 

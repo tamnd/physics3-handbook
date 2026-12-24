@@ -1,12 +1,12 @@
-/* R1, chapter 1, fig:gal-arms. The two arms of the apparatus in an ether wind of speed beta c, seen from above in the
-   frame of the laboratory (der:gal-arms). Arm 1 makes the angle phi with the wind and arm 2 the angle phi + 90
-   degrees; each is 90 px long, with a mirror at its end, and the lamp sits behind the plate on the line of arm 1. The
-   wind blows to the left, in arrows 150 px long for beta = 1. An arm at the angle a to the wind takes
-   (2L/c) sqrt(1 - beta^2 sin^2 a) / (1 - beta^2); the bars at the right give the two times in units of 2L/c, 80 px
-   for a unit, with a line at 1, the time with no wind. The start values beta = 0.3, phi = 0 are the still picture:
-   1.0989 and 1.0483. */
+/* R1, chapter 1, fig:gal-arms. The two arms of the apparatus in an ether wind of speed beta c, seen from above in
+   the frame of the laboratory (der:gal-arms). Arm 1 makes the angle phi with the wind and arm 2 the angle phi + 90
+   degrees; each is 90 px long, with a mirror at its end, and the lamp sits behind the plate on the line of arm 1.
+   The wind blows to the left, in arrows 150 px long for beta = 1, above and below the arms, which never reach them.
+   An arm at the angle a to the wind takes (2L/c) sqrt(1 - beta^2 sin^2 a) / (1 - beta^2); the bars at the right give
+   the two times in units of 2L/c, 80 px for a unit, with a line at 1, the time with no wind, and the value of each
+   to the right of its bar. The start values beta = 0.3, phi = 0 are the still picture: 1.0989 and 1.0483. */
 phbFigure("gal-ether-arms", (function () {
-  var W = 420, H = 240, CX = 130, CY = 130, ARM = 90, KW = 150, KB = 80, X0 = 270;
+  var W = 450, H = 240, CX = 130, CY = 130, ARM = 90, KW = 150, KB = 80, X0 = 270;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
@@ -45,7 +45,7 @@ phbFigure("gal-ether-arms", (function () {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       // the ether wind, blowing to the left
       var L = KW * v.beta;
-      [40, 120, 200].forEach(function (y) {
+      [12, 200, 225].forEach(function (y) {
         if (L >= 8) { out.push(arrow("ref", 235, y, 235 - L, y)); }
       });
       out.push(tx("num", 20, 18, (vi ? "gió ête " : "ether wind ") + n(v.beta, 2) + " c", "start"));
@@ -67,7 +67,7 @@ phbFigure("gal-ether-arms", (function () {
         var y = 80 + 40 * k;
         out.push(rect("vel", X0, y, KB * r[0], 16));
         out.push(tx("num", X0 - 6, y + 12, it("t") + sub(r[1]), "end"));
-        out.push(tx("num", X0 + KB * r[0] - 4, y + 30, n(r[0], 4), "end"));
+        out.push(tx("num", X0 + KB * r[0] + 6, y + 12, n(r[0], 4), "start"));
       });
       out.push(ln("ref", X0 + KB, 66, X0 + KB, 156));
       out.push(tx("num", X0 + KB, 172, "2" + it("L") + "/" + it("c")));

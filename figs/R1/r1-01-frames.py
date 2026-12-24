@@ -31,7 +31,7 @@ def frames(c):
     c.arrow((VT + 0.15, 1.1), (VT + 0.95, 1.1), color="accent", width=1.1)
     c.label((VT + 0.55, 1.1), "v", pos="above", color="accent")
     c.point((X, 0), r=2.4)
-    c.text((X, 0.08), "event", pos="above")
+    c.text((X + 0.1, 0.12), "event", pos="above right")
     ph.dimension(c, (0, 0), (X, 0), "x", offset=-0.75)
     ph.dimension(c, (0, 0), (VT, 0), "vt", offset=-0.4)
     ph.dimension(c, (VT, 0), (X, 0), "x'", offset=0.45, color="accent")

@@ -86,7 +86,7 @@ In still air the round trip takes $2000/343 = \qty{5.831}{s}$. The wind adds \qt
 *Check.* The wind gains \qty{10}{m/s} on the way out and loses it on the way back. But the slow leg lasts longer, so the losses win. The fraction $8.5 \times 10^{-4}$ equals $(10/343)^2$: the effect depends on the square of the ratio of the speeds, not on the ratio itself. @sec:gal-ether-wind shows why.
 :::
 
-The echo carries a lesson. A person at the whistle, with only a clock, can find the wind from the round trip by itself, without a weather vane. If light behaves as sound does, a person in a laboratory can find the motion of the laboratory through the frame of light.
+The echo carries a lesson. A person at the whistle needs only a clock and the time that the echo takes in still air. From the round trip by itself she can find the wind, without a weather vane. If light behaves as sound does, a person in a laboratory can do the same. With a clock and the time that light takes with no wind, she can find the motion of the laboratory through the frame of light.
 
 ## The ether
 

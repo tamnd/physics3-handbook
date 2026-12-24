@@ -1,7 +1,7 @@
 ---
 title: Một tốc độ duy nhất cho ánh sáng
 source: content/R1-special-relativity/01-the-problem/03-gal-light-speed.md
-source_hash: "68a9ed69"
+source_hash: "6eb79307"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Trong không khí lặng, chuyến đi và về mất $2000/343 = \qty{5.831}{s}
 *Kiểm tra.* Gió cho thêm \qty{10}{m/s} lúc đi và lấy lại đúng chừng ấy lúc về, nhưng chặng chậm kéo dài hơn, nên phần thiệt trội hơn. Phần $8{,}5 \times 10^{-4}$ bằng $(10/343)^2$: hiệu ứng phụ thuộc vào bình phương của tỉ số các tốc độ, không phải vào chính tỉ số ấy. @sec:gal-ether-wind cho thấy vì sao.
 :::
 
-Tiếng vọng chứa một bài học. Người đứng ở chỗ còi, chỉ với một chiếc đồng hồ, có thể tìm ra gió chỉ từ chuyến đi và về, không cần chong chóng gió. Nếu ánh sáng hành xử như âm thanh, thì người trong phòng thí nghiệm có thể tìm ra chuyển động của phòng so với hệ quy chiếu của ánh sáng theo cùng cách ấy.
+Tiếng vọng chứa một bài học. Người đứng ở chỗ còi, với một chiếc đồng hồ và thời gian tiếng vọng đi trong không khí lặng gió, có thể tìm ra gió chỉ từ chuyến đi và về, không cần chong chóng gió. Nếu ánh sáng hành xử như âm thanh, thì người trong phòng thí nghiệm, với một chiếc đồng hồ và thời gian ánh sáng đi khi không có gió, có thể tìm ra chuyển động của phòng so với hệ quy chiếu của ánh sáng theo cùng cách ấy.
 
 ## Ête
 

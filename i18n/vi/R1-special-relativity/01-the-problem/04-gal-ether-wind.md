@@ -1,7 +1,7 @@
 ---
 title: Ête lẽ ra phải làm gì
 source: content/R1-special-relativity/01-the-problem/04-gal-ether-wind.md
-source_hash: "96317733"
+source_hash: "fd56c7bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$
 \beta = \frac{v}{c} .
 $$ {#eq:gal-beta}
 
-Với Trái Đất trên quỹ đạo, $\beta = (\qty{29.8}{km/s})/c = 0{,}994 \times 10^{-4}$, ta làm tròn thành $10^{-4}$. Gió ánh sáng ở mức một phần vạn: nhỏ, nhưng không vô vọng, nếu phép thử được làm tốt.
+Với Trái Đất trên quỹ đạo, $\beta = (\qty{29.8}{km/s})/c = 0{,}994 \times 10^{-4}$, ta làm tròn thành $10^{-4}$. Gió bằng một phần vạn tốc độ ánh sáng: nhỏ, nhưng không vô vọng, nếu phép thử được làm tốt.
 
 ## Hai chiếc thuyền trên sông
 
@@ -63,7 +63,7 @@ $$ {#eq:gal-t-perp}
 Cả hai thời gian đều lớn hơn thời gian $2L/c$ mà ánh sáng cần khi không có gió, và chuyến đi dọc theo gió lâu nhất, như với các chiếc thuyền. @fig:gal-arms vẽ hai đường đi trong hệ quy chiếu của ête, nơi dụng cụ chuyển động còn ánh sáng đi với tốc độ $c$ theo mọi hướng. Michelson và Morley đã vẽ chúng theo cùng cách năm 1887.
 
 ::: figure fig:gal-arms {fig=r1-01-arms width=1 interactive=gal-ether-arms}
-Hai nhánh của dụng cụ trong hệ quy chiếu của ête, nơi dụng cụ chuyển động sang phải với tốc độ $v$ còn ánh sáng đi với tốc độ $c$. Tốc độ được vẽ ở $v = 0{,}3c$ để thấy rõ hiệu ứng. (a) Dọc theo chuyển động, gương xa chạy ra xa ánh sáng lúc đi, còn đầu gần chạy về phía ánh sáng lúc về. (b) Vuông góc với chuyển động, ánh sáng đi xiên để gặp gương và đi xiên trở về. Chuyến đi và về dọc theo mất $t_\parallel = (2L/c)/(1 - \beta^2)$, chuyến vuông góc mất $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$. Trong hình động, hãy đặt tốc độ gió ête từ 0 tới $0{,}6c$ và xoay dụng cụ; hai thời gian và hiệu của chúng thay đổi theo, tính bằng đơn vị $2L/c$.
+Hai nhánh của dụng cụ trong hệ quy chiếu của ête, nơi dụng cụ chuyển động sang phải với tốc độ $v$ còn ánh sáng đi với tốc độ $c$. Tốc độ được vẽ ở $v = 0{,}3c$ để thấy rõ hiệu ứng. (a) Dọc theo chuyển động, gương xa chạy ra xa ánh sáng lúc đi, còn đầu gần chạy về phía ánh sáng lúc về. (b) Vuông góc với chuyển động, ánh sáng đi xiên để gặp gương và đi xiên trở về. Chuyến đi và về dọc theo mất $t_\parallel = (2L/c)/(1 - \beta^2)$, chuyến vuông góc mất $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$. Trong hình động, nhìn từ phòng thí nghiệm, hãy đặt tốc độ gió ête từ 0 tới $0{,}6c$ và xoay dụng cụ; hai thời gian và hiệu của chúng thay đổi theo, tính bằng đơn vị $2L/c$.
 :::
 
 ## Vì sao chuyến đi và về chỉ cho bình phương
@@ -85,7 +85,7 @@ $$ {#eq:gal-difference}
 @fig:gal-beta-squared vẽ hiệu chính xác theo $\beta$. Ở tốc độ của Trái Đất, $\beta^2 = 10^{-8}$. Chuyến đi một chiều sẽ cho thay đổi $10^{-4}$, lớn hơn mười nghìn lần. Nhưng chuyến đi một chiều cần hai đồng hồ, mỗi đầu một chiếc, chỉnh khớp nhau tới mức sai lệch nhỏ hơn nhiều so với thời gian của chuyến đi. Ở thế kỉ mười chín không ai làm được điều đó, và Chương 2 cho thấy thậm chí "chỉnh khớp nhau" nghĩa là gì cũng chưa rõ. Chuyến đi và về chỉ cần một đồng hồ, đặt ở ngọn đèn, và nó trả giá cho điều đó bằng bình phương.
 
 ::: figure fig:gal-beta-squared {fig=r1-01-beta-squared width=0.8}
-Hiệu của hai chuyến đi và về, tính bằng đơn vị $2L/c$, theo $\beta$, trên thang logarit. Đường liền là giá trị chính xác $1/(1 - \beta^2) - 1/\sqrt{1 - \beta^2}$; nó bám theo $\beta^2/2$, một đường thẳng hệ số góc 2. Đường nét đứt hệ số góc 1 là độ lớn mà chuyến đi một chiều sẽ cho. Ở tốc độ của Trái Đất, $\beta = 10^{-4}$, chuyến đi và về cho $5 \times 10^{-9}$, nhỏ hơn hai mươi nghìn lần so với chuyến đi một chiều.
+Hiệu của hai chuyến đi và về, tính bằng đơn vị $2L/c$, theo $\beta$, trên thang logarit. Đường liền là giá trị chính xác $1/(1 - \beta^2) - 1/\sqrt{1 - \beta^2}$; nó bám theo $\beta^2/2$, một đường thẳng hệ số góc 2. Đường nét đứt hệ số góc 1 là $\beta/2$, độ thay đổi mà chuyến đi một chiều trên quãng $L$ sẽ cho, tính cùng đơn vị. Ở tốc độ của Trái Đất, $\beta = 10^{-4}$, chuyến đi và về cho $5 \times 10^{-9}$, nhỏ hơn mười nghìn lần so với $5 \times 10^{-5}$ của chuyến đi một chiều.
 :::
 
 ## Độ lớn của hiệu ứng
@@ -112,7 +112,7 @@ Chu kì của ánh sáng bằng bước sóng chia cho tốc độ, $\qty{550e-9
 *Kiểm tra.* Năm 1887 không đồng hồ nào đo được \qty{0.37}{fs}, và ngày nay cũng ít đồng hồ làm được. Nhưng hai chùm sáng gặp nhau sau hai chuyến đi tự so sánh độ trễ của chúng mà không tốn gì. Độ trễ một phần năm chu kì làm hệ vân giao thoa của chúng dịch đi một phần năm vân. Xoay dụng cụ $90^\circ$ thì hai nhánh đổi chỗ cho nhau, nên hệ vân phải dịch gấp đôi, 0,40 vân.
 :::
 
-Chính ánh sáng là đồng hồ. Hai chùm sáng rời ngọn đèn cùng pha và trở về lệch nhau một phần năm chu kì tạo nên một hệ dải sáng và dải tối, các vân giao thoa, dịch đi một phần năm vân. E3, Chương 7, giải thích cách giao thoa kế Michelson tách một chùm sáng thành hai, gửi chúng dọc theo hai nhánh rồi đưa chúng gặp lại nhau; R1 dùng kết quả và không trình bày lại dụng cụ. Độ dịch vân 0,40 vân khi xoay dụng cụ là dễ thấy. Michelson và Morley chế tạo dụng cụ để thấy nó năm 1887, và Phần 2 của chương này kể họ đã tìm thấy gì.
+Chính ánh sáng là đồng hồ. Hai chùm sáng rời ngọn đèn cùng pha và trở về lệch nhau một phần năm chu kì tạo nên một hệ dải sáng và dải tối, các vân giao thoa, dịch đi một phần năm vân. E3, Chương 7, giải thích cách giao thoa kế Michelson tách một chùm sáng thành hai, gửi chúng dọc theo hai nhánh rồi đưa chúng gặp lại nhau; R1 dùng kết quả và không trình bày lại dụng cụ. Độ dịch vân 0,40 vân khi xoay dụng cụ là dễ thấy. Michelson và Morley chế tạo dụng cụ để thấy nó năm 1887, và Phần còn lại của chương này kể họ đã tìm thấy gì.
 
 ::: check chk:gal-ether-wind
 1. Thuyền chạy với tốc độ \qty{5}{m/s} so với nước trên dòng sông chảy với tốc độ \qty{3}{m/s}. Hãy tìm thời gian đi và về trên quãng \qty{200}{m} dọc sông và ngang sông.

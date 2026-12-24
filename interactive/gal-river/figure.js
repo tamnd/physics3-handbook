@@ -2,11 +2,11 @@
    that flows to the right at w, as figs/R1/r1-01-river.py. (a) Along the river: upstream at U - w over the bank, back
    at U + w. (b) Across: the boat heads upstream at asin(w/U) from straight across, so that it crosses at
    sqrt(U^2 - w^2). The arrows of the speeds over the bank are to scale, 30 px for 1 m/s; the bars below compare the
-   two times with the 100 s of still water, 0.6 px for 1 s, cut at 350 s;
-   the number beside a bar is the time. The start value w = 1 m/s is
+   two times with the 100 s of still water, 0.6 px for 1 s,
+   up to 166.7 px at the top of the slider; the number beside a bar is the time. The start value w = 1 m/s is
    the still picture: 133.3 s and 115.5 s. */
 phbFigure("gal-river", (function () {
-  var W = 400, H = 250, U = 2, D = 100, K = 30, TB = 0.3, TMAX = 350;
+  var W = 400, H = 250, U = 2, D = 100, K = 30, TB = 0.3;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
@@ -66,7 +66,7 @@ phbFigure("gal-river", (function () {
       // the bars of the two times against the 100 s of still water
       var x0 = 120, rows = [[m.ta, vi ? "dọc sông" : "along"], [m.tc, vi ? "ngang sông" : "across"]];
       rows.forEach(function (r, k) {
-        var y = 170 + 26 * k, len = Math.min(r[0], TMAX) * TB * 2;
+        var y = 170 + 26 * k, len = r[0] * TB * 2;
         out.push(rect("vel", x0, y, len, 14), tx("num", x0 - 6, y + 11, r[1], "end"));
         out.push(tx("num", x0 + len + 6, y + 11, n(r[0], 1) + " s", "start"));
       });

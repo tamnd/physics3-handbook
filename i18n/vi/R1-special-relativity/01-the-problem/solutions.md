@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/01-the-problem/solutions.md
-source_hash: "4337302e"
+source_hash: "dd5a6755"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Từ $S$ sang $S'$: $x' = x - v_1 t$ và $t' = t$. Từ $S'$ sang $S''$: $x'' = 
 :::
 
 ::: solution exr:gal-events
-(a) Lần lóe thứ nhất ở $x' = 0$, $t' = 0$. Lần thứ hai ở $x' = 900 - 300 \times 3{,}0 = 0$, $t' = \qty{3.0}{s}$. (b) Trong $S'$, cả hai lần lóe xảy ra tại cùng một chỗ, là gốc tọa độ. (c) Không. Phép biến đổi cho $t' = t$ trong mọi hệ, nên hai lần lóe cách nhau \qty{3.0}{s} trong tất cả các hệ. Chương 2 cho thấy điều này thay đổi khi ánh sáng giữ một tốc độ duy nhất.
+(a) Lần lóe thứ nhất ở $x' = 0$, $t' = 0$. Lần thứ hai ở $x' = 900 - 300 \times 3{,}0 = 0$, $t' = \qty{3.0}{s}$. (b) Trong $S'$, cả hai lần lóe xảy ra tại cùng một chỗ, là gốc tọa độ. (c) Không. Phép biến đổi cho $t' = t$ trong mọi hệ, nên hai lần lóe cách nhau \qty{3.0}{s} trong tất cả các hệ. Khi ánh sáng giữ một tốc độ duy nhất, khoảng thời gian giữa chúng sẽ phụ thuộc vào hệ (Chương 2). Dù vậy không hệ nào làm hai lần lóe này đồng thời, vì \qty{900}{m} nhỏ hơn rất nhiều so với $c \times \qty{3.0}{s}$. Điều đó chỉ xảy ra với những lần lóe đủ xa nhau.
 :::
 
 ::: answer exr:gal-elastic

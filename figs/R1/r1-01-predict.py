@@ -10,7 +10,8 @@ V_CAR, U_BALL = 30, 20
 assert V_CAR + U_BALL == 50          # the answer of sec:gal-transformation for the ball
 
 ALT = ("A car seen from the side on a straight road, with an arrow above it marked 30 metres per second. A ball "
-       "leaves the passenger window with an arrow marked 20 metres per second relative to the car. A beam of light "
+       "leaves the passenger window with a forward arrow along the road marked 20 metres per second relative to "
+       "the car. A beam of light "
        "spreads ahead of the headlamps, marked with a question mark.")
 
 
@@ -27,9 +28,9 @@ def predict(c):
     c.label((1.15, 1.35), r"30\ \mathrm{m/s}", pos="above")
     # the ball
     ph.ball(c, (1.55, 1.02), 0.08, fill="muted")
-    c.arrow((1.68, 1.05), (2.9, 1.25), color="ink", width=style.VECTOR)
-    c.label((2.9, 1.25), r"20\ \mathrm{m/s}", pos="right")
-    c.text((2.9, 1.25), "relative to the car", pos="below right", gap=6)
+    c.arrow((1.68, 1.02), (2.9, 1.02), color="ink", width=style.VECTOR)
+    c.label((2.9, 1.02), r"20\ \mathrm{m/s}", pos="right")
+    c.text((2.9, 1.02), "relative to the car", pos="below right", gap=6)
     # the beam of the lamps
     c.polygon([(2.2, 0.5), (5.6, 0.85), (5.6, 0.2)], color=None, fill=tint("accent", 0.88))
     c.point((2.2, 0.5), r=1.8, color="accent")

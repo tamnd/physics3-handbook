@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.02pt" height="111.44pt" viewBox="0 0 200.02 111.44">
 <!-- figure r1-01-frames from figs/R1/r1-01-frames.py, function frames; fig:gal-frames -->
-<metadata id="m3-figure">{"name": "r1-01-frames", "source": "figs/R1/r1-01-frames.py", "function": "frames", "labels": ["fig:gal-frames"], "sha256": "5fee8b7abf60874a03e84290d5305dcfe528f0168ca1a3dfc1e4068e68fe4403", "alt": "Two sets of axes. The frame S has its origin O on the left, with axes x and y. The frame S prime has its origin O prime a distance v t further to the right, with axes x prime and y prime, and an arrow v shows that it moves to the right. A dot marks an event on the x axis. Marked lengths show x from O to the event, v t from O to O prime, and x prime from O prime to the event."}</metadata>
+<metadata id="m3-figure">{"name": "r1-01-frames", "source": "figs/R1/r1-01-frames.py", "function": "frames", "labels": ["fig:gal-frames"], "sha256": "39e2592dd497dbe57e6b23cc74f35e8b6a7738f4a780e4e932d4b7ae5f03444a", "alt": "Two sets of axes. The frame S has its origin O on the left, with axes x and y. The frame S prime has its origin O prime a distance v t further to the right, with axes x prime and y prime, and an arrow v shows that it moves to the right. A dot marks an event on the x axis. Marked lengths show x from O to the event, v t from O to O prime, and x prime from O prime to the event."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,17 +92,17 @@
 <use xlink:href="#glyph-0-3" x="105.884" y="26.345"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="129.866" y="64.534"/>
+<use xlink:href="#glyph-2-0" x="146.819" y="63.66"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="133.8" y="64.534"/>
+<use xlink:href="#glyph-2-1" x="150.753" y="63.66"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="138.163" y="64.534"/>
+<use xlink:href="#glyph-2-0" x="155.116" y="63.66"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="142.142" y="64.534"/>
-<use xlink:href="#glyph-2-3" x="146.978" y="64.534"/>
+<use xlink:href="#glyph-2-2" x="159.095" y="63.66"/>
+<use xlink:href="#glyph-2-3" x="163.93" y="63.66"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="73.816" y="107.325"/>

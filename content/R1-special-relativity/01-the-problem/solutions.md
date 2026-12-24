@@ -79,7 +79,7 @@ From $S$ to $S'$: $x' = x - v_1 t$ and $t' = t$. From $S'$ to $S''$: $x'' = x' -
 :::
 
 ::: solution exr:gal-events
-(a) The first flash is at $x' = 0$, $t' = 0$. The second is at $x' = 900 - 300 \times 3.0 = 0$, $t' = \qty{3.0}{s}$. (b) In $S'$ both flashes happen at one place, the origin. (c) No. The transformation gives $t' = t$ in every frame, so the flashes are \qty{3.0}{s} apart in all of them. Chapter 2 shows that this changes when light keeps one speed.
+(a) The first flash is at $x' = 0$, $t' = 0$. The second is at $x' = 900 - 300 \times 3.0 = 0$, $t' = \qty{3.0}{s}$. (b) In $S'$ both flashes happen at one place, the origin. (c) No. The transformation gives $t' = t$ in every frame, so the flashes are \qty{3.0}{s} apart in all of them. When light keeps one speed, the time between them will depend on the frame (Chapter 2). Even then no frame makes these two simultaneous, since \qty{900}{m} is far less than $c \times \qty{3.0}{s}$. Only for flashes far enough apart can that happen.
 :::
 
 ::: answer exr:gal-elastic

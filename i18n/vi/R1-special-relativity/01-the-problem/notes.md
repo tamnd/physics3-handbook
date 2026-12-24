@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/01-the-problem/notes.md
-source_hash: "6436c402"
+source_hash: "7401ceee"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Năm 1856, Weber và Kohlrausch đo tỉ số giữa đơn vị tĩnh điện v�
 
 ## Đi tiếp về đâu
 
-Phần 2 của chương này kể điều Michelson và Morley tìm thấy năm 1887, và các lối thoát mà các nhà vật lí đã thử: ête bị Trái Đất kéo theo, ánh sáng đi với tốc độ $c$ so với nguồn của nó, và sự co của FitzGerald và Lorentz. Chương 2 đi bước của Einstein: giữ nguyên lí tương đối cho toàn bộ vật lí, và giữ một tốc độ ánh sáng duy nhất trong mọi hệ quy chiếu quán tính. Cái giá là quy tắc $t' = t$ của @eq:gal-transformation. Chương 3 tìm ra rằng đồng hồ chuyển động chạy chậm và thanh chuyển động ngắn đi, và Chương 4 thay phép biến đổi Galilei bằng phép biến đổi Lorentz, phép biến đổi giữ nguyên dạng phương trình sóng của @eq:gal-wave. Khi đó quy tắc $u' = u - v$ trở thành một quy tắc không bao giờ cho tốc độ lớn hơn $c$. Định luật bảo toàn động lượng của @der:gal-momentum sống sót ở Chương 9 với một động lượng mới, còn giả thiết rằng khối lượng không đổi trong va chạm thì không.
+Phần còn lại của chương này kể điều Michelson và Morley tìm thấy năm 1887, và các lối thoát mà các nhà vật lí đã thử: ête bị Trái Đất kéo theo, ánh sáng đi với tốc độ $c$ so với nguồn của nó, và sự co của FitzGerald và Lorentz. Chương 2 đi bước của Einstein: giữ nguyên lí tương đối cho toàn bộ vật lí, và giữ một tốc độ ánh sáng duy nhất trong mọi hệ quy chiếu quán tính. Cái giá là quy tắc $t' = t$ của @eq:gal-transformation. Chương 3 tìm ra rằng đồng hồ chuyển động chạy chậm và thanh chuyển động ngắn đi, và Chương 4 thay phép biến đổi Galilei bằng phép biến đổi Lorentz, phép biến đổi giữ nguyên dạng phương trình sóng của @eq:gal-wave. Khi đó quy tắc $u' = u - v$ trở thành một quy tắc không bao giờ cho tốc độ lớn hơn $c$. Định luật bảo toàn động lượng của @der:gal-momentum sống sót ở Chương 9 với một động lượng mới, còn giả thiết rằng khối lượng không đổi trong va chạm thì không.
 
 ## Các sách khác
 

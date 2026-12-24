@@ -1,12 +1,12 @@
 ---
 title: Phép biến đổi Galilei
 source: content/R1-special-relativity/01-the-problem/02-gal-transformation.md
-source_hash: "88f0f573"
+source_hash: "98752752"
 translator: agent
 reviewed_by: ""
 ---
 
-Nếu mọi hệ quy chiếu quán tính đều tốt như nhau, thì nhà vật lí trong khoang và nhà vật lí trên mặt đất phải đổi được phép đo của người kia thành phép đo của mình. Quy tắc nào làm việc đó? M1 đã cho một quy tắc, phép biến đổi Galilei, và mục này viết nó dưới dạng mà R1 sẽ thay đổi ở Chương 3. Sau đó mục kiểm tra rằng các định luật cơ học có cùng dạng trong cả hai hệ, như nguyên lí tương đối đòi hỏi.
+Nếu mọi hệ quy chiếu quán tính đều tốt như nhau, thì nhà vật lí trong khoang và nhà vật lí trên mặt đất phải đổi được phép đo của người kia thành phép đo của mình. Quy tắc nào làm việc đó? M1 đã cho một quy tắc, phép biến đổi Galilei, và mục này viết nó dưới dạng mà R1 sẽ thay đổi ở Chương 4. Sau đó mục kiểm tra rằng các định luật cơ học có cùng dạng trong cả hai hệ, như nguyên lí tương đối đòi hỏi.
 
 ## Hai hệ trên một đường thẳng
 
