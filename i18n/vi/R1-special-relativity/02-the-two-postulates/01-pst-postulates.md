@@ -24,7 +24,7 @@ Lí thuyết thời ấy kể hai trường hợp bằng hai lời khác nhau. T
 *Lời giải.* Trong hệ của nam châm, thanh chuyển động, và mỗi điện tích trong thanh chịu lực từ $qvB$ dọc theo thanh. Lấy công của lực ấy trên một điện tích đi hết chiều dài $\ell$ của thanh, rồi chia cho điện tích. Đó là suất điện động của @eq:far-motional:
 
 $$
-\mathcal{E} = vB\ell = 2{,}0 \times 0{,}50 \times 0{,}20 = \qty{0.20}{V} .
+\mathcal{E} = vB\ell = 2.0 \times 0.50 \times 0.20 = \qty{0.20}{V} .
 $$
 
 Trong hệ của thanh, các điện tích đứng yên, nên lực từ tác dụng lên chúng bằng không. Thế nhưng thanh vẫn đẩy được dòng điện chạy quanh mạch. Nếu vật lí như nhau trong cả hai hệ, thì trong hệ này có điện trường dọc theo thanh, độ lớn $E = vB = \qty{1.0}{V/m}$. Trên chiều dài của thanh, nó cho $E\ell = \qty{0.20}{V}$, đúng giá trị cũ.
@@ -54,7 +54,7 @@ Tốc độ ánh sáng có thể phụ thuộc vào tốc độ của nguồn kh
 *Lời giải.* Với $k = 1$, các photon đi với tốc độ $c + 0{,}99975c = 1{,}99975c$, và thời gian là
 
 $$
-\frac{\qty{30}{m}}{1{,}99975 \times \qty{2.998e8}{m/s}} = \qty{50.0}{ns} .
+\frac{\qty{30}{m}}{1.99975 \times \qty{2.998e8}{m/s}} = \qty{50.0}{ns} .
 $$
 
 Với $k = 0$, chúng đi với tốc độ $c$, và thời gian là $30/c = \qty{100.1}{ns}$, lâu gấp đôi.
@@ -85,10 +85,10 @@ Ba định nghĩa của mét từ năm 1889 [@cgpm1983]. Năm 1889, khoảng cá
 
 Định nghĩa này dựa trên tiên đề thứ hai. Nếu ánh sáng đi với tốc độ khác nhau trong các hệ khác nhau, mét làm ở phòng thí nghiệm này sẽ khác mét làm ở phòng thí nghiệm kia. Mọi phòng thí nghiệm trên Trái Đất đều chuyển động, và vận tốc của Trái Đất thay đổi trong năm. Thế nhưng các mét làm bằng ánh sáng đều khớp nhau, ở mọi nơi và trong mọi mùa.
 
-::: example ex:pst-light-ns (Ánh sáng đi được bao xa trong một nano giây)
+::: example ex:pst-light-ns (Ánh sáng đi được bao xa trong một nanô giây)
 *Bài toán.* Ánh sáng đi được bao xa trong \qty{1}{ns}? Một bộ vi xử lí chạy ở \qty{3.0}{GHz}. Tín hiệu trong dây dẫn của chip đi với tốc độ bằng nửa tốc độ ánh sáng. Trong một nhịp đồng hồ, nó đi được bao xa?
 
-*Lời giải.* Trong \qty{1}{ns}, ánh sáng đi được $\const{c} \times 10^{-9}$ s, tức là \qty{0.2998}{m}, khoảng \qty{30}{cm}. Một nhịp ở \qty{3.0}{GHz} kéo dài $1/(3{,}0 \times 10^{9}) = \qty{0.33}{ns}$. Với tốc độ $c/2$, tín hiệu đi được \qty{0.15}{m} mỗi nano giây, nên trong một nhịp nó đi được $0{,}15 \times 0{,}33 = \qty{0.050}{m}$, năm xentimét.
+*Lời giải.* Trong \qty{1}{ns}, ánh sáng đi được $\const{c} \times 10^{-9}$ s, tức là \qty{0.2998}{m}, khoảng \qty{30}{cm}. Một nhịp ở \qty{3.0}{GHz} kéo dài $1/(3{,}0 \times 10^{9}) = \qty{0.33}{ns}$. Với tốc độ $c/2$, tín hiệu đi được \qty{0.15}{m} mỗi nanô giây, nên trong một nhịp nó đi được $0{,}15 \times 0{,}33 = \qty{0.050}{m}$, năm xentimét.
 
 *Kiểm tra.* Một chip rộng vài xentimét đã gần tới giới hạn mà tín hiệu có thể đi qua nó trong một nhịp. Đó là một lí do khiến các chip nhanh có kích thước nhỏ.
 :::

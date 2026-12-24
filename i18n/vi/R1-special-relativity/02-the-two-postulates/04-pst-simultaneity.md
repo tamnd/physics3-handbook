@@ -30,7 +30,7 @@ Chớp sáng trong toa tàu trong hai hệ quy chiếu, mỗi hệ ở ba thời
 *Lời giải.* Với $L/2 = \qty{12}{m}$, @eq:pst-arrivals cho
 
 $$
-t_\mathrm{r} = \frac{\qty{12}{m}}{1{,}6c} = \qty{25.0}{ns} , \qquad t_\mathrm{f} = \frac{\qty{12}{m}}{0{,}4c} = \qty{100.1}{ns} .
+t_\mathrm{r} = \frac{\qty{12}{m}}{1.6c} = \qty{25.0}{ns} , \qquad t_\mathrm{f} = \frac{\qty{12}{m}}{0.4c} = \qty{100.1}{ns} .
 $$
 
 Ánh sáng tới cửa sau sớm hơn tới cửa trước \qty{75.1}{ns}.
@@ -78,7 +78,7 @@ $$
 *Kiểm tra.* Ánh sáng đi qua đoàn tàu trong $200/c = \qty{667}{ns}$. Độ trễ bằng thời gian ấy nhân với $v/c = 2{,}8 \times 10^{-7}$. Quy tắc $t' = t$ sai chừng một phần tư phần triệu thời gian ánh sáng đi qua tàu, nên không ai nhận ra.
 :::
 
-@fig:pst-lag cho độ trễ của các vật có ba kích thước. Đoàn tàu ở \qty{300}{km/h} có độ trễ \qty{0.185}{ps}. Trong thời gian ấy ánh sáng đi được \qty{56}{\micro m}, cỡ bề ngang sợi tóc. Ngay cả một vật dài bằng Trái Đất, chuyển động với tốc độ \qty{30}{km/s}, cũng chỉ có độ trễ \qty{4}{\micro s}. Thế nhưng đồng hồ của các vệ tinh định vị phải khớp nhau tới vài nano giây, nên người chế tạo phải tính đến hiệu ứng này.
+@fig:pst-lag cho độ trễ của các vật có ba kích thước. Đoàn tàu ở \qty{300}{km/h} có độ trễ \qty{0.185}{ps}. Trong thời gian ấy ánh sáng đi được \qty{56}{\micro m}, cỡ bề ngang sợi tóc. Ngay cả một vật dài bằng Trái Đất, chuyển động với tốc độ \qty{30}{km/s}, cũng chỉ có độ trễ \qty{4}{\micro s}. Thế nhưng đồng hồ của các vệ tinh định vị phải khớp nhau tới vài nanô giây, nên người chế tạo phải tính đến hiệu ứng này.
 
 ::: figure fig:pst-lag {fig=r1-02-lag width=0.8}
 Độ trễ $Lv/c^2$ của đồng hồ cửa sau theo tốc độ $v$, trên các thang lôgarit. Ba đường ứng với một toa \qty{24}{m}, một đoàn tàu \qty{200}{m}, và đường kính Trái Đất, \qty{12742}{km}. Chấm tròn đánh dấu đoàn tàu ở \qty{300}{km/h}, \qty{0.185}{ps}.

@@ -58,7 +58,7 @@ Với $t_3 = t_2$, độ lệch lại là @eq:pst-offset.
 *Lời giải.* Gói tin đi vắng $107{,}4 - 100{,}0 = \qty{7.4}{\micro s}$, và máy chủ giữ nó $255{,}3 - 250{,}3 = \qty{5.0}{\micro s}$. Vậy hai chuyến đi mất \qty{2.4}{\micro s}, và theo quy tắc mỗi chuyến mất $t_\mathrm{d} = \qty{1.2}{\micro s}$. Độ lệch là
 
 $$
-\delta = \frac{(250{,}3 - 100{,}0) - (107{,}4 - 255{,}3)}{2} = \frac{150{,}3 + 147{,}9}{2} = \qty{149.1}{\micro s} .
+\delta = \frac{(250.3 - 100.0) - (107.4 - 255.3)}{2} = \frac{150.3 + 147.9}{2} = \qty{149.1}{\micro s} .
 $$
 
 Máy chủ chỉ sớm hơn máy tính \qty{149.1}{\micro s}.

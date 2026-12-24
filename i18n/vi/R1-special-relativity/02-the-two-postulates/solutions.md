@@ -62,7 +62,7 @@ reviewed_by: ""
 (a) Khoảng cách là $D = c \times \qty{1000}{yr}$, nên $D/c = \qty{3.156e10}{s}$. Hiệu thời gian là
 
 $$
-\frac{2Dv}{c^2} = 2 \times \frac{v}{c} \times \frac{D}{c} = 2 \times 1{,}0 \times 10^{-4} \times \qty{3.156e10}{s} = \qty{6.3e6}{s} ,
+\frac{2Dv}{c^2} = 2 \times \frac{v}{c} \times \frac{D}{c} = 2 \times 1.0 \times 10^{-4} \times \qty{3.156e10}{s} = \qty{6.3e6}{s} ,
 $$
 
 khoảng 73 ngày. (b) Với quỹ đạo dài vài ngày, ánh sáng phát ra khi sao tiến lại sẽ vượt ánh sáng của vài vòng quỹ đạo trước. Ngôi sao như thể nhảy tới nhảy lui, hoặc ở nhiều nơi cùng lúc. Sự thay đổi độ sáng và tốc độ của nó sẽ không theo các định luật của chuyển động trên quỹ đạo. (c) Với $c + kv$, hiệu thời gian bằng $k$ lần 73 ngày. Muốn hiệu nhỏ hơn một phần mười ngày thì cần $k < 0{,}1/73 = 1{,}4 \times 10^{-3}$. De Sitter tìm được giới hạn cỡ ấy.
