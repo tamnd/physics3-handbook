@@ -1,0 +1,5 @@
+# The labels of figs/S15/s15-02-exr-lab.py in Vietnamese.
+'$\text{extra work}\;(\mathrm{J})$': '$\text{công thêm}\;(\mathrm{J})$'
+'bare board': 'tấm ván trần'
+'plastic sheet': 'tấm nhựa'
+'A graph of simulated readings: the extra work in joules, from 0 to 8, against the height h in metres, from 0 to 0.6. Four dots for the bare board, at heights from 0.2 to 0.5 metres, lie between about 5.6 and 6.4 joules. Four squares for the plastic sheet, at the same heights, lie between about 2.2 and 2.6 joules. Each point has a short error bar.': 'Đồ thị của số đọc mô phỏng: công thêm tính bằng jun, từ 0 đến 8, theo độ cao h tính bằng mét, từ 0 đến 0,6. Bốn chấm của tấm ván trần, ở các độ cao từ 0,2 đến 0,5 mét, nằm trong khoảng từ 5,6 đến 6,4 jun. Bốn hình vuông của tấm nhựa, ở cùng các độ cao, nằm trong khoảng từ 2,2 đến 2,6 jun. Mỗi điểm có một thanh sai số ngắn.'

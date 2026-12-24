@@ -1,0 +1,92 @@
+# S15, chapter 3, fig:kpe-drop-bars (05-kpe-bar-charts.md). The fall of ex:kpe-drop: a ball of m = 0.50 kg falls from
+# rest through 2.0 m to the floor, the level of zero, with no drag. The slider is the distance fallen s, from 0 to
+# 2.0 m in steps of 0.1 m, so the ball is h = 2.0 m - s above the floor. U_g = m g h (eq:kpe-gravity), and gravity has
+# done the work m g s, so K = m g s and v = sqrt(2 g s). With no drag and no work from outside the ball and the
+# Earth, the total K + U_g stays at m g (2.0 m) = 9.81 J. The start is halfway, s = 1.0 m, the middle moment of the
+# still and of the example: 4.905 J each. At the floor, K = 9.81 J and v = 6.26 m/s.
+inputs:
+  - key: s
+    label:
+      en: "Distance fallen, <var>s</var> (m)"
+      vi: "Quãng đường đã rơi, <var>s</var> (m)"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: h
+    label:
+      en: "Height above the floor, <var>h</var>"
+      vi: "Độ cao so với sàn, <var>h</var>"
+    unit: "m"
+    digits: 2
+  - key: Ug
+    label:
+      en: "Gravitational potential energy, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var>"
+      vi: "Thế năng trọng trường, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var>"
+    unit: "J"
+    digits: 3
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var> = <var>m</var><var>g</var><var>s</var>"
+      vi: "Động năng, <var>K</var> = <var>m</var><var>g</var><var>s</var>"
+    unit: "J"
+    digits: 3
+  - key: E
+    label:
+      en: "Total, <var>K</var> + <var>U</var><sub>g</sub>"
+      vi: "Tổng, <var>K</var> + <var>U</var><sub>g</sub>"
+    unit: "J"
+    digits: 3
+  - key: v
+    label:
+      en: "Speed, <var>v</var> = √(2<var>g</var><var>s</var>)"
+      vi: "Tốc độ, <var>v</var> = √(2<var>g</var><var>s</var>)"
+    unit: "m/s"
+    digits: 2
+# The say is top at s = 0; else half at 1.0 m; else floor at 2.0 m; else fall. Every case states the two conditions
+# of the text under which the total stays the same: no drag, and no work from outside the ball and the Earth.
+say:
+  top:
+    en: "The ball is at rest at the top, {h} m above the level of zero. All {E} J is gravitational potential energy, and the kinetic energy is zero. With no drag, and no work from outside the ball and the Earth, the total stays at {E} J as the ball falls."
+    vi: "Quả bóng đứng yên ở trên cùng, cao {h} m so với mức không. Toàn bộ {E} J là thế năng trọng trường, và động năng bằng không. Khi không có lực cản và không có công từ bên ngoài quả bóng và Trái Đất, tổng năng lượng giữ nguyên {E} J."
+  half:
+    en: "Halfway down, {h} m above the level of zero, the gravitational potential energy and the kinetic energy are equal, {Ug} J each. The ball moves at {v} m/s. With no drag, and no work from outside the ball and the Earth, the total of the two stays at {E} J."
+    vi: "Ở nửa đường, cao {h} m so với mức không, thế năng trọng trường và động năng bằng nhau, mỗi dạng {Ug} J. Quả bóng chuyển động với tốc độ {v} m/s. Khi không có lực cản và không có công từ bên ngoài quả bóng và Trái Đất, tổng năng lượng giữ nguyên {E} J."
+  floor:
+    en: "At the floor, the level of zero, the gravitational potential energy is zero and all {E} J is kinetic energy. The ball lands at {v} m/s. With no drag, and no work from outside the ball and the Earth, the total stayed at {E} J all the way down."
+    vi: "Sát sàn, tại mức không, thế năng trọng trường bằng không và toàn bộ {E} J là động năng. Quả bóng chạm sàn với tốc độ {v} m/s. Khi không có lực cản và không có công từ bên ngoài quả bóng và Trái Đất, tổng năng lượng giữ nguyên {E} J."
+  fall:
+    en: "After a fall of {s} m, the ball is {h} m above the level of zero and moves at {v} m/s. It has {Ug} J of gravitational potential energy and {K} J of kinetic energy. With no drag, and no work from outside the ball and the Earth, the total of the two stays at {E} J."
+    vi: "Sau khi rơi {s} m, quả bóng cao {h} m so với mức không và chuyển động với tốc độ {v} m/s. Quả bóng có thế năng trọng trường {Ug} J và động năng {K} J. Khi không có lực cản và không có công từ bên ngoài quả bóng và Trái Đất, tổng năng lượng giữ nguyên {E} J."
+
+# The values, from python3 (~/physics3/s14/mb8/bar_vals.py): h = 2.0 m - s, U_g = m g h, K = m g s, the total m g (2.0 m)
+# and v = sqrt(2 g s), with m = 0.50 kg and g = 9.81 m/s^2.
+checks:
+  # the start values: halfway, the middle step of ex:kpe-drop, 4.905 J each
+  - in: {}
+    out: {h: 1, Ug: 4.905, K: 4.905, E: 9.81, v: 4.4294469180700204, say: half}
+  # at rest at the top: all 9.81 J in U_g
+  - in: {s: 0}
+    out: {h: 2, Ug: 9.81, K: 0, E: 9.81, v: 0, say: top}
+  # at the floor: all 9.81 J in K, and the speed of the example, 6.264 m/s
+  - in: {s: 2}
+    out: {h: 0, Ug: 0, K: 9.81, E: 9.81, v: 6.26418390534633, say: floor}
+  # one step from each end and from halfway
+  - in: {s: 0.1}
+    out: {h: 1.9, Ug: 9.3195, K: 0.49050000000000005, E: 9.81, v: 1.4007141035914503, say: fall}
+  - in: {s: 1.9}
+    out: {h: 0.10000000000000009, Ug: 0.49050000000000044, K: 9.3195, E: 9.81, v: 6.105571226347294, say: fall}
+  - in: {s: 0.9}
+    out: {h: 1.1, Ug: 5.395500000000001, K: 4.4145, E: 9.81, v: 4.2021423107743505, say: fall}
+  - in: {s: 1.1}
+    out: {h: 0.8999999999999999, Ug: 4.414499999999999, K: 5.395500000000001, E: 9.81, v: 4.6456431201718456, say: fall}
+  # a quarter and three quarters of the way down
+  - in: {s: 0.5}
+    out: {Ug: 7.3575, K: 2.4525, E: 9.81, v: 3.132091952673165, say: fall}
+  - in: {s: 1.5}
+    out: {Ug: 2.4525, K: 7.3575, E: 9.81, v: 5.424942396007538, say: fall}
+  - in: {s: 0.3}
+    out: {h: 1.7, Ug: 8.3385, K: 1.4715, v: 2.4261079942986874, say: fall}
+  - in: {s: 0.7}
+    out: {h: 1.3, Ug: 6.376500000000001, K: 3.4335, v: 3.7059411760037424, say: fall}
