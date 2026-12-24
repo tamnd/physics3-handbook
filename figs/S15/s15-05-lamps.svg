@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.44pt" height="106.34pt" viewBox="0 0 346.44 106.34">
 <!-- figure s15-05-lamps from figs/S15/s15-05-lamps.py, function lamps_fig; fig:pwr-lamps -->
-<metadata id="m3-figure">{"name": "s15-05-lamps", "source": "figs/S15/s15-05-lamps.py", "function": "lamps_fig", "labels": ["fig:pwr-lamps"], "sha256": "12b2a069e89656733c827d75efc89d9ca465d7f90d2064b4a479a5e3f7a301e5", "alt": "Two Sankey diagrams drawn as broad bands. (a) Filament lamp: a grey band 100 J wide enters from the left, marked electrical energy. A thin band of light, 8 J, runs straight on to an arrow head on the right, and a broad band of thermal energy, 92 J, bends down to an arrow head at the bottom. (b) LED lamp: the same band of 100 J splits into a band of light of 20 J, straight on, and a band of thermal energy of 80 J, bent down."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-lamps", "source": "figs/S15/s15-05-lamps.py", "function": "lamps_fig", "labels": ["fig:pwr-lamps"], "sha256": "28c38aee012258d3baf580a092d2f48341345b6f54db0e9eae723e8daeae6d91", "alt": "Two Sankey diagrams drawn as broad bands. (a) Filament lamp: a grey band 100 J wide enters from the left, marked electrical energy. A thin band of light, 8 J, runs straight on to an arrow head on the right, and a broad band of thermal energy, 92 J, bends down to an arrow head at the bottom. (b) LED lamp: the same band of 100 J splits into a band of light of 20 J, straight on, and a band of thermal energy of 80 J, bent down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -118,17 +118,17 @@
 <use xlink:href="#glyph-0-10" x="18.172" y="35.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="91.26" y="17.431"/>
-<use xlink:href="#glyph-0-5" x="93.613" y="17.431"/>
-<use xlink:href="#glyph-0-8" x="96.027" y="17.431"/>
-<use xlink:href="#glyph-0-11" x="100.483" y="17.431"/>
-<use xlink:href="#glyph-0-3" x="105.277" y="17.431"/>
+<use xlink:href="#glyph-0-1" x="93.007" y="17.431"/>
+<use xlink:href="#glyph-0-5" x="95.359" y="17.431"/>
+<use xlink:href="#glyph-0-8" x="97.774" y="17.431"/>
+<use xlink:href="#glyph-0-11" x="102.23" y="17.431"/>
+<use xlink:href="#glyph-0-3" x="107.024" y="17.431"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="91.26" y="26.231"/>
+<use xlink:href="#glyph-1-2" x="93.007" y="26.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="96.889" y="26.231"/>
+<use xlink:href="#glyph-0-10" x="98.636" y="26.231"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="100.754" y="72.592"/>
@@ -210,18 +210,18 @@
 <use xlink:href="#glyph-0-10" x="205.121" y="35.951"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="278.238" y="19.262"/>
-<use xlink:href="#glyph-0-5" x="280.59" y="19.262"/>
-<use xlink:href="#glyph-0-8" x="283.005" y="19.262"/>
-<use xlink:href="#glyph-0-11" x="287.461" y="19.262"/>
-<use xlink:href="#glyph-0-3" x="292.255" y="19.262"/>
+<use xlink:href="#glyph-0-1" x="279.984" y="19.262"/>
+<use xlink:href="#glyph-0-5" x="282.337" y="19.262"/>
+<use xlink:href="#glyph-0-8" x="284.752" y="19.262"/>
+<use xlink:href="#glyph-0-11" x="289.207" y="19.262"/>
+<use xlink:href="#glyph-0-3" x="294.001" y="19.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="278.238" y="28.062"/>
-<use xlink:href="#glyph-1-1" x="282.381" y="28.062"/>
+<use xlink:href="#glyph-1-4" x="279.984" y="28.062"/>
+<use xlink:href="#glyph-1-1" x="284.128" y="28.062"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="288.01" y="28.062"/>
+<use xlink:href="#glyph-0-10" x="289.757" y="28.062"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="285.872" y="72.592"/>

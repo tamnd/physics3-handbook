@@ -8,7 +8,7 @@ Touch a phone charger after an hour of charging, or the bonnet of a car after a 
 
 A machine takes in energy and gives it out again in other forms. An electric motor that lifts a load takes in energy from the electric supply. It gives the load gravitational potential energy, and that is the job you want done. It also warms its coils and its bearings, and that thermal energy spreads into the air. The first part is the *useful* energy, and the second part is *wasted*. Useful is a choice, though. The thermal energy of a lamp is wasted, but the thermal energy of a heater is the job.
 
-The **efficiency** $\eta$ (the Greek letter eta) of a machine is the useful energy that it gives out, divided by the energy that it takes in:
+We write the efficiency with the Greek letter eta, $\eta$. The **efficiency** of a machine is the useful energy out, divided by the energy in:
 $$ \eta = \frac{E_\text{out}}{E_\text{in}} . $$ {#eq:pwr-efficiency}
 
 Here $E_\text{out}$ is only the useful part of the energy that leaves. Both energies are in joules, so $\eta$ has no unit. You can write it as a decimal, such as 0.65, or as a percentage, 65 %.
@@ -38,7 +38,7 @@ and it gives out
 $$ P_\text{out} = \frac{E_\text{out}}{t} = \frac{\qty{196.2}{J}}{\qty{4.0}{s}} = \qty{49.05}{W} \approx \qty{49}{W} . $$
 Their ratio is $\eta = P_\text{out} / P_\text{in} = 0.654$ again, as @eq:pwr-efficiency-power says.
 
-Units: a kilogram times $\mathrm{m/s^2}$ times a metre is a joule, a joule divided by a joule has no unit, and a joule per second is a watt.
+Units: a kilogram times $\mathrm{m/s^2}$ times a metre is a joule. A joule divided by a joule has no unit, and a joule per second is a watt.
 
 Check: $\eta$ is less than 1, as it must be. A perfect motor, with $\eta = 1$, would need only \qty{196.2}{J}. A motor with the same efficiency that lifts the load more slowly takes in the same energy, but at a lower power.
 :::

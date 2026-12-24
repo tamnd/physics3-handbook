@@ -1,0 +1,5 @@
+# The labels of figs/S15/s15-05-bolt.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$K\;(\mathrm{kJ})$': '$K\;(\mathrm{kJ})$'
+'mean power': 'công suất trung bình'
+'A graph of kinetic energy K in kilojoules, from 0 to 8, against the time t after the push in seconds, from 0 to 10. Ten dots with error bars: the first at about 0.9 seconds and 1.6 kilojoules, the second at about 2.2 seconds and 4.7 kilojoules, then rising more slowly to about 7 kilojoules near 5 to 8 seconds, and about 6.7 kilojoules at 9 seconds. The error bars grow from very small at the first dot to about half a kilojoule. A dashed line runs from the origin to the first dot and is labelled mean power.': 'Đồ thị động năng K tính bằng kilôjun, từ 0 đến 8, theo thời gian t sau cú đạp xuất phát tính bằng giây, từ 0 đến 10. Mười chấm có thanh sai số: chấm đầu ở khoảng 0,9 giây và 1,6 kilôjun, chấm thứ hai ở khoảng 2,2 giây và 4,7 kilôjun, rồi tăng chậm hơn tới khoảng 7 kilôjun gần 5 đến 8 giây, và khoảng 6,7 kilôjun ở 9 giây. Các thanh sai số lớn dần từ rất nhỏ ở chấm đầu tới khoảng nửa kilôjun. Một đường nét đứt đi từ gốc tọa độ tới chấm đầu và được ghi là công suất trung bình.'

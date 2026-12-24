@@ -10,13 +10,13 @@ from _s15_05b import CH_COAL, CH_ETA, CH_WLINE, CH_WMO, CH_WST, MO_UG, sankey_ch
 from phb.figlib import figure
 
 S = 0.00133
-XS = (0.8, 1.95, 2.55)          # where the station, the lines and the motor split off their waste
+XS = (0.8, 1.9, 2.75)          # where the station, the lines and the motor split off their waste
 assert round(CH_COAL) == 752 and round(CH_WST) == 436 and f"{CH_WLINE:.1f}" == "15.8"
 assert round(CH_WMO) == 104 and round(MO_UG) == 196 and round(100 * CH_ETA) == 26
 
 ALT = ("A Sankey diagram drawn as broad bands. A band 752 J wide enters from the left, marked chemical energy of "
        "the coal. At the power station a band of 436 J bends down as thermal energy, and a narrower grey band of "
-       "electrical energy runs on. At the power lines a very thin band of 15.8 J bends down. At the motor a band "
+       "electrical energy runs on. At the power lines a thin band of 15.8 J bends down. At the motor a band "
        "of 104 J bends down. The rest, U_g = 196 J or 26 %, runs on to an arrow head on the right. The names of "
        "the three machines stand above the band where each one splits off its waste.")
 
@@ -24,7 +24,7 @@ ALT = ("A Sankey diagram drawn as broad bands. A band 752 J wide enters from the
 @figure("s15-05-chain", size=(5.0, 2.2), alt=ALT)
 def chain_fig(c):
     steps = [(XS[0], CH_WST, "elec", "Eth"), (XS[1], CH_WLINE, "elec", "Eth"), (XS[2], CH_WMO, "Ug", "Eth")]
-    tip, tips = sankey_chain(c, (0.0, 0.0), CH_COAL, steps, S, 3.2, 0.75, "chem")
+    tip, tips = sankey_chain(c, (0.0, 0.0), CH_COAL, steps, S, 3.35, 0.75, "chem")
     w = S * CH_COAL
     for x, words in zip(XS, ("power station", "power lines", "motor")):
         c.text((x, w + 0.06), words, pos="above")

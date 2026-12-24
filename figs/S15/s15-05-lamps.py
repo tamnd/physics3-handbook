@@ -23,8 +23,8 @@ def lamp(c, light):
     tip, (tth,) = sankey_chain(c, (0.0, 0.0), 100, [(0.55, 100 - light, "light", "Eth")], S, 1.15, 0.55, "elec")
     c.text((0.0, w + 0.08), "electrical energy", pos="above right")
     c.label((-0.08, w / 2), r"100\,\mathrm{J}", pos="left")
-    c.text((tip[0] + 0.06, tip[1] + 0.1), "light", pos="right")
-    c.label((tip[0] + 0.06, tip[1] - 0.1), rf"{light:.0f}\,\mathrm{{J}}", pos="right")
+    c.text((tip[0] + 0.1, tip[1] + 0.1), "light", pos="right")
+    c.label((tip[0] + 0.1, tip[1] - 0.1), rf"{light:.0f}\,\mathrm{{J}}", pos="right")
     c.text((tth[0] + 0.42, tth[1] + 0.2), "thermal energy", pos="right")
     c.label((tth[0] + 0.42, tth[1] + 0.0), rf"{100 - light:.0f}\,\mathrm{{J}}", pos="right")
 

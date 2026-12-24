@@ -1,0 +1,13 @@
+# The labels of figs/S15/s15-05-topspeed.py in Vietnamese.
+'(a)~at the top speed': '(a)~ở tốc độ tối đa'
+'(b)~power and top speed': '(b)~công suất và tốc độ tối đa'
+'$v$': '$v$'
+'$F$': '$F$'
+'$F_D$': '$F_D$'
+'$P = F v$': '$P = F v$'
+'$v\;(\mathrm{m/s})$': '$v\;(\mathrm{m/s})$'
+'$P\;(\mathrm{kW})$': '$P\;(\mathrm{kW})$'
+'$P = b v^3$': '$P = b v^3$'
+'$50\,\mathrm{kW},\ 50\,\mathrm{m/s}$': '$50\,\mathrm{kW};\ 50\,\mathrm{m/s}$'
+'$100\,\mathrm{kW},\ 63\,\mathrm{m/s}$': '$100\,\mathrm{kW};\ 63\,\mathrm{m/s}$'
+'Two panels. (a) A car on a level road facing right, with an open arrow v above it. A forward arrow F from the bottom of the car and a backward arrow F_D from its front have the same length, and a label reads P = F v. (b) A graph of the power P in kilowatts, from 0 to 150, against the top speed v in metres per second, from 0 to 70. A curve P = b v cubed rises slowly and then steeply. A dot at 50 kW and 50 m/s and a dot at 100 kW and 63 m/s have dashed lines down to the speed axis and across to the power axis.': 'Hai phần. (a) Một ô tô trên đường nằm ngang quay sang phải, với một mũi tên rỗng v phía trên. Một mũi tên F hướng về phía trước từ phần dưới ô tô và một mũi tên F_D hướng về phía sau từ đầu xe dài bằng nhau, và một nhãn ghi P = F v. (b) Đồ thị công suất P tính bằng kilôoát, từ 0 đến 150, theo tốc độ tối đa v tính bằng mét trên giây, từ 0 đến 70. Một đường cong P = b v mũ ba tăng chậm rồi tăng dốc. Một chấm ở 50 kW và 50 m/s và một chấm ở 100 kW và 63 m/s có các đường nét đứt xuống trục tốc độ và sang trục công suất.'

@@ -37,11 +37,11 @@ Use dry stairs with a handrail, and keep a hand near the rail. Walk or climb ste
 :::
 :::
 
-The steps of a flight do not always have the same height, which is why step 4 checks three of them. If they differ, measure the height of the whole flight from the floor to the top step in two or three parts, and add the parts.
+The steps of a flight do not always have the same height, which is why step 4 checks three of them. If they differ, measure the whole flight from the floor to the top step. Do it in two or three parts, and add the parts.
 
 ## Results
 
-The readings in this section are simulated: a computer made them to show what this lab gives. The model is a pupil of \qty{55.0}{kg} who climbs 16 steps, each \qty{0.170}{m} high. At a steady pace one climb takes \qty{8.0}{s}. Each simulated time differs from \qty{8.0}{s} by a random amount, with a typical size of \qty{0.25}{s}, for small changes of pace and of the timing by hand. The times are rounded to \qty{0.01}{s}. Your own readings will differ.
+The readings in this section are simulated: a computer made them to show what this lab gives. The model is a pupil of \qty{55.0}{kg} who climbs 16 steps, each \qty{0.170}{m} high. At a steady pace one climb takes \qty{8.0}{s}. Each simulated time differs from \qty{8.0}{s} by a random amount of typical size \qty{0.25}{s}. This stands for small changes of pace and of the timing by hand. The times are rounded to \qty{0.01}{s}. Your own readings will differ.
 
 @tbl:pwr-lab-times gives the five times, and the power of each climb from @eq:pwr-stairs.
 
@@ -58,7 +58,7 @@ The readings in this section are simulated: a computer made them to show what th
 ::: example ex:pwr-stairs-result (The power from five climbs)
 Find the power of the pupil from the five times of @tbl:pwr-lab-times, with its uncertainty.
 
-Inputs: $m = \qty{55.0}{kg}$; $N = 16$ steps, each \qty{0.170}{m} high; $g = \const{g}$.
+Inputs: $m = \qty{55.0}{kg}$; $g = \const{g}$; 16 steps, each \qty{0.170}{m} high.
 
 Estimate: the weight is about \qty{550}{N}, the height about \qty{2.7}{m} and the time about \qty{8}{s}. So $P \approx 550 \times 2.7 / 8 = \qty{186}{W}$, near \qty{190}{W}.
 
@@ -92,7 +92,7 @@ In the moving version of @fig:pwr-lab-plot, you set the pace of the climb, and t
 
 The time is the weak point of this lab. A hand on a stopwatch is late by a different amount at each start and each stop, and the pace itself changes a little. To make the result more sure, time a longer climb, such as two or three flights. The scatter of the hand stays about the same, so it becomes a smaller part of a longer time.
 
-The power of @eq:pwr-stairs leaves out some energy. At a steady walk up the stairs your speed is less than \qty{1}{m/s}, so your kinetic energy at the top is less than $\frac{1}{2} \times \qty{55.0}{kg} \times (\qty{1}{m/s})^2 = \qty{27.5}{J}$. That is under 2 % of \qty{1467.6}{J}, so it hardly changes the result. Your legs and arms also swing up and down at each step, and that energy is not in $m g \Delta h$ either.
+The power of @eq:pwr-stairs leaves out some energy. At a steady walk up the stairs your speed is less than \qty{1}{m/s}. So your kinetic energy at the top is less than $\frac{1}{2} \times \qty{55.0}{kg} \times (\qty{1}{m/s})^2 = \qty{27.5}{J}$. That is under 2 % of \qty{1467.6}{J}, so it hardly changes the result. Your legs and arms also swing up and down at each step, and that energy is not in $m g \Delta h$ either.
 
 The power of the lab is the useful power out of your muscles. Your body takes in far more. Muscles that climb turn about 20 % of the chemical energy of food into work (@tbl:pwr-efficiencies). So the body of the pupil uses about $\qty{183.45}{W} / 0.20 = \qty{917}{W}$ on the stairs, and most of it warms the body. @urone2022 gives \qty{685}{W} for the body of a person who climbs 116 steps a minute. The simulated pupil climbs 120 steps a minute, so the two values have the same size.
 
