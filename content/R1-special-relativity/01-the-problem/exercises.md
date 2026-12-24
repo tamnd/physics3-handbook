@@ -13,7 +13,7 @@ A pendulum \qty{0.50}{m} long hangs in the cabin of a plane. (a) Find its period
 :::
 
 ::: exercise exr:gal-earth-frame {level=2 kind=estimation}
-A laboratory on the Earth is not quite an inertial frame. (a) Find the acceleration of the Earth toward the Sun, from its speed of \qty{29.8}{km/s} and its distance $\const{au}$. (b) Find the acceleration of a point on the equator toward the axis of the Earth, which turns once in \qty{86164}{s} with a radius of $\const{R_E_mean}$. (c) Give both as fractions of $g$. Why can a lab on a table treat its frame as inertial?
+A laboratory on the Earth is not exactly an inertial frame. (a) Find the acceleration of the Earth toward the Sun, from its speed of \qty{29.8}{km/s} and its distance $\const{au}$. (b) Find the acceleration of a point on the equator toward the axis of the Earth, which turns once in \qty{86164}{s} with a radius of $\const{R_E_mean}$. (c) Give both as fractions of $g$. Why can a lab on a table treat its frame as inertial?
 :::
 
 ## The Galilean transformation
@@ -51,7 +51,7 @@ The four speeds of @fig:gal-maxwell are 310,740,000; 314,858,000; 298,000,000 an
 :::
 
 ::: figure fig:gal-exr-swimmer {fig=r1-01-exr-swimmer width=0.8}
-A river \qty{60}{m} wide flows to the right at \qty{0.75}{m/s}, for @exr:gal-swimmer. A swimmer at A swims at \qty{1.25}{m/s} relative to the water. Path (a) crosses straight to B and back; path (b) goes \qty{60}{m} upstream along the bank to C and back.
+A river \qty{60}{m} wide flows to the right at \qty{0.75}{m/s}, for @exr:gal-swimmer. A swimmer at A swims at \qty{1.25}{m/s} relative to the water. Path 1 crosses straight to B and back; path 2 goes \qty{60}{m} upstream along the bank to C and back.
 :::
 
 ::: exercise exr:gal-unequal-arms {level=3 kind=derivation}

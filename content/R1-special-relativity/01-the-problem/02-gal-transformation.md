@@ -94,7 +94,7 @@ $$
 and the momentum after is the same with $w_i$ in place of $u_i$. The two first terms are equal by the conservation in $S$. The two last terms are equal if the total mass is the same before and after the collision. So the momentum is conserved in $S'$ as well.
 :::
 
-The derivation used one more fact without saying so: the total mass does not change in a collision. Newton's mechanics takes that for granted. Chapter 9 shows that it is not quite true, and that the conservation of momentum, kept in every frame, is what forces the change. M1 used the same algebra for the frame of the centre of mass (@sec:centre-of-mass-frame).
+The derivation used one more fact without saying so: the total mass does not change in a collision. Newton's mechanics takes that for granted. Chapter 9 shows that it is not exactly true, and that the conservation of momentum, kept in every frame, is what forces the change. M1 used the same algebra for the frame of the centre of mass (@sec:centre-of-mass-frame).
 
 So mechanics passes its test. The Galilean transformation turns the laws of mechanics into themselves, and the principle of relativity of @def:gal-relativity holds. The next section asks whether the laws of light pass the same test.
 

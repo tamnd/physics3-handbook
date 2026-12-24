@@ -17,7 +17,7 @@ The two constants come from tables and coils. The constant $\varepsilon_0$ sets 
 Maxwell made the comparison in 1865 with the numbers of his time [@maxwell1865]. Weber and Kohlrausch had compared a charge measured by its force at rest with the same charge measured by the magnetic effect of its current. Their ratio gave a speed of 310,740,000 metres per second. Three measurements of the speed of light stood beside it: Fizeau's toothed wheel, Foucault's turning mirror and the aberration of the stars (@fig:gal-maxwell). Maxwell judged that the numbers "agree sufficiently well", and he concluded that light "is an electromagnetic disturbance in the form of waves" [@maxwell1865].
 
 ::: figure fig:gal-maxwell {fig=r1-01-maxwell-1865 width=0.9}
-The speeds that Maxwell compared in 1865 [@maxwell1865]. The top bar comes from measurements of charges and currents alone, by Weber and Kohlrausch. The other three are measurements of the speed of light: Fizeau's toothed wheel, Foucault's turning mirror and the aberration of starlight. The grey line is the modern value $c$. The four values spread by about 6 percent, and the electrical value falls among the optical ones.
+The speeds that Maxwell compared in 1865 [@maxwell1865]. The top row comes only from measurements of charges and currents, by Weber and Kohlrausch. The other three rows are measurements of the speed of light: Fizeau's toothed wheel, Foucault's turning mirror and the aberration of starlight. The grey line is the modern value $c$. The four values spread by about 6 percent, and the electrical value falls among the optical ones.
 :::
 
 ## The wave equation does not survive
@@ -86,7 +86,7 @@ In still air the round trip takes $2000/343 = \qty{5.831}{s}$. The wind adds \qt
 *Check.* The wind gains \qty{10}{m/s} on the way out and loses it on the way back, but the slow leg lasts longer, so the losses win. The fraction $8.5 \times 10^{-4}$ equals $(10/343)^2$: the effect depends on the square of the ratio of the speeds, not on the ratio itself. @sec:gal-ether-wind shows why.
 :::
 
-The echo carries a lesson. A person at the whistle, with only a clock, can find the wind from the round trip alone, without a weather vane. If light behaves as sound does, a person in a laboratory can find the motion of the laboratory through the frame of light in the same way.
+The echo carries a lesson. A person at the whistle, with only a clock, can find the wind from the round trip by itself, without a weather vane. If light behaves as sound does, a person in a laboratory can find the motion of the laboratory through the frame of light in the same way.
 
 ## The ether
 
