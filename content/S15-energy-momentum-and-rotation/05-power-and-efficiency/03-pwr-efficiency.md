@@ -2,11 +2,11 @@
 title: Efficiency
 ---
 
-Touch a phone charger after an hour of charging, or the bonnet of a car after a drive. Both are warm. The charger should fill the battery, and the engine should drive the car. But part of the energy went into thermal energy that nobody asked for. This section puts a number on the share of the energy that does the job.
+Touch a phone charger after an hour of charging, or the bonnet of a car after a drive, and both feel warm. The charger should fill the battery, and the engine should drive the car. But part of the energy went into thermal energy that nobody asked for. This section puts a number on the share of the energy that does the job.
 
 ## Useful energy and wasted energy
 
-A machine takes in energy and gives it out again in other forms. An electric motor that lifts a load takes in energy from the electric supply. It gives the load gravitational potential energy, and that is the job you want done. It also warms its coils and its bearings, and that thermal energy spreads into the air. The first part is the *useful* energy, and the second part is *wasted*. Useful is a choice, though. The thermal energy of a lamp is wasted, but the thermal energy of a heater is the job.
+A machine takes in energy and gives it out again in other forms. An electric motor that lifts a load takes in energy from the electric supply. It gives the load gravitational potential energy, and that is the job you want done. It also warms its coils and its bearings, and that thermal energy spreads into the air. The first part is the *useful* energy, and the second part is *wasted*. The job decides which part is useful: the thermal energy of a lamp is wasted, but a heater exists to give it.
 
 We write the efficiency with the Greek letter eta, $\eta$. The **efficiency** of a machine is the useful energy out, divided by the energy in:
 $$ \eta = \frac{E_\text{out}}{E_\text{in}} . $$ {#eq:pwr-efficiency}
@@ -66,7 +66,7 @@ The efficiencies of real machines spread over a wide range, @tbl:pwr-efficiencie
 The Sankey diagram of a petrol engine, for each \qty{100}{J} of chemical energy in its fuel. About \qty{30}{J} becomes work that drives the car, and about \qty{70}{J} becomes thermal energy of the engine, the exhaust gas and the cooling water.
 :::
 
-An old filament lamp of \qty{60}{W} gives out only about \qty{5}{W} as light. The other \qty{55}{W} warms the lamp and the room [@urone2022]. So its efficiency is $\qty{5}{W} / \qty{60}{W} = 0.083$, about 8 %. An LED lamp turns 15 % to 25 % of its power into light, and the rest warms the lamp [@doe2007]. So an LED lamp needs much less power for the same light, and it stays cool enough to touch. @fig:pwr-lamps compares the two lamps.
+An old filament lamp of \qty{60}{W} gives out only about \qty{5}{W} as light. The other \qty{55}{W} warms the lamp and the room [@urone2022]. So its efficiency is $\qty{5}{W} / \qty{60}{W} = 0.083$, about 8 %. An LED lamp turns 15 % to 25 % of its power into light, and the rest warms the lamp [@doe2007]. So an LED lamp needs much less power for the same light, and it stays cool enough to touch (@fig:pwr-lamps).
 
 ::: figure fig:pwr-lamps {fig=s15-05-lamps width=1}
 The Sankey diagrams of two lamps, for each \qty{100}{J} of electrical energy. (a) A filament lamp gives out about \qty{8}{J} as light, and the rest as thermal energy. (b) An LED lamp gives out about \qty{20}{J} as light, the middle of the range in @tbl:pwr-efficiencies.
@@ -76,7 +76,7 @@ Your muscles work like an engine that burns food. When you cycle or climb, they 
 
 ## A chain of machines
 
-The motor of @ex:pwr-motor runs on electricity, and the electricity comes from a power station. A coal power station turns about 42 % of the chemical energy of the coal into electrical energy [@urone2022]. The power lines then lose about 5 % of the electrical energy on the way, as thermal energy of the wires [@eia2023td]. So their efficiency is 0.95. Each machine in a chain passes on its share of the energy that it gets, so the efficiencies multiply:
+The motor of @ex:pwr-motor runs on electricity, and the electricity comes from a power station. A coal power station turns about 42 % of the chemical energy of the coal into electrical energy [@urone2022]. The power lines then lose about 5 % of the electrical energy as thermal energy of the wires, so their efficiency is 0.95 [@eia2023td]. Each machine in a chain passes on its share of the energy that it gets, so the efficiencies multiply:
 $$ \eta = \eta_1 \eta_2 \eta_3 . $$ {#eq:pwr-chain}
 
 ::: example ex:pwr-chain (From coal to a lifted load)
@@ -96,16 +96,16 @@ $$ E_\text{in} = \frac{E_\text{out}}{\eta} = \frac{\qty{196.2}{J}}{0.260946} = \
 
 Units: each $\eta$ has no unit, so $E_\text{in}$ is in joules, like $E_\text{out}$.
 
-Check: the four parts add up to $\qty{436.09}{J} + \qty{15.79}{J} + \qty{103.8}{J} + \qty{196.2}{J} = \qty{751.88}{J}$, so no energy is lost from the count. With $\eta_2 = 1$, the chain would have $0.42 \times 0.654 = 0.275$. A chain is never better than its worst machine.
+Check: the four parts add up to $\qty{436.09}{J} + \qty{15.79}{J} + \qty{103.8}{J} + \qty{196.2}{J} = \qty{751.88}{J}$, so no energy is lost from the count. Even with $\eta_2 = 1$, the chain would have only $0.42 \times 0.654 = 0.275$, less than its worst machine.
 :::
 
-@fig:pwr-chain draws the chain to scale. The band from the coal is wide, and most of it bends away at the power station. So the power station decides the efficiency of the chain, far more than the lines or the motor. In the moving version of @fig:pwr-chain, you set the efficiency of each machine, and the diagram and the total efficiency update.
+In @fig:pwr-chain, drawn to scale, the band from the coal is wide, and most of it bends away at the power station. So the power station decides the efficiency of the chain, far more than the lines or the motor. In the moving version of @fig:pwr-chain, you set the efficiency of each machine, and the diagram and the total efficiency update.
 
 ::: figure fig:pwr-chain {fig=s15-05-chain width=1 interactive=pwr-sankey}
 The Sankey diagram of the chain of @ex:pwr-chain, to scale. Of \qty{752}{J} of chemical energy in the coal, \qty{436}{J} is wasted at the power station, \qty{15.8}{J} in the power lines and \qty{104}{J} in the motor. The other \qty{196}{J}, 26 %, ends as $U_g$ of the load.
 :::
 
-The electrical power that a motor or a lamp takes in comes from the current and the voltage of the supply. S19 shows how to find it.
+S19 shows how to find the electrical power that a motor or a lamp takes in, from the current and the voltage of the supply.
 
 ::: check chk:pwr-efficiency
 1. A motor takes in \qty{500}{J} and gives out \qty{400}{J} of useful energy. Find its efficiency.

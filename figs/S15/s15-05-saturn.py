@@ -30,4 +30,4 @@ def saturn(c):
         f.point(t, p, color="ink", r=2.2)
     c.text(f(SV_POINTS[0][0] + 4, 4), "liftoff", pos="above right")
     c.text(f(SV_TC - 3, 60), "centre engine off", pos="left")
-    c.text(f(SV_TO + 3, 40), "outer engines off", pos="right")
+    c.text(f(SV_TO - 3, 12), "outer engines off", pos="left")
