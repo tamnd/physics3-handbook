@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.22] - 2026-12-24
+
 ### Added
 
 - T1 chapter 12, "Phase equilibria", part 2 (en, vi) (Part of #101) (#868), which completes the chapter. The line between ice and water: its slope of −13.465 MPa/K from the latent heat and the two densities, the bend down to ice III at −21.985 °C, and three stories put to the test, the skater, the glacier and the wire through a block of ice. A home lab boils hot water in a syringe (simulated readings, which give the latent heat as 2.31(2) MJ/kg), with the moving figure `phs-syringe`. Six misconceptions, and exercises with answers and solutions.
