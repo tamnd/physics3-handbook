@@ -1,0 +1,8 @@
+# The labels of figs/R1/r1-02-lab-offsets.py in Vietnamese.
+'(a)~the drift of the offset': '(a)~độ trôi của độ lệch'
+'(b)~the test with the button': '(b)~phép kiểm tra bằng nút bấm'
+'same cable both ways': 'cùng một cáp cho hai chiều'
+'lopsided link': 'đường truyền lệch'
+'$\text{press}$': '$\text{lần bấm}$'
+'$\text{difference}$': '$\text{hiệu}$'
+'Simulated readings, two graphs side by side. The first shows the offset of board B, after the first value is taken away, in microseconds from 0 to 14, against the time from 0 to 1 second. The dots lie on a straight line that rises by 12.4 microseconds in one second. The second shows the test at 8 presses of the button, in nanoseconds from minus 160 to 40. With the long cable both ways the filled dots lie within 8 nanoseconds of zero, inside a band of one count. With the lopsided link the open dots lie near minus 124 nanoseconds.': 'Số đọc mô phỏng, hai đồ thị cạnh nhau. Đồ thị thứ nhất cho độ lệch của bo B, sau khi trừ đi giá trị đầu tiên, tính bằng micrô giây từ 0 tới 14, theo thời gian từ 0 tới 1 giây. Các chấm nằm trên một đường thẳng tăng 12,4 micrô giây trong một giây. Đồ thị thứ hai cho phép kiểm tra ở 8 lần bấm nút, tính bằng nanô giây từ âm 160 tới 40. Khi dùng cáp dài cho cả hai chiều, các chấm đặc nằm trong khoảng 8 nanô giây quanh số không, bên trong một dải rộng một lần đếm. Với đường truyền lệch, các chấm rỗng nằm gần âm 124 nanô giây.'

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/02-the-two-postulates/solutions.md
-source_hash: "ff7ab83f"
+source_hash: "5d23bc92"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,19 @@ reviewed_by: ""
 2. Không. Độ trễ chỉ phụ thuộc vào chiều dài và tốc độ của tàu, và vào hệ quy chiếu dùng để chỉnh các đồng hồ. Việc chị đi bộ không làm thay đổi điều nào trong số đó.
 3. Quả pháo ở đầu mà tàu đang chạy tới, sớm hơn $400 \times 55{,}6/c^2 = \qty{0.247}{ps}$, với $\qty{200}{km/h} = \qty{55.6}{m/s}$.
 4. Không, trừ khi khoảng cách của chúng bằng nhau. Mỗi luồng sáng rời nguồn trước khi tới một khoảng thời gian $D/c$, và hai khoảng thời gian ấy khác nhau hàng nghìn năm. Đó là độ trễ của việc nhìn thấy, mà một mạng đồng hồ loại bỏ được. Mục này nói về hai hệ quy chiếu vẫn bất đồng sau khi đã hiệu chỉnh điều đó.
+:::
+
+::: answer chk:pst-light-clock
+1. Khi đứng yên là $0{,}60/c = \qty{2.0}{ns}$. Ở $0{,}6c$ thì $\gamma = 1{,}25$, nên nhịp là \qty{2.5}{ns}.
+2. $\sqrt{1 - 0{,}0784} = 0{,}96$, nên $\gamma = 1/0{,}96 = 1{,}04$.
+3. $\beta = 7700/c = 2{,}57 \times 10^{-5}$, nên $\gamma - 1 = \beta^2/2 = 3{,}3 \times 10^{-10}$. Trong \qty{86400}{s} các đồng hồ chậm đi $3{,}3 \times 10^{-10} \times 86\,400 = \qty{28}{\micro s}$.
+4. Không. Theo tiên đề thứ nhất, trong hệ quy chiếu của cô đồng hồ đứng yên và mỗi nhịp mất $T_0$.
+:::
+
+::: answer chk:pst-sync-lab
+1. Thời gian chờ cho B kịp ghi $t_2$ và nâng mức chân của nó. Thời gian ấy là $t_3 - t_2$, mà @eq:pst-ntp trừ đi, nên nó không có mặt trong độ lệch.
+2. Hai tinh thể không khóa vào nhau, nên các thời điểm thật rơi vào những chỗ ngẫu nhiên bên trong các lần đếm. Khi đó các sai số làm tròn là ngẫu nhiên, và chúng triệt tiêu nhau khi lấy trung bình trên nhiều cuộc trao đổi.
+3. $20 \times 10^{-6} \times \qty{1}{s} = \qty{20}{\micro s}$, tức $20\,000/8 = 2500$ lần đếm.
 :::
 
 ## Bài tập
@@ -138,4 +151,52 @@ Với quy tắc mới, đồng hồ B được chỉnh sao cho chuyến đi từ
 
 ::: solution exr:pst-equator
 (a) $v = 40\,074\,000/86\,164 = \qty{465}{m/s}$. (b) Mỗi đồng hồ được chỉnh theo quy tắc trong hệ quy chiếu của mặt đất. Trong hệ quy chiếu gắn với trục, nó trễ hơn đồng hồ bên cạnh ở phía tây $\ell v/c^2$ với khoảng cách $\ell$. Trên cả xích đạo các độ trễ cộng lại thành $Lv/c^2 = 4{,}0074 \times 10^{7} \times 465/c^2 = \qty{2.07e-7}{s}$, tức \qty{207}{ns}. (c) Chuỗi đồng hồ quay về đồng hồ đầu tiên, và đồng hồ cuối cùng lệch với nó \qty{207}{ns}. Trong một hệ quy chiếu quay, quy tắc không thể truyền đi trọn một vòng. Hệ định vị vệ tinh và việc so đồng hồ quanh Trái Đất phải hiệu chỉnh hiệu ứng Sagnac này [@ashby2003].
+:::
+
+::: answer exr:pst-clock-08
+(a) $\gamma = 1{,}67$; \qty{1.67}{ns}. (b) \qty{0.400}{m}; \qty{0.250}{m}. (c) $0{,}250/c = \qty{0.834}{ns}$, bằng nửa nhịp.
+:::
+
+::: solution exr:pst-clock-08
+(a) $\gamma = 1/\sqrt{1 - 0{,}64} = 1/0{,}6 = 1{,}67$. Nhịp khi đứng yên là $0{,}30/c = \qty{1.0007}{ns}$, nên theo @eq:pst-tick-moving trên sân ga nhịp là $1{,}0007/0{,}6 = \qty{1.67}{ns}$. (b) Trong một nhịp đồng hồ đi được $0{,}8c \times \qty{1.668}{ns} = \qty{0.400}{m}$. Mỗi cạnh xiên có chiều cao \qty{0.15}{m} và đáy \qty{0.200}{m}, nên dài $\sqrt{0{,}15^2 + 0{,}200^2} = \qty{0.250}{m}$. (c) Ánh sáng đi hết \qty{0.250}{m} trong $0{,}250/c = \qty{0.834}{ns}$, bằng nửa của \qty{1.668}{ns}.
+:::
+
+::: answer exr:pst-gamma-speeds
+(a) $0{,}140c$. (b) $0{,}866c$. (c) $0{,}995c$. (d) Tốc độ của câu (a).
+:::
+
+::: solution exr:pst-gamma-speeds
+Từ @eq:pst-gamma, $\beta = \sqrt{1 - 1/\gamma^2}$. (a) $\sqrt{1 - 1/1{,}0201} = 0{,}140$. (b) $\sqrt{1 - 1/4} = 0{,}866$. (c) $\sqrt{1 - 1/100} = 0{,}995$. (d) Với $\gamma = 1{,}01$, mỗi nhịp của đồng hồ chuyển động dài gấp $1{,}01$ lần, nên đồng hồ chậm đi khoảng một phần trăm.
+:::
+
+::: answer exr:pst-airliner
+(a) \qty{12.5}{ns}. (b) Không. (c) Có, nhưng không dư dả nhiều.
+:::
+
+::: solution exr:pst-airliner
+(a) $\beta = 250/c = 8{,}34 \times 10^{-7}$, nên $\gamma - 1 = \beta^2/2 = 3{,}48 \times 10^{-13}$. Trong \qty{36000}{s} đồng hồ trên máy bay chậm đi $3{,}48 \times 10^{-13} \times 36\,000 = \qty{1.25e-8}{s}$, tức \qty{12.5}{ns}. (b) Không. Hiệu ấy chưa tới hai lần đếm. Tệ hơn, tinh thể của hai bo có tần số khác nhau vài phần triệu. Trong \qty{10}{h}, chênh lệch ấy cộng lại thành một phần của giây. (c) Đồng hồ xêsi trôi khoảng $10^{-13} \times 36\,000 = \qty{3.6}{ns}$ trong cùng thời gian. Con số ấy nhỏ hơn \qty{12.5}{ns}, nên một cặp đồng hồ như thế có thể cho thấy hiệu ứng, nếu làm cẩn thận.
+:::
+
+::: answer exr:pst-clock-along
+(a) $L/(c - v) + L/(c + v) = \gamma^2 T_0$. (b) Hai đồng hồ đặt cạnh nhau không thể lệch dần nhau trong hệ quy chiếu này mà vẫn khớp nhau trong hệ khác. (c) $L/\gamma$.
+:::
+
+::: hint exr:pst-clock-along
+(a) Cộng thời gian đi và về, như với những con thuyền trên sông của Chương 1, và dùng $1/(1 - \beta^2) = \gamma^2$. (b) Hai đồng hồ nằm cạnh nhau trong toa tàu, nơi theo tiên đề thứ nhất cả hai đều có nhịp $T_0$. Số nhịp mà mỗi đồng hồ đã đếm, đọc khi chúng ở cạnh nhau, là như nhau với mọi hệ quy chiếu. (c) Chiều dài $L'$ cho $\gamma^2 (2L'/c)$, và đại lượng này phải bằng $\gamma (2L/c)$.
+:::
+
+::: answer exr:pst-lab-drift
+(a) $12{,}4$ phần triệu. (b) $5\,352\,498{,}5$ lần đếm. (c) Có, trong khoảng một lần đếm.
+:::
+
+::: solution exr:pst-lab-drift
+(a) Độ lệch tăng 775 lần đếm, tức $775 \times \qty{8}{ns} = \qty{6.2}{\micro s}$ trong \qty{0.50}{s}. Đó là độ trôi \qty{12.4}{\micro s} mỗi giây, nên hai tinh thể khác nhau $12{,}4$ phần triệu. (b) Trong \qty{0.80}{s} độ lệch tăng $775 \times 0{,}80/0{,}50 = 1240$ lần đếm, thành $5\,351\,258{,}5 + 1240 = 5\,352\,498{,}5$. (c) Lần bấm cho $5\,352\,499$, cách dự đoán nửa lần đếm. Quy tắc đã tìm ra độ lệch trong giới hạn độ phân giải của các bo.
+:::
+
+::: answer exr:pst-lab-cables
+(a) Chiều đi \qty{143.0}{ns}, chiều về \qty{252.7}{ns}. (b) \qty{197.8}{ns}. (c) \qty{54.9}{ns}, khoảng $6{,}9$ lần đếm, nhỏ quá.
+:::
+
+::: solution exr:pst-lab-cables
+(a) Chiều đi, $\qty{30}{m}/(0{,}70c) = \qty{143.0}{ns}$. Chiều về, $\qty{50}{m}/(0{,}66c) = \qty{252.7}{ns}$. (b) Quy tắc lấy nửa tổng, $(143{,}0 + 252{,}7)/2 = \qty{197.8}{ns}$. (c) Độ lệch bằng $t_2 - t_1$ trừ đi chuyến đi. Quy tắc trừ đi \qty{197.8}{ns} thay cho \qty{143.0}{ns}, nên độ lệch nó tìm được nhỏ quá \qty{54.9}{ns}, tức $54{,}9/8 = 6{,}9$ lần đếm. Như trong @exr:pst-ntp-path, sai số bằng nửa hiệu của hai chuyến đi.
 :::
