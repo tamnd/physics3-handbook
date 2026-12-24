@@ -1,0 +1,12 @@
+key: hirt2013
+type: article
+authors: [C. Hirt, S. Claessens, T. Fecher, M. Kuhn, R. Pail, M. Rexer]
+title: "New ultrahigh-resolution picture of Earth's gravity field"
+journal: Geophysical Research Letters
+volume: 40
+number: 16
+year: 2013
+pages: 4279-4283
+doi: 10.1002/grl.50838
+open: false
+note: The model GGMplus of the gravity of the Earth on a grid of 7.2 arc seconds, about 200 m, at 3 062 677 383 points of land and coast between 60° S and 60° N. F2 Chapter 13 takes from its Table 1 the range of the free-fall acceleration, 9.76392 to 9.81974 m/s², the radial component of the gravity disturbance, from -0.00456 to +0.00714 m/s² with a root mean square of 0.00048 m/s², and the range of the quasi-geoid heights, -99.26 to +86.60 m.

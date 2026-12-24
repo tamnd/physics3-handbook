@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-02-ex-spring.py in Vietnamese.
+'$x\;(\mathrm{m})$': '$x\;(\mathrm{m})$'
+'$F\;(\mathrm{N})$': '$F\;(\mathrm{N})$'
+'$F = k x$': '$F = k x$'
+'$1.0\,\mathrm{J}$': '$1{,}0\,\mathrm{J}$'
+'$3.0\,\mathrm{J}$': '$3{,}0\,\mathrm{J}$'
+'A graph of the pull F in newtons, from 0 to 40, against the extension x in metres, from 0 to 0.20. A straight line rises from the origin to 40 newtons at 0.20 metres, marked F = k x. Dashed lines mark 20 newtons at 0.10 metres, and 0.20 metres. The triangle under the line from 0 to 0.10 metres is shaded and marked 1.0 J. The trapezoid from 0.10 to 0.20 metres is shaded in a second colour and marked 3.0 J.': 'Đồ thị lực kéo F tính bằng niutơn, từ 0 đến 40, theo độ giãn x tính bằng mét, từ 0 đến 0,20. Một đường thẳng đi lên từ gốc tọa độ đến 40 niutơn ở 0,20 mét, ghi F = k x. Các đường nét đứt đánh dấu 20 niutơn ở 0,10 mét, và 0,20 mét. Tam giác dưới đường thẳng từ 0 đến 0,10 mét được tô màu và ghi 1,0 J. Hình thang từ 0,10 đến 0,20 mét được tô màu thứ hai và ghi 3,0 J.'

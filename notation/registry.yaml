@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the mass ratio $M/m_\mathrm{e}$'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the number of sorted outputs that a coverage interval holds, $pM$'
@@ -186,6 +189,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the order of a peak or a dip'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the coefficient of $\theta_0^2$ in the period of a pendulum, $1/16$ in theory'
@@ -281,6 +287,9 @@ symbols:
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the shift of a line of deuterium over the wavelength of hydrogen'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the part $(v - c)/c$'
   # E1 Electricity and Magnetism, chapter 3
   - latex: '\hat{\mathbf{n}}'
     macro: '\hat{\mathbf{n}}'
@@ -523,6 +532,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the contact angle, or the angle at the edge of a drop'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the angle of launch above the horizontal'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -614,6 +626,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the temperature'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the temperature'
@@ -666,6 +681,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmittance, and its values for s and p light'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the tension of the string, or the time of travel of light from a supernova'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -688,6 +706,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the displacement of the point where a force acts, or its size'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the base of a slope, along the level'
@@ -896,6 +917,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the work for each kilogram of a steady flow
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the velocity of a body after a collision'
   - latex: 't'
     meaning: time
     volume: E1
@@ -989,6 +1013,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the depth of the water in a cup
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the height of a shell of air of even density
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1012,6 +1039,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the mass of a body'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the mass of an insect, a drop, a fuel or a car'
@@ -1084,6 +1114,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the mass of the bucket and its water in the lab
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the air mass, the path through the air as a multiple of the path straight up
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1101,6 +1134,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the number of atoms per unit volume'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the rate of turning of Michelson''s mirror, in turns per second'
@@ -1188,6 +1224,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the slope of the line on log scales'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the refractive index
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1272,6 +1311,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the concentration of the sugar'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the speed of light'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1365,6 +1407,12 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the slope of the latent heat against the temperature'
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the wavelength'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the wavelength of light
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1416,6 +1464,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the amount per unit length, or the speed of the air'
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the velocity of a body'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1538,6 +1589,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the cross-section of the exciting collisions'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the wave number of a line, in inverse micrometres in the formula of Edlén'
@@ -1603,6 +1657,12 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the distance from the cathode to the grid'
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the length of a ramp or a board along it'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the length of a slope, along the slope'
@@ -1722,6 +1782,12 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the distance from the slits to the screen'
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'a length'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the distance from CERN to the detector of OPERA'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1738,6 +1804,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the mass of the atom'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the mass of the nucleus'
@@ -1876,6 +1945,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the time for a stirred cup to lose its spin
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the optical depth of the air straight up
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1903,6 +1975,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the normal gravity at a latitude and a height'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the surface tension'
@@ -1950,6 +2025,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the ratio of the heat capacities of the gas'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle from the Sun
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -2206,6 +2284,9 @@ symbols:
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the coverage probability of an interval'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the pressure of the vapour'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the pressure at the base of a column'
@@ -2328,6 +2409,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the number of phases in the phase rule'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power of a beam after it crosses the air, or the degree of polarisation
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2909,6 +2993,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the intercept of the line through the spacings'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the mass number'
@@ -2994,11 +3081,17 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the cross section of a neck
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle at the top of a prism
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the geodetic latitude'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the angle by which the returning light is turned'
@@ -3029,6 +3122,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the slope of the line through the spacings'
       - scope: B1/01-kicks-and-throws
         meaning: the spin parameter
       - scope: M2/07-travelling-waves
@@ -3547,6 +3643,12 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the length of a step of a random walk'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the acceleration of the masses'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power of the green line of a metamer
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -3624,6 +3726,12 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the speed of a plate or of a body in a fluid
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the velocity of one frame relative to another'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the speed of a projectile at launch, or the speed of a neutrino'
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -3689,6 +3797,12 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the height above the ellipsoid'
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the change of height of a body'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the heat transfer coefficient
@@ -3773,6 +3887,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the mean free path'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the distance between the rotating and the fixed mirror'
@@ -3902,6 +4019,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of a blur disc'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power of the red line of a metamer
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -4266,6 +4386,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the moles of electrons that go round for one mole of the reaction'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle of the Sun from the point overhead
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -4310,6 +4433,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the pluck point, as a fraction of the length of a string
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'a speed in units of $c$'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -4722,14 +4848,26 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the resistance of the load'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the radius of the Earth
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the reflectance; in the rings of Newton, the radius of the curved face of a lens'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the range of a projectile on level ground'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the distance along the path of the electron'
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the extension of a spring from its natural length'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the position on the photo from the centre of the calibration'
@@ -4803,6 +4941,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the angle of a ramp or a board to the level'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the fine-structure constant'
@@ -5012,6 +5153,12 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the tension of a rubber band'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the focal length of a lens'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the frequency of light
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -5247,6 +5394,10 @@ symbols:
   - latex: 'P(k)'
     meaning: 'the probability of $k$ events in one interval'
     volume: F2
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the share of the electrons that go the distance $x$ without a hit'
   - latex: '\bar{k}'
     meaning: 'the mean of a set of counts'
     volume: F2
@@ -6069,10 +6220,18 @@ symbols:
     macro: 'a_1'
     meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
     volume: A1
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the linear coefficient of the parabola through the dips'
   - latex: 'a_2'
     macro: 'a_2'
     meaning: 'the semi-major axis of the orbit of the second star of a binary around the centre of mass'
     volume: A1
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the quadratic coefficient of the parabola through the dips'
   - latex: 't_{14}'
     macro: 't_{14}'
     meaning: 'the time from the first to the fourth contact of an eclipse'
@@ -6404,6 +6563,48 @@ symbols:
     macro: '\sigma_\mathrm{fit}'
     meaning: 'the uncertainty of a wavelength from the fit'
     volume: Q1
+  # Q1 Modern Physics, chapter 9
+  - latex: '\Delta K'
+    macro: '\Delta K'
+    meaning: 'the kinetic energy given to the atom'
+    volume: Q1
+  - latex: 'E_\mathrm{x}'
+    macro: 'E_\mathrm{x}'
+    meaning: 'the excitation energy of the level that the collisions reach'
+    concept: excitation-energy
+    volume: Q1
+  - latex: 'K_\mathrm{th}'
+    macro: 'K_\mathrm{th}'
+    meaning: 'the threshold of an inelastic collision'
+    volume: Q1
+  - latex: 'V_\mathrm{a}'
+    macro: 'V_\mathrm{a}'
+    meaning: 'the accelerating voltage'
+    volume: Q1
+  - latex: '\phi_\mathrm{G}'
+    macro: '\phi_\mathrm{G}'
+    meaning: 'the work function of the grid'
+    volume: Q1
+  - latex: '\phi_\mathrm{K}'
+    macro: '\phi_\mathrm{K}'
+    meaning: 'the work function of the cathode'
+    volume: Q1
+  - latex: 'V_k'
+    macro: 'V_k'
+    meaning: 'the accelerating voltage of the peak or dip $k$'
+    volume: Q1
+  - latex: '\delta_k'
+    macro: '\delta_k'
+    meaning: 'the energy gained over one mean free path at the dip $k$'
+    volume: Q1
+  - latex: '\Delta V_k'
+    macro: '\Delta V_k'
+    meaning: 'the spacing of the dips $k - 1$ and $k$'
+    volume: Q1
+  - latex: '\Delta V_{1/2}'
+    macro: '\Delta V_{1/2}'
+    meaning: 'the value of the line through the spacings at $k = 1/2$'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -6607,6 +6808,10 @@ symbols:
     macro: 'P_\mathrm{s}'
     meaning: the potential of the emitter at which the current stops
     volume: Q1
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power scattered by a molecule
   - latex: 'V_\mathrm{c}'
     macro: 'V_\mathrm{c}'
     meaning: the contact potential of two metals
@@ -6850,6 +7055,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the ratio of lead-206 to lead-204 at the start'
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the constant term of the parabola through the dips'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -7096,6 +7304,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the density'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the acceleration of free fall'
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
@@ -7151,6 +7362,9 @@ symbols:
       # S14 chapter 13, Newton's laws at work
       - scope: S14/13-laws-at-work
         meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the two masses of an Atwood machine'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
@@ -7162,6 +7376,9 @@ symbols:
       # S14 chapter 13, Newton's laws at work
       - scope: S14/13-laws-at-work
         meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
+      # F1 chapter 12, Checking answers
+      - scope: F1/12-checking-answers
+        meaning: 'the two masses of an Atwood machine'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'
@@ -7464,6 +7681,10 @@ symbols:
     macro: '\delta_\mathrm{m}'
     meaning: 'the angle of minimum deviation of a prism'
     volume: E3
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the least angle by which a prism turns a ray
   # E3 Optics, chapter 2
   - latex: '\theta_\mathrm{c}'
     macro: '\theta_\mathrm{c}'
@@ -7475,6 +7696,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the contact angle
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the critical angle
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
@@ -8016,6 +8240,10 @@ symbols:
     macro: 'V_\mathrm{r}'
     meaning: 'the reduced molar volume, $V_\mathrm{m}/V_\mathrm{c}$'
     volume: T1
+    local:
+      # Q1 chapter 9, Levels seen in collisions
+      - scope: Q1/09-franck-hertz
+        meaning: 'the retarding voltage'
   - latex: 'F_\mathrm{c}'
     macro: 'F_\mathrm{c}'
     meaning: 'the Faraday constant, the charge of one mole of electrons'
@@ -8088,6 +8316,10 @@ symbols:
     macro: 'c_\mathrm{s}'
     meaning: 'the concentration at the layer'
     volume: F1
+    local:
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the speed of sound in air'
   - latex: '\eta_{1/2}'
     macro: '\eta_{1/2}'
     meaning: 'the value of $\eta$ at the level of one half'
@@ -8269,6 +8501,12 @@ symbols:
   - latex: 'u_\mathrm{r}'
     meaning: 'a relative standard uncertainty, $u/\lvert y \rvert$'
     volume: F2
+  - latex: '\gamma_0'
+    meaning: 'the normal gravity on the ellipsoid'
+    volume: F2
+  - latex: 'u_\mathrm{d}'
+    meaning: 'the standard uncertainty of normal gravity for the disturbance it leaves out'
+    volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
     macro: '\ell_\mathrm{c}'
@@ -8317,6 +8555,11 @@ symbols:
   - latex: '\Delta z'
     macro: '\Delta z'
     meaning: the dip of the surface of a stirred cup
+    volume: B1
+  # B1 chapter 10, Colour and light
+  - latex: 'P_0'
+    macro: 'P_0'
+    meaning: the power of a beam before it crosses the air
     volume: B1
   # E3 chapter 5, Polarization
   - latex: 'E_{0x}'
@@ -8376,6 +8619,19 @@ symbols:
   - latex: 'R_\mathrm{round}'
     meaning: 'the radius at which $h_\mathrm{max} = R$'
     volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 12
+  - latex: 'd_\mathrm{o}'
+    meaning: 'the distance of the object from a lens'
+    volume: F1
+  - latex: 'd_\mathrm{i}'
+    meaning: 'the distance of the image from a lens'
+    volume: F1
+  - latex: 't_c'
+    meaning: 'the time that light takes over $L$'
+    volume: F1
+  - latex: '\delta t'
+    meaning: 'the time by which the neutrinos arrive early'
+    volume: F1
   # E3 chapter 6, The Fresnel equations
   - latex: 'E_\parallel'
     macro: 'E_\parallel'
@@ -8409,6 +8665,10 @@ symbols:
     macro: "t'"
     meaning: 'the transmission coefficient for light that goes the other way'
     volume: E3
+    local:
+      # R1 Special Relativity
+      - scope: R1
+        meaning: "the time of an event in the frame $S'$"
   - latex: 'R_\mathrm{p}'
     macro: 'R_\mathrm{p}'
     meaning: 'the reflectance for p light'
@@ -8517,6 +8777,36 @@ symbols:
     meaning: 'the vertical component of the launch velocity'
     concept: launch-angle
     volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 2
+  - latex: 'W_f'
+    macro: 'W_f'
+    meaning: 'the work of kinetic friction on a body that slides'
+    volume: S15
+  - latex: 'W_\text{net}'
+    macro: 'W_\text{net}'
+    meaning: 'the net work: the sum of the works of all the forces on a body'
+    concept: net-work
+    volume: S15
+  - latex: 'F_{\text{net},\parallel}'
+    macro: 'F_{\text{net},\parallel}'
+    meaning: 'the component of the net force along the displacement'
+    volume: S15
+  - latex: 'W_g'
+    macro: 'W_g'
+    meaning: 'the work of gravity on a body'
+    volume: S15
+  - latex: 'F_\text{lift}'
+    macro: 'F_\text{lift}'
+    meaning: 'the reading of the scale for the bag hung straight down'
+    volume: S15
+  - latex: 'W_\text{lift}'
+    macro: 'W_\text{lift}'
+    meaning: 'the work to lift the bag straight up by $h$'
+    volume: S15
+  - latex: 'W_\text{board}'
+    macro: 'W_\text{board}'
+    meaning: 'the work to drag the bag up the board to the mark'
+    volume: S15
   - latex: 'f_2'
     macro: 'f_2'
     meaning: 'the frequency of a second tone, which beats with a tone at $f_1$'
@@ -8547,3 +8837,20 @@ symbols:
     macro: '\Delta s'
     meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
+  # R1 Special Relativity, chapter 1
+  - latex: "x'"
+    macro: "x'"
+    meaning: "the position of an event on the $x'$ axis of the frame $S'$"
+    volume: R1
+  - latex: "u'"
+    macro: "u'"
+    meaning: "the velocity of a body in the frame $S'$"
+    volume: R1
+  - latex: 't_\parallel'
+    macro: 't_\parallel'
+    meaning: 'the time of a round trip of light along the ether wind'
+    volume: R1
+  - latex: 't_\perp'
+    macro: 't_\perp'
+    meaning: 'the time of a round trip of light across the ether wind'
+    volume: R1
