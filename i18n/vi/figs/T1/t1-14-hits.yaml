@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-14-hits.py in Vietnamese.
+'molecules': 'phân tử'
+'(a)~one hit for each': '(a)~mỗi phân tử một va chạm'
+'(b)~eight hits for each': '(b)~mỗi phân tử tám va chạm'
+'Two bar charts of the number of molecules against the speed from 0 to 2.4. (a) After one hit for each molecule: a bar of 1046 at the starting speed 1 stands far above the others, which are below 320. (b) After eight hits: the bars rise from 24 to 393 near the speed 0.9 and fall to nothing near 2.4, and they follow a smooth curve.': 'Hai biểu đồ cột cho số phân tử theo tốc độ từ 0 tới 2,4. (a) Sau một va chạm cho mỗi phân tử: một cột 1046 ở tốc độ ban đầu 1 cao vượt hẳn các cột khác, đều dưới 320. (b) Sau tám va chạm: các cột lên từ 24 tới 393 gần tốc độ 0,9 rồi giảm về không gần 2,4, và chúng đi theo một đường cong trơn.'

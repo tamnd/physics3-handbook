@@ -6,4 +6,4 @@ publisher: NASA
 year: 1999
 url: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
 open: true
-note: The report of 10 November 1999 on the loss of the Mars Climate Orbiter on 23 September 1999. It found the root cause in a file of the ground software, Small Forces, that gave the impulse of the thruster firings in pound-force seconds where the interface called for newton seconds, a factor of 4.45. F1 Chapter 3 cites it as an error of units.
+note: The report of 10 November 1999 on the loss of the Mars Climate Orbiter on 23 September 1999. It found the root cause in a file of the ground software, Small Forces, that gave the impulse of the thruster firings in pound-force seconds where the interface called for newton seconds, a factor of 4.45. F1 Chapter 3 cites it as an error of units. F1 Chapter 12 takes from it the periapsis heights of pages 13 and 14 (226 km planned, 150 to 170 km and then 110 km predicted, 80 km the lowest survivable, 57 km found afterward) and the chain of the root cause of pages 6 and 16.

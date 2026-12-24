@@ -22,4 +22,4 @@ Chương 2 mở `float64` ra và cho thấy 16 chữ số của nó từ đâu �
 
 ## Các sách khác
 
-Donovan và Kernighan [@donovan2015] là cuốn sách chuẩn về Go. Chương 11 của sách nói về kiểm thử, bảng các trường hợp và độ phủ. Newman [@newman2013] dạy vật lí tính toán bằng Python và trình bày phần lớn các phương pháp của tập này với các chương trình mẫu; Chương 8 của ông tính từng bước các phương trình vi phân thường. Press và các đồng tác giả [@press2007] cho các phương pháp kèm mã và nhiều lời khuyên về khi nào chúng thất bại.
+Donovan và Kernighan [@donovan2015] là cuốn sách chuẩn về Go. Chương 11 của sách nói về kiểm thử, bảng các trường hợp và độ phủ. Newman [@newman2013] dạy vật lí tính toán bằng Python và trình bày phần lớn các phương pháp của tập này với các chương trình mẫu; Chương 8 của sách ấy tính từng bước các phương trình vi phân thường. Press và các đồng tác giả [@press2007] cho các phương pháp kèm mã và nhiều lời khuyên về khi nào chúng thất bại.

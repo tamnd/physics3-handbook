@@ -1,7 +1,7 @@
 ---
 title: Kiểm thử
 source: content/F5-computational-physics/01-go-for-physicists/04-gop-tests.md
-source_hash: "22f50f78"
+source_hash: "dbdf4103"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Bài học này mang tính tổng quát. Một phép kiểm thử một phương
 
 ## Nhiều trường hợp từ một bảng
 
-Một trường hợp có thể qua nhờ may mắn, như phiên bản B suýt nữa thì qua. Một phép kiểm thử theo bảng chạy cùng một phép kiểm tra trên một bảng các trường hợp:
+Một trường hợp có thể qua nhờ may mắn, như phiên bản B đã qua được dung sai $\Delta t$. Một phép kiểm thử theo bảng chạy cùng một phép kiểm tra trên một bảng các trường hợp:
 
 ```go file=examples/F5/fall/fall_test.go region=table
 func TestLandTable(t *testing.T) {
@@ -144,7 +144,7 @@ func TestConvert(t *testing.T) {
 }
 ```
 
-`Total` chỉ cộng các xung lượng kiểu `NewtonSecond`, nên phép kiểm thử phải đổi lần đốt trước. Phép kiểm thử ghim hệ số tới mọi chữ số của nó. Một lần sửa trong tương lai gõ 4.45 sẽ làm nó thất bại.
+`Total` chỉ cộng các xung lượng kiểu `NewtonSecond`, nên phép kiểm thử phải đổi lần đốt trước. Phép kiểm thử ghim hệ số tới mọi chữ số của nó. Sau này, nếu ai đó sửa mã và gõ `4.45` thay vào đó, phép kiểm thử sẽ thất bại.
 
 ## Một phép kiểm thử qua được có nghĩa là gì
 

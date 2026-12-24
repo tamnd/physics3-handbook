@@ -71,7 +71,7 @@ phbFigure("gop-euler-fall", (function () {
       }
       out.push('<circle class="dot-a" cx="' + f(X(m.T)) + '" cy="' + f(Y(0)) + '" r="3"/>');
       out.push('<circle class="dot" cx="' + f(X(m.tl)) + '" cy="' + f(Y(0)) + '" r="3"/>');
-      out.push(tx("lab", X(m.T) - 4, YB - 7, it("T"), "end"));
+      out.push(tx("lab", X(m.T) - 16, YB - 7, it("T"), "end"));
       out.push(tx("lab", X(m.tl) + 4, YB - 7, it("t") + sub("L"), "start"));
       out.push(ln("path", XR - 96, YT + 6, XR - 76, YT + 6), tx("lab", XR - 70, YT + 10, vi ? "chính xác" : "exact", "start"));
       out.push(ln("line", XR - 96, YT + 24, XR - 76, YT + 24),

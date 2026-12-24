@@ -1,7 +1,7 @@
 ---
 title: Go cho nhà vật lí
 source: content/F5-computational-physics/01-go-for-physicists/index.md
-source_hash: "a4c4d1a3"
+source_hash: "1518d9a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Độ cao của điểm gần Sao Hỏa nhất mà các nhà dẫn đường của tàu Mars Climate Orbiter dự tính, theo ngày trong tháng 9 năm 1999. Lần chỉnh quỹ đạo cuối cùng được lên kế hoạch vào ngày 8 tháng 9, cho độ cao 226 km. Trong tuần trước khi tới nơi vào ngày 23 tháng 9, các ước lượng nằm trong khoảng 150 đến 170 km, và một giờ trước khi tới nơi chúng giảm xuống khoảng 110 km. Một đường nét đứt đánh dấu 80 km, độ cao thấp nhất mà con tàu còn sống sót được. Điểm rỗng là độ cao tìm ra sau khi mất tàu: 57 km.
 :::
 
-Ngày 23 tháng 9 năm 1999, tàu Mars Climate Orbiter khởi động động cơ để đi vào quỹ đạo quanh Sao Hỏa. Bốn phút sau nó đi khuất sau hành tinh, sớm hơn dự đoán 49 giây, và không bao giờ liên lạc lại nữa. Sáu ngày sau, hội đồng điều tra tìm ra nguyên nhân [@mcomib1999]. Một chương trình dưới mặt đất ghi xung lượng của các lần đốt động cơ nhỏ theo pound-lực giây. Phần mềm dẫn đường lại đọc chính các số đó theo niutơn giây. Vì thế mỗi lần đốt bị coi là yếu hơn thực tế 4,45 lần. Qua chín tháng, các sai số nhỏ ấy làm lệch quỹ đạo. @fig:gop-opening cho thấy các ước lượng của điểm gần nhất khi chúng tụt dần về độ cao chết người.
+Ngày 23 tháng 9 năm 1999, tàu Mars Climate Orbiter khởi động động cơ để đi vào quỹ đạo quanh Sao Hỏa. Bốn phút sau nó đi khuất sau hành tinh, sớm hơn dự đoán 49 giây, và không bao giờ liên lạc lại nữa. Sáu ngày sau, người ta tìm ra nguyên nhân [@mcomib1999]. Một chương trình dưới mặt đất ghi xung lượng của các lần đốt động cơ nhỏ theo pound-lực giây. Phần mềm dẫn đường lại đọc chính các số đó theo niutơn giây. Vì thế mỗi lần đốt bị coi là yếu hơn thực tế 4,45 lần. Qua chín tháng, các sai số nhỏ ấy làm lệch quỹ đạo. @fig:gop-opening cho thấy các ước lượng của điểm gần nhất khi chúng tụt dần về độ cao chết người.
 
 Không định luật vật lí nào sai, và không con số nào bị gõ nhầm. Hai chương trình, mỗi cái làm đúng điều tác giả của nó muốn, lại bất đồng về một đơn vị. Không có gì trong chương trình này kiểm tra chương trình kia. Chương này nói về những thói quen bắt được các lỗi như thế trước khi chúng gây hại. Một mô hình trong chương trình cũng là một kiểu phép đo, và các con số của nó cần sự cẩn thận mà Tập F2 dành cho các số đọc. Mỗi con số nên đi kèm một phép kiểm thử sẽ thất bại nếu con số đó sai.
 

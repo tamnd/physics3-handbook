@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.36pt" height="121.97pt" viewBox="0 0 364.36 121.97">
 <!-- figure a1-11-exr-period from figs/A1/a1-11-exr-period.py, function trial; fig:hub-exr-period -->
-<metadata id="m3-figure">{"name": "a1-11-exr-period", "source": "figs/A1/a1-11-exr-period.py", "function": "trial", "labels": ["fig:hub-exr-period"], "sha256": "2775f3a48eee4c0bc1f05289c2f650536c7f38967166b0231d37f68fb4f7ec25", "sidecar": "655849d2df76a2a4fed8cfcb5170323d390ac3a826660b56b5beabdbbf62941c", "alt": "Three small graphs of the G magnitude of Z Lacertae, brighter upwards, against the phase from 0 to 1, for three trial periods. (a) 10.80 days and (b) 10.97 days: the dots scatter over the whole box with no clear pattern. (c) 10.886 days: the dots line up on one smooth wave, with a peak at phase 0 and a dip near phase 0.55."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-exr-period", "source": "figs/A1/a1-11-exr-period.py", "function": "trial", "labels": ["fig:hub-exr-period"], "sha256": "180dc5c269de328c95abca7c28784908cc47511b87e87e701603101a75182928", "sidecar": "655849d2df76a2a4fed8cfcb5170323d390ac3a826660b56b5beabdbbf62941c", "alt": "Three small graphs of the G magnitude of Z Lacertae, brighter upwards, against the phase from 0 to 1, for three trial periods. (a) 10.80 days and (b) 10.97 days: the dots scatter over the whole box with no clear pattern. (c) 10.886 days: the dots line up on one smooth wave, with a peak at phase 0 and a dip near phase 0.55."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

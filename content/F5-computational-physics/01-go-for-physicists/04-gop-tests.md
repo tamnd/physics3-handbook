@@ -61,7 +61,7 @@ The lesson is general. A test of a numerical method needs the size of the error 
 
 ## Many cases from one table
 
-One case can pass by luck, as version B nearly did. A table-driven test runs the same check over a table of cases:
+One case can pass by luck, as version B passed the tolerance $\Delta t$. A table-driven test runs the same check over a table of cases:
 
 ```go file=examples/F5/fall/fall_test.go region=table
 func TestLandTable(t *testing.T) {

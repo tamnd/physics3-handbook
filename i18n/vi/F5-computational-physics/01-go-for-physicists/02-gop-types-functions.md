@@ -126,7 +126,7 @@ Giả sử một lần đốt nhỏ của các động cơ cho xung lượng $J 
 Một xung lượng theo hai đơn vị. Thanh trên là một xung lượng 1 lbf s, dài tới 4,448 trên thang niutơn giây bên dưới và tới 1 trên thang pound-lực giây bên trên. Thanh dưới là thứ một chương trình vẽ ra khi nó đọc số 1 thành niutơn giây: một thanh 1 N s, bằng 0,225 xung lượng thật.
 :::
 
-Một kiểu định nghĩa là một hàng rào rẻ tiền, và nó không che được mọi trường hợp. Trình biên dịch không biết gì về mét, nên `NewtonSecond(3.0)` được chấp nhận dù 3.0 có nghĩa gì. Các kiểu canh giữ ranh giới giữa các phần của chương trình, nơi các con số được trao tay. Bên trong một hàm, các chú thích và các phép kiểm thử phải làm việc đó.
+Một kiểu định nghĩa là một hàng rào rẻ tiền, và nó không che được mọi trường hợp. Trình biên dịch không biết gì về mét, nên `NewtonSecond(3.0)` được chấp nhận dù `3.0` có nghĩa gì. Các kiểu canh giữ ranh giới giữa các phần của chương trình, nơi các con số được trao tay. Bên trong một hàm, các chú thích và các phép kiểm thử phải làm việc đó.
 
 ::: check chk:gop-types
 1. Tính bằng tay theo @eq:gop-euler cho $h = 20$ m và $\Delta t = 0{,}5$ s. Cho $y_n$ và $v_n$ với $n = 0$ tới 3, và kiểm tra $y_3$ với @eq:gop-euler-path.

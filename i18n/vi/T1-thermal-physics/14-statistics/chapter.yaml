@@ -1,0 +1,11 @@
+source: content/T1-thermal-physics/14-statistics/chapter.yaml
+source_hash: "9c5825b3"
+translator: agent
+reviewed_by: ""
+title: Bước đầu với thống kê
+budget: 32
+concepts: [microstate, macrostate, multiplicity, boltzmann-entropy, maxwell-boltzmann-distribution]
+figures: [t1-14-opening, t1-14-predict, t1-14-four-coins, t1-14-macrostates, t1-14-einstein-ten, t1-14-two-solids, t1-14-slopes, t1-14-hits, t1-14-shell, t1-14-temperatures, t1-14-tail, t1-14-exr-gases, t1-14-selector, t1-14-beam-law, t1-14-miller-kusch, t1-14-lab-setup, t1-14-lab-readings, t1-14-one-molecule]
+sims: []
+data: [miller-kusch-1955]
+sources: [maxwell1860, boltzmann1877, einstein1907, planck1901, williams2017moon, chase1998, schroeder2000, blundell2010, miller1955, grandinetti2025, stern1920, toennies2011]

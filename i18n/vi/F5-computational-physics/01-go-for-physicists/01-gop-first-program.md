@@ -39,7 +39,7 @@ func main() {
 
 Lưu nó thành `drop.go` và gõ `go run drop.go`. Chương trình in ra `time 2.020 s, speed 19.81 m/s`.
 
-Mỗi dòng có một việc. Một chương trình chạy được bắt đầu trong gói `main`, tại hàm `main`. Dòng `import` đưa vào hai gói của thư viện chuẩn: `fmt` cho đầu ra có định dạng và `math` cho căn bậc hai. Dấu `:=` khai báo một biến mới và gán cho nó kiểu của giá trị bên phải. Giá trị `20.0` có dấu chấm thập phân, nên `h` là một `float64`, một số có khoảng 16 chữ số có nghĩa (Chương 2 xem bên trong nó). Động từ `%.3f` của `Printf` in một số với ba chữ số sau dấu chấm, và `\n` kết thúc dòng.
+Mỗi dòng có một việc. Một chương trình chạy được bắt đầu trong gói `main`, tại hàm `main`. Dòng `import` đưa vào hai gói của thư viện chuẩn: `fmt` cho đầu ra có định dạng và `math` cho căn bậc hai. Dấu `:=` khai báo một biến mới và gán cho nó kiểu của giá trị bên phải. Giá trị `20.0` có dấu chấm thập phân, nên `h` là một `float64`, một số có khoảng 16 chữ số có nghĩa (Chương 2 xem bên trong nó). Mã định dạng `%.3f` của `Printf` in một số với ba chữ số sau dấu chấm, và `\n` kết thúc dòng.
 
 Chương trình giữ mọi chữ số của `t` và `v` và chỉ làm tròn khi in chúng. Đó là quy tắc không làm tròn các kết quả trung gian, mà Tập F2 nêu cho mọi phép tính. Ở đây quy tắc ấy không tốn gì, vì `float64` mang mọi chữ số ta có thể cần.
 
