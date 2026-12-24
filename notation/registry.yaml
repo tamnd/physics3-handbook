@@ -269,6 +269,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the number of steps of equal temperament from A4
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the number of reflections inside a drop
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -833,6 +836,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the distance between two slits; the thickness of a film'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the distance of the card from the centre of the glass
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1831,6 +1837,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the distance from the slits to the screen'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the greatest distance from which the eye can tell the pixels apart
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the length of the drum'
@@ -2197,6 +2206,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the slope of the pitch against the square root of the tension
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the distance of the red edge of the bow from the middle of the slot
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the surplus of heads over one half'
@@ -3195,6 +3207,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the polar angle around the nucleus'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle of the rainbow ray from the direction back toward the light
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the angle by which a groove winds around the drum'
@@ -3790,6 +3805,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the second quantity of a power law'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the second of the two numbers that place a colour on the chart of the CIE
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -3993,6 +4011,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the height of the slit above the mirror of Lloyd'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the height of the Sun above the horizon
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -4055,6 +4076,10 @@ symbols:
     macro: 's_0'
     meaning: the amplitude of the displacement in a longitudinal wave
     volume: M2
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the value of s at d = 0
   - latex: '\mathcal{R}'
     macro: '\mathcal{R}'
     meaning: the reflection coefficient of a join
@@ -4131,7 +4156,7 @@ symbols:
         meaning: 'the diameter of a blur disc'
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
-        meaning: the power of the red line of a metamer
+        meaning: the power of the red line of a metamer, or the height at which a ray meets a drop, as a fraction of the radius
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -5061,6 +5086,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: how far the plug is pushed in
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the first of the two numbers that place a colour on the chart of the CIE
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'a quantum of energy in units of $k_\mathrm{B}T$'
@@ -7159,6 +7187,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the diffusion coefficient'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle through which a ray turns in a drop
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -7774,10 +7805,18 @@ symbols:
     macro: '\theta_\mathrm{i}'
     meaning: 'the angle of incidence, from the normal'
     volume: E3
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle at which a ray meets a drop, from the normal
   - latex: '\theta_\mathrm{r}'
     macro: '\theta_\mathrm{r}'
     meaning: 'the angle of reflection, from the normal'
     volume: E3
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle of the ray inside a drop, from the normal
   - latex: '\hat{\mathbf{u}}'''
     macro: '\hat{\mathbf{u}}'''
     meaning: 'the direction of the reflected ray'
