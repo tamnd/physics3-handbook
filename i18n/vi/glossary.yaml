@@ -5788,3 +5788,19 @@ entries:
     home: F4
     source: university textbooks
     note: an upper bound on the lowest frequency from a guessed shape
+  # F5, chapter 1
+  - en: time step
+    vi: bước thời gian
+    home: F5
+    source: university textbooks
+    note: the interval by which a numerical method moves a model forward in time, Delta t
+  - en: unit test
+    vi: kiểm thử đơn vị
+    home: F5
+    source: translation of the English term
+    note: a check of one small part of a program against an answer known from outside the code; kiểm thử as in software testing
+  - en: convergence test
+    vi: kiểm thử hội tụ
+    home: F5
+    source: translation of the English term
+    note: a check that the error of a model falls at the rate of the order of its method when the step is halved

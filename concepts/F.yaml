@@ -1256,3 +1256,26 @@
     en: Fermat's principle
   home: F4/13-variations
   prerequisites: [stationary-path]
+
+# F5 Computational Physics
+# The numerical methods of F5 (Euler's method, the order of a method, Runge-Kutta, the fast Fourier transform) have their
+# homes in Math 3.0 and are not registered here; the text names them as math3:C1. These are the ideas of computing
+# physics with care. Each home is a section once the chapter is written (docs/plan/volumes/F5.md).
+- id: time-step
+  term:
+    en: time step
+    vi: bước thời gian
+  home: F5/01-go-for-physicists/02-gop-types-functions
+  prerequisites: []
+- id: unit-test
+  term:
+    en: unit test
+    vi: kiểm thử đơn vị
+  home: F5/01-go-for-physicists/04-gop-tests
+  prerequisites: []
+- id: convergence-test
+  term:
+    en: convergence test
+    vi: kiểm thử hội tụ
+  home: F5/01-go-for-physicists/04-gop-tests
+  prerequisites: [time-step, unit-test]

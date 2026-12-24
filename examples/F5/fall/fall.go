@@ -45,11 +45,14 @@ type State struct {
 	T, Y, V float64
 }
 
+// region errors
 // The errors of Path.
 var (
 	ErrStep   = errors.New("fall: the time step must be positive")
 	ErrHeight = errors.New("fall: the height must not be negative")
 )
+
+// endregion
 
 // region path
 // Path returns the Euler states from the drop to the first state
