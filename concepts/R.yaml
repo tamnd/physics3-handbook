@@ -5,14 +5,34 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # R1 Special Relativity
+- id: principle-of-relativity
+  term:
+    en: principle of relativity
+    vi: nguyên lí tương đối
+  home: R1/01-the-problem/01-gal-relativity
+  prerequisites: [inertial-frame]
+- id: ether
+  term:
+    en: ether
+    vi: ête
+  home: R1/01-the-problem/03-gal-light-speed
+  prerequisites: [electromagnetic-wave, speed-of-light]
+- id: ether-wind
+  term:
+    en: ether wind
+    vi: gió ête
+  home: R1/01-the-problem/04-gal-ether-wind
+  prerequisites: [ether, relative-velocity]
 - id: time-dilation
   term:
     en: time dilation
+    vi: sự giãn thời gian
   home: R1/03-time-dilation-and-length-contraction
   prerequisites: []
 - id: length-contraction
   term:
     en: length contraction
+    vi: sự co độ dài
   home: R1/03-time-dilation-and-length-contraction
   prerequisites: [time-dilation]
 - id: lorentz-transformation

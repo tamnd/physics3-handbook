@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.85pt" height="185.78pt" viewBox="0 0 325.85 185.78">
 <!-- figure b1-10-cones from figs/B1/b1-10-cones.py, function cones; fig:col-cones -->
-<metadata id="m3-figure">{"name": "b1-10-cones", "source": "figs/B1/b1-10-cones.py", "function": "cones", "labels": ["fig:col-cones"], "sha256": "031b0f0372d7cd3ef6e3be889771f5e1062047dadf3980372851f64f4a442d68", "alt": "A graph of relative sensitivity, from 0 to 1, against the wavelength from 380 to 750 nanometres. Three hump-shaped curves. The dashed curve labelled S peaks at 1 near 445 and falls to almost zero by 550. The curve labelled M peaks near 545, and the curve labelled L peaks near 570. The M and L curves are broad and overlap over most of the range; L stays higher toward the red end, and at 700 nanometres L is still a little above zero while M is near zero."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-cones", "source": "figs/B1/b1-10-cones.py", "function": "cones", "labels": ["fig:col-cones"], "sha256": "d79376ac0b0de68df09a6bc5636f4c3de2eab2132da0e122fcef7461f7f1dc7a", "alt": "A graph of relative sensitivity, from 0 to 1, against the wavelength from 380 to 750 nanometres. Three hump-shaped curves. The dashed curve labelled S peaks at 1 near 445 and falls to almost zero by 550. The curve labelled M peaks near 545, and the curve labelled L peaks near 570. The M and L curves are broad and overlap over most of the range; L stays higher toward the red end, and at 700 nanometres L is still a little above zero while M is near zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

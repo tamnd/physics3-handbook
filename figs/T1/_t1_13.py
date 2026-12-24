@@ -105,3 +105,32 @@ def arc(x, y, r, a0, a1, n=24):
     """Points on a circle about (x, y) from the angle a0 to a1, in degrees."""
     return [(x + r * math.cos(math.radians(a0 + (a1 - a0) * k / n)),
              y + r * math.sin(math.radians(a0 + (a1 - a0) * k / n))) for k in range(n + 1)]
+
+
+class Isobars:
+    """Nitrogen on 21 isobars from 0.1 to 40 MPa: h(p, t) in kJ/mol and t_of(p, h) in K, by straight lines in the table.
+
+    ends(p) gives the temperatures at which the Joule-Thomson coefficient is zero at the pressure p.
+    """
+
+    def __init__(self):
+        self.p = {}
+        for r in rows(NIST, "nitrogen-isobars"):
+            self.p.setdefault(r["p_MPa"], []).append((r["T_K"], r["H_kJ_mol"], r["mu_K_MPa"]))
+        for v in self.p.values():
+            v.sort()
+
+    def h(self, p, t):
+        v = self.p[p]
+        a, b = next((a, b) for a, b in zip(v, v[1:], strict=False) if a[0] <= t <= b[0] and b[0] > a[0])
+        return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0])
+
+    def t_of(self, p, h):
+        for a, b in zip(self.p[p], self.p[p][1:], strict=False):
+            if a[1] <= h <= b[1] and b[1] > a[1]:
+                return a[0] + (b[0] - a[0]) * (h - a[1]) / (b[1] - a[1])
+        return None
+
+    def ends(self, p):
+        v = [q for q in self.p[p] if isinstance(q[2], float)]
+        return [a[0] + (b[0] - a[0]) * a[2] / (a[2] - b[2]) for a, b in zip(v, v[1:], strict=False) if a[2] * b[2] < 0]

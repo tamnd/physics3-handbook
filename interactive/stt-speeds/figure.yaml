@@ -1,0 +1,56 @@
+# T1, chapter 14, fig:stt-hits. The speeds of 2000 molecules in a computer after a number of hits for each one that the
+# reader sets, from two different starts. The checks repeat the still figure: 1046 molecules in the highest bar after one
+# hit for each molecule, and 393 after eight.
+inputs:
+  - key: h
+    label:
+      en: "Hits for each molecule, on average"
+      vi: "Số va chạm trung bình của mỗi phân tử"
+    min: 0
+    max: 12
+    step: 0.25
+    start: 0
+  - key: w
+    label:
+      en: "Start: 1 all with one speed, 2 every second one at rest"
+      vi: "Lúc đầu: 1 tất cả cùng tốc độ, 2 cứ hai phân tử thì một đứng yên"
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: top
+    label:
+      en: "Molecules in the highest bar"
+      vi: "Số phân tử trong cột cao nhất"
+    unit: ""
+    digits: 0
+  - key: mean
+    label:
+      en: "Mean speed, in units of the rms speed (the law gives 0.921)"
+      vi: "Tốc độ trung bình, theo tốc độ căn quân phương (định luật cho 0,921)"
+    unit: ""
+    digits: 3
+  - key: miss
+    label:
+      en: "Share of the molecules in a wrong bar"
+      vi: "Phần phân tử nằm sai cột"
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "Nobody has been hit yet. Move the slider and let them collide."
+    vi: "Chưa phân tử nào bị va chạm. Hãy kéo thanh trượt để chúng va vào nhau."
+  way:
+    en: "The start is still to be seen, but it fades with every hit. Some molecules are fast already, and some are nearly at rest."
+    vi: "Vẫn còn thấy dấu vết lúc đầu, nhưng nó mờ đi sau mỗi va chạm. Có phân tử đã nhanh, có phân tử gần như đứng yên."
+  law:
+    en: "The bars follow the curve, and they keep to it whatever the start was. Only the small jumps of chance are left."
+    vi: "Các cột đi theo đường cong và giữ như thế, bất kể lúc đầu ra sao. Chỉ còn những dao động nhỏ do ngẫu nhiên."
+checks:
+  - in: {}
+    out: {top: 2000, mean: 1, say: start}
+  - in: {h: 1}
+    out: {top: 1046, say: way}
+  - in: {h: 8}
+    out: {top: 393, say: law}

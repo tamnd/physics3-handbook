@@ -1,0 +1,72 @@
+# A1, chapter 11, fig:hub-raisin. Raisin bread as a model of the Hubble law, as the still program
+# figs/A1/a1-11-raisin.py: five raisins A to E, 1 cm apart at the start, in a loaf in which every length grows by half
+# in one hour, at a steady rate. The reader sets the time and the raisin that looks. Each raisin moves away from the
+# chosen one at 0.5 cm/h for each centimetre between them at the start, so at any time v = H d with the same H for all
+# raisins and all observers, H = 0.5/(1 + 0.5 t) per hour. At the start, t = 0 seen from A, the speeds are those of
+# sec:hub-hubble-law: 0.5 cm/h at 1 cm and 2 cm/h at 4 cm, with H = 0.5 per hour.
+inputs:
+  - key: t
+    label:
+      en: "Time <var>t</var> (h)"
+      vi: "Thời gian <var>t</var> (h)"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 0
+  - key: home
+    label:
+      en: "The raisin that looks: 1 to 5 are A to E"
+      vi: "Hạt nho khô quan sát: 1 đến 5 là A đến E"
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: gap
+    label:
+      en: "Space between neighbours"
+      vi: "Khoảng cách giữa hai hạt kề nhau"
+    unit: "cm"
+    digits: 2
+  - key: dfar
+    label:
+      en: "Distance of the farthest raisin, <var>d</var>"
+      vi: "Khoảng cách tới hạt xa nhất, <var>d</var>"
+    unit: "cm"
+    digits: 2
+  - key: vfar
+    label:
+      en: "Its speed away, <var>v</var>"
+      vi: "Tốc độ ra xa của hạt đó, <var>v</var>"
+    unit: "cm/h"
+    digits: 2
+  - key: H
+    label:
+      en: "<var>H</var> = <var>v</var>/<var>d</var> at the time <var>t</var>, the same for every raisin"
+      vi: "<var>H</var> = <var>v</var>/<var>d</var> tại thời điểm <var>t</var>, như nhau với mọi hạt"
+    unit: "h<sup>−1</sup>"
+    digits: 3
+say:
+  start:
+    en: "At the start the raisins are 1 cm apart. Seen from {home}, each raisin moves away at 0.5 cm/h for each centimetre of distance: v = H d with H = 0.5 per hour."
+    vi: "Lúc đầu các hạt nho khô cách nhau 1 cm. Nhìn từ {home}, mỗi hạt ra xa với tốc độ 0,5 cm/h cho mỗi xentimét khoảng cách: v = H d với H = 0,5 trên giờ."
+  later:
+    en: "After {t_en} h the raisins are {gap_en} cm apart. Seen from {home}, the speeds still grow in step with the distance, v = H d, with H = {H} per hour for every raisin. The speeds stay the same and the distances grow, so H falls with time."
+    vi: "Sau {t_vi} h các hạt nho khô cách nhau {gap_vi} cm. Nhìn từ {home}, tốc độ vẫn tăng theo tỉ lệ với khoảng cách, v = H d, với H = {H} trên giờ cho mọi hạt. Tốc độ giữ nguyên còn khoảng cách tăng, nên H giảm theo thời gian."
+checks:
+  # The start, sec:hub-hubble-law: seen from A, a raisin 1 cm away moves at 0.5 cm/h and one 4 cm away at 2 cm/h,
+  # with H = 0.5 per hour.
+  - in: {}
+    out: {vB: 0.5, vC: 1, vD: 1.5, vE: 2, dB: 1, dE: 4, H: 0.5, dfar: 4, vfar: 2, say: start}
+  # fig:hub-raisin (b): one hour later every length has grown by half; the speeds of the hour are those of the start.
+  - in: {t: 1}
+    out: {gap: 1.5, dB: 1.5, dE: 6, vB: 0.5, vE: 2, H: 0.3333333333333333, gap_en: "1.50", gap_vi: "1,50", say: later}
+  # fig:hub-raisin (c): seen from C, B and D move away at 0.5 cm/h and A and E at 1 cm/h, the same law.
+  - in: {t: 1, home: 3}
+    out: {vA: -1, vB: -0.5, vC: 0, vD: 0.5, vE: 1, dA: -3, dE: 3, H: 0.3333333333333333, home: "C"}
+  # Check yourself, question 4: 3 cm from you at 1.5 cm/h; the law v = H d with H = 0.5 per hour at the start.
+  - in: {home: 1}
+    out: {dD: 3, vD: 1.5}
+  # After two hours every length has doubled, and H has halved.
+  - in: {t: 2, home: 5}
+    out: {gap: 2, dA: -8, vA: -2, H: 0.25, dfar: 8, vfar: 2, t_en: "2", say: later}

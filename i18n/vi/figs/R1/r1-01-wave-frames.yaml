@@ -1,0 +1,4 @@
+# The labels of figs/R1/r1-01-wave-frames.py in Vietnamese.
+'(a)~in $S$': '(a)~trong $S$'
+'(b)~in $S''$, at $v = 0.3c$': '(b)~trong $S''$, với $v = 0{,}3c$'
+'Two graphs of the electric field of a short pulse against position, each at three times, zero, delta t and two delta t. In the first, in the frame S, the three humps stand at equal steps of c delta t. In the second, in a frame S prime moving after the pulse at 0.3 c, the humps stand at shorter equal steps of c minus v times delta t.': 'Hai đồ thị điện trường của một xung ngắn theo vị trí, mỗi đồ thị tại ba thời điểm, không, đenta t và hai đenta t. Ở đồ thị thứ nhất, trong hệ S, ba bướu đứng cách nhau những bước bằng nhau c đenta t. Ở đồ thị thứ hai, trong hệ S phẩy đuổi theo xung với tốc độ 0,3 c, các bướu đứng cách nhau những bước bằng nhau ngắn hơn, c trừ v nhân đenta t.'

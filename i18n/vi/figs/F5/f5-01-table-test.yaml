@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-01-table-test.py in Vietnamese.
+'fails above': 'trượt nếu vượt'
+'table, 0.8 m, 1 ms': 'bàn; 0,8 m; 1 ms'
+'window, 5 m, 10 ms': 'cửa sổ; 5 m; 10 ms'
+'tower, 56 m, 10 ms': 'tháp; 56 m; 10 ms'
+'long step, 20 m, 0.1 s': 'bước dài; 20 m; 0,1 s'
+'A bar chart with four vertical bars over the labels: table, 0.8 m, 1 ms; window, 5 m, 10 ms; tower, 56 m, 10 ms; long step, 20 m, 0.1 s. Each bar reaches half way up, to 0.500 or 0.501, marked above it. A dashed horizontal line at 1 is labelled fails above.': 'Một biểu đồ cột với bốn cột thẳng đứng trên các nhãn: bàn; 0,8 m; 1 ms, rồi cửa sổ; 5 m; 10 ms, rồi tháp; 56 m; 10 ms, rồi bước dài; 20 m; 0,1 s. Mỗi cột cao tới nửa chừng, tới 0,500 hoặc 0,501, ghi phía trên cột. Một đường nằm ngang nét đứt ở 1 ghi trượt nếu vượt.'

@@ -1,0 +1,66 @@
+# T1, chapter 14, fig:stt-selector. A turning drum with a slanted groove passes one speed. The reader sets the rate of
+# turning, the temperature of the oven and the metal. The checks repeat numbers of the chapter: the drum of
+# ex:stt-rotor passes 400 m/s near 1670 turns in a minute, and ex:stt-potassium-beam finds the peak for potassium at
+# 450 K near 2580 turns in a minute.
+inputs:
+  - key: r
+    label:
+      en: "Turns of the drum in a minute"
+      vi: "Số vòng quay của trống trong một phút"
+    min: 500
+    max: 5000
+    step: 10
+    start: 1670
+  - key: t
+    label:
+      en: "Temperature of the oven"
+      vi: "Nhiệt độ của lò"
+    unit: "K"
+    min: 300
+    max: 900
+    step: 10
+    start: 450
+  - key: g
+    label:
+      en: "Metal: 1 potassium, 2 thallium"
+      vi: "Kim loại: 1 kali, 2 tali"
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: v0
+    label:
+      en: "Speed that passes"
+      vi: "Tốc độ lọt qua"
+    unit: "m/s"
+    digits: 0
+  - key: vm
+    label:
+      en: "Speed at the peak for this oven"
+      vi: "Tốc độ ở đỉnh với lò này"
+    unit: "m/s"
+    digits: 0
+  - key: i
+    label:
+      en: "Intensity, with the peak at 20"
+      vi: "Cường độ, với đỉnh bằng 20"
+    unit: ""
+    digits: 1
+say:
+  slow:
+    en: "The drum passes slow atoms, and there are few of them in the beam. Turn it faster."
+    vi: "Trống cho các nguyên tử chậm lọt qua, và chùm có ít nguyên tử như thế. Hãy quay nhanh hơn."
+  peak:
+    en: "This is the peak. The speed that passes lies 41 % above the most likely speed in the oven."
+    vi: "Đây là đỉnh. Tốc độ lọt qua cao hơn 41 % so với tốc độ dễ gặp nhất trong lò."
+  fast:
+    en: "The drum passes fast atoms, and they are rare. Turn it more slowly, or heat the oven."
+    vi: "Trống cho các nguyên tử nhanh lọt qua, và chúng hiếm. Hãy quay chậm lại, hoặc đun nóng lò."
+checks:
+  - in: {}
+    out: {v0: 400.8, vm: 618.6918680283181, i: 11.243785525531328, say: slow}
+  - in: {r: 2580}
+    out: {v0: 619.2, i: 19.99994605206937, say: peak}
+  - in: {r: 5000, g: 2, t: 900}
+    out: {v0: 1200, vm: 382.69179019980214, i: 0.000041166271814372976, say: fast}
