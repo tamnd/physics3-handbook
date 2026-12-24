@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-04-lab-loss.py in Vietnamese.
+'$n$': '$n$'
+'$E\;(\mathrm{mJ})$': '$E\;(\mathrm{mJ})$'
+'A graph of the energy E in millijoules, from 70 to 90, against the number of full swings n, from 0 to 10. Eleven blue points with short error bars fall from 88.7 millijoules at n = 0 to 72.8 millijoules at n = 10. A straight line runs close to all of them, from about 88.3 down to about 72.8 millijoules.': 'Đồ thị năng lượng E tính bằng milijun, từ 70 đến 90, theo số dao động toàn phần n, từ 0 đến 10. Mười một điểm màu xanh có thanh sai số ngắn giảm từ 88,7 milijun ở n = 0 xuống 72,8 milijun ở n = 10. Một đường thẳng chạy sát tất cả các điểm, từ khoảng 88,3 xuống khoảng 72,8 milijun.'
