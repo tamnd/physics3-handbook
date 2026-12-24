@@ -20,11 +20,15 @@ Hai bài báo năm 1914 ra đời cách nhau vài tuần, trong cùng một tậ
 
 Đèn huỳnh quang là một ống Franck-Hertz cỡ lớn. Electron trong hơi thuỷ ngân áp suất thấp kích thích các nguyên tử, và phần lớn ánh sáng hơi phát ra là vạch $\qty{253.7}{nm}$. Một lớp phủ ở mặt trong thành thuỷ tinh biến tia tử ngoại này thành ánh sáng nhìn thấy. Không có lớp phủ, chính đèn ấy phát ra tia tử ngoại diệt khuẩn, và những đèn như vậy được dùng để làm sạch nước và không khí.
 
+Đèn neon quảng cáo là một ống chứa neon, có điện cực ở hai đầu và điện áp cỡ vài kilôvôn. Electron kích thích các mức 3p, và các bước chuyển xuống 3s cho ánh sáng đỏ và cam của nó. Biển hiệu có màu khác dùng chất khí khác, hoặc một lớp phủ giống như của đèn huỳnh quang.
+
+Stronti aluminat ra đời năm 1996 [@matsuzawa1996]. Ánh sáng còn lại của nó sáng gấp hơn mười lần ánh sáng của kẽm sunfua pha đồng và coban, vật liệu của các mặt đồng hồ đời cũ. Nó cũng kéo dài lâu hơn nhiều. Ngày nay nó chiếu sáng biển báo thoát hiểm, biển báo giao thông, mặt đồng hồ và màn hình [@vandeneeckhout2010].
+
 Phổ học tổn hao năng lượng electron dựa trên cùng ý tưởng. Một chùm electron cùng năng lượng đi qua chất khí hay một màng mỏng. Các năng lượng mà electron mất đi cho thấy các mức của nguyên tử, phân tử hay chất rắn. Kính hiển vi điện tử dùng phương pháp này để phân biệt các nguyên tố trong mẫu.
 
 ## Sách khác
 
-Krane mô tả thí nghiệm ngay bên cạnh mẫu nguyên tử Bohr [@krane2019]. Eisberg và Resnick trình bày ống và đường cong chi tiết hơn [@eisberg1985]. Năng lượng các mức và các vạch của thuỷ ngân có trong Cơ sở dữ liệu Phổ nguyên tử của NIST [@kramida2026].
+Krane mô tả thí nghiệm ngay bên cạnh mẫu nguyên tử Bohr [@krane2019]. Eisberg và Resnick trình bày ống và đường cong chi tiết hơn [@eisberg1985]. Cơ sở dữ liệu Phổ nguyên tử của NIST liệt kê các mức và các vạch của thuỷ ngân và neon, cùng năng lượng ion hoá của các nguyên tố [@kramida2026]. Bài tổng quan của Van den Eeckhout và các cộng sự mô tả ánh sáng của stronti aluminat và những câu hỏi còn bỏ ngỏ về các bẫy của nó [@vandeneeckhout2010].
 
 ## Thảo luận
 
@@ -36,4 +40,4 @@ Krane mô tả thí nghiệm ngay bên cạnh mẫu nguyên tử Bohr [@krane201
 
 ## Đi tiếp đến đâu
 
-Ba mục đầu theo chân electron qua hơi thuỷ ngân và đọc khoảng cách giữa các đỉnh. Chúng gắn khoảng cách ấy với các mức của thuỷ ngân và với vạch $\qty{253.7}{nm}$. Độ tăng chậm của khoảng cách cho ta quãng đường tự do trung bình. Các mục sau nói về các dải sáng của neon và về năng lượng ion hoá của các nguyên tố. Một bài thí nghiệm tại nhà với miếng dán dạ quang khép lại chương. Tập Q2 giải thích tên của các mức và các quy tắc cấm một số bước nhảy.
+Ba mục đầu theo chân electron qua hơi thuỷ ngân và đọc khoảng cách giữa các đỉnh. Chúng gắn khoảng cách ấy với các mức của thuỷ ngân và với vạch $\qty{253.7}{nm}$. Độ tăng chậm của khoảng cách cho ta quãng đường tự do trung bình. Trong neon, cùng những bước ấy hiện ra thành các lớp sáng. Năng lượng ion hoá của các nguyên tố cho thấy các lớp electron, và bài thực hành với miếng dán tìm ra một ngưỡng cho ánh sáng. Tập Q2 giải thích tên của các mức, các quy tắc cấm một số bước nhảy và các phân lớp đứng sau những chỗ tụt nhỏ của $E_\mathrm{i}$. Chương 10 cho các nguyên tử bạc đi qua một nam châm và thấy rằng hướng của nguyên tử cũng bị lượng tử hoá, như năng lượng của nó.

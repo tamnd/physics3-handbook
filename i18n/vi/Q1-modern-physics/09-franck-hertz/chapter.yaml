@@ -1,0 +1,11 @@
+title: Các mức năng lượng nhìn thấy qua va chạm
+budget: 40
+concepts: [mean-free-path, franck-hertz-experiment, excitation-energy, fluorescence, phosphorescence]
+figures: [q1-09-opening, q1-09-collision, q1-09-fraction, q1-09-free-paths, q1-09-tube, q1-09-vapour, q1-09-potential, q1-09-modern-curve, q1-09-hg-levels, q1-09-peak-order, q1-09-energy-gain, q1-09-spacing, q1-09-ne-levels, q1-09-neon-bands, q1-09-ionization, q1-09-fluor-phos, q1-09-sticker-spectra, q1-09-sticker-lab]
+sims: []
+data: [franck-hertz1914, rapior2006, nist-hg-levels, nist-ne-levels, nist-flame-lines, nist-ionization, matsuzawa1996]
+sources: [franck1914, franck1914b, rapior2006, kramida2026, krane2019, eisberg1985, lddidactic2013, matsuzawa1996, vandeneeckhout2010]
+source: content/Q1-modern-physics/09-franck-hertz/chapter.yaml
+source_hash: ""
+translator: agent
+reviewed_by: ""

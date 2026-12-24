@@ -784,6 +784,12 @@ linear coefficient of the parabola through the dips: hệ số bậc nhất củ
 quadratic coefficient of the parabola through the dips: hệ số bậc hai của parabol qua các đáy
 intercept of the line through the spacings: tung độ gốc của đường thẳng qua các khoảng cách
 slope of the line through the spacings: hệ số góc của đường thẳng qua các khoảng cách
+intercept of the line through the layer voltages: tung độ gốc của đường thẳng qua các hiệu điện thế của lớp sáng
+slope of the line through the layer voltages: hệ số góc của đường thẳng qua các hiệu điện thế của lớp sáng
+first ionization energy: năng lượng ion hoá thứ nhất
+effective charge number of the outer electron: số điện tích hiệu dụng của electron ngoài cùng
+energy of a photon: năng lượng của một photon
+depth of a trap: độ sâu của một bẫy
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng

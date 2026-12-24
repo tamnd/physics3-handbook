@@ -12,7 +12,7 @@ The question of this chapter: why does the current drop every $\qty{4.9}{V}$, an
 
 The answer is a second test of Bohr's levels, after the lines of Chapter 8, and it needs no light at all. An electron that bounces off a mercury atom keeps nearly all its energy. An electron with $\qty{4.9}{eV}$ or more can give that much to the atom, and nothing less. So a mercury atom takes energy from a collision only in fixed portions, just as it gives out light only in fixed portions. Franck and Hertz first read their $\qty{4.9}{V}$ as the energy that ionizes mercury. Later in 1914 they saw the vapour give out ultraviolet light of $\qty{253.6}{nm}$ above that voltage [@franck1914b]. Its photons carry the same $\qty{4.9}{eV}$.
 
-Section 1 compares elastic and inelastic collisions of an electron with a heavy atom and defines the mean free path (@sec:frh-collisions). Section 2 builds the tube of Franck and Hertz and reads its current curve, from 1914 and from a modern tube (@sec:frh-experiment). Section 3 finds the level of mercury behind the peaks and explains why their spacing grows slowly with the order (@sec:frh-meaning). Later sections turn to neon and its glow bands, to the ionization energies of the elements, and to a home lab with a glow-in-the-dark sticker.
+Section 1 compares elastic and inelastic collisions of an electron with a heavy atom and defines the mean free path (@sec:frh-collisions). Section 2 builds the tube of Franck and Hertz and reads its current curve, from 1914 and from a modern tube (@sec:frh-experiment). Section 3 finds the level of mercury behind the peaks and explains why their spacing grows slowly with the order (@sec:frh-meaning). Section 4 turns to neon, whose glowing layers show where the collisions happen (@sec:frh-neon). Section 5 sets out the ionization energies of the elements and compares excitation by light and by electrons (@sec:frh-ionization). In Section 6 you find with LEDs which colours make a glow-in-the-dark sticker shine (@sec:frh-sticker-lab).
 
 ## Goals
 
@@ -22,6 +22,9 @@ Section 1 compares elastic and inelastic collisions of an electron with a heavy 
 - Find the spacing of the peaks from the 1914 curve and from a modern curve, with its uncertainty.
 - Link the spacing to the levels of mercury and to the line at $\qty{253.7}{nm}$.
 - Explain why the spacing grows with the order of the peak, and find the mean free path from that growth.
+- Find the energy of the levels that collisions reach in neon from its current maxima and its glowing layers.
+- Explain the pattern of the first ionization energies with shells, and find the effective charge of an outer electron.
+- Contrast excitation by light and by electrons, and find the threshold photon energy of a glow sticker with LEDs.
 
 ## Prerequisites
 
@@ -35,3 +38,4 @@ Before you read on, write down your answers. You check them in the chapter.
 2. An electron with $\qty{4.0}{eV}$ hits mercury atoms, whose lowest excitation needs $\qty{4.67}{eV}$. Can it leave $\qty{2}{eV}$ inside an atom?
 3. Does the current fall at $\qty{4.9}{V}$, $\qty{9.8}{V}$ and $\qty{14.7}{V}$ exactly, or can the whole curve be shifted?
 4. If you heat the tube so that the vapour gets denser, do the peaks move closer together or further apart?
+5. A glow-in-the-dark sticker shines green. Can very bright red light charge it?
