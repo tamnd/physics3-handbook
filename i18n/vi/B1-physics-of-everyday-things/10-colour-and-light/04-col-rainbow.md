@@ -1,7 +1,7 @@
 ---
 title: Cầu vồng
 source: content/B1-physics-of-everyday-things/10-colour-and-light/04-col-rainbow.md
-source_hash: "22216597"
+source_hash: "2d4ede7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Với $n = 1{,}333$ và $k = 2$, công thức này cho $\theta_\mathrm{i} = 71{,
 
 Hãy nhìn lại @fig:col-deviation. Tia phản xạ một lần không bao giờ đi ra ở góc lớn hơn $\qty{42.4}{°}$, và tia phản xạ hai lần không bao giờ ở góc nhỏ hơn $\qty{50.2}{°}$. Bầu trời giữa hai cung không nhận ánh sáng từ loại tia nào, chỉ có ánh sáng yếu do không khí và các giọt tán xạ theo những cách khác. Vì vậy dải giữa hai cung tối hơn bầu trời bên trong cầu vồng thứ nhất, nơi các tia phản xạ một lần cũng rơi tới. Nó được gọi là **dải tối Alexander**, theo tên Alexander xứ Aphrodisias, người đã mô tả nó vào khoảng năm 200 [@boyer1959].
 
-Cung thứ ba, với ba lần phản xạ, nằm cách chính Mặt Trời khoảng $\qty{42}{°}$, giữa vùng trời chói sáng về phía Mặt Trời. Nó mờ và khó thấy. Bài tập @exr:col-third-bow tìm góc của nó.
+Cung thứ ba, với ba lần phản xạ, nằm cách chính Mặt Trời khoảng $\qty{42}{°}$, giữa vùng trời chói sáng về phía Mặt Trời. Nó mờ và khó thấy. @exr:col-third-bow tìm góc của nó.
 
 ## Đôi lời về sóng
 

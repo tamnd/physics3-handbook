@@ -1,7 +1,7 @@
 ---
 title: Màn hình và sơn
 source: content/B1-physics-of-everyday-things/10-colour-and-light/05-col-screens.md
-source_hash: "9c6cc7f4"
+source_hash: "20b887a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Nhỏ một giọt nước nhỏ lên màn hình của một chiếc điện tho
 
 Mỗi chấm của màn hình là một ngọn đèn nhỏ phát ánh sáng một màu. Một bộ gồm một chấm đỏ, một chấm lục và một chấm lam tạo thành một điểm ảnh, như @fig:col-pixel cho thấy. Các chấm quá nhỏ để mắt phân biệt được, nên ánh sáng của chúng rơi vào cùng vài tế bào nón. Các tế bào nón cộng ba ánh sáng lại. Đây là **trộn màu cộng**: màu ta thấy đến từ tổng các ánh sáng.
 
-::: figure fig:col-pixel {fig=b1-10-pixel width=0.8}
+::: figure fig:col-pixel {fig=b1-10-pixel width=0.9}
 Một mảng nhỏ của màn hình điện thoại, phóng to nhiều lần. Mỗi điểm ảnh chứa một chấm đỏ, một chấm lục và một chấm lam, mỗi chấm sáng riêng. Chấm sáng được vẽ tô kín, còn chấm tắt được vẽ bằng đường viền. Hình (a) cho thấy màu trắng, với cả ba chấm đều sáng. Hình (b) cho thấy màu vàng, chỉ có chấm đỏ và chấm lục sáng. Các điểm ảnh cách nhau $\qty{55}{µm}$, như trên một màn hình có 460 điểm ảnh mỗi inch. Hình dạng các chấm khác nhau giữa các hãng màn hình.
 :::
 

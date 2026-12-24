@@ -74,7 +74,7 @@ The reason is the swing of the electrons. Light from the Sun swings in all direc
 The degree of polarisation of the light of the sky against the angle $\gamma$ from the Sun. The curve is the model of E3 for light scattered once, $\sin^2\gamma/(1 + \cos^2\gamma)$, with its peak of 1 at $\qty{90}{°}$. The point is the largest value measured in a clear sky, 0.66 at $\qty{450}{nm}$ and $\qty{90}{°}$ from the Sun.
 :::
 
-Polarised sunglasses use this. They pass the light that swings up and down and block the light that swings sideways. The lab at the end of the chapter finds the same effect in a glass of milky water.
+Polarised sunglasses use this. They pass the light that swings up and down and block the light that swings sideways. The lab of @sec:col-rainbow-lab finds the same effect in a glass of milky water.
 
 ## White clouds
 

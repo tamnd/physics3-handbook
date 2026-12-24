@@ -8,7 +8,7 @@ Let a small drop of water fall on the screen of a phone that shows a white page.
 
 Each dot of the screen is a small lamp that gives light of one colour. A set of one red, one green and one blue dot forms a pixel, as @fig:col-pixel shows. The dots are too small for the eye to tell apart, so their light falls on the same few cones. The cones add the three lights. This is **additive colour mixing**: the colour we see comes from the sum of the lights.
 
-::: figure fig:col-pixel {fig=b1-10-pixel width=0.8}
+::: figure fig:col-pixel {fig=b1-10-pixel width=0.9}
 A small patch of a phone screen, much enlarged. Each pixel holds a red, a green and a blue dot that shine on their own. A lit dot is drawn filled, and a dark one as an outline. Panel (a) shows white, with all three dots lit. Panel (b) shows yellow, with only the red and the green dots lit. The pixels are $\qty{55}{µm}$ apart, as on a screen with 460 pixels to the inch. The shapes of the dots differ from one make of screen to another.
 :::
 

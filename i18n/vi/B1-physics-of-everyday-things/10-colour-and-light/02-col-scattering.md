@@ -1,7 +1,7 @@
 ---
 title: Trời xanh và hoàng hôn đỏ
 source: content/B1-physics-of-everyday-things/10-colour-and-light/02-col-scattering.md
-source_hash: "d30dc1d6"
+source_hash: "d99bc65e"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Lí do nằm ở dao động của các electron. Ánh sáng Mặt Trời dao đ
 Độ phân cực của ánh sáng bầu trời theo góc $\gamma$ tính từ Mặt Trời. Đường cong là mô hình của E3 cho ánh sáng tán xạ một lần, $\sin^2\gamma/(1 + \cos^2\gamma)$, với đỉnh bằng 1 ở $\qty{90}{°}$. Điểm là giá trị lớn nhất đo được trên bầu trời quang, 0,66 ở $\qty{450}{nm}$ và $\qty{90}{°}$ cách Mặt Trời.
 :::
 
-Kính râm phân cực dùng điều này. Chúng cho qua ánh sáng dao động lên xuống và chặn ánh sáng dao động ngang. Bài thực hành ở cuối chương tìm thấy cùng hiệu ứng ấy trong một cốc nước pha sữa.
+Kính râm phân cực dùng điều này. Chúng cho qua ánh sáng dao động lên xuống và chặn ánh sáng dao động ngang. Bài thực hành ở @sec:col-rainbow-lab tìm thấy cùng hiệu ứng ấy trong một cốc nước pha sữa.
 
 ## Mây trắng
 

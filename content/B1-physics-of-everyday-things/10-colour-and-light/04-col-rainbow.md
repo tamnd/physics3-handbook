@@ -105,7 +105,7 @@ For $n = 1.333$ and $k = 2$ this gives $\theta_\mathrm{i} = 71.84^\circ$ and $\t
 
 Look again at @fig:col-deviation. Rays reflected once never leave at more than $\qty{42.4}{°}$, and rays reflected twice never at less than $\qty{50.2}{°}$. The sky between the two bows gets light from neither, only the weak light scattered by the air and by drops in other ways. So the band between the bows is darker than the sky inside the first bow, where rays reflected once also land. It is called **Alexander's dark band**, after Alexander of Aphrodisias, who described it around the year 200 [@boyer1959].
 
-A third bow, with three reflections, lies about $\qty{42}{°}$ from the Sun itself, in the glare of the sky toward the Sun. It is faint and hard to see. Problem @exr:col-third-bow finds its angle.
+A third bow, with three reflections, lies about $\qty{42}{°}$ from the Sun itself, in the glare of the sky toward the Sun. It is faint and hard to see. @exr:col-third-bow finds its angle.
 
 ## A note on waves
 
