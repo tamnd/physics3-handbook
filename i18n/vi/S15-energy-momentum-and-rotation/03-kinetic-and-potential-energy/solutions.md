@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:kpe-fall-lab
-1. Khi gia tốc không đổi, vận tốc trung bình trong một khoảng thời gian bằng trung bình cộng hai vận tốc ở hai đầu khoảng (@eq:acc-x-mean). Đó là vận tốc ở thời điểm giữa, \qty{0.40}{s}.
+1. Khi gia tốc không đổi, vận tốc trung bình trong khoảng thời gian bằng trung bình cộng hai vận tốc ở hai đầu khoảng (@eq:acc-x-mean). Đó là vận tốc ở thời điểm giữa, \qty{0.40}{s}.
 2. $v = (\qty{1.890}{m} - \qty{1.695}{m}) / \qty{0.10}{s} = \qty{1.95}{m/s}$. Khi đó $K = \tfrac12 \times \qty{0.0576}{kg} \times (\qty{1.95}{m/s})^2 = \qty{0.110}{J}$ và $U_g = \qty{0.0576}{kg} \times \const{g} \times \qty{1.806}{m} = \qty{1.020}{J}$. Tổng là \qty{1.130}{J}, như trong bảng.
 3. Có. Khối lượng sai làm $K$ và $U_g$ thay đổi theo cùng một thừa số, 59,6/57,6. Mỗi tổng cao hơn khoảng 3,5 phần trăm, nhưng các tổng vẫn khớp với nhau.
 4. Sai số của $K$ vào khoảng $m v\,\delta v$, và tăng theo tốc độ $v$. Sai số của $U_g$ giữ nguyên ở $m g \times \qty{5}{mm}$.
