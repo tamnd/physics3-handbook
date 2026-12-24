@@ -1,0 +1,13 @@
+# The labels of figs/S15/s15-05-chain.py in Vietnamese.
+'power station': 'nhà máy điện'
+'power lines': 'đường dây tải điện'
+'motor': 'động cơ điện'
+'chemical energy': 'năng lượng hóa học'
+'$\text{of the coal, } 752\,\mathrm{J}$': '$\text{của than, } 752\,\mathrm{J}$'
+'$U_g = 196\,\mathrm{J}$': '$U_g = 196\,\mathrm{J}$'
+'$(26\,\%)$': '$(26\,\%)$'
+'$436\,\mathrm{J}$': '$436\,\mathrm{J}$'
+'$15.8\,\mathrm{J}$': '$15{,}8\,\mathrm{J}$'
+'$104\,\mathrm{J}$': '$104\,\mathrm{J}$'
+'thermal energy': 'nhiệt năng'
+'A Sankey diagram drawn as broad bands. A band 752 J wide enters from the left, marked chemical energy of the coal. At the power station a band of 436 J bends down as thermal energy, and a narrower grey band of electrical energy runs on. At the power lines a very thin band of 15.8 J bends down. At the motor a band of 104 J bends down. The rest, U_g = 196 J or 26 %, runs on to an arrow head on the right. The names of the three machines stand above the band where each one splits off its waste.': 'Một biểu đồ Sankey vẽ bằng các dải rộng. Một dải rộng 752 J đi vào từ bên trái, ghi năng lượng hóa học của than. Tại nhà máy điện, một dải 436 J uốn xuống thành nhiệt năng, và một dải điện năng màu xám hẹp hơn chạy tiếp. Tại đường dây tải điện, một dải rất mảnh 15,8 J uốn xuống. Tại động cơ điện, một dải 104 J uốn xuống. Phần còn lại, U_g = 196 J hay 26 %, chạy tiếp tới một đầu mũi tên bên phải. Tên của ba máy đặt phía trên dải, tại chỗ mỗi máy tách phần hao phí của nó ra.'
