@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-12-exr-square.py in Vietnamese.
+'energy (MeV)': 'năng lượng (MeV)'
+'lead over the light (s)': 'thời gian đi trước ánh sáng (s)'
+'3.04 h': '3,04 h'
+? 'A graph on a log axis of the time by which a neutrino would arrive before the light, from 1 second to 10 to the 6 seconds up, against the energy of the neutrino from 5 to 40 MeV across. A solid curve, for a speed above c in proportion to the energy, rises from about 4 times 10 to the 4 seconds to about 3 times 10 to the 5 seconds. A dashed curve, for a speed above c in proportion to the square of the energy, rises from about 11 seconds to about 700 seconds. A dotted horizontal line near 10 to the 4 seconds marks 3.04 hours. Light vertical lines mark 7.5 and 35.4 MeV.'
+: 'Đồ thị trên trục logarit của thời gian mà một neutrino sẽ tới trước ánh sáng, từ 1 giây đến 10 mũ 6 giây theo chiều dọc, theo năng lượng của neutrino từ 5 đến 40 MeV theo chiều ngang. Một đường cong liền, cho một tốc độ vượt c tỉ lệ với năng lượng, đi lên từ khoảng 4 lần 10 mũ 4 giây tới khoảng 3 lần 10 mũ 5 giây. Một đường cong nét đứt, cho một tốc độ vượt c tỉ lệ với bình phương của năng lượng, đi lên từ khoảng 11 giây tới khoảng 700 giây. Một đường nằm ngang chấm chấm gần 10 mũ 4 giây đánh dấu 3,04 giờ. Các đường thẳng đứng nhạt đánh dấu 7,5 và 35,4 MeV.'

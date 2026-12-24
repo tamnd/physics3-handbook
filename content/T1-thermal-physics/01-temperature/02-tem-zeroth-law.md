@@ -2,7 +2,7 @@
 title: The zeroth law and temperature
 ---
 
-@sec:tem-equilibrium gave a test for two bodies: put them in contact through a diathermal wall and see whether their states change. The test compares two bodies at a time. A thermometer needs more than that. It must compare two bodies that never touch, as the water of a bath today and the water of a bath last year. This section shows what makes such a comparison possible.
+@sec:tem-equilibrium gave a test for two bodies: put them in contact through a diathermal wall and see whether their states change. The test compares two bodies at a time. A thermometer needs more than that. It must compare two bodies that never touch, such as the water of a bath today and the water of a bath last year. This section shows what makes such a comparison possible.
 
 ## Three bodies
 

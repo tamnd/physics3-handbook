@@ -28,7 +28,7 @@ The formula has a symmetry too. The angles $\theta$ and $90° - \theta$ give the
 
 Now take the formula of the student in the prediction at the start of the chapter, $R = v^{2}\sin\theta/g$. Its unit is right. At $\theta = 0$ it gives zero. At $\theta = 90°$ it gives $v^{2}/g$, the largest range of all, for a ball that goes straight up. The formula fails this check, and the check takes no algebra. @fig:san-range draws the two formulas and a third, $R = v^{2}\sin\theta\cos\theta/g$. The third passes all the checks above and is still wrong: it is half of @eq:san-range at each angle. A limit, like a unit, cannot see a factor that is the same at all angles. A check that a formula passes makes it more likely to be right. It does not prove it.
 
-::: figure fig:san-range {fig=f1-12-range width=0.8}
+::: figure fig:san-range {fig=f1-12-range width=0.8 interactive=san-limit-check}
 The range of a projectile on level ground, in units of $v^{2}/g$, against the angle of launch. The curve in the accent colour is @eq:san-range, and its two dots at 30° and 60° are at the same height, as the symmetry about 45° asks. The dashed curve, $\sin\theta$, is not zero at 90°, so it fails a limit. The dotted curve, $\sin\theta\cos\theta$, passes the limits at 0° and 90° and the symmetry about 45°, and is still too small by a factor of 2.
 :::
 

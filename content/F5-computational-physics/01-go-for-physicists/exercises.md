@@ -55,3 +55,17 @@ A model gives the result $x(\Delta t) = x_0 + C\,\Delta t^p + O(\Delta t^{p+1})$
 ::: exercise exr:gop-chord {level=3 kind=derivation}
 The bound @eq:gop-bound rests on a fact about chords. (a) Let $P(t)$ have $P'' = -g$, and let $\ell(t)$ be the straight line through $(t_n, P(t_n))$ and $(t_n + \Delta t, P(t_n + \Delta t))$. Show that $P(t) - \ell(t) = (g/2)(t - t_n)(t_n + \Delta t - t)$. (b) Show that this gap is at most $g\,\Delta t^2/8$ and say where. (c) For a step longer than the fall, $h = 0.8$ m and $\Delta t = 1$ s, `Land` returns 1.081577 s. Check that the error lies in the window.
 :::
+
+## Faults, history and the lab
+
+::: exercise exr:gop-bisect-count {level=1 kind=computation}
+Use the count of @ex:gop-bisect. (a) How many runs does `git bisect` need for 20, 1000 and $10^6$ commits in doubt? (b) A suite of tests takes 3 minutes. Compare the time of bisection with that of a search one commit at a time, for 1000 commits in doubt.
+:::
+
+::: exercise exr:gop-version-a {level=2 kind=computation}
+Version A of @ex:gop-tolerance returns the time of the first state at or below the ground, with no interpolation. (a) Step it by hand for $h = 0.8$ m and $\Delta t = 0.2$ s, and find what it returns. (b) Does it pass the tolerance $\Delta t$ of `TestLand` for this case? Does it pass the window of @eq:gop-bound? (c) Write a regression test for version A in Go, and say why `TestOrder` would be a poor one.
+:::
+
+::: exercise exr:gop-drop-air {level=3 kind=derivation}
+The lab of @sec:gop-drop-lab leaves out the air. A phone that falls flat has $\ddot{y} = -g + k\,\dot{y}^2$ with $k = g/v_\mathrm{t}^2$, where $v_\mathrm{t}$ is its terminal speed. (a) Treat the drag as small. Put the free-fall velocity $\dot{y} = -gt$ into the drag term. Show that at the time $t$ the phone is higher than in free fall by $k g^2 t^4/12$. (b) Show that it lands later by $g^2 T^3/(12 v_\mathrm{t}^2)$. (c) Take a phone of 0.2 kg with a face of 0.15 m by 0.07 m, the drag coefficient 1.2 and air of 1.2 kg/m³. Find $v_\mathrm{t}$ and the delay for $h = 0.800$ m. State the condition under which (a) holds, and check it.
+:::

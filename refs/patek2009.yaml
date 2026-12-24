@@ -1,0 +1,12 @@
+key: patek2009
+type: article
+authors: [Jaroslav Pátek, Jan Hrubý, Jaroslav Klomfar, Monika Součková, Allan H. Harvey]
+title: "Reference Correlations for Thermophysical Properties of Liquid Water at 0.1 MPa"
+journal: Journal of Physical and Chemical Reference Data
+volume: 38
+number: 1
+year: 2009
+pages: 21-29
+doi: 10.1063/1.3043575
+open: false
+note: "Short formulas for liquid water at 0.1 MPa. Section 2.3 gives the uncertainty of the IAPWS formulation of 1995 with the coverage factor 2 in most of the stable region: 0.0001 percent for the density, 0.005 percent for the speed of sound and 0.1 percent for the heat capacity at constant pressure. The back matter of T1 takes these for the values at 20 °C."

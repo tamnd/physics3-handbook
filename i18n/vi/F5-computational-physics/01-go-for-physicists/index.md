@@ -1,7 +1,7 @@
 ---
 title: Go cho nhà vật lí
 source: content/F5-computational-physics/01-go-for-physicists/index.md
-source_hash: "1518d9a1"
+source_hash: "a3156619"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,10 @@ Sau chương này bạn có thể:
 - viết hàm, vòng lặp và slice, tính từng bước chuyển động rơi bằng phương pháp Euler với một thứ tự cập nhật được nêu rõ, và tìm chỗ các bước chạm đất;
 - gán cho hai đơn vị vật lí hai kiểu Go, để trình biên dịch từ chối cộng chúng;
 - tách một chương trình thành một gói và một lệnh, trả lỗi về dưới dạng giá trị, đọc cờ dòng lệnh và ghi một bảng theo dạng CSV;
-- kiểm thử một hàm với một kết quả chính xác, chọn dung sai từ sai số của phương pháp, kiểm thử nhiều trường hợp từ một bảng, và đo bậc của một phương pháp bằng cách chia đôi bước của nó.
+- kiểm thử một hàm với một kết quả chính xác, chọn dung sai từ sai số của phương pháp, kiểm thử nhiều trường hợp từ một bảng, và đo bậc của một phương pháp bằng cách chia đôi bước của nó;
+- tìm một lỗi bằng một dòng in hoặc một trình gỡ lỗi, giữ nó ở ngoài bằng một phép kiểm thử hồi quy, và dùng `go vet` cùng một phép đo hiệu năng;
+- giữ mã trong git, đọc một phần khác biệt, tìm commit đã làm hỏng một phép kiểm thử bằng phép chia đôi, và ghi lại những gì một lần chạy cần để lặp lại được;
+- đo thời gian rơi bằng gia tốc kế của điện thoại và một hàm đã được kiểm thử, và so nó với $\sqrt{2h/g}$ trong phạm vi độ bất định của nó.
 
 ## Bạn đã sẵn sàng chưa?
 
