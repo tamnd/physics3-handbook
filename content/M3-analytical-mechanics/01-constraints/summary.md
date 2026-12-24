@@ -8,7 +8,7 @@ title: Summary
 - The configuration space is the set of all positions of a system, with one point for each. For a bead on a hoop it is a circle. For a double pendulum it is a torus, a square with its opposite edges glued.
 - The kinetic energy in generalized coordinates is a sum of products of their rates. Its coefficients can depend on the coordinates, as in the term with $\cos(\theta_1 - \theta_2)$ of the double pendulum.
 - For a bead on a hoop, Newton's laws need the force of the hoop and two equations. One coordinate and the constancy of $K + U$ give the motion in one line. The force comes after, from the radial equation: $F_\mathrm{N} = mg(2 + 3\cos\theta)$ for a bead let go at the top.
-- A holonomic constraint is an equation between the positions, and perhaps the time. Each independent one removes a coordinate. A constraint that moves, as a hoop that a motor turns, does work, and $K + U$ is then not constant.
+- A holonomic constraint is an equation between the positions, and perhaps the time. Each independent one removes a coordinate. A constraint that moves, such as a hoop that a motor turns, can do work, and $K + U$ is then not constant.
 - A constraint that is an inequality can let go. A block on a smooth dome leaves it where $\cos\theta = 2/3$, at two thirds of the radius above the centre.
 - Rolling without slipping on a line is holonomic, $x = R\phi$. Rolling in a plane is a constraint on velocities that no equation between the coordinates replaces: a nonholonomic constraint. The turns of a coin depend on its path, not on its ends, and a car can move sideways by a series of moves that never slide sideways.
 

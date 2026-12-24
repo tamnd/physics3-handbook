@@ -43,7 +43,7 @@ This chapter uses polar coordinates, the Atwood machine, the chain rule and roll
 ## Predict
 
 ::: figure fig:cns-predict {fig=m3-01-predict width=0.7}
-A bead on a smooth upright hoop, let go from rest at the top with a tiny push. The weight $mg$ is the only applied force.
+A bead on a smooth upright hoop, let go from rest at the top with a tiny push. Only the weight $mg$ is drawn; the force of the wire is the question.
 :::
 
 Before you read on, look at @fig:cns-predict. The bead starts from rest at the top of a smooth hoop and slides down. How hard does the wire push on the bead at the bottom, in units of its weight, and which way? Somewhere on the way down the push of the wire changes from outward to inward. Mark where you think that happens, and write down a reason. @sec:cns-generalized-coordinates answers both questions.

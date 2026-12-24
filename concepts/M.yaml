@@ -1616,7 +1616,7 @@
     en: number of degrees of freedom
     vi: số bậc tự do
   home: M3/01-constraints/01-cns-degrees-of-freedom
-  prerequisites: [degree-of-freedom, constraint]
+  prerequisites: [constraint]
 - id: generalized-coordinates
   term:
     en: generalized coordinates

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/01-constraints/solutions.md
-source_hash: "2f2691cd"
+source_hash: "eddccd9e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Viết quả nặng ở $(x + l\sin\theta, -l\cos\theta)$ rồi lấy đạo hà
 :::
 
 ::: solution exr:cns-atwood-unequal
-(a) Với $y$ là độ cao của khối nhẹ hơn $m_1$, khối nặng hơn ở $-y$ cộng một hằng số. Khi đó $K = \tfrac12(m_1 + m_2)\dot y^2$ và $U = (m_1 - m_2)gy$. Đạo hàm theo thời gian của $K + U$ bằng không, nên $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0{,}5/4{,}5)\,g = \qty{1.09}{m/s^2}$. (b) Năng lượng cho $\tfrac12 (4{,}5) v^2 = (0{,}5)(9{,}81)(0{,}50)$. Vậy $v^2 = 2(0{,}5)(9{,}81)(0{,}50)/4{,}5 = 1{,}090$, và $v = \qty{1.04}{m/s}$. (c) Với khối nhẹ hơn, $F_T - m_1 g = m_1\ddot y$, nên $F_T = 2{,}0 \times (9{,}81 + 1{,}090) = \qty{21.8}{N}$.
+(a) Với $y$ là độ cao của khối nhẹ hơn $m_1$, khối nặng hơn ở $-y$ cộng một hằng số. Khi đó $K = \tfrac12(m_1 + m_2)\dot y^2$ và $U = (m_1 - m_2)gy$. Đạo hàm theo thời gian của $K + U$ bằng không, nên $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0{,}5/4{,}5)\,g = \qty{1.09}{m/s^2}$. (b) Năng lượng cho $\tfrac12 (4{,}5) v^2 = (0{,}5)(9{,}81)(0{,}50)$. Vậy $v^2 = 2(0{,}5)(9{,}81)(0{,}50)/4{,}5 = 1{,}090$, và $v = \qty{1.04}{m/s}$. (c) Với khối nhẹ hơn, $F_\mathrm{T} - m_1 g = m_1\ddot y$, nên $F_\mathrm{T} = 2{,}0 \times (9{,}81 + 1{,}090) = \qty{21.8}{N}$.
 :::
 
 ::: answer exr:cns-classify

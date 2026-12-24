@@ -111,7 +111,7 @@ Write the bob at $(x + l\sin\theta, -l\cos\theta)$ and differentiate. For (c), a
 :::
 
 ::: solution exr:cns-atwood-unequal
-(a) With $y$ the height of the lighter mass $m_1$, the heavier mass is at $-y$ plus a constant. Then $K = \tfrac12(m_1 + m_2)\dot y^2$ and $U = (m_1 - m_2)gy$. The time derivative of $K + U$ is zero, so $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0.5/4.5)\,g = \qty{1.09}{m/s^2}$. (b) The energy gives $\tfrac12 (4.5) v^2 = (0.5)(9.81)(0.50)$. So $v^2 = 2(0.5)(9.81)(0.50)/4.5 = 1.090$, and $v = \qty{1.04}{m/s}$. (c) For the lighter mass, $F_T - m_1 g = m_1\ddot y$, so $F_T = 2.0 \times (9.81 + 1.090) = \qty{21.8}{N}$.
+(a) With $y$ the height of the lighter mass $m_1$, the heavier mass is at $-y$ plus a constant. Then $K = \tfrac12(m_1 + m_2)\dot y^2$ and $U = (m_1 - m_2)gy$. The time derivative of $K + U$ is zero, so $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0.5/4.5)\,g = \qty{1.09}{m/s^2}$. (b) The energy gives $\tfrac12 (4.5) v^2 = (0.5)(9.81)(0.50)$. So $v^2 = 2(0.5)(9.81)(0.50)/4.5 = 1.090$, and $v = \qty{1.04}{m/s}$. (c) For the lighter mass, $F_\mathrm{T} - m_1 g = m_1\ddot y$, so $F_\mathrm{T} = 2.0 \times (9.81 + 1.090) = \qty{21.8}{N}$.
 :::
 
 ::: answer exr:cns-classify

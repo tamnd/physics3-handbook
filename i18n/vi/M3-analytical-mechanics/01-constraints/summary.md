@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/01-constraints/summary.md
-source_hash: "41c069a2"
+source_hash: "d8f760f9"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Không gian cấu hình là tập hợp mọi vị trí của một hệ, mỗi vị trí ứng với một điểm. Với một hạt cườm trên vòng, nó là một đường tròn. Với một con lắc kép, nó là một mặt xuyến, một hình vuông có các cạnh đối diện được dán lại.
 - Động năng theo tọa độ suy rộng là một tổng các tích của các tốc độ biến thiên của chúng. Các hệ số của nó có thể phụ thuộc vào các tọa độ, như trong số hạng chứa $\cos(\theta_1 - \theta_2)$ của con lắc kép.
 - Với một hạt cườm trên vòng, các định luật Newton cần lực của vòng và hai phương trình. Một tọa độ và sự không đổi của $K + U$ cho chuyển động trong một dòng. Lực đến sau, từ phương trình theo bán kính: $F_\mathrm{N} = mg(2 + 3\cos\theta)$ với hạt cườm được thả ở đỉnh.
-- Một liên kết holonom là một phương trình giữa các vị trí, và có thể cả thời gian. Mỗi liên kết độc lập loại bỏ một tọa độ. Một liên kết chuyển động, như một cái vòng do động cơ quay, sinh công, và khi đó $K + U$ không phải là hằng số.
+- Một liên kết holonom là một phương trình giữa các vị trí, và có thể cả thời gian. Mỗi liên kết độc lập loại bỏ một tọa độ. Một liên kết chuyển động, như một cái vòng do động cơ quay, có thể sinh công, và khi đó $K + U$ không phải là hằng số.
 - Một liên kết là bất đẳng thức có thể buông ra. Một khối trên một mái vòm trơn rời khỏi nó ở chỗ $\cos\theta = 2/3$, ở hai phần ba bán kính trên tâm.
 - Lăn không trượt trên một đường thẳng là holonom, $x = R\phi$. Lăn trên một mặt phẳng là một liên kết đối với vận tốc mà không phương trình nào giữa các tọa độ thay thế được: một liên kết không holonom. Số vòng quay của một đồng xu phụ thuộc vào đường đi của nó, không phụ thuộc vào hai đầu đường, và một chiếc ô tô có thể dời sang ngang bằng một chuỗi bước không bao giờ trượt ngang.
 

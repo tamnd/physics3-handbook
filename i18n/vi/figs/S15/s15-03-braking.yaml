@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-03-braking.py in Vietnamese.
+'$v\;(\mathrm{km/h})$': '$v\;(\mathrm{km/h})$'
+'$d\;(\mathrm{m})$': '$d\;(\mathrm{m})$'
+'A graph of the braking distance d in metres, from 0 to 85, against the speed v in kilometres per hour, from 0 to 125, with ticks at the speeds 32, 48, 64, 80, 96 and 112. Six dots mark the braking distances of the Highway Code at those speeds: 6, 14, 24, 38, 55 and 75 metres. A curve starts flat at the origin and bends upward more and more steeply. It passes through the dot at 48 and close to all the others.': 'Đồ thị quãng đường phanh d tính bằng mét, từ 0 đến 85, theo tốc độ v tính bằng kilômét trên giờ, từ 0 đến 125, có vạch ở các tốc độ 32, 48, 64, 80, 96 và 112. Sáu chấm đánh dấu quãng đường phanh của Bộ luật Giao thông Đường bộ Anh ở các tốc độ đó: 6, 14, 24, 38, 55 và 75 mét. Một đường cong bắt đầu nằm ngang ở gốc tọa độ rồi cong lên ngày càng dốc. Nó đi qua chấm ở 48 và đi sát tất cả các chấm khác.'

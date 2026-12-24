@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.7pt" height="154.39pt" viewBox="0 0 255.7 154.39">
 <!-- figure b1-10-exr-fish from figs/B1/b1-10-exr-fish.py, function fish; fig:col-exr-fish -->
-<metadata id="m3-figure">{"name": "b1-10-exr-fish", "source": "figs/B1/b1-10-exr-fish.py", "function": "fish", "labels": ["fig:col-exr-fish"], "sha256": "40614e566a34d99f0ba235eb7c9c941f117870af4423e1aed9970ff548b023eb", "alt": "A horizontal line, with air above and water below. A dot below the line is labelled fish, and a dimension line from the surface down to it is labelled 1.0 m. A ray comes from a dot labelled bird at the upper left, meets the surface at an angle labelled 60° from a dashed normal, and bends down to the fish, closer to the normal. A dashed line goes on from the surface along the line of the ray in the water, up and to the left, steeper than the true ray."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-exr-fish", "source": "figs/B1/b1-10-exr-fish.py", "function": "fish", "labels": ["fig:col-exr-fish"], "sha256": "d1e4a32a98d9159c0ca21146e61f1cd24976548dede34e0d6b93bc697819bc07", "alt": "A horizontal line, with air above and water below. A dot below the line is labelled fish, and a dimension line from the surface down to it is labelled 1.0 m. A ray comes from a dot labelled bird at the upper left, meets the surface at an angle labelled 60° from a dashed normal, and bends down to the fish, closer to the normal. A dashed line goes on from the surface along the line of the ray in the water, up and to the left, steeper than the true ray."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

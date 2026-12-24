@@ -10,7 +10,7 @@ Webb's First Deep Field, the cluster of galaxies SMACS 0723 in near-infrared lig
 
 A hundred years ago, no one knew that such galaxies existed. In 1920 astronomers argued whether the faint spiral clouds of the sky lay inside our Galaxy or far beyond it. The answer came from one kind of star, whose light rises and falls with a steady beat. Its period tells its luminosity, and the luminosity and the flux give its distance.
 
-This chapter follows that thread. @sec:hub-nebulae tells how the spiral nebulae became galaxies, and how you can see the nearest large one with your own eyes. @sec:hub-cepheids finds the law of the pulsing stars in Leavitt's data of 1912 and fixes its scale with Gaia. @sec:hub-galaxies sorts the galaxies by shape and maps our neighbours. The later sections find that the galaxies rush apart, and measure how fast.
+This chapter follows that thread. @sec:hub-nebulae tells how the spiral nebulae became galaxies, and how you can see the nearest large one with your own eyes. @sec:hub-cepheids finds the law of the pulsing stars in Leavitt's data of 1912 and fixes its scale with Gaia. @sec:hub-galaxies sorts the galaxies by shape and maps our neighbours. @sec:hub-hubble-law finds that the galaxies move apart, in Hubble's data of 1929 and in modern data. @sec:hub-distance-ladder climbs the ladder of distances and meets two values of the Hubble constant. In @sec:hub-sdss-lab you measure the constant from SDSS spectra, and @sec:hub-misconceptions clears up some wrong pictures.
 
 ## Goals
 
@@ -21,6 +21,7 @@ After this chapter you can:
 - explain why a Cepheid pulses with a period set by its mean density, and how parallaxes fix the zero point of the law;
 - sort galaxies into Hubble's classes, and name the Local Group, the clusters of galaxies and the cosmic web;
 - fit the Hubble law to Hubble's data of 1929 and to modern data, and get the Hubble time;
+- explain why every galaxy sees the same law, so that the law marks no centre;
 - measure the redshift of galaxies from their spectra, and find the Hubble constant with its uncertainty;
 - explain the distance ladder from parallax to supernovae, and why two methods give two values of the Hubble constant.
 

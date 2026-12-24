@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-01-fall.py in Vietnamese.
+'(a)~height': '(a)~độ cao'
+'(b)~speed': '(b)~tốc độ'
+'(a) A graph of height in metres against time in seconds. A curve falls from 20 m at time 0, slowly at first and then faster, and meets the time axis at 2.020 s, where a dot is labelled T. (b) A graph of speed against time. A straight line rises from 0 to 19.81 m/s at 2.020 s, where a dot is labelled v.': '(a) Một đồ thị độ cao tính bằng mét theo thời gian tính bằng giây. Một đường cong đi xuống từ 20 m tại thời điểm 0, lúc đầu chậm rồi nhanh dần, và gặp trục thời gian tại 2,020 s, ở đó có một chấm ghi T. (b) Một đồ thị tốc độ theo thời gian. Một đường thẳng đi lên từ 0 đến 19,81 m/s tại 2,020 s, ở đó có một chấm ghi v.'

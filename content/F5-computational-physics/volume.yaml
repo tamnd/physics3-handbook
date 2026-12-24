@@ -1,0 +1,28 @@
+code: F5
+title: Computational Physics
+description: >-
+  A program that models a physical system is a measuring instrument, and like any instrument it must be tested before its numbers are believed. This volume teaches you to write such programs in Go, from a falling ball to a liquid of a thousand atoms. You learn how a computer stores numbers and where it rounds them, how to find roots and minima, how to differentiate, interpolate and integrate functions and data, and how to follow a comet for ten years with Runge-Kutta methods and a planet for a million with an integrator that keeps energy. Then come matrices, the levels of a quantum well, the fast Fourier transform, and the heat, Poisson and wave equations on a grid, each with its stability limit. The last part uses random numbers: Monte Carlo integration, the Metropolis algorithm and molecular dynamics. Every method comes with a test against a known answer and a convergence test that measures its order. At the end your own Monte Carlo program finds the critical temperature of the two-dimensional Ising model by finite-size scaling, and you compare it with the exact value of Onsager.
+slug: computational-physics
+level: undergraduate
+year: 2
+budget: 432  # the first budget of docs/plan/volumes/F5.md, section 2.3: 394 pages of chapters and 38 of apparatus
+prerequisites: [F3, M1]
+math3: [C1]
+units: SI
+status: draft
+# lean_lib: F5 waits until physics3-lean exports its ties of Physics3.F5 to lean/book.json.
+chapters:
+  - 01-go-for-physicists
+  - 02-numbers-in-a-computer
+  - 03-roots-and-minima
+  - 04-derivatives-and-interpolation
+  - 05-integration
+  - 06-ordinary-differential-equations
+  - 07-hamiltonian-integrators
+  - 08-linear-algebra
+  - 09-boundary-value-problems
+  - 10-fast-fourier-transform
+  - 11-partial-differential-equations
+  - 12-random-numbers
+  - 13-metropolis
+  - 14-molecular-dynamics

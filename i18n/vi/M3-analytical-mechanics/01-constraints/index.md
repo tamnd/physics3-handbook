@@ -1,7 +1,7 @@
 ---
 title: Liên kết và tọa độ suy rộng
 source: content/M3-analytical-mechanics/01-constraints/index.md
-source_hash: "98681ed0"
+source_hash: "ac75e2f5"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Chương này dùng tọa độ cực, máy Atwood, quy tắc đạo hàm hàm h
 ## Dự đoán
 
 ::: figure fig:cns-predict {fig=m3-01-predict width=0.7}
-Một hạt cườm trên một vòng trơn dựng đứng, được thả từ trạng thái nghỉ ở đỉnh với một cú đẩy nhẹ. Trọng lượng $mg$ là lực tác dụng duy nhất.
+Một hạt cườm trên một vòng trơn dựng đứng, được thả từ trạng thái nghỉ ở đỉnh với một cú đẩy nhẹ. Hình chỉ vẽ trọng lượng $mg$; lực của dây là điều cần đoán.
 :::
 
 Trước khi đọc tiếp, hãy nhìn @fig:cns-predict. Hạt cườm bắt đầu từ trạng thái nghỉ ở đỉnh của một vòng trơn và trượt xuống. Ở đáy, dây đẩy hạt cườm mạnh bao nhiêu, tính theo đơn vị trọng lượng của nó, và theo hướng nào? Ở đâu đó trên đường xuống, lực đẩy của dây đổi từ hướng ra ngoài sang hướng vào trong. Hãy đánh dấu chỗ bạn nghĩ điều đó xảy ra, và viết ra một lí do. @sec:cns-generalized-coordinates trả lời cả hai câu hỏi.
