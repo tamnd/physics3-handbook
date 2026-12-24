@@ -8,9 +8,9 @@ In 1686 Gottfried Wilhelm Leibniz argued that the true measure of a motion is th
 
 In the 1720s the Dutch physicist Willem 's Gravesande dropped brass balls into soft clay. The depth of each dent grew with the height of the drop, so with the square of the speed. In 1740 Émilie du Châtelet used such results in her *Institutions de physique* to argue for the square of the speed. Her book carried the idea of *vis viva* to many readers in France.
 
-In 1807 Thomas Young used the word "energy" for the mass times the speed squared. In 1829 Gaspard-Gustave Coriolis, who named work, put the factor $\tfrac12$ in front. With it, the work of the net force equals the change of the store, as in @eq:kpe-work-energy. In 1853 the Scottish engineer William Rankine named potential energy. In the 1860s William Thomson and Peter Guthrie Tait brought "kinetic energy" into use in their books.
+In 1807 Thomas Young used the word "energy" for the mass times the speed squared. In 1829 Gaspard-Gustave Coriolis, who named work, put the factor $\tfrac12$ in front. With it, the work of the net force equals the change of the kinetic energy, as in @eq:kpe-work-energy. In 1853 the Scottish engineer William Rankine named potential energy. In the 1860s William Thomson and Peter Guthrie Tait brought "kinetic energy" into use in their books.
 
-Robert Hooke published his law of springs in 1678, as a Latin riddle: "as the stretch, so the force". The energy of @eq:kpe-spring follows from it and from the work of Chapter 2.
+In 1676 Robert Hooke hid his law of springs in a Latin anagram. In 1678 he gave the answer: "as the stretch, so the force". The energy of @eq:kpe-spring follows from it and from the work of Chapter 2.
 
 ## Uses today
 
@@ -42,6 +42,6 @@ Schools film falls, throws and bounces with phones and measure them frame by fra
 
 ## Where it goes
 
-Chapter 4 adds the stores of this chapter into one sum and states when that sum stays the same. It also follows the energy that drag and friction take, into thermal energy. That is where the trampoline bed, the foam ball of @exr:kpe-foam and the skidding car go next. Chapter 5 divides an energy by the time it takes to get the power. Chapter 11 adds the energy of turning, which the wheels of a braking car and a rolling ball carry.
+Chapter 4 adds the stores of this chapter into one sum and states when that sum stays the same. It also follows the energy that drag and friction take, into thermal energy. That is where the trampoline bed, the foam ball of @exr:kpe-foam and the skidding car go next. Chapter 5 finds the power, the energy passed on in each second. Chapter 11 adds the energy of turning, which the wheels of a braking car and a rolling ball carry.
 
-M1 Mechanics, Chapter 6, derives the work-energy theorem for forces that change and paths that curve. There a potential energy comes from the integral of a force, and $\tfrac12 k x^2$ comes out of it. Students often quote the theorem without being able to use it [@lawson1987]. @exr:kpe-same-push comes from their test with two carts and the same force. The parabola of $K$ against $v$ is the curve $y = a x^2$ of math3:S15, Chapter 9.
+M1 Mechanics, Chapter 6, derives the work-energy theorem for forces that change and paths that curve. There a potential energy comes from the integral of a force, and $\tfrac12 k x^2$ comes out of it. Students often quote the theorem without being able to use it [@lawson1987]. @exr:kpe-same-push comes from the test of Lawson and McDermott, with two carts and the same force. The parabola of $K$ against $v$ is the curve $y = a x^2$ of math3:S15, Chapter 9.

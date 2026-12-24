@@ -12,9 +12,9 @@ Năm 1686, Gottfried Wilhelm Leibniz lập luận rằng thước đo đúng c�
 
 Trong những năm 1720, nhà vật lí người Hà Lan Willem 's Gravesande thả các quả cầu bằng đồng thau rơi xuống đất sét mềm. Độ sâu của mỗi vết lõm tăng theo độ cao thả, tức tăng theo bình phương tốc độ. Năm 1740, Émilie du Châtelet dùng những kết quả như vậy trong quyển *Institutions de physique* để bênh vực bình phương tốc độ. Quyển sách của bà đưa ý tưởng *vis viva* tới nhiều độc giả ở Pháp.
 
-Năm 1807, Thomas Young dùng từ "energy" (năng lượng) cho khối lượng nhân bình phương tốc độ. Năm 1829, Gaspard-Gustave Coriolis, người đặt tên cho công, thêm thừa số $\tfrac12$ vào phía trước. Nhờ thừa số này, công của hợp lực bằng độ biến thiên của kho năng lượng đó, như ở @eq:kpe-work-energy. Năm 1853, kĩ sư người Scotland William Rankine đặt tên cho thế năng. Trong những năm 1860, William Thomson và Peter Guthrie Tait đưa thuật ngữ "kinetic energy" (động năng) vào sử dụng trong sách của họ.
+Năm 1807, Thomas Young dùng từ "energy" (năng lượng) cho khối lượng nhân bình phương tốc độ. Năm 1829, Gaspard-Gustave Coriolis, người đặt tên cho công, thêm thừa số $\tfrac12$ vào phía trước. Nhờ thừa số này, công của hợp lực bằng độ biến thiên động năng, như ở @eq:kpe-work-energy. Năm 1853, kĩ sư người Scotland William Rankine đặt tên cho thế năng. Trong những năm 1860, William Thomson và Peter Guthrie Tait đưa thuật ngữ "kinetic energy" (động năng) vào sử dụng trong sách của họ.
 
-Robert Hooke công bố định luật lò xo năm 1678, dưới dạng một câu đố bằng tiếng Latinh: "độ giãn thế nào, lực thế ấy". Năng lượng ở @eq:kpe-spring suy ra từ định luật đó và từ công ở Chương 2.
+Năm 1676, Robert Hooke giấu định luật lò xo trong một câu đố đảo chữ bằng tiếng Latinh. Năm 1678, ông công bố lời giải: "độ giãn thế nào, lực thế ấy". Năng lượng ở @eq:kpe-spring suy ra từ định luật đó và từ công ở Chương 2.
 
 ## Ứng dụng ngày nay
 
@@ -46,6 +46,6 @@ Trường học quay phim các chuyển động rơi, ném và nảy bằng đi�
 
 ## Tiếp theo
 
-Chương 4 cộng các kho của chương này thành một tổng và phát biểu khi nào tổng đó giữ nguyên. Chương 4 cũng theo dõi phần năng lượng mà lực cản và lực ma sát lấy đi, chuyển thành nhiệt năng. Mặt bạt nhún, quả bóng xốp ở @exr:kpe-foam và ô tô trượt bánh sẽ được xét tiếp ở đó. Chương 5 chia năng lượng cho thời gian chuyển hóa năng lượng đó, để có công suất. Chương 11 thêm năng lượng của chuyển động quay, mà các bánh xe của ô tô đang phanh và quả bóng đang lăn mang theo.
+Chương 4 cộng các kho của chương này thành một tổng và phát biểu khi nào tổng đó giữ nguyên. Chương 4 cũng theo dõi phần năng lượng mà lực cản và lực ma sát lấy đi, chuyển thành nhiệt năng. Mặt bạt nhún, quả bóng xốp ở @exr:kpe-foam và ô tô trượt bánh sẽ được xét tiếp ở đó. Chương 5 tìm công suất, tức năng lượng được truyền đi trong mỗi giây. Chương 11 thêm năng lượng của chuyển động quay, mà các bánh xe của ô tô đang phanh và quả bóng đang lăn mang theo.
 
-Tập M1 Cơ học, Chương 6, chứng minh định lí động năng cho các lực thay đổi và các đường đi cong. Ở đó thế năng có được từ tích phân của lực, và $\tfrac12 k x^2$ suy ra từ tích phân đó. Học sinh thường nhắc lại định lí này mà không biết cách dùng [@lawson1987]. @exr:kpe-same-push lấy từ bài kiểm tra của các tác giả đó, với hai xe đẩy và cùng một lực. Parabol của $K$ theo $v$ là đường cong $y = a x^2$ ở math3:S15, Chương 9.
+Tập M1 Cơ học, Chương 6, chứng minh định lí động năng cho các lực thay đổi và các đường đi cong. Ở đó thế năng có được từ tích phân của lực, và $\tfrac12 k x^2$ suy ra từ tích phân đó. Học sinh thường nhắc lại định lí này mà không biết cách dùng [@lawson1987]. @exr:kpe-same-push lấy từ bài kiểm tra của Lawson và McDermott, với hai xe đẩy và cùng một lực. Parabol của $K$ theo $v$ là đường cong $y = a x^2$ ở math3:S15, Chương 9.

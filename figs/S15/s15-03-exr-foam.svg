@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.32pt" height="178.71pt" viewBox="0 0 291.32 178.71">
 <!-- figure s15-03-exr-foam from figs/S15/s15-03-exr-foam.py, function foam; fig:kpe-exr-foam -->
-<metadata id="m3-figure">{"name": "s15-03-exr-foam", "source": "figs/S15/s15-03-exr-foam.py", "function": "foam", "labels": ["fig:kpe-exr-foam"], "sha256": "30e8f367a6e77f169c26e826b5d1c923ee850db266bb860554a9c7e890c2a16f", "alt": "A graph of the height h in metres, from 0 to 2.2, against the time t in seconds, from 0 to 0.65. Thirteen dots start at 2.0 metres and fall along a curve to about 0.3 metres at 0.6 seconds. A dashed grey curve for a fall with no drag starts at the same point and falls a little faster, so that the dots lie above it by more and more, by about 0.1 metres at 0.6 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-exr-foam", "source": "figs/S15/s15-03-exr-foam.py", "function": "foam", "labels": ["fig:kpe-exr-foam"], "sha256": "086fca5890974e7f37ff2aaa8e3786265533cd9f6b76d0f9f486bbd06d6f25e4", "alt": "A graph of the height h in metres, from 0 to 2.2, against the time t in seconds, from 0 to 0.65. Thirteen dots start at 2.0 metres and fall along a curve to about 0.3 metres at 0.6 seconds. A dashed grey curve for a fall with no drag starts at the same point and falls a little faster, so that the dots lie above it by more and more, by about 0.1 metres at 0.6 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

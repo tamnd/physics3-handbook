@@ -322,7 +322,7 @@ Drop a vertical line from the beam. With the ropes at $\theta$, the seat is $L\c
 :::
 
 ::: answer exr:kpe-claims
-(a) Four times. (b) It has $U_g$. (c) $U_g$ can be negative. (d) A force pulls it, not its energy. (e) Four times.
+(a) Four times. (b) It has $U_g$. (c) $U_g$ can be negative. (d) A force speeds it up, not its energy. (e) Four times.
 :::
 
 ::: solution exr:kpe-claims
