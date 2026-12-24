@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.07pt" height="186.14pt" viewBox="0 0 296.07 186.14">
 <!-- figure t1-13-around from figs/T1/t1-13-around.py, function around; fig:rgs-around -->
-<metadata id="m3-figure">{"name": "t1-13-around", "source": "figs/T1/t1-13-around.py", "function": "around", "labels": ["fig:rgs-around"], "sha256": "2b20b1a29c0f7023142e32334042c4bf7bc2d1e9135d37570d8c45e995bf8117", "alt": "The pressure of carbon dioxide in bar, from 20 to 120, against the temperature from minus 20 to 60 degrees Celsius. A line rises from 20 bar at minus 20 degrees to 74 bar at 31 degrees and ends there at the critical point. Liquid lies above the line and gas below it. Path A goes straight up at 15 degrees across the line. Path B starts at the same point, goes right to 50 degrees, up to 110 bar and back to 15 degrees without a crossing."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-around", "source": "figs/T1/t1-13-around.py", "function": "around", "labels": ["fig:rgs-around"], "sha256": "09b33d0d542409dc99c78d482cf0b18db056ee5774b544762eb6e2e531bb2d27", "alt": "The pressure of carbon dioxide in bar, from 20 to 120, against the temperature from minus 20 to 60 degrees Celsius. A line rises from 20 bar at minus 20 degrees to 74 bar at 31 degrees and ends there at the critical point. Liquid lies above the line and gas below it. Path A goes straight up at 15 degrees across the line. Path B starts at the same point, goes right to 50 degrees, up to 110 bar and back to 15 degrees without a crossing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

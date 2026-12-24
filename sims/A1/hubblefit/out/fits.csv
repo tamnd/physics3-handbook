@@ -1,0 +1,11 @@
+# go run ./A1/hubblefit -out A1/hubblefit/out
+set,method,corrected,n,h,sigma_h,sigma_h_scatter,chi2,dof,rms_kms,pec_kms,hubble_time_gyr
+hubble1929,plain,false,24,423.94,42.15,42.15,23.0,23,224,0,2.306
+hubble1929-cf4,weighted,false,24,50.99,6.46,4.00,8.8,23,183,300,19.175
+hubble1929-cf4,plain,false,24,51.09,3.99,3.99,23.0,23,183,0,19.138
+cf4-snia,weighted,false,988,73.39,0.17,0.19,1105.6,987,966,300,13.324
+cf4-snia,plain,false,988,72.88,0.19,0.19,987.0,987,962,0,13.417
+cf4-snia,weighted,true,988,75.77,0.18,0.19,1137.4,987,1022,300,12.905
+cf4-snia-200,weighted,false,771,73.83,0.22,0.24,919.5,770,841,300,13.244
+lab,weighted,false,11,69.68,1.24,1.03,6.9,10,487,300,14.034
+lab,plain,false,11,70.21,0.93,0.93,10.0,10,479,0,13.926

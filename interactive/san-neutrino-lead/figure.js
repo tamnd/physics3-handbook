@@ -48,7 +48,7 @@ phbFigure("san-neutrino-lead", (function () {
         out.push(tx("num", x, YB + 16, en ? d[1] : d[2]));
       });
       out.push(ln("axis", X0, YB, X1 + 10, YB));
-      out.push(tx("lab", X0, YB - 6, en ? "lead over the light" : "\u0111i tr\u01b0\u1edbc \u00e1nh s\u00e1ng", "start"));
+      out.push(tx("lab", xb + 5, YB - 6, en ? "lead over the light" : "\u0111i tr\u01b0\u1edbc \u00e1nh s\u00e1ng", "start"));
       out.push('<circle class="dot-a" cx="' + f(xo) + '" cy="' + (YA - 30) + '" r="4"/>');
       out.push(tx("lab", xo - 8, YA - 26, "OPERA 2011", "end"));
       // the marker, its value and its lead

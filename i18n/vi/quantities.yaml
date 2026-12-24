@@ -784,6 +784,12 @@ linear coefficient of the parabola through the dips: hệ số bậc nhất củ
 quadratic coefficient of the parabola through the dips: hệ số bậc hai của parabol qua các đáy
 intercept of the line through the spacings: tung độ gốc của đường thẳng qua các khoảng cách
 slope of the line through the spacings: hệ số góc của đường thẳng qua các khoảng cách
+intercept of the line through the layer voltages: tung độ gốc của đường thẳng qua các hiệu điện thế của lớp sáng
+slope of the line through the layer voltages: hệ số góc của đường thẳng qua các hiệu điện thế của lớp sáng
+first ionization energy: năng lượng ion hoá thứ nhất
+effective charge number of the outer electron: số điện tích hiệu dụng của electron ngoài cùng
+energy of a photon: năng lượng của một photon
+depth of a trap: độ sâu của một bẫy
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -1078,3 +1084,19 @@ angle that a heater strip subtends: góc mà dải đốt chắn
 "time in units of the diffusion time, D t/L^2": thời gian theo đơn vị thời gian khuếch tán, D t/L^2
 entropy: entropy
 change of the entropy: độ biến thiên entropy
+
+# M3 Analytical Mechanics
+
+number of degrees of freedom of a system: số bậc tự do của một hệ
+number of independent equations of constraint: số phương trình liên kết độc lập
+heading of a rolling coin or of a car: hướng của một đồng xu lăn hay của một chiếc ô tô
+# F5 chapter 1, Go for physicists
+error of the landing time: sai số của thời điểm chạm đất
+
+# R1 Special Relativity (the other names of R1 are the names above)
+
+velocity of a body: vận tốc của một vật
+velocity of a body after a collision: vận tốc của một vật sau va chạm
+speed of sound in air: tốc độ âm thanh trong không khí
+time of a round trip of light along the ether wind: thời gian ánh sáng đi và về dọc theo gió ête
+time of a round trip of light across the ether wind: thời gian ánh sáng đi và về ngang qua gió ête

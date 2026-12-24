@@ -1,0 +1,10 @@
+# The labels of figs/B1/b1-10-exr-filters.py in Vietnamese.
+'wavelength (nm)': 'bước sóng (nm)'
+'yellow': 'vàng'
+'cyan': 'lục lam'
+'magenta': 'hồng sẫm'
+'blue': 'lam'
+'green': 'lục'
+'red': 'đỏ'
+? 'A scale of wavelength from 400 to 700 nanometres along the bottom, with dashed vertical lines at 500 and 600. Above it the three thirds are labelled blue, green and red. Three rows of bars: the row labelled yellow has a bar from 500 to 700; the row labelled cyan has a bar from 400 to 600; the row labelled magenta has two bars, from 400 to 500 and from 600 to 700.'
+: 'Một thang bước sóng từ 400 tới 700 nanômét dọc phía dưới, với các đường nét đứt thẳng đứng ở 500 và 600. Phía trên, ba phần ba có nhãn lam, lục và đỏ. Ba hàng thanh: hàng có nhãn vàng có một thanh từ 500 tới 700; hàng có nhãn lục lam có một thanh từ 400 tới 600; hàng có nhãn hồng sẫm có hai thanh, từ 400 tới 500 và từ 600 tới 700.'

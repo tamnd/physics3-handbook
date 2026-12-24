@@ -1,0 +1,65 @@
+# B1, chapter 10, fig:col-drop-ray. A ray of sunlight enters a round drop of water at the height b of the radius
+# above its centre, is reflected once at the back and leaves at 180° - D from the line back toward the Sun, with
+# D = 180° + 2 theta_i - 4 theta_r (eq:col-deviation), sin theta_i = b and sin theta_r = b/n. The index n of water
+# comes from the wavelength by the formula of Daimon and Masumura (_b1_10.n_water). The reader sets b and the
+# wavelength; the readout gives n, the angle 180° - D of the ray and the rainbow angle of that colour, the largest
+# 180° - D of all b (eq:col-bow). Left: the drop and the ray. Right: 180° - D against b, with the ray marked.
+# The still picture is b = 0.86 and n = 1.333; the moving one starts at 590 nm, n = 1.3333.
+inputs:
+  - key: b
+    label:
+      en: "Height of the ray above the centre, <var>b</var> (fraction of the radius)"
+      vi: "Độ cao của tia trên tâm, <var>b</var> (phần của bán kính)"
+    min: 0.02
+    max: 1
+    step: 0.01
+    start: 0.86
+  - key: lam
+    label:
+      en: "Wavelength, <var>λ</var> (nm)"
+      vi: "Bước sóng, <var>λ</var> (nm)"
+    min: 400
+    max: 700
+    step: 10
+    start: 590
+readout:
+  - key: n
+    label:
+      en: "index of water, <var>n</var>"
+      vi: "chiết suất của nước, <var>n</var>"
+    digits: 4
+  - key: a
+    label:
+      en: "angle of this ray, 180° − <var>D</var>"
+      vi: "góc của tia này, 180° − <var>D</var>"
+    unit: "°"
+    digits: 1
+  - key: bw
+    label:
+      en: "rainbow angle of this colour"
+      vi: "góc cầu vồng của màu này"
+    unit: "°"
+    digits: 1
+say:
+  near:
+    en: "This ray leaves close to the rainbow angle of its colour. The rays near it leave at almost the same angle, so they bunch up there."
+    vi: "Tia này đi ra gần góc cầu vồng của màu của nó. Các tia ở gần nó đi ra dưới góc gần như bằng nhau, nên chúng dồn lại ở đó."
+  below:
+    en: "This ray leaves at {a}°. No ray of this colour that is reflected once leaves at more than {bw}°."
+    vi: "Tia này đi ra dưới góc {a}°. Không tia nào của màu này phản xạ một lần lại đi ra dưới góc lớn hơn {bw}°."
+# ex:col-drop-half: b = 0.5 leaves at 28.1°. sec:col-rainbow: the angle stops near b = 0.86 at about 42°; red light
+# of 700 nm has the rainbow angle 42.4° and violet light of 400 nm 40.6°. chk:col-rainbow 1: b = 1 leaves at 14.4°.
+# exr:col-two-rays: b = 0.3 leaves at 17.1°.
+checks:
+  - in: {b: 0.5}
+    out: {n: 1.3333273129635637, a: 28.097669957673276, bw: 42.03053346080128, say: below}
+  - in: {b: 0.86}
+    out: {a: 42.03040953370706, say: near}
+  - in: {b: 0.86, lam: 700}
+    out: {n: 1.3305175905571305, a: 42.4392168385572, bw: 42.440477465282385, say: near}
+  - in: {b: 0.86, lam: 400}
+    out: {n: 1.3435566805385404, a: 40.561580446882346, bw: 40.56742301259416, say: near}
+  - in: {b: 1}
+    out: {a: 14.36268495325993, say: below}
+  - in: {b: 0.3}
+    out: {a: 17.0965453683271, say: below}

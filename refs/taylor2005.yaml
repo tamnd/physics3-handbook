@@ -1,0 +1,10 @@
+key: taylor2005
+type: book
+authors: [John R. Taylor]
+title: Classical Mechanics
+publisher: University Science Books
+address: Sausalito
+year: 2005
+isbn: 978-1-891389-22-1
+open: false
+note: An undergraduate text of mechanics for the second year, with Lagrange's equations from Chapter 7, generalized coordinates, constraint forces and many worked problems. The level of M3, and the source of its notation for the Lagrangian.

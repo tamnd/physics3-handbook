@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-10-deviation.py in Vietnamese.
+'$\text{angle}$': '$\text{góc}$'
+'no rays': 'không có tia'
+'one reflection': 'một lần phản xạ'
+'two reflections': 'hai lần phản xạ'
+'red 42.4°': 'đỏ 42.4°'
+'red 50.2°': 'đỏ 50.2°'
+? 'A graph of the angle from the direction back toward the Sun, from 0 to 90 degrees, against the point of entry b, from 0 to 1. Two lower curves, labelled one reflection, rise from 0 at b equal to 0, flatten near b equal to 0.86 and fall back toward the right edge; the solid one, red, peaks at 42.4 degrees and the dashed one, violet, at 40.6 degrees. Two upper curves, labelled two reflections, come down from the top of the graph, reach a lowest value near b equal to 0.95 and rise again; the solid one, red, bottoms at 50.2 degrees and the dashed one, violet, at 53.6 degrees. A shaded horizontal band between 42.4 and 50.2 degrees is labelled no rays.'
+: 'Một đồ thị của góc tính từ hướng ngược về phía Mặt Trời, từ 0 tới 90 độ, theo điểm đi vào b, từ 0 tới 1. Hai đường cong dưới, có nhãn một lần phản xạ, đi lên từ 0 tại b bằng 0, thoải dần gần b bằng 0,86 và giảm trở lại về phía mép phải; đường liền, màu đỏ, đạt đỉnh ở 42,4 độ và đường nét đứt, màu tím, ở 40,6 độ. Hai đường cong trên, có nhãn hai lần phản xạ, đi xuống từ đỉnh đồ thị, đạt giá trị thấp nhất gần b bằng 0,95 rồi lại đi lên; đường liền, màu đỏ, thấp nhất ở 50,2 độ và đường nét đứt, màu tím, ở 53,6 độ. Một dải nằm ngang được tô bóng giữa 42,4 và 50,2 độ có nhãn không có tia.'

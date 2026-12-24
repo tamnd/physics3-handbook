@@ -1,0 +1,52 @@
+# T1, chapter 14, fig:stt-macrostates. The chance of each share of heads for a number of fair coins that the reader sets.
+# The checks repeat numbers of the text: 6/16 for four coins, 0.0796 and 96 % for 100 coins, and widths of 5 % and 2.5 %.
+inputs:
+  - key: n
+    label:
+      en: "Number of coins"
+      vi: "Số đồng xu"
+    min: 2
+    max: 1000
+    step: 2
+    start: 4
+readout:
+  - key: top
+    label:
+      en: "Chance of exactly one half"
+      vi: "Xác suất để đúng một nửa ngửa"
+    unit: ""
+    digits: 3
+  - key: w
+    label:
+      en: "Width of the peak, as a share of the coins"
+      vi: "Độ rộng của đỉnh, theo tỉ lệ số đồng xu"
+    unit: "%"
+    digits: 1
+  - key: mid
+    label:
+      en: "Chance of a share from 0.4 to 0.6"
+      vi: "Xác suất để tỉ lệ nằm từ 0,4 đến 0,6"
+    unit: "%"
+    digits: 2
+say:
+  few:
+    en: "With so few coins almost anything can happen. Add coins and watch the hill."
+    vi: "Với ít đồng xu như thế, gần như điều gì cũng có thể xảy ra. Hãy thêm đồng xu và nhìn ngọn đồi."
+  some:
+    en: "A hill appears at one half. The dashed bell curve already fits it."
+    vi: "Một ngọn đồi hiện ra ở một nửa. Đường hình chuông nét đứt đã khớp với nó."
+  many:
+    en: "The hill is getting narrow. Four times as many coins make it half as wide."
+    vi: "Ngọn đồi hẹp dần. Số đồng xu tăng bốn lần thì đồi hẹp đi một nửa."
+  end:
+    en: "Nearly every throw is near one half now. A breath of air has ten billion billion times as many molecules as this."
+    vi: "Giờ gần như lần tung nào cũng gần một nửa. Một hơi thở có số phân tử gấp mười tỉ tỉ lần số này."
+checks:
+  - in: {}
+    out: {top: 0.375, w: 25, mid: 37.5, say: few}
+  - in: {n: 20}
+    out: {top: 0.176197052001953, say: some}
+  - in: {n: 100}
+    out: {top: 0.0795892373871788, w: 5, mid: 96.4799799782304, say: many}
+  - in: {n: 400}
+    out: {w: 2.5, say: end}

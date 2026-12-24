@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-01-euler-steps.py in Vietnamese.
+'exact': 'chính xác'
+'Euler steps': 'các bước Euler'
+'(a)~height': '(a)~độ cao'
+'(b)~velocity': '(b)~vận tốc'
+'(a) A graph of height against time. A smooth curve falls from 20 m and meets the ground at 2.020 s. Nine dots, one every quarter second, lie above it, joined by straight pieces; the first piece is flat. The broken line meets the ground at 2.145 s. (b) A graph of velocity against time. A straight line falls from 0 to about minus 20 m/s at 2.020 s. A staircase of flat steps, each a quarter second long, lies above it, starting at 0 and ending at minus 19.6 m/s at 2.145 s.': '(a) Một đồ thị độ cao theo thời gian. Một đường cong trơn rơi từ 20 m và chạm mặt đất tại 2,020 s. Chín chấm, cứ một phần tư giây một chấm, nằm phía trên nó, nối với nhau bằng các đoạn thẳng; đoạn đầu tiên nằm ngang. Đường gấp khúc chạm mặt đất tại 2,145 s. (b) Một đồ thị vận tốc theo thời gian. Một đường thẳng đi xuống từ 0 đến khoảng âm 20 m/s tại 2,020 s. Một hình bậc thang gồm các bậc nằm ngang, mỗi bậc dài một phần tư giây, nằm phía trên nó, bắt đầu tại 0 và kết thúc tại âm 19,6 m/s tại 2,145 s.'

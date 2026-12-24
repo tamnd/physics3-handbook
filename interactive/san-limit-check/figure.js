@@ -6,9 +6,9 @@
    same range at theta and 90 - theta. */
 phbFigure("san-limit-check", (function () {
   var W = 400, H = 280, X0 = 56, X1 = 376, Y0 = 248, YK = 150 / 1.1, TOL = 1e-9;
-  var NAME = ["R = <tspan class=\"it\">v</tspan>\u00b2 sin 2\u03b8/<tspan class=\"it\">g</tspan>",
-    "R = <tspan class=\"it\">v</tspan>\u00b2 sin \u03b8/<tspan class=\"it\">g</tspan>",
-    "R = <tspan class=\"it\">v</tspan>\u00b2 sin \u03b8 cos \u03b8/<tspan class=\"it\">g</tspan>"];
+  var NAME = ["<tspan class=\"it\">R</tspan> = <tspan class=\"it\">v</tspan>\u00b2 sin 2\u03b8/<tspan class=\"it\">g</tspan>",
+    "<tspan class=\"it\">R</tspan> = <tspan class=\"it\">v</tspan>\u00b2 sin \u03b8/<tspan class=\"it\">g</tspan>",
+    "<tspan class=\"it\">R</tspan> = <tspan class=\"it\">v</tspan>\u00b2 sin \u03b8 cos \u03b8/<tspan class=\"it\">g</tspan>"];
   function f(x) { return Number(x).toFixed(2); }
   function X(th) { return X0 + (X1 - X0) * th / 90; }
   function Y(r) { return Y0 - YK * r; }
@@ -55,7 +55,7 @@ phbFigure("san-limit-check", (function () {
       out.push(ln("axis", X0, Y0, X1, Y0));
       out.push(ln("axis", X0, Y0, X0, Y(1.1)));
       out.push(tx("lab", X1, Y0 + 28, en ? "\u03b8 (degrees)" : "\u03b8 (\u0111\u1ed9)", "end"));
-      out.push(tx("lab", X0 + 4, Y(1.1) - 4, "R/(<tspan class=\"it\">v</tspan>\u00b2/<tspan class=\"it\">g</tspan>)", "start"));
+      out.push(tx("lab", X0 + 4, Y(1.1) - 4, "<tspan class=\"it\">R</tspan>/(<tspan class=\"it\">v</tspan>\u00b2/<tspan class=\"it\">g</tspan>)", "start"));
       if (k !== 1) {
         out.push(curve("ref", 1));
         out.push(tx("lab", X(45), Y(1) - 6, en ? "right" : "\u0111\u00fang"));

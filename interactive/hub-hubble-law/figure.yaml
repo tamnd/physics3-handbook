@@ -1,0 +1,102 @@
+# A1, chapter 11, fig:hub-modern-law. The Hubble law today, as the still program figs/A1/a1-11-modern-law.py: the
+# velocity cz against the distance for the 988 galaxies of Cosmicflows-4 (tully2023) with a type Ia supernova, in the
+# data set cf4-hubble, and the weighted fit through the origin of the sim hubblefit. The reader keeps the galaxies
+# out to a distance dmax, sets the spread pec of the peculiar velocities in the weights, and lays a line of their own.
+# At the start, all 988 galaxies and pec = 300 km/s, the fit is that of the text and of fits.csv of hubblefit:
+# 73.39 km/(s Mpc), error 0.17, Hubble time 13.32 Gyr, plain fit 72.88; with dmax = 200 Mpc it is 73.83 from 771
+# galaxies. The line of the reader starts at 70 km/(s Mpc), a Hubble time of 13.97 Gyr.
+inputs:
+  - key: H
+    label:
+      en: "Your line, <var>H</var><sub>0</sub> (km/(s Mpc))"
+      vi: "Đường của bạn, <var>H</var><sub>0</sub> (km/(s Mpc))"
+    min: 40
+    max: 110
+    step: 0.5
+    start: 70
+  - key: dmax
+    label:
+      en: "Keep the galaxies out to <var>d</var><sub>max</sub> (Mpc)"
+      vi: "Giữ các thiên hà đến <var>d</var><sub>max</sub> (Mpc)"
+    min: 20
+    max: 400
+    step: 5
+    start: 400
+  - key: pec
+    label:
+      en: "Spread of the peculiar velocities, <var>σ</var><sub>p</sub> (km/s)"
+      vi: "Độ tản của vận tốc riêng, <var>σ</var><sub>p</sub> (km/s)"
+    min: 0
+    max: 1000
+    step: 50
+    start: 300
+readout:
+  - key: n
+    label:
+      en: "Galaxies in the fit"
+      vi: "Số thiên hà trong phép khớp"
+    unit: ""
+    digits: 0
+  - key: Hfit
+    label:
+      en: "Weighted fit, <var>H</var><sub>0</sub>"
+      vi: "Khớp có trọng số, <var>H</var><sub>0</sub>"
+    unit: "km/(s Mpc)"
+    digits: 2
+  - key: sH
+    label:
+      en: "Its error from the scatter, <var>σ</var><sub><var>H</var></sub>"
+      vi: "Sai số của nó từ độ tản, <var>σ</var><sub><var>H</var></sub>"
+    unit: "km/(s Mpc)"
+    digits: 2
+  - key: Hplain
+    label:
+      en: "Plain fit, no weights"
+      vi: "Khớp thường, không trọng số"
+    unit: "km/(s Mpc)"
+    digits: 2
+  - key: tfit
+    label:
+      en: "Hubble time of the fit, 1/<var>H</var><sub>0</sub>"
+      vi: "Thời gian Hubble của phép khớp, 1/<var>H</var><sub>0</sub>"
+    unit: "Gyr"
+    digits: 2
+  - key: tline
+    label:
+      en: "Hubble time of your line"
+      vi: "Thời gian Hubble của đường của bạn"
+    unit: "Gyr"
+    digits: 2
+say:
+  all:
+    en: "All {n} galaxies give H₀ = {Hfit} ± {sH} km/(s Mpc), a Hubble time of {tfit} Gyr. Your line, H₀ = {H_en}, gives {tline} Gyr. The error counts only the scatter, not the zero point of the distances."
+    vi: "Cả {n} thiên hà cho H₀ = {Hfit} ± {sH} km/(s Mpc), thời gian Hubble {tfit} Gyr. Đường của bạn, H₀ = {H_vi}, cho {tline} Gyr. Sai số chỉ tính độ tản, không tính điểm không của các khoảng cách."
+  cut:
+    en: "The {n} galaxies within {dmax_en} Mpc give H₀ = {Hfit} ± {sH} km/(s Mpc), a Hubble time of {tfit} Gyr. Your line, H₀ = {H_en}, gives {tline} Gyr."
+    vi: "{n} thiên hà trong phạm vi {dmax_vi} Mpc cho H₀ = {Hfit} ± {sH} km/(s Mpc), thời gian Hubble {tfit} Gyr. Đường của bạn, H₀ = {H_vi}, cho {tline} Gyr."
+  near:
+    en: "Within {dmax_en} Mpc only {n} galaxies remain, and peculiar velocities of a few hundred km/s are a large share of their speeds. The fit gives H₀ = {Hfit} ± {sH} km/(s Mpc)."
+    vi: "Trong phạm vi {dmax_vi} Mpc chỉ còn {n} thiên hà, và vận tốc riêng vài trăm km/s chiếm phần lớn trong tốc độ của chúng. Phép khớp cho H₀ = {Hfit} ± {sH} km/(s Mpc)."
+checks:
+  # The start, fig:hub-modern-law and sec:hub-hubble-law: 988 galaxies, the weighted fit 73.39 with an error of
+  # 0.17 and the plain fit 72.88 (fits.csv of hubblefit, set cf4-snia), Hubble time 13.32 Gyr (13.324 in fits.csv);
+  # the line of 70 km/(s Mpc) gives the Hubble time of 13.97 Gyr of the text.
+  - in: {}
+    out: {n: 988, Hfit: 73.38553286602071, sH: 0.17490203976397656, Hplain: 72.87772179738718,
+          tfit: 13.324142886073341, tline: 13.968561795392732, say: all}
+  # Within 200 Mpc: 73.83 from 771 galaxies, the set cf4-snia-200 of hubblefit (error 0.22).
+  - in: {dmax: 200}
+    out: {n: 771, Hfit: 73.83022684059546, sH: 0.21677872513724353, dmax_en: "200", say: cut}
+  # With no spread of the peculiar velocities, the weights come from the errors of the distances alone.
+  - in: {pec: 0}
+    out: {n: 988, Hfit: 73.6367709073489, sH: 0.1484278885559257, say: all}
+  # Near galaxies: within 50 Mpc 120 remain, within 20 Mpc 19, and the fit wanders.
+  - in: {dmax: 50}
+    out: {n: 120, Hfit: 74.3522671220939, sH: 1.0613410784825918, say: near}
+  - in: {dmax: 20}
+    out: {n: 19, Hfit: 79.16811441488674, sH: 4.821330330754396, say: near}
+  # A line of 100 km/(s Mpc) gives a Hubble time of 9.78 Gyr; the fit does not move with the line of the reader.
+  - in: {H: 100}
+    out: {tline: 9.777993256774915, Hfit: 73.38553286602071, H_en: "100"}
+  - in: {H: 73.5}
+    out: {tline: 13.303392186088319, H_en: "73.5", H_vi: "73,5"}

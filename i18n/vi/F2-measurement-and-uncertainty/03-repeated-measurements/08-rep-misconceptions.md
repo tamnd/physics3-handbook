@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/03-repeated-measurements/08-rep-misconceptions.md
-source_hash: "39e90bae"
+source_hash: "1c47e03d"
 translator: agent
 reviewed_by: ""
 ---
 
-Sáu ý tưởng sai về các số đọc lặp lại thường gặp trong các báo cáo thực hành. Mỗi ý tưởng đi kèm với bằng chứng chống lại nó.
+Các số đọc lặp lại dễ dẫn tới sáu ý sai, và báo cáo thực hành có đủ cả sáu. Dưới đây, mỗi ý được trả lời bằng các kết quả của chương này.
 
 ::: misconception mis:rep-s-falls (Độ lệch chuẩn giảm khi bạn lấy thêm số đọc)
 Độ lệch chuẩn thực nghiệm $s(q_k)$ ước lượng độ tản $\sigma$ của các số đọc đơn lẻ, là một tính chất của quá trình: ngón tay cái của bạn, đồng hồ bấm giây, dao động. Thêm số đọc không làm thay đổi quá trình, nên $s$ ổn định gần $\sigma$ thay vì giảm (@sec:rep-standard-deviation, @fig:rep-s-spread). Trong bài thực hành, hai mươi lần bấm giờ một dao động có $s = 0{,}073$ s, gần với 0,079 s của mười lần đầu. Thứ giảm đi là độ lệch chuẩn của giá trị trung bình, $s/\sqrt{n}$.
