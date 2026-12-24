@@ -6,7 +6,7 @@ A phone has a magnetometer chip that reads the field along three axes, and a com
 
 ## The model at the place
 
-Hanoi lies at \qty{21.03}{°N}, \qty{105.85}{°E}. For a date late in 2026 the coefficients of 2025 move by their rates of change times $1.9$ years. @eq:lgd-igrf to degree 13 then gives, at the epoch 2026.9,
+Hanoi lies at \qty{21.03}{°} N, \qty{105.85}{°} E. For a date late in 2026 the coefficients of 2025 move by their rates of change times $1.9$ years. @eq:lgd-igrf to degree 13 then gives, at the epoch 2026.9,
 $$ X = \qty{38.77}{\mu T} , \qquad Y = \qty{-1.17}{\mu T} , \qquad Z = \qty{24.17}{\mu T} , $$ {#eq:lgd-lab-model}
 so $H = \qty{38.79}{\mu T}$, $F = \qty{45.70}{\mu T}$, $D = \qty{-1.73}{°}$ and $I = \qty{31.93}{°}$. These are on the true, flattened shape of the Earth, at the height of the city. On the sphere $r = a$ of the maps, $Z$ would come out \qty{0.35}{\mu T} larger. Most of the difference comes from latitude. The angle at the centre of the Earth is \qty{0.13}{°} less than the latitude on a map, and $Z$ grows fast with latitude here.
 

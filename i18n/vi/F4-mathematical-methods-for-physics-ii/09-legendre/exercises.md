@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/exercises.md
-source_hash: "4638f0ab"
+source_hash: "15cda53b"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/08-lgd-misconceptions.md
-source_hash: "52e4ffdb"
+source_hash: "4d94ece9"
 translator: agent
 reviewed_by: ""
 ---

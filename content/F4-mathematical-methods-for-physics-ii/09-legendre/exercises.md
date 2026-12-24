@@ -105,7 +105,7 @@ In 1900 IGRF-14 gives $g_1^0 = \qty{-31543}{nT}$, $g_1^1 = \qty{-2298}{nT}$ and 
 :::
 
 ::: figure fig:lgd-exr-pole {fig=f4-09-exr-pole width=0.6}
-The north geomagnetic pole (accent) and the north dip pole (dark) from the 26 models of IGRF-14, one dot every five years from 1900 to 2025. The map is centred on the North Pole (cross) and reaches out to \qty{68}{°N}. The geomagnetic pole moves \qty{254}{km}; the dip pole crosses from Canada to the Siberian side of the pole.
+The north geomagnetic pole (accent) and the north dip pole (dark) from the 26 models of IGRF-14, one dot every five years from 1900 to 2025. The map is centred on the North Pole (cross) and reaches out to \qty{68}{°} N. The geomagnetic pole moves \qty{254}{km}; the dip pole crosses from Canada to the Siberian side of the pole.
 :::
 
 ::: exercise exr:lgd-core-power {level=2 kind=computation}

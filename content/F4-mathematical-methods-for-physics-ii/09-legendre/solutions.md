@@ -298,15 +298,15 @@ At $r = a$ these are $2g\cos\theta$ and $g\sin\theta$. The mean of $B^2$ is $4g^
 :::
 
 ::: answer exr:lgd-pole
-(a) \qty{78.61}{°N}, \qty{68.79}{°W}. (b) An angle of \qty{2.29}{°}, or \qty{254}{km}. (c) Near its pole the dipole has a weak horizontal field, so the faster changes of the higher degrees move the point where $H = 0$ far.
+(a) \qty{78.61}{°} N, \qty{68.79}{°} W. (b) An angle of \qty{2.29}{°}, or \qty{254}{km}. (c) Near its pole the dipole has a weak horizontal field, so the faster changes of the higher degrees move the point where $H = 0$ far.
 :::
 
 ::: solution exr:lgd-pole
-(a) $B_0 = \sqrt{31543^2 + 2298^2 + 5922^2}\ \unit{nT} = \qty{32176}{nT}$, and $\cos\theta_0 = 31543/32176 = 0.98033$, so the tilt is \qty{11.39}{°} and the pole lies at \qty{78.61}{°N}. The longitude is the angle of $(-g_1^1, -h_1^1) = (2298, -5922)$, which is \qty{-68.79}{°}.
+(a) $B_0 = \sqrt{31543^2 + 2298^2 + 5922^2}\ \unit{nT} = \qty{32176}{nT}$, and $\cos\theta_0 = 31543/32176 = 0.98033$, so the tilt is \qty{11.39}{°} and the pole lies at \qty{78.61}{°} N. The longitude is the angle of $(-g_1^1, -h_1^1) = (2298, -5922)$, which is \qty{-68.79}{°}.
 
 (b) For two points at the latitudes $\beta_1$, $\beta_2$ and the longitudes $\lambda_1$, $\lambda_2$, the angle $\psi$ between them has
 $$ \cos\psi = \sin\beta_1\sin\beta_2 + \cos\beta_1\cos\beta_2\cos(\lambda_1 - \lambda_2) . $$
-With \qty{78.61}{°N}, \qty{68.79}{°W} and \qty{80.79}{°N}, \qty{72.76}{°W}, $\psi = \qty{2.29}{°}$. On the ground that is $\qty{6371.2}{km} \times 0.0399 = \qty{254}{km}$.
+With \qty{78.61}{°} N, \qty{68.79}{°} W and \qty{80.79}{°} N, \qty{72.76}{°} W, $\psi = \qty{2.29}{°}$. On the ground that is $\qty{6371.2}{km} \times 0.0399 = \qty{254}{km}$.
 
 (c) The geomagnetic pole depends only on the dipole. From 1900 to 2025 the dipole changed by \qty{8.5}{\%} of its size, in the measure of @eq:lgd-lowes. The degrees 2 to 10 changed by \qty{85}{\%} of theirs. The dip pole is where the horizontal field of all the degrees vanishes. At an angle $\psi$ from its pole the dipole gives $H = B_0\sin\psi$, only \qty{6.7}{\mu T} at \qty{13}{°}. There the higher degrees, which change fast, decide where $H$ vanishes. Since $H$ of the dipole grows by $B_0/a = \qty{4.7}{nT/km}$, a change of \qty{1}{\mu T} in the higher degrees moves the zero by about \qty{210}{km}.
 :::

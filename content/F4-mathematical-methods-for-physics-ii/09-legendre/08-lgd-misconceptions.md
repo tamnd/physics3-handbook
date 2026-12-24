@@ -5,7 +5,7 @@ title: Misconceptions
 The field of the Earth is the first field most people meet, and a bar magnet is the picture they keep of it. Several habits come from that picture, and a few more from formulas copied between books. Six common ones are below. Each comes with the section or the lab that answers it.
 
 ::: misconception mis:lgd-compass-pole (A compass points to the North Pole)
-A compass needle turns along the horizontal part $H$ of the field at its own place. That direction is set by all the degrees of @eq:lgd-igrf, not by one pole. In Hanoi the model puts the declination at \qty{-1.73}{°}, so the needle points a little west of true north (@sec:lgd-compass-lab). The geomagnetic pole of the best dipole lies at \qty{80.79}{°N}, and the dip pole, where the needle stands upright, near \qty{85.7}{°N}, \qty{13}{°} away (@sec:lgd-earth). The needle points at neither. The pole that pulls its north end is also, as a magnet, a south pole.
+A compass needle turns along the horizontal part $H$ of the field at its own place. That direction is set by all the degrees of @eq:lgd-igrf, not by one pole. In Hanoi the model puts the declination at \qty{-1.73}{°}, so the needle points a little west of true north (@sec:lgd-compass-lab). The geomagnetic pole of the best dipole lies at \qty{80.79}{°} N, and the dip pole, where the needle stands upright, near \qty{85.7}{°} N, \qty{13}{°} away (@sec:lgd-earth). The needle points at neither. The pole that pulls its north end is also, as a magnet, a south pole.
 :::
 
 ::: misconception mis:lgd-dipole-earth (The field of the Earth is the field of a bar magnet)

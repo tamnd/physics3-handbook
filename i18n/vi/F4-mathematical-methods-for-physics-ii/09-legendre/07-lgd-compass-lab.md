@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: từ trường tại nhà so với IGRF"
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/07-lgd-compass-lab.md
-source_hash: "38b88f2a"
+source_hash: "25016aa2"
 translator: agent
 reviewed_by: ""
 ---

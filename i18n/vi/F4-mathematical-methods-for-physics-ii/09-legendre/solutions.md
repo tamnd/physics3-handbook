@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/solutions.md
-source_hash: "144f9091"
+source_hash: "06285617"
 translator: agent
 reviewed_by: ""
 ---

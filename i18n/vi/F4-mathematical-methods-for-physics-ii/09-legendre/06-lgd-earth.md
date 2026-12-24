@@ -1,7 +1,7 @@
 ---
 title: Từ trường và hình dạng Trái Đất
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/06-lgd-earth.md
-source_hash: "c44f2267"
+source_hash: "90925e1e"
 translator: agent
 reviewed_by: ""
 ---
