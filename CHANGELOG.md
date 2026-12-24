@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F2 chapter 13, "Reporting a result", part 1 (en, vi): the opening and four sections. The first covers the expanded uncertainty U = k u_c, the coverage interval, and the coverage probability that a coverage factor gives for the normal, rectangular and triangular shapes. The second covers degrees of freedom: the t factor, the Welch-Satterthwaite formula for the effective degrees of freedom of a budget, and when k = 2 falls short of 95 percent. The third covers digits and rounding: how uncertain an uncertainty is, two significant digits, the concise notation, and unrounded intermediates. The last covers plots and error bars: what a bar means, why overlapping bars are not a test of two results, bars in both directions, and a fitted line with its band and residuals. It adds 9 exercises with their solutions and a hint, the summary, the notes, and 8 figures with their Vietnamese labels, plus the moving figure `interactive/rpt-coverage`. It also adds the references welch1947 and satterthwaite1946, the vi terms of four concepts in `concepts/F.yaml`, and the symbols t_p(ν), ν_eff and u_r with local meanings in `notation/registry.yaml`. From the review of chapter 12, the vi labels of f2-12-neutron and f2-12-neutron-methods say "neutron", and the label "mất" in panel (a) no longer touches panel (b). The draft has 17 pages, so the budget stays at 18. Part of #57 (#874).
+
 ## [0.1.22] - 2026-12-24
 
 ### Added
