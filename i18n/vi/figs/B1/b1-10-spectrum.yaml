@@ -1,0 +1,12 @@
+# The labels of figs/B1/b1-10-spectrum.py in Vietnamese.
+'violet': 'tím'
+'blue': 'lam'
+'green': 'lục'
+'yellow': 'vàng'
+'orange': 'cam'
+'red': 'đỏ'
+'wavelength (nm)': 'bước sóng (nm)'
+'ultraviolet': 'tử ngoại'
+'infrared': 'hồng ngoại'
+? 'A horizontal band on an axis of wavelength from 350 to 800 nanometres. The band runs from 380 to 750 and is split into six parts, shaded in turn light and dark, named violet, blue, green, yellow, orange and red. Their edges are numbered below the band: 380, 450, 495, 570, 590, 620 and 750. The names yellow and orange stand above the band with short lines to their narrow parts. A scale above gives the frequency in units of ten to the fourteen hertz, with marks at 7.9 over 380 nanometres and at 7, 6, 5 and 4, the last over 750. The words ultraviolet and infrared stand below the ends of the axis.'
+: 'Một dải nằm ngang trên một trục bước sóng từ 350 tới 800 nanômét. Dải chạy từ 380 tới 750 và được chia thành sáu phần, tô lần lượt nhạt và đậm, có tên tím, lam, lục, vàng, cam và đỏ. Các mép của chúng được đánh số dưới dải: 380, 450, 495, 570, 590, 620 và 750. Tên vàng và cam đứng trên dải, với các đoạn ngắn chỉ tới hai phần hẹp của chúng. Một thang ở trên cho tần số theo đơn vị mười mũ mười bốn héc, với các vạch ở 7,9 phía trên 380 nanômét và ở 7, 6, 5 và 4, vạch cuối phía trên 750. Các chữ tử ngoại và hồng ngoại đứng dưới hai đầu trục.'
