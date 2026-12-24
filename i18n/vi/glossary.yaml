@@ -123,6 +123,21 @@ entries:
     home: S15
     source: GDPT 2018
     note: the part of a vector along a stated axis, as F_x = F cos θ; S14 says thành phần vuông góc for two perpendicular parts
+  - en: joule
+    vi: jun
+    home: S15
+    source: GDPT 2018
+    note: the unit of work and energy, J; 1 J = 1 N m
+  - en: negative work
+    vi: công âm
+    home: S15
+    source: GDPT 2018
+    note: the work of a force at more than 90° to the displacement, such as kinetic friction
+  - en: net work
+    vi: tổng công
+    home: S15
+    source: university textbooks
+    note: the sum of the works of all the forces on a body, equal to the work of the net force
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên

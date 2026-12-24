@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-09-peak-order.py in Vietnamese.
+'2006, dips': '2006, các đáy'
+'1914, peaks': '1914, các đỉnh'
+'(a)~positions': '(a)~vị trí'
+'residual (V)': 'phần dư (V)'
+'(b)~residuals from the line': '(b)~phần dư so với đường thẳng'
+'Two panels against the order k of a dip or a peak. Panel a: the voltage from 0 to 60 V against k from 0 to 12. Nine dots for the dips 4 to 12 of the modern curve lie on a straight line from about 19 V to about 59 V. Three squares for the peaks 1 to 3 of 1914 lie near 4.8, 9.6 and 14.6 V on a second line that passes close to the origin. Panel b: the residuals of the nine dots from their line, from minus 0.2 to plus 0.3 V, against k from 4 to 12. They form a U: positive at both ends and negative in the middle, and a parabola follows them.': 'Hai hình theo bậc k của một đáy hay một đỉnh. Hình a: điện áp từ 0 tới 60 V theo k từ 0 tới 12. Chín chấm ứng với các đáy từ thứ 4 tới thứ 12 của đường cong hiện đại nằm trên một đường thẳng từ khoảng 19 V tới khoảng 59 V. Ba hình vuông ứng với các đỉnh từ thứ 1 tới thứ 3 năm 1914 nằm gần 4,8; 9,6 và 14,6 V trên một đường thẳng thứ hai đi sát gốc toạ độ. Hình b: phần dư của chín chấm so với đường thẳng của chúng, từ trừ 0,2 tới cộng 0,3 V, theo k từ 4 tới 12. Chúng tạo thành hình chữ U: dương ở hai đầu và âm ở giữa, và một parabol đi theo chúng.'

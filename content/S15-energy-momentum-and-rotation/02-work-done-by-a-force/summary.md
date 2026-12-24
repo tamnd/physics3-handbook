@@ -1,0 +1,33 @@
+---
+title: Summary
+---
+
+- Force times distance. A steady force $F$ that points along the displacement $d$ of its point does the work $W = F d$ (@sec:wrk-force-and-distance, @eq:wrk-along). The unit of work is the joule: $\qty{1}{J} = \qty{1}{N\,m}$ (@eq:wrk-joule). It is named after Joule, a brewer near Manchester who measured heat in the 1840s. To lift an apple of \qty{100}{g} slowly by \qty{1}{m} takes about \qty{1}{J}. To lift a bag of \qty{12}{kg} onto a table \qty{0.80}{m} high takes \qty{117.72}{N} and \qty{94.2}{J}. With no displacement there is no work, however hard the push: a wall or a bag held still gets zero work. A force at right angles to the displacement does no work either. Work in physics is the work of one force on one body, and it differs from effort.
+- Work at an angle. A force that stays the same in size and direction, while its point moves along a straight line, does $W = F d\cos\theta$ (@sec:wrk-angle, @eq:wrk-angle). The angle $\theta$ lies between the force and the displacement, not between the force and the level. The work is also the force times the distance moved along the force. The porter carries a bag of \qty{15}{kg} up stairs that rise \qty{6.0}{m} over \qty{9.0}{m}. His push does \qty{883}{J}, the weight times the rise, and zero on the flat. Below \qty{90}{°} the work is positive, at \qty{90}{°} it is zero, and beyond \qty{90}{°} it is negative, since $\cos\qty{120}{°} = -0.5$. Work has a sign but no direction: it is a scalar. On a level floor the weight and the normal force do no work. Kinetic friction on a body that slides over a floor at rest does $W_f = -F_{f,k}\,d$ (@eq:wrk-friction). A box of \qty{5.0}{kg} that slides \qty{2.4}{m} with $\mu_k = 0.30$ gets \qty{-35.3}{J}. The rope on the sledge of Chapter 1 does $+\qty{5196}{J}$ over \qty{50}{m}, and friction does \qty{-926}{J}.
+- The work of all the forces. For a body that moves as a whole along a straight line under constant forces, the works add with their signs (@sec:wrk-net-work). Their sum, the net work, equals the work of the net force: $W_\text{net} = F_{\text{net},\parallel}\,d$ (@eq:wrk-net). The sledge gets \qty{4269.90}{J} both ways, from the table of works and from \qty{85.398}{N} times \qty{50}{m}. At a steady velocity the net work is zero. Near the surface of the Earth, gravity does $W_g = -m g h$ on a body that rises by $h$ (@eq:wrk-gravity). On a body that falls by $h$ it does $+m g h$. The work of gravity depends only on the change of height, not on the path. Smooth ramps of \qty{0.80}{m} at \qty{15}{°}, \qty{30}{°} and \qty{60}{°} all need \qty{94.18}{J} of push for the bag, as the straight lift does. The push falls from \qty{117.72}{N} to \qty{30.47}{N}, while the path grows from \qty{0.800}{m} to \qty{3.091}{m}. A ramp trades force for distance, but it does not save work.
+- Work from a graph. The work of a force along the motion is the area under its force against distance graph (@sec:wrk-graphs, @eq:wrk-area). The graph must show the component along the displacement, and an area below the axis counts as negative work. A graph in newtons and metres gives joules. A spring that obeys Hooke's law, stretched slowly from its natural length by $x$, takes $W = \tfrac12 k x^2$ (@eq:wrk-spring). With $k = \qty{200}{N/m}$, the first \qty{0.10}{m} takes \qty{1.0}{J} and the next \qty{0.10}{m} takes \qty{3.0}{J}. Doubling the extension gives four times the work. A graph with corners splits into triangles, rectangles and trapezoids. The push on a trolley, from 0 to \qty{40}{N} over \qty{0.50}{m} and then \qty{40}{N} up to \qty{2.00}{m}, does $\qty{10}{J} + \qty{60}{J} = \qty{70}{J}$.
+- The lab. A hand pulls a bag of \qty{1.80}{kg} with a luggage scale, at a steady speed, up a board to a mark \qty{1.200}{m} along it (@sec:wrk-ramp-lab). The work up the board, $W_\text{board} = F L$, is compared with the work to lift the bag to the same height, $W_\text{lift} = F_\text{lift}\,h$, with $F_\text{lift} = \qty{17.7}{N}$. In the simulated readings, the work up the board is always the larger. The extra work goes into friction, $\mu_k F_\text{lift}\cos\alpha\,L$. It is about \qty{6}{J} on the bare board and about \qty{2.4}{J} on a plastic sheet. The four rows of the bare board give $\mu_k$ = 0.31, 0.29, 0.31 and 0.29, with a mean of 0.30, and the sheet gives 0.12. From the lowest tilt to the highest, $\cos\alpha$ falls by 8 %, and the scatter hides this change. A pull at an angle to the board, a bag that speeds up and a board that bends are systematic errors.
+- Misconceptions. A hard push does no work unless its point moves along the force (@sec:wrk-misconceptions). Aching arms show effort in the muscles, not work on the bag. Work has a sign but no direction, so the works on the sledge add as plain numbers. The normal force of a surface at rest does no work, since it acts across the motion. It does work only when the surface itself moves along the force, as the floor of a lift does.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $W$ | the work of a force on a body, in joules (J) | @sec:wrk-force-and-distance |
+| $F$ | a force, or its size, in newtons (N) | @sec:wrk-force-and-distance |
+| $d$ | the displacement of the point where a force acts, or its size, in metres (m) | @sec:wrk-force-and-distance |
+| $\theta$ | the angle between a force and the displacement, in degrees | @sec:wrk-angle |
+| $W_f$ | the work of kinetic friction on a body that slides, in joules | @sec:wrk-angle |
+| $F_{f,k}$ | the kinetic friction, in newtons | @sec:wrk-angle |
+| $W_\text{net}$ | the net work: the sum of the works of all the forces on a body, in joules | @sec:wrk-net-work |
+| $F_{\text{net},\parallel}$ | the component of the net force along the displacement, in newtons | @sec:wrk-net-work |
+| $W_g$ | the work of gravity on a body, in joules | @sec:wrk-net-work |
+| $m$ | the mass of a body, in kilograms (kg) | @sec:wrk-net-work |
+| $h$ | the change of height of a body, in metres | @sec:wrk-net-work |
+| $\alpha$ | the angle of a ramp or a board to the level, in degrees | @sec:wrk-net-work |
+| $L$ | the length of a ramp or a board along it, in metres | @sec:wrk-net-work |
+| $k$ | the spring constant, in newtons per metre (N/m) | @sec:wrk-graphs |
+| $x$ | the extension of a spring from its natural length, in metres | @sec:wrk-graphs |
+| $F_\text{lift}$ | the reading of the scale for the bag hung straight down, in newtons | @sec:wrk-ramp-lab |
+| $W_\text{lift}$ | the work to lift the bag straight up by $h$, in joules | @sec:wrk-ramp-lab |
+| $W_\text{board}$ | the work to drag the bag up the board to the mark, in joules | @sec:wrk-ramp-lab |

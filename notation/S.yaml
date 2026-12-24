@@ -298,3 +298,15 @@ symbols:
     concept: ""
     volume: S15/01-forces-at-an-angle
     local: true
+  - latex: W
+    macro: ""
+    meaning: the work done by a force on a body
+    concept: "work-s15"
+    volume: S15/02-work-done-by-a-force
+    local: false
+  - latex: W_\text{net}
+    macro: ""
+    meaning: the net work, the sum of the works of all the forces on a body
+    concept: "net-work"
+    volume: S15/02-work-done-by-a-force
+    local: false
