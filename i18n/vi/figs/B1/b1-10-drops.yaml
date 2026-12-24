@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-10-drops.py in Vietnamese.
+'(a)~molecules': '(a)~phân tử'
+'(b)~cloud drops': '(b)~giọt mây'
+'blue': 'lam'
+'green': 'lục'
+'red': 'đỏ'
+? 'Two bar charts with three bars each, labelled blue, green and red. Chart a, labelled molecules: the blue bar is tallest at 2.23, green is 1 and red is shortest at 0.38. Chart b, labelled cloud drops: the three bars are equal, each 1.'
+: 'Hai biểu đồ cột, mỗi biểu đồ có ba cột, có nhãn lam, lục và đỏ. Biểu đồ a, có nhãn phân tử: cột lam cao nhất, 2,23, cột lục bằng 1 và cột đỏ thấp nhất, 0,38. Biểu đồ b, có nhãn giọt mây: ba cột bằng nhau, mỗi cột bằng 1.'
