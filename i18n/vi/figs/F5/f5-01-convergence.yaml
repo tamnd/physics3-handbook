@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-01-convergence.py in Vietnamese.
+'tolerance': 'dung sai'
+'slope 1': 'hệ số góc 1'
+'A graph with logarithmic scales of the error of the landing, from 0.0001 to 0.1 s, against the step, from 0.001 to 0.1 s. Seven dots lie on a straight line rising to the right, labelled slope 1. A dashed straight line parallel to it, labelled tolerance, lies above the dots everywhere.': 'Một đồ thị với các thang lôgarit, biểu diễn sai số của thời điểm chạm đất, từ 0,0001 đến 0,1 s, theo bước thời gian, từ 0,001 đến 0,1 s. Bảy chấm nằm trên một đường thẳng đi lên về bên phải, ghi hệ số góc 1. Một đường thẳng nét đứt song song với nó, ghi dung sai, nằm phía trên mọi chấm.'

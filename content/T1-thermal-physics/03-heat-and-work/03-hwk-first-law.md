@@ -30,7 +30,7 @@ Here $Q$ is the heat that goes into the system and $W$ is the work that the surr
 Many books on engines make the other choice. They count the work $W'$ that the system does on its surroundings, since an engine exists to do work. Then $W' = -W$, and the law reads $\Delta U = Q - W'$. The physics is the same, so before you use a formula from another book, check which work it means.
 
 ::: example ex:hwk-gas-accounts (The accounts of a gas)
-(a) A gas takes in \qty{500}{J} of heat while a piston does \qty{200}{J} of work on it. Find the change of its internal energy. (b) The same gas takes in \qty{500}{J} of heat and pushes the piston out, doing \qty{200}{J} of work on it. Find the change again. (c) The gas in (b) is \qty{1.0}{mol} of a monatomic ideal gas. Find the change of its temperature.
+(a) A gas takes in \qty{500}{J} of heat while a piston does \qty{200}{J} of work on it. Find the change of its internal energy. (b) The same gas takes in \qty{500}{J} of heat and pushes the piston out, doing \qty{200}{J} of work on the piston. Find the change again. (c) The gas in (b) is \qty{1.0}{mol} of a monatomic ideal gas. Find the change of its temperature.
 
 *Solve.* (a) Both ways bring energy in, so $Q = \qty{500}{J}$, $W = \qty{200}{J}$, and
 $$ \Delta U = \qty{500}{J} + \qty{200}{J} = \qty{700}{J} . $$

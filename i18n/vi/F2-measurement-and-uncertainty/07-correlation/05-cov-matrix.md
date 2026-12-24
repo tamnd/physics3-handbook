@@ -1,12 +1,12 @@
 ---
 title: Ma trận độ bất định
 source: content/F2-measurement-and-uncertainty/07-correlation/05-cov-matrix.md
-source_hash: "81afa788"
+source_hash: "220cb205"
 translator: agent
 reviewed_by: ""
 ---
 
-Con lắc của Chương 5 có sáu đầu vào, tức mười lăm cặp. Viết ra đầy đủ, @eq:cov-law khi đó có hai mươi mốt số hạng. Làm sao giữ chúng cho có thứ tự? Bằng một bảng. Hãy đặt phương sai của từng đầu vào trên đường chéo của một mảng vuông, và hiệp phương sai của từng cặp ở ngoài đường chéo. Mảng các $u(x_i, x_j)$ này, $N$ hàng và $N$ cột, là **ma trận độ bất định** $\mathsf{V}$ của các ước lượng [@jcgm2011gum2]. GUM gọi nó là ma trận hiệp phương sai. Giờ hãy xếp các hệ số độ nhạy thành cột $\mathbf{c}$. Khi đó @eq:cov-law trở thành tích của một hàng, một ma trận và một cột:
+Con lắc của Chương 5 có sáu đầu vào, tức mười lăm cặp. Viết ra đầy đủ, @eq:cov-law khi đó có hai mươi mốt số hạng. Một cái bảng sẽ giữ chúng cho có thứ tự. Hãy đặt phương sai của từng đầu vào trên đường chéo của một mảng vuông, và hiệp phương sai của từng cặp ở ngoài đường chéo. Mảng các $u(x_i, x_j)$ này, $N$ hàng và $N$ cột, là **ma trận độ bất định** $\mathsf{V}$ của các ước lượng [@jcgm2011gum2]. GUM gọi nó là ma trận hiệp phương sai. Giờ hãy xếp các hệ số độ nhạy thành cột $\mathbf{c}$. Khi đó @eq:cov-law trở thành tích của một hàng, một ma trận và một cột:
 $$ u_\mathrm{c}^2(y) = \mathbf{c}^\mathsf{T} \mathsf{V}\, \mathbf{c} = \sum_{i=1}^{N} \sum_{j=1}^{N} c_i\, u(x_i, x_j)\, c_j . $$ {#eq:cov-matrix-law}
 Tổng kép lấy mỗi cặp hai lần, một lần là $(i, j)$ và một lần là $(j, i)$. Thừa số 2 của @eq:cov-law đến từ đó. Định luật ở dạng này cần đúng các điều kiện của @eq:cov-law.
 

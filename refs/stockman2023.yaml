@@ -1,0 +1,12 @@
+key: stockman2023
+type: article
+authors: [Andrew Stockman, Andrew T. Rider]
+title: Formulae for generating standard and individual human cone spectral sensitivities
+journal: Color Research and Application
+volume: 48
+number: 6
+year: 2023
+pages: 818-840
+doi: 10.1002/col.22879
+open: true
+note: Formulas for the cone curves of CIE 2006, for fields of 2 and 10 degrees. Its equation 14 gives the matrix of CIE 170-2 from the cone curves of 2 degrees to the colour matching functions x, y and z, which B1 Chapter 10 uses for the chart of colours. Free to read under CC BY 4.0.

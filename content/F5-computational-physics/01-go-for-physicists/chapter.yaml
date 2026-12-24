@@ -1,0 +1,9 @@
+title: Go for physicists
+budget: 38  # the draft pages of the whole chapter at its last PR, rounded up to even (#390)
+concepts: [time-step, unit-test, convergence-test, regression-test]
+figures: [f5-01-opening, f5-01-fall, f5-01-loop, f5-01-euler-steps, f5-01-units, f5-01-module, f5-01-csv,
+  f5-01-table-test, f5-01-convergence, f5-01-ratio, f5-01-swapped, f5-01-cost, f5-01-bisect, f5-01-drop-setup,
+  f5-01-drop-readings]
+sims: [gop-euler-fall, gop-bisect]
+data: []
+sources: [mcomib1999, donovan2015, newman2013, press2007, chacon2014, staacks2018]

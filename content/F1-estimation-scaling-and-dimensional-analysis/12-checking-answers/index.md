@@ -2,7 +2,7 @@
 title: Checking answers
 ---
 
-::: figure fig:san-opening {fig=f1-12-opening width=1}
+::: figure fig:san-opening {fig=f1-12-opening width=1 interactive=san-mco-path}
 The height of the lowest point of the path of the Mars Climate Orbiter above Mars, as the navigators predicted it and as the board of inquiry found it afterward. The bar of the prediction of one week before gives its range. Below the dashed line at 80 km the orbiter could not survive. From the report of the board [@mcomib1999].
 :::
 

@@ -1427,6 +1427,88 @@ symbols:
     concept: ""
     volume: F1/12-checking-answers
     local: true
+  # F5 Computational Physics
+  # The source is the notation table of docs/plan/volumes/F5.md. The meanings of chapter 1 are local to the chapter,
+  # so that T, e, p, C and v_n keep their meanings in the other volumes of the shelf. In F5 chapter 1, T is the exact
+  # time of a fall, e the error of the landing, p the order of a method and C the coefficient of its leading error.
+  - latex: 'T'
+    macro: ""
+    meaning: the exact time of the fall
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: '\Delta t'
+    macro: ""
+    meaning: time step
+    concept: time-step
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 't_n'
+    macro: ""
+    meaning: the time after n steps
+    concept: time-step
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'y_n'
+    macro: ""
+    meaning: the height after n steps
+    concept: time-step
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'v_n'
+    macro: ""
+    meaning: the velocity after n steps
+    concept: time-step
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 't_\mathrm{L}'
+    macro: ""
+    meaning: the time at which the steps meet the ground
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'e'
+    macro: ""
+    meaning: the error of the landing, t_L - T
+    concept: unit-test
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: the order of a method
+    concept: convergence-test
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'C'
+    macro: ""
+    meaning: the coefficient of the leading error
+    concept: convergence-test
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: the number of commits in doubt at the start of a bisection
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: the number of runs of a bisection
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: '\bar{t}'
+    macro: ""
+    meaning: the mean of the intervals of free fall in the lab
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: the experimental standard deviation of the intervals of free fall
+    concept: experimental-standard-deviation
+    volume: F5/01-go-for-physicists
+    local: true
   - latex: 'f'
     macro: ""
     meaning: focal length of a lens

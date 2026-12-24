@@ -172,7 +172,7 @@ By @eq:gas-rms-speed the speeds are equal when $T/M$ is the same, so $T = \qty{3
 :::
 
 ::: solution exr:gas-helium-escape
-(a) $v_\mathrm{rms} = \sqrt{3 \times 8.314 \times 1000/0.004003} = \qty{2496}{m/s}$. (b) $2.50/11.2 = 0.22$ and $2.50/2.4 = 1.04$. Most atoms of helium on the Moon would escape at once. (c) The speeds are spread out. A small fraction of the atoms of helium at the top of the atmosphere move faster than \qty{11.2}{km/s}, at 4.5 times $v_\mathrm{rms}$. These escape. Their loss balances the helium that the rocks give off when the air holds a few parts in a million. Hydrogen, at twice the speed, leaks faster still (@sec:gas-kinetic-temperature).
+(a) $v_\mathrm{rms} = \sqrt{3 \times 8.314 \times 1000/0.004003} = \qty{2496}{m/s}$. (b) $2.50/11.2 = 0.22$ and $2.50/2.4 = 1.04$. At \qty{1000}{K}, about four atoms in ten would be fast enough to leave the Moon at once. (c) The speeds are spread out. A small fraction of the atoms of helium at the top of the atmosphere move faster than \qty{11.2}{km/s}, at 4.5 times $v_\mathrm{rms}$. These escape. Their loss balances the helium that the rocks give off when the air holds a few parts in a million. Hydrogen, at twice the speed, leaks faster still (@sec:gas-kinetic-temperature).
 :::
 
 ::: answer exr:gas-nitrox

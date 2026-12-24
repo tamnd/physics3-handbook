@@ -18,6 +18,13 @@ title: Summary
 - A wedge of air of angle $\alpha$ gives straight fringes $\lambda/(2\alpha)$ apart, with a dark line of contact.
 - A lens of radius $R$ on a flat plate leaves the gap $d = r^2/(2R)$ and makes Newton's rings, dark at $r_m = \sqrt{m\lambda R}$. Newton's own measurement gives $\lambda = \qty{572}{nm}$ and $r_{10} = \qty{3.64}{mm}$.
 - A quarter-wave layer, $d = \lambda/(4n_\mathrm{c})$, makes the two reflections cancel. It reflects $R = [(n_\mathrm{g} - n_\mathrm{c}^2)/(n_\mathrm{g} + n_\mathrm{c}^2)]^2$, zero for $n_\mathrm{c} = \sqrt{n_\mathrm{g}}$. MgF₂ \qty{99.75}{nm} thick on N-BK7 reflects 1.25 percent of green light, against 4.24 percent for bare glass.
+- The Michelson interferometer splits a wave at a beam splitter into two arms at a right angle. Its two mirrors act like the faces of a film of air of thickness $d$, with the path difference $2d\cos\theta$. A compensator plate makes both beams cross the same glass.
+- Light at many angles makes circular fringes, bright where $2d\cos\theta = m\lambda$. The $p$-th ring from a bright centre lies at $\theta_p = \sqrt{p\lambda/d}$: $4.6^\circ$ for $d = \qty{0.10}{mm}$ in red light.
+- A move $x$ of one mirror makes $N = 2x/\lambda$ fringes pass the centre. So a count measures a length in half wavelengths: 31.6 fringes for \qty{10}{\micro m} at \qty{632.8}{nm}. A light sensor reads a fraction of a fringe, down to a few nanometres.
+- White light makes fringes only where the arms are equal within about a micrometre. This finds the place of equal paths.
+- Michelson and Morley expected a fringe shift $N = 2L\beta^2/\lambda = 0.40$ for a turn of $90^\circ$, with arms of \qty{11}{m} and the orbital speed of the Earth. The fringes should swing twice in each turn with the amplitude 0.20 fringe.
+- The readings of 1887 creep with temperature but show no swing. Fits give amplitudes of $0.008 \pm 0.007$ and $0.012 \pm 0.006$ fringe, below about 0.02 fringe. So the speed through the ether is below about \qty{9}{km/s}, and special relativity explains why it shows none.
+- A home Michelson finds the wavelength of a laser pointer from the slope of $N$ against the move of a screw. It finds the expansion coefficient of aluminium, \qty{23e-6}{K^{-1}}, from the count as a rod cools.
 
 ## Symbols
 
@@ -29,12 +36,21 @@ title: Summary
 | $\mathcal{V}$ | the fringe visibility | @sec:ifr-two-beams |
 | $\Delta L_\mathrm{opt}$ | the difference of two optical path lengths | @sec:ifr-two-beams |
 | $\ell_\mathrm{c}$ | the coherence length | @sec:ifr-two-beams |
-| $d$ | the distance between two slits; the thickness of a film | @sec:ifr-young |
-| $L$ | the distance from the slits to the screen | @sec:ifr-young |
+| $d$ | the distance between two slits; the thickness of a film; in a Michelson, the distance from M1 to the image M2′ | @sec:ifr-young |
+| $L$ | the distance from the slits to the screen; the length of an arm or of a rod | @sec:ifr-young |
 | $\Delta y$ | the spacing of the fringes on the screen | @sec:ifr-young |
 | $h$ | the height of the slit above Lloyd's mirror | @sec:ifr-young |
 | $\theta_\mathrm{t}$ | the angle of the light inside a film | @sec:ifr-films |
-| $\alpha$ | the angle of a wedge | @sec:ifr-films |
+| $\alpha$ | the angle of a wedge; the linear expansion coefficient | @sec:ifr-films |
 | $R$ | the reflectance; in Newton's rings, the radius of the curved face of a lens | @sec:ifr-films |
 | $r_m$ | the radius of the dark Newton ring of order $m$ | @sec:ifr-films |
 | $n_\mathrm{c}$, $n_\mathrm{g}$ | the indices of a coating and of the glass under it | @sec:ifr-films |
+| $\theta$ | the angle of a ray to the axis of the arms | @sec:ifr-michelson |
+| $m$ | the order of a fringe | @sec:ifr-michelson |
+| $\theta_p$ | the angle of the $p$-th bright ring from the centre | @sec:ifr-michelson |
+| $x$ | the move of a mirror | @sec:ifr-michelson |
+| $N$ | the number of fringes that pass; the expected shift of Michelson and Morley | @sec:ifr-michelson |
+| $v$, $\beta$ | the speed through the ether, and $\beta = v/c$ | @sec:ifr-michelson-morley |
+| $\varphi$ | the angle between an arm and the motion | @sec:ifr-michelson-morley |
+| $A$ | the amplitude of the swing of the fringes | @sec:ifr-michelson-morley |
+| $T$ | the temperature of the rod | @sec:ifr-michelson-lab |

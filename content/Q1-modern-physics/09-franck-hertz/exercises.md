@@ -41,3 +41,37 @@ Take $E_\mathrm{x} = \qty{4.67}{eV}$ in @eq:frh-spacing. (a) A modern tube has $
 ::: exercise exr:frh-sigma-175 (The cross-section at 175 °C) {level=2 kind=data}
 At $\qty{175}{°C}$ the lab gives the slope $S = \qty{0.0380}{V}$ (@lab:frh-spacing). (a) Find $\ell$ for $L = \qty{7}{mm}$ and $E_\mathrm{x} = \qty{4.67}{eV}$. (b) Find the vapour pressure, the density of the atoms and $\sigma$. (c) Repeat (a) and (b) with $L = \qty{10}{mm}$.
 :::
+
+## Neon and its glow bands
+
+::: exercise exr:frh-neon-uv (The ultraviolet lines of neon) {level=1 kind=computation}
+The two 3s levels of neon with $J = 1$ lie at $\qty{134459.2871}{cm^{-1}}$ and $\qty{135888.7173}{cm^{-1}}$ above the ground state [@kramida2026]. (a) Find their energies in electronvolts. (b) Find the wavelengths in vacuum of the lines from these levels to the ground state. (c) Why does a detector outside the tube record none of this light?
+:::
+
+::: exercise exr:frh-layer-places (Where the layers glow) {level=2 kind=computation}
+In the model of @fig:frh-neon-bands (a) the field between the grids is uniform. After each collision an electron starts again from rest, and over the whole gap it gains the energy $e(V_\mathrm{a} - V_0)$. Take $\Delta V = \qty{19.00}{V}$ and $V_0 = \qty{10.67}{V}$ from @ex:frh-neon-layers. (a) Show that the layer $k$ lies at the fraction $k\,\Delta V/(V_\mathrm{a} - V_0)$ of the gap. (b) Where do the layers lie at 40, 60 and $\qty{80}{V}$? (c) At which voltage does the first layer sit in the middle of the gap? At which do two layers sit at one third and two thirds of it?
+:::
+
+::: exercise exr:frh-neon-mix (Which levels do the collisions reach?) {level=3 kind=estimation}
+The two spacings of the neon tube, $\qty{18.5}{V}$ and $\qty{18.2}{V}$ (@xp:frh-neon), lie between the two groups of levels. The four 3s levels have the mean energy $\qty{16.713}{eV}$, and the ten 3p levels have $\qty{18.656}{eV}$ [@kramida2026]. (a) Take each spacing as the mean energy loss per collision, and give every collision the mean energy of its group. Estimate the share of collisions that end in a 3s level. (b) Name an effect from the mercury tube that makes the spacing larger than the mean loss, and say how it changes your estimate. (c) Which other assumption of (a) is weakest?
+:::
+
+## Ionization energies and absorption
+
+::: exercise exr:frh-photo-ionize (Light that ionizes sodium) {level=1 kind=computation}
+Sodium has $E_\mathrm{i} = \qty{5.13908}{eV}$ [@kramida2026]. (a) What is the longest wavelength in vacuum that can ionize a sodium atom in its ground state? (b) A photon of $\qty{200}{nm}$ ionizes a sodium atom. What kinetic energy does the electron carry off? Neglect the recoil of the ion. (c) Can the yellow light of sodium, near $\qty{589}{nm}$, ionize the atom? What does it do instead?
+:::
+
+::: exercise exr:frh-zeff-alkali (The effective charge down the alkali metals) {level=2 kind=data}
+The alkali metals have these values of $E_\mathrm{i}$, in electronvolts: lithium 5.39172, sodium 5.13908, potassium 4.34066, rubidium 4.17713 and cesium 3.89391 [@kramida2026]. Their outer electrons are in the shells $n = 2$ to 6. (a) Find $Z_\mathrm{eff}$ for each atom as in @ex:frh-sodium-ie, with $\qty{13.6057}{eV}$ for every atom. (b) Find $n^*$ and the quantum defect $n - n^*$ for each atom. (c) Describe the trend, and explain it with the core below the outer electron.
+:::
+
+## Lab: which colour makes a sticker glow?
+
+::: exercise exr:frh-sticker-leds (The other LEDs of the kit) {level=1 kind=computation}
+The kit of @lab:pho-led-planck also has an orange LED with its peak at $\qty{605}{nm}$ and a yellow one at $\qty{590}{nm}$. (a) Find their photon energies. (b) Should either of them charge the sticker of @lab:frh-sticker-threshold? (c) The blue LED of that kit peaks at $\qty{470}{nm}$. Find its photon energy, and say why the sample record cannot tell whether it charges the sticker.
+:::
+
+::: exercise exr:frh-sticker-freezer (A sticker in the freezer) {level=3 kind=estimation}
+Suppose the electrons leave the traps of a sticker at a rate proportional to $e^{-E_\mathrm{t}/(k_\mathrm{B}T)}$. Take one trap depth, $E_\mathrm{t} = \qty{0.65}{eV}$, and the same factor in front at every temperature. (a) By what factor is the rate smaller in a freezer at $\qty{-18}{°C}$ than at $\qty{20}{°C}$? (b) At $\qty{20}{°C}$ the glow falls to half in 2 hours. Assume that it decays exponentially. How long does it take to fall to half in the freezer? (c) You charge the sticker, put it in the freezer at once and take it out after 24 hours. What share of the trapped electrons is still there, and how does the sticker look when you take it out? (d) A real sticker fades fast at first and then slowly. What does that tell you about its traps?
+:::

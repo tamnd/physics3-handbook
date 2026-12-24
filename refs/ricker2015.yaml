@@ -1,0 +1,13 @@
+key: ricker2015
+type: article
+authors: [George R. Ricker, Joshua N. Winn, Roland Vanderspek, others]
+title: Transiting Exoplanet Survey Satellite
+journal: Journal of Astronomical Telescopes, Instruments, and Systems
+volume: 1
+number: 1
+year: 2015
+pages: "014003"
+doi: 10.1117/1.JATIS.1.1.014003
+url: "https://arxiv.org/abs/1406.0151"
+open: true
+note: "The design of TESS: four cameras that together see a strip of 24 by 96 degrees for 27 days, 13 strips for each half of the sky. A1 Chapter 13 cites it in sec:exo-transits and for the data set tess-hot-jupiter."

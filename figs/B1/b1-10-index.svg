@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.55pt" height="176.66pt" viewBox="0 0 310.55 176.66">
 <!-- figure b1-10-index from figs/B1/b1-10-index.py, function index; fig:col-index -->
-<metadata id="m3-figure">{"name": "b1-10-index", "source": "figs/B1/b1-10-index.py", "function": "index", "labels": ["fig:col-index"], "sha256": "d40ed3004cc5b82f0f54735d73c40ba24dfa7e5304e3e974078c6ba689ac698d", "alt": "A graph of the refractive index of water, from 1.328 to 1.346, against the wavelength from 380 to 750 nanometres. A smooth curve falls steeply at the left and more slowly at the right. Three dots on it are labelled violet at 400 nanometres and 1.3436, yellow at 589 and 1.3333, and red at 700 and 1.3305."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-index", "source": "figs/B1/b1-10-index.py", "function": "index", "labels": ["fig:col-index"], "sha256": "eee7f3c0befcf12b5b5f88e932be1de8ad7756dc9af057a665733fd18ab3c9ea", "alt": "A graph of the refractive index of water, from 1.328 to 1.346, against the wavelength from 380 to 750 nanometres. A smooth curve falls steeply at the left and more slowly at the right. Three dots on it are labelled violet at 400 nanometres and 1.3436, yellow at 589 and 1.3333, and red at 700 and 1.3305."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
