@@ -6734,3 +6734,56 @@
   dim: T
   unit: s
   home: R1/01-the-problem
+
+# R1 chapter 2, Einstein's two postulates
+
+- symbol: 'k'
+  name: fraction of the speed of a source that its light would gain
+  dim: 1
+  unit: 1
+  home: R1/02-the-two-postulates
+- symbol: 't_1'
+  name: time at which clock A sends a signal
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_2'
+  name: time on clock B at which the signal arrives
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_3'
+  name: time on clock B at which the reply leaves
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_4'
+  name: time on clock A at which the reply arrives
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\delta'
+  name: offset of clock B from clock A
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{d}'
+  name: delay of a signal on one way
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{r}'
+  name: time at which light reaches the rear door
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{f}'
+  name: time at which light reaches the front door
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\Delta t'
+  name: lag of the front clock behind the rear clock
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
