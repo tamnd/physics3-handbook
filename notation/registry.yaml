@@ -7872,6 +7872,10 @@ symbols:
     macro: 'F(s)'
     meaning: 'the Laplace transform of $f(t)$'
     volume: F4
+    local:
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the fraction of the molecules that are faster than $uv_\mathrm{p}$'
   - latex: '\mathcal{L}'
     macro: '\mathcal{L}'
     meaning: 'the Laplace transform'
