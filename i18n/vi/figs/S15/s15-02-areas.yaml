@@ -1,0 +1,9 @@
+# The labels of figs/S15/s15-02-areas.py in Vietnamese.
+'(a)~a constant force': '(a)~lực không đổi'
+'(b)~a force that changes': '(b)~lực thay đổi'
+'$\text{distance}$': '$\text{quãng đường}$'
+'$\text{force}$': '$\text{lực}$'
+'$d$': '$d$'
+'$F$': '$F$'
+'$F d$': '$F d$'
+'Two graphs of force against distance, with no numbers. (a) A level line at the height F from 0 to the distance d. The rectangle under it is shaded and marked F d. (b) A curve that rises and then falls a little, from 0 to d. The region under it is cut into ten thin shaded strips, each a narrow rectangle whose top meets the curve at its middle.': 'Hai đồ thị lực theo quãng đường, không có số. (a) Một đường nằm ngang ở độ cao F từ 0 đến quãng đường d. Hình chữ nhật dưới đường này được tô màu và ghi F d. (b) Một đường cong đi lên rồi đi xuống một chút, từ 0 đến d. Vùng dưới đường cong được cắt thành mười dải mỏng tô màu, mỗi dải là một hình chữ nhật hẹp có cạnh trên chạm đường cong ở chính giữa dải.'
