@@ -1,7 +1,8 @@
 title: Constraints and generalized coordinates
-budget: 34
-concepts: [number-of-degrees-of-freedom, generalized-coordinates, configuration-space, holonomic-constraint, nonholonomic-constraint]
-figures: [m3-01-opening, m3-01-predict, m3-01-count-gallery, m3-01-rigid-points, m3-01-frames, m3-01-hoop-coordinates, m3-01-double-pendulum, m3-01-torus, m3-01-two-ways, m3-01-hoop-force, m3-01-atwood, m3-01-turning-hoop, m3-01-dome, m3-01-coin, m3-01-two-paths, m3-01-parking, m3-01-exr-linkage, m3-01-exr-config-paths, m3-01-exr-ladder]
+budget: 40
+concepts: [number-of-degrees-of-freedom, generalized-coordinates, configuration-space, holonomic-constraint, nonholonomic-constraint, virtual-displacement, ideal-constraint, principle-of-virtual-work, generalized-force, dalembert-principle]
+figures: [m3-01-opening, m3-01-predict, m3-01-count-gallery, m3-01-rigid-points, m3-01-frames, m3-01-hoop-coordinates, m3-01-double-pendulum, m3-01-torus, m3-01-two-ways, m3-01-hoop-force, m3-01-atwood, m3-01-turning-hoop, m3-01-dome, m3-01-coin, m3-01-two-paths, m3-01-parking, m3-01-virtual-real, m3-01-ideal, m3-01-lever-block, m3-01-scissor, m3-01-inertial, m3-01-turning-balance, m3-01-lab-setup, m3-01-lab-readings, m3-01-exr-linkage, m3-01-exr-config-paths, m3-01-exr-ladder, m3-01-exr-blocks, m3-01-exr-toggle]
+interactive: [cns-hoop, cns-coin, cns-virtual]
 sims: []
 data: []
-sources: [goldstein2002classical, taylor2005, landau1976, hertz1894, morin2008]
+sources: [goldstein2002classical, taylor2005, landau1976, hertz1894, morin2008, lagrange1788, dalembert1743, jose1998]

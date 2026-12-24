@@ -28,11 +28,11 @@ A coin rolling upright on a table. Its point of contact is at $(x, y)$, it faces
 
 Try to integrate @eq:cns-coin as you did @eq:cns-wheel. It fails, because $\cos\psi$ and $\sin\psi$ change as the coin steers. The test of @fig:cns-two-paths shows why it must fail. Roll a coin of radius \qty{11.6}{mm} from A to B, \qty{0.30}{m} apart, along two paths. On path 1 it rolls straight. On path 2 it rolls the same line, but on the way it runs once round a circle of radius \qty{5.0}{cm} and then goes on.
 
-::: figure fig:cns-two-paths {fig=m3-01-two-paths width=0.9}
+::: figure fig:cns-two-paths {fig=m3-01-two-paths interactive=cns-coin width=0.9}
 Two paths of a rolling coin, seen from above, from A to B. Path 1 is straight. Path 2 adds a loop of radius \qty{5.0}{cm}. The coin ends at the same point and with the same heading on both paths. Yet it has turned 4.12 times on path 1 and 8.43 times on path 2, so the mark on its rim ends in a different place.
 :::
 
-Both paths end at B, with the coin facing the same way. On path 1 the coin rolls \qty{0.30}{m} and turns through $\phi = 0.30/0.0116 = 25.9$ radians, 4.12 turns. On path 2 it rolls a further \qty{0.314}{m} round the circle, so $\phi = 52.9$ radians, 8.43 turns. Same $x$, $y$ and $\psi$; different $\phi$.
+Both paths end at B, with the coin facing the same way. On path 1 the coin rolls \qty{0.30}{m} and turns through $\phi = 0.30/0.0116 = 25.9$ radians, 4.12 turns. On path 2 it rolls a further \qty{0.314}{m} round the circle, so $\phi = 52.9$ radians, 8.43 turns. Same $x$, $y$ and $\psi$; different $\phi$. In the moving version of @fig:cns-two-paths, sliders set the radius of the loop and the number of times that the coin runs round it, and the mark on the rim moves with them.
 
 So no equation $f(x, y, \psi, \phi) = 0$ can hold for the coin. With loops of the right size it can reach any value of $\phi$ at any $(x, y, \psi)$. Its configuration space has all four dimensions, and the coin can reach every point of it. Yet at each instant it can move in only two ways: it can roll forward or back, and it can turn on the spot. A constraint on the velocities that cannot be integrated to an equation between the coordinates is a **nonholonomic constraint**.
 

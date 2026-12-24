@@ -6736,6 +6736,16 @@
   dim: 1
   unit: rad
   home: M3/01-constraints
+- symbol: '\alpha'
+  name: angle of the bars of a scissor lift with the ground
+  dim: 1
+  unit: rad
+  home: M3/01-constraints
+- symbol: 'L'
+  name: length of a bar of a scissor lift
+  dim: L
+  unit: m
+  home: M3/01-constraints
 
 # F5 Computational Physics, chapter 1
 

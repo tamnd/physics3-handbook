@@ -1147,3 +1147,33 @@ symbols:
     concept: nonholonomic-constraint
     volume: M3/01-constraints
     local: true
+  - latex: \delta\mathbf{r}_i
+    macro: ""
+    meaning: a virtual displacement of particle i, made at a fixed time
+    concept: virtual-displacement
+    volume: M3/01-constraints
+    local: false
+  - latex: \mathbf{F}_i^{(\mathrm{a})}
+    macro: ""
+    meaning: the applied force on particle i
+    concept: ideal-constraint
+    volume: M3/01-constraints
+    local: false
+  - latex: \mathbf{F}_i^{(\mathrm{c})}
+    macro: ""
+    meaning: the force of constraint on particle i
+    concept: ideal-constraint
+    volume: M3/01-constraints
+    local: false
+  - latex: \delta W
+    macro: ""
+    meaning: the virtual work of the applied forces
+    concept: principle-of-virtual-work
+    volume: M3/01-constraints
+    local: false
+  - latex: Q_j
+    macro: ""
+    meaning: the generalized force of the coordinate q_j
+    concept: generalized-force
+    volume: M3/01-constraints
+    local: false

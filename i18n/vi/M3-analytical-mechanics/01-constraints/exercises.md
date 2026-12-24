@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/01-constraints/exercises.md
-source_hash: "0b88b477"
+source_hash: "35808dc8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -80,4 +80,54 @@ Một đồng xu bán kính \qty{12}{mm} lăn đứng thẳng một vòng quanh 
 
 ::: exercise exr:cns-parking {level=2 kind=computation}
 Một chiếc ô tô đỗ bằng hai bước lùi. Trong mỗi bước, điểm giữa trục sau của nó chuyển động trên một cung bán kính \qty{5.0}{m} trong khi xe quay một góc $15^\circ$, lần đầu về một phía rồi về phía kia. (a) Chứng minh rằng xe kết thúc song song với lúc bắt đầu, dời sang ngang một đoạn $2\rho(1 - \cos\alpha)$ và lùi một đoạn $2\rho\sin\alpha$, với $\rho$ là bán kính và $\alpha$ là góc. (b) Tìm cả hai độ dời. (c) Mọi bước đều tuân theo @eq:cns-no-sideslip. Hãy giải thích vì sao xe vẫn dời sang ngang.
+:::
+
+## Công ảo
+
+::: exercise exr:cns-ideal-which {level=1 kind=context}
+Với mỗi liên kết, hãy cho biết nó có lí tưởng không, và nêu lí do. (a) Một hạt cườm trên một dây nhám. (b) Một quả bóng lăn không trượt trên một mâm quay do một động cơ quay. (c) Một cái thang có đầu trên trượt trên một bức tường nhẵn và chân trượt trên một sàn nhẵn. (d) Một sợi dây thừng bị kéo lê qua một ròng rọc gỉ không quay. (e) Một lốp ô tô bị trượt lết trên mặt đường.
+:::
+
+::: exercise exr:cns-crowbar {level=1 kind=computation}
+Một xà beng nâng mép của một thùng hàng. Đầu móc của nó cách điểm mà nó quay quanh \qty{4.0}{cm}, và bạn đẩy vuông góc với thanh tại chỗ cách điểm đó \qty{80}{cm}. Mép thùng cần \qty{1200}{N} để nâng lên. (a) Hãy tìm lực đẩy của bạn bằng công ảo. (b) Tay bạn đi được \qty{10}{cm}. Mép thùng đi lên bao nhiêu?
+:::
+
+::: exercise exr:cns-blocks {level=2 kind=computation}
+Hai khối nằm trên hai mặt nhẵn của một cái nêm cố định, nối với nhau bằng một sợi dây nhẹ vắt qua một ròng rọc nhẵn ở đỉnh nêm (@fig:cns-exr-blocks). Khối \qty{2.0}{kg} nằm trên mặt nghiêng $30^\circ$, và khối kia nằm trên mặt nghiêng $45^\circ$. (a) Hãy cho sợi dây dịch chuyển một đoạn $\delta s$, và tìm khối lượng của khối thứ hai giữ cho cặp khối đứng yên. (b) Hãy viết lực suy rộng $Q_s$ khi khối thứ hai có khối lượng \qty{1.0}{kg}. Các khối bắt đầu chuyển động theo chiều nào?
+:::
+
+::: figure fig:cns-exr-blocks {fig=m3-01-exr-blocks width=0.6}
+Hai khối trên hai mặt nhẵn của một cái nêm, nghiêng $30^\circ$ và $45^\circ$, nối với nhau bằng một sợi dây vắt qua một ròng rọc ở đỉnh. Khi sợi dây dịch chuyển một đoạn $\delta s$, một khối đi lên trên mặt của nó một đoạn $\delta s$ và khối kia đi xuống trên mặt của nó một đoạn $\delta s$.
+:::
+
+::: exercise exr:cns-toggle {level=2 kind=derivation}
+Một máy ép khuỷu có hai thanh nhẹ dài $l$, nối với nhau bằng một chốt tại khuỷu (@fig:cns-exr-toggle). Thanh trên quay quanh một chốt cố định, và thanh dưới đẩy một pít-tông đi xuống theo một rãnh dẫn thẳng đứng. Một lực nằm ngang $P$ lên khuỷu làm duỗi thẳng các thanh, các thanh hợp với phương thẳng đứng góc $\beta$. (a) Chứng minh rằng máy ép giữ được lực $R = P/(2\tan\beta)$ lên pít-tông. (b) Hãy tìm $R$ với $P = \qty{100}{N}$ tại $\beta = 10^\circ$ và tại $\beta = 5^\circ$. (c) Điều gì xảy ra với $R$ khi các thanh trở nên thẳng, và cái gì giới hạn nó trong một máy ép thật?
+:::
+
+::: figure fig:cns-exr-toggle {fig=m3-01-exr-toggle width=0.45}
+Một máy ép khuỷu. Hai thanh dài $l$ hợp với phương thẳng đứng góc $\beta$. Một lực nằm ngang $P$ lên khuỷu đẩy nó về phía đường thẳng của các thanh, và pít-tông ép lên phôi bên dưới với lực $R$.
+:::
+
+::: exercise exr:cns-wire-force {level=2 kind=derivation}
+Một hạt cườm khối lượng $m$ trượt trên một dây nhẵn uốn thành parabol $y = x^2/(2a)$, trong một mặt phẳng thẳng đứng với trục $y$ hướng lên. (a) Hãy dùng $x$ làm tọa độ suy rộng, và chứng minh rằng trọng lực cho $Q_x = -mgx/a$. (b) Một nam châm nhỏ kéo hạt cườm bằng một lực nằm ngang không đổi $F$. Hạt cườm nằm yên ở đâu? (c) Hãy tìm chỗ đó với $m = \qty{20}{g}$, $a = \qty{0.50}{m}$ và $F = \qty{0.050}{N}$.
+:::
+
+## Nguyên lí d'Alembert
+
+::: exercise exr:cns-turning-rod {level=2 kind=derivation}
+Một hạt cườm trượt không ma sát trên một thanh thẳng mà một động cơ quay trong một mặt phẳng nằm ngang, với tốc độ góc không đổi $\Omega$ quanh một trục thẳng đứng đi qua một đầu thanh. (a) Hãy dùng nguyên lí d'Alembert để chứng minh rằng khoảng cách $r$ từ hạt cườm đến trục tuân theo $\ddot r = \Omega^2 r$. (b) Hạt cườm bắt đầu từ trạng thái nghỉ trên thanh tại $r_0 = \qty{10}{cm}$, và $\Omega = \qty{2.0}{rad/s}$. Khi nào nó rời khỏi đầu thanh, cách trục \qty{50}{cm}? (c) Hạt cườm nhanh dần. Lực nào sinh công lên nó?
+:::
+
+::: exercise exr:cns-turning-small {level=3 kind=derivation}
+Hãy dùng @eq:cns-turning-hoop-motion cho vòng dây của @ex:cns-turning-hoop. (a) Chứng minh rằng hạt cườm dao động quanh điểm thấp nhất với tần số góc $\sqrt{g/R - \Omega^2}$ khi $\Omega < \Omega_\mathrm{c}$. Hãy tìm nó với $\Omega = \qty{5.0}{rad/s}$. (b) Trên $\Omega_\mathrm{c}$, hãy chứng minh rằng hạt cườm dao động quanh chỗ nằm yên nghiêng với tần số góc $\Omega\sin\theta_\mathrm{b}$, trong đó $\cos\theta_\mathrm{b} = g/(R\Omega^2)$. Hãy tìm nó với $\Omega = \qty{10.0}{rad/s}$.
+:::
+
+::: exercise exr:cns-atwood-pulley {level=2 kind=derivation}
+Ròng rọc của một máy Atwood là một đĩa đồng chất khối lượng \qty{0.40}{kg} và bán kính $r$, nên mômen quán tính của nó là $I = \tfrac12 (0{,}40)\,r^2$. Sợi dây không trượt trên nó. (a) Hãy áp dụng nguyên lí d'Alembert cho hai vật và ròng rọc, với mômen lực quán tính $-I\ddot\phi$ của ròng rọc, và chứng minh rằng $\ddot y = (m_2 - m_1)g/(m_1 + m_2 + I/r^2)$. (b) Hãy tìm $\ddot y$ với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.5}{kg}$, và so sánh nó với @ex:cns-atwood. (c) Vì sao ma sát giữa sợi dây và ròng rọc không xuất hiện?
+:::
+
+## Thí nghiệm
+
+::: exercise exr:cns-lab-efficiency {level=1 kind=computation}
+Hãy dùng các số đọc mô phỏng của @lab:cns-pulley-block. (a) Với $n = 4$ khi đi lên, hãy tìm công của tay trong một lần kéo \qty{40}{cm}, và công thực hiện lên cái chai. (b) Hãy tìm hiệu suất, và giá trị của $\eta$ mà @eq:cns-block-pull cho. (c) Palăng của chính bạn cho \qty{0.52}{kg} khi đi lên và \qty{0.27}{kg} khi đi xuống với $n = 4$. Trung bình có còn là một ước lượng tốt của $m/n$ không?
 :::
