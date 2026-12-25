@@ -10,7 +10,7 @@ Chạm vào bộ sạc điện thoại sau một giờ sạc, hay nắp ca-pô �
 
 ## Năng lượng có ích và năng lượng hao phí
 
-Máy nhận năng lượng vào rồi trả năng lượng ra dưới những dạng khác. Động cơ điện nâng vật nhận năng lượng từ nguồn điện. Động cơ cho vật thế năng trọng trường, và đó là việc bạn cần làm. Động cơ cũng làm ấm các cuộn dây và ổ trục, và nhiệt năng đó tản vào không khí. Phần thứ nhất là năng lượng *có ích*, còn phần thứ hai là năng lượng *hao phí*. Công việc quyết định phần nào có ích: nhiệt năng của bóng đèn là hao phí, nhưng lò sưởi được làm ra chính để tạo nhiệt năng.
+Máy nhận năng lượng vào rồi trả năng lượng ra dưới những dạng khác. Động cơ điện nâng vật nhận năng lượng từ nguồn điện. Động cơ cho vật thế năng trọng trường, và đó là việc bạn cần làm. Động cơ cũng làm ấm các cuộn dây và ổ trục, và nhiệt năng đó tản vào không khí. Phần thứ nhất là năng lượng *có ích*, còn phần thứ hai là năng lượng *hao phí*. Công việc quyết định phần nào có ích: nhiệt năng của bóng đèn là hao phí, còn lò sưởi được làm ra để tỏa nhiệt.
 
 Ta kí hiệu hiệu suất bằng chữ cái Hi Lạp eta, $\eta$. **Hiệu suất** của máy là năng lượng có ích đi ra chia cho năng lượng đi vào:
 $$ \eta = \frac{E_\text{out}}{E_\text{in}} . $$ {#eq:pwr-efficiency}
@@ -76,11 +76,11 @@ Biểu đồ Sankey của động cơ xăng, cho mỗi \qty{100}{J} năng lượ
 Biểu đồ Sankey của hai loại đèn, cho mỗi \qty{100}{J} điện năng. (a) Đèn sợi đốt phát ra khoảng \qty{8}{J} dưới dạng ánh sáng, còn lại dưới dạng nhiệt năng. (b) Đèn LED phát ra khoảng \qty{20}{J} dưới dạng ánh sáng, ở giữa khoảng giá trị trong @tbl:pwr-efficiencies.
 :::
 
-Cơ bắp của bạn hoạt động như một động cơ đốt thức ăn. Khi bạn đạp xe hoặc leo, cơ bắp biến khoảng 20 phần trăm năng lượng hóa học của thức ăn thành công [@urone2022]. Phần 80 phần trăm còn lại làm ấm cơ thể, nên bạn nóng lên trên chặng leo dài. Các động cơ đốt nhiên liệu ở @tbl:pwr-efficiencies hao phí hơn một nửa năng lượng, nhưng động cơ điện lớn chỉ hao phí vài phần trăm. Vì sao các động cơ này kém như vậy? Tập T1 cho thấy không động cơ nào chạy bằng nhiệt có thể đạt gần 100 phần trăm.
+Cơ bắp của bạn hoạt động như một động cơ đốt thức ăn. Khi bạn đạp xe hoặc leo, cơ bắp biến khoảng 20 phần trăm năng lượng hóa học của thức ăn thành công [@urone2022]. Phần 80 phần trăm còn lại làm ấm cơ thể, nên bạn nóng lên trên chặng leo dài. Các động cơ đốt nhiên liệu ở @tbl:pwr-efficiencies hao phí quá nửa năng lượng, còn động cơ điện lớn chỉ hao phí vài phần trăm. Vì sao các động cơ này kém như vậy? Tập T1 cho thấy không động cơ nào chạy bằng nhiệt có thể đạt gần 100 phần trăm.
 
 ## Chuỗi máy
 
-Động cơ điện của @ex:pwr-motor chạy bằng điện, và điện đến từ nhà máy điện. Nhà máy điện than biến khoảng 42 phần trăm năng lượng hóa học của than thành điện năng [@urone2022]. Rồi dây tải điện mất khoảng 5 phần trăm điện năng dưới dạng nhiệt năng của dây dẫn, nên hiệu suất của chúng là 0,95 [@eia2023td]. Mỗi máy trong chuỗi chỉ chuyển tiếp một phần năng lượng mà nó nhận được, nên các hiệu suất nhân với nhau:
+Động cơ điện của @ex:pwr-motor chạy bằng điện, và điện đến từ nhà máy điện. Nhà máy điện than biến khoảng 42 phần trăm năng lượng hóa học của than thành điện năng [@urone2022]. Rồi dây tải điện mất khoảng 5 phần trăm điện năng thành nhiệt năng của dây, nên hiệu suất của chúng là 0,95 [@eia2023td]. Mỗi máy trong chuỗi chỉ chuyển tiếp một phần năng lượng mà nó nhận được, nên các hiệu suất nhân với nhau:
 $$ \eta = \eta_1 \eta_2 \eta_3 . $$ {#eq:pwr-chain}
 
 ::: example ex:pwr-chain (Từ than tới vật được nâng)
@@ -106,10 +106,10 @@ Kiểm tra: bốn phần cộng lại được $\qty{436.09}{J} + \qty{15.79}{J}
 Trong @fig:pwr-chain, vẽ theo tỉ lệ, dải đi ra từ than rất rộng, và phần lớn dải rẽ đi ngay tại nhà máy điện. Vậy nhà máy điện quyết định hiệu suất của chuỗi, hơn nhiều so với dây tải điện hay động cơ. Trong hình động của @fig:pwr-chain, bạn đặt hiệu suất của từng máy, và biểu đồ cùng hiệu suất toàn phần cập nhật theo.
 
 ::: figure fig:pwr-chain {fig=s15-05-chain width=1 interactive=pwr-sankey}
-Biểu đồ Sankey của chuỗi ở @ex:pwr-chain, vẽ theo tỉ lệ. Trong \qty{752}{J} năng lượng hóa học của than, \qty{436}{J} bị hao phí ở nhà máy điện, \qty{15.8}{J} ở dây tải điện và \qty{104}{J} ở động cơ. Phần \qty{196}{J} còn lại, 26 %, cuối cùng thành $U_g$ của vật.
+Biểu đồ Sankey của chuỗi ở @ex:pwr-chain, vẽ theo tỉ lệ. Trong \qty{752}{J} năng lượng hóa học của than, nhà máy điện hao phí \qty{436}{J}, dây tải điện \qty{15.8}{J} và động cơ \qty{104}{J}. Phần \qty{196}{J} còn lại, 26 %, cuối cùng thành $U_g$ của vật.
 :::
 
-Tập S19 cho thấy cách tìm công suất điện mà động cơ điện hay bóng đèn nhận vào, từ cường độ dòng điện và hiệu điện thế của nguồn.
+Tập S19 cho thấy cách tìm công suất điện mà động cơ điện hay bóng đèn nhận vào. Ta tính nó từ cường độ dòng điện và hiệu điện thế của nguồn.
 
 ::: check chk:pwr-efficiency
 1. Động cơ nhận \qty{500}{J} và trả ra \qty{400}{J} năng lượng có ích. Tìm hiệu suất của động cơ.
