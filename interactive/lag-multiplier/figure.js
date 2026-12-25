@@ -57,7 +57,7 @@ phbFigure("lag-multiplier", (function () {
         out.push(arrow("vel", CX + 9, CY - RP - 6.2, CX + 15, CY - RP - 8));
         out.push(tx("num", 8, 16, it("Ω") + " = " + t.num(v.s, 2) + " " + OC, "start"));
       } else {
-        out.push(tx("num", 8, 16, vi ? "vòng đứng yên" : "fixed hoop", "start"));
+        out.push(tx("num", 8, 16, vi ? "vòng cố định" : "fixed hoop", "start"));
       }
       // the bead, the push of the wire along the radius (inward for F > 0) and the weight
       var b = onHoop(v.th, RP), ix = (CX - b[0]) / RP, iy = (CY - b[1]) / RP, L = K * m.F;

@@ -17,13 +17,13 @@ Only the forces inside $\mathcal{L}$ need a potential. Any other applied force s
 :::
 
 ::: misconception mis:lag-no-constraint-forces (The Lagrangian method cannot give the forces of constraint)
-It leaves them out by choice, when the coordinates fit the constraints. Keep a coordinate that a constraint fixes, add a multiplier, and the force comes back (@eq:lag-multiplier). The multiplier of the hoop is the push of the wire (@ex:lag-hoop-lambda), and that of a rope is its tension (@eq:lag-tension). The sign of the multiplier even tells you when a dome lets a marble go (@ex:lag-dome).
+It leaves them out by choice, when the coordinates fit the constraints. Keep a coordinate that a constraint fixes, add a multiplier, and the force comes back (@eq:lag-multiplier in @sec:lag-multipliers). The multiplier of the hoop is the push of the wire (@ex:lag-hoop-lambda), and that of a rope is its tension (@eq:lag-tension). The sign of the multiplier even tells you when a dome lets a marble go (@ex:lag-dome).
 :::
 
 ::: misconception mis:lag-unique (The Lagrangian of a system is unique)
-Adding the time derivative of any function $F(q, t)$ to $\mathcal{L}$ gives the same equations of motion (@exr:lag-total-derivative). So does multiplying $\mathcal{L}$ by a constant, or adding a constant to $U$. A ball thrown up has the Lagrangians $\tfrac12 m\dot z^2 - mgz$ and $\tfrac12 m\dot z^2 + mgt\dot z$, and both give $\ddot z = -g$. What is unique is the motion, not the function.
+Adding the time derivative of any function $F(q, t)$ to the $\mathcal{L}$ of @sec:lag-from-dalembert gives the same equations of motion (@exr:lag-total-derivative). So does multiplying $\mathcal{L}$ by a constant, or adding a constant to $U$. A ball thrown up has the Lagrangians $\tfrac12 m\dot z^2 - mgz$ and $\tfrac12 m\dot z^2 + mgt\dot z$, and both give $\ddot z = -g$. What is unique is the motion, not the function.
 :::
 
 ::: misconception mis:lag-chaos-random (The double pendulum is random)
-Its equations hold no chance at all (@eq:lag-rulers). The same start gives the same run every time, on a computer to the last digit. What the motion does is magnify small differences in the start: one degree grows to thirty in under three seconds (@fig:lag-parting). A real start is never known exactly, so a long run cannot be predicted, though every step of it follows the equations. That is chaos, and it is not randomness. For small swings the same pendulum is as regular as a clock (@fig:lag-modes).
+Its equations hold no chance at all (@eq:lag-rulers in @sec:lag-worked-systems). The same start gives the same run every time, on a computer to the last digit. What the motion does is magnify small differences in the start: one degree grows to thirty in under three seconds (@fig:lag-parting). A real start is never known exactly, so a long run cannot be predicted, though every step of it follows the equations. That is chaos, and it is not randomness. For small swings the same pendulum is as regular as a clock (@fig:lag-modes).
 :::
