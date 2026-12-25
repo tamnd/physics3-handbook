@@ -34,7 +34,7 @@ Mẫu 0111 1111 1111 1111 trở thành 1000 0000 0000 0000, nghĩa là $-32768$.
 (a) Mười sáu mẫu bit của một số nguyên có dấu 4 bit quanh một vòng tròn, theo mã bù hai. Cộng 1 dịch đi một chỗ theo chiều kim đồng hồ. Từ 7, mẫu 0111, nó dịch sang 1000, nghĩa là $-8$. (b) Một bộ đếm kiểu `int16` bắt đầu từ 0 và cộng 1 ở mỗi bước. Nó tăng tới 32767, quay vòng về $-32768$ ở số đếm 32768, rồi lại tăng. Nó quay vòng lần nữa ở 98304.
 :::
 
-Quay vòng hiếm gặp trong một mô hình vật lí nhưng hay gặp trong đồng hồ của nó. Một số đếm giây từ năm 1970 trong một số nguyên có dấu 32 bit vượt $2^{31} - 1$ sau 68,05 năm, vào ngày 19 tháng 1 năm 2038. Go giữ khoảng thời gian trong một `int64` tính bằng nano giây, đủ dùng 292 năm. Một số đếm là an toàn khi giá trị lớn nhất nó có thể đạt tới nằm xa dưới cuối khoảng của nó. Đó là điều cần kiểm tra, không phải điều cứ thế mà giả định.
+Quay vòng hiếm gặp trong một mô hình vật lí nhưng hay gặp trong đồng hồ của nó. Một số đếm giây từ năm 1970 trong một số nguyên có dấu 32 bit vượt $2^{31} - 1$ sau 68,05 năm, vào ngày 19 tháng 1 năm 2038. Go giữ khoảng thời gian trong một `int64` tính bằng nanô giây, đủ dùng 292 năm. Một số đếm là an toàn khi giá trị lớn nhất nó có thể đạt tới nằm xa dưới cuối khoảng của nó. Đó là điều cần kiểm tra, không phải điều cứ thế mà giả định.
 
 ## Ariane 501
 

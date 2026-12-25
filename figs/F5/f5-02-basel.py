@@ -38,7 +38,7 @@ def basel(c):
     c.text(f(xs, -3.2), "forward sum stops", pos="left")
     yh = math.log10(2.0 ** -23)
     c.segment(f(0.8, yh), f(6.2, yh), color="accent", width=style.CONSTR, dash="dashed")
-    c.text(f(6.2, yh), "one gap", pos="right", color="accent")
+    c.text(f(6.0, yh), "one gap", pos="above left", color="accent")
     f.curve((LN, [math.log10(abs(e)) for e in EF]), color="ink", width=style.CONSTR)
     for x, a, b in zip(LN, EF, EB):
         f.point(x, math.log10(abs(a)), r=1.8)
