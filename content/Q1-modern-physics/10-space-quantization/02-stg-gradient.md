@@ -12,7 +12,7 @@ $$
 $$ {#eq:stg-force}
 The rule needs two conditions. The moment must keep its size and direction while it moves. The magnet must also be small compared with the distance over which the field changes. An atom is a tenth of a nanometre across, and the field changes over a tenth of a millimetre. The second condition holds by a factor of a million. In a uniform field the gradient is zero and so is the force, as for the compass.
 
-In the magnet of Gerlach and Stern the field points mainly along one direction, the $z$ axis, and its strength changes fastest along $z$. Then @eq:stg-force has three terms for $F_z$, one for each component of $\boldsymbol{\mu}$. The moment precesses about the field (@sec:stg-atomic-magnets), so $\mu_x$ and $\mu_y$ turn round many times during the flight. An atom spends about $\qty{5e-5}{s}$ in the magnet, so an orbital moment turns about $8 \times 10^5$ times in a field of a tesla. The terms with $\mu_x$ and $\mu_y$ average to zero, and only $\mu_z$ stays:
+In the magnet of Gerlach and Stern the field points mainly along one direction, the $z$ axis, and its strength changes fastest along $z$. Then @eq:stg-force has three terms for $F_z$, one for each component of $\boldsymbol{\mu}$. The moment precesses about the field (@sec:stg-atomic-magnets), so $\mu_x$ and $\mu_y$ turn round many times during the flight. An atom spends about $\qty{5.5e-5}{s}$ in the magnet, so an orbital moment turns about $8 \times 10^5$ times in a field of a tesla. The terms with $\mu_x$ and $\mu_y$ average to zero, and only $\mu_z$ stays:
 $$
 F_z = \mu_z\,\frac{\partial B_z}{\partial z}.
 $$ {#eq:stg-force-z}
