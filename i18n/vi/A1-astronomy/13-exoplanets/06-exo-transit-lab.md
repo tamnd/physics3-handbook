@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một lần đi qua trên bàn và trong dữ liệu TESS"
 source: content/A1-astronomy/13-exoplanets/06-exo-transit-lab.md
-source_hash: 66fe9efd
+source_hash: 5bb3e383
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -52,8 +52,8 @@ Lần đi qua trên bàn. Một quả bóng treo trên sợi chỉ đung đưa d
 
 Mỗi độ sâu có sai số khoảng 0,006. Một đường thẳng qua gốc tọa độ khớp với ba điểm với hệ số góc $0.94 \pm 0.01$. Độ sâu theo đúng tỉ số các diện tích, trừ đi 6 phần trăm ánh sáng mà quả bóng không thể che. @fig:exo-lab-depths cho thấy các điểm và đường thẳng.
 
-::: figure fig:exo-lab-depths {fig=a1-13-lab-depths width=0.8}
-Bản ghi mô phỏng, không phải số đo: bên trái, ánh sáng tại cảm biến với ba quả bóng, mỗi quả mười lần đung đưa; bên phải, độ sâu của các lần sụt theo tỉ số các diện tích, $(d\,H/(D\,h))^2$, với đường khớp có hệ số góc 0,94 và đường có hệ số góc 1.
+::: figure fig:exo-lab-depths {fig=a1-13-lab-depths width=1}
+Bản ghi mô phỏng, không phải số đo. Bên trái: ánh sáng tại cảm biến với ba quả bóng, mỗi quả mười lần đung đưa. Bên phải: độ sâu của các lần sụt theo tỉ số các diện tích, $(d\,H/(D\,h))^2$, với đường khớp có hệ số góc 0,94 và đường có hệ số góc 1.
 :::
 
 *Bản ghi của bạn.* Lập cùng một bảng với ngọn đèn và các quả bóng của bạn. Ghi độ sâu của mỗi quả bóng cùng sai số, hệ số góc của đường thẳng, và phần ánh sáng mà quả bóng không che được.

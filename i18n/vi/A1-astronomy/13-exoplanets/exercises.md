@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/13-exoplanets/exercises.md
-source_hash: 8572a84d
+source_hash: 5b53db9e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Các xung của PSR B1257+12 đến sớm và muộn $\pm\qty{1.31}{ms}$ với c
 :::
 
 ::: exercise exr:exo-contrast (Một hành tinh mờ đến đâu?) {level=2 kind=estimation}
-Một hành tinh bán kính $R_\mathrm{p}$ ở khoảng cách $a$ phản xạ về phía ta khoảng $p\,(R_\mathrm{p}/a)^2$ ánh sáng của ngôi sao của nó, trong đó hệ số $p$ vào khoảng 0,5 với Sao Mộc và 0,37 với Trái Đất. (a) Tìm tỉ số này với Sao Mộc và với Trái Đất. (b) Tìm góc giữa mỗi hành tinh và Mặt Trời, nhìn từ $\qty{10}{pc}$. (c) Một hành tinh trẻ $1.2\,R_\mathrm{J}$ phát sáng ở $\qty{1000}{K}$ bên cạnh một ngôi sao $1.5\,R_\odot$ ở $\qty{7400}{K}$. Tìm tỉ số độ trưng của chúng theo @eq:str-luminosity-radius. (d) Vì sao ảnh chụp trực tiếp dùng hồng ngoại?
+Một hành tinh bán kính $R_\mathrm{p}$ ở khoảng cách $a$ phản xạ về phía ta khoảng $p\,(R_\mathrm{p}/a)^2$ ánh sáng của ngôi sao của nó. Hệ số $p$ vào khoảng 0,5 với Sao Mộc và 0,37 với Trái Đất. (a) Tìm tỉ số này với Sao Mộc và với Trái Đất. (b) Tìm góc giữa mỗi hành tinh và Mặt Trời, nhìn từ $\qty{10}{pc}$. (c) Một hành tinh trẻ $1.2\,R_\mathrm{J}$ phát sáng ở $\qty{1000}{K}$ bên cạnh một ngôi sao $1.5\,R_\odot$ ở $\qty{7400}{K}$. Tìm tỉ số độ trưng của chúng theo @eq:str-luminosity-radius. (d) Vì sao ảnh chụp trực tiếp dùng hồng ngoại?
 :::
 
 ## Cuộc điều tra
@@ -101,7 +101,7 @@ Vùng ở được của ba ngôi sao $0.20$, $1.0$ và $25\,L_\odot$, trên cù
 ## Bài thực hành
 
 ::: exercise exr:exo-lab-times (Chu kì từ các thời điểm) {level=1 kind=data}
-Tám thời điểm giữa của các lần đi qua của HD 209458 b trong bài thực hành rơi vào các thời điểm, tính theo ngày, 2826,78091, 2830,30582, 2833,83044, 2837,35521, 2840,87987, 2844,40473, 2847,92942 và 2851,45407. (a) Tìm chu kì chỉ từ thời điểm đầu và thời điểm cuối. (b) Khớp một đường thẳng $t_n = T_0 + nP$ với cả tám thời điểm. (c) Vẽ các phần dư theo phút, như ở @fig:exo-exr-times. (d) Vì sao phép khớp cả tám thời điểm cho độ bất định nhỏ hơn so với chỉ dùng thời điểm đầu và cuối?
+Bài thực hành tìm thời điểm giữa của tám lần đi qua của HD 209458 b. Tính theo ngày, chúng rơi vào 2826,78091, 2830,30582, 2833,83044, 2837,35521, 2840,87987, 2844,40473, 2847,92942 và 2851,45407. (a) Tìm chu kì chỉ từ thời điểm đầu và thời điểm cuối. (b) Khớp một đường thẳng $t_n = T_0 + nP$ với cả tám thời điểm. (c) Vẽ các phần dư theo phút, như ở @fig:exo-exr-times. (d) Vì sao phép khớp cả tám thời điểm cho độ bất định nhỏ hơn so với chỉ dùng thời điểm đầu và cuối?
 :::
 
 ::: figure fig:exo-exr-times {fig=a1-13-exr-times width=0.8}

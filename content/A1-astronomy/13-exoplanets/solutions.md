@@ -118,7 +118,7 @@ title: Solutions
 :::
 
 ::: solution exr:exo-contrast
-(a) For Jupiter, $0.5 \times (\qty{7.149e7}{m}/(5.204 \times \qty{1.496e11}{m}))^2 = 4.2 \times 10^{-9}$. For the Earth, $0.37 \times (\qty{6.371e6}{m}/\qty{1.496e11}{m})^2 = 6.7 \times 10^{-10}$. (b) An orbit of $a$ au seen from $d$ pc spans $a/d$ arcseconds, so $5.204/10 = \qty{0.52}{″}$ and $1/10 = \qty{0.10}{″}$. (c) $L_\mathrm{p}/L_\star = (1.2 \times 7.149 \times 10^{7}/(1.5 \times 6.957 \times 10^{8}))^2 \times (1000/7400)^4 = 0.00675 \times 3.33 \times 10^{-4} = 2.3 \times 10^{-6}$. (d) A planet at $\qty{1000}{K}$ glows most near $\qty{2.9}{\micro m}$, and the star gives out less there. The ratio in the infrared is far better than in visible light, and adaptive optics also works best at long wavelengths.
+(a) For Jupiter, $0.5 \times (\qty{7.149e7}{m}/(5.204 \times \qty{1.496e11}{m}))^2 = 4.2 \times 10^{-9}$. For the Earth, $0.37 \times (\qty{6.371e6}{m}/\qty{1.496e11}{m})^2 = 6.7 \times 10^{-10}$. (b) An orbit of $a$ au seen from $d$ pc spans $a/d$ arcseconds, so $5.204/10 = \qty{0.52}{″}$ and $1/10 = \qty{0.10}{″}$. (c) $L_\mathrm{p}/L_\star = (1.2 \times 7.149 \times 10^{7}/(1.5 \times 6.957 \times 10^{8}))^2 \times (1000/7400)^4 = 0.00676 \times 3.33 \times 10^{-4} = 2.25 \times 10^{-6}$. (d) A planet at $\qty{1000}{K}$ glows most near $\qty{2.9}{\micro m}$, and the star gives out less there. The ratio in the infrared is far better than in visible light, and adaptive optics also works best at long wavelengths.
 :::
 
 ::: answer exr:exo-archive

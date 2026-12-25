@@ -20,8 +20,8 @@ Pictures of other worlds fill the news, and most of them are paintings. That by 
 "A planet circles its star, which stays fixed at the centre." Star and planet both circle their centre of mass, @eq:exo-barycentre. For the Sun and Jupiter, that point lies outside the surface of the Sun, @fig:exo-barycentre. If the star stood still, the radial velocity method would find nothing, and the first planet of a star like the Sun would not have been found, @sec:exo-wobble.
 :::
 
-::: misconception mis:exo-half (A transit makes the star dim by half)
-"The planet covers the star, so the star goes dark." The depth is the ratio of the areas, $(R_\mathrm{p}/R_\star)^2$, @eq:exo-depth. Jupiter in front of the Sun blocks 1 percent of its light, and the Earth 84 parts in a million, @ex:exo-depths. A planet is far smaller than its star, so a transit looks nothing like an eclipse of the Sun by the Moon. The Moon only looks as large as the Sun, because it is 400 times closer.
+::: misconception mis:exo-half (A transit makes the star go dark)
+"The planet covers the star, so the star goes dark." The depth is the ratio of the areas, $(R_\mathrm{p}/R_\star)^2$, by @eq:exo-depth of @sec:exo-transits. Jupiter in front of the Sun blocks 1 percent of its light, and the Earth 84 parts in a million, @ex:exo-depths. A planet is far smaller than its star, so a transit looks nothing like an eclipse of the Sun by the Moon. The Moon only looks as large as the Sun, because it is 400 times closer.
 :::
 
 ::: misconception mis:exo-oxygen (Oxygen in an air is a sure sign of life)

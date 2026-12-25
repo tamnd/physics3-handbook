@@ -63,7 +63,7 @@ The pulses of PSR B1257+12 run early and late by $\pm\qty{1.31}{ms}$ with the pe
 :::
 
 ::: exercise exr:exo-contrast (How faint is a planet?) {level=2 kind=estimation}
-A planet of radius $R_\mathrm{p}$ at the distance $a$ reflects toward us about $p\,(R_\mathrm{p}/a)^2$ of the light of its star, where the factor $p$ is about 0.5 for Jupiter and 0.37 for the Earth. (a) Find this ratio for Jupiter and for the Earth. (b) Find the angle between each and the Sun, seen from $\qty{10}{pc}$. (c) A young planet of $1.2\,R_\mathrm{J}$ glows at $\qty{1000}{K}$ beside a star of $1.5\,R_\odot$ at $\qty{7400}{K}$. Find the ratio of their luminosities by @eq:str-luminosity-radius. (d) Why do direct images use the infrared?
+A planet of radius $R_\mathrm{p}$ at the distance $a$ reflects toward us about $p\,(R_\mathrm{p}/a)^2$ of the light of its star. The factor $p$ is about 0.5 for Jupiter and 0.37 for the Earth. (a) Find this ratio for Jupiter and for the Earth. (b) Find the angle between each and the Sun, seen from $\qty{10}{pc}$. (c) A young planet of $1.2\,R_\mathrm{J}$ glows at $\qty{1000}{K}$ beside a star of $1.5\,R_\odot$ at $\qty{7400}{K}$. Find the ratio of their luminosities by @eq:str-luminosity-radius. (d) Why do direct images use the infrared?
 :::
 
 ## The census
@@ -97,7 +97,7 @@ The habitable zones of three stars of $0.20$, $1.0$ and $25\,L_\odot$, on one lo
 ## The lab
 
 ::: exercise exr:exo-lab-times (The period from the times) {level=1 kind=data}
-The eight middles of the transits of HD 209458 b in the lab come at the times, in days, 2826.78091, 2830.30582, 2833.83044, 2837.35521, 2840.87987, 2844.40473, 2847.92942 and 2851.45407. (a) Find the period from only the first and the last time. (b) Fit a straight line $t_n = T_0 + nP$ to all eight. (c) Plot the residuals in minutes, as in @fig:exo-exr-times. (d) Why does the fit of all eight times give a smaller uncertainty than only the first and the last?
+The lab finds the middles of eight transits of HD 209458 b. In days, they come at 2826.78091, 2830.30582, 2833.83044, 2837.35521, 2840.87987, 2844.40473, 2847.92942 and 2851.45407. (a) Find the period from only the first and the last time. (b) Fit a straight line $t_n = T_0 + nP$ to all eight. (c) Plot the residuals in minutes, as in @fig:exo-exr-times. (d) Why does the fit of all eight times give a smaller uncertainty than only the first and the last?
 :::
 
 ::: figure fig:exo-exr-times {fig=a1-13-exr-times width=0.8}

@@ -48,8 +48,8 @@ The desk transit. A ball on a thread swings under a frosted LED bulb, and a phon
 
 Each depth carries an uncertainty of about 0.006. A line through the origin fits the three points with the slope $0.94 \pm 0.01$. The depth follows the ratio of the areas, less the 6 percent of light that the ball cannot block. @fig:exo-lab-depths shows the points and the line.
 
-::: figure fig:exo-lab-depths {fig=a1-13-lab-depths width=0.8}
-Simulated record, not measurements: left, the light at the sensor for the three balls, ten swings each; right, the depth of the dips against the ratio of the areas, $(d\,H/(D\,h))^2$, with the fitted line of slope 0.94 and the line of slope 1.
+::: figure fig:exo-lab-depths {fig=a1-13-lab-depths width=1}
+Simulated record, not measurements. Left: the light at the sensor for the three balls, ten swings each. Right: the depth of the dips against the ratio of the areas, $(d\,H/(D\,h))^2$, with the fitted line of slope 0.94 and the line of slope 1.
 :::
 
 *Your record.* Make the same table with your lamp and your balls. Give the depth of each ball with its uncertainty, the slope of the line, and the share of light that the ball could not block.

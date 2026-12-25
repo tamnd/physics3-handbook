@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/13-exoplanets/solutions.md
-source_hash: 2e79899e
+source_hash: 9185665e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:exo-contrast
-(a) Với Sao Mộc, $0.5 \times (\qty{7.149e7}{m}/(5.204 \times \qty{1.496e11}{m}))^2 = 4.2 \times 10^{-9}$. Với Trái Đất, $0.37 \times (\qty{6.371e6}{m}/\qty{1.496e11}{m})^2 = 6.7 \times 10^{-10}$. (b) Một quỹ đạo $a$ au nhìn từ $d$ pc trải $a/d$ giây cung, nên $5.204/10 = \qty{0.52}{″}$ và $1/10 = \qty{0.10}{″}$. (c) $L_\mathrm{p}/L_\star = (1.2 \times 7.149 \times 10^{7}/(1.5 \times 6.957 \times 10^{8}))^2 \times (1000/7400)^4 = 0.00675 \times 3.33 \times 10^{-4} = 2.3 \times 10^{-6}$. (d) Một hành tinh ở $\qty{1000}{K}$ phát sáng mạnh nhất gần $\qty{2.9}{\micro m}$, và ngôi sao phát ra ít hơn ở đó. Tỉ số trong hồng ngoại tốt hơn nhiều so với trong ánh sáng nhìn thấy, và quang học thích ứng cũng hoạt động tốt nhất ở bước sóng dài.
+(a) Với Sao Mộc, $0.5 \times (\qty{7.149e7}{m}/(5.204 \times \qty{1.496e11}{m}))^2 = 4.2 \times 10^{-9}$. Với Trái Đất, $0.37 \times (\qty{6.371e6}{m}/\qty{1.496e11}{m})^2 = 6.7 \times 10^{-10}$. (b) Một quỹ đạo $a$ au nhìn từ $d$ pc trải $a/d$ giây cung, nên $5.204/10 = \qty{0.52}{″}$ và $1/10 = \qty{0.10}{″}$. (c) $L_\mathrm{p}/L_\star = (1.2 \times 7.149 \times 10^{7}/(1.5 \times 6.957 \times 10^{8}))^2 \times (1000/7400)^4 = 0.00676 \times 3.33 \times 10^{-4} = 2.25 \times 10^{-6}$. (d) Một hành tinh ở $\qty{1000}{K}$ phát sáng mạnh nhất gần $\qty{2.9}{\micro m}$, và ngôi sao phát ra ít hơn ở đó. Tỉ số trong hồng ngoại tốt hơn nhiều so với trong ánh sáng nhìn thấy, và quang học thích ứng cũng hoạt động tốt nhất ở bước sóng dài.
 :::
 
 ::: answer exr:exo-archive

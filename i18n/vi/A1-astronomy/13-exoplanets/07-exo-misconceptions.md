@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về ngoại hành tinh
 source: content/A1-astronomy/13-exoplanets/07-exo-misconceptions.md
-source_hash: 340d21a5
+source_hash: 4edb0e5c
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -24,8 +24,8 @@ Tranh vẽ các thế giới khác tràn ngập tin tức, và phần lớn chú
 "Một hành tinh quay quanh ngôi sao của nó, còn ngôi sao đứng yên ở tâm." Cả ngôi sao và hành tinh đều quay quanh khối tâm của chúng, @eq:exo-barycentre. Với Mặt Trời và Sao Mộc, điểm ấy nằm bên ngoài bề mặt Mặt Trời, @fig:exo-barycentre. Nếu ngôi sao đứng yên, phương pháp vận tốc xuyên tâm sẽ không tìm thấy gì, và hành tinh đầu tiên của một ngôi sao giống Mặt Trời đã không được tìm ra, @sec:exo-wobble.
 :::
 
-::: misconception mis:exo-half (Một lần đi qua làm ngôi sao mờ đi một nửa)
-"Hành tinh che ngôi sao, nên ngôi sao tối đi." Độ sâu là tỉ số các diện tích, $(R_\mathrm{p}/R_\star)^2$, @eq:exo-depth. Sao Mộc trước Mặt Trời che 1 phần trăm ánh sáng của nó, còn Trái Đất che 84 phần triệu, @ex:exo-depths. Một hành tinh nhỏ hơn ngôi sao của nó rất nhiều, nên một lần đi qua chẳng giống chút nào một lần nhật thực do Mặt Trăng. Mặt Trăng chỉ trông lớn bằng Mặt Trời, vì nó gần hơn 400 lần.
+::: misconception mis:exo-half (Một lần đi qua làm ngôi sao tối đi)
+"Hành tinh che ngôi sao, nên ngôi sao tối đi." Độ sâu là tỉ số các diện tích, $(R_\mathrm{p}/R_\star)^2$, theo @eq:exo-depth ở @sec:exo-transits. Sao Mộc trước Mặt Trời che 1 phần trăm ánh sáng của nó, còn Trái Đất che 84 phần triệu, @ex:exo-depths. Một hành tinh nhỏ hơn ngôi sao của nó rất nhiều, nên một lần đi qua chẳng giống chút nào một lần nhật thực do Mặt Trăng. Mặt Trăng chỉ trông lớn bằng Mặt Trời, vì nó gần hơn 400 lần.
 :::
 
 ::: misconception mis:exo-oxygen (Ôxi trong không khí là dấu hiệu chắc chắn của sự sống)
