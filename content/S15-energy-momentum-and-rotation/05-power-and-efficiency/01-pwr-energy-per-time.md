@@ -42,7 +42,7 @@ The pupil of @ex:pwr-stairs runs up the stairs. Only the height counts for the w
 
 The power of a person on the stairs leaves out the energy that the muscles turn into thermal energy. How large is your own power on the stairs? In the lab of this chapter you measure it in this way.
 
-An older unit, the horsepower (hp), is still used for car engines: $\qty{1}{hp} \approx \qty{746}{W}$ [@urone2022, Section 7.7]. The engine of the opening gives $\qty{110000}{W} / \qty{746}{W} \approx 147$ horsepower.
+An older unit, the horsepower (hp), is still used for car engines: $1~\text{hp} \approx \qty{746}{W}$ [@urone2022, Section 7.7]. The engine of the opening gives $\qty{110000}{W} / \qty{746}{W} \approx 147$ horsepower.
 
 ## The kilowatt hour
 

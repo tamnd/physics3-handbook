@@ -8,7 +8,7 @@ The watt is named after the engineer James Watt. In his time, steam engines pump
 
 ## Uses today
 
-An electricity bill counts energy in kilowatt hours [@urone2022, Section 7.7]. Lamps, motors and kettles carry their power in watts. An LED lamp turns two to three times as much of its power into light as a filament lamp [@doe2007]. In sport, the split times of a race show how a runner gains speed. The times of the Berlin final of 2009 come to within \qty{0.02}{s} [@graubner2011]. The flight report of the Saturn V of Apollo 11 gives the thrust of its engines and its speed at each event [@msfc1969].
+An electricity bill counts energy in kilowatt hours [@urone2022, Section 7.7]. Lamps, motors and kettles carry their power in watts. An LED lamp turns about three times as much of its power into light as a filament lamp [@doe2022ssl; @urone2022]. In sport, the split times of a race show how a runner gains speed. The times of the Berlin final of 2009 come to within \qty{0.02}{s} [@graubner2011]. The flight report of the Saturn V of Apollo 11 gives the thrust of its engines and its speed at each event [@msfc1969].
 
 ## Other books
 
@@ -23,4 +23,4 @@ An electricity bill counts energy in kilowatt hours [@urone2022, Section 7.7]. L
 
 ## Where it goes
 
-Later chapters use $P = F v$ for a turning shaft. S19 finds the power of an electric current. T1 shows why no engine that runs on heat can come near 100 %. M1 Mechanics, Chapter 6, gives power at university level.
+Later chapters use $P = F v$ for a turning shaft. S19 finds the power of an electric current. T1 shows how the temperatures of an engine set a limit to its efficiency, and why for real engines this limit is well below 100 %. M1 Mechanics, Chapter 6, gives power at university level.

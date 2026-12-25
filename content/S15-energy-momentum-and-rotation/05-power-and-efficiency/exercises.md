@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with its unit and the number of significant figures that the data allow. On the Earth take $g = \const{g}$, and leave out the air unless the problem says otherwise. For horsepower take $\qty{1}{hp} = \qty{746}{W}$, as in @sec:pwr-energy-per-time. Before you find a power, name the system and the way that energy enters or leaves it. Then say what your answer leaves out.
+Give each answer with its unit and the number of significant figures that the data allow. On the Earth take $g = \const{g}$, and leave out the air unless the problem says otherwise. For horsepower take $1~\text{hp} = \qty{746}{W}$, as in @sec:pwr-energy-per-time. Before you find a power, name the system and the way that energy enters or leaves it. Then say what your answer leaves out.
 
 ## Energy per time
 

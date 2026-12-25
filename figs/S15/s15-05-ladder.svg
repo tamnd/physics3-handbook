@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.56pt" height="115.04pt" viewBox="0 0 374.56 115.04">
 <!-- figure s15-05-ladder from figs/S15/s15-05-ladder.py, function ladder; fig:pwr-ladder -->
-<metadata id="m3-figure">{"name": "s15-05-ladder", "source": "figs/S15/s15-05-ladder.py", "function": "ladder", "labels": ["fig:pwr-ladder"], "sha256": "85090e34c1182ebc5596cc100c878244ee4efe45f37a81da4b980a43b3fceb46", "alt": "A horizontal axis of power P in watts on a scale of powers of ten, with ticks at 10 to the minus 3, 10 to the 0, 10 to the 3, 10 to the 6, 10 to the 9 and 10 to the 12. Dots on the axis are joined by thin lines to names. From left to right: pocket calculator, electric clock, filament lamp, pupil on the stairs, kettle, car, dragster, aircraft carrier, nuclear power station and Saturn V. The dots of the pupil, the kettle and the Saturn V are open; the others are filled."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-ladder", "source": "figs/S15/s15-05-ladder.py", "function": "ladder", "labels": ["fig:pwr-ladder"], "sha256": "a6783dc139c4dabd06b3166069fe7a726f4f4840dc4e14f76ce5cc6e8447096c", "alt": "A horizontal axis of power P in watts on a scale of powers of ten, with ticks at 10 to the minus 3, 10 to the 0, 10 to the 3, 10 to the 6, 10 to the 9 and 10 to the 12. Dots on the axis are joined by thin lines to names. From left to right: pocket calculator, electric clock, filament lamp, pupil on the stairs, kettle, car, dragster, aircraft carrier, nuclear power station and Saturn V. The dots of the pupil, the kettle and the Saturn V are open; the others are filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -127,7 +127,7 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 192.16 -48.44 L 192.16 -32.86 " transform="matrix(0.992, 0, 0, -0.992, -7.725, 0.448)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 221.25 -54.94 L 221.25 -80.28 " transform="matrix(0.992, 0, 0, -0.992, -7.725, 0.448)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 256.57 -48.44 L 256.57 -10.09 " transform="matrix(0.992, 0, 0, -0.992, -7.725, 0.448)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 287.29 -54.94 L 287.29 -80.28 " transform="matrix(0.992, 0, 0, -0.992, -7.725, 0.448)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 287.29 -54.94 L 287.29 -103.04 " transform="matrix(0.992, 0, 0, -0.992, -7.725, 0.448)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 316.3 -48.44 L 316.3 -32.86 " transform="matrix(0.992, 0, 0, -0.992, -7.725, 0.448)"/>
 <path fill="#1f2328" d="M 21.83 51.7 C 21.83 50.61 20.95 49.72 19.86 49.72 C 18.76 49.72 17.88 50.61 17.88 51.7 C 17.88 52.79 18.76 53.67 19.86 53.67 C 20.95 53.67 21.83 52.79 21.83 51.7 Z M 21.83 51.7 "/>
 <path fill="#1f2328" d="M 93.54 51.7 C 93.54 50.61 92.66 49.72 91.57 49.72 C 90.48 49.72 89.59 50.61 89.59 51.7 C 89.59 52.79 90.48 53.67 91.57 53.67 C 92.66 53.67 93.54 52.79 93.54 51.7 Z M 93.54 51.7 "/>
@@ -323,35 +323,35 @@
 <use xlink:href="#glyph-1-10" x="269.705" y="9.663"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-14" x="237.542" y="86.004"/>
-<use xlink:href="#glyph-1-9" x="242.361" y="86.004"/>
-<use xlink:href="#glyph-1-3" x="247.083" y="86.004"/>
-<use xlink:href="#glyph-1-8" x="250.889" y="86.004"/>
-<use xlink:href="#glyph-1-5" x="253.237" y="86.004"/>
-<use xlink:href="#glyph-1-7" x="257.211" y="86.004"/>
-<use xlink:href="#glyph-1-10" x="261.275" y="86.004"/>
+<use xlink:href="#glyph-1-14" x="237.542" y="108.551"/>
+<use xlink:href="#glyph-1-9" x="242.361" y="108.551"/>
+<use xlink:href="#glyph-1-3" x="247.083" y="108.551"/>
+<use xlink:href="#glyph-1-8" x="250.889" y="108.551"/>
+<use xlink:href="#glyph-1-5" x="253.237" y="108.551"/>
+<use xlink:href="#glyph-1-7" x="257.211" y="108.551"/>
+<use xlink:href="#glyph-1-10" x="261.275" y="108.551"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="266.806" y="86.004"/>
+<use xlink:href="#glyph-1-1" x="266.806" y="108.551"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="271.483" y="86.004"/>
+<use xlink:href="#glyph-1-2" x="271.483" y="108.551"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="275.912" y="86.004"/>
+<use xlink:href="#glyph-1-20" x="275.912" y="108.551"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="282.483" y="86.004"/>
-<use xlink:href="#glyph-1-10" x="286.458" y="86.004"/>
+<use xlink:href="#glyph-1-5" x="282.483" y="108.551"/>
+<use xlink:href="#glyph-1-10" x="286.458" y="108.551"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="291.98" y="86.004"/>
-<use xlink:href="#glyph-1-6" x="295.448" y="86.004"/>
-<use xlink:href="#glyph-1-7" x="298.258" y="86.004"/>
-<use xlink:href="#glyph-1-6" x="302.321" y="86.004"/>
-<use xlink:href="#glyph-1-11" x="305.131" y="86.004"/>
-<use xlink:href="#glyph-1-2" x="307.541" y="86.004"/>
-<use xlink:href="#glyph-1-14" x="312.023" y="86.004"/>
+<use xlink:href="#glyph-1-16" x="291.98" y="108.551"/>
+<use xlink:href="#glyph-1-6" x="295.448" y="108.551"/>
+<use xlink:href="#glyph-1-7" x="298.258" y="108.551"/>
+<use xlink:href="#glyph-1-6" x="302.321" y="108.551"/>
+<use xlink:href="#glyph-1-11" x="305.131" y="108.551"/>
+<use xlink:href="#glyph-1-2" x="307.541" y="108.551"/>
+<use xlink:href="#glyph-1-14" x="312.023" y="108.551"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-21" x="289.923" y="32.018"/>

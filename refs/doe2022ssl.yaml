@@ -1,0 +1,10 @@
+key: doe2022ssl
+type: report
+authors: [U.S. Department of Energy, Building Technologies Office, Solid-State Lighting Program]
+title: "2022 DOE SSL R&D Opportunities"
+publisher: U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy, Washington, DC
+year: 2022
+url: https://www.energy.gov/sites/default/files/2022-02/2022-ssl-rd-opportunities.pdf
+accessed: 2026-12-25
+open: true
+note: "The research and development report of the solid-state lighting program of the DOE, February 2022. Table 2.3 (p. 19) gives an omnidirectional A19 replacement LED lamp from the Energy Star list: 800 lm at an efficacy of 81 lm/W, 2700 K, CRI 80. Figure 2.2 (p. 18) shows the 90th percentile efficacy of listed LED lamps rising to about 92 lm/W. Page 107 gives the luminous efficacy of radiation of a typical phosphor-converted white LED, 323 lm/W (3000 K, CRI 80), the lumens in each watt of its light. S15 Chapter 5 divides the two, 81 / 323 = 0.25, for the efficiency of an LED lamp in sec:pwr-efficiency. A work of the US government; it may be reproduced for educational use with acknowledgement."

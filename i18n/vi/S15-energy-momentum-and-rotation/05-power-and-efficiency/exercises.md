@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/exercises.md
-source_hash: "718eee4a"
+source_hash: "e3fc0054"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy cho mỗi đáp số kèm đơn vị, với số chữ số có nghĩa mà dữ liệu cho phép. Trên Trái Đất lấy $g = \const{g}$. Bỏ qua không khí, trừ khi bài nói khác. Với mã lực, lấy $\qty{1}{hp} = \qty{746}{W}$, như ở @sec:pwr-energy-per-time. Trước khi tìm một công suất, hãy gọi tên hệ và cách năng lượng đi vào hay đi ra khỏi hệ. Rồi nêu điều mà đáp số của bạn bỏ qua.
+Hãy cho mỗi đáp số kèm đơn vị, với số chữ số có nghĩa mà dữ liệu cho phép. Trên Trái Đất lấy $g = \const{g}$. Bỏ qua không khí, trừ khi bài nói khác. Với mã lực, lấy $1~\text{hp} = \qty{746}{W}$, như ở @sec:pwr-energy-per-time. Trước khi tìm một công suất, hãy gọi tên hệ và cách năng lượng đi vào hay đi ra khỏi hệ. Rồi nêu điều mà đáp số của bạn bỏ qua.
 
 ## Năng lượng trong một đơn vị thời gian
 

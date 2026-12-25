@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/notes.md
-source_hash: "f95bd1df"
+source_hash: "17d44fb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Oát được đặt theo tên kĩ sư James Watt. Thời của ông, máy hơi 
 
 ## Ứng dụng ngày nay
 
-Hóa đơn tiền điện tính năng lượng bằng kilôoát giờ [@urone2022, Section 7.7]. Đèn, động cơ điện và ấm đun nước ghi công suất của chúng bằng oát. Đèn LED biến công suất nhận vào thành ánh sáng nhiều gấp hai tới ba lần đèn sợi đốt [@doe2007]. Trong thể thao, thời gian từng chặng của cuộc đua cho thấy vận động viên tăng tốc thế nào. Thời gian của trận chung kết ở Berlin năm 2009 chính xác tới \qty{0.02}{s} [@graubner2011]. Báo cáo chuyến bay của tên lửa Saturn V đưa Apollo 11 lên vũ trụ cho lực đẩy của các động cơ [@msfc1969]. Báo cáo cũng cho tốc độ của tên lửa ở mỗi sự kiện.
+Hóa đơn tiền điện tính năng lượng bằng kilôoát giờ [@urone2022, Section 7.7]. Đèn, động cơ điện và ấm đun nước ghi công suất của chúng bằng oát. Đèn LED biến công suất nhận vào thành ánh sáng nhiều gấp khoảng ba lần đèn sợi đốt [@doe2022ssl; @urone2022]. Trong thể thao, thời gian từng chặng của cuộc đua cho thấy vận động viên tăng tốc thế nào. Thời gian của trận chung kết ở Berlin năm 2009 chính xác tới \qty{0.02}{s} [@graubner2011]. Báo cáo chuyến bay của tên lửa Saturn V đưa Apollo 11 lên vũ trụ cho lực đẩy của các động cơ [@msfc1969]. Báo cáo cũng cho tốc độ của tên lửa ở mỗi sự kiện.
 
 ## Sách khác
 
@@ -27,4 +27,4 @@ Hóa đơn tiền điện tính năng lượng bằng kilôoát giờ [@urone202
 
 ## Tiếp theo
 
-Các chương sau dùng $P = F v$ cho trục quay. Tập S19 tìm công suất của dòng điện. Tập T1 cho thấy vì sao không động cơ nào chạy bằng nhiệt có thể đạt gần 100 phần trăm. Tập M1 Cơ học, Chương 6, trình bày công suất ở trình độ đại học.
+Các chương sau dùng $P = F v$ cho trục quay. Tập S19 tìm công suất của dòng điện. Tập T1 cho thấy nhiệt độ của động cơ đặt ra giới hạn cho hiệu suất của nó thế nào, và vì sao với các động cơ thật, giới hạn này thấp hơn 100 phần trăm rất nhiều. Tập M1 Cơ học, Chương 6, trình bày công suất ở trình độ đại học.

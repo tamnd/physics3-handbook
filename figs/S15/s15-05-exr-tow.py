@@ -18,6 +18,8 @@ S0 = 2.2                       # where the skier stands, along the slope from th
 H = 0.95                       # her height as drawn
 LF = 0.8                       # the length of the arrow of the pull
 ROPE = TO_SL + TO_TH           # the rope, in degrees above the level
+ARC = 60                       # the radius of the arc of the 15 deg at the foot, in points
+ANG15 = (1.2, 0.13)            # the 15 deg, right of the arc, inside the wedge and clear of its sides
 
 ALT = ("A skier stands on a slope that rises to the right at 15 degrees. She holds a rope that runs up and to the "
        "right. An arrow from her hand along the rope is marked 250 N. A dashed line from her hand runs along the "
@@ -27,7 +29,9 @@ ALT = ("A skier stands on a slope that rises to the right at 15 degrees. She hol
 
 @figure("s15-05-exr-tow", size=(4.2, 1.9), alt=ALT)
 def tow(c):
-    s = ph.incline(c, foot=(0.0, 0.0), base=BASE, angle=TO_SL, label=r"15^\circ")
+    s = ph.incline(c, foot=(0.0, 0.0), base=BASE, angle=TO_SL, label=None)
+    c.angle((0.0, 0.0), (BASE, 0.0), s.at(1.0, 0.0), None, r=ARC)
+    c.label(ANG15, r"15^\circ", pos="right", gap=1)
     c.path([s.at(S0 - 0.32, 0.03), s.at(S0 + 0.32, 0.03)], color="ink", width=style.VECTOR)
     feet = s.at(S0, 0.03)
     hand = ph.person(c, feet, h=H, arm=ROPE)
@@ -43,4 +47,4 @@ def tow(c):
     a, b = s.at(0.45, 0.75), s.at(1.25, 0.75)
     open_arrow(c, a, b)
     c.label(s.at(0.85, 0.85), r"v = 2.5\,\mathrm{m/s}", pos="above left")
-    c.label(s.at(S0 - 0.3, 0.45), r"m = 70\,\mathrm{kg}", pos="left")
+    c.label(s.at(S0 - 0.35, 0.25), r"m = 70\,\mathrm{kg}", pos="left")

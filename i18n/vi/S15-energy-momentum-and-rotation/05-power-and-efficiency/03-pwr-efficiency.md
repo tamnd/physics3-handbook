@@ -1,7 +1,7 @@
 ---
 title: Hiệu suất
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/03-pwr-efficiency.md
-source_hash: "982ce875"
+source_hash: "f6719f29"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,22 +61,22 @@ Hiệu suất của các máy thật trải trên một khoảng rộng, @tbl:pw
 | nhà máy điện than | khoảng 42 % |
 | động cơ xăng | khoảng 30 % |
 | cơ bắp, khi đạp xe hoặc leo | khoảng 20 % |
-| đèn LED | 15 % tới 25 % |
+| đèn LED | khoảng 25 % |
 | đèn sợi đốt | khoảng 8 % |
 
-: Hiệu suất điển hình. Giá trị của đèn LED là của các đèn tốt nhất năm 2007 [@doe2007], còn các giá trị khác lấy từ @urone2022. {#tbl:pwr-efficiencies}
+: Hiệu suất điển hình. Giá trị của đèn LED lấy từ một báo cáo năm 2022 của Bộ Năng lượng Hoa Kỳ [@doe2022ssl], còn các giá trị khác lấy từ @urone2022. {#tbl:pwr-efficiencies}
 
 ::: figure fig:pwr-car {fig=s15-05-car width=0.9}
 Biểu đồ Sankey của động cơ xăng, cho mỗi \qty{100}{J} năng lượng hóa học trong nhiên liệu. Khoảng \qty{30}{J} trở thành công làm xe chạy, và khoảng \qty{70}{J} trở thành nhiệt năng của động cơ, khí thải và nước làm mát.
 :::
 
-Đèn sợi đốt kiểu cũ \qty{60}{W} chỉ phát ra khoảng \qty{5}{W} dưới dạng ánh sáng. Phần \qty{55}{W} còn lại làm ấm bóng đèn và căn phòng [@urone2022]. Vậy hiệu suất của đèn là $\qty{5}{W} / \qty{60}{W} = 0{,}083$, khoảng 8 phần trăm. Đèn LED biến 15 tới 25 phần trăm công suất nhận vào thành ánh sáng, và phần còn lại làm ấm đèn [@doe2007]. Vì vậy đèn LED cần công suất nhỏ hơn nhiều cho cùng lượng ánh sáng, và vẫn đủ mát để chạm tay vào (@fig:pwr-lamps).
+Đèn sợi đốt kiểu cũ \qty{60}{W} chỉ phát ra khoảng \qty{5}{W} dưới dạng ánh sáng. Phần \qty{55}{W} còn lại làm ấm bóng đèn và căn phòng [@urone2022]. Vậy hiệu suất của đèn là $\qty{5}{W} / \qty{60}{W} = 0{,}083$, khoảng 8 phần trăm. Các nhà sản xuất đèn đo ánh sáng bằng lumen. Một đèn LED thông dụng phát ra 81 lumen cho mỗi oát mà nó nhận vào. Ánh sáng trắng cùng màu với nó mang 323 lumen trong mỗi oát, nên 81 lumen ứng với $81 / 323 = 0{,}25$ oát ánh sáng. Cứ mỗi oát đưa vào đèn thì có một phần tư oát phát ra dưới dạng ánh sáng: đèn biến khoảng 25 phần trăm công suất nhận vào thành ánh sáng, và phần còn lại làm ấm đèn [@doe2022ssl]. Đèn LED cần công suất nhỏ hơn nhiều cho cùng lượng ánh sáng, và vẫn đủ mát để chạm tay vào (@fig:pwr-lamps).
 
 ::: figure fig:pwr-lamps {fig=s15-05-lamps width=1}
-Biểu đồ Sankey của hai loại đèn, cho mỗi \qty{100}{J} điện năng. (a) Đèn sợi đốt phát ra khoảng \qty{8}{J} dưới dạng ánh sáng, còn lại dưới dạng nhiệt năng. (b) Đèn LED phát ra khoảng \qty{20}{J} dưới dạng ánh sáng, ở giữa khoảng giá trị trong @tbl:pwr-efficiencies.
+Biểu đồ Sankey của hai loại đèn, cho mỗi \qty{100}{J} điện năng. (a) Đèn sợi đốt phát ra khoảng \qty{8}{J} dưới dạng ánh sáng, còn lại dưới dạng nhiệt năng. (b) Đèn LED phát ra khoảng \qty{25}{J} dưới dạng ánh sáng, gấp ba lần đèn sợi đốt.
 :::
 
-Cơ bắp của bạn hoạt động như một động cơ đốt thức ăn. Khi bạn đạp xe hoặc leo, cơ bắp biến khoảng 20 phần trăm năng lượng hóa học của thức ăn thành công [@urone2022]. Phần 80 phần trăm còn lại làm ấm cơ thể, nên bạn nóng lên trên chặng leo dài. Các động cơ đốt nhiên liệu ở @tbl:pwr-efficiencies hao phí quá nửa năng lượng, còn động cơ điện lớn chỉ hao phí vài phần trăm. Vì sao các động cơ này kém như vậy? Tập T1 cho thấy không động cơ nào chạy bằng nhiệt có thể đạt gần 100 phần trăm.
+Cơ bắp của bạn hoạt động như một động cơ đốt thức ăn. Khi bạn đạp xe hoặc leo, cơ bắp biến khoảng 20 phần trăm năng lượng hóa học của thức ăn thành công [@urone2022]. Phần 80 phần trăm còn lại làm ấm cơ thể, nên bạn nóng lên trên chặng leo dài. Các động cơ đốt nhiên liệu ở @tbl:pwr-efficiencies hao phí quá nửa năng lượng, còn động cơ điện lớn chỉ hao phí vài phần trăm. Vì sao các động cơ này kém như vậy? Động cơ chạy bằng nhiệt nhận nhiệt ở nhiệt độ cao và nhả nhiệt ở nhiệt độ thấp hơn. Hai nhiệt độ này đặt ra giới hạn cho hiệu suất của động cơ, và với các động cơ thật, giới hạn này thấp hơn 100 phần trăm rất nhiều. Tập T1 cho thấy vì sao.
 
 ## Chuỗi máy
 

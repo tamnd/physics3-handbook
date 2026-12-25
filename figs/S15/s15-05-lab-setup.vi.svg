@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.02pt" height="167.38pt" viewBox="0 0 356.02 167.38">
 <!-- figure s15-05-lab-setup from figs/S15/s15-05-lab-setup.py, function lab_setup; fig:pwr-lab-setup -->
-<metadata id="m3-figure">{"name": "s15-05-lab-setup", "source": "figs/S15/s15-05-lab-setup.py", "function": "lab_setup", "labels": ["fig:pwr-lab-setup"], "sha256": "cd1e68fdaba6fb0f7ed26a1d9b3c683477a4332c41f8e7aeceeeb63330c0597a", "sidecar": "4ae3cf46363ae070e1f9bdf9051bc912fdb855c970af2a696fd74def9ce79dcb", "alt": "A flight of stairs rises to the right from a floor to a landing, with a handrail along it. A stick person climbs about halfway up, one hand near the rail. At the foot of the stairs a second stick person, marked partner, holds a stopwatch. A dimension line at the right, from the floor to the landing, is marked Delta h. A small dimension on one step, near the top, is marked one step."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-lab-setup", "source": "figs/S15/s15-05-lab-setup.py", "function": "lab_setup", "labels": ["fig:pwr-lab-setup"], "sha256": "0e30e9889accdd5ba98cf2a9935478797d0ff80751c873dc62242ee3f551824f", "sidecar": "4ae3cf46363ae070e1f9bdf9051bc912fdb855c970af2a696fd74def9ce79dcb", "alt": "A flight of stairs rises to the right from a floor to a landing, with a handrail along it. A stick person climbs about halfway up, one hand near the rail. At the foot of the stairs a second stick person, marked partner, holds a stopwatch. A dimension line at the right, from the floor to the landing, is marked Delta h. A small dimension on one step, near the top, is marked one step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
