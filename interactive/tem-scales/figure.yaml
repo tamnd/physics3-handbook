@@ -1,0 +1,60 @@
+# T1, chapter 1, fig:tem-scales-disagree. The reading of a scale that is a straight line in a property X between 0 and
+# 100 °C, for the resistance of platinum (IEC 60751), the voltage of a type K thermocouple (NIST Monograph 175), and
+# the resistance of a thermistor with a beta of 3950 K and its logarithm. The laws are those of figs/T1/_t1_01.py and
+# the curves those of the still picture figs/T1/t1-01-scales-disagree.py. The text gives 50.37 and 49.39 °C at 50 °C.
+inputs:
+  - key: k
+    label:
+      en: "Property: 1 platinum, 2 type K, 3 thermistor <var>R</var>, 4 ln <var>R</var>"
+      vi: "Đại lượng: 1 bạch kim, 2 loại K, 3 <var>R</var> của điện trở nhiệt, 4 ln <var>R</var>"
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: t
+    label:
+      en: "Temperature on the gas scale (°C)"
+      vi: "Nhiệt độ trên thang khí (°C)"
+    min: 0
+    max: 100
+    step: 1
+    start: 50
+readout:
+  - key: read
+    label:
+      en: "Reading of the two-point scale"
+      vi: "Số chỉ của thang hai điểm"
+    unit: "°C"
+    digits: 2
+  - key: d
+    label:
+      en: "Difference from the gas scale"
+      vi: "Độ lệch so với thang khí"
+    unit: "K"
+    digits: 2
+say:
+  fixed:
+    en: "At the two fixed points every scale gives the same number, because each one is set there."
+    vi: "Tại hai điểm cố định, mọi thang cho cùng một số, vì thang nào cũng được chỉnh tại đó."
+  high:
+    en: "Between the fixed points the scales part. At {t} °C on the gas scale, this one reads {read} °C, {size} K more."
+    vi: "Giữa hai điểm cố định, các thang tách nhau. Ở {t} °C trên thang khí, thang này chỉ {read} °C, cao hơn {size} K."
+  low:
+    en: "Between the fixed points the scales part. At {t} °C on the gas scale, this one reads {read} °C, {size} K less."
+    vi: "Giữa hai điểm cố định, các thang tách nhau. Ở {t} °C trên thang khí, thang này chỉ {read} °C, thấp hơn {size} K."
+checks:
+  # platinum at 50 °C: 50.37 °C, as in the text
+  - in: {}
+    out: {read: 50.37494643622345, d: 0.37494643622345336, say: high}
+  # a type K thermocouple at 50 °C: 49.39 °C, as in the text
+  - in: {k: 2}
+    out: {read: 49.38877399909633, d: -0.6112260009036703, say: low}
+  # the resistance of a thermistor is far from a straight line
+  - in: {k: 3}
+    out: {read: 91.21995128564186, d: 41.219951285641855, say: high}
+  # its logarithm comes much closer
+  - in: {k: 4}
+    out: {read: 57.73634535045646, d: 7.73634535045646, say: high}
+  # a fixed point
+  - in: {t: 100}
+    out: {read: 100, d: 0, say: fixed}

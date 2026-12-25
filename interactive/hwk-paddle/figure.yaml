@@ -1,0 +1,64 @@
+# T1, chapter 3, fig:hwk-opening. Joule's paddle wheel. Two weights of 26.3 kg together fall 1.6 m at a time, 20 falls
+# in a trial (sec:hwk-joule), and do the work m g d on the water. The water, in which the can and the wheel are
+# counted as 6.3 kg in all, warms by the work over M c, with c = 4186 J/(kg K). The small losses that Joule corrected
+# are left out. At the start the weights hang half way in the eleventh fall, as in the still picture
+# figs/T1/t1-03-opening.py.
+inputs:
+  - key: d
+    label:
+      en: "Distance that the weights have fallen (m)"
+      vi: "Quãng đường các quả nặng đã rơi (m)"
+    min: 0
+    max: 32
+    step: 0.4
+    start: 16.8
+  - key: m
+    label:
+      en: "Water, with the can and the wheel (kg)"
+      vi: "Nước, tính cả bình và bánh guồng (kg)"
+    min: 2
+    max: 10
+    step: 0.1
+    start: 6.3
+readout:
+  - key: falls
+    label:
+      en: "Falls of 1.6 m"
+      vi: "Số lần rơi 1,6 m"
+    unit: ""
+    digits: 1
+  - key: work
+    label:
+      en: "Work of the weights"
+      vi: "Công của các quả nặng"
+    unit: "kJ"
+    digits: 2
+  - key: dT
+    label:
+      en: "Warming of the water"
+      vi: "Nước ấm lên"
+    unit: "K"
+    digits: 3
+say:
+  wound:
+    en: "The weights are wound up, and the water has not warmed yet. Let them fall."
+    vi: "Các quả nặng đã được kéo lên, và nước chưa ấm lên chút nào. Hãy cho chúng rơi."
+  falling:
+    en: "The weights have done {work} kJ of work on the water, and it is {dT} K warmer."
+    vi: "Các quả nặng đã thực hiện lên nước công {work} kJ, và nước ấm lên {dT} K."
+  trial:
+    en: "After 20 falls the weights have done {work} kJ of work. All of it is now in the water, which is {dT} K warmer."
+    vi: "Sau 20 lần rơi, các quả nặng đã thực hiện công {work} kJ. Tất cả giờ nằm trong nước, và nước ấm lên {dT} K."
+checks:
+  # ten and a half falls: 4.33 kJ and 0.164 K
+  - in: {}
+    out: {falls: 10.5, work: 4.334450400000001, dT: 0.16435929288103204, say: falling}
+  # a whole trial of 20 falls: 26.3 kg x 9.81 N/kg x 32 m = 8.26 kJ, and 0.313 K for 6.3 kg
+  - in: {d: 32}
+    out: {falls: 20, work: 8.256096000000001, dT: 0.31306531977339436, say: trial}
+  # a third of the water warms three times as much
+  - in: {d: 32, m: 2.1}
+    out: {work: 8.256096000000001, dT: 0.9391959593201831, say: trial}
+  # before the first fall
+  - in: {d: 0}
+    out: {falls: 0, work: 0, dT: 0, say: wound}

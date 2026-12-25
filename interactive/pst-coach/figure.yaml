@@ -1,0 +1,50 @@
+# R1, chapter 2, fig:pst-coach. The flash at the middle of a coach L = 24 m long on the platform that moves at
+# beta c, in the frame of the platform, as figs/R1/r1-02-coach.py and eq:pst-arrivals. The light reaches the rear
+# door at t_r = (L/2)/(c + v) and the front door at t_f = (L/2)/(c - v), and the difference is Lv/(c^2 - v^2). The
+# reader sets beta. The start value beta = 0.6 gives the still picture (b): 25.0 ns and 100.1 ns. At beta = 0 both
+# times are 40.0 ns, as in the frame of the coach, panel (a).
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the coach, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của toa, <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.9
+    step: 0.05
+    start: 0.6
+readout:
+  - key: tr
+    label:
+      en: "Rear door, <var>t</var><sub>r</sub>"
+      vi: "Cửa sau, <var>t</var><sub>r</sub>"
+    unit: "ns"
+    digits: 1
+  - key: tf
+    label:
+      en: "Front door, <var>t</var><sub>f</sub>"
+      vi: "Cửa trước, <var>t</var><sub>f</sub>"
+    unit: "ns"
+    digits: 1
+  - key: diff
+    label:
+      en: "Difference, <var>t</var><sub>f</sub> − <var>t</var><sub>r</sub>"
+      vi: "Hiệu, <var>t</var><sub>f</sub> − <var>t</var><sub>r</sub>"
+    unit: "ns"
+    digits: 1
+say:
+  rest:
+    en: "The coach is at rest on the platform. The light reaches both doors after {tr} ns, at the same moment."
+    vi: "Toa đứng yên bên sân ga. Ánh sáng tới cả hai cửa sau {tr} ns, cùng một lúc."
+  moving:
+    en: "The coach moves at {beta}c. On the platform the rear door meets the light after {tr} ns and the front door after {tf} ns, {diff} ns later. For the passenger the two arrivals happen at once."
+    vi: "Toa chuyển động với tốc độ {beta}c. Trên sân ga, cửa sau gặp ánh sáng sau {tr} ns, còn cửa trước sau {tf} ns, muộn hơn {diff} ns. Với hành khách, ánh sáng tới hai cửa cùng một lúc."
+checks:
+  # fig:pst-coach (b): 12/(1.6c) = 25.0 ns, 12/(0.4c) = 100.1 ns
+  - in: {}
+    out: {tr: 25.017307139861405, tf: 100.06922855944562, diff: 75.05192141958422, say: moving}
+  # the low end of the slider: at rest, 12/c = 40.0 ns at both doors
+  - in: {beta: 0}
+    out: {tr: 40.02769142377825, tf: 40.02769142377825, diff: 0, say: rest}
+  # the high end of the slider: 12/(1.9c) and 12/(0.1c)
+  - in: {beta: 0.9}
+    out: {tr: 21.067206012514866, tf: 400.2769142377826, diff: 379.2097082252677, say: moving}
