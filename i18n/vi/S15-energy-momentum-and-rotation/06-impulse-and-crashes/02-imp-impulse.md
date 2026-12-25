@@ -1,7 +1,7 @@
 ---
 title: Xung lượng
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/02-imp-impulse.md
-source_hash: "c9005ee9"
+source_hash: "d8347b5e"
 translator: agent
 reviewed_by: ""
 ---

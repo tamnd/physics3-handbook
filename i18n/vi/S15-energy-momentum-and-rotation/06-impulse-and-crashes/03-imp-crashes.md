@@ -1,7 +1,7 @@
 ---
 title: Vùng biến dạng và túi khí
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/03-imp-crashes.md
-source_hash: "0b208d6b"
+source_hash: "6cf7d7cc"
 translator: agent
 reviewed_by: ""
 ---
