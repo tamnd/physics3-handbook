@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-01-turning-balance.py in Vietnamese.
+'$60.6^\circ$': '$60{,}6^\circ$'
+'$\Omega\;(\mathrm{rad/s})$': '$\Omega\;(\mathrm{rad/s})$'
+'stable': 'bền'
+'unstable': 'không bền'
+'A graph of the angle of rest theta, from minus 90 to 90 degrees, against the rate capital omega, from 0 to 14 radians per second. A solid line along theta equals 0 runs from 0 to 7, then goes on dashed. From 7 two solid curves rise and fall symmetrically, reaching about plus and minus 61 degrees at 10 and about plus and minus 76 degrees at 14. A dotted vertical line at 7 is marked capital omega c. Dots mark theta equals 0 at 5, and plus and minus 60.6 degrees at 10.': 'Đồ thị góc cân bằng theta, từ trừ 90 đến 90 độ, theo tốc độ quay omega hoa, từ 0 đến 14 radian trên giây. Một đường liền dọc theo theta bằng 0 chạy từ 0 đến 7, rồi tiếp tục bằng nét đứt. Từ 7 có hai đường cong liền đi lên và đi xuống đối xứng, đạt khoảng cộng trừ 61 độ ở 10 và khoảng cộng trừ 76 độ ở 14. Một đường thẳng đứng chấm ở 7 được ghi omega hoa c. Các chấm đánh dấu theta bằng 0 ở 5, và cộng trừ 60,6 độ ở 10.'

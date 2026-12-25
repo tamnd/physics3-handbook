@@ -9226,6 +9226,29 @@ symbols:
     macro: 'q_j'
     meaning: 'a generalized coordinate'
     volume: M3
+  - latex: '\delta\mathbf{r}_i'
+    macro: '\delta\mathbf{r}_i'
+    meaning: 'a virtual displacement of particle $i$'
+    concept: virtual-displacement
+    volume: M3
+  - latex: '\mathbf{F}_i^{(\mathrm{a})}'
+    macro: '\mathbf{F}_i^{(\mathrm{a})}'
+    meaning: 'the applied force on particle $i$'
+    volume: M3
+  - latex: '\mathbf{F}_i^{(\mathrm{c})}'
+    macro: '\mathbf{F}_i^{(\mathrm{c})}'
+    meaning: 'the force of constraint on particle $i$'
+    volume: M3
+  - latex: '\delta W'
+    macro: '\delta W'
+    meaning: 'the virtual work of the applied forces'
+    concept: principle-of-virtual-work
+    volume: M3
+  - latex: 'Q_j'
+    macro: 'Q_j'
+    meaning: 'the generalized force of the coordinate $q_j$'
+    concept: generalized-force
+    volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
     macro: 't_n'

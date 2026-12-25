@@ -1,0 +1,67 @@
+# M3, chapter 1, fig:cns-lever-block. A bottle of 1.5 kg hangs from a pulley block of n strands. The reader sets n,
+# the pull F of the hand and a virtual displacement delta s of the hand; the bottle rises by delta s/n. The figure
+# gives the virtual work of the pull, F delta s, and of the weight, -m g delta s/n, in mJ, and their sum delta W,
+# eq:cns-virtual-work. The sum is zero for every delta s only when F = m g/n. At the start values, four strands,
+# 3.68 N and 4 cm, it is ex:cns-pulley-block and the right panel of the still picture, figs/M3/m3-01-lever-block.py.
+inputs:
+  - key: n
+    label:
+      en: "Strands, <var>n</var>"
+      vi: "Số nhánh dây, <var>n</var>"
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: F
+    label:
+      en: "Pull, <var>F</var> (N)"
+      vi: "Lực kéo, <var>F</var> (N)"
+    min: 0
+    max: 16
+    step: 0.01
+    start: 3.68
+  - key: ds
+    label:
+      en: "Virtual displacement of the hand, δ<var>s</var> (cm)"
+      vi: "Dịch chuyển ảo của tay, δ<var>s</var> (cm)"
+    min: -10
+    max: 10
+    step: 1
+    start: 4
+readout:
+  - key: wf
+    label: "<var>F</var> δ<var>s</var>"
+    unit: "mJ"
+    digits: 1
+  - key: ww
+    label: "−<var>mg</var> δ<var>s</var>/<var>n</var>"
+    unit: "mJ"
+    digits: 1
+  - key: dw
+    label: "δ<var>W</var>"
+    unit: "mJ"
+    digits: 1
+  - key: need
+    label: "<var>mg</var>/<var>n</var>"
+    unit: "N"
+    digits: 3
+say:
+  balanced:
+    en: "The pull is m g/n = {need} N to the step of the slider. The two works cancel for every displacement, so the bottle stays at rest."
+    vi: "Lực kéo bằng m g/n = {need} N, trong phạm vi một bước của thanh trượt. Hai công triệt tiêu nhau với mọi dịch chuyển, nên chai nước đứng yên."
+  rises:
+    en: "The pull is more than m g/n = {need} N. The total virtual work has the sign of the displacement of the hand, so the hand moves down and the bottle rises."
+    vi: "Lực kéo lớn hơn m g/n = {need} N. Tổng công ảo cùng dấu với dịch chuyển của tay, nên tay đi xuống và chai nước đi lên."
+  falls:
+    en: "The pull is less than m g/n = {need} N. The total virtual work has the opposite sign to the displacement of the hand, so the bottle falls and pulls the hand up."
+    vi: "Lực kéo nhỏ hơn m g/n = {need} N. Tổng công ảo trái dấu với dịch chuyển của tay, nên chai nước đi xuống và kéo tay lên."
+# ex:cns-pulley-block: F = m g/4 = 3.68 N. At 3.68 N and 4 cm the pull does 147.2 mJ and the weight -147.15 mJ.
+checks:
+  - in: {n: 4, F: 3.68, ds: 4}
+    out: {wf: 147.20000000000002, ww: -147.15, dw: 0.05000000000001137, need: 3.67875, say: balanced}
+  - in: {n: 1, F: 16, ds: 10}
+    out: {wf: 1600, ww: -1471.5, dw: 128.5, need: 14.715, say: rises}
+  - in: {n: 2, F: 0, ds: -10}
+    out: {wf: 0, ww: 735.75, dw: 735.75, need: 7.3575, say: falls}
+  - in: {n: 3, F: 4.91, ds: 0}
+    out: {wf: 0, ww: 0, dw: 0, need: 4.905, say: balanced}

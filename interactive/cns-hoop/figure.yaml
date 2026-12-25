@@ -1,0 +1,61 @@
+# M3, chapter 1, fig:cns-hoop-force. A bead on a smooth hoop of radius 0.20 m in a vertical plane, let go at rest at
+# the angle phi0 from the top. The reader sets phi0 and the angle theta of the bead from the lowest point; the figure
+# gives the push of the wire F_N/mg = 3 cos theta - 2 cos theta0, with theta0 = 180 - phi0 degrees, positive toward
+# the centre, and the speed v = sqrt(2 g R (cos theta - cos theta0)). A bead never rises above its start: for theta
+# beyond theta0 the readouts are those of the turning point. At the start values, phi0 = 0 and theta = 90 degrees,
+# it is the side of the hoop in the still picture, figs/M3/m3-01-hoop-force.py, where F_N = 2 m g.
+inputs:
+  - key: p0
+    label:
+      en: "Start from the top, <var>φ</var><sub>0</sub> (°)"
+      vi: "Điểm thả tính từ đỉnh, <var>φ</var><sub>0</sub> (°)"
+    min: 0
+    max: 90
+    step: 1
+    start: 0
+  - key: th
+    label:
+      en: "Bead from the bottom, <var>θ</var> (°)"
+      vi: "Hạt cườm tính từ đáy, <var>θ</var> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 90
+readout:
+  - key: F
+    label: "<var>F</var><sub>N</sub>/<var>mg</var>"
+    digits: 2
+  - key: v
+    label: "<var>v</var>"
+    unit: "m/s"
+    digits: 2
+say:
+  inward:
+    en: "The wire pushes the bead toward the centre with {F} times its weight. The bead moves at {v} m/s and needs this push to turn."
+    vi: "Dây đẩy hạt cườm về phía tâm với lực bằng {F} lần trọng lượng của hạt cườm. Hạt cườm chuyển động với tốc độ {v} m/s và cần lực đẩy này để đổi hướng."
+  outward:
+    en: "The part of the weight toward the centre is more than the turn needs, so the wire pushes the bead outward with {Fo} times its weight."
+    vi: "Thành phần của trọng lực hướng vào tâm lớn hơn mức cần để đổi hướng, nên dây đẩy hạt cườm ra ngoài với lực bằng {Fo} lần trọng lượng của hạt cườm."
+  zero:
+    en: "The push of the wire is zero here. The part of the weight toward the centre gives the bead all the turn that it needs."
+    vi: "Ở đây lực đẩy của dây bằng không. Thành phần của trọng lực hướng vào tâm cho hạt cườm đúng mức đổi hướng mà nó cần."
+  unreached:
+    en: "A bead let go at rest never rises above its start. It turns back at {th0}° from the bottom, where the push is {F} times its weight."
+    vi: "Hạt cườm thả không vận tốc đầu không bao giờ lên cao hơn điểm thả. Nó quay lại ở {th0}° tính từ đáy, nơi lực đẩy bằng {F} lần trọng lượng của hạt cườm."
+# For phi0 = 0 the push is 2 + 3 cos theta: 5 at the bottom, 2 at the side, -1 at the top, zero at 48.2 degrees from
+# the top (section 2 and ex:cns-hoop-two-ways). For phi0 = 90 it is 3 cos theta, zero at the start on the side.
+checks:
+  - in: {p0: 0, th: 90}
+    out: {F: 2, v: 1.9809088823063015, say: inward}
+  - in: {p0: 0, th: 0}
+    out: {F: 5, v: 2.8014282071829006, say: inward}
+  - in: {p0: 0, th: 180}
+    out: {F: -1, v: 0, Fo: 1, say: outward}
+  - in: {p0: 90, th: 90}
+    out: {F: 0, v: 0, say: zero}
+  - in: {p0: 90, th: 0}
+    out: {F: 3, v: 1.9809088823063015, say: inward}
+  - in: {p0: 90, th: 180}
+    out: {F: 0, v: 0, th0: 90, say: unreached}
+  - in: {p0: 30, th: 150}
+    out: {F: -0.8660254037844386, v: 0, say: outward}
