@@ -5932,6 +5932,16 @@ entries:
     vi: phương trình Lagrange
     home: M3
     source: university textbooks
+  - en: Lagrange multiplier
+    vi: nhân tử Lagrange
+    home: M3
+    source: university textbooks
+    note: the factor of the gradient of a constraint that gives the force of constraint
+  - en: dissipation function
+    vi: hàm tiêu tán
+    home: M3
+    source: university textbooks
+    note: Rayleigh's function of the velocities whose derivatives give the drag forces
   - en: virtual work
     vi: công ảo
     home: M3

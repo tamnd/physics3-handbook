@@ -1171,6 +1171,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the phase difference of a plate'
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the rate at which a normal mode loses its energy'
   - latex: 'I_\text{enc}'
     macro: 'I_\text{enc}'
     meaning: the current through a closed curve
@@ -1471,6 +1474,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the wavelength of light
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the Lagrange multiplier of a constraint $f = 0$'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -9181,6 +9187,19 @@ symbols:
   - latex: '\theta_\mathrm{b}'
     macro: '\theta_\mathrm{b}'
     meaning: 'the angle of the tilted place of rest on the turning hoop'
+    volume: M3
+  - latex: '\mathcal{F}'
+    macro: '\mathcal{F}'
+    meaning: 'Rayleigh''s dissipation function, a power'
+    concept: dissipation-function
+    volume: M3
+  - latex: "Q_j'"
+    macro: "Q_j'"
+    meaning: 'the generalized force of the applied forces with no potential'
+    volume: M3
+  - latex: 'm_\mathrm{j}'
+    macro: 'm_\mathrm{j}'
+    meaning: 'the mass of the bolt, nut and bearing at the joint'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

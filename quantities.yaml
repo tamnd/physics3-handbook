@@ -6755,6 +6755,18 @@
   unit: J
   home: M3
 
+- symbol: '\mathcal{F}'
+  name: dissipation function of a system
+  dim: M L^2 T^-3
+  unit: W
+  home: M3
+
+- symbol: '\Gamma'
+  name: rate of loss of energy of a mode
+  dim: T^-1
+  unit: 1/s
+  home: M3/02-the-lagrangian
+
 # F5 Computational Physics, chapter 1
 
 - symbol: e

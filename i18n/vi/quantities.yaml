@@ -1094,6 +1094,8 @@ angle of the bars of a scissor lift with the ground: góc giữa các thanh củ
 length of a bar of a scissor lift: chiều dài một thanh của bàn nâng cắt kéo
 # M3 chapter 2, The Lagrangian
 Lagrangian of a system: hàm Lagrange của một hệ
+dissipation function of a system: hàm tiêu tán của một hệ
+rate of loss of energy of a mode: tốc độ mất năng lượng của một mode
 # F5 chapter 1, Go for physicists
 error of the landing time: sai số của thời điểm chạm đất
 

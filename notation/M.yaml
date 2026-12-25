@@ -1184,3 +1184,69 @@ symbols:
     concept: lagrangian
     volume: M3
     local: false
+  - latex: p_x
+    macro: ""
+    meaning: the conserved quantity of the sliding support
+    concept: ""
+    volume: M3
+    local: false
+  - latex: \Delta
+    macro: ""
+    meaning: the difference of the angles of a double pendulum
+    concept: ""
+    volume: M3/02-the-lagrangian
+    local: true
+  - latex: U_\mathrm{eff}
+    macro: ""
+    meaning: the effective potential of a bead on a turning hoop
+    concept: ""
+    volume: M3
+    local: false
+  - latex: \Omega_\mathrm{c}
+    macro: ""
+    meaning: the rate above which the bottom of the hoop is unstable
+    concept: ""
+    volume: M3/02-the-lagrangian
+    local: true
+  - latex: \theta_\mathrm{b}
+    macro: ""
+    meaning: the angle of the tilted place of rest on the turning hoop
+    concept: ""
+    volume: M3
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: the Lagrange multiplier of a constraint
+    concept: lagrange-multiplier-of-a-constraint
+    volume: M3/02-the-lagrangian
+    local: true
+  - latex: \mathcal{F}
+    macro: ""
+    meaning: Rayleigh's dissipation function, a power
+    concept: dissipation-function
+    volume: M3
+    local: false
+  - latex: Q_j'
+    macro: ""
+    meaning: the generalized force of the applied forces with no potential
+    concept: ""
+    volume: M3
+    local: false
+  - latex: \Gamma
+    macro: ""
+    meaning: the rate at which a normal mode loses its energy
+    concept: ""
+    volume: M3/02-the-lagrangian
+    local: true
+  - latex: d
+    macro: ""
+    meaning: the distance between the holes of a lab ruler
+    concept: ""
+    volume: M3
+    local: false
+  - latex: m_\mathrm{j}
+    macro: ""
+    meaning: the mass of the bolt, nut and bearing at the joint
+    concept: ""
+    volume: M3
+    local: false
