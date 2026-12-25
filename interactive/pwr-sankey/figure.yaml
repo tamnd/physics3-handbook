@@ -1,0 +1,146 @@
+# S15, chapter 5, fig:pwr-chain (03-pwr-efficiency.md). The chain of ex:pwr-chain: a coal power station, the power
+# lines and the motor of ex:pwr-motor. Three sliders set their efficiencies, 42 %, 95 % and 65.4 % in the example,
+# each over a range below 100 %: a station from an old one (20 %) to the best (60 %), lines from 80 % to 99 %, and a
+# motor from 20 % to a large motor (98 %, tbl:pwr-efficiencies). The energy that goes in stays the chemical energy of
+# the coal for one lift in the example, E_in = 300 J / 0.95 / 0.42 = 751.88 J. Each stage passes on its share of what
+# it takes in, so eta = eta1 eta2 eta3, and the rest of each stage becomes thermal energy of the surroundings. At the
+# start values it is the still figs/S15/s15-05-chain.py: 752 J in, 436 J, 15.8 J and 104 J wasted, 196 J (26 %) as
+# U_g of the load.
+inputs:
+  - key: e1
+    label:
+      en: "Efficiency of the power station (%)"
+      vi: "Hiệu suất của nhà máy điện (%)"
+    min: 20
+    max: 60
+    step: 1
+    start: 42
+  - key: e2
+    label:
+      en: "Efficiency of the power lines (%)"
+      vi: "Hiệu suất của dây tải điện (%)"
+    min: 80
+    max: 99
+    step: 1
+    start: 95
+  - key: e3
+    label:
+      en: "Efficiency of the motor (%)"
+      vi: "Hiệu suất của động cơ (%)"
+    min: 20
+    max: 98
+    step: 0.1
+    start: 65.4
+readout:
+  - key: k1
+    label:
+      en: "Efficiency of the power station, <var>η</var><sub>1</sub>"
+      vi: "Hiệu suất của nhà máy điện, <var>η</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: k2
+    label:
+      en: "Efficiency of the power lines, <var>η</var><sub>2</sub>"
+      vi: "Hiệu suất của dây tải điện, <var>η</var><sub>2</sub>"
+    unit: ""
+    digits: 3
+  - key: k3
+    label:
+      en: "Efficiency of the motor, <var>η</var><sub>3</sub>"
+      vi: "Hiệu suất của động cơ, <var>η</var><sub>3</sub>"
+    unit: ""
+    digits: 3
+  - key: Ein
+    label:
+      en: "Chemical energy of the coal that goes in"
+      vi: "Năng lượng hóa học của than đi vào"
+    unit: "J"
+    digits: 1
+  - key: E1
+    label:
+      en: "Electrical energy sent into the power lines"
+      vi: "Điện năng đưa vào dây tải điện"
+    unit: "J"
+    digits: 1
+  - key: E2
+    label:
+      en: "Electrical energy that reaches the motor"
+      vi: "Điện năng tới động cơ"
+    unit: "J"
+    digits: 1
+  - key: Eu
+    label:
+      en: "Useful energy, <var>U</var><sub>g</sub> of the load"
+      vi: "Năng lượng có ích, <var>U</var><sub>g</sub> của vật"
+    unit: "J"
+    digits: 1
+  - key: W1
+    label:
+      en: "Wasted at the power station"
+      vi: "Hao phí ở nhà máy điện"
+    unit: "J"
+    digits: 1
+  - key: W2
+    label:
+      en: "Wasted in the power lines"
+      vi: "Hao phí trên dây tải điện"
+    unit: "J"
+    digits: 1
+  - key: W3
+    label:
+      en: "Wasted in the motor"
+      vi: "Hao phí ở động cơ"
+    unit: "J"
+    digits: 1
+  - key: eta
+    label:
+      en: "Efficiency of the chain, <var>η</var> = <var>η</var><sub>1</sub><var>η</var><sub>2</sub><var>η</var><sub>3</sub>"
+      vi: "Hiệu suất của cả chuỗi, <var>η</var> = <var>η</var><sub>1</sub><var>η</var><sub>2</sub><var>η</var><sub>3</sub>"
+    unit: ""
+    digits: 3
+# The say names the stage that wastes the most: the power station, unless the motor wastes more (a good station with
+# a poor motor, from about 57 % and 30 % on). The lines never waste the most here. Each case states that the
+# efficiencies multiply, that the rest becomes thermal energy of the surroundings, and that no stage gives out more
+# than it takes in.
+say:
+  station:
+    en: "Of the {Ein} J of chemical energy in the coal, {Eu} J ends as gravitational potential energy of the load. Each stage passes on its share of the energy it gets, so the efficiencies multiply: {k1} × {k2} × {k3} = {eta}. The rest of each band becomes thermal energy of the surroundings, and no stage gives out more energy than it takes in. Here the power station wastes the most, {W1} J."
+    vi: "Trong {Ein} J năng lượng hóa học của than, {Eu} J trở thành thế năng trọng trường của vật. Mỗi khâu truyền tiếp một phần năng lượng nhận được, nên các hiệu suất nhân với nhau: {k1} × {k2} × {k3} = {eta}. Phần còn lại của mỗi dải thành nhiệt năng của môi trường, và không khâu nào cho ra nhiều năng lượng hơn nhận vào. Ở đây nhà máy điện hao phí nhiều nhất, {W1} J."
+  motor:
+    en: "Of the {Ein} J of chemical energy in the coal, {Eu} J ends as gravitational potential energy of the load. Each stage passes on its share of the energy it gets, so the efficiencies multiply: {k1} × {k2} × {k3} = {eta}. The rest of each band becomes thermal energy of the surroundings, and no stage gives out more energy than it takes in. Here the motor wastes the most, {W3} J, even more than the power station."
+    vi: "Trong {Ein} J năng lượng hóa học của than, {Eu} J trở thành thế năng trọng trường của vật. Mỗi khâu truyền tiếp một phần năng lượng nhận được, nên các hiệu suất nhân với nhau: {k1} × {k2} × {k3} = {eta}. Phần còn lại của mỗi dải thành nhiệt năng của môi trường, và không khâu nào cho ra nhiều năng lượng hơn nhận vào. Ở đây động cơ hao phí nhiều nhất, {W3} J, còn nhiều hơn cả nhà máy điện."
+
+# The values, from python3 (~/physics3/s14/mb10/sankey_vals.py) with the same steps as the model: E_in = 300 / 0.95 /
+# 0.42 J, E1 = eta1 E_in, E2 = eta2 E1, U_g = eta3 E2, each waste the difference, and sum the four ends.
+checks:
+  # the start values: ex:pwr-chain and the still, eta = 0.260946, 751.88 J, 315.79 J, 300 J, 196.2 J
+  - in: {}
+    out: {k1: 0.42, k2: 0.95, k3: 0.654, eta: 0.260946, Ein: 751.8796992481203, E1: 315.7894736842105, E2: 300.0, Eu: 196.20000000000002, W1: 436.0902255639098, W2: 15.78947368421052, W3: 103.79999999999998, sum: 751.8796992481203, say: station}
+  # the ends of the station slider
+  - in: {e1: 20}
+    out: {eta: 0.12426000000000001, E1: 150.37593984962407, E2: 142.85714285714286, Eu: 93.42857142857143, W1: 601.5037593984963, W2: 7.518796992481214, W3: 49.42857142857143, say: station}
+  - in: {e1: 60}
+    out: {eta: 0.37278, E1: 451.1278195488722, Eu: 280.2857142857143, W1: 300.75187969924815, W3: 148.28571428571428, say: station}
+  # the ends of the lines slider
+  - in: {e2: 80}
+    out: {eta: 0.21974400000000002, E2: 252.63157894736844, Eu: 165.22105263157897, W2: 63.15789473684208, W3: 87.41052631578947, say: station}
+  - in: {e2: 99}
+    out: {eta: 0.2719332, E2: 312.63157894736844, Eu: 204.46105263157898, W2: 3.1578947368420813, say: station}
+  # the ends of the motor slider: the motor takes in 300 J and gives out 60 J or 294 J
+  - in: {e3: 20}
+    out: {eta: 0.0798, Eu: 60.0, W3: 240.0, say: station}
+  - in: {e3: 98}
+    out: {eta: 0.39102, Eu: 294.0, W3: 6.0, say: station}
+  # the corners: the worst chain and the best chain, the sum still E_in
+  - in: {e1: 20, e2: 80, e3: 20}
+    out: {eta: 0.03200000000000001, Eu: 24.060150375939855, W1: 601.5037593984963, W2: 30.075187969924812, W3: 96.24060150375941, sum: 751.8796992481205, say: station}
+  - in: {e1: 60, e2: 99, e3: 98}
+    out: {eta: 0.58212, Eu: 437.6842105263158, W1: 300.75187969924815, W2: 4.511278195488728, W3: 8.932330827067688, say: station}
+  # a good station with a poor motor: the motor wastes the most
+  - in: {e1: 60, e2: 99, e3: 20}
+    out: {eta: 0.1188, Eu: 89.3233082706767, W1: 300.75187969924815, W3: 357.29323308270676, say: motor}
+  # the switch between the two says at 60 % and 95 %: W3 = W1 at eta3 = 29.82 %
+  - in: {e1: 60, e3: 29.8}
+    out: {eta: 0.16985999999999998, Eu: 127.71428571428571, W1: 300.75187969924815, W3: 300.85714285714283, say: motor}
+  - in: {e1: 60, e3: 29.9}
+    out: {eta: 0.17042999999999997, Eu: 128.14285714285714, W1: 300.75187969924815, W3: 300.42857142857144, say: station}
