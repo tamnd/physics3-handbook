@@ -1,0 +1,59 @@
+# F4, chapter 10, fig:bsl-tail. J_n and its far form eq:bsl-large, sqrt(2/(pi x)) cos(x - n pi/2 - pi/4), from x = 0
+# to 30. The reader sets the order n from 0 to 3 and the point x, and reads the two values and their difference. At
+# the start, n = 0 and x = 5, it is the still picture figs/F4/f4-10-tail.py.
+inputs:
+  - key: n
+    label:
+      en: "Order <var>n</var>"
+      vi: "Cấp <var>n</var>"
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: x
+    label:
+      en: "Point <var>x</var>"
+      vi: "Điểm <var>x</var>"
+    min: 0.5
+    max: 30
+    step: 0.1
+    start: 5
+readout:
+  - key: j
+    label:
+      en: "<var>J</var><sub><var>n</var></sub>(<var>x</var>)"
+      vi: "<var>J</var><sub><var>n</var></sub>(<var>x</var>)"
+    unit: ""
+    digits: 4
+  - key: form
+    label:
+      en: "far form"
+      vi: "dạng xa"
+    unit: ""
+    digits: 4
+  - key: diff
+    label:
+      en: "far form minus <var>J</var><sub><var>n</var></sub>"
+      vi: "dạng xa trừ <var>J</var><sub><var>n</var></sub>"
+    unit: ""
+    digits: 4
+say:
+  small:
+    en: "Computed from the formula. The fraction (n² − 1/4)/x² is {frac} in size here, small next to 1, so the far form follows J_n closely."
+    vi: "Tính từ công thức. Ở đây phân số (n² − 1/4)/x² có độ lớn {frac}, nhỏ so với 1, nên dạng xa bám sát J_n."
+  large:
+    en: "Computed from the formula. The fraction (n² − 1/4)/x² is {frac} in size here, not small next to 1, so nothing promises a close match. Move x out, further for a larger n."
+    vi: "Tính từ công thức. Ở đây phân số (n² − 1/4)/x² có độ lớn {frac}, không nhỏ so với 1, nên không có gì bảo đảm hai giá trị gần nhau. Hãy đưa x ra xa, càng xa khi n càng lớn."
+# The text of 02-bsl-functions: J_0(5) = -0.1776 and the form -0.1704; J_0(1) = 0.765 and the form 0.780; J_0(10) =
+# -0.2459 and the form -0.2468. J_1(5) = -0.3276 and J_3(5) = 0.3648 from the tables of Abramowitz and Stegun.
+checks:
+  - in: {n: 0, x: 5}
+    out: {j: -0.17759677131433835, form: -0.17037757381475765, diff: 0.007219197499580693, frac: 0.01, say: small}
+  - in: {n: 0, x: 1}
+    out: {j: 0.7651976865579667, form: 0.7795820974239257, frac: 0.25, say: large}
+  - in: {n: 0, x: 10}
+    out: {j: -0.24593576445134818, form: -0.24676089338364252, say: small}
+  - in: {n: 1, x: 5}
+    out: {j: -0.3275791375914651, form: -0.31352103089667377, frac: 0.03, say: small}
+  - in: {n: 3, x: 5}
+    out: {j: 0.3648312306136667, form: 0.31352103089667377, frac: 0.35, say: large}

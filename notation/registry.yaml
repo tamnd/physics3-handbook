@@ -281,6 +281,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the number of steps of equal temperament from A4
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the fraction of the speed of a source that its light would gain'
       # M3 Analytical Mechanics, chapter 1
       - scope: M3/01-constraints
         meaning: 'the number of independent equations of constraint'
@@ -3647,6 +3650,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'half the angle of the width of a groove'
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the offset of clock B from clock A'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -4832,6 +4838,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the rms duration of a pulse'
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the lag of the front clock behind the rear clock'
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the time from the first neutrino of SN 1987A to the first photographs'
@@ -5565,6 +5574,10 @@ symbols:
     meaning: the flight time of a jump
     concept: flight-time
     volume: B1
+    local:
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the time at which light reaches the front door'
   - latex: 'F_\mathrm{N}'
     macro: 'F_\mathrm{N}'
     meaning: the vertical force of the ground on the feet
@@ -5972,6 +5985,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the longest time of the start'
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the time at which clock A sends a signal'
   - latex: 'F_\mathrm{f}'
     macro: 'F_\mathrm{f}'
     meaning: the friction force of the ground across the wheels
@@ -8666,6 +8682,10 @@ symbols:
     macro: 't_2'
     meaning: 'the shortest time of the walls'
     volume: F1
+    local:
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the time on clock B at which the signal arrives'
   - latex: 't_\text{c}'
     macro: 't_\text{c}'
     meaning: 'the time when the inward front reaches the centre'
@@ -9258,6 +9278,23 @@ symbols:
   - latex: 't_\perp'
     macro: 't_\perp'
     meaning: 'the time of a round trip of light across the ether wind'
+    volume: R1
+  # R1 Special Relativity, chapter 2
+  - latex: 't_3'
+    macro: 't_3'
+    meaning: 'the time on clock B at which the reply leaves'
+    volume: R1
+  - latex: 't_4'
+    macro: 't_4'
+    meaning: 'the time on clock A at which the reply arrives'
+    volume: R1
+  - latex: 't_\mathrm{d}'
+    macro: 't_\mathrm{d}'
+    meaning: 'the delay of a signal on one way'
+    volume: R1
+  - latex: 't_\mathrm{r}'
+    macro: 't_\mathrm{r}'
+    meaning: 'the time at which light reaches the rear door'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'

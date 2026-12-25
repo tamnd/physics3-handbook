@@ -99,3 +99,64 @@ symbols:
     concept: ""
     volume: R1/01-the-problem
     local: false
+  # R1 Special Relativity, chapter 2
+  - latex: 'k'
+    macro: ""
+    meaning: fraction of the speed of a source that its light would gain
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_1'
+    macro: ""
+    meaning: time at which clock A sends a signal
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_2'
+    macro: ""
+    meaning: time on clock B at which the signal arrives
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_3'
+    macro: ""
+    meaning: time on clock B at which the reply leaves
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_4'
+    macro: ""
+    meaning: time on clock A at which the reply arrives
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: '\delta'
+    macro: ""
+    meaning: offset of clock B from clock A
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_\mathrm{d}'
+    macro: ""
+    meaning: delay of a signal on one way
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_\mathrm{r}'
+    macro: ""
+    meaning: time at which light reaches the rear door
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 't_\mathrm{f}'
+    macro: ""
+    meaning: time at which light reaches the front door
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: '\Delta t'
+    macro: ""
+    meaning: lag of the front clock behind the rear clock
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
