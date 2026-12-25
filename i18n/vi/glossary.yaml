@@ -5966,3 +5966,9 @@ entries:
     home: F5
     source: translation of the English term
     note: a check that the error of a model falls at the rate of the order of its method when the step is halved
+  # Q2, chapter 1
+  - en: relative phase
+    vi: pha tương đối
+    home: Q2
+    source: university textbooks
+    note: the phase between two amplitudes, the angle between their arrows

@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-01-states.py in Vietnamese.
+'a box': 'hộp đều'
+'an exponential': 'hàm mũ hai phía'
+'a Gaussian': 'hàm Gauss'
+'Three panels, each a probability density against x with the area 1. Panel a: a flat density of the height 1 over a between 0 and a, with the left half shaded and marked 0.500. Panel b: a sharp peak of the height 1 over b that falls on both sides, with the part from minus b to b shaded and marked 0.865. Panel c: a bell with the part from minus s to s shaded and marked 0.683.': 'Ba hình, mỗi hình là một mật độ xác suất theo x có diện tích 1. Hình a: một mật độ đều, cao 1 trên a, từ 0 đến a, nửa bên trái được tô màu và ghi 0,500. Hình b: một đỉnh nhọn cao 1 trên b, giảm về hai phía, phần từ trừ b đến b được tô màu và ghi 0,865. Hình c: một đường cong hình chuông, phần từ trừ s đến s được tô màu và ghi 0,683.'

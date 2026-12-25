@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-01-three-curves.py in Vietnamese.
+'both slits': 'cả hai khe'
+'sum': 'tổng'
+'one slit': 'một khe'
+'Three curves of the count against the angle from minus 0.85 to 0.85 mrad. The dotted curve, one slit, is a broad hump of the height 1 at the centre. The dashed curve, the sum for the two slits, is the same hump of the height 2. The solid curve, both slits, swings between 0 and four times the dotted curve. It has the height 4 at the centre and touches zero at 0.092 mrad, where a dot sits, and again every 0.184 mrad.': 'Ba đường cong của số đếm theo góc, từ trừ 0,85 đến 0,85 mrad. Đường chấm chấm, một khe, là một bướu rộng cao 1 ở giữa. Đường đứt nét, tổng của hai khe, là cùng bướu ấy nhưng cao 2. Đường liền nét, cả hai khe, dao động giữa 0 và bốn lần đường chấm chấm. Nó cao 4 ở giữa, chạm số không tại 0,092 mrad, nơi có một chấm đen, rồi cứ 0,184 mrad lại chạm một lần nữa.'

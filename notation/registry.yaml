@@ -4846,6 +4846,9 @@ symbols:
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the probability density of a reading $x$'
+      # Q2 chapter 1
+      - scope: Q2/01-the-wave-function
+        meaning: 'the shape of a wave function before it is normalized'
   - latex: 'v_\text{p}'
     macro: 'v_\text{p}'
     meaning: the most likely speed

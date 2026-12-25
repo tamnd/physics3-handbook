@@ -1,12 +1,12 @@
 ---
 title: Có đúng là bình phương không?
 source: content/Q2-quantum-mechanics/01-the-wave-function/04-wfn-three-slits.md
-source_hash: "00000000"
+source_hash: "98e3f5e8"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi điều cho tới đây đều dựa trên quy tắc Born: cộng các biên độ, rồi bình phương. Làm sao ta biết đó là bình phương mà không phải luỹ thừa 2,01? Khi quy tắc được tìm ra, không ai suy ra nó từ một điều đơn giản hơn. Mục này biến câu hỏi ấy thành một phép đo không cần đến lí thuyết nào về các khe.
+Mọi điều cho tới đây đều dựa trên quy tắc Born: cộng các biên độ, rồi bình phương. Làm sao ta biết số mũ là 2 chứ không phải 2,01? Khi quy tắc được tìm ra, không ai suy ra nó từ một điều đơn giản hơn. Mục này biến câu hỏi ấy thành một phép đo không cần đến lí thuyết nào về các khe.
 
 ## Một dòng chú thích
 
@@ -32,9 +32,9 @@ Quy tắc Born nói rằng $\varepsilon = 0$, ở mọi chỗ trên màn, với 
 Tám cách mở ba khe, cùng với số đếm mà quy tắc Born cho ở giữa màn trong mỗi trường hợp. Một khe cho 1, hai khe cho $2^2 = 4$, ba khe cho $3^2 = 9$. Dấu cho biết số đếm đó vào $\varepsilon$ như thế nào. Tổng là $9 - 12 + 3 = 0$.
 :::
 
-Bây giờ giả sử thiên nhiên dùng một luỹ thừa $s$ hơi khác 2. Ở giữa màn, một cặp khe sẽ cho $2^s$ và ba khe cho $3^s$. Tổng không còn triệt tiêu nữa: $\varepsilon = 3^s - 3 \times 2^s + 3$. Để có một thang so sánh, ta chia cho tổng $\delta_2$ của ba số hạng cặp $|I_{AB}| + |I_{BC}| + |I_{AC}|$. Tỉ số này được kí hiệu là
+Bây giờ giả sử thiên nhiên dùng một số mũ $s$ hơi khác 2. Ở giữa màn, một cặp khe sẽ cho $2^s$ và ba khe cho $3^s$. Tổng không còn triệt tiêu nữa: $\varepsilon = 3^s - 3 \times 2^s + 3$. Để có một thang so sánh, ta chia cho tổng $\delta_2$ của ba số hạng cặp $|I_{AB}| + |I_{BC}| + |I_{AC}|$. Tỉ số này được kí hiệu là
 $$ \kappa = \frac{\varepsilon}{\delta_2} . $$ {#eq:wfn-kappa}
-Ở giữa màn, $\delta_2 = 3(2^s - 2)$, bằng 6 với phép bình phương. Với $s = 2{,}02$, bạn được $\varepsilon = 0{,}032$ và $\kappa = 0{,}005$. Vậy khi $s$ gần 2, tỉ số này bằng khoảng một phần tư của $s - 2$. Phép đo $\kappa$ chính xác đến một phần trăm cho biết luỹ thừa chính xác đến khoảng 0,04.
+Ở giữa màn, $\delta_2 = 3(2^s - 2)$, bằng 6 với phép bình phương. Với $s = 2{,}02$, bạn được $\varepsilon = 0{,}032$ và $\kappa = 0{,}005$. Vậy khi $s$ gần 2, tỉ số này bằng khoảng một phần tư của $s - 2$. Phép đo $\kappa$ chính xác đến một phần trăm cho biết số mũ chính xác đến khoảng 0,04.
 
 ## Phép đo
 
@@ -66,7 +66,7 @@ Thứ nhất là máy đo công suất. Khi ánh sáng mạnh gấp đôi, máy 
 
 Thứ hai là tấm chắn trượt. Trong trường hợp $BC$, lỗ dành cho khe $B$ đã bị cắt lệch $\qty{8}{\micro m}$. Vì thế, ánh sáng qua khe thay đổi tới 3 phần trăm, và điều này có thể gây ra $|\kappa| = 0{,}01$.
 
-Vậy hàng đầu tiên không cho biết điều gì mới về thiên nhiên. Nó cho biết dụng cụ này tốt đến đâu. Các tác giả kết luận rằng nếu có số hạng nào nối cả ba đường thì nó nhỏ hơn một phần trăm của các số hạng cặp. Nói theo luỹ thừa, $s$ bằng 2 với sai lệch không quá khoảng 0,04. Khi đọc một kết quả, trước hết hãy hỏi nó cách giá trị trông đợi bao nhiêu độ lệch chuẩn. Sau đó hãy hỏi độ lệch chuẩn đã bỏ sót điều gì.
+Vậy hàng đầu tiên không cho biết điều gì mới về thiên nhiên. Nó cho biết dụng cụ này tốt đến đâu. Các tác giả kết luận rằng nếu có số hạng nào nối cả ba đường thì nó nhỏ hơn một phần trăm của các số hạng cặp. Nói theo số mũ, $s$ bằng 2 với sai lệch không quá khoảng 0,04. Khi đọc một kết quả, trước hết hãy hỏi nó cách giá trị trông đợi bao nhiêu độ lệch chuẩn. Sau đó hãy hỏi độ lệch chuẩn đã bỏ sót điều gì.
 
 ::: remark rem:wfn-openings (Biên độ của các khe có cộng với nhau chính xác không?)
 Quy tắc "cộng trước, bình phương sau" có hai phần, và phép kiểm tra cần cả hai. Ta đã lấy $\Psi_1$ từ một lần đo với khe 2 đóng. Nhưng một khe đóng là một mẩu vách, còn một khe mở là một cái lỗ. Sóng ở mép khe 1 cảm nhận được đôi chút khác biệt này. Vì vậy sóng của hai khe cùng mở không đúng bằng tổng của hai sóng riêng lẻ. Phương trình Schrödinger vẫn tuyến tính, và quy tắc Born vẫn đúng. Cái hơi sai là cách chọn $\Psi_1$ và $\Psi_2$.

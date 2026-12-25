@@ -1,0 +1,30 @@
+source: content/Q2-quantum-mechanics/volume.yaml
+source_hash: "705aa9c2"
+translator: agent
+reviewed_by: ""
+code: Q2
+title: Cơ học lượng tử
+description: >-
+  Vật lí hiện đại kết thúc với hàm sóng của electron và một phương trình cho nó. Cuốn sách này biến hai thứ ấy thành công cụ làm việc. Bạn bắt đầu với những electron ở phía sau hai khe, và học xem hàm sóng nói gì và không nói gì. Rồi bạn giải các giếng, các bậc và các rào thế thay cho phân tử, chip và hạt nhân, và bạn gặp dao động tử, mô hình của mọi dao động nhỏ. Tiếp theo là hình thức luận với các trạng thái và toán tử, rồi đến mômen động lượng, nguyên tử hiđrô, spin và các hạt đồng nhất. Phần lớn bài toán thật không có nghiệm chính xác, nên phần cuối cho bạn các phương pháp để có câu trả lời tốt: những thay đổi nhỏ, các hàm thử và tốc độ chuyển mức. Bạn thử các kết quả trên những quang phổ thật, trên chu kì bán rã của các hạt nhân và trên số đếm electron. Bạn làm các bài thực hành ở nhà, với một bút laser và hai lưỡi dao lam, hai ống nhựa, một lăng kính thuỷ tinh, vài mảnh phim phân cực và hai con lắc treo trên một sợi dây. Đến cuối sách, bạn tiên đoán được các vạch của một nguyên tử, và nói được lời tiên đoán ấy tốt đến đâu.
+slug: quantum-mechanics
+level: undergraduate
+year: 2
+budget: 606
+prerequisites: [Q1]
+math3: [A2]
+units: SI
+status: draft
+chapters:
+  - 01-the-wave-function
+  - 02-stationary-states
+  - 03-scattering-and-tunnelling
+  - 04-the-harmonic-oscillator
+  - 05-the-formalism
+  - 06-commutators-and-uncertainty
+  - 07-angular-momentum
+  - 08-the-hydrogen-atom
+  - 09-spin-one-half
+  - 10-identical-particles
+  - 11-perturbation-theory
+  - 12-variational-and-wkb
+  - 13-transitions

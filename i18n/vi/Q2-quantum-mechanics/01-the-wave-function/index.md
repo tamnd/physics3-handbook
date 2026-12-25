@@ -1,7 +1,7 @@
 ---
 title: Hàm sóng và ý nghĩa của nó
 source: content/Q2-quantum-mechanics/01-the-wave-function/index.md
-source_hash: "00000000"
+source_hash: "3307c865"
 translator: agent
 reviewed_by: ""
 ---

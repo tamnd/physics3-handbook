@@ -1,7 +1,7 @@
 ---
 title: Hạt phải ở đâu đó
 source: content/Q2-quantum-mechanics/01-the-wave-function/03-wfn-normalization.md
-source_hash: "00000000"
+source_hash: "93879d54"
 translator: agent
 reviewed_by: ""
 ---
