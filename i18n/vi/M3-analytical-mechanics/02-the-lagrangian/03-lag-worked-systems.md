@@ -1,7 +1,7 @@
 ---
 title: Những hệ mà Newton làm cho dài dòng
 source: content/M3-analytical-mechanics/02-the-lagrangian/03-lag-worked-systems.md
-source_hash: "4a2c8f1b"
+source_hash: "5528ce84"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ròng rọc của một máy Atwood thật có khối lượng, và nó cũng ph
 *Lời giải.* Tọa độ là độ cao $y$ của vật 1, như trong @sec:lag-recipe. Dây không trượt, nên vành ròng rọc chuyển động với tốc độ $\dot y$ và ròng rọc quay với tốc độ góc $\dot y/r$. Mômen quán tính của nó là $\tfrac12 Mr^2$, và
 $$ K = \tfrac12 (m_1 + m_2)\,\dot y^2 + \tfrac12\Bigl(\tfrac12 Mr^2\Bigr)\frac{\dot y^2}{r^2} = \tfrac12\Bigl(m_1 + m_2 + \tfrac12 M\Bigr)\dot y^2 . $$
 Ròng rọc không lên không xuống, nên $U = (m_1 - m_2)\,g y$ như trước. Phương trình Lagrange cho
-$$ \ddot y = \frac{(m_2 - m_1)\,g}{m_1 + m_2 + \tfrac12 M} = \frac{0{,}5}{2{,}7}\,g = \qty{1.82}{m/s^2} . $$
+$$ \ddot y = \frac{(m_2 - m_1)\,g}{m_1 + m_2 + \tfrac12 M} = \frac{0.5}{2.7}\,g = \qty{1.82}{m/s^2} . $$
 Bán kính bị triệt tiêu. Nếu bạn muốn biết lực căng, định luật II Newton cho từng vật sẽ cho chúng: $T_1 = m_1(g + \ddot y) = \qty{11.63}{N}$ và $T_2 = m_2(g - \ddot y) = \qty{11.99}{N}$.
 
 *Kiểm tra.* Một ròng rọc nhẹ, $M \to 0$, cho @eq:atwood-a và $\qty{1.96}{m/s^2}$. Một ròng rọc rất nặng, $M \to \infty$, gần như không quay, và $\ddot y \to 0$. Hai lực căng chênh nhau $\qty{0.36}{N}$, đúng bằng $\tfrac12 M\ddot y$: hiệu này, đặt ở vành, cho mômen lực $(T_2 - T_1)r = I\ddot y/r$ làm ròng rọc quay nhanh dần.
@@ -74,12 +74,7 @@ $$
 \mathcal{L} = \tfrac23 ml^2\dot\theta_1^2 + \tfrac16 ml^2\dot\theta_2^2 + \tfrac12 ml^2\cos(\theta_1 - \theta_2)\,\dot\theta_1\dot\theta_2 + \tfrac32 mgl\cos\theta_1 + \tfrac12 mgl\cos\theta_2 .
 $$ {#eq:lag-rulers-lagrangian}
 Đặt $\Delta = \theta_1 - \theta_2$. Khi đó $\partial\mathcal{L}/\partial\dot\theta_1 = \tfrac43 ml^2\dot\theta_1 + \tfrac12 ml^2\cos\Delta\,\dot\theta_2$. Đạo hàm theo thời gian của nó chứa $\ddot\theta_1$, $\ddot\theta_2$ và một số hạng $-\tfrac12 ml^2\sin\Delta\,(\dot\theta_1 - \dot\theta_2)\,\dot\theta_2$. Đạo hàm $\partial\mathcal{L}/\partial\theta_1$ là $-\tfrac12 ml^2\sin\Delta\,\dot\theta_1\dot\theta_2 - \tfrac32 mgl\sin\theta_1$. Các số hạng chứa $\dot\theta_1\dot\theta_2$ triệt tiêu nhau. Làm tương tự cho $\theta_2$, rồi nhân cả hai phương trình với $6/(ml^2)$:
-$$
-\begin{aligned}
-8\ddot\theta_1 + 3\cos\Delta\,\ddot\theta_2 + 3\sin\Delta\,\dot\theta_2^2 + 9\,\frac{g}{l}\sin\theta_1 &= 0 , \\
-3\cos\Delta\,\ddot\theta_1 + 2\ddot\theta_2 - 3\sin\Delta\,\dot\theta_1^2 + 3\,\frac{g}{l}\sin\theta_2 &= 0 .
-\end{aligned}
-$$ {#eq:lag-rulers}
+$$ \begin{aligned} 8\ddot\theta_1 + 3\cos\Delta\,\ddot\theta_2 + 3\sin\Delta\,\dot\theta_2^2 + 9\,\frac{g}{l}\sin\theta_1 &= 0 , \\ 3\cos\Delta\,\ddot\theta_1 + 2\ddot\theta_2 - 3\sin\Delta\,\dot\theta_1^2 + 3\,\frac{g}{l}\sin\theta_2 &= 0 . \end{aligned} $$ {#eq:lag-rulers}
 
 *Kiểm tra.* Mỗi số hạng có đơn vị $\mathrm{s^{-2}}$. Hãy hàn cứng chốt, sao cho $\theta_1 = \theta_2 = \theta$ và $\Delta = 0$. Khi đó $\mathcal{L}$ trở thành $\tfrac43 ml^2\dot\theta^2 + 2mgl\cos\theta$, hàm Lagrange của một thước khối lượng $2m$ và dài $2l$, theo @ex:lag-ruler.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/02-the-lagrangian/solutions.md
-source_hash: "0a663644"
+source_hash: "c3758260"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -74,12 +74,20 @@ reviewed_by: ""
 (c) \qty{0.398}{m}; nảy với \qty{10.0}{rad/s}, đu với \qty{4.96}{rad/s}.
 :::
 
+::: hint exr:lag-spring-pendulum
+Viết vị trí của quả nặng là $r(\sin\theta, -\cos\theta)$ rồi lấy đạo hàm theo thời gian. Quả nặng chuyển động với tốc độ $\dot r$ dọc lò xo và $r\dot\theta$ theo phương vuông góc với lò xo, nên $v^2 = \dot r^2 + r^2\dot\theta^2$. Độ cao của nó là $-r\cos\theta$, còn lò xo tích thế năng $\tfrac12 k(r - l_0)^2$.
+:::
+
 ::: solution exr:lag-spring-pendulum
 (a) Quả nặng ở $r(\sin\theta, -\cos\theta)$, nên $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2) - \tfrac12 k(r - l_0)^2 + mgr\cos\theta$. (b) Với $r$: $m\ddot r - mr\dot\theta^2 + k(r - l_0) - mg\cos\theta = 0$. Với $\theta$: $\frac{\mathrm{d}}{\mathrm{d}t}(mr^2\dot\theta) + mgr\sin\theta = 0$, hay $r\ddot\theta + 2\dot r\dot\theta + g\sin\theta = 0$. (c) Khi cân bằng, $k(r - l_0) = mg$, nên $r = l_0 + mg/k = \qty{0.398}{m}$. Dao động nảy nhỏ với $\theta = 0$ có $\omega = \sqrt{k/m} = \qty{10.0}{rad/s}$. Dao động đu nhỏ ở chiều dài này có $\omega = \sqrt{g/r} = \qty{4.96}{rad/s}$. (d) Một lò xo rất cứng giữ $r = l_0$, $\dot r = 0$, và phương trình theo $\theta$ trở thành phương trình con lắc, @eq:sho-pendulum. Khi đó phương trình thứ nhất cho lực căng $k(r - l_0) = mg\cos\theta + ml_0\dot\theta^2$.
 :::
 
 ::: answer exr:lag-cylinder-pipe
 (c) $\omega = \qty{6.60}{rad/s}$ và chu kì là \qty{0.952}{s}. Hạt cườm trượt có \qty{8.09}{rad/s} và \qty{0.777}{s}.
+:::
+
+::: hint exr:lag-cylinder-pipe
+Lăn không trượt nghĩa là điểm tiếp xúc đứng yên. Vì thế tốc độ $(R - r)\dot\theta$ của trục bằng $r$ nhân với tốc độ quay quanh trục. Với câu (b), hãy cộng động năng của chuyển động của trục với động năng của chuyển động quay, với $I = \tfrac12 mr^2$.
 :::
 
 ::: solution exr:lag-cylinder-pipe
@@ -90,12 +98,20 @@ reviewed_by: ""
 (c) $\Omega = \sqrt{g/a} = \qty{4.43}{rad/s}$.
 :::
 
+::: hint exr:lag-turning-parabola
+Lấy tốc độ dọc dây từ @ex:lag-parabola, tức $\dot x\sqrt{1 + x^2/a^2}$. Sự quay thêm vào tốc độ $\Omega x$ quanh trục. Hai chuyển động này vuông góc với nhau, nên bình phương các tốc độ cộng lại.
+:::
+
 ::: solution exr:lag-turning-parabola
 (a) Hạt cườm chuyển động với tốc độ $\Omega x$ quanh trục, ngoài chuyển động dọc dây. Vậy $\mathcal{L} = \tfrac12 m(1 + x^2/a^2)\,\dot x^2 + \tfrac12 m\Omega^2x^2 - mgx^2/(2a)$. (b) Hai số hạng không chứa $\dot x$ cho $U_\mathrm{eff} = \tfrac12 m(g/a - \Omega^2)\,x^2$. Hàm này có cực tiểu ở đáy khi $\Omega^2 < g/a$. (c) Khi $\Omega^2 = g/a$, $U_\mathrm{eff}$ bằng không ở mọi nơi, và hạt cườm có thể nằm yên ở bất kì $x$ nào. Trong hệ quy chiếu quay, hạt cườm chịu trọng lực $mg$ hướng xuống và lực li tâm $m\Omega^2x$ hướng ra ngoài. Dây có độ dốc $x/a$ tại $x$. Hai lực có thành phần dọc dây bằng nhau khi $m\Omega^2x = mg\,x/a$, điều này đúng với mọi $x$ ở tốc độ quay này. Nước trong một cái xô quay có mặt thoáng hình dạng này, cũng vì lí do đó.
 :::
 
 ::: answer exr:lag-wedge
 (b) $\ddot s = \qty{6.04}{m/s^2}$ xuôi theo mặt nghiêng, và $\ddot X = \qty{-1.31}{m/s^2}$: nêm lùi lại.
+:::
+
+::: hint exr:lag-wedge
+Gọi góc nêm là $\alpha$. Vật chuyển động cùng nêm với vận tốc $(\dot X, 0)$ và dọc mặt nghiêng với vận tốc $\dot s(\cos\alpha, -\sin\alpha)$. Cộng hai vận tốc rồi bình phương tổng để có $K$ của vật. Với câu (c), hãy để ý rằng $X$ không có mặt trong $\mathcal{L}$.
 :::
 
 ::: solution exr:lag-wedge

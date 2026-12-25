@@ -3098,6 +3098,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'the difference of the phase shifts of total internal reflection'
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the difference $\theta_1 - \theta_2$ of the angles of a double pendulum'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -4349,6 +4352,10 @@ symbols:
     meaning: the coupling frequency
     concept: avoided-crossing
     volume: M2
+    local:
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the rate $\sqrt{g/R}$ above which the bottom of the hoop is unstable'
   - latex: '\mathbf{a}'
     macro: '\mathbf{a}'
     meaning: the acceleration
@@ -9161,6 +9168,19 @@ symbols:
     macro: 'Q_j'
     meaning: 'the generalized force of the coordinate $q_j$'
     concept: generalized-force
+    volume: M3
+  # M3 Analytical Mechanics, chapter 2
+  - latex: 'p_x'
+    macro: 'p_x'
+    meaning: 'the conserved quantity $\partial\mathcal{L}/\partial\dot x$ of the sliding support'
+    volume: M3
+  - latex: 'U_\mathrm{eff}'
+    macro: 'U_\mathrm{eff}'
+    meaning: 'the effective potential of a bead on a turning hoop'
+    volume: M3
+  - latex: '\theta_\mathrm{b}'
+    macro: '\theta_\mathrm{b}'
+    meaning: 'the angle of the tilted place of rest on the turning hoop'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

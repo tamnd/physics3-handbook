@@ -70,12 +70,20 @@ title: Solutions
 (c) \qty{0.398}{m}; bounces at \qty{10.0}{rad/s}, swings at \qty{4.96}{rad/s}.
 :::
 
+::: hint exr:lag-spring-pendulum
+Write the position of the bob as $r(\sin\theta, -\cos\theta)$ and differentiate it. The bob moves at $\dot r$ along the spring and at $r\dot\theta$ across it, at right angles, so $v^2 = \dot r^2 + r^2\dot\theta^2$. Its height is $-r\cos\theta$, and the spring stores $\tfrac12 k(r - l_0)^2$.
+:::
+
 ::: solution exr:lag-spring-pendulum
 (a) The bob is at $r(\sin\theta, -\cos\theta)$, so $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2) - \tfrac12 k(r - l_0)^2 + mgr\cos\theta$. (b) For $r$: $m\ddot r - mr\dot\theta^2 + k(r - l_0) - mg\cos\theta = 0$. For $\theta$: $\frac{\mathrm{d}}{\mathrm{d}t}(mr^2\dot\theta) + mgr\sin\theta = 0$, or $r\ddot\theta + 2\dot r\dot\theta + g\sin\theta = 0$. (c) At rest, $k(r - l_0) = mg$, so $r = l_0 + mg/k = \qty{0.398}{m}$. Small bounces with $\theta = 0$ have $\omega = \sqrt{k/m} = \qty{10.0}{rad/s}$. Small swings at this length have $\omega = \sqrt{g/r} = \qty{4.96}{rad/s}$. (d) An infinitely stiff spring keeps $r = l_0$, $\dot r = 0$, and the $\theta$ equation becomes the pendulum, @eq:sho-pendulum. The first equation then gives the tension $k(r - l_0) = mg\cos\theta + ml_0\dot\theta^2$.
 :::
 
 ::: answer exr:lag-cylinder-pipe
 (c) $\omega = \qty{6.60}{rad/s}$ and the period is \qty{0.952}{s}. The sliding bead has \qty{8.09}{rad/s} and \qty{0.777}{s}.
+:::
+
+::: hint exr:lag-cylinder-pipe
+Rolling without slipping means that the point of contact is at rest. So the speed $(R - r)\dot\theta$ of the axis equals $r$ times the rate of spin. For (b), add the kinetic energy of the axis and the kinetic energy of the spin, with $I = \tfrac12 mr^2$.
 :::
 
 ::: solution exr:lag-cylinder-pipe
@@ -86,12 +94,20 @@ title: Solutions
 (c) $\Omega = \sqrt{g/a} = \qty{4.43}{rad/s}$.
 :::
 
+::: hint exr:lag-turning-parabola
+Take the speed along the wire from @ex:lag-parabola, $\dot x\sqrt{1 + x^2/a^2}$. The turning adds the speed $\Omega x$ round the axis. The two motions are at right angles, so the squares of their speeds add.
+:::
+
 ::: solution exr:lag-turning-parabola
 (a) The bead moves at $\Omega x$ round the axis, as well as along the wire. So $\mathcal{L} = \tfrac12 m(1 + x^2/a^2)\,\dot x^2 + \tfrac12 m\Omega^2x^2 - mgx^2/(2a)$. (b) The two terms with no $\dot x$ give $U_\mathrm{eff} = \tfrac12 m(g/a - \Omega^2)\,x^2$. This has a minimum at the bottom when $\Omega^2 < g/a$. (c) At $\Omega^2 = g/a$, $U_\mathrm{eff}$ is zero everywhere, and the bead can rest at any $x$. In the turning frame the bead feels its weight $mg$ down and the centrifugal force $m\Omega^2x$ outward. The wire has the slope $x/a$ at $x$. The two forces have equal parts along the wire when $m\Omega^2x = mg\,x/a$, which holds for every $x$ at this rate. Water in a bucket that turns has a surface of this shape, for the same reason.
 :::
 
 ::: answer exr:lag-wedge
 (b) $\ddot s = \qty{6.04}{m/s^2}$ down the slope, and $\ddot X = \qty{-1.31}{m/s^2}$: the wedge moves back.
+:::
+
+::: hint exr:lag-wedge
+Call the angle $\alpha$. The block moves with the wedge at $(\dot X, 0)$ and along the slope at $\dot s(\cos\alpha, -\sin\alpha)$. Add the two and square the sum for its $K$. For (c), note that $X$ is missing from $\mathcal{L}$.
 :::
 
 ::: solution exr:lag-wedge

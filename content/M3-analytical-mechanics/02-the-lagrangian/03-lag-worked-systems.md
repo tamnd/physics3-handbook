@@ -70,12 +70,7 @@ $$
 \mathcal{L} = \tfrac23 ml^2\dot\theta_1^2 + \tfrac16 ml^2\dot\theta_2^2 + \tfrac12 ml^2\cos(\theta_1 - \theta_2)\,\dot\theta_1\dot\theta_2 + \tfrac32 mgl\cos\theta_1 + \tfrac12 mgl\cos\theta_2 .
 $$ {#eq:lag-rulers-lagrangian}
 Write $\Delta = \theta_1 - \theta_2$. Then $\partial\mathcal{L}/\partial\dot\theta_1 = \tfrac43 ml^2\dot\theta_1 + \tfrac12 ml^2\cos\Delta\,\dot\theta_2$. Its time derivative holds $\ddot\theta_1$, $\ddot\theta_2$ and a term $-\tfrac12 ml^2\sin\Delta\,(\dot\theta_1 - \dot\theta_2)\,\dot\theta_2$. The derivative $\partial\mathcal{L}/\partial\theta_1$ is $-\tfrac12 ml^2\sin\Delta\,\dot\theta_1\dot\theta_2 - \tfrac32 mgl\sin\theta_1$. The terms in $\dot\theta_1\dot\theta_2$ cancel. Do the same for $\theta_2$, and multiply both equations by $6/(ml^2)$:
-$$
-\begin{aligned}
-8\ddot\theta_1 + 3\cos\Delta\,\ddot\theta_2 + 3\sin\Delta\,\dot\theta_2^2 + 9\,\frac{g}{l}\sin\theta_1 &= 0 , \\
-3\cos\Delta\,\ddot\theta_1 + 2\ddot\theta_2 - 3\sin\Delta\,\dot\theta_1^2 + 3\,\frac{g}{l}\sin\theta_2 &= 0 .
-\end{aligned}
-$$ {#eq:lag-rulers}
+$$ \begin{aligned} 8\ddot\theta_1 + 3\cos\Delta\,\ddot\theta_2 + 3\sin\Delta\,\dot\theta_2^2 + 9\,\frac{g}{l}\sin\theta_1 &= 0 , \\ 3\cos\Delta\,\ddot\theta_1 + 2\ddot\theta_2 - 3\sin\Delta\,\dot\theta_1^2 + 3\,\frac{g}{l}\sin\theta_2 &= 0 . \end{aligned} $$ {#eq:lag-rulers}
 
 *Check.* Each term has the unit $\mathrm{s^{-2}}$. Weld the bolt, so that $\theta_1 = \theta_2 = \theta$ and $\Delta = 0$. Then $\mathcal{L}$ becomes $\tfrac43 ml^2\dot\theta^2 + 2mgl\cos\theta$, the Lagrangian of one ruler of mass $2m$ and length $2l$, by @ex:lag-ruler.
 :::
