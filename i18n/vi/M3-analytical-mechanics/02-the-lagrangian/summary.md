@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/02-the-lagrangian/summary.md
-source_hash: "2b7dc900"
+source_hash: "49794855"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,6 +18,12 @@ reviewed_by: ""
 - Ở góc lớn, hai lần chạy con lắc kép bắt đầu cách nhau một độ tách xa nhau trong vòng ba giây, dù các phương trình là chính xác và năng lượng được bảo toàn.
 - Với hạt cườm trên vòng quay với tốc độ $\Omega$, hàm Lagrange trong hệ quy chiếu mặt đất cho thế năng hiệu dụng $U_\mathrm{eff} = -mgR\cos\theta - \tfrac12 mR^2\Omega^2\sin^2\theta$, mà số hạng thứ hai là thế năng li tâm. Các cực tiểu của nó là những vị trí cân bằng bền, và độ cong của nó cho tần số dao động nhỏ.
 - Trên $\Omega_\mathrm{c} = \sqrt{g/R}$, đáy vòng không bền, và hạt cườm nằm yên ở $\cos\theta_\mathrm{b} = g/(R\Omega^2)$ với $\omega = \Omega\sin\theta_\mathrm{b}$. Bộ điều tốc li tâm làm việc trên nhánh này.
+- Để tìm một lực liên kết, hãy giữ lại tọa độ mà liên kết cố định và thêm $\lambda\,\partial f/\partial q_j$ vào vế phải của phương trình Lagrange. Nhân tử Lagrange $\lambda$ được tìm cùng với chuyển động và cho phản lực.
+- Trên một vòng cố định, hạt cườm được thả từ đỉnh chịu phản lực $mg(2 + 3\cos\theta)$ hướng vào tâm, đúng kết quả của các định luật Newton. Một hòn bi lăn trên mái vòm rời nó ở $54{,}0^\circ$ tính từ đỉnh, muộn hơn khối băng trượt ở $48{,}2^\circ$.
+- Lực căng của con lắc được thả ở $\theta_0$ là $T = mg(3\cos\theta - 2\cos\theta_0)$, tức \qty{1010}{N} ở đáy với một người nặng \qty{60}{kg} được thả ở $50^\circ$.
+- Các lực tác dụng không có thế năng ở lại vế phải dưới dạng $Q_j'$. Lực cản tăng theo tốc độ đến từ hàm tiêu tán Rayleigh $\mathcal{F} = \tfrac12\sum_i b_i\dot r_i^2$, hàm này thêm $\partial\mathcal{F}/\partial\dot q_j$ vào vế trái.
+- Với liên kết cố định, lực cản lấy đi năng lượng với tốc độ $\mathrm{d}E/\mathrm{d}t = -2\mathcal{F}$. Ma sát ở chốt của hai thước dập tắt mode nhanh nhanh hơn mode chậm khoảng 250 lần.
+- Con lắc kép bằng hai thước trong bài thực hành cần đưa các lỗ và khối lượng của khớp vào mô hình. Khi có chúng, các chu kì \qty{1.220}{s} và \qty{0.575}{s} của mô hình khớp với số đọc mô phỏng tới dưới một phần trăm.
 
 ## Kí hiệu
 
@@ -29,3 +35,9 @@ reviewed_by: ""
 | $U_\mathrm{eff}$ | thế năng hiệu dụng của hạt cườm trên vòng quay | @sec:lag-turning-hoop |
 | $\Omega_\mathrm{c}$ | tốc độ quay $\sqrt{g/R}$ mà trên đó đáy vòng không bền | @sec:lag-turning-hoop |
 | $\theta_\mathrm{b}$ | góc của vị trí cân bằng lệch trên vòng quay | @sec:lag-turning-hoop |
+| $\lambda$ | nhân tử Lagrange của một liên kết $f = 0$ | @sec:lag-multipliers |
+| $\mathcal{F}$ | hàm tiêu tán Rayleigh, một công suất | @sec:lag-other-forces |
+| $Q_j'$ | lực suy rộng của các lực tác dụng không có thế năng | @sec:lag-other-forces |
+| $\Gamma$ | tốc độ mà một mode chuẩn mất năng lượng | @sec:lag-other-forces |
+| $d$ | khoảng cách giữa hai lỗ của một thước trong bài thực hành | @sec:lag-double-pendulum-lab |
+| $m_\mathrm{j}$ | khối lượng của bu lông, các đai ốc, ống đệm và ổ bi ở khớp | @sec:lag-double-pendulum-lab |

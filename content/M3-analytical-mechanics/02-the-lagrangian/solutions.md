@@ -213,7 +213,7 @@ $$ 2\ddot\theta_1 + \cos\Delta\,\ddot\theta_2 + \sin\Delta\,\dot\theta_2^2 + 2\,
 :::
 
 ::: solution exr:lag-atwood-tension
-(a) With $U = -m_1 g d_1 - m_2 g d_2$, $\mathcal{L} = \tfrac12 m_1\dot d_1^2 + \tfrac12 m_2\dot d_2^2 + m_1 g d_1 + m_2 g d_2$. Since $\partial f/\partial d_1 = \partial f/\partial d_2 = 1$, the equations are $m_1\ddot d_1 - m_1 g = \lambda$ and $m_2\ddot d_2 - m_2 g = \lambda$. (b) The constraint gives $\ddot d_2 = -\ddot d_1$. Subtract the two equations: $(m_1 + m_2)\,\ddot d_1 = (m_1 - m_2)\,g$, the result of @sec:lag-recipe. Then $\lambda = m_1(\ddot d_1 - g) = -2m_1m_2 g/(m_1 + m_2)$. (c) The force of the string on the first mass, along $d_1$, is $\lambda\,\partial f/\partial d_1 = \lambda$. It points up, against growing depth, so $\lambda = -T$. For \qty{1.0}{kg} and \qty{1.5}{kg}, $T = 2(1.0)(1.5)\,g/2.5 = \qty{11.8}{N}$, between the two weights \qty{9.81}{N} and \qty{14.7}{N}.
+(a) With $U = -m_1 g d_1 - m_2 g d_2$, $\mathcal{L} = \tfrac12 m_1\dot d_1^2 + \tfrac12 m_2\dot d_2^2 + m_1 g d_1 + m_2 g d_2$. Since $\partial f/\partial d_1 = \partial f/\partial d_2 = 1$, the equations are $m_1\ddot d_1 - m_1 g = \lambda$ and $m_2\ddot d_2 - m_2 g = \lambda$. (b) The constraint gives $\ddot d_2 = -\ddot d_1$. Subtract the two equations: $(m_1 + m_2)\,\ddot d_1 = (m_1 - m_2)\,g$, the result of @sec:lag-recipe. Then $\lambda = m_1(\ddot d_1 - g) = -2m_1m_2 g/(m_1 + m_2)$. (c) The force of the string on the first mass, along $d_1$, is $\lambda\,\partial f/\partial d_1 = \lambda$. It points up, against growing depth, so $\lambda = -T$. For \qty{1.0}{kg} and \qty{1.5}{kg}, $T = 2(1.0)(1.5)\,g/2.5 = \qty{11.8}{N}$, between the two weights $m_1 g$ and $m_2 g$.
 :::
 
 ::: answer exr:lag-turning-push

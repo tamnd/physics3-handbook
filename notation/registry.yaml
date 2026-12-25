@@ -9199,7 +9199,7 @@ symbols:
     volume: M3
   - latex: 'm_\mathrm{j}'
     macro: 'm_\mathrm{j}'
-    meaning: 'the mass of the bolt, nut and bearing at the joint'
+    meaning: 'the mass of the bolt, nuts, spacer and bearing at the joint'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

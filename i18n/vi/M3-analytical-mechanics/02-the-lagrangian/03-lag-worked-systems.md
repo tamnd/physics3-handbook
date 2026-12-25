@@ -1,7 +1,7 @@
 ---
 title: Những hệ mà Newton làm cho dài dòng
 source: content/M3-analytical-mechanics/02-the-lagrangian/03-lag-worked-systems.md
-source_hash: "5528ce84"
+source_hash: "ce484c70"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -90,11 +90,11 @@ Với dao động nhỏ, $\cos\Delta \approx 1$, $\sin\theta \approx \theta$, v�
 
 *Lời giải.* Ở bậc một, @eq:lag-rulers có dạng
 $$ \begin{pmatrix} 8 & 3 \\ 3 & 2 \end{pmatrix}\begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} + \frac{g}{l}\begin{pmatrix} 9 & 0 \\ 0 & 3 \end{pmatrix}\begin{pmatrix} \theta_1 \\ \theta_2 \end{pmatrix} = 0 . $$
-Thử $\theta_j = A_j\cos\omega t$, và viết $\omega^2 = \lambda g/l$. Điều kiện @eq:cpl-det trở thành
-$$ (9 - 8\lambda)(3 - 2\lambda) - 9\lambda^2 = 7\lambda^2 - 42\lambda + 27 = 0 , $$
-với các nghiệm $\lambda = 3 \mp 6/\sqrt7$, tức $0{,}732$ và $5{,}268$. Với $\sqrt{g/l} = \qty{5.72}{rad/s}$, hai mode có
+Thử $\theta_j = A_j\cos\omega t$, và viết $\omega^2 = \beta g/l$. Điều kiện @eq:cpl-det trở thành
+$$ (9 - 8\beta)(3 - 2\beta) - 9\beta^2 = 7\beta^2 - 42\beta + 27 = 0 , $$
+với các nghiệm $\beta = 3 \mp 6/\sqrt7$, tức $0{,}732$ và $5{,}268$. Với $\sqrt{g/l} = \qty{5.72}{rad/s}$, hai mode có
 $$ \omega_1 = \qty{4.89}{rad/s} , \qquad \omega_2 = \qty{13.1}{rad/s} , $$
-các chu kì là $\qty{1.28}{s}$ và $\qty{0.479}{s}$. Hàng thứ hai cho dạng mode, $A_2/A_1 = 3\lambda/(3 - 2\lambda)$: $1{,}43$ ở mode chậm và $-2{,}10$ ở mode nhanh.
+các chu kì là $\qty{1.28}{s}$ và $\qty{0.479}{s}$. Hàng thứ hai cho dạng mode, $A_2/A_1 = 3\beta/(3 - 2\beta)$: $1{,}43$ ở mode chậm và $-2{,}10$ ở mode nhanh.
 
 *Kiểm tra.* Một con lắc kép bị hàn cứng là một thước dài $2l$, với $\omega^2 = 3g/(4l)$ theo @ex:lag-ruler, tức $\qty{4.95}{rad/s}$. Mode chậm gần với nó, với hai thước quay cùng chiều và thước dưới quay hơn một chút. Một chốt tự do cho hệ thêm một cách chuyển động, và mode chậm dùng nó để dao động chậm hơn thước hàn cứng một chút.
 :::
@@ -124,9 +124,11 @@ Một giới hạn làm kết quả này đáng tin. Nếu thước trên không
 
 Ở góc lớn, @eq:lag-rulers không có nghiệm dưới dạng công thức, nhưng máy tính giải nó trong chớp mắt. @fig:lag-parting cho thấy hai lần chạy bắt đầu với cả hai thước nằm ngang bằng đinh, đứng yên. Ở lần thứ nhất, thước dưới bắt đầu ở $90^\circ$; ở lần thứ hai, ở $91^\circ$. Trong giây đầu tiên hai đường cong trùng lên nhau. Đến $\qty{2.6}{s}$ chúng chênh nhau hơn $30^\circ$, và sau đó chúng không còn gì chung.
 
-::: figure fig:lag-parting {fig=m3-02-parting width=0.85}
+::: figure fig:lag-parting {fig=m3-02-parting interactive=lag-double-pendulum width=0.85}
 Góc $\theta_2$ của thước dưới theo thời gian, từ @eq:lag-rulers với $l = \qty{0.30}{m}$, cho hai lần bắt đầu từ đứng yên: $\theta_1 = \theta_2 = 90^\circ$ (đường liền), và $\theta_1 = 90^\circ$, $\theta_2 = 91^\circ$ (nét đứt). Hai lần chạy tách nhau sau khoảng hai giây, và ở lần chạy thứ hai thước dưới vượt qua đỉnh lúc \qty{4.3}{s}.
 :::
+
+Trong phiên bản chuyển động của @fig:lag-parting, các thanh trượt đặt hai góc lúc bắt đầu và thời gian. Một bóng mờ màu xám bắt đầu lệch $0{,}1^circ$ ở thước dưới, và hình cho biết hai lần chạy đã trôi xa nhau bao nhiêu. Từ góc nhỏ, bóng mờ bám theo các thước; từ góc lớn, nó rời khỏi chúng trong vài giây.
 
 Các phương trình là chính xác và điểm xuất phát chỉ khác nhau một độ. Lần chạy không làm mất năng lượng: $K + U$ tính được thay đổi ít hơn một phần tỉ của $mgl$. Sự tách nhau đến từ chính chuyển động, vốn khuếch đại những khác biệt nhỏ ở điểm xuất phát. Đây là hỗn loạn, và đó là lí do bài thí nghiệm của chương này chỉ so sánh giây đầu tiên của một dao động lớn với các phương trình. Hàm Lagrange cho ngay các phương trình đúng. Còn nghiệm của chúng làm gì thì vẫn có thể khó.
 

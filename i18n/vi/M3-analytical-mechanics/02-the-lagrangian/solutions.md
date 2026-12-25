@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/02-the-lagrangian/solutions.md
-source_hash: "c3758260"
+source_hash: "b9f06b1f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -42,6 +42,26 @@ reviewed_by: ""
 2. $\cos\theta$ và $\sin^2\theta$ không đổi khi $\theta$ đổi dấu. Hai vị trí lệch là ảnh gương của nhau, sâu như nhau, và điều kiện ban đầu quyết định hạt cườm vào vị trí nào.
 3. $\cos\theta_\mathrm{b} = 0{,}5$ cần $\Omega^2 = 2g/R$, nên $\Omega = \qty{11.4}{rad/s}$.
 4. Không. Ở $180^\circ$, $U_\mathrm{eff}'' = -mgR - mR^2\Omega^2$, âm ở mọi tốc độ quay.
+:::
+
+::: answer chk:lag-multipliers
+1. Bây giờ $\partial f/\partial r = 2r = 2R$, nên nhân tử mới là $\lambda/(2R)$. Phản lực bằng nhân tử nhân với $\partial f/\partial r$, tức lại là $\lambda$: cùng một phản lực.
+2. Ở điểm thấp nhất $T = mg(3 - 2\cos 30^\circ) = 1{,}27\,mg = \qty{6.22}{N}$. Ở điểm quay lại $\dot\theta = 0$, nên $T = mg\cos 30^\circ = \qty{4.25}{N}$.
+3. Lực ma sát nhiều nhất bằng $\mu_\mathrm{s}$ lần phản lực $\lambda$. Phản lực giảm về không ở $54{,}0^\circ$, trong khi lực ma sát cần có lại tăng. Trước khi phản lực về không, lực ma sát cần có lớn hơn $\mu_\mathrm{s}\lambda$ với mọi $\mu_\mathrm{s}$.
+4. Dây không đẩy theo chiều nào. Trong khoảnh khắc đó hạt cườm chuyển động như thể nó tự do, với trọng lực là lực duy nhất tác dụng lên nó.
+:::
+
+::: answer chk:lag-other-forces
+1. $b_i$ có đơn vị $\mathrm{kg/s}$ và $\dot r_i^2$ có đơn vị $\mathrm{m^2/s^2}$. Tích của chúng là $\mathrm{kg\,m^2/s^3}$, một jun trên giây, tức một oát.
+2. $\gamma = b/m = \qty{0.050}{s^{-1}}$. Với $\omega_0 = \sqrt{g/l} = \qty{3.50}{rad/s}$, $Q = \omega_0/\gamma = 70$.
+3. Chốt chỉ cọ xát khi thước này quay so với thước kia, với tốc độ $\dot\theta_2 - \dot\theta_1$. Nếu hai thước dao động cùng nhau như một thanh thẳng, không có gì trượt trong chốt và không có gì mất đi ở đó.
+4. Không. Mômen lực là lực liên kết của $\phi = \Omega t$, một liên kết chuyển động. Nó đưa năng lượng vào hạt cườm rồi lấy lại, như @exr:lag-motor-torque cho thấy, nên $K + U$ của hạt cườm không phải là hằng số.
+:::
+
+::: answer chk:lag-lab
+1. Một góc đến từ tỉ số của hai hiệu tọa độ, nên tỉ lệ xích triệt tiêu. Một chu kì là số khung hình chia cho tốc độ khung hình, và một tốc độ sai làm mọi chu kì thay đổi theo cùng một tỉ lệ.
+2. Chu kì nhanh, tăng từ \qty{0.575}{s} lên \qty{0.585}{s}, tức \qty{1.7}{\%}. Chu kì chậm giảm \qty{0.3}{\%}, còn \qty{1.216}{s}. Trong mode nhanh, khớp dao động xa gần bằng đầu dưới, nên khối lượng của nó chiếm phần lớn hơn trong chuyển động.
+3. Trong $\theta_2$, mode chậm có trọng số $1{,}59$ cho mỗi đơn vị của $\theta_1$, và mode nhanh $2{,}52$. Trong $\theta_2 - \theta_1$ các trọng số là $0{,}59$ và $3{,}52$. Một phần sót lại nhỏ của mode chậm làm nhiễu việc đo thời gian ít hơn khoảng bốn lần.
 :::
 
 ## Bài tập
@@ -141,7 +161,7 @@ $$ (m_1 + m_2 + m_3)\,\ddot x + (m_3 - m_2)\,\ddot y = (m_1 - m_2 - m_3)\,g , \q
 ::: solution exr:lag-point-double
 (a) Với khối lượng và chiều dài bằng nhau, $\mathcal{L} = mL^2\dot\theta_1^2 + \tfrac12 mL^2\dot\theta_2^2 + mL^2\cos(\theta_1 - \theta_2)\,\dot\theta_1\dot\theta_2 + 2mgL\cos\theta_1 + mgL\cos\theta_2$. (b) Làm giống như @ex:lag-rulers, sau khi chia cho $mL^2$:
 $$ 2\ddot\theta_1 + \cos\Delta\,\ddot\theta_2 + \sin\Delta\,\dot\theta_2^2 + 2\,\frac{g}{L}\sin\theta_1 = 0 , \qquad \cos\Delta\,\ddot\theta_1 + \ddot\theta_2 - \sin\Delta\,\dot\theta_1^2 + \frac{g}{L}\sin\theta_2 = 0 . $$
-(c) Ở bậc một, ma trận khối lượng là $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ và ma trận độ cứng là $(g/L)\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$. Với $\omega^2 = \lambda g/L$, @eq:cpl-det cho $2(1 - \lambda)^2 - \lambda^2 = 0$, nên $\lambda = 2 \mp \sqrt2$, và $\omega = 0{,}765$ và $1{,}848$ lần $\sqrt{g/L}$, như trong @eq:cpl-double-pendulum.
+(c) Ở bậc một, ma trận khối lượng là $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ và ma trận độ cứng là $(g/L)\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$. Với $\omega^2 = \beta g/L$, @eq:cpl-det cho $2(1 - \beta)^2 - \beta^2 = 0$, nên $\beta = 2 \mp \sqrt2$, và $\omega = 0{,}765$ và $1{,}848$ lần $\sqrt{g/L}$, như trong @eq:cpl-double-pendulum.
 :::
 
 ::: answer exr:lag-crane
@@ -174,4 +194,112 @@ $$ 2\ddot\theta_1 + \cos\Delta\,\ddot\theta_2 + \sin\Delta\,\dot\theta_2^2 + 2\,
 
 ::: solution exr:lag-governor
 (a) Quả cầu ở dưới trục quay một đoạn $R\cos\theta_\mathrm{b}$, và một đoạn $R$ khi ở vị trí thấp nhất. Vậy $h = R - R\cos\theta_\mathrm{b} = R - g/\Omega^2$. (b) $\mathrm{d}h/\mathrm{d}\Omega = 2g/\Omega^3$. Ở $1{,}2\,\Omega_\mathrm{c} = \qty{9.70}{rad/s}$ giá trị này là \qty{0.021}{m} trên mỗi $\mathrm{rad/s}$, và ở $2\,\Omega_\mathrm{c} = \qty{16.2}{rad/s}$ nó là \qty{0.0046}{m} trên mỗi $\mathrm{rad/s}$. (c) Ở $1{,}2\,\Omega_\mathrm{c}$, vòng trượt dịch chuyển xa gấp khoảng năm lần với cùng một thay đổi tốc độ, nên van đáp ứng một thay đổi nhỏ hơn. Nhưng ở đó $\omega = \Omega\sin\theta_\mathrm{b} = \qty{6.98}{rad/s}$, so với \qty{15.7}{rad/s} ở $2\,\Omega_\mathrm{c}$. Các quả cầu mất nhiều thời gian hơn để đạt độ cao mới.
+:::
+
+::: answer exr:lag-can-dome
+(c) Ở $\cos\theta = 4/7$, $\theta = 55{,}2^\circ$: muộn hơn khối băng ($48{,}2^\circ$) và hòn bi ($54{,}0^\circ$).
+:::
+
+::: solution exr:lag-can-dome
+(a) Đặt $\rho = R + a$, với $R$ là bán kính khúc gỗ và $a$ là bán kính lon. Lăn làm lon quay với tốc độ góc $\rho\dot\theta/a$, và một hình trụ đặc có $I = \tfrac12 ma^2$. Động năng quay của nó là $\tfrac14 m\rho^2\dot\theta^2$, viết với $\rho$ cố định. Vậy $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2) + \tfrac14 m\rho^2\dot\theta^2 - mgr\cos\theta$. (b) Phương trình cho $r$, tại $r = \rho$, cho $\lambda = mg\cos\theta - m\rho\dot\theta^2$. Năng lượng cho $\tfrac34 m\rho^2\dot\theta^2 = mg\rho(1 - \cos\theta)$, nên $m\rho\dot\theta^2 = \tfrac43 mg(1 - \cos\theta)$. Khi đó $\lambda = mg(7\cos\theta - 4)/3$. (c) Phản lực bằng không ở $\cos\theta = 4/7$. Lon dồn một phần ba năng lượng vào chuyển động quay, hòn bi hai phần bảy, khối băng không chút nào. Năng lượng dồn vào chuyển động quay càng nhiều, vật đi càng chậm ở mỗi góc, và khúc gỗ thả nó ra càng muộn.
+:::
+
+::: answer exr:lag-swing-tension
+(a) Tổng cộng \qty{288}{N}, mỗi sợi xích \qty{144}{N}. (b) Ở $\cos\theta = -1/3$, $\theta = 109{,}5^\circ$.
+:::
+
+::: solution exr:lag-swing-tension
+(a) Theo @eq:lag-tension ở điểm thấp nhất, $T = mg(3 - 2\cos 40^\circ) = 1{,}47\,mg = \qty{288}{N}$, chia đều cho hai sợi xích. Chiều dài của xích không quan trọng. (b) Với $\cos\theta_0 = \cos 120^\circ = -\tfrac12$, lực căng là $T = mg(3\cos\theta + 1)$. Nó giảm về không ở $\cos\theta = -\tfrac13$, tức cao hơn thanh treo $19{,}5^\circ$. Từ đó em bé chuyển động như một vật bị ném, và xích giật căng trở lại sau đó.
+:::
+
+::: answer exr:lag-atwood-tension
+(b) $\ddot d_1 = g(m_1 - m_2)/(m_1 + m_2)$ và $\lambda = -2m_1m_2 g/(m_1 + m_2)$. (c) \qty{11.8}{N}.
+:::
+
+::: solution exr:lag-atwood-tension
+(a) Với $U = -m_1 g d_1 - m_2 g d_2$, $\mathcal{L} = \tfrac12 m_1\dot d_1^2 + \tfrac12 m_2\dot d_2^2 + m_1 g d_1 + m_2 g d_2$. Vì $\partial f/\partial d_1 = \partial f/\partial d_2 = 1$, các phương trình là $m_1\ddot d_1 - m_1 g = \lambda$ và $m_2\ddot d_2 - m_2 g = \lambda$. (b) Liên kết cho $\ddot d_2 = -\ddot d_1$. Trừ hai phương trình: $(m_1 + m_2)\,\ddot d_1 = (m_1 - m_2)\,g$, kết quả của @sec:lag-recipe. Khi đó $\lambda = m_1(\ddot d_1 - g) = -2m_1m_2 g/(m_1 + m_2)$. (c) Lực của dây lên vật thứ nhất, dọc theo $d_1$, là $\lambda\,\partial f/\partial d_1 = \lambda$. Nó hướng lên, ngược chiều độ sâu tăng, nên $\lambda = -T$. Với \qty{1.0}{kg} và \qty{1.5}{kg}, $T = 2(1{,}0)(1{,}5)\,g/2{,}5 = \qty{11.8}{N}$, nằm giữa hai trọng lượng $m_1 g$ và $m_2 g$.
+:::
+
+::: answer exr:lag-turning-push
+(a) $\lambda = -mR\dot\theta^2 - mR\Omega^2\sin^2\theta - mg\cos\theta$. (c) $5{,}125\,mg$ ở $\cos\theta = 0{,}75$, $\theta = 41{,}4^\circ$.
+:::
+
+::: hint exr:lag-turning-push
+Tốc độ quanh trục thêm $\tfrac12 mr^2\Omega^2\sin^2\theta$ vào $K$, nên phương trình cho $r$ có thêm một số hạng. Lấy $R\dot\theta^2$ từ hằng số chuyển động, với giá trị của hằng số tính ở đỉnh, nơi hạt cườm đứng yên.
+:::
+
+::: solution exr:lag-turning-push
+(a) Khi giữ lại $r$, $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2 + r^2\Omega^2\sin^2\theta) + mgr\cos\theta$. Phương trình cho $r$ tại $r = R$ cho $\lambda$ ở trên, và phản lực hướng vào tâm là $-\lambda$. (b) Khi thả ở đỉnh, hằng số của @sec:lag-turning-hoop là $mgR$. Vậy $\tfrac12 mR^2\dot\theta^2 = mgR(1 + \cos\theta) + \tfrac12 mR^2\Omega^2\sin^2\theta$, cho $mR\dot\theta^2 = 2mg(1 + \cos\theta) + mR\Omega^2\sin^2\theta$. Thay vào $-\lambda$, và viết $R\Omega^2 = g\,(\Omega/\Omega_\mathrm{c})^2$. (c) Với $c = \cos\theta$ và $\Omega = \Omega_\mathrm{c}$, phản lực là $mg(4 + 3c - 2c^2)$. Đạo hàm $3 - 4c$ của nó bằng không ở $c = 0{,}75$, nơi phản lực là $5{,}125\,mg$. Trên vòng đứng yên, phản lực lớn nhất, $5\,mg$, nằm ở đáy.
+:::
+
+::: answer exr:lag-motor-torque
+(d) Dương khi $\theta < 90^\circ$: vòng đẩy hạt cườm về phía trước, và động cơ sinh công.
+:::
+
+::: hint exr:lag-motor-torque
+Tốc độ quanh trục là $R\sin\theta\,\dot\phi$. Liên kết có $\partial f/\partial\phi = 1$, nên $\lambda$ là tốc độ biến thiên của $\partial\mathcal{L}/\partial\dot\phi$.
+:::
+
+::: solution exr:lag-motor-torque
+(a) $\mathcal{L} = \tfrac12 mR^2(\dot\theta^2 + \sin^2\theta\,\dot\phi^2) + mgR\cos\theta$, và $\partial f/\partial\phi = 1$. Phương trình cho $\phi$ là $\frac{\mathrm{d}}{\mathrm{d}t}(mR^2\sin^2\theta\,\dot\phi) = \lambda$. Với $\dot\phi = \Omega$ phương trình này cho $\lambda = 2mR^2\Omega\sin\theta\cos\theta\,\dot\theta$. (b) $mR^2\sin^2\theta\,\dot\phi$ là mômen động lượng của hạt cườm đối với trục. Tốc độ biến thiên của nó là mômen lực đối với trục, và chỉ vòng mới có thể tạo ra nó. (c) $E = K + U = C + mR^2\Omega^2\sin^2\theta$, trong đó $C$ là hằng số của @sec:lag-turning-hoop. Vậy $\mathrm{d}E/\mathrm{d}t = 2mR^2\Omega^2\sin\theta\cos\theta\,\dot\theta = \lambda\Omega$, công suất của mômen lực. (d) Khi đi lên từ đáy, $\dot\theta > 0$ và $\sin\theta\cos\theta > 0$ bên dưới mặt bên, nên $\lambda > 0$. Một hạt cườm đi ra xa trục cần nhiều mômen động lượng hơn, và động cơ cung cấp nó.
+:::
+
+::: answer exr:lag-rim-friction
+(a) $\lambda = -mR\dot\theta^2$, nên lực đẩy là $mR\dot\theta^2$. (c) $e^{-0{,}2\pi} = 0{,}53$.
+:::
+
+::: hint exr:lag-rim-friction
+Lực ma sát tác dụng dọc theo vành, ngược chiều chuyển động. Lực suy rộng của nó theo $\theta$ là lực ma sát nhân với $R$, với dấu trừ. Với (b), viết $\ddot\theta = \dot\theta\,\mathrm{d}\dot\theta/\mathrm{d}\theta$.
+:::
+
+::: solution exr:lag-rim-friction
+(a) $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2)$, không có trọng lực trong mặt phẳng của bàn. Phương trình cho $r$ tại $r = R$ cho $\lambda = -mR\dot\theta^2$, nên vành đẩy vào trong với $N = mR\dot\theta^2$. (b) Lực ma sát $\mu_\mathrm{k}N$ tác dụng dọc theo vành, ngược chiều chuyển động, nên $Q_\theta' = -\mu_\mathrm{k}NR = -\mu_\mathrm{k}mR^2\dot\theta^2$. Phương trình cho $\theta$ là $mR^2\ddot\theta = -\mu_\mathrm{k}mR^2\dot\theta^2$. Viết $\ddot\theta = \dot\theta\,\mathrm{d}\dot\theta/\mathrm{d}\theta$: khi đó $\mathrm{d}\dot\theta/\mathrm{d}\theta = -\mu_\mathrm{k}\dot\theta$, và $\dot\theta = \omega_0 e^{-\mu_\mathrm{k}\theta}$. (c) Một vòng là $\theta = 2\pi$, nên hệ số là $e^{-0{,}2\pi} = 0{,}53$. Một đĩa nhanh hơn bị đẩy mạnh hơn và bị cọ xát mạnh hơn, cả hai theo $v^2/R$. Vậy phần tốc độ mất đi sau mỗi vòng như nhau ở mọi tốc độ và trên mọi vành.
+:::
+
+::: answer exr:lag-sliding-drag
+(b) $\mathrm{d}p_x/\mathrm{d}t = -b\dot x$. (c) $\mathrm{d}E/\mathrm{d}t = -b\dot x^2$.
+:::
+
+::: solution exr:lag-sliding-drag
+(a) $\mathcal{F} = \tfrac12 b\dot x^2$, nên $\partial\mathcal{F}/\partial\dot x = b\dot x$ và $\partial\mathcal{F}/\partial\dot\theta = 0$. Phương trình cho $\theta$ giống như trong @ex:lag-sliding-support. Phương trình cho $x$ trở thành $\frac{\mathrm{d}}{\mathrm{d}t}\bigl[(M + m)\,\dot x + ml\cos\theta\,\dot\theta\bigr] = -b\dot x$. (b) Biểu thức trong ngoặc là $p_x$, và tốc độ biến thiên của nó là $-b\dot x$, ngoại lực của thanh ray. (c) Theo @eq:lag-energy-loss, $\mathrm{d}E/\mathrm{d}t = -2\mathcal{F} = -b\dot x^2$: lực cản nhân với tốc độ của khối vật.
+:::
+
+::: answer exr:lag-shaken-pendulum
+(c) $2{,}0^\circ$, cùng chiều với bàn tay.
+:::
+
+::: hint exr:lag-shaken-pendulum
+Quả nặng ở $(x_\mathrm{s} + l\sin\theta, -l\cos\theta)$. Số hạng $\tfrac12 m\dot x_\mathrm{s}^2$ chỉ phụ thuộc vào $t$, nên nó không có mặt trong phương trình. Với (b), thử $\theta = \Theta\cos\omega t$.
+:::
+
+::: solution exr:lag-shaken-pendulum
+(a) Quả nặng ở $(x_\mathrm{s} + l\sin\theta,\ -l\cos\theta)$, với vận tốc $(\dot x_\mathrm{s} + l\cos\theta\,\dot\theta,\ l\sin\theta\,\dot\theta)$. Vậy $\mathcal{L} = \tfrac12 m(\dot x_\mathrm{s}^2 + 2l\cos\theta\,\dot x_\mathrm{s}\dot\theta + l^2\dot\theta^2) + mgl\cos\theta$. Hai số hạng chứa $\sin\theta\,\dot x_\mathrm{s}\dot\theta$ triệt tiêu nhau, và $ml^2\ddot\theta + ml\cos\theta\,\ddot x_\mathrm{s} + mgl\sin\theta = 0$. Thay $\ddot x_\mathrm{s} = -a\omega^2\cos\omega t$ vào. (b) Ở bậc một, $\ddot\theta + \omega_0^2\theta = (a\omega^2/l)\cos\omega t$ với $\omega_0^2 = g/l$. Thử $\theta = \Theta\cos\omega t$: $\Theta = (a/l)\,\omega^2/(\omega_0^2 - \omega^2)$. (c) $\Theta = 0{,}020 \times 0{,}64/0{,}36 = \qty{0.0356}{rad} = 2{,}0^\circ$. Nó dương, nên quả nặng lệch ra về phía mà bàn tay đi tới. Quả nặng đi được $a + l\Theta = \qty{2.8}{cm}$, so với \qty{1.0}{cm} của bàn tay.
+:::
+
+::: answer exr:lag-bolt-mass
+(c) \qty{5.00}{rad/s} và \qty{10.88}{rad/s}. (d) Mode nhanh, chậm đi \qty{17}{\%}.
+:::
+
+::: hint exr:lag-bolt-mass
+Khớp chuyển động trên một đường tròn bán kính $l$ quanh cây đinh, với tốc độ $l\dot\theta_1$. Động năng và thế năng của nó chỉ phụ thuộc vào $\theta_1$.
+:::
+
+::: solution exr:lag-bolt-mass
+(a) Khớp ở $l(\sin\theta_1, -\cos\theta_1)$ và chuyển động với tốc độ $l\dot\theta_1$. Nó thêm $\tfrac12\mu ml^2\dot\theta_1^2$ vào $K$ và $-\mu mgl\cos\theta_1$ vào $U$. (b) Theo đơn vị $ml^2/6$, số hạng thứ nhất thêm $6\mu$ vào góc trên bên trái của ma trận thứ nhất. Theo đơn vị $mgl/6$, số hạng thứ hai thêm $6\mu$ vào góc trên bên trái của ma trận thứ hai. (c) Với $\mu = 1/2$ và $\omega^2 = \beta g/l$, điều kiện là $(12 - 11\beta)(3 - 2\beta) - 9\beta^2 = 13\beta^2 - 57\beta + 36 = 0$. Vậy $\beta = 0{,}7651$ và $3{,}6195$, và với $g/l = \qty{32.7}{s^{-2}}$, $\omega = \qty{5.00}{rad/s}$ và \qty{10.88}{rad/s}. Các dạng là $\theta_2/\theta_1 = 1{,}56$ và $-2{,}56$. (d) Các thước lí tưởng có \qty{4.89}{rad/s} và \qty{13.1}{rad/s}. Mode chậm nhanh lên \qty{2}{\%}, vì khớp thêm trọng lượng và quán tính gần như theo cùng tỉ lệ. Trong mode nhanh, khớp dao động ngược với thước dưới, nên quán tính thêm vào có tác dụng lớn hơn nhiều so với trọng lượng thêm vào.
+:::
+
+::: answer exr:lag-lab-angles
+(a) $\theta_1 = 20{,}05^\circ$ và $\theta_2 = 49{,}89^\circ$. (b) \qty{0.280}{m} và \qty{0.290}{m}.
+:::
+
+::: solution exr:lag-lab-angles
+(a) $\tan\theta_1 = 0{,}096/0{,}263$ và $\tan\theta_2 = (0{,}318 - 0{,}096)/(0{,}450 - 0{,}263) = 0{,}222/0{,}187$. (b) $OB = \sqrt{0{,}096^2 + 0{,}263^2} = \qty{0.2800}{m}$ và $BE = \sqrt{0{,}222^2 + 0{,}187^2} = \qty{0.2903}{m}$. Chúng khớp với hai lỗ cách nhau \qty{280}{mm} và \qty{290}{mm} từ khớp đến đầu thước dưới. Các dấu nằm đúng chỗ, và camera nhìn thẳng góc vào mặt phẳng dao động.
+:::
+
+::: answer exr:lag-lab-frames
+(a) 293 và 139 khung hình ở 240 khung hình một giây, 37 và 17 ở 30. (b) \qty{3.3}{cm} hay $7^\circ$ ở 240, \qty{27}{cm} hay $53^\circ$ ở 30.
+:::
+
+::: solution exr:lag-lab-frames
+(a) $1{,}221 \times 240 = 293$ và $0{,}579 \times 240 = 139$; ở 30 khung hình một giây, 37 và 17. (b) $8/240$ mét là \qty{3.3}{cm}, và $8/30$ là \qty{27}{cm}. Trên thước dưới, cách khớp \qty{0.29}{m}, chúng ứng với $0{,}11$ và $0{,}92$ radian. (c) Ở 30 khung hình một giây, mode nhanh chỉ được đo thời gian đến vài khung hình trong 17, và trong một dao động lớn thước dưới quay đến $53^\circ$ giữa hai khung hình. Tracker mất dấu, và các khung hình bị nhòe.
 :::

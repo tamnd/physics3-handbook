@@ -1246,7 +1246,7 @@ symbols:
     local: false
   - latex: m_\mathrm{j}
     macro: ""
-    meaning: the mass of the bolt, nut and bearing at the joint
+    meaning: the mass of the bolt, nuts, spacer and bearing at the joint
     concept: ""
     volume: M3
     local: false

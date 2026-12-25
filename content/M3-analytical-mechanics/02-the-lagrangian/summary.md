@@ -36,4 +36,4 @@ title: Summary
 | $Q_j'$ | the generalized force of the applied forces with no potential | @sec:lag-other-forces |
 | $\Gamma$ | the rate at which a normal mode loses its energy | @sec:lag-other-forces |
 | $d$ | the distance between the holes of a lab ruler | @sec:lag-double-pendulum-lab |
-| $m_\mathrm{j}$ | the mass of the bolt, nut and bearing at the joint | @sec:lag-double-pendulum-lab |
+| $m_\mathrm{j}$ | the mass of the bolt, nuts, spacer and bearing at the joint | @sec:lag-double-pendulum-lab |

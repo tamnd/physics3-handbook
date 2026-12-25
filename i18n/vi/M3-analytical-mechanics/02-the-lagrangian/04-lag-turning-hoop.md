@@ -1,7 +1,7 @@
 ---
 title: Hạt cườm trên vòng quay
 source: content/M3-analytical-mechanics/02-the-lagrangian/04-lag-turning-hoop.md
-source_hash: "114e7139"
+source_hash: "edd864a6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -46,9 +46,11 @@ $$ U_\mathrm{eff}' = mR\sin\theta\,(g - R\Omega^2\cos\theta) , \qquad U_\mathrm{
 $$ U_\mathrm{eff}''(\theta_\mathrm{b}) = mR^2\Omega^2\sin^2\theta_\mathrm{b} , $$
 luôn luôn dương. Trên $\Omega_\mathrm{c}$, đáy bát nhô lên thành một gò, và hai hõm mới mở ra hai bên nó.
 
-::: figure fig:lag-hoop-potential {fig=m3-02-hoop-potential width=0.8}
+::: figure fig:lag-hoop-potential {fig=m3-02-hoop-potential interactive=lag-hoop-potential width=0.8}
 Thế năng hiệu dụng @eq:lag-hoop-ueff của một hạt cườm trên vòng quay, theo đơn vị $mgR$, ở bốn tốc độ quay. Ở $0{,}5\,\Omega_\mathrm{c}$ và ở $\Omega_\mathrm{c}$ nó có một cực tiểu, ở đáy. Ở $1{,}5\,\Omega_\mathrm{c}$ và $2\,\Omega_\mathrm{c}$ đáy là một gò, và các cực tiểu, đánh dấu bằng chấm, nằm ở $\cos\theta_\mathrm{b} = (\Omega_\mathrm{c}/\Omega)^2$.
 :::
+
+Trong phiên bản chuyển động của @fig:lag-hoop-potential, một thanh trượt đặt tốc độ quay từ không đến $2{,}5,Omega_mathrm{c}$. Đường cong đổi dạng khi bạn di chuyển thanh trượt, và hình cho biết góc của các vị trí cân bằng bền cùng tần số của dao động nhỏ quanh chúng.
 
 ## Hạt cườm dao động nhanh đến đâu
 
