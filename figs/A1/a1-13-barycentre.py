@@ -29,7 +29,7 @@ assert abs(2 * math.pi * A_SUN / (11.86 * s.YEAR) - 12.5) < 0.05
 ALT = ("Two drawings. Left: a large circle, the orbit of Jupiter, of radius 5.2 astronomical units, around a cross "
        "at its centre, the centre of mass. Jupiter is a dot on the right of the circle with an arrow pointing up "
        "along the orbit; the Sun sits at the cross, its own circle too small to see. Right: a magnified view of the "
-       "centre. The disk of the Sun lies just to the left of the cross, which is just outside the Sun's surface; a "
+       "centre. The disk of the Sun lies to the left of the cross, which is a little outside the Sun's surface; a "
        "dashed circle through the Sun's centre around the cross is the Sun's path, and an arrow at the Sun's centre "
        "points down, opposite to Jupiter.")
 
@@ -42,13 +42,13 @@ def barycentre(c):
     c.point((0, 0), color="ink", r=1.6)
     c.text((0, 0), "Sun", pos="below left", size="footnotesize")
     c.point((r, 0), color="ink", r=2.0)
-    c.text((r, 0), "Jupiter", pos="below right", size="footnotesize")
+    c.text((r, 0), "Jupiter", pos="below left", size="footnotesize")
     c.arrow((r, 0), (r, 0.75), color="accent", width=style.VECTOR)
     c.text((0, -r), "5.2 au", pos="below", size="footnotesize")
     c.path([(-0.12, -0.12), (0.12, 0.12)], color="ink", width=style.VECTOR)
     c.path([(-0.12, 0.12), (0.12, -0.12)], color="ink", width=style.VECTOR)
     # right: the Sun magnified, units of its radius times rs
-    rs, cx = 0.62, 3.75
+    rs, cx = 0.62, 4.0
     sun = (cx - RATIO * rs, 0.0)
     c.circle((cx, 0), RATIO * rs, color="muted", width=style.CONSTR, dash="dashed")
     c.circle(sun, rs, color="ink", width=style.VECTOR, fill=tint("accent", 0.18))
@@ -56,7 +56,8 @@ def barycentre(c):
     c.arrow(sun, (sun[0], -0.75), color="accent", width=style.VECTOR)
     c.path([(cx - 0.08, -0.08), (cx + 0.08, 0.08)], color="ink", width=style.VECTOR)
     c.path([(cx - 0.08, 0.08), (cx + 0.08, -0.08)], color="ink", width=style.VECTOR)
-    c.text((cx + 0.1, 0.05), "centre of mass", pos="above right", size="footnotesize")
+    c.path([(cx + 0.12, 0.0), (cx + RATIO * rs + 0.12, 0.0)], color="ink", width=style.CONSTR)
+    c.text((cx + RATIO * rs + 0.12, 0.0), "centre of mass", pos="right", size="footnotesize")
     c.text((sun[0], rs), "Sun", pos="above", size="footnotesize")
-    c.text((cx + 0.3, -0.35), "to Jupiter", pos="right", size="footnotesize")
-    c.arrow((cx + 0.3, -0.55), (cx + 1.05, -0.55), color="muted", width=style.CONSTR)
+    c.arrow((cx - 0.1, -0.95), (cx + 0.6, -0.95), color="muted", width=style.CONSTR)
+    c.text((cx + 0.6, -0.95), "to Jupiter", pos="right", size="footnotesize")

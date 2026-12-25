@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.91pt" height="135.35pt" viewBox="0 0 301.91 135.35">
 <!-- figure a1-13-inclination from figs/A1/a1-13-inclination.py, function inclination; fig:exo-inclination -->
-<metadata id="m3-figure">{"name": "a1-13-inclination", "source": "figs/A1/a1-13-inclination.py", "function": "inclination", "labels": ["fig:exo-inclination"], "sha256": "07998144c5d88c0e1e7bb874c77d83f5e4c5e9452e4b8567752b32fe8f598dad", "alt": "Left: a side view of an orbit. A dashed vertical line through the star is the plane of the sky; the orbit is a line through the star tilted by the angle i from it. An arrow along the orbit is the star's velocity, and a horizontal arrow toward the observer on the left is its part along the line of sight, v sin i. Right: a graph of the share of orbits against the factor by which the true mass exceeds the minimum mass, from 1 to 4. The curve falls from 1 at a factor of 1 to 0.5 at 1.15, marked, to 0.13 at 2, marked, and to 0.03 at 4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-inclination", "source": "figs/A1/a1-13-inclination.py", "function": "inclination", "labels": ["fig:exo-inclination"], "sha256": "0ea6f6e445d397714b4c43f58438c3ffc538b56efd935cd7bfa0cdfc17a84fb7", "alt": "Left: a side view of an orbit. A dashed vertical line through the star is the plane of the sky; the orbit is a line through the star tilted by the angle i from it. An arrow along the orbit is the star's velocity, and a horizontal arrow toward the observer on the left is its part along the line of sight, v sin i. Right: a graph of the share of orbits against the factor by which the true mass exceeds the minimum mass, from 1 to 4. The curve falls from 1 at a factor of 1 to 0.5 at 1.15, marked, to 0.13 at 2, marked, and to 0.03 at 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,24 +141,24 @@
 <path fill="#1f2328" d="M 149.54 70.97 C 149.54 69.99 148.74 69.19 147.76 69.19 C 146.77 69.19 145.97 69.99 145.97 70.97 C 145.97 71.96 146.77 72.76 147.76 72.76 C 148.74 72.76 149.54 71.96 149.54 70.97 Z M 149.54 70.97 "/>
 <path fill="#1f2328" d="M 178.91 108.38 C 178.91 107.39 178.11 106.6 177.12 106.6 C 176.14 106.6 175.34 107.39 175.34 108.38 C 175.34 109.37 176.14 110.16 177.12 110.16 C 178.11 110.16 178.91 109.37 178.91 108.38 Z M 178.91 108.38 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="40.69" y="101.966"/>
+<use xlink:href="#glyph-0-1" x="47.431" y="101.318"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="44.09" y="103.841"/>
+<use xlink:href="#glyph-1-0" x="50.831" y="103.192"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="43.506" y="65.241"/>
+<use xlink:href="#glyph-0-1" x="36.03" y="65.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="46.905" y="67.115"/>
+<use xlink:href="#glyph-1-0" x="39.429" y="67.115"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="52" y="65.241"/>
-<use xlink:href="#glyph-2-1" x="55.48" y="65.241"/>
-<use xlink:href="#glyph-2-2" x="57.898" y="65.241"/>
+<use xlink:href="#glyph-2-0" x="44.524" y="65.241"/>
+<use xlink:href="#glyph-2-1" x="48.004" y="65.241"/>
+<use xlink:href="#glyph-2-2" x="50.422" y="65.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="64.222" y="65.241"/>
+<use xlink:href="#glyph-0-0" x="56.746" y="65.241"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="4.147" y="84.148"/>

@@ -1,0 +1,62 @@
+# A1, chapter 13, fig:exo-census-mass (sec:exo-census). The mass of each confirmed planet against its period, on
+# logarithmic axes, from data/A1/exoplanet-archive (23 December 2026). You choose the method of discovery that is
+# shown; the planets of the other methods stay in light grey behind. The masses that the archive computes from the
+# radius are left out, as in the still picture; for the wobble the mass is the minimum mass.
+inputs:
+  - key: kind
+    label:
+      en: "Method: 0 all, 1 transit, 2 wobble, 3 microlensing, 4 imaging"
+      vi: "Phương pháp: 0 tất cả, 1 lần đi qua, 2 sự lắc lư, 3 vi thấu kính hấp dẫn, 4 chụp ảnh trực tiếp"
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: n
+    label:
+      en: "Planets shown"
+      vi: "Số hành tinh được vẽ"
+    unit: ""
+    digits: 0
+  - key: p
+    label:
+      en: "Median period"
+      vi: "Chu kì trung vị"
+    unit: "d"
+    digits: 1
+  - key: m
+    label:
+      en: "Median mass, <var>M</var><sub>⊕</sub>"
+      vi: "Khối lượng trung vị, <var>M</var><sub>⊕</sub>"
+    unit: ""
+    digits: 1
+say:
+  all:
+    en: "All {n} planets with a measured mass. Each method fills its own part of the plane, and the planets of the Solar System lie where few others are found."
+    vi: "Tất cả {n} hành tinh có khối lượng đo được. Mỗi phương pháp phủ một phần riêng của mặt phẳng, và các hành tinh của Hệ Mặt Trời nằm ở nơi có ít hành tinh khác."
+  transit:
+    en: "{n} planets found by their transits, with masses from the wobble. Half have periods of less than {p} days: a close planet has a larger chance to transit, and transits more often."
+    vi: "{n} hành tinh được tìm thấy nhờ lần đi qua, với khối lượng từ sự lắc lư. Một nửa có chu kì ngắn hơn {p} ngày: hành tinh ở gần có xác suất đi qua lớn hơn, và đi qua thường xuyên hơn."
+  wobble:
+    en: "{n} planets found by the wobble, with their minimum masses. They reach periods of years, but the light ones have short periods, since the swing grows with the mass and falls with the period."
+    vi: "{n} hành tinh được tìm thấy nhờ sự lắc lư, với khối lượng tối thiểu của chúng. Chúng có chu kì tới nhiều năm, nhưng các hành tinh nhẹ có chu kì ngắn, vì biên độ lắc lư tăng theo khối lượng và giảm theo chu kì."
+  lens:
+    en: "{n} planets found by microlensing. They orbit faint stars at periods of years, a part of the plane that the other methods reach only for heavy planets."
+    vi: "{n} hành tinh được tìm thấy nhờ vi thấu kính hấp dẫn. Chúng quay quanh các sao mờ với chu kì nhiều năm, một phần của mặt phẳng mà các phương pháp khác chỉ chạm tới với hành tinh nặng."
+  imaging:
+    en: "{n} planets found by imaging: young giants of 2 to 30 Jupiter masses, far from their stars, with periods from 6 years to a million years."
+    vi: "{n} hành tinh được tìm thấy nhờ chụp ảnh trực tiếp: các hành tinh khổng lồ trẻ nặng từ 2 tới 30 lần Sao Mộc, ở xa ngôi sao của chúng, với chu kì từ 6 năm tới một triệu năm."
+# The values come from running the model of figure.js in node: the counts of the planets of each method, and the
+# medians of their periods and masses from the logarithms in DATA.
+checks:
+  # the start: all methods
+  - in: {}
+    out: {n: 2987, p: 12.823305826560219, m: 142.8893958511102, say: all}
+  - in: {kind: 1}
+    out: {n: 1742, p: 5.407543229455809, m: 62.73356959840379, say: transit}
+  - in: {kind: 2}
+    out: {n: 1206, p: 307.6096814740708, m: 353.18316979195697, say: wobble}
+  - in: {kind: 3}
+    out: {n: 12, p: 3140.5086938762165, m: 284.4461107447914, say: lens}
+  - in: {kind: 4}
+    out: {n: 27, p: 33036.95410368149, m: 3334.2641276323507, say: imaging}

@@ -1,11 +1,11 @@
-title: Hành tinh của những ngôi sao khác
-budget: 44
-concepts: [exoplanet, radial-velocity-method, minimum-mass, hot-jupiter, transit-method, transit-depth]
-figures: [a1-13-opening, a1-13-predict, a1-13-barycentre, a1-13-velocity-curve, a1-13-inclination, a1-13-51peg, a1-13-sun-wobble, a1-13-depth, a1-13-transit, a1-13-limb, a1-13-chance, a1-13-fields, a1-13-exr-rv, a1-13-exr-saturn, a1-13-exr-transit, a1-13-exr-red-dwarf]
-sims: []
-data: [tess-hot-jupiter, 51peg-rv]
-sources: [ricker2015, campbell1988, mayor1995, marcy1997, butler2006, fischer2014, mayor2003, pepe2021, winn2010, charbonneau2000, henry2000, borucki2010, torres2008, wolszczan1992, faria2022, perryman2018, fraknoi2022, carroll2007]
 source: content/A1-astronomy/13-exoplanets/chapter.yaml
-source_hash: "5c572239"
+source_hash: "1a59a03a"
 translator: agent:m1ch08
 reviewed_by: ""
+title: Hành tinh của những ngôi sao khác
+budget: 44
+concepts: [exoplanet, radial-velocity-method, minimum-mass, hot-jupiter, transit-method, transit-depth, direct-imaging, gravitational-microlensing, equilibrium-temperature, habitable-zone, transmission-spectrum, biosignature]
+figures: [a1-13-opening, a1-13-predict, a1-13-barycentre, a1-13-velocity-curve, a1-13-inclination, a1-13-51peg, a1-13-sun-wobble, a1-13-depth, a1-13-transit, a1-13-limb, a1-13-chance, a1-13-fields, a1-13-pulsar, a1-13-hr8799, a1-13-microlens, a1-13-census-mass, a1-13-census-radius, a1-13-valley, a1-13-teq, a1-13-hz, a1-13-ring, a1-13-jwst, a1-13-lab-desk, a1-13-lab-depths, a1-13-lab-fold, a1-13-exr-rv, a1-13-exr-saturn, a1-13-exr-transit, a1-13-exr-red-dwarf, a1-13-exr-zones, a1-13-exr-times]
+sims: [transit]
+data: [exoplanet-archive, tess-hot-jupiter, 51peg-rv, hr8799-webb, wasp39b-jwst, cks-radii]
+sources: [ricker2015, campbell1988, mayor1995, marcy1997, butler2006, fischer2014, mayor2003, pepe2021, winn2010, charbonneau2000, henry2000, borucki2010, torres2008, wolszczan1992, konacki2003, marois2008, marois2010, balmer2025, beaulieu2006, perryman2014, akeson2013, christiansen2025, wright2012, fulton2017, cassan2012, bryson2021, kopparapu2013, gillon2016, gillon2017, agol2021, greene2023, zieba2023, jwst2023, rustamkulov2023, meadows2018, madhusudhan2025, luque2025, faria2022, perryman2018, fraknoi2022, carroll2007]

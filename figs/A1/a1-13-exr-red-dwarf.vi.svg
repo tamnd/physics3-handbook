@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.25pt" height="144.45pt" viewBox="0 0 301.25 144.45">
 <!-- figure a1-13-exr-red-dwarf from figs/A1/a1-13-exr-red-dwarf.py, function exr_red_dwarf; fig:exo-exr-red-dwarf -->
-<metadata id="m3-figure">{"name": "a1-13-exr-red-dwarf", "source": "figs/A1/a1-13-exr-red-dwarf.py", "function": "exr_red_dwarf", "labels": ["fig:exo-exr-red-dwarf"], "sha256": "7f35fcd74f621ac8a8739839337cac6f9d8170c368b688b628a992f76962ee8f", "sidecar": "b7951aac9cf95f2fa496e13235d340c6bbf9a526c60ef8f98f3b137dab06e65e", "alt": "Two stars drawn to the same scale. Left: a large disk, the Sun, with a tiny black dot near its middle, a planet of the size of the Earth. Right: a small disk, the red dwarf TRAPPIST-1, about one eighth as wide as the Sun, with a dot of the same size in front of it, now a visible share of the disk."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-exr-red-dwarf", "source": "figs/A1/a1-13-exr-red-dwarf.py", "function": "exr_red_dwarf", "labels": ["fig:exo-exr-red-dwarf"], "sha256": "96c5b86a9d4954731650de3c49887d5432e0ebcf77d716cac3f12a8a802fb9fa", "sidecar": "b7951aac9cf95f2fa496e13235d340c6bbf9a526c60ef8f98f3b137dab06e65e", "alt": "Two stars drawn to the same scale. Left: a large disk, the Sun, with a tiny black dot near its middle, a planet of the size of the Earth. Right: a small disk, the red dwarf TRAPPIST-1, about one eighth as wide as the Sun, with a dot of the same size in front of it, now a visible share of the disk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,22 +65,22 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.08 -77.98 C 131.08 -42.97 102.7 -14.6 67.69 -14.6 C 32.68 -14.6 4.31 -42.97 4.31 -77.98 C 4.31 -112.99 32.68 -141.37 67.69 -141.37 C 102.7 -141.37 131.08 -112.99 131.08 -77.98 Z M 131.08 -77.98 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
 </g>
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 74.61 -90.65 C 74.61 -90.34 74.35 -90.09 74.04 -90.09 C 73.73 -90.09 73.48 -90.34 73.48 -90.65 C 73.48 -90.96 73.73 -91.22 74.04 -91.22 C 74.35 -91.22 74.61 -90.96 74.61 -90.65 Z M 74.61 -90.65 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
-<path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 75.32 -91.93 L 102.56 -116.02 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
+<path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 75.32 -91.93 L 134.25 -131.87 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
 <path fill="#b25c44" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 284.43 -77.98 C 284.43 -73.82 281.06 -70.44 276.89 -70.44 C 272.73 -70.44 269.35 -73.82 269.35 -77.98 C 269.35 -82.15 272.73 -85.52 276.89 -85.52 C 281.06 -85.52 284.43 -82.15 284.43 -77.98 Z M 284.43 -77.98 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 278.08 -79.26 C 278.08 -78.94 277.83 -78.69 277.52 -78.69 C 277.2 -78.69 276.95 -78.94 276.95 -79.26 C 276.95 -79.57 277.2 -79.82 277.52 -79.82 C 277.83 -79.82 278.08 -79.57 278.08 -79.26 Z M 278.08 -79.26 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 276.89 -80.5 L 248.35 -116.02 " transform="matrix(0.996, 0, 0, -0.996, -1.713, 0.693)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="103.697" y="125.875"/>
+<use xlink:href="#glyph-0-0" x="135.918" y="135.21"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="108.86" y="125.875"/>
-<use xlink:href="#glyph-0-2" x="112.183" y="125.875"/>
-<use xlink:href="#glyph-0-3" x="116.265" y="125.875"/>
+<use xlink:href="#glyph-0-1" x="141.081" y="135.21"/>
+<use xlink:href="#glyph-0-2" x="144.404" y="135.21"/>
+<use xlink:href="#glyph-0-3" x="148.486" y="135.21"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="120.91" y="125.875"/>
-<use xlink:href="#glyph-0-5" x="127.172" y="125.875"/>
-<use xlink:href="#glyph-0-6" x="131.254" y="125.875"/>
+<use xlink:href="#glyph-0-4" x="153.131" y="135.21"/>
+<use xlink:href="#glyph-0-5" x="159.392" y="135.21"/>
+<use xlink:href="#glyph-0-6" x="163.475" y="135.21"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="49.72" y="9.488"/>

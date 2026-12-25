@@ -27,7 +27,7 @@ T4 = P_H / (2 * math.pi) * math.asin((1 + K) / AR)
 assert abs(T4 - 1.26) < 0.005 and np.all(LD[np.abs(TS) > T4 + 0.01] == 1.0), T4
 
 ALT = ("A graph of the light of a star against the time from the middle of a transit, from minus 2 to 2 hours, "
-       "with the light from 0.986 to 1.002. A dashed curve for a star of uniform brightness falls at 1.3 hours "
+       "with the light from 0.9845 to 1.002. A dashed curve for a star of uniform brightness falls at 1.3 hours "
        "before the middle to a flat floor at 0.990 and rises again at 1.3 hours after. A solid curve for a star "
        "darker at its edge falls more gently, has no flat floor and is rounded, and reaches 0.9875 in the middle, "
        "below the dashed floor.")
@@ -35,10 +35,10 @@ ALT = ("A graph of the light of a star against the time from the middle of a tra
 
 @figure("a1-13-limb", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def limb(c):
-    f = ph.Frame(c, (-2.0, 2.0), (0.986, 1.002), box=(0, 0, 6.0, 3.2))
+    f = ph.Frame(c, (-2.0, 2.0), (0.9845, 1.002), box=(0, 0, 6.0, 3.2))
     f.axes(r"t - t_\mathrm{mid}", "F", "h", "", xticks=[-2, -1, 0, 1, 2], yticks=[0.988, 0.992, 0.996, 1.0],
            yticklabels=["0.988", "0.992", "0.996", "1.000"], grid=False)
     f.curve((TS, UNI), color="muted", width=style.CURVE, dash="dashed")
     f.curve((TS, LD), color="accent")
-    c.text(f(0.25, 0.9885), "darkened edge", pos="right", size="footnotesize")
-    c.text(f(0.55, 0.9912), "uniform disk", pos="right", size="footnotesize")
+    c.text(f(0.0, 0.9905), "uniform disk", pos="above", size="footnotesize")
+    c.text(f(0.0, 0.9869), "darkened edge", pos="below", size="footnotesize")
