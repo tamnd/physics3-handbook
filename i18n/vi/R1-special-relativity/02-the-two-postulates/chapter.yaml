@@ -1,0 +1,11 @@
+source: content/R1-special-relativity/02-the-two-postulates/chapter.yaml
+source_hash: "38c1bea1"
+translator: agent
+reviewed_by: ""
+title: Hai tiên đề của Einstein
+budget: 26
+concepts: [postulates-of-special-relativity, clock-synchronisation, relativity-of-simultaneity]
+figures: [r1-02-opening, r1-02-magnet-coil, r1-02-metre, r1-02-lattice, r1-02-sync, r1-02-coach, r1-02-lag, r1-02-lightning]
+sims: []
+data: []
+sources: [einstein1905d, alvager1964, cgpm1983, bipm2019, taylor1992, mills1991, ashby2003, anderson1998, einstein1920, morin2017, feynman1963]
