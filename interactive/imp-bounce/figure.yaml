@@ -1,0 +1,101 @@
+# S15, chapter 6, fig:imp-bounce (02-imp-impulse.md, ex:imp-bounce). A ball of 0.50 kg hits a wall at 6.0 m/s, the
+# positive direction away from the wall, so p_initial = -3.0 kg m/s. The slider sets the speed of the bounce,
+# v_final, from 0 (a stop) to 6.0 m/s (back at the full speed); the text has 4.0 m/s. By the impulse-momentum
+# theorem the impulse of the wall is J = Delta p = m v_final - p_initial: 3.0 kg m/s for the stop, 5.0 kg m/s for the
+# bounce of the text and 6.0 kg m/s for a perfect bounce. The text gives no time of contact, only "if the two
+# contacts last the same time", so the contact is held at 10 ms, the time of chk:imp-impulse 3 and 5; the mean force
+# is then J / Delta t, 300 N for the stop, and the force-time graph is a triangle with its peak at twice the mean.
+inputs:
+  - key: vf
+    label:
+      en: "Speed of the bounce, <var>v</var><sub>final</sub> (m/s)"
+      vi: "Tốc độ nảy lại, <var>v</var><sub>final</sub> (m/s)"
+    min: 0
+    max: 6
+    step: 0.2
+    start: 4
+readout:
+  - key: vf
+    label:
+      en: "Speed of the bounce, <var>v</var><sub>final</sub>"
+      vi: "Tốc độ nảy lại, <var>v</var><sub>final</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: pi
+    label:
+      en: "Momentum before, <var>p</var><sub>initial</sub> = <var>m</var><var>v</var><sub>initial</sub>"
+      vi: "Động lượng trước va chạm, <var>p</var><sub>initial</sub> = <var>m</var><var>v</var><sub>initial</sub>"
+    unit: "kg m/s"
+    digits: 1
+  - key: pf
+    label:
+      en: "Momentum after, <var>p</var><sub>final</sub> = <var>m</var><var>v</var><sub>final</sub>"
+      vi: "Động lượng sau va chạm, <var>p</var><sub>final</sub> = <var>m</var><var>v</var><sub>final</sub>"
+    unit: "kg m/s"
+    digits: 1
+  - key: dp
+    label:
+      en: "Change of momentum, Δ<var>p</var> = <var>p</var><sub>final</sub> − <var>p</var><sub>initial</sub>"
+      vi: "Độ biến thiên động lượng, Δ<var>p</var> = <var>p</var><sub>final</sub> − <var>p</var><sub>initial</sub>"
+    unit: "kg m/s"
+    digits: 1
+  - key: J
+    label:
+      en: "Impulse of the wall, <var>J</var> = Δ<var>p</var>"
+      vi: "Xung lượng của lực do tường tác dụng, <var>J</var> = Δ<var>p</var>"
+    unit: "N s"
+    digits: 1
+  - key: r
+    label:
+      en: "Compared with a stop, <var>J</var> / 3.0 N s"
+      vi: "So với khi dừng lại, <var>J</var> / 3,0 N s"
+    digits: 2
+  - key: dtms
+    label:
+      en: "Time of contact, held fixed, Δ<var>t</var>"
+      vi: "Thời gian tiếp xúc, giữ không đổi, Δ<var>t</var>"
+    unit: "ms"
+    digits: 0
+  - key: F
+    label:
+      en: "Mean force of the wall, <var>F</var><sub>avg</sub> = <var>J</var> / Δ<var>t</var>"
+      vi: "Lực trung bình của tường, <var>F</var><sub>avg</sub> = <var>J</var> / Δ<var>t</var>"
+    unit: "N"
+    digits: 0
+  - key: Fpk
+    label:
+      en: "Peak of the triangle, 2<var>F</var><sub>avg</sub>"
+      vi: "Đỉnh của tam giác, 2<var>F</var><sub>avg</sub>"
+    unit: "N"
+    digits: 0
+# The say tells a stop, a bounce and a perfect bounce apart. Each case states that the push of the wall is almost the
+# whole net force in the short contact, so its impulse equals the change of momentum, and compares with the stop at
+# the same time of contact. Fs, the mean force of the stop, is the whole number 300 from the model.
+say:
+  stop:
+    en: "The ball stops at the wall, so Δp = {dp} kg m/s. In the short contact the push of the wall is almost the whole net force on the ball. So its impulse equals the change of momentum: J = Δp = {J} N s, the area under the graph. With the same {dtms} ms of contact, any bounce would need a larger impulse and a mean force above {F} N."
+    vi: "Quả bóng dừng lại ở tường, nên Δp = {dp} kg m/s. Trong thời gian tiếp xúc ngắn, lực đẩy của tường gần như là toàn bộ hợp lực tác dụng lên quả bóng. Xung lượng của lực đẩy bằng độ biến thiên động lượng: J = Δp = {J} N s, bằng diện tích dưới đồ thị. Với cùng thời gian tiếp xúc {dtms} ms, mọi lần nảy lại đều cần xung lượng lớn hơn và lực trung bình trên {F} N."
+  bounce:
+    en: "The ball bounces back at {vf} m/s. The wall must stop it and then push it back, so Δp = {dp} kg m/s, {r} times the change for a stop. In the short contact the push of the wall is almost the whole net force on the ball. So its impulse equals the change of momentum: J = Δp = {J} N s, the area under the graph. With the same {dtms} ms of contact, the mean force is {F} N, against {Fs} N for a stop."
+    vi: "Quả bóng nảy lại với tốc độ {vf} m/s. Tường phải làm quả bóng dừng lại rồi đẩy quả bóng quay lại, nên Δp = {dp} kg m/s, gấp {r} lần khi dừng lại. Trong thời gian tiếp xúc ngắn, lực đẩy của tường gần như là toàn bộ hợp lực tác dụng lên quả bóng. Xung lượng của lực đẩy bằng độ biến thiên động lượng: J = Δp = {J} N s, bằng diện tích dưới đồ thị. Với cùng thời gian tiếp xúc {dtms} ms, lực trung bình là {F} N, so với {Fs} N khi dừng lại."
+  full:
+    en: "The ball comes back at its full {vf} m/s, a perfect bounce. Then Δp = {dp} kg m/s, twice the change for a stop. In the short contact the push of the wall is almost the whole net force on the ball. So its impulse equals the change of momentum: J = Δp = {J} N s, the area under the graph. With the same {dtms} ms of contact, the mean force is {F} N, twice the {Fs} N of a stop."
+    vi: "Quả bóng quay lại với đủ tốc độ {vf} m/s, một lần nảy lại hoàn hảo. Khi đó Δp = {dp} kg m/s, gấp đôi khi dừng lại. Trong thời gian tiếp xúc ngắn, lực đẩy của tường gần như là toàn bộ hợp lực tác dụng lên quả bóng. Xung lượng của lực đẩy bằng độ biến thiên động lượng: J = Δp = {J} N s, bằng diện tích dưới đồ thị. Với cùng thời gian tiếp xúc {dtms} ms, lực trung bình là {F} N, gấp đôi {Fs} N khi dừng lại."
+# The values, from python3 with the same steps as the model (mb11 bnc_vals.py), from the unrounded inputs.
+checks:
+  # the start: ex:imp-bounce, the bounce at 4.0 m/s, p_final = 2.0 kg m/s, J = Delta p = 5.0 kg m/s
+  - in: {}
+    out: {vf: 4.0, pi: -3.0, pf: 2.0, dp: 5.0, J: 5.0, r: 1.6666666666666667, dtms: 10, F: 500.0, Fpk: 1000.0, Fs: 300.0, say: bounce}
+  # the ends of the slider: the stop of ex:imp-bounce, 3.0 kg m/s, and the full bounce of its check, 6.0 kg m/s
+  - in: {vf: 0}
+    out: {pf: 0.0, dp: 3.0, J: 3.0, r: 1.0, F: 300.0, Fpk: 600.0, say: stop}
+  - in: {vf: 6}
+    out: {pf: 3.0, dp: 6.0, J: 6.0, r: 2.0, F: 600.0, Fpk: 1200.0, say: full}
+  # the switches of the says, next to the two ends
+  - in: {vf: 0.2}
+    out: {pf: 0.1, dp: 3.1, J: 3.1, r: 1.0333333333333334, F: 310.0, Fpk: 620.0, say: bounce}
+  - in: {vf: 5.8}
+    out: {pf: 2.9, dp: 5.9, J: 5.9, r: 1.9666666666666668, F: 590.0, Fpk: 1180.0, say: bounce}
+  # half way: 3.0 m/s gives 4.5 kg m/s, 1.5 times the stop
+  - in: {vf: 3}
+    out: {pf: 1.5, dp: 4.5, r: 1.5, F: 450.0, say: bounce}

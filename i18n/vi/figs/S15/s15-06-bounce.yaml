@@ -1,0 +1,9 @@
+# The labels of figs/S15/s15-06-bounce.py in Vietnamese.
+'(a)~stop': '(a)~dừng lại'
+'(b)~bounce': '(b)~nảy lại'
+'$p_\text{initial}$': '$p_\text{initial}$'
+'$p_\text{final} = 0$': '$p_\text{final} = 0$'
+'$p_\text{final}$': '$p_\text{final}$'
+'$\Delta p = J$': '$\Delta p = J$'
+'positive': 'chiều dương'
+'Two panels, each with a wall on the left and three rows. A thin arrow shows that the positive direction is to the right, away from the wall. (a) Stop: in the top row a ball moves toward the wall, with a momentum arrow p initial to the left; in the middle row the ball rests at the wall, marked p final = 0; in the bottom row an arrow delta p = J points to the right. (b) Bounce: the same top row; in the middle row the ball moves away from the wall with a shorter arrow p final to the right; in the bottom row the arrow delta p = J points to the right and is longer than in (a).': 'Hai hình, mỗi hình có một bức tường bên trái và ba hàng. Một mũi tên mảnh cho biết chiều dương hướng sang phải, ra xa tường. (a) Dừng lại: ở hàng trên, một quả bóng chuyển động về phía tường, với một mũi tên động lượng p initial hướng sang trái; ở hàng giữa, quả bóng nằm yên sát tường, ghi p final = 0; ở hàng dưới, một mũi tên delta p = J hướng sang phải. (b) Nảy lại: hàng trên như trước; ở hàng giữa, quả bóng chuyển động ra xa tường với một mũi tên p final ngắn hơn hướng sang phải; ở hàng dưới, mũi tên delta p = J hướng sang phải và dài hơn ở (a).'

@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-06-ex-person.py in Vietnamese.
+'(a)~with a belt': '(a)~có dây an toàn'
+'(b)~no belt': '(b)~không có dây an toàn'
+'pull of the belt': 'lực kéo của dây'
+'push of the wheel': 'lực đẩy của vô lăng'
+'positive': 'chiều dương'
+'$\mathbf{p}$': '$\mathbf{p}$'
+'$\Delta t = 0.10\,\mathrm{s}$': '$\Delta t = 0{,}10\,\mathrm{s}$'
+'$\Delta t = 0.010\,\mathrm{s}$': '$\Delta t = 0{,}010\,\mathrm{s}$'
+'Two side views of a person in the front seat of a car that faces right. A thin arrow below each floor points right and is marked positive. Above each person a hollow-headed arrow points right, marked p. (a) The person sits upright with a belt across the chest to the hip, hands on the steering wheel. An arrow from the chest points back, marked pull of the belt. Marked delta t = 0.10 s. (b) No belt. The person has slid forward and leans over the steering wheel, the chest against its rim. A longer arrow from that point points back, marked push of the wheel. Marked delta t = 0.010 s.': 'Hai hình nhìn từ bên cạnh một người ngồi ở ghế trước của một ô tô hướng sang phải. Một mũi tên mảnh dưới mỗi sàn xe chỉ sang phải và ghi chiều dương. Phía trên mỗi người có một mũi tên đầu rỗng chỉ sang phải, ghi p. (a) Người ngồi thẳng, có dây an toàn chéo từ ngực xuống hông, hai tay trên vô lăng. Một mũi tên từ ngực chỉ về phía sau, ghi lực kéo của dây. Có ghi delta t = 0,10 s. (b) Không có dây an toàn. Người đã trượt về phía trước và chúi qua vô lăng, ngực tì vào vành vô lăng. Một mũi tên dài hơn từ điểm đó chỉ về phía sau, ghi lực đẩy của vô lăng. Có ghi delta t = 0,010 s.'

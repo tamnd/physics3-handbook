@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-06-newton.py in Vietnamese.
+'$t = 0$': '$t = 0$'
+'$t = 6.0\,\mathrm{s}$': '$t = 6{,}0\,\mathrm{s}$'
+'$p_\text{initial}$': '$p_\text{initial}$'
+'$p_\text{final}$': '$p_\text{final}$'
+'$\Delta p$': '$\Delta p$'
+'positive': 'chiều dương'
+'A car seen from the side, twice, one above the other, both facing right. The upper car is marked t = 0 and has an arrow with a hollow head to its right marked p initial. The lower car is marked t = 6.0 s and has a longer momentum arrow marked p final, from the same start line. A lighter arrow marked delta p goes on from the tip of the first arrow and ends above the tip of the second. A thin arrow between the cars shows that the positive direction is to the right.': 'Một ô tô nhìn từ bên cạnh, vẽ hai lần, lần này ở trên lần kia, cả hai quay đầu sang phải. Xe phía trên ghi t = 0 và có một mũi tên đầu rỗng bên phải ghi p initial. Xe phía dưới ghi t = 6,0 s và có một mũi tên động lượng dài hơn ghi p final, bắt đầu từ cùng một vạch. Một mũi tên nhạt hơn ghi delta p nối tiếp từ đầu mũi tên thứ nhất và kết thúc ngay phía trên đầu mũi tên thứ hai. Một mũi tên mảnh giữa hai xe cho biết chiều dương hướng sang phải.'

@@ -1,0 +1,8 @@
+# The labels of figs/S15/s15-06-arrows.py in Vietnamese.
+'$1.5\,\mathrm{m/s}$': '$1{,}5\,\mathrm{m/s}$'
+'$20\,\mathrm{m/s}$': '$20\,\mathrm{m/s}$'
+'$400\,\mathrm{m/s}$': '$400\,\mathrm{m/s}$'
+'$18\,000\,\mathrm{kg\,m/s}$': '$18\,000\,\mathrm{kg\,m/s}$'
+'$30\,000\,\mathrm{kg\,m/s}$': '$30\,000\,\mathrm{kg\,m/s}$'
+'$4.0\,\mathrm{kg\,m/s}$': '$4{,}0\,\mathrm{kg\,m/s}$'
+'Three bodies move to the right, one above the other: a loaded truck, a car and a bullet. Each has an open velocity arrow, short for the truck at 1.5 m/s, longer for the car at 20 m/s and longest for the bullet at 400 m/s. On the right, arrows with hollow heads give their momenta to one scale: 18 000 kg m/s for the truck, a longer arrow of 30 000 kg m/s for the car, and only the number 4.0 kg m/s for the bullet.': 'Ba vật chuyển động sang phải, vật này ở trên vật kia: một xe tải chở hàng, một ô tô và một viên đạn. Mỗi vật có một mũi tên vận tốc rỗng, ngắn với xe tải ở 1,5 m/s, dài hơn với ô tô ở 20 m/s và dài nhất với viên đạn ở 400 m/s. Bên phải, các mũi tên đầu rỗng cho động lượng của chúng theo cùng một tỉ lệ: 18 000 kg m/s cho xe tải, một mũi tên dài hơn 30 000 kg m/s cho ô tô, và chỉ con số 4,0 kg m/s cho viên đạn.'
