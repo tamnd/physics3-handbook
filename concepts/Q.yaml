@@ -906,3 +906,20 @@
   home: Q1/13-schrodinger-equation/06-sch-nature
   prerequisites: [particle-in-a-box]
 # Q2 Quantum Mechanics: its plan adds its concepts
+# Q2 chapter 1, The wave function and its meaning
+- id: relative-phase
+  term:
+    en: relative phase
+    vi: pha tương đối
+  forms:
+    en: [relative phases]
+  home: Q2/01-the-wave-function/01-wfn-two-slits
+  prerequisites: [probability-amplitude, interference]
+- id: probability-density
+  term:
+    en: probability density
+    vi: mật độ xác suất
+  forms:
+    en: [probability densities]
+  home: Q2/01-the-wave-function/02-wfn-density
+  prerequisites: [born-rule, wave-function]

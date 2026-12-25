@@ -1,0 +1,7 @@
+title: The wave function and its meaning
+budget: 40
+concepts: [relative-phase, probability-density]
+figures: [q2-01-opening, q2-01-three-curves, q2-01-arrows, q2-01-phase-shift, q2-01-dots, q2-01-strip, q2-01-histogram, q2-01-states, q2-01-plane-wave, q2-01-shutters, q2-01-kappa, q2-01-ex-unequal, q2-01-ex-tube, q2-01-ex-density, q2-01-ex-tent, q2-01-ex-two-boxes]
+sims: []
+data: [bach2013, sinha2010]
+sources: [bach2013, feynman1965, born1926, sinha2010, sinha2015]

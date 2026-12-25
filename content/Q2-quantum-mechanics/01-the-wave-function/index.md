@@ -3,7 +3,7 @@ title: The wave function and its meaning
 ---
 
 ::: figure fig:wfn-opening {fig=q2-01-opening width=1}
-One pair of slits, three runs, seen from above: a scheme, not to scale. Electrons come from below. A mask behind the slits slides sideways and leaves open (a) slit 1 only, (b) both slits, or (c) slit 2 only. The curve at the top of each panel is the number of electrons that land at each angle in the same time, computed for the slits of Bach and others [@bach2013]. The three curves have one scale.
+One pair of slits, three runs, seen from above: a scheme, not to scale. Electrons come from below. A mask behind the slits slides sideways and leaves open (a) slit 1 only, (b) both slits, or (c) slit 2 only. The curve at the top of each panel shows where the electrons land, computed for the slits of Bach and others [@bach2013]. Each curve is drawn to its own top, as in their paper, so the panels do not tell you how the heights compare.
 :::
 
 In the 1960s Richard Feynman described an experiment to his students at Caltech. Send electrons at a wall with two holes, and count where they land behind it. Then close one hole and count again. He warned the students not to try to set it up, because the apparatus would have to be impossibly small [@feynman1965, Chapter 1].
