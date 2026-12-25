@@ -26,7 +26,7 @@ with $T$ the number of degrees Celsius. This is the [Magnus formula]{.idx}. At $
 
 How good is it? @fig:wth-saturation a draws the saturation pressure of the data set `water-properties` [@lemmon2026], and panel b the error of the formula against it. From $\qty{0}{°C}$ to $\qty{50}{°C}$ the formula stays within $0.26\,\%$ of the data. At $\qty{30}{°C}$ the data give $\qty{42.47}{hPa}$ and the formula $\qty{42.37}{hPa}$. That is far better than any weather report needs. The formula also has the shape that the law of Clausius and Clapeyron (@eq:bol-cc) predicts, as @exr:wth-magnus-cc shows.
 
-::: figure fig:wth-saturation {fig=b1-11-saturation width=1}
+::: figure fig:wth-saturation {fig=b1-11-saturation width=1 interactive=wth-dew-point}
 (a) The saturation vapour pressure of water from $\qty{0}{°C}$ to $\qty{40}{°C}$ [@lemmon2026], with the air of @ex:wth-dew-point. At $\qty{30}{°C}$ and $\varphi = 70\,\%$ the vapour pressure is $\qty{29.7}{hPa}$. The curve falls to that pressure at $\qty{23.9}{°C}$, the dew point. (b) The error of the Magnus formula @eq:wth-magnus against the data, in percent.
 :::
 

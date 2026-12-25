@@ -28,6 +28,26 @@ title: Summary
 - For 1007 afternoon reports of 2024 at Noi Bai, the best line has the slope $\qty{125}{m/K}$. The correlation is 0.81 and the scatter about $\qty{170}{m}$.
 - Balloon soundings over Hanoi show the dry rate in the lowest kilometre after a hot afternoon. Higher up the air cools more slowly, about $\qty{6}{K/km}$ on average, up to the tropopause near $\qty{18}{km}$.
 
+*Clouds and fog.*
+
+- A small drop needs air above saturation to grow, by about $\qty{1.1}{nm}$ divided by its radius. Drops start on condensation nuclei of salt, smoke and dust, about $\qty{0.1}{µm}$ across, a few hundred to a few thousand in each cubic centimetre.
+- A cloud drop of $\qty{10}{µm}$ falls at $\qty{1.2}{cm/s}$, so rising air holds it up. A small cumulus holds about $\qty{0.5}{g}$ of drops in each cubic metre, much less than its vapour. A raindrop holds about a million cloud drops.
+- A squeezed bottle of damp, smoky air makes a cloud when released: it expands, cools by about $\qty{4}{K}$ along $T \propto p^{2/7}$ and falls below its dew point.
+- Radiation fog forms on clear, calm nights and fills valleys. Advection fog forms when damp air from the sea flows over cooler ground. At Noi Bai in 2024 all 43 fog reports came from January to April, between 1:30 and 11:00, with light wind.
+- Above its base, a cloud cools at about $\qty{4}{K/km}$ to $\qty{5}{K/km}$, slower than the air around, so it rises to the tropopause as a thunderstorm. Noi Bai heard thunder on 74 days of 2024, most often in the evening.
+
+*Fronts and storms.*
+
+- An air mass takes the temperature and the water of the region where it sits. A weather front is the boundary between two of them, with the denser cold air underneath.
+- At the cold front of 19 March 2024 the wind swung to the north-east, the air cooled by $\qty{5}{K}$ and the front raised the pressure by $\qty{3}{hPa}$, beyond the tide. The cold air was about $\qty{1.5}{km}$ deep, $D = (\Delta p/p)(T/\Delta T)H$.
+- Warm, damp air pushed up a front cools to its dew point and makes cloud and rain.
+- A typhoon draws its energy from the latent heat of vapour from the warm sea. Its low pressure at the centre needs a core about $\qty{12}{K}$ warmer than the air around, for Yagi at $\qty{915}{hPa}$.
+- With the wind at your back, the low is on your left in the northern half of the Earth. The wind at Noi Bai turned clockwise as Yagi passed to the south.
+
+*The lab.*
+
+- A thin metal cup of ice water fogs at the dew point, within about half a kelvin, and the cloud base follows by the rule of $\qty{125}{m/K}$.
+
 ## Quantities
 
 | Quantity | Symbol | Formula | Unit |
@@ -40,6 +60,7 @@ title: Summary
 | dry lapse rate | $\Gamma_\mathrm{d}$ | $g/c_p$ | $\mathrm{K/km}$ |
 | lapse rate of the dew point | $\Gamma_\mathrm{dp}$ | $(Mg/(RT))\,(243.04 + T_\mathrm{d})^2/(17.625 \times 243.04)$ | $\mathrm{K/km}$ |
 | cloud base | $z_\mathrm{b}$ | $(T - T_\mathrm{d})/(\Gamma_\mathrm{d} - \Gamma_\mathrm{dp})$ | $\mathrm{m}$ |
+| depth of the cold air at a front | $D$ | $(\Delta p/p)(T/\Delta T)H$ | $\mathrm{m}$ |
 
 ## Symbols
 
@@ -61,3 +82,8 @@ title: Summary
 | $\Gamma_\mathrm{d}$ | the dry lapse rate | @sec:wth-lapse-rate |
 | $\Gamma_\mathrm{dp}$ | the rate at which the dew point of a rising parcel falls | @sec:wth-lapse-rate |
 | $z_\mathrm{b}$ | the height of the cloud base | @sec:wth-lapse-rate |
+| $r$ | the radius of a drop | @sec:wth-clouds |
+| $\rho_\mathrm{w}$ | the density of liquid water | @sec:wth-clouds |
+| $D$ | the depth of a layer of air | @sec:wth-storms |
+| $\Delta T$ | the difference in temperature between two air masses | @sec:wth-storms |
+| $\overline{T}$ | the mean temperature of a column of air | @sec:wth-storms |

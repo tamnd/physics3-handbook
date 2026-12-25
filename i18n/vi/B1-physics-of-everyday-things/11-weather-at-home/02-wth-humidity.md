@@ -1,7 +1,7 @@
 ---
 title: Nước trong không khí
 source: content/B1-physics-of-everyday-things/11-weather-at-home/02-wth-humidity.md
-source_hash: "ef932733"
+source_hash: "40e78a20"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ với $T$ là số độ C. Đây là [công thức Magnus]{.idx}. Ở $\qty{0}{
 
 Công thức này tốt tới đâu? @fig:wth-saturation a vẽ áp suất bão hoà của bộ dữ liệu `water-properties` [@lemmon2026], và hình b vẽ sai số của công thức so với dữ liệu đó. Từ $\qty{0}{°C}$ tới $\qty{50}{°C}$, công thức sai lệch không quá $0{,}26\,\%$ so với dữ liệu. Ở $\qty{30}{°C}$, dữ liệu cho $\qty{42.47}{hPa}$ và công thức cho $\qty{42.37}{hPa}$. Như vậy là tốt hơn nhiều so với mức mà bất kì bản tin thời tiết nào cần. Công thức cũng có đúng dạng mà định luật Clausius và Clapeyron (@eq:bol-cc) dự đoán, như @exr:wth-magnus-cc cho thấy.
 
-::: figure fig:wth-saturation {fig=b1-11-saturation width=1}
+::: figure fig:wth-saturation {fig=b1-11-saturation width=1 interactive=wth-dew-point}
 (a) Áp suất hơi bão hoà của nước từ $\qty{0}{°C}$ tới $\qty{40}{°C}$ [@lemmon2026], cùng với không khí của @ex:wth-dew-point. Ở $\qty{30}{°C}$ và $\varphi = 70\,\%$, áp suất hơi nước là $\qty{29.7}{hPa}$. Đường cong xuống tới áp suất đó ở $\qty{23.9}{°C}$, chính là điểm sương. (b) Sai số của công thức Magnus @eq:wth-magnus so với dữ liệu, tính bằng phần trăm.
 :::
 

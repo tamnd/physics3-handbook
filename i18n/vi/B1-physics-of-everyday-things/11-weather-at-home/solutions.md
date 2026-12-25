@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/11-weather-at-home/solutions.md
-source_hash: "cea3487a"
+source_hash: "0a37ecb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,19 @@ reviewed_by: ""
 1. Theo @eq:wth-dry-lapse, $T = 33 - 9{,}76 \times 1{,}5 = \qty{18.4}{°C}$.
 2. Theo @eq:wth-cloud-base, $z_\mathrm{b} = \qty{125}{m/K} \times \qty{8}{K} = \qty{1000}{m}$.
 3. Thành chai giữ thể tích không đổi. Không khí bên trong không giãn ra được, nên nó không sinh công và giữ nguyên nhiệt độ. Thay vào đó, hiệu áp suất giữa hai bên thành chai tăng lên. Khối khí không có thành: nó giãn ra cho tới khi áp suất của nó bằng áp suất không khí xung quanh, và công của sự giãn nở đó làm nó nguội đi.
+:::
+
+::: answer chk:wth-clouds
+1. Sức căng mặt ngoài ép giọt nước và làm tăng áp suất bên trong nó, nên các phân tử rời mặt cong của giọt nhanh hơn rời mặt nước phẳng. Ở $100\,\%$, hơi nước chỉ trả lại lượng mà mặt nước phẳng mất đi. Giọt nhỏ mất nhiều hơn nhận, nên nó co lại.
+2. Các giọt mây rơi trong không khí với tốc độ $\qty{0.012}{m/s}$, nên chúng đi lên cùng không khí với tốc độ khoảng $\qty{0.49}{m/s}$. Giọt mưa phùn rơi trong không khí với tốc độ $\qty{0.72}{m/s}$, nên nó đi xuống với tốc độ khoảng $\qty{0.22}{m/s}$ và rời khỏi mây.
+3. Gió trộn lớp không khí sát mặt đất với lớp không khí ấm hơn phía trên. Khi đó không khí ở dưới cùng không bao giờ nguội được như mặt đất, và nó vẫn ở trên điểm sương của mình.
+:::
+
+::: answer chk:wth-storms
+1. Ở cùng áp suất, không khí lạnh đặc hơn không khí nóng. Chất lưu đặc hơn chìm xuống dưới chất lưu nhẹ hơn, như nước nằm dưới dầu.
+2. Phía sau frông, một lớp không khí lạnh đặc hơn nằm sát mặt đất. Khi đó cột khí phía trên mỗi mét vuông chứa nhiều khối lượng hơn, và áp suất ở mặt đất là trọng lượng của cột khí đó.
+3. $\qty{125}{m/K} \times (20 - 15)\,\mathrm{K} = \qty{625}{m}$, cao gấp năm lần so với trước khi frông tới.
+4. Từ bắc sang tây là quay ngược chiều kim đồng hồ. Vùng áp thấp đã đi qua phía bắc của bạn.
 :::
 
 ## Bài tập
@@ -225,4 +238,122 @@ Theo dõi không khí qua ba bước: khô cho tới chân mây, theo @eq:wth-cl
 (c) Nó đi xuống $\qty{1700}{m}$ theo gradien khô và ấm lên tới $17{,}1 + 9{,}76 \times 1{,}7 = \qty{33.7}{°C}$.
 
 (d) Điểm sương ở bờ biển là $17{,}1 + 1{,}8 \times 1{,}7 = \qty{20.2}{°C}$. Khi đó $\varphi = p_\mathrm{s}(20{,}2)/p_\mathrm{s}(33{,}7) = 23{,}6/52{,}3 = 0{,}45$. Ở chân núi, nó là $p_\mathrm{s}(23)/p_\mathrm{s}(27) = 0{,}79$. Không khí đã để lại một phần nước của nó thành mưa trên sườn đón gió. Ẩn nhiệt của lượng nước đó ở lại trong không khí, nên không khí tới bờ biển nóng hơn và khô hơn lúc rời chân núi.
+:::
+
+::: answer exr:wth-kelvin
+(a) $2{,}2\,\%$, $0{,}22\,\%$ và $0{,}022\,\%$. (b) $\qty{0.22}{µm}$. (c) Muối hoà tan làm giảm áp suất hơi bão hoà của giọt nước.
+:::
+
+::: solution exr:wth-kelvin
+(a) Với $r = \qty{0.05}{µm} = \qty{50}{nm}$, phần đó là $1{,}1/50 = 0{,}022$, tức $2{,}2\,\%$. Bán kính lớn gấp mười thì phần đó nhỏ đi mười lần: $0{,}22\,\%$ ở $\qty{0.5}{µm}$ và $0{,}022\,\%$ ở $\qty{5}{µm}$.
+
+(b) Giọt lớn lên nếu $\qty{1.1}{nm}/r$ nhỏ hơn 0,005. Vậy $r > \qty{1.1}{nm}/0{,}005 = \qty{220}{nm} = \qty{0.22}{µm}$.
+
+(c) Hạt muối hút nước và tan thành một giọt nước muối. Các phân tử nước rời nước muối chậm hơn rời nước tinh khiết, nên áp suất hơi bão hoà trên giọt thấp hơn. Hiệu ứng này thắng sức ép của mặt cong, và giọt lớn lên trong không khí chỉ vừa đủ bão hoà.
+:::
+
+::: answer exr:wth-bottle-hard
+(a) $\qty{19.6}{°C}$. (b) $\qty{29.66}{hPa}$ và $\qty{23.9}{°C}$. (c) $\qty{4.3}{K}$, so với $\qty{3.3}{K}$. (d) $94\,\%$; không có mây.
+:::
+
+::: solution exr:wth-bottle-hard
+(a) Với $T \propto p^{2/7}$,
+$$ T_2 = \qty{298.15}{K} \times \left(\frac{101.3}{108.0}\right)^{2/7} = \qty{292.74}{K} = \qty{19.6}{°C} . $$
+
+(b) Trước khi xả, $p_\mathrm{v} = p_\mathrm{s}(\qty{25.0}{°C}) = \qty{31.62}{hPa}$. Nó giảm theo áp suất tổng, còn $\qty{31.62}{hPa} \times 101{,}3/108{,}0 = \qty{29.66}{hPa}$. Theo @eq:wth-dew-point, điểm sương là $\qty{23.9}{°C}$.
+
+(c) Không khí thấp hơn điểm sương của nó $23{,}9 - 19{,}6 = \qty{4.3}{K}$. Trong @ex:wth-bottle, nó thấp hơn $24{,}2 - 20{,}9 = \qty{3.3}{K}$. Bóp mạnh hơn thì làn mù dày hơn.
+
+(d) Ở $\qty{25.0}{°C}$, $\varphi = 29{,}66/31{,}62 = 0{,}94$. Không khí chưa bão hoà, nên không có mây hình thành. Chính sự nguội đi khi xả nhanh tạo ra mây, chứ không phải sự giảm áp suất.
+:::
+
+::: answer exr:wth-fog-night
+(a) $\qty{375}{m}$, gần với $\qty{427}{m}$ trong bản tin. (b) Độ cao bằng không, tức mây nằm trên mặt đất; sân bay chỉ nhìn lên được $\qty{30}{m}$. (c) Nắng làm ấm mặt đất, và sương mù bốc lên thành một lớp mây thấp.
+:::
+
+::: solution exr:wth-fog-night
+(a) $z_\mathrm{b} = \qty{125}{m/K} \times (21 - 18)\,\mathrm{K} = \qty{375}{m}$. Chân mây trong bản tin cao hơn $\qty{52}{m}$, nằm trong độ bất định do nhiệt độ đã được làm tròn.
+
+(b) Với $T = T_\mathrm{d}$, quy tắc cho $z_\mathrm{b} = 0$: mây nằm trên mặt đất, và đó là sương mù. Sân bay không nhìn thấy bầu trời và báo rằng nó chỉ nhìn lên được $\qty{30}{m}$.
+
+(c) Sau khi Mặt Trời mọc, nắng làm ấm mặt đất và lớp không khí phía trên. Nhiệt độ tăng lên trên điểm sương, nên các giọt nước sát mặt đất bay hơi trước. Sương mù bốc lên thành một lớp mây thấp, và chân của lớp mây cao dần suốt buổi sáng. Lúc 12:00, quy tắc cho $\qty{125}{m/K} \times \qty{3}{K} = \qty{375}{m}$, gần với $\qty{305}{m}$ trong bản tin.
+:::
+
+::: hint exr:wth-thunder-climb
+Hiệu nhiệt độ tăng $6{,}0 - 4{,}5 = \qty{1.5}{K}$ cho mỗi kilômét. Với (b), tìm nhiệt độ của không khí xung quanh ở $\qty{5}{km}$ theo kelvin. Với (c), lực tăng đều theo độ cao, nên công bằng lực trung bình nhân quãng đường; sau đó cho công bằng $v^2/2$.
+:::
+
+::: answer exr:wth-thunder-climb
+(a) $\qty{6}{K}$. (b) $\qty{0.22}{N/kg}$. (c) Khoảng $\qty{410}{J/kg}$ và $\qty{29}{m/s}$. (d) Sự hoà trộn với không khí xung quanh, trọng lượng của các giọt nước, và lực cản.
+:::
+
+::: solution exr:wth-thunder-climb
+(a) Qua $\qty{4}{km}$, hiệu nhiệt độ tăng $\qty{1.5}{K/km} \times \qty{4}{km} = \qty{6}{K}$.
+
+(b) Ở $\qty{5}{km}$, không khí xung quanh có nhiệt độ $24 - 6{,}0 \times 4 = \qty{0}{°C} = \qty{273}{K}$. Lực trên mỗi kilôgam là $\qty{9.807}{m/s^2} \times 6/273 = \qty{0.22}{N/kg}$.
+
+(c) Lực tăng từ không ở chân mây tới $\qty{0.22}{N/kg}$ ở $\qty{5}{km}$. Với $\Delta T$ trung bình $\qty{3}{K}$ và $T$ trung bình khoảng $\qty{285}{K}$, lực trung bình là $\qty{9.807}{m/s^2} \times 3/285 = \qty{0.103}{N/kg}$. Công trên quãng đường $\qty{4000}{m}$ là $\qty{0.103}{N/kg} \times \qty{4000}{m} = \qty{410}{J/kg}$. Nếu toàn bộ công chuyển thành chuyển động, $v = \sqrt{2 \times \qty{410}{J/kg}} = \qty{29}{m/s}$.
+
+(d) Ở rìa, không khí bốc lên hoà trộn với không khí mát hơn và khô hơn xung quanh, và mất một phần hơi ấm. Nó còn phải mang trọng lượng của các giọt nước, và không khí bị nó đẩy sang bên cản lại nó. Vì vậy luồng khí bốc lên thật chậm hơn, dù cỡ độ lớn là đúng.
+:::
+
+::: answer exr:wth-surge-depth
+(a) Khoảng $\qty{5.5}{km}$. (b) Dày gần gấp bốn lần. (c) Áp suất tăng trên cả vùng áp cao, và không khí phía trên lớp cũng nguội đi.
+:::
+
+::: solution exr:wth-surge-depth
+(a) Ở $T = \qty{284.15}{K}$, độ cao thang là $H = \qty{8318}{m}$. Khi đó
+$$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{21}{1011} \times \frac{284.15}{9} \times \qty{8318}{m} = \qty{5.5}{km} . $$
+
+(b) Frông ngày 19 tháng 3 dày $\qty{1.5}{km}$, nên lớp này dày gấp $5{,}5/1{,}5 = 3{,}7$ lần.
+
+(c) Mô hình dồn toàn bộ mức tăng áp suất vào một lớp lạnh sát mặt đất. Nhưng trong ba ngày đó, cả vùng áp cao trên Trung Quốc đã dịch xuống phía nam, và áp suất tăng trên một vùng rộng hàng nghìn kilômét. Không khí phía trên lớp cũng nguội đi. Cả hai thêm trọng lượng mà mô hình gán cho lớp lạnh, nên bề dày tính ra quá lớn. Qua ba ngày, thuỷ triều cũng không triệt tiêu hoàn toàn.
+:::
+
+::: answer exr:wth-front-slope
+(a) $\qty{120}{km}$. (b) $\qty{4}{h}$. (c) Frông lạnh dốc hơn, nên vùng không khí bốc lên của nó hẹp hơn.
+:::
+
+::: solution exr:wth-front-slope
+(a) Lớp không khí lạnh dày $\qty{1.5}{km}$ ở cách frông $80 \times \qty{1.5}{km} = \qty{120}{km}$ về phía sau.
+
+(b) Với tốc độ $\qty{30}{km/h}$, frông đi $\qty{120}{km}$ trong $\qty{4}{h}$.
+
+(c) Frông nóng cao lên khoảng $\qty{1}{m}$ cho mỗi $\qty{200}{m}$, nên độ dốc của nó thoải hơn hai tới bốn lần. Không khí nóng trượt lên trên một vùng rộng hơn hai tới bốn lần, và với cùng tốc độ, mây và mưa ở một nơi kéo dài lâu hơn hai tới bốn lần.
+:::
+
+::: answer exr:wth-yagi-where
+(a) $60°$, $110°$, $170°$ và $240°$ tính từ hướng bắc. (b) Từ phía đông đông bắc, vòng qua phía nam, tới phía tây tây nam. (c) Ngược chiều kim đồng hồ.
+:::
+
+::: solution exr:wth-yagi-where
+(a) Gió thổi về hướng ngược với hướng nó tới, tức là cộng thêm $180°$. Vùng áp thấp nằm lệch $90°$ về bên trái hướng đó, trừ đi $30°$ do ma sát, nên lệch $60°$ về bên trái. Tổng cộng, vùng áp thấp nằm ở hướng gió cộng $180° - 60° = 120°$. Kết quả là $300° + 120° = 60°$ lúc 14:00, $350° + 120° = 110°$ lúc 20:00, $50° + 120° = 170°$ lúc 22:00, và $120° + 120° = 240°$ lúc 6:00.
+
+(b) Vùng áp thấp nằm ở phía đông đông bắc sân bay vào buổi chiều, đông đông nam vào buổi tối, phía nam lúc 22:00 và tây tây nam vào buổi sáng. Nó đi qua phía nam sân bay, di chuyển về phía tây.
+
+(c) Nếu vùng áp thấp đi qua phía bắc, nó lần lượt nằm ở phía đông, phía bắc rồi phía tây. Khi đó gió lần lượt thổi từ hướng bắc, hướng tây rồi hướng nam, tức là đổi hướng ngược chiều kim đồng hồ.
+:::
+
+::: answer exr:wth-typhoon-rain
+(a) $\qty{3.1e12}{kg}$. (b) $\qty{7.7e18}{J}$. (c) $\qty{8.9e13}{W}$, khoảng 89 nghìn nhà máy điện.
+:::
+
+::: solution exr:wth-typhoon-rain
+(a) Hình tròn có diện tích $\pi \times (\qty{1e5}{m})^2 = \qty{3.14e10}{m^2}$. Lớp nước mưa dày $\qty{0.1}{m}$ có thể tích $\qty{3.14e9}{m^3}$ và khối lượng $\qty{3.1e12}{kg}$.
+
+(b) $Q = mL = \qty{3.14e12}{kg} \times \qty{2.45e6}{J/kg} = \qty{7.7e18}{J}$.
+
+(c) Trong một ngày dài $\qty{86400}{s}$, công suất là $\qty{7.7e18}{J}/\qty{86400}{s} = \qty{8.9e13}{W}$. Như vậy là $8{,}9 \times 10^{13}/10^{9} = 89\,000$ nhà máy điện $\qty{1}{GW}$.
+:::
+
+::: answer exr:wth-lab-cup
+(a) Trung bình $\qty{-0.57}{K}$, độ lệch chuẩn $\qty{0.35}{K}$. (b) Mỗi chân mây hạ xuống $\qty{71}{m}$. (c) $\qty{-54}{m}$; hai sai số có cỡ gần như nhau, và cả hai đều nhỏ hơn độ tản mát của chính các đám mây.
+:::
+
+::: solution exr:wth-lab-cup
+(a) Các hiệu là $-0{,}5$, $-1{,}0$, $-0{,}5$, $0$, $-1{,}0$, $-0{,}5$ và $\qty{-0.5}{K}$. Trung bình của chúng là $\qty{-4.0}{K}/7 = \qty{-0.57}{K}$, và độ lệch chuẩn là $\qty{0.35}{K}$.
+
+(b) Cộng $\qty{0.57}{K}$ vào mỗi số đọc của cốc làm $T - T_\mathrm{d}$ nhỏ đi $\qty{0.57}{K}$. Theo @eq:wth-cloud-base, mỗi chân mây hạ xuống $\qty{125}{m/K} \times \qty{0.57}{K} = \qty{71}{m}$.
+
+(c) Các chân mây đã hiệu chỉnh là 1366, 1429, 1116, 1054, 1179, 1116 và $\qty{866}{m}$. Trung bình của hiệu giữa chúng và chân mây trong bản tin là $\qty{-54}{m}$. Độ tản mát của cốc, $\qty{0.35}{K}$, làm chân mây lệch khoảng $\qty{44}{m}$. Sân bay làm tròn $T$ và $T_\mathrm{d}$ tới độ nguyên, điều này thêm khoảng $\qty{0.4}{K}$ vào $T - T_\mathrm{d}$, tức khoảng $\qty{50}{m}$. Hai sai số này tương đương nhau. Cả hai đều nhỏ hơn hiệu căn quân phương $\qty{143}{m}$, nên phần lớn độ tản mát đến từ chính các đám mây.
 :::

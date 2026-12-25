@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/11-weather-at-home/summary.md
-source_hash: "d8b121c2"
+source_hash: "5271d78d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,26 @@ reviewed_by: ""
 - Với 1007 bản tin buổi chiều năm 2024 ở Nội Bài, đường thẳng khớp tốt nhất có hệ số góc $\qty{125}{m/K}$. Hệ số tương quan là $0{,}81$ và độ tản khoảng $\qty{170}{m}$.
 - Các lần thám không trên Hà Nội cho thấy gradien khô ở kilômét thấp nhất sau một buổi chiều nóng. Lên cao hơn, không khí lạnh đi chậm hơn, trung bình khoảng $\qty{6}{K/km}$, tới đỉnh tầng đối lưu gần $\qty{18}{km}$.
 
+*Mây và sương mù.*
+
+- Một giọt nhỏ chỉ lớn lên được khi không khí vượt quá bão hoà một lượng cỡ $\qty{1.1}{nm}$ chia cho bán kính của giọt. Giọt nước bắt đầu trên các hạt nhân ngưng tụ là muối, khói và bụi, cỡ $\qty{0.1}{µm}$, vài trăm tới vài nghìn hạt trong mỗi xentimét khối.
+- Một giọt mây $\qty{10}{µm}$ rơi với tốc độ $\qty{1.2}{cm/s}$, nên không khí bốc lên giữ được nó. Một đám mây tích nhỏ chứa khoảng $\qty{0.5}{g}$ giọt nước trong mỗi mét khối, ít hơn nhiều so với lượng hơi nước của nó. Một hạt mưa chứa khoảng một triệu giọt mây.
+- Bóp một chai chứa không khí ẩm có chút khói rồi thả ra, ta được một đám mây: không khí giãn nở, lạnh đi khoảng $\qty{4}{K}$ theo $T \propto p^{2/7}$ và xuống dưới điểm sương của nó.
+- Sương mù bức xạ hình thành vào những đêm trời quang, lặng gió, và lấp đầy các thung lũng. Sương mù bình lưu hình thành khi không khí ẩm từ biển tràn qua mặt đất lạnh hơn. Ở Nội Bài năm 2024, cả 43 bản tin có sương mù đều rơi vào tháng 1 tới tháng 4, giữa 1:30 và 11:00, khi gió nhẹ.
+- Phía trên chân mây, đám mây lạnh đi khoảng $\qty{4}{K/km}$ tới $\qty{5}{K/km}$, chậm hơn không khí xung quanh, nên nó bốc lên tới đỉnh tầng đối lưu thành một cơn dông. Nội Bài nghe tiếng sấm vào 74 ngày của năm 2024, thường nhất vào buổi tối.
+
+*Frông và bão.*
+
+- Một khối khí mang nhiệt độ và lượng nước của vùng nơi nó nằm. Một frông là ranh giới giữa hai khối khí, với không khí lạnh đặc hơn nằm bên dưới.
+- Ở frông lạnh ngày 19 tháng 3 năm 2024, gió đổi sang hướng đông bắc, không khí lạnh đi $\qty{5}{K}$ và frông làm áp suất tăng $\qty{3}{hPa}$, ngoài phần của thuỷ triều khí quyển. Lớp không khí lạnh dày khoảng $\qty{1.5}{km}$, $D = (\Delta p/p)(T/\Delta T)H$.
+- Không khí ấm và ẩm bị đẩy lên dọc một frông sẽ lạnh tới điểm sương và tạo ra mây và mưa.
+- Một cơn bão lấy năng lượng từ ẩn nhiệt của hơi nước bốc lên từ mặt biển ấm. Áp suất thấp ở tâm của nó đòi hỏi một lõi ấm hơn không khí xung quanh khoảng $\qty{12}{K}$, với Yagi ở $\qty{915}{hPa}$.
+- Ở nửa bắc của Trái Đất, khi gió thổi sau lưng bạn thì vùng áp thấp ở bên trái. Gió ở Nội Bài quay theo chiều kim đồng hồ khi Yagi đi qua ở phía nam.
+
+*Bài thực hành.*
+
+- Một cốc kim loại mỏng đựng nước đá mờ hơi nước ở điểm sương, sai lệch trong khoảng nửa kelvin, và chân mây suy ra theo quy tắc $\qty{125}{m/K}$.
+
 ## Đại lượng
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
@@ -44,6 +64,7 @@ reviewed_by: ""
 | gradien đoạn nhiệt khô | $\Gamma_\mathrm{d}$ | $g/c_p$ | $\mathrm{K/km}$ |
 | tốc độ giảm của điểm sương theo độ cao | $\Gamma_\mathrm{dp}$ | $(Mg/(RT))\,(243{,}04 + T_\mathrm{d})^2/(17{,}625 \times 243{,}04)$ | $\mathrm{K/km}$ |
 | chân mây | $z_\mathrm{b}$ | $(T - T_\mathrm{d})/(\Gamma_\mathrm{d} - \Gamma_\mathrm{dp})$ | $\mathrm{m}$ |
+| bề dày của lớp không khí lạnh ở một frông | $D$ | $(\Delta p/p)(T/\Delta T)H$ | $\mathrm{m}$ |
 
 ## Kí hiệu
 
@@ -65,3 +86,8 @@ reviewed_by: ""
 | $\Gamma_\mathrm{d}$ | gradien đoạn nhiệt khô | @sec:wth-lapse-rate |
 | $\Gamma_\mathrm{dp}$ | tốc độ giảm điểm sương của một khối khí bốc lên | @sec:wth-lapse-rate |
 | $z_\mathrm{b}$ | độ cao của chân mây | @sec:wth-lapse-rate |
+| $r$ | bán kính của một giọt nước | @sec:wth-clouds |
+| $\rho_\mathrm{w}$ | khối lượng riêng của nước lỏng | @sec:wth-clouds |
+| $D$ | bề dày của một lớp không khí | @sec:wth-storms |
+| $\Delta T$ | hiệu nhiệt độ giữa hai khối khí | @sec:wth-storms |
+| $\overline{T}$ | nhiệt độ trung bình của một cột không khí | @sec:wth-storms |

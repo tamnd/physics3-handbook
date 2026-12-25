@@ -1,0 +1,59 @@
+# B1, chapter 11, fig:wth-yagi. Typhoon Yagi at Noi Bai, 6-9 September 2024, local time, from the METAR reports
+# of data/B1/hanoi-weather (every 30 min; the three missing pressures and two missing winds are filled linearly,
+# a missing direction with the one before). The reader moves the time t, in hours after 0:00 on 6 September. The
+# picture draws the pressure QNH and the pressure with the daily tide of September taken away (_b1_11.tide(9), by
+# the local hour), as the still picture figs/B1/b1-11-yagi.py does, with a cursor at t, and a compass with an arrow
+# that points where the wind blows to, longer for a stronger mean wind.
+inputs:
+  - key: t
+    label:
+      en: "Time after 0:00 on 6 September 2024, local time, <var>t</var> (h)"
+      vi: "Thời gian sau 0:00 ngày 6 tháng 9 năm 2024, giờ địa phương, <var>t</var> (h)"
+    min: 0
+    max: 72
+    step: 0.5
+    start: 42
+readout:
+  - key: p
+    label:
+      en: "pressure, <var>p</var>"
+      vi: "áp suất, <var>p</var>"
+    unit: "hPa"
+    digits: 0
+  - key: q
+    label:
+      en: "pressure with the tide taken away"
+      vi: "áp suất đã trừ thuỷ triều"
+    unit: "hPa"
+    digits: 1
+  - key: v
+    label:
+      en: "mean wind, <var>v</var>"
+      vi: "gió trung bình, <var>v</var>"
+    unit: "m/s"
+    digits: 1
+  - key: dir
+    label:
+      en: "the wind blows from"
+      vi: "gió thổi từ hướng"
+    unit: "°"
+    digits: 0
+say:
+  calm:
+    en: "The pressure is {p} hPa, or {q} hPa with the tide taken away. The wind blows from {dir}° at {v} m/s."
+    vi: "Áp suất là {p} hPa, hay {q} hPa khi đã trừ thuỷ triều. Gió thổi từ hướng {dir}° với tốc độ {v} m/s."
+  storm:
+    en: "The pressure is {p} hPa, or {q} hPa with the tide taken away. The wind blows from {dir}° at {v} m/s, a gale: the typhoon is close."
+    vi: "Áp suất là {p} hPa, hay {q} hPa khi đã trừ thuỷ triều. Gió thổi từ hướng {dir}° với tốc độ {v} m/s, gió mạnh: cơn bão đang ở gần."
+# sec:wth-air-pressure and the still picture: the low of 985 hPa at 18:00 on 7 September (t = 42), with the wind
+# from 330° at 14.9 m/s; the tide of September at 18:00 is -1.86 hPa. sec:wth-storms: the wind turned clockwise,
+# from 300° at 14:00 (t = 38) through 50° at 22:00 (t = 46) to 120° at 6:00 on 8 September (t = 54).
+checks:
+  - in: {t: 42}
+    out: {p: 985, q: 986.86, v: 14.9, dir: 330, say: storm}
+  - in: {t: 0}
+    out: {p: 1001, q: 1000.21, v: 3.1, dir: 290, say: calm}
+  - in: {t: 46}
+    out: {p: 990, q: 989.14, v: 13.9, dir: 50, say: storm}
+  - in: {t: 54}
+    out: {p: 998, q: 997.41, v: 6.7, dir: 120, say: calm}

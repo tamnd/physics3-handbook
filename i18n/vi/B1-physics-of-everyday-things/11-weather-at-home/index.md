@@ -1,7 +1,7 @@
 ---
 title: Thời tiết quanh nhà
 source: content/B1-physics-of-everyday-things/11-weather-at-home/index.md
-source_hash: "f00e22cb"
+source_hash: "3af89ace"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy nhìn lên trời vào một buổi chiều nóng của mùa mưa. Những 
 
 Vậy câu hỏi của chương này là: hôm nay chân mây trên nhà bạn cao bao nhiêu? Hai con số trong một ứng dụng thời tiết trả lời được câu hỏi đó. Không khí gần mặt đất mang theo hơi nước, và áp suất của hơi nước là một phần của áp suất không khí. Khối khí ấm bốc lên sẽ tới chỗ áp suất thấp hơn, giãn ra và nguội đi. Tới một độ cao nào đó, nó nguội tới nhiệt độ mà hơi nước phải ngưng thành giọt. Mây bắt đầu ở đó.
 
-Ta bắt đầu với áp suất không khí: khí áp kế chỉ gì, vì sao số đọc dao động hai lần mỗi ngày, và nó giảm thế nào trước một cơn bão. Rồi ta đo lượng nước trong không khí bằng độ ẩm tương đối và điểm sương. Ta sẽ thấy vì sao nóng ẩm thấy nóng hơn nóng khô. Tiếp theo ta theo một khối khí bốc lên và tìm xem nó nguội nhanh tới đâu. Số liệu của cả một năm sẽ kiểm tra quy tắc 125. Các mục sau dựng mây và mưa từ những mảnh ghép này, rồi theo một frông lạnh và một cơn bão qua Hà Nội. Gần cuối chương có một bài thực hành với cốc nước đá.
+Ta bắt đầu với áp suất không khí: khí áp kế chỉ gì, vì sao số đọc dao động hai lần mỗi ngày, và nó giảm thế nào trước một cơn bão. Rồi ta đo lượng nước trong không khí bằng độ ẩm tương đối và điểm sương. Ta sẽ thấy vì sao nóng ẩm thấy nóng hơn nóng khô. Tiếp theo ta theo một khối khí bốc lên và tìm xem nó nguội nhanh tới đâu. Số liệu của cả một năm sẽ kiểm tra quy tắc 125. @sec:wth-clouds dựng mây, sương mù và mưa từ những mảnh ghép này, và @sec:wth-storms theo một frông lạnh và một cơn bão qua Hà Nội. Trong bài thực hành của @sec:wth-station-lab, bạn đo điểm sương bằng một cốc nước đá.
 
 ## Mục tiêu
 
@@ -26,6 +26,8 @@ Sau chương này bạn có thể:
 - giải thích sương, sương mù và tường ẩm bằng điểm sương, và đọc chỉ số nhiệt;
 - suy ra tốc độ nguội của không khí khô khi bốc lên, và tìm chân của một đám mây tích từ nhiệt độ và điểm sương;
 - kiểm tra quy tắc chân mây trên số liệu một năm của sân bay và trên số liệu thám không của bóng thời tiết;
+- giải thích vì sao giọt nước cần hạt bụi để hình thành, tạo mây trong một chai nhựa, và giải thích sương mù và dông;
+- đọc bản ghi của một frông lạnh và của một cơn bão, và ước lượng bề dày của lớp không khí lạnh và độ ấm của lõi bão;
 - đo điểm sương ở nhà bằng một cốc nước đá, và dự đoán chân mây trong ngày.
 
 ## Bạn đã sẵn sàng chưa?

@@ -29,6 +29,19 @@ title: Solutions
 3. The walls of the bottle hold its volume fixed. The air inside cannot expand, so it does no work and keeps its temperature. The pressure difference across the walls grows instead. A parcel has no walls: it expands until its pressure matches the air around it, and the work of that expansion cools it.
 :::
 
+::: answer chk:wth-clouds
+1. Surface tension squeezes the drop and raises the pressure inside it, so molecules leave its curved surface faster than they leave flat water. At $100\,\%$ the vapour gives back only what flat water loses. The small drop loses more than it gains and shrinks.
+2. The cloud drops fall through the air at $\qty{0.012}{m/s}$, so they go up with the air at about $\qty{0.49}{m/s}$. The drizzle drop falls through the air at $\qty{0.72}{m/s}$, so it goes down at about $\qty{0.22}{m/s}$ and leaves the cloud.
+3. Wind stirs the air near the ground with the warmer air above it. The air at the bottom then never cools as far as the ground, and it stays above its dew point.
+:::
+
+::: answer chk:wth-storms
+1. At the same pressure cold air is denser than warm air. The denser fluid sinks under the lighter one, as water lies under oil.
+2. Behind the front a layer of denser cold air lies near the ground. The column above each square metre then holds more mass, and the pressure at the ground is its weight.
+3. $\qty{125}{m/K} \times (20 - 15)\,\mathrm{K} = \qty{625}{m}$, five times higher than before the front.
+4. From the north to the west is an anticlockwise turn. The low passed to your north.
+:::
+
 ## Problems
 
 ::: answer exr:wth-dalat
@@ -221,4 +234,122 @@ Follow the air in three steps: dry up to the cloud base, by @eq:wth-cloud-base; 
 (c) It comes down $\qty{1700}{m}$ at the dry rate and warms to $17.1 + 9.76 \times 1.7 = \qty{33.7}{°C}$.
 
 (d) The dew point at the coast is $17.1 + 1.8 \times 1.7 = \qty{20.2}{°C}$. Then $\varphi = p_\mathrm{s}(20.2)/p_\mathrm{s}(33.7) = 23.6/52.3 = 0.45$. At the foot it was $p_\mathrm{s}(23)/p_\mathrm{s}(27) = 0.79$. The air left part of its water as rain on the slope that faces the wind. The latent heat of that water stayed in the air, so the air reaches the coast hotter and drier than it left the foot.
+:::
+
+::: answer exr:wth-kelvin
+(a) $2.2\,\%$, $0.22\,\%$ and $0.022\,\%$. (b) $\qty{0.22}{µm}$. (c) The dissolved salt lowers the saturation vapour pressure of the drop.
+:::
+
+::: solution exr:wth-kelvin
+(a) For $r = \qty{0.05}{µm} = \qty{50}{nm}$ the fraction is $1.1/50 = 0.022$, which is $2.2\,\%$. A radius ten times larger gives ten times less: $0.22\,\%$ at $\qty{0.5}{µm}$ and $0.022\,\%$ at $\qty{5}{µm}$.
+
+(b) The drop grows if $\qty{1.1}{nm}/r$ is below 0.005. So $r > \qty{1.1}{nm}/0.005 = \qty{220}{nm} = \qty{0.22}{µm}$.
+
+(c) A grain of salt takes up water and dissolves into a drop of brine. Water molecules leave brine more slowly than they leave pure water, so the saturation vapour pressure over the drop is lower. That outweighs the squeeze of the curved surface, and the drop grows in air that is barely saturated.
+:::
+
+::: answer exr:wth-bottle-hard
+(a) $\qty{19.6}{°C}$. (b) $\qty{29.66}{hPa}$ and $\qty{23.9}{°C}$. (c) $\qty{4.3}{K}$, against $\qty{3.3}{K}$. (d) $94\,\%$; no cloud.
+:::
+
+::: solution exr:wth-bottle-hard
+(a) With $T \propto p^{2/7}$,
+$$ T_2 = \qty{298.15}{K} \times \left(\frac{101.3}{108.0}\right)^{2/7} = \qty{292.74}{K} = \qty{19.6}{°C} . $$
+
+(b) Before the release $p_\mathrm{v} = p_\mathrm{s}(\qty{25.0}{°C}) = \qty{31.62}{hPa}$. It falls with the total pressure, to $\qty{31.62}{hPa} \times 101.3/108.0 = \qty{29.66}{hPa}$. By @eq:wth-dew-point the dew point is $\qty{23.9}{°C}$.
+
+(c) The air is $23.9 - 19.6 = \qty{4.3}{K}$ below its dew point. In @ex:wth-bottle it was $24.2 - 20.9 = \qty{3.3}{K}$ below. The harder squeeze makes a thicker mist.
+
+(d) At $\qty{25.0}{°C}$, $\varphi = 29.66/31.62 = 0.94$. The air is below saturation, and no cloud forms. The cooling of a fast release makes the cloud, not the fall of pressure.
+:::
+
+::: answer exr:wth-fog-night
+(a) $\qty{375}{m}$, close to the reported $\qty{427}{m}$. (b) Zero height, a cloud on the ground; the airport could see only $\qty{30}{m}$ upward. (c) The sun warmed the ground, and the fog lifted into a low cloud.
+:::
+
+::: solution exr:wth-fog-night
+(a) $z_\mathrm{b} = \qty{125}{m/K} \times (21 - 18)\,\mathrm{K} = \qty{375}{m}$. The reported base is $\qty{52}{m}$ higher, within the uncertainty of the rounded temperatures.
+
+(b) With $T = T_\mathrm{d}$ the rule gives $z_\mathrm{b} = 0$: the cloud sits on the ground, which is fog. The airport could not see the sky and reported that it could see only $\qty{30}{m}$ upward.
+
+(c) After sunrise the sun warmed the ground and the air above it. The temperature rose above the dew point, so the drops near the ground evaporated first. The fog lifted into a low cloud, whose base rose through the morning. At 12:00 the rule gives $\qty{125}{m/K} \times \qty{3}{K} = \qty{375}{m}$, near the reported $\qty{305}{m}$.
+:::
+
+::: hint exr:wth-thunder-climb
+The difference grows by $6.0 - 4.5 = \qty{1.5}{K}$ for each kilometre. For (b), find the temperature of the air around at $\qty{5}{km}$ in kelvin. For (c), the force grows in step with the height, so the work is the mean force times the distance; then set the work equal to $v^2/2$.
+:::
+
+::: answer exr:wth-thunder-climb
+(a) $\qty{6}{K}$. (b) $\qty{0.22}{N/kg}$. (c) About $\qty{410}{J/kg}$ and $\qty{29}{m/s}$. (d) Mixing with the air around, the weight of the drops, and drag.
+:::
+
+::: solution exr:wth-thunder-climb
+(a) Over $\qty{4}{km}$ the difference grows by $\qty{1.5}{K/km} \times \qty{4}{km} = \qty{6}{K}$.
+
+(b) The air around is at $24 - 6.0 \times 4 = \qty{0}{°C} = \qty{273}{K}$ at $\qty{5}{km}$. The force on each kilogram is $\qty{9.807}{m/s^2} \times 6/273 = \qty{0.22}{N/kg}$.
+
+(c) The force grows from zero at the base to $\qty{0.22}{N/kg}$ at $\qty{5}{km}$. With a mean $\Delta T = \qty{3}{K}$ and a mean $T$ of about $\qty{285}{K}$, the mean force is $\qty{9.807}{m/s^2} \times 3/285 = \qty{0.103}{N/kg}$. The work over $\qty{4000}{m}$ is $\qty{0.103}{N/kg} \times \qty{4000}{m} = \qty{410}{J/kg}$. If all of it went into motion, $v = \sqrt{2 \times \qty{410}{J/kg}} = \qty{29}{m/s}$.
+
+(d) The rising air mixes at its edges with cooler, drier air around it, which takes away part of its warmth. It also carries the weight of its drops, and the air it pushes aside drags on it. So real updrafts are slower, though the size is right.
+:::
+
+::: answer exr:wth-surge-depth
+(a) About $\qty{5.5}{km}$. (b) Nearly four times deeper. (c) The rise of the whole high, and the cooling of the air above the layer.
+:::
+
+::: solution exr:wth-surge-depth
+(a) At $T = \qty{284.15}{K}$ the scale height is $H = \qty{8318}{m}$. Then
+$$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{21}{1011} \times \frac{284.15}{9} \times \qty{8318}{m} = \qty{5.5}{km} . $$
+
+(b) The front of 19 March was $\qty{1.5}{km}$ deep, so this is $5.5/1.5 = 3.7$ times deeper.
+
+(c) The model puts all of the rise into one cold layer at the ground. Over three days, though, the whole high over China moved south, and the pressure rose over a region thousands of kilometres across. The air above the layer also cooled. Both add weight that the model puts into the layer, so its depth comes out too large. Over three days the tide also does not cancel exactly.
+:::
+
+::: answer exr:wth-front-slope
+(a) $\qty{120}{km}$. (b) $\qty{4}{h}$. (c) A cold front is steeper, so its zone of rising air is narrower.
+:::
+
+::: solution exr:wth-front-slope
+(a) The cold air is $\qty{1.5}{km}$ deep at $80 \times \qty{1.5}{km} = \qty{120}{km}$ behind the front.
+
+(b) At $\qty{30}{km/h}$ the front moves $\qty{120}{km}$ in $\qty{4}{h}$.
+
+(c) A warm front rises about $\qty{1}{m}$ for each $\qty{200}{m}$, so its slope is two to four times gentler. The warm air rides up over a zone two to four times wider, and the cloud and the rain over a place last two to four times longer at the same speed.
+:::
+
+::: answer exr:wth-yagi-where
+(a) $60°$, $110°$, $170°$ and $240°$ from north. (b) From east-north-east, past the south, to west-south-west. (c) Anticlockwise.
+:::
+
+::: solution exr:wth-yagi-where
+(a) The wind blows towards the direction opposite to where it comes from, $180°$ more. The low lies $90°$ to the left of that, less the $30°$ of friction, so $60°$ to the left. In all, the low lies at the wind direction plus $180° - 60° = 120°$. That gives $300° + 120° = 60°$ at 14:00, $350° + 120° = 110°$ at 20:00, $50° + 120° = 170°$ at 22:00, and $120° + 120° = 240°$ at 6:00.
+
+(b) The low lay east-north-east of the airport in the afternoon, east-south-east in the evening, south at 22:00 and west-south-west in the morning. It passed south of the airport, moving west.
+
+(c) If the low passes to the north, it lies to the east, then the north, then the west. The wind then comes from the north, then the west, then the south, an anticlockwise turn.
+:::
+
+::: answer exr:wth-typhoon-rain
+(a) $\qty{3.1e12}{kg}$. (b) $\qty{7.7e18}{J}$. (c) $\qty{8.9e13}{W}$, about 89 thousand power stations.
+:::
+
+::: solution exr:wth-typhoon-rain
+(a) The disc has the area $\pi \times (\qty{1e5}{m})^2 = \qty{3.14e10}{m^2}$. Rain $\qty{0.1}{m}$ deep has the volume $\qty{3.14e9}{m^3}$ and the mass $\qty{3.1e12}{kg}$.
+
+(b) $Q = mL = \qty{3.14e12}{kg} \times \qty{2.45e6}{J/kg} = \qty{7.7e18}{J}$.
+
+(c) Over a day of $\qty{86400}{s}$ the power is $\qty{7.7e18}{J}/\qty{86400}{s} = \qty{8.9e13}{W}$. That is $\num{8.9e13}/\num{1e9} = \num{89000}$ power stations of $\qty{1}{GW}$.
+:::
+
+::: answer exr:wth-lab-cup
+(a) Mean $\qty{-0.57}{K}$, standard deviation $\qty{0.35}{K}$. (b) Each base falls by $\qty{71}{m}$. (c) $\qty{-54}{m}$; the two errors are about the same size, and both are smaller than the scatter of the clouds.
+:::
+
+::: solution exr:wth-lab-cup
+(a) The differences are $-0.5$, $-1.0$, $-0.5$, $0$, $-1.0$, $-0.5$ and $\qty{-0.5}{K}$. Their mean is $\qty{-4.0}{K}/7 = \qty{-0.57}{K}$, and their standard deviation is $\qty{0.35}{K}$.
+
+(b) Adding $\qty{0.57}{K}$ to each cup reading makes $T - T_\mathrm{d}$ smaller by $\qty{0.57}{K}$. By @eq:wth-cloud-base each base falls by $\qty{125}{m/K} \times \qty{0.57}{K} = \qty{71}{m}$.
+
+(c) The corrected bases are 1366, 1429, 1116, 1054, 1179, 1116 and $\qty{866}{m}$. Their mean minus the reported bases is $\qty{-54}{m}$. The scatter of the cup, $\qty{0.35}{K}$, moves the base by about $\qty{44}{m}$. The airport rounds $T$ and $T_\mathrm{d}$ to whole degrees, which adds about $\qty{0.4}{K}$ to $T - T_\mathrm{d}$, or about $\qty{50}{m}$. The two are alike. Both are smaller than the root-mean-square difference of $\qty{143}{m}$, so most of the scatter comes from the clouds themselves.
 :::

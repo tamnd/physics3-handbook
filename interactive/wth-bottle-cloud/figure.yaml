@@ -1,0 +1,79 @@
+# B1, chapter 11, fig:wth-bottle. The cloud in a bottle (ex:wth-bottle). Air in a bottle at the room temperature T
+# is squeezed and held at the pressure p_1 until it is back at T, with the relative humidity RH (100 % over warm
+# water), then released fast to the room pressure p_0 = 101.3 kPa. It cools as an ideal diatomic gas does in a fast
+# expansion, T_2 = T (p_0/p_1)^(2/7), with T in kelvin; its vapour pressure falls in step with the pressure,
+# p_v = RH p_s(T) p_0/p_1, with p_s of the Magnus formula (eq:wth-magnus), and its dew point is that of p_v
+# (eq:wth-dew-point). A mist forms when T_2 is below the dew point. The reader sets p_1, T and RH. The picture draws
+# the bottle, grey when a mist forms, and a scale of temperature with T, the dew point and T_2.
+inputs:
+  - key: p1
+    label:
+      en: "Pressure while squeezed, <var>p</var><sub>1</sub> (kPa)"
+      vi: "Áp suất khi bóp, <var>p</var><sub>1</sub> (kPa)"
+    min: 101.3
+    max: 110
+    step: 0.1
+    start: 106.3
+  - key: T
+    label:
+      en: "Room temperature, <var>T</var> (°C)"
+      vi: "Nhiệt độ phòng, <var>T</var> (°C)"
+    min: 15
+    max: 35
+    step: 0.5
+    start: 25
+  - key: rh
+    label:
+      en: "Relative humidity while held, <var>RH</var> (%)"
+      vi: "Độ ẩm tương đối khi giữ, <var>RH</var> (%)"
+    min: 50
+    max: 100
+    step: 1
+    start: 100
+readout:
+  - key: t2
+    label:
+      en: "temperature after the release, <var>T</var><sub>2</sub>"
+      vi: "nhiệt độ sau khi thả, <var>T</var><sub>2</sub>"
+    unit: "°C"
+    digits: 1
+  - key: pv
+    label:
+      en: "vapour pressure after the release, <var>p</var><sub>v</sub>"
+      vi: "áp suất hơi sau khi thả, <var>p</var><sub>v</sub>"
+    unit: "hPa"
+    digits: 2
+  - key: td
+    label:
+      en: "dew point after the release, <var>T</var><sub>d</sub>"
+      vi: "điểm sương sau khi thả, <var>T</var><sub>d</sub>"
+    unit: "°C"
+    digits: 1
+  - key: gap
+    label:
+      en: "<var>T</var><sub>d</sub> − <var>T</var><sub>2</sub>"
+      vi: "<var>T</var><sub>d</sub> − <var>T</var><sub>2</sub>"
+    unit: "K"
+    digits: 1
+say:
+  mist:
+    en: "The air cools to {t2} °C, {gap} K below its dew point of {td} °C. A mist forms on the smoke."
+    vi: "Không khí nguội tới {t2} °C, thấp hơn điểm sương {td} °C của nó {gap} K. Sương hình thành trên các hạt khói."
+  clear:
+    en: "The air cools to {t2} °C, but its dew point is only {td} °C. It stays clear."
+    vi: "Không khí nguội tới {t2} °C, nhưng điểm sương của nó chỉ là {td} °C. Nó vẫn trong."
+  none:
+    en: "Without a squeeze the air does not cool, and nothing happens."
+    vi: "Không bóp thì không khí không nguội đi, và không có gì xảy ra."
+# ex:wth-bottle: from 106.3 kPa and 25.0 °C the air cools to 20.9 °C, its vapour pressure falls from 31.62 to
+# 30.13 hPa, and its dew point is 24.2 °C, so it is 3.3 K below it. exr:wth-bottle-hard: from 108.0 kPa, 19.6 °C and
+# 29.66 hPa, dew point 23.9 °C. With the room air at 60 % the same squeeze leaves it clear.
+checks:
+  - in: {p1: 106.3, T: 25, rh: 100}
+    out: {t2: 20.923966658887934, pv: 30.13018442296094, td: 24.194358797323805, gap: 3.27039213843587, say: mist}
+  - in: {p1: 108, T: 25, rh: 100}
+    out: {t2: 19.593909186316694, pv: 29.655913001488404, td: 23.930109458710984, say: mist}
+  - in: {p1: 106.3, T: 25, rh: 60}
+    out: {say: clear}
+  - in: {p1: 101.3, T: 25, rh: 100}
+    out: {t2: 25, say: none}

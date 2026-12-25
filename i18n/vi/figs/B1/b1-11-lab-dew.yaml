@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-11-lab-dew.py in Vietnamese.
+'airport, °C': 'sân bay, °C'
+'cup, °C': 'cốc, °C'
+'(a)~dew point': '(a)~điểm sương'
+'reported, m': 'theo bản tin, m'
+'from the cup, m': 'từ cốc, m'
+'(b)~cloud base': '(b)~chân mây'
+? 'Two scatter plots with seven dots each and a dashed diagonal line where the two values are equal. Left: the dew point from the cup against the dew point of the airport, both from 19 to 25 degrees Celsius; the dots lie a little below the line. Right: the cloud base from the cup against the reported base, both from 800 to 1600 metres; the dots scatter on both sides of the line, the farthest one below it at a reported 1463 metres.'
+: 'Hai đồ thị chấm điểm, mỗi đồ thị có bảy chấm và một đường chéo nét đứt nơi hai giá trị bằng nhau. Bên trái: điểm sương từ cốc theo điểm sương của sân bay, cả hai từ 19 tới 25 độ C; các chấm nằm hơi thấp hơn đường chéo. Bên phải: chân mây tính từ cốc theo chân mây trong bản tin, cả hai từ 800 tới 1600 mét; các chấm rải ở cả hai phía của đường chéo, chấm xa nhất nằm dưới đường ở giá trị bản tin 1463 mét.'

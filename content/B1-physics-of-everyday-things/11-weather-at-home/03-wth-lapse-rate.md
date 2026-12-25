@@ -63,7 +63,7 @@ The air at the ground is at $\qty{32}{°C}$ with the dew point $\qty{24}{°C}$. 
 *Check.* At $\qty{1.02}{km}$ the parcel is at $32 - 9.76 \times 1.02 = \qty{22.0}{°C}$, and its dew point at $24 - 1.9 \times 1.02 = \qty{22.1}{°C}$. The two agree to the rounding. @fig:wth-crossing draws the two lines.
 :::
 
-::: figure fig:wth-crossing {fig=b1-11-crossing width=0.85}
+::: figure fig:wth-crossing {fig=b1-11-crossing width=0.85 interactive=wth-parcel}
 Air leaves the ground at $\qty{32}{°C}$ with the dew point $\qty{24}{°C}$. As it rises, its temperature falls at $\qty{9.76}{K/km}$ and its dew point at $\qty{1.9}{K/km}$. The lines meet at the cloud base, $\qty{1.02}{km}$. Above it the parcel no longer cools at the dry rate (dotted).
 :::
 
@@ -105,7 +105,7 @@ Two soundings of the air over Hanoi [@durre2018]. (a) 7:00 on 15 July 2024: the 
 
 Panel b tests the two rates. At 19:00 on 5 July the ground air was at $\qty{31.0}{°C}$ with the dew point $\qty{25.0}{°C}$. At the level of $\qty{930}{hPa}$, $\qty{688}{m}$ up, the balloon measured $\qty{24.4}{°C}$. The dry lapse rate predicts $\qty{24.3}{°C}$. The dew point there was $\qty{23.1}{°C}$, against $\qty{23.7}{°C}$ from @eq:wth-dew-lapse. After a hot afternoon, rising bubbles have stirred the lowest kilometre to the dry lapse rate. The air near $\qty{700}{m}$ is close to saturation. The rule gives a base at $\qty{750}{m}$ for this air.
 
-Panel a shows the whole height of the weather. From the ground to the tropopause the air cools on average by about $\qty{6}{K}$ for each kilometre, less than the dry rate. Above the cloud base, a rising parcel warms itself with the latent heat of the water that condenses, so it cools more slowly. A later section of this chapter takes up this moist rate. Above the tropopause the air warms again, and the weather stops. Over the tropics the tropopause is higher and colder than in the standard atmosphere, which is a mean for middle latitudes.
+Panel a shows the whole height of the weather. From the ground to the tropopause the air cools on average by about $\qty{6}{K}$ for each kilometre, less than the dry rate. Above the cloud base, a rising parcel warms itself with the latent heat of the water that condenses, so it cools more slowly. @sec:wth-clouds takes up this moist rate. Above the tropopause the air warms again, and the weather stops. Over the tropics the tropopause is higher and colder than in the standard atmosphere, which is a mean for middle latitudes.
 
 ::: check chk:wth-lapse
 1. A parcel leaves the ground at $\qty{33}{°C}$ and rises $\qty{1.5}{km}$ without reaching its dew point. What is its temperature?

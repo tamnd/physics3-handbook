@@ -1,0 +1,62 @@
+# B1, chapter 11, fig:wth-crossing. Where a rising parcel makes its cloud. The reader sets the temperature T and the
+# dew point T_d of the air at the ground. The parcel cools at the dry lapse rate g/c_p = 9.76 K/km
+# (eq:wth-dry-lapse, c_p = 7R/(2M)), and its dew point falls at (M g/(R T_layer)) (B + T_d)^2/(A B), in K/km, with the
+# Magnus constants A = 17.625, B = 243.04 °C and a layer at 27 °C (eq:wth-dew-lapse, _b1_11.dew_lapse). The two
+# straight lines meet at the cloud base z_c = (T - T_d)/(9.76 - Gamma_d), which the readout compares with the rule
+# 125 m/K x (T - T_d) (eq:wth-cloud-base). A dew point above T is taken as T. The picture draws both lines from the
+# ground to 3 km, as the still picture figs/B1/b1-11-crossing.py, with a dashed line at the base.
+inputs:
+  - key: T
+    label:
+      en: "Temperature at the ground, <var>T</var> (°C)"
+      vi: "Nhiệt độ ở mặt đất, <var>T</var> (°C)"
+    min: 15
+    max: 40
+    step: 0.5
+    start: 32
+  - key: td
+    label:
+      en: "Dew point at the ground, <var>T</var><sub>d</sub> (°C)"
+      vi: "Điểm sương ở mặt đất, <var>T</var><sub>d</sub> (°C)"
+    min: 5
+    max: 35
+    step: 0.5
+    start: 24
+readout:
+  - key: zc
+    label:
+      en: "cloud base where the lines cross, <var>z</var><sub>c</sub>"
+      vi: "chân mây nơi hai đường cắt nhau, <var>z</var><sub>c</sub>"
+    unit: "m"
+    digits: 0
+  - key: rule
+    label:
+      en: "cloud base by the rule, 125 m/K × (<var>T</var> − <var>T</var><sub>d</sub>)"
+      vi: "chân mây theo quy tắc, 125 m/K × (<var>T</var> − <var>T</var><sub>d</sub>)"
+    unit: "m"
+    digits: 0
+  - key: tc
+    label:
+      en: "temperature at the base"
+      vi: "nhiệt độ ở chân mây"
+    unit: "°C"
+    digits: 1
+say:
+  fog:
+    en: "The air at the ground is already at its dew point: the cloud sits on the ground as fog."
+    vi: "Không khí ở mặt đất đã ở điểm sương: mây nằm sát mặt đất thành sương mù."
+  base:
+    en: "The lines cross at {zc} m, where the parcel has cooled to {tc} °C. The rule gives {rule} m."
+    vi: "Hai đường cắt nhau ở {zc} m, nơi khối khí đã nguội tới {tc} °C. Quy tắc cho {rule} m."
+  high:
+    en: "The lines cross at {zc} m, above the top of the picture. The air is dry, and any cumulus has a high base."
+    vi: "Hai đường cắt nhau ở {zc} m, cao hơn đỉnh hình vẽ. Không khí khô, và mây tích nếu có thì chân mây cao."
+# ex:wth-cloud-base and the still picture: T = 32 °C and T_d = 24 °C give a crossing at 1.017 km, and the rule
+# 1000 m; the dew point falls at 1.9 K/km.
+checks:
+  - in: {T: 32, td: 24}
+    out: {zc: 1017.0396207915111, rule: 1000, tc: 22.072935247705765, say: base}
+  - in: {T: 20, td: 20}
+    out: {zc: 0, rule: 0, tc: 20, say: fog}
+  - in: {T: 38, td: 10}
+    out: {zc: 3474.189977848308, rule: 3500, say: high}

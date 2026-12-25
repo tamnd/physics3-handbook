@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/11-weather-at-home/exercises.md
-source_hash: "0eb4461b"
+source_hash: "e011c735"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,4 +78,50 @@ Lúc 13:00 ngày 5 tháng 7 năm 2024, một khối khí rời mặt đất ở 
 
 ::: figure fig:wth-exr-mountain {fig=b1-11-exr-mountain width=0.85}
 Không khí ẩm vượt qua một dãy núi. Nó bắt đầu ở chân núi, cao $\qty{200}{m}$, ở $\qty{27}{°C}$ với điểm sương $\qty{23}{°C}$. Nó bốc lên qua đỉnh ở $\qty{1700}{m}$ rồi đi xuống bờ biển ở mực nước biển. Một đám mây nằm trên sườn đón gió, và mưa rơi từ đám mây đó. Hình vẽ không theo tỉ lệ.
+:::
+
+## Mây và sương mù
+
+::: exercise exr:wth-kelvin (Giọt nước không có nhân) {level=1 kind=computation}
+Một giọt nước tinh khiết bán kính $r$ chỉ lớn lên trong không khí có áp suất hơi nước vượt mức bão hoà một phần bằng $\qty{1.1}{nm}/r$ (@sec:wth-clouds). (a) Tìm phần đó, theo phần trăm, với $r = \qty{0.05}{µm}$, $\qty{0.5}{µm}$ và $\qty{5}{µm}$. (b) Không khí trong mây vượt mức bão hoà $0{,}5\,\%$. Giọt nước tinh khiết nhỏ nhất có thể lớn lên trong đó là bao nhiêu? (c) Giọt nước bắt đầu trên những hạt muối biển nhỏ hơn nhiều so với đáp án (b) của bạn. Muối có vai trò gì?
+:::
+
+::: exercise exr:wth-bottle-hard (Bóp mạnh hơn) {level=2 kind=computation}
+Làm lại @ex:wth-bottle với một lần bóp mạnh hơn. Không khí bão hoà ở $\qty{25.0}{°C}$ được giữ ở $\qty{108.0}{kPa}$ rồi xả nhanh về $\qty{101.3}{kPa}$. (a) Tìm nhiệt độ sau khi xả. (b) Tìm áp suất hơi nước và điểm sương sau khi xả. (c) Không khí thấp hơn điểm sương của nó bao nhiêu kelvin? So sánh với lần bóp nhẹ hơn trong ví dụ. (d) Bây giờ chai được mở từ từ, nên không khí giữ ở $\qty{25.0}{°C}$. Sau khi xả, độ ẩm tương đối của nó là bao nhiêu, và mây có hình thành không?
+:::
+
+::: exercise exr:wth-fog-night (Một đêm sương mù) {level=2 kind=data}
+@fig:wth-exr-fog cho thấy các bản tin của Nội Bài từ 18:00 ngày 1 tháng 2 tới 12:00 ngày 2 tháng 2 năm 2024. Suốt đêm, gió chỉ $\qty{2.1}{m/s}$ hoặc yếu hơn. (a) Lúc 18:00, không khí ở $\qty{21}{°C}$ với điểm sương $\qty{18}{°C}$. Tìm chân mây theo @eq:wth-cloud-base và so sánh với giá trị $\qty{427}{m}$ trong bản tin. (b) Từ 2:00 tới 9:00, sân bay báo có sương mù. Quy tắc cho kết quả gì khi $T = T_\mathrm{d}$, và sân bay đã báo gì? (c) Lúc 12:00, không khí ở $\qty{23}{°C}$ với điểm sương $\qty{20}{°C}$, và chân mây được báo ở $\qty{305}{m}$. Giải thích trong một hai câu sương mù đã tan như thế nào.
+:::
+
+::: figure fig:wth-exr-fog {fig=b1-11-exr-fog width=1}
+Một đêm sương mù ở Nội Bài, 1 tới 2 tháng 2 năm 2024, giờ địa phương [@smith2011]. (a)~Nhiệt độ $T$ và điểm sương $T_\mathrm{d}$ trong các bản tin hằng giờ. (b)~Độ cao của lớp mây thấp nhất trong bản tin. Dải tô bóng đánh dấu những giờ có sương mù, khi sân bay không nhìn thấy bầu trời và báo độ cao mà nó nhìn lên được.
+:::
+
+::: exercise exr:wth-thunder-climb (Mây dông vươn lên nhanh tới đâu) {level=3 kind=estimation}
+Không khí trong mây rời chân mây ở $\qty{1}{km}$ với nhiệt độ bằng không khí xung quanh, $\qty{24}{°C}$. Trong mây, nó nguội đi $\qty{4.5}{K/km}$, còn không khí xung quanh nguội đi $\qty{6.0}{K/km}$. (a) Ở $\qty{5}{km}$, không khí trong mây ấm hơn không khí xung quanh bao nhiêu? (b) Lực đẩy lên trên mỗi kilôgam không khí ấm vào khoảng $g\,\Delta T/T$. Tìm lực đó ở $\qty{5}{km}$. (c) Ước lượng công thực hiện trên mỗi kilôgam từ $\qty{1}{km}$ tới $\qty{5}{km}$, và tốc độ mà nó đạt được nếu không mất chút công nào. (d) Gió hướng lên đo được trong các cơn dông thường là 10 tới $\qty{20}{m/s}$. Nêu một yếu tố lấy đi một phần tốc độ.
+:::
+
+## Frông và bão
+
+::: exercise exr:wth-surge-depth (Bề dày của đợt không khí lạnh tháng 1) {level=2 kind=data}
+Trong đợt không khí lạnh tháng 1 năm 2024 (@fig:wth-week), áp suất ở Nội Bài tăng $\qty{21}{hPa}$ trong ba ngày, từ khoảng $\qty{1011}{hPa}$. Nhiệt độ ban đêm giảm $\qty{9}{K}$, xuống $\qty{11}{°C}$. (a) Dùng mô hình của @ex:wth-front-depth để tìm bề dày của lớp không khí lạnh. (b) So sánh với bề dày của frông ngày 19 tháng 3. (c) Ở đây mô hình một lớp cho bề dày quá lớn. Nêu hai điều mà nó bỏ qua.
+:::
+
+::: exercise exr:wth-front-slope (Dưới cái nêm) {level=1 kind=computation}
+Một frông lạnh cao lên $\qty{1}{m}$ cho mỗi $\qty{80}{m}$ dọc theo mặt đất. (a) Lớp không khí lạnh dày $\qty{1.5}{km}$ ở cách frông tại mặt đất bao xa về phía sau? (b) Frông di chuyển với tốc độ $\qty{30}{km/h}$. Bao lâu sau khi frông đi qua nhà bạn thì lớp không khí lạnh phía trên bạn dày như vậy? (c) Vì sao mây và mưa của frông lạnh kéo dài ngắn hơn của frông nóng?
+:::
+
+::: exercise exr:wth-yagi-where (Bão Yagi ở đâu?) {level=2 kind=data}
+Ở Nội Bài ngày 7 và 8 tháng 9 năm 2024, gió thổi từ hướng $300°$ lúc 14:00, từ $350°$ lúc 20:00, từ $50°$ lúc 22:00 và từ $120°$ lúc 6:00 sáng hôm sau (@fig:wth-yagi-turn). (a) Dùng quy tắc Buys Ballot, với gió lệch $30°$ vào phía vùng áp thấp, để tìm hướng của vùng áp thấp ở mỗi thời điểm. (b) Phác đường đi của vùng áp thấp ngang qua sân bay. (c) Nếu tâm bão đi qua phía bắc sân bay, gió sẽ đổi hướng theo chiều nào?
+:::
+
+::: exercise exr:wth-typhoon-rain (Nhiệt trong nước mưa) {level=2 kind=computation}
+Một cơn bão đổ $\qty{100}{mm}$ mưa trong một ngày xuống một hình tròn bán kính $\qty{100}{km}$. (a) Tìm khối lượng nước mưa. (b) Tìm ẩn nhiệt toả ra khi chừng ấy hơi nước ngưng tụ, với $L = \qty{2.45}{MJ/kg}$. (c) Tìm công suất trung bình theo oát. Cần bao nhiêu nhà máy điện $\qty{1}{GW}$ để có công suất đó?
+:::
+
+## Bài thực hành
+
+::: exercise exr:wth-lab-cup (Cái cốc tốt tới đâu?) {level=2 kind=data}
+Dùng các số đọc mẫu của @lab:wth-home-station, hoặc số đọc của chính bạn. (a) Với mỗi ngày, tìm số đọc của cốc trừ điểm sương của sân bay. Tìm giá trị trung bình và độ lệch chuẩn. (b) Cốc đọc thấp vì thành cốc ấm hơn nước. Nếu bù giá trị trung bình ở (a) vào mỗi số đọc, chân mây tính từ cốc thay đổi thế nào? (c) Tìm giá trị trung bình của hiệu giữa chân mây đã hiệu chỉnh và chân mây trong bản tin. Cốc hay việc làm tròn trong bản tin của sân bay là nguồn sai số lớn hơn?
 :::
