@@ -24,6 +24,6 @@ Everyone talks about the weather, and sayings about it are older than any barome
 "Air cools as it rises because space is cold, and the mountains are closer to it." The cold of space does not reach down through the air. Rising air cools because it expands into lower pressure and does work on the air around it (@sec:wth-lapse-rate). The cloud in a bottle cools by $\qty{4}{K}$ without rising at all, only by expanding (@ex:wth-bottle). Air that sinks is squeezed and warms by the same rule.
 :::
 
-::: misconception mis:wth-barometer-dial (A barometer alone tells the weather)
+::: misconception mis:wth-barometer-dial (A barometer by itself tells the weather)
 "The barometer says Fair, so it will not rain." The words on an old dial are rough guides at best. In Hanoi the daily tide lowers the pressure by about $\qty{4}{hPa}$ from 10:00 to 16:00 (@sec:wth-air-pressure), more than the front of 19 March added (@ex:wth-front-depth). A barometer high in a tower reads lower than one on the ground. What tells you more is the change over a day, with the tide taken away, together with the wind and the dew point. A fall of $\qty{12}{hPa}$ in nine hours, as on 7 September 2024 when Yagi came, is a real warning.
 :::

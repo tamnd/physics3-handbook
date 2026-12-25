@@ -11,7 +11,7 @@ title: Notes
 
 **Steadman and the heat index.** In 1979 Robert Steadman built a model of a clothed person walking in the shade. It gives the temperature of dry air that would feel the same as damp air [@steadman1979]. In 1990 Lans Rothfusz fitted his tables with a formula in the temperature and the relative humidity [@rothfusz1990]. The US National Weather Service still uses it.
 
-**Buys Ballot and the wind.** In 1857 the Dutch meteorologist Christophorus Buys Ballot stated the rule that bears his name. With the wind at your back in the northern half of the Earth, the low pressure is on your left [@wallace2006]. Weather offices used it to tell from the wind alone where a storm lay, long before radar and satellites.
+**Buys Ballot and the wind.** In 1857 the Dutch meteorologist Christophorus Buys Ballot stated the rule that bears his name. With the wind at your back in the northern half of the Earth, the low pressure is on your left [@wallace2006]. Weather offices used it to tell from the wind by itself where a storm lay, long before radar and satellites.
 :::
 
 ## Sources and further reading

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/11-weather-at-home/notes.md
-source_hash: "96cbe026"
+source_hash: "105cd7cc"
 translator: agent
 reviewed_by: ""
 ---

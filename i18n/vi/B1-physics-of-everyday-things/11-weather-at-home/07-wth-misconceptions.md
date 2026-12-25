@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về thời tiết
 source: content/B1-physics-of-everyday-things/11-weather-at-home/07-wth-misconceptions.md
-source_hash: "55f02af6"
+source_hash: "47f41794"
 translator: agent
 reviewed_by: ""
 ---
