@@ -27,4 +27,6 @@ def ex_two_boxes(c):
         c.label(g(m, 0.5), name, pos="center")
     c.path(pts + [g(230, 0)], color="accent", width=style.CURVE)
     ph.dimension(c, g(-D / 2, 1), g(D / 2, 1), "d", offset=0.55)
-    ph.dimension(c, g(D / 2 - A / 2, 1), g(D / 2 + A / 2, 1), "a", offset=0.18)
+    ph.dimension(c, g(D / 2 - A / 2, 1), g(D / 2 + A / 2, 1), "", offset=0.18)
+    x, y = g(D / 2 + A / 2, 1)
+    c.label((x, y + 0.18), "a", pos="right", gap=3)

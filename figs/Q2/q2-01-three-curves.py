@@ -5,7 +5,7 @@ slit open. The dot marks the first dark place at GAP/2 = 0.092 mrad.
 
 import sys
 
-from phb.figlib import FULL, figure
+from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
 sys.path.insert(0, "figs/Q2")
@@ -26,6 +26,7 @@ def three_curves(c):
     g.curve(lambda t: 2 * one(t), color="series2", dash="dashed")
     g.curve(one, color="series3", dash="dotted")
     g.point(GAP / 2, 0, color="ink", r=2.2)
-    c.text(g(0.04, 3.75), "both slits", pos="right", size="footnotesize", gap=3, color="series1")
-    c.text(g(0.30, 2 * one(0.30)), "sum", pos="above right", size="footnotesize", gap=7, color="series2", halo=True)
-    c.text(g(-0.47, one(-0.47)), "one slit", pos="above left", size="footnotesize", gap=5, color="series3", halo=True)
+    for y, words, color, dash in ((3.7, "both slits", "series1", None), (3.3, "sum", "series2", "dashed"),
+                                  (2.9, "one slit", "series3", "dotted")):
+        c.path([g(-0.80, y), g(-0.68, y)], color=color, width=style.CURVE, dash=dash or "solid")
+        c.text(g(-0.67, y), words, pos="right", size="footnotesize", gap=2, color=color)
