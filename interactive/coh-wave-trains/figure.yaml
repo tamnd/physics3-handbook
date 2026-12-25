@@ -1,0 +1,73 @@
+# E3, chapter 8, fig:coh-fade. The fringes of the model with random jumps (eq:coh-model-fringes): computed, not
+# simulated. Two equal beams of irradiance I_1 with the delay tau give I / (2 I_1) = 1 + exp(-|tau|/tau0)
+# cos(2 pi nu0 tau), with the visibility V = exp(-|tau|/tau0). The reader sets the mean length tau0 of the trains
+# (2 to 40 periods 1/nu0) and the delay nu0 tau (0 to 80 periods); r = |tau|/tau0 is the delay in coherence times.
+# The sentence says strong for V >= 0.5, fading for 0.05 <= V < 0.5 and gone for V < 0.05 (beyond about 3 tau0).
+# At the start values, tau0 = 10/nu0 and nu0 tau = 0, the curve is the right half of the still picture
+# figs/E3/e3-08-fade.py (a), drawn from -40 to 40 periods with tau0 = 10/nu0, and V = 1.
+inputs:
+  - key: tau0
+    label:
+      en: "Mean length of a train, <var>τ</var><sub>0</sub> (periods 1/<var>ν</var><sub>0</sub>)"
+      vi: "Độ dài trung bình của một đoàn sóng, <var>τ</var><sub>0</sub> (chu kì 1/<var>ν</var><sub>0</sub>)"
+    min: 2
+    max: 40
+    step: 1
+    start: 10
+  - key: d
+    label:
+      en: "Delay, <var>ν</var><sub>0</sub><var>τ</var> (periods)"
+      vi: "Độ trễ, <var>ν</var><sub>0</sub><var>τ</var> (chu kì)"
+    min: 0
+    max: 80
+    step: 0.05
+    start: 0
+readout:
+  - key: V
+    label:
+      en: "visibility <var>V</var>"
+      vi: "độ rõ của vân <var>V</var>"
+    unit: ""
+    digits: 3
+  - key: r
+    label:
+      en: "delay in coherence times, <var>τ</var>/<var>τ</var><sub>0</sub>"
+      vi: "độ trễ tính theo thời gian kết hợp, <var>τ</var>/<var>τ</var><sub>0</sub>"
+    unit: ""
+    digits: 2
+say:
+  strong:
+    en: "The delay is {r} coherence times. Most pairs of moments have no jump of the phase between them, so the fringes are strong. The visibility is {V}."
+    vi: "Độ trễ bằng {r} lần thời gian kết hợp. Phần lớn các cặp thời điểm không có bước nhảy pha nào ở giữa, nên vân rõ. Độ rõ của vân là {V}."
+  fading:
+    en: "The delay is {r} coherence times. More than half of the pairs of moments have a jump of the phase between them, so the fringes fade. The visibility is {V}."
+    vi: "Độ trễ bằng {r} lần thời gian kết hợp. Hơn một nửa số cặp thời điểm có bước nhảy pha ở giữa, nên vân mờ dần. Độ rõ của vân là {V}."
+  gone:
+    en: "The delay is {r} coherence times, more than about 3. Almost every pair of moments has a jump of the phase between them, so the fringes are gone. The visibility is {V}."
+    vi: "Độ trễ bằng {r} lần thời gian kết hợp, hơn khoảng 3 lần. Gần như mọi cặp thời điểm đều có bước nhảy pha ở giữa, nên vân biến mất. Độ rõ của vân là {V}."
+# The values come from the formula of the text, computed with Python: V = exp(-r) and I = 1 + V cos(2 pi nu0 tau),
+# the irradiance in units of 2 I_1. For tau0 = 10/nu0: V = 1 at equal paths, exp(-0.05) = 0.951 at half a period
+# (a dark fringe, I = 1 - V), 1/e = 0.368 at tau0, exp(-0.69) = 0.502 and exp(-0.7) = 0.497 on the two sides of
+# V = 0.5, exp(-2.995) = 0.0500 and exp(-3) = 0.0498 on the two sides of V = 0.05 (the 5 percent at 3 tau0 of the
+# text), and 0.0998 near tau0 ln 10 = 2.30 tau0 (ex:coh-sodium-trains).
+checks:
+  - in: {tau0: 10, d: 0}
+    out: {V: 1.0, r: 0.0, I: 2.0, say: "strong"}
+  - in: {d: 0.5}
+    out: {V: 0.951229424500714, r: 0.05, I: 0.048770575499285984, say: "strong"}
+  - in: {d: 6.9}
+    out: {V: 0.5015760690660555, r: 0.69, I: 1.4057835638462217, say: "strong"}
+  - in: {d: 7}
+    out: {V: 0.4965853037914095, r: 0.7, I: 1.4965853037914094, say: "fading"}
+  - in: {d: 10}
+    out: {V: 0.36787944117144233, r: 1.0, I: 1.3678794411714423, say: "fading"}
+  - in: {d: 23.05}
+    out: {V: 0.09975880065361863, r: 2.305, I: 1.094876257419413, say: "fading"}
+  - in: {d: 29.95}
+    out: {V: 0.05003662708658628, r: 2.995, I: 1.0475876602441283, say: "fading"}
+  - in: {d: 30}
+    out: {V: 0.049787068367863944, r: 3.0, I: 1.0497870683678638, say: "gone"}
+  - in: {tau0: 40, d: 80}
+    out: {V: 0.1353352832366127, r: 2.0, I: 1.1353352832366128, say: "fading"}
+  - in: {tau0: 2, d: 80}
+    out: {V: 4.248354255291589e-18, r: 40.0, I: 1.0, say: "gone"}

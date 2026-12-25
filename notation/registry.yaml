@@ -1677,6 +1677,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the wavenumber $1/\lambda$'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the error of a distance modulus in magnitudes'
@@ -2007,6 +2010,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the delay of one beam behind the other'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the decay time of the amplitude of the sound'
@@ -2078,6 +2084,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the degree of coherence, as $\lvert\gamma(\tau)\rvert$'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the normal gravity at a latitude and a height'
@@ -2152,6 +2161,9 @@ symbols:
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the standard deviation of the intervals'
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the spectrum, the part of the power per unit of frequency or wavenumber, of area 1'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the spread of the residuals of a fit, with $n - 1$ in its mean'
@@ -2684,6 +2696,9 @@ symbols:
     concept: elongation
     volume: A1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the width of a spectrum in wavelength'
       # A1 chapter 5, sections 01 and 02 (part A) and section 05 (part C)
       - scope: A1/05-spectra
         meaning: the smallest difference of wavelength that a grating separates; in section 05, the shift of a line from its wavelength at rest
@@ -3116,6 +3131,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the path difference of the two arms'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the gap between two results'
@@ -3596,6 +3614,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the phase difference of two beams'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the declination of a galaxy'
@@ -5092,6 +5113,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the horizontal coordinate of the bob from the pivot in Tracker'
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the path difference in a Michelson, $c\tau$'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the stretch or squash of a spring from its natural length'
@@ -5315,6 +5339,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the phase of the light of a source'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the latitude of a spot on the Sun'
@@ -6206,6 +6233,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the part of the interferogram that changes with $x$'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the flux
@@ -6390,6 +6420,10 @@ symbols:
     meaning: the threshold frequency of a metal
     concept: threshold-frequency
     volume: Q1
+    local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the mean frequency of the light'
   - latex: '\lambda_0'
     macro: '\lambda_0'
     meaning: 'the threshold wavelength of a metal, $hc/\phi$'
@@ -7019,6 +7053,10 @@ symbols:
     macro: '\tau_\mathrm{c}'
     meaning: 'the characteristic age of a pulsar'
     volume: A1
+    local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the coherence time'
   - latex: 'R_\mathrm{S}'
     macro: 'R_\mathrm{S}'
     meaning: 'the Schwarzschild radius'
@@ -7076,6 +7114,9 @@ symbols:
     meaning: the volume that radiation fills
     volume: Q1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the fringe visibility'
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the fringe visibility'
@@ -8827,6 +8868,9 @@ symbols:
     meaning: the capillary length
     volume: B1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the coherence length'
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the coherence length'
@@ -9200,6 +9244,27 @@ symbols:
   - latex: '\theta_p'
     macro: '\theta_p'
     meaning: 'the angle of the $p$-th bright ring from the centre'
+    volume: E3
+  # E3 Optics, chapter 8
+  - latex: '\tau_0'
+    macro: '\tau_0'
+    meaning: 'the mean time between the phase jumps of the model'
+    volume: E3
+  - latex: '\Delta\nu'
+    macro: '\Delta\nu'
+    meaning: 'the width of a spectrum at half height, in frequency'
+    volume: E3
+  - latex: '\bar\sigma'
+    macro: '\bar\sigma'
+    meaning: 'the mean wavenumber of two lines'
+    volume: E3
+  - latex: '\Delta\sigma'
+    macro: '\Delta\sigma'
+    meaning: 'the spacing of two lines in wavenumber; the resolution of a spectrometer'
+    volume: E3
+  - latex: 'x_\mathrm{max}'
+    macro: 'x_\mathrm{max}'
+    meaning: 'the largest path difference of a scan'
     volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
