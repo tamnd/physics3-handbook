@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-05-exr-perpetual.py in Vietnamese.
+'battery': 'pin'
+'motor': 'động cơ điện'
+'generator': 'máy phát điện'
+'lamp': 'đèn'
+'$\eta = 0.95$': '$\eta = 0{,}95$'
+'$\eta = 0.90$': '$\eta = 0{,}90$'
+'$\eta = 0.85$': '$\eta = 0{,}85$'
+'shaft': 'trục quay'
+'charges': 'sạc'
+'Four boxes joined by arrows. A box marked battery, eta = 0.95, at the lower left has an arrow up to a box marked motor, eta = 0.90, at the top. From the motor an arrow marked shaft runs down to a box marked generator, eta = 0.85, at the lower right. From the generator one arrow runs back to the battery, marked charges, and another runs down to a box marked lamp.': 'Bốn ô nối với nhau bằng các mũi tên. Một ô ghi pin, eta = 0,95, ở góc dưới bên trái có một mũi tên đi lên tới một ô ghi động cơ điện, eta = 0,90, ở trên cùng. Từ động cơ điện, một mũi tên ghi trục quay đi xuống tới một ô ghi máy phát điện, eta = 0,85, ở góc dưới bên phải. Từ máy phát điện, một mũi tên quay về pin, ghi sạc, và một mũi tên khác đi xuống tới một ô ghi đèn.'

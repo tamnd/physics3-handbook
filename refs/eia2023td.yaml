@@ -1,0 +1,10 @@
+key: eia2023td
+type: web
+authors: [U.S. Energy Information Administration]
+title: "How much electricity is lost in electricity transmission and distribution in the United States?"
+publisher: U.S. Energy Information Administration, Washington, DC
+year: 2023
+url: https://www.eia.gov/tools/faqs/faq.php?id=105&t=3
+accessed: 2026-12-24
+open: true
+note: "A frequently asked question of the EIA, last updated 7 November 2023. The losses in the transmission and distribution of electricity in the United States averaged about 5 % of the electricity transmitted and distributed in 2018 to 2022. S15 Chapter 5 takes an efficiency of 0.95 for the power lines in sec:pwr-efficiency. Public domain."
