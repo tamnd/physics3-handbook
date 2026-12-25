@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-12-head-drop.py in Vietnamese.
+'EN 1078 limit': 'giới hạn EN 1078'
+'no helmet': 'không có mũ'
+'helmet': 'có mũ'
+? 'A graph of the deceleration in units of g, 0 to 450, against the time in milliseconds, 0 to 15. A tall narrow hump labelled no helmet rises to about 427 at 2 ms and ends at about 4 ms. A low wide hump labelled helmet rises to about 128 near 7 ms and ends at about 13.5 ms. A dashed horizontal line at 250 is labelled EN 1078 limit.'
+: 'Đồ thị gia tốc hãm tính theo đơn vị g, từ 0 tới 450, theo thời gian tính bằng mili giây, từ 0 tới 15. Một bướu cao và hẹp có nhãn không có mũ lên tới khoảng 427 ở 2 ms và kết thúc ở khoảng 4 ms. Một bướu thấp và rộng có nhãn có mũ lên tới khoảng 128 ở gần 7 ms và kết thúc ở khoảng 13,5 ms. Một đường nét đứt nằm ngang ở 250 có nhãn giới hạn EN 1078.'

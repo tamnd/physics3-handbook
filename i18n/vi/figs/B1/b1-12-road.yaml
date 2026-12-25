@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-12-road.py in Vietnamese.
+'30 km/h, dry': '30 km/h, khô'
+'50 km/h, dry': '50 km/h, khô'
+'70 km/h, dry': '70 km/h, khô'
+'wet': 'ướt'
+? 'Six horizontal bars along a distance axis from 0 to 70 m, in pairs for 30, 50 and 70 km/h, dry above wet. Each bar has a grey part, the reaction distance, then a shaded part, the braking distance. The grey parts are 12.5 m, 20.8 m and 29.2 m long for the three speeds. The bars end at 16.9 and 19.6 m for 30 km/h, at 33.1 and 40.5 m for 50 km/h, and at 53.3 and 67.7 m for 70 km/h; each end is labelled.'
+: 'Sáu cột nằm ngang dọc theo một trục quãng đường từ 0 tới 70 m, thành từng cặp cho 30, 50 và 70 km/h, đường khô ở trên đường ướt. Mỗi cột có một phần màu xám, là quãng đường phản ứng, rồi một phần tô màu, là quãng đường phanh. Các phần màu xám dài 12,5 m, 20,8 m và 29,2 m cho ba tốc độ. Các cột kết thúc ở 16,9 và 19,6 m cho 30 km/h, ở 33,1 và 40,5 m cho 50 km/h, và ở 53,3 và 67,7 m cho 70 km/h; mỗi đầu cột có nhãn.'

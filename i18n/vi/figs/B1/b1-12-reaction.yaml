@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-12-reaction.py in Vietnamese.
+'ruler test': 'phép thử cây thước'
+'expected': 'chờ sẵn'
+'brake lights ahead': 'đèn phanh phía trước'
+'surprise': 'bất ngờ'
+'9.7 to 10.4 m': '9.7 đến 10.4 m'
+? 'A horizontal bar chart of reaction times in seconds, from 0 to 1.8. From top to bottom: ruler test, 0.2 s, labelled 2.8 m; expected, 0.70 to 0.75 s, labelled 9.7 to 10.4 m; brake lights ahead, 1.25 s, labelled 17.4 m; surprise, 1.5 s, labelled 20.8 m. The ruler bar is grey and the three road bars are shaded.'
+: 'Biểu đồ cột nằm ngang của các thời gian phản ứng tính bằng giây, từ 0 tới 1,8. Từ trên xuống: phép thử cây thước, 0,2 s, có nhãn 2,8 m; chờ sẵn, 0,70 tới 0,75 s, có nhãn 9,7 đến 10,4 m; đèn phanh phía trước, 1,25 s, có nhãn 17,4 m; bất ngờ, 1,5 s, có nhãn 20,8 m. Cột của cây thước màu xám, và ba cột của đường xá được tô màu.'

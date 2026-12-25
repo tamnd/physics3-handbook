@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-12-foam.py in Vietnamese.
+'yield': 'chảy'
+'plateau': 'đoạn bằng'
+'cells flat': 'các ô bẹp hết'
+? 'A graph of the stress against the strain, from 0 to 1, with no numbers on the stress axis. The curve rises steeply from the origin to the yield stress, marked on the stress axis, at a small strain. It then runs along a nearly flat plateau that rises slowly up to a strain of about 0.7, and then turns up steeply near 0.9. The area under the curve from 0 to a strain of 0.6 is shaded. The labels along the curve read yield, plateau and cells flat.'
+: 'Đồ thị ứng suất theo biến dạng tỉ đối, từ 0 tới 1, không có số trên trục ứng suất. Đường cong đi lên dốc từ gốc tọa độ tới ứng suất chảy, được đánh dấu trên trục ứng suất, ở một biến dạng tỉ đối nhỏ. Sau đó nó chạy dọc một đoạn gần như bằng, tăng chậm cho tới biến dạng tỉ đối khoảng 0,7, rồi vọt lên dốc ở gần 0,9. Diện tích dưới đường cong từ 0 tới biến dạng tỉ đối 0,6 được tô màu. Các nhãn dọc theo đường cong là chảy, đoạn bằng và các ô bẹp hết.'

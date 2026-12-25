@@ -1,0 +1,71 @@
+---
+title: Bài tập
+source: content/B1-physics-of-everyday-things/12-safety/exercises.md
+source_hash: "7a526089"
+translator: agent
+reviewed_by: ""
+---
+
+Hãy ghi mỗi đáp án với số chữ số có nghĩa như dữ liệu. Lấy $g = \const{g_n}$, cả cho sự rơi tự do lẫn làm đơn vị $g$ của gia tốc. Đường khô có $\mu = 0{,}8$ và đường ướt có $\mu = 0{,}5$, như trong @sec:saf-stopping.
+
+## Dừng xe
+
+::: exercise exr:saf-wet-town (Một con phố ướt trong thành phố) {level=1 kind=computation}
+Vào một buổi tối mưa, một người lái xe không chờ đợi điều gì có thời gian phản ứng $\qty{1.25}{s}$. Một người đi bộ bước ra đường ở phía trước $\qty{20}{m}$. (a) Tìm quãng đường dừng ở $\qty{40}{km/h}$ và ở $\qty{30}{km/h}$. Xe nào dừng kịp? (b) Tìm tốc độ lớn nhất mà xe vẫn dừng được trong vòng $\qty{20}{m}$. Hãy cho tốc độ đó theo kilômét trên giờ.
+:::
+
+::: exercise exr:saf-ruler (Năm lần bắt thước) {level=1 kind=data}
+Một học sinh thả một cây thước giữa các ngón tay của bạn mình năm lần, như trong @exr:ruler-drop của M1. Người bạn bắt được thước sau khi nó rơi 17, 21, 19, 23 và $\qty{18}{cm}$. Đây là các số đo mô phỏng, không phải số đo thật. (a) Tìm thời gian phản ứng của mỗi lần bắt, bỏ qua không khí, rồi tìm giá trị trung bình và độ lệch chuẩn của năm thời gian đó. (b) Một ô tô chạy $\qty{50}{km/h}$ đi được bao xa trong thời gian trung bình đó? (c) Hãy nêu hai lí do khiến thời gian phản ứng của người lái xe trên đường dài hơn thế.
+:::
+
+::: exercise exr:saf-two-second (Khoảng cách hai giây) {level=2 kind=computation}
+Bộ luật Đường bộ của Anh (Highway Code) yêu cầu người lái xe trên đường tốc độ cao đi sau xe phía trước ít nhất hai giây [@dft-highway-code]. (a) Khi cả hai xe cùng chạy ở $\qty{90}{km/h}$, khoảng cách này dài bao nhiêu? (b) Xe phía trước phanh hết sức. Bạn cũng phanh hết sức sau thời gian phản ứng $\qty{1.25}{s}$, với cùng gia tốc hãm. Hãy giải thích vì sao khoảng cách chỉ bị rút ngắn trong thời gian phản ứng của bạn, và tìm phần khoảng cách còn lại khi cả hai xe đã dừng. (c) Bây giờ xe phía trước đâm vào một xe tải đang đứng chắn ngang đường và dừng ngay lập tức. Bạn phanh trên đường khô sau cùng thời gian phản ứng. Bạn có dừng kịp không? Nếu không, bạn đâm vào nó với tốc độ bao nhiêu?
+:::
+
+::: exercise exr:saf-skid (Vết phanh) {level=2 kind=context}
+Sau một vụ va chạm, cảnh sát thấy vết phanh dài $\qty{18}{m}$, để lại khi các bánh xe bị bó cứng. (a) Trên đường khô, xe chạy nhanh bao nhiêu lúc bắt đầu trượt, nếu nó dừng ở cuối vết phanh? Hãy cho tốc độ theo kilômét trên giờ. (b) Cũng vết phanh đó trên đường ướt thì cho tốc độ bao nhiêu? (c) Trên đường khô, xe không dừng ở cuối vết phanh mà đâm vào một cột với tốc độ $\qty{20}{km/h}$. Lúc bắt đầu trượt, xe chạy nhanh bao nhiêu? (d) Vì sao vết phanh cho tốc độ nhỏ nhất mà xe có thể đã có, chứ không phải chính tốc độ của xe?
+:::
+
+## Vùng biến dạng
+
+::: exercise exr:saf-triangle (Một xung hình tam giác) {level=3 kind=computation}
+Một mô hình của xung va chạm là một tam giác (@fig:saf-exr-pulse). Gia tốc hãm của khoang xe tăng đều từ không lúc chạm tường tới 40 $g$ ở $\qty{50}{ms}$, rồi giảm đều về không ở $\qty{80}{ms}$, khi khoang xe dừng. (a) Từ diện tích của tam giác, hãy tìm tốc độ của xe trước va chạm theo kilômét trên giờ. (b) Tìm gia tốc hãm trung bình theo thời gian, và lực lớn nhất lên một người ngồi trong xe nặng $\qty{75}{kg}$, thắt dây an toàn và chuyển động cùng khoang xe. (c) Tìm tốc độ ở $\qty{50}{ms}$, và quãng đường khoang xe đi được trong va chạm. Gợi ý: quãng đường là diện tích dưới đường cong tốc độ.
+:::
+
+::: figure fig:saf-exr-pulse {fig=b1-12-exr-pulse width=0.8}
+Xung va chạm mô hình của @exr:saf-triangle: gia tốc hãm tăng đều tới 40 $g$ ở $\qty{50}{ms}$ rồi giảm về không ở $\qty{80}{ms}$.
+:::
+
+::: exercise exr:saf-airbag (Túi khí và bảng táp lô) {level=1 kind=computation}
+Trong một vụ va chạm, đầu của một người ngồi trong xe, có khối lượng $\qty{5.0}{kg}$, lao về phía trước với tốc độ $\qty{15}{m/s}$ so với khoang xe, khi khoang xe đã dừng. (a) Dây an toàn và túi khí làm đầu dừng lại trên quãng đường $\qty{0.25}{m}$. Tìm gia tốc hãm trung bình theo đơn vị $g$ và lực trung bình. (b) Không có chúng, đầu đập vào bảng táp lô, vốn chỉ lún được $\qty{2}{cm}$. Khi đó gia tốc hãm trung bình và lực trung bình là bao nhiêu?
+:::
+
+::: exercise exr:saf-head-on (Một xe nhỏ và một xe lớn) {level=3 kind=computation}
+Một ô tô $\qty{1200}{kg}$ và một ô tô $\qty{2400}{kg}$ đâm trực diện vào nhau, mỗi xe chạy $\qty{50}{km/h}$, rồi dính vào nhau mà đi tiếp. (a) Dùng định luật bảo toàn động lượng để tìm vận tốc chung của hai xe ngay sau va chạm. (b) Tìm độ thay đổi tốc độ của mỗi xe theo kilômét trên giờ. (c) Bao nhiêu động năng bị mất, và đó là bao nhiêu phần của năng lượng trước va chạm? (d) Hai xe mất khoảng cùng một thời gian để dừng. Hãy so sánh gia tốc hãm trung bình của những người ngồi trong hai xe, và cho biết bạn muốn ngồi trong xe nào hơn.
+:::
+
+::: exercise exr:saf-spring-time (Thời gian dừng của một đầu xe lò xo) {level=2 kind=derivation}
+Trong mô hình lò xo của @der:saf-spring-front, một ô tô khối lượng $m$ có đầu xe với độ cứng $k$ đâm vào tường. (a) Dùng các kết quả của phép suy luận để chứng tỏ rằng, với một xe và một đầu xe cho trước, thời gian dừng như nhau ở mọi tốc độ. Hãy giải thích bằng lời vì sao xe chạy nhanh hơn không mất nhiều thời gian hơn để dừng. (b) Chiếc Camry nặng $\qty{1719}{kg}$ bị ép lại $\qty{0.74}{m}$ ở $\qty{57.09}{km/h}$. Tìm độ cứng $k$ cho độ ép đó, và thời gian dừng. (c) Tìm độ ép và gia tốc hãm cực đại của cùng chiếc xe ở $\qty{40}{km/h}$. (d) Xung đo được trên @fig:saf-crash-pulse có khớp với thời gian bạn tìm được không?
+:::
+
+## Mũ bảo hiểm
+
+::: exercise exr:saf-kerb (Ngã xuống mép vỉa hè) {level=2 kind=computation}
+Một người đi xe đạp ngã sang bên, và đầu rơi $\qty{1.06}{m}$ xuống mép vỉa hè. Lấy khối lượng của đầu là $\qty{4.7}{kg}$, bỏ qua cổ và không khí. (a) Tìm tốc độ và động năng của đầu khi mũ bảo hiểm chạm mép vỉa hè. (b) Lớp lót hoạt động như một lò xo $\qty{150}{N/mm}$, mềm hơn lớp lót của @sec:saf-helmets. Tìm độ ép lớn nhất, lực lớn nhất và gia tốc hãm cực đại theo đơn vị $g$. (c) Lớp lót dày $\qty{30}{mm}$, và xốp chỉ còn bị ép êm cho tới khoảng $90\,\%$ bề dày đó. Lớp lót có bị ép hết không?
+:::
+
+::: exercise exr:saf-helmet-curve (Ép và nhả một lớp lót) {level=3 kind=data}
+@fig:saf-exr-helmet là một mô hình của lực mà lớp lót tác dụng lên một đầu giả $\qty{4.7}{kg}$, theo độ ép. Khi lớp lót bị ép, lực tăng theo một đường thẳng tới $\qty{5.92}{kN}$ ở $\qty{23.4}{mm}$. Khi đầu giả nảy ngược lại, lực giảm theo một đường thẳng về không ở $\qty{21.0}{mm}$. (a) Tìm công thực hiện lên lớp lót khi nó bị ép, và tốc độ của đầu giả lúc chạm. (b) Tìm năng lượng mà lớp lót trả lại, và tốc độ của đầu giả khi nó bật ra. (c) Lớp lót giữ lại bao nhiêu phần năng lượng, và phần đó đi đâu? (d) Tìm gia tốc hãm cực đại theo đơn vị $g$, và so sánh nó với giới hạn thử nghiệm 250 $g$.
+:::
+
+::: figure fig:saf-exr-helmet {fig=b1-12-exr-helmet width=0.8}
+Một mô hình của lớp lót trong thử nghiệm thả rơi, cho @exr:saf-helmet-curve: lực theo độ ép khi lớp lót bị ép (đường trên) và khi đầu giả nảy ngược lại (đường dưới). Diện tích tô đậm giữa hai đường là năng lượng mà lớp lót giữ lại.
+:::
+
+::: exercise exr:saf-hic-plateau (Một xung dài và đều) {level=2 kind=computation}
+Một cái đầu có gia tốc không đổi 60 $g$ trong $\qty{20}{ms}$. (a) HIC15 dùng các cửa sổ dài nhiều nhất $\qty{15}{ms}$. Hãy giải thích cửa sổ nào cho giá trị lớn nhất của @eq:saf-hic, và tìm HIC15. (b) Tìm độ thay đổi tốc độ của đầu trong cả xung. (c) Gia tốc không đổi nào, giữ trong $\qty{15}{ms}$ hoặc lâu hơn, cho HIC15 đúng bằng 700?
+:::
+
+::: exercise exr:saf-liner-scaling (HIC tăng theo tốc độ thế nào) {level=3 kind=derivation}
+Một lớp lót hoạt động như một lò xo độ cứng $k$ với một cái đầu khối lượng $m$ va chạm ở tốc độ $v$. Khi đó gia tốc của đầu là một nửa hình sin. (a) Dùng các kết quả của @der:saf-spring-front để chứng tỏ rằng gia tốc cực đại là $v\sqrt{k/m}$ và thời gian là $\frac{\pi}{2}\sqrt{m/k}$. (b) Với một nửa hình sin ngắn hơn khoảng $\qty{20}{ms}$, HIC bằng một phần cố định của $t\,a_\mathrm{max}^{2{,}5}$. Hãy chứng tỏ rằng HIC tăng theo $k^{0{,}75} v^{2{,}5}$. (c) HIC tăng lên bao nhiêu lần khi đầu va chạm nhanh hơn $10\,\%$? (d) Để giữ HIC như cũ ở tốc độ cao hơn, độ cứng phải thay đổi bao nhiêu lần, và khi đó độ ép tăng bao nhiêu lần?
+:::

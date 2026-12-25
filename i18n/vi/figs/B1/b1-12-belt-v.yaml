@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-12-belt-v.py in Vietnamese.
+'no belt': 'không thắt dây'
+'cabin': 'khoang xe'
+'chest': 'ngực'
+? 'A graph of the speed in metres per second, from minus 5 to 18, against the time in milliseconds, 0 to 120. The cabin curve starts at about 16, falls with small steps and then faster, reaches zero at 74 ms and levels off near minus 2.5. The chest curve stays near 16 until about 25 ms and then lies above the cabin curve; it reaches zero at 88 ms, crosses below the cabin curve near 96 ms and ends near minus 4. Dots mark the two stops. A dashed line, labelled no belt, stays at 16 until 79 ms and then drops straight down to the cabin curve.'
+: 'Đồ thị tốc độ tính bằng mét trên giây, từ âm 5 tới 18, theo thời gian tính bằng mili giây, từ 0 tới 120. Đường của khoang xe bắt đầu ở khoảng 16, giảm theo những bậc nhỏ rồi nhanh hơn, về không ở 74 ms và nằm ngang ở gần âm 2,5. Đường của ngực nằm ở gần 16 cho tới khoảng 25 ms rồi nằm trên đường của khoang xe; nó về không ở 88 ms, cắt xuống dưới đường của khoang xe ở gần 96 ms và kết thúc ở gần âm 4. Hai chấm đánh dấu hai lần dừng. Một đường nét đứt, có nhãn không thắt dây, nằm ở 16 cho tới 79 ms rồi rơi thẳng xuống đường của khoang xe.'

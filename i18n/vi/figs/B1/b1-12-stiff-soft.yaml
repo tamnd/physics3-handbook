@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-12-stiff-soft.py in Vietnamese.
+'soft': 'mềm'
+'stiff': 'cứng'
+? 'A graph of the deceleration in units of g, 0 to 75, against the time in milliseconds, 0 to 100. A low smooth hump labelled soft rises to about 35 at 37 ms and returns to zero at 73 ms. A narrow hump labelled stiff rises to about 69 at 18 ms and returns to zero at 37 ms. A thin wiggly grey curve rises with wiggles to a peak of about 42 near 64 ms and falls to zero near 90 ms.'
+: 'Đồ thị gia tốc hãm tính theo đơn vị g, từ 0 tới 75, theo thời gian tính bằng mili giây, từ 0 tới 100. Một bướu thấp và trơn có nhãn mềm lên tới khoảng 35 ở 37 ms và về không ở 73 ms. Một bướu hẹp có nhãn cứng lên tới khoảng 69 ở 18 ms và về không ở 37 ms. Một đường cong mảnh màu xám đi lên và dao động tới đỉnh khoảng 42 ở gần 64 ms và về không ở gần 90 ms.'

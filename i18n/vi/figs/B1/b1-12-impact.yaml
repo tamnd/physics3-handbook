@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-12-impact.py in Vietnamese.
+'child': 'đứa trẻ'
+? 'A graph of the speed in km/h, 0 to 70, against the distance in metres, 0 to 45. One line stays at 50 to about 21 m and then curves down, slowly at first and steeply at the end, to zero at 33.1 m. A second line stays at 60 to 25 m and curves down; at 33.1 m, where a dashed vertical line is labelled child, it is still at 44 km/h, marked with a dot. Beyond the dashed line it goes on, dashed, to zero at about 43 m.'
+: 'Đồ thị tốc độ tính bằng km/h, từ 0 tới 70, theo khoảng cách tính bằng mét, từ 0 tới 45. Một đường nằm ở 50 tới khoảng 21 m rồi cong xuống, lúc đầu chậm và cuối cùng dốc, về không ở 33,1 m. Một đường thứ hai nằm ở 60 tới 25 m rồi cong xuống; ở 33,1 m, nơi một đường nét đứt thẳng đứng có nhãn đứa trẻ, nó vẫn ở 44 km/h, được đánh dấu bằng một chấm. Sau đường nét đứt, nó đi tiếp bằng nét đứt, về không ở khoảng 43 m.'

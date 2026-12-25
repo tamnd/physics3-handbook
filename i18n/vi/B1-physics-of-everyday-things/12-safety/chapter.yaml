@@ -1,0 +1,11 @@
+title: An toàn
+budget: 36
+concepts: [crumple-zone, helmet-liner, head-injury-criterion]
+figures: [b1-12-opening, b1-12-road, b1-12-reaction, b1-12-stop-speed, b1-12-impact, b1-12-cell, b1-12-crash-pulse, b1-12-stiff-soft, b1-12-belt-v, b1-12-belt-fbd, b1-12-helmet-section, b1-12-foam, b1-12-liner, b1-12-head-drop, b1-12-hic, b1-12-exr-pulse, b1-12-exr-helmet]
+sims: []
+data: [nhtsa-crash-pulse, nhtsa-occupant]
+sources: [nhtsa10146, mga2017camry, green2000, wong2008, dft-highway-code, dft-highway-code-weather, mills2003, en1078, versace1971, liu2008, passmore2010]
+source: content/B1-physics-of-everyday-things/12-safety/chapter.yaml
+source_hash: "9a9acc91"
+translator: agent
+reviewed_by: ""

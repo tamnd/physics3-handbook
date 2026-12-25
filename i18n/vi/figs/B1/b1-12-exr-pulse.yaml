@@ -1,0 +1,3 @@
+# The labels of figs/B1/b1-12-exr-pulse.py in Vietnamese.
+? 'A graph of the deceleration in units of g, 0 to 45, against the time in milliseconds, 0 to 100. The deceleration rises in a straight line from zero at 0 ms to 40 at 50 ms, then falls in a straight line to zero at 80 ms. Dashed lines mark 40 on the deceleration axis and 50 ms on the time axis.'
+: 'Đồ thị gia tốc hãm tính theo đơn vị g, từ 0 tới 45, theo thời gian tính bằng mili giây, từ 0 tới 100. Gia tốc hãm tăng theo một đường thẳng từ không ở 0 ms tới 40 ở 50 ms, rồi giảm theo một đường thẳng về không ở 80 ms. Các đường nét đứt đánh dấu 40 trên trục gia tốc hãm và 50 ms trên trục thời gian.'
