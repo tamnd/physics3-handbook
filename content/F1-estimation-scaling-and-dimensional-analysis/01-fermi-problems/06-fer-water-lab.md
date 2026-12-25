@@ -39,7 +39,7 @@ The kit of @lab:fer-water-day. (a) The face of a water meter, drawn. The black d
 4. Check for a leak. With no water in use in the home, watch the small dial for 10 minutes. If it turns, find the leak, as a toilet that runs or a tap that drips, or measure its rate and subtract it.
 5. Read the meter at the start of a normal day, at each meal, at bedtime and the next morning at the same time. Write the time and the reading each time.
 6. Each person marks each flush on the tally sheet.
-7. Measure one flush. Read the small dial before a flush and again when the cistern is full.
+7. Measure one flush. Read the red digits and the small dial before a flush, and again when the cistern is full. The small dial turns more than once in a flush, so the red digits give the whole litres.
 8. With no meter, use the jug. Fill it at the shower and at the kitchen tap for \qty{10}{s} each, weigh it, and find each flow in litres a second. Time each shower and each use of the tap. Take the litres of a flush from the label of the toilet, and the litres of the washing machine and the dishwasher from their manuals. Add the parts. This path misses some small uses, so its total is a little too small.
 
 ::: safety

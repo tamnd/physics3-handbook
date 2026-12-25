@@ -54,7 +54,7 @@ For five factors the worst case is $3^{5} = 243$, but the factor of uncertainty 
 The factor of uncertainty of a product of $n$ factors, each uncertain by a factor of 3, on a log axis. The upper curve is the worst case, $3^{n}$. The lower curve is the factor for independent errors, $3^{\sqrt n}$. At five factors they are 243 and 12.
 :::
 
-You can see the rule at work in a simulation. Draw each of the four guesses of the tuners at random, with the logarithm of each normal around the value and with its own spread, and compute $N$. Do this ten thousand times. @fig:fer-monte-carlo shows the results. About two thirds of them lie between 59 and 414, as the rule says. Only about one run in 15 lies outside the worst case, because a draw can fall outside its own bounds. This is a simulation on a computer, not a count of tuners.
+You can see the rule at work in a simulation. Draw each of the four guesses of the tuners at random, with the logarithm of each normal around the value and with its own spread, and compute $N$. Do this ten thousand times. @fig:fer-monte-carlo shows the results. About two thirds of them lie between 59 and 414, as the rule says. Only about one run in 15 lies outside the worst case. That can happen because each range is a two-to-one range: a single draw falls outside its own bounds about one time in three. This is a simulation on a computer, not a count of tuners.
 
 ::: figure fig:fer-monte-carlo {fig=f1-01-monte-carlo width=0.8}
 A simulation of the estimate of the tuners: 10 000 runs, each with the four guesses drawn at random. The histogram is of the number of tuners, on a log axis. The shaded band is the range 59 to 414 from @eq:fer-spread-sum, and the dashed lines are the worst case. The data are simulated.

@@ -1,14 +1,14 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/F1-estimation-scaling-and-dimensional-analysis/00-front/02-f1-are-you-ready.md
-source_hash: "3227b2c0"
+source_hash: "08af9d5c"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kĩ năng mà cuốn sách dùng từ vật lí phổ thông, như trong S15 Năng lượng, động lượng và chuyển động quay, và từ toán phổ thông. Bài có 15 câu hỏi. Hãy làm chúng với một cây bút chì, một máy tính bỏ túi và không có trợ giúp nào khác. Phần lớn mọi người cần khoảng 40 phút. Đáp án ở cuối sách, trong @sec:f1-answers, và mỗi đáp án nêu nơi dạy kĩ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc nơi mà đáp án của câu đó nêu, trước khi bạn đến chương của cuốn sách này cần nó. Các Câu 7, 8 và 9 cần từ Chương 1 trở đi, và các Câu 10, 12 và 13 cần cho Chương 2. Các Câu 1 và 4 cần cho Chương 3, và các Câu 2, 3, 14 và 15 cho Chương 4. Câu 11 cần cho Chương 7, và các Câu 5 và 6 cho Chương 11. Dùng $g = \qty{9.81}{m/s^2}$.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc nơi mà đáp án của câu đó nêu, trước khi bạn đến chương của cuốn sách này cần nó. Các Câu 7, 8, 9 và 13 cần từ Chương 1 trở đi, và các Câu 10 và 12 cần cho Chương 2. Các Câu 1 và 4 cần cho Chương 3, và các Câu 2, 3, 14 và 15 cho Chương 4. Câu 11 cần cho Chương 7, và các Câu 5 và 6 cho Chương 11. Dùng $g = \qty{9.81}{m/s^2}$.
 
 ## Lực, chuyển động và năng lượng
 

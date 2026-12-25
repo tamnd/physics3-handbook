@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F1-estimation-scaling-and-dimensional-analysis/00-front/01-f1-how-to-use.md
-source_hash: "82187365"
+source_hash: "8d7ae3a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Mỗi chương có cùng các phần.
 9. Bài tập trên một thang ba bậc. Một sao (★) là dùng trực tiếp một mục. Hai sao (★★) cần chọn một phương pháp hoặc dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và phần lớn có gợi ý. Bài tập có năm loại: ước lượng, suy dẫn, tính toán, bài tập với dữ liệu và bài tập từ đời sống và công nghệ. Lời giải các bài một sao và hai sao và gợi ý cho các bài ba sao nằm ở cuối chương.
 10. Ghi chú: lịch sử của các phương pháp với các bài báo gốc, các ứng dụng ngày nay, các sách khác, và các câu hỏi để thảo luận với một người bạn hoặc một lớp học.
 
-Một số hình có dạng chuyển động trên trang web của cuốn sách. Ở đó bạn có thể đặt các cận của các thừa số trong một ước lượng và xem hệ số bất định của nó thay đổi. Bạn có thể phóng to qua các lũy thừa của mười từ độ dài Planck đến vũ trụ quan sát được. Bạn có thể đổi tỉ lệ của một mô hình tàu thủy và xem tốc độ và công suất của nó đi theo, và cho thời gian của một vụ nổ chạy và xem mặt đầu của nó lớn lên. Sách in cho thấy một trạng thái của mỗi hình chuyển động.
+Một số hình có dạng chuyển động trên trang web của cuốn sách. Ở đó bạn có thể đặt các cận của các thừa số trong một ước lượng và xem hệ số bất định của nó thay đổi. Bạn có thể phóng to qua các lũy thừa của mười từ một proton đến vũ trụ quan sát được. Bạn có thể đổi tỉ lệ của một mô hình tàu thủy và xem tốc độ và công suất của nó đi theo, và cho thời gian của một vụ nổ chạy và xem mặt đầu của nó lớn lên. Sách in cho thấy một trạng thái của mỗi hình chuyển động.
 
 ## Các bài thực hành và bộ dụng cụ
 
@@ -74,10 +74,10 @@ Bạn làm phần lớn các bài thực hành ở nhà, với một điện tho
 Bộ dụng cụ của cuốn sách và các chương dùng mỗi món. Điện thoại, cây thước và máy tính bỏ túi là các dụng cụ chính; các món khác giá vài đô la hoặc ít hơn.
 :::
 
-Các bài thực hành của cuốn sách này không dùng điện lưới, không dùng nhiệt, và không dùng dụng cụ sắc nào ngoài kéo và một cái ghim. Các quy tắc sau áp dụng cho mọi bài thực hành:
+Các bài thực hành của cuốn sách này không dùng điện lưới, không dùng nhiệt, và không dùng dụng cụ sắc nào ngoài kéo, một cái ghim và cái khoan tay của Chương 5, do một người lớn dùng. Các quy tắc sau áp dụng cho mọi bài thực hành:
 
 - Không bao giờ nhìn vào Mặt Trời, không nhìn bằng mắt, và không nhìn qua một lỗ kim, một thấu kính, một ống nhòm hay camera của điện thoại. Trong bài thực hành lỗ kim của Chương 2, hãy đứng quay lưng về phía Mặt Trời và chỉ nhìn ảnh trên một tấm bìa.
-- Hãy tạo các lỗ trên nắp chai của Chương 5 bằng một cái ghim, với cái nắp đặt trên một tấm ván. Sau đó làm chúng rộng ra bằng một cây bút chì hoặc một mũi khoan mà bạn xoay bằng tay. Không dùng đinh nung nóng. Một đứa trẻ làm việc này cùng một người lớn. Hãy lau nước trên sàn ngay, để không ai bị trượt ngã.
+- Ở Chương 5, một người lớn khoan các lỗ trên nắp chai, với cái nắp kẹp trong một cái kẹp hoặc đặt trên một khối gỗ, không bao giờ cầm trên tay, và cắt bỏ đáy chai. Không dùng đinh nung nóng. Hãy dán băng dính lên mép cắt, và lau nước trên sàn ngay, để không ai bị trượt ngã.
 - Một đai ốc đung đưa (Chương 4) đung đưa trong một chỗ trống, xa mặt người và đồ thủy tinh.
 - Một cây thước rung ở mép bàn (Chương 7) được giữ bằng một quyển sách nặng. Hãy giữ mặt bạn ngoài đường đi của đầu tự do của nó.
 - Phẩm màu thực phẩm (Chương 10) làm bẩn vải và gỗ. Hãy dùng một cái đĩa cũ.
@@ -97,7 +97,7 @@ Cuốn sách dùng các quy ước sau từ Chương 1 đến hết.
 - Thứ nguyên của một đại lượng $x$ được viết là $\dim x$, với thứ nguyên của các đại lượng cơ bản là các chữ hoa không chân: $\dim v = \mathsf{L}\,\mathsf{T}^{-1}$. Một đơn vị được in đứng, như $\unit{m/s}$. Dấu ngoặc vuông $[x]$ nghĩa là đơn vị của $x$, không bao giờ là thứ nguyên của nó, như trong tiêu chuẩn quốc tế ISO 80000-1.
 - Một luật lũy thừa được viết là $y = C x^\alpha$, kèm khoảng của $x$ mà nó đúng. Một số mũ khớp được đi kèm độ bất định của nó và phương pháp khớp.
 
-Bảng kí hiệu ở cuối mỗi chương liệt kê các kí hiệu mà chương đưa vào, và bảng kí hiệu ở cuối sách liệt kê tất cả.
+Bảng kí hiệu ở cuối mỗi chương liệt kê các kí hiệu mà chương đưa vào, và bảng kí hiệu ở cuối sách liệt kê tất cả. Phần cuối sách còn có thứ nguyên của các đại lượng thường gặp, các số không thứ nguyên của cuốn sách, thang của tự nhiên trong một bảng và phép kiểm tra mốc.
 
 ## Bốn phần
 
