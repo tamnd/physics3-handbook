@@ -1,11 +1,11 @@
 title: Thời tiết quanh nhà
-budget: 40
+budget: 46
 concepts: [relative-humidity, dew-point, heat-index, cloud-base, weather-front]
 figures: [b1-11-opening, b1-11-map, b1-11-tide, b1-11-week, b1-11-yagi, b1-11-saturation, b1-11-day, b1-11-heat-index, b1-11-parcel, b1-11-crossing, b1-11-cloud-base, b1-11-sounding, b1-11-drops, b1-11-bottle, b1-11-fog, b1-11-thunder, b1-11-front, b1-11-front-section, b1-11-typhoon, b1-11-yagi-turn, b1-11-lab-glass, b1-11-lab-dew, b1-11-exr-nom, b1-11-exr-mountain, b1-11-exr-fog]
 sims: []
 data: [hanoi-weather, water-properties, ussa1976]
 sources: [smith2011, durre2018, dai1999, wmo2025asia, alduchov1996, magnus1844, lemmon2026, steadman1979, rothfusz1990, nws2022heatindex, wallace2006, lawrence2005, romps2017, ussa1976, gunn1949]
 source: content/B1-physics-of-everyday-things/11-weather-at-home/chapter.yaml
-source_hash: "56693f42"
+source_hash: "37ba6664"
 translator: agent
 reviewed_by: ""

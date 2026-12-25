@@ -1,5 +1,5 @@
 source: content/B1-physics-of-everyday-things/volume.yaml
-source_hash: "b86e00ce"
+source_hash: "9374e2e1"
 translator: agent
 reviewed_by: ""
 code: B1
@@ -9,7 +9,7 @@ description: >-
 slug: physics-of-everyday-things
 level: undergraduate
 year: 1
-budget: 560
+budget: 566
 prerequisites: [M1]
 math3: [N1]
 units: SI

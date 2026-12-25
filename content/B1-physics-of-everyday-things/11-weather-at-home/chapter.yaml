@@ -1,5 +1,5 @@
 title: Weather at home
-budget: 40
+budget: 46
 concepts: [relative-humidity, dew-point, heat-index, cloud-base, weather-front]
 figures: [b1-11-opening, b1-11-map, b1-11-tide, b1-11-week, b1-11-yagi, b1-11-saturation, b1-11-day, b1-11-heat-index, b1-11-parcel, b1-11-crossing, b1-11-cloud-base, b1-11-sounding, b1-11-drops, b1-11-bottle, b1-11-fog, b1-11-thunder, b1-11-front, b1-11-front-section, b1-11-typhoon, b1-11-yagi-turn, b1-11-lab-glass, b1-11-lab-dew, b1-11-exr-nom, b1-11-exr-mountain, b1-11-exr-fog]
 sims: []
