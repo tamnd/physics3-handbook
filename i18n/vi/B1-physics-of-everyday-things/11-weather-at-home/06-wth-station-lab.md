@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: trạm thời tiết tại nhà"
 source: content/B1-physics-of-everyday-things/11-weather-at-home/06-wth-station-lab.md
-source_hash: "220daa5b"
+source_hash: "a24d49c4"
 translator: agent
 reviewed_by: ""
 ---

@@ -25,7 +25,7 @@ The dew-point cup. Water in a thin metal cup is cooled with small pieces of ice 
 2. Fill the cup two thirds with tap water. Put in the probe and wait until the reading is steady.
 3. Add one small piece of ice and stir. Watch the wall of the cup in the light of the torch. Add more ice, a piece at a time, and keep stirring.
 4. When a dull film first spreads over the shiny wall, read the thermometer. This is $T_1$.
-5. Take out the ice that is left, and let the water warm while you stir. When the film just goes, read the thermometer again. This is $T_2$. Your dew point is the mean of $T_1$ and $T_2$.
+5. Take out the ice that is left, and let the water warm while you stir. When the film goes, read the thermometer again. This is $T_2$. Your dew point is the mean of $T_1$ and $T_2$.
 6. Read the air temperature $T$ with the same probe, held in the shade and dry, for a minute.
 7. Write down the temperature, the dew point and the cloud base in the latest report of the nearest airport. Note the amount of cloud. The rule works best for cumulus with flat bases, reported as few or scattered.
 8. Repeat on as many days as you can.
