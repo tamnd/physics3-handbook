@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/summary.md
-source_hash: "00000000"
+source_hash: "e986b6bc"
 translator: agent
 reviewed_by: ""
 ---

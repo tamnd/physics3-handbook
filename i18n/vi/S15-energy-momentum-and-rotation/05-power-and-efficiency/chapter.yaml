@@ -6,6 +6,6 @@ sims: []
 data: [berlin-2009-100m, saturn-v-as506]
 sources: [sokoloff1997, urone2022, graubner2011, msfc1969, doe2007, eia2023td, thurston1878, ling2016]
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/chapter.yaml
-source_hash: "00000000"
+source_hash: "6f1c47f5"
 translator: agent
 reviewed_by: ""

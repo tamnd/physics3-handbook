@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/solutions.md
-source_hash: "00000000"
+source_hash: "a691025f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Năng lượng trong một đơn vị thời gian
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/01-pwr-energy-per-time.md
-source_hash: "00000000"
+source_hash: "24c02f5b"
 translator: agent
 reviewed_by: ""
 ---

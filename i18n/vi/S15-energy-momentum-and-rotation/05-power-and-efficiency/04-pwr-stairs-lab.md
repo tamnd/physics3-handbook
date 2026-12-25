@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: công suất của bạn trên cầu thang"
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/04-pwr-stairs-lab.md
-source_hash: "00000000"
+source_hash: "f2d7d1c6"
 translator: agent
 reviewed_by: ""
 ---

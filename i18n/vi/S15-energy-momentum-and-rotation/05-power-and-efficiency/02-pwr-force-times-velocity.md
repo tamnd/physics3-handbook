@@ -1,7 +1,7 @@
 ---
 title: Lực nhân vận tốc
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/02-pwr-force-times-velocity.md
-source_hash: "00000000"
+source_hash: "a54cf31e"
 translator: agent
 reviewed_by: ""
 ---
