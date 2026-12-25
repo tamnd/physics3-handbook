@@ -248,21 +248,6 @@ def binary_magnification(zeta, s: float, q: float) -> np.ndarray:
     return np.sum(np.where(ok, 1 / np.abs(det), 0.0), axis=1)
 
 
-def finite_source(zeta, s: float, q: float, rho: float, gamma: float = 0.0, rings: int = 14,
-                  per: int = 56) -> np.ndarray:
-    """The magnification of a source disk of radius rho (Einstein radii) centred at zeta, with the linear limb
-    darkening I = 1 - gamma (1 - 3/2 mu): the mean over a polar grid of the disk, weighted by area and brightness."""
-    zeta = np.atleast_1d(np.asarray(zeta, complex))
-    r = (np.arange(rings) + 0.5) / rings
-    ph = 2 * math.pi * (np.arange(per) + 0.5) / per
-    rr, pp = np.meshgrid(r, ph, indexing="ij")
-    w = (rr * (1 - gamma * (1 - 1.5 * np.sqrt(1 - rr * rr)))).ravel()
-    off = (rho * rr * np.exp(1j * pp)).ravel()
-    pts = (zeta[:, None] + off[None, :]).ravel()
-    mag = binary_magnification(pts, s, q).reshape(len(zeta), -1)
-    return mag @ w / w.sum()
-
-
 def single_magnification(u) -> np.ndarray:
     """The magnification of a point lens, (u^2 + 2) / (u sqrt(u^2 + 4))."""
     u = np.asarray(u, float)

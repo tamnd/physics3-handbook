@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.25pt" height="144.45pt" viewBox="0 0 301.25 144.45">
 <!-- figure a1-13-exr-red-dwarf from figs/A1/a1-13-exr-red-dwarf.py, function exr_red_dwarf; fig:exo-exr-red-dwarf -->
-<metadata id="m3-figure">{"name": "a1-13-exr-red-dwarf", "source": "figs/A1/a1-13-exr-red-dwarf.py", "function": "exr_red_dwarf", "labels": ["fig:exo-exr-red-dwarf"], "sha256": "7f35fcd74f621ac8a8739839337cac6f9d8170c368b688b628a992f76962ee8f", "sidecar": "b7951aac9cf95f2fa496e13235d340c6bbf9a526c60ef8f98f3b137dab06e65e", "alt": "Two stars drawn to the same scale. Left: a large disk, the Sun, with a tiny black dot near its middle, a planet of the size of the Earth. Right: a small disk, the red dwarf TRAPPIST-1, about one eighth as wide as the Sun, with a dot of the same size in front of it, now a visible share of the disk."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-exr-red-dwarf", "source": "figs/A1/a1-13-exr-red-dwarf.py", "function": "exr_red_dwarf", "labels": ["fig:exo-exr-red-dwarf"], "sha256": "96c5b86a9d4954731650de3c49887d5432e0ebcf77d716cac3f12a8a802fb9fa", "sidecar": "b7951aac9cf95f2fa496e13235d340c6bbf9a526c60ef8f98f3b137dab06e65e", "alt": "Two stars drawn to the same scale. Left: a large disk, the Sun, with a tiny black dot near its middle, a planet of the size of the Earth. Right: a small disk, the red dwarf TRAPPIST-1, about one eighth as wide as the Sun, with a dot of the same size in front of it, now a visible share of the disk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

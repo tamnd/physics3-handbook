@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-13-lab-desk.py in Vietnamese.
+'phone': 'điện thoại'
+'light sensor': 'cảm biến ánh sáng'
+'LED bulb': 'bóng đèn LED'
+'ball': 'quả bóng'
+'not to scale': 'không theo tỉ lệ'
+'A side view, not to scale. At the top a lamp arm holds a round bulb of width D, pointing down. A thread hangs from the arm to a ball of width d, a little below the bulb. At the bottom a phone lies flat on the desk, with its light sensor right under the bulb, at the height H below it; the ball is at the height h above the sensor. Thin lines from the sensor to the edges of the bulb and of the ball show the two angles.': 'Hình nhìn nghiêng, không theo tỉ lệ. Ở trên, một cần đèn giữ một bóng đèn tròn có bề rộng D, chiếu xuống. Một sợi chỉ treo từ cần đèn xuống một quả bóng có bề rộng d, hơi thấp hơn bóng đèn. Ở dưới, một điện thoại nằm phẳng trên bàn, với cảm biến ánh sáng ngay dưới bóng đèn, cách bóng đèn một độ cao H; quả bóng ở độ cao h trên cảm biến. Các đường mảnh từ cảm biến tới các mép của bóng đèn và của quả bóng cho thấy hai góc.'

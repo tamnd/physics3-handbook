@@ -1,0 +1,57 @@
+# A1, chapter 13, fig:exo-hz (sec:exo-habitable). The habitable zone of a star by eq:exo-hz: the edges 0.99 au and
+# 1.70 au of the Sun (kopparapu2013) times the square root of the luminosity. You set the luminosity on a log scale;
+# the dots mark the distances of the planets of the Sun and of TRAPPIST-1, in the accent colour when they lie in the
+# zone. The start is the Sun.
+inputs:
+  - key: lL
+    label:
+      en: "Luminosity of the star, log<sub>10</sub>(<var>L</var> / <var>L</var><sub>⊙</sub>)"
+      vi: "Độ trưng của ngôi sao, log<sub>10</sub>(<var>L</var> / <var>L</var><sub>⊙</sub>)"
+    min: -4
+    max: 2
+    step: 0.01
+    start: 0
+readout:
+  - key: inner
+    label:
+      en: "Inner edge"
+      vi: "Bờ trong"
+    unit: "au"
+    digits: 3
+  - key: outer
+    label:
+      en: "Outer edge"
+      vi: "Bờ ngoài"
+    unit: "au"
+    digits: 3
+  - key: count
+    label:
+      en: "Planets in the zone"
+      vi: "Số hành tinh trong vùng"
+    unit: ""
+    digits: 0
+say:
+  some:
+    en: "A star of {L_en} times the luminosity of the Sun has its habitable zone from {inner} au to {outer} au. The planets drawn at distances inside it: {list_en}."
+    vi: "Một ngôi sao có độ trưng bằng {L_vi} lần độ trưng của Mặt Trời có vùng ở được từ {inner} au tới {outer} au. Các hành tinh được vẽ ở khoảng cách nằm trong vùng: {list_vi}."
+  none:
+    en: "A star of {L_en} times the luminosity of the Sun has its habitable zone from {inner} au to {outer} au. None of the planets drawn lies at a distance inside it."
+    vi: "Một ngôi sao có độ trưng bằng {L_vi} lần độ trưng của Mặt Trời có vùng ở được từ {inner} au tới {outer} au. Không hành tinh nào được vẽ nằm ở khoảng cách trong vùng."
+# The values come from running the model of figure.js in node: 0.99 sqrt(L) and 1.70 sqrt(L), with L in units of
+# the luminosity of the Sun.
+checks:
+  # the start, the Sun: the Earth and Mars lie in the zone
+  - in: {}
+    out: {inner: 0.99, outer: 1.7, count: 2, say: some}
+  # the faint end: TRAPPIST-1 b and c
+  - in: {lL: -4}
+    out: {inner: 0.0099, outer: 0.017, count: 2, say: some}
+  # TRAPPIST-1, 0.000553 of the Sun to two decimals of the logarithm: e and f, as in the text
+  - in: {lL: -3.26}
+    out: {inner: 0.023207865271667235, outer: 0.03985188986043868, count: 2, say: some}
+  # between the two systems: no planet
+  - in: {lL: -1.5}
+    out: {inner: 0.17604966159385335, outer: 0.30230749970661686, count: 0, say: none}
+  # the bright end: Saturn, at 9.54 au, lies a little closer than the inner edge of 9.9 au
+  - in: {lL: 2}
+    out: {inner: 9.9, outer: 17, count: 0, say: none}

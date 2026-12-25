@@ -28,9 +28,10 @@ CONTACTS = [-X1, -X2, X2, X1]
 
 ALT = ("Top: a large disk, a star, with a horizontal dashed path below its centre at the distance b, the impact "
        "parameter. Four small circles on the path, numbered 1 to 4, show the planet at the four contacts: touching "
-       "the edge from outside, just inside, just inside on the far side, and touching it from outside on the far "
-       "side. Bottom: the light curve against time. It is level at 1, falls between contacts 1 and 2, stays on a "
-       "flat floor lower by the depth delta between 2 and 3, and rises between 3 and 4. Dotted lines join each "
+       "the edge from outside, touching it from inside, touching it from inside on the far side, and touching it "
+       "from outside on the far side. Bottom: the light curve against time. It is level at 1, falls between "
+       "contacts 1 and 2, stays on a flat floor lower by the depth delta between 2 and 3, and rises between 3 and "
+       "4. Dotted lines join each "
        "contact to the curve, and a double arrow marks the duration from contact 1 to contact 4.")
 
 

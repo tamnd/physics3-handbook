@@ -23,8 +23,8 @@ ALT = ("Two stars drawn to the same scale. Left: a large disk, the Sun, with a t
 def exr_red_dwarf(c):
     c.circle((0, 0), 1.0, color="ink", width=style.VECTOR, fill=tint("accent", 0.18))
     c.circle((0.1, -0.2), KE, color="ink", width=0.2, fill="ink")
-    c.path([(0.12, -0.22), (0.55, -0.6)], color="ink", width=style.CONSTR)
-    c.text((0.55, -0.6), "Earth", pos="below right", size="footnotesize")
+    c.path([(0.12, -0.22), (1.05, -0.85)], color="ink", width=style.CONSTR)
+    c.text((1.05, -0.85), "Earth", pos="right", size="footnotesize")
     c.text((0, 1.0), "Sun", pos="above")
     cx = 3.3
     c.circle((cx, 0), RT, color="ink", width=style.VECTOR, fill=tint("accent", 0.18))

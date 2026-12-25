@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.37pt" height="150.01pt" viewBox="0 0 299.37 150.01">
 <!-- figure a1-13-exr-rv from figs/A1/a1-13-exr-rv.py, function exr_rv; fig:exo-exr-rv -->
-<metadata id="m3-figure">{"name": "a1-13-exr-rv", "source": "figs/A1/a1-13-exr-rv.py", "function": "exr_rv", "labels": ["fig:exo-exr-rv"], "sha256": "19be789fd18cf22d2cb445e395d2ad600995e8118dddb4c5a41b053a25cd830c", "sidecar": "67fbc70966ee1790da0ae25508822ca495d20b4ad188f39b8a26584a23ca6ba9", "alt": "A graph of the radial velocity of a star, from minus 50 to 50 metres per second, against time, from 0 to 40 days. Thirty dots with short error bars follow a sine that swings between plus and minus 38 metres per second and repeats every 12.6 days, with about three full swings in the 40 days."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-exr-rv", "source": "figs/A1/a1-13-exr-rv.py", "function": "exr_rv", "labels": ["fig:exo-exr-rv"], "sha256": "d8ccd1fbab8b434654a912b3068182d248c2c9f77d0e4e73f1fea58a28f2f5bb", "sidecar": "67fbc70966ee1790da0ae25508822ca495d20b4ad188f39b8a26584a23ca6ba9", "alt": "A graph of the radial velocity of a star, from minus 50 to 50 metres per second, against time, from 0 to 40 days. Thirty dots with short error bars follow a sine that swings between plus and minus 38 metres per second and repeats every 12.6 days, with about three full swings in the 40 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

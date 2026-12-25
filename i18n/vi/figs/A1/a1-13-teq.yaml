@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-13-teq.py in Vietnamese.
+'Me': 'Me'
+'Ma': 'Ma'
+'$a\;(\mathrm{au})$': '$a\;(\mathrm{au})$'
+'$T_\mathrm{eq}\;(\mathrm{K})$': '$T_\mathrm{eq}\;(\mathrm{K})$'
+'liquid water': 'nước lỏng'
+'A graph of the equilibrium temperature, from 0 to 550 kelvin, against the distance from the Sun from 0.3 to 40 astronomical units on a logarithmic axis. Two falling curves, a solid one for the albedo 0 and a dashed one, a little lower, for the albedo 0.30. A shaded band from 273 to 373 kelvin marks liquid water; it crosses the curves between about 0.6 and 1.0 astronomical units. Dots mark the eight planets: Mercury near 440 kelvin, Venus at 229, below the curves because it reflects much of the light, the Earth at 255, Mars at 210, and the giant planets from 110 kelvin for Jupiter down to 47 for Neptune.': 'Đồ thị nhiệt độ cân bằng, từ 0 đến 550 kelvin, theo khoảng cách từ Mặt Trời từ 0,3 đến 40 đơn vị thiên văn trên một trục logarit. Hai đường cong đi xuống, một đường liền cho suất phản chiếu 0 và một đường nét đứt, thấp hơn một chút, cho suất phản chiếu 0,30. Một dải tô bóng từ 273 đến 373 kelvin đánh dấu nước lỏng; nó cắt các đường cong giữa khoảng 0,6 và 1,0 đơn vị thiên văn. Các chấm đánh dấu tám hành tinh: Sao Thủy gần 440 kelvin, Sao Kim ở 229, dưới các đường cong vì nó phản xạ phần lớn ánh sáng, Trái Đất ở 255, Sao Hỏa ở 210, và các hành tinh khổng lồ từ 110 kelvin với Sao Mộc xuống 47 với Sao Hải Vương.'

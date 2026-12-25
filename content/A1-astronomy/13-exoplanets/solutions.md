@@ -70,7 +70,7 @@ title: Solutions
 :::
 
 ::: solution exr:exo-proxima
-(a) $M = \qty{2.43e29}{kg}$ and $P = \qty{9.67e5}{s}$. By @eq:exo-min-mass, $m \sin i = \qty{1.24}{m/s} \times (\qty{9.67e5}{s}/(2\pi G))^{1/3} \times (\qty{2.43e29}{kg})^{2/3} = \qty{6.37e24}{kg} = 1.07\,M_\oplus$. (b) $P = \qty{0.03064}{yr}$, so $a^3 = 0.122 \times 0.03064^2$ and $a = \qty{0.0486}{au}$. (c) $F/F_\oplus = 0.00155/0.0486^2 = 0.66$. Its true mass is not known, since $\sin i$ is not.
+(a) $M = \qty{2.43e29}{kg}$ and $P = \qty{9.67e5}{s}$. By @eq:exo-min-mass, $m \sin i = \qty{1.24}{m/s} \times (\qty{9.67e5}{s}/(2\pi G))^{1/3} \times (\qty{2.43e29}{kg})^{2/3} = \qty{6.37e24}{kg} = 1.07\,M_\oplus$. (b) $P = \qty{0.03064}{yr}$, so $a^3 = 0.122 \times 0.03064^2$ and $a = \qty{0.0486}{au}$. (c) $F/F_\oplus = 0.00155/0.0486^2 = 0.66$. Its true mass is not known, since $\sin i$ is not. (d) By @eq:exo-teq, $T_\mathrm{eq}$ goes as $F^{1/4}$, so $T_\mathrm{eq} = \qty{255}{K} \times 0.656^{1/4} = \qty{229}{K}$. By @eq:exo-hz, with $\sqrt{0.00155} = 0.0394$, the zone runs from $0.99 \times \qty{0.0394}{au} = \qty{0.039}{au}$ to $1.70 \times \qty{0.0394}{au} = \qty{0.067}{au}$. The orbit at $\qty{0.0486}{au}$ lies inside it.
 :::
 
 ::: answer exr:exo-read-transit

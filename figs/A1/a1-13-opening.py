@@ -53,4 +53,4 @@ def opening(c):
     for x, y in zip(HOURS[SEL], FM[SEL]):
         bot.point(x, y, color="ink", r=0.9)
     c.text(top(28.5, 1.0022), "every 3.52 days", pos="left", size="footnotesize")
-    c.text(bot(5.0, 0.9865), "eight dips, folded", pos="left", size="footnotesize")
+    c.text(bot(5.0, 0.9845), "eight dips, folded", pos="left", size="footnotesize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.82pt" height="119.18pt" viewBox="0 0 301.82 119.18">
 <!-- figure a1-13-predict from figs/A1/a1-13-predict.py, function predict; fig:exo-predict -->
-<metadata id="m3-figure">{"name": "a1-13-predict", "source": "figs/A1/a1-13-predict.py", "function": "predict", "labels": ["fig:exo-predict"], "sha256": "653717335b7655890c7bc8367702680ac53d1280c1a4189e4aa9dd17a4d4a682", "sidecar": "50245c9a0ae0037da8d0f344f9b26783f5bc4ea8e70126f48548f45ceb5ea7d8", "alt": "Left: a large pale disk, a star like the Sun, with a small black disk, a planet of the size of Jupiter drawn to scale, crossing it along a dashed line with an arrow. Right: a graph of the light of the star against time. The line is level, then falls to an unknown floor marked with a question mark, then rises back to its level."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-predict", "source": "figs/A1/a1-13-predict.py", "function": "predict", "labels": ["fig:exo-predict"], "sha256": "de97af7cba87dc6416ffb3c284ad803ec82ee8cd1f251365328718d53865e549", "sidecar": "50245c9a0ae0037da8d0f344f9b26783f5bc4ea8e70126f48548f45ceb5ea7d8", "alt": "Left: a large pale disk, a star like the Sun, with a small black disk, a planet of the size of Jupiter drawn to scale, crossing it along a dashed line with an arrow. Right: a graph of the light of the star against time. The line is level, then falls to an unknown floor marked with a question mark, then rises back to its level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,7 @@ The NASA Exoplanet Archive keeps the list of all planets that have been confirme
 @fig:exo-census-mass draws the mass of each planet against its period, coloured by the method that found it. @fig:exo-census-radius draws the radius against the period for the planets that transit. The planets of the Solar System are marked for comparison. Switch the methods on one at a time in the moving figure, and watch each one fill its own corner.
 
 ::: figure fig:exo-census-mass {fig=a1-13-census-mass width=1 interactive=exo-census}
-The mass of each confirmed planet against its period, on logarithmic axes, coloured by the method that found it. For planets found by the wobble only, the mass is the minimum mass. The letters mark the planets of the Solar System. Data: NASA Exoplanet Archive, 23 December 2026 [@christiansen2025].
+The mass of each confirmed planet with a measured mass, 2987 in all, against its period, on logarithmic axes, coloured by the method that found it. For planets found by the wobble only, the mass is the minimum mass. One planet, with a period of about a million years, lies beyond the right edge. The letters mark the planets of the Solar System. Data: NASA Exoplanet Archive, 23 December 2026 [@christiansen2025].
 :::
 
 ::: figure fig:exo-census-radius {fig=a1-13-census-radius width=1}
