@@ -1096,6 +1096,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the mass of a body, in kilograms (kg)'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the mass of a body'
@@ -2941,6 +2944,9 @@ symbols:
     meaning: the pressure difference across a pump
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the change of momentum, $p_\text{final} - p_\text{initial}$, in kg m/s'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure difference across the curved surface'
@@ -3731,6 +3737,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the acceleration of a body, in metres per second squared'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the size of an acceleration'
@@ -9321,4 +9330,35 @@ symbols:
     macro: '\eta_3'
     meaning: 'the efficiency of the third machine in a chain'
     concept: efficiency-s15
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 6
+  - latex: 'v_\text{initial}'
+    macro: 'v_\text{initial}'
+    meaning: 'the velocity of a body before a change'
+    concept: momentum-s15
+    volume: S15
+  - latex: 'v_\text{final}'
+    macro: 'v_\text{final}'
+    meaning: 'the velocity of a body after a change'
+    concept: momentum-s15
+    volume: S15
+  - latex: 'p_\text{initial}'
+    macro: 'p_\text{initial}'
+    meaning: 'the momentum of a body before a change'
+    concept: momentum-s15
+    volume: S15
+  - latex: 'p_\text{final}'
+    macro: 'p_\text{final}'
+    meaning: 'the momentum of a body after a change'
+    concept: momentum-s15
+    volume: S15
+  - latex: '\mathbf{F}_\text{avg}'
+    macro: '\mathbf{F}_\text{avg}'
+    meaning: 'the mean force over a time $\Delta t$'
+    concept: impulse-s15
+    volume: S15
+  - latex: 'F_\text{avg}'
+    macro: 'F_\text{avg}'
+    meaning: 'the component along the line of the mean force over a time $\Delta t$'
+    concept: impulse-s15
     volume: S15

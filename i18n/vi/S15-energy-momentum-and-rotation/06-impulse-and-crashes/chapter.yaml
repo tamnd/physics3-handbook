@@ -1,0 +1,11 @@
+title: Xung lượng
+budget: 22
+concepts: [momentum-s15, impulse-s15, impulse-momentum-theorem, crumple-zone-s15]
+figures: [s15-06-opening, s15-06-predict, s15-06-line, s15-06-arrows, s15-06-newton, s15-06-racket, s15-06-area, s15-06-bounce, s15-06-crash-pulse, s15-06-ex-person, s15-06-pulse, s15-06-airbag-helmet, s15-06-exr-push, s15-06-exr-drop, s15-06-exr-strips]
+sims: []
+data: [nhtsa-crash-pulse]
+sources: [nhtsa10146, sokoloff1997, urone2022, newton1999, ling2016]
+source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/chapter.yaml
+source_hash: "4d93a50c"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-06-pulse.py in Vietnamese.
+'$t\;(\mathrm{ms})$': '$t\;(\mathrm{ms})$'
+'$F_\text{net}\;(\mathrm{kN})$': '$F_\text{net}\;(\mathrm{kN})$'
+'no belt': 'không có dây'
+'mean': 'trung bình'
+'belt': 'có dây'
+'A graph of the net force F in kilonewtons, from minus 240 to 20, against the time t in milliseconds, from 0 to 120. A narrow, deep pulse, shaded, falls from zero to about minus 222 and comes back to zero by 10 milliseconds, marked no belt. A dashed line across it at about minus 111 is marked mean. A long, shallow pulse, shaded grey, falls to about minus 22 at 50 milliseconds and comes back to zero at 100 milliseconds, marked belt, with a dashed line across it at about minus 11.': 'Đồ thị hợp lực F tính bằng kilôniutơn, từ âm 240 đến 20, theo thời gian t tính bằng mili giây, từ 0 đến 120. Một xung hẹp và sâu, được tô màu, đi từ không xuống khoảng âm 222 rồi trở về không lúc 10 mili giây, ghi không có dây. Một đường nét đứt cắt ngang xung này ở khoảng âm 111 được ghi trung bình. Một xung dài và nông, tô xám, xuống đến khoảng âm 22 lúc 50 mili giây rồi trở về không lúc 100 mili giây, ghi có dây, với một đường nét đứt cắt ngang ở khoảng âm 11.'

@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-06-line.py in Vietnamese.
+'$v = 20\,\mathrm{m/s}$': '$v = 20\,\mathrm{m/s}$'
+'$v = -15\,\mathrm{m/s}$': '$v = -15\,\mathrm{m/s}$'
+'$p = +30\,000\,\mathrm{kg\,m/s}$': '$p = +30\,000\,\mathrm{kg\,m/s}$'
+'$p = -18\,000\,\mathrm{kg\,m/s}$': '$p = -18\,000\,\mathrm{kg\,m/s}$'
+'positive': 'chiều dương'
+'Two cars on a straight road. A thin arrow at the top shows that the positive direction is to the right. The left car moves to the right, with an open arrow marked v = 20 m/s in front of it and above it an arrow with a hollow head marked p = +30 000 kg m/s. The right car faces left and moves to the left, with a shorter open arrow marked v = -15 m/s and a shorter momentum arrow to the left marked p = -18 000 kg m/s.': 'Hai ô tô trên một con đường thẳng. Một mũi tên mảnh ở trên cùng cho biết chiều dương hướng sang phải. Xe bên trái chạy sang phải, với một mũi tên rỗng ghi v = 20 m/s phía trước và phía trên nó là một mũi tên đầu rỗng ghi p = +30 000 kg m/s. Xe bên phải quay đầu sang trái và chạy sang trái, với một mũi tên rỗng ngắn hơn ghi v = -15 m/s và một mũi tên động lượng ngắn hơn hướng sang trái ghi p = -18 000 kg m/s.'
