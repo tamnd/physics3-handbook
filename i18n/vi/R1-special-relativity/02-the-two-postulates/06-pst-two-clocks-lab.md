@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hai đồng hồ chỉnh qua dây cáp"
 source: content/R1-special-relativity/02-the-two-postulates/06-pst-two-clocks-lab.md
-source_hash: "67fa338a"
+source_hash: "8d1ae67e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ Cách bố trí. Hai bo Raspberry Pi Pico, A và B, được nối bằng một 
 
 1. Trải cáp dài thẳng trên sàn, dọc theo tường. Lắp ổ cắm BNC ở mỗi đầu. Nối vỏ chống nhiễu vào một chân đất của bo gần đó. Nối lõi cáp qua điện trở \qty{50}{\ohm} vào chân GP15. Điện trở ở đầu phát hấp thụ tiếng vọng, để mỗi sườn xung chỉ tới một lần.
 2. Nối một bên nút bấm xuống đất. Nối bên kia vào chân GP14 của A và chân GP14 của B, bằng hai dây dài bằng nhau. Cả hai bo bật điện trở kéo lên bên trong của GP14.
-3. Lập trình cho mỗi bo để một máy trạng thái của khối vào ra lập trình được đếm các chu kì của đồng hồ hệ thống, 125 triệu chu kì mỗi giây. Mỗi lần đếm là \qty{8}{ns}. Bộ đếm của mỗi bo bắt đầu khi bo ấy được bật, nên hai bộ đếm lệch nhau một lượng chưa biết.
-4. Lập trình cuộc trao đổi. Bo A ghi số đếm $t_1$ và nâng mức chân GP15. Bo B ghi số đếm $t_2$ khi sườn xung tới. Sau đó nó chờ đúng 1000 lần đếm, ghi $t_3$ và nâng mức chân GP15 của chính nó. Bo A ghi $t_4$ khi sườn xung ấy trở về. Cả hai bo gửi số đếm lên máy tính.
+3. Lập trình cho mỗi bo để khối vào ra lập trình được đếm các chu kì của đồng hồ hệ thống, 125 triệu chu kì mỗi giây. Một máy trạng thái cần hai chu kì cho mỗi bước của vòng lặp, một để đếm và một để kiểm tra chân. Vì thế một máy chỉ thấy các bước \qty{16}{ns}. Hãy chạy cùng vòng lặp ấy trên hai máy trạng thái, khởi động lệch nhau một chu kì. Gộp lại, chúng kiểm tra chân ở mọi chu kì, và mỗi lần đếm là \qty{8}{ns}. Bộ đếm của mỗi bo bắt đầu khi bo ấy được bật, nên hai bộ đếm lệch nhau một lượng chưa biết.
+4. Lập trình cuộc trao đổi. Bo A ghi số đếm $t_1$ và nâng mức chân GP15. Bo B ghi số đếm $t_2$ khi sườn xung tới. Sau đó nó chờ đúng 1000 lần đếm, ghi $t_3$ và nâng mức chân GP15 của chính nó. Bo A ghi $t_4$ khi sườn xung ấy trở về. Cả hai bo gửi số đếm lên máy tính. Mỗi chân vào đi qua một bộ đồng bộ hai chu kì trước khi chương trình thấy nó. Điều đó thêm hai lần đếm cho mỗi chuyến, bằng nhau ở hai chiều, nên độ lệch không đổi. Thời gian trễ bạn tìm được sẽ lớn hơn thời gian trong cáp khoảng \qty{16}{ns}. Hãy trừ đi thời gian trễ của lần chạy với cáp ngắn ở bước 7 để bỏ phần này; phép trừ ấy cũng bỏ luôn \qty{5}{ns} của chính cáp ngắn.
 5. Lặp lại cuộc trao đổi 500 lần trong một giây, vào những lúc ngẫu nhiên. Với mỗi lần, tìm độ lệch $\delta$ và thời gian trễ trên một chiều $t_\mathrm{d}$ theo @eq:pst-ntp.
 6. Bấm nút vài lần trong khi chạy. Mỗi bo ghi số đếm của nó ở sườn xung đầu tiên của mỗi lần bấm.
 7. Thay cáp dài bằng cáp ngắn rồi làm lại. Sau đó thử đường truyền lệch. A vẫn gửi qua cáp dài, nhưng B trả lời qua cáp ngắn, nối chân GP16 của B với chân GP16 của A. Sửa chương trình để B trả lời trên GP16 và A nghe ở đó.
@@ -35,7 +35,7 @@ Các bo làm việc ở \qty{3.3}{V} lấy từ USB, và bài thực hành khôn
 Mỗi cuộc trao đổi cho một độ lệch theo @eq:pst-ntp. Dưới đây là một ví dụ.
 
 ::: example ex:pst-lab-offset (Độ lệch của bo B từ một cuộc trao đổi)
-*Bài toán.* Trong một cuộc trao đổi, bo A đọc được $t_1 = 2\,000\,000$ và $t_4 = 2\,001\,063$ lần đếm. Bo B đọc được $t_2 = 7\,351\,290$ và $t_3 = 7\,352\,290$ lần đếm. Mỗi lần đếm là \qty{8}{ns}. Tìm thời gian trễ trên một chiều dọc theo cáp và độ lệch của B.
+*Bài toán.* Trong một cuộc trao đổi, bo A đọc được $t_1 = 2\,000\,000$ và $t_4 = 2\,001\,063$ lần đếm. Bo B đọc được $t_2 = 7\,351\,290$ và $t_3 = 7\,352\,290$ lần đếm. Mỗi lần đếm là \qty{8}{ns}. Hai lần đếm mà các bộ đồng bộ thêm vào mỗi chuyến (bước 4 của bài thực hành) đã được trừ đi. Tìm thời gian trễ trên một chiều dọc theo cáp và độ lệch của B.
 
 *Lời giải.* Tín hiệu rời A trong $t_4 - t_1 = 1063$ lần đếm, và B giữ nó $t_3 - t_2 = 1000$ lần đếm. Hai chuyến đi cộng lại mất 63 lần đếm. Theo @eq:pst-ntp mỗi chuyến mất $31{,}5$ lần đếm, nên
 
@@ -59,7 +59,7 @@ Một cuộc trao đổi riêng lẻ có sai số khoảng một lần đếm, v
 Độ lệch cũng trôi dần. Hai tinh thể cùng loại có tần số khác nhau vài phần triệu. Chênh lệch 10 phần triệu làm độ lệch thay đổi \qty{10}{\micro s} mỗi giây, hơn một nghìn lần đếm. Vì vậy hãy khớp một đường thẳng với các độ lệch theo thời gian của A. Tung độ gốc là độ lệch lúc đầu, và hệ số góc là hiệu tần số của hai tinh thể. @fig:pst-lab-offsets cho thấy một phép khớp như thế trên các số đọc mô phỏng.
 
 ::: figure fig:pst-lab-offsets {fig=r1-02-lab-offsets width=1}
-Số đọc mô phỏng, không phải phép đo. (a) Độ lệch của bo B trong 500 cuộc trao đổi suốt một giây, sau khi trừ đi giá trị đầu tiên. Đường thẳng khớp với độ trôi \qty{12.4}{\micro s} mỗi giây, nên tinh thể của B chạy nhanh $12{,}4$ phần triệu. (b) Phép kiểm tra bằng nút bấm. Với mỗi lần bấm, hiệu hai số đếm lúc bấm trừ đi độ lệch của đường thẳng tại thời điểm ấy. Khi dùng cáp dài cho cả hai chiều, các hiệu nằm trong khoảng một lần đếm quanh số không. Với đường truyền lệch, chúng nằm gần \qty{-124}{ns}.
+Số đọc mô phỏng, không phải phép đo. (a) Độ lệch của bo B trong 500 cuộc trao đổi suốt một giây, sau khi trừ đi giá trị đầu tiên. Hình chỉ vẽ một trong mỗi 25 cuộc trao đổi, tất cả 20 chấm. Đường thẳng khớp với độ trôi \qty{12.4}{\micro s} mỗi giây, nên tinh thể của B chạy nhanh $12{,}4$ phần triệu. (b) Phép kiểm tra bằng nút bấm. Với mỗi lần bấm, hiệu hai số đếm lúc bấm trừ đi độ lệch của đường thẳng tại thời điểm ấy. Khi dùng cáp dài cho cả hai chiều, các hiệu nằm trong khoảng một lần đếm quanh số không. Với đường truyền lệch, chúng nằm gần \qty{-124}{ns}.
 :::
 
 ## Phép kiểm tra bằng nút bấm

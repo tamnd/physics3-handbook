@@ -5,7 +5,7 @@ title: Misconceptions
 Six [wrong ideas about the postulates]{.idx key="misconceptions!about the postulates of relativity"} are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:pst-massless (The speed of light is the same for everyone because light has no mass)
-Having no mass does not fix a speed for every observer. Sound is a wave in the air, and its speed is fixed only in the frame of the air. In a wind its speed over the ground changes, as @ex:gal-sound-wind showed. The second postulate is a claim about how speeds combine between frames, and the evidence for it is experiment. Photons from pions at $0.99975c$ move at $c$ in the laboratory, not near $2c$ (@ex:pst-pions). The ether wind of Chapter 1 never appeared.
+Having no mass does not fix a speed for every observer. Sound is a wave in the air, and its speed is fixed only in the frame of the air. In a wind its speed over the ground changes, as @ex:gal-sound-wind showed. The second postulate of @sec:pst-postulates is a claim about how speeds combine between frames, and the evidence for it is experiment. Photons from pions at $0.99975c$ move at $c$ in the laboratory, not near $2c$ (@ex:pst-pions). The ether wind of Chapter 1 never appeared.
 :::
 
 ::: misconception mis:pst-seeing (Simultaneity fails because light takes time to reach the eyes)
@@ -25,5 +25,5 @@ The light clock is used because its motion is easy to follow, not because it is 
 :::
 
 ::: misconception mis:pst-no-rest (Relativity says that nothing can be at rest)
-Every body is at rest in its own frame. The passenger is at rest in the coach, and the person on the platform is at rest on the platform. What relativity denies is a state of rest that all frames agree on. The first postulate says that no experiment can single out such a frame, and the search for the ether failed to find one (Chapter 1). Rest and motion are statements about a body and a frame together.
+Every body is at rest in its own frame. The passenger is at rest in the coach, and the person on the platform is at rest on the platform. What relativity denies is a state of rest that all frames agree on. The first postulate of @sec:pst-postulates says that no experiment can single out such a frame, and the search for the ether failed to find one (Chapter 1). Rest and motion are statements about a body and a frame together.
 :::

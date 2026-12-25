@@ -15,8 +15,8 @@ The set-up. Two Raspberry Pi Pico boards, A and B, are joined by a coaxial cable
 
 1. Lay the long cable flat on the floor along a wall. Fit a BNC socket at each end. Join the shield to a ground pin of the nearby board. Join the centre wire through a \qty{50}{\ohm} resistor to pin GP15. The resistor at the sending end absorbs the echo, so that each edge arrives only once.
 2. Join one side of the button to ground. Join its other side to pin GP14 of A and to pin GP14 of B, by two leads of equal length. Both boards turn on the internal pull-up of GP14.
-3. Program each board so that a state machine of its programmable I/O counts the cycles of its system clock, 125 million each second. Each count is \qty{8}{ns}. The counter of each board starts when that board is switched on, so the two counters disagree by an unknown amount.
-4. Program the exchange. Board A notes its count $t_1$ and raises GP15. Board B notes its count $t_2$ when the edge arrives. Then it waits exactly 1000 counts, notes $t_3$ and raises its own GP15. Board A notes $t_4$ when that edge comes back. Both boards send their counts to the computer.
+3. Program each board so that its programmable I/O counts the cycles of its system clock, 125 million each second. A state machine takes two cycles for each step of its loop, one to count and one to test the pin. So one machine sees steps of \qty{16}{ns}. Run the same loop on two state machines, started one cycle apart. Between them they test the pin on every cycle, and each count is \qty{8}{ns}. The counter of each board starts when that board is switched on, so the two counters disagree by an unknown amount.
+4. Program the exchange. Board A notes its count $t_1$ and raises GP15. Board B notes its count $t_2$ when the edge arrives. Then it waits exactly 1000 counts, notes $t_3$ and raises its own GP15. Board A notes $t_4$ when that edge comes back. Both boards send their counts to the computer. Each input pin passes through a synchroniser of two cycles before the program sees it. That adds two counts to each trip, equal both ways, so the offset does not change. The delay you find comes out about \qty{16}{ns} above the time in the cable. Subtract the delay of the short-cable run of step 7 to remove this part; that also takes away the \qty{5}{ns} of the short cable.
 5. Repeat the exchange 500 times in one second, at random moments. For each one, find the offset $\delta$ and the delay $t_\mathrm{d}$ of one way from @eq:pst-ntp.
 6. Press the button a few times during the run. Each board notes its count at the first edge of each press.
 7. Replace the long cable with the short one and repeat. Then try a lopsided link. A still sends over the long cable, but B answers over the short one, which joins pin GP16 of B to pin GP16 of A. Change the programs so that B answers on GP16 and A listens there.
@@ -31,7 +31,7 @@ The boards work at \qty{3.3}{V} from USB, and the lab uses no other supply. Do n
 Each exchange gives one offset by @eq:pst-ntp. Here is one of them.
 
 ::: example ex:pst-lab-offset (The offset of board B from one exchange)
-*Problem.* In one exchange board A reads $t_1 = 2\,000\,000$ and $t_4 = 2\,001\,063$ counts. Board B reads $t_2 = 7\,351\,290$ and $t_3 = 7\,352\,290$ counts. Each count is \qty{8}{ns}. Find the delay of one way along the cable and the offset of B.
+*Problem.* In one exchange board A reads $t_1 = 2\,000\,000$ and $t_4 = 2\,001\,063$ counts. Board B reads $t_2 = 7\,351\,290$ and $t_3 = 7\,352\,290$ counts. Each count is \qty{8}{ns}. The two counts that the synchronisers add to each trip (step 4 of the lab) are already taken away. Find the delay of one way along the cable and the offset of B.
 
 *Solution.* The signal was away from A for $t_4 - t_1 = 1063$ counts, and B held it for $t_3 - t_2 = 1000$ counts. The two trips took 63 counts together. By @eq:pst-ntp each took 31.5 counts, so
 
@@ -55,7 +55,7 @@ A single exchange has an error of about one count, since each reading is a whole
 The offset also drifts. Two crystals of the same kind differ in rate by some parts in a million. A difference of 10 parts in a million changes the offset by \qty{10}{\micro s} each second, more than a thousand counts. So fit a line to the offsets against the time of A. The intercept is the offset at the start, and the slope is the difference of the two rates. @fig:pst-lab-offsets shows such a fit on simulated readings.
 
 ::: figure fig:pst-lab-offsets {fig=r1-02-lab-offsets width=1}
-Simulated readings, not a measurement. (a) The offset of board B in 500 exchanges over one second, after the first value is taken away. The line fits a drift of \qty{12.4}{\micro s} each second, so the crystal of B runs fast by 12.4 parts in a million. (b) The test with the button. For each press, the difference of the two counts at the press minus the offset of the line at that moment. With the long cable both ways the differences lie within one count of zero. With the lopsided link they sit near \qty{-124}{ns}.
+Simulated readings, not a measurement. (a) The offset of board B in 500 exchanges over one second, after the first value is taken away. One exchange in 25 is drawn, 20 dots in all. The line fits a drift of \qty{12.4}{\micro s} each second, so the crystal of B runs fast by 12.4 parts in a million. (b) The test with the button. For each press, the difference of the two counts at the press minus the offset of the line at that moment. With the long cable both ways the differences lie within one count of zero. With the lopsided link they sit near \qty{-124}{ns}.
 :::
 
 ## The test with the button

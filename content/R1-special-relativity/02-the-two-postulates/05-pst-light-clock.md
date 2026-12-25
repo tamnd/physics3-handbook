@@ -40,7 +40,7 @@ T = \frac{2L}{c\sqrt{1 - v^2/c^2}} = \frac{T_0}{\sqrt{1 - v^2/c^2}} .
 $$ {#eq:pst-tick-moving}
 :::
 
-Why can $L$ not change? Hold two equal rods upright, one on the platform and one in the coach, and give each a paint brush at its top. As the coach passes, each brush marks the other rod. Suppose that moving rods got shorter. On the platform, the brush of the coach rod would then pass below the top of the platform rod and leave a mark on it. By the first postulate the passenger may say the same of the platform rod, which moves for her. For her the platform rod is the shorter one, so her brush passes above it and leaves no mark. Every frame must agree on whether a mark is there, so moving rods are not shorter. The same argument rules out longer rods. The same argument fails along the motion, and Chapter 3 shows what happens there.
+Why can $L$ not change? Hold two equal rods upright, one on the platform and one in the coach, and give each a paint brush at its top. As the coach passes, each brush marks the other rod. Suppose that moving rods got shorter. On the platform, the brush of the coach rod would then pass below the top of the platform rod and leave a mark on it. By the first postulate the passenger may say the same of the platform rod, which moves for her. For her the platform rod is the shorter one, so her brush passes above it and leaves no mark. Every frame must agree on whether a mark is there, so moving rods are not shorter. The same argument rules out longer rods. It fails along the motion, and Chapter 3 shows what happens there.
 
 ::: example ex:pst-light-clock (A light clock in the fast coach)
 *Problem.* The light clock of @fig:pst-light-clock has $L = \qty{0.15}{m}$ and rides in the coach of @sec:pst-simultaneity at $v = 0.6c$. How long does one tick take for the clocks of the platform?
@@ -99,7 +99,7 @@ For the proton, write $1 - \beta^2 = (1 - \beta)(1 + \beta) \approx 2(1 - \beta)
 :::
 
 ::: figure fig:pst-gamma {fig=r1-02-gamma width=1}
-The Lorentz factor. (a) $\gamma$ against $\beta$ from 0 to 0.995. The dots mark $\beta = 0.6$, $0.8$, $0.9$ and $0.99$, with $\gamma = 1.25$, $1.67$, $2.29$ and $7.09$. The dashed line is $\beta = 1$. (b) $\gamma - 1$ against $\beta$ on logarithmic scales, with the car, the airliner, the GPS satellite and the muon of the table. The dashed line is $\beta^2/2$. Below $\beta = 0.1$ it is within one percent of the curve.
+The Lorentz factor. (a) $\gamma$ against $\beta$ from 0 to 0.995. The dots mark $\beta = 0.6$, $0.8$, $0.9$ and $0.99$, with $\gamma = 1.25$, $1.67$, $2.29$ and $7.09$. The dashed line is $\beta = 1$. (b) $\gamma - 1$ against $\beta$ on logarithmic scales, with the car, the airliner, the GPS satellite and the muon of the table. The black dashed line, drawn on top of the curve, is $\beta^2/2$. Below $\beta = 0.1$ it is within one percent of the curve, and near $\beta = 1$ the curve leaves it.
 :::
 
 The tiny values matter. A GPS satellite clock loses $8.3 \times 10^{-11}$ of each second against the ground. In a day of \qty{86400}{s} that adds up to \qty{7.2}{\micro s}. Light covers \qty{2.2}{km} in that time, and positions from GPS would drift by kilometres a day. Gravity makes the satellite clock gain more than this, and the net gain is \qty{38}{\micro s} a day [@ashby2003]. Chapter 12 explains the gain from gravity. The system corrects both effects.

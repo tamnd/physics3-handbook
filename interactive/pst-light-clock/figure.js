@@ -22,7 +22,7 @@ phbFigure("pst-light-clock", (function () {
     if (d < 1) { return ""; }
     var ux = (x2 - x1) / d, uy = (y2 - y1) / d, bx = x2 - 7 * ux, by = y2 - 7 * uy;
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(bx) + '" y2="' + f(by) + '"/>' +
-      '<polygon class="' + c + ' head" points="' + f(x2) + "," + f(y2) + " " + f(bx - 3.5 * uy) + "," +
+      '<polygon class="' + (c === "path" ? "fill-a" : c) + ' head" points="' + f(x2) + "," + f(y2) + " " + f(bx - 3.5 * uy) + "," +
       f(by + 3.5 * ux) + " " + f(bx + 3.5 * uy) + "," + f(by - 3.5 * ux) + '"/>';
   }
   // the two mirrors with their middle at x, in the class c
@@ -61,7 +61,7 @@ phbFigure("pst-light-clock", (function () {
         out.push(tx("lab", X0 + 10, (Y0 + top) / 2 + 4, it("L"), "start"));
       }
       out.push(tx("num", X0, Y0 + 20, it("T") + " = " + n(m.T, 2) + " ns", "start"));
-      out.push(tx("num", W - 10, H - 8, vi ? "trên sân ga" : "on the platform", "end"));
+      out.push(tx("lab", X0 - MW / 2, top - 10, vi ? "trên sân ga" : "on the platform", "start"));
       return out.join("");
     },
   };

@@ -4,7 +4,9 @@
 7.09) and the line beta = 1 dashed.
 (b) gamma - 1 against beta on log scales, from 1e-8 to 1 (gamma_m1 of _r1_02, which keeps its digits at small beta),
 with the bodies of the table: a car at 30 m/s, an airliner at 250 m/s, a GPS satellite at 3.87 km/s and a muon at
-0.998c. The dashed line is beta^2/2 (eq:pst-gamma-small), within one percent of the curve below beta = 0.1.
+0.998c. The dashed black line is beta^2/2 (eq:pst-gamma-small), drawn on top of the curve up to beta = 1; it is within
+one percent of the curve below beta = 0.1 and leaves it near beta = 1. The car is labelled above left, clear of the
+x axis.
 """
 
 import math
@@ -26,8 +28,8 @@ ALT = ("Two graphs side by side. The first shows the Lorentz factor gamma agains
        "at 1, is 1.25 at beta 0.6, 1.67 at 0.8 and 2.29 at 0.9, where dots mark it, and rises steeply to 7.09 at "
        "0.99, beside a dashed vertical line at beta equal to 1. The second shows gamma minus 1 against beta on log "
        "scales, from 10 to the minus 8 to 1 across and from 10 to the minus 16 to 100 up. The curve is a straight "
-       "line of slope 2 that bends up near beta equal to 1, and a dashed line beta squared over 2 lies on it at small "
-       "beta. Dots mark a car at 5 times 10 to the minus 15, an airliner at 3.5 times 10 to the minus 13, a GPS "
+       "line of slope 2 that bends up near beta equal to 1. A dashed black line, beta squared over 2, lies on it at "
+       "small beta and runs straight on to beta equal to 1, where the curve leaves it. Dots mark a car at 5 times 10 to the minus 15, an airliner at 3.5 times 10 to the minus 13, a GPS "
        "satellite at 8.3 times 10 to the minus 11 and a muon at 0.998 c, at 14.8.")
 
 
@@ -45,11 +47,11 @@ def gamma_plot(a, b):
     g.axes(r"\beta", r"\gamma - 1", "", "", xticks=[-8, -6, -4, -2, 0],
            xticklabels=[r"10^{-8}", r"10^{-6}", r"10^{-4}", r"10^{-2}", "1"],
            yticks=[-16, -12, -8, -4, 0], yticklabels=[r"10^{-16}", r"10^{-12}", r"10^{-8}", r"10^{-4}", "1"])
-    g.curve(lambda x: 2 * x - math.log10(2), -8, -0.6, color="muted", width=style.VECTOR, dash="dashed")
     g.curve(lambda x: math.log10(gamma_m1(10 ** x)), -8, math.log10(0.998), color="accent", n=300)
-    b.label(g(-3.0, -6.0 - math.log10(2)), r"\beta^2/2", pos="above left", color="mutedtext")
+    g.curve(lambda x: 2 * x - math.log10(2), -8, 0, color="ink", width=style.VECTOR, dash="dashed")
+    b.label(g(-2.0, -4.0 - math.log10(2)), r"\beta^2/2", pos="below right", color="ink", gap=3)
     for name, beta in BODIES:
         x, y = math.log10(beta), math.log10(gamma_m1(beta))
         g.point(x, y, color="accent", r=2.2)
-        b.text(g(x, y), name, pos="left" if name == "muon" else "below right", gap=4)
+        b.text(g(x, y), name, pos={"muon": "left", "car": "above left"}.get(name, "below right"), gap=4)
     b.caption = "its excess over 1"

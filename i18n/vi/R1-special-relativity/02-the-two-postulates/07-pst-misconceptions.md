@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/R1-special-relativity/02-the-two-postulates/07-pst-misconceptions.md
-source_hash: "71e6d70f"
+source_hash: "6c979d75"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có sáu [quan niệm sai về các tiên đề]{.idx key="misconceptions!about the postulates of relativity"} thường gặp. Mỗi quan niệm dưới đây đi kèm với bằng chứng bác bỏ nó.
 
 ::: misconception mis:pst-massless (Tốc độ ánh sáng như nhau với mọi người vì ánh sáng không có khối lượng)
-Không có khối lượng không làm cho tốc độ cố định với mọi người quan sát. Âm thanh là sóng trong không khí, và tốc độ của nó chỉ cố định trong hệ quy chiếu của không khí. Khi có gió, tốc độ của nó so với mặt đất thay đổi, như @ex:gal-sound-wind đã cho thấy. Tiên đề thứ hai là một khẳng định về cách cộng tốc độ giữa các hệ quy chiếu, và bằng chứng cho nó là thực nghiệm. Photon phát ra từ các pion bay với tốc độ $0{,}99975c$ đi với tốc độ $c$ trong phòng thí nghiệm, không phải gần $2c$ (@ex:pst-pions). Gió ête của Chương 1 không bao giờ xuất hiện.
+Không có khối lượng không làm cho tốc độ cố định với mọi người quan sát. Âm thanh là sóng trong không khí, và tốc độ của nó chỉ cố định trong hệ quy chiếu của không khí. Khi có gió, tốc độ của nó so với mặt đất thay đổi, như @ex:gal-sound-wind đã cho thấy. Tiên đề thứ hai ở @sec:pst-postulates là một khẳng định về cách cộng tốc độ giữa các hệ quy chiếu, và bằng chứng cho nó là thực nghiệm. Photon phát ra từ các pion bay với tốc độ $0{,}99975c$ đi với tốc độ $c$ trong phòng thí nghiệm, không phải gần $2c$ (@ex:pst-pions). Gió ête của Chương 1 không bao giờ xuất hiện.
 :::
 
 ::: misconception mis:pst-seeing (Sự đồng thời bị phá vỡ vì ánh sáng cần thời gian để tới mắt)
@@ -29,5 +29,5 @@ Hai tiên đề chỉ mâu thuẫn với nhau khi đi kèm với thời gian c�
 :::
 
 ::: misconception mis:pst-no-rest (Thuyết tương đối nói rằng không gì có thể đứng yên)
-Mọi vật đều đứng yên trong hệ quy chiếu của chính nó. Hành khách đứng yên trong toa tàu, và người trên sân ga đứng yên trên sân ga. Điều thuyết tương đối phủ nhận là một trạng thái đứng yên mà mọi hệ quy chiếu đều công nhận. Tiên đề thứ nhất nói rằng không thí nghiệm nào chỉ ra được một hệ như thế, và cuộc tìm kiếm ête đã không tìm thấy nó (Chương 1). Đứng yên và chuyển động là phát biểu về một vật và một hệ quy chiếu cùng một lúc.
+Mọi vật đều đứng yên trong hệ quy chiếu của chính nó. Hành khách đứng yên trong toa tàu, và người trên sân ga đứng yên trên sân ga. Điều thuyết tương đối phủ nhận là một trạng thái đứng yên mà mọi hệ quy chiếu đều công nhận. Tiên đề thứ nhất ở @sec:pst-postulates nói rằng không thí nghiệm nào chỉ ra được một hệ như thế, và cuộc tìm kiếm ête đã không tìm thấy nó (Chương 1). Đứng yên và chuyển động là phát biểu về một vật và một hệ quy chiếu cùng một lúc.
 :::

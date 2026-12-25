@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ ánh sáng
 source: content/R1-special-relativity/02-the-two-postulates/05-pst-light-clock.md
-source_hash: "c564c37e"
+source_hash: "83e102f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $$
 
 ## Hệ số Lorentz
 
-Hệ số trong @eq:pst-tick-moving chỉ phụ thuộc vào tốc độ. Nó sẽ có mặt trong sự giãn thời gian, sự co chiều dài, phép biến đổi Lorentz, và trong năng lượng và động lượng. Vì thế nó được đặt tên và có kí hiệu riêng. **Hệ số Lorentz** của tốc độ $v$ là
+Hệ số trong @eq:pst-tick-moving chỉ phụ thuộc vào tốc độ. Nó sẽ có mặt trong sự giãn thời gian, sự co độ dài, phép biến đổi Lorentz, và trong năng lượng và động lượng. Vì thế nó được đặt tên và có kí hiệu riêng. **Hệ số Lorentz** của tốc độ $v$ là
 
 $$
 \gamma = \frac{1}{\sqrt{1 - v^2/c^2}} = \frac{1}{\sqrt{1 - \beta^2}} , \qquad \beta = \frac{v}{c} .
@@ -103,7 +103,7 @@ Với proton, viết $1 - \beta^2 = (1 - \beta)(1 + \beta) \approx 2(1 - \beta) 
 :::
 
 ::: figure fig:pst-gamma {fig=r1-02-gamma width=1}
-Hệ số Lorentz. (a) $\gamma$ theo $\beta$ từ 0 tới $0{,}995$. Các chấm đánh dấu $\beta = 0{,}6$; $0{,}8$; $0{,}9$ và $0{,}99$, với $\gamma = 1{,}25$; $1{,}67$; $2{,}29$ và $7{,}09$. Đường đứt nét là $\beta = 1$. (b) $\gamma - 1$ theo $\beta$ trên thang logarit, với ô tô, máy bay, vệ tinh GPS và muon của bảng. Đường đứt nét là $\beta^2/2$. Dưới $\beta = 0{,}1$ nó lệch khỏi đường cong không quá một phần trăm.
+Hệ số Lorentz. (a) $\gamma$ theo $\beta$ từ 0 tới $0{,}995$. Các chấm đánh dấu $\beta = 0{,}6$; $0{,}8$; $0{,}9$ và $0{,}99$, với $\gamma = 1{,}25$; $1{,}67$; $2{,}29$ và $7{,}09$. Đường đứt nét là $\beta = 1$. (b) $\gamma - 1$ theo $\beta$ trên thang logarit, với ô tô, máy bay, vệ tinh GPS và muon của bảng. Đường đứt nét màu đen, vẽ đè lên đường cong, là $\beta^2/2$. Dưới $\beta = 0{,}1$ nó lệch khỏi đường cong không quá một phần trăm, và gần $\beta = 1$ đường cong tách khỏi nó.
 :::
 
 Những giá trị rất nhỏ ấy có ý nghĩa. Đồng hồ trên vệ tinh GPS mất $8{,}3 \times 10^{-11}$ của mỗi giây so với mặt đất. Trong một ngày \qty{86400}{s}, phần mất ấy cộng lại thành \qty{7.2}{\micro s}. Ánh sáng đi được \qty{2.2}{km} trong thời gian đó, và vị trí do GPS cho sẽ trôi đi hàng kilômét mỗi ngày. Lực hấp dẫn làm đồng hồ vệ tinh chạy nhanh thêm nhiều hơn thế, và tổng cộng đồng hồ nhanh hơn \qty{38}{\micro s} mỗi ngày [@ashby2003]. Chương 12 giải thích phần nhanh thêm do hấp dẫn. Hệ thống hiệu chỉnh cả hai hiệu ứng.
