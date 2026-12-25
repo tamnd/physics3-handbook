@@ -25,8 +25,8 @@ $$ C = \frac{\qty{360}{°}}{\qty{29.455}{°}} \times \qty{3257}{km} = \qty{39810
 
 *With a phone.* Two photos from the ends of a baseline show a tower shifted against a far hill. The shift, corrected for the parallax of the hill, gives $d = \qty{356}{m} \pm \qty{8}{m}$. The map gives $\qty{352}{m}$, so the two agree (@lab:dst-phone-parallax).
 
-*With Gaia.* The baseline is now the orbit of the Earth, $\qty{1}{au}$. The 514 members of the Hyades have the mean parallax $\bar\varpi = \qty{21.210}{mas} \pm \qty{0.108}{mas}$. The correction for the zero point of Gaia adds $\qty{0.046}{mas}$, so
-$$ d = \frac{1000}{\qty{21.256}{mas}}\ \mathrm{pc} = \qty{47.05}{pc} \pm \qty{0.24}{pc} . $$
+*With Gaia.* The baseline is now the orbit of the Earth, $\qty{1}{au}$. The 514 members of the Hyades have the mean parallax $\bar\varpi$ = 21.210 mas ± 0.108 mas. The correction for the zero point of Gaia adds 0.046 mas, which makes 21.256 mas. With the parallax in mas, the distance in parsecs is 1000 divided by it:
+$$ d = \frac{1000}{21.256}\ \mathrm{pc} = \qty{47.05}{pc} \pm \qty{0.24}{pc} . $$
 The uncertainty is 0.5 percent, or 0.011 magnitudes in the distance modulus (@lab:dst-hyades). A fit of the motions of the same cluster in Gaia DR2 gave $\qty{47.50}{pc} \pm \qty{0.15}{pc}$ [@babusiaux2018]. The two differ by 1.6 times the error of their difference, so they agree.
 
 ## The Cepheids
@@ -66,4 +66,4 @@ The zero point of the distances is worth about 4 percent more, or $0.6$ billion 
 2. Why can Gaia not measure the distance of the Andromeda Galaxy by its parallax?
 3. Suppose the zero point of Leavitt's law were 0.1 magnitudes brighter. What would the lab give for $H$ and for $1/H$?
 
-Answers. 1. A parallax gives a distance in astronomical units, so the share of the error is the same: $3/(1.496 \times 10^{11}) = 2.0 \times 10^{-11}$. For $\qty{47.05}{pc}$ that is $\qty{29000}{km}$, against the error of $\qty{0.24}{pc}$, or $\qty{7.4e12}{km}$. 2. At $\qty{783}{kpc}$ the parallax is $1/783\,000$ of an arcsecond, $\qty{0.0013}{mas}$. The best parallaxes of Gaia have errors near $\qty{0.02}{mas}$, fifteen times larger. 3. Every Cepheid would be 0.1 magnitudes brighter, so every distance grows by $10^{0.02} = 1.047$. The velocities stay, so $H = 69.68/1.047 = \qty{66.5}{km/(s Mpc)}$ and $1/H = 14.7$ billion years.
+Answers. 1. A parallax gives a distance in astronomical units, so the share of the error is the same: $3/(1.496 \times 10^{11}) = 2.0 \times 10^{-11}$. For $\qty{47.05}{pc}$ that is $\qty{29000}{km}$, against the error of $\qty{0.24}{pc}$, or $\qty{7.4e12}{km}$. 2. At $\qty{783}{kpc}$ the parallax is $1/783\,000$ of an arcsecond, 0.0013 mas. The best parallaxes of Gaia have errors near 0.02 mas, fifteen times larger. 3. Every Cepheid would be 0.1 magnitudes brighter, so every distance grows by $10^{0.02} = 1.047$. The velocities stay, so $H = 69.68/1.047 = \qty{66.5}{km/(s Mpc)}$ and $1/H = 14.7$ billion years.

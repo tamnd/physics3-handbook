@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/A1-astronomy/99-back/05-a1-milestone-check.md
-source_hash: "7b5eb2e9"
+source_hash: "628a840d"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -29,8 +29,8 @@ $$ C = \frac{\qty{360}{°}}{\qty{29.455}{°}} \times \qty{3257}{km} = \qty{39810
 
 *Với một chiếc điện thoại.* Hai bức ảnh chụp từ hai đầu một đường đáy cho thấy một tòa tháp dịch đi so với một ngọn đồi ở xa. Độ dịch, sau khi hiệu chỉnh thị sai của ngọn đồi, cho $d = \qty{356}{m} \pm \qty{8}{m}$. Bản đồ cho $\qty{352}{m}$, nên hai giá trị khớp nhau (@lab:dst-phone-parallax).
 
-*Với Gaia.* Đường đáy bây giờ là quỹ đạo của Trái Đất, $\qty{1}{au}$. 514 thành viên của cụm Hyades có thị sai trung bình $\bar\varpi = \qty{21.210}{mas} \pm \qty{0.108}{mas}$. Hiệu chỉnh điểm không của Gaia cộng thêm $\qty{0.046}{mas}$, nên
-$$ d = \frac{1000}{\qty{21.256}{mas}}\ \mathrm{pc} = \qty{47.05}{pc} \pm \qty{0.24}{pc} . $$
+*Với Gaia.* Đường đáy bây giờ là quỹ đạo của Trái Đất, $\qty{1}{au}$. 514 thành viên của cụm Hyades có thị sai trung bình $\bar\varpi$ = 21,210 mas ± 0,108 mas. Hiệu chỉnh điểm không của Gaia cộng thêm 0,046 mas, thành 21,256 mas. Khi thị sai tính bằng mas, khoảng cách tính bằng parsec là 1000 chia cho thị sai:
+$$ d = \frac{1000}{21.256}\ \mathrm{pc} = \qty{47.05}{pc} \pm \qty{0.24}{pc} . $$
 Độ bất định là 0,5 phần trăm, hay 0,011 cấp trong môđun khoảng cách (@lab:dst-hyades). Một phép khớp chuyển động của cùng cụm sao này trong Gaia DR2 cho $\qty{47.50}{pc} \pm \qty{0.15}{pc}$ [@babusiaux2018]. Hai giá trị chênh nhau 1,6 lần sai số của hiệu, nên chúng khớp nhau.
 
 ## Các sao Cepheid
@@ -70,4 +70,4 @@ $$ \frac{1}{H} = \frac{\qty{9.778e11}{yr}}{69.68} = \qty{1.403e10}{yr} \pm \qty{
 2. Vì sao Gaia không đo được khoảng cách của Thiên hà Andromeda bằng thị sai của nó?
 3. Giả sử điểm không của định luật Leavitt sáng hơn 0,1 cấp. Khi đó bài thực hành sẽ cho $H$ và $1/H$ bằng bao nhiêu?
 
-Đáp án. 1. Một thị sai cho khoảng cách theo đơn vị thiên văn, nên tỉ lệ sai số vẫn như cũ: $3/(1.496 \times 10^{11}) = 2.0 \times 10^{-11}$. Với $\qty{47.05}{pc}$, đó là $\qty{29000}{km}$, so với sai số $\qty{0.24}{pc}$, tức $\qty{7.4e12}{km}$. 2. Ở $\qty{783}{kpc}$, thị sai là $1/783\,000$ giây cung, tức $\qty{0.0013}{mas}$. Các thị sai tốt nhất của Gaia có sai số chừng $\qty{0.02}{mas}$, lớn gấp mười lăm lần. 3. Mọi sao Cepheid sẽ sáng hơn 0,1 cấp, nên mọi khoảng cách tăng lên $10^{0.02} = 1.047$ lần. Vận tốc giữ nguyên, nên $H = 69.68/1.047 = \qty{66.5}{km/(s Mpc)}$ và $1/H = 14.7$ tỉ năm.
+Đáp án. 1. Một thị sai cho khoảng cách theo đơn vị thiên văn, nên tỉ lệ sai số vẫn như cũ: $3/(1.496 \times 10^{11}) = 2.0 \times 10^{-11}$. Với $\qty{47.05}{pc}$, đó là $\qty{29000}{km}$, so với sai số $\qty{0.24}{pc}$, tức $\qty{7.4e12}{km}$. 2. Ở $\qty{783}{kpc}$, thị sai là $1/783\,000$ giây cung, tức 0,0013 mas. Các thị sai tốt nhất của Gaia có sai số chừng 0,02 mas, lớn gấp mười lăm lần. 3. Mọi sao Cepheid sẽ sáng hơn 0,1 cấp, nên mọi khoảng cách tăng lên $10^{0.02} = 1.047$ lần. Vận tốc giữ nguyên, nên $H = 69.68/1.047 = \qty{66.5}{km/(s Mpc)}$ và $1/H = 14.7$ tỉ năm.
