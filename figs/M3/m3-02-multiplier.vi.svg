@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.32pt" height="126.53pt" viewBox="0 0 311.32 126.53">
 <!-- figure m3-02-multiplier from figs/M3/m3-02-multiplier.py, function multiplier; fig:lag-multiplier -->
-<metadata id="m3-figure">{"name": "m3-02-multiplier", "source": "figs/M3/m3-02-multiplier.py", "function": "multiplier", "labels": ["fig:lag-multiplier"], "sha256": "a0b54811343545987eecc830ef548ab7d55843ad45b6c08924a2985ab9431984", "sidecar": "51c8a76930ad4e2b5fda609b034e7b035d9ca1d267c39251d37e376548e309f3", "alt": "Two panels. (a) A circular hoop with arrows on its right half at every 30 degrees from the bottom. At the bottom the arrow points up toward the centre and is longest, five times the weight. The arrows shrink going up. A small mark at 131.8 degrees shows where the push is zero, and the two arrows above it point outward. (b) A graph of the push in units of m g, from minus 1 to 6, against theta from 0 to 180 degrees. The solid curve 2 plus 3 cos theta falls from 5 to minus 1 and crosses zero at 131.8 degrees, with dots on it. A dashed curve for the turning hoop starts at 5 too, rises to 5.1 near 41 degrees and stays above the solid curve, ending at minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-multiplier", "source": "figs/M3/m3-02-multiplier.py", "function": "multiplier", "labels": ["fig:lag-multiplier"], "sha256": "b77934ec3131cea0e04537ed9de87960c154177c694cdfd0a45ca3facff84138", "sidecar": "51c8a76930ad4e2b5fda609b034e7b035d9ca1d267c39251d37e376548e309f3", "alt": "Two panels. (a) A circular hoop with arrows on its right half at every 30 degrees from the bottom. At the bottom the arrow points up toward the centre and is longest, five times the weight. The arrows shrink going up. A small mark at 131.8 degrees shows where the push is zero, and the two arrows above it point outward. (b) A graph of the push in units of m g, from minus 1 to 6, against theta from 0 to 180 degrees. The solid curve 2 plus 3 cos theta falls from 5 to minus 1 and crosses zero at 131.8 degrees, with dots on it. A dashed curve for the turning hoop starts at 5 too, rises to 5.1 near 41 degrees and stays above the solid curve, ending at minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -391,20 +391,20 @@
 <use xlink:href="#glyph-4-1" x="286.913" y="78.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="153.619" y="53.516"/>
-<use xlink:href="#glyph-2-15" x="158.058" y="53.516"/>
-<use xlink:href="#glyph-2-6" x="162.561" y="53.516"/>
-<use xlink:href="#glyph-2-16" x="167.402" y="53.516"/>
+<use xlink:href="#glyph-2-14" x="177.991" y="75.29"/>
+<use xlink:href="#glyph-2-15" x="182.431" y="75.29"/>
+<use xlink:href="#glyph-2-6" x="186.933" y="75.29"/>
+<use xlink:href="#glyph-2-16" x="191.775" y="75.29"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="174.102" y="53.516"/>
-<use xlink:href="#glyph-2-17" x="177.926" y="53.516"/>
+<use xlink:href="#glyph-2-9" x="198.475" y="75.29"/>
+<use xlink:href="#glyph-2-17" x="202.298" y="75.29"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-18" x="184.661" y="53.516"/>
-<use xlink:href="#glyph-2-19" x="189.182" y="53.516"/>
-<use xlink:href="#glyph-2-6" x="191.603" y="53.516"/>
-<use xlink:href="#glyph-2-4" x="196.444" y="53.516"/>
+<use xlink:href="#glyph-2-18" x="209.034" y="75.29"/>
+<use xlink:href="#glyph-2-19" x="213.554" y="75.29"/>
+<use xlink:href="#glyph-2-6" x="215.975" y="75.29"/>
+<use xlink:href="#glyph-2-4" x="220.817" y="75.29"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="193.73" y="118.644"/>

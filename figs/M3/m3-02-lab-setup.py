@@ -32,7 +32,7 @@ def chair(c, x, w=0.42):
 
 @figure("m3-02-lab-setup", size=(FULL, 2.6), panels=2, alt=ALT)
 def lab_setup(a, b):
-    a.view(-1.0, 1.0, -0.05, 1.25)
+    a.view(-1.0, 1.0, -0.05, 1.36)
     ph.ground(a, -1.0, 1.0, 0.0)
     for x in (-0.6, 0.6):
         chair(a, x)
@@ -41,14 +41,16 @@ def lab_setup(a, b):
     for x in (-0.6, 0.6):
         a.polygon([(x - 0.05, 0.99), (x + 0.05, 0.99), (x + 0.05, 1.055), (x - 0.05, 1.055)], color="ink",
                   width=style.CONSTR, fill="white")
-    a.text((0.0, 1.05), "broom handle", pos="above", gap=3)
+    a.text((0.6, 1.05), "broom handle", pos="above", gap=3)   # clear of the label O
     a.text((-0.6, 1.05), "tape", pos="above", gap=3)
     o = np.array([0.0, 1.02])
     o, bb, e = k.rulers(a, TH1, TH2, length=0.42, top=o, wide=0.035)
-    for p, name, side in ((o, "O", "above right"), (bb, "B", "right"), (e, "E", "right")):
+    for p, name, side in ((o, "O", "below left"), (bb, "B", "right"), (e, "E", "right")):
         a.point(p, color="series1", r=2.4)
         a.label(p, name, pos=side, gap=5)
-    a.text(bb, "bolt and bearing", pos="left", gap=8)
+    # a row above the other labels, with a thin line down to the top bolt: the gap between the chairs is too narrow
+    a.text((0.0, 1.2), "bolt and bearing", pos="above", gap=2)
+    a.segment((0.0, 1.19), (0.0, 1.05), color="muted", width=style.CONSTR)
     a.caption = "as the phone sees it"
     b.view(-1.0, 1.0, -1.85, 0.35)
     for x in (-0.6, 0.6):

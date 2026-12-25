@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.32pt" height="126.53pt" viewBox="0 0 311.32 126.53">
 <!-- figure m3-02-multiplier from figs/M3/m3-02-multiplier.py, function multiplier; fig:lag-multiplier -->
-<metadata id="m3-figure">{"name": "m3-02-multiplier", "source": "figs/M3/m3-02-multiplier.py", "function": "multiplier", "labels": ["fig:lag-multiplier"], "sha256": "a0b54811343545987eecc830ef548ab7d55843ad45b6c08924a2985ab9431984", "alt": "Two panels. (a) A circular hoop with arrows on its right half at every 30 degrees from the bottom. At the bottom the arrow points up toward the centre and is longest, five times the weight. The arrows shrink going up. A small mark at 131.8 degrees shows where the push is zero, and the two arrows above it point outward. (b) A graph of the push in units of m g, from minus 1 to 6, against theta from 0 to 180 degrees. The solid curve 2 plus 3 cos theta falls from 5 to minus 1 and crosses zero at 131.8 degrees, with dots on it. A dashed curve for the turning hoop starts at 5 too, rises to 5.1 near 41 degrees and stays above the solid curve, ending at minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-multiplier", "source": "figs/M3/m3-02-multiplier.py", "function": "multiplier", "labels": ["fig:lag-multiplier"], "sha256": "b77934ec3131cea0e04537ed9de87960c154177c694cdfd0a45ca3facff84138", "alt": "Two panels. (a) A circular hoop with arrows on its right half at every 30 degrees from the bottom. At the bottom the arrow points up toward the centre and is longest, five times the weight. The arrows shrink going up. A small mark at 131.8 degrees shows where the push is zero, and the two arrows above it point outward. (b) A graph of the push in units of m g, from minus 1 to 6, against theta from 0 to 180 degrees. The solid curve 2 plus 3 cos theta falls from 5 to minus 1 and crosses zero at 131.8 degrees, with dots on it. A dashed curve for the turning hoop starts at 5 too, rises to 5.1 near 41 degrees and stays above the solid curve, ending at minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -388,20 +388,20 @@
 <use xlink:href="#glyph-4-1" x="286.913" y="78.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="162.552" y="53.364"/>
-<use xlink:href="#glyph-2-13" x="167.554" y="53.364"/>
-<use xlink:href="#glyph-2-5" x="171.932" y="53.364"/>
+<use xlink:href="#glyph-2-12" x="186.924" y="75.138"/>
+<use xlink:href="#glyph-2-13" x="191.927" y="75.138"/>
+<use xlink:href="#glyph-2-5" x="196.304" y="75.138"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="175.987" y="53.364"/>
+<use xlink:href="#glyph-2-14" x="200.36" y="75.138"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="182.741" y="53.364"/>
-<use xlink:href="#glyph-2-15" x="187.547" y="53.364"/>
+<use xlink:href="#glyph-2-4" x="207.113" y="75.138"/>
+<use xlink:href="#glyph-2-15" x="211.919" y="75.138"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="192.112" y="53.364"/>
-<use xlink:href="#glyph-2-6" x="196.614" y="53.364"/>
+<use xlink:href="#glyph-2-15" x="216.484" y="75.138"/>
+<use xlink:href="#glyph-2-6" x="220.987" y="75.138"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="178.351" y="118.644"/>

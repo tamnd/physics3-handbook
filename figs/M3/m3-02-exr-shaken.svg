@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.72pt" height="162.07pt" viewBox="0 0 166.72 162.07">
 <!-- figure m3-02-exr-shaken from figs/M3/m3-02-exr-shaken.py, function shaken; fig:lag-exr-shaken -->
-<metadata id="m3-figure">{"name": "m3-02-exr-shaken", "source": "figs/M3/m3-02-exr-shaken.py", "function": "shaken", "labels": ["fig:lag-exr-shaken"], "sha256": "379ba01e0b962011199757aa009d2d7b98a966d167c776726914fe87309d3290", "alt": "A dotted level line with a fixed mark on it. A hand holds the top of a pendulum on the line, a distance x s to the right of the mark, and a double arrow along the line shows that the hand moves to and fro. A rod of length l hangs from the top to a bob, at the angle theta from a dashed vertical through the top."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-exr-shaken", "source": "figs/M3/m3-02-exr-shaken.py", "function": "shaken", "labels": ["fig:lag-exr-shaken"], "sha256": "3e7b59bc83d98552e80d12ae37f40d3b656b927b550d2591a8ec20cfae20d7a7", "alt": "A dotted level line with a fixed mark on it. A hand holds the top of a pendulum on the line, a distance x s to the right of the mark, and a double arrow along the line shows that the hand moves to and fro. A rod of length l hangs from the top to a bob, at the angle theta from a dashed vertical through the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -49,10 +49,10 @@
 </g>
 <path fill="#1f2328" d="M 96.29 43.86 C 96.29 42.98 95.58 42.28 94.71 42.28 C 93.83 42.28 93.12 42.98 93.12 43.86 C 93.12 44.73 93.83 45.45 94.71 45.45 C 95.58 45.45 96.29 44.73 96.29 43.86 Z M 96.29 43.86 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="85.601" y="21.711"/>
-<use xlink:href="#glyph-1-1" x="90.398" y="21.711"/>
-<use xlink:href="#glyph-1-2" x="94.472" y="21.711"/>
-<use xlink:href="#glyph-1-3" x="99.304" y="21.711"/>
+<use xlink:href="#glyph-1-0" x="63.564" y="36.345"/>
+<use xlink:href="#glyph-1-1" x="68.361" y="36.345"/>
+<use xlink:href="#glyph-1-2" x="72.435" y="36.345"/>
+<use xlink:href="#glyph-1-3" x="77.267" y="36.345"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="59.12" y="49.067"/>

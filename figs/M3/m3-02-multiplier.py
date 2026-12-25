@@ -62,5 +62,5 @@ def multiplier(a, b):
     for d in range(0, 181, 15):
         f.point(d, push(math.radians(d)), r=1.8)
     b.label(f(150, push(math.radians(150), 1.0)), r"\Omega = \Omega_\mathrm{c}", pos="above right", gap=3)
-    b.text(f(60, push(math.radians(60))), "fixed hoop", pos="below left", gap=3)
+    b.text(f(100, push(math.radians(100))), "fixed hoop", pos="below left", gap=3)   # in the empty corner under the curve
     b.caption = "the push against the angle"

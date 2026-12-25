@@ -24,7 +24,7 @@ def shaken(c):
     x0 = 0.25
     p = np.array([x0, 0.0])
     c.rounded_rect(x0 - 0.09, 0.03, x0 + 0.09, 0.2, r=0.04, color="ink", width=ph.PART, fill=k.BODY)
-    c.text((x0, 0.2), "hand", pos="above", gap=2)
+    c.text((x0 - 0.09, 0.115), "hand", pos="left", gap=3)   # beside the hand, clear of the arrow
     c.arrow((x0 - 0.3, 0.3), (x0 + 0.3, 0.3), color="ink", width=style.CTRL, both=True)
     ph.dimension(c, (-0.45, -0.12), (x0, -0.12), "x_\\mathrm{s}", offset=0.0)
     b = p + 0.95 * np.array([math.sin(TH), -math.cos(TH)])

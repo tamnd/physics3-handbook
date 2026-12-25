@@ -22,10 +22,10 @@ def rulers(c):
     for p in (o, b):
         c.segment(p, p + (0, -0.8), color="muted", width=style.CTRL, dash="dashed")
     k.rulers(c, T1, T2)
-    c.angle(o, o + (0, -1), b, r"\theta_1", r=26)
+    c.angle(o, o + (0, -1), b, r"\theta_1", r=16)   # small, so that its label clears C_1
     c.angle(b, b + (0, -1), e, r"\theta_2", r=24)
-    for p, q, name, side in ((o, b, "C_1", "left"), (b, e, "C_2", "below left")):
+    for p, q, name, side, off in ((o, b, "C_1", "right", 0.2), (b, e, "C_2", "below left", 0.13)):
         m = (p + q) / 2
         ph.cm_mark(c, m, r=0.04)
         c.label(m, name, pos=side, gap=7)
-        ph.dimension(c, p, q, "l", offset=0.13)   # on the outer side, clear of the verticals and the angles
+        ph.dimension(c, p, q, "l", offset=off)   # on the outer side, clear of the verticals, the angles and C_1

@@ -37,4 +37,7 @@ def bolt_friction(c):
     f.curve((T, A2), color="series1", width=style.VECTOR)
     f.curve((T, A1), color="series2", width=style.VECTOR, dash="dashed")
     c.label(f(0.15, 10), r"\theta_2", pos="right", gap=3, color="series1")
-    c.label(f(6.9, A1[np.argmin(np.abs(T - 6.9))]), r"\theta_1", pos="below", gap=4, color="series2")
+    # above the peak of theta_1 near 1.2 s, where theta_2 dips below it
+    w = (T > 1.0) & (T < 1.4)
+    i1 = np.flatnonzero(w)[np.argmax(A1[w])]
+    c.label(f(T[i1], A1[i1]), r"\theta_1", pos="above left", gap=3, color="series2")
