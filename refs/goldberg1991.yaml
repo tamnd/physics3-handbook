@@ -1,0 +1,13 @@
+key: goldberg1991
+type: article
+authors: [David Goldberg]
+title: What every computer scientist should know about floating-point arithmetic
+journal: ACM Computing Surveys
+volume: 23
+number: 1
+year: 1991
+pages: "5-48"
+doi: 10.1145/103162.103163
+url: https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
+open: true
+note: The classic survey of floating-point arithmetic for programmers, with the history of the IEEE standard, the proofs of the main facts about rounding and the reasons for subnormal numbers. A reprint is free to read at the URL.

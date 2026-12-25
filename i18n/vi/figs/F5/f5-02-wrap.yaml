@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-02-wrap.py in Vietnamese.
+'(a)~4 bits': '(a)~4 bit'
+'$\text{count}$': '$\text{số đếm}$'
+'$\text{value}$': '$\text{giá trị}$'
+'(b)~int16 counter': '(b)~bộ đếm int16'
+'(a) A circle with sixteen numbers round it: 0 at the top, then 1 to 7 going clockwise down the right side, then -8 at the bottom and -7 to -1 coming back up the left side. The patterns 0000, 0111, 1000 and 1111 are written inside next to 0, 7, -8 and -1. A curved arrow from 7 to -8 is labelled plus 1. (b) A graph of the value held against the count, from 0 to 150000. A sawtooth climbs in straight lines from 0 to 32767, drops to -32768, and climbs again; it drops at 32768 and 98304. Dashed lines mark 32767 and -32768.': '(a) Một vòng tròn với mười sáu số quanh nó: 0 ở trên cùng, rồi 1 đến 7 đi theo chiều kim đồng hồ xuống bên phải, rồi −8 ở dưới cùng và −7 đến −1 đi ngược lên bên trái. Các mẫu 0000, 0111, 1000 và 1111 được viết bên trong, cạnh 0, 7, −8 và −1. Một mũi tên cong từ 7 tới −8 có nhãn cộng 1. (b) Một đồ thị giá trị được giữ theo số đếm, từ 0 đến 150000. Một đường răng cưa đi lên theo các đoạn thẳng từ 0 tới 32767, tụt xuống −32768, rồi lại đi lên; nó tụt tại 32768 và 98304. Các đường nét đứt đánh dấu 32767 và −32768.'

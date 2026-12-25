@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-02-bits.py in Vietnamese.
+'sign': 'dấu'
+'exponent, 1019': 'số mũ, 1019'
+'fraction, 52 bits': 'phần phân số, 52 bit'
+'Two rows of 32 boxes, each holding a 0 or a 1. The first box of the top row is labelled sign and holds 0. The next eleven, labelled exponent, hold 01111111011, which a label reads as 1019. The rest of the top row and the whole bottom row are labelled fraction and hold 1001 repeated, ending in 1010. Below, a formula reads x equals minus 1 to the power 0, times one plus f over 2 to the 52, times 2 to the power 1019 minus 1023.': 'Hai hàng, mỗi hàng 32 ô, mỗi ô chứa 0 hoặc 1. Ô đầu của hàng trên có nhãn dấu và chứa 0. Mười một ô tiếp theo, có nhãn số mũ, chứa 01111111011, mà một nhãn đọc là 1019. Phần còn lại của hàng trên và cả hàng dưới có nhãn phần phân số và chứa 1001 lặp lại, kết thúc bằng 1010. Bên dưới, một công thức ghi x bằng âm 1 mũ 0, nhân một cộng f chia 2 mũ 52, nhân 2 mũ 1019 trừ 1023.'

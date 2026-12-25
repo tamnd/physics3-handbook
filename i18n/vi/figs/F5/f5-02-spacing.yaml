@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-02-spacing.py in Vietnamese.
+'$\text{gap}$': '$\text{khoảng cách}$'
+'smallest normal': 'số chuẩn nhỏ nhất'
+'(a)~gap against size': '(a)~khoảng cách theo độ lớn'
+'$\text{gap}/(\epsilon_\mathrm{m} x)$': '$\text{khoảng cách}/(\epsilon_\mathrm{m} x)$'
+'(b)~relative gap': '(b)~khoảng cách tương đối'
+'(a) A graph with logarithmic scales of the gap between neighbouring numbers, from 10 to the -330 to 10 to the 300, against the size of the number, from 10 to the -320 to 10 to the 308. The line is flat at about 10 to the -324 up to a dashed vertical line labelled smallest normal at 10 to the -308, and then rises straight with slope 1. A dot at size 1 is labelled 2 to the -52. (b) The gap divided by the number, in units of epsilon, from 0.4 to 1.1, against the number from 1 to 16 on a logarithmic scale. A sawtooth falls from 1 to one half across each stretch from 1 to 2, 2 to 4, 4 to 8 and 8 to 16, and jumps back to 1 at each power of 2.': '(a) Một đồ thị với thang lôgarit của khoảng cách giữa các số lân cận, từ 10 mũ −330 đến 10 mũ 300, theo độ lớn của số, từ 10 mũ −320 đến 10 mũ 308. Đường nằm ngang ở khoảng 10 mũ −324 cho tới một đường thẳng đứng nét đứt có nhãn số chuẩn nhỏ nhất tại 10 mũ −308, rồi đi lên thẳng với hệ số góc 1. Một chấm tại độ lớn 1 có nhãn 2 mũ −52. (b) Khoảng cách chia cho số, theo đơn vị epsilon, từ 0,4 đến 1,1, theo số từ 1 đến 16 trên thang lôgarit. Một đường răng cưa giảm từ 1 xuống một nửa trên mỗi đoạn từ 1 đến 2, 2 đến 4, 4 đến 8 và 8 đến 16, và nhảy trở lại 1 tại mỗi lũy thừa của 2.'

@@ -86,6 +86,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 2, Numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the biased exponent field of a float'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the error of the landing, $t_\mathrm{L} - T$'
@@ -2152,6 +2155,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F5 chapter 2, Numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the sign bit of a float'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the standard deviation of the intervals'
@@ -3274,6 +3280,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # F5 chapter 2, Numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the exact sum'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the slope of the line through the spacings'
@@ -3599,6 +3608,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # F5 chapter 2, Numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the relative error of one rounded operation'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the declination of a galaxy'
@@ -5363,6 +5375,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # F5 chapter 2, Numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the fraction field of a float'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the frequency of the waves
@@ -8806,6 +8821,10 @@ symbols:
     macro: 'e_k'
     meaning: 'the random error of reading $k$'
     volume: F2
+    local:
+      # F5 chapter 2, Numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the rounding error of step $k$ of a sum'
   - latex: 'u_1'
     macro: 'u_1'
     meaning: 'the standard uncertainty of $x_1$'
@@ -9242,6 +9261,23 @@ symbols:
   - latex: '\bar{t}'
     macro: '\bar{t}'
     meaning: 'the mean of the intervals of free fall'
+    volume: F5
+  # F5 chapter 2, Numbers in a computer
+  - latex: '\epsilon_\mathrm{m}'
+    macro: '\epsilon_\mathrm{m}'
+    meaning: 'the machine epsilon, the gap above 1'
+    volume: F5
+  - latex: '\operatorname{gap}(x)'
+    macro: '\operatorname{gap}(x)'
+    meaning: 'the gap from $\lvert x \rvert$ to the next float above it'
+    volume: F5
+  - latex: '\mathrm{fl}(x)'
+    macro: '\mathrm{fl}(x)'
+    meaning: 'the float nearest the real number $x$'
+    volume: F5
+  - latex: '\hat S_k'
+    macro: '\hat S_k'
+    meaning: 'the partial sum held after $k$ terms'
     volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'
