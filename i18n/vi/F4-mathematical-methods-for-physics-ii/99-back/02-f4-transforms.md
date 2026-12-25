@@ -39,7 +39,7 @@ như ở @eq:ftr-transform và @eq:ftr-inverse. Cặp công thức này cũng d�
 
 - Năng lượng tính theo thời gian hay theo tần số đều như nhau: $\int\lvert f\rvert^2\,\mathrm{d}t = (1/2\pi)\int\lvert\tilde{f}\rvert^2\,\mathrm{d}\omega$ (@eq:ftr-parseval).
 - Xung ngắn thì phổ rộng. Các độ rộng căn quân phương thỏa mãn $\Delta t\,\Delta\omega \ge \tfrac{1}{2}$, và dấu bằng xảy ra với hàm Gauss (@eq:ftr-width-rule). Với hàm Gauss, các độ rộng toàn phần ở nửa cực đại cho $\Delta t_{1/2}\,\Delta\nu_{1/2} = 0{,}441$ (@eq:ftr-fwhm-product).
-- Ở xa màn chắn, biên độ của ánh sáng là biến đổi của phần mà màn cho đi qua, $\tilde{a}(k\sin\theta)$ (@eq:ftr-fraunhofer). Một khe rộng $d$ cho $I_0\operatorname{sinc}^2(\pi d\sin\theta/\lambda)$ (@eq:ftr-slit). Một lỗ tròn đường kính $D$ cho hình Airy $I_0\bigl(2J_1(v)/v\bigr)^2$ với $v = \pi D\sin\theta/\lambda$, và vân tối đầu tiên của nó ở $\sin\theta_1 = 1{,}22\,\lambda/D$ (@eq:bsl-airy, @eq:bsl-rayleigh).
+- Ở xa màn chắn, biên độ của ánh sáng là biến đổi của phần mà màn cho đi qua, $\tilde{a}(k\sin\theta)$ (@eq:ftr-fraunhofer). Một khe rộng $d$ cho $I_0\operatorname{sinc}^2(\pi d\sin\theta/\lambda)$ (@eq:ftr-slit). Một lỗ tròn đường kính $D$ cho hình Airy $I_0\bigl(2J_1(v)/v\bigr)^2$ với $v = \pi D\sin\theta/\lambda$, và vòng tối đầu tiên của nó ở $\sin\theta_1 = 1{,}22\,\lambda/D$ (@eq:bsl-airy, @eq:bsl-rayleigh).
 - Các mẫu lấy cách nhau $T_\mathrm{s}$ giữ được trọn tín hiệu khi phổ của nó bằng không với $\lvert\omega\rvert \ge \omega_\mathrm{max}$ và $\omega_\mathrm{s} > 2\omega_\mathrm{max}$ (@sec:ftr-sampling).
 
 ## Biến đổi Laplace

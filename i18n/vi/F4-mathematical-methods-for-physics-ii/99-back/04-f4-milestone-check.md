@@ -1,7 +1,7 @@
 ---
 title: Phép kiểm tra mốc
 source: content/F4-mathematical-methods-for-physics-ii/99-back/04-f4-milestone-check.md
-source_hash: "4be035e0"
+source_hash: "811187eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ Mốc của cuốn sách này là bốn bài toán. Bài nào cũng được gi�
 
 ## Thanh nhôm
 
-Một thanh nhôm dựng trong nước ở \qty{70}{°C}, với bốn cảm biến dọc thanh nằm dưới lớp xốp. Các mode của nó là các sóng một phần tư $\sin\kappa_n x$, với $\kappa_1 = \pi/(2L)$, vì nước giữ cố định một đầu còn đỉnh cách nhiệt thì nằm ngang. Lớp xốp để lọt một ít nhiệt, và độ mất nhiệt ấy cộng cùng một tốc độ $\beta$ vào mọi mode (@eq:sep-lab-rate). Nó cũng uốn đường dừng thành hàm cosh của @eq:sep-lab-steady.
+Một thanh nhôm dựng trong nước ở \qty{70}{°C}, với bốn cảm biến dọc thanh nằm dưới lớp xốp. Các mode của nó là các sóng một phần tư $\sin\kappa_n x$, với $\kappa_1 = \pi/(2L)$, vì nước giữ cố định một đầu, còn đường nhiệt độ nằm ngang ở đỉnh cách nhiệt. Lớp xốp để lọt một ít nhiệt, và độ mất nhiệt ấy cộng cùng một tốc độ $\beta$ vào mọi mode (@eq:sep-lab-rate). Nó cũng uốn đường dừng thành hàm cosh của @eq:sep-lab-steady.
 
-Lần đo của @sec:sep-rod-lab cho tốc độ chung $\lambda = \qty{3.5864e-3}{s^{-1}}$, nên các khoảng cách giảm $e$ lần sau \qty{278.83}{s}, chứ không phải sau \qty{372.58}{s} như với lớp xốp lí tưởng. Bốn giá trị dừng cho $m = \qty{3.0303}{m^{-1}}$. Khi đó $D = \lambda/(\kappa_1^2 + m^2) = \qty{9.799e-5}{m^2/s}$, khớp giá trị sổ tay tới \qty{0.1}{\%}, và $\beta = m^2D = \qty{9.00e-4}{s^{-1}}$. Nếu chỉ dùng tốc độ, ta được $\lambda/\kappa_1^2 = \qty{1.308e-4}{m^2/s}$, lớn quá \qty{34}{\%}. Một mode là đủ khi các mode khác đã tắt, nhưng mô hình phải chứa mọi thứ quyết định tốc độ của mode ấy.
+Lần đo của @sec:sep-rod-lab cho tốc độ chung $\lambda = \qty{3.5864e-3}{s^{-1}}$, nên các khoảng cách giảm đi $e$ lần sau \qty{278.83}{s}, chứ không phải sau \qty{372.58}{s} như với lớp xốp lí tưởng. Bốn giá trị dừng cho $m = \qty{3.0303}{m^{-1}}$. Khi đó $D = \lambda/(\kappa_1^2 + m^2) = \qty{9.799e-5}{m^2/s}$, khớp giá trị sổ tay tới \qty{0.1}{\%}, và $\beta = m^2D = \qty{9.00e-4}{s^{-1}}$. Nếu chỉ dùng tốc độ, ta được $\lambda/\kappa_1^2 = \qty{1.308e-4}{m^2/s}$, lớn hơn giá trị sổ tay \qty{34}{\%}. Một mode là đủ khi các mode khác đã tắt, nhưng mô hình phải chứa mọi thứ quyết định tốc độ của mode ấy.
 
 ## Mặt trống
 
@@ -47,8 +47,8 @@ Trong cả bốn trường hợp, phương pháp cho sẵn hình dạng của ng
 
 ## Tự kiểm tra
 
-1. Lấy thanh nhôm với giá trị sổ tay $D = \qty{9.79e-5}{m^2/s}$ và một lớp xốp tốt hơn, $\beta = \qty{3.0e-4}{s^{-1}}$. Tìm $m$, phần vượt của đỉnh thanh so với phòng khi nước nóng hơn phòng \qty{50}{K}, và thời gian để các khoảng cách giảm $e$ lần.
+1. Lấy thanh nhôm với giá trị sổ tay $D = \qty{9.79e-5}{m^2/s}$ và một lớp xốp tốt hơn, $\beta = \qty{3.0e-4}{s^{-1}}$. Tìm $m$, phần vượt của đỉnh thanh so với phòng khi nước nóng hơn phòng \qty{50}{K}, và thời gian để các khoảng cách giảm đi $e$ lần.
 2. Chiếc trống khung của trang này có mode $(1, 1)$ ở \qty{210}{Hz}. Các mode $(2, 1)$, $(3, 1)$ và $(0, 1)$ phải nằm ở đâu, khi có không khí và với một mặt trống lí tưởng?
 3. Hà Nội cách xích đạo của lưỡng cực khoảng \qty{11.7}{°}. Tìm từ trường của lưỡng cực ở đó từ công thức $B = B_0\sqrt{1 + 3\cos^2\theta}$ của @exr:lgd-earth-ratio, rồi so với \qty{31.4}{\mu T} của bài thực hành.
 
-Đáp án. 1. $m = \sqrt{\beta/D} = \qty{1.7505}{m^{-1}}$. Đỉnh thanh nóng hơn phòng $\qty{50}{K}/\cosh(mL) = \qty{50}{K}/\cosh 0{,}5252 = \qty{43.82}{K}$. Tốc độ là $D\kappa_1^2 + \beta = \qty{2.984e-3}{s^{-1}}$, nên thời gian là \qty{335.12}{s}. 2. Khi có không khí: \qty{288.9}{Hz}, \qty{364.6}{Hz} và \qty{124.6}{Hz}. Với mặt trống lí tưởng: $210\times 1{,}340 = \qty{281.5}{Hz}$, $210\times 1{,}665 = \qty{349.7}{Hz}$ và $210\times 2{,}4048/3{,}8317 = \qty{131.8}{Hz}$. Không khí dịch $(0, 1)$ nhiều nhất, tới \qty{5.5}{\%}. 3. $\theta = \qty{78.3}{°}$ tính từ trục, nên $B = \qty{29733}{nT}\times\sqrt{1 + 3\times 0{,}0412} = \qty{31.5}{\mu T}$. Đó là giá trị \qty{31.5}{\mu T} của @sec:lgd-earth trên một Trái Đất tròn. Bài thực hành tính trên Trái Đất dẹt, ở độ cao của Hà Nội, và giá trị \qty{31.4}{\mu T} của nó chênh \qty{0.3}{\%}.
+Đáp án. 1. $m = \sqrt{\beta/D} = \qty{1.7505}{m^{-1}}$. Đỉnh thanh nóng hơn phòng $\qty{50}{K}/\cosh(mL) = \qty{50}{K}/\cosh 0{,}5252 = \qty{43.82}{K}$. Tốc độ là $D\kappa_1^2 + \beta = \qty{2.984e-3}{s^{-1}}$, nên thời gian là \qty{335.12}{s}. 2. Khi có không khí: \qty{288.9}{Hz}, \qty{364.6}{Hz} và \qty{124.6}{Hz}. Với mặt trống lí tưởng: $210\times 1{,}340 = \qty{281.5}{Hz}$, $210\times 1{,}665 = \qty{349.7}{Hz}$ và $210\times 2{,}4048/3{,}8317 = \qty{131.8}{Hz}$. Không khí dịch $(0, 1)$ nhiều nhất, tới \qty{5.5}{\%}. 3. $\theta = \qty{78.3}{°}$ tính từ trục, nên $B = \qty{29733}{nT}\times\sqrt{1 + 3\times 0{,}0411} = \qty{31.5}{\mu T}$. Đó là giá trị \qty{31.5}{\mu T} của @sec:lgd-earth trên một Trái Đất tròn. Bài thực hành tính trên Trái Đất dẹt, ở độ cao của Hà Nội, và giá trị \qty{31.4}{\mu T} của nó chênh \qty{0.3}{\%}.

@@ -1,5 +1,5 @@
 source: content/F4-mathematical-methods-for-physics-ii/volume.yaml
-source_hash: "c14593a2"
+source_hash: "dde58293"
 translator: agent
 reviewed_by: ""
 code: F4
@@ -9,7 +9,7 @@ description: >-
 slug: mathematical-methods-for-physics-ii
 level: undergraduate
 year: 2
-budget: 535
+budget: 547
 prerequisites: [F3]
 math3: [N2, N5]
 units: SI
