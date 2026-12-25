@@ -36,6 +36,24 @@ title: Solutions
 3. $J_0(j_{0,1}r/a)$ is $1$ only at the centre and falls to zero at the rim. To match a flat start on average, it must start above $1$. The higher modes then pull the centre back down to $\theta_0$; their coefficients alternate in sign.
 :::
 
+::: answer chk:bsl-spherical
+1. With $u = \sin kr$, $R = u/(kr)$ gives $R'' + (2/r)R' = u''/(kr) = -k^2R$, so the equation holds. $\cos kr/(kr)$ is infinite at $r = 0$, and the centre is part of the ball.
+2. $j_1 = -j_0' = -\bigl(\cos x/x - \sin x/x^2\bigr) = \sin x/x^2 - \cos x/x$.
+3. $f = 2.0816\times\qty{343}{m/s}/(2\pi\times\qty{0.050}{m}) = \qty{2.27}{kHz}$. The air sloshes from one side to the other, and a plane through the centre stays at the mean pressure.
+:::
+
+::: answer chk:bsl-airy
+1. $\sin\theta_1 = 1.22\times\qty{650e-9}{m}/\qty{1.0e-4}{m} = \qty{7.9e-3}{rad}$. On the wall the dark ring has the radius \qty{2.4}{cm}, so it is \qty{4.8}{cm} across.
+2. The amplitude is $2J_1(v)/v$, which is dark where $J_1$ is zero. $J_0$ appears only inside the integral over the opening.
+3. The smallest angle is half as large. The opening has four times the area, so it gathers four times the light.
+:::
+
+::: answer chk:bsl-drum-lab
+1. $326/142 = 2.296$, the ratio $2.295$ of $(0, 2)$ to $(0, 1)$. A strike at the centre feeds only modes with $n = 0$, which agrees.
+2. Mode $(1, 1)$ has a nodal diameter through the centre. The head does not move there, so a fingertip there takes no energy from it.
+3. Above the centre the sound from the two halves of a mode with $n \ge 1$ arrives together with opposite signs, and it cancels. The phone would hear only the modes with $n = 0$.
+:::
+
 ## The opening
 
 ::: answer exr:bsl-predict-check
@@ -156,4 +174,98 @@ For (c) write the two cosines and the two sines with the angles $\alpha = kb - \
 
 ::: solution exr:bsl-finite-can
 (a) Let $C(r, t)$ solve the long cylinder and $P(z, t)$ the slab, each starting at $1$ and zero on its edges. Then $(CP)_t = C_tP + CP_t = D(\nabla_r^2C)P + DC\,P_{zz} = D\nabla^2(CP)$. The product is zero on the side and on the ends, and it starts at $1$. So $\theta = \theta_0CP$. (b) The two rates are $5.783D/a^2 = \qty{6.34e-4}{s^{-1}}$ and $\pi^2D/H^2 = \qty{1.16e-4}{s^{-1}}$. Then $6/51 = 1.602 \times 1.273\,e^{-(\qty{7.50e-4}{s^{-1}})t}$, so $t = \ln(17.34)/\qty{7.50e-4}{s^{-1}} = \qty{3810}{s}$, \qty{63}{min}. The full series gives \qty{63.2}{min}. (c) $69 - 63$, about five minutes.
+:::
+
+## Spheres
+
+::: answer exr:bsl-spherical-check
+(a) $j_2 = (3/x^3 - 1/x)\sin x - (3/x^2)\cos x$. (b) $j_1 \approx x/3$. (c) $j_1 \approx -\cos x/x = \sin(x - \pi/2)/x$.
+:::
+
+::: solution exr:bsl-spherical-check
+(a) $j_1' = \sin x/x + 2\cos x/x^2 - 2\sin x/x^3$. Then $j_2 = j_1/x - j_1'$ gives $\sin x/x^3 - \cos x/x^2 - \sin x/x - 2\cos x/x^2 + 2\sin x/x^3$, which collects to the form in the answer. (b) $\sin x/x^2 \approx 1/x - x/6$ and $\cos x/x \approx 1/x - x/2$. The two $1/x$ cancel, and $-x/6 + x/2 = x/3$. (c) For a large $x$ the term $\sin x/x^2$ is smaller than $\cos x/x$ by a factor of $x$. What is left is $-\cos x/x$, and $-\cos x = \sin(x - \pi/2)$.
+:::
+
+::: answer exr:bsl-helium-ball
+(a) \qty{1136}{Hz}, \qty{1825}{Hz} and \qty{2453}{Hz}. (b) \qty{3336}{Hz}, \qty{5356}{Hz} and \qty{7202}{Hz}, all $2.94$ times higher, with the same ratios. (c) No.
+:::
+
+::: solution exr:bsl-helium-ball
+(a) $c/(2\pi a) = \qty{343}{m/s}/(2\pi\times\qty{0.100}{m}) = \qty{545.9}{Hz}$. The three lowest zeros of @eq:bsl-ball are $2.0816$, $3.3421$ and $4.4934$, for $\ell = 1$, $2$ and $0$. (b) Every frequency is $z\,c/(2\pi a)$, so all of them scale with $c$, by $1007/343 = 2.94$. The zeros do not change, and so the ratios do not change. (c) In a gas $c = \sqrt{\gamma p/\rho}$. At a fixed temperature the density grows in step with the pressure, so $c$ stays the same. Only a stretch of the ball from the higher pressure would lower the frequencies a little.
+:::
+
+::: answer exr:bsl-potato
+(a) The ball needs $j_0(ka) = 0$. (b) After about \qty{1170}{s}, or \qty{20}{min}. (c) The second term is $-0.0025$, against $0.375$.
+:::
+
+::: solution exr:bsl-potato
+(a) With no dependence on angle the heat equation in a ball keeps only the radial part of the Laplacian. Its modes are $j_0(kr)$, as in @eq:bsl-spherical-radial with $\ell = 0$. Each fades as $e^{-k^2Dt}$. The skin at a fixed temperature needs $\sin(ka) = 0$, so $ka = k\pi$. (b) Count $\theta$ from \qty{100}{°C}, so $\theta_0 = \qty{-80}{K}$. At \qty{70}{°C}, $\theta/\theta_0 = 30/80 = 0.375$. The time constant is $a^2/(\pi^2D) = (\qty{0.030}{m})^2/(\pi^2\times\qty{1.3e-7}{m^2/s}) = \qty{701}{s}$. Then $2e^{-t/701} = 0.375$ gives $t = 701\ln 5.33 = \qty{1174}{s}$. (c) The second term is $-2e^{-4t/701} = -2\times 0.1875^4 = -0.0025$. It is under \qty{1}{\%} of the first term, so one term is enough.
+:::
+
+::: hint exr:bsl-dome
+$P_\ell^m(-\cos\theta) = (-1)^{\ell+m}P_\ell^m(\cos\theta)$.
+:::
+
+::: answer exr:bsl-dome
+(a) A hard floor needs no flow through it, which the mirror image gives. (b) The modes with $\ell + m$ even. (c) \qty{22.7}{Hz} ($\ell = 1$, $m = \pm 1$), \qty{36.5}{Hz} ($\ell = 2$, $m = 0, \pm 2$) and \qty{49.1}{Hz} ($\ell = 0$).
+:::
+
+::: solution exr:bsl-dome
+(a) At a hard floor the air cannot move through it, so the pressure has no slope across the floor. Put the mirror image of the pressure below the floor. The whole ball then has a field that solves the wave equation, is the same on both sides and meets the hard dome everywhere. So it is a mode of the ball. (b) The angle part is $P_\ell^m(\cos\theta)$ times $\cos m\varphi$ or $\sin m\varphi$. Below the floor $\cos\theta$ changes sign, and by the hint the mode is the same on both sides when $\ell + m$ is even. (c) $c/(2\pi a) = \qty{343}{m/s}/(2\pi\times\qty{5.0}{m}) = \qty{10.92}{Hz}$. The zero $2.0816$ of $\ell = 1$ gives \qty{22.7}{Hz}, kept with $m = \pm 1$ but not with $m = 0$. The zero $3.3421$ of $\ell = 2$ gives \qty{36.5}{Hz}, with $m = 0$ and $\pm 2$. The zero $4.4934$ of $\ell = 0$ gives \qty{49.1}{Hz}. Next comes $\ell = 3$ with $m = \pm 1, \pm 3$ at \qty{49.3}{Hz}.
+:::
+
+## The Airy disc
+
+::: answer exr:bsl-pinhole
+(a) \qty{0.10}{mm}. (b) At \qty{2.6}{cm}. (c) Yes, $D^2/\lambda = \qty{1.6}{cm}$.
+:::
+
+::: solution exr:bsl-pinhole
+(a) The dark ring has the radius \qty{1.95}{cm}, so $\theta_1 = \qty{0.0195}{m}/\qty{2.5}{m} = \qty{7.8e-3}{rad}$. Then $D = 1.22\lambda/\theta_1 = 1.22\times\qty{650e-9}{m}/(7.8\times 10^{-3})$, which is \qty{1.02e-4}{m}. (b) The bright ring is at $v = 5.1356$, the dark ring at $v = 3.8317$. The angles stand in the same ratio, $1.340$, so the radius is $1.340\times\qty{1.95}{cm} = \qty{2.6}{cm}$. (c) $D^2/\lambda = (\qty{1.02e-4}{m})^2/\qty{650e-9}{m} = \qty{0.016}{m}$, far less than \qty{2.5}{m}.
+:::
+
+::: answer exr:bsl-headlights
+(a) About \qty{15}{km}. (b) The lens of the eye blurs at a wide pupil, and the cones of the retina are too far apart. (c) About \qty{6}{km}.
+:::
+
+::: solution exr:bsl-headlights
+(a) $\theta_1 = 1.22\times\qty{550e-9}{m}/\qty{7e-3}{m} = \qty{9.6e-5}{rad}$, and $\qty{1.4}{m}/\theta_1 = \qty{14.6}{km}$. (b) At a wide pupil the light also passes the edge of the lens, which does not bring it to the same point as the middle. The cones in the middle of the retina are about half a minute of arc apart, so the eye cannot sample an angle much smaller than \qty{1}{′}. Bright lamps also scatter light inside the eye. (c) $\theta_1 = \qty{2.24e-4}{rad}$ gives \qty{6.3}{km}. The limit of \qty{1}{′} gives about \qty{4.8}{km}.
+:::
+
+::: hint exr:bsl-encircled
+From $(xJ_1)' = xJ_0$ you get $J_1' = J_0 - J_1/x$.
+:::
+
+::: answer exr:bsl-encircled
+(a) The terms in $J_0J_1$ cancel. (b) The share is $1 - J_0(v_0)^2 - J_1(v_0)^2$. (c) $0.838$ inside the first dark ring and $0.910$ inside the second.
+:::
+
+::: solution exr:bsl-encircled
+(a) $\bigl(J_0^2 + J_1^2\bigr)' = 2J_0J_0' + 2J_1J_1' = -2J_0J_1 + 2J_1\bigl(J_0 - J_1/x\bigr) = -2J_1^2/x$. (b) The integral is $4\int_0^{v_0}J_1^2/v\,\mathrm{d}v$. By (a) it is $-2\bigl[J_0^2 + J_1^2\bigr]_0^{v_0} = 2\bigl(1 - J_0(v_0)^2 - J_1(v_0)^2\bigr)$, since $J_0(0) = 1$ and $J_1(0) = 0$. For a large $v_0$ both functions fade, and the whole is $2$. (c) At a dark ring $J_1 = 0$. So the shares are $1 - 0.4028^2 = 0.838$ and $1 - 0.3001^2 = 0.910$.
+:::
+
+::: answer exr:bsl-magnification
+(a) \qty{1.38}{″}. (b) About $43$. (c) \qty{13.8}{′}, a soft round blob with no more detail.
+:::
+
+::: solution exr:bsl-magnification
+(a) $\theta_1 = 1.22\times\qty{550e-9}{m}/\qty{0.10}{m} = \qty{6.7e-6}{rad}$, which is \qty{1.38}{″}. (b) $\qty{60}{″}/\qty{1.38}{″} = 43$. (c) $600\times\qty{1.38}{″} = \qty{830}{″}$, or \qty{13.8}{′}. The disc then looks a little under half as wide as the full Moon, which is about \qty{31}{′} across. The extra magnification only spreads the same blur over more of the eye. The seeing of about \qty{1}{″} blurs the image as much as the lens does.
+:::
+
+## Lab: the overtones of a real drum
+
+::: answer exr:bsl-lab-peaks
+(a) $n = 0$: $112$ and $271$. $n \ge 1$: $189$, $253$, $314$ and $345$. (b) $1.339$, $1.661$ and $1.825$, the modes $(2, 1)$, $(3, 1)$ and $(1, 2)$, with $189$ as $(1, 1)$. (c) $1.688$ and $2.42$, against $1.593$ and $2.295$. The mode $(0, 1)$ is low.
+:::
+
+::: solution exr:bsl-lab-peaks
+(a) A strike at C feeds only the modes with $n = 0$. The fingertip at C damps them and leaves the others. (b) The ideal ratios to $(1, 1)$ are $5.1356/3.8317 = 1.340$, $6.3802/3.8317 = 1.665$ and $7.0156/3.8317 = 1.831$. They agree to \qty{0.4}{\%}. (c) Both ratios are off by about \qty{5}{\%}, and $271/189 = 1.434$ is close to the ideal $1.441$. So $(0, 1)$ is out of place. From $(1, 1)$ it should be at $189\times 2.4048/3.8317 = \qty{118.6}{Hz}$, so it is \qty{5.6}{\%} low. It is the one mode that pushes a net volume of air back and forth. That air moves with the head and adds to its mass. In the modes with $n \ge 1$ the air flows from one half to the next nearby, and it adds little.
+:::
+
+::: answer exr:bsl-lab-speed
+(a) \qty{62}{m/s}. (b) About \qty{770}{N/m}. (c) The air lowers $(0, 1)$, but it hardly touches $(1, 1)$.
+:::
+
+::: solution exr:bsl-lab-speed
+(a) $f = j_{1,1}c/(2\pi a)$ gives $c = 2\pi\times\qty{0.20}{m}\times\qty{189}{Hz}/3.8317 = \qty{62.0}{m/s}$. (b) $S = \sigma c^2 = \qty{0.20}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{768}{N/m}$. (c) As in @exr:bsl-lab-peaks, the air loads $(0, 1)$ and makes it \qty{5.6}{\%} low. From it, $c$ would come out \qty{5.6}{\%} low and $S$ about \qty{11}{\%} low.
 :::
