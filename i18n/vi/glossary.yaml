@@ -5923,6 +5923,15 @@ entries:
     home: M3
     source: university textbooks
     note: whatever force keeps a constraint, as the push of a wire on a bead
+  - en: Lagrangian
+    vi: hàm Lagrange
+    home: M3
+    source: university textbooks
+    note: the function K - U of the generalized coordinates and velocities
+  - en: "Lagrange's equations"
+    vi: phương trình Lagrange
+    home: M3
+    source: university textbooks
   - en: virtual work
     vi: công ảo
     home: M3

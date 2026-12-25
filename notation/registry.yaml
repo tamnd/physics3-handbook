@@ -8269,6 +8269,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the likelihood'
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3
+        meaning: 'the Lagrangian, $K - U$'
   - latex: 'v_C'
     macro: 'v_C'
     meaning: 'the voltage on the capacitor'

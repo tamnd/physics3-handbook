@@ -1092,6 +1092,8 @@ number of independent equations of constraint: số phương trình liên kết 
 heading of a rolling coin or of a car: hướng của một đồng xu lăn hay của một chiếc ô tô
 angle of the bars of a scissor lift with the ground: góc giữa các thanh của bàn nâng cắt kéo và mặt đất
 length of a bar of a scissor lift: chiều dài một thanh của bàn nâng cắt kéo
+# M3 chapter 2, The Lagrangian
+Lagrangian of a system: hàm Lagrange của một hệ
 # F5 chapter 1, Go for physicists
 error of the landing time: sai số của thời điểm chạm đất
 

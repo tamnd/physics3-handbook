@@ -17,7 +17,8 @@ for n, u, d in zip(NS, UP, DOWN):
 ALT = ("A graph of the reading of the scale in kilograms, from 0 to 1.8, against the number of strands, from 0 to 5. "
        "A curve m over n falls from 1.55 at one strand to 0.39 at four. At 1, 2 and 4 strands there are three "
        "points each: a filled point up, above the curve, a hollow point down, below it, and a black point, the "
-       "mean, on the curve. The gap between up and down shrinks from 0.16 at one strand to 0.10 at four.")
+       "mean, on the curve. The gap between up and down shrinks from 0.16 at one strand to 0.10 at four. "
+       "A small legend at the upper right names the three kinds of point.")
 
 
 @figure("m3-01-lab-readings", size=(0.75 * FULL, 2.4), alt=ALT)
@@ -30,6 +31,10 @@ def readings(c):
         f.point(n, u, color="accent", r=2.4)
         f.point(n, d, color="accent", r=2.4, hollow=True)
         f.point(n, (u + d) / 2, color="ink", r=1.8)
-    c.text(f(1, UP[0]), "up", pos="right", gap=4, color="accent")
-    c.text(f(1, DOWN[0]), "down", pos="right", gap=4, color="accent")
-    c.text(f(1, (UP[0] + DOWN[0]) / 2), "mean", pos="left", gap=4)
+    # A small legend in the empty upper right, so that no word meets the y axis or its numbers.
+    legend = ((1.65, "up", {"color": "accent", "r": 2.4}),
+              (1.45, "down", {"color": "accent", "r": 2.4, "hollow": True}),
+              (1.25, "mean", {"color": "ink", "r": 1.8}))
+    for y, name, kw in legend:
+        f.point(3.4, y, **kw)
+        c.text(f(3.4, y), name, pos="right", gap=4)

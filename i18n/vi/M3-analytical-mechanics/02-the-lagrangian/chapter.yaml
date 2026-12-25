@@ -1,0 +1,11 @@
+source: content/M3-analytical-mechanics/02-the-lagrangian/chapter.yaml
+source_hash: "5312591b"
+translator: agent
+reviewed_by: ""
+title: Hàm Lagrange
+budget: 36
+concepts: [lagrangian, lagranges-equations]
+figures: [m3-02-opening, m3-02-predict, m3-02-steps, m3-02-polar, m3-02-ruler, m3-02-parabola, m3-02-sliding-support, m3-02-rulers, m3-02-modes, m3-02-push, m3-02-parting, m3-02-hoop-potential, m3-02-hoop-frequency, m3-02-exr-cylinder, m3-02-exr-wedge, m3-02-exr-double-atwood]
+sims: []
+data: []
+sources: [goldstein2002classical, taylor2005, landau1976, jose1998, lagrange1788]

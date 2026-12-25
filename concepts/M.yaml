@@ -1683,3 +1683,15 @@
     vi: nguyên lí d'Alembert
   home: M3/01-constraints/07-cns-dalembert
   prerequisites: [principle-of-virtual-work, inertial-force]
+- id: lagrangian
+  term:
+    en: Lagrangian
+    vi: hàm Lagrange
+  home: M3/02-the-lagrangian/01-lag-from-dalembert
+  prerequisites: [kinetic-energy, potential-energy, generalized-coordinates]
+- id: lagranges-equations
+  term:
+    en: Lagrange's equations
+    vi: phương trình Lagrange
+  home: M3/02-the-lagrangian/01-lag-from-dalembert
+  prerequisites: [dalembert-principle, lagrangian, generalized-force]

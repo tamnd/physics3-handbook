@@ -1177,3 +1177,10 @@ symbols:
     concept: generalized-force
     volume: M3/01-constraints
     local: false
+  # M3 Analytical Mechanics, chapter 2
+  - latex: \mathcal{L}
+    macro: ""
+    meaning: the Lagrangian, K - U
+    concept: lagrangian
+    volume: M3
+    local: false

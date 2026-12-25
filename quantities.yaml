@@ -6747,6 +6747,14 @@
   unit: m
   home: M3/01-constraints
 
+# M3 Analytical Mechanics, chapter 2
+
+- symbol: '\mathcal{L}'
+  name: Lagrangian of a system
+  dim: M L^2 T^-2
+  unit: J
+  home: M3
+
 # F5 Computational Physics, chapter 1
 
 - symbol: e
