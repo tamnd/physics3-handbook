@@ -75,7 +75,7 @@ phbFigure("exo-habitable", (function () {
           var d = k * Math.pow(10, e);
           if (Math.log10(d) < LD0 - 1e-9 || Math.log10(d) > LD1 + 1e-9) continue;
           out.push(ln("tick", X(d), y0, X(d), y0 + (k === 1 ? 6 : 3)));
-          if (k === 1) out.push(tx("num", X(d), y0 + 18, vi ? String(d).replace(".", ",") : String(d)));
+          if (k === 1) out.push(tx("num", X(d), y0 + 18, t.num(d, Math.max(0, -e))));
         }
       }
       out.push(tx("lab", (X0 + X1) / 2, y0 + 42, vi ? "khoảng cách tới ngôi sao (au)" : "distance from the star (au)"));

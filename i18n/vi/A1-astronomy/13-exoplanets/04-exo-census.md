@@ -1,7 +1,7 @@
 ---
 title: Cuộc điều tra
 source: content/A1-astronomy/13-exoplanets/04-exo-census.md
-source_hash: 29cddb59
+source_hash: 25454ae1
 translator: agent:m1ch08
 reviewed_by: ""
 ---

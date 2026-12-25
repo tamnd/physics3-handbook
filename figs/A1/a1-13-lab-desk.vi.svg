@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.49pt" height="241.27pt" viewBox="0 0 224.49 241.27">
 <!-- figure a1-13-lab-desk from figs/A1/a1-13-lab-desk.py, function lab_desk; fig:exo-lab-desk -->
-<metadata id="m3-figure">{"name": "a1-13-lab-desk", "source": "figs/A1/a1-13-lab-desk.py", "function": "lab_desk", "labels": ["fig:exo-lab-desk"], "sha256": "374469b0f281e252e38cd8561c36015cade0104605977fddaf94f01e3062b8dd", "sidecar": "3e5efe81e697b804196c0c4340a1c52cb64031a0dd70c812f1b67fb242a3f9ac", "alt": "A side view, not to scale. At the top a lamp arm holds a round bulb of width D, pointing down. A thread hangs from the arm to a ball of width d, a little below the bulb. At the bottom a phone lies flat on the desk, with its light sensor right under the bulb, at the height H below it; the ball is at the height h above the sensor. Thin lines from the sensor to the edges of the bulb and of the ball show the two angles."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-lab-desk", "source": "figs/A1/a1-13-lab-desk.py", "function": "lab_desk", "labels": ["fig:exo-lab-desk"], "sha256": "64f06e9b34fd8eeb8ef2eb59918aed01d8ae8a75cd34eca2038ddf78703657a7", "sidecar": "3e5efe81e697b804196c0c4340a1c52cb64031a0dd70c812f1b67fb242a3f9ac", "alt": "A side view, not to scale. At the top a lamp arm holds a round bulb of width D, pointing down. A thread hangs from the arm to a ball of width d, a little below the bulb. At the bottom a phone lies flat on the desk, with its light sensor right under the bulb, at the height H below it; the ball is at the height h above the sensor. Thin lines from the sensor to the edges of the bulb and of the ball show the two angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -200,26 +200,26 @@
 <use xlink:href="#glyph-1-3" x="120.338" y="118.33"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="131.501" y="182.029"/>
-<use xlink:href="#glyph-0-5" x="136.078" y="182.029"/>
-<use xlink:href="#glyph-0-24" x="140.887" y="182.029"/>
-<use xlink:href="#glyph-0-3" x="145.393" y="182.029"/>
-<use xlink:href="#glyph-0-15" x="150.238" y="182.029"/>
+<use xlink:href="#glyph-0-23" x="155.308" y="233.352"/>
+<use xlink:href="#glyph-0-5" x="159.885" y="233.352"/>
+<use xlink:href="#glyph-0-24" x="164.694" y="233.352"/>
+<use xlink:href="#glyph-0-3" x="169.2" y="233.352"/>
+<use xlink:href="#glyph-0-15" x="174.045" y="233.352"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="156.942" y="182.029"/>
-<use xlink:href="#glyph-0-5" x="159.767" y="182.029"/>
-<use xlink:href="#glyph-0-25" x="164.577" y="182.029"/>
+<use xlink:href="#glyph-0-4" x="180.749" y="233.352"/>
+<use xlink:href="#glyph-0-5" x="183.574" y="233.352"/>
+<use xlink:href="#glyph-0-25" x="188.383" y="233.352"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="168.635" y="182.029"/>
+<use xlink:href="#glyph-0-6" x="192.442" y="233.352"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="175.375" y="182.029"/>
-<use xlink:href="#glyph-0-26" x="178.2" y="182.029"/>
+<use xlink:href="#glyph-0-4" x="199.182" y="233.352"/>
+<use xlink:href="#glyph-0-26" x="202.007" y="233.352"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="182.858" y="182.029"/>
-<use xlink:href="#glyph-0-2" x="185.218" y="182.029"/>
+<use xlink:href="#glyph-0-27" x="206.664" y="233.352"/>
+<use xlink:href="#glyph-0-2" x="209.024" y="233.352"/>
 </g>
 </svg>

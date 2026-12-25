@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/13-exoplanets/solutions.md
-source_hash: 7e2612ee
+source_hash: 2e79899e
 translator: agent:m1ch08
 reviewed_by: ""
 ---

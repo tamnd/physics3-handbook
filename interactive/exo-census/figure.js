@@ -62,10 +62,10 @@ phbFigure("exo-census", (function () {
     return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2;
   }
   // the number 10^e at (x, y), as 10 with the exponent raised beside it from 10^4 up
-  function pow10(x, y, e, anchor) {
-    if (e < 4) return tx("num", x, y, String(Math.pow(10, e)), anchor);
+  function pow10(x, y, e, anchor, num) {
+    if (e < 4) return tx("num", x, y, num(Math.pow(10, e), 0), anchor);
     var w = anchor === "end" ? -5 : 0;
-    return tx("num", x + w - 1, y, "10", anchor === "end" ? "end" : "middle") +
+    return tx("num", x + w - 1, y, num(10, 0), anchor === "end" ? "end" : "middle") +
       tx("num sup", x + w + (anchor === "end" ? 0 : 5), y - 5, String(e), "start");
   }
 
@@ -89,11 +89,11 @@ phbFigure("exo-census", (function () {
       // the grid, the axes and their numbers
       for (e = LP0; e <= LP1; e++) {
         out.push(ln("grid", X(e), Y0, X(e), Y1));
-        out.push(e < 0 ? tx("num", X(e), Y1 + 16, vi ? "0,1" : "0.1") : pow10(X(e), Y1 + 16, e, "middle"));
+        out.push(e < 0 ? tx("num", X(e), Y1 + 16, t.num(0.1, 1)) : pow10(X(e), Y1 + 16, e, "middle", t.num));
       }
       for (e = -1; e <= 4; e++) {
         out.push(ln("grid", X0, Y(e), X1, Y(e)));
-        out.push(e < 0 ? tx("num", X0 - 6, Y(e) + 4, vi ? "0,1" : "0.1", "end") : pow10(X0 - 6, Y(e) + 4, e, "end"));
+        out.push(e < 0 ? tx("num", X0 - 6, Y(e) + 4, t.num(0.1, 1), "end") : pow10(X0 - 6, Y(e) + 4, e, "end", t.num));
       }
       out.push(ln("axis", X0, Y0, X0, Y1), ln("axis", X0, Y1, X1, Y1));
       out.push(tx("lab", (X0 + X1) / 2, Y1 + 38, vi ? "chu kì (ngày)" : "period (days)"));

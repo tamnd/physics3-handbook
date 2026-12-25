@@ -54,4 +54,4 @@ def lab_desk(c):
     c.path([(-DB / 2, by + DB / 2 + 0.25), (DB / 2, by + DB / 2 + 0.25)], color="ink", width=style.CTRL,
            arrow="<->")
     c.label((DB / 2, by + DB / 2 + 0.25), "d", pos="right")
-    s.not_to_scale(c, (1.0, 2.0), pos="right")
+    s.not_to_scale(c, (5.0, -0.3), pos="left")

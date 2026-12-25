@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="235.11pt" viewBox="0 0 370.67 235.11">
 <!-- figure a1-13-opening from figs/A1/a1-13-opening.py, function opening; fig:exo-opening -->
-<metadata id="m3-figure">{"name": "a1-13-opening", "source": "figs/A1/a1-13-opening.py", "function": "opening", "labels": ["fig:exo-opening"], "sha256": "93c6fc182aa42eee300dcc6fd61cc5e27f9146f83ca3729502b4d45f08739abd", "sidecar": "43f37a2a51a09ec24a468955c96219eb8c4adfa7d1996cbd16ae831bc66c41c7", "alt": "Two graphs of the light of the star HD 209458 measured by the TESS satellite, as a share of its usual level, from 0.982 to 1.004. Top: over 28 days the dots of 30-minute means lie on a level band at 1.000, and eight times, every 3.52 days, they drop for about three hours to near 0.984. Bottom: the same dots plotted against the time from the middle of the nearest dip, from minus 5 to 5 hours. All eight dips fall on one curve, with a dip about 1.6 percent deep and 3 hours wide, a rounded floor and sloping sides."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-opening", "source": "figs/A1/a1-13-opening.py", "function": "opening", "labels": ["fig:exo-opening"], "sha256": "a303e8ad1a7890816cf4cc9aaa391bde345fc8d376fd32955cce67f0f0985d3e", "sidecar": "43f37a2a51a09ec24a468955c96219eb8c4adfa7d1996cbd16ae831bc66c41c7", "alt": "Two graphs of the light of the star HD 209458 measured by the TESS satellite, as a share of its usual level, from 0.982 to 1.004. Top: over 28 days the dots of 30-minute means lie on a level band at 1.000, and eight times, every 3.52 days, they drop for about three hours to near 0.984. Bottom: the same dots plotted against the time from the middle of the nearest dip, from minus 5 to 5 hours. All eight dips fall on one curve, with a dip about 1.6 percent deep and 3 hours wide, a rounded floor and sloping sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1752,29 +1752,29 @@
 <use xlink:href="#glyph-2-8" x="329.06" y="24.668"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="202.085" y="206.251"/>
-<use xlink:href="#glyph-2-17" x="204.908" y="206.251"/>
-<use xlink:href="#glyph-2-12" x="208.99" y="206.251"/>
+<use xlink:href="#glyph-2-14" x="218.952" y="206.251"/>
+<use xlink:href="#glyph-2-17" x="221.774" y="206.251"/>
+<use xlink:href="#glyph-2-12" x="225.856" y="206.251"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="218.28" y="206.251"/>
-<use xlink:href="#glyph-2-16" x="220.638" y="206.251"/>
-<use xlink:href="#glyph-2-8" x="224.72" y="206.251"/>
+<use xlink:href="#glyph-2-15" x="235.146" y="206.251"/>
+<use xlink:href="#glyph-2-16" x="237.504" y="206.251"/>
+<use xlink:href="#glyph-2-8" x="241.587" y="206.251"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-18" x="231.795" y="206.251"/>
-<use xlink:href="#glyph-2-19" x="235.279" y="206.251"/>
-<use xlink:href="#glyph-2-14" x="240.022" y="206.251"/>
-<use xlink:href="#glyph-2-5" x="242.845" y="206.251"/>
+<use xlink:href="#glyph-2-18" x="248.661" y="206.251"/>
+<use xlink:href="#glyph-2-19" x="252.145" y="206.251"/>
+<use xlink:href="#glyph-2-14" x="256.888" y="206.251"/>
+<use xlink:href="#glyph-2-5" x="259.711" y="206.251"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="247.043" y="206.251"/>
-<use xlink:href="#glyph-2-20" x="251.509" y="206.251"/>
-<use xlink:href="#glyph-2-21" x="255.591" y="206.251"/>
+<use xlink:href="#glyph-2-9" x="263.909" y="206.251"/>
+<use xlink:href="#glyph-2-20" x="268.375" y="206.251"/>
+<use xlink:href="#glyph-2-21" x="272.458" y="206.251"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="262.46" y="206.251"/>
-<use xlink:href="#glyph-2-22" x="264.819" y="206.251"/>
-<use xlink:href="#glyph-2-23" x="268.901" y="206.251"/>
+<use xlink:href="#glyph-2-15" x="279.327" y="206.251"/>
+<use xlink:href="#glyph-2-22" x="281.685" y="206.251"/>
+<use xlink:href="#glyph-2-23" x="285.767" y="206.251"/>
 </g>
 </svg>

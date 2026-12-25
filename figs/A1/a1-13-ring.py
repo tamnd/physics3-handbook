@@ -52,4 +52,4 @@ def ring(c):
     c.text((6.35, -1.25), "opaque where a gas absorbs", pos="right", size="footnotesize")
     c.path([(XP + 0.5, -R1 * 0.85 - 0.12), (6.3, -0.55)], color="ink", width=style.CONSTR)
     c.text((6.35, -0.55), "opaque at other wavelengths", pos="right", size="footnotesize")
-    s.not_to_scale(c, (9.1, -2.05), pos="left")
+    s.not_to_scale(c, (-0.4, 2.2), pos="right")
