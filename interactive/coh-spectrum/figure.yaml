@@ -1,0 +1,89 @@
+# E3, chapter 8, fig:coh-spectrum-visibility. A spectrum and the visibility of its fringes (tbl:coh-tau-c,
+# eq:coh-doublet): computed, not simulated. The light has the mean wavelength 550 nm and one line, or two equal
+# lines delta lambda apart. Each line is a Gaussian in the wavenumber of width Delta lambda at half height. For widths
+# and spacings much less than the wavelength, Delta sigma_w = Delta lambda / lambda^2 and Delta sigma_s =
+# delta lambda / lambda^2, and two equal beams with the path difference x give the visibility
+# V = exp(-(pi Delta sigma_w x)^2 / (4 ln 2)) |cos(pi Delta sigma_s x)|. The coherence length of one line is
+# l_c = 0.664 lambda^2 / Delta lambda (Gaussian, tbl:coh-tau-c); r = x / l_c; for two lines xz = lambda^2 /
+# (2 delta lambda) is the first zero. The sentence says one line or two lines, and seen (V >= 0.05) or gone.
+# At the start values, Delta lambda = 10 nm, one line and x = 0, V = 1, l_c = 20.1 um, and (b) is the Gaussian curve
+# of the still picture figs/E3/e3-08-spectrum-visibility.py (b), with the delay axis rescaled to x in um
+# (lambda^2 / Delta lambda = 30.25 um for one unit 1/Delta nu of the still picture).
+inputs:
+  - key: dw
+    label:
+      en: "Width of each line, Δ<var>λ</var> (nm)"
+      vi: "Độ rộng của mỗi vạch, Δ<var>λ</var> (nm)"
+    min: 0.1
+    max: 20
+    step: 0.1
+    start: 10
+  - key: ds
+    label:
+      en: "Spacing of two equal lines, δ<var>λ</var> (nm; 0 for one line)"
+      vi: "Khoảng cách giữa hai vạch bằng nhau, δ<var>λ</var> (nm; 0 khi chỉ có một vạch)"
+    min: 0
+    max: 20
+    step: 0.1
+    start: 0
+  - key: x
+    label:
+      en: "Path difference, <var>x</var> (µm)"
+      vi: "Hiệu quang trình, <var>x</var> (µm)"
+    min: 0
+    max: 200
+    step: 0.5
+    start: 0
+readout:
+  - key: V
+    label:
+      en: "visibility <var>V</var> at <var>x</var>"
+      vi: "độ rõ của vân <var>V</var> tại <var>x</var>"
+    unit: ""
+    digits: 3
+  - key: lc
+    label:
+      en: "coherence length of one line, <var>ℓ</var><sub>c</sub> = 0.664 <var>λ</var><sup>2</sup>/Δ<var>λ</var>"
+      vi: "độ dài kết hợp của một vạch, <var>ℓ</var><sub>c</sub> = 0,664 <var>λ</var><sup>2</sup>/Δ<var>λ</var>"
+    unit: "µm"
+    digits: 1
+say:
+  one-seen:
+    en: "One line: its fringes fade smoothly as x grows, over about the coherence length {lc} µm. At this x the fringes are seen, with the visibility {V}."
+    vi: "Một vạch: vân mờ dần đều khi x tăng, trên khoảng độ dài kết hợp {lc} µm. Tại x này vẫn thấy vân, với độ rõ {V}."
+  one-gone:
+    en: "One line: its fringes fade smoothly as x grows, over about the coherence length {lc} µm. This x is {r} coherence lengths, and the fringes are gone: the visibility is {V}."
+    vi: "Một vạch: vân mờ dần đều khi x tăng, trên khoảng độ dài kết hợp {lc} µm. x này bằng {r} lần độ dài kết hợp, và vân đã biến mất: độ rõ là {V}."
+  two-seen:
+    en: "Two lines: their fringes fall out of step and back into step, so the visibility beats under the envelope of one line. The first zero is at x = {xz} µm. At this x the fringes are seen, with the visibility {V}."
+    vi: "Hai vạch: vân của chúng lệch nhịp rồi lại cùng nhịp, nên độ rõ của vân dao động theo phách dưới đường bao của một vạch. Điểm không đầu tiên ở x = {xz} µm. Tại x này vẫn thấy vân, với độ rõ {V}."
+  two-gone:
+    en: "Two lines: their fringes fall out of step and back into step, so the visibility beats under the envelope of one line. The first zero is at x = {xz} µm. At this x the fringes are gone: the visibility is {V}."
+    vi: "Hai vạch: vân của chúng lệch nhịp rồi lại cùng nhịp, nên độ rõ của vân dao động theo phách dưới đường bao của một vạch. Điểm không đầu tiên ở x = {xz} µm. Tại x này vân đã biến mất: độ rõ là {V}."
+# The values come from the formula above, computed with Python. One line of 10 nm: l_c = 0.664 x 550^2 / 10 nm =
+# 20.086 um, V = 0.211 near x = l_c, 0.0268 at 30.5 um and 0.00198 at 40 um. A line of 1 nm has the same curve
+# stretched ten times (V = 0.211 at 200 um). Two lines
+# 10 nm apart: the first zero at 550^2 / 20 nm = 15.125 um; V = 0.00541 at 15 um under the envelope of 10 nm, and
+# 0.0386 at 15.5 um under the envelope of 1 nm. Two lines 0.6 nm apart, each 1 nm wide (first zero at 252 um):
+# V = 0.248 at 150 um. Two lines 20 nm apart, each 0.1 nm wide: V = 0.342 at 100 um, the beats under a flat envelope.
+checks:
+  - in: {dw: 10, ds: 0, x: 0}
+    out: {V: 1.0, lc: 20.086000000000002, xz: null, r: 0.0, say: "one-seen"}
+  - in: {x: 20}
+    out: {V: 0.21096776644949905, lc: 20.086000000000002, r: 0.9957184108334162, say: "one-seen"}
+  - in: {x: 30.5}
+    out: {V: 0.026815140639503063, r: 1.5184705765209596, say: "one-gone"}
+  - in: {x: 40}
+    out: {V: 0.00198090851951896, r: 1.9914368216668323, say: "one-gone"}
+  - in: {dw: 1, x: 200}
+    out: {V: 0.2109677664494992, lc: 200.86000000000004, xz: null, say: "one-seen"}
+  - in: {ds: 10, x: 7.5}
+    out: {V: 0.5718124835397455, xz: 15.125, r: 0.3733944040625311, say: "two-seen"}
+  - in: {ds: 10, x: 15}
+    out: {V: 0.005409957673791477, xz: 15.125, say: "two-gone"}
+  - in: {dw: 1, ds: 10, x: 15.5}
+    out: {V: 0.03857332207183898, lc: 200.86000000000004, xz: 15.125, say: "two-gone"}
+  - in: {dw: 1, ds: 0.6, x: 150}
+    out: {V: 0.24757588497187388, xz: 252.08333333333334, r: 0.7467888081250621, say: "two-seen"}
+  - in: {dw: 0.1, ds: 20, x: 100}
+    out: {V: 0.34204204163926016, lc: 2008.6000000000001, xz: 7.5625, say: "two-seen"}

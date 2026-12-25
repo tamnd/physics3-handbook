@@ -3826,6 +3826,79 @@
   unit: m
   home: E3/07-optical-interference
 
+# E3 chapter 8, Coherence
+
+- symbol: '\tau_0'
+  name: mean time between phase jumps
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\tau'
+  name: delay of one beam behind the other
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\tau_\mathrm{c}'
+  name: coherence time
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\nu_0'
+  name: mean frequency of the light
+  dim: T^-1
+  unit: Hz
+  home: E3/08-coherence
+- symbol: '\Delta\nu'
+  name: width of a spectrum in frequency
+  dim: T^-1
+  unit: Hz
+  home: E3/08-coherence
+- symbol: '\Delta\lambda'
+  name: width of a spectrum in wavelength
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\Delta'
+  name: path difference of the two arms
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'x'
+  name: path difference in a Michelson interferometer
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'x_\mathrm{max}'
+  name: largest path difference of a scan
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\sigma'
+  name: wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\bar\sigma'
+  name: mean wavenumber of two lines
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\Delta\sigma'
+  name: spacing of two lines in wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\gamma'
+  name: degree of coherence
+  dim: 1
+  unit: 1
+  home: E3/08-coherence
+- symbol: '\phi'
+  name: phase of the light of a source
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+
 # A1 Astronomy
 
 - symbol: h

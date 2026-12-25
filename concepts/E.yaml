@@ -1481,37 +1481,37 @@
     vi: đoàn sóng
   forms:
     en: [wave trains]
-  home: E3/08-coherence
+  home: E3/08-coherence/01-coh-wave-trains
   prerequisites: [harmonic-wave]
 - id: coherence-time
   term:
     en: coherence time
     vi: thời gian kết hợp
-  home: E3/08-coherence
+  home: E3/08-coherence/01-coh-wave-trains
   prerequisites: [wave-train, coherence]
 - id: coherence-length
   term:
     en: coherence length
     vi: độ dài kết hợp
-  home: E3/08-coherence
+  home: E3/08-coherence/02-coh-temporal
   prerequisites: [coherence-time]
 - id: temporal-coherence
   term:
     en: temporal coherence
     vi: tính kết hợp theo thời gian
-  home: E3/08-coherence
+  home: E3/08-coherence/02-coh-temporal
   prerequisites: [coherence-time]
 - id: degree-of-coherence
   term:
     en: degree of coherence
     vi: độ kết hợp
-  home: E3/08-coherence
+  home: E3/08-coherence/02-coh-temporal
   prerequisites: [temporal-coherence, fringe-visibility]
 - id: fourier-transform-spectroscopy
   term:
     en: Fourier transform spectroscopy
     vi: phổ học biến đổi Fourier
-  home: E3/08-coherence
+  home: E3/08-coherence/03-coh-fourier-spectroscopy
   prerequisites: [michelson-interferometer, fourier-transform]
 - id: spatial-coherence
   term:
@@ -1522,6 +1522,7 @@
 - id: coherence-width
   term:
     en: coherence width
+    vi: bề rộng kết hợp
   home: E3/08-coherence
   prerequisites: [spatial-coherence]
 - id: speckle

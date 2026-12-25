@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-08-interferogram.py in Vietnamese.
+'simulated': 'mô phỏng'
+'true spectrum': 'phổ thật'
+'scan to $0.1$ cm': 'quét tới $0{,}1$ cm'
+'scan to $0.01$ cm': 'quét tới $0{,}01$ cm'
+'(a)~the interferogram': '(a)~giao thoa đồ'
+'(b)~the spectrum computed back': '(b)~phổ tính ngược lại'
+'Two graphs of a simulated example, not measured data. (a) An interferogram against the path difference x from minus 0.03 to 0.03 centimetre: a strong burst of fast fringes at x = 0, between minus 1 and 1, with smaller wiggles on both sides that die away, and a little noise. (b) The spectrum against the wavenumber from 600 to 2200 per centimetre. The true spectrum is shaded: a band at 1000 per centimetre of height 1 and a narrower band at 1700 of height 0.6. The spectrum computed from the full scan, a solid line, lies on top of it. A dashed line from a scan 10 times shorter shows the same two bands broader and lower.': 'Hai đồ thị của ví dụ mô phỏng, không phải số liệu đo. (a) Giao thoa đồ theo hiệu quang trình x từ âm 0,03 đến 0,03 xentimét: cụm vân nhanh và mạnh tại x = 0, giữa âm 1 và 1, với các gợn nhỏ hơn ở hai bên tắt dần, và chút nhiễu. (b) Phổ theo số sóng từ 600 đến 2200 trên xentimét. Phổ thật được tô bóng: dải tại 1000 trên xentimét cao 1 và dải hẹp hơn tại 1700 cao 0,6. Phổ tính từ lần quét đầy đủ, đường liền, nằm chồng lên nó. Đường nét đứt từ lần quét ngắn hơn 10 lần cho cùng hai dải nhưng rộng hơn và thấp hơn.'

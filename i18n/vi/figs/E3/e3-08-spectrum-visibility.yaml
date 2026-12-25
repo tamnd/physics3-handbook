@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-08-spectrum-visibility.py in Vietnamese.
+'flat': 'phẳng'
+'Gaussian': 'Gauss'
+'Lorentzian': 'Lorentz'
+'(a)~the spectra': '(a)~các phổ'
+'(b)~the degree of coherence': '(b)~độ kết hợp'
+'Two graphs. (a) Three spectra of the same width at half height and the same area, against the frequency offset in units of the width, from minus 3 to 3: a flat spectrum, a rectangle of height 1 and width 1; a Gaussian with a peak of 0.94; and a Lorentzian with a lower peak of 0.64 and long tails. (b) The degree of coherence that each gives, against the delay times the width, from 0 to 3. All three start at 1. The flat spectrum gives a curve that falls to zero at 1, 2 and 3 with small lobes between. The Gaussian falls smoothly and is near zero by 1. The Lorentzian falls as an exponential and keeps a long tail.': 'Hai đồ thị. (a) Ba phổ có cùng bề rộng ở nửa chiều cao và cùng diện tích, theo độ lệch tần số tính theo đơn vị bề rộng, từ âm 3 đến 3: phổ phẳng, hình chữ nhật cao 1 và rộng 1; phổ dạng Gauss có đỉnh 0,94; và phổ dạng Lorentz có đỉnh thấp hơn, 0,64, và đuôi dài. (b) Độ kết hợp mà mỗi phổ cho, theo tích của độ trễ với bề rộng, từ 0 đến 3. Cả ba đều bắt đầu từ 1. Phổ phẳng cho đường cong giảm về không tại 1, 2 và 3, với các búp nhỏ ở giữa. Đường của phổ Gauss giảm trơn và gần bằng không từ 1. Đường của phổ Lorentz giảm theo hàm mũ và giữ đuôi dài.'
