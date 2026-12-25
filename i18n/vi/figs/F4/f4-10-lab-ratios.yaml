@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-10-lab-ratios.py in Vietnamese.
+'Three rows of five marks along an axis from 0.9 to 3.1. Top row, open circles, an ideal drum head: 1, 1.34, 1.67, 1.98 and 2.29, bunching together. Middle row, filled dots, a kettle drum: 1, 1.50, 1.98, 2.44 and 2.91. Bottom row, short grey lines, the harmonics 1, 1.5, 2, 2.5 and 3. Faint vertical lines through the harmonics show that the kettle drum lies close to them and the ideal head does not.': 'Ba hàng năm dấu dọc theo một trục từ 0,9 tới 3,1. Hàng trên, các vòng tròn rỗng, là một mặt trống lí tưởng: 1, 1,34, 1,67, 1,98 và 2,29, dồn sát vào nhau. Hàng giữa, các chấm đặc, là một trống định âm: 1, 1,50, 1,98, 2,44 và 2,91. Hàng dưới, các vạch xám ngắn, là các tỉ số điều hòa 1, 1,5, 2, 2,5 và 3. Các đường đứng mờ qua các tỉ số điều hòa cho thấy trống định âm nằm gần chúng còn mặt trống lí tưởng thì không.'
+'ideal head': 'mặt trống lí tưởng'
+'kettle drum': 'trống định âm'
+'harmonics': 'tỉ số điều hòa'

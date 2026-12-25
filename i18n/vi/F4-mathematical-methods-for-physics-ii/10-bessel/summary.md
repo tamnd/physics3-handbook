@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/summary.md
-source_hash: "8e70f94a"
+source_hash: "514f2876"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,3 +19,11 @@ reviewed_by: ""
 - Một cú gõ gọn tại $\mathbf{r}_0$ cho mỗi mode một năng lượng $\psi(\mathbf{r}_0)^2/\int\psi^2\,\mathrm{d}A$. Gõ ở tâm chỉ nuôi các mode $n = 0$; gõ lên một đường nút thì mode ấy im lặng.
 - Ở trống timpani, không khí chuyển động cùng mặt trống và hạ các mode thấp nhiều nhất, đưa $(1, 1)$, $(2, 1)$ và $(3, 1)$ tới gần $2 : 3 : 4$.
 - Một hình trụ dài bắt đầu ở một nhiệt độ, với bề mặt giữ cố định, tiến về cân bằng theo $\sum 2J_0(j_{0,k}r/a)e^{-Dj_{0,k}^2t/a^2}/\bigl(j_{0,k}J_1(j_{0,k})\bigr)$. Một lon rộng \qty{7.4}{cm}, rót đầy ở \qty{70}{°C} và giữ ở \qty{121}{°C}, có tâm đạt \qty{115}{°C} sau \qty{69}{min}; hai đầu lon rút thời gian này xuống \qty{63}{min}.
+- Bên trong một quả cầu, phần theo bán kính là một hàm Bessel cầu, $j_\ell(x) = \sqrt{\pi/2x}\,J_{\ell + 1/2}(x)$, với $j_0 = \sin x/x$. Ở xa, $j_\ell$ giảm như $1/x$, và các không điểm của nó nằm gần các bội của $\pi$.
+- Không khí trong một quả cầu thành cứng ngân ở $f_{\ell,k} = z_{\ell,k}c/(2\pi a)$, với $j_\ell'(z_{\ell,k}) = 0$. Các nghiệm thấp nhất là $2{,}0816$ cho $\ell = 1$, $3{,}3421$ cho $\ell = 2$ và $4{,}4934$ cho $\ell = 0$. Vậy mode không khí dồn qua lại từ bên này sang bên kia là thấp nhất, còn mode thở cao hơn nó hơn một quãng tám.
+- Một quả bóng rổ có bán kính trong \qty{11.6}{cm} cho \qty{980}{Hz}, \qty{1573}{Hz} và \qty{2115}{Hz}, lệch không quá \qty{2}{\%} so với các giá trị đo \qty{963}{Hz}, \qty{1565}{Hz} và \qty{2111}{Hz}.
+- Ánh sáng qua một lỗ tròn đường kính $D$ tạo ra hình nhiễu xạ Airy $I = I_0\bigl(2J_1(v)/v\bigr)^2$, với $v = \pi D\sin\theta/\lambda$. Tích phân quanh mỗi vòng của lỗ cho $J_0$, rồi tích phân theo bán kính cho $J_1$.
+- Vòng tối đầu tiên nằm ở $\sin\theta_1 = 1{,}22\,\lambda/D$, ứng với không điểm $3{,}8317$ của $J_1$. Vòng sáng đầu tiên chỉ sáng bằng \qty{1.75}{\%} ở tâm, và \qty{83.8}{\%} ánh sáng rơi vào bên trong vòng tối đầu tiên.
+- Theo quy tắc Rayleigh, hai điểm được thấy tách nhau ở góc $\theta_1$; khi đó tổng của chúng võng xuống \qty{73.5}{\%} giữa hai đỉnh. Con ngươi rộng \qty{3}{mm} cho \qty{0.77}{′}, và một gương \qty{20}{cm} cho \qty{0.69}{″}. Trên mặt đất, không khí làm nhòe một ngôi sao tới khoảng \qty{1}{″}, nên phóng đại thêm không cho thêm chi tiết.
+- Trong bài thực hành, một điện thoại ghi tiếng ngân của một trống khung. Gõ ở tâm chỉ nuôi các mode có $n = 0$, gõ ở nửa bán kính nuôi tất cả, còn một đầu ngón tay đặt ở tâm làm tắt các mode có $n = 0$. Nhờ vậy các đỉnh tách thành hai họ.
+- Không khí chuyển động cùng một mặt trống thật và hạ các mode sóng dài nhiều nhất. Tỉ số lí tưởng từ $(1, 1)$ tới $(4, 1)$ là $1 : 1{,}340 : 1{,}665 : 1{,}980$. Một trống định âm, chịu tải của chiếc nồi, đo được $1 : 1{,}50 : 1{,}98 : 2{,}44$, gần một dãy điều hòa.

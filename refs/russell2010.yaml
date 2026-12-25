@@ -1,0 +1,13 @@
+key: russell2010
+type: article
+authors: [Daniel A. Russell]
+title: Basketballs as spherical acoustic cavities
+journal: American Journal of Physics
+volume: 78
+number: 6
+year: 2010
+pages: 549-554
+doi: 10.1119/1.3290176
+url: https://www.acs.psu.edu/drussell/Publications/Basketball.pdf
+open: true
+note: Measures the resonances of the air inside a basketball by tapping it and recording the ring with a microphone, and compares more than 50 peaks below 12 kHz with the zeros of the derivative of the spherical Bessel functions. F4 Chapter 10 compares its lowest modes with the prediction for a ball of radius 11.6 cm.

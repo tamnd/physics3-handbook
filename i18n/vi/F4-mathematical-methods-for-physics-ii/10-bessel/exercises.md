@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/exercises.md
-source_hash: "5093f921"
+source_hash: "6e54293f"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,4 +86,62 @@ Lon của @ex:bsl-can cao \qty{11.3}{cm}, và hai đầu của nó cũng đượ
 
 ::: figure fig:bsl-exr-can {fig=f4-10-exr-can width=1}
 Lon của @exr:bsl-finite-can, rộng \qty{7.4}{cm} và cao \qty{11.3}{cm}. (a) Một mặt cắt qua trục với nhiệt độ sau \qty{40}{min} tô theo sắc độ, từ các mép ở \qty{121}{°C} tới tâm (chấm), nơi nguội nhất. (b) Nhiệt độ ở tâm theo thời gian, cho một hình trụ dài (nét đứt) và cho lon (màu nhấn). Lon đạt \qty{115}{°C} sớm hơn khoảng năm phút.
+:::
+
+## Quả cầu
+
+::: exercise exr:bsl-spherical-check {level=1 kind=derivation}
+(a) Dùng quy tắc $j_{\ell+1} = (\ell/x)\,j_\ell - j_\ell'$ để tìm $j_2$ từ $j_1$ của @eq:bsl-spherical. (b) Khai triển $\sin x$ và $\cos x$ theo lũy thừa để chứng tỏ $j_1(x) \approx x/3$ gần tâm. (c) Chứng tỏ $j_1(x)$ gần với $\sin(x - \pi/2)/x$ khi $x$ lớn.
+:::
+
+::: exercise exr:bsl-helium-ball {level=1 kind=computation}
+Một quả bóng nhựa có bán kính trong \qty{10.0}{cm}. (a) Tìm ba tần số thấp nhất của không khí trong bóng, với tốc độ âm \qty{343}{m/s}. (b) Giờ bóng được bơm khí heli, trong đó âm truyền với tốc độ \qty{1007}{m/s}. Ba tần số thay đổi ra sao, còn tỉ số giữa chúng thì sao? (c) Việc heli có áp suất cao hơn không khí bên ngoài có ảnh hưởng gì không?
+:::
+
+::: exercise exr:bsl-potato {level=2 kind=computation}
+Một củ khoai tây tròn đường kính \qty{6.0}{cm}, đang ở \qty{20}{°C}, được thả vào nước sôi, và nước giữ vỏ của nó ở \qty{100}{°C}. Hệ số khuếch tán nhiệt của khoai là $D = \qty{1.3e-7}{m^2/s}$. (a) Xét phương trình nhiệt trong một quả cầu có mặt ngoài giữ ở nhiệt độ cố định. Chứng tỏ các mode của nó là $j_0(k\pi r/a) = \sin(k\pi r/a)/(k\pi r/a)$, tắt dần theo $e^{-k^2\pi^2Dt/a^2}$. (b) Nếu lúc đầu khoai có cùng một nhiệt độ thì chuỗi ở tâm là $\theta(0, t)/\theta_0 = \sum 2(-1)^{k+1}e^{-k^2\pi^2Dt/a^2}$. Giữ số hạng đầu, và tìm lúc tâm vượt \qty{70}{°C}. (c) Kiểm tra rằng lúc ấy số hạng thứ hai đã nhỏ.
+:::
+
+::: exercise exr:bsl-dome {level=3 kind=computation}
+Một căn phòng tròn có dạng nửa quả cầu bán kính \qty{5.0}{m}, với sàn cứng và mái vòm cứng (@fig:bsl-exr-dome). (a) Lấy ảnh của căn phòng qua mặt sàn. Vì sao mỗi mode của phòng là một mode của cả quả cầu, giống nhau ở hai phía của sàn? (b) Những mode $Y_\ell^m$ nào giống nhau ở trên và dưới mặt phẳng $\theta = \pi/2$? (c) Tìm ba tần số thấp nhất của phòng với tốc độ âm \qty{343}{m/s}, và cho biết chúng thuộc những mode nào của quả cầu.
+:::
+
+::: figure fig:bsl-exr-dome {fig=f4-10-exr-dome width=0.8}
+Căn phòng của @exr:bsl-dome, nửa quả cầu bán kính \qty{5.0}{m} đặt trên sàn cứng, nhìn trong một mặt cắt qua tâm. Sàn đóng vai một tấm gương. Căn phòng và ảnh của nó dưới sàn (nét đứt) ghép thành cả một quả cầu, có các mode giống nhau ở hai phía.
+:::
+
+## Đĩa Airy
+
+::: exercise exr:bsl-pinhole {level=1 kind=computation}
+Một bút laser đỏ, \qty{650}{nm}, chiếu qua một lỗ kim chọc trên giấy nhôm bếp. Trên bức tường cách đó \qty{2.5}{m}, nó tạo ra một đĩa sáng có vòng tối đầu tiên rộng \qty{3.9}{cm} (@fig:bsl-exr-pinhole). (a) Tìm đường kính của lỗ kim. (b) Vòng sáng đầu tiên nằm ở bán kính nào trên tường? (c) Hình của @eq:bsl-airy chỉ đúng ở xa lỗ, quá khoảng $D^2/\lambda$. Bức tường có đủ xa không?
+:::
+
+::: figure fig:bsl-exr-pinhole {fig=f4-10-exr-pinhole width=1}
+Lỗ kim của @exr:bsl-pinhole, không theo tỉ lệ. Một chùm laser đỏ đi qua một lỗ nhỏ trên giấy nhôm. Ánh sáng loe ra thành một đĩa có các vòng trên bức tường cách đó \qty{2.5}{m}. Vòng tối đầu tiên rộng \qty{3.9}{cm}.
+:::
+
+::: exercise exr:bsl-headlights {level=2 kind=computation}
+Hai đèn pha của một chiếc ô tô cách nhau \qty{1.4}{m}. Ban đêm đồng tử của mắt mở tới \qty{7}{mm}. (a) Theo giới hạn Rayleigh ở \qty{550}{nm}, mắt có thể phân biệt hai đèn từ khoảng cách bao xa? (b) Kết quả lớn hơn nhiều so với những gì người ta thấy trên đường. Nêu hai lí do khiến một con mắt thật kém hơn khi đồng tử mở rộng. (c) Một đồng tử \qty{3}{mm} sẽ cho kết quả nào?
+:::
+
+::: exercise exr:bsl-encircled {level=3 kind=derivation}
+(a) Dùng $J_0' = -J_1$ và $(xJ_1)' = xJ_0$ của @eq:bsl-derivatives để chứng tỏ $\bigl(J_0^2 + J_1^2\bigr)' = -2J_1^2/x$. (b) Lượng ánh sáng rơi vào bên trong vòng $v = v_0$ tỉ lệ với $\int_0^{v_0}(2J_1/v)^2\,v\,\mathrm{d}v$. Chứng tỏ phần của nó trong toàn bộ ánh sáng là $1 - J_0(v_0)^2 - J_1(v_0)^2$. (c) Tìm phần ánh sáng bên trong vòng tối thứ nhất và thứ hai, với $J_0(3{,}8317) = -0{,}4028$ và $J_0(7{,}0156) = 0{,}3001$.
+:::
+
+::: exercise exr:bsl-magnification {level=1 kind=computation}
+Một kính thiên văn nhỏ có thấu kính rộng \qty{10}{cm}. (a) Tìm góc $\theta_1$ của đĩa Airy của nó ở \qty{550}{nm}, tính bằng giây cung. (b) Mắt phân giải được khoảng \qty{1}{′}. Cần độ phóng đại bao nhiêu để đĩa đủ lớn cho mắt thấy? (c) Hộp kính hứa hẹn độ phóng đại $600$. Khi ấy đĩa Airy trông lớn cỡ nào, và ta thấy gì?
+:::
+
+## Thực hành: các âm bồi của một chiếc trống thật
+
+::: exercise exr:bsl-lab-peaks {level=2 kind=computation}
+Một trống khung rộng \qty{40}{cm} cho các đỉnh sau, tính bằng héc. Gõ tại C: $112$ và $271$. Gõ tại H: $112$, $189$, $253$, $271$ (yếu), $314$ và $345$. Gõ tại H, với một đầu ngón tay đặt tại C: $189$, $253$, $314$ và $345$ (@fig:bsl-exr-lab-peaks). (a) Xếp các đỉnh vào nhóm mode có $n = 0$ và nhóm có $n \ge 1$. (b) Chia các mode có $n \ge 1$ cho $189$ và gọi tên chúng. (c) Chia $189$ và $271$ cho $112$. Mode nào lệch chỗ, và vì sao?
+:::
+
+::: figure fig:bsl-exr-lab-peaks {fig=f4-10-exr-lab-peaks width=1}
+Các đỉnh của @exr:bsl-lab-peaks cho ba cú gõ, mỗi đỉnh là một vạch tại tần số của nó, từ \qty{100}{Hz} tới \qty{360}{Hz}. (a) Tại C: hai đỉnh. (b) Tại H: sáu đỉnh, một đỉnh yếu. (c) Tại H với đầu ngón tay tại C: bốn đỉnh.
+:::
+
+::: exercise exr:bsl-lab-speed {level=2 kind=computation}
+Trống khung của @exr:bsl-lab-peaks có mode $(1, 1)$ ở \qty{189}{Hz}. (a) Từ mode này, tìm tốc độ sóng trên mặt trống. (b) Mặt da dê của nó có khối lượng khoảng \qty{0.20}{kg/m^2}. Ước lượng lực căng $S$. (c) Vì sao cho phép ước lượng này, $(1, 1)$ là lựa chọn tốt hơn $(0, 1)$?
 :::
