@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Lúc đầu, Schrödinger hi vọng rằng bình phương của sóng là một đám mây điện tích trải rộng trong không gian. Max Born, ở Göttingen, không tin điều đó. Khi ấy các nhà vật lí đã đếm được từng hạt bằng ống Geiger, và mỗi tiếng tách của ống ứng với một hạt nguyên vẹn. Trong bài giảng Nobel, Born kể cách hiểu của ông bắt nguồn từ đâu [@born1955]. Einstein đã coi bình phương của sóng ánh sáng là mật độ xác suất của photon. Born chuyển ý tưởng ấy sang $\Psi$ và thử nó với các electron bị một nguyên tử tán xạ. Bài báo có dòng cước chú ra đời năm 1926 [@born1926]. Giải Nobel đến vào năm 1954.
+Lúc đầu, Schrödinger hi vọng rằng bình phương của sóng là một đám mây điện tích trải rộng trong không gian. Max Born, ở Göttingen, không tin điều đó. Khi ấy các nhà vật lí đã đếm được từng hạt bằng ống Geiger, và mỗi tiếng tách của ống ứng với một hạt nguyên vẹn. Trong bài giảng Nobel, Born kể cách hiểu của ông bắt nguồn từ đâu [@born1955]. Einstein đã coi bình phương của sóng ánh sáng là mật độ xác suất của photon. Born chuyển ý tưởng ấy sang $\Psi$ và thử nó với các electron bị một nguyên tử tán xạ. Bài báo có dòng chú thích cuối trang ấy ra đời năm 1926 [@born1926]. Giải Nobel đến vào năm 1954.
 :::
 
 Trong một thời gian dài, thí nghiệm hai khe chỉ là thí nghiệm trên giấy. Claus Jönsson, ở Tübingen, là người đầu tiên làm nó với electron và những khe thật. Các khe rộng $\qty{0.3}{\micro m}$, cách nhau $\qty{1}{\micro m}$, nhiều nhất là năm khe liền nhau trên một màng đồng mỏng. Bài báo của ông ra bằng tiếng Đức năm 1961 và bằng tiếng Anh năm 1974 [@jonsson1974].
@@ -34,7 +34,7 @@ Griffiths và Schroeter mở đầu cuốn sách của mình bằng hàm sóng, 
 - Mỗi electron tạo ra một chấm. Nếu phải cần một nghìn electron mới thấy được sóng, thì nói "sóng của một electron" có nghĩa là gì?
 - Pha chung của mọi đường không bao giờ đo được. Một lí thuyết có nên chứa một đại lượng mà không ai đo được không?
 - Bạn xem một bức ảnh có 209 chấm. Thay vì chỉ nhìn, bạn có thể tính gì để quyết định xem có vân hay không?
-- Born viết quy tắc đúng trong một dòng cước chú. Nếu xác suất là chính biên độ chứ không phải bình phương của nó thì điều gì sẽ sai?
+- Born viết quy tắc đúng trong một dòng chú thích cuối trang. Nếu xác suất là chính biên độ chứ không phải bình phương của nó thì điều gì sẽ sai?
 - Sóng phẳng không chuẩn hoá được, vậy mà ta vẫn dùng nó. Vật lí còn dùng những thứ không thể có thật nào nữa, như mặt phẳng nghiêng không ma sát?
 - Kết quả đo bằng laser năm 2010 cách không bốn độ lệch chuẩn, vậy mà các tác giả vẫn tin quy tắc Born. Đến khi nào thì bạn bắt đầu nghi ngờ một quy tắc?
 

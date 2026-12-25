@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Mọi điều cho tới đây đều dựa trên quy tắc Born: cộng các biên độ, rồi bình phương. Làm sao ta biết số mũ là 2 chứ không phải 2,01? Khi quy tắc được tìm ra, không ai suy ra nó từ một điều đơn giản hơn. Mục này biến câu hỏi ấy thành một phép đo không cần đến lí thuyết nào về các khe.
 
-## Một dòng chú thích
+## Một dòng chú thích cuối trang
 
 Mùa hè năm 1926, Max Born tính xem electron tán xạ trên một nguyên tử như thế nào. Phương trình Schrödinger cho ông một sóng ở phía sau nguyên tử, và ông phải nói sóng ấy có nghĩa gì. Ông viết rằng biên độ của sóng cho xác suất của mỗi hướng. Trước khi bài báo được in, ông thêm một chú thích ở cuối trang: xét kĩ hơn thì xác suất tỉ lệ với bình phương của biên độ [@born1926]. Quy tắc nâng đỡ toàn bộ cơ học lượng tử đã bước vào ngành này dưới dạng một chỗ sửa trên bản in thử.
 

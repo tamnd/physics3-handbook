@@ -53,7 +53,7 @@ Dải ở giữa màn nhận phần $p = 0{,}0547$ của số electron, @ex:wfn-
 :::
 
 ::: exercise exr:wfn-how-many (Chỗ tối không tối hẳn) {level=3 kind=estimation}
-Trong một dụng cụ thật, dải ở chỗ tối đầu tiên nhận một phần $q$ của số đếm mà nó sẽ nhận nếu không có giao thoa, với $q$ nằm giữa 0 và 1. (a) Lập công thức cho số electron cần có để thấy chỗ trũng với năm độ lệch chuẩn. (b) Tính số đó với $q = 0{,}25$, 0,5 và 0,9, khi $p_0 = 0{,}0265$. (c) Nếu mỗi giây có một electron thì mỗi trường hợp mất bao lâu? (d) Bạn cũng có thể dùng ba chỗ tối còn lại giữa năm vân sáng. Nếu cả bốn chỗ tối giống nhau, cách này làm giảm số electron cần có bao nhiêu lần?
+Trong một dụng cụ thật, dải ở chỗ tối đầu tiên nhận một phần $q$ của số đếm mà nó sẽ nhận nếu không có giao thoa, với $q$ nằm giữa 0 và 1. (a) Lập công thức cho số electron cần có để thấy chỗ trũng với năm độ lệch chuẩn. (b) Tính số đó với $q = 0{,}25$; 0,5 và 0,9, khi $p_0 = 0{,}0265$. (c) Nếu mỗi giây có một electron thì mỗi trường hợp mất bao lâu? (d) Bạn cũng có thể dùng ba chỗ tối còn lại giữa năm vân sáng. Nếu cả bốn chỗ tối giống nhau, cách này làm giảm số electron cần có bao nhiêu lần?
 :::
 
 ::: exercise exr:wfn-cryo (Bức ảnh với ít electron) {level=2 kind=context}
