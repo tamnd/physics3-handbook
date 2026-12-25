@@ -1,0 +1,37 @@
+---
+title: Exercises
+---
+
+## Bisection
+
+::: exercise exr:rts-predict-check {level=1 kind=context}
+Return to your predictions at the start of the chapter. (a) How many halvings take a bracket of length $\pi$ down to $10^{-12}$? (b) A method doubles the number of correct digits at each step, starting with one. How many steps does it need for 15? (c) Can Newton's method jump between two points for ever? Give the example of @sec:rts-newton.
+:::
+
+::: exercise exr:rts-steps {level=1 kind=computation}
+(a) A root lies in $[0, 100]$, and you want it to $5 \times 10^{-5}$. How many halvings does bisection need? If each evaluation of $f$ is a simulation that runs for an hour, how long does the search take, counting the two ends? (b) A root near $10^{6}$ lies in $[0, 2 \times 10^{6}]$. Find the gap between `float64` numbers near $10^{6}$. How many halvings reach the tolerance $4\epsilon_\mathrm{m}\lvert r \rvert$ of @sec:rts-bisection? (c) Why would a tolerance of $10^{-12}$ in (b) add only a few evaluations to the run of `Bisect`? What would it then say about the answer?
+:::
+
+## Newton's method
+
+::: exercise exr:rts-reciprocal {level=2 kind=derivation}
+Early computers had no circuit for division, and some found $1/a$ by Newton's method on $f(x) = 1/x - a$. (a) Show that the Newton step is $x_{n+1} = x_n(2 - a x_n)$, which uses no division. (b) Let $r_n = 1 - a x_n$. Show that $r_{n+1} = r_n^2$ exactly. (c) For which starts $x_0$ does the method converge, if $a > 0$? (d) Take $a = 3$ and $x_0 = 0.3$. Give $r_n$ for the first four steps, and say after which step the result is right to the last bit of `float64`.
+:::
+
+::: exercise exr:rts-kepler-july {level=2 kind=computation}
+Use the orbit of Encke from `kepler.go` for 1 July 2026, the Julian date 2461222.5. (a) Find the mean anomaly in degrees and its value $M$ in radians reduced to $[-\pi, \pi]$. (b) Run Newton's method on @eq:rts-kepler-f from $E_0 = -\pi$, and give the guesses and their errors. Check the ratio $e_3/e_2^2$ against $C = f''(r)/(2f'(r))$. (c) Find the distance $r = a(1 - e\cos E)$ and the true anomaly $\nu$ from $\tan(\nu/2) = \sqrt{(1 + e)/(1 - e)}\,\tan(E/2)$. Is the comet moving towards the Sun or away from it, and how many days is it from perihelion?
+:::
+
+::: exercise exr:rts-multiple {level=2 kind=derivation}
+Let $f(x) = (x - r)^m g(x)$ with a whole number $m \ge 2$, where $g$ has a continuous derivative and $g(r) \ne 0$. The root $r$ then has the multiplicity $m$. (a) Show that the Newton step gives $e_{n+1}/e_n \to 1 - 1/m$. So the convergence is linear. (b) Show that the step $x_{n+1} = x_n - m f(x_n)/f'(x_n)$ gives $e_{n+1}/e_n \to 0$. (c) For which $m$ can bisection find the root? Test your answer on $(x - 1)^2$ and $(x - 1)^3$.
+:::
+
+## The secant method
+
+::: exercise exr:rts-orders {level=2 kind=computation}
+If $\lvert e_{n+1} \rvert = A\lvert e_n \rvert^p$, then $p$ is close to $\ln\lvert e_{n+1}/e_n \rvert / \ln\lvert e_n/e_{n-1} \rvert$. (a) Apply this to the secant errors $5.08 \times 10^{-4}$, $3.97 \times 10^{-6}$, $1.46 \times 10^{-9}$ and $4.3 \times 10^{-15}$ of @sec:rts-secant, and to the Newton errors $4.947 \times 10^{-4}$, $1.774 \times 10^{-7}$ and $2.276 \times 10^{-14}$ of @sec:rts-newton. (b) Let the derivative cost $w$ times as much as $f$. Show that Newton's order per evaluation is $2^{1/(1 + w)}$. Below which $w$ does Newton beat the secant method per evaluation?
+:::
+
+::: exercise exr:rts-beam {level=2 kind=computation}
+A ruler clamped at one end and free at the other vibrates in modes. For a ruler of length $L$, the mode $n$ has $kL = x_n$, where $x_n$ is the root $n$ of $\cos x \cosh x + 1 = 0$. The frequency grows as $x_n^2$. (a) Write a function that steps along $[0, 12]$ with the step 0.5, finds the intervals where $f$ changes sign, and calls `Safe` on each. Give the first four roots. (b) Show that for large $x$ the roots approach $(2n - 1)\pi/2$, and compare. (c) What is the ratio of the second frequency to the first? (d) A step of 2 still finds all four roots here. Why can a step that is too large miss two roots of a function, and how would you choose the step?
+:::

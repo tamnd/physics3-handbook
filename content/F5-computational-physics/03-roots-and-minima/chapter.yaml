@@ -1,0 +1,7 @@
+title: Roots and minima
+budget: 26  # the plan of docs/plan/volumes/F5.md; set to the draft pages, rounded up to even, at the last PR (#390)
+concepts: []
+figures: [f5-03-opening, f5-03-bisection, f5-03-newton, f5-03-cycle, f5-03-errors]
+sims: [rts-newton]
+data: []
+sources: [sbdb2026encke, kepler1609, brent1973, press2007, newman2013]

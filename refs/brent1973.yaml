@@ -1,0 +1,10 @@
+key: brent1973
+type: book
+authors: [Richard P. Brent]
+title: "Algorithms for Minimization without Derivatives"
+publisher: Prentice-Hall
+address: Englewood Cliffs, NJ
+year: 1973
+isbn: 0-13-022335-2
+open: false
+note: Chapter 4 gives the method that keeps a bracket, tries secant and inverse quadratic interpolation steps, and falls back on bisection, building on the method of Dekker (1969); Chapter 5 finds a minimum by the golden section with parabolic steps. F5 Chapter 3 writes a short version of the first as Safe.
