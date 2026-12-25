@@ -17,7 +17,7 @@ Trong lời nói hằng ngày, người ta hay coi công suất là sức mạnh
 :::
 
 ::: misconception mis:pwr-more-out (Máy tốt trả ra nhiều năng lượng hơn nhận vào)
-"Máy khéo léo có thể trả ra nhiều năng lượng hơn năng lượng bạn đưa vào." Bảo toàn năng lượng không cho phép điều đó (@law:cen-energy). Năng lượng có ích đi ra không bao giờ lớn hơn năng lượng đi vào, nên hiệu suất không bao giờ lớn hơn 1 (@sec:pwr-efficiency). Động cơ điện của @ex:pwr-motor nhận \qty{300}{J} và cho vật \qty{196.2}{J}. Phần \qty{103.8}{J} còn lại làm ấm động cơ và không khí. Chuỗi ở @ex:pwr-chain cần \qty{752}{J} năng lượng nhiên liệu cho cùng \qty{196.2}{J} công có ích. Đòn bẩy hay ròng rọc có thể cho ra lực lớn hơn lực bạn đặt vào, nhưng lực đó dịch chuyển trên quãng đường ngắn hơn. Công đi ra nhiều nhất chỉ bằng công đi vào.
+"Máy khéo léo có thể trả ra nhiều năng lượng hơn năng lượng bạn đưa vào." Bảo toàn năng lượng không cho phép điều đó (@law:cen-energy). Năng lượng có ích đi ra không bao giờ lớn hơn năng lượng đi vào, nên hiệu suất không bao giờ lớn hơn 1 (@sec:pwr-efficiency). Động cơ điện của @ex:pwr-motor nhận \qty{300}{J} và cho vật \qty{196.2}{J}. Phần \qty{103.8}{J} còn lại làm ấm động cơ và không khí. Chuỗi ở @ex:pwr-chain cần \qty{752}{J} năng lượng nhiên liệu cho cùng \qty{196.2}{J} công có ích. Đòn bẩy hay ròng rọc có thể cho lực ra lớn hơn lực vào, nhưng lực đó dịch chuyển trên quãng đường ngắn hơn. Công đi ra nhiều nhất chỉ bằng công đi vào.
 :::
 
 ::: misconception mis:pwr-twice-speed (Gấp đôi công suất cho gấp đôi tốc độ)
