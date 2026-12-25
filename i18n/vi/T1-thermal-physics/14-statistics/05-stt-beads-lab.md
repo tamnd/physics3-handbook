@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hạt cườm trên khay lắc"
 source: content/T1-thermal-physics/14-statistics/05-stt-beads-lab.md
-source_hash: "4947f980"
+source_hash: "2226a693"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ $$ \frac{v_\mathrm{rms}}{\bar{v}} = \frac{2}{\sqrt\pi} = 1.128 . $$ {#eq:stt-lab
 :::
 
 Tỉ số này là một phép thử nhanh. Nó không phụ thuộc vào việc bạn lắc mạnh hay nhẹ. Nếu mọi hạt có cùng một tốc độ, nó bằng 1. Với một chất khí trong không gian, nó bằng $1{,}225/1{,}128 = 1{,}085$.
+
+::: simulation sim:stt-gasbox (Từ một tốc độ tới một phân bố, trong mặt phẳng) {sim=gasbox}
+Va chạm thật có dẫn tới @eq:stt-lab-plane không? Chương trình `sims/T1/gasbox` của Chương 2 (@sim:gas-gasbox) cho 400 đĩa cứng xuất phát với cùng một tốc độ và theo dõi từng va chạm. Khác với @fig:stt-hits, ở đây không có va chạm nào được chọn bằng cách rút thăm. Tỉ số $\overline{v^4}/(\overline{v^2})^2$ cho biết các tốc độ đã tản ra tới đâu. Lúc đầu nó bằng 1, còn định luật trong mặt phẳng cho 2. Sau 2,2 va chạm tính cho mỗi đĩa, nó là 1,46, và sau khoảng chín va chạm nó đạt tới 2. Từ đó nó dao động quanh giá trị này, vì 400 đĩa vẫn còn ít. Chương trình còn gom 20 000 tốc độ từ 50 lần chụp chiếc hộp và xếp chúng vào 20 cột. Phép thử các cột với định luật cho $\chi^2 = 10{,}9$ (F2). Nếu chỉ có ngẫu nhiên thì giá trị này vào khoảng 19, nên các tốc độ phù hợp với định luật. Cờ `-n` là số đĩa, còn `-seed` chọn các hướng khác lúc đầu.
+:::
 
 ::: lab lab:stt-beads (Tốc độ của các hạt cườm bị lắc) {kind=home kit=phone}
 *Mục tiêu.* Đo tốc độ của 240 hạt cườm trên một cái khay bị lắc. So sánh phân bố của chúng với @eq:stt-lab-plane, và so tỉ số giữa tốc độ căn quân phương và tốc độ trung bình với 1,128.

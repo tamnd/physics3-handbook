@@ -1,7 +1,7 @@
 ---
 title: Các giới hạn Carnot
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/02-frg-carnot-limits.md
-source_hash: "dc9eeb56"
+source_hash: "42161484"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,10 @@ Trong mỗi \qty{11.3}{J} tới ngôi nhà, \qty{1}{J} là công và \qty{10.3}{
 
 ::: figure fig:frg-carnot-cop {fig=t1-09-carnot-cop width=0.8 interactive=frg-carnot-cop}
 Các giới hạn Carnot của @eq:sdl-fridge-limit và @eq:frg-hp-limit theo độ nâng $T_\mathrm{h} - T_\mathrm{c}$, với $T_\mathrm{h} = \qty{294.15}{K}$. Hai đường cong luôn cách nhau 1. Các chấm đánh dấu ngôi nhà của @ex:frg-winter-limit, với độ nâng \qty{26}{K}: 11,3 cho bơm nhiệt và 10,3 cho tủ lạnh.
+:::
+
+::: simulation sim:frg-cycle (Chu trình Carnot chạy ngược) {sim=cycle}
+Chương trình `sims/T1/cycle` của Chương 6 (@sim:eng-cycle) còn cho chu trình Carnot của khí lí tưởng chạy ngược. Nó giữ phía ấm ở \qty{293}{K} và đưa phía lạnh từ \qty{250}{K} lên \qty{290}{K}. Với mỗi nhiệt độ, nó cộng công và nhiệt lượng của bốn quá trình rồi làm phép chia. Khi phía lạnh ở \qty{250}{K}, mỗi jun công giúp khí nhận vào \qty{5.81}{J} nhiệt và nhả ra \qty{6.81}{J}. Ở \qty{280}{K}, hai con số là 21,5 và 22,5, còn ở \qty{290}{K} là 96,7 và 97,7. Chúng luôn hơn kém nhau 1, và khớp với @eq:sdl-fridge-limit và @eq:frg-hp-limit. Chương trình ghi chúng vào tệp `carnot.csv`.
 :::
 
 ## Độ nâng mà cỗ máy phải chịu

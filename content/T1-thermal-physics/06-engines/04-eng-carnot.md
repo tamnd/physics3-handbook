@@ -68,6 +68,10 @@ $$ \Delta T = \frac{\qty{1.94e9}{W}}{\qty{1.0e5}{kg/s} \times \qty{4186}{J/(kg.K
 *Check.* The station gives the river nearly twice its electric power as heat. Warm water holds less oxygen for the fish, so stations on small rivers use cooling towers, which give the heat to the air.
 :::
 
+::: simulation sim:eng-cycle (Four cycles, corner by corner) {sim=cycle}
+The program `sims/T1/cycle` takes the four cycles of this chapter from corner to corner. For each step it finds the work and the heat in closed form. It also checks the first law, in every step and round every cycle. It then compares each efficiency with the Carnot limit between the highest and the lowest temperature of the gas. The Otto cycle with $r = 10$ has 0.602, and its limit is 0.880, because its gas gets as hot as \qty{2500}{K}. The Diesel cycle with $r = 18$ and $\rho = 2$ has 0.632 against 0.843. The Carnot cycle of @fig:eng-carnot-pv has 0.400, its own limit. The toy of @ex:eng-toy reaches its limit of 0.146 with a perfect regenerator and only 0.0093 with none. Set the Otto cycle with the flags `-r` and `-t3`, the Diesel cycle with `-rd` and `-rho`, and the gas with `-gamma`. The program also writes the points of each cycle for a $p$-$V$ diagram.
+:::
+
 ## Carnot's book
 
 Carnot published his *Reflections on the Motive Power of Fire* in 1824, at the age of 28 [@carnot1824]. He thought of heat as a fluid, the caloric, that falls from a hot body to a cold one like water over a mill wheel. The work then depends on how far the heat falls, and not on the substance that carries it. The picture was wrong, since the heat that reaches the cold body is less than the heat that left the hot one. Yet his result survived. About twenty-five years later Kelvin and Clausius kept the cycle and the limit, and they dropped the caloric. Chapter 7 tells that story.

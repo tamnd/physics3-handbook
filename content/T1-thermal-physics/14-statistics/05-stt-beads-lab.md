@@ -19,6 +19,10 @@ $$ \frac{v_\mathrm{rms}}{\bar{v}} = \frac{2}{\sqrt\pi} = 1.128 . $$ {#eq:stt-lab
 
 This ratio is a quick test. It does not depend on how hard you shake. If all beads had one speed, it would be 1. For a gas in space it is $1.225/1.128 = 1.085$.
 
+::: simulation sim:stt-gasbox (From one speed to a spread, in a plane) {sim=gasbox}
+Does a real run of hits lead to @eq:stt-lab-plane? The program `sims/T1/gasbox` of Chapter 2 (@sim:gas-gasbox) starts 400 hard discs with one speed and follows every hit. No hit is picked by lot, unlike in @fig:stt-hits. The ratio $\overline{v^4}/(\overline{v^2})^2$ shows how far the speeds have spread. It is 1 at the start, and the law of the plane gives 2. After 2.2 hits for each disc it is 1.46, and after about nine hits it reaches 2. From then on it wanders about this value, because 400 discs are few. The program also collects 20 000 speeds from 50 pictures of the box and sorts them into 20 bars. A test of the bars against the law gives $\chi^2 = 10.9$ (F2). Chance would give about 19, so the speeds agree with the law. The number of discs is the flag `-n`, and `-seed` picks other directions at the start.
+:::
+
 ::: lab lab:stt-beads (The speeds of shaken beads) {kind=home kit=phone}
 *Goal.* Measure the speeds of 240 beads on a shaken tray. Compare their spread with @eq:stt-lab-plane, and the ratio of their root-mean-square speed to their mean speed with 1.128.
 

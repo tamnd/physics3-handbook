@@ -81,6 +81,10 @@ A model is only as good as its assumptions. Each one fails somewhere, and where 
 - *Many molecules.* In a thin gas the hits are few, and the force comes as spikes. The pressure is then a mean over time.
 - *Newton's laws.* The model also assumes, without saying so, that the molecules obey classical mechanics. They do, because they are heavy and far apart. For helium near absolute zero this fails, and quantum physics takes over (Q1).
 
+::: simulation sim:gas-gasbox (A gas of hard discs, hit by hit) {sim=gasbox}
+The program `sims/T1/gasbox` tests the first assumption. It follows 400 hard discs that fly about in a square box. Between two hits each disc runs along a straight line. So the program works out the time of the next hit, goes there at once and gives the two discs their new velocities. It needs no time step. In a plane the ideal-gas law reads $pA = N k_\mathrm{B} T$. Here $p$ is the force on each unit of length of the walls. The area $A$ is the part of the box that the centres of the discs can reach. When the discs cover 0.25 % of the box, the pushes on the walls give $pA/(N k_\mathrm{B} T) = 1.005$, so the law holds to half a percent. When they cover 5.1 %, the ratio is 1.109, and at 21 % it is 1.579. Discs that need room of their own hit the walls more often than points would. Choose the number of discs with the flag `-n`, the length of the run with `-time` and the directions at the start with `-seed`. Chapter 14 uses the same program for the speeds.
+:::
+
 Where the model holds, @eq:gas-kinetic-pressure ties the pressure to the motion of the molecules. The ideal-gas law ties the same pressure to the temperature. So the temperature must tell us something about the motion. The next section finds what.
 
 ::: check chk:gas-kinetic-pressure
