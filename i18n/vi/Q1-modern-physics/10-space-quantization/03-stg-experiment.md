@@ -21,7 +21,7 @@ $$ {#eq:stg-muz-orbit}
 Việc một thành phần của mômen động lượng, và do đó của mômen từ, chỉ nhận các giá trị rời rạc được gọi là **lượng tử hoá không gian**. Khi đó trong một gradient, lực $\mu_zG$ chỉ nhận $2l+1$ giá trị, và chùm tách thành $2l+1$ chùm riêng biệt.
 
 ::: figure fig:stg-vector-model {fig=q1-10-vector-model width=1}
-Mô hình vectơ của sự lượng tử hoá không gian. (a) Với $l = 1$, mômen động lượng có độ lớn $\sqrt{2}\,\hbar$ và ba thành phần được phép dọc theo $z$, @eq:stg-lz. (b) Với $l = 2$, nó có độ lớn $\sqrt{6}\,\hbar$ và năm thành phần. Mỗi vectơ có thể nằm ở bất kỳ đâu trên mặt nón của nó, nhưng không bao giờ nằm dọc theo trục.
+Mô hình vectơ của sự lượng tử hoá không gian. (a) Với $l = 1$, mômen động lượng có độ lớn $\sqrt{2}\,\hbar$ và ba thành phần được phép dọc theo $z$, @eq:stg-lz. (b) Với $l = 2$, nó có độ lớn $\sqrt{6}\,\hbar$ và năm thành phần. Mỗi vectơ có thể nằm ở bất kì đâu trên mặt nón của nó, nhưng không bao giờ nằm dọc theo trục.
 :::
 
 ::: law law:stg-space-quantization (Lượng tử hoá không gian) {evidence=xp:stg-1922 lean="none: an empirical law tested by measurement; quantum mechanics derives it later in Q1"}

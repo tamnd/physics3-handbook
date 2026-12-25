@@ -1,0 +1,9 @@
+# The labels of figs/Q1/q1-10-filters.py in Vietnamese.
+'(a)': '(a)'
+'(b)': '(b)'
+'(c)': '(c)'
+'100\,\%': '100\,\%'
+'0\,\%': '0\,\%'
+'50\,\%': '50\,\%'
+'25\,\%': '25\,\%'
+'Three rows of boxes joined by beams that run from left to right. Each box is labelled z or x and sends out two beams, one marked plus and one marked minus; a short thick bar blocks the beam that a filter stops. Row a: a box z passes the plus beam into a second box z, whose plus beam carries 100 percent and whose minus beam carries 0. Row b: a box z passes the plus beam into a box x, whose two beams carry 50 percent each. Row c: a box z, then a box x that passes its plus beam of 50 percent, then a box z whose two beams carry 25 percent each.': 'Ba hàng hộp nối với nhau bằng các chùm đi từ trái sang phải. Mỗi hộp ghi z hoặc x và cho ra hai chùm, một chùm đánh dấu cộng và một chùm đánh dấu trừ; một vạch ngắn và đậm chặn chùm mà bộ lọc giữ lại. Hàng a: hộp z cho chùm cộng đi vào hộp z thứ hai, chùm cộng của hộp này mang 100 phần trăm và chùm trừ mang 0. Hàng b: hộp z cho chùm cộng đi vào hộp x, hai chùm của hộp x mỗi chùm mang 50 phần trăm. Hàng c: hộp z, rồi hộp x cho qua chùm cộng 50 phần trăm, rồi hộp z có hai chùm mỗi chùm mang 25 phần trăm.'
