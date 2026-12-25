@@ -41,7 +41,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - A1 chapters 8 and 11 (vi): the terms of chapter 10 (vùng phình, nhánh xoắn ốc, độ tắt sáng, độ dư màu) in the text and the figure labels of chapter 11, part 1, and "độ tắt sáng" in the summary of chapter 8.
 - R1 chapter 1 (en, vi): the notes and the sources cite einstein1905d, the paper of 1905 on the electrodynamics of moving bodies, for the two postulates, in place of einstein1905a.
-- T1 Thermal Physics, the page budget of the front and back matter (Part of #101), from the draft build of the whole volume: 8 pages of front matter as planned, 12 pages of back matter in place of 4, and 58 pages of solutions in place of 14. The volume has 548 pages.
+- T1 Thermal Physics, the page budget (Part of #101), from the draft build of the whole volume: 8 pages of front matter as planned, 12 pages of back matter in place of 4, and 58 pages of solutions in place of 14. Chapter 3 has 36 pages in place of 34 and chapter 7 has 28 in place of 26. The volume has 552 pages.
 
 ## [0.1.23] - 2026-12-24
 
