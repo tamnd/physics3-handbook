@@ -20,7 +20,7 @@ title: Summary
 - The equilibrium temperature. A balance of the absorbed and the emitted power gives $T_\mathrm{eq} = T_\star (1 - A)^{1/4} \sqrt{R_\star/(2a)}$ (@eq:exo-teq, @fig:exo-teq). For the Earth it is $\qty{255}{K}$, and the greenhouse effect adds $\qty{33}{K}$ (@ex:exo-teq).
 - The habitable zone. Water can be liquid on the surface between about 0.99 and $\qty{1.70}{au}$ from the Sun. The zone scales as $\sqrt{L}$ (@eq:exo-hz, @ex:exo-hz, @fig:exo-hz). Two planets of TRAPPIST-1, e and f, lie in its zone at a few hundredths of an au, and g lies a little beyond (@fig:exo-hz).
 - Air in transit. The air of a planet makes it look larger at the wavelengths where its gases absorb. The signal grows with the scale height $H = k_\mathrm{B} T/(\mu m_\mathrm{u} g)$ (@eq:exo-scale-height). JWST found carbon dioxide on the hot giant WASP-39 b (@fig:exo-jwst).
-- Biosignatures. A gas made by life, as oxygen or methane, is a sign only when no other process can make it. A claim made in 2025 for K2-18 b is disputed by other teams.
+- Biosignatures. A gas made by life, such as oxygen or methane, is a sign only when no other process can make it. A claim made in 2025 for K2-18 b is disputed by other teams.
 - The lab. In a simulated record, a ball under a lamp makes dips of the predicted depth, with a slope of 0.94 against $(dH/Dh)^2$ (@fig:exo-lab-depths). The TESS light curve of HD 209458 gives $P = \qty{3.52473}{d}$, $k = 0.1219$ with limb darkening, and $R_\mathrm{p} = 1.37\,R_\mathrm{J}$ (@fig:exo-lab-fold).
 
 | Quantity | Symbol | Formula | Unit |

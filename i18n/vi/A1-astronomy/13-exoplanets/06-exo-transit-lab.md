@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một lần đi qua trên bàn và trong dữ liệu TESS"
 source: content/A1-astronomy/13-exoplanets/06-exo-transit-lab.md
-source_hash: 5bb3e383
+source_hash: 5efd8139
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Một đường cong ánh sáng có nhiễu, và không lần sụt nào hoàn h
 
 Phép khớp của `transit` cho $k = 0.1219$, $b = 0.53$, $a/R_\star = 8.70$ và $u = 0.42$. $\chi^2$ của nó là 200 với 199 bậc tự do, nên mô hình chỉ để lại nhiễu. Một đĩa sáng đều, với $u = 0$, khớp kém hơn nhiều: $\chi^2$ của nó là 1606. Đĩa tối rìa làm giữa lần sụt sâu hơn $k^2$, nên bước 4 cho $k$ cao hơn 4 phần trăm. @fig:exo-lab-fold cho thấy đường cong đã gập, phép khớp và các phần dư.
 
-Một phép khớp cẩn thận nhiều đường cong ánh sáng của @torres2008 cho $k = 0.12086$, $b = 0.507$ và $a/R_\star = 8.76$. $k$ tìm được ở đây lớn hơn 0,9 phần trăm, $b$ lớn hơn 0,03, và $a/R_\star$ nhỏ hơn 0,6 phần trăm. Sai số 0,0002 của $k$ có được khi khớp lại $b$, $a/R_\star$ và $u$ ở mỗi giá trị $k$. Vậy khoảng chênh gấp sáu lần sai số ấy. Hai phép khớp nữa của `transit` cho thấy nó đến từ đâu. Khi giữ $b$ và $a/R_\star$ ở các giá trị của Torres, luật tuyến tính cho $k = 0.1209$, nhưng $\chi^2$ của nó tăng thêm 103. Một luật bậc hai, $1 - u_1 (1 - \cos\theta) - u_2 (1 - \cos\theta)^2$, khớp tốt hơn một chút, với $k = 0.1214$. Khi giữ các giá trị của Torres, nó cho $k = 0.1204$, và $\chi^2$ của nó chỉ tăng 8,5. Vậy luật tối rìa làm $k$ dịch đi nhiều hơn nhiễu, và một dải dữ liệu không tự xác định được $b$ và $a/R_\star$.
+Một phép khớp cẩn thận nhiều đường cong ánh sáng của @torres2008 cho $k = 0.12086$, $b = 0.507$ và $a/R_\star = 8.76$. $k$ tìm được ở đây lớn hơn 0,9 phần trăm, $b$ lớn hơn 0,03, và $a/R_\star$ nhỏ hơn 0,6 phần trăm. Sai số 0,0002 của $k$ có được khi khớp lại $b$, $a/R_\star$ và $u$ ở mỗi giá trị $k$. Vậy khoảng chênh gấp chừng sáu lần sai số ấy. Hai phép khớp nữa của `transit` cho thấy nó đến từ đâu. Khi giữ $b$ và $a/R_\star$ ở các giá trị của Torres, luật tuyến tính cho $k = 0.1209$, nhưng $\chi^2$ của nó tăng thêm 103. Một luật bậc hai, $1 - u_1 (1 - \cos\theta) - u_2 (1 - \cos\theta)^2$, khớp tốt hơn một chút, với $k = 0.1214$. Khi giữ các giá trị của Torres, nó cho $k = 0.1204$, và $\chi^2$ của nó chỉ tăng 8,5. Vậy luật tối rìa làm $k$ dịch đi nhiều hơn nhiễu, và một dải dữ liệu không tự xác định được $b$ và $a/R_\star$.
 
 Bán kính của hành tinh là
 $$ R_\mathrm{p} = k R_\star = 0.1219 \times 1.155 \times \qty{6.957e8}{m} = \qty{9.80e7}{m} , $$

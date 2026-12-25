@@ -22,7 +22,7 @@ The radius of each planet found by its transit against its period, on logarithmi
 
 In the top left of @fig:exo-census-mass lies a crowd of hot Jupiters, with masses near that of Jupiter and periods of a few days. Of the 43 planets found by the wobble before 2001, 10 have periods shorter than 10 days. Are such planets common, then? No. A careful count around nearby stars like the Sun finds a hot Jupiter around only about 1 percent of them [@wright2012]. They were found first because every bias favours them.
 
-Compare a hot Jupiter with Jupiter itself, for the wobble. Its period of a few days takes only a few nights to cover, while Jupiter's takes 12 years. By @eq:exo-k its semi-amplitude is larger by the cube root of the ratio of the periods. For the mass of Jupiter and a period of 4 days, that gives $\qty{128}{m/s}$ instead of $\qty{12.5}{m/s}$. For the transit, its chance is 1 in 10 instead of 1 in 1100, and it transits every few days. A survey of a few months can catch ten of its transits, and none of Jupiter's.
+Compare a hot Jupiter with Jupiter itself, for the wobble. Its period of a few days takes only a few nights to cover, while Jupiter's takes 12 years. By @eq:exo-k its semi-amplitude is larger by the cube root of the ratio of the periods. For the mass of Jupiter and a period of 4 days, that gives $\qty{128}{m/s}$ instead of $\qty{12.5}{m/s}$. For the transit, its chance is 1 in 11 instead of 1 in 1100, and it transits every few days. A survey of a few months can catch ten of its transits, and none of Jupiter's.
 
 ## The radius valley
 

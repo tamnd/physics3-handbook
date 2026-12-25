@@ -1,7 +1,7 @@
 ---
 title: Cuộc điều tra
 source: content/A1-astronomy/13-exoplanets/04-exo-census.md
-source_hash: f4a08e84
+source_hash: bdf90100
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bán kính của mỗi hành tinh tìm ra nhờ lần đi qua theo chu kì của
 
 Ở góc trên bên trái của @fig:exo-census-mass có một đám Sao Mộc nóng, với khối lượng gần bằng Sao Mộc và chu kì vài ngày. Trong 43 hành tinh tìm ra nhờ sự lắc lư trước năm 2001, có 10 hành tinh có chu kì ngắn hơn 10 ngày. Vậy những hành tinh như thế có phổ biến không? Không. Một cuộc đếm cẩn thận quanh các ngôi sao gần giống Mặt Trời chỉ thấy một Sao Mộc nóng ở khoảng 1 phần trăm số sao [@wright2012]. Chúng được tìm ra trước vì mọi thiên lệch đều ưu ái chúng.
 
-Hãy so sánh một Sao Mộc nóng với chính Sao Mộc, về sự lắc lư. Chu kì vài ngày của nó chỉ cần vài đêm để quan sát hết, còn chu kì của Sao Mộc dài 12 năm. Theo @eq:exo-k, bán biên độ của nó lớn hơn theo căn bậc ba của tỉ số các chu kì. Với khối lượng của Sao Mộc và chu kì 4 ngày, công thức cho $\qty{128}{m/s}$ thay vì $\qty{12.5}{m/s}$. Về lần đi qua, xác suất của nó là 1 trên 10 thay vì 1 trên 1100, và nó đi qua cứ vài ngày một lần. Một cuộc khảo sát vài tháng có thể bắt được mười lần đi qua của nó, mà không bắt được lần nào của Sao Mộc.
+Hãy so sánh một Sao Mộc nóng với chính Sao Mộc, về sự lắc lư. Chu kì vài ngày của nó chỉ cần vài đêm để quan sát hết, còn chu kì của Sao Mộc dài 12 năm. Theo @eq:exo-k, bán biên độ của nó lớn hơn theo căn bậc ba của tỉ số các chu kì. Với khối lượng của Sao Mộc và chu kì 4 ngày, công thức cho $\qty{128}{m/s}$ thay vì $\qty{12.5}{m/s}$. Về lần đi qua, xác suất của nó là 1 trên 11 thay vì 1 trên 1100, và nó đi qua cứ vài ngày một lần. Một cuộc khảo sát vài tháng có thể bắt được mười lần đi qua của nó, mà không bắt được lần nào của Sao Mộc.
 
 ## Thung lũng bán kính
 

@@ -1,7 +1,7 @@
 ---
 title: Có thể có sự sống không?
 source: content/A1-astronomy/13-exoplanets/05-exo-habitable.md
-source_hash: d4184dd4
+source_hash: 0a99cfa7
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Nhiệt độ cân bằng theo khoảng cách đến Mặt Trời, với các su
 
 ## Vùng ở được
 
-Một hành tinh phải ở cách ngôi sao bao xa để nước còn lỏng trên bề mặt? **Vùng ở được** là khoảng các khoảng cách mà ở đó một hành tinh đá, có không khí giống Trái Đất, có thể giữ nước lỏng trên bề mặt. Quá gần thì các đại dương sôi cạn. Hơi nước giữ thêm nhiệt, làm sôi thêm nước, cho đến khi mất hết đại dương. Quá xa thì ngay cả một lớp không khí cacbon điôxit dày cũng không giữ được nước khỏi đóng băng. Các mô hình không khí của những hành tinh như thế đặt các biên của vùng với Mặt Trời ở $\qty{0.99}{au}$ và $\qty{1.70}{au}$ [@kopparapu2013]. Trái Đất nằm hơi vào trong biên trong.
+Một hành tinh phải ở cách ngôi sao bao xa để nước còn lỏng trên bề mặt? **Vùng ở được** là khoảng các khoảng cách mà ở đó một hành tinh đá, có không khí giống Trái Đất, có thể giữ nước lỏng trên bề mặt. Quá gần thì các đại dương sôi cạn. Hơi nước giữ thêm nhiệt, làm sôi thêm nước, cho đến khi mất hết đại dương. Quá xa thì ngay cả một lớp không khí cacbon điôxit dày cũng không giữ được nước khỏi đóng băng. Các mô hình không khí của những hành tinh như thế đặt các biên của vùng với Mặt Trời ở $\qty{0.99}{au}$ và $\qty{1.70}{au}$ [@kopparapu2013]. Trái Đất nằm trong vùng, ngay phía ngoài biên trong của nó.
 
 Các biên được định bởi thông lượng ánh sáng sao. Một ngôi sao độ trưng $L$ cho ở khoảng cách $d$ cùng thông lượng như Mặt Trời cho ở $d_\odot$ nếu $L/d^2 = L_\odot/d_\odot^2$. Vậy vùng co giãn theo
 $$ d = d_\odot \sqrt{\frac{L}{L_\odot}} . $$ {#eq:exo-hz}

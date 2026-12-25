@@ -27,7 +27,7 @@ The equilibrium temperature against the distance from the Sun, for the albedos 0
 
 ## The habitable zone
 
-How far from a star must a planet be for water to stay liquid on its surface? The **habitable zone** is the range of distances where a planet of rock, with air like the Earth's, could keep liquid water on its surface. Too close, and the oceans boil away. The water vapour traps more heat, which boils more water, until the oceans are lost. Too far, and even a thick air of carbon dioxide cannot keep the water from freezing. Models of the air of such planets put the edges for the Sun at $\qty{0.99}{au}$ and $\qty{1.70}{au}$ [@kopparapu2013]. The Earth lies a little inside the inner edge.
+How far from a star must a planet be for water to stay liquid on its surface? The **habitable zone** is the range of distances where a planet of rock, with air like the Earth's, could keep liquid water on its surface. Too close, and the oceans boil away. The water vapour traps more heat, which boils more water, until the oceans are lost. Too far, and even a thick air of carbon dioxide cannot keep the water from freezing. Models of the air of such planets put the edges for the Sun at $\qty{0.99}{au}$ and $\qty{1.70}{au}$ [@kopparapu2013]. The Earth lies inside the zone, just beyond its inner edge.
 
 The edges are set by the flux of starlight. A star of luminosity $L$ gives the same flux at the distance $d$ as the Sun at $d_\odot$ if $L/d^2 = L_\odot/d_\odot^2$. So the zone scales as
 $$ d = d_\odot \sqrt{\frac{L}{L_\odot}} . $$ {#eq:exo-hz}
@@ -51,7 +51,7 @@ By @eq:exo-hz, the habitable zone of TRAPPIST-1 runs from $\qty{0.023}{au}$ to $
 The habitable zone of the Sun (top) and of TRAPPIST-1 (bottom), with the orbits of the planets. The bottom panel is magnified 30 times. In the moving figure you set the luminosity of the star, and the zone moves by @eq:exo-hz.
 :::
 
-Being in the zone does not make a planet a home. A red dwarf flares often, when young, and its flares can strip the air from close planets. Planets this close are probably locked by tides, with one side always facing the star. Whether the planets of TRAPPIST-1 keep any air is one of the first questions put to JWST. It found that b and c, the two closest, have no thick air of carbon dioxide [@greene2023; @zieba2023].
+Being in the zone does not make a planet a home. A young red dwarf flares often, and its flares can strip the air from close planets. Planets this close are probably locked by tides, with one side always facing the star. Whether the planets of TRAPPIST-1 keep any air is one of the first questions put to JWST. It found that b and c, the two closest, have no thick air of carbon dioxide [@greene2023; @zieba2023].
 
 ## Air seen in transit
 
