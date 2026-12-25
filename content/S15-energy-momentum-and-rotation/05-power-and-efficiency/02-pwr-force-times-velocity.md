@@ -14,9 +14,9 @@ So the power of a force along the motion is
 $$ P = F v . $$ {#eq:pwr-fv}
 When the speed changes, $v$ is the speed at one moment, and $P$ is the power at that moment. When the force makes an angle $\theta$ with the velocity, only the part along the motion does work, as in @eq:wrk-angle:
 $$ P = F v \cos\theta . $$ {#eq:pwr-angle}
-A force at right angles to the motion has no power, as the normal force on a car on a level road.
+A force at right angles to the motion has no power, for example the normal force on a car on a level road.
 
-For an engine that gives a fixed power, @eq:pwr-fv says that the forward push is $F = P / v$. At a low speed the same power gives a large push. A low gear lets the engine give its full power while the wheels turn slowly. So a car climbs a steep hill in a low gear.
+For an engine that gives a fixed power, @eq:pwr-fv says that the forward push is $F = P / v$. At a low speed the same power gives a large push. Why does a driver change to a low gear on a steep hill? A low gear lets the engine give its full power while the wheels turn slowly. The car then gets a large push at a low speed.
 
 ::: example ex:pwr-force (The push on a car)
 The drive of a car gives a power of \qty{50}{kW} to the road while the car speeds up through \qty{25}{m/s}, @fig:pwr-force. Find the forward push of the road on the car. Compare it with the drag at that speed, with $b = \qty{0.40}{kg/m}$ as in @ex:drg-car.
@@ -44,7 +44,7 @@ The car of @ex:pwr-force with only the forces along the road, drawn to scale. Th
 
 On a level road a car speeds up until the drag grows to equal the forward push. Then it moves at its top speed. Leave out the rolling resistance, and let $P$ be the power that reaches the wheels. At the top speed $F = F_D = b v^2$, @eq:drg-quadratic, so @eq:pwr-fv gives
 $$ P = b v^3 , \qquad v = \left( \frac{P}{b} \right)^{1/3} . $$ {#eq:pwr-topspeed}
-The top speed grows only as the cube root of the power, @fig:pwr-topspeed. In the moving version of the figure you set the power, and the top speed follows.
+How fast does the top speed grow with the power? It grows only as the cube root of the power, @fig:pwr-topspeed. In the moving version of the figure you set the power, and the top speed follows.
 
 ::: figure fig:pwr-topspeed {fig=s15-05-topspeed width=1 interactive=pwr-topspeed}
 (a) A car at its top speed on a level road: the forward push and the drag balance. (b) The power needed for each top speed, for the car of @ex:pwr-topspeed. Follow the curve: twice the power moves the top speed only a little to the right.
@@ -82,7 +82,7 @@ At that moment the centre engine stopped. The four outer engines gave \qty{26.9}
 The power of the thrust of the first stage of the Saturn V at the events in the flight report. Only the dots are data; the dashed lines mark the moments when engines stopped.
 :::
 
-@fig:pwr-saturn shows these values. The report gives the speed only at these events, so the figure has dots and no curve. Two cautions apply. The thrust grows as the air thins, so the true power high up was a little larger. The report also measures the speed from the centre of the Earth, which turns. From the ground the speed is less, and so is the power: the power of a force depends on where you measure the speed from.
+@fig:pwr-saturn shows these values. The report gives the speed only at these events, so the figure has dots and no curve. How close are these values to the true power? Two cautions apply. The thrust grows as the air thins, so the true power high up was a little larger. The report also measures the speed from the centre of the Earth, which turns. From the ground the speed is less, and so is the power: the power of a force depends on where you measure the speed from.
 
 Later chapters use the same idea for a turning shaft. The volume on electric circuits uses it for an electric current. Chapter 6 of M1 treats power at university level.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.13pt" height="134.09pt" viewBox="0 0 364.13 134.09">
 <!-- figure s15-05-topspeed from figs/S15/s15-05-topspeed.py, function topspeed; fig:pwr-topspeed -->
-<metadata id="m3-figure">{"name": "s15-05-topspeed", "source": "figs/S15/s15-05-topspeed.py", "function": "topspeed", "labels": ["fig:pwr-topspeed"], "sha256": "d1fa697290e91f62f6ddd6087c1f69f5a119323089e25b69db755d15791adb60", "alt": "Two panels. (a) A car on a level road facing right, with an open arrow v above it. A forward arrow F from the bottom of the car and a backward arrow F_D from its front have the same length, and a label reads P = F v. (b) A graph of the power P in kilowatts, from 0 to 150, against the top speed v in metres per second, from 0 to 70. A curve P = b v cubed rises slowly and then steeply. A dot at 50 kW and 50 m/s and a dot at 100 kW and 63 m/s have dashed lines down to the speed axis and across to the power axis."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-topspeed", "source": "figs/S15/s15-05-topspeed.py", "function": "topspeed", "labels": ["fig:pwr-topspeed"], "sha256": "2383c7ab8794ccc818121d3dd8809dfafc7409a1c6809badcc96507947012798", "alt": "Two panels. (a) A car on a level road facing right, with an open arrow v above it. A forward arrow F from the bottom of the car and a backward arrow F_D from its front have the same length, and a label reads P = F v. (b) A graph of the power P in kilowatts, from 0 to 150, against the top speed v in metres per second, from 0 to 70. A curve P = b v cubed rises slowly and then steeply. A dot at 50 kW and 50 m/s and a dot at 100 kW and 63 m/s have dashed lines down to the speed axis and across to the power axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -348,53 +348,53 @@
 <use xlink:href="#glyph-1-1" x="343.659" y="25.257"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="219.067" y="74.28"/>
-<use xlink:href="#glyph-0-9" x="223.209" y="74.28"/>
+<use xlink:href="#glyph-0-8" x="220.954" y="66.338"/>
+<use xlink:href="#glyph-0-9" x="225.095" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="228.834" y="74.28"/>
-<use xlink:href="#glyph-2-12" x="233.394" y="74.28"/>
+<use xlink:href="#glyph-2-11" x="230.721" y="66.338"/>
+<use xlink:href="#glyph-2-12" x="235.281" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="241.864" y="74.28"/>
+<use xlink:href="#glyph-0-10" x="243.75" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="247.528" y="74.28"/>
-<use xlink:href="#glyph-0-9" x="251.669" y="74.28"/>
+<use xlink:href="#glyph-0-8" x="249.414" y="66.338"/>
+<use xlink:href="#glyph-0-9" x="253.556" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="257.301" y="74.28"/>
+<use xlink:href="#glyph-2-10" x="259.187" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="264.337" y="74.28"/>
+<use xlink:href="#glyph-0-5" x="266.223" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="269.012" y="74.28"/>
+<use xlink:href="#glyph-2-8" x="270.899" y="66.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="239.506" y="47.166"/>
-<use xlink:href="#glyph-0-9" x="243.647" y="47.166"/>
-<use xlink:href="#glyph-0-9" x="247.789" y="47.166"/>
+<use xlink:href="#glyph-0-11" x="241.364" y="39.195"/>
+<use xlink:href="#glyph-0-9" x="245.505" y="39.195"/>
+<use xlink:href="#glyph-0-9" x="249.647" y="39.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="253.414" y="47.166"/>
-<use xlink:href="#glyph-2-12" x="257.974" y="47.166"/>
+<use xlink:href="#glyph-2-11" x="255.272" y="39.195"/>
+<use xlink:href="#glyph-2-12" x="259.832" y="39.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="266.444" y="47.166"/>
+<use xlink:href="#glyph-0-10" x="268.302" y="39.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="272.108" y="47.166"/>
-<use xlink:href="#glyph-0-13" x="276.249" y="47.166"/>
+<use xlink:href="#glyph-0-12" x="273.966" y="39.195"/>
+<use xlink:href="#glyph-0-13" x="278.107" y="39.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="281.881" y="47.166"/>
+<use xlink:href="#glyph-2-10" x="283.739" y="39.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="288.917" y="47.166"/>
+<use xlink:href="#glyph-0-5" x="290.775" y="39.195"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="293.592" y="47.166"/>
+<use xlink:href="#glyph-2-8" x="295.45" y="39.195"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="218.933" y="125.827"/>

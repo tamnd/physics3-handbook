@@ -42,4 +42,4 @@ def topspeed(a, b):
         q = p / 1000
         b.path([f(v, 0), f(v, q), f(0, q)], color="muted", width=style.CONSTR, dash="dashed")
         f.point(v, q, color="ink", r=2.0)
-        b.label(f(v, q), lab, pos="left", gap=4)
+        b.label(f(v, q), lab, pos="above left", gap=3)

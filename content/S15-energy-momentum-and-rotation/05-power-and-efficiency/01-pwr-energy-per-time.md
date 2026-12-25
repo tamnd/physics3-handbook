@@ -40,7 +40,7 @@ Check: if she walks up in \qty{10}{s}, the energy is the same and $P = \qty{1765
 The pupil of @ex:pwr-stairs runs up the stairs. Only the height counts for the work against gravity, not the length of the flight.
 :::
 
-The power of a person on the stairs leaves out the energy that the muscles turn into thermal energy. In the lab of this chapter you measure your own power in this way.
+The power of a person on the stairs leaves out the energy that the muscles turn into thermal energy. How large is your own power on the stairs? In the lab of this chapter you measure it in this way.
 
 An older unit, the horsepower (hp), is still used for car engines: $\qty{1}{hp} \approx \qty{746}{W}$ [@urone2022, Section 7.7]. The engine of the opening gives $\qty{110000}{W} / \qty{746}{W} \approx 147$ horsepower.
 
@@ -48,7 +48,7 @@ An older unit, the horsepower (hp), is still used for car engines: $\qty{1}{hp} 
 
 An electricity bill does not count energy in joules, because a joule is a small amount. It counts in the **kilowatt hour** (kW h), the energy that a power of \qty{1}{kW} transfers in one hour [@urone2022, Section 7.7]:
 $$ \qty{1}{kW h} = \qty{1000}{W} \times \qty{3600}{s} = \qty{3.6e6}{J} = \qty{3.6}{MJ} . $$ {#eq:pwr-kwh}
-Keep the two units apart. The kilowatt measures power, a rate. The kilowatt hour measures energy, an amount. The label on a kettle gives its power, and the meter in the house counts the energy, @fig:pwr-kettle.
+Is the kilowatt hour a unit of power, then? No. The kilowatt measures power, a rate. The kilowatt hour measures energy, an amount. The label on a kettle gives its power, and the meter in the house counts the energy, @fig:pwr-kettle.
 
 ::: example ex:pwr-kettle (The cost of boiling a kettle)
 A kettle of \qty{2.0}{kW} runs for \qty{3.0}{min}. Find the energy that it takes, in kilowatt hours and in joules, and its cost at a price of 20 cents for each kilowatt hour. The price is an example, not a real tariff.
@@ -103,7 +103,7 @@ Check: the result agrees with the estimate, and it is about four times the power
 The kinetic energy of Bolt at the middle of each 10 m of the final, from the split times and a mass of \qty{94}{kg}. The error bars come from the uncertainty of the split times. The slope of the dashed line is the mean power of @ex:pwr-bolt. Find where the energy stops growing.
 :::
 
-@fig:pwr-bolt shows $K$ for every 10 m. The kinetic energy grows fastest in the first two seconds. After about \qty{5}{s} it hardly changes, so the power into kinetic energy is near zero. His legs still work hard, but now against drag and in the swing of the legs.
+@fig:pwr-bolt shows $K$ for every 10 m. The kinetic energy grows fastest in the first two seconds. After about \qty{5}{s} it hardly changes, so the power into kinetic energy is near zero. Where does the work of his legs go then? It goes into the work against drag and into the swing of the legs.
 
 ::: check chk:pwr-energy-per-time
 1. A motor does \qty{6000}{J} of work in \qty{20}{s}. Find its mean power.
