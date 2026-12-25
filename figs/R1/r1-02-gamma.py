@@ -5,8 +5,9 @@
 (b) gamma - 1 against beta on log scales, from 1e-8 to 1 (gamma_m1 of _r1_02, which keeps its digits at small beta),
 with the bodies of the table: a car at 30 m/s, an airliner at 250 m/s, a GPS satellite at 3.87 km/s and a muon at
 0.998c. The dashed black line is beta^2/2 (eq:pst-gamma-small), drawn on top of the curve up to beta = 1; it is within
-one percent of the curve below beta = 0.1 and leaves it near beta = 1. The car is labelled above left, clear of the
-x axis.
+one percent of the curve below beta = 0.1 and leaves it near beta = 1. The car, the airliner and GPS are labelled
+below right of their dots; the vertical axis starts at 10^-17,
+one unit below its lowest tick, so that the label of the car clears the x axis.
 """
 
 import math
@@ -43,7 +44,7 @@ def gamma_plot(a, b):
         f.point(x, gamma(x), color="accent", r=2.2)
         a.label(f(x, gamma(x)), s, pos="above left" if x < 0.95 else "left", gap=3)
     a.caption = "the Lorentz factor"
-    g = ph.Frame(b, (-8, 0), (-16, 2), box=(0, 0, 2.2, 1.8))
+    g = ph.Frame(b, (-8, 0), (-17, 2), box=(0, 0, 2.2, 1.8))
     g.axes(r"\beta", r"\gamma - 1", "", "", xticks=[-8, -6, -4, -2, 0],
            xticklabels=[r"10^{-8}", r"10^{-6}", r"10^{-4}", r"10^{-2}", "1"],
            yticks=[-16, -12, -8, -4, 0], yticklabels=[r"10^{-16}", r"10^{-12}", r"10^{-8}", r"10^{-4}", "1"])
@@ -53,5 +54,5 @@ def gamma_plot(a, b):
     for name, beta in BODIES:
         x, y = math.log10(beta), math.log10(gamma_m1(beta))
         g.point(x, y, color="accent", r=2.2)
-        b.text(g(x, y), name, pos={"muon": "left", "car": "above left"}.get(name, "below right"), gap=4)
+        b.text(g(x, y), name, pos="left" if name == "muon" else "below right", gap=4)
     b.caption = "its excess over 1"
