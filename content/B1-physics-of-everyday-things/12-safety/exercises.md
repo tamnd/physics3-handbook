@@ -19,13 +19,13 @@ The Highway Code of Great Britain asks drivers on fast roads to stay at least tw
 :::
 
 ::: exercise exr:saf-skid (Skid marks) {level=2 kind=context}
-After a crash the police find skid marks $\qty{18}{m}$ long, made while the wheels were locked. (a) On a dry road, how fast was the car going when the skid began, if it stopped at the end of the marks? Give the speed in kilometres per hour. (b) The same marks on a wet road: what speed do they give? (c) On the dry road the car did not stop at the end of the marks but hit a post at $\qty{20}{km/h}$. How fast was it going when the skid began? (d) Why does a skid mark give the least speed the car could have had, and not the speed itself?
+After a crash the police find skid marks $\qty{18}{m}$ long, made while the wheels were locked. Take $\mu = 0.75$ for a locked wheel on a dry road and $\mu = 0.5$ on a wet road. (a) On a dry road, how fast was the car going when the skid began, if it stopped at the end of the marks? Give the speed in kilometres per hour. (b) The same marks on a wet road: what speed do they give? (c) On the dry road the car did not stop at the end of the marks but hit a post at $\qty{20}{km/h}$. How fast was it going when the skid began? (d) Why does a skid mark give the least speed the car could have had, and not the speed itself?
 :::
 
 ## Crumple zones
 
 ::: exercise exr:saf-triangle (A triangular pulse) {level=3 kind=computation}
-A model of a crash pulse is a triangle (@fig:saf-exr-pulse). The deceleration of the cabin rises at a steady rate from zero at contact to 40 $g$ at $\qty{50}{ms}$, and falls at a steady rate to zero at $\qty{80}{ms}$, when the cabin stops. (a) Find the speed of the car before the crash from the area of the triangle, in kilometres per hour. (b) Find the mean deceleration over the time, and the largest force on a belted occupant of $\qty{75}{kg}$ who moves with the cabin. (c) Find the speed at $\qty{50}{ms}$, and the distance that the cabin moves in the crash. Hint: the distance is the area under the curve of the speed.
+A model of a crash pulse is a triangle (@fig:saf-exr-pulse). The deceleration of the cabin rises at a steady rate from zero at contact to 40 $g$ at $\qty{50}{ms}$. It then falls at a steady rate to zero at $\qty{80}{ms}$, when the cabin stops. (a) Find the speed of the car before the crash from the area of the triangle, in kilometres per hour. (b) Find the mean deceleration over the time, and the largest force on a belted occupant of $\qty{75}{kg}$ who moves with the cabin. (c) Find the speed at $\qty{50}{ms}$, and the distance that the cabin moves in the crash. Hint: the distance is the area under the curve of the speed.
 :::
 
 ::: figure fig:saf-exr-pulse {fig=b1-12-exr-pulse width=0.8}
@@ -37,7 +37,7 @@ In a crash, the head of an occupant, of mass $\qty{5.0}{kg}$, moves forward at $
 :::
 
 ::: exercise exr:saf-head-on (A small car and a large one) {level=3 kind=computation}
-A car of $\qty{1200}{kg}$ and a car of $\qty{2400}{kg}$ meet head on, each at $\qty{50}{km/h}$, and move off together. (a) Use the conservation of momentum to find their common velocity just after the crash. (b) Find the change of speed of each car, in kilometres per hour. (c) How much kinetic energy is lost, and what fraction of the energy before the crash is that? (d) Both cars take about the same time to stop. Compare the mean deceleration of the occupants in the two cars, and say which car you would rather be in.
+A car of $\qty{1200}{kg}$ and a car of $\qty{2400}{kg}$ meet head on, each at $\qty{50}{km/h}$, and move off together. (a) Use the conservation of momentum to find their common velocity after the crash. (b) Find the change of speed of each car, in kilometres per hour. (c) How much kinetic energy is lost, and what fraction of the energy before the crash is that? (d) Both cars take about the same time to stop. Compare the mean deceleration of the occupants in the two cars, and say which car you would rather be in.
 :::
 
 ::: exercise exr:saf-spring-time (The time of a spring front) {level=2 kind=derivation}
@@ -55,7 +55,7 @@ A cyclist falls sideways and the head drops $\qty{1.06}{m}$ onto a kerb. Take th
 :::
 
 ::: figure fig:saf-exr-helmet {fig=b1-12-exr-helmet width=0.8}
-A model of a liner in a drop test, for @exr:saf-helmet-curve: the force against the crush as the liner crushes (upper line) and as the headform bounces back (lower line). The shaded area between the lines is the energy that the liner keeps.
+A model of a liner in a drop test, for @exr:saf-helmet-curve. The lines give the force against the crush as the liner crushes (upper line) and as the headform bounces back (lower line). The shaded area between the lines is the energy that the liner keeps.
 :::
 
 ::: exercise exr:saf-hic-plateau (A long, even pulse) {level=2 kind=computation}
@@ -63,5 +63,5 @@ A head has a constant acceleration of 60 $g$ for $\qty{20}{ms}$. (a) The HIC15 u
 :::
 
 ::: exercise exr:saf-liner-scaling (How the HIC grows with speed) {level=3 kind=derivation}
-A liner acts as a spring of stiffness $k$ on a head of mass $m$ that hits at speed $v$. The acceleration of the head is then half a sine wave. (a) Use the results of @der:saf-spring-front to show that the peak acceleration is $v\sqrt{k/m}$ and the time is $\frac{\pi}{2}\sqrt{m/k}$. (b) For a half-sine shorter than about $\qty{20}{ms}$, the HIC is a fixed fraction of $t\,a_\mathrm{max}^{2.5}$. Show that the HIC grows as $k^{0.75} v^{2.5}$. (c) By what factor does the HIC grow when the head hits $10\,\%$ faster? (d) To keep the HIC the same at the higher speed, by what factor must the stiffness change, and by what factor does the crush then grow?
+A liner acts as a spring of stiffness $k$ on a head of mass $m$ that hits at speed $v$. The acceleration of the head is then half a sine wave. (a) Use the results of @der:saf-spring-front to show that the peak acceleration is $v\sqrt{k/m}$ and the time of the stop is $t_\mathrm{s} = \frac{\pi}{2}\sqrt{m/k}$. The whole half-sine pulse, with the bounce, lasts $2t_\mathrm{s}$. (b) For a pulse shorter than about $\qty{20}{ms}$, the HIC is a fixed fraction of $t_\mathrm{s}\,a_\mathrm{max}^{2.5}$. Show that the HIC grows as $k^{0.75} v^{2.5}$. (c) By what factor does the HIC grow when the head hits $10\,\%$ faster? (d) To keep the HIC the same at the higher speed, by what factor must the stiffness change, and by what factor does the crush then grow?
 :::

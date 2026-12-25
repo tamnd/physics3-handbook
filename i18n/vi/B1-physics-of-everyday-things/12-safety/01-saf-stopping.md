@@ -1,7 +1,7 @@
 ---
 title: Quãng đường dừng
 source: content/B1-physics-of-everyday-things/12-safety/01-saf-stopping.md
-source_hash: "a21b5da9"
+source_hash: "5d32c20b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,22 +20,22 @@ Hai phần của quãng đường dừng tăng theo hai cách khác nhau. Quãng
 
 ## Thời gian phản ứng
 
-Một người bạn thả rơi cây thước giữa hai ngón tay bạn mà không báo trước, và bạn bắt được nó sau khi nó rơi $\qty{20}{cm}$. Một vật rơi không vận tốc đầu qua độ cao $h$ mất thời gian $\sqrt{2h/g}$, nên thời gian phản ứng của bạn là $\qty{0.20}{s}$ (M1, @exr:ruler-drop). Ta có thể đặt $t_\mathrm{r} = \qty{0.2}{s}$ vào @eq:saf-stopping không? Không. Trong phép thử với cây thước, bạn biết điều gì sẽ xảy ra và phải làm gì, và các ngón tay đã ở sẵn chỗ. Trên đường, trước hết bạn phải nhận ra có điều gì không ổn, rồi thấy đó là gì, rồi quyết định phanh, và rồi chuyển chân từ bàn đạp này sang bàn đạp kia.
+Một người bạn thả rơi cây thước giữa hai ngón tay bạn mà không báo trước, và bạn bắt được nó sau khi nó rơi $\qty{20}{cm}$. Một vật rơi không vận tốc đầu qua độ cao $h$ mất thời gian $\sqrt{2h/g}$, nên thời gian phản ứng của bạn là $\qty{0.20}{s}$ (M1, @exr:ruler-drop). Ta có thể đặt $t_\mathrm{r} = \qty{0.2}{s}$ vào @eq:saf-stopping không? Không. Trong phép thử với cây thước, bạn biết điều gì sẽ xảy ra và phải làm gì, và các ngón tay đã ở sẵn chỗ. Trên đường, trước hết bạn phải nhận ra có điều gì không ổn và thấy đó là gì. Sau đó bạn mới quyết định phanh và chuyển chân từ bàn đạp này sang bàn đạp kia.
 
 Các nghiên cứu về người lái xe đo thời gian từ lúc nguy hiểm xuất hiện tới lúc chân chạm phanh. Marc Green đã tổng hợp các nghiên cứu đó vào năm 2000 [@green2000]. Người lái hoàn toàn chờ sẵn tín hiệu, như trong một phép thử trên đường đua, phanh sau 0,70 tới $\qty{0.75}{s}$. Một tín hiệu không được chờ trước nhưng hay gặp, như đèn phanh của xe phía trước, cho khoảng $\qty{1.25}{s}$. Một tình huống bất ngờ thật sự, như một đứa trẻ chạy ra từ sau chiếc xe tải đỗ bên đường, cho khoảng $\qty{1.5}{s}$. Việc chờ sẵn hay không làm thời gian thay đổi khoảng hai lần. @fig:saf-reaction so sánh các thời gian này với phép thử cây thước, và cho quãng đường mà một chiếc xe chạy $\qty{50}{km/h}$ đi được trước khi phanh bắt đầu tác dụng.
 
 ::: figure fig:saf-reaction {fig=b1-12-reaction width=0.9}
-Các thời gian phản ứng, và quãng đường mà một chiếc xe chạy $\qty{50}{km/h}$ ($\qty{13.9}{m/s}$) đi được trong mỗi thời gian đó trước khi phanh bắt đầu tác dụng. Phép thử cây thước là thời gian của bàn tay khi đã chờ sẵn tín hiệu. Ba thời gian trên đường là thời gian tới lúc phanh trong bài tổng hợp của @green2000: khi người lái chờ sẵn tín hiệu, khi đèn phanh phía trước bật sáng, và khi gặp tình huống bất ngờ.
+Các thời gian phản ứng, và quãng đường mà một chiếc xe chạy $\qty{50}{km/h}$ ($\qty{13.9}{m/s}$) đi được trong mỗi thời gian đó trước khi phanh bắt đầu tác dụng. Phép thử cây thước là thời gian của bàn tay khi đã chờ sẵn tín hiệu. Ba thời gian trên đường là thời gian tới lúc phanh trong bài tổng hợp của @green2000. Chúng ứng với người lái chờ sẵn tín hiệu, với đèn phanh phía trước bật sáng, và với tình huống bất ngờ.
 :::
 
-Một cây thước rơi mất $\qty{1.5}{s}$ thì phải dài $\tfrac12 g t^2 = \qty{11}{m}$. Khoảng cách giữa bàn tay và bàn chân trên đường không phải do cơ bắp chậm. Đó là thời gian để nhận ra và quyết định. Trong chương này ta lấy $t_\mathrm{r} = \qty{1.5}{s}$, thời gian cho tình huống bất ngờ, vì nguy hiểm dẫn tới va chạm là nguy hiểm mà không ai chờ trước.
+Một cây thước rơi mất $\qty{1.5}{s}$ thì phải dài $\tfrac12 g t^2 = \qty{11}{m}$. Trên đường mất thêm hơn một giây, và lí do không phải là cơ bắp chậm. Thời gian thêm ấy dành cho việc nhận ra và quyết định. Trong chương này ta lấy $t_\mathrm{r} = \qty{1.5}{s}$, thời gian cho tình huống bất ngờ, vì nguy hiểm dẫn tới va chạm là nguy hiểm mà không ai chờ trước.
 
 ## Đường khô và đường ướt
 
 Hệ số $\mu$ phụ thuộc vào lốp, vào mặt đường và vào lượng nước trên đường. Một sách chuẩn về ô tô cho các giá trị trung bình từ nhiều phép thử [@wong2008]. Trên đường nhựa hay bê tông khô, khi phanh tốt nhất $\mu$ từ 0,8 tới 0,9, và bánh bị bó cứng trượt với $\mu$ bằng 0,75. Trên đường nhựa ướt, khi phanh tốt nhất $\mu$ từ 0,5 tới 0,7, và bánh bị bó cứng có $\mu$ từ 0,45 tới 0,6. Ta lấy $\mu = 0{,}8$ cho đường khô và $\mu = 0{,}5$ cho đường ướt, gần đầu thấp của các khoảng này. Lốp mòn và mặt đường cũ bám kém hơn giá trị trung bình.
 
 ::: example ex:saf-fifty (Một đứa trẻ trên đường)
-Một chiếc xe chạy $\qty{50}{km/h}$ trên một con phố vào một ngày khô ráo. Một đứa trẻ chạy ra từ sau chiếc xe tải đỗ bên đường. Lấy $t_\mathrm{r} = \qty{1.5}{s}$ và $\mu = 0{,}8$. Xe đi được bao xa thì dừng? Trên đường ướt, với $\mu = 0{,}5$, thì bao xa?
+Một chiếc xe chạy $\qty{50}{km/h}$ trên một con phố vào một ngày khô ráo. Một đứa trẻ chạy ra từ sau chiếc xe tải đỗ bên đường. Lấy $t_\mathrm{r} = \qty{1.5}{s}$ và $\mu = 0{,}8$. Tìm quãng đường xe đi được cho tới khi dừng, trên đường khô và trên đường ướt với $\mu = 0{,}5$.
 
 *Ước lượng.* Tốc độ khoảng $\qty{14}{m/s}$, nên xe đi được khoảng $\qty{21}{m}$ trước khi phanh tác dụng. Gia tốc hãm khoảng $\qty{8}{m/s^2}$, nên quãng đường phanh là $14^2/16 \approx \qty{12}{m}$. Xe dừng sau khoảng $\qty{33}{m}$.
 
@@ -58,7 +58,7 @@ Quãng đường dừng theo tốc độ, tính bằng @eq:saf-stopping với $t
 
 Bộ luật Đường bộ của Anh (Highway Code) yêu cầu người lái giữ quãng đường ít nhất gấp đôi quãng đường dừng trên đường khô khi đường ướt [@dft-highway-code-weather]. Mô hình của ta chỉ cho 1,2 tới 1,3 lần, vì phần phản ứng không đổi. Bộ luật tính cho những trường hợp xấu hơn của ta: lốp mòn, nước đọng trên đường, và người lái phanh muộn. Một mô hình cho quãng đường ngắn nhất mà vật lí cho phép, chứ không phải quãng đường nên dành ra khi lái xe.
 
-## Xe va vào với tốc độ bao nhiêu?
+## Phần tốc độ còn lại
 
 Bây giờ trở lại câu dự đoán ở đầu chương. Hai chiếc xe chạy song song, một chiếc với tốc độ $v_1 = \qty{50}{km/h}$ và một chiếc với tốc độ $v_2 = \qty{60}{km/h}$. Một đứa trẻ bước ra ở chỗ mà chiếc xe thứ nhất vừa kịp dừng cách em một bước chân, ở khoảng cách $D$ phía trước. Hai người lái phản ứng trong cùng một thời gian và phanh mạnh như nhau. Chiếc xe thứ hai tới chỗ đứa trẻ với tốc độ bao nhiêu?
 
@@ -69,7 +69,7 @@ Nếu $v_\mathrm{i}^2$ tính ra âm thì chiếc xe thứ hai cũng dừng kịp
 :::
 
 ::: example ex:saf-sixty (Thêm mười kilômét trên giờ)
-Lấy con đường khô của @ex:saf-fifty, với $D = \qty{33.1}{m}$. Một chiếc xe chạy $\qty{60}{km/h}$ va vào đứa trẻ với tốc độ bao nhiêu?
+Lấy con đường khô của @ex:saf-fifty, với $D = \qty{33.1}{m}$. Tìm tốc độ mà chiếc xe chạy $\qty{60}{km/h}$ va vào đứa trẻ.
 
 *Ước lượng.* Chiếc xe nhanh hơn đi được khoảng $\qty{25}{m}$ trước khi người lái phanh, nên nó chỉ còn khoảng $\qty{8}{m}$ để phanh. Với gia tốc hãm $\qty{8}{m/s^2}$, quãng đó lấy đi khoảng $2 \times 8 \times 8 = \qty{128}{m^2/s^2}$ khỏi $v^2 \approx \qty{280}{m^2/s^2}$. Còn lại khoảng một nửa $v^2$, nên tốc độ là khoảng $0{,}7 \times \qty{60}{km/h} \approx \qty{42}{km/h}$.
 
@@ -84,7 +84,7 @@ nên $v_\mathrm{i} = \qty{12.3}{m/s} = \qty{44}{km/h}$.
 Tốc độ của hai chiếc xe theo khoảng cách tính từ chỗ người lái nhìn thấy đứa trẻ, trên đường khô với $t_\mathrm{r} = \qty{1.5}{s}$ và $\mu = 0{,}8$. Chiếc xe chạy $\qty{50}{km/h}$ dừng ở $\qty{33.1}{m}$. Chiếc xe chạy $\qty{60}{km/h}$ tới đó vẫn còn đang phanh, và va vào với tốc độ $\qty{44}{km/h}$.
 :::
 
-Vì sao còn lại nhiều tốc độ đến thế? @fig:saf-impact cho thấy điều đó. Xe đang phanh mất $v^2$ đều đặn sau mỗi mét, chứ không phải mất $v$ đều đặn. Vì vậy lúc đầu tốc độ giảm chậm, về cuối mới giảm nhanh. Trong $\qty{8}{m}$ phanh đầu tiên, chiếc xe chạy $\qty{60}{km/h}$ chỉ mất $\qty{16}{km/h}$. Chiếc xe chạy $\qty{50}{km/h}$ dùng $\qty{8}{m}$ cuối cùng của nó để mất nốt $\qty{41}{km/h}$ cuối cùng. Chiếc xe nhanh hơn tới chỗ đứa trẻ với gần hết phần tốc độ mà chiếc xe chậm hơn đã kịp bỏ đi. Đó là lí do các thành phố đặt giới hạn tốc độ $\qty{30}{km/h}$ hay $\qty{50}{km/h}$ gần trường học. Đó cũng là lí do chạy quá giới hạn vài kilômét trên giờ đã là đáng kể.
+@fig:saf-impact cho thấy vì sao còn lại nhiều tốc độ đến thế. Xe đang phanh mất $v^2$ đều đặn sau mỗi mét, chứ không phải mất $v$ đều đặn. Vì vậy lúc đầu tốc độ giảm chậm, về cuối mới giảm nhanh. Trong $\qty{8}{m}$ phanh đầu tiên, chiếc xe chạy $\qty{60}{km/h}$ chỉ mất $\qty{16}{km/h}$. Chiếc xe chạy $\qty{50}{km/h}$ dùng $\qty{8}{m}$ cuối cùng của nó để mất nốt $\qty{41}{km/h}$ cuối cùng. Ở chỗ chiếc xe chậm hơn đã dừng, chiếc xe nhanh hơn vẫn còn gần ba phần tư tốc độ của nó. Đó là lí do các thành phố đặt giới hạn tốc độ $\qty{30}{km/h}$ hay $\qty{50}{km/h}$ gần trường học. Đó cũng là lí do chạy quá giới hạn vài kilômét trên giờ đã là đáng kể.
 
 Không có gì trong @eq:saf-stopping phụ thuộc vào khối lượng. Một chiếc xe máy chạy $\qty{50}{km/h}$ dưới trời mưa cũng cần $\qty{40.5}{m}$ như ô tô, nếu người lái phanh mạnh như vậy. Nhiều người đi xe máy phanh nhẹ hơn trên đường ướt, vì sợ bánh xe trượt. Và người đi xe máy khi va chạm không có vùng biến dạng cũng không có dây an toàn. @sec:saf-crumple-zones cho thấy những thứ đó làm gì cho người ngồi trong ô tô, và @sec:saf-helmets cho thấy mũ bảo hiểm làm gì cho người đi xe máy.
 

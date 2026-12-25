@@ -1,13 +1,13 @@
 ---
 title: An toàn
 source: content/B1-physics-of-everyday-things/12-safety/index.md
-source_hash: "48692bd8"
+source_hash: "ed7f9350"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: figure fig:saf-opening {fig=b1-12-opening width=1}
-Một thử nghiệm va chạm: chiếc Toyota Camry đời 2018 đâm vào một bức tường bê tông cứng với tốc độ $\qty{57.09}{km/h}$, thử nghiệm số 10146 của NHTSA [@nhtsa10146]. (a) Năm khung hình vẽ đúng tỉ lệ theo chuyển động đo được của khoang xe: lúc chạm tường, và sau đó 20, 40, 60 và $\qty{74}{ms}$. Đầu xe bị ép ngắn lại $\qty{0.74}{m}$, và khoang xe dừng lại ở $\qty{74}{ms}$. (b) Gia tốc hãm của khoang xe và của ngực hình nộm ở ghế lái, tính theo đơn vị $g$. Ngực bắt đầu chậm lại muộn hơn, dừng muộn hơn, và đạt cực đại khoảng 39 $g$.
+Một thử nghiệm va chạm: chiếc Toyota Camry đời 2018 đâm vào một bức tường bê tông cứng với tốc độ $\qty{57.09}{km/h}$, thử nghiệm số 10146 của NHTSA [@nhtsa10146]. (a) Năm khung hình vẽ đúng tỉ lệ theo chuyển động đo được của khoang xe: lúc chạm tường, và sau đó 20, 40, 60 và $\qty{74}{ms}$. Đầu xe bị bẹp, ngắn lại $\qty{0.74}{m}$, và khoang xe dừng lại ở $\qty{74}{ms}$. (b) Gia tốc hãm của khoang xe và của ngực hình nộm ở ghế lái, tính theo đơn vị $g$. Ngực bắt đầu chậm lại muộn hơn, dừng muộn hơn, và đạt cực đại khoảng 39 $g$.
 :::
 
 Một chiếc ô tô lao vào bức tường bê tông với tốc độ $\qty{57}{km/h}$. Các camera tốc độ cao quay lại cảnh đó, và các gia tốc kế ghi chuyển động của xe và của hai hình nộm ngồi trong xe. Chỉ trong $\qty{74}{ms}$, chưa bằng một cái chớp mắt, chiếc xe dừng hẳn. Đầu xe gập lại, ngắn đi $\qty{0.74}{m}$, còn khoang xe phía sau gần như giữ nguyên hình dạng. Hình nộm ở ghế lái lao về phía trước, ép vào dây an toàn và túi khí, rồi dừng lại sau xe khoảng $\qty{14}{ms}$. Đầu của nó không va vào vật cứng nào. Các phép thử của chiếc xe đánh giá nguy cơ cho cái đầu ấy bằng một con số, 140, so với giới hạn 700 [@mga2017camry]. @fig:saf-opening cho thấy cú va chạm.
@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - tìm tốc độ một chiếc xe va vào chướng ngại vật khi nó chạy nhanh hơn một chút lúc đầu, và giải thích vì sao tốc độ va chạm tăng nhanh như vậy;
 - dùng xung lượng (M1) và công để giải thích vì sao vùng biến dạng làm giảm lực lên xe: cùng một độ biến thiên động lượng trên một quãng đường dài hơn;
 - đọc xung va chạm đo được trong một thử nghiệm va chạm, tìm gia tốc hãm trung bình và cực đại, và theo dõi hình nộm thắt dây an toàn bên trong xe;
-- giải thích mũ bảo hiểm như một lớp xốp bị ép bẹp, và tìm gia tốc hãm cực đại của cái đầu khi có và khi không có mũ;
+- giải thích mũ bảo hiểm như một lớp xốp bị nén bẹp, và tìm gia tốc hãm cực đại của cái đầu khi có và khi không có mũ;
 - tính chỉ số chấn thương đầu của một xung, và đọc chỉ số HIC đo được trong một thử nghiệm va chạm.
 
 ## Bạn đã sẵn sàng chưa?
@@ -40,4 +40,4 @@ Chương này dùng các phương trình của chuyển động có gia tốc kh
 
 ## Dự đoán
 
-Hai chiếc xe chạy song song trên một con phố, một chiếc với tốc độ $\qty{50}{km/h}$ và một chiếc với tốc độ $\qty{60}{km/h}$. Một đứa trẻ bước ra đường phía trước, và cả hai người lái cùng phanh một lúc. Chiếc xe chạy $\qty{50}{km/h}$ dừng lại cách đứa trẻ một bước chân. Trước khi đọc tiếp, hãy viết ra dự đoán của bạn: chiếc xe kia tới chỗ đứa trẻ với tốc độ bao nhiêu? Gần $\qty{10}{km/h}$, gần $\qty{25}{km/h}$, hay hơn $\qty{40}{km/h}$? Hãy đoán thêm một điều. Mũ bảo hiểm xe đạp có lớp xốp dày khoảng $\qty{3}{cm}$. Khi ngã xuống mặt đường, nó làm lực cực đại lên đầu giảm đi bao nhiêu lần: khoảng 2 lần, khoảng 4 lần hay khoảng 20 lần? @sec:saf-stopping trả lời câu hỏi thứ nhất, và @sec:saf-helmets trả lời câu hỏi thứ hai.
+Hai chiếc xe chạy song song trên một con phố, một chiếc với tốc độ $\qty{50}{km/h}$ và một chiếc với tốc độ $\qty{60}{km/h}$. Một đứa trẻ bước ra đường phía trước, và cả hai người lái cùng phanh một lúc. Chiếc xe chạy $\qty{50}{km/h}$ dừng lại cách đứa trẻ một bước chân. Trước khi đọc tiếp, hãy viết ra dự đoán của bạn: chiếc xe kia tới chỗ đứa trẻ với tốc độ bao nhiêu? Gần $\qty{10}{km/h}$, gần $\qty{25}{km/h}$, hay hơn $\qty{40}{km/h}$? Hãy đoán thêm một điều. Mũ bảo hiểm xe đạp có lớp xốp dày khoảng $\qty{3}{cm}$. Khi ngã xuống mặt đường, lớp xốp làm lực cực đại lên đầu giảm đi. Nó giảm khoảng 2 lần, khoảng 3 lần hay khoảng 20 lần? @sec:saf-stopping trả lời câu hỏi thứ nhất, và @sec:saf-helmets trả lời câu hỏi thứ hai.

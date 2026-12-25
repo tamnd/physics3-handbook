@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/12-safety/solutions.md
-source_hash: "92f41141"
+source_hash: "2853fac8"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,14 +23,14 @@ reviewed_by: ""
 
 ::: answer chk:saf-crumple
 1. Tốc độ là $\qty{10}{m/s}$. Theo @eq:saf-mean-decel, $\bar a = (\qty{10}{m/s})^2/(2 \times \qty{0.50}{m}) = \qty{100}{m/s^2}$, tức 10,2 $g$.
-2. Độ ép là $d = v_0\sqrt{m/k}$, nên nó thay đổi $1/\sqrt2 = 0{,}71$ lần. Giá trị cực đại là $v_0^2/d$, nên nó tăng $\sqrt2 = 1{,}41$ lần.
+2. Độ bẹp là $d = v_0\sqrt{m/k}$, nên nó thay đổi $1/\sqrt2 = 0{,}71$ lần. Giá trị cực đại là $v_0^2/d$, nên nó tăng $\sqrt2 = 1{,}41$ lần.
 3. Người vẫn chuyển động với tốc độ của xe trước va chạm, trong khi xe chậm lại rồi lùi ra khỏi tường. Người gặp vô lăng khi vô lăng đã chuyển động theo chiều ngược lại. Tốc độ va đập là tốc độ của người so với vô lăng. Tốc độ này lớn hơn tốc độ của xe khi đâm vào tường.
 :::
 
 ::: answer chk:saf-helmets
-1. Gia tốc hãm là $\qty{5000}{N}/\qty{4.7}{kg} = \qty{1064}{m/s^2}$, tức 108 $g$. Theo @eq:saf-liner, độ ép là $(\qty{5.42}{m/s})^2/(2 \times \qty{1064}{m/s^2}) = \qty{13.8}{mm}$.
+1. Gia tốc hãm là $\qty{5000}{N}/\qty{4.7}{kg} = \qty{1064}{m/s^2}$, tức 108 $g$. Theo @eq:saf-liner, quãng nén là $(\qty{5.42}{m/s})^2/(2 \times \qty{1064}{m/s^2}) = \qty{13.8}{mm}$.
 2. Gia tốc không đổi, nên giá trị trung bình trong mọi cửa sổ đều là 80, và @eq:saf-hic tăng theo độ dài của cửa sổ. Cả xung dài $\qty{12}{ms}$, ngắn hơn $\qty{15}{ms}$, nên chính nó cho giá trị lớn nhất: $0{,}012 \times 80^{2{,}5} = 687$.
-3. Xốp của lớp lót nhận năng lượng bằng cách bị ép, và xốp đã bị ép thì không bật trở lại. Một lớp lót đã bị ép ở một chỗ thì ở chỗ đó còn ít phần để ép trong lần ngã sau. Hư hỏng nằm dưới lớp vỏ và không nhìn thấy được.
+3. Xốp của lớp lót nhận năng lượng bằng cách bị nén, và xốp đã bị nén thì không bật trở lại. Một lớp lót đã bị nén ở một chỗ thì ở chỗ đó còn ít phần để nén trong lần ngã sau. Hư hỏng nằm dưới lớp vỏ và không nhìn thấy được.
 :::
 
 ## Bài tập
@@ -78,15 +78,15 @@ nên bạn đâm vào với tốc độ $\qty{18.2}{m/s}$, khoảng $\qty{65}{km
 :::
 
 ::: answer exr:saf-skid
-(a) $\qty{60}{km/h}$. (b) $\qty{48}{km/h}$. (c) $\qty{64}{km/h}$. (d) Xem lời giải.
+(a) $\qty{59}{km/h}$. (b) $\qty{48}{km/h}$. (c) $\qty{62}{km/h}$. (d) Xem lời giải.
 :::
 
 ::: solution exr:saf-skid
-(a) Khi các bánh xe bị bó cứng, ma sát của mặt đường gây ra gia tốc hãm $\mu g = 0{,}8 \times \const{g_n} = \qty{7.85}{m/s^2}$. Một xe dừng ở cuối vết phanh thì ở đầu vết phanh có $v_0^2 = 2 \times \qty{7.85}{m/s^2} \times \qty{18}{m} = \qty{282}{m^2/s^2}$, nên $v_0 = \qty{16.8}{m/s}$, tức $\qty{60}{km/h}$.
+(a) Khi các bánh xe bị bó cứng, ma sát của mặt đường gây ra gia tốc hãm $\mu g = 0{,}75 \times \const{g_n} = \qty{7.35}{m/s^2}$. Một xe dừng ở cuối vết phanh thì ở đầu vết phanh có $v_0^2 = 2 \times \qty{7.35}{m/s^2} \times \qty{18}{m} = \qty{265}{m^2/s^2}$, nên $v_0 = \qty{16.3}{m/s}$, tức $\qty{59}{km/h}$.
 
 (b) Với $\mu = 0{,}5$, gia tốc hãm là $\qty{4.90}{m/s^2}$, và $v_0^2 = \qty{176}{m^2/s^2}$. Khi đó $v_0 = \qty{13.3}{m/s}$, tức $\qty{48}{km/h}$. Cùng một vết phanh cho tốc độ thấp hơn trên đường ướt, vì đường ướt lấy đi tốc độ chậm hơn.
 
-(c) Khi tới cột, xe vẫn còn $\qty{20}{km/h} = \qty{5.56}{m/s}$. Theo @eq:const-a-speed, $v_0^2 = (\qty{5.56}{m/s})^2 + \qty{282}{m^2/s^2} = \qty{313}{m^2/s^2}$, nên $v_0 = \qty{17.7}{m/s}$, tức $\qty{64}{km/h}$.
+(c) Khi tới cột, xe vẫn còn $\qty{20}{km/h} = \qty{5.56}{m/s}$. Theo @eq:const-a-speed, $v_0^2 = (\qty{5.56}{m/s})^2 + \qty{265}{m^2/s^2} = \qty{296}{m^2/s^2}$, nên $v_0 = \qty{17.2}{m/s}$, tức $\qty{62}{km/h}$.
 
 (d) Vết phanh chỉ ghi lại phần quãng đường dừng khi bánh xe bị bó cứng. Người lái có thể đã phanh một lúc ngắn trước khi bánh xe bó cứng, và xe đã mất một phần tốc độ lúc đó. Một xe có phanh chống bó cứng để lại vết mờ, hoặc không để lại vết nào. Vì vậy tốc độ tính từ vết phanh là tốc độ nhỏ nhất mà xe có thể đã có.
 :::
@@ -108,7 +108,7 @@ nên bạn đâm vào với tốc độ $\qty{18.2}{m/s}$, khoảng $\qty{65}{km
 
 Trong phần thứ nhất, gia tốc hãm là $a_\mathrm{max} t/T_1$, với $T_1 = \qty{0.050}{s}$. Tốc độ mất đi tới thời điểm $t$ là diện tích của một tam giác nhỏ, $a_\mathrm{max} t^2/(2T_1)$. Quãng đường bị hụt, so với một xe giữ nguyên tốc độ $v_0$, là diện tích dưới đường cong này, $a_\mathrm{max} t^3/(6T_1)$. Tại $t = T_1$, nó bằng $a_\mathrm{max} T_1^2/6$, nên khoang xe đi được
 $$ x_1 = v_0 T_1 - \frac{a_\mathrm{max} T_1^2}{6} = \qty{0.7845}{m} - \qty{0.1635}{m} = \qty{0.6210}{m} . $$
-Ở phần thứ hai, hãy tua ngược đoạn phim. Khoang xe bắt đầu từ trạng thái nghỉ, và gia tốc của nó tăng đều từ không tới $a_\mathrm{max}$ trong $T_2 = \qty{0.030}{s}$. Theo cùng các bước như trên, nó đi được $a_\mathrm{max} T_2^2/6 = \qty{392.3}{m/s^2} \times (\qty{0.030}{s})^2/6 = \qty{0.0588}{m}$. Độ ép là $0{,}6210 + 0{,}0588 = \qty{0.680}{m}$, gần với độ ép của chiếc Camry.
+Ở phần thứ hai, hãy tua ngược đoạn phim. Khoang xe bắt đầu từ trạng thái nghỉ, và gia tốc của nó tăng đều từ không tới $a_\mathrm{max}$ trong $T_2 = \qty{0.030}{s}$. Theo cùng các bước như trên, nó đi được $a_\mathrm{max} T_2^2/6 = \qty{392.3}{m/s^2} \times (\qty{0.030}{s})^2/6 = \qty{0.0588}{m}$. Độ bẹp là $0{,}6210 + 0{,}0588 = \qty{0.680}{m}$, gần với độ bẹp của chiếc Camry.
 :::
 
 ::: answer exr:saf-airbag
@@ -144,13 +144,13 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 :::
 
 ::: solution exr:saf-spring-time
-(a) Phép suy luận cho $d = v_0\sqrt{m/k}$ và $t_\mathrm{s} = \pi d/(2v_0)$. Thay biểu thức thứ nhất vào biểu thức thứ hai: tốc độ $v_0$ bị triệt tiêu, và $t_\mathrm{s} = \frac{\pi}{2}\sqrt{m/k}$, đúng ở mọi tốc độ. Xe chạy nhanh hơn làm đầu xe bị ép nhiều hơn, nên đầu xe đẩy mạnh hơn. Lực lớn hơn lấy đi tốc độ lớn hơn trong cùng một thời gian.
+(a) Phép suy luận cho $d = v_0\sqrt{m/k}$ và $t_\mathrm{s} = \pi d/(2v_0)$. Thay biểu thức thứ nhất vào biểu thức thứ hai: tốc độ $v_0$ bị triệt tiêu, và $t_\mathrm{s} = \frac{\pi}{2}\sqrt{m/k}$, đúng ở mọi tốc độ. Xe chạy nhanh hơn làm đầu xe bị bẹp nhiều hơn, nên đầu xe đẩy mạnh hơn. Lực lớn hơn lấy đi tốc độ lớn hơn trong cùng một thời gian.
 
 (b) Tốc độ là $\qty{57.09}{km/h} = \qty{15.86}{m/s}$. Từ $d = v_0\sqrt{m/k}$, ta có $k = m v_0^2/d^2 = \qty{1719}{kg} \times (\qty{15.86}{m/s})^2/(\qty{0.74}{m})^2 = \qty{790}{kN/m}$. Khi đó $\sqrt{m/k} = \sqrt{\qty{1719}{kg}/\qty{790000}{N/m}} = \qty{0.0466}{s}$, và thời gian dừng là $\frac{\pi}{2} \times \qty{0.0466}{s} = \qty{73}{ms}$.
 
-(c) Ở $\qty{40}{km/h} = \qty{11.11}{m/s}$, độ ép là $\qty{11.11}{m/s} \times \qty{0.0466}{s} = \qty{0.518}{m}$. Theo @eq:saf-spring-peak, giá trị cực đại là $(\qty{11.11}{m/s})^2/\qty{0.518}{m} = \qty{238}{m/s^2}$, tức 24,3 $g$. Xe vẫn mất $\qty{73}{ms}$ để dừng.
+(c) Ở $\qty{40}{km/h} = \qty{11.11}{m/s}$, độ bẹp là $\qty{11.11}{m/s} \times \qty{0.0466}{s} = \qty{0.518}{m}$. Theo @eq:saf-spring-peak, giá trị cực đại là $(\qty{11.11}{m/s})^2/\qty{0.518}{m} = \qty{238}{m/s^2}$, tức 24,3 $g$. Xe vẫn mất $\qty{73}{ms}$ để dừng.
 
-(d) Khoang xe đo được dừng lại ở $\qty{74}{ms}$ (@fig:saf-crash-pulse), nên thời gian khớp. Mô hình cho đúng thời gian vì $k$ đã được chọn để cho đúng độ ép. Khi độ ép đã đúng thì thời gian $\pi d/(2v_0)$ cũng đúng theo. Một thử nghiệm ở $\qty{40}{km/h}$ sẽ cho biết thời gian dừng của một xe thật có giữ nguyên hay không.
+(d) Trong phép đo, khoang xe dừng lại ở $\qty{74}{ms}$ (@fig:saf-crash-pulse), nên thời gian khớp. Mô hình cho đúng thời gian vì $k$ đã được chọn để cho đúng độ bẹp. Khi độ bẹp đã đúng thì thời gian $\pi d/(2v_0)$ cũng đúng theo. Một thử nghiệm ở $\qty{40}{km/h}$ sẽ cho biết thời gian dừng của một xe thật có giữ nguyên hay không.
 :::
 
 ::: answer exr:saf-kerb
@@ -162,7 +162,7 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 
 (b) Lớp lót làm đầu dừng lại khi năng lượng nó tích trữ, $\tfrac12 k x^2$, bằng động năng. Vậy $x = \sqrt{2E/k} = \sqrt{2 \times \qty{48.9}{J}/\qty{150000}{N/m}} = \qty{0.0255}{m}$, tức $\qty{25.5}{mm}$. Khi đó lực là $\qty{150}{N/mm} \times \qty{25.5}{mm} = \qty{3.83}{kN}$, và gia tốc hãm là $\qty{3830}{N}/\qty{4.7}{kg} = \qty{815}{m/s^2}$, tức 83 $g$.
 
-(c) Xốp có thể bị ép êm tới $0{,}9 \times \qty{30}{mm} = \qty{27}{mm}$. Đầu cần $\qty{25.5}{mm}$, nên lớp lót không bị ép hết, nhưng chỉ còn lại $\qty{1.5}{mm}$. Ngã từ cao hơn một chút sẽ dùng hết phần đó, và khi ấy lực sẽ tăng vọt.
+(c) Xốp có thể bị nén êm tới $0{,}9 \times \qty{30}{mm} = \qty{27}{mm}$. Đầu cần $\qty{25.5}{mm}$, nên lớp lót không bị nén hết, nhưng chỉ còn lại $\qty{1.5}{mm}$. Ngã từ cao hơn một chút sẽ dùng hết phần đó, và khi ấy lực sẽ tăng vọt.
 :::
 
 ::: answer exr:saf-helmet-curve
@@ -172,9 +172,9 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 ::: solution exr:saf-helmet-curve
 (a) Công bằng diện tích dưới đường trên, là một tam giác: $\tfrac12 \times \qty{5920}{N} \times \qty{0.0234}{m} = \qty{69.3}{J}$. Toàn bộ động năng của đầu giả chuyển thành công này, nên $\tfrac12 m v^2 = \qty{69.3}{J}$ và $v = \sqrt{2 \times \qty{69.3}{J}/\qty{4.7}{kg}} = \qty{5.43}{m/s}$.
 
-(b) Trên đường trở lại, lực giảm từ $\qty{5.92}{kN}$ về không trong khi độ ép giảm từ 23,4 xuống $\qty{21.0}{mm}$. Diện tích dưới đường dưới là $\tfrac12 \times \qty{5920}{N} \times \qty{0.0024}{m} = \qty{7.1}{J}$. Đây là động năng của đầu giả khi nó bật ra, nên $v = \sqrt{2 \times \qty{7.1}{J}/\qty{4.7}{kg}} = \qty{1.74}{m/s}$.
+(b) Trên đường trở lại, lực giảm từ $\qty{5.92}{kN}$ về không trong khi quãng nén giảm từ 23,4 xuống $\qty{21.0}{mm}$. Diện tích dưới đường dưới là $\tfrac12 \times \qty{5920}{N} \times \qty{0.0024}{m} = \qty{7.1}{J}$. Đây là động năng của đầu giả khi nó bật ra, nên $v = \sqrt{2 \times \qty{7.1}{J}/\qty{4.7}{kg}} = \qty{1.74}{m/s}$.
 
-(c) Lớp lót giữ lại $69{,}3 - 7{,}1 = \qty{62.2}{J}$, tức $90\,\%$ năng lượng. Phần này làm cong và vỡ các thành của những ô xốp, rồi cuối cùng thành nhiệt. Vì thế lớp lót vẫn bị ép $\qty{21}{mm}$.
+(c) Lớp lót giữ lại $69{,}3 - 7{,}1 = \qty{62.2}{J}$, tức $90\,\%$ năng lượng. Phần này làm cong và vỡ các thành của những ô xốp, rồi cuối cùng thành nhiệt. Vì thế lớp lót vẫn bị nén $\qty{21}{mm}$.
 
 (d) Lực lớn nhất là $\qty{5.92}{kN}$, nên gia tốc hãm cực đại là $\qty{5920}{N}/\qty{4.7}{kg} = \qty{1260}{m/s^2}$, tức 128 $g$. Giá trị này khoảng một nửa giới hạn 250 $g$.
 :::
@@ -188,25 +188,25 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 
 (b) Độ thay đổi tốc độ là $60 \times \const{g_n} \times \qty{0.020}{s} = \qty{11.8}{m/s}$.
 
-(c) Với gia tốc không đổi $a$ giữ trong ít nhất $\qty{15}{ms}$, HIC15 $= 0{,}015\,a^{2{,}5}$. Cho biểu thức này bằng 700, ta được $a^{2{,}5} = 46700$, và $a = 46700^{0{,}4} = 73{,}7$, theo đơn vị $g$. Gia tốc chỉ tăng một chút, từ 60 lên 74 $g$, mà HIC tăng từ 418 lên 700, vì luỹ thừa 2,5.
+(c) Với gia tốc không đổi $a$ giữ trong ít nhất $\qty{15}{ms}$, HIC15 $= 0{,}015\,a^{2{,}5}$. Cho biểu thức này bằng 700, ta được $a^{2{,}5} = 46700$, và $a = 46700^{0{,}4} = 73{,}7$, theo đơn vị $g$. Gia tốc chỉ tăng một chút, từ 60 lên 74 $g$, mà HIC tăng từ 418 lên 700, vì lũy thừa 2,5.
 :::
 
 ::: hint exr:saf-liner-scaling
-Ở câu (b), hãy viết $t\,a_\mathrm{max}^{2{,}5}$ bằng các kết quả của câu (a), rồi gom các luỹ thừa của $k$, $m$ và $v$. Ở câu (d), cho hệ số của câu (b) bằng một.
+Ở câu (b), hãy viết $t_\mathrm{s}\,a_\mathrm{max}^{2{,}5}$ bằng các kết quả của câu (a), rồi gom các lũy thừa của $k$, $m$ và $v$. Ở câu (d), cho hệ số của câu (b) bằng một.
 :::
 
 ::: answer exr:saf-liner-scaling
-(a) Xem lời giải. (b) $\mathrm{HIC} \propto (k/m)^{0{,}75} v^{2{,}5}$. (c) 1,27. (d) Độ cứng phải giảm còn 0,73 giá trị cũ, và độ ép tăng 1,29 lần.
+(a) Xem lời giải. (b) $\mathrm{HIC} \propto (k/m)^{0{,}75} v^{2{,}5}$. (c) 1,27. (d) Độ cứng phải giảm còn 0,73 giá trị cũ, và quãng nén tăng 1,29 lần.
 :::
 
 ::: solution exr:saf-liner-scaling
-(a) Phép suy luận cho độ ép $d = v\sqrt{m/k}$. Giá trị cực đại là $a_\mathrm{max} = v^2/d = v^2/(v\sqrt{m/k}) = v\sqrt{k/m}$. Thời gian là $\pi d/(2v) = \frac{\pi}{2}\sqrt{m/k}$.
+(a) Phép suy luận cho quãng nén $d = v\sqrt{m/k}$. Giá trị cực đại là $a_\mathrm{max} = v^2/d = v^2/(v\sqrt{m/k}) = v\sqrt{k/m}$. Cú dừng mất một phần tư chu kì, $t_\mathrm{s} = \pi d/(2v) = \frac{\pi}{2}\sqrt{m/k}$, và cả xung dài gấp đôi thời gian đó.
 
-(b) Nhân thời gian với luỹ thừa 2,5 của giá trị cực đại:
-$$ t\,a_\mathrm{max}^{2.5} = \frac{\pi}{2}\left(\frac{m}{k}\right)^{0.5} \left(\frac{k}{m}\right)^{1.25} v^{2.5} = \frac{\pi}{2}\left(\frac{k}{m}\right)^{0.75} v^{2.5} . $$
+(b) Nhân thời gian dừng với lũy thừa 2,5 của giá trị cực đại:
+$$ t_\mathrm{s}\,a_\mathrm{max}^{2.5} = \frac{\pi}{2}\left(\frac{m}{k}\right)^{0.5} \left(\frac{k}{m}\right)^{1.25} v^{2.5} = \frac{\pi}{2}\left(\frac{k}{m}\right)^{0.75} v^{2.5} . $$
 Với một cái đầu cho trước, HIC tăng theo $k^{0{,}75} v^{2{,}5}$.
 
 (c) Hệ số là $1{,}1^{2{,}5} = 1{,}27$. Một cái đầu va chạm nhanh hơn $10\,\%$ có HIC cao hơn $27\,\%$.
 
-(d) Gọi $f$ là số lần thay đổi của độ cứng. HIC giữ nguyên nếu $f^{0{,}75} \times 1{,}1^{2{,}5} = 1$, nên $f = 1{,}1^{-2{,}5/0{,}75} = 1{,}1^{-3{,}33} = 0{,}73$. Khi đó độ ép $v\sqrt{m/k}$ tăng $1{,}1/\sqrt{0{,}73} = 1{,}1 \times 1{,}17 = 1{,}29$ lần. Một lớp lót mềm hơn chỉ giữ đầu an toàn ở tốc độ cao hơn nếu nó dày hơn $29\,\%$.
+(d) Gọi $f$ là số lần thay đổi của độ cứng. HIC giữ nguyên nếu $f^{0{,}75} \times 1{,}1^{2{,}5} = 1$, nên $f = 1{,}1^{-2{,}5/0{,}75} = 1{,}1^{-3{,}33} = 0{,}73$. Khi đó quãng nén $v\sqrt{m/k}$ tăng $1{,}1/\sqrt{0{,}73} = 1{,}1 \times 1{,}17 = 1{,}29$ lần. Một lớp lót mềm hơn chỉ giữ đầu an toàn ở tốc độ cao hơn nếu nó dày hơn $29\,\%$.
 :::

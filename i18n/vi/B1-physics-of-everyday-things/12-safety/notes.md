@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/12-safety/notes.md
-source_hash: "d27d481c"
+source_hash: "78bb1557"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,26 +20,26 @@ reviewed_by: ""
 
 ## Nguồn và tài liệu đọc thêm
 
-- **Thử nghiệm va chạm.** Báo cáo của thử nghiệm 10146 của NHTSA cho các tốc độ, độ biến dạng của xe và số đo trên các hình nộm, kèm ảnh chụp chiếc xe trước và sau va chạm [@mga2017camry]. Các bộ dữ liệu `nhtsa-crash-pulse` và `nhtsa-occupant` chứa các gia tốc đo được dùng trong chương này [@nhtsa10146].
-- **Thời gian phản ứng.** Green giải thích vì sao thời gian phản ứng trong các nghiên cứu khác nhau lại không khớp nhau, và sự chờ đợi, vị trí của mối nguy hiểm và tuổi của người lái làm chúng thay đổi ra sao [@green2000].
+- **Thử nghiệm va chạm.** Báo cáo của thử nghiệm 10146 của NHTSA cho các tốc độ, độ bẹp của xe và số đo trên các hình nộm [@mga2017camry]. Báo cáo có kèm ảnh chụp chiếc xe trước và sau va chạm. Các bộ dữ liệu `nhtsa-crash-pulse` và `nhtsa-occupant` chứa các gia tốc đo được dùng trong chương này [@nhtsa10146].
+- **Thời gian phản ứng.** Green giải thích vì sao thời gian phản ứng trong các nghiên cứu khác nhau lại không khớp nhau. Ông cho thấy sự chờ đợi, vị trí của mối nguy hiểm và tuổi của người lái làm chúng thay đổi ra sao [@green2000].
 - **Lốp và phanh.** Cuốn *Theory of Ground Vehicles* của Wong bàn về ma sát của lốp trên đường khô và đường ướt, và về việc phanh của các xe thật [@wong2008].
 - **Xốp của mũ bảo hiểm.** Mills và Gilchrist nghiên cứu cách lớp xốp của mũ bảo hiểm xe đạp bị nén bẹp, và nó phải dày bao nhiêu [@mills2003].
 - **Mũ bảo hiểm có tác dụng không?** Bài tổng quan Cochrane của Liu và các cộng sự gộp các nghiên cứu về mũ bảo hiểm xe máy và tai nạn [@liu2008].
 
 ## Giới hạn của mô hình
 
-- **Quãng đường dừng.** @eq:saf-stopping lấy một thời gian phản ứng cố định, và một gia tốc hãm không đổi ngay từ lúc chân vừa chạm phanh. Phanh thật cần một phần của giây để đạt lực đầy đủ, và ma sát của lốp thay đổi theo tốc độ, tải trọng và lượng nước trên mặt đường. Các giá trị của $\mu$ là giá trị điển hình, không đo cho một chiếc xe cụ thể.
+- **Quãng đường dừng.** @eq:saf-stopping lấy một thời gian phản ứng cố định, và một gia tốc hãm không đổi ngay từ lúc chân vừa chạm phanh. Phanh thật cần một phần của giây để đạt lực đầy đủ. Ma sát của lốp thay đổi theo tốc độ, tải trọng và lượng nước trên mặt đường. Các giá trị của $\mu$ là giá trị điển hình, không đo cho một chiếc xe cụ thể.
 - **Gia tốc hãm trung bình.** @eq:saf-mean-decel cho giá trị trung bình theo quãng đường. Nó khác giá trị trung bình theo thời gian, và nhỏ hơn cực đại. Trong thử nghiệm của chiếc Camry, ba con số đó là 17,3, 21,9 và 42 $g$.
-- **Đầu xe như lò xo.** Thép thật gập lại dưới một lực đều hơn lực của lò xo, và một phần độ biến dạng bật trở lại. Mô hình lò xo cho đúng thời gian của vụ va chạm Camry, và cho cực đại sai không quá một phần năm, nhưng không cho đúng hình dạng của xung.
+- **Đầu xe như lò xo.** Thép thật gập lại dưới một lực đều hơn lực của lò xo, và một phần độ bẹp bật trở lại. Mô hình lò xo cho đúng thời gian của vụ va chạm Camry, và cho cực đại sai không quá một phần năm, nhưng không cho đúng hình dạng của xung.
 - **Người trong xe.** Người lái không thắt dây an toàn ở @sec:saf-crumple-zones là một mô hình, với khoảng trống $\qty{0.5}{m}$ và quãng dừng $\qty{10}{cm}$. Lồng ngực có thắt dây là số đo thật, nhưng cách lực chia ra giữa dây an toàn và túi khí thì không được đo.
 - **Lớp lót.** Lớp lót được mô hình hóa như một lực không đổi hoặc như một lò xo, còn đầu như một khối cứng đứng riêng. Đầu thật gắn trên cổ, da đầu thì mềm, và lớp xốp cứng lên gần cuối quãng nén.
 - **Chỉ số chấn thương đầu.** @eq:saf-hic chỉ dùng độ lớn của gia tốc thẳng của đầu. Chuyển động xoay của đầu không có trong đó, và hướng của cú va đập cũng vậy.
 
 ## Ứng dụng ngày nay
 
-- **Giới hạn tốc độ.** Giới hạn $\qty{30}{km/h}$ gần trường học và khu dân cư xuất phát từ bình phương của tốc độ trong quãng đường dừng, và từ tốc độ lớn mà một chiếc xe chỉ nhanh hơn một chút vẫn còn khi đâm vào.
-- **Khoảng cách hai giây.** Bộ luật Giao thông Đường bộ của Anh (Highway Code) yêu cầu người lái trên đường cao tốc đi sau xe phía trước ít nhất hai giây [@dft-highway-code].
-- **Xếp hạng an toàn.** Các chương trình thử nghiệm va chạm ở nhiều nước xếp hạng xe mới bằng những thử nghiệm như thử nghiệm 10146 của NHTSA, với HIC và số đo ở ngực của các hình nộm.
+- **Giới hạn tốc độ.** Giới hạn $\qty{30}{km/h}$ gần trường học và khu dân cư xuất phát từ hai kết quả của chương này. Quãng đường dừng tăng theo bình phương của tốc độ, và một chiếc xe chỉ nhanh hơn một chút vẫn đâm vào với tốc độ lớn.
+- **Khoảng cách hai giây.** Bộ luật Đường bộ của Anh (Highway Code) yêu cầu người lái trên đường tốc độ cao đi sau xe phía trước ít nhất hai giây [@dft-highway-code].
+- **Xếp hạng an toàn.** Các chương trình thử nghiệm va chạm ở nhiều nước xếp hạng xe mới bằng những thử nghiệm như thử nghiệm 10146 của NHTSA. Chúng dùng HIC và số đo ở ngực của các hình nộm.
 - **Phanh chống bó cứng.** Nó giữ cho bánh xe vẫn quay khi xe phanh, nên lốp bám đường bằng ma sát nghỉ và người lái vẫn đánh lái được.
 - **Mũ bảo hiểm.** Cả mũ bảo hiểm xe đạp và mũ bảo hiểm xe máy đều có một lớp vỏ cứng bọc ngoài một lớp lót xốp bị nén bẹp được, và được thử bằng cách thả xuống đe.
 
@@ -49,7 +49,7 @@ reviewed_by: ""
 - Một người bạn nói rằng xe nặng cần quãng đường dài hơn để dừng. Khi nào điều đó đúng, và khi nào không?
 - Vì sao một chiếc xe có đầu xe cứng và chắc lại không phải là chiếc xe an toàn nhất để ngồi?
 - Một chiếc mũ bảo hiểm bị rơi xuống sàn cứng trông vẫn nguyên. Bạn có còn dùng nó không?
-- Vì sao các thử nghiệm va chạm dùng hình nộm gắn gia tốc kế, mà không chỉ dùng một con số cho riêng chiếc xe?
+- Vì sao các thử nghiệm va chạm dùng hình nộm gắn gia tốc kế, mà không chỉ dùng một con số đo trên chiếc xe?
 - Vì sao HIC dùng lũy thừa 2,5 mà không chỉ dùng cực đại?
 
 ## Đi tiếp đến đâu

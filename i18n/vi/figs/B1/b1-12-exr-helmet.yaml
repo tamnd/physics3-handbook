@@ -1,5 +1,5 @@
 # The labels of figs/B1/b1-12-exr-helmet.py in Vietnamese.
-'crushing': 'nén'
+'crushing': 'bị nén'
 'bouncing back': 'bật lại'
 ? 'A graph of the force in kilonewtons, 0 to 7, against the crush in millimetres, 0 to 25. A straight line with an arrow rises from the origin to 5.92 kN at 23.4 mm. A second straight line with an arrow falls steeply from that point back to zero at 21.0 mm. The triangle between the two lines and the crush axis, from the origin to 21.0 mm, is shaded. Dashed lines mark 5.92 on the force axis and 23.4 mm on the crush axis.'
 : 'Đồ thị lực tính bằng kilôniutơn, từ 0 tới 7, theo quãng nén tính bằng milimét, từ 0 tới 25. Một đường thẳng có mũi tên đi lên từ gốc tọa độ tới 5,92 kN ở 23,4 mm. Một đường thẳng thứ hai có mũi tên đi xuống dốc từ điểm đó về không ở 21,0 mm. Tam giác nằm giữa hai đường và trục quãng nén, từ gốc tọa độ tới 21,0 mm, được tô màu. Các đường nét đứt đánh dấu 5,92 trên trục lực và 23,4 mm trên trục quãng nén.'

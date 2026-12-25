@@ -24,7 +24,7 @@ assert round(float(A.max()) / G, 1) == 41.7
 ALT = ("Two graphs of the deceleration in units of g, 0 to 45. Left: against the time in milliseconds, 0 to 100. "
        "The curve rises with wiggles, with peaks of about 25 near 14 ms, 28 near 25 ms and 31 near 43 ms and dips "
        "between them, climbs to a peak of about 42 at 64 ms and falls to zero near 90 ms. A dashed horizontal "
-       "line at 21.9, labelled at its left end, runs from 0 to 74 ms. Right: the same deceleration against the "
+       "line at 21.9, labelled below it near 55 ms, runs from 0 to 74 ms. Right: the same deceleration against the "
        "distance in metres, 0 to 0.8. The curve shows the same three wiggles between 0.1 and 0.6 m, climbs to its "
        "peak near 0.72 m and drops at its end, 0.74 m. A shaded rectangle of height 17.3, labelled, runs from 0 "
        "to 0.74 m.")
@@ -37,7 +37,7 @@ def crash_pulse(a, b):
     j = T <= 0.100
     a.curve(np.stack([T[j] * 1000, A[j] / G], axis=1), color="accent", width=1.1)
     a.segment((0, MEAN_T), (74, MEAN_T), color="ink", width=0.8, dash="dashed")
-    a.label((6, MEAN_T), r"21.9", pos="above", halo=True)
+    a.label((55, MEAN_T), r"21.9", pos="below", halo=True)
     a.caption = "against time"
     ph.plot_frame(b, 0, 0.8, -5, 45, x="x", y=r"a/g", xunit="m", xticks=[0, 0.2, 0.4, 0.6, 0.8],
                   yticks=[0, 10, 20, 30, 40], grid=False)

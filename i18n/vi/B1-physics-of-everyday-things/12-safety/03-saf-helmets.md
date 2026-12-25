@@ -1,7 +1,7 @@
 ---
 title: Mũ bảo hiểm
 source: content/B1-physics-of-everyday-things/12-safety/03-saf-helmets.md
-source_hash: "e469d63e"
+source_hash: "b2f83c19"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Xét một cái đầu nặng $\qty{4.7}{kg}$, bằng khối lượng của đ�
 
 Mills và Gilchrist thả một đầu giả bọc lớp da đầu bằng cao su dày $\qty{4}{mm}$ xuống một tấm thép phẳng [@mills2003]. Khi thả từ độ cao $\qty{10}{cm}$, lực tăng gần như tỉ lệ với độ lún của da đầu, thêm khoảng $\qty{2.8}{kN}$ cho mỗi milimét. Vậy cái đầu trần giống một lò xo rất cứng. Theo @eq:saf-spring-peak, với $k = \qty{2.8e6}{N/m}$, gia tốc hãm cực đại là
 $$ a_\mathrm{max} = v\sqrt{\frac{k}{m}} = \qty{5.42}{m/s} \times \sqrt{\frac{\qty{2.8e6}{N/m}}{\qty{4.7}{kg}}} = \qty{4180}{m/s^2} = 427\,g . $$
-Cái đầu dừng lại sau $\qty{7.0}{mm}$, trong $\qty{4.1}{ms}$. Đầu thật cứng hơn đầu giả, nên còn bị nặng hơn. Các tác giả ghi chú rằng không thể làm thử nghiệm thả đầu giả không đội mũ từ độ cao $\qty{1.5}{m}$, vì cú va đập sẽ làm hỏng các thiết bị đo bên trong nó.
+Theo mô hình lò xo, cái đầu dừng lại sau $\qty{7.0}{mm}$, trong một phần tư chu kì, $\qty{2.0}{ms}$. Sau đó lò xo của mô hình trả lại toàn bộ năng lượng, nên cả xung, tính cả lần bật lại, kéo dài $\qty{4.1}{ms}$. Nhưng $\qty{7.0}{mm}$ lớn hơn bề dày $\qty{4}{mm}$ của lớp da đầu bằng cao su. Lớp da đầu sẽ bị ép sát vào xương, nên cực đại thật còn cao hơn nữa. Đầu thật cứng hơn đầu giả, nên còn bị nặng hơn. Các tác giả ghi chú rằng không thể làm thử nghiệm thả đầu giả không đội mũ từ độ cao $\qty{1.5}{m}$, vì cú va đập sẽ làm hỏng các thiết bị đo bên trong nó.
 
 ## Mặt cắt của một chiếc mũ bảo hiểm
 
@@ -56,7 +56,7 @@ và lực là $F = \qty{4.7}{kg} \times \qty{2452}{m/s^2} = \qty{11.5}{kN}$.
 *Kiểm tra.* Đầu dừng lại trong $2s/v = \qty{2.2}{ms}$. Sáu milimét nén với lực không đổi là đủ để đạt phép thử. Lớp lót thật dày 25 tới $\qty{30}{mm}$ [@mills2003]. Các đoạn tiếp theo giải thích vì sao.
 :::
 
-Có hai lí do cho phần dày thêm. Thứ nhất, 250 $g$ là ranh giới giữa đạt và không đạt, không phải một mức an toàn. Mills và Gilchrist đề nghị rằng một chiếc mũ tốt giữ lực cực đại dưới $\qty{10}{kN}$, khoảng 200 $g$, và để lớp xốp bị nén tới khoảng $90\,\%$ vào cuối phép thử [@mills2003]. Lực nhỏ hơn thì cần quãng nén dài hơn.
+Có hai lí do cho phần dày thêm. Thứ nhất, 250 $g$ là ranh giới giữa đạt và không đạt, không phải một mức an toàn. Mills và Gilchrist đề nghị rằng một chiếc mũ tốt giữ lực cực đại dưới $\qty{10}{kN}$, tức là khoảng 220 $g$ với một cái đầu nặng $\qty{4.7}{kg}$. Khi đó lớp xốp nên bị nén tới khoảng $90\,\%$ vào cuối phép thử [@mills2003]. Lực nhỏ hơn thì cần quãng nén dài hơn.
 
 Thứ hai, đầu thì tròn. Khi chiếc mũ chạm một mặt đường phẳng, lúc đầu chỉ một vùng xốp nhỏ bị nén. Đầu càng lún vào, vùng đó càng rộng ra. Một quả cầu bán kính $R$ lún sâu một đoạn $x$ vào một mặt phẳng thì vùng tiếp xúc có diện tích $2\pi R x$, khi $x$ nhỏ so với $R$. Với lớp xốp có ứng suất chảy $\sigma$, lực là
 $$ F = 2\pi R \sigma\, x . $$ {#eq:saf-helmet-spring}
@@ -70,13 +70,13 @@ Lực tác dụng lên đầu theo quãng nén của lớp lót, cho một cái 
 
 Mills và Gilchrist đo lực theo quãng nén của một chiếc mũ thật trên một mặt phẳng, ở tốc độ $\qty{5.4}{m/s}$ [@mills2003]. Lực tăng gần như theo một đường thẳng, với hệ số góc $\qty{253}{N/mm}$. Đặt $k = \qty{2.53e5}{N/m}$ vào mô hình lò xo:
 $$ a_\mathrm{max} = \qty{5.42}{m/s} \times \sqrt{\frac{\qty{2.53e5}{N/m}}{\qty{4.7}{kg}}} = \qty{1.26e3}{m/s^2} = 128\,g . $$
-Lớp xốp bị nén $\qty{23}{mm}$, và xung kéo dài $\qty{13.5}{ms}$. Cực đại đo được của chính chiếc mũ đó trong phép thử là 132 $g$. @fig:saf-head-drop so sánh cái đầu có và không có mũ.
+Lớp xốp bị nén $\qty{23}{mm}$, và cái đầu dừng lại trong một phần tư chu kì, $\qty{6.8}{ms}$. Cả xung của mô hình, tính cả lần bật lại, kéo dài $\qty{13.5}{ms}$. Cực đại đo được của chính chiếc mũ đó trong phép thử là 132 $g$. @fig:saf-head-drop so sánh cái đầu có và không có mũ.
 
 ::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9}
-Gia tốc hãm của một cái đầu nặng $\qty{4.7}{kg}$ đập xuống mặt phẳng với tốc độ $\qty{5.42}{m/s}$, theo mô hình lò xo. Có mũ ($\qty{253}{N/mm}$, hệ số góc do @mills2003 đo), xung đạt cực đại 128 $g$ và kéo dài $\qty{13.5}{ms}$. Không có mũ (đầu giả có da đầu, $\qty{2800}{N/mm}$), xung đạt cực đại 427 $g$ và kéo dài $\qty{4.1}{ms}$. Đường nét đứt là giới hạn 250 $g$ của EN 1078 [@en1078].
+Gia tốc hãm của một cái đầu nặng $\qty{4.7}{kg}$ đập xuống mặt phẳng với tốc độ $\qty{5.42}{m/s}$, theo mô hình lò xo. Mô hình trả lại toàn bộ năng lượng, nên mỗi xung gồm cả lần bật lại. Có mũ ($\qty{253}{N/mm}$, hệ số góc do @mills2003 đo), xung đạt cực đại 128 $g$ và kéo dài $\qty{13.5}{ms}$. Không có mũ (đầu giả có da đầu, $\qty{2800}{N/mm}$), xung đạt cực đại 427 $g$ và kéo dài $\qty{4.1}{ms}$. Đường nét đứt là giới hạn 250 $g$ của EN 1078 [@en1078].
 :::
 
-Đây là câu trả lời cho câu hỏi của chương. Xung lượng là như nhau dù có mũ hay không, nên hai xung của @fig:saf-head-drop có cùng diện tích. Chiếc mũ kéo dài cú dừng từ $\qty{7}{mm}$ lên $\qty{23}{mm}$, và từ $\qty{4}{ms}$ lên $\qty{13}{ms}$. Cực đại giảm từ 427 $g$ xuống 128 $g$, hơn ba lần. Vài xentimét là nhiều, vì quãng đường mà chúng thay thế chỉ có vài milimét.
+Đây là câu trả lời cho câu hỏi của chương. Trong mô hình, cái đầu luôn bật ngược lại với đúng tốc độ lúc nó lao tới. Vì vậy, trong phạm vi mô hình, xung lượng là như nhau dù có mũ hay không, và hai xung của @fig:saf-head-drop có cùng diện tích. Chiếc mũ kéo dài cú dừng từ $\qty{7}{mm}$ lên $\qty{23}{mm}$, và từ $\qty{2.0}{ms}$ lên $\qty{6.8}{ms}$. Cực đại giảm từ 427 $g$ xuống 128 $g$, hơn ba lần. Lớp xốp thật không bật lại như mô hình. Nó giữ lại khoảng $90\,\%$ năng lượng (@exr:saf-helmet-curve), nên cái đầu gần như không bật lại, và xung thật ngắn hơn xung của mô hình. Vài xentimét là nhiều, vì quãng đường mà chúng thay thế chỉ có vài milimét.
 
 ## Chỉ số chấn thương đầu
 
@@ -88,7 +88,7 @@ $$ \mathrm{HIC} = (t_2 - t_1)\, \bar a^{\,2.5} , \qquad \bar a = \frac{1}{t_2 - 
 trên mọi cửa sổ không dài hơn một độ rộng cho trước, với $t_2 - t_1$ tính bằng giây. Với độ rộng $\qty{15}{ms}$, nó được gọi là HIC15.
 :::
 
-Số mũ 2,5 có lợi cho xung ngắn. Với một xung có gia tốc không đổi $a_0$ kéo dài một thời gian $T$ ngắn hơn cửa sổ, cửa sổ tốt nhất chính là cả xung, và $\mathrm{HIC} = T a_0^{2{,}5}$. Một xung 100 $g$ trong $\qty{10}{ms}$ cho $0{,}010 \times 100^{2{,}5} = 1000$. Giảm thời gian đi một nửa thì có thể tăng gia tốc lên $2^{1/2{,}5} = 1{,}32$ lần mà HIC vẫn như cũ.
+Số mũ 2,5 tác động theo hai chiều. Với một xung có gia tốc không đổi $a_0$ kéo dài một thời gian $T$ ngắn hơn cửa sổ, cửa sổ tốt nhất chính là cả xung, và $\mathrm{HIC} = T a_0^{2{,}5}$. Một xung 100 $g$ trong $\qty{10}{ms}$ cho $0{,}010 \times 100^{2{,}5} = 1000$. Với cùng một gia tốc, xung ngắn hơn thì nhẹ hơn. Giảm thời gian đi một nửa thì có thể tăng gia tốc lên $2^{1/2{,}5} = 1{,}32$ lần mà HIC vẫn như cũ. Với cùng một độ biến thiên tốc độ $a_0 T$, xung ngắn hơn thì nặng hơn. Giảm thời gian đi một nửa thì gia tốc tăng gấp đôi, nên HIC tăng $2^{1{,}5} = 2{,}8$ lần.
 
 ::: example ex:saf-hic (HIC của một xung nửa hình sin)
 Một xung ở đầu tăng rồi giảm theo nửa hình sin, với cực đại 100 $g$ và thời gian kéo dài $\qty{10}{ms}$. Tìm HIC của nó.
@@ -97,7 +97,7 @@ Một xung ở đầu tăng rồi giảm theo nửa hình sin, với cực đạ
 
 *Lời giải.* Một cửa sổ có độ rộng $w$, có tâm ở đỉnh, có trung bình
 $$ \bar a = \frac{2 a_\mathrm{max} T}{\pi w} \sin\frac{\pi w}{2T} , $$
-suy ra từ tích phân của hàm sin. Cả xung, $w = \qty{10}{ms}$, cho $\bar a = 63{,}7\,g$ và $\mathrm{HIC} = 323$. Đoạn $\qty{4.0}{ms}$ ở giữa cho $93{,}6\,g$ nhưng chỉ được $338$. Ở khoảng giữa hai cửa sổ đó, đoạn $\qty{6.7}{ms}$ ở giữa, từ 1,65 tới $\qty{8.35}{ms}$, cho $\bar a = 82{,}5\,g$ và
+suy ra từ tích phân của hàm sin. Cả xung, $w = \qty{10}{ms}$, cho $\bar a = 63{,}7\,g$ và $\mathrm{HIC} = 323$. Đoạn $\qty{4.0}{ms}$ ở giữa cho $93{,}6\,g$ nhưng chỉ được $339$. Ở khoảng giữa hai cửa sổ đó, đoạn $\qty{6.7}{ms}$ ở giữa, từ 1,65 tới $\qty{8.35}{ms}$, cho $\bar a = 82{,}5\,g$ và
 $$ \mathrm{HIC} = 0.0067 \times 82.5^{2.5} = 415 . $$
 Một máy tính thử mọi cửa sổ cũng tìm ra cùng cửa sổ tốt nhất và cùng giá trị.
 
@@ -107,14 +107,14 @@ Một máy tính thử mọi cửa sổ cũng tìm ra cùng cửa sổ tốt nh�
 @fig:saf-hic cho thấy chỉ số này áp dụng cho đầu của hai hình nộm trong vụ va chạm ở phần mở đầu. Hình nộm ở ghế hành khách, mô phỏng một phụ nữ nhỏ người, đạt cực đại 59 $g$ ở thời điểm $\qty{77}{ms}$. Cửa sổ $\qty{15}{ms}$ tệ nhất của nó kéo dài từ 67,8 tới $\qty{82.8}{ms}$, với trung bình 54,9 $g$, và HIC15 của nó là 335. Người lái có 140. Giới hạn của phép thử cho cả hai là 700 [@mga2017camry]. Cả hai đầu đều chạm túi khí, không chạm vô lăng hay bảng táp lô.
 
 ::: figure fig:saf-hic {fig=b1-12-hic width=1}
-(a) Gia tốc của đầu hai hình nộm trong vụ va chạm của @fig:saf-opening [@nhtsa10146]. Các cửa sổ tô màu là đoạn $\qty{15}{ms}$ tệ nhất của mỗi hình nộm, với HIC15 bằng 335 cho hành khách và 140 cho người lái, đúng như báo cáo của thử nghiệm [@mga2017camry]. (b) Xung nửa hình sin của @ex:saf-hic, 100 $g$ trong $\qty{10}{ms}$. Cửa sổ tệ nhất của nó là đoạn $\qty{6.7}{ms}$ ở giữa, và HIC của nó là 415.
+(a) Gia tốc của đầu hai hình nộm trong vụ va chạm của @fig:saf-opening [@nhtsa10146]. Các cửa sổ tô màu là đoạn $\qty{15}{ms}$ tệ nhất của mỗi hình nộm. HIC15 của chúng là 335 cho hành khách và 140 cho người lái, đúng như báo cáo của thử nghiệm [@mga2017camry]. (b) Xung nửa hình sin của @ex:saf-hic, 100 $g$ trong $\qty{10}{ms}$. Cửa sổ tệ nhất của nó là đoạn $\qty{6.7}{ms}$ ở giữa, và HIC của nó là 415.
 :::
 
-Với chiếc mũ của @fig:saf-head-drop, nửa hình sin 128 $g$ trong $\qty{13.5}{ms}$ có HIC khoảng 1050. Đầu trần có khoảng 6300. EN 1078 chỉ giới hạn gia tốc cực đại, và trong mô hình này một chiếc mũ đạt phép thử vẫn có thể cho HIC gần 1000. Một lớp xốp bị nén với lực không đổi trên cùng $\qty{23}{mm}$ đó sẽ cho 64 $g$ trong $\qty{8.6}{ms}$, với HIC bằng 280. Phần lớn bề dày của lớp lót là để bù cho hình dạng tròn của đầu.
+Với chiếc mũ của @fig:saf-head-drop, nửa hình sin 128 $g$ trong $\qty{13.5}{ms}$ có HIC khoảng 1050. Đầu trần có khoảng 6300. Cả hai đều là giá trị trên, vì lớp lót thật giữ lại phần lớn năng lượng và xung của nó ngắn hơn. EN 1078 chỉ giới hạn gia tốc cực đại, và trong mô hình này một chiếc mũ đạt phép thử vẫn có thể cho HIC gần 1000. Một lớp xốp bị nén với lực không đổi trên cùng $\qty{23}{mm}$ đó sẽ cho 64 $g$ trong $\qty{8.6}{ms}$, với HIC bằng 280. Phần lớn bề dày của lớp lót là để bù cho hình dạng tròn của đầu.
 
 ## Mũ bảo hiểm trên đường
 
-Mũ bảo hiểm có cứu sống người trên đường thật không? Một bài tổng quan các nghiên cứu về tai nạn xe máy cho thấy đội mũ làm giảm nguy cơ tử vong khoảng $42\,\%$, và nguy cơ chấn thương đầu khoảng $69\,\%$ [@liu2008]. Việt Nam bắt buộc mọi người đi xe máy đội mũ bảo hiểm từ ngày 15 tháng 12 năm 2007. Ở 20 bệnh viện, người ta so sánh ba tháng sau khi luật có hiệu lực với ba tháng trước đó. Trong số những người bị thương do tai nạn giao thông, nguy cơ chấn thương đầu giảm khoảng $16\,\%$, và nguy cơ tử vong giảm khoảng $18\,\%$ [@passmore2010]. Một chiếc mũ không cài quai, hoặc không vừa đầu, có thể văng ra trước khi đầu chạm đất. Các con số trên tính cả những chiếc mũ đội như người ta vẫn đội trên thực tế.
+Mũ bảo hiểm có cứu sống người trên đường thật không? Một bài tổng quan các nghiên cứu về tai nạn xe máy xem xét nguy cơ tử vong và nguy cơ chấn thương đầu [@liu2008]. Đội mũ làm nguy cơ thứ nhất giảm khoảng $42\,\%$, và nguy cơ thứ hai giảm khoảng $69\,\%$. Việt Nam bắt buộc mọi người đi xe máy đội mũ bảo hiểm từ ngày 15 tháng 12 năm 2007. Ở 20 bệnh viện, người ta so sánh ba tháng sau khi luật có hiệu lực với ba tháng trước đó. Trong số những người bị thương do tai nạn giao thông, nguy cơ chấn thương đầu giảm khoảng $16\,\%$, và nguy cơ tử vong giảm khoảng $18\,\%$ [@passmore2010]. Một chiếc mũ không cài quai, hoặc không vừa đầu, có thể văng ra trước khi đầu chạm đất. Các con số trên tính cả những chiếc mũ đội như người ta vẫn đội trên thực tế.
 
 ::: check chk:saf-helmets
 1. Một lớp lót đẩy với lực không đổi $\qty{5.0}{kN}$ lên một cái đầu nặng $\qty{4.7}{kg}$ đập xuống đường với tốc độ $\qty{5.42}{m/s}$. Tìm gia tốc hãm theo đơn vị $g$ và quãng nén.

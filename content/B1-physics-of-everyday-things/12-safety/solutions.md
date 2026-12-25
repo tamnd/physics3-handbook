@@ -74,15 +74,15 @@ so you hit at $\qty{18.2}{m/s}$, about $\qty{65}{km/h}$. The two-second gap prot
 :::
 
 ::: answer exr:saf-skid
-(a) $\qty{60}{km/h}$. (b) $\qty{48}{km/h}$. (c) $\qty{64}{km/h}$. (d) See the solution.
+(a) $\qty{59}{km/h}$. (b) $\qty{48}{km/h}$. (c) $\qty{62}{km/h}$. (d) See the solution.
 :::
 
 ::: solution exr:saf-skid
-(a) While the wheels are locked, the friction of the road gives the deceleration $\mu g = 0.8 \times \const{g_n} = \qty{7.85}{m/s^2}$. A car that stops at the end of the marks had at their start $v_0^2 = 2 \times \qty{7.85}{m/s^2} \times \qty{18}{m} = \qty{282}{m^2/s^2}$, so $v_0 = \qty{16.8}{m/s}$, which is $\qty{60}{km/h}$.
+(a) While the wheels are locked, the friction of the road gives the deceleration $\mu g = 0.75 \times \const{g_n} = \qty{7.35}{m/s^2}$. A car that stops at the end of the marks had at their start $v_0^2 = 2 \times \qty{7.35}{m/s^2} \times \qty{18}{m} = \qty{265}{m^2/s^2}$, so $v_0 = \qty{16.3}{m/s}$, which is $\qty{59}{km/h}$.
 
 (b) With $\mu = 0.5$ the deceleration is $\qty{4.90}{m/s^2}$, and $v_0^2 = \qty{176}{m^2/s^2}$. Then $v_0 = \qty{13.3}{m/s}$, which is $\qty{48}{km/h}$. The same marks mean a lower speed on a wet road, because the wet road takes speed away more slowly.
 
-(c) The car still had $\qty{20}{km/h} = \qty{5.56}{m/s}$ at the post. By @eq:const-a-speed, $v_0^2 = (\qty{5.56}{m/s})^2 + \qty{282}{m^2/s^2} = \qty{313}{m^2/s^2}$, so $v_0 = \qty{17.7}{m/s}$, which is $\qty{64}{km/h}$.
+(c) The car still had $\qty{20}{km/h} = \qty{5.56}{m/s}$ at the post. By @eq:const-a-speed, $v_0^2 = (\qty{5.56}{m/s})^2 + \qty{265}{m^2/s^2} = \qty{296}{m^2/s^2}$, so $v_0 = \qty{17.2}{m/s}$, which is $\qty{62}{km/h}$.
 
 (d) The marks record only the part of the stop with the wheels locked. The driver may have braked for a short time before the wheels locked, and the car lost some speed then. A car with anti-lock brakes leaves faint marks or none. The speed from the marks is therefore the least speed the car could have had.
 :::
@@ -126,7 +126,7 @@ Take the direction in which the large car moves as positive. Then the small car 
 :::
 
 ::: solution exr:saf-head-on
-(a) The speed is $\qty{50}{km/h} = \qty{13.89}{m/s}$. The total momentum is $\qty{2400}{kg} \times \qty{13.89}{m/s} - \qty{1200}{kg} \times \qty{13.89}{m/s} = \qty{16670}{kg m/s}$. Just after the crash it is shared by $\qty{3600}{kg}$, so the common velocity is $\qty{16670}{kg m/s}/\qty{3600}{kg} = \qty{4.63}{m/s}$, in the direction of the large car.
+(a) The speed is $\qty{50}{km/h} = \qty{13.89}{m/s}$. The total momentum is $\qty{2400}{kg} \times \qty{13.89}{m/s} - \qty{1200}{kg} \times \qty{13.89}{m/s} = \qty{16670}{kg m/s}$. After the crash it is shared by $\qty{3600}{kg}$, so the common velocity is $\qty{16670}{kg m/s}/\qty{3600}{kg} = \qty{4.63}{m/s}$, in the direction of the large car.
 
 (b) The small car goes from $\qty{13.89}{m/s}$ one way to $\qty{4.63}{m/s}$ the other way, a change of $\qty{18.52}{m/s}$, or $\qty{66.7}{km/h}$. The large car goes from $\qty{13.89}{m/s}$ to $\qty{4.63}{m/s}$ in the same direction, a change of $\qty{9.26}{m/s}$, or $\qty{33.3}{km/h}$. The small car is hit as if it had driven into a wall at $\qty{67}{km/h}$.
 
@@ -188,7 +188,7 @@ Take the direction in which the large car moves as positive. Then the small car 
 :::
 
 ::: hint exr:saf-liner-scaling
-In (b), write $t\,a_\mathrm{max}^{2.5}$ with the results of (a) and collect the powers of $k$, $m$ and $v$. In (d), set the factor of (b) to one.
+In (b), write $t_\mathrm{s}\,a_\mathrm{max}^{2.5}$ with the results of (a) and collect the powers of $k$, $m$ and $v$. In (d), set the factor of (b) to one.
 :::
 
 ::: answer exr:saf-liner-scaling
@@ -196,10 +196,10 @@ In (b), write $t\,a_\mathrm{max}^{2.5}$ with the results of (a) and collect the 
 :::
 
 ::: solution exr:saf-liner-scaling
-(a) The derivation gives the crush $d = v\sqrt{m/k}$. The peak is $a_\mathrm{max} = v^2/d = v^2/(v\sqrt{m/k}) = v\sqrt{k/m}$. The time is $\pi d/(2v) = \frac{\pi}{2}\sqrt{m/k}$.
+(a) The derivation gives the crush $d = v\sqrt{m/k}$. The peak is $a_\mathrm{max} = v^2/d = v^2/(v\sqrt{m/k}) = v\sqrt{k/m}$. The stop takes a quarter of a period, $t_\mathrm{s} = \pi d/(2v) = \frac{\pi}{2}\sqrt{m/k}$, and the whole pulse lasts twice as long.
 
-(b) Multiply the time by the peak to the power 2.5:
-$$ t\,a_\mathrm{max}^{2.5} = \frac{\pi}{2}\left(\frac{m}{k}\right)^{0.5} \left(\frac{k}{m}\right)^{1.25} v^{2.5} = \frac{\pi}{2}\left(\frac{k}{m}\right)^{0.75} v^{2.5} . $$
+(b) Multiply the time of the stop by the peak to the power 2.5:
+$$ t_\mathrm{s}\,a_\mathrm{max}^{2.5} = \frac{\pi}{2}\left(\frac{m}{k}\right)^{0.5} \left(\frac{k}{m}\right)^{1.25} v^{2.5} = \frac{\pi}{2}\left(\frac{k}{m}\right)^{0.75} v^{2.5} . $$
 For a given head, the HIC grows as $k^{0.75} v^{2.5}$.
 
 (c) The factor is $1.1^{2.5} = 1.27$. A head that hits $10\,\%$ faster gets a HIC $27\,\%$ higher.

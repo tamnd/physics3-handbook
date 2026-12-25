@@ -84,5 +84,5 @@ def opening(a, b):
     j = TO <= 0.120
     f.curve((TO[j] * 1000, AO[j] / G), color="accent", width=1.2)
     b.text(f(47, 36), "cabin", pos="left")
-    b.text(f(92, 30), "chest", pos="right", color="accent")
+    b.text(f(99, 31), "chest", pos="right", color="accent")
     b.caption = "the deceleration"

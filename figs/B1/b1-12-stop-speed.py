@@ -34,4 +34,4 @@ def stop_speed(c):
         c.point((50, total(50, road)), r=1.8)
     c.text((84, 57), "dry", pos="right", color="accent", halo=True)
     c.text((65, 92), "wet", pos="right", halo=True)
-    c.text((90, 37.5), "reaction", pos="below", halo=True)
+    c.text((92, 32), "reaction", pos="below", halo=True)
