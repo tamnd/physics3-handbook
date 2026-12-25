@@ -5,7 +5,7 @@ description: >-
 slug: computational-physics
 level: undergraduate
 year: 2
-budget: 432  # the first budget of docs/plan/volumes/F5.md, section 2.3: 394 pages of chapters and 38 of apparatus
+budget: 448  # docs/plan/volumes/F5.md, section 2.3: 410 pages of chapters and 38 of apparatus; chapters 1 and 2 set from their drafts to 38 and 34 (#390)
 prerequisites: [F3, M1]
 math3: [C1]
 units: SI
@@ -27,6 +27,6 @@ chapters:
   - 13-metropolis
   - 14-molecular-dynamics
 source: content/F5-computational-physics/volume.yaml
-source_hash: "bb0d3cc6"
+source_hash: "29299b10"
 translator: agent
 reviewed_by: ""

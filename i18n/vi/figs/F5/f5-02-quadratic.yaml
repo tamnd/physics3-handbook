@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-02-quadratic.py in Vietnamese.
+'$|\text{relative error}|$': '$|\text{sai số tương đối}|$'
+'school formula': 'công thức phổ thông'
+'from the product': 'suy từ tích'
+'A graph with logarithmic scales of the size of the relative error of the small root, from 10 to the -17 to 1, against B, from 10 to 10 to the 10. A dashed line labelled epsilon B squared over 4 rises from about 10 to the -14 at B = 10 to 1 near B = 10 to the 8. Filled dots, labelled school formula, rise with it, scattered below it, and stay at 1 from about B = 10 to the 8 on. Hollow dots, labelled from the product, stay between 10 to the -17 and 10 to the -16 at every B.': 'Một đồ thị với thang lôgarit của độ lớn sai số tương đối của nghiệm nhỏ, từ 10 mũ −17 đến 1, theo B, từ 10 đến 10 mũ 10. Một đường nét đứt có nhãn epsilon nhân B bình phương chia 4 đi lên từ khoảng 10 mũ −14 tại B = 10 tới 1 gần B = 10 mũ 8. Các chấm đặc, có nhãn công thức phổ thông, đi lên theo nó, rải rác bên dưới nó, và nằm ở 1 từ khoảng B = 10 mũ 8 trở đi. Các chấm rỗng, có nhãn suy từ tích, nằm giữa 10 mũ −17 và 10 mũ −16 ở mọi B.'

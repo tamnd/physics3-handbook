@@ -1,0 +1,9 @@
+key: ieee2019
+type: standard
+title: IEEE Standard for Floating-Point Arithmetic
+publisher: IEEE Computer Society
+year: 2019
+number: IEEE Std 754-2019
+doi: 10.1109/IEEESTD.2019.8766229
+open: false
+note: The standard that fixes the binary64 format of a float64, rounding to nearest with ties to even, the subnormal numbers, the infinities and NaN. It revises the standards of 1985 and 2008. F5 Chapter 2 states its rules for float64 and float32.

@@ -5966,3 +5966,8 @@ entries:
     home: F5
     source: translation of the English term
     note: a check that the error of a model falls at the rate of the order of its method when the step is halved
+  - en: reduced units
+    vi: đơn vị rút gọn
+    home: F5
+    source: university textbooks
+    note: units built from the scales of a model, as sigma, epsilon and tau for argon; rút gọn as in khối lượng rút gọn
