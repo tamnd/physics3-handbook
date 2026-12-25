@@ -93,7 +93,7 @@ phbFigure("pwr-sankey", (function () {
       out.push(tx("lab", XE + HEAD + 8, ym - 3, sym("U", "g") + " = " + J(m.Eu)));
       out.push(tx("lab", XE + HEAD + 8, ym + 12, "(" + t.num(m.etap, 0) + " %)"));
       loss.forEach(function (e, j) { out.push(tx("lab", tips[j], YE + HEAD + 13, J(e), "middle")); });
-      out.push(tx("lab", XS[0] + S * keep[0] / 4 + 2, YE - 6, WORDS.th[vi], "end"));
+      out.push(tx("lab", XS[0] + S * keep[0] / 4 + 2, YE - 10, WORDS.th[vi], "end"));   // left of the waste of the station
       return out.join("");
     }
   };

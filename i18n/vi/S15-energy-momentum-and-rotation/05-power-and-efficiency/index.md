@@ -44,5 +44,5 @@ Mỗi câu hỏi dưới đây kiểm tra một ý ở một chương trước, 
 Hai ô tô có cùng hình dạng, nên không khí đẩy lên chúng như nhau, @fig:pwr-predict. Động cơ của ô tô thứ hai có công suất gấp đôi ô tô thứ nhất. Ô tô thứ hai có tốc độ tối đa gấp đôi không? Hãy viết câu trả lời cùng lí do. Bạn sẽ tìm thấy đáp án ở @sec:pwr-force-times-velocity.
 
 ::: figure fig:pwr-predict {fig=s15-05-predict width=0.6}
-Hai ô tô cùng hình dạng. Động cơ của ô tô ở dưới có công suất gấp đôi. Hãy dự đoán: tốc độ tối đa của nó so với ô tô kia thế nào?
+Hai ô tô cùng hình dạng. Động cơ của ô tô ở dưới có công suất gấp đôi. Hãy dự đoán: tốc độ tối đa của ô tô này so với ô tô kia thế nào?
 :::
