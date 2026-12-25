@@ -1,0 +1,141 @@
+# S15, chapter 5, fig:pwr-lab-plot (04-pwr-stairs-lab.md). The simulated lab of ex:pwr-stairs-result: a pupil of
+# 55.0 kg climbs 16 steps, each 0.170 m high, so Delta h = 2.72 m and m g Delta h = 1467.6 J. The slider T sets the
+# pace, the time of one climb at a steady pace (8.0 s in the text), from a brisk 5.0 s to a slow 12.0 s. The slider s
+# sets the typical size of the scatter of the times (0.25 s in the text), from 0.10 s to 0.50 s. The five times keep
+# the pattern of tbl:pwr-lab-times: each differs from T by its offset in the text times s / 0.25, rounded to 0.01 s.
+# Then the method of the text: half the range to one figure is Delta t, the mean to the same place is t, P = m g
+# Delta h / t, and Delta P / P = Delta t / t. At the start values it is the still figs/S15/s15-05-lab-plot.py: the
+# times 8.19 s, 8.33 s, 7.81 s, 7.79 s and 8.09 s, the mean 8.042 s, t = 8.0 s +- 0.3 s and P = 183 W +- 7 W.
+inputs:
+  - key: T
+    label:
+      en: "Pace: the time of one climb (s)"
+      vi: "Nhịp leo: thời gian của một lần leo (s)"
+    min: 5
+    max: 12
+    step: 0.1
+    start: 8
+  - key: s
+    label:
+      en: "Typical size of the scatter of the times (s)"
+      vi: "Độ lớn thường gặp của độ phân tán thời gian (s)"
+    min: 0.1
+    max: 0.5
+    step: 0.05
+    start: 0.25
+readout:
+  - key: dh
+    label:
+      en: "Height of the flight, Δ<var>h</var> = 16 × 0.170 m"
+      vi: "Độ cao của dãy cầu thang, Δ<var>h</var> = 16 × 0,170 m"
+    unit: "m"
+    digits: 2
+  - key: E
+    label:
+      en: "Gain in <var>U</var><sub>g</sub>, <var>m</var><var>g</var>Δ<var>h</var>"
+      vi: "Độ tăng <var>U</var><sub>g</sub>, <var>m</var><var>g</var>Δ<var>h</var>"
+    unit: "J"
+    digits: 1
+  - key: mean
+    label:
+      en: "Mean of the five times"
+      vi: "Trung bình của năm thời gian"
+    unit: "s"
+    digits: 3
+  - key: half
+    label:
+      en: "Half the range of the times"
+      vi: "Nửa khoảng biến thiên của các thời gian"
+    unit: "s"
+    digits: 3
+  - key: tr
+    label:
+      en: "Time of the climb, <var>t</var>"
+      vi: "Thời gian leo, <var>t</var>"
+    unit: "s"
+    digits: 1
+  - key: dt
+    label:
+      en: "Its uncertainty, Δ<var>t</var>"
+      vi: "Độ bất định của thời gian, Δ<var>t</var>"
+    unit: "s"
+    digits: 1
+  - key: rel
+    label:
+      en: "Relative uncertainty, Δ<var>t</var> / <var>t</var>"
+      vi: "Độ bất định tỉ đối, Δ<var>t</var> / <var>t</var>"
+    unit: "%"
+    digits: 2
+  - key: P
+    label:
+      en: "Power, <var>P</var> = <var>m</var><var>g</var>Δ<var>h</var> / <var>t</var>"
+      vi: "Công suất, <var>P</var> = <var>m</var><var>g</var>Δ<var>h</var> / <var>t</var>"
+    unit: "W"
+    digits: 2
+  - key: dP
+    label:
+      en: "Its uncertainty, Δ<var>P</var> = <var>P</var> Δ<var>t</var> / <var>t</var>"
+      vi: "Độ bất định của công suất, Δ<var>P</var> = <var>P</var> Δ<var>t</var> / <var>t</var>"
+    unit: "W"
+    digits: 2
+  - key: Pr
+    label:
+      en: "The result, <var>P</var> rounded to the place of Δ<var>P</var>"
+      vi: "Kết quả, <var>P</var> làm tròn tới hàng của Δ<var>P</var>"
+    unit: "W"
+    digits: 0
+  - key: dPr
+    label:
+      en: "with Δ<var>P</var> to one figure"
+      vi: "với Δ<var>P</var> lấy một chữ số"
+    unit: "W"
+    digits: 0
+# The say compares the time t with the 8.0 s of the lab: as long, faster or slower. Each case states that the useful
+# energy of a steady climb is m g Delta h, that the same work in less time is more power, and that the uncertainty of
+# the power comes from the spread of the times, with the same share as that of t.
+say:
+  lab:
+    en: "At a steady pace, the useful energy is the gain in gravitational potential energy, m g Δh = {E} J. The climbs take as long as in the lab, {tr} s ± {dt} s, so P = {Pr} W ± {dPr} W. The same work in less time would give more power. The spread of the times sets the uncertainty: {dt} s is {rel} % of {tr} s, so P is uncertain by {rel} % too."
+    vi: "Khi leo đều, năng lượng có ích là độ tăng thế năng trọng trường, m g Δh = {E} J. Các lần leo mất thời gian như trong bài thực hành, {tr} s ± {dt} s, nên P = {Pr} W ± {dPr} W. Cùng một công trong thời gian ngắn hơn sẽ cho công suất lớn hơn. Độ bất định đến từ độ phân tán thời gian: {dt} s là {rel} phần trăm của {tr} s. Công suất cũng bất định {rel} phần trăm."
+  faster:
+    en: "At a steady pace, the useful energy is the gain in gravitational potential energy, m g Δh = {E} J. These climbs are faster than in the lab. The same work in less time, {tr} s ± {dt} s, gives more power: P = {Pr} W ± {dPr} W. The spread of the times sets the uncertainty: {dt} s is {rel} % of {tr} s, so P is uncertain by {rel} % too."
+    vi: "Khi leo đều, năng lượng có ích là độ tăng thế năng trọng trường, m g Δh = {E} J. Các lần leo này nhanh hơn trong bài thực hành. Cùng một công trong thời gian ngắn hơn, {tr} s ± {dt} s, cho công suất lớn hơn: P = {Pr} W ± {dPr} W. Độ bất định đến từ độ phân tán thời gian: {dt} s là {rel} phần trăm của {tr} s. Công suất cũng bất định {rel} phần trăm."
+  slower:
+    en: "At a steady pace, the useful energy is the gain in gravitational potential energy, m g Δh = {E} J. These climbs are slower than in the lab. The same work in more time, {tr} s ± {dt} s, gives less power: P = {Pr} W ± {dPr} W. The spread of the times sets the uncertainty: {dt} s is {rel} % of {tr} s, so P is uncertain by {rel} % too."
+    vi: "Khi leo đều, năng lượng có ích là độ tăng thế năng trọng trường, m g Δh = {E} J. Các lần leo này chậm hơn trong bài thực hành. Cùng một công trong thời gian dài hơn, {tr} s ± {dt} s, cho công suất nhỏ hơn: P = {Pr} W ± {dPr} W. Độ bất định đến từ độ phân tán thời gian: {dt} s là {rel} phần trăm của {tr} s. Công suất cũng bất định {rel} phần trăm."
+
+# The values, from python3 (~/physics3/s14/mb10/stairs_vals.py) with the same steps as the model, the times counted
+# in hundredths of a second; the script also runs every setting of the sliders and finds Delta P of 1 W or more and
+# Delta t from 0.1 s to 0.5 s at each.
+checks:
+  # the start values: tbl:pwr-lab-times and ex:pwr-stairs-result, 8.042 s, 8.0 s +- 0.3 s, 183.45 W, 183 W +- 7 W
+  - in: {}
+    out: {t1: 8.19, t2: 8.33, t3: 7.81, t4: 7.79, t5: 8.09, dh: 2.72, E: 1467.5760000000002, mean: 8.042, half: 0.27, tr: 8.0, dt: 0.3, rel: 3.75, P: 183.44700000000003, dP: 6.879262500000001, Pr: 183, dPr: 7, say: lab}
+  # the ends of the pace slider
+  - in: {T: 5}
+    out: {t1: 5.19, t4: 4.79, mean: 5.042, tr: 5.0, dt: 0.3, rel: 6.0, P: 293.51520000000005, dP: 17.610912000000003, Pr: 290, dPr: 20, say: faster}
+  - in: {T: 12}
+    out: {t2: 12.33, mean: 12.042, tr: 12.0, dt: 0.3, rel: 2.5, P: 122.29800000000002, dP: 3.0574500000000002, Pr: 122, dPr: 3, say: slower}
+  # the ends of the scatter slider; at 0.50 s the mean is 8.084 s, so t = 8.1 s
+  - in: {s: 0.1}
+    out: {t1: 8.08, t2: 8.13, t3: 7.92, t4: 7.92, t5: 8.04, mean: 8.018, half: 0.105, tr: 8.0, dt: 0.1, rel: 1.25, dP: 2.2930875000000004, Pr: 183, dPr: 2, say: lab}
+  - in: {s: 0.5}
+    out: {t1: 8.38, t2: 8.66, t3: 7.62, t4: 7.58, t5: 8.18, mean: 8.084, half: 0.54, tr: 8.1, dt: 0.5, P: 181.18222222222226, dP: 11.184087791495202, Pr: 180, dPr: 10, say: slower}
+  # the corners
+  - in: {T: 5, s: 0.5}
+    out: {mean: 5.084, tr: 5.1, dt: 0.5, P: 287.76000000000005, dP: 28.211764705882363, Pr: 290, dPr: 30, say: faster}
+  - in: {T: 5, s: 0.1}
+    out: {tr: 5.0, dt: 0.1, rel: 2.0, dP: 5.870304000000001, Pr: 294, dPr: 6, say: faster}
+  - in: {T: 12, s: 0.1}
+    out: {tr: 12.0, dt: 0.1, dP: 1.0191500000000002, Pr: 122, dPr: 1, say: slower}
+  - in: {T: 12, s: 0.5}
+    out: {mean: 12.084, tr: 12.1, dt: 0.5, P: 121.28727272727275, dP: 5.011870773854246, Pr: 121, dPr: 5, say: slower}
+  # the switches of the says, next to t = 8.0 s
+  - in: {T: 7.9}
+    out: {mean: 7.942, tr: 7.9, P: 185.76911392405066, dP: 7.054523313571543, Pr: 186, dPr: 7, say: faster}
+  - in: {T: 8.1}
+    out: {mean: 8.142, tr: 8.1, P: 181.18222222222226, dP: 6.7104526748971205, Pr: 181, dPr: 7, say: slower}
+  - in: {T: 7.9, s: 0.5}
+    out: {mean: 7.984, tr: 8.0, dt: 0.5, rel: 6.25, dP: 11.465437500000002, Pr: 180, dPr: 10, say: lab}
+  - in: {T: 8.1, s: 0.1}
+    out: {mean: 8.118, tr: 8.1, dt: 0.1, Pr: 181, dPr: 2, say: slower}
