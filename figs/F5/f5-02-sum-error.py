@@ -39,6 +39,6 @@ def sum_error(c):
         f.point(x, math.log10(abs(p)), r=1.8)
         f.point(x, math.log10(abs(k)), r=1.8, hollow=True)
     c.text(f(LN[12], math.log10(BOUND[12])), "bound", pos="above left")
-    c.text(f(LN[13], math.log10(WALK[13])), "random walk", pos="above left", color="accent")
+    c.text(f(LN[15], math.log10(WALK[15])), "random walk", pos="above left", color="accent")
     c.text(f(6.0, math.log10(abs(PL[-1]))), "plain", pos="right")
     c.text(f(6.0, math.log10(abs(KA[-1]))), "Kahan", pos="right")

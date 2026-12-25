@@ -2013,6 +2013,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # F5 chapter 2, numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the unit of time of a Lennard-Jones model, $\sigma\sqrt{m/\varepsilon}$'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the decay time of the amplitude of the sound'
@@ -3556,6 +3559,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # F5 chapter 2, numbers in a computer
+      - scope: F5/02-numbers-in-a-computer
+        meaning: 'the condition number of a subtraction'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the power of ten of the last reported digit of $u$'

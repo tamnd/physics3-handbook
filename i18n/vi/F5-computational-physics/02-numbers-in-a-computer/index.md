@@ -1,7 +1,7 @@
 ---
 title: Các số trong máy tính
 source: content/F5-computational-physics/02-numbers-in-a-computer/index.md
-source_hash: "6397b9a9"
+source_hash: "5cba5aed"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,9 @@ Sau chương này bạn có thể:
 - viết một số nguyên trong hệ nhị phân, nêu khoảng của `int16` và `int64`, và nói Go làm gì khi một số ra ngoài khoảng đó;
 - đọc các trường của một `float64`, nêu khoảng cách tới số lân cận, epsilon máy $\epsilon_\mathrm{m} = 2^{-52}$ và khoảng giá trị, và nói số thập phân nào chính xác;
 - chặn sai số của một phép tính và của một tổng, sắp thứ tự các số hạng của một tổng, và dùng tổng bù của Kahan;
-- nhận ra khi nào sai số làm tròn cộng dồn như một bước ngẫu nhiên và khi nào nó cộng dồn theo một chiều.
+- nhận ra khi nào sai số làm tròn cộng dồn như một bước ngẫu nhiên và khi nào nó cộng dồn theo một chiều;
+- tìm những chữ số bị mất khi trừ hai số gần nhau, và viết lại một công thức để nó không mất chữ số nào;
+- chọn đơn vị rút gọn cho một mô hình, và nói chúng sửa được gì, không sửa được gì.
 
 ## Bạn đã sẵn sàng chưa?
 

@@ -19,7 +19,9 @@ After this chapter you can:
 - write a whole number in binary, give the range of `int16` and `int64`, and say what Go does when a count or a conversion leaves the range;
 - read the fields of a `float64`, give the gap to its neighbour, the machine epsilon $\epsilon_\mathrm{m} = 2^{-52}$ and the range, and say which decimals are exact;
 - bound the error of one operation and of a sum, order the terms of a sum, and use the compensated sum of Kahan;
-- tell when round-off adds up like a random walk and when it adds up in one direction.
+- tell when round-off adds up like a random walk and when it adds up in one direction;
+- find the digits lost when close numbers are subtracted, and rewrite a formula so that it loses none;
+- choose reduced units for a model, and say what they fix and what they do not.
 
 ## Are you ready?
 
