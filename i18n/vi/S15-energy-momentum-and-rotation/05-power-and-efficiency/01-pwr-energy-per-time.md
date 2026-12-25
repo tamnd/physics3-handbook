@@ -59,7 +59,7 @@ Vậy kilôoát giờ có phải là đơn vị công suất không? Không. Kil
 
 Dữ kiện: $P = \qty{2.0}{kW}$; $\Delta t = \qty{3.0}{min} = \qty{0.050}{h} = \qty{180}{s}$; giá 20 xu cho mỗi kW h.
 
-Ước lượng: 3 phút là một phần hai mươi của một giờ, nên năng lượng bằng một phần hai mươi của \qty{2}{kW h}, tức một phần mười kilôoát giờ.
+Ước lượng: 3 phút là một phần hai mươi giờ. Vậy năng lượng bằng một phần hai mươi của \qty{2}{kW h}, tức một phần mười kilôoát giờ.
 
 *Năng lượng.* Từ @eq:pwr-power, $\Delta E = P \Delta t$:
 $$ \Delta E = \qty{2.0}{kW} \times \qty{0.050}{h} = \qty{0.10}{kW h} . $$
