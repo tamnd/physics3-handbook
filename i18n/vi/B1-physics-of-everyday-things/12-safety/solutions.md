@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/12-safety/solutions.md
-source_hash: "2853fac8"
+source_hash: "f4486aa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -163,6 +163,10 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 (b) Lớp lót làm đầu dừng lại khi năng lượng nó tích trữ, $\tfrac12 k x^2$, bằng động năng. Vậy $x = \sqrt{2E/k} = \sqrt{2 \times \qty{48.9}{J}/\qty{150000}{N/m}} = \qty{0.0255}{m}$, tức $\qty{25.5}{mm}$. Khi đó lực là $\qty{150}{N/mm} \times \qty{25.5}{mm} = \qty{3.83}{kN}$, và gia tốc hãm là $\qty{3830}{N}/\qty{4.7}{kg} = \qty{815}{m/s^2}$, tức 83 $g$.
 
 (c) Xốp có thể bị nén êm tới $0{,}9 \times \qty{30}{mm} = \qty{27}{mm}$. Đầu cần $\qty{25.5}{mm}$, nên lớp lót không bị nén hết, nhưng chỉ còn lại $\qty{1.5}{mm}$. Ngã từ cao hơn một chút sẽ dùng hết phần đó, và khi ấy lực sẽ tăng vọt.
+:::
+
+::: hint exr:saf-helmet-curve
+Công thực hiện lên lớp lót bằng diện tích dưới đường cong của lực theo quãng nén. Ở câu (a) và (b), mỗi đường cùng với trục hoành tạo thành một tam giác. Ở câu (d), lực lớn nhất khi đầu giả đổi chiều chuyển động.
 :::
 
 ::: answer exr:saf-helmet-curve

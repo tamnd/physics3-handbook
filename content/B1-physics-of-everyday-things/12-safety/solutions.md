@@ -161,6 +161,10 @@ Take the direction in which the large car moves as positive. Then the small car 
 (c) The foam can crush gently to $0.9 \times \qty{30}{mm} = \qty{27}{mm}$. The head needs $\qty{25.5}{mm}$, so the liner does not bottom out, but only $\qty{1.5}{mm}$ is left. A fall from a little higher would use it up, and the force would then rise steeply.
 :::
 
+::: hint exr:saf-helmet-curve
+The work done on the liner is the area under the curve of the force against the crush. In (a) and (b), each line makes a triangle with the axis. In (d), the force is largest where the headform turns back.
+:::
+
 ::: answer exr:saf-helmet-curve
 (a) $\qty{69.3}{J}$ and $\qty{5.43}{m/s}$. (b) $\qty{7.1}{J}$ and $\qty{1.74}{m/s}$. (c) $90\,\%$. (d) 128 $g$, about half the limit.
 :::
