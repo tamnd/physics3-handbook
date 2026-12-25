@@ -41,7 +41,7 @@ reviewed_by: ""
 1. $u = \pi \times \qty{0.20e-3}{m} \times \qty{1.0e-3}{}/\qty{600e-9}{m} = 1{,}05$, nên $\mathcal{V} = \sin u/u = 0{,}83$.
 2. Đèn chiếm góc $\qty{0.01}{m}/\qty{3}{m} = \qty{3.3e-3}{rad}$, nên $d_\mathrm{c} = \qty{500e-9}{m}/\qty{3.3e-3}{} = \qty{0.15}{mm}$.
 3. Không. Độ trải màu quyết định độ dài kết hợp. Bề rộng kết hợp do góc mà nguồn chiếm và bước sóng trung bình quyết định.
-4. Các vân biến mất ở khoảng cách \qty{3.07}{m}, lớn hơn gương của kính thiên văn, vốn rộng \qty{2.54}{m}. Các lỗ trên tấm che không thể cách nhau xa hơn gương. Các gương ngoài trên thanh thép vươn ra xa hơn gương đó.
+4. Các vân biến mất ở khoảng cách \qty{3.07}{m}, lớn hơn gương của kính thiên văn, vốn rộng \qty{2.54}{m}. Các lỗ trên tấm che không thể cách nhau xa hơn gương. Các gương ngoài trên thanh dầm thép vươn ra xa hơn gương đó.
 :::
 
 ::: answer chk:coh-speckle

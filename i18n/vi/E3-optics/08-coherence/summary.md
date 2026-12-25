@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/08-coherence/summary.md
-source_hash: "0f321073"
+source_hash: "0b90fb8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 - Giao thoa kế sao của Michelson có hai gương ngoài. Nó đo góc của ngôi sao từ khoảng cách giữa hai gương mà ở đó các vân biến mất. Năm 1920, các vân của Betelgeuse biến mất ở \qty{3.07}{m}. Với đĩa đều, điều này cho \qty{2.29e-7}{rad}.
 - Ánh sáng laser tán xạ trên bề mặt nhám tạo ra đốm sáng, tức hình ngẫu nhiên gồm các hạt sáng và tối. Các hạt có kích thước khoảng $w = \lambda z/D$ với vết sáng rộng $D$ nhìn từ khoảng cách $z$. Các điểm tối là phổ biến nhất, và phần các điểm sáng hơn $I$ là $e^{-I/\bar I}$.
 - Laser khuếch đại ánh sáng như một sóng duy nhất, nhờ phát xạ cưỡng bức giữa hai gương. Laser có một mode ngang kết hợp trên toàn bộ chùm tia. Độ dài kết hợp phụ thuộc vào số tần số mà nó chạy trên đó.
-- Độ rõ của các vân của LED trong giao thoa kế Michelson giảm theo dạng Gauss của hiệu đường đi. Nửa bề rộng $x_{1/2}$ cho $\ell_\mathrm{c} = 1{,}51\,x_{1/2}$ và $\Delta\lambda = 0{,}441\lambda^2/x_{1/2}$. LED đỏ cho khoảng \qty{20}{nm}, và bút laser khoảng \qty{0.35}{nm}.
+- Độ rõ của các vân của LED trong giao thoa kế Michelson giảm theo dạng Gauss của hiệu đường đi. Nửa bề rộng $x_{1/2}$ cho $\ell_\mathrm{c} = 1{,}51\,x_{1/2}$ và $\Delta\lambda = 0{,}441\lambda^2/x_{1/2}$. LED đỏ cho khoảng \qty{20}{nm}, và bút laser khoảng \qty{0.35}{nm}. Bài thực hành tìm được \qty{13.3}{\micro m} cho LED đỏ, không phải \qty{20}{\micro m}: công thức phổ phẳng $\lambda^2/\Delta\lambda$ cho \qty{19.8}{\micro m}, và thừa số Gauss 0,664 đưa nó về \qty{13.2}{\micro m}.
 
 ## Kí hiệu
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 | $d$ | khoảng cách giữa hai lỗ kim, hoặc giữa hai gương ngoài của giao thoa kế sao | @sec:coh-spatial |
 | $\alpha$ | góc của một điểm của nguồn so với trục | @sec:coh-spatial |
 | $u$ | biến $\pi d\theta_\mathrm{s}/\lambda$ của độ rõ của vân của nguồn rộng | @sec:coh-spatial |
-| $J_1$ | hàm Bessel bậc một | @sec:coh-spatial |
+| $J_1$ | hàm Bessel cấp một | @sec:coh-spatial |
 | $d_\mathrm{c}$ | bề rộng kết hợp | @sec:coh-spatial |
 | $w$ | kích thước của hạt đốm sáng | @sec:coh-speckle |
 | $D$ | bề rộng của vết sáng, hoặc của đồng tử | @sec:coh-speckle |

@@ -10,7 +10,7 @@ Hãy chiếu bút laser lên bức tường sơn và nhìn vào vết sáng. Vì
 
 ## Vì sao vết sáng lấm tấm hạt
 
-Bức tường sơn gồ ghề ở thang một bước sóng. Mỗi mảng nhỏ của vết sáng gửi ánh sáng về phía mắt bạn từ một độ cao hơi khác, nên với pha riêng. Tại mỗi điểm trên võng mạc, ánh sáng của cả vết sáng cộng lại. Tổng là bước đi ngẫu nhiên của nhiều phasor, giống tổng các đoàn sóng ở @sec:coh-wave-trains. Ở một số điểm, các phasor tình cờ cộng thành trường lớn. Ở các điểm khác, chúng gần như triệt tiêu nhau. Kết quả là **đốm sáng**, một hình gồm các hạt sáng và tối (@fig:coh-speckle).
+Bức tường sơn gồ ghề ở thang một bước sóng. Mỗi mảng nhỏ của vết sáng gửi ánh sáng về phía mắt bạn từ một độ cao hơi khác, nên với pha riêng. Tại mỗi điểm trên màng lưới, ánh sáng của cả vết sáng cộng lại. Tổng là bước đi ngẫu nhiên của nhiều phasor, giống tổng các đoàn sóng ở @sec:coh-wave-trains. Ở một số điểm, các phasor tình cờ cộng thành trường lớn. Ở các điểm khác, chúng gần như triệt tiêu nhau. Kết quả là **đốm sáng lấm tấm**, một hình gồm các hạt sáng và tối (@fig:coh-speckle).
 
 ::: figure fig:coh-speckle {fig=e3-08-speckle width=1}
 Mô hình mô phỏng đốm sáng, không phải số liệu đo. (a) Độ rọi năng lượng trên màn được chiếu từ một vết tròn gồ ghề, có các mảng mang pha ngẫu nhiên. Độ rọi năng lượng được tính từ tổng các sóng của các mảng. Vạch thước cho thấy kích thước $\lambda z/D$ của @eq:coh-speckle. (b) Tỉ lệ các điểm của màn theo độ rọi năng lượng $I$ chia cho giá trị trung bình $\bar I$, với đường cong $e^{-I/\bar I}$. Điểm tối là phổ biến nhất, và một vài điểm sáng gấp vài lần giá trị trung bình.

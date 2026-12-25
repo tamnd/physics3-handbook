@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: độ dài kết hợp của LED"
 source: content/E3-optics/08-coherence/06-coh-led-lab.md
-source_hash: "a824c579"
+source_hash: "a2d828f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,17 +25,18 @@ LED là nguồn rộng: nhìn gần, nó là con chip rộng khoảng \qty{0.3}{
 ::: lab lab:coh-led-coherence (Độ dài kết hợp của LED) {kind=home kit=optics}
 *Mục tiêu.* Đo độ rõ của vân theo vị trí của gương, với LED đỏ và với bút laser. Tìm độ dài kết hợp của mỗi nguồn, và bề rộng phổ của mỗi nguồn từ @eq:coh-lab-width.
 
-*Dụng cụ.* Bộ giao thoa kế Michelson của Chương 7, có vít dịch M2 \qty{1}{\micro m} cho mỗi vạch chia. LED đỏ 5 mm kèm bảng thông số (đỉnh \qty{630}{nm}, bề rộng \qty{20}{nm}). Đế pin cho hai pin AA và điện trở \qty{150}{\ohm}. LED trắng. Bút laser đỏ loại 2, công suất dưới 1 mW. Giấy bạc nhà bếp và đinh ghim. Thấu kính tiêu cự ngắn 25 tới \qty{50}{mm}, tấm bìa trắng và băng dính. Điện thoại có ứng dụng miễn phí phyphox. Phòng tối.
+*Dụng cụ.* Bộ giao thoa kế Michelson của Chương 7, có vít dịch M2 \qty{1}{\micro m} cho mỗi vạch chia. LED đỏ 5 mm loại vỏ trong, sáng mạnh, kèm bảng thông số (đỉnh \qty{630}{nm}, bề rộng \qty{20}{nm}), và LED trắng cũng loại vỏ trong, sáng mạnh. Cần LED sáng vì cảm biến của điện thoại phải đọc được các vân sau lỗ kim \qty{0.5}{mm}. Đế pin cho ba pin AA, tức \qty{4.5}{V}, và điện trở \qty{150}{\ohm}. Dòng qua LED trắng khoảng \qty{10}{mA}, qua LED đỏ khoảng \qty{17}{mA}. Bút laser đỏ loại 2, công suất dưới 1 mW. Giấy bạc nhà bếp và đinh ghim. Thấu kính tiêu cự ngắn 25 tới \qty{50}{mm}, tốt nhất là loại \qty{25}{mm}. Tấm bìa trắng và băng dính. Điện thoại có ứng dụng miễn phí phyphox. Phòng tối.
 
 *Các bước.*
 
 1. Chỉnh giao thoa kế Michelson bằng laser như ở Chương 7, cho tới khi các vân tròn hiện ra trên tấm bìa. Dùng thước làm hai nhánh bằng nhau trong phạm vi khoảng một milimét.
-2. Dùng đinh ghim chọc lỗ rộng khoảng \qty{0.5}{mm} trên giấy bạc. Dán lỗ này trước LED trắng, với thấu kính phía sau, ở chỗ của laser.
-3. Vặn vít chậm, mỗi lần một vạch chia, và quan sát tấm bìa. Ở đâu đó trong phạm vi một milimét, vài vân màu có tâm trắng hiện ra. Đó là vân ánh sáng trắng của @sec:coh-temporal. Dừng lại ở tâm trắng. Đây là chỗ hai đường đi bằng nhau, $m = 0$.
-4. Đặt LED đỏ vào chỗ LED trắng. Dán điện thoại sao cho cảm biến ánh sáng ở tâm các vân, và mở phép đo *Light* của phyphox.
-5. Tắt LED và đọc cảm biến. Đây là số đọc tối của căn phòng; hãy trừ nó khỏi mọi số đọc.
-6. Vặn vít tới $m = \qty{-10}{\micro m}$. Ở mỗi vị trí từ $-10$ tới $\qty{10}{\micro m}$, theo từng bước 2 vạch chia, vặn vít chậm tới lui một vạch chia. Đọc độ rọi năng lượng lớn nhất và nhỏ nhất, rồi tìm $\mathcal{V} = (I_\mathrm{max} - I_\mathrm{min})/(I_\mathrm{max} + I_\mathrm{min})$.
-7. Đặt laser vào chỗ LED. Chùm tia rộng khoảng \qty{0.8}{mm} và giữ nhịp trên toàn bề ngang (@sec:coh-speckle), nên không cần lỗ kim. Từ $m = 0$, lặp lại bước 6 theo từng bước \qty{0.1}{mm}, tới \qty{0.6}{mm}.
+2. Vặn vít của M2 theo chiều làm các vân tròn co vào tâm và rộng ra. Dừng lại khi chỉ còn một hoặc hai vân tròn phủ kín tấm bìa. Khi đó hai nhánh bằng nhau trong phạm vi khoảng \qty{0.1}{mm}.
+3. Dùng đinh ghim chọc lỗ rộng khoảng \qty{0.5}{mm} trên giấy bạc. Dán lỗ này trước LED đỏ, đặt thấu kính phía sau sao cho lỗ kim nằm ở tiêu điểm, rồi đặt cả cụm vào chỗ của laser. Vặn vít chậm, mỗi lần một vạch chia, và quan sát tấm bìa. Các vân đỏ hiện ra khi gương cách chỗ hai đường đi bằng nhau trong khoảng \qty{10}{\micro m}.
+4. Đặt LED trắng, vẫn với lỗ kim đó, vào chỗ LED đỏ. Vặn vít chậm cho tới khi vài vân màu có tâm trắng hiện ra. Đó là vân ánh sáng trắng của @sec:coh-temporal. Dừng lại ở tâm trắng. Đây là chỗ hai đường đi bằng nhau, $m = 0$.
+5. Đặt lại LED đỏ. Dán điện thoại sao cho cảm biến ánh sáng ở tâm các vân, và mở phép đo *Light* của phyphox.
+6. Tắt LED và đọc cảm biến. Đây là số đọc tối của căn phòng; hãy trừ nó khỏi mọi số đọc.
+7. Vặn vít lùi về dưới $m = \qty{-10}{\micro m}$. Từ đó chỉ vặn theo một chiều. Khi đó độ rơ của vít, tức đoạn vặn không mà gương chưa dịch, luôn được khử. Lấy các vị trí từ $-10$ tới $\qty{10}{\micro m}$, cách nhau 2 vạch chia. Ở mỗi vị trí, đọc độ rọi năng lượng lớn nhất và nhỏ nhất trong khi vít đi tiếp thêm một vạch chia. Lần dịch đó ứng với \qty{2}{\micro m} hiệu đường đi, khoảng 3 vân, và $m$ là điểm giữa của nó. Rồi tìm $\mathcal{V} = (I_\mathrm{max} - I_\mathrm{min})/(I_\mathrm{max} + I_\mathrm{min})$.
+8. Đặt laser vào chỗ LED. Chùm tia rộng khoảng \qty{0.8}{mm} và giữ nhịp trên toàn bề ngang (@sec:coh-speckle), nên không cần lỗ kim. Vặn vít lùi về dưới $m = 0$, rồi lặp lại bước 7 theo từng bước \qty{0.1}{mm}, tới \qty{0.6}{mm}.
 
 ::: safety
 Laser là bút đỏ loại 2, dưới 1 mW. Không bao giờ nhìn vào chùm tia, hay ảnh phản xạ trong gương và bản chia chùm; chỉ nhìn vào tấm bìa. Giữ chùm tia thấp hơn tầm mắt, và không bao giờ chiếu vào người hay vật nuôi. Không nhìn lâu vào LED sáng từ khoảng cách gần. Hãy dùng điện trở với LED, nếu không LED và pin sẽ nóng lên. Đinh ghim và mép giấy bạc sắc.
@@ -54,7 +55,7 @@ Laser là bút đỏ loại 2, dưới 1 mW. Không bao giờ nhìn vào chùm t
 
 Đỉnh của @tbl:coh-lab-led là 0,91, nên một nửa là 0,455. Ở bên phải, độ rõ của vân đi qua 0,455 giữa 4 và \qty{6}{\micro m}. Đường thẳng nối hai số đọc đặt điểm này ở $m = \qty{4.33}{\micro m}$. Ở bên trái, cách làm tương tự cho $m = \qty{-4.50}{\micro m}$. Vậy nửa bề rộng theo $m$ là \qty{4.42}{\micro m}, và theo đường đi là $x_{1/2} = \qty{8.83}{\micro m}$ (@fig:coh-lab-visibility (a)). Khi đó @eq:coh-lab-width cho
 $$ \ell_\mathrm{c} = 1.51 \times \qty{8.83}{\micro m} = \qty{13.3}{\micro m} , \qquad \Delta\lambda = \frac{0.441 \times (\qty{630e-9}{m})^2}{\qty{8.83e-6}{m}} = \qty{19.8}{nm} , $$
-so với \qty{20}{nm} trên bảng thông số.
+so với \qty{20}{nm} trên bảng thông số. Con số \qty{20}{\micro m} của LED đỏ trong @tbl:coh-sources đến từ công thức phổ phẳng $\lambda^2/\Delta\lambda$, ở đây cho \qty{19.8}{\micro m}. Thừa số Gauss 0,664 đưa nó về \qty{13.2}{\micro m}, đúng như bài thực hành này tìm được.
 
 | $m$ (mm) | 0 | 0,1 | 0,2 | 0,3 | 0,4 | 0,5 | 0,6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,6 +69,6 @@ Các vân laser của @tbl:coh-lab-laser đi qua một nửa giá trị đỉnh 
 Các số đọc mô phỏng của @tbl:coh-lab-led và @tbl:coh-lab-laser, không phải phép đo, cùng đường cong của @eq:coh-lab-gauss. (a) LED đỏ: độ rõ của vân theo độ dịch $m$ của gương, với nửa bề rộng \qty{4.42}{\micro m}. (b) Bút laser: cùng đồ thị trên thang dài hơn một trăm lần.
 :::
 
-*Độ bất định.* Mỗi độ rõ có sai số khoảng 0,02, do nhiễu của cảm biến và sự trôi của các vân. Đường thẳng nối hai số đọc cách nhau 2 vạch chia đặt điểm nửa đỉnh với sai số khoảng \qty{0.2}{\micro m}. Vít thêm độ rơ khoảng một vạch chia. Gộp lại chúng cho $\ell_\mathrm{c}$ với sai số khoảng 10 phần trăm. Khớp @eq:coh-lab-gauss với mọi số đọc cho kết quả tốt hơn hai điểm nửa đỉnh. Phổ của LED thật không phải dạng Gauss hoàn hảo. Hai cánh xa của phổ thêm một đuôi dài và yếu vào độ rõ của vân.
+*Độ bất định.* Mỗi độ rõ có sai số khoảng 0,02, do nhiễu của cảm biến và sự trôi của các vân. Đường thẳng nối hai số đọc cách nhau 2 vạch chia đặt điểm nửa đỉnh với sai số khoảng \qty{0.2}{\micro m}. Vít chỉ vặn theo một chiều, nên độ rơ không lọt vào các số đọc. Mỗi số đọc trải trên một vạch chia, và lấy $m$ ở điểm giữa lần dịch đó giữ sai số của $m$ dưới nửa vạch chia. Gộp lại chúng cho $\ell_\mathrm{c}$ với sai số khoảng 10 phần trăm. Khớp @eq:coh-lab-gauss với mọi số đọc cho kết quả tốt hơn hai điểm nửa đỉnh. Phổ của LED thật không phải dạng Gauss hoàn hảo. Hai cánh xa của phổ thêm một đuôi dài và yếu vào độ rõ của vân.
 
-*Mở rộng.* Làm tương tự với LED trắng, theo từng bước \qty{0.25}{\micro m}. Các vân chỉ kéo dài qua khoảng một micrômét độ dịch của gương, và khó đọc nửa bề rộng bằng vít. Kính lọc lục trước LED trắng làm các vân kéo dài hơn khoảng mười bốn lần. Điều này kiểm tra dự đoán ở đầu chương.
+*Mở rộng.* Làm tương tự với LED trắng. Các vân chỉ kéo dài qua khoảng một micrômét độ dịch của gương, tức một vạch chia, nên với vít ta chỉ thấy được rằng độ dài kết hợp này ngắn. Kính lọc lục trước LED trắng làm các vân kéo dài hơn khoảng mười bốn lần. Điều này kiểm tra dự đoán ở đầu chương.

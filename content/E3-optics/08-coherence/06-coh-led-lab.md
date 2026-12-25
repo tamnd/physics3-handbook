@@ -21,17 +21,18 @@ The LED is a wide source, a chip about \qty{0.3}{mm} across seen close up. So th
 ::: lab lab:coh-led-coherence (The coherence length of an LED) {kind=home kit=optics}
 *Goal.* Measure the visibility of the fringes against the position of the mirror, with a red LED and with a laser pointer. Find the coherence length of each, and the width of each spectrum from @eq:coh-lab-width.
 
-*Kit.* The Michelson kit of Chapter 7, with a screw that moves M2 by \qty{1}{\micro m} for each division. A red LED of 5 mm with its data sheet (peak \qty{630}{nm}, width \qty{20}{nm}). A battery holder for two AA cells and a resistor of \qty{150}{\ohm}. A white LED. A red laser pointer of class 2, with a power below 1 mW. Kitchen foil and a pin, a short lens of 25 to \qty{50}{mm}, a white card, tape, and a phone with the free app phyphox. A dark room.
+*Kit.* The Michelson kit of Chapter 7, with a screw that moves M2 by \qty{1}{\micro m} for each division. A clear, bright red LED of 5 mm with its data sheet (peak \qty{630}{nm}, width \qty{20}{nm}), and a clear, bright white LED. They must be bright, since the phone sensor reads the fringes behind a pinhole of \qty{0.5}{mm}. A battery holder for three AA cells, \qty{4.5}{V}, and a resistor of \qty{150}{\ohm}. They drive about \qty{10}{mA} through the white LED and about \qty{17}{mA} through the red one. A red laser pointer of class 2, with a power below 1 mW. Kitchen foil and a pin, and a short lens of 25 to \qty{50}{mm}, best the \qty{25}{mm} end of that range. A white card, tape, and a phone with the free app phyphox. A dark room.
 
 *Steps.*
 
 1. Align the Michelson with the laser, as in Chapter 7, until rings appear on the card. Make the arms equal to within about a millimetre with a ruler.
-2. Prick a hole about \qty{0.5}{mm} across in the foil. Tape it in front of the white LED, with the lens after it, in place of the laser.
-3. Turn the screw slowly, one division at a time, and watch the card. Somewhere within a millimetre a few coloured fringes with a white centre appear, the white-light fringe of @sec:coh-temporal. Stop at the white centre. This is equal paths, $m = 0$.
-4. Put the red LED in place of the white one. Tape the phone with its light sensor at the centre of the fringes, and open the *Light* measurement of phyphox.
-5. Switch off the LED and read the sensor. This is the dark reading of the room; subtract it from every reading.
-6. Move the screw to $m = \qty{-10}{\micro m}$. At each setting from $-10$ to $\qty{10}{\micro m}$, in steps of 2 divisions, turn the screw slowly back and forth by one division. Read the largest and the smallest irradiance, and find $\mathcal{V} = (I_\mathrm{max} - I_\mathrm{min})/(I_\mathrm{max} + I_\mathrm{min})$.
-7. Put the laser in place of the LED. Its beam is about \qty{0.8}{mm} wide and keeps step across its whole width (@sec:coh-speckle), so it needs no pinhole. From $m = 0$, repeat step 6 in steps of \qty{0.1}{mm}, out to \qty{0.6}{mm}.
+2. Turn the screw of M2 in the direction in which the rings shrink inwards and grow wider. Stop when only one or two rings fill the card. The arms are then equal to within about \qty{0.1}{mm}.
+3. Prick a hole about \qty{0.5}{mm} across in the foil. Tape it in front of the red LED, and put the lens after it with the pinhole at its focus, in place of the laser. Turn the screw slowly, one division at a time, and watch the card. Red fringes appear within about \qty{10}{\micro m} of equal paths.
+4. Put the white LED, with the same pinhole, in place of the red one. Turn the screw slowly until a few coloured fringes with a white centre appear, the white-light fringe of @sec:coh-temporal. Stop at the white centre. This is equal paths, $m = 0$.
+5. Put the red LED back. Tape the phone with its light sensor at the centre of the fringes, and open the *Light* measurement of phyphox.
+6. Switch off the LED and read the sensor. This is the dark reading of the room; subtract it from every reading.
+7. Turn the screw back to below $m = \qty{-10}{\micro m}$. From there on turn it in one direction only. Then the slack of the screw, the small free turn before the mirror moves, stays taken up. Take settings from $-10$ to $\qty{10}{\micro m}$ in steps of 2 divisions. At each, read the largest and the smallest irradiance while the screw goes on by one more division. That move is \qty{2}{\micro m} of path, about 3 fringes, and $m$ is its middle. Find $\mathcal{V} = (I_\mathrm{max} - I_\mathrm{min})/(I_\mathrm{max} + I_\mathrm{min})$.
+8. Put the laser in place of the LED. Its beam is about \qty{0.8}{mm} wide and keeps step across its whole width (@sec:coh-speckle), so it needs no pinhole. Turn the screw back to below $m = 0$, and repeat step 7 in steps of \qty{0.1}{mm}, out to \qty{0.6}{mm}.
 
 ::: safety
 The laser is a red pointer of class 2, below 1 mW. Never look into the beam or its reflections in the mirrors and the beam splitter; look only at the card. Keep the beam below the height of the eyes, and never point it at a person or an animal. Do not look into a bright LED from close up for long. Use the resistor with the LED, or the LED and the cells get hot. Pins and foil edges are sharp.
@@ -50,7 +51,7 @@ The laser is a red pointer of class 2, below 1 mW. Never look into the beam or i
 
 The peak of @tbl:coh-lab-led is 0.91, so half of it is 0.455. On the right the visibility passes 0.455 between 4 and \qty{6}{\micro m}. A straight line between the two readings puts it at $m = \qty{4.33}{\micro m}$. On the left the same gives $m = \qty{-4.50}{\micro m}$. So the half width in $m$ is \qty{4.42}{\micro m}, and in path $x_{1/2} = \qty{8.83}{\micro m}$ (@fig:coh-lab-visibility (a)). Then @eq:coh-lab-width gives
 $$ \ell_\mathrm{c} = 1.51 \times \qty{8.83}{\micro m} = \qty{13.3}{\micro m} , \qquad \Delta\lambda = \frac{0.441 \times (\qty{630e-9}{m})^2}{\qty{8.83e-6}{m}} = \qty{19.8}{nm} , $$
-against \qty{20}{nm} on the data sheet.
+against \qty{20}{nm} on the data sheet. The \qty{20}{\micro m} of a red LED in @tbl:coh-sources comes from the flat formula $\lambda^2/\Delta\lambda$, which gives \qty{19.8}{\micro m} here. The Gaussian factor 0.664 makes it \qty{13.2}{\micro m}, as this lab finds.
 
 | $m$ (mm) | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -64,6 +65,6 @@ The laser fringes of @tbl:coh-lab-laser pass half their peak at $m = \qty{0.27}{
 The simulated readings of @tbl:coh-lab-led and @tbl:coh-lab-laser, not a measurement, against the curve of @eq:coh-lab-gauss. (a) The red LED: the visibility against the move $m$ of the mirror, with the half width of \qty{4.42}{\micro m}. (b) The laser pointer: the same on a scale a hundred times longer.
 :::
 
-*Uncertainty.* Each visibility has an error of about 0.02 from the noise of the sensor and the drift of the fringes. A straight line between two readings 2 divisions apart sets the half point to about \qty{0.2}{\micro m}. The screw adds a slack of about one division. Together they give $\ell_\mathrm{c}$ to about 10 percent. A fit of @eq:coh-lab-gauss to all the readings does better than the two half points. The spectrum of a real LED is not a perfect Gaussian, and its far wings add a long weak tail to the visibility.
+*Uncertainty.* Each visibility has an error of about 0.02 from the noise of the sensor and the drift of the fringes. A straight line between two readings 2 divisions apart sets the half point to about \qty{0.2}{\micro m}. The screw turns in one direction only, so its slack stays out of the readings. Each reading spans one division, and taking $m$ as the middle of that move keeps the error in $m$ below half a division. Together they give $\ell_\mathrm{c}$ to about 10 percent. A fit of @eq:coh-lab-gauss to all the readings does better than the two half points. The spectrum of a real LED is not a perfect Gaussian, and its far wings add a long weak tail to the visibility.
 
-*Going further.* Run the white LED in the same way, in steps of \qty{0.25}{\micro m}. Its fringes last only about a micrometre of mirror move, and the half width is hard to read with the screw. A green filter in front of the white LED makes the fringes last about fourteen times longer. This tests the prediction at the start of the chapter.
+*Going further.* Run the white LED in the same way. Its fringes last only about a micrometre of mirror move, a single division, so the screw shows only that its coherence length is short. A green filter in front of the white LED makes the fringes last about fourteen times longer. This tests the prediction at the start of the chapter.

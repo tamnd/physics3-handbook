@@ -20,7 +20,7 @@ title: Summary
 - Michelson's stellar interferometer measures the angle of a star from the spacing of two outer mirrors at which the fringes vanish. In 1920 the fringes of Betelgeuse vanished at \qty{3.07}{m}, which gives \qty{2.29e-7}{rad} for a uniform disc.
 - Laser light scattered by a rough surface makes speckle, a random pattern of bright and dark grains. The grains have a size of about $w = \lambda z/D$ for a spot of width $D$ seen from the distance $z$. Dark points are the commonest, and the share of points brighter than $I$ is $e^{-I/\bar I}$.
 - A laser grows its light as one wave, by stimulated emission between two mirrors. A laser with one transverse mode is coherent across its whole beam. Its coherence length depends on how many frequencies it runs on.
-- The visibility of the fringes of an LED in a Michelson falls as a Gaussian of the path difference. Its half width $x_{1/2}$ gives $\ell_\mathrm{c} = 1.51\,x_{1/2}$ and $\Delta\lambda = 0.441\lambda^2/x_{1/2}$. A red LED gives about \qty{20}{nm}, and a laser pointer about \qty{0.35}{nm}.
+- The visibility of the fringes of an LED in a Michelson falls as a Gaussian of the path difference. Its half width $x_{1/2}$ gives $\ell_\mathrm{c} = 1.51\,x_{1/2}$ and $\Delta\lambda = 0.441\lambda^2/x_{1/2}$. A red LED gives about \qty{20}{nm}, and a laser pointer about \qty{0.35}{nm}. The lab finds \qty{13.3}{\micro m} for the red LED, not \qty{20}{\micro m}: the flat formula $\lambda^2/\Delta\lambda$ gives \qty{19.8}{\micro m}, and the Gaussian factor 0.664 makes it \qty{13.2}{\micro m}.
 
 ## Symbols
 
