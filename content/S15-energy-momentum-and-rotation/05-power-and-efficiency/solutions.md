@@ -15,7 +15,7 @@ title: Solutions
 ::: answer chk:pwr-energy-per-time
 1. By @eq:pwr-power, $P = \qty{6000}{J} / \qty{20}{s} = \qty{300}{W}$.
 2. They gain the same $U_g$, so they do the same work. The pupil who takes \qty{5}{s} has twice the power of the other.
-3. $\qty{75000}{W} / \qty{746}{W} = 100.5$, so the power is about \qty{101}{hp}.
+3. $\qty{75000}{W} / \qty{746}{W} = 100.5$, so the power is about 101 hp.
 4. $\Delta E = \qty{1.5}{kW} \times \qty{2.0}{h} = \qty{3.0}{kW h}$, and $3.0 \times \qty{3.6}{MJ} = \qty{10.8}{MJ}$.
 5. An energy, because a kilowatt hour is a power multiplied by a time.
 :::
@@ -47,13 +47,13 @@ title: Solutions
 ## Problems
 
 ::: answer exr:pwr-lift
-(a) \qty{188}{kJ}. (b) \qty{11.8}{kW}, or \qty{15.8}{hp}. (c) \qty{1.5}{m/s}.
+(a) \qty{188}{kJ}. (b) \qty{11.8}{kW}, or 15.8 hp. (c) \qty{1.5}{m/s}.
 :::
 
 ::: solution exr:pwr-lift
 (a) $\Delta U_g = \qty{800}{kg} \times \const{g} \times \qty{24}{m} = \qty{188352}{J} \approx \qty{188}{kJ}$.
 
-(b) By @eq:pwr-power, $P = \qty{188352}{J} / \qty{16}{s} = \qty{11772}{W} \approx \qty{11.8}{kW}$. In horsepower, $\qty{11772}{W} / \qty{746}{W} = \qty{15.8}{hp}$. The motor must give more than this, because the answer leaves out friction in the shaft and the waste in the motor.
+(b) By @eq:pwr-power, $P = \qty{188352}{J} / \qty{16}{s} = \qty{11772}{W} \approx \qty{11.8}{kW}$. In horsepower, $\qty{11772}{W} / \qty{746}{W} = 15.8~\text{hp}$. The motor must give more than this, because the answer leaves out friction in the shaft and the waste in the motor.
 
 (c) The speed is $\qty{24}{m} / \qty{16}{s} = \qty{1.5}{m/s}$. At a steady speed the cable pulls up with the weight of the car, $\qty{800}{kg} \times \const{g} = \qty{7848}{N}$. So $P = \qty{7848}{N} \times \qty{1.5}{m/s} = \qty{11772}{W}$, the same power as in (b).
 :::
@@ -73,17 +73,17 @@ title: Solutions
 :::
 
 ::: answer exr:pwr-horsepower
-(a) \qty{735.5}{W}. (b) \qty{745.7}{W}. (c) 1.4 %. (d) 122 PS and \qty{121}{hp}; no.
+(a) \qty{735.5}{W}. (b) \qty{745.7}{W}. (c) 1.4 %. (d) 122 PS and 121 hp; no.
 :::
 
 ::: solution exr:pwr-horsepower
 (a) The lifting force equals the weight, $\qty{75}{kg} \times \const{g_n} = \qty{735.50}{N}$. At \qty{1}{m/s} its power is $\qty{735.50}{N} \times \qty{1}{m/s} = \qty{735.5}{W}$.
 
-(b) Each second the work is $550 \times \qty{0.3048}{m} \times \qty{4.448}{N} = \qty{745.66}{J}$, so $\qty{1}{hp} = \qty{745.7}{W}$. This rounds to the \qty{746}{W} of @sec:pwr-energy-per-time.
+(b) Each second the work is $550 \times \qty{0.3048}{m} \times \qty{4.448}{N} = \qty{745.66}{J}$, so $1~\text{hp} = \qty{745.7}{W}$. This rounds to the \qty{746}{W} of @sec:pwr-energy-per-time.
 
 (c) $(\qty{745.66}{W} - \qty{735.50}{W}) / \qty{735.50}{W} = 0.014$, so 1 hp is 1.4 % larger than 1 PS.
 
-(d) The engine gives $\qty{90000}{W} / \qty{735.50}{W} = 122$ PS, and $\qty{90000}{W} / \qty{745.66}{W} = \qty{121}{hp}$. With \qty{746}{W} for each horsepower the result is also \qty{121}{hp}. To two significant figures both numbers are 120, so the difference does not matter there.
+(d) The engine gives $\qty{90000}{W} / \qty{735.50}{W} = 122$ PS, and $\qty{90000}{W} / \qty{745.66}{W} = 121~\text{hp}$. With \qty{746}{W} for each horsepower the result is also 121 hp. To two significant figures both numbers are 120, so the difference does not matter there.
 :::
 
 ::: answer exr:pwr-phone
@@ -115,7 +115,7 @@ After the second 10 m, less and less of his power goes into kinetic energy.
 
 (c) The speeds are $\qty{10}{m} / \qty{0.82}{s} = \qty{12.20}{m/s}$ and $\qty{10}{m} / \qty{0.81}{s} = \qty{12.35}{m/s}$. So $K = \qty{6990}{J}$ and \qty{7164}{J}, and the change is \qty{174}{J}. A time of \qty{0.81}{s} is uncertain by $0.04 / 0.81 = 4.9$ %. The kinetic energy goes as $v^2$, so it is uncertain by twice that, about 10 % or \qty{700}{J}. The change of \qty{174}{J} is much smaller than this, so the data cannot show it. Within the data his kinetic energy stays the same.
 
-(d) The drag is $F_D = \qty{0.30}{kg/m} \times (\qty{12.35}{m/s})^2 = \qty{45.7}{N}$, against the motion. So drag takes energy at the rate $F_D v = \qty{45.7}{N} \times \qty{12.35}{m/s} = \qty{565}{W}$, about \qty{560}{W}. That is a quarter of the first power of (b) and half of the second. At top speed his muscles also swing his legs, lift his body at each stride and warm him.
+(d) The drag is $F_D = \qty{0.30}{kg/m} \times (\qty{12.35}{m/s})^2 = \qty{45.76}{N}$, against the motion. So drag takes energy at the rate $F_D v = \qty{45.76}{N} \times \qty{12.35}{m/s} = \qty{565}{W}$, about \qty{560}{W}. That is a quarter of the first power of (b) and half of the second. At top speed his muscles also swing his legs, lift his body at each stride and warm him.
 :::
 
 ::: answer exr:pwr-crane

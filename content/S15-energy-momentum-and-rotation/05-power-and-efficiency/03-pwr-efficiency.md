@@ -57,22 +57,22 @@ The efficiencies of real machines spread over a wide range, @tbl:pwr-efficiencie
 | coal power station | about 42 % |
 | petrol engine | about 30 % |
 | muscles, in cycling or climbing | about 20 % |
-| LED lamp | 15 % to 25 % |
+| LED lamp | about 25 % |
 | filament lamp | about 8 % |
 
-: Typical efficiencies. The values for LED lamps are for the best lamps of 2007 [@doe2007], and the others come from @urone2022. {#tbl:pwr-efficiencies}
+: Typical efficiencies. The value for LED lamps comes from a report of the US Department of Energy of 2022 [@doe2022ssl], and the others come from @urone2022. {#tbl:pwr-efficiencies}
 
 ::: figure fig:pwr-car {fig=s15-05-car width=0.9}
 The Sankey diagram of a petrol engine, for each \qty{100}{J} of chemical energy in its fuel. About \qty{30}{J} becomes work that drives the car, and about \qty{70}{J} becomes thermal energy of the engine, the exhaust gas and the cooling water.
 :::
 
-An old filament lamp of \qty{60}{W} gives out only about \qty{5}{W} as light. The other \qty{55}{W} warms the lamp and the room [@urone2022]. So its efficiency is $\qty{5}{W} / \qty{60}{W} = 0.083$, about 8 %. An LED lamp turns 15 % to 25 % of its power into light, and the rest warms the lamp [@doe2007]. So an LED lamp needs much less power for the same light, and it stays cool enough to touch (@fig:pwr-lamps).
+An old filament lamp of \qty{60}{W} gives out only about \qty{5}{W} as light. The other \qty{55}{W} warms the lamp and the room [@urone2022]. So its efficiency is $\qty{5}{W} / \qty{60}{W} = 0.083$, about 8 %. Lamp makers measure light in lumens. A common LED lamp gives out 81 lumens for each watt that it takes in. White light of its colour carries 323 lumens in each watt, so 81 lumens are $81 / 323 = 0.25$ of a watt of light. Each watt that goes into the lamp gives out a quarter of a watt as light: the lamp turns about 25 % of its power into light, and the rest warms the lamp [@doe2022ssl]. An LED lamp needs much less power for the same light, and it stays cool enough to touch (@fig:pwr-lamps).
 
 ::: figure fig:pwr-lamps {fig=s15-05-lamps width=1}
-The Sankey diagrams of two lamps, for each \qty{100}{J} of electrical energy. (a) A filament lamp gives out about \qty{8}{J} as light, and the rest as thermal energy. (b) An LED lamp gives out about \qty{20}{J} as light, the middle of the range in @tbl:pwr-efficiencies.
+The Sankey diagrams of two lamps, for each \qty{100}{J} of electrical energy. (a) A filament lamp gives out about \qty{8}{J} as light, and the rest as thermal energy. (b) An LED lamp gives out about \qty{25}{J} as light, three times as much as the filament lamp.
 :::
 
-Your muscles work like an engine that burns food. When you cycle or climb, they turn about 20 % of the chemical energy of the food into work [@urone2022]. The other 80 % warms your body, so you grow hot on a long climb. The engines in @tbl:pwr-efficiencies waste more than half of their energy, but a large electric motor wastes only a few percent. Why do engines do so badly? T1 shows that no engine that runs on heat can come near 100 %.
+Your muscles work like an engine that burns food. When you cycle or climb, they turn about 20 % of the chemical energy of the food into work [@urone2022]. The other 80 % warms your body, so you grow hot on a long climb. The engines in @tbl:pwr-efficiencies waste more than half of their energy, but a large electric motor wastes only a few percent. Why do engines do so badly? An engine that runs on heat takes in heat at a high temperature and gives out heat at a lower one. These two temperatures set a limit to its efficiency, and for real engines this limit is well below 100 %. T1 shows why.
 
 ## A chain of machines
 

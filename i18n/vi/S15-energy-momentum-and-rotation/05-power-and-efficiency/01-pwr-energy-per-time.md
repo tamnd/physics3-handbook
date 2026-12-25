@@ -1,7 +1,7 @@
 ---
 title: Năng lượng trong một đơn vị thời gian
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/01-pwr-energy-per-time.md
-source_hash: "24c02f5b"
+source_hash: "540f62e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Học sinh của @ex:pwr-stairs chạy lên cầu thang. Công để thắng tr�
 
 Công suất của người leo cầu thang tính theo cách này bỏ qua phần năng lượng mà cơ biến thành nhiệt năng. Công suất của chính bạn khi leo cầu thang lớn tới mức nào? Trong bài thực hành của chương này, bạn đo công suất đó theo cách trên.
 
-Một đơn vị cũ hơn, mã lực (hp), vẫn được dùng cho động cơ ô tô: $\qty{1}{hp} \approx \qty{746}{W}$ [@urone2022, Section 7.7]. Động cơ ở phần mở đầu có công suất $\qty{110000}{W} / \qty{746}{W} \approx 147$ mã lực.
+Một đơn vị cũ hơn, mã lực (hp), vẫn được dùng cho động cơ ô tô: $1~\text{hp} \approx \qty{746}{W}$ [@urone2022, Section 7.7]. Động cơ ở phần mở đầu có công suất $\qty{110000}{W} / \qty{746}{W} \approx 147$ mã lực.
 
 ## Kilôoát giờ
 

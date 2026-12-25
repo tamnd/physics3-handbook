@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/solutions.md
-source_hash: "a691025f"
+source_hash: "50217fa2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 ::: answer chk:pwr-energy-per-time
 1. Theo @eq:pwr-power, $P = \qty{6000}{J} / \qty{20}{s} = \qty{300}{W}$.
 2. Hai bạn nhận cùng một lượng $U_g$, nên thực hiện cùng một công. Bạn leo trong \qty{5}{s} có công suất gấp đôi bạn kia.
-3. $\qty{75000}{W} / \qty{746}{W} = 100{,}5$, nên công suất vào khoảng \qty{101}{hp}.
+3. $\qty{75000}{W} / \qty{746}{W} = 100{,}5$, nên công suất vào khoảng 101 hp.
 4. $\Delta E = \qty{1.5}{kW} \times \qty{2.0}{h} = \qty{3.0}{kW h}$, và $3{,}0 \times \qty{3.6}{MJ} = \qty{10.8}{MJ}$.
 5. Năng lượng, vì kilôoát giờ là công suất nhân với thời gian.
 :::
@@ -51,13 +51,13 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:pwr-lift
-(a) \qty{188}{kJ}. (b) \qty{11.8}{kW}, tức \qty{15.8}{hp}. (c) \qty{1.5}{m/s}.
+(a) \qty{188}{kJ}. (b) \qty{11.8}{kW}, tức 15,8 hp. (c) \qty{1.5}{m/s}.
 :::
 
 ::: solution exr:pwr-lift
 (a) $\Delta U_g = \qty{800}{kg} \times \const{g} \times \qty{24}{m} = \qty{188352}{J} \approx \qty{188}{kJ}$.
 
-(b) Theo @eq:pwr-power, $P = \qty{188352}{J} / \qty{16}{s} = \qty{11772}{W} \approx \qty{11.8}{kW}$. Tính bằng mã lực, $\qty{11772}{W} / \qty{746}{W} = \qty{15.8}{hp}$. Động cơ điện phải cho nhiều hơn thế. Đáp số bỏ qua ma sát trong giếng thang và phần hao phí trong động cơ điện.
+(b) Theo @eq:pwr-power, $P = \qty{188352}{J} / \qty{16}{s} = \qty{11772}{W} \approx \qty{11.8}{kW}$. Tính bằng mã lực, $\qty{11772}{W} / \qty{746}{W} = 15{,}8~\text{hp}$. Động cơ điện phải cho nhiều hơn thế. Đáp số bỏ qua ma sát trong giếng thang và phần hao phí trong động cơ điện.
 
 (c) Tốc độ là $\qty{24}{m} / \qty{16}{s} = \qty{1.5}{m/s}$. Ở tốc độ không đổi, dây cáp kéo lên với lực bằng trọng lượng của buồng thang, $\qty{800}{kg} \times \const{g} = \qty{7848}{N}$. Vậy $P = \qty{7848}{N} \times \qty{1.5}{m/s} = \qty{11772}{W}$, bằng công suất ở (b).
 :::
@@ -77,17 +77,17 @@ reviewed_by: ""
 :::
 
 ::: answer exr:pwr-horsepower
-(a) \qty{735.5}{W}. (b) \qty{745.7}{W}. (c) 1,4 phần trăm. (d) 122 PS và \qty{121}{hp}; không.
+(a) \qty{735.5}{W}. (b) \qty{745.7}{W}. (c) 1,4 phần trăm. (d) 122 PS và 121 hp; không.
 :::
 
 ::: solution exr:pwr-horsepower
 (a) Lực nâng bằng trọng lượng, $\qty{75}{kg} \times \const{g_n} = \qty{735.50}{N}$. Ở \qty{1}{m/s}, công suất của lực này là $\qty{735.50}{N} \times \qty{1}{m/s} = \qty{735.5}{W}$.
 
-(b) Mỗi giây, công là $550 \times \qty{0.3048}{m} \times \qty{4.448}{N} = \qty{745.66}{J}$, nên $\qty{1}{hp} = \qty{745.7}{W}$. Làm tròn, ta được \qty{746}{W} của @sec:pwr-energy-per-time.
+(b) Mỗi giây, công là $550 \times \qty{0.3048}{m} \times \qty{4.448}{N} = \qty{745.66}{J}$, nên $1~\text{hp} = \qty{745.7}{W}$. Làm tròn, ta được \qty{746}{W} của @sec:pwr-energy-per-time.
 
 (c) $(\qty{745.66}{W} - \qty{735.50}{W}) / \qty{735.50}{W} = 0{,}014$, nên 1 hp lớn hơn 1 PS 1,4 phần trăm.
 
-(d) Động cơ cho $\qty{90000}{W} / \qty{735.50}{W} = 122$ PS, và $\qty{90000}{W} / \qty{745.66}{W} = \qty{121}{hp}$. Với \qty{746}{W} cho mỗi mã lực, kết quả cũng là \qty{121}{hp}. Với hai chữ số có nghĩa, cả hai số đều là 120, nên trong quảng cáo đó sự khác biệt không quan trọng.
+(d) Động cơ cho $\qty{90000}{W} / \qty{735.50}{W} = 122$ PS, và $\qty{90000}{W} / \qty{745.66}{W} = 121~\text{hp}$. Với \qty{746}{W} cho mỗi mã lực, kết quả cũng là 121 hp. Với hai chữ số có nghĩa, cả hai số đều là 120, nên trong quảng cáo đó sự khác biệt không quan trọng.
 :::
 
 ::: answer exr:pwr-phone
@@ -119,7 +119,7 @@ Sau chặng 10 m thứ hai, phần công suất của anh đi vào động năng
 
 (c) Các tốc độ là $\qty{10}{m} / \qty{0.82}{s} = \qty{12.20}{m/s}$ và $\qty{10}{m} / \qty{0.81}{s} = \qty{12.35}{m/s}$. Vậy $K = \qty{6990}{J}$ và \qty{7164}{J}, và độ thay đổi là \qty{174}{J}. Thời gian \qty{0.81}{s} có độ bất định $0{,}04 / 0{,}81 = 4{,}9$ phần trăm. Động năng tỉ lệ với $v^2$, nên độ bất định của nó gấp đôi, khoảng 10 phần trăm hay \qty{700}{J}. Độ thay đổi \qty{174}{J} nhỏ hơn nhiều so với con số này, nên dữ liệu không thể cho thấy nó. Trong phạm vi dữ liệu, động năng của anh giữ nguyên.
 
-(d) Lực cản là $F_D = \qty{0.30}{kg/m} \times (\qty{12.35}{m/s})^2 = \qty{45.7}{N}$, ngược chiều chuyển động. Vậy lực cản lấy năng lượng với tốc độ $F_D v = \qty{45.7}{N} \times \qty{12.35}{m/s} = \qty{565}{W}$, khoảng \qty{560}{W}. Con số này bằng một phần tư công suất thứ nhất ở (b) và một nửa công suất thứ hai. Ở tốc độ tối đa, cơ của anh còn vung chân, nâng người lên ở mỗi sải chân và làm ấm cơ thể.
+(d) Lực cản là $F_D = \qty{0.30}{kg/m} \times (\qty{12.35}{m/s})^2 = \qty{45.76}{N}$, ngược chiều chuyển động. Vậy lực cản lấy năng lượng với tốc độ $F_D v = \qty{45.76}{N} \times \qty{12.35}{m/s} = \qty{565}{W}$, khoảng \qty{560}{W}. Con số này bằng một phần tư công suất thứ nhất ở (b) và một nửa công suất thứ hai. Ở tốc độ tối đa, cơ của anh còn vung chân, nâng người lên ở mỗi sải chân và làm ấm cơ thể.
 :::
 
 ::: answer exr:pwr-crane

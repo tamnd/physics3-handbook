@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.75pt" height="117.01pt" viewBox="0 0 315.75 117.01">
 <!-- figure s15-05-exr-ebike from figs/S15/s15-05-exr-ebike.py, function ebike; fig:pwr-exr-ebike -->
-<metadata id="m3-figure">{"name": "s15-05-exr-ebike", "source": "figs/S15/s15-05-exr-ebike.py", "function": "ebike", "labels": ["fig:pwr-exr-ebike"], "sha256": "e06540bb1f207e0b4bdb9db6979c4b970a10443b81fb41d5892376fe3fd39792", "alt": "A Sankey diagram drawn as broad bands. A grey band marked 1000 J from the socket enters from the left. Above the band stand the charger, 90 %, the battery, 95 %, and the motor, 80 %. At each of them an amber band bends down, marked thermal energy at the first one. The band of the battery is the thinnest and the band of the motor the widest. The rest runs on to an arrow head on the right, marked work at the wheel."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-exr-ebike", "source": "figs/S15/s15-05-exr-ebike.py", "function": "ebike", "labels": ["fig:pwr-exr-ebike"], "sha256": "785a838b3c27f6870c464e849a6cfaa74bec1f667b37cc8bc30b675dacea71cc", "alt": "A Sankey diagram drawn as broad bands. A grey band marked 1000 J from the socket enters from the left. Above the band stand the charger, 90 %, the battery, 95 %, and the motor, 80 %. At each of them an amber band bends down, marked thermal energy at the first one. The band of the battery is the thinnest and the band of the motor the widest. The rest runs on to an arrow head on the right, marked work at the wheel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

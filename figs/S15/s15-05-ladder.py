@@ -18,7 +18,7 @@ OURS = {"pupil on the stairs", "kettle", "Saturn V"}
 PLACE = {
     "pocket calculator": (0.35, 0.25), "electric clock": (-0.5, 0.0), "filament lamp": (0.35, -0.1),
     "pupil on the stairs": (-0.85, 0.0), "kettle": (0.7, 0.05), "car": (0.35, 0.0), "dragster": (-0.5, 0.0),
-    "aircraft carrier": (0.7, 0.0), "nuclear power station": (-0.5, 0.0), "Saturn V": (0.35, 0.0),
+    "aircraft carrier": (0.7, 0.0), "nuclear power station": (-0.85, 0.0), "Saturn V": (0.35, 0.0),
 }
 NAMES = {"light bulb": "filament lamp", "power station": "nuclear power station"}
 ITEMS = [(NAMES.get(n, n), p) for n, p in LADDER if n != "person at rest"]

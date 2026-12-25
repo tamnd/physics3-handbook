@@ -10,8 +10,9 @@ electrical energy, in 4.0 s. Useful energy out: U_g = m g h = 196.2 J, so eta = 
 CAR (fig:pwr-car): a petrol engine turns about 30 % of the chemical energy of its fuel into work (urone2022, Table
 7.2, "gasoline engine 30"); for each 100 J of fuel, 30 J of work and 70 J of thermal energy.
 LAMPS (fig:pwr-lamps): a 60 W filament lamp gives out about 5 W as light and 55 W as thermal energy (urone2022,
-Section 7.7), eta = 5 / 60 = 0.0833, about 8 %, as the 8 % of visible light in the table of doe2007. An LED lamp
-turns 15 % to 25 % of its power into visible light (doe2007); the figure draws 20 %, the middle of that range.
+Section 7.7), eta = 5 / 60 = 0.0833, about 8 %. An LED lamp from the
+Energy Star list gives out 81 lm for each watt (doe2022ssl, Table 2.3), and the luminous efficacy of radiation of a
+typical white LED is 323 lm/W (doe2022ssl, p. 107), so eta = 81 / 323 = 0.251, about 25 %; the figure draws 25 %.
 MUSCLE: about 20 % for cycling and climbing (urone2022, Table 7.2). Large electric motors: about 98 % (same table).
 CHAIN (ex:pwr-chain, fig:pwr-chain, the still of the moving figure pwr-sankey): a coal power station, eta = 0.42
 (urone2022, Table 7.2), the power lines, eta = 0.95 (eia2023td: about 5 % of the electricity is lost in transmission
@@ -51,10 +52,10 @@ LA_P, LA_LIGHT = 60.0, 5.0
 LA_TH = LA_P - LA_LIGHT
 LA_ETA = LA_LIGHT / LA_P
 assert f"{LA_ETA:.4f}" == "0.0833" and round(100 * LA_ETA) == 8 and LA_TH == 55
-LED_LO, LED_HI = 0.15, 0.25
-LED_ETA = (LED_LO + LED_HI) / 2
-assert f"{LED_ETA:.2f}" == "0.20"
-FIL_DRAW = 8.0                 # J of light for each 100 J, as drawn (8.3 % of urone2022, 8 % of doe2007)
+LED_LM, LED_LER = 81.0, 323.0  # lm/W of the lamp, lm/W of its light (doe2022ssl)
+LED_ETA = round(LED_LM / LED_LER, 2)
+assert LED_ETA == 0.25
+FIL_DRAW = 8.0                 # J of light for each 100 J, as drawn (8.3 % of urone2022)
 MUSCLE = 0.20
 MOTOR_BIG = 0.98
 

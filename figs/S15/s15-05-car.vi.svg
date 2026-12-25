@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.99pt" height="100.97pt" viewBox="0 0 280.99 100.97">
 <!-- figure s15-05-car from figs/S15/s15-05-car.py, function car_fig; fig:pwr-car -->
-<metadata id="m3-figure">{"name": "s15-05-car", "source": "figs/S15/s15-05-car.py", "function": "car_fig", "labels": ["fig:pwr-car"], "sha256": "bbc318afb6601dffa01a9c216a6a8a7ba1ddc12954e54c589752018b3f7f06c0", "sidecar": "5b55fd4378b08128e88fd28ed159a6aefaa50febd5dd529b161352aa7cd05e02", "alt": "A Sankey diagram drawn as broad bands. A band 100 J wide enters from the left, marked chemical energy of the fuel. Part way along it splits. The upper part, 30 J or 30 %, runs straight on to an arrow head on the right, marked work that drives the car. The lower part, 70 J or 70 %, bends down to an arrow head at the bottom, marked thermal energy."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-car", "source": "figs/S15/s15-05-car.py", "function": "car_fig", "labels": ["fig:pwr-car"], "sha256": "f709d76b8e1e79503c2167b14ea72f62205d630d5ded92e90a77807e5bbec9e9", "sidecar": "5b55fd4378b08128e88fd28ed159a6aefaa50febd5dd529b161352aa7cd05e02", "alt": "A Sankey diagram drawn as broad bands. A band 100 J wide enters from the left, marked chemical energy of the fuel. Part way along it splits. The upper part, 30 J or 30 %, runs straight on to an arrow head on the right, marked work that drives the car. The lower part, 70 J or 70 %, bends down to an arrow head at the bottom, marked thermal energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

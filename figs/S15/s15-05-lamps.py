@@ -1,7 +1,7 @@
 """S15, Chapter 5, fig:pwr-lamps (sec:pwr-efficiency). The Sankey diagrams of two lamps, for each 100 J of
 electrical energy, drawn to scale with sankey_chain of _s15_05b.py, 0.007 units for each joule. (a) A filament lamp:
-8 J of light and 92 J of thermal energy (urone2022 gives 5 W of light from 60 W, 8.3 %; doe2007 gives 8 %). (b) An
-LED lamp: 20 J of light and 80 J of thermal energy, the middle of the range 15 % to 25 % of doe2007.
+8 J of light and 92 J of thermal energy (urone2022 gives 5 W of light from 60 W, 8.3 %). (b) An LED lamp: 25 J of
+light and 75 J of thermal energy (doe2022ssl: 81 lm/W against 323 lm/W for the light, 25 %).
 """
 
 from _s15_05b import FIL_DRAW, LED_ETA, sankey_chain
@@ -9,12 +9,12 @@ from _s15_05b import FIL_DRAW, LED_ETA, sankey_chain
 from phb.figlib import figure
 
 S = 0.007
-assert FIL_DRAW == 8 and round(100 * LED_ETA) == 20
+assert FIL_DRAW == 8 and round(100 * LED_ETA) == 25
 
 ALT = ("Two Sankey diagrams drawn as broad bands. (a) Filament lamp: a grey band 100 J wide enters from the left, "
        "marked electrical energy. A thin band of light, 8 J, runs straight on to an arrow head on the right, and a "
        "broad band of thermal energy, 92 J, bends down to an arrow head at the bottom. (b) LED lamp: the same band "
-       "of 100 J splits into a band of light of 20 J, straight on, and a band of thermal energy of 80 J, bent "
+       "of 100 J splits into a band of light of 25 J, straight on, and a band of thermal energy of 75 J, bent "
        "down.")
 
 

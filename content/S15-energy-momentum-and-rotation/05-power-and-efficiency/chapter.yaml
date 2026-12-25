@@ -1,7 +1,7 @@
 title: Power
-budget: 20
+budget: 26
 concepts: [power-s15, watt-s15, kilowatt-hour, efficiency-s15]
 figures: [s15-05-opening, s15-05-predict, s15-05-ladder, s15-05-stairs, s15-05-kettle, s15-05-bolt, s15-05-force, s15-05-topspeed, s15-05-saturn, s15-05-ex-motor, s15-05-car, s15-05-lamps, s15-05-chain, s15-05-lab-setup, s15-05-lab-plot, s15-05-exr-crane, s15-05-exr-tow, s15-05-exr-ebike, s15-05-exr-perpetual]
 sims: []
 data: [berlin-2009-100m, saturn-v-as506]
-sources: [sokoloff1997, urone2022, graubner2011, msfc1969, doe2007, eia2023td, thurston1878, ling2016]
+sources: [sokoloff1997, urone2022, graubner2011, msfc1969, doe2022ssl, eia2023td, thurston1878, ling2016]
