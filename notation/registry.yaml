@@ -2809,9 +2809,21 @@ symbols:
     local:
       - scope: B1
         meaning: the Froude number $v^2/(gL)$
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the radius of a drop
   - latex: 'v_\mathrm{max}'
     macro: 'v_\mathrm{max}'
     meaning: the fastest walk of the pendulum model
+    volume: B1
+  # B1 chapter 11, Weather at home
+  - latex: '\rho_\mathrm{w}'
+    macro: '\rho_\mathrm{w}'
+    meaning: the density of liquid water
+    volume: B1
+  - latex: '\overline{T}'
+    macro: '\overline{T}'
+    meaning: the mean temperature of a column of air
     volume: B1
   - latex: 'P_\mathrm{conv}'
     macro: 'P_\mathrm{conv}'
@@ -7195,6 +7207,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the depth of a layer of air
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the diameter of a coin'
@@ -8326,6 +8341,10 @@ symbols:
     macro: '\Delta T'
     meaning: 'the temperature of a body above the air'
     volume: F1
+    local:
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the difference in temperature between two air masses
   - latex: 't_\text{cool}'
     macro: 't_\text{cool}'
     meaning: 'the time to cool or to warm up'

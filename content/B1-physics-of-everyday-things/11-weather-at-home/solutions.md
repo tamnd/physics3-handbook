@@ -339,7 +339,7 @@ $$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{21}{1011} \times \frac{
 
 (b) $Q = mL = \qty{3.14e12}{kg} \times \qty{2.45e6}{J/kg} = \qty{7.7e18}{J}$.
 
-(c) Over a day of $\qty{86400}{s}$ the power is $\qty{7.7e18}{J}/\qty{86400}{s} = \qty{8.9e13}{W}$. That is $\num{8.9e13}/\num{1e9} = \num{89000}$ power stations of $\qty{1}{GW}$.
+(c) Over a day of $\qty{86400}{s}$ the power is $\qty{7.7e18}{J}/\qty{86400}{s} = \qty{8.9e13}{W}$. That is $8.9 \times 10^{13}/10^{9} = 89\,000$ power stations of $\qty{1}{GW}$.
 :::
 
 ::: answer exr:wth-lab-cup

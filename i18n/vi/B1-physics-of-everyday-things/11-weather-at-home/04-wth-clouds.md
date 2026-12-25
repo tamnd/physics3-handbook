@@ -1,7 +1,7 @@
 ---
 title: Mây và sương mù
 source: content/B1-physics-of-everyday-things/11-weather-at-home/04-wth-clouds.md
-source_hash: "87b134e7"
+source_hash: "478d0818"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Một đám mây tích nhỏ chiếm khối lập phương cạnh $\qty{1}{km}$ 
 
 *Lời giải.* Khối lượng nước là
 $$ m = \qty{0.5e-3}{kg/m^3} \times (\qty{1000}{m})^3 = \qty{5e5}{kg} , $$
-tức $\qty{500}{t}$. Một giọt có khối lượng $(4/3)\pi r^3 \rho_\mathrm{w} = (4/3)\pi \times (\qty{1.0e-5}{m})^3 \times \qty{997}{kg/m^3} = \qty{4.2e-12}{kg}$. Vậy mỗi mét khối chứa $0{,}5 \times 10^{-3}/(4{,}2 \times 10^{-12}) = 1{,}2 \times 10^{8}$ giọt, tức 120 giọt trong mỗi xentimét khối.
+tức $\qty{500}{t}$. Một giọt có khối lượng $(4/3)\pi r^3 \rho_\mathrm{w} = (4/3)\pi \times (\qty{1.0e-5}{m})^3 \times \qty{997}{kg/m^3} = \qty{4.2e-12}{kg}$. Vậy mỗi mét khối chứa $\qty{0.5e-3}{kg}/\qty{4.2e-12}{kg} = 1{,}2 \times 10^{8}$ giọt, tức 120 giọt trong mỗi xentimét khối.
 
 *Kiểm tra.* Không khí bão hoà ở $\qty{20}{°C}$ chứa $\qty{17}{g}$ hơi nước trong mỗi mét khối, theo @eq:gas-density với $p_\mathrm{s} = \qty{23.3}{hPa}$ và khối lượng mol của nước. Lượng nước ở dạng hơi trong mây nhiều gấp khoảng 35 lần lượng nước ở dạng giọt. Các giọt là phần nhỏ mà ta nhìn thấy.
 :::

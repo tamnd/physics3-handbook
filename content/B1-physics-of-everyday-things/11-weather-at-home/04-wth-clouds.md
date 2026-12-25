@@ -29,7 +29,7 @@ A small cumulus fills a cube $\qty{1}{km}$ on each side and holds $\qty{0.5}{g}$
 
 *Solution.* The mass of water is
 $$ m = \qty{0.5e-3}{kg/m^3} \times (\qty{1000}{m})^3 = \qty{5e5}{kg} , $$
-or $\qty{500}{t}$. One drop has the mass $(4/3)\pi r^3 \rho_\mathrm{w} = (4/3)\pi \times (\qty{1.0e-5}{m})^3 \times \qty{997}{kg/m^3} = \qty{4.2e-12}{kg}$. So each cubic metre holds $\num{0.5e-3}/\num{4.2e-12} = \num{1.2e8}$ drops, which is 120 in each cubic centimetre.
+or $\qty{500}{t}$. One drop has the mass $(4/3)\pi r^3 \rho_\mathrm{w} = (4/3)\pi \times (\qty{1.0e-5}{m})^3 \times \qty{997}{kg/m^3} = \qty{4.2e-12}{kg}$. So each cubic metre holds $\qty{0.5e-3}{kg}/\qty{4.2e-12}{kg} = 1.2 \times 10^{8}$ drops, which is 120 in each cubic centimetre.
 
 *Check.* Saturated air at $\qty{20}{°C}$ holds $\qty{17}{g}$ of vapour in each cubic metre, by @eq:gas-density with $p_\mathrm{s} = \qty{23.3}{hPa}$ and the molar mass of water. The cloud holds about 35 times more water as vapour than as drops. The drops are the small part that we see.
 :::
