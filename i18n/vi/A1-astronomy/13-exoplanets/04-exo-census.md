@@ -1,7 +1,7 @@
 ---
 title: Cuộc điều tra
 source: content/A1-astronomy/13-exoplanets/04-exo-census.md
-source_hash: 25454ae1
+source_hash: f4a08e84
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Khối lượng của mỗi hành tinh đã xác nhận có khối lượng đo 
 :::
 
 ::: figure fig:exo-census-radius {fig=a1-13-census-radius width=1}
-Bán kính của mỗi hành tinh tìm ra nhờ lần đi qua theo chu kì của nó, trên các trục logarit, với các hành tinh của Hệ Mặt Trời được đánh dấu. Dữ liệu: Kho lưu trữ Ngoại hành tinh của NASA, ngày 23 tháng 12 năm 2026 [@christiansen2025].
+Bán kính của mỗi hành tinh tìm ra nhờ lần đi qua theo chu kì của nó, trên các trục logarit, với các hành tinh của Hệ Mặt Trời được đánh dấu. Dữ liệu: cùng kho lưu trữ như @fig:exo-census-mass [@christiansen2025].
 :::
 
 ## Các Sao Mộc nóng

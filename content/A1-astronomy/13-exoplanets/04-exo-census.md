@@ -15,7 +15,7 @@ The mass of each confirmed planet with a measured mass, 2987 in all, against its
 :::
 
 ::: figure fig:exo-census-radius {fig=a1-13-census-radius width=1}
-The radius of each planet found by its transit against its period, on logarithmic axes, with the planets of the Solar System marked. Data: NASA Exoplanet Archive, 23 December 2026 [@christiansen2025].
+The radius of each planet found by its transit against its period, on logarithmic axes, with the planets of the Solar System marked. Data: the same archive as @fig:exo-census-mass [@christiansen2025].
 :::
 
 ## Hot Jupiters
