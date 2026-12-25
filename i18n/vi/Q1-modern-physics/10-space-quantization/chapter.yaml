@@ -1,9 +1,9 @@
 source: content/Q1-modern-physics/10-space-quantization/chapter.yaml
-source_hash: "6b6ba59e"
+source_hash: "e2d07e57"
 translator: agent
 reviewed_by: ""
 title: Lượng tử hoá không gian
-budget: 44
+budget: 38
 concepts: [orbital-magnetic-moment, gyromagnetic-ratio, bohr-magneton, space-quantization, stern-gerlach-experiment, magnetic-quantum-number, spin, g-factor, zeeman-effect]
 figures: [q1-10-opening, q1-10-current-loop, q1-10-precession, q1-10-dipole-gradient, q1-10-pole-pieces, q1-10-classical-band, q1-10-vector-model, q1-10-apparatus, q1-10-trace, q1-10-speed, q1-10-bands, q1-10-spin-cone, q1-10-spots, q1-10-filters, q1-10-filter-angle, q1-10-zeeman-levels, q1-10-sunspot, q1-10-magnet-setup, q1-10-magnet-record]
 sims: []
