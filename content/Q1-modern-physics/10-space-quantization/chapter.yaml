@@ -1,7 +1,7 @@
 title: Space quantization
 budget: 44
-concepts: [orbital-magnetic-moment, gyromagnetic-ratio, bohr-magneton, space-quantization, stern-gerlach-experiment, magnetic-quantum-number, spin, g-factor]
-figures: [q1-10-opening, q1-10-current-loop, q1-10-precession, q1-10-dipole-gradient, q1-10-pole-pieces, q1-10-classical-band, q1-10-vector-model, q1-10-apparatus, q1-10-trace, q1-10-speed, q1-10-bands, q1-10-spin-cone, q1-10-spots]
+concepts: [orbital-magnetic-moment, gyromagnetic-ratio, bohr-magneton, space-quantization, stern-gerlach-experiment, magnetic-quantum-number, spin, g-factor, zeeman-effect]
+figures: [q1-10-opening, q1-10-current-loop, q1-10-precession, q1-10-dipole-gradient, q1-10-pole-pieces, q1-10-classical-band, q1-10-vector-model, q1-10-apparatus, q1-10-trace, q1-10-speed, q1-10-bands, q1-10-spin-cone, q1-10-spots, q1-10-filters, q1-10-filter-angle, q1-10-zeeman-levels, q1-10-sunspot, q1-10-magnet-setup, q1-10-magnet-record]
 sims: []
 data: [gerlach-stern1922]
-sources: [gerlach1922, gerlach1922b, gerlach1924, bauer2023, mostafaeipour2024, stern1921, toennies2011, schmidtbocking2016, friedrich2003, uhlenbeck1925, uhlenbeck1926, phipps1927, mohr2025, krane2019, eisberg1985]
+sources: [gerlach1922, gerlach1922b, gerlach1924, bauer2023, mostafaeipour2024, stern1921, toennies2011, schmidtbocking2016, friedrich2003, uhlenbeck1925, uhlenbeck1926, phipps1927, mohr2025, krane2019, eisberg1985, feynman1965, frisch1933, kramida2026, zeeman1897, kox1997, hale1908, borrero2011, franz2016, staacks2018, coey2010]
