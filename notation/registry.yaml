@@ -195,6 +195,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the similarity variable of diffusion'
+      # S15 Energy, Momentum and Rotation, chapter 5
+      - scope: S15/05-power-and-efficiency
+        meaning: 'the efficiency of a machine or a chain, with no unit'
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -1183,6 +1186,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the mass of a molecule'
+      # S15 Energy, Momentum and Rotation, chapter 5
+      - scope: S15/05-power-and-efficiency
+        meaning: 'the mass of the pupil, in kilograms (kg)'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -4226,6 +4232,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the power of the red line of a metamer, or the height at which a ray meets a drop, as a fraction of the radius
+      # S15 Energy, Momentum and Rotation, chapter 5
+      - scope: S15/05-power-and-efficiency
+        meaning: 'the drag factor of a car, in kilograms per metre (kg/m)'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -9276,4 +9285,40 @@ symbols:
   - latex: 'U_2'
     macro: 'U_2'
     meaning: 'the potential energy of a system at moment 2'
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 5
+  - latex: 'E_\text{in}'
+    macro: 'E_\text{in}'
+    meaning: 'the energy that a machine takes in'
+    concept: efficiency-s15
+    volume: S15
+  - latex: 'E_\text{out}'
+    macro: 'E_\text{out}'
+    meaning: 'the useful energy that a machine gives out'
+    concept: efficiency-s15
+    volume: S15
+  - latex: 'P_\text{in}'
+    macro: 'P_\text{in}'
+    meaning: 'the power that a machine takes in'
+    concept: efficiency-s15
+    volume: S15
+  - latex: 'P_\text{out}'
+    macro: 'P_\text{out}'
+    meaning: 'the useful power that a machine gives out'
+    concept: efficiency-s15
+    volume: S15
+  - latex: '\eta_1'
+    macro: '\eta_1'
+    meaning: 'the efficiency of the first machine in a chain'
+    concept: efficiency-s15
+    volume: S15
+  - latex: '\eta_2'
+    macro: '\eta_2'
+    meaning: 'the efficiency of the second machine in a chain'
+    concept: efficiency-s15
+    volume: S15
+  - latex: '\eta_3'
+    macro: '\eta_3'
+    meaning: 'the efficiency of the third machine in a chain'
+    concept: efficiency-s15
     volume: S15

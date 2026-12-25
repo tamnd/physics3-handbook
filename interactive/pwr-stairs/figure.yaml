@@ -104,7 +104,7 @@ say:
     en: "At a steady pace, the useful energy is the gain in gravitational potential energy, m g Δh = {E} J. These climbs are slower than in the lab. The same work in more time, {tr} s ± {dt} s, gives less power: P = {Pr} W ± {dPr} W. The spread of the times sets the uncertainty: {dt} s is {rel} % of {tr} s, so P is uncertain by {rel} % too."
     vi: "Khi leo đều, năng lượng có ích là độ tăng thế năng trọng trường, m g Δh = {E} J. Các lần leo này chậm hơn trong bài thực hành. Cùng một công trong thời gian dài hơn, {tr} s ± {dt} s, cho công suất nhỏ hơn: P = {Pr} W ± {dPr} W. Độ bất định đến từ độ phân tán thời gian: {dt} s là {rel} phần trăm của {tr} s. Công suất cũng bất định {rel} phần trăm."
 
-# The values, from python3 (~/physics3/s14/mb10/stairs_vals.py) with the same steps as the model, the times counted
+# The values, from python3 with the same steps as the model, the times counted
 # in hundredths of a second; the script also runs every setting of the sliders and finds Delta P of 1 W or more and
 # Delta t from 0.1 s to 0.5 s at each.
 checks:

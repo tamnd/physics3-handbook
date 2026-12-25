@@ -110,7 +110,7 @@ say:
     en: "Of the {Ein} J of chemical energy in the coal, {Eu} J ends as gravitational potential energy of the load. Each stage passes on its share of the energy it gets, so the efficiencies multiply: {k1} × {k2} × {k3} = {eta}. The rest of each band becomes thermal energy of the surroundings, and no stage gives out more energy than it takes in. Here the motor wastes the most, {W3} J, even more than the power station."
     vi: "Trong {Ein} J năng lượng hóa học của than, {Eu} J trở thành thế năng trọng trường của vật. Mỗi khâu truyền tiếp một phần năng lượng nhận được, nên các hiệu suất nhân với nhau: {k1} × {k2} × {k3} = {eta}. Phần còn lại của mỗi dải thành nhiệt năng của môi trường, và không khâu nào cho ra nhiều năng lượng hơn nhận vào. Ở đây động cơ hao phí nhiều nhất, {W3} J, còn nhiều hơn cả nhà máy điện."
 
-# The values, from python3 (~/physics3/s14/mb10/sankey_vals.py) with the same steps as the model: E_in = 300 / 0.95 /
+# The values, from python3 with the same steps as the model: E_in = 300 / 0.95 /
 # 0.42 J, E1 = eta1 E_in, E2 = eta2 E1, U_g = eta3 E2, each waste the difference, and sum the four ends.
 checks:
   # the start values: ex:pwr-chain and the still, eta = 0.260946, 751.88 J, 315.79 J, 300 J, 196.2 J

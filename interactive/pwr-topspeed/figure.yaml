@@ -60,7 +60,7 @@ say:
   less:
     en: "The car is at its top speed on a level road, so its two arrows have the same length. There the forward push equals the drag, {F} N, so P = F v = b v³. This leaves out the rolling resistance and the losses in the drive. Here {P} kW is {rP} times the start power, and the top speed is still {rv} times the start speed: {v} m/s, or {vk} km/h. The top speed falls only as the cube root of the power."
     vi: "Ô tô đang ở tốc độ tối đa trên đường nằm ngang, nên hai mũi tên trên ô tô dài bằng nhau. Khi đó lực đẩy về phía trước bằng lực cản, {F} N, nên P = F v = b v³. Ở đây bỏ qua lực cản lăn và phần hao phí trong hệ truyền động. Bây giờ {P} kW bằng {rP} lần công suất lúc đầu. Tốc độ tối đa vẫn bằng {rv} lần tốc độ lúc đầu, tức {v} m/s hay {vk} km/h. Tốc độ tối đa chỉ giảm theo căn bậc ba của công suất."
-# The values, from python3 (~/physics3/s14/mb10/topspeed_vals.py) with v = (P / b)^(1/3) from the unrounded inputs.
+# The values, from python3 with v = (P / b)^(1/3) from the unrounded inputs.
 checks:
   # the start: ex:pwr-topspeed, 50 kW gives 50.0 m/s (180 km/h) with a push of 1000 N
   - in: {}
