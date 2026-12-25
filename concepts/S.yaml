@@ -735,3 +735,31 @@
     vi: hiệu suất
   home: S15/05-power-and-efficiency/03-pwr-efficiency
   prerequisites: [power-s15, conservation-of-energy-s15, sankey-diagram]
+- id: momentum-s15
+  term:
+    en: momentum
+    vi: động lượng
+  forms:
+    en: [momenta]
+  home: S15/06-impulse-and-crashes/01-imp-momentum
+  prerequisites: [mass-s14, velocity-s14, vector]
+- id: impulse-s15
+  term:
+    en: impulse
+    vi: xung lượng
+  home: S15/06-impulse-and-crashes/02-imp-impulse
+  prerequisites: [momentum-s15, force-s14]
+- id: impulse-momentum-theorem
+  term:
+    en: impulse-momentum theorem
+    vi: định lí biến thiên động lượng
+  home: S15/06-impulse-and-crashes/02-imp-impulse
+  prerequisites: [impulse-s15, momentum-s15, newtons-second-law-s14]
+- id: crumple-zone-s15
+  term:
+    en: crumple zone
+    vi: vùng biến dạng
+  forms:
+    en: [crumple zones]
+  home: S15/06-impulse-and-crashes/03-imp-crashes
+  prerequisites: [impulse-momentum-theorem]
