@@ -27,7 +27,7 @@ Slit 1 is open, and you open slit 2 as well. The two slits are equal. (a) For wh
 :::
 
 ::: exercise exr:wfn-phase-voltage (A phase from a voltage) {level=3 kind=computation}
-Behind slit 2 the electrons fly through a small tube of the length $l = \qty{1.0}{\micro m}$ at the potential $V_0$, @fig:wfn-ex-tube. The energy of the electrons is $E = \qty{600}{eV}$, and $V_0$ is a few millivolts. (a) Show that the tube adds the phase $\varphi = eV_0l/(\hbar v)$ to the wave of slit 2. (b) Which $V_0$ makes the centre of the screen dark? (c) You want the stripes to stay in place to a twentieth of their distance. How constant must the potential be? (d) What does the answer say about the walls of the slits?
+Behind slit 2 the electrons fly through a small tube of the length $l = \qty{1.0}{\micro m}$ at the potential $V_0$, @fig:wfn-ex-tube. The energy of the electrons is $E = \qty{600}{eV}$, and $V_0$ is at most some tens of millivolts. (a) Show that the tube adds the phase $\varphi = eV_0l/(\hbar v)$ to the wave of slit 2. (b) Which $V_0$ makes the centre of the screen dark? (c) You want the stripes to stay in place to a twentieth of their distance. How constant must the potential be? (d) What does the answer say about the walls of the slits?
 :::
 
 ::: figure fig:wfn-ex-tube {fig=q2-01-ex-tube width=0.8}
