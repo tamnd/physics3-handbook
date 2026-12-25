@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: con lắc kép bằng hai cái thước"
 source: content/M3-analytical-mechanics/02-the-lagrangian/07-lag-double-pendulum-lab.md
-source_hash: "11c8bc11"
+source_hash: "4736945a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

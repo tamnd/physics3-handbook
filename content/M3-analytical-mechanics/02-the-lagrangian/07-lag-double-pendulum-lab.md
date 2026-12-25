@@ -98,5 +98,5 @@ Frames are counted to about two, out of 2930 for the slow mode and 695 for the f
 ::: check chk:lag-lab
 1. Why do the angles from Tracker need no scale, while the periods need the right frame rate?
 2. A kitchen scale gives the joint as \qty{13}{g}, but it is in fact \qty{15}{g}. Which of the two model periods changes more, and which way?
-3. Why does the lab time the fast mode with $\theta_2 - \theta_1$ and not with $\theta_2$ alone?
+3. Why does the lab time the fast mode with $\theta_2 - \theta_1$ and not with $\theta_2$ by itself?
 :::

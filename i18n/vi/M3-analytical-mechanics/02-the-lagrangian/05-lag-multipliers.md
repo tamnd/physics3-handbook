@@ -1,7 +1,7 @@
 ---
 title: Lực liên kết từ nhân tử
 source: content/M3-analytical-mechanics/02-the-lagrangian/05-lag-multipliers.md
-source_hash: "44c36db4"
+source_hash: "321dafd3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
