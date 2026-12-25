@@ -43,15 +43,15 @@ def transit(c):
     c.arrow((2.35, cy - B), (2.7, cy - B), color="muted", width=style.CONSTR)
     for n, x in enumerate(CONTACTS, 1):
         c.circle((x, cy - B), K, color="ink", width=style.VECTOR, fill="white" if n in (1, 4) else "ink")
-        c.text((x, cy - B - K), str(n), pos="below", size="footnotesize")
+        c.text((x, cy - 1.08), str(n), pos="below", size="footnotesize")   # in a row below the disk
     c.point((0, cy), color="ink", r=1.3)
     c.path([(0, cy), (0, cy - B)], color="ink", width=style.CTRL, arrow="<->")
     c.label((0, cy - B / 2), "b", pos="right")
-    f = ph.Frame(c, (-2.7, 2.7), (1 - 1.25 * K * K, 1 + 0.25 * K * K), box=(-2.7, -0.25, 2.7, 0.9))
+    f = ph.Frame(c, (-2.7, 2.7), (1 - 1.45 * K * K, 1 + 0.25 * K * K), box=(-2.7, -0.40, 2.7, 0.9))
     f.axes("t", "F", "", "", xticks=(), yticks=[1 - K * K, 1.0], yticklabels=[r"1 - \delta", "1"], grid=False)
     f.curve((XS, FL), color="accent")
     for n, x in enumerate(CONTACTS, 1):
-        c.path([f(x, 1 + 0.25 * K * K), (x, cy - B - K - 0.28)], color="muted", width=style.CONSTR, dash="dotted")
+        c.path([f(x, 1 + 0.25 * K * K), (x, cy - 1.30)], color="muted", width=style.CONSTR, dash="dotted")
     c.path([f(-X1, 1 - 1.12 * K * K), f(X1, 1 - 1.12 * K * K)], color="ink", width=style.CTRL, arrow="<->")
     c.label(f(0, 1 - 1.12 * K * K), r"T_{14}", pos="below")
     c.path([f(2.0, 1.0), f(2.0, 1 - K * K)], color="ink", width=style.CTRL, arrow="<->")

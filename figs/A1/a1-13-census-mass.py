@@ -67,6 +67,6 @@ def census_mass(c):
         else:
             c.text(q, p["letter"], pos="below" if p["name"] in BELOW else "right", size="small", gap=3.5)
     for j, m in enumerate(COL):
-        p = f(4.6, -0.2) + (0, -0.42 * j)
+        p = f(5.0, 0.75 - 0.5 * j)                    # between the grid lines, clear of U and N
         c.point(p, color=COL[m], r=2.2)
         c.text(p + (0.15, 0), NAME[m], pos="right", size="footnotesize")

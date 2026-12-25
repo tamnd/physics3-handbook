@@ -42,7 +42,7 @@ def inclination(c):
     c.point(o, color="ink", r=2.2)
     v = (-0.95 * d[0], -0.95 * d[1])
     c.arrow(o, (o[0] + v[0], o[1] + v[1]), color="accent", width=style.VECTOR)
-    c.label((o[0] + v[0], o[1] + v[1]), r"v_\star", pos="below")
+    c.label((o[0] + v[0], o[1] + v[1]), r"v_\star", pos="below right")
     c.path([(o[0] + v[0], o[1] + v[1]), (o[0] + v[0], o[1])], color="muted", width=style.CTRL, dash="dashed")
     c.arrow(o, (o[0] + v[0], o[1]), color="ink", width=style.VECTOR)
     c.label((o[0] + 0.85 * v[0], o[1]), r"v_\star \sin i", pos="above")

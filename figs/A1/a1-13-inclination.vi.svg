@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.98pt" height="133.72pt" viewBox="0 0 302.98 133.72">
 <!-- figure a1-13-inclination from figs/A1/a1-13-inclination.py, function inclination; fig:exo-inclination -->
-<metadata id="m3-figure">{"name": "a1-13-inclination", "source": "figs/A1/a1-13-inclination.py", "function": "inclination", "labels": ["fig:exo-inclination"], "sha256": "bf2a125ed6fd5fc9a78da4ae2b1b9f87917c6502743a5a68082b65905bd442c4", "sidecar": "b09cccd6daeb099520bc49fcb4cf0f2992b0a540887118dad7cdd571d68fa38c", "alt": "Left: a side view of an orbit. A dashed vertical line through the star is the plane of the sky; the orbit is a line through the star tilted by the angle i from it. An arrow along the orbit is the star's velocity, and a horizontal arrow toward the observer on the left is its part along the line of sight, v sin i. Right: a graph of the share of orbits against the factor by which the true mass exceeds the minimum mass, from 1 to 4. The curve falls from 1 at a factor of 1 to 0.5 at 1.15, marked, to 0.13 at 2, marked, and to 0.03 at 4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-inclination", "source": "figs/A1/a1-13-inclination.py", "function": "inclination", "labels": ["fig:exo-inclination"], "sha256": "0ea6f6e445d397714b4c43f58438c3ffc538b56efd935cd7bfa0cdfc17a84fb7", "sidecar": "b09cccd6daeb099520bc49fcb4cf0f2992b0a540887118dad7cdd571d68fa38c", "alt": "Left: a side view of an orbit. A dashed vertical line through the star is the plane of the sky; the orbit is a line through the star tilted by the angle i from it. An arrow along the orbit is the star's velocity, and a horizontal arrow toward the observer on the left is its part along the line of sight, v sin i. Right: a graph of the share of orbits against the factor by which the true mass exceeds the minimum mass, from 1 to 4. The curve falls from 1 at a factor of 1 to 0.5 at 1.15, marked, to 0.13 at 2, marked, and to 0.03 at 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,10 +156,10 @@
 <path fill="#1f2328" d="M 150.65 69.54 C 150.65 68.55 149.85 67.75 148.86 67.75 C 147.87 67.75 147.07 68.55 147.07 69.54 C 147.07 70.53 147.87 71.33 148.86 71.33 C 149.85 71.33 150.65 70.53 150.65 69.54 Z M 150.65 69.54 "/>
 <path fill="#1f2328" d="M 180.09 107.05 C 180.09 106.06 179.29 105.26 178.3 105.26 C 177.32 105.26 176.52 106.06 176.52 107.05 C 176.52 108.04 177.32 108.84 178.3 108.84 C 179.29 108.84 180.09 108.04 180.09 107.05 Z M 180.09 107.05 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="41.502" y="100.615"/>
+<use xlink:href="#glyph-0-1" x="48.261" y="99.965"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="44.911" y="102.495"/>
+<use xlink:href="#glyph-1-0" x="51.67" y="101.844"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="36.829" y="63.791"/>
