@@ -2,7 +2,7 @@
 title: Systems that Newton makes long
 ---
 
-A gantry crane in a port runs its trolley along a rail high above the quay, and a container hangs from the trolley on cables. When the trolley starts, the load swings back; when the load swings, it drags the trolley. The driver needs to know how fast the pair swings. Newton's laws need the tension in the cables and the push of the rail. Lagrange's equations need neither. This section works three such systems with the recipe of @sec:lag-recipe. They are an Atwood machine with a heavy pulley, a pendulum on a sliding support, and the double pendulum of rulers from the opening.
+A gantry crane in a port runs its trolley along a rail high above the quay, and a container hangs from the trolley on cables. When the trolley starts, the load swings back; when the load swings, it drags the trolley. The driver needs to know one thing: how fast does the pair swing? Newton's laws need the tension in the cables and the push of the rail. Lagrange's equations need neither. This section works three such systems with the recipe of @sec:lag-recipe. They are an Atwood machine with a heavy pulley, a pendulum on a sliding support, and the double pendulum of rulers from the opening.
 
 ## A pulley with mass
 
@@ -84,7 +84,7 @@ That is the whole of the work. No force at the bolt or at the nail appears, and 
 
 ## Two modes
 
-For small swings, $\cos\Delta \approx 1$, $\sin\theta \approx \theta$, and the terms in $\sin\Delta\,\dot\theta^2$ are of third order. Then @eq:lag-rulers becomes linear, with the mass and stiffness matrices of M2, Chapter 4.
+For small swings, $\cos\Delta \approx 1$, $\sin\theta \approx \theta$, and the terms in $\sin\Delta\,\dot\theta^2$ are of third order. Then @eq:lag-rulers becomes linear, with the mass and stiffness matrices of M2, Chapter 4. Do the two rulers then swing like one welded ruler? Not exactly: the bolt lets them share the motion in two ways, the two normal modes.
 
 ::: example ex:lag-ruler-modes (The normal modes of the rulers)
 *Problem.* Find the two normal angular frequencies of the double pendulum of rulers, and the shape of each mode, for $l = \qty{0.30}{m}$.

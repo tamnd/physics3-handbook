@@ -1,7 +1,7 @@
 ---
 title: Hạt cườm trên vòng quay
 source: content/M3-analytical-mechanics/02-the-lagrangian/04-lag-turning-hoop.md
-source_hash: "eae92341"
+source_hash: "114e7139"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Bộ điều tốc dùng các hõm trên $\Omega_\mathrm{c}$, nơi mỗi tốc �
 
 ## Nhìn từ hệ quay
 
-M1 đã xét chuyển động nhìn từ một hệ quay với lực li tâm và lực Coriolis (@sec:inertial-force). Nhìn từ vòng, hạt cườm chuyển động trên một đường tròn cố định. Lực li tâm có thế @eq:centrifugal-potential, số hạng thứ hai của $U_\mathrm{eff}$. Lực Coriolis, $-2m\boldsymbol{\Omega}\times\mathbf{v}$, vuông góc với mặt phẳng vòng, vì $\mathbf{v}$ nằm trong mặt phẳng đó. Dây gánh lấy nó, và nó không sinh công dọc theo dây. Vậy hệ quay cho cùng $U_\mathrm{eff}$ và cùng phương trình.
+M1 đã xét chuyển động nhìn từ một hệ quay với lực li tâm và lực Coriolis (@sec:inertial-force). Nhìn từ vòng, hạt cườm chuyển động trên một đường tròn cố định. Lực li tâm có thế @eq:centrifugal-potential, số hạng thứ hai của $U_\mathrm{eff}$. Lực Coriolis làm gì? Nó bằng $-2m\boldsymbol{\Omega}\times\mathbf{v}$, vuông góc với mặt phẳng vòng, vì $\mathbf{v}$ nằm trong mặt phẳng đó. Dây gánh lấy nó, và nó không sinh công dọc theo dây. Vậy hệ quay cho cùng $U_\mathrm{eff}$ và cùng phương trình.
 
 Phương trình Lagrange làm được điều này mà không phải chọn hệ quy chiếu và không phải thêm lực quán tính. Hệ quy chiếu mặt đất là đủ, vì chuyển động quay của vòng nằm sẵn trong tốc độ của hạt cườm. Đó là công dụng của hàm Lagrange khi một liên kết chuyển động: hãy viết tốc độ trong một hệ quy chiếu quán tính, và các lực mà một hệ chuyển động cần đến sẽ hiện ra từ $\partial K/\partial q$.
 

@@ -1,12 +1,12 @@
 ---
 title: Những hệ mà Newton làm cho dài dòng
 source: content/M3-analytical-mechanics/02-the-lagrangian/03-lag-worked-systems.md
-source_hash: "48a776a6"
+source_hash: "4a2c8f1b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Một cần trục cổng ở cảng chạy xe con dọc theo đường ray cao phía trên cầu tàu, và một công-te-nơ treo dưới xe con bằng dây cáp. Khi xe con khởi động, tải đu ngược lại; khi tải đu, nó kéo theo xe con. Người lái cần biết cặp này dao động nhanh đến đâu. Các định luật Newton cần lực căng của dây cáp và lực đẩy của đường ray. Phương trình Lagrange không cần cả hai. Mục này giải ba hệ như vậy theo quy trình của @sec:lag-recipe. Đó là một máy Atwood có ròng rọc nặng, một con lắc trên giá trượt, và con lắc kép bằng thước ở đầu chương.
+Một cần trục cổng ở cảng chạy xe con dọc theo đường ray cao phía trên cầu tàu, và một công-te-nơ treo dưới xe con bằng dây cáp. Khi xe con khởi động, tải đu ngược lại; khi tải đu, nó kéo theo xe con. Người lái cần biết một điều: cặp này dao động nhanh đến đâu? Các định luật Newton cần lực căng của dây cáp và lực đẩy của đường ray. Phương trình Lagrange không cần cả hai. Mục này giải ba hệ như vậy theo quy trình của @sec:lag-recipe. Đó là một máy Atwood có ròng rọc nặng, một con lắc trên giá trượt, và con lắc kép bằng thước ở đầu chương.
 
 ## Ròng rọc có khối lượng
 
@@ -88,7 +88,7 @@ $$ {#eq:lag-rulers}
 
 ## Hai mode
 
-Với dao động nhỏ, $\cos\Delta \approx 1$, $\sin\theta \approx \theta$, và các số hạng chứa $\sin\Delta\,\dot\theta^2$ là bậc ba. Khi đó @eq:lag-rulers trở thành tuyến tính, với ma trận khối lượng và ma trận độ cứng của M2, Chương 4.
+Với dao động nhỏ, $\cos\Delta \approx 1$, $\sin\theta \approx \theta$, và các số hạng chứa $\sin\Delta\,\dot\theta^2$ là bậc ba. Khi đó @eq:lag-rulers trở thành tuyến tính, với ma trận khối lượng và ma trận độ cứng của M2, Chương 4. Vậy hai thước có dao động như một thước hàn liền không? Không hẳn: chốt cho chúng chia nhau chuyển động theo hai cách, hai mode chuẩn.
 
 ::: example ex:lag-ruler-modes (Các mode chuẩn của hai thước)
 *Bài toán.* Hãy tìm hai tần số góc chuẩn của con lắc kép bằng thước, và dạng của mỗi mode, với $l = \qty{0.30}{m}$.

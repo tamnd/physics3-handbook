@@ -1,12 +1,12 @@
 ---
 title: Một quy trình
 source: content/M3-analytical-mechanics/02-the-lagrangian/02-lag-recipe.md
-source_hash: "17e594e1"
+source_hash: "324cf220"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Một xe trên đường ray cong, một người trượt ván trong lòng chảo và một hạt cườm trên dây uốn đều chuyển động dọc theo một đường cong cho trước. Các định luật Newton cần lực đẩy của đường ray tại từng điểm, và hướng của nó thay đổi theo hình dạng đường cong. Phương trình Lagrange chỉ cần tốc độ và độ cao như các hàm của một tọa độ. Mục này biến @eq:lag-euler-lagrange thành một quy trình sáu bước, và dùng nó cho một cái thước dao động, một hạt cườm trên parabol và máy Atwood.
+Một xe trên đường ray cong, một người trượt ván trong lòng chảo và một hạt cườm trên dây uốn đều chuyển động dọc theo một đường cong cho trước. Các định luật Newton cần lực đẩy của đường ray tại từng điểm, và hướng của nó thay đổi theo hình dạng đường cong. Chuyển động phụ thuộc vào lực đẩy ấy đến mức nào? Phương trình Lagrange không cần đến nó, chỉ cần tốc độ và độ cao như các hàm của một tọa độ. Mục này biến @eq:lag-euler-lagrange thành một quy trình sáu bước, và dùng nó cho một cái thước dao động, một hạt cườm trên parabol và máy Atwood.
 
 ## Sáu bước
 
@@ -70,7 +70,7 @@ Số hạng $x\dot x^2/a^2$ trong @eq:lag-parabola không có số hạng tươn
 
 Một phương trình Lagrange có cùng một đơn vị ở mọi số hạng: đơn vị của $\partial\mathcal{L}/\partial q_j$. Đó là niutơn khi $q_j$ là một độ dài, và jun khi $q_j$ là một góc. Một số hạng có đơn vị khác là một lỗi ở các bước 2 đến 5. Giới hạn là phép kiểm tra thứ hai. Cho một khối lượng tiến về không hoặc vô cùng, cho một góc nhỏ, hoặc cho một tốc độ tiến về không, rồi so sánh với một trường hợp bạn đã biết.
 
-Đây là một lỗi mà cả hai phép kiểm tra đều bắt được. Giả sử bạn quên chuyển động thẳng đứng của hạt cườm, và viết $K = \tfrac12 m\dot x^2$ cho parabol. Khi đó phương trình Lagrange là $\ddot x = -(g/a)\,x$ ở mọi biên độ. Đơn vị của nó đúng, nên phép kiểm tra thứ nhất qua được. Nhưng xa đáy, dây gần như thẳng đứng, và hạt cườm rơi gần như thẳng xuống: gia tốc ngang của nó phải trở nên nhỏ. Phương trình sai lại làm nó tăng theo $x$. Trong @eq:lag-parabola, với $x$ lớn hơn nhiều so với $a$ và hạt cườm bắt đầu từ trạng thái nghỉ, $\ddot x$ gần bằng $-ga/x$, giảm dần khi dây dốc hơn.
+Có phải lỗi nào cũng lộ ra qua đơn vị không? Đây là một lỗi không lộ ra như vậy. Giả sử bạn quên chuyển động thẳng đứng của hạt cườm, và viết $K = \tfrac12 m\dot x^2$ cho parabol. Khi đó phương trình Lagrange là $\ddot x = -(g/a)\,x$ ở mọi biên độ. Đơn vị của nó đúng, nên phép kiểm tra thứ nhất qua được. Nhưng xa đáy, dây gần như thẳng đứng, và hạt cườm rơi gần như thẳng xuống: gia tốc ngang của nó phải trở nên nhỏ. Phương trình sai lại làm nó tăng theo $x$. Trong @eq:lag-parabola, với $x$ lớn hơn nhiều so với $a$ và hạt cườm bắt đầu từ trạng thái nghỉ, $\ddot x$ gần bằng $-ga/x$, giảm dần khi dây dốc hơn.
 
 ## Lại máy Atwood
 

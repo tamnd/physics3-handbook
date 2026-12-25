@@ -14,7 +14,7 @@ $$ {#eq:lag-inertia-q}
 
 with the generalized forces $Q_j$ of @eq:cns-generalized-force on the right. The left side is the inertial term of the coordinate $q_j$. For the bead on the hoop, $\partial\mathbf{r}/\partial\theta = R\,\mathbf{e}_\theta$, a vector of length $R$ along the wire. The left side is then $mR^2\ddot\theta$: the mass, times the part of the acceleration along the wire, times $R$.
 
-The goal of this section is to write the left side of @eq:lag-inertia-q with the kinetic energy only. Two facts about velocities do it.
+Can the left side of @eq:lag-inertia-q be written with the kinetic energy only? Two facts about velocities show that it can.
 
 ## Two facts about velocities
 
@@ -79,7 +79,7 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q_j} - \frac{\partial\mathcal{L}}{\partial q_j} = 0 , \qquad j = 1, \ldots, n .
 $$ {#eq:lag-euler-lagrange}
 
-One scalar function now holds the whole motion of the system, and $n$ equations follow from it by differentiation. @fig:lag-steps shows what each step keeps. Newton's laws need every particle, every force and every vector. D'Alembert's principle drops the forces of constraint. Lagrange's equations drop the vectors as well, and keep two scalar functions of the coordinates.
+One scalar function now holds the whole motion of the system, and $n$ equations follow from it by differentiation. @fig:lag-steps shows what each step keeps. Newton's laws need every particle, every force and every vector. D'Alembert's principle drops the forces of constraint. Lagrange's equations drop the vectors as well, and keep two scalar functions of the coordinates. Why $K - U$, and not the energy $K + U$? The minus sign comes from moving $Q_j = -\partial U/\partial q_j$ to the left, and Chapter 3 gives it a meaning of its own.
 
 ::: figure fig:lag-steps {fig=m3-02-steps width=1}
 Three ways to the equations of motion. Newton's laws: $3N$ equations, with the forces of constraint as unknowns. D'Alembert's principle: $n$ equations, with no forces of constraint, but with the acceleration of each particle. Lagrange's equations: $n$ equations from the one function $\mathcal{L} = K - U$ of the generalized coordinates and their rates.

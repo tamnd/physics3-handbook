@@ -72,7 +72,7 @@ The governor uses the hollows above $\Omega_\mathrm{c}$, where each rate has its
 
 ## The view from the turning frame
 
-M1 treated motion seen from a turning frame with the centrifugal and Coriolis forces (@sec:inertial-force). Seen from the hoop, the bead moves on a fixed circle. The centrifugal force has the potential @eq:centrifugal-potential, the second term of $U_\mathrm{eff}$. The Coriolis force, $-2m\boldsymbol{\Omega}\times\mathbf{v}$, is at right angles to the plane of the hoop, since $\mathbf{v}$ lies in that plane. The wire takes it up, and it does no work along the wire. So the turning frame gives the same $U_\mathrm{eff}$ and the same equation.
+M1 treated motion seen from a turning frame with the centrifugal and Coriolis forces (@sec:inertial-force). Seen from the hoop, the bead moves on a fixed circle. The centrifugal force has the potential @eq:centrifugal-potential, the second term of $U_\mathrm{eff}$. What does the Coriolis force do? It is $-2m\boldsymbol{\Omega}\times\mathbf{v}$, at right angles to the plane of the hoop, since $\mathbf{v}$ lies in that plane. The wire takes it up, and it does no work along the wire. So the turning frame gives the same $U_\mathrm{eff}$ and the same equation.
 
 Lagrange's equations did this with no frame to choose and no inertial force to add. The ground frame was enough, because the turning of the hoop sits inside the speed of the bead. That is the use of a Lagrangian when a constraint moves: write the speed in an inertial frame, and the forces that a moving frame would need come out of $\partial K/\partial q$.
 

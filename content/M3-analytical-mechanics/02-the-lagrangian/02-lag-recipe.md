@@ -2,7 +2,7 @@
 title: A recipe
 ---
 
-A cart on a curved track, a skateboarder in a bowl and a bead on a bent wire all move along a given curve. Newton's laws need the push of the track at each point, and its direction changes with the shape of the curve. Lagrange's equations need only the speed and the height as functions of one coordinate. This section turns @eq:lag-euler-lagrange into a recipe of six steps, and uses it on a ruler that swings, on a bead on a parabola and on the Atwood machine.
+A cart on a curved track, a skateboarder in a bowl and a bead on a bent wire all move along a given curve. Newton's laws need the push of the track at each point, and its direction changes with the shape of the curve. How much of that push does the motion depend on? Lagrange's equations need none of it, only the speed and the height as functions of one coordinate. This section turns @eq:lag-euler-lagrange into a recipe of six steps, and uses it on a ruler that swings, on a bead on a parabola and on the Atwood machine.
 
 ## Six steps
 
@@ -66,7 +66,7 @@ The term $x\dot x^2/a^2$ in @eq:lag-parabola has no counterpart for a block on a
 
 A Lagrange equation has one unit in all its terms: the unit of $\partial\mathcal{L}/\partial q_j$. That is a newton when $q_j$ is a length, and a joule when $q_j$ is an angle. A term with another unit is a slip in steps 2 to 5. A limit is the second check. Let a mass go to zero or to infinity, let an angle be small, or let a rate go to zero, and compare with a case that you know.
 
-Here is a slip that both checks catch. Suppose that you forget the vertical motion of the bead, and write $K = \tfrac12 m\dot x^2$ for the parabola. Then Lagrange's equation is $\ddot x = -(g/a)\,x$ at every amplitude. Its units are right, so the first check passes. But far from the bottom the wire is almost vertical, and the bead falls almost straight down: its horizontal acceleration should become small. The wrong equation makes it grow with $x$. In @eq:lag-parabola, for $x$ much larger than $a$ and a bead that starts at rest, $\ddot x$ is close to $-ga/x$, which shrinks as the wire steepens.
+Does every slip show in the units? Here is one that does not. Suppose that you forget the vertical motion of the bead, and write $K = \tfrac12 m\dot x^2$ for the parabola. Then Lagrange's equation is $\ddot x = -(g/a)\,x$ at every amplitude. Its units are right, so the first check passes. But far from the bottom the wire is almost vertical, and the bead falls almost straight down: its horizontal acceleration should become small. The wrong equation makes it grow with $x$. In @eq:lag-parabola, for $x$ much larger than $a$ and a bead that starts at rest, $\ddot x$ is close to $-ga/x$, which shrinks as the wire steepens.
 
 ## The Atwood machine again
 

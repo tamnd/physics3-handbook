@@ -1,7 +1,7 @@
 ---
 title: Từ d'Alembert đến Lagrange
 source: content/M3-analytical-mechanics/02-the-lagrangian/01-lag-from-dalembert.md
-source_hash: "6872bd4d"
+source_hash: "e6d1e73c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ {#eq:lag-inertia-q}
 
 với các lực suy rộng $Q_j$ của @eq:cns-generalized-force ở vế phải. Vế trái là số hạng quán tính của tọa độ $q_j$. Với hạt cườm trên vòng, $\partial\mathbf{r}/\partial\theta = R\,\mathbf{e}_\theta$, một vectơ dài $R$ dọc theo dây. Vế trái khi đó là $mR^2\ddot\theta$: khối lượng, nhân phần gia tốc dọc dây, nhân $R$.
 
-Mục tiêu của mục này là viết vế trái của @eq:lag-inertia-q chỉ bằng động năng. Hai tính chất của vận tốc làm được điều đó.
+Liệu có viết được vế trái của @eq:lag-inertia-q chỉ bằng động năng không? Hai tính chất của vận tốc cho thấy là được.
 
 ## Hai tính chất của vận tốc
 
@@ -83,7 +83,7 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q_j} - \frac{\partial\mathcal{L}}{\partial q_j} = 0 , \qquad j = 1, \ldots, n .
 $$ {#eq:lag-euler-lagrange}
 
-Giờ đây một hàm vô hướng chứa toàn bộ chuyển động của hệ, và $n$ phương trình suy ra từ nó bằng phép lấy đạo hàm. @fig:lag-steps cho thấy mỗi bước giữ lại những gì. Các định luật Newton cần mọi hạt, mọi lực và mọi vectơ. Nguyên lí d'Alembert bỏ đi phản lực liên kết. Phương trình Lagrange bỏ luôn các vectơ, và giữ lại hai hàm vô hướng của các tọa độ.
+Giờ đây một hàm vô hướng chứa toàn bộ chuyển động của hệ, và $n$ phương trình suy ra từ nó bằng phép lấy đạo hàm. @fig:lag-steps cho thấy mỗi bước giữ lại những gì. Các định luật Newton cần mọi hạt, mọi lực và mọi vectơ. Nguyên lí d'Alembert bỏ đi phản lực liên kết. Phương trình Lagrange bỏ luôn các vectơ, và giữ lại hai hàm vô hướng của các tọa độ. Vì sao là $K - U$, mà không phải năng lượng $K + U$? Dấu trừ đến từ việc chuyển $Q_j = -\partial U/\partial q_j$ sang vế trái, và Chương 3 cho nó một ý nghĩa riêng.
 
 ::: figure fig:lag-steps {fig=m3-02-steps width=1}
 Ba con đường đến phương trình chuyển động. Các định luật Newton: $3N$ phương trình, với phản lực liên kết là ẩn số. Nguyên lí d'Alembert: $n$ phương trình, không có phản lực liên kết, nhưng có gia tốc của từng hạt. Phương trình Lagrange: $n$ phương trình từ một hàm duy nhất $\mathcal{L} = K - U$ của các tọa độ suy rộng và tốc độ biến thiên của chúng.
