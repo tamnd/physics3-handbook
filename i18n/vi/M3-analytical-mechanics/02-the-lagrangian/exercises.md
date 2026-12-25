@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/02-the-lagrangian/exercises.md
-source_hash: "8ea15d50"
+source_hash: "87e947dc"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

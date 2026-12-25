@@ -1,7 +1,7 @@
 ---
 title: Hạt cườm trên vòng quay
 source: content/M3-analytical-mechanics/02-the-lagrangian/04-lag-turning-hoop.md
-source_hash: "0c45f368"
+source_hash: "eae92341"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

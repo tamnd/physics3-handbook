@@ -41,8 +41,8 @@ def potential(c):
             tb = math.degrees(math.acos(1 / (w * w)))
             for s in (1, -1):
                 f.point(s * tb, ueff(math.radians(tb), w), color=col, r=2.0)
-    labels = ((0.5, 120, "above left"), (1.0, 140, "below right"), (1.5, 120, "below right"),
-              (2.0, 105, "below right"))
-    for i, (w, d, pos) in enumerate(labels):
-        c.label(f(d, ueff(math.radians(d), w)), f"{w:g}" + r"\,\Omega_\mathrm{c}", pos=pos, gap=3,
-                color=f"series{i + 1}")
+    # a legend in the empty top middle, where every curve is below -0.2
+    for i, w in enumerate(WS):
+        y = 1.25 - 0.36 * i
+        c.path([f(-50, y), f(-22, y)], color=f"series{i + 1}", width=style.VECTOR, dash=DASH[i])
+        c.label(f(-18, y), f"{w:g}" + r"\,\Omega_\mathrm{c}", pos="right", gap=2, color=f"series{i + 1}")

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M3-analytical-mechanics/02-the-lagrangian/notes.md
-source_hash: "2448328e"
+source_hash: "3e59811a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Lagrange công bố các phương trình của chương này trong cuốn *Méchanique analitique* năm 1788 [@lagrange1788]. Ông xuất phát từ nguyên lí vận tốc ảo và nguyên lí d'Alembert, như Chương 1 đã làm, và viết các vị trí theo những tọa độ bất kì phù hợp với liên kết. Bước chuyển từ gia tốc sang động năng là của ông, và việc dùng một hàm duy nhất của các vị trí, mà đạo hàm của nó cho mọi lực tác dụng, cũng vậy. Cái tên "hàm Lagrange" cho $K - U$ ra đời muộn hơn nhiều. Lagrange đã dùng phương pháp này từ bài luận đoạt giải năm 1764 về bình động của Mặt Trăng, sự lắc chậm cho phép ta thấy hơn một nửa bề mặt của nó một chút. Bộ điều tốc li tâm của @sec:lag-turning-hoop cũng lâu đời như cuốn sách: James Watt lắp nó vào máy hơi nước của ông năm 1788, và bài báo năm 1868 của Maxwell về bộ điều tốc đã mở đầu lí thuyết điều khiển.
+Lagrange công bố các phương trình của chương này trong cuốn *Méchanique analitique* năm 1788 [@lagrange1788]. Ông xuất phát từ nguyên lí vận tốc ảo và nguyên lí d'Alembert, như Chương 1 đã làm, và viết các vị trí theo những tọa độ bất kì phù hợp với liên kết. Bước chuyển từ gia tốc sang động năng là của ông, và việc dùng một hàm duy nhất của các vị trí, mà đạo hàm của nó cho mọi lực tác dụng, cũng vậy. Cái tên "hàm Lagrange" cho $K - U$ ra đời muộn hơn nhiều. Lagrange đã dùng phương pháp này từ bài luận đoạt giải năm 1764 về bình động của Mặt Trăng. Bình động là sự lắc chậm cho phép ta thấy hơn một nửa bề mặt của nó một chút. Bộ điều tốc li tâm của @sec:lag-turning-hoop cũng lâu đời như cuốn sách. James Watt lắp nó vào máy hơi nước của ông năm 1788, và bài báo năm 1868 của Maxwell về bộ điều tốc đã mở đầu lí thuyết điều khiển.
 :::
 
 ## Đi tiếp về đâu

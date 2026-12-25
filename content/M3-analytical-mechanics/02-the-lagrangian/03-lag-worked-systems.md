@@ -2,7 +2,7 @@
 title: Systems that Newton makes long
 ---
 
-A gantry crane in a port runs its trolley along a rail high above the quay, and a container hangs from the trolley on cables. When the trolley starts, the load swings back; when the load swings, it drags the trolley. The driver needs to know how fast the pair swings. Newton's laws need the tension in the cables and the push of the rail. Lagrange's equations need neither. This section works three such systems with the recipe of @sec:lag-recipe: an Atwood machine with a heavy pulley, a pendulum on a sliding support, and the double pendulum of rulers from the opening of the chapter.
+A gantry crane in a port runs its trolley along a rail high above the quay, and a container hangs from the trolley on cables. When the trolley starts, the load swings back; when the load swings, it drags the trolley. The driver needs to know how fast the pair swings. Newton's laws need the tension in the cables and the push of the rail. Lagrange's equations need neither. This section works three such systems with the recipe of @sec:lag-recipe. They are an Atwood machine with a heavy pulley, a pendulum on a sliding support, and the double pendulum of rulers from the opening.
 
 ## A pulley with mass
 
@@ -17,7 +17,7 @@ The pulley does not rise or fall, so $U = (m_1 - m_2)\,g y$ as before. Lagrange'
 $$ \ddot y = \frac{(m_2 - m_1)\,g}{m_1 + m_2 + \tfrac12 M} = \frac{0.5}{2.7}\,g = \qty{1.82}{m/s^2} . $$
 The radius cancels. Newton's second law for each load then gives the tensions, if you want them: $T_1 = m_1(g + \ddot y) = \qty{11.63}{N}$ and $T_2 = m_2(g - \ddot y) = \qty{11.99}{N}$.
 
-*Check.* A light pulley, $M \to 0$, gives @eq:atwood-a and $\qty{1.96}{m/s^2}$. A very heavy pulley, $M \to \infty$, barely turns, and $\ddot y \to 0$. The two tensions differ by $\qty{0.36}{N}$, which is $\tfrac12 M\ddot y$: this difference, at the rim, gives the torque $(T_2 - T_1)r = I\ddot y/r$ that spins the pulley up.
+*Check.* A light pulley, $M \to 0$, gives @eq:atwood-a and $\qty{1.96}{m/s^2}$. An enormous pulley, $M \to \infty$, barely turns, and $\ddot y \to 0$. The two tensions differ by $\qty{0.36}{N}$, which is $\tfrac12 M\ddot y$: this difference, at the rim, gives the torque $(T_2 - T_1)r = I\ddot y/r$ that spins the pulley up.
 :::
 
 The heavy pulley adds half its mass to the masses that move. Every wheel, drum or gear that turns with the motion adds a term of the same kind, $\tfrac12 I(\dot q\,\partial\phi/\partial q)^2$, to $K$. The recipe takes it in with no force at all between the string and the wheel.
@@ -41,7 +41,7 @@ For small swings that start with $p_x = 0$, the first equation gives $(M + m)\,\
 $$ \frac{M}{M + m}\,l\ddot\theta + g\theta = 0 , \qquad \omega^2 = \frac{g}{l}\,\frac{M + m}{M} . $$
 With the numbers, $\omega = \qty{5.54}{rad/s}$ and the period is $\qty{1.13}{s}$. On a fixed support the same pendulum has $\omega_0 = \qty{4.95}{rad/s}$ and the period $\qty{1.27}{s}$.
 
-*Check.* A very heavy block, $M \to \infty$, stays still, and $\omega^2 \to g/l$, the fixed pendulum. The quantity $p_x$ is the horizontal momentum of the block and the bob, $M\dot x + m(\dot x + l\cos\theta\,\dot\theta)$. No horizontal force acts on the pair from outside, so Newton's laws keep it too.
+*Check.* An enormous block, $M \to \infty$, stays still, and $\omega^2 \to g/l$, the fixed pendulum. The quantity $p_x$ is the horizontal momentum of the block and the bob, $M\dot x + m(\dot x + l\cos\theta\,\dot\theta)$. No horizontal force acts on the pair from outside, so Newton's laws keep it too.
 :::
 
 ::: figure fig:lag-sliding-support {fig=m3-02-sliding-support width=0.6}
@@ -134,6 +134,6 @@ The equations are exact and the start differs by one degree. The run does not lo
 ::: check chk:lag-worked-systems
 1. Find the acceleration of the Atwood machine of @ex:lag-atwood-heavy if its pulley is a thin ring of mass \qty{0.40}{kg}, with all its mass at the rim.
 2. In @ex:lag-sliding-support, the bob is pulled aside and let go with the block at rest. How far does the block move while the bob goes from $10^\circ$ on one side to $10^\circ$ on the other?
-3. Use @eq:lag-rulers to find $\ddot\theta_1$ and $\ddot\theta_2$ at the instant when both rulers hang at rest, but the upper one is turned by a small angle $\theta_1$ and the lower one is vertical.
+3. Both rulers hang at rest, but the upper one is turned by a small angle $\theta_1$ and the lower one is vertical. Use @eq:lag-rulers to find $\ddot\theta_1$ and $\ddot\theta_2$ at that instant.
 4. A double pendulum of rulers of \qty{0.30}{m} swings in its slow mode. How many swings does it make in ten seconds?
 :::

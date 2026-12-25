@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/02-the-lagrangian/solutions.md
-source_hash: "aa615065"
+source_hash: "0a663644"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

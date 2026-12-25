@@ -1,7 +1,7 @@
 ---
 title: Từ d'Alembert đến Lagrange
 source: content/M3-analytical-mechanics/02-the-lagrangian/01-lag-from-dalembert.md
-source_hash: "4554e22e"
+source_hash: "6872bd4d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

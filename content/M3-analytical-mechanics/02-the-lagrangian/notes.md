@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Lagrange published the equations of this chapter in his *Méchanique analitique* of 1788 [@lagrange1788]. He started from the principle of virtual velocities and d'Alembert's principle, as Chapter 1 did, and wrote the positions in any coordinates that fit the constraints. The step from accelerations to the kinetic energy is his, and so is the use of one function of the positions whose derivatives give all the applied forces. The name "Lagrangian" for $K - U$ came much later. Lagrange had used the method since his prize essay of 1764 on the libration of the Moon, the slow rocking that lets us see a little more than half of its face. The flyball governor of @sec:lag-turning-hoop is as old as the book: James Watt fitted it to his steam engines in 1788, and Maxwell's paper of 1868 on governors started the theory of control.
+Lagrange published the equations of this chapter in his *Méchanique analitique* of 1788 [@lagrange1788]. He started from the principle of virtual velocities and d'Alembert's principle, as Chapter 1 did, and wrote the positions in any coordinates that fit the constraints. The step from accelerations to the kinetic energy is his, and so is the use of one function of the positions whose derivatives give all the applied forces. The name "Lagrangian" for $K - U$ came much later. Lagrange had used the method since his prize essay of 1764 on the libration of the Moon. The libration is the slow rocking that lets us see a little more than half of its face. The flyball governor of @sec:lag-turning-hoop is as old as the book. James Watt fitted it to his steam engines in 1788, and Maxwell's paper of 1868 on governors started the theory of control.
 :::
 
 ## Where it goes

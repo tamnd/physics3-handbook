@@ -24,6 +24,6 @@ def frequency(c):
     f.curve(lambda w: math.sqrt(max(0.0, 1 - w * w)), 0, 1, n=400)
     f.curve(lambda w: math.sqrt(max(0.0, w * w - 1 / (w * w))), 1, 3, n=400)
     f.point(2, W2, color="ink", r=2.0)
-    c.text(f(0.35, 0.94), "bottom", pos="below left", gap=3)
+    c.text(f(0.3, math.sqrt(1 - 0.09)), "bottom", pos="above right", gap=3)
     c.text(f(2.4, math.sqrt(2.4 ** 2 - 1 / 2.4 ** 2)), "tilted place", pos="below right", gap=4)
     c.label(f(2.6, 2.6), r"\omega = \Omega", pos="above left", gap=3, color="mutedtext")

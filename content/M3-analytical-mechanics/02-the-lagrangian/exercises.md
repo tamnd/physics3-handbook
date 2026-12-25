@@ -19,7 +19,7 @@ A block of \qty{2.0}{kg} slides on a smooth slope of $30^\circ$. A string from i
 :::
 
 ::: exercise exr:lag-spring-pendulum {level=3 kind=derivation}
-A bob of \qty{0.20}{kg} hangs from a light spring of stiffness \qty{20}{N/m} and natural length \qty{0.30}{m}, and swings and bounces in a vertical plane. (a) Use the length $r$ of the spring and its angle $\theta$ from the downward vertical as coordinates, and write $\mathcal{L}$. (b) Find the two Lagrange equations. (c) Find the length at rest, and the angular frequencies of small bounces and of small swings. (d) Check the limit of a very stiff spring.
+A bob of \qty{0.20}{kg} hangs from a light spring of stiffness \qty{20}{N/m} and natural length \qty{0.30}{m}, and swings and bounces in a vertical plane. (a) Use the length $r$ of the spring and its angle $\theta$ from the downward vertical as coordinates, and write $\mathcal{L}$. (b) Find the two Lagrange equations. (c) Find the length at rest, and the angular frequencies of small bounces and of small swings. (d) Check the limit of an infinitely stiff spring.
 :::
 
 ::: exercise exr:lag-cylinder-pipe {level=3 kind=derivation}

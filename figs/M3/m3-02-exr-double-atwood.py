@@ -9,7 +9,7 @@ from phb.figlib import physics as ph
 
 ALT = ("A pulley hangs from a ceiling. On its left a block m 1 hangs at the depth x below the pulley. On its right "
        "the string holds a second pulley, and over that second pulley hang two blocks, m 2 on the left at the "
-       "depth y below it and m 3 on the right.")
+       "depth y below it, marked on the right, and m 3 on the right.")
 
 
 @figure("m3-02-exr-double-atwood", size=(0.45 * FULL, 2.8), alt=ALT)
@@ -26,4 +26,4 @@ def double_atwood(c):
     c.segment((0.08, -1.1), m2.side("top"), color="ink", width=ph.PART)
     c.segment((0.52, -1.1), m3.side("top"), color="ink", width=ph.PART)
     ph.dimension(c, (-0.3, 0.0), m1.side("top"), "x", offset=-0.45)
-    ph.dimension(c, (0.3, -1.1), (0.3, m2.side("top")[1]), "y", offset=-0.85)
+    ph.dimension(c, (0.3, -1.1), (0.3, m2.side("top")[1]), "y", offset=0.75)

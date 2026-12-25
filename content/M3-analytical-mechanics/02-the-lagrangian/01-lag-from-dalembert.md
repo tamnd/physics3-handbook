@@ -22,7 +22,7 @@ By @eq:cns-velocity, each velocity $\dot{\mathbf{r}}_i$ is a function of the coo
 
 For the bead, $K = \tfrac12 mR^2\dot\theta^2$, so $\partial K/\partial\dot\theta = mR^2\dot\theta$ and $\partial K/\partial\theta = 0$. For the double pendulum, $\partial K/\partial\theta_1$ is not zero, because of the factor $\cos(\theta_1 - \theta_2)$ in @eq:cns-double-pendulum-k.
 
-The first fact comes from @eq:cns-velocity at once. Differentiate it with respect to $\dot q_j$. Only one term holds $\dot q_j$, and its factor depends on $q$ and $t$ alone, so
+The first fact comes from @eq:cns-velocity at once. Differentiate it with respect to $\dot q_j$. Only one term holds $\dot q_j$, and its factor depends only on $q$ and $t$, so
 
 $$
 \frac{\partial\dot{\mathbf{r}}_i}{\partial\dot q_j} = \frac{\partial\mathbf{r}_i}{\partial q_j} .

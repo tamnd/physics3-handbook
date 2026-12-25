@@ -32,6 +32,6 @@ def wedge(c):
     n = np.array([math.sin(AL), math.cos(AL)])
     s0 = 1.05
     blk = ph.block(c, top + s0 * u + 0.15 * n, 0.4, 0.3, angle=-30, label="m")
-    ph.dimension(c, top, top + (s0 - 0.2) * u, "s", offset=0.55)
+    ph.dimension(c, top, top + (s0 - 0.2) * u, "s", offset=0.4)
     c.segment((-0.7, 0.0), (-0.7, -0.35), color="ink", width=style.CTRL)
     ph.dimension(c, (-0.7, -0.28), (x0, -0.28), "X", offset=0.0)

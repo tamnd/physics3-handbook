@@ -1,12 +1,12 @@
 ---
 title: Những hệ mà Newton làm cho dài dòng
 source: content/M3-analytical-mechanics/02-the-lagrangian/03-lag-worked-systems.md
-source_hash: "333b2260"
+source_hash: "48a776a6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Một cần trục cổng ở cảng chạy xe con dọc theo đường ray cao phía trên cầu tàu, và một công-te-nơ treo dưới xe con bằng dây cáp. Khi xe con khởi động, tải đu ngược lại; khi tải đu, nó kéo theo xe con. Người lái cần biết cặp này dao động nhanh đến đâu. Các định luật Newton cần lực căng của dây cáp và lực đẩy của đường ray. Phương trình Lagrange không cần cả hai. Mục này giải ba hệ như vậy theo quy trình của @sec:lag-recipe: một máy Atwood có ròng rọc nặng, một con lắc trên giá trượt, và con lắc kép bằng thước ở đầu chương.
+Một cần trục cổng ở cảng chạy xe con dọc theo đường ray cao phía trên cầu tàu, và một công-te-nơ treo dưới xe con bằng dây cáp. Khi xe con khởi động, tải đu ngược lại; khi tải đu, nó kéo theo xe con. Người lái cần biết cặp này dao động nhanh đến đâu. Các định luật Newton cần lực căng của dây cáp và lực đẩy của đường ray. Phương trình Lagrange không cần cả hai. Mục này giải ba hệ như vậy theo quy trình của @sec:lag-recipe. Đó là một máy Atwood có ròng rọc nặng, một con lắc trên giá trượt, và con lắc kép bằng thước ở đầu chương.
 
 ## Ròng rọc có khối lượng
 
@@ -138,6 +138,6 @@ Các phương trình là chính xác và điểm xuất phát chỉ khác nhau m
 ::: check chk:lag-worked-systems
 1. Hãy tìm gia tốc của máy Atwood trong @ex:lag-atwood-heavy nếu ròng rọc của nó là một vành mỏng khối lượng \qty{0.40}{kg}, với toàn bộ khối lượng ở vành.
 2. Trong @ex:lag-sliding-support, quả nặng được kéo lệch sang một bên rồi thả ra khi khối đứng yên. Khối dịch chuyển bao xa trong khi quả nặng đi từ $10^\circ$ ở một bên sang $10^\circ$ ở bên kia?
-3. Dùng @eq:lag-rulers để tìm $\ddot\theta_1$ và $\ddot\theta_2$ ở thời điểm cả hai thước đứng yên, nhưng thước trên bị quay một góc nhỏ $\theta_1$ và thước dưới thẳng đứng.
+3. Cả hai thước đứng yên, nhưng thước trên bị quay một góc nhỏ $\theta_1$ và thước dưới thẳng đứng. Dùng @eq:lag-rulers để tìm $\ddot\theta_1$ và $\ddot\theta_2$ ở thời điểm đó.
 4. Một con lắc kép bằng thước dài \qty{0.30}{m} dao động ở mode chậm. Nó thực hiện bao nhiêu dao động trong mười giây?
 :::

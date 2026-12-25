@@ -35,7 +35,7 @@ title: Solutions
 
 ::: answer chk:lag-turning-hoop
 1. $\Omega_\mathrm{c} = \sqrt{g/R} = \qty{9.90}{rad/s}$. At \qty{5.0}{rad/s}, $\omega = \sqrt{98.1 - 25}$ in $\mathrm{rad/s}$, \qty{8.55}{rad/s}.
-2. $\cos\theta$ and $\sin^2\theta$ do not change when $\theta$ changes sign. The two tilted places are mirror images, equally deep, and the start decides which one the bead takes.
+2. $\cos\theta$ and $\sin^2\theta$ do not change when $\theta$ changes sign. The two tilted places are mirror images, of equal depth, and the start decides which one the bead takes.
 3. $\cos\theta_\mathrm{b} = 0.5$ needs $\Omega^2 = 2g/R$, so $\Omega = \qty{11.4}{rad/s}$.
 4. No. At $180^\circ$, $U_\mathrm{eff}'' = -mgR - mR^2\Omega^2$, which is negative at every rate.
 :::
@@ -71,7 +71,7 @@ title: Solutions
 :::
 
 ::: solution exr:lag-spring-pendulum
-(a) The bob is at $r(\sin\theta, -\cos\theta)$, so $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2) - \tfrac12 k(r - l_0)^2 + mgr\cos\theta$. (b) For $r$: $m\ddot r - mr\dot\theta^2 + k(r - l_0) - mg\cos\theta = 0$. For $\theta$: $\frac{\mathrm{d}}{\mathrm{d}t}(mr^2\dot\theta) + mgr\sin\theta = 0$, or $r\ddot\theta + 2\dot r\dot\theta + g\sin\theta = 0$. (c) At rest, $k(r - l_0) = mg$, so $r = l_0 + mg/k = \qty{0.398}{m}$. Small bounces with $\theta = 0$ have $\omega = \sqrt{k/m} = \qty{10.0}{rad/s}$. Small swings at this length have $\omega = \sqrt{g/r} = \qty{4.96}{rad/s}$. (d) A very stiff spring keeps $r = l_0$, $\dot r = 0$, and the $\theta$ equation becomes the pendulum, @eq:sho-pendulum. The first equation then gives the tension $k(r - l_0) = mg\cos\theta + ml_0\dot\theta^2$.
+(a) The bob is at $r(\sin\theta, -\cos\theta)$, so $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2) - \tfrac12 k(r - l_0)^2 + mgr\cos\theta$. (b) For $r$: $m\ddot r - mr\dot\theta^2 + k(r - l_0) - mg\cos\theta = 0$. For $\theta$: $\frac{\mathrm{d}}{\mathrm{d}t}(mr^2\dot\theta) + mgr\sin\theta = 0$, or $r\ddot\theta + 2\dot r\dot\theta + g\sin\theta = 0$. (c) At rest, $k(r - l_0) = mg$, so $r = l_0 + mg/k = \qty{0.398}{m}$. Small bounces with $\theta = 0$ have $\omega = \sqrt{k/m} = \qty{10.0}{rad/s}$. Small swings at this length have $\omega = \sqrt{g/r} = \qty{4.96}{rad/s}$. (d) An infinitely stiff spring keeps $r = l_0$, $\dot r = 0$, and the $\theta$ equation becomes the pendulum, @eq:sho-pendulum. The first equation then gives the tension $k(r - l_0) = mg\cos\theta + ml_0\dot\theta^2$.
 :::
 
 ::: answer exr:lag-cylinder-pipe
