@@ -43,7 +43,7 @@ Kiểm tra: trọng lượng của quả bóng khoảng \qty{0.56}{N}, chưa t�
 :::
 
 ::: figure fig:imp-racket {fig=s15-06-racket width=1}
-Quả bóng của @ex:imp-racket trước, trong và sau thời gian nằm trên lưới vợt, với chiều dương hướng sang phải. Hãy so sánh các mũi tên động lượng. Quả bóng quay ngược lại, nên mũi tên độ biến thiên động lượng dài hơn cả hai mũi tên kia.
+Quả bóng của @ex:imp-racket trước, trong và sau thời gian nằm trên lưới vợt, với chiều dương hướng sang phải. Hãy so sánh các mũi tên động lượng. Quả bóng quay ngược lại, nên độ biến thiên động lượng $\Delta p$, vẽ cùng tỉ lệ ở dưới hình (c), dài hơn cả hai mũi tên kia.
 :::
 
 ## Diện tích dưới đồ thị lực theo thời gian

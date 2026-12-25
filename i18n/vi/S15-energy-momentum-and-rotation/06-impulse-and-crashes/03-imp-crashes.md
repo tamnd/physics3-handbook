@@ -10,7 +10,7 @@ Trong thử nghiệm va chạm, người ta cho một ô tô mới đâm vào kh
 
 ## Xung gia tốc va chạm từ một thử nghiệm thật
 
-Bản ghi lấy từ thử nghiệm 10146 của NHTSA, cơ quan an toàn giao thông đường bộ của Hoa Kỳ [@nhtsa10146]. Chiếc Toyota Camry đời 2018, khối lượng \qty{1719}{kg}, đâm vào tường chắn cứng với tốc độ \qty{57.09}{km/h}, tức $v_\text{initial} = \qty{15.86}{m/s}$. Bốn gia tốc kế được gắn trên thanh ngang của ghế sau, bên trong khoang hành khách. Bộ số liệu cho số đọc của chúng sau mỗi mili giây. Ta chọn chiều dương hướng về phía trước, nên vụ va chạm cho gia tốc âm. @fig:imp-crash-pulse (a) vẽ số đọc của cảm biến chính bên phải, với một dải xám bao trọn cả bốn cảm biến. Đồ thị gia tốc của ô tô theo thời gian trong vụ va chạm được gọi là *xung gia tốc va chạm*.
+Bản ghi lấy từ thử nghiệm 10146 của NHTSA, cơ quan an toàn giao thông đường bộ của Hoa Kỳ [@nhtsa10146]. Chiếc Toyota Camry đời 2018, khối lượng \qty{1719}{kg}, đâm vào tường chắn cứng với tốc độ \qty{57.09}{km/h}, tức $v_\text{initial} = \qty{15.86}{m/s}$. Bốn gia tốc kế được gắn trên thanh ngang của ghế sau, bên trong khoang hành khách. Bộ dữ liệu cho số đọc của chúng sau mỗi mili giây. Ta chọn chiều dương hướng về phía trước, nên vụ va chạm cho gia tốc âm. @fig:imp-crash-pulse (a) vẽ số đọc của cảm biến chính bên phải, với một dải xám bao trọn cả bốn cảm biến. Đồ thị gia tốc của ô tô theo thời gian trong vụ va chạm được gọi là *xung gia tốc va chạm*.
 
 Xung này đi xuống rất nhanh tới đỉnh \qty{-388}{m/s^2} lúc \qty{0.066}{s}, và gần như kết thúc trước \qty{0.10}{s}. Sau thời điểm đó, độ lớn của gia tốc luôn nhỏ hơn $3g$.
 
@@ -35,7 +35,7 @@ Dữ kiện: $\Delta v = \qty{-18.32}{m/s}$ từ các dải; $\Delta t = \qty{0.
 $$ a = \frac{\Delta v}{\Delta t} = \frac{\qty{-18.32}{m/s}}{\qty{0.10}{s}} = \qty{-183.2}{m/s^2} . $$
 
 *Theo đơn vị $g$.* Chia cho $g$:
-$$ \frac{a}{g} = \frac{\qty{-183.2}{m/s^2}}{\const{g}} = -18.68 . $$
+$$ \frac{a}{g} = \frac{\qty{-183.2}{m/s^2}}{\const{g}} = -18.67 . $$
 Vậy gia tốc trung bình khoảng $19g$, hướng về phía sau. Thời gian chỉ biết chính xác tới khoảng 10 phần trăm, nên kết quả là $19g \pm 2g$ (@sec:msr-how-sure). Bốn cảm biến cho từ $18{,}3g$ đến $18{,}8g$, nằm gọn trong khoảng này.
 
 *Đỉnh.* Đỉnh \qty{-388}{m/s^2} có độ lớn $39{,}6g$, khoảng gấp đôi giá trị trung bình. Ba cảm biến còn lại có đỉnh cao hơn, tới $47g$.

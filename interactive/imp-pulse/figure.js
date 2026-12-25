@@ -70,8 +70,8 @@ phbFigure("imp-pulse", (function () {
         if (i % 100 === 0) out.push(tx("num", X0 - 6, Y(i) + 3.5, t.num(i, 0), "end"));
       }
       out.push(ln("muted", X0, Y(0), X(124), Y(0)));
-      out.push(tx(L, X0 + 6, YT - 8, sym(L, "F", "net") + " (kN)"));
-      out.push(tx(L, X(124) + 4, FB + 4, it(L, "t") + " (ms)"));
+      out.push(tx("num", X0 + 6, YT - 8, sym("num", "F", "net") + " (kN)"));
+      out.push(tx("num", X(124) + 4, FB + 4, it("num", "t") + " (ms)"));
       // the pulse of the slider, shaded; then the two pulses of the example, dashed, with their means
       var p = shape(m.Fa, m.dt);
       out.push(pg("fill-soft", p));

@@ -31,7 +31,7 @@ Estimate: a change of \qty{18}{m/s} in \qty{0.1}{s} is \qty{180}{m/s^2}, about $
 $$ a = \frac{\Delta v}{\Delta t} = \frac{\qty{-18.32}{m/s}}{\qty{0.10}{s}} = \qty{-183.2}{m/s^2} . $$
 
 *In units of $g$.* Divide by $g$:
-$$ \frac{a}{g} = \frac{\qty{-183.2}{m/s^2}}{\const{g}} = -18.68 . $$
+$$ \frac{a}{g} = \frac{\qty{-183.2}{m/s^2}}{\const{g}} = -18.67 . $$
 So the mean acceleration is about $19g$, backward. The time is known to about 10 %, so the result is $19g \pm 2g$ (@sec:msr-how-sure). The four sensors give $18.3g$ to $18.8g$, well inside this range.
 
 *The peak.* The peak of \qty{-388}{m/s^2} is $39.6g$ in size, about twice the mean. The other three sensors peak higher, up to $47g$.

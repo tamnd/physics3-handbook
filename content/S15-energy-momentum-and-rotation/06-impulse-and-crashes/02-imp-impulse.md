@@ -39,7 +39,7 @@ Check: the weight of the ball is about \qty{0.56}{N}, less than a thousandth of 
 :::
 
 ::: figure fig:imp-racket {fig=s15-06-racket width=1}
-The ball of @ex:imp-racket before, during and after its time on the strings, with the positive direction to the right. Compare the momentum arrows: the ball turns back, so the change of momentum is longer than either arrow.
+The ball of @ex:imp-racket before, during and after its time on the strings, with the positive direction to the right. Compare the momentum arrows: the ball turns back, so the change of momentum $\Delta p$, drawn at the same scale under (c), is longer than either of them.
 :::
 
 ## The area under a force-time graph

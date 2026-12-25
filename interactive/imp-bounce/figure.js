@@ -49,16 +49,21 @@ phbFigure("imp-bounce", (function () {
   function sym(c, s, i) {
     return it(c, s) + '<tspan class="' + c + ' sub" dy="3">' + i + '</tspan><tspan class="' + c + '" dy="-3">\u200b</tspan>';
   }
+  function hd(x2, y2, ux, h) {
+    var w = 0.5 * h, bx = x2 - ux * h;
+    return [[x2, y2], [bx, y2 + ux * w], [bx, y2 - ux * w]];
+  }
   function head(c, x2, y2, ux, uy, h) {
     var w = 0.5 * h, bx = x2 - ux * h, by = y2 - uy * h;
     return pg(c, [[x2, y2], [bx - uy * w, by + ux * w], [bx + uy * w, by - ux * w]]);
   }
-  // a momentum on the line: a solid accent arrow from x to x + L (L may be negative), its head 8 px long or less
+  // a momentum on the line: an accent arrow from x to x + L (L may be negative) with an open head (paper fill,
+  // accent outline) 8 px long or less, as the hollow heads of momentum in the still figures
   function mom(x, y, L) {
     var s = L < 0 ? -1 : 1, a = Math.abs(L), h = Math.min(8, a), out = "";
     if (a < 0.5) return "";
     if (a > h) out += ln("force", x, y, x + s * (a - h + 1), y, ' style="stroke-width:2.4;stroke-linecap:butt"');
-    return out + head("fill-a head", x + L, y, s, 0, h);
+    return out + pg("body head", hd(x + L, y, s, h), ' style="stroke:var(--accent, #a1381b);stroke-width:1.3"');
   }
 
   return {
@@ -72,7 +77,7 @@ phbFigure("imp-bounce", (function () {
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + SW + '" height="' + SH + '"/>'];
-      var vi = t.lang === "vi" ? 1 : 0, i, A = "lab a", u = " kg m/s";
+      var vi = t.lang === "vi" ? 1 : 0, i, A = "num a", u = " kg m/s";
       // (a) the wall, then the rows before, after and the change of momentum, 28 px for each kg m/s
       out.push(rect("ground", 6, 26, WX - 6, 172));
       for (i = 34; i <= 190; i += 10) out.push(ln("muted", 7, i, WX - 1, i - 7));
@@ -107,16 +112,16 @@ phbFigure("imp-bounce", (function () {
         out.push(ln("tick", X0 - 4, Y(i), X0, Y(i)));
         out.push(tx("num", X0 - 6, Y(i) + 3.5, t.num(i, 0), "end"));
       }
-      out.push(tx("lab", X0 + 6, YT - 8, it("lab", "F") + " (N)"));
-      out.push(tx("lab", X(12.4) + 4, FY + 4, it("lab", "t") + " (ms)"));
+      out.push(tx("num", X0 + 6, YT - 8, it("num", "F") + " (N)"));
+      out.push(tx("num", X(12.4) + 4, FY + 4, it("num", "t") + " (ms)"));
       var tri = function (pk) { return [[X(0), FY], [X(DTMS / 2), Y(pk)], [X(DTMS), FY]]; };
       out.push(pg("soft", tri(m.Fpk), ' style="stroke-width:1.6"'));
       out.push(pl("alt", tri(2 * FS)));
       out.push(ln("ref", X(0), Y(m.F), X(DTMS), Y(m.F)));
-      out.push(tx("lab", X(DTMS) + 5, Y(m.F) + 4, sym("lab", "F", "avg")));
+      out.push(tx("num", X(DTMS) + 5, Y(m.F) + 4, sym("num", "F", "avg")));
       out.push(tx(A, X(DTMS / 2), FY - 0.22 * YS * m.Fpk + 4, WORDS.area[vi] + it(A, "J"), "middle"));
       // the key: the fixed time of contact and the dashed outline of the stop
-      out.push(tx("lab", X(7.2), Y(1130), "\u0394" + it("lab", "t") + " = " + t.num(DTMS, 0) + " ms"));
+      out.push(tx("num", X(7.2), Y(1130), "\u0394" + it("num", "t") + " = " + t.num(DTMS, 0) + " ms"));
       out.push(pl("alt", [[X(7.2), Y(1010)], [X(8.6), Y(1010)]]));
       out.push(tx("lab", X(8.6) + 4, Y(1010) + 4, WORDS.stop[vi]));
       out.push(tx("lab", X(6), SH - 4, WORDS.b[vi], "middle"));

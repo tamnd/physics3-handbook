@@ -14,7 +14,7 @@ a_right_primary_m_s2 (PLOT) and the band from the least to the largest of the fo
   bounces back off the barrier at about 2.5 m/s. That is why the change of velocity is larger than the impact speed.
 - The pulse is over by about 0.10 s: the area after 0.10 s is only +0.08 m/s for PLOT (+0.08 to +0.35 m/s for the
   four), and after 0.10 s no channel goes past 3 g. Read from the graph, Delta t = 0.10 s +- 0.01 s.
-- Mean acceleration Delta v / Delta t = -183.2 m/s^2 = -18.68 g, about 19 g, +- 2 g from the 10 % of Delta t. The
+- Mean acceleration Delta v / Delta t = -183.2 m/s^2 = -18.67 g (from the printed -183.2 and g = 9.81), about 19 g, +- 2 g from the 10 % of Delta t. The
   four channels give 18.26 g to 18.75 g, a smaller spread. Estimate: 18 m/s / 0.1 s = 180 m/s^2, about 18 g.
 - Peak of PLOT: -388.2 m/s^2 at 0.066 s, 39.6 g, about twice the mean; the four peaks are 39.6 g to 47.3 g.
 PERSON (ex:imp-person, fig:imp-ex-person, fig:imp-pulse): a person of 70 kg in the car, positive direction forward,
@@ -88,6 +88,7 @@ DT = 0.10            # read from the graph
 DT_UNC = 0.01
 A_AVG = DV_P / DT
 A_AVG_G = A_AVG / G
+A_AVG_G_PRINT = round(A_AVG, 1) / G      # the text divides the printed -183.2 by \const{g}
 A_AVG_G_UNC = abs(A_AVG_G) * DT_UNC / DT
 A_AVG_G_RANGE = sorted(abs(DV[ch]) / DT / G for ch in CHANNELS)
 PEAK_G = sorted(abs(PEAK[ch]) / G for ch in CHANNELS)
@@ -101,7 +102,7 @@ assert f"{V_END:.3f}" == "-2.465" and f"{abs(V_END):.1f}" == "2.5" and f"{T_STOP
 assert -DV_P > V0                                                     # the bounce
 assert f"{LATE[PLOT]:.2f}" == "0.08" and all(0.0 < LATE[ch] < 0.36 for ch in CHANNELS)
 assert 2 * G < LATE_MAX < 3 * G
-assert f"{A_AVG:.1f}" == "-183.2" and f"{A_AVG_G:.2f}" == "-18.68" and round(-A_AVG_G) == 19
+assert f"{A_AVG:.1f}" == "-183.2" and f"{A_AVG_G_PRINT:.2f}" == "-18.67" and round(-A_AVG_G) == 19
 assert round(A_AVG_G_UNC) == 2
 assert [f"{x:.2f}" for x in (A_AVG_G_RANGE[0], A_AVG_G_RANGE[-1])] == ["18.26", "18.75"]
 assert f"{PEAK[PLOT]:.1f}" == "-388.2" and f"{T_PEAK:.3f}" == "0.066"
