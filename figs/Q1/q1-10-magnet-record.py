@@ -67,6 +67,6 @@ def magnet_record(a, b):
     for gg, f1, f2 in zip(G, F1, F2):
         h.point(gg, f1, color="accent")
         h.point(gg, f2, color="accent", hollow=True)
-    b.text(h(0.2, 1e3 * S1 * 0.2), "like poles", pos="above left", size="footnotesize", gap=4)
+    b.text(h(0.2, 1e3 * S1 * 0.2), "like poles", pos="below right", size="footnotesize", gap=4)
     b.text(h(0.2, 1e3 * S2 * 0.2), "turned over", pos="below left", size="footnotesize", gap=4)
     b.caption = "force against gradient"

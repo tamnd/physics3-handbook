@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.55pt" height="144.75pt" viewBox="0 0 379.55 144.75">
 <!-- figure q1-10-magnet-record from figs/Q1/q1-10-magnet-record.py, function magnet_record; fig:stg-magnet-record -->
-<metadata id="m3-figure">{"name": "q1-10-magnet-record", "source": "figs/Q1/q1-10-magnet-record.py", "function": "magnet_record", "labels": ["fig:stg-magnet-record"], "sha256": "242cf9572c567889e3e4b615192cf1437fa5494f39473eea8eab911ae527e0dc", "sidecar": "e52b236c633c65234d243827030c87eee71a9041ed57cde27f05d0b96814c5f9", "alt": "Two panels. Panel a: the field B in microtesla against the distance z in mm, both on logarithmic axes, z from 20 to 70 and B from 100 to 5000. Seven dots fall on a straight line labelled B proportional to z to the minus 3. Panel b: the force F in millinewtons against the gradient G in tesla per metre from 0 to 0.4. Seven filled dots rise along a straight line through zero to 87 mN at 0.37 T per m, labelled like poles. Seven open circles fall along a second line through zero to minus 88 mN, labelled turned over."}</metadata>
+<metadata id="m3-figure">{"name": "q1-10-magnet-record", "source": "figs/Q1/q1-10-magnet-record.py", "function": "magnet_record", "labels": ["fig:stg-magnet-record"], "sha256": "ddf361b0b5ac9d6409d30aa17970f9fc95836dfca8196e1e9d3fc95668d12d6d", "sidecar": "e52b236c633c65234d243827030c87eee71a9041ed57cde27f05d0b96814c5f9", "alt": "Two panels. Panel a: the field B in microtesla against the distance z in mm, both on logarithmic axes, z from 20 to 70 and B from 100 to 5000. Seven dots fall on a straight line labelled B proportional to z to the minus 3. Panel b: the force F in millinewtons against the gradient G in tesla per metre from 0 to 0.4. Seven filled dots rise along a straight line through zero to 87 mN at 0.37 T per m, labelled like poles. Seven open circles fall along a second line through zero to minus 88 mN, labelled turned over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -410,25 +410,25 @@
 <use xlink:href="#glyph-1-2" x="250.192" y="12.19"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="210.04" y="36.326"/>
-<use xlink:href="#glyph-2-3" x="214.856" y="36.326"/>
-<use xlink:href="#glyph-2-17" x="218.947" y="36.326"/>
+<use xlink:href="#glyph-2-16" x="279.105" y="53.689"/>
+<use xlink:href="#glyph-2-3" x="283.921" y="53.689"/>
+<use xlink:href="#glyph-2-17" x="288.012" y="53.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="223.61" y="36.326"/>
-<use xlink:href="#glyph-2-18" x="227.441" y="36.326"/>
-<use xlink:href="#glyph-2-14" x="232.194" y="36.326"/>
+<use xlink:href="#glyph-2-14" x="292.675" y="53.689"/>
+<use xlink:href="#glyph-2-18" x="296.506" y="53.689"/>
+<use xlink:href="#glyph-2-14" x="301.259" y="53.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="238.263" y="36.326"/>
-<use xlink:href="#glyph-2-19" x="242.094" y="36.326"/>
-<use xlink:href="#glyph-2-10" x="246.847" y="36.326"/>
-<use xlink:href="#glyph-2-11" x="251.698" y="36.326"/>
+<use xlink:href="#glyph-2-14" x="307.328" y="53.689"/>
+<use xlink:href="#glyph-2-19" x="311.159" y="53.689"/>
+<use xlink:href="#glyph-2-10" x="315.912" y="53.689"/>
+<use xlink:href="#glyph-2-11" x="320.763" y="53.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="258.411" y="36.326"/>
-<use xlink:href="#glyph-2-12" x="261.24" y="36.326"/>
-<use xlink:href="#glyph-2-10" x="265.241" y="36.326"/>
+<use xlink:href="#glyph-2-5" x="327.476" y="53.689"/>
+<use xlink:href="#glyph-2-12" x="330.305" y="53.689"/>
+<use xlink:href="#glyph-2-10" x="334.306" y="53.689"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-20" x="236.177" y="95.74"/>
