@@ -1,0 +1,12 @@
+key: mills1991
+type: article
+authors: [David L. Mills]
+title: "Internet time synchronization: the Network Time Protocol"
+journal: IEEE Transactions on Communications
+volume: 39
+number: 10
+year: 1991
+pages: 1482-1493
+doi: 10.1109/26.103043
+open: false
+note: The Network Time Protocol, by which computers set their clocks from time servers. A packet goes to a server and back with four time stamps, and the offset and the delay of the clock follow from them on the assumption that the two trips are equal. R1 Chapter 2 uses it as Einstein's rule on the internet.
