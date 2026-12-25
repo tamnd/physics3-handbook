@@ -748,6 +748,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the spacing of two pinholes, or of the outer mirrors of the stellar interferometer'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the distance of a galaxy'
@@ -933,6 +936,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the size of a speckle grain'
       - scope: B1/02-running-and-jumping
         meaning: the work of one kilogram of jump muscle in one push
       - scope: E1/07-magnetic-field
@@ -1093,6 +1099,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the move of the mirror from equal paths'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the mass of a body'
@@ -1507,6 +1516,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the variable $\pi d\theta_\mathrm{s}/\lambda$ of the visibility of a wide source'
       - scope: M2/03-resonance
         meaning: the drive frequency in units of the natural frequency
       - scope: M2/06-wave-equation
@@ -3057,6 +3069,10 @@ symbols:
     macro: '\theta_\mathrm{s}'
     meaning: the width of the image of a star in seeing
     volume: A1
+    local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the angle that a source fills, seen from the pinholes'
   - latex: 'r_0'
     macro: 'r_0'
     meaning: the Fried parameter of the air
@@ -4575,6 +4591,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the distance from the spot to the screen or the eye'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the redshift of a galaxy'
@@ -5207,6 +5226,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the angle of one point of a source from the axis'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the right ascension of a galaxy'
@@ -7282,6 +7304,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the width of the lit spot, or of the pupil'
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the diameter of a coin'
@@ -7791,6 +7816,10 @@ symbols:
     macro: 'd_\mathrm{c}'
     meaning: the distance of an object of known size, for the scale of a camera
     volume: A1
+    local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the coherence width'
   - latex: 'd_\mathrm{H}'
     macro: 'd_\mathrm{H}'
     meaning: the distance of a far hill behind a tower
@@ -9265,6 +9294,18 @@ symbols:
   - latex: 'x_\mathrm{max}'
     macro: 'x_\mathrm{max}'
     meaning: 'the largest path difference of a scan'
+    volume: E3
+  - latex: '\bar I'
+    macro: '\bar I'
+    meaning: 'the mean irradiance of a speckle pattern'
+    volume: E3
+  - latex: '\mathcal{V}_0'
+    macro: '\mathcal{V}_0'
+    meaning: 'the visibility at equal paths'
+    volume: E3
+  - latex: 'x_{1/2}'
+    macro: 'x_{1/2}'
+    meaning: 'the path difference at which the visibility falls to half its peak'
     volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'

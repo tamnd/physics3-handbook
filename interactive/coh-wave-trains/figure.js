@@ -38,14 +38,14 @@ phbFigure("coh-wave-trains", (function () {
     var out = [], x0 = PX[0], x1 = PX[1], k, n = DM * 24;
     function X(q) { return x0 + (x1 - x0) * q / DM; }
     function Y(y) { return PB - (PB - PT) * y / YM; }
-    out.push(tx("lab", 10, 16, it("I") + "/2" + sym("I", "1")));
+    out.push(tx("num", 10, 16, it("I") + "/2" + sym("I", "1")));
     // text with a subscript is placed from its start (an estimate of its width), not by its end or middle
-    out.push(tx("lab", x1 - 62, 16, sym("τ", "0") + " = " + t.num(v.tau0, 0) + "/" + sym("ν", "0")));
+    out.push(tx("num", x1 - 62, 16, sym("τ", "0") + " = " + t.num(v.tau0, 0) + "/" + sym("ν", "0")));
     // grey lines at tau0, 2 tau0 and 3 tau0, named above the plot when they are far enough apart
     var gap = (x1 - x0) * v.tau0 / DM, names = ["", "2", "3"];
     for (k = 1; k <= 3 && k * v.tau0 <= DM; k++) {
       out.push(ln("grid", X(k * v.tau0), PT, X(k * v.tau0), PB));
-      if (k === 1 || gap >= 24) out.push(tx("lab", X(k * v.tau0) - (k === 1 ? 6 : 11), PT - 6, names[k - 1] + sym("τ", "0")));
+      if (k === 1 || gap >= 24) out.push(tx("num", X(k * v.tau0) - (k === 1 ? 6 : 11), PT - 6, names[k - 1] + sym("τ", "0")));
     }
     for (k = 0; k <= YM; k++) {
       if (k > 0) out.push(ln("grid", x0, Y(k), x1, Y(k)));
@@ -55,7 +55,7 @@ phbFigure("coh-wave-trains", (function () {
     for (k = 0; k <= DM; k += 20) {
       out.push(ln("tick", X(k), PB, X(k), PB - 4), tx("num", X(k), PB + 13, t.num(k, 0), "middle"));
     }
-    out.push(tx("lab", (x0 + x1) / 2 - (t.lang === "vi" ? 26 : 24), PB + 30, w.delay + " " + sym("ν", "0") + it("τ")));
+    out.push(tx("num", (x0 + x1) / 2 - (t.lang === "vi" ? 26 : 24), PB + 30, w.delay + " " + sym("ν", "0") + it("τ")));
     var up = [], dn = [], pts = [];
     for (k = 0; k <= 200; k++) {
       var q = DM * k / 200, e = vis(q, v.tau0);
@@ -76,7 +76,7 @@ phbFigure("coh-wave-trains", (function () {
   // the bar of the visibility: full height for V = 1
   function bar(v, m, t) {
     var out = [], h = (PB - PT) * m.V;
-    out.push(tx("lab", BX + BW / 2 - 4, PT - 6, it("V")));
+    out.push(tx("num", BX + BW / 2 - 4, PT - 6, it("V")));
     out.push('<rect class="fill-a" x="' + f(BX) + '" y="' + f(PB - h) + '" width="' + BW + '" height="' + f(h) + '"/>');
     out.push('<rect class="muted" x="' + f(BX) + '" y="' + f(PT) + '" width="' + BW + '" height="' + f(PB - PT) + '"/>');
     out.push(tx("num", BX + BW + 4, PT + 3.5, t.num(1, 0)), tx("num", BX + BW + 4, PB + 3.5, t.num(0, 0)));

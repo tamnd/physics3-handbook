@@ -1,11 +1,11 @@
 source: content/E3-optics/08-coherence/chapter.yaml
-source_hash: "e7b0b9f3"
+source_hash: "edfc1e58"
 translator: agent
 reviewed_by: ""
 title: Tính kết hợp
-budget: 27  # the first budget of the plan; the draft build sets it when the chapter is complete
+budget: 36  # the draft build of the whole chapter counts 36 pages
 concepts: [wave-train, coherence-time, coherence-length, temporal-coherence, degree-of-coherence, fourier-transform-spectroscopy, spatial-coherence, coherence-width, speckle]
-figures: [e3-08-opening, e3-08-predict, e3-08-wave-train, e3-08-fade, e3-08-two-sources, e3-08-spectrum-visibility, e3-08-coherence-lengths, e3-08-white-fringe, e3-08-doublet, e3-08-ftir, e3-08-interferogram]
+figures: [e3-08-opening, e3-08-predict, e3-08-wave-train, e3-08-fade, e3-08-two-sources, e3-08-spectrum-visibility, e3-08-coherence-lengths, e3-08-white-fringe, e3-08-doublet, e3-08-ftir, e3-08-interferogram, e3-08-finite-source, e3-08-size-visibility, e3-08-stellar, e3-08-speckle, e3-08-lab-setup, e3-08-lab-visibility, e3-08-exr-pinhole, e3-08-exr-bulb, e3-08-exr-binary, e3-08-exr-array, e3-08-exr-phasors, e3-08-exr-modes]
 sims: []
 data: []
-sources: [hecht2017, pedrotti2017, michelson1892, michelson1903, magyar1963, kramida2026]
+sources: [hecht2017, pedrotti2017, michelson1892, michelson1903, magyar1963, kramida2026, michelson1921, joyce2020]

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/08-coherence/solutions.md
-source_hash: "26bec823"
+source_hash: "1f316018"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,19 @@ reviewed_by: ""
 2. Phổ hẹp hơn khoảng $1/\qty{5}{cm} = \qty{0.2}{cm^{-1}}$, và không có vạch thứ hai nào trong phạm vi đó.
 3. $\Delta\sigma \approx 1/\qty{0.25}{cm} = \qty{4}{cm^{-1}}$.
 4. Với ít mẫu hơn, cosin nhanh cho cùng các mẫu như cosin chậm hơn. Khi đó bước sóng ngắn sẽ trông như bước sóng dài hơn.
+:::
+
+::: answer chk:coh-spatial
+1. $u = \pi \times \qty{0.20e-3}{m} \times \qty{1.0e-3}{}/\qty{600e-9}{m} = 1{,}05$, nên $\mathcal{V} = \sin u/u = 0{,}83$.
+2. Đèn chiếm góc $\qty{0.01}{m}/\qty{3}{m} = \qty{3.3e-3}{rad}$, nên $d_\mathrm{c} = \qty{500e-9}{m}/\qty{3.3e-3}{} = \qty{0.15}{mm}$.
+3. Không. Độ trải màu quyết định độ dài kết hợp. Bề rộng kết hợp do góc mà nguồn chiếm và bước sóng trung bình quyết định.
+4. Các vân biến mất ở khoảng cách \qty{3.07}{m}, lớn hơn gương của kính thiên văn, vốn rộng \qty{2.54}{m}. Các lỗ trên tấm che không thể cách nhau xa hơn gương. Các gương ngoài trên thanh thép vươn ra xa hơn gương đó.
+:::
+
+::: answer chk:coh-speckle
+1. $w = \qty{532e-9}{m} \times \qty{3}{m}/\qty{2e-3}{m} = \qty{0.8}{mm}$.
+2. Mỗi mảnh nhỏ của tường nhận ánh sáng từ nhiều điểm của đèn pin, với các pha không liên quan nhau. Vì vậy các hạt của chúng rơi ở những chỗ khác nhau và nhòe đi. Ngoài ra pha của ánh sáng thay đổi trong vài femtô giây. Vậy các hạt thay đổi nhanh hơn rất nhiều so với tốc độ mắt theo kịp.
+3. Chúng lớn lên tỉ lệ với khoảng cách tới màn.
 :::
 
 ## Đoàn sóng
@@ -204,4 +217,144 @@ với $A = 2\pi\sigma_1x$ và $B = 2\pi\sigma_2x$, sao cho $(A + B)/2 = 2\pi\bar
 
 ::: hint exr:coh-cadmium
 Dùng lại nửa chiều cao của dạng Gauss từ @exr:coh-oct (a), với hiệu đường đi $x = c\tau$.
+:::
+
+## Tính kết hợp theo không gian
+
+::: answer exr:coh-sun-pinhole
+(a) \qty{4.0e-4}{rad} và \qty{1.4}{mm}. (b) \qty{1.7}{mm}. (c) $\mathcal{V} = 0{,}85$.
+:::
+
+::: solution exr:coh-sun-pinhole
+(a) Lỗ chiếm góc $\theta_\mathrm{s} = \qty{0.20e-3}{m}/\qty{0.50}{m} = \qty{4.0e-4}{rad}$. Theo @eq:coh-width, bề rộng kết hợp là $d_\mathrm{c} = \qty{550e-9}{m}/\qty{4.0e-4}{} = \qty{1.4}{mm}$.
+
+(b) Lỗ tròn, nên theo @eq:coh-disc các vân biến mất lần đầu ở $d = 1{,}22\lambda/\theta_\mathrm{s} = 1{,}22 \times \qty{1.375}{mm} = \qty{1.7}{mm}$.
+
+(c) $u = \pi \times \qty{0.50e-3}{m} \times \qty{4.0e-4}{}/\qty{550e-9}{m} = 1{,}14$. Chuỗi của @ex:coh-sun-width cho $2J_1(u)/u = 1 - 0{,}163 + 0{,}009 = 0{,}85$.
+:::
+
+::: answer exr:coh-bulb-distance
+(a) \qty{64}{m}. (b) \qty{0.64}{m}. (c) Gần như nhau.
+:::
+
+::: solution exr:coh-bulb-distance
+(a) Độ rõ của vân bằng 0,50 ở $u = \pi d\theta_\mathrm{s}/\lambda = 2{,}215$, nên
+$$ \theta_\mathrm{s} = \frac{2.215 \times \qty{550e-9}{m}}{\pi \times \qty{0.50e-3}{m}} = \qty{7.76e-4}{rad} . $$
+Góc lớn hơn cho độ rõ thấp hơn, nên bóng đèn phải chiếm góc không quá giá trị này. Khoảng cách ít nhất là $R = b/\theta_\mathrm{s} = \qty{0.050}{m}/\qty{7.76e-4}{} = \qty{64}{m}$.
+
+(b) Lỗ kim phải chiếm cùng góc đó: $R = \qty{0.50e-3}{m}/\qty{7.76e-4}{} = \qty{0.64}{m}$.
+
+(c) Độ rọi năng lượng ở hai khe phụ thuộc vào độ chói của nguồn và góc mà nguồn chiếm. Lỗ kim cho thấy cùng lớp thủy tinh sáng như bóng đèn, và nó chiếm cùng góc. Vậy cả hai cho lượng ánh sáng gần như nhau, nhưng cách dùng lỗ kim vừa trên một cái bàn.
+:::
+
+::: answer exr:coh-binary
+(b) \qty{1.13}{m}. (c) Các vân trở lại hoàn toàn ở \qty{2.27}{m}, và lại biến mất ở \qty{3.40}{m}.
+:::
+
+::: solution exr:coh-binary
+(a) Sao thứ hai làm các vân của nó dịch đi phần $d\alpha/\lambda$ của một khoảng vân, như ở @sec:coh-spatial. Gọi $\varphi$ là pha của hệ vân thứ nhất tại một điểm trên tiêu diện. Khi đó tổng là
+$$ I \propto 2 + \cos\varphi + \cos\left(\varphi + \frac{2\pi d\alpha}{\lambda}\right) = 2 + 2\cos\frac{\pi d\alpha}{\lambda}\,\cos\left(\varphi + \frac{\pi d\alpha}{\lambda}\right) . $$
+Các vân dao động giữa $2 \pm 2\lvert\cos(\pi d\alpha/\lambda)\rvert$, nên $\mathcal{V} = \lvert\cos(\pi d\alpha/\lambda)\rvert$.
+
+(b) $\alpha = 0{,}050/206265 = \qty{2.42e-7}{rad}$. Cosin bằng 0 lần đầu ở $\pi d\alpha/\lambda = \pi/2$, nên $d = \lambda/(2\alpha) = \qty{550e-9}{m}/\qty{4.85e-7}{} = \qty{1.13}{m}$.
+
+(c) Độ rõ của vân tăng trở lại và đạt 1 ở $d = \lambda/\alpha = \qty{2.27}{m}$, nơi hai hệ vân trùng nhịp. Nó lại biến mất ở $3\lambda/(2\alpha) = \qty{3.40}{m}$, và cứ thế tiếp tục. Đĩa đều cho các vân có độ rõ luôn dưới 0,13 sau điểm không đầu tiên (@fig:coh-exr-binary). Các vân trở lại hoàn toàn đánh dấu sao đôi, và khoảng cách giữa các điểm không cho $\alpha$. Đây cũng là phách như của hai vạch phổ (@exr:coh-doublet-sum).
+:::
+
+::: answer exr:coh-chara
+(a) \qty{6.1e-9}{rad}, tức 1,25 phần nghìn giây cung. (b) Khoảng 7 parsec. (c) \qty{9}{\micro m}.
+:::
+
+::: solution exr:coh-chara
+(a) Theo @eq:coh-disc, $\theta_\mathrm{s} = 1{,}22\lambda/B = 1{,}22 \times \qty{1.65e-6}{m}/\qty{331}{m} = \qty{6.08e-9}{rad}$. Một giây cung là $1/206265$ rad, nên góc này là $1{,}25 \times 10^{-3}$ giây cung.
+
+(b) $\qty{1.39e9}{m}/\qty{6.08e-9}{} = \qty{2.29e17}{m}$, tức $7{,}4$ parsec. Chỉ những ngôi sao giống Mặt Trời gần nhất mới đo được theo cách này. Các sao khổng lồ lớn hơn rất nhiều, và nhiều sao trong số đó đo được.
+
+(c) Dải rộng $\Delta\lambda = \qty{0.30}{\micro m}$, nên $\ell_\mathrm{c} \approx \lambda^2/\Delta\lambda = (\qty{1.65}{\micro m})^2/\qty{0.30}{\micro m} = \qty{9}{\micro m}$. Hai chùm chỉ tạo ra vân khi các đường đi của chúng khớp nhau trong phạm vi độ dài kết hợp (@sec:coh-temporal). Đường đi thêm $B\sin\theta$ có thể lên tới hàng trăm mét. Nó thay đổi khi Trái Đất quay, với tốc độ tới $B\omega = \qty{331}{m} \times \qty{7.3e-5}{s^{-1}} = \qty{2.4}{cm/s}$. Vậy đường trễ phải bám theo nó một cách trơn tru và giữ đúng tới vài micrômét.
+:::
+
+::: hint exr:coh-chara
+Ở câu (c), dải phẳng của @eq:coh-flat là mô hình khá tốt cho kính lọc.
+:::
+
+## Đốm sáng và laser
+
+::: answer exr:coh-speckle-pupil
+(a) \qty{1.1}{mm}. (b) \qty{0.35}{mm}. (c) \qty{4.3}{mm}. Không, kích thước của vết sáng không quyết định chúng.
+:::
+
+::: solution exr:coh-speckle-pupil
+Trong mắt, đồng tử là lỗ mở, nên $w = \lambda z/D$ với $D$ là đồng tử, như ở @ex:coh-speckle-size.
+
+(a) $w = \qty{532e-9}{m} \times \qty{4.0}{m}/\qty{2.0e-3}{m} = \qty{1.1}{mm}$.
+
+(b) $w = \qty{532e-9}{m} \times \qty{4.0}{m}/\qty{6.0e-3}{m} = \qty{0.35}{mm}$.
+
+(c) $w = \qty{532e-9}{m} \times \qty{4.0}{m}/\qty{0.50e-3}{m} = \qty{4.3}{mm}$.
+
+Kích thước của vết sáng quyết định các hạt trên màn, nhưng không quyết định các hạt mà bạn thấy. Nó chỉ quyết định số hạt vừa ngang qua vết sáng: khoảng năm ở câu (a), và khoảng một khi nhìn qua lỗ kim.
+:::
+
+::: answer exr:coh-speckle-stats
+(a) $\bar I = Na^2$ theo đơn vị của một sóng. (b) 63 phần trăm, và 5,0 phần trăm. (c) Bằng 0.
+:::
+
+::: solution exr:coh-speckle-stats
+(a) Trường là $a\sum_k e^{i\phi_k}$, nên độ rọi năng lượng tỉ lệ với
+$$ \left\lvert a \sum_k e^{i\phi_k} \right\rvert^2 = Na^2 + a^2 \sum_{j \ne k} \cos(\phi_j - \phi_k) . $$
+Theo @exr:coh-mean-cos-proof (b), mỗi số hạng chéo có trung bình 0. Vậy $\bar I = Na^2$, bằng $N$ lần độ rọi năng lượng $a^2$ của một sóng. Tại một điểm, tổng có thể khác xa $Na^2$, nhưng trung bình theo nhiều điểm thì không.
+
+(b) Phần các điểm trên $\bar I$ là $e^{-1} = 0{,}37$, nên phần dưới mức trung bình là $1 - e^{-1} = 0{,}63$. Phần trên $3\bar I$ là $e^{-3} = 0{,}050$.
+
+(c) Phần các điểm trên mỗi đơn vị độ rọi năng lượng là độ dốc $e^{-I/\bar I}/\bar I$, lớn nhất ở $I = 0$. Vậy các điểm tối là phổ biến nhất, như ở @fig:coh-speckle (b).
+:::
+
+::: answer exr:coh-projector
+(b) $M = 400$.
+:::
+
+::: solution exr:coh-projector
+(a) Mỗi hình có trung bình $\bar I$ và độ trải $\bar I$. Với $M$ hình độc lập, các trung bình cộng lại thành $M\bar I$. Bình phương của các độ trải cũng cộng lại, nên độ trải của tổng là $\sqrt{M}\,\bar I$. Độ tương phản là $\sqrt{M}\,\bar I/(M\bar I) = 1/\sqrt{M}$.
+
+(b) $M = 1/C^2 = 1/0{,}05^2 = 400$.
+
+(c) Một mảnh nhỏ của màn ở độ cao $h$ thêm pha $4\pi h/\lambda$. Hai màu cách nhau đủ xa cho các pha không liên quan nhau từ cùng mảnh đó. Vậy chúng cho các hình độc lập, cộng lại theo độ rọi năng lượng. Cách này hiệu quả khi độ sâu của độ nhám lớn hơn độ dài kết hợp, $\lambda^2/\Delta\lambda$. Chính độ nhám cũng tỏa ánh sáng tới mọi chỗ ngồi, trong khi màn nhẵn sẽ hoạt động như gương.
+:::
+
+::: hint exr:coh-projector
+Ở câu (a), dùng quy tắc: bình phương độ trải của các đại lượng độc lập cộng lại.
+:::
+
+## Bài thực hành
+
+::: answer exr:coh-lab-fit
+(a) $\Delta\sigma = \qty{5.04e4}{m^{-1}}$ và $\Delta\lambda = \qty{20.0}{nm}$. (b) $\Delta\lambda = \qty{20.1}{nm}$.
+:::
+
+::: solution exr:coh-lab-fit
+(a) Trung bình ở $m = \pm\qty{4}{\micro m}$ là 0,51, ở $x = \qty{8.0}{\micro m}$. Từ @eq:coh-lab-gauss,
+$$ \pi\,\Delta\sigma\,x = \sqrt{4\ln 2 \times \ln\frac{0.91}{0.51}} = 1.267 . $$
+Vậy $\Delta\sigma = 1{,}267/(\pi \times \qty{8.0e-6}{m}) = \qty{5.04e4}{m^{-1}}$, và $\Delta\lambda = \Delta\sigma\lambda^2 = \qty{5.04e4}{m^{-1}} \times (\qty{630e-9}{m})^2 = \qty{20.0}{nm}$.
+
+(b) Trung bình ở $\pm\qty{6}{\micro m}$ là 0,245, ở $x = \qty{12}{\micro m}$. Các bước tương tự cho $\pi\Delta\sigma x = 1{,}907$, $\Delta\sigma = \qty{5.06e4}{m^{-1}}$ và $\Delta\lambda = \qty{20.1}{nm}$.
+
+(c) Các số đọc không lớn hơn sai số 0,02 của chúng. Trung bình 0,02 cho \qty{20.6}{nm}, trung bình 0,04 cho \qty{18.6}{nm}, và trung bình gần 0 cho bề rộng bất kì. Logarit làm các số đọc nhỏ kém chắc chắn nhất. Hai cánh xa của phổ thật cũng ảnh hưởng nhiều nhất ở đó.
+:::
+
+::: answer exr:coh-lab-modes
+(a) \qty{86}{GHz}, tức \qty{0.12}{nm}. (b) Khoảng ba. (c) Các vân trở lại khi gương đã dịch \qty{1.75}{mm}.
+:::
+
+::: solution exr:coh-lab-modes
+(a) Một mode chứa vừa $q$ nửa bước sóng của ánh sáng trong điốt, $L = q\lambda/(2n)$ với $\lambda = c/\nu$. Vậy $\nu_q = qc/(2nL)$, và các mode cách nhau $c/(2nL)$:
+$$ \Delta\nu = \frac{\qty{3.00e8}{m/s}}{2 \times 3.5 \times \qty{0.50e-3}{m}} = \qty{86}{GHz} . $$
+Theo bước sóng, $\Delta\lambda = \lambda^2\Delta\nu/c = (\qty{650e-9}{m})^2 \times \qty{8.6e10}{Hz}/\qty{3.00e8}{m/s} = \qty{0.12}{nm}$.
+
+(b) $\qty{0.35}{nm}/\qty{0.12}{nm} \approx 3$ mode.
+
+(c) Mode $q$ có số sóng $\sigma_q = q/(2nL)$. Ở hiệu đường đi $x$, các vân của nó có pha $2\pi\sigma_q x$. Ở $x = 2nL$, pha này là $2\pi q$, một số nguyên vòng với mọi mode. Vậy mọi mode cùng sáng, như ở $x = 0$, và độ rõ của vân trở lại. Gương dịch một nửa quãng này, $nL = \qty{1.75}{mm}$. Mỗi mode có bề rộng nhỏ riêng, nên các vân trở lại yếu hơn một chút.
+:::
+
+::: hint exr:coh-lab-modes
+Các mode cách đều nhau theo số sóng, như các răng lược.
 :::

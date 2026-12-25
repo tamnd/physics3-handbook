@@ -14,6 +14,13 @@ title: Summary
 - The interferogram $I(x)$ against the path difference $x$ holds the spectrum $s(\sigma)$, in the wavenumber $\sigma = 1/\lambda$. Its changing part is the cosine transform of $s$. A Fourier transform gives the spectrum back. The degree of coherence and the spectrum are a transform pair, by the Wiener-Khinchin theorem.
 - Two equal lines give fringes with the visibility $\lvert\cos(\pi\Delta\sigma\,x)\rvert$. The sodium doublet has $\Delta\sigma = \qty{17.19}{cm^{-1}}$, so its fringes first vanish at a path difference of \qty{0.291}{mm}, and each beat holds 987 fringes.
 - Michelson read the shapes of spectral lines from the visibility of their fringes. A Fourier transform infrared spectrometer records the whole interferogram. A scan to $x_\mathrm{max}$ resolves lines down to $\Delta\sigma \approx 1/x_\mathrm{max}$, and the samples must come at least twice in each fringe of the shortest wavelength.
+- Each point of a wide source makes its own fringes behind two pinholes, shifted by its own angle, and their irradiances add. A strip that fills the angle $\theta_\mathrm{s}$ gives $\mathcal{V} = \lvert\sin u/u\rvert$ with $u = \pi d\theta_\mathrm{s}/\lambda$. A uniform disc gives $\lvert 2J_1(u)/u\rvert$, with the first zero at $d = 1.22\lambda/\theta_\mathrm{s}$.
+- Two points across a beam keep step when they are closer than the coherence width $d_\mathrm{c} = \lambda/\theta_\mathrm{s}$. This spatial coherence is set by the angle of the source, not by its colours. Light becomes coherent over a wider patch as it travels away from its source.
+- Direct sunlight has a coherence width of about \qty{0.07}{mm}. A small hole before two slits narrows the angle of the source and brings the fringes back, as Young found.
+- Michelson's stellar interferometer measures the angle of a star from the spacing of two outer mirrors at which the fringes vanish. In 1920 the fringes of Betelgeuse vanished at \qty{3.07}{m}, which gives \qty{2.29e-7}{rad} for a uniform disc.
+- Laser light scattered by a rough surface makes speckle, a random pattern of bright and dark grains. The grains have a size of about $w = \lambda z/D$ for a spot of width $D$ seen from the distance $z$. Dark points are the commonest, and the share of points brighter than $I$ is $e^{-I/\bar I}$.
+- A laser grows its light as one wave, by stimulated emission between two mirrors. A laser with one transverse mode is coherent across its whole beam. Its coherence length depends on how many frequencies it runs on.
+- The visibility of the fringes of an LED in a Michelson falls as a Gaussian of the path difference. Its half width $x_{1/2}$ gives $\ell_\mathrm{c} = 1.51\,x_{1/2}$ and $\Delta\lambda = 0.441\lambda^2/x_{1/2}$. A red LED gives about \qty{20}{nm}, and a laser pointer about \qty{0.35}{nm}.
 
 ## Symbols
 
@@ -38,3 +45,16 @@ title: Summary
 | $\bar\sigma$ | the mean wavenumber of two lines | @sec:coh-fourier-spectroscopy |
 | $\Delta\sigma$ | the spacing of two lines in wavenumber; the resolution of a spectrometer | @sec:coh-fourier-spectroscopy |
 | $x_\mathrm{max}$ | the largest path difference of a scan | @sec:coh-fourier-spectroscopy |
+| $\theta_\mathrm{s}$ | the angle that a source fills, seen from the pinholes | @sec:coh-spatial |
+| $d$ | the spacing of two pinholes, or of the outer mirrors of the stellar interferometer | @sec:coh-spatial |
+| $\alpha$ | the angle of one point of a source from the axis | @sec:coh-spatial |
+| $u$ | the variable $\pi d\theta_\mathrm{s}/\lambda$ of the visibility of a wide source | @sec:coh-spatial |
+| $J_1$ | the Bessel function of order one | @sec:coh-spatial |
+| $d_\mathrm{c}$ | the coherence width | @sec:coh-spatial |
+| $w$ | the size of a speckle grain | @sec:coh-speckle |
+| $D$ | the width of the lit spot, or of the pupil | @sec:coh-speckle |
+| $z$ | the distance from the spot to the screen or the eye | @sec:coh-speckle |
+| $\bar I$ | the mean irradiance of a speckle pattern | @sec:coh-speckle |
+| $m$ | the move of the mirror from equal paths | @sec:coh-led-lab |
+| $\mathcal{V}_0$ | the visibility at equal paths | @sec:coh-led-lab |
+| $x_{1/2}$ | the path difference at which the visibility falls to half its peak | @sec:coh-led-lab |

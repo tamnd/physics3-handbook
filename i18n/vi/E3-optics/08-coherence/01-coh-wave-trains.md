@@ -1,7 +1,7 @@
 ---
 title: Đoàn sóng
 source: content/E3-optics/08-coherence/01-coh-wave-trains.md
-source_hash: "7f4dc421"
+source_hash: "8fb50144"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Hai ngọn nến là hai nguồn, và mỗi nguồn có các đoàn sóng riêng
 Mô hình mô phỏng ánh sáng của hai nguồn độc lập trên màn, không phải số liệu đo. (a) Độ rọi năng lượng trên màn ở ba thời điểm, cách nhau một thời gian kết hợp: các vân cùng khoảng vân ở ba chỗ ngẫu nhiên. (b) Trung bình trong 1000 thời gian kết hợp: các vân biến mất, và mọi chỗ trên màn đều có tổng $I_1 + I_2$.
 :::
 
-Hai laser giữ pha lâu hơn nhiều, tới một micrô giây hoặc hơn, nhưng không có hai laser nào cùng tần số. Nếu tần số của chúng chênh nhau $\Delta\nu$, độ lệch pha của chúng quay một vòng trong thời gian $1/\Delta\nu$. Các vân của chúng trượt ngang màn với nhịp đó. Năm 1963, Magyar và Mandel cho chùm tia của hai laser hồng ngọc độc lập cắt nhau. Họ ghi được vân trong thời gian đủ ngắn để bắt được chúng @magyar1963. Vậy ánh sáng của hai nguồn có giao thoa. Muốn có vân ổn định cần tách một nguồn thành hai chùm, với hai đường đi bằng nhau trong phạm vi khoảng một độ dài kết hợp.
+Hai laser giữ pha lâu hơn nhiều, tới một micrô giây hoặc hơn, nhưng không có hai laser nào cùng tần số. Nếu tần số của chúng chênh nhau $\Delta\nu$, độ lệch pha của chúng quay một vòng trong thời gian $1/\Delta\nu$. Các vân của chúng trượt ngang màn với nhịp đó. Năm 1963, Magyar và Mandel cho chùm tia của hai laser hồng ngọc độc lập cắt nhau. Họ ghi được vân trong thời gian đủ ngắn để bắt được chúng [@magyar1963]. Vậy ánh sáng của hai nguồn có giao thoa. Muốn có vân ổn định cần tách một nguồn thành hai chùm, với hai đường đi bằng nhau trong phạm vi khoảng một độ dài kết hợp.
 
 ::: check chk:coh-wave-trains
 1. Đoàn sóng ánh sáng đỏ \qty{650}{nm} kéo dài \qty{1.0}{ps}. Đoàn sóng dài bao nhiêu, và chứa bao nhiêu bước sóng?
