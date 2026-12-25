@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="120.42pt" viewBox="0 0 377.44 120.42">
 <!-- figure q2-01-dots from figs/Q2/q2-01-dots.py, function dots; fig:wfn-dots -->
-<metadata id="m3-figure">{"name": "q2-01-dots", "source": "figs/Q2/q2-01-dots.py", "function": "dots", "labels": ["fig:wfn-dots"], "sha256": "600b5fe181e6cb53944772115cfe77cb65b0364c66cf1ae6a94879e195b5a888", "sidecar": "cc711c1b04c6f2abe9fea30afca1e525225a53bfd826c798451eaa35548e1aff", "alt": "Three square pictures of simulated electrons, one dot for each. The first has 7 dots without order. The second has 209 dots, which look scattered, with a faint hint of gaps. In the third, with 1004 dots, the dots stand in five upright stripes, dense in the middle and thinner outside, with nearly empty gaps between them."}</metadata>
+<metadata id="m3-figure">{"name": "q2-01-dots", "source": "figs/Q2/q2-01-dots.py", "function": "dots", "labels": ["fig:wfn-dots"], "sha256": "805f2adc6d9f35761dd5f5e8a46dcd2e985208ef0053127ef97d08c2051dc742", "sidecar": "d8f8dc2ec044ed614260d92be4dc4283de9e3ec59109e793242942458fea4aa4", "alt": "Three square pictures of simulated electrons, one dot for each. The first has 7 dots without order. The second has 209 dots, which begin to gather in five upright stripes. In the third, with 1004 dots, the stripes are plain, dense in the middle and thinner outside, with nearly empty gaps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
