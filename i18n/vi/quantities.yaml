@@ -1110,3 +1110,12 @@ delay of a signal on one way: thời gian trễ của tín hiệu trên một ch
 time at which light reaches the rear door: thời điểm ánh sáng tới cửa sau
 time at which light reaches the front door: thời điểm ánh sáng tới cửa trước
 lag of the front clock behind the rear clock: độ trễ của đồng hồ trước so với đồng hồ sau
+
+# E2 Electronics
+conductance: điện dẫn
+voltage of an ideal voltage source: điện áp của nguồn áp lí tưởng
+current of an ideal current source: cường độ dòng điện của nguồn dòng lí tưởng
+open-circuit voltage: điện áp hở mạch
+short-circuit current: dòng đoản mạch
+voltage of a Thévenin equivalent: điện áp của mạch tương đương Thévenin
+resistance of a Thévenin equivalent: điện trở của mạch tương đương Thévenin

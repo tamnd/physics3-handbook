@@ -5966,3 +5966,76 @@ entries:
     home: F5
     source: translation of the English term
     note: a check that the error of a model falls at the rate of the order of its method when the step is halved
+  # E2, chapter 1
+  - en: ideal voltage source
+    vi: nguồn áp lí tưởng
+    home: E2
+    source: university textbooks
+    note: a source that keeps its voltage whatever current it gives; nguồn áp is short for nguồn điện áp, as in the textbooks of circuit theory
+  - en: ideal current source
+    vi: nguồn dòng lí tưởng
+    home: E2
+    source: university textbooks
+    note: a source that keeps its current whatever voltage the load needs
+  - en: load line
+    vi: đường tải
+    home: E2
+    source: university textbooks
+  - en: operating point
+    vi: điểm làm việc
+    home: E2
+    source: university textbooks
+    note: the current and the voltage at which a source and a load agree; điểm làm việc tĩnh for a transistor at rest
+  - en: reference node
+    vi: nút gốc
+    home: E2
+    source: university textbooks
+    note: the node whose potential is taken as zero; nút đất is also in use
+  - en: node voltage
+    vi: điện thế nút
+    home: E2
+    source: university textbooks
+    note: the potential of a node above the reference node
+  - en: conductance
+    vi: điện dẫn
+    home: E2
+    source: TCVN
+    note: G = 1/R, in siemens
+  - en: siemens
+    vi: simen
+    home: E2
+    source: TCVN
+    note: the unit of conductance, S
+  - en: node-voltage method
+    vi: phương pháp điện thế nút
+    home: E2
+    source: university textbooks
+  - en: conductance matrix
+    vi: ma trận điện dẫn
+    home: E2
+    source: university textbooks
+  - en: linear circuit
+    vi: mạch tuyến tính
+    home: E2
+    source: university textbooks
+  - en: Wheatstone bridge
+    vi: cầu Wheatstone
+    home: E2
+    source: university textbooks
+  - en: Thévenin's theorem
+    vi: định lí Thévenin
+    home: E2
+    source: university textbooks
+  - en: Thévenin equivalent
+    vi: mạch tương đương Thévenin
+    home: E2
+    source: university textbooks
+  - en: open-circuit voltage
+    vi: điện áp hở mạch
+    home: E2
+    source: university textbooks
+  - en: short-circuit current
+    vi: dòng đoản mạch
+    home: E2
+    source: university textbooks
+    note: dòng ngắn mạch is also in use

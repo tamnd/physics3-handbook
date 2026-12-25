@@ -6843,3 +6843,41 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
+
+# E2 chapter 1, Circuits as models
+
+- symbol: 'G'
+  name: conductance
+  dim: M^-1 L^-2 T^3 I^2
+  unit: S
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{s}'
+  name: voltage of an ideal voltage source
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'I_\mathrm{s}'
+  name: current of an ideal current source
+  dim: I
+  unit: A
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{oc}'
+  name: open-circuit voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'I_\mathrm{sc}'
+  name: short-circuit current
+  dim: I
+  unit: A
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{Th}'
+  name: voltage of a Thévenin equivalent
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'R_\mathrm{Th}'
+  name: resistance of a Thévenin equivalent
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/01-circuits-as-models

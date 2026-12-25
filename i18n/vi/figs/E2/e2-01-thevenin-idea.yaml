@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-01-thevenin-idea.py in Vietnamese.
+'Three panels. The first is a grey box labelled linear network, with two terminals a and b on its right. The second is the equivalent: an ideal voltage source V Th in series with a resistor R Th, joined to the terminals a and b. The third is a graph of the terminal voltage V against the current I: a straight line that falls from V oc on the voltage axis to I sc on the current axis, with the slope minus R Th.': 'Ba hình. Hình thứ nhất là một hộp xám ghi mạng tuyến tính, có hai cực a và b ở bên phải. Hình thứ hai là mạch tương đương: một nguồn áp lí tưởng V Th mắc nối tiếp với một điện trở R Th, nối với hai cực a và b. Hình thứ ba là đồ thị hiệu điện thế giữa hai cực V theo cường độ dòng điện I: một đường thẳng đi xuống từ V oc trên trục hiệu điện thế đến I sc trên trục dòng điện, với hệ số góc trừ R Th.'
+'linear network': 'mạng tuyến tính'
+'(a)~the network': '(a)~mạng điện'
+'(b)~the equivalent': '(b)~mạch tương đương'
+'(c)~the same line': '(c)~cùng một đường'
+'$V_\mathrm{oc}$': '$V_\mathrm{oc}$'

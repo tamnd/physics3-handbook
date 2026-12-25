@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-01-real-source.py in Vietnamese.
+'Two panels. The first is a circuit: a dashed box, the battery, holds an ideal voltage source script E in series with a resistor r, and leads go out to the terminals a and b. The second is a graph of the terminal voltage against the current, from 0 to 2.5 amperes. A dashed level line at 9.40 volts is the ideal source. A solid line, the model, starts at 9.40 volts and falls to zero at 2.35 amperes, script E over r.': 'Hai hình. Hình thứ nhất là một mạch điện: một hộp nét đứt, là cục pin, chứa một nguồn áp lí tưởng E viết hoa nét cong mắc nối tiếp với một điện trở r, và các dây dẫn đi ra hai cực a và b. Hình thứ hai là đồ thị hiệu điện thế giữa hai cực theo cường độ dòng điện, từ 0 đến 2,5 ampe. Một đường nằm ngang nét đứt ở 9,40 vôn là nguồn lí tưởng. Một đường liền, là mô hình, bắt đầu ở 9,40 vôn và giảm về không ở 2,35 ampe, tức E chia r.'
+'battery': 'pin'
+'(a)~the model': '(a)~mô hình'
+'(b)~terminal voltage': '(b)~hiệu điện thế giữa hai cực'

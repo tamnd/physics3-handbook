@@ -1,0 +1,31 @@
+source: content/E2-electronics/volume.yaml
+source_hash: "0117e489"
+translator: agent
+reviewed_by: ""
+code: E2
+title: Điện tử học
+description: >-
+  Mọi phép đo trong vật lí hiện đại đều kết thúc bằng một hiệu điện thế trong một mạch điện. Tập sách này dạy bạn lắp, thử và tin cậy các mạch nằm giữa một cảm biến và một máy tính. Bạn bắt đầu với các mô hình: một cục pin bị sụt áp khi có tải là một nguồn lí tưởng nối với một điện trở, và mọi mạng điện nhìn từ hai cực cũng không hơn thế. Bạn đọc các linh kiện điện tử từ bảng dữ liệu của chúng, đi-ốt, tranzito và bộ khuếch đại thuật toán, rồi lắp từ chúng các mạch chỉnh lưu, mạch khuếch đại, bộ lọc và mạch dao động. Bạn tìm hiểu vì sao một micrô đặt gần loa lại rú lên, một mạch điện đếm như thế nào, và một vi điều khiển biến một hiệu điện thế thành các con số ra sao mà không đánh lừa bạn. Sau đó bạn gặp tạp âm, thứ đặt ra giới hạn cho mọi phép đo, và bạn dùng chính nó: tiếng xì của một điện trở cho hằng số Boltzmann, và tính hạt của một dòng điện cho điện tích của electron. Cuối sách bạn lắp một bộ khuếch đại khóa pha (lock-in) kéo một tín hiệu ra khỏi tạp âm lớn hơn nó một trăm lần. Mọi bài thực hành đều chạy ở 9 V trở xuống, từ pin hoặc cổng USB, trên một bảng mạch cắm với một đồng hồ vạn năng, một bo mạch Arduino hoặc ESP32 và card âm thanh của máy tính.
+slug: electronics
+level: undergraduate
+year: 2
+budget: 452
+# The budget of the plan, docs/plan/volumes/E2.md: chapters of 400 pages and an apparatus of 52 pages, against the 360 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [E1]
+math3: []
+units: SI
+status: draft
+# lean_lib: E2 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-circuits-as-models
+  - 02-signals-in-time-and-frequency
+  - 03-diodes
+  - 04-transistors
+  - 05-operational-amplifiers
+  - 06-feedback-and-stability
+  - 07-noise
+  - 08-digital-logic
+  - 09-converting-signals
+  - 10-microcontrollers-in-the-lab
+  - 11-lock-in-detection
+  - 12-transmission-lines-and-shielding

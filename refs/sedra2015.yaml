@@ -1,0 +1,10 @@
+key: sedra2015
+type: book
+authors: [Adel S. Sedra, Kenneth C. Smith]
+title: Microelectronic Circuits
+edition: 7
+publisher: Oxford University Press
+year: 2015
+isbn: 978-0-19-933913-6
+open: false
+note: The standard text of electronic circuits for engineers, from the amplifier as a two-port to diodes, transistors and op-amps. E2 uses it for the models of amplifiers and of the parts.

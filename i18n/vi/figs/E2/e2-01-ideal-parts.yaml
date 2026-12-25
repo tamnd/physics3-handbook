@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-01-ideal-parts.py in Vietnamese.
+'Five small graphs of voltage V up against current I across, each with both axes through zero, and one thick line. For a resistor, a line through the origin with the slope R. For a wire, the line lies along the current axis, V equals 0. For an open circuit, the line lies along the voltage axis, I equals 0. For an ideal voltage source, a level line at V equals V s. For an ideal current source, an upright line at I equals I s.': 'Năm đồ thị nhỏ của hiệu điện thế V (trục đứng) theo cường độ dòng điện I (trục ngang), mỗi đồ thị có hai trục đi qua gốc và một đường đậm. Với điện trở, một đường qua gốc có hệ số góc R. Với dây dẫn, đường nằm dọc trục dòng điện, V bằng 0. Với mạch hở, đường nằm dọc trục hiệu điện thế, I bằng 0. Với nguồn áp lí tưởng, một đường nằm ngang ở V bằng V s. Với nguồn dòng lí tưởng, một đường thẳng đứng ở I bằng I s.'
+'(a)~resistor': '(a)~điện trở'
+'(b)~wire': '(b)~dây dẫn'
+'(c)~open circuit': '(c)~mạch hở'
+'(d)~voltage source': '(d)~nguồn áp'
+'(e)~current source': '(e)~nguồn dòng'

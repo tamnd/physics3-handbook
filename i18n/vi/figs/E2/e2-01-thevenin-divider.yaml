@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-thevenin-divider.py in Vietnamese.
+'Two circuits. In the first, a source of 9.0 volts feeds two resistors of 10 kilohms in series; the output is taken across the lower one, and a load R L is joined across it. In the second, a source of 4.5 volts in series with 5.0 kilohms feeds the same load R L. With R L equal to 10 kilohms, both outputs are 3.0 volts.': 'Hai mạch điện. Ở mạch thứ nhất, một nguồn 9,0 vôn cấp cho hai điện trở 10 kilôôm mắc nối tiếp; đầu ra lấy trên điện trở dưới, và một tải R L được mắc vào đó. Ở mạch thứ hai, một nguồn 4,5 vôn mắc nối tiếp với 5,0 kilôôm cấp cho cùng tải R L. Khi R L bằng 10 kilôôm, cả hai đầu ra đều là 3,0 vôn.'
+'(a)~the divider': '(a)~mạch chia điện áp'
+'(b)~the equivalent': '(b)~mạch tương đương'
