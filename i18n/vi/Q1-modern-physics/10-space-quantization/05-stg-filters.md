@@ -12,17 +12,17 @@ Một nam châm Stern-Gerlach chia các nguyên tử bạc thành hai chùm. Ch�
 
 Ta gọi tên các chùm theo spin của electron. Nguyên tử trong chùm $+z$ có $S_z = +\tfrac12\hbar$, nguyên tử trong chùm $-z$ có $S_z = -\tfrac12\hbar$ (@eq:stg-sz). Nam châm $z$ có gradient dọc theo $z$. Nam châm $x$ cũng là nam châm ấy, được xoay $90^\circ$ quanh chùm. Mỗi bộ lọc cho một chùm đi qua và chặn chùm kia. Ta coi các nguyên tử ra khỏi bộ lọc đầu là 100 phần trăm, và giữa các nam châm không có từ trường nào làm quay spin.
 
-Trong thí nghiệm thứ nhất, các nguyên tử của chùm $+z$ gặp một nam châm $z$ thứ hai, @fig:stg-filters (a). Tất cả đều đi vào chùm $+z$ của nó, không nguyên tử nào vào $-z$. Đo lại $S_z$ thì được đúng đáp số của lần đo đầu. Đến đây nguyên tử vẫn cư xử như một nam châm nhỏ giữ nguyên hướng.
+Trong thí nghiệm thứ nhất, các nguyên tử của chùm $+z$ gặp một nam châm $z$ thứ hai, @fig:stg-filters (a). Tất cả đều đi vào chùm $+z$ của nó, không nguyên tử nào vào $-z$. Đo lại $S_z$ thì được đúng kết quả của lần đo đầu. Đến đây nguyên tử vẫn cư xử như một nam châm nhỏ giữ nguyên hướng.
 
 Trong thí nghiệm thứ hai, nam châm thứ hai là nam châm $x$, @fig:stg-filters (b). Một mũi tên cổ điển hướng theo $+z$ không có thành phần nào dọc theo $x$. Nó sẽ không chịu lực và bay thẳng, vào một chùm duy nhất ở giữa. Không nguyên tử nào rơi vào đó. Một nửa đi vào chùm $+x$, nửa kia vào $-x$, và không có quy tắc nào cho biết nguyên tử nào đi đường nào.
 
-Thí nghiệm thứ ba giữ lại chùm $+x$ và cho nó vào nam châm $z$ thứ ba, @fig:stg-filters (c). Mọi nguyên tử này đều đã rời bộ lọc đầu trong chùm $+z$. Nếu chúng còn nhớ điều đó, tất cả sẽ lại đi lên. Thực tế một nửa đi lên, một nửa đi xuống. Phép đo theo $x$ đã xoá mất đáp số theo $z$. Thế là một phần tư số nguyên tử từ bộ lọc đầu rời nam châm cuối trong chùm $-z$, dù bộ lọc đầu đã loại bỏ mọi nguyên tử có $S_z = -\tfrac12\hbar$.
+Thí nghiệm thứ ba giữ lại chùm $+x$ và cho nó vào nam châm $z$ thứ ba, @fig:stg-filters (c). Mọi nguyên tử này đều đã rời bộ lọc đầu trong chùm $+z$. Nếu chúng còn nhớ điều đó, tất cả sẽ lại đi lên. Thực tế một nửa đi lên, một nửa đi xuống. Phép đo theo $x$ đã xoá mất kết quả theo $z$. Thế là một phần tư số nguyên tử từ bộ lọc đầu rời nam châm cuối trong chùm $-z$, dù bộ lọc đầu đã loại bỏ mọi nguyên tử có $S_z = -\tfrac12\hbar$.
 
 ::: figure fig:stg-filters {fig=q1-10-filters width=1 interactive=filter-chain}
-Ba thí nghiệm với các bộ lọc Stern-Gerlach. Các nguyên tử ra khỏi bộ lọc đầu, tất cả trong chùm $+z$, được tính là 100 phần trăm. (a) Nam châm $z$ thứ hai đưa tất cả vào $+z$. (b) Nam châm $x$ chia đôi chúng. (c) Sau bộ lọc $+x$, nam châm $z$ lại chia đôi chúng lần nữa. Bản chuyển động cho bạn thêm bộ lọc thứ ba và đặt góc của từng bộ lọc.
+Ba thí nghiệm với các bộ lọc Stern-Gerlach. Các nguyên tử ra khỏi bộ lọc đầu, tất cả trong chùm $+z$, được tính là 100 phần trăm. (a) Nam châm $z$ thứ hai đưa tất cả vào $+z$. (b) Nam châm $x$ chia đôi chúng. (c) Sau bộ lọc $+x$, nam châm $z$ lại chia đôi chúng lần nữa. Bản động cho bạn thêm bộ lọc thứ ba và đặt góc của từng bộ lọc.
 :::
 
-Ba kết quả này là những quy tắc tìm được từ thí nghiệm, chưa phải một lí thuyết. Một mômen từ cổ điển có hướng xác định, và mỗi nam châm chỉ đọc ra một thành phần của nó. Nguyên tử thì khác: nam châm chỉ cho một trong hai đáp số, và một phép đo mới theo trục khác thay thế đáp số cũ. Q2 cho thấy cả hai điều đều suy ra từ một trạng thái có hai thành phần. Ở đây ta nhận các quy tắc như thí nghiệm cho và dùng chúng.
+Ba kết quả này là những quy tắc tìm được từ thí nghiệm, chưa phải một lí thuyết. Một mômen từ cổ điển có hướng xác định, và mỗi nam châm chỉ đọc ra một thành phần của nó. Nguyên tử thì khác: nam châm chỉ cho một trong hai kết quả, và một phép đo mới theo trục khác thay thế kết quả cũ. Q2 cho thấy cả hai điều đều suy ra từ một trạng thái có hai thành phần. Ở đây ta nhận các quy tắc như thí nghiệm cho và dùng chúng.
 
 ## Bộ lọc đặt nghiêng một góc bất kì
 

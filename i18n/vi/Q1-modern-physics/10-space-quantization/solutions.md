@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/10-space-quantization/solutions.md
-source_hash: "520f1b0f"
+source_hash: "99c6a25e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,19 +35,19 @@ reviewed_by: ""
 ::: answer chk:stg-filters
 1. Theo @eq:stg-tilted, $\cos^2 30^\circ = \tfrac34$ số nguyên tử đi qua.
 2. Một nửa số nguyên tử qua bộ lọc $+x$. Bộ lọc $-x$ quay $180^\circ$ so với $+x$, nên không nguyên tử nào trong số ấy qua được nó. Tỉ lệ là $\tfrac12 \times 0 = 0$.
-3. Nam châm $x$ cho mỗi nguyên tử một trong hai câu trả lời, $S_x = +\tfrac12\hbar$ hoặc $-\tfrac12\hbar$, và mỗi câu trả lời là một cú đẩy về một phía. Không nguyên tử nào cho $S_x = 0$, nên không nguyên tử nào bay thẳng.
+3. Nam châm $x$ cho mỗi nguyên tử một trong hai kết quả, $S_x = +\tfrac12\hbar$ hoặc $-\tfrac12\hbar$, và mỗi kết quả là một cú đẩy về một phía. Không nguyên tử nào cho $S_x = 0$, nên không nguyên tử nào bay thẳng.
 :::
 
 ::: answer chk:stg-zeeman
 1. Theo @eq:stg-zeeman-df, $\Delta f = \qty{14.0}{GHz/T} \times \qty{2.0}{T} = \qty{28.0}{GHz}$.
-2. Mỗi bước nhảy làm $m_l$ đổi $0$ hoặc $\pm 1$, và cả hai mức có cùng khoảng cách $\mu_\mathrm{B}B$. Vậy năng lượng photon bằng $E_\mathrm{ph}$ cộng với độ đổi của $m_l$ nhân $\mu_\mathrm{B}B$, và chỉ nhận ba giá trị. Năm mức con cho chín bước nhảy, nhưng chỉ ba mức năng lượng.
-3. Từ trường của vết đen hướng gần dọc theo đường nhìn, nên Hale nhìn dọc theo từ trường. Nhìn theo hướng ấy thì vạch giữa biến mất, chỉ còn hai vạch ngoài, phân cực tròn theo hai chiều ngược nhau.
+2. Trong mỗi bước nhảy, $m_l$ của mức con trên trừ $m_l$ của mức con dưới bằng $0$ hoặc $\pm 1$. Cả hai mức có cùng khoảng cách $\mu_\mathrm{B}B$, nên năng lượng photon bằng $E_\mathrm{ph}$ cộng với hiệu này nhân $\mu_\mathrm{B}B$, và chỉ nhận ba giá trị. Năm mức con cho chín bước nhảy, nhưng chỉ ba mức năng lượng.
+3. Từ trường của vết đen hướng gần dọc theo đường ngắm, nên Hale nhìn dọc theo từ trường. Nhìn theo hướng ấy thì vạch giữa biến mất, chỉ còn hai vạch ngoài, phân cực tròn theo hai chiều ngược nhau.
 :::
 
 ::: answer chk:stg-magnet-lab
 1. Theo @eq:stg-axis-gradient, gradient biến thiên theo $1/z^4$, và lực $\mu'G$ cũng vậy. Khoảng cách tăng gấp đôi thì lực chỉ còn $\tfrac1{16}$.
 2. Khi bị lật ngược, mômen từ thứ hai hướng theo từ trường, và hai nam châm hút nhau. Nam châm trên kéo nam châm dưới lên, nên cân chịu ít hơn lúc được chỉnh về không.
-3. Nam châm biến thép thành nam châm và bị hút xuống thép. Lực ấy lớn hơn nhiều so với lực từ nam châm trên, và thép còn làm thay đổi từ trường quanh nam châm. Chiếc cốc úp ngược giữ thép ở xa.
+3. Nam châm biến thép thành nam châm và bị hút xuống thép. Lực ấy lớn hơn nhiều so với lực từ nam châm trên, và thép còn làm thay đổi từ trường quanh nam châm. Chiếc cốc thuỷ tinh úp ngược giữ thép ở xa.
 :::
 
 ## Bài tập
@@ -193,7 +193,7 @@ Vậy tỉ lệ vào khoảng $e^{-\pi^2/(4N)} \approx 1 - \pi^2/(4N)$, và ph�
 :::
 
 ::: solution exr:stg-cadmium
-(a) Theo @eq:stg-zeeman-levels, các mức con cách nhau $\mu_\mathrm{B}B = \qty{5.788e-5}{eV/T} \times \qty{1.00}{T} = \qty{5.79e-5}{eV}$. (b) $\Delta f = \mu_\mathrm{B}B/h = \qty{14.0}{GHz}$, @eq:stg-zeeman-df. (c) $\Delta\lambda = \lambda^2\Delta f/c = (\qty{6.43847e-7}{m})^2 \times \qty{1.3996e10}{Hz}/\qty{2.998e8}{m/s} = \qty{1.94e-11}{m}$, tức $\qty{0.0194}{nm}$. Đó là ba phần trăm nghìn của bước sóng.
+(a) Theo @eq:stg-zeeman-levels, các mức con cách nhau $\mu_\mathrm{B}B = \qty{5.788e-5}{eV/T} \times \qty{1.00}{T} = \qty{5.79e-5}{eV}$. (b) $\Delta f = \mu_\mathrm{B}B/h = \qty{14.0}{GHz}$, @eq:stg-zeeman-df. (c) $\Delta\lambda = \lambda^2\Delta f/c = (\qty{6.43847e-7}{m})^2 \times \qty{1.3996e10}{Hz}/\qty{2.998e8}{m/s} = \qty{1.94e-11}{m}$, tức $\qty{0.0194}{nm}$. Đó là ba phần một trăm nghìn của bước sóng.
 :::
 
 ::: answer exr:stg-zeeman-em
@@ -209,7 +209,7 @@ $$
 :::
 
 ::: answer exr:stg-sunspot-field
-(a) Cỡ $\qty{0.03}{T}$. (b) Không: $\qty{1e-4}{T}$ yếu hơn chừng 300 lần.
+(a) Cỡ $\qty{0.03}{T}$ đối với máy quang phổ; chính bề rộng của vạch nâng giới hạn lên cỡ $\qty{0.1}{T}$. (b) Không: $\qty{1e-4}{T}$ yếu hơn chừng 300 lần, ngay cả so với $\qty{0.03}{T}$.
 :::
 
 ::: hint exr:stg-sunspot-field
@@ -221,7 +221,7 @@ Hai vạch phân biệt được khi chúng cách nhau ít nhất $\delta\lambda
 $$
 B_\mathrm{min} = \frac{2\pi m_\mathrm{e}c}{g_\mathrm{eff}\,e\lambda}\,\frac{\delta\lambda}{\lambda} = \frac{2\pi(\qty{9.109e-31}{kg})(\qty{2.998e8}{m/s})}{2.5\,(\qty{1.602e-19}{C})(\qty{6.3025e-7}{m})(2.0 \times 10^5)} = \qty{0.034}{T}.
 $$
-Bản thân vạch phổ trong khí nóng của Mặt Trời đã rộng vài picômét, xấp xỉ $\delta\lambda = \qty{3.2}{pm}$. Vì thế ước lượng chỉ đúng trong khoảng hai lần. Từ trường của vết đen, cỡ $\qty{0.2}{T}$, lớn hơn hẳn ngưỡng ấy. (b) Từ trường $\qty{1e-4}{T}$ yếu hơn $B_\mathrm{min}$ chừng 300 lần, và độ tách của nó sẽ chìm trong bề rộng vạch. Từ trường yếu hơn lộ ra qua sự phân cực. Hai thành phần phân cực tròn dịch theo hai chiều ngược nhau, và hiệu của chúng cho thấy một độ dịch nhỏ hơn nhiều so với bề rộng vạch.
+Vậy $\qty{0.034}{T}$ là giới hạn của máy quang phổ. Bản thân vạch phổ trong khí nóng của Mặt Trời cũng có bề rộng. Nguyên tử sắt ở $\qty{5500}{K}$ chuyển động với tốc độ có xác suất lớn nhất $\sqrt{2k_\mathrm{B}T/m_\mathrm{Fe}} = \qty{1.3}{km/s}$, còn khí tự nó chuyển động cỡ $\qty{1}{km/s}$. Hai chuyển động ngẫu nhiên này cộng theo căn của tổng bình phương, được $v = \qty{1.6}{km/s}$. Ước lượng theo hiệu ứng Doppler, vạch có độ rộng tại nửa cực đại $2\sqrt{\ln 2}\,\lambda v/c = \qty{5.7}{pm}$, gần gấp đôi $\delta\lambda = \qty{3.2}{pm}$. Hai phần sẽ nhoè vào nhau nếu $2\Delta\lambda$ chưa đạt cỡ bề rộng ấy, nên giới hạn tăng lên cỡ $\qty{0.06}{T}$. Va chạm và độ mạnh của vạch làm vạch thật còn rộng hơn, và giới hạn lên gần $\qty{0.1}{T}$. Từ trường của vết đen, cỡ $\qty{0.2}{T}$, vẫn lớn hơn ngưỡng ấy. (b) Từ trường $\qty{1e-4}{T}$ yếu hơn $B_\mathrm{min}$ chừng 300 lần, và độ tách của nó sẽ chìm trong bề rộng vạch. Từ trường yếu hơn lộ ra qua sự phân cực. Hai thành phần phân cực tròn dịch theo hai chiều ngược nhau, và hiệu của chúng cho thấy một độ dịch nhỏ hơn nhiều so với bề rộng vạch.
 :::
 
 ::: answer exr:stg-lab-distance

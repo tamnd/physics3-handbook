@@ -21,7 +21,7 @@ Hãy gán cho electron một kích thước, chẳng hạn bán kính electron c
 :::
 
 ::: misconception mis:stg-two-kinds (Hai vết cho thấy có hai loại nguyên tử bạc)
-Nếu trong lò có hai loại nguyên tử, một loại có mômen từ hướng lên và một loại hướng xuống, thì mỗi nguyên tử sẽ giữ nguyên loại của nó. Chùm từ bộ lọc $+z$ khi đó luôn đi lên trong mọi nam châm $z$ phía sau. Điều này không đúng khi có một nam châm $x$ đặt ở giữa: lúc ấy một nửa số nguyên tử đi xuống (@sec:stg-filters). Bạc quả thật có hai đồng vị, khối lượng 107 và 109, với lượng gần bằng nhau. Nhưng mômen từ của nguyên tử đến từ electron, còn mômen từ của hạt nhân nhỏ hơn $\mu_\mathrm{B}$ hàng nghìn lần (@sec:stg-spin). Mỗi nguyên tử rơi vào một trong hai vết vì phép đo $\mu_z$ chỉ có hai đáp số.
+Nếu trong lò có hai loại nguyên tử, một loại có mômen từ hướng lên và một loại hướng xuống, thì mỗi nguyên tử sẽ giữ nguyên loại của nó. Chùm từ bộ lọc $+z$ khi đó luôn đi lên trong mọi nam châm $z$ phía sau. Điều này không đúng khi có một nam châm $x$ đặt ở giữa: lúc ấy một nửa số nguyên tử đi xuống (@sec:stg-filters). Bạc quả thật có hai đồng vị, khối lượng 107 và 109, với lượng gần bằng nhau. Nhưng mômen từ của nguyên tử đến từ electron, còn mômen từ của hạt nhân nhỏ hơn $\mu_\mathrm{B}$ hàng nghìn lần (@sec:stg-spin). Mỗi nguyên tử rơi vào một trong hai vết vì phép đo $\mu_z$ chỉ có hai kết quả.
 :::
 
 ::: misconception mis:stg-ninety (Bộ lọc đặt ở 90° không cho gì đi qua)
@@ -29,5 +29,5 @@ Hai kính phân cực ánh sáng đặt vuông góc ở $90^\circ$ thì không c
 :::
 
 ::: misconception mis:stg-47-electrons (Mômen từ của bạc đến từ cả 47 electron cộng lại)
-Bốn mươi sáu electron lấp đầy các phân lớp kín, trong đó mômen từ quỹ đạo và mômen từ spin triệt tiêu nhau từng cặp. Electron cuối cùng là electron 5s với $l = 0$, nên không có mômen từ quỹ đạo. Spin của nó cho $\mu_z = \mp 1{,}00116\,\mu_\mathrm{B}$ (@sec:stg-spin), và vết năm 1922 cho cỡ một magneton Bohr, chứ không phải 47 (@ex:stg-moment-1922). Một chùm nguyên tử hiđrô, chỉ có một electron, cũng tách theo đúng hai cách như thế. Một electron không ghép cặp tạo nên cả nam châm của nguyên tử.
+Bốn mươi sáu electron lấp đầy các phân lớp kín, trong đó mômen từ quỹ đạo và mômen từ spin triệt tiêu nhau từng cặp. Electron cuối cùng là electron 5s với $l = 0$, nên không có mômen từ quỹ đạo. Spin của nó cho $\mu_z = \mp 1{,}00116\,\mu_\mathrm{B}$ (@sec:stg-spin), và vết năm 1922 cho cỡ một magneton Bohr, chứ không phải 47 (@ex:stg-moment-1922). Một chùm nguyên tử hiđrô, chỉ có một electron, cũng tách theo đúng hai cách như thế. Chỉ một electron không ghép cặp đã làm nên toàn bộ nam châm của nguyên tử.
 :::

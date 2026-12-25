@@ -36,14 +36,14 @@ title: Solutions
 
 ::: answer chk:stg-zeeman
 1. By @eq:stg-zeeman-df, $\Delta f = \qty{14.0}{GHz/T} \times \qty{2.0}{T} = \qty{28.0}{GHz}$.
-2. A jump changes $m_l$ by $0$ or $\pm 1$, and both levels have the same spacing $\mu_\mathrm{B}B$. So the photon energy is $E_\mathrm{ph}$ plus the change of $m_l$ times $\mu_\mathrm{B}B$, which takes only three values. The five sublevels give nine jumps, but only three energies.
+2. In a jump, $m_l$ of the upper sublevel minus $m_l$ of the lower one is $0$ or $\pm 1$. Both levels have the same spacing $\mu_\mathrm{B}B$, so the photon energy is $E_\mathrm{ph}$ plus this difference times $\mu_\mathrm{B}B$, which takes only three values. The five sublevels give nine jumps, but only three energies.
 3. The field of a sunspot points roughly along the line of sight, so Hale looked along the field. Seen along the field the middle line is missing, and only the two outer lines remain, circularly polarized in opposite senses.
 :::
 
 ::: answer chk:stg-magnet-lab
 1. By @eq:stg-axis-gradient the gradient goes as $1/z^4$, and the force $\mu'G$ with it. Doubling the distance makes the force $\tfrac1{16}$ as large.
 2. Turned over, the second moment points along the field, and the magnets attract. The upper magnet pulls the lower one up, so the scale carries less than when it was set to zero.
-3. The magnet makes the steel a magnet too and is pulled down to it. That force is far larger than the force from the upper magnet, and the steel also changes the field around the magnet. The upturned cup keeps the steel far away.
+3. The magnet makes the steel a magnet too and is pulled down to it. That force is far larger than the force from the upper magnet, and the steel also changes the field around the magnet. The upturned glass keeps the steel far away.
 :::
 
 ## Problems
@@ -205,7 +205,7 @@ $$
 :::
 
 ::: answer exr:stg-sunspot-field
-(a) About $\qty{0.03}{T}$. (b) No: $\qty{1e-4}{T}$ is about 300 times weaker.
+(a) About $\qty{0.03}{T}$ for the spectrograph; the width of the line itself raises the limit to about $\qty{0.1}{T}$. (b) No: $\qty{1e-4}{T}$ is about 300 times weaker than even $\qty{0.03}{T}$.
 :::
 
 ::: hint exr:stg-sunspot-field
@@ -217,7 +217,7 @@ Two lines can be told apart when they lie at least $\delta\lambda$ apart. Along 
 $$
 B_\mathrm{min} = \frac{2\pi m_\mathrm{e}c}{g_\mathrm{eff}\,e\lambda}\,\frac{\delta\lambda}{\lambda} = \frac{2\pi(\qty{9.109e-31}{kg})(\qty{2.998e8}{m/s})}{2.5\,(\qty{1.602e-19}{C})(\qty{6.3025e-7}{m})(2.0 \times 10^5)} = \qty{0.034}{T}.
 $$
-The line in the hot gas of the Sun is itself a few picometres wide, about as wide as $\delta\lambda = \qty{3.2}{pm}$. So the estimate holds to a factor of about two. The fields of sunspots, near $\qty{0.2}{T}$, are well above it. (b) The field of $\qty{1e-4}{T}$ is about 300 times weaker than $B_\mathrm{min}$, and its splitting would hide inside the line. Weaker fields show in the polarization instead. The two circular parts shift in opposite directions, and their difference reveals a shift far smaller than the width of the line.
+So $\qty{0.034}{T}$ is the limit of the spectrograph. The line in the hot gas of the Sun has a width of its own. Iron atoms at $\qty{5500}{K}$ move at the most probable speed $\sqrt{2k_\mathrm{B}T/m_\mathrm{Fe}} = \qty{1.3}{km/s}$, and the gas itself moves at about $\qty{1}{km/s}$. The two random motions add in quadrature, to $v = \qty{1.6}{km/s}$. As an estimate, the Doppler effect then gives the line a full width at half maximum of $2\sqrt{\ln 2}\,\lambda v/c = \qty{5.7}{pm}$, nearly twice $\delta\lambda = \qty{3.2}{pm}$. The two parts merge unless $2\Delta\lambda$ reaches about this width, which raises the limit to about $\qty{0.06}{T}$. Collisions and the strength of the line make the real line wider still, and the limit comes near $\qty{0.1}{T}$. The fields of sunspots, near $\qty{0.2}{T}$, are still above it. (b) The field of $\qty{1e-4}{T}$ is about 300 times weaker than $B_\mathrm{min}$, and its splitting would hide inside the line. Weaker fields show in the polarization instead. The two circular parts shift in opposite directions, and their difference reveals a shift far smaller than the width of the line.
 :::
 
 ::: answer exr:stg-lab-distance

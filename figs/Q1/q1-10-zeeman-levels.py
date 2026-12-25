@@ -3,7 +3,7 @@ kramida2026): the upper level has l = 2 and the lower l = 1, and the spins add t
 splits into 2l + 1 sublevels E = E0 + m_l mu_B B (eq:stg-zeeman-levels) with the same spacing, drawn 0.32 units for
 mu_B B. Of the 15 pairs of sublevels, the 9 with m_l changing by 0 or +-1 give light; they fall into three groups of
 one energy each, drawn as solid (no change) and dashed (+-1) arrows. (b) The spectrum: three lines, Delta lambda =
-e B lambda^2/(4 pi m_e c) apart (eq:stg-zeeman-dl), with the change of m_l from the upper to the lower level; +1 has
+e B lambda^2/(4 pi m_e c) apart (eq:stg-zeeman-dl), labelled with m_l of the upper sublevel minus m_l of the lower one; +1 has
 the larger photon energy and the shorter wavelength. The spacing is not to scale. The program checks the counts and
 that each group has one energy.
 """
@@ -16,8 +16,8 @@ ALT = ("Two panels. Panel a: an energy level diagram. On the left, without field
        "evenly spaced lines labelled m l from 2 to minus 2 and the lower level into three lines labelled 1, 0 and "
        "minus 1, with the same spacing. Nine downward arrows join them: three solid arrows with no change of m l in "
        "the middle, and three dashed arrows on each side for a change of plus or minus one. Panel b: a spectrum with "
-       "three vertical lines above a wavelength axis, labelled with the change of m l: 0 at the centre, plus one on "
-       "the left and minus one on the right. The spacing between neighbouring lines is marked Delta lambda.")
+       "three vertical lines above a wavelength axis, labelled 0 at the centre, plus one on the left and minus one on "
+       "the right, for m l of the upper sublevel minus m l of the lower one. The spacing between neighbouring lines is marked Delta lambda.")
 
 S = 0.32
 UP, LOW = 3.0, 0.0
