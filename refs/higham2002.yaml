@@ -1,0 +1,12 @@
+key: higham2002
+type: book
+authors: [Nicholas J. Higham]
+title: Accuracy and Stability of Numerical Algorithms
+edition: 2
+publisher: Society for Industrial and Applied Mathematics
+address: Philadelphia
+year: 2002
+isbn: 978-0-89871-521-7
+doi: 10.1137/1.9780898718027
+open: false
+note: The reference on the errors of numerical methods. Its Chapter 2 gives the model of one rounded operation and its Chapter 4 the error bounds of sums, plain and compensated. F5 Chapter 2 takes the bound of the sum of Kahan from it.

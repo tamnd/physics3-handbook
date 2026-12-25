@@ -1,0 +1,12 @@
+source: content/F5-computational-physics/02-numbers-in-a-computer/chapter.yaml
+source_hash: "1c3353a7"
+translator: agent
+reviewed_by: ""
+title: Các số trong máy tính
+budget: 26  # the plan of docs/plan/volumes/F5.md; set to the draft pages, rounded up to even, at the last PR (#390)
+concepts: []
+figures: [f5-02-opening, f5-02-wrap, f5-02-bits, f5-02-number-line, f5-02-spacing, f5-02-basel, f5-02-kahan,
+  f5-02-sum-error]
+sims: [flt-spacing]
+data: []
+sources: [gao1992, lions1996, ieee2019, goldberg1991, kahan1965, higham2002, newman2013, press2007]

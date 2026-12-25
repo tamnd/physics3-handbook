@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-02-kahan.py in Vietnamese.
+'last digit of s': 'chữ số cuối của s'
+'lost, 20 digits': 'mất, 20 chữ số'
+'minus the lost part': 'trừ phần bị mất'
+'Four horizontal bars on a scale of binary digits, high digits to the left. The top bar, s, spans 53 digits. The bar y below it is shifted 20 digits to the right; its last 20 digits stick out past the end of s and are shaded and labelled lost, 20 digits. The bar t equals s plus y and spans the same 53 digits as s. The bottom bar, c, spans only the 20 shaded digits, under the lost part of y, and is labelled minus the lost part.': 'Bốn thanh nằm ngang trên một thang các chữ số nhị phân, chữ số cao ở bên trái. Thanh trên cùng, s, dài 53 chữ số. Thanh y ở dưới nó dịch sang phải 20 chữ số; 20 chữ số cuối của nó nhô ra quá đầu của s, được tô bóng và có nhãn mất, 20 chữ số. Thanh t bằng s cộng y và dài đúng 53 chữ số như s. Thanh dưới cùng, c, chỉ dài 20 chữ số tô bóng, nằm dưới phần bị mất của y, và có nhãn trừ phần bị mất.'

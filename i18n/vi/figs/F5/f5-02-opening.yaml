@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-02-opening.py in Vietnamese.
+'$\text{running time}\;(\mathrm{h})$': '$\text{thời gian chạy}\;(\mathrm{h})$'
+'$\text{error}\;(\mathrm{s})$': '$\text{sai số}\;(\mathrm{s})$'
+'chopped 1/10': '1/10 bị cắt'
+'(a)~error of the clock': '(a)~sai số của đồng hồ'
+'$\text{shift}\;(\mathrm{m})$': '$\text{độ dịch}\;(\mathrm{m})$'
+'50\%, no tracking': '50\%, mất bám'
+'(b)~shift of the range gate': '(b)~độ dịch của cổng cự li'
+'Two graphs against the hours of continuous running, from 0 to 100. (a) The error of the clock in seconds, from 0 to 0.4: seven dots lie on a straight line from 0 at 0 hours to 0.343 at 100 hours, and the line is labelled chopped 1/10. (b) The shift of the range gate in metres, from 0 to 800: seven dots on a straight line from 0 to 687 at 100 hours. The dot at 8 hours is joined by a short line to the label 20 percent, and the dot at 20 hours to the label 50 percent, no tracking.': 'Hai đồ thị theo số giờ chạy liên tục, từ 0 đến 100. (a) Sai số của đồng hồ tính bằng giây, từ 0 đến 0,4: bảy chấm nằm trên một đường thẳng từ 0 tại 0 giờ tới 0,343 tại 100 giờ, và đường thẳng có nhãn 1/10 bị cắt. (b) Độ dịch của cổng cự li tính bằng mét, từ 0 đến 800: bảy chấm trên một đường thẳng từ 0 tới 687 tại 100 giờ. Chấm tại 8 giờ được nối bằng một đoạn ngắn tới nhãn 20 phần trăm, và chấm tại 20 giờ tới nhãn 50 phần trăm, mất bám.'
