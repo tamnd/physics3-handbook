@@ -1,0 +1,11 @@
+source: content/F4-mathematical-methods-for-physics-ii/06-pde/chapter.yaml
+source_hash: "d056f012"
+translator: agent
+reviewed_by: ""
+title: Các phương trình của vật lí
+budget: 44
+concepts: [square-root-spreading, boundary-condition-kinds, thermal-skin-depth]
+figures: [f4-06-opening, f4-06-predict, f4-06-slab, f4-06-curvature, f4-06-diffusivities, f4-06-profiles, f4-06-string, f4-06-dalembert, f4-06-xt, f4-06-pipe, f4-06-wall, f4-06-plate, f4-06-mean-value, f4-06-boundary-kinds, f4-06-energy, f4-06-backward, f4-06-exr-scales, f4-06-exr-pluck, f4-06-exr-hammer, f4-06-exr-heated-slab, f4-06-exr-wall-air, f4-06-kernel, f4-06-ground, f4-06-ground-fit, f4-06-ground-wave, f4-06-stencil, f4-06-relax, f4-06-stability, f4-06-lab-setup, f4-06-lab-photos, f4-06-lab-fit, f4-06-exr-daily, f4-06-exr-cold-snap, f4-06-exr-jacobi]
+sims: []
+data: [uscrn-soil]
+sources: [fick1855, fourier1822, dalembert1747, hadamard1902, boas2006, riley2006, arfken2013, diamond2013, richardson1911, courant1928]

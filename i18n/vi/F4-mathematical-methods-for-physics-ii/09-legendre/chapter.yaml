@@ -1,0 +1,10 @@
+source: content/F4-mathematical-methods-for-physics-ii/09-legendre/chapter.yaml
+source_hash: "34bb2425"
+translator: agent
+reviewed_by: ""
+title: Đa thức Legendre và hàm điều hòa cầu
+budget: 40
+concepts: [multipole-expansion-method, geomagnetic-gauss-coefficients, zonal-coefficient-j2]
+figures: [f4-09-opening, f4-09-predict, f4-09-coords, f4-09-ends, f4-09-radial, f4-09-cos-sphere, f4-09-polys, f4-09-generating, f4-09-step, f4-09-multipoles, f4-09-three-charges, f4-09-range, f4-09-hemispheres, f4-09-sphere-field, f4-09-image, f4-09-harmonic, f4-09-harmonics, f4-09-dipole-history, f4-09-lowes, f4-09-degrees, f4-09-precession, f4-09-lab-setup, f4-09-lab-result, f4-09-exr-shell, f4-09-exr-abs, f4-09-exr-magnet, f4-09-exr-force, f4-09-exr-nodal, f4-09-exr-pole, f4-09-exr-orbit]
+sims: []
+sources: [beggan2026, legendre1785, rodrigues1816, boas2006, riley2006, arfken2013, griffiths2017, jackson1999]

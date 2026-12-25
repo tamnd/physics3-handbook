@@ -35,6 +35,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
+- F4 chapters 5 to 10 and Q1 chapters 7 and 8 (vi): the eight files chapter.yaml that had no Vietnamese version. Without them, `phb release` counts the two volumes as not whole and leaves out their Vietnamese books.
 - T1 Thermal Physics, chapters 1 to 4 (en, vi) (Part of #101), after a reading of both languages from the first page to the last solution. Three physics statements are corrected: helium at 1000 K leaves the Moon at once for about four atoms in ten, not for most of them; helium in a fire piston gets hotter than air because its molar heat capacity is smaller; and the jar of chapter 1 is below the pressure of the room, so a leak lets air in. The rest are counts, captions and sentences that did not read well.
 
 ### Changed
