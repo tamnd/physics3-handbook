@@ -3577,6 +3577,15 @@ entries:
     vi: gió ête
     home: R1
     source: university textbooks
+  - en: Michelson-Morley experiment
+    vi: thí nghiệm Michelson-Morley
+    home: R1
+    source: university textbooks
+  - en: aberration of starlight
+    vi: quang sai của ánh sao
+    home: R1
+    source: university textbooks
+    note: the yearly ellipse that each star traces because the Earth moves; A1 says aberration of light, quang sai
   - en: interference fringe
     vi: vân giao thoa
     home: R1

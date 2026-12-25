@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/01-the-problem/notes.md
-source_hash: "66edb936"
+source_hash: "1707a134"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,18 @@ Năm 1856, Weber và Kohlrausch đo tỉ số giữa đơn vị tĩnh điện v�
 Ête có trước Maxwell. Năm 1690, Huygens coi ánh sáng là sóng trong một môi trường mịn, và sau năm 1801 Young và Fresnel làm cho thuyết sóng ánh sáng thắng thế. Vì ánh sáng có thể bị phân cực, sóng của nó phải là sóng ngang, và môi trường truyền sóng ngang phải giống như chất rắn. Một ête rắn lấp đầy không gian, mà các hành tinh chuyển động xuyên qua không gặp lực cản, làm các nhà vật lí bối rối suốt cả thế kỉ.
 :::
 
+::: note {for=history}
+Michelson thử thí nghiệm lần đầu một mình ở Potsdam năm 1881, với các nhánh dài \qty{1.2}{m}, và không thấy dao động nào. Lorentz chỉ ra rằng ông đã tính sai chuyến đi vuông góc với gió, điều làm độ dịch dự kiến giảm còn một nửa. Michelson và Morley dựng dụng cụ lớn hơn ở Cleveland để trả lời điều đó [@michelson1887]. Morley và Dayton Miller lặp lại thí nghiệm trong những năm sau 1902. Về sau Miller cho rằng có một dao động nhỏ. Những phân tích cẩn thận các ghi chép của ông cho thấy nó đến từ thay đổi nhiệt độ.
+:::
+
+::: note {for=history}
+Bradley tìm ra quang sai trong các năm 1725 tới 1728, khi ông tìm thị sai của ngôi sao Gamma Draconis [@bradley1729]. Thị sai quá nhỏ đối với dụng cụ của ông, và thị sai đầu tiên được Bessel đo năm 1838. Quang sai là dấu hiệu trực tiếp đầu tiên cho thấy Trái Đất chuyển động quanh Mặt Trời. Nó cũng cho một tốc độ ánh sáng gần với giá trị ngày nay.
+:::
+
 ## Đi tiếp về đâu
 
-Phần còn lại của chương này kể điều Michelson và Morley tìm thấy năm 1887, và các lối thoát mà các nhà vật lí đã thử: ête bị Trái Đất kéo theo, ánh sáng đi với tốc độ $c$ so với nguồn của nó, và sự co của FitzGerald và Lorentz. Chương 2 đi bước của Einstein: giữ nguyên lí tương đối cho toàn bộ vật lí, và giữ một tốc độ ánh sáng duy nhất trong mọi hệ quy chiếu quán tính. Cái giá là quy tắc $t' = t$ của @eq:gal-transformation. Chương 3 tìm ra rằng đồng hồ chuyển động chạy chậm và thanh chuyển động ngắn đi, và Chương 4 thay phép biến đổi Galilei bằng phép biến đổi Lorentz, phép biến đổi giữ nguyên dạng phương trình sóng của @eq:gal-wave. Khi đó quy tắc $u' = u - v$ trở thành một quy tắc không bao giờ cho tốc độ lớn hơn $c$. Định luật bảo toàn động lượng của @der:gal-momentum sống sót ở Chương 9 với một động lượng mới, còn giả thiết rằng khối lượng không đổi trong va chạm thì không.
+Chương 2 đi bước của Einstein. Nó giữ nguyên lí tương đối cho toàn bộ vật lí, và giữ một tốc độ ánh sáng duy nhất trong mọi hệ quy chiếu quán tính. Cái giá là quy tắc $t' = t$ của @eq:gal-transformation. Chương 3 tìm ra rằng đồng hồ chuyển động chạy chậm và thanh chuyển động ngắn đi. Đó là hai thay đổi mà Kennedy và Thorndike cần, giờ được suy ra từ các tiên đề. Chương 4 thay phép biến đổi Galilei bằng phép biến đổi Lorentz, phép biến đổi giữ nguyên dạng phương trình sóng của @eq:gal-wave. Khi đó quy tắc $u' = u - v$ trở thành một quy tắc không bao giờ cho tốc độ lớn hơn $c$. Bài thực hành của Chương 4 tìm sự kéo theo một phần ánh sáng bởi dòng nước chuyển động. Chương 10 quay lại quang sai của ánh sao với công thức chính xác. Định luật bảo toàn động lượng của @der:gal-momentum sống sót ở Chương 9 với một động lượng mới. Giả thiết rằng khối lượng không đổi trong va chạm thì không sống sót.
 
 ## Các sách khác
 
-Taylor và Wheeler [@taylor1992] xây dựng thuyết tương đối hẹp ngay từ đầu trên hệ quy chiếu của phòng thí nghiệm và của toa tàu, và chương đầu của họ là bạn đồng hành tốt cho chương này. Morin [@morin2017] trình bày ngắn gọn, rõ ràng phép biến đổi Galilei và ête, với nhiều bài toán giải mẫu. Feynman [@feynman1963, Chapter 15] mở đầu các bài giảng về thuyết tương đối bằng nguyên lí tương đối và thí nghiệm Michelson và Morley, như chương này. Purcell và Morin [@purcell2013, Chapter 5] tìm từ trường từ điện trường và thuyết tương đối, còn Griffiths [@griffiths2017, Chapter 12] kết thúc cuốn sách của mình bằng thuyết tương đối; cả hai cho thấy vì sao các phương trình Maxwell và phép biến đổi Galilei không thể cùng đúng.
+Taylor và Wheeler [@taylor1992] xây dựng thuyết tương đối hẹp ngay từ đầu trên hệ quy chiếu của phòng thí nghiệm và của toa tàu. Chương đầu của họ là bạn đồng hành tốt cho chương này. Morin [@morin2017] trình bày ngắn gọn, rõ ràng phép biến đổi Galilei và ête, với nhiều bài toán giải mẫu. Feynman [@feynman1963, Chapter 15] mở đầu các bài giảng về thuyết tương đối bằng nguyên lí tương đối và thí nghiệm Michelson-Morley, như chương này. Purcell và Morin [@purcell2013, Chapter 5] tìm từ trường từ điện trường và thuyết tương đối. Griffiths [@griffiths2017, Chapter 12] kết thúc cuốn sách của mình bằng thuyết tương đối. Cả hai cho thấy vì sao các phương trình Maxwell và phép biến đổi Galilei không thể cùng đúng. French [@french1968] kể lại các thí nghiệm của chương này, từ Bradley tới Kennedy và Thorndike, cùng các con số của chúng. Rindler [@rindler1991] trình bày ngắn gọn các lối thoát và lí do Einstein bỏ ête.

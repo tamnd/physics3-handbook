@@ -65,3 +65,61 @@ An interferometer with unequal arms, for @exr:gal-unequal-arms. The arm of lengt
 ::: exercise exr:gal-beta-series {level=2 kind=computation}
 (a) Find the exact difference $1/(1 - \beta^2) - 1/\sqrt{1 - \beta^2}$ for $\beta = 0.1$ and for $\beta = 10^{-4}$, and compare each with $\beta^2/2$. (b) Your calculator may give zero for $\beta = 10^{-4}$. Why? (c) Show that the next term of the series is $\tfrac58 \beta^4$, and check it against the result for $\beta = 0.1$.
 :::
+
+## The answer of 1887
+
+::: exercise exr:gal-swing-sodium {level=1 kind=computation}
+Michelson and Morley found their fringes first with the yellow light of sodium, of wavelength \qty{589}{nm}. (a) Find the amplitude of the swing of @eq:gal-swing for arms of \qty{11}{m} at $\beta = 10^{-4}$. (b) The screw of their telescope read to a fiftieth of a fringe. How many divisions of the screw is the amplitude? (c) Why does the choice of the light hardly change the test?
+:::
+
+::: exercise exr:gal-seasons {level=2 kind=estimation}
+Suppose that the Sun moves through the ether at \qty{20}{km/s}, in the plane of the orbit of the Earth (@fig:gal-exr-seasons). (a) Find the largest and the smallest speed of the Earth through the ether during the year. (b) Find the amplitude of the swing of @eq:gal-swing at each, for arms of \qty{11}{m} and light of \qty{550}{nm}. (c) Michelson and Morley turned their stone in July only. Could the ether have hidden from them by this chance? What would readings every three months have added?
+:::
+
+::: figure fig:gal-exr-seasons {fig=r1-01-exr-seasons width=0.8}
+The orbit of the Earth seen from above, for @exr:gal-seasons, not to scale. The Sun moves through the ether at \qty{20}{km/s} to the right. The Earth moves round the Sun at \qty{29.8}{km/s}. At A its orbital velocity points with the motion of the Sun, and half a year later, at B, against it.
+:::
+
+::: exercise exr:gal-mm-data {level=2 kind=data}
+The data set `data/E3/michelson-morley-1887` holds the six sets of readings of 1887, in divisions of the screw at the 17 marks of a turn. (a) Take the noon set of 8 July. Remove the straight creep by a line through the first and the last reading, and convert to fringes with 0.02 fringe for each division. (b) Fit $p\cos 2\varphi + q\sin 2\varphi$ to the 16 values that remain, by least squares or with a spreadsheet, and find the amplitude $\sqrt{p^2 + q^2}$. (c) Compare it with the 0.20 fringe of @eq:gal-swing at $\beta = 10^{-4}$, and with the scatter of the readings about your fit.
+:::
+
+## Ways out
+
+::: exercise exr:gal-rain {level=1 kind=computation}
+Rain falls straight down at \qty{8.0}{m/s}, and a cyclist rides at \qty{5.0}{m/s} (@fig:gal-exr-rain). (a) At what angle from the vertical does the rain come at the cyclist? (b) At what speed do the drops hit her? (c) Which quantity of @eq:gal-aberration plays the part of the \qty{8.0}{m/s}, and which the \qty{5.0}{m/s}?
+:::
+
+::: figure fig:gal-exr-rain {fig=r1-01-exr-rain width=0.8}
+Rain that falls straight down at \qty{8.0}{m/s} on a cyclist who rides to the right at \qty{5.0}{m/s}, for @exr:gal-rain. Relative to the cyclist the rain comes slanting from in front, at the angle $\alpha$ from the vertical.
+:::
+
+::: exercise exr:gal-double-fold {level=3 kind=derivation}
+A star moves round a circle with the speed $\beta c$ and the period $P$. Its velocity toward us is $\beta c\cos(2\pi t/P)$. Under the rule of Ritz its light moves toward us at $c(1 + \beta\cos(2\pi t/P))$ over the distance $D$. (a) Show that, to first order in $\beta$, light sent at the time $t$ arrives at $t + D/c - (D/c)\beta\cos(2\pi t/P)$. (b) The images come out of order when the arrival time decreases while $t$ grows. Show that this happens for $(D/c)\beta > P/(2\pi)$. (c) Find the distance beyond which a star with $\beta = 10^{-4}$ and $P = \qty{10}{d}$ would show scrambled orbits, in light years. (d) Many such stars are much farther away. What do their orbits say about the rule of Ritz?
+:::
+
+::: exercise exr:gal-contraction-earth {level=1 kind=computation}
+By the contraction of FitzGerald and Lorentz, by how much would the diameter of the Earth, \qty{12742}{km}, shrink along its motion at \qty{29.8}{km/s}? Why could no one on the Earth measure it?
+:::
+
+::: exercise exr:gal-kennedy {level=2 kind=computation}
+In the instrument of Kennedy and Thorndike the arms differed by $L_1 - L_2 = \qty{16}{cm}$, and the light of mercury had the wavelength \qty{546.1}{nm}. (a) Take the contraction but no slow clocks. Show from @eq:gal-t-perp that the difference of the two round trips is $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Show that a change of $\beta$ moves the fringes by about $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) Find that shift if the speed of the Earth through the ether changes from \qty{20}{km/s} to \qty{40}{km/s} over half a year.
+:::
+
+## The cable lab
+
+::: exercise exr:gal-lab-unknown {level=2 kind=data}
+The lab of @sec:gal-cable-lab is run with an unknown cable of velocity factor 0.66 in place of the long one. @fig:gal-exr-counts shows the counts of \num{10000} edges, after the zero is taken away. (a) Find the mean count and the delay. (b) Find the length of the unknown cable, with the short cable of \qty{1}{m} on the other input. (c) What error of the length comes from the counts, if the scatter of single runs is half a count?
+:::
+
+::: figure fig:gal-exr-counts {fig=r1-01-exr-counts width=0.8}
+Simulated readings, not a measurement, for @exr:gal-lab-unknown. The counts of \num{10000} edges in steps of \qty{8}{ns}, after the zero is taken away. There are 25 counts in 4000 runs and 26 counts in 6000 runs.
+:::
+
+::: exercise exr:gal-dither {level=2 kind=derivation}
+A delay is $n + f$ counts, with $n$ a whole number and $0 \le f < 1$. The edge starts at a random place inside a count, spread evenly. (a) Show that the board reads $n + 1$ counts with the probability $f$ and $n$ counts with the probability $1 - f$. (b) Show that the mean reading is $n + f$, the true delay. (c) Show that the scatter of single readings is $\sqrt{f(1 - f)}$ counts, largest for $f = 0.5$. (d) Why would an edge locked to the crystal of the board give no such help?
+:::
+
+::: exercise exr:gal-echo {level=3 kind=context}
+The lab uses two cables. With one cable and one pin, the board can time an echo instead. Leave the far end of the cable open, and the edge comes back to the near end after a round trip. (a) Explain why the series resistor of \qty{50}{\ohm} is needed for a clean echo. (b) For \qty{50}{m} of RG-58, how many counts does the round trip take? (c) Design the program and the steps of the lab with the echo, and say which errors it removes and which it adds.
+:::

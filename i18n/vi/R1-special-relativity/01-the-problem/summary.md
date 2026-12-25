@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/01-the-problem/summary.md
-source_hash: "e80a86ca"
+source_hash: "9c6689d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,11 @@ reviewed_by: ""
 - Âm thanh đi với tốc độ \qty{343}{m/s} so với không khí, và gió \qty{10}{m/s} kéo dài tiếng vọng trên quãng \qty{1}{km} từ \qty{5.831}{s} lên \qty{5.836}{s}, một phần bằng $(10/343)^2$. Các nhà vật lí thế kỉ mười chín cũng cho ánh sáng một môi trường, là ête, đứng yên trong một hệ quy chiếu. Khi đó ánh sáng đèn pha của ô tô chạy \qty{30}{m/s} sẽ nhanh thêm một phần $10^7$.
 - Trái Đất chuyển động quanh Mặt Trời với tốc độ \qty{29.8}{km/s}, nên phòng thí nghiệm nằm trong gió ête với $\beta = v/c = 10^{-4}$. Ánh sáng đi quãng $L$ rồi quay về mất $t_\parallel = (2L/c)/(1 - \beta^2)$ dọc theo gió và $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$ vuông góc với gió, như thuyền trên sông mất \qty{133.3}{s} và \qty{115.5}{s} cho quãng \qty{100}{m} đi và về. Trên chuyến đi và về, các hiệu ứng bậc nhất triệt tiêu nhau, và hiệu là $(L/c)\beta^2$.
 - Với các nhánh dài \qty{11}{m} của Michelson và Morley, hiệu là \qty{3.67e-16}{s}, bằng một phần năm chu kì của ánh sáng \qty{550}{nm}. Chỉ giao thoa mới thấy được nó: xoay $90^\circ$ phải làm các vân dịch đi 0,40.
+
+- Tháng 7 năm 1887, Michelson và Morley xoay một giao thoa kế có nhánh dài \qty{11}{m} trên khối đá nổi trên thủy ngân. Ête lẽ ra phải làm các vân dao động hai lần mỗi vòng, $N = (L\beta^2/\lambda)\cos 2\varphi$, với biên độ 0,20 vân. Sau khi trừ độ trôi, các số đọc cho 0,008 vân buổi trưa và 0,012 vân buổi tối, với độ tản mát 0,018 vân.
+- Dao động nhỏ hơn khoảng 0,02 vân, một phần mười của dự đoán. Biên độ tỉ lệ với $v^2$, nên tốc độ qua ête nhỏ hơn $\qty{29.8}{km/s} \times \sqrt{0{,}1} = \qty{9.4}{km/s}$. Quỹ đạo làm vận tốc của Trái Đất đổi \qty{59.6}{km/s} trong nửa năm, nên không mùa nào che giấu được gió. Ngày nay các hốc quang học quay không thấy khác biệt nào giữa dọc và ngang tới mức một phần $10^{18}$.
+- Ba lối thoát giữ lại ête. Ête bị Trái Đất kéo theo thất bại trước quang sai của ánh sao, một độ nghiêng $\tan\alpha = v/c$, tức 20,5 giây cung. Ánh sáng giữ tốc độ của nguồn thất bại trước quỹ đạo đều đặn của các sao đôi và trước các pion nhanh. Sự co $L\sqrt{1 - \beta^2}$ của FitzGerald và Lorentz giải thích các nhánh bằng nhau. Nhưng Kennedy và Thorndike thấy rằng các nhánh không bằng nhau cần thêm đồng hồ chạy chậm. Năm 1905 Einstein bỏ ête và coi thất bại ấy là một định luật.
+- Tín hiệu trong dây cáp đi với tốc độ $c/\sqrt{\kappa}$, hai phần ba $c$ trong dây cáp có polyethylene, $\kappa = 2{,}25$. Một bo Pico đếm độ trễ của \qty{49}{m} dây cáp theo bước \qty{8}{ns}. Sườn xung bắt đầu ở thời điểm ngẫu nhiên giúp trung bình của \num{10000} lần chạy giữ được phần lẻ của một lần đếm. Tín hiệu chậm hơn $c$ trong vật chất không vi phạm thuyết tương đối.
 
 ## Kí hiệu
 
@@ -32,3 +37,10 @@ reviewed_by: ""
 | $t_\parallel$ | thời gian đi và về của ánh sáng dọc theo gió ête | @sec:gal-ether-wind |
 | $t_\perp$ | thời gian đi và về của ánh sáng vuông góc với gió ête | @sec:gal-ether-wind |
 | $\lambda$ | bước sóng | @sec:gal-ether-wind |
+| $\varphi$ | góc giữa một nhánh và gió ête | @sec:gal-michelson-morley |
+| $N$ | độ dịch của các vân, tính bằng vân | @sec:gal-michelson-morley |
+| $A$ | biên độ dao động của các vân | @sec:gal-michelson-morley |
+| $\alpha$ | góc quang sai | @sec:gal-ways-out |
+| $D$ | khoảng cách tới một ngôi sao | @sec:gal-ways-out |
+| $L_\parallel$ | chiều dài của một nhánh dọc theo chuyển động của nó, đã co | @sec:gal-ways-out |
+| $\kappa$ | hằng số điện môi của nhựa trong dây cáp | @sec:gal-cable-lab |

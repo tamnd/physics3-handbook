@@ -1,0 +1,4 @@
+# The labels of figs/R1/r1-01-lab-counts.py in Vietnamese.
+'count': 'số đếm'
+'runs': 'số lần chạy'
+'A bar chart of the number of runs against the count of the board, from 29 to 32. There are no runs at 29 or 32, 3800 runs at 30 counts and 6200 at 31 counts. A dashed vertical line at 30.62 counts, between the two bars and closer to 31, marks the mean, 245.0 nanoseconds.': 'Biểu đồ cột của số lần chạy theo số đếm của bo mạch, từ 29 tới 32. Không có lần chạy nào ở 29 hay 32; có 3800 lần chạy ở 30 lần đếm và 6200 lần ở 31 lần đếm. Một đường đứng nét đứt tại 30,62 lần đếm, giữa hai cột và gần cột 31 hơn, đánh dấu giá trị trung bình, 245,0 nanô giây.'

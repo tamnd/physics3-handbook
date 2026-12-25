@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-01-lab-speed.py in Vietnamese.
+'air': 'không khí'
+'foam': 'xốp'
+'PTFE': 'PTFE'
+'RG-58, lab': 'RG-58, thực hành'
+'A graph of the velocity factor u over c, from 0.5 to 1, against the dielectric constant kappa, from 1 to 2.6. A curve falls from 1 at kappa equal to 1 as one over the square root of kappa. Open circles on it mark air at 1, a foam of polyethylene near 1.5 and PTFE at 2.1. A filled square on the curve at kappa equal to 2.25 and 0.667 marks the result of the lab for RG-58.': 'Đồ thị hệ số vận tốc u chia c, từ 0,5 tới 1, theo hằng số điện môi kappa, từ 1 tới 2,6. Một đường cong đi xuống từ 1 ở kappa bằng 1, theo một chia căn bậc hai của kappa. Các vòng tròn rỗng trên đường cong đánh dấu không khí ở 1, polyethylene xốp gần 1,5 và PTFE ở 2,1. Một hình vuông đặc trên đường cong, ở kappa bằng 2,25 và 0,667, đánh dấu kết quả của bài thực hành cho RG-58.'

@@ -1,0 +1,4 @@
+# The labels of figs/R1/r1-01-exr-counts.py in Vietnamese.
+'count': 'số đếm'
+'runs': 'số lần chạy'
+'A bar chart of the number of runs against the count of the board, from 24 to 27. There are no runs at 24 or 27, 4000 runs at 25 counts and 6000 at 26 counts.': 'Biểu đồ cột của số lần chạy theo số đếm của bo mạch, từ 24 tới 27. Không có lần chạy nào ở 24 hay 27; có 4000 lần chạy ở 25 lần đếm và 6000 lần ở 26 lần đếm.'

@@ -175,6 +175,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the number of coins, of molecules or of oscillators'
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the shift of the fringes, in fringes'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -3233,6 +3236,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the angle at the top of a prism
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the amplitude of the swing of the fringes'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -3276,6 +3282,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the angle by which a groove winds around the drum'
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the angle between an arm and the ether wind'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -3587,6 +3596,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'the decay constant of the evanescent wave'
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the dielectric constant of the plastic of a cable'
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -5256,6 +5268,9 @@ symbols:
       # E3 chapter 7, Interference
       - scope: E3/07-optical-interference
         meaning: 'the angle of a wedge'
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the angle of aberration'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -7305,6 +7320,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the angle through which a ray turns in a drop
+      # R1 Special Relativity, chapter 1
+      - scope: R1/01-the-problem
+        meaning: 'the distance to a star'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -9287,6 +9305,10 @@ symbols:
   - latex: 't_\perp'
     macro: 't_\perp'
     meaning: 'the time of a round trip of light across the ether wind'
+    volume: R1
+  - latex: 'L_\parallel'
+    macro: 'L_\parallel'
+    meaning: 'the length of an arm along its motion, contracted'
     volume: R1
   # R1 Special Relativity, chapter 2
   - latex: 't_3'

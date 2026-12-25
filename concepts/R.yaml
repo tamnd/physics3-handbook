@@ -23,6 +23,18 @@
     vi: gió ête
   home: R1/01-the-problem/04-gal-ether-wind
   prerequisites: [ether, relative-velocity]
+- id: michelson-morley-experiment
+  term:
+    en: Michelson-Morley experiment
+    vi: thí nghiệm Michelson-Morley
+  home: R1/01-the-problem/05-gal-michelson-morley
+  prerequisites: [ether-wind, michelson-interferometer, interference]
+- id: aberration-of-starlight
+  term:
+    en: aberration of starlight
+    vi: quang sai của ánh sao
+  home: R1/01-the-problem/06-gal-ways-out
+  prerequisites: [ether, relative-velocity]
 - id: postulates-of-special-relativity
   term:
     en: postulates of special relativity

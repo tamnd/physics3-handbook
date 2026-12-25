@@ -40,6 +40,26 @@ title: Solutions
 4. A turn moves the fringes by $2L\beta^2/\lambda = 2 \times 1.2 \times 10^{-8}/(550 \times 10^{-9}) = 0.044$ fringe, ten times less than in 1887.
 :::
 
+::: answer chk:gal-michelson-morley
+1. The lag goes as $\cos 2\varphi$. A turn of $90^\circ$ swaps the two arms and reverses the lag, and a turn of $180^\circ$ brings each arm back along the wind. So the pattern repeats every half turn, twice in each turn.
+2. The creep runs one way through the whole turn, and a straight line removes it. A swing twice in each turn goes up and down again and survives the line. The two have different shapes, so a fit can tell them apart.
+3. $A = \qty{1.2}{m} \times 10^{-8}/\qty{550e-9}{m} = 0.022$ fringe, a tenth of the swing of 1887.
+4. $v < \qty{29.8}{km/s} \times \sqrt{0.005/0.20} = \qty{4.7}{km/s}$.
+:::
+
+::: answer chk:gal-ways-out
+1. If the ether near the ground moves with the Earth, it is at rest relative to the apparatus. There is no wind, and the two arms tie at every angle.
+2. It does not move with the Earth. The tilt needs the telescope to move through the light as it runs down the tube. An ether dragged along would carry the light with the telescope.
+3. By @eq:gal-double-star, $2 \times \qty{100}{yr} \times 2 \times 10^{-4} = \qty{0.04}{yr}$, about 15 days.
+4. The contraction makes the two round trips equal only when the arms are equal. With unequal arms the difference of the round trips still depends on the speed through the ether. It should change as the speed changes over the day and the year, and Kennedy and Thorndike saw no change. Slow clocks were needed as well.
+:::
+
+::: answer chk:gal-cable-lab
+1. The pin, the synchronisers and the leads add delays that are hard to know. They are the same for both cables, so they cancel in the difference, and the zero of step 6 removes what is left.
+2. A quarter of them, since the fraction 0.25 of a count is the chance of reading 31.
+3. $\qty{50}{m}/(0.80c) = \qty{208}{ns}$, and $\kappa = 1/0.80^2 = 1.56$.
+:::
+
 ## Exercises
 
 ::: answer exr:gal-predict-check
@@ -136,4 +156,84 @@ Use $(2L_1/c)(1 + \beta^2)$ for the arm along the wind and $(2L_2/c)(1 + \beta^2
 
 ::: solution exr:gal-beta-series
 (a) For $\beta = 0.1$: $1/0.99 - 1/\sqrt{0.99} = 1.0101010 - 1.0050378 = 0.0050632$, against $\beta^2/2 = 0.0050000$, larger by 1.3 %. For $\beta = 10^{-4}$: the difference is $5.0000 \times 10^{-9}$, equal to $\beta^2/2$ to better than one part in $10^7$. (b) The two numbers are $1.00000001$ and $1.000000005$. A calculator that keeps ten digits holds them only roughly, and their difference keeps one or two digits or none. Use the series instead. (c) $1/(1 - x) = 1 + x + x^2 + \ldots$ and $1/\sqrt{1 - x} = 1 + x/2 + 3x^2/8 + \ldots$, so the difference is $x/2 + 5x^2/8 + \ldots$ With $x = \beta^2$ the second term is $\tfrac58 \beta^4$. For $\beta = 0.1$ the two terms give $0.0050000 + 0.0000625 = 0.0050625$, close to the exact $0.0050632$.
+:::
+
+::: answer exr:gal-swing-sodium
+(a) 0.187 fringe. (b) 9.3 divisions. (c) The amplitude goes as $1/\lambda$, and yellow light of either kind gives nearly the same value.
+:::
+
+::: solution exr:gal-swing-sodium
+(a) By @eq:gal-swing, $A = \qty{11}{m} \times 10^{-8}/\qty{589e-9}{m} = 0.187$ fringe. (b) Each division is 0.02 fringe, so $0.187/0.02 = 9.3$ divisions, easy to read. (c) Light of \qty{550}{nm} gives 0.200 fringe, 7 % more. The test needs only a swing of a size near 0.2 fringe, and both lights give one.
+:::
+
+::: answer exr:gal-seasons
+(a) \qty{49.8}{km/s} and \qty{9.8}{km/s}. (b) 0.55 fringe and 0.021 fringe. (c) Only if July fell near the smallest speed. Even then the swing would sit at the edge of the bound of 1887.
+:::
+
+::: solution exr:gal-seasons
+(a) At A the two velocities add, $20 + 29.8 = \qty{49.8}{km/s}$. At B they subtract, $29.8 - 20 = \qty{9.8}{km/s}$. (b) $\beta = 1.66 \times 10^{-4}$ gives $A = \qty{11}{m} \times (1.66 \times 10^{-4})^2/\qty{550e-9}{m} = 0.55$ fringe. $\beta = 3.27 \times 10^{-5}$ gives 0.021 fringe. (c) If July fell near B, the swing would be close to 0.02 fringe, at the edge of what the readings could see. Readings every three months would catch the Earth near A as well, where the swing is 0.55 fringe. Michelson and Morley planned them for this reason, and later turnings in other seasons found nothing either.
+:::
+
+::: answer exr:gal-mm-data
+(b) About 0.010 fringe. (c) A twentieth of the expected 0.20 fringe, and less than the scatter of about 0.023 fringe.
+:::
+
+::: solution exr:gal-mm-data
+(a) The readings of 8 July at noon run from 44.7 to 13.7 divisions, a creep of $-31.0$ divisions over the turn, or $-0.62$ fringe. Take away the line through the first and the last reading, and multiply by 0.02. The values left run from $-0.035$ to $0.053$ fringe. (b) For 16 marks evenly spaced, the fit gives $p = \tfrac{2}{16}\sum N_k\cos 2\varphi_k = 0.0104$ and $q = \tfrac{2}{16}\sum N_k\sin 2\varphi_k = -0.0011$ fringe. The amplitude is $\sqrt{p^2 + q^2} = 0.010$ fringe. (c) The fit leaves a scatter of 0.023 fringe about the curve, larger than the amplitude. One set cannot show a swing this small, and the means of three sets in @sec:gal-michelson-morley do better. A swing of 0.20 fringe would stand far out of the scatter, and it is not there.
+:::
+
+::: answer exr:gal-rain
+(a) $32.0^\circ$. (b) \qty{9.43}{m/s}. (c) The speed of light $c$ plays the part of \qty{8.0}{m/s}, and the speed of the Earth $v$ the part of \qty{5.0}{m/s}.
+:::
+
+::: solution exr:gal-rain
+(a) Relative to the cyclist the rain has \qty{8.0}{m/s} down and \qty{5.0}{m/s} backward. So $\tan\alpha = 5.0/8.0 = 0.625$ and $\alpha = 32.0^\circ$. (b) The speed is $\sqrt{8.0^2 + 5.0^2} = \qty{9.43}{m/s}$. (c) In @eq:gal-aberration light falls at $c$ and the telescope moves at $v$, so $\tan\alpha = v/c$, as here $\tan\alpha = 5.0/8.0$.
+:::
+
+::: answer exr:gal-double-fold
+(c) About 44 light years. (d) The rule of Ritz is wrong.
+:::
+
+::: hint exr:gal-double-fold
+(a) Divide $D$ by the speed, and use $1/(1 + x) \approx 1 - x$. (b) Differentiate the arrival time with respect to $t$; the images come out of order where the derivative is negative. Its smallest value is $1 - (D/c)\beta\,2\pi/P$. (c) $P/(2\pi\beta)$ is $10/(2\pi \times 10^{-4})$ days, or about \num{15900} days. (d) Stars at hundreds of light years show clean orbits that obey Kepler's laws.
+:::
+
+::: answer exr:gal-contraction-earth
+About \qty{6.3}{cm}. Every ruler on the Earth would shrink by the same fraction.
+:::
+
+::: solution exr:gal-contraction-earth
+For a small $\beta$, $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$. So the diameter shrinks by $\qty{12742}{km} \times \beta^2/2$, with $\beta = 0.994 \times 10^{-4}$, which is $\qty{1.2742e7}{m} \times 4.94 \times 10^{-9} = \qty{6.3}{cm}$. A ruler laid along the motion would shrink by the same fraction, and so would read the same length. The contraction was meant to be invisible to every measurement that moves with the Earth.
+:::
+
+::: answer exr:gal-kennedy
+(b) About 0.0039 fringe.
+:::
+
+::: solution exr:gal-kennedy
+(a) With the contraction both round trips take $(2L/c)/\sqrt{1 - \beta^2}$ for an arm of length $L$, along the wind or across it (@sec:gal-ways-out). The difference is $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$, whatever the angle. In wavelengths it is $(2(L_1 - L_2)/\lambda)(1 + \beta^2/2)$, and a change from $\beta_B$ to $\beta_A$ moves the fringes by $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) $\beta_A^2 = (40/299\,792)^2 = 1.78 \times 10^{-8}$ and $\beta_B^2 = 4.45 \times 10^{-9}$, a change of $1.34 \times 10^{-8}$. With $(L_1 - L_2)/\lambda = \qty{0.16}{m}/\qty{546.1e-9}{m} = 2.93 \times 10^5$, the shift is 0.0039 fringe.
+:::
+
+::: answer exr:gal-lab-unknown
+(a) 25.6 counts, \qty{204.8}{ns}. (b) About \qty{41.5}{m}. (c) About \qty{8}{mm}.
+:::
+
+::: solution exr:gal-lab-unknown
+(a) The mean is $0.4 \times 25 + 0.6 \times 26 = 25.6$ counts, and $25.6 \times \qty{8}{ns} = \qty{204.8}{ns}$. (b) The signal moves at $0.66c = \qty{1.98e8}{m/s}$, so the extra length is $\qty{1.98e8}{m/s} \times \qty{204.8}{ns} = \qty{40.5}{m}$. With the \qty{1}{m} of the short cable the unknown cable is \qty{41.5}{m}. (c) The mean of \num{10000} runs has the error $0.5/\sqrt{10000} = 0.005$ count, or \qty{0.04}{ns}. At \qty{1.98e8}{m/s} that is \qty{8}{mm}. The velocity factor, known to perhaps one percent, limits the length far more.
+:::
+
+::: answer exr:gal-dither
+(b) The mean is $n + f$. (c) $\sqrt{f(1 - f)}$ counts. (d) A locked edge starts at the same place in every run, so every run gives the same whole number.
+:::
+
+::: solution exr:gal-dither
+(a) Let the edge start at the fraction $s$ of a count, spread evenly over 0 to 1. The arrival is at $s + n + f$. The board counts the whole steps that the interval crosses: $n + 1$ when $s + f \ge 1$, which has the probability $f$, and $n$ otherwise. (b) The mean is $(n + 1)f + n(1 - f) = n + f$. (c) The reading is $n$ plus a variable that is 1 with the probability $f$ and 0 otherwise. Its variance is $f - f^2$, so the scatter is $\sqrt{f(1 - f)}$, at most 0.5 count for $f = 0.5$. (d) An edge locked to the crystal has the same $s$ in every run. Then every run gives the same reading, $n$ or $n + 1$, and the mean keeps no fraction.
+:::
+
+::: answer exr:gal-echo
+(b) About 62.5 counts. (c) The echo needs one input and no second cable. Its delay is twice as long, but the delay of the pin and the synchroniser no longer cancel.
+:::
+
+::: hint exr:gal-echo
+(a) At the open far end the edge reflects with the same sign. Back at the near end, the resistor of \qty{50}{\ohm} matches the cable and absorbs it, so that it does not reflect again. (b) The round trip is \qty{100}{m} at \qty{2.00e8}{m/s}. (c) Time from the moment the pin rises to the moment the echo arrives on a second pin. A run with no cable gives the zero. Think about the pin that sees both the outgoing edge and the echo.
 :::
