@@ -41,6 +41,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - A1 chapters 8 and 11 (vi): the terms of chapter 10 (vùng phình, nhánh xoắn ốc, độ tắt sáng, độ dư màu) in the text and the figure labels of chapter 11, part 1, and "độ tắt sáng" in the summary of chapter 8.
 - R1 chapter 1 (en, vi): the notes and the sources cite einstein1905d, the paper of 1905 on the electrodynamics of moving bodies, for the two postulates, in place of einstein1905a.
+- T1 Thermal Physics, chapters 5 to 14 (en, vi) (Part of #101), after a reading of both languages from the first page to the last solution. No wrong physics statement was found. One number did not agree with its own chapter and is mended: the lab with the fridge now compares with a box at 4 °C and a kitchen at 20 °C, as its readings do. The answer about the tongue on the pole now covers all three parts, one pointer names its chapter, and some sentences and Vietnamese terms are made the same from chapter to chapter.
 
 ## [0.1.23] - 2026-12-24
 

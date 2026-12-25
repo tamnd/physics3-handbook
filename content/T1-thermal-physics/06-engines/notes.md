@@ -18,7 +18,7 @@ Robert Stirling patented his engine of hot air in 1816 [@walker1980]. It had a m
 
 ## Where it goes
 
-Chapter 7 states the second law in the forms of Kelvin and of Clausius, and shows that they say the same thing. It then derives Carnot's theorem, that no engine between two reservoirs beats the Carnot cycle. It also uses the ratio $Q_\mathrm{c}/Q_\mathrm{h}$ of a Carnot engine to define a scale of temperature that needs no gas. That scale turns out equal to the scale of Chapter 1. Chapter 8 defines the entropy. On a diagram of temperature against entropy, the Carnot cycle becomes a rectangle and its efficiency can be read off by eye. A later chapter runs the cycles of this chapter backward, as a fridge and as a heat pump. Chapter 5 gives the rates at which heat flows into and out of an engine, the rates that the argument of Curzon and Ahlborn needs.
+Chapter 7 states the second law in the forms of Kelvin and of Clausius, and shows that they say the same thing. It then derives Carnot's theorem, that no engine between two reservoirs beats the Carnot cycle. It also uses the ratio $Q_\mathrm{c}/Q_\mathrm{h}$ of a Carnot engine to define a scale of temperature that needs no gas. That scale turns out equal to the scale of Chapter 1. Chapter 8 defines the entropy. On a diagram of temperature against entropy, the Carnot cycle becomes a rectangle and its efficiency can be read off by eye. Chapter 9 runs the cycles of this chapter backward, as a fridge and as a heat pump. Chapter 5 gives the rates at which heat flows into and out of an engine, the rates that the argument of Curzon and Ahlborn needs.
 
 ## Other books
 
