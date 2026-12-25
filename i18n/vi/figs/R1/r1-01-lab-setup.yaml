@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-01-lab-setup.py in Vietnamese.
+'Raspberry Pi Pico': 'Raspberry Pi Pico'
+'GP21': 'GP21'
+'GP16': 'GP16'
+'GP17': 'GP17'
+'A plan of the lab. A board labelled Raspberry Pi Pico has three pins: GP21 on its right side, GP16 on its top and GP17 on its bottom. From GP21 a wire splits into two. The upper branch goes through a resistor of 50 ohms into a short cable of 1 metre that loops back over the board to GP16. The lower branch goes through a second resistor of 50 ohms into a long cable of 50 metres, drawn as a coil, that loops back under the board to GP17.': 'Sơ đồ bài thực hành. Một bo mạch ghi Raspberry Pi Pico có ba chân: GP21 ở cạnh phải, GP16 ở cạnh trên và GP17 ở cạnh dưới. Từ GP21, một dây tách làm hai. Nhánh trên đi qua một điện trở 50 ôm vào một dây cáp ngắn dài 1 mét, vòng ngược qua phía trên bo mạch về GP16. Nhánh dưới đi qua một điện trở 50 ôm thứ hai vào một dây cáp dài 50 mét, vẽ thành cuộn, vòng ngược qua phía dưới bo mạch về GP17.'

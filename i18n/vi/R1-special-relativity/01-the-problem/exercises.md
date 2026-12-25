@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/01-the-problem/exercises.md
-source_hash: "821baaae"
+source_hash: "da1396ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,4 +68,62 @@ Giao thoa kế có hai nhánh không bằng nhau, cho @exr:gal-unequal-arms. Nh�
 
 ::: exercise exr:gal-beta-series {level=2 kind=computation}
 (a) Hãy tìm hiệu chính xác $1/(1 - \beta^2) - 1/\sqrt{1 - \beta^2}$ với $\beta = 0{,}1$ và với $\beta = 10^{-4}$, và so sánh mỗi giá trị với $\beta^2/2$. (b) Máy tính của bạn có thể cho kết quả bằng không với $\beta = 10^{-4}$. Vì sao? (c) Hãy chứng tỏ rằng số hạng tiếp theo của chuỗi là $\tfrac58 \beta^4$, và kiểm tra nó với kết quả cho $\beta = 0{,}1$.
+:::
+
+## Câu trả lời năm 1887
+
+::: exercise exr:gal-swing-sodium {level=1 kind=computation}
+Michelson và Morley tìm thấy các vân của họ lần đầu với ánh sáng vàng của natri, bước sóng \qty{589}{nm}. (a) Hãy tìm biên độ dao động của @eq:gal-swing cho các nhánh dài \qty{11}{m} ở $\beta = 10^{-4}$. (b) Con vít của kính ngắm đọc được tới một phần năm mươi của một vân. Biên độ ứng với bao nhiêu vạch của con vít? (c) Vì sao việc chọn ánh sáng hầu như không thay đổi phép thử?
+:::
+
+::: exercise exr:gal-seasons {level=2 kind=estimation}
+Giả sử Mặt Trời chuyển động qua ête với tốc độ \qty{20}{km/s}, trong mặt phẳng quỹ đạo của Trái Đất (@fig:gal-exr-seasons). (a) Hãy tìm tốc độ lớn nhất và nhỏ nhất của Trái Đất qua ête trong năm. (b) Hãy tìm biên độ dao động của @eq:gal-swing ở mỗi tốc độ, cho các nhánh dài \qty{11}{m} và ánh sáng \qty{550}{nm}. (c) Michelson và Morley chỉ xoay khối đá vào tháng 7. Ête có thể trốn khỏi họ nhờ sự tình cờ này không? Các số đọc ba tháng một lần sẽ thêm được gì?
+:::
+
+::: figure fig:gal-exr-seasons {fig=r1-01-exr-seasons width=0.8}
+Quỹ đạo của Trái Đất nhìn từ trên xuống, cho @exr:gal-seasons, không theo tỉ lệ. Mặt Trời chuyển động qua ête với tốc độ \qty{20}{km/s} sang phải. Trái Đất chuyển động quanh Mặt Trời với tốc độ \qty{29.8}{km/s}. Ở A vận tốc quỹ đạo của nó cùng chiều chuyển động của Mặt Trời, và nửa năm sau, ở B, thì ngược chiều.
+:::
+
+::: exercise exr:gal-mm-data {level=2 kind=data}
+Bộ dữ liệu `data/E3/michelson-morley-1887` chứa sáu loạt số đọc năm 1887, tính bằng vạch của con vít ở 17 dấu của một vòng xoay. (a) Lấy loạt buổi trưa ngày 8 tháng 7. Loại bỏ độ trôi thẳng bằng một đường thẳng qua số đọc đầu và số đọc cuối. Rồi đổi ra vân, 0,02 vân cho mỗi vạch. (b) Khớp $p\cos 2\varphi + q\sin 2\varphi$ với 16 giá trị còn lại, bằng bình phương tối thiểu hoặc bằng một bảng tính, và tìm biên độ $\sqrt{p^2 + q^2}$. (c) So sánh nó với 0,20 vân của @eq:gal-swing ở $\beta = 10^{-4}$, và với độ tản mát của các số đọc quanh đường khớp của bạn.
+:::
+
+## Những lối thoát
+
+::: exercise exr:gal-rain {level=1 kind=computation}
+Mưa rơi thẳng đứng với tốc độ \qty{8.0}{m/s}, và một người đi xe đạp với tốc độ \qty{5.0}{m/s} (@fig:gal-exr-rain). (a) Mưa đến với người đi xe dưới góc bao nhiêu so với phương thẳng đứng? (b) Các giọt mưa đập vào chị với tốc độ bao nhiêu? (c) Đại lượng nào của @eq:gal-aberration đóng vai \qty{8.0}{m/s}, và đại lượng nào đóng vai \qty{5.0}{m/s}?
+:::
+
+::: figure fig:gal-exr-rain {fig=r1-01-exr-rain width=0.8}
+Mưa rơi thẳng đứng với tốc độ \qty{8.0}{m/s} lên một người đi xe đạp sang phải với tốc độ \qty{5.0}{m/s}, cho @exr:gal-rain. So với người đi xe, mưa đến xiên từ phía trước, dưới góc $\alpha$ so với phương thẳng đứng.
+:::
+
+::: exercise exr:gal-double-fold {level=3 kind=derivation}
+Một ngôi sao chuyển động trên một đường tròn với tốc độ $\beta c$ và chu kì $P$. Vận tốc của nó về phía chúng ta là $\beta c\cos(2\pi t/P)$. Theo quy tắc của Ritz, ánh sáng của nó đi về phía chúng ta với tốc độ $c(1 + \beta\cos(2\pi t/P))$ trên quãng đường $D$. (a) Hãy chứng tỏ rằng, tới bậc nhất của $\beta$, ánh sáng phát ra ở thời điểm $t$ tới nơi ở $t + D/c - (D/c)\beta\cos(2\pi t/P)$. (b) Các ảnh tới sai thứ tự khi thời điểm tới giảm trong lúc $t$ tăng. Hãy chứng tỏ rằng điều này xảy ra khi $(D/c)\beta > P/(2\pi)$. (c) Một ngôi sao có $\beta = 10^{-4}$ và $P = \qty{10}{days}$. Hãy tìm khoảng cách, tính bằng năm ánh sáng, mà xa hơn nó các quỹ đạo của sao bị xáo trộn. (d) Nhiều ngôi sao như vậy ở xa hơn thế nhiều. Quỹ đạo của chúng nói gì về quy tắc của Ritz?
+:::
+
+::: exercise exr:gal-contraction-earth {level=1 kind=computation}
+Theo sự co của FitzGerald và Lorentz, đường kính \qty{12742}{km} của Trái Đất sẽ co bao nhiêu dọc theo chuyển động với tốc độ \qty{29.8}{km/s}? Vì sao không ai trên Trái Đất đo được điều đó?
+:::
+
+::: exercise exr:gal-kennedy {level=2 kind=computation}
+Trong dụng cụ của Kennedy và Thorndike, hai nhánh chênh nhau $L_1 - L_2 = \qty{16}{cm}$, và ánh sáng của thủy ngân có bước sóng \qty{546.1}{nm}. (a) Lấy sự co nhưng không có đồng hồ chạy chậm. Từ @eq:gal-t-perp, hãy chứng tỏ rằng hiệu của hai chuyến đi về là $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Hãy chứng tỏ rằng một thay đổi của $\beta$ làm các vân dịch đi khoảng $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) Hãy tìm độ dịch ấy nếu tốc độ của Trái Đất qua ête thay đổi từ \qty{20}{km/s} tới \qty{40}{km/s} trong nửa năm.
+:::
+
+## Bài thực hành với dây cáp
+
+::: exercise exr:gal-lab-unknown {level=2 kind=data}
+Bài thực hành của @sec:gal-cable-lab được chạy với một dây cáp chưa biết, hệ số vận tốc 0,66, thay cho dây dài. @fig:gal-exr-counts cho thấy số đếm của \num{10000} sườn xung, sau khi trừ điểm không. (a) Hãy tìm số đếm trung bình và độ trễ. (b) Hãy tìm chiều dài của dây cáp chưa biết, với dây ngắn \qty{1}{m} ở đầu vào kia. (c) Số đếm gây ra sai số bao nhiêu cho chiều dài, nếu độ tản mát của từng lần chạy là nửa lần đếm?
+:::
+
+::: figure fig:gal-exr-counts {fig=r1-01-exr-counts width=0.8}
+Số đọc mô phỏng, không phải phép đo, cho @exr:gal-lab-unknown. Số đếm của \num{10000} sườn xung theo bước \qty{8}{ns}, sau khi trừ điểm không. Có 25 lần đếm trong 4000 lần chạy và 26 lần đếm trong 6000 lần chạy.
+:::
+
+::: exercise exr:gal-dither {level=2 kind=derivation}
+Một độ trễ là $n + f$ lần đếm, với $n$ là số nguyên và $0 \le f < 1$. Sườn xung bắt đầu ở một chỗ ngẫu nhiên bên trong một lần đếm, phân bố đều. (a) Hãy chứng tỏ rằng bo mạch đọc $n + 1$ lần đếm với xác suất $f$ và $n$ lần đếm với xác suất $1 - f$. (b) Hãy chứng tỏ rằng số đọc trung bình là $n + f$, đúng bằng độ trễ thật. (c) Hãy chứng tỏ rằng độ tản mát của từng số đọc là $\sqrt{f(1 - f)}$ lần đếm, lớn nhất khi $f = 0{,}5$. (d) Vì sao một sườn xung khóa theo tinh thể thạch anh của bo mạch không giúp được như vậy?
+:::
+
+::: exercise exr:gal-echo {level=3 kind=context}
+Bài thực hành dùng hai dây cáp. Với một dây cáp và một chân, bo mạch có thể đo thời gian của một tiếng vọng thay vào đó. Để hở đầu xa của dây cáp, và sườn xung quay về đầu gần sau một chuyến đi về. (a) Hãy giải thích vì sao cần điện trở nối tiếp \qty{50}{\ohm} để có một tiếng vọng sạch. (b) Với \qty{50}{m} dây RG-58, chuyến đi về mất bao nhiêu lần đếm? (c) Hãy thiết kế chương trình và các bước của bài thực hành với tiếng vọng. Hãy nói nó loại bỏ những sai số nào và thêm những sai số nào.
 :::

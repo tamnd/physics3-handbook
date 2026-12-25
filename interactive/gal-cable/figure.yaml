@@ -1,0 +1,65 @@
+# R1, chapter 1, fig:gal-lab-speed and lab:gal-cable. The board sends one edge into a short cable of 1 m and a long
+# cable of length L, and counts in steps of 8 ns between the two arrivals. The signal moves at f c, where f is the
+# velocity factor, 1/sqrt(kappa) by eq:gal-cable-speed. The delay of the extra L - 1 metres is (L - 1)/(f c), and
+# the edges fall at random places inside a count, so a delay of n counts reads floor(n) + 1 in the fraction
+# n - floor(n) of the runs. The start values, 50 m and 0.667, are those of ex:gal-cable-delay and ex:gal-lab-speed:
+# 245.0 ns, 30.63 counts and kappa = 2.25.
+inputs:
+  - key: L
+    label:
+      en: "Length of the long cable, <var>L</var> (m)"
+      vi: "Chiều dài dây cáp dài, <var>L</var> (m)"
+    min: 2
+    max: 100
+    step: 1
+    start: 50
+  - key: f
+    label:
+      en: "Velocity factor, <var>u</var>/<var>c</var>"
+      vi: "Hệ số vận tốc, <var>u</var>/<var>c</var>"
+    min: 0.5
+    max: 1
+    step: 0.001
+    start: 0.667
+readout:
+  - key: t
+    label:
+      en: "Delay, <var>t</var>"
+      vi: "Độ trễ, <var>t</var>"
+    unit: "ns"
+    digits: 1
+  - key: n
+    label:
+      en: "Counts of 8 ns"
+      vi: "Số lần đếm 8 ns"
+    unit: ""
+    digits: 2
+  - key: kappa
+    label:
+      en: "Dielectric constant, <var>κ</var>"
+      vi: "Hằng số điện môi, <var>κ</var>"
+    unit: ""
+    digits: 2
+say:
+  cable:
+    en: "The extra {dl} m take {t} ns, or {n} counts of 8 ns. The board reads {lo} in about {plo} percent of the runs and {hi} in the rest, and the mean of many runs gives back {n}."
+    vi: "Phần dài thêm {dl} m mất {t} ns, tức {n} lần đếm 8 ns. Bo mạch đọc được {lo} trong khoảng {plo} phần trăm số lần chạy và {hi} trong các lần còn lại; trung bình của nhiều lần chạy cho lại {n}."
+  light:
+    en: "A velocity factor of 1 is light in empty space: the extra {dl} m take {t} ns, or {n} counts. Every real cable is slower, since its plastic has a dielectric constant above 1."
+    vi: "Hệ số vận tốc bằng 1 là ánh sáng trong chân không: phần dài thêm {dl} m mất {t} ns, tức {n} lần đếm. Mọi dây cáp thật đều chậm hơn, vì nhựa của nó có hằng số điện môi lớn hơn 1."
+checks:
+  # the lab, 50 m and 0.667: 49 m in 245.0 ns, 30.63 counts, read as 30 in 37 % of the runs and 31 in 63 %
+  - in: {}
+    out: {t: 245.04708642742804, n: 30.630885803428505, kappa: 2.2477516863757026, lo: 30, plo: 37, say: cable}
+  # the low end of the length: 1 m extra, 5.0 ns, less than one count
+  - in: {L: 2}
+    out: {t: 5.000960947498531, n: 0.6251201184373164, lo: 0, plo: 37, say: cable}
+  # the high end of the length: 99 m extra, 495.1 ns
+  - in: {L: 100}
+    out: {t: 495.0951338023546, n: 61.886891725294326, lo: 61, plo: 11, say: cable}
+  # the low end of the velocity factor, 0.5: kappa = 4
+  - in: {f: 0.5}
+    out: {t: 326.892813294189, n: 40.861601661773626, kappa: 4, lo: 40, plo: 14, say: cable}
+  # the high end, 1: light in empty space, 49 m in 163.4 ns
+  - in: {f: 1}
+    out: {t: 163.4464066470945, n: 20.430800830886813, kappa: 1, lo: 20, plo: 57, say: light}

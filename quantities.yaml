@@ -6790,6 +6790,41 @@
   dim: T
   unit: s
   home: R1/01-the-problem
+- symbol: '\varphi'
+  name: angle between an arm and the ether wind
+  dim: 1
+  unit: rad
+  home: R1/01-the-problem
+- symbol: 'N'
+  name: shift of the fringes in fringes
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+- symbol: 'A'
+  name: amplitude of the swing of the fringes
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+- symbol: '\alpha'
+  name: angle of aberration of a star
+  dim: 1
+  unit: rad
+  home: R1/01-the-problem
+- symbol: 'D'
+  name: distance to a star
+  dim: L
+  unit: m
+  home: R1/01-the-problem
+- symbol: 'L_\parallel'
+  name: contracted length of an arm along its motion
+  dim: L
+  unit: m
+  home: R1/01-the-problem
+- symbol: '\kappa'
+  name: dielectric constant of the plastic of a cable
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
 
 # R1 chapter 2, Einstein's two postulates
 

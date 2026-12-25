@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/01-the-problem/solutions.md
-source_hash: "dd5a6755"
+source_hash: "15991c24"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,26 @@ reviewed_by: ""
 2. $2L/c = \qty{6.67}{ns}$. Khi đó $t_\parallel = 6{,}67/0{,}64 = \qty{10.4}{ns}$ và $t_\perp = 6{,}67/0{,}8 = \qty{8.34}{ns}$.
 3. Chuỗi cho $t_\parallel - t_\perp = (L/c) \times 10^{-4}$, bằng $5{,}0 \times 10^{-5}$ của $2L/c$. Giá trị chính xác là $1/0{,}9999 - 1/\sqrt{0{,}9999} = 5{,}0006 \times 10^{-5}$ của $2L/c$; hai giá trị khớp nhau tới khoảng một phần $10^4$.
 4. Phép xoay làm các vân dịch đi $2L\beta^2/\lambda = 2 \times 1{,}2 \times 10^{-8}/(550 \times 10^{-9}) = 0{,}044$ vân, nhỏ hơn mười lần so với năm 1887.
+:::
+
+::: answer chk:gal-michelson-morley
+1. Độ lệch thay đổi theo $\cos 2\varphi$. Phép xoay $90^\circ$ đổi chỗ hai nhánh và đảo ngược độ lệch, còn phép xoay $180^\circ$ đưa mỗi nhánh về lại dọc theo gió. Vậy hình ảnh lặp lại sau mỗi nửa vòng, hai lần trong mỗi vòng.
+2. Độ trôi đi theo một chiều suốt cả vòng xoay, và một đường thẳng loại bỏ được nó. Dao động hai lần mỗi vòng thì lên rồi xuống lại, nên vẫn còn sau khi trừ đường thẳng. Hai thứ có hình dạng khác nhau, nên một phép khớp phân biệt được chúng.
+3. $A = \qty{1.2}{m} \times 10^{-8}/\qty{550e-9}{m} = 0{,}022$ vân, bằng một phần mười dao động của năm 1887.
+4. $v < \qty{29.8}{km/s} \times \sqrt{0{,}005/0{,}20} = \qty{4.7}{km/s}$.
+:::
+
+::: answer chk:gal-ways-out
+1. Nếu ête gần mặt đất chuyển động cùng Trái Đất, nó đứng yên so với dụng cụ. Không có gió, và hai nhánh cho thời gian bằng nhau ở mọi góc.
+2. Nó không chuyển động cùng Trái Đất. Độ nghiêng đòi hỏi kính thiên văn chuyển động xuyên qua ánh sáng trong lúc ánh sáng chạy dọc ống kính. Một ête bị kéo theo sẽ mang ánh sáng đi cùng kính thiên văn.
+3. Theo @eq:gal-double-star, $2 \times \qty{100}{years} \times 2 \times 10^{-4} = \qty{0.04}{years}$, khoảng 15 ngày.
+4. Sự co chỉ làm hai chuyến đi về bằng nhau khi hai nhánh bằng nhau. Với hai nhánh không bằng nhau, hiệu của hai chuyến đi về vẫn phụ thuộc vào tốc độ qua ête. Hiệu ấy phải thay đổi khi tốc độ thay đổi theo ngày và theo năm, và Kennedy và Thorndike không thấy thay đổi nào. Cần thêm cả các đồng hồ chạy chậm.
+:::
+
+::: answer chk:gal-cable-lab
+1. Chân phát, các bộ đồng bộ và các dây nối thêm vào những độ trễ khó biết. Chúng như nhau cho cả hai dây cáp, nên triệt tiêu trong hiệu, và điểm không của bước 6 loại bỏ phần còn lại.
+2. Một phần tư, vì phần lẻ 0,25 của một lần đếm là xác suất đọc được 31.
+3. $\qty{50}{m}/(0{,}80c) = \qty{208}{ns}$, và $\kappa = 1/0{,}80^2 = 1{,}56$.
 :::
 
 ## Bài tập
@@ -140,4 +160,84 @@ Dùng $(2L_1/c)(1 + \beta^2)$ cho nhánh dọc theo gió và $(2L_2/c)(1 + \beta
 
 ::: solution exr:gal-beta-series
 (a) Với $\beta = 0{,}1$: $1/0{,}99 - 1/\sqrt{0{,}99} = 1{,}0101010 - 1{,}0050378 = 0{,}0050632$, so với $\beta^2/2 = 0{,}0050000$, lớn hơn 1,3 %. Với $\beta = 10^{-4}$: hiệu bằng $5{,}0000 \times 10^{-9}$, bằng $\beta^2/2$ tới sai lệch nhỏ hơn một phần $10^7$. (b) Hai số là $1{,}00000001$ và $1{,}000000005$. Máy tính giữ mười chữ số chỉ lưu chúng một cách gần đúng, và hiệu của chúng chỉ còn một hai chữ số hoặc không còn chữ số nào. Hãy dùng chuỗi thay thế. (c) $1/(1 - x) = 1 + x + x^2 + \ldots$ và $1/\sqrt{1 - x} = 1 + x/2 + 3x^2/8 + \ldots$, nên hiệu là $x/2 + 5x^2/8 + \ldots$ Với $x = \beta^2$, số hạng thứ hai là $\tfrac58 \beta^4$. Với $\beta = 0{,}1$, hai số hạng cho $0{,}0050000 + 0{,}0000625 = 0{,}0050625$, gần với giá trị chính xác $0{,}0050632$.
+:::
+
+::: answer exr:gal-swing-sodium
+(a) 0,187 vân. (b) 9,3 vạch. (c) Biên độ tỉ lệ với $1/\lambda$, và ánh sáng vàng loại nào cũng cho gần cùng một giá trị.
+:::
+
+::: solution exr:gal-swing-sodium
+(a) Theo @eq:gal-swing, $A = \qty{11}{m} \times 10^{-8}/\qty{589e-9}{m} = 0{,}187$ vân. (b) Mỗi vạch là 0,02 vân, nên $0{,}187/0{,}02 = 9{,}3$ vạch, dễ đọc. (c) Ánh sáng \qty{550}{nm} cho 0,200 vân, nhiều hơn 7 %. Phép thử chỉ cần một dao động cỡ 0,2 vân, và cả hai loại ánh sáng đều cho được.
+:::
+
+::: answer exr:gal-seasons
+(a) \qty{49.8}{km/s} và \qty{9.8}{km/s}. (b) 0,55 vân và 0,021 vân. (c) Chỉ khi tháng 7 rơi gần tốc độ nhỏ nhất. Ngay cả khi đó dao động vẫn nằm ở rìa giới hạn của năm 1887.
+:::
+
+::: solution exr:gal-seasons
+(a) Ở A hai vận tốc cộng lại, $20 + 29{,}8 = \qty{49.8}{km/s}$. Ở B chúng trừ nhau, $29{,}8 - 20 = \qty{9.8}{km/s}$. (b) Với $\beta = 1{,}66 \times 10^{-4}$, $A = \qty{11}{m} \times (1{,}66 \times 10^{-4})^2/\qty{550e-9}{m} = 0{,}55$ vân. Với $\beta = 3{,}27 \times 10^{-5}$, biên độ là 0,021 vân. (c) Nếu tháng 7 rơi gần B, dao động sẽ gần 0,02 vân, ở rìa của những gì các số đọc thấy được. Các số đọc ba tháng một lần sẽ bắt được Trái Đất ở gần A nữa, nơi dao động là 0,55 vân. Michelson và Morley đã dự định chúng vì lí do này, và những lần xoay sau ở các mùa khác cũng không tìm thấy gì.
+:::
+
+::: answer exr:gal-mm-data
+(b) Khoảng 0,010 vân. (c) Bằng một phần hai mươi của 0,20 vân dự kiến, và nhỏ hơn độ tản mát khoảng 0,023 vân.
+:::
+
+::: solution exr:gal-mm-data
+(a) Các số đọc buổi trưa ngày 8 tháng 7 đi từ 44,7 xuống 13,7 vạch. Đó là một độ trôi $-31{,}0$ vạch trong cả vòng, tức $-0{,}62$ vân. Trừ đường thẳng qua số đọc đầu và số đọc cuối, rồi nhân với 0,02. Các giá trị còn lại đi từ $-0{,}035$ tới $0{,}053$ vân. (b) Với 16 dấu cách đều, phép khớp cho $p = \tfrac{2}{16}\sum N_k\cos 2\varphi_k = 0{,}0104$ và $q = \tfrac{2}{16}\sum N_k\sin 2\varphi_k = -0{,}0011$ vân. Biên độ là $\sqrt{p^2 + q^2} = 0{,}010$ vân. (c) Phép khớp để lại độ tản mát 0,023 vân quanh đường cong, lớn hơn biên độ. Một loạt số đọc không thể cho thấy một dao động nhỏ như vậy, và trung bình của ba loạt trong @sec:gal-michelson-morley làm tốt hơn. Một dao động 0,20 vân sẽ nổi hẳn lên khỏi độ tản mát, và nó không có ở đó.
+:::
+
+::: answer exr:gal-rain
+(a) $32{,}0^\circ$. (b) \qty{9.43}{m/s}. (c) Tốc độ ánh sáng $c$ đóng vai \qty{8.0}{m/s}, và tốc độ của Trái Đất $v$ đóng vai \qty{5.0}{m/s}.
+:::
+
+::: solution exr:gal-rain
+(a) So với người đi xe, mưa có \qty{8.0}{m/s} hướng xuống và \qty{5.0}{m/s} hướng về phía sau. Vậy $\tan\alpha = 5{,}0/8{,}0 = 0{,}625$ và $\alpha = 32{,}0^\circ$. (b) Tốc độ là $\sqrt{8{,}0^2 + 5{,}0^2} = \qty{9.43}{m/s}$. (c) Trong @eq:gal-aberration, ánh sáng rơi với tốc độ $c$ và kính thiên văn đi với tốc độ $v$. Vậy $\tan\alpha = v/c$, như ở đây $\tan\alpha = 5{,}0/8{,}0$.
+:::
+
+::: answer exr:gal-double-fold
+(c) Khoảng 44 năm ánh sáng. (d) Quy tắc của Ritz sai.
+:::
+
+::: hint exr:gal-double-fold
+(a) Chia $D$ cho tốc độ, và dùng $1/(1 + x) \approx 1 - x$. (b) Lấy đạo hàm của thời điểm tới theo $t$; các ảnh tới sai thứ tự ở nơi đạo hàm âm. Giá trị nhỏ nhất của nó là $1 - (D/c)\beta\,2\pi/P$. (c) $P/(2\pi\beta)$ bằng $10/(2\pi \times 10^{-4})$ ngày, tức khoảng \num{15900} ngày. (d) Những ngôi sao ở xa hàng trăm năm ánh sáng cho những quỹ đạo gọn gàng tuân theo các định luật Kepler.
+:::
+
+::: answer exr:gal-contraction-earth
+Khoảng \qty{6.3}{cm}. Mọi cây thước trên Trái Đất sẽ co lại cùng một tỉ lệ.
+:::
+
+::: solution exr:gal-contraction-earth
+Với $\beta$ nhỏ, $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$. Vậy đường kính co lại $\qty{12742}{km} \times \beta^2/2$, với $\beta = 0{,}994 \times 10^{-4}$, tức $\qty{1.2742e7}{m} \times 4{,}94 \times 10^{-9} = \qty{6.3}{cm}$. Một cây thước đặt dọc theo chuyển động sẽ co lại cùng tỉ lệ, nên đọc được cùng một chiều dài. Sự co được đặt ra để không phép đo nào chuyển động cùng Trái Đất thấy được nó.
+:::
+
+::: answer exr:gal-kennedy
+(b) Khoảng 0,0039 vân.
+:::
+
+::: solution exr:gal-kennedy
+(a) Với sự co, cả hai chuyến đi về đều mất $(2L/c)/\sqrt{1 - \beta^2}$ cho một nhánh dài $L$, ở mọi hướng (@sec:gal-ways-out). Hiệu là $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$, dù ở góc nào. Tính bằng bước sóng, hiệu là $(2(L_1 - L_2)/\lambda)(1 + \beta^2/2)$, và một thay đổi từ $\beta_B$ tới $\beta_A$ làm các vân dịch đi $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) $\beta_A^2 = (40/299\,792)^2 = 1{,}78 \times 10^{-8}$ và $\beta_B^2 = 4{,}45 \times 10^{-9}$, chênh nhau $1{,}34 \times 10^{-8}$. Với $(L_1 - L_2)/\lambda = \qty{0.16}{m}/\qty{546.1e-9}{m} = 2{,}93 \times 10^5$, độ dịch là 0,0039 vân.
+:::
+
+::: answer exr:gal-lab-unknown
+(a) 25,6 lần đếm, \qty{204.8}{ns}. (b) Khoảng \qty{41.5}{m}. (c) Khoảng \qty{8}{mm}.
+:::
+
+::: solution exr:gal-lab-unknown
+(a) Trung bình là $0{,}4 \times 25 + 0{,}6 \times 26 = 25{,}6$ lần đếm, và $25{,}6 \times \qty{8}{ns} = \qty{204.8}{ns}$. (b) Tín hiệu đi với tốc độ $0{,}66c = \qty{1.98e8}{m/s}$, nên chiều dài thêm vào là $\qty{1.98e8}{m/s} \times \qty{204.8}{ns} = \qty{40.5}{m}$. Cộng \qty{1}{m} của dây ngắn, dây cáp chưa biết dài \qty{41.5}{m}. (c) Trung bình của \num{10000} lần chạy có sai số $0{,}5/\sqrt{10000} = 0{,}005$ lần đếm, tức \qty{0.04}{ns}. Ở tốc độ \qty{1.98e8}{m/s}, đó là \qty{8}{mm}. Hệ số vận tốc, biết tới khoảng một phần trăm, giới hạn chiều dài nhiều hơn hẳn.
+:::
+
+::: answer exr:gal-dither
+(b) Trung bình là $n + f$. (c) $\sqrt{f(1 - f)}$ lần đếm. (d) Một sườn xung bị khóa bắt đầu ở cùng một chỗ trong mọi lần chạy, nên mọi lần chạy cho cùng một số nguyên.
+:::
+
+::: solution exr:gal-dither
+(a) Cho sườn xung bắt đầu ở phần $s$ của một lần đếm, phân bố đều từ 0 tới 1. Nó tới nơi ở $s + n + f$. Bo mạch đếm các bước nguyên mà khoảng ấy vượt qua. Nó đếm $n + 1$ khi $s + f \ge 1$, với xác suất $f$, và $n$ trong các trường hợp khác. (b) Trung bình là $(n + 1)f + n(1 - f) = n + f$. (c) Số đọc là $n$ cộng một biến bằng 1 với xác suất $f$ và bằng 0 trong các trường hợp khác. Phương sai của nó là $f - f^2$, nên độ tản mát là $\sqrt{f(1 - f)}$, lớn nhất là 0,5 lần đếm khi $f = 0{,}5$. (d) Một sườn xung khóa theo tinh thể thạch anh có cùng $s$ trong mọi lần chạy. Khi đó mọi lần chạy cho cùng một số đọc, $n$ hoặc $n + 1$, và trung bình không giữ được phần lẻ nào.
+:::
+
+::: answer exr:gal-echo
+(b) Khoảng 62,5 lần đếm. (c) Tiếng vọng cần một đầu vào và không cần dây cáp thứ hai. Độ trễ của nó dài gấp đôi, nhưng độ trễ của chân và của bộ đồng bộ không còn triệt tiêu.
+:::
+
+::: hint exr:gal-echo
+(a) Ở đầu xa để hở, sườn xung phản xạ với cùng dấu. Khi về tới đầu gần, điện trở \qty{50}{\ohm} khớp với dây cáp và hấp thụ nó, để nó không phản xạ lần nữa. (b) Chuyến đi về dài \qty{100}{m} với tốc độ \qty{2.00e8}{m/s}. (c) Đo thời gian từ lúc chân phát lên mức cao tới lúc tiếng vọng tới một chân thứ hai. Một lần chạy không có dây cáp cho điểm không. Hãy nghĩ về chân thấy cả sườn xung đi ra lẫn tiếng vọng.
 :::

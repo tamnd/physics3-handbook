@@ -1,0 +1,5 @@
+# The labels of figs/R1/r1-01-double-star.py in Vietnamese.
+'time lag': 'độ trễ'
+'time sent (periods)': 'thời điểm phát (chu kì)'
+'time of arrival (periods)': 'thời điểm tới (chu kì)'
+'A graph of the time of arrival against the time of emission, both in periods of the orbit, over two orbits. Three curves are drawn for time lags of 0.05, 0.16 and 0.40 period. The first is almost a straight line with small wiggles. The second has flat steps where it almost stops rising. The third folds back on itself twice in each orbit, so that a horizontal line at one arrival time crosses it three times.': 'Đồ thị thời điểm tới theo thời điểm phát, cả hai tính bằng chu kì quỹ đạo, qua hai vòng quỹ đạo. Ba đường cong ứng với độ trễ 0,05; 0,16 và 0,40 chu kì. Đường thứ nhất gần như thẳng, chỉ hơi gợn. Đường thứ hai có những bậc phẳng, nơi nó gần như ngừng đi lên. Đường thứ ba gấp ngược lại hai lần trong mỗi vòng, nên một đường ngang tại một thời điểm tới cắt nó ba lần.'
