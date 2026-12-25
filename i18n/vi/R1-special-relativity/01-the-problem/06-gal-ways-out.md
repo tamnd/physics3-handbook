@@ -1,7 +1,7 @@
 ---
 title: Những lối thoát
 source: content/R1-special-relativity/01-the-problem/06-gal-ways-out.md
-source_hash: "b798cc6f"
+source_hash: "e29f9826"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$
 \frac{D}{c - v} - \frac{D}{c + v} \approx \frac{2D}{c}\,\beta .
 $$ {#eq:gal-double-star}
 
-Với một ngôi sao cách \num{1000} năm ánh sáng và $\beta = 3 \times 10^{-4}$, hiệu ấy là 0,6 năm. Nhiều cặp sao như vậy quay một vòng trong vài ngày. Ánh sáng nhanh từ một phần quỹ đạo khi đó sẽ vượt ánh sáng chậm từ những phần trước. Người quan sát ở xa sẽ thấy ngôi sao ở nhiều chỗ cùng lúc, hoặc chuyển động lùi (@fig:gal-double-star).
+Quy đồng mẫu số chung $c^2 - v^2$, hai phân số cho $2Dv/(c^2 - v^2)$. Vì $v^2$ rất nhỏ so với $c^2$, kết quả là $2Dv/c^2 = (2D/c)\beta$. Với một ngôi sao cách \num{1000} năm ánh sáng và $\beta = 3 \times 10^{-4}$, hiệu ấy là 0,6 năm. Nhiều cặp sao như vậy quay một vòng trong vài ngày. Ánh sáng nhanh từ một phần quỹ đạo khi đó sẽ vượt ánh sáng chậm từ những phần trước. Người quan sát ở xa sẽ thấy ngôi sao ở nhiều chỗ cùng lúc, hoặc chuyển động lùi (@fig:gal-double-star).
 
 ::: figure fig:gal-double-star {fig=r1-01-double-star width=0.85}
 Lúc ánh sáng của một sao đôi tới nơi nếu ánh sáng giữ tốc độ của nguồn. Thời điểm tới được vẽ theo thời điểm phát, qua hai vòng quỹ đạo của ngôi sao. Mỗi đường ứng với một khoảng cách lớn hơn, cho bởi độ trễ $(D/c)\beta$ tính bằng đơn vị chu kì. Với độ trễ nhỏ, đường cong đi lên đều, và quỹ đạo trông bình thường. Với độ trễ lớn, đường cong gấp lại: ánh sáng phát sau tới trước, và một thời điểm nhận ánh sáng từ nhiều phần của quỹ đạo. Các sao đôi thật cho thấy quỹ đạo đều đặn.
@@ -60,9 +60,9 @@ $$
 L_\parallel = L\sqrt{1 - \beta^2} .
 $$ {#eq:gal-contraction}
 
-Thay $L_\parallel$ cho $L$ trong @eq:gal-t-parallel. Chuyến đi và về dọc theo gió mất $(2L/c)\sqrt{1 - \beta^2}/(1 - \beta^2) = (2L/c)/\sqrt{1 - \beta^2}$, đúng bằng $t_\perp$ của @eq:gal-t-perp. Khi đó hai nhánh bằng nhau ở mọi góc, và dao động biến mất. Ở tốc độ của Trái Đất, nhánh \qty{11}{m} sẽ co đi $L\beta^2/2 = \qty{55}{nm}$, một phần mười bước sóng. Không thước nào thấy được điều đó, vì thước cũng co cùng nhánh.
+Thay $L_\parallel$ cho $L$ trong @eq:gal-t-parallel. Chuyến đi và về dọc theo gió mất $(2L/c)\sqrt{1 - \beta^2}/(1 - \beta^2) = (2L/c)/\sqrt{1 - \beta^2}$, đúng bằng $t_\perp$ của @eq:gal-t-perp. Khi đó hai nhánh bằng nhau ở mọi góc, và dao động biến mất. Ở tốc độ của Trái Đất, nhánh \qty{11}{m} sẽ co đi $L\beta^2/2 = \qty{55}{nm}$, vì $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$ khi $\beta$ nhỏ. Đó là một phần mười bước sóng. Không thước nào thấy được điều đó, vì thước cũng co cùng nhánh.
 
-Sự co giải thích mọi dụng cụ xoay có hai nhánh bằng nhau. Roy Kennedy và Edward Thorndike thử với hai nhánh dài khác nhau [@kennedy1932]. Hai nhánh của họ chênh nhau khoảng \qty{16}{cm}. Nếu sự co là thay đổi duy nhất, hai chuyến đi và về vẫn khác nhau $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Hiệu đó phụ thuộc vào tốc độ của Trái Đất xuyên qua ête, vốn thay đổi theo sự quay của Trái Đất và theo năm. Vậy hệ vân phải trôi chậm theo các tháng. Kennedy và Thorndike giữ dụng cụ ở nhiệt độ ổn định và theo dõi nó trong nhiều tháng. Hệ vân không trôi, và tốc độ đo được là $10 \pm 10$ km/s.
+Sự co giải thích mọi dụng cụ xoay có hai nhánh bằng nhau. Roy Kennedy và Edward Thorndike thử với hai nhánh dài khác nhau [@kennedy1932]. Hai nhánh của họ chênh nhau khoảng \qty{16}{cm}. Khi có sự co, một nhánh dài $L_1$ cần $(2L_1/c)/\sqrt{1 - \beta^2}$ cho chuyến đi và về ở mọi góc. Với một nhánh dài $L_2$ cũng vậy, chỉ cần thay $L_1$ bằng $L_2$. Nếu sự co là thay đổi duy nhất, hai chuyến đi và về vẫn khác nhau $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Hiệu đó phụ thuộc vào tốc độ của Trái Đất xuyên qua ête, vốn thay đổi theo sự quay của Trái Đất và theo năm. Vậy hệ vân phải trôi chậm theo các tháng. Kennedy và Thorndike giữ dụng cụ ở nhiệt độ ổn định và theo dõi nó trong nhiều tháng. Hệ vân không trôi, và tốc độ đo được là $10 \pm 10$ km/s.
 
 Sự co cần một bạn đồng hành. Kennedy và Thorndike cho thấy đồng hồ chuyển động cũng phải chạy chậm hơn, cùng thừa số $\sqrt{1 - \beta^2}$. Tới năm 1904, Lorentz và Henri Poincaré đã viết ra các quy tắc cho cả hai thay đổi. Họ vẫn coi chúng là tác động của ête lên thước và đồng hồ, sắp đặt sao cho ête luôn ẩn mình.
 

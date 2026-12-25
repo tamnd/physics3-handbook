@@ -8,7 +8,7 @@ title: The answer of 1887
 
 E3, Chapter 7, describes the instrument, a Michelson interferometer on a block of stone. The stone floats on mercury, so that it can turn slowly and smoothly. Each arm was folded by mirrors to $L = \qty{11}{m}$. Light from a lamp ran along both arms, and the two beams met again in a telescope. An observer read the place of a fringe on a screw as the stone turned. Sixteen marks round the trough told the angle of the turn.
 
-Let $\varphi$ be the angle between one arm and the ether wind. At $\varphi = 0$ that arm lies along the wind and the other across it. By @eq:gal-difference the light along the wind lags by the path $c(t_\parallel - t_\perp) = L\beta^2$. At $\varphi = 90^\circ$ the arms change places and the lag changes sign. Between these, the same steps give the lag $L\beta^2\cos 2\varphi$. In units of the wavelength $\lambda$, the fringes should move by
+Let $\varphi$ be the angle between one arm and the ether wind. At $\varphi = 0$ that arm lies along the wind and the other across it. By @eq:gal-difference the light along the wind lags by the path $c(t_\parallel - t_\perp) = L\beta^2$. At $\varphi = 90^\circ$ the arms change places and the lag changes sign. Between these, an arm at the angle $\varphi$ to the wind takes the round trip $(2L/c)\,[1 + \tfrac12\beta^2(1 + \cos^2\varphi)]$, to the order $\beta^2$. At $\varphi = 0$ and $90^\circ$ this gives $t_\parallel$ and $t_\perp$ of @sec:gal-ether-wind. The other arm has $\sin^2\varphi$ in place of $\cos^2\varphi$. Since $\cos^2\varphi - \sin^2\varphi = \cos 2\varphi$, the lag between the arms is $L\beta^2\cos 2\varphi$. In units of the wavelength $\lambda$, the fringes should move by
 
 $$
 N(\varphi) = \frac{L\beta^2}{\lambda}\cos 2\varphi .

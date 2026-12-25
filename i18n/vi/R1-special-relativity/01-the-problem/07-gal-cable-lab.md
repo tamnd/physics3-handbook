@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: độ trễ của tín hiệu trong dây cáp"
 source: content/R1-special-relativity/01-the-problem/07-gal-cable-lab.md
-source_hash: "3076df4a"
+source_hash: "420e6334"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Bo mạch làm việc ở \qty{3.3}{V} từ USB, và bài thực hành không d�
 
 ## Phân tích
 
-Bo mạch chỉ đọc được những số đếm nguyên. Với một sườn xung khóa theo tinh thể thạch anh, mọi lần chạy sẽ cho cùng một số nguyên, và phần lẻ bị mất. Các sườn xung của bộ dao động vòng rơi vào những chỗ ngẫu nhiên bên trong một lần đếm. Vậy độ trễ 30,6 lần đếm cho 30 lần đếm trong bốn lần chạy trên mười và 31 lần đếm trong sáu lần. Trung bình của nhiều lần chạy giữ được phần lẻ (@fig:gal-lab-counts).
+Bo mạch chỉ đọc được những số đếm nguyên. Với một sườn xung khóa theo tinh thể thạch anh, mọi lần chạy sẽ cho cùng một số nguyên, và phần lẻ bị mất. Các sườn xung của bộ dao động vòng rơi vào những chỗ ngẫu nhiên bên trong một lần đếm. Vậy độ trễ 30,6 lần đếm cho 30 lần đếm trong bốn lần chạy trên mười và 31 lần đếm trong sáu lần. Khi đó trung bình là $30 \times 0{,}4 + 31 \times 0{,}6 = 30{,}6$ lần đếm. Nếu một tỉ lệ $p$ của các lần chạy cho 31, trung bình là $30 + p$. Vậy trung bình của nhiều lần chạy giữ được phần lẻ (@fig:gal-lab-counts).
 
 ::: figure fig:gal-lab-counts {fig=r1-01-lab-counts width=0.85}
 Số đọc mô phỏng, không phải phép đo. Số đếm của \num{10000} sườn xung từ dây ngắn và dây dài, theo bước \qty{8}{ns}, sau khi trừ điểm không của bước 6. Mỗi lần chạy cho 30 hoặc 31 lần đếm. Tỉ lệ số lần 31 cho giá trị trung bình, 30,62 lần đếm, tức \qty{245.0}{ns}. Độ tản mát của từng lần chạy là nửa lần đếm, và trung bình của \num{10000} lần chạy có sai số 0,005 lần đếm, \qty{0.04}{ns}.

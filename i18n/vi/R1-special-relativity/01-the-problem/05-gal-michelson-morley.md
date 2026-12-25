@@ -1,7 +1,7 @@
 ---
 title: Câu trả lời năm 1887
 source: content/R1-special-relativity/01-the-problem/05-gal-michelson-morley.md
-source_hash: "709e1535"
+source_hash: "271cd9ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 E3, Chương 7, mô tả dụng cụ, một giao thoa kế Michelson đặt trên một khối đá. Khối đá nổi trên thủy ngân, để nó có thể xoay chậm và êm. Mỗi nhánh được các gương gấp lại thành $L = \qty{11}{m}$. Ánh sáng từ một ngọn đèn chạy dọc theo cả hai nhánh, và hai chùm sáng gặp lại nhau trong một kính ngắm. Người quan sát đọc vị trí của một vân trên một con vít khi khối đá xoay. Mười sáu dấu quanh bồn cho biết góc xoay.
 
-Gọi $\varphi$ là góc giữa một nhánh và gió ête. Ở $\varphi = 0$ nhánh ấy nằm dọc theo gió, còn nhánh kia vuông góc với gió. Theo @eq:gal-difference, ánh sáng dọc theo gió chậm hơn một quãng đường $c(t_\parallel - t_\perp) = L\beta^2$. Ở $\varphi = 90^\circ$ hai nhánh đổi chỗ và độ chậm đổi dấu. Ở giữa, cùng các bước ấy cho độ chậm $L\beta^2\cos 2\varphi$. Tính bằng đơn vị bước sóng $\lambda$, hệ vân phải dịch đi
+Gọi $\varphi$ là góc giữa một nhánh và gió ête. Ở $\varphi = 0$ nhánh ấy nằm dọc theo gió, còn nhánh kia vuông góc với gió. Theo @eq:gal-difference, ánh sáng dọc theo gió chậm hơn một quãng đường $c(t_\parallel - t_\perp) = L\beta^2$. Ở $\varphi = 90^\circ$ hai nhánh đổi chỗ và độ chậm đổi dấu. Ở giữa hai vị trí đó, một nhánh hợp góc $\varphi$ với gió cần thời gian đi và về $(2L/c)\,[1 + \tfrac12\beta^2(1 + \cos^2\varphi)]$, chính xác tới bậc $\beta^2$. Ở $\varphi = 0$ và $90^\circ$, biểu thức này cho lại $t_\parallel$ và $t_\perp$ của @sec:gal-ether-wind. Với nhánh kia, $\sin^2\varphi$ thay cho $\cos^2\varphi$. Vì $\cos^2\varphi - \sin^2\varphi = \cos 2\varphi$, độ chậm giữa hai nhánh là $L\beta^2\cos 2\varphi$. Tính bằng đơn vị bước sóng $\lambda$, hệ vân phải dịch đi
 
 $$
 N(\varphi) = \frac{L\beta^2}{\lambda}\cos 2\varphi .

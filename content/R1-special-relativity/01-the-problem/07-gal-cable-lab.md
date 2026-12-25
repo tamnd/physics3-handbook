@@ -59,7 +59,7 @@ The board works at \qty{3.3}{V} from USB, and the lab uses no other supply. Do n
 
 ## The analysis
 
-The board reads only whole counts. With an edge locked to the crystal, every run would give the same whole number, and the fraction would be lost. The edges of the ring oscillator fall at random places inside a count. So a delay of 30.6 counts gives 30 counts in four runs out of ten and 31 counts in six. The mean of many runs keeps the fraction (@fig:gal-lab-counts).
+The board reads only whole counts. With an edge locked to the crystal, every run would give the same whole number, and the fraction would be lost. The edges of the ring oscillator fall at random places inside a count. So a delay of 30.6 counts gives 30 counts in four runs out of ten and 31 counts in six. The mean is then $30 \times 0.4 + 31 \times 0.6 = 30.6$ counts. If a share $p$ of the runs gives 31, the mean is $30 + p$. So the mean of many runs keeps the fraction (@fig:gal-lab-counts).
 
 ::: figure fig:gal-lab-counts {fig=r1-01-lab-counts width=0.85}
 Simulated readings, not a measurement. The counts of \num{10000} edges from the short and the long cable, in steps of \qty{8}{ns}, after the zero of step 6 is taken away. Every run gives 30 or 31 counts. The fraction of 31 gives the mean, 30.62 counts, or \qty{245.0}{ns}. The scatter of single runs is half a count, and the mean of \num{10000} runs has an error of 0.005 count, \qty{0.04}{ns}.
