@@ -195,8 +195,7 @@ So $N = \sqrt{b/\pi}$.
 :::
 
 ::: solution exr:wfn-two-counters
-(a) The weights are $1/0.0038^2 = 69300$ and $1/0.0119^2 = 7060$. The mean is
-$$ \frac{69300 \times 0.0034 + 7060 \times 0.0064}{69300 + 7060} = 0.0037 . $$
+(a) The weights are $1/0.0038^2 = 69300$ and $1/0.0119^2 = 7060$. The mean is $\frac{69300 \times 0.0034 + 7060 \times 0.0064}{69300 + 7060} = 0.0037$.
 
 (b) The standard deviation is $1/\sqrt{69300 + 7060} = 0.0036$.
 

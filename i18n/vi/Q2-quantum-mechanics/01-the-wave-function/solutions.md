@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/01-the-wave-function/solutions.md
-source_hash: "ce81b8ba"
+source_hash: "403ed187"
 translator: agent
 reviewed_by: ""
 ---
@@ -199,8 +199,7 @@ Vậy $N = \sqrt{b/\pi}$.
 :::
 
 ::: solution exr:wfn-two-counters
-(a) Các trọng số là $1/0{,}0038^2 = 69\,300$ và $1/0{,}0119^2 = 7060$. Trung bình là
-$$ \frac{69\,300 \times 0{,}0034 + 7060 \times 0{,}0064}{69\,300 + 7060} = 0{,}0037 . $$
+(a) Các trọng số là $1/0{,}0038^2 = 69\,300$ và $1/0{,}0119^2 = 7060$. Trung bình là $\frac{69\,300 \times 0{,}0034 + 7060 \times 0{,}0064}{69\,300 + 7060} = 0{,}0037$.
 
 (b) Độ lệch chuẩn là $1/\sqrt{69\,300 + 7060} = 0{,}0036$.
 

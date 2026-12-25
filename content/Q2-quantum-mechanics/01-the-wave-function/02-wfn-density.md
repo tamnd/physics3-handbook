@@ -39,9 +39,7 @@ A density can be larger than 1. If a particle sits evenly in a box $\qty{0.1}{nm
 ::: example ex:wfn-strip (The probability of one strip)
 The counters look only at the five central stripes, from $\qty{-0.460}{mrad}$ to $\qty{0.460}{mrad}$. The density at the centre is then $\qty{3.00}{mrad^-1}$. Cut each stripe into ten strips. What part of the electrons lands in the strip at the centre, and what part in the strip at the first dark place?
 
-A strip is a tenth of $\qty{0.184}{mrad}$ wide. The product of the density and the width is
-$$ p = 3.00 \times 0.0184 = 0.0552 . $$
-The density falls a little towards the edges of the strip. The integral @eq:wfn-interval, done on a computer, takes this into account and gives 0.0547. For the strip at the first dark place the same integral gives 0.00043. If the two slits added like sand, that strip would get 0.0265.
+A strip is a tenth of $\qty{0.184}{mrad}$ wide. The product of the density and the width is $p = 3.00 \times 0.0184 = 0.0552$. The density falls a little towards the edges of the strip. The integral @eq:wfn-interval, done on a computer, takes this into account and gives 0.0547. For the strip at the first dark place the same integral gives 0.00043. If the two slits added like sand, that strip would get 0.0265.
 :::
 
 ## How many to expect

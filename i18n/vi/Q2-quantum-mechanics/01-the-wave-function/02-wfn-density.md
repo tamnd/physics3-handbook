@@ -1,7 +1,7 @@
 ---
 title: Từ xác suất đến số đếm
 source: content/Q2-quantum-mechanics/01-the-wave-function/02-wfn-density.md
-source_hash: "35319412"
+source_hash: "b01e3322"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,9 +43,7 @@ Mật độ có thể lớn hơn 1. Nếu một hạt nằm rải đều trong m
 ::: example ex:wfn-strip (Xác suất của một dải)
 Các máy đếm chỉ xét năm vân ở giữa, từ $\qty{-0.460}{mrad}$ đến $\qty{0.460}{mrad}$. Khi đó mật độ ở giữa màn là $\qty{3.00}{mrad^-1}$. Cắt mỗi khoảng vân thành mười dải. Bao nhiêu phần electron rơi vào dải ở giữa màn, và bao nhiêu phần rơi vào dải ở chỗ tối đầu tiên?
 
-Mỗi dải rộng bằng một phần mười của $\qty{0.184}{mrad}$. Tích của mật độ và bề rộng là
-$$ p = 3{,}00 \times 0{,}0184 = 0{,}0552 . $$
-Mật độ giảm một chút khi ra tới mép của dải. Tích phân @eq:wfn-interval, tính bằng máy, có kể đến điều này và cho 0,0547. Với dải ở chỗ tối đầu tiên, cũng tích phân ấy cho 0,00043. Nếu hai khe cộng với nhau như cát, dải này sẽ nhận 0,0265.
+Mỗi dải rộng bằng một phần mười của $\qty{0.184}{mrad}$. Tích của mật độ và bề rộng là $p = 3{,}00 \times 0{,}0184 = 0{,}0552$. Mật độ giảm một chút khi ra tới mép của dải. Tích phân @eq:wfn-interval, tính bằng máy, có kể đến điều này và cho 0,0547. Với dải ở chỗ tối đầu tiên, cũng tích phân ấy cho 0,00043. Nếu hai khe cộng với nhau như cát, dải này sẽ nhận 0,0265.
 :::
 
 ## Trông đợi bao nhiêu số đếm
