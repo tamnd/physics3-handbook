@@ -1,3 +1,7 @@
+source: content/A1-astronomy/13-exoplanets/chapter.yaml
+source_hash: "1a59a03a"
+translator: agent:m1ch08
+reviewed_by: ""
 title: Hành tinh của những ngôi sao khác
 budget: 44
 concepts: [exoplanet, radial-velocity-method, minimum-mass, hot-jupiter, transit-method, transit-depth, direct-imaging, gravitational-microlensing, equilibrium-temperature, habitable-zone, transmission-spectrum, biosignature]
@@ -5,7 +9,3 @@ figures: [a1-13-opening, a1-13-predict, a1-13-barycentre, a1-13-velocity-curve, 
 sims: [transit]
 data: [exoplanet-archive, tess-hot-jupiter, 51peg-rv, hr8799-webb, wasp39b-jwst, cks-radii]
 sources: [ricker2015, campbell1988, mayor1995, marcy1997, butler2006, fischer2014, mayor2003, pepe2021, winn2010, charbonneau2000, henry2000, borucki2010, torres2008, wolszczan1992, konacki2003, marois2008, marois2010, balmer2025, beaulieu2006, perryman2014, akeson2013, christiansen2025, wright2012, fulton2017, cassan2012, bryson2021, kopparapu2013, gillon2016, gillon2017, agol2021, greene2023, zieba2023, jwst2023, rustamkulov2023, meadows2018, madhusudhan2025, luque2025, faria2022, perryman2018, fraknoi2022, carroll2007]
-source: content/A1-astronomy/13-exoplanets/chapter.yaml
-source_hash: "1a59a03a"
-translator: agent:m1ch08
-reviewed_by: ""
