@@ -640,6 +640,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the inner radius of a pipe or a neck
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the radius of a drop
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the inner resistance of the cell'
@@ -2809,9 +2812,6 @@ symbols:
     local:
       - scope: B1
         meaning: the Froude number $v^2/(gL)$
-      # B1 chapter 11, Weather at home
-      - scope: B1/11-weather-at-home
-        meaning: the radius of a drop
   - latex: 'v_\mathrm{max}'
     macro: 'v_\mathrm{max}'
     meaning: the fastest walk of the pendulum model
