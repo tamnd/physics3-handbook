@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: từ trường tại nhà so với IGRF"
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/07-lgd-compass-lab.md
-source_hash: "25016aa2"
+source_hash: "9bdb89ba"
 translator: agent
 reviewed_by: ""
 ---
 
-Điện thoại có một con chip từ kế đo từ trường theo ba trục, và ứng dụng la bàn được xây trên con chip ấy. Vì vậy điện thoại có thể kiểm tra @eq:lgd-igrf ngay tại chỗ bạn ở. Ví dụ ở đây là Hà Nội: mô hình cho từ trường \qty{45.7}{\mu T}, còn riêng lưỡng cực cho \qty{31.4}{\mu T}. Điện thoại đo chính xác tới cỡ một micrôtesla thì phân biệt được hai giá trị này.
+Điện thoại có một con chip từ kế đo từ trường theo ba trục, và ứng dụng la bàn được xây trên con chip ấy. Vì vậy điện thoại có thể kiểm tra @eq:lgd-igrf ngay tại chỗ bạn ở. Ví dụ ở đây là Hà Nội: mô hình cho từ trường \qty{45.7}{\mu T}, còn riêng lưỡng cực cho \qty{31.4}{\mu T}. Hai số này thấp hơn các giá trị ở @sec:lgd-earth \qty{0.1}{\mu T}, vì bài thực hành đặt thành phố trên Trái Đất dẹt thật, còn các bản đồ đặt nó trên một mặt cầu. Điện thoại đo chính xác tới cỡ một micrôtesla thì phân biệt được hai giá trị này.
 
 ## Mô hình tại chỗ đo
 
