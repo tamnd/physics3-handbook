@@ -1,6 +1,6 @@
 title: Bessel functions
-budget: 36
-concepts: [membrane-mode]
-figures: [f4-10-opening, f4-10-predict, f4-10-coords, f4-10-press, f4-10-angle, f4-10-series, f4-10-functions, f4-10-tail, f4-10-zeros, f4-10-drum-mode, f4-10-strike, f4-10-chain, f4-10-can, f4-10-exr-press, f4-10-exr-sector, f4-10-exr-annulus, f4-10-exr-patterns, f4-10-exr-can]
+budget: 38
+concepts: [membrane-mode, airy-resolution-limit]
+figures: [f4-10-opening, f4-10-predict, f4-10-coords, f4-10-press, f4-10-angle, f4-10-series, f4-10-functions, f4-10-tail, f4-10-zeros, f4-10-drum-mode, f4-10-strike, f4-10-chain, f4-10-can, f4-10-spherical, f4-10-ball-modes, f4-10-basketball, f4-10-aperture, f4-10-airy, f4-10-lab-setup, f4-10-lab-expect, f4-10-lab-ratios, f4-10-exr-press, f4-10-exr-sector, f4-10-exr-annulus, f4-10-exr-patterns, f4-10-exr-can, f4-10-exr-dome, f4-10-exr-pinhole, f4-10-exr-lab-peaks]
 sims: []
-sources: [bessel1824, bernoulli1738, fourier1822, watson1944, rayleigh1877, fletcher1998, olver2026, boas2006, riley2006, arfken2013]
+sources: [bessel1824, bernoulli1738, fourier1822, watson1944, rayleigh1877, fletcher1998, olver2026, boas2006, riley2006, arfken2013, russell2010, airy1835, rayleigh1879, hecht2017, scott2022, staacks2018]
