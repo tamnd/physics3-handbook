@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E3-optics/08-coherence/07-coh-misconceptions.md
-source_hash: "d221f5dc"
+source_hash: "f8c94bbe"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,5 +25,5 @@ Hai laser không giữ độ lệch pha cố định giữa chúng. Tần số c
 :::
 
 ::: misconception mis:coh-sun-never (Ánh sáng Mặt Trời không kết hợp và không bao giờ tạo được vân)
-Ánh sáng Mặt Trời tạo vân khi hai điều kiện được thỏa mãn. Hiệu đường đi nhỏ hơn khoảng một micrômét, và các điểm đủ gần nhau theo bề ngang chùm tia. Hai lỗ kim cách nhau dưới khoảng \qty{0.07}{mm} cho thấy vân của ánh sáng Mặt Trời trực tiếp (@ex:coh-sun-width). Màng xà phòng và vết dầu có màu dưới ánh sáng Mặt Trời cũng vì lí do đó. Hai lần phản xạ của chúng chênh nhau về đường đi ít hơn độ dài kết hợp của ánh sáng trắng.
+Ánh sáng Mặt Trời tạo vân khi hai điều kiện được thỏa mãn. Hiệu đường đi nhỏ hơn khoảng một micrômét (@sec:coh-temporal), và các điểm đủ gần nhau theo bề ngang chùm tia (@sec:coh-spatial). Hai lỗ kim cách nhau dưới khoảng \qty{0.07}{mm} cho thấy vân của ánh sáng Mặt Trời trực tiếp (@ex:coh-sun-width). Màng xà phòng và vết dầu có màu dưới ánh sáng Mặt Trời cũng vì lí do đó. Hai lần phản xạ của chúng chênh nhau về đường đi ít hơn độ dài kết hợp của ánh sáng trắng.
 :::

@@ -21,5 +21,5 @@ Two lasers keep no fixed phase between them. Their frequencies differ a little a
 :::
 
 ::: misconception mis:coh-sun-never (Sunlight is incoherent and can never make fringes)
-Sunlight makes fringes whenever the path difference is below about a micrometre and the points are close enough across the beam. Two pinholes less than about \qty{0.07}{mm} apart show the fringes of direct sunlight (@ex:coh-sun-width). Soap films and oil stains show colour in sunlight for the same reason. Their two reflections differ in path by less than the coherence length of white light.
+Sunlight makes fringes whenever the path difference is below about a micrometre (@sec:coh-temporal) and the points are close enough across the beam (@sec:coh-spatial). Two pinholes less than about \qty{0.07}{mm} apart show the fringes of direct sunlight (@ex:coh-sun-width). Soap films and oil stains show colour in sunlight for the same reason. Their two reflections differ in path by less than the coherence length of white light.
 :::
