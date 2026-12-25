@@ -6878,3 +6878,18 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
+- symbol: 'T_0'
+  name: tick of a light clock in its own frame
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 'T'
+  name: tick of a moving light clock by the clocks of the platform
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\gamma'
+  name: Lorentz factor
+  dim: 1
+  unit: 1
+  home: R1/02-the-two-postulates

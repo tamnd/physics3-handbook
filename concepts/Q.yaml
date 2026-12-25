@@ -67,12 +67,6 @@
     vi: sự sụp đổ của nguyên tử cổ điển
   home: Q1/01-problems-of-1900/04-cri-atoms
   prerequisites: [larmor-formula]
-- id: lorentz-factor
-  term:
-    en: Lorentz factor
-    vi: hệ số Lorentz
-  home: Q1/02-light-and-fast-particles/03-fst-momentum-energy
-  prerequisites: [speed-of-light]
 - id: relativistic-momentum
   term:
     en: relativistic momentum

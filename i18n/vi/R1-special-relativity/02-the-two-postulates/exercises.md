@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/02-the-two-postulates/exercises.md
-source_hash: "2cf4f5b9"
+source_hash: "2113c127"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,4 +56,32 @@ Hai tia sét đánh xuống mặt đất cách nhau \qty{10}{km}, cùng một l�
 
 ::: exercise exr:pst-equator {level=2 kind=estimation}
 Các đồng hồ đứng ở nhiều điểm quanh xích đạo. Mỗi đồng hồ được chỉnh theo đồng hồ bên cạnh ở phía tây theo quy tắc Einstein, trong hệ quy chiếu quay cùng Trái Đất. Coi hệ ấy như một hệ quy chiếu quán tính chuyển động với tốc độ của mặt đất, như thể xích đạo là một đường thẳng. (a) Xích đạo dài \qty{40074}{km} và quay hết một vòng trong \qty{86164}{s}. Tìm tốc độ của mặt đất. (b) Dùng @eq:pst-lag để tìm độ trễ tích lại trên cả xích đạo, trong hệ quy chiếu gắn với trục Trái Đất. (c) Sau một vòng trọn vẹn, đồng hồ cuối cùng được chỉnh theo đồng hồ đầu tiên. Hai đồng hồ ấy lệch nhau bao nhiêu? Đây là hiệu ứng Sagnac, mà đồng hồ của các hệ định vị vệ tinh phải hiệu chỉnh.
+:::
+
+## Đồng hồ ánh sáng
+
+::: exercise exr:pst-clock-08 {level=1 kind=computation}
+Đồng hồ ánh sáng của @ex:pst-light-clock, với hai gương cách nhau \qty{0.15}{m}, đi trong toa tàu chạy với tốc độ $0{,}8c$. (a) Tìm $\gamma$ và nhịp của đồng hồ trên sân ga. (b) Trong một nhịp đồng hồ đi được bao xa, và mỗi cạnh xiên của đường đi của ánh sáng dài bao nhiêu? (c) Kiểm tra rằng ánh sáng đi hết mỗi cạnh xiên với tốc độ $c$.
+:::
+
+::: exercise exr:pst-gamma-speeds {level=1 kind=computation}
+Ở tốc độ bằng bao nhiêu phần của $c$ thì hệ số Lorentz bằng (a) $1{,}01$, (b) 2, (c) 10? (d) Tốc độ nào trong ba tốc độ ấy làm các đồng hồ của một vật chạy chậm đi một phần trăm?
+:::
+
+::: exercise exr:pst-airliner {level=2 kind=estimation}
+Máy bay chở khách bay với tốc độ \qty{250}{m/s} trong \qty{10}{h}. Bỏ qua sự quay của Trái Đất và ảnh hưởng của độ cao. (a) Dùng @eq:pst-gamma-small để tìm đồng hồ trên máy bay chỉ ít hơn đồng hồ dưới mặt đất bao nhiêu. (b) Các bo mạch của @sec:pst-two-clocks-lab, đếm theo bước \qty{8}{ns}, có thấy được hiệu ấy không? (c) Đồng hồ xêsi giữ giờ chính xác tới khoảng một phần $10^{13}$ trong một ngày. Nó có thấy được không?
+:::
+
+::: exercise exr:pst-clock-along {level=3 kind=derivation}
+Xoay đồng hồ ánh sáng của @sec:pst-light-clock để ánh sáng của nó chạy dọc theo chuyển động của toa tàu. Trước hết giả sử chiều dài $L$ của nó trên sân ga bằng trong toa tàu. (a) Chứng tỏ rằng theo các đồng hồ của sân ga, mỗi lượt đi và về của ánh sáng mất $\gamma^2 T_0$. (b) Đồng hồ ánh sáng dựng đứng bên cạnh mất $\gamma T_0$. Vì sao trên sân ga hai đồng hồ phải chạy cùng nhịp? (c) Trên sân ga, đồng hồ đặt dọc theo chuyển động phải có chiều dài bao nhiêu để cả hai cùng mất $\gamma T_0$?
+:::
+
+## Bài thực hành
+
+::: exercise exr:pst-lab-drift {level=2 kind=computation}
+Trong bài thực hành của @sec:pst-two-clocks-lab, mỗi lần đếm là \qty{8}{ns}. Hai cuộc trao đổi cách nhau \qty{0.50}{s} theo đồng hồ của A cho các độ lệch $5\,351\,258{,}5$ và $5\,352\,033{,}5$ lần đếm. (a) Tìm hiệu tần số của hai tinh thể, tính theo phần triệu. (b) Dự đoán độ lệch tại một lần bấm nút \qty{0.80}{s} sau cuộc trao đổi thứ nhất. (c) Hai số đếm tại lần bấm ấy chênh nhau $5\,352\,499$. Quy tắc có đúng không?
+:::
+
+::: exercise exr:pst-lab-cables {level=2 kind=computation}
+Bo A gửi qua \qty{30}{m} cáp mạng, trong đó tín hiệu đi với tốc độ $0{,}70c$. Bo B trả lời qua \qty{50}{m} cáp đồng trục, trong đó tín hiệu đi với tốc độ $0{,}66c$. (a) Tìm hai thời gian trễ. (b) Tìm thời gian trễ trên một chiều mà @eq:pst-ntp cho. (c) Độ lệch mà quy tắc tìm được sai bao nhiêu, tính theo nanô giây và theo lần đếm \qty{8}{ns}? Nó lớn quá hay nhỏ quá?
 :::

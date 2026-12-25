@@ -84,3 +84,9 @@
     en: [four-momenta]
   home: R1/07-four-vectors
   prerequisites: [lorentz-transformation, momentum, energy]
+- id: lorentz-factor
+  term:
+    en: Lorentz factor
+    vi: hệ số Lorentz
+  home: R1/02-the-two-postulates/05-pst-light-clock
+  prerequisites: [speed-of-light]

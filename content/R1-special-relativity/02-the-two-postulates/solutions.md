@@ -40,6 +40,19 @@ title: Solutions
 4. Not unless their distances were equal. Each light left its source a time $D/c$ before it arrived, and these times differ by thousands of years. That is the delay of seeing, which a frame of clocks removes. This section is about two frames that disagree after that correction.
 :::
 
+::: answer chk:pst-light-clock
+1. At rest $0.60/c = \qty{2.0}{ns}$. At $0.6c$, $\gamma = 1.25$, so \qty{2.5}{ns}.
+2. $\sqrt{1 - 0.0784} = 0.96$, so $\gamma = 1/0.96 = 1.04$.
+3. $\beta = 7700/c = 2.57 \times 10^{-5}$, so $\gamma - 1 = \beta^2/2 = 3.3 \times 10^{-10}$. In \qty{86400}{s} the clocks lose $3.3 \times 10^{-10} \times 86\,400 = \qty{28}{\micro s}$.
+4. No. In her frame the clock is at rest and ticks every $T_0$, by the first postulate.
+:::
+
+::: answer chk:pst-sync-lab
+1. The wait gives B time to note $t_2$ and to raise its pin. It is $t_3 - t_2$, which @eq:pst-ntp takes away, so it does not enter the offset.
+2. The crystals are not locked together, so the true moments fall at random places inside the counts. The errors of rounding are then random, and they average out over many exchanges.
+3. $20 \times 10^{-6} \times \qty{1}{s} = \qty{20}{\micro s}$, which is $20\,000/8 = 2500$ counts.
+:::
+
 ## Exercises
 
 ::: answer exr:pst-predict-check
@@ -134,4 +147,52 @@ With the new rule, clock B is set so that the trip from A to B lasts $\varepsilo
 
 ::: solution exr:pst-equator
 (a) $v = 40\,074\,000/86\,164 = \qty{465}{m/s}$. (b) Each clock is set by the rule in the frame of the ground. In the frame of the axis it lags its western neighbour by $\ell v/c^2$ for a distance $\ell$. Over the whole equator the lags add up to $Lv/c^2 = 4.0074 \times 10^{7} \times 465/c^2 = \qty{2.07e-7}{s}$, which is \qty{207}{ns}. (c) The chain of clocks returns to the first clock, and the last clock disagrees with it by \qty{207}{ns}. In a frame that turns, the rule cannot be carried all the way round. Satellite navigation and the comparison of clocks round the Earth correct this Sagnac effect [@ashby2003].
+:::
+
+::: answer exr:pst-clock-08
+(a) $\gamma = 1.67$; \qty{1.67}{ns}. (b) \qty{0.400}{m}; \qty{0.250}{m}. (c) $0.250/c = \qty{0.834}{ns}$, half a tick.
+:::
+
+::: solution exr:pst-clock-08
+(a) $\gamma = 1/\sqrt{1 - 0.64} = 1/0.6 = 1.67$. The tick at rest is $0.30/c = \qty{1.0007}{ns}$, so on the platform it is $1.0007/0.6 = \qty{1.67}{ns}$ by @eq:pst-tick-moving. (b) In one tick the clock moves $0.8c \times \qty{1.668}{ns} = \qty{0.400}{m}$. Each slanted side has the height \qty{0.15}{m} and the base \qty{0.200}{m}, so it is $\sqrt{0.15^2 + 0.200^2} = \qty{0.250}{m}$ long. (c) Light covers \qty{0.250}{m} in $0.250/c = \qty{0.834}{ns}$, which is half of \qty{1.668}{ns}.
+:::
+
+::: answer exr:pst-gamma-speeds
+(a) $0.140c$. (b) $0.866c$. (c) $0.995c$. (d) The speed of (a).
+:::
+
+::: solution exr:pst-gamma-speeds
+From @eq:pst-gamma, $\beta = \sqrt{1 - 1/\gamma^2}$. (a) $\sqrt{1 - 1/1.0201} = 0.140$. (b) $\sqrt{1 - 1/4} = 0.866$. (c) $\sqrt{1 - 1/100} = 0.995$. (d) At $\gamma = 1.01$ a tick of the moving clock lasts 1.01 times as long, so the clock falls behind by about one percent.
+:::
+
+::: answer exr:pst-airliner
+(a) \qty{12.5}{ns}. (b) No. (c) Yes, with little to spare.
+:::
+
+::: solution exr:pst-airliner
+(a) $\beta = 250/c = 8.34 \times 10^{-7}$, so $\gamma - 1 = \beta^2/2 = 3.48 \times 10^{-13}$. In \qty{36000}{s} the clock on board falls behind by $3.48 \times 10^{-13} \times 36\,000 = \qty{1.25e-8}{s}$, which is \qty{12.5}{ns}. (b) No. The difference is less than two counts. Worse, the crystals of two boards differ in rate by some parts in a million. In \qty{10}{h} that adds up to a fraction of a second. (c) A caesium clock drifts by about $10^{-13} \times 36\,000 = \qty{3.6}{ns}$ in the same time. That is below \qty{12.5}{ns}, so a pair of such clocks could show the effect, with care.
+:::
+
+::: answer exr:pst-clock-along
+(a) $L/(c - v) + L/(c + v) = \gamma^2 T_0$. (b) Side by side they cannot drift apart in one frame and stay together in another. (c) $L/\gamma$.
+:::
+
+::: hint exr:pst-clock-along
+(a) Add the times out and back, as for the boats on the river of Chapter 1, and use $1/(1 - \beta^2) = \gamma^2$. (b) The two clocks lie side by side in the coach, where by the first postulate both tick every $T_0$. The number of ticks that each has made, read when they sit together, is the same for every frame. (c) A length $L'$ gives $\gamma^2 (2L'/c)$, which must equal $\gamma (2L/c)$.
+:::
+
+::: answer exr:pst-lab-drift
+(a) 12.4 parts per million. (b) $5\,352\,498.5$ counts. (c) Yes, within one count.
+:::
+
+::: solution exr:pst-lab-drift
+(a) The offset grew by 775 counts, which is $775 \times \qty{8}{ns} = \qty{6.2}{\micro s}$ in \qty{0.50}{s}. That is a drift of \qty{12.4}{\micro s} each second, so the crystals differ by 12.4 parts in a million. (b) In \qty{0.80}{s} the offset grows by $775 \times 0.80/0.50 = 1240$ counts, to $5\,351\,258.5 + 1240 = 5\,352\,498.5$. (c) The press gives $5\,352\,499$, which is half a count from the prediction. The rule found the offset within the resolution of the boards.
+:::
+
+::: answer exr:pst-lab-cables
+(a) \qty{143.0}{ns} out, \qty{252.7}{ns} back. (b) \qty{197.8}{ns}. (c) \qty{54.9}{ns}, about 6.9 counts, too small.
+:::
+
+::: solution exr:pst-lab-cables
+(a) Out, $\qty{30}{m}/(0.70c) = \qty{143.0}{ns}$. Back, $\qty{50}{m}/(0.66c) = \qty{252.7}{ns}$. (b) The rule takes half the sum, $(143.0 + 252.7)/2 = \qty{197.8}{ns}$. (c) The offset is $t_2 - t_1$ minus the trip out. The rule takes away \qty{197.8}{ns} in place of \qty{143.0}{ns}, so its offset is too small by \qty{54.9}{ns}, which is $54.9/8 = 6.9$ counts. As in @exr:pst-ntp-path, the error is half the difference of the two trips.
 :::

@@ -668,6 +668,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the tick of a moving light clock, by the clocks of the platform'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the exact time of the fall'
@@ -2084,6 +2087,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the Lorentz factor 1/\sqrt{1 - v^2/c^2}'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the normal gravity at a latitude and a height'
@@ -3428,6 +3434,9 @@ symbols:
     meaning: the period of a pendulum at small amplitude
     volume: M2
     local:
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the tick of a light clock in its own frame'
       # A1 chapter 5, index and sections 05 and 07 (part C)
       - scope: A1/05-spectra
         meaning: the period of the light that a star sends out, in the frame of the star
