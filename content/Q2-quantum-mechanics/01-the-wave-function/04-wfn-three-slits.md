@@ -22,11 +22,11 @@ The pattern of three slits holds no news. Whoever has measured the single slits 
 $$ \varepsilon = P_{ABC} - P_{AB} - P_{BC} - P_{AC} + P_A + P_B + P_C . $$ {#eq:wfn-epsilon}
 Born's rule says $\varepsilon = 0$, at every place on the screen, for every width of the slits, and for every wavelength. You need to know none of them.
 
+@fig:wfn-shutters checks it at the centre, where all the arrows point the same way. One slit gives the count 1, a pair gives 4 and all three give 9. So $\varepsilon = 9 - 3 \times 4 + 3 \times 1 = 0$.
+
 ::: figure fig:wfn-shutters {fig=q2-01-shutters width=1}
 The eight ways to open three slits, with the count that Born's rule gives at the centre for each. One slit gives 1, two give $2^2 = 4$, three give $3^2 = 9$. The sign says how the count enters $\varepsilon$. The sum is $9 - 12 + 3 = 0$.
 :::
-
-@fig:wfn-shutters checks it at the centre, where all the arrows point the same way. One slit gives the count 1, a pair gives 4 and all three give 9. So $\varepsilon = 9 - 3 \times 4 + 3 \times 1 = 0$.
 
 Now suppose that nature used a power $s$ a little different from 2. At the centre a pair would give $2^s$ and three slits $3^s$. The sum would no longer cancel: $\varepsilon = 3^s - 3 \times 2^s + 3$. To give the size a scale, divide by the sum $\delta_2$ of the three pair terms $|I_{AB}| + |I_{BC}| + |I_{AC}|$. The ratio is called
 $$ \kappa = \frac{\varepsilon}{\delta_2} . $$ {#eq:wfn-kappa}
@@ -38,7 +38,7 @@ In 2010 Urbasi Sinha, Christophe Couteau, Thomas Jennewein, Raymond Laflamme and
 
 They measured all eight cases of @fig:wfn-shutters. The case with all the slits closed gives the count $P_0$ that the detector shows in the dark. It is part of the other seven counts, and it has to go. In @eq:wfn-epsilon three counts have a minus and four have a plus, so one $P_0$ is left over, and you subtract it once.
 
-The order of the eight cases was drawn at random in each round. If the lamp grows slowly brighter, a fixed order would always favour the cases that come last. In a random order the drift hits each case equally often, and it averages out.
+The order of the eight cases was drawn at random in each round. If the lamp grows slowly brighter, a fixed order would always favour the cases that come last. In a random order the drift hits each case equally often, and it averages out. @tbl:wfn-kappa gives the results, and @fig:wfn-kappa draws them.
 
 | Source | Detector | $\kappa$ | Distance from 0 |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Look at the first row of @tbl:wfn-kappa. The result is four times its standard d
 
 The standard deviation covers only what changes from one round to the next. An error that is the same in every round stays hidden in it. The authors searched for such errors and found two that are large enough.
 
-The first is the power meter. It should show twice as much for twice as much light, but it is only good to $\qty{0.5}{\percent}$. The test compares 9 with $3 \times 4 - 3$. A meter that is a little off at the bright end changes the 9 more than it changes the 4 and the 1. Then $\varepsilon$ is no longer zero, with either sign. The authors find that this can give $|\kappa| = 0.003$.
+The first is the power meter. It should show twice as much for twice as much light, but it is only good to $\qty{0.5}{\%}$. The test compares 9 with $3 \times 4 - 3$. A meter that is a little off at the bright end changes the 9 more than it changes the 4 and the 1. Then $\varepsilon$ is no longer zero, with either sign. The authors find that this can give $|\kappa| = 0.003$.
 
 The second is the sliding mask. In the case $BC$ the opening for slit $B$ had been cut $\qty{8}{\micro m}$ off its place. This changed the light through the slit by up to 3 percent, and it can give $|\kappa| = 0.01$.
 

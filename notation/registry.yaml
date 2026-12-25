@@ -102,6 +102,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the number of electrons, or the factor that normalizes a wave function'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the number of commits in doubt'
@@ -204,6 +207,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the wave number of a plane wave'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the number of runs of a bisection'
@@ -516,6 +522,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the angle of a place on the screen, seen from the slits'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the angle between the line of sight and the vertical at a point of the surface'
@@ -751,6 +760,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the distance between the centres of two slits'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the distance of a galaxy'
@@ -1203,6 +1215,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the count in one strip'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the number of full swings since the release'
@@ -1429,6 +1444,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the wavelength of the electrons'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the wavelength
@@ -2152,6 +2170,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of a Gaussian density, or the power in the rule of the count'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the standard deviation of the intervals'
@@ -2411,6 +2432,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the probability that an electron lands in one strip, or the momentum of a particle'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the order of a method'
@@ -2761,6 +2785,9 @@ symbols:
     meaning: 'the pressure of the air ahead of the shock'
     volume: F1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the part of the electrons in the dark strip if the counts of the slits add'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the pressure at sea level
@@ -3136,6 +3163,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the amplitude of a plane wave'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the intercept of the line through the spacings'
@@ -3232,6 +3262,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the extra phase of one way'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the geodetic latitude'
@@ -3547,6 +3580,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the ratio of $\varepsilon$ to the sum of the pair terms'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the power of ten of the last reported digit of $u$'
@@ -3599,6 +3635,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the relative phase of the waves of two slits'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the declination of a galaxy'
@@ -3731,6 +3770,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the width of one slit'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the size of an acceleration'
@@ -4169,6 +4211,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the length over which the two-sided exponential falls'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the systematic error, the same in every reading'
@@ -4340,6 +4385,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'what three slits give beyond pairs and single slits'
       - scope: F3/02-series
         meaning: a small parameter of an expansion
       # Q1 chapter 3, Heat radiation and Planck's law
@@ -5022,6 +5070,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the number of particles that arrive each second'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the range of a launch on level ground'
@@ -5363,6 +5414,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the shape of a wave function before it is normalized'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the frequency of the waves
@@ -7739,6 +7793,9 @@ symbols:
     meaning: the shift in pixels of a near object against a far one between two photos
     volume: A1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of a count'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the birefringence, $n_\mathrm{e} - n_\mathrm{o}$'
@@ -8117,10 +8174,18 @@ symbols:
     macro: 'P_1'
     meaning: 'the power of the crown lens of an achromat'
     volume: E3
+    local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the count at a place with only slit 1 open'
   - latex: 'P_2'
     macro: 'P_2'
     meaning: 'the power of the flint lens of an achromat'
     volume: E3
+    local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the count at a place with only slit 2 open'
   - latex: 'V_1'
     macro: 'V_1'
     meaning: 'the Abbe number of the crown glass'
@@ -8727,6 +8792,10 @@ symbols:
     macro: 'p_1'
     meaning: the pressure of a first point on the saturation curve
     volume: B1
+    local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the part of the electrons in the dark strip if the amplitudes add'
   - latex: 'p_2'
     macro: 'p_2'
     meaning: the pressure of a second point on the saturation curve
@@ -9314,3 +9383,25 @@ symbols:
     macro: 'U_2'
     meaning: 'the potential energy of a system at moment 2'
     volume: S15
+  # Q2 Quantum Mechanics, chapter 1
+  - latex: '\Psi'
+    macro: '\Psi'
+    meaning: 'the wave function'
+    concept: wave-function
+    volume: Q2
+  - latex: '\Psi_1'
+    macro: '\Psi_1'
+    meaning: 'the wave of slit 1 at the screen'
+    volume: Q2
+  - latex: '\Psi_2'
+    macro: '\Psi_2'
+    meaning: 'the wave of slit 2 at the screen'
+    volume: Q2
+  - latex: 'P_{12}'
+    macro: 'P_{12}'
+    meaning: 'the count at a place with both slits open'
+    volume: Q2
+  - latex: '\delta_2'
+    macro: '\delta_2'
+    meaning: 'the sum of the absolute values of the three pair terms'
+    volume: Q2

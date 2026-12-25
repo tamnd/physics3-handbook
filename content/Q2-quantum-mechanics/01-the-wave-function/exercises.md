@@ -62,7 +62,7 @@ An electron microscope takes pictures of proteins in ice. Each electron that hit
 A wave function has the shape of a tent, @fig:wfn-ex-tent: $\Psi = N(1 - |x|/b)$ for $|x| < b$ and zero outside. (a) Find $N$ as a formula, and for $b = \qty{2.0}{nm}$. (b) Find the probability to find the particle with $|x| < b/2$. (c) A friend takes the area under $\Psi$ instead of $|\Psi|^2$ and gets 75 percent. Which mistake is this, and why is the true answer larger?
 :::
 
-::: figure fig:wfn-ex-tent {fig=q2-01-ex-tent width=0.8}
+::: figure fig:wfn-ex-tent {fig=q2-01-ex-tent width=1}
 (a) The wave function of @exr:wfn-tent, a tent of half-width $b$. (b) Its probability density. The shaded part is the probability of $|x| < b/2$.
 :::
 

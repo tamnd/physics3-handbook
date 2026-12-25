@@ -41,7 +41,7 @@ The counters look only at the five central stripes, from $\qty{-0.460}{mrad}$ to
 
 A strip is a tenth of $\qty{0.184}{mrad}$ wide. The product of the density and the width is
 $$ p = 3.00 \times 0.0184 = 0.0552 . $$
-The density falls a little towards the edges of the strip. The integral @eq:wfn-interval, done on a computer, takes this into account and gives $p = 0.0547$. For the strip at the first dark place the same integral gives $p = 0.00043$. If the two slits added like sand, that strip would get $p = 0.0265$.
+The density falls a little towards the edges of the strip. The integral @eq:wfn-interval, done on a computer, takes this into account and gives 0.0547. For the strip at the first dark place the same integral gives 0.00043. If the two slits added like sand, that strip would get 0.0265.
 :::
 
 ## How many to expect
@@ -82,7 +82,7 @@ After $N$ electrons the two ideas differ by $(p_0 - p_1)N$ counts. The scatter o
 $$ (p_0 - p_1)N = 5\sqrt{p_0N} , \qquad N = \frac{25\,p_0}{(p_0 - p_1)^2} . $$ {#eq:wfn-needed}
 The numbers give $N = 25 \times 0.0265/0.0261^2 = 973$, about a thousand electrons. At one electron a second this takes a quarter of an hour. The experiment agrees: its authors saw no order in the picture of 209 electrons, and saw the pattern in the picture of 1004.
 
-The estimate leaves out what a real apparatus adds. The slits are never quite alike, the beam has a small spread of directions, and the detector blurs each dot. The dark places are then not fully dark, and you need more electrons. @exr:wfn-how-many puts this in.
+The estimate leaves out what a real apparatus adds. The slits are never exactly alike, the beam has a small spread of directions, and the detector blurs each dot. The dark places are then not fully dark, and you need more electrons. @exr:wfn-how-many puts this in.
 
 ::: check chk:wfn-density
 1. The density of a particle is $\qty{0.4}{nm^-1}$ everywhere between 0 and $\qty{2.5}{nm}$, and zero elsewhere. What is the probability to find it between $\qty{1.0}{nm}$ and $\qty{1.5}{nm}$? What is the unit of its $\Psi$?

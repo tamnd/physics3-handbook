@@ -183,7 +183,7 @@ So $N = \sqrt{b/\pi}$.
 :::
 
 ::: solution exr:wfn-beam-current
-(a) The current is the charge for each second, so $R = I/e = \qty{1.0e-9}{A}/\qty{1.602e-19}{C} = \qty{6.24e9}{s^-1}$.
+(a) The current is the charge for each second, so $R = I/e = \qty{1.0e-9}{A}/\const{e} = \qty{6.24e9}{s^-1}$.
 
 (b) By @eq:wfn-beam the number on each metre is $R/v = 6.24 \times 10^9/(1.64 \times 10^8) = 38$. The mean distance is $\qty{1}{m}/38 = \qty{2.6}{cm}$.
 

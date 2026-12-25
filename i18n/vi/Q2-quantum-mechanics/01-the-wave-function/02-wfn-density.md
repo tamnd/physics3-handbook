@@ -45,7 +45,7 @@ Các máy đếm chỉ xét năm vân ở giữa, từ $\qty{-0.460}{mrad}$ đ�
 
 Mỗi dải rộng bằng một phần mười của $\qty{0.184}{mrad}$. Tích của mật độ và bề rộng là
 $$ p = 3{,}00 \times 0{,}0184 = 0{,}0552 . $$
-Mật độ giảm một chút khi ra tới mép của dải. Tích phân @eq:wfn-interval, tính bằng máy, có kể đến điều này và cho $p = 0{,}0547$. Với dải ở chỗ tối đầu tiên, cũng tích phân ấy cho $p = 0{,}00043$. Nếu hai khe cộng với nhau như cát, dải này sẽ nhận $p = 0{,}0265$.
+Mật độ giảm một chút khi ra tới mép của dải. Tích phân @eq:wfn-interval, tính bằng máy, có kể đến điều này và cho 0,0547. Với dải ở chỗ tối đầu tiên, cũng tích phân ấy cho 0,00043. Nếu hai khe cộng với nhau như cát, dải này sẽ nhận 0,0265.
 :::
 
 ## Trông đợi bao nhiêu số đếm

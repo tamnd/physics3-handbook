@@ -26,11 +26,11 @@ Hình ảnh của ba khe không cho biết điều gì mới. Ai đã đo từng
 $$ \varepsilon = P_{ABC} - P_{AB} - P_{BC} - P_{AC} + P_A + P_B + P_C . $$ {#eq:wfn-epsilon}
 Quy tắc Born nói rằng $\varepsilon = 0$, ở mọi chỗ trên màn, với mọi bề rộng khe và mọi bước sóng. Bạn không cần biết giá trị nào trong số đó.
 
+@fig:wfn-shutters kiểm tra điều này ở giữa màn, nơi mọi mũi tên cùng hướng. Một khe cho số đếm 1, một cặp cho 4 và cả ba khe cho 9. Vậy $\varepsilon = 9 - 3 \times 4 + 3 \times 1 = 0$.
+
 ::: figure fig:wfn-shutters {fig=q2-01-shutters width=1}
 Tám cách mở ba khe, cùng với số đếm mà quy tắc Born cho ở giữa màn trong mỗi trường hợp. Một khe cho 1, hai khe cho $2^2 = 4$, ba khe cho $3^2 = 9$. Dấu cho biết số đếm đó vào $\varepsilon$ như thế nào. Tổng là $9 - 12 + 3 = 0$.
 :::
-
-@fig:wfn-shutters kiểm tra điều này ở giữa màn, nơi mọi mũi tên cùng hướng. Một khe cho số đếm 1, một cặp cho 4 và cả ba khe cho 9. Vậy $\varepsilon = 9 - 3 \times 4 + 3 \times 1 = 0$.
 
 Bây giờ giả sử thiên nhiên dùng một luỹ thừa $s$ hơi khác 2. Ở giữa màn, một cặp khe sẽ cho $2^s$ và ba khe cho $3^s$. Tổng không còn triệt tiêu nữa: $\varepsilon = 3^s - 3 \times 2^s + 3$. Để có một thang so sánh, ta chia cho tổng $\delta_2$ của ba số hạng cặp $|I_{AB}| + |I_{BC}| + |I_{AC}|$. Tỉ số này được kí hiệu là
 $$ \kappa = \frac{\varepsilon}{\delta_2} . $$ {#eq:wfn-kappa}
@@ -42,7 +42,7 @@ Năm 2010, Urbasi Sinha, Christophe Couteau, Thomas Jennewein, Raymond Laflamme 
 
 Họ đo cả tám trường hợp của @fig:wfn-shutters. Trường hợp mọi khe đều đóng cho số đếm $P_0$ mà máy dò chỉ trong bóng tối. Số đếm này nằm trong cả bảy số đếm kia, và phải được loại đi. Trong @eq:wfn-epsilon, ba số đếm mang dấu trừ và bốn số đếm mang dấu cộng, nên còn thừa một $P_0$, và bạn trừ nó đi một lần.
 
-Trong mỗi vòng đo, thứ tự của tám trường hợp được chọn ngẫu nhiên. Nếu đèn sáng dần lên, một thứ tự cố định sẽ luôn làm lợi cho những trường hợp đo sau cùng. Với thứ tự ngẫu nhiên, sự trôi ấy rơi vào mọi trường hợp đều như nhau, và lấy trung bình thì nó mất đi.
+Trong mỗi vòng đo, thứ tự của tám trường hợp được chọn ngẫu nhiên. Nếu đèn sáng dần lên, một thứ tự cố định sẽ luôn làm lợi cho những trường hợp đo sau cùng. Với thứ tự ngẫu nhiên, sự trôi ấy rơi vào mọi trường hợp đều như nhau, và lấy trung bình thì nó mất đi. @tbl:wfn-kappa cho các kết quả, và @fig:wfn-kappa vẽ chúng.
 
 | Nguồn | Máy dò | $\kappa$ | Khoảng cách tới 0 |
 |---|---|---|---|
@@ -62,7 +62,7 @@ Hãy nhìn hàng đầu tiên của @tbl:wfn-kappa. Kết quả cách không m�
 
 Độ lệch chuẩn chỉ cho biết những gì thay đổi từ vòng đo này sang vòng đo khác. Một sai số giống nhau ở mọi vòng đo thì vẫn ẩn trong đó. Các tác giả đã tìm những sai số như vậy, và thấy có hai sai số đủ lớn.
 
-Thứ nhất là máy đo công suất. Khi ánh sáng mạnh gấp đôi, máy phải chỉ gấp đôi, nhưng nó chỉ đúng đến $\qty{0.5}{\percent}$. Phép kiểm tra so sánh 9 với $3 \times 4 - 3$. Một máy đo hơi lệch ở phía ánh sáng mạnh làm số 9 thay đổi nhiều hơn số 4 và số 1. Khi đó $\varepsilon$ không còn bằng không, và nó có thể mang dấu này hoặc dấu kia. Các tác giả thấy rằng điều này có thể gây ra $|\kappa| = 0{,}003$.
+Thứ nhất là máy đo công suất. Khi ánh sáng mạnh gấp đôi, máy phải chỉ gấp đôi, nhưng nó chỉ đúng đến $\qty{0.5}{\%}$. Phép kiểm tra so sánh 9 với $3 \times 4 - 3$. Một máy đo hơi lệch ở phía ánh sáng mạnh làm số 9 thay đổi nhiều hơn số 4 và số 1. Khi đó $\varepsilon$ không còn bằng không, và nó có thể mang dấu này hoặc dấu kia. Các tác giả thấy rằng điều này có thể gây ra $|\kappa| = 0{,}003$.
 
 Thứ hai là tấm chắn trượt. Trong trường hợp $BC$, lỗ dành cho khe $B$ đã bị cắt lệch $\qty{8}{\micro m}$. Vì thế, ánh sáng qua khe thay đổi tới 3 phần trăm, và điều này có thể gây ra $|\kappa| = 0{,}01$.
 

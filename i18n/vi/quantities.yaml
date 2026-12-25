@@ -1110,3 +1110,35 @@ delay of a signal on one way: thời gian trễ của tín hiệu trên một ch
 time at which light reaches the rear door: thời điểm ánh sáng tới cửa sau
 time at which light reaches the front door: thời điểm ánh sáng tới cửa trước
 lag of the front clock behind the rear clock: độ trễ của đồng hồ trước so với đồng hồ sau
+
+# Q2 Quantum Mechanics
+
+wave function in one dimension: hàm sóng trong một chiều
+wave of slit 1 at a place on the screen, relative to its value at the centre: sóng của khe 1 tại một chỗ trên màn, so với giá trị ở giữa màn
+wave of slit 2 at a place on the screen, relative to its value at the centre: sóng của khe 2 tại một chỗ trên màn, so với giá trị ở giữa màn
+wave of slit A at a place on the screen, relative to its value at the centre: sóng của khe A tại một chỗ trên màn, so với giá trị ở giữa màn
+wave of slit B at a place on the screen, relative to its value at the centre: sóng của khe B tại một chỗ trên màn, so với giá trị ở giữa màn
+wave of slit C at a place on the screen, relative to its value at the centre: sóng của khe C tại một chỗ trên màn, so với giá trị ở giữa màn
+count at a place on the screen, or probability: số đếm tại một chỗ trên màn, hoặc xác suất
+phase of an amplitude: pha của một biên độ
+relative phase of the waves of two slits: pha tương đối của sóng từ hai khe
+extra phase of one way: pha thêm vào của một đường
+phase common to all the ways: pha chung của mọi đường
+width of one slit: bề rộng của một khe
+probability that an electron lands in one strip: xác suất để một electron rơi vào một dải
+number that is 1 for a hit in a strip and 0 for a miss: số bằng 1 khi electron rơi vào dải và bằng 0 khi không
+count in one strip: số đếm trong một dải
+number of electrons: số electron
+shape of a wave function before it is normalized: dạng của hàm sóng trước khi chuẩn hoá
+length over which a wave function falls: độ dài mà trên đó hàm sóng giảm
+standard deviation of a Gaussian density: độ lệch chuẩn của mật độ Gauss
+area under a Gaussian curve: diện tích dưới đường cong Gauss
+amplitude of a plane wave: biên độ của sóng phẳng
+number of particles that arrive each second: số hạt đến trong mỗi giây
+pair term of two open slits: số hạng của một cặp khe mở
+what three slits give beyond pairs and single slits: phần mà ba khe cho thêm ngoài các cặp và các khe đơn
+sum of the absolute values of the three pair terms: tổng các giá trị tuyệt đối của ba số hạng cặp
+ratio of the three-slit term to the sum of the pair terms: tỉ số giữa phần thêm của ba khe và tổng các số hạng cặp
+length of a wave train: chiều dài của một đoàn sóng
+time for which a counter is blind after a count: khoảng thời gian máy đếm bị mù sau mỗi lần đếm
+standard deviation of a result: độ lệch chuẩn của một kết quả

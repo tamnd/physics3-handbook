@@ -6843,3 +6843,148 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
+- symbol: '\Psi'
+  name: wave function in one dimension
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_1'
+  name: wave of slit 1 at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_2'
+  name: wave of slit 2 at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_A'
+  name: wave of slit A at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_B'
+  name: wave of slit B at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_C'
+  name: wave of slit C at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'P'
+  name: count at a place on the screen, or probability
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\alpha'
+  name: phase of an amplitude
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\delta'
+  name: relative phase of the waves of two slits
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\varphi'
+  name: extra phase of one way
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\beta'
+  name: phase common to all the ways
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: 'a'
+  name: width of one slit
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'p'
+  name: probability that an electron lands in one strip
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'q'
+  name: number that is 1 for a hit in a strip and 0 for a miss
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'n'
+  name: count in one strip
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'N'
+  name: number of electrons
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'f'
+  name: shape of a wave function before it is normalized
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'b'
+  name: length over which a wave function falls
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 's'
+  name: standard deviation of a Gaussian density
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'G'
+  name: area under a Gaussian curve
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'A'
+  name: amplitude of a plane wave
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/01-the-wave-function
+- symbol: 'R'
+  name: number of particles that arrive each second
+  dim: T^-1
+  unit: 1/s
+  home: Q2/01-the-wave-function
+- symbol: 'I'
+  name: pair term of two open slits
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\varepsilon'
+  name: what three slits give beyond pairs and single slits
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\delta_2'
+  name: sum of the absolute values of the three pair terms
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\kappa'
+  name: ratio of the three-slit term to the sum of the pair terms
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'L'
+  name: length of a wave train
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\tau'
+  name: time for which a counter is blind after a count
+  dim: T
+  unit: s
+  home: Q2/01-the-wave-function
+- symbol: 'u'
+  name: standard deviation of a result
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
