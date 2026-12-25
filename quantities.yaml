@@ -5722,6 +5722,71 @@
   dim: M L^2 T^-1
   unit: J s
   home: Q1/10-space-quantization
+- symbol: 'P_+'
+  name: fraction of the atoms that leave a filter in its plus beam
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: 'P_-'
+  name: fraction of the atoms that leave a filter in its minus beam
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: '\langle S_\theta \rangle'
+  name: mean component of the spin along a tilted axis
+  dim: M L^2 T^-1
+  unit: J s
+  home: Q1/10-space-quantization
+- symbol: E
+  name: energy of a Zeeman sublevel
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: E_0
+  name: energy of a level without a field
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: '\Delta f'
+  name: spacing of the Zeeman lines in frequency
+  dim: T^-1
+  unit: Hz
+  home: Q1/10-space-quantization
+- symbol: '\lambda'
+  name: wavelength of a spectral line
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: '\Delta\lambda'
+  name: spacing of the Zeeman lines in wavelength
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: 'g_\mathrm{eff}'
+  name: effective g-factor of a spectral line
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: z
+  name: distance from a magnet along its axis
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: '\mu'''
+  name: magnetic moment of the second magnet
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: k
+  name: product of the field and the cube of the distance on the axis of a magnet
+  dim: M T^-2 I^-1 L^3
+  unit: T m^3
+  home: Q1/10-space-quantization
+- symbol: '\Delta M'
+  name: change of the reading of a kitchen scale
+  dim: M
+  unit: kg
+  home: Q1/10-space-quantization
 
 # T1 Thermal Physics
 - symbol: T

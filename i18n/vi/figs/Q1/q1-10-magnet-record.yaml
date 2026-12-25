@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-10-magnet-record.py in Vietnamese.
+'(a)~field on the axis': '(a)~từ trường trên trục'
+'like poles': 'hai cực cùng tên'
+'turned over': 'lật ngược'
+'(b)~force against gradient': '(b)~lực theo gradient'
+'Two panels. Panel a: the field B in microtesla against the distance z in mm, both on logarithmic axes, z from 20 to 70 and B from 100 to 5000. Seven dots fall on a straight line labelled B proportional to z to the minus 3. Panel b: the force F in millinewtons against the gradient G in tesla per metre from 0 to 0.4. Seven filled dots rise along a straight line through zero to 87 mN at 0.37 T per m, labelled like poles. Seven open circles fall along a second line through zero to minus 88 mN, labelled turned over.': 'Hai hình. Hình a: từ trường B tính bằng microtesla theo khoảng cách z tính bằng mm, cả hai trục đều theo thang loga, z từ 20 đến 70 và B từ 100 đến 5000. Bảy chấm nằm trên một đường thẳng ghi B tỉ lệ với z mũ trừ 3. Hình b: lực F tính bằng milinewton theo gradient G tính bằng tesla trên mét, từ 0 đến 0,4. Bảy chấm đặc đi lên dọc một đường thẳng qua gốc tới 87 mN ở 0,37 T trên m, ghi hai cực cùng tên. Bảy vòng tròn rỗng đi xuống dọc một đường thẳng thứ hai qua gốc tới trừ 88 mN, ghi lật ngược.'

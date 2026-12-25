@@ -204,6 +204,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the product $Bz^3$, the same at every distance on the axis'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the number of runs of a bisection'
@@ -1414,6 +1417,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the energy of the level without a field'
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the rest energy mc^2 of a body
@@ -1438,6 +1444,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the wavelength of a line'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the wavelength
@@ -4588,6 +4597,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the distance from the centre of a magnet along its axis'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the redshift of a galaxy'
@@ -6966,6 +6978,26 @@ symbols:
     macro: '\boldsymbol{\mu}_s'
     meaning: 'the magnetic moment of the spin of the electron'
     volume: Q1
+  - latex: 'P_+'
+    macro: 'P_+'
+    meaning: 'the fraction that passes into the beam $+\theta$'
+    volume: Q1
+  - latex: 'P_-'
+    macro: 'P_-'
+    meaning: 'the fraction that passes into the beam $-\theta$'
+    volume: Q1
+  - latex: '\langle S_\theta \rangle'
+    macro: '\langle S_\theta \rangle'
+    meaning: 'the mean component of the spin along the axis at the angle $\theta$'
+    volume: Q1
+  - latex: 'g_\mathrm{eff}'
+    macro: 'g_\mathrm{eff}'
+    meaning: 'the effective g-factor of a spectral line'
+    volume: Q1
+  - latex: '\mu'''
+    macro: '\mu'''
+    meaning: 'the moment of the second magnet in the lab'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -8189,6 +8221,10 @@ symbols:
     macro: '\Delta f'
     meaning: 'the distance between the blue and the red focus'
     volume: E3
+    local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the spacing of the Zeeman lines in frequency'
   - latex: 'P_1'
     macro: 'P_1'
     meaning: 'the power of the crown lens of an achromat'
@@ -9108,6 +9144,10 @@ symbols:
     macro: '\Delta M'
     meaning: 'the shift of the zero point of the Cepheids, in magnitudes'
     volume: A1
+    local:
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the change of the scale reading'
   - latex: "H_0'"
     macro: "H_0'"
     meaning: 'the Hubble constant after a shift of the zero point of the Cepheids'

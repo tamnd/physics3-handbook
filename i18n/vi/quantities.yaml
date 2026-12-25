@@ -815,6 +815,19 @@ spin quantum number: số lượng tử spin
 spin magnetic quantum number: số lượng tử từ spin
 g-factor of a magnetic moment: thừa số g của một mômen từ
 spin angular momentum of the electron: mômen động lượng spin của electron
+fraction of the atoms that leave a filter in its plus beam: phần nguyên tử ra khỏi bộ lọc theo chùm cộng
+fraction of the atoms that leave a filter in its minus beam: phần nguyên tử ra khỏi bộ lọc theo chùm trừ
+mean component of the spin along a tilted axis: thành phần trung bình của spin dọc theo một trục nghiêng
+energy of a Zeeman sublevel: năng lượng của một mức con Zeeman
+energy of a level without a field: năng lượng của một mức khi không có từ trường
+spacing of the Zeeman lines in frequency: khoảng cách tần số giữa các vạch Zeeman
+wavelength of a spectral line: bước sóng của một vạch phổ
+spacing of the Zeeman lines in wavelength: khoảng cách bước sóng giữa các vạch Zeeman
+effective g-factor of a spectral line: thừa số g hiệu dụng của một vạch phổ
+distance from a magnet along its axis: khoảng cách tới nam châm dọc theo trục
+magnetic moment of the second magnet: mômen từ của nam châm thứ hai
+product of the field and the cube of the distance on the axis of a magnet: tích của từ trường với lập phương khoảng cách trên trục nam châm
+change of the reading of a kitchen scale: độ thay đổi số chỉ của cân nhà bếp
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
