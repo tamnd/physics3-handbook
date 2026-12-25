@@ -7,7 +7,7 @@
 phbFigure("lag-hoop-potential", (function () {
   var RAD = Math.PI / 180, EPS = 1e-6;
   var W = 360, H = 200, CX = 62, CY = 104, RP = 46;
-  var X0 = 150, X1 = 348, YT = 22, YB = 172, UMIN = -3.5, UMAX = 1.5;
+  var X0 = 150, X1 = 348, YT = 22, YB = 172, UMIN = -4, UMAX = 1.5;
   function PX(d) { return X0 + (X1 - X0) * (d + 180) / 360; }
   function PY(u) { return YB - (YB - YT) * (u - UMIN) / (UMAX - UMIN); }
   function u(s, d) { var c = Math.cos(d * RAD), n = Math.sin(d * RAD); return -c - 0.5 * s * s * n * n; }
@@ -59,7 +59,7 @@ phbFigure("lag-hoop-potential", (function () {
       out.push(circ("dot-a", bx, by, 4));
       out.push(tx("num", CX, H - 6, it("Ω") + " = " + t.num(v.s, 2) + " " + OC));
       // the plot of U_eff/mgR against theta: grid, ticks, titles
-      for (k = -3; k <= 1; k++) {
+      for (k = -4; k <= 1; k++) {
         out.push(ln(k === 0 ? "ref" : "grid", X0, PY(k), X1, PY(k)));
         out.push(tx("num", X0 - 4, PY(k) + 3.5, t.num(k, 0), "end"));
       }
@@ -82,7 +82,7 @@ phbFigure("lag-hoop-potential", (function () {
       out.push(circ("dot-a", PX(m.thb), PY(um), 3.6));
       if (m.thb > 0) {
         out.push(circ("dot-a", PX(-m.thb), PY(um), 3.6));
-        out.push(tx("num", PX(m.thb) + 7, PY(um) + 3, it("θ") + '<tspan class="sub" dy="3">b</tspan>', "start"));
+        out.push(tx("num", PX(m.thb), PY(um) + 14, it("θ") + '<tspan class="sub" dy="3">b</tspan>'));   // below the dot
       }
       out.push(tx("num", X1 - 2, YT + 2, it("ω") + " = " + t.num(m.w, 2) + " " + OC, "end"));
       return out.join("");

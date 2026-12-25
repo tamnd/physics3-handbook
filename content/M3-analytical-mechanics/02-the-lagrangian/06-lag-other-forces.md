@@ -2,7 +2,7 @@
 title: Forces from no potential
 ---
 
-A child on a playground swing stops pumping, and within a minute the swing hangs still. The double pendulum of rulers slows down too, because the bolt rubs and the air drags on the rulers. Lagrange's equations in the form @eq:lag-euler-lagrange keep the energy, so they cannot describe either. Friction and drag come from no potential energy. Does the method have room for them?
+A child on a playground swing stops pumping, and within a few minutes the swing is almost still. The double pendulum of rulers slows down too, because the bolt rubs and the air drags on the rulers. Lagrange's equations in the form @eq:lag-euler-lagrange keep the energy, so they cannot describe either. Friction and drag come from no potential energy. Does the method have room for them?
 
 It does, and the room was there from the start. @eq:lag-lagrange-k holds every applied force through its generalized force. Only the forces with a potential moved into $\mathcal{L}$; the others stay on the right. For drag that grows with the speed, Rayleigh found one function that holds all of it, as $U$ holds all the weights.
 

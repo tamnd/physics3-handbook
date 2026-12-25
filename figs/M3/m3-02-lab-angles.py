@@ -1,5 +1,5 @@
 """M3, Chapter 2, fig:lag-lab-angles. Simulated readings of the lab of @sec:lag-double-pendulum-lab, not a
-measurement: the lab model of _m3_02b (rulers of 0.300 m with holes 0.280 m apart, m = 50 g, a joint of 25 g, bolt
+measurement: the lab model of _m3_02b (rulers of 0.300 m with holes 0.280 m apart, m = 26 g, a joint of 13 g, bolt
 friction with Gamma_2 = 0.5 per second). (a) Run 1, the slow mode from rest at theta_1 = 6 degrees and theta_2 =
 1.59 x 6 = 9.54 degrees: every eighth frame of a video at 240 frames a second (dots), with a scatter of 0.2 degrees
 (seeded) for the reading of the marks, and the model (curves), for the first 2.5 s. (b) Two large runs from rest at

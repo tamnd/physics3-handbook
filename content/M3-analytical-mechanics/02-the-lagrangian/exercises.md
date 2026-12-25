@@ -125,5 +125,5 @@ In one frame Tracker gives the top bolt at $(0, 0)$, the joint at $(0.096, -0.26
 :::
 
 ::: exercise exr:lag-lab-frames {level=1 kind=context}
-(a) How many frames does one period of each mode of the lab take at 240 frames a second, and at 30? (b) In a large swing the lower end moves at up to about \qty{4}{m/s}. How far does it move between two frames at each rate, and through what angle can the lower ruler turn? (c) Why does the lab need slow motion?
+(a) How many frames does one period of each mode of the lab take at 240 frames a second, and at 30? (b) In a large swing the lower end moves at up to about \qty{8}{m/s}. How far does it move between two frames at each rate, and through what angle can the lower ruler turn? (c) Why does the lab need slow motion?
 :::

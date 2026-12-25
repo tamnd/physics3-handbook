@@ -3,11 +3,11 @@
    The angle theta is measured from the lowest point. The multiplier of f = r - R gives the push of the wire in the
    plane of the hoop, toward the centre, F_N/mg = 2 + 3 cos theta + 2 s^2 sin^2 theta (section 05 and
    exr:lag-turning-push); for s = 0 it is 2 + 3 cos theta of ex:lag-hoop-lambda. Left, the hoop with its axis, the
-   bead, the push (8 px for the weight) and the weight; right, F_N/mg against theta, for this rate (solid) and for a
+   bead, the push (11 px for the weight) and the weight; right, F_N/mg against theta, for this rate (solid) and for a
    fixed hoop (dashed), with the dot at the bead. */
 phbFigure("lag-multiplier", (function () {
   var G = 9.81, M = 0.005, RAD = Math.PI / 180, NEAR = 0.03;
-  var W = 360, H = 200, CX = 82, CY = 102, RP = 62, K = 8;
+  var W = 360, H = 200, CX = 82, CY = 102, RP = 62, K = 11;
   var X0 = 214, X1 = 348, YT = 22, YB = 172, FMIN = -1.5, FMAX = 7.5;
   function PX(d) { return X0 + (X1 - X0) * d / 180; }
   function PY(F) { return YB - (YB - YT) * (F - FMIN) / (FMAX - FMIN); }
@@ -69,7 +69,7 @@ phbFigure("lag-multiplier", (function () {
         if (L > 30) { ex = b[0] + ix * 0.6 * L + iy * 10; ey = b[1] + iy * 0.6 * L - ix * 10; }   // beside a long push
         out.push(tx("num", ex, ey + 4, FN));
       }
-      out.push(circ("dot-a", b[0], b[1], 4.5));
+      out.push(circ("dot-a", b[0], b[1], 3.5));
       out.push(tx("num", CX, H - 6, it("R") + " = " + t.num(0.20, 2) + " m"));
       // the plot of F_N/mg against theta: grid, ticks, titles
       for (k = -1; k <= 7; k++) {
@@ -83,7 +83,7 @@ phbFigure("lag-multiplier", (function () {
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 8));
       out.push(tx("num", X0 - 22, YT - 10, FN + "/" + it("mg"), "start"));
       out.push(tx("num", X1, YB + 27, it("θ") + " (°)", "end"));
-      out.push(tx("num", X0 + 4, PY(-1) + 3.5, vi ? "ra ngoài" : "outward", "start"));
+      out.push(tx("num", X0 + 4, PY(-1) - 4, vi ? "ra ngoài" : "outward", "start"));   // between the lines 0 and -1
       // the push for a fixed hoop (dashed) and for this rate (solid), and the bead
       var p0 = [], p1 = [];
       for (k = 0; k <= 180; k += 3) {

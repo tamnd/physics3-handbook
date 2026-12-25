@@ -74,7 +74,7 @@ The dome can only push, so the marble leaves where $\lambda$ reaches zero, at $\
 A block of ice and a marble start at rest at the top of a dome. The ice slides and leaves at $48.2^\circ$ from the top. The marble rolls and leaves later, at $54.0^\circ$, and flies off more slowly. Both flights are drawn to scale, for a marble that is small next to the dome.
 :::
 
-The marble stays on longer because it is slower. At each angle two sevenths of its energy is spin, so its centre moves more slowly than the ice. The dome then needs less pull from the weight to turn it. @fig:lag-dome shows the two flights. A real marble slips a little before $54^\circ$, because the friction that keeps it rolling stays finite while the push falls to zero (@chk:lag-multipliers).
+The marble stays on longer because it is slower. At each angle two sevenths of its kinetic energy is spin, so its centre moves more slowly than the ice. So it takes less of the weight to bend its path round the dome. @fig:lag-dome shows the two flights. A real marble slips a little before $54^\circ$, because the friction that keeps it rolling stays finite while the push falls to zero (@chk:lag-multipliers).
 
 ## The tension of a swing
 
@@ -86,7 +86,7 @@ $$ {#eq:lag-tension}
 
 A person of \qty{60}{kg} on a rope swing of \qty{5.0}{m}, let go at $50^\circ$, pulls the rope at the bottom with $T = mg(3 - 2\cos 50^\circ) = 1.71\,mg = \qty{1010}{N}$. The length of the rope cancels. A rope that holds the person at rest may still fail at the bottom of the swing.
 
-A rope can only pull, so $T$ must stay positive. From $\theta_0 = 90^\circ$ the tension is $3mg\cos\theta$, zero at the start. From any start above the level of the pivot, @eq:lag-tension falls to zero before the bob reaches its start again. The rope goes slack there, and the bob falls freely inside the circle. The sign of the multiplier tells you when the constraint stops holding.
+A rope can only pull, so $T$ must stay positive. From $\theta_0 = 90^\circ$ the tension is $3mg\cos\theta$, zero at the start. A bob let go at rest above the level of the pivot never swings, because $T = mg\cos\theta_0$ is negative at once. The rope is slack, and the bob falls straight down until the rope pulls tight. Kick the bob at the bottom instead, so that it would stop at some $\theta_0$ between $90^\circ$ and $180^\circ$. @eq:lag-tension still holds, with $\theta_0$ the angle where the speed would vanish. The tension reaches zero first, at $\cos\theta = \tfrac23\cos\theta_0$, while the bob still moves. There the rope goes slack, and the bob leaves the circle and flies inside it. The sign of the multiplier tells you when the constraint stops holding.
 
 ::: check chk:lag-multipliers
 1. Write the constraint of the hoop as $f = r^2 - R^2$. What is the new $\lambda$, and is the push the same?

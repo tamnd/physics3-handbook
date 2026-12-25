@@ -5,4 +5,4 @@ figures: [m3-02-opening, m3-02-predict, m3-02-steps, m3-02-polar, m3-02-ruler, m
 interactive: [lag-double-pendulum, lag-hoop-potential, lag-multiplier]
 sims: []
 data: []
-sources: [goldstein2002classical, taylor2005, landau1976, jose1998, lagrange1788, rayleigh1877]
+sources: [goldstein2002classical, taylor2005, landau1976, jose1998, lagrange1788, rayleigh1873, rayleigh1877]

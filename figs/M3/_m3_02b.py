@@ -17,7 +17,7 @@ import _m3_02 as k
 
 G = k.G
 L, D = 0.300, 0.280          # m, the length of a lab ruler and the distance between its holes
-MASS, MJ = 0.050, 0.025      # kg, a ruler and the joint (bolt, nut and bearing)
+MASS, MJ = 0.026, 0.013      # kg, a ruler and the joint (bolt, lock nuts, spacer, shims and bearing)
 FPS = 240                    # frames a second of the slow-motion video
 
 

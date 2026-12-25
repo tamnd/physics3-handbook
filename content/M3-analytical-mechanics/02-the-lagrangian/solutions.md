@@ -56,7 +56,7 @@ title: Solutions
 
 ::: answer chk:lag-lab
 1. An angle comes from the ratio of two differences of coordinates, so the scale cancels. A period is a count of frames divided by the frame rate, and a wrong rate changes every period in the same ratio.
-2. The fast period, which grows from \qty{0.575}{s} to \qty{0.588}{s}, by \qty{2.2}{\%}. The slow period falls by \qty{0.4}{\%}, to \qty{1.215}{s}. In the fast mode the joint swings almost as far as the lower end, so its mass carries a larger share of the motion.
+2. The fast period, which grows from \qty{0.575}{s} to \qty{0.585}{s}, by \qty{1.7}{\%}. The slow period falls by \qty{0.3}{\%}, to \qty{1.216}{s}. In the fast mode the joint swings almost as far as the lower end, so its mass carries a larger share of the motion.
 3. In $\theta_2$ the slow mode has the weight $1.59$ for each unit of $\theta_1$, and the fast mode $2.52$. In $\theta_2 - \theta_1$ the weights are $0.59$ and $3.52$. A small leftover of the slow mode disturbs the timing about four times less.
 :::
 
@@ -293,9 +293,9 @@ The joint moves on a circle of radius $l$ about the nail, at the speed $l\dot\th
 :::
 
 ::: answer exr:lag-lab-frames
-(a) 293 and 139 frames at 240 a second, 37 and 17 at 30. (b) \qty{1.7}{cm} or $3^\circ$ at 240, \qty{13}{cm} or $27^\circ$ at 30.
+(a) 293 and 139 frames at 240 a second, 37 and 17 at 30. (b) \qty{3.3}{cm} or $7^\circ$ at 240, \qty{27}{cm} or $53^\circ$ at 30.
 :::
 
 ::: solution exr:lag-lab-frames
-(a) $1.221 \times 240 = 293$ and $0.579 \times 240 = 139$; at 30 a second, 37 and 17. (b) $4/240$ of a metre is \qty{1.7}{cm}, and $4/30$ is \qty{13}{cm}. On the lower ruler, \qty{0.28}{m} from the joint, these are $0.06$ and $0.48$ of a radian. (c) At 30 a second the fast mode is timed only to a few frames in 17, and in a large swing the lower ruler turns up to $27^\circ$ between frames. Tracker loses the mark, and the frames blur.
+(a) $1.221 \times 240 = 293$ and $0.579 \times 240 = 139$; at 30 a second, 37 and 17. (b) $8/240$ of a metre is \qty{3.3}{cm}, and $8/30$ is \qty{27}{cm}. On the lower ruler, \qty{0.29}{m} from the joint, these are $0.11$ and $0.92$ of a radian. (c) At 30 a second the fast mode is timed only to a few frames in 17, and in a large swing the lower ruler turns up to $53^\circ$ between frames. Tracker loses the mark, and the frames blur.
 :::
