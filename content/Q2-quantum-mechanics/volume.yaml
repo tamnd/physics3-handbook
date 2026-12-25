@@ -1,0 +1,28 @@
+code: Q2
+title: Quantum Mechanics
+description: >-
+  Modern Physics ended with a wave function for an electron and one equation for it. This volume turns the two into a working tool. You start with electrons behind two slits and learn what a wave function says, and what it leaves open. Then you solve the wells, steps and barriers that stand for molecules, chips and nuclei, and you meet the oscillator that models every small vibration. The formalism of states and operators follows, and with it angular momentum, the hydrogen atom, spin and identical particles. Most real problems have no exact solution, so the last part gives you the methods for good answers: small changes, trial functions and rates of transitions. You test the results on real spectra, on the half-lives of nuclei and on counts of electrons. You do the labs at home, with a laser pointer and two razor blades, two plastic pipes, a glass prism, pieces of polarizing film and two pendulums on one string. By the end you can predict the lines of an atom, and say how good the prediction is.
+slug: quantum-mechanics
+level: undergraduate
+year: 2
+budget: 606
+# The budget of the plan, docs/plan/volumes/Q2.md: chapters of 546 pages and an apparatus of 60 pages, against the 500 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [Q1]
+math3: [A2]
+units: SI
+status: draft
+# lean_lib: Q2 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-the-wave-function
+  - 02-stationary-states
+  - 03-scattering-and-tunnelling
+  - 04-the-harmonic-oscillator
+  - 05-the-formalism
+  - 06-commutators-and-uncertainty
+  - 07-angular-momentum
+  - 08-the-hydrogen-atom
+  - 09-spin-one-half
+  - 10-identical-particles
+  - 11-perturbation-theory
+  - 12-variational-and-wkb
+  - 13-transitions

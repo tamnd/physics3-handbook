@@ -1,0 +1,20 @@
+# Bach et al. (2013), New J. Phys. 15, 033018: apparatus and conditions as printed
+quantity,value,unit,place
+electron_energy,600,eV,section 2
+de_broglie_wavelength,50,pm,section 2
+slit_width,62,nm,section 2
+slit_distance_centre_to_centre,272,nm,section 2
+slit_height,4,um,section 2
+membrane_thickness,100,nm,section 2
+gold_coat,2,nm,section 2
+mask_opening_width,4.5,um,section 2
+mask_distance_from_slits,240,um,section 2
+detection_rate,1,1/s,section 3
+mean_distance_between_electrons,2300000.0,m,section 3
+system_length,1,m,section 3
+diffraction_orders_seen,5,,section 3
+electrons_picture_a,2,,figure 3
+electrons_picture_b,7,,figure 3
+electrons_picture_c,209,,figure 3
+electrons_picture_d,1004,,figure 3
+electrons_picture_e,6235,,figure 3

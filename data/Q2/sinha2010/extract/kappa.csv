@@ -1,0 +1,5 @@
+# Sinha et al. (2010), Science 329, 418, Fig. 3: kappa at the central maximum of three slits
+source,detector,kappa,standard_deviation
+laser,power meter,0.0073,0.0018
+attenuated laser,photon counter,0.0034,0.0038
+heralded single photons,photon counter,0.0064,0.0119
