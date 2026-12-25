@@ -113,7 +113,7 @@ title: Solutions
 $$ P = \frac{\qty{4700}{J} - \qty{1563}{J}}{\qty{2.234}{s} - \qty{0.867}{s}} = \qty{2295}{W} \approx \qty{2.3}{kW} , \qquad P = \frac{\qty{5802}{J} - \qty{4700}{J}}{\qty{0.95}{s}} = \qty{1160}{W} \approx \qty{1.2}{kW} . $$
 After the second 10 m, less and less of his power goes into kinetic energy.
 
-(c) The speeds are $\qty{10}{m} / \qty{0.82}{s} = \qty{12.20}{m/s}$ and $\qty{10}{m} / \qty{0.81}{s} = \qty{12.35}{m/s}$. So $K = \qty{6990}{J}$ and \qty{7164}{J}, and the change is \qty{174}{J}. A time of \qty{0.81}{s} is sure to $0.04 / 0.81 = 4.9$ %. The kinetic energy goes as $v^2$, so it is sure to twice that, about 10 % or \qty{700}{J}. The change of \qty{174}{J} is much smaller than this, so the data cannot show it. Within the data his kinetic energy stays the same.
+(c) The speeds are $\qty{10}{m} / \qty{0.82}{s} = \qty{12.20}{m/s}$ and $\qty{10}{m} / \qty{0.81}{s} = \qty{12.35}{m/s}$. So $K = \qty{6990}{J}$ and \qty{7164}{J}, and the change is \qty{174}{J}. A time of \qty{0.81}{s} is uncertain by $0.04 / 0.81 = 4.9$ %. The kinetic energy goes as $v^2$, so it is uncertain by twice that, about 10 % or \qty{700}{J}. The change of \qty{174}{J} is much smaller than this, so the data cannot show it. Within the data his kinetic energy stays the same.
 
 (d) The drag is $F_D = \qty{0.30}{kg/m} \times (\qty{12.35}{m/s})^2 = \qty{45.7}{N}$, against the motion. So drag takes energy at the rate $F_D v = \qty{45.7}{N} \times \qty{12.35}{m/s} = \qty{565}{W}$, about \qty{560}{W}. That is a quarter of the first power of (b) and half of the second. At top speed his muscles also swing his legs, lift his body at each stride and warm him.
 :::
