@@ -41,6 +41,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - A1 chapters 8 and 11 (vi): the terms of chapter 10 (vùng phình, nhánh xoắn ốc, độ tắt sáng, độ dư màu) in the text and the figure labels of chapter 11, part 1, and "độ tắt sáng" in the summary of chapter 8.
 - R1 chapter 1 (en, vi): the notes and the sources cite einstein1905d, the paper of 1905 on the electrodynamics of moving bodies, for the two postulates, in place of einstein1905a.
+- T1 Thermal Physics, the uncertainty of the seven data sets (Part of #101): each `CITATION.md` in `data/T1/` now says how well its numbers are known. For the two sets of the NIST WebBook it is what the WebBook states for each fluid. The papers of Petit and Dulong and of Andrews, the EIA tables and HeatpumpMonitor.org give none for a number, and the note says so and tells what is known instead.
 
 ## [0.1.23] - 2026-12-24
 
