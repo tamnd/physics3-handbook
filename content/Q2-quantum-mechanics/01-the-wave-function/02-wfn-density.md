@@ -8,7 +8,7 @@ The wave of @sec:wfn-two-slits covers the whole screen at once. No electron does
 
 For the second part of their experiment Bach and his colleagues turned the beam down until about one electron a second reached the detector [@bach2013]. An electron of $\qty{600}{eV}$ flies at $\qty{1.45e7}{m/s}$. It needs $\qty{69}{ns}$ for the metre from the source to the detector. So nearly all the time there was no electron in the apparatus, and hardly ever were there two.
 
-@fig:wfn-dots shows how such a record grows. It is a simulation with the wave of @eq:wfn-two-slit. After 7 electrons you see seven dots, spread without order. After 209 some gaps begin to show, but you cannot be sure yet. After 1004 the stripes are there. The measured pictures grow in the same way.
+@fig:wfn-dots shows how such a record grows. It is a simulation with the wave of @eq:wfn-two-slit. After 7 electrons you see seven dots, spread without order. After 209 the stripes begin to show, because the dark places of this simulation are fully dark. After 1004 nobody can miss them. The measured pictures grow in the same way, but their dark places are not as dark.
 
 ::: figure fig:wfn-dots {fig=q2-01-dots width=1}
 Simulated records of 7, 209 and 1004 electrons behind two slits, one dot for each electron. The place of each dot is drawn at random with the probability of @eq:wfn-two-slit, over the five central stripes. Up and down the dots are spread evenly. The numbers are those of three pictures in the experiment of 2013.
@@ -55,12 +55,12 @@ $$ \langle n \rangle = Np , \qquad \Delta n = \sqrt{Np(1 - p)} . $$ {#eq:wfn-sca
 
 When $p$ is small, $1 - p$ is close to 1, and $\Delta n = \sqrt{\langle n \rangle}$. That is the square-root rule for counts from Q1 (@sec:dcy-poisson). Expect 100, and most repeats give a number between 90 and 110. Expect 10000, and most give a number between 9900 and 10100. The scatter grows, but as a part of the count it shrinks, from 10 percent to 1 percent.
 
-@tbl:wfn-strip-counts applies the rule to the two strips of @ex:wfn-strip. The last row explains the pictures. With 7 electrons no strip expects even one count, so no pattern can show. With 209 the bright strip expects about 11 and the dark one none. The eye is not sure yet, because it does not add up the dots of a strip. With 6235 electrons there is no doubt left.
+@tbl:wfn-strip-counts applies the rule to the two strips of @ex:wfn-strip. The last row explains the pictures. With 7 electrons no strip expects even one count, so no pattern can show. With 209 the bright strip expects about 11 and the dark one none, so the stripes begin to show. With 6235 electrons there is no doubt left.
 
 | Electrons $N$ | Strip at the centre | Strip at the first dark place | What you see |
 |---|---|---|---|
 | 7 | $0.4 \pm 0.6$ | $0.003 \pm 0.055$ | seven dots |
-| 209 | $11.4 \pm 3.3$ | $0.09 \pm 0.30$ | perhaps a pattern |
+| 209 | $11.4 \pm 3.3$ | $0.09 \pm 0.30$ | stripes begin to show |
 | 1004 | $55 \pm 7$ | $0.4 \pm 0.7$ | stripes |
 | 6235 | $341 \pm 18$ | $2.7 \pm 1.6$ | clear stripes |
 
@@ -78,9 +78,11 @@ An experiment costs time, so before you start you want to know how many electron
 
 After $N$ electrons the two ideas differ by $(p_0 - p_1)N$ counts. The scatter of the larger count is about $\sqrt{p_0N}$. We ask that the difference be five times the scatter. Then chance has almost no part in the result:
 $$ (p_0 - p_1)N = 5\sqrt{p_0N} , \qquad N = \frac{25\,p_0}{(p_0 - p_1)^2} . $$ {#eq:wfn-needed}
-The numbers give $N = 25 \times 0.0265/0.0261^2 = 973$, about a thousand electrons. At one electron a second this takes a quarter of an hour. The experiment agrees: its authors saw no order in the picture of 209 electrons, and saw the pattern in the picture of 1004.
+The numbers give $N = 25 \times 0.0265/0.0261^2 = 973$, about a thousand electrons. At one electron a second this takes a quarter of an hour.
 
-The estimate leaves out what a real apparatus adds. The slits are never exactly alike, the beam has a small spread of directions, and the detector blurs each dot. The dark places are then not fully dark, and you need more electrons. @exr:wfn-how-many puts this in.
+This estimate judges by one strip only. Between the five stripes there are four dark places. If the counts added, the four strips there would together get the part 0.0902 of the electrons. With the amplitudes they get 0.0015. The same formula then gives about 290 electrons. Your eye uses all the dark places at once. That is why it finds the stripes in the second picture of @fig:wfn-dots, long before 1000 electrons.
+
+The estimate leaves out what a real apparatus adds. The slits are never exactly alike, the beam has a small spread of directions, and the detector blurs each dot. The dark places are then not fully dark, and you need more electrons. The experiment fits this. Its authors saw no order in the picture of 209 electrons, and saw the pattern in the picture of 1004 [@bach2013]. @exr:wfn-how-many puts the blur into the estimate.
 
 ::: check chk:wfn-density
 1. The density of a particle is $\qty{0.4}{nm^-1}$ everywhere between 0 and $\qty{2.5}{nm}$, and zero elsewhere. What is the probability to find it between $\qty{1.0}{nm}$ and $\qty{1.5}{nm}$? What is the unit of its $\Psi$?

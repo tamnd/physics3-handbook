@@ -9,12 +9,16 @@ import sys
 from phb.figlib import FULL, figure, style
 
 sys.path.insert(0, "figs/Q2")
-from _q2_01 import HALF_RANGE, throw  # noqa: E402
+from _q2_01 import GAP, HALF_RANGE, area, one, part, throw  # noqa: E402
 
 ALT = ("Three square pictures of simulated electrons, one dot for each. The first has 7 dots without order. The "
-       "second has 209 dots, which look scattered, with a faint hint of gaps. In the third, with 1004 dots, the dots"
-       " stand in five upright stripes, dense in the middle and thinner outside, with nearly empty gaps between "
-       "them.")
+       "second has 209 dots, which begin to gather in five upright stripes. In the third, with 1004 dots, the "
+       "stripes are plain, dense in the middle and thinner outside, with nearly empty gaps between them.")
+# The four dark strips together, for the text: 0.0902 of the electrons if the counts add, 0.0015 with the amplitudes.
+W = GAP / 20
+SAND = 2 * sum(area(one, c * GAP - W, c * GAP + W) for c in (0.5, 1.5)) / area(one, -HALF_RANGE, HALF_RANGE)
+DARK = 2 * sum(part(c * GAP - W, c * GAP + W) for c in (0.5, 1.5))
+assert (f"{SAND:.4f}", f"{DARK:.4f}") == ("0.0902", "0.0015") and 280 < 25 * SAND / (SAND - DARK) ** 2 < 295
 ALL = throw(1004)
 
 

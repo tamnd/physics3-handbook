@@ -1,7 +1,7 @@
 ---
 title: Từ xác suất đến số đếm
 source: content/Q2-quantum-mechanics/01-the-wave-function/02-wfn-density.md
-source_hash: "b01e3322"
+source_hash: "f97552af"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sóng của @sec:wfn-two-slits phủ cả màn cùng một lúc. Không electron
 
 Trong phần thứ hai của thí nghiệm, Bach và các cộng sự giảm chùm cho tới khi mỗi giây có khoảng một electron tới máy dò [@bach2013]. Một electron $\qty{600}{eV}$ bay với tốc độ $\qty{1.45e7}{m/s}$. Nó cần $\qty{69}{ns}$ để đi hết một mét từ nguồn tới máy dò. Vậy gần như lúc nào trong dụng cụ cũng không có electron nào, và hầu như không bao giờ có hai electron.
 
-@fig:wfn-dots cho thấy một bản ghi như thế lớn dần ra sao. Đây là một mô phỏng với sóng của @eq:wfn-two-slit. Sau 7 electron, bạn thấy bảy chấm nằm lộn xộn. Sau 209 electron, vài khoảng trống bắt đầu lộ ra, nhưng bạn chưa thể chắc chắn. Sau 1004 electron, các vân đã hiện rõ. Các ảnh đo thật cũng lớn dần như thế.
+@fig:wfn-dots cho thấy một bản ghi như thế lớn dần ra sao. Đây là một mô phỏng với sóng của @eq:wfn-two-slit. Sau 7 electron, bạn thấy bảy chấm nằm lộn xộn. Sau 209 electron, các vân bắt đầu lộ ra, vì trong mô phỏng này các chỗ tối là tối hẳn. Sau 1004 electron, ai cũng nhìn thấy chúng. Các ảnh đo thật cũng lớn dần như thế, nhưng chỗ tối của chúng không tối bằng.
 
 ::: figure fig:wfn-dots {fig=q2-01-dots width=1}
 Bản ghi mô phỏng của 7, 209 và 1004 electron phía sau hai khe, mỗi electron một chấm. Vị trí theo chiều ngang của mỗi chấm được lấy ngẫu nhiên với xác suất của @eq:wfn-two-slit, trên năm vân ở giữa. Theo chiều dọc, các chấm rải đều. Các con số là số electron của ba bức ảnh trong thí nghiệm năm 2013.
@@ -59,12 +59,12 @@ $$ \langle n \rangle = Np , \qquad \Delta n = \sqrt{Np(1 - p)} . $$ {#eq:wfn-sca
 
 Khi $p$ nhỏ, $1 - p$ gần bằng 1, và $\Delta n = \sqrt{\langle n \rangle}$. Đó là quy tắc căn bậc hai cho số đếm trong Q1 (@sec:dcy-poisson). Nếu bạn trông đợi 100, phần lớn các lần đo lại cho một số từ 90 đến 110. Nếu bạn trông đợi 10 000, phần lớn cho một số từ 9900 đến 10 100. Độ tản mạn tăng lên, nhưng so với số đếm thì nó giảm, từ 10 phần trăm xuống 1 phần trăm.
 
-@tbl:wfn-strip-counts áp dụng quy tắc này cho hai dải của @ex:wfn-strip. Bảng này giải thích các hình ở trên. Với 7 electron, không dải nào trông đợi được dù chỉ một số đếm, nên không hình ảnh nào có thể hiện ra. Với 209 electron, dải sáng trông đợi khoảng 11 còn dải tối thì không có số đếm nào. Mắt ta chưa chắc chắn, vì mắt không cộng các chấm trong một dải. Với 6235 electron thì không còn gì phải nghi ngờ.
+@tbl:wfn-strip-counts áp dụng quy tắc này cho hai dải của @ex:wfn-strip. Bảng này giải thích các hình ở trên. Với 7 electron, không dải nào trông đợi được dù chỉ một số đếm, nên không hình ảnh nào có thể hiện ra. Với 209 electron, dải sáng trông đợi khoảng 11 còn dải tối thì không có số đếm nào, nên các vân bắt đầu lộ ra. Với 6235 electron thì không còn gì phải nghi ngờ.
 
 | Số electron $N$ | Dải ở giữa màn | Dải ở chỗ tối đầu tiên | Bạn thấy gì |
 |---|---|---|---|
 | 7 | $0{,}4 \pm 0{,}6$ | $0{,}003 \pm 0{,}055$ | bảy chấm |
-| 209 | $11{,}4 \pm 3{,}3$ | $0{,}09 \pm 0{,}30$ | có lẽ là một hình ảnh |
+| 209 | $11{,}4 \pm 3{,}3$ | $0{,}09 \pm 0{,}30$ | các vân bắt đầu lộ ra |
 | 1004 | $55 \pm 7$ | $0{,}4 \pm 0{,}7$ | các vân |
 | 6235 | $341 \pm 18$ | $2{,}7 \pm 1{,}6$ | các vân rõ nét |
 
@@ -82,9 +82,11 @@ Thí nghiệm tốn thời gian, nên trước khi bắt đầu, bạn muốn bi
 
 Sau $N$ electron, hai ý tưởng cho kết quả khác nhau $(p_0 - p_1)N$ số đếm. Độ tản mạn của số đếm lớn hơn là khoảng $\sqrt{p_0N}$. Ta đòi hỏi độ chênh gấp năm lần độ tản mạn. Khi đó sự ngẫu nhiên hầu như không còn vai trò gì trong kết quả:
 $$ (p_0 - p_1)N = 5\sqrt{p_0N} , \qquad N = \frac{25\,p_0}{(p_0 - p_1)^2} . $$ {#eq:wfn-needed}
-Thay số, ta được $N = 25 \times 0{,}0265/0{,}0261^2 = 973$, khoảng một nghìn electron. Với mỗi giây một electron, việc này mất khoảng mười lăm phút. Thí nghiệm cũng cho thấy như vậy: các tác giả chưa thấy trật tự nào trong bức ảnh 209 electron, và thấy các vân trong bức ảnh 1004 electron.
+Thay số, ta được $N = 25 \times 0{,}0265/0{,}0261^2 = 973$, khoảng một nghìn electron. Với mỗi giây một electron, việc này mất khoảng mười lăm phút.
 
-Ước lượng này bỏ qua những gì dụng cụ thật thêm vào. Hai khe không bao giờ giống hệt nhau, chùm electron có hướng hơi toả ra, và máy dò làm nhoè mỗi chấm. Khi đó các chỗ tối không tối hẳn, và bạn cần nhiều electron hơn. @exr:wfn-how-many tính đến điều này.
+Ước lượng này chỉ dựa vào một dải. Giữa năm vân có bốn chỗ tối. Nếu các số đếm cộng với nhau, bốn dải ở đó nhận tổng cộng phần 0,0902 số electron. Nếu các biên độ cộng với nhau, chúng chỉ nhận 0,0015. Khi đó, cũng công thức ấy cho khoảng 290 electron. Mắt bạn dùng mọi chỗ tối cùng một lúc. Vì vậy mắt nhận ra các vân ngay trong hình thứ hai của @fig:wfn-dots, từ lâu trước khi có 1000 electron.
+
+Ước lượng này bỏ qua những gì dụng cụ thật thêm vào. Hai khe không bao giờ giống hệt nhau, chùm electron có hướng hơi toả ra, và máy dò làm nhoè mỗi chấm. Khi đó các chỗ tối không tối hẳn, và bạn cần nhiều electron hơn. Thí nghiệm phù hợp với điều này: các tác giả chưa thấy trật tự nào trong bức ảnh 209 electron, và thấy các vân trong bức ảnh 1004 electron [@bach2013]. @exr:wfn-how-many đưa độ nhoè này vào ước lượng.
 
 ::: check chk:wfn-density
 1. Mật độ xác suất của một hạt là $\qty{0.4}{nm^-1}$ ở mọi chỗ giữa 0 và $\qty{2.5}{nm}$, và bằng không ở những chỗ khác. Xác suất tìm thấy hạt giữa $\qty{1.0}{nm}$ và $\qty{1.5}{nm}$ là bao nhiêu? $\Psi$ của nó có đơn vị gì?
