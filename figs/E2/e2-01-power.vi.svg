@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.31pt" height="165pt" viewBox="0 0 256.31 165">
 <!-- figure e2-01-power from figs/E2/e2-01-power.py, function power_curve; fig:ckt-power -->
-<metadata id="m3-figure">{"name": "e2-01-power", "source": "figs/E2/e2-01-power.py", "function": "power_curve", "labels": ["fig:ckt-power"], "sha256": "cbc46dacb696ca0da64328a3df513906958bd10d14c672efa3795dc2c2281a85", "sidecar": "915c0b197115560e8f18d9dce16abdc2868404594d2554b0fe597027d1e9984a", "alt": "A graph against the load resistance on a logarithmic scale, from 10 ohms to 100 kilohms. The solid curve, the power in the load on the left scale in milliwatts, rises from near zero, peaks at 18 milliwatts at 0.5 kilohms, which is R Th, and falls again. The dashed curve, on the right scale from 0 to 1, is the fraction of the power that reaches the load: it rises from near 0 through one half at the peak towards 1."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-power", "source": "figs/E2/e2-01-power.py", "function": "power_curve", "labels": ["fig:ckt-power"], "sha256": "cbc46dacb696ca0da64328a3df513906958bd10d14c672efa3795dc2c2281a85", "sidecar": "4da45747044e0de688f576e1b92798c1ada750583ac3607fc1bf788ab7b4230b", "alt": "A graph against the load resistance on a logarithmic scale, from 10 ohms to 100 kilohms. The solid curve, the power in the load on the left scale in milliwatts, rises from near zero, peaks at 18 milliwatts at 0.5 kilohms, which is R Th, and falls again. The dashed curve, on the right scale from 0 to 1, is the fraction of the power that reaches the load: it rises from near 0 through one half at the peak towards 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

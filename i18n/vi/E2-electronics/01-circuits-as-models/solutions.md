@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/01-circuits-as-models/solutions.md
-source_hash: "7b84c69b"
+source_hash: "19b2b2da"
 translator: agent
 reviewed_by: ""
 ---

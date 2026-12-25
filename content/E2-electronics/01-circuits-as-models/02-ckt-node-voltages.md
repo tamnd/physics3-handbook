@@ -24,7 +24,7 @@ The **node-voltage method** finds every node voltage of a network of resistors a
 2. For each node with an unknown voltage, write the junction rule: the currents that leave the node through all its parts add up to zero. The current that leaves node $j$ through a resistor $R$ to node $k$ is $(V_j - V_k)/R$, that is, $G(V_j - V_k)$; the current to the reference node is $V_j/R$. A current source that pushes the current $I_\mathrm{s}$ into the node counts as $-I_\mathrm{s}$ on the side of the currents that leave.
 3. Solve the equations, one for each unknown.
 
-Then every current follows from Ohm's law. The rule of step 2 does not care which way the current really flows. If it flows into the node, its term is negative, and the sum is still zero. E1 used the method once, as a short way through @ex:cur-two-loop. Here it is again, as a method.
+Then every current follows from Ohm's law. The rule of step 2 does not care which way the current flows in fact. If it flows into the node, its term is negative, and the sum is still zero. E1 used the method once, as a short way through @ex:cur-two-loop. Here it is again, as a method.
 
 ::: figure fig:ckt-nodes {fig=e2-01-nodes width=1}
 The network of E1, @fig:cur-two-loop, with the node $b$ as the reference node (ground symbol). The only unknown is the node voltage $V$ of node $a$. The node voltages are written beside the nodes, and the arrows give the three currents that the node equation finds: $\qty{2.0}{A}$ in from the left, $\qty{1.33}{A}$ down through the load and $\qty{0.67}{A}$ out to the right, into the source of $\qty{6.0}{V}$.
@@ -50,7 +50,7 @@ where $\mathbf{V}$ is the list of unknown node voltages, $\mathbf{I}$ the list o
 - the entry $G_{jk}$ off the diagonal is minus the conductance of the resistor between nodes $j$ and $k$, or zero if there is none;
 - the entry $I_j$ is the current that the sources push into node $j$: $I_\mathrm{s}$ for a current source, and $V_\mathrm{s}/R$ for a voltage source $V_\mathrm{s}$ joined to the node through a resistor $R$.
 
-So $\mathsf{G}$ is symmetric, since the resistor between $j$ and $k$ is also the resistor between $k$ and $j$. If each node is joined to the reference node by some path of resistors, the system has exactly one solution: this is Kirchhoff's result that E1 gave in @rem:cur-unique. A simulator such as SPICE writes this matrix for a network of thousands of nodes and solves it in a moment. By hand, two or three nodes are the limit.
+So $\mathsf{G}$ is symmetric, since the resistor between $j$ and $k$ is also the resistor between $k$ and $j$. If each node is joined to the reference node by some path of resistors, the system has exactly one solution: this is Kirchhoff's result that E1 gave in @rem:cur-unique. A simulator such as SPICE writes this matrix for a network of thousands of nodes and solves it in a moment. By hand, two or three nodes are the limit, like the three of the ladder in @fig:ckt-ladder.
 
 ::: figure fig:ckt-ladder {fig=e2-01-ladder width=1}
 A ladder of resistors of $\qty{1}{kΩ}$ and $\qty{2}{kΩ}$ fed by $\qty{8.0}{V}$, with three unknown nodes, and its conductance matrix in millisiemens. Each node voltage is half the one before it: $\qty{4.0}{V}$, $\qty{2.0}{V}$ and $\qty{1.0}{V}$.
@@ -70,12 +70,12 @@ The halving in each step is not a trick of the numbers. A ladder of $R$ and $2R$
 
 ## Linear circuits and superposition
 
-Every node equation is a sum of terms, each a conductance times a node voltage or a source. Nothing is squared, and no node voltage multiplies another. A circuit whose equations are of this kind is a **linear circuit**: all its parts are resistors, ideal sources and, in Chapter 2, capacitors and inductors. Its node voltages are then linear in its sources. Double every source, and every voltage and current doubles. And each node voltage is a sum of parts, one for each source, as if that source were alone. This is the [[superposition-principle|superposition principle]] of E1, @sec:chg-superposition, now for circuits.
+Every node equation is a sum of terms, each a conductance times a node voltage or a source. Nothing is squared, and no node voltage multiplies another. A circuit whose equations are of this kind is a **linear circuit**: all its parts are resistors, ideal sources and, in Chapter 2, capacitors and inductors. Its node voltages are then linear in its sources. Double every source, and every voltage and current doubles. And each node voltage is a sum of parts, one for each source, as if that source were the only one. This is the [[superposition-principle|superposition principle]] of E1, @sec:chg-superposition, now for circuits.
 
 To use it, keep one source and set all the others to zero. A voltage source set to zero keeps zero volts across itself whatever the current: it becomes a wire. A current source set to zero keeps zero current: it becomes an open circuit. Solve each simpler circuit, and add the answers (@fig:ckt-superposition).
 
 ::: figure fig:ckt-superposition {fig=e2-01-superposition width=1}
-Superposition in the network of @fig:ckt-nodes. (a) The source of $\qty{12}{V}$ alone, with the other source made a wire: node $a$ is at $\qty{6.0}{V}$. (b) The source of $\qty{6.0}{V}$ alone: node $a$ is at $\qty{2.0}{V}$. With both sources, node $a$ is at the sum, $\qty{8.0}{V}$.
+Superposition in the network of @fig:ckt-nodes. (a) The source of $\qty{12}{V}$ acting by itself, with the other source made a wire: node $a$ is at $\qty{6.0}{V}$. (b) The source of $\qty{6.0}{V}$ acting by itself: node $a$ is at $\qty{2.0}{V}$. With both sources, node $a$ is at the sum, $\qty{8.0}{V}$.
 :::
 
 In @fig:ckt-superposition a, the source of $\qty{12}{V}$ sees $\qty{2.0}{Ω}$ in series with $\qty{3.0}{Ω}$ and $\qty{6.0}{Ω}$ in parallel, which is $\qty{2.0}{Ω}$, so node $a$ gets half of $\qty{12}{V}$. In @fig:ckt-superposition b, the source of $\qty{6.0}{V}$ sees $\qty{3.0}{Ω}$ in series with $\qty{1.5}{Ω}$, and node $a$ gets a third of $\qty{6.0}{V}$. The sum, $\qty{6.0}{V} + \qty{2.0}{V} = \qty{8.0}{V}$, is the answer of @ex:ckt-two-loop-node. The lamp of @sec:ckt-parts-as-models is not linear, and superposition fails for it: half the voltage across the lamp does not give half the current.

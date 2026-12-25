@@ -31,7 +31,7 @@ def ladder(c):
     ph.wire(c, [(0, 0), (0, 0.4)])
     ph.battery(c, (0, 0.4), (0, 1.2), r"8.0\ \mathrm{V}", size=0.12, plate=0.22, side=1)
     ph.wire(c, [(0, 1.2), (0, 1.6)])
-    xs = (1.2, 2.4, 3.6)
+    xs = (1.0, 2.0, 3.0)
     x = 0.0
     for k, xn in enumerate(xs):
         ph.resistor(c, (x, 1.6), (xn, 1.6), r"1\ \mathrm{k}\Omega", size=0.6, side=1)
@@ -40,8 +40,8 @@ def ladder(c):
         ph.junction(c, (xn, 0))
         c.label((xn, 2.1), rf"{k + 1}:\ {v[k]:.1f}\ \mathrm{{V}}", pos="center", size="footnotesize", color="accent")
         x = xn
-    ph.wire(c, [(3.6, 1.6), (4.4, 1.6)])
-    ph.resistor(c, (4.4, 1.6), (4.4, 0), r"2\ \mathrm{k}\Omega", size=0.6, side=1)
-    ph.wire(c, [(0, 0), (4.4, 0)])
-    ground(c, (2.4, 0))
-    c.label((5.3, 0.8), MATRIX, pos="right", box=(1.9, 0.7))
+    ph.wire(c, [(3.0, 1.6), (3.8, 1.6)])
+    ph.resistor(c, (3.8, 1.6), (3.8, 0), r"2\ \mathrm{k}\Omega", size=0.6, side=1)
+    ph.wire(c, [(0, 0), (3.8, 0)])
+    ground(c, (2.0, 0))
+    c.label((4.5, 0.8), MATRIX, pos="right", box=(1.9, 0.7))

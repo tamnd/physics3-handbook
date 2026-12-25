@@ -15,7 +15,7 @@ The battery of the opening has two numbers, $\mathcal{E}$ and $r$, and two readi
 ::: derivation der:ckt-thevenin (Why a linear network is one source and one resistor) {lean="none: physics3-lean does not state a network of resistors yet; it is asked for, with the node equations"}
 Let the load draw the current $I$ out of terminal $a$ and back into terminal $b$, and let $V$ be the voltage of $a$ above $b$. The network inside feels the load only through this current. So replace the load by an ideal current source of $I$: the network cannot tell the difference, and its voltage $V$ is the same.
 
-Now the network with the current source is a linear circuit, so its voltage $V$ is a sum of parts, one for each source (@sec:ckt-node-voltages). Collect them in two groups. The sources inside the network, with the current source set to zero, give the voltage with nothing drawn from the terminals: the open-circuit voltage, $V_\mathrm{oc}$. The current source alone, with every source inside set to zero, sees a network of resistors only. It pushes the current $I$ out of $a$, so the voltage of $a$ falls by an amount proportional to $I$; call the ratio $R_\mathrm{Th}$. It is the resistance between the terminals with the sources inside set to zero. The sum of the two groups is
+Now the network with the current source is a linear circuit, so its voltage $V$ is a sum of parts, one for each source (@sec:ckt-node-voltages). Collect them in two groups. The sources inside the network, with the current source set to zero, give the voltage with nothing drawn from the terminals: the open-circuit voltage, $V_\mathrm{oc}$. The current source by itself, with every source inside set to zero, sees a network of resistors only. It pushes the current $I$ out of $a$, so the voltage of $a$ falls by an amount proportional to $I$; call the ratio $R_\mathrm{Th}$. It is the resistance between the terminals with the sources inside set to zero. The sum of the two groups is
 $$ V = V_\mathrm{oc} - R_\mathrm{Th} I . $$ {#eq:ckt-thevenin}
 This is the line of an ideal source of $V_\mathrm{Th} = V_\mathrm{oc}$ in series with a resistor $R_\mathrm{Th}$, the load line of @eq:ckt-load-line. Nothing in the steps depended on what the load is, so the result holds for any load, even a lamp or a diode outside the box. Only the inside must be linear.
 :::
@@ -29,13 +29,13 @@ $$ V_\mathrm{Th} = V_\mathrm{oc} , \qquad R_\mathrm{Th} = \frac{V_\mathrm{oc}}{I
 
 There are three ways to find $R_\mathrm{Th}$, and each has its use.
 
-1. From $V_\mathrm{oc}$ and $I_\mathrm{sc}$, by @eq:ckt-thevenin-numbers. This is quick on paper. On a real source it can be dangerous: a wire across a 9 V battery draws more than an ampere, heats the battery and the wire, and changes the very $r$ that you want.
+1. From $V_\mathrm{oc}$ and $I_\mathrm{sc}$, by @eq:ckt-thevenin-numbers. This is quick on paper. On a real source it can be dangerous: a wire across a 9 V battery draws more than an ampere, heats the battery and the wire, and changes the same $r$ that you want to find.
 2. From the circuit diagram: set every source inside to zero, a voltage source to a wire and a current source to an open circuit, and find the resistance between the terminals by the rules of series and parallel.
 3. From two loads: read $V_1$ with a load that takes $I_1$ and $V_2$ with a load that takes $I_2$. Both points lie on the line @eq:ckt-thevenin, so $R_\mathrm{Th} = (V_1 - V_2)/(I_2 - I_1)$, as in @ex:ckt-two-readings. This is the safe way on a real source, and the lab of this chapter uses it.
 
 ## The divider as a source
 
-E1 found in @ex:cur-divider that a divider of two resistors of $\qty{10}{kΩ}$ on $\qty{9.0}{V}$ gives $\qty{4.5}{V}$ with no load and only $\qty{3.0}{V}$ with a load of $\qty{10}{kΩ}$. The Thévenin equivalent says why in one line.
+E1 found in @ex:cur-divider that a divider of two resistors of $\qty{10}{kΩ}$ on $\qty{9.0}{V}$ gives $\qty{4.5}{V}$ with no load and only $\qty{3.0}{V}$ with a load of $\qty{10}{kΩ}$. The Thévenin equivalent says why in one line (@fig:ckt-thevenin-divider).
 
 ::: figure fig:ckt-thevenin-divider {fig=e2-01-thevenin-divider width=1}
 (a) The divider of E1, $\qty{10}{kΩ}$ and $\qty{10}{kΩ}$ on $\qty{9.0}{V}$, with a load $R_\mathrm{L}$. (b) Its Thévenin equivalent, $\qty{4.5}{V}$ in series with $\qty{5.0}{kΩ}$, with the same load. With $R_\mathrm{L} = \qty{10}{kΩ}$ both give $\qty{3.0}{V}$.
@@ -63,11 +63,11 @@ Every voltmeter is a load. E1 found in @ex:cur-voltmeter-load that a meter of $\
 *Check.* This is the reading of E1. For a meter much larger than $R_\mathrm{Th}$ the fraction is close to $R_\mathrm{Th}/R_\mathrm{m}$, here $0.05$: the error depends only on the ratio of the two.
 :::
 
-So a reading is good when the input resistance of the meter is large next to the Thévenin resistance of what it reads. A multimeter of $\qty{10}{MΩ}$ is a perfect meter for a battery, and a poor one for a divider of megohms. The second part of this chapter returns to the meter and its limits.
+So a reading is good when the input resistance of the meter is large next to the Thévenin resistance of what it reads. A multimeter of $\qty{10}{MΩ}$ is a perfect meter for a battery, and a poor one for a divider of megohms. A later section of this chapter returns to the meter and its limits.
 
 ## The box of the prediction
 
-Now the box of @fig:ckt-predict. It is linear inside, batteries and resistors, so it has a Thévenin equivalent, and its two readings fix it.
+Now the box of @fig:ckt-predict. It is linear inside, batteries and resistors, so it has a Thévenin equivalent, and its two readings fix it (@fig:ckt-two-loads).
 
 ::: figure fig:ckt-two-loads {fig=e2-01-two-loads width=1}
 The box of @fig:ckt-predict on the plot of $V$ against $I$. The two readings, $\qty{6.0}{V}$ open and $\qty{4.0}{V}$ with $\qty{1.0}{kΩ}$, fix the line $V = V_\mathrm{Th} - R_\mathrm{Th}I$ of the box. The thin lines through the origin are the loads of $\qty{1.0}{kΩ}$ and $\qty{2.0}{kΩ}$. The second load crosses the line of the box at $\qty{4.8}{V}$.

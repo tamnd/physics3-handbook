@@ -1,7 +1,7 @@
 ---
 title: Mạch điện là những mô hình
 source: content/E2-electronics/01-circuits-as-models/index.md
-source_hash: "76e1127d"
+source_hash: "7a42c52f"
 translator: agent
 reviewed_by: ""
 ---

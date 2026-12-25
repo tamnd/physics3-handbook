@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-These exercises are on the first three sections. The second part of the chapter adds the exercises on the Norton equivalent, the multimeter and the lab.
+These exercises are on the first three sections.
 
 ## Parts as models
 
@@ -21,7 +21,7 @@ A small device takes a steady current from an Energizer 522. Use the charges rea
 ## Node voltages
 
 ::: exercise exr:ckt-two-node {level=2 kind=computation}
-In @fig:ckt-exr-network a source of $\qty{9.0}{V}$ feeds node 1 through $\qty{1.0}{kΩ}$. Node 1 has $\qty{2.0}{kΩ}$ to the reference node and $\qty{1.0}{kΩ}$ to node 2. Node 2 has $\qty{1.0}{kΩ}$ to the reference node, and an ideal current source pushes $\qty{1.0}{mA}$ into it. (a) Write the conductance matrix and the list of source currents, in millisiemens and milliamperes. (b) Find the two node voltages. (c) Check the answer by superposition: find the node voltages with each source alone, and add.
+In @fig:ckt-exr-network a source of $\qty{9.0}{V}$ feeds node 1 through $\qty{1.0}{kΩ}$. Node 1 has $\qty{2.0}{kΩ}$ to the reference node and $\qty{1.0}{kΩ}$ to node 2. Node 2 has $\qty{1.0}{kΩ}$ to the reference node, and an ideal current source pushes $\qty{1.0}{mA}$ into it. (a) Write the conductance matrix and the list of source currents, in millisiemens and milliamperes. (b) Find the two node voltages. (c) Check the answer by superposition: find the node voltages with each source acting by itself, and add.
 :::
 
 ::: figure fig:ckt-exr-network {fig=e2-01-exr-network width=0.9}

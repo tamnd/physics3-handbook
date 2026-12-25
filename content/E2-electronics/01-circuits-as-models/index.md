@@ -22,7 +22,7 @@ After this chapter you can:
 - use ideal voltage and current sources, wires and open circuits as models, and model a battery as an ideal source with a resistor;
 - find the operating point of a source and a load, also for a load that does not obey Ohm's law, by a load line;
 - write the node equations of a network of resistors and sources, with a reference node and conductances, and solve them by hand and as a matrix;
-- balance a Wheatstone bridge, and say why it measures a small change better than a voltmeter alone;
+- balance a Wheatstone bridge, and say why it measures a small change better than a voltmeter by itself;
 - replace a linear network seen from two terminals by its Thévenin equivalent, and find its two numbers from two measurements;
 - find the power that a network gives to any load, and the load that takes the most.
 

@@ -1,12 +1,12 @@
 ---
 title: Mạch tương đương Thévenin
 source: content/E2-electronics/01-circuits-as-models/03-ckt-thevenin.md
-source_hash: "acd974b9"
+source_hash: "9eb9fb64"
 translator: agent
 reviewed_by: ""
 ---
 
-Cục pin ở phần mở đầu có hai con số, $\mathcal{E}$ và $r$, và hai số đo đã tìm ra chúng. Bên trong, một cục pin là một vật đơn giản. Nhưng chiếc hộp ở @fig:ckt-predict có thể chứa ba cục pin và mười điện trở, và đầu ra của một bộ khuếch đại còn chứa nhiều hơn thế. Mục này cho thấy điều đó không quan trọng. Nhìn từ hai cực, mọi mạng tuyến tính tác dụng như một nguồn áp lí tưởng mắc nối tiếp với một điện trở, và hai con số nói lên mọi điều nó có thể làm với một tải.
+Cục pin ở phần mở đầu có hai con số, $\mathcal{E}$ và $r$, và hai số chỉ đã tìm ra chúng. Bên trong, một cục pin là một vật đơn giản. Nhưng chiếc hộp ở @fig:ckt-predict có thể chứa ba cục pin và mười điện trở, và đầu ra của một bộ khuếch đại còn chứa nhiều hơn thế. Mục này cho thấy điều đó không quan trọng. Nhìn từ hai cực, mọi mạng tuyến tính tác dụng như một nguồn áp lí tưởng mắc nối tiếp với một điện trở, và hai con số nói lên mọi điều nó có thể làm với một tải.
 
 ## Một nguồn và một điện trở
 
@@ -39,7 +39,7 @@ Có ba cách tìm $R_\mathrm{Th}$, và mỗi cách có chỗ dùng của nó.
 
 ## Mạch chia điện áp như một nguồn
 
-Ở @ex:cur-divider, E1 thấy rằng một mạch chia điện áp gồm hai điện trở $\qty{10}{kΩ}$ trên $\qty{9.0}{V}$ cho $\qty{4.5}{V}$ khi không có tải và chỉ $\qty{3.0}{V}$ với một tải $\qty{10}{kΩ}$. Mạch tương đương Thévenin giải thích vì sao trong một dòng.
+Ở @ex:cur-divider, E1 thấy rằng một mạch chia điện áp gồm hai điện trở $\qty{10}{kΩ}$ trên $\qty{9.0}{V}$ cho $\qty{4.5}{V}$ khi không có tải và chỉ $\qty{3.0}{V}$ với một tải $\qty{10}{kΩ}$. Mạch tương đương Thévenin giải thích vì sao trong một dòng (@fig:ckt-thevenin-divider).
 
 ::: figure fig:ckt-thevenin-divider {fig=e2-01-thevenin-divider width=1}
 (a) Mạch chia điện áp của E1, $\qty{10}{kΩ}$ và $\qty{10}{kΩ}$ trên $\qty{9.0}{V}$, với một tải $R_\mathrm{L}$. (b) Mạch tương đương Thévenin của nó, $\qty{4.5}{V}$ mắc nối tiếp với $\qty{5.0}{kΩ}$, với cùng tải đó. Với $R_\mathrm{L} = \qty{10}{kΩ}$, cả hai cho $\qty{3.0}{V}$.
@@ -67,14 +67,14 @@ Mọi vôn kế đều là một tải. Ở @ex:cur-voltmeter-load, E1 thấy r�
 *Kiểm tra.* Đây là số chỉ của E1. Với một đồng hồ lớn hơn nhiều so với $R_\mathrm{Th}$, tỉ lệ gần bằng $R_\mathrm{Th}/R_\mathrm{m}$, ở đây là $0{,}05$: sai số chỉ phụ thuộc vào tỉ số của hai điện trở.
 :::
 
-Vậy một số đo là tốt khi điện trở vào của đồng hồ lớn so với điện trở Thévenin của thứ nó đo. Một đồng hồ vạn năng $\qty{10}{MΩ}$ là một đồng hồ hoàn hảo cho một cục pin, và là một đồng hồ kém cho một mạch chia điện áp cỡ megaôm. Phần hai của chương này quay lại với đồng hồ đo và các giới hạn của nó.
+Vậy một số chỉ đáng tin khi điện trở vào của đồng hồ lớn so với điện trở Thévenin của thứ nó đo. Một đồng hồ vạn năng $\qty{10}{MΩ}$ là một đồng hồ hoàn hảo cho một cục pin, và là một đồng hồ kém cho một mạch chia điện áp cỡ megaôm. Một mục sau của chương này quay lại với đồng hồ đo và các giới hạn của nó.
 
 ## Chiếc hộp của phần dự đoán
 
-Bây giờ là chiếc hộp ở @fig:ckt-predict. Bên trong nó tuyến tính, gồm pin và điện trở, nên nó có một mạch tương đương Thévenin, và hai số đo của nó xác định mạch đó.
+Bây giờ là chiếc hộp ở @fig:ckt-predict. Bên trong nó tuyến tính, gồm pin và điện trở, nên nó có một mạch tương đương Thévenin, và hai số chỉ của nó xác định mạch đó (@fig:ckt-two-loads).
 
 ::: figure fig:ckt-two-loads {fig=e2-01-two-loads width=1}
-Chiếc hộp ở @fig:ckt-predict trên đồ thị $V$ theo $I$. Hai số đo, $\qty{6.0}{V}$ khi để hở và $\qty{4.0}{V}$ với $\qty{1.0}{kΩ}$, xác định đường $V = V_\mathrm{Th} - R_\mathrm{Th}I$ của hộp. Các đường mảnh qua gốc là các tải $\qty{1.0}{kΩ}$ và $\qty{2.0}{kΩ}$. Tải thứ hai cắt đường của hộp ở $\qty{4.8}{V}$.
+Chiếc hộp ở @fig:ckt-predict trên đồ thị $V$ theo $I$. Hai số chỉ, $\qty{6.0}{V}$ khi để hở và $\qty{4.0}{V}$ với $\qty{1.0}{kΩ}$, xác định đường $V = V_\mathrm{Th} - R_\mathrm{Th}I$ của hộp. Các đường mảnh qua gốc là các tải $\qty{1.0}{kΩ}$ và $\qty{2.0}{kΩ}$. Tải thứ hai cắt đường của hộp ở $\qty{4.8}{V}$.
 :::
 
 ::: example ex:ckt-box (Chiếc hộp của phần dự đoán)

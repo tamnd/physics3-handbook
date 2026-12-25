@@ -1,7 +1,7 @@
 ---
 title: Linh kiện là những mô hình
 source: content/E2-electronics/01-circuits-as-models/01-ckt-parts-as-models.md
-source_hash: "25e356bf"
+source_hash: "a9580e92"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,16 +40,16 @@ Một cục pin không phải là nguồn áp lí tưởng. Hiệu điện thế
 (a) Mô hình của một cục pin: một nguồn áp lí tưởng $\mathcal{E}$ mắc nối tiếp với một điện trở $r$, bên trong hộp nét đứt, với hai cực ở bên ngoài. (b) Hiệu điện thế giữa hai cực theo dòng điện của nó, với cục pin của @fig:ckt-opening, $\mathcal{E} = \qty{9.40}{V}$ và $r = \qty{4.0}{Ω}$ (nét liền), bên cạnh một nguồn áp lí tưởng $\qty{9.40}{V}$ (nét đứt). Đường của mô hình sẽ về không ở $\mathcal{E}/r = \qty{2.35}{A}$; ở đó một cục pin thật đã cách xa mô hình.
 :::
 
-Một đường thẳng có hai con số, và hai số đo xác định chúng. Hãy đọc hiệu điện thế với hai tải, và bạn có $\mathcal{E}$ và $r$.
+Một đường thẳng có hai con số, và hai số chỉ xác định chúng. Hãy đọc hiệu điện thế với hai tải, và bạn có $\mathcal{E}$ và $r$.
 
-::: example ex:ckt-two-readings (Suất điện động và điện trở trong từ hai số đo)
-*Bài toán.* Cục pin của @fig:ckt-opening chỉ $V_1 = \qty{9.36}{V}$ với tải $R_1 = \qty{1000}{Ω}$, và $V_2 = \qty{8.66}{V}$ với tải $R_2 = \qty{47}{Ω}$. Đây là các số đo mô phỏng từ một mô hình. Tìm $\mathcal{E}$ và $r$.
+::: example ex:ckt-two-readings (Suất điện động và điện trở trong từ hai số chỉ)
+*Bài toán.* Cục pin của @fig:ckt-opening chỉ $V_1 = \qty{9.36}{V}$ với tải $R_1 = \qty{1000}{Ω}$, và $V_2 = \qty{8.66}{V}$ với tải $R_2 = \qty{47}{Ω}$. Đây là các số chỉ mô phỏng từ một mô hình. Tìm $\mathcal{E}$ và $r$.
 
 *Lời giải.* Các dòng điện là $I_1 = V_1/R_1 = \qty{9.36}{mA}$ và $I_2 = V_2/R_2 = \qty{184.3}{mA}$. Cả hai điểm nằm trên đường $V = \mathcal{E} - Ir$. Trừ hai phương trình cho nhau: $V_1 - V_2 = (I_2 - I_1)\,r$, nên
 $$ r = \frac{V_1 - V_2}{I_2 - I_1} = \qty{4.00}{Ω} . $$
 Khi đó $\mathcal{E} = V_1 + I_1 r = \qty{9.40}{V}$.
 
-*Kiểm tra.* Mô hình phải cho được các số đo khác của @fig:ckt-opening. Với $\qty{100}{Ω}$, nó cho dòng điện $\qty{9.40}{V}/\qty{104}{Ω} = \qty{90.4}{mA}$ và hiệu điện thế $\qty{9.40}{V} \times 100/104 = \qty{9.04}{V}$, đúng bằng số đo. Suất điện động cao hơn chữ "9 V" trên nhãn một chút, như với mọi cục pin kiềm mới.
+*Kiểm tra.* Mô hình phải cho được các số chỉ khác của @fig:ckt-opening. Với $\qty{100}{Ω}$, nó cho dòng điện $\qty{9.40}{V}/\qty{104}{Ω} = \qty{90.4}{mA}$ và hiệu điện thế $\qty{9.40}{V} \times 100/104 = \qty{9.04}{V}$, đúng bằng số chỉ. Suất điện động cao hơn chữ "9 V" trên nhãn một chút, như với mọi cục pin kiềm mới.
 :::
 
 Mô hình đúng trong vài giây. Qua nhiều phút và nhiều giờ, một cục pin hoàn toàn không phải là một cặp $\mathcal{E}$ và $r$ cố định, và bảng dữ liệu của nó cho thấy điều đó.
@@ -62,7 +62,7 @@ Nhà sản xuất một linh kiện cho biết nó làm gì trong một bảng d
 Điện lượng mà một cục Energizer 522 cho ở một dòng điện không đổi cho tới khi hiệu điện thế của nó giảm xuống $\qty{4.8}{V}$, ở $\qty{21}{°C}$, đọc từ các đường cong trong bảng dữ liệu của nó [@energizer2019]. Ở dòng gấp năm lần, pin cho khoảng ba phần tư điện lượng, và chạy trong $\qty{8.8}{h}$, không phải $\qty{12}{h}$.
 :::
 
-Có hai điều trong đó quan trọng đối với mô hình. Thứ nhất, điện lượng phụ thuộc vào dòng điện. Nếu pin là một kho điện lượng cố định thì $\qty{50}{mA}$ sẽ chạy được $600/50 = 12$ giờ; nó chỉ chạy được $440/50 = 8{,}8$ giờ. Các phản ứng hoá học gần các điện cực không theo kịp một dòng điện lớn, và hiệu điện thế giảm tới giới hạn trước khi kẽm được dùng hết. Thứ hai, bảng dữ liệu hoàn toàn không cho điện trở trong. Điện trở này thay đổi theo tuổi của pin, nhiệt độ của nó và dòng điện, và nhà sản xuất không cam kết một con số nào. Đó là lí do các số đo của @fig:ckt-opening được mô phỏng từ một mô hình, và lí do bài thực hành của chương này, trong phần thứ hai, đo $r$ trên chính cục pin của bạn. Một con số trong tập sách này lấy từ một bảng dữ liệu sẽ nêu tên linh kiện và bảng dữ liệu; một con số được mô phỏng sẽ nói rõ như vậy.
+Có hai điều trong đó quan trọng đối với mô hình. Thứ nhất, điện lượng phụ thuộc vào dòng điện. Nếu pin là một kho điện lượng cố định thì $\qty{50}{mA}$ sẽ chạy được $600/50 = 12$ giờ; nó chỉ chạy được $440/50 = 8{,}8$ giờ. Các phản ứng hoá học gần các điện cực không theo kịp một dòng điện lớn, và hiệu điện thế giảm tới giới hạn trước khi kẽm được dùng hết. Thứ hai, bảng dữ liệu hoàn toàn không cho điện trở trong. Điện trở này thay đổi theo tuổi của pin, nhiệt độ của nó và dòng điện, và nhà sản xuất không cam kết một con số nào. Đó là lí do các số chỉ của @fig:ckt-opening được mô phỏng từ một mô hình, và lí do bài thực hành của chương này đo $r$ trên chính cục pin của bạn. Một con số trong tập sách này lấy từ một bảng dữ liệu sẽ nêu tên linh kiện và bảng dữ liệu; một con số được mô phỏng sẽ nói rõ như vậy.
 
 ## Đường tải
 
@@ -70,7 +70,7 @@ Hãy nối một tải vào một nguồn. Dòng điện và hiệu điện th�
 
 Với một nguồn được mô hình hoá bằng $\mathcal{E}$ và $r$, hoặc bằng một nguồn áp lí tưởng $V_\mathrm{s}$ bất kì mắc nối tiếp với một điện trở $R$, đường của nguồn là
 $$ V = V_\mathrm{s} - IR . $$ {#eq:ckt-load-line}
-Nó được gọi là **đường tải**: nó đúng với bất kì tải nào bạn nối vào, và nó cắt trục hiệu điện thế ở $V_\mathrm{s}$ và trục dòng điện ở $V_\mathrm{s}/R$. Điểm mà đường cong của tải cắt nó là **điểm làm việc** của mạch. Với tải là một điện trở, giao điểm đến từ hai đường thẳng, và nó là kết quả của E1, $I = \mathcal{E}/(R + r)$. Đường tải xứng đáng với tên của nó khi tải không phải là điện trở: một bóng đèn, một điốt, một tranzito. Khi đó đường cong của tải không có công thức đơn giản, nhưng giao điểm vẫn đọc được trên đồ thị.
+Nó được gọi là **đường tải**: nó đúng với bất kì tải nào bạn nối vào, và nó cắt trục hiệu điện thế ở $V_\mathrm{s}$ và trục dòng điện ở $V_\mathrm{s}/R$. Điểm mà đường cong của tải cắt nó là **điểm làm việc** của mạch. Với tải là một điện trở, giao điểm đến từ hai đường thẳng, và nó là kết quả của E1, $I = \mathcal{E}/(R + r)$. Đường tải xứng đáng với tên của nó khi tải không phải là điện trở: một bóng đèn, một điốt, một tranzito. Khi đó đường cong của tải không có công thức đơn giản, nhưng giao điểm vẫn đọc được trên đồ thị, như ở @fig:ckt-load-line.
 
 ::: figure fig:ckt-load-line {fig=e2-01-load-line width=1}
 Một bóng đèn định mức $\qty{6.0}{V}$ và $\qty{0.30}{A}$ mắc vào một nguồn $\qty{9.0}{V}$ qua $\qty{10}{Ω}$. Đường cong liền là một mô hình của bóng đèn; các đường thẳng là đường tải với nguồn $\qty{9.0}{V}$ và $\qty{7.5}{V}$. Các điểm làm việc là nơi chúng cắt nhau. Đường nét đứt qua gốc là một điện trở cố định $\qty{20}{Ω}$, điện trở của bóng đèn ở điểm định mức.

@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/E2-electronics/01-circuits-as-models/exercises.md
-source_hash: "58d95f90"
+source_hash: "5e263e71"
 translator: agent
 reviewed_by: ""
 ---
 
-Các bài tập này dành cho ba mục đầu. Phần hai của chương bổ sung các bài tập về mạch tương đương Norton, đồng hồ vạn năng và bài thực hành.
+Các bài tập này dành cho ba mục đầu.
 
 ## Linh kiện là những mô hình
 
