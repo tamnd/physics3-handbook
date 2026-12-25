@@ -1,0 +1,90 @@
+# E3, chapter 8, fig:coh-finite-source. The fringes of two pinholes lit by a strip source (eq:coh-strip): computed,
+# not simulated. The reader sets the angular width theta_s of the source as s = d theta_s / lambda (0 to 2.5) and the
+# number N of points of the strip drawn thin (3 to 9). A point at the angle alpha shifts its fringes by d alpha /
+# lambda of a fringe; the N points sit at the middles of N equal parts of the strip. The sum, drawn thick, is the mean
+# over the whole strip, I / I_0 = 1 + g cos(2 pi y d / (lambda L)) with g = sin u / u and u = pi s, so the visibility
+# is V = |sin u / u|; g < 0 means that the bright and dark fringes have swapped. The sentence says strong for
+# V >= 0.5, fading for 0.05 <= V < 0.5 with s < 1, gone for V < 0.05 (near s = 1 and s = 2), reversed for
+# g <= -0.05 and back for g >= 0.05 with s > 1. At the start values, s = 0.25 and N = 5, V = 0.900.
+inputs:
+  - key: s
+    label:
+      en: "Angular width of the source, as <var>d</var><var>θ</var><sub>s</sub>/<var>λ</var>"
+      vi: "Bề rộng góc của nguồn, tính theo <var>d</var><var>θ</var><sub>s</sub>/<var>λ</var>"
+    min: 0
+    max: 2.5
+    step: 0.01
+    start: 0.25
+  - key: n
+    label:
+      en: "Points of the source drawn thin, <var>N</var>"
+      vi: "Số điểm của nguồn vẽ bằng nét mảnh, <var>N</var>"
+    min: 3
+    max: 9
+    step: 1
+    start: 5
+readout:
+  - key: V
+    label:
+      en: "visibility <var>V</var> = |sin <var>u</var>/<var>u</var>|"
+      vi: "độ rõ của vân <var>V</var> = |sin <var>u</var>/<var>u</var>|"
+    unit: ""
+    digits: 3
+  - key: g
+    label:
+      en: "sin <var>u</var>/<var>u</var>, with <var>u</var> = π<var>d</var><var>θ</var><sub>s</sub>/<var>λ</var> (below 0: bright and dark fringes swap)"
+      vi: "sin <var>u</var>/<var>u</var>, với <var>u</var> = π<var>d</var><var>θ</var><sub>s</sub>/<var>λ</var> (âm: vân sáng và vân tối đổi chỗ)"
+    unit: ""
+    digits: 3
+say:
+  strong:
+    en: "The fringes of the points are shifted over a range of {s} fringes. They mostly line up, so their sum keeps clear fringes. The visibility is {V}."
+    vi: "Vân của các điểm dịch đi trong khoảng {s} khoảng vân. Chúng gần như trùng nhau, nên tổng vẫn có vân rõ. Độ rõ của vân là {V}."
+  fading:
+    en: "The fringes of the points are shifted over a range of {s} fringes. The bright fringes of some points begin to fall on the dark fringes of others, so the sum fades. The visibility is {V}."
+    vi: "Vân của các điểm dịch đi trong khoảng {s} khoảng vân. Vân sáng của một số điểm bắt đầu rơi vào vân tối của các điểm khác, nên tổng mờ dần. Độ rõ của vân là {V}."
+  gone:
+    en: "The fringes of the points are shifted over a range of {s} fringes, close to a whole number of fringes. The bright fringes of some points fill the dark fringes of others evenly, and the screen is grey. The visibility is {V}."
+    vi: "Vân của các điểm dịch đi trong khoảng {s} khoảng vân, gần một số nguyên khoảng vân. Vân sáng của một số điểm lấp đều vân tối của các điểm khác, và màn xám đều. Độ rõ của vân là {V}."
+  reversed:
+    en: "The fringes of the points are shifted over a range of {s} fringes, more than one. Weak fringes come back, with a dark fringe where the bright centre was. The visibility is {V}."
+    vi: "Vân của các điểm dịch đi trong khoảng {s} khoảng vân, hơn một khoảng vân. Vân yếu xuất hiện lại, với vân tối ở chỗ trước là vân sáng giữa. Độ rõ của vân là {V}."
+  back:
+    en: "The fringes of the points are shifted over a range of {s} fringes, more than two. Faint fringes come back with a bright centre, from the part of the strip left over after whole fringes. The visibility is {V}."
+    vi: "Vân của các điểm dịch đi trong khoảng {s} khoảng vân, hơn hai khoảng vân. Vân mờ xuất hiện lại với vân sáng ở giữa, do phần dải còn lại sau các khoảng vân trọn vẹn. Độ rõ của vân là {V}."
+# The values come from the formula of the text, computed with Python: g = sin(pi s) / (pi s) and V = |g|.
+# V = 0.900 at the start (s = 0.25), 2/pi = 0.637 at s = 0.5, 0.505 and 0.491 on the two sides of V = 0.5 (s = 0.6
+# and 0.61), 0.0524 and 0.0416 on the two sides of V = 0.05 (s = 0.95 and 0.96), zero at s = 1 (the coherence width,
+# d = lambda / theta_s) and s = 2 (zero up to rounding), -0.0474 and -0.0563 at s = 1.05 and 1.06, -0.217 near the
+# first side peak (s = 1.43), 0.0468 and 0.0511 at s = 2.1 and 2.11, and 0.128 near the second side peak (s = 2.46).
+checks:
+  - in: {s: 0.25, n: 5}
+    out: {s: 0.25, u: 0.7853981633974483, g: 0.9003163161571061, V: 0.9003163161571061, say: "strong"}
+  - in: {s: 0}
+    out: {s: 0, u: 0.0, g: 1.0, V: 1.0, say: "strong"}
+  - in: {s: 0.5, n: 3}
+    out: {g: 0.6366197723675814, V: 0.6366197723675814, say: "strong"}
+  - in: {s: 0.6}
+    out: {g: 0.5045511524271047, V: 0.5045511524271047, say: "strong"}
+  - in: {s: 0.61}
+    out: {g: 0.49096991881694585, V: 0.49096991881694585, say: "fading"}
+  - in: {s: 0.95}
+    out: {g: 0.052415407118082215, V: 0.052415407118082215, say: "fading"}
+  - in: {s: 0.96}
+    out: {g: 0.04155709094885441, V: 0.04155709094885441, say: "gone"}
+  - in: {s: 1}
+    out: {u: 3.141592653589793, V: 3.8981718325193755e-17, say: "gone"}
+  - in: {s: 1.05}
+    out: {g: -0.04742346358302669, V: 0.04742346358302669, say: "gone"}
+  - in: {s: 1.06}
+    out: {g: -0.056269174451652006, V: 0.056269174451652006, say: "reversed"}
+  - in: {s: 1.43, n: 9}
+    out: {g: -0.2172335338584449, V: 0.2172335338584449, say: "reversed"}
+  - in: {s: 2}
+    out: {V: 3.8981718325193755e-17, say: "gone"}
+  - in: {s: 2.1}
+    out: {g: 0.046839602051593585, V: 0.046839602051593585, say: "gone"}
+  - in: {s: 2.11}
+    out: {g: 0.05110124589545618, V: 0.05110124589545618, say: "back"}
+  - in: {s: 2.46}
+    out: {u: 7.728317927830891, g: 0.12837395026694184, V: 0.12837395026694184, say: "back"}

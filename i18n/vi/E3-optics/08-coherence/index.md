@@ -1,12 +1,12 @@
 ---
 title: Tính kết hợp
 source: content/E3-optics/08-coherence/index.md
-source_hash: "8d3658ce"
+source_hash: "cbd3cb1e"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy thắp hai ngọn nến cạnh nhau trong phòng tối và giữ tấm bìa trắng trước chúng. Tấm bìa được chiếu sáng đều, không có dải sáng và dải tối nào, dù ngọn lửa đứng yên đến đâu. Giờ hãy gửi ánh sáng của LED trắng vào giao thoa kế Michelson của Chương 7. Vân xuất hiện, nhưng chỉ khi hai nhánh bằng nhau với sai lệch vài micrômét (@fig:coh-opening). Thay LED bằng bút laser, các vân vẫn còn khi một nhánh dài thêm nhiều milimét.
+Hãy thắp hai ngọn nến cạnh nhau trong phòng tối và giữ tấm bìa trắng trước chúng. Tấm bìa được chiếu sáng đều, không có dải sáng và dải tối nào, dù ngọn lửa đứng yên đến đâu. Giờ hãy gửi ánh sáng của LED trắng vào giao thoa kế Michelson của Chương 7. Vân xuất hiện, nhưng chỉ khi hai nhánh bằng nhau với sai lệch vài micrômét (@fig:coh-opening). Thay LED bằng bút laser, các vân vẫn còn khi một nhánh dài thêm một phần mười milimét.
 
 ::: figure fig:coh-opening {fig=e3-08-opening width=1}
 Vân bền và vân mờ dần. (a) Độ rọi năng lượng ở tâm giao thoa kế Michelson chiếu bằng bút laser, theo độ dịch của một gương. Các vân giữ nguyên độ tương phản trên cả quãng \qty{40}{\micro m}. (b) Cũng vậy với LED trắng: vài vân sáng và tối gần chỗ hai đường đi bằng nhau, và màu xám đều ở hai bên.
@@ -14,7 +14,7 @@ Vân bền và vân mờ dần. (a) Độ rọi năng lượng ở tâm giao tho
 
 Vì sao hai ngọn nến hoàn toàn không tạo vân, và vì sao LED chỉ tạo vân gần chỗ hai đường đi bằng nhau? Chương 7 đã cho câu trả lời đầu tiên: ánh sáng đèn đổi pha ngẫu nhiên (@sec:ifr-two-beams). Vì vậy hai chùm chỉ tạo vân ổn định khi phần ánh sáng gặp nhau đã rời nguồn gần như cùng lúc. Chương này biến câu trả lời đó thành con số. Chương tìm xem nguồn giữ pha trong bao lâu. Chương cũng cho thấy thời gian này do độ trải màu của ánh sáng quyết định. Vì vậy phép đo vân có thể cho bạn biết phổ của nguồn.
 
-Trước hết, chương mô tả ánh sáng của nguồn thật như chuỗi đoàn sóng có pha ngẫu nhiên (@sec:coh-wave-trains). Sau đó chương tìm thời gian kết hợp và độ dài kết hợp từ bề rộng của phổ, với đèn, LED, laser và ánh sáng Mặt Trời (@sec:coh-temporal). Tiếp theo, chương đọc cả phổ từ các vân của giao thoa kế Michelson, như máy quang phổ hồng ngoại vẫn làm (@sec:coh-fourier-spectroscopy). Sau đó chương chuyển từ thời gian sang không gian, tới **tính kết hợp theo không gian** của ánh sáng. Kích thước của nguồn quyết định **bề rộng kết hợp**, tức hai lỗ kim được cách nhau bao xa mà vẫn cho vân. Michelson đã dùng điều này để đo một ngôi sao. Chương giải thích các **đốm sáng** lấm tấm của vết laser. Chương kết thúc bằng bài thực hành đo độ dài kết hợp của LED và của bút laser.
+Trước hết, chương mô tả ánh sáng của nguồn thật như chuỗi đoàn sóng có pha ngẫu nhiên (@sec:coh-wave-trains). Sau đó chương tìm thời gian kết hợp và độ dài kết hợp từ bề rộng của phổ, với đèn, LED, laser và ánh sáng Mặt Trời (@sec:coh-temporal). Tiếp theo, chương đọc cả phổ từ các vân của giao thoa kế Michelson, như máy quang phổ hồng ngoại vẫn làm (@sec:coh-fourier-spectroscopy). Sau đó chương chuyển từ thời gian sang không gian, tới tính kết hợp theo không gian của ánh sáng. Kích thước của nguồn quyết định bề rộng kết hợp, tức hai lỗ kim được cách nhau bao xa mà vẫn cho vân. Michelson đã dùng điều này để đo một ngôi sao (@sec:coh-spatial). Chương giải thích các đốm sáng lấm tấm của vết laser (@sec:coh-speckle). Chương kết thúc bằng bài thực hành đo độ dài kết hợp của LED và của bút laser (@sec:coh-led-lab).
 
 ## Mục tiêu
 

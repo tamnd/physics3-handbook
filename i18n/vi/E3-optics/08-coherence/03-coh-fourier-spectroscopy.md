@@ -1,12 +1,12 @@
 ---
 title: Phổ từ vân
 source: content/E3-optics/08-coherence/03-coh-fourier-spectroscopy.md
-source_hash: "f3371212"
+source_hash: "0f22d1d2"
 translator: agent
 reviewed_by: ""
 ---
 
-@sec:coh-temporal đi từ phổ tới vân. Ta có thể đi ngược lại, đọc phổ của nguồn từ các vân mà nó tạo ra không? Năm 1891 Michelson đã làm điều này, với mắt làm đầu thu @michelson1892. Ngày nay mọi phòng thí nghiệm hóa học làm việc đó bằng máy quang phổ hồng ngoại. Mục này cho thấy các vân chứa phổ như thế nào, và cách lấy phổ ra.
+@sec:coh-temporal đi từ phổ tới vân. Ta có thể đi ngược lại, đọc phổ của nguồn từ các vân mà nó tạo ra không? Năm 1891 Michelson đã làm điều này, với mắt làm đầu thu [@michelson1892]. Ngày nay mọi phòng thí nghiệm hóa học làm việc đó bằng máy quang phổ hồng ngoại. Mục này cho thấy các vân chứa phổ như thế nào, và cách lấy phổ ra.
 
 ## Vân như một phép biến đổi
 
@@ -20,7 +20,7 @@ $$ s(\sigma) = \frac{2}{I_1}\int_0^\infty F(x)\cos(2\pi\sigma x)\,\mathrm{d}x . 
 
 ## Phách của vạch kép natri
 
-Ánh sáng vàng của đèn natri gồm hai vạch, ở \qty{588.995}{nm} và \qty{589.592}{nm} @kramida2026. Mỗi vạch tạo ra vân riêng, và hai hệ vân dần dần lệch nhịp nhau. Với hai vạch bằng nhau có số sóng $\sigma_1$ và $\sigma_2$, @eq:coh-interferogram cho
+Ánh sáng vàng của đèn natri gồm hai vạch, ở \qty{588.995}{nm} và \qty{589.592}{nm} [@kramida2026]. Mỗi vạch tạo ra vân riêng, và hai hệ vân dần dần lệch nhịp nhau. Với hai vạch bằng nhau có số sóng $\sigma_1$ và $\sigma_2$, @eq:coh-interferogram cho
 $$ I(x) = 2I_1\left[1 + \cos(\pi\Delta\sigma\,x)\cos(2\pi\bar\sigma x)\right] , $$ {#eq:coh-doublet}
 với giá trị trung bình $\bar\sigma = (\sigma_1 + \sigma_2)/2$ và khoảng cách $\Delta\sigma = \sigma_1 - \sigma_2$ (@exr:coh-doublet-sum). Hàm cosin nhanh tạo ra các vân. Hàm cosin chậm là đường bao, nên độ rõ là $\mathcal{V} = \lvert\cos(\pi\Delta\sigma\,x)\rvert$. Các vân mờ đi, biến mất rồi trở lại, như phách của hai nốt nhạc theo thời gian (@fig:coh-doublet).
 
@@ -38,7 +38,7 @@ Tìm hiệu đường đi mà ở đó vân của vạch kép natri biến mất
 *Kiểm tra.* Số vân là $\bar\lambda/\Delta\lambda = 589{,}29/0{,}597 = 987$, như phần ước lượng đã nói.
 :::
 
-Vậy chỉ với bàn tay trên vít của giao thoa kế Michelson và đèn natri, ta đo được khoảng cách của vạch kép tới một phần nghìn. Michelson còn đi xa hơn. Ông ước lượng bằng mắt độ rõ của vân của nhiều vạch theo hiệu đường đi. Từ các đường cong này ông suy ra dạng của các vạch @michelson1892. Một số vạch hóa ra là vạch kép hoặc nhóm vạch quá sát nhau, không lăng kính nào thời đó tách được. Vạch đỏ của cadmi cho đường cong trơn không có điểm không, gần với đường cong của một vạch đơn. Về sau Michelson chọn vạch này làm chuẩn độ dài của mình.
+Vậy chỉ với bàn tay trên vít của giao thoa kế Michelson và đèn natri, ta đo được khoảng cách của vạch kép tới một phần nghìn. Michelson còn đi xa hơn. Ông ước lượng bằng mắt độ rõ của vân của nhiều vạch theo hiệu đường đi. Từ các đường cong này ông suy ra dạng của các vạch [@michelson1892]. Một số vạch hóa ra là vạch kép hoặc nhóm vạch quá sát nhau, không lăng kính nào thời đó tách được. Vạch đỏ của cadmi cho đường cong trơn không có điểm không, gần với đường cong của một vạch đơn. Về sau Michelson chọn vạch này làm chuẩn độ dài của mình.
 
 ## Máy quang phổ hồng ngoại
 

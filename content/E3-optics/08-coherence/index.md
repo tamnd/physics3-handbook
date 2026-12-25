@@ -2,7 +2,7 @@
 title: Coherence
 ---
 
-Light two candles side by side in a dark room and hold a white card in front of them. The card is evenly lit, with no bright and dark bands, however still the flames are. Now send the light of one white LED into the Michelson interferometer of Chapter 7. Fringes appear, but only when the two arms are equal to within a few micrometres (@fig:coh-opening). With a laser pointer in place of the LED, the fringes stay as one arm grows by many millimetres.
+Light two candles side by side in a dark room and hold a white card in front of them. The card is evenly lit, with no bright and dark bands, however still the flames are. Now send the light of one white LED into the Michelson interferometer of Chapter 7. Fringes appear, but only when the two arms are equal to within a few micrometres (@fig:coh-opening). With a laser pointer in place of the LED, the fringes stay as one arm grows by a tenth of a millimetre.
 
 ::: figure fig:coh-opening {fig=e3-08-opening width=1}
 Fringes that last and fringes that fade. (a) The irradiance at the centre of a Michelson interferometer lit by a laser pointer, against the move of one mirror. The fringes keep their full contrast over the whole range of \qty{40}{\micro m}. (b) The same with a white LED: a few bright and dark fringes near equal paths, and a steady grey on both sides.
@@ -10,7 +10,7 @@ Fringes that last and fringes that fade. (a) The irradiance at the centre of a M
 
 Why do the candles make no fringes at all, and why does the LED make them only near equal paths? Chapter 7 gave a first answer: lamplight changes its phase at random (@sec:ifr-two-beams). So two beams make steady fringes only when the light that meets left the source at nearly the same time. This chapter turns that answer into numbers. It finds how long a source keeps its phase, and it shows that this time is set by the spread of colours in the light. So a measurement of fringes can tell you the spectrum of the source.
 
-The chapter first describes the light of a real source as a chain of wave trains with random phases (@sec:coh-wave-trains). Then it finds the coherence time and length from the width of the spectrum, for a lamp, an LED, a laser and sunlight (@sec:coh-temporal). Next it reads a whole spectrum from the fringes of a Michelson, as an infrared spectrometer does (@sec:coh-fourier-spectroscopy). After that it turns from time to space, to the **spatial coherence** of light. The size of a source sets its **coherence width**, how far apart two pinholes may be and still give fringes. Michelson used this to measure a star. It explains the grainy **speckle** of a laser spot. It ends with a lab that measures the coherence length of an LED and of a laser pointer.
+The chapter first describes the light of a real source as a chain of wave trains with random phases (@sec:coh-wave-trains). Then it finds the coherence time and length from the width of the spectrum, for a lamp, an LED, a laser and sunlight (@sec:coh-temporal). Next it reads a whole spectrum from the fringes of a Michelson, as an infrared spectrometer does (@sec:coh-fourier-spectroscopy). After that it turns from time to space, to the spatial coherence of light. The size of a source sets its coherence width, how far apart two pinholes may be and still give fringes. Michelson used this to measure a star (@sec:coh-spatial). It explains the grainy speckle of a laser spot (@sec:coh-speckle). It ends with a lab that measures the coherence length of an LED and of a laser pointer (@sec:coh-led-lab).
 
 ## Goals
 

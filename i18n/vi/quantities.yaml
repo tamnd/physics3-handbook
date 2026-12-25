@@ -510,6 +510,11 @@ mean wavenumber of two lines: số sóng trung bình của hai vạch
 spacing of two lines in wavenumber: khoảng cách giữa hai vạch theo số sóng
 degree of coherence: độ kết hợp
 phase of the light of a source: pha của ánh sáng phát ra từ nguồn
+angle that a source fills: góc mà nguồn chiếm
+coherence width: bề rộng kết hợp
+size of a speckle grain: kích thước một hạt đốm sáng
+mean irradiance of a speckle pattern: độ rọi năng lượng trung bình của ảnh đốm sáng
+path difference at half the peak visibility: hiệu quang trình tại đó độ rõ của vân bằng một nửa giá trị cực đại
 
 # A1 Astronomy
 

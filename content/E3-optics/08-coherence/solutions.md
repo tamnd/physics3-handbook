@@ -33,6 +33,19 @@ title: Solutions
 4. With fewer samples a fast cosine gives the same samples as a slower one, so a short wavelength would look like a longer one.
 :::
 
+::: answer chk:coh-spatial
+1. $u = \pi \times \qty{0.20e-3}{m} \times \qty{1.0e-3}{}/\qty{600e-9}{m} = 1.05$, so $\mathcal{V} = \sin u/u = 0.83$.
+2. The lamp fills $\qty{0.01}{m}/\qty{3}{m} = \qty{3.3e-3}{rad}$, so $d_\mathrm{c} = \qty{500e-9}{m}/\qty{3.3e-3}{} = \qty{0.15}{mm}$.
+3. No. The spread of colours sets the coherence length. The coherence width is set by the angle that the source fills, and by the mean wavelength.
+4. The fringes vanish at a spacing of \qty{3.07}{m}, wider than the mirror of the telescope, which is \qty{2.54}{m} across. Holes in a mask could be no farther apart than the mirror. The outer mirrors on the beam reach beyond it.
+:::
+
+::: answer chk:coh-speckle
+1. $w = \qty{532e-9}{m} \times \qty{3}{m}/\qty{2e-3}{m} = \qty{0.8}{mm}$.
+2. Each patch of the wall gets light from many points of the torch with unrelated phases. Their grains fall at different places and wash out. And the phase of the light changes in femtoseconds, so the grains change far faster than the eye can follow.
+3. They grow in proportion to the distance of the screen.
+:::
+
 ## Wave trains
 
 ::: answer exr:coh-trains-count
@@ -200,4 +213,144 @@ with $A = 2\pi\sigma_1x$ and $B = 2\pi\sigma_2x$, so that $(A + B)/2 = 2\pi\bar\
 
 ::: hint exr:coh-cadmium
 Reuse the half height of the Gaussian from @exr:coh-oct (a), with the path difference $x = c\tau$.
+:::
+
+## Spatial coherence
+
+::: answer exr:coh-sun-pinhole
+(a) \qty{4.0e-4}{rad} and \qty{1.4}{mm}. (b) \qty{1.7}{mm}. (c) $\mathcal{V} = 0.85$.
+:::
+
+::: solution exr:coh-sun-pinhole
+(a) The hole fills $\theta_\mathrm{s} = \qty{0.20e-3}{m}/\qty{0.50}{m} = \qty{4.0e-4}{rad}$. By @eq:coh-width the coherence width is $d_\mathrm{c} = \qty{550e-9}{m}/\qty{4.0e-4}{} = \qty{1.4}{mm}$.
+
+(b) The hole is round, so by @eq:coh-disc the fringes first vanish at $d = 1.22\lambda/\theta_\mathrm{s} = 1.22 \times \qty{1.375}{mm} = \qty{1.7}{mm}$.
+
+(c) $u = \pi \times \qty{0.50e-3}{m} \times \qty{4.0e-4}{}/\qty{550e-9}{m} = 1.14$. The series of @ex:coh-sun-width gives $2J_1(u)/u = 1 - 0.163 + 0.009 = 0.85$.
+:::
+
+::: answer exr:coh-bulb-distance
+(a) \qty{64}{m}. (b) \qty{0.64}{m}. (c) About the same.
+:::
+
+::: solution exr:coh-bulb-distance
+(a) The visibility is 0.50 at $u = \pi d\theta_\mathrm{s}/\lambda = 2.215$, so
+$$ \theta_\mathrm{s} = \frac{2.215 \times \qty{550e-9}{m}}{\pi \times \qty{0.50e-3}{m}} = \qty{7.76e-4}{rad} . $$
+A larger angle gives a lower visibility, so the bulb must fill at most this angle. The distance is at least $R = b/\theta_\mathrm{s} = \qty{0.050}{m}/\qty{7.76e-4}{} = \qty{64}{m}$.
+
+(b) The pinhole must fill the same angle: $R = \qty{0.50e-3}{m}/\qty{7.76e-4}{} = \qty{0.64}{m}$.
+
+(c) The irradiance at the slits depends on the brightness of the source and on the angle that it fills. The pinhole shows the same bright glass as the bulb, and it fills the same angle. So both give about the same light, but the pinhole fits on a table.
+:::
+
+::: answer exr:coh-binary
+(b) \qty{1.13}{m}. (c) The fringes come back in full at \qty{2.27}{m}, and vanish again at \qty{3.40}{m}.
+:::
+
+::: solution exr:coh-binary
+(a) The second star shifts its fringes by the fraction $d\alpha/\lambda$ of a fringe, as in @sec:coh-spatial. With the phase $\varphi$ of the first set at a point of the focus, the sum is
+$$ I \propto 2 + \cos\varphi + \cos\left(\varphi + \frac{2\pi d\alpha}{\lambda}\right) = 2 + 2\cos\frac{\pi d\alpha}{\lambda}\,\cos\left(\varphi + \frac{\pi d\alpha}{\lambda}\right) . $$
+The fringes swing between $2 \pm 2\lvert\cos(\pi d\alpha/\lambda)\rvert$, so $\mathcal{V} = \lvert\cos(\pi d\alpha/\lambda)\rvert$.
+
+(b) $\alpha = 0.050/206265 = \qty{2.42e-7}{rad}$. The cosine first vanishes at $\pi d\alpha/\lambda = \pi/2$, so $d = \lambda/(2\alpha) = \qty{550e-9}{m}/\qty{4.85e-7}{} = \qty{1.13}{m}$.
+
+(c) The visibility rises again and reaches 1 at $d = \lambda/\alpha = \qty{2.27}{m}$, where the two sets of fringes fall in step. It vanishes again at $3\lambda/(2\alpha) = \qty{3.40}{m}$, and so on. A uniform disc gives fringes that stay below a visibility of 0.13 after its first zero (@fig:coh-exr-binary). Fringes that return in full mark a double star, and the spacing of the zeros gives $\alpha$. This is the same beat as that of two spectral lines (@exr:coh-doublet-sum).
+:::
+
+::: answer exr:coh-chara
+(a) \qty{6.1e-9}{rad}, or 1.25 thousandths of a second. (b) About 7 parsecs. (c) \qty{9}{\micro m}.
+:::
+
+::: solution exr:coh-chara
+(a) By @eq:coh-disc, $\theta_\mathrm{s} = 1.22\lambda/B = 1.22 \times \qty{1.65e-6}{m}/\qty{331}{m} = \qty{6.08e-9}{rad}$. One second of arc is $1/206265$ rad, so this is $1.25 \times 10^{-3}$ seconds.
+
+(b) $\qty{1.39e9}{m}/\qty{6.08e-9}{} = \qty{2.29e17}{m}$, which is $7.4$ parsecs. Only the nearest stars like the Sun can be measured this way. Giant stars are far larger, and many of them can.
+
+(c) The band is $\Delta\lambda = \qty{0.30}{\micro m}$ wide, so $\ell_\mathrm{c} \approx \lambda^2/\Delta\lambda = (\qty{1.65}{\micro m})^2/\qty{0.30}{\micro m} = \qty{9}{\micro m}$. The two beams make fringes only when their paths agree to within the coherence length (@sec:coh-temporal). The extra path $B\sin\theta$ can reach hundreds of metres, and it changes as the Earth turns, by up to $B\omega = \qty{331}{m} \times \qty{7.3e-5}{s^{-1}} = \qty{2.4}{cm/s}$. So the delay line must follow it smoothly and stay correct to a few micrometres.
+:::
+
+::: hint exr:coh-chara
+For (c), the flat band of @eq:coh-flat is a fair model of a filter.
+:::
+
+## Speckle and the laser
+
+::: answer exr:coh-speckle-pupil
+(a) \qty{1.1}{mm}. (b) \qty{0.35}{mm}. (c) \qty{4.3}{mm}. No, the size of the spot does not set them.
+:::
+
+::: solution exr:coh-speckle-pupil
+In the eye the pupil is the opening, so $w = \lambda z/D$ with $D$ the pupil, as in @ex:coh-speckle-size.
+
+(a) $w = \qty{532e-9}{m} \times \qty{4.0}{m}/\qty{2.0e-3}{m} = \qty{1.1}{mm}$.
+
+(b) $w = \qty{532e-9}{m} \times \qty{4.0}{m}/\qty{6.0e-3}{m} = \qty{0.35}{mm}$.
+
+(c) $w = \qty{532e-9}{m} \times \qty{4.0}{m}/\qty{0.50e-3}{m} = \qty{4.3}{mm}$.
+
+The size of the lit spot sets the grains on a screen, but not the grains that you see. It sets only how many grains fit across the spot: about five in (a), and about one through the pinhole.
+:::
+
+::: answer exr:coh-speckle-stats
+(a) $\bar I = Na^2$ in units of one wave. (b) 63 percent, and 5.0 percent. (c) Zero.
+:::
+
+::: solution exr:coh-speckle-stats
+(a) The field is $a\sum_k e^{i\phi_k}$, so the irradiance is proportional to
+$$ \left\lvert a \sum_k e^{i\phi_k} \right\rvert^2 = Na^2 + a^2 \sum_{j \ne k} \cos(\phi_j - \phi_k) . $$
+Each cross term has the mean 0 by @exr:coh-mean-cos-proof (b). So $\bar I = Na^2$, $N$ times the irradiance $a^2$ of one wave. At one point the sum can be far from $Na^2$, but the mean over many points is not.
+
+(b) The share above $\bar I$ is $e^{-1} = 0.37$, so the share below the mean is $1 - e^{-1} = 0.63$. The share above $3\bar I$ is $e^{-3} = 0.050$.
+
+(c) The share of points per unit of irradiance is the slope $e^{-I/\bar I}/\bar I$, largest at $I = 0$. So dark points are the commonest, as in @fig:coh-speckle (b).
+:::
+
+::: answer exr:coh-projector
+(b) $M = 400$.
+:::
+
+::: solution exr:coh-projector
+(a) Each pattern has the mean $\bar I$ and the spread $\bar I$. For $M$ independent patterns the means add to $M\bar I$. The squares of the spreads add too, so the spread of the sum is $\sqrt{M}\,\bar I$. The contrast is $\sqrt{M}\,\bar I/(M\bar I) = 1/\sqrt{M}$.
+
+(b) $M = 1/C^2 = 1/0.05^2 = 400$.
+
+(c) A patch of the screen at the height $h$ adds the phase $4\pi h/\lambda$. Two colours far enough apart give unrelated phases from the same patch, and so independent patterns that add in irradiance. This works when the depth of the roughness is larger than the coherence length, $\lambda^2/\Delta\lambda$. The roughness itself spreads the light to every seat, where a smooth screen would act as a mirror.
+:::
+
+::: hint exr:coh-projector
+For (a), use the rule that the squares of the spreads of independent quantities add.
+:::
+
+## The lab
+
+::: answer exr:coh-lab-fit
+(a) $\Delta\sigma = \qty{5.04e4}{m^{-1}}$ and $\Delta\lambda = \qty{20.0}{nm}$. (b) $\Delta\lambda = \qty{20.1}{nm}$.
+:::
+
+::: solution exr:coh-lab-fit
+(a) The mean at $m = \pm\qty{4}{\micro m}$ is 0.51, at $x = \qty{8.0}{\micro m}$. From @eq:coh-lab-gauss,
+$$ \pi\,\Delta\sigma\,x = \sqrt{4\ln 2 \times \ln\frac{0.91}{0.51}} = 1.267 . $$
+So $\Delta\sigma = 1.267/(\pi \times \qty{8.0e-6}{m}) = \qty{5.04e4}{m^{-1}}$, and $\Delta\lambda = \Delta\sigma\lambda^2 = \qty{5.04e4}{m^{-1}} \times (\qty{630e-9}{m})^2 = \qty{20.0}{nm}$.
+
+(b) The mean at $\pm\qty{6}{\micro m}$ is 0.245, at $x = \qty{12}{\micro m}$. The same steps give $\pi\Delta\sigma x = 1.907$, $\Delta\sigma = \qty{5.06e4}{m^{-1}}$ and $\Delta\lambda = \qty{20.1}{nm}$.
+
+(c) The readings are no larger than their error of 0.02. A mean of 0.02 gives \qty{20.6}{nm}, a mean of 0.04 gives \qty{18.6}{nm}, and a mean near 0 gives any width at all. The logarithm makes small readings the least certain. The far wings of a real spectrum also matter most there.
+:::
+
+::: answer exr:coh-lab-modes
+(a) \qty{86}{GHz}, or \qty{0.12}{nm}. (b) About three. (c) The fringes return when the mirror has moved \qty{1.75}{mm}.
+:::
+
+::: solution exr:coh-lab-modes
+(a) A mode fits $q$ half wavelengths of the light in the diode, $L = q\lambda/(2n)$ with $\lambda = c/\nu$. So $\nu_q = qc/(2nL)$, and the modes are $c/(2nL)$ apart:
+$$ \Delta\nu = \frac{\qty{3.00e8}{m/s}}{2 \times 3.5 \times \qty{0.50e-3}{m}} = \qty{86}{GHz} . $$
+In wavelength, $\Delta\lambda = \lambda^2\Delta\nu/c = (\qty{650e-9}{m})^2 \times \qty{8.6e10}{Hz}/\qty{3.00e8}{m/s} = \qty{0.12}{nm}$.
+
+(b) $\qty{0.35}{nm}/\qty{0.12}{nm} \approx 3$ modes.
+
+(c) Mode $q$ has the wavenumber $\sigma_q = q/(2nL)$. At the path difference $x$ its fringes have the phase $2\pi\sigma_q x$. At $x = 2nL$ this is $2\pi q$, a whole number of turns for every mode. So all the modes are bright together, as at $x = 0$, and the visibility returns. The mirror moves half of this, $nL = \qty{1.75}{mm}$. Each mode has a small width of its own, so the fringes return a little weaker.
+:::
+
+::: hint exr:coh-lab-modes
+The modes are equally spaced in wavenumber, like the teeth of a comb.
 :::

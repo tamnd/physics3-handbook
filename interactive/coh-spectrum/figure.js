@@ -48,14 +48,14 @@ phbFigure("coh-spectrum", (function () {
     var out = [], x0 = PA[0], x1 = PA[1], k, c1 = L - v.ds / 2, c2 = L + v.ds / 2, two = v.ds > 0;
     function X(q) { return x0 + (x1 - x0) * (q - 500) / 100; }
     function Y(y) { return PB - (PB - PT) * y / 1.1; }
-    out.push(tx("lab", 10, 14, "(a) " + w.spec + " " + it("s")));
+    out.push(tx("num", 10, 14, "(a) " + w.spec + " " + it("s")));
     out.push(ln("axis", x0, PB, x1, PB), ln("axis", x0, PB, x0, PT - 6));
     for (k = 500; k <= 600; k += 25) {
       out.push(ln("tick", X(k), PB, X(k), PB - (k % 50 ? 2.5 : 4)));
       if (k % 50 === 0) out.push(tx("num", X(k), PB + 13, t.num(k, 0), "middle"));
     }
     // text with a tspan is placed from its start (an estimate of its width), not by its end or middle
-    out.push(tx("lab", (x0 + x1) / 2 - 16, PB + 30, it("λ") + " (" + w.nm + ")"));
+    out.push(tx("num", (x0 + x1) / 2 - 16, PB + 30, it("λ") + " (" + w.nm + ")"));
     // the samples: an even grid, and a fine one over each line, so that a narrow line keeps its peak
     var qs = [], cs = two ? [c1, c2] : [L];
     for (k = 0; k <= 400; k++) qs.push(500 + k / 4);
@@ -79,13 +79,13 @@ phbFigure("coh-spectrum", (function () {
     out.push(ln("ref", xa, yh, xb, yh));
     // its name: inside the line under the mark when the line is wide enough, else to the left of the mark, where a
     // narrow line has already fallen far below half height
-    if (xb - xa >= 18) out.push(tx("lab", (xa + xb) / 2 - 7.5, yh + 13, "Δ" + it("λ")));
-    else out.push(tx("lab", xa - 23, yh + 4, "Δ" + it("λ")));
+    if (xb - xa >= 18) out.push(tx("num", (xa + xb) / 2 - 7.5, yh + 13, "Δ" + it("λ")));
+    else out.push(tx("num", xa - 23, yh + 4, "Δ" + it("λ")));
     // the spacing of the lines, above the peaks
     if (two && X(c2) - X(c1) >= 3) {
       out.push(ln("tick", X(c1), PT - 2, X(c2), PT - 2), ln("tick", X(c1), PT - 5, X(c1), PT + 1),
         ln("tick", X(c2), PT - 5, X(c2), PT + 1));
-      out.push(tx("lab", (X(c1) + X(c2)) / 2 - 6.5, PT - 8, "δ" + it("λ")));
+      out.push(tx("num", (X(c1) + X(c2)) / 2 - 6.5, PT - 8, "δ" + it("λ")));
     }
     return out.join("");
   }
@@ -95,10 +95,10 @@ phbFigure("coh-spectrum", (function () {
     var out = [], x0 = PB2[0], x1 = PB2[1], k, n = 1000;
     function X(q) { return x0 + (x1 - x0) * q / XM; }
     function Y(y) { return PB - (PB - PT) * y; }
-    out.push(tx("lab", x0 - 30, 14, "(b) " + w.vis + " " + it("V")));
+    out.push(tx("num", x0 - 30, 14, "(b) " + w.vis + " " + it("V")));
     if (m.lc <= XM) {
       out.push(ln("grid", X(m.lc), PT, X(m.lc), PB));
-      out.push(tx("lab", X(m.lc) - 5, PT - 6, sym("ℓ", "c")));
+      out.push(tx("num", X(m.lc) - 5, PT - 6, sym("ℓ", "c")));
     }
     for (k = 0; k <= 2; k++) {
       if (k > 0) out.push(ln("grid", x0, Y(k / 2), x1, Y(k / 2)));
@@ -108,7 +108,7 @@ phbFigure("coh-spectrum", (function () {
     for (k = 0; k <= XM; k += 50) {
       out.push(ln("tick", X(k), PB, X(k), PB - 4), tx("num", X(k), PB + 13, t.num(k, 0), "middle"));
     }
-    out.push(tx("lab", (x0 + x1) / 2 - 15, PB + 30, it("x") + " (" + w.um + ")"));
+    out.push(tx("num", (x0 + x1) / 2 - 15, PB + 30, it("x") + " (" + w.um + ")"));
     var pe = [], pv = [];
     for (k = 0; k <= n; k++) {
       var q = XM * k / n;

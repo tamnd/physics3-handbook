@@ -1517,19 +1517,19 @@
   term:
     en: spatial coherence
     vi: tính kết hợp theo không gian
-  home: E3/08-coherence
+  home: E3/08-coherence/04-coh-spatial
   prerequisites: [coherence]
 - id: coherence-width
   term:
     en: coherence width
     vi: bề rộng kết hợp
-  home: E3/08-coherence
+  home: E3/08-coherence/04-coh-spatial
   prerequisites: [spatial-coherence]
 - id: speckle
   term:
     en: speckle
     vi: đốm sáng
-  home: E3/08-coherence
+  home: E3/08-coherence/05-coh-speckle
   prerequisites: [spatial-coherence]
 - id: airy-transmission-function
   term:
