@@ -1,7 +1,7 @@
 ---
 title: Sự triệt tiêu
 source: content/F5-computational-physics/02-numbers-in-a-computer/04-flt-cancellation.md
-source_hash: "f7d44c5c"
+source_hash: "040f47a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,14 +30,14 @@ Giá trị này bằng 1 tại $x = 1{,}05 \times 10^{-8}$. Dưới mức đó, 
 // OneMinusCos returns 1 - cos x as it is written. For small x the two
 // terms are close, and the difference keeps few correct digits.
 func OneMinusCos(x float64) float64 {
-	return 1 - math.Cos(x)
+    return 1 - math.Cos(x)
 }
 
 // OneMinusCosHalf returns the same number as 2 sin^2(x/2), which has
 // no subtraction.
 func OneMinusCosHalf(x float64) float64 {
-	s := math.Sin(x / 2)
-	return 2 * s * s
+    s := math.Sin(x / 2)
+    return 2 * s * s
 }
 ```
 
@@ -45,13 +45,13 @@ Ví dụ in cả hai dạng với ba giá trị của $x$. Các giá trị chín
 
 ```go file=examples/F5/floats/cancel_test.go region=onecosexample
 func Example_oneMinusCos() {
-	for _, x := range []float64{1e-5, 1e-7, 1e-8} {
-		fmt.Printf("%g %.10e %.10e\n", x, OneMinusCos(x), OneMinusCosHalf(x))
-	}
-	// Output:
-	// 1e-05 5.0000004137e-11 5.0000000000e-11
-	// 1e-07 4.9960036108e-15 5.0000000000e-15
-	// 1e-08 0.0000000000e+00 5.0000000000e-17
+    for _, x := range []float64{1e-5, 1e-7, 1e-8} {
+        fmt.Printf("%g %.10e %.10e\n", x, OneMinusCos(x), OneMinusCosHalf(x))
+    }
+    // Output:
+    // 1e-05 5.0000004137e-11 5.0000000000e-11
+    // 1e-07 4.9960036108e-15 5.0000000000e-15
+    // 1e-08 0.0000000000e+00 5.0000000000e-17
 }
 ```
 
@@ -70,11 +70,11 @@ Tìm cả hai nghiệm của $x^2 - 10^8 x + 1 = 0$ bằng `float64`.
 
 ```go file=examples/F5/floats/cancel_test.go region=rootsexample
 func ExampleRoots() {
-	fmt.Println(RootsSchool(1, -1e8, 1))
-	fmt.Println(Roots(1, -1e8, 1))
-	// Output:
-	// 1e+08 7.450580596923828e-09
-	// 1e+08 1e-08
+    fmt.Println(RootsSchool(1, -1e8, 1))
+    fmt.Println(Roots(1, -1e8, 1))
+    // Output:
+    // 1e+08 7.450580596923828e-09
+    // 1e+08 1e-08
 }
 ```
 
@@ -86,16 +86,16 @@ Công thức đúng khi $a \ne 0$, $c \ne 0$ và $b^2 > 4ac$, và cho hai nghi�
 // RootsSchool returns the roots of a x^2 + b x + c by the formula of
 // school, (-b ± sqrt(b^2 - 4ac)) / 2a, for b^2 > 4ac.
 func RootsSchool(a, b, c float64) (x1, x2 float64) {
-	d := math.Sqrt(b*b - 4*a*c)
-	return (-b + d) / (2 * a), (-b - d) / (2 * a)
+    d := math.Sqrt(b*b - 4*a*c)
+    return (-b + d) / (2 * a), (-b - d) / (2 * a)
 }
 
 // Roots returns the same roots for b^2 > 4ac, a != 0 and c != 0. The
 // larger root comes from a sum of two terms of one sign, and the
 // smaller from the product of the roots, x1 x2 = c/a.
 func Roots(a, b, c float64) (large, small float64) {
-	q := -(b + math.Copysign(math.Sqrt(b*b-4*a*c), b)) / 2
-	return q / a, c / q
+    q := -(b + math.Copysign(math.Sqrt(b*b-4*a*c), b)) / 2
+    return q / a, c / q
 }
 ```
 
@@ -114,14 +114,14 @@ Trong số học chính xác, hai dạng bằng nhau. Với $GM = 3{,}986004418 
 
 ```go file=examples/F5/floats/cancel_test.go region=climbexample
 func Example_climb() {
-	gm, r := 3.986004418e14, 6.371e6 // m^3/s^2 and m, for the Earth
-	for _, h := range []float64{1, 1e-3, 1e-6} {
-		fmt.Printf("%g %.10g %.10g\n", h, ClimbDiff(gm, r, h), Climb(gm, r, h))
-	}
-	// Output:
-	// 1 9.820248947 9.820248946
-	// 0.001 0.009820252657 0.009820250486
-	// 1e-06 9.819865227e-06 9.820250487e-06
+    gm, r := 3.986004418e14, 6.371e6 // m^3/s^2 and m, for the Earth
+    for _, h := range []float64{1, 1e-3, 1e-6} {
+        fmt.Printf("%g %.10g %.10g\n", h, ClimbDiff(gm, r, h), Climb(gm, r, h))
+    }
+    // Output:
+    // 1 9.820248947 9.820248946
+    // 0.001 0.009820252657 0.009820250486
+    // 1e-06 9.819865227e-06 9.820250487e-06
 }
 ```
 

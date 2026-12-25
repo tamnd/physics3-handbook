@@ -1,7 +1,7 @@
 ---
 title: Đơn vị rút gọn
 source: content/F5-computational-physics/02-numbers-in-a-computer/05-flt-units.md
-source_hash: "004cedad"
+source_hash: "bd0d0753"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ Không còn tham số nào. Chu kì tính theo đơn vị này chỉ phụ thu�
 // radians, below pi), in units of sqrt(L/g). It uses the mean of Gauss:
 // T = 2 pi / M(1, cos(theta0/2)).
 func Period(theta0 float64) float64 {
-	a, b := 1.0, math.Cos(theta0/2)
-	for math.Abs(a-b) > 1e-15*a {
-		a, b = (a+b)/2, math.Sqrt(a*b)
-	}
-	return 2 * math.Pi / a
+    a, b := 1.0, math.Cos(theta0/2)
+    for math.Abs(a-b) > 1e-15*a {
+        a, b = (a+b)/2, math.Sqrt(a*b)
+    }
+    return 2 * math.Pi / a
 }
 ```
 
@@ -33,13 +33,13 @@ Trung bình này hội tụ nhanh tới mức năm hoặc sáu vòng lặp đã 
 
 ```go file=examples/F5/floats/units_test.go region=periodexample
 func ExamplePeriod() {
-	for _, deg := range []float64{10, 90, 170} {
-		fmt.Printf("%3.0f %.4f\n", deg, Period(deg*math.Pi/180))
-	}
-	// Output:
-	//  10 6.2952
-	//  90 7.4163
-	// 170 15.3270
+    for _, deg := range []float64{10, 90, 170} {
+        fmt.Printf("%3.0f %.4f\n", deg, Period(deg*math.Pi/180))
+    }
+    // Output:
+    //  10 6.2952
+    //  90 7.4163
+    // 170 15.3270
 }
 ```
 
@@ -57,8 +57,8 @@ Các đơn vị dựng từ các thang đo của một mô hình theo cách này
 // LJ returns the Lennard-Jones potential 4 (r^-12 - r^-6) at the
 // distance r, in units of epsilon, with r in units of sigma.
 func LJ(r float64) float64 {
-	s6 := 1 / (r * r * r * r * r * r)
-	return 4 * (s6*s6 - s6)
+    s6 := 1 / (r * r * r * r * r * r)
+    return 4 * (s6*s6 - s6)
 }
 ```
 
@@ -68,15 +68,15 @@ Trong đơn vị SI, cùng mô phỏng đó sẽ chứa những khối lượng 
 
 ```go file=examples/F5/floats/units_test.go region=argon
 func Example_argon() {
-	const u, kB = 1.66053906660e-27, 1.380649e-23 // kg, J/K
-	m, eps, sigma := 39.948*u, 120*kB, 0.34e-9    // argon: kg, J, m
-	fmt.Printf("tau = %.4g s\n", sigma*math.Sqrt(m/eps))
-	r := float32(0.38e-9) // a distance in metres, in float32
-	r6 := r * r * r * r * r * r
-	fmt.Println(r6, 1/(r6*r6), LJ(0.38/0.34))
-	// Output:
-	// tau = 2.151e-12 s
-	// 0 +Inf -0.9993172807181516
+    const u, kB = 1.66053906660e-27, 1.380649e-23 // kg, J/K
+    m, eps, sigma := 39.948*u, 120*kB, 0.34e-9    // argon: kg, J, m
+    fmt.Printf("tau = %.4g s\n", sigma*math.Sqrt(m/eps))
+    r := float32(0.38e-9) // a distance in metres, in float32
+    r6 := r * r * r * r * r * r
+    fmt.Println(r6, 1/(r6*r6), LJ(0.38/0.34))
+    // Output:
+    // tau = 2.151e-12 s
+    // 0 +Inf -0.9993172807181516
 }
 ```
 
