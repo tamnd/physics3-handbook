@@ -2,7 +2,7 @@
 title: The milestone check
 ---
 
-The milestone of this book is the energy of the Trinity test from the photographs of its fireball, as G. I. Taylor found it in 1950. Chapter 5 found the law of the front from the dimensions alone, and Chapter 10 found its constant. This page puts the two steps together with the 25 points of Taylor. Do each step on paper before you read the result. If a step is difficult, read the section in brackets again.
+The milestone of this book is the energy of the Trinity test from the photographs of its fireball, as G. I. Taylor found it in 1950. Chapter 5 found the law of the front from the dimensions only, and Chapter 10 found its constant. This page puts the two steps together with the 25 points of Taylor. Do each step on paper before you read the result. If a step is difficult, read the section in brackets again.
 
 ## The law from the dimensions
 

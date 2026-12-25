@@ -1,7 +1,7 @@
 ---
 title: Phép kiểm tra mốc
 source: content/F1-estimation-scaling-and-dimensional-analysis/99-back/05-f1-milestone-check.md
-source_hash: "3490ca0c"
+source_hash: "c6be4119"
 translator: agent
 reviewed_by: ""
 ---
