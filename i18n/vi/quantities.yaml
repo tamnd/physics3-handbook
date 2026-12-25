@@ -1110,3 +1110,5 @@ delay of a signal on one way: thời gian trễ của tín hiệu trên một ch
 time at which light reaches the rear door: thời điểm ánh sáng tới cửa sau
 time at which light reaches the front door: thời điểm ánh sáng tới cửa trước
 lag of the front clock behind the rear clock: độ trễ của đồng hồ trước so với đồng hồ sau
+tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
+tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
