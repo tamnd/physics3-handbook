@@ -77,7 +77,7 @@ The motion on the dome is the motion of the bead on the upper half of the hoop. 
 Such a constraint holds as an equation over part of the motion and then lets go. Before you use $\lvert\mathbf{r}\rvert = R$ to remove a coordinate, check the sign of the force that keeps it. When the force would have to change sign, the constraint ends there. This volume treats constraints that are equations, and says so when one can let go.
 
 ::: check chk:cns-holonomic
-1. Which of these constraints are holonomic: a bead on a fixed wire, a ball on a table, two particles joined by a rod, a pendulum whose string is pulled up through a hole at a steady rate?
+1. Which of these constraints are holonomic? A bead on a fixed wire, a ball on a table, two particles joined by a rod, and a pendulum whose string is pulled up through a hole at a steady rate.
 2. Which of the constraints in question 1 contain the time?
 3. In @ex:cns-atwood, why does the work of the tension cancel? Would it cancel if the pulley had mass and turned?
 4. A ball sits in a smooth bowl. Is the constraint an equation or an inequality? When does that matter?

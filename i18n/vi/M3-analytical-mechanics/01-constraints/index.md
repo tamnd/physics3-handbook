@@ -14,9 +14,9 @@ Hãy uốn một đoạn dây cứng thành một vòng tròn, xỏ một hạt 
 
 Bây giờ hãy áp dụng định luật 2 Newton, @eq:second-law, cho hạt cườm. Có hai lực tác dụng lên nó: trọng lượng của nó, và lực đẩy của dây. Trọng lượng thì bạn biết. Lực đẩy của dây thì bạn không biết trước. Nó đổi độ lớn và hướng dọc đường đi, và nó bằng đúng giá trị cần để giữ hạt cườm trên vòng tròn. Để dùng $\mathbf{F} = m\mathbf{a}$, bạn phải mang lực chưa biết này qua mọi bước. Làm sao mô tả một hạt cườm trên vòng mà không cần lực của vòng?
 
-Chương này trả lời câu hỏi đó, và câu trả lời mở đầu cho cả tập sách. Sợi dây chỉ làm một việc: nó loại bỏ những cách mà hạt cườm có thể chuyển động. Một hạt cườm tự do cần ba con số để xác định vị trí; hạt cườm trên vòng cần một. Một giới hạn như thế đối với chuyển động là một [[constraint|liên kết]], như M1 đã gọi tên trong @sec:free-body-diagrams. Nếu bạn chọn các tọa độ phù hợp với các liên kết, lực liên kết sẽ biến mất khỏi những phương trình cần dùng. Khi đó bạn làm việc với đúng số con số mà hệ cần.
+Chương này trả lời câu hỏi đó, và câu trả lời mở đầu cho cả tập sách. Sợi dây chỉ làm một việc: nó loại bỏ những cách mà hạt cườm có thể chuyển động. Một hạt cườm tự do cần ba con số để xác định vị trí; hạt cườm trên vòng cần một. Một giới hạn như thế đối với chuyển động là một [[constraint|liên kết]], như M1 đã gọi tên trong @sec:free-body-diagrams. Nếu bạn chọn các tọa độ phù hợp với các liên kết, phản lực liên kết sẽ biến mất khỏi những phương trình cần dùng. Khi đó bạn làm việc với đúng số con số mà hệ cần.
 
-Nửa đầu của chương học cách đếm các con số đó và cách chọn chúng. Nó đếm các cách mà một hệ có thể chuyển động, và viết vị trí, vận tốc và năng lượng theo các tọa độ phù hợp. Nó chia liên kết thành hai loại: loại là phương trình giữa các vị trí, như với cái vòng, và loại chỉ giới hạn vận tốc, như với một đồng xu lăn. Nửa sau tìm quy tắc loại bỏ lực liên kết trong trường hợp tổng quát, đó là nguyên lí công ảo và nguyên lí d'Alembert. Mỗi ví dụ mẫu được giải trước bằng các định luật Newton, như trong M1, rồi bằng cách mới, để bạn thấy cách mới tiết kiệm được gì.
+Nửa đầu của chương học cách đếm các con số đó và cách chọn chúng. Nó đếm các cách mà một hệ có thể chuyển động, và viết vị trí, vận tốc và năng lượng theo các tọa độ phù hợp. Nó chia liên kết thành hai loại: loại là phương trình giữa các vị trí, như với cái vòng, và loại chỉ giới hạn vận tốc, như với một đồng xu lăn. Nửa sau tìm quy tắc loại bỏ phản lực liên kết trong trường hợp tổng quát, đó là nguyên lí công ảo và nguyên lí d'Alembert. Mỗi ví dụ mẫu được giải trước bằng các định luật Newton, như trong M1, rồi bằng cách mới, để bạn thấy cách mới tiết kiệm được gì.
 
 Chương dùng giản đồ lực và máy Atwood của M1, Chương 3, công và năng lượng của M1, Chương 6, chuyển động lăn của M1, Chương 8, và tọa độ cực của M1, Chương 12. Chương cũng dùng con lắc đơn của M2, Chương 1.
 
@@ -29,7 +29,7 @@ Sau chương này, bạn có thể:
 - phân biệt liên kết holonom với liên kết không holonom, và liên kết cố định với liên kết chuyển động;
 - giải thích vì sao một đồng xu lăn hay một chiếc ô tô đang đỗ có thể tới mọi vị trí, dù nó không thể đi ngang;
 - định nghĩa dịch chuyển ảo, và chứng minh rằng lực của các liên kết lí tưởng không sinh công ảo;
-- dùng nguyên lí công ảo cho một trạng thái cân bằng và nguyên lí d'Alembert cho một chuyển động, không cần lực liên kết, và so sánh mỗi cách với lời giải bằng các định luật Newton;
+- dùng nguyên lí công ảo cho một trạng thái cân bằng và nguyên lí d'Alembert cho một chuyển động, không cần phản lực liên kết, và so sánh mỗi cách với lời giải bằng các định luật Newton;
 - đo lực kéo nâng một cái chai bằng một hệ ròng rọc, và so sánh nó với dự đoán của công ảo.
 
 ## Bạn đã sẵn sàng chưa?

@@ -5925,6 +5925,56 @@ entries:
     vi: "nguyên lí d'Alembert"
     home: M3
     source: university textbooks
+  - en: applied force
+    vi: lực hoạt động
+    home: M3
+    source: university textbooks
+    note: a force given in advance, as the weight or the pull of a spring, as against a force of constraint
+  - en: force of constraint
+    vi: phản lực liên kết
+    home: M3
+    source: university textbooks
+    note: whatever force keeps a constraint, as the push of a wire on a bead
+  - en: Lagrangian
+    vi: hàm Lagrange
+    home: M3
+    source: university textbooks
+    note: the function K - U of the generalized coordinates and velocities
+  - en: "Lagrange's equations"
+    vi: phương trình Lagrange
+    home: M3
+    source: university textbooks
+  - en: virtual work
+    vi: công ảo
+    home: M3
+    source: university textbooks
+  - en: ideal constraint
+    vi: liên kết lí tưởng
+    home: M3
+    source: university textbooks
+    note: a constraint whose forces do no work in any virtual displacement
+  - en: generalized force
+    vi: lực suy rộng
+    home: M3
+    source: university textbooks
+  - en: pulley block
+    vi: palăng
+    home: M3
+    source: university textbooks
+    note: two sets of pulleys joined by one cord, so that n strands hold the load
+  - en: luggage scale
+    vi: cân hành lí
+    home: M3
+    source: common use
+    note: a small hand-held scale that weighs a bag hung from its hook
+  - en: scissor lift
+    vi: bàn nâng cắt kéo
+    home: M3
+    source: university textbooks
+  - en: toggle press
+    vi: máy ép khuỷu
+    home: M3
+    source: university textbooks
   - en: Lagrange multiplier
     vi: nhân tử Lagrange
     home: M3

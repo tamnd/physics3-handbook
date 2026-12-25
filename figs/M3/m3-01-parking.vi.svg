@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="133.27pt" viewBox="0 0 373.45 133.27">
 <!-- figure m3-01-parking from figs/M3/m3-01-parking.py, function parking; fig:cns-parking -->
-<metadata id="m3-figure">{"name": "m3-01-parking", "source": "figs/M3/m3-01-parking.py", "function": "parking", "labels": ["fig:cns-parking"], "sha256": "98f6529f6846025515d38e91fa1f3d62855784db7d04e0139167e889651f2244", "sidecar": "861cb715a29e745b53b1d641ea58cd6ecfac01e0ddb3ed65c577073396274d4d", "alt": "A kerb along the bottom, with two parked cars and a gap between them. A car starts beside the front parked car, drawn dashed. A curved path of its rear axle runs backward and toward the kerb in an S shape. A dashed outline halfway shows the car turned at an angle. At the end the car is in the gap, parallel to the kerb, drawn solid."}</metadata>
+<metadata id="m3-figure">{"name": "m3-01-parking", "source": "figs/M3/m3-01-parking.py", "function": "parking", "labels": ["fig:cns-parking"], "sha256": "c289bdc29c16b45602be682a20dcb1ee7b4b82847bb99fb66c545e44ef15adff", "sidecar": "861cb715a29e745b53b1d641ea58cd6ecfac01e0ddb3ed65c577073396274d4d", "alt": "A kerb along the bottom, with two parked cars and a gap between them. A car starts beside the front parked car, drawn dashed. A curved path of its rear axle runs backward and toward the kerb in an S shape. A dashed outline halfway shows the car turned at an angle. At the end the car is in the gap, parallel to the kerb, drawn solid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -168,8 +168,8 @@
 </g>
 <path fill="#e1e3e6" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 13.1 -116.31 L 107.89 -116.31 L 107.89 -77.53 L 13.1 -77.53 Z M 13.1 -116.31 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 32.48 -111.46 L 32.48 -82.38 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
-<path fill="#e1e3e6" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 241.43 -116.31 L 336.19 -116.31 L 336.19 -77.53 L 241.43 -77.53 Z M 241.43 -116.31 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 260.82 -111.46 L 260.82 -82.38 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
+<path fill="#e1e3e6" stroke-width="0.897" stroke="#6b7280" stroke-miterlimit="10" d="M 254.36 -116.31 L 349.12 -116.31 L 349.12 -77.53 L 254.36 -77.53 Z M 254.36 -116.31 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 273.72 -111.46 L 273.72 -82.38 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 270.03 -65.91 L 364.8 -65.91 L 364.8 -27.16 L 270.03 -27.16 Z M 270.03 -65.91 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 289.42 -61.06 L 289.42 -32 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 217.79 -99.04 L 290.39 -38.13 L 265.47 -8.42 L 192.87 -69.34 Z M 217.79 -99.04 " transform="matrix(0.995, 0, 0, -0.995, -3.308, 2.542)"/>

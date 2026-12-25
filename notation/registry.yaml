@@ -3131,6 +3131,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'the difference of the phase shifts of total internal reflection'
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the difference $\theta_1 - \theta_2$ of the angles of a double pendulum'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -4403,6 +4406,10 @@ symbols:
     meaning: the coupling frequency
     concept: avoided-crossing
     volume: M2
+    local:
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the rate $\sqrt{g/R}$ above which the bottom of the hoop is unstable'
   - latex: '\mathbf{a}'
     macro: '\mathbf{a}'
     meaning: the acceleration
@@ -8350,6 +8357,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the likelihood'
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3
+        meaning: 'the Lagrangian, $K - U$'
   - latex: 'v_C'
     macro: 'v_C'
     meaning: 'the voltage on the capacitor'
@@ -9225,6 +9235,42 @@ symbols:
   - latex: 'q_j'
     macro: 'q_j'
     meaning: 'a generalized coordinate'
+    volume: M3
+  - latex: '\delta\mathbf{r}_i'
+    macro: '\delta\mathbf{r}_i'
+    meaning: 'a virtual displacement of particle $i$'
+    concept: virtual-displacement
+    volume: M3
+  - latex: '\mathbf{F}_i^{(\mathrm{a})}'
+    macro: '\mathbf{F}_i^{(\mathrm{a})}'
+    meaning: 'the applied force on particle $i$'
+    volume: M3
+  - latex: '\mathbf{F}_i^{(\mathrm{c})}'
+    macro: '\mathbf{F}_i^{(\mathrm{c})}'
+    meaning: 'the force of constraint on particle $i$'
+    volume: M3
+  - latex: '\delta W'
+    macro: '\delta W'
+    meaning: 'the virtual work of the applied forces'
+    concept: principle-of-virtual-work
+    volume: M3
+  - latex: 'Q_j'
+    macro: 'Q_j'
+    meaning: 'the generalized force of the coordinate $q_j$'
+    concept: generalized-force
+    volume: M3
+  # M3 Analytical Mechanics, chapter 2
+  - latex: 'p_x'
+    macro: 'p_x'
+    meaning: 'the conserved quantity $\partial\mathcal{L}/\partial\dot x$ of the sliding support'
+    volume: M3
+  - latex: 'U_\mathrm{eff}'
+    macro: 'U_\mathrm{eff}'
+    meaning: 'the effective potential of a bead on a turning hoop'
+    volume: M3
+  - latex: '\theta_\mathrm{b}'
+    macro: '\theta_\mathrm{b}'
+    meaning: 'the angle of the tilted place of rest on the turning hoop'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

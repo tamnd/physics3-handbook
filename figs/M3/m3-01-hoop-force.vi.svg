@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.19pt" height="164.54pt" viewBox="0 0 261.19 164.54">
 <!-- figure m3-01-hoop-force from figs/M3/m3-01-hoop-force.py, function force; fig:cns-hoop-force -->
-<metadata id="m3-figure">{"name": "m3-01-hoop-force", "source": "figs/M3/m3-01-hoop-force.py", "function": "force", "labels": ["fig:cns-hoop-force"], "sha256": "39f373700085393616540330988e3cbd43c8fdcfcbd361c31985a4edd8b0b0ef", "sidecar": "21a665f55caa4fce6c476fe24006166d1613ca697bb594524c3b735db11b9bed", "alt": "A graph of the push of the wire in units of the weight against the angle from the lowest point, from 0 to 180 degrees. The curve starts at 5 at 0 degrees, passes 2 at 90 degrees, crosses zero at about 132 degrees, and ends at minus 1 at 180 degrees, the top. Above zero the push is toward the centre, below zero outward."}</metadata>
+<metadata id="m3-figure">{"name": "m3-01-hoop-force", "source": "figs/M3/m3-01-hoop-force.py", "function": "force", "labels": ["fig:cns-hoop-force"], "sha256": "73a8ae388c509b6133410e4af37c4a93a8b6c168c7bca2888fb648269cd11813", "sidecar": "21a665f55caa4fce6c476fe24006166d1613ca697bb594524c3b735db11b9bed", "alt": "A graph of the push of the wire in units of the weight against the angle from the lowest point, from 0 to 180 degrees. The curve starts at 5 at 0 degrees, passes 2 at 90 degrees, crosses zero at about 132 degrees, and ends at minus 1 at 180 degrees, the top. Above zero the push is toward the centre, below zero outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -228,42 +228,46 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="42.146" y="10.018"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 34.1 19.28 L 19.89 19.28 C 19.34 19.28 18.9 19.72 18.9 20.27 L 18.9 29.58 C 18.9 30.12 19.34 30.57 19.89 30.57 L 34.1 30.57 C 34.64 30.57 35.09 30.12 35.09 29.58 L 35.09 20.27 C 35.09 19.72 34.64 19.28 34.1 19.28 Z M 34.1 19.28 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="20.388" y="27.008"/>
 <use xlink:href="#glyph-4-1" x="24.911" y="27.008"/>
 <use xlink:href="#glyph-4-2" x="28.996" y="27.008"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 140.52 74.18 L 121.96 74.18 C 121.41 74.18 120.97 74.62 120.97 75.17 L 120.97 84.26 C 120.97 84.81 121.41 85.25 121.96 85.25 L 140.52 85.25 C 141.07 85.25 141.52 84.81 141.52 84.26 L 141.52 75.17 C 141.52 74.62 141.07 74.18 140.52 74.18 Z M 140.52 74.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-3" x="122.46" y="81.904"/>
 <use xlink:href="#glyph-4-4" x="126.286" y="81.904"/>
 <use xlink:href="#glyph-4-5" x="130.37" y="81.904"/>
 <use xlink:href="#glyph-4-6" x="135.215" y="81.904"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 162.82 126.34 L 99.03 126.34 C 98.48 126.34 98.04 126.79 98.04 127.34 L 98.04 135.76 C 98.04 136.3 98.48 136.75 99.03 136.75 L 162.82 136.75 C 163.36 136.75 163.81 136.3 163.81 135.76 L 163.81 127.34 C 163.81 126.79 163.36 126.34 162.82 126.34 Z M 162.82 126.34 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="169.907" y="119.057"/>
-<use xlink:href="#glyph-1-8" x="174.063" y="119.057"/>
-<use xlink:href="#glyph-1-9" x="178.22" y="119.057"/>
-<use xlink:href="#glyph-1-10" x="180.186" y="119.057"/>
+<use xlink:href="#glyph-1-7" x="99.526" y="134.073"/>
+<use xlink:href="#glyph-1-8" x="103.682" y="134.073"/>
+<use xlink:href="#glyph-1-9" x="107.838" y="134.073"/>
+<use xlink:href="#glyph-1-10" x="109.805" y="134.073"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="184.343" y="115.705"/>
+<use xlink:href="#glyph-2-0" x="113.961" y="130.72"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-7" x="189.16" y="119.057"/>
-<use xlink:href="#glyph-4-8" x="191.984" y="119.057"/>
-<use xlink:href="#glyph-4-5" x="194.407" y="119.057"/>
-<use xlink:href="#glyph-4-6" x="199.252" y="119.057"/>
+<use xlink:href="#glyph-4-7" x="118.778" y="134.073"/>
+<use xlink:href="#glyph-4-8" x="121.603" y="134.073"/>
+<use xlink:href="#glyph-4-5" x="124.025" y="134.073"/>
+<use xlink:href="#glyph-4-6" x="128.87" y="134.073"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-7" x="206.295" y="119.057"/>
-<use xlink:href="#glyph-4-9" x="209.12" y="119.057"/>
+<use xlink:href="#glyph-4-7" x="135.914" y="134.073"/>
+<use xlink:href="#glyph-4-9" x="138.738" y="134.073"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="216.101" y="119.057"/>
-<use xlink:href="#glyph-4-10" x="220.624" y="119.057"/>
-<use xlink:href="#glyph-4-5" x="223.046" y="119.057"/>
-<use xlink:href="#glyph-4-6" x="227.891" y="119.057"/>
+<use xlink:href="#glyph-4-0" x="145.72" y="134.073"/>
+<use xlink:href="#glyph-4-10" x="150.242" y="134.073"/>
+<use xlink:href="#glyph-4-5" x="152.665" y="134.073"/>
+<use xlink:href="#glyph-4-6" x="157.51" y="134.073"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 241.66 130.63 L 224.06 130.63 C 223.52 130.63 223.07 131.07 223.07 131.62 L 223.07 138.97 C 223.07 139.52 223.52 139.96 224.06 139.96 L 241.66 139.96 C 242.2 139.96 242.65 139.52 242.65 138.97 L 242.65 131.62 C 242.65 131.07 242.2 130.63 241.66 130.63 Z M 241.66 130.63 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="224.56" y="138.356"/>
 <use xlink:href="#glyph-4-10" x="229.083" y="138.356"/>

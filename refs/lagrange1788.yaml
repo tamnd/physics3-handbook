@@ -1,0 +1,9 @@
+key: lagrange1788
+type: book
+authors: [Joseph-Louis Lagrange]
+title: Méchanique analitique
+publisher: La Veuve Desaint
+address: Paris
+year: 1788
+open: true
+note: Lagrange's book, in French, that builds statics on the principle of virtual velocities and dynamics on that principle joined to d'Alembert's, in any coordinates that suit the constraints. Its preface says that the book has no figures, only algebraic operations. It is in the public domain.
