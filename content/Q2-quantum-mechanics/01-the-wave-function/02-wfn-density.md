@@ -68,7 +68,7 @@ When $p$ is small, $1 - p$ is close to 1, and $\Delta n = \sqrt{\langle n \rangl
 
 : The expected count and its standard deviation, @eq:wfn-scatter, in two strips of the screen. Each strip is a tenth of a stripe wide. {#tbl:wfn-strip-counts}
 
-@fig:wfn-histogram compares such a record of 6235 simulated electrons with the expected counts. About two thirds of the bars lie within one standard deviation of the curve, and about one in three lies outside. That is no fault of the theory. A record in which every bar sat on the curve would be suspect.
+@fig:wfn-histogram compares such a record of 6235 simulated electrons with the expected counts. In this record 40 of the 50 bars lie within one standard deviation of the curve, and ten lie outside. On average you would expect about 34 inside, two thirds. The bars outside are no fault of the theory. A record in which every bar sat on the curve would be suspect.
 
 ::: figure fig:wfn-histogram {fig=q2-01-histogram width=1}
 The counts of 6235 simulated electrons in 50 strips across the five central stripes (bars). The curve is the expected count $Np$, and the band around it has the half-width $\Delta n$ of @eq:wfn-scatter.

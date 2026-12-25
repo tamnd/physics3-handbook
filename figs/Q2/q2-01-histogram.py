@@ -1,8 +1,8 @@
 """Q2, Chapter 1, fig:wfn-histogram. The counts of 6235 simulated electrons in 50 strips, each a tenth of a stripe wide,
 with the expected count N p of each strip and the band N p plus and minus sqrt(N p (1 - p)) (eq:wfn-scatter).
 
-The electrons are throw(6235) of _q2_01, seed 2013; they are not measured data. Asserted: between 30 and 38 of the 50
-bars lie inside the band, which is what the text calls two thirds.
+The electrons are throw(6235) of _q2_01, seed 2013; they are not measured data. Asserted: 40 of the 50 bars
+lie inside the band, as the text says; the mean over many records is 34.
 """
 
 import math
@@ -16,8 +16,8 @@ from _q2_01 import GAP, HALF_RANGE, part, throw  # noqa: E402
 
 ALT = ("A bar chart of 50 narrow bars, the counts of simulated electrons in strips across five stripes. The bars "
        "rise to about 340 in the middle stripe, 285 in the two beside it and 165 in the outer two, and fall to a few"
-       " counts in between. A smooth curve with a narrow band around it follows the tops of the bars. About a third "
-       "of the bars end a little above or below the band.")
+       " counts in between. A smooth curve with a narrow band around it follows the tops of the bars. Ten of the "
+       "bars end a little above or below the band.")
 N, W = 6235, GAP / 10
 COUNT = [0] * 50
 for t, _ in throw(N):
@@ -25,7 +25,7 @@ for t, _ in throw(N):
 MEAN = [N * part(-HALF_RANGE + k * W, -HALF_RANGE + (k + 1) * W) for k in range(50)]
 SIG = [math.sqrt(m * (1 - m / N)) for m in MEAN]
 INSIDE = sum(abs(n - m) <= s for n, m, s in zip(COUNT, MEAN, SIG))
-assert 30 <= INSIDE <= 38, INSIDE
+assert INSIDE == 40, INSIDE
 assert abs(sum(MEAN) - N) < 1
 
 
