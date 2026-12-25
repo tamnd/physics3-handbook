@@ -1,7 +1,7 @@
 ---
 title: Tính kết hợp theo thời gian
 source: content/E3-optics/08-coherence/02-coh-temporal.md
-source_hash: "c9b737d9"
+source_hash: "5b4567e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,19 +40,17 @@ Ba phổ có cùng bề rộng $\Delta\nu$ ở nửa chiều cao, và độ kế
 
 ## Thời gian kết hợp
 
-Sự mờ dần của vân cần một con số. Định nghĩa **thời gian kết hợp** của mọi loại ánh sáng là
+Sự mờ dần của vân cần một con số. Định nghĩa thời gian kết hợp của mọi loại ánh sáng là
 $$ \tau_\mathrm{c} = \int_{-\infty}^{\infty}\lvert\gamma(\tau)\rvert^{2}\,\mathrm{d}\tau , $$ {#eq:coh-tau-c}
 và **độ dài kết hợp** là $\ell_\mathrm{c} = c\tau_\mathrm{c}$. Với mô hình có các bước nhảy ngẫu nhiên, tích phân của $e^{-2\lvert\tau\rvert/\tau_0}$ bằng $\tau_0$, độ dài trung bình của đoàn sóng, như @sec:coh-wave-trains đã nói. Với phổ phẳng của @eq:coh-flat, tích phân bằng đúng $1/\Delta\nu$ (@exr:coh-flat-tau). @tbl:coh-tau-c cho kết quả với ba dạng phổ.
-
-::: table tbl:coh-tau-c
-Thời gian kết hợp với ba dạng phổ, có bề rộng $\Delta\nu$ ở nửa chiều cao.
 
 | Phổ | $\lvert\gamma(\tau)\rvert$ | $\tau_\mathrm{c}$ |
 | --- | --- | --- |
 | Phẳng | $\lvert\sin(\pi\Delta\nu\,\tau)/(\pi\Delta\nu\,\tau)\rvert$ | $1/\Delta\nu$ |
 | Dạng Gauss | $\exp\!\left[-(\pi\Delta\nu\,\tau)^2/(4\ln 2)\right]$ | $0{,}664/\Delta\nu$ |
 | Dạng Lorentz | $\exp(-\pi\Delta\nu\,\lvert\tau\rvert)$ | $0{,}318/\Delta\nu$ |
-:::
+
+: Thời gian kết hợp với ba dạng phổ, có bề rộng $\Delta\nu$ ở nửa chiều cao. {#tbl:coh-tau-c}
 
 Vậy $\tau_\mathrm{c}$ gần bằng $1/\Delta\nu$ với mọi phổ có một đỉnh, và dạng phổ chỉ thay đổi thừa số. Bề rộng thường được cho theo bước sóng. Từ $\nu = c/\lambda$, độ trải nhỏ $\Delta\lambda$ cho $\Delta\nu = c\,\Delta\lambda/\lambda^2$. Khi đó phổ phẳng cho đúng
 $$ \ell_\mathrm{c} = \frac{c}{\Delta\nu} = \frac{\lambda^2}{\Delta\lambda} . $$ {#eq:coh-length}
@@ -72,9 +70,6 @@ LED đỏ có đỉnh ở \qty{630}{nm}, và phổ rộng \qty{20}{nm} ở nửa
 
 @tbl:coh-sources và @fig:coh-lengths so sánh các nguồn thông dụng. Độ dài kết hợp trải từ một micrômét tới hàng trăm mét. Nguồn có vạch hẹp không phải lúc nào cũng sáng, và nguồn sáng mạnh không phải lúc nào cũng kết hợp.
 
-::: table tbl:coh-sources
-Bề rộng phổ và độ dài kết hợp của các nguồn thông dụng, đã làm tròn. Phần lớn các hàng dùng $\ell_\mathrm{c} = c/\Delta\nu$. Vạch natri có dạng Lorentz, nên hàng này dùng $\ell_\mathrm{c} = 0{,}318\,c/\Delta\nu$ từ @tbl:coh-tau-c, như ở @ex:coh-sodium-trains. Các bề rộng là giá trị điển hình, và một đèn hay laser cụ thể có thể khác vài lần.
-
 | Nguồn | Bước sóng | Bề rộng | Độ dài kết hợp |
 | --- | --- | --- | --- |
 | Ánh sáng Mặt Trời, đèn sợi đốt | 400 tới \qty{700}{nm} | \qty{300}{nm} | \qty{1}{\micro m} |
@@ -84,7 +79,8 @@ Bề rộng phổ và độ dài kết hợp của các nguồn thông dụng, �
 | Bút laser | \qty{650}{nm} | \qty{0.5}{nm} | \qty{0.8}{mm} |
 | Đèn natri, một vạch | \qty{589}{nm} | \qty{1.6}{GHz} | \qty{6}{cm} |
 | Laser heli-neon, một mode | \qty{633}{nm} | \qty{1}{MHz} | \qty{300}{m} |
-:::
+
+: Bề rộng phổ và độ dài kết hợp của các nguồn thông dụng, đã làm tròn. Phần lớn các hàng dùng $\ell_\mathrm{c} = c/\Delta\nu$. Vạch natri có dạng Lorentz, nên hàng này dùng $\ell_\mathrm{c} = 0{,}318\,c/\Delta\nu$ từ @tbl:coh-tau-c, như ở @ex:coh-sodium-trains. Các bề rộng là giá trị điển hình, và một đèn hay laser cụ thể có thể khác vài lần. {#tbl:coh-sources}
 
 ::: figure fig:coh-lengths {fig=e3-08-coherence-lengths width=1}
 Độ dài kết hợp của @tbl:coh-sources trên thang lũy thừa của mười, từ một micrômét tới một kilômét. Mỗi bước của thang là thừa số 10. Bề rộng phổ theo tần số của mỗi nguồn được đánh dấu trên thang thứ hai ở phía trên, vì $\ell_\mathrm{c}$ gần bằng $c/\Delta\nu$.
@@ -96,7 +92,7 @@ Bút laser là laser điốt, và nó thường chạy trên vài tần số cù
 
 ## Vân ánh sáng trắng
 
-Ánh sáng có phổ rộng cho đường bao ngắn, nên nó đánh dấu chỗ hai đường đi bằng nhau với sai lệch nhỏ hơn một micrômét. Khi hai đường đi bằng nhau, mọi màu đều có vân sáng, nên vân trung tâm màu trắng. Ở mỗi bên, các màu lệch nhịp ở những chỗ khác nhau. Vì vậy theo sau là vài vân màu rồi một vùng xám đều (@fig:coh-white-fringe). **Vân ánh sáng trắng** này cho thấy vị trí mà hai đường đi bằng nhau chính xác. Laser không tìm được vị trí này, vì các vân của nó đều trông giống nhau.
+Ánh sáng có phổ rộng cho đường bao ngắn, nên nó đánh dấu chỗ hai đường đi bằng nhau với sai lệch nhỏ hơn một micrômét. Khi hai đường đi bằng nhau, mọi màu đều có vân sáng, nên vân trung tâm màu trắng. Ở mỗi bên, các màu lệch nhịp ở những chỗ khác nhau. Vì vậy theo sau là vài vân màu rồi một vùng xám đều (@fig:coh-white-fringe). Vân ánh sáng trắng này cho thấy vị trí mà hai đường đi bằng nhau chính xác. Laser không tìm được vị trí này, vì các vân của nó đều trông giống nhau.
 
 ::: figure fig:coh-white-fringe {fig=e3-08-white-fringe width=1}
 Vân ánh sáng trắng. (a) Vân của ba màu, lam, lục và đỏ, theo hiệu đường đi: chúng chỉ trùng nhau ở 0. (b) Tổng trên cả dải nhìn thấy, vẽ bằng màu mà mắt thấy: tâm trắng, vài vân màu, rồi màu xám.

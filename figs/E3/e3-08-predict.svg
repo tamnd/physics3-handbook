@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.29pt" height="99.17pt" viewBox="0 0 278.29 99.17">
-<!-- figure e3-08-predict from figs/E3/e3-08-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "e3-08-predict", "source": "figs/E3/e3-08-predict.py", "function": "predict", "labels": [], "sha256": "c2c796ce3d2292b52780647eafe91087037bff6c795c8e04840db72f5d26a414", "alt": "Two panels, seen from above, not to scale. (a) A white LED on the left shines on a beam splitter, a glass plate at 45 degrees. Half of the light goes up to the mirror M1 and back, half goes on to the mirror M2 and back, and both beams come down to a card. The card shows a strip of fringes: a white centre with a few coloured fringes on each side, fading to grey. (b) The same, with a green filter, 10 nanometres wide, held in front of the LED. The card is left blank, with a question mark."}</metadata>
+<!-- figure e3-08-predict from figs/E3/e3-08-predict.py, function predict; fig:coh-predict -->
+<metadata id="m3-figure">{"name": "e3-08-predict", "source": "figs/E3/e3-08-predict.py", "function": "predict", "labels": ["fig:coh-predict"], "sha256": "c2c796ce3d2292b52780647eafe91087037bff6c795c8e04840db72f5d26a414", "alt": "Two panels, seen from above, not to scale. (a) A white LED on the left shines on a beam splitter, a glass plate at 45 degrees. Half of the light goes up to the mirror M1 and back, half goes on to the mirror M2 and back, and both beams come down to a card. The card shows a strip of fringes: a white centre with a few coloured fringes on each side, fading to grey. (b) The same, with a green filter, 10 nanometres wide, held in front of the LED. The card is left blank, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,7 +8,7 @@ title: Spectra from fringes
 
 In spectroscopy the colour is often given as the wavenumber $\sigma = 1/\lambda$, the number of waves in a unit of length. The path difference $x = c\tau$ of a Michelson then plays the part of the delay. A colour of wavenumber $\sigma$ makes the fringes $1 + \cos(2\pi\sigma x)$, one fringe for each $1/\sigma$ of path. For a spectrum $s(\sigma)$ of area 1, @eq:coh-many-colours becomes
 $$ I(x) = 2I_1\int_0^\infty s(\sigma)\left[1 + \cos(2\pi\sigma x)\right]\mathrm{d}\sigma . $$ {#eq:coh-interferogram}
-The record of $I$ against $x$ is the **interferogram**. Its part that changes with $x$ is $2I_1$ times the cosine transform of the spectrum (F4).
+The record of $I$ against $x$ is the interferogram. Its part that changes with $x$ is $2I_1$ times the cosine transform of the spectrum (F4).
 
 The transform has an inverse, so the interferogram fixes the spectrum. Take away the mean $2I_1$ and call the rest $F(x)$. Then
 $$ s(\sigma) = \frac{2}{I_1}\int_0^\infty F(x)\cos(2\pi\sigma x)\,\mathrm{d}x . $$ {#eq:coh-inverse}

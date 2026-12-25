@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.06pt" height="135.32pt" viewBox="0 0 372.06 135.32">
-<!-- figure e3-08-two-sources from figs/E3/e3-08-two-sources.py, function two_sources; no label -->
-<metadata id="m3-figure">{"name": "e3-08-two-sources", "source": "figs/E3/e3-08-two-sources.py", "function": "two_sources", "labels": [], "sha256": "7b3d59c44c281beadefe5b41627acaa0b357dbb8580a66dfe58590d655d0ec1f", "alt": "Two graphs of the irradiance over I 1 plus I 2, from 0 to 2, against the place y on the screen over the fringe spacing s, from 0 to 3, from a simulated model of two independent sources. (a) Three cosine curves for three moments t 1, t 2 and t 3: each swings between 0 and 2 with the same spacing, but the three are shifted to random places. (b) The mean over 1000 coherence times: a line that is nearly flat at 1, marked I 1 plus I 2."}</metadata>
+<!-- figure e3-08-two-sources from figs/E3/e3-08-two-sources.py, function two_sources; fig:coh-two-sources -->
+<metadata id="m3-figure">{"name": "e3-08-two-sources", "source": "figs/E3/e3-08-two-sources.py", "function": "two_sources", "labels": ["fig:coh-two-sources"], "sha256": "7b3d59c44c281beadefe5b41627acaa0b357dbb8580a66dfe58590d655d0ec1f", "alt": "Two graphs of the irradiance over I 1 plus I 2, from 0 to 2, against the place y on the screen over the fringe spacing s, from 0 to 3, from a simulated model of two independent sources. (a) Three cosine curves for three moments t 1, t 2 and t 3: each swings between 0 and 2 with the same spacing, but the three are shifted to random places. (b) The mean over 1000 coherence times: a line that is nearly flat at 1, marked I 1 plus I 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

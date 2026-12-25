@@ -1,10 +1,10 @@
 source: content/E3-optics/08-coherence/chapter.yaml
-source_hash: "21989964"
+source_hash: "e7b0b9f3"
 translator: agent
 reviewed_by: ""
 title: Tính kết hợp
 budget: 27  # the first budget of the plan; the draft build sets it when the chapter is complete
-concepts: [wave-train, coherence-time, coherence-length, temporal-coherence, degree-of-coherence, fourier-transform-spectroscopy]
+concepts: [wave-train, coherence-time, coherence-length, temporal-coherence, degree-of-coherence, fourier-transform-spectroscopy, spatial-coherence, coherence-width, speckle]
 figures: [e3-08-opening, e3-08-predict, e3-08-wave-train, e3-08-fade, e3-08-two-sources, e3-08-spectrum-visibility, e3-08-coherence-lengths, e3-08-white-fringe, e3-08-doublet, e3-08-ftir, e3-08-interferogram]
 sims: []
 data: []

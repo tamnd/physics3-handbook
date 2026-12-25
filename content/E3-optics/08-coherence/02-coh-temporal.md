@@ -36,19 +36,17 @@ Three spectra of the same width $\Delta\nu$ at half height, and the degree of co
 
 ## The coherence time
 
-The fade of the fringes needs one number. Define the **coherence time** of any light as
+The fade of the fringes needs one number. Define the coherence time of any light as
 $$ \tau_\mathrm{c} = \int_{-\infty}^{\infty}\lvert\gamma(\tau)\rvert^{2}\,\mathrm{d}\tau , $$ {#eq:coh-tau-c}
 and the **coherence length** as $\ell_\mathrm{c} = c\tau_\mathrm{c}$. For the model with random jumps the integral of $e^{-2\lvert\tau\rvert/\tau_0}$ is $\tau_0$, the mean length of a train, as @sec:coh-wave-trains said. For the flat spectrum of @eq:coh-flat the integral is exactly $1/\Delta\nu$ (@exr:coh-flat-tau). @tbl:coh-tau-c gives the result for three shapes.
-
-::: table tbl:coh-tau-c
-The coherence time for three shapes of spectrum, with the width $\Delta\nu$ at half height.
 
 | Spectrum | $\lvert\gamma(\tau)\rvert$ | $\tau_\mathrm{c}$ |
 | --- | --- | --- |
 | Flat | $\lvert\sin(\pi\Delta\nu\,\tau)/(\pi\Delta\nu\,\tau)\rvert$ | $1/\Delta\nu$ |
 | Gaussian | $\exp\!\left[-(\pi\Delta\nu\,\tau)^2/(4\ln 2)\right]$ | $0.664/\Delta\nu$ |
 | Lorentzian | $\exp(-\pi\Delta\nu\,\lvert\tau\rvert)$ | $0.318/\Delta\nu$ |
-:::
+
+: The coherence time for three shapes of spectrum, with the width $\Delta\nu$ at half height. {#tbl:coh-tau-c}
 
 So $\tau_\mathrm{c}$ is near $1/\Delta\nu$ for any spectrum with one peak, and the shape changes only the factor. Widths are often given as wavelengths. From $\nu = c/\lambda$, a small spread $\Delta\lambda$ gives $\Delta\nu = c\,\Delta\lambda/\lambda^2$. A flat spectrum then gives exactly
 $$ \ell_\mathrm{c} = \frac{c}{\Delta\nu} = \frac{\lambda^2}{\Delta\lambda} . $$ {#eq:coh-length}
@@ -68,9 +66,6 @@ A red LED has its peak at \qty{630}{nm}, and its spectrum is \qty{20}{nm} wide a
 
 @tbl:coh-sources and @fig:coh-lengths compare common sources. The coherence lengths run from a micrometre to hundreds of metres. A source with a narrow line is not always bright, and a bright source is not always coherent.
 
-::: table tbl:coh-sources
-The width of the spectrum and the coherence length of common sources, rounded. Most rows use $\ell_\mathrm{c} = c/\Delta\nu$. The sodium line has the shape of a Lorentzian, so its row uses $\ell_\mathrm{c} = 0.318\,c/\Delta\nu$ from @tbl:coh-tau-c, as in @ex:coh-sodium-trains. The widths are typical values, and a given lamp or laser can differ by a factor of a few.
-
 | Source | Wavelength | Width | Coherence length |
 | --- | --- | --- | --- |
 | Sunlight, filament lamp | 400 to \qty{700}{nm} | \qty{300}{nm} | \qty{1}{\micro m} |
@@ -80,7 +75,8 @@ The width of the spectrum and the coherence length of common sources, rounded. M
 | Laser pointer | \qty{650}{nm} | \qty{0.5}{nm} | \qty{0.8}{mm} |
 | Sodium lamp, one line | \qty{589}{nm} | \qty{1.6}{GHz} | \qty{6}{cm} |
 | Helium-neon laser, one mode | \qty{633}{nm} | \qty{1}{MHz} | \qty{300}{m} |
-:::
+
+: The width of the spectrum and the coherence length of common sources, rounded. Most rows use $\ell_\mathrm{c} = c/\Delta\nu$. The sodium line has the shape of a Lorentzian, so its row uses $\ell_\mathrm{c} = 0.318\,c/\Delta\nu$ from @tbl:coh-tau-c, as in @ex:coh-sodium-trains. The widths are typical values, and a given lamp or laser can differ by a factor of a few. {#tbl:coh-sources}
 
 ::: figure fig:coh-lengths {fig=e3-08-coherence-lengths width=1}
 The coherence lengths of @tbl:coh-sources on a scale of powers of ten, from a micrometre to a kilometre. Each step of the scale is a factor 10. The width of the spectrum of each source in frequency is marked on a second scale above, since $\ell_\mathrm{c}$ is near $c/\Delta\nu$.
@@ -92,7 +88,7 @@ This also answers the question of @fig:coh-predict. The green filter cuts the sp
 
 ## The white-light fringe
 
-Light with a wide spectrum gives a short envelope, and so it marks equal paths to within a fraction of a micrometre. At equal paths every colour has a bright fringe, so the centre fringe is white. On each side the colours fall out of step at different places, so a few coloured fringes follow and then a flat grey (@fig:coh-white-fringe). This **white-light fringe** shows the place of exactly equal paths. A laser cannot find this place, since its fringes all look the same.
+Light with a wide spectrum gives a short envelope, and so it marks equal paths to within a fraction of a micrometre. At equal paths every colour has a bright fringe, so the centre fringe is white. On each side the colours fall out of step at different places, so a few coloured fringes follow and then a flat grey (@fig:coh-white-fringe). This white-light fringe shows the place of exactly equal paths. A laser cannot find this place, since its fringes all look the same.
 
 ::: figure fig:coh-white-fringe {fig=e3-08-white-fringe width=1}
 The white-light fringe. (a) The fringes of three colours, blue, green and red, against the path difference: they agree only at 0. (b) The sum over the whole visible band, drawn as the colour that the eye sees: a white centre, a few coloured fringes, then grey.

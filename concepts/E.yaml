@@ -1522,6 +1522,7 @@
 - id: coherence-width
   term:
     en: coherence width
+    vi: bề rộng kết hợp
   home: E3/08-coherence
   prerequisites: [spatial-coherence]
 - id: speckle

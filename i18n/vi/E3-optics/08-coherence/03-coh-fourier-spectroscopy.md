@@ -1,7 +1,7 @@
 ---
 title: Phổ từ vân
 source: content/E3-optics/08-coherence/03-coh-fourier-spectroscopy.md
-source_hash: "d498502b"
+source_hash: "f3371212"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Trong phổ học, màu thường được cho bằng số sóng $\sigma = 1/\lambda$, tức số bước sóng trong một đơn vị độ dài. Khi đó hiệu đường đi $x = c\tau$ của giao thoa kế Michelson đóng vai độ trễ. Màu có số sóng $\sigma$ tạo ra vân $1 + \cos(2\pi\sigma x)$, mỗi vân ứng với $1/\sigma$ đường đi. Với phổ $s(\sigma)$ có diện tích 1, @eq:coh-many-colours trở thành
 $$ I(x) = 2I_1\int_0^\infty s(\sigma)\left[1 + \cos(2\pi\sigma x)\right]\mathrm{d}\sigma . $$ {#eq:coh-interferogram}
-Bản ghi $I$ theo $x$ là **giao thoa đồ**. Phần thay đổi theo $x$ bằng $2I_1$ nhân biến đổi cosin của phổ (F4).
+Bản ghi $I$ theo $x$ là giao thoa đồ. Phần thay đổi theo $x$ bằng $2I_1$ nhân biến đổi cosin của phổ (F4).
 
 Phép biến đổi này có phép biến đổi ngược, nên giao thoa đồ xác định phổ. Trừ đi giá trị trung bình $2I_1$ và gọi phần còn lại là $F(x)$. Khi đó
 $$ s(\sigma) = \frac{2}{I_1}\int_0^\infty F(x)\cos(2\pi\sigma x)\,\mathrm{d}x . $$ {#eq:coh-inverse}

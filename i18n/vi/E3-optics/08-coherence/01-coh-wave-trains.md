@@ -1,7 +1,7 @@
 ---
 title: Đoàn sóng
 source: content/E3-optics/08-coherence/01-coh-wave-trains.md
-source_hash: "3afdcc07"
+source_hash: "7f4dc421"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,16 +12,14 @@ Chương 7 nói rằng pha của ánh sáng đèn nhảy ngẫu nhiên (@sec:ifr
 
 Đèn phát sáng khi các nguyên tử chuyển từ trạng thái kích thích xuống trạng thái thấp hơn. Nguyên tử natri bị kích thích phát ánh sáng vàng trong khoảng \qty{16}{ns}, bằng thời gian sống của trạng thái đó (@tbl:coh-trains). Trong thời gian này trường dao động khoảng $8 \times 10^{6}$ lần, và đầu sóng đi được khoảng \qty{5}{m}. Vậy mỗi nguyên tử phát ra một **đoàn sóng**, tức sóng sin có pha cố định, bắt đầu rồi dừng lại.
 
-::: table tbl:coh-trains
-Đoàn sóng của một nguyên tử natri trong đèn, với vạch vàng \qty{589.0}{nm}. Thời gian sống là của trạng thái kích thích, lấy từ Cơ sở dữ liệu Phổ nguyên tử NIST.
-
 | Đại lượng | Giá trị |
 | --- | --- |
 | Tần số $\nu_0 = c/\lambda$ | \qty{5.090e14}{Hz} |
 | Thời gian sống của trạng thái kích thích | \qty{16.2}{ns} |
 | Số dao động của trường trong thời gian sống | $8{,}25 \times 10^{6}$ |
 | Độ dài của đoàn sóng, $c$ nhân thời gian sống | \qty{4.86}{m} |
-:::
+
+: Đoàn sóng của một nguyên tử natri trong đèn, với vạch vàng \qty{589.0}{nm}. Thời gian sống là của trạng thái kích thích, lấy từ Cơ sở dữ liệu Phổ nguyên tử NIST. {#tbl:coh-trains}
 
 Đèn thật có rất nhiều nguyên tử, và mỗi nguyên tử phát đoàn sóng vào thời điểm riêng với pha riêng. Va chạm giữa các nguyên tử cắt ngắn nhiều đoàn sóng. Chuyển động của các nguyên tử làm màu của chúng lệch đi một chút (@sec:coh-temporal). Tại một điểm trước đèn, các đoàn sóng cộng lại. Trong khoảng thời gian ngắn hơn nhiều so với một đoàn sóng, tổng là sóng sin với một biên độ và một pha. Trong thời gian dài hơn, đoàn sóng mới bắt đầu và đoàn sóng cũ kết thúc. Vì vậy pha của tổng lang thang ngẫu nhiên (@fig:coh-wave-train).
 
@@ -74,7 +72,7 @@ Hai ngọn nến là hai nguồn, và mỗi nguồn có các đoàn sóng riêng
 Mô hình mô phỏng ánh sáng của hai nguồn độc lập trên màn, không phải số liệu đo. (a) Độ rọi năng lượng trên màn ở ba thời điểm, cách nhau một thời gian kết hợp: các vân cùng khoảng vân ở ba chỗ ngẫu nhiên. (b) Trung bình trong 1000 thời gian kết hợp: các vân biến mất, và mọi chỗ trên màn đều có tổng $I_1 + I_2$.
 :::
 
-Hai laser giữ pha lâu hơn nhiều, tới một micrô giây hoặc hơn, nhưng hai laser không bao giờ có tần số hoàn toàn bằng nhau. Nếu tần số của chúng chênh nhau $\Delta\nu$, độ lệch pha của chúng quay một vòng trong thời gian $1/\Delta\nu$. Các vân của chúng trượt ngang màn với nhịp đó. Năm 1963, Magyar và Mandel cho chùm tia của hai laser hồng ngọc độc lập cắt nhau. Họ ghi được vân trong thời gian đủ ngắn để bắt được chúng @magyar1963. Vậy ánh sáng của hai nguồn có giao thoa. Muốn có vân ổn định cần tách một nguồn thành hai chùm, với hai đường đi bằng nhau trong phạm vi khoảng một độ dài kết hợp.
+Hai laser giữ pha lâu hơn nhiều, tới một micrô giây hoặc hơn, nhưng không có hai laser nào cùng tần số. Nếu tần số của chúng chênh nhau $\Delta\nu$, độ lệch pha của chúng quay một vòng trong thời gian $1/\Delta\nu$. Các vân của chúng trượt ngang màn với nhịp đó. Năm 1963, Magyar và Mandel cho chùm tia của hai laser hồng ngọc độc lập cắt nhau. Họ ghi được vân trong thời gian đủ ngắn để bắt được chúng @magyar1963. Vậy ánh sáng của hai nguồn có giao thoa. Muốn có vân ổn định cần tách một nguồn thành hai chùm, với hai đường đi bằng nhau trong phạm vi khoảng một độ dài kết hợp.
 
 ::: check chk:coh-wave-trains
 1. Đoàn sóng ánh sáng đỏ \qty{650}{nm} kéo dài \qty{1.0}{ps}. Đoàn sóng dài bao nhiêu, và chứa bao nhiêu bước sóng?

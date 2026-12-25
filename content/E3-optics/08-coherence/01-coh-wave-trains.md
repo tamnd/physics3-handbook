@@ -8,16 +8,14 @@ Chapter 7 said that the phase of lamplight jumps at random (@sec:ifr-two-beams).
 
 A lamp makes light when its atoms fall from an excited state to a lower one. An excited atom of sodium sends out its yellow light for about \qty{16}{ns}, the lifetime of the state (@tbl:coh-trains). In this time the field swings about $8 \times 10^{6}$ times, and the front of the wave travels about \qty{5}{m}. So one atom sends out a **wave train**, a sine wave of a fixed phase that starts and stops.
 
-::: table tbl:coh-trains
-The wave train of one sodium atom of a lamp, for the yellow line of \qty{589.0}{nm}. The lifetime is that of the excited state in the NIST Atomic Spectra Database.
-
 | Quantity | Value |
 | --- | --- |
 | Frequency $\nu_0 = c/\lambda$ | \qty{5.090e14}{Hz} |
 | Lifetime of the excited state | \qty{16.2}{ns} |
 | Swings of the field in a lifetime | $8.25 \times 10^{6}$ |
 | Length of the train, $c$ times the lifetime | \qty{4.86}{m} |
-:::
+
+: The wave train of one sodium atom of a lamp, for the yellow line of \qty{589.0}{nm}. The lifetime is that of the excited state in the NIST Atomic Spectra Database. {#tbl:coh-trains}
 
 A real lamp has a great many atoms, and each sends its train at its own moment with its own phase. Collisions between the atoms cut many trains short, and the motion of the atoms shifts their colours a little (@sec:coh-temporal). At a point in front of the lamp the trains add. Over a time much shorter than a train, the sum is a sine wave with one amplitude and one phase. Over a longer time new trains start and old ones end, so the phase of the sum wanders at random (@fig:coh-wave-train).
 
@@ -70,7 +68,7 @@ Two candles are two sources, and each has its own trains. Their phases jump inde
 A simulated model of the light of two independent sources on a screen, not measured data. (a) The irradiance across the screen at three moments, each a coherence time apart: fringes with the same spacing at three random places. (b) The mean over 1000 coherence times: the fringes are gone, and the screen has the sum $I_1 + I_2$ everywhere.
 :::
 
-Two lasers keep their phases far longer, for a microsecond or more, but two lasers never have quite the same frequency. If their frequencies differ by $\Delta\nu$, their phase difference turns once in the time $1/\Delta\nu$, and their fringes slide across the screen at that rate. In 1963 Magyar and Mandel crossed the beams of two independent ruby lasers and recorded fringes over a time short enough to catch them @magyar1963. So the light of two sources does interfere. Steady fringes need one source split into two beams, with paths equal to within about a coherence length.
+Two lasers keep their phases far longer, for a microsecond or more, but no two lasers have the same frequency. If their frequencies differ by $\Delta\nu$, their phase difference turns once in the time $1/\Delta\nu$, and their fringes slide across the screen at that rate. In 1963 Magyar and Mandel crossed the beams of two independent ruby lasers and recorded fringes over a time short enough to catch them @magyar1963. So the light of two sources does interfere. Steady fringes need one source split into two beams, with paths equal to within about a coherence length.
 
 ::: check chk:coh-wave-trains
 1. A train of red light of \qty{650}{nm} lasts \qty{1.0}{ps}. How long is the train, and how many wavelengths does it hold?
