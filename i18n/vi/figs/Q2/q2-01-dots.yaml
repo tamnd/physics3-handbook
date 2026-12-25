@@ -1,5 +1,5 @@
 # The labels of figs/Q2/q2-01-dots.py in Vietnamese.
-'7 electrons': '7 electron'
-'209 electrons': '209 electron'
-'1004 electrons': '1004 electron'
+'(a)~7 electrons': '(a)~7 electron'
+'(b)~209 electrons': '(b)~209 electron'
+'(c)~1004 electrons': '(c)~1004 electron'
 'Three square pictures of simulated electrons, one dot for each. The first has 7 dots without order. The second has 209 dots, which look scattered, with a faint hint of gaps. In the third, with 1004 dots, the dots stand in five upright stripes, dense in the middle and thinner outside, with nearly empty gaps between them.': 'Ba khung vuông với các electron mô phỏng, mỗi electron một chấm. Khung thứ nhất có 7 chấm không theo trật tự nào. Khung thứ hai có 209 chấm trông rải rác, thoáng thấy vài khoảng trống. Ở khung thứ ba, 1004 chấm xếp thành năm vân dọc, dày ở giữa và thưa dần ra ngoài, giữa các vân là những khoảng gần như trống.'

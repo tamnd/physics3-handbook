@@ -1,7 +1,7 @@
 ---
 title: Từ xác suất đến số đếm
 source: content/Q2-quantum-mechanics/01-the-wave-function/02-wfn-density.md
-source_hash: "13baf9d8"
+source_hash: "35319412"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sóng của @sec:wfn-two-slits phủ cả màn cùng một lúc. Không electron
 
 Trong phần thứ hai của thí nghiệm, Bach và các cộng sự giảm chùm cho tới khi mỗi giây có khoảng một electron tới máy dò [@bach2013]. Một electron $\qty{600}{eV}$ bay với tốc độ $\qty{1.45e7}{m/s}$. Nó cần $\qty{69}{ns}$ để đi hết một mét từ nguồn tới máy dò. Vậy gần như lúc nào trong dụng cụ cũng không có electron nào, và hầu như không bao giờ có hai electron.
 
-@fig:wfn-dots cho thấy một bản ghi như thế lớn dần ra sao. Đây là một mô phỏng với sóng của @eq:wfn-two-slit. Sau 7 electron, bạn thấy bảy chấm nằm lộn xộn. Sau 209 electron, bạn vẫn chưa thể chắc chắn. Sau 1004 electron, các vân đã hiện ra. Các ảnh đo thật, với cùng số electron, trông cũng như vậy.
+@fig:wfn-dots cho thấy một bản ghi như thế lớn dần ra sao. Đây là một mô phỏng với sóng của @eq:wfn-two-slit. Sau 7 electron, bạn thấy bảy chấm nằm lộn xộn. Sau 209 electron, vài khoảng trống bắt đầu lộ ra, nhưng bạn chưa thể chắc chắn. Sau 1004 electron, các vân đã hiện rõ. Các ảnh đo thật cũng lớn dần như thế.
 
 ::: figure fig:wfn-dots {fig=q2-01-dots width=1}
 Bản ghi mô phỏng của 7, 209 và 1004 electron phía sau hai khe, mỗi electron một chấm. Vị trí theo chiều ngang của mỗi chấm được lấy ngẫu nhiên với xác suất của @eq:wfn-two-slit, trên năm vân ở giữa. Theo chiều dọc, các chấm rải đều. Các con số là số electron của ba bức ảnh trong thí nghiệm năm 2013.

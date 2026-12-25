@@ -1,7 +1,7 @@
 # The labels of figs/Q2/q2-01-opening.py in Vietnamese.
-'slit 1 open': 'khe 1 mở'
-'both slits open': 'cả hai khe mở'
-'slit 2 open': 'khe 2 mở'
+'(a)~slit 1 open': '(a)~khe 1 mở'
+'(b)~both slits open': '(b)~cả hai khe mở'
+'(c)~slit 2 open': '(c)~khe 2 mở'
 'beam': 'chùm'
 'mask': 'tấm chắn'
 'Three panels side by side, each seen from above. Three short arrows at the bottom are the electron beam. Above them is a wall with two narrow slits, 1 on the left and 2 on the right, and above it a mask with one wide opening. In panel a the mask leaves slit 1 open, and the curve at the top is one broad hump. In panel b the opening leaves both slits free, and the curve has nine narrow peaks with dark places between them, under the same broad hump. In panel c the mask leaves slit 2 open, and the curve is the broad hump again.': 'Ba hình đặt cạnh nhau, đều nhìn từ trên xuống. Ba mũi tên ngắn ở dưới cùng là chùm electron. Phía trên chúng là một vách có hai khe hẹp, khe 1 bên trái và khe 2 bên phải, và trên nữa là một tấm chắn có một cửa rộng. Ở hình a, tấm chắn để hở khe 1, và đường cong trên cùng là một bướu rộng. Ở hình b, cửa để hở cả hai khe, và đường cong có chín đỉnh hẹp với những chỗ tối ở giữa, nằm dưới cùng một bướu rộng ấy. Ở hình c, tấm chắn để hở khe 2, và đường cong lại là bướu rộng.'

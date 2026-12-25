@@ -8,7 +8,7 @@ The wave of @sec:wfn-two-slits covers the whole screen at once. No electron does
 
 For the second part of their experiment Bach and his colleagues turned the beam down until about one electron a second reached the detector [@bach2013]. An electron of $\qty{600}{eV}$ flies at $\qty{1.45e7}{m/s}$. It needs $\qty{69}{ns}$ for the metre from the source to the detector. So nearly all the time there was no electron in the apparatus, and hardly ever were there two.
 
-@fig:wfn-dots shows how such a record grows. It is a simulation with the wave of @eq:wfn-two-slit. After 7 electrons you see seven dots, spread without order. After 209 you still cannot be sure. After 1004 the stripes are there. The measured pictures, with the same numbers of electrons, look the same.
+@fig:wfn-dots shows how such a record grows. It is a simulation with the wave of @eq:wfn-two-slit. After 7 electrons you see seven dots, spread without order. After 209 some gaps begin to show, but you cannot be sure yet. After 1004 the stripes are there. The measured pictures grow in the same way.
 
 ::: figure fig:wfn-dots {fig=q2-01-dots width=1}
 Simulated records of 7, 209 and 1004 electrons behind two slits, one dot for each electron. The place of each dot is drawn at random with the probability of @eq:wfn-two-slit, over the five central stripes. Up and down the dots are spread evenly. The numbers are those of three pictures in the experiment of 2013.
