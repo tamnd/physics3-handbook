@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/01-the-problem/solutions.md
-source_hash: "15991c24"
+source_hash: "4181ff83"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ reviewed_by: ""
 ::: answer chk:gal-ways-out
 1. Nếu ête gần mặt đất chuyển động cùng Trái Đất, nó đứng yên so với dụng cụ. Không có gió, và hai nhánh cho thời gian bằng nhau ở mọi góc.
 2. Nó không chuyển động cùng Trái Đất. Độ nghiêng đòi hỏi kính thiên văn chuyển động xuyên qua ánh sáng trong lúc ánh sáng chạy dọc ống kính. Một ête bị kéo theo sẽ mang ánh sáng đi cùng kính thiên văn.
-3. Theo @eq:gal-double-star, $2 \times \qty{100}{years} \times 2 \times 10^{-4} = \qty{0.04}{years}$, khoảng 15 ngày.
+3. Theo @eq:gal-double-star, $2 \times \qty{100}{yr} \times 2 \times 10^{-4} = \qty{0.04}{yr}$, khoảng 15 ngày.
 4. Sự co chỉ làm hai chuyến đi về bằng nhau khi hai nhánh bằng nhau. Với hai nhánh không bằng nhau, hiệu của hai chuyến đi về vẫn phụ thuộc vào tốc độ qua ête. Hiệu ấy phải thay đổi khi tốc độ thay đổi theo ngày và theo năm, và Kennedy và Thorndike không thấy thay đổi nào. Cần thêm cả các đồng hồ chạy chậm.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.31pt" height="116.57pt" viewBox="0 0 260.31 116.57">
 <!-- figure r1-01-maxwell-1865 from figs/R1/r1-01-maxwell-1865.py, function maxwell; fig:gal-maxwell -->
-<metadata id="m3-figure">{"name": "r1-01-maxwell-1865", "source": "figs/R1/r1-01-maxwell-1865.py", "function": "maxwell", "labels": ["fig:gal-maxwell"], "sha256": "276651e8a1b7299f1359bb0c9ccc3901f386040560914a0db73d89317b89e32e", "alt": "A chart with four rows. Each row has a dot on a scale of speed from 2.9 to 3.2 times 10 to the 8 metres per second. The top row, the electrical measurement of Weber and Kohlrausch, is at 3.107. Below it are three measurements of the speed of light: Fizeau at 3.149, Foucault at 2.980 and the aberration of starlight at 3.080. A grey vertical line marks the modern value, 2.998."}</metadata>
+<metadata id="m3-figure">{"name": "r1-01-maxwell-1865", "source": "figs/R1/r1-01-maxwell-1865.py", "function": "maxwell", "labels": ["fig:gal-maxwell"], "sha256": "76f84529bfce4928aac20d20af2d9aa49da99366088aa1728a95df5265f93e55", "alt": "A chart with four rows. Each row has a dot on a scale of speed from 2.9 to 3.2 times 10 to the 8 metres per second. The top row, the electrical measurement of Weber and Kohlrausch, is at 3.107. Below it are three measurements of the speed of light: Fizeau at 3.149, Foucault at 2.980 and the aberration of starlight at 3.080. A grey vertical line marks the modern value, 2.998."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

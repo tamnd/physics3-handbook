@@ -95,7 +95,7 @@ Rain that falls straight down at \qty{8.0}{m/s} on a cyclist who rides to the ri
 :::
 
 ::: exercise exr:gal-double-fold {level=3 kind=derivation}
-A star moves round a circle with the speed $\beta c$ and the period $P$. Its velocity toward us is $\beta c\cos(2\pi t/P)$. Under the rule of Ritz its light moves toward us at $c(1 + \beta\cos(2\pi t/P))$ over the distance $D$. (a) Show that, to first order in $\beta$, light sent at the time $t$ arrives at $t + D/c - (D/c)\beta\cos(2\pi t/P)$. (b) The images come out of order when the arrival time decreases while $t$ grows. Show that this happens for $(D/c)\beta > P/(2\pi)$. (c) Find the distance beyond which a star with $\beta = 10^{-4}$ and $P = \qty{10}{days}$ would show scrambled orbits, in light years. (d) Many such stars are much farther away. What do their orbits say about the rule of Ritz?
+A star moves round a circle with the speed $\beta c$ and the period $P$. Its velocity toward us is $\beta c\cos(2\pi t/P)$. Under the rule of Ritz its light moves toward us at $c(1 + \beta\cos(2\pi t/P))$ over the distance $D$. (a) Show that, to first order in $\beta$, light sent at the time $t$ arrives at $t + D/c - (D/c)\beta\cos(2\pi t/P)$. (b) The images come out of order when the arrival time decreases while $t$ grows. Show that this happens for $(D/c)\beta > P/(2\pi)$. (c) Find the distance beyond which a star with $\beta = 10^{-4}$ and $P = \qty{10}{d}$ would show scrambled orbits, in light years. (d) Many such stars are much farther away. What do their orbits say about the rule of Ritz?
 :::
 
 ::: exercise exr:gal-contraction-earth {level=1 kind=computation}

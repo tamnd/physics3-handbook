@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/01-the-problem/exercises.md
-source_hash: "da1396ac"
+source_hash: "369c27b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Mưa rơi thẳng đứng với tốc độ \qty{8.0}{m/s} lên một người �
 :::
 
 ::: exercise exr:gal-double-fold {level=3 kind=derivation}
-Một ngôi sao chuyển động trên một đường tròn với tốc độ $\beta c$ và chu kì $P$. Vận tốc của nó về phía chúng ta là $\beta c\cos(2\pi t/P)$. Theo quy tắc của Ritz, ánh sáng của nó đi về phía chúng ta với tốc độ $c(1 + \beta\cos(2\pi t/P))$ trên quãng đường $D$. (a) Hãy chứng tỏ rằng, tới bậc nhất của $\beta$, ánh sáng phát ra ở thời điểm $t$ tới nơi ở $t + D/c - (D/c)\beta\cos(2\pi t/P)$. (b) Các ảnh tới sai thứ tự khi thời điểm tới giảm trong lúc $t$ tăng. Hãy chứng tỏ rằng điều này xảy ra khi $(D/c)\beta > P/(2\pi)$. (c) Một ngôi sao có $\beta = 10^{-4}$ và $P = \qty{10}{days}$. Hãy tìm khoảng cách, tính bằng năm ánh sáng, mà xa hơn nó các quỹ đạo của sao bị xáo trộn. (d) Nhiều ngôi sao như vậy ở xa hơn thế nhiều. Quỹ đạo của chúng nói gì về quy tắc của Ritz?
+Một ngôi sao chuyển động trên một đường tròn với tốc độ $\beta c$ và chu kì $P$. Vận tốc của nó về phía chúng ta là $\beta c\cos(2\pi t/P)$. Theo quy tắc của Ritz, ánh sáng của nó đi về phía chúng ta với tốc độ $c(1 + \beta\cos(2\pi t/P))$ trên quãng đường $D$. (a) Hãy chứng tỏ rằng, tới bậc nhất của $\beta$, ánh sáng phát ra ở thời điểm $t$ tới nơi ở $t + D/c - (D/c)\beta\cos(2\pi t/P)$. (b) Các ảnh tới sai thứ tự khi thời điểm tới giảm trong lúc $t$ tăng. Hãy chứng tỏ rằng điều này xảy ra khi $(D/c)\beta > P/(2\pi)$. (c) Một ngôi sao có $\beta = 10^{-4}$ và $P = \qty{10}{d}$. Hãy tìm khoảng cách, tính bằng năm ánh sáng, mà xa hơn nó các quỹ đạo của sao bị xáo trộn. (d) Nhiều ngôi sao như vậy ở xa hơn thế nhiều. Quỹ đạo của chúng nói gì về quy tắc của Ritz?
 :::
 
 ::: exercise exr:gal-contraction-earth {level=1 kind=computation}

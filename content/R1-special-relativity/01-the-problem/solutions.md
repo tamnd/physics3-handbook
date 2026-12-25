@@ -50,7 +50,7 @@ title: Solutions
 ::: answer chk:gal-ways-out
 1. If the ether near the ground moves with the Earth, it is at rest relative to the apparatus. There is no wind, and the two arms tie at every angle.
 2. It does not move with the Earth. The tilt needs the telescope to move through the light as it runs down the tube. An ether dragged along would carry the light with the telescope.
-3. By @eq:gal-double-star, $2 \times \qty{100}{years} \times 2 \times 10^{-4} = \qty{0.04}{years}$, about 15 days.
+3. By @eq:gal-double-star, $2 \times \qty{100}{yr} \times 2 \times 10^{-4} = \qty{0.04}{yr}$, about 15 days.
 4. The contraction makes the two round trips equal only when the arms are equal. With unequal arms the difference of the round trips still depends on the speed through the ether. It should change as the speed changes over the day and the year, and Kennedy and Thorndike saw no change. Slow clocks were needed as well.
 :::
 
