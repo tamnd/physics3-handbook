@@ -1,0 +1,82 @@
+# S15, chapter 5, fig:pwr-topspeed (02-pwr-force-times-velocity.md, ex:pwr-topspeed). The car of _s15_05a.py has
+# b = 0.40 kg/m. The slider P sets the power that reaches the wheels: 50 kW at the start, as in the example, from a
+# small car of 20 kW to a fast car of 130 kW. At the top speed on a level road the forward push equals the drag
+# b v^2, so P = F v = b v^3 and v = (P / b)^(1/3), leaving out the rolling resistance and the losses in the drive.
+# The ratios compare with the start, 50 kW and 50.0 m/s: 100 kW gives 63.0 m/s, 1.26 times the speed.
+inputs:
+  - key: P
+    label:
+      en: "Power at the wheels, <var>P</var> (kW)"
+      vi: "Công suất tới bánh xe, <var>P</var> (kW)"
+    min: 20
+    max: 130
+    step: 1
+    start: 50
+readout:
+  - key: P
+    label:
+      en: "Power at the wheels, <var>P</var>"
+      vi: "Công suất tới bánh xe, <var>P</var>"
+    unit: "kW"
+    digits: 0
+  - key: v
+    label:
+      en: "Top speed, <var>v</var> = (<var>P</var> / <var>b</var>)<sup>1/3</sup> with <var>b</var> = 0.40 kg/m"
+      vi: "Tốc độ tối đa, <var>v</var> = (<var>P</var> / <var>b</var>)<sup>1/3</sup> với <var>b</var> = 0,40 kg/m"
+    unit: "m/s"
+    digits: 1
+  - key: vk
+    label:
+      en: "Top speed, 3.6 <var>v</var>"
+      vi: "Tốc độ tối đa, 3,6 <var>v</var>"
+    unit: "km/h"
+    digits: 0
+  - key: F
+    label:
+      en: "Forward push = drag, <var>F</var> = <var>b</var><var>v</var><sup>2</sup>"
+      vi: "Lực đẩy về phía trước = lực cản, <var>F</var> = <var>b</var><var>v</var><sup>2</sup>"
+    unit: "N"
+    digits: 0
+  - key: rP
+    label:
+      en: "Power ratio to the start, <var>P</var> / 50 kW"
+      vi: "Tỉ số công suất so với lúc đầu, <var>P</var> / 50 kW"
+    digits: 2
+  - key: rv
+    label:
+      en: "Speed ratio to the start, <var>v</var> / 50.0 m/s"
+      vi: "Tỉ số tốc độ so với lúc đầu, <var>v</var> / 50,0 m/s"
+    digits: 3
+# The say compares the power with the start, 50 kW: the start, more or less. Each case says what the two arrows show,
+# states the rule with its condition (the top speed on a level road, no rolling resistance, no losses in the drive),
+# and gives the top speed with its ratio to the start; k2 is the cube root of 2, computed by the model.
+say:
+  start:
+    en: "The car is at its top speed on a level road, so its two arrows have the same length. There the forward push equals the drag, {F} N, so P = F v = b v³. This leaves out the rolling resistance and the losses in the drive. At the start, {P} kW at the wheels gives a top speed of {v} m/s, or {vk} km/h. Twice the power would give only {k2} times this top speed, since the speed grows as the cube root of the power."
+    vi: "Ô tô đang ở tốc độ tối đa trên đường nằm ngang, nên hai mũi tên trên ô tô dài bằng nhau. Khi đó lực đẩy về phía trước bằng lực cản, {F} N, nên P = F v = b v³. Ở đây bỏ qua lực cản lăn và phần hao phí trong hệ truyền động. Lúc đầu, công suất {P} kW tới bánh xe cho tốc độ tối đa {v} m/s, tức {vk} km/h. Công suất gấp đôi chỉ cho tốc độ tối đa gấp {k2} lần, vì tốc độ tăng theo căn bậc ba của công suất."
+  more:
+    en: "The car is at its top speed on a level road, so its two arrows have the same length. There the forward push equals the drag, {F} N, so P = F v = b v³. This leaves out the rolling resistance and the losses in the drive. Here {P} kW is {rP} times the start power, and the top speed is only {rv} times the start speed: {v} m/s, or {vk} km/h. The top speed grows only as the cube root of the power."
+    vi: "Ô tô đang ở tốc độ tối đa trên đường nằm ngang, nên hai mũi tên trên ô tô dài bằng nhau. Khi đó lực đẩy về phía trước bằng lực cản, {F} N, nên P = F v = b v³. Ở đây bỏ qua lực cản lăn và phần hao phí trong hệ truyền động. Bây giờ {P} kW gấp {rP} lần công suất lúc đầu. Tốc độ tối đa chỉ gấp {rv} lần tốc độ lúc đầu, tức {v} m/s hay {vk} km/h. Tốc độ tối đa chỉ tăng theo căn bậc ba của công suất."
+  less:
+    en: "The car is at its top speed on a level road, so its two arrows have the same length. There the forward push equals the drag, {F} N, so P = F v = b v³. This leaves out the rolling resistance and the losses in the drive. Here {P} kW is {rP} times the start power, and the top speed is still {rv} times the start speed: {v} m/s, or {vk} km/h. The top speed falls only as the cube root of the power."
+    vi: "Ô tô đang ở tốc độ tối đa trên đường nằm ngang, nên hai mũi tên trên ô tô dài bằng nhau. Khi đó lực đẩy về phía trước bằng lực cản, {F} N, nên P = F v = b v³. Ở đây bỏ qua lực cản lăn và phần hao phí trong hệ truyền động. Bây giờ {P} kW bằng {rP} lần công suất lúc đầu. Tốc độ tối đa vẫn bằng {rv} lần tốc độ lúc đầu, tức {v} m/s hay {vk} km/h. Tốc độ tối đa chỉ giảm theo căn bậc ba của công suất."
+# The values, from python3 (~/physics3/s14/mb10/topspeed_vals.py) with v = (P / b)^(1/3) from the unrounded inputs.
+checks:
+  # the start: ex:pwr-topspeed, 50 kW gives 50.0 m/s (180 km/h) with a push of 1000 N
+  - in: {}
+    out: {P: 50, v: 49.999999999999986, vk: 179.99999999999994, F: 999.9999999999995, rP: 1.0, rv: 1.0, k2: 1.2599210498948732, say: start}
+  # the ends of the slider
+  - in: {P: 20}
+    out: {v: 36.84031498640386, vk: 132.6251339510539, F: 542.8835233189812, rP: 0.4, rv: 0.7368062997280774, say: less}
+  - in: {P: 130}
+    out: {v: 68.75344335370704, vk: 247.51239607334534, F: 1890.8143891965613, rP: 2.6, rv: 1.375068867074141, say: more}
+  # twice the power: 63.0 m/s (227 km/h), 1.26 times the speed; and the 110 kW of the advert, 65.0 m/s (234 km/h)
+  - in: {P: 100}
+    out: {v: 62.996052494743644, vk: 226.78578898107713, F: 1587.4010519681988, rP: 2.0, rv: 1.2599210498948732, say: more}
+  - in: {P: 110}
+    out: {v: 65.02957234256934, vk: 234.10646043324962, F: 1691.5381116229837, rP: 2.2, rv: 1.300591446851387, say: more}
+  # the switches of the says, next to 50 kW
+  - in: {P: 49}
+    out: {v: 49.66441941896342, vk: 178.7919099082683, F: 986.6218224890843, rP: 0.98, rv: 0.9932883883792687, say: less}
+  - in: {P: 51}
+    out: {v: 50.331135478005635, vk: 181.1920877208203, F: 1013.2892794021432, rP: 1.02, rv: 1.006622709560113, say: more}
