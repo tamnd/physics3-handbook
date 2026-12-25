@@ -8,7 +8,7 @@ Take a cold can of drink out of the fridge on a summer day, and its side turns g
 
 A drop of water has a curved surface, and surface tension squeezes it. @sec:srf-pressure-in-drops found the extra pressure inside a drop, @eq:srf-laplace. That pressure pushes water molecules out of the drop faster than out of a flat surface. A small drop evaporates in air that is saturated over flat water. It can only grow in air that is supersaturated, that is, with $p_\mathrm{v}$ above $p_\mathrm{s}$.
 
-How much above? For water near $\qty{20}{°C}$ the extra fraction is about $\qty{1.1}{nm}$ divided by the radius of the drop [@wallace2006]. A drop of radius $\qty{0.01}{µm}$, about a hundred thousand molecules, would need air at $111\,\%$ relative humidity. A drop of radius $\qty{0.1}{µm}$ needs $101\,\%$, and a drop of $\qty{1}{µm}$ needs $100.1\,\%$. Rising air seldom gets more than about one percent above saturation, so drops cannot start from nothing.
+For water near $\qty{20}{°C}$ the extra fraction is about $\qty{1.1}{nm}$ divided by the radius of the drop [@wallace2006]. A drop of radius $\qty{0.01}{µm}$, about a hundred thousand molecules, would need air at $111\,\%$ relative humidity. A drop of radius $\qty{0.1}{µm}$ needs $101\,\%$, and a drop of $\qty{1}{µm}$ needs $100.1\,\%$. Rising air seldom gets more than about one percent above saturation, so drops cannot start from nothing.
 
 They start on specks that the air always carries: grains of sea salt, smoke, dust and the sulphates of burning fuel. A grain of salt takes up water and dissolves, so its drop starts large and grows at once. These [condensation nuclei]{.idx} are about $\qty{0.1}{µm}$ across. Each cubic centimetre of air holds a few hundred of them over the sea, and a few thousand over a city [@wallace2006]. @fig:wth-drops compares the sizes.
 
@@ -20,7 +20,7 @@ The sizes in a cloud, as radii, not to scale with each other. A condensation nuc
 
 A cloud drop has a radius of about $\qty{10}{µm}$. @ex:srf-fog-drop found its fall speed in still air from the Stokes law: $\qty{1.2}{cm/s}$. At that speed it takes a day to fall a kilometre. The air in a growing cumulus rises at a metre or more each second, so it carries its drops up with it. That is why a cloud floats.
 
-How much water floats in it? Measurements in small cumulus find about half a gram of liquid water in each cubic metre [@wallace2006].
+Most of a cloud is air. Measurements in small cumulus find about half a gram of liquid water in each cubic metre [@wallace2006].
 
 ::: example ex:wth-cloud-water (The water in a small cloud)
 A small cumulus fills a cube $\qty{1}{km}$ on each side and holds $\qty{0.5}{g}$ of liquid water in each cubic metre. Its drops have the radius $\qty{10}{µm}$. How much water does the cloud hold, and how many drops are in each cubic centimetre?

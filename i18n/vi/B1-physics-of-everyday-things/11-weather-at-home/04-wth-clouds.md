@@ -1,7 +1,7 @@
 ---
 title: Mây và sương mù
 source: content/B1-physics-of-everyday-things/11-weather-at-home/04-wth-clouds.md
-source_hash: "752521ee"
+source_hash: "87b134e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lấy lon nước lạnh từ tủ lạnh ra vào một ngày hè, chỉ vài gi
 
 Giọt nước có mặt cong, và sức căng mặt ngoài ép nó lại. @sec:srf-pressure-in-drops đã tìm áp suất dư bên trong giọt, @eq:srf-laplace. Áp suất đó đẩy phân tử nước ra khỏi giọt nhanh hơn so với ra khỏi mặt nước phẳng. Vậy giọt nhỏ bay hơi trong không khí đã bão hoà so với mặt nước phẳng. Nó chỉ lớn lên được trong không khí quá bão hoà, tức là có $p_\mathrm{v}$ lớn hơn $p_\mathrm{s}$.
 
-Lớn hơn bao nhiêu? Với nước gần $\qty{20}{°C}$, phần vượt thêm vào khoảng $\qty{1.1}{nm}$ chia cho bán kính giọt [@wallace2006]. Giọt bán kính $\qty{0.01}{µm}$, chừng một trăm nghìn phân tử, cần không khí có độ ẩm tương đối $111\,\%$. Giọt bán kính $\qty{0.1}{µm}$ cần $101\,\%$, và giọt $\qty{1}{µm}$ cần $100{,}1\,\%$. Không khí bốc lên hiếm khi vượt mức bão hoà quá khoảng một phần trăm, nên giọt nước không thể bắt đầu từ chỗ không có gì.
+Với nước gần $\qty{20}{°C}$, phần vượt thêm vào khoảng $\qty{1.1}{nm}$ chia cho bán kính giọt [@wallace2006]. Giọt bán kính $\qty{0.01}{µm}$, chừng một trăm nghìn phân tử, cần không khí có độ ẩm tương đối $111\,\%$. Giọt bán kính $\qty{0.1}{µm}$ cần $101\,\%$, và giọt $\qty{1}{µm}$ cần $100{,}1\,\%$. Không khí bốc lên hiếm khi vượt mức bão hoà quá khoảng một phần trăm, nên giọt nước không thể bắt đầu từ chỗ không có gì.
 
 Chúng bắt đầu trên những hạt nhỏ mà không khí luôn mang theo: hạt muối biển, khói, bụi và các sunfat sinh ra khi đốt nhiên liệu. Hạt muối hút nước và tan ra, nên giọt của nó ngay từ đầu đã lớn và lớn thêm ngay. Những [nhân ngưng kết]{.idx} này cỡ khoảng $\qty{0.1}{µm}$. Mỗi xentimét khối không khí chứa vài trăm hạt trên biển, và vài nghìn hạt trên thành phố [@wallace2006]. @fig:wth-drops so sánh các kích thước.
 
@@ -24,7 +24,7 @@ Các kích thước trong đám mây, cho theo bán kính, không vẽ theo cùn
 
 Giọt mây có bán kính khoảng $\qty{10}{µm}$. @ex:srf-fog-drop đã tìm tốc độ rơi của nó trong không khí lặng theo định luật Stokes: $\qty{1.2}{cm/s}$. Với tốc độ đó, nó mất một ngày để rơi một kilômét. Không khí trong đám mây tích đang lớn bốc lên một mét mỗi giây hoặc nhanh hơn, nên nó mang các giọt đi lên theo. Đó là lí do mây lơ lửng.
 
-Trong mây có bao nhiêu nước? Các phép đo trong những đám mây tích nhỏ cho khoảng nửa gam nước lỏng trong mỗi mét khối [@wallace2006].
+Phần lớn một đám mây là không khí. Các phép đo trong những đám mây tích nhỏ cho khoảng nửa gam nước lỏng trong mỗi mét khối [@wallace2006].
 
 ::: example ex:wth-cloud-water (Nước trong một đám mây nhỏ)
 Một đám mây tích nhỏ chiếm khối lập phương cạnh $\qty{1}{km}$ và chứa $\qty{0.5}{g}$ nước lỏng trong mỗi mét khối. Các giọt có bán kính $\qty{10}{µm}$. Đám mây chứa bao nhiêu nước, và mỗi xentimét khối có bao nhiêu giọt?

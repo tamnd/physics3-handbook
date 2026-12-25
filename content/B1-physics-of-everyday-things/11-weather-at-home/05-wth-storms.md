@@ -49,7 +49,7 @@ The cold wedge is thin. A cold front rises about one metre for each 50 to 100 me
 A cold front in cross-section, drawn, with the height stretched about 50 times. The cold air (left) moves to the right and pushes under the warm, damp air. The warm air rises over the wedge, cools, and forms cloud and rain above the front. Not to scale.
 :::
 
-How high must the warm air rise? On the morning of 19 March it had $T - T_\mathrm{d} = \qty{1}{K}$, so by @eq:wth-cloud-base its cloud base was about $\qty{125}{m}$ up. Pushed $\qty{1.5}{km}$ up the wedge, it went far above its dew point and rained. Behind the front the dry, cold air has a much higher cloud base, and the sky clears. A warm front climbs so gently that its cloud arrives first as high, thin cloud, hundreds of kilometres ahead of the rain.
+The warm air need not rise far. On the morning of 19 March it had $T - T_\mathrm{d} = \qty{1}{K}$, so by @eq:wth-cloud-base its cloud base was about $\qty{125}{m}$ up. Pushed $\qty{1.5}{km}$ up the wedge, it went far above its dew point and rained. Behind the front the dry, cold air has a much higher cloud base, and the sky clears. A warm front climbs so gently that its cloud arrives first as high, thin cloud, hundreds of kilometres ahead of the rain.
 
 ## Inside a typhoon
 

@@ -1,7 +1,7 @@
 ---
 title: Frông và bão
 source: content/B1-physics-of-everyday-things/11-weather-at-home/05-wth-storms.md
-source_hash: "7bbdc8bf"
+source_hash: "4e0c4208"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Cái nêm lạnh rất mỏng. Frông lạnh cao thêm khoảng một mét cho m
 Hình vẽ phác mặt cắt của một frông lạnh, với chiều cao kéo giãn khoảng 50 lần. Không khí lạnh (bên trái) di chuyển sang phải và luồn xuống dưới không khí ấm và ẩm. Không khí ấm bốc lên trên cái nêm, nguội đi, và tạo thành mây và mưa phía trên frông. Hình vẽ không theo tỉ lệ.
 :::
 
-Không khí ấm phải bốc lên cao bao nhiêu? Sáng ngày 19 tháng 3, nó có $T - T_\mathrm{d} = \qty{1}{K}$, nên theo @eq:wth-cloud-base chân mây của nó ở độ cao khoảng $\qty{125}{m}$. Bị đẩy lên $\qty{1.5}{km}$ theo cái nêm, nó lên cao hơn nhiều so với độ cao đạt điểm sương, và cho mưa. Phía sau frông, không khí lạnh và khô có chân mây cao hơn nhiều, và trời quang dần. Frông nóng dốc thoải tới mức mây của nó tới trước tiên dưới dạng mây cao và mỏng, cách vùng mưa hàng trăm kilômét.
+Không khí ấm không cần bốc lên cao lắm. Sáng ngày 19 tháng 3, nó có $T - T_\mathrm{d} = \qty{1}{K}$, nên theo @eq:wth-cloud-base chân mây của nó ở độ cao khoảng $\qty{125}{m}$. Bị đẩy lên $\qty{1.5}{km}$ theo cái nêm, nó lên cao hơn nhiều so với độ cao đạt điểm sương, và cho mưa. Phía sau frông, không khí lạnh và khô có chân mây cao hơn nhiều, và trời quang dần. Frông nóng dốc thoải tới mức mây của nó tới trước tiên dưới dạng mây cao và mỏng, cách vùng mưa hàng trăm kilômét.
 
 ## Bên trong một cơn bão
 
