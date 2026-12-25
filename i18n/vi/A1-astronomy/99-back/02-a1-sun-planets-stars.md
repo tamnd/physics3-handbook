@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời, các hành tinh và các ngôi sao
 source: content/A1-astronomy/99-back/02-a1-sun-planets-stars.md
-source_hash: "6f16de32"
+source_hash: "028efffa"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Khối lượng của Trái Đất là $M_\oplus = (GM)_\oplus/G = \qty{5.9722e2
 
 ## Các ngôi sao gần nhất
 
-Bảng liệt kê các ngôi sao trong phạm vi $\qty{3.3}{pc}$ quanh Mặt Trời, lấy từ mẫu 10 parsec của Reylé và các cộng sự [@reyle2021], trong bộ dữ liệu `nearby-stars`. Phần lớn các thị sai đến từ Gaia. Các ngôi sao cùng một hệ có chung một số thứ tự. Ô $V$ để trống nghĩa là danh mục không cho cấp sao nhìn thấy. Ở cột cuối, M là một sao lùn đỏ, và DA là một sao lùn trắng. L, T và Y là các sao lùn nâu, quá nhẹ để đốt hiđrô.
+Bảng liệt kê các ngôi sao trong phạm vi $\qty{3.3}{pc}$ quanh Mặt Trời. Chúng lấy từ mẫu 10 parsec của Reylé và các cộng sự [@reyle2021], trong bộ dữ liệu `nearby-stars`. Phần lớn các thị sai đến từ Gaia. Các ngôi sao cùng một hệ có chung một số thứ tự. Ô $V$ để trống nghĩa là danh mục không cho cấp sao nhìn thấy. Ở cột cuối, M là một sao lùn đỏ, và DA là một sao lùn trắng. L, T và Y là các sao lùn nâu, quá nhẹ để đốt hiđrô.
 
 | STT | Ngôi sao | Khoảng cách (pc) | Khoảng cách (năm ánh sáng) | $V$ | Loại |
 | --- | --- | --- | --- | --- | --- |

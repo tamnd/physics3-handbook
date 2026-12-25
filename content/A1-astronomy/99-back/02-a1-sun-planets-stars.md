@@ -39,7 +39,7 @@ The mass of the Earth is $M_\oplus = (GM)_\oplus/G = \qty{5.9722e24}{kg}$. The i
 
 ## The nearest stars
 
-The table lists the stars within $\qty{3.3}{pc}$ of the Sun, from the 10 parsec sample of Reylé and her colleagues [@reyle2021], in the data set `nearby-stars`. Most of the parallaxes come from Gaia. Stars of one system share a number. A blank $V$ means that the catalogue gives no visual magnitude. In the last column, M is a red dwarf, and DA a white dwarf. L, T and Y are brown dwarfs, too light to burn hydrogen.
+The table lists the stars within $\qty{3.3}{pc}$ of the Sun. They come from the 10 parsec sample of Reylé and her colleagues [@reyle2021], in the data set `nearby-stars`. Most of the parallaxes come from Gaia. Stars of one system share a number. A blank $V$ means that the catalogue gives no visual magnitude. In the last column, M is a red dwarf, and DA a white dwarf. L, T and Y are brown dwarfs, too light to burn hydrogen.
 
 | No. | Star | Distance (pc) | Distance (ly) | $V$ | Type |
 | --- | --- | --- | --- | --- | --- |
