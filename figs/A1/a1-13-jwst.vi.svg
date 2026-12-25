@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.66pt" height="171.51pt" viewBox="0 0 375.66 171.51">
 <!-- figure a1-13-jwst from figs/A1/a1-13-jwst.py, function jwst; fig:exo-jwst -->
-<metadata id="m3-figure">{"name": "a1-13-jwst", "source": "figs/A1/a1-13-jwst.py", "function": "jwst", "labels": ["fig:exo-jwst"], "sha256": "8178438759c12ae51824504a6b0f31949c234d2dc0339747068dffd317930c2c", "sidecar": "1c8f98927f2f169e44c8b7970fc7ee522c63fc14080026a7fead94c2f932d0aa", "alt": "A graph of the transit depth of WASP-39 b, from 2.04 to 2.30 percent, against the wavelength from 0.5 to 5.5 micrometres, as dots with error bars. The depth rises and falls in bumps: a small one marked Na near 0.59 micrometres, three marked water near 1.4, 1.9 and 2.8 micrometres, and the tallest, marked carbon dioxide, near 4.35 micrometres, where the depth reaches about 2.28 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-jwst", "source": "figs/A1/a1-13-jwst.py", "function": "jwst", "labels": ["fig:exo-jwst"], "sha256": "8178438759c12ae51824504a6b0f31949c234d2dc0339747068dffd317930c2c", "sidecar": "e9097ee388e069d01b655cee0ee7f2ef5f2908399e5cf009ef87d2cd2eb79afc", "alt": "A graph of the transit depth of WASP-39 b, from 2.04 to 2.30 percent, against the wavelength from 0.5 to 5.5 micrometres, as dots with error bars. The depth rises and falls in bumps: a small one marked Na near 0.59 micrometres, three marked water near 1.4, 1.9 and 2.8 micrometres, and the tallest, marked carbon dioxide, near 4.35 micrometres, where the depth reaches about 2.28 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

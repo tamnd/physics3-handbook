@@ -25,7 +25,7 @@ Muốn chụp ảnh một hành tinh, ta phải tách một chấm mờ khỏi m
 Chụp ảnh chính hành tinh là **chụp ảnh trực tiếp**. Năm 2008 Christian Marois và các cộng sự chụp được ba hành tinh khổng lồ quanh ngôi sao trẻ HR 8799, cách ta $\qty{41}{pc}$ [@marois2008]. Một hành tinh thứ tư, gần ngôi sao hơn, được thấy năm 2010 [@marois2010]. Cả bốn có khối lượng từ 5 đến 10 lần Sao Mộc, và quay cách ngôi sao từ 15 đến 70 au (@fig:exo-hr8799). Qua nhiều năm, ta thấy được chúng chuyển động quanh ngôi sao. Phương pháp chụp ảnh tìm ra những hành tinh trẻ, nặng, ở xa ngôi sao của chúng, ngược hẳn với những gì sự lắc lư và lần đi qua tìm thấy.
 
 ::: figure fig:exo-hr8799 {fig=a1-13-hr8799 width=0.8}
-Bốn hành tinh của HR 8799, ghi từ b đến e, do Kính thiên văn không gian James Webb chụp ở các bước sóng từ 4,1 đến 4,6 micromet, hiện bằng màu xám [@balmer2025]. Một bộ che sao chặn ánh sáng của ngôi sao, được đánh dấu bằng hình ngôi sao. Nguồn ảnh: NASA, ESA, CSA, STScI, W. Balmer (JHU), L. Pueyo (STScI), M. Perrin (STScI); CC BY 4.0. Đã chuyển sang màu xám và lấy trung bình theo từng khối 3 x 3 điểm ảnh; đã thay các nhãn.
+Bốn hành tinh của HR 8799, ghi từ b đến e, do Kính thiên văn không gian James Webb chụp ở các bước sóng từ 4,1 đến 4,6 micrômét, hiện bằng màu xám [@balmer2025]. Một bộ che sao chặn ánh sáng của ngôi sao, được đánh dấu bằng hình ngôi sao. Nguồn ảnh: NASA, ESA, CSA, STScI, W. Balmer (JHU), L. Pueyo (STScI), M. Perrin (STScI); CC BY 4.0. Đã chuyển sang màu xám và lấy trung bình theo từng khối 3 x 3 điểm ảnh; đã thay các nhãn.
 :::
 
 ## Thấu kính hấp dẫn
