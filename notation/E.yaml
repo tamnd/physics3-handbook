@@ -507,3 +507,64 @@ symbols:
     concept: ""
     volume: E1/13-em-waves
     local: true
+  # E2 Electronics (docs/plan/volumes/E2.md, section 1)
+  - latex: 'G'
+    macro: ""
+    meaning: conductance
+    concept: conductance
+    volume: E2/01-circuits-as-models
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: internal resistance of a source
+    concept: internal-resistance
+    volume: E2/01-circuits-as-models
+    local: true
+  - latex: 'V_\mathrm{s}'
+    macro: ""
+    meaning: voltage of an ideal voltage source
+    concept: ideal-voltage-source
+    volume: E2/01-circuits-as-models
+    local: true
+  - latex: 'I_\mathrm{s}'
+    macro: ""
+    meaning: current of an ideal current source
+    concept: ideal-current-source
+    volume: E2/01-circuits-as-models
+    local: true
+  - latex: 'R_\mathrm{L}'
+    macro: ""
+    meaning: resistance of a load
+    concept: ""
+    volume: E2/01-circuits-as-models
+    local: true
+  - latex: '\mathsf{G}'
+    macro: ""
+    meaning: conductance matrix of a network
+    concept: node-voltage-method
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'V_\mathrm{oc}'
+    macro: ""
+    meaning: open-circuit voltage
+    concept: open-circuit-voltage
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'I_\mathrm{sc}'
+    macro: ""
+    meaning: short-circuit current
+    concept: short-circuit-current
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'V_\mathrm{Th}'
+    macro: ""
+    meaning: voltage of a Thévenin equivalent
+    concept: thevenins-theorem
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'R_\mathrm{Th}'
+    macro: ""
+    meaning: resistance of a Thévenin equivalent
+    concept: thevenins-theorem
+    volume: E2/01-circuits-as-models
+    local: false

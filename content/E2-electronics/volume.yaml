@@ -1,0 +1,27 @@
+code: E2
+title: Electronics
+description: >-
+  Every measurement in modern physics ends as a voltage in a circuit. This volume teaches you to build, test and trust the circuits between a sensor and a computer. You start with models: a battery that sags under load is an ideal source with a resistor, and any network seen from two terminals is no more than that. You read the parts of electronics from their data sheets, diodes, transistors and operational amplifiers, and build rectifiers, amplifiers, filters and oscillators from them. You find why a microphone near a speaker howls, how a circuit counts, and how a microcontroller turns a voltage into numbers without fooling you. Then you meet the noise that sets the limit of every measurement, and you use it: the hiss of a resistor gives Boltzmann's constant, and the graininess of a current gives the charge of the electron. At the end you build a lock-in amplifier that pulls a signal out of noise a hundred times larger. Every lab runs at 9 V or less, from a battery or a USB port, on a breadboard with a multimeter, an Arduino or ESP32 board and the sound card of a computer.
+slug: electronics
+level: undergraduate
+year: 2
+budget: 452
+# The budget of the plan, docs/plan/volumes/E2.md: chapters of 400 pages and an apparatus of 52 pages, against the 360 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [E1]
+math3: []
+units: SI
+status: draft
+# lean_lib: E2 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-circuits-as-models
+  - 02-signals-in-time-and-frequency
+  - 03-diodes
+  - 04-transistors
+  - 05-operational-amplifiers
+  - 06-feedback-and-stability
+  - 07-noise
+  - 08-digital-logic
+  - 09-converting-signals
+  - 10-microcontrollers-in-the-lab
+  - 11-lock-in-detection
+  - 12-transmission-lines-and-shielding

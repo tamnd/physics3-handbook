@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-01-opening.py in Vietnamese.
+'Two panels. The first is a circuit: a 9 volt battery, a voltmeter across its two terminals, and a load resistor R joined across them through a switch. The second is a graph of the voltmeter reading against the current, marked simulated. Six points: 9.40 volts with no load, then 9.36, 9.32, 9.23, 9.04 and 8.66 volts for loads of 1000, 470, 220, 100 and 47 ohms, at currents from 9 to 184 milliamperes. The points lie on a straight line that falls with the current.': 'Hai hình. Hình thứ nhất là một mạch điện: một pin 9 vôn, một vôn kế mắc giữa hai cực của pin, và một điện trở tải R mắc vào hai cực qua một khoá. Hình thứ hai là đồ thị số chỉ của vôn kế theo cường độ dòng điện, có ghi là mô phỏng. Sáu điểm: 9,40 vôn khi không có tải, rồi 9,36, 9,32, 9,23, 9,04 và 8,66 vôn với các tải 1000, 470, 220, 100 và 47 ôm, ở các dòng từ 9 đến 184 miliampe. Các điểm nằm trên một đường thẳng đi xuống khi dòng tăng.'
+'(a)~the set-up': '(a)~bố trí thí nghiệm'
+'(b)~the reading against the current': '(b)~số chỉ theo dòng điện'
+'simulated': 'mô phỏng'

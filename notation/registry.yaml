@@ -4694,6 +4694,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # E2 Electronics, chapter 1
+      - scope: E2/01-circuits-as-models
+        meaning: 'the conductance of a resistor, $1/R$'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the constant of gravitation'
@@ -6390,6 +6393,9 @@ symbols:
     meaning: the voltage across a series resistor
     volume: Q1
     local:
+      # E2 Electronics, chapter 1
+      - scope: E2/01-circuits-as-models
+        meaning: 'the voltage of an ideal voltage source'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the reading of the scale of a syringe
@@ -6401,6 +6407,10 @@ symbols:
     macro: 'I_\mathrm{s}'
     meaning: the saturation current of a phototube
     volume: Q1
+    local:
+      # E2 Electronics, chapter 1
+      - scope: E2/01-circuits-as-models
+        meaning: 'the current of an ideal current source'
   - latex: '\nu_0'
     macro: '\nu_0'
     meaning: the threshold frequency of a metal
@@ -6511,6 +6521,10 @@ symbols:
     macro: 'R_\mathrm{L}'
     meaning: 'the radius of the larger star of an eclipsing binary'
     volume: A1
+    local:
+      # E2 Electronics, chapter 1
+      - scope: E2/01-circuits-as-models
+        meaning: 'the resistance of a load'
   - latex: '\sigma_{M_G}'
     macro: '\sigma_{M_G}'
     meaning: 'the error of $M_G$ from the error of the parallax'
@@ -9314,3 +9328,29 @@ symbols:
     macro: 'U_2'
     meaning: 'the potential energy of a system at moment 2'
     volume: S15
+  # E2 Electronics, chapter 1
+  - latex: '\mathsf{G}'
+    macro: '\mathsf{G}'
+    meaning: 'the conductance matrix of a network'
+    concept: node-voltage-method
+    volume: E2
+  - latex: 'V_\mathrm{oc}'
+    macro: 'V_\mathrm{oc}'
+    meaning: 'the open-circuit voltage of a pair of terminals'
+    concept: open-circuit-voltage
+    volume: E2
+  - latex: 'I_\mathrm{sc}'
+    macro: 'I_\mathrm{sc}'
+    meaning: 'the short-circuit current of a pair of terminals'
+    concept: short-circuit-current
+    volume: E2
+  - latex: 'V_\mathrm{Th}'
+    macro: 'V_\mathrm{Th}'
+    meaning: 'the voltage of a Thévenin equivalent'
+    concept: thevenins-theorem
+    volume: E2
+  - latex: 'R_\mathrm{Th}'
+    macro: 'R_\mathrm{Th}'
+    meaning: 'the resistance of a Thévenin equivalent'
+    concept: thevenins-theorem
+    volume: E2
