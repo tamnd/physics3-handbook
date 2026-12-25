@@ -1,7 +1,8 @@
 title: The Lagrangian
 budget: 36
-concepts: [lagrangian, lagranges-equations]
-figures: [m3-02-opening, m3-02-predict, m3-02-steps, m3-02-polar, m3-02-ruler, m3-02-parabola, m3-02-sliding-support, m3-02-rulers, m3-02-modes, m3-02-push, m3-02-parting, m3-02-hoop-potential, m3-02-hoop-frequency, m3-02-exr-cylinder, m3-02-exr-wedge, m3-02-exr-double-atwood]
+concepts: [lagrangian, lagranges-equations, lagrange-multiplier-of-a-constraint, dissipation-function]
+figures: [m3-02-opening, m3-02-predict, m3-02-steps, m3-02-polar, m3-02-ruler, m3-02-parabola, m3-02-sliding-support, m3-02-rulers, m3-02-modes, m3-02-push, m3-02-parting, m3-02-hoop-potential, m3-02-hoop-frequency, m3-02-multiplier, m3-02-dome, m3-02-bolt-friction, m3-02-lab-setup, m3-02-lab-angles, m3-02-exr-cylinder, m3-02-exr-wedge, m3-02-exr-double-atwood, m3-02-exr-shaken]
+interactive: [lag-double-pendulum, lag-hoop-potential, lag-multiplier]
 sims: []
 data: []
-sources: [goldstein2002classical, taylor2005, landau1976, jose1998, lagrange1788]
+sources: [goldstein2002classical, taylor2005, landau1976, jose1998, lagrange1788, rayleigh1877]

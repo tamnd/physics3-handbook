@@ -42,9 +42,11 @@ The first is zero at the bottom, at the top, and where $\cos\theta_\mathrm{b} = 
 $$ U_\mathrm{eff}''(\theta_\mathrm{b}) = mR^2\Omega^2\sin^2\theta_\mathrm{b} , $$
 which is always positive. Above $\Omega_\mathrm{c}$ the bottom of the bowl rises into a hump, and two new hollows open on its sides.
 
-::: figure fig:lag-hoop-potential {fig=m3-02-hoop-potential width=0.8}
+::: figure fig:lag-hoop-potential {fig=m3-02-hoop-potential interactive=lag-hoop-potential width=0.8}
 The effective potential @eq:lag-hoop-ueff of a bead on a turning hoop, in units of $mgR$, at four rates. At $0.5\,\Omega_\mathrm{c}$ and at $\Omega_\mathrm{c}$ it has one minimum, at the bottom. At $1.5\,\Omega_\mathrm{c}$ and $2\,\Omega_\mathrm{c}$ the bottom is a hump, and the minima, marked with dots, sit at $\cos\theta_\mathrm{b} = (\Omega_\mathrm{c}/\Omega)^2$.
 :::
+
+In the moving version of @fig:lag-hoop-potential, a slider sets the rate from zero to $2.5\,\Omega_\mathrm{c}$. The curve changes shape as you move it, and the figure gives the angle of the stable places of rest and the frequency of small swings about them.
 
 ## How fast the bead swings
 

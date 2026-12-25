@@ -27,7 +27,7 @@ def ruler(c):
     k.ruler(c, o, e)
     k.pin(c, o)
     c.angle(o, (0, -1), e, r"\theta", r=24)
-    ph.dimension(c, o, e, "l", offset=-0.13)
+    ph.dimension(c, o, e, "l", offset=0.13)    # on the outer side, clear of the vertical and mg
     m = (o + e) / 2
     ph.cm_mark(c, m, r=0.045)
     ph.force(c, m, (0, -0.45), "mg", pos="left", kind="weight")

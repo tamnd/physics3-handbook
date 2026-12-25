@@ -1,0 +1,43 @@
+# M3, chapter 2, fig:lag-hoop-potential. A bead on a smooth hoop that turns at the rate Omega about its vertical
+# diameter. The reader sets s = Omega/Omega_c, with Omega_c = sqrt(g/R); the figure draws the effective potential
+# U_eff/mgR = -cos theta - s^2 sin^2 theta / 2 and gives the angle theta_b of the stable places of rest and the angular
+# frequency omega of small swings about them, in units of Omega_c (section 04). Below Omega_c the bead rests at the
+# bottom with omega = sqrt(1 - s^2); above it, at cos theta_b = 1/s^2 with omega = s sin theta_b. At the start value,
+# s = 1.5, it is the third curve of the still picture, figs/M3/m3-02-hoop-potential.py.
+inputs:
+  - key: s
+    label:
+      en: "Rate of the hoop, <var>Ω</var>/<var>Ω</var><sub>c</sub>"
+      vi: "Tốc độ quay của vòng, <var>Ω</var>/<var>Ω</var><sub>c</sub>"
+    min: 0
+    max: 2.5
+    step: 0.05
+    start: 1.5
+readout:
+  - key: thb
+    label: "<var>θ</var><sub>b</sub>"
+    unit: "°"
+    digits: 1
+  - key: w
+    label: "<var>ω</var>/<var>Ω</var><sub>c</sub>"
+    digits: 2
+say:
+  bottom:
+    en: "The bottom is the one minimum of the curve. The bead rests there and swings about it with {w} times the frequency of a pendulum of length R."
+    vi: "Đáy vòng là cực tiểu duy nhất của đường cong. Hạt cườm nằm yên ở đó và dao động quanh đáy với tần số bằng {w} lần tần số của con lắc dài R."
+  critical:
+    en: "At this rate the bottom of the curve is flat. The bead still rests at the bottom. A small push makes it rock slowly, and the frequency of small swings falls to zero."
+    vi: "Ở tốc độ này đáy của đường cong phẳng. Hạt cườm vẫn nằm yên ở đáy. Một cú đẩy nhẹ làm nó lắc chậm, và tần số dao động nhỏ giảm về không."
+  tilted:
+    en: "The bottom is now a hump. The bead rests in one of the two hollows, at {thb}° from the bottom, and swings about it with {w} times the frequency of a pendulum of length R."
+    vi: "Đáy vòng giờ là một chỗ gồ. Hạt cườm nằm yên ở một trong hai hõm, cách đáy {thb}°, và dao động quanh đó với tần số bằng {w} lần tần số của con lắc dài R."
+# At 2 Omega_c, cos theta_b = 1/4 and theta_b = 75.5 degrees (ex:lag-hoop-rates); at 1.5 Omega_c, 63.6 degrees.
+checks:
+  - in: {s: 0}
+    out: {thb: 0, w: 1, say: bottom}
+  - in: {s: 1}
+    out: {thb: 0, w: 0, say: critical}
+  - in: {s: 2.5}
+    out: {thb: 80.7931037786541, w: 2.4677925358506134, say: tilted}
+  - in: {s: 1.5}
+    out: {thb: 63.612200038757, w: 1.3437096247164249, say: tilted}

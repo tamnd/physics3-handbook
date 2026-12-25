@@ -32,7 +32,9 @@ def sliding(c):
     c.segment(p, p + (0, -1.2), color="muted", width=style.CTRL, dash="dashed")
     c.segment(p, b, color="ink", width=ph.PART)
     c.point(p, r=1.4)
-    c.angle(p, p + (0, -1), b, r"\theta", r=26)
+    c.angle(p, p + (0, -1), b, None, r=40)
+    # the label sits between the dotted vertical of the centre of mass and the rod, clear of both
+    c.label(p + 0.53 * np.array([math.sin(math.radians(21)), -math.cos(math.radians(21))]), r"\theta", pos="center")
     c.label((p + b) / 2 + (0.1, 0.05), "l", pos="right", gap=2)
     ph.ball(c, b, 0.09)
     c.label(b, "m", pos="right", gap=7)

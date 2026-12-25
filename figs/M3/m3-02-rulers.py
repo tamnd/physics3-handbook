@@ -24,8 +24,8 @@ def rulers(c):
     k.rulers(c, T1, T2)
     c.angle(o, o + (0, -1), b, r"\theta_1", r=26)
     c.angle(b, b + (0, -1), e, r"\theta_2", r=24)
-    for p, q, name, side in ((o, b, "C_1", "right"), (b, e, "C_2", "above right")):
+    for p, q, name, side in ((o, b, "C_1", "left"), (b, e, "C_2", "below left")):
         m = (p + q) / 2
         ph.cm_mark(c, m, r=0.04)
         c.label(m, name, pos=side, gap=7)
-        ph.dimension(c, p, q, "l", offset=-0.13)
+        ph.dimension(c, p, q, "l", offset=0.13)   # on the outer side, clear of the verticals and the angles

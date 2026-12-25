@@ -73,3 +73,57 @@ A bead is on a hoop of radius \qty{0.10}{m} that turns at \qty{12}{rad/s}. (a) F
 ::: exercise exr:lag-governor {level=2 kind=context}
 The governor ball of @ex:lag-hoop-rates rides at the height $h = R - g/\Omega^2$ above its lowest point. (a) Derive this from $\cos\theta_\mathrm{b} = g/(R\Omega^2)$. (b) Find $\mathrm{d}h/\mathrm{d}\Omega$ at $1.2\,\Omega_\mathrm{c}$ and at $2\,\Omega_\mathrm{c}$. (c) The collar moves with the balls and works the valve. At which of the two rates does the governor hold the speed more tightly, and why does it then respond more slowly?
 :::
+
+## Forces of constraint from multipliers
+
+::: exercise exr:lag-can-dome {level=2 kind=computation}
+A full can of soup rolls like a solid cylinder. It starts at rest on top of a large round log that lies on the ground. It rolls without slipping. (a) Keep the distance $r$ of its axis from the axis of the log, and write $\mathcal{L}$ as in @ex:lag-dome. (b) Show that the push of the log is $\lambda = mg(7\cos\theta - 4)/3$. (c) Where does the can leave the log? Compare it with the ice and the marble of @ex:lag-dome.
+:::
+
+::: exercise exr:lag-swing-tension {level=1 kind=context}
+A child of \qty{20}{kg} sits on a swing that hangs from two chains of \qty{2.0}{m}. (a) The swing is let go at $40^\circ$. Find the tension in each chain at the bottom. (b) The child pumps until the swing would turn back at $120^\circ$, above the level of the bar, if the chains stayed tight. At what angle do the chains go slack?
+:::
+
+::: exercise exr:lag-atwood-tension {level=2 kind=derivation}
+Treat the Atwood machine of @sec:lag-recipe, with a light pulley, in two coordinates: the depths $d_1$ and $d_2$ of the masses below the pulley, tied by $f = d_1 + d_2 - \ell = 0$. (a) Write $\mathcal{L}$ and the two equations of @eq:lag-multiplier. (b) Find the acceleration and $\lambda$. (c) Show that $-\lambda$ is the tension of the string, and find it for \qty{1.0}{kg} and \qty{1.5}{kg}.
+:::
+
+::: exercise exr:lag-turning-push {level=3 kind=derivation}
+A bead is let go at the top of the hoop of @sec:lag-turning-hoop, which turns at the steady rate $\Omega$. (a) Keep the distance $r$ from the centre in the Lagrangian @eq:lag-hoop, and find $\lambda$. (b) Use the constant of the motion of @sec:lag-turning-hoop to show that the push toward the centre, in the plane of the hoop, is $mg\,[2 + 3\cos\theta + 2(\Omega/\Omega_\mathrm{c})^2\sin^2\theta]$. (c) For $\Omega = \Omega_\mathrm{c}$, find where the push is largest, and its value. Check your answers with the moving version of @fig:lag-multiplier.
+:::
+
+::: exercise exr:lag-motor-torque {level=3 kind=derivation}
+On the turning hoop, keep the angle $\phi$ of the hoop about the vertical axis as a coordinate, tied by $f = \phi - \Omega t = 0$. (a) Write $\mathcal{L}$ with $\theta$ and $\phi$, and show that $\lambda = 2mR^2\Omega\sin\theta\cos\theta\,\dot\theta$. (b) Explain why $\lambda$ is the torque of the hoop on the bead about the axis. (c) Show that the power $\lambda\Omega$ is the rate of change of $K + U$ of the bead. (d) Is the torque positive or negative while the bead rises from the bottom?
+:::
+
+::: exercise exr:lag-rim-friction {level=3 kind=derivation}
+A puck slides on an air table, where the table gives no friction, and runs round the inside of a circular rim of radius $R$. The rim pushes the puck toward the centre, and rubs it with the friction $\mu_\mathrm{k}$ times that push. (a) Keep $r$, and find the push from the multiplier of $f = r - R$. (b) Write @eq:lag-nonpotential for $\theta$ with the friction, and show that $\dot\theta = \omega_0 e^{-\mu_\mathrm{k}\theta}$. (c) For $\mu_\mathrm{k} = 0.10$, by what factor does the speed fall in one turn? Why do the radius and the start speed not matter?
+:::
+
+## Forces from no potential
+
+::: exercise exr:lag-sliding-drag {level=2 kind=derivation}
+The block of @ex:lag-sliding-support feels a drag $-b\dot x$ from the rail. (a) Write $\mathcal{F}$ and the two equations of @eq:lag-dissipation. (b) Show that $p_x$ of @ex:lag-sliding-support is no longer constant, and find its rate. (c) Check @eq:lag-energy-loss: find $\mathrm{d}E/\mathrm{d}t$.
+:::
+
+::: exercise exr:lag-shaken-pendulum {level=3 kind=derivation}
+A hand moves the top of a pendulum of length $l$ to and fro along a level line, with $x_\mathrm{s} = a\cos\omega t$ (@fig:lag-exr-shaken). (a) Write the position of the bob and $\mathcal{L}$, and show that $\ddot\theta + (g/l)\sin\theta = (a\omega^2/l)\cos\omega t\,\cos\theta$. (b) Keep first-order terms, and find the steady swing. (c) For $l = \qty{0.50}{m}$, $a = \qty{1.0}{cm}$ and $\omega = 0.8\sqrt{g/l}$, find its amplitude in degrees. Does the bob move with the hand or against it?
+:::
+
+::: figure fig:lag-exr-shaken {fig=m3-02-exr-shaken width=0.5}
+A pendulum of length $l$ whose top is moved to and fro along a level line by a hand, with $x_\mathrm{s} = a\cos\omega t$. The angle $\theta$ is measured from the vertical through the moving top.
+:::
+
+## The lab
+
+::: exercise exr:lag-bolt-mass {level=3 kind=derivation}
+Add a point mass $m_\mathrm{j} = \mu m$ at the joint of the ideal rulers of @ex:lag-rulers. (a) Find the two new terms of $\mathcal{L}$. (b) Show that the matrices of @ex:lag-ruler-modes become $\bigl(\begin{smallmatrix} 8 + 6\mu & 3 \\ 3 & 2 \end{smallmatrix}\bigr)$ and $(g/l)\bigl(\begin{smallmatrix} 9 + 6\mu & 0 \\ 0 & 3 \end{smallmatrix}\bigr)$. (c) For $\mu = 1/2$ and $l = \qty{0.30}{m}$, find the two angular frequencies. (d) Which mode changes more, and why?
+:::
+
+::: exercise exr:lag-lab-angles {level=1 kind=computation}
+In one frame Tracker gives the top bolt at $(0, 0)$, the joint at $(0.096, -0.263)$ and the lower end at $(0.318, -0.450)$, in metres. (a) Find $\theta_1$ and $\theta_2$ with @eq:lag-lab-angles. (b) Find the distances from the top bolt to the joint and from the joint to the lower end. What do they tell you about the marks?
+:::
+
+::: exercise exr:lag-lab-frames {level=1 kind=context}
+(a) How many frames does one period of each mode of the lab take at 240 frames a second, and at 30? (b) In a large swing the lower end moves at up to about \qty{4}{m/s}. How far does it move between two frames at each rate, and through what angle can the lower ruler turn? (c) Why does the lab need slow motion?
+:::
