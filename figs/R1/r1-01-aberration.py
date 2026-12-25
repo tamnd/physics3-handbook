@@ -46,15 +46,14 @@ def tube(c, x_bottom, color):
 @figure("r1-01-aberration", size=(FULL, 2.6), panels=2, alt=ALT)
 def aberration(a, b):
     # ------------------------------------------------------------------------------------- (a) rain
-    for x in (-0.9, -0.5, -0.1, 0.3, 0.7, 1.1, 1.5):
-        for y0 in (1.2, 1.9):
-            a.segment((x, y0), (x, y0 - 0.35), color="muted", width=style.CONSTR)
     a.segment((-1.1, 0), (1.8, 0), color="ink", width=ph.PART)
-    # the person: legs, body, head
+    # the person: legs, body, head, arm
     a.segment((0.2, 0), (0.3, 0.45), color="ink", width=1.2)
     a.segment((0.4, 0), (0.3, 0.45), color="ink", width=1.2)
     a.segment((0.3, 0.45), (0.3, 0.95), color="ink", width=1.2)
     a.circle((0.3, 1.05), 0.09, color="ink", width=1.2)
+    # the arm, from the shoulder down to the elbow and up to the hand on the handle
+    a.path([(0.3, 0.88), (0.37, 0.66), (0.42, 0.8)], color="ink", width=1.2)
     # the umbrella: the handle along the slant, tilted forward by alpha, and its canopy
     u = np.array([math.sin(ALPHA), math.cos(ALPHA)])
     n = np.array([math.cos(ALPHA), -math.sin(ALPHA)])
@@ -63,6 +62,20 @@ def aberration(a, b):
     a.segment(hand, top, color="ink", width=1.0)
     a.path([top - 0.5 * n - 0.12 * u, top - 0.25 * n + 0.02 * u, top, top + 0.25 * n + 0.02 * u,
             top + 0.5 * n - 0.12 * u], color="accent", width=1.6)
+    # the rain: streaks that stop on the canopy, and none under it, so that no streak crosses the person
+    canopy = [top - 0.5 * n - 0.12 * u, top - 0.25 * n + 0.02 * u, top, top + 0.25 * n + 0.02 * u,
+              top + 0.5 * n - 0.12 * u]
+    cx = [float(p[0]) for p in canopy]
+    cy = [float(p[1]) for p in canopy]
+    for x in (-0.9, -0.5, -0.1, 0.3, 0.7, 1.1, 1.5):
+        for y0 in (1.2, 1.9):
+            y1 = y0 - 0.35
+            if cx[0] <= x <= cx[-1]:
+                yc = float(np.interp(x, cx, cy)) + 0.05
+                if y0 <= yc:
+                    continue
+                y1 = max(y1, yc)
+            a.segment((x, y0), (x, y1), color="muted", width=style.CONSTR)
     a.arrow((0.0, -0.3), (0.6, -0.3), color="ink", width=style.VECTOR, label="w", pos="right")
     # the triangle of velocities of the rain relative to the person, at the right
     p0 = np.array([1.5, 1.45])

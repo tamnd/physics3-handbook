@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.43pt" height="180.68pt" viewBox="0 0 360.43 180.68">
 <!-- figure r1-01-aberration from figs/R1/r1-01-aberration.py, function aberration; fig:gal-aberration -->
-<metadata id="m3-figure">{"name": "r1-01-aberration", "source": "figs/R1/r1-01-aberration.py", "function": "aberration", "labels": ["fig:gal-aberration"], "sha256": "d329fbc5d88feef8179c8ff8e070efc205eb6dd033ff12cf86c88517ea03a4ac", "sidecar": "2ade960fca450bb50dfcc6269dce3e08e821291c4a7e07700183ad640fe4ea81", "alt": "Two drawings. (a) Rain falls straight down on a person who walks to the right. A small triangle of arrows shows the velocity of the rain relative to the person: straight down, plus backward, giving a slanted arrow that comes from the front. The umbrella tilts forward along that slant, by the angle alpha. (b) Light from a star overhead falls straight down. A telescope moves to the right with the speed v. It is drawn twice, in grey when the light enters its top and in black when the light leaves its bottom. The vertical ray runs down the middle of the moving tube, so the tube tilts forward by the angle alpha from the vertical, with tangent alpha equal to v over c."}</metadata>
+<metadata id="m3-figure">{"name": "r1-01-aberration", "source": "figs/R1/r1-01-aberration.py", "function": "aberration", "labels": ["fig:gal-aberration"], "sha256": "0ec250fe887dacc1fbce12fda7794f5993d3df19e1d60a5ee488e1e778cbbc15", "sidecar": "2ade960fca450bb50dfcc6269dce3e08e821291c4a7e07700183ad640fe4ea81", "alt": "Two drawings. (a) Rain falls straight down on a person who walks to the right. A small triangle of arrows shows the velocity of the rain relative to the person: straight down, plus backward, giving a slanted arrow that comes from the front. The umbrella tilts forward along that slant, by the angle alpha. (b) Light from a star overhead falls straight down. A telescope moves to the right with the speed v. It is drawn twice, in grey when the light enters its top and in black when the light leaves its bottom. The vertical ray runs down the middle of the moving tube, so the tube tilts forward by the angle alpha from the vertical, with tangent alpha equal to v over c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,27 +54,25 @@
 </g>
 </g>
 </defs>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 5.27 -125.29 L 178.33 -125.29 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 82.86 -125.29 L 88.81 -98.45 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 94.79 -125.29 L 88.81 -98.45 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 88.81 -98.45 L 88.81 -68.6 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 94.17 -62.62 C 94.17 -59.66 91.77 -57.26 88.81 -57.26 C 85.85 -57.26 83.45 -59.66 83.45 -62.62 C 83.45 -65.58 85.85 -67.98 88.81 -67.98 C 91.77 -67.98 94.17 -65.58 94.17 -62.62 Z M 94.17 -62.62 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 88.81 -72.76 L 93.01 -85.92 L 95.98 -77.56 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 95.98 -77.56 L 110.78 -35.29 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="1.594" stroke="#a1381b" stroke-miterlimit="10" d="M 80.22 -32.2 L 97.09 -29.25 L 110.78 -35.29 L 125.24 -39.12 L 136.57 -51.93 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 17.21 -53.69 L 17.21 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 17.21 -11.91 L 17.21 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 41.08 -53.69 L 41.08 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 41.08 -11.91 L 41.08 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 64.94 -53.69 L 64.94 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 64.94 -11.91 L 64.94 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 88.81 -53.69 L 88.81 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 88.81 -11.91 L 88.81 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 112.68 -53.69 L 112.68 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 88.81 -11.91 L 88.81 -27.72 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 112.68 -11.91 L 112.68 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 136.57 -53.69 L 136.57 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 136.57 -11.91 L 136.57 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 160.44 -53.69 L 160.44 -74.58 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 160.44 -11.91 L 160.44 -32.8 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 5.27 -125.29 L 178.33 -125.29 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 82.86 -125.29 L 88.81 -98.45 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 94.79 -125.29 L 88.81 -98.45 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 88.81 -98.45 L 88.81 -68.6 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 94.17 -62.62 C 94.17 -59.66 91.77 -57.26 88.81 -57.26 C 85.85 -57.26 83.45 -59.66 83.45 -62.62 C 83.45 -65.58 85.85 -67.98 88.81 -67.98 C 91.77 -67.98 94.17 -65.58 94.17 -62.62 Z M 94.17 -62.62 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 95.98 -77.56 L 110.78 -35.29 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
-<path fill="none" stroke-width="1.594" stroke="#a1381b" stroke-miterlimit="10" d="M 80.22 -32.2 L 97.09 -29.25 L 110.78 -35.29 L 125.24 -39.12 L 136.57 -51.93 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 70.92 -143.21 L 103.89 -143.21 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.998, 0, 0, -0.998, 99.05, 142.248)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 160.44 -38.75 L 160.44 -89.63 " transform="matrix(0.998, 0, 0, -0.998, -2.793, -0.707)"/>

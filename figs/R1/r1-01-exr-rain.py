@@ -23,6 +23,8 @@ ALT = ("A cyclist rides to the right at 5.0 metres per second under rain that fa
 def rain(c):
     for x in (-0.9, -0.45, 0.0, 0.45, 0.9, 1.35):
         for y0 in (1.55, 1.05):
+            if x == 0.45 and y0 == 1.05:
+                continue                   # this streak would cross the head of the rider
             c.segment((x, y0), (x, y0 - 0.3), color="muted", width=style.CONSTR)
     c.segment((-1.1, -0.25), (1.6, -0.25), color="ink", width=1.0)
     # the bicycle and its rider
@@ -30,7 +32,12 @@ def rain(c):
         c.circle((x, 0.0), 0.25, color="ink", width=1.1)
     c.path([(0.0, 0.0), (0.3, 0.35), (0.65, 0.35), (0.8, 0.0)], color="ink", width=1.1)
     c.path([(0.3, 0.35), (0.4, 0.0)], color="ink", width=1.1)
-    c.path([(0.3, 0.4), (0.38, 0.8), (0.62, 0.55)], color="ink", width=1.2)
+    # the stem and the handlebar, the saddle
+    c.path([(0.65, 0.35), (0.7, 0.56), (0.62, 0.58)], color="ink", width=1.1)
+    c.segment((0.23, 0.37), (0.37, 0.37), color="ink", width=1.6)
+    # the rider: the torso from the saddle, the arm to the handlebar, a leg to the pedal, the head
+    c.path([(0.3, 0.37), (0.38, 0.8), (0.63, 0.58)], color="ink", width=1.2)
+    c.path([(0.3, 0.37), (0.52, 0.27), (0.44, 0.04)], color="ink", width=1.2)
     c.circle((0.42, 0.92), 0.09, color="ink", width=1.2)
     c.arrow((0.1, -0.5), (0.1 + RIDE * K, -0.5), color="ink", width=style.VECTOR)
     c.label((0.1 + RIDE * K, -0.5), r"5.0\ \mathrm{m/s}", pos="right", gap=3)
