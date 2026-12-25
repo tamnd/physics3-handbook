@@ -67,7 +67,7 @@ $$ 8\ddot\theta_1 + 3\cos\Delta\,\ddot\theta_2 + 3\sin\Delta\,\dot\theta_2^2 + 9
 $$ 3\cos\Delta\,\ddot\theta_1 + 2\ddot\theta_2 - 3\sin\Delta\,\dot\theta_1^2 + 3\,\frac{g}{l}\sin\theta_2 - \kappa(\dot\theta_1 - \dot\theta_2) = 0 . $$
 Khi ma sát yếu, mỗi mode dao động gần như trước, $\theta_j = A_j\cos\omega t$, và mất năng lượng chậm. Ma trận khối lượng của @eq:lag-rulers-lagrangian là $ml^2$ nhân với $\bigl(\begin{smallmatrix} 4/3 & 1/2 \\ 1/2 & 1/3 \end{smallmatrix}\bigr)$, nên năng lượng là $E = \tfrac12\omega^2 ml^2\bigl(\tfrac43 A_1^2 + A_1A_2 + \tfrac13 A_2^2\bigr)$. Trong một chu kì, $2\mathcal{F}$ có giá trị trung bình $\tfrac12 c\,\omega^2(A_1 - A_2)^2$. Theo @eq:lag-energy-loss, năng lượng giảm theo $e^{-\Gamma t}$, với
 $$ \Gamma = \frac{c\,(A_1 - A_2)^2}{ml^2\bigl(\tfrac43 A_1^2 + A_1A_2 + \tfrac13 A_2^2\bigr)} . $$
-Mode chậm có $A_2 = 1{,}43\,A_1$, cho $\Gamma_1 = 0{,}054\,c/(ml^2)$. Mode nhanh có $A_2 = -2{,}10\,A_1$, cho $\Gamma_2 = 13{,}7\,c/(ml^2)$. Mode nhanh mất năng lượng nhanh hơn khoảng 250 lần.
+Mode chậm có $A_2 = 1{,}43\,A_1$, cho $\Gamma_1 = 0{,}054\,c/(ml^2)$. Mode nhanh có $A_2 = -2{,}10\,A_1$, cho $\Gamma_2 = 13{,}7\,c/(ml^2)$. Mode nhanh mất năng lượng nhanh gấp khoảng 250 lần (mode chậm).
 
 *Kiểm tra.* Nếu hai thước quay như một, với $A_1 = A_2$, chốt sẽ không quay và $\Gamma$ sẽ bằng không. $\Gamma$ có đơn vị của $c/(ml^2)$, tức là $\mathrm{N\,m\,s}/(\mathrm{kg\,m^2}) = \mathrm{s^{-1}}$.
 :::

@@ -42,7 +42,7 @@ Với $d = l$ và $m_\mathrm{j} = 0$, nó lại là @eq:lag-rulers-lagrangian. C
 13. Dao động lớn: đeo kính bảo hộ. Giữ đầu dưới sao cho hai thước tạo thành một đường thẳng cao hơn mức bu lông trên cùng $30^\circ$, rồi thả ra. Quay phim trong \qty{5}{s}. Lặp lại một lần, càng giống lần trước càng tốt.
 
 ::: safety
-Không bao giờ treo con lắc vào đèn trần, thanh treo rèm hay giá sách. Không đứng lên ghế; nếu ghế bị lật, hãy chất sách lên để giữ. Trong dao động lớn, đầu dưới đạt tới khoảng \qty{8}{m/s}. Hãy đeo kính bảo hộ, giữ mặt và tay ra khỏi mặt phẳng dao động sau khi thả, và giữ những người khác tránh xa.
+Không bao giờ treo con lắc vào đèn trần, thanh treo rèm hay giá sách. Không đứng lên ghế; nếu ghế dễ lật, hãy chất sách lên ghế để giữ. Trong dao động lớn, đầu dưới đạt tới khoảng \qty{8}{m/s}. Hãy đeo kính bảo hộ, giữ mặt và tay ra khỏi mặt phẳng dao động sau khi thả, và giữ những người khác tránh xa.
 :::
 :::
 

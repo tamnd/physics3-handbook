@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/02-the-lagrangian/solutions.md
-source_hash: "b9f06b1f"
+source_hash: "b68a2212"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:lag-multipliers
 1. Bây giờ $\partial f/\partial r = 2r = 2R$, nên nhân tử mới là $\lambda/(2R)$. Phản lực bằng nhân tử nhân với $\partial f/\partial r$, tức lại là $\lambda$: cùng một phản lực.
-2. Ở điểm thấp nhất $T = mg(3 - 2\cos 30^\circ) = 1{,}27\,mg = \qty{6.22}{N}$. Ở điểm quay lại $\dot\theta = 0$, nên $T = mg\cos 30^\circ = \qty{4.25}{N}$.
+2. Ở điểm thấp nhất $T = mg(3 - 2\cos 30^\circ) = 1{,}27\,mg = \qty{6.22}{N}$. Ở điểm quay lui $\dot\theta = 0$, nên $T = mg\cos 30^\circ = \qty{4.25}{N}$.
 3. Lực ma sát nhiều nhất bằng $\mu_\mathrm{s}$ lần phản lực $\lambda$. Phản lực giảm về không ở $54{,}0^\circ$, trong khi lực ma sát cần có lại tăng. Trước khi phản lực về không, lực ma sát cần có lớn hơn $\mu_\mathrm{s}\lambda$ với mọi $\mu_\mathrm{s}$.
 4. Dây không đẩy theo chiều nào. Trong khoảnh khắc đó hạt cườm chuyển động như thể nó tự do, với trọng lực là lực duy nhất tác dụng lên nó.
 :::
@@ -241,7 +241,7 @@ Tốc độ quanh trục là $R\sin\theta\,\dot\phi$. Liên kết có $\partial 
 :::
 
 ::: solution exr:lag-motor-torque
-(a) $\mathcal{L} = \tfrac12 mR^2(\dot\theta^2 + \sin^2\theta\,\dot\phi^2) + mgR\cos\theta$, và $\partial f/\partial\phi = 1$. Phương trình cho $\phi$ là $\frac{\mathrm{d}}{\mathrm{d}t}(mR^2\sin^2\theta\,\dot\phi) = \lambda$. Với $\dot\phi = \Omega$ phương trình này cho $\lambda = 2mR^2\Omega\sin\theta\cos\theta\,\dot\theta$. (b) $mR^2\sin^2\theta\,\dot\phi$ là mômen động lượng của hạt cườm đối với trục. Tốc độ biến thiên của nó là mômen lực đối với trục, và chỉ vòng mới có thể tạo ra nó. (c) $E = K + U = C + mR^2\Omega^2\sin^2\theta$, trong đó $C$ là hằng số của @sec:lag-turning-hoop. Vậy $\mathrm{d}E/\mathrm{d}t = 2mR^2\Omega^2\sin\theta\cos\theta\,\dot\theta = \lambda\Omega$, công suất của mômen lực. (d) Khi đi lên từ đáy, $\dot\theta > 0$ và $\sin\theta\cos\theta > 0$ bên dưới mặt bên, nên $\lambda > 0$. Một hạt cườm đi ra xa trục cần nhiều mômen động lượng hơn, và động cơ cung cấp nó.
+(a) $\mathcal{L} = \tfrac12 mR^2(\dot\theta^2 + \sin^2\theta\,\dot\phi^2) + mgR\cos\theta$, và $\partial f/\partial\phi = 1$. Phương trình cho $\phi$ là $\frac{\mathrm{d}}{\mathrm{d}t}(mR^2\sin^2\theta\,\dot\phi) = \lambda$. Với $\dot\phi = \Omega$ phương trình này cho $\lambda = 2mR^2\Omega\sin\theta\cos\theta\,\dot\theta$. (b) $mR^2\sin^2\theta\,\dot\phi$ là mômen động lượng của hạt cườm đối với trục. Tốc độ biến thiên của nó là mômen lực đối với trục, và chỉ vòng mới có thể tạo ra nó. (c) $E = K + U = C + mR^2\Omega^2\sin^2\theta$, trong đó $C$ là hằng số của @sec:lag-turning-hoop. Vậy $\mathrm{d}E/\mathrm{d}t = 2mR^2\Omega^2\sin\theta\cos\theta\,\dot\theta = \lambda\Omega$, công suất của mômen lực. (d) Khi đi lên từ đáy, $\dot\theta > 0$ và $\sin\theta\cos\theta > 0$ bên dưới mức ngang tâm, nên $\lambda > 0$. Một hạt cườm đi ra xa trục cần nhiều mômen động lượng hơn, và động cơ cung cấp nó.
 :::
 
 ::: answer exr:lag-rim-friction
@@ -253,7 +253,7 @@ Lực ma sát tác dụng dọc theo vành, ngược chiều chuyển động. L
 :::
 
 ::: solution exr:lag-rim-friction
-(a) $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2)$, không có trọng lực trong mặt phẳng của bàn. Phương trình cho $r$ tại $r = R$ cho $\lambda = -mR\dot\theta^2$, nên vành đẩy vào trong với $N = mR\dot\theta^2$. (b) Lực ma sát $\mu_\mathrm{k}N$ tác dụng dọc theo vành, ngược chiều chuyển động, nên $Q_\theta' = -\mu_\mathrm{k}NR = -\mu_\mathrm{k}mR^2\dot\theta^2$. Phương trình cho $\theta$ là $mR^2\ddot\theta = -\mu_\mathrm{k}mR^2\dot\theta^2$. Viết $\ddot\theta = \dot\theta\,\mathrm{d}\dot\theta/\mathrm{d}\theta$: khi đó $\mathrm{d}\dot\theta/\mathrm{d}\theta = -\mu_\mathrm{k}\dot\theta$, và $\dot\theta = \omega_0 e^{-\mu_\mathrm{k}\theta}$. (c) Một vòng là $\theta = 2\pi$, nên hệ số là $e^{-0{,}2\pi} = 0{,}53$. Một đĩa nhanh hơn bị đẩy mạnh hơn và bị cọ xát mạnh hơn, cả hai theo $v^2/R$. Vậy phần tốc độ mất đi sau mỗi vòng như nhau ở mọi tốc độ và trên mọi vành.
+(a) $\mathcal{L} = \tfrac12 m(\dot r^2 + r^2\dot\theta^2)$, không có trọng lực trong mặt phẳng của bàn. Phương trình cho $r$ tại $r = R$ cho $\lambda = -mR\dot\theta^2$, nên vành đẩy vào trong với $F_\mathrm{N} = mR\dot\theta^2$. (b) Lực ma sát $\mu_\mathrm{k}F_\mathrm{N}$ tác dụng dọc theo vành, ngược chiều chuyển động, nên $Q_\theta' = -\mu_\mathrm{k}F_\mathrm{N}R = -\mu_\mathrm{k}mR^2\dot\theta^2$. Phương trình cho $\theta$ là $mR^2\ddot\theta = -\mu_\mathrm{k}mR^2\dot\theta^2$. Viết $\ddot\theta = \dot\theta\,\mathrm{d}\dot\theta/\mathrm{d}\theta$: khi đó $\mathrm{d}\dot\theta/\mathrm{d}\theta = -\mu_\mathrm{k}\dot\theta$, và $\dot\theta = \omega_0 e^{-\mu_\mathrm{k}\theta}$. (c) Một vòng là $\theta = 2\pi$, nên hệ số là $e^{-0{,}2\pi} = 0{,}53$. Một đĩa nhanh hơn bị đẩy mạnh hơn và bị cọ xát mạnh hơn, cả hai theo $v^2/R$. Vậy phần tốc độ mất đi sau mỗi vòng như nhau ở mọi tốc độ và trên mọi vành.
 :::
 
 ::: answer exr:lag-sliding-drag

@@ -128,7 +128,7 @@ Một giới hạn làm kết quả này đáng tin. Nếu thước trên không
 Góc $\theta_2$ của thước dưới theo thời gian, từ @eq:lag-rulers với $l = \qty{0.30}{m}$, cho hai lần bắt đầu từ đứng yên: $\theta_1 = \theta_2 = 90^\circ$ (đường liền), và $\theta_1 = 90^\circ$, $\theta_2 = 91^\circ$ (nét đứt). Hai lần chạy tách nhau sau khoảng hai giây, và ở lần chạy thứ hai thước dưới vượt qua đỉnh lúc \qty{4.3}{s}.
 :::
 
-Trong phiên bản chuyển động của @fig:lag-parting, các thanh trượt đặt hai góc lúc bắt đầu và thời gian. Một bóng mờ màu xám bắt đầu lệch $0{,}1^circ$ ở thước dưới, và hình cho biết hai lần chạy đã trôi xa nhau bao nhiêu. Từ góc nhỏ, bóng mờ bám theo các thước; từ góc lớn, nó rời khỏi chúng trong vài giây.
+Trong phiên bản chuyển động của @fig:lag-parting, các thanh trượt đặt hai góc lúc bắt đầu và thời gian. Một bóng mờ màu xám bắt đầu lệch $0{,}1^\circ$ ở thước dưới, và hình cho biết hai lần chạy đã trôi xa nhau bao nhiêu. Từ góc nhỏ, bóng mờ bám theo các thước; từ góc lớn, nó rời khỏi chúng trong vài giây.
 
 Các phương trình là chính xác và điểm xuất phát chỉ khác nhau một độ. Lần chạy không làm mất năng lượng: $K + U$ tính được thay đổi ít hơn một phần tỉ của $mgl$. Sự tách nhau đến từ chính chuyển động, vốn khuếch đại những khác biệt nhỏ ở điểm xuất phát. Đây là hỗn loạn, và đó là lí do bài thí nghiệm của chương này chỉ so sánh giây đầu tiên của một dao động lớn với các phương trình. Hàm Lagrange cho ngay các phương trình đúng. Còn nghiệm của chúng làm gì thì vẫn có thể khó.
 
