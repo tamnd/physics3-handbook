@@ -1,15 +1,15 @@
 /* F4, chapter 10, fig:bsl-airy. The Airy pattern of eq:bsl-airy, I/I_0 = (2 J_1(v)/v)^2 with v = pi D sin(theta)/
    lambda, against the angle theta in seconds of arc, for an opening D from 50 to 300 mm and the wavelength lambda
    from 400 to 700 nm. J_1 is Bessel's integral on 256 steps, as in figs/F4/_f4_10.py, exact far beyond the largest v
-   here (about 80). (a) The pattern from 0 to 4 arcseconds (accent) and 50 times it (thin, grey), cut at the top of the
-   frame; a dot on the axis marks theta_1 = 1.22 lambda/D. (b) Two points at the angle s apart, centred on the axis
-   from -4 to 4 arcseconds: the two patterns (dashed) and their sum (accent), all over the peak of the sum, with a
-   dashed line at the height of the middle. The sentence says whether the points sit within 1 percent of the Rayleigh
-   limit, beyond it, inside it with a dip, or so close that the sum has one peak. The readout gives theta_1 in
-   arcseconds and the dip, the sum at the middle over its peak; the peak is the largest of 400 samples from the
-   middle to s/2 + theta_1, and the middle itself. At the start, D = 100 mm, 550 nm and s = 1.384 arcseconds =
-   theta_1, it draws the curves of the still picture figs/F4/f4-10-airy.py against the angle, with the dip 0.735 of
-   the text. */
+   here (about 80). (a) The pattern from 0 to 4 arcseconds (accent) and 50 times it (thin, grey), cut at the top of
+   the frame; a dot on the axis marks theta_1 = 1.22 lambda/D. Its axis is named "brightness", I/I_0. (b) Two points
+   at the angle s apart, centred on the axis from -4 to 4 arcseconds: the two patterns (dashed) and their sum
+   (accent), all over the peak of the sum (the axis "brightness over its peak"), with a dashed line at the height of
+   the middle. The sentence says whether the points sit within 1 percent of the Rayleigh limit, beyond it, inside it
+   with a dip, or so close that the sum has one peak. The readout gives theta_1 in arcseconds and the dip, the sum at
+   the middle over its peak; the peak is the largest of 400 samples from the middle to s/2 + theta_1, and the middle
+   itself. At the start, D = 100 mm, 550 nm and s = 1.384 arcseconds = theta_1, it draws the curves of the still
+   picture figs/F4/f4-10-airy.py against the angle, with the dip 0.735 of the text. */
 phbFigure("bsl-airy", (function () {
   var W = 400, H = 214, AS = 180 * 3600 / Math.PI;
   var AX0 = 40, AX1 = 182, BX0 = 236, BX1 = 382, YT = 30, YB = 170, TOP = 1.1;
@@ -99,7 +99,7 @@ phbFigure("bsl-airy", (function () {
       }
       out.push(lines("muted", xs, y50, XA, Y, TOP), lines("path", xs, ya, XA, Y, TOP));
       out.push('<circle class="dot-a" cx="' + f(XA(Math.min(m.th1, 4))) + '" cy="' + f(YB) + '" r="2.6"/>');
-      out.push(tx("lab", AX0 + 6, YT - 12, it("I") + "/" + it("I") + sub("0"), "start"));
+      out.push(tx("num", AX0 + 6, YT - 12, tr.lang === "vi" ? "độ sáng" : "brightness", "start"));
       out.push(tx("lab", AX1 - 2, YT + 6, "×50", "end"));
       xs = [];
       for (k = 0; k <= 600; k++) {
@@ -109,7 +109,8 @@ phbFigure("bsl-airy", (function () {
       out.push(lines("alt", xs, y1, XB, Y, TOP), lines("alt", xs, y2, XB, Y, TOP), lines("path", xs, ys, XB, Y, TOP));
       out.push(ln("ref", BX0, Y(m.dip), BX1, Y(m.dip)));
       out.push('<circle class="dot-a" cx="' + f(XB(0)) + '" cy="' + f(Y(m.dip)) + '" r="2.6"/>');
-      out.push(tx("lab", BX0 + 6, YT - 12, it("I") + "/" + it("I") + sub("max"), "start"));
+      out.push(tx("num", BX0 + 6, YT - 12, tr.lang === "vi" ? "độ sáng so với đỉnh" : "brightness over its peak",
+        "start"));
       out.push(tx("lab", (AX0 + AX1) / 2, H - 4, tr.lang === "vi" ? "(a) hình nhiễu xạ" : "(a) the pattern"));
       out.push(tx("lab", (BX0 + BX1) / 2, H - 4, tr.lang === "vi" ? "(b) hai điểm" : "(b) two points"));
       return out.join("");

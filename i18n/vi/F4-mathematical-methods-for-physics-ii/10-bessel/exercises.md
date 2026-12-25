@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/exercises.md
-source_hash: "6e54293f"
+source_hash: "915276cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,13 +135,13 @@ Một kính thiên văn nhỏ có thấu kính rộng \qty{10}{cm}. (a) Tìm gó
 ## Thực hành: các âm bồi của một chiếc trống thật
 
 ::: exercise exr:bsl-lab-peaks {level=2 kind=computation}
-Một trống khung rộng \qty{40}{cm} cho các đỉnh sau, tính bằng héc. Gõ tại C: $112$ và $271$. Gõ tại H: $112$, $189$, $253$, $271$ (yếu), $314$ và $345$. Gõ tại H, với một đầu ngón tay đặt tại C: $189$, $253$, $314$ và $345$ (@fig:bsl-exr-lab-peaks). (a) Xếp các đỉnh vào nhóm mode có $n = 0$ và nhóm có $n \ge 1$. (b) Chia các mode có $n \ge 1$ cho $189$ và gọi tên chúng. (c) Chia $189$ và $271$ cho $112$. Mode nào lệch chỗ, và vì sao?
+Một trống khung rộng \qty{40}{cm}, mặt bằng da dê \qty{0.50}{kg/m^2}, cho các đỉnh sau, tính bằng héc. Đây là số liệu giả định, dựng cho khớp với ước tính ở @sec:bsl-drum-lab. Gõ tại C: $112$ và $281$. Gõ tại H: $112$, $189$, $260$, $281$ (yếu), $328$ và $363$. Gõ tại H, với một đầu ngón tay đặt tại C: $189$, $260$, $328$ và $363$ (@fig:bsl-exr-lab-peaks). (a) Xếp các đỉnh vào nhóm mode có $n = 0$ và nhóm có $n \ge 1$. (b) Chia các mode có $n \ge 1$ cho $189$ và gọi tên chúng. (c) Chia $189$ và $281$ cho $112$, rồi so với mặt trống lí tưởng. Mọi tỉ số đều lệch về phía nào, và vì sao?
 :::
 
 ::: figure fig:bsl-exr-lab-peaks {fig=f4-10-exr-lab-peaks width=1}
-Các đỉnh của @exr:bsl-lab-peaks cho ba cú gõ, mỗi đỉnh là một vạch tại tần số của nó, từ \qty{100}{Hz} tới \qty{360}{Hz}. (a) Tại C: hai đỉnh. (b) Tại H: sáu đỉnh, một đỉnh yếu. (c) Tại H với đầu ngón tay tại C: bốn đỉnh.
+Các đỉnh của @exr:bsl-lab-peaks cho ba cú gõ, mỗi đỉnh là một vạch tại tần số của nó, từ \qty{100}{Hz} tới \qty{380}{Hz}. (a) Tại C: hai đỉnh. (b) Tại H: sáu đỉnh, một đỉnh yếu. (c) Tại H với đầu ngón tay tại C: bốn đỉnh.
 :::
 
-::: exercise exr:bsl-lab-speed {level=2 kind=computation}
-Trống khung của @exr:bsl-lab-peaks có mode $(1, 1)$ ở \qty{189}{Hz}. (a) Từ mode này, tìm tốc độ sóng trên mặt trống. (b) Mặt da dê của nó có khối lượng khoảng \qty{0.20}{kg/m^2}. Ước lượng lực căng $S$. (c) Vì sao cho phép ước lượng này, $(1, 1)$ là lựa chọn tốt hơn $(0, 1)$?
+::: exercise exr:bsl-lab-speed {level=3 kind=computation}
+Trống khung của @exr:bsl-lab-peaks có mode $(1, 1)$ ở \qty{189}{Hz}. (a) Từ mode này, tìm tốc độ sóng trên mặt trống, như với một mặt trống lí tưởng. (b) Mặt da dê của nó có khối lượng \qty{0.50}{kg/m^2}. Từ kết quả (a), ước lượng lực căng $S$. (c) Không khí cộng tải của @eq:bsl-air-load vào lớp da. Tìm tải ấy cho $(1, 1)$, rồi ước lượng lại $S$. Kiểm tra $S$ vừa tìm bằng $(2, 1)$: mode ấy phải ngân ở tần số nào?
 :::

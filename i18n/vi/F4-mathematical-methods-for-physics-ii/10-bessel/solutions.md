@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/solutions.md
-source_hash: "36efd9a0"
+source_hash: "9e86c2a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsl-drum-lab
-1. $326/142 = 2{,}296$, đúng tỉ số $2{,}295$ của $(0, 2)$ với $(0, 1)$. Cú gõ ở tâm chỉ nuôi các mode có $n = 0$, nên kết quả khớp.
+1. $350/142 = 2{,}46$. Cú gõ ở tâm chỉ nuôi các mode có $n = 0$, nên hai đỉnh là $(0, 1)$ và $(0, 2)$. Tỉ số cao hơn giá trị lí tưởng $2{,}295$, vì không khí hạ $(0, 1)$, mode có sóng dài nhất, nhiều nhất.
 2. Mode $(1, 1)$ có một đường kính nút đi qua tâm. Mặt trống không chuyển động ở đó, nên đầu ngón tay đặt ở đó không lấy năng lượng của nó.
 3. Ngay phía trên tâm, âm từ hai nửa của một mode có $n \ge 1$ đến cùng lúc với dấu ngược nhau, và triệt tiêu. Điện thoại sẽ chỉ nghe được các mode có $n = 0$.
 :::
@@ -199,11 +199,11 @@ Dùng phương pháp Newton cho $g(x) = \sin x - x\cos x$, với $g'(x) = x\sin 
 :::
 
 ::: answer exr:bsl-potato
-(a) Quả cầu cần $j_0(ka) = 0$. (b) Sau khoảng \qty{1170}{s}, tức \qty{20}{min}. (c) Số hạng thứ hai bằng $-0{,}0025$, so với $0{,}375$.
+(a) Quả cầu cần $j_0(qa) = 0$, nên $qa = k\pi$. (b) Sau khoảng \qty{1170}{s}, tức \qty{20}{min}. (c) Số hạng thứ hai bằng $-0{,}0025$, so với $0{,}375$.
 :::
 
 ::: solution exr:bsl-potato
-(a) Khi không phụ thuộc góc, phương trình nhiệt trong quả cầu chỉ giữ phần theo bán kính của toán tử Laplace. Các mode của nó là $j_0(kr)$, như @eq:bsl-spherical-radial với $\ell = 0$. Mỗi mode tắt dần theo $e^{-k^2Dt}$. Vỏ ở nhiệt độ cố định đòi $\sin(ka) = 0$, nên $ka = k\pi$. (b) Tính $\theta$ từ mốc \qty{100}{°C}, nên $\theta_0 = \qty{-80}{K}$. Ở \qty{70}{°C}, $\theta/\theta_0 = 30/80 = 0{,}375$. Hằng số thời gian là $a^2/(\pi^2D) = (\qty{0.030}{m})^2/(\pi^2\times\qty{1.3e-7}{m^2/s}) = \qty{701}{s}$. Khi đó $2e^{-t/701} = 0{,}375$ cho $t = 701\ln 5{,}33 = \qty{1174}{s}$. (c) Số hạng thứ hai là $-2e^{-4t/701} = -2\times 0{,}1875^4 = -0{,}0025$. Nó chưa tới \qty{1}{\%} của số hạng đầu, nên một số hạng là đủ.
+(a) Khi không phụ thuộc góc, phương trình nhiệt trong quả cầu chỉ giữ phần theo bán kính của toán tử Laplace. Các mode của nó là $j_0(qr)$, như @eq:bsl-spherical-radial với $\ell = 0$, ở đây ta viết số sóng là $q$ để dành $k$ cho việc đếm các mode. Mỗi mode tắt dần theo $e^{-q^2Dt}$. Vỏ ở nhiệt độ cố định đòi $\sin(qa) = 0$, nên $qa = k\pi$. (b) Tính $\theta$ từ mốc \qty{100}{°C}, nên $\theta_0 = \qty{-80}{K}$. Ở \qty{70}{°C}, $\theta/\theta_0 = 30/80 = 0{,}375$. Hằng số thời gian là $a^2/(\pi^2D) = (\qty{0.030}{m})^2/(\pi^2\times\qty{1.3e-7}{m^2/s}) = \qty{701}{s}$. Khi đó $2e^{-t/701} = 0{,}375$ cho $t = 701\ln 5{,}33 = \qty{1174}{s}$. (c) Số hạng thứ hai là $-2e^{-4t/701} = -2\times 0{,}1875^4 = -0{,}0025$. Nó chưa tới \qty{1}{\%} của số hạng đầu, nên một số hạng là đủ.
 :::
 
 ::: hint exr:bsl-dome
@@ -259,17 +259,21 @@ Từ $(xJ_1)' = xJ_0$ ta có $J_1' = J_0 - J_1/x$.
 ## Thực hành: các âm bồi của một chiếc trống thật
 
 ::: answer exr:bsl-lab-peaks
-(a) $n = 0$: $112$ và $271$. $n \ge 1$: $189$, $253$, $314$ và $345$. (b) $1{,}339$, $1{,}661$ và $1{,}825$, tức các mode $(2, 1)$, $(3, 1)$ và $(1, 2)$, với $189$ là $(1, 1)$. (c) $1{,}688$ và $2{,}42$, so với $1{,}593$ và $2{,}295$. Mode $(0, 1)$ bị thấp.
+(a) $n = 0$: $112$ và $281$. $n \ge 1$: $189$, $260$, $328$ và $363$. (b) $1{,}376$, $1{,}735$ và $1{,}921$, tức các mode $(2, 1)$, $(3, 1)$ và $(1, 2)$, với $189$ là $(1, 1)$. (c) $1{,}69$ và $2{,}51$, so với $1{,}593$ và $2{,}295$. Mọi tỉ số đều quá cao, vì không khí hạ mode thấp hơn trong mỗi cặp nhiều nhất.
 :::
 
 ::: solution exr:bsl-lab-peaks
-(a) Cú gõ tại C chỉ nuôi các mode có $n = 0$. Đầu ngón tay tại C làm tắt chúng và để lại các mode khác. (b) Các tỉ số lí tưởng so với $(1, 1)$ là $5{,}1356/3{,}8317 = 1{,}340$, $6{,}3802/3{,}8317 = 1{,}665$ và $7{,}0156/3{,}8317 = 1{,}831$. Chúng khớp tới \qty{0.4}{\%}. (c) Cả hai tỉ số đều lệch khoảng \qty{5}{\%}, còn $271/189 = 1{,}434$ gần với giá trị lí tưởng $1{,}441$. Vậy $(0, 1)$ là mode lệch chỗ. Tính từ $(1, 1)$, nó phải ở $189\times 2{,}4048/3{,}8317 = \qty{118.6}{Hz}$, nên nó thấp hơn \qty{5.6}{\%}. Đó là mode duy nhất đẩy một thể tích không khí ròng tới lui. Lượng không khí ấy chuyển động theo mặt trống và cộng thêm vào khối lượng của nó. Ở các mode có $n \ge 1$, không khí chỉ chảy từ nửa này sang nửa kề bên, và phần cộng thêm không đáng kể.
+(a) Cú gõ tại C chỉ nuôi các mode có $n = 0$. Đầu ngón tay tại C làm tắt chúng và để lại các mode khác. (b) Các tỉ số lí tưởng so với $(1, 1)$ là $5{,}1356/3{,}8317 = 1{,}340$, $6{,}3802/3{,}8317 = 1{,}665$ và $7{,}0156/3{,}8317 = 1{,}831$. Các tỉ số đo được gần những giá trị này nhất, nên các đỉnh là $(2, 1)$, $(3, 1)$ và $(1, 2)$. Mode $(4, 1)$ sẽ rơi vào gần $2{,}09$, tức khoảng \qty{394}{Hz}, trên đỉnh cuối cùng. Cả ba tỉ số đều cao hơn \qty{3}{\%} tới \qty{5}{\%}. (c) $189/112 = 1{,}69$ cao hơn $1{,}593$ là \qty{6}{\%}, còn $281/112 = 2{,}51$ cao hơn $2{,}295$ là \qty{9}{\%}. Mọi tỉ số đều quá cao. Theo @eq:bsl-air-load, không khí cộng $2\rho_\mathrm{air}a/j_{n,k}$ vào khối lượng của mặt trống, nhiều nhất ở mode có nghiệm nhỏ nhất. Trong mỗi cặp, mode thấp hơn có nghiệm nhỏ hơn, nên không khí hạ nó nhiều hơn mode cao, và tỉ số tăng lên.
+:::
+
+::: hint exr:bsl-lab-speed
+Ở câu (c), tần số vẫn quyết định tốc độ $c$ của sóng trên mặt trống, nhưng giờ $c^2 = S/(\sigma + \sigma_\mathrm{air})$.
 :::
 
 ::: answer exr:bsl-lab-speed
-(a) \qty{62}{m/s}. (b) Khoảng \qty{770}{N/m}. (c) Không khí hạ thấp $(0, 1)$, nhưng hầu như không ảnh hưởng tới $(1, 1)$.
+(a) \qty{62}{m/s}. (b) Khoảng \qty{1.9e3}{N/m}. (c) \qty{0.125}{kg/m^2}, và $S \approx \qty{2.4e3}{N/m}$, lớn hơn một phần tư. Khi đó $(2, 1)$ rơi vào \qty{260}{Hz}, đúng đỉnh của @exr:bsl-lab-peaks.
 :::
 
 ::: solution exr:bsl-lab-speed
-(a) $f = j_{1,1}c/(2\pi a)$ cho $c = 2\pi\times\qty{0.20}{m}\times\qty{189}{Hz}/3{,}8317 = \qty{62.0}{m/s}$. (b) $S = \sigma c^2 = \qty{0.20}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{768}{N/m}$. (c) Như ở @exr:bsl-lab-peaks, không khí đè lên $(0, 1)$ và làm nó thấp hơn \qty{5.6}{\%}. Nếu dùng mode ấy, $c$ sẽ thấp hơn \qty{5.6}{\%} và $S$ thấp hơn khoảng \qty{11}{\%}.
+(a) $f = j_{1,1}c/(2\pi a)$ cho $c = 2\pi\times\qty{0.20}{m}\times\qty{189}{Hz}/3{,}8317 = \qty{62.0}{m/s}$. (b) $S = \sigma c^2 = \qty{0.50}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{1.9e3}{N/m}$. (c) Với $(1, 1)$, số sóng là $q = 3{,}8317/\qty{0.20}{m} = \qty{19.2}{m^{-1}}$, nên không khí thêm $2\rho_\mathrm{air}/q = 2\times\qty{1.2}{kg/m^3}/\qty{19.2}{m^{-1}} = \qty{0.125}{kg/m^2}$. Tần số quyết định tốc độ $c = \sqrt{S/(\sigma + \sigma_\mathrm{air})}$, và tốc độ ấy vẫn là \qty{62.0}{m/s} của câu (a). Vậy $S = \qty{0.625}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{2.4e3}{N/m}$, lớn hơn kết quả (b) một phần tư. Với $(2, 1)$, $q = 5{,}1356/\qty{0.20}{m} = \qty{25.7}{m^{-1}}$, và không khí chỉ thêm \qty{0.093}{kg/m^2}. Khi đó $c = \sqrt{\qty{2.4e3}{N/m}/\qty{0.593}{kg/m^2}} = \qty{63.6}{m/s}$ và $f = 5{,}1356\times\qty{63.6}{m/s}/(2\pi\times\qty{0.20}{m}) = \qty{260}{Hz}$, đúng đỉnh mà @exr:bsl-lab-peaks gọi là $(2, 1)$. Với lực căng của câu (b), nó sẽ ở $189\times 1{,}340 = \qty{253}{Hz}$.
 :::

@@ -131,13 +131,13 @@ A small telescope has a lens \qty{10}{cm} across. (a) Find the angle $\theta_1$ 
 ## Lab: the overtones of a real drum
 
 ::: exercise exr:bsl-lab-peaks {level=2 kind=computation}
-A frame drum \qty{40}{cm} across gives these peaks in hertz. Strike at C: $112$ and $271$. Strike at H: $112$, $189$, $253$, $271$ (weak), $314$ and $345$. Strike at H with a fingertip at C: $189$, $253$, $314$ and $345$ (@fig:bsl-exr-lab-peaks). (a) Sort the peaks into the modes with $n = 0$ and $n \ge 1$. (b) Divide the modes with $n \ge 1$ by $189$ and name them. (c) Divide $189$ and $271$ by $112$. Which mode is out of place, and why?
+A frame drum \qty{40}{cm} across, with a goat skin of \qty{0.50}{kg/m^2}, gives these peaks in hertz. They are invented readings, made to match the estimate of @sec:bsl-drum-lab. Strike at C: $112$ and $281$. Strike at H: $112$, $189$, $260$, $281$ (weak), $328$ and $363$. Strike at H with a fingertip at C: $189$, $260$, $328$ and $363$ (@fig:bsl-exr-lab-peaks). (a) Sort the peaks into the modes with $n = 0$ and $n \ge 1$. (b) Divide the modes with $n \ge 1$ by $189$ and name them. (c) Divide $189$ and $281$ by $112$, and compare with the ideal head. Which way are all the ratios off, and why?
 :::
 
 ::: figure fig:bsl-exr-lab-peaks {fig=f4-10-exr-lab-peaks width=1}
-The peaks of @exr:bsl-lab-peaks for the three strikes, each as a line at its frequency, from \qty{100}{Hz} to \qty{360}{Hz}. (a) At C: two peaks. (b) At H: six peaks, one of them weak. (c) At H with a fingertip at C: four peaks.
+The peaks of @exr:bsl-lab-peaks for the three strikes, each as a line at its frequency, from \qty{100}{Hz} to \qty{380}{Hz}. (a) At C: two peaks. (b) At H: six peaks, one of them weak. (c) At H with a fingertip at C: four peaks.
 :::
 
-::: exercise exr:bsl-lab-speed {level=2 kind=computation}
-The frame drum of @exr:bsl-lab-peaks has its mode $(1, 1)$ at \qty{189}{Hz}. (a) Find the speed of waves on its head from this mode. (b) Its goat skin has a mass of about \qty{0.20}{kg/m^2}. Estimate the tension $S$. (c) Why is $(1, 1)$ a better choice than $(0, 1)$ for this estimate?
+::: exercise exr:bsl-lab-speed {level=3 kind=computation}
+The frame drum of @exr:bsl-lab-peaks has its mode $(1, 1)$ at \qty{189}{Hz}. (a) Find the speed of waves on its head from this mode, as for an ideal head. (b) Its goat skin has a mass of \qty{0.50}{kg/m^2}. Estimate the tension $S$ from (a). (c) The air adds the load of @eq:bsl-air-load to the skin. Find this load for $(1, 1)$, and estimate $S$ again. Check your $S$ with $(2, 1)$: at what frequency should it ring?
 :::

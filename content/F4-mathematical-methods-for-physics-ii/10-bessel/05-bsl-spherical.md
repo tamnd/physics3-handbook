@@ -17,7 +17,7 @@ $$ j_\ell(x) = \sqrt{\frac{\pi}{2x}}\,J_{\ell + 1/2}(x) , \qquad j_0(x) = \frac{
 The value of $j_0$ agrees with $J_{1/2}$ of @sec:bsl-functions. Each next one follows from the last by $j_{\ell+1} = (\ell/x)\,j_\ell - j_\ell'$. So all of them are sines and cosines over powers of $x$, with no new series to sum (@fig:bsl-spherical).
 
 ::: figure fig:bsl-spherical {fig=f4-10-spherical width=1}
-The spherical Bessel functions $j_0$ (accent), $j_1$ and $j_2$ (thinner), from $x = 0$ to $15$, with the bounds $\pm 1/x$ (dashed). $j_0$ starts at $1$ and has its zeros at $\pi$, $2\pi$, $3\pi$ and $4\pi$ (dots). The others start at $0$, and each stays flat near the centre for longer.
+The spherical Bessel functions $j_0$ (accent), $j_1$ and $j_2$ (thinner), from $x = 0$ to $15$, with the curves $\pm 1/x$ (dashed), the height that all of them approach far out. $j_0$ starts at $1$ and has its zeros at $\pi$, $2\pi$, $3\pi$ and $4\pi$ (dots). The others start at $0$, and each stays small near the centre for longer.
 :::
 
 Far from the centre the term with the lowest power of $x$ in its denominator is the largest, and
@@ -32,7 +32,7 @@ The frequency does not depend on $m$. The $2\ell + 1$ modes with the same $\ell$
 
 For $\ell = 0$ the condition is $j_0' = (x\cos x - \sin x)/x^2 = 0$, or $\tan x = x$. Its first root after $0$ is $4.4934$. The root at $0$ itself is a steady pressure, the same everywhere, and not a mode. The first zeros of $j_\ell'$, in order of size, are
 $$ z_{1,1} = 2.0816 , \qquad z_{2,1} = 3.3421 , \qquad z_{0,1} = 4.4934 , \qquad z_{3,1} = 4.5141 , \qquad z_{4,1} = 5.6467 . $$
-The lowest mode is not the one that looks the same in every direction. It has $\ell = 1$: the air sloshes from one side of the ball to the other. The pressure rises on one side as it falls on the other, and a plane through the centre stays at the mean pressure (@fig:bsl-ball-modes). The mode with $\ell = 0$ breathes in and out from the centre. It lies $4.4934/2.0816 = 2.16$ times higher, more than an octave.
+The lowest mode is not the one that looks the same in every direction. It has $\ell = 1$: the air sloshes from one side of the ball to the other. The pressure rises on one side as it falls on the other, and a plane through the centre stays at the mean pressure (@fig:bsl-ball-modes). The mode with $\ell = 0$ breathes in and out from the centre. Its frequency is $4.4934/2.0816 = 2.16$ times as high, more than an octave.
 
 ::: figure fig:bsl-ball-modes {fig=f4-10-ball-modes width=1}
 The pressure in a cut through a ball of air for three modes of @eq:bsl-ball: above the mean pressure (accent) and below it (grey) at one moment, with the surfaces of mean pressure as thin lines. (a) $\ell = 1$, $z = 2.0816$: the air sloshes from top to bottom, and the plane through the centre stays at the mean. (b) $\ell = 2$, $z = 3.3421$: two cones split the ball into three parts. (c) $\ell = 0$, $z = 4.4934$: the ball breathes, with a sphere of mean pressure at $0.699\,a$.
@@ -60,7 +60,7 @@ The ring of a basketball of inner radius \qty{11.6}{cm}. The ten lowest frequenc
 
 ## Waves in a ball of other kinds
 
-The same equation holds for any wave in a ball, with a different condition at the wall. A wave that must vanish at the wall, such as a particle held in a hollow sphere in quantum mechanics, needs $j_\ell(ka) = 0$ instead. Then the lowest mode has $\ell = 0$ and $ka = \pi$, and the next has $\ell = 1$ and $ka = 4.4934$. The energy goes as $k^2$, so it stands $(4.4934/\pi)^2 = 2.05$ times higher. Q2 meets these functions again in the atom and in the nucleus.
+The same equation holds for any wave in a ball, with a different condition at the wall. A wave that must vanish at the wall, such as a particle held in a hollow sphere in quantum mechanics, needs $j_\ell(ka) = 0$ instead. Then the lowest mode has $\ell = 0$ and $ka = \pi$, and the next has $\ell = 1$ and $ka = 4.4934$. The energy goes as $k^2$, so its energy is $(4.4934/\pi)^2 = 2.05$ times as high. Q2 meets these functions again in the atom and in the nucleus.
 
 ::: check chk:bsl-spherical
 1. Show that $R = \sin kr/(kr)$ solves @eq:bsl-spherical-radial with $\ell = 0$. Why is $\cos kr/(kr)$ not allowed in a ball?

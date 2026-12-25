@@ -49,7 +49,7 @@ title: Solutions
 :::
 
 ::: answer chk:bsl-drum-lab
-1. $326/142 = 2.296$, the ratio $2.295$ of $(0, 2)$ to $(0, 1)$. A strike at the centre feeds only modes with $n = 0$, which agrees.
+1. $350/142 = 2.46$. A strike at the centre feeds only the modes with $n = 0$, so the peaks are $(0, 1)$ and $(0, 2)$. The ratio lies above the ideal $2.295$, because the air lowers $(0, 1)$, the mode with the longest wave, the most.
 2. Mode $(1, 1)$ has a nodal diameter through the centre. The head does not move there, so a fingertip there takes no energy from it.
 3. Above the centre the sound from the two halves of a mode with $n \ge 1$ arrives together with opposite signs, and it cancels. The phone would hear only the modes with $n = 0$.
 :::
@@ -187,7 +187,7 @@ For (c) write the two cosines and the two sines with the angles $\alpha = kb - \
 :::
 
 ::: answer exr:bsl-helium-ball
-(a) \qty{1136}{Hz}, \qty{1825}{Hz} and \qty{2453}{Hz}. (b) \qty{3336}{Hz}, \qty{5356}{Hz} and \qty{7202}{Hz}, all $2.94$ times higher, with the same ratios. (c) No.
+(a) \qty{1136}{Hz}, \qty{1825}{Hz} and \qty{2453}{Hz}. (b) \qty{3336}{Hz}, \qty{5356}{Hz} and \qty{7202}{Hz}, all $2.94$ times as high, with the same ratios. (c) No.
 :::
 
 ::: solution exr:bsl-helium-ball
@@ -195,11 +195,11 @@ For (c) write the two cosines and the two sines with the angles $\alpha = kb - \
 :::
 
 ::: answer exr:bsl-potato
-(a) The ball needs $j_0(ka) = 0$. (b) After about \qty{1170}{s}, or \qty{20}{min}. (c) The second term is $-0.0025$, against $0.375$.
+(a) The ball needs $j_0(qa) = 0$, so $qa = k\pi$. (b) After about \qty{1170}{s}, or \qty{20}{min}. (c) The second term is $-0.0025$, against $0.375$.
 :::
 
 ::: solution exr:bsl-potato
-(a) With no dependence on angle the heat equation in a ball keeps only the radial part of the Laplacian. Its modes are $j_0(kr)$, as in @eq:bsl-spherical-radial with $\ell = 0$. Each fades as $e^{-k^2Dt}$. The skin at a fixed temperature needs $\sin(ka) = 0$, so $ka = k\pi$. (b) Count $\theta$ from \qty{100}{°C}, so $\theta_0 = \qty{-80}{K}$. At \qty{70}{°C}, $\theta/\theta_0 = 30/80 = 0.375$. The time constant is $a^2/(\pi^2D) = (\qty{0.030}{m})^2/(\pi^2\times\qty{1.3e-7}{m^2/s}) = \qty{701}{s}$. Then $2e^{-t/701} = 0.375$ gives $t = 701\ln 5.33 = \qty{1174}{s}$. (c) The second term is $-2e^{-4t/701} = -2\times 0.1875^4 = -0.0025$. It is under \qty{1}{\%} of the first term, so one term is enough.
+(a) With no dependence on angle the heat equation in a ball keeps only the radial part of the Laplacian. Its modes are $j_0(qr)$, as in @eq:bsl-spherical-radial with $\ell = 0$, where we write $q$ for the wavenumber so that $k$ can count the modes. Each fades as $e^{-q^2Dt}$. The skin at a fixed temperature needs $\sin(qa) = 0$, so $qa = k\pi$. (b) Count $\theta$ from \qty{100}{°C}, so $\theta_0 = \qty{-80}{K}$. At \qty{70}{°C}, $\theta/\theta_0 = 30/80 = 0.375$. The time constant is $a^2/(\pi^2D) = (\qty{0.030}{m})^2/(\pi^2\times\qty{1.3e-7}{m^2/s}) = \qty{701}{s}$. Then $2e^{-t/701} = 0.375$ gives $t = 701\ln 5.33 = \qty{1174}{s}$. (c) The second term is $-2e^{-4t/701} = -2\times 0.1875^4 = -0.0025$. It is under \qty{1}{\%} of the first term, so one term is enough.
 :::
 
 ::: hint exr:bsl-dome
@@ -255,17 +255,21 @@ From $(xJ_1)' = xJ_0$ you get $J_1' = J_0 - J_1/x$.
 ## Lab: the overtones of a real drum
 
 ::: answer exr:bsl-lab-peaks
-(a) $n = 0$: $112$ and $271$. $n \ge 1$: $189$, $253$, $314$ and $345$. (b) $1.339$, $1.661$ and $1.825$, the modes $(2, 1)$, $(3, 1)$ and $(1, 2)$, with $189$ as $(1, 1)$. (c) $1.688$ and $2.42$, against $1.593$ and $2.295$. The mode $(0, 1)$ is low.
+(a) $n = 0$: $112$ and $281$. $n \ge 1$: $189$, $260$, $328$ and $363$. (b) $1.376$, $1.735$ and $1.921$, the modes $(2, 1)$, $(3, 1)$ and $(1, 2)$, with $189$ as $(1, 1)$. (c) $1.69$ and $2.51$, against $1.593$ and $2.295$. All the ratios are too high, because the air lowers the lower mode of each pair the most.
 :::
 
 ::: solution exr:bsl-lab-peaks
-(a) A strike at C feeds only the modes with $n = 0$. The fingertip at C damps them and leaves the others. (b) The ideal ratios to $(1, 1)$ are $5.1356/3.8317 = 1.340$, $6.3802/3.8317 = 1.665$ and $7.0156/3.8317 = 1.831$. They agree to \qty{0.4}{\%}. (c) Both ratios are off by about \qty{5}{\%}, and $271/189 = 1.434$ is close to the ideal $1.441$. So $(0, 1)$ is out of place. From $(1, 1)$ it should be at $189\times 2.4048/3.8317 = \qty{118.6}{Hz}$, so it is \qty{5.6}{\%} low. It is the one mode that pushes a net volume of air back and forth. That air moves with the head and adds to its mass. In the modes with $n \ge 1$ the air flows from one half to the next nearby, and it adds little.
+(a) A strike at C feeds only the modes with $n = 0$. The fingertip at C damps them and leaves the others. (b) The ideal ratios to $(1, 1)$ are $5.1356/3.8317 = 1.340$, $6.3802/3.8317 = 1.665$ and $7.0156/3.8317 = 1.831$. The measured ratios are nearest to these, so the peaks are $(2, 1)$, $(3, 1)$ and $(1, 2)$. Mode $(4, 1)$ would come near $2.09$, at about \qty{394}{Hz}, above the last peak. All three ratios are \qty{3}{\%} to \qty{5}{\%} high. (c) $189/112 = 1.69$ is \qty{6}{\%} above $1.593$, and $281/112 = 2.51$ is \qty{9}{\%} above $2.295$. Every ratio is too high. The air adds $2\rho_\mathrm{air}a/j_{n,k}$ to the mass of the head by @eq:bsl-air-load, which is most for the mode with the smallest zero. In each pair the lower mode has the smaller zero, so the air lowers it more than the upper one, and the ratio grows.
+:::
+
+::: hint exr:bsl-lab-speed
+In (c) the frequency still fixes the speed $c$ of waves on the head, but now $c^2 = S/(\sigma + \sigma_\mathrm{air})$.
 :::
 
 ::: answer exr:bsl-lab-speed
-(a) \qty{62}{m/s}. (b) About \qty{770}{N/m}. (c) The air lowers $(0, 1)$, but it hardly touches $(1, 1)$.
+(a) \qty{62}{m/s}. (b) About \qty{1.9e3}{N/m}. (c) \qty{0.125}{kg/m^2}, and $S \approx \qty{2.4e3}{N/m}$, a quarter more. Then $(2, 1)$ comes at \qty{260}{Hz}, the peak of @exr:bsl-lab-peaks.
 :::
 
 ::: solution exr:bsl-lab-speed
-(a) $f = j_{1,1}c/(2\pi a)$ gives $c = 2\pi\times\qty{0.20}{m}\times\qty{189}{Hz}/3.8317 = \qty{62.0}{m/s}$. (b) $S = \sigma c^2 = \qty{0.20}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{768}{N/m}$. (c) As in @exr:bsl-lab-peaks, the air loads $(0, 1)$ and makes it \qty{5.6}{\%} low. From it, $c$ would come out \qty{5.6}{\%} low and $S$ about \qty{11}{\%} low.
+(a) $f = j_{1,1}c/(2\pi a)$ gives $c = 2\pi\times\qty{0.20}{m}\times\qty{189}{Hz}/3.8317 = \qty{62.0}{m/s}$. (b) $S = \sigma c^2 = \qty{0.50}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{1.9e3}{N/m}$. (c) For $(1, 1)$ the wavenumber is $q = 3.8317/\qty{0.20}{m} = \qty{19.2}{m^{-1}}$, so the air adds $2\rho_\mathrm{air}/q = 2\times\qty{1.2}{kg/m^3}/\qty{19.2}{m^{-1}} = \qty{0.125}{kg/m^2}$. The frequency fixes the speed $c = \sqrt{S/(\sigma + \sigma_\mathrm{air})}$, which is still the \qty{62.0}{m/s} of (a). So $S = \qty{0.625}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{2.4e3}{N/m}$, a quarter more than in (b). For $(2, 1)$, $q = 5.1356/\qty{0.20}{m} = \qty{25.7}{m^{-1}}$ and the air adds only \qty{0.093}{kg/m^2}. Then $c = \sqrt{\qty{2.4e3}{N/m}/\qty{0.593}{kg/m^2}} = \qty{63.6}{m/s}$ and $f = 5.1356\times\qty{63.6}{m/s}/(2\pi\times\qty{0.20}{m}) = \qty{260}{Hz}$, the peak that @exr:bsl-lab-peaks names $(2, 1)$. The tension of (b) would put it at $189\times 1.340 = \qty{253}{Hz}$ instead.
 :::

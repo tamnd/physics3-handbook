@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/notes.md
-source_hash: "cf221977"
+source_hash: "cb1310e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Người ta thấy các vòng quanh một ngôi sao từ lâu trước khi hiể
 :::
 
 ::: note {for=history}
-Rayleigh đến với cùng hình ấy từ kính quang phổ, nơi câu hỏi là khi nào hai vạch sát nhau được thấy là hai. Năm 1879, ông coi hai ảnh là vừa tách được khi chỗ sáng nhất của ảnh này rơi vào chỗ tối đầu tiên của ảnh kia [@rayleigh1879]. Ông chọn quy tắc ấy vì nó đơn giản, và ghi chú rằng thế nào là thấy tách nhau thì tự nó đã hơi mơ hồ.
+Rayleigh đến với cùng câu hỏi ấy từ kính quang phổ, nơi câu hỏi là khi nào hai vạch sát nhau được thấy là hai. Năm 1879, ông coi hai ảnh là vừa tách được khi chỗ sáng nhất của ảnh này rơi vào chỗ tối đầu tiên của ảnh kia [@rayleigh1879]. Ông chọn quy tắc ấy vì nó đơn giản, và ghi chú rằng thế nào là thấy tách nhau thì tự nó đã hơi mơ hồ.
 :::
 
 ## Đi tiếp đến đâu
@@ -30,7 +30,7 @@ Hàm Bessel cầu trở lại trong Q2, ở sóng của một hạt trong hộp 
 
 ## Dữ liệu
 
-Mặt trống của @ex:bsl-head-tension là phim polyester dày \qty{0.19}{mm}, độ dày thường gặp ở mặt trống, với khối lượng riêng của polyester, \qty{1390}{kg/m^3}. Lực căng \qty{2.0e3}{N/m} của nó là con số mà phép ấn trong ví dụ ấy cho; mặt trống thật trải trên một khoảng rộng, tùy cách lên dây. Hệ số khuếch tán nhiệt của thực phẩm nghiền trong @ex:bsl-can, \qty{1.5e-7}{m^2/s}, gần với của nước, như phần lớn thực phẩm chứa nhiều nước. Một lon rộng \qty{7.4}{cm}, cao \qty{11.3}{cm} gần với một cỡ lon rau thường gặp. Các tỉ số của trống timpani, 1, 1,50 và 1,98 cho các mode $(1, 1)$, $(2, 1)$ và $(3, 1)$, lấy từ các phép đo trên trống thật [@fletcher1998]. Các không điểm trong @tbl:bsl-zeros khớp với các bảng của [@olver2026]. Tiếng ngân của quả bóng rổ trong @ex:bsl-basketball là phổ của Russell [@russell2010]: quả bóng cầm trên tay, gõ bằng một thanh kim loại, ghi âm cách bề mặt \qty{1}{cm}, lấy trung bình mười cú gõ, với độ phân giải \qty{1}{Hz}. Ông liệt kê 24 cộng hưởng đầu tiên, cùng các nhóm mode bị tách. Các tỉ số của trống định âm trong @sec:bsl-drum-lab, cho một trống \qty{66}{cm}, là các số do Scott và Morrison dẫn ra [@scott2022]. Bài thực hành không có bộ dữ liệu riêng: chiếc trống của mỗi người đọc cho các đỉnh của riêng nó.
+Mặt trống của @ex:bsl-head-tension là phim polyester dày \qty{0.19}{mm}, độ dày thường gặp ở mặt trống, với khối lượng riêng của polyester, \qty{1390}{kg/m^3}. Lực căng \qty{2.0e3}{N/m} của nó là con số mà phép ấn trong ví dụ ấy cho; mặt trống thật trải trên một khoảng rộng, tùy cách lên dây. Hệ số khuếch tán nhiệt của thực phẩm nghiền trong @ex:bsl-can, \qty{1.5e-7}{m^2/s}, gần với của nước, như phần lớn thực phẩm chứa nhiều nước. Một lon rộng \qty{7.4}{cm}, cao \qty{11.3}{cm} gần với một cỡ lon rau thường gặp. Các tỉ số của trống định âm, 1, 1,50 và 1,98 cho các mode $(1, 1)$, $(2, 1)$ và $(3, 1)$, lấy từ các phép đo trên trống thật [@fletcher1998]. Các không điểm trong @tbl:bsl-zeros khớp với các bảng của [@olver2026]. Tiếng ngân của quả bóng rổ trong @ex:bsl-basketball là phổ của Russell [@russell2010]: quả bóng cầm trên tay, gõ bằng một thanh kim loại, ghi âm cách bề mặt \qty{1}{cm}, lấy trung bình mười cú gõ, với độ phân giải \qty{1}{Hz}. Ông liệt kê 24 cộng hưởng đầu tiên, cùng các nhóm mode bị tách. Các tỉ số của trống định âm trong @sec:bsl-drum-lab, cho một trống \qty{66}{cm}, là các số do Scott và Morrison dẫn ra [@scott2022]. Bài thực hành không có bộ dữ liệu riêng: chiếc trống của mỗi người đọc cho các đỉnh của riêng nó.
 
 ## Các sách khác
 

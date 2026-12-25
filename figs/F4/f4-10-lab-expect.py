@@ -30,7 +30,7 @@ ALT = ("Three spectra of a drum head, each a set of vertical stems against the f
 
 def chart(c, vals, gone=False):
     f = ph.Frame(c, (0.6, 4.0), (0, 4.0), box=(0, 0, 1.45, 1.5))
-    f.axes("", "E/E_{01}", "", "", xticks=[1, 2, 3, 4], yticks=[0, 1, 2, 3, 4], grid=True)
+    f.axes("f/f_{01}", "E/E_{01}", "", "", xticks=[1, 2, 3, 4], yticks=[0, 1, 2, 3, 4], grid=True)
     for (n, _), x, v in zip(TEN, X, vals, strict=True):
         if gone and n == 0:
             f.point(x, 0.0, color="ink", hollow=True, r=1.8)

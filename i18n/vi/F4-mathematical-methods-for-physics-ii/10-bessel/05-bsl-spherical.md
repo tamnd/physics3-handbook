@@ -1,7 +1,7 @@
 ---
 title: Quả cầu
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/05-bsl-spherical.md
-source_hash: "02c740f4"
+source_hash: "a80d699e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ j_\ell(x) = \sqrt{\frac{\pi}{2x}}\,J_{\ell + 1/2}(x) , \qquad j_0(x) = \frac{
 Giá trị của $j_0$ khớp với $J_{1/2}$ của @sec:bsl-functions. Mỗi hàm tiếp theo suy ra từ hàm trước nhờ $j_{\ell+1} = (\ell/x)\,j_\ell - j_\ell'$. Vậy tất cả đều là sin và cosin chia cho lũy thừa của $x$, không cần cộng một chuỗi mới nào (@fig:bsl-spherical).
 
 ::: figure fig:bsl-spherical {fig=f4-10-spherical width=1}
-Các hàm Bessel cầu $j_0$ (màu nhấn), $j_1$ và $j_2$ (nét mảnh hơn), từ $x = 0$ tới $15$, cùng các đường bao $\pm 1/x$ (nét đứt). Hàm $j_0$ bắt đầu từ $1$ và có các không điểm tại $\pi$, $2\pi$, $3\pi$ và $4\pi$ (chấm). Các hàm kia bắt đầu từ $0$, và hàm sau nằm phẳng gần tâm lâu hơn hàm trước.
+Các hàm Bessel cầu $j_0$ (màu nhấn), $j_1$ và $j_2$ (nét mảnh hơn), từ $x = 0$ tới $15$, cùng các đường $\pm 1/x$ (nét đứt), độ cao mà mọi hàm đều tiến dần tới khi ra xa. Hàm $j_0$ bắt đầu từ $1$ và có các không điểm tại $\pi$, $2\pi$, $3\pi$ và $4\pi$ (chấm). Các hàm kia bắt đầu từ $0$, và hàm sau giữ giá trị nhỏ gần tâm lâu hơn hàm trước.
 :::
 
 Xa tâm, số hạng có lũy thừa của $x$ thấp nhất ở mẫu số là số hạng lớn nhất, và
@@ -30,13 +30,13 @@ $$ j_\ell(x) \approx \frac{1}{x}\,\sin\left(x - \frac{\ell\pi}{2}\right) , \qqua
 
 ## Không khí trong quả bóng
 
-Vỏ bóng đủ cứng để không khí không đi xuyên qua được. Không khí sát vỏ chỉ có thể trượt dọc theo nó. Định luật Newton cho một khối khí nhỏ là $\rho\,\partial v/\partial t = -\partial p/\partial r$, với $v$ là tốc độ hướng ra ngoài của khối khí. Vậy $v = 0$ ở vỏ nghĩa là $\partial p/\partial r = 0$ tại đó. Với quả bóng có bán kính trong $a$, các mode là
+Vỏ bóng đủ cứng nên không khí sát vỏ không thể đi ra hay đi vào. Nó chỉ có thể trượt dọc theo vỏ. Định luật Newton cho một khối khí nhỏ là $\rho\,\partial v/\partial t = -\partial p/\partial r$, với $v$ là tốc độ hướng ra ngoài của khối khí. Vậy $v = 0$ ở vỏ nghĩa là $\partial p/\partial r = 0$ tại đó. Với quả bóng có bán kính trong $a$, các mode là
 $$ p = j_\ell\!\left(\frac{z_{\ell,k}\,r}{a}\right)Y_\ell^m(\theta, \varphi) , \qquad j_\ell'(z_{\ell,k}) = 0 , \qquad f_{\ell,k} = \frac{z_{\ell,k}\,c}{2\pi a} . $$ {#eq:bsl-ball}
 Tần số không phụ thuộc $m$. Có $2\ell + 1$ mode cùng $\ell$ và $k$, và chúng chỉ khác nhau ở hướng xoay. Hình áp suất của chúng là các hàm điều hòa cầu của Chương 9, kéo dài ra tới vỏ.
 
 Với $\ell = 0$, điều kiện là $j_0' = (x\cos x - \sin x)/x^2 = 0$, tức $\tan x = x$. Nghiệm đầu tiên sau $0$ là $4{,}4934$. Bản thân nghiệm $0$ là một áp suất không đổi, như nhau ở mọi nơi, chứ không phải một mode. Các không điểm đầu tiên của $j_\ell'$, xếp theo độ lớn, là
 $$ z_{1,1} = 2.0816 , \qquad z_{2,1} = 3.3421 , \qquad z_{0,1} = 4.4934 , \qquad z_{3,1} = 4.5141 , \qquad z_{4,1} = 5.6467 . $$
-Mode thấp nhất không phải mode trông như nhau theo mọi hướng. Nó có $\ell = 1$: không khí dồn qua dồn lại giữa hai bên quả bóng. Áp suất tăng ở bên này khi giảm ở bên kia, và một mặt phẳng qua tâm luôn ở áp suất trung bình (@fig:bsl-ball-modes). Mode có $\ell = 0$ thì thở: không khí dồn vào tâm rồi tỏa ra. Nó cao hơn $4{,}4934/2{,}0816 = 2{,}16$ lần, hơn một quãng tám.
+Mode thấp nhất không phải mode trông như nhau theo mọi hướng. Nó có $\ell = 1$: không khí dồn qua dồn lại giữa hai bên quả bóng. Áp suất tăng ở bên này khi giảm ở bên kia, và một mặt phẳng qua tâm luôn ở áp suất trung bình (@fig:bsl-ball-modes). Mode có $\ell = 0$ thì thở: không khí dồn vào tâm rồi tỏa ra. Tần số của nó gấp $4{,}4934/2{,}0816 = 2{,}16$ lần, hơn một quãng tám.
 
 ::: figure fig:bsl-ball-modes {fig=f4-10-ball-modes width=1}
 Áp suất trên một lát cắt qua quả cầu không khí, cho ba mode của @eq:bsl-ball tại một thời điểm. Vùng trên áp suất trung bình tô màu nhấn, vùng dưới tô xám, và các mặt có áp suất trung bình vẽ nét mảnh. (a) $\ell = 1$, $z = 2{,}0816$: không khí dồn từ trên xuống dưới, và mặt phẳng qua tâm giữ áp suất trung bình. (b) $\ell = 2$, $z = 3{,}3421$: hai mặt nón chia quả cầu thành ba phần. (c) $\ell = 0$, $z = 4{,}4934$: quả cầu thở, với một mặt cầu áp suất trung bình tại $0{,}699\,a$.
@@ -64,7 +64,7 @@ Tiếng ngân của một quả bóng rổ có bán kính trong \qty{11.6}{cm}. 
 
 ## Sóng loại khác trong quả cầu
 
-Cùng phương trình ấy đúng cho mọi loại sóng trong quả cầu, chỉ khác điều kiện ở vỏ. Có sóng phải triệt tiêu ở vỏ, như sóng của một hạt bị nhốt trong quả cầu rỗng trong cơ học lượng tử. Khi đó điều kiện là $j_\ell(ka) = 0$. Mode thấp nhất có $\ell = 0$ và $ka = \pi$, còn mode kế tiếp có $\ell = 1$ và $ka = 4{,}4934$. Năng lượng tỉ lệ với $k^2$, nên mode kế tiếp cao hơn $(4{,}4934/\pi)^2 = 2{,}05$ lần. Q2 gặp lại các hàm này trong nguyên tử và trong hạt nhân.
+Cùng phương trình ấy đúng cho mọi loại sóng trong quả cầu, chỉ khác điều kiện ở vỏ. Có sóng phải triệt tiêu ở vỏ, như sóng của một hạt bị nhốt trong quả cầu rỗng trong cơ học lượng tử. Khi đó điều kiện là $j_\ell(ka) = 0$. Mode thấp nhất có $\ell = 0$ và $ka = \pi$, còn mode kế tiếp có $\ell = 1$ và $ka = 4{,}4934$. Năng lượng tỉ lệ với $k^2$, nên năng lượng của mode kế tiếp gấp $(4{,}4934/\pi)^2 = 2{,}05$ lần. Q2 gặp lại các hàm này trong nguyên tử và trong hạt nhân.
 
 ::: check chk:bsl-spherical
 1. Chứng tỏ rằng $R = \sin kr/(kr)$ thỏa @eq:bsl-spherical-radial với $\ell = 0$. Vì sao $\cos kr/(kr)$ không được phép trong quả cầu?

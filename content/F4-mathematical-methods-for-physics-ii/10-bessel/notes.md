@@ -17,7 +17,7 @@ The rings round a star were seen long before they were understood. In 1835 Airy 
 :::
 
 ::: note {for=history}
-Rayleigh came to the same pattern from the spectroscope, where the question is when two close lines are seen as two. In 1879 he took two images to be barely apart when the brightest part of one falls on the first dark part of the other [@rayleigh1879]. He chose the rule because it is simple, and noted that what counts as seen apart is itself a little uncertain.
+Rayleigh came to the same question from the spectroscope, where the question is when two close lines are seen as two. In 1879 he took two images to be barely apart when the brightest part of one falls on the first dark part of the other [@rayleigh1879]. He chose the rule because it is simple, and noted that what counts as seen apart is itself a little uncertain.
 :::
 
 ## Where it goes
