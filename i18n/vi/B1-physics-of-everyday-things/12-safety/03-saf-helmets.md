@@ -1,7 +1,7 @@
 ---
 title: Mũ bảo hiểm
 source: content/B1-physics-of-everyday-things/12-safety/03-saf-helmets.md
-source_hash: "57d9a9ac"
+source_hash: "e0cd565d"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ và lực là $F = \qty{4.7}{kg} \times \qty{2452}{m/s^2} = \qty{11.5}{kN}$.
 *Kiểm tra.* Đầu dừng lại trong $2s/v = \qty{2.2}{ms}$. Sáu milimét nén với lực không đổi là đủ để đạt phép thử. Lớp lót thật dày 25 tới $\qty{30}{mm}$ [@mills2003]. Các đoạn tiếp theo giải thích vì sao.
 :::
 
-Có hai lí do cho phần dày thêm. Thứ nhất, 250 $g$ là ranh giới giữa đạt và không đạt, không phải một mức an toàn. Mills và Gilchrist đề nghị rằng một chiếc mũ tốt giữ lực cực đại dưới $\qty{10}{kN}$, tức là khoảng 220 $g$ với một cái đầu nặng $\qty{4.7}{kg}$. Khi đó lớp xốp nên bị nén tới khoảng $90\,\%$ vào cuối phép thử [@mills2003]. Lực nhỏ hơn thì cần quãng nén dài hơn.
+Có hai lí do cho phần dày thêm. Thứ nhất, 250 $g$ là ranh giới giữa đạt và không đạt, không phải một mức an toàn. Mills và Gilchrist đề nghị rằng lực cực đại không nên vượt quá $\qty{10}{kN}$. Đầu giả của họ có khối lượng $\qty{4.7}{kg}$, nên lực này gây cho nó gia tốc $\qty{10000}{N}/\qty{4.7}{kg} = \qty{2130}{m/s^2}$, tức là 217 $g$. Các tác giả làm tròn thành khoảng 200 $g$. Khi đó lớp xốp nên bị nén tới khoảng $90\,\%$ vào cuối phép thử [@mills2003]. Lực nhỏ hơn thì cần quãng nén dài hơn.
 
 Thứ hai, đầu thì tròn. Khi chiếc mũ chạm một mặt đường phẳng, lúc đầu chỉ một vùng xốp nhỏ bị nén. Đầu càng lún vào, vùng đó càng rộng ra. Một quả cầu bán kính $R$ lún sâu một đoạn $x$ vào một mặt phẳng thì vùng tiếp xúc có diện tích $2\pi R x$, khi $x$ nhỏ so với $R$. Với lớp xốp có ứng suất chảy $\sigma$, lực là
 $$ F = 2\pi R \sigma\, x . $$ {#eq:saf-helmet-spring}

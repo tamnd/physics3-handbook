@@ -52,7 +52,7 @@ and the force is $F = \qty{4.7}{kg} \times \qty{2452}{m/s^2} = \qty{11.5}{kN}$.
 *Check.* The head stops in $2s/v = \qty{2.2}{ms}$. Six millimetres of crush at a constant force would pass the test. Real liners are 25 to $\qty{30}{mm}$ thick [@mills2003]. The next paragraphs say why.
 :::
 
-There are two reasons for the extra thickness. First, 250 $g$ is the line between a pass and a fail, not a safe level. Mills and Gilchrist suggest that a good helmet keeps the peak force below $\qty{10}{kN}$, which is about 220 $g$ for a head of $\qty{4.7}{kg}$. The foam should then crush to about $90\,\%$ by the end of the test [@mills2003]. A lower force needs a longer crush.
+There are two reasons for the extra thickness. First, 250 $g$ is the line between a pass and a fail, not a safe level. Mills and Gilchrist suggest that the peak force should not pass $\qty{10}{kN}$. Their headform had a mass of $\qty{4.7}{kg}$, so this force gives it $\qty{10000}{N}/\qty{4.7}{kg} = \qty{2130}{m/s^2}$, which is 217 $g$. The authors round it to about 200 $g$. The foam should then crush to about $90\,\%$ by the end of the test [@mills2003]. A lower force needs a longer crush.
 
 Second, a head is round. When a helmet meets a flat road, only a small patch of foam crushes at first. As the head sinks in, the patch grows. For a sphere of radius $R$ that sinks a depth $x$ into a flat surface, the patch has the area $2\pi R x$, for $x$ small beside $R$. With a foam of yield stress $\sigma$, the force is
 $$ F = 2\pi R \sigma\, x . $$ {#eq:saf-helmet-spring}
