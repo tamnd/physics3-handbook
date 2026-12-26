@@ -45,10 +45,10 @@ With the numbers, $\omega = \qty{5.54}{rad/s}$ and the period is $\qty{1.13}{s}$
 :::
 
 ::: figure fig:lag-sliding-support {fig=m3-02-sliding-support width=0.6}
-A pendulum of length $l$ on a block of mass $M$ that slides on a smooth rail, with the coordinates $x$ and $\theta$. The centre of mass of the pair, marked with a cross, lies on the rod at $lM/(M + m)$ from the bob. It stays on one vertical line, and the bob swings about it.
+A pendulum of length $l$ on a block of mass $M$ that slides on a smooth rail, with the coordinates $x$ and $\theta$. The centre of mass of the pair, marked with the quartered circle, lies on the rod at $lM/(M + m)$ from the bob. It stays on one vertical line, and the bob swings about it.
 :::
 
-The pendulum on a sliding block swings faster than on a fixed support, and @fig:lag-sliding-support shows why. Treat the block as a point at the top of the rod. Then the centre of mass of block and bob lies on the rod, at the distance $l_\mathrm{e} = lM/(M + m)$ from the bob, \qty{0.32}{m} here. When $p_x = 0$ it stays on one vertical line, so to first order it moves only up and down, and the bob swings about it. A pendulum of length $l_\mathrm{e}$ has $\omega = \sqrt{g/l_\mathrm{e}} = \qty{5.54}{rad/s}$, as found. For the crane, the load is much heavier than the trolley, and $\omega$ grows far above $\sqrt{g/l}$ unless the drive holds the trolley.
+The pendulum on a sliding block swings faster than on a fixed support, and @fig:lag-sliding-support shows why. Treat the block as a point at the top of the rod. Then the centre of mass of block and bob lies on the rod, at the distance $l_\mathrm{e} = lM/(M + m)$ from the bob, \qty{0.32}{m} here. When $p_x = 0$ it can move only up and down, on one vertical line. For small swings that motion is of second order, so the bob swings about it as about a fixed point. A pendulum of length $l_\mathrm{e}$ has $\omega = \sqrt{g/l_\mathrm{e}} = \qty{5.54}{rad/s}$, as found. For the crane, the load is much heavier than the trolley, and $\omega$ grows far above $\sqrt{g/l}$ unless the drive holds the trolley.
 
 A coordinate that does not appear in $\mathcal{L}$ always gives a conserved quantity in this way. Here it is the momentum along the rail. In @ex:lag-polar it was the angular momentum. Chapter 4 makes this a rule and links it to the symmetries of $\mathcal{L}$.
 

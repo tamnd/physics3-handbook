@@ -79,13 +79,13 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q_j} - \frac{\partial\mathcal{L}}{\partial q_j} = 0 , \qquad j = 1, \ldots, n .
 $$ {#eq:lag-euler-lagrange}
 
-One scalar function now holds the whole motion of the system, and $n$ equations follow from it by differentiation. @fig:lag-steps shows what each step keeps. Newton's laws need every particle, every force and every vector. D'Alembert's principle drops the forces of constraint. Lagrange's equations drop the vectors as well, and keep two scalar functions of the coordinates. Why $K - U$, and not the energy $K + U$? The minus sign comes from moving $Q_j = -\partial U/\partial q_j$ to the left, and Chapter 3 gives it a meaning of its own.
+One scalar function now holds the whole motion of the system, and $n$ equations follow from it by differentiation. @fig:lag-steps shows what each step keeps. Newton's laws need every particle, every force and every vector. D'Alembert's principle drops the forces of constraint. Lagrange's equations drop the vectors as well, and keep two scalar functions of the coordinates.
 
 ::: figure fig:lag-steps {fig=m3-02-steps width=1}
 Three ways to the equations of motion. Newton's laws: $3N$ equations, with the forces of constraint as unknowns. D'Alembert's principle: $n$ equations, with no forces of constraint, but with the acceleration of each particle. Lagrange's equations: $n$ equations from the one function $\mathcal{L} = K - U$ of the generalized coordinates and their rates.
 :::
 
-The Lagrangian has the unit of energy, but it is not the energy. The energy is $K + U$. The minus sign of $K - U$ comes from moving $Q_j$ to the left, so it is bookkeeping, not a statement about energy. For a ball thrown straight up, $K + U$ stays the same during the flight, while $K - U$ falls from its value at the launch to $-U$ at the top. Chapter 3 gives $\mathcal{L}$ a meaning of its own.
+Why $K - U$, and not the energy $K + U$? The Lagrangian has the unit of energy, but it is not the energy. Its minus sign comes from moving $Q_j = -\partial U/\partial q_j$ to the left, so it is bookkeeping, not a statement about energy. For a ball thrown straight up, $K + U$ stays the same during the flight, while $K - U$ falls from its value at the launch to $-U$ at the top. Chapter 3 gives $\mathcal{L}$ a meaning of its own.
 
 The first check of the recipe is a case that you know. Take one particle in Cartesian coordinates, with $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2 + \dot z^2) - U(x, y, z)$. Then $\partial\mathcal{L}/\partial\dot x = m\dot x$ and $\partial\mathcal{L}/\partial x = -\partial U/\partial x$, and @eq:lag-euler-lagrange gives $m\ddot x = -\partial U/\partial x$. With $y$ and $z$ this is Newton's second law, @eq:second-law, for the force $-\nabla U$. Lagrange's equations hold no new physics. They are Newton's law in a form that holds in every set of coordinates.
 

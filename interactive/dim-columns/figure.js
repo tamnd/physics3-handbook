@@ -41,7 +41,7 @@ phbFigure("dim-columns", (function () {
           '" height="' + f(Math.abs(e) * U) + '"/>');
       }
       out.push(tx("num", xi, (e > 0 ? y - e * U : y) - 2.5, t.num(e, 0)));
-      out.push(tx("muted", xi, y - low * U + 11, ["L", "M", "T"][i]));
+      out.push(tx("num", xi, y - low * U + 11, ["L", "M", "T"][i]));
     }
     out.push(tx(ncls, x, y - low * U + 24, name));
   }

@@ -148,7 +148,7 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-gamma-degrees
-(a) The mean energy of a molecule is $\tfrac{f}{2} kT$, so $U = \tfrac{f}{2} nRT$, and $C_V = \mathrm{d}U/\mathrm{d}T = \tfrac{f}{2} nR$. By @eq:cal-cp-cv, $C_p = (\tfrac{f}{2} + 1) nR$. The ratio is $\gamma = (f + 2)/f = 1 + 2/f$. (b) A monatomic gas has $f = 3$, so $\gamma = 5/3$. A diatomic gas at room temperature also turns about two axes, so $f = 5$ and $\gamma = 7/5$. (c) Every molecule moves in three directions, so $f \geq 3$ and $\gamma \leq 5/3$. As $f$ grows, $2/f$ goes to zero and $\gamma$ to 1, but it never reaches 1. A $\gamma$ close to 1 means a molecule that stores energy in many ways, a large one with many vibrations.
+(a) The mean energy of a molecule is $\tfrac{f}{2} k_\mathrm{B}T$, so $U = \tfrac{f}{2} nRT$, and $C_V = \mathrm{d}U/\mathrm{d}T = \tfrac{f}{2} nR$. By @eq:cal-cp-cv, $C_p = (\tfrac{f}{2} + 1) nR$. The ratio is $\gamma = (f + 2)/f = 1 + 2/f$. (b) A monatomic gas has $f = 3$, so $\gamma = 5/3$. A diatomic gas at room temperature also turns about two axes, so $f = 5$ and $\gamma = 7/5$. (c) Every molecule moves in three directions, so $f \geq 3$ and $\gamma \leq 5/3$. As $f$ grows, $2/f$ goes to zero and $\gamma$ to 1, but it never reaches 1. A $\gamma$ close to 1 means a molecule that stores energy in many ways, a large one with many vibrations.
 :::
 
 ::: answer exr:cal-fire-piston
@@ -156,7 +156,7 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-fire-piston
-(a) By @eq:cal-adiabat-temp, $T V^{\gamma - 1}$ is fixed. So $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293.15 \times 12^{0.40} = \qty{792}{K}$, which is \qty{519}{°C}. (b) That is far above \qty{250}{°C}, so the cotton catches fire, even though some heat leaks to the walls. (c) For helium $\gamma - 1 = 2/3$, and $T_2 = 293.15 \times 12^{2/3} = \qty{1537}{K}$. Few atoms share the work, so the temperature rises more.
+(a) By @eq:cal-adiabat-temp, $T V^{\gamma - 1}$ is fixed. So $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293.15 \times 12^{0.40} = \qty{792}{K}$, which is \qty{519}{°C}. (b) That is far above \qty{250}{°C}, so the cotton catches fire, even though some heat leaks to the walls. (c) For helium $\gamma - 1 = 2/3$, and $T_2 = 293.15 \times 12^{2/3} = \qty{1537}{K}$. A mole of helium has a smaller heat capacity than a mole of air, so the same relative squeeze warms it more.
 :::
 
 ::: answer exr:cal-ice-cubes

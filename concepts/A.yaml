@@ -975,70 +975,70 @@
     en: exoplanet
   forms:
     en: [exoplanets]
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/01-exo-wobble
   prerequisites: [orbit]
 - id: radial-velocity-method
   term:
     en: radial-velocity method
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/01-exo-wobble
   prerequisites: [radial-velocity, centre-of-mass, exoplanet]
 - id: minimum-mass
   term:
     en: minimum mass
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/01-exo-wobble
   prerequisites: [radial-velocity-method]
 - id: transit-method
   term:
     en: transit method
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/02-exo-transits
   prerequisites: [exoplanet]
 - id: transit-depth
   term:
     en: transit depth
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/02-exo-transits
   prerequisites: [transit-method]
 - id: hot-jupiter
   term:
     en: hot Jupiter
   forms:
     en: [hot Jupiters]
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/01-exo-wobble
   prerequisites: [exoplanet]
 - id: direct-imaging
   term:
     en: direct imaging
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/03-exo-other-methods
   prerequisites: [exoplanet, angular-resolution]
 - id: gravitational-microlensing
   term:
     en: gravitational microlensing
   forms:
     en: [microlensing]
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/03-exo-other-methods
   prerequisites: [exoplanet]
 - id: equilibrium-temperature
   term:
     en: equilibrium temperature
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/05-exo-habitable
   prerequisites: [albedo, luminosity]
 - id: habitable-zone
   term:
     en: habitable zone
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/05-exo-habitable
   prerequisites: [equilibrium-temperature]
 - id: transmission-spectrum
   term:
     en: transmission spectrum
   forms:
     en: [transmission spectra]
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/05-exo-habitable
   prerequisites: [transit-method, absorption-spectrum]
 - id: biosignature
   term:
     en: biosignature
   forms:
     en: [biosignatures]
-  home: A1/13-exoplanets
+  home: A1/13-exoplanets/05-exo-habitable
   prerequisites: [transmission-spectrum]
 # A2 Stars
 - id: hydrostatic-equilibrium

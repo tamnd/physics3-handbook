@@ -35,7 +35,7 @@ $$ 0.3753 \times 16 \times \qty{4.186}{J/(g.K)} = \qty{25.1}{J/(mol.K)} = 1.008 
 @fig:cal-dulong-petit shows each product in units of $3R = \qty{24.94}{J/(mol.K)}$. They drew a bold conclusion: « Les atomes de tous les corps simples ont exactement la même capacité pour la chaleur » [@petit1819, p. 405]. The atoms of all elements have exactly the same capacity for heat.
 
 ::: figure fig:cal-dulong-petit {fig=t1-04-dulong-petit width=0.9}
-The table of Petit and Dulong [@petit1819, p. 403], as the heat capacity of a mole of atoms in units of $3R$. The elements are in the order of the table. The bars are \qty{1}{\%}, the size of the spread. The hollow dot for platinum is the product of the two printed columns, which differs from the printed product.
+The table of Petit and Dulong [@petit1819, p. 403], as the heat capacity of a mole of atoms in units of $3R$. The elements are in the order of the table. The bars are \qty{1}{\%}, a little less than the spread. The hollow dot for platinum is the product of the two printed columns, which differs from the printed product.
 :::
 
 One row does not multiply out. For platinum, $0.0314 \times 11.16 = 0.3504$, and not the printed 0.3740. One of the three numbers must be a misprint, but the page does not say which. The data set of this book flags the row and keeps the printed values.
@@ -59,7 +59,7 @@ The law of Dulong and Petit: near room temperature the molar heat capacity of mo
 $$ C_\mathrm{m} \approx 3R = \qty{24.9}{J/(mol.K)} . $$ {#eq:cal-dulong-petit}
 :::
 
-Modern tables agree. At \qty{298}{K} the JANAF tables give $0.98 \times 3R$ for copper, $0.97 \times 3R$ for aluminium, $1.01 \times 3R$ for iron and $1.08 \times 3R$ for lead [@chase1998]. Each atom of a solid vibrates about its place, in three directions. Classical physics gives each atom the energy $3kT$ on average, and so each mole $3RT$. Q1 explains this, and T2 derives it from the sharing of energy among the motions of the atoms.
+Modern tables agree. At \qty{298}{K} the JANAF tables give $0.98 \times 3R$ for copper, $0.97 \times 3R$ for aluminium, $1.01 \times 3R$ for iron and $1.08 \times 3R$ for lead [@chase1998]. Each atom of a solid vibrates about its place, in three directions. Classical physics gives each atom the energy $3k_\mathrm{B}T$ on average, and so each mole $3RT$. Q1 explains this, and T2 derives it from the sharing of energy among the motions of the atoms.
 
 ::: example ex:cal-copper (Copper and the law)
 Copper has $c = \qty{385}{J/(kg.K)}$ and $M = \qty{63.546}{g/mol}$ [@chase1998]. Find its molar heat capacity and compare it with $3R$.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/02-the-lagrangian/solutions.md
-source_hash: "b68a2212"
+source_hash: "f4685983"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -151,7 +151,7 @@ $$ \ddot s = \frac{(M + m)\,g\sin\alpha}{M + m\sin^2\alpha} = \qty{6.04}{m/s^2} 
 ::: solution exr:lag-double-atwood
 (a) Ba vật trên một đường thẳng đứng và hai sợi dây: hai bậc tự do, $x$ và $y$ của hình vẽ. (b) Với các độ sâu của gợi ý, $K = \tfrac12 m_1\dot x^2 + \tfrac12 m_2(\dot y - \dot x)^2 + \tfrac12 m_3(\dot x + \dot y)^2$ và $U = -g\,[m_1x + m_2(y - x) - m_3(x + y)]$, sai khác một hằng số. Các phương trình là
 $$ (m_1 + m_2 + m_3)\,\ddot x + (m_3 - m_2)\,\ddot y = (m_1 - m_2 - m_3)\,g , \qquad (m_3 - m_2)\,\ddot x + (m_2 + m_3)\,\ddot y = (m_2 - m_3)\,g . $$
-(c) Với các số liệu, $6\ddot x + \ddot y = -2g$ và $\ddot x + 3\ddot y = -g$. Vậy $\ddot x = \qty{0.577}{m/s^2}$ và $\ddot y = \qty{-3.46}{m/s^2}$. Vật 2 đi xuống với $\ddot y - \ddot x = \qty{-4.04}{m/s^2}$, tức là đi lên, và vật 3 đi xuống với $-\ddot x - \ddot y = \qty{2.89}{m/s^2}$. Để kiểm tra, lực căng phía trên $m_1$ là $m_1(g - \ddot x) = \qty{27.7}{N}$, gấp đôi lực căng $m_2(g + 4{,}04) = \qty{13.85}{N}$ ở dây dưới, đúng như một ròng rọc nhẹ đòi hỏi. (d) Khi $m_2 = m_3$, phương trình thứ hai cho $\ddot y = 0$, và phương trình thứ nhất trở thành máy Atwood với $m_1$ đối lại $2m_2$.
+(c) Với các số liệu, $m_1 = m_2 + m_3$, nên $6\ddot x + \ddot y = 0$ và $\ddot x + 3\ddot y = -g$. Vậy $\ddot x = \qty{0.577}{m/s^2}$ và $\ddot y = \qty{-3.46}{m/s^2}$. Vật 2 đi xuống với $\ddot y - \ddot x = \qty{-4.04}{m/s^2}$, tức là đi lên, và vật 3 đi xuống với $-\ddot x - \ddot y = \qty{2.89}{m/s^2}$. Để kiểm tra, lực căng phía trên $m_1$ là $m_1(g - \ddot x) = \qty{27.7}{N}$, gấp đôi lực căng $m_2(g + 4{,}04) = \qty{13.85}{N}$ ở dây dưới, đúng như một ròng rọc nhẹ đòi hỏi. (d) Khi $m_2 = m_3$, phương trình thứ hai cho $\ddot y = 0$, và phương trình thứ nhất trở thành máy Atwood với $m_1$ đối lại $2m_2$.
 :::
 
 ::: answer exr:lag-point-double
@@ -193,7 +193,7 @@ $$ 2\ddot\theta_1 + \cos\Delta\,\ddot\theta_2 + \sin\Delta\,\dot\theta_2^2 + 2\,
 :::
 
 ::: solution exr:lag-governor
-(a) Quả cầu ở dưới trục quay một đoạn $R\cos\theta_\mathrm{b}$, và một đoạn $R$ khi ở vị trí thấp nhất. Vậy $h = R - R\cos\theta_\mathrm{b} = R - g/\Omega^2$. (b) $\mathrm{d}h/\mathrm{d}\Omega = 2g/\Omega^3$. Ở $1{,}2\,\Omega_\mathrm{c} = \qty{9.70}{rad/s}$ giá trị này là \qty{0.021}{m} trên mỗi $\mathrm{rad/s}$, và ở $2\,\Omega_\mathrm{c} = \qty{16.2}{rad/s}$ nó là \qty{0.0046}{m} trên mỗi $\mathrm{rad/s}$. (c) Ở $1{,}2\,\Omega_\mathrm{c}$, vòng trượt dịch chuyển xa gấp khoảng năm lần với cùng một thay đổi tốc độ, nên van đáp ứng một thay đổi nhỏ hơn. Nhưng ở đó $\omega = \Omega\sin\theta_\mathrm{b} = \qty{6.98}{rad/s}$, so với \qty{15.7}{rad/s} ở $2\,\Omega_\mathrm{c}$. Các quả cầu mất nhiều thời gian hơn để đạt độ cao mới.
+(a) Quả cầu ở dưới trục quay một đoạn $R\cos\theta_\mathrm{b}$, và một đoạn $R$ khi ở vị trí thấp nhất. Vậy $h = R - R\cos\theta_\mathrm{b} = R - g/\Omega^2$. (b) $\mathrm{d}h/\mathrm{d}\Omega = 2g/\Omega^3$. Ở $1{,}2\,\Omega_\mathrm{c} = \qty{9.70}{rad/s}$ giá trị này là \qty{0.021}{m} trên mỗi $\mathrm{rad/s}$, và ở $2\,\Omega_\mathrm{c} = \qty{16.2}{rad/s}$ nó là \qty{0.0046}{m} trên mỗi $\mathrm{rad/s}$. (c) Ở $1{,}2\,\Omega_\mathrm{c}$, ống trượt dịch chuyển xa gấp khoảng năm lần với cùng một thay đổi tốc độ, nên van đáp ứng một thay đổi nhỏ hơn. Nhưng ở đó $\omega = \Omega\sin\theta_\mathrm{b} = \qty{6.98}{rad/s}$, so với \qty{15.7}{rad/s} ở $2\,\Omega_\mathrm{c}$. Các quả cầu mất nhiều thời gian hơn để đạt độ cao mới.
 :::
 
 ::: answer exr:lag-can-dome

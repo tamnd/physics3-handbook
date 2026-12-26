@@ -1,0 +1,71 @@
+# E3, chapter 7, fig:ifr-count. The count of fringes in a Michelson interferometer (eq:ifr-michelson-path,
+# eq:ifr-rings, eq:ifr-count): computed, not simulated. Two equal beams give I = 2 I_1 (1 + cos(4 pi d cos theta /
+# lambda)) with d = d0 + x and d0 = 158 x 316.4 nm = 49 991.2 nm, as the still picture figs/E3/e3-07-count.py. The
+# reader moves M2 by x and sets the wavelength; d0 stays fixed in nm. The counter is N = 2 x / lambda, the move in
+# half wavelengths, and Ic is the irradiance at the centre over its largest value 4 I_1. At the start values,
+# x = 0 and lambda = 632.8 nm, the centre is bright and the rings are those of the still picture (a) at x = 0.
+inputs:
+  - key: x
+    label:
+      en: "Move of the mirror M2, <var>x</var> (nm)"
+      vi: "Độ dịch của gương M2, <var>x</var> (nm)"
+    min: 0
+    max: 2000
+    step: 1
+    start: 0
+  - key: lam
+    label:
+      en: "Wavelength, <var>λ</var> (nm)"
+      vi: "Bước sóng, <var>λ</var> (nm)"
+    min: 400
+    max: 700
+    step: 0.1
+    start: 632.8
+readout:
+  - key: N
+    label:
+      en: "count <var>N</var> = 2<var>x</var>/<var>λ</var> (half wavelengths)"
+      vi: "số vân <var>N</var> = 2<var>x</var>/<var>λ</var> (nửa bước sóng)"
+    unit: ""
+    digits: 2
+  - key: Ic
+    label:
+      en: "irradiance at the centre (largest value 1)"
+      vi: "độ rọi năng lượng ở tâm (giá trị lớn nhất 1)"
+    unit: ""
+    digits: 3
+say:
+  bright:
+    en: "The centre is bright. {N} fringes have passed the centre, so the mirror has moved {N} half wavelengths, or {x} nm."
+    vi: "Tâm sáng. Đã có {N} vân đi qua tâm, nên gương đã dịch {N} nửa bước sóng, tức {x} nm."
+  dark:
+    en: "The centre is dark, halfway between two bright fringes. {N} fringes have passed the centre, so the mirror has moved {N} half wavelengths, or {x} nm."
+    vi: "Tâm tối, nằm giữa hai vân sáng. Đã có {N} vân đi qua tâm, nên gương đã dịch {N} nửa bước sóng, tức {x} nm."
+  between:
+    en: "The irradiance at the centre is {Ic} of its largest value. {N} fringes have passed the centre, so the mirror has moved {N} half wavelengths, or {x} nm."
+    vi: "Độ rọi năng lượng ở tâm bằng {Ic} giá trị lớn nhất. Đã có {N} vân đi qua tâm, nên gương đã dịch {N} nửa bước sóng, tức {x} nm."
+# The values come from the formulas of the text: N = 2 x / lambda (eq:ifr-count) and Ic = (1 + cos(4 pi (d0 + x) /
+# lambda)) / 2, which is cos^2(2 pi x / lambda) for 632.8 nm. The moves 0, lambda/8, lambda/4, 3 lambda/8 and
+# lambda/2 give Ic = 1, 0.5, 0, 0.5 and 1; 1000 nm is 3.16 half wavelengths and 2000 nm is 6.32. For 500 nm the
+# centre is a little below bright at x = 0 (Ic = 0.988), and the move of 1000 nm, four half wavelengths, gives it back.
+checks:
+  - in: {x: 0, lam: 632.8}
+    out: {N: 0, Ic: 1, x: 0, say: "bright"}
+  - in: {x: 79.1}
+    out: {N: 0.25, Ic: 0.5, say: "between"}
+  - in: {x: 158.2}
+    out: {N: 0.5, Ic: 0, say: "dark"}
+  - in: {x: 237.3}
+    out: {N: 0.75, Ic: 0.5, say: "between"}
+  - in: {x: 316.4}
+    out: {N: 1, Ic: 1, say: "bright"}
+  - in: {x: 1000}
+    out: {N: 3.160556257901391, Ic: 0.766436270920654, say: "between"}
+  - in: {x: 2000}
+    out: {N: 6.321112515802782, Ic: 0.28395314584841824, say: "between"}
+  - in: {x: 0, lam: 500}
+    out: {N: 0, Ic: 0.9878209322880722, say: "bright"}
+  - in: {x: 1000, lam: 500}
+    out: {N: 4, Ic: 0.9878209322880722, say: "bright"}
+  - in: {x: 300, lam: 450}
+    out: {N: 1.3333333333333333, Ic: 0.002666562423558172, say: "dark"}

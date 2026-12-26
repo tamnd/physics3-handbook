@@ -1,8 +1,9 @@
-// The tests of F5 Chapter 1, section 4: the exact fall, a tolerance from the error of the method, a table of
-// cases and the convergence test.
+// The tests of F5 Chapter 1, sections 4 and 5: the exact fall, a tolerance from the error of the method, a table
+// of cases, the convergence test, a regression test and a benchmark.
 package fall
 
 import (
+	"fmt"
 	"math"
 	"testing"
 )
@@ -127,9 +128,35 @@ func TestBound(t *testing.T) {
 		for dt := 0.2; dt > 1e-4; dt *= 0.37 {
 			e := Land(h, gn, dt) - T
 			if e < dt/2-1e-12 || e > dt/2+dt*dt/(8*T)+1e-12 {
-				t.Errorf("h = %g m, dt = %g s: error %g s outside [%g, %g]",
+				t.Errorf("h = %g m, dt = %g s: error %.6f s outside [%.6f, %.6f]",
 					h, dt, e, dt/2, dt/2+dt*dt/(8*T))
 			}
 		}
 	}
 }
+
+// region regression
+// TestLateLanding keeps the case that exposed the swapped update order
+// of version C, so that the fault cannot come back unnoticed.
+func TestLateLanding(t *testing.T) {
+	h, dt := 0.8, 0.2 // m, s
+	if e := Land(h, gn, dt) - FallTime(h, gn); e < dt/2 {
+		t.Errorf("Land(%g, gn, %g) lands %.6f s after T, want at least %g s",
+			h, dt, e, dt/2)
+	}
+}
+
+// endregion
+
+// region bench
+func BenchmarkLand(b *testing.B) {
+	for _, dt := range []float64{0.1, 0.01, 0.001, 0.0001} {
+		b.Run(fmt.Sprint(dt), func(b *testing.B) {
+			for b.Loop() {
+				Land(20, gn, dt)
+			}
+		})
+	}
+}
+
+// endregion

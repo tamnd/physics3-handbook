@@ -14,7 +14,7 @@ Chương 1 đã tìm phương trình chuyển động của hạt cườm bằng
 
 Vòng có bán kính $R$ và quay quanh đường kính thẳng đứng của nó với tốc độ góc không đổi $\Omega$, nhờ một động cơ. Hạt cườm ở góc $\theta$ tính từ điểm thấp nhất, và vị trí của nó @eq:cns-turning-hoop là
 $$ \mathbf{r} = R\,(\sin\theta\cos\Omega t,\ \sin\theta\sin\Omega t,\ -\cos\theta) . $$
-Liên kết chuyển động, vì vị trí phụ thuộc cả $t$ lẫn $\theta$. Bước dẫn tới @eq:lag-lagrange-k đã cho phép điều này, nên công thức vẫn đúng nguyên như vậy.
+Liên kết chuyển động, vì vị trí phụ thuộc cả $t$ lẫn $\theta$. Bước dẫn tới @eq:lag-lagrange-k đã cho phép điều này, nên quy trình vẫn đúng nguyên như vậy.
 
 Vận tốc có hai phần vuông góc nhau: $R\dot\theta$ dọc theo dây, và $R\Omega\sin\theta$ vuông góc với mặt phẳng vòng, do chuyển động quay. Hạt cườm cách trục một khoảng $\rho = R\sin\theta$. Vậy
 $$

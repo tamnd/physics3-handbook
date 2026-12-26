@@ -1,7 +1,7 @@
 ---
 title: Động lượng và năng lượng ở tốc độ cao
 source: content/Q1-modern-physics/02-light-and-fast-particles/03-fst-momentum-energy.md
-source_hash: "4bd9827e"
+source_hash: "1f1c5f2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục trước để lại một câu đố. Lực tác dụng lên các electro
 
 ## Hệ số Lorentz
 
-Mọi công thức của thuyết tương đối trong chương này đều chứa cùng một hàm của tốc độ, nên ta làm quen với nó trước. **Hệ số Lorentz** của vật có tốc độ $v$ là
+Mọi công thức của thuyết tương đối trong chương này đều chứa cùng một hàm của tốc độ, nên ta làm quen với nó trước. Hệ số Lorentz của vật có tốc độ $v$ là
 
 $$
 \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}.
