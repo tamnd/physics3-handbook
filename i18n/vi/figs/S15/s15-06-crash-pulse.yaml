@@ -1,0 +1,12 @@
+# The labels of figs/S15/s15-06-crash-pulse.py in Vietnamese.
+'(a)~acceleration': '(a)~gia tốc'
+'(b)~velocity': '(b)~vận tốc'
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$a\;(\mathrm{m/s^2})$': '$a\;(\mathrm{m/s^2})$'
+'$v\;(\mathrm{m/s})$': '$v\;(\mathrm{m/s})$'
+'$\Delta v$': '$\Delta v$'
+'$v = 0$': '$v = 0$'
+'peak': 'đỉnh'
+'mean': 'trung bình'
+'bounces back': 'nảy lại'
+'Two graphs, one above the other, with the same time axis from 0 to 0.2 seconds. (a) The acceleration a in metres per second squared, from minus 500 to 100. The curve starts at zero, falls with wiggles to a lowest point near minus 390 at about 0.066 seconds, marked peak, and comes back near zero by 0.1 seconds, where it stays. A narrow grey band follows the curve. The area between the curve and zero is shaded and marked delta v. A dashed rectangle from 0 to 0.1 seconds reaches down to about minus 183. (b) The velocity v in metres per second, from minus 7.5 to 20. The curve starts at a dot near 16 metres per second, falls to zero at about 0.074 seconds, marked v = 0, and ends a little below zero, at about minus 2.5, marked bounces back.': 'Hai đồ thị, đồ thị này nằm trên đồ thị kia, có chung trục thời gian từ 0 đến 0,2 giây. (a) Gia tốc a tính bằng mét trên giây bình phương, từ âm 500 đến 100. Đường cong bắt đầu từ không, đi xuống với nhiều chỗ gợn đến điểm thấp nhất gần âm 390 ở khoảng 0,066 giây, ghi là đỉnh, rồi trở về gần không lúc 0,1 giây và ở đó. Một dải xám hẹp đi theo đường cong. Phần diện tích giữa đường cong và trục không được tô đậm và ghi delta v. Một hình chữ nhật nét đứt từ 0 đến 0,1 giây kéo xuống đến khoảng âm 183. (b) Vận tốc v tính bằng mét trên giây, từ âm 7,5 đến 20. Đường cong bắt đầu tại một chấm gần 16 mét trên giây, giảm về không ở khoảng 0,074 giây, ghi v = 0, và kết thúc hơi thấp hơn không, ở khoảng âm 2,5, ghi nảy lại.'

@@ -1,0 +1,95 @@
+# S15, chapter 6, fig:imp-pulse (03-imp-crashes.md, ex:imp-person). The person of 70 kg in the Camry of NHTSA test
+# 10146, forward positive, stops from 57.09 km/h = 15.858 m/s, so Delta p = -1110.08 kg m/s. The net force is the
+# pulse of the still, F = 2 F_avg sin^2(pi t / Delta t), with F_avg = Delta p / Delta t and a peak of 2 F_avg. The
+# slider sets Delta t, from the 10 ms of the stop with no belt (F_avg = -111.0 kN, 162 times the weight) to 120 ms,
+# the end of the axis of the still; the belt of the example gives 100 ms (-11.1 kN, 16 times the weight). The area,
+# found by adding 200 strips of the pulse, stays -1110 N s.
+inputs:
+  - key: dt
+    label:
+      en: "Time of the stop, Δ<var>t</var> (ms)"
+      vi: "Thời gian dừng lại, Δ<var>t</var> (ms)"
+    min: 10
+    max: 120
+    step: 1
+    start: 10
+readout:
+  - key: dt
+    label:
+      en: "Time of the stop, Δ<var>t</var>"
+      vi: "Thời gian dừng lại, Δ<var>t</var>"
+    unit: "ms"
+    digits: 0
+  - key: v0
+    label:
+      en: "Speed before the crash, <var>v</var><sub>initial</sub> = 57.09 km/h"
+      vi: "Tốc độ trước va chạm, <var>v</var><sub>initial</sub> = 57,09 km/h"
+    unit: "m/s"
+    digits: 2
+  - key: dp
+    label:
+      en: "Change of momentum, Δ<var>p</var> = 0 − <var>m</var><var>v</var><sub>initial</sub>"
+      vi: "Độ biến thiên động lượng, Δ<var>p</var> = 0 − <var>m</var><var>v</var><sub>initial</sub>"
+    unit: "kg m/s"
+    digits: 0
+  - key: J
+    label:
+      en: "Area of the pulse, the impulse <var>J</var>"
+      vi: "Diện tích của xung, tức xung lượng <var>J</var>"
+    unit: "N s"
+    digits: 0
+  - key: Fa
+    label:
+      en: "Mean net force, <var>F</var><sub>avg</sub> = Δ<var>p</var> / Δ<var>t</var>"
+      vi: "Hợp lực trung bình, <var>F</var><sub>avg</sub> = Δ<var>p</var> / Δ<var>t</var>"
+    unit: "kN"
+    digits: 1
+  - key: Fp
+    label:
+      en: "Peak net force, 2<var>F</var><sub>avg</sub>"
+      vi: "Hợp lực ở đỉnh xung, 2<var>F</var><sub>avg</sub>"
+    unit: "kN"
+    digits: 1
+  - key: w
+    label:
+      en: "Size of the mean force in weights, |<var>F</var><sub>avg</sub>| / (<var>m</var><var>g</var>)"
+      vi: "Độ lớn của lực trung bình so với trọng lượng, |<var>F</var><sub>avg</sub>| / (<var>m</var><var>g</var>)"
+    digits: 0
+# The say tells the stop with no belt (10 ms), the stop with the belt (100 ms), a time between them and a time longer
+# than the belt apart. Each case states the rule with its condition: the person goes from the crash speed to rest in
+# every case, and the impulse of the net force equals this change of momentum, so the area stays and a longer time
+# needs a smaller mean force.
+say:
+  nobelt:
+    en: "This is the stop with no belt, against the wheel in {dt} ms. The person goes from the crash speed to rest, and the impulse of the net force equals this change of momentum. So the shaded area is {J} N s, and the mean net force is {Fa} kN, {w} times the weight. A crumple zone, a belt or an airbag makes Δt longer, so the same area needs a smaller force."
+    vi: "Đây là lần dừng lại khi không có dây, người đập vào vô lăng trong {dt} ms. Tốc độ của người giảm từ tốc độ va chạm về không, và xung lượng của hợp lực bằng độ biến thiên động lượng này. Vì vậy diện tích tô màu là {J} N s, và hợp lực trung bình là {Fa} kN, gấp {w} lần trọng lượng. Vùng biến dạng, dây an toàn hay túi khí làm Δt dài hơn, nên cùng diện tích đó cần lực nhỏ hơn."
+  mid:
+    en: "The stop now lasts {dt} ms, longer than with no belt but shorter than with the belt. The person still goes from the crash speed to rest, and the impulse of the net force equals this change of momentum. So the area stays {J} N s, while the mean net force is now {Fa} kN and the peak {Fp} kN. That is {w} times the weight: the same change of momentum over a longer time needs a smaller mean force."
+    vi: "Lần dừng lại này kéo dài {dt} ms, lâu hơn khi không có dây nhưng ngắn hơn khi có dây. Tốc độ của người vẫn giảm từ tốc độ va chạm về không. Xung lượng của hợp lực bằng độ biến thiên động lượng này. Vì vậy diện tích vẫn là {J} N s, còn hợp lực trung bình bây giờ là {Fa} kN, giá trị đỉnh là {Fp} kN. Lực trung bình gấp {w} lần trọng lượng: cùng độ biến thiên động lượng trong thời gian dài hơn cần lực trung bình nhỏ hơn."
+  belt:
+    en: "This is the stop held by the belt, in {dt} ms, while the front of the car crumples. The person still goes from the crash speed to rest, and the impulse of the net force equals this change of momentum. So the area stays {J} N s, while the mean net force is only {Fa} kN and the peak {Fp} kN. That is {w} times the weight: the same change of momentum over a longer time needs a smaller mean force."
+    vi: "Đây là lần dừng lại nhờ dây an toàn, trong {dt} ms, khi đầu xe bị biến dạng. Tốc độ của người vẫn giảm từ tốc độ va chạm về không. Xung lượng của hợp lực bằng độ biến thiên động lượng này. Vì vậy diện tích vẫn là {J} N s, còn hợp lực trung bình chỉ là {Fa} kN và giá trị đỉnh là {Fp} kN. Lực trung bình gấp {w} lần trọng lượng: cùng độ biến thiên động lượng trong thời gian dài hơn cần lực trung bình nhỏ hơn."
+  long:
+    en: "The stop now lasts {dt} ms, longer than with the belt, as when an airbag adds time. The person still goes from the crash speed to rest, and the impulse of the net force equals this change of momentum. So the area stays {J} N s, while the mean net force is now {Fa} kN and the peak {Fp} kN. That is {w} times the weight: the same change of momentum over a longer time needs a smaller mean force."
+    vi: "Lần dừng lại này kéo dài {dt} ms, lâu hơn khi chỉ có dây, như khi túi khí kéo dài thêm thời gian. Tốc độ của người vẫn giảm từ tốc độ va chạm về không. Xung lượng của hợp lực bằng độ biến thiên động lượng này. Vì vậy diện tích vẫn là {J} N s, còn hợp lực trung bình bây giờ là {Fa} kN, giá trị đỉnh là {Fp} kN. Lực trung bình gấp {w} lần trọng lượng: cùng độ biến thiên động lượng trong thời gian dài hơn cần lực trung bình nhỏ hơn."
+# The values, from python3 with the same steps as the model (mb11 pls_vals.py), from the unrounded inputs.
+checks:
+  # the start: ex:imp-person with no belt, 0.010 s: -111 kN, 162 times the weight, the area -1110 N s
+  - in: {}
+    out: {dt: 10, v0: 15.858333333333334, dp: -1110.0833333333335, Fa: -111.00833333333335, Fp: -222.0166666666667, J: -1110.0833333333335, w: 161.65477404009516, say: nobelt}
+  # the other end of the slider, 120 ms
+  - in: {dt: 120}
+    out: {Fa: -9.250694444444445, Fp: -18.50138888888889, J: -1110.0833333333333, w: 13.471231170007929, say: long}
+  # the belt of ex:imp-person, 0.10 s: -11.1 kN, 16 times the weight
+  - in: {dt: 100}
+    out: {Fa: -11.100833333333334, Fp: -22.201666666666668, J: -1110.0833333333335, w: 16.165477404009515, say: belt}
+  # the switches of the says, next to 10 ms and 100 ms
+  - in: {dt: 11}
+    out: {Fa: -100.91666666666669, Fp: -201.83333333333337, J: -1110.0833333333335, w: 146.9588854909956, say: mid}
+  - in: {dt: 99}
+    out: {Fa: -11.212962962962964, Fp: -22.425925925925927, J: -1110.083333333333, w: 16.328765054555063, say: mid}
+  - in: {dt: 101}
+    out: {Fa: -10.990924092409243, Fp: -21.981848184818485, J: -1110.0833333333333, w: 16.005423172286648, say: long}
+  # 50 ms, half the time of the belt: twice its mean force, -22.2 kN
+  - in: {dt: 50}
+    out: {Fa: -22.201666666666668, Fp: -44.403333333333336, J: -1110.0833333333335, w: 32.33095480801903, say: mid}
