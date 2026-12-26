@@ -59,5 +59,5 @@ def lab_counts(a, b):
     g.curve((list(R["h_m"]), list(R["without_dilation"])), color="ink", width=style.CURVE, dash="dashed")
     g.errorbars([100.0], [S["simulated_ratio"]], yerr=[S["simulated_ratio_error"]], color="ink", r=2.2)
     b.text(g(300, 0.96), "dilation", pos="below", gap=6)
-    b.text(g(260, 0.56), "no dilation", pos="right", gap=4)
+    b.text(g(40, 0.6), "no dilation", pos="right", gap=4)
     b.caption = "the ratio"

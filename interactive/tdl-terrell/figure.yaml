@@ -1,0 +1,52 @@
+# R1, chapter 3, fig:tdl-terrell. A cube of side L0 passes a camera far below it, as figs/R1/r1-03-terrell.py and
+# eq:tdl-terrell-widths. Its near face looks L0/gamma wide and its rear face beta L0 wide, the faces of a cube at rest
+# turned by asin(beta) (eq:tdl-terrell). The reader sets beta. The start value 0.8 is the still picture: 0.6 L0,
+# 0.8 L0 and 53.1 degrees.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the cube, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của khối, <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.95
+    step: 0.01
+    start: 0.8
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: near
+    label:
+      en: "Width of the near face, in units of <var>L</var><sub>0</sub>"
+      vi: "Bề rộng mặt trước, theo đơn vị <var>L</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: rear
+    label:
+      en: "Width of the rear face, in units of <var>L</var><sub>0</sub>"
+      vi: "Bề rộng mặt sau, theo đơn vị <var>L</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: alpha
+    label:
+      en: "Angle by which the cube looks turned, <var>α</var>"
+      vi: "Góc mà khối trông như bị xoay, <var>α</var>"
+    unit: "°"
+    digits: 1
+say:
+  turned:
+    en: "The near face looks {near} L0 wide and the rear face {rear} L0 wide. The photograph shows a cube at rest turned by {alpha}°."
+    vi: "Mặt trước trông rộng {near} L0, còn mặt sau rộng {rear} L0. Bức ảnh cho thấy một khối đứng yên bị xoay đi {alpha}°."
+checks:
+  # fig:tdl-terrell: beta = 0.8, gamma = 5/3, the faces 0.6 L0 and 0.8 L0, alpha = asin(0.8) = 53.13 deg
+  - in: {}
+    out: {gamma: 1.6666666666666667, near: 0.6, rear: 0.8, alpha: 53.13010235415598, say: turned}
+  # the low end of the slider: a cube at rest shows its near face only
+  - in: {beta: 0}
+    out: {gamma: 1, near: 1, rear: 0, alpha: 0, say: turned}
+  # the high end of the slider: beta = 0.95
+  - in: {beta: 0.95}
+    out: {gamma: 3.202563076101742, near: 0.31224989991991997, rear: 0.95, alpha: 71.80512766123351, say: turned}

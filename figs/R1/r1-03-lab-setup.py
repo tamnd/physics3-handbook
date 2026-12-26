@@ -52,9 +52,9 @@ def lab_setup(a, b):
     unit(b, 0.45, 1.8)
     b.text((0.45, 1.96), "roof", pos="above", gap=2)
     unit(b, 2.3, 0.0)
-    b.text((2.3, 0.16), "foot", pos="above", gap=2)
+    b.text((2.15, 0.08), "foot", pos="left", gap=3)
     ph.dimension(b, (-0.3, 0.0), (-0.3, 1.8), r"100\;\mathrm{m}", offset=-0.0001, ext=False)
-    for x0, x1 in ((0.75, 0.5), (2.65, 2.35), (1.85, 1.65)):
+    for x0, x1 in ((1.05, 0.72), (2.75, 2.45), (1.85, 1.65)):
         b.arrow((x0, 2.25), (x1, 2.25 - 0.45), color="accent", width=style.VECTOR)
-    b.arrow((2.6, 0.95), (2.4, 0.3), color="accent", width=style.VECTOR)
+    b.arrow((2.55, 0.95), (2.36, 0.22), color="accent", width=style.VECTOR)
     b.caption = "the two places"

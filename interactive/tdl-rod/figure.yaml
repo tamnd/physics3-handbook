@@ -1,0 +1,52 @@
+# R1, chapter 3, fig:tdl-rod. A rod of length L0 at rest on the platform and a clock that passes it at beta c, as
+# figs/R1/r1-03-rod.py and der:tdl-contraction. On the platform the trip takes L0/v and the clock advances
+# L0/(gamma v); for the clock the rod is L0/gamma long. Times are in units of L0/c. The reader sets beta. The start
+# value 0.6 is the still picture: gamma = 1.25, a rod of 0.8 L0, a trip of 1.67 L0/c and a reading of 1.33 L0/c.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the clock, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của đồng hồ, <var>v</var>/<var>c</var>"
+    min: 0.1
+    max: 0.99
+    step: 0.01
+    start: 0.6
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: len
+    label:
+      en: "Length of the rod for the clock, in units of <var>L</var><sub>0</sub>"
+      vi: "Chiều dài của thanh đối với đồng hồ, theo đơn vị <var>L</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: trip
+    label:
+      en: "Time of the trip on the platform, in units of <var>L</var><sub>0</sub>/<var>c</var>"
+      vi: "Thời gian chuyến đi theo sân ga, theo đơn vị <var>L</var><sub>0</sub>/<var>c</var>"
+    unit: ""
+    digits: 2
+  - key: clock
+    label:
+      en: "Advance of the moving clock, in units of <var>L</var><sub>0</sub>/<var>c</var>"
+      vi: "Số chỉ tăng thêm của đồng hồ chuyển động, theo đơn vị <var>L</var><sub>0</sub>/<var>c</var>"
+    unit: ""
+    digits: 2
+say:
+  rod:
+    en: "On the platform the trip takes {trip} L0/c, and the moving clock advances {clock} L0/c. For the clock the rod is {len} L0 long, and its ends pass {clock} L0/c apart."
+    vi: "Theo sân ga, chuyến đi kéo dài {trip} L0/c và đồng hồ chuyển động chỉ tăng thêm {clock} L0/c. Đối với đồng hồ, thanh dài {len} L0 và hai đầu thanh đi qua nó cách nhau {clock} L0/c."
+checks:
+  # fig:tdl-rod: beta = 0.6, gamma = 1.25, the rod 0.8 L0, the trip 1/0.6 and the clock 1/0.75
+  - in: {}
+    out: {gamma: 1.25, len: 0.8, trip: 1.6666666666666667, clock: 1.3333333333333333, say: rod}
+  # the low end of the slider: beta = 0.1
+  - in: {beta: 0.1}
+    out: {gamma: 1.0050378152592121, len: 0.99498743710662, trip: 10, clock: 9.9498743710662, say: rod}
+  # the high end of the slider: beta = 0.99
+  - in: {beta: 0.99}
+    out: {gamma: 7.088812050083354, len: 0.14106735979665894, trip: 1.0101010101010102, clock: 0.14249228262288783, say: rod}
