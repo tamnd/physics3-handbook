@@ -1,0 +1,59 @@
+# M3, chapter 1, fig:cns-two-paths. A coin of radius 11.6 mm rolls without slipping from A to B, 0.30 m apart. The
+# reader sets the radius of a loop on the way and the number of times the coin runs round it; the figure gives the
+# length of the path, the number of turns of the coin, L/(2 pi 0.0116 m), and where the mark on its rim ends. The
+# heading at B is the same for every loop. At the start values, one loop of 5.0 cm, it is path 2 of the still
+# picture, figs/M3/m3-01-two-paths.py: 8.43 turns against 4.12 on the straight path.
+inputs:
+  - key: r
+    label:
+      en: "Radius of the loop, <var>r</var> (cm)"
+      vi: "Bán kính vòng, <var>r</var> (cm)"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 5
+  - key: n
+    label:
+      en: "Number of loops, <var>N</var>"
+      vi: "Số vòng, <var>N</var>"
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: L
+    label:
+      en: "length of the path"
+      vi: "độ dài đường đi"
+    unit: "m"
+    digits: 3
+  - key: turns
+    label:
+      en: "turns of the coin"
+      vi: "số vòng quay của đồng xu"
+    digits: 2
+  - key: mark
+    label:
+      en: "mark from the top"
+      vi: "vạch tính từ đỉnh"
+    unit: "°"
+    digits: 0
+say:
+  straight:
+    en: "The coin rolls straight from A to B. It turns {turns} times, and the mark on its rim ends {mark}° round from the top."
+    vi: "Đồng xu lăn thẳng từ A đến B. Nó quay {turns} vòng, và vạch trên vành dừng ở {mark}° tính từ đỉnh."
+  loop:
+    en: "The coin ends at B with the same heading as on the straight path. It rolls {L} m and turns {turns} times, so the mark on its rim ends {mark}° round from the top instead of {mark1}°."
+    vi: "Đồng xu đến B với cùng hướng như trên đường thẳng. Nó lăn {L} m và quay {turns} vòng, nên vạch trên vành dừng ở {mark}° tính từ đỉnh thay vì {mark1}°."
+# The straight path: 0.30/(2 pi 0.0116) = 4.116 turns, the mark at 41.8 degrees. One loop of 5.0 cm: 8.426 turns.
+checks:
+  - in: {r: 5, n: 1}
+    out: {L: 0.6141592653589794, turns: 8.426420942031777, mark: 153.5115391314398, mark1: 42, say: loop}
+  - in: {r: 0, n: 1}
+    out: {L: 0.3, turns: 4.11607611444557, mark: 41.78740120040519, say: straight}
+  - in: {r: 10, n: 3}
+    out: {L: 2.1849555921538757, turns: 29.978145079962815, mark: 352.13222878661327, say: loop}
+  - in: {r: 10, n: 0}
+    out: {L: 0.3, turns: 4.11607611444557, say: straight}
+  - in: {r: 0, n: 0}
+    out: {say: straight}

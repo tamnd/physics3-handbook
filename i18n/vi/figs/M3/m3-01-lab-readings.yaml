@@ -1,0 +1,5 @@
+# The labels of figs/M3/m3-01-lab-readings.py in Vietnamese.
+'up': 'lên'
+'down': 'xuống'
+'mean': 'trung bình'
+'A graph of the reading of the scale in kilograms, from 0 to 1.8, against the number of strands, from 0 to 5. A curve m over n falls from 1.55 at one strand to 0.39 at four. At 1, 2 and 4 strands there are three points each: a filled point up, above the curve, a hollow point down, below it, and a black point, the mean, on the curve. The gap between up and down shrinks from 0.16 at one strand to 0.10 at four.': 'Đồ thị số chỉ của cân tính bằng kilôgam, từ 0 đến 1,8, theo số nhánh dây, từ 0 đến 5. Một đường cong m chia n giảm từ 1,55 ở một nhánh xuống 0,39 ở bốn nhánh. Ở 1, 2 và 4 nhánh, mỗi chỗ có ba điểm: một điểm tô đặc lên, ở trên đường cong, một điểm rỗng xuống, ở dưới đường cong, và một điểm đen, giá trị trung bình, nằm trên đường cong. Khoảng cách giữa lên và xuống giảm từ 0,16 ở một nhánh xuống 0,10 ở bốn nhánh.'
