@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q2-quantum-mechanics/01-the-wave-function/11-wfn-misconceptions.md
-source_hash: "d6767248"
+source_hash: "cf137c6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,15 +17,15 @@ Tính tổng cộng thì có nhiều hạt hơn. Nhưng ở những chỗ tối,
 :::
 
 ::: misconception mis:wfn-charge-cloud ($\Psi$ là một đám mây điện tích đập vào màn)
-Một đám mây sẽ đập vào cả màn cùng lúc, và mỗi phần của màn nhận một phần nhỏ của điện tích. Máy dò lại thấy khác: mỗi electron cho một chấm, với toàn bộ điện tích, ở một chỗ (@fig:wfn-dots). Đám mây cho biết các chấm của nhiều electron phân bố ra sao. Các nhà hoá học vẽ những đám mây như thế cho nguyên tử, và họ làm đúng, miễn là bạn hiểu chúng là mật độ xác suất.
+Một đám mây sẽ đập vào cả màn cùng lúc, và mỗi phần của màn nhận một phần nhỏ của điện tích. Máy dò lại thấy khác: mỗi electron cho một chấm, với toàn bộ điện tích, ở một chỗ (@fig:wfn-dots). Đám mây cho biết các chấm của nhiều electron phân bố ra sao. Các nhà hoá học vẽ những đám mây như thế cho nguyên tử, và họ làm đúng, miễn là bạn hiểu chúng là mật độ xác suất (@sec:wfn-density).
 :::
 
 ::: misconception mis:wfn-probability-value ($|\Psi|^2$ là xác suất để hạt ở vị trí $x$)
-Xác suất để hạt ở đúng một điểm thì bằng không. $|\Psi|^2$ là xác suất trên mỗi đơn vị độ dài, và nó trở thành xác suất khi bạn nhân nó với một độ dài (@eq:wfn-density). Giá trị bằng số của nó phụ thuộc vào đơn vị. Mật độ $\qty{10}{nm^-1}$ cũng chính là $\qty{1e10}{m^-1}$, và cả hai đều không phải là một xác suất lớn hơn 1.
+Xác suất để hạt ở đúng một điểm thì bằng không. $|\Psi|^2$ là xác suất trên mỗi đơn vị độ dài, và nó trở thành xác suất khi bạn nhân nó với một độ dài (@eq:wfn-density trong @sec:wfn-density). Giá trị bằng số của nó phụ thuộc vào đơn vị. Mật độ $\qty{10}{nm^-1}$ cũng chính là $\qty{1e10}{m^-1}$, và cả hai đều không phải là một xác suất lớn hơn 1.
 :::
 
 ::: misconception mis:wfn-mean-place (Electron thường được tìm thấy nhất ở $\langle x \rangle$)
-Chỗ có xác suất lớn nhất là chỗ mật độ lớn nhất. Còn trung bình là chỗ mật độ giữ được thăng bằng. Phía sau hai khe, trung bình nằm ở phần vách giữa chúng, nơi không bao giờ tìm thấy electron nào (@fig:wfn-two-humps). Bó sóng tách đôi ở ngọn đồi có trung bình nằm gần ngọn đồi, còn hai nửa của nó đều ở xa (@fig:wfn-hill).
+Chỗ có xác suất lớn nhất là chỗ mật độ lớn nhất. Còn trung bình là chỗ mật độ giữ được thăng bằng. Phía sau hai khe, trung bình nằm ở phần vách giữa chúng, nơi không bao giờ tìm thấy electron nào (@fig:wfn-two-humps, @sec:wfn-expectation). Bó sóng tách đôi ở ngọn đồi có trung bình nằm gần ngọn đồi, còn hai nửa của nó đều ở xa (@fig:wfn-hill).
 :::
 
 ::: misconception mis:wfn-mean-in-time ($\langle x \rangle$ là trung bình theo thời gian của một electron)
@@ -33,5 +33,5 @@ Hãy đo một electron hai lần, lần thứ hai ngay sau lần thứ nhất: 
 :::
 
 ::: misconception mis:wfn-phase-useless (Chỉ có $|\Psi|^2$ là đáng kể, nên pha không có tác dụng gì)
-Một pha chung cho cả sóng thì không có tác dụng gì. Một pha thay đổi từ chỗ này sang chỗ khác thì có tác dụng lớn. Nó làm dịch các vân trên màn (@fig:wfn-phase-shift), và nó mang dòng xác suất cùng động lượng (@eq:wfn-current-phase). Hai sóng có thể có cùng mật độ vào lúc này mà chạy ngược chiều nhau. Chỉ một lát sau, mật độ của chúng đã khác nhau.
+Một pha chung cho cả sóng thì không có tác dụng gì. Một pha thay đổi từ chỗ này sang chỗ khác thì có tác dụng lớn. Nó làm dịch các vân trên màn (@fig:wfn-phase-shift), và nó mang dòng xác suất cùng động lượng (@sec:wfn-current và @sec:wfn-momentum). Hai sóng có thể có cùng mật độ vào lúc này mà chạy ngược chiều nhau. Chỉ một lát sau, mật độ của chúng đã khác nhau.
 :::

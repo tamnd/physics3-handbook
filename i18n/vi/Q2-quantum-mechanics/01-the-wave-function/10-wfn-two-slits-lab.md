@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đóng khe này, rồi khe kia"
 source: content/Q2-quantum-mechanics/01-the-wave-function/10-wfn-two-slits-lab.md
-source_hash: "8d27b76e"
+source_hash: "f5dad171"
 translator: agent
 reviewed_by: ""
 ---

@@ -80,5 +80,5 @@ What did you test? The laser sends about $10^{15}$ photons a second, so this is 
 ::: check chk:wfn-lab
 1. You draw a second pair with a piece of paper between the blades, so the slits are twice as far apart. What happens to the stripes, and what to the wide patch?
 2. You close slit 2 by pushing the slide, and the cross becomes bright. A friend says: "The slide moved, so the whole pattern moved too." Which mark on the paper shows that this is not so?
-3. The two slits are not equally wide. Why is the cross then not fully dark, even for a very small sensor?
+3. The two slits are not equally wide. Why is the cross then not fully dark, even for a tiny sensor?
 :::

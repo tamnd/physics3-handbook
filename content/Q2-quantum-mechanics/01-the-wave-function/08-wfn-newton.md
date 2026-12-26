@@ -40,7 +40,7 @@ That neutrons fall like stones is a measured fact. In 1965 a group at Oak Ridge 
 
 ## Where Newton fails
 
-Now let the force change a lot within the width of the packet. @fig:wfn-hill shows an electron of $\qty{1.0}{eV}$ that meets a thin hill of potential energy, $\qty{1.2}{eV}$ high. A ball with this energy would always turn back. The packet splits. Half of it goes on, and half of it comes back.
+Now let the force change strongly within the width of the packet. @fig:wfn-hill shows an electron of $\qty{1.0}{eV}$ that meets a thin hill of potential energy, $\qty{1.2}{eV}$ high. A ball with this energy would always turn back. The packet splits. Half of it goes on, and half of it comes back.
 
 ::: figure fig:wfn-hill {fig=q2-01-hill width=1}
 A packet of $\qty{1.0}{eV}$ that meets a thin hill of $\qty{1.2}{eV}$, computed from the Schrödinger equation. (a) The density before and $\qty{30}{fs}$ after the start, with the hill in grey. (b) The mean position against time (solid), and the path of a ball with the same energy (dashed).

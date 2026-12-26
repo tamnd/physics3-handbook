@@ -2510,6 +2510,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the probability to find the particle between two marks'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'a power'
@@ -2965,6 +2968,9 @@ symbols:
     meaning: the pressure difference across a pump
     volume: B1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of the momentum'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure difference across the curved surface'
@@ -4719,6 +4725,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of the position'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: displacement, x_\text{final} - x_\text{initial}
@@ -5246,6 +5255,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the phase of the wave at one place'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the right ascension of a galaxy'
@@ -5497,6 +5509,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the momentum-space wave function'
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'a relation between groups'
@@ -6227,6 +6242,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the amplitude of the wave that comes back'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the bulk modulus'
@@ -9425,4 +9443,14 @@ symbols:
     macro: '\langle x \rangle'
     meaning: 'the expectation value of the position'
     concept: expectation-value
+    volume: Q2
+  - latex: 'U(x)'
+    macro: 'U(x)'
+    meaning: 'the potential energy of a particle at the place x'
+    concept: potential-energy
+    volume: Q2
+  - latex: 'j(x,t)'
+    macro: 'j(x,t)'
+    meaning: 'the probability current'
+    concept: probability-current
     volume: Q2

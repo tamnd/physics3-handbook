@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/01-the-wave-function/solutions.md
-source_hash: "45b7f8d6"
+source_hash: "f2cd560e"
 translator: agent
 reviewed_by: ""
 ---
@@ -343,7 +343,7 @@ Với (a), hãy tính $\partial\rho/\partial t$ và $\partial j/\partial x$ rồ
 :::
 
 ::: solution exr:wfn-screen-momentum
-(a) Vân sáng ở góc $\qty{0.1841}{mrad}$, nên $p_x = p\,\theta = \qty{1.323e-23}{kg m/s} \times \num{1.841e-4} = \qty{2.44e-27}{kg m/s}$. Chỗ tối đầu tiên ở góc bằng một nửa và có động lượng bằng một nửa.
+(a) Vân sáng ở góc $\qty{0.1841}{mrad}$, nên $p_x = p\,\theta = \qty{1.323e-23}{kg m/s} \times 1{,}841 \times 10^{-4} = \qty{2.44e-27}{kg m/s}$. Chỗ tối đầu tiên ở góc bằng một nửa và có động lượng bằng một nửa.
 
 (b) Các vân sáng ở $\theta = n\lambda/d$, và $\lambda = h/p$. Vậy $p_x = p\,\theta = nh/d$. Động lượng của chùm biến mất khỏi công thức. Electron nhanh hơn vẫn nhận từ hai khe đúng những động lượng ngang ấy. Các góc nhỏ hơn chỉ vì động lượng hướng về phía trước lớn hơn.
 

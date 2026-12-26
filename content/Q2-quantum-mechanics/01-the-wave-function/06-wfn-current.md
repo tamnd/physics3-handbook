@@ -51,7 +51,7 @@ The formula for $j$ becomes a picture when you write the wave as an arrow at eac
 $$ \Psi^*\frac{\partial \Psi}{\partial x} = |\Psi|\frac{\partial |\Psi|}{\partial x} + i|\Psi|^2\frac{\partial \alpha}{\partial x} . $$
 The first part is real and drops out. So
 $$ j = |\Psi|^2 \times \frac{\hbar}{m}\frac{\partial \alpha}{\partial x} . $$ {#eq:wfn-current-phase}
-This is a density times a velocity, as for cars. The velocity is large where the arrow turns fast from one place to the next.
+This is a density times a velocity, as for cars. The velocity is large where the arrow turns fast from one place to the next. @fig:wfn-packet shows such a wave.
 
 ::: figure fig:wfn-packet {fig=q2-01-packet width=0.8}
 A packet that moves to the right. (a) The real part of $\Psi$ (solid) and the imaginary part (dashed). The imaginary part runs a quarter of a wave ahead, and this order of the two tells the direction. (b) The density (thin) and the current (thick, with the scale chosen so that the two can be compared). Here they have almost the same shape.

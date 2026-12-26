@@ -1,7 +1,7 @@
 ---
 title: Xác suất chảy đi đâu
 source: content/Q2-quantum-mechanics/01-the-wave-function/06-wfn-current.md
-source_hash: "15e40a94"
+source_hash: "58ac807b"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Công thức của $j$ trở thành một hình ảnh khi bạn viết sóng th�
 $$ \Psi^*\frac{\partial \Psi}{\partial x} = |\Psi|\frac{\partial |\Psi|}{\partial x} + i|\Psi|^2\frac{\partial \alpha}{\partial x} . $$
 Phần thứ nhất là số thực và bị loại. Vậy
 $$ j = |\Psi|^2 \times \frac{\hbar}{m}\frac{\partial \alpha}{\partial x} . $$ {#eq:wfn-current-phase}
-Đây là mật độ nhân với vận tốc, như với xe trên đường. Vận tốc lớn ở nơi mũi tên quay nhanh khi ta đi từ chỗ này sang chỗ kế bên.
+Đây là mật độ nhân với vận tốc, như với xe trên đường. Vận tốc lớn ở nơi mũi tên quay nhanh khi ta đi từ chỗ này sang chỗ kế bên. @fig:wfn-packet cho thấy một sóng như vậy.
 
 ::: figure fig:wfn-packet {fig=q2-01-packet width=0.8}
 Một bó sóng chuyển động sang phải. (a) Phần thực của $\Psi$ (nét liền) và phần ảo (nét đứt). Phần ảo chạy trước một phần tư bước sóng, và thứ tự ấy cho biết chiều chuyển động. (b) Mật độ (nét mảnh) và dòng (nét đậm, với thang được chọn để so sánh được hai đường). Ở đây chúng có hình dạng gần như nhau.

@@ -339,7 +339,7 @@ For (a), compute $\partial\rho/\partial t$ and $\partial j/\partial x$, and comp
 :::
 
 ::: solution exr:wfn-screen-momentum
-(a) The bright stripe is at the angle $\qty{0.1841}{mrad}$, so $p_x = p\,\theta = \qty{1.323e-23}{kg m/s} \times \num{1.841e-4} = \qty{2.44e-27}{kg m/s}$. The first dark place is at half the angle and has half of this momentum.
+(a) The bright stripe is at the angle $\qty{0.1841}{mrad}$, so $p_x = p\,\theta = \qty{1.323e-23}{kg m/s} \times 1.841 \times 10^{-4} = \qty{2.44e-27}{kg m/s}$. The first dark place is at half the angle and has half of this momentum.
 
 (b) The bright stripes are at $\theta = n\lambda/d$, and $\lambda = h/p$. So $p_x = p\,\theta = nh/d$. The momentum of the beam drops out. Faster electrons get the same sideways momenta from the slits, and the angles are smaller only because the forward momentum is larger.
 

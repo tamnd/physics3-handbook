@@ -127,7 +127,7 @@ Electrons of $\qty{10}{eV}$ meet a thin foil at a right angle. Some come back. I
 :::
 
 ::: exercise exr:wfn-spreading-current (The current of a packet that only spreads) {level=3 kind=derivation}
-A Gaussian packet has its centre at $x = 0$ and stays there. Its width $\sigma(t)$ grows. The density is $\rho = e^{-x^2/(2\sigma^2)}/(\sqrt{2\pi}\,\sigma)$. (a) Show that the current is $j = \rho\,x\,\dot{\sigma}/\sigma$, where $\dot{\sigma} = \mathrm{d}\sigma/\mathrm{d}t$. (b) In which directions does it flow? (c) The probability between $-\sigma$ and $\sigma$ is 0.683 at every moment, but the current at $\sigma$ is not zero. How do these two go together? (d) An electron starts with the width $s = \qty{1.0}{nm}$, and $\sigma = s\sqrt{1 + (t/\tau)^2}$ with $\tau = 2ms^2/\hbar$. Find $\tau$. Find the velocity $j/\rho$ at the place $x = \sigma$ at a very late time, and compare it with $\Delta p/m$.
+A Gaussian packet has its centre at $x = 0$ and stays there. Its width $\sigma(t)$ grows. The density is $\rho = e^{-x^2/(2\sigma^2)}/(\sqrt{2\pi}\,\sigma)$. (a) Show that the current is $j = \rho\,x\,\dot{\sigma}/\sigma$, where $\dot{\sigma} = \mathrm{d}\sigma/\mathrm{d}t$. (b) In which directions does it flow? (c) The probability between $-\sigma$ and $\sigma$ is 0.683 at every moment, but the current at $\sigma$ is not zero. How do these two go together? (d) An electron starts with the width $s = \qty{1.0}{nm}$, and $\sigma = s\sqrt{1 + (t/\tau)^2}$ with $\tau = 2ms^2/\hbar$. Find $\tau$. Find the velocity $j/\rho$ at the place $x = \sigma$ at a time much later than $\tau$, and compare it with $\Delta p/m$.
 :::
 
 ## Momentum from a wave function

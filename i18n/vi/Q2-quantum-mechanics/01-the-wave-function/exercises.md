@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/01-the-wave-function/exercises.md
-source_hash: "76e1d3b9"
+source_hash: "e0427be0"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,7 +131,7 @@ Các electron $\qty{10}{eV}$ bay vuông góc vào một lá kim loại mỏng. M
 :::
 
 ::: exercise exr:wfn-spreading-current (Dòng của một bó sóng chỉ loe ra) {level=3 kind=derivation}
-Một bó sóng Gauss có tâm ở $x = 0$ và tâm đứng yên ở đó. Bề rộng $\sigma(t)$ của nó tăng dần. Mật độ là $\rho = e^{-x^2/(2\sigma^2)}/(\sqrt{2\pi}\,\sigma)$. (a) Chứng minh rằng dòng là $j = \rho\,x\,\dot{\sigma}/\sigma$, trong đó $\dot{\sigma} = \mathrm{d}\sigma/\mathrm{d}t$. (b) Dòng chảy theo những chiều nào? (c) Xác suất ở giữa $-\sigma$ và $\sigma$ lúc nào cũng là 0,683, nhưng dòng tại $\sigma$ không bằng không. Hai điều này đi với nhau thế nào? (d) Một electron bắt đầu với bề rộng $s = \qty{1.0}{nm}$, và $\sigma = s\sqrt{1 + (t/\tau)^2}$ với $\tau = 2ms^2/\hbar$. Tìm $\tau$. Tìm vận tốc $j/\rho$ tại chỗ $x = \sigma$ sau một thời gian rất dài, và so sánh nó với $\Delta p/m$.
+Một bó sóng Gauss có tâm ở $x = 0$ và tâm đứng yên ở đó. Bề rộng $\sigma(t)$ của nó tăng dần. Mật độ là $\rho = e^{-x^2/(2\sigma^2)}/(\sqrt{2\pi}\,\sigma)$. (a) Chứng minh rằng dòng là $j = \rho\,x\,\dot{\sigma}/\sigma$, trong đó $\dot{\sigma} = \mathrm{d}\sigma/\mathrm{d}t$. (b) Dòng chảy theo những chiều nào? (c) Xác suất ở giữa $-\sigma$ và $\sigma$ lúc nào cũng là 0,683, nhưng dòng tại $\sigma$ không bằng không. Hai điều này đi với nhau thế nào? (d) Một electron bắt đầu với bề rộng $s = \qty{1.0}{nm}$, và $\sigma = s\sqrt{1 + (t/\tau)^2}$ với $\tau = 2ms^2/\hbar$. Tìm $\tau$. Tìm vận tốc $j/\rho$ tại chỗ $x = \sigma$ sau một thời gian dài hơn $\tau$ rất nhiều, và so sánh nó với $\Delta p/m$.
 :::
 
 ## Động lượng từ hàm sóng

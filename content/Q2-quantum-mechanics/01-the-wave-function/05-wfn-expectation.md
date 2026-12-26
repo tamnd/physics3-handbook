@@ -74,5 +74,5 @@ Mean and scatter are a short report on a density. They do not tell you that ther
 ::: check chk:wfn-expectation
 1. Five measurements give 1, 2, 2, 3 and $\qty{7}{nm}$. Find the mean and the standard deviation of these five results. Is the mean the place that came out most often?
 2. A particle is in an even box from $x = 0$ to $x = \qty{4}{nm}$. Find $\langle x \rangle$ and $\Delta x$.
-3. A friend says: "I measure the electron in the box a hundred times in a row, very fast. The mean of my results is $\langle x \rangle$." What does the friend find, and what should be done instead?
+3. A friend says: "I measure the electron in the box a hundred times in quick succession. The mean of my results is $\langle x \rangle$." What does the friend find, and what should be done instead?
 :::

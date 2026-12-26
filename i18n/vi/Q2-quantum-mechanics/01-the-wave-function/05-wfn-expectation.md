@@ -1,7 +1,7 @@
 ---
 title: Trung bình của nhiều lần đo
 source: content/Q2-quantum-mechanics/01-the-wave-function/05-wfn-expectation.md
-source_hash: "a61f8f3b"
+source_hash: "74fc24a6"
 translator: agent
 reviewed_by: ""
 ---
