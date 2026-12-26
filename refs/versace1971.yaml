@@ -1,0 +1,11 @@
+key: versace1971
+type: inproceedings
+authors: [John Versace]
+title: A review of the severity index
+booktitle: Proceedings of the 15th Stapp Car Crash Conference
+publisher: SAE International
+year: 1971
+pages: "771-796"
+doi: 10.4271/710881
+open: false
+note: SAE paper 710881. It reviews the Gadd severity index of head impacts and proposes the form that became the head injury criterion, the largest value of the time span times the mean acceleration, in g, to the power 2.5. B1 Chapter 12 cites it for the origin of the criterion.

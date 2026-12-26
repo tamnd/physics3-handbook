@@ -327,17 +327,20 @@
 - id: crumple-zone
   term:
     en: crumple zone
-  home: B1/12-safety
+    vi: vùng biến dạng
+  home: B1/12-safety/02-saf-crumple-zones
   prerequisites: [impulse, work]
 - id: helmet-liner
   term:
     en: helmet liner
-  home: B1/12-safety
+    vi: lớp lót mũ bảo hiểm
+  home: B1/12-safety/03-saf-helmets
   prerequisites: [crumple-zone]
 - id: head-injury-criterion
   term:
     en: head injury criterion
-  home: B1/12-safety
+    vi: chỉ số chấn thương đầu
+  home: B1/12-safety/03-saf-helmets
   prerequisites: [acceleration, helmet-liner]
 # B2 Energy and Environmental Physics
 - id: albedo
