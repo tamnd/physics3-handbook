@@ -3,7 +3,7 @@ title: The time-independent Schrödinger equation
 ---
 
 ::: figure fig:sst-opening {fig=q2-02-opening width=1}
-The light that layers of gallium arsenide absorb at $\qty{2}{K}$, for three thicknesses. Each line is a peak in the absorption, at the energy of one photon. In the grey range the crystal absorbs light of every energy. The energies are read from a redrawn copy of the curves of Dingle and others [@dingle1974], to about $\qty{2}{meV}$.
+The light that layers of gallium arsenide absorb at $\qty{2}{K}$, for three thicknesses. Each line is a peak in the absorption, at the energy of one photon. In the thick layer the absorption stays high above the line (grey). Between its lines a thin layer absorbs less, and the picture leaves this out. The energies are read from a redrawn copy of the curves of Dingle and others [@dingle1974], to about $\qty{2}{meV}$.
 :::
 
 In 1974 Raymond Dingle, William Wiegmann and Charles Henry at Bell Laboratories sent light through crystals of gallium arsenide [@dingle1974]. In a thick layer, $\qty{400}{nm}$, they saw what everybody expected. The crystal lets light of low energy pass. Above one sharp energy it absorbs everything.
