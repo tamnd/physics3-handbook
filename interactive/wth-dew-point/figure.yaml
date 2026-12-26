@@ -1,0 +1,63 @@
+# B1, chapter 11, fig:wth-saturation. The dew point from the temperature and the relative humidity. The reader sets
+# the temperature T and the relative humidity RH. The saturation vapour pressure is the Magnus formula of Alduchov
+# and Eskridge (1996), p_s = 6.1094 exp(17.625 T / (243.04 + T)) hPa (eq:wth-magnus), within 0.26 % of the table that
+# the still picture figs/B1/b1-11-saturation.py draws; the vapour pressure is p_v = RH p_s, and the dew point is the
+# temperature where the curve reaches p_v (eq:wth-dew-point). The picture draws the curve from 0 to 40 °C, the air as
+# a dot at (T, p_v), and a dashed line across to the curve and down to the dew point.
+inputs:
+  - key: T
+    label:
+      en: "Temperature of the air, <var>T</var> (°C)"
+      vi: "Nhiệt độ của không khí, <var>T</var> (°C)"
+    min: 5
+    max: 40
+    step: 0.5
+    start: 30
+  - key: rh
+    label:
+      en: "Relative humidity, <var>RH</var> (%)"
+      vi: "Độ ẩm tương đối, <var>RH</var> (%)"
+    min: 10
+    max: 100
+    step: 1
+    start: 70
+readout:
+  - key: ps
+    label:
+      en: "saturation vapour pressure, <var>p</var><sub>s</sub>"
+      vi: "áp suất hơi bão hoà, <var>p</var><sub>s</sub>"
+    unit: "hPa"
+    digits: 1
+  - key: pv
+    label:
+      en: "vapour pressure, <var>p</var><sub>v</sub>"
+      vi: "áp suất hơi, <var>p</var><sub>v</sub>"
+    unit: "hPa"
+    digits: 1
+  - key: td
+    label:
+      en: "dew point, <var>T</var><sub>d</sub>"
+      vi: "điểm sương, <var>T</var><sub>d</sub>"
+    unit: "°C"
+    digits: 1
+  - key: gap
+    label:
+      en: "<var>T</var> − <var>T</var><sub>d</sub>"
+      vi: "<var>T</var> − <var>T</var><sub>d</sub>"
+    unit: "K"
+    digits: 1
+say:
+  far:
+    en: "The air holds {pv} hPa of vapour, against {ps} hPa at saturation. A surface colder than {td} °C gets wet."
+    vi: "Không khí chứa hơi nước với áp suất {pv} hPa, so với {ps} hPa khi bão hoà. Một bề mặt lạnh hơn {td} °C sẽ bị ướt."
+  near:
+    en: "The air holds {pv} hPa of vapour, close to the {ps} hPa of saturation. The dew point {td} °C is within {gap} K of the air: walls and floors sweat."
+    vi: "Không khí chứa hơi nước với áp suất {pv} hPa, gần với {ps} hPa khi bão hoà. Điểm sương {td} °C chỉ kém nhiệt độ không khí {gap} K: tường và sàn đổ mồ hôi."
+# ex:wth-dew-point: at 30 °C and 70 % the dew point is 23.9 °C. At 100 % the dew point is the temperature itself.
+checks:
+  - in: {T: 30, rh: 70}
+    out: {ps: 42.366502512954746, pv: 29.65655175906832, td: 23.930467834837106, gap: 6.069532165162894, say: far}
+  - in: {T: 20, rh: 100}
+    out: {td: 20.000000000000004, say: near}
+  - in: {T: 25, rh: 90}
+    out: {say: near}

@@ -16,7 +16,7 @@ Here $E_\text{out}$ is only the useful part of the energy that leaves. Both ener
 A machine that runs steadily takes in its energy and gives out its useful energy over the same time $\Delta t$. Divide the top and the bottom of @eq:pwr-efficiency by $\Delta t$, and the ratio stays the same. So the efficiency is also the useful power out divided by the power in:
 $$ \eta = \frac{P_\text{out}}{P_\text{in}} . $$ {#eq:pwr-efficiency-power}
 
-Can a machine give out more useful energy than it takes in? By @law:cen-energy, the energy that leaves a steady machine, useful and wasted together, equals the energy that enters it. The useful part cannot be more than the whole, so $\eta$ is never more than 1. Every real machine warms a little, so its efficiency is always less than 1.
+Can a machine give out more useful energy than it takes in? By @law:cen-energy, the energy that leaves a steady machine, useful and wasted together, equals the energy that enters it. The useful part cannot be more than the whole, so $\eta$ is never more than 1. Every real machine that does work also warms a little, so its efficiency is always less than 1.
 
 ::: example ex:pwr-motor (A motor that lifts a load)
 An electric motor lifts a load of \qty{10}{kg} by \qty{2.0}{m} at a steady speed, @fig:pwr-ex-motor. In \qty{4.0}{s} it takes in \qty{300}{J} of energy from the electric supply. Find its efficiency, its power in and its useful power out.

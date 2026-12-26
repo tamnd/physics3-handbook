@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về công suất
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/05-pwr-misconceptions.md
-source_hash: "622d5d9a"
+source_hash: "ea1f5ea0"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong lời nói hằng ngày, người ta hay coi công suất là sức mạnh, và coi công suất, lực, năng lượng gần như cùng nghĩa. Vật lí tách riêng ba đại lượng này. Công suất là năng lượng được truyền trong mỗi giây. Từ cách dùng từ hằng ngày nảy sinh bốn ý sai. Mỗi khung dưới đây nêu một ý sai. Rồi khung đưa ra bằng chứng phản bác từ chương này, và chỉ tới mục giải quyết nó.
 
 ::: misconception mis:pwr-energy (Công suất và năng lượng là một)
-"Ấm đun nước \qty{2}{kW} dùng nhiều năng lượng hơn bộ sạc điện thoại." Kilôoát đo công suất, tức tốc độ truyền năng lượng, còn jun đo năng lượng, tức một lượng (@sec:pwr-energy-per-time). Năng lượng bằng công suất nhân thời gian. Ấm đun nước \qty{2.0}{kW} chạy trong \qty{3.0}{min} nhận \qty{360000}{J}, tức \qty{0.10}{kW h}. Bộ sạc \qty{5.0}{W} chạy trong \qty{2.0}{h} nhận \qty{36000}{J}, tức \qty{0.010}{kW h}. Công suất của ấm gấp 400 lần công suất của bộ sạc. Ấm chỉ chạy trong một phần bốn mươi thời gian, nên nhận năng lượng gấp mười lần. Chạy lâu ở công suất thấp có thể tốn năng lượng bằng chạy ngắn ở công suất cao. Hóa đơn tiền điện tính năng lượng bằng kilôoát giờ, không tính công suất bằng kilôoát.
+"Công suất của ấm đun nước gấp 400 lần công suất của bộ sạc điện thoại, nên ấm dùng năng lượng gấp 400 lần." Kilôoát đo công suất, tức tốc độ truyền năng lượng, còn jun đo năng lượng, tức một lượng (@sec:pwr-energy-per-time). Năng lượng bằng công suất nhân thời gian. Ấm đun nước \qty{2.0}{kW} chạy trong \qty{3.0}{min} nhận \qty{360000}{J}, tức \qty{0.10}{kW h}. Bộ sạc \qty{5.0}{W} chạy trong \qty{2.0}{h} nhận \qty{36000}{J}, tức \qty{0.010}{kW h}. Đúng là công suất của ấm gấp 400 lần công suất của bộ sạc. Nhưng ấm chỉ chạy trong một phần bốn mươi thời gian, nên chỉ nhận năng lượng gấp mười lần. Chạy lâu ở công suất thấp có thể tốn năng lượng bằng chạy ngắn ở công suất cao. Hóa đơn tiền điện tính năng lượng bằng kilôoát giờ, không tính công suất bằng kilôoát.
 :::
 
 ::: misconception mis:pwr-strong (Người khỏe luôn có công suất lớn)
