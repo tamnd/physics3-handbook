@@ -34,7 +34,7 @@ def forces(a, b):
     for q in ((0, 0), (LL, 0)):
         u = (np.array(q) - p) / np.hypot(*(np.array(q) - p))
         a.arrow(p, p + 0.9 * u, color="accent", width=style.CURVE)
-        a.label(p + 0.9 * u, "F_\\mathrm{T}", pos="above" if q[0] > 0 else "left", size="small", gap=3)
+        a.label(p + 0.9 * u, "F_\\mathrm{T}", pos="above" if q[0] > 0 else "above left", size="small", gap=4)
     bag(a, p, s=0.22, drop=0.12)
     a.arrow(p + (0, -0.23), p + (0, -0.95), color="ink", width=style.CURVE)
     a.label(p + (0, -0.8), "F", pos="right", size="small", gap=4)

@@ -1231,7 +1231,7 @@
   term:
     en: retarded response
     vi: đáp ứng trễ
-  home: F4/11-green
+  home: F4/11-green/03-grn-oscillator
   prerequisites: [point-load-response]
 - id: tensor-transformation-rule
   term:

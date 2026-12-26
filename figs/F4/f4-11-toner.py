@@ -69,7 +69,7 @@ def toner(a, b):
     f.curve((np.log10(DS), np.log10(wi)), color="ink", width=style.VECTOR)
     f.point(lx(8), math.log10(float(F8)), color="accent", r=1.8)
     f.point(lx(8), math.log10(float(W8)), color="ink", r=1.8)
-    b.text(f(lx(3.2), -8.6), "image force", pos="above", size="small")
+    b.text(f(lx(4.2), -8.1), "image force", pos="above", size="small", halo=True)
     b.text(f(lx(9), -11.9), "weight", pos="below right", size="small")
     b.label(f(lx(8), -8.9), "\\times 1700", pos="right", size="small", gap=3)
     b.path([f(lx(8), math.log10(float(F8))), f(lx(8), math.log10(float(W8)))], color="muted", width=style.CONSTR,

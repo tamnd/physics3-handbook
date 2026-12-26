@@ -73,7 +73,7 @@ The corner of @exr:grn-ramp-period with no damper, loaded steadily over a whole 
 :::
 
 ::: exercise exr:grn-surface-total {level=2 kind=computation}
-(a) Integrate @eq:grn-surface-charge over the sheet, in rings of radius $s$ and width $\mathrm{d}s$, and show that the total is $-q$. (b) Show that the share within $s$ is $1 - z_0/\sqrt{s^2 + z_0^2}$. (c) Within what radius lies \qty{90}{\percent} of it? (d) The total does not depend on $z_0$. Use Gauss's law on a large box round the charge and the sheet to say why.
+(a) Integrate @eq:grn-surface-charge over the sheet, in rings of radius $s$ and width $\mathrm{d}s$, and show that the total is $-q$. (b) Show that the share within $s$ is $1 - z_0/\sqrt{s^2 + z_0^2}$. (c) Within what radius lies \qty{90}{\%} of it? (d) The total does not depend on $z_0$. Use Gauss's law on a large box round the charge and the sheet to say why.
 :::
 
 ::: exercise exr:grn-corner {level=3 kind=computation}

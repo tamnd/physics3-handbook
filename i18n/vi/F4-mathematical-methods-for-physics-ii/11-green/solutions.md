@@ -158,6 +158,10 @@ Cả ba phần được chứng minh trong lời giải.
 (a) Được chứng minh trong lời giải. (b) \qty{2.05e-5}{N}, dọc đường chéo về phía góc. (c) Một tấm cho \qty{2.25e-5}{N}; góc vuông cho $0{,}91$ lần giá trị đó. (d) Các góc $180°/n$ với $n$ nguyên, cần $2n - 1$ điện tích ảnh.
 :::
 
+::: hint exr:grn-corner
+Đặt các ảnh sao cho mỗi tấm thấy những cặp đối xứng gương: $-q$ ở $(-a, a)$ và ở $(a, -a)$, còn $+q$ ở $(-a, -a)$. Ở câu (b), cộng ba lực như các vectơ: hai lực hút dọc theo hai trục và một lực đẩy dọc theo đường chéo. Ở câu (d), phản xạ các ảnh thêm nhiều lần qua từng tấm, rồi xét xem khi nào chúng khép lại thành một tập hữu hạn.
+:::
+
 ::: solution exr:grn-corner
 (a) Đối với tấm $x = 0$, điện tích $q$ ở $(a, a)$ và ảnh $-q$ ở $(-a, a)$ là hai điểm đối xứng gương, và $-q$ ở $(a, -a)$ với $+q$ ở $(-a, -a)$ cũng vậy. Mỗi cặp cho thế bằng không trên mặt phẳng $x = 0$. Ghép cặp tương tự qua $y = 0$ làm thế bằng không trên mặt phẳng ấy. Trong góc, nơi $x > 0$ và $y > 0$, chỉ có điện tích thật. (b) Đặt $K = q^2/(4\pi\varepsilon_0a^2) = \qty{8.99e-5}{N}$. Mỗi điện tích $-q$ ở khoảng cách $2a$ và hút với lực $K/4$, một lực theo chiều $-x$, một lực theo chiều $-y$. Điện tích $+q$ ở khoảng cách $2\sqrt{2}\,a$ và đẩy với lực $K/8$ dọc đường chéo, hướng ra xa góc, tức $K/(8\sqrt{2}) = 0{,}0884\,K$ theo mỗi trục. Mỗi thành phần khi đó là $(-0{,}25 + 0{,}0884)K = -0{,}1616\,K$, và độ lớn là $\sqrt{2}\times 0{,}1616\,K = 0{,}2286\,K = \qty{2.05e-5}{N}$, hướng về phía góc. (c) Một tấm ở khoảng cách $a$ cho $K/4 = \qty{2.25e-5}{N}$. Góc vuông hút yếu hơn, vì tấm thứ hai còn kéo sang ngang và ảnh thứ ba đẩy ngược lại. (d) Các ảnh là những lần phản xạ của $q$ qua hai tấm, lặp đi lặp lại. Chúng khép lại thành một tập hữu hạn chỉ khi góc chia hết $180°$ một số nguyên lần: góc $90°$ cần ba ảnh, góc $60°$ cần năm ảnh. Với góc $120°$, các ảnh phản xạ sẽ rơi vào bên trong góc, nơi không được phép có thêm điện tích nào.
 :::
