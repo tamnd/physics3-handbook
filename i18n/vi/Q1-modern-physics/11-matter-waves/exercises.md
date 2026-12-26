@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/11-matter-waves/exercises.md
-source_hash: "ea68287a"
+source_hash: "4b759a8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,15 +25,15 @@ Các phân tử C60 bay với tốc độ $\qty{220}{m/s}$ tới một cách t�
 ## Davisson và Germer
 
 ::: exercise exr:dbw-grazing (Một chùm dọc theo bề mặt) {level=1 kind=computation}
-Với các hàng cách nhau $d$, chùm cách tử bậc một của @eq:dbw-sqrtv-sin nằm dọc theo bề mặt, $\theta = \ang{90}$, ở một hiệu điện thế nhất định. (a) Tìm hiệu điện thế này với $d = \qty{0.215}{nm}$ và với $d = \qty{0.124}{nm}$. (b) So sánh với các hiệu điện thế ở $\theta = \ang{85}$ trong @tbl:dbw-grating-beams. (c) Dưới hiệu điện thế này, chùm ra sao?
+Với các hàng cách nhau $d$, chùm cách tử bậc một của @eq:dbw-sqrtv-sin nằm dọc theo bề mặt, $\theta = 90^\circ$, ở một hiệu điện thế nhất định. (a) Tìm hiệu điện thế này với $d = \qty{0.215}{nm}$ và với $d = \qty{0.124}{nm}$. (b) So sánh với các hiệu điện thế ở $\theta = 85^\circ$ trong @tbl:dbw-grating-beams. (c) Dưới hiệu điện thế này, chùm ra sao?
 :::
 
 ::: exercise exr:dbw-65v (Chùm 65 V) {level=2 kind=computation}
-Ở góc phương vị {100}, Davisson và Germer tìm thấy một chùm mạnh ở $\qty{65}{V}$ và $\theta = \ang{44}$. Các hàng ở góc phương vị này cũng cách nhau $\qty{0.215}{nm}$. (a) Tìm bước sóng từ @eq:dbw-electron-wavelength và hiệu đường đi $d\sin\theta$. (b) $d\sin\theta$ thiếu hụt so với $\lambda$ bao nhiêu phần trăm? So sánh với chùm $\qty{54}{V}$. (c) Điều gì trong @sec:dbw-davisson-germer giải thích sự thiếu hụt ấy?
+Ở góc phương vị {100}, Davisson và Germer tìm thấy một chùm mạnh ở $\qty{65}{V}$ và $\theta = 44^\circ$. Các hàng ở góc phương vị này cũng cách nhau $\qty{0.215}{nm}$. (a) Tìm bước sóng từ @eq:dbw-electron-wavelength và hiệu đường đi $d\sin\theta$. (b) $d\sin\theta$ thiếu hụt so với $\lambda$ bao nhiêu phần trăm? So sánh với chùm $\qty{54}{V}$. (c) Điều gì trong @sec:dbw-davisson-germer giải thích sự thiếu hụt ấy?
 :::
 
 ::: exercise exr:dbw-outlier (Một điểm không khớp) {level=3 kind=data}
-Dùng hàng {111} của @tbl:dbw-grating-beams. (a) Tính $\sqrt{V}\sin\theta$ cho năm điểm. (b) Tìm giá trị trung bình và khoảng cách $d$ tương ứng từ @eq:dbw-sqrtv-sin, trước hết với cả năm điểm, rồi bỏ điểm ở $\ang{65}$. (c) Điểm ở $\ang{65}$ lệch bao nhiêu lần độ lệch chuẩn của bốn điểm kia? (d) Bạn có bỏ điểm ấy không? Hãy đưa ra một lí do không dựa vào đáp số mong đợi.
+Dùng hàng {111} của @tbl:dbw-grating-beams. (a) Tính $\sqrt{V}\sin\theta$ cho năm điểm. (b) Tìm giá trị trung bình và khoảng cách $d$ tương ứng từ @eq:dbw-sqrtv-sin, trước hết với cả năm điểm, rồi bỏ điểm ở $65^\circ$. (c) Điểm ở $65^\circ$ lệch bao nhiêu lần độ lệch chuẩn của bốn điểm kia? (d) Bạn có bỏ điểm ấy không? Hãy đưa ra một lí do không dựa vào đáp số mong đợi.
 :::
 
 ## Electron đi qua lá kim loại

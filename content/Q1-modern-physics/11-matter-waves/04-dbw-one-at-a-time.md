@@ -8,9 +8,9 @@ A crystal sends a beam of many electrons into a few directions. That fact does n
 
 Young's experiment with light needs two slits and a screen far away (@sec:ifr-young). For electrons of tens of kilovolts the wavelength is a few picometres. The slits must then be narrow and close, and the fringes must be magnified. In 1961 Claus Jönsson in Tübingen cut up to five slits into a thin metal film [@jonsson1961]. They were well under a micrometre wide and about a micrometre apart. Fast electrons passed them, many at once, and he photographed fringes like those of Young.
 
-A second way to split the wave is the **electron biprism**. A fine wire, about a micrometre thick, is stretched between two earthed plates and held at a small positive voltage. Electrons that pass on one side of the wire are bent a little towards it, and so are those on the other side. Behind the wire the two parts overlap as if they came from two sources, @fig:dbw-biprism. It plays the part of the Fresnel biprism in optics.
+A second way to split the wave is the electron biprism. A fine wire, about a micrometre thick, is stretched between two earthed plates and held at a small positive voltage. Electrons that pass on one side of the wire are bent a little towards it, and so are those on the other side. Behind the wire the two parts overlap as if they came from two sources, @fig:dbw-biprism. It plays the part of the Fresnel biprism in optics.
 
-::: figure fig:dbw-biprism {fig=q1-11-biprism width=0.9 alt="A schematic, not to scale, seen from above. A source at the left sends electron paths to the right. A small dot in the middle of the beam, labelled wire, has two horizontal lines above and below it labelled earthed plates. Paths above the wire bend down and paths below bend up, so that they cross in a shaded region on the right. Dashed lines traced back from the bent paths meet at two points above and below the source, labelled virtual sources. At the right, a screen shows short dark fringes in the shaded region."}
+::: figure fig:dbw-biprism {fig=q1-11-biprism width=1 alt="A schematic, not to scale, seen from above. A source at the left sends electron paths to the right. A small dot in the middle of the beam, labelled wire, has two horizontal lines above and below it labelled earthed plates. Paths above the wire bend down and paths below bend up, so that they cross in a shaded region on the right. Dashed lines traced back from the bent paths meet at two points above and below the source, labelled virtual sources. At the right, a screen shows short dark fringes in the shaded region."}
 An electron biprism, not to scale. The charged wire bends the two halves of the wave towards each other. Behind it they overlap as if they came from two virtual sources, and fringes form where they overlap.
 :::
 
@@ -36,7 +36,7 @@ So the fringes do not come from electrons that meet on the way. Each electron pa
 
 In 1926 Max Born proposed how to read the wave [@born1926]. The wave does not carry the electron spread out like a cloud of charge, and the electron is never found in pieces. The wave gives the chance of where the electron is found.
 
-The wave of a particle is a complex number $\psi(x, y, z)$ at each point, the **probability amplitude**. Born's rule turns it into a probability.
+The wave of a particle is a complex number $\psi(x, y, z)$ at each point, the **probability amplitude**. The **Born rule** turns it into a probability.
 
 ::: law law:dbw-born-rule (Born's rule) {evidence=xp:dbw-tonomura lean="none: a postulate of quantum mechanics, tested by counting; Q2 states it for a general state"}
 The probability of finding the particle in a small volume $\mathrm{d}V$ around a point is

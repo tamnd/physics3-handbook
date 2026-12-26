@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="59.34pt" viewBox="0 0 369.12 59.34">
-<!-- figure q1-11-dg-polar from figs/Q1/q1-11-dg-polar.py, function dg_polar; no label -->
-<metadata id="m3-figure">{"name": "q1-11-dg-polar", "source": "figs/Q1/q1-11-dg-polar.py", "function": "dg_polar", "labels": [], "sha256": "d3b2cf6ace8fb1c15af6a4421be2d121d170fb6525c63d6c3c74cc3b1519e08f", "alt": "Five small polar plots in a row, labelled 44, 48, 54, 60 and 64 eV. In each, an arrow for the incoming beam comes straight down to the centre, and a curve shows the scattered current against the angle from the beam, from 20 to 90 degrees, on the right of the beam. At 44 eV the curve is smooth with a small bump near 59 degrees. The bump grows into a clear lobe at 54 eV near 51 degrees, and shrinks again at 60 and 64 eV while it moves to smaller angles, near 45 degrees at 64 eV. A thin grey quarter circle in each plot marks one fixed current."}</metadata>
+<!-- figure q1-11-dg-polar from figs/Q1/q1-11-dg-polar.py, function dg_polar; fig:dbw-dg-polar -->
+<metadata id="m3-figure">{"name": "q1-11-dg-polar", "source": "figs/Q1/q1-11-dg-polar.py", "function": "dg_polar", "labels": ["fig:dbw-dg-polar"], "sha256": "d3b2cf6ace8fb1c15af6a4421be2d121d170fb6525c63d6c3c74cc3b1519e08f", "alt": "Five small polar plots in a row, labelled 44, 48, 54, 60 and 64 eV. In each, an arrow for the incoming beam comes straight down to the centre, and a curve shows the scattered current against the angle from the beam, from 20 to 90 degrees, on the right of the beam. At 44 eV the curve is smooth with a small bump near 59 degrees. The bump grows into a clear lobe at 54 eV near 51 degrees, and shrinks again at 60 and 64 eV while it moves to smaller angles, near 45 degrees at 64 eV. A thin grey quarter circle in each plot marks one fixed current."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

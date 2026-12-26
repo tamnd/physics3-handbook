@@ -11,7 +11,7 @@ import math
 
 import numpy as np
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 
 ALT = ("Five square panels in a row, labelled a to e, with the number of electrons under each. Panel a, 10 "
        "electrons: 10 black dots scattered with no order. Panel b, 100 electrons: dots still with no clear order. "
@@ -68,7 +68,7 @@ def strips(c, xs):
     return counts
 
 
-@figure("q1-11-opening", size=(FULL, 1.55), panels=5, share=True, alt=ALT)
+@figure("q1-11-opening", size=(5.25, 1.55), panels=5, share=True, alt=ALT)
 def opening(a, b, c, d, e):
     for cv, (xs, ys), n, r in ((a, DOTS[0], NS[0], 1.3), (b, DOTS[1], NS[1], 0.9), (c, DOTS[2], NS[2], 0.35)):
         dots(cv, xs, ys, r)

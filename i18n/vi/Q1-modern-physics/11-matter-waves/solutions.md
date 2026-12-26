@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/11-matter-waves/solutions.md
-source_hash: "a0d4e941"
+source_hash: "e0b0ae27"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,11 +63,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:dbw-grazing
-(a) $\qty{32.5}{V}$ và $\qty{97.8}{V}$. (b) Ở $\ang{85}$, bảng cho từ 32,0 đến $\qty{32.5}{V}$ và $\qty{97.5}{V}$. (c) Dưới hiệu điện thế này không có chùm bậc một.
+(a) $\qty{32.5}{V}$ và $\qty{97.8}{V}$. (b) Ở $85^\circ$, bảng cho từ 32,0 đến $\qty{32.5}{V}$ và $\qty{97.5}{V}$. (c) Dưới hiệu điện thế này không có chùm bậc một.
 :::
 
 ::: solution exr:dbw-grazing
-(a) Với $\sin\theta = 1$, @eq:dbw-sqrtv-sin cho $V = (\qty{1.2264}{nm}/d)^2 \times \qty{1}{V}$. Với $d = \qty{0.215}{nm}$, giá trị ấy là $5{,}704^2 = \qty{32.5}{V}$, và với $d = \qty{0.124}{nm}$ là $9{,}891^2 = \qty{97.8}{V}$. (b) Ở $\ang{85}$, $\sin\theta = 0{,}996$, nên các chùm phải xuất hiện ở trên các hiệu điện thế này 0,8 phần trăm. Bảng cho 32,0 và $\qty{32.5}{V}$ với các hàng cách nhau $\qty{0.215}{nm}$, và $\qty{97.5}{V}$ với các hàng cách nhau $\qty{0.124}{nm}$, thấp hơn dự đoán từ 1 đến 2 phần trăm, đúng sự thiếu hụt ở @sec:dbw-davisson-germer. (c) Dưới hiệu điện thế này, $\lambda > d$ và quy tắc đòi hỏi $\sin\theta > 1$. Chùm chìm vào bề mặt và mất đi.
+(a) Với $\sin\theta = 1$, @eq:dbw-sqrtv-sin cho $V = (\qty{1.2264}{nm}/d)^2 \times \qty{1}{V}$. Với $d = \qty{0.215}{nm}$, giá trị ấy là $5{,}704^2 = \qty{32.5}{V}$, và với $d = \qty{0.124}{nm}$ là $9{,}891^2 = \qty{97.8}{V}$. (b) Ở $85^\circ$, $\sin\theta = 0{,}996$, nên các chùm phải xuất hiện ở trên các hiệu điện thế này 0,8 phần trăm. Bảng cho 32,0 và $\qty{32.5}{V}$ với các hàng cách nhau $\qty{0.215}{nm}$, và $\qty{97.5}{V}$ với các hàng cách nhau $\qty{0.124}{nm}$, thấp hơn dự đoán từ 1 đến 2 phần trăm, đúng sự thiếu hụt ở @sec:dbw-davisson-germer. (c) Dưới hiệu điện thế này, $\lambda > d$ và quy tắc đòi hỏi $\sin\theta > 1$. Chùm chìm vào bề mặt và mất đi.
 :::
 
 ::: answer exr:dbw-65v
@@ -79,11 +79,15 @@ reviewed_by: ""
 :::
 
 ::: answer exr:dbw-outlier
-(b) Với cả năm điểm, 5,635 và $d = \qty{0.2176}{nm}$; khi bỏ điểm ở $\ang{65}$, 5,703 và $d = \qty{0.2150}{nm}$. (c) Khoảng 11 lần độ lệch chuẩn.
+(b) Với cả năm điểm, 5,635 và $d = \qty{0.2176}{nm}$; khi bỏ điểm ở $65^\circ$, 5,703 và $d = \qty{0.2150}{nm}$. (c) Khoảng 11 lần độ lệch chuẩn.
+:::
+
+::: hint exr:dbw-outlier
+Ở câu (c), hãy tính độ lệch chuẩn của bốn tích phù hợp với nhau, rồi chia khoảng lệch của tích thứ năm so với trung bình của chúng cho độ lệch chuẩn ấy. Ở câu (d), hãy xem hiệu điện thế thay đổi thế nào từ góc này sang góc kế tiếp trong mỗi góc phương vị.
 :::
 
 ::: solution exr:dbw-outlier
-(a) Theo thứ tự trong bảng, các tích là 5,679; 5,742; 5,715; 5,677 và 5,362. (b) Giá trị trung bình của cả năm điểm là 5,635, cho $d = \qty{1.2264}{nm}/5{,}635 = \qty{0.2176}{nm}$. Khi bỏ điểm cuối, giá trị trung bình là 5,703 và $d = \qty{0.2150}{nm}$, đúng giá trị đo bằng tia X. (c) Bốn điểm kia có độ lệch chuẩn 0,031. Điểm cuối nằm dưới chúng $(5{,}703 - 5{,}362)/0{,}031 = 11$ lần độ lệch chuẩn. (d) Một điểm lệch xa như vậy so với độ tản mạn của các điểm còn lại trong cùng hàng cho thấy có sai sót ở riêng lần đọc ấy. Bảng cho thấy một dấu hiệu: ở $\ang{65}$, hiệu điện thế $\qty{35.0}{V}$ thấp hơn ở $\ang{70}$, $\qty{36.5}{V}$, trong khi ở hai góc phương vị kia hiệu điện thế tăng khi góc giảm. Đó là một lí do để bỏ điểm này, hoặc đo lại nó, mà không dựa vào giá trị của $d$.
+(a) Theo thứ tự trong bảng, các tích là 5,679; 5,742; 5,715; 5,677 và 5,362. (b) Giá trị trung bình của cả năm điểm là 5,635, cho $d = \qty{1.2264}{nm}/5{,}635 = \qty{0.2176}{nm}$. Khi bỏ điểm cuối, giá trị trung bình là 5,703 và $d = \qty{0.2150}{nm}$, đúng giá trị đo bằng tia X. (c) Bốn điểm kia có độ lệch chuẩn 0,031. Điểm cuối nằm dưới chúng $(5{,}703 - 5{,}362)/0{,}031 = 11$ lần độ lệch chuẩn. (d) Một điểm lệch xa như vậy so với độ tản mạn của các điểm còn lại trong cùng hàng cho thấy có sai sót ở riêng lần đọc ấy. Bảng cho thấy một dấu hiệu: ở $65^\circ$, hiệu điện thế $\qty{35.0}{V}$ thấp hơn ở $70^\circ$, $\qty{36.5}{V}$, trong khi ở hai góc phương vị kia hiệu điện thế tăng khi góc giảm. Đó là một lí do để bỏ điểm này, hoặc đo lại nó, mà không dựa vào giá trị của $d$.
 :::
 
 ::: answer exr:dbw-graphite-tube
@@ -128,6 +132,10 @@ reviewed_by: ""
 
 ::: answer exr:dbw-which-path
 (a) Khoảng $\qty{272}{nm}$. (b) $\qty{2.4e-27}{kg.m/s}$ đối với photon và $\qty{1.32e-23}{kg.m/s}$ đối với electron. (c) Tới khoảng $\qty{1.8e-4}{rad}$, bằng góc giữa các vân, nên các vân bị xoá nhoà.
+:::
+
+::: hint exr:dbw-which-path
+Một sóng không định vị được một vật chính xác hơn cỡ bước sóng của nó. Một photon có bước sóng $\lambda$ mang động lượng $h/\lambda$, và khi va chạm nó có thể truyền sang ngang một động lượng cỡ như vậy.
 :::
 
 ::: solution exr:dbw-which-path

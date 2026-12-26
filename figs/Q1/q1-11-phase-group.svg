@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.11pt" height="157.93pt" viewBox="0 0 291.11 157.93">
-<!-- figure q1-11-phase-group from figs/Q1/q1-11-phase-group.py, function phase_group; no label -->
-<metadata id="m3-figure">{"name": "q1-11-phase-group", "source": "figs/Q1/q1-11-phase-group.py", "function": "phase_group", "labels": [], "sha256": "27c6eacb2fe7d9153e3c3b64e42d890b1af5e922e602f29dd8587aa22632296c", "alt": "A graph of velocity divided by c, from 0 to 5, against the speed of the particle divided by c, from 0 to 1. A falling curve labelled phase velocity comes down from 5 at 0.2 and reaches 1 at the right end. A straight rising line from the origin labelled group velocity reaches 1 at the right end. A horizontal dashed line at 1 is labelled c."}</metadata>
+<!-- figure q1-11-phase-group from figs/Q1/q1-11-phase-group.py, function phase_group; fig:dbw-phase-group -->
+<metadata id="m3-figure">{"name": "q1-11-phase-group", "source": "figs/Q1/q1-11-phase-group.py", "function": "phase_group", "labels": ["fig:dbw-phase-group"], "sha256": "27c6eacb2fe7d9153e3c3b64e42d890b1af5e922e602f29dd8587aa22632296c", "alt": "A graph of velocity divided by c, from 0 to 5, against the speed of the particle divided by c, from 0 to 1. A falling curve labelled phase velocity comes down from 5 at 0.2 and reaches 1 at the right end. A straight rising line from the origin labelled group velocity reaches 1 at the right end. A horizontal dashed line at 1 is labelled c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

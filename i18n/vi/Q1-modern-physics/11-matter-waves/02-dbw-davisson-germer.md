@@ -1,7 +1,7 @@
 ---
 title: Davisson và Germer
 source: content/Q1-modern-physics/11-matter-waves/02-dbw-davisson-germer.md
-source_hash: "b03faa89"
+source_hash: "13b77946"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,20 +25,20 @@ Thiết bị của Davisson và Germer, vẽ lại và không theo tỉ lệ [@d
 Bộ thu là một hộp kép nhỏ có lỗ rộng $\qty{1}{mm}$, cách chỗ chùm chạm bia $\qty{11}{mm}$. Nó quay trên một cung, nên góc $\theta$ giữa chùm tới và hướng tới bộ thu đi từ 20 đến 90 độ. Tinh thể quay quanh chùm, nhờ đó góc phương vị thay đổi. Một hiệu điện thế hãm giữa hộp trong và hộp ngoài chặn các electron đã mất năng lượng trong tinh thể. Nhờ vậy điện kế chỉ đo những electron bật ra với nguyên năng lượng của chúng.
 
 ::: experiment xp:dbw-davisson-germer (Davisson và Germer, 1927)
-Davisson và Germer đo dòng điện vào bộ thu theo góc $\theta$, ở nhiều hiệu điện thế và ở vài góc phương vị [@davisson1927; @davisson1927b]. Ở một góc phương vị, một búp nhô lên khỏi đường cong trơn ở gần $\qty{40}{V}$. Búp mạnh nhất ở $\qty{54}{V}$ và $\theta = \ang{50}$, và vẫn còn rõ ở $\qty{64}{V}$. Ở các góc phương vị khác và các hiệu điện thế khác, họ tìm thấy thêm nhiều chùm nữa. Một số chùm đi sát bề mặt, và góc của chúng dịch chuyển theo hiệu điện thế đúng như quy tắc cách tử dự đoán.
+Davisson và Germer đo dòng điện vào bộ thu theo góc $\theta$, ở nhiều hiệu điện thế và ở vài góc phương vị [@davisson1927; @davisson1927b]. Ở một góc phương vị, một búp nhô lên khỏi đường cong trơn ở gần $\qty{40}{V}$. Búp mạnh nhất ở $\qty{54}{V}$ và $\theta = 50^\circ$, và vẫn còn rõ ở $\qty{64}{V}$. Ở các góc phương vị khác và các hiệu điện thế khác, họ tìm thấy thêm nhiều chùm nữa. Một số chùm đi sát bề mặt, và góc của chúng dịch chuyển theo hiệu điện thế đúng như quy tắc cách tử dự đoán.
 :::
 
 Họ vẽ dòng điện thành đồ thị cực: khoảng cách từ tâm đến đường cong cho dòng điện theo hướng đó. @fig:dbw-dg-polar cho thấy hình dạng các đồ thị của họ ở góc phương vị của cực đại. Đây là một mô hình dựng từ các số liệu trong bài báo, không phải các đường cong đo được của họ.
 
 ::: figure fig:dbw-dg-polar {fig=q1-11-dg-polar width=1}
-Mô hình các đồ thị cực của Davisson và Germer ở góc phương vị của cực đại: một nền trơn cộng một búp rộng $\ang{25}$ đặt ở góc của quy tắc cách tử, mạnh nhất ở $\qty{54}{eV}$. Mô hình dùng các số liệu của bài báo [@davisson1927b]; búp dịch về góc nhỏ hơn khi năng lượng tăng.
+Mô hình các đồ thị cực của Davisson và Germer ở góc phương vị của cực đại: một nền trơn cộng một búp rộng $25^\circ$ đặt ở góc của quy tắc cách tử, mạnh nhất ở $\qty{54}{eV}$. Mô hình dùng các số liệu của bài báo [@davisson1927b]; búp dịch về góc nhỏ hơn khi năng lượng tăng.
 :::
 
 ## Các hàng nguyên tử trên bề mặt
 
 Hãy nhìn xuống mặt tinh thể. Các nguyên tử niken xếp thành một mạng tam giác, và theo mỗi góc phương vị chúng thẳng hàng thành các hàng, @fig:dbw-nickel-rows. Ở góc phương vị của cực đại, các hàng cách nhau $d = \qty{0.215}{nm}$, bằng khoảng cách giữa các nguyên tử, $\qty{0.248}{nm}$, nhân với $\sqrt{3}/2$. Mỗi nguyên tử tán xạ một sóng nhỏ, và các sóng từ một hàng cộng cùng pha dọc theo hàng.
 
-::: figure fig:dbw-nickel-rows {fig=q1-11-nickel-rows width=0.9}
+::: figure fig:dbw-nickel-rows {fig=q1-11-nickel-rows width=1}
 (a) Mặt tinh thể niken nhìn từ trên xuống: các nguyên tử nằm trên các tam giác cạnh $\qty{0.248}{nm}$, và ở góc phương vị của cực đại chúng tạo thành các hàng cách nhau $d = \qty{0.215}{nm}$. (b) Các sóng tán xạ ngược từ hai hàng kề nhau ở góc $\theta$ có hiệu đường đi $d\sin\theta$.
 :::
 
@@ -56,12 +56,12 @@ Electron $\qty{54}{eV}$ chiếu lên các hàng cách nhau $\qty{0.215}{nm}$. Ch
 
 Bước sóng tìm ở @ex:dbw-electron-54 là $\lambda = \qty{0.16689}{nm}$. Với $n = 1$, @eq:dbw-grating cho
 $$
-\sin\theta = \frac{\lambda}{d} = \frac{\qty{0.16689}{nm}}{\qty{0.215}{nm}} = 0.7762, \qquad \theta = \ang{50.9}.
+\sin\theta = \frac{\lambda}{d} = \frac{\qty{0.16689}{nm}}{\qty{0.215}{nm}} = 0.7762, \qquad \theta = 50.9^\circ.
 $$
-Davisson và Germer đo được $\ang{50}$. Một hạt cổ điển không có bước sóng, nên không có lí do gì để ưu tiên góc này. Hiệu điện thế đặt chùm đúng vào $\ang{50}$ là $\qty{55.5}{V}$, cao hơn 3 phần trăm so với giá trị họ dùng.
+Davisson và Germer đo được $50^\circ$. Một hạt cổ điển không có bước sóng, nên không có lí do gì để ưu tiên góc này. Hiệu điện thế đặt chùm đúng vào $50^\circ$ là $\qty{55.5}{V}$, cao hơn 3 phần trăm so với giá trị họ dùng.
 :::
 
-Vậy các electron xử sự như sóng có bước sóng $h/p$. Đây là bằng chứng mà đề xuất của de Broglie cần đến.
+Vậy các electron xử sự như sóng có bước sóng $h/p$. Hiện tượng tinh thể tách một chùm electron thành những chùm theo các góc xác định gọi là **nhiễu xạ electron**, và phép đo năm 1927 được gọi là **thí nghiệm Davisson-Germer**. Đây là bằng chứng mà đề xuất của de Broglie cần đến.
 
 ::: law law:dbw-de-broglie (Hệ thức de Broglie cho electron) {evidence=xp:dbw-davisson-germer lean="none: an empirical law tested by measurement; Chapter 12 builds the waves of a free particle from it"}
 Một chùm electron có động lượng $p$ bị nhiễu xạ như một sóng có bước sóng $\lambda = h/p$, @eq:dbw-de-broglie.
@@ -85,17 +85,17 @@ Tích ở vế trái phải giữ nguyên khi hiệu điện thế thay đổi. 
 
 *Phân tích.* Với sáu chùm của góc phương vị {100}, $\sqrt{V}\sin\theta$ nằm trong khoảng từ 5,62 đến 5,71. Giá trị trung bình là $5{,}652\ \mathrm{V^{1/2}}$ với độ lệch chuẩn 0,032, nên sai số chuẩn của giá trị trung bình là 0,013. Khi đó @eq:dbw-sqrtv-sin cho $d = \qty{1.2264}{nm}/5{,}652 = (0{,}2170 \pm 0{,}0005)\ \mathrm{nm}$. Khoảng cách giữa các hàng đo bằng tia X là $\qty{0.215}{nm}$, nhỏ hơn 1 phần trăm. @fig:dbw-dg-grating-data vẽ $\sin\theta$ theo $1/\sqrt{V}$: các điểm của mỗi góc phương vị nằm trên một đường thẳng qua gốc toạ độ.
 
-::: figure fig:dbw-dg-grating-data {fig=q1-11-dg-grating-data width=0.9}
-Các chùm cách tử của @tbl:dbw-grating-beams: $\sin\theta$ theo $1/\sqrt{V}$. Các đường thẳng là @eq:dbw-sqrtv-sin với khoảng cách đo bằng tia X, $\qty{0.215}{nm}$ (hệ số góc 5,70) và $\qty{0.124}{nm}$ (hệ số góc 9,89). Các điểm đo nằm thấp hơn cả hai đường khoảng 1 phần trăm, trừ điểm {111} ở $\ang{65}$, thấp hơn 6 phần trăm (@exr:dbw-outlier).
+::: figure fig:dbw-dg-grating-data {fig=q1-11-dg-grating-data width=1}
+Các chùm cách tử của @tbl:dbw-grating-beams: $\sin\theta$ theo $1/\sqrt{V}$. Các đường thẳng là @eq:dbw-sqrtv-sin với khoảng cách đo bằng tia X, $\qty{0.215}{nm}$ (hệ số góc 5,70) và $\qty{0.124}{nm}$ (hệ số góc 9,89). Các điểm đo nằm thấp hơn cả hai đường khoảng 1 phần trăm, trừ điểm {111} ở $65^\circ$, thấp hơn 6 phần trăm (@exr:dbw-outlier).
 :::
 
-Góc phương vị {110} cho giá trị trung bình $9{,}778$, so với 9,89 từ @eq:dbw-sqrtv-sin, cũng thấp 1 phần trăm. Một sai lệch như nhau ở cả hai góc phương vị chỉ về phía hiệu điện thế, không phải phía tinh thể. Một sai số thang đo 2 phần trăm của hiệu điện thế, hoặc sai số một hai độ của góc ở gần chỗ đi sát bề mặt, có thể giải thích nó. Một hiệu điện thế tiếp xúc cố định giữa dải vonfram và niken thì không, vì nó sẽ làm các chùm gần $\qty{35}{V}$ dịch nhiều gấp ba các chùm gần $\qty{100}{V}$. Điểm {111} thứ năm, ở $\theta = \ang{65}$, thấp hơn bốn điểm kia 6 phần trăm, vượt xa độ tản mạn của chúng.
+Góc phương vị {110} cho giá trị trung bình $9{,}778$, so với 9,89 từ @eq:dbw-sqrtv-sin, cũng thấp 1 phần trăm. Một sai lệch như nhau ở cả hai góc phương vị chỉ về phía hiệu điện thế, không phải phía tinh thể. Một sai số thang đo 2 phần trăm của hiệu điện thế, hoặc sai số một hai độ của góc ở gần chỗ đi sát bề mặt, có thể giải thích nó. Một hiệu điện thế tiếp xúc cố định giữa dải vonfram và niken thì không, vì nó sẽ làm các chùm gần $\qty{35}{V}$ dịch nhiều gấp ba các chùm gần $\qty{100}{V}$. Điểm {111} thứ năm, ở $\theta = 65^\circ$, thấp hơn bốn điểm kia 6 phần trăm, vượt xa độ tản mạn của chúng.
 
 ## Sóng bên trong tinh thể
 
-Quy tắc cách tử quyết định góc của một chùm nhưng không quyết định cường độ của nó. Một hàng trên bề mặt gửi đi một phần sóng theo mọi hướng thoả mãn @eq:dbw-grating, ở mọi hiệu điện thế. Thế nhưng chùm ở $\ang{50}$ chỉ mạnh trong khoảng từ 40 đến $\qty{64}{V}$. Lí do là electron đi vào trong tinh thể và bị nhiều lớp nguyên tử tán xạ. Chùm chỉ mạnh khi các sóng từ mọi lớp cũng cộng nhau, tức là điều kiện Bragg của một họ mặt mạng (@thm:xry-bragg).
+Quy tắc cách tử quyết định góc của một chùm nhưng không quyết định cường độ của nó. Một hàng trên bề mặt gửi đi một phần sóng theo mọi hướng thoả mãn @eq:dbw-grating, ở mọi hiệu điện thế. Thế nhưng chùm ở $50^\circ$ chỉ mạnh trong khoảng từ 40 đến $\qty{64}{V}$. Lí do là electron đi vào trong tinh thể và bị nhiều lớp nguyên tử tán xạ. Chùm chỉ mạnh khi các sóng từ mọi lớp cũng cộng nhau, tức là điều kiện Bragg của một họ mặt mạng (@thm:xry-bragg).
 
-Trong niken, các mặt tạo ra chùm $\qty{54}{V}$ nghiêng $\ang{22}$ so với mặt tinh thể và cách nhau $\qty{0.0805}{nm}$. Khi sóng tới vuông góc, góc trượt trên chúng là $\ang{68}$, nên định luật Bragg đòi hỏi $\lambda = 2(\qty{0.0805}{nm})\sin\ang{68} = \qty{0.149}{nm}$. Giá trị này ngắn hơn $\qty{0.167}{nm}$. Bên trong kim loại, electron bị các ion dương hút, nên nó có động năng lớn hơn ở bên ngoài. Bước sóng của nó bên trong là $h/\sqrt{2m_\mathrm{e}e(V + V_0)}$, trong đó $eV_0$ là năng lượng nhận thêm ở bề mặt.
+Trong niken, các mặt tạo ra chùm $\qty{54}{V}$ nghiêng $22^\circ$ so với mặt tinh thể và cách nhau $\qty{0.0805}{nm}$. Khi sóng tới vuông góc, góc trượt trên chúng là $68^\circ$, nên định luật Bragg đòi hỏi $\lambda = 2(\qty{0.0805}{nm})\sin68^\circ = \qty{0.149}{nm}$. Giá trị này ngắn hơn $\qty{0.167}{nm}$. Bên trong kim loại, electron bị các ion dương hút, nên nó có động năng lớn hơn ở bên ngoài. Bước sóng của nó bên trong là $h/\sqrt{2m_\mathrm{e}e(V + V_0)}$, trong đó $eV_0$ là năng lượng nhận thêm ở bề mặt.
 
 ::: example ex:dbw-inner-potential (Năng lượng nhận thêm ở bề mặt)
 Với $V_0$ bằng bao nhiêu thì bước sóng bên trong bằng $\qty{0.1492}{nm}$ khi $V = \qty{54}{V}$?
@@ -106,11 +106,11 @@ Theo @eq:dbw-electron-wavelength, năng lượng bên trong là $(\qty{1.2264}{n
 Sóng bị bẻ cong ở bề mặt như ánh sáng bị bẻ cong khi đi vào nước, @fig:dbw-dg-refraction. Thành phần của vectơ sóng dọc theo bề mặt không đổi, và vì thế góc bên ngoài vẫn thoả mãn @eq:dbw-grating. Năm 1928, Hans Bethe giải thích số liệu theo cách này [@bethe1928]. Davisson và Germer đã nhận thấy rằng các chùm mạnh của họ xuất hiện ở hiệu điện thế thấp hơn mức mà khoảng cách đo bằng tia X dự đoán, và Carl Eckart đã gợi ý một chiết suất [@davisson1927b].
 
 ::: figure fig:dbw-dg-refraction {fig=q1-11-dg-refraction width=0.9}
-Chùm 54 V bên trong và bên ngoài niken. Bên trong, sóng có bước sóng ngắn hơn, $\qty{0.149}{nm}$, và bị phản xạ trên các mặt nghiêng $\ang{22}$ so với mặt tinh thể (định luật Bragg). Ở bề mặt, nó lệch xa pháp tuyến, từ $\ang{44}$ bên trong thành $\ang{51}$ bên ngoài, và giữ nguyên thành phần dọc theo bề mặt.
+Chùm 54 V bên trong và bên ngoài niken. Bên trong, sóng có bước sóng ngắn hơn, $\qty{0.149}{nm}$, và bị phản xạ trên các mặt nghiêng $22^\circ$ so với mặt tinh thể (định luật Bragg). Ở bề mặt, nó lệch xa pháp tuyến, từ $44^\circ$ bên trong thành $51^\circ$ bên ngoài, và giữ nguyên thành phần dọc theo bề mặt.
 :::
 
 ::: check chk:dbw-davisson-germer
 1. Vì sao Davisson và Germer chặn các electron đã mất năng lượng trong tinh thể?
 2. Ở bậc hai, $n = 2$, chùm $\qty{54}{V}$ phải xuất hiện ở góc nào, với các hàng cách nhau $\qty{0.215}{nm}$?
-3. Một chùm cách tử được thấy ở $\theta = \ang{60}$ với các hàng cách nhau $\qty{0.215}{nm}$. Ở hiệu điện thế nào?
+3. Một chùm cách tử được thấy ở $\theta = 60^\circ$ với các hàng cách nhau $\qty{0.215}{nm}$. Ở hiệu điện thế nào?
 :::

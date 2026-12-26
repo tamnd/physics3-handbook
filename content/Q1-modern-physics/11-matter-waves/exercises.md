@@ -21,15 +21,15 @@ Molecules of C60 fly at $\qty{220}{m/s}$ towards a grating with slits $\qty{100}
 ## Davisson and Germer
 
 ::: exercise exr:dbw-grazing (A beam along the surface) {level=1 kind=computation}
-For rows $d$ apart, the first-order grating beam of @eq:dbw-sqrtv-sin lies along the surface, $\theta = \ang{90}$, at one voltage. (a) Find this voltage for $d = \qty{0.215}{nm}$ and for $d = \qty{0.124}{nm}$. (b) Compare with the voltages at $\theta = \ang{85}$ in @tbl:dbw-grating-beams. (c) What happens to the beam below this voltage?
+For rows $d$ apart, the first-order grating beam of @eq:dbw-sqrtv-sin lies along the surface, $\theta = 90^\circ$, at one voltage. (a) Find this voltage for $d = \qty{0.215}{nm}$ and for $d = \qty{0.124}{nm}$. (b) Compare with the voltages at $\theta = 85^\circ$ in @tbl:dbw-grating-beams. (c) What happens to the beam below this voltage?
 :::
 
 ::: exercise exr:dbw-65v (The 65 V beam) {level=2 kind=computation}
-In the {100} azimuth Davisson and Germer found a strong beam at $\qty{65}{V}$ and $\theta = \ang{44}$. The rows in this azimuth are also $\qty{0.215}{nm}$ apart. (a) Find the wavelength from @eq:dbw-electron-wavelength and the path difference $d\sin\theta$. (b) By how many percent does $d\sin\theta$ fall short of $\lambda$? Compare with the $\qty{54}{V}$ beam. (c) What in @sec:dbw-davisson-germer explains the shortfall?
+In the {100} azimuth Davisson and Germer found a strong beam at $\qty{65}{V}$ and $\theta = 44^\circ$. The rows in this azimuth are also $\qty{0.215}{nm}$ apart. (a) Find the wavelength from @eq:dbw-electron-wavelength and the path difference $d\sin\theta$. (b) By how many percent does $d\sin\theta$ fall short of $\lambda$? Compare with the $\qty{54}{V}$ beam. (c) What in @sec:dbw-davisson-germer explains the shortfall?
 :::
 
 ::: exercise exr:dbw-outlier (A point that does not fit) {level=3 kind=data}
-Use the {111} row of @tbl:dbw-grating-beams. (a) Compute $\sqrt{V}\sin\theta$ for the five points. (b) Find the mean and its spacing $d$ from @eq:dbw-sqrtv-sin, first with all five points and then without the point at $\ang{65}$. (c) By how many standard deviations of the other four does the $\ang{65}$ point lie off? (d) Would you leave it out? Give a reason that does not use the expected answer.
+Use the {111} row of @tbl:dbw-grating-beams. (a) Compute $\sqrt{V}\sin\theta$ for the five points. (b) Find the mean and its spacing $d$ from @eq:dbw-sqrtv-sin, first with all five points and then without the point at $65^\circ$. (c) By how many standard deviations of the other four does the $65^\circ$ point lie off? (d) Would you leave it out? Give a reason that does not use the expected answer.
 :::
 
 ## Electrons through foils

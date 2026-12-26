@@ -1,7 +1,7 @@
 ---
 title: Từng electron một
 source: content/Q1-modern-physics/11-matter-waves/04-dbw-one-at-a-time.md
-source_hash: "45138c75"
+source_hash: "26e9872a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Một tinh thể gửi một chùm gồm nhiều electron đi theo vài hướng
 
 Thí nghiệm Young với ánh sáng cần hai khe và một màn đặt xa (@sec:ifr-young). Với electron vài chục kilôvôn, bước sóng chỉ cỡ vài picômét, nên các khe phải hẹp và gần nhau, và các vân phải được phóng đại. Năm 1961, Claus Jönsson ở Tübingen cắt tới năm khe trên một màng kim loại mỏng, mỗi khe rộng chưa tới một micrômét và cách nhau chừng một micrômét [@jonsson1961]. Electron nhanh đi qua các khe, nhiều electron cùng lúc, và ông chụp được các vân giống như vân Young.
 
-Cách thứ hai để tách sóng là **lưỡng lăng kính electron**. Một sợi dây mảnh, dày cỡ một micrômét, được căng giữa hai bản nối đất và giữ ở một hiệu điện thế dương nhỏ. Electron đi qua một bên dây bị bẻ cong một chút về phía dây, và electron đi qua bên kia cũng vậy. Sau dây, hai phần chồng lên nhau như thể chúng đến từ hai nguồn, @fig:dbw-biprism. Dụng cụ này đóng vai lưỡng lăng kính Fresnel trong quang học.
+Cách thứ hai để tách sóng là lưỡng lăng kính electron. Một sợi dây mảnh, dày cỡ một micrômét, được căng giữa hai bản nối đất và giữ ở một hiệu điện thế dương nhỏ. Electron đi qua một bên dây bị bẻ cong một chút về phía dây, và electron đi qua bên kia cũng vậy. Sau dây, hai phần chồng lên nhau như thể chúng đến từ hai nguồn, @fig:dbw-biprism. Dụng cụ này đóng vai lưỡng lăng kính Fresnel trong quang học.
 
-::: figure fig:dbw-biprism {fig=q1-11-biprism width=0.9}
+::: figure fig:dbw-biprism {fig=q1-11-biprism width=1}
 Một lưỡng lăng kính electron, không theo tỉ lệ. Sợi dây tích điện bẻ hai nửa của sóng về phía nhau. Sau dây, chúng chồng lên nhau như thể đến từ hai nguồn ảo, và vân hình thành ở chỗ chúng chồng lên nhau.
 :::
 
@@ -40,7 +40,7 @@ Vậy các vân không đến từ những electron gặp nhau trên đường �
 
 Năm 1926, Max Born đề xuất cách hiểu sóng [@born1926]. Sóng không mang electron trải ra như một đám mây điện tích, và người ta không bao giờ tìm thấy electron bị vỡ thành từng mảnh. Sóng cho khả năng electron được tìm thấy ở đâu.
 
-Sóng của một hạt là một số phức $\psi(x, y, z)$ tại mỗi điểm, gọi là **biên độ xác suất**. Quy tắc Born biến nó thành một xác suất.
+Sóng của một hạt là một số phức $\psi(x, y, z)$ tại mỗi điểm, gọi là **biên độ xác suất**. **Quy tắc Born** biến nó thành một xác suất.
 
 ::: law law:dbw-born-rule (Quy tắc Born) {evidence=xp:dbw-tonomura lean="none: a postulate of quantum mechanics, tested by counting; Q2 states it for a general state"}
 Xác suất tìm thấy hạt trong một thể tích nhỏ $\mathrm{d}V$ quanh một điểm là

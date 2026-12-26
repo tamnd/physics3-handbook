@@ -8,7 +8,7 @@ Davisson and Germer used slow electrons that bounce back from the face of a crys
 
 The camera of 1928 is a long tube under a low vacuum, @fig:dbw-thomson-camera [@thomson1928]. An induction coil drives a discharge in the tube A, which makes cathode rays, that is, electrons. They pass through a fine tube B, $\qty{0.23}{mm}$ wide and $\qty{6}{cm}$ long, and strike a thin film at C. A photographic plate D, $L = \qty{32.5}{cm}$ further on, records where they land. A screen of willemite at E glows where the electrons hit, so that the beam can be checked before an exposure.
 
-::: figure fig:dbw-thomson-camera {fig=q1-11-thomson-camera width=0.9 alt="A schematic, not to scale, of a horizontal camera. At the left, a round bulb labelled A with a cathode inside; the word cathode stands to its left. A narrow tube labelled B, 6 cm long, leads to a thin vertical film labelled C. From C, a narrow cone opens to the right and reaches a vertical plate labelled D at the far right; a dimension line from C to D is marked L equals 32.5 cm. A small screen labelled E sits below the path in front of the plate."}
+::: figure fig:dbw-thomson-camera {fig=q1-11-thomson-camera width=1 alt="A schematic, not to scale, of a horizontal camera. At the left, a round bulb labelled A with a cathode inside; the word cathode stands to its left. A narrow tube labelled B, 6 cm long, leads to a thin vertical film labelled C. From C, a narrow cone opens to the right and reaches a vertical plate labelled D at the far right; a dimension line from C to D is marked L equals 32.5 cm. A small screen labelled E sits below the path in front of the plate."}
 Thomson's camera, redrawn and not to scale [@thomson1928]. Electrons from the discharge in A pass the fine tube B and the film C. The plate D records the rings at $L = \qty{32.5}{cm}$ from the film; the screen E shows the beam before an exposure.
 :::
 
@@ -32,7 +32,7 @@ $$ {#eq:dbw-ring}
 For electrons accelerated through $V$, $\lambda \propto 1/\sqrt{V}$, so each ring shrinks as $D \propto 1/\sqrt{V}$. A crystal has many sets of planes, and each gives a ring. In a cubic crystal with the side $a$ of the cube, the spacings are $d = a/\sqrt{h^2 + k^2 + l^2}$, where $h$, $k$ and $l$ are whole numbers. Aluminium and gold have atoms at the corners and the face centres of the cube. In such metals only the planes with $h$, $k$, $l$ all odd or all even reflect. So the first rings come from (111), (200), (220) and (311), with diameters in the ratios $\sqrt{3} : \sqrt{4} : \sqrt{8} : \sqrt{11}$.
 
 ::: figure fig:dbw-rings-powder {fig=q1-11-rings-powder width=1 alt="Two square panels side by side, each with a dark spot at the centre and four thin rings around it. The first two rings are close together and share the label 111, 200; the outer two are labelled 220 and 311. Panel a is labelled electrons, 40 kV, with rings of radius 7.7 to 14.7 mm. Panel b is labelled X-rays, with rings of radius 4.7 to 10.0 mm, in which the outer rings stand a little further out compared with the inner ring than in panel a. Each panel has a scale bar of 5 mm."}
-Simulated ring patterns of a gold film, computed from Bragg's law and not photographed. (a) Electrons of $\qty{40}{kV}$ on a plate $\qty{0.30}{m}$ behind the film. The angles stay below $\ang{3}$, so the radii keep the ratios $\sqrt{3} : \sqrt{4} : \sqrt{8} : \sqrt{11}$ of @eq:dbw-ring. (b) X-rays of molybdenum, $\qty{0.0709}{nm}$, on a plate $\qty{15}{mm}$ behind the film. Here $2\theta_\mathrm{B}$ runs from $\ang{17}$ to $\ang{34}$, the rule of small angles fails, and the outer rings lie further out than these ratios. Each panel has its own scale.
+Simulated ring patterns of a gold film, computed from Bragg's law and not photographed. (a) Electrons of $\qty{40}{kV}$ on a plate $\qty{0.30}{m}$ behind the film. The angles stay below $3^\circ$, so the radii keep the ratios $\sqrt{3} : \sqrt{4} : \sqrt{8} : \sqrt{11}$ of @eq:dbw-ring. (b) X-rays of molybdenum, $\qty{0.0709}{nm}$, on a plate $\qty{15}{mm}$ behind the film. Here $2\theta_\mathrm{B}$ runs from $17^\circ$ to $34^\circ$, the rule of small angles fails, and the outer rings lie further out than these ratios. Each panel has its own scale.
 :::
 
 ::: example ex:dbw-gold-ring (A ring of gold at 40 kV)
@@ -42,7 +42,7 @@ At $\qty{40}{kV}$ the correction of relativity matters at the level of 2 percent
 $$
 D = \frac{2L\lambda}{d} = \frac{2 \times \qty{300}{mm} \times \qty{6.0155e-3}{nm}}{\qty{0.23469}{nm}} = \qty{15.4}{mm}.
 $$
-The angle $2\theta_\mathrm{B}$ is only $\ang{1.5}$, so the small-angle form is good to better than 1 part in $10^3$.
+The angle $2\theta_\mathrm{B}$ is only $1.5^\circ$, so the small-angle form is good to better than 1 part in $10^3$.
 :::
 
 The tube of a student lab works in the same way. Electrons of 2 to $\qty{5}{kV}$ pass a film of graphite and light a screen on the far side of a glass bulb. Two rings appear, from planes of graphite $\qty{0.213}{nm}$ and $\qty{0.123}{nm}$ apart. When the voltage goes up, the rings shrink, as @eq:dbw-ring predicts.
@@ -74,7 +74,7 @@ k = D\sqrt{P\left(1 + \frac{eP}{2m_\mathrm{e}c^2}\right)}
 $$ {#eq:dbw-thomson-k}
 should be the same for every plate of one film. For the nine aluminium plates, $k$ runs from 414 to $\qty{447}{cm.V^{1/2}}$. Its mean is $434.2$ with a standard error of 4.0, and Thomson found 434. For the six gold plates, the mean is $399.4 \pm 3.6$, and Thomson found 399. The scatter, 2 to 3 percent for one plate, comes mostly from the spark gap. @fig:dbw-thomson-fit plots $D$ against $1/\sqrt{P(1 + eP/2m_\mathrm{e}c^2)}$, and the points lie on lines through the origin.
 
-::: figure fig:dbw-thomson-fit {fig=q1-11-thomson-fit width=0.9 alt="Two panels. Panel a: the ring diameter D in cm, from 0 to 3.5, against 1 over the square root of the voltage with the correction of relativity, from 0 to 0.008. Dots for aluminium and open circles for gold, between 0.004 and 0.0075, each set with a straight line from the origin; the aluminium line is a little steeper. Panel b: the residuals of the points from their lines in mm, from minus 2 to 2, against the same axis. All lie within 0.8 mm of zero except one aluminium dot at 0.0075, 1.5 mm below."}
+::: figure fig:dbw-thomson-fit {fig=q1-11-thomson-fit width=1 alt="Two panels. Panel a: the ring diameter D in cm, from 0 to 3.5, against 1 over the square root of the voltage with the correction of relativity, from 0 to 0.008. Dots for aluminium and open circles for gold, between 0.004 and 0.0075, each set with a straight line from the origin; the aluminium line is a little steeper. Panel b: the residuals of the points from their lines in mm, from minus 2 to 2, against the same axis. All lie within 0.8 mm of zero except one aluminium dot at 0.0075, 1.5 mm below."}
 Thomson's ring diameters from @tbl:dbw-thomson against $1/\sqrt{P(1 + eP/2m_\mathrm{e}c^2)}$. (a) The lines through the origin have the slopes $k = 434.2$ (aluminium) and 399.4 (gold), in $\mathrm{cm\,V^{1/2}}$. (b) The residuals are within $\qty{0.8}{mm}$, except the aluminium plate at $\qty{17500}{V}$, $\qty{1.5}{mm}$ below its line.
 :::
 

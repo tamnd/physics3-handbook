@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.63pt" height="89.24pt" viewBox="0 0 356.63 89.24">
-<!-- figure q1-11-biprism from figs/Q1/q1-11-biprism.py, function biprism; no label -->
-<metadata id="m3-figure">{"name": "q1-11-biprism", "source": "figs/Q1/q1-11-biprism.py", "function": "biprism", "labels": [], "sha256": "d7b420b1de1b32eac3f0ae1d9cd5893d09b957259223dcc41c1c0f90cb9c8830", "alt": "A schematic, not to scale, seen from above. A source at the left sends electron paths to the right. A small dot in the middle of the beam, labelled wire, has two horizontal lines above and below it labelled earthed plates. Paths above the wire bend down and paths below bend up, so that they cross in a shaded region on the right. Dashed lines traced back from the bent paths meet at two points above and below the source, labelled virtual sources. At the right, a screen shows short dark fringes in the shaded region."}</metadata>
+<!-- figure q1-11-biprism from figs/Q1/q1-11-biprism.py, function biprism; fig:dbw-biprism -->
+<metadata id="m3-figure">{"name": "q1-11-biprism", "source": "figs/Q1/q1-11-biprism.py", "function": "biprism", "labels": ["fig:dbw-biprism"], "sha256": "d7b420b1de1b32eac3f0ae1d9cd5893d09b957259223dcc41c1c0f90cb9c8830", "alt": "A schematic, not to scale, seen from above. A source at the left sends electron paths to the right. A small dot in the middle of the beam, labelled wire, has two horizontal lines above and below it labelled earthed plates. Paths above the wire bend down and paths below bend up, so that they cross in a shaded region on the right. Dashed lines traced back from the bent paths meet at two points above and below the source, labelled virtual sources. At the right, a screen shows short dark fringes in the shaded region."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

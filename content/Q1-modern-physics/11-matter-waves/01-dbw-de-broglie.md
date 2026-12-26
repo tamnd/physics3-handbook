@@ -14,7 +14,7 @@ Such a wave is called a **matter wave**, and $\lambda$ is the **de Broglie wavel
 
 The Planck constant is small, so a wavelength is large only when the momentum is tiny. A baseball of $\qty{0.145}{kg}$ at $\qty{40}{m/s}$ has $p = \qty{5.8}{kg.m/s}$ and $\lambda = \qty{1.1e-34}{m}$. That is $10^{-19}$ of the size of a proton. No slit or crystal can be made with spacings so small, so the wave of a ball never shows. An electron has a mass $10^{29}$ times smaller, and its wavelength can be as large as the spacing of atoms. @fig:dbw-wavelength-momentum puts the electron, the neutron, a molecule and the ball on one line.
 
-::: figure fig:dbw-wavelength-momentum {fig=q1-11-wavelength-momentum width=0.9 alt="A graph on logarithmic axes of the wavelength in metres, from 10 to the minus 36 to 10 to the minus 4, against the momentum in kilogram metres per second, from 10 to the minus 28 to 10 to the 0. A straight line falls from upper left to lower right. Dots on the line mark an electron at 54 eV, 0.167 nm, a neutron at room temperature, 0.180 nm, a C60 molecule at 220 metres per second, 2.5 pm, and a baseball at 40 metres per second, 1.1 times 10 to the minus 34 m. A grey horizontal band from 0.1 to 0.5 nm is labelled spacing of atoms in a crystal."}
+::: figure fig:dbw-wavelength-momentum {fig=q1-11-wavelength-momentum width=1 alt="A graph on logarithmic axes of the wavelength in metres, from 10 to the minus 36 to 10 to the minus 4, against the momentum in kilogram metres per second, from 10 to the minus 28 to 10 to the 0. A straight line falls from upper left to lower right. Dots on the line mark an electron at 54 eV, 0.167 nm, a neutron at room temperature, 0.180 nm, a C60 molecule at 220 metres per second, 2.5 pm, and a baseball at 40 metres per second, 1.1 times 10 to the minus 34 m. A grey horizontal band from 0.1 to 0.5 nm is labelled spacing of atoms in a crystal."}
 De Broglie's relation, @eq:dbw-de-broglie, on logarithmic axes: all particles lie on one line. The electron of Davisson and Germer and a neutron at room temperature have wavelengths like the spacing of atoms in a crystal (grey band). A crystal can therefore diffract them. The wavelength of a ball is far below anything that can be measured.
 :::
 
@@ -29,7 +29,7 @@ $$
 $$ {#eq:dbw-electron-wavelength}
 :::
 
-The number in the numerator is $h/\sqrt{2m_\mathrm{e}e \times \qty{1}{V}}$. So an electron of $\qty{150}{V}$ has a wavelength of $\qty{0.100}{nm}$, and the wavelength halves when the voltage grows four times. Davisson and Germer wrote the same rule as $\lambda = (150/V)^{1/2}$ in ångström units, $\qty{1}{\angstrom} = \qty{0.1}{nm}$ [@davisson1927b].
+The number in the numerator is $h/\sqrt{2m_\mathrm{e}e \times \qty{1}{V}}$. So an electron of $\qty{150}{V}$ has a wavelength of $\qty{0.100}{nm}$, and the wavelength halves when the voltage grows four times. Davisson and Germer wrote the same rule as $\lambda = (150/V)^{1/2}$ in units of the ångström, which is $\qty{0.1}{nm}$ [@davisson1927b].
 
 ::: example ex:dbw-electron-54 (An electron of 54 eV)
 Find the speed, the momentum and the wavelength of an electron accelerated through $\qty{54}{V}$.

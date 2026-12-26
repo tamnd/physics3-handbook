@@ -59,11 +59,11 @@ title: Solutions
 :::
 
 ::: answer exr:dbw-grazing
-(a) $\qty{32.5}{V}$ and $\qty{97.8}{V}$. (b) The table has 32.0 to $\qty{32.5}{V}$ and $\qty{97.5}{V}$ at $\ang{85}$. (c) Below this voltage there is no beam of first order.
+(a) $\qty{32.5}{V}$ and $\qty{97.8}{V}$. (b) The table has 32.0 to $\qty{32.5}{V}$ and $\qty{97.5}{V}$ at $85^\circ$. (c) Below this voltage there is no beam of first order.
 :::
 
 ::: solution exr:dbw-grazing
-(a) With $\sin\theta = 1$, @eq:dbw-sqrtv-sin gives $V = (\qty{1.2264}{nm}/d)^2 \times \qty{1}{V}$. For $d = \qty{0.215}{nm}$ that is $5.704^2 = \qty{32.5}{V}$, and for $d = \qty{0.124}{nm}$ it is $9.891^2 = \qty{97.8}{V}$. (b) At $\ang{85}$, $\sin\theta = 0.996$, so the beams should appear 0.8 percent above these voltages. The table has 32.0 and $\qty{32.5}{V}$ for the rows $\qty{0.215}{nm}$ apart and $\qty{97.5}{V}$ for those $\qty{0.124}{nm}$ apart. These are 1 to 2 percent lower than expected, the shortfall of @sec:dbw-davisson-germer. (c) Below this voltage $\lambda > d$ and the rule asks for $\sin\theta > 1$. The beam sinks into the surface and is gone.
+(a) With $\sin\theta = 1$, @eq:dbw-sqrtv-sin gives $V = (\qty{1.2264}{nm}/d)^2 \times \qty{1}{V}$. For $d = \qty{0.215}{nm}$ that is $5.704^2 = \qty{32.5}{V}$, and for $d = \qty{0.124}{nm}$ it is $9.891^2 = \qty{97.8}{V}$. (b) At $85^\circ$, $\sin\theta = 0.996$, so the beams should appear 0.8 percent above these voltages. The table has 32.0 and $\qty{32.5}{V}$ for the rows $\qty{0.215}{nm}$ apart and $\qty{97.5}{V}$ for those $\qty{0.124}{nm}$ apart. These are 1 to 2 percent lower than expected, the shortfall of @sec:dbw-davisson-germer. (c) Below this voltage $\lambda > d$ and the rule asks for $\sin\theta > 1$. The beam sinks into the surface and is gone.
 :::
 
 ::: answer exr:dbw-65v
@@ -75,11 +75,15 @@ title: Solutions
 :::
 
 ::: answer exr:dbw-outlier
-(b) With all five points, 5.635 and $d = \qty{0.2176}{nm}$; without the $\ang{65}$ point, 5.703 and $d = \qty{0.2150}{nm}$. (c) About 11 standard deviations.
+(b) With all five points, 5.635 and $d = \qty{0.2176}{nm}$; without the $65^\circ$ point, 5.703 and $d = \qty{0.2150}{nm}$. (c) About 11 standard deviations.
+:::
+
+::: hint exr:dbw-outlier
+For (c), find the standard deviation of the four products that agree, and divide the gap of the fifth from their mean by it. For (d), look at how the voltage changes from one angle to the next in each azimuth.
 :::
 
 ::: solution exr:dbw-outlier
-(a) The products are 5.679, 5.742, 5.715, 5.677 and 5.362, in the order of the table. (b) The mean of all five is 5.635, which gives $d = \qty{1.2264}{nm}/5.635 = \qty{0.2176}{nm}$. Without the last point the mean is 5.703 and $d = \qty{0.2150}{nm}$, the X-ray value. (c) The other four have the standard deviation 0.031. The last point lies $(5.703 - 5.362)/0.031 = 11$ standard deviations below them. (d) A point so far from the scatter of the rest of its own row points to a mistake in that one reading. The table shows one: at $\ang{65}$ the voltage, $\qty{35.0}{V}$, is lower than at $\ang{70}$, $\qty{36.5}{V}$. In the other two azimuths the voltage rises as the angle falls. That is a reason to leave the point out, or to measure it again, that does not use the value of $d$.
+(a) The products are 5.679, 5.742, 5.715, 5.677 and 5.362, in the order of the table. (b) The mean of all five is 5.635, which gives $d = \qty{1.2264}{nm}/5.635 = \qty{0.2176}{nm}$. Without the last point the mean is 5.703 and $d = \qty{0.2150}{nm}$, the X-ray value. (c) The other four have the standard deviation 0.031. The last point lies $(5.703 - 5.362)/0.031 = 11$ standard deviations below them. (d) A point so far from the scatter of the rest of its own row points to a mistake in that one reading. The table shows one: at $65^\circ$ the voltage, $\qty{35.0}{V}$, is lower than at $70^\circ$, $\qty{36.5}{V}$. In the other two azimuths the voltage rises as the angle falls. That is a reason to leave the point out, or to measure it again, that does not use the value of $d$.
 :::
 
 ::: answer exr:dbw-graphite-tube
@@ -124,6 +128,10 @@ title: Solutions
 
 ::: answer exr:dbw-which-path
 (a) About $\qty{272}{nm}$. (b) $\qty{2.4e-27}{kg.m/s}$ for the photon and $\qty{1.32e-23}{kg.m/s}$ for the electron. (c) Up to about $\qty{1.8e-4}{rad}$, the same as the angle between fringes, so the fringes wash out.
+:::
+
+::: hint exr:dbw-which-path
+A wave cannot locate an object to better than about its wavelength. A photon of wavelength $\lambda$ carries the momentum $h/\lambda$, and in a collision it can pass on about that much sideways.
 :::
 
 ::: solution exr:dbw-which-path

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="138.4pt" viewBox="0 0 373.66 138.4">
-<!-- figure q1-11-thomson-fit from figs/Q1/q1-11-thomson-fit.py, function thomson_fit; no label -->
-<metadata id="m3-figure">{"name": "q1-11-thomson-fit", "source": "figs/Q1/q1-11-thomson-fit.py", "function": "thomson_fit", "labels": [], "sha256": "ad87d4095e08e40fe253943f40eccaad69250d44a96844d6cbf331aff73496dd", "alt": "Two panels. Panel a: the ring diameter D in cm, from 0 to 3.5, against 1 over the square root of the voltage with the correction of relativity, from 0 to 0.008. Dots for aluminium and open circles for gold, between 0.004 and 0.0075, each set with a straight line from the origin; the aluminium line is a little steeper. Panel b: the residuals of the points from their lines in mm, from minus 2 to 2, against the same axis. All lie within 0.8 mm of zero except one aluminium dot at 0.0075, 1.5 mm below."}</metadata>
+<!-- figure q1-11-thomson-fit from figs/Q1/q1-11-thomson-fit.py, function thomson_fit; fig:dbw-thomson-fit -->
+<metadata id="m3-figure">{"name": "q1-11-thomson-fit", "source": "figs/Q1/q1-11-thomson-fit.py", "function": "thomson_fit", "labels": ["fig:dbw-thomson-fit"], "sha256": "ad87d4095e08e40fe253943f40eccaad69250d44a96844d6cbf331aff73496dd", "alt": "Two panels. Panel a: the ring diameter D in cm, from 0 to 3.5, against 1 over the square root of the voltage with the correction of relativity, from 0 to 0.008. Dots for aluminium and open circles for gold, between 0.004 and 0.0075, each set with a straight line from the origin; the aluminium line is a little steeper. Panel b: the residuals of the points from their lines in mm, from minus 2 to 2, against the same axis. All lie within 0.8 mm of zero except one aluminium dot at 0.0075, 1.5 mm below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.41pt" height="170.63pt" viewBox="0 0 364.41 170.63">
-<!-- figure q1-11-dg-grating-data from figs/Q1/q1-11-dg-grating-data.py, function dg_grating_data; no label -->
-<metadata id="m3-figure">{"name": "q1-11-dg-grating-data", "source": "figs/Q1/q1-11-dg-grating-data.py", "function": "dg_grating_data", "labels": [], "sha256": "67400692723f92a637102fade6b725e52690770739a8c1cf7206dc2598f2b4c3", "alt": "A graph of sine theta, from 0.80 to 1.05, against 1 over the square root of V, from 0.09 to 0.19. Two groups of points: eleven near 1 over root V of 0.15 to 0.18, from the azimuths 100 and 111, and five near 0.094 to 0.101, from the azimuth 110. Each group has a straight line through the origin, labelled d equals 0.215 nm and d equals 0.124 nm, with slopes 5.70 and 9.89. Most points lie a little below their line; one open circle at 0.169 lies further below."}</metadata>
+<!-- figure q1-11-dg-grating-data from figs/Q1/q1-11-dg-grating-data.py, function dg_grating_data; fig:dbw-dg-grating-data -->
+<metadata id="m3-figure">{"name": "q1-11-dg-grating-data", "source": "figs/Q1/q1-11-dg-grating-data.py", "function": "dg_grating_data", "labels": ["fig:dbw-dg-grating-data"], "sha256": "67400692723f92a637102fade6b725e52690770739a8c1cf7206dc2598f2b4c3", "alt": "A graph of sine theta, from 0.80 to 1.05, against 1 over the square root of V, from 0.09 to 0.19. Two groups of points: eleven near 1 over root V of 0.15 to 0.18, from the azimuths 100 and 111, and five near 0.094 to 0.101, from the azimuth 110. Each group has a straight line through the origin, labelled d equals 0.215 nm and d equals 0.124 nm, with slopes 5.70 and 9.89. Most points lie a little below their line; one open circle at 0.169 lies further below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

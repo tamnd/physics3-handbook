@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.08pt" height="121.1pt" viewBox="0 0 377.08 121.1">
-<!-- figure q1-11-two-slit from figs/Q1/q1-11-two-slit.py, function two_slit; no label -->
-<metadata id="m3-figure">{"name": "q1-11-two-slit", "source": "figs/Q1/q1-11-two-slit.py", "function": "two_slit", "labels": [], "sha256": "b8b94e7d9e32ded690d567df135d35823f124b01414a011cfed964757c5b01fa", "alt": "Three panels of the probability density against the position on the screen, with the same axes. Panel a, one slit at a time: two broad humps, one for each slit, side by side and overlapping, drawn as dashed curves. Panel b, both slits: a curve with many narrow peaks under a broad envelope, falling nearly to zero between the peaks near the middle. Panel c, both slits with a which-path detector: one smooth broad curve, the sum of the two humps of panel a, with no fringes."}</metadata>
+<!-- figure q1-11-two-slit from figs/Q1/q1-11-two-slit.py, function two_slit; fig:dbw-two-slit -->
+<metadata id="m3-figure">{"name": "q1-11-two-slit", "source": "figs/Q1/q1-11-two-slit.py", "function": "two_slit", "labels": ["fig:dbw-two-slit"], "sha256": "b8b94e7d9e32ded690d567df135d35823f124b01414a011cfed964757c5b01fa", "alt": "Three panels of the probability density against the position on the screen, with the same axes. Panel a, one slit at a time: two broad humps, one for each slit, side by side and overlapping, drawn as dashed curves. Panel b, both slits: a curve with many narrow peaks under a broad envelope, falling nearly to zero between the peaks near the middle. Panel c, both slits with a which-path detector: one smooth broad curve, the sum of the two humps of panel a, with no fringes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
