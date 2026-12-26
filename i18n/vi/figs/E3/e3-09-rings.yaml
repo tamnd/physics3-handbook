@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-09-rings.py in Vietnamese.
+'broad lamp': 'đèn rộng'
+'etalon': 'etalon'
+'lens': 'thấu kính'
+'screen': 'màn'
+'(a)~the set-up': '(a)~sơ đồ bố trí'
+'(b)~rings at $589.0\ \mathrm{nm}$': '(b)~vân tròn ở $589{,}0\ \mathrm{nm}$'
+'Two panels. (a) A sketch of the set-up, from the side: a broad lamp on the left sends light at many angles through an etalon, two glass plates a gap d apart. One ray at the angle theta bounces to and fro in the gap, and three parallel beams leave it. A lens brings them to one point on a screen one focal length f behind the lens, at the height f theta above the axis. (b) The rings on the screen, computed for light of 589.0 nanometres, d = 5.00 millimetres, R = 0.90 and f = 200 millimetres: thin bright rings on a dark ground, of radii about 1.19, 2.47, 3.29 and 3.94 millimetres, closer together farther out. The centre is dark. A scale below runs from minus 4 to 4 millimetres.': 'Hai hình. (a) Sơ đồ bố trí, nhìn từ bên cạnh: đèn rộng bên trái gửi ánh sáng theo nhiều góc qua etalon, hai bản thủy tinh cách nhau khe d. Một tia ở góc theta phản xạ qua lại trong khe, và ba chùm song song đi ra. Thấu kính đưa chúng tới một điểm trên màn đặt sau thấu kính một tiêu cự f, ở độ cao f theta trên trục. (b) Các vân tròn trên màn, tính cho ánh sáng 589,0 nanômét, d = 5,00 milimét, R = 0,90 và f = 200 milimét: các vân tròn sáng mảnh trên nền tối, bán kính khoảng 1,19, 2,47, 3,29 và 3,94 milimét, càng ra ngoài càng sít nhau. Tâm tối. Thước đo bên dưới chạy từ âm 4 đến 4 milimét.'

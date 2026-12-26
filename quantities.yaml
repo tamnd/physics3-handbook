@@ -4036,6 +4036,96 @@
   dim: 1
   unit: 1
   home: E3/09-fabry-perot
+- symbol: '\lambda'
+  name: wavelength of the light
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'd'
+  name: gap between the mirrors
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\Delta d'
+  name: change of the gap
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'n'
+  name: refractive index of the gap or of a film
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'm'
+  name: order of a peak
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'm_0'
+  name: order at the centre of the rings
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'm_1'
+  name: order of the first bright ring
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'p'
+  name: number of a bright ring from the centre
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'x'
+  name: ratio of the geometric series
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\theta'
+  name: angle of the beams from the normal
+  dim: 1
+  unit: rad
+  home: E3/09-fabry-perot
+- symbol: 'E_0'
+  name: incident field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/09-fabry-perot
+- symbol: 'E_\mathrm{t}'
+  name: transmitted field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/09-fabry-perot
+- symbol: 'I_0'
+  name: incident irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/09-fabry-perot
+- symbol: 'I_\mathrm{t}'
+  name: transmitted irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/09-fabry-perot
+- symbol: '\Delta\lambda'
+  name: difference of two wavelengths
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\Delta\nu'
+  name: difference of two frequencies
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: '\nu'
+  name: frequency of the light
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: 'y'
+  name: ratio cB/E of the fields at a plane in a stack
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
 
 # A1 Astronomy
 

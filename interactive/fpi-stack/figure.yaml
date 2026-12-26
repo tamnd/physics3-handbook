@@ -1,0 +1,108 @@
+# E3, chapter 9, fig:fpi-mirror. A quarter-wave stack air | (HL)^N | glass, made for 550 nm (eq:fpi-stack,
+# eq:fpi-stop-band): computed, not simulated, with the exact matrix of each film, no loss and the light along the
+# normal (R_stack of the calculations of the chapter). The glass has n_s = 1.52. The reader sets the number N of pairs
+# (0 to 15) and the indices n_H (1.6 to 2.6) and n_L (1.3 to 1.7). The readout gives Y_N = n_s (n_H / n_L)^{2N}, the
+# reflectance at 550 nm R = ((Y_N - 1)/(Y_N + 1))^2 and the edges of the stop band, lambda_0 / (1 +- Delta nu /
+# 2 nu_0) with Delta nu / nu_0 = (4 / pi) arcsin(|n_H - n_L| / (n_H + n_L)). The sentence says glass for N = 0, same
+# for n_H = n_L, low for n_H < n_L, and otherwise weak, good or mirror for R below 0.92 (aluminium), below 0.99, or
+# above. At the start values, N = 10, n_H = 2.35 (titanium dioxide) and n_L = 1.46 (silica), Y = 20 708,
+# R = 0.99981 and the band runs from 478 to 647 nm, as in the still picture e3-09-mirror.
+inputs:
+  - key: N
+    label:
+      en: "Number of pairs of films, <var>N</var>"
+      vi: "Số cặp lớp, <var>N</var>"
+    min: 0
+    max: 15
+    step: 1
+    start: 10
+  - key: nH
+    label:
+      en: "High index, <var>n</var><sub>H</sub> (2.35 for titanium dioxide)"
+      vi: "Chiết suất cao, <var>n</var><sub>H</sub> (2,35 với titan điôxit)"
+    min: 1.6
+    max: 2.6
+    step: 0.01
+    start: 2.35
+  - key: nL
+    label:
+      en: "Low index, <var>n</var><sub>L</sub> (1.46 for silica)"
+      vi: "Chiết suất thấp, <var>n</var><sub>L</sub> (1,46 với silic điôxit)"
+    min: 1.3
+    max: 1.7
+    step: 0.01
+    start: 1.46
+readout:
+  - key: Y
+    label:
+      en: "<var>Y</var><sub>N</sub> = <var>n</var><sub>s</sub>(<var>n</var><sub>H</sub>/<var>n</var><sub>L</sub>)<sup>2<var>N</var></sup>"
+      vi: "<var>Y</var><sub>N</sub> = <var>n</var><sub>s</sub>(<var>n</var><sub>H</sub>/<var>n</var><sub>L</sub>)<sup>2<var>N</var></sup>"
+    unit: ""
+    digits: 2
+  - key: R550
+    label:
+      en: "reflectance at 550 nm, <var>R</var> = ((<var>Y</var><sub>N</sub> − 1)/(<var>Y</var><sub>N</sub> + 1))<sup>2</sup>"
+      vi: "độ phản xạ ở 550 nm, <var>R</var> = ((<var>Y</var><sub>N</sub> − 1)/(<var>Y</var><sub>N</sub> + 1))<sup>2</sup>"
+    unit: ""
+    digits: 5
+  - key: lo
+    label:
+      en: "stop band from"
+      vi: "dải chắn từ"
+    unit: "nm"
+    digits: 0
+  - key: hi
+    label:
+      en: "to"
+      vi: "đến"
+    unit: "nm"
+    digits: 0
+say:
+  glass:
+    en: "With no films, the glass reflects {R550} of the light at every wavelength, as one bare face."
+    vi: "Khi không có lớp màng nào, thủy tinh phản xạ {R550} ánh sáng ở mọi bước sóng, như một mặt thủy tinh trần."
+  same:
+    en: "The two films have the same index, so each pair is half a wave thick at 550 nm and changes nothing there. The stack reflects {R550}, as bare glass does."
+    vi: "Hai lớp có cùng chiết suất, nên mỗi cặp lớp dày nửa bước sóng ở 550 nm và không làm thay đổi gì ở đó. Chồng màng phản xạ {R550}, như thủy tinh trần."
+  low:
+    en: "The film next to the air has the lower index, so each pair lowers Y, here to {Y}. The stack reflects only {R550} at 550 nm."
+    vi: "Lớp sát không khí có chiết suất thấp hơn, nên mỗi cặp lớp làm Y giảm, ở đây còn {Y}. Chồng màng chỉ phản xạ {R550} ở 550 nm."
+  weak:
+    en: "With N = {N}, Y rises to {Y}, so the stack reflects {R550} at 550 nm, less than aluminium. More pairs, or a larger contrast of index, raise Y."
+    vi: "Với N = {N}, Y tăng lên {Y}, nên chồng lớp phản xạ {R550} ở 550 nm, kém hơn nhôm. Thêm cặp lớp, hoặc tăng độ chênh lệch chiết suất, sẽ làm Y tăng."
+  good:
+    en: "With N = {N}, Y rises to {Y}, so the stack reflects {R550} at 550 nm, more than aluminium. Each extra pair divides 1 − R by about the square of the ratio of the indices, as 1 − R is close to 4/Y."
+    vi: "Với N = {N}, Y tăng lên {Y}, nên chồng lớp phản xạ {R550} ở 550 nm, hơn nhôm. Mỗi cặp lớp thêm vào chia 1 − R cho khoảng bình phương tỉ số hai chiết suất, vì 1 − R gần bằng 4/Y."
+  mirror:
+    en: "With N = {N}, Y rises to {Y}, so the stack reflects {R550} at 550 nm, far more than aluminium. The stop band reaches from {lo} to {hi} nm. Outside it the reflectance falls and swings in side lobes."
+    vi: "Với N = {N}, Y tăng lên {Y}, nên chồng lớp phản xạ {R550} ở 550 nm, hơn nhôm rất nhiều. Dải chắn trải từ {lo} đến {hi} nm. Ngoài dải này, độ phản xạ giảm và dao động lên xuống thành các thùy phụ."
+# The values come from eq:fpi-stack and eq:fpi-stop-band, computed with Python; R at 550, 450 and 700 nm from the
+# matrix of the films (Rm, R450, R700) agree with R_stack of the calculations of the chapter, and Rm with
+# eq:fpi-stack. TiO2 and SiO2: Y = 20 708 and R = 0.99981 for 10 pairs (ex:fpi-ten-pairs), 0.675 for 2 pairs, 0.978
+# for 5, 0.0426 for bare glass (N = 0); 0.860 (weak) for 3 pairs, 0.943 (good) for 4, 0.991 (mirror) for 6; the band
+# from 478 to 647 nm, Delta nu / nu_0 = 0.300. The model beetle of fig:fpi-beetle, 10 pairs of 1.7 and 1.5:
+# R = 0.806 and a band 8 percent wide, 529 to 573 nm. The largest contrast, 2.6 and 1.3, widens the band to 452 to
+# 702 nm. With n_H = n_L each pair is a half wave at 550 nm (R as bare glass), and with n_H < n_L, Y falls below n_s.
+checks:
+  - in: {N: 10, nH: 2.35, nL: 1.46}
+    out: {Y: 20708.26517908616, R550: 0.9998068590645225, Rm: 0.9998068590645225, R450: 0.42126988318070474, R700: 0.5421852930473849, dnu: 0.3001969882758365, lo: 478.2199114279031, hi: 647.1338104550335, say: "mirror"}
+  - in: {N: 0}
+    out: {Y: 1.52, R550: 0.042579994960947345, Rm: 0.042579994960947345, R450: 0.042579994960947345, say: "glass"}
+  - in: {N: 2}
+    out: {Y: 10.202429769329727, R550: 0.6748085298499199, Rm: 0.6748085298499198, R450: 0.5016789696766883, R700: 0.5152984669542221, say: "weak"}
+  - in: {N: 3}
+    out: {R550: 0.8595014849692725, say: "weak"}
+  - in: {N: 4}
+    out: {Y: 68.47998236717463, R550: 0.9432580532236807, say: "good"}
+  - in: {N: 5}
+    out: {Y: 177.41635514295453, R550: 0.9777061888328861, Rm: 0.9777061888328865, R450: 0.1403630924433675, R700: 0.26918664215948623, say: "good"}
+  - in: {N: 6}
+    out: {Y: 459.64619125397184, R550: 0.9913353966193427, say: "mirror"}
+  - in: {N: 15, nH: 2.6, nL: 1.3}
+    out: {Y: 1632087572.48, R550: 0.9999999975491511, Rm: 0.9999999975491511, R450: 0.8847749700506117, R700: 0.9959111043442207, lo: 452.1736371724005, hi: 701.8411554164369, say: "mirror"}
+  - in: {N: 10, nH: 1.7, nL: 1.5}
+    out: {Y: 18.577909134722155, R550: 0.806123929560276, Rm: 0.8061239295602762, dnu: 0.07962937107715494, lo: 528.940404140498, hi: 572.8060945282218, say: "weak"}
+  - in: {nH: 1.65, nL: 1.65}
+    out: {Y: 1.52, R550: 0.042579994960947345, Rm: 0.042579994960947345, R450: 0.058550725914577655, dnu: 0.0, say: "same"}
+  - in: {nH: 1.6, nL: 1.7}
+    out: {Y: 0.4521315500905443, R550: 0.14234448983287526, Rm: 0.14234448983287556, R450: 0.044460764186438816, lo: 539.5889220718184, hi: 560.8207343218731, say: "low"}
