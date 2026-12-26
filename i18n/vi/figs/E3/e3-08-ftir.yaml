@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-08-ftir.py in Vietnamese.
+'source': 'nguồn'
+'beam splitter': 'bản chia chùm'
+'fixed mirror': 'gương cố định'
+'moving mirror': 'gương di động'
+'sample': 'mẫu'
+'detector': 'đầu thu'
+'laser': 'laser'
+'computer': 'máy tính'
+'A plan of a Fourier transform infrared spectrometer, not to scale. On the left a hot lamp, the source, sends light to a lens that makes a parallel beam, drawn as a shaded band. The beam meets the beam splitter, a glass plate at 45 degrees. Half goes up to the fixed mirror and back; half goes on to the moving mirror on the right and back, and a double arrow there shows that this mirror moves along the beam. The returning beams go down together through the sample to the detector. A small laser above the input beam sends a dashed beam down to a small mirror that turns it into the infrared beam, so that it crosses the same interferometer. Below the beam splitter a second small mirror sends the laser beam to the right to its own small detector. Wires join both detectors to a box marked computer.': 'Sơ đồ máy quang phổ hồng ngoại biến đổi Fourier, không theo tỉ lệ. Bên trái, đèn nóng, tức nguồn, chiếu ánh sáng tới thấu kính tạo chùm song song, vẽ bằng dải tô bóng. Chùm gặp bản chia chùm, tấm thủy tinh nghiêng 45 độ. Một nửa đi lên gương cố định rồi quay lại; nửa kia đi tiếp tới gương di động ở bên phải rồi quay lại, và mũi tên hai đầu ở đó cho thấy gương này dịch chuyển dọc theo chùm. Các chùm quay về cùng đi xuống qua mẫu tới đầu thu. Laser nhỏ phía trên chùm vào chiếu chùm nét đứt xuống gương nhỏ, gương này đưa chùm laser vào chùm hồng ngoại để nó đi qua cùng giao thoa kế. Bên dưới bản chia chùm, gương nhỏ thứ hai đưa chùm laser sang phải tới đầu thu nhỏ riêng. Dây nối cả hai đầu thu với hộp ghi máy tính.'

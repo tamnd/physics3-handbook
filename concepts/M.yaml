@@ -1647,3 +1647,51 @@
     en: [nonholonomic constraints]
   home: M3/01-constraints/04-cns-rolling
   prerequisites: [holonomic-constraint, rolling-without-slipping]
+- id: virtual-displacement
+  term:
+    en: virtual displacement
+    vi: dịch chuyển ảo
+  forms:
+    en: [virtual displacements]
+  home: M3/01-constraints/05-cns-virtual-displacement
+  prerequisites: [generalized-coordinates, holonomic-constraint]
+- id: ideal-constraint
+  term:
+    en: ideal constraint
+    vi: liên kết lí tưởng
+  forms:
+    en: [ideal constraints]
+  home: M3/01-constraints/05-cns-virtual-displacement
+  prerequisites: [virtual-displacement, work]
+- id: principle-of-virtual-work
+  term:
+    en: principle of virtual work
+    vi: nguyên lí công ảo
+  home: M3/01-constraints/06-cns-virtual-work
+  prerequisites: [ideal-constraint, static-equilibrium]
+- id: generalized-force
+  term:
+    en: generalized force
+    vi: lực suy rộng
+  forms:
+    en: [generalized forces]
+  home: M3/01-constraints/06-cns-virtual-work
+  prerequisites: [principle-of-virtual-work, generalized-coordinates, potential-energy]
+- id: dalembert-principle
+  term:
+    en: d'Alembert's principle
+    vi: nguyên lí d'Alembert
+  home: M3/01-constraints/07-cns-dalembert
+  prerequisites: [principle-of-virtual-work, inertial-force]
+- id: lagrangian
+  term:
+    en: Lagrangian
+    vi: hàm Lagrange
+  home: M3/02-the-lagrangian/01-lag-from-dalembert
+  prerequisites: [kinetic-energy, potential-energy, generalized-coordinates]
+- id: lagranges-equations
+  term:
+    en: Lagrange's equations
+    vi: phương trình Lagrange
+  home: M3/02-the-lagrangian/01-lag-from-dalembert
+  prerequisites: [dalembert-principle, lagrangian, generalized-force]

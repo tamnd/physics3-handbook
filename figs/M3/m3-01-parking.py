@@ -55,7 +55,7 @@ def car(c, p, psi, **kw):
 def parking(c):
     c.view(-6.7, 10.4, -0.45, 5.5)
     ph.ground(c, -6.6, 10.3, 0.0)
-    for x in (-5.5, 5.1):
+    for x in (-5.5, 5.7):
         car(c, np.array([x, 1.0]), 0.0, color="muted", width=ph.PART, fill=tint("muted", 0.8))
     car(c, START, 0.0, color="ink", width=style.CTRL, dash="dashed")
     car(c, MID[0], MID[1], color="ink", width=style.CTRL, dash="dashed")

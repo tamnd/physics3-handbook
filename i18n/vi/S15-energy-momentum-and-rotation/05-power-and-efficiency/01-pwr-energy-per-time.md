@@ -82,7 +82,7 @@ Kiểm tra: hai đáp án khớp nhau, vì $0{,}10 \times \qty{3.6}{MJ} = \qty{0
 Cùng ý tưởng đó cho công suất của vận động viên chạy nước rút. Thời gian từng chặng 10 m trong trận chung kết ở Berlin năm 2009 cho tốc độ của Usain Bolt [@graubner2011], như ở @fig:msr-bolt-splits. Mỗi thời gian từng chặng có độ bất định \qty{0.02}{s}.
 
 ::: example ex:pwr-bolt (Giây đầu tiên của Bolt)
-Bolt tới mốc 10 m lúc \qty{1.734}{s} sau khi đạp rời bàn đạp xuất phát. Lấy khối lượng của anh là \qty{94}{kg}, ước lượng ở @ex:snd-bolt, vì bộ số liệu không cho khối lượng. Tìm động năng của anh gần cuối giây đầu tiên, và công suất trung bình đã tạo ra động năng đó, @fig:pwr-bolt.
+Bolt tới mốc 10 m lúc \qty{1.734}{s} sau khi đạp rời bàn đạp xuất phát. Lấy khối lượng của anh là \qty{94}{kg}, ước lượng ở @ex:snd-bolt, vì bộ dữ liệu không cho khối lượng. Tìm động năng của anh gần cuối giây đầu tiên, và công suất trung bình đã tạo ra động năng đó, @fig:pwr-bolt.
 
 Dữ kiện: $\Delta x = \qty{10}{m}$; $\Delta t = \qty{1.734}{s}$; $m = \qty{94}{kg}$.
 
