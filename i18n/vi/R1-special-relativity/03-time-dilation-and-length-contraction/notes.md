@@ -17,7 +17,7 @@ Rossi và Hall gửi bài báo của họ vào tháng 12 năm 1940 [@rossi1941].
 :::
 
 ::: note {for=history}
-Frisch và Smith thực hiện phép đo cho một bộ phim của Ủy ban Khoa học Vật lí (Physical Science Study Committee), "Time Dilation: An Experiment with Mu-Mesons", làm năm 1962 [@frisch1963]. Bài báo của họ trên *American Journal of Physics* trình bày các chi tiết cho giáo viên. Một lần đo trên đỉnh núi, trong bài báo là 559 lần đếm, xuất hiện trong phim là 570. Bài báo liệt kê từng lần đo, và @fig:tdl-fs-counts dùng danh sách đó.
+Frisch và Smith thực hiện phép đo cho một bộ phim của Ủy ban Nghiên cứu Khoa học Vật lí (Physical Science Study Committee), "Time Dilation: An Experiment with Mu-Mesons", làm năm 1962 [@frisch1963]. Bài báo của họ trên *American Journal of Physics* trình bày các chi tiết cho giáo viên. Một lần đo trên đỉnh núi, trong bài báo là 559 lần đếm, xuất hiện trong phim là 570. Bài báo liệt kê từng lần đo, và @fig:tdl-fs-counts dùng danh sách đó.
 :::
 
 ::: note {for=history}
