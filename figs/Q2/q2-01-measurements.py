@@ -1,8 +1,7 @@
-"""Q2, Chapter 1, fig:wfn-measurements. 200 simulated places of a particle in the lowest state of a box 1 nm wide, in 20
-bars, with the expected count of each bar and the range from the mean minus to the mean plus one standard deviation.
-
-The places come from the generator lot of _q2_01 with the seed 2013, by rejection; they are not measured data.
-Asserted: the mean 0.496 nm and the standard deviation 0.179 nm of the text, and 0.181 nm of the theory.
+"""Q2, Chapter 1, fig:wfn-measurements. 200 simulated places of a particle in the lowest state of a box 1 nm wide, in
+20 bars, with the expected count of each bar and the range from the mean minus to the mean plus one standard
+deviation. The places come from the generator lot of _q2_01 with the seed 2013, by rejection; they are not measured
+data. Asserted: the mean 0.496 nm and the standard deviation 0.179 nm of the text, and 0.181 nm of the theory.
 """
 
 import math

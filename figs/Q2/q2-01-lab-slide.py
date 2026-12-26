@@ -1,16 +1,16 @@
 """Q2, Chapter 1, fig:wfn-lab-slide. (a) Two razor blades held flat together, one shifted along the other. (b) The two
-scratches in the black paint of a slide, 47 mm long and shifted by 8 mm (to scale along the slide); their distance, 0.1 mm,
-is drawn much too large. Three circles show the laser spot, 3 mm wide.
+scratches in the black paint of a slide, 47 mm long and shifted by 8 mm (to scale along the slide); their distance,
+0.1 mm, is drawn much too large. Three circles show the laser spot, 3 mm wide.
 """
 
 from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph
 
-ALT = ("Panel a: two flat blades, one in front of the other, the front one shifted to the right, with their edges at the "
-       "bottom on one level. A dimension arrow marks the shift of 8 millimetres. Panel b: a long dark rectangle, the "
-       "painted slide, with two thin bright lines along it, line 1 a little above line 2 and starting further to the "
-       "left. Three circles are drawn on the lines: the left one covers only line 1, the middle one both lines, the "
-       "right one only line 2.")
+ALT = ("Panel a: two flat blades, one in front of the other, the front one shifted to the right, with their "
+       "edges at the bottom on one level. A dimension arrow marks the shift of 8 millimetres. Panel b: a long "
+       "dark rectangle, the painted slide, with two thin bright lines along it, line 1 a little above line 2 and "
+       "starting further to the left. Three circles are drawn on the lines: the left one covers only line 1, the "
+       "middle one both lines, the right one only line 2.")
 
 
 @figure("q2-01-lab-slide", size=(FULL, 1.9), panels=2, alt=ALT)

@@ -1,7 +1,7 @@
 """Q2, Chapter 1, fig:wfn-hill. An electron packet of 1.0 eV with the width 1.5 nm meets a thin hill of 1.2 eV,
-exp(-x^2/(2 w^2)) with w = 0.15 nm, computed by cross() of _q2_01b. (a) The density at 0 and at 30 fs. (b) The mean place,
-and the path of a ball of the same energy, which turns back at the hill. Asserted: half of the packet passes, and the
-mean stays within 0.3 nm of the hill after 20 fs.
+exp(-x^2/(2 w^2)) with w = 0.15 nm, computed by cross() of _q2_01b. (a) The density at 0 and at 30 fs. (b) The mean
+place, and the path of a ball of the same energy, which turns back at the hill. Asserted: half of the packet passes,
+and the mean stays within 0.3 nm of the hill after 20 fs.
 """
 
 import sys
@@ -12,11 +12,11 @@ from phb.figlib import physics as ph
 sys.path.insert(0, "figs/Q2")
 from _q2_01b import V, cross  # noqa: E402
 
-ALT = ("Two panels. Panel a: a density over x. A dashed bell near minus 9 nanometres is the packet at the start. A solid "
-       "curve has two bells, one near minus 8 and one near plus 8.5 nanometres, each about half as high. Between them "
-       "stands a thin grey hill at 0. Panel b: the mean place against the time from 0 to 30 femtoseconds. The solid "
-       "curve rises in a straight line from minus 9, bends near 15 femtoseconds and stays at 0. A dashed line rises "
-       "with it and turns back at the hill, down to minus 9.")
+ALT = ("Two panels. Panel a: a density over x. A dashed bell near minus 9 nanometres is the packet at the start. "
+       "A solid curve has two bells, one near minus 8 and one near plus 8.5 nanometres, each about half as high. "
+       "Between them stands a thin grey hill at 0. Panel b: the mean place against the time from 0 to 30 "
+       "femtoseconds. The solid curve rises in a straight line from minus 9, bends near 15 femtoseconds and "
+       "stays at 0. A dashed line rises with it and turns back at the hill, down to minus 9.")
 XS, D0, D1, MEANS, RIGHT = cross(1.2, 0.15)
 assert 0.49 < RIGHT < 0.51, RIGHT
 assert all(abs(m) < 0.3 for t, m in MEANS if t >= 20)

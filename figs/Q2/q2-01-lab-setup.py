@@ -1,14 +1,14 @@
-"""Q2, Chapter 1, fig:wfn-lab-setup. The lab from the side, not to scale: the laser on a book, the slide against a ruler at the
-edge of the table, the wall 3 m away with the pattern spread up and down.
+"""Q2, Chapter 1, fig:wfn-lab-setup. The lab from the side, not to scale: the laser on a book, the slide against a
+ruler at the edge of the table, the wall 3 m away with the pattern spread up and down.
 """
 
 from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph
 
-ALT = ("A side view. On a table lies a book with a laser on it. Its level beam meets an upright slide that stands against "
-       "a ruler near the edge of the table. Behind the slide the light spreads up and down and reaches a wall far to "
-       "the right, where short bright stripes lie one above the other. A dimension arrow marks the distance L from the "
-       "slide to the wall.")
+ALT = ("A side view. On a table lies a book with a laser on it. Its level beam meets an upright slide that "
+       "stands against a ruler near the edge of the table. Behind the slide the light spreads up and down and "
+       "reaches a wall far to the right, where short bright stripes lie one above the other. A dimension arrow "
+       "marks the distance L from the slide to the wall.")
 
 
 @figure("q2-01-lab-setup", size=(FULL, 2.1), alt=ALT)

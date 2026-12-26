@@ -1,7 +1,7 @@
 /* Q2, chapter 1, fig:wfn-flow. The density of a free Gaussian packet of an electron (1.0 eV, width 1 nm at the start)
    at the time t of the reader, with the marks at 3 nm and at x2. P is the probability between the marks and j1, j2 are
-   the currents there, j = rho (v + (x - v t) s^2 t/(tau^2 sigma^2)), eq:wfn-current-phase for this packet. net = j1 - j2
-   is the change of P in a femtosecond, eq:wfn-continuity. Same numbers as figs/Q2/_q2_01b.py. */
+   the currents there, j = rho (v + (x - v t) s^2 t/(tau^2 sigma^2)), eq:wfn-current-phase for this packet. net =
+   j1 - j2 is the change of P in a femtosecond, eq:wfn-continuity. Same numbers as figs/Q2/_q2_01b.py. */
 phbFigure("wfn-current", (function () {
   var HM = 1.054571817e-34 / 9.1093837139e-31 * 1e3;                                // hbar/m in nm^2/fs
   var K0 = Math.sqrt(2 * 9.1093837139e-31 * 1.602176634e-19) / 1.054571817e-34 * 1e-9, V = HM * K0, TAU = 2 / HM;

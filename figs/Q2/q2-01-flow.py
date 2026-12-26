@@ -1,5 +1,6 @@
-"""Q2, Chapter 1, fig:wfn-flow. The packet of _q2_01b at 4.0, 7.5 and 10 fs, with two marks at 3 and 6 nm, the probability
-between them (shaded, in the caption) and the currents at the marks as arrows. Asserted: the numbers of the text.
+"""Q2, Chapter 1, fig:wfn-flow. The packet of _q2_01b at 4.0, 7.5 and 10 fs, with two marks at 3 and 6 nm, the
+probability between them (shaded, in the caption) and the currents at the marks as arrows. Asserted: the numbers of
+the text.
 """
 
 import sys
@@ -10,11 +11,11 @@ from phb.figlib import physics as ph
 sys.path.insert(0, "figs/Q2")
 from _q2_01b import cur, inside, rho  # noqa: E402
 
-ALT = ("Three panels with the same bell-shaped density over x and two upright dashed marks at 3 and 6 nanometres. At "
-       "4 femtoseconds the front of the bell has passed the left mark, and an arrow to the right stands there. At 7.5 "
-       "femtoseconds the bell is between the marks, and two short equal arrows to the right stand at them. At 10 "
-       "femtoseconds most of the bell has reached the right mark, and an arrow stands only there. The part between "
-       "the marks is shaded.")
+ALT = ("Three panels with the same bell-shaped density over x and two upright dashed marks at 3 and 6 "
+       "nanometres. At 4 femtoseconds the front of the bell has passed the left mark, and an arrow to the right "
+       "stands there. At 7.5 femtoseconds the bell is between the marks, and two short equal arrows to the right "
+       "stand at them. At 10 femtoseconds most of the bell has reached the right mark, and an arrow stands only "
+       "there. The part between the marks is shaded.")
 X1, X2 = 3.0, 6.0
 TIMES = [(4.0, "4.0"), (7.5, "7.5"), (10.0, "10")]
 P = [inside(X1, X2, t) for t, _ in TIMES]

@@ -1,5 +1,6 @@
-"""Q2, Chapter 1, fig:wfn-momentum. Two Gaussian states of an electron, s = 0.1 and 0.2 nm: the density in position and the
-density in momentum, a Gaussian with the width hbar/(2s) = 5.27 and 2.64 in 10^-25 kg m/s (eq:wfn-gaussian-dp, asserted).
+"""Q2, Chapter 1, fig:wfn-momentum. Two Gaussian states of an electron, s = 0.1 and 0.2 nm: the density in position
+and the density in momentum, a Gaussian with the width hbar/(2s) = 5.27 and 2.64 in 10^-25 kg m/s (eq:wfn-gaussian-dp,
+asserted).
 """
 
 import sys
@@ -10,10 +11,10 @@ from phb.figlib import physics as ph
 sys.path.insert(0, "figs/Q2")
 from _q2_01b import HB, bell  # noqa: E402
 
-ALT = ("Four panels in two rows. Upper row: a narrow high bell over the position x on the left, and a broad low bell "
-       "over the momentum p on the right. Lower row: a bell twice as broad and half as high over x on the left, and a "
-       "bell half as broad and twice as high over p on the right. In each panel a double arrow marks one standard "
-       "deviation to both sides.")
+ALT = ("Four panels in two rows. Upper row: a narrow high bell over the position x on the left, and a broad low "
+       "bell over the momentum p on the right. Lower row: a bell twice as broad and half as high over x on the "
+       "left, and a bell half as broad and twice as high over p on the right. In each panel a double arrow marks "
+       "one standard deviation to both sides.")
 WIDTHS = [(0.1, HB / 2 / 0.1e-9 * 1e25), (0.2, HB / 2 / 0.2e-9 * 1e25)]
 assert [f"{p:.2f}" for _, p in WIDTHS] == ["5.27", "2.64"]
 

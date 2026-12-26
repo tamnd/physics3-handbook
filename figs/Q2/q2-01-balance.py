@@ -1,5 +1,5 @@
-"""Q2, Chapter 1, fig:wfn-balance. A density cut out of card that balances at its mean. The density is x^2 e^(-x)/2, with
-the top at 2 and the mean at 3, both asserted.
+"""Q2, Chapter 1, fig:wfn-balance. A density cut out of card that balances at its mean. The density is x^2 e^(-x)/2,
+with the top at 2 and the mean at 3, both asserted.
 """
 
 import math
@@ -7,9 +7,9 @@ import math
 from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph
 
-ALT = ("A density over the axis x, cut out of card. It rises steeply to its top on the left and falls slowly in a long"
-       " tail to the right. A dashed line goes down from the top, marked most probable. To the right of it a pointed "
-       "support carries the card from below at the mean value of x.")
+ALT = ("A density over the axis x, cut out of card. It rises steeply to its top on the left and falls slowly in "
+       "a long tail to the right. A dashed line goes down from the top, marked most probable. To the right of it "
+       "a pointed support carries the card from below at the mean value of x.")
 
 
 def f(x):

@@ -8,11 +8,11 @@ import math
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-ALT = ("Three graphs of the light in lux against the height on the wall from minus 60 to 60 millimetres. Panel a, slit 1: "
-       "one broad hump with the top at 11 lux. Panel b, both slits: high narrow peaks, 50 lux at the centre and about 28 "
-       "beside it, with dark places between them. Panel c, slit 2: one broad hump with the top at 14. Dots mark the "
-       "centre and the place at minus 9.5 millimetres. The second dot lies near 10 in panels a and c and at zero in panel "
-       "b.")
+ALT = ("Three graphs of the light in lux against the height on the wall from minus 60 to 60 millimetres. Panel "
+       "a, slit 1: one broad hump with the top at 11 lux. Panel b, both slits: high narrow peaks, 49 lux at the "
+       "centre and about 28 beside it, with dark places between them. Panel c, slit 2: one broad hump with the "
+       "top at 14. Dots mark the centre and the place at minus 9.5 millimetres. The second dot lies near 10 in "
+       "panels a and c and at zero in panel b.")
 LL, D, A1, A2 = 650e-9 * 3.05 * 1e6, 0.104, 0.040, 0.044             # mm^2, mm, mm, mm
 GAP = LL / D
 TOP = 11.1
@@ -45,7 +45,8 @@ for got, want in zip(READ, ((11.1, 9.6), (47.7, 1.2), (14.0, 11.3))):
 def lab_patterns(*panels):
     for c, (s, words) in zip(panels, CASES):
         g = ph.Frame(c, (-60, 60), (0, 55), box=(0, 0, 3.8, 2.8))
-        g.axes("y", "E" if c is panels[0] else "", "mm", "lux", xticks=[-40, 0, 40], yticks=[0, 20, 40], over=(0.05, 0.08))
+        g.axes("y", "E" if c is panels[0] else "", "mm", "lux", xticks=[-40, 0, 40], yticks=[0, 20, 40],
+               over=(0.05, 0.08))
         g.curve(lambda y, s=s: light(y, s), n=481, color="accent", width=style.CURVE)
         for y in (0, -GAP / 2):
             c.point(g(y, light(y, s)), r=2.4, color="ink")

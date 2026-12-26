@@ -1,5 +1,6 @@
-"""Q2, Chapter 1, fig:wfn-far-screen. A scheme, not to scale: an electron leaves the slits with the sideways momentum p_x and
-lands on a far screen at the angle p_x/p. The curve on the screen is both(t) of _q2_01, the pattern of two slits.
+"""Q2, Chapter 1, fig:wfn-far-screen. A scheme, not to scale: an electron leaves the slits with the sideways momentum
+p_x and lands on a far screen at the angle p_x/p. The curve on the screen is both(t) of _q2_01, the pattern of two
+slits.
 """
 
 import sys
@@ -9,10 +10,10 @@ from phb.figlib import WIDE, figure, style
 sys.path.insert(0, "figs/Q2")
 from _q2_01 import GAP, both  # noqa: E402
 
-ALT = ("A scheme from the side. On the left a wall with two narrow slits. From the middle between them a straight line "
-       "rises at a small angle theta to a screen far away on the right. An arrow p along the line has a level part and "
-       "a short upright part p x. To the right of the screen a curve with stripes under a broad hump is drawn along the "
-       "screen, marked as the square of Phi.")
+ALT = ("A scheme from the side. On the left a wall with two narrow slits. From the middle between them a "
+       "straight line rises at a small angle theta to a screen far away on the right. An arrow p along the line "
+       "has a level part and a short upright part p x. To the right of the screen a curve with stripes under a "
+       "broad hump is drawn along the screen, marked as the square of Phi.")
 
 
 @figure("q2-01-far-screen", size=(WIDE, 2.4), alt=ALT)

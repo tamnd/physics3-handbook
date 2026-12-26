@@ -2,8 +2,9 @@
 
 from phb.figlib import WIDE, figure, style
 
-ALT = ("A line with four upright marks A, B, C and D at equal distances. An arrow at each mark shows the current: at A to "
-       "the right, 0.030, at B to the right, 0.050, at C to the right, 0.010, and at D to the left, minus 0.010.")
+ALT = ("A line with four upright marks A, B, C and D at equal distances. An arrow at each mark shows the "
+       "current: at A to the right, 0.030, at B to the right, 0.050, at C to the right, 0.010, and at D to the "
+       "left, minus 0.010.")
 MARKS = [("A", "0.030"), ("B", "0.050"), ("C", "0.010"), ("D", "-0.010")]
 
 

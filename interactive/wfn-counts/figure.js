@@ -1,7 +1,8 @@
 /* Q2, chapter 1, fig:wfn-histogram. N simulated electrons behind two slits, sorted into 50 strips, each a tenth of a
    stripe wide. The generator, the seed and the rejection are of throw() in figs/Q2/_q2_01.py, so N = 6235 gives
-   the still picture. The height of a bar is its part n/N of the electrons. The curve is the probability p of a strip, and
-   the band is p plus and minus sqrt(p (1 - p)/N), eq:wfn-scatter. p is integrated over each strip by Simpson's rule. */
+   the still picture. The height of a bar is its part n/N of the electrons. The curve is the probability p of a strip,
+   and the band is p plus and minus sqrt(p (1 - p)/N), eq:wfn-scatter. p is integrated over each strip by
+   Simpson's rule. */
 phbFigure("wfn-counts", (function () {
   var LAM = 6.62607015e-34 / Math.sqrt(2 * 9.1093837139e-31 * 600 * 1.602176634e-19) * 1e12, D = 272, A = 62;
   var GAP = LAM / D, R = 2.5 * GAP, B = GAP / 10, W = 400, H = 240, X0 = 44, X1 = 388, Y0 = 200, Y1 = 26, TOP = 0.08;

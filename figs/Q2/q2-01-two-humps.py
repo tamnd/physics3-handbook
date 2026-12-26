@@ -1,5 +1,6 @@
-"""Q2, Chapter 1, fig:wfn-two-humps. The density directly behind the two slits of Bach and others (2013), its mean at 0 and
-the range of one standard deviation to both sides, sqrt(d^2/4 + a^2/12) = 137 nm (eq:wfn-slits-spread, asserted).
+"""Q2, Chapter 1, fig:wfn-two-humps. The density directly behind the two slits of Bach and others (2013), its mean at
+0 and the range of one standard deviation to both sides, sqrt(d^2/4 + a^2/12) = 137 nm (eq:wfn-slits-spread,
+asserted).
 """
 
 import math

@@ -1,6 +1,6 @@
-"""Q2, Chapter 1, fig:wfn-packet. The packet of _q2_01b at the start, moved to x = 5 nm: the real and the imaginary part, and
-the density with the current. The current is divided by the speed hbar k/m, so it equals the density at this moment
-(asserted for the packet at t = 0) and is drawn a little lower to be seen.
+"""Q2, Chapter 1, fig:wfn-packet. The packet of _q2_01b at the start, moved to x = 5 nm: the real and the imaginary
+part, and the density with the current. The current is divided by the speed hbar k/m, so it equals the density at this
+moment (asserted for the packet at t = 0) and is drawn a little lower to be seen.
 """
 
 import math
@@ -12,10 +12,10 @@ from phb.figlib import physics as ph
 sys.path.insert(0, "figs/Q2")
 from _q2_01b import K0, V, cur, rho  # noqa: E402
 
-ALT = ("Two graphs one above the other along x. The upper one shows a short train of waves that moves to the right. "
-       "The solid curve is the real part and the dashed curve is the imaginary part, shifted by a quarter of a wave to "
-       "the right. The lower one shows two bell curves of the same shape and place, the thin one the density and the "
-       "thick one, a little lower, the current.")
+ALT = ("Two graphs one above the other along x. The upper one shows a short train of waves that moves to the "
+       "right. The solid curve is the real part and the dashed curve is the imaginary part, shifted by a quarter "
+       "of a wave to the right. The lower one shows two bell curves of the same shape and place, the thin one "
+       "the density and the thick one, a little lower, the current.")
 assert abs(cur(0.7, 0) / V - rho(0.7, 0)) < 1e-12
 
 
