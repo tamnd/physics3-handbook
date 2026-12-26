@@ -33,7 +33,7 @@ title: Notes
 
 ## Uses today
 
-- **Speed limits.** Limits of $\qty{30}{km/h}$ near schools and homes come from two results of this chapter. The stopping distance grows as the square of the speed, and a slightly faster car still hits at high speed.
+- **Speed limits.** Limits of $\qty{30}{km/h}$ near schools and homes come from two results of this chapter. The braking distance grows as the square of the speed, and a slightly faster car still hits at high speed.
 - **Two-second gaps.** The Highway Code of Great Britain asks drivers on fast roads to stay at least two seconds behind the car in front [@dft-highway-code].
 - **Crash ratings.** Programmes of crash tests in many countries rate new cars from tests like NHTSA test 10146. They use the HIC and the chest readings of the dummies.
 - **Anti-lock brakes.** They keep the wheels turning while the car brakes, so the tyre grips with static friction and the driver can still steer.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/12-safety/notes.md
-source_hash: "78bb1557"
+source_hash: "9afe6f47"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ reviewed_by: ""
 
 ## Ứng dụng ngày nay
 
-- **Giới hạn tốc độ.** Giới hạn $\qty{30}{km/h}$ gần trường học và khu dân cư xuất phát từ hai kết quả của chương này. Quãng đường dừng tăng theo bình phương của tốc độ, và một chiếc xe chỉ nhanh hơn một chút vẫn đâm vào với tốc độ lớn.
+- **Giới hạn tốc độ.** Giới hạn $\qty{30}{km/h}$ gần trường học và khu dân cư xuất phát từ hai kết quả của chương này. Quãng đường phanh tăng theo bình phương của tốc độ, và một chiếc xe chỉ nhanh hơn một chút vẫn đâm vào với tốc độ lớn.
 - **Khoảng cách hai giây.** Bộ luật Đường bộ của Anh (Highway Code) yêu cầu người lái trên đường tốc độ cao đi sau xe phía trước ít nhất hai giây [@dft-highway-code].
 - **Xếp hạng an toàn.** Các chương trình thử nghiệm va chạm ở nhiều nước xếp hạng xe mới bằng những thử nghiệm như thử nghiệm 10146 của NHTSA. Chúng dùng HIC và số đo ở ngực của các hình nộm.
 - **Phanh chống bó cứng.** Nó giữ cho bánh xe vẫn quay khi xe phanh, nên lốp bám đường bằng ma sát nghỉ và người lái vẫn đánh lái được.

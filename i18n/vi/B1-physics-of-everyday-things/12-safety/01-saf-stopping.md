@@ -1,7 +1,7 @@
 ---
 title: Quãng đường dừng
 source: content/B1-physics-of-everyday-things/12-safety/01-saf-stopping.md
-source_hash: "5d32c20b"
+source_hash: "cd7667f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ nên $v_\mathrm{i} = \qty{12.3}{m/s} = \qty{44}{km/h}$.
 Tốc độ của hai chiếc xe theo khoảng cách tính từ chỗ người lái nhìn thấy đứa trẻ, trên đường khô với $t_\mathrm{r} = \qty{1.5}{s}$ và $\mu = 0{,}8$. Chiếc xe chạy $\qty{50}{km/h}$ dừng ở $\qty{33.1}{m}$. Chiếc xe chạy $\qty{60}{km/h}$ tới đó vẫn còn đang phanh, và va vào với tốc độ $\qty{44}{km/h}$.
 :::
 
-@fig:saf-impact cho thấy vì sao còn lại nhiều tốc độ đến thế. Xe đang phanh mất $v^2$ đều đặn sau mỗi mét, chứ không phải mất $v$ đều đặn. Vì vậy lúc đầu tốc độ giảm chậm, về cuối mới giảm nhanh. Trong $\qty{8}{m}$ phanh đầu tiên, chiếc xe chạy $\qty{60}{km/h}$ chỉ mất $\qty{16}{km/h}$. Chiếc xe chạy $\qty{50}{km/h}$ dùng $\qty{8}{m}$ cuối cùng của nó để mất nốt $\qty{41}{km/h}$ cuối cùng. Ở chỗ chiếc xe chậm hơn đã dừng, chiếc xe nhanh hơn vẫn còn gần ba phần tư tốc độ của nó. Đó là lí do các thành phố đặt giới hạn tốc độ $\qty{30}{km/h}$ hay $\qty{50}{km/h}$ gần trường học. Đó cũng là lí do chạy quá giới hạn vài kilômét trên giờ đã là đáng kể.
+@fig:saf-impact cho thấy vì sao còn lại nhiều tốc độ đến thế. Xe đang phanh mất $v^2$ đều đặn sau mỗi mét, chứ không phải mất $v$ đều đặn. Vì vậy lúc đầu tốc độ giảm chậm, về cuối mới giảm nhanh. Trong $\qty{8}{m}$ phanh đầu tiên, chiếc xe chạy $\qty{60}{km/h}$ chỉ mất $\qty{16}{km/h}$. Chiếc xe chạy $\qty{50}{km/h}$ dùng $\qty{8}{m}$ cuối cùng của nó để mất nốt khoảng $\qty{40}{km/h}$ cuối cùng. Ở chỗ chiếc xe chậm hơn đã dừng, chiếc xe nhanh hơn vẫn còn gần ba phần tư tốc độ của nó. Đó là lí do các thành phố đặt giới hạn tốc độ $\qty{30}{km/h}$ hay $\qty{50}{km/h}$ gần trường học. Đó cũng là lí do chạy quá giới hạn vài kilômét trên giờ đã là đáng kể.
 
 Không có gì trong @eq:saf-stopping phụ thuộc vào khối lượng. Một chiếc xe máy chạy $\qty{50}{km/h}$ dưới trời mưa cũng cần $\qty{40.5}{m}$ như ô tô, nếu người lái phanh mạnh như vậy. Nhiều người đi xe máy phanh nhẹ hơn trên đường ướt, vì sợ bánh xe trượt. Và người đi xe máy khi va chạm không có vùng biến dạng cũng không có dây an toàn. @sec:saf-crumple-zones cho thấy những thứ đó làm gì cho người ngồi trong ô tô, và @sec:saf-helmets cho thấy mũ bảo hiểm làm gì cho người đi xe máy.
 

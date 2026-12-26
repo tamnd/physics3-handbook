@@ -1,5 +1,5 @@
 title: Safety
-budget: 36
+budget: 44
 concepts: [crumple-zone, helmet-liner, head-injury-criterion]
 figures: [b1-12-opening, b1-12-road, b1-12-reaction, b1-12-stop-speed, b1-12-impact, b1-12-cell, b1-12-crash-pulse, b1-12-stiff-soft, b1-12-belt-v, b1-12-belt-fbd, b1-12-helmet-section, b1-12-foam, b1-12-liner, b1-12-head-drop, b1-12-hic, b1-12-exr-pulse, b1-12-exr-helmet]
 sims: []

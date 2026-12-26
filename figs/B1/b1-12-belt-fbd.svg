@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="157.93pt" viewBox="0 0 302.5 157.93">
 <!-- figure b1-12-belt-fbd from figs/B1/b1-12-belt-fbd.py, function belt_fbd; fig:saf-belt-fbd -->
-<metadata id="m3-figure">{"name": "b1-12-belt-fbd", "source": "figs/B1/b1-12-belt-fbd.py", "function": "belt_fbd", "labels": ["fig:saf-belt-fbd"], "sha256": "54758c50dffd0a22c4bca9b88fc7e51415cd726a5706d48e90b1ad3ebf451e12", "alt": "A side view of a seated person, facing right, drawn in grey. A small arrow above, labelled car moving, points right. Three thin arrows point back, to the left: the lap strap from the hips, the shoulder strap from the shoulder, and the airbag pushing on the chest from in front. A long thick arrow from the middle of the body points left and is labelled 13 m g. A short arrow points down from the middle of the body, labelled m g, and a short arrow points up from under the thighs, labelled N."}</metadata>
+<metadata id="m3-figure">{"name": "b1-12-belt-fbd", "source": "figs/B1/b1-12-belt-fbd.py", "function": "belt_fbd", "labels": ["fig:saf-belt-fbd"], "sha256": "f98d4d5d4c69cc515c6f55e2967155db9a8718656d438c1e096d80d259dd53fd", "alt": "A side view of a seated person, facing right, drawn in grey. A small arrow above, labelled car moving, points right. Three thin arrows point back, to the left: the lap strap from the hips, the shoulder strap from the shoulder, and the airbag pushing on the chest from in front. A long thick arrow from the middle of the body points left and is labelled 13 m g. A short arrow points down from the middle of the body, labelled m g, and a short arrow points up from under the thighs, labelled N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -104,8 +104,8 @@
 <path fill="#a1381b" stroke-width="1.049" stroke="#a1381b" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(-0.998, 0, 0, 0.998, 23.619, 93.376)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 158.77 -90.88 L 158.77 -98.42 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.646)"/>
 <path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.998, 0.998, 0, 156.762, 98.811)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 178.61 -123.08 L 178.61 -115.52 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.646)"/>
-<path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.998, -0.998, 0, 176.572, 120.061)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 172.01 -125.55 L 172.01 -118.01 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.646)"/>
+<path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0, -0.998, -0.998, 0, 169.978, 122.551)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 181.9 -12.39 L 228.82 -12.39 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.646)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.998, 0, 0, -0.998, 225.035, 15.013)"/>
 <g fill="#1f2328">
@@ -162,7 +162,7 @@
 <use xlink:href="#glyph-2-0" x="167.052" y="105.205"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="166.078" y="117.641"/>
+<use xlink:href="#glyph-2-1" x="173.848" y="120.132"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="233.222" y="16.844"/>

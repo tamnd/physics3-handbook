@@ -35,7 +35,7 @@ def belt_fbd(c):
     c.text((0.68, 0.92), "airbag", pos="right")
     ph.force(c, CM, (-SUM, 0.0), r"13\,m\mathbf{g}", color="accent", width=1.6, pos="below")
     ph.force(c, CM, (0.0, -MG), r"m\mathbf{g}", color="ink", pos="right")
-    ph.force(c, (0.36, 0.31), (0.0, MG), r"\mathbf{N}", color="ink", pos="left")
+    ph.force(c, (0.28, 0.28), (0.0, MG), r"\mathbf{N}", color="ink", pos="right")
     c.arrow((0.4, 1.65), (1.0, 1.65), color="ink", width=0.6)
     c.text((1.0, 1.65), "car moving", pos="right")
     c.view(-1.75, 1.85, -0.05, 1.8)
