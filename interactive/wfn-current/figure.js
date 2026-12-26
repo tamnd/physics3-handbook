@@ -62,7 +62,7 @@ phbFigure("wfn-current", (function () {
       out.push('<path class="path" d="' + d + '"/>');
       [[M1, m.j1, "end", -5], [v.x2, m.j2, "start", 5]].forEach(function (q, k) {
         out.push(ln("ref", sx(q[0]), Y0, sx(q[0]), Y1 - 8));
-        out.push(tx("lab", sx(q[0]) + q[3], Y1 - 12, it("j") + '<tspan class="sub" dy="3">' + (k + 1) + "</tspan>",
+        out.push(tx("lab", sx(q[0]) + q[3], Y1 - 12, it("j") + '<tspan class="sub" dx="1.5" dy="3">' + (k + 1) + "</tspan>",
           q[2]));
         if (q[1] > 0.005) out.push(arrow("line", "fill-ink head", sx(q[0]), Y1 + 2, sx(q[0]) + 260 * q[1], Y1 + 2));
       });

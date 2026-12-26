@@ -4,7 +4,7 @@ inputs:
   - key: th
     label:
       en: "Angle θ on the screen, in mrad"
-      vi: "Góc θ trên màn, theo mrad"
+      vi: "Góc θ trên màn, tính bằng mrad"
     min: 0
     max: 0.46
     step: 0.002

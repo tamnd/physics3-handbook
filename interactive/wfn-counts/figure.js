@@ -5,7 +5,7 @@
    Simpson's rule. */
 phbFigure("wfn-counts", (function () {
   var LAM = 6.62607015e-34 / Math.sqrt(2 * 9.1093837139e-31 * 600 * 1.602176634e-19) * 1e12, D = 272, A = 62;
-  var GAP = LAM / D, R = 2.5 * GAP, B = GAP / 10, W = 400, H = 240, X0 = 44, X1 = 388, Y0 = 200, Y1 = 26, TOP = 0.08;
+  var GAP = LAM / D, R = 2.5 * GAP, B = GAP / 10, W = 400, H = 240, X0 = 44, X1 = 388, Y0 = 200, Y1 = 26, TOP = 0.084;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
@@ -57,7 +57,7 @@ phbFigure("wfn-counts", (function () {
       });
       m.c.forEach(function (q, k) {
         var y = sy(q / v.n);
-        out.push('<rect class="fill-soft" x="' + f(X0 + k * w + 0.4) + '" y="' + f(y) + '" width="' + f(w - 0.8) +
+        out.push('<rect class="ground" x="' + f(X0 + k * w) + '" y="' + f(y) + '" width="' + f(w) +
           '" height="' + f(Y0 - y) + '"/>');
       });
       P.forEach(function (p, k) {

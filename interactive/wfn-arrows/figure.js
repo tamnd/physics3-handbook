@@ -47,8 +47,9 @@ phbFigure("wfn-arrows", (function () {
       function sy(q) { return Y0 - (Y0 - Y1) * q / 4.2; }
       out.push('<circle class="muted" cx="' + f(px) + '" cy="' + f(OY) + '" r="' + f(r) + '"/>');
       out.push(arrow("line", "fill-ink head", OX, OY, px, OY), arrow("line", "fill-ink head", px, OY, qx, qy));
-      // the sum lies on the arrows when they are parallel, so it is moved down by 7 px, still parallel
-      if (n > 1) out.push(arrow("path", "fill-a head", OX, OY + 7, qx, qy + 7));
+      // the sum lies on the arrows when they are nearly parallel or opposite, and there it is moved down by up to 7 px
+      var low = 7 * Math.max(0, Math.abs(Math.cos(a)) - 0.95) / 0.05;
+      if (n > 1) out.push(arrow("path", "fill-a head", OX, OY + low, qx, qy + low));
       else out.push('<circle class="dot-a" cx="' + f(OX) + '" cy="' + f(OY) + '" r="3.5"/>');
       out.push(tx("lab", OX - 8, 16, vi ? "hai biên độ và tổng" : "two amplitudes and the sum", "start"));
       out.push(tx("lab", X0 - 22, 16, vi ? "số đếm trên màn" : "count on the screen", "start"));
