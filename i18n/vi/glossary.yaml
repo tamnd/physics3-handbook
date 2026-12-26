@@ -138,6 +138,21 @@ entries:
     home: S15
     source: university textbooks
     note: the sum of the works of all the forces on a body, equal to the work of the net force
+  - en: watt
+    vi: oát
+    home: S15
+    source: GDPT 2018
+    note: the unit of power, W; 1 W = 1 J/s
+  - en: kilowatt hour
+    vi: kilôoát giờ
+    home: S15
+    source: GDPT 2018
+    note: the unit of energy on an electricity bill, kW h; 1 kW h = 3.6 MJ; in speech số điện
+  - en: horsepower
+    vi: mã lực
+    home: S15
+    source: university textbooks
+    note: an old unit of power, about 746 W; car makers in Viet Nam also write HP
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
