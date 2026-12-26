@@ -1,0 +1,50 @@
+# R1, chapter 1, fig:gal-mm-swing. The readings of Michelson and Morley of July 1887, the noon and evening means
+# with the creep taken away, as figs/R1/r1-01-mm-swing.py, beside the swing of eq:gal-swing, A cos 2 phi with
+# A = L (v/c)^2 / lambda, L = 11 m, lambda = 550 nm. The reader sets the speed v through the ether. The readings allow
+# swings below 0.02 fringe, which the speed 9.4 km/s gives. The start value 29.8 km/s, the orbital speed of the
+# Earth, is the dashed curve of the still picture, A = 0.198 fringe.
+inputs:
+  - key: v
+    label:
+      en: "Speed through the ether, <var>v</var> (km/s)"
+      vi: "Tốc độ xuyên qua ête, <var>v</var> (km/s)"
+    min: 0
+    max: 35
+    step: 0.1
+    start: 29.8
+readout:
+  - key: A
+    label:
+      en: "Amplitude of the swing, <var>A</var>"
+      vi: "Biên độ dao động, <var>A</var>"
+    unit: "fringe"
+    digits: 3
+  - key: r
+    label:
+      en: "Swing over the bound of 0.02 fringe"
+      vi: "Tỉ số giữa dao động và giới hạn 0,02 vân"
+    unit: ""
+    digits: 1
+say:
+  none:
+    en: "With no motion through the ether there is no swing. The readings still scatter about zero, by about 0.02 fringe."
+    vi: "Khi không chuyển động xuyên qua ête thì không có dao động. Các số đọc vẫn tản mát quanh số không, cỡ 0,02 vân."
+  hidden:
+    en: "The swing would be {A} fringe, no larger than the scatter of the readings. A speed this small could hide in them."
+    vi: "Dao động sẽ là {A} vân, không lớn hơn độ tản mát của các số đọc. Một tốc độ nhỏ như vậy có thể ẩn trong chúng."
+  seen:
+    en: "The swing would be {A} fringe, {r} times the 0.02 fringe that the readings allow. Michelson and Morley would have seen it."
+    vi: "Dao động sẽ là {A} vân, gấp {r} lần mức 0,02 vân mà các số đọc cho phép. Michelson và Morley hẳn đã thấy nó."
+checks:
+  # the still picture, the orbital speed: 11 (29.8/299792.458)^2 / 550e-9 = 0.198 fringe
+  - in: {}
+    out: {A: 0.19761555115557108, r: 9.880777557778554, say: seen}
+  # the low end of the slider: no swing
+  - in: {v: 0}
+    out: {A: 0, r: 0, say: none}
+  # the bound of sec:gal-michelson-morley: 9.4 km/s gives 0.0197 fringe, inside the band
+  - in: {v: 9.4}
+    out: {A: 0.01966275179057955, r: 0.9831375895289775, say: hidden}
+  # the high end of the slider, 35 km/s: 0.273 fringe
+  - in: {v: 35}
+    out: {A: 0.27259926373313653, r: 13.629963186656827, say: seen}

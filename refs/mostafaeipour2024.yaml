@@ -1,0 +1,9 @@
+key: mostafaeipour2024
+type: preprint
+authors: [Faraz Mostafaeipour, S. Süleyman Kahraman, Kelvin Titimbo, Yixuan Tan, Lihong V. Wang]
+title: Simulation of atom trajectories in the original Stern-Gerlach experiment
+year: 2024
+url: https://arxiv.org/abs/2408.14530
+accessed: 2026-12-24
+open: true
+note: "A finite element model of the magnet of 1922 and a simulation of the silver atoms. Fig. 4 replots the field gradient that Gerlach and Stern measured near the knife edge (gerlach1922b), and the text quotes the oven temperature of 1323 K from gerlach1924 and a field of about 1.65 T. Q1 Chapter 10 reads the four gradient values of Fig. 4 into data/Q1/gerlach-stern1922."

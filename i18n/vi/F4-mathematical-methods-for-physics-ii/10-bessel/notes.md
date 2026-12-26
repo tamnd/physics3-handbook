@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/notes.md
-source_hash: "cb1310e6"
+source_hash: "3f6a8d7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Người ta thấy các vòng quanh một ngôi sao từ lâu trước khi hiể
 :::
 
 ::: note {for=history}
-Rayleigh đến với cùng câu hỏi ấy từ kính quang phổ, nơi câu hỏi là khi nào hai vạch sát nhau được thấy là hai. Năm 1879, ông coi hai ảnh là vừa tách được khi chỗ sáng nhất của ảnh này rơi vào chỗ tối đầu tiên của ảnh kia [@rayleigh1879]. Ông chọn quy tắc ấy vì nó đơn giản, và ghi chú rằng thế nào là thấy tách nhau thì tự nó đã hơi mơ hồ.
+Rayleigh đến với cùng câu hỏi ấy từ kính quang phổ, nơi người ta hỏi khi nào hai vạch sát nhau được thấy là hai. Năm 1879, ông coi hai ảnh là vừa tách được khi chỗ sáng nhất của ảnh này rơi vào chỗ tối đầu tiên của ảnh kia [@rayleigh1879]. Ông chọn quy tắc ấy vì nó đơn giản, và ghi chú rằng thế nào là thấy tách nhau thì tự nó đã hơi mơ hồ.
 :::
 
 ## Đi tiếp đến đâu
