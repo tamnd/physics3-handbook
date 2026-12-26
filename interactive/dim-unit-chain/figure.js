@@ -56,7 +56,7 @@ phbFigure("dim-unit-chain", (function () {
         out.push(ln("line", x, CY, x + widths[i], CY));
         part(out, cx, CY - 6, q[0], q[1], q[4]);
         part(out, cx, CY + 15, q[2], q[3], q[5]);
-        if (q[6]) out.push(tx("muted", cx, CY + 36, "= 1"));
+        if (q[6]) out.push(tx("num", cx, CY + 36, "= 1"));
         x += widths[i];
         if (i < all.length - 1) out.push(tx("lab", x + GAP / 2, CY + 4, i === all.length - 2 ? "=" : "×"));
         x += GAP;

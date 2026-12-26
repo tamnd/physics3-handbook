@@ -1,7 +1,7 @@
 ---
 title: Giao thoa
 source: content/E3-optics/07-optical-interference/index.md
-source_hash: "280ba4b8"
+source_hash: "034b04c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Màu sắc không cần thuốc nhuộm. (a) Màng xà phòng trên vòng dây, 
 
 Vậy các màu từ đâu ra? Màng xà phòng phản xạ ánh sáng hai lần, một lần ở mặt trước và một lần ở mặt sau. Trường của hai sóng phản xạ cộng lại ở nơi chúng gặp nhau. Chương 6 đã tìm xem mỗi lần phản xạ mạnh bao nhiêu (@sec:frs-coefficients). Chương này cộng hai sóng cùng với pha của chúng, và hỏi vì sao hai lần phản xạ trên màng mỏng hơn sợi tóc lại tạo ra màu. Cũng phép cộng sóng đó có thể đo độ dài cỡ một phần vạn milimét.
 
-Trước hết, chương cộng hai chùm sáng và tìm các vân sáng và vân tối mà chúng tạo ra (@sec:ifr-two-beams). Sau đó, chương tách một sóng thành hai bằng cặp khe, như Young đã làm (@sec:ifr-young). Tiếp theo, chương tách sóng ở hai mặt của màng mỏng (@sec:ifr-films). Điều này giải thích màng xà phòng, vết dầu, vân tròn Newton và lớp phủ trên ống kính camera. Nửa sau của chương dựng giao thoa kế Michelson và dùng nó để đo độ dài. Chương xem thí nghiệm của Michelson và Morley là một phép đo như vậy, và kết thúc bằng giao thoa kế Michelson trên bàn bếp.
+Trước hết, chương cộng hai chùm sáng và tìm các vân sáng và vân tối mà chúng tạo ra (@sec:ifr-two-beams). Sau đó, chương tách một sóng thành hai bằng cặp khe, như Young đã làm (@sec:ifr-young). Tiếp theo, chương tách sóng ở hai mặt của màng mỏng (@sec:ifr-films). Điều này giải thích màng xà phòng, vết dầu, vân tròn Newton và lớp phủ trên ống kính camera. Sau đó, chương dựng giao thoa kế Michelson, dụng cụ đo độ dài bằng cách đếm vân (@sec:ifr-michelson). Chương xem thí nghiệm của Michelson và Morley là một phép đo như vậy (@sec:ifr-michelson-morley). Chương kết thúc bằng giao thoa kế Michelson trên bàn bếp (@sec:ifr-michelson-lab).
 
 ## Mục tiêu
 

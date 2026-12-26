@@ -8,7 +8,9 @@ Magellanic Cloud (pietrzynski2019). The asserts hold the numbers of the text.
 
 from __future__ import annotations
 
+import csv
 import math
+import os
 
 G_N = 9.80665                    # m/s^2, standard gravity
 LB = 0.45359237                  # kg in a pound
@@ -52,6 +54,44 @@ assert abs(T_C - 2.4368e-3) < 1e-7 and abs(DT_2011 / T_C - 2.49e-5) < 1e-7 and a
 EPS_SN = 2e-9                    # the bound on |v - c|/c
 LY = 162000.0                    # years of travel, from 49.59 kpc
 assert abs(3.0 / (LY * 365.25 * 24) - 2e-9) < 0.2e-9
+
+
+# ------------------------------------------------------------------------------------------ the lab (part 2)
+# The events of data/A1/sn1987a-neutrinos (hirata1988, bratton1988, as printed by fiorillo2023), the time of the
+# first IMB event (fiorillo2023: 7:35:41.374 UT), the photographs of McNaught (kunkel1987: Feb. 23.443 UT) and the
+# time of travel of the light from 49.59 kpc (pietrzynski2019).
+HERE = os.path.dirname(os.path.abspath(__file__))
+SN_CSV = os.path.join(HERE, "..", "..", "data", "A1", "sn1987a-neutrinos", "extract", "sn1987a-neutrinos.csv")
+
+
+def sn_events() -> list[dict]:
+    """The rows of the extract, with the numbers as floats (nhit may be empty) and background as an int."""
+    with open(SN_CSV, encoding="utf-8") as fh:
+        rows = list(csv.DictReader(line for line in fh if not line.startswith("#")))
+    for r in rows:
+        for k in ("t_s", "energy_mev", "energy_err"):
+            r[k] = float(r[k])
+        r["background"] = int(r["background"])
+    return rows
+
+
+PC = 3.0856775814913673e16       # m
+T_SN = 49.59e3 * PC / C          # s, the time of travel of the light, 5.10e12 s
+T_IMB = 7 + 35 / 60 + 41.374 / 3600              # h UT, the first IMB event
+T_LIGHT = 0.443 * 24                             # h UT, the photographs, 10:37.9
+DT_LIGHT = (T_LIGHT - T_IMB) * 3600              # s, 1.09e4 s
+E_OPERA = 17e3                   # MeV, the mean energy of the OPERA neutrinos (opera2012)
+assert abs(T_SN - 5.10e12) < 0.01e12 and abs(DT_LIGHT / 3600 - 3.04) < 0.005
+assert abs(DT_LIGHT / T_SN - 2.1e-9) < 0.05e-9 and abs(12.439 / T_SN - 2.4e-12) < 0.05e-12
+
+
+def eps_power(e_mev: float, n: int) -> float:
+    """(v - c)/c of a law in proportion to E^n that gives the claim of OPERA at 17 GeV."""
+    return EPS_2011 * (e_mev / E_OPERA) ** n
+
+
+assert abs((eps_power(35.4, 1) - eps_power(7.5, 1)) * T_SN / 3600 - 58) < 0.5
+assert abs((eps_power(35.4, 2) - eps_power(7.5, 2)) * T_SN - 524) < 1
 
 
 # ------------------------------------------------------------------------------------------ the pendulum

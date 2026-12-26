@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-01-swapped.py in Vietnamese.
+'TestOrder passes': 'TestOrder qua được'
+'correct': 'đúng'
+'window': 'cửa sổ'
+'version C': 'phiên bản C'
+'(a)~convergence test': '(a)~kiểm thử hội tụ'
+'(b)~window test': '(b)~kiểm thử cửa sổ'
+'Two graphs against the step on a logarithmic scale from 0.001 to 0.1 s. (a) The ratio of successive errors, from 1.8 to 2.2, with a shaded band from 1.9 to 2.1. Six filled dots for the correct code and six open dots for version C all lie close to 2, inside the band. (b) The error divided by the step, from minus 0.6 to 0.6. Seven filled dots for the correct code lie just above 0.5, at a thin shaded band labelled window. Seven open dots for version C lie just above minus 0.5, far below the band.': 'Hai đồ thị theo bước thời gian trên thang lôgarit từ 0,001 đến 0,1 s. (a) Tỉ số của hai sai số liên tiếp, từ 1,8 đến 2,2, với một dải tô từ 1,9 đến 2,1. Sáu chấm đặc của mã đúng và sáu chấm rỗng của phiên bản C đều nằm gần 2, bên trong dải. (b) Sai số chia cho bước, từ âm 0,6 đến 0,6. Bảy chấm đặc của mã đúng nằm ngay trên 0,5, ở một dải tô mảnh ghi cửa sổ. Bảy chấm rỗng của phiên bản C nằm ngay trên âm 0,5, xa bên dưới dải.'

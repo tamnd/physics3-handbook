@@ -32,15 +32,15 @@ readout:
   - key: wf
     label: "<var>F</var> δ<var>s</var>"
     unit: "mJ"
-    digits: 1
+    digits: 2
   - key: ww
     label: "−<var>mg</var> δ<var>s</var>/<var>n</var>"
     unit: "mJ"
-    digits: 1
+    digits: 2
   - key: dw
     label: "δ<var>W</var>"
     unit: "mJ"
-    digits: 1
+    digits: 2
   - key: need
     label: "<var>mg</var>/<var>n</var>"
     unit: "N"

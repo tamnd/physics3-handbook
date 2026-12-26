@@ -1,7 +1,7 @@
 ---
 title: Những hệ mà Newton làm cho dài dòng
 source: content/M3-analytical-mechanics/02-the-lagrangian/03-lag-worked-systems.md
-source_hash: "5528ce84"
+source_hash: "b712dd25"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bán kính bị triệt tiêu. Nếu bạn muốn biết lực căng, định lu
 *Kiểm tra.* Một ròng rọc nhẹ, $M \to 0$, cho @eq:atwood-a và $\qty{1.96}{m/s^2}$. Một ròng rọc rất nặng, $M \to \infty$, gần như không quay, và $\ddot y \to 0$. Hai lực căng chênh nhau $\qty{0.36}{N}$, đúng bằng $\tfrac12 M\ddot y$: hiệu này, đặt ở vành, cho mômen lực $(T_2 - T_1)r = I\ddot y/r$ làm ròng rọc quay nhanh dần.
 :::
 
-Ròng rọc nặng cộng một nửa khối lượng của nó vào các khối lượng chuyển động. Mỗi bánh xe, tang trống hay bánh răng quay theo chuyển động đều thêm vào $K$ một số hạng cùng loại, $\tfrac12 I(\dot q\,\partial\phi/\partial q)^2$. Công thức đưa nó vào mà không cần một lực nào giữa dây và bánh xe.
+Ròng rọc nặng cộng một nửa khối lượng của nó vào các khối lượng chuyển động. Mỗi bánh xe, tang trống hay bánh răng quay theo chuyển động đều thêm vào $K$ một số hạng cùng loại, $\tfrac12 I(\dot q\,\partial\phi/\partial q)^2$. Quy trình đưa nó vào mà không cần một lực nào giữa dây và bánh xe.
 
 ## Con lắc trên giá trượt
 
@@ -49,10 +49,10 @@ Với các số liệu trên, $\omega = \qty{5.54}{rad/s}$ và chu kì là $\qty
 :::
 
 ::: figure fig:lag-sliding-support {fig=m3-02-sliding-support width=0.6}
-Một con lắc dài $l$ trên một khối khối lượng $M$ trượt trên đường ray nhẵn, với các tọa độ $x$ và $\theta$. Khối tâm của cặp, đánh dấu bằng một dấu chữ thập, nằm trên thanh, cách quả nặng $lM/(M + m)$. Nó nằm yên trên một đường thẳng đứng, và quả nặng dao động quanh nó.
+Một con lắc dài $l$ trên một khối khối lượng $M$ trượt trên đường ray nhẵn, với các tọa độ $x$ và $\theta$. Khối tâm của cặp, đánh dấu bằng hình tròn chia bốn, nằm trên thanh, cách quả nặng $lM/(M + m)$. Nó luôn nằm trên một đường thẳng đứng, và quả nặng dao động quanh nó.
 :::
 
-Con lắc trên khối trượt dao động nhanh hơn trên giá cố định, và @fig:lag-sliding-support cho thấy vì sao. Hãy coi khối như một điểm ở đầu trên của thanh. Khi đó khối tâm của khối và quả nặng nằm trên thanh, cách quả nặng một khoảng $l_\mathrm{e} = lM/(M + m)$, ở đây là \qty{0.32}{m}. Khi $p_x = 0$ nó nằm trên một đường thẳng đứng, nên ở bậc một nó chỉ chuyển động lên xuống, và quả nặng dao động quanh nó. Một con lắc dài $l_\mathrm{e}$ có $\omega = \sqrt{g/l_\mathrm{e}} = \qty{5.54}{rad/s}$, đúng như đã tìm. Với cần trục, tải nặng hơn xe con nhiều, và $\omega$ tăng lên xa trên $\sqrt{g/l}$ nếu bộ truyền động không giữ xe con lại.
+Con lắc trên khối trượt dao động nhanh hơn trên giá cố định, và @fig:lag-sliding-support cho thấy vì sao. Hãy coi khối như một điểm ở đầu trên của thanh. Khi đó khối tâm của khối và quả nặng nằm trên thanh, cách quả nặng một khoảng $l_\mathrm{e} = lM/(M + m)$, ở đây là \qty{0.32}{m}. Khi $p_x = 0$ nó chỉ có thể đi lên xuống, trên một đường thẳng đứng. Với dao động nhỏ, chuyển động ấy là bậc hai, nên quả nặng dao động quanh nó như quanh một điểm cố định. Một con lắc dài $l_\mathrm{e}$ có $\omega = \sqrt{g/l_\mathrm{e}} = \qty{5.54}{rad/s}$, đúng như đã tìm. Với cần trục, tải nặng hơn xe con nhiều, và $\omega$ tăng lên xa trên $\sqrt{g/l}$ nếu bộ truyền động không giữ xe con lại.
 
 Một tọa độ không có mặt trong $\mathcal{L}$ luôn cho một đại lượng bảo toàn theo cách này. Ở đây đó là động lượng dọc theo đường ray. Trong @ex:lag-polar đó là mômen động lượng. Chương 4 biến điều này thành một quy tắc và nối nó với các đối xứng của $\mathcal{L}$.
 
@@ -107,7 +107,7 @@ Hai mode chuẩn của con lắc kép bằng thước, vẽ ở vị trí lệch
 
 ## Cú đẩy trong câu hỏi dự đoán
 
-Hàm Lagrange cũng trả lời câu hỏi của @fig:lag-predict. Một ngón tay đẩy đầu dưới của hai thước đang treo sang ngang với một lực nhỏ $F$. Lực này không xuất phát từ một thế nào, nên nó ở lại vế phải, dưới dạng $Q_j$ trong @eq:lag-lagrange-k, còn các trọng lực đi vào $\mathcal{L}$.
+Hàm Lagrange cũng trả lời câu hỏi của @fig:lag-predict. Một ngón tay đẩy đầu dưới của hai thước đang treo sang ngang với một lực nhỏ $F$. Lực này không đến từ thế năng nào, nên nó ở lại vế phải, dưới dạng $Q_j$ trong @eq:lag-lagrange-k, còn các trọng lực đi vào $\mathcal{L}$.
 
 Đầu dưới ở $x = l\sin\theta_1 + l\sin\theta_2$, nên theo @eq:cns-generalized-force $Q_1 = Fl\cos\theta_1$ và $Q_2 = Fl\cos\theta_2$, cả hai bằng $Fl$ khi đứng yên. Ở thời điểm đầu tiên, mọi góc và tốc độ đều bằng không, và @eq:lag-rulers với các lực này cho
 $$ 8\ddot\theta_1 + 3\ddot\theta_2 = \frac{6F}{ml} , \qquad 3\ddot\theta_1 + 2\ddot\theta_2 = \frac{6F}{ml} , $$

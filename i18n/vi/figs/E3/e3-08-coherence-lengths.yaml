@@ -1,0 +1,11 @@
+# The labels of figs/E3/e3-08-coherence-lengths.py in Vietnamese.
+'sunlight': 'ánh sáng Mặt Trời'
+'white LED': 'đèn LED trắng'
+'red LED': 'đèn LED đỏ'
+'green filter': 'kính lọc lục'
+'laser pointer': 'bút laser'
+'sodium line': 'vạch natri'
+'helium-neon, one mode': 'heli-neon, một mode'
+'coherence length': 'độ dài kết hợp'
+'width $\Delta\nu = c/\ell_\mathrm{c}$ (Hz)': 'bề rộng $\Delta\nu = c/\ell_\mathrm{c}$ (Hz)'
+'A horizontal scale of powers of ten for the coherence length, from 1 micrometre to 1 kilometre, with a tick at each factor of 10. Dots mark seven sources: sunlight at 1 micrometre, a white LED at 2 micrometres, a red LED at 20 micrometres, white light through a green filter at 28 micrometres, a laser pointer at 0.8 millimetre, one line of a sodium lamp at 6 centimetres, and a helium-neon laser on one mode at 300 metres. A second scale above gives the width of the spectrum in hertz at the same places, from 10 to the 14 hertz above 3 micrometres down to 10 to the 6 hertz above 300 metres.': 'Thang lũy thừa của mười cho độ dài kết hợp, từ 1 micrômét đến 1 kilômét, có vạch chia ở mỗi thừa số 10. Các chấm đánh dấu bảy nguồn: ánh sáng Mặt Trời ở 1 micrômét, đèn LED trắng ở 2 micrômét, đèn LED đỏ ở 20 micrômét, ánh sáng trắng qua kính lọc lục ở 28 micrômét, bút laser ở 0,8 milimét, một vạch của đèn natri ở 6 xentimét, và laser heli-neon chạy một mode ở 300 mét. Thang thứ hai ở phía trên cho bề rộng phổ theo héc tại cùng các chỗ đó, từ 10 mũ 14 héc phía trên 3 micrômét đến 10 mũ 6 héc phía trên 300 mét.'

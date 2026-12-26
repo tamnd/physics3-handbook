@@ -5,7 +5,7 @@ title: Notes
 ## History notes
 
 ::: note {for=history}
-Galileo's cabin is in the Second Day of his *Dialogue* of 1632 [@galilei1967]. Copernicus had put the Earth in motion. The old objection was that a moving Earth would leave behind the birds, the clouds and the stones that fall from towers. Galileo answered with the cabin: motion that we share does not act on us. The book led to his trial in 1633. Newton put the same fact among the corollaries of his laws of motion in 1687 [@newton1999]. The name "principle of relativity" is much later. Poincaré used it in 1904, and Einstein made it the first of his two postulates in 1905 [@einstein1905a].
+Galileo's cabin is in the Second Day of his *Dialogue* of 1632 [@galilei1967]. Copernicus had put the Earth in motion. The old objection was that a moving Earth would leave behind the birds, the clouds and the stones that fall from towers. Galileo answered with the cabin: motion that we share does not act on us. The book led to his trial in 1633. Newton put the same fact among the corollaries of his laws of motion in 1687 [@newton1999]. The name "principle of relativity" is much later. Poincaré used it in 1904, and Einstein made it the first of his two postulates in 1905 [@einstein1905d].
 :::
 
 ::: note {for=history}

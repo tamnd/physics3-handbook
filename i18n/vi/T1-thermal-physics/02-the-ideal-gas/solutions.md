@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/02-the-ideal-gas/solutions.md
-source_hash: "4ee7364e"
+source_hash: "8df9e8fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -176,7 +176,7 @@ Theo @eq:gas-rms-speed, các tốc độ bằng nhau khi $T/M$ như nhau, nên $
 :::
 
 ::: solution exr:gas-helium-escape
-(a) $v_\mathrm{rms} = \sqrt{3 \times 8{,}314 \times 1000/0{,}004003} = \qty{2496}{m/s}$. (b) $2{,}50/11{,}2 = 0{,}22$ và $2{,}50/2{,}4 = 1{,}04$. Trên Mặt Trăng, phần lớn nguyên tử heli sẽ bay mất ngay. (c) Tốc độ của các nguyên tử trải rộng. Một phần nhỏ nguyên tử heli ở đỉnh khí quyển bay nhanh hơn \qty{11.2}{km/s}, tức là 4,5 lần $v_\mathrm{rms}$. Những nguyên tử này thoát đi. Khi không khí chứa vài phần triệu heli, lượng mất đi vừa bù lượng heli do đất đá tỏa ra. Hiđrô nhanh gấp đôi nên còn thoát nhanh hơn nữa (@sec:gas-kinetic-temperature).
+(a) $v_\mathrm{rms} = \sqrt{3 \times 8{,}314 \times 1000/0{,}004003} = \qty{2496}{m/s}$. (b) $2{,}50/11{,}2 = 0{,}22$ và $2{,}50/2{,}4 = 1{,}04$. Ở \qty{1000}{K}, cứ mười nguyên tử heli thì khoảng bốn nguyên tử đủ nhanh để rời Mặt Trăng ngay. (c) Tốc độ của các nguyên tử trải rộng. Một phần nhỏ nguyên tử heli ở đỉnh khí quyển bay nhanh hơn \qty{11.2}{km/s}, tức là 4,5 lần $v_\mathrm{rms}$. Những nguyên tử này thoát đi. Khi không khí chứa vài phần triệu heli, lượng mất đi vừa bù lượng heli do đất đá tỏa ra. Hiđrô nhanh gấp đôi nên còn thoát nhanh hơn nữa (@sec:gas-kinetic-temperature).
 :::
 
 ::: answer exr:gas-nitrox

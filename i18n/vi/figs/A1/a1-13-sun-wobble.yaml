@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-13-sun-wobble.py in Vietnamese.
+'Jupiter': 'Sao Mộc'
+'$t\;(\mathrm{yr})$': '$t\;(\text{năm})$'
+'Earth $\times\,10$': 'Trái Đất $\times\,10$'
+'Earth, inside $\pm 0.1$ m/s': 'Trái Đất, trong $\pm 0{,}1$ m/s'
+'Two graphs of the radial velocity of the Sun over 24 years. Top: from Jupiter alone, a slow sine between plus and minus 12.5 metres per second with a period of 11.9 years; dashed lines at plus and minus 1 metre per second hug the zero line. Bottom, on a scale from minus 1.2 to 1.2 metres per second: from the Earth alone, a fast ripple of plus and minus 0.09 metres per second, once a year, inside dashed lines at plus and minus 0.1; the same ripple drawn 10 times larger reaches nearly to the dashed lines at plus and minus 1.': 'Hai đồ thị vận tốc xuyên tâm của Mặt Trời trong 24 năm. Trên: chỉ riêng Sao Mộc, một đường sin chậm giữa cộng và trừ 12,5 mét trên giây với chu kì 11,9 năm; các đường nét đứt ở cộng và trừ 1 mét trên giây nằm sát đường số không. Dưới, trên thang từ âm 1,2 đến 1,2 mét trên giây: chỉ riêng Trái Đất, một gợn nhanh cộng và trừ 0,09 mét trên giây, mỗi năm một lần, bên trong các đường nét đứt ở cộng và trừ 0,1; cũng gợn ấy vẽ lớn gấp 10 lần lên gần tới các đường nét đứt ở cộng và trừ 1.'

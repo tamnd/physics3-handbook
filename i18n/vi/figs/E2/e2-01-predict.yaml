@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-predict.py in Vietnamese.
+'Two panels. In each, a closed grey box marked with a question mark has two terminals on its right side. In the first, a voltmeter alone across the terminals reads 6.0 volts. In the second, a resistor of 1.0 kilohm is also joined across the terminals, and the voltmeter reads 4.0 volts.': 'Hai hình. Ở mỗi hình, một hộp kín màu xám có dấu hỏi, với hai cực ở bên phải. Ở hình thứ nhất, chỉ có một vôn kế mắc giữa hai cực, và nó chỉ 6,0 vôn. Ở hình thứ hai, một điện trở 1,0 kilôôm cũng được mắc giữa hai cực, và vôn kế chỉ 4,0 vôn.'
+'(a)~open': '(a)~hở mạch'
+'(b)~with a load': '(b)~có tải'

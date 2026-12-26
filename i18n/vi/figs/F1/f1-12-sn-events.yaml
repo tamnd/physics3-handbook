@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-12-sn-events.py in Vietnamese.
+'time (s)': 'thời gian (s)'
+'energy (MeV)': 'năng lượng (MeV)'
+'Kamiokande II, 11 events in 12.44 s': 'Kamiokande II, 11 sự kiện trong 12,44 s'
+'IMB, 8 events in 5.58 s': 'IMB, 8 sự kiện trong 5,58 s'
+'background': 'nền'
+? 'A graph of the energy of each neutrino event, from 0 to 58 MeV up, against the time after the first event of each detector, from 0 to 25 seconds across. Eleven filled dots with error bars are the events of Kamiokande II: eight within the first 2 seconds, from 7.5 to 35 MeV, and three at 9.2, 10.4 and 12.4 seconds, from 9 to 13 MeV. Eight open circles are the events of IMB, all within 5.6 seconds, from 19 to 39 MeV. Five small grey dots, one at 0.7 seconds and four from 17 to 24 seconds, all below 7 MeV, are the events taken as background. Brackets at the top mark 12.44 seconds for Kamiokande II and 5.58 seconds for IMB.'
+: 'Đồ thị của năng lượng của mỗi sự kiện neutrino, từ 0 đến 58 MeV theo chiều dọc, theo thời gian tính từ sự kiện đầu tiên của mỗi máy dò, từ 0 đến 25 giây theo chiều ngang. Mười một chấm đặc với vạch sai số là các sự kiện của Kamiokande II: tám chấm trong 2 giây đầu, từ 7,5 đến 35 MeV, và ba chấm ở 9,2, 10,4 và 12,4 giây, từ 9 đến 13 MeV. Tám vòng tròn rỗng là các sự kiện của IMB, tất cả trong vòng 5,6 giây, từ 19 đến 39 MeV. Năm chấm nhỏ màu xám, một chấm ở 0,7 giây và bốn chấm từ 17 đến 24 giây, tất cả dưới 7 MeV, là các sự kiện được coi là nền. Các ngoặc ở phía trên đánh dấu 12,44 giây cho Kamiokande II và 5,58 giây cho IMB.'

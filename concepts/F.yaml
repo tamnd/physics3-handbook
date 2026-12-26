@@ -1203,14 +1203,17 @@
 - id: membrane-mode
   term:
     en: membrane mode
+    vi: mode của màng
   forms:
     en: [membrane modes]
-  home: F4/10-bessel
+    vi: [các mode của màng]
+  home: F4/10-bessel/03-bsl-drum
   prerequisites: [mode-shape]
 - id: airy-resolution-limit
   term:
     en: Airy resolution limit
-  home: F4/10-bessel
+    vi: giới hạn phân giải Airy
+  home: F4/10-bessel/06-bsl-airy
   prerequisites: [diffraction-as-a-transform]
 - id: point-load-response
   term:
@@ -1282,3 +1285,9 @@
     vi: kiểm thử hội tụ
   home: F5/01-go-for-physicists/04-gop-tests
   prerequisites: [time-step, unit-test]
+- id: regression-test
+  term:
+    en: regression test
+    vi: kiểm thử hồi quy
+  home: F5/01-go-for-physicists/05-gop-debugging
+  prerequisites: [unit-test]

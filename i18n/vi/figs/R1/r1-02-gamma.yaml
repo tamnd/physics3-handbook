@@ -1,0 +1,8 @@
+# The labels of figs/R1/r1-02-gamma.py in Vietnamese.
+'(a)~the Lorentz factor': '(a)~hệ số Lorentz'
+'(b)~its excess over 1': '(b)~phần vượt quá 1'
+'car': 'ô tô'
+'airliner': 'máy bay'
+'GPS': 'GPS'
+'muon': 'muon'
+'Two graphs side by side. The first shows the Lorentz factor gamma against beta from 0 to 1. The curve starts at 1, is 1.25 at beta 0.6, 1.67 at 0.8 and 2.29 at 0.9, where dots mark it, and rises steeply to 7.09 at 0.99, beside a dashed vertical line at beta equal to 1. The second shows gamma minus 1 against beta on log scales, from 10 to the minus 8 to 1 across and from 10 to the minus 16 to 100 up. The curve is a straight line of slope 2 that bends up near beta equal to 1. A dashed black line, beta squared over 2, lies on it at small beta and runs straight on to beta equal to 1, where the curve leaves it. Dots mark a car at 5 times 10 to the minus 15, an airliner at 3.5 times 10 to the minus 13, a GPS satellite at 8.3 times 10 to the minus 11 and a muon at 0.998 c, at 14.8.': 'Hai đồ thị cạnh nhau. Đồ thị thứ nhất cho hệ số Lorentz gamma theo bêta từ 0 tới 1. Đường cong bắt đầu ở 1, bằng 1,25 ở bêta 0,6; 1,67 ở 0,8 và 2,29 ở 0,9, nơi có các chấm đánh dấu, rồi tăng vọt tới 7,09 ở 0,99, cạnh một đường đứng đứt nét tại bêta bằng 1. Đồ thị thứ hai cho gamma trừ 1 theo bêta trên thang lôgarit, từ 10 mũ âm 8 tới 1 theo chiều ngang và từ 10 mũ âm 16 tới 100 theo chiều đứng. Đường cong là một đường thẳng hệ số góc 2, cong lên gần bêta bằng 1. Một đường đứt nét màu đen, bêta bình phương chia 2, nằm trùng với nó ở bêta nhỏ và chạy thẳng tới bêta bằng 1, nơi đường cong tách khỏi nó. Các chấm đánh dấu ô tô ở 5 nhân 10 mũ âm 15, máy bay ở 3,5 nhân 10 mũ âm 13, vệ tinh GPS ở 8,3 nhân 10 mũ âm 11 và muon ở 0,998 c, tại 14,8.'

@@ -1,0 +1,71 @@
+# T1, chapter 1, fig:tem-probe-lag. A probe goes from its start temperature into stirred water at 80 °C, and the
+# difference dies away as exp(-t/τ) (eq:tem-lag). It is 0.1 K after the time τ ln(difference/0.1 K). At the start
+# values, 4 s, 20 °C and 26 s, the reading is 79.9 °C, as in the still picture figs/T1/t1-01-probe-lag.py and in
+# ex:tem-probe-lag.
+inputs:
+  - key: tau
+    label:
+      en: "Time constant of the probe, <var>τ</var> (s)"
+      vi: "Hằng số thời gian của đầu đo, <var>τ</var> (s)"
+    min: 0.5
+    max: 20
+    step: 0.5
+    start: 4
+  - key: th0
+    label:
+      en: "Start temperature of the probe (°C)"
+      vi: "Nhiệt độ ban đầu của đầu đo (°C)"
+    min: 0
+    max: 60
+    step: 5
+    start: 20
+  - key: t
+    label:
+      en: "Time in the water, <var>t</var> (s)"
+      vi: "Thời gian trong nước, <var>t</var> (s)"
+    min: 0
+    max: 40
+    step: 0.5
+    start: 26
+readout:
+  - key: th
+    label:
+      en: "Reading"
+      vi: "Số chỉ"
+    unit: "°C"
+    digits: 1
+  - key: gap
+    label:
+      en: "Below the water by"
+      vi: "Thấp hơn nước"
+    unit: "K"
+    digits: 2
+  - key: wait
+    label:
+      en: "Wait until within 0.1 K"
+      vi: "Thời gian chờ để còn cách 0,1 K"
+    unit: "s"
+    digits: 1
+say:
+  start:
+    en: "The probe has only now touched the water, and it still reads {th} °C."
+    vi: "Đầu đo vừa chạm nước, và vẫn chỉ {th} °C."
+  early:
+    en: "Too early to read: the probe is {gap} K below the water. It comes within 0.1 K after {wait} s."
+    vi: "Đọc lúc này còn quá sớm: đầu đo thấp hơn nước {gap} K. Phải chờ {wait} s thì nó mới cách nước không quá 0,1 K."
+  ready:
+    en: "The probe is within 0.1 K of the water. With this time constant that takes {wait} s."
+    vi: "Đầu đo cách nước không quá 0,1 K. Với hằng số thời gian này, phải chờ {wait} s."
+checks:
+  # after 26 s the reading is 79.9 °C, and 0.1 K took 4 ln 600 = 25.6 s
+  - in: {}
+    out: {th: 79.90979364842134, gap: 0.09020635157865434, wait: 25.587718620864585, say: ready}
+  # after one time constant 63 % of the way is done: 80 - 60/e = 57.9 °C
+  - in: {t: 4}
+    out: {th: 57.92723352971346, gap: 22.07276647028654, say: early}
+  # a probe five times as slow needs five times as long
+  - in: {tau: 20}
+    out: {th: 63.64809241795925, gap: 16.351907582040756, wait: 127.93859310432293, say: early}
+  # at the start the reading is that of the room
+  - in: {t: 0}
+    out: {th: 20, gap: 60, say: start}

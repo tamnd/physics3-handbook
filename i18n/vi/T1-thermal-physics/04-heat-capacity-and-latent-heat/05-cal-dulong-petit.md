@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt dung của chất rắn"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/05-cal-dulong-petit.md
-source_hash: "3948dbf5"
+source_hash: "c400b9d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ 0.3753 \times 16 \times \qty{4.186}{J/(g.K)} = \qty{25.1}{J/(mol.K)} = 1.008 
 @fig:cal-dulong-petit vẽ mỗi tích theo đơn vị $3R = \qty{24.94}{J/(mol.K)}$. Hai ông rút ra một kết luận táo bạo: « Les atomes de tous les corps simples ont exactement la même capacité pour la chaleur » [@petit1819, p. 405]. Nguyên tử của mọi đơn chất có đúng cùng một nhiệt dung.
 
 ::: figure fig:cal-dulong-petit {fig=t1-04-dulong-petit width=0.9}
-Bảng của Petit và Dulong [@petit1819, p. 403], đổi thành nhiệt dung của một mol nguyên tử theo đơn vị $3R$. Các nguyên tố xếp theo thứ tự trong bảng. Thanh sai số là \qty{1}{\%}, bằng độ phân tán. Chấm rỗng của platin là tích của hai cột in sẵn, khác với tích được in.
+Bảng của Petit và Dulong [@petit1819, p. 403], đổi thành nhiệt dung của một mol nguyên tử theo đơn vị $3R$. Các nguyên tố xếp theo thứ tự trong bảng. Thanh sai số là \qty{1}{\%}, nhỏ hơn độ phân tán một chút. Chấm rỗng của platin là tích của hai cột in sẵn, khác với tích được in.
 :::
 
 Có một hàng nhân không ra. Với platin, $0{,}0314 \times 11{,}16 = 0{,}3504$, chứ không phải 0,3740 như bản in. Một trong ba số hẳn bị in sai, nhưng trang sách không cho biết số nào. Bộ dữ liệu của sách này đánh dấu hàng đó và giữ nguyên các giá trị in.
@@ -63,7 +63,7 @@ Các phép đo về sau xác nhận định luật cho phần lớn nguyên tố
 $$ C_\mathrm{m} \approx 3R = \qty{24.9}{J/(mol.K)} . $$ {#eq:cal-dulong-petit}
 :::
 
-Các bảng hiện đại cũng đồng ý. Ở \qty{298}{K}, bảng JANAF cho $0{,}98 \times 3R$ với đồng, $0{,}97 \times 3R$ với nhôm, $1{,}01 \times 3R$ với sắt và $1{,}08 \times 3R$ với chì [@chase1998]. Mỗi nguyên tử trong chất rắn dao động quanh vị trí của nó theo ba phương. Vật lí cổ điển cho mỗi nguyên tử năng lượng trung bình $3kT$, nên mỗi mol có $3RT$. Q1 giải thích điều này, còn T2 suy ra nó từ sự chia sẻ năng lượng giữa các chuyển động của nguyên tử.
+Các bảng hiện đại cũng đồng ý. Ở \qty{298}{K}, bảng JANAF cho $0{,}98 \times 3R$ với đồng, $0{,}97 \times 3R$ với nhôm, $1{,}01 \times 3R$ với sắt và $1{,}08 \times 3R$ với chì [@chase1998]. Mỗi nguyên tử trong chất rắn dao động quanh vị trí của nó theo ba phương. Vật lí cổ điển cho mỗi nguyên tử năng lượng trung bình $3k_\mathrm{B}T$, nên mỗi mol có $3RT$. Q1 giải thích điều này, còn T2 suy ra nó từ sự chia sẻ năng lượng giữa các chuyển động của nguyên tử.
 
 ::: example ex:cal-copper (Đồng và định luật)
 Đồng có $c = \qty{385}{J/(kg.K)}$ và $M = \qty{63.546}{g/mol}$ [@chase1998]. Tìm nhiệt dung mol của đồng và so với $3R$.

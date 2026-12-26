@@ -6,7 +6,7 @@ The last section left a puzzle. The force on Bertozzi's electrons keeps adding e
 
 ## The Lorentz factor
 
-Every formula of relativity in this chapter contains one function of the speed, so we meet it first. The **Lorentz factor** of a body with the speed $v$ is
+Every formula of relativity in this chapter contains one function of the speed, so we meet it first. The Lorentz factor of a body with the speed $v$ is
 
 $$
 \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}.

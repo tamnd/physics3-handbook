@@ -1,0 +1,13 @@
+key: torres2008
+type: article
+authors: [Guillermo Torres, Joshua N. Winn, Matthew J. Holman]
+title: Improved Parameters for Extrasolar Transiting Planets
+journal: The Astrophysical Journal
+volume: 677
+number: 2
+year: 2008
+pages: 1324-1342
+doi: 10.1086/529429
+url: "https://arxiv.org/abs/0801.1841"
+open: true
+note: "Uniform fits of 23 transiting planets. For HD 209458 it gives R = 1.155 solar radii, a/R = 8.76, and the planet at 1.359 Jupiter radii and 0.685 Jupiter masses. A1 Chapter 13 uses these in sec:exo-transits and in the lab."

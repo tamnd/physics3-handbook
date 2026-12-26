@@ -86,7 +86,7 @@ phbFigure("cns-virtual", (function () {
         [m.dw, "fill-a", "δ" + it("W")]].forEach(function (b, i) {
         var xc = X0 + 26 + 44 * i, h = BH * b[0] / full;
         out.push(rect(b[1], xc - 12, ZY, xc + 12, ZY - h));
-        out.push(tx(i === 2 ? "num a" : "num", xc, ZY - h + (h >= 0 ? -3 : 11), t.num(b[0], 1).replace("-", "−")));
+        out.push(tx(i === 2 ? "num a" : "num", xc, ZY - h + (h >= 0 ? -3 : 11), t.num(b[0], 2).replace("-", "−")));
         out.push(tx("lab", xc, H - 4, b[2]));
       });
       out.push(ln("axis", X0, ZY, X1, ZY));

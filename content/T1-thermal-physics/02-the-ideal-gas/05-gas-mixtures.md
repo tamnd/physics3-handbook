@@ -25,7 +25,7 @@ where $x_i$ is the mole fraction of gas $i$, the fraction of the molecules that 
 | Argon | 0.93 | 0.94 |
 | Carbon dioxide | 0.04 | 0.04 |
 
-This matters for the body, because the lungs take in oxygen at a rate set by its partial pressure. The pressure of the air does not count. That is why the climbers of @ex:gas-everest feel the thin air. Divers meet the opposite limit.
+This matters for the body, because the lungs take in oxygen at a rate set by its partial pressure. The pressure of the whole air matters only through it. That is why the climbers of @ex:gas-everest feel the thin air. Divers meet the opposite limit.
 
 ::: example ex:gas-everest-oxygen (Oxygen on Everest)
 The air at the summit of Everest has the pressure \qty{33.7}{kPa}. Its mole fraction of oxygen is 20.95 %, the same as at sea level. In the lungs the air is warmed to \qty{37}{°C} and filled with water vapour, whose partial pressure there is \qty{6.3}{kPa}. Find the partial pressure of oxygen in the air breathed in, at sea level and on the summit.

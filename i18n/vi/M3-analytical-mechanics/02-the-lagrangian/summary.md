@@ -6,9 +6,9 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-- Nguyên lí d'Alembert viết theo tọa độ suy rộng vẫn chứa gia tốc của từng hạt. Hai sự kiện về vận tốc, $\partial\dot{\mathbf{r}}_i/\partial\dot q_j = \partial\mathbf{r}_i/\partial q_j$ và việc đổi chỗ $\mathrm{d}/\mathrm{d}t$ với $\partial/\partial q_j$, biến các số hạng quán tính của nó thành đạo hàm của động năng.
+- Nguyên lí d'Alembert viết theo tọa độ suy rộng vẫn chứa gia tốc của từng hạt. Hai tính chất của vận tốc, $\partial\dot{\mathbf{r}}_i/\partial\dot q_j = \partial\mathbf{r}_i/\partial q_j$ và việc đổi chỗ $\mathrm{d}/\mathrm{d}t$ với $\partial/\partial q_j$, biến các số hạng quán tính của nó thành đạo hàm của động năng.
 - Với liên kết holonom, $\frac{\mathrm{d}}{\mathrm{d}t}(\partial K/\partial\dot q_j) - \partial K/\partial q_j = Q_j$, mỗi tọa độ một phương trình, không có phản lực liên kết nào. Liên kết có thể chuyển động.
-- Khi các lực tác dụng sinh ra từ một thế năng $U$, hàm Lagrange $\mathcal{L} = K - U$ cho phương trình Lagrange, $\frac{\mathrm{d}}{\mathrm{d}t}(\partial\mathcal{L}/\partial\dot q_j) - \partial\mathcal{L}/\partial q_j = 0$. Trong tọa độ Descartes chúng là định luật II Newton.
+- Khi các lực hoạt động sinh ra từ một thế năng $U$, hàm Lagrange $\mathcal{L} = K - U$ cho phương trình Lagrange, $\frac{\mathrm{d}}{\mathrm{d}t}(\partial\mathcal{L}/\partial\dot q_j) - \partial\mathcal{L}/\partial q_j = 0$. Trong tọa độ Descartes chúng là định luật II Newton.
 - Hàm Lagrange có đơn vị của năng lượng nhưng không phải là năng lượng. Cộng vào nó tốc độ biến thiên của một hàm $F(q, t)$ bất kì vẫn cho cùng các phương trình, nên một hệ có nhiều hàm Lagrange.
 - Quy trình: chọn tọa độ, viết các vị trí, $K$ và $U$, lập $\mathcal{L}$, lấy đạo hàm, rồi kiểm tra đơn vị và một giới hạn. Một vật quay thêm $\tfrac12 I_\mathrm{cm}\omega^2$ vào $K$.
 - Một cái thước treo vào đinh qua một đầu dao động với $\omega_0 = \sqrt{3g/(2l)}$. Một hạt cườm trên parabol $y = x^2/(2a)$ dao động như con lắc dài $a$, với \qty{1.42}{s} khi $a = \qty{0.50}{m}$.
