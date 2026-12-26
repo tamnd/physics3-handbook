@@ -17,7 +17,7 @@ $$
 $$ {#eq:gal-aberration}
 
 ::: figure fig:gal-aberration {fig=r1-01-aberration width=1}
-The aberration of starlight. (a) Rain falls straight down on a person who walks to the right. Relative to the person the drops come slanting from in front, and the umbrella tilts forward. (b) Light from a star overhead falls at $c$, and the telescope moves to the right at the speed $v$ of the Earth. To keep the light on the axis of the tube, the telescope tilts forward by the angle $\alpha$, with $\tan\alpha = v/c$. The angle is drawn much larger than it is.
+The aberration of starlight. (a) Rain falls straight down at the speed $r$ on a person who walks to the right at the speed $w$. Relative to the person the drops come slanting from in front, and the umbrella tilts forward. (b) Light from a star overhead falls at $c$, and the telescope moves to the right at the speed $v$ of the Earth. To keep the light on the axis of the tube, the telescope tilts forward by the angle $\alpha$, with $\tan\alpha = v/c$. The angle is drawn much larger than it is.
 :::
 
 The tilt needs the telescope to move through the light as the light travels down it. An ether that moved with the Earth would carry the light along with the telescope, as a closed car carries the air inside it. The light would then come straight down the tube, with no tilt. Bradley saw the tilt, so the ether near the ground does not move with the Earth. The ether must stand still for the aberration and move with the Earth for the stone. It cannot do both.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.93pt" height="165.15pt" viewBox="0 0 302.93 165.15">
 <!-- figure a1-13-depth from figs/A1/a1-13-depth.py, function depth; fig:exo-depth -->
-<metadata id="m3-figure">{"name": "a1-13-depth", "source": "figs/A1/a1-13-depth.py", "function": "depth", "labels": ["fig:exo-depth"], "sha256": "2bad98212c5cbb4921b97e21cb4374f2629db44cb3fca6a52017996d17828e57", "sidecar": "5e9d595e5acd197be228b27ab6b5e22e63bf7c4bf640a7862e88fc8b67d174b9", "alt": "A graph of the transit depth against the ratio of the radius of the planet to that of the star, both on logarithmic axes, the ratio from 0.003 to 0.3 and the depth from 10 to the minus 5 to 10 to the minus 1. A straight line of slope 2 rises across the graph. Three dots on it mark the Earth at a ratio of 0.009 and a depth of 84 parts in a million, Neptune at 0.035 and 0.13 percent, and Jupiter at 0.10 and 1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-depth", "source": "figs/A1/a1-13-depth.py", "function": "depth", "labels": ["fig:exo-depth"], "sha256": "d09c65d10e29f1894d8ca92c9b018adc21c3e9de5cc06a213ce09218906b0b53", "sidecar": "5e9d595e5acd197be228b27ab6b5e22e63bf7c4bf640a7862e88fc8b67d174b9", "alt": "A graph of the transit depth against the ratio of the radius of the planet to that of the star, both on logarithmic axes, the ratio from 0.003 to 0.3 and the depth from 10 to the minus 5 to 10 to the minus 1. A straight line of slope 2 rises across the graph. Three dots on it mark the Earth at a ratio of 0.009 and a depth of 84 parts in a million, Neptune at 0.035 and 0.13 percent, and Jupiter at 0.10 and 1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

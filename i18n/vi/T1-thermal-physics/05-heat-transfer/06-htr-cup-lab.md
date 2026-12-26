@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cốc nước nguội dần"
 source: content/T1-thermal-physics/05-heat-transfer/06-htr-cup-lab.md
-source_hash: "302726c4"
+source_hash: "36e9d559"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,10 @@ Số đọc mô phỏng của @lab:htr-cup-cooling, cứ năm phút một lần.
 
 ::: figure fig:htr-lab-share {fig=t1-05-lab-share width=0.85}
 Tốc độ nguội của cốc để hở theo nhiệt độ của nó, tính từ độ dốc của số đọc mô phỏng trong từng khoảng mười phút. Đường đứt nét là cốc có nắp, $(T - T_\mathrm{a})/\tau$. Khoảng cách giữa hai bên là phần nguội do bay hơi.
+:::
+
+::: simulation sim:htr-cooling (Hai mô hình cho một bảng ghi) {sim=cooling}
+Chương trình `sims/T1/cooling` đọc bảng ghi từng phút của hai cốc và khớp hai mô hình với mỗi đường cong. Mô hình thứ nhất là định luật Newton. Mô hình thứ hai thêm phần mất do bay hơi, tỉ lệ với hiệu giữa áp suất hơi của nước và áp suất của hơi nước trong phòng. Mô hình này không có công thức nghiệm, nên chương trình đi dọc đường cong theo từng bước nhỏ. Cốc có nắp chỉ cần định luật Newton. Phép khớp cho $\tau = \qty{75.7}{min}$, và các số đọc tản mát quanh nó \qty{0.04}{K}. Ở cốc này, mô hình thứ hai không thấy sự bay hơi nào. Với cốc để hở, định luật Newton lệch khỏi số đọc trung bình \qty{0.41}{K}, gấp mười lần độ tản mát của đầu đo. Thêm sự bay hơi vào thì độ lệch chỉ còn \qty{0.04}{K}. Khi đó phần mất vào không khí là \qty{0.279}{W/K}, lệch chưa tới một phần trăm so với cốc kia. Phần của sự bay hơi là \qty{43}{\%} ở \qty{69}{°C} và giảm còn \qty{28}{\%} ở gần \qty{35}{°C}. Dưới mức đó, theo mô hình, nó lại tăng, tới \qty{37}{\%} ở \qty{25}{°C}. Gần nhiệt độ phòng, thành cốc hầu như không mất nhiệt nữa, nhưng nước vẫn bay hơi vào không khí mới chỉ ẩm một nửa. Hãy đưa bảng ghi của chính bạn vào chương trình bằng cờ `-log`, nhiệt độ phòng bằng `-ta`, nhiệt dung bằng `-c` và độ ẩm bằng `-rh`.
 :::
 
 *Chỗ dễ sai.* Chỉ so được hai tốc độ nếu thành của hai cốc tỏa nhiệt như nhau. Luồng gió, cốc khác loại hay cốc đặt cạnh cửa sổ đều làm hỏng điều đó. Hãy chuyển nắp từ cốc này sang cốc kia rồi làm lại: kết quả phải đi theo chiếc nắp. Độ lệch của đầu đo đáng kể hơn về cuối, khi phần vượt đã nhỏ. Sai số \qty{0.5}{K} làm phần vượt sai \qty{1}{\%} lúc đầu và \qty{5}{\%} ở \qty{31}{°C}. Chiếc cân cho một cách kiểm tra độc lập, và @exr:htr-lab-scale sẽ làm phép tính đó.

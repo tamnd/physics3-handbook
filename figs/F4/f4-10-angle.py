@@ -35,8 +35,8 @@ def angle(a, b):
     f.point(0, 1, color="ink", r=1.8)
     f.point(2 * math.pi, 1, color="accent", r=1.8)
     f.point(2 * math.pi, -1, color="ink", hollow=True, r=2.0)
-    a.label(f(math.pi / 2, -1), "\\cos 2\\varphi", pos="below", size="small", gap=2, color="accent")
-    a.label(f(4 * math.pi / 3, 0.75), "\\cos 1.5\\varphi", pos="right", size="small", gap=3)
+    a.label(f(2 * math.pi, 1), "\\cos 2\\varphi", pos="right", size="small", gap=3, color="accent")
+    a.label(f(2 * math.pi, -1), "\\cos 1.5\\varphi", pos="right", size="small", gap=3)
     a.caption = "once round the centre"
 
     for sign, poly in patches(2, 1):

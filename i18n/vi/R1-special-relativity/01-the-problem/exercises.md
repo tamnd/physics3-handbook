@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/01-the-problem/exercises.md
-source_hash: "369c27b8"
+source_hash: "8a6f8803"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Bộ dữ liệu `data/E3/michelson-morley-1887` chứa sáu loạt số đọc 
 ## Những lối thoát
 
 ::: exercise exr:gal-rain {level=1 kind=computation}
-Mưa rơi thẳng đứng với tốc độ \qty{8.0}{m/s}, và một người đi xe đạp với tốc độ \qty{5.0}{m/s} (@fig:gal-exr-rain). (a) Mưa đến với người đi xe dưới góc bao nhiêu so với phương thẳng đứng? (b) Các giọt mưa đập vào chị với tốc độ bao nhiêu? (c) Đại lượng nào của @eq:gal-aberration đóng vai \qty{8.0}{m/s}, và đại lượng nào đóng vai \qty{5.0}{m/s}?
+Mưa rơi thẳng đứng với tốc độ \qty{8.0}{m/s}, và một người đi xe đạp với tốc độ \qty{5.0}{m/s} (@fig:gal-exr-rain). (a) Mưa đến với người đi xe dưới góc bao nhiêu so với phương thẳng đứng? (b) Các giọt mưa đập vào người ấy với tốc độ bao nhiêu? (c) Đại lượng nào của @eq:gal-aberration đóng vai \qty{8.0}{m/s}, và đại lượng nào đóng vai \qty{5.0}{m/s}?
 :::
 
 ::: figure fig:gal-exr-rain {fig=r1-01-exr-rain width=0.8}
@@ -107,7 +107,7 @@ Theo sự co của FitzGerald và Lorentz, đường kính \qty{12742}{km} của
 :::
 
 ::: exercise exr:gal-kennedy {level=2 kind=computation}
-Trong dụng cụ của Kennedy và Thorndike, hai nhánh chênh nhau $L_1 - L_2 = \qty{16}{cm}$, và ánh sáng của thủy ngân có bước sóng \qty{546.1}{nm}. (a) Lấy sự co nhưng không có đồng hồ chạy chậm. Từ @eq:gal-t-perp, hãy chứng tỏ rằng hiệu của hai chuyến đi về là $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Hãy chứng tỏ rằng một thay đổi của $\beta$ làm các vân dịch đi khoảng $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) Hãy tìm độ dịch ấy nếu tốc độ của Trái Đất qua ête thay đổi từ \qty{20}{km/s} tới \qty{40}{km/s} trong nửa năm.
+Trong dụng cụ của Kennedy và Thorndike, hai nhánh chênh nhau $L_1 - L_2 = \qty{16}{cm}$, và ánh sáng của thủy ngân có bước sóng \qty{546.1}{nm}. (a) Lấy sự co nhưng không có đồng hồ chạy chậm. Từ @eq:gal-t-perp, hãy chứng tỏ rằng hiệu của hai chuyến đi và về là $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Hãy chứng tỏ rằng một thay đổi của $\beta$ làm các vân dịch đi khoảng $(L_1 - L_2)(\beta_A^2 - \beta_B^2)/\lambda$. (b) Hãy tìm độ dịch ấy nếu tốc độ của Trái Đất qua ête thay đổi từ \qty{20}{km/s} tới \qty{40}{km/s} trong nửa năm.
 :::
 
 ## Bài thực hành với dây cáp

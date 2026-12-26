@@ -1,7 +1,7 @@
 ---
 title: Những lối thoát
 source: content/R1-special-relativity/01-the-problem/06-gal-ways-out.md
-source_hash: "e29f9826"
+source_hash: "1c58cf68"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$
 $$ {#eq:gal-aberration}
 
 ::: figure fig:gal-aberration {fig=r1-01-aberration width=1}
-Quang sai của ánh sao. (a) Mưa rơi thẳng đứng xuống một người đi bộ sang phải. So với người ấy, các giọt mưa đến xiên từ phía trước, và chiếc ô nghiêng về phía trước. (b) Ánh sáng từ một ngôi sao trên đỉnh đầu rơi với tốc độ $c$, còn kính thiên văn chuyển động sang phải với tốc độ $v$ của Trái Đất. Để giữ ánh sáng trên trục ống kính, kính thiên văn nghiêng về phía trước một góc $\alpha$, với $\tan\alpha = v/c$. Góc được vẽ lớn hơn nhiều so với thực tế.
+Quang sai của ánh sao. (a) Mưa rơi thẳng đứng với tốc độ $r$ xuống một người đi bộ sang phải với tốc độ $w$. So với người ấy, các giọt mưa đến xiên từ phía trước, và chiếc ô nghiêng về phía trước. (b) Ánh sáng từ một ngôi sao trên đỉnh đầu rơi với tốc độ $c$, còn kính thiên văn chuyển động sang phải với tốc độ $v$ của Trái Đất. Để giữ ánh sáng trên trục ống kính, kính thiên văn nghiêng về phía trước một góc $\alpha$, với $\tan\alpha = v/c$. Góc được vẽ lớn hơn nhiều so với thực tế.
 :::
 
 Góc nghiêng cần kính thiên văn chuyển động xuyên qua ánh sáng khi ánh sáng đi dọc ống kính. Một ête chuyển động cùng Trái Đất sẽ mang ánh sáng đi cùng kính thiên văn, như một chiếc xe đóng kín mang theo không khí bên trong. Khi đó ánh sáng sẽ đi thẳng xuống ống kính, không có góc nghiêng nào. Bradley đã thấy góc nghiêng, nên ête gần mặt đất không chuyển động cùng Trái Đất. Ête phải đứng yên để có quang sai và chuyển động cùng Trái Đất để giải thích khối đá. Nó không thể làm cả hai.
@@ -60,7 +60,7 @@ $$
 L_\parallel = L\sqrt{1 - \beta^2} .
 $$ {#eq:gal-contraction}
 
-Thay $L_\parallel$ cho $L$ trong @eq:gal-t-parallel. Chuyến đi và về dọc theo gió mất $(2L/c)\sqrt{1 - \beta^2}/(1 - \beta^2) = (2L/c)/\sqrt{1 - \beta^2}$, đúng bằng $t_\perp$ của @eq:gal-t-perp. Khi đó hai nhánh bằng nhau ở mọi góc, và dao động biến mất. Ở tốc độ của Trái Đất, nhánh \qty{11}{m} sẽ co đi $L\beta^2/2 = \qty{55}{nm}$, vì $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$ khi $\beta$ nhỏ. Đó là một phần mười bước sóng. Không thước nào thấy được điều đó, vì thước cũng co cùng nhánh.
+Thay $L_\parallel$ cho $L$ trong @eq:gal-t-parallel. Chuyến đi và về dọc theo gió mất $(2L/c)\sqrt{1 - \beta^2}/(1 - \beta^2) = (2L/c)/\sqrt{1 - \beta^2}$, đúng bằng $t_\perp$ của @eq:gal-t-perp. Khi đó hai nhánh cho thời gian bằng nhau ở mọi góc, và dao động biến mất. Ở tốc độ của Trái Đất, nhánh \qty{11}{m} sẽ co đi $L\beta^2/2 = \qty{55}{nm}$, vì $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$ khi $\beta$ nhỏ. Đó là một phần mười bước sóng. Không thước nào thấy được điều đó, vì thước cũng co cùng nhánh.
 
 Sự co giải thích mọi dụng cụ xoay có hai nhánh bằng nhau. Roy Kennedy và Edward Thorndike thử với hai nhánh dài khác nhau [@kennedy1932]. Hai nhánh của họ chênh nhau khoảng \qty{16}{cm}. Khi có sự co, một nhánh dài $L_1$ cần $(2L_1/c)/\sqrt{1 - \beta^2}$ cho chuyến đi và về ở mọi góc. Với một nhánh dài $L_2$ cũng vậy, chỉ cần thay $L_1$ bằng $L_2$. Nếu sự co là thay đổi duy nhất, hai chuyến đi và về vẫn khác nhau $2(L_1 - L_2)/(c\sqrt{1 - \beta^2})$. Hiệu đó phụ thuộc vào tốc độ của Trái Đất xuyên qua ête, vốn thay đổi theo sự quay của Trái Đất và theo năm. Vậy hệ vân phải trôi chậm theo các tháng. Kennedy và Thorndike giữ dụng cụ ở nhiệt độ ổn định và theo dõi nó trong nhiều tháng. Hệ vân không trôi, và tốc độ đo được là $10 \pm 10$ km/s.
 

@@ -231,7 +231,7 @@ For a small $\beta$, $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$. So the diameter
 :::
 
 ::: answer exr:gal-echo
-(b) About 62.5 counts. (c) The echo needs one input and no second cable. Its delay is twice as long, but the delay of the pin and the synchroniser no longer cancel.
+(b) About 62.5 counts. (c) The echo needs one input and no second cable. Its delay is twice as long, but the delays of the pin and the synchroniser no longer cancel.
 :::
 
 ::: hint exr:gal-echo
