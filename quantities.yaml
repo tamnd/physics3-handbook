@@ -3898,6 +3898,31 @@
   dim: 1
   unit: rad
   home: E3/08-coherence
+- symbol: '\theta_\mathrm{s}'
+  name: angle that a source fills
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+- symbol: 'd_\mathrm{c}'
+  name: coherence width
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'w'
+  name: size of a speckle grain
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\bar I'
+  name: mean irradiance of a speckle pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/08-coherence
+- symbol: 'x_{1/2}'
+  name: path difference at half the peak visibility
+  dim: L
+  unit: m
+  home: E3/08-coherence
 
 # A1 Astronomy
 
