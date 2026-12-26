@@ -1,12 +1,12 @@
 ---
 title: Kiểm tra đáp số
 source: content/F1-estimation-scaling-and-dimensional-analysis/12-checking-answers/index.md
-source_hash: "38cfd3a8"
+source_hash: "9bef9e24"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-::: figure fig:san-opening {fig=f1-12-opening width=1}
+::: figure fig:san-opening {fig=f1-12-opening width=1 interactive=san-mco-path}
 Độ cao của điểm thấp nhất trên quỹ đạo của tàu Mars Climate Orbiter so với Sao Hỏa, như các nhà dẫn đường dự đoán và như hội đồng điều tra tìm ra sau đó. Vạch của dự đoán một tuần trước cho khoảng của nó. Dưới đường nét đứt ở 80 km tàu không thể tồn tại. Theo báo cáo của hội đồng [@mcomib1999].
 :::
 

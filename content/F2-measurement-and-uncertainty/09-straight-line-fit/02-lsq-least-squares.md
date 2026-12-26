@@ -2,7 +2,7 @@
 title: Least squares
 ---
 
-Many lines pass near the points of a plot, each with its own slope. We need a rule that picks one line, the same for everybody, and that uses every point. Which rule, and why that one?
+Many lines pass near the points of a plot, each with its own slope. We need a rule that picks one line, the same for everybody, and that uses every point. There is such a rule, and a good reason for it.
 
 ## The sum of squared residuals
 

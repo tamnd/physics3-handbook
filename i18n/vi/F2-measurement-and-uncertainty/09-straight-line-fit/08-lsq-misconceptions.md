@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/08-lsq-misconceptions.md
-source_hash: "30852ad2"
+source_hash: "17765c25"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương trình khớp một đường thẳng chỉ trong chớp mắt, nên sai lầm đến từ những gì đưa vào và cách đọc kết quả ra. Sáu ý sai sau đây hay gặp trong báo cáo thực hành. Mỗi ý đi kèm bằng chứng bác bỏ nó, và gộp lại, chúng trả lời phần Dự đoán.
+Chương trình khớp một đường thẳng chỉ trong chớp mắt, nên sai lầm đến từ những gì đưa vào và cách đọc kết quả ra. Sáu ý sai kiểu này hay gặp trong báo cáo thực hành. Bằng chứng dưới đây giải quyết từng ý, và gộp lại, chúng trả lời phần Dự đoán.
 
 ::: misconception mis:lsq-end-points (Đường thẳng qua hai điểm đầu mút tốt ngang một phép khớp)
 Hai điểm đầu mút mang trọn sai số của chính chúng, còn các điểm ở giữa không được tính chút nào. Với lò xo của @ex:lsq-spring, đường qua hai đầu mút có hệ số góc 0,490 m/kg, so với 0,487 m/kg của phép khớp. Tổng bình phương phần dư của nó là $10{,}0 \times 10^{-6}$ m², so với $5{,}9 \times 10^{-6}$ m². Khi năm điểm có $u$ bằng nhau, hệ số góc của đường qua hai đầu mút có độ bất định gấp 1,118 lần của phép khớp (@sec:lsq-parameter-uncertainty). Bình phương tối thiểu là đường thẳng có tổng bình phương nhỏ nhất, và không đường kẻ bằng mắt nào hơn được nó.

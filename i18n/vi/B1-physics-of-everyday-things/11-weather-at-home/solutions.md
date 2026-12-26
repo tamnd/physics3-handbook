@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/11-weather-at-home/solutions.md
-source_hash: "cea3487a"
+source_hash: "39e09cd1"
 translator: agent
 reviewed_by: ""
 ---

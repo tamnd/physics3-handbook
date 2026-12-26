@@ -1,0 +1,75 @@
+# T1, chapter 2, fig:gas-box. Molecules in a box of 1 L with a pressure gauge. Each dot stands for 1e21 molecules, and
+# p = N k T/V (eq:gas-ideal-law), so 24 dots at 300 K give 99.4 kPa. The speed is the root-mean-square speed of
+# nitrogen, the root of 3 k T/m with m = 4.65e-26 kg (eq:gas-rms-speed). At the start the 24 dots and their arrows are
+# panel (b) of the still picture figs/T1/t1-02-box.py. The slider of the time moves the dots along their arrows, with
+# bounces off the walls.
+inputs:
+  - key: n
+    label:
+      en: "Number of dots (10²¹ molecules each)"
+      vi: "Số chấm (mỗi chấm là 10²¹ phân tử)"
+    min: 2
+    max: 60
+    step: 2
+    start: 24
+  - key: T
+    label:
+      en: "Temperature, <var>T</var> (K)"
+      vi: "Nhiệt độ, <var>T</var> (K)"
+    min: 100
+    max: 600
+    step: 10
+    start: 300
+  - key: t
+    label:
+      en: "Time (µs)"
+      vi: "Thời gian (µs)"
+    min: 0
+    max: 400
+    step: 2
+    start: 0
+readout:
+  - key: p
+    label:
+      en: "Pressure"
+      vi: "Áp suất"
+    unit: "kPa"
+    digits: 0
+  - key: vrms
+    label:
+      en: "Root-mean-square speed (nitrogen)"
+      vi: "Tốc độ căn quân phương (nitơ)"
+    unit: "m/s"
+    digits: 0
+say:
+  start:
+    en: "At 300 K these molecules give {p} kPa. Twice the number, or twice the temperature in kelvins, gives twice the pressure."
+    vi: "Ở 300 K, các phân tử này tạo áp suất {p} kPa. Số phân tử gấp đôi, hay nhiệt độ kelvin gấp đôi, thì áp suất gấp đôi."
+  hot:
+    en: "At {T} K the molecules are faster than at 300 K, {vrms} m/s. They hit the walls more often and harder, so the same number gives a higher pressure."
+    vi: "Ở {T} K, các phân tử nhanh hơn ở 300 K: {vrms} m/s. Chúng va vào thành thường xuyên hơn và mạnh hơn, nên cùng số phân tử đó tạo áp suất cao hơn."
+  cold:
+    en: "At {T} K the molecules are slower than at 300 K, {vrms} m/s. They hit the walls less often and less hard, so the same number gives a lower pressure."
+    vi: "Ở {T} K, các phân tử chậm hơn ở 300 K: {vrms} m/s. Chúng va vào thành thưa hơn và nhẹ hơn, nên cùng số phân tử đó tạo áp suất thấp hơn."
+  more:
+    en: "More molecules at the same speed hit the walls more often: the pressure is {p} kPa."
+    vi: "Nhiều phân tử hơn, vẫn tốc độ ấy, va vào thành thường xuyên hơn: áp suất là {p} kPa."
+  fewer:
+    en: "Fewer molecules at the same speed hit the walls less often: the pressure is {p} kPa."
+    vi: "Ít phân tử hơn, vẫn tốc độ ấy, va vào thành thưa hơn: áp suất là {p} kPa."
+checks:
+  # 24e21 molecules at 300 K in 1 L: 99.4 kPa, and 517 m/s for nitrogen
+  - in: {}
+    out: {p: 99.406728, vrms: 516.8411057509333, say: start}
+  # twice the temperature: twice the pressure, and the speed grows by the root of 2 only
+  - in: {T: 600}
+    out: {p: 198.813456, vrms: 730.9237013448769, say: hot}
+  # twice the number: twice the pressure at the same speed
+  - in: {n: 48}
+    out: {p: 198.813456, vrms: 516.8411057509333, say: more}
+  # half the number: half the pressure
+  - in: {n: 12}
+    out: {p: 49.703364, say: fewer}
+  # a third of the temperature: a third of the pressure
+  - in: {T: 100}
+    out: {p: 33.135576, vrms: 298.3983515335652, say: cold}

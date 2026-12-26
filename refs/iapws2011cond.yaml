@@ -1,0 +1,9 @@
+key: iapws2011cond
+type: standard
+title: "IAPWS R15-11: Release on the IAPWS Formulation 2011 for the Thermal Conductivity of Ordinary Water Substance"
+publisher: International Association for the Properties of Water and Steam
+year: 2011
+url: https://iapws.org/technical-guidance/release/ThCond
+accessed: 2026-12-24
+open: true
+note: "The formula for the thermal conductivity of water that the NIST WebBook uses. Section 2.5 gives its uncertainty with the coverage factor 2, 0.7 percent for the liquid at the pressure of the air. The back matter of T1 takes it for the value at 20 °C, 0.598 W/(m K)."

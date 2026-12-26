@@ -1,0 +1,11 @@
+key: chacon2014
+type: book
+authors: [Scott Chacon, Ben Straub]
+title: Pro Git
+publisher: Apress
+address: New York
+year: 2014
+isbn: 978-1-4842-0077-3
+url: https://git-scm.com/book/en/v2
+open: true
+note: The book on git, in its second edition, free to read under a Creative Commons licence. Its Chapter 1 tells how Linus Torvalds wrote git in 2005 for the Linux kernel, and its Chapter 7 covers the search for a fault by git bisect. F5 Chapter 1 cites it for git and its history.

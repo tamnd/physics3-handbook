@@ -1,7 +1,7 @@
 ---
 title: Hỗn hợp khí và khí thực
 source: content/T1-thermal-physics/02-the-ideal-gas/05-gas-mixtures.md
-source_hash: "c1ad3070"
+source_hash: "0078a5fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ trong đó $x_i$ là phần mol của khí $i$, tức tỉ lệ phân tử thu�
 | Argon | 0,93 | 0,94 |
 | Cacbon điôxit | 0,04 | 0,04 |
 
-Điều này quan trọng với cơ thể, vì phổi hấp thụ ôxi nhanh hay chậm là do áp suất riêng phần của ôxi. Áp suất của không khí thì không tính. Vì thế những người leo núi ở @ex:gas-everest thấy rõ không khí loãng. Còn thợ lặn gặp giới hạn ở phía ngược lại.
+Điều này quan trọng với cơ thể, vì phổi hấp thụ ôxi nhanh hay chậm là do áp suất riêng phần của ôxi. Áp suất của cả không khí chỉ có tác dụng qua áp suất riêng phần này. Vì thế những người leo núi ở @ex:gas-everest thấy rõ không khí loãng. Còn thợ lặn gặp giới hạn ở phía ngược lại.
 
 ::: example ex:gas-everest-oxygen (Ôxi trên đỉnh Everest)
 Không khí trên đỉnh Everest có áp suất \qty{33.7}{kPa}. Phần mol ôxi của nó là 20,95 %, như ở mực nước biển. Trong phổi, không khí được làm ấm đến \qty{37}{°C} và bão hòa hơi nước, với áp suất riêng phần của hơi nước ở đó là \qty{6.3}{kPa}. Tìm áp suất riêng phần của ôxi trong không khí hít vào, ở mực nước biển và trên đỉnh núi.
@@ -57,7 +57,7 @@ Tắm xong, không khí trong phòng tắm ở \qty{30}{°C} và gần bão hòa
 
 ## Một khí thực lí tưởng đến đâu?
 
-Định luật khí lí tưởng coi phân tử là những chấm điểm không bao giờ hút nhau. Phân tử thật thì có kích thước, và hút nhau khi đến gần. Nên định luật chỉ đúng trong giới hạn áp suất thấp. Khí thực cách nó bao xa? Ta so $pV$ với $nRT$. Hệ số nén
+Định luật khí lí tưởng coi phân tử là những chất điểm không bao giờ hút nhau. Phân tử thật thì có kích thước, và hút nhau khi đến gần. Nên định luật chỉ đúng trong giới hạn áp suất thấp. Khí thực cách nó bao xa? Ta so $pV$ với $nRT$. Hệ số nén
 $$ Z = \frac{pV}{nRT} $$ {#eq:gas-compressibility}
 bằng 1 với khí lí tưởng. Ở áp suất thấp, khí thực có $Z = 1 + Bp/(RT)$. Ở đây $B$ là hệ số virial thứ hai của @sec:tem-gas-thermometer, một thể tích cho mỗi mol. Người ta đo nó cho từng chất khí ở từng nhiệt độ [@dymond1980]. $B$ dương nghĩa là kích thước phân tử thắng thế, và khí khó nén hơn khí lí tưởng. $B$ âm nghĩa là lực hút giữa các phân tử thắng thế.
 

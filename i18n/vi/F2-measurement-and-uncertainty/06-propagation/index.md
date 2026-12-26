@@ -1,7 +1,7 @@
 ---
 title: Lan truyền độ bất định
 source: content/F2-measurement-and-uncertainty/06-propagation/index.md
-source_hash: "dd1c09c8"
+source_hash: "021ff7c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chiều cao của một cái cây từ một góc. (a) Bạn đứng cách gốc
 
 Câu trả lời không phải là "tới nửa độ". Góc và chiều cao có đơn vị khác nhau, và công thức biến đại lượng này thành đại lượng kia. Một bước nửa độ làm $\tan\theta$ thay đổi ở 80 độ nhiều hơn ở 40 độ. Vì thế cùng một bàn tay run cho một chiều cao biết tới 0,30 m khi đứng cách 20 m, và kém hơn nhiều khi đứng gần. @fig:prp-opening cho thấy độ bất định của chiều cao tăng theo góc. Công cụ biến độ bất định của một đầu vào thành độ bất định của đầu ra là một đạo hàm.
 
-Chương 5 tìm mỗi thành phần bằng cách thay đổi từng đầu vào một. Chương này tìm nó từ độ dốc của mô hình, tức hệ số độ nhạy. Chương bắt đầu với một đầu vào và đường tiếp tuyến, rồi suy ra định luật lan truyền độ bất định cho nhiều đầu vào độc lập. Với các tích và lũy thừa, định luật trở thành một quy tắc cho các độ bất định tương đối, với thừa số 2 trên chu kì của một con lắc. Cùng định luật đó còn giúp thiết kế một phép đo: bấm giờ bao nhiêu dao động, và đứng ở đâu để ngắm một cái cây. Sau đó chương tìm nơi định luật thất bại, ở các góc dốc và gần một số không, và đưa ra phép kiểm tra phát hiện điều đó. Khối lượng riêng của Trái Đất của Cavendish trở thành một giá trị của hằng số hấp dẫn $G$. Bài thực hành đo một cái cây từ ba khoảng cách.
+Chương 5 tìm mỗi thành phần bằng cách thay đổi từng đầu vào một. Ở đây ta tìm nó từ độ dốc của mô hình, tức hệ số độ nhạy. Ta bắt đầu với một đầu vào và đường tiếp tuyến của nó, rồi suy ra định luật lan truyền độ bất định cho nhiều đầu vào độc lập. Với các tích và lũy thừa, định luật trở thành một quy tắc cho các độ bất định tương đối, với thừa số 2 trên chu kì của một con lắc. Cũng định luật ấy giúp thiết kế một phép đo: bấm giờ bao nhiêu dao động, và đứng ở đâu để ngắm một cái cây. Định luật có giới hạn, ở các góc dốc và gần một số không, và ta đưa ra phép kiểm tra để phát hiện chúng. Sau đó khối lượng riêng của Trái Đất mà Cavendish tìm được trở thành một giá trị của hằng số hấp dẫn $G$. Trong bài thực hành, bạn đo một cái cây từ ba khoảng cách.
 
 ## Mục tiêu
 

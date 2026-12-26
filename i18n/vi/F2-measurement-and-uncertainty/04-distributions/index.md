@@ -1,7 +1,7 @@
 ---
 title: Các phân bố
 source: content/F2-measurement-and-uncertainty/04-distributions/index.md
-source_hash: "9e02d299"
+source_hash: "1326ed8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hai biểu đồ tần số của các số đọc lặp lại, cả hai đều 
 
 Bây giờ đặt một ống đếm Geiger ở xa mọi nguồn và đếm số tiếng tách của nó trong mỗi giây, suốt mười phút. Các số đếm là số nguyên, phần lớn là 0 hoặc 1, thỉnh thoảng là 2 hoặc 3. Biểu đồ tần số của chúng trong hình (b) hoàn toàn không phải hình chuông: nó cao nhất ở số không và giảm dần về một phía.
 
-Chương 3 mô tả một tập số đọc bằng hai con số, giá trị trung bình và độ lệch chuẩn thực nghiệm. Chương này nhìn vào toàn bộ hình dạng. Một hình dạng là một phân bố, và một biểu đồ tần số là ước lượng của ta cho nó. Ba phân bố làm phần lớn công việc trong phép đo. Đó là phân bố Gauss, hay phân bố chuẩn, của hình chuông; phân bố chữ nhật của một số đọc được làm tròn, đã gặp ở Chương 2; và phân bố Poisson của các số đếm. Định lí giới hạn trung tâm giải thích vì sao rất nhiều sai số cho một hình chuông, và khi nào thì không. Chương kết thúc với các hạt alpha mà Rutherford và Geiger đã đếm năm 1910, và một bài thực hành với cả hai biểu đồ tần số của @fig:dis-opening.
+Chương 3 mô tả một tập số đọc bằng hai con số, giá trị trung bình và độ lệch chuẩn thực nghiệm. Bây giờ ta nhìn vào toàn bộ hình dạng. Một hình dạng là một phân bố, và một biểu đồ tần số là ước lượng của ta cho nó. Ba phân bố làm phần lớn công việc trong phép đo. Đó là phân bố Gauss, hay phân bố chuẩn, của hình chuông; phân bố chữ nhật của một số đọc được làm tròn, đã gặp ở Chương 2; và phân bố Poisson của các số đếm. Định lí giới hạn trung tâm giải thích vì sao rất nhiều sai số cho một hình chuông, và khi nào thì không. Cuối chương, ta cùng Rutherford và Geiger đếm các hạt alpha như hai ông đã làm năm 1910, và trong bài thực hành bạn dựng cả hai biểu đồ tần số của @fig:dis-opening.
 
 ## Mục tiêu
 

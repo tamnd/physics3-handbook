@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/12-checking-answers/solutions.md
-source_hash: "938fed33"
+source_hash: "109eb391"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -30,6 +30,12 @@ reviewed_by: ""
 1. Tính nhẩm, $70 \times 10 \times 3 \approx \qty{2000}{J}$. Kết quả lớn gấp 100 lần, như thể độ cao được đặt vào là 300, tính bằng xentimét. Giá trị đúng là $70 \times 9.8 \times 3\ \unit{J} = \qty{2.1e3}{J}$.
 2. $\qty{500}{s} \times 10^{-5} = \qty{5e-3}{s}$, tức 5 ms.
 3. Các định luật như thuyết tương đối đã qua rất nhiều phép thử, và một kết quả khác xa tất cả chúng thường là một sơ suất hay một hỏng hóc, như với OPERA, hơn nhiều so với một định luật mới. Tìm lỗi tốn ít, còn một tuyên bố sai tốn nhiều.
+:::
+
+::: answer chk:san-neutrino-lab
+1. $\Delta t = \qty{3.5}{h} = \qty{1.26e4}{s}$, và 30 000 năm là $\qty{9.47e11}{s}$, nên $|v - c|/c \lesssim 1.3 \times 10^{-8}$.
+2. $\qty{5}{s}/\qty{9.47e11}{s} = 5.3 \times 10^{-12}$.
+3. Nó so sánh neutrino với neutrino, tất cả được đo thời gian bằng một đồng hồ. Nó chỉ giả định rằng chúng rời ngôi sao trong một khoảng thời gian ngắn, không giả định ánh sáng rời đi lúc nào.
 :::
 
 ## Bài tập
@@ -176,4 +182,66 @@ nên $mc^{2} \le \qty{1.7e-5}{MeV}$, tức khoảng 17 eV.
 
 ::: hint exr:san-neutrino-mass
 Viết độ trễ của mỗi neutrino là $\epsilon T$ với $\epsilon = m^{2}c^{4}/(2E^{2})$, và lấy hiệu của hai độ trễ.
+:::
+
+::: answer exr:san-rounding
+(a) 100 ns. (b) 60,4 ns. (c) Tám chữ số. (d) Nó tìm hiệu nhỏ một cách trực tiếp, không trừ hai số gần nhau.
+:::
+
+::: solution exr:san-rounding
+(a) $t_c = \qty{730534.61}{m}/\const{c} = \qty{2.4368012}{ms}$, tức 2,4368 ms với năm chữ số. Neutrino mất $t_c/(1 + \epsilon) = \qty{2.4367408}{ms}$, tức 2,4367 ms. Hiệu của hai thời gian đã làm tròn là 0,0001 ms, tức 100 ns.
+
+(b) $\epsilon t_c = 2.48 \times 10^{-5} \times \qty{2.4368e-3}{s} = \qty{6.04e-8}{s}$, tức 60,4 ns. Kết quả của (a) lớn hơn 66 %.
+
+(c) Hiệu bằng $6 \times 10^{-5}$ ms, nên các thời gian phải được giữ tới $10^{-7}$ ms để cho nó tới ba chữ số: 2,4368012 ms và 2,4367408 ms, mỗi số tám chữ số. Với bảy chữ số hiệu là 60 ns, chỉ có hai chữ số.
+
+(d) Công thức $\epsilon t_c$ không bao giờ tạo ra hai thời gian gần nhau. Sai số tương đối của một tích bằng tổng các sai số tương đối của các thừa số, nên ba chữ số của $t_c$ cho ba chữ số của kết quả. Trước khi trừ hai số gần nhau, hãy tìm một công thức cho hiệu của chúng.
+:::
+
+::: answer exr:san-two-methods
+(a) 2,44 ms. (b) Cả hai dùng cùng một con số từ bảng. (c) Phép kiểm tra độ lớn, hoặc phép kiểm tra đơn vị.
+:::
+
+::: solution exr:san-two-methods
+(a) $L/c = \qty{730.535}{km}/(\qty{3.00e5}{km/s}) = \qty{2.44e-3}{s}$, tức 2,44 ms. Với $L$ theo mét và $c$ theo kilômét trên giây, kết quả có đơn vị $\mathrm{m\,s/km}$, một phần nghìn giây, và học sinh đã đọc nó là giây.
+
+(b) Bảng tính làm cùng phép chia với cùng hai con số. Nó kiểm tra phép tính, vốn đúng, chứ không kiểm tra dữ liệu vào, vốn sai. Cả hai cách dùng chung bước bị sai.
+
+(c) Phép kiểm tra độ lớn: ánh sáng đi 300 000 km trong một giây, nên 730 km mất khoảng 1/400 giây, không phải 2 s. Phép kiểm tra đơn vị cũng bắt được lỗi, nếu mỗi con số mang đơn vị của nó: m chia cho km/s không phải là s.
+:::
+
+::: answer exr:san-lab-clock
+(a) 6,4 s, nằm gọn trong một phút, nên có. (b) 3,039 h, tức $\qty{1.094e4}{s}$, và vẫn là $2.1 \times 10^{-9}$. Một phút làm cận thay đổi 0,5 %. (c) Cho việc xếp các sự kiện riêng lẻ của hai máy dò với nhau.
+:::
+
+::: solution exr:san-lab-clock
+(a) 7:35:41,37 − 7:35:35 = 6,4 s. Đồng hồ của Kamiokande II có độ bất định một phút, nên hai sự kiện đầu tiên rất có thể là cùng một thời điểm của cùng một loạt neutrino.
+
+(b) 10:37:55 − 7:35:35 = 3 h 2 min 20 s = 10 940 s = 3,039 h, và $\qty{10940}{s}/\qty{5.10e12}{s} = 2.1 \times 10^{-9}$. Một đồng hồ sai một phút theo chiều nào cũng cho $\Delta t$ từ 10 880 s tới 11 000 s, và cận từ $2.13 \times 10^{-9}$ tới $2.16 \times 10^{-9}$. Cận dùng một thời gian ba giờ, và một phút bằng 0,5 % của nó.
+
+(c) Loạt neutrino kéo dài khoảng 12 s. Một mối nghi ngờ một phút che đi việc sự kiện nào của Kamiokande II tới cùng lúc với sự kiện nào của IMB, nên thứ tự các sự kiện của hai máy dò là không biết [@fiorillo2023]. Một phép so sánh các sự kiện riêng lẻ cần một đồng hồ chính xác tới một phần nhỏ của giây.
+:::
+
+::: answer exr:san-lab-order
+(a) 12,6 MeV, 25,4 MeV và 10,2 MeV. (b) Các sự kiện năng lượng cao sẽ tới trước. Dữ liệu không cho thấy điều này. (c) Không. Chúng phù hợp với một khối lượng, nhưng không chứng tỏ nó.
+:::
+
+::: solution exr:san-lab-order
+(a) Trước 1 s: 20,0, 13,5, 7,5, 9,2 và 12,8 MeV, với trung bình 12,6 MeV. Từ 1 s tới 2 s: 35,4, 21,0 và 19,8 MeV, với trung bình 25,4 MeV. Sau 9 s: 8,6, 13,0 và 8,9 MeV, với trung bình 10,2 MeV.
+
+(b) Một neutrino năng lượng cao sẽ nhanh hơn, và nó sẽ tới trước. Năng lượng sẽ giảm theo thời gian tính từ lúc bắt đầu. Chúng không giảm: các sự kiện của giây đầu tiên có năng lượng trung bình thấp hơn ba sự kiện tiếp theo, và sự kiện có năng lượng cao nhất, 35,4 MeV, tới 1,5 s sau sự kiện đầu tiên.
+
+(c) Một khối lượng làm các neutrino năng lượng thấp tới muộn, và ba sự kiện cuối có năng lượng thấp. Nhưng ngôi sao không phát tất cả neutrino của nó vào một thời điểm, và năng lượng của chúng có thể thay đổi trong loạt neutrino. Các trung bình cũng không chắc chắn. Sai số chuẩn của trung bình là 2,2 MeV cho nhóm đầu và 1,4 MeV cho nhóm cuối, nên hiệu 2,4 MeV của chúng chỉ khoảng một sai số chuẩn. Ba sự kiện không thể phân biệt một khối lượng với một thay đổi ở ngôi sao. @exr:san-neutrino-mass dùng cùng các sự kiện này cho một cận trên, không phải một phép đo.
+:::
+
+::: answer exr:san-lab-square
+(a) $4.8 \times 10^{-12}$ và $1.08 \times 10^{-10}$. (b) 524 s, tức 8,7 min. (c) Nó qua được cận từ ánh sáng và không qua được cận từ độ trải.
+:::
+
+::: solution exr:san-lab-square
+(a) $\epsilon(\qty{7.5}{MeV}) = 2.48 \times 10^{-5} \times (7.5/17\,000)^{2} = 4.8 \times 10^{-12}$, và $\epsilon(\qty{35.4}{MeV}) = 2.48 \times 10^{-5} \times (35.4/17\,000)^{2} = 1.08 \times 10^{-10}$.
+
+(b) $(1.075 \times 10^{-10} - 0.048 \times 10^{-10}) \times \qty{5.10e12}{s} = \qty{524}{s}$, tức 8,7 min.
+
+(c) Neutrino nhanh nhất tới trước ánh sáng $1.075 \times 10^{-10} \times \qty{5.10e12}{s} = \qty{548}{s}$, 9 phút, ít hơn nhiều so với 3,04 h của @eq:san-lab-light. Vậy định luật qua được cận từ ánh sáng, như đường đứt nét của @fig:san-exr-square cho thấy. $\epsilon$ của nó ở 35,4 MeV cũng nhỏ hơn $2.1 \times 10^{-9}$. Nhưng hai neutrino sẽ tới cách nhau 524 s, còn các sự kiện của Kamiokande II tới trong vòng 12,44 s. Hiệu của $\epsilon$ là $1.03 \times 10^{-10}$, khoảng 40 lần cận của @eq:san-lab-spread. Định luật không qua được, và chỉ độ trải cho thấy điều đó.
 :::

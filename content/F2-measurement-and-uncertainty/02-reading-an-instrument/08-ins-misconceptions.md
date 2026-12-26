@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about reading an instrument are common in lab reports. Each comes with the evidence against it from this chapter.
+Six wrong ideas about reading an instrument keep coming back in lab reports. Here is each one, set against what this chapter showed.
 
 ::: misconception mis:ins-smallest-division (The uncertainty of a reading is the smallest division)
 The smallest division is the resolution $\delta x$, the width of the interval that the reading leaves open. It is not a standard uncertainty. The reading leaves a half-width $a = \delta x/2$, and when nothing favours one place in the interval, the standard uncertainty is $a/\sqrt{3} = \delta x/\sqrt{12}$, about 0.29 of a division (@sec:ins-rectangular). Quoting a whole division overstates it by a factor of 3.5. On the other side, the resolution is often not the largest term. The calibration of the instrument (@sec:ins-calibration), the setting of its zero, or the noise of the signal may be larger, and then the division is not the uncertainty at all.

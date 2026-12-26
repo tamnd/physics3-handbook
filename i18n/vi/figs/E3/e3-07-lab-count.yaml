@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-07-lab-count.py in Vietnamese.
+'simulated': 'mô phỏng'
+'(a)~the screw': '(a)~vít'
+'(b)~the rod': '(b)~thanh nhôm'
+'Two graphs of simulated counts of fringes. (a) The count N against the move x of the screw, from 20 to 100 micrometres. The five points lie on a straight line through the origin of slope 3.068 per micrometre, which gives a wavelength of 651.9 nanometres. (b) The count against the temperature of the rod as it cools from 50 to 32 degrees Celsius. The seven points lie on a straight line of slope minus 7.07 fringes per kelvin.': 'Hai đồ thị số vân đếm mô phỏng. (a) Số vân đếm N theo độ dịch x của vít, từ 20 đến 100 micromet. Năm điểm nằm trên đường thẳng qua gốc tọa độ với hệ số góc 3,068 trên micromet, cho bước sóng 651,9 nanomet. (b) Số vân đếm theo nhiệt độ của thanh khi nguội từ 50 xuống 32 độ C. Bảy điểm nằm trên đường thẳng với hệ số góc âm 7,07 vân trên kelvin.'

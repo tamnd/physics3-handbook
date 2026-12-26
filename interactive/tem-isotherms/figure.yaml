@@ -1,0 +1,65 @@
+# T1, chapter 1, fig:tem-isotherms. A gas with p V = n R T, where n R = 1 J/K, and a model of a rubber band with F = k
+# T (x - 1/x^2), where k = 0.01 N/K and x is the length over the length with no load. One thermometer labels both, so
+# its reading picks one isotherm of each, as in the still picture figs/T1/t1-01-isotherms.py. The start values are its
+# two dots on the curves 40.
+inputs:
+  - key: r
+    label:
+      en: "Reading of the thermometer"
+      vi: "Số chỉ của nhiệt kế"
+    min: 0
+    max: 80
+    step: 5
+    start: 40
+  - key: V
+    label:
+      en: "Volume of the gas, <var>V</var> (L)"
+      vi: "Thể tích của khí, <var>V</var> (L)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: x
+    label:
+      en: "Length of the band over its length with no load"
+      vi: "Chiều dài dây chun so với khi không tải"
+    min: 1
+    max: 3
+    step: 0.05
+    start: 2.2
+readout:
+  - key: p
+    label:
+      en: "Pressure of the gas, <var>p</var>"
+      vi: "Áp suất của khí, <var>p</var>"
+    unit: "kPa"
+    digits: 0
+  - key: F
+    label:
+      en: "Tension in the band, <var>F</var>"
+      vi: "Lực căng của dây chun, <var>F</var>"
+    unit: "N"
+    digits: 1
+say:
+  start:
+    en: "The two states are in equilibrium, since each lies on a curve {r}. Move one of them along its curve, and this stays true."
+    vi: "Hai trạng thái cân bằng với nhau, vì mỗi trạng thái nằm trên một đường {r}. Hãy dời một trạng thái dọc theo đường của nó: điều này vẫn đúng."
+  warmer:
+    en: "Both states now lie on the curves {r}, above the curves 40, and they are in equilibrium with each other."
+    vi: "Hai trạng thái giờ nằm trên các đường {r}, phía trên các đường 40, và chúng cân bằng với nhau."
+  colder:
+    en: "Both states now lie on the curves {r}, below the curves 40, and they are in equilibrium with each other."
+    vi: "Hai trạng thái giờ nằm trên các đường {r}, phía dưới các đường 40, và chúng cân bằng với nhau."
+checks:
+  # the two dots of the still picture: 313.15/1.5 = 208.8 kPa, and 3.1315 (2.2 - 1/4.84) = 6.2 N
+  - in: {}
+    out: {p: 208.76666666666665, F: 6.242295867768595, say: start}
+  # the reading 80: both rise by the factor 353.15/313.15
+  - in: {r: 80}
+    out: {p: 235.4333333333333, F: 7.039651239669422, say: warmer}
+  # the reading 0: 273.15/1.5 = 182.1 kPa
+  - in: {r: 0}
+    out: {p: 182.1, F: 5.444940495867769, say: colder}
+  # a band with no load does not pull
+  - in: {x: 1}
+    out: {F: 0, say: start}

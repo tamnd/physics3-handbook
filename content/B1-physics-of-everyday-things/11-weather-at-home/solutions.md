@@ -20,7 +20,7 @@ title: Solutions
 ::: answer chk:wth-humidity
 1. By @eq:wth-rh, $\varphi = 15.8/31.7 = 0.498$, so $50\,\%$.
 2. No. The dew point stayed near $\qty{24}{°C}$ to $\qty{26}{°C}$ all day, so the vapour pressure hardly changed. The air warmed from $\qty{26}{°C}$ to $\qty{35}{°C}$, and the saturation pressure nearly doubled. The same vapour was a smaller fraction of it.
-3. In July the dew point in Hanoi is near $\qty{25}{°C}$, far above the $\qty{8}{°C}$ of the can. The air next to the can cools below its dew point, and water forms. In the cold surge the dew point of $\qty{4}{°C}$ is below the temperature of the can, so the air next to it stays above saturation.
+3. In July the dew point in Hanoi is near $\qty{25}{°C}$, far above the $\qty{8}{°C}$ of the can. The air next to the can cools below its dew point, and water forms. In the cold surge the dew point of $\qty{4}{°C}$ is below the temperature of the can, so the air next to it does not reach saturation.
 :::
 
 ::: answer chk:wth-lapse

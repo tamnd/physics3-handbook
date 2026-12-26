@@ -1,7 +1,7 @@
 ---
 title: Kết hợp các phép đo
 source: content/F2-measurement-and-uncertainty/08-combining-measurements/index.md
-source_hash: "6574cb59"
+source_hash: "3bbc6806"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một con lắc cho một giá trị của $g$, và một viên bi thả xuống
 
 @fig:cmb-opening cho thấy cùng vấn đề ấy ở đỉnh cao của vật lí. Mười hai phòng thí nghiệm đã thực hiện mười sáu phép đo $G$ này, hằng số trong định luật hấp dẫn của Newton, bằng cân xoắn, nguyên tử rơi và vật treo. Nếu mọi phòng thí nghiệm đã tìm ra hết sai số trong các thí nghiệm của mình thì các thanh phải chồng lên nhau. Nhiều thanh lại không. Thế nhưng CODATA, ủy ban công bố các hằng số, vẫn phải đưa ra một giá trị. CODATA đã làm điều đó thế nào, và đã xử lí ra sao với những kết quả không phù hợp nhau, là câu chuyện của chương này.
 
-Chương bắt đầu với hai kết quả và độ bất định của hiệu giữa chúng, từ đó có một phép kiểm tra sự phù hợp. Khi hai kết quả dùng chung một dụng cụ, phép kiểm tra cần một hiệp phương sai. Tiếp theo là các trọng số cho cách kết hợp có độ bất định nhỏ nhất, trong đó mỗi kết quả có phần tỉ lệ với $1/u^2$. Trung bình có trọng số này chỉ đúng khi một số điều kiện được thỏa mãn, và khi bình phương của các phần dư kiểm tra một trong các điều kiện đó. Khi phép kiểm tra thất bại, tỉ số Birge cho biết thất bại đến mức nào. Các kết quả có chung một sai số lại cần đến hiệp phương sai, và trung bình của chúng thậm chí có thể nằm ngoài cả hai giá trị. Sau đó là hai trường hợp thật: hằng số $G$, và hằng số Planck trước khi được cố định năm 2019. Cuối cùng, bài thực hành thả một viên bi, đo thời gian rơi bằng tiếng động nó gây ra, rồi đặt kết quả cạnh con lắc của Chương 5.
+Ta bắt đầu với hai kết quả và độ bất định của hiệu giữa chúng, từ đó có một phép kiểm tra sự phù hợp. Khi hai kết quả dùng chung một dụng cụ, phép kiểm tra cần một hiệp phương sai. Tiếp theo là các trọng số cho cách kết hợp có độ bất định nhỏ nhất, trong đó mỗi kết quả có phần tỉ lệ với $1/u^2$. Trung bình có trọng số này chỉ đúng khi một số điều kiện được thỏa mãn, và khi bình phương của các phần dư kiểm tra một trong các điều kiện đó. Khi phép kiểm tra thất bại, tỉ số Birge cho biết thất bại đến mức nào. Các kết quả có chung một sai số lại cần đến hiệp phương sai, và trung bình của chúng thậm chí có thể nằm ngoài cả hai giá trị. Sau đó là hai trường hợp thật: hằng số $G$, và hằng số Planck trước khi được cố định năm 2019. Cuối cùng, bài thực hành thả một viên bi, đo thời gian rơi bằng tiếng động nó gây ra, rồi đặt kết quả cạnh con lắc của Chương 5.
 
 ## Mục tiêu
 

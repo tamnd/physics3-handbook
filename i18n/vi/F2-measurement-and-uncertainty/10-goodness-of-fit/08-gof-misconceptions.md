@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/08-gof-misconceptions.md
-source_hash: "a6b0d6f4"
+source_hash: "eb87fcce"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương trình in ra $\chi^2$ bên cạnh mỗi phép khớp, nên các sai lầm đến từ cách đọc con số đó. Sáu ý tưởng sai thường gặp trong các báo cáo thực hành. Mỗi ý tưởng được nêu ở đây cùng bằng chứng bác bỏ nó, và gộp lại, chúng trả lời phần Dự đoán.
+Chương trình in ra $\chi^2$ bên cạnh mỗi phép khớp, và rắc rối bắt đầu khi có người đọc con số ấy. Sáu cách đọc sai dưới đây đều lấy từ các báo cáo thực hành. Mỗi cách được đặt cạnh bằng chứng, và gộp lại, chúng trả lời phần Dự đoán.
 
 ::: misconception mis:gof-reduced-one (Khi bình phương rút gọn gần 1 cho thấy mô hình đúng)
 Khi bình phương kiểm tra đồng thời mô hình và các $u$ đã nêu, nên một mô hình sai có thể qua được nếu các $u$ quá lớn. Gán cho mỗi số đọc của sợi dây cao su $u = \qty{2.5}{mm}$ thay vì 1,0 mm, thì đường thẳng của nó có $\chi^2 = 8{,}03$ với $\nu = 8$, khi bình phương rút gọn bằng 1,00. Thế nhưng sợi dây vẫn cong, và các phần dư của nó vẫn chỉ có 3 loạt (@sec:gof-residual-patterns). Một bước nhảy trong dữ liệu cũng có thể qua: bước nhảy của @fig:gof-patterns cho $\chi^2 = 25{,}8$ với $\nu = 18$, xác suất có giá trị lớn hơn là 0,10. Khi bình phương rút gọn gần 1 chỉ nói rằng mô hình và các $u$ không mâu thuẫn với nhau.
