@@ -32,5 +32,5 @@ For 100 m of air the ratio is 0.9887 with dilation and 0.8177 without. The first
 - The least loss of energy in air is 1.815 MeV cm^2/g near beta gamma = 3.6, as in the tables of the Particle Data Group. A muon of 1 GeV loses about 24 MeV in 100 m of air, and the midpoint rule along the path has the order 2.
 - With no loss of energy the survival over 100 m is exp(-L/(beta gamma c tau)), or exp(-L/(beta c tau)) with no dilation, to 1e-12.
 - The vertical intensity above 1 GeV/c is 70 /(m^2 s sr) within 10, and a flat detector sees about one muon in each cm^2 each minute (the Particle Data Group).
-- With no air every ratio is 1. Over 100 m the ratio without dilation is below 0.9 and with it above 0.97. The muons lost with dilation are those that stop plus those that decay. One floor of concrete stops a few more, and thirty floors stop more than a fifth.
+- With no air every ratio is 1. Over 100 m the ratio without dilation is below 0.9 and with it above 0.97. The muons lost with dilation are those that stop plus those that decay. One floor of concrete stops a few more, and under thirty floors the ratio with dilation falls below 0.8 (to 0.40).
 - The simulated runs have the mean and the spread sqrt(N) of the Poisson law, and the same seed gives the same counts. The command writes the files and refuses flags out of range.
