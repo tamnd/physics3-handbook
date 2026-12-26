@@ -51,7 +51,7 @@ $$ u(x) = \frac{1}{F_\mathrm{T}}\int_0^L G(x, x')\,w(x')\,\mathrm{d}x' . $$ {#eq
 This is the row of kicks of Chapter 4, @eq:dlt-convolution, laid out along the cord in place of along time. One shape, found once, gives the answer to every load.
 
 ::: figure fig:grn-row {fig=f4-11-row width=1}
-A load spread evenly along the cord, as a row of point loads. (a) The load cut into eight slices, each a small bag at its centre, and the tent of each slice (thin). (b) The sum of the eight tents (accent dots at the corners) against the parabola $wx(L - x)/2F_\mathrm{T}$ of @eq:grn-sag (thin). The sum lies on the parabola at the eight points, and a finer row fills the gaps between them.
+A load spread evenly along the cord, as a row of point loads. (a) The load cut into eight slices, each a small bag at its centre, and the tent of each slice (thin). (b) The sum of the eight tents (accent dots at the corners) against the parabola $wx(L - x)/2F_\mathrm{T}$ of @eq:grn-sag (thin). The corners lie deeper than the parabola, all by the same $wh^2/8F_\mathrm{T}$ for slices of the width $h = L/8$, which is $1/64$ of the sag at the middle. Slices half as wide make that gap four times smaller.
 :::
 
 For a load that is the same everywhere, $w(x') = w$, the integral splits at $x' = x$. To the left of $x$ the tent is $x'(L - x)/L$, and to the right it is $x(L - x')/L$:

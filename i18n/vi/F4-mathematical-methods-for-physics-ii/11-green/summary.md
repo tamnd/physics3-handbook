@@ -1,0 +1,19 @@
+---
+title: Tóm tắt
+source: content/F4-mathematical-methods-for-physics-ii/11-green/summary.md
+source_hash: "c37f19bf"
+translator: agent
+reviewed_by: ""
+---
+
+- Một sợi dây căng chịu một vật nặng có dạng hai đoạn thẳng. Với lực căng $F_\mathrm{T}$, một lực $F$ đặt tại $x'$ kéo dây xuống $(F/F_\mathrm{T})\,x'(L - x')/L$ ngay dưới nó, và tại đó độ dốc giảm đi $F/F_\mathrm{T}$. Một túi \qty{50}{g} ở \qty{30}{cm} trên sợi dây dài \qty{1.20}{m}, căng \qty{6.0}{N}, cho \qty{18.4}{mm}.
+- Dáng của dây dưới một tải đơn vị là đáp ứng với tải điểm, tức hàm Green $G(x, x') = x_<(L - x_>)/L$ của $-u'' = \delta(x - x')$ khi hai đầu giữ cố định.
+- Phương trình của sợi dây tuyến tính, nên dáng dưới nhiều tải là tổng các hình lều của chúng, và một tải trải đều là một dãy tải điểm: $u = \int G(x, x')\,w(x')\,\mathrm{d}x'/F_\mathrm{T}$. Một tải đều cho parabol $wx(L - x)/(2F_\mathrm{T})$. Một đường dây điện dài \qty{300}{m}, nặng \qty{15.97}{N/m} và căng \qty{28}{kN} võng \qty{6.42}{m}, chỉ lệch \qty{4}{mm} so với đường dây xích.
+- Với $-(pu')' + qu = f$ có một điều kiện ở mỗi đầu, lấy $u_1$ thỏa điều kiện bên trái và $u_2$ thỏa điều kiện bên phải. Khi đó $G = u_1(x_<)\,u_2(x_>)/C$ với $C = p(u_1'u_2 - u_1u_2')$ là một hằng số. Cách làm này hỏng khi $C = 0$, tức khi có một dáng tự do thỏa cả hai điều kiện.
+- Một sợi dây đồng dày \qty{1.0}{mm}, dài \qty{30}{cm} giữa hai khối ở nhiệt độ phòng, tỏa nhiệt ra không khí đứng yên, có $1/m = \qty{7.1}{cm}$. Một bộ nung \qty{0.20}{W} ở giữa dây làm nó nóng thêm \qty{21.9}{K}; nếu không có không khí thì sẽ là \qty{47.7}{K}.
+- Với một phương trình dạng ấy và cùng một loại điều kiện ở hai phía, $G(x, x') = G(x', x)$: đó là tính thuận nghịch của đáp ứng. Một bộ nung ở \qty{5}{cm} làm điểm \qty{15}{cm} nóng thêm \qty{4.08}{K}, và đổi chỗ hai điểm thì vẫn vậy. Một sợi dây được kéo dọc theo chiều dài của nó thì làm nóng các điểm phía xuôi dòng nhiều hơn.
+- Theo thời gian, cả hai điều kiện đều đặt ở lúc đầu. Hàm Green của dao động tử tắt dần bằng không trước cú hích và là một hàm sin tắt dần sau đó, $G = h(t - t')$, tức đáp ứng xung của Chương 4, và biến đổi của nó là hàm truyền của Chương 5. Nó chỉ phụ thuộc vào $t - t'$ và không đối xứng.
+- Một góc xe \qty{350}{kg} dao động ở \qty{1.2}{Hz} với $\gamma = 0{,}30\,\omega_0$ lún \qty{3.70}{cm} khi một hành khách \qty{75}{kg} ngồi vào. Đặt tải tức thì thì góc xe vọt lố tới \qty{5.07}{cm}; đặt trong \qty{0.2}{s} thì \qty{4.95}{cm}; trong \qty{1.0}{s} thì \qty{3.95}{cm}. Một tải là đột ngột khi nó được đặt vào trong một phần nhỏ của chu kì.
+- Hàm Green của $-\nabla^2$ trong toàn không gian là $1/(4\pi\lvert\mathbf{r} - \mathbf{r}'\rvert)$, và thế của một phân bố điện tích bất kì là tổng các thế của từng phần nhỏ của nó.
+- Phía trên một tấm kim loại nối đất, một điện tích $q$ ở độ cao $z_0$ có thế bằng thế của $q$ cộng với một điện tích ảnh $-q$ ở độ sâu $z_0$. Tấm mang điện tích mặt $\sigma = -qz_0/\bigl(2\pi(s^2 + z_0^2)^{3/2}\bigr)$, tổng cộng $-q$, một nửa nằm trong bán kính $\sqrt{3}\,z_0$, và điện tích bị hút về phía tấm với lực $q^2/(16\pi\varepsilon_0z_0^2)$.
+- Một hạt mực rộng \qty{8}{\mu m} mang \qty{20}{\mu C/g} bám vào trống kim loại với lực chừng \qty{4.9e-9}{N}, gấp chừng $1700$ lần trọng lượng của nó, nên máy in phải dùng điện trường để di chuyển mực.

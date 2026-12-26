@@ -13,7 +13,7 @@ $$ \phi(\mathbf{r}) = \frac{1}{\varepsilon_0}\int G(\mathbf{r}, \mathbf{r}')\,\r
 This is Coulomb's law summed over the charge, and the ring of @ex:dlt-ring was one case of it. The form is the one of the cord, @eq:grn-string-response, with $1/\varepsilon_0$ in place of $1/F_\mathrm{T}$. Here $G$ depends only on $\mathbf{r} - \mathbf{r}'$, and only on its length. Empty space is the same everywhere and in every direction, as the oscillator was the same at every moment. And $G$ is symmetric, as reciprocity says it must be: the potential at $\mathbf{r}$ of a charge at $\mathbf{r}'$ is the potential at $\mathbf{r}'$ of the same charge at $\mathbf{r}$.
 
 ::: figure fig:grn-charges {fig=f4-11-charges width=1}
-The potential of a charged rod as a sum of point charges. A rod \qty{10}{cm} long carries \qty{1.0}{nC} spread evenly. (a) The rod cut into five pieces, each a point charge of \qty{0.2}{nC} at its centre, with the distance from each to a point P \qty{5}{cm} from the middle of the rod. (b) The potential along the line through P parallel to the rod: the sum of the five point charges (dots) and the integral @eq:grn-poisson (accent). At P the five charges give \qty{158.9}{V} and the integral \qty{158.4}{V}, which ten pieces bring within \qty{0.1}{V}.
+The potential of a charged rod as a sum of point charges. A rod \qty{10}{cm} long carries \qty{1.0}{nC} spread evenly. (a) The rod cut into five pieces, each a point charge of \qty{0.2}{nC} at its centre, with the distance from each to a point P \qty{5}{cm} from the middle of the rod. (b) The potential along the line through P parallel to the rod: the sum of the five point charges (dots) and the integral @eq:grn-poisson (accent). At P the five charges give \qty{158.9}{V} and the integral \qty{158.4}{V}, ten pieces give \qty{158.5}{V}, and each doubling of the pieces cuts the error to a quarter.
 :::
 
 ## A charge in front of a grounded sheet
@@ -33,7 +33,7 @@ $$ F = \frac{q^2}{4\pi\varepsilon_0\,(2z_0)^2} = \frac{q^2}{16\pi\varepsilon_0\,
 toward the sheet.
 
 ::: figure fig:grn-image {fig=f4-11-image width=1 interactive=grn-image}
-A charge $q$ at the height $z_0$ above a grounded sheet. (a) The lines of equal potential above the sheet (thin) and the image $-q$ at the depth $z_0$ (dashed circle), which is not there. The potential is zero on the sheet. (b) The charge on the sheet, $\sigma$ in units of $q/z_0^2$, against the distance $s$ from the foot: $-1/2\pi = -0.159$ at the foot, and half of the total $-q$ within $s = \sqrt{3}\,z_0$ (shaded). In the moving figure, drag the charge up and down. The image moves with it, and the patch of charge on the sheet spreads as the charge rises.
+A charge $q$ at the height $z_0$ above a grounded sheet. (a) The lines of equal potential above the sheet (thin) and the image $-q$ at the depth $z_0$ (dashed circle), which is not there. The potential is zero on the sheet. (b) The charge on the sheet, $-\sigma$ in units of $q/z_0^2$, against the distance $s$ from the foot: $1/2\pi = 0.159$ at the foot, and half of the total $-q$ within $s = \sqrt{3}\,z_0$ (shaded). In the moving figure, set the height of the charge. The image moves with it, and the patch of charge on the sheet spreads as the charge rises.
 :::
 
 ::: example ex:grn-toner (A speck of toner on the drum)

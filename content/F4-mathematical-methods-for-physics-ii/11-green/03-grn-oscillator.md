@@ -40,7 +40,7 @@ The corner of @ex:grn-car sinking under a passenger of \qty{75}{kg}, in centimet
 
 How fast is sudden? @fig:grn-overshoot answers by the deepest point against the time $\tau$ that the load takes. The scale for $\tau$ is the period of the ring, $T_\mathrm{d} = 2\pi/\omega_\mathrm{d} = \qty{0.87}{s}$. A load that comes on within a tenth of a period acts as a step. One that takes half a period loses more than a third of the overshoot, and one that takes a period or more loses most of it. The rule is the one of the kicks in Chapter 4: what the corner does after the load depends on how much of the load falls within one ring. The suspension of a car is made with this in mind. A pothole lasts a few hundredths of a second and hits the wheel as a kick, while the body, ringing near \qty{1}{Hz}, should feel the slow rise and fall of the road and little else [@gillespie1992].
 
-::: figure fig:grn-overshoot {fig=f4-11-overshoot width=1}
+::: figure fig:grn-overshoot {fig=f4-11-overshoot width=0.8}
 The deepest point of the corner of @ex:grn-car, divided by $F_0/k$, against the time $\tau$ over which the load comes on, in units of the period $T_\mathrm{d} = \qty{0.87}{s}$. It is $1.372$ for a sudden load, $1.338$ for \qty{0.2}{s}, $1.231$ for half a period and $1.073$ for a whole period (dots). The dashed line is the corner with no damper, $1 + \lvert\sin(\pi\tau/T_0)\rvert/(\pi\tau/T_0)$, which overshoots to twice the end for a sudden load and does not overshoot at all when $\tau$ is its own whole period $T_0 = 2\pi/\omega_0 = \qty{0.83}{s}$.
 :::
 
