@@ -1,0 +1,49 @@
+# R1, chapter 2, fig:pst-light-clock. A light clock with mirrors L = 0.15 m apart, at rest and moving at beta c on
+# the platform, as figs/R1/r1-02-light-clock.py, eq:pst-tick-moving and eq:pst-gamma. The tick at rest is
+# T0 = 2L/c = 1.00 ns, and on the platform T = gamma T0. The reader sets beta. The start value beta = 0.6 gives the
+# still picture (b): gamma = 1.25 and T = 1.25 ns. At beta = 0 the moving clock is at rest too, and T = T0.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the clock, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của đồng hồ, <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.9
+    step: 0.05
+    start: 0.6
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: t0
+    label:
+      en: "Tick at rest, <var>T</var><sub>0</sub>"
+      vi: "Nhịp khi đứng yên, <var>T</var><sub>0</sub>"
+    unit: "ns"
+    digits: 2
+  - key: T
+    label:
+      en: "Tick on the platform, <var>T</var>"
+      vi: "Nhịp trên sân ga, <var>T</var>"
+    unit: "ns"
+    digits: 2
+say:
+  rest:
+    en: "The clock is at rest on the platform. The light goes straight up and down, and each tick takes {T} ns."
+    vi: "Đồng hồ đứng yên trên sân ga. Ánh sáng đi thẳng lên rồi thẳng xuống, và mỗi nhịp kéo dài {T} ns."
+  moving:
+    en: "The clock moves at {beta}c. On the platform its light runs along two slanted sides, and one tick takes {T} ns, {gamma} times the {t0} ns of the clock at rest."
+    vi: "Đồng hồ chuyển động với tốc độ {beta}c. Trên sân ga, ánh sáng của nó chạy theo hai cạnh xiên, và mỗi nhịp kéo dài {T} ns, gấp {gamma} lần {t0} ns của đồng hồ đứng yên."
+checks:
+  # fig:pst-light-clock (b): gamma = 1.25, T = 1.0007/0.8 = 1.25 ns
+  - in: {}
+    out: {gamma: 1.25, t0: 1.0006922855944562, T: 1.2508653569930703, say: moving}
+  # the low end of the slider: at rest, T = T0 = 0.30/c
+  - in: {beta: 0}
+    out: {gamma: 1, t0: 1.0006922855944562, T: 1.0006922855944562, say: rest}
+  # the high end of the slider: gamma = 1/sqrt(0.19)
+  - in: {beta: 0.9}
+    out: {gamma: 2.294157338705618, t0: 1.0006922855944562, T: 2.29574555078262, say: moving}

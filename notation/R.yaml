@@ -160,3 +160,21 @@ symbols:
     concept: ""
     volume: R1/02-the-two-postulates
     local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: tick of a light clock in its own frame
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: tick of a moving light clock, by the clocks of the platform
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: Lorentz factor
+    concept: "lorentz-factor"
+    volume: R1/02-the-two-postulates
+    local: false
