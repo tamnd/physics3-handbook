@@ -1,7 +1,7 @@
 ---
 title: Mạch Norton và phép biến đổi nguồn
 source: content/E2-electronics/01-circuits-as-models/04-ckt-norton.md
-source_hash: "dfe342f7"
+source_hash: "0bce505f"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Một mạch tương đương là một khẳng định về các cực. Bên tr
 
 Mọi nguồn tuyến tính đều có cả hai dạng, nên chọn dạng nào là chọn cách hình dung. Một nguồn có điện áp hầu như không đổi theo tải, như cục pin hay bộ sạc, có $R_\mathrm{Th}$ nhỏ. Dạng Thévenin nói ngay điều đó: một nguồn áp lí tưởng với một điện trở nhỏ mắc nối tiếp. Một nguồn có dòng điện hầu như không đổi theo tải thì có $R_\mathrm{N}$ lớn, và với nó dạng Norton là tự nhiên.
 
-Một điốt quang có hiệu điện thế ngược đặt vào là một nguồn như vậy. Ánh sáng giải phóng các hạt tải điện bên trong nó, và mỗi hạt đều đi qua lớp chuyển tiếp, nên dòng điện do ánh sáng quyết định và ít thay đổi theo hiệu điện thế. Một điốt quang nhỏ dưới ánh sáng ban ngày cho vài chục microampe. Mạch tương đương Norton của nó là một nguồn dòng cỡ đó song song với một điện trở nhiều megaôm. Dòng điện vẫn như nhau dù tải là $\qty{1}{kΩ}$ hay $\qty{10}{kΩ}$, miễn là hiệu điện thế trên tải còn nhỏ hơn hiệu điện thế phân cực điốt. Côlectơ của tranzito ở Chương 4 là một nguồn khác thuộc loại này: dòng của nó do bazơ quyết định, và khi hiệu điện thế của nó thay đổi, dòng gần như không nhúc nhích.
+Một điốt quang có hiệu điện thế ngược đặt vào là một nguồn như vậy. Ánh sáng giải phóng các hạt tải điện bên trong nó, và mỗi hạt đều đi qua lớp chuyển tiếp, nên dòng điện do ánh sáng quyết định và ít thay đổi theo hiệu điện thế. Một điốt quang nhỏ trong một căn phòng sáng cho vài chục micrôampe. Mạch tương đương Norton của nó là một nguồn dòng cỡ đó song song với một điện trở nhiều megaôm. Dòng điện vẫn như nhau dù tải là $\qty{1}{kΩ}$ hay $\qty{10}{kΩ}$, miễn là hiệu điện thế trên tải còn nhỏ hơn hiệu điện thế phân cực điốt. Côlectơ của tranzito ở Chương 4 là một nguồn khác thuộc loại này: dòng của nó do bazơ quyết định, và khi hiệu điện thế của nó thay đổi, dòng gần như không nhúc nhích.
 
 Hai nguồn lí tưởng là hai đầu của dải này. Một nguồn áp lí tưởng có $R_\mathrm{Th} = 0$, nên nó không có dạng Norton: dòng đoản mạch của nó sẽ là vô hạn. Một nguồn dòng lí tưởng có $R_\mathrm{N} \to \infty$, nên nó không có dạng Thévenin. Mọi nguồn thật đều có điện trở hữu hạn nên có cả hai dạng.
 

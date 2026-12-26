@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ vạn năng và giới hạn của nó
 source: content/E2-electronics/01-circuits-as-models/05-ckt-multimeter.md
-source_hash: "17b39dfe"
+source_hash: "f74b321f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Mọi con số trong các bài thực hành của tập này đều đến từ 
 Ở thang đo điện áp một chiều, đồng hồ vạn năng số là một chuỗi điện trở tổng cộng $\qty{10}{MΩ}$ giữa hai que đo. Một bộ chuyển đổi bên trong đọc hiệu điện thế trên một đầu của chuỗi và bản thân nó hầu như không lấy dòng (@fig:ckt-meters). Vì thế mô hình của đồng hồ là một điện trở $\qty{10}{MΩ}$, kèm một đồng hồ lí tưởng đọc hiệu điện thế giữa hai đầu điện trở đó. Điện trở ấy là **điện trở vào** $R_\mathrm{in}$ của đồng hồ, tức điện trở mà một nguồn nhìn thấy khi nó cấp điện cho đầu vào. Bảng thông số của Fluke 115, một đồng hồ thông dụng loại này, cho điện trở vào lớn hơn $\qty{10}{MΩ}$ ở thang điện áp một chiều và lớn hơn $\qty{5}{MΩ}$ ở thang điện áp xoay chiều [@fluke2020].
 
 ::: figure fig:ckt-meters {fig=e2-01-meters width=1}
-Các mô hình của một đồng hồ vạn năng. (a) Ở thang điện áp một chiều, nó là một điện trở $R_\mathrm{in} = \qty{10}{MΩ}$ giữa hai que đo, kèm một đồng hồ lí tưởng đọc hiệu điện thế trên điện trở đó. (b) Ở thang dòng điện, nó là một điện trở nhỏ $R_\mathrm{in}$, gồm điện trở sun và cầu chì, mắc nối tiếp với mạch. Đồng hồ đọc hiệu điện thế trên điện trở sun, và dòng điện bằng hiệu điện thế ấy chia cho điện trở sun. Mỗi mô hình là một tải đặt lên mạch mà nó đo.
+Các mô hình của một đồng hồ vạn năng, là khung nét đứt. (a) Ở thang điện áp một chiều, nó là một điện trở $R_\mathrm{in} = \qty{10}{MΩ}$ giữa hai que đo, kèm một đồng hồ lí tưởng (vòng tròn) đọc hiệu điện thế trên điện trở đó. (b) Ở thang dòng điện, nó là một điện trở nhỏ $R_\mathrm{in}$, gồm điện trở sun và cầu chì, mắc nối tiếp với mạch. Đồng hồ đọc hiệu điện thế trên điện trở sun, và dòng điện bằng hiệu điện thế ấy chia cho điện trở sun. Mỗi mô hình là một tải đặt lên mạch mà nó đo.
 :::
 
 Một nguồn có mạch tương đương Thévenin $V_\mathrm{Th}$ và $R_\mathrm{Th}$ cấp điện cho đồng hồ như cho một tải, nên đồng hồ chỉ
@@ -34,7 +34,7 @@ Số chỉ của một đồng hồ có $R_\mathrm{in} = \qty{10}{MΩ}$ trên m�
 
 *Lời giải.* Nhìn từ đồng hồ, mạch chia điện áp có $R_\mathrm{Th} = \qty{0.50}{MΩ}$ (@ex:ckt-meter-divider). Theo @eq:ckt-meter-correction, $V_\mathrm{Th} = \qty{4.76}{V} \times (1 + 0{,}50/10) = \qty{4.76}{V} \times 1{,}05 = \qty{5.00}{V}$.
 
-*Kiểm tra.* Mạch chia điện áp gồm hai điện trở bằng nhau cho một nửa của $\qty{10.0}{V}$ khi không có tải, tức $\qty{5.00}{V}$. Phép hiệu chỉnh chỉ tốt bằng hai điện trở có trong nó: "lớn hơn $\qty{10}{MΩ}$" trên bảng thông số nghĩa là với một đồng hồ $\qty{11}{MΩ}$, cùng phép hiệu chỉnh ấy sẽ cho $\qty{4.98}{V}$. Khi sai số do tải lớn, hãy đo $R_\mathrm{in}$ của chính đồng hồ mình, hoặc dùng một đồng hồ có điện trở vào lớn hơn.
+*Kiểm tra.* Mạch chia điện áp gồm hai điện trở bằng nhau cho một nửa của $\qty{10.0}{V}$ khi không có tải, tức $\qty{5.00}{V}$. Phép hiệu chỉnh chỉ tốt bằng hai điện trở có trong nó, và dòng "lớn hơn $\qty{10}{MΩ}$" trên bảng thông số vẫn để ngỏ một sai số. Nếu điện trở vào thực ra là $\qty{11}{MΩ}$ thì phép hiệu chỉnh đúng cho số chỉ $\qty{4.76}{V}$ là $\qty{4.76}{V} \times (1 + 0.50/11) = \qty{4.98}{V}$, chứ không phải $\qty{5.00}{V}$. Khi sai số do tải lớn, hãy đo $R_\mathrm{in}$ của chính đồng hồ mình, hoặc dùng một đồng hồ có điện trở vào lớn hơn.
 :::
 
 Khi chưa biết $R_\mathrm{Th}$, một số chỉ thứ hai sẽ tìm ra nó. Mắc một điện trở đã biết nối tiếp với đồng hồ rồi đọc lại. Hai số chỉ là hai điểm cùng loại với hai tải ở @ex:ckt-two-readings, và chúng xác định cả $V_\mathrm{Th}$ lẫn $R_\mathrm{Th}$; @exr:ckt-meter-series làm trọn một ví dụ như thế.
@@ -81,7 +81,7 @@ Từ đó rút ra hai bài học. Phần đơn vị đếm quan trọng nhất k
 
 ## Giá trị trung bình hay giá trị hiệu dụng
 
-Ở thang điện áp một chiều, đồng hồ đọc giá trị trung bình của hiệu điện thế trong một khoảng thời gian ngắn hơn một giây. Nó hiện bốn số chỉ mỗi giây, và làm giảm một gợn sóng $\qty{50}{Hz}$ hay $\qty{60}{Hz}$ hơn $\qty{60}{dB}$, tức hơn một nghìn lần về hiệu điện thế [@fluke2020]. Ở thang điện áp xoay chiều, một đồng hồ đo giá trị hiệu dụng thực đọc giá trị hiệu dụng của E1, Chương 11, nhưng chỉ của phần hiệu điện thế biến thiên: đầu vào được nối qua một tụ điện chặn giá trị trung bình. Fluke 115 được bảo đảm cho phép đo này từ $\qty{45}{Hz}$ đến $\qty{500}{Hz}$ [@fluke2020]. Một đồng hồ rẻ hơn thường không đo giá trị hiệu dụng thực: nó đo giá trị trung bình của độ lớn phần biến thiên rồi nhân với $1{,}11$, tỉ số giữa giá trị hiệu dụng và giá trị trung bình ấy đối với sóng hình sin. Đồng hồ như thế đọc đúng sóng hình sin và đọc sai mọi dạng sóng khác.
+Ở thang điện áp một chiều, đồng hồ đọc giá trị trung bình của hiệu điện thế trong một khoảng thời gian ngắn hơn một giây. Nó hiện bốn số chỉ mỗi giây, và làm giảm một gợn sóng $\qty{50}{Hz}$ hay $\qty{60}{Hz}$ hơn 60 đêxiben, tức hơn một nghìn lần về hiệu điện thế [@fluke2020]. Ở thang điện áp xoay chiều, một đồng hồ đo giá trị hiệu dụng thực đọc giá trị hiệu dụng của E1, Chương 11, nhưng chỉ của phần hiệu điện thế biến thiên: đầu vào được nối qua một tụ điện chặn giá trị trung bình. Fluke 115 được bảo đảm cho phép đo này từ $\qty{45}{Hz}$ đến $\qty{500}{Hz}$ [@fluke2020]. Một đồng hồ rẻ hơn thường không đo giá trị hiệu dụng thực: nó đo giá trị trung bình của độ lớn phần biến thiên rồi nhân với $1{,}11$, tỉ số giữa giá trị hiệu dụng và giá trị trung bình ấy đối với sóng hình sin. Đồng hồ như thế đọc đúng sóng hình sin và đọc sai mọi dạng sóng khác, như sóng vuông ở @fig:ckt-mean-rms cho thấy.
 
 ::: figure fig:ckt-mean-rms {fig=e2-01-mean-rms width=1}
 Một sóng vuông từ $\qty{0}{V}$ đến $\qty{5.0}{V}$, ở mức cao trong một nửa thời gian. Ở thang điện áp một chiều, đồng hồ đọc giá trị trung bình của nó, $\qty{2.5}{V}$ (nét đứt). Phần biến thiên của nó đi từ $-\qty{2.5}{V}$ đến $+\qty{2.5}{V}$, nên một đồng hồ đo giá trị hiệu dụng thực ở thang xoay chiều chỉ $\qty{2.5}{V}$; một đồng hồ chỉ đúng với sóng hình sin thì chỉ $\qty{2.78}{V}$. Giá trị hiệu dụng của toàn bộ sóng, $\qty{3.54}{V}$ (đường chấm), mới quyết định công suất trên một điện trở, và không thang đo nào của đồng hồ cho thấy nó.

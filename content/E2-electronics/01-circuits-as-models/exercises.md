@@ -64,7 +64,7 @@ The ladder of @exr:ckt-transform-ladder: a source of $\qty{10}{V}$ behind $\qty{
 A photodiode in the light, with a voltage across it in the reverse direction, is modelled as a current source of $\qty{50}{\mu A}$ beside $\qty{100}{MΩ}$. In @fig:ckt-exr-sensor it is in series with a source of $\qty{5.0}{V}$ and a resistor $R$, and the voltage across $R$ is the signal. (a) Find the signal for $R = \qty{10}{kΩ}$. By how much does the resistance of $\qty{100}{MΩ}$ change it? (b) What does the model give for $R = \qty{1.0}{MΩ}$? Why can that not be right, and up to what $R$ does the model hold? (c) A multimeter of $\qty{10}{MΩ}$ reads the signal across $R = \qty{47}{kΩ}$. What does it read, and by what percent is the reading low?
 :::
 
-::: figure fig:ckt-exr-sensor {fig=e2-01-exr-sensor width=0.9}
+::: figure fig:ckt-exr-sensor {fig=e2-01-exr-sensor width=1}
 The light sensor of @exr:ckt-photodiode. (a) A photodiode in series with a source of $\qty{5.0}{V}$ and a resistor $R$, with the cathode of the diode towards the positive terminal. (b) The model while the diode has a reverse voltage: the diode becomes a current source of $\qty{50}{\mu A}$ beside $\qty{100}{MΩ}$, still in series with the source and $R$. The signal is the voltage across $R$.
 :::
 
@@ -82,7 +82,7 @@ A sensor has $V_\mathrm{Th} = \qty{2.00}{V}$ and $R_\mathrm{Th} = \qty{2.0}{MΩ}
 In @fig:ckt-exr-ammeter three cells in series, with $\mathcal{E} = \qty{4.5}{V}$ and $r = \qty{0.60}{Ω}$ in all, drive a resistor of $\qty{22}{Ω}$. An ammeter with $R_\mathrm{in} = \qty{1.0}{Ω}$ is put in series. (a) Find the current without the meter. (b) Find the reading and the burden voltage. (c) Correct the reading for the meter. (d) A voltmeter of $\qty{10}{MΩ}$ across the resistor, with no ammeter, reads $\qty{4.38}{V}$. What current does it give, and why is this the better way here?
 :::
 
-::: figure fig:ckt-exr-ammeter {fig=e2-01-exr-ammeter width=0.9}
+::: figure fig:ckt-exr-ammeter {fig=e2-01-exr-ammeter width=1}
 The circuit of @exr:ckt-ammeter. (a) Three cells, $\mathcal{E} = \qty{4.5}{V}$ and $r = \qty{0.60}{Ω}$, drive $\qty{22}{Ω}$ through an ammeter with $R_\mathrm{in} = \qty{1.0}{Ω}$. (b) The same circuit with no ammeter, and a voltmeter across the resistor.
 :::
 
@@ -95,7 +95,7 @@ A meter has the accuracy $\pm(0.5\,\% + 2 \text{ counts})$ on DC volts, with the
 :::
 
 ::: exercise exr:ckt-square-wave {level=2 kind=context}
-A pin of a microcontroller gives a square wave at $\qty{100}{Hz}$ that is $\qty{5.0}{V}$ for a quarter of each period and $\qty{0}{V}$ for the rest (@fig:ckt-exr-rms). (a) What does a meter read on DC volts? (b) What does a true-rms meter read on AC volts, which blocks the mean? (c) Find the rms of the whole wave, and the mean power in a resistor of $\qty{100}{Ω}$ joined to the pin. (d) What does a meter read on AC volts that measures the mean size of the changing part and multiplies it by $1.11$?
+A pin of a microcontroller gives a square wave at $\qty{100}{Hz}$ that is $\qty{5.0}{V}$ for a quarter of each period and $\qty{0}{V}$ for the rest (@fig:ckt-exr-rms). (a) What does a meter read on DC volts? (b) What does a true-rms meter read on AC volts, which blocks the mean? (c) Find the rms of the whole wave, and the mean power in a resistor of $\qty{1.0}{kΩ}$ joined to the pin. (d) What does a meter read on AC volts that measures the mean size of the changing part and multiplies it by $1.11$?
 :::
 
 ::: figure fig:ckt-exr-rms {fig=e2-01-exr-rms width=0.9}

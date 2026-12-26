@@ -1,7 +1,7 @@
 # The labels of figs/E2/e2-01-meters.py in Vietnamese.
-'Two panels, each a dashed box, the multimeter, with two probe sockets on its left. In the first, on volts, a resistor R in of 10 megohms joins the two sockets, and an ideal voltmeter is across it. In the second, on amps, a small resistor R in, the shunt and the fuse, joins the sockets, a current I goes in at the top socket and out at the bottom, and an ideal voltmeter is across the shunt.': 'Hai hình, mỗi hình là một khung nét đứt, chiếc đồng hồ vạn năng, với hai lỗ cắm que đo ở bên trái. Ở hình thứ nhất, thang vôn, một điện trở R in 10 mêgaôm nối hai lỗ cắm, và một vôn kế lí tưởng mắc giữa hai đầu nó. Ở hình thứ hai, thang ampe, một điện trở nhỏ R in, gồm điện trở sun và cầu chì, nối hai lỗ cắm; một dòng điện I đi vào ở lỗ cắm trên và đi ra ở lỗ cắm dưới, và một vôn kế lí tưởng mắc giữa hai đầu điện trở sun.'
+'Two panels, each a dashed box, the multimeter, with two probe sockets on its left. In the first, on volts, a resistor R in of 10 megohms joins the two sockets, and an ideal voltmeter is across it. In the second, on amps, a small resistor R in, the shunt and the fuse, joins the sockets, a current I goes in at the top socket and out at the bottom, and an ideal voltmeter is across the shunt.': 'Hai hình, mỗi hình là một khung nét đứt, chiếc đồng hồ vạn năng, với hai lỗ cắm que đo ở bên trái. Ở hình thứ nhất, thang vôn, một điện trở R in 10 megaôm nối hai lỗ cắm, và một vôn kế lí tưởng mắc giữa hai đầu nó. Ở hình thứ hai, thang ampe, một điện trở nhỏ R in, gồm điện trở sun và cầu chì, nối hai lỗ cắm; một dòng điện I đi vào ở lỗ cắm trên và đi ra ở lỗ cắm dưới, và một vôn kế lí tưởng mắc giữa hai đầu điện trở sun.'
 '(a)~on DC volts': '(a)~ở thang vôn một chiều'
 '(b)~on amps': '(b)~ở thang ampe'
-'ideal meter': 'đồng hồ lí tưởng'
+'multimeter': 'đồng hồ vạn năng'
 '$R_\mathrm{in} = 10\ \mathrm{M}\Omega$': '$R_\mathrm{in} = 10\ \mathrm{M}\Omega$'
 '$R_\mathrm{in}$': '$R_\mathrm{in}$'

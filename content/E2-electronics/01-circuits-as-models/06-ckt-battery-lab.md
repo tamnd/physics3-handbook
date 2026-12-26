@@ -22,7 +22,7 @@ The set-up of @lab:ckt-battery-thevenin. (a) The circuit: the battery, a voltmet
 *Method.*
 
 1. Read the voltage with no load. Then, for each load from $\qty{1.0}{kΩ}$ down to $\qty{47}{Ω}$, press the button, wait two seconds for the reading to settle, write down $V$, and let go. Keep each load on for ten seconds at most.
-2. Read the voltage with no load again at the end. If it has changed by more than one step of the meter, the battery was warm or tired; wait a minute and repeat the set.
+2. Read the voltage with no load again at the end. If it has changed by more than $\qty{0.05}{V}$, the battery was warm or tired; wait a few minutes and repeat the set.
 3. Join the load of $\qty{220}{Ω}$ for ten minutes, by the watch. Take it off, wait one minute, and do the whole set of readings again.
 
 *Analysis.*
@@ -50,7 +50,7 @@ In ten minutes the battery gave $\qty{42}{mA}$, a charge of $\qty{7}{mA\,h}$, ab
 The simulated record of @lab:ckt-battery-thevenin. (a) The terminal voltage of the battery against the current, new (dots) and after ten minutes on $\qty{220}{Ω}$ (open dots), with the straight lines fitted to each set: $\mathcal{E} = \qty{9.40}{V}$ and $r = \qty{4.0}{Ω}$, then $\mathcal{E} = \qty{9.28}{V}$ and $r = \qty{4.3}{Ω}$. (b) The closed box: the readings with $\qty{1.0}{kΩ}$ and $\qty{470}{Ω}$ fix its line, and the line predicts $\qty{1.56}{V}$ with $\qty{220}{Ω}$; the third reading lies on it.
 :::
 
-*The box.* Ask a friend to build a box with a 9 V battery and two to four resistors of $\qty{1}{kΩ}$ or more, and to close it with two terminals outside. With resistors this large, no part inside takes more than a few milliamperes. Read the box open, and with loads of $\qty{1.0}{kΩ}$ and $\qty{470}{Ω}$. Find $V_\mathrm{Th}$ and $R_\mathrm{Th}$ from the two loads, as in @ex:ckt-two-readings, and predict the reading with $\qty{220}{Ω}$ before you join it. Then join it and compare.
+*The box.* Ask a friend to build a box with a 9 V battery and two to four resistors of $\qty{1}{kΩ}$ or more, and to close it with two terminals outside. With resistors this large, no part inside takes more than about ten milliamperes. Read the box open, and with loads of $\qty{1.0}{kΩ}$ and $\qty{470}{Ω}$. Find $V_\mathrm{Th}$ and $R_\mathrm{Th}$ from the two loads, as in @ex:ckt-two-readings, and predict the reading with $\qty{220}{Ω}$ before you join it. Then join it and compare.
 
 In the simulated record the box is the battery of the sample with $\qty{1.0}{kΩ}$ on top and $\qty{2.2}{kΩ}$ below, read across the $\qty{2.2}{kΩ}$ resistor. It reads $\qty{3.821}{V}$ with $\qty{1.0}{kΩ}$ and $\qty{2.617}{V}$ with $\qty{470}{Ω}$, on the range of $\qty{6.000}{V}$. The currents are $\qty{3.821}{mA}$ and $\qty{5.568}{mA}$, so $R_\mathrm{Th} = (3.821 - 2.617)\ \mathrm{V}/(5.568 - 3.821)\ \mathrm{mA} = \qty{689}{Ω}$ and $V_\mathrm{Th} = \qty{3.821}{V} + \qty{689}{Ω} \times \qty{3.821}{mA} = \qty{6.454}{V}$. The prediction for $\qty{220}{Ω}$ is $\qty{6.454}{V} \times 220/909 = \qty{1.562}{V}$, and the box reads $\qty{1.561}{V}$ (@fig:ckt-lab-readings(b)). Open the box only after you have written your prediction down.
 

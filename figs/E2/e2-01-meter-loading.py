@@ -40,11 +40,11 @@ def meter_loading(c):
                                    7: r"10\ \mathrm{M}\Omega", 8: r"100\ \mathrm{M}\Omega"})
     c.label(f(8, 0) + (0.3, 0), "R", pos="right", gap=3)
     f.curve(([3, 8], [5.0, 5.0]), color="ink", width=style.CTRL, dash="dashed")
-    c.text(f(3.6, 5.0), "true voltage", pos="above", size="footnotesize")
+    c.text(f(3.1, 5.0), "true voltage", pos="above right", size="footnotesize")
     f.curve(reading, 3, 8)
     # R = R_in, where the reading is a third of the source
     c.path([f(7, 0), f(7, 6)], color="muted", width=style.CONSTR, dash="dotted")
-    c.label(f(7, 6), r"R = R_\mathrm{in}", pos="left", size="footnotesize")
+    c.label(f(7, 5.5), r"R = R_\mathrm{in}", pos="left", size="footnotesize")
     f.point(6, reading(6))
     c.label(f(6, reading(6)), r"4.76\ \mathrm{V}", pos="below left", size="footnotesize")
     f.point(8, reading(8))

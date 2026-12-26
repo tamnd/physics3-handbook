@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/01-circuits-as-models/exercises.md
-source_hash: "506dd492"
+source_hash: "fb311062"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Mạch hình thang của @exr:ckt-transform-ladder: một nguồn $\qty{10}{V}$ 
 Một điốt quang dưới ánh sáng, có hiệu điện thế ngược đặt vào, được mô hình hoá bằng một nguồn dòng $\qty{50}{\mu A}$ song song với $\qty{100}{MΩ}$. Ở @fig:ckt-exr-sensor, nó mắc nối tiếp với một nguồn $\qty{5.0}{V}$ và một điện trở $R$, và hiệu điện thế trên $R$ là tín hiệu. (a) Tìm tín hiệu khi $R = \qty{10}{kΩ}$. Điện trở $\qty{100}{MΩ}$ làm nó thay đổi bao nhiêu? (b) Mô hình cho kết quả gì khi $R = \qty{1.0}{MΩ}$? Vì sao kết quả đó không thể đúng, và mô hình còn đúng đến giá trị $R$ nào? (c) Một đồng hồ vạn năng $\qty{10}{MΩ}$ đọc tín hiệu trên $R = \qty{47}{kΩ}$. Nó chỉ bao nhiêu, và số chỉ thấp hơn bao nhiêu phần trăm?
 :::
 
-::: figure fig:ckt-exr-sensor {fig=e2-01-exr-sensor width=0.9}
+::: figure fig:ckt-exr-sensor {fig=e2-01-exr-sensor width=1}
 Cảm biến ánh sáng của @exr:ckt-photodiode. (a) Một điốt quang mắc nối tiếp với một nguồn $\qty{5.0}{V}$ và một điện trở $R$, catốt của điốt hướng về cực dương. (b) Mô hình khi điốt có hiệu điện thế ngược: điốt trở thành một nguồn dòng $\qty{50}{\mu A}$ song song với $\qty{100}{MΩ}$, vẫn nối tiếp với nguồn và $R$. Tín hiệu là hiệu điện thế trên $R$.
 :::
 
@@ -86,7 +86,7 @@ Một cảm biến có $V_\mathrm{Th} = \qty{2.00}{V}$ và $R_\mathrm{Th} = \qty
 Ở @fig:ckt-exr-ammeter, ba pin mắc nối tiếp, tổng cộng có $\mathcal{E} = \qty{4.5}{V}$ và $r = \qty{0.60}{Ω}$, cấp điện cho một điện trở $\qty{22}{Ω}$. Một ampe kế có $R_\mathrm{in} = \qty{1.0}{Ω}$ được mắc nối tiếp. (a) Tìm dòng điện khi chưa có đồng hồ. (b) Tìm số chỉ và sụt áp trên đồng hồ. (c) Hiệu chỉnh số chỉ vì có đồng hồ. (d) Bỏ ampe kế ra, một vôn kế $\qty{10}{MΩ}$ mắc qua điện trở chỉ $\qty{4.38}{V}$. Nó cho dòng điện bằng bao nhiêu, và vì sao ở đây đó là cách tốt hơn?
 :::
 
-::: figure fig:ckt-exr-ammeter {fig=e2-01-exr-ammeter width=0.9}
+::: figure fig:ckt-exr-ammeter {fig=e2-01-exr-ammeter width=1}
 Mạch điện của @exr:ckt-ammeter. (a) Ba pin, $\mathcal{E} = \qty{4.5}{V}$ và $r = \qty{0.60}{Ω}$, cấp điện cho $\qty{22}{Ω}$ qua một ampe kế có $R_\mathrm{in} = \qty{1.0}{Ω}$. (b) Cùng mạch đó khi không có ampe kế, với một vôn kế mắc qua điện trở.
 :::
 
@@ -99,7 +99,7 @@ Một đồng hồ có độ chính xác $\pm(0{,}5\,\% + 2 \text{ đơn vị đ
 :::
 
 ::: exercise exr:ckt-square-wave {level=2 kind=context}
-Một chân của vi điều khiển cho một sóng vuông tần số $\qty{100}{Hz}$, có giá trị $\qty{5.0}{V}$ trong một phần tư mỗi chu kì và $\qty{0}{V}$ trong phần còn lại (@fig:ckt-exr-rms). (a) Đồng hồ chỉ bao nhiêu ở thang điện áp một chiều? (b) Một đồng hồ đo giá trị hiệu dụng thực, ở thang xoay chiều có chặn giá trị trung bình, chỉ bao nhiêu? (c) Tìm giá trị hiệu dụng của toàn bộ sóng, và công suất trung bình trên một điện trở $\qty{100}{Ω}$ nối vào chân đó. (d) Một đồng hồ ở thang xoay chiều đo giá trị trung bình của độ lớn phần biến thiên rồi nhân với $1{,}11$ sẽ chỉ bao nhiêu?
+Một chân của vi điều khiển cho một sóng vuông tần số $\qty{100}{Hz}$, có giá trị $\qty{5.0}{V}$ trong một phần tư mỗi chu kì và $\qty{0}{V}$ trong phần còn lại (@fig:ckt-exr-rms). (a) Đồng hồ chỉ bao nhiêu ở thang điện áp một chiều? (b) Một đồng hồ đo giá trị hiệu dụng thực, ở thang xoay chiều có chặn giá trị trung bình, chỉ bao nhiêu? (c) Tìm giá trị hiệu dụng của toàn bộ sóng, và công suất trung bình trên một điện trở $\qty{1.0}{kΩ}$ nối vào chân đó. (d) Một đồng hồ ở thang xoay chiều đo giá trị trung bình của độ lớn phần biến thiên rồi nhân với $1{,}11$ sẽ chỉ bao nhiêu?
 :::
 
 ::: figure fig:ckt-exr-rms {fig=e2-01-exr-rms width=0.9}

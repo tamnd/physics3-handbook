@@ -37,7 +37,7 @@ def body(c, label: str, amps: bool):
     else:
         terminal(c, (0, 1.6), "V", pos="left")
         terminal(c, (0, 0.2), r"\mathrm{COM}", pos="left")
-    c.text((xm, 1.85), "ideal meter", pos="above", size="footnotesize")
+    c.text(((0.3 + xm + 0.55) / 2, 1.85), "multimeter", pos="above", size="footnotesize")
 
 
 @figure("e2-01-meters", size=(FULL, 2.0), panels=2, alt=ALT)

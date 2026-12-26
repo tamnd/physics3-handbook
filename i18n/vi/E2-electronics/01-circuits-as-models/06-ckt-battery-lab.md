@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: mô hình Thévenin của một cục pin và của một chiếc hộp"
 source: content/E2-electronics/01-circuits-as-models/06-ckt-battery-lab.md
-source_hash: "4428921d"
+source_hash: "9e36d77d"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cách lắp đặt của @lab:ckt-battery-thevenin. (a) Mạch điện: cục pi
 *Cách làm.*
 
 1. Đọc hiệu điện thế khi không có tải. Sau đó, với từng tải từ $\qty{1.0}{kΩ}$ xuống $\qty{47}{Ω}$, nhấn nút, chờ hai giây cho số chỉ ổn định, ghi lại $V$, rồi thả nút. Mỗi tải chỉ nối tối đa mười giây.
-2. Cuối cùng, đọc lại hiệu điện thế khi không có tải. Nếu nó thay đổi hơn một bước của đồng hồ, cục pin đã nóng lên hoặc đã mệt; chờ một phút rồi đo lại cả loạt.
+2. Cuối cùng, đọc lại hiệu điện thế khi không có tải. Nếu nó thay đổi hơn $\qty{0.05}{V}$, cục pin đã nóng lên hoặc đã mệt; chờ vài phút rồi đo lại cả loạt.
 3. Nối tải $\qty{220}{Ω}$ trong mười phút, theo đồng hồ. Tháo ra, chờ một phút, rồi đo lại toàn bộ loạt số chỉ.
 
 *Phân tích.*
@@ -54,7 +54,7 @@ Trong mười phút, cục pin cho dòng $\qty{42}{mA}$, tức một điện lư
 Bản ghi mô phỏng của @lab:ckt-battery-thevenin. (a) Hiệu điện thế giữa hai cực của cục pin theo dòng điện, khi pin mới (chấm đặc) và sau mười phút nối với $\qty{220}{Ω}$ (chấm rỗng), cùng các đường thẳng khớp với từng loạt: $\mathcal{E} = \qty{9.40}{V}$ và $r = \qty{4.0}{Ω}$, rồi $\mathcal{E} = \qty{9.28}{V}$ và $r = \qty{4.3}{Ω}$. (b) Chiếc hộp kín: các số chỉ với $\qty{1.0}{kΩ}$ và $\qty{470}{Ω}$ xác định đường của nó, và đường này dự đoán $\qty{1.56}{V}$ với $\qty{220}{Ω}$; số chỉ thứ ba nằm trên đường.
 :::
 
-*Chiếc hộp.* Nhờ một người bạn làm một chiếc hộp gồm một cục pin 9 V và hai đến bốn điện trở từ $\qty{1}{kΩ}$ trở lên, rồi đóng kín lại, chỉ để hai cực ra ngoài. Với các điện trở lớn như vậy, không phần tử nào bên trong nhận quá vài miliampe. Đọc số chỉ của hộp khi để hở, và với các tải $\qty{1.0}{kΩ}$ và $\qty{470}{Ω}$. Tìm $V_\mathrm{Th}$ và $R_\mathrm{Th}$ từ hai tải, như ở @ex:ckt-two-readings, và dự đoán số chỉ với $\qty{220}{Ω}$ trước khi nối nó vào. Sau đó nối vào và so sánh.
+*Chiếc hộp.* Nhờ một người bạn làm một chiếc hộp gồm một cục pin 9 V và hai đến bốn điện trở từ $\qty{1}{kΩ}$ trở lên, rồi đóng kín lại, chỉ để hai cực ra ngoài. Với các điện trở lớn như vậy, không phần tử nào bên trong nhận quá khoảng mười miliampe. Đọc số chỉ của hộp khi để hở, và với các tải $\qty{1.0}{kΩ}$ và $\qty{470}{Ω}$. Tìm $V_\mathrm{Th}$ và $R_\mathrm{Th}$ từ hai tải, như ở @ex:ckt-two-readings, và dự đoán số chỉ với $\qty{220}{Ω}$ trước khi nối nó vào. Sau đó nối vào và so sánh.
 
 Trong bản ghi mô phỏng, chiếc hộp là cục pin của bản ghi mẫu với $\qty{1.0}{kΩ}$ ở trên và $\qty{2.2}{kΩ}$ ở dưới, đo trên điện trở $\qty{2.2}{kΩ}$. Nó chỉ $\qty{3.821}{V}$ với $\qty{1.0}{kΩ}$ và $\qty{2.617}{V}$ với $\qty{470}{Ω}$, ở thang $\qty{6.000}{V}$. Các dòng điện là $\qty{3.821}{mA}$ và $\qty{5.568}{mA}$, nên $R_\mathrm{Th} = (3{,}821 - 2{,}617)\ \mathrm{V}/(5{,}568 - 3{,}821)\ \mathrm{mA} = \qty{689}{Ω}$ và $V_\mathrm{Th} = \qty{3.821}{V} + \qty{689}{Ω} \times \qty{3.821}{mA} = \qty{6.454}{V}$. Dự đoán cho $\qty{220}{Ω}$ là $\qty{6.454}{V} \times 220/909 = \qty{1.562}{V}$, và hộp chỉ $\qty{1.561}{V}$ (@fig:ckt-lab-readings(b)). Chỉ mở hộp sau khi bạn đã viết dự đoán của mình ra giấy.
 

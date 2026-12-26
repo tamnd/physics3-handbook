@@ -186,11 +186,11 @@ By @eq:ckt-meter-reading the two readings are $V_1 = V_\mathrm{Th}R_\mathrm{in}/
 :::
 
 ::: answer exr:ckt-square-wave
-(a) $\qty{1.25}{V}$. (b) $\qty{2.17}{V}$. (c) $\qty{2.50}{V}$, and $\qty{62.5}{mW}$. (d) $\qty{2.08}{V}$.
+(a) $\qty{1.25}{V}$. (b) $\qty{2.17}{V}$. (c) $\qty{2.50}{V}$, and $\qty{6.25}{mW}$. (d) $\qty{2.08}{V}$.
 :::
 
 ::: solution exr:ckt-square-wave
-(a) The mean is $\qty{5.0}{V} \times 1/4 = \qty{1.25}{V}$. (b) The changing part is $\qty{3.75}{V}$ for a quarter of the time and $-\qty{1.25}{V}$ for the rest. Its mean square is $(3.75^2 \times 1 + 1.25^2 \times 3)/4 = \qty{4.69}{V^2}$, and its rms is $\qty{2.17}{V}$. (c) The mean square of the whole wave is $5.0^2/4 = \qty{6.25}{V^2}$, so the rms is $\qty{2.50}{V}$, and the power in $\qty{100}{Ω}$ is $\qty{6.25}{V^2}/\qty{100}{Ω} = \qty{62.5}{mW}$. Check: $1.25^2 + 2.17^2 = 6.25$, the squares of the mean and of the rms of the changing part add. (d) The mean size of the changing part is $(3.75 \times 1 + 1.25 \times 3)/4 = \qty{1.875}{V}$, and $1.11 \times \qty{1.875}{V} = \qty{2.08}{V}$, 4 % below the true-rms reading. The frequency of $\qty{100}{Hz}$ is inside the range of $\qty{45}{Hz}$ to $\qty{500}{Hz}$ of the meter.
+(a) The mean is $\qty{5.0}{V} \times 1/4 = \qty{1.25}{V}$. (b) The changing part is $\qty{3.75}{V}$ for a quarter of the time and $-\qty{1.25}{V}$ for the rest. Its mean square is $(3.75^2 \times 1 + 1.25^2 \times 3)/4 = \qty{4.69}{V^2}$, and its rms is $\qty{2.17}{V}$. (c) The mean square of the whole wave is $5.0^2/4 = \qty{6.25}{V^2}$, so the rms is $\qty{2.50}{V}$, and the power in $\qty{1.0}{kΩ}$ is $\qty{6.25}{V^2}/\qty{1.0}{kΩ} = \qty{6.25}{mW}$. Check: $1.25^2 + 2.17^2 = 6.25$, the squares of the mean and of the rms of the changing part add. (d) The mean size of the changing part is $(3.75 \times 1 + 1.25 \times 3)/4 = \qty{1.875}{V}$, and $1.11 \times \qty{1.875}{V} = \qty{2.08}{V}$, 4 % below the true-rms reading. The frequency of $\qty{100}{Hz}$ is inside the range of $\qty{45}{Hz}$ to $\qty{500}{Hz}$ of the meter.
 :::
 
 ::: answer exr:ckt-lab-two-points

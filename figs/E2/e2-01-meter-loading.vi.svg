@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.02pt" height="165pt" viewBox="0 0 249.02 165">
 <!-- figure e2-01-meter-loading from figs/E2/e2-01-meter-loading.py, function meter_loading; fig:ckt-meter-loading -->
-<metadata id="m3-figure">{"name": "e2-01-meter-loading", "source": "figs/E2/e2-01-meter-loading.py", "function": "meter_loading", "labels": ["fig:ckt-meter-loading"], "sha256": "4e0c0944494308fcf605dcd9bd1b84d0b850b2aeb2fe75c34e7719bfee186b3c", "sidecar": "122c7473f1d794289be5b95771a566b22719c54dc014b54fffcd11863dc62754", "alt": "A graph of the reading of the meter in volts, from 0 to 6, against the resistance R of each half of the divider on a logarithmic scale, from 1 kilohm to 100 megohms. A dashed level line at 5.00 volts is the true voltage. The solid curve of the reading stays on it up to about 100 kilohms, is at 4.76 volts at 1 megohm, falls to a third of the 10 volt source at 10 megohms, where R equals R in, and to 0.83 volts at 100 megohms."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-meter-loading", "source": "figs/E2/e2-01-meter-loading.py", "function": "meter_loading", "labels": ["fig:ckt-meter-loading"], "sha256": "ca9dce73770035e39be06935d611fe20a5018dd184eb14bd88682b93bc1dcf0c", "sidecar": "0fe255fd36586b6715022dd8fe37f38eccc84d8f86a128d51c45791cce38f1ee", "alt": "A graph of the reading of the meter in volts, from 0 to 6, against the resistance R of each half of the divider on a logarithmic scale, from 1 kilohm to 100 megohms. A dashed level line at 5.00 volts is the true voltage. The solid curve of the reading stays on it up to about 100 kilohms, is at 4.76 volts at 1 megohm, falls to a third of the 10 volt source at 10 megohms, where R equals R in, and to 0.83 volts at 100 megohms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -286,40 +286,40 @@
 <use xlink:href="#glyph-1-3" x="239.22" y="154.204"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="3.611" y="39.33"/>
-<use xlink:href="#glyph-2-2" x="8.416" y="39.33"/>
-<use xlink:href="#glyph-2-3" x="10.836" y="39.33"/>
-<use xlink:href="#glyph-2-4" x="14.828" y="39.33"/>
+<use xlink:href="#glyph-2-1" x="18.727" y="39.98"/>
+<use xlink:href="#glyph-2-2" x="23.532" y="39.98"/>
+<use xlink:href="#glyph-2-3" x="25.953" y="39.98"/>
+<use xlink:href="#glyph-2-4" x="29.945" y="39.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="21.804" y="39.33"/>
-<use xlink:href="#glyph-2-2" x="26.323" y="39.33"/>
-<use xlink:href="#glyph-2-3" x="28.743" y="39.33"/>
-<use xlink:href="#glyph-2-6" x="32.735" y="39.33"/>
+<use xlink:href="#glyph-2-5" x="36.92" y="39.98"/>
+<use xlink:href="#glyph-2-2" x="41.44" y="39.98"/>
+<use xlink:href="#glyph-2-3" x="43.86" y="39.98"/>
+<use xlink:href="#glyph-2-6" x="47.852" y="39.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="39.809" y="39.33"/>
-<use xlink:href="#glyph-2-1" x="42.631" y="39.33"/>
-<use xlink:href="#glyph-2-8" x="47.436" y="39.33"/>
+<use xlink:href="#glyph-2-7" x="54.926" y="39.98"/>
+<use xlink:href="#glyph-2-1" x="57.748" y="39.98"/>
+<use xlink:href="#glyph-2-8" x="62.553" y="39.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="53.661" y="39.33"/>
-<use xlink:href="#glyph-2-1" x="56.483" y="39.33"/>
-<use xlink:href="#glyph-2-9" x="61.288" y="39.33"/>
-<use xlink:href="#glyph-2-7" x="65.37" y="39.33"/>
+<use xlink:href="#glyph-2-7" x="68.778" y="39.98"/>
+<use xlink:href="#glyph-2-1" x="71.6" y="39.98"/>
+<use xlink:href="#glyph-2-9" x="76.405" y="39.98"/>
+<use xlink:href="#glyph-2-7" x="80.487" y="39.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="144.065" y="25.793"/>
+<use xlink:href="#glyph-1-3" x="144.065" y="36.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="151.889" y="25.793"/>
+<use xlink:href="#glyph-1-4" x="151.889" y="36.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="160.159" y="25.793"/>
+<use xlink:href="#glyph-1-3" x="160.159" y="36.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="165.425" y="27.668"/>
-<use xlink:href="#glyph-4-1" x="167.039" y="27.668"/>
+<use xlink:href="#glyph-4-0" x="165.425" y="38.285"/>
+<use xlink:href="#glyph-4-1" x="167.039" y="38.285"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="108.131" y="59.15"/>

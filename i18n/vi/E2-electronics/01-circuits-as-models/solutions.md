@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/01-circuits-as-models/solutions.md
-source_hash: "0f14066d"
+source_hash: "2d64ccbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -190,11 +190,11 @@ Theo @eq:ckt-meter-reading, hai số chỉ là $V_1 = V_\mathrm{Th}R_\mathrm{in}
 :::
 
 ::: answer exr:ckt-square-wave
-(a) $\qty{1.25}{V}$. (b) $\qty{2.17}{V}$. (c) $\qty{2.50}{V}$, và $\qty{62.5}{mW}$. (d) $\qty{2.08}{V}$.
+(a) $\qty{1.25}{V}$. (b) $\qty{2.17}{V}$. (c) $\qty{2.50}{V}$, và $\qty{6.25}{mW}$. (d) $\qty{2.08}{V}$.
 :::
 
 ::: solution exr:ckt-square-wave
-(a) Giá trị trung bình là $\qty{5.0}{V} \times 1/4 = \qty{1.25}{V}$. (b) Phần biến thiên là $\qty{3.75}{V}$ trong một phần tư thời gian và $-\qty{1.25}{V}$ trong phần còn lại. Trung bình bình phương của nó là $(3{,}75^2 \times 1 + 1{,}25^2 \times 3)/4 = \qty{4.69}{V^2}$, và giá trị hiệu dụng là $\qty{2.17}{V}$. (c) Trung bình bình phương của toàn bộ sóng là $5{,}0^2/4 = \qty{6.25}{V^2}$, nên giá trị hiệu dụng là $\qty{2.50}{V}$, và công suất trên $\qty{100}{Ω}$ là $\qty{6.25}{V^2}/\qty{100}{Ω} = \qty{62.5}{mW}$. Kiểm tra: $1{,}25^2 + 2{,}17^2 = 6{,}25$; bình phương của giá trị trung bình và bình phương của giá trị hiệu dụng phần biến thiên cộng lại với nhau. (d) Giá trị trung bình của độ lớn phần biến thiên là $(3{,}75 \times 1 + 1{,}25 \times 3)/4 = \qty{1.875}{V}$, và $1{,}11 \times \qty{1.875}{V} = \qty{2.08}{V}$, thấp hơn 4 % so với số chỉ của đồng hồ đo giá trị hiệu dụng thực. Tần số $\qty{100}{Hz}$ nằm trong khoảng $\qty{45}{Hz}$ đến $\qty{500}{Hz}$ của đồng hồ.
+(a) Giá trị trung bình là $\qty{5.0}{V} \times 1/4 = \qty{1.25}{V}$. (b) Phần biến thiên là $\qty{3.75}{V}$ trong một phần tư thời gian và $-\qty{1.25}{V}$ trong phần còn lại. Trung bình bình phương của nó là $(3{,}75^2 \times 1 + 1{,}25^2 \times 3)/4 = \qty{4.69}{V^2}$, và giá trị hiệu dụng là $\qty{2.17}{V}$. (c) Trung bình bình phương của toàn bộ sóng là $5{,}0^2/4 = \qty{6.25}{V^2}$, nên giá trị hiệu dụng là $\qty{2.50}{V}$, và công suất trên $\qty{1.0}{kΩ}$ là $\qty{6.25}{V^2}/\qty{1.0}{kΩ} = \qty{6.25}{mW}$. Kiểm tra: $1{,}25^2 + 2{,}17^2 = 6{,}25$; bình phương của giá trị trung bình và bình phương của giá trị hiệu dụng phần biến thiên cộng lại với nhau. (d) Giá trị trung bình của độ lớn phần biến thiên là $(3{,}75 \times 1 + 1{,}25 \times 3)/4 = \qty{1.875}{V}$, và $1{,}11 \times \qty{1.875}{V} = \qty{2.08}{V}$, thấp hơn 4 % so với số chỉ của đồng hồ đo giá trị hiệu dụng thực. Tần số $\qty{100}{Hz}$ nằm trong khoảng $\qty{45}{Hz}$ đến $\qty{500}{Hz}$ của đồng hồ.
 :::
 
 ::: answer exr:ckt-lab-two-points
