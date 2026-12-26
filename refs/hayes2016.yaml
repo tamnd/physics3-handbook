@@ -1,0 +1,9 @@
+key: hayes2016
+type: book
+authors: [Thomas C. Hayes, Paul Horowitz]
+title: "Learning the Art of Electronics: A Hands-On Lab Course"
+publisher: Cambridge University Press
+year: 2016
+isbn: 978-0-521-17723-8
+open: false
+note: The lab course that goes with The Art of Electronics. Its first chapter builds dividers and Thévenin equivalents on the bench and measures the output resistance of a source; E2 points to it for the work at the bench.

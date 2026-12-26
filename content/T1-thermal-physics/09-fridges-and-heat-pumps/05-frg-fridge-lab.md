@@ -64,7 +64,7 @@ Simulated readings of @lab:frg-fridge-cop. (a) The temperature of the water agai
 
 *The errors.* The meter reads in steps of \qty{0.01}{kW.h}, so the extra \qty{0.24}{kW.h} may be off by about \qty{0.01}{kW.h}, about \qty{4}{\%}. The base use is the larger doubt. It changes with the kitchen and with how often the door opens, and a change of \qty{0.02}{kW.h} in a day moves $K_\mathrm{fr}$ by about 0.1. So the fridge has $K_\mathrm{fr} = 1.6 \pm 0.1$.
 
-*Against the limits.* The box is near \qty{5}{°C} and the kitchen near \qty{21}{°C}. By @eq:sdl-fridge-limit, a reversible fridge between them would reach $278.15/16 = 17.4$. The fluid of a real fridge runs much colder than the box and much warmer than the kitchen. For such a fluid the ideal cycle of @ex:frg-isobutane gives 2.75. The fridge reaches about \qty{57}{\%} of that. The rest goes to the compressor, its motor and the warm vapour of @sec:frg-vapour-compression.
+*Against the limits.* The box is at \qty{4}{°C} and the kitchen near \qty{20}{°C}. By @eq:sdl-fridge-limit, a reversible fridge between them would reach $277.15/16 = 17.3$. The fluid of a real fridge runs much colder than the box and much warmer than the kitchen. For such a fluid the ideal cycle of @ex:frg-isobutane gives 2.75. The fridge reaches about \qty{57}{\%} of that. The rest goes to the compressor, its motor and the warm vapour of @sec:frg-vapour-compression.
 
 ::: check chk:frg-fridge-lab
 1. Why must you measure the base use of the fridge before you add the water?

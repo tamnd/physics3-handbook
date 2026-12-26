@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-01-mm-swing.py in Vietnamese.
+'noon': 'trưa'
+'evening': 'chiều'
+'mark': 'dấu'
+'shift (fringe)': 'độ dịch (vân)'
+'A graph of the shift of the fringes, from minus 0.25 to 0.25 fringe, against the mark of the turn, from mark 16 round to mark 16. A dashed curve rises to 0.20 and falls to minus 0.20 twice in the turn: the swing for 29.8 kilometres per second. A solid curve swings by only 0.02: the swing for 9.4 kilometres per second. Filled dots for the noon readings and open circles for the evening readings scatter within a few hundredths of zero, close to the solid curve and far inside the dashed one.': 'Đồ thị độ dịch của vân, từ âm 0,25 tới 0,25 vân, theo dấu của vòng xoay, từ dấu 16 đi hết một vòng về lại dấu 16. Một đường nét đứt lên tới 0,20 rồi xuống tới âm 0,20, hai lần trong một vòng: đó là dao động ứng với 29,8 kilômét trên giây. Một đường liền chỉ dao động 0,02: đó là dao động ứng với 9,4 kilômét trên giây. Các chấm đặc cho số đọc buổi trưa và các vòng tròn rỗng cho số đọc buổi chiều nằm rải trong vài phần trăm vân quanh số không, sát đường liền và ở sâu bên trong đường nét đứt.'

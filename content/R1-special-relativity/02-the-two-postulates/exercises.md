@@ -53,3 +53,31 @@ Two flashes of lightning strike the ground \qty{10}{km} apart, at the same time 
 ::: exercise exr:pst-equator {level=2 kind=estimation}
 Clocks stand at many points round the equator. Each is set from its western neighbour by Einstein's rule, in the frame that turns with the Earth. Take that frame as an inertial frame that moves at the speed of the ground, as if the equator were a straight line. (a) The equator is \qty{40074}{km} long and turns once in \qty{86164}{s}. Find the speed of the ground. (b) Use @eq:pst-lag to find the lag that builds up over the whole equator, in the frame of the axis of the Earth. (c) After a full turn the last clock is set against the first. What do they disagree by? This is the Sagnac effect, which the clocks of satellite navigation correct.
 :::
+
+## The light clock
+
+::: exercise exr:pst-clock-08 {level=1 kind=computation}
+The light clock of @ex:pst-light-clock, with mirrors \qty{0.15}{m} apart, rides in a coach at $0.8c$. (a) Find $\gamma$ and the tick on the platform. (b) How far does the clock move during one tick, and how long is each slanted side of the path of the light? (c) Check that the light covers each slanted side at $c$.
+:::
+
+::: exercise exr:pst-gamma-speeds {level=1 kind=computation}
+At what fraction of $c$ is the Lorentz factor (a) 1.01, (b) 2, (c) 10? (d) Which of the three speeds would make the clocks of a body run slow by one percent?
+:::
+
+::: exercise exr:pst-airliner {level=2 kind=estimation}
+An airliner flies at \qty{250}{m/s} for \qty{10}{h}. Leave out the rotation of the Earth and the effect of height. (a) Use @eq:pst-gamma-small to find how much less time a clock on board shows than a clock on the ground. (b) Could the boards of @sec:pst-two-clocks-lab, which count in steps of \qty{8}{ns}, show the difference? (c) A caesium clock keeps time to about one part in $10^{13}$ over a day. Could it?
+:::
+
+::: exercise exr:pst-clock-along {level=3 kind=derivation}
+Turn the light clock of @sec:pst-light-clock so that its light runs along the motion of the coach. Suppose first that its length $L$ on the platform is the same as in the coach. (a) Show that a round trip of the light takes $\gamma^2 T_0$ by the clocks of the platform. (b) An upright light clock beside it takes $\gamma T_0$. Why must the two clocks keep the same rate on the platform? (c) What length must the clock along the motion have on the platform, so that both take $\gamma T_0$?
+:::
+
+## The lab
+
+::: exercise exr:pst-lab-drift {level=2 kind=computation}
+In the lab of @sec:pst-two-clocks-lab, each count is \qty{8}{ns}. Two exchanges \qty{0.50}{s} apart by the clock of A give the offsets $5\,351\,258.5$ and $5\,352\,033.5$ counts. (a) Find the difference of the rates of the two crystals, in parts per million. (b) Predict the offset at a press of the button \qty{0.80}{s} after the first exchange. (c) The two counts at that press differ by $5\,352\,499$. Did the rule work?
+:::
+
+::: exercise exr:pst-lab-cables {level=2 kind=computation}
+Board A sends over \qty{30}{m} of network cable, in which a signal moves at $0.70c$. Board B answers over \qty{50}{m} of coaxial cable, in which it moves at $0.66c$. (a) Find the two delays. (b) Find the delay of one way that @eq:pst-ntp gives. (c) By how much, in nanoseconds and in counts of \qty{8}{ns}, is the offset that the rule finds wrong? Is it too large or too small?
+:::
