@@ -110,7 +110,7 @@ Một dung sai tuyệt đối cố định có thể không dùng được với
 
 Phương pháp chia đôi cần sự đổi dấu. Một nghiệm kép, như nghiệm 1 của $f(x) = (x - 1)^2$, chạm trục mà không cắt qua, nên không có khoảng chứa nghiệm nào. Các nghiệm trong mặt phẳng phức và các hệ nhiều phương trình cũng không có khoảng chứa nghiệm. Để tìm được một khoảng chứa nghiệm, bạn có thể bước dọc theo $x$ và theo dõi sự đổi dấu. Một bước quá lớn có thể nhảy qua hai nghiệm nằm gần nhau, vì dấu đổi hai lần giữa hai điểm lấy mẫu.
 
-Khi các điều kiện của nó được thỏa mãn, phương pháp chia đôi không bao giờ thất bại, và chi phí của nó biết trước. Bốn mươi hai lần chia đôi, mỗi lần tính $f$ một lần, là rẻ khi mỗi lần tính $f$ mất một micro giây. Nó trở nên đắt khi mỗi lần tính $f$ là một mô phỏng chạy trong một giờ. Mục sau tìm ra một phương pháp chỉ cần bảy bước.
+Khi các điều kiện của nó được thỏa mãn, phương pháp chia đôi không bao giờ thất bại, và chi phí của nó biết trước. Bốn mươi hai lần chia đôi, mỗi lần tính $f$ một lần, là rẻ khi mỗi lần tính $f$ mất một micrô giây. Nó trở nên đắt khi mỗi lần tính $f$ là một mô phỏng chạy trong một giờ. Mục sau tìm ra một phương pháp chỉ cần bảy bước.
 
 ::: check chk:rts-bisection
 1. Chia đôi $f(x) = x^2 - 2$ trên $[1, 2]$ bằng tay trong ba bước. Khoảng chứa nghiệm sau mỗi bước là gì, và trung điểm của nó có thể cách $\sqrt2$ bao xa?
