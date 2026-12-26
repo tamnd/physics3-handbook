@@ -86,11 +86,11 @@ For small swings, $\cos\Delta \approx 1$, $\sin\theta \approx \theta$, and the t
 
 *Solution.* To first order @eq:lag-rulers reads
 $$ \begin{pmatrix} 8 & 3 \\ 3 & 2 \end{pmatrix}\begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} + \frac{g}{l}\begin{pmatrix} 9 & 0 \\ 0 & 3 \end{pmatrix}\begin{pmatrix} \theta_1 \\ \theta_2 \end{pmatrix} = 0 . $$
-Try $\theta_j = A_j\cos\omega t$, and write $\omega^2 = \lambda g/l$. The condition @eq:cpl-det becomes
-$$ (9 - 8\lambda)(3 - 2\lambda) - 9\lambda^2 = 7\lambda^2 - 42\lambda + 27 = 0 , $$
-with the roots $\lambda = 3 \mp 6/\sqrt7$, or $0.732$ and $5.268$. With $\sqrt{g/l} = \qty{5.72}{rad/s}$, the two modes have
+Try $\theta_j = A_j\cos\omega t$, and write $\omega^2 = \beta g/l$. The condition @eq:cpl-det becomes
+$$ (9 - 8\beta)(3 - 2\beta) - 9\beta^2 = 7\beta^2 - 42\beta + 27 = 0 , $$
+with the roots $\beta = 3 \mp 6/\sqrt7$, or $0.732$ and $5.268$. With $\sqrt{g/l} = \qty{5.72}{rad/s}$, the two modes have
 $$ \omega_1 = \qty{4.89}{rad/s} , \qquad \omega_2 = \qty{13.1}{rad/s} , $$
-the periods $\qty{1.28}{s}$ and $\qty{0.479}{s}$. The second row gives the shape, $A_2/A_1 = 3\lambda/(3 - 2\lambda)$: $1.43$ in the slow mode and $-2.10$ in the fast mode.
+the periods $\qty{1.28}{s}$ and $\qty{0.479}{s}$. The second row gives the shape, $A_2/A_1 = 3\beta/(3 - 2\beta)$: $1.43$ in the slow mode and $-2.10$ in the fast mode.
 
 *Check.* A welded double pendulum is one ruler of length $2l$, with $\omega^2 = 3g/(4l)$ by @ex:lag-ruler, or $\qty{4.95}{rad/s}$. The slow mode is close to it, with the rulers turning the same way and the lower one a little more. A free bolt gives the system one more way to move, and the slow mode uses it to swing a little more slowly than the welded ruler.
 :::
@@ -120,11 +120,13 @@ A limit makes this believable. If the upper ruler had no mass, the bolt could sl
 
 At large angles @eq:lag-rulers has no solution in formulas, but a computer solves it in a moment. @fig:lag-parting shows two runs that start with both rulers level with the nail, at rest. In one, the lower ruler starts at $90^\circ$; in the other, at $91^\circ$. For the first second the two curves lie on top of each other. By $\qty{2.6}{s}$ they differ by more than $30^\circ$, and after that they have nothing in common.
 
-::: figure fig:lag-parting {fig=m3-02-parting width=0.85}
+::: figure fig:lag-parting {fig=m3-02-parting interactive=lag-double-pendulum width=0.85}
 The angle $\theta_2$ of the lower ruler against time, from @eq:lag-rulers with $l = \qty{0.30}{m}$, for two starts at rest: $\theta_1 = \theta_2 = 90^\circ$ (solid), and $\theta_1 = 90^\circ$, $\theta_2 = 91^\circ$ (dashed). The two runs part after about two seconds, and in the second run the lower ruler goes over the top at \qty{4.3}{s}.
 :::
 
 The equations are exact and the start differs by one degree. The run does not lose its energy: the computed $K + U$ changes by less than a billionth of $mgl$. The parting comes from the motion itself, which magnifies small differences in the start. This is chaos, and it is why the lab of this chapter compares only the first second of a large swing with the equations. The Lagrangian gives the right equations at once. What their solutions do can still be hard.
+
+In the moving version of @fig:lag-parting, sliders set the two angles of the start and the time. A grey ghost starts $0.1^\circ$ away in the lower ruler, and the figure gives how far the two runs have drifted apart. From small angles the ghost stays on the rulers; from large ones it leaves them within seconds.
 
 ::: check chk:lag-worked-systems
 1. Find the acceleration of the Atwood machine of @ex:lag-atwood-heavy if its pulley is a thin ring of mass \qty{0.40}{kg}, with all its mass at the rim.
