@@ -76,11 +76,11 @@ so $v_\mathrm{i} = \qty{12.3}{m/s} = \qty{44}{km/h}$.
 *Check.* A body that falls from rest reaches $\qty{12.3}{m/s}$ after $v^2/(2g) = \qty{7.7}{m}$, the height of two or three storeys. A speed $\qty{10}{km/h}$ higher at the start turns a stop in time into that blow. On the wet road, with $D = \qty{40.5}{m}$, the same car hits at $\qty{40}{km/h}$.
 :::
 
+@fig:saf-impact shows why so much of the speed is left. A braking car loses $v^2$ at a steady rate for each metre, not $v$. So the speed falls slowly at first and fast at the end. In the first $\qty{8}{m}$ of its braking the car at $\qty{60}{km/h}$ loses only $\qty{16}{km/h}$. The car at $\qty{50}{km/h}$ uses its last $\qty{8}{m}$ to lose its last $\qty{40}{km/h}$ or so. Where the slower car has stopped, the faster car still has almost three quarters of its speed. This is why towns set limits of $\qty{30}{km/h}$ or $\qty{50}{km/h}$ near schools, and why a few kilometres per hour over the limit matter.
+
 ::: figure fig:saf-impact {fig=b1-12-impact width=0.9}
 The speed of two cars against the distance from the point where the drivers see the child, on a dry road with $t_\mathrm{r} = \qty{1.5}{s}$ and $\mu = 0.8$. The car at $\qty{50}{km/h}$ stops at $\qty{33.1}{m}$. The car at $\qty{60}{km/h}$ is still braking there, and hits at $\qty{44}{km/h}$.
 :::
-
-@fig:saf-impact shows why so much of the speed is left. A braking car loses $v^2$ at a steady rate for each metre, not $v$. So the speed falls slowly at first and fast at the end. In the first $\qty{8}{m}$ of its braking the car at $\qty{60}{km/h}$ loses only $\qty{16}{km/h}$. The car at $\qty{50}{km/h}$ uses its last $\qty{8}{m}$ to lose its last $\qty{40}{km/h}$ or so. Where the slower car has stopped, the faster car still has almost three quarters of its speed. This is why towns set limits of $\qty{30}{km/h}$ or $\qty{50}{km/h}$ near schools, and why a few kilometres per hour over the limit matter.
 
 Nothing in @eq:saf-stopping depends on the mass. A motorbike at $\qty{50}{km/h}$ in the rain needs the same $\qty{40.5}{m}$ as the car, if its rider brakes as hard. Many riders brake less hard on a wet road, for fear that the wheels slide out. And a rider who hits has no crumple zone and no belt. @sec:saf-crumple-zones shows what they do for the people in a car, and @sec:saf-helmets what a helmet does for a rider.
 

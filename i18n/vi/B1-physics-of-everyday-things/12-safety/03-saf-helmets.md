@@ -1,7 +1,7 @@
 ---
 title: Mũ bảo hiểm
 source: content/B1-physics-of-everyday-things/12-safety/03-saf-helmets.md
-source_hash: "b2f83c19"
+source_hash: "57d9a9ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Lớp xốp bị nén $\qty{23}{mm}$, và cái đầu dừng lại trong một p
 Gia tốc hãm của một cái đầu nặng $\qty{4.7}{kg}$ đập xuống mặt phẳng với tốc độ $\qty{5.42}{m/s}$, theo mô hình lò xo. Mô hình trả lại toàn bộ năng lượng, nên mỗi xung gồm cả lần bật lại. Có mũ ($\qty{253}{N/mm}$, hệ số góc do @mills2003 đo), xung đạt cực đại 128 $g$ và kéo dài $\qty{13.5}{ms}$. Không có mũ (đầu giả có da đầu, $\qty{2800}{N/mm}$), xung đạt cực đại 427 $g$ và kéo dài $\qty{4.1}{ms}$. Đường nét đứt là giới hạn 250 $g$ của EN 1078 [@en1078].
 :::
 
-Đây là câu trả lời cho câu hỏi của chương. Trong mô hình, cái đầu luôn bật ngược lại với đúng tốc độ lúc nó lao tới. Vì vậy, trong phạm vi mô hình, xung lượng là như nhau dù có mũ hay không, và hai xung của @fig:saf-head-drop có cùng diện tích. Chiếc mũ kéo dài cú dừng từ $\qty{7}{mm}$ lên $\qty{23}{mm}$, và từ $\qty{2.0}{ms}$ lên $\qty{6.8}{ms}$. Cực đại giảm từ 427 $g$ xuống 128 $g$, hơn ba lần. Lớp xốp thật không bật lại như mô hình. Nó giữ lại khoảng $90\,\%$ năng lượng (@exr:saf-helmet-curve), nên cái đầu gần như không bật lại, và xung thật ngắn hơn xung của mô hình. Vài xentimét là nhiều, vì quãng đường mà chúng thay thế chỉ có vài milimét.
+Đây là câu trả lời cho câu hỏi của chương. Trong mô hình, cái đầu luôn bật ngược lại với đúng tốc độ lúc nó lao tới. Vì vậy, trong phạm vi mô hình, xung lượng là như nhau dù có mũ hay không, và hai xung của @fig:saf-head-drop có cùng diện tích. Chiếc mũ kéo dài cú dừng từ $\qty{7}{mm}$ lên $\qty{23}{mm}$, và từ $\qty{2.0}{ms}$ lên $\qty{6.8}{ms}$. Cực đại giảm từ 427 $g$ xuống 128 $g$, hơn ba lần. Lớp xốp thật không bật lại như mô hình. Nó giữ lại khoảng $90\,\%$ năng lượng (@exr:saf-helmet-curve), nên cái đầu gần như không bật lại, và xung thật ngắn hơn xung của mô hình. Vài xentimét tạo ra khác biệt lớn, vì quãng đường mà chúng thay thế chỉ có vài milimét.
 
 ## Chỉ số chấn thương đầu
 
