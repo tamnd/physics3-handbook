@@ -23,7 +23,7 @@ assert [f"{p:.2f}" for _, p in WIDTHS] == ["5.27", "2.64"]
 def momentum(*panels):
     for row, (s, dp) in enumerate(WIDTHS):
         for c, w, span, top, names, ticks in (
-                (panels[2 * row], s, 0.65, 4.4, ("x", r"|\Psi|^2", "nm"), [-0.4, -0.2, 0, 0.2, 0.4]),
+                (panels[2 * row], s, 0.65, 4.4, ("x", r"|\Psi|^2", "nm"), [-0.4, 0, 0.4]),
                 (panels[2 * row + 1], dp, 17, 0.167, ("p", r"|\Phi|^2", r"10^{-25}\,kg\,m/s"), [-15, 0, 15])):
             g = ph.Frame(c, (-span, span), (0, top), box=(0, 0, 5.0, 2.1))
             c.region([g(-span + k * span / 60, bell(-span + k * span / 60, w)) for k in range(121)], color="accent",
