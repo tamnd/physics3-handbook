@@ -53,7 +53,7 @@ Nitơ ở \qty{300}{K} có $B = \qty{-4.6}{cm^3/mol}$, và cứ thêm một kelv
 
 *Giải.* Dấu ngoặc trong @eq:rgs-jt-virial bằng $300 \times 0{,}192 + 4{,}6 = \qty{62.2}{cm^3/mol}$. Vậy $\mu_\mathrm{JT} = 62{,}2\times 10^{-6}/29{,}2 = \qty{2.13e-6}{K/Pa}$, tức \qty{0.21}{K} cho mỗi bar. Với \qty{10}{bar}, đó là \qty{2.1}{K}.
 
-*Kiểm tra.* Hệ số đo được ở \qty{1}{bar} cũng thế, 0,21 kelvin cho mỗi bar [@lemmon2026]. Các hằng số van der Waals trong bảng ở @sec:rgs-van-der-waals cho 0,24. Chưa phải là một cơn gió lạnh, nhưng một bình ở \qty{200}{bar} có độ giảm áp suất gấp 20 lần thế. Khi đó phép nhân đơn giản sẽ cho \qty{42}{K}. Khí thật lạnh đi \qty{31}{K}, vì $\mu_\mathrm{JT}$ nhỏ dần khi khí đặc.
+*Kiểm tra.* Hệ số đo được ở \qty{1}{bar} cũng thế, 0,21 kelvin cho mỗi bar [@lemmon2026]. Các hằng số van der Waals trong bảng ở @sec:rgs-van-der-waals cho 0,24. Chưa phải là một cơn gió lạnh, nhưng một bình ở \qty{200}{bar} có độ giảm áp suất gấp 20 lần thế. Khi đó phép nhân đơn giản sẽ cho \qty{42}{K}. Khí thực lạnh đi \qty{31}{K}, vì $\mu_\mathrm{JT}$ nhỏ dần khi khí đặc.
 :::
 
 Joule và Thomson tìm được \qty{0.26}{K} với không khí và \qty{1.2}{K} với cacbon điôxit cho mỗi atmôtphe, ở nhiệt độ của một căn phòng mát [@joule1854]. Cả hai con số đều đúng, sai khoảng \qty{10}{\%}. Họ còn thấy không khí ở \qty{0}{°C} lạnh đi gấp đôi so với ở \qty{100}{°C}. Và có một chất khí làm ngược lại. Hiđrô ra khỏi nút bông ấm hơn lúc đi vào [@joule1862].

@@ -17,6 +17,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - Breaking: the home of `lorentz-factor` moves from `Q1/02-light-and-fast-particles/03-fst-momentum-energy` to `R1/02-the-two-postulates/05-pst-light-clock`, where the light clock derives it. Q1 chapter 2 uses the term without bold.
 - F1 front matter and chapter 1 (en, vi) (Part of #56), a closing read: the moving figure of the front runs from a proton, not the Planck length; the safety rules name the hand drill and the cut bottle of the lab of Chapter 5; "Are you ready?" says that the logarithm of Question 13 is needed from Chapter 1; the front names the tables of the back matter; step 7 of the water lab says how to read the meter over a flush; and the section on the cancelling of errors says why one run in 15 lies outside the worst case.
+- T1 Thermal Physics, chapters 5 to 14 (en, vi) (Part of #101), after a reading of both languages from the first page to the last solution. No wrong physics statement was found. One number did not agree with its own chapter and is mended: the lab with the fridge now compares with a box at 4 °C and a kitchen at 20 °C, as its readings do. The answer about the tongue on the pole now covers all three parts, one pointer names its chapter, and some sentences and Vietnamese terms are made the same from chapter to chapter.
 
 ## [0.1.24] - 2026-12-25
 
