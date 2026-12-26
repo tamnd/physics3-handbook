@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/03-roots-and-minima/solutions.md
-source_hash: "ca627d6e"
+source_hash: "d13f0298"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,11 +62,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:rts-kepler-july
-(a) $293{,}091°$ và $M = -1{,}167784$. (b) $E = -1{,}953568843453$, tức $248{,}069°$; $e_3/e_2^2 = -0{,}297$ so với $C = -0{,}298$. (c) $r = 2{,}9200$ au và $\nu = 201{,}99°$. Sao chổi đang tiến lại gần Mặt Trời, còn 224 ngày nữa tới điểm cận nhật.
+(a) $293{,}091°$ và $M = -1{,}167784$. (b) $E = -1{,}953568843453$, tức $248{,}069°$; $e_3/e_2^2 = -0{,}2975$ so với $C = -0{,}2985$. (c) $r = 2{,}9200$ au và $\nu = 201{,}99°$. Sao chổi đang tiến lại gần Mặt Trời, còn 224 ngày nữa tới điểm cận nhật.
 :::
 
 ::: solution exr:rts-kepler-july
-(a) $t - t_\mathrm{p} = 2461222{,}5 - 2460240{,}0676 = 982{,}432$ ngày, nên $M = 2\pi \times 982{,}432/1206{,}710 = 5{,}115401$ rad, tức $293{,}091°$. Trừ đi $360°$ được $-66{,}909°$, tức $M = -1{,}167784$ rad. (b) $f(-\pi) = -1{,}974$ và $f(0) = 1{,}168$, nên nghiệm nằm trong $[-\pi; 0]$. Các giá trị đoán và sai số của chúng như sau.
+(a) $t - t_\mathrm{p} = 2461222{,}5 - 2460240{,}0676 = 982{,}4324$ ngày, nên $M = 2\pi \times 982{,}4324/1206{,}7099 = 5{,}115401$ rad, tức $293{,}091°$. Trừ đi $360°$ được $-66{,}909°$, tức $M = -1{,}167784$ rad. (b) $f(-\pi) = -1{,}974$ và $f(0) = 1{,}168$, nên nghiệm nằm trong $[-\pi; 0]$. Các giá trị đoán và sai số của chúng như sau.
 
 | $n$ | $E_n$ | $e_n$ |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ reviewed_by: ""
 | 4 | $-1{,}953568843458$ | $-5{,}733 \times 10^{-12}$ |
 | 5 | $-1{,}953568843453$ | 0 |
 
-Tại nghiệm có $\cos E = -0{,}37349$ và $\sin E = -0{,}92763$. Vậy $f' = 1 - e\cos E = 1{,}31638$ và $f'' = e\sin E = -0{,}78578$, cho $C = -0{,}29846$. Tỉ số $e_3/e_2^2 = -4{,}383 \times 10^{-6}/(3{,}838 \times 10^{-3})^2 = -0{,}297$, và $e_4/e_3^2 = -0{,}298$. Nghiệm là $-1{,}953569$ rad, tức $-111{,}931°$ hay $248{,}069°$. (c) $r = 2{,}218212 \times (1 + 0{,}84709 \times 0{,}37349) = 2{,}9200$ au. Tiếp theo, $\tan(E/2) = -1{,}48064$ và $\sqrt{(1 + e)/(1 - e)} = 3{,}47552$, nên $\tan(\nu/2) = -5{,}14601$. Từ đó $\nu/2 = -79{,}003°$ và $\nu = -158{,}006°$, tức $201{,}994°$. Vì $M$ nằm giữa $180°$ và $360°$, sao chổi đã qua điểm viễn nhật và đang rơi về phía Mặt Trời. Lần cận nhật tiếp theo đến vào lúc $t_\mathrm{p} + P$, tức sau $2460240{,}0676 + 1206{,}7099 - 2461222{,}5 = 224{,}28$ ngày, vào ngày 10 tháng 2 năm 2027.
+Tại nghiệm có $\cos E = -0{,}37349$ và $\sin E = -0{,}92763$. Vậy $f' = 1 - e\cos E = 1{,}31638$ và $f'' = e\sin E = -0{,}78578$, cho $C = -0{,}29846$. Tỉ số $e_3/e_2^2 = -4{,}3829 \times 10^{-6}/(3{,}8384 \times 10^{-3})^2 = -0{,}2975$, và $e_4/e_3^2 = -0{,}298$. Nghiệm là $-1{,}953569$ rad, tức $-111{,}931°$ hay $248{,}069°$. (c) $r = 2{,}218212 \times (1 + 0{,}84709 \times 0{,}37349) = 2{,}9200$ au. Tiếp theo, $\tan(E/2) = -1{,}48064$ và $\sqrt{(1 + e)/(1 - e)} = 3{,}47552$, nên $\tan(\nu/2) = -5{,}14601$. Từ đó $\nu/2 = -79{,}003°$ và $\nu = -158{,}006°$, tức $201{,}994°$. Vì $M$ nằm giữa $180°$ và $360°$, sao chổi đã qua điểm viễn nhật và đang rơi về phía Mặt Trời. Lần cận nhật tiếp theo đến vào lúc $t_\mathrm{p} + P$, tức sau $2460240{,}0676 + 1206{,}7099 - 2461222{,}5 = 224{,}28$ ngày, vào ngày 10 tháng 2 năm 2027.
 :::
 
 ::: answer exr:rts-multiple

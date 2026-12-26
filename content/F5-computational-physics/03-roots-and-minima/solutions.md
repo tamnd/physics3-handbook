@@ -58,11 +58,11 @@ title: Solutions
 :::
 
 ::: answer exr:rts-kepler-july
-(a) $293.091°$ and $M = -1.167784$. (b) $E = -1.953568843453$, or $248.069°$; $e_3/e_2^2 = -0.297$ against $C = -0.298$. (c) $r = 2.9200$ au and $\nu = 201.99°$. The comet is moving towards the Sun, 224 days before perihelion.
+(a) $293.091°$ and $M = -1.167784$. (b) $E = -1.953568843453$, or $248.069°$; $e_3/e_2^2 = -0.2975$ against $C = -0.2985$. (c) $r = 2.9200$ au and $\nu = 201.99°$. The comet is moving towards the Sun, 224 days before perihelion.
 :::
 
 ::: solution exr:rts-kepler-july
-(a) $t - t_\mathrm{p} = 2461222.5 - 2460240.0676 = 982.432$ days, so $M = 2\pi \times 982.432/1206.710 = 5.115401$ rad, or $293.091°$. Taking off $360°$ gives $-66.909°$, which is $M = -1.167784$ rad. (b) $f(-\pi) = -1.974$ and $f(0) = 1.168$, so the root lies in $[-\pi, 0]$. The guesses and their errors are as follows.
+(a) $t - t_\mathrm{p} = 2461222.5 - 2460240.0676 = 982.4324$ days, so $M = 2\pi \times 982.4324/1206.7099 = 5.115401$ rad, or $293.091°$. Taking off $360°$ gives $-66.909°$, which is $M = -1.167784$ rad. (b) $f(-\pi) = -1.974$ and $f(0) = 1.168$, so the root lies in $[-\pi, 0]$. The guesses and their errors are as follows.
 
 | $n$ | $E_n$ | $e_n$ |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ title: Solutions
 | 4 | $-1.953568843458$ | $-5.733 \times 10^{-12}$ |
 | 5 | $-1.953568843453$ | 0 |
 
-At the root $\cos E = -0.37349$ and $\sin E = -0.92763$. So $f' = 1 - e\cos E = 1.31638$ and $f'' = e\sin E = -0.78578$, which give $C = -0.29846$. The ratio $e_3/e_2^2 = -4.383 \times 10^{-6}/(3.838 \times 10^{-3})^2 = -0.297$, and $e_4/e_3^2 = -0.298$. The root is $-1.953569$ rad, which is $-111.931°$ or $248.069°$. (c) $r = 2.218212 \times (1 + 0.84709 \times 0.37349) = 2.9200$ au. Next, $\tan(E/2) = -1.48064$ and $\sqrt{(1 + e)/(1 - e)} = 3.47552$, so $\tan(\nu/2) = -5.14601$. That gives $\nu/2 = -79.003°$ and $\nu = -158.006°$, which is $201.994°$. Since $M$ lies between $180°$ and $360°$, the comet has passed aphelion and is falling towards the Sun. The next perihelion comes at $t_\mathrm{p} + P$, which is $2460240.0676 + 1206.7099 - 2461222.5 = 224.28$ days later, on 10 February 2027.
+At the root $\cos E = -0.37349$ and $\sin E = -0.92763$. So $f' = 1 - e\cos E = 1.31638$ and $f'' = e\sin E = -0.78578$, which give $C = -0.29846$. The ratio $e_3/e_2^2 = -4.3829 \times 10^{-6}/(3.8384 \times 10^{-3})^2 = -0.2975$, and $e_4/e_3^2 = -0.298$. The root is $-1.953569$ rad, which is $-111.931°$ or $248.069°$. (c) $r = 2.218212 \times (1 + 0.84709 \times 0.37349) = 2.9200$ au. Next, $\tan(E/2) = -1.48064$ and $\sqrt{(1 + e)/(1 - e)} = 3.47552$, so $\tan(\nu/2) = -5.14601$. That gives $\nu/2 = -79.003°$ and $\nu = -158.006°$, which is $201.994°$. Since $M$ lies between $180°$ and $360°$, the comet has passed aphelion and is falling towards the Sun. The next perihelion comes at $t_\mathrm{p} + P$, which is $2460240.0676 + 1206.7099 - 2461222.5 = 224.28$ days later, on 10 February 2027.
 :::
 
 ::: answer exr:rts-multiple
