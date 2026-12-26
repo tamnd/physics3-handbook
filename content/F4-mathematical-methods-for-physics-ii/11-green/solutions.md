@@ -154,6 +154,10 @@ All three parts are shown in the solution.
 (a) Shown in the solution. (b) \qty{2.05e-5}{N}, along the diagonal toward the corner. (c) One sheet gives \qty{2.25e-5}{N}; the corner gives $0.91$ of that. (d) The angles $180°/n$ with $n$ whole, with $2n - 1$ images.
 :::
 
+::: hint exr:grn-corner
+Place the images so that each sheet sees mirror pairs: $-q$ at $(-a, a)$ and at $(a, -a)$, and $+q$ at $(-a, -a)$. For (b), add the three forces as vectors: two pulls along the axes and one push along the diagonal. For (d), reflect the images again in each sheet and ask when the reflections close up into a finite set.
+:::
+
 ::: solution exr:grn-corner
 (a) On the sheet $x = 0$, the charge $q$ at $(a, a)$ and the image $-q$ at $(-a, a)$ are mirror points, and so are $-q$ at $(a, -a)$ and $+q$ at $(-a, -a)$. Each pair has the potential zero on the plane $x = 0$. The same pairing across $y = 0$ makes the potential zero there. In the corner, $x > 0$ and $y > 0$, there is only the real charge. (b) Write $K = q^2/(4\pi\varepsilon_0a^2) = \qty{8.99e-5}{N}$. Each $-q$ is at the distance $2a$ and pulls with $K/4$, one along $-x$, one along $-y$. The $+q$ is at $2\sqrt{2}\,a$ and pushes with $K/8$ along the diagonal, away from the corner, which gives $K/(8\sqrt{2}) = 0.0884\,K$ along each axis. Each part is then $(-0.25 + 0.0884)K = -0.1616\,K$, and the size is $\sqrt{2}\times 0.1616\,K = 0.2286\,K = \qty{2.05e-5}{N}$, toward the corner. (c) One sheet at the distance $a$ gives $K/4 = \qty{2.25e-5}{N}$. The corner pulls less, since the second sheet also pulls sideways and the third image pushes back. (d) The images are the reflections of $q$ in the two sheets, again and again. They close up into a finite set only when the angle fits a whole number of times into $180°$: $90°$ needs three images, $60°$ five. For $120°$ the reflected images would land inside the corner, where no extra charge may be.
 :::
