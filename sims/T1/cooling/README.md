@@ -1,6 +1,6 @@
 # cooling
 
-A cup of hot water cools in a room. The program fits two models to a logged curve: Newton's law of cooling, and a law with evaporation from the open surface. It is the simulation `cooling` of T1, Chapters 1 and 5 (docs/plan/volumes/T1.md).
+A cup of hot water cools in a room. The program fits two models to a logged curve: Newton's law of cooling, and a law with evaporation from the open surface. It is the simulation `cooling` of T1, Chapter 5 (docs/plan/volumes/T1.md).
 
 Newton's law has the solution T(t) = Ta + (T0 - Ta) e^(-t/tau) with tau = C/hA. The second model has no closed form, so RK4 integrates it: the cup loses hA (T - Ta) to the air and k (pw(T) - RH pw(Ta)) by evaporation, where pw is the vapour pressure of water. The model can take radiation too, but a fit cannot tell it from the loss to the air, because the two curves have almost the same shape near room temperature. So the fitted hA holds both.
 

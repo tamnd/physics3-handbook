@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động lăn: một liên kết đối với vận tốc"
 source: content/M3-analytical-mechanics/01-constraints/04-cns-rolling.md
-source_hash: "56d8ec3c"
+source_hash: "dafd1919"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -32,11 +32,11 @@ Một đồng xu lăn đứng thẳng trên mặt bàn. Điểm tiếp xúc củ
 
 Hãy thử tích phân @eq:cns-coin như bạn đã làm với @eq:cns-wheel. Việc đó thất bại, vì $\cos\psi$ và $\sin\psi$ thay đổi khi đồng xu được lái. Phép thử của @fig:cns-two-paths cho thấy vì sao nó phải thất bại. Hãy lăn một đồng xu bán kính \qty{11.6}{mm} từ A tới B, cách nhau \qty{0.30}{m}, theo hai đường. Trên đường 1 nó lăn thẳng. Trên đường 2 nó lăn trên cùng đường thẳng đó, nhưng giữa chừng nó chạy một vòng quanh một đường tròn bán kính \qty{5.0}{cm} rồi đi tiếp.
 
-::: figure fig:cns-two-paths {fig=m3-01-two-paths width=0.9}
+::: figure fig:cns-two-paths {fig=m3-01-two-paths interactive=cns-coin width=0.9}
 Hai đường đi của một đồng xu lăn, nhìn từ trên xuống, từ A tới B. Đường 1 thẳng. Đường 2 thêm một vòng bán kính \qty{5.0}{cm}. Đồng xu kết thúc ở cùng một điểm và cùng một hướng trên cả hai đường. Thế nhưng nó đã quay 4,12 vòng trên đường 1 và 8,43 vòng trên đường 2, nên vết trên vành của nó dừng ở một chỗ khác.
 :::
 
-Cả hai đường đều kết thúc ở B, với đồng xu quay về cùng một hướng. Trên đường 1 đồng xu lăn \qty{0.30}{m} và quay một góc $\phi = 0{,}30/0{,}0116 = 25{,}9$ radian, tức 4,12 vòng. Trên đường 2 nó lăn thêm \qty{0.314}{m} quanh đường tròn, nên $\phi = 52{,}9$ radian, tức 8,43 vòng. Cùng $x$, $y$ và $\psi$; khác $\phi$.
+Cả hai đường đều kết thúc ở B, với đồng xu quay về cùng một hướng. Trên đường 1 đồng xu lăn \qty{0.30}{m} và quay một góc $\phi = 0{,}30/0{,}0116 = 25{,}9$ radian, tức 4,12 vòng. Trên đường 2 nó lăn thêm \qty{0.314}{m} quanh đường tròn, nên $\phi = 52{,}9$ radian, tức 8,43 vòng. Cùng $x$, $y$ và $\psi$; khác $\phi$. Trong phiên bản chuyển động của @fig:cns-two-paths, các thanh trượt đặt bán kính của vòng và số lần đồng xu chạy quanh nó, và vết trên vành chuyển động theo.
 
 Vậy không phương trình $f(x, y, \psi, \phi) = 0$ nào có thể đúng cho đồng xu. Với những vòng có kích thước thích hợp, nó có thể đạt mọi giá trị của $\phi$ tại mọi $(x, y, \psi)$. Không gian cấu hình của nó có đủ bốn chiều, và đồng xu có thể tới mọi điểm của không gian đó. Thế nhưng tại mỗi thời điểm nó chỉ có thể chuyển động theo hai cách: lăn tới hay lùi, và quay tại chỗ. Một liên kết đối với vận tốc mà không thể tích phân thành một phương trình giữa các tọa độ là một **liên kết không holonom**.
 

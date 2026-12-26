@@ -106,9 +106,11 @@ The bead on the hoop, two ways. Left: by Newton's laws, with the weight, the unk
 
 The push of the wire, $F_\mathrm{N} = mg(2 + 3\cos\theta)$, answers the prediction (@fig:cns-hoop-force). At the top, $\theta = \pi$, it is $-mg$: the wire pushes outward, which at the top is up, and holds the bead against its weight. At the bottom, $\theta = 0$, it is $5mg$, up toward the centre. It changes sign where $\cos\theta = -2/3$, which is $48.2^\circ$ from the top, at a height of $2R/3$ above the centre. Many readers guess $90^\circ$, the side of the hoop. At the side the push is $2mg$ inward, since the bead needs a force toward the centre to turn.
 
-::: figure fig:cns-hoop-force {fig=m3-01-hoop-force width=0.75}
+::: figure fig:cns-hoop-force {fig=m3-01-hoop-force interactive=cns-hoop width=0.75}
 The push of the wire on the bead, in units of the weight, against the angle from the lowest point, for a bead let go at rest from the top. It is $-1$ at the top (outward), zero at $48.2^\circ$ from the top, $2$ at the side and $5$ at the bottom.
 :::
+
+In the moving version of @fig:cns-hoop-force, a slider sets the point where the bead starts from rest, and a second slider moves the bead round the hoop. The figure gives the push of the wire and the speed, and its graph shows where the push changes sign.
 
 ::: check chk:cns-coordinates
 1. A bead slides on a wire bent into the curve $y = x^2/(2a)$. Use $x$ as its generalized coordinate, and show that $K = \tfrac12 m(1 + x^2/a^2)\dot x^2$.

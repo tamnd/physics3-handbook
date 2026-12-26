@@ -99,6 +99,48 @@ symbols:
     concept: ""
     volume: R1/01-the-problem
     local: false
+  - latex: '\varphi'
+    macro: ""
+    meaning: angle between an arm and the ether wind
+    concept: "ether-wind"
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: shift of the fringes, in fringes
+    concept: "michelson-morley-experiment"
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: amplitude of the swing of the fringes
+    concept: "michelson-morley-experiment"
+    volume: R1/01-the-problem
+    local: true
+  - latex: '\alpha'
+    macro: ""
+    meaning: angle of aberration
+    concept: "aberration-of-starlight"
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: distance to a star
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'L_\parallel'
+    macro: ""
+    meaning: length of an arm along its motion, contracted
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
+  - latex: '\kappa'
+    macro: ""
+    meaning: dielectric constant of the plastic of a cable
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
   # R1 Special Relativity, chapter 2
   - latex: 'k'
     macro: ""
@@ -160,3 +202,21 @@ symbols:
     concept: ""
     volume: R1/02-the-two-postulates
     local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: tick of a light clock in its own frame
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: tick of a moving light clock, by the clocks of the platform
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: Lorentz factor
+    concept: "lorentz-factor"
+    volume: R1/02-the-two-postulates
+    local: false

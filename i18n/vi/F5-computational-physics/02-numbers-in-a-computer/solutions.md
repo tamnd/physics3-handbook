@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/02-numbers-in-a-computer/solutions.md
-source_hash: "ead755fa"
+source_hash: "6561fa23"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ $1 = 1{,}0 \times 2^{0}$: dấu 0, $e = 1023$, phần phân số 0. $-0{,}75 = -
 :::
 
 ::: answer exr:flt-harmonic
-(a) Giữa $2^{3}$ và $2^{4}$; từ $k = 2^{21} = 2\,097\,152$ trở đi. (b) Tại $k = 2\,097\,152$, ở giá trị 15,403683, cao hơn $\ln k + 0{,}5772 = 15{,}133$ một lượng 0,27. (c) Gần $k = 2^{48} = 2{,}8 \times 10^{14}$, sau khoảng 3,3 ngày.
+(a) Giữa $2^{3}$ và $2^{4}$; với $k > 2^{21} = 2\,097\,152$. (b) Tại $k = 2\,097\,152$, ở giá trị 15,403683, cao hơn $\ln k + 0{,}5772 = 15{,}133$ một lượng 0,27. (c) Gần $k = 2^{48} = 2{,}8 \times 10^{14}$, sau khoảng 3,3 ngày.
 :::
 
 ::: solution exr:flt-harmonic
