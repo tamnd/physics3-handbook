@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nước của một ngày"
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/06-fer-water-lab.md
-source_hash: "1a5e6138"
+source_hash: "da3dbe77"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Dụng cụ của @lab:fer-water-day. (a) Mặt của một đồng hồ nước
 4. Kiểm tra rò rỉ. Khi trong nhà không dùng nước, theo dõi mặt số nhỏ trong 10 phút. Nếu nó quay, hãy tìm chỗ rò, như một bồn cầu chảy liên tục hoặc một vòi nhỏ giọt, hoặc đo tốc độ rò và trừ đi.
 5. Đọc đồng hồ lúc bắt đầu một ngày bình thường, ở mỗi bữa ăn, lúc đi ngủ và sáng hôm sau vào cùng giờ. Mỗi lần, ghi giờ và số đọc.
 6. Mỗi người gạch một vạch trên tờ giấy cho mỗi lần xả.
-7. Đo một lần xả. Đọc mặt số nhỏ trước một lần xả và đọc lại khi két nước đã đầy.
+7. Đo một lần xả. Đọc các chữ số đỏ và mặt số nhỏ trước một lần xả, và đọc lại khi két nước đã đầy. Mặt số nhỏ quay hơn một vòng trong một lần xả, nên các chữ số đỏ cho số lít tròn.
 8. Nếu không có đồng hồ nước, dùng cái ca. Hứng nước ở vòi sen và ở vòi nhà bếp trong \qty{10}{s} mỗi chỗ, cân ca, và tìm mỗi lưu lượng bằng lít mỗi giây. Bấm giờ mỗi lần tắm và mỗi lần dùng vòi. Lấy số lít của một lần xả từ nhãn của bồn cầu, và số lít của máy giặt và máy rửa bát từ sách hướng dẫn của chúng. Cộng các phần lại. Cách này bỏ sót một số việc dùng nhỏ, nên tổng của nó hơi nhỏ.
 
 ::: safety

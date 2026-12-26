@@ -1,7 +1,7 @@
 ---
 title: Áp suất từ các phân tử
 source: content/T1-thermal-physics/02-the-ideal-gas/03-gas-kinetic-pressure.md
-source_hash: "56bd2da6"
+source_hash: "1f9805dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,10 @@ Mô hình chỉ tốt bằng các giả thiết của nó. Giả thiết nào c�
 - *Va chạm đàn hồi với thành.* Thành bình thật gồm những nguyên tử luôn dao động. Phân tử có thể dính vào thành trong chốc lát, rồi rời đi theo hướng khác, với tốc độ khác. Nhưng khi thành và chất khí cùng nhiệt độ, thành nhận vào bao nhiêu phân tử ở mỗi tốc độ thì trả lại bấy nhiêu. Tính trung bình thì va chạm vẫn như đàn hồi.
 - *Nhiều phân tử.* Trong khí loãng, va chạm thưa, và lực đến thành từng xung. Khi đó áp suất là trung bình theo thời gian.
 - *Các định luật Newton.* Mô hình còn ngầm cho rằng phân tử tuân theo cơ học cổ điển. Điều này đúng, vì phân tử đủ nặng và ở xa nhau. Với heli gần độ không tuyệt đối thì không còn đúng nữa, và vật lí lượng tử phải vào cuộc (Q1).
+
+::: simulation sim:gas-gasbox (Một chất khí gồm các đĩa cứng, từng va chạm một) {sim=gasbox}
+Chương trình `sims/T1/gasbox` kiểm tra giả thiết thứ nhất. Nó theo dõi 400 đĩa cứng bay qua lại trong một hộp vuông. Giữa hai va chạm, mỗi đĩa chạy theo một đường thẳng. Vì thế chương trình tính ngay thời điểm của va chạm kế tiếp, nhảy thẳng tới đó rồi cho hai đĩa vận tốc mới. Nó không cần bước thời gian. Trong mặt phẳng, định luật khí lí tưởng có dạng $pA = N k_\mathrm{B} T$. Ở đây $p$ là lực lên mỗi đơn vị chiều dài của thành, còn $A$ là phần diện tích mà tâm các đĩa tới được. Khi các đĩa phủ 0,25 % hộp, lực đẩy lên các thành cho $pA/(N k_\mathrm{B} T) = 1{,}005$, nghĩa là định luật đúng tới nửa phần trăm. Khi chúng phủ 5,1 %, tỉ số này là 1,109, và ở 21 % là 1,579. Đĩa chiếm chỗ nên va vào thành thường xuyên hơn các chất điểm. Bạn chọn số đĩa bằng cờ `-n`, độ dài lần chạy bằng `-time` và các hướng lúc đầu bằng `-seed`. Chương 14 dùng lại chương trình này để xét các tốc độ.
+:::
 
 Ở nơi mô hình đúng, @eq:gas-kinetic-pressure gắn áp suất với chuyển động của phân tử. Định luật khí lí tưởng lại gắn chính áp suất ấy với nhiệt độ. Vậy nhiệt độ hẳn phải nói lên điều gì đó về chuyển động. Mục sau sẽ tìm ra đó là điều gì.
 
