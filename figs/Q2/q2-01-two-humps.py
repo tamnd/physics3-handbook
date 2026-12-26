@@ -31,4 +31,4 @@ def two_humps(c):
     y = -0.95
     for s in (-1, 1):
         c.arrow((g(0, 0)[0], y), (g(s * DX, 0)[0], y), color="ink")
-    c.label((g(DX, 0)[0], y), r"\Delta x", pos="right", color="ink", gap=4)
+    c.label((g(DX, 0)[0], y), r"\langle x \rangle \pm \Delta x", pos="right", color="ink", gap=4)

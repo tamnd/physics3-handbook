@@ -75,7 +75,7 @@ $$ \Delta p = \frac{\hbar}{2s} , \qquad \Delta x\,\Delta p = \frac{\hbar}{2} . $
 This is the smallest product that Heisenberg's relation allows. The momentum density of a Gaussian is a Gaussian too (math3:N8). @fig:wfn-momentum shows two of them. Halve the width in position, and the width in momentum doubles.
 
 ::: figure fig:wfn-momentum {fig=q2-01-momentum width=1}
-Two Gaussian states of an electron. Left: the density in position, for (a) $s = \qty{0.1}{nm}$ and (c) $s = \qty{0.2}{nm}$. Right: the density in momentum of the same states, (b) and (d). The state that is narrow in position is broad in momentum.
+Two Gaussian states of an electron. Left: the density in position, for (a) $s = \qty{0.1}{nm}$ and (c) $s = \qty{0.2}{nm}$. Right: the density in momentum of the same states, (b) and (d). Each double arrow runs one standard deviation to both sides, so its length is $2\Delta x$ or $2\Delta p$. The state that is narrow in position is broad in momentum.
 :::
 
 ::: example ex:wfn-gaussian-energy (What it costs to be small)

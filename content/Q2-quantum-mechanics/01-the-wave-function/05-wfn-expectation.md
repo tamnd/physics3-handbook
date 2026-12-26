@@ -60,7 +60,7 @@ So $\langle x \rangle$ is not a mean over time for one particle. It is a mean ov
 Go back to the electron directly behind the two slits. @fig:wfn-two-humps shows its density: two boxes of the width $a = \qty{62}{nm}$, with the centres $\qty{272}{nm}$ apart. Take $x = 0$ halfway between them. The two boxes balance at this place, so $\langle x \rangle = 0$. There is a wall at $x = 0$. Measure ten thousand electrons, and not one is found there. That is the answer to the last prediction.
 
 ::: figure fig:wfn-two-humps {fig=q2-01-two-humps width=0.8}
-The density directly behind two slits, with its mean (dashed line) and the range $\langle x \rangle \pm \Delta x$ (arrows). The mean lies in the wall between the slits, where no electron is ever found.
+The density directly behind two slits, with its mean (dashed line) and the range $\langle x \rangle \pm \Delta x$ (double arrow, $2\Delta x$ long). The mean lies in the wall between the slits, where no electron is ever found.
 :::
 
 This is no paradox. The mean of a die is 3.5, and no throw shows 3.5. The name "expectation value" is old and does not help: it need not be a value that you expect in any single measurement.

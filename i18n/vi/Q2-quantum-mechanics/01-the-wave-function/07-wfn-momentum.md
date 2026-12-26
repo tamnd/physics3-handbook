@@ -1,7 +1,7 @@
 ---
 title: Động lượng từ hàm sóng
 source: content/Q2-quantum-mechanics/01-the-wave-function/07-wfn-momentum.md
-source_hash: "0ee82a7f"
+source_hash: "c3402342"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ $$ \Delta p = \frac{\hbar}{2s} , \qquad \Delta x\,\Delta p = \frac{\hbar}{2} . $
 Đây là tích nhỏ nhất mà hệ thức Heisenberg cho phép. Mật độ động lượng của một hàm Gauss cũng là một hàm Gauss (math3:N8). @fig:wfn-momentum vẽ hai trường hợp. Giảm bề rộng theo vị trí xuống một nửa thì bề rộng theo động lượng tăng gấp đôi.
 
 ::: figure fig:wfn-momentum {fig=q2-01-momentum width=1}
-Hai trạng thái Gauss của một electron. Bên trái: mật độ theo vị trí, với (a) $s = \qty{0.1}{nm}$ và (c) $s = \qty{0.2}{nm}$. Bên phải: mật độ theo động lượng của chính hai trạng thái ấy, (b) và (d). Trạng thái hẹp theo vị trí thì rộng theo động lượng.
+Hai trạng thái Gauss của một electron. Bên trái: mật độ theo vị trí, với (a) $s = \qty{0.1}{nm}$ và (c) $s = \qty{0.2}{nm}$. Bên phải: mật độ theo động lượng của chính hai trạng thái ấy, (b) và (d). Mỗi mũi tên hai đầu kéo ra một độ lệch chuẩn về mỗi phía, nên nó dài $2\Delta x$ hoặc $2\Delta p$. Trạng thái hẹp theo vị trí thì rộng theo động lượng.
 :::
 
 ::: example ex:wfn-gaussian-energy (Cái giá của sự nhỏ bé)

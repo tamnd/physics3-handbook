@@ -33,4 +33,4 @@ def momentum(*panels):
             y = bell(w, w)
             c.arrow(g(0, y), g(w, y), color="ink")
             c.arrow(g(0, y), g(-w, y), color="ink")
-            c.label(g(w, y), r"\Delta " + names[0], pos="right", color="ink", gap=5)
+            c.label(g(w, y), r"2\Delta " + names[0], pos="right", color="ink", gap=5)

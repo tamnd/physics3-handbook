@@ -1,7 +1,7 @@
 ---
 title: Trung bình của nhiều lần đo
 source: content/Q2-quantum-mechanics/01-the-wave-function/05-wfn-expectation.md
-source_hash: "74fc24a6"
+source_hash: "508fb7fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Vậy $\langle x \rangle$ không phải là trung bình theo thời gian của m
 Trở lại với electron ngay phía sau hai khe. @fig:wfn-two-humps cho thấy mật độ của nó: hai hộp rộng $a = \qty{62}{nm}$, có tâm cách nhau $\qty{272}{nm}$. Lấy $x = 0$ ở chính giữa chúng. Hai hộp thăng bằng tại điểm này, nên $\langle x \rangle = 0$. Nhưng tại $x = 0$ là vách. Đo mười nghìn electron, và không electron nào được tìm thấy ở đó. Đó là câu trả lời cho dự đoán cuối cùng.
 
 ::: figure fig:wfn-two-humps {fig=q2-01-two-humps width=0.8}
-Mật độ ngay phía sau hai khe, với trung bình của nó (đường đứt nét) và khoảng $\langle x \rangle \pm \Delta x$ (mũi tên). Trung bình nằm trong phần vách giữa hai khe, nơi không bao giờ tìm thấy electron nào.
+Mật độ ngay phía sau hai khe, với trung bình của nó (đường đứt nét) và khoảng $\langle x \rangle \pm \Delta x$ (mũi tên hai đầu, dài $2\Delta x$). Trung bình nằm trong phần vách giữa hai khe, nơi không bao giờ tìm thấy electron nào.
 :::
 
 Đây không phải là nghịch lí. Trung bình của một con xúc xắc là 3,5, mà không lần gieo nào ra 3,5. Cái tên "giá trị kì vọng" có từ lâu và dễ gây hiểu lầm: nó không nhất thiết là giá trị mà bạn kì vọng gặp trong một lần đo nào.
