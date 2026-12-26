@@ -35,8 +35,8 @@ say:
     en: "All {n} planets with a measured mass. Each method fills its own part of the plane, and the planets of the Solar System lie where few others are found."
     vi: "Tất cả {n} hành tinh có khối lượng đo được. Mỗi phương pháp phủ một phần riêng của mặt phẳng, và các hành tinh của Hệ Mặt Trời nằm ở nơi có ít hành tinh khác."
   transit:
-    en: "{n} planets found by their transits, with masses from the wobble. Half have periods of less than {p} days: a close planet has a larger chance to transit, and transits more often."
-    vi: "{n} hành tinh được tìm thấy nhờ lần đi qua, với khối lượng từ sự lắc lư. Một nửa có chu kì ngắn hơn {p} ngày: hành tinh ở gần có xác suất đi qua lớn hơn, và đi qua thường xuyên hơn."
+    en: "{n} planets found by their transits, with masses mostly from the wobble. Half have periods of less than {p} days: a close planet has a larger chance to transit, and transits more often."
+    vi: "{n} hành tinh được tìm thấy nhờ lần đi qua, với khối lượng phần lớn từ sự lắc lư. Một nửa có chu kì ngắn hơn {p} ngày: hành tinh ở gần có xác suất đi qua lớn hơn, và đi qua thường xuyên hơn."
   wobble:
     en: "{n} planets found by the wobble, with their minimum masses. They reach periods of years, but the light ones have short periods, since the swing grows with the mass and falls with the period."
     vi: "{n} hành tinh được tìm thấy nhờ sự lắc lư, với khối lượng tối thiểu của chúng. Chúng có chu kì tới nhiều năm, nhưng các hành tinh nhẹ có chu kì ngắn, vì biên độ lắc lư tăng theo khối lượng và giảm theo chu kì."

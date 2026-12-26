@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một lần đi qua trên bàn và trong dữ liệu TESS"
 source: content/A1-astronomy/13-exoplanets/06-exo-transit-lab.md
-source_hash: 5efd8139
+source_hash: b6dc7105
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -23,9 +23,9 @@ Lần đi qua trên bàn. Một quả bóng treo trên sợi chỉ đung đưa d
 ::: lab lab:exo-desk-transit (Một lần đi qua trên bàn của bạn) {kind=home kit=phone}
 *Mục tiêu.* Tạo một lần đi qua bằng một ngọn đèn và một quả bóng, đo độ sâu của nó bằng cảm biến ánh sáng của điện thoại, và so sánh với tỉ số các diện tích, @eq:exo-lab-desk.
 
-*Dụng cụ.* Một đèn bàn có bóng LED mờ, tròn và rộng ít nhất $\qty{6}{cm}$. Ba quả bóng cỡ 3 đến $\qty{6}{cm}$, chẳng hạn một quả bóng bàn, một quả bóng golf và một quả bóng cao su nhỏ. Chỉ, băng dính, một cây thước hoặc thước dây, và một điện thoại có ứng dụng phyphox.
+*Dụng cụ.* Một đèn bàn có bóng LED mờ, tròn và rộng khoảng $\qty{9.5}{cm}$ (loại bóng cầu to). Ba quả bóng cỡ 3 đến $\qty{6}{cm}$, chẳng hạn một quả bóng bàn, một quả bóng golf và một quả bóng cao su nhỏ. Với bóng đèn nhỏ hơn, chỉ dùng những quả bóng hẹp hơn hai phần ba bóng đèn, nếu không quả bóng có thể che hết bóng đèn. Chỉ, băng dính, một cây thước hoặc thước dây, và một điện thoại có ứng dụng phyphox.
 
-*Chuẩn bị.* Làm việc trong một căn phòng có thể làm tối. Kẹp hoặc chặn ngọn đèn sao cho bóng đèn hướng thẳng xuống, cách mặt bàn khoảng $\qty{60}{cm}$. Tìm cảm biến ánh sáng của điện thoại. Mở công cụ "Light" của phyphox, rồi lấy ngón tay che từng phần điện thoại cho đến khi số đọc giảm. Đặt điện thoại nằm phẳng với cảm biến ở ngay dưới giữa bóng đèn. Dán một sợi chỉ vào cần đèn sao cho một quả bóng treo cách bóng đèn khoảng $\qty{10}{cm}$ về phía dưới.
+*Chuẩn bị.* Làm việc trong một căn phòng có thể làm tối. Kẹp hoặc chặn ngọn đèn sao cho bóng đèn hướng thẳng xuống, cách mặt bàn khoảng $\qty{60}{cm}$. Tìm cảm biến ánh sáng của điện thoại. Mở công cụ "Light" của phyphox, rồi lấy ngón tay che từng phần điện thoại cho đến khi số đọc giảm. Đặt điện thoại nằm phẳng với cảm biến ở ngay dưới giữa bóng đèn. Dán một quả bóng vào giữa một sợi chỉ dài. Dán hai đầu sợi chỉ vào đèn ở phía trên bóng đèn, mỗi đầu ở một bên. Khi đó quả bóng treo ở đáy chữ V, tâm của nó thấp hơn tâm bóng đèn khoảng $\qty{10}{cm}$, và nó chỉ đung đưa dọc theo một đường.
 
 *Các phép đo.*
 

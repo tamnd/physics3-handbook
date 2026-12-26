@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/13-exoplanets/exercises.md
-source_hash: 5b53db9e
+source_hash: f86eef93
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -77,13 +77,13 @@ Dùng tệp của Kho lưu trữ Ngoại hành tinh của NASA trong `data/A1/ex
 :::
 
 ::: exercise exr:exo-hot-jupiters (Vì sao Sao Mộc nóng đến trước) {level=1 kind=computation}
-So sánh một hành tinh có khối lượng bằng Sao Mộc ở cách một ngôi sao giống Mặt Trời $\qty{0.05}{au}$ với chính Sao Mộc. (a) Tìm chu kì của mỗi hành tinh. (b) Tìm tỉ số các bán biên độ của chúng theo @eq:exo-k. (c) Tìm tỉ số xác suất đi qua của chúng. (d) Vì sao những hành tinh đầu tiên tìm thấy quanh các ngôi sao giống Mặt Trời lại là Sao Mộc nóng, dù chúng hiếm?
+So sánh một hành tinh có khối lượng bằng Sao Mộc ở cách một ngôi sao giống Mặt Trời $\qty{0.05}{au}$ với chính Sao Mộc. (a) Tìm chu kì của mỗi hành tinh. (b) Tìm tỉ số các bán biên độ của chúng theo @eq:exo-k. (c) Tìm tỉ số xác suất đi qua của chúng. (d) Vì sao Sao Mộc nóng nằm trong số những hành tinh đầu tiên tìm thấy quanh các ngôi sao giống Mặt Trời, dù chúng hiếm?
 :::
 
 ## Có thể có sự sống không?
 
 ::: exercise exr:exo-teq-giants (Những hành tinh khổng lồ nóng) {level=1 kind=computation}
-(a) 51 Pegasi có độ trưng $1.37\,L_\odot$, và hành tinh của nó có quỹ đạo ở $\qty{0.052}{au}$. Tìm nhiệt độ cân bằng của hành tinh với $A = 0.10$. (b) HD 209458 có $T_\star = \qty{6091}{K}$, và hành tinh của nó có $a/R_\star = 8.76$. Tìm nhiệt độ cân bằng của HD 209458 b với $A = 0$, theo dạng thứ hai của @eq:exo-teq.
+(a) 51 Pegasi có độ trưng $1.37\,L_\odot$, và hành tinh của nó có quỹ đạo ở $\qty{0.053}{au}$. Tìm nhiệt độ cân bằng của hành tinh với $A = 0.10$. (b) HD 209458 có $T_\star = \qty{6091}{K}$, và hành tinh của nó có $a/R_\star = 8.76$. Tìm nhiệt độ cân bằng của HD 209458 b với $A = 0$, theo dạng thứ hai của @eq:exo-teq.
 :::
 
 ::: exercise exr:exo-zones (Ba vùng) {level=1 kind=computation}

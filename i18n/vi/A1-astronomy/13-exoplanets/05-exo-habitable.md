@@ -1,7 +1,7 @@
 ---
 title: Có thể có sự sống không?
 source: content/A1-astronomy/13-exoplanets/05-exo-habitable.md
-source_hash: 0a99cfa7
+source_hash: d303c754
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một sao lùn đỏ có độ trưng $0.020\,L_\odot$. Tìm các biên của v�
 
 Theo @eq:exo-hz, với $\sqrt{0.020} = 0.141$,
 $$ d_\mathrm{in} = \qty{0.99}{au} \times 0.141 = \qty{0.140}{au} , \qquad d_\mathrm{out} = \qty{1.70}{au} \times 0.141 = \qty{0.240}{au} . $$
-Cả vùng nằm bên trong quỹ đạo của Sao Thủy. Một hành tinh ở đó quay quanh ngôi sao của nó trong vài tuần.
+Cả vùng nằm bên trong quỹ đạo của Sao Thủy. Một ngôi sao như thế có khối lượng khoảng một phần ba Mặt Trời, nên một hành tinh ở đó quay quanh nó trong một đến hai tháng rưỡi.
 :::
 
 ## TRAPPIST-1

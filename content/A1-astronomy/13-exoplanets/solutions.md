@@ -37,7 +37,7 @@ title: Solutions
 1. One telescope can watch tens of thousands of stars at once for transits. Radial velocities must be measured one star at a time.
 2. $K$ goes as $P^{-1/3}$, so the ratio is $(11.86 \times 365.25/4)^{1/3} = 1083^{1/3} = 10.3$.
 3. Below the valley lie super-Earths of rock and iron. Above it lie mini-Neptunes, with a core wrapped in hydrogen and helium.
-4. A hot Jupiter gives a large swing, a high chance of a transit, a large dip and many transits in a short time. Every method finds it first, so the archive holds more of them than the stars do.
+4. A hot Jupiter gives a large swing, a high chance of a transit, a large dip and many transits in a short time. The wobble and the transits both find it easily, so its share of the archive is larger than its share of the planets that exist.
 :::
 
 ::: answer chk:exo-habitable
@@ -126,7 +126,7 @@ title: Solutions
 :::
 
 ::: solution exr:exo-archive
-(a) Of the 4803 planets found by transits, 2745 have $P < \qty{10}{d}$, about 57 percent. Of the 1207 found by radial velocities, only 16 percent do. (b) At 4 days, $a = (4/365.25)^{2/3} = \qty{0.0493}{au}$ and $p = \qty{6.957e8}{m}/\qty{7.38e9}{m} = 0.094$. At 400 days, $a = \qty{1.063}{au}$ and $p = 0.0044$, 21 times smaller. (c) Two transits are sure to fall within 27 days only if $P \le \qty{13.5}{d}$. (d) A survey finds short periods far more easily: they transit more often, and many of their transits fit into one stretch of watching. Most planets in the archive came from such short stretches, so short periods fill it.
+(a) Of the 4803 planets found by transits, 2745 have $P < \qty{10}{d}$, about 57 percent. Of the 1207 found by radial velocities, only 16 percent do. (b) At 4 days, $a = (4/365.25)^{2/3} = \qty{0.0493}{au}$ and $p = \qty{6.957e8}{m}/\qty{7.38e9}{m} = 0.094$. At 400 days, $a = \qty{1.063}{au}$ and $p = 0.0044$, 21 times smaller. (c) Two transits are sure to fall within 27 days only if $P \le \qty{13.5}{d}$. (d) A survey finds short periods far more easily: they transit more often, and many of their transits fit into one stretch of watching. TESS watches most stars for only 27 days. Even in the four years of Kepler, a planet at 400 days transits only three or four times, and a planet at 4 days more than 300 times.
 :::
 
 ::: answer exr:exo-hot-jupiters
@@ -138,11 +138,11 @@ title: Solutions
 :::
 
 ::: answer exr:exo-teq-giants
-(a) About $\qty{1290}{K}$. (b) $\qty{1455}{K}$.
+(a) About $\qty{1270}{K}$. (b) $\qty{1455}{K}$.
 :::
 
 ::: solution exr:exo-teq-giants
-(a) By @eq:exo-teq, $T_\mathrm{eq} = (0.90 \times 1.37 \times \qty{3.828e26}{W}/(16\pi \times \qty{5.670e-8}{W/(m^2 K^4)} \times (\qty{7.78e9}{m})^2))^{1/4} = \qty{1290}{K}$. (b) $T_\mathrm{eq} = \qty{6091}{K}/\sqrt{2 \times 8.76} = \qty{6091}{K}/4.186 = \qty{1455}{K}$.
+(a) By @eq:exo-teq, $T_\mathrm{eq} = (0.90 \times 1.37 \times \qty{3.828e26}{W}/(16\pi \times \qty{5.670e-8}{W/(m^2 K^4)} \times (\qty{7.93e9}{m})^2))^{1/4} = \qty{1270}{K}$. (b) $T_\mathrm{eq} = \qty{6091}{K}/\sqrt{2 \times 8.76} = \qty{6091}{K}/4.186 = \qty{1455}{K}$.
 :::
 
 ::: answer exr:exo-zones

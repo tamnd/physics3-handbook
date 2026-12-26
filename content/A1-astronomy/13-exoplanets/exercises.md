@@ -73,13 +73,13 @@ Use the file of the NASA Exoplanet Archive in `data/A1/exoplanet-archive/`. (a) 
 :::
 
 ::: exercise exr:exo-hot-jupiters (Why hot Jupiters came first) {level=1 kind=computation}
-Compare a planet of the mass of Jupiter at $\qty{0.05}{au}$ from a star like the Sun with Jupiter itself. (a) Find the period of each. (b) Find the ratio of their semi-amplitudes by @eq:exo-k. (c) Find the ratio of their chances of a transit. (d) Why were the first planets found around stars like the Sun hot Jupiters, although they are rare?
+Compare a planet of the mass of Jupiter at $\qty{0.05}{au}$ from a star like the Sun with Jupiter itself. (a) Find the period of each. (b) Find the ratio of their semi-amplitudes by @eq:exo-k. (c) Find the ratio of their chances of a transit. (d) Why were hot Jupiters among the first planets found around stars like the Sun, although they are rare?
 :::
 
 ## Could there be life?
 
 ::: exercise exr:exo-teq-giants (Hot giants) {level=1 kind=computation}
-(a) 51 Pegasi has the luminosity $1.37\,L_\odot$, and its planet orbits at $\qty{0.052}{au}$. Find the equilibrium temperature of the planet for $A = 0.10$. (b) HD 209458 has $T_\star = \qty{6091}{K}$, and its planet has $a/R_\star = 8.76$. Find the equilibrium temperature of HD 209458 b for $A = 0$, by the second form of @eq:exo-teq.
+(a) 51 Pegasi has the luminosity $1.37\,L_\odot$, and its planet orbits at $\qty{0.053}{au}$. Find the equilibrium temperature of the planet for $A = 0.10$. (b) HD 209458 has $T_\star = \qty{6091}{K}$, and its planet has $a/R_\star = 8.76$. Find the equilibrium temperature of HD 209458 b for $A = 0$, by the second form of @eq:exo-teq.
 :::
 
 ::: exercise exr:exo-zones (Three zones) {level=1 kind=computation}

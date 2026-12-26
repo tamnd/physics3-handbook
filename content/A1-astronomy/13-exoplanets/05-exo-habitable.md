@@ -38,7 +38,7 @@ A red dwarf has the luminosity $0.020\,L_\odot$. Find the edges of its habitable
 
 By @eq:exo-hz, with $\sqrt{0.020} = 0.141$,
 $$ d_\mathrm{in} = \qty{0.99}{au} \times 0.141 = \qty{0.140}{au} , \qquad d_\mathrm{out} = \qty{1.70}{au} \times 0.141 = \qty{0.240}{au} . $$
-The whole zone lies inside the orbit of Mercury. A planet there circles its star in a few weeks.
+The whole zone lies inside the orbit of Mercury. A star like this has about a third of the mass of the Sun, so a planet there circles it in one to two and a half months.
 :::
 
 ## TRAPPIST-1

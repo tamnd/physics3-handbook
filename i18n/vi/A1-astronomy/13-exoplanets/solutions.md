@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/13-exoplanets/solutions.md
-source_hash: 9185665e
+source_hash: 569aaaa7
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 1. Một kính thiên văn có thể theo dõi cùng lúc hàng chục nghìn ngôi sao để tìm lần đi qua. Vận tốc xuyên tâm phải đo từng ngôi sao một.
 2. $K$ tỉ lệ với $P^{-1/3}$, nên tỉ số là $(11.86 \times 365.25/4)^{1/3} = 1083^{1/3} = 10.3$.
 3. Dưới thung lũng là các siêu Trái Đất bằng đá và sắt. Trên thung lũng là các tiểu Hải Vương, có một lõi bọc trong hiđrô và heli.
-4. Một Sao Mộc nóng cho dao động lớn, xác suất đi qua cao, lần sụt lớn và nhiều lần đi qua trong thời gian ngắn. Mọi phương pháp đều tìm ra nó trước, nên kho lưu trữ chứa nhiều Sao Mộc nóng hơn tỉ lệ của chúng trong các ngôi sao.
+4. Một Sao Mộc nóng cho dao động lớn, xác suất đi qua cao, lần sụt lớn và nhiều lần đi qua trong thời gian ngắn. Cả sự lắc lư lẫn lần đi qua đều dễ dàng tìm ra nó, nên tỉ phần của nó trong kho lưu trữ lớn hơn tỉ phần của nó trong các hành tinh thật sự tồn tại.
 :::
 
 ::: answer chk:exo-habitable
@@ -130,7 +130,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:exo-archive
-(a) Trong 4803 hành tinh tìm ra nhờ lần đi qua, 2745 hành tinh có $P < \qty{10}{d}$, khoảng 57 phần trăm. Trong 1207 hành tinh tìm ra nhờ vận tốc xuyên tâm, chỉ 16 phần trăm như vậy. (b) Với 4 ngày, $a = (4/365.25)^{2/3} = \qty{0.0493}{au}$ và $p = \qty{6.957e8}{m}/\qty{7.38e9}{m} = 0.094$. Với 400 ngày, $a = \qty{1.063}{au}$ và $p = 0.0044$, nhỏ hơn 21 lần. (c) Hai lần đi qua chắc chắn rơi vào 27 ngày chỉ khi $P \le \qty{13.5}{d}$. (d) Một đợt khảo sát tìm ra chu kì ngắn dễ hơn nhiều: chúng đi qua thường xuyên hơn, và nhiều lần đi qua của chúng nằm gọn trong một đợt theo dõi. Phần lớn hành tinh trong kho lưu trữ đến từ những đợt ngắn như thế, nên chu kì ngắn chiếm đầy kho.
+(a) Trong 4803 hành tinh tìm ra nhờ lần đi qua, 2745 hành tinh có $P < \qty{10}{d}$, khoảng 57 phần trăm. Trong 1207 hành tinh tìm ra nhờ vận tốc xuyên tâm, chỉ 16 phần trăm như vậy. (b) Với 4 ngày, $a = (4/365.25)^{2/3} = \qty{0.0493}{au}$ và $p = \qty{6.957e8}{m}/\qty{7.38e9}{m} = 0.094$. Với 400 ngày, $a = \qty{1.063}{au}$ và $p = 0.0044$, nhỏ hơn 21 lần. (c) Hai lần đi qua chắc chắn rơi vào 27 ngày chỉ khi $P \le \qty{13.5}{d}$. (d) Một đợt khảo sát tìm ra chu kì ngắn dễ hơn nhiều: chúng đi qua thường xuyên hơn, và nhiều lần đi qua của chúng nằm gọn trong một đợt theo dõi. TESS theo dõi phần lớn các ngôi sao chỉ trong 27 ngày. Ngay cả trong bốn năm của Kepler, một hành tinh có chu kì 400 ngày chỉ đi qua ba hay bốn lần, còn một hành tinh có chu kì 4 ngày đi qua hơn 300 lần.
 :::
 
 ::: answer exr:exo-hot-jupiters
@@ -142,11 +142,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:exo-teq-giants
-(a) Khoảng $\qty{1290}{K}$. (b) $\qty{1455}{K}$.
+(a) Khoảng $\qty{1270}{K}$. (b) $\qty{1455}{K}$.
 :::
 
 ::: solution exr:exo-teq-giants
-(a) Theo @eq:exo-teq, $T_\mathrm{eq} = (0.90 \times 1.37 \times \qty{3.828e26}{W}/(16\pi \times \qty{5.670e-8}{W/(m^2 K^4)} \times (\qty{7.78e9}{m})^2))^{1/4} = \qty{1290}{K}$. (b) $T_\mathrm{eq} = \qty{6091}{K}/\sqrt{2 \times 8.76} = \qty{6091}{K}/4.186 = \qty{1455}{K}$.
+(a) Theo @eq:exo-teq, $T_\mathrm{eq} = (0.90 \times 1.37 \times \qty{3.828e26}{W}/(16\pi \times \qty{5.670e-8}{W/(m^2 K^4)} \times (\qty{7.93e9}{m})^2))^{1/4} = \qty{1270}{K}$. (b) $T_\mathrm{eq} = \qty{6091}{K}/\sqrt{2 \times 8.76} = \qty{6091}{K}/4.186 = \qty{1455}{K}$.
 :::
 
 ::: answer exr:exo-zones

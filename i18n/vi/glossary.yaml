@@ -138,6 +138,36 @@ entries:
     home: S15
     source: university textbooks
     note: the sum of the works of all the forces on a body, equal to the work of the net force
+  - en: watt
+    vi: oát
+    home: S15
+    source: GDPT 2018
+    note: the unit of power, W; 1 W = 1 J/s
+  - en: kilowatt hour
+    vi: kilôoát giờ
+    home: S15
+    source: GDPT 2018
+    note: the unit of energy on an electricity bill, kW h; 1 kW h = 3.6 MJ; in speech số điện
+  - en: horsepower
+    vi: mã lực
+    home: S15
+    source: university textbooks
+    note: an old unit of power, about 746 W; car makers in Viet Nam also write HP
+  - en: impulse-momentum theorem
+    vi: định lí biến thiên động lượng
+    home: S15
+    source: university textbooks
+    note: J = Δp, the impulse of the net force equals the change of momentum; also called định lí xung lượng
+  - en: crumple zone
+    vi: vùng biến dạng
+    home: S15
+    source: car makers in Viet Nam
+    note: the front or back of a car built to fold in a crash; also vùng hấp thụ xung lực
+  - en: force-time graph
+    vi: đồ thị lực theo thời gian
+    home: S15
+    source: GDPT 2018
+    note: the area under it is the impulse
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -2334,7 +2364,7 @@ entries:
     source: university textbooks
   - en: Lorentz factor
     vi: hệ số Lorentz
-    home: Q1
+    home: R1
     source: university textbooks
   - en: relativistic momentum
     vi: động lượng tương đối tính
@@ -3278,7 +3308,7 @@ entries:
     home: A1
     source: university textbooks
   - en: speckle
-    vi: đốm sáng
+    vi: đốm sáng lấm tấm
     home: A1
     source: university textbooks
   - en: adaptive optics
@@ -3577,6 +3607,15 @@ entries:
     vi: gió ête
     home: R1
     source: university textbooks
+  - en: Michelson-Morley experiment
+    vi: thí nghiệm Michelson-Morley
+    home: R1
+    source: university textbooks
+  - en: aberration of starlight
+    vi: quang sai của ánh sao
+    home: R1
+    source: university textbooks
+    note: the yearly ellipse that each star traces because the Earth moves; A1 says aberration of light, quang sai
   - en: interference fringe
     vi: vân giao thoa
     home: R1
@@ -5925,6 +5964,66 @@ entries:
     vi: "nguyên lí d'Alembert"
     home: M3
     source: university textbooks
+  - en: applied force
+    vi: lực hoạt động
+    home: M3
+    source: university textbooks
+    note: a force given in advance, as the weight or the pull of a spring, as against a force of constraint
+  - en: force of constraint
+    vi: phản lực liên kết
+    home: M3
+    source: university textbooks
+    note: whatever force keeps a constraint, as the push of a wire on a bead
+  - en: Lagrangian
+    vi: hàm Lagrange
+    home: M3
+    source: university textbooks
+    note: the function K - U of the generalized coordinates and velocities
+  - en: "Lagrange's equations"
+    vi: phương trình Lagrange
+    home: M3
+    source: university textbooks
+  - en: Lagrange multiplier
+    vi: nhân tử Lagrange
+    home: M3
+    source: university textbooks
+    note: the factor of the gradient of a constraint that gives the force of constraint
+  - en: dissipation function
+    vi: hàm tiêu tán
+    home: M3
+    source: university textbooks
+    note: Rayleigh's function of the velocities whose derivatives give the drag forces
+  - en: virtual work
+    vi: công ảo
+    home: M3
+    source: university textbooks
+  - en: ideal constraint
+    vi: liên kết lí tưởng
+    home: M3
+    source: university textbooks
+    note: a constraint whose forces do no work in any virtual displacement
+  - en: generalized force
+    vi: lực suy rộng
+    home: M3
+    source: university textbooks
+  - en: pulley block
+    vi: palăng
+    home: M3
+    source: university textbooks
+    note: two sets of pulleys joined by one cord, so that n strands hold the load
+  - en: luggage scale
+    vi: cân hành lí
+    home: M3
+    source: common use
+    note: a small hand-held scale that weighs a bag hung from its hook
+  - en: scissor lift
+    vi: bàn nâng cắt kéo
+    home: M3
+    source: university textbooks
+  - en: toggle press
+    vi: máy ép khuỷu
+    home: M3
+    source: university textbooks
   - en: Lagrange multiplier
     vi: nhân tử Lagrange
     home: M3
@@ -5966,3 +6065,87 @@ entries:
     home: F5
     source: translation of the English term
     note: a check that the error of a model falls at the rate of the order of its method when the step is halved
+  # Q2, chapter 1
+  - en: relative phase
+    vi: pha tương đối
+    home: Q2
+    source: university textbooks
+    note: the phase between two amplitudes, the angle between their arrows
+  - en: reduced units
+    vi: đơn vị rút gọn
+    home: F5
+    source: university textbooks
+    note: units built from the scales of a model, as sigma, epsilon and tau for argon; rút gọn as in khối lượng rút gọn
+  # E2, chapter 1
+  - en: ideal voltage source
+    vi: nguồn áp lí tưởng
+    home: E2
+    source: university textbooks
+    note: a source that keeps its voltage whatever current it gives; nguồn áp is short for nguồn điện áp, as in the textbooks of circuit theory
+  - en: ideal current source
+    vi: nguồn dòng lí tưởng
+    home: E2
+    source: university textbooks
+    note: a source that keeps its current whatever voltage the load needs
+  - en: load line
+    vi: đường tải
+    home: E2
+    source: university textbooks
+  - en: operating point
+    vi: điểm làm việc
+    home: E2
+    source: university textbooks
+    note: the current and the voltage at which a source and a load agree; điểm làm việc tĩnh for a transistor at rest
+  - en: reference node
+    vi: nút gốc
+    home: E2
+    source: university textbooks
+    note: the node whose potential is taken as zero; nút đất is also in use
+  - en: node voltage
+    vi: điện thế nút
+    home: E2
+    source: university textbooks
+    note: the potential of a node above the reference node
+  - en: conductance
+    vi: điện dẫn
+    home: E2
+    source: TCVN
+    note: G = 1/R, in siemens
+  - en: siemens
+    vi: simen
+    home: E2
+    source: TCVN
+    note: the unit of conductance, S
+  - en: node-voltage method
+    vi: phương pháp điện thế nút
+    home: E2
+    source: university textbooks
+  - en: conductance matrix
+    vi: ma trận điện dẫn
+    home: E2
+    source: university textbooks
+  - en: linear circuit
+    vi: mạch tuyến tính
+    home: E2
+    source: university textbooks
+  - en: Wheatstone bridge
+    vi: cầu Wheatstone
+    home: E2
+    source: university textbooks
+  - en: Thévenin's theorem
+    vi: định lí Thévenin
+    home: E2
+    source: university textbooks
+  - en: Thévenin equivalent
+    vi: mạch tương đương Thévenin
+    home: E2
+    source: university textbooks
+  - en: open-circuit voltage
+    vi: điện áp hở mạch
+    home: E2
+    source: university textbooks
+  - en: short-circuit current
+    vi: dòng đoản mạch
+    home: E2
+    source: university textbooks
+    note: dòng ngắn mạch is also in use

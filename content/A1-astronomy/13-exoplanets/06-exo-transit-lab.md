@@ -19,9 +19,9 @@ The desk transit. A ball on a thread swings under a frosted LED bulb, and a phon
 ::: lab lab:exo-desk-transit (A transit on your desk) {kind=home kit=phone}
 *Goal.* Make a transit with a lamp and a ball, measure its depth with the light sensor of a phone, and compare it with the ratio of the areas, @eq:exo-lab-desk.
 
-*Kit.* A desk lamp with a frosted LED bulb, round and at least $\qty{6}{cm}$ across. Three balls of 3 to $\qty{6}{cm}$, such as a table tennis ball, a golf ball and a small rubber ball. Thread, tape, a ruler or a tape measure, and a phone with the app phyphox.
+*Kit.* A desk lamp with a frosted LED bulb, round and about $\qty{9.5}{cm}$ across (a globe bulb). Three balls of 3 to $\qty{6}{cm}$, such as a table tennis ball, a golf ball and a small rubber ball. With a smaller bulb, use only balls less than two thirds as wide as the bulb, or a ball may hide all of it. Thread, tape, a ruler or a tape measure, and a phone with the app phyphox.
 
-*Set-up.* Work in a room you can darken. Clamp or weigh down the lamp so that its bulb points straight down, about $\qty{60}{cm}$ above the desk. Find the light sensor of the phone. Open the "Light" tool of phyphox, and cover parts of the phone with a finger until the reading drops. Lay the phone flat with the sensor right under the middle of the bulb. Tape a thread to the arm of the lamp so that a ball hangs about $\qty{10}{cm}$ below the bulb.
+*Set-up.* Work in a room you can darken. Clamp or weigh down the lamp so that its bulb points straight down, about $\qty{60}{cm}$ above the desk. Find the light sensor of the phone. Open the "Light" tool of phyphox, and cover parts of the phone with a finger until the reading drops. Lay the phone flat with the sensor right under the middle of the bulb. Tape a ball to the middle of a long thread. Tape the two ends of the thread to the lamp above the bulb, one on each side of it. The ball then hangs from a V, with its middle about $\qty{10}{cm}$ below the middle of the bulb, and it swings along one line only.
 
 *Measurements.*
 

@@ -1,0 +1,20 @@
+# Gerlach and Stern, Z. Phys. 9, 349 (1922), and the oven temperature of Ann. Phys. 379, 673 (1924): the apparatus and the traces on the glass plate, written by data/Q1/gerlach-stern1922/fetch.py
+quantity,value,unit,source
+oven hole area,1,mm2,gerlach1922
+oven hole to first aperture,2.5,cm,gerlach1922
+first aperture area,0.003,mm2,gerlach1922
+first aperture to slit,3.3,cm,gerlach1922
+slit length,0.8,mm,gerlach1922
+slit width smallest,0.03,mm,gerlach1922
+slit width largest,0.04,mm,gerlach1922
+knife edge length,3.5,cm,gerlach1922
+pressure,1e-5,mmHg,gerlach1922
+exposure without field,4.5,h,gerlach1922
+trace without field length,1.1,mm,gerlach1922
+trace without field width smallest,0.06,mm,gerlach1922
+trace without field width largest,0.10,mm,gerlach1922
+exposure with field,8,h,gerlach1922
+trace with field length,1.1,mm,gerlach1922
+trace with field width a,0.11,mm,gerlach1922
+trace with field width b,0.20,mm,gerlach1922
+oven temperature,1323,K,gerlach1924 via mostafaeipour2024

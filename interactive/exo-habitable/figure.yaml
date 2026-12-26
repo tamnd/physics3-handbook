@@ -15,13 +15,13 @@ readout:
   - key: inner
     label:
       en: "Inner edge"
-      vi: "Bờ trong"
+      vi: "Biên trong"
     unit: "au"
     digits: 3
   - key: outer
     label:
       en: "Outer edge"
-      vi: "Bờ ngoài"
+      vi: "Biên ngoài"
     unit: "au"
     digits: 3
   - key: count

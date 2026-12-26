@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-05-lab-plot.py in Vietnamese.
+'(a)~the times': '(a)~các thời gian'
+'(b)~the power': '(b)~công suất'
+'$\text{climb}$': '$\text{lần leo}$'
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$P\;(\mathrm{W})$': '$P\;(\mathrm{W})$'
+'mean': 'trung bình'
+'range': 'khoảng'
+'result': 'kết quả'
+'Two graphs against the number of the climb, from 1 to 5. (a) The time t in seconds, from 7.6 to 8.4: five dots at about 8.19, 8.33, 7.81, 7.79 and 8.09 seconds. A dashed line marks the mean, and a bracket at the right marks the range from the lowest dot to the highest. (b) The power P in watts, from 170 to 195: five dots at about 179, 176, 188, 188 and 181 watts. A dashed line at 183 watts marks the result, inside a light band from 176 to 190 watts. Every dot lies inside the band.': 'Hai đồ thị theo số thứ tự lần leo, từ 1 đến 5. (a) Thời gian t tính bằng giây, từ 7,6 đến 8,4: năm chấm ở khoảng 8,19; 8,33; 7,81; 7,79 và 8,09 giây. Một đường nét đứt đánh dấu giá trị trung bình, và một dấu ngoặc bên phải đánh dấu khoảng từ chấm thấp nhất tới chấm cao nhất. (b) Công suất P tính bằng oát, từ 170 đến 195: năm chấm ở khoảng 179, 176, 188, 188 và 181 oát. Một đường nét đứt ở 183 oát đánh dấu kết quả, nằm trong một dải nhạt từ 176 đến 190 oát. Mọi chấm đều nằm trong dải.'

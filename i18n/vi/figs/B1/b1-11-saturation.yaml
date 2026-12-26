@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-11-saturation.py in Vietnamese.
+'the air': 'không khí'
+'saturated': 'bão hoà'
+'dew point 23.9 °C': 'điểm sương 23,9 °C'
+'(a)~the saturation curve': '(a)~đường bão hoà'
+'(b)~Magnus against the table': '(b)~công thức Magnus so với bảng'
+? 'Two graphs. Top: the saturation vapour pressure in hectopascals, from 0 to 80, against the temperature from 0 to 40 degrees Celsius. The curve rises ever more steeply, from about 6 at 0 degrees to about 74 at 40. A dot at 30 degrees and 42.5 sits on the curve and is labelled saturated; a second dot below it at 29.7 is labelled the air. A dashed line runs left from the second dot to the curve and then down to the axis at 23.9, labelled dew point 23.9 °C. Bottom: the error of the Magnus formula in percent, from minus 0.3 to plus 0.1, against the temperature from 0 to 50. The curve starts near zero, dips to about minus 0.26 near 25 degrees and rises back to about plus 0.07 at 50.'
+: 'Hai đồ thị. Ở trên: áp suất hơi bão hoà tính bằng héctôpascan, từ 0 tới 80, theo nhiệt độ từ 0 tới 40 độ C. Đường cong đi lên ngày càng dốc, từ khoảng 6 ở 0 độ tới khoảng 74 ở 40. Một chấm ở 30 độ và 42,5 nằm trên đường cong và có nhãn bão hoà; chấm thứ hai ở dưới nó, ở 29,7, có nhãn không khí. Một đường nét đứt đi sang trái từ chấm thứ hai tới đường cong rồi đi xuống trục ở 23,9, có nhãn điểm sương 23,9 °C. Ở dưới: sai số của công thức Magnus tính bằng phần trăm, từ âm 0,3 tới dương 0,1, theo nhiệt độ từ 0 tới 50. Đường cong bắt đầu gần không, xuống tới khoảng âm 0,26 gần 25 độ rồi lên lại khoảng dương 0,07 ở 50.'

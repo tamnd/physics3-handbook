@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/13-exoplanets/summary.md
-source_hash: 904cb629
+source_hash: 8573ff6a
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -17,10 +17,10 @@ reviewed_by: ""
 - Khối lượng riêng của ngôi sao và của hành tinh. Hình dạng của lần sụt cho $a/R_\star$, và cùng với chu kì, nó cho khối lượng riêng của ngôi sao (@eq:exo-star-density). Với khối lượng từ sự lắc lư, bán kính cho khối lượng riêng của hành tinh (@ex:exo-radius).
 - Kepler và TESS. Kepler đã theo dõi khoảng 150 000 ngôi sao trong một trường nhìn suốt bốn năm và tìm ra hơn 2600 hành tinh. TESS phủ phần lớn bầu trời theo các dải 27 ngày (@fig:exo-fields).
 - Các phương pháp khác. Đo thời điểm của sao xung tìm ra những hành tinh đầu tiên, năm 1992 (@fig:exo-pulsar). Chụp ảnh trực tiếp cho thấy các hành tinh khổng lồ trẻ ở xa ngôi sao của chúng (@fig:exo-hr8799). Vi thấu kính tìm ra các hành tinh lạnh, chỉ một lần (@fig:exo-microlens), và việc đo vị trí sao bằng Gaia đo vòng tròn của ngôi sao trên bầu trời (@eq:exo-astrometry).
-- Cuộc điều tra. Kho lưu trữ có 6488 hành tinh vào ngày 23 tháng 12 năm 2026, ba phần tư trong số đó tìm ra nhờ lần đi qua (@fig:exo-census-mass, @fig:exo-census-radius). Mỗi phương pháp thấy phần riêng của nó trên biểu đồ, và tất cả đều ưu ái các hành tinh lớn ở gần ngôi sao của chúng.
-- Sao Mộc nóng. Chúng quay quanh khoảng 1 phần trăm số sao giống Mặt Trời, nhưng được tìm thấy trước, vì phương pháp nào cũng tìm ra chúng dễ nhất.
-- Thung lũng bán kính. Ít hành tinh có bán kính từ 1,5 đến 2 lần bán kính Trái Đất (@fig:exo-valley). Bên dưới là các siêu Trái Đất bằng đá, bên trên là các tiểu Hải Vương bọc trong hiđrô và heli.
-- Phổ biến đến mức nào. Trung bình mỗi ngôi sao có hơn một hành tinh. Với các ngôi sao giống Mặt Trời, Kepler cho từ 0,4 đến 0,6 hành tinh đá trong vùng ở được ứng với mỗi ngôi sao, mỗi con số bất định khoảng hai lần.
+- Cuộc điều tra. Kho lưu trữ có 6488 hành tinh vào ngày 23 tháng 12 năm 2026, ba phần tư trong số đó tìm ra nhờ lần đi qua (@fig:exo-census-mass, @fig:exo-census-radius). Mỗi phương pháp thấy phần riêng của nó trên biểu đồ, và không phương pháp nào dễ dàng tìm ra một Trái Đất quanh một ngôi sao giống Mặt Trời.
+- Sao Mộc nóng. Chúng quay quanh khoảng 1 phần trăm số sao giống Mặt Trời, nhưng được tìm thấy sớm, vì sự lắc lư và lần đi qua tìm ra chúng dễ nhất.
+- Thung lũng bán kính. Gần 1,8 lần bán kính Trái Đất, số hành tinh chỉ bằng khoảng một nửa so với ở mỗi bên (@fig:exo-valley). Bên dưới là các siêu Trái Đất bằng đá, bên trên là các tiểu Hải Vương bọc trong hiđrô và heli.
+- Phổ biến đến mức nào. Trung bình mỗi ngôi sao có hơn một hành tinh. Với các ngôi sao giống Mặt Trời, Kepler cho từ 0,4 đến 0,6 hành tinh đá trong vùng ở được ứng với mỗi ngôi sao, mỗi con số không chắc chắn tới khoảng hai lần.
 - Nhiệt độ cân bằng. Cân bằng giữa công suất hấp thụ và công suất phát ra cho $T_\mathrm{eq} = T_\star (1 - A)^{1/4} \sqrt{R_\star/(2a)}$ (@eq:exo-teq, @fig:exo-teq). Với Trái Đất nó là $\qty{255}{K}$, và hiệu ứng nhà kính thêm $\qty{33}{K}$ (@ex:exo-teq).
 - Vùng ở được. Nước có thể ở thể lỏng trên bề mặt trong khoảng từ 0,99 đến $\qty{1.70}{au}$ tính từ Mặt Trời. Vùng này tỉ lệ với $\sqrt{L}$ (@eq:exo-hz, @ex:exo-hz, @fig:exo-hz). Hai hành tinh của TRAPPIST-1, e và f, nằm trong vùng của nó, ở vài phần trăm au, còn g nằm xa hơn một chút (@fig:exo-hz).
 - Không khí trong lần đi qua. Không khí của một hành tinh làm nó trông lớn hơn ở những bước sóng mà các chất khí của nó hấp thụ. Tín hiệu tăng theo độ cao thang $H = k_\mathrm{B} T/(\mu m_\mathrm{u} g)$ (@eq:exo-scale-height). JWST tìm thấy cacbon điôxit trên hành tinh khổng lồ nóng WASP-39 b (@fig:exo-jwst).

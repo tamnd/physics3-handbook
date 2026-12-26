@@ -1,7 +1,7 @@
 ---
 title: Vì sao các sai số bù trừ nhau một phần
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/04-fer-errors-cancel.md
-source_hash: "1cc8a265"
+source_hash: "7e039e7f"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Với năm thừa số, trường hợp xấu nhất là $3^{5} = 243$, nhưng h
 Hệ số bất định của một tích $n$ thừa số, mỗi thừa số bất định một hệ số 3, trên một trục logarit. Đường cong trên là trường hợp xấu nhất, $3^{n}$. Đường cong dưới là hệ số cho các sai số độc lập, $3^{\sqrt n}$. Ở năm thừa số, chúng bằng 243 và 12.
 :::
 
-Bạn có thể thấy quy tắc hoạt động trong một mô phỏng. Rút ngẫu nhiên mỗi giá trị trong bốn giá trị đoán của số thợ lên dây, với logarit của mỗi giá trị có phân bố chuẩn quanh giá trị đoán và có độ trải riêng của nó, rồi tính $N$. Làm như vậy mười nghìn lần. @fig:fer-monte-carlo cho thấy các kết quả. Khoảng hai phần ba trong số đó nằm giữa 59 và 414, như quy tắc nói. Chỉ khoảng một lần chạy trong 15 nằm ngoài trường hợp xấu nhất, vì một lần rút có thể rơi ra ngoài hai cận của chính nó. Đây là một mô phỏng trên máy tính, không phải một lần đếm thợ lên dây.
+Bạn có thể thấy quy tắc hoạt động trong một mô phỏng. Rút ngẫu nhiên mỗi giá trị trong bốn giá trị đoán của số thợ lên dây, với logarit của mỗi giá trị có phân bố chuẩn quanh giá trị đoán và có độ trải riêng của nó, rồi tính $N$. Làm như vậy mười nghìn lần. @fig:fer-monte-carlo cho thấy các kết quả. Khoảng hai phần ba trong số đó nằm giữa 59 và 414, như quy tắc nói. Chỉ khoảng một lần chạy trong 15 nằm ngoài trường hợp xấu nhất. Điều đó có thể xảy ra vì mỗi khoảng là một khoảng cược hai ăn một: một lần rút riêng lẻ rơi ra ngoài hai cận của chính nó khoảng một lần trong ba. Đây là một mô phỏng trên máy tính, không phải một lần đếm thợ lên dây.
 
 ::: figure fig:fer-monte-carlo {fig=f1-01-monte-carlo width=0.8}
 Một mô phỏng của ước lượng số thợ lên dây: 10 000 lần chạy, mỗi lần với bốn giá trị đoán được rút ngẫu nhiên. Biểu đồ cột là của số thợ lên dây, trên một trục logarit. Dải tô màu là khoảng 59 đến 414 theo @eq:fer-spread-sum, và các đường nét đứt là trường hợp xấu nhất. Các số liệu là mô phỏng.

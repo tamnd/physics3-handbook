@@ -6,7 +6,7 @@ Each method finds some planets easily and misses others. A count of all known pl
 
 ## The archive
 
-The NASA Exoplanet Archive keeps the list of all planets that have been confirmed, with their measured properties [@akeson2013; @christiansen2025]. The book keeps a copy taken on 23 December 2026, in `data/A1/exoplanet-archive/`. It lists 6488 planets. Of these, 4803 were found by transits, 1207 by the wobble, 296 by microlensing and 99 by imaging. Pulsar timing found 8, and the positions on the sky 17. Only 46 planets were known by the end of 2000, and 498 by the end of 2010. Kepler and TESS brought the rest.
+The NASA Exoplanet Archive keeps the list of all planets that have been confirmed, with their measured properties [@akeson2013; @christiansen2025]. The book keeps a copy taken on 23 December 2026, in `data/A1/exoplanet-archive/`. It lists 6488 planets. Of these, 4803 were found by transits, 1207 by the wobble, 296 by microlensing and 99 by imaging. Pulsar timing found 8, and the positions on the sky 17. The other 58 were found in other ways, most of them from shifts in the times of transits and eclipses. Only 46 planets were known by the end of 2000, and 498 by the end of 2010. Kepler and TESS brought most of the rest.
 
 @fig:exo-census-mass draws the mass of each planet against its period, coloured by the method that found it. @fig:exo-census-radius draws the radius against the period for the planets that transit. The planets of the Solar System are marked for comparison. Switch the methods on one at a time in the moving figure, and watch each one fill its own corner.
 
@@ -20,18 +20,18 @@ The radius of each planet found by its transit against its period, on logarithmi
 
 ## Hot Jupiters
 
-In the top left of @fig:exo-census-mass lies a crowd of hot Jupiters, with masses near that of Jupiter and periods of a few days. Of the 43 planets found by the wobble before 2001, 10 have periods shorter than 10 days. Are such planets common, then? No. A careful count around nearby stars like the Sun finds a hot Jupiter around only about 1 percent of them [@wright2012]. They were found first because every bias favours them.
+In the top left of @fig:exo-census-mass lies a crowd of hot Jupiters, with masses near that of Jupiter and periods of a few days. Of the 43 planets found by the wobble before 2001, 10 have periods shorter than 10 days. Are such planets common, then? No. A careful count around nearby stars like the Sun finds a hot Jupiter around only about 1 percent of them [@wright2012]. They were found so early because both the wobble and the transits favour them.
 
 Compare a hot Jupiter with Jupiter itself, for the wobble. Its period of a few days takes only a few nights to cover, while Jupiter's takes 12 years. By @eq:exo-k its semi-amplitude is larger by the cube root of the ratio of the periods. For the mass of Jupiter and a period of 4 days, that gives $\qty{128}{m/s}$ instead of $\qty{12.5}{m/s}$. For the transit, its chance is 1 in 11 instead of 1 in 1100, and it transits every few days. A survey of a few months can catch ten of its transits, and none of Jupiter's.
 
 ## The radius valley
 
-Most planets found by Kepler are smaller than Neptune, which has four Earth radii. The Solar System has no planet between the Earth and Neptune in size. Yet such planets are the most common in the galaxy. In 2017 Benjamin Fulton and his colleagues measured the radii of the stars of Kepler more precisely, and so the radii of their planets [@fulton2017]. They found that few planets have radii between 1.5 and 2 Earth radii (@fig:exo-valley).
+Most planets found by Kepler are smaller than Neptune, which has four Earth radii. The Solar System has no planet between the Earth and Neptune in size. Yet such planets are the most common in the galaxy. In 2017 Benjamin Fulton and his colleagues measured the radii of the stars of Kepler more precisely, and so the radii of their planets [@fulton2017]. They found a valley between 1.5 and 2 Earth radii. Near 1.8 Earth radii there are only about half as many planets as on either side (@fig:exo-valley).
 
 The gap splits the small planets into two kinds. Below it are super-Earths, made of rock and iron. Above it are mini-Neptunes, with a core wrapped in a thick layer of hydrogen and helium. The likely cause is the heat of the star. Close to their stars, planets that start with a thin layer of gas lose it, and shrink below the gap.
 
 ::: figure fig:exo-valley {fig=a1-13-valley width=0.8}
-The number of planets in bins of radius, for the 900 planets of Kepler with well measured stars in the sample of @fulton2017. Few planets lie between 1.5 and 2 Earth radii. Data: VizieR, catalogue J/AJ/154/109.
+The number of planets in bins of radius, for the 900 planets of Kepler with well measured stars in the sample of @fulton2017. The valley lies between 1.5 and 2 Earth radii. Data: VizieR, catalogue J/AJ/154/109.
 :::
 
 ## Biases
