@@ -1,7 +1,7 @@
 ---
 title: Đọc một dụng cụ đo
 source: content/F2-measurement-and-uncertainty/02-reading-an-instrument/index.md
-source_hash: "5dc1d618"
+source_hash: "3aef3e4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Một đồng xu được đọc bằng ba dụng cụ. (a) Một thước có v
 
 Hãy đo một đồng xu ba lần. Một thước có vạch chia mỗi milimét cho 23 mm. Một thước cặp số cho 23,25 mm. Một ứng dụng điện thoại đo trên ảnh chụp cho 23 mm (@fig:ins-three-readings). Ba số đọc phù hợp với nhau, nhưng chúng không nói cùng một điều. Thước nói rằng mép đồng xu gần vạch 23 mm hơn các vạch bên cạnh; thước cặp nói điều tương tự về 23,25 mm. Đằng sau mỗi số đọc là một khoảng các độ dài đều cho cùng số đọc đó, và độ rộng của các khoảng này khác nhau tới 100 lần.
 
-Một số đọc không phải là độ dài. Nó là một con số mà dụng cụ đã chọn, vì một lí do, từ danh sách các con số mà nó có thể hiện. Chương này biến lí do đó thành một độ bất định chuẩn. Chương hỏi khoảng đằng sau một số đọc rộng bao nhiêu, các giá trị phân bố bên trong nó ra sao, và thông tin nào khác có thể thu hẹp hay dịch chuyển nó. Câu trả lời là một đánh giá loại B (@sec:msr-error-uncertainty): một độ bất định tìm từ những gì bạn biết về dụng cụ, không phải từ độ tản của các số đọc lặp lại.
+Một số đọc không phải là độ dài. Nó là một con số mà dụng cụ đã chọn, có lí do, từ danh sách những con số nó có thể hiện. Việc của ta là biến lí do ấy thành một độ bất định chuẩn. Khoảng đằng sau một số đọc rộng bao nhiêu? Các giá trị trải ra bên trong nó thế nào? Còn thông tin nào có thể thu hẹp hay dịch chuyển nó? Trả lời các câu hỏi đó là làm một đánh giá loại B (@sec:msr-error-uncertainty): độ bất định tìm từ những gì bạn biết về dụng cụ, chứ không từ độ tản của các số đọc lặp lại.
 
-Chương bắt đầu với độ phân giải của một màn hiển thị, rút ra độ bất định chuẩn của các giá trị trải đều trên một khoảng, và nêu các dạng khác mà người dùng GUM gặp. Chương đọc một giấy chứng nhận hiệu chuẩn và một thông số kĩ thuật. Rồi chương chuyển sang thời gian, đại lượng mà điện thoại đo từ các mẫu được đóng dấu thời gian bởi một đồng hồ thạch anh. Trong bài thực hành, bạn đo thời gian dao động của một điện thoại treo trên lò xo và tìm độ bất định loại B của chu kì.
+Ta bắt đầu với độ phân giải của một màn hiển thị và rút ra độ bất định chuẩn của các giá trị trải đều trên một khoảng. Tiếp theo là các dạng phân bố khác, những dạng mà người dùng GUM hay gặp nhất. Sau đó ta đọc một giấy chứng nhận hiệu chuẩn và một bảng thông số kĩ thuật, rồi chuyển sang thời gian, đại lượng mà điện thoại đo bằng các mẫu được gắn mốc thời gian theo một đồng hồ thạch anh. Trong bài thực hành, bạn đo chu kì của một chiếc điện thoại treo trên lò xo và tìm độ bất định loại B của chu kì ấy.
 
 ## Mục tiêu
 

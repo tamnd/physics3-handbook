@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-A program prints $\chi^2$ next to every fit, so the mistakes come from how that number is read. Six wrong ideas turn up in lab reports. Each comes here with the evidence that settles it, and together they answer the Predict.
+A program prints $\chi^2$ next to every fit, and the trouble starts when someone reads it. The six wrong readings below all come from lab reports. Each is set against the evidence, and together they answer the Predict.
 
 ::: misconception mis:gof-reduced-one (A reduced chi-square near 1 shows that the model is right)
 The chi-square tests the model and the stated $u$ together, so a wrong model can pass with $u$ that are too large. Give each reading of the rubber cord $u = \qty{2.5}{mm}$ instead of 1.0 mm, and its line has $\chi^2 = 8.03$ for $\nu = 8$, a reduced chi-square of 1.00. Yet the cord bends, and its residuals still show 3 runs (@sec:gof-residual-patterns). A step in the data can pass as well: the step of @fig:gof-patterns gives $\chi^2 = 25.8$ for $\nu = 18$, with a probability of 0.10 of a larger value. A reduced chi-square near 1 says only that the model and the $u$ do not contradict each other.

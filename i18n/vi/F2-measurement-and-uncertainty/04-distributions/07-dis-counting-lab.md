@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: số đếm và nhiễu"
 source: content/F2-measurement-and-uncertainty/04-distributions/07-dis-counting-lab.md
-source_hash: "268e70c0"
+source_hash: "f8950031"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài thực hành này tạo ra cả hai biểu đồ tần số của @fig:dis-opening từ chính các số đọc của bạn. Phần thứ nhất ghi nhiễu của gia tốc kế của điện thoại và hỏi nó có theo phân bố Gauss không. Phần thứ hai đếm các sự kiện hiếm và hỏi chúng có tuân theo định luật Poisson không, với phương sai bằng giá trị trung bình. Riêng chiếc điện thoại đã làm được cả hai phần; một ống đếm Geiger rẻ tiền thêm một cách thứ hai để có các số đếm (@fig:dis-lab-setup).
+Cả hai biểu đồ tần số của @fig:dis-opening đều có thể dựng từ chính các số đọc của bạn. Phần thứ nhất ghi nhiễu của gia tốc kế của điện thoại và hỏi nó có theo phân bố Gauss không. Phần thứ hai đếm các sự kiện hiếm và hỏi chúng có tuân theo định luật Poisson không, với phương sai bằng giá trị trung bình. Riêng chiếc điện thoại đã làm được cả hai phần; một ống đếm Geiger rẻ tiền thêm một cách thứ hai để có các số đếm (@fig:dis-lab-setup).
 
 ::: figure fig:dis-lab-setup {fig=f2-04-lab-setup width=1}
 Bố trí của bài thực hành. (a) Một chiếc điện thoại nằm phẳng trên một chiếc khăn gấp đặt trên bàn, đang ghi gia tốc kế của nó. (b) Cách thứ hai của phần hai: một ống đếm Geiger đặt trên một lọ muối thay thế đậy kín, và cũng ống đếm đó ở phía xa của căn phòng để đo phông.

@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-07-mm-data.py in Vietnamese.
+'noon': 'buổi trưa'
+'evening': 'buổi tối'
+'mark': 'vạch'
+'shift (fringe)': 'độ dịch (vân)'
+'expected': 'dự kiến'
+'fitted': 'đường khớp'
+'(a)~as printed': '(a)~như bản in'
+'(b)~creep removed': '(b)~đã bỏ độ trôi'
+'Two graphs of the fringe shift against the mark of the turn, from mark 16 round to mark 16. (a) The six sets of 1887, three near noon and three in the evening. Each set drifts steadily up or down by up to 0.65 fringe in one turn, and none shows a swing twice in each turn. (b) The noon and evening means after the removal of the straight drift. The points stay within about 0.02 fringe of zero, with error bars of about 0.018 fringe. The fitted curves are almost flat, with amplitudes 0.008 and 0.012 fringe. A dashed curve shows the expected swing of amplitude 0.20 fringe, ten times larger.': 'Hai đồ thị độ dịch vân theo vạch của vòng quay, từ vạch 16 quay một vòng về vạch 16. (a) Sáu loạt số liệu năm 1887, ba loạt gần buổi trưa và ba loạt buổi tối. Mỗi loạt trôi đều lên hoặc xuống, tới 0,65 vân trong một vòng, và không loạt nào có dao động hai lần mỗi vòng. (b) Trung bình buổi trưa và buổi tối sau khi bỏ độ trôi thẳng. Các điểm nằm trong khoảng 0,02 vân quanh số không, với thanh sai số khoảng 0,018 vân. Các đường khớp gần như phẳng, với biên độ 0,008 và 0,012 vân. Đường nét đứt là dao động dự kiến với biên độ 0,20 vân, lớn gấp mười lần.'

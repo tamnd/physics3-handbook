@@ -1,0 +1,11 @@
+key: goldstein2002classical
+type: book
+authors: [Herbert Goldstein, Charles Poole, John Safko]
+title: Classical Mechanics
+edition: 3
+publisher: Addison Wesley
+address: San Francisco
+year: 2002
+isbn: 978-0-201-65702-9
+open: false
+note: The standard graduate text of analytical mechanics. Its first chapter treats constraints, generalized coordinates, virtual work and d'Alembert's principle; later chapters cover the Lagrangian and Hamiltonian methods, central forces, rigid bodies, small oscillations, canonical transformations and the Hamilton-Jacobi equation. The main source of M3.

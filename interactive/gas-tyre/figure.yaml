@@ -1,0 +1,67 @@
+# T1, chapter 2, fig:gas-opening. A tyre is filled in a garage at 30 °C to a gauge reading, and read again the next
+# morning. Its volume and its amount of air stay the same, so p/T of the absolute pressure stays the same
+# (eq:gas-combined), and the gauge reads the absolute pressure less the 101.3 kPa of the air around it. At the start
+# values, 220 kPa and -5 °C, the gauge reads 182.9 kPa in the morning, as in the still picture
+# figs/T1/t1-02-opening.py.
+inputs:
+  - key: th
+    label:
+      en: "Temperature the next morning (°C)"
+      vi: "Nhiệt độ sáng hôm sau (°C)"
+    min: -20
+    max: 50
+    step: 1
+    start: -5
+  - key: p
+    label:
+      en: "Gauge reading in the garage at 30 °C (kPa)"
+      vi: "Số chỉ đồng hồ trong nhà để xe, ở 30 °C (kPa)"
+    min: 160
+    max: 260
+    step: 10
+    start: 220
+readout:
+  - key: g
+    label:
+      en: "Gauge reading in the morning"
+      vi: "Số chỉ đồng hồ buổi sáng"
+    unit: "kPa"
+    digits: 0
+  - key: abs
+    label:
+      en: "Absolute pressure in the morning"
+      vi: "Áp suất tuyệt đối buổi sáng"
+    unit: "kPa"
+    digits: 0
+  - key: dabs
+    label:
+      en: "The absolute pressure changes by"
+      vi: "Áp suất tuyệt đối thay đổi"
+    unit: "%"
+    digits: 1
+  - key: dg
+    label:
+      en: "The gauge reading changes by"
+      vi: "Số chỉ đồng hồ thay đổi"
+    unit: "%"
+    digits: 1
+say:
+  cold:
+    en: "The absolute pressure falls with the kelvin temperature, by {dabs} %. The gauge leaves out the pressure of the air around the tyre, so its reading falls by a larger part, {dg} %."
+    vi: "Áp suất tuyệt đối giảm theo nhiệt độ kelvin, {dabs} %. Đồng hồ không tính áp suất của không khí quanh lốp, nên số chỉ của nó giảm phần lớn hơn, {dg} %."
+  same:
+    en: "At 30 °C the gauge reads the same as in the garage, {g} kPa. No air has left the tyre."
+    vi: "Ở 30 °C, đồng hồ chỉ đúng như trong nhà để xe, {g} kPa. Không khí không hề thoát ra khỏi lốp."
+  hot:
+    en: "In the heat the absolute pressure rises with the kelvin temperature, by {dabs} %, and the gauge reading by a larger part, {dg} %."
+    vi: "Khi trời nóng, áp suất tuyệt đối tăng theo nhiệt độ kelvin, {dabs} %, và số chỉ đồng hồ tăng phần lớn hơn, {dg} %."
+checks:
+  # the frosty morning of the text: 321.3 kPa falls to 284.2 kPa, and the gauge from 220 to 182.9 kPa, a sixth less
+  - in: {}
+    out: {g: 182.90450272142505, abs: 284.20450272142506, dabs: 11.545439551377202, dg: 16.861589672079525, say: cold}
+  # at the temperature of the garage nothing changes
+  - in: {th: 30}
+    out: {g: 220, abs: 321.3, dabs: 0, dg: 0, say: same}
+  # a day at 50 °C: 6.6 % more absolute pressure
+  - in: {th: 50}
+    out: {g: 241.19742701632856, abs: 342.4974270163286, dabs: 6.597394029358417, dg: 9.635194098331157, say: hot}

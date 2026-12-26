@@ -24,7 +24,7 @@ Một đại lượng vật lí cần một phép thử không phụ thuộc và
 
 Lấy hai vật, mỗi vật ở một trạng thái không thay đổi khi không có gì chạm vào nó. Một lượng khí trong một chai kín có thể tích cố định và áp suất giữ nguyên. Một khối đồng có chiều dài cố định và điện trở giữ nguyên. Bây giờ cho hai vật tiếp xúc nhau qua một tấm kim loại mỏng, không thực hiện công lên vật nào. Nói chung các tính chất của chúng bắt đầu thay đổi. Áp suất của khí tăng hoặc giảm, và điện trở của đồng giảm hoặc tăng. Sau một lúc các thay đổi dừng lại, và hai vật giữ nguyên trạng thái mới của chúng bao lâu bạn còn để chúng như thế.
 
-Các thay đổi phụ thuộc vào thành ngăn giữa hai vật. Một tấm đồng mỏng để chúng xảy ra nhanh. Một tấm nhựa xốp dày làm chúng chậm đi nhiều, và thành kép của một bình chân không, có chân không giữa hai thành thủy tinh tráng bạc, làm chúng chậm đến mức một đồ uống nóng vẫn nóng trong một ngày. Vật lí đặt tên cho hai giới hạn lí tưởng. Một thành *truyền nhiệt* để trạng thái của các vật ở hai bên nó thay đổi theo cách này, mà không có công nào và không có chất nào đi qua nó. Một thành *đoạn nhiệt* thì không: hai vật ở hai bên nó giữ nguyên trạng thái của chúng, dù đó là trạng thái nào, chừng nào không có gì thực hiện công lên chúng. @fig:tem-walls so sánh hai loại thành.
+Các thay đổi phụ thuộc vào thành ngăn giữa hai vật. Một tấm đồng mỏng để chúng xảy ra nhanh. Một tấm nhựa xốp dày làm chúng chậm đi nhiều, và thành kép của một bình chân không, có chân không giữa hai thành thủy tinh tráng bạc, làm chúng chậm đến mức đồ uống nóng vẫn nóng trong một ngày. Vật lí đặt tên cho hai giới hạn lí tưởng. Một thành *truyền nhiệt* để trạng thái của các vật ở hai bên nó thay đổi theo cách này, mà không có công nào và không có chất nào đi qua nó. Một thành *đoạn nhiệt* thì không: hai vật ở hai bên nó giữ nguyên trạng thái của chúng, dù đó là trạng thái nào, chừng nào không có gì thực hiện công lên chúng. @fig:tem-walls so sánh hai loại thành.
 
 ::: figure fig:tem-walls {fig=t1-01-walls width=1}
 Hai vật tiếp xúc nhau qua hai loại thành, vẽ cùng số đọc của một đồng hồ đo trên mỗi vật theo thời gian. (a) Qua một thành truyền nhiệt, số đọc của hai vật thay đổi cho đến khi chúng cùng dừng lại. (b) Qua một thành đoạn nhiệt, mỗi số đọc giữ nguyên ở giá trị ban đầu. Số đọc mô phỏng, theo đơn vị tùy ý.
@@ -66,7 +66,7 @@ Hàm mũ là một mô hình, không phải một định luật của tự nhi�
 
 ::: check chk:tem-equilibrium
 1. Vì sao một sàn lát gạch có cảm giác lạnh hơn một tấm thảm trong cùng một phòng khi bạn đi chân trần?
-2. Một bình chân không đậy kín là một thành đoạn nhiệt, một thành truyền nhiệt hay không phải cả hai? Hãy nêu lí do dựa vào điều nó làm với một đồ uống nóng trong một ngày.
+2. Một bình chân không đậy kín là một thành đoạn nhiệt, một thành truyền nhiệt hay không phải cả hai? Hãy nêu lí do dựa vào điều nó làm với đồ uống nóng trong một ngày.
 3. Một lượng khí trong chai và một khối đồng chạm nhau qua một tấm đồng mỏng trong một giờ. Không vật nào thay đổi trong giờ đó. Bạn nói được gì về hai vật?
 4. Một đầu đo có hằng số thời gian \qty{2}{s}. Sau bao nhiêu giây nó đã đi được 95 % quãng đường đến nhiệt độ của nước?
 :::

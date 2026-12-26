@@ -38,6 +38,10 @@ Part (b) says something strong: the efficiency of a reversible engine cannot dep
 $$ \eta \le \eta_\mathrm{C} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} , $$ {#eq:sdl-limit}
 with the equal sign for a reversible engine only. Here $T$ is still the temperature of the ideal-gas thermometer. @sec:sdl-thermodynamic-temperature frees it from the gas.
 
+::: simulation sim:sdl-cycle (Carnot's theorem with another gas) {sim=cycle}
+Does the gas matter? The program `sims/T1/cycle` of Chapter 6 (@sim:eng-cycle) lets you change it with the flag `-gamma`. Put helium with $\gamma = 1.667$ into the Carnot cycle of @fig:eng-carnot-pv in place of air with $\gamma = 1.4$. The adiabats get steeper, so the gas cools to \qty{300}{K} after a shorter way: C moves from \qty{7.17}{L} to \qty{4.30}{L}. The efficiency stays at 0.400 to the last digit, as part (b) of the theorem says. A Stirling cycle with a perfect regenerator has another shape, and it too reaches $1 - T_\mathrm{c}/T_\mathrm{h}$. The Otto cycle takes in its heat at many temperatures. Between two reservoirs it is not reversible, and for it the gas does matter: the efficiency goes from 0.602 to 0.785. Both values lie below the limit of 0.880, as part (a) says. The runs are examples of the theorem, not a proof of it.
+:::
+
 The same argument limits a fridge. Suppose a fridge moved $Q_\mathrm{c}$ from the cold reservoir with less work than a reversible one. Run against a reversible engine, it would break the Kelvin statement. The best fridge is a reversible engine run backward. For it, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ still holds, and the work that it takes in is $W_\mathrm{in} = Q_\mathrm{h} - Q_\mathrm{c}$. So the most heat that any fridge can move for each joule of work is
 $$ \frac{Q_\mathrm{c}}{W_\mathrm{in}} \le \frac{T_\mathrm{c}}{T_\mathrm{h} - T_\mathrm{c}} . $$ {#eq:sdl-fridge-limit}
 Chapter 9 calls this ratio the coefficient of performance and applies it to fridges and heat pumps. A small difference of temperature makes the limit large, which is why a fridge does well when its two sides are close.

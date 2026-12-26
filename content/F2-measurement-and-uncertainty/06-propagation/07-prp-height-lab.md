@@ -2,7 +2,7 @@
 title: "Lab: the height of a tree"
 ---
 
-This lab tests the design of @sec:prp-design on a real object. You sight the top of a tree, or of a building, from three distances with the inclination of your phone. At each distance you find the height and its combined standard uncertainty by the law of propagation, and you see which distance gives the smallest uncertainty (@fig:prp-lab-setup).
+Now put the design of @sec:prp-design to work on a real object. You sight the top of a tree, or of a building, from three distances with the inclination of your phone. At each distance you find the height and its combined standard uncertainty by the law of propagation. Then you see which distance gives the smallest uncertainty (@fig:prp-lab-setup).
 
 ::: figure fig:prp-lab-setup {fig=f2-06-lab-setup width=1}
 The set-up of the lab. (a) A tree on level ground, with three places to stand at 8, 15 and 40 m from its foot, measured along the ground with a tape. From each place a line of sight runs from the phone at eye height $h_\mathrm{e}$ to the top. (b) The phone held at the eye with its long edge along the line of sight to the top, and the angle $\theta$ between that edge and the horizontal. (c) The zero test: the phone lies on a table, is read, turned end for end, and read again.

@@ -1,0 +1,13 @@
+# The labels of figs/S15/s15-04-bounce.py in Vietnamese.
+'$1.96\,\mathrm{J}$': '$1{,}96\,\mathrm{J}$'
+'$1.18\,\mathrm{J}$': '$1{,}18\,\mathrm{J}$'
+'$0.78\,\mathrm{J}$': '$0{,}78\,\mathrm{J}$'
+'$K$': '$K$'
+'$U_g$': '$U_g$'
+'$E_\text{th}$': '$E_\text{th}$'
+'let go': 'thả ra'
+'before the bounce': 'trước khi nảy'
+'after the bounce': 'sau khi nảy'
+'top of rebound': 'đỉnh lần nảy lên'
+'total': 'tổng'
+'Four groups of three bars, K, U_g and E_th, headed let go, before the bounce, after the bounce and top of rebound. Let go: U_g is 1.96 J and the other two have no bar. Before the bounce: K is 1.96 J. After the bounce: K is 1.18 J and E_th is 0.78 J. Top of rebound: U_g is 1.18 J and E_th is 0.78 J. A dashed grey line marked total 1.96 J runs across at the top of the tallest bars.': 'Bốn nhóm, mỗi nhóm ba cột K, U_g và E_th, có tên thả ra, trước khi nảy, sau khi nảy và đỉnh lần nảy lên. Thả ra: U_g là 1,96 J và hai cột kia không có. Trước khi nảy: K là 1,96 J. Sau khi nảy: K là 1,18 J và E_th là 0,78 J. Đỉnh lần nảy lên: U_g là 1,18 J và E_th là 0,78 J. Một đường nét đứt màu xám ghi tổng 1,96 J chạy ngang ở đỉnh các cột cao nhất.'

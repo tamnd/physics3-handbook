@@ -3826,6 +3826,79 @@
   unit: m
   home: E3/07-optical-interference
 
+# E3 chapter 8, Coherence
+
+- symbol: '\tau_0'
+  name: mean time between phase jumps
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\tau'
+  name: delay of one beam behind the other
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\tau_\mathrm{c}'
+  name: coherence time
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\nu_0'
+  name: mean frequency of the light
+  dim: T^-1
+  unit: Hz
+  home: E3/08-coherence
+- symbol: '\Delta\nu'
+  name: width of a spectrum in frequency
+  dim: T^-1
+  unit: Hz
+  home: E3/08-coherence
+- symbol: '\Delta\lambda'
+  name: width of a spectrum in wavelength
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\Delta'
+  name: path difference of the two arms
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'x'
+  name: path difference in a Michelson interferometer
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'x_\mathrm{max}'
+  name: largest path difference of a scan
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\sigma'
+  name: wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\bar\sigma'
+  name: mean wavenumber of two lines
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\Delta\sigma'
+  name: spacing of two lines in wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\gamma'
+  name: degree of coherence
+  dim: 1
+  unit: 1
+  home: E3/08-coherence
+- symbol: '\phi'
+  name: phase of the light of a source
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+
 # A1 Astronomy
 
 - symbol: h
@@ -5601,6 +5674,127 @@
   dim: M L^2 T^-2
   unit: J
   home: Q1/09-franck-hertz
+# Q1 Modern Physics, chapter 10
+- symbol: '\mu'
+  name: magnetic moment of an atom or an orbit
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\mu_z'
+  name: component of a magnetic moment along the field
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\mu_s'
+  name: magnetic moment of the spin of the electron
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\gamma'
+  name: gyromagnetic ratio of an orbit
+  dim: M^-1 T I
+  unit: C/kg
+  home: Q1/10-space-quantization
+- symbol: I
+  name: current of an orbiting charge
+  dim: I
+  unit: A
+  home: Q1/10-space-quantization
+- symbol: A
+  name: area enclosed by an orbit
+  dim: L^2
+  unit: m^2
+  home: Q1/10-space-quantization
+- symbol: T
+  name: temperature of the oven
+  dim: Θ
+  unit: K
+  home: Q1/10-space-quantization
+- symbol: 'T_\mathrm{p}'
+  name: period of an orbit
+  dim: T
+  unit: s
+  home: Q1/10-space-quantization
+- symbol: '\omega_\mathrm{L}'
+  name: Larmor angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: Q1/10-space-quantization
+- symbol: G
+  name: magnetic field gradient along the field
+  dim: M T^-2 I^-1 L^-1
+  unit: T/m
+  home: Q1/10-space-quantization
+- symbol: D
+  name: length of the magnet of a beam experiment
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: K
+  name: kinetic energy of an atom of the beam
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: '\Delta'
+  name: distance between two beams at the plate
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: a
+  name: gap between the two bands of the trace
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: b
+  name: distance between the middles of the two bands
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: d
+  name: distance of the beam from the knife edge
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: P
+  name: fraction of the moments in a range
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: n
+  name: number of a Bohr orbit
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: l
+  name: orbital quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: m_l
+  name: magnetic quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: s
+  name: spin quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: m_s
+  name: spin magnetic quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: g
+  name: g-factor of a magnetic moment
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: S
+  name: spin angular momentum of the electron
+  dim: M L^2 T^-1
+  unit: J s
+  home: Q1/10-space-quantization
 
 # T1 Thermal Physics
 - symbol: T
@@ -6719,6 +6913,42 @@
   unit: J
   home: T1/10-free-energies
 
+# M3 Analytical Mechanics, chapter 1
+
+- symbol: 'n'
+  name: number of degrees of freedom of a system
+  dim: 1
+  unit: 1
+  home: M3/01-constraints
+- symbol: 'k'
+  name: number of independent equations of constraint
+  dim: 1
+  unit: 1
+  home: M3/01-constraints
+- symbol: '\psi'
+  name: heading of a rolling coin or of a car
+  dim: 1
+  unit: rad
+  home: M3/01-constraints
+- symbol: '\alpha'
+  name: angle of the bars of a scissor lift with the ground
+  dim: 1
+  unit: rad
+  home: M3/01-constraints
+- symbol: 'L'
+  name: length of a bar of a scissor lift
+  dim: L
+  unit: m
+  home: M3/01-constraints
+
+# M3 Analytical Mechanics, chapter 2
+
+- symbol: '\mathcal{L}'
+  name: Lagrangian of a system
+  dim: M L^2 T^-2
+  unit: J
+  home: M3
+
 # F5 Computational Physics, chapter 1
 
 - symbol: e
@@ -6772,3 +7002,109 @@
   dim: T
   unit: s
   home: R1/01-the-problem
+
+# R1 chapter 2, Einstein's two postulates
+
+- symbol: 'k'
+  name: fraction of the speed of a source that its light would gain
+  dim: 1
+  unit: 1
+  home: R1/02-the-two-postulates
+- symbol: 't_1'
+  name: time at which clock A sends a signal
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_2'
+  name: time on clock B at which the signal arrives
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_3'
+  name: time on clock B at which the reply leaves
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_4'
+  name: time on clock A at which the reply arrives
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\delta'
+  name: offset of clock B from clock A
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{d}'
+  name: delay of a signal on one way
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{r}'
+  name: time at which light reaches the rear door
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{f}'
+  name: time at which light reaches the front door
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\Delta t'
+  name: lag of the front clock behind the rear clock
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+
+# E2 chapter 1, Circuits as models
+
+- symbol: 'G'
+  name: conductance
+  dim: M^-1 L^-2 T^3 I^2
+  unit: S
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{s}'
+  name: voltage of an ideal voltage source
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'I_\mathrm{s}'
+  name: current of an ideal current source
+  dim: I
+  unit: A
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{oc}'
+  name: open-circuit voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'I_\mathrm{sc}'
+  name: short-circuit current
+  dim: I
+  unit: A
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{Th}'
+  name: voltage of a Thévenin equivalent
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'R_\mathrm{Th}'
+  name: resistance of a Thévenin equivalent
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/01-circuits-as-models
+- symbol: 'T_0'
+  name: tick of a light clock in its own frame
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 'T'
+  name: tick of a moving light clock by the clocks of the platform
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\gamma'
+  name: Lorentz factor
+  dim: 1
+  unit: 1
+  home: R1/02-the-two-postulates

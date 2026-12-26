@@ -9,7 +9,7 @@ Everyone talks about the weather, and sayings about it are older than any barome
 :::
 
 ::: misconception mis:wth-cloud-vapour (A cloud is made of water vapour)
-"The white of a cloud, or of the steam from a kettle, is vapour." Water vapour is a gas that we cannot see, and it fills all the clear air around us. A cloud is made of drops of liquid water, or of ice, about $\qty{10}{µm}$ across, and they scatter light (@sec:wth-clouds). The air in a cloud holds about 35 times more water as invisible vapour than as drops (@ex:wth-cloud-water). The cloud is the small part that has condensed.
+"The white of a cloud, or of the steam from a kettle, is vapour." Water vapour is a gas that we cannot see, and it fills all the clear air around us. A cloud is made of drops of liquid water, or of ice, about $\qty{10}{µm}$ in radius, and they scatter light (@sec:wth-clouds). The air in a cloud holds about 35 times more water as invisible vapour than as drops (@ex:wth-cloud-water). The cloud is the small part that has condensed.
 :::
 
 ::: misconception mis:wth-rh-full (At 100 % humidity the air is all water)

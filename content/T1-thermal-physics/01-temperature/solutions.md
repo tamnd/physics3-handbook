@@ -129,7 +129,7 @@ Suppose that A were in equilibrium with C. B is in equilibrium with A, and by sy
 :::
 
 ::: answer exr:tem-co2
-(a) \qty{373.151}{K}. (b) Below about \qty{0.8}{kPa}. (c) Helium.
+(a) \qty{373.151}{K}. (b) Below about \qty{0.8}{kPa}. (c) Its slope is the smallest, so its error is small.
 :::
 
 ::: solution exr:tem-co2

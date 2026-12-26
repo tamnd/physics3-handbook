@@ -73,7 +73,7 @@ phbFigure("wth-yagi", (function () {
       out.push(line("alt", true), line("path", false));
       out.push(ln("ref", PX(v.t), YT, PX(v.t), YB));
       out.push('<circle class="dot-a" cx="' + f(PX(v.t)) + '" cy="' + f(PY(m.p)) + '" r="4"/>');
-      out.push(tx("num", X1 - 4, PY(1003.5), vi ? "nét đứt: đã trừ thuỷ triều" : "dashed: tide taken away", "end"));
+      out.push(tx("num", X0 + 6, YB - 8, vi ? "nét đứt: đã trừ thuỷ triều" : "dashed: tide taken away", "start"));
       // the compass: north up; the arrow points where the wind blows to, 12 px plus 2.4 px for each m/s
       out.push('<circle class="grid" cx="' + CX + '" cy="' + CY + '" r="' + CR + '"/>');
       out.push(tx("num", CX, CY - CR - 6, vi ? "B" : "N"), tx("num", CX, CY + CR + 14, vi ? "N" : "S"));

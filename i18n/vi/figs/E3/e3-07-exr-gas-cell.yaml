@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-07-exr-gas-cell.py in Vietnamese.
+'laser': 'laser'
+'pump': 'bơm'
+'sensor': 'cảm biến'
+'A Michelson interferometer seen from above, not to scale. A laser on the left sends light to the beam splitter BS. One beam goes up to the mirror M1 and back. The other goes to the right through a glass cell of length L with flat windows, to the mirror M2, and back through the cell. A tube joins the cell to a pump below it. The returning beams go down to a light sensor at the centre of the fringes.': 'Giao thoa kế Michelson nhìn từ trên xuống, không theo tỉ lệ. Laser bên trái chiếu ánh sáng tới bản chia chùm BS. Một chùm đi lên gương M1 rồi quay lại. Chùm kia đi sang phải qua bình thủy tinh dài L có cửa sổ phẳng, tới gương M2, rồi quay lại qua bình thủy tinh. Một ống nhỏ nối bình thủy tinh với bơm ở bên dưới. Các chùm quay về đi xuống cảm biến ánh sáng đặt ở tâm hệ vân.'

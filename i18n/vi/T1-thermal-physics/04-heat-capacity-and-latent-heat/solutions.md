@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/solutions.md
-source_hash: "3f08c0c3"
+source_hash: "01c99785"
 translator: agent
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: solution exr:cal-gamma-degrees
-(a) Năng lượng trung bình của một phân tử là $\tfrac{f}{2} kT$, nên $U = \tfrac{f}{2} nRT$, và $C_V = \mathrm{d}U/\mathrm{d}T = \tfrac{f}{2} nR$. Theo @eq:cal-cp-cv, $C_p = (\tfrac{f}{2} + 1) nR$. Tỉ số là $\gamma = (f + 2)/f = 1 + 2/f$. (b) Khí đơn nguyên tử có $f = 3$, nên $\gamma = 5/3$. Khí lưỡng nguyên tử ở nhiệt độ phòng còn quay quanh hai trục, nên $f = 5$ và $\gamma = 7/5$. (c) Phân tử nào cũng chuyển động theo ba phương, nên $f \geq 3$ và $\gamma \leq 5/3$. Khi $f$ tăng, $2/f$ tiến về không và $\gamma$ tiến về 1, nhưng không bao giờ bằng 1. $\gamma$ rất gần 1 cho biết phân tử tích năng lượng theo nhiều cách, tức là một phân tử lớn với nhiều kiểu dao động.
+(a) Năng lượng trung bình của một phân tử là $\tfrac{f}{2} k_\mathrm{B}T$, nên $U = \tfrac{f}{2} nRT$, và $C_V = \mathrm{d}U/\mathrm{d}T = \tfrac{f}{2} nR$. Theo @eq:cal-cp-cv, $C_p = (\tfrac{f}{2} + 1) nR$. Tỉ số là $\gamma = (f + 2)/f = 1 + 2/f$. (b) Khí đơn nguyên tử có $f = 3$, nên $\gamma = 5/3$. Khí lưỡng nguyên tử ở nhiệt độ phòng còn quay quanh hai trục, nên $f = 5$ và $\gamma = 7/5$. (c) Phân tử nào cũng chuyển động theo ba phương, nên $f \geq 3$ và $\gamma \leq 5/3$. Khi $f$ tăng, $2/f$ tiến về không và $\gamma$ tiến về 1, nhưng không bao giờ bằng 1. $\gamma$ rất gần 1 cho biết phân tử tích năng lượng theo nhiều cách, tức là một phân tử lớn với nhiều kiểu dao động.
 :::
 
 ::: answer exr:cal-fire-piston
@@ -160,7 +160,7 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: solution exr:cal-fire-piston
-(a) Theo @eq:cal-adiabat-temp, $T V^{\gamma - 1}$ không đổi. Vậy $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293{,}15 \times 12^{0{,}40} = \qty{792}{K}$, tức \qty{519}{°C}. (b) Nhiệt độ ấy cao hơn \qty{250}{°C} rất nhiều, nên bông bắt lửa, dù một ít nhiệt rò ra thành ống. (c) Với heli, $\gamma - 1 = 2/3$, và $T_2 = 293{,}15 \times 12^{2/3} = \qty{1537}{K}$. Ít cách tích năng lượng hơn chia nhau công, nên nhiệt độ tăng nhiều hơn.
+(a) Theo @eq:cal-adiabat-temp, $T V^{\gamma - 1}$ không đổi. Vậy $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293{,}15 \times 12^{0{,}40} = \qty{792}{K}$, tức \qty{519}{°C}. (b) Nhiệt độ ấy cao hơn \qty{250}{°C} rất nhiều, nên bông bắt lửa, dù một ít nhiệt rò ra thành ống. (c) Với heli, $\gamma - 1 = 2/3$, và $T_2 = 293{,}15 \times 12^{2/3} = \qty{1537}{K}$. Một mol heli có nhiệt dung nhỏ hơn một mol không khí, nên khi nén cùng tỉ lệ, nó nóng lên nhiều hơn.
 :::
 
 ::: answer exr:cal-ice-cubes

@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-A program fits a line in a moment, so the mistakes come from what goes in and how the output is read. Six wrong ideas turn up in lab reports. Each comes here with the evidence that settles it, and together they answer the Predict.
+A program fits a line in a moment, so the mistakes come from what goes in and how the output is read. Six wrong ideas of this kind turn up in lab reports. The evidence below settles each one, and together they answer the Predict.
 
 ::: misconception mis:lsq-end-points (The line through the two end points is as good as a fit)
 The end points carry their own errors in full, and the points between them count for nothing. For the spring of @ex:lsq-spring the end-point line has the slope 0.490 m/kg against 0.487 m/kg from the fit. Its sum of squared residuals is $10.0 \times 10^{-6}$ m², against $5.9 \times 10^{-6}$ m². With equal $u$ for the five points, the slope of the end-point line has an uncertainty 1.118 times that of the fit (@sec:lsq-parameter-uncertainty). Least squares is the line with the smallest sum of squares, and no line by eye beats it.

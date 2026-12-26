@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/01-go-for-physicists/solutions.md
-source_hash: "c33644bb"
+source_hash: "266c5da3"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,24 @@ reviewed_by: ""
 1. $5 \times 10^{-7}$ m/s, nửa đơn vị của chữ số thập phân cuối của `want`.
 2. $T = \qty{1.009810}{s}$, nên cửa sổ đi từ $\qty{0.0050000}{s}$ tới $0{,}005 + 0{,}0001/(8 \times 1{,}009810) = \qty{0.0050124}{s}$.
 3. Các tỉ số là $0{,}0800/0{,}0201 = 3{,}98$ và $0{,}0201/0{,}0050 = 4{,}02$, gần $2^2$, nên bậc là 2.
+:::
+
+::: answer chk:gop-debugging
+1. Độ lớn đúng còn dấu sai, điều này chỉ về thứ tự của hai lệnh cập nhật, như ở phiên bản C. Một hằng số sai hay một thừa số bị mất sẽ làm đổi độ lớn.
+2. Một trường hợp nhỏ thất bại vì một lí do, chạy trong chốc lát, và vài bước của nó kiểm tra được bằng tay. Khi nó thất bại, người đọc thấy ngay lỗi nào đã quay lại.
+3. 395 ns, lần nhanh nhất, vì công việc khác trên máy chỉ có thể làm một lần chạy chậm đi. Hãy báo nó kèm máy, phiên bản Go và độ phân tán từ 395 đến 520 ns.
+:::
+
+::: answer chk:gop-history
+1. 9 lần chạy, vì $2^8 = 256$ và $2^9 = 512$.
+2. Một lần chạy thất bại do ngẫu nhiên sẽ đánh dấu một commit tốt là hỏng. Khi đó lần tìm đi vào nửa sai và chỉ ra sai commit.
+3. Mã băm của commit, phiên bản Go, dữ liệu vào cùng tổng kiểm tra của các tệp, và hạt giống của các số ngẫu nhiên nếu có.
+:::
+
+::: answer chk:gop-lab
+1. Mỗi đầu của dãy muộn nhiều nhất một chu kì, 10 ms. Vì thế khoảng có thể lệch tới 10 ms về mỗi phía.
+2. Một cú chạm lúc nằm yên có thể đưa một hai số đọc xuống dưới ngưỡng trước lần thả. Một cú nảy trên đệm cũng có thể làm vậy sau đó. Chuyển động rơi là dãy dài nhất.
+3. $u(T) = T\,u(h)/(2h) = 0{,}403924 \times 0{,}001/1{,}6 = \qty{0.25}{ms}$.
 :::
 
 ## Chương trình, hàm và kiểu
@@ -147,4 +165,34 @@ Viết $x(\Delta t)$, $x(\Delta t/2)$ và $x(\Delta t/4)$ chỉ với số hạn
 
 ::: hint exr:gop-chord
 Hiệu $P - \ell$ là một đa thức bậc hai theo $t$, bằng không ở cả hai đầu của bước. Viết nó thành tích của hai thừa số.
+:::
+
+## Lỗi, lịch sử và bài thực hành
+
+::: answer exr:gop-bisect-count
+(a) 5, 10 và 20 lần chạy. (b) 30 phút so với tới 2997 phút, khoảng 50 giờ.
+:::
+
+::: solution exr:gop-bisect-count
+(a) Số lần chạy là $k$ nhỏ nhất có $2^k \ge N$. Với $N = 20$, $2^5 = 32$ và $2^4 = 16$, nên cần 5 lần chạy. Với $N = 1000$, $2^{10} = 1024$, nên cần 10 lần chạy. Với $N = 10^6$, $2^{20} = 1\,048\,576$, nên cần 20 lần chạy. (b) Phép chia đôi mất $10 \times 3 = 30$ phút. Thử từng commit một cần tới 999 lần chạy, vì commit cuối đã biết là thất bại, và $999 \times 3 = 2997$ phút, khoảng 50 giờ.
+:::
+
+::: answer exr:gop-version-a
+(a) Nó trả về 0,6 s so với $T = \qty{0.403924}{s}$. (b) Sai số 0,196076 s của nó qua được dung sai 0,2 s và không qua được cửa sổ từ 0,1 đến 0,112379 s. (c) Kiểm thử cửa sổ với trường hợp này; các tỉ số của `TestOrder` nhảy lung tung và thất bại do tình cờ, không phải do thiết kế.
+:::
+
+::: solution exr:gop-version-a
+(a) Các trạng thái là $(0; 0{,}8; 0)$, rồi $(0{,}2; 0{,}8; -1{,}96133)$, rồi $(0{,}4; 0{,}407734; -3{,}92266)$, rồi $(0{,}6; -0{,}376798; -5{,}88399)$, theo s, m và m/s. Trạng thái đầu tiên nằm tại hoặc dưới mặt đất ở 0,6 s. (b) $T = \sqrt{1{,}6/9{,}80665} = \qty{0.403924}{s}$, nên $e = \qty{0.196076}{s}$. Giá trị đó nhỏ hơn $\Delta t = \qty{0.2}{s}$, nên dung sai qua được. Cửa sổ của @eq:gop-bound đi từ 0,1 s tới $0{,}1 + 0{,}04/(8 \times 0{,}403924) = \qty{0.112379}{s}$, nên cửa sổ không qua được. (c) Chép `TestLateLanding` và cho nó cả hai đầu của cửa sổ: với `T := FallTime(h, gn)`, báo thất bại khi `e < dt/2 || e > dt/2+dt*dt/(8*T)`, với $h = 0{,}8$ m và $\Delta t = 0{,}2$ s. Gọi tên lỗi trong lời chú thích của nó. Sai số của phiên bản A phụ thuộc vào chỗ mặt đất rơi vào trong bước cuối, nên các tỉ số của `TestOrder` nhảy giữa 1,000 và 3,323. Nó thất bại ở `TestOrder` chỉ vì tình cờ có một tỉ số rời khỏi dải quanh 2. Một phép kiểm thử hồi quy nên thất bại vì đúng lí do mà nó gọi tên.
+:::
+
+::: answer exr:gop-drop-air
+(a) Lực cản thêm gia tốc $k g^2 t^2$, nên vận tốc tăng thêm $k g^2 t^3/3$ và độ cao tăng thêm $k g^2 t^4/12$. (b) Chia độ cao đó tại $T$ cho tốc độ $gT$. (c) $v_\mathrm{t} = \qty{16.1}{m/s}$ và độ trễ là 2,04 ms; tốc độ khi chạm đệm, 3,96 m/s, nhỏ so với $v_\mathrm{t}$.
+:::
+
+::: solution exr:gop-drop-air
+(a) Với $\dot{y} = -gt$, số hạng lực cản là $k g^2 t^2$, hướng lên. Lấy tích phân hai lần từ trạng thái nghỉ, độ thay đổi vận tốc là $k g^2 t^3/3$ và độ thay đổi độ cao là $k g^2 t^4/12$. (b) Tại thời điểm $T$ của chuyển động rơi tự do, điện thoại vẫn còn cao hơn đệm $k g^2 T^4/12$. Nó chuyển động với tốc độ $gT$, nên cần thêm $\delta T = k g T^3/12 = g^2 T^3/(12 v_\mathrm{t}^2)$. (c) Ở tốc độ giới hạn, lực cản $\tfrac12 \rho C_\mathrm{d} A v_\mathrm{t}^2$ bằng $mg$, nên $v_\mathrm{t} = \sqrt{2mg/(\rho C_\mathrm{d} A)} = \sqrt{2 \times 0{,}2 \times 9{,}80665/(1{,}2 \times 1{,}2 \times 0{,}0105)} = \qty{16.107}{m/s}$. Với $T = \qty{0.403924}{s}$, $\delta T = 9{,}80665^2 \times 0{,}403924^3/(12 \times 16{,}107^2) = \qty{2.04}{ms}$. Bước (a) cần lực cản nhỏ so với trọng lượng, tức là $\lvert \dot{y} \rvert \ll v_\mathrm{t}$. Điện thoại đạt $\sqrt{2gh} = \qty{3.96}{m/s}$, khi đó lực cản bằng $(3{,}96/16{,}107)^2 = 0{,}06$ trọng lượng, nên ước lượng đúng tới vài phần trăm.
+:::
+
+::: hint exr:gop-drop-air
+Số hạng lực cản nhỏ, nên trong nó bạn có thể dùng vận tốc của chuyển động rơi tự do. Lấy tích phân gia tốc thêm vào hai lần, rồi hỏi điện thoại cần bao lâu để đi hết độ cao thêm đó.
 :::

@@ -41,7 +41,7 @@ phbFigure("wth-dew-point", (function () {
       out.push(tx("num", X0 + 6, YT + 10, it("p") + " (hPa)", "start"));
       for (k = 0; k <= 80; k++) pts.push(f(PX(k / 2)) + "," + f(PY(es(k / 2))));
       out.push('<polyline class="path" points="' + pts.join(" ") + '"/>');
-      out.push(tx("lab a", PX(34), PY(es(38)), it("p") + sub("s") + "(" + it("T") + ")", "end"));
+      out.push(tx("num", PX(34), PY(es(38)), it("p") + sub("s") + "(" + it("T") + ")", "end"));
       var xa = PX(v.T), ya = PY(m.pv), xd = PX(Math.max(m.td, 0));
       out.push(ln("ref", xa, PY(m.ps), xa, ya));
       if (m.td >= 0) out.push(ln("ref", xa, ya, xd, ya), ln("ref", xd, ya, xd, YB));

@@ -1,0 +1,67 @@
+# T1, chapter 3, fig:hwk-two-paths. A monatomic ideal gas goes from 1.0 L and 100 kPa to 2.0 L and 200 kPa: at 1.0 L
+# to the pressure of the first slider, out at that pressure to the volume of the second, then to 200 kPa and out to
+# 2.0 L. The gas does the work under its path (eq:hwk-work), U = 3/2 p V changes by 450 J on every path, and Q follows
+# from the first law. The start values give path (a) of the still picture figs/T1/t1-03-two-paths.py and
+# ex:hwk-two-paths; 100 kPa and 2.0 L give path (b).
+inputs:
+  - key: pm
+    label:
+      en: "Pressure of the first level part (kPa)"
+      vi: "Áp suất của đoạn ngang thứ nhất (kPa)"
+    min: 50
+    max: 250
+    step: 10
+    start: 200
+  - key: vs
+    label:
+      en: "Volume where that part ends (L)"
+      vi: "Thể tích ở cuối đoạn ngang đó (L)"
+    min: 1
+    max: 2
+    step: 0.1
+    start: 2
+readout:
+  - key: W
+    label:
+      en: "Work on the gas, <var>W</var>"
+      vi: "Công thực hiện lên khí, <var>W</var>"
+    unit: "J"
+    digits: 0
+  - key: Q
+    label:
+      en: "Heat into the gas, <var>Q</var>"
+      vi: "Nhiệt truyền vào khí, <var>Q</var>"
+    unit: "J"
+    digits: 0
+  - key: dU
+    label:
+      en: "Change of the internal energy, Δ<var>U</var>"
+      vi: "Độ biến thiên nội năng, Δ<var>U</var>"
+    unit: "J"
+    digits: 0
+say:
+  up-first:
+    en: "Up first, then out at 200 kPa: the gas does {out} J of work and takes in {Q} J of heat."
+    vi: "Lên trước, rồi giãn nở ở 200 kPa: khí sinh công {out} J và nhận {Q} J nhiệt."
+  right-first:
+    en: "Out first at 100 kPa, then up: the gas does {out} J of work and takes in {Q} J of heat. The internal energy still rises by {dU} J."
+    vi: "Giãn nở trước ở 100 kPa, rồi đi lên: khí sinh công {out} J và nhận {Q} J nhiệt. Nội năng vẫn tăng {dU} J."
+  other:
+    en: "On this path the gas does {out} J of work and takes in {Q} J of heat. Their difference is {dU} J, as on every path from 1 to 2."
+    vi: "Trên đường này khí sinh công {out} J và nhận {Q} J nhiệt. Hiệu của chúng là {dU} J, như trên mọi đường từ 1 đến 2."
+checks:
+  # path (a) of ex:hwk-two-paths: W = -200 J and Q = 650 J
+  - in: {}
+    out: {W: -200, Q: 650, dU: 450, out: 200, say: up-first}
+  # path (b) of ex:hwk-two-paths: W = -100 J and Q = 550 J
+  - in: {pm: 100}
+    out: {W: -100, Q: 550, dU: 450, out: 100, say: right-first}
+  # a stair of two steps: 150 kPa to 1.5 L, then 200 kPa: 75 + 100 = 175 J
+  - in: {pm: 150, vs: 1.5}
+    out: {W: -175, Q: 625, dU: 450, out: 175, say: other}
+  # a detour below: 50 kPa to 2.0 L gives 50 J, and the same change of U
+  - in: {pm: 50}
+    out: {W: -50, Q: 500, dU: 450, out: 50, say: other}
+  # with no first level part the path is (a) again
+  - in: {pm: 150, vs: 1}
+    out: {W: -200, Q: 650, dU: 450, out: 200, say: up-first}

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/01-temperature/08-tem-misconceptions.md
-source_hash: "ccc15498"
+source_hash: "e652fa81"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Các nhiệt kế khớp nhau tại các điểm cố định của chúng, vì 
 :::
 
 ::: misconception mis:tem-zero-coldest (Không độ Celsius là lạnh nhất, và có thể đạt đến không kelvin)
-Không độ Celsius là nơi nước đá tan, một lựa chọn của Celsius. Nước đá trộn muối đạt đến khoảng \qty{-20}{°C}, và nitơ lỏng sôi ở \qty{-196}{°C}. Đường thẳng của một chất khí ở thể tích cố định chỉ xuống thấp hơn nhiều, đến \qty{-273.15}{°C} (@sec:tem-absolute-zero), và cái bình của @lab:tem-jar-zero tìm được \qty{-272.4}{°C} với độ bất định \qty{2.3}{K}. Điểm đó là một giới hạn. Các phòng thí nghiệm đã làm lạnh một khí nguyên tử đến \qty{0.45}{nK} (@fig:tem-ladder), nhưng mỗi bước làm lạnh chỉ đi xuống được một bước nhỏ hơn, và không phòng thí nghiệm nào đạt đến không. Chương 14 nói vì sao.
+Không độ Celsius là nơi nước đá tan, một lựa chọn của Celsius. Nước đá trộn muối đạt đến khoảng \qty{-20}{°C}, và nitơ lỏng sôi ở \qty{-196}{°C}. Đường thẳng của một chất khí ở thể tích cố định chỉ xuống thấp hơn nhiều, đến \qty{-273.15}{°C} (@sec:tem-absolute-zero), và cái bình của @lab:tem-jar-zero tìm được \qty{-272.4}{°C} với độ bất định \qty{2.3}{K}. Điểm đó là một giới hạn. Các phòng thí nghiệm đã làm lạnh một khí nguyên tử đến \qty{0.45}{nK} (@fig:tem-ladder), nhưng mỗi lần làm lạnh lại hạ được ít hơn lần trước, và không phòng thí nghiệm nào đạt đến không. Chương 14 nói vì sao.
 :::
 
 ::: misconception mis:tem-twice (Hai mươi độ Celsius nóng gấp đôi mười độ)
