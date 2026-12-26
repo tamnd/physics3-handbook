@@ -1,12 +1,12 @@
 ---
 title: Tính kết hợp
 source: content/E3-optics/08-coherence/index.md
-source_hash: "8d3658ce"
+source_hash: "5b6315dd"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy thắp hai ngọn nến cạnh nhau trong phòng tối và giữ tấm bìa trắng trước chúng. Tấm bìa được chiếu sáng đều, không có dải sáng và dải tối nào, dù ngọn lửa đứng yên đến đâu. Giờ hãy gửi ánh sáng của LED trắng vào giao thoa kế Michelson của Chương 7. Vân xuất hiện, nhưng chỉ khi hai nhánh bằng nhau với sai lệch vài micrômét (@fig:coh-opening). Thay LED bằng bút laser, các vân vẫn còn khi một nhánh dài thêm nhiều milimét.
+Hãy thắp hai ngọn nến cạnh nhau trong phòng tối và giữ tấm bìa trắng trước chúng. Tấm bìa được chiếu sáng đều, không có dải sáng và dải tối nào, dù ngọn lửa đứng yên đến đâu. Giờ hãy gửi ánh sáng của LED trắng vào giao thoa kế Michelson của Chương 7. Vân xuất hiện, nhưng chỉ khi hai nhánh bằng nhau với sai lệch vài micrômét (@fig:coh-opening). Thay LED bằng bút laser, các vân vẫn còn ngay cả khi một nhánh dài thêm một phần mười milimét.
 
 ::: figure fig:coh-opening {fig=e3-08-opening width=1}
 Vân bền và vân mờ dần. (a) Độ rọi năng lượng ở tâm giao thoa kế Michelson chiếu bằng bút laser, theo độ dịch của một gương. Các vân giữ nguyên độ tương phản trên cả quãng \qty{40}{\micro m}. (b) Cũng vậy với LED trắng: vài vân sáng và tối gần chỗ hai đường đi bằng nhau, và màu xám đều ở hai bên.

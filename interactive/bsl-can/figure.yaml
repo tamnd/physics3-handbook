@@ -1,0 +1,49 @@
+# F4, chapter 10, fig:bsl-can. The can of ex:bsl-can, 7.4 cm across, filled at 70 °C and heating in a retort at
+# 121 °C, by eq:bsl-cylinder-heat with thirty modes. The reader moves the time from 1 to 100 min and reads the
+# temperature at the centre and halfway out. At the start, t = 69 min, it is the still picture figs/F4/f4-10-can.py:
+# its panel (b), and its last curve of panel (a).
+inputs:
+  - key: t
+    label:
+      en: "Time <var>t</var> in the retort (min)"
+      vi: "Thời gian <var>t</var> trong nồi tiệt trùng (phút)"
+    min: 1
+    max: 100
+    step: 1
+    start: 69
+readout:
+  - key: centre
+    label:
+      en: "<var>T</var> at the centre (dot)"
+      vi: "<var>T</var> ở tâm (chấm đặc)"
+    unit: "°C"
+    digits: 1
+  - key: half
+    label:
+      en: "<var>T</var> halfway out (ring)"
+      vi: "<var>T</var> ở nửa đường ra vành (chấm rỗng)"
+    unit: "°C"
+    digits: 1
+say:
+  early:
+    en: "Computed from the formula. The heat has not reached the centre yet. It is still at its start, 70 °C, while the purée near the wall is already hot."
+    vi: "Tính từ công thức. Nhiệt chưa tới tâm. Tâm vẫn ở nhiệt độ ban đầu, 70 °C, trong khi thực phẩm nghiền sát thành lon đã nóng."
+  heating:
+    en: "Computed from the formula. The centre is still below 115 °C, the temperature the canner waits for. It gets there at 68.7 min."
+    vi: "Tính từ công thức. Tâm vẫn dưới 115 °C, nhiệt độ mà người đóng hộp chờ. Tâm đạt mức đó ở phút 68,7."
+  done:
+    en: "Computed from the formula. The centre has passed 115 °C, which it reached at 68.7 min. The last six degrees close more and more slowly."
+    vi: "Tính từ công thức. Tâm đã vượt 115 °C, mức nó đạt ở phút 68,7. Sáu độ cuối cùng khép lại ngày càng chậm."
+# ex:bsl-can and figs/F4/f4-10-can.py: the centre at 70.0, 83.8, 103.2 and 115.1 °C after 5, 20, 40 and 69 min, and
+# 115 °C at 68.7 min. The first mode alone at 30 min is within 0.2 °C of the full sum, 95.0 °C.
+checks:
+  - in: {t: 69}
+    out: {centre: 115.07186780393991, half: 117.02852272541494, say: done}
+  - in: {t: 5}
+    out: {centre: 70.0492704396536, say: heating}
+  - in: {t: 20}
+    out: {centre: 83.79214285207513, say: heating}
+  - in: {t: 40}
+    out: {centre: 103.1629882584716, half: 109.03537912052987, say: heating}
+  - in: {t: 1}
+    out: {centre: 70.00000000000007, say: early}

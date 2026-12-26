@@ -118,7 +118,7 @@ For one square metre the resistances are \qty{0.13}{m^2 K/W} inside, $0.30/0.19 
 :::
 
 ::: answer exr:htr-tongue
-(a) \qty{-12.5}{°C} for steel and \qty{19}{°C} for oak. (b) It freezes on the steel and stays liquid on the wood.
+(a) \qty{-12.5}{°C} for steel and \qty{19}{°C} for oak. (b) It freezes on the steel and stays liquid on the wood. (c) The ice grips the pits of the metal and the bumps of the tongue, and it is stronger than the skin.
 :::
 
 ::: solution exr:htr-tongue

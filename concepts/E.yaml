@@ -1021,6 +1021,81 @@
     vi: bộ lọc thông thấp
   home: E1/06-current/05-cur-rc
   prerequisites: [time-constant]
+# E2 Electronics
+# The circuit ideas of E2 (docs/plan/volumes/E2.md). E1 homes resistance, Ohm's law, the emf, the internal resistance,
+# the rules of Kirchhoff, the divider, the meters, capacitance and impedance; E2 recalls them and homes what comes after.
+- id: ideal-voltage-source
+  term:
+    en: ideal voltage source
+    vi: nguồn áp lí tưởng
+  home: E2/01-circuits-as-models/01-ckt-parts-as-models
+  prerequisites: [electromotive-force, terminal-voltage]
+- id: ideal-current-source
+  term:
+    en: ideal current source
+    vi: nguồn dòng lí tưởng
+  home: E2/01-circuits-as-models/01-ckt-parts-as-models
+  prerequisites: [electric-current, ideal-voltage-source]
+- id: load-line
+  term:
+    en: load line
+    vi: đường tải
+  home: E2/01-circuits-as-models/01-ckt-parts-as-models
+  prerequisites: [terminal-voltage, internal-resistance]
+- id: operating-point
+  term:
+    en: operating point
+    vi: điểm làm việc
+  home: E2/01-circuits-as-models/01-ckt-parts-as-models
+  prerequisites: [load-line]
+- id: reference-node
+  term:
+    en: reference node
+    vi: nút gốc
+  home: E2/01-circuits-as-models/02-ckt-node-voltages
+  prerequisites: [electric-potential, junction-rule]
+- id: conductance
+  term:
+    en: conductance
+    vi: điện dẫn
+  home: E2/01-circuits-as-models/02-ckt-node-voltages
+  prerequisites: [resistance]
+- id: node-voltage-method
+  term:
+    en: node-voltage method
+    vi: phương pháp điện thế nút
+  home: E2/01-circuits-as-models/02-ckt-node-voltages
+  prerequisites: [reference-node, conductance, junction-rule]
+- id: linear-circuit
+  term:
+    en: linear circuit
+    vi: mạch tuyến tính
+  home: E2/01-circuits-as-models/02-ckt-node-voltages
+  prerequisites: [node-voltage-method, superposition-principle]
+- id: wheatstone-bridge
+  term:
+    en: Wheatstone bridge
+    vi: cầu Wheatstone
+  home: E2/01-circuits-as-models/02-ckt-node-voltages
+  prerequisites: [voltage-divider, node-voltage-method]
+- id: thevenins-theorem
+  term:
+    en: "Thévenin's theorem"
+    vi: định lí Thévenin
+  home: E2/01-circuits-as-models/03-ckt-thevenin
+  prerequisites: [linear-circuit, ideal-voltage-source, equivalent-resistance]
+- id: open-circuit-voltage
+  term:
+    en: open-circuit voltage
+    vi: điện áp hở mạch
+  home: E2/01-circuits-as-models/03-ckt-thevenin
+  prerequisites: [terminal-voltage]
+- id: short-circuit-current
+  term:
+    en: short-circuit current
+    vi: dòng đoản mạch
+  home: E2/01-circuits-as-models/03-ckt-thevenin
+  prerequisites: [electric-current, internal-resistance]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).

@@ -1,7 +1,7 @@
 ---
 title: Những tọa độ phù hợp
 source: content/M3-analytical-mechanics/01-constraints/02-cns-generalized-coordinates.md
-source_hash: "b9e347bb"
+source_hash: "888183f9"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -110,9 +110,11 @@ Hạt cườm trên vòng, theo hai cách. Bên trái: bằng các định luậ
 
 Lực đẩy của dây, $F_\mathrm{N} = mg(2 + 3\cos\theta)$, trả lời câu hỏi dự đoán (@fig:cns-hoop-force). Ở đỉnh, $\theta = \pi$, nó bằng $-mg$: dây đẩy ra ngoài, mà ở đỉnh là hướng lên, và đỡ hạt cườm chống lại trọng lượng. Ở đáy, $\theta = 0$, nó bằng $5mg$, hướng lên về phía tâm. Nó đổi dấu khi $\cos\theta = -2/3$, tức là $48{,}2^\circ$ tính từ đỉnh, ở độ cao $2R/3$ trên tâm. Nhiều người đọc đoán $90^\circ$, cạnh bên của vòng. Ở cạnh bên lực đẩy bằng $2mg$ hướng vào trong, vì hạt cườm cần một lực hướng vào tâm để đổi hướng.
 
-::: figure fig:cns-hoop-force {fig=m3-01-hoop-force width=0.75}
+::: figure fig:cns-hoop-force {fig=m3-01-hoop-force interactive=cns-hoop width=0.75}
 Lực đẩy của dây lên hạt cườm, theo đơn vị trọng lượng, theo góc tính từ điểm thấp nhất, với hạt cườm được thả từ trạng thái nghỉ ở đỉnh. Nó bằng $-1$ ở đỉnh (hướng ra ngoài), bằng không tại $48{,}2^\circ$ tính từ đỉnh, bằng $2$ ở cạnh bên và $5$ ở đáy.
 :::
+
+Trong phiên bản chuyển động của @fig:cns-hoop-force, một thanh trượt đặt điểm mà hạt cườm bắt đầu từ trạng thái nghỉ, và một thanh trượt thứ hai dời hạt cườm quanh vòng dây. Hình cho lực đẩy của dây và tốc độ, và đồ thị của nó cho thấy chỗ lực đẩy đổi dấu.
 
 ::: check chk:cns-coordinates
 1. Một hạt cườm trượt trên một sợi dây uốn theo đường cong $y = x^2/(2a)$. Dùng $x$ làm tọa độ suy rộng của nó, và chứng minh rằng $K = \tfrac12 m(1 + x^2/a^2)\dot x^2$.

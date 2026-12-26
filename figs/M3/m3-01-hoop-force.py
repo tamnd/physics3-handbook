@@ -25,9 +25,9 @@ def force(c):
     c.segment(f(0, 0), f(180, 0), color="muted", width=style.CTRL)
     f.curve(lambda d: 2 + 3 * math.cos(math.radians(d)), 0, 180, color="accent")
     for d, val, name, pos in ((0, 5, "bottom", "above right"), (90, 2, "side", "above right"),
-                              (ZERO, 0, r"$48.2^\circ$ from the top", "above right"),
+                              (ZERO, 0, r"$48.2^\circ$ from the top", "below left"),
                               (180, -1, "top", "above right")):
         f.point(d, val, color="accent")
-        c.text(f(d, val), name, pos=pos, gap=3)
+        c.text(f(d, val), name, pos=pos, gap=3, halo=True)
     c.text(f(25, -0.7), "outward", pos="right", color="muted")
     c.text(f(25, 0.7), "inward", pos="right", color="muted")

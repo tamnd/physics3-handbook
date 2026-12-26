@@ -13,12 +13,12 @@ Michelson dựng giao thoa kế để tìm chuyển động của Trái Đất, 
 :::
 
 ::: note {for=history}
-Trong nửa thế kỉ sau Michelson, không ai biến được toàn bộ giao thoa đồ thành phổ. Phép biến đổi cần quá nhiều phép tính. Các phổ kế hồng ngoại loại này phổ biến vào những năm 1960 và 1970, nhờ các máy tính nhỏ và biến đổi Fourier nhanh. Năm 1963, Magyar và Mandel ghi được vân từ hai laser hồng ngọc độc lập, bằng ống ảnh và các xung ngắn [@magyar1963]. Các vân của họ dịch chuyển từ xung này sang xung khác, như @sec:coh-wave-trains đã nói.
+Trong nửa thế kỉ sau Michelson, không ai biến được toàn bộ giao thoa đồ thành phổ. Phép biến đổi cần quá nhiều phép tính. Các máy quang phổ hồng ngoại loại này phổ biến vào những năm 1960 và 1970, nhờ các máy tính nhỏ và biến đổi Fourier nhanh. Năm 1963, Magyar và Mandel ghi được vân từ hai laser hồng ngọc độc lập, bằng ống ảnh và các xung ngắn [@magyar1963]. Các vân của họ dịch chuyển từ xung này sang xung khác, như @sec:coh-wave-trains đã nói.
 :::
 
 ## Đi tiếp đến đâu
 
-Phần còn lại của chương này chuyển từ thời gian sang không gian. Kích thước của nguồn quyết định hai lỗ nhỏ có thể cách nhau bao xa mà vẫn cho vân. Các đốm sáng lấm tấm trên vết laser cũng đến từ cùng hiện tượng vật lí đó. Chương 9 tạo ra vân từ nhiều chùm sáng, và các vân này cho vạch sắc nét hơn hai chùm rất nhiều. Chương 12 đo phổ bằng cách tử, cách thứ hai để tách ánh sáng thành các màu. Q1 giải thích độ rộng của vạch phổ từ thời gian sống của trạng thái kích thích. Chuyển động và va chạm của các nguyên tử cũng làm vạch rộng ra. F4 trình bày biến đổi Fourier và quy tắc rằng tín hiệu ngắn có dải tần rộng.
+Phần còn lại của chương này chuyển từ thời gian sang không gian. Kích thước của nguồn quyết định hai lỗ kim có thể cách nhau bao xa mà vẫn cho vân. Các đốm sáng lấm tấm trên vết laser cũng đến từ cùng hiện tượng vật lí đó. Chương 9 tạo ra vân từ nhiều chùm sáng, và các vân này cho vạch sắc nét hơn hai chùm rất nhiều. Chương 12 đo phổ bằng cách tử, cách thứ hai để tách ánh sáng thành các màu. Q1 giải thích độ rộng của vạch phổ từ thời gian sống của trạng thái kích thích. Chuyển động và va chạm của các nguyên tử cũng làm vạch rộng ra. F4 trình bày biến đổi Fourier và quy tắc rằng tín hiệu ngắn có dải tần rộng.
 
 ## Dữ liệu
 

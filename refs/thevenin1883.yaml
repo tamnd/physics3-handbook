@@ -1,0 +1,11 @@
+key: thevenin1883
+type: article
+authors: [Léon Thévenin]
+title: Sur un nouveau théorème d'électricité dynamique
+journal: "Comptes rendus hebdomadaires des séances de l'Académie des sciences"
+publisher: Gauthier-Villars
+volume: 97
+year: 1883
+pages: 159-161
+open: true
+note: "Thévenin's note of 1883: a network of sources and conductors acts on a conductor joined between two of its points as one source, whose voltage is the voltage between the points before the joining, in series with the resistance of the network seen from those points. He wrote it for the networks of telegraph lines. Public domain."

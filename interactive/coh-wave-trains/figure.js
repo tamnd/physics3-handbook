@@ -38,7 +38,7 @@ phbFigure("coh-wave-trains", (function () {
     var out = [], x0 = PX[0], x1 = PX[1], k, n = DM * 24;
     function X(q) { return x0 + (x1 - x0) * q / DM; }
     function Y(y) { return PB - (PB - PT) * y / YM; }
-    out.push(tx("lab", 10, 16, it("I") + "/2" + sym("I", "1")));
+    out.push(tx("num", 10, 16, it("I") + "/2" + sym("I", "1")));
     // text with a subscript is placed from its start (an estimate of its width), not by its end or middle
     out.push(tx("lab", x1 - 62, 16, sym("τ", "0") + " = " + t.num(v.tau0, 0) + "/" + sym("ν", "0")));
     // grey lines at tau0, 2 tau0 and 3 tau0, named above the plot when they are far enough apart

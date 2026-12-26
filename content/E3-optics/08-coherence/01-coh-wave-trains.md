@@ -62,7 +62,7 @@ Collisions in a sodium lamp cut the trains to a mean length of $\tau_0 = \qty{0.
 
 ## Two sources that do not keep step
 
-Two candles are two sources, and each has its own trains. Their phases jump independently. So the phase difference $\delta$ of their light at a point takes a new random value about once in a coherence time. Then $\langle\cos\delta\rangle = 0$ by @der:coh-mean-cos, and the irradiances add. In fact the light of two candles does form fringes for an instant. But the fringes move to a new place each nanosecond or so. The eye adds about $10^{8}$ of them in a twentieth of a second (@fig:coh-two-sources).
+Two candles are two sources, and each has its own trains. Their phases jump independently. So the phase difference $\delta$ of their light at a point takes a new random value about once in a coherence time. Then $\langle\cos\delta\rangle = 0$ by @der:coh-mean-cos, and the irradiances add. In fact the light of two sources does form fringes for an instant. But the fringes move to a new place about once in a coherence time. For two sodium lamps this is a fraction of a nanosecond, and the eye adds more than $10^{8}$ patterns in a twentieth of a second (@fig:coh-two-sources). The light of a candle keeps its phase for only a few femtoseconds, so its fringes move far more often still.
 
 ::: figure fig:coh-two-sources {fig=e3-08-two-sources width=1}
 A simulated model of the light of two independent sources on a screen, not measured data. (a) The irradiance across the screen at three moments, each a coherence time apart: fringes with the same spacing at three random places. (b) The mean over 1000 coherence times: the fringes are gone, and the screen has the sum $I_1 + I_2$ everywhere.
