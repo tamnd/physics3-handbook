@@ -20,7 +20,7 @@ The slide of the lab. (a) The two blades, one shifted along the other, seen from
 1. Paint one side of the slide with a thin, even coat, and let it dry overnight. Hold it against a lamp: you must not see the lamp through it.
 2. An adult puts the two blades flat together, shifts one by $\qty{8}{mm}$ along the other, and tapes them together above the edges. Both edges must touch a flat table at the same time.
 3. Lay the slide on the table, paint up, and the ruler on it along the long side. Draw the pair of blades once along the ruler, for about $\qty{10}{mm}$, with light pressure. The edge of a blade is about $\qty{37}{mm}$ long, so the lines become about $\qty{47}{mm}$ long.
-4. Look through the slide at a bright sky, never at the Sun. You should see one thin line at each end, and a double line between them.
+4. Turn your back to the Sun and look through the slide at a bright part of the sky. You should see one thin line at each end, and a double line between them.
 
 *Set up.* @fig:wfn-lab-setup shows it from the side.
 

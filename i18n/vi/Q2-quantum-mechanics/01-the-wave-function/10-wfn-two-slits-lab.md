@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đóng khe này, rồi khe kia"
 source: content/Q2-quantum-mechanics/01-the-wave-function/10-wfn-two-slits-lab.md
-source_hash: "f5dad171"
+source_hash: "a821e461"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Lam kính của bài thực hành. (a) Hai lưỡi dao, lưỡi này lệch dọ
 1. Sơn một mặt của lam kính một lớp mỏng và đều, rồi để khô qua đêm. Giơ nó lên trước một ngọn đèn: bạn không được nhìn thấy đèn qua lớp sơn.
 2. Một người lớn áp sát hai lưỡi dao vào nhau, đẩy lưỡi này lệch $\qty{8}{mm}$ dọc theo lưỡi kia, rồi dán băng dính giữ chúng ở phía trên cạnh sắc. Khi đặt lên mặt bàn phẳng, cả hai cạnh sắc phải cùng chạm bàn.
 3. Đặt lam kính lên bàn, mặt sơn hướng lên, và đặt thước lên trên, dọc theo cạnh dài. Kéo cặp lưỡi dao một lần dọc theo thước, khoảng $\qty{10}{mm}$, ấn nhẹ tay. Cạnh của một lưỡi dao dài khoảng $\qty{37}{mm}$, nên các đường rạch dài khoảng $\qty{47}{mm}$.
-4. Nhìn bầu trời sáng qua lam kính, không bao giờ nhìn Mặt Trời. Bạn phải thấy một đường mảnh ở mỗi đầu, và một đường kép ở giữa.
+4. Quay lưng về phía Mặt Trời và nhìn một khoảng trời sáng qua lam kính. Bạn phải thấy một đường mảnh ở mỗi đầu, và một đường kép ở giữa.
 
 *Lắp đặt.* @fig:wfn-lab-setup vẽ thí nghiệm nhìn từ bên cạnh.
 

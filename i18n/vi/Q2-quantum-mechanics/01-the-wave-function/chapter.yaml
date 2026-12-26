@@ -1,9 +1,9 @@
 source: content/Q2-quantum-mechanics/01-the-wave-function/chapter.yaml
-source_hash: "0b8cebeb"
+source_hash: "4580d96e"
 translator: agent
 reviewed_by: ""
 title: Hàm sóng và ý nghĩa của nó
-budget: 40
+budget: 54
 concepts: [relative-phase, probability-density, expectation-value, probability-current, momentum-space-wave-function, momentum-operator, ehrenfest-theorem]
 figures: [q2-01-opening, q2-01-three-curves, q2-01-arrows, q2-01-phase-shift, q2-01-dots, q2-01-strip, q2-01-histogram, q2-01-states, q2-01-plane-wave, q2-01-shutters, q2-01-kappa, q2-01-balance, q2-01-measurements, q2-01-two-humps, q2-01-flow, q2-01-packet, q2-01-two-way, q2-01-far-screen, q2-01-momentum, q2-01-slope, q2-01-hill, q2-01-lab-slide, q2-01-lab-setup, q2-01-lab-patterns, q2-01-ex-unequal, q2-01-ex-tube, q2-01-ex-density, q2-01-ex-tent, q2-01-ex-two-boxes, q2-01-ex-marks]
 sims: []
