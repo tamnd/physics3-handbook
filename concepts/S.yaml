@@ -807,3 +807,9 @@
     vi: hệ số phục hồi
   home: S15/07-momentum-is-conserved/04-mom-restitution
   prerequisites: [elastic-collision-s15, inelastic-collision-s15]
+- id: recoil-s15
+  term:
+    en: recoil
+    vi: sự giật lùi
+  home: S15/07-momentum-is-conserved/05-mom-recoil
+  prerequisites: [conservation-of-momentum-s15, closed-system]

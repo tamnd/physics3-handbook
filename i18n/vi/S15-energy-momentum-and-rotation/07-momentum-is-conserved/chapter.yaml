@@ -1,9 +1,9 @@
 title: Bảo toàn động lượng
 budget: 28
-concepts: [closed-system, conservation-of-momentum-s15, inelastic-collision-s15, perfectly-inelastic-collision-s15, elastic-collision-s15, coefficient-of-restitution-s15]
+concepts: [closed-system, conservation-of-momentum-s15, inelastic-collision-s15, perfectly-inelastic-collision-s15, elastic-collision-s15, coefficient-of-restitution-s15, recoil-s15]
 figures: []
 sims: []
-data: []
+data: [dart-dimorphos]
 sources: [urone2022]
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/chapter.yaml
 source_hash: "00000000"

@@ -17,10 +17,11 @@ import math
 
 try:
     import numpy as np
-    from phb.figlib import physics as ph
     from _s15_03a import open_arrow
+    from phb.figlib import physics as ph
+    from phb.figlib import style
 except ImportError:  # the numbers below need none of them
-    np = ph = open_arrow = None
+    np = ph = style = open_arrow = None
 
 G = 9.81
 
@@ -71,6 +72,7 @@ for _f, (_m1, _m2) in ((1 / 3, (TC_M1, TC_M2)), (0.5, (1.0, 1.0)), (2 / 3, (EL_M
     _u1, _u2 = elastic(_m1, _m2, 1.0)
     assert abs(ratios(_f)[0] - _u1) < 1e-12 and abs(ratios(_f)[1] - _u2) < 1e-12
 assert abs(TC_U1 / TC_V1 - ratios(1 / 3)[0]) < 1e-12 and abs(EL_U2 / EL_V1 - ratios(2 / 3)[1]) < 1e-12
+MR_DOTS = (1 / 3, 0.5, 2 / 3)                     # the dots of fig:mom-mass-ratio
 _u1, _u2 = elastic(1000.0, 1.0, 1.0)              # heavy on light: v2' near 2 v1
 assert f"{_u1:.3f}" == "0.998" and f"{_u2:.3f}" == "1.998"
 _u1, _u2 = elastic(1.0, 1000.0, 1.0)              # light on heavy: v1' near -v1
@@ -119,10 +121,10 @@ assert f"{CHK_RE[4][0]:.2f}" == "0.75" and f"{CHK_RE[4][1]:.3f}" == "0.785"
 
 
 # ---------------------------------------------------------------------------------------------- shapes
-CART_W, CART_H = 0.9, 0.38
+CART_W, CART_H = 0.8, 0.32
 
 
-def cart(c, x, y, label, w=CART_W, h=CART_H):
+def cart(c, x, y, label=None, w=CART_W, h=CART_H):
     """A cart on the track line y, its middle at x, in grey so that the accent stays free for momentum."""
     return ph.cart(c, (x, y), w, h, label=label, color="muted")
 
@@ -134,6 +136,26 @@ def velocity(c, x, y, v, k, label=None, pos="above"):
     open_arrow(c, (x, y), (x + k * v, y))
     if label:
         c.label((x + k * v / 2, y + 0.06), label, pos=pos, gap=2)
+
+
+def bars(c, x, y0, items, scale, w=0.22, total=None):
+    """Bars on the base line y0: items are (dx, value, label, fill), each bar w wide with its middle at x + dx,
+    scale units high for each unit of the value (down for a negative value), outlined in the colour of its fill
+    (the part before a "!"), with its label (math) below the bar or the base line. total draws a dashed grey line
+    at that value across the bars, the total that stays the same."""
+    lo = x + min(it[0] for it in items) - w / 2 - 0.08
+    hi = x + max(it[0] for it in items) + w / 2 + 0.08
+    for dx, v, label, fill in items:
+        a = x + dx - w / 2
+        if abs(v) > 1e-12:
+            c.path([(a, y0), (a + w, y0), (a + w, y0 + scale * v), (a, y0 + scale * v)], color=fill.split("!")[0],
+                   width=style.CTRL, closed=True, fill=fill)
+        if label:
+            c.label((x + dx, y0 + min(0.0, scale * v)), label, pos="below", gap=2)
+    c.path([(lo, y0), (hi, y0)], color="ink", width=style.AXIS)
+    if total is not None:
+        c.path([(lo, y0 + scale * total), (hi, y0 + scale * total)], color="muted", width=style.CONSTR,
+               dash="dashed")
 
 
 if __name__ == "__main__":
