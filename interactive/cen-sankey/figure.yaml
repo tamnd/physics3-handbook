@@ -1,0 +1,111 @@
+# S15, chapter 4, fig:cen-sankey (05-cen-energy-forms.md). The ball of ex:cen-bounce, m = 0.20 kg, let go from rest
+# 1.0 m above a hard floor (the level of zero), with the drag of the air left out. The slider n picks the bounce, and
+# the slider p sets the share of the energy that each bounce gives back, 60 % in the example, so the ball rises to
+# p times the height it fell from: 0.60 m, 0.36 m, 0.216 m and so on. The Sankey diagram of bounce n is drawn to
+# one scale for every bounce: the band of U_g that comes in, the band of U_g that comes back at the top of the
+# rebound, and the band that goes to thermal energy and sound. At the start values it is the still
+# figs/S15/s15-04-sankey.py: 1.962 J in, 1.1772 J back and 0.7848 J to thermal energy and sound.
+inputs:
+  - key: n
+    label:
+      en: "Bounce number, <var>n</var>"
+      vi: "Lần nảy thứ <var>n</var>"
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: p
+    label:
+      en: "Share of the energy that comes back in each bounce (%)"
+      vi: "Phần năng lượng trở lại sau mỗi lần nảy (%)"
+    min: 40
+    max: 100
+    step: 5
+    start: 60
+readout:
+  - key: hb
+    label:
+      en: "Height before the bounce"
+      vi: "Độ cao trước lần nảy"
+    unit: "m"
+    digits: 3
+  - key: ha
+    label:
+      en: "Height of the rebound"
+      vi: "Độ cao lần nảy lên"
+    unit: "m"
+    digits: 3
+  - key: Ein
+    label:
+      en: "Energy in, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var> before the bounce"
+      vi: "Năng lượng vào, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var> trước lần nảy"
+    unit: "J"
+    digits: 3
+  - key: Eback
+    label:
+      en: "Energy back, <var>U</var><sub>g</sub> at the top of the rebound"
+      vi: "Năng lượng trở lại, <var>U</var><sub>g</sub> ở đỉnh lần nảy lên"
+    unit: "J"
+    digits: 3
+  - key: Eth
+    label:
+      en: "To thermal energy and sound in this bounce"
+      vi: "Chuyển thành nhiệt năng và âm thanh trong lần nảy này"
+    unit: "J"
+    digits: 3
+  - key: Esum
+    label:
+      en: "To thermal energy and sound since the ball was let go"
+      vi: "Chuyển thành nhiệt năng và âm thanh kể từ lúc thả"
+    unit: "J"
+    digits: 3
+  - key: tot
+    label:
+      en: "Total, the energy back plus all the thermal energy and sound"
+      vi: "Tổng, năng lượng trở lại cộng toàn bộ nhiệt năng và âm thanh"
+    unit: "J"
+    digits: 3
+# The say is perfect when every bounce gives back 100 %; else first in the first bounce; else later. Each case
+# states that the total stays the same with the floor and the air in the system, and that the energy that does not
+# come back goes to thermal energy of the ball and the floor and to sound.
+say:
+  first:
+    en: "In the first bounce, {Ein} J comes in as gravitational potential energy, and {Eback} J comes back at the top of the rebound. The other {Eth} J goes to thermal energy of the ball and the floor, and to sound. With the floor and the air in the system, the total energy stays the same. So the two bands that leave add up to the band that comes in."
+    vi: "Trong lần nảy đầu tiên, {Ein} J đi vào dưới dạng thế năng trọng trường, và {Eback} J trở lại ở đỉnh lần nảy lên. Phần còn lại, {Eth} J, chuyển thành nhiệt năng của quả bóng và sàn, và thành âm thanh. Khi tính cả sàn và không khí vào hệ, tổng năng lượng giữ nguyên. Vì vậy, hai dải đi ra cộng lại bằng dải đi vào."
+  later:
+    en: "In bounce {n}, the ball falls from {hb} m and rises to {ha} m, so {Eback} J of the {Ein} J comes back. The other {Eth} J goes to thermal energy of the ball and the floor, and to sound. With the floor and the air in the system, the total energy stays {tot} J. Since the ball was let go, {Esum} J of it has gone to thermal energy and sound."
+    vi: "Ở lần nảy thứ {n}, quả bóng rơi từ {hb} m và nảy lên tới {ha} m, nên {Eback} J trong {Ein} J trở lại. Phần còn lại, {Eth} J, chuyển thành nhiệt năng của quả bóng và sàn, và thành âm thanh. Khi tính cả sàn và không khí vào hệ, tổng năng lượng giữ nguyên {tot} J. Kể từ lúc thả, {Esum} J trong số đó đã thành nhiệt năng và âm thanh."
+  perfect:
+    en: "With a perfect bounce, the ball rises back to {ha} m, and all {Ein} J comes back as gravitational potential energy. Nothing goes to thermal energy or sound, so the band does not split, and the total energy stays {tot} J."
+    vi: "Với một lần nảy hoàn hảo, quả bóng nảy lên lại tới {ha} m. Toàn bộ {Ein} J trở lại dưới dạng thế năng trọng trường. Không có phần nào thành nhiệt năng hay âm thanh, nên dải không tách ra, và tổng năng lượng giữ nguyên {tot} J."
+
+# The values, from python3 (~/physics3/s14/mb9/sankey_vals.py): h = (1.0 m) k^(n - 1), h' = (1.0 m) k^n with k = p / 100,
+# U_g = m g h with m = 0.20 kg and g = 9.81 m/s^2, the energy back m g h', the rest to thermal energy and sound, and
+# 1.962 J - m g h' in all since the let go.
+checks:
+  # the start values: ex:cen-bounce and the still, 1.962 J in, 1.1772 J back, 0.7848 J to thermal energy and sound
+  - in: {}
+    out: {hb: 1.0, ha: 0.6, Ein: 1.9620000000000002, Eback: 1.1772, Eth: 0.7848000000000002, Esum: 0.7848000000000002, tot: 1.9620000000000002, say: first}
+  # the next rebounds of the text, 0.36 m and 0.216 m
+  - in: {n: 2}
+    out: {hb: 0.6, ha: 0.36, Ein: 1.1772, Eback: 0.7063200000000001, Eth: 0.47087999999999997, Esum: 1.2556800000000001, tot: 1.9620000000000002, say: later}
+  - in: {n: 3}
+    out: {hb: 0.36, ha: 0.21599999999999997, Ein: 0.7063200000000001, Eback: 0.423792, Eth: 0.28252800000000006, Esum: 1.5382080000000002, say: later}
+  # the sixth bounce at 60 %
+  - in: {n: 6}
+    out: {hb: 0.07775999999999998, ha: 0.04665599999999999, Ein: 0.15256511999999997, Eback: 0.09153907199999999, Eth: 0.061026047999999986, Esum: 1.8704609280000002, tot: 1.9620000000000002, say: later}
+  # the bottom of the share slider, 40 %
+  - in: {p: 40}
+    out: {ha: 0.4, Ein: 1.9620000000000002, Eback: 0.7848000000000002, Eth: 1.1772, Esum: 1.1772, say: first}
+  - in: {n: 6, p: 40}
+    out: {hb: 0.010240000000000003, ha: 0.0040960000000000015, Ein: 0.020090880000000005, Eback: 0.008036352000000004, Eth: 0.012054528000000002, Esum: 1.9539636480000002, tot: 1.9620000000000002, say: later}
+  # a perfect bounce, 100 %: the ball comes back to 1.0 m, as the check of ex:cen-bounce says
+  - in: {p: 100}
+    out: {ha: 1.0, Ein: 1.9620000000000002, Eback: 1.9620000000000002, Eth: 0, Esum: 0, tot: 1.9620000000000002, say: perfect}
+  - in: {n: 6, p: 100}
+    out: {hb: 1.0, ha: 1.0, Eth: 0, Esum: 0, say: perfect}
+  # the step below the perfect bounce, 95 %, and a case between
+  - in: {n: 6, p: 95}
+    out: {hb: 0.7737809374999998, ha: 0.7350918906249998, Ein: 1.5181581993749997, Eback: 1.4422502894062497, Eth: 0.07590790996875008, Esum: 0.5197497105937505, say: later}
+  - in: {n: 4, p: 75}
+    out: {hb: 0.421875, ha: 0.31640625, Ein: 0.8277187500000001, Eback: 0.6207890625000001, Eth: 0.20692968749999996, Esum: 1.3412109375, say: later}

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-estimation-scaling-and-dimensional-analysis/12-checking-answers/notes.md
-source_hash: "38bcdeb2"
+source_hash: "7167f908"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -14,6 +14,10 @@ Khi các động cơ của chiếc Boeing 767 tắt, tổ bay không thể tới
 
 ::: note {for=history}
 Kamiokande II ở Nhật Bản và IMB ở Hoa Kỳ là những bể nước lớn, xây để tìm sự phân rã của proton. Ngày 23 tháng 2 năm 1987, chúng bắt được 11 và 8 neutrino từ SN 1987A, trong vòng 13 và 6 giây [@hirata1987; @bionta1987]. Trước đó chưa từng thấy neutrino nào từ một siêu tân tinh. Loạt neutrino cho thấy sự sụp đổ của một ngôi sao gửi phần lớn năng lượng của nó ra dưới dạng neutrino. Từ đó tới nay vài sự kiện này được dùng để thử tốc độ, khối lượng và thời gian sống của neutrino.
+:::
+
+::: note {for=history}
+Nhóm của Kamiokande II đặt đồng hồ máy tính theo một chiếc đồng hồ đeo tay, và nêu độ bất định một phút. Một lần mất điện trong mỏ ngày 26 tháng 2 khiến họ không kiểm tra lại được đồng hồ. Loạt neutrino tới lúc 4:35 chiều giờ địa phương vào một ngày nghỉ lễ. Vào một ngày làm việc, kíp trực sẽ thay băng từ lúc 4:30 chiều, và máy dò có thể đã bỏ lỡ loạt neutrino [@fiorillo2023].
 :::
 
 ## Ứng dụng ngày nay

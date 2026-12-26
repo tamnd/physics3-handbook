@@ -1,0 +1,9 @@
+key: iapws2018
+type: standard
+title: "IAPWS R6-95(2018): Revised Release on the IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use"
+publisher: International Association for the Properties of Water and Steam
+year: 2018
+url: https://iapws.org/technical-guidance/release/IAPWS-95
+accessed: 2026-12-24
+open: true
+note: "The equation of state of water that the NIST WebBook uses, with its uncertainty in Figures 1 to 4. The back matter of T1 takes from Figure 4 (p. 19) the uncertainty of the vapour pressure at 20 °C, below 0.02 percent."

@@ -1,0 +1,11 @@
+source: content/Q1-modern-physics/08-bohr-model/chapter.yaml
+source_hash: "772ae214"
+translator: agent
+reviewed_by: ""
+title: Quang phổ hiđrô và mẫu nguyên tử Bohr
+budget: 62
+concepts: [line-spectrum-of-hydrogen, rydberg-formula, ritz-combination-principle, stationary-state, bohr-model, bohr-radius, energy-level, ground-state, excited-state, ionization-energy, rydberg-constant, deuterium, air-wavelength, fine-structure-constant, correspondence-principle, resonance-line, quantum-defect]
+figures: [q1-08-opening, q1-08-series, q1-08-ritz, q1-08-orbits, q1-08-levels, q1-08-correspondence, q1-08-rydberg-history, q1-08-two-body, q1-08-rydberg-mass, q1-08-urey, q1-08-pickering, q1-08-air-index, q1-08-fine-structure, q1-08-milestone, q1-08-ions, q1-08-muonic, q1-08-helium, q1-08-absorption, q1-08-sodium-levels, q1-08-flames, q1-08-solar-lines, q1-08-lab-setup, q1-08-lab-calibration, q1-08-lab-spectra, q1-08-lab-results]
+sims: []
+data: [nist-h-lines, codata-rydberg, urey1932, nist-levels, ame2020, nist-xray, nist-flame-lines, solar-spectrum, nist-hg-lines]
+sources: [kramida2026, balmer1885, rydberg1890, ritz1908, paschen1908, bohr1913, hoglund1965, mohr2025, tiesinga2021, parthey2011, pohl2010, krane2019, eisberg1985, urey1932, kragh2011, fowler1913, bohr1913b, deutsch1951, edlen1966, peck1972, sommerfeld1916, lamb1947, wang2021, bohr1920, deslattes2003, fraunhofer1817, kirchhoff1859, prsa2016, gaydon1974, kirchhoff1860b, kurucz2005]

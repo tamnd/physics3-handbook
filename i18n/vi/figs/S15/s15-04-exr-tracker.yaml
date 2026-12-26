@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-04-exr-tracker.py in Vietnamese.
+'$n$': '$n$'
+'$h\;(\mathrm{mm})$': '$h\;(\mathrm{mm})$'
+'A graph of the height h in millimetres, from 40 to 54, against the number of full swings n, from 0 to 10. Six blue points with error bars fall almost in a straight line, from 52.4 mm at n = 0 to 42.0 mm at n = 10. The readings are simulated.': 'Đồ thị độ cao h tính bằng milimét, từ 40 đến 54, theo số dao động toàn phần n, từ 0 đến 10. Sáu điểm màu xanh có thanh sai số giảm gần như theo một đường thẳng, từ 52,4 mm ở n = 0 xuống 42,0 mm ở n = 10. Đây là các số đọc mô phỏng.'

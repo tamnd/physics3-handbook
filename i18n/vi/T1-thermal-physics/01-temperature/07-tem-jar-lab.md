@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: độ không tuyệt đối từ một bình kín"
 source: content/T1-thermal-physics/01-temperature/07-tem-jar-lab.md
-source_hash: "735a24e5"
+source_hash: "5ac3e041"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,4 +65,4 @@ Số đọc mô phỏng của @lab:tem-jar-zero. (a) Áp suất của không kh�
 
 *Kết quả.* Cái bình cho độ không tuyệt đối tại $\theta_0 = -272{,}4 \pm 2{,}3$ °C. Giá trị này khớp với \qty{-273.15}{°C} trong phạm vi một phần ba độ bất định của nó, và độ bất định của nó nhỏ hơn \qty{3.8}{K} của hai số đọc trong @ex:tem-jar-zero.
 
-*Bài thực hành cho thấy gì.* Một cái bình, một cảm biến áp suất giá ba đô la và một đầu đo tìm ra một nhiệt độ thấp hơn mọi thứ trong bếp 273 kelvin, chính xác đến một phần trăm. Đường thẳng của khí lí tưởng mang các số đọc vượt qua khoảng cách đó. Nhiều số đọc hơn thu hẹp dải của @fig:tem-jar-extrapolate một chút, nhưng phần lợi chủ yếu đến từ độ chụm của mỗi số đọc: hai điểm đầu mút xác định hệ số góc, như @exr:tem-lab-two-point cho thấy. Cái bình là một nhiệt kế khí giống như nhiệt kế của @sec:tem-gas-thermometer, với các sai số của nó: hơi nước là một chất khí không giữ nguyên là chất khí, và bầu thay đổi thể tích. Một đầu đo tốt hơn, được kiểm tra tại một điểm cố định thứ hai, là bước tiếp theo (@exr:tem-lab-probe).
+*Bài thực hành cho thấy gì.* Một cái bình, một cảm biến áp suất giá ba đô la và một đầu đo tìm ra một nhiệt độ thấp hơn nước đá đang tan 273 kelvin, chính xác đến một phần trăm. Đường thẳng của khí lí tưởng mang các số đọc vượt qua khoảng cách đó. Nhiều số đọc hơn thu hẹp dải của @fig:tem-jar-extrapolate một chút, nhưng phần lợi chủ yếu đến từ độ chụm của mỗi số đọc: hai điểm đầu mút xác định hệ số góc, như @exr:tem-lab-two-point cho thấy. Cái bình là một nhiệt kế khí giống như nhiệt kế của @sec:tem-gas-thermometer, với các sai số của nó: hơi nước là một chất khí không giữ nguyên là chất khí, và bầu thay đổi thể tích. Một đầu đo tốt hơn, được kiểm tra tại một điểm cố định thứ hai, là bước tiếp theo (@exr:tem-lab-probe).

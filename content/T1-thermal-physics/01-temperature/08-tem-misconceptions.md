@@ -21,7 +21,7 @@ Thermometers agree at their fixed points, because they were set there. Between t
 :::
 
 ::: misconception mis:tem-zero-coldest (Zero Celsius is the coldest, and zero kelvin can be reached)
-Zero degrees Celsius is where ice melts, a choice of Celsius. Ice and salt reach about \qty{-20}{°C}, and liquid nitrogen boils at \qty{-196}{°C}. The line of a gas at fixed volume points much lower, to \qty{-273.15}{°C} (@sec:tem-absolute-zero), and the jar of @lab:tem-jar-zero finds \qty{-272.4}{°C} with an uncertainty of \qty{2.3}{K}. That point is a limit. Labs have cooled a gas of atoms to \qty{0.45}{nK} (@fig:tem-ladder), but each step of cooling takes a smaller step down, and no lab reaches zero. Chapter 14 says why.
+Zero degrees Celsius is where ice melts, a choice of Celsius. Ice and salt reach about \qty{-20}{°C}, and liquid nitrogen boils at \qty{-196}{°C}. The line of a gas at fixed volume points much lower, to \qty{-273.15}{°C} (@sec:tem-absolute-zero), and the jar of @lab:tem-jar-zero finds \qty{-272.4}{°C} with an uncertainty of \qty{2.3}{K}. That point is a limit. Labs have cooled a gas of atoms to \qty{0.45}{nK} (@fig:tem-ladder), but each step of cooling lowers the temperature by less than the one before, and no lab reaches zero. Chapter 14 says why.
 :::
 
 ::: misconception mis:tem-twice (Twenty degrees Celsius is twice as hot as ten)

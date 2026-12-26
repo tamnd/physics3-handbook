@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/01-temperature/solutions.md
-source_hash: "0e9871c7"
+source_hash: "ea594452"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tem-predict-check
-(a) và (b) phụ thuộc vào câu trả lời của bạn. Một dự đoán cách \qty{-273.2}{°C} không quá 4 kelvin nằm trong độ bất định. (c) Áp suất của một chất khí là lực của các phân tử của nó lên các thành bình, và nó không thể âm. Vậy đường thẳng không thể đi xuống dưới áp suất bằng không, và không chất khí nào có thể lạnh hơn điểm nó gặp không. Một chất khí thực ngưng tụ trước khi đến đó.
+(a) và (b) phụ thuộc vào câu trả lời của bạn. Một dự đoán cách \qty{-273.2}{°C} không quá 4 kelvin nằm trong độ bất định. (c) Áp suất của một chất khí là lực của các phân tử của nó lên các thành bình, và nó không thể âm. Vậy đường thẳng không thể đi xuống dưới áp suất bằng không, và không chất khí nào có thể lạnh hơn điểm mà đường thẳng gặp áp suất bằng không. Một chất khí thực ngưng tụ trước khi đến đó.
 :::
 
 ::: answer exr:tem-probe-two
@@ -133,7 +133,7 @@ Giả sử A cân bằng với C. B cân bằng với A, và theo tính đối x
 :::
 
 ::: answer exr:tem-co2
-(a) \qty{373.151}{K}. (b) Dưới khoảng \qty{0.8}{kPa}. (c) Heli.
+(a) \qty{373.151}{K}. (b) Dưới khoảng \qty{0.8}{kPa}. (c) Hệ số góc của heli nhỏ nhất, nên sai số của nó nhỏ.
 :::
 
 ::: solution exr:tem-co2
@@ -217,7 +217,7 @@ Viết $p = C\,T/(1 + \beta(\theta - \theta_\mathrm{s}))$ với một hằng s�
 :::
 
 ::: solution exr:tem-lab-probe
-(a) Đường thẳng bình phương tối thiểu đi qua năm điểm có tung độ gốc \qty{0.058}{K} và hệ số góc 0,0050, và các điểm nằm cách nó không quá \qty{0.01}{K}. (b) Đường thẳng của áp suất gặp không tại nơi đầu đo chỉ $\theta = \qty{-275.1}{°C}$. Nhiệt độ thực ở đó là $(\theta - 0{,}058)/1{,}0050 = -275{,}16/1{,}0050 = \qty{-273.8}{°C}$, cao hơn \qty{1.3}{K}. (c) Sai số của đầu đo, mà bài thực hành coi là tới \qty{0.5}{K} ở \qty{70}{°C} và \qty{2.0}{K} ở điểm không, giờ đã được đo và hiệu chỉnh. Phần còn lại là độ bất định của nhiệt kế đã hiệu chuẩn.
+(a) Đường thẳng bình phương tối thiểu đi qua năm điểm có tung độ gốc \qty{0.058}{K} và hệ số góc 0,0050, và các điểm nằm cách nó không quá \qty{0.01}{K}. (b) Đường thẳng đạt áp suất bằng không tại nơi đầu đo chỉ $\theta = \qty{-275.1}{°C}$. Nhiệt độ thực ở đó là $(\theta - 0{,}058)/1{,}0050 = -275{,}16/1{,}0050 = \qty{-273.8}{°C}$, cao hơn \qty{1.3}{K}. (c) Sai số của đầu đo, mà bài thực hành coi là tới \qty{0.5}{K} ở \qty{70}{°C} và \qty{2.0}{K} ở điểm không, giờ đã được đo và hiệu chỉnh. Phần còn lại là độ bất định của nhiệt kế đã hiệu chuẩn.
 :::
 
 ::: answer exr:tem-lab-leak
@@ -225,5 +225,5 @@ Viết $p = C\,T/(1 + \beta(\theta - \theta_\mathrm{s}))$ với một hằng s�
 :::
 
 ::: solution exr:tem-lab-leak
-(a) Áp suất tăng \qty{1.20}{kPa} trong \qty{24}{h}, tức là \qty{0.050}{kPa/h}. (b) Các số đọc đến sau số đọc đầu tiên 0, 0,75, 1,5, 2,25 và \qty{3}{h}, nên sự rò khí cộng thêm 0, 0,0375, 0,075, 0,1125 và \qty{0.15}{kPa}. Các số đọc lạnh hơn đến sau, nên sự rò khí cộng thêm $\qty{0.0025}{kPa/K} \times (70 - \theta)$: hệ số góc giảm còn $0{,}29248 - 0{,}0025 = \qty{0.28998}{kPa/K}$, và giá trị ở \qty{0}{°C} tăng lên $80{,}448 + 0{,}175 = \qty{80.623}{kPa}$. Đường thẳng mới gặp không tại $-80{,}623/0{,}28998 = \qty{-278.0}{°C}$, thấp hơn \qty{2.9}{K}. (c) Một đường thẳng cộng với một đường thẳng là một đường thẳng, nên các điểm vẫn nằm trên đường khớp, và độ phân tán không tăng. Chỉ một lần đo thứ hai mới cho thấy sự rò khí: một ngày sau, mọi số đọc ở cùng một nhiệt độ cao hơn \qty{1.2}{kPa}.
+(a) Áp suất tăng \qty{1.20}{kPa} trong \qty{24}{h}, tức là \qty{0.050}{kPa/h}. (b) Các số đọc đến sau số đọc đầu tiên 0, 0,75, 1,5, 2,25 và \qty{3}{h}, nên sự rò khí cộng thêm 0, 0,0375, 0,075, 0,1125 và \qty{0.15}{kPa}. Các số đọc lạnh hơn đến sau, nên sự rò khí cộng thêm $\qty{0.0025}{kPa/K} \times (70 - \theta)$: hệ số góc giảm còn $0{,}29248 - 0{,}0025 = \qty{0.28998}{kPa/K}$, và giá trị ở \qty{0}{°C} tăng lên $80{,}448 + 0{,}175 = \qty{80.623}{kPa}$. Đường thẳng mới đạt áp suất bằng không tại $-80{,}623/0{,}28998 = \qty{-278.0}{°C}$, thấp hơn \qty{2.9}{K}. (c) Một đường thẳng cộng với một đường thẳng là một đường thẳng, nên các điểm vẫn nằm trên đường khớp, và độ phân tán không tăng. Chỉ một lần đo thứ hai mới cho thấy sự rò khí: một ngày sau, mọi số đọc ở cùng một nhiệt độ cao hơn \qty{1.2}{kPa}.
 :::

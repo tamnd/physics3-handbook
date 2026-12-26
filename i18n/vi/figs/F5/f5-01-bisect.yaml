@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-01-bisect.py in Vietnamese.
+'$\text{commit}$': '$\text{commit}$'
+'passes': 'đạt'
+'fails': 'không đạt'
+'first bad commit': 'commit hỏng đầu tiên'
+'A horizontal axis of commits from 1 to 100, with seven rows above it. Each row has a bar and a dot. The top bar runs from 2 to 100 with an open dot at 50; the next from 51 to 100 with a filled dot at 75; then 51 to 75 with an open dot at 62; 63 to 75 with a filled dot at 68; 63 to 68 with a filled dot at 65; 63 to 65 with a filled dot at 64; and 63 to 64 with an open dot at 63. Below the rows, a dot at 64 is labelled first bad commit. Labels passes and fails stand above commits 1 and 100.': 'Một trục nằm ngang của các commit từ 1 đến 100, với bảy hàng phía trên. Mỗi hàng có một thanh và một chấm. Thanh trên cùng đi từ 2 đến 100 với một chấm rỗng ở 50; thanh tiếp theo từ 51 đến 100 với một chấm đặc ở 75; rồi từ 51 đến 75 với một chấm rỗng ở 62; từ 63 đến 75 với một chấm đặc ở 68; từ 63 đến 68 với một chấm đặc ở 65; từ 63 đến 65 với một chấm đặc ở 64; và từ 63 đến 64 với một chấm rỗng ở 63. Bên dưới các hàng, một chấm ở 64 ghi commit hỏng đầu tiên. Các nhãn đạt và không đạt đứng phía trên commit 1 và commit 100.'
