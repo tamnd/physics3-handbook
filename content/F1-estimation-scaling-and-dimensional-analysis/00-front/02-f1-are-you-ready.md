@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from school physics, as in S15 Energy, Momentum and Rotation, and from school mathematics. It has 15 questions. Do them with a pencil, a calculator and no other help. Most people need about 40 minutes. The answers are at the back of the book, in @sec:f1-answers, and each answer names the place that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the place that its answer names before you reach the chapter of this book that needs it. Questions 7, 8 and 9 are needed from Chapter 1 on, and Questions 10, 12 and 13 for Chapter 2. Questions 1 and 4 are needed for Chapter 3, and Questions 2, 3, 14 and 15 for Chapter 4. Question 11 is needed for Chapter 7, and Questions 5 and 6 for Chapter 11. Use $g = \qty{9.81}{m/s^2}$.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the place that its answer names before you reach the chapter of this book that needs it. Questions 7, 8, 9 and 13 are needed from Chapter 1 on, and Questions 10 and 12 for Chapter 2. Questions 1 and 4 are needed for Chapter 3, and Questions 2, 3, 14 and 15 for Chapter 4. Question 11 is needed for Chapter 7, and Questions 5 and 6 for Chapter 11. Use $g = \qty{9.81}{m/s^2}$.
 
 ## Forces, motion and energy
 

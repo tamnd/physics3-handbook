@@ -2,7 +2,7 @@
 title: "Lab: the field at home against IGRF"
 ---
 
-A phone has a magnetometer chip that reads the field along three axes, and a compass app is built on it. So a phone can test @eq:lgd-igrf at your own place. Hanoi is the example here: the model gives a field of \qty{45.7}{\mu T}, and the dipole by itself gives \qty{31.4}{\mu T}. A phone that reads to about a microtesla can tell the two apart.
+A phone has a magnetometer chip that reads the field along three axes, and a compass app is built on it. So a phone can test @eq:lgd-igrf at your own place. Hanoi is the example here: the model gives a field of \qty{45.7}{\mu T}, and the dipole by itself gives \qty{31.4}{\mu T}. These are \qty{0.1}{\mu T} below the values of @sec:lgd-earth because the lab puts the city on the true, flattened Earth, and the maps put it on a sphere. A phone that reads to about a microtesla can tell the two apart.
 
 ## The model at the place
 

@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-06-exr-drop.py in Vietnamese.
+'(a)~rubber ball': '(a)~bóng cao su'
+'(b)~clay ball': '(b)~bóng đất sét'
+'before': 'trước'
+'after': 'sau'
+'$5.0\,\mathrm{m/s}$': '$5{,}0\,\mathrm{m/s}$'
+'$4.0\,\mathrm{m/s}$': '$4{,}0\,\mathrm{m/s}$'
+'$v = 0$': '$v = 0$'
+'positive': 'chiều dương'
+'Two panels, each with a hard floor and two drawings, before on the left and after on the right. In (b), a thin arrow pointing up is marked positive. (a) Rubber ball: before, the ball is above the floor with an open arrow pointing down, marked 5.0 m/s; after, the ball is above the floor with a shorter open arrow pointing up, marked 4.0 m/s. (b) Clay ball: before, the same as in (a); after, the ball lies flattened on the floor, marked v = 0.': 'Hai hình, mỗi hình có một sàn cứng và hai hình vẽ, trước ở bên trái và sau ở bên phải. Ở (b), một mũi tên mảnh hướng lên được ghi chiều dương. (a) Bóng cao su: trước, quả bóng ở trên sàn với một mũi tên rỗng hướng xuống, ghi 5,0 m/s; sau, quả bóng ở trên sàn với một mũi tên rỗng ngắn hơn hướng lên, ghi 4,0 m/s. (b) Bóng đất sét: trước, giống như ở (a); sau, quả bóng nằm bẹp trên sàn, ghi v = 0.'

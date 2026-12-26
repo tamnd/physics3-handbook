@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="120.08pt" viewBox="0 0 377.62 120.08">
 <!-- figure r1-02-opening from figs/R1/r1-02-opening.py, function opening; fig:pst-opening -->
-<metadata id="m3-figure">{"name": "r1-02-opening", "source": "figs/R1/r1-02-opening.py", "function": "opening", "labels": ["fig:pst-opening"], "sha256": "f8ce220e42fd32fa91b70ac41123098ce0a1e9e23026fde10c30046188779651", "sidecar": "c5f43ba4882e881fa539decf4d3367497d6d90c13275fb00e0597df2d28cefcb", "alt": "A railway coach 24 metres long on a platform, with an arrow v that shows it moving to the right. A lamp at the middle of the ceiling has just flashed, and two arrows of light run from it, one toward the rear door at the left end and one toward the front door at the right end. A passenger stands in the coach, and a person stands on the platform to the right of the coach."}</metadata>
+<metadata id="m3-figure">{"name": "r1-02-opening", "source": "figs/R1/r1-02-opening.py", "function": "opening", "labels": ["fig:pst-opening"], "sha256": "ab2b1085ed2fdd2fc442530f70995132e9e645e6d1172fb59c95ed0287f72194", "sidecar": "c5f43ba4882e881fa539decf4d3367497d6d90c13275fb00e0597df2d28cefcb", "alt": "A railway coach 24 metres long on a platform, with an arrow v that shows it moving to the right. A lamp at the middle of the ceiling has just flashed, and two arrows of light run from it, one toward the rear door at the left end and one toward the front door at the right end. A passenger stands in the coach, and a person stands on the platform to the right of the coach."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

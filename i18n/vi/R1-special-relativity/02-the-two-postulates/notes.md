@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/02-the-two-postulates/notes.md
-source_hash: "fa0a5322"
+source_hash: "e80a7a2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,13 @@ Poincaré đã thấy một phần của vấn đề từ trước. Năm 1898 ô
 Năm 1913 de Sitter dùng sao đôi để phản bác các thuyết cho rằng ánh sáng mang theo tốc độ của nguồn. Một ngôi sao trên quỹ đạo lúc tiến về phía chúng ta, lúc lùi ra xa. Ánh sáng của nó sẽ tới với những tốc độ khác nhau, và các quỹ đạo sẽ trông lộn xộn. Thực tế không như vậy. Về sau có người chỉ ra rằng khí giữa các vì sao hấp thụ ánh sáng rồi phát lại. Khi đó ánh sáng có thể quên tốc độ của nguồn. Thí nghiệm với các pion nhanh ở CERN năm 1964 lấp lỗ hổng này. Vật chất trên đường đi của các photon quá loãng để đặt lại tốc độ của chúng [@alvager1964].
 :::
 
+::: note {for=history}
+Đồng hồ ánh sáng không có trong bài báo năm 1905 của Einstein. Einstein tìm ra đồng hồ chạy chậm từ phép biến đổi tọa độ, theo cách của Chương 4. Gilbert Lewis và Richard Tolman vẽ đồng hồ hai gương vào năm 1909 [@lewis1909]. Họ gửi ánh sáng đi ngang qua một hệ quy chiếu chuyển động rồi quay về, và tìm ra hệ số $1/\sqrt{1 - v^2/c^2}$ từ đường đi xiên, như @sec:pst-light-clock làm. Từ đó đồng hồ này là bước đầu tiên trong nhiều sách giáo khoa.
+:::
+
 ## Đi tiếp về đâu
 
-Phần còn lại của chương dựng một đồng hồ ánh sáng, gồm hai gương với một xung sáng chạy giữa chúng. Nhìn từ hệ quy chiếu trong đó đồng hồ chuyển động, ánh sáng chạy theo đường xiên, dài hơn đường khi đứng yên. Khi đó tiên đề thứ hai làm đồng hồ chuyển động chạy chậm đi theo hệ số $1/\sqrt{1 - v^2/c^2}$. Một bài thực hành chỉnh đồng hồ của hai vi điều khiển bằng một xung trong dây cáp, theo quy tắc của @sec:pst-synchronising. Chương 3 cho thấy mọi đồng hồ đều chạy chậm khi chuyển động, và kiểm tra điều đó bằng muon. Chương ấy cũng cho thấy thanh chuyển động bị ngắn lại, và điều này làm cho độ trễ của @eq:pst-lag trở thành chính xác. Chương 4 gộp độ trễ, đồng hồ chạy chậm và thanh ngắn lại vào một phép biến đổi, phép biến đổi Lorentz, thay cho $t' = t$. Chương 5 vẽ các sự kiện trong không thời gian và cho thấy vì sao nguyên nhân và kết quả giữ nguyên thứ tự.
+Đồng hồ ánh sáng cho hệ số $\gamma$, và tiên đề thứ nhất mang hệ số ấy từ đồng hồ ánh sáng sang mọi đồng hồ. Chương 3 gọi điều này là sự giãn thời gian và kiểm tra nó bằng muon, những hạt sống lâu hơn khi bay theo hệ số $\gamma$. Chương ấy cũng đặt câu hỏi mà đồng hồ dựng đứng đã tránh, chiều dài của thanh dọc theo chuyển động. @exr:pst-clock-along gợi ý câu trả lời: thanh chuyển động bị ngắn lại, và điều này làm cho độ trễ của @eq:pst-lag trở thành chính xác. Chương 4 gộp độ trễ, đồng hồ chạy chậm và thanh ngắn lại vào một phép biến đổi, phép biến đổi Lorentz, thay cho $t' = t$. Chương 5 vẽ các sự kiện trong không thời gian và cho thấy vì sao nguyên nhân và kết quả giữ nguyên thứ tự.
 
 ## Các sách khác
 

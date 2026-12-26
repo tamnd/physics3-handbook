@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-08-predict.py in Vietnamese.
+'green filter, 10 nm': 'kính lọc lục, 10 nm'
+'card': 'tấm bìa'
+'white LED': 'đèn LED trắng'
+'(a)~no filter': '(a)~không có kính lọc'
+'(b)~with a green filter': '(b)~có kính lọc lục'
+'Two panels, seen from above, not to scale. (a) A white LED on the left shines on a beam splitter, a glass plate at 45 degrees. Half of the light goes up to the mirror M1 and back, half goes on to the mirror M2 and back, and both beams come down to a card. The card shows a strip of fringes: a white centre with a few coloured fringes on each side, fading to grey. (b) The same, with a green filter, 10 nanometres wide, held in front of the LED. The card is left blank, with a question mark.': 'Hai hình, nhìn từ trên xuống, không theo tỉ lệ. (a) Đèn LED trắng ở bên trái chiếu vào bản chia chùm, tấm kính đặt nghiêng 45 độ. Nửa ánh sáng đi lên gương M1 rồi quay lại, nửa kia đi tiếp tới gương M2 rồi quay lại, và cả hai chùm đi xuống tấm bìa. Trên tấm bìa có một dải vân: giữa màu trắng, mỗi bên vài vân màu, nhạt dần thành xám. (b) Cũng như vậy, với một kính lọc lục rộng 10 nanômét đặt trước đèn LED. Tấm bìa để trống, với một dấu hỏi.'
