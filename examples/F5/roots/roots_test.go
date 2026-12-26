@@ -172,16 +172,15 @@ func TestStartAtM(t *testing.T) {
 // region secantexample
 func ExampleSecant() {
 	f, df, _ := kepler2027()
-	for _, tol := range []float64{1e-12} {
-		xb, nb, _ := Bisect(f, -math.Pi, 0, tol)
-		xn, nn, _ := Newton(f, df, -math.Pi, tol, 50)
-		xs, ns, _ := Secant(f, -math.Pi, 0, tol, 50)
-		xf, nf, _ := Safe(f, -math.Pi, 0, tol)
-		fmt.Printf("bisection %.15f %2d\n", xb, nb)
-		fmt.Printf("Newton    %.15f %2d\n", xn, nn)
-		fmt.Printf("secant    %.15f %2d\n", xs, ns)
-		fmt.Printf("safe      %.15f %2d\n", xf, nf)
-	}
+	const tol = 1e-12
+	xb, nb, _ := Bisect(f, -math.Pi, 0, tol)
+	xn, nn, _ := Newton(f, df, -math.Pi, tol, 50)
+	xs, ns, _ := Secant(f, -math.Pi, 0, tol, 50)
+	xf, nf, _ := Safe(f, -math.Pi, 0, tol)
+	fmt.Printf("bisection %.15f %2d\n", xb, nb)
+	fmt.Printf("Newton    %.15f %2d\n", xn, nn)
+	fmt.Printf("secant    %.15f %2d\n", xs, ns)
+	fmt.Printf("safe      %.15f %2d\n", xf, nf)
 	// Output:
 	// bisection -0.841141184491239 42
 	// Newton    -0.841141184491346  7

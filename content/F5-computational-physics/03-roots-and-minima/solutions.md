@@ -44,7 +44,7 @@ title: Solutions
 :::
 
 ::: solution exr:rts-steps
-(a) $\log_2(100/(5 \times 10^{-5})) = \log_2(2 \times 10^6) = 20.93$, so 21 halvings. With the two ends that is 23 evaluations, or 23 hours. (b) $2^{19} = 524\,288 \le 10^6 < 2^{20}$, so the gap is $2^{19 - 52} = 2^{-33} = 1.164 \times 10^{-10}$. The tolerance is $4 \times 2^{-52} \times 10^6 = 8.88 \times 10^{-10}$. Then $(2 \times 10^6)/(8.88 \times 10^{-10}) = 2^{51}$, so 51 halvings. (c) A bracket cannot be shorter than one gap, so $10^{-12}$ is never reached. `Bisect` stops when no float lies between the ends, after $\log_2((2 \times 10^6)/(1.164 \times 10^{-10})) = 53.93$, so about 54 halvings. That is three more than in (b). The answer is then right to about one gap, $1.2 \times 10^{-10}$, not to $10^{-12}$; the tolerance no longer says how good it is.
+(a) $\log_2(100/(5 \times 10^{-5})) = \log_2(2 \times 10^6) = 20.93$, so 21 halvings. With the two ends that is 23 evaluations, or 23 hours. If you need only the midpoint within $5 \times 10^{-5}$, one halving fewer is enough. By @eq:rts-bisect-bound, the midpoint after 20 halvings is within $100/2^{21} = 4.8 \times 10^{-5}$ of the root. (b) $2^{19} = 524\,288 \le 10^6 < 2^{20}$, so the gap is $2^{19 - 52} = 2^{-33} = 1.164 \times 10^{-10}$. The tolerance is $4 \times 2^{-52} \times 10^6 = 8.88 \times 10^{-10}$. Then $(2 \times 10^6)/(8.88 \times 10^{-10}) = 2^{51}$, so 51 halvings. (c) A bracket cannot be shorter than one gap, so $10^{-12}$ is never reached. `Bisect` stops when no float lies between the ends, after $\log_2((2 \times 10^6)/(1.164 \times 10^{-10})) = 53.93$, so about 54 halvings. That is three more than in (b). The answer is then right to about one gap, $1.2 \times 10^{-10}$, not to $10^{-12}$; the tolerance no longer says how good it is.
 :::
 
 ## Newton's method
@@ -97,10 +97,28 @@ So $e_{n+1}/e_n \to 0$, and in fact $e_{n+1} \approx g'(r) e_n^2/(m g(r))$, whic
 (a) For the secant method, $\ln(1.46 \times 10^{-9}/3.97 \times 10^{-6})/\ln(3.97 \times 10^{-6}/5.08 \times 10^{-4}) = -7.908/-4.852 = 1.630$. The next three errors give $-12.735/-7.908 = 1.610$. Both are close to 1.618. For Newton, $\ln(2.276 \times 10^{-14}/1.774 \times 10^{-7})/\ln(1.774 \times 10^{-7}/4.947 \times 10^{-4}) = -15.869/-7.933 = 2.000$. (b) One Newton step costs $1 + w$ evaluations and raises the error to the power 2. With $k$ evaluations it takes $k/(1 + w)$ steps, so the error is raised to the power $2^{k/(1 + w)} = (2^{1/(1 + w)})^k$. That is the order $2^{1/(1 + w)}$ per evaluation. It beats 1.618 when $1/(1 + w) > \ln 1.618/\ln 2 = 0.6942$, which is $w < 0.440$. So the derivative must cost less than 44 percent of $f$.
 :::
 
+::: answer exr:rts-secant-law
+(c) $e_{n+1} = \dfrac{f[r, x_n, x_{n-1}]}{f[x_{n-1}, x_n]}\, e_n e_{n-1}$. (d) The numerator tends to $f''(r)/2$ and the denominator to $f'(r)$.
+:::
+
+::: hint exr:rts-secant-law
+In (c), use the definition of $f[a, b, c]$ with $a = r$, $b = x_n$ and $c = x_{n-1}$, and note that $f[a, b] = f[b, a]$. In (d), the quadratic $p$ through the three points $(a, f(a))$, $(b, f(b))$ and $(c, f(c))$ has $p'' = 2f[a, b, c]$. Apply Rolle's theorem twice to $f - p$, which is zero at $a$, $b$ and $c$.
+:::
+
+::: solution exr:rts-secant-law
+(a) Since $f(r) = 0$, the definition gives $f[x_n, r] = (f(r) - f(x_n))/(r - x_n) = f(x_n)/(x_n - r)$. Multiplying by $e_n = x_n - r$ gives $f(x_n) = f[x_n, r]\, e_n$.
+
+(b) The fraction $(x_n - x_{n-1})/(f(x_n) - f(x_{n-1}))$ in @eq:rts-secant is $1/f[x_{n-1}, x_n]$. So the step is $x_{n+1} = x_n - f(x_n)/f[x_{n-1}, x_n]$. Subtracting $r$ from both sides gives $e_{n+1} = e_n - f(x_n)/f[x_{n-1}, x_n]$. By (a) the last term is $e_n f[x_n, r]/f[x_{n-1}, x_n]$. Taking $e_n$ out gives $e_{n+1} = e_n\,(f[x_{n-1}, x_n] - f[x_n, r])/f[x_{n-1}, x_n]$.
+
+(c) With $a = r$, $b = x_n$ and $c = x_{n-1}$ the definition reads $f[r, x_n, x_{n-1}] = (f[x_n, x_{n-1}] - f[r, x_n])/(x_{n-1} - r)$. The two-point differences do not depend on the order of their points, so $f[x_n, x_{n-1}] = f[x_{n-1}, x_n]$ and $f[r, x_n] = f[x_n, r]$. The denominator $x_{n-1} - r$ is $e_{n-1}$. Hence $f[x_{n-1}, x_n] - f[x_n, r] = f[r, x_n, x_{n-1}]\, e_{n-1}$. Putting this into (b) gives the law of (c). No step used an approximation, so the law is exact.
+
+(d) Let $p$ be the quadratic through $(a, f(a))$, $(b, f(b))$ and $(c, f(c))$. In Newton's form, $p(x) = f(a) + f[a, b](x - a) + f[a, b, c](x - a)(x - b)$. It matches $f$ at $a$ and $b$ by its first two terms, and at $c$ by the definition of $f[a, b, c]$. Its second derivative is the constant $2f[a, b, c]$. The function $g = f - p$ is zero at the three points. By Rolle's theorem $g'$ is zero at two points between them, and $g''$ at one point $\eta$ between those. So $f''(\eta) = p'' = 2f[a, b, c]$. By the mean value theorem $f[x_{n-1}, x_n] = f'(\zeta)$ for some $\zeta$ between $x_{n-1}$ and $x_n$. As $x_{n-1}$ and $x_n$ approach $r$, so do $\eta$ and $\zeta$. Since $f''$ and $f'$ are continuous, the factor tends to $f''(r)/(2f'(r)) = C$. The condition $f'(r) \ne 0$ keeps the denominator away from 0 near the root. This is @eq:rts-secant-error, with the same conditions as the Newton law @eq:rts-newton-error.
+:::
+
 ::: answer exr:rts-beam
 (a) 1.875104, 4.694091, 7.854757 and 10.995541. (c) 6.267.
 :::
 
 ::: solution exr:rts-beam
-(a) $f(0) = 2$, and the signs change in $[1.5, 2]$, $[4.5, 5]$, $[7.5, 8]$ and $[10.5, 11]$. `Safe` gives $x_1 = 1.875104$, $x_2 = 4.694091$, $x_3 = 7.854757$ and $x_4 = 10.995541$. (b) Write the equation as $\cos x = -1/\cosh x$. For large $x$ the right side tends to 0, so $\cos x$ does too, and the roots approach the zeros $(2n - 1)\pi/2$ of $\cos x$. These are 1.570796, 4.712389, 7.853982 and 10.995574. The differences are 0.3043, $-0.0183$, $7.8 \times 10^{-4}$ and $-3.4 \times 10^{-5}$. The last three shrink by a factor of about $e^{\pi} = 23$ each, since $\cosh x$ grows by that factor from one zero of $\cos x$ to the next. (c) $(4.694091/1.875104)^2 = 6.267$, so the second mode is not a harmonic of the first. (d) Between two samples $f$ can cross the axis twice and end with the same sign it began with. Then the scan sees no change. With the step 4 the samples 0, 4, 8, 12 give $f = 2$, $-16.8$, $-215.9$ and $6.9 \times 10^4$. The roots 4.694 and 7.855 both lie in $[4, 8]$, and both are missed. Choose the step below the smallest spacing of the roots, here about $\pi$, from the physics or from an estimate such as (b).
+(a) $f(0) = 2$, and the signs change in $[1.5, 2]$, $[4.5, 5]$, $[7.5, 8]$ and $[10.5, 11]$. `Safe` gives $x_1 = 1.875104$, $x_2 = 4.694091$, $x_3 = 7.854757$ and $x_4 = 10.995541$. (b) Write the equation as $\cos x = -1/\cosh x$. For large $x$ the right side tends to 0, so $\cos x$ does too, and the roots approach the zeros $(2n - 1)\pi/2$ of $\cos x$. These are 1.570796, 4.712389, 7.853982 and 10.995574. The differences are 0.3043, $-0.0183$, $7.8 \times 10^{-4}$ and $-3.4 \times 10^{-5}$. The last three shrink by a factor of about $e^{\pi} = 23$ each, since $\cosh x$ grows by that factor from one zero of $\cos x$ to the next. (c) $(4.694091/1.875104)^2 = 6.267$, so the second mode is not a harmonic of the first. (d) Between two samples $f$ can cross the axis twice and end with the same sign it began with. Then the scan sees no change. With the step 4 the samples 0, 4, 8, 12 give $f = 2$, $-16.8$, $-215.9$ and $6.9 \times 10^4$. The roots 4.694 and 7.855 both lie in $[4, 8]$, and both are missed. Choose the step below the smallest spacing of the roots. Here that is $4.694 - 1.875 = 2.8$, between the first two roots; the later spacings are near $\pi$. An estimate such as (b) gives these spacings before any search.
 :::

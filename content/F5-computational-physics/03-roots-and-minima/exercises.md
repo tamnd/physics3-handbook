@@ -9,7 +9,7 @@ Return to your predictions at the start of the chapter. (a) How many halvings ta
 :::
 
 ::: exercise exr:rts-steps {level=1 kind=computation}
-(a) A root lies in $[0, 100]$, and you want it to $5 \times 10^{-5}$. How many halvings does bisection need? If each evaluation of $f$ is a simulation that runs for an hour, how long does the search take, counting the two ends? (b) A root near $10^{6}$ lies in $[0, 2 \times 10^{6}]$. Find the gap between `float64` numbers near $10^{6}$. How many halvings reach the tolerance $4\epsilon_\mathrm{m}\lvert r \rvert$ of @sec:rts-bisection? (c) Why would a tolerance of $10^{-12}$ in (b) add only a few evaluations to the run of `Bisect`? What would it then say about the answer?
+(a) A root lies in $[0, 100]$, and you want a bracket no longer than $5 \times 10^{-5}$. How many halvings does bisection need? If each evaluation of $f$ is a simulation that runs for an hour, how long does the search take, counting the two ends? (b) A root near $10^{6}$ lies in $[0, 2 \times 10^{6}]$. Find the gap between `float64` numbers near $10^{6}$. How many halvings reach the tolerance $4\epsilon_\mathrm{m}\lvert r \rvert$ of @sec:rts-bisection? (c) Why would a tolerance of $10^{-12}$ in (b) add only a few evaluations to the run of `Bisect`? What would it then say about the answer?
 :::
 
 ## Newton's method
@@ -30,6 +30,10 @@ Let $f(x) = (x - r)^m g(x)$ with a whole number $m \ge 2$, where $g$ has a conti
 
 ::: exercise exr:rts-orders {level=2 kind=computation}
 If $\lvert e_{n+1} \rvert = A\lvert e_n \rvert^p$, then $p$ is close to $\ln\lvert e_{n+1}/e_n \rvert / \ln\lvert e_n/e_{n-1} \rvert$. (a) Apply this to the secant errors $5.08 \times 10^{-4}$, $3.97 \times 10^{-6}$, $1.46 \times 10^{-9}$ and $4.3 \times 10^{-15}$ of @sec:rts-secant, and to the Newton errors $4.947 \times 10^{-4}$, $1.774 \times 10^{-7}$ and $2.276 \times 10^{-14}$ of @sec:rts-newton. (b) Let the derivative cost $w$ times as much as $f$. Show that Newton's order per evaluation is $2^{1/(1 + w)}$. Below which $w$ does Newton beat the secant method per evaluation?
+:::
+
+::: exercise exr:rts-secant-law {level=3 kind=derivation}
+This exercise derives the error law @eq:rts-secant-error of the secant method. Write $e_n = x_n - r$. For distinct points use the divided differences $f[a, b] = (f(b) - f(a))/(b - a)$ and $f[a, b, c] = (f[b, c] - f[a, b])/(c - a)$. Assume that $x_{n-1}$, $x_n$ and $r$ are distinct. (a) Show that $f(x_n) = f[x_n, r]\, e_n$. (b) Write the secant step @eq:rts-secant as $x_{n+1} = x_n - f(x_n)/f[x_{n-1}, x_n]$. Subtract $r$ and show that $e_{n+1} = e_n\,(f[x_{n-1}, x_n] - f[x_n, r])/f[x_{n-1}, x_n]$. (c) Show that the difference in the numerator equals $f[r, x_n, x_{n-1}]\, e_{n-1}$, so that $e_{n+1} = \dfrac{f[r, x_n, x_{n-1}]}{f[x_{n-1}, x_n]}\, e_n e_{n-1}$ holds exactly. (d) Let $f''$ be continuous near $r$ and $f'(r) \ne 0$. Show that $f[a, b, c] = f''(\eta)/2$ for some $\eta$ between the least and the largest of $a$, $b$ and $c$. Then show that the factor in (c) tends to $C = f''(r)/(2f'(r))$ as $x_{n-1}$ and $x_n$ approach $r$.
 :::
 
 ::: exercise exr:rts-beam {level=2 kind=computation}

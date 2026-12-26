@@ -41,7 +41,7 @@ Try it on Kepler's equation, from the ends $-\pi$ and 0 of the bracket. The erro
 
 ## The order 1.618
 
-The secant method obeys an error law like @eq:rts-newton-error, with the conditions of that law: $f''$ continuous near the root, $f'(r) \ne 0$ and starts close enough. The derivation follows the same steps with the line in place of the tangent, and it gives
+The secant method obeys an error law like @eq:rts-newton-error, with the conditions of that law: $f''$ continuous near the root, $f'(r) \ne 0$ and starts close enough. It comes from the same idea with the line in place of the tangent, and @exr:rts-secant-law derives it step by step. It reads
 
 $$ e_{n+1} \approx C\, e_n e_{n-1}, \qquad C = \frac{f''(r)}{2f'(r)}. $$ {#eq:rts-secant-error}
 
@@ -60,16 +60,15 @@ A fair race counts evaluations, not steps. A step of Newton needs $f$ and $f'$. 
 ```go file=examples/F5/roots/roots_test.go region=secantexample
 func ExampleSecant() {
     f, df, _ := kepler2027()
-    for _, tol := range []float64{1e-12} {
-        xb, nb, _ := Bisect(f, -math.Pi, 0, tol)
-        xn, nn, _ := Newton(f, df, -math.Pi, tol, 50)
-        xs, ns, _ := Secant(f, -math.Pi, 0, tol, 50)
-        xf, nf, _ := Safe(f, -math.Pi, 0, tol)
-        fmt.Printf("bisection %.15f %2d\n", xb, nb)
-        fmt.Printf("Newton    %.15f %2d\n", xn, nn)
-        fmt.Printf("secant    %.15f %2d\n", xs, ns)
-        fmt.Printf("safe      %.15f %2d\n", xf, nf)
-    }
+    const tol = 1e-12
+    xb, nb, _ := Bisect(f, -math.Pi, 0, tol)
+    xn, nn, _ := Newton(f, df, -math.Pi, tol, 50)
+    xs, ns, _ := Secant(f, -math.Pi, 0, tol, 50)
+    xf, nf, _ := Safe(f, -math.Pi, 0, tol)
+    fmt.Printf("bisection %.15f %2d\n", xb, nb)
+    fmt.Printf("Newton    %.15f %2d\n", xn, nn)
+    fmt.Printf("secant    %.15f %2d\n", xs, ns)
+    fmt.Printf("safe      %.15f %2d\n", xf, nf)
     // Output:
     // bisection -0.841141184491239 42
     // Newton    -0.841141184491346  7
@@ -90,7 +89,7 @@ The secant method has the weaknesses of Newton's, and one more: it keeps no brac
 
 ## A safe mix
 
-Bisection is sure and slow; the secant method is fast and unsure. Theodorus Dekker in 1969 and Richard Brent in 1973 combined them [@brent1973]. The idea is to keep a bracket at all times and to try a fast step first. A fast step is accepted only if it lands inside the bracket and the bracket is shrinking fast enough. Otherwise the method bisects. The function `Safe` is a short version of that idea:
+Bisection is sure and slow; the secant method is fast and unsure. Several authors of the 1960s combined them, among them Theodorus Dekker in 1969, and Richard Brent made the mix safe in 1971 [@brent1971]. The idea is to keep a bracket at all times and to try a fast step first. A fast step is accepted only if it lands inside the bracket and the bracket is shrinking fast enough. Otherwise the method bisects. The function `Safe` is a short version of that idea:
 
 ```go file=examples/F5/roots/roots.go region=safe
 // Safe keeps a bracket [a, b] of the root, as Bisect does, but tries a secant
@@ -168,7 +167,7 @@ func ExampleSafe() {
 
 `Safe` creeps along with two secant steps, bisects, and does so again four more times. After the fifth bisection the error is 0.022. Then the secant steps take over, and eight more evaluations, the last of them a lengthened step, bring the error below $10^{-12}$. It needs 23 evaluations, against 41 for bisection.
 
-Brent's method, the one in most libraries, adds one more idea. Through the last three points it fits a parabola with $x$ as a function of $f$. Its next guess is the point where that parabola gives $f = 0$. That is *inverse quadratic interpolation*. Its order is about 1.84 [@brent1973]. The standard library of Go has no root finder, and the hundred lines of `Bisect`, `Newton`, `Secant` and `Safe` cover what this book needs.
+Brent's method, which many libraries offer, adds one more idea. Through the last three points it fits a parabola with $x$ as a function of $f$. Its next guess is the point where that parabola gives $f = 0$. That is *inverse quadratic interpolation*. Its order is about 1.84 [@brent1973]. The standard library of Go has no root finder, and the hundred lines of `Bisect`, `Newton`, `Secant` and `Safe` cover what this book needs.
 
 Which method should you use? With a bracket and no derivative, use a safe mix such as `Safe` or Brent's method. With a good start and a cheap derivative, Newton's method is the fastest. Kepler's equation is that case. Bisection stays the method to fall back on, and the one whose cost you know before you start.
 

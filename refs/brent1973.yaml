@@ -7,4 +7,4 @@ address: Englewood Cliffs, NJ
 year: 1973
 isbn: 0-13-022335-2
 open: false
-note: Chapter 4 gives the method that keeps a bracket, tries secant and inverse quadratic interpolation steps, and falls back on bisection, building on the method of Dekker (1969); Chapter 5 finds a minimum by the golden section with parabolic steps. F5 Chapter 3 writes a short version of the first as Safe.
+note: Chapters 3 and 4 find zeros, by successive interpolation and by the algorithm with guaranteed convergence of Brent (1971); Chapter 5 finds a minimum of a function of one variable, and Chapters 6 and 7 treat global minima and functions of several variables. The book gives the programs. F5 Chapter 3 cites it for the safe methods and for the order of inverse quadratic interpolation.

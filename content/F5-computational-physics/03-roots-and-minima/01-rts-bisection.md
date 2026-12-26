@@ -19,7 +19,7 @@ For Kepler's equation a bracket is easy to find. At $E = -\pi$ the sine is 0, so
 Bisection takes the midpoint $m = (a + b)/2$ and looks at the sign of $f(m)$. If it matches the sign of $f(a)$, the root lies in $[m, b]$, and $m$ becomes the new $a$. Otherwise the root lies in $[a, m]$, and $m$ becomes the new $b$. Either way the bracket is half as long. @fig:rts-bisection shows the first four steps for Kepler's equation. The first midpoint is $-1.5708$, where $f = -0.5140$, so the bracket becomes $[-1.5708, 0]$. The second midpoint is $-0.7854$, where $f = 0.0233$, so the bracket becomes $[-1.5708, -0.7854]$. Two more steps give $[-0.9817, -0.7854]$, a sixteenth of the first bracket.
 
 ::: figure fig:rts-bisection {fig=f5-03-bisection width=1}
-Bisection on Kepler's equation for Encke on 1 January 2027, $f(E) = E - e\sin E - M$ with $e = 0.84709$ and $M = -0.20972$. The curve is $f$, and the dot on the axis is its root, $E = -0.8411$. The bars below the graph are the brackets before each of the first four steps, from $[-\pi, 0]$ down to $[-0.9817, -0.7854]$. Each tick on a bar marks the midpoint where $f$ is evaluated next.
+Bisection on Kepler's equation for Encke on 1 January 2027, $f(E) = E - e\sin E - M$ with $e = 0.84709$ and $M = -0.20972$. The curve is $f$, and the dot on the axis is its root, $E = -0.8411$. The five bars below the graph are the brackets before the first step and after each of the first four, from $[-\pi, 0]$ down to $[-0.9817, -0.7854]$. The tick on each bar marks its midpoint, where $f$ is evaluated next.
 :::
 
 In Go:
