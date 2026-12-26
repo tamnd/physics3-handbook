@@ -42,7 +42,7 @@ Hãy nhìn cột cuối. Các sai số lần lượt cỡ $10^{-1}$, $10^{-3}$, 
 
 ## Hội tụ bậc hai
 
-Việc nhân đôi này có lý do. Ký hiệu $e_n = x_n - r$ là sai số của giá trị đoán. Giả sử $f''$ liên tục gần nghiệm. Định lý Taylor với phần dư, khai triển quanh $x_n$ và tính tại $r$, cho
+Việc nhân đôi này có lí do. Ký hiệu $e_n = x_n - r$ là sai số của giá trị đoán. Giả sử $f''$ liên tục gần nghiệm. Định lí Taylor với phần dư, khai triển quanh $x_n$ và tính tại $r$, cho
 
 $$ 0 = f(r) = f(x_n) + f'(x_n)(r - x_n) + \tfrac12 f''(\xi_n)(r - x_n)^2, $$
 
@@ -56,7 +56,7 @@ Quy tắc này cần có điều kiện. Cho $f''$ liên tục trên một kho�
 
 $$ \lvert e_n \rvert \le \frac{(K\lvert e_0 \rvert)^{2^n}}{K}. $$
 
-Vậy phương pháp Newton hội tụ bậc hai khi điểm xuất phát đủ gần. Nếu không có $K$, định lý không cho biết thế nào là đủ gần. Với $\sqrt2$ thì $C = 2/(2 \times 2\sqrt2) = 0{,}354$. Bài kiểm thử cho $e_4 = 1{,}59 \times 10^{-12}$, và quả thật $0{,}354 \times (2{,}12 \times 10^{-6})^2 = 1{,}59 \times 10^{-12}$.
+Vậy phương pháp Newton hội tụ bậc hai khi điểm xuất phát đủ gần. Nếu không có $K$, định lí không cho biết thế nào là đủ gần. Với $\sqrt2$ thì $C = 2/(2 \times 2\sqrt2) = 0{,}354$. Bài kiểm thử cho $e_4 = 1{,}59 \times 10^{-12}$, và quả thật $0{,}354 \times (2{,}12 \times 10^{-6})^2 = 1{,}59 \times 10^{-12}$.
 
 ## Phương trình Kepler
 
@@ -114,7 +114,7 @@ func Newton(f, df func(float64) float64, x, tol float64, maxSteps int) (float64,
 }
 ```
 
-Độ dài bước là một thước đo hợp lý của sai số. Gần nghiệm, bước đi từ $x_n$ là $x_n - x_{n+1} = e_n - e_{n+1}$, và $e_{n+1}$ nhỏ hơn $e_n$ rất nhiều. Vậy một bước có độ dài $s$ nghĩa là $x_n$ lệch khoảng $s$, còn $x_{n+1}$ lệch khoảng $C s^2$. Quy tắc này không còn đúng khi sự hội tụ chưa phải là bậc hai, vì thế `Newton` còn đếm số bước. Khác với phương pháp chia đôi, nó không có khoảng chứa nghiệm nào để dựa vào.
+Độ dài bước là một thước đo hợp lí của sai số. Gần nghiệm, bước đi từ $x_n$ là $x_n - x_{n+1} = e_n - e_{n+1}$, và $e_{n+1}$ nhỏ hơn $e_n$ rất nhiều. Vậy một bước có độ dài $s$ nghĩa là $x_n$ lệch khoảng $s$, còn $x_{n+1}$ lệch khoảng $C s^2$. Quy tắc này không còn đúng khi sự hội tụ chưa phải là bậc hai, vì thế `Newton` còn đếm số bước. Khác với phương pháp chia đôi, nó không có khoảng chứa nghiệm nào để dựa vào.
 
 ## Khi nào nó thất bại
 
@@ -168,7 +168,7 @@ func Kepler(m, e float64) (float64, int) {
 
 Với sao chổi Encke, hàm cần nhiều nhất 8 bước, và với $e = 0{,}99$ thì nhiều nhất 11 bước. Nhờ nó, sao chổi được đặt vào vị trí trong @fig:rts-opening. Ngày 1 tháng 1 năm 2027, $E = 311{,}81°$ và sao chổi cách Mặt Trời $r = a(1 - e\cos E) = 0{,}9656$ au. Một năm trước đó, sao chổi ở xa, gần điểm viễn nhật, cách 3,80 au, với $E = 212{,}80°$.
 
-Bài học của cả ba cách thất bại là một. Phương pháp Newton là một phương pháp cục bộ: định lý của nó chỉ nói về những điểm xuất phát gần nghiệm. Ở xa nghiệm, nó có thể rơi vào chu trình, chạy ra xa hoặc chia cho không. Nó không báo hiệu gì về rắc rối cho tới khi các bước ngừng ngắn lại. Vậy hãy dùng nó với một điểm xuất phát tốt lấy từ vật lý, hoặc bên trong một khoảng chứa nghiệm như trong @sec:rts-secant.
+Bài học của cả ba cách thất bại là một. Phương pháp Newton là một phương pháp cục bộ: định lí của nó chỉ nói về những điểm xuất phát gần nghiệm. Ở xa nghiệm, nó có thể rơi vào chu trình, chạy ra xa hoặc chia cho không. Nó không báo hiệu gì về rắc rối cho tới khi các bước ngừng ngắn lại. Vậy hãy dùng nó với một điểm xuất phát tốt lấy từ vật lí, hoặc bên trong một khoảng chứa nghiệm như trong @sec:rts-secant.
 
 ::: check chk:rts-newton
 1. Viết bước Newton cho $f(x) = x^3 - a$, tức là căn bậc ba của $a$. Thực hiện hai bước với $a = 10$ từ $x_0 = 2$.
