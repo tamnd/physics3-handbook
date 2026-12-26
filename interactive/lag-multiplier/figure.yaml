@@ -1,0 +1,58 @@
+# M3, chapter 2, fig:lag-multiplier. A bead of 5.0 g on a smooth hoop of radius 0.20 m, let go at rest at the top.
+# The hoop turns about its vertical diameter at the rate s = Omega/Omega_c, with Omega_c = sqrt(g/R). The reader sets
+# s and the angle theta of the bead from the lowest point; the figure gives the push of the wire in the plane of the
+# hoop from the multiplier of f = r - R, F_N/mg = 2 + 3 cos theta + 2 s^2 sin^2 theta, positive toward the centre, and
+# the push F_N in newtons. At the start values, s = 0 and theta = 90 degrees, it is the side of the fixed hoop of
+# ex:lag-hoop-lambda and of the still picture, figs/M3/m3-02-multiplier.py, where F_N = 2 m g.
+inputs:
+  - key: s
+    label:
+      en: "Rate of the hoop, <var>Ω</var>/<var>Ω</var><sub>c</sub>"
+      vi: "Tốc độ quay của vòng, <var>Ω</var>/<var>Ω</var><sub>c</sub>"
+    min: 0
+    max: 1.5
+    step: 0.05
+    start: 0
+  - key: th
+    label:
+      en: "Bead from the bottom, <var>θ</var> (°)"
+      vi: "Hạt cườm tính từ đáy, <var>θ</var> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 90
+readout:
+  - key: F
+    label: "<var>F</var><sub>N</sub>/<var>mg</var>"
+    digits: 2
+  - key: N
+    label: "<var>F</var><sub>N</sub>"
+    unit: "N"
+    digits: 3
+say:
+  inward:
+    en: "The wire pushes the bead toward the centre with {F} times its weight, or {N} N. This push and the weight turn the bead on its circle."
+    vi: "Dây đẩy hạt cườm về phía tâm với lực bằng {F} lần trọng lượng của nó, tức {N} N. Lực đẩy này cùng với trọng lực làm hạt cườm đi trên đường tròn."
+  outward:
+    en: "The wire pushes the bead outward with {Fo} times its weight, or {Nout} N. The multiplier is positive here, and the wire holds the bead up."
+    vi: "Dây đẩy hạt cườm ra ngoài với lực bằng {Fo} lần trọng lượng của nó, tức {Nout} N. Ở đây nhân tử dương, và dây giữ hạt cườm lại."
+  near:
+    en: "The push of the wire is almost zero here. A bead on a track that can only push one way would be about to leave it."
+    vi: "Ở đây lực đẩy của dây gần bằng không. Một hạt cườm trên đường ray chỉ đẩy được một phía sẽ sắp rời khỏi đường ray."
+# For s = 0 the push is 5 m g at the bottom, 2 m g at the side and -m g at the top, zero at 131.8 degrees from the
+# bottom. The turning adds 2 s^2 sin^2 theta, 4.5 at the side for s = 1.5, and nothing at the bottom or the top.
+checks:
+  - in: {s: 0, th: 90}
+    out: {F: 2, N: 0.0981, say: inward}
+  - in: {s: 1.5, th: 90}
+    out: {F: 6.5, N: 0.318825, say: inward}
+  - in: {s: 0, th: 0}
+    out: {F: 5, N: 0.24525, say: inward}
+  - in: {s: 0, th: 180}
+    out: {F: -1, N: -0.04905, Fo: 1, Nout: 0.04905, say: outward}
+  - in: {s: 1.5, th: 180}
+    out: {F: -1, say: outward}
+  - in: {s: 1.5, th: 0}
+    out: {F: 5, say: inward}
+  - in: {s: 0, th: 132}
+    out: {say: near}

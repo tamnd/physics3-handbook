@@ -1,0 +1,80 @@
+# F4, chapter 10, fig:bsl-airy. The Airy pattern of eq:bsl-airy against the angle in seconds of arc, and two points
+# at an angle s apart. The reader sets the diameter D of the opening, the wavelength and the angle s, and reads the
+# Rayleigh angle theta_1 = 1.22 lambda/D and the dip between the two peaks. At the start, D = 100 mm, 550 nm and
+# s = theta_1, it draws the curves of the still picture figs/F4/f4-10-airy.py against the angle.
+inputs:
+  - key: D
+    label:
+      en: "Diameter <var>D</var> of the opening (mm)"
+      vi: "Đường kính <var>D</var> của lỗ (mm)"
+    min: 50
+    max: 300
+    step: 1
+    start: 100
+  - key: lam
+    label:
+      en: "Wavelength <var>λ</var> (nm)"
+      vi: "Bước sóng <var>λ</var> (nm)"
+    min: 400
+    max: 700
+    step: 5
+    start: 550
+  - key: s
+    label:
+      en: "Angle <var>s</var> between the points (″)"
+      vi: "Góc <var>s</var> giữa hai điểm (″)"
+    min: 0
+    max: 6
+    step: 0.001
+    start: 1.384
+readout:
+  - key: th1
+    label:
+      en: "<var>θ</var><sub>1</sub> = 1.22 <var>λ</var>/<var>D</var>"
+      vi: "<var>θ</var><sub>1</sub> = 1,22 <var>λ</var>/<var>D</var>"
+    unit: "″"
+    digits: 3
+  - key: ratio
+    label:
+      en: "<var>s</var>/<var>θ</var><sub>1</sub>"
+      vi: "<var>s</var>/<var>θ</var><sub>1</sub>"
+    unit: ""
+    digits: 2
+  - key: dip
+    label:
+      en: "middle of the sum over its peak"
+      vi: "giữa của tổng so với đỉnh"
+    unit: ""
+    digits: 3
+say:
+  limit:
+    en: "Computed from the formula. The points sit at the Rayleigh limit: the centre of each pattern falls on the first dark ring of the other, and the sum dips to about three quarters of its peak."
+    vi: "Tính từ công thức. Hai điểm nằm ở giới hạn Rayleigh: tâm của mỗi hình rơi vào vòng tối thứ nhất của hình kia, và tổng giảm xuống khoảng ba phần tư đỉnh."
+  apart:
+    en: "Computed from the formula. The points are further apart than the Rayleigh limit, and the dip between the two peaks is deep."
+    vi: "Tính từ công thức. Hai điểm cách nhau xa hơn giới hạn Rayleigh, và chỗ lõm giữa hai đỉnh sâu."
+  close:
+    en: "Computed from the formula. The points are closer than the Rayleigh limit. The sum still has a dip, but a shallow one."
+    vi: "Tính từ công thức. Hai điểm gần nhau hơn giới hạn Rayleigh. Tổng vẫn có chỗ lõm, nhưng nông."
+  one:
+    en: "Computed from the formula. The points are so close that the sum has one peak and no dip: they look like one point."
+    vi: "Tính từ công thức. Hai điểm gần đến mức tổng chỉ có một đỉnh, không có chỗ lõm: chúng trông như một điểm."
+# The text of 06-bsl-airy: a lens of 10 cm at 550 nm gives theta_1 = 6.71e-6 rad = 1.38 arcseconds
+# (exr:bsl-magnification), and at the limit the sum dips to 0.735 (the caption of fig:bsl-airy); with 1.22 in place
+# of 3.8317/pi it is 0.7346. A mirror of 20 cm gives 0.69 arcseconds (the text). At 1.45 theta_1 the dip is deep,
+# a little under theta_1 it is shallow, and below about 0.78 theta_1 the sum has one peak.
+checks:
+  - in: {}
+    out: {th1: 1.3840368499180167, ratio: 0.9999733750456001, dip: 0.7346368394934665, say: limit}
+  - in: {D: 100, lam: 550, s: 2}
+    out: {ratio: 1.4450482298346825, dip: 0.18109591588122712, say: apart}
+  - in: {D: 100, lam: 550, s: 1.25}
+    out: {ratio: 0.9031551436466765, dip: 0.8863085879168626, say: close}
+  - in: {D: 100, lam: 550, s: 1}
+    out: {ratio: 0.7225241149173413, dip: 1, say: one}
+  - in: {D: 200, lam: 550, s: 0.69}
+    out: {th1: 0.6920184249590083, dip: 0.7393147165559725, say: limit}
+  - in: {D: 50, lam: 700, s: 6}
+    out: {th1: 3.5230028907004063, dip: 0.041570085618048494, say: apart}
+  - in: {D: 300, lam: 400, s: 0}
+    out: {th1: 0.3355240848286101, dip: 1, say: one}

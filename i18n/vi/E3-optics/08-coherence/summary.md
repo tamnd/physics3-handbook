@@ -1,14 +1,14 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/08-coherence/summary.md
-source_hash: "0b90fb8e"
+source_hash: "2d0e5ca2"
 translator: agent
 reviewed_by: ""
 ---
 
 - Nguyên tử phát ánh sáng dưới dạng đoàn sóng, tức sóng sin có một pha và kéo dài trong một khoảng thời gian. Ánh sáng vàng của một nguyên tử natri kéo dài khoảng \qty{16}{ns} và tạo ra đoàn sóng dài khoảng \qty{5}{m}. Va chạm trong đèn làm các đoàn sóng ngắn đi.
 - Ánh sáng của ngọn đèn là tổng của rất nhiều đoàn sóng. Pha của ánh sáng giữ ổn định một lúc rồi nhảy ngẫu nhiên. Trong mô hình đơn giản nhất, trung bình mỗi khoảng thời gian $\tau_0$ có một bước nhảy.
-- Trung bình của $\cos(a + \phi)$ theo pha ngẫu nhiên phân bố đều $\phi$ bằng 0. Vậy hai nguồn độc lập tạo ra các vân dịch chuyển sau khoảng mỗi nanô giây, và mắt chỉ thấy tổng $I_1 + I_2$. Hai laser tạo ra các vân trượt đi với tần số bằng hiệu hai tần số của chúng. Chỉ máy ảnh nhanh mới ghi được các vân này.
+- Trung bình của $\cos(a + \phi)$ theo pha ngẫu nhiên phân bố đều $\phi$ bằng 0. Vậy hai nguồn độc lập tạo ra các vân chuyển chỗ khoảng mỗi thời gian kết hợp một lần, và mắt chỉ thấy tổng $I_1 + I_2$. Hai laser tạo ra các vân trượt đi với tần số bằng hiệu hai tần số của chúng. Chỉ máy ảnh nhanh mới ghi được các vân này.
 - Trong giao thoa kế Michelson, độ trễ $\tau$ giữa hai chùm quyết định các vân. Mô hình với các bước nhảy ngẫu nhiên cho $I = 2I_1[1 + e^{-\lvert\tau\rvert/\tau_0}\cos(2\pi\nu_0\tau)]$, với độ rõ của vân $e^{-\lvert\tau\rvert/\tau_0}$.
 - Độ kết hợp $\lvert\gamma(\tau)\rvert$, từ 0 tới 1, đo mức ánh sáng giữ nhịp với chính nó qua độ trễ $\tau$. Độ rõ của vân là $\mathcal{V} = 2\sqrt{I_1I_2}\,\lvert\gamma\rvert/(I_1 + I_2)$, và $\mathcal{V} = \lvert\gamma\rvert$ với hai chùm bằng nhau.
 - Mỗi màu của phổ tạo ra vân riêng, và các độ rọi năng lượng của chúng cộng lại. Phổ phẳng có độ rộng $\Delta\nu$ cho $\lvert\gamma\rvert = \lvert\sin(\pi\Delta\nu\,\tau)/(\pi\Delta\nu\,\tau)\rvert$, với điểm không đầu tiên ở $\tau = 1/\Delta\nu$.
