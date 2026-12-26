@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/notes.md
-source_hash: ""
+source_hash: "005e041f"
 translator: agent
 reviewed_by: ""
 ---

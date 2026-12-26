@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ chuyển động chạy chậm hơn
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/01-tdl-time-dilation.md
-source_hash: ""
+source_hash: "dc2c3225"
 translator: agent
 reviewed_by: ""
 ---

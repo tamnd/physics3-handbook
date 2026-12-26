@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/exercises.md
-source_hash: ""
+source_hash: "fa945b96"
 translator: agent
 reviewed_by: ""
 ---

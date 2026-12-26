@@ -1,7 +1,7 @@
 ---
 title: Sự giãn thời gian và sự co độ dài
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/index.md
-source_hash: ""
+source_hash: "4d431f87"
 translator: agent
 reviewed_by: ""
 ---

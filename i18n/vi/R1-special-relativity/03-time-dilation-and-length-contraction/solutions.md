@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/solutions.md
-source_hash: ""
+source_hash: "7fb6e9e2"
 translator: agent
 reviewed_by: ""
 ---

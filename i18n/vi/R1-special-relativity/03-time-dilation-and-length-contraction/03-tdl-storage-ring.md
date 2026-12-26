@@ -1,7 +1,7 @@
 ---
 title: Muon trong vòng lưu trữ
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/03-tdl-storage-ring.md
-source_hash: ""
+source_hash: "a6c024f1"
 translator: agent
 reviewed_by: ""
 ---

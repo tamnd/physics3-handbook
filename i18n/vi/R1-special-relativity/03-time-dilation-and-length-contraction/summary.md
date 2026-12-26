@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/summary.md
-source_hash: ""
+source_hash: "5c7777af"
 translator: agent
 reviewed_by: ""
 ---

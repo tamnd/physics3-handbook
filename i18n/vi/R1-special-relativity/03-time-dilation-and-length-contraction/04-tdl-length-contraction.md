@@ -1,7 +1,7 @@
 ---
 title: Thanh chuyển động thì ngắn lại
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/04-tdl-length-contraction.md
-source_hash: ""
+source_hash: "bbf1bcff"
 translator: agent
 reviewed_by: ""
 ---

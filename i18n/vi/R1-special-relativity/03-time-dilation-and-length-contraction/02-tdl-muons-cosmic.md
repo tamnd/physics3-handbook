@@ -1,7 +1,7 @@
 ---
 title: Muon từ bầu trời
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/02-tdl-muons-cosmic.md
-source_hash: ""
+source_hash: "b1fd17c0"
 translator: agent
 reviewed_by: ""
 ---
