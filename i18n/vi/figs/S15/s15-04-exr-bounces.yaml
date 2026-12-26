@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-04-exr-bounces.py in Vietnamese.
+'$n$': '$n$'
+'$h\;(\mathrm{m})$': '$h\;(\mathrm{m})$'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'A graph of the height h in metres, from 0 to 2.2, against the number of the rebound n, from 0 to 4. Five blue points fall from 2.00 m at n = 0 to 1.48, 1.10, 0.81 and 0.60 m at n = 1 to 4. Each fall is smaller than the one before. The readings are simulated.': 'Đồ thị độ cao h tính bằng mét, từ 0 đến 2,2, theo số thứ tự lần nảy n, từ 0 đến 4. Năm điểm màu xanh giảm từ 2,00 m ở n = 0 xuống 1,48; 1,10; 0,81 và 0,60 m ở n = 1 đến 4. Mỗi lần giảm nhỏ hơn lần trước. Đây là các số đọc mô phỏng.'

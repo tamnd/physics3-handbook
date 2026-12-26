@@ -10,7 +10,7 @@ Hang a phone in a zip bag from a thread, let it swing, and time one swing with a
 
 Chapter 2 found the uncertainty of one reading from what you know about the instrument. The resolution of the stopwatch, 0.01 s, tells you almost nothing here: the scatter is far larger, and it comes from you. To learn its size you must repeat the reading and look at the spread.
 
-This chapter takes the mean as the result and describes the spread with the experimental standard deviation. It shows when the mean of $n$ readings is better than one reading by $\sqrt{n}$, as in panel (b) of @fig:rep-opening. This is the Type A evaluation of uncertainty. The chapter ends with Cavendish's 29 values of the density of the Earth, and a lab where you time a pendulum by hand and check it against the phone.
+So we take the mean as the result and describe the spread with the experimental standard deviation. When is the mean of $n$ readings better than one reading by $\sqrt{n}$, as in panel (b) of @fig:rep-opening? We find the conditions, and with them the Type A evaluation of uncertainty. At the end come Cavendish's 29 values of the density of the Earth. In the lab you time a pendulum by hand and check it against the phone.
 
 ## Goals
 

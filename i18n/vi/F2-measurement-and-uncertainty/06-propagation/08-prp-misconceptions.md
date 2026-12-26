@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/06-propagation/08-prp-misconceptions.md
-source_hash: "0a5bb235"
+source_hash: "50a7b703"
 translator: agent
 reviewed_by: ""
 ---
 
-Sáu ý tưởng sai về lan truyền thường gặp trong các báo cáo thực hành. Mỗi ý tưởng đi kèm với bằng chứng chống lại nó.
+Định luật lan truyền chỉ là một dòng đại số, nhưng các điều kiện của nó rất dễ bị quên. Sáu ý sai về nó hay gặp trong báo cáo thực hành, và mỗi ý được nêu ở đây cùng bằng chứng bác bỏ nó.
 
 ::: misconception mis:prp-add-relative (Các độ bất định tương đối của một tích cộng lại)
 Với các đầu vào độc lập, bình phương của các độ bất định tương đối cộng lại, mỗi bình phương nhân với bình phương số mũ của nó (@eq:prp-power, @sec:prp-products). Với con lắc, $0{,}250 + 0{,}223 = 0{,}473$ phần trăm phóng đại $u_\mathrm{r}(g) = 0{,}335$ phần trăm thêm 41 phần trăm. Tổng thông thường là một cận của sai số tương đối nếu không sai số nào vượt quá độ bất định của nó. Nó không phải là một độ bất định chuẩn.

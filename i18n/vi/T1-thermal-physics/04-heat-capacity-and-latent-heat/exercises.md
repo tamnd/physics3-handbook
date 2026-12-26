@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/exercises.md
-source_hash: "0d9551ec"
+source_hash: "35f94c00"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ NIST Chemistry WebBook cho các nhiệt dung mol sau, theo \unit{J/(mol.K)}, ở
 :::
 
 ::: exercise exr:cal-gamma-degrees {level=2 kind=derivation}
-Mỗi phân tử khí lí tưởng tích năng lượng theo $f$ cách, mỗi cách trung bình $\tfrac12 kT$. (a) Chứng tỏ $C_V = \tfrac{f}{2} nR$ và $\gamma = 1 + 2/f$. (b) Tìm $\gamma$ cho khí đơn nguyên tử và cho khí lưỡng nguyên tử ở nhiệt độ phòng. (c) Chứng tỏ $\gamma$ nằm giữa 1 và $5/3$ với mọi khí lí tưởng, và cho biết một giá trị gần 1 nói gì về phân tử.
+Mỗi phân tử khí lí tưởng tích năng lượng theo $f$ cách, mỗi cách trung bình $\tfrac12 k_\mathrm{B}T$. (a) Chứng tỏ $C_V = \tfrac{f}{2} nR$ và $\gamma = 1 + 2/f$. (b) Tìm $\gamma$ cho khí đơn nguyên tử và cho khí lưỡng nguyên tử ở nhiệt độ phòng. (c) Chứng tỏ $\gamma$ nằm giữa 1 và $5/3$ với mọi khí lí tưởng, và cho biết một giá trị gần 1 nói gì về phân tử.
 :::
 
 ::: exercise exr:cal-fire-piston {level=2 kind=computation}

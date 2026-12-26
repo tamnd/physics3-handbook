@@ -32,7 +32,7 @@ Một phần bốn mươi electronvôn là nhỏ so với các năng lượng c�
 
 ## Các nhiệt độ của tự nhiên
 
-Các nhiệt độ mà vật lí gặp trải trên 17 bậc của mười. Trên một thang có các bước bằng nhau, khí lạnh nhất của một phòng thí nghiệm và lõi Mặt Trời không thể nằm chung một trang, nên @fig:tem-ladder đặt chúng trên một thang lôgarit, với $k_\mathrm{B}T$ tính theo electronvôn trên trục phía trên.
+Các nhiệt độ mà vật lí gặp trải trên 17 bậc độ lớn. Trên một thang có các bước bằng nhau, khí lạnh nhất của một phòng thí nghiệm và lõi Mặt Trời không thể nằm chung một trang, nên @fig:tem-ladder đặt chúng trên một thang lôgarit, với $k_\mathrm{B}T$ tính theo electronvôn trên trục phía trên.
 
 ::: figure fig:tem-ladder {fig=t1-01-ladder width=1}
 Các nhiệt độ của tự nhiên trên một thang lôgarit, từ một khí nguyên tử natri được làm lạnh đến \qty{0.45}{nK} năm 2003 [@leanhardt2003] đến lõi Mặt Trời ở \qty{1.57e7}{K} [@williams2024sun]. Ngưng tụ Bose-Einstein đầu tiên, của các nguyên tử rubiđi, ở \qty{170}{nK} [@anderson1995]; bức xạ phông vi sóng vũ trụ ở \qty{2.725}{K} [@fixsen2009] và bề mặt Mặt Trời ở \qty{5772}{K} [@prsa2016]. Trục phía trên cho năng lượng nhiệt $k_\mathrm{B}T$ tính theo electronvôn.

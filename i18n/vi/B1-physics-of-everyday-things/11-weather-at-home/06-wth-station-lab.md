@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: trạm thời tiết tại nhà"
 source: content/B1-physics-of-everyday-things/11-weather-at-home/06-wth-station-lab.md
-source_hash: "a24d49c4"
+source_hash: "8bbc96b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một trạm thời tiết cần khí áp kế, nhiệt kế và một cách tì
 ::: lab lab:wth-home-station (Trạm thời tiết tại nhà) {kind=home kit=kitchen}
 *Mục tiêu.* Đo điểm sương của không khí ngoài trời trong nhiều ngày bằng một cốc nước đá và một nhiệt kế nhà bếp. Từ đó tìm độ cao chân mây, và so cả hai với bản tin của sân bay. Tạo một đám mây trong chai, và xem khói làm gì.
 
-*Dụng cụ.* Một cốc kim loại mỏng, mặt ngoài sáng bóng, như ca thép hay vỏ hộp đồ ăn đã rửa sạch. Một nhiệt kế nhà bếp có que đo, đọc tới $\qty{0.1}{°C}$ hoặc $\qty{0.5}{°C}$. Đá và nước, một cái thìa và một đèn pin. Một điện thoại có ứng dụng thời tiết, hoặc một trang web cho các bản tin của sân bay gần nhất. Cho phần cái chai, một chai nhựa trong $\qty{1.5}{L}$ có nắp, một ít nước máy ấm và một hộp diêm.
+*Dụng cụ.* Một cốc kim loại mỏng, mặt ngoài sáng bóng, như ca thép hay vỏ hộp đồ ăn đã rửa sạch, miệng không sắc. Một nhiệt kế nhà bếp có que đo, đọc tới $\qty{0.1}{°C}$ hoặc $\qty{0.5}{°C}$. Đá và nước, một cái thìa và một đèn pin. Một điện thoại có ứng dụng thời tiết, hoặc một trang web cho các bản tin của sân bay gần nhất. Cho phần cái chai, một chai nhựa trong $\qty{1.5}{L}$ có nắp, một ít nước máy ấm và một hộp diêm.
 
 ::: safety
 Chỉ người lớn mới quẹt diêm. Thổi tắt que diêm phía trên bồn rửa trước khi cho khói vào chai, và không bao giờ thả que diêm đang cháy vào trong. Không hơ nóng chai và không bao giờ dùng bơm với nó: chai bị bơm có thể nổ. Lau ngay nước và đá đổ ra, vì sàn ướt thì trơn.

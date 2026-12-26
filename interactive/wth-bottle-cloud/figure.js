@@ -20,7 +20,7 @@ phbFigure("wth-bottle-cloud", (function () {
   function es(T) { return E0 * Math.exp(A * T / (B + T)); }
   function SY(T) { return SY0 - (SY0 - SY1) * (T - S0) / (S1 - S0); }
   var BODY = [[60, 250], [180, 250], [180, 90], [146, 56], [146, 34], [94, 34], [94, 56], [60, 90]];
-  var DROPS = [[78, 110], [120, 130], [160, 100], [90, 170], [140, 190], [105, 220], [165, 160], [75, 230],
+  var DROPS = [[78, 110], [120, 130], [160, 100], [90, 170], [140, 190], [105, 220], [165, 160], [75, 215],
     [130, 85], [155, 225], [100, 140], [120, 200]];
 
   return {
@@ -44,7 +44,7 @@ phbFigure("wth-bottle-cloud", (function () {
           out.push('<circle class="dot" cx="' + DROPS[k][0] + '" cy="' + DROPS[k][1] + '" r="2"/>');
         }
       }
-      out.push(tx("lab", 120, 272, mist ? (vi ? "sương" : "mist") : (vi ? "trong" : "clear")));
+      out.push(tx("lab", 120, 272, mist ? (vi ? "mù" : "mist") : (vi ? "trong" : "clear")));
       // the scale of temperature
       out.push(ln("axis", SX, SY0, SX, SY1));
       for (k = 10; k <= 35; k += 5) {

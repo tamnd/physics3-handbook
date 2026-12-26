@@ -1,7 +1,7 @@
 ---
 title: Xác nhận luật lan truyền
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/06-mcp-validation.md
-source_hash: "3c0a8fe5"
+source_hash: "336e41f1"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,0 +1,144 @@
+# S15, chapter 4, fig:cen-coaster (02-cen-roller-coaster.md). The coaster of the text and of _s15_04a.py: A, the top
+# of the first hill, is 40 m up at x = 36 m; B, the bottom of the first drop, is on the ground at x = 58 m; C and D,
+# the tops of the second and third hills, are at x = 78 m and 110 m. The plan has the reader drag the points of the
+# track; a moving figure has only sliders, so two sliders set the heights of C and D, from 5 to 50 m (25 m and 18 m
+# in the text), and a third moves the cart along the ground, from A at x = 36 m to the end at 140 m. The cart of
+# ex:cen-coaster, m = 500 kg, starts from rest at A. From A on there is no friction, no drag and no motor, so only
+# gravity does work and the mechanical energy stays at E = m g (40 m) = 196.2 kJ. At the height h, U_g = m g h,
+# K = E - U_g and v = sqrt(2 K / m). A hill higher than A stops the cart on its slope at 40 m, where K = 0, and the
+# cart rolls back; past that point the slider leaves it there. On a hill exactly 40 m high the cart reaches the top
+# with zero speed and goes no further. The start values show the cart at rest at A with the track of the still.
+inputs:
+  - key: x
+    label:
+      en: "Place of the cart along the ground, <var>x</var> (m)"
+      vi: "Vị trí của toa theo phương ngang, <var>x</var> (m)"
+    min: 36
+    max: 140
+    step: 1
+    start: 36
+  - key: hc
+    label:
+      en: "Height of hill C, <var>h</var><sub>C</sub> (m)"
+      vi: "Độ cao của đồi C, <var>h</var><sub>C</sub> (m)"
+    min: 5
+    max: 50
+    step: 1
+    start: 25
+  - key: hd
+    label:
+      en: "Height of hill D, <var>h</var><sub>D</sub> (m)"
+      vi: "Độ cao của đồi D, <var>h</var><sub>D</sub> (m)"
+    min: 5
+    max: 50
+    step: 1
+    start: 18
+readout:
+  - key: h
+    label:
+      en: "Height of the cart, <var>h</var>"
+      vi: "Độ cao của toa, <var>h</var>"
+    unit: "m"
+    digits: 2
+  - key: Ug
+    label:
+      en: "Gravitational potential energy, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var>"
+      vi: "Thế năng trọng trường, <var>U</var><sub>g</sub> = <var>m</var><var>g</var><var>h</var>"
+    unit: "kJ"
+    digits: 1
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var> = <var>E</var> − <var>U</var><sub>g</sub>"
+      vi: "Động năng, <var>K</var> = <var>E</var> − <var>U</var><sub>g</sub>"
+    unit: "kJ"
+    digits: 1
+  - key: E
+    label:
+      en: "Mechanical energy, <var>E</var>"
+      vi: "Cơ năng, <var>E</var>"
+    unit: "kJ"
+    digits: 1
+  - key: v
+    label:
+      en: "Speed, <var>v</var> = √(2<var>K</var>/<var>m</var>)"
+      vi: "Tốc độ, <var>v</var> = √(2<var>K</var>/<var>m</var>)"
+    unit: "m/s"
+    digits: 2
+# The say is back where a hill higher than A stops the cart; else level where a hill as high as A stops it at the
+# top; else rest at A; else ground at a height of zero; else top on the top of C or D; else ride. Every case states
+# the condition of the text: no friction, no drag and no motor after A.
+say:
+  rest:
+    en: "The cart is at rest at A, on the top of the first hill, {h} m up. All {E} kJ is gravitational potential energy. With no friction, no drag and no motor after A, the mechanical energy stays at {E} kJ."
+    vi: "Toa đứng yên ở A, trên đỉnh đồi đầu tiên, cao {h} m. Toàn bộ {E} kJ là thế năng trọng trường. Khi không có ma sát, không có lực cản và không có động cơ sau A, cơ năng giữ nguyên {E} kJ."
+  ground:
+    en: "On the ground, the level of zero, the cart moves at {v} m/s. All {E} kJ is now kinetic energy. With no friction, no drag and no motor after A, the mechanical energy stays at {E} kJ."
+    vi: "Trên mặt đất, tại mức không, toa chuyển động với tốc độ {v} m/s. Toàn bộ {E} kJ giờ là động năng. Khi không có ma sát, không có lực cản và không có động cơ sau A, cơ năng giữ nguyên {E} kJ."
+  top:
+    en: "On the top of hill {hill}, {h} m up, the cart moves at {v} m/s. It has {Ug} kJ of gravitational potential energy and {K} kJ of kinetic energy. With no friction, no drag and no motor after A, the mechanical energy stays at {E} kJ."
+    vi: "Trên đỉnh đồi {hill}, cao {h} m, toa chuyển động với tốc độ {v} m/s. Toa có thế năng trọng trường {Ug} kJ và động năng {K} kJ. Khi không có ma sát, không có lực cản và không có động cơ sau A, cơ năng giữ nguyên {E} kJ."
+  ride:
+    en: "The cart is {h} m up and moves at {v} m/s. It has {Ug} kJ of gravitational potential energy and {K} kJ of kinetic energy. With no friction, no drag and no motor after A, the mechanical energy stays at {E} kJ."
+    vi: "Toa cao {h} m và chuyển động với tốc độ {v} m/s. Toa có thế năng trọng trường {Ug} kJ và động năng {K} kJ. Khi không có ma sát, không có lực cản và không có động cơ sau A, cơ năng giữ nguyên {E} kJ."
+  back:
+    en: "Hill {hill} is {hh} m high, higher than A. The cart stops on its slope at {h} m, the height of A, and rolls back. With no friction, no drag and no motor after A, it can never rise higher than A."
+    vi: "Đồi {hill} cao {hh} m, cao hơn A. Toa dừng lại trên sườn đồi ở độ cao {h} m, bằng độ cao của A, rồi lăn ngược lại. Khi không có ma sát, không có lực cản và không có động cơ sau A, toa không bao giờ lên cao hơn A."
+  level:
+    en: "Hill {hill} is {hh} m high, as high as A. The cart reaches its top with zero speed and goes no further. With no friction, no drag and no motor after A, all {E} kJ is gravitational potential energy again."
+    vi: "Đồi {hill} cao {hh} m, bằng độ cao của A. Toa lên tới đỉnh đồi với tốc độ bằng không và không đi tiếp được. Khi không có ma sát, không có lực cản và không có động cơ sau A, cả {E} kJ lại là thế năng trọng trường."
+
+# The values, from python3 (~/physics3/s14/mb9/coaster_vals.py): the height of co_height in _s15_04a.py with C and D
+# at hc and hd, U_g = m g h, K = m g (40 m) - U_g and v = sqrt(2 K / m), with m = 500 kg and g = 9.81 m/s^2; a hill
+# higher than A turns the cart back at x = x0 + (x_top - x0) acos(1 - 80 m / h_hill) / pi, where the track is 40 m up.
+checks:
+  # the start values: at rest at A, 196.2 kJ of U_g
+  - in: {}
+    out: {xc: 36, h: 40, Ug: 196.2, K: 0, E: 196.2, v: 0, say: rest}
+  # ex:cen-coaster: on the top of C, U_2 = 122.625 kJ, K_2 = 73.575 kJ and v_2 = 17.155 m/s
+  - in: {x: 78}
+    out: {h: 25, Ug: 122.625, K: 73.57499999999999, E: 196.2, v: 17.155174146594955, hill: C, say: top}
+  # B and the end of the track: all 196.2 kJ is K, 28.01 m/s
+  - in: {x: 58}
+    out: {h: 0, Ug: 0, K: 196.2, v: 28.014282071829005, say: ground}
+  - in: {x: 140}
+    out: {h: 0, K: 196.2, v: 28.014282071829005, say: ground}
+  # the top of D, 18 m: 20.78 m/s
+  - in: {x: 110}
+    out: {h: 18, Ug: 88.29, K: 107.90999999999998, v: 20.77594763181694, hill: D, say: top}
+  # one step from A, and on the first drop
+  - in: {x: 37}
+    out: {h: 39.796428837618656, Ug: 195.20148344851953, K: 0.9985165514804635, v: 1.998516000917144, say: ride}
+  - in: {x: 50}
+    out: {h: 11.691699739962274, Ug: 57.34778722451495, K: 138.85221277548504, v: 23.56711376265537, say: ride}
+  # hill C at 41 m, one metre higher than A: the cart turns back at x = 76.00 m, 40 m up
+  - in: {x: 78, hc: 41}
+    out: {xc: 76.00336068184762, h: 40, Ug: 196.2, K: 0, v: 0, hill: C, hh: 41, say: back}
+  - in: {x: 140, hc: 41}
+    out: {xc: 76.00336068184762, h: 40, K: 0, hill: C, say: back}
+  - in: {x: 73, hc: 41}
+    out: {xc: 73, h: 34.99568901432422, K: 24.546145384739702, v: 9.908813326476526, hill: null, say: ride}
+  # both hills at the top of their sliders: C stops the cart at x = 72.10 m
+  - in: {x: 140, hc: 50, hd: 50}
+    out: {xc: 72.09665529398268, h: 40, K: 0, hill: C, hh: 50, say: back}
+  - in: {hc: 50, hd: 50}
+    out: {xc: 36, h: 40, K: 0, say: rest}
+  # hill C exactly as high as A: the cart reaches the top with zero speed and goes no further
+  - in: {x: 78, hc: 40}
+    out: {xc: 78, h: 40, K: 0, v: 0, hill: C, hh: 40, say: level}
+  - in: {x: 140, hc: 40}
+    out: {xc: 78, h: 40, K: 0, hill: C, say: level}
+  - in: {x: 77, hc: 40}
+    out: {h: 39.75376681190276, K: 1.2077737876169863, v: 2.19797523882048, say: ride}
+  # hill C one metre lower than A: the cart crosses it at 4.43 m/s
+  - in: {x: 78, hc: 39}
+    out: {h: 39, Ug: 191.295, K: 4.905000000000001, v: 4.4294469180700204, hill: C, say: top}
+  # hill D higher than A stops the cart at x = 108.60 m; at 40 m it reaches the top
+  - in: {x: 140, hd: 41}
+    out: {xc: 108.60235247729334, h: 40, K: 0, hill: D, hh: 41, say: back}
+  - in: {x: 110, hd: 40}
+    out: {xc: 110, h: 40, K: 0, hill: D, say: level}
+  - in: {x: 101, hd: 50}
+    out: {xc: 101, h: 14.152906522061045, K: 126.77999350929056, v: 22.51932445783315, say: ride}
+  # both hills at the bottom of their sliders
+  - in: {x: 140, hc: 5, hd: 5}
+    out: {h: 0, K: 196.2, v: 28.014282071829005, say: ground}

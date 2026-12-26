@@ -28,6 +28,12 @@ title: Solutions
 3. Laws such as relativity have passed many tests, and a result far from all of them is much more often a slip or a fault, as with OPERA, than a new law. A search for the error costs little, and a false claim costs much.
 :::
 
+::: answer chk:san-neutrino-lab
+1. $\Delta t = \qty{3.5}{h} = \qty{1.26e4}{s}$, and 30 000 years is $\qty{9.47e11}{s}$, so $|v - c|/c \lesssim 1.3 \times 10^{-8}$.
+2. $\qty{5}{s}/\qty{9.47e11}{s} = 5.3 \times 10^{-12}$.
+3. It compares neutrinos with neutrinos, all timed by one clock. It assumes only that they left the star within a short time of each other, not when the light left.
+:::
+
 ## Exercises
 
 ::: answer exr:san-impulse-file
@@ -172,4 +178,66 @@ so $mc^{2} \le \qty{1.7e-5}{MeV}$, or about 17 eV.
 
 ::: hint exr:san-neutrino-mass
 Write the delay of each neutrino as $\epsilon T$ with $\epsilon = m^{2}c^{4}/(2E^{2})$, and subtract the two delays.
+:::
+
+::: answer exr:san-rounding
+(a) 100 ns. (b) 60.4 ns. (c) Eight figures. (d) It finds the small difference directly, without subtracting two close numbers.
+:::
+
+::: solution exr:san-rounding
+(a) $t_c = \qty{730534.61}{m}/\const{c} = \qty{2.4368012}{ms}$, which is 2.4368 ms to five figures. The neutrino takes $t_c/(1 + \epsilon) = \qty{2.4367408}{ms}$, or 2.4367 ms. The difference of the rounded times is 0.0001 ms, or 100 ns.
+
+(b) $\epsilon t_c = 2.48 \times 10^{-5} \times \qty{2.4368e-3}{s} = \qty{6.04e-8}{s}$, or 60.4 ns. The result of (a) is 66 % too large.
+
+(c) The difference is $6 \times 10^{-5}$ ms, so the times must be kept to $10^{-7}$ ms to give it to three figures: 2.4368012 ms and 2.4367408 ms, eight figures each. With seven figures the difference is 60 ns, with two figures only.
+
+(d) The formula $\epsilon t_c$ never forms the two close times. The relative error of a product is the sum of the relative errors of its factors, so three figures of $t_c$ give three figures of the result. Before you subtract two close numbers, look for a formula for their difference.
+:::
+
+::: answer exr:san-two-methods
+(a) 2.44 ms. (b) Both used the same number from the table. (c) The check of the size, or the unit check.
+:::
+
+::: solution exr:san-two-methods
+(a) $L/c = \qty{730.535}{km}/(\qty{3.00e5}{km/s}) = \qty{2.44e-3}{s}$, or 2.44 ms. With $L$ in metres and $c$ in kilometres per second, the result is in $\mathrm{m\,s/km}$, a thousandth of a second, and the student read it as seconds.
+
+(b) The spreadsheet did the same division with the same two numbers. It checked the arithmetic, which was right, and not the input, which was wrong. Both methods shared the step that failed.
+
+(c) The check of the size: light goes 300 000 km in a second, so 730 km takes about 1/400 of a second, not 2 s. The unit check also catches the error, if each number carries its unit: m divided by km/s is not s.
+:::
+
+::: answer exr:san-lab-clock
+(a) 6.4 s, well inside the minute, so yes. (b) 3.039 h, or $\qty{1.094e4}{s}$, and again $2.1 \times 10^{-9}$. The minute changes the bound by 0.5 %. (c) For lining up single events of the two detectors.
+:::
+
+::: solution exr:san-lab-clock
+(a) 7:35:41.37 − 7:35:35 = 6.4 s. The clock of Kamiokande II was uncertain by a minute, so the two first events may well be one moment of one burst.
+
+(b) 10:37:55 − 7:35:35 = 3 h 2 min 20 s = 10 940 s = 3.039 h, and $\qty{10940}{s}/\qty{5.10e12}{s} = 2.1 \times 10^{-9}$. A clock wrong by a minute either way gives $\Delta t$ from 10 880 s to 11 000 s, and the bound from $2.13 \times 10^{-9}$ to $2.16 \times 10^{-9}$. The bound uses a time of three hours, and a minute is 0.5 % of it.
+
+(c) The burst lasted about 12 s. A doubt of a minute hides which event of Kamiokande II came at the same time as which event of IMB, so the order of the events of the two detectors is unknown [@fiorillo2023]. A comparison of single events needs a clock good to a fraction of a second.
+:::
+
+::: answer exr:san-lab-order
+(a) 12.6 MeV, 25.4 MeV and 10.2 MeV. (b) The energetic events would come first. The data do not show this. (c) No. They fit a mass, but they do not show it.
+:::
+
+::: solution exr:san-lab-order
+(a) Before 1 s: 20.0, 13.5, 7.5, 9.2 and 12.8 MeV, with the mean 12.6 MeV. From 1 s to 2 s: 35.4, 21.0 and 19.8 MeV, with the mean 25.4 MeV. After 9 s: 8.6, 13.0 and 8.9 MeV, with the mean 10.2 MeV.
+
+(b) A neutrino of high energy would be faster, and it would arrive first. The energies would fall with the time from the start. They do not: the events of the first second have a lower mean energy than the next three, and the event of the highest energy, 35.4 MeV, came 1.5 s after the first.
+
+(c) A mass makes the neutrinos of low energy late, and the last three events have low energies. But the star does not send all its neutrinos at one moment, and their energy can change during the burst. The means are also uncertain. The standard error of the mean is 2.2 MeV for the first group and 1.4 MeV for the last, so their difference of 2.4 MeV is about one standard error. Three events cannot tell a mass from a change at the star. @exr:san-neutrino-mass uses the same events for an upper bound, not a measurement.
+:::
+
+::: answer exr:san-lab-square
+(a) $4.8 \times 10^{-12}$ and $1.08 \times 10^{-10}$. (b) 524 s, or 8.7 min. (c) It passes the bound from the light and fails the bound from the spread.
+:::
+
+::: solution exr:san-lab-square
+(a) $\epsilon(\qty{7.5}{MeV}) = 2.48 \times 10^{-5} \times (7.5/17\,000)^{2} = 4.8 \times 10^{-12}$, and $\epsilon(\qty{35.4}{MeV}) = 2.48 \times 10^{-5} \times (35.4/17\,000)^{2} = 1.08 \times 10^{-10}$.
+
+(b) $(1.075 \times 10^{-10} - 0.048 \times 10^{-10}) \times \qty{5.10e12}{s} = \qty{524}{s}$, or 8.7 min.
+
+(c) The fastest neutrino arrives $1.075 \times 10^{-10} \times \qty{5.10e12}{s} = \qty{548}{s}$ ahead of the light, 9 minutes, far less than the 3.04 h of @eq:san-lab-light. So the law passes the bound from the light, as the dashed line of @fig:san-exr-square shows. Its $\epsilon$ at 35.4 MeV is also below $2.1 \times 10^{-9}$. But the two neutrinos would arrive 524 s apart, and the events of Kamiokande II came within 12.44 s. The difference of $\epsilon$ is $1.03 \times 10^{-10}$, about 40 times the bound of @eq:san-lab-spread. The law fails, and only the spread shows it.
 :::

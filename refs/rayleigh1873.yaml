@@ -1,0 +1,11 @@
+key: rayleigh1873
+type: article
+authors: ["John William Strutt, Lord Rayleigh"]
+title: Some General Theorems relating to Vibrations
+journal: Proceedings of the London Mathematical Society
+volume: s1-4
+year: 1873
+pages: "357-368"
+url: https://doi.org/10.1112/plms/s1-4.1.357
+open: false
+note: The paper, read in June 1873, that brings in the dissipation function F, a quadratic form in the velocities whose derivatives give the drag forces, and proves the reciprocal theorems of vibrating systems. Crossref dates the volume, which covers 1871 to 1873, to 1871. M3 Chapter 2 cites it for the history of the dissipation function.

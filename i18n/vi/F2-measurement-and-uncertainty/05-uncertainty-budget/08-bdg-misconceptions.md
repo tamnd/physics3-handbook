@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/05-uncertainty-budget/08-bdg-misconceptions.md
-source_hash: "7f3d0bfe"
+source_hash: "03085d18"
 translator: agent
 reviewed_by: ""
 ---
 
-Sáu ý tưởng sai về các bảng tổng hợp thường gặp trong các báo cáo thực hành. Mỗi ý tưởng đi kèm với bằng chứng chống lại nó.
+Bảng tổng hợp là một cái bảng, và một cái bảng trông như đã xong ngay cả khi nó sai. Dưới đây là sáu ý sai về bảng tổng hợp lấy từ các báo cáo thực hành, mỗi ý kèm bằng chứng bác bỏ nó.
 
 ::: misconception mis:bdg-add (Các độ bất định cộng lại)
 Với các đầu vào độc lập, các bình phương cộng lại, không phải các độ bất định (@eq:bdg-rss, @sec:bdg-combining). Tổng thông thường của sáu thành phần trong @ex:bdg-g-steps là 0,090 m/s², so với $u_\mathrm{c} = \qty{0.071}{m/s^2}$. Các tổng thông thường phóng đại $u_\mathrm{c}$, tới $\sqrt{N}$ lần với $N$ số hạng bằng nhau. Chúng có một cách dùng đúng: một sai số hoàn toàn chung cho hai đầu vào cộng lại tuyến tính, và Chương 7 chỉ ra cách xử lí nó.

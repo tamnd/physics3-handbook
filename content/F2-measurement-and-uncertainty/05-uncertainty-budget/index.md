@@ -10,7 +10,7 @@ Hang your phone on a thread, as in the lab of Chapter 3, and let it time its own
 
 Where does that 0.071 come from? Not from the period. @fig:bdg-opening sorts it by cause, and one bar is far longer than the rest. Nobody measured where the centre of mass of the phone is. The guess "the middle of the phone, give or take a centimetre" contributes 0.070 m/s². The timing, which took all of Chapter 3, contributes 0.0013 m/s².
 
-The list of causes, each with its share of the uncertainty of the result, is an uncertainty budget. This chapter builds one. It writes the measurement as a model, with every correction as an input, and finds the sources of uncertainty with a diagram. It evaluates each input by Type A or Type B and combines them into one standard uncertainty. Then it finds the dominant input and decides what to improve. A pencil fixes the bar of @fig:bdg-opening in a minute. The chapter then sets the budget of the phone beside that of an absolute gravimeter, which reaches a few parts in a billion. It ends with a lab in which you build the full budget of your own phone pendulum.
+The list of causes, each with its share of the uncertainty of the result, is an uncertainty budget. We build one in this chapter. First we write the measurement as a model, with every correction as an input, and hunt for the sources of uncertainty with a diagram. Each input is evaluated by Type A or Type B, and the inputs combine into one standard uncertainty. Then we find the dominant input and decide what to improve. A pencil fixes the bar of @fig:bdg-opening in a minute. Next to the phone we set an absolute gravimeter, whose budget reaches a few parts in a billion. In the lab you build the full budget of your own phone pendulum.
 
 ## Goals
 

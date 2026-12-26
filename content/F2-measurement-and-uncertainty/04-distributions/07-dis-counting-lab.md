@@ -2,7 +2,7 @@
 title: "Lab: counts and noise"
 ---
 
-This lab makes both histograms of @fig:dis-opening from your own readings. The first part records the noise of the phone's accelerometer and asks whether it is Gaussian. The second part counts rare events and asks whether they follow the Poisson law, with its variance equal to its mean. The phone by itself can do both parts; a cheap Geiger counter adds a second route for the counts (@fig:dis-lab-setup).
+Both histograms of @fig:dis-opening can come from your own readings. The first part records the noise of the phone's accelerometer and asks whether it is Gaussian. The second part counts rare events and asks whether they follow the Poisson law, with its variance equal to its mean. The phone by itself can do both parts; a cheap Geiger counter adds a second route for the counts (@fig:dis-lab-setup).
 
 ::: figure fig:dis-lab-setup {fig=f2-04-lab-setup width=1}
 The set-up of the lab. (a) A phone lies flat on a folded towel on a table, recording its accelerometer. (b) The second route of part two: a Geiger counter on a closed jar of salt substitute, and the same counter at the far side of the room for the background.

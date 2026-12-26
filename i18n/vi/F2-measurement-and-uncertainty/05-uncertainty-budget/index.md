@@ -1,7 +1,7 @@
 ---
 title: Bảng tổng hợp độ bất định
 source: content/F2-measurement-and-uncertainty/05-uncertainty-budget/index.md
-source_hash: "4bb9d3d2"
+source_hash: "51060e90"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Treo chiếc điện thoại của bạn trên một sợi chỉ, như trong bà
 
 Con số 0,071 đó đến từ đâu? Không phải từ chu kì. @fig:bdg-opening sắp xếp nó theo nguyên nhân, và một cột dài hơn hẳn các cột còn lại. Không ai đo khối tâm của điện thoại nằm ở đâu. Lời đoán "ở giữa điện thoại, xê dịch một xentimét" đóng góp 0,070 m/s². Phép bấm giờ, chiếm trọn Chương 3, đóng góp 0,0013 m/s².
 
-Danh sách các nguyên nhân, mỗi nguyên nhân với phần của nó trong độ bất định của kết quả, là một bảng tổng hợp độ bất định. Chương này xây dựng một bảng như thế. Chương viết phép đo thành một mô hình, với mỗi hiệu chính là một đầu vào, và tìm các nguồn độ bất định bằng một sơ đồ. Chương đánh giá mỗi đầu vào theo loại A hoặc loại B và tổng hợp chúng thành một độ bất định chuẩn. Sau đó chương tìm đầu vào chiếm ưu thế và quyết định cần cải thiện điều gì. Một chiếc bút chì sửa được cột của @fig:bdg-opening trong một phút. Tiếp theo, chương đặt bảng của điện thoại cạnh bảng của một trọng lực kế tuyệt đối, đạt tới vài phần tỉ. Chương kết thúc với một bài thực hành, trong đó bạn xây dựng bảng đầy đủ cho con lắc điện thoại của chính mình.
+Danh sách các nguyên nhân, mỗi nguyên nhân với phần của nó trong độ bất định của kết quả, là một bảng tổng hợp độ bất định. Trong chương này ta sẽ lập một bảng như thế. Trước hết ta viết phép đo thành một mô hình, mỗi hiệu chính là một đầu vào, và dùng một sơ đồ để lần ra các nguồn độ bất định. Mỗi đầu vào được đánh giá theo loại A hoặc loại B, rồi tất cả được tổng hợp thành một độ bất định chuẩn. Sau đó ta tìm đầu vào chiếm ưu thế và quyết định nên cải thiện điều gì. Một chiếc bút chì sửa được cột của @fig:bdg-opening trong một phút. Đặt cạnh chiếc điện thoại là một trọng lực kế tuyệt đối, với bảng tổng hợp đạt tới vài phần tỉ. Trong bài thực hành, bạn lập bảng đầy đủ cho con lắc điện thoại của chính mình.
 
 ## Mục tiêu
 

@@ -7,7 +7,7 @@ A weather station needs a barometer, a thermometer and a way to find the dew poi
 ::: lab lab:wth-home-station (A weather station at home) {kind=home kit=kitchen}
 *Goal.* Measure the dew point of the outdoor air on several days with a cup of ice water and a kitchen thermometer. Find the height of the cloud base from it, and compare both with the airport report. Make a cloud in a bottle, and see what the smoke does.
 
-*Kit.* A thin metal cup, such as a steel mug or a clean food tin, shiny on the outside. A kitchen thermometer with a probe that reads to $\qty{0.1}{°C}$ or $\qty{0.5}{°C}$. Ice and water, a spoon and a torch. A phone with a weather app, or a website that shows the reports of the nearest airport. For the bottle, a clear plastic bottle of $\qty{1.5}{L}$ with its cap, a little warm tap water, and a box of matches.
+*Kit.* A thin metal cup, such as a steel mug or a clean food tin with a smooth rim, shiny on the outside. A kitchen thermometer with a probe that reads to $\qty{0.1}{°C}$ or $\qty{0.5}{°C}$. Ice and water, a spoon and a torch. A phone with a weather app, or a website that shows the reports of the nearest airport. For the bottle, a clear plastic bottle of $\qty{1.5}{L}$ with its cap, a little warm tap water, and a box of matches.
 
 ::: safety
 Only an adult strikes the match. Blow it out over the sink before the smoke goes into the bottle, and never drop a burning match in. Do not heat the bottle and never use a pump on it: a pumped bottle can burst. Wipe up spilled water and ice at once, since a wet floor is slippery.

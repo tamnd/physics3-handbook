@@ -10,7 +10,7 @@ Lay a phone flat on a table and record its accelerometer for 100 s at 100 readin
 
 Now take a Geiger counter far from any source and count its clicks in each second for ten minutes. The counts are whole numbers, mostly 0 or 1, now and then 2 or 3. Their histogram in panel (b) is not a bell at all: it is tallest at zero and falls away to one side.
 
-Chapter 3 described a set of readings by two numbers, the mean and the experimental standard deviation. This chapter looks at the whole shape. A shape is a distribution, and a histogram is our estimate of it. Three distributions do most of the work in measurement: the Gaussian, or normal, distribution of the bell; the rectangular distribution of a rounded reading, which Chapter 2 met; and the Poisson distribution of counts. The central limit theorem explains why so many errors give a bell, and when they do not. The chapter ends with the alpha particles that Rutherford and Geiger counted in 1910, and a lab with both histograms of @fig:dis-opening.
+Chapter 3 described a set of readings by two numbers, the mean and the experimental standard deviation. Now we look at the whole shape. A shape is a distribution, and a histogram is our estimate of it. Three distributions do most of the work in measurement: the Gaussian, or normal, distribution of the bell; the rectangular distribution of a rounded reading, which Chapter 2 met; and the Poisson distribution of counts. The central limit theorem explains why so many errors give a bell, and when they do not. At the end we count alpha particles with Rutherford and Geiger, as they did in 1910. In the lab you make both histograms of @fig:dis-opening.
 
 ## Goals
 

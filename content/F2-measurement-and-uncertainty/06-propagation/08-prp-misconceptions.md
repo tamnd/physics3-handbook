@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about propagation turn up in lab reports, each with the evidence against it.
+The law of propagation is one line of algebra, but its conditions are easy to forget. Six wrong ideas about it turn up in lab reports, and each comes here with the evidence against it.
 
 ::: misconception mis:prp-add-relative (The relative uncertainties of a product add)
 For independent inputs the squares of the relative uncertainties add, each times its power squared (@eq:prp-power, @sec:prp-products). For the pendulum, $0.250 + 0.223 = 0.473$ percent overstates $u_\mathrm{r}(g) = 0.335$ percent by 41 percent. The plain sum bounds the relative error if no error exceeds its uncertainty. It is not a standard uncertainty.

@@ -9,7 +9,7 @@ Why does a block of ice in a warm room take hours to melt? Joseph Black asked th
 :::
 
 ::: note {for=history}
-In 1842 Julius Robert Mayer, a ship's doctor, gave the first number for the mechanical equivalent of heat [@mayer1842]. He found it from the two specific heats of air. At a fixed pressure the air needs more heat, because it lifts the air round it as it expands. Mayer took that extra heat to be the work of the expansion. His value was a fall of about \qty{365}{m} to warm water by one degree, against \qty{427}{m} today. The method is the relation $C_p - C_V = nR$ of @sec:cal-cp-cv, read the other way.
+In 1842 Julius Robert Mayer, who had been a ship's doctor, gave the first number for the mechanical equivalent of heat [@mayer1842]. He found it from the two specific heats of air. At a fixed pressure the air needs more heat, because it lifts the air round it as it expands. Mayer took that extra heat to be the work of the expansion. His value was a fall of about \qty{365}{m} to warm water by one degree, against \qty{427}{m} today. The method is the relation $C_p - C_V = nR$ of @sec:cal-cp-cv, read the other way.
 :::
 
 ::: note {for=history}
@@ -18,7 +18,7 @@ Petit and Dulong measured the specific heats of thirteen solid elements by the s
 
 ## Where it goes
 
-Chapter 5 follows heat across walls, through the air and through space. It needs the heat capacities of this chapter to turn a flow of heat into a rate of cooling. Chapter 6 runs a gas round a closed loop and uses $C_V$, $C_p$ and the adiabat of @sec:cal-cp-cv at each corner. Chapter 8 finds the entropy that a body gains as it warms, $\int C\,\mathrm{d}T/T$, and the entropy of melting, $L/T$. Chapter 12 derives the curve of the vapour pressure of water from its latent heat. T2 explains with quantum mechanics why the heat capacity of a solid falls to zero in the cold. It also explains why the hydrogen in a gas does not show all its degrees of freedom at room temperature.
+Chapter 5 follows heat across walls, through the air and through space. It needs the heat capacities of this chapter to turn a flow of heat into a rate of cooling. Chapter 6 runs a gas round a closed loop and uses $C_V$, $C_p$ and the adiabat of @sec:cal-cp-cv at each corner. Chapter 8 finds the entropy that a body gains as it warms, $\int C\,\mathrm{d}T/T$, and the entropy of melting, $L/T$. Chapter 12 derives the curve of the vapour pressure of water from its latent heat. T2 explains with quantum mechanics why the heat capacity of a solid falls to zero in the cold. It also explains why a hydrogen molecule does not show all its degrees of freedom at room temperature.
 
 ## Other books
 
