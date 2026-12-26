@@ -83,7 +83,7 @@ phbFigure("third-law", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + f(W) + '" height="' + f(H) + '"/>'], i;
-      var XT = ["0.1", "1", "10", "100", "1000"], YT = ["0.1", "1", "10", "100", "1000", '10<tspan class="sup" dy="' +
+      var XT = [t.num(0.1, 1), "1", "10", "100", "1000"], YT = [t.num(0.1, 1), "1", "10", "100", "1000", '10<tspan class="sup" dy="' +
         f(-3 * S) + '">4</tspan>'];
       // the grid, the axes with their arrows, the ticks and their numbers
       for (i = -1; i <= 3; i++) out.push(ln("grid", X(i), Y(-1), X(i), Y(4.5), sw(0.4)));

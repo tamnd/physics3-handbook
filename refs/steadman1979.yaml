@@ -1,0 +1,12 @@
+key: steadman1979
+type: article
+authors: [R. G. Steadman]
+title: "The assessment of sultriness. Part I: a temperature-humidity index based on human physiology and clothing science"
+journal: Journal of Applied Meteorology
+volume: 18
+number: 7
+year: 1979
+pages: 861-873
+doi: "10.1175/1520-0450(1979)018<0861:TAOSPI>2.0.CO;2"
+open: true
+note: A model of a clothed person who walks in the shade and loses heat by sweating and breathing, which gives the temperature that feels the same in dry air. The heat index of the US National Weather Service is a fit to his tables; B1 Chapter 11 uses it.

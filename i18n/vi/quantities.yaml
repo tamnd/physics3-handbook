@@ -494,6 +494,23 @@ order of a fringe: bậc của vân
 distance from the axis of a lens: khoảng cách tới trục của thấu kính
 radius of a dark ring: bán kính của vân tối
 
+# E3 chapter 8, Coherence
+
+mean time between phase jumps: thời gian trung bình giữa hai lần nhảy pha
+delay of one beam behind the other: độ trễ của chùm này so với chùm kia
+coherence time: thời gian kết hợp
+mean frequency of the light: tần số trung bình của ánh sáng
+width of a spectrum in frequency: độ rộng của phổ theo tần số
+width of a spectrum in wavelength: độ rộng của phổ theo bước sóng
+path difference of the two arms: hiệu quang trình của hai nhánh
+path difference in a Michelson interferometer: hiệu quang trình trong giao thoa kế Michelson
+largest path difference of a scan: hiệu quang trình lớn nhất của một lần quét
+wavenumber: số sóng
+mean wavenumber of two lines: số sóng trung bình của hai vạch
+spacing of two lines in wavenumber: khoảng cách giữa hai vạch theo số sóng
+degree of coherence: độ kết hợp
+phase of the light of a source: pha của ánh sáng phát ra từ nguồn
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời
@@ -1150,6 +1167,8 @@ change of the entropy: độ biến thiên entropy
 number of degrees of freedom of a system: số bậc tự do của một hệ
 number of independent equations of constraint: số phương trình liên kết độc lập
 heading of a rolling coin or of a car: hướng của một đồng xu lăn hay của một chiếc ô tô
+angle of the bars of a scissor lift with the ground: góc giữa các thanh của bàn nâng cắt kéo và mặt đất
+length of a bar of a scissor lift: chiều dài một thanh của bàn nâng cắt kéo
 # F5 chapter 1, Go for physicists
 error of the landing time: sai số của thời điểm chạm đất
 
@@ -1160,3 +1179,24 @@ velocity of a body after a collision: vận tốc của một vật sau va chạ
 speed of sound in air: tốc độ âm thanh trong không khí
 time of a round trip of light along the ether wind: thời gian ánh sáng đi và về dọc theo gió ête
 time of a round trip of light across the ether wind: thời gian ánh sáng đi và về ngang qua gió ête
+fraction of the speed of a source that its light would gain: phần tốc độ của nguồn mà ánh sáng của nó sẽ cộng thêm
+time at which clock A sends a signal: thời điểm đồng hồ A gửi tín hiệu
+time on clock B at which the signal arrives: số chỉ của đồng hồ B khi tín hiệu tới
+time on clock B at which the reply leaves: số chỉ của đồng hồ B khi tín hiệu trả lời rời đi
+time on clock A at which the reply arrives: số chỉ của đồng hồ A khi tín hiệu trả lời tới
+offset of clock B from clock A: độ lệch của đồng hồ B so với đồng hồ A
+delay of a signal on one way: thời gian trễ của tín hiệu trên một chiều
+time at which light reaches the rear door: thời điểm ánh sáng tới cửa sau
+time at which light reaches the front door: thời điểm ánh sáng tới cửa trước
+lag of the front clock behind the rear clock: độ trễ của đồng hồ trước so với đồng hồ sau
+
+# E2 Electronics
+conductance: điện dẫn
+voltage of an ideal voltage source: điện áp của nguồn áp lí tưởng
+current of an ideal current source: cường độ dòng điện của nguồn dòng lí tưởng
+open-circuit voltage: điện áp hở mạch
+short-circuit current: dòng đoản mạch
+voltage of a Thévenin equivalent: điện áp của mạch tương đương Thévenin
+resistance of a Thévenin equivalent: điện trở của mạch tương đương Thévenin
+tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
+tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
