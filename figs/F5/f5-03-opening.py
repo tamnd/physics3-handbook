@@ -34,8 +34,8 @@ def opening(c):
     ph.ellipse(c, (0, 0), A, B, color="accent", width=style.CURVE)
     c.point((0, 0), r=1.2)
     c.point((A * E, 0), r=3.2, color="accent")
-    c.text((A * E, 0), "Sun", pos="below")
-    for (year, _), x, pos in zip(DATES, ANOM, ["left", "left", "right"]):
+    c.text((A * E, 0), "Sun", pos="below left")
+    for (year, _), x, pos in zip(DATES, ANOM, ["right", "right", "right"]):
         q = (A * math.cos(x), A * math.sin(x))
         p = (A * math.cos(x), B * math.sin(x))
         c.segment((0, 0), q, color="ink", width=style.CONSTR)
@@ -43,6 +43,6 @@ def opening(c):
         c.point(q, r=1.4, hollow=True)
         c.point(p, r=2.2)
         c.label(p, f"{year}", pos=pos)
-    d = math.degrees(ANOM[2]) - 360
+    d = math.degrees(ANOM[2])
     c.arc((0, 0), 0.55, d, 0, color="ink", width=style.CTRL)
-    c.label((0.72 * math.cos(math.radians(d / 2)), 0.72 * math.sin(math.radians(d / 2))), "E", pos="center")
+    c.label((0.85 * math.cos(math.radians(d / 2)), 0.85 * math.sin(math.radians(d / 2))), "E", pos="center")

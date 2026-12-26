@@ -14,7 +14,7 @@ The tangent line is zero where $f(x_n) + f'(x_n)(x - x_n) = 0$. Solving for $x$ 
 
 $$ x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}. $$ {#eq:rts-newton}
 
-This step needs $f'(x_n) \ne 0$. In a picture, you draw the tangent at the point $(x_n, f(x_n))$ of the curve and slide down it to the axis (@fig:rts-newton). If $f$ were a straight line, one step would land on the root. A curved $f$ bends away from its tangent, so the step lands near the root, and the next tangent corrects it.
+This step needs $f'(x_n) \ne 0$. In a picture, you draw the tangent at the point $(x_n, f(x_n))$ of the curve and follow it to the axis (@fig:rts-newton). If $f$ were a straight line, one step would land on the root. A curved $f$ bends away from its tangent, so the step lands near the root, and the next tangent corrects it.
 
 Take $f(x) = x^2 - 2$, whose positive root is $\sqrt2$. Here $f'(x) = 2x$, and @eq:rts-newton becomes $x_{n+1} = x_n - (x_n^2 - 2)/(2x_n)$. That simplifies to $x_{n+1} = (x_n + 2/x_n)/2$, the mean of $x_n$ and $2/x_n$. This rule for square roots was known in Babylon. Starting from 1:
 
@@ -85,7 +85,7 @@ func ExampleNewton_kepler() {
 The first three steps are far from the root, and the errors shrink by factors of 3 to 8. From step 4 on, the doubling sets in. At the root, $\cos E = 0.6667$ and $\sin E = -0.7454$. So $f' = 0.4353$, $f'' = e\sin E = -0.6314$, and $C = -0.7253$. The ratio $e_5/e_4^2 = -1.774 \times 10^{-7}/(4.947 \times 10^{-4})^2$ is $-0.725$, as @eq:rts-newton-error predicts. The sign is right too: the guesses approach from below. Seven steps give the root to the last bit, where bisection took 42 for twelve digits. Each step of Newton evaluates $f$ and $f'$, and here $f'$ costs one cosine, about as much as $f$.
 
 ::: figure fig:rts-newton {fig=f5-03-newton width=1 interactive=rts-newton}
-Newton's method on Kepler's equation for Encke on 1 January 2027. The curve is $f(E) = E - e\sin E - M$. From the start $E_0 = -\pi$, each dashed tangent runs from the point $(E_n, f(E_n))$ of the curve down to the axis at $E_{n+1}$. The first three guesses are $-1.554$, $-1.050$ and $-0.868$. The fourth, $-0.8416$, is within $5 \times 10^{-4}$ of the root at $-0.8411$, too close to tell apart at this scale.
+Newton's method on Kepler's equation for Encke on 1 January 2027. The curve is $f(E) = E - e\sin E - M$. From the start $E_0 = -\pi$, each dashed tangent runs from the point $(E_n, f(E_n))$ of the curve up to the axis at $E_{n+1}$. The first three guesses are $-1.554$, $-1.050$ and $-0.868$. The fourth, $-0.8416$, is within $5 \times 10^{-4}$ of the root at $-0.8411$, too close to tell apart at this scale.
 :::
 
 The function `Newton` repeats @eq:rts-newton until a step is no larger than `tol`:

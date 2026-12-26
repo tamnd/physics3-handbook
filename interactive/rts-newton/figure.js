@@ -1,12 +1,13 @@
-/* Chapter 3, fig:rts-newton. Newton's method on f(x) = x^3 - 2x + 2 from a start x0 set by the slider, from -2.5 to
+/* Chapter 3, fig:rts-newton. Newton's method on f(x) = x^3 - 2x + 2 from a start x0 set by the slider, from -2.3 to
    2 (sec:rts-newton). The model repeats Newton of examples/F5/roots: the step x - f(x)/f'(x) until a step is no
    larger than 1e-12, at most 50 steps, and a stop at a zero slope. The upper panel draws the curve, the dashed
-   tangents of the first eight steps from (x_n, f(x_n)) down to the axis at x_{n+1}, and the dotted lines that rise
-   from there to the curve. A step that leaves the panel is not drawn. The band below the axis shades the starts,
+   tangents of the first eight steps from (x_n, f(x_n)) to the axis at x_{n+1}, and the dotted lines that run
+   from there to the curve. A tangent whose step leaves the panel is drawn to the edge, and a line below
+   gives that guess; the steps after it are not drawn. The band below the axis shades the starts,
    one for each column of the band, from which the method does not reach the root in 50 steps: an interval around 0
    and many thin bands on both sides of it, from -0.81 to 1.91, all of which lead into the cycle of 0 and 1. */
 phbFigure("rts-newton", (function () {
-  var W = 400, H = 312, XL = 40, XR = 380, YT = 30, YB = 214, X0 = -2.5, X1 = 2, Y0 = -6, Y1 = 6, TOL = 1e-12;
+  var W = 400, H = 330, XL = 40, XR = 380, YT = 30, YB = 214, X0 = -2.3, X1 = 2, Y0 = -6, Y1 = 6, TOL = 1e-12;
   var BT = 238, BH = 10, COLS = 340, band = null;
   function f(x) { return Number(x).toFixed(2); }
   function tx(c, x, y, s, anchor) {
@@ -48,6 +49,15 @@ phbFigure("rts-newton", (function () {
     return runs;
   }
   function inside(x, y) { return x >= X0 && x <= X1 && y >= Y0 && y <= Y1; }
+  // the point where the segment from (a, ya), inside the panel, to (b, yb) leaves it
+  function edge(a, ya, b, yb) {
+    var s = 1, dx = b - a, dy = yb - ya;
+    if (b > X1) s = Math.min(s, (X1 - a) / dx);
+    if (b < X0) s = Math.min(s, (X0 - a) / dx);
+    if (yb > Y1) s = Math.min(s, (Y1 - ya) / dy);
+    if (yb < Y0) s = Math.min(s, (Y0 - ya) / dy);
+    return [a + s * dx, ya + s * dy];
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -55,7 +65,7 @@ phbFigure("rts-newton", (function () {
       return { x0: x0, xs: r.xs, n: r.n, x: x, say: !r.ok ? "cycle" : r.n <= 8 ? "root" : "slow" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", out = [], i, pts = [], x, y, a, b, k;
+      var vi = t.lang === "vi", out = [], i, pts = [], x, y, a, b, k, e, off = -1;
       function sn(z, d) { return (z < 0 ? "\u2212" : "") + t.num(Math.abs(z), d); }
       if (band === null) band = failing();
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
@@ -79,7 +89,13 @@ phbFigure("rts-newton", (function () {
       // the first eight steps
       for (k = 0; k < Math.min(8, m.xs.length - 1); k++) {
         a = m.xs[k]; b = m.xs[k + 1];
-        if (!inside(a, fx(a)) || !inside(b, 0)) break;
+        if (!inside(a, fx(a))) break;
+        if (!inside(b, 0)) {
+          e = edge(a, fx(a), b, 0);
+          out.push(ln("alt", X(a), Y(fx(a)), X(e[0]), Y(e[1])));
+          off = k + 1;
+          break;
+        }
         out.push(ln("alt", X(a), Y(fx(a)), X(b), Y(0)));
         if (inside(b, fx(b))) out.push(ln("ref", X(b), Y(0), X(b), Y(fx(b))));
         out.push('<circle class="dot" cx="' + f(X(b)) + '" cy="' + f(Y(0)) + '" r="2.4"/>');
@@ -88,7 +104,7 @@ phbFigure("rts-newton", (function () {
         out.push(ln("ref", X(m.x0), Y(0), X(m.x0), Y(fx(m.x0))));
         out.push('<circle class="dot-a" cx="' + f(X(m.x0)) + '" cy="' + f(Y(fx(m.x0))) + '" r="3.6"/>');
       }
-      out.push(tx("num", X(-1.769292), Y(0) - 8, vi ? "nghiệm" : "root"));
+      out.push(tx("num", X(-1.769292) + 6, Y(0) + 14, vi ? "nghiệm" : "root", "start"));
       // the band of the starts that fail, with the start marked on it
       band.forEach(function (r) {
         out.push('<rect class="fill-soft" x="' + f(XL + r[0] / COLS * (XR - XL)) + '" y="' + BT + '" width="' +
@@ -102,8 +118,14 @@ phbFigure("rts-newton", (function () {
       out.push(tx("num", 8, 285, it("x") + sub("0") + " = " + sn(m.x0, 2) + (vi ? "; sau " : "; after ") +
         t.num(m.n, 0) + (vi ? " bước, " : " steps, ") + it("x") + " = " + sn(m.x, 6), "start"));
       out.push(tx("num", 8, 302, m.say === "cycle" ? (vi ? "Không hội tụ sau 50 bước." :
-        "No convergence in 50 steps.") : (vi ? "Đã tới nghiệm " : "The root ") + sn(-1.769292, 6) + (vi ? "." : " is reached."),
+        "No convergence in 50 steps.") : (vi ? "Đã tới nghiệm " : "The root ") + sn(-1.769292, 6) +
+        (vi ? "." : " is reached."),
         "start"));
+      if (off > 0) {
+        b = m.xs[off];
+        out.push(tx("num", 8, 319, (vi ? "Giá trị đoán " : "The guess ") + it("x") + sub(t.num(off, 0)) + " = " +
+          sn(b, Math.abs(b) < 10 ? 2 : 1) + (vi ? " nằm ngoài hình vẽ." : " is off the picture."), "start"));
+      }
       return out.join("");
     },
   };

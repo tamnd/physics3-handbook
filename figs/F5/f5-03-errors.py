@@ -31,10 +31,10 @@ ALT = ("A graph of the size of the error on a logarithmic scale, from 10 to the 
        "Crosses, labelled secant, at 1 to 9 evaluations, fall slowly and then steeply, to about 10 to the -15 at 9.")
 
 
-def cross(c, g, x, y, s=0.09):
+def cross(c, g, x, y, s=0.022):
     p = g(x, y)
-    c.segment((p[0] - s, p[1] - s), (p[0] + s, p[1] + s), color="accent", width=style.VECTOR)
-    c.segment((p[0] - s, p[1] + s), (p[0] + s, p[1] - s), color="accent", width=style.VECTOR)
+    c.segment((p[0] - s, p[1] - s), (p[0] + s, p[1] + s), color="accent", width=style.CTRL)
+    c.segment((p[0] - s, p[1] + s), (p[0] + s, p[1] - s), color="accent", width=style.CTRL)
 
 
 @figure("f5-03-errors", size=(FULL, 2.5), aspect="auto", alt=ALT)
@@ -53,4 +53,4 @@ def errors(c):
             cross(c, g, k, lg(e))
     c.text(g(30, lg(BIS_E[29])), "bisection", pos="above right")
     c.text(g(12, lg(NEW_E[5])), "Newton", pos="right")
-    c.text(g(6, lg(SEC_E[5])), "secant", pos="left", color="accent")
+    c.text(g(6.2, lg(SEC_E[6])), "secant", pos="left", color="accent")

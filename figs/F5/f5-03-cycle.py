@@ -36,10 +36,10 @@ def cycle(a, b):
     f.point(0, 2, r=1.8)
     f.point(1, 1, r=1.8)
     f.point(CUBIC_ROOT, 0, r=2.2, color="accent")
-    a.text(f(CUBIC_ROOT, 0), "root", pos="above left")
+    a.text(f(CUBIC_ROOT, 0), "root", pos="below right")
     a.caption = "the cycle"
 
-    g = ph.Frame(b, (-0.5, 10.5), (-2.3, 1.4), box=(0, 0, 2.3, 1.7))
+    g = ph.Frame(b, (-0.5, 10.5), (-2.3, 1.6), box=(0, 0, 2.3, 1.7))
     g.axes("n", "x_n", "", "", xticks=[0, 2, 4, 6, 8, 10], yticks=[-2, -1, 0, 1], grid=False, xat=-2.3)
     b.segment(g(-0.5, CUBIC_ROOT), g(10.5, CUBIC_ROOT), color="ink", width=style.CONSTR, dash="dashed")
     b.path(g.pts(range(len(FROM01)), FROM01), color="ink", width=style.CONSTR)
@@ -49,6 +49,6 @@ def cycle(a, b):
     for n, x in enumerate(FROM2):
         g.point(n, x, r=1.8, hollow=True)
     b.text(g(10.5, CUBIC_ROOT), "root", pos="above left")
-    b.text(g(1.2, 1.05), "from 0.1", pos="right")
-    b.text(g(0.4, -2.0), "from -2", pos="right")
+    b.text(g(1.0, 1.32), "from 0.1", pos="right")
+    b.label(g(1.5, -2.12), "\\text{from }{-2}", pos="right")
     b.caption = "the guesses"
