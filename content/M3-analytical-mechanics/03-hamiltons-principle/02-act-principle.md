@@ -36,7 +36,7 @@ The step from "zero for every $\eta$" to "the bracket is zero" is the fundamenta
 Why the bracket of @eq:act-first-variation must be zero everywhere. Suppose it is positive near the time $t_0$ (upper curve). Then the bump $\eta$ that is positive there and zero elsewhere (lower curve) gives a positive $\delta S$.
 :::
 
-The result is Lagrange's equation, @eq:lag-euler-lagrange, which Chapter 2 got from d'Alembert's principle. A system with $n$ holonomic coordinates has $n$ bends $\eta_j(t)$. They are independent, since each coordinate can be bent without the others. So each bracket is zero on its own, and the $n$ equations of @eq:lag-euler-lagrange follow.
+The result is Lagrange's equation, @eq:lag-euler-lagrange, which Chapter 2 got from d'Alembert's principle. A holonomic system with $n$ independent generalized coordinates has $n$ bends $\eta_j(t)$. They are independent, since each coordinate can be bent without the others. So each bracket is zero on its own, and the $n$ equations of @eq:lag-euler-lagrange follow.
 
 ::: definition def:act-hamilton (Hamilton's principle)
 **Hamilton's principle**: take all the paths $q_j(t)$ that leave given places at the time $t_1$ and reach given places at the time $t_2$. The motion of the system follows the one whose action is stationary. For a holonomic system whose forces come from a potential, it says the same as Lagrange's equations.

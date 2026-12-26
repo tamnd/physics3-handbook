@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí Hamilton
 source: content/M3-analytical-mechanics/03-hamiltons-principle/02-act-principle.md
-source_hash: "dbb05ffb"
+source_hash: "a37646ed"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Bước từ "bằng không với mọi $\eta$" đến "biểu thức trong ngo�
 Vì sao biểu thức trong ngoặc của @eq:act-first-variation phải bằng không ở mọi nơi. Giả sử nó dương gần thời điểm $t_0$ (đường cong trên). Khi đó bướu $\eta$ dương ở đó và bằng không ở chỗ khác (đường cong dưới) cho một $\delta S$ dương.
 :::
 
-Kết quả là phương trình Lagrange, @eq:lag-euler-lagrange, mà Chương 2 đã rút ra từ nguyên lí d'Alembert. Một hệ có $n$ tọa độ holonom có $n$ độ uốn $\eta_j(t)$. Chúng độc lập, vì có thể uốn mỗi tọa độ mà không động đến các tọa độ khác. Vậy mỗi biểu thức trong ngoặc tự nó bằng không, và $n$ phương trình của @eq:lag-euler-lagrange suy ra.
+Kết quả là phương trình Lagrange, @eq:lag-euler-lagrange, mà Chương 2 đã rút ra từ nguyên lí d'Alembert. Một hệ holonom có $n$ tọa độ suy rộng độc lập có $n$ độ uốn $\eta_j(t)$. Chúng độc lập, vì có thể uốn mỗi tọa độ mà không động đến các tọa độ khác. Vậy mỗi biểu thức trong ngoặc tự nó bằng không, và $n$ phương trình của @eq:lag-euler-lagrange suy ra.
 
 ::: definition def:act-hamilton (Nguyên lí Hamilton)
 **Nguyên lí Hamilton**: xét tất cả các đường đi $q_j(t)$ rời những chỗ cho trước tại thời điểm $t_1$ và đến những chỗ cho trước tại thời điểm $t_2$. Chuyển động của hệ theo đường đi có tác dụng dừng. Với một hệ holonom có các lực sinh ra từ một thế năng, nó nói cùng điều với phương trình Lagrange.
