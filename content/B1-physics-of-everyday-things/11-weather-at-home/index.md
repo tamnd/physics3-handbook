@@ -10,7 +10,7 @@ Look up on a hot afternoon in the rainy season. Small white clouds drift over th
 
 So the question of this chapter is: how high is the base of the clouds over your house today? Two numbers from a weather app answer it. Air near the ground carries water vapour, and its pressure is a part of the pressure of the air. Warm air that rises comes to lower pressure, spreads out and cools. At some height it has cooled to the temperature at which its vapour must turn to drops. There a cloud begins.
 
-We start with the pressure of the air: what a barometer reads, why it swings twice a day, and how it falls before a typhoon. Then we measure the water in the air by the relative humidity and the dew point. We see why damp heat feels hotter than dry heat. Next we follow a parcel of air as it rises and find how fast it cools. A year of reports tests the rule of 125. Later sections build clouds and rain from these pieces and follow a cold front and a typhoon over Hanoi. A lab with a glass of ice water comes near the end.
+We start with the pressure of the air: what a barometer reads, why it swings twice a day, and how it falls before a typhoon. Then we measure the water in the air by the relative humidity and the dew point. We see why damp heat feels hotter than dry heat. Next we follow a parcel of air as it rises and find how fast it cools. A year of reports tests the rule of 125. @sec:wth-clouds builds clouds, fog and rain from these pieces, and @sec:wth-storms follows a cold front and a typhoon over Hanoi. In the lab of @sec:wth-station-lab you measure the dew point with a cup of ice water.
 
 ## Goals
 
@@ -22,7 +22,9 @@ After this chapter you can:
 - explain dew, mist and damp walls by the dew point, and read the heat index;
 - derive the rate at which rising dry air cools, and find the base of a cumulus cloud from the temperature and the dew point;
 - test the rule of the cloud base on a year of airport reports and on soundings by weather balloon;
-- measure the dew point at home with a glass of ice water, and predict the cloud base of the day.
+- explain why drops need specks to form on, make a cloud in a bottle, and explain fog and thunderstorms;
+- read the record of a cold front and of a typhoon, and estimate the depth of the cold air and the warmth of the core;
+- measure the dew point at home with a cup of ice water, and predict the cloud base of the day.
 
 ## Are you ready?
 

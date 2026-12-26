@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.33pt" height="215pt" viewBox="0 0 369.33 215">
 <!-- figure b1-11-yagi from figs/B1/b1-11-yagi.py, function yagi; fig:wth-yagi -->
-<metadata id="m3-figure">{"name": "b1-11-yagi", "source": "figs/B1/b1-11-yagi.py", "function": "yagi", "labels": ["fig:wth-yagi"], "sha256": "637868f94dffa6abdb12e1b62bbc20e3fb31b987b91805f1c62a2d134336ce1d", "sidecar": "5977ed7efa7ea40c1948766bc35129c0ecaef88718cc2be63221bb200fd12ba1", "alt": "Two graphs against the day of September 2024, from the 6th to the 9th. Top: the pressure in hectopascals, from 980 to 1006. A solid curve wobbles between about 997 and 1002 on the 6th, then falls steeply on the afternoon of the 7th to a low of 985 near 18 hours, marked with a dot labelled 985 hPa, and climbs back to about 1003 by the night of the 8th. A second, smoother curve, labelled tide taken away, follows it with the daily wobble removed. Bottom: the wind in metres per second, from 0 to 26. A line labelled mean wind stays below about 5, apart from a burst to about 9 on the afternoon of the 6th and a peak of about 15 on the evening of the 7th; dots labelled gusts reach about 25 at the same time."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-yagi", "source": "figs/B1/b1-11-yagi.py", "function": "yagi", "labels": ["fig:wth-yagi"], "sha256": "d50a799a27c02dce4fc384f21b4808be51f0b49c7e28f8fe69bb876337ea72e8", "sidecar": "5977ed7efa7ea40c1948766bc35129c0ecaef88718cc2be63221bb200fd12ba1", "alt": "Two graphs against the day of September 2024, from the 6th to the 9th. Top: the pressure in hectopascals, from 980 to 1006. A solid curve wobbles between about 997 and 1002 on the 6th, then falls steeply on the afternoon of the 7th to a low of 985 near 18 hours, marked with a dot labelled 985 hPa, and climbs back to about 1003 by the night of the 8th. A second, smoother curve, labelled tide taken away, follows it with the daily wobble removed. Bottom: the wind in metres per second, from 0 to 26. A line labelled mean wind stays below about 5, apart from a burst to about 9 on the afternoon of the 6th and a peak of about 15 on the evening of the 7th; dots labelled gusts reach about 25 at the same time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -388,24 +388,24 @@
 <use xlink:href="#glyph-2-24" x="257.184" y="130.829"/>
 <use xlink:href="#glyph-2-8" x="261.274" y="130.829"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 158.33 156.48 L 104.71 156.48 C 104.16 156.48 103.71 156.92 103.71 157.47 L 103.71 166.84 C 103.71 167.39 104.16 167.84 104.71 167.84 L 158.33 167.84 C 158.88 167.84 159.32 167.39 159.32 166.84 L 159.32 157.47 C 159.32 156.92 158.88 156.48 158.33 156.48 Z M 158.33 156.48 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 77.68 146.15 L 24.06 146.15 C 23.52 146.15 23.07 146.59 23.07 147.14 L 23.07 156.52 C 23.07 157.07 23.52 157.51 24.06 157.51 L 77.68 157.51 C 78.23 157.51 78.68 157.07 78.68 156.52 L 78.68 147.14 C 78.68 146.59 78.23 146.15 77.68 146.15 Z M 77.68 146.15 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-22" x="105.203" y="164.217"/>
-<use xlink:href="#glyph-2-13" x="109.678" y="164.217"/>
-<use xlink:href="#glyph-2-23" x="112.103" y="164.217"/>
+<use xlink:href="#glyph-2-22" x="24.56" y="153.889"/>
+<use xlink:href="#glyph-2-13" x="29.035" y="153.889"/>
+<use xlink:href="#glyph-2-23" x="31.461" y="153.889"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="118.852" y="164.217"/>
-<use xlink:href="#glyph-2-9" x="121.68" y="164.217"/>
-<use xlink:href="#glyph-2-11" x="125.009" y="164.217"/>
-<use xlink:href="#glyph-2-25" x="129.762" y="164.217"/>
-<use xlink:href="#glyph-2-22" x="134.613" y="164.217"/>
+<use xlink:href="#glyph-2-8" x="38.209" y="153.889"/>
+<use xlink:href="#glyph-2-9" x="41.037" y="153.889"/>
+<use xlink:href="#glyph-2-11" x="44.367" y="153.889"/>
+<use xlink:href="#glyph-2-25" x="49.119" y="153.889"/>
+<use xlink:href="#glyph-2-22" x="53.97" y="153.889"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-26" x="141.325" y="164.217"/>
-<use xlink:href="#glyph-2-27" x="145.738" y="164.217"/>
-<use xlink:href="#glyph-2-25" x="148.163" y="164.217"/>
-<use xlink:href="#glyph-2-0" x="153.014" y="164.217"/>
+<use xlink:href="#glyph-2-26" x="60.683" y="153.889"/>
+<use xlink:href="#glyph-2-27" x="65.095" y="153.889"/>
+<use xlink:href="#glyph-2-25" x="67.521" y="153.889"/>
+<use xlink:href="#glyph-2-0" x="72.372" y="153.889"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-15" x="125.377" y="207.374"/>

@@ -1,7 +1,7 @@
 ---
 title: Không khí bốc lên
 source: content/B1-physics-of-everyday-things/11-weather-at-home/03-wth-lapse-rate.md
-source_hash: "27483c18"
+source_hash: "4155d24f"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Không khí ở mặt đất có nhiệt độ $\qty{32}{°C}$ và điểm sươ
 *Kiểm tra.* Ở $\qty{1.02}{km}$, khối khí có nhiệt độ $32 - 9{,}76 \times 1{,}02 = \qty{22.0}{°C}$, và điểm sương của nó là $24 - 1{,}9 \times 1{,}02 = \qty{22.1}{°C}$. Hai giá trị khớp nhau trong phạm vi làm tròn. @fig:wth-crossing vẽ hai đường này.
 :::
 
-::: figure fig:wth-crossing {fig=b1-11-crossing width=0.85}
+::: figure fig:wth-crossing {fig=b1-11-crossing width=0.85 interactive=wth-parcel}
 Không khí rời mặt đất ở $\qty{32}{°C}$ với điểm sương $\qty{24}{°C}$. Khi nó bốc lên, nhiệt độ giảm $\qty{9.76}{K/km}$ và điểm sương giảm $\qty{1.9}{K/km}$. Hai đường gặp nhau ở chân mây, $\qty{1.02}{km}$. Phía trên đó, khối khí không còn nguội theo gradien khô nữa (nét chấm chấm).
 :::
 
@@ -109,7 +109,7 @@ Hai lần thám không không khí trên Hà Nội [@durre2018]. (a) 7:00 ngày 
 
 Hình b kiểm tra hai tốc độ. Lúc 19:00 ngày 5 tháng 7, không khí ở mặt đất có nhiệt độ $\qty{31.0}{°C}$ và điểm sương $\qty{25.0}{°C}$. Ở mực $\qty{930}{hPa}$, cao $\qty{688}{m}$, quả bóng đo được $\qty{24.4}{°C}$. Gradien đoạn nhiệt khô dự đoán $\qty{24.3}{°C}$. Điểm sương ở đó là $\qty{23.1}{°C}$, so với $\qty{23.7}{°C}$ theo @eq:wth-dew-lapse. Sau một buổi chiều nóng, các bọt khí bốc lên đã khuấy kilômét thấp nhất tới gradien đoạn nhiệt khô. Không khí gần $\qty{700}{m}$ gần bão hoà. Với không khí này, quy tắc cho chân mây ở $\qty{750}{m}$.
 
-Hình a cho thấy toàn bộ bề dày của lớp có thời tiết. Từ mặt đất tới đỉnh tầng đối lưu, không khí nguội đi trung bình khoảng $\qty{6}{K}$ cho mỗi kilômét, ít hơn gradien khô. Phía trên chân mây, một khối khí bốc lên tự làm ấm mình bằng ẩn nhiệt của nước ngưng tụ, nên nó nguội chậm hơn. Một mục sau của chương này sẽ bàn về gradien ẩm đó. Phía trên đỉnh tầng đối lưu, không khí lại ấm lên, và thời tiết dừng lại. Trên vùng nhiệt đới, đỉnh tầng đối lưu cao hơn và lạnh hơn so với trong khí quyển chuẩn, vốn là giá trị trung bình cho các vĩ độ trung bình.
+Hình a cho thấy toàn bộ bề dày của lớp có thời tiết. Từ mặt đất tới đỉnh tầng đối lưu, không khí nguội đi trung bình khoảng $\qty{6}{K}$ cho mỗi kilômét, ít hơn gradien khô. Phía trên chân mây, một khối khí bốc lên tự làm ấm mình bằng ẩn nhiệt của nước ngưng tụ, nên nó nguội chậm hơn. @sec:wth-clouds sẽ bàn về gradien ẩm đó. Phía trên đỉnh tầng đối lưu, không khí lại ấm lên, và thời tiết dừng lại. Trên vùng nhiệt đới, đỉnh tầng đối lưu cao hơn và lạnh hơn so với trong khí quyển chuẩn, vốn là giá trị trung bình cho các vĩ độ trung bình.
 
 ::: check chk:wth-lapse
 1. Một khối khí rời mặt đất ở $\qty{33}{°C}$ và bốc lên $\qty{1.5}{km}$ mà chưa tới điểm sương. Nhiệt độ của nó là bao nhiêu?

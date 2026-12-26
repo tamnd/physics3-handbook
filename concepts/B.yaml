@@ -321,6 +321,7 @@
 - id: weather-front
   term:
     en: weather front
+    vi: frông
   home: B1/11-weather-at-home/05-wth-storms
   prerequisites: [temperature]
 - id: crumple-zone

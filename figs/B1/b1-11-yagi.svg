@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.33pt" height="214.97pt" viewBox="0 0 369.33 214.97">
 <!-- figure b1-11-yagi from figs/B1/b1-11-yagi.py, function yagi; fig:wth-yagi -->
-<metadata id="m3-figure">{"name": "b1-11-yagi", "source": "figs/B1/b1-11-yagi.py", "function": "yagi", "labels": ["fig:wth-yagi"], "sha256": "637868f94dffa6abdb12e1b62bbc20e3fb31b987b91805f1c62a2d134336ce1d", "alt": "Two graphs against the day of September 2024, from the 6th to the 9th. Top: the pressure in hectopascals, from 980 to 1006. A solid curve wobbles between about 997 and 1002 on the 6th, then falls steeply on the afternoon of the 7th to a low of 985 near 18 hours, marked with a dot labelled 985 hPa, and climbs back to about 1003 by the night of the 8th. A second, smoother curve, labelled tide taken away, follows it with the daily wobble removed. Bottom: the wind in metres per second, from 0 to 26. A line labelled mean wind stays below about 5, apart from a burst to about 9 on the afternoon of the 6th and a peak of about 15 on the evening of the 7th; dots labelled gusts reach about 25 at the same time."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-yagi", "source": "figs/B1/b1-11-yagi.py", "function": "yagi", "labels": ["fig:wth-yagi"], "sha256": "d50a799a27c02dce4fc384f21b4808be51f0b49c7e28f8fe69bb876337ea72e8", "alt": "Two graphs against the day of September 2024, from the 6th to the 9th. Top: the pressure in hectopascals, from 980 to 1006. A solid curve wobbles between about 997 and 1002 on the 6th, then falls steeply on the afternoon of the 7th to a low of 985 near 18 hours, marked with a dot labelled 985 hPa, and climbs back to about 1003 by the night of the 8th. A second, smoother curve, labelled tide taken away, follows it with the daily wobble removed. Bottom: the wind in metres per second, from 0 to 26. A line labelled mean wind stays below about 5, apart from a burst to about 9 on the afternoon of the 6th and a peak of about 15 on the evening of the 7th; dots labelled gusts reach about 25 at the same time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -375,18 +375,18 @@
 <use xlink:href="#glyph-2-6" x="249.353" y="130.413"/>
 <use xlink:href="#glyph-2-18" x="252.181" y="130.413"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 146.44 157.48 L 104.71 157.48 C 104.16 157.48 103.71 157.92 103.71 158.47 L 103.71 165.83 C 103.71 166.38 104.16 166.82 104.71 166.82 L 146.44 166.82 C 146.99 166.82 147.44 166.38 147.44 165.83 L 147.44 158.47 C 147.44 157.92 146.99 157.48 146.44 157.48 Z M 146.44 157.48 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 65.8 147.15 L 24.06 147.15 C 23.52 147.15 23.07 147.59 23.07 148.14 L 23.07 155.5 C 23.07 156.05 23.52 156.5 24.06 156.5 L 65.8 156.5 C 66.35 156.5 66.79 156.05 66.79 155.5 L 66.79 148.14 C 66.79 147.59 66.35 147.15 65.8 147.15 Z M 65.8 147.15 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-20" x="105.203" y="165.214"/>
-<use xlink:href="#glyph-2-9" x="112.273" y="165.214"/>
-<use xlink:href="#glyph-2-2" x="116.274" y="165.214"/>
-<use xlink:href="#glyph-2-11" x="120.364" y="165.214"/>
+<use xlink:href="#glyph-2-20" x="24.56" y="154.887"/>
+<use xlink:href="#glyph-2-9" x="31.631" y="154.887"/>
+<use xlink:href="#glyph-2-2" x="35.632" y="154.887"/>
+<use xlink:href="#glyph-2-11" x="39.722" y="154.887"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="127.453" y="165.214"/>
-<use xlink:href="#glyph-2-7" x="134.138" y="165.214"/>
-<use xlink:href="#glyph-2-11" x="136.564" y="165.214"/>
-<use xlink:href="#glyph-2-8" x="141.415" y="165.214"/>
+<use xlink:href="#glyph-2-12" x="46.81" y="154.887"/>
+<use xlink:href="#glyph-2-7" x="53.496" y="154.887"/>
+<use xlink:href="#glyph-2-11" x="55.922" y="154.887"/>
+<use xlink:href="#glyph-2-8" x="60.773" y="154.887"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-14" x="119.546" y="207.365"/>

@@ -667,6 +667,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the inner radius of a pipe or a neck
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the radius of a drop
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the inner resistance of the cell'
@@ -2912,6 +2915,15 @@ symbols:
   - latex: 'v_\mathrm{max}'
     macro: 'v_\mathrm{max}'
     meaning: the fastest walk of the pendulum model
+    volume: B1
+  # B1 chapter 11, Weather at home
+  - latex: '\rho_\mathrm{w}'
+    macro: '\rho_\mathrm{w}'
+    meaning: the density of liquid water
+    volume: B1
+  - latex: '\overline{T}'
+    macro: '\overline{T}'
+    meaning: the mean temperature of a column of air
     volume: B1
   - latex: 'P_\mathrm{conv}'
     macro: 'P_\mathrm{conv}'
@@ -7466,6 +7478,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the depth of a layer of air
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the length of the magnet'
@@ -8606,6 +8621,10 @@ symbols:
     macro: '\Delta T'
     meaning: 'the temperature of a body above the air'
     volume: F1
+    local:
+      # B1 chapter 11, Weather at home
+      - scope: B1/11-weather-at-home
+        meaning: the difference in temperature between two air masses
   - latex: 't_\text{cool}'
     macro: 't_\text{cool}'
     meaning: 'the time to cool or to warm up'
