@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra cột mốc
 source: content/A1-astronomy/99-back/05-a1-milestone-check.md
-source_hash: "628a840d"
+source_hash: "dee204cd"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -14,14 +14,14 @@ Các số của các bài thực hành ở nhà là số đọc mô phỏng, kh�
 
 *Góc.* Ở Hà Nội ngày 15 tháng 10 năm 2027, bóng ngắn nhất của một cây que cao $\qty{1.000}{m}$ dài $\qty{0.5647}{m}$. Vậy lúc giữa trưa Mặt Trời cách thiên đỉnh $z = \qty{29.455}{°} \pm \qty{0.057}{°}$ (@lab:ems-shadows).
 
-*Chu vi.* Ngày hôm đó Mặt Trời đứng ngay trên đỉnh đầu ở vĩ tuyến $\qty{8.421}{°}$ N, cách vĩ tuyến của Hà Nội $\qty{3257}{km}$. Góc $z$ chiếm trong một vòng tròn đúng phần mà $\qty{3257}{km}$ chiếm trong chu vi, nên
+*Chu vi.* Ngày hôm đó Mặt Trời đứng ngay trên đỉnh đầu ở vĩ độ $\qty{8.421}{°}$ Nam, cách vĩ tuyến của Hà Nội $\qty{3257}{km}$. Góc $z$ chiếm trong một vòng tròn đúng phần mà $\qty{3257}{km}$ chiếm trong chu vi, nên
 $$ C = \frac{\qty{360}{°}}{\qty{29.455}{°}} \times \qty{3257}{km} = \qty{39810}{km} \pm \qty{77}{km} , \qquad R = \frac{C}{2\pi} = \qty{6336}{km} \pm \qty{12}{km} . $$
 
 *So sánh.* Chu vi đi qua hai cực là $\qty{40008}{km}$, lớn hơn 0,5 phần trăm. Phần lớn chênh lệch là do Trái Đất bị dẹt. Dù không có sai số nào, phương pháp này vẫn cho $\qty{39820}{km}$ giữa hai vĩ tuyến này (@sec:ems-size-of-earth).
 
 ## Đơn vị thiên văn
 
-*Thước đo.* Các định luật Kepler cho mọi khoảng cách trong Hệ Mặt Trời theo đơn vị thiên văn, nhưng không theo mét. Ra-đa cho một khoảng cách theo mét, $d = c\tau/2$. Ở lần giao hội dưới ngày 23 tháng 3 năm 2025, Sao Kim cách ta $\qty{0.2806}{au}$, và một tiếng vọng sẽ mất $\qty{280}{s}$ (@ex:kep-radar-echo).
+*Thước đo.* Các định luật Kepler cho mọi khoảng cách trong Hệ Mặt Trời theo đơn vị thiên văn, nhưng không theo mét. Radar cho một khoảng cách theo mét, $d = c\tau/2$. Ở lần giao hội dưới ngày 23 tháng 3 năm 2025, Sao Kim cách ta $\qty{0.2806}{au}$, và một tiếng vọng sẽ mất $\qty{280}{s}$ (@ex:kep-radar-echo).
 
 *Kết quả.* Tiếng vọng năm 1961 cho $\qty{149598845}{km}$, với sai số $\qty{250}{km}$ [@muhleman1962]. Đến năm 2009 sai số chỉ còn $\qty{3}{m}$ [@pitjeva2009]. Từ năm 2012 đơn vị thiên văn là chính xác, $\const[full]{au}$, và kích thước quỹ đạo của Trái Đất được đo theo nó (@sec:kep-au).
 
@@ -53,7 +53,7 @@ với $\chi^2 = 6.9$ cho 10 bậc tự do (@lab:hub-sdss). Các siêu tân tinh 
 
 *Thời gian.* Một $\mathrm{km\,s^{-1}\,Mpc^{-1}}$ bằng $1/(\qty{9.778e11}{yr})$, nên thời gian Hubble là
 $$ \frac{1}{H} = \frac{\qty{9.778e11}{yr}}{69.68} = \qty{1.403e10}{yr} \pm \qty{0.025e10}{yr} . $$
-Điểm không của các khoảng cách góp thêm chừng 4 phần trăm, tức $0.6$ tỉ năm. Mô hình của nhóm Planck cho $1/H_0 = 14.5$ tỉ năm và tuổi 13,79 tỉ năm [@planck2020]. Tuổi ngắn hơn $1/H_0$ vì hấp dẫn đã làm chậm sự giãn nở trong phần lớn quá khứ (@sec:bbg-age-and-fate).
+Độ bất định ở điểm không của các khoảng cách góp thêm chừng 4 phần trăm, tức $0.6$ tỉ năm. Mô hình của nhóm Planck cho $1/H_0 = 14.5$ tỉ năm và tuổi 13,79 tỉ năm [@planck2020]. Tuổi ngắn hơn $1/H_0$ vì hấp dẫn đã làm chậm sự giãn nở trong phần lớn quá khứ (@sec:bbg-age-and-fate).
 
 | Bậc | Ở đâu | Kết quả | Giá trị ngày nay |
 | --- | --- | --- | --- |

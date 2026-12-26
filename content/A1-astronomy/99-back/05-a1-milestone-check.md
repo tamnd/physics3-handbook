@@ -49,7 +49,7 @@ with $\chi^2 = 6.9$ for 10 degrees of freedom (@lab:hub-sdss). The supernovae ta
 
 *The time.* One $\mathrm{km\,s^{-1}\,Mpc^{-1}}$ is $1/(\qty{9.778e11}{yr})$, so the Hubble time is
 $$ \frac{1}{H} = \frac{\qty{9.778e11}{yr}}{69.68} = \qty{1.403e10}{yr} \pm \qty{0.025e10}{yr} . $$
-The zero point of the distances is worth about 4 percent more, or $0.6$ billion years. The model of the Planck team gives $1/H_0 = 14.5$ billion years and the age 13.79 billion years [@planck2020]. The age is shorter than $1/H_0$ because gravity slowed the expansion for most of the past (@sec:bbg-age-and-fate).
+The uncertainty of the zero point of the distances adds about 4 percent, or $0.6$ billion years. The model of the Planck team gives $1/H_0 = 14.5$ billion years and the age 13.79 billion years [@planck2020]. The age is shorter than $1/H_0$ because gravity slowed the expansion for most of the past (@sec:bbg-age-and-fate).
 
 | Rung | Where | Result | Today's value |
 | --- | --- | --- | --- |

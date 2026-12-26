@@ -15,7 +15,7 @@ Astronomy keeps a few units of its own, because a metre is too small for the sky
 | Julian year | $\mathrm{yr}$ | $\qty{31557600}{s}$ | 365.25 days of $\qty{86400}{s}$; exact |
 | arcsecond | $''$ | $\qty{4.84813681e-6}{rad}$ | $\pi/648\,000\ \mathrm{rad}$ |
 | milliarcsecond | $\mathrm{mas}$ | $\qty{4.84813681e-9}{rad}$ | $0.001''$ |
-| electronvolt | $\mathrm{eV}$ | $\qty{1.602e-19}{J}$ | the charge $e$ times one volt; exact |
+| electronvolt | $\mathrm{eV}$ | $\qty{1.602176634e-19}{J}$ | the charge $e$ times one volt; exact |
 | solar mass | $M_\odot$ | $\qty{1.98841(4)e30}{kg}$ | $(GM)_\odot/G$ |
 | solar radius | $R_\odot$ | $\const[full]{R_sun}$ | nominal, IAU 2015 Resolution B3 [@prsa2016] |
 | solar luminosity | $L_\odot$ | $\qty{3.828e26}{W}$ | nominal, IAU 2015 Resolution B3 [@prsa2016] |

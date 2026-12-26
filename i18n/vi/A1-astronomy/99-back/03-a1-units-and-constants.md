@@ -1,7 +1,7 @@
 ---
 title: Đơn vị và hằng số
 source: content/A1-astronomy/99-back/03-a1-units-and-constants.md
-source_hash: "6c082842"
+source_hash: "508519cd"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Thiên văn học giữ vài đơn vị riêng, vì mét quá nhỏ cho bầu tr
 | năm Julius | $\mathrm{yr}$ | $\qty{31557600}{s}$ | 365,25 ngày, mỗi ngày $\qty{86400}{s}$; chính xác |
 | giây cung | $''$ | $\qty{4.84813681e-6}{rad}$ | $\pi/648\,000\ \mathrm{rad}$ |
 | miligiây cung | $\mathrm{mas}$ | $\qty{4.84813681e-9}{rad}$ | $0.001''$ |
-| electronvolt | $\mathrm{eV}$ | $\qty{1.602e-19}{J}$ | điện tích $e$ nhân với một vôn; chính xác |
+| electronvolt | $\mathrm{eV}$ | $\qty{1.602176634e-19}{J}$ | điện tích $e$ nhân với một vôn; chính xác |
 | khối lượng Mặt Trời | $M_\odot$ | $\qty{1.98841(4)e30}{kg}$ | $(GM)_\odot/G$ |
 | bán kính Mặt Trời | $R_\odot$ | $\const[full]{R_sun}$ | danh định, Nghị quyết B3 IAU 2015 [@prsa2016] |
 | độ trưng Mặt Trời | $L_\odot$ | $\qty{3.828e26}{W}$ | danh định, Nghị quyết B3 IAU 2015 [@prsa2016] |

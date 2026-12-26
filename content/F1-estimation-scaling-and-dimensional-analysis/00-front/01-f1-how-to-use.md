@@ -60,7 +60,7 @@ Each chapter has the same parts.
 9. Problems on a ladder of three steps. One star (★) is a direct use of one section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and most of them have a hint. The problems are of five kinds: estimates, derivations, computations, data problems and problems from daily life and technology. Solutions to the one-star and two-star problems and hints for the three-star problems are at the end of the chapter.
 10. Notes: the history of the methods with the original papers, the uses today, other books, and questions to talk about with a friend or a class.
 
-Some figures have a moving form on the website of the book. There you can set the bounds of the factors of an estimate and see its factor of uncertainty change. You can zoom through the powers of ten from the Planck length to the observable universe. You can change the scale of a model ship and see its speed and its power follow, and run the time of a blast and see its front grow. The printed book shows one state of each moving figure.
+Some figures have a moving form on the website of the book. There you can set the bounds of the factors of an estimate and see its factor of uncertainty change. You can zoom through the powers of ten from a proton to the observable universe. You can change the scale of a model ship and see its speed and its power follow, and run the time of a blast and see its front grow. The printed book shows one state of each moving figure.
 
 ## The labs and the kit
 
@@ -70,10 +70,10 @@ You do most labs at home, with a phone, a ruler and things from the kitchen. @fi
 The kit of the book and the chapters that use each item. The phone, the ruler and the calculator are the main instruments; the other items cost a few dollars or less.
 :::
 
-The labs of this book use no mains electricity, no heat and no sharp tools other than scissors and a pin. These rules hold in every lab:
+The labs of this book use no mains electricity, no heat and no sharp tools other than scissors, a pin and the hand drill of Chapter 5, which an adult uses. These rules hold in every lab:
 
 - Never look at the Sun, not with your eyes, and not through a pinhole, a lens, binoculars or a phone camera. In the pinhole lab of Chapter 2, stand with your back to the Sun and look only at the image on a card.
-- Make the holes in the bottle caps of Chapter 5 with a pin, with the cap on a board. Then make them larger with a pencil or a drill bit that you turn by hand. Do not use a hot nail. A child does this with an adult. Wipe water off the floor at once, so that nobody slips.
+- In Chapter 5 an adult drills the holes in the bottle caps, with the cap in a clamp or on a block of wood and never in the hand, and cuts the bottom off the bottle. Do not use a hot nail. Cover the cut edge with tape, and wipe water off the floor at once, so that nobody slips.
 - A swinging nut (Chapter 4) swings in a clear space, away from faces and glass.
 - A ruler that vibrates over the edge of a table (Chapter 7) is held down by a heavy book. Keep your face out of the path of its free end.
 - Food colouring (Chapter 10) stains cloth and wood. Use an old plate.
@@ -93,7 +93,7 @@ The book uses these conventions from Chapter 1 to the end.
 - The dimension of a quantity $x$ is written $\dim x$, with the dimensions of the base quantities as sans-serif capitals: $\dim v = \mathsf{L}\,\mathsf{T}^{-1}$. A unit is upright, as $\unit{m/s}$. The square bracket $[x]$ means the unit of $x$, never its dimension, as in the international standard ISO 80000-1.
 - A power law is written $y = C x^\alpha$, with the range of $x$ in which it holds. A fitted exponent comes with its uncertainty and the method of the fit.
 
-The table of symbols at the end of each chapter lists the symbols that the chapter brings in, and the notation table at the back lists them all.
+The table of symbols at the end of each chapter lists the symbols that the chapter brings in, and the notation table at the back lists them all. The back of the book also has the dimensions of common quantities, the dimensionless numbers of the book, the ladder of nature in one table and the milestone check.
 
 ## The four parts
 

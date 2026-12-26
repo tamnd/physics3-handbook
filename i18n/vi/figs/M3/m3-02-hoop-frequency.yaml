@@ -1,0 +1,4 @@
+# The labels of figs/M3/m3-02-hoop-frequency.py in Vietnamese.
+'bottom': 'đáy'
+'tilted place': 'chỗ lệch'
+'A graph of omega over omega c, from 0 to 3, against capital omega over omega c, from 0 to 3. The curve starts at 1 and falls as a quarter circle to 0 at 1, marked bottom. From there it rises steeply and then bends toward a dashed line omega equals capital omega, marked tilted place. A dot sits on the curve at 2, at 1.94.': 'Đồ thị omega chia omega c, từ 0 đến 3, theo omega hoa chia omega c, từ 0 đến 3. Đường cong bắt đầu ở 1 và giảm theo một phần tư đường tròn về 0 tại 1, ghi là đáy. Từ đó nó tăng dốc rồi uốn dần về phía một đường nét đứt omega bằng omega hoa, ghi là chỗ lệch. Một chấm nằm trên đường cong tại 2, ở độ cao 1,94.'

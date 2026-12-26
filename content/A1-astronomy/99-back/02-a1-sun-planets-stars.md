@@ -35,11 +35,11 @@ The masses, the radii and the densities come from the planetary fact sheet of NA
 | Uranus | 14.5 | 25 559 | 1270 | 19.19 | 0.047 | 84.02 |
 | Neptune | 17.1 | 24 764 | 1638 | 30.07 | 0.009 | 164.8 |
 
-The mass of the Earth is $M_\oplus = (GM)_\oplus/G = \qty{5.9722e24}{kg}$. The inner four planets have densities of 4000 to 5500 kilograms per cubic metre, the densities of rock and iron. The giants are less dense than rock, and Saturn is less dense than water.
+The mass of the Earth is $M_\oplus = (GM)_\oplus/G = \qty{5.9722e24}{kg}$. The inner four planets have densities of 3900 to 5500 kilograms per cubic metre, the densities of rock and iron. The giants are less dense than rock, and Saturn is less dense than water.
 
 ## The nearest stars
 
-The table lists the stars within $\qty{3.3}{pc}$ of the Sun. They come from the 10 parsec sample of Reylé and her colleagues [@reyle2021], in the data set `nearby-stars`. Most of the parallaxes come from Gaia. Stars of one system share a number. A blank $V$ means that the catalogue gives no visual magnitude. In the last column, M is a red dwarf, and DA a white dwarf. L, T and Y are brown dwarfs, too light to burn hydrogen.
+The table lists the stars within $\qty{3.3}{pc}$ of the Sun. They come from the 10 parsec sample of Reylé and her colleagues [@reyle2021], in the data set `nearby-stars`. Most of the parallaxes come from Gaia. Stars of one system share a number. The two distances of Sirius come from two satellites, Hipparcos for A and Gaia for B, and they differ by 1 percent, although the stars are close together. A blank $V$ means that the catalogue gives no visual magnitude. In the last column, M is a red dwarf, and DA a white dwarf. L, T and Y are brown dwarfs, too light to burn hydrogen.
 
 | No. | Star | Distance (pc) | Distance (ly) | $V$ | Type |
 | --- | --- | --- | --- | --- | --- |
@@ -83,4 +83,4 @@ The table lists the 15 brightest stars of the night sky, from the Bright Star Ca
 | Aldebaran | 0.85 | 20.4 | 66.6 | 1.6 % |
 | Antares | 0.96 | 170 | 550 | 17 % |
 
-Betelgeuse and Antares are red supergiants whose brightness changes, and their large disks make their parallaxes hard to measure. Of the 15 stars, 7 lie within $\qty{15}{pc}$. The others are giants and supergiants up to hundreds of parsecs away. We see them because they are hundreds or thousands of times more luminous than the Sun (Chapter 8).
+Betelgeuse and Antares are red supergiants whose brightness changes, and their large disks make their parallaxes hard to measure. Of the 15 stars, 7 lie within $\qty{15}{pc}$. Most of the others are giants and supergiants, up to hundreds of parsecs away. We see them because they are hundreds or thousands of times more luminous than the Sun (Chapter 8).

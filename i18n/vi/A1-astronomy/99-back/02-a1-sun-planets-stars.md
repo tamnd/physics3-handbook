@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời, các hành tinh và các ngôi sao
 source: content/A1-astronomy/99-back/02-a1-sun-planets-stars.md
-source_hash: "028efffa"
+source_hash: "385f31f2"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -39,11 +39,11 @@ Khối lượng, bán kính và khối lượng riêng lấy từ bảng số li
 | Sao Thiên Vương | 14,5 | 25 559 | 1270 | 19,19 | 0,047 | 84,02 |
 | Sao Hải Vương | 17,1 | 24 764 | 1638 | 30,07 | 0,009 | 164,8 |
 
-Khối lượng của Trái Đất là $M_\oplus = (GM)_\oplus/G = \qty{5.9722e24}{kg}$. Bốn hành tinh trong có khối lượng riêng từ 4000 đến 5500 kilôgam trên mét khối, khối lượng riêng của đá và sắt. Các hành tinh khổng lồ đặc kém hơn đá, và Sao Thổ còn đặc kém hơn nước.
+Khối lượng của Trái Đất là $M_\oplus = (GM)_\oplus/G = \qty{5.9722e24}{kg}$. Bốn hành tinh trong có khối lượng riêng từ 3900 đến 5500 kilôgam trên mét khối, khối lượng riêng của đá và sắt. Các hành tinh khổng lồ đặc kém hơn đá, và Sao Thổ còn đặc kém hơn nước.
 
 ## Các ngôi sao gần nhất
 
-Bảng liệt kê các ngôi sao trong phạm vi $\qty{3.3}{pc}$ quanh Mặt Trời. Chúng lấy từ mẫu 10 parsec của Reylé và các cộng sự [@reyle2021], trong bộ dữ liệu `nearby-stars`. Phần lớn các thị sai đến từ Gaia. Các ngôi sao cùng một hệ có chung một số thứ tự. Ô $V$ để trống nghĩa là danh mục không cho cấp sao nhìn thấy. Ở cột cuối, M là một sao lùn đỏ, và DA là một sao lùn trắng. L, T và Y là các sao lùn nâu, quá nhẹ để đốt hiđrô.
+Bảng liệt kê các ngôi sao trong phạm vi $\qty{3.3}{pc}$ quanh Mặt Trời. Chúng lấy từ mẫu 10 parsec của Reylé và các cộng sự [@reyle2021], trong bộ dữ liệu `nearby-stars`. Phần lớn các thị sai đến từ Gaia. Các ngôi sao cùng một hệ có chung một số thứ tự. Hai khoảng cách của Sirius đến từ hai vệ tinh, Hipparcos cho A và Gaia cho B. Chúng chênh nhau 1 phần trăm, dù hai ngôi sao ở sát nhau. Ô $V$ để trống nghĩa là danh mục không cho cấp sao nhìn thấy. Ở cột cuối, M là một sao lùn đỏ, và DA là một sao lùn trắng. L, T và Y là các sao lùn nâu, quá nhẹ để đốt hiđrô.
 
 | STT | Ngôi sao | Khoảng cách (pc) | Khoảng cách (năm ánh sáng) | $V$ | Loại |
 | --- | --- | --- | --- | --- | --- |
@@ -87,4 +87,4 @@ Bảng liệt kê 15 ngôi sao sáng nhất của bầu trời đêm, lấy từ
 | Aldebaran | 0,85 | 20,4 | 66,6 | 1,6 % |
 | Antares | 0,96 | 170 | 550 | 17 % |
 
-Betelgeuse và Antares là những sao siêu khổng lồ đỏ có độ sáng thay đổi, và đĩa lớn của chúng làm thị sai khó đo. Trong 15 ngôi sao, 7 ngôi nằm trong phạm vi $\qty{15}{pc}$. Các ngôi còn lại là sao khổng lồ và sao siêu khổng lồ, xa đến hàng trăm parsec. Ta thấy được chúng vì chúng sáng hơn Mặt Trời hàng trăm hay hàng nghìn lần (Chương 8).
+Betelgeuse và Antares là những sao siêu khổng lồ đỏ có độ sáng thay đổi, và đĩa lớn của chúng làm thị sai khó đo. Trong 15 ngôi sao, 7 ngôi nằm trong phạm vi $\qty{15}{pc}$. Phần lớn các ngôi còn lại là sao khổng lồ và sao siêu khổng lồ, xa đến hàng trăm parsec. Ta thấy được chúng vì chúng sáng hơn Mặt Trời hàng trăm hay hàng nghìn lần (Chương 8).
