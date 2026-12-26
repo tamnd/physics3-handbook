@@ -23,7 +23,7 @@ After the measurement the electron has the energy that was found. Its wave funct
 
 ## Two clocks and one swing
 
-Now leave the electron alone, and watch the density. Take the two lowest states with equal parts, $c_1 = c_2 = 1/\sqrt{2}$.
+Now let time run, and watch the density. Take the two lowest states with equal parts, $c_1 = c_2 = 1/\sqrt{2}$.
 
 ::: derivation der:sst-beat (The density of two states)
 The two clocks turn at different rates. Take the square of the absolute value of the sum, as for two slits in @eq:wfn-cross-term:
@@ -44,7 +44,7 @@ What does the swing look like? The product $\psi_1\psi_2$ is positive in the lef
 The density of an equal sum of the two lowest box states over half a period. It moves from the left side of the box to the right side. In the second half of the period it goes back the same way.
 :::
 
-This answers the question of the chapter. Each state alone has a clock, and nobody can see it turn. Two states together have a difference between two clocks, and this difference can be seen. When the clocks agree, the two waves add on the left and cancel on the right. When they point in opposite directions, it is the other way round. The motion is interference, now between two energies instead of two slits.
+This answers the question of the chapter. Each single state has a clock, and nobody can see it turn. Two states together have a difference between two clocks, and this difference can be seen. When the clocks agree, the two waves add on the left and cancel on the right. When they point in opposite directions, it is the other way round. The motion is interference, now between two energies instead of two slits.
 
 You know the effect from sound. Two strings that are nearly in tune give beats, and the rate of the beats is the difference of the two frequencies (@sec:cpl-beats).
 
@@ -76,7 +76,7 @@ By this argument a higher state should last for ever too, as long as it is one s
 
 People often say that an electron in this superposition is "either in state 1 or in state 2, and we do not know which". The swing shows that this is wrong.
 
-Prepare a thousand electrons in $\psi_1$ and a thousand in $\psi_2$, and mix them. A measurement of the energy gives half and half, exactly as for the superposition. But the density of the mixture is $\tfrac12\psi_1^2 + \tfrac12\psi_2^2$. It has no third term, and it stands still. The superposition moves, the mixture does not. The energies alone cannot tell the two apart, but the place of the electron at different times can.
+Prepare a thousand electrons in $\psi_1$ and a thousand in $\psi_2$, and mix them. A measurement of the energy gives half and half, exactly as for the superposition. But the density of the mixture is $\tfrac12\psi_1^2 + \tfrac12\psi_2^2$. It has no third term, and it stands still. The superposition moves, the mixture does not. The energies by themselves cannot tell the two apart, but the place of the electron at different times can.
 
 ## Many states, and a return
 

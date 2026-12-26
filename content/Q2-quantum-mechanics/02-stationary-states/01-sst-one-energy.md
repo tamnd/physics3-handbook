@@ -25,7 +25,7 @@ We write $\Psi$ for the full wave function and $\psi$ for its part that depends 
 
 ## One clock for all places
 
-What does the factor $e^{-iEt/\hbar}$ do? Think of an arrow at each place $x$, as in @sec:wfn-two-slits. The factor turns the arrow by the angle $-Et/\hbar$ and leaves its length alone. All the arrows turn together, at the same rate, like the hands of many clocks driven by one wheel. @fig:sst-clock shows them.
+What does the factor $e^{-iEt/\hbar}$ do? Think of an arrow at each place $x$, as in @sec:wfn-two-slits. The factor turns the arrow by the angle $-Et/\hbar$ and leaves its length unchanged. All the arrows turn together, at the same rate, like the hands of many clocks driven by one wheel. @fig:sst-clock shows them.
 
 ::: figure fig:sst-clock {fig=q2-02-clock width=1}
 The lowest state of a box at three times. The arrows are the values of $\Psi$ at nine places, drawn in the complex plane with the real axis pointing up. In one period $h/E$ each arrow turns once, clockwise. Its length never changes. The dashed curve shows the lengths of the arrows. It is the same in the three panels.

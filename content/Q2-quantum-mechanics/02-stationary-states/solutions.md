@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: solution exr:sst-scale
-In (c) you can put numbers to the last sentence. In a box of $\qty{0.25}{nm}$ an electron has $E_1 = 0.376/0.25^2 = \qty{6.0}{eV}$, and a proton has $6.0/1836 = \qty{3.3}{meV}$. The heat motion at room temperature has an energy of about $\qty{25}{meV}$. It can lift the proton over several levels, but it cannot lift the electron.
+In (c) you can put numbers to the last sentence. In a box of $\qty{0.25}{nm}$ an electron has $E_1 = 0.376/0.25^2 = \qty{6.0}{eV}$, and a proton has $6.0/1836 = \qty{3.3}{meV}$. The heat motion at room temperature has an energy of about $\qty{25}{meV}$. It can lift the proton to the next levels, at 13 and $\qty{30}{meV}$, but it cannot lift the electron.
 :::
 
 ::: answer exr:sst-floor
@@ -67,7 +67,7 @@ Check (c) with the force: $\int_a^{2a} (2E_1a^2/a'^3)\,\mathrm{d}a' = E_1a^2\lef
 :::
 
 ::: solution exr:sst-mix
-The mean energy of (c) is not a possible result. If you measure 1000 electrons, about 360 give $\qty{0.376}{eV}$ and about 640 give $\qty{1.504}{eV}$. The factor $i$ in front of $\psi_2$ alone is another matter. It is a relative phase, and it decides where the electron is at $t = 0$, as @exr:sst-phase-start shows.
+The mean energy of (c) is not a possible result. If you measure 1000 electrons, about 360 give $\qty{0.376}{eV}$ and about 640 give $\qty{1.504}{eV}$. A factor $i$ in front of one term only, as in $0.8i\,\psi_2$, is another matter. It is a relative phase, and it decides where the electron is at $t = 0$, as @exr:sst-phase-start shows.
 :::
 
 ::: answer exr:sst-half-box
@@ -117,7 +117,7 @@ Find the factor $e^{-iE_nt/\hbar}$ at the two times, for even and for odd $n$. T
 :::
 
 ::: answer exr:sst-mirror
-(a) At half the time the factor is $e^{-i\pi n^2} = (-1)^n$, and $\psi_n(a - x) = (-1)^{n+1}\psi_n(x)$. So each term is $-c_n\psi_n(a - x)$. (b) At a quarter of the time the factor is 1 for even $n$ and $-i$ for odd $n$. The part with odd $n$ is $\tfrac12[\Psi(x,0) + \Psi(a - x,0)]$, the part with even $n$ is $\tfrac12[\Psi(x,0) - \Psi(a - x,0)]$. Add them with their factors. (c) At its first place and at the mirror image of it, each with the probability $1/2$. (d) One. Every measurement finds one electron, in one of the two places.
+(a) At half the time the factor is $e^{-i\pi n^2} = (-1)^n$, and $\psi_n(a - x) = (-1)^{n+1}\psi_n(x)$. So each term is $-c_n\psi_n(a - x)$. (b) At a quarter of the time the factor is 1 for even $n$ and $-i$ for odd $n$. The part with odd $n$ is $\tfrac12[\Psi(x,0) + \Psi(a - x,0)]$, the part with even $n$ is $\tfrac12[\Psi(x,0) - \Psi(a - x,0)]$. Add them with their factors. (c) At its first place and at the mirror image of it, each with the probability $1/2$. The two parts add no third term to the density, because they do not overlap. (d) One. Every measurement finds one electron, in one of the two places.
 :::
 
 ::: answer exr:sst-read-circle

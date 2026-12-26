@@ -11,7 +11,7 @@ Level 1 exercises use one idea of a section, and level 2 exercises join two or t
 :::
 
 ::: exercise exr:sst-floor (Raise the floor) {level=2 kind=derivation}
-Somebody adds the same constant $W$ to the potential energy everywhere. (a) Show that each $\psi_n$ is still a solution of @eq:sst-tise, and find its new energy. (b) What happens to the period of each clock? (c) An electron is in a superposition of two states. Show that its density at every time is the same as before. (d) A friend wants to measure the rate of the clock of one stationary state. What do you tell him?
+Somebody adds the same constant $W$ to the potential energy everywhere. (a) Show that each $\psi_n$ is still a solution of @eq:sst-tise, and find its new energy. (b) What happens to the period of each clock? (c) An electron is in a superposition of two states. Show that its density at every time is the same as before. (d) A friend wants to measure the rate of the clock of one stationary state. What do you answer?
 :::
 
 ::: exercise exr:sst-push (The push on a wall) {level=2 kind=computation}
