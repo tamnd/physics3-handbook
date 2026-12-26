@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-07-k-lost.py in Vietnamese.
+'$m_2/m_1$': '$m_2/m_1$'
+'$K''/K$': '$K''/K$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$0.5$': '$0{,}5$'
+'the carts': 'hai xe lăn'
+'equal masses': 'khối lượng bằng nhau'
+'A graph of K prime over K, from 0 to 1, against m 2 over m 1, from 0 to 3. A curve starts at 1 on the left and falls more and more slowly, to 0.25 at the right end. A dot on the curve at m 2 over m 1 = 0.5 is marked the carts, and a dot at 1 is marked equal masses.': 'Đồ thị của K phẩy chia K, từ 0 đến 1, theo m 2 chia m 1, từ 0 đến 3. Một đường cong bắt đầu tại 1 ở bên trái và giảm ngày càng chậm, đến 0,25 ở đầu bên phải. Một chấm trên đường cong tại m 2 chia m 1 = 0,5 ghi hai xe lăn, và một chấm tại 1 ghi khối lượng bằng nhau.'
