@@ -168,6 +168,21 @@ entries:
     home: S15
     source: GDPT 2018
     note: the area under it is the impulse
+  - en: closed system
+    vi: hệ kín
+    home: S15
+    source: GDPT 2018
+    note: a system with no net outside force on it, so its total momentum stays the same; M1 says isolated system, hệ cô lập
+  - en: speed of approach
+    vi: tốc độ lại gần
+    home: S15
+    source: university textbooks
+    note: how fast two bodies close the gap before a collision
+  - en: speed of separation
+    vi: tốc độ tách ra
+    home: S15
+    source: university textbooks
+    note: how fast two bodies open the gap after a collision; e is its ratio to the speed of approach
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
