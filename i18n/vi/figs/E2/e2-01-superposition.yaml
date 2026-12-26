@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-superposition.py in Vietnamese.
+'Two circuits, each the network of the node figure with one source left. In the first, the 12 volt source stays on the left and the 6.0 volt source on the right is replaced by a wire; node a is at 6.0 volts. In the second, the 6.0 volt source stays on the right and the 12 volt source is replaced by a wire; node a is at 2.0 volts. The sum is 8.0 volts.': 'Hai mạch điện, mỗi mạch là mạng điện của hình về điện thế nút nhưng chỉ còn một nguồn. Ở mạch thứ nhất, nguồn 12 vôn vẫn ở bên trái, còn nguồn 6,0 vôn bên phải được thay bằng một dây dẫn; nút a ở 6,0 vôn. Ở mạch thứ hai, nguồn 6,0 vôn vẫn ở bên phải, còn nguồn 12 vôn được thay bằng một dây dẫn; nút a ở 2,0 vôn. Tổng là 8,0 vôn.'
+'(a)~$12\ \mathrm{V}$ alone': '(a)~chỉ có nguồn $12\ \mathrm{V}$'
+'(b)~$6.0\ \mathrm{V}$ alone': '(b)~chỉ có nguồn $6{,}0\ \mathrm{V}$'
