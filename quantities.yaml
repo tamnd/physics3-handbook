@@ -3898,6 +3898,31 @@
   dim: 1
   unit: rad
   home: E3/08-coherence
+- symbol: '\theta_\mathrm{s}'
+  name: angle that a source fills
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+- symbol: 'd_\mathrm{c}'
+  name: coherence width
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'w'
+  name: size of a speckle grain
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\bar I'
+  name: mean irradiance of a speckle pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/08-coherence
+- symbol: 'x_{1/2}'
+  name: path difference at half the peak visibility
+  dim: L
+  unit: m
+  home: E3/08-coherence
 
 # A1 Astronomy
 
@@ -6949,6 +6974,18 @@
   unit: J
   home: M3
 
+- symbol: '\mathcal{F}'
+  name: dissipation function of a system
+  dim: M L^2 T^-3
+  unit: W
+  home: M3
+
+- symbol: '\Gamma'
+  name: rate of loss of energy of a mode
+  dim: T^-1
+  unit: 1/s
+  home: M3/02-the-lagrangian
+
 # F5 Computational Physics, chapter 1
 
 - symbol: e
@@ -7338,3 +7375,41 @@
   dim: T
   unit: s
   home: Q2/01-the-wave-function
+
+# R1 chapter 3, Time dilation and length contraction
+
+- symbol: '\Delta t_0'
+  name: time between two events on the one clock that is present at both
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\Delta t'
+  name: time between the same two events by the clocks of a frame in which that clock moves
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau'
+  name: mean life of an unstable particle at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau_\mu'
+  name: mean life of the muon at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_0'
+  name: number of particles at the start
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N'
+  name: number of particles left at the time t
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'L_0'
+  name: length of a rod in its own frame
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction

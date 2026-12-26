@@ -1,5 +1,5 @@
 """A1, Chapter 13, fig:exo-exr-saturn (exr:exo-saturn). The radial velocity of the Sun seen edge on over 60 years,
-from Jupiter and Saturn together (thick), and from Jupiter alone (thin).
+from Jupiter and Saturn together (thick), and from Jupiter only (thin).
 
 K by eq:exo-k (semi_amplitude of _a1_13.py): Jupiter 1.898e27 kg and 11.86 years, Saturn 5.683e26 kg and 29.46
 years (the exercise). Both swings start at 0 on the way out at t = 0, when the two planets line up; the sum is
@@ -28,7 +28,7 @@ assert abs(1 / (1 / PJ - 1 / PS) - 19.85) < 0.01
 
 ALT = ("A graph of the radial velocity of the Sun, from minus 16 to 16 metres per second, against time, from 0 to "
        "60 years. A thin sine with a period of 11.9 years swings between plus and minus 12.5 metres per second: "
-       "Jupiter alone. A thick curve, Jupiter and Saturn together, follows it but its peaks rise and fall slowly, "
+       "the swing from Jupiter only. A thick curve, Jupiter and Saturn together, follows it but its peaks rise and fall slowly, "
        "reaching up to about 15 metres per second, in a pattern that comes back every 20 years.")
 
 

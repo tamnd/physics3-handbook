@@ -3308,7 +3308,7 @@ entries:
     home: A1
     source: university textbooks
   - en: speckle
-    vi: đốm sáng
+    vi: đốm sáng lấm tấm
     home: A1
     source: university textbooks
   - en: adaptive optics
@@ -3626,6 +3626,10 @@ entries:
     source: university textbooks
   - en: length contraction
     vi: sự co độ dài
+    home: R1
+    source: university textbooks
+  - en: mean life of a moving particle
+    vi: thời gian sống trung bình của hạt chuyển động
     home: R1
     source: university textbooks
   - en: postulates of special relativity
@@ -5983,6 +5987,16 @@ entries:
     vi: phương trình Lagrange
     home: M3
     source: university textbooks
+  - en: Lagrange multiplier
+    vi: nhân tử Lagrange
+    home: M3
+    source: university textbooks
+    note: the factor of the gradient of a constraint that gives the force of constraint
+  - en: dissipation function
+    vi: hàm tiêu tán
+    home: M3
+    source: university textbooks
+    note: Rayleigh's function of the velocities whose derivatives give the drag forces
   - en: virtual work
     vi: công ảo
     home: M3

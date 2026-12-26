@@ -10,14 +10,18 @@ For most of history, nobody knew whether the Sun was the only star with planets.
 
 Now more than 6000 are known. Almost none of them has been seen as a point of light. They were found by what they do to their star. A planet pulls its star in a small circle, and the star's spectral lines swing back and forth. A planet that crosses the face of its star blocks a little of its light, as in @fig:exo-opening. The question of this chapter is: how do you find a planet you cannot see?
 
-@sec:exo-wobble weighs a planet from the wobble of its star. @sec:exo-transits measures its size from the dip in the light. The later sections add the other methods, the census of known planets and the planets that could hold liquid water.
+@sec:exo-wobble weighs a planet from the wobble of its star. @sec:exo-transits measures its size from the dip in the light. @sec:exo-other-methods adds the other ways: the timing of a pulsar, direct pictures and the bending of light by gravity. @sec:exo-census reads the census of all known planets, with the biases of each method. @sec:exo-habitable asks which planets could hold liquid water, and what a sign of life would look like. The lab makes a transit on a desk, and then finds the size of HD 209458 b from the data of TESS.
 
 ## Goals
 
 After this chapter you can:
 
 - explain the wobble of a star around the centre of mass with its planet, and get the minimum mass of the planet from the velocity curve;
-- explain a transit, and get the radius of the planet from the depth and the size of the orbit from the period.
+- explain a transit, and get the radius of the planet from the depth and the size of the orbit from the period;
+- name the other methods (timing, imaging, microlensing, astrometry) and say what each finds best;
+- read the census of the NASA Exoplanet Archive with its biases, and say why hot Jupiters were found first;
+- compute the equilibrium temperature of a planet, and the edges of the habitable zone of a star;
+- make a transit on a desk with a lamp and a ball, and find the radius of a planet from a TESS light curve.
 
 ## Are you ready?
 

@@ -57,13 +57,19 @@
   term:
     en: time dilation
     vi: sự giãn thời gian
-  home: R1/03-time-dilation-and-length-contraction
-  prerequisites: []
+  home: R1/03-time-dilation-and-length-contraction/01-tdl-time-dilation
+  prerequisites: [lorentz-factor, relativity-of-simultaneity]
+- id: mean-life-of-a-moving-particle
+  term:
+    en: mean life of a moving particle
+    vi: thời gian sống trung bình của hạt chuyển động
+  home: R1/03-time-dilation-and-length-contraction/02-tdl-muons-cosmic
+  prerequisites: [mean-life, time-dilation]
 - id: length-contraction
   term:
     en: length contraction
     vi: sự co độ dài
-  home: R1/03-time-dilation-and-length-contraction
+  home: R1/03-time-dilation-and-length-contraction/04-tdl-length-contraction
   prerequisites: [time-dilation]
 - id: lorentz-transformation
   term:
