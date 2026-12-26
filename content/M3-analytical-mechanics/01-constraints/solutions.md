@@ -40,6 +40,19 @@ title: Solutions
 4. The constraint $a\,\dot x + b\,\dot y = 0$ is the differential equation $\mathrm{d}y/\mathrm{d}x = -a/b$. Through each point passes one solution curve, and the curves are the level lines of some function $g(x, y)$ (math3:N4). So the constraint is $g(x, y) = \text{const}$, which is holonomic.
 :::
 
+::: answer chk:cns-virtual
+1. The bead can move a small distance either way along the wire, $\delta\mathbf{r} = \delta s\,(\cos 30^\circ, \sin 30^\circ)$. The wire is fixed, so the real displacement lies along it and is one of the virtual ones.
+2. No. The lift adds an upward part to the real displacement, so it leaves the wire as it stood at that instant. A virtual displacement stays on the wire.
+3. The normal force and the friction act at the point of contact, which is at rest for an instant, so they do no virtual work. The weight does.
+4. No. The sliding friction points against every virtual displacement down the slope, so its virtual work is negative. The methods of this chapter count it as an applied force of size $\mu_\mathrm{k}F_\mathrm{N}$, with $F_\mathrm{N}$ from the motion across the slope.
+:::
+
+::: answer chk:cns-lab
+1. Friction raises the pull going up and lowers it going down by nearly the same amount. In the mean the two changes cancel, to first order in the friction.
+2. $\eta + \eta^2 = 1.55/0.84 = 1.845$, so $\eta = 0.947$, close to 0.95.
+3. The bottle sped up on the way down. Part of its weight then went into its acceleration, and the scale read less than at a steady speed. A reading is a balance only when the bottle moves at a steady speed.
+:::
+
 ## Exercises
 
 ::: answer exr:cns-count-systems
@@ -111,7 +124,7 @@ Write the bob at $(x + l\sin\theta, -l\cos\theta)$ and differentiate. For (c), a
 :::
 
 ::: solution exr:cns-atwood-unequal
-(a) With $y$ the height of the lighter mass $m_1$, the heavier mass is at $-y$ plus a constant. Then $K = \tfrac12(m_1 + m_2)\dot y^2$ and $U = (m_1 - m_2)gy$. The time derivative of $K + U$ is zero, so $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0.5/4.5)\,g = \qty{1.09}{m/s^2}$. (b) The energy gives $\tfrac12 (4.5) v^2 = (0.5)(9.81)(0.50)$. So $v^2 = 2(0.5)(9.81)(0.50)/4.5 = 1.090$, and $v = \qty{1.04}{m/s}$. (c) For the lighter mass, $F_\mathrm{T} - m_1 g = m_1\ddot y$, so $F_\mathrm{T} = 2.0 \times (9.81 + 1.090) = \qty{21.8}{N}$.
+(a) With $y$ the height of the lighter mass $m_1$, the heavier mass is at $-y$ plus a constant. Then $K = \tfrac12(m_1 + m_2)\dot y^2$ and $U = (m_1 - m_2)gy$. The time derivative of $K + U$ is zero, so $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0.5/4.5)\,g = \qty{1.09}{m/s^2}$. (b) The energy gives $\tfrac12 (m_1 + m_2) v^2 = (m_2 - m_1)\,gh$ when the heavier mass has fallen $h = \qty{0.50}{m}$. So $v^2 = 2\ddot y h = \qty{1.09}{m^2/s^2}$, and $v = \qty{1.04}{m/s}$. (c) For the lighter mass, $F_\mathrm{T} - m_1 g = m_1\ddot y$, so $F_\mathrm{T} = m_1(g + \ddot y) = (\qty{2.0}{kg})(\const{g} + \qty{1.09}{m/s^2}) = \qty{21.8}{N}$.
 :::
 
 ::: answer exr:cns-classify
@@ -127,7 +140,7 @@ Write the bob at $(x + l\sin\theta, -l\cos\theta)$ and differentiate. For (c), a
 :::
 
 ::: solution exr:cns-dome-ice
-(a) As in @sec:cns-holonomic, the block leaves where $\cos\theta = 2/3$, with $\theta$ measured from the top. That is at the height $2R/3 = \qty{0.333}{m}$. (b) It has fallen $R/3$, so $v^2 = 2gR/3 = 3.27$ in square metres per square second, and $v = \qty{1.81}{m/s}$. It moves along the tangent of the dome, which makes the angle $\theta = 48.2^\circ$ with the horizontal.
+(a) As in @sec:cns-holonomic, the block leaves where $\cos\phi = 2/3$, with $\phi$ measured from the top. That is at the height $2R/3 = \qty{0.333}{m}$. (b) It has fallen $R/3$, so $v^2 = 2gR/3 = 3.27$ in square metres per square second, and $v = \qty{1.81}{m/s}$. It moves along the tangent of the dome, which makes the angle $\phi = 48.2^\circ$ with the horizontal.
 :::
 
 ::: answer exr:cns-ladder
@@ -152,4 +165,80 @@ The top is at $(0, l\cos\theta)$ and the foot at $(l\sin\theta, 0)$, so the cent
 
 ::: solution exr:cns-parking
 (a) On an arc of radius $\rho$ that turns by $\alpha$, the axle moves $\rho\sin\alpha$ along the first heading and $\rho(1 - \cos\alpha)$ across it. The second arc turns back by $\alpha$. It is the first arc turned through half a turn, so it adds the same two shifts in the same directions. The heading ends where it began. (b) $10 \times (1 - 0.9659) = \qty{0.341}{m}$ and $10 \times 0.2588 = \qty{2.59}{m}$. (c) The axle never moved sideways relative to the car, but the car changed its heading between the moves. A velocity constraint limits the directions of motion at each place, not the places that the car can reach.
+:::
+
+::: answer exr:cns-ideal-which
+(a) No. (b) Yes. (c) Yes. (d) No. (e) No.
+:::
+
+::: solution exr:cns-ideal-which
+(a) The friction of the wire points along the wire, against the motion, so its virtual work in a displacement along the wire is negative. (b) The contact point of the ball moves with the turntable but has no motion relative to it, and a virtual displacement at a frozen time leaves it in place on the turntable. A moving constraint can still be ideal. (c) Both pushes are at right angles to the surfaces, and the ends move along them. (d) The rope slides over the pulley, and the friction acts along the rope against the motion, as in (a). (e) A skidding tyre slides on the road, so the friction is sliding friction, with negative virtual work.
+:::
+
+::: answer exr:cns-crowbar
+(a) \qty{60}{N}. (b) \qty{0.50}{cm}.
+:::
+
+::: solution exr:cns-crowbar
+(a) A virtual turn $\delta\theta$ moves your hand by $0.80\,\delta\theta$ and the claw by $0.040\,\delta\theta$. The force of the point of support does no virtual work. So $F(0.80)\,\delta\theta - (1200)(0.040)\,\delta\theta = 0$, and $F = \qty{60}{N}$. (b) The edge moves $0.040/0.80 = 1/20$ as far as your hand, so \qty{0.50}{cm}.
+:::
+
+::: answer exr:cns-blocks
+(a) \qty{1.41}{kg}. (b) $Q_s = -\qty{2.87}{N}$; the block of \qty{2.0}{kg} slides down.
+:::
+
+::: solution exr:cns-blocks
+(a) Let $\delta s$ move the block of mass $m_1 = \qty{2.0}{kg}$ up its face and the other block, of mass $m_2$, down its face. The weights do the virtual work $-m_1 g\sin 30^\circ\,\delta s + m_2 g\sin 45^\circ\,\delta s$, and the faces, the cord and the pulley do none. Balance needs $m_2 = m_1\sin 30^\circ/\sin 45^\circ = \qty{1.41}{kg}$. (b) With $m_2 = \qty{1.0}{kg}$, $Q_s = (m_2\sin 45^\circ - m_1\sin 30^\circ)\,g = (0.707 - 1.000)(\qty{1.0}{kg})\,\const{g} = -\qty{2.87}{N}$. It is negative, so $s$ starts to decrease: the heavier block slides down its face and pulls the lighter one up.
+:::
+
+::: answer exr:cns-toggle
+(b) \qty{284}{N} and \qty{572}{N}. (c) It grows without limit; the bars and the frame bend.
+:::
+
+::: solution exr:cns-toggle
+(a) Put the fixed pin at the origin, with $y$ up. The knee is at $(l\sin\beta, -l\cos\beta)$ and the piston at $(0, -2l\cos\beta)$. A virtual change $\delta\beta$ moves the knee sideways by $l\cos\beta\,\delta\beta$ and the piston up by $2l\sin\beta\,\delta\beta$. The force $P$ points toward the guide, so its virtual work is $-Pl\cos\beta\,\delta\beta$. The work below pushes the piston up with $R$, which does $2Rl\sin\beta\,\delta\beta$. The pins and the guide do none. The sum is zero when $R = P\cos\beta/(2\sin\beta) = P/(2\tan\beta)$. (b) $\tan 10^\circ = 0.1763$ and $\tan 5^\circ = 0.0875$, so $R = \qty{284}{N}$ and \qty{572}{N}. (c) As $\beta$ goes to zero, $R$ grows without limit while the piston moves less and less. The work $P\,\delta x$ that you put in still equals $R\,\delta y$. In a real press the bars, the pins and the frame stretch and bend, and they set the largest force.
+:::
+
+::: answer exr:cns-wire-force
+(b) At $x = aF/(mg)$. (c) \qty{12.7}{cm} from the bottom, measured across.
+:::
+
+::: solution exr:cns-wire-force
+(a) The bead is at $\mathbf{r} = (x, x^2/2a)$, so $\partial\mathbf{r}/\partial x = (1, x/a)$. The weight $(0, -mg)$ gives $Q_x = -mgx/a$. The same follows from $U = mgx^2/(2a)$ and $Q_x = -\partial U/\partial x$. (b) The magnet adds $F$ to $Q_x$, because $\partial\mathbf{r}/\partial x$ has the horizontal part 1. Balance needs $Q_x = F - mgx/a = 0$, so $x = aF/(mg)$. (c) $x = (\qty{0.50}{m})(\qty{0.050}{N})/((\qty{0.020}{kg})\,\const{g}) = \qty{0.127}{m}$.
+:::
+
+::: answer exr:cns-turning-rod
+(b) After \qty{1.15}{s}. (c) The sideways push of the rod.
+:::
+
+::: solution exr:cns-turning-rod
+(a) The bead is at $\mathbf{r} = r(\cos\Omega t, \sin\Omega t, 0)$. At a frozen time it can move only along the rod, $\delta\mathbf{r} = \mathbf{e}_r\,\delta r$. The part of the acceleration along the rod is $\ddot r - r\Omega^2$, as in @eq:polar-acceleration. The weight and the push of the rod are at right angles to the rod, so @eq:cns-dalembert gives $-m(\ddot r - r\Omega^2)\,\delta r = 0$. (b) From rest, $r = r_0\cosh\Omega t$. It reaches \qty{50}{cm} when $\cosh\Omega t = 5$, so $\Omega t = 2.29$ and $t = \qty{1.15}{s}$. (c) The rod pushes the bead sideways, in the direction in which the rod turns, and the bead moves that way. That push does real work, paid by the motor, but no virtual work.
+:::
+
+::: answer exr:cns-turning-small
+(a) \qty{4.90}{rad/s}. (b) \qty{8.71}{rad/s}.
+:::
+
+::: hint exr:cns-turning-small
+For (a), put $\sin\theta \approx \theta$ and $\cos\theta \approx 1$ in the equation of motion. For (b), write $\theta = \theta_\mathrm{b} + \epsilon$ and keep the terms of first order in $\epsilon$.
+:::
+
+::: solution exr:cns-turning-small
+(a) Near the bottom, $\sin\theta \approx \theta$ and $\cos\theta \approx 1$, so $\ddot\theta \approx -(g/R - \Omega^2)\,\theta$. This is a harmonic oscillator with $\omega^2 = g/R - \Omega^2 = 49.05 - 25.0 = 24.05$ in $\unit{rad^2/s^2}$, so $\omega = \qty{4.90}{rad/s}$. (b) Write $f(\theta) = (\Omega^2\cos\theta - g/R)\sin\theta$ and $\theta = \theta_\mathrm{b} + \epsilon$. Then $\ddot\epsilon \approx f'(\theta_\mathrm{b})\,\epsilon$, with $f'(\theta_\mathrm{b}) = -\Omega^2\sin^2\theta_\mathrm{b} + (\Omega^2\cos\theta_\mathrm{b} - g/R)\cos\theta_\mathrm{b}$. The bracket is zero at the place of rest, so $\omega = \Omega\sin\theta_\mathrm{b}$. With $\cos\theta_\mathrm{b} = 0.4905$, $\sin\theta_\mathrm{b} = 0.8714$ and $\omega = \qty{8.71}{rad/s}$.
+:::
+
+::: answer exr:cns-atwood-pulley
+(b) \qty{1.82}{m/s^2}, against \qty{1.96}{m/s^2} with a light pulley.
+:::
+
+::: solution exr:cns-atwood-pulley
+(a) The string does not slip, so the pulley turns by $\delta\phi = \delta y/r$ when mass 1 rises by $\delta y$, and $\ddot\phi = \ddot y/r$. The masses give the terms of @sec:cns-dalembert, and the pulley adds $-I\ddot\phi\,\delta\phi = -(I/r^2)\,\ddot y\,\delta y$. The sum is $\bigl[(m_2 - m_1)g - (m_1 + m_2 + I/r^2)\,\ddot y\bigr]\delta y = 0$. (b) $I/r^2 = \qty{0.20}{kg}$, so $\ddot y = (\qty{0.5}{kg})\,\const{g}/(\qty{2.7}{kg}) = \qty{1.82}{m/s^2}$. The pulley adds to the mass that must be set moving, so the acceleration is smaller. (c) Where the string touches the pulley, the two move together, as at a rolling contact. The friction there acts at points that do not slip, so its virtual work is zero.
+:::
+
+::: answer exr:cns-lab-efficiency
+(a) \qty{1.73}{J} and \qty{1.52}{J}. (b) 0.88 and $\eta = 0.95$. (c) Yes, to 2 percent.
+:::
+
+::: solution exr:cns-lab-efficiency
+(a) The hand pulls with $(\qty{0.44}{kg})\,\const{g} = \qty{4.32}{N}$ through \qty{0.40}{m}, which is \qty{1.73}{J}. The bottle rises \qty{0.10}{m}, so it gains $(\qty{1.55}{kg})\,\const{g}\,(\qty{0.10}{m}) = \qty{1.52}{J}$. (b) The efficiency is $1.52/1.73 = 0.88$. @eq:cns-block-pull needs $\eta + \eta^2 + \eta^3 + \eta^4 = 1.55/0.44 = 3.52$, which holds for $\eta = 0.95$. (c) The mean is \qty{0.395}{kg}, against $m/n = \qty{0.3875}{kg}$. The friction cancels in the mean to first order only. With more friction the error of the mean grows, but here it is only 2 percent, close to the resolution of the scale.
 :::

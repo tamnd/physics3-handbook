@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/01-constraints/solutions.md
-source_hash: "eddccd9e"
+source_hash: "24dabbc7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -42,6 +42,19 @@ reviewed_by: ""
 2. Không. Số vòng quay của đồng xu là chiều dài đường đi chia cho $2\pi R$, và các đường có cùng hai đầu có thể có chiều dài khác nhau.
 3. Các tọa độ là vị trí $(x, y)$ của lưỡi trượt và hướng $\psi$ của nó. Liên kết là @eq:cns-no-sideslip, $\dot x\sin\psi - \dot y\cos\psi = 0$. Giày trượt có hai vận tốc độc lập: nó có thể lướt dọc theo lưỡi và có thể quay.
 4. Liên kết $a\,\dot x + b\,\dot y = 0$ là phương trình vi phân $\mathrm{d}y/\mathrm{d}x = -a/b$. Qua mỗi điểm có một đường cong nghiệm, và các đường cong là các đường mức của một hàm $g(x, y)$ nào đó (math3:N4). Vậy liên kết là $g(x, y) = \text{const}$, tức là holonom.
+:::
+
+::: answer chk:cns-virtual
+1. Hạt cườm có thể dịch chuyển một đoạn nhỏ theo chiều nào cũng được dọc theo dây, $\delta\mathbf{r} = \delta s\,(\cos 30^\circ, \sin 30^\circ)$. Dây cố định, nên dịch chuyển thực nằm dọc theo nó và là một trong các dịch chuyển ảo.
+2. Không. Thang máy thêm một phần hướng lên vào dịch chuyển thực, nên nó rời khỏi dây như dây đang nằm tại thời điểm đó. Một dịch chuyển ảo ở trên dây.
+3. Phản lực pháp tuyến và lực ma sát tác dụng tại điểm tiếp xúc, điểm này đứng yên trong một khoảnh khắc, nên chúng không sinh công ảo. Trọng lực có sinh công ảo.
+4. Không. Lực ma sát trượt hướng ngược mọi dịch chuyển ảo xuống dốc, nên công ảo của nó âm. Các phương pháp của chương này tính nó là một lực hoạt động có độ lớn $\mu_\mathrm{k}F_\mathrm{N}$, với $F_\mathrm{N}$ lấy từ chuyển động theo phương vuông góc với mặt dốc.
+:::
+
+::: answer chk:cns-lab
+1. Ma sát làm tăng lực kéo khi đi lên và làm giảm nó khi đi xuống những lượng gần bằng nhau. Trong trung bình, hai thay đổi đó triệt tiêu nhau, đến bậc nhất theo ma sát.
+2. $\eta + \eta^2 = 1{,}55/0{,}84 = 1{,}845$, nên $\eta = 0{,}947$, gần bằng 0,95.
+3. Cái chai đã nhanh dần trên đường đi xuống. Khi đó một phần trọng lượng của nó dùng cho gia tốc của nó, và cân chỉ ít hơn so với khi chai đi với tốc độ không đổi. Một số đọc chỉ là một sự cân bằng khi cái chai chuyển động với tốc độ không đổi.
 :::
 
 ## Bài tập
@@ -115,7 +128,7 @@ Viết quả nặng ở $(x + l\sin\theta, -l\cos\theta)$ rồi lấy đạo hà
 :::
 
 ::: solution exr:cns-atwood-unequal
-(a) Với $y$ là độ cao của khối nhẹ hơn $m_1$, khối nặng hơn ở $-y$ cộng một hằng số. Khi đó $K = \tfrac12(m_1 + m_2)\dot y^2$ và $U = (m_1 - m_2)gy$. Đạo hàm theo thời gian của $K + U$ bằng không, nên $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0{,}5/4{,}5)\,g = \qty{1.09}{m/s^2}$. (b) Năng lượng cho $\tfrac12 (4{,}5) v^2 = (0{,}5)(9{,}81)(0{,}50)$. Vậy $v^2 = 2(0{,}5)(9{,}81)(0{,}50)/4{,}5 = 1{,}090$, và $v = \qty{1.04}{m/s}$. (c) Với khối nhẹ hơn, $F_\mathrm{T} - m_1 g = m_1\ddot y$, nên $F_\mathrm{T} = 2{,}0 \times (9{,}81 + 1{,}090) = \qty{21.8}{N}$.
+(a) Với $y$ là độ cao của khối nhẹ hơn $m_1$, khối nặng hơn ở $-y$ cộng một hằng số. Khi đó $K = \tfrac12(m_1 + m_2)\dot y^2$ và $U = (m_1 - m_2)gy$. Đạo hàm theo thời gian của $K + U$ bằng không, nên $\ddot y = (m_2 - m_1)g/(m_1 + m_2) = (0{,}5/4{,}5)\,g = \qty{1.09}{m/s^2}$. (b) Năng lượng cho $\tfrac12 (m_1 + m_2) v^2 = (m_2 - m_1)\,gh$ khi khối nặng hơn đã rơi một đoạn $h = \qty{0.50}{m}$. Vậy $v^2 = 2\ddot y h = \qty{1.09}{m^2/s^2}$, và $v = \qty{1.04}{m/s}$. (c) Với khối nhẹ hơn, $F_\mathrm{T} - m_1 g = m_1\ddot y$, nên $F_\mathrm{T} = m_1(g + \ddot y) = (\qty{2.0}{kg})(\const{g} + \qty{1.09}{m/s^2}) = \qty{21.8}{N}$.
 :::
 
 ::: answer exr:cns-classify
@@ -131,7 +144,7 @@ Viết quả nặng ở $(x + l\sin\theta, -l\cos\theta)$ rồi lấy đạo hà
 :::
 
 ::: solution exr:cns-dome-ice
-(a) Như trong @sec:cns-holonomic, khối rời đi ở chỗ $\cos\theta = 2/3$, với $\theta$ đo từ đỉnh. Đó là ở độ cao $2R/3 = \qty{0.333}{m}$. (b) Nó đã rơi $R/3$, nên $v^2 = 2gR/3 = 3{,}27$ tính bằng mét vuông trên giây bình phương, và $v = \qty{1.81}{m/s}$. Nó chuyển động dọc theo tiếp tuyến của mái vòm, tiếp tuyến này hợp góc $\theta = 48{,}2^\circ$ với phương ngang.
+(a) Như trong @sec:cns-holonomic, khối rời đi ở chỗ $\cos\phi = 2/3$, với $\phi$ đo từ đỉnh. Đó là ở độ cao $2R/3 = \qty{0.333}{m}$. (b) Nó đã rơi $R/3$, nên $v^2 = 2gR/3 = 3{,}27$ tính bằng mét vuông trên giây bình phương, và $v = \qty{1.81}{m/s}$. Nó chuyển động dọc theo tiếp tuyến của mái vòm, tiếp tuyến này hợp góc $\phi = 48{,}2^\circ$ với phương ngang.
 :::
 
 ::: answer exr:cns-ladder
@@ -156,4 +169,80 @@ Viết quả nặng ở $(x + l\sin\theta, -l\cos\theta)$ rồi lấy đạo hà
 
 ::: solution exr:cns-parking
 (a) Trên một cung bán kính $\rho$ quay một góc $\alpha$, trục xe đi được $\rho\sin\alpha$ dọc theo hướng ban đầu và $\rho(1 - \cos\alpha)$ vuông góc với nó. Cung thứ hai quay ngược lại một góc $\alpha$. Nó là cung thứ nhất quay đi nửa vòng, nên nó thêm cùng hai độ dời theo cùng các hướng. Hướng của xe kết thúc ở chỗ nó bắt đầu. (b) $10 \times (1 - 0{,}9659) = \qty{0.341}{m}$ và $10 \times 0{,}2588 = \qty{2.59}{m}$. (c) Trục xe không bao giờ di chuyển sang ngang so với xe, nhưng xe đã đổi hướng giữa các bước. Một liên kết đối với vận tốc giới hạn các hướng chuyển động tại mỗi chỗ, chứ không giới hạn các chỗ mà xe có thể tới.
+:::
+
+::: answer exr:cns-ideal-which
+(a) Không. (b) Có. (c) Có. (d) Không. (e) Không.
+:::
+
+::: solution exr:cns-ideal-which
+(a) Ma sát của dây hướng dọc theo dây, ngược chiều chuyển động, nên công ảo của nó trong một dịch chuyển dọc theo dây là âm. (b) Điểm tiếp xúc của quả bóng chuyển động cùng mâm quay nhưng không chuyển động so với mâm, và một dịch chuyển ảo tại một thời điểm đứng yên để nó ở nguyên chỗ trên mâm. Một liên kết chuyển động vẫn có thể là lí tưởng. (c) Cả hai lực đẩy đều vuông góc với các mặt, và hai đầu thang chuyển động dọc theo các mặt đó. (d) Sợi dây thừng trượt trên ròng rọc, và ma sát tác dụng dọc theo sợi dây ngược chiều chuyển động, như trong (a). (e) Một lốp xe trượt lết thì trượt trên mặt đường, nên ma sát là ma sát trượt, với công ảo âm.
+:::
+
+::: answer exr:cns-crowbar
+(a) \qty{60}{N}. (b) \qty{0.50}{cm}.
+:::
+
+::: solution exr:cns-crowbar
+(a) Một phép quay ảo $\delta\theta$ dời tay bạn một đoạn $0{,}80\,\delta\theta$ và đầu móc một đoạn $0{,}040\,\delta\theta$. Lực của điểm tựa không sinh công ảo. Vậy $F(0{,}80)\,\delta\theta - (1200)(0{,}040)\,\delta\theta = 0$, và $F = \qty{60}{N}$. (b) Mép thùng đi được $0{,}040/0{,}80 = 1/20$ quãng đường của tay bạn, tức \qty{0.50}{cm}.
+:::
+
+::: answer exr:cns-blocks
+(a) \qty{1.41}{kg}. (b) $Q_s = -\qty{2.87}{N}$; khối \qty{2.0}{kg} trượt xuống.
+:::
+
+::: solution exr:cns-blocks
+(a) Hãy cho $\delta s$ dời khối có khối lượng $m_1 = \qty{2.0}{kg}$ lên trên mặt của nó và khối kia, khối lượng $m_2$, xuống trên mặt của nó. Các trọng lực sinh công ảo $-m_1 g\sin 30^\circ\,\delta s + m_2 g\sin 45^\circ\,\delta s$, còn các mặt nêm, sợi dây và ròng rọc không sinh công ảo. Cân bằng đòi hỏi $m_2 = m_1\sin 30^\circ/\sin 45^\circ = \qty{1.41}{kg}$. (b) Với $m_2 = \qty{1.0}{kg}$, $Q_s = (m_2\sin 45^\circ - m_1\sin 30^\circ)\,g = (0{,}707 - 1{,}000)(\qty{1.0}{kg})\,\const{g} = -\qty{2.87}{N}$. Nó âm, nên $s$ bắt đầu giảm: khối nặng hơn trượt xuống trên mặt của nó và kéo khối nhẹ hơn đi lên.
+:::
+
+::: answer exr:cns-toggle
+(b) \qty{284}{N} và \qty{572}{N}. (c) Nó tăng không giới hạn; các thanh và khung máy bị uốn.
+:::
+
+::: solution exr:cns-toggle
+(a) Hãy đặt chốt cố định tại gốc tọa độ, với trục $y$ hướng lên. Khuỷu ở $(l\sin\beta, -l\cos\beta)$ và pít-tông ở $(0, -2l\cos\beta)$. Một thay đổi ảo $\delta\beta$ dời khuỷu sang ngang một đoạn $l\cos\beta\,\delta\beta$ và pít-tông lên một đoạn $2l\sin\beta\,\delta\beta$. Lực $P$ hướng về phía rãnh dẫn, nên công ảo của nó là $-Pl\cos\beta\,\delta\beta$. Phôi bên dưới đẩy pít-tông lên với lực $R$, lực này sinh công $2Rl\sin\beta\,\delta\beta$. Các chốt và rãnh dẫn không sinh công ảo. Tổng bằng không khi $R = P\cos\beta/(2\sin\beta) = P/(2\tan\beta)$. (b) $\tan 10^\circ = 0{,}1763$ và $\tan 5^\circ = 0{,}0875$, nên $R = \qty{284}{N}$ và \qty{572}{N}. (c) Khi $\beta$ tiến về không, $R$ tăng không giới hạn trong khi pít-tông dịch chuyển ngày càng ít. Công $P\,\delta x$ mà bạn đưa vào vẫn bằng $R\,\delta y$. Trong một máy ép thật, các thanh, các chốt và khung máy bị giãn và uốn, và chúng quyết định lực lớn nhất.
+:::
+
+::: answer exr:cns-wire-force
+(b) Tại $x = aF/(mg)$. (c) Cách điểm thấp nhất \qty{12.7}{cm}, đo theo phương ngang.
+:::
+
+::: solution exr:cns-wire-force
+(a) Hạt cườm ở $\mathbf{r} = (x, x^2/2a)$, nên $\partial\mathbf{r}/\partial x = (1, x/a)$. Trọng lực $(0, -mg)$ cho $Q_x = -mgx/a$. Kết quả tương tự suy ra từ $U = mgx^2/(2a)$ và $Q_x = -\partial U/\partial x$. (b) Nam châm cộng thêm $F$ vào $Q_x$, vì $\partial\mathbf{r}/\partial x$ có phần nằm ngang bằng 1. Cân bằng đòi hỏi $Q_x = F - mgx/a = 0$, nên $x = aF/(mg)$. (c) $x = (\qty{0.50}{m})(\qty{0.050}{N})/((\qty{0.020}{kg})\,\const{g}) = \qty{0.127}{m}$.
+:::
+
+::: answer exr:cns-turning-rod
+(b) Sau \qty{1.15}{s}. (c) Lực đẩy ngang của thanh.
+:::
+
+::: solution exr:cns-turning-rod
+(a) Hạt cườm ở $\mathbf{r} = r(\cos\Omega t, \sin\Omega t, 0)$. Tại một thời điểm đứng yên, nó chỉ có thể dịch chuyển dọc theo thanh, $\delta\mathbf{r} = \mathbf{e}_r\,\delta r$. Phần của gia tốc dọc theo thanh là $\ddot r - r\Omega^2$, như trong @eq:polar-acceleration. Trọng lực và lực đẩy của thanh vuông góc với thanh, nên @eq:cns-dalembert cho $-m(\ddot r - r\Omega^2)\,\delta r = 0$. (b) Từ trạng thái nghỉ, $r = r_0\cosh\Omega t$. Nó đạt \qty{50}{cm} khi $\cosh\Omega t = 5$, nên $\Omega t = 2{,}29$ và $t = \qty{1.15}{s}$. (c) Thanh đẩy hạt cườm theo phương ngang, theo hướng mà thanh quay, và hạt cườm chuyển động theo hướng đó. Lực đẩy đó sinh công thực, do động cơ trả, nhưng không sinh công ảo.
+:::
+
+::: answer exr:cns-turning-small
+(a) \qty{4.90}{rad/s}. (b) \qty{8.71}{rad/s}.
+:::
+
+::: hint exr:cns-turning-small
+Với (a), thay $\sin\theta \approx \theta$ và $\cos\theta \approx 1$ vào phương trình chuyển động. Với (b), viết $\theta = \theta_\mathrm{b} + \epsilon$ và giữ các số hạng bậc nhất theo $\epsilon$.
+:::
+
+::: solution exr:cns-turning-small
+(a) Gần điểm thấp nhất, $\sin\theta \approx \theta$ và $\cos\theta \approx 1$, nên $\ddot\theta \approx -(g/R - \Omega^2)\,\theta$. Đây là một dao động tử điều hòa với $\omega^2 = g/R - \Omega^2 = 49{,}05 - 25{,}0 = 24{,}05$ tính bằng $\unit{rad^2/s^2}$, nên $\omega = \qty{4.90}{rad/s}$. (b) Hãy viết $f(\theta) = (\Omega^2\cos\theta - g/R)\sin\theta$ và $\theta = \theta_\mathrm{b} + \epsilon$. Khi đó $\ddot\epsilon \approx f'(\theta_\mathrm{b})\,\epsilon$, với $f'(\theta_\mathrm{b}) = -\Omega^2\sin^2\theta_\mathrm{b} + (\Omega^2\cos\theta_\mathrm{b} - g/R)\cos\theta_\mathrm{b}$. Biểu thức trong ngoặc bằng không tại chỗ nằm yên, nên $\omega = \Omega\sin\theta_\mathrm{b}$. Với $\cos\theta_\mathrm{b} = 0{,}4905$, $\sin\theta_\mathrm{b} = 0{,}8714$ và $\omega = \qty{8.71}{rad/s}$.
+:::
+
+::: answer exr:cns-atwood-pulley
+(b) \qty{1.82}{m/s^2}, so với \qty{1.96}{m/s^2} khi ròng rọc nhẹ.
+:::
+
+::: solution exr:cns-atwood-pulley
+(a) Sợi dây không trượt, nên ròng rọc quay một góc $\delta\phi = \delta y/r$ khi vật 1 đi lên $\delta y$, và $\ddot\phi = \ddot y/r$. Các vật cho các số hạng của @sec:cns-dalembert, và ròng rọc thêm vào $-I\ddot\phi\,\delta\phi = -(I/r^2)\,\ddot y\,\delta y$. Tổng là $\bigl[(m_2 - m_1)g - (m_1 + m_2 + I/r^2)\,\ddot y\bigr]\delta y = 0$. (b) $I/r^2 = \qty{0.20}{kg}$, nên $\ddot y = (\qty{0.5}{kg})\,\const{g}/(\qty{2.7}{kg}) = \qty{1.82}{m/s^2}$. Ròng rọc cộng thêm vào khối lượng phải được làm cho chuyển động, nên gia tốc nhỏ hơn. (c) Tại chỗ sợi dây chạm ròng rọc, hai thứ chuyển động cùng nhau, như tại một chỗ tiếp xúc lăn. Ma sát ở đó tác dụng tại những điểm không trượt, nên công ảo của nó bằng không.
+:::
+
+::: answer exr:cns-lab-efficiency
+(a) \qty{1.73}{J} và \qty{1.52}{J}. (b) 0,88 và $\eta = 0{,}95$. (c) Có, sai khác 2 phần trăm.
+:::
+
+::: solution exr:cns-lab-efficiency
+(a) Tay kéo với lực $(\qty{0.44}{kg})\,\const{g} = \qty{4.32}{N}$ qua quãng đường \qty{0.40}{m}, tức \qty{1.73}{J}. Cái chai đi lên \qty{0.10}{m}, nên nó nhận được $(\qty{1.55}{kg})\,\const{g}\,(\qty{0.10}{m}) = \qty{1.52}{J}$. (b) Hiệu suất là $1{,}52/1{,}73 = 0{,}88$. @eq:cns-block-pull đòi hỏi $\eta + \eta^2 + \eta^3 + \eta^4 = 1{,}55/0{,}44 = 3{,}52$, điều này đúng với $\eta = 0{,}95$. (c) Trung bình là \qty{0.395}{kg}, so với $m/n = \qty{0.3875}{kg}$. Ma sát chỉ triệt tiêu trong trung bình đến bậc nhất. Với nhiều ma sát hơn, sai số của trung bình tăng lên, nhưng ở đây nó chỉ là 2 phần trăm, gần bằng độ phân giải của cân.
 :::

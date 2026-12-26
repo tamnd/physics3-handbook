@@ -10,9 +10,9 @@ The IEEE standard asks that $+$, $-$, $\times$, $/$ and the square root give the
 $$ \mathrm{fl}(a \circ b) = (a \circ b)(1 + \delta) , \qquad \lvert \delta \rvert \le \tfrac12\,\epsilon_\mathrm{m} , $$ {#eq:flt-model}
 where $\circ$ is any of the four operations. The model holds as long as the exact result lies in the normal range, with no overflow and no underflow. It describes the rounding of this one operation only. The errors already in $a$ and $b$ are carried on and are not part of $\delta$.
 
-Take the sum of @sec:flt-floats. The floats 0.1 and 0.2 add exactly to $0.30000000000000001665\dots$, which lies halfway between two neighbours, so the tie goes to the even one, $0.30000000000000004441\dots$. That makes $\delta = 9.25 \times 10^{-17} = 0.417\,\epsilon_\mathrm{m}$, within the bound. The result differs from 3/10 by $1.48 \times 10^{-16}$ of its value. Most of that came from the roundings of 0.1 and 0.2, not from the addition.
+Take the sum of @sec:flt-floats. The floats 0.1 and 0.2 add exactly to $0.30000000000000001665\dots$, which lies halfway between two neighbours, so the tie goes to the even one, $0.30000000000000004441\dots$. That makes $\delta = 9.25 \times 10^{-17} = 0.417\,\epsilon_\mathrm{m}$, within the bound. The result differs from 3/10 by $1.48 \times 10^{-16}$ of its value. Of this, $0.925 \times 10^{-16}$ came from the addition and $0.555 \times 10^{-16}$ from the roundings of 0.1 and 0.2, all in the same direction.
 
-Go follows the model on the machines of this book, with one exception. The spec allows the compiler to fuse a product and a sum, `x*y + z`, into one operation rounded once. It does so on some processors. Such a fused result is more accurate, but it can differ in the last bit from the same line on another machine. The numbers of this chapter come from an `amd64` machine, which does not fuse.
+Go follows the model on the machines of this book, with one exception. The spec allows the compiler to fuse a product and a sum, `x*y + z`, into one operation rounded once. It does so on some processors. Such a fused result is more accurate, but it can differ in the last bit from the same line on another machine. The numbers of this chapter come from an `amd64` machine, where Go does not fuse unless it is told to.
 
 ## The error of a sum
 

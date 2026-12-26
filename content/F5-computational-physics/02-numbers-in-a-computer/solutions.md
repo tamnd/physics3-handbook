@@ -82,7 +82,7 @@ $1 = 1.0 \times 2^{0}$: sign 0, $e = 1023$, fraction 0. $-0.75 = -1.5 \times 2^{
 :::
 
 ::: answer exr:flt-harmonic
-(a) Between $2^{3}$ and $2^{4}$; from $k = 2^{21} = 2\,097\,152$ on. (b) At $k = 2\,097\,152$, at 15.403683, which is 0.27 above $\ln k + 0.5772 = 15.133$. (c) Near $k = 2^{48} = 2.8 \times 10^{14}$, after about 3.3 days.
+(a) Between $2^{3}$ and $2^{4}$; for $k > 2^{21} = 2\,097\,152$. (b) At $k = 2\,097\,152$, at 15.403683, which is 0.27 above $\ln k + 0.5772 = 15.133$. (c) Near $k = 2^{48} = 2.8 \times 10^{14}$, after about 3.3 days.
 :::
 
 ::: solution exr:flt-harmonic
