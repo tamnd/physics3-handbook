@@ -1,7 +1,7 @@
 ---
 title: Lực trong từ trường không đều
 source: content/Q1-modern-physics/10-space-quantization/02-stg-gradient.md
-source_hash: "203c7e08"
+source_hash: "280e7ca9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$
 $$ {#eq:stg-force}
 Quy tắc này cần hai điều kiện. Mômen từ phải giữ nguyên độ lớn và hướng khi nam châm chuyển động. Nam châm cũng phải nhỏ so với khoảng cách mà trên đó từ trường thay đổi. Nguyên tử rộng một phần mười nanômét, còn từ trường thay đổi trên một phần mười milimét. Điều kiện thứ hai được thoả với hệ số một triệu. Trong từ trường đều, gradient bằng không và lực cũng bằng không, như với kim la bàn.
 
-Trong nam châm của Gerlach và Stern, từ trường chủ yếu hướng theo một phương, trục $z$, và độ lớn của nó thay đổi nhanh nhất dọc theo $z$. Khi đó @eq:stg-force cho $F_z$ ba số hạng, mỗi số hạng ứng với một thành phần của $\boldsymbol{\mu}$. Mômen từ tuế sai quanh từ trường (@sec:stg-atomic-magnets), nên $\mu_x$ và $\mu_y$ quay nhiều vòng trong lúc nguyên tử bay. Nguyên tử ở trong nam châm khoảng $\qty{5e-5}{s}$, nên trong từ trường một tesla, mômen từ quỹ đạo quay khoảng $8 \times 10^5$ vòng. Các số hạng chứa $\mu_x$ và $\mu_y$ có trung bình bằng không, chỉ còn lại $\mu_z$:
+Trong nam châm của Gerlach và Stern, từ trường chủ yếu hướng theo một phương, trục $z$, và độ lớn của nó thay đổi nhanh nhất dọc theo $z$. Khi đó @eq:stg-force cho $F_z$ ba số hạng, mỗi số hạng ứng với một thành phần của $\boldsymbol{\mu}$. Mômen từ tuế sai quanh từ trường (@sec:stg-atomic-magnets), nên $\mu_x$ và $\mu_y$ quay nhiều vòng trong lúc nguyên tử bay. Nguyên tử ở trong nam châm khoảng $\qty{5.5e-5}{s}$, nên trong từ trường một tesla, mômen từ quỹ đạo quay khoảng $8 \times 10^5$ vòng. Các số hạng chứa $\mu_x$ và $\mu_y$ có trung bình bằng không, chỉ còn lại $\mu_z$:
 $$
 F_z = \mu_z\,\frac{\partial B_z}{\partial z}.
 $$ {#eq:stg-force-z}
@@ -55,7 +55,7 @@ Mọi giá trị của $\cos\theta$ từ $-1$ đến $1$ có cùng xác suất. 
 Trong nam châm, không gì làm thay đổi sự phân bố này. Chân không tốt đến mức nguyên tử không gặp nguyên tử nào khác trên đường đi, nên không gì làm mômen của nó quay. Từ trường làm mỗi mômen tuế sai với góc không đổi, nên $\mu_z$ giữ nguyên. Ngay cả ở trạng thái cân bằng, các mômen cũng hầu như không xếp hàng, vì $\mu_\mathrm{B}B$ nhỏ hơn một phần nghìn của $k_\mathrm{B}T$ (@ex:stg-thermal). Vậy lực $\mu_zG$ nhận mọi giá trị từ $-\mu G$ đến $+\mu G$ với cùng xác suất. Với các nguyên tử cùng tốc độ, các độ lệch phủ đều một khoảng, từ độ lệch lớn nhất hướng lên tới độ lệch lớn nhất hướng xuống. Chùm thật có nhiều tốc độ. Nguyên tử chậm trải rộng, nguyên tử nhanh trải ít, nên tất cả chồng lên nhau ở giữa. Vết cổ điển là một dải duy nhất, dày nhất dọc theo đường giữa và không có khe hở, như ở @fig:stg-opening a.
 
 ::: figure fig:stg-classical-band {fig=q1-10-classical-band width=0.95}
-Hướng ngẫu nhiên của 4000 mômen nguyên tử, lấy từ một lần rút ngẫu nhiên trên máy tính với hạt giống cố định. (a) Đầu mút của 400 mômen trên nửa mặt cầu phía trước. Chúng phủ đều bề mặt, và chỉ trông dày hơn ở mép vì ở đó bề mặt quay đi khỏi mắt ta. (b) Thành phần $\mu_z/\mu$ của cả 4000 mômen phân bố đều từ $-1$ đến $1$, @eq:stg-uniform-cos. Đường nét đứt là chiều cao kỳ vọng của mỗi cột.
+Hướng ngẫu nhiên của 4000 mômen nguyên tử, lấy từ một lần rút ngẫu nhiên trên máy tính với hạt giống cố định. (a) Đầu mút của 400 mômen trên nửa mặt cầu phía trước. Chúng phủ đều bề mặt, và chỉ trông dày hơn ở mép vì ở đó bề mặt quay đi khỏi mắt ta. (b) Thành phần $\mu_z/\mu$ của cả 4000 mômen phân bố đều từ $-1$ đến $1$, @eq:stg-uniform-cos. Đường nét đứt là chiều cao kì vọng của mỗi cột.
 :::
 
 ::: check chk:stg-gradient

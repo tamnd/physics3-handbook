@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử là những nam châm nhỏ
 source: content/Q1-modern-physics/10-space-quantization/01-stg-atomic-magnets.md
-source_hash: "ddc499cc"
+source_hash: "6648405b"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Chứng minh dùng diện tích quét ở M1. Trong thời gian $\mathrm{d}t$, �
 
 Các quỹ đạo của Bohr ở Chương 8 có mômen động lượng $L = n\hbar$ (@eq:bhr-quant). Theo @eq:stg-orbital-moment, mômen từ của chúng có độ lớn $n\,e\hbar/(2m_\mathrm{e})$, tức là bội số nguyên của một đơn vị tự nhiên. Đơn vị này là **magneton Bohr**,
 $$
-\mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.2740100657e-24}{J/T} = \qty{5.7883818060e-5}{eV/T},
+\mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.2740100657e-24}{J/T} = \qty{5.7883817982e-5}{eV/T},
 $$ {#eq:stg-bohr-magneton}
 với giá trị CODATA 2022 [@mohr2025]. Jun trên tesla cũng là đơn vị ampe mét vuông của E1. Các nam châm nguyên tử có độ lớn cỡ một magneton Bohr.
 

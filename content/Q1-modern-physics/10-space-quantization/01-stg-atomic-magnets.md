@@ -33,7 +33,7 @@ The proof uses the swept area of M1. In the time $\mathrm{d}t$ the line from the
 
 Bohr's orbits of Chapter 8 have the angular momentum $L = n\hbar$ (@eq:bhr-quant). By @eq:stg-orbital-moment their moments have the sizes $n\,e\hbar/(2m_\mathrm{e})$, whole multiples of one natural unit. This unit is the **Bohr magneton**,
 $$
-\mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.2740100657e-24}{J/T} = \qty{5.7883818060e-5}{eV/T},
+\mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.2740100657e-24}{J/T} = \qty{5.7883817982e-5}{eV/T},
 $$ {#eq:stg-bohr-magneton}
 with the value of CODATA 2022 [@mohr2025]. The joule per tesla is the same unit as the ampere square metre of E1. Atomic magnets come in sizes of about one Bohr magneton.
 

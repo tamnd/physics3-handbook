@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/01-the-problem/notes.md
-source_hash: "7401ceee"
+source_hash: "66edb936"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Khoang tàu của Galilei nằm trong Ngày thứ hai của cuốn *Đối thoại* năm 1632 [@galilei1967]. Copernicus đã đặt Trái Đất vào chuyển động, và lời phản bác cũ là Trái Đất chuyển động sẽ bỏ lại phía sau chim chóc, mây và những hòn đá rơi từ đỉnh tháp. Galilei trả lời bằng khoang tàu: chuyển động mà ta cùng chia sẻ không tác động lên ta. Cuốn sách dẫn tới phiên tòa xử ông năm 1633. Năm 1687, Newton đặt cùng sự thật ấy vào các hệ quả của các định luật chuyển động [@newton1999]. Cái tên "nguyên lí tương đối" ra đời muộn hơn nhiều; Poincaré dùng nó năm 1904, và Einstein biến nó thành tiên đề thứ nhất trong hai tiên đề của mình năm 1905 [@einstein1905a].
+Khoang tàu của Galilei nằm trong Ngày thứ hai của cuốn *Đối thoại* năm 1632 [@galilei1967]. Copernicus đã đặt Trái Đất vào chuyển động, và lời phản bác cũ là Trái Đất chuyển động sẽ bỏ lại phía sau chim chóc, mây và những hòn đá rơi từ đỉnh tháp. Galilei trả lời bằng khoang tàu: chuyển động mà ta cùng chia sẻ không tác động lên ta. Cuốn sách dẫn tới phiên tòa xử ông năm 1633. Năm 1687, Newton đặt cùng sự thật ấy vào các hệ quả của các định luật chuyển động [@newton1999]. Cái tên "nguyên lí tương đối" ra đời muộn hơn nhiều; Poincaré dùng nó năm 1904, và Einstein biến nó thành tiên đề thứ nhất trong hai tiên đề của mình năm 1905 [@einstein1905d].
 :::
 
 ::: note {for=history}
