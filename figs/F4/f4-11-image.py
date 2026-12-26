@@ -31,10 +31,12 @@ def image(a, b):
     ph.equipotentials(a, [(1, (0, 1)), (-1, (0, -1))], [0.25, 0.5, 1.0, 2.0], box=(-2.6, 2.6, 0.0, 2.8),
                       dash="solid", width=style.CONSTR)
     ph.ground(a, -2.6, 2.6, 0.0)
-    ph.charge(a, (0, 1), 1, r=0.16, label="q")
+    ph.charge(a, (0, 1), 1, r=0.16)
+    a.label((0.13, 1.13), "q", pos="above right", color="accent", size="small", gap=2, halo=True)
     a.circle((0, -1), 0.16, color="ink", width=style.CTRL, dash="dashed")
     a.label((0.13, -0.87), "-q", pos="above right", size="small", gap=2)
-    ph.dimension(a, (1.0, 0), (1.0, 1), "z_0", offset=0.0)
+    ph.dimension(a, (1.0, 0), (1.0, 1), offset=0.0)
+    a.label((1.0, 0.5), "z_0", pos="right", size="small", gap=3, halo=True)
     a.label((-2.5, 0), "\\phi = 0", pos="above right", size="small", gap=3)
     a.caption = "the charge and its image"
 

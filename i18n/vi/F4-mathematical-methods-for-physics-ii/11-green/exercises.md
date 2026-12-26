@@ -77,7 +77,7 @@ Góc xe của @exr:grn-ramp-period không có giảm chấn, được đặt t�
 :::
 
 ::: exercise exr:grn-surface-total {level=2 kind=computation}
-(a) Lấy tích phân @eq:grn-surface-charge trên cả tấm, theo từng vành tròn bán kính $s$ và bề rộng $\mathrm{d}s$, và chứng tỏ tổng bằng $-q$. (b) Chứng tỏ phần điện tích nằm trong bán kính $s$ chiếm tỉ lệ $1 - z_0/\sqrt{s^2 + z_0^2}$. (c) \qty{90}{\percent} điện tích nằm trong bán kính nào? (d) Tổng điện tích không phụ thuộc $z_0$. Dùng định luật Gauss cho một hộp lớn bao quanh điện tích và tấm để giải thích vì sao.
+(a) Lấy tích phân @eq:grn-surface-charge trên cả tấm, theo từng vành tròn bán kính $s$ và bề rộng $\mathrm{d}s$, và chứng tỏ tổng bằng $-q$. (b) Chứng tỏ phần điện tích nằm trong bán kính $s$ chiếm tỉ lệ $1 - z_0/\sqrt{s^2 + z_0^2}$. (c) \qty{90}{\%} điện tích nằm trong bán kính nào? (d) Tổng điện tích không phụ thuộc $z_0$. Dùng định luật Gauss cho một hộp lớn bao quanh điện tích và tấm để giải thích vì sao.
 :::
 
 ::: exercise exr:grn-corner {level=3 kind=computation}

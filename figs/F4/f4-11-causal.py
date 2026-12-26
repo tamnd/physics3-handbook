@@ -31,14 +31,16 @@ ALT = ("(a) The Green's function of the car corner against the time t, for a kic
 def causal(a, b):
     f = ph.Frame(a, (0, 2.5), (-0.18, 0.32), box=(0, 0, 2.4, 1.6))
     f.axes("t", "G", "s", "mm/(N\\,s)", xticks=[0, 0.2, 1, 2], xticklabels=["0", "", "1", "2"],
-           yticks=[-0.1, 0, 0.1, 0.2], grid=False, xat=0)
+           yticks=[-0.1, 0, 0.1, 0.2], grid=False, xat=-0.18)
+    a.path([f(0, 0), f(2.5, 0)], color="muted", width=style.CONSTR)
     f.curve((TS, hmm(TS - TP)), color="accent")
-    a.label(f(TP, 0), "t'", pos="below", size="small", gap=3)
+    a.label(f(TP, -0.18), "t'", pos="below", size="small", gap=3)
     a.caption = "a kick at 0.2 s"
 
     g = ph.Frame(b, (0, 2.5), (-0.18, 0.32), box=(0, 0, 2.4, 1.6))
     g.axes("t'", "G", "s", "mm/(N\\,s)", xticks=[0, 1, 1.5, 2], xticklabels=["0", "1", "", "2"],
-           yticks=[-0.1, 0, 0.1, 0.2], grid=False, xat=0)
+           yticks=[-0.1, 0, 0.1, 0.2], grid=False, xat=-0.18)
+    b.path([g(0, 0), g(2.5, 0)], color="muted", width=style.CONSTR)
     b.path([g(TN, -0.18), g(TN, 0.32)], color="muted", width=style.CTRL, dash="dashed")
     g.curve((TS, hmm(TN - TS)), color="accent")
     b.label(g(TN, 0.32), "t = 1.5\\,\\mathrm{s}", pos="right", size="small", gap=3)
