@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.22pt" height="232.18pt" viewBox="0 0 313.22 232.18">
 <!-- figure r1-03-two-frames from figs/R1/r1-03-two-frames.py, function two_frames; fig:tdl-two-frames -->
-<metadata id="m3-figure">{"name": "r1-03-two-frames", "source": "figs/R1/r1-03-two-frames.py", "function": "two_frames", "labels": ["fig:tdl-two-frames"], "sha256": "c562e329dadd3e8275fa1ae3f5411830eed1ba987447487d25f69f06170a9ab9", "alt": "Two panels side by side on one scale. In the first, the frame of the ground, a tall column of air 15 kilometres high stands on the ground, with a muon at its top falling at 0.994 c. Its clock reads 0 at the top and 5.6 microseconds when it reaches the ground, while the clocks of the ground count 50.3 microseconds for the fall. In the second, the frame of the muon, the column of air is only 1.67 kilometres high, a ninth of the first, and moves up at 0.994 c towards the muon, which stays at its top. The muon clock again goes from 0 to 5.6 microseconds by the time the ground arrives."}</metadata>
+<metadata id="m3-figure">{"name": "r1-03-two-frames", "source": "figs/R1/r1-03-two-frames.py", "function": "two_frames", "labels": ["fig:tdl-two-frames"], "sha256": "ac1b4ea484327a94d05331d6261a3171b2b2557b40b5cace66761001bdbd5eb5", "alt": "Two panels side by side on one scale. In the first, the frame of the ground, a tall column of air 15 kilometres high stands on the ground, with a muon at its top falling at 0.994 c. Its clock reads 0 at the top and 5.6 microseconds when it reaches the ground, while the clocks of the ground count 50.3 microseconds for the fall. In the second, the frame of the muon, the column of air is only 1.67 kilometres high, a ninth of the first, and moves up at 0.994 c towards the muon, which stays at its top. The muon clock again goes from 0 to 5.6 microseconds by the time the ground arrives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,9 +121,9 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 101.75 -6.21 C 101.75 -4.45 100.32 -3.02 98.56 -3.02 C 96.8 -3.02 95.37 -4.45 95.37 -6.21 C 95.37 -7.97 96.8 -9.4 98.56 -9.4 C 100.32 -9.4 101.75 -7.97 101.75 -6.21 Z M 101.75 -6.21 " transform="matrix(0.996, 0, 0, -0.996, -36.731, 0.059)"/>
 <path fill="#a1381b" d="M 64.66 179.29 C 64.66 177.53 63.24 176.11 61.48 176.11 C 59.73 176.11 58.31 177.53 58.31 179.29 C 58.31 181.04 59.73 182.46 61.48 182.46 C 63.24 182.46 64.66 181.04 64.66 179.29 Z M 64.66 179.29 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="56.57" y="98.351"/>
-<use xlink:href="#glyph-0-1" x="60.654" y="98.351"/>
-<use xlink:href="#glyph-0-2" x="63.075" y="98.351"/>
+<use xlink:href="#glyph-0-0" x="84.301" y="116.204"/>
+<use xlink:href="#glyph-0-1" x="88.384" y="116.204"/>
+<use xlink:href="#glyph-0-2" x="90.806" y="116.204"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-0" x="69.104" y="8.925"/>

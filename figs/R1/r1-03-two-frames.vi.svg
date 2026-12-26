@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.54pt" height="232.14pt" viewBox="0 0 315.54 232.14">
 <!-- figure r1-03-two-frames from figs/R1/r1-03-two-frames.py, function two_frames; fig:tdl-two-frames -->
-<metadata id="m3-figure">{"name": "r1-03-two-frames", "source": "figs/R1/r1-03-two-frames.py", "function": "two_frames", "labels": ["fig:tdl-two-frames"], "sha256": "c562e329dadd3e8275fa1ae3f5411830eed1ba987447487d25f69f06170a9ab9", "sidecar": "6be030611a7c1e274a474f2a0ed13116132ba0be519b403ce1450d1327fddf19", "alt": "Two panels side by side on one scale. In the first, the frame of the ground, a tall column of air 15 kilometres high stands on the ground, with a muon at its top falling at 0.994 c. Its clock reads 0 at the top and 5.6 microseconds when it reaches the ground, while the clocks of the ground count 50.3 microseconds for the fall. In the second, the frame of the muon, the column of air is only 1.67 kilometres high, a ninth of the first, and moves up at 0.994 c towards the muon, which stays at its top. The muon clock again goes from 0 to 5.6 microseconds by the time the ground arrives."}</metadata>
+<metadata id="m3-figure">{"name": "r1-03-two-frames", "source": "figs/R1/r1-03-two-frames.py", "function": "two_frames", "labels": ["fig:tdl-two-frames"], "sha256": "ac1b4ea484327a94d05331d6261a3171b2b2557b40b5cace66761001bdbd5eb5", "sidecar": "6be030611a7c1e274a474f2a0ed13116132ba0be519b403ce1450d1327fddf19", "alt": "Two panels side by side on one scale. In the first, the frame of the ground, a tall column of air 15 kilometres high stands on the ground, with a muon at its top falling at 0.994 c. Its clock reads 0 at the top and 5.6 microseconds when it reaches the ground, while the clocks of the ground count 50.3 microseconds for the fall. In the second, the frame of the muon, the column of air is only 1.67 kilometres high, a ninth of the first, and moves up at 0.994 c towards the muon, which stays at its top. The muon clock again goes from 0 to 5.6 microseconds by the time the ground arrives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,16 +142,16 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 101.75 -6.21 C 101.75 -4.45 100.32 -3.02 98.56 -3.02 C 96.8 -3.02 95.37 -4.45 95.37 -6.21 C 95.37 -7.97 96.8 -9.4 98.56 -9.4 C 100.32 -9.4 101.75 -7.97 101.75 -6.21 Z M 101.75 -6.21 " transform="matrix(0.996, 0, 0, -0.996, -34.22, 0.055)"/>
 <path fill="#a1381b" d="M 67.16 179.25 C 67.16 177.5 65.73 176.07 63.98 176.07 C 62.22 176.07 60.8 177.5 60.8 179.25 C 60.8 181 62.22 182.43 63.98 182.43 C 65.73 182.43 67.16 181 67.16 179.25 Z M 67.16 179.25 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="45.366" y="97.54"/>
-<use xlink:href="#glyph-0-1" x="49.94" y="97.54"/>
-<use xlink:href="#glyph-0-2" x="54.746" y="97.54"/>
-<use xlink:href="#glyph-0-3" x="59.248" y="97.54"/>
-<use xlink:href="#glyph-0-4" x="64.09" y="97.54"/>
+<use xlink:href="#glyph-0-0" x="86.791" y="115.389"/>
+<use xlink:href="#glyph-0-1" x="91.365" y="115.389"/>
+<use xlink:href="#glyph-0-2" x="96.171" y="115.389"/>
+<use xlink:href="#glyph-0-3" x="100.673" y="115.389"/>
+<use xlink:href="#glyph-0-4" x="105.515" y="115.389"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="70.79" y="97.54"/>
-<use xlink:href="#glyph-0-1" x="75.364" y="97.54"/>
-<use xlink:href="#glyph-0-5" x="80.17" y="97.54"/>
+<use xlink:href="#glyph-0-0" x="112.215" y="115.389"/>
+<use xlink:href="#glyph-0-1" x="116.789" y="115.389"/>
+<use xlink:href="#glyph-0-5" x="121.595" y="115.389"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-0" x="71.596" y="8.92"/>

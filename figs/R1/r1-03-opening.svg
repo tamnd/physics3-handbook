@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.62pt" height="217.68pt" viewBox="0 0 281.62 217.68">
 <!-- figure r1-03-opening from figs/R1/r1-03-opening.py, function opening; fig:tdl-opening -->
-<metadata id="m3-figure">{"name": "r1-03-opening", "source": "figs/R1/r1-03-opening.py", "function": "opening", "labels": ["fig:tdl-opening"], "sha256": "dfa5c6d426360a110ffe697a12899ff3481603bbac268c95076f7d8645d51f14", "alt": "A side view of the air above the ground, with heights to scale. Near the top, 15 kilometres up, a proton coming in from the upper left hits a nucleus of the air. Four short tracks of charged pions spread down from the collision, and each ends where its pion decays into a muon. Four long muon tracks continue down, spreading a little, to the ground, where some of them pass through a detector. A dimension line on the left marks the 15 kilometres. Beside the collision a short thick bar, about a twentieth of that height, marks 660 metres, the distance light covers in the mean life of a muon at rest, 2.2 microseconds."}</metadata>
+<metadata id="m3-figure">{"name": "r1-03-opening", "source": "figs/R1/r1-03-opening.py", "function": "opening", "labels": ["fig:tdl-opening"], "sha256": "52d0ed3ffc863401029248dac1300f57eee95853b8b4c5c42941d9b0c150e316", "alt": "A side view of the air above the ground, with heights to scale. Near the top, 15 kilometres up, a proton coming in from the upper left hits a nucleus of the air. Four short tracks of charged pions spread down from the collision, and each ends where its pion decays into a muon. Four long muon tracks continue down, spreading a little, to the ground, where some of them pass through a detector. A dimension line on the left marks the 15 kilometres. Beside the collision a short thick bar, about a twentieth of that height, marks 660 metres, the distance light covers in the mean life of a muon at rest, 2.2 microseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -171,7 +171,7 @@
 <path clip-rule="nonzero" d="M 249 201 L 267 201 L 267 217.36 L 249 217.36 Z M 249 201 "/>
 </clipPath>
 <clipPath id="clip-28">
-<path clip-rule="nonzero" d="M 95 185 L 161 185 L 161 217.36 L 95 217.36 Z M 95 185 "/>
+<path clip-rule="nonzero" d="M 121 185 L 188 185 L 188 217.36 L 121 217.36 Z M 121 185 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 59.1 -206.53 L 312.89 -206.53 " transform="matrix(0.999, 0, 0, -0.999, -51.205, 0.933)"/>
@@ -259,9 +259,9 @@
 <g clip-path="url(#clip-27)">
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 312.89 -206.53 L 307.28 -214.56 " transform="matrix(0.999, 0, 0, -0.999, -51.205, 0.933)"/>
 </g>
-<path fill="#ffffff" d="M 145.86 207.16 L 146.36 207.11 L 146.85 206.91 L 147.27 206.6 L 147.58 206.17 L 147.78 205.69 L 147.86 205.18 L 147.86 199.83 L 147.78 199.32 L 147.58 198.84 L 147.27 198.42 L 146.85 198.11 L 146.36 197.91 L 145.86 197.82 L 109.85 197.82 L 109.31 197.91 L 108.83 198.11 L 108.44 198.42 L 108.1 198.84 L 107.9 199.32 L 107.84 199.83 L 107.84 205.18 L 107.9 205.69 L 108.1 206.17 L 108.44 206.6 L 108.83 206.91 L 109.31 207.11 L 109.85 207.16 Z M 145.86 207.16 "/>
+<path fill="#ffffff" d="M 172.52 207.16 L 173.06 207.11 L 173.54 206.91 L 173.93 206.6 L 174.25 206.17 L 174.47 205.69 L 174.53 205.18 L 174.53 199.83 L 174.47 199.32 L 174.25 198.84 L 173.93 198.42 L 173.54 198.11 L 173.06 197.91 L 172.52 197.82 L 136.52 197.82 L 136 197.91 L 135.52 198.11 L 135.1 198.42 L 134.79 198.84 L 134.59 199.32 L 134.5 199.83 L 134.5 205.18 L 134.59 205.69 L 134.79 206.17 L 135.1 206.6 L 135.52 206.91 L 136 207.11 L 136.52 207.16 Z M 172.52 207.16 "/>
 <g clip-path="url(#clip-28)">
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 197.35 -206.53 L 197.86 -206.48 L 198.34 -206.28 L 198.77 -205.97 L 199.08 -205.54 L 199.28 -205.06 L 199.36 -204.55 L 199.36 -199.19 L 199.28 -198.68 L 199.08 -198.2 L 198.77 -197.78 L 198.34 -197.46 L 197.86 -197.27 L 197.35 -197.18 L 161.29 -197.18 L 160.75 -197.27 L 160.27 -197.46 L 159.88 -197.78 L 159.54 -198.2 L 159.34 -198.68 L 159.28 -199.19 L 159.28 -204.55 L 159.34 -205.06 L 159.54 -205.54 L 159.88 -205.97 L 160.27 -206.28 L 160.75 -206.48 L 161.29 -206.53 Z M 197.35 -206.53 " transform="matrix(0.999, 0, 0, -0.999, -51.205, 0.933)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 224.05 -206.53 L 224.59 -206.48 L 225.07 -206.28 L 225.47 -205.97 L 225.78 -205.54 L 226.01 -205.06 L 226.06 -204.55 L 226.06 -199.19 L 226.01 -198.68 L 225.78 -198.2 L 225.47 -197.78 L 225.07 -197.46 L 224.59 -197.27 L 224.05 -197.18 L 188 -197.18 L 187.48 -197.27 L 187 -197.46 L 186.58 -197.78 L 186.27 -198.2 L 186.07 -198.68 L 185.98 -199.19 L 185.98 -204.55 L 186.07 -205.06 L 186.27 -205.54 L 186.58 -205.97 L 187 -206.28 L 187.48 -206.48 L 188 -206.53 Z M 224.05 -206.53 " transform="matrix(0.999, 0, 0, -0.999, -51.205, 0.933)"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 129.24 -6.21 L 173.54 -32.78 " transform="matrix(0.999, 0, 0, -0.999, -51.205, 0.933)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.856, 0.514, 0.514, -0.856, 120.486, 32.71)"/>
@@ -287,16 +287,16 @@
 <path fill="#1f2328" d="M 130.92 58.42 C 130.92 57.54 130.2 56.83 129.32 56.83 C 128.45 56.83 127.73 57.54 127.73 58.42 C 127.73 59.3 128.45 60.01 129.32 60.01 C 130.2 60.01 130.92 59.3 130.92 58.42 Z M 130.92 58.42 "/>
 <path fill="#1f2328" d="M 133.52 58.08 C 133.52 57.2 132.81 56.49 131.93 56.49 C 131.05 56.49 130.34 57.2 130.34 58.08 C 130.34 58.96 131.05 59.67 131.93 59.67 C 132.81 59.67 133.52 58.96 133.52 58.08 Z M 133.52 58.08 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="153.519" y="205.561"/>
-<use xlink:href="#glyph-0-1" x="158.049" y="205.561"/>
-<use xlink:href="#glyph-0-2" x="162.051" y="205.561"/>
-<use xlink:href="#glyph-0-1" x="164.881" y="205.561"/>
+<use xlink:href="#glyph-0-0" x="180.183" y="205.561"/>
+<use xlink:href="#glyph-0-1" x="184.713" y="205.561"/>
+<use xlink:href="#glyph-0-2" x="188.715" y="205.561"/>
+<use xlink:href="#glyph-0-1" x="191.544" y="205.561"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="168.945" y="205.561"/>
-<use xlink:href="#glyph-0-2" x="172.777" y="205.561"/>
-<use xlink:href="#glyph-0-4" x="175.607" y="205.561"/>
-<use xlink:href="#glyph-0-5" x="180.119" y="205.561"/>
+<use xlink:href="#glyph-0-3" x="195.609" y="205.561"/>
+<use xlink:href="#glyph-0-2" x="199.441" y="205.561"/>
+<use xlink:href="#glyph-0-4" x="202.27" y="205.561"/>
+<use xlink:href="#glyph-0-5" x="206.783" y="205.561"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="48.534" y="8.689"/>
