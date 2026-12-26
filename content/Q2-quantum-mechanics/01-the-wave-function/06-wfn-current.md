@@ -75,7 +75,7 @@ $$ \Psi^*\frac{\partial \Psi}{\partial x} = ik\left(|A|^2 - |B|^2 + AB^*e^{2ikx}
 The last two terms are complex conjugates with opposite signs, so together they are imaginary. Times $ik$ they are real, and they drop out of $j$. So
 $$ j = \frac{\hbar k}{m}\left(|A|^2 - |B|^2\right) = v\left(|A|^2 - |B|^2\right) : $$
 the current of the one beam minus that of the other. Let there be a million electrons for each metre on the way in, and a quarter of a million on the way back. Then
-$$ j = v \times (1.00 - 0.25) \times \qty{1e6}{m^-1} = \qty{1.41e12}{s^-1} . $$
+$$ j = v \times \frac{3}{4} \times \qty{1e6}{m^-1} = \qty{1.41e12}{s^-1} . $$
 Three quarters of the electrons go through the wall.
 :::
 
