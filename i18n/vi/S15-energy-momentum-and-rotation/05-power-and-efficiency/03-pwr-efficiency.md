@@ -1,7 +1,7 @@
 ---
 title: Hiệu suất
 source: content/S15-energy-momentum-and-rotation/05-power-and-efficiency/03-pwr-efficiency.md
-source_hash: "f6719f29"
+source_hash: "6680f361"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \eta = \frac{E_\text{out}}{E_\text{in}} . $$ {#eq:pwr-efficiency}
 Máy chạy đều nhận năng lượng vào và trả năng lượng có ích ra trong cùng khoảng thời gian $\Delta t$. Chia cả tử số và mẫu số của @eq:pwr-efficiency cho $\Delta t$, tỉ số vẫn giữ nguyên. Vậy hiệu suất cũng là công suất có ích đi ra chia cho công suất đi vào:
 $$ \eta = \frac{P_\text{out}}{P_\text{in}} . $$ {#eq:pwr-efficiency-power}
 
-Máy có thể trả ra năng lượng có ích nhiều hơn năng lượng nhận vào không? Theo @law:cen-energy, năng lượng rời máy chạy đều, gồm cả phần có ích và phần hao phí, bằng năng lượng đi vào máy. Phần có ích không thể lớn hơn toàn bộ, nên $\eta$ không bao giờ lớn hơn 1. Mọi máy thật đều nóng lên một chút, nên hiệu suất của máy thật luôn nhỏ hơn 1.
+Máy có thể trả ra năng lượng có ích nhiều hơn năng lượng nhận vào không? Theo @law:cen-energy, năng lượng rời máy chạy đều, gồm cả phần có ích và phần hao phí, bằng năng lượng đi vào máy. Phần có ích không thể lớn hơn toàn bộ, nên $\eta$ không bao giờ lớn hơn 1. Mọi máy thật khi sinh công đều nóng lên một chút, nên hiệu suất của nó luôn nhỏ hơn 1.
 
 ::: example ex:pwr-motor (Động cơ điện nâng vật)
 Động cơ điện nâng vật \qty{10}{kg} lên cao \qty{2.0}{m} với tốc độ không đổi, @fig:pwr-ex-motor. Trong \qty{4.0}{s}, động cơ nhận \qty{300}{J} năng lượng từ nguồn điện. Tìm hiệu suất, công suất đầu vào và công suất có ích đầu ra của động cơ.

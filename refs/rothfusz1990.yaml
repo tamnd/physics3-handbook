@@ -1,0 +1,11 @@
+key: rothfusz1990
+type: report
+authors: [Lans P. Rothfusz]
+title: "The heat index \"equation\" (or, more than you ever wanted to know about heat index)"
+publisher: National Weather Service, Southern Region Headquarters
+address: Fort Worth, TX
+year: 1990
+number: Technical Attachment SR 90-23
+url: https://www.weather.gov/media/ffc/ta_htindx.PDF
+open: true
+note: The regression in the temperature and the relative humidity that fits the heat index tables of Steadman to within 1.3 °F. B1 Chapter 11 uses it through the page of the Weather Prediction Center.
