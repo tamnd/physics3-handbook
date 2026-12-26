@@ -26,7 +26,7 @@ def lab_slide(a, b):
     y1, y2 = 1.21, 1.04
     b.segment((10 * k, y1), (57 * k, y1), color="white", width=1.4)
     b.segment((18 * k, y2), (65 * k, y2), color="white", width=1.4)
-    for x, y, name in ((14, y1, "1"), (37.5, (y1 + y2) / 2, r"1\text{ + }2"), (61, y2, "2")):
+    for x, y, name in ((14, y1, "1"), (37.5, (y1 + y2) / 2, "1, 2"), (61, y2, "2")):
         b.circle((x * k, y), 0.2, color="series2", width=style.VECTOR)
         b.label((x * k, y + 0.2), name, pos="above", color="white", size="footnotesize", gap=3)
     b.caption = "slide"
