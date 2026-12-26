@@ -1,5 +1,5 @@
 # A1, chapter 13, fig:exo-transit (sec:exo-transits). A planet crosses the disk of its star, with the light curve
-# below. The reader sets the ratio of the radii k = R_p / R_star, the impact parameter b and the limb darkening u of the
+# below. You set the ratio of the radii k = R_p / R_star, the impact parameter b and the limb darkening u of the
 # linear law. The period is 3 d and a / R_star = 10, as in exr:exo-program.
 inputs:
   - key: k

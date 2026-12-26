@@ -66,11 +66,11 @@ def gallery(a, b, c, d, e):
     d.caption = "$n = 5$"
     # (e) a rigid body and three of its points
     t = np.linspace(0, 2 * math.pi, 120)
-    rr = 0.36 + 0.05 * np.cos(3 * t) + 0.03 * np.sin(2 * t)
+    rr = 0.44 + 0.06 * np.cos(3 * t) + 0.035 * np.sin(2 * t)
     blob = np.stack([0.5 + rr * np.cos(t), 0.62 + 0.9 * rr * np.sin(t)], axis=1)
     e.path(blob, color="ink", width=ph.PART, closed=True, fill=tint("muted", 0.86))
-    A, B, C = np.array([0.3, 0.5]), np.array([0.7, 0.55]), np.array([0.5, 0.85])
+    A, B, C = np.array([0.4, 0.57]), np.array([0.6, 0.57]), np.array([0.5, 0.73])
     e.polygon([A, B, C], color="ink", width=style.CTRL, dash="dashed")
-    for P, name, pos in ((A, "A", "left"), (B, "B", "right"), (C, "C", "right")):
+    for P, name, pos in ((A, "A", "below"), (B, "B", "below"), (C, "C", "above")):
         e.point(P, name, pos=pos)
     e.caption = "$n = 6$"

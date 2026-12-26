@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-06-exr-push.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$F\;(\mathrm{N})$': '$F\;(\mathrm{N})$'
+'A graph of force F in newtons, from 0 to 80, against time t in seconds, from 0 to 1.2. The force rises in a straight line from 0 at 0 s to 60 N at 0.4 s, stays at 60 N until 1.0 s, and then drops straight down to 0. The area under the graph is shaded. A dashed vertical line at 0.4 s splits it into a triangle on the left and a rectangle on the right, and a dashed line from the F axis marks 60 N.': 'Đồ thị lực F tính bằng niutơn, từ 0 đến 80, theo thời gian t tính bằng giây, từ 0 đến 1,2. Lực tăng theo đường thẳng từ 0 lúc 0 s đến 60 N lúc 0,4 s, giữ ở 60 N đến 1,0 s, rồi giảm thẳng xuống 0. Phần diện tích dưới đồ thị được tô màu. Một đường thẳng đứng nét đứt ở 0,4 s chia phần đó thành một tam giác bên trái và một hình chữ nhật bên phải, và một đường nét đứt từ trục F đánh dấu 60 N.'

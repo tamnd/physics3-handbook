@@ -1,0 +1,76 @@
+# M3, chapter 2, fig:lag-parting. The double pendulum of two equal rulers of 0.30 m, by @eq:lag-rulers. The reader
+# sets the angles theta_1 and theta_2 of the start, from rest, and the time t; a ghost starts 0.1 degrees away in the
+# lower ruler. The figure gives the two angles at the time t, wrapped to (-180, 180] degrees, and the drift, the larger
+# of the two angles between the run and the ghost. From small angles the drift stays small, the regular swings of
+# section 03; from large ones it grows to tens of degrees within seconds. At the start values, 90 and 90 degrees at 4 s, it
+# is the solid run of the still picture, figs/M3/m3-02-parting.py, near its end.
+inputs:
+  - key: a1
+    label:
+      en: "Upper ruler at the start, <var>θ</var><sub>1</sub> (°)"
+      vi: "Thước trên lúc đầu, <var>θ</var><sub>1</sub> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 90
+  - key: a2
+    label:
+      en: "Lower ruler at the start, <var>θ</var><sub>2</sub> (°)"
+      vi: "Thước dưới lúc đầu, <var>θ</var><sub>2</sub> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 90
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 10
+    step: 0.05
+    start: 4
+readout:
+  - key: th1
+    label: "<var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 1
+  - key: th2
+    label: "<var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 1
+  - key: D
+    label:
+      en: "drift from the ghost"
+      vi: "độ lệch so với bóng mờ"
+    unit: "°"
+    digits: 2
+say:
+  together:
+    en: "The ghost stays on the rulers: the two runs differ by {D}°. A small error in the start stays small."
+    vi: "Bóng mờ vẫn trùng với hai thước: hai lần chạy chỉ lệch nhau {D}°. Một sai số nhỏ lúc đầu vẫn nhỏ."
+  apart:
+    en: "The ghost is drifting away from the rulers: the two runs now differ by {D}°, far more than the 0.1° of the start."
+    vi: "Bóng mờ đang tách khỏi hai thước: hai lần chạy giờ lệch nhau {D}°, lớn hơn nhiều so với 0,1° lúc đầu."
+  parted:
+    en: "The two runs have parted: they differ by {D}°. A start known to 0.1° no longer tells where the rulers are."
+    vi: "Hai lần chạy đã tách rời: chúng lệch nhau {D}°. Biết điểm xuất phát chính xác đến 0,1° cũng không còn cho biết hai thước ở đâu."
+# The checks at t = 0 put each start slider at its ends; the ghost is then 0.1 degrees away. At rest at the bottom the
+# run stays there and the ghost swings by less than 0.1 degrees. From 90 and 90 degrees the drift grows from 0.13
+# degrees at 1 s to 22 degrees at 4 s; from 120 and 120 degrees it passes 30 degrees before 2 s.
+checks:
+  - in: {a1: 0, a2: 90, t: 0}
+    out: {th1: 0, th2: 90, say: together}
+  - in: {a1: 180, a2: 90, t: 0}
+    out: {th1: 180, th2: 90, say: together}
+  - in: {a1: 90, a2: 0, t: 0}
+    out: {th1: 90, th2: 0, say: together}
+  - in: {a1: 90, a2: 180, t: 0}
+    out: {th1: 90, th2: 180, say: together}
+  - in: {a1: 0, a2: 0, t: 10}
+    out: {th1: 0, th2: 0, D: 0.05498421083176531, say: together}
+  - in: {a1: 90, a2: 90, t: 1}
+    out: {th1: -5.354464972648158, th2: -82.3617216807049, D: 0.12811247638945433, say: together}
+  - in: {a1: 90, a2: 90, t: 4}
+    out: {th1: 96.66482032981432, th2: -40.86768992409091, D: 21.819548357293343, say: apart}
+  - in: {a1: 120, a2: 120, t: 2}
+    out: {th1: -123.55100090012868, th2: -10.81428488658753, D: 68.25029599492916, say: parted}

@@ -1,0 +1,12 @@
+key: gao1992
+type: report
+authors: [US General Accounting Office]
+last_names: [US General Accounting Office]
+title: "Patriot Missile Defense: Software Problem Led to System Failure at Dhahran, Saudi Arabia"
+publisher: US General Accounting Office, Information Management and Technology Division
+address: Washington, DC
+year: 1992
+number: GAO/IMTEC-92-26, B-247094
+url: https://www.gao.gov/products/imtec-92-26
+open: true
+note: The report, dated 4 February 1992, on the Scud that struck Dhahran on 25 February 1991. It explains how the clock of the battery counted tenths of a second and multiplied the count by 1/10 held in 24 bits. Its Appendix II tabulates the error of the time and the shift of the range gate after 0 to 100 hours of running. F5 Chapter 2 opens with it and rebuilds the table.

@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-02-coach.py in Vietnamese.
+'(a)~frame of the coach': '(a)~hệ quy chiếu của toa'
+'(b)~frame of the platform': '(b)~hệ quy chiếu của sân ga'
+'rear': 'sau'
+'front': 'trước'
+'Two panels, one above the other, each with three moments of the coach, top to bottom. In the first, in the frame of the coach, the coach is at rest: at t equal to 0 the lamp flashes, at 20.0 nanoseconds two pulses are halfway to the doors, and at 40.0 nanoseconds they reach both doors at once. In the second, in the frame of the platform, the coach moves to the right at 0.6 c: at t equal to 0 the lamp flashes, at 25.0 nanoseconds the left pulse meets the rear door, which has come toward it, and at 100.1 nanoseconds the right pulse catches the front door, which has run away from it.': 'Hai khung, khung này trên khung kia, mỗi khung có ba thời điểm của toa tàu, từ trên xuống dưới. Ở khung thứ nhất, trong hệ quy chiếu của toa, toa đứng yên: lúc t bằng 0 ngọn đèn lóe sáng, lúc 20,0 nanô giây hai xung sáng đi được nửa đường tới hai cửa, và lúc 40,0 nanô giây chúng tới cả hai cửa cùng một lúc. Ở khung thứ hai, trong hệ quy chiếu của sân ga, toa chuyển động sang phải với tốc độ 0,6 c: lúc t bằng 0 ngọn đèn lóe sáng, lúc 25,0 nanô giây xung bên trái gặp cửa sau, cửa đã tiến lại đón nó, và lúc 100,1 nanô giây xung bên phải đuổi kịp cửa trước, cửa đã chạy xa khỏi nó.'
