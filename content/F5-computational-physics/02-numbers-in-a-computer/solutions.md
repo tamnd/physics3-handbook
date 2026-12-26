@@ -29,6 +29,19 @@ title: Solutions
 3. The sum that a term meets is about the size of the terms not yet added, near $1/k$. A term $1/k^2$ is then $1/k$ of the sum, at least $10^{-6}$ for $k \le 10^6$. Half the relative gap of `float32` is $2^{-24} = 6.0 \times 10^{-8}$, so no term is rounded away.
 :::
 
+::: answer chk:flt-cancellation
+1. About six. The condition number is near $2 \times 10^{10}$, so the error of the difference can reach $2 \times 10^{10} \times 10^{-16} = 2 \times 10^{-6}$ of its value.
+2. Only $x = 10^{-3}$. There @eq:flt-cos-error gives $\epsilon_\mathrm{m}/(2x^2) = 1.1 \times 10^{-10}$, so about ten digits are right. At $x = 10^{-7}$ it gives $1.1 \times 10^{-2}$, two digits.
+3. $q = (10^6 + \sqrt{10^{12} - 4})/2$ is $10^6$ to many digits, so the small root is $1/q = 1.00 \times 10^{-6}$.
+4. A shared relative error $\delta$ enters @eq:flt-diff as $x\delta - y\delta = (x - y)\delta$, so the relative error of the difference is $\delta$ itself. Only the part of the errors that differs is multiplied by $\kappa$.
+:::
+
+::: answer chk:flt-units
+1. The unit is $\sqrt{0.25/9.80665}\ \mathrm{s} = 0.15967$ s, half that of the rod of 1 m. The period is $2\pi \times 0.15967 = 1.0032$ s.
+2. $1000\,\tau = 2.151 \times 10^{-9}$ s, about 2 ns.
+3. No. In that unit the two terms become 1 and $1/(1 + h/R)$. They are as close as before, and $\kappa = 2R/h$ does not change. Only the form without the subtraction helps.
+:::
+
 ## Integers and floats
 
 ::: answer exr:flt-predict-check
@@ -95,4 +108,66 @@ $1 = 1.0 \times 2^{0}$: sign 0, $e = 1023$, fraction 0. $-0.75 = -1.5 \times 2^{
 
 ::: solution exr:flt-walk-ratio
 (a) $\hat S_k \approx k \bar x$, so the bound is $\tfrac12\epsilon_\mathrm{m} \bar x \sum_{k=2}^{n} k \approx \tfrac12\epsilon_\mathrm{m} \bar x\, n^2/2 = \epsilon_\mathrm{m} n^2 \bar x/4$. (b) $\sum_{k=2}^{n} (\epsilon_\mathrm{m} k \bar x)^2/12 \approx \epsilon_\mathrm{m}^2 \bar x^2 n^3/36$, whose square root is $\epsilon_\mathrm{m} \bar x\, n^{3/2}/6$. (c) The ratio is $\tfrac32 \sqrt{n}$. Both the bound and the estimate are proportional to the gaps, so a common factor in the gaps cancels. For $n = 10^6$ the ratio is 1500. The run of @sec:flt-roundoff gives $1.894 \times 10^{-5}/1.247 \times 10^{-8} = 1519$; there the gaps are powers of 2, not exactly proportional to $\hat S_k$.
+:::
+
+## Cancellation and reduced units
+
+::: answer exr:flt-expm1
+(a) `math.Exp(x) - 1` is off by $-9.70 \times 10^{-12}$, $8.27 \times 10^{-8}$ and $8.89 \times 10^{-5}$ of its value; `math.Expm1` is right to all digits printed. (b) The bound is $\epsilon_\mathrm{m}/(2x)$: $1.1 \times 10^{-11}$, $1.1 \times 10^{-6}$ and $1.1 \times 10^{-4}$. (c) $x = 1.600 \times 10^{-10}$, and the bound is $6.9 \times 10^{-7}$.
+:::
+
+::: solution exr:flt-expm1
+(a) The program prints $1.0000050000069649 \times 10^{-5}$, $1.000000082740371 \times 10^{-10}$ and $1.000088900582341 \times 10^{-12}$ for `math.Exp(x) - 1`. The series gives $1.0000050000166667 \times 10^{-5}$, $1.00000000005 \times 10^{-10}$ and $1.0000000000005 \times 10^{-12}$, so the relative errors are $-9.70 \times 10^{-12}$, $8.27 \times 10^{-8}$ and $8.89 \times 10^{-5}$. `math.Expm1` returns the series value to every digit printed.
+
+(b) Take $\hat x = e^x(1 + \delta)$ and $\hat y = 1$, which is exact. A correctly rounded $e^x$ slightly above 1 has $\lvert e^x \delta \rvert \le \tfrac12\epsilon_\mathrm{m}$, half the gap above 1. The subtraction of 1 is exact by the lemma of Sterbenz. @eq:flt-diff then gives the relative error $e^x\delta/(e^x - 1)$, at most $\tfrac12\epsilon_\mathrm{m}/x$ for small $x$. That is $1.1 \times 10^{-11}$, $1.1 \times 10^{-6}$ and $1.1 \times 10^{-4}$ for the three values, and each error found lies within its bound.
+
+(c) $k_\mathrm{B}T = 1.380649 \times 10^{-23} \times 300 = 4.141947 \times 10^{-21}$ J and $h\nu = 6.62607015 \times 10^{-31}$ J, so $x = 1.5997 \times 10^{-10}$. The relative error of $e^x - 1$ computed with `math.Exp` can reach $\tfrac12\epsilon_\mathrm{m}/x = 6.9 \times 10^{-7}$, and the noise power inherits it, so only about six digits are safe. With `math.Expm1` the result agrees with $k_\mathrm{B}T(1 - x/2) = 4.141947 \times 10^{-21}$ W/Hz to every digit.
+:::
+
+::: answer exr:flt-variance
+(a) $-512$ Hz², which is impossible for a variance. (b) $0.0233334$ Hz². (c) $\sum x_k^2 = 8.67 \times 10^{18}$, where the gap is 1024, far larger than the true $\sum (x_k - \bar x)^2 = 0.047$. (d) $0.0233334$ Hz²; a shift leaves the variance unchanged, and subtracting $x_1$ is exact.
+:::
+
+::: solution exr:flt-variance
+(a) The sum of squares is $8.670000002380001 \times 10^{18}$ and $(\sum x_k)^2/3$ is $8.670000002380002 \times 10^{18}$. They differ by one gap, $-1024$, and $s^2 = -1024/2 = -512$ Hz².
+
+(b) The mean is $1\,700\,000\,000.2333336$ Hz. The squares of the deviations add to 0.0466667, and $s^2 = 0.02333336$ Hz². This is the exact variance of the three stored numbers to ten digits. It differs from that of the decimals, 0.02333333 Hz². The reason is that each reading was rounded to a multiple of the gap $2^{-22} = 2.4 \times 10^{-7}$ Hz near $1.7 \times 10^9$ when it was stored.
+
+(c) Between $2^{62}$ and $2^{63}$ the gap of `float64` is $2^{10} = 1024$. Each of the two large terms is rounded to a multiple of it. So their difference is a multiple of 1024, while the true difference is 0.047. With @eq:flt-kappa, $\kappa = 2 \times 8.67 \times 10^{18}/0.047 = 3.7 \times 10^{20}$, and no digit survives.
+
+(d) The shifted values are 0, 0.1000001 and 0.3000002. Each subtraction of $x_1$ is exact, by the lemma of Sterbenz, and the variance of $x_k - c$ equals that of $x_k$ for any constant $c$. The sums are now small, so the one-pass formula loses almost nothing and gives $0.02333336$ Hz² again. Any value near the data serves as the shift.
+:::
+
+::: answer exr:flt-reduced-oscillator
+(a) See the solution. (b) One, $\zeta$. (c) The unit is 0.063246 s and $\zeta = 0.047434$; 100 units last 6.3246 s.
+:::
+
+::: solution exr:flt-reduced-oscillator
+(a) Put $x = x_0 \tilde x$ and $t = \tilde t\sqrt{m/k}$. Each derivative with respect to $t$ is $\sqrt{k/m}$ times one with respect to $\tilde t$, so $\dot x = x_0\sqrt{k/m}\,\tilde x'$ and $\ddot x = x_0 (k/m)\, \tilde x''$. The equation becomes $k x_0 \tilde x'' + b x_0 \sqrt{k/m}\, \tilde x' + k x_0 \tilde x = 0$. Dividing by $k x_0$ gives $\tilde x'' + (b/\sqrt{mk})\, \tilde x' + \tilde x = 0$, which is the stated form with $2\zeta = b/\sqrt{mk}$. At $t = 0$, $x = x_0$, so $\tilde x(0) = 1$.
+
+(b) With $\tilde x(0) = 1$ and $\tilde x'(0) = 0$ only $\zeta$ is left. One family of curves, one for each $\zeta$, covers every damped spring.
+
+(c) $\sqrt{m/k} = \sqrt{0.2/50}$ s $= 0.063246$ s, and $\zeta = 0.3/(2\sqrt{0.2 \times 50}) = 0.3/6.3246 = 0.047434$. A run of 100 units lasts $100 \times 0.063246 = 6.3246$ s, about 16 periods.
+:::
+
+::: answer exr:flt-argon-state
+(a) $T^* = 0.7275$. (b) $n = 2.1036 \times 10^{28}$ m⁻³ and $\rho^* = 0.8268$. (c) $1.065\,\sigma$, a little less than $2^{1/6} = 1.122$.
+:::
+
+::: solution exr:flt-argon-state
+(a) $T^* = 87.3/120 = 0.7275$.
+
+(b) The mass of an atom is $39.948 \times 1.66053906660 \times 10^{-27}$ kg $= 6.6335 \times 10^{-26}$ kg. So $n = 1395.4/(6.6335 \times 10^{-26})$ m⁻³ $= 2.1036 \times 10^{28}$ m⁻³. With $\sigma^3 = 3.9304 \times 10^{-29}$ m³, $\rho^* = 0.8268$.
+
+(c) $n^{-1/3} = \rho^{*-1/3}\,\sigma = 1.065\,\sigma$. That is a little less than the distance $2^{1/6}\sigma = 1.122\,\sigma$ of the minimum, so each atom sits near the bottom of the wells of its neighbours. Both reduced numbers are of the order of 1, as @sec:flt-units promised.
+:::
+
+::: answer exr:flt-clock-fix
+(a) $4.66 \times 10^{-11}$ s, at tick 3 145 728 (87.38 h); 0 at 100 hours. (b) 32 digits, for a drift of 0.50 ms.
+:::
+
+::: solution exr:flt-clock-fix
+(a) `float64(n)` is exact, and the stored 0.1 is too large by $5.55 \times 10^{-17}$ of its value. So the exact product of the two is too large by at most $360000 \times 5.55 \times 10^{-17} = 2.0 \times 10^{-11}$ s. Rounding the product adds at most half a gap. Above $2^{18}$ s the gap is $2^{-34} = 5.82 \times 10^{-11}$ s, so half a gap is $2.91 \times 10^{-11}$ s. The sum of the two, $4.9 \times 10^{-11}$ s, bounds the error. The program finds the largest error, $4.66 \times 10^{-11}$ s, at tick $3 \times 2^{20} = 3\,145\,728$, after 87.38 hours. At 100 hours the product rounds to 360000 exactly. The error does not grow with the count, since there is one rounding, not one per tick.
+
+(b) The drift after 100 hours is $3.6 \times 10^6\, e$, so the part dropped must be $e < 2.78 \times 10^{-10}$. `ChoppedTenth` gives $e = 3.73 \times 10^{-10}$ for 29, 30 and 31 digits, a drift of 1.34 ms each. The remainder of $2^n$ divided by 10 runs through 2, 4, 8 and 6, so $e = (2^n \bmod 10)/(10 \times 2^n)$ falls unevenly. With 32 digits $e = 1.40 \times 10^{-10}$, and the drift is 0.50 ms.
 :::

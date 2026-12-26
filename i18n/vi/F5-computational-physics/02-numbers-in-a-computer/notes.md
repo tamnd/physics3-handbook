@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-computational-physics/02-numbers-in-a-computer/notes.md
-source_hash: "53ac0525"
+source_hash: "2abaeda4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Hội đồng điều tra Ariane 501 do nhà toán học Jacques-Louis Lions là
 
 ## Đi tiếp về đâu
 
-Nửa sau của chương này bàn về sự mất chữ số khi trừ hai số gần nhau. Sau đó nó đo mỗi đại lượng của một mô hình bằng những đơn vị hợp với mô hình. Cuối cùng nó dựng lại đồng hồ của Patriot trong một bài thực hành. Chương 3 dừng việc tìm nghiệm khi đoạn chứa nghiệm thu nhỏ tới khoảng cách giữa các số dấu phẩy động. Chương 4 tìm bước của đạo hàm số bằng cách cân bằng sai số của phương pháp với sai số làm tròn. Chương 6 gặp cùng mức sàn đó ở bước của một phương pháp tích phân. Chương 12 dùng bộ sinh số SplitMix64 của @sec:flt-roundoff để rút các số ngẫu nhiên. Mô hình làm tròn và sai số của một tổng được xét như toán học trong math3:C1.
+Chương 3 tìm cực tiểu của cặp Lennard-Jones tại $2^{1/6}\sigma$, trong các đơn vị rút gọn của @sec:flt-units. Chương 13 và 14 dựng mô hình của chúng trong đơn vị rút gọn, và Chương 14 mô phỏng argon của @sec:flt-units với cùng $\varepsilon$ và $\sigma$. Chương 3 dừng việc tìm nghiệm khi đoạn chứa nghiệm thu nhỏ tới khoảng cách giữa các số dấu phẩy động. Chương 4 tìm bước của đạo hàm số bằng cách cân bằng sai số của phương pháp với sai số làm tròn. Chương 6 gặp cùng mức sàn đó ở bước của một phương pháp tích phân. Chương 12 dùng bộ sinh số SplitMix64 của @sec:flt-roundoff để rút các số ngẫu nhiên. Mô hình làm tròn và sai số của một tổng được xét như toán học trong math3:C1.
 
 ## Các sách khác
 

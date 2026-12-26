@@ -184,6 +184,145 @@ assert f"{21 * EPS / 2:.3e}" == "2.331e-15" and f"{0.01 / math.sqrt(12):.5f}" ==
 D = decimal.Decimal
 assert toy_sums([D(1000), D("0.4"), D("0.4"), D("0.4")]) == (D(1000), D(1001))
 
+# Part 2: cancellation (section 4), reduced units (section 5) and the clocks of the lab (section 6)
+
+
+def one_minus_cos_exact(x):
+    """1 - cos x for the float x, to about 35 digits, by its series in decimal arithmetic."""
+    with decimal.localcontext() as ctx:
+        ctx.prec = 45
+        x2 = decimal.Decimal(x) ** 2
+        t = s = x2 / 2
+        k = 1
+        while abs(t) > s * decimal.Decimal(10) ** -40:
+            t = -t * x2 / ((2 * k + 1) * (2 * k + 2))
+            s += t
+            k += 1
+        return s
+
+
+def rel_err(got, exact):
+    """The relative error of the float got against the decimal exact."""
+    return float((decimal.Decimal(got) - exact) / exact)
+
+
+def one_minus_cos_half(x):
+    """1 - cos x as 2 sin²(x/2), as OneMinusCosHalf in cancel.go."""
+    s = math.sin(x / 2)
+    return 2 * s * s
+
+
+def small_root_exact(b):
+    """The small root of x² - b x + 1, 2/(b + sqrt(b² - 4)), to about 40 digits."""
+    with decimal.localcontext() as ctx:
+        ctx.prec = 50
+        d = decimal.Decimal(b)
+        return 2 / (d + (d * d - 4).sqrt())
+
+
+def roots_school(a, b, c):
+    """The roots by the formula of school, as RootsSchool in cancel.go."""
+    d = math.sqrt(b * b - 4 * a * c)
+    return (-b + d) / (2 * a), (-b - d) / (2 * a)
+
+
+def roots(a, b, c):
+    """The large and the small root, as Roots in cancel.go."""
+    q = -(b + math.copysign(math.sqrt(b * b - 4 * a * c), b)) / 2
+    return q / a, c / q
+
+
+GM_EARTH, R_EARTH = 3.986004418e14, 6.371e6   # m³/s² and m
+
+
+def climb_diff(h):
+    """The gain of potential energy per kilogram for a lift by h, as ClimbDiff in cancel.go."""
+    return GM_EARTH / R_EARTH - GM_EARTH / (R_EARTH + h)
+
+
+def climb(h):
+    """The same gain as GM h / (R (R + h)), as Climb in cancel.go."""
+    return GM_EARTH * h / (R_EARTH * (R_EARTH + h))
+
+
+def period(theta0):
+    """The period of a pendulum in units of sqrt(L/g), 2π/M(1, cos(θ0/2)), as Period in units.go."""
+    a, b = 1.0, math.cos(theta0 / 2)
+    while abs(a - b) > 1e-15 * a:
+        a, b = (a + b) / 2, math.sqrt(a * b)
+    return 2 * math.pi / a
+
+
+def lj(r):
+    """The Lennard-Jones potential 4(r⁻¹² - r⁻⁶) in units of ε, with r in units of σ, as LJ in units.go."""
+    s6 = 1 / (r * r * r * r * r * r)
+    return 4 * (s6 * s6 - s6)
+
+
+def clocks(hours):
+    """The errors in seconds of the four clocks of Clock in clock.go after each of the given hours: the count times
+    1/10 chopped after 23 binary digits, the count times the float32 nearest 1/10, and the sums of 1/10 in float32 and
+    float64, one addition a tick."""
+    n = int(round(max(hours) * 36000))
+    s32 = np.cumsum(np.full(n, 0.1, dtype=np.float32), dtype=np.float32)
+    s64 = np.cumsum(np.full(n, 0.1, dtype=np.float64))
+    v = chopped_tenth(23)[0]
+    t32 = float(np.float32(0.1))
+    out = []
+    for h in hours:
+        i = int(round(h * 36000))
+        t = i / 10
+        out.append((h, i * v - t, i * t32 - t, float(s32[i - 1]) - t, float(s64[i - 1]) - t))
+    return out
+
+
+def sum32_crossings(ks, hours=100):
+    """The hours of true time at which the float32 sum of 1/10, one addition a tick, first reaches 2^k s, for each
+    k in ks, and the step it adds a tick just above each 2^k."""
+    s32 = np.cumsum(np.full(int(hours * 36000), 0.1, dtype=np.float32), dtype=np.float32)
+    out = []
+    for k in ks:
+        p = np.float32(2.0 ** k)
+        i = int(np.searchsorted(s32, p))
+        out.append(((i + 1) / 36000, float((p + np.float32(0.1)) - p)))
+    return out
+
+
+COS_X = [10.0 ** (k / 10) for k in range(-90, 1)]
+COS_EXACT = [one_minus_cos_exact(x) for x in COS_X]
+COS_NAIVE = [rel_err(1 - math.cos(x), e) for x, e in zip(COS_X, COS_EXACT)]
+COS_HALF = [rel_err(one_minus_cos_half(x), e) for x, e in zip(COS_X, COS_EXACT)]
+QUAD_B = [10.0 ** (k / 10) for k in range(10, 101)]
+QUAD_EXACT = [small_root_exact(b) for b in QUAD_B]
+QUAD_SCHOOL = [rel_err(roots_school(1, -b, 1)[1], e) for b, e in zip(QUAD_B, QUAD_EXACT)]
+QUAD_STABLE = [rel_err(roots(1, -b, 1)[1], e) for b, e in zip(QUAD_B, QUAD_EXACT)]
+CLOCK_H = [k / 4 for k in range(1, 401)]
+CLOCKS = clocks(CLOCK_H)
+CROSS = sum32_crossings([15, 16, 17, 18])
+
+U_KG, KB = 1.66053906660e-27, 1.380649e-23
+AR_M, AR_EPS, AR_SIGMA = 39.948 * U_KG, 120 * KB, 0.34e-9   # argon [@rahman1964]
+AR_TAU = AR_SIGMA * math.sqrt(AR_M / AR_EPS)
+
+# the outputs of the Go examples of cancel_test.go, units_test.go and clock_test.go
+assert [f"{1 - math.cos(x):.10e}" for x in (1e-5, 1e-7, 1e-8)] == ["5.0000004137e-11", "4.9960036108e-15",
+                                                                     "0.0000000000e+00"]
+assert [f"{one_minus_cos_half(x):.10e}" for x in (1e-5, 1e-7, 1e-8)] == ["5.0000000000e-11", "5.0000000000e-15",
+                                                                          "5.0000000000e-17"]
+assert roots_school(1, -1e8, 1) == (1e8, 7.450580596923828e-09) and roots(1, -1e8, 1) == (1e8, 1e-08)
+assert math.sqrt(1e16 - 4) == 1e8 - 2.0 ** -26
+assert [f"{climb_diff(h):.10g} {climb(h):.10g}" for h in (1, 1e-3, 1e-6)] == [
+    "9.820248947 9.820248946", "0.009820252657 0.009820250486", "9.819865227e-06 9.820250487e-06"]
+assert [f"{period(math.radians(d)):.4f}" for d in (10, 90, 170)] == ["6.2952", "7.4163", "15.3270"]
+assert f"{AR_TAU:.4g}" == "2.151e-12" and lj(0.38 / 0.34) == -0.9993172807181516
+assert float(np.float32(0.38e-9)) ** 6 < float(np.finfo(np.float32).smallest_subnormal)
+GAO_ROWS = [r for r in CLOCKS if r[0] in (1, 8, 20, 48, 72, 100)]
+assert [f"{h:3.0f} {p:8.4f} {c:8.5f} {s:9.2f} {d:10.2e}" for h, p, c, s, d in GAO_ROWS] == [
+    "  1  -0.0034  0.00005      1.16  -2.18e-09", "  8  -0.0275  0.00043    -74.88  -1.39e-07",
+    " 20  -0.0687  0.00107    520.84  -2.97e-07", " 48  -0.1648  0.00257  -1275.22   5.57e-06",
+    " 72  -0.2472  0.00386  -6675.22   1.06e-05", "100  -0.3433  0.00536 -12975.22  -1.20e-05"]
+
+
 if __name__ == "__main__":
     print("parts 0.1", parts(0.1), hex(parts(0.1)[2]))
     print("err 0.1", float(Fraction(0.1) - Fraction(1, 10)), float((Fraction(0.1) - Fraction(1, 10)) / Fraction(1, 10)))
@@ -199,3 +338,10 @@ if __name__ == "__main__":
     print("int64 ns years", (2 ** 63 - 1) / 1e9 / (365.25 * 86400), "int32 s years", 2 ** 31 / (365.25 * 86400))
     print("spacings", spacing(1), spacing(1e8), spacing(1e16), spacing(0.1), spacing(9.80665), spacing(6.371e6))
     print("max", 2.0 ** 1023 * (2 - EPS), "minnorm", 2.0 ** -1022, "eps32", EPS32, 2 ** 24)
+    print("cos naive", [(x, f"{e:.3g}") for x, e in zip(COS_X, COS_NAIVE)][::10])
+    print("cos half max", max(abs(e) for e in COS_HALF) / EPS, "zeros", sum(e == 0 for e in COS_HALF))
+    print("quad school", [(f"{b:.3g}", f"{e:.3g}") for b, e in zip(QUAD_B, QUAD_SCHOOL)][::10])
+    print("quad stable max", max(abs(e) for e in QUAD_STABLE) / EPS)
+    print("s32 max", max(CLOCKS, key=lambda r: r[3]), "s64 max", max(abs(r[4]) for r in CLOCKS))
+    print("cross", CROSS)
+    print("tau", AR_TAU, "climb rel", [(climb_diff(h) - climb(h)) / climb(h) for h in (1, 1e-3, 1e-6)])

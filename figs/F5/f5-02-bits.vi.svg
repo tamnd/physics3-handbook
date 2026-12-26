@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.63pt" height="116.75pt" viewBox="0 0 374.63 116.75">
 <!-- figure f5-02-bits from figs/F5/f5-02-bits.py, function bits; fig:flt-bits -->
-<metadata id="m3-figure">{"name": "f5-02-bits", "source": "figs/F5/f5-02-bits.py", "function": "bits", "labels": ["fig:flt-bits"], "sha256": "ce0fe44a8894a732e34ab3ca517b9725dbd8b16648467d49343415f26bc44798", "sidecar": "0b910e32c62910f455186be5a1f36a1567b7ca5d314f5378af06077107a37f5b", "alt": "Two rows of 32 boxes, each holding a 0 or a 1. The first box of the top row is labelled sign and holds 0. The next eleven, labelled exponent, hold 01111111011, which a label reads as 1019. The rest of the top row and the whole bottom row are labelled fraction and hold 1001 repeated, ending in 1010. Below, a formula reads x equals minus 1 to the power 0, times one plus f over 2 to the 52, times 2 to the power 1019 minus 1023."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-bits", "source": "figs/F5/f5-02-bits.py", "function": "bits", "labels": ["fig:flt-bits"], "sha256": "8f1116cbf802a46420d9050015b6c915f2989ded72cc14536b82e80231b0e0d5", "sidecar": "0b910e32c62910f455186be5a1f36a1567b7ca5d314f5378af06077107a37f5b", "alt": "Two rows of 32 boxes, each holding a 0 or a 1. The first box of the top row is labelled sign and holds 0. The next eleven, labelled exponent, hold 01111111011, which a label reads as 1019. The rest of the top row and the whole bottom row are labelled fraction and hold 1001 repeated, ending in 1010. Below, a formula reads x equals minus 1 to the power 0, times one plus f over 2 to the 52, times 2 to the power 1019 minus 1023."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

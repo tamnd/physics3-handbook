@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.87pt" height="173.28pt" viewBox="0 0 377.87 173.28">
 <!-- figure f5-02-sum-error from figs/F5/f5-02-sum-error.py, function sum_error; fig:flt-sum-error -->
-<metadata id="m3-figure">{"name": "f5-02-sum-error", "source": "figs/F5/f5-02-sum-error.py", "function": "sum_error", "labels": ["fig:flt-sum-error"], "sha256": "69cbe568df8eb34dffbe3e63c0b509138c71d013782795607aa0374a0a60d383", "alt": "A graph with logarithmic scales of the size of the error, from 10 to the -16 to 10 to the -4, against the number of terms N, from 10 to a million. A dashed line labelled bound rises from about 3 times 10 to the -15 to about 2 times 10 to the -5. A solid line labelled random walk rises less steeply, to about 10 to the -8. Filled dots, labelled plain, scatter about the solid line. Hollow dots, labelled Kahan, stay far lower, reaching about 2 times 10 to the -11 at a million."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-sum-error", "source": "figs/F5/f5-02-sum-error.py", "function": "sum_error", "labels": ["fig:flt-sum-error"], "sha256": "30f8347516add6f3a0b354fbf8ca013ada8e5a3f0c6c03961f6e976703d01ccc", "alt": "A graph with logarithmic scales of the size of the error, from 10 to the -16 to 10 to the -4, against the number of terms N, from 10 to a million. A dashed line labelled bound rises from about 3 times 10 to the -15 to about 2 times 10 to the -5. A solid line labelled random walk rises less steeply, to about 10 to the -8. Filled dots, labelled plain, scatter about the solid line. Hollow dots, labelled Kahan, stay far lower, reaching about 2 times 10 to the -11 at a million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -265,18 +265,18 @@
 <use xlink:href="#glyph-3-4" x="263.076" y="52.711"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-5" x="236.953" y="76.226"/>
-<use xlink:href="#glyph-3-6" x="240.275" y="76.226"/>
-<use xlink:href="#glyph-3-3" x="244.356" y="76.226"/>
-<use xlink:href="#glyph-3-4" x="249.195" y="76.226"/>
-<use xlink:href="#glyph-3-1" x="253.714" y="76.226"/>
-<use xlink:href="#glyph-3-7" x="258.214" y="76.226"/>
+<use xlink:href="#glyph-3-5" x="277.745" y="65.612"/>
+<use xlink:href="#glyph-3-6" x="281.067" y="65.612"/>
+<use xlink:href="#glyph-3-3" x="285.147" y="65.612"/>
+<use xlink:href="#glyph-3-4" x="289.987" y="65.612"/>
+<use xlink:href="#glyph-3-1" x="294.505" y="65.612"/>
+<use xlink:href="#glyph-3-7" x="299.005" y="65.612"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-8" x="267.5" y="76.226"/>
-<use xlink:href="#glyph-3-6" x="274.171" y="76.226"/>
-<use xlink:href="#glyph-3-9" x="278.251" y="76.226"/>
-<use xlink:href="#glyph-3-10" x="280.609" y="76.226"/>
+<use xlink:href="#glyph-3-8" x="308.292" y="65.612"/>
+<use xlink:href="#glyph-3-6" x="314.962" y="65.612"/>
+<use xlink:href="#glyph-3-9" x="319.043" y="65.612"/>
+<use xlink:href="#glyph-3-10" x="321.4" y="65.612"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-11" x="333.072" y="71.405"/>

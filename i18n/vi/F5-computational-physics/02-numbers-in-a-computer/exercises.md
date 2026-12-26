@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/02-numbers-in-a-computer/exercises.md
-source_hash: "e2b2e745"
+source_hash: "e995f08a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,4 +40,26 @@ Sửa `Basel32` để nó cộng $1/k$ thay vì $1/k^2$, theo chiều xuôi bằ
 
 ::: exercise exr:flt-walk-ratio {level=2 kind=derivation}
 Lấy $n$ số hạng đều bằng $\bar x > 0$, và lấy mỗi khoảng cách bằng $\epsilon_\mathrm{m} \hat S_k$, đầu trên của @eq:flt-gap. (a) Chứng tỏ rằng cận của @eq:flt-sum-bound gần bằng $\epsilon_\mathrm{m} n^2 \bar x/4$ khi $n$ lớn. (b) Chứng tỏ rằng ước lượng của @eq:flt-walk gần bằng $\epsilon_\mathrm{m} \bar x\, n^{3/2}/6$. (c) Tìm tỉ số của hai đại lượng đó. Vì sao nó không phụ thuộc vào độ lớn của các khoảng cách? So sánh nó với $n = 10^6$ với tỉ số giữa cận và ước lượng trong @sec:flt-roundoff.
+:::
+
+## Sự triệt tiêu và đơn vị rút gọn
+
+::: exercise exr:flt-expm1 {level=2 kind=computation}
+Định luật Planck và tiếng ồn nhiệt của một điện trở đều chứa $e^x - 1$, với $x = h\nu/k_\mathrm{B}T$, và $x$ có thể rất nhỏ. (a) In `math.Exp(x) - 1` và `math.Expm1(x)` với $x = 10^{-5}$, $10^{-10}$ và $10^{-12}$, rồi tìm sai số tương đối của mỗi dạng so với $x + x^2/2 + x^3/6$. (b) Giải thích sai số của dạng thứ nhất bằng @eq:flt-diff, giả sử `math.Exp` được làm tròn đúng. (c) Công suất tiếng ồn của một điện trở trên một đơn vị băng thông là $h\nu/(e^x - 1)$, tiến tới $k_\mathrm{B}T$ khi $x$ nhỏ. Tìm $x$ ở 300 K và 1 kHz, rồi chặn sai số tương đối của công suất tiếng ồn tính bằng `math.Exp`.
+:::
+
+::: exercise exr:flt-variance {level=2 kind=computation}
+Một máy đếm đọc tần số của một bộ dao động ba lần: $1{,}7 \times 10^{9}$ Hz cộng 0,1; 0,2 và 0,4 Hz. (a) Tính phương sai bằng `float64` theo công thức một lượt $s^2 = (\sum x_k^2 - (\sum x_k)^2/n)/(n - 1)$, cộng theo thứ tự đã cho. (b) Tính lại bằng công thức hai lượt: trước hết tìm trung bình $\bar x$, rồi cộng các $(x_k - \bar x)^2$. (c) Giải thích kết quả của (a) bằng khoảng cách của `float64` gần $\sum x_k^2$. (d) Chứng tỏ rằng công thức một lượt áp dụng cho $x_k - x_1$ cho cùng phương sai như (b), và nói vì sao.
+:::
+
+::: exercise exr:flt-reduced-oscillator {level=1 kind=derivation}
+Một vật khối lượng $m$ gắn vào lò xo độ cứng $k$, với hệ số cản $b$, tuân theo $m\ddot x + b\dot x + kx = 0$. (a) Đo thời gian bằng đơn vị $\sqrt{m/k}$ và độ dài bằng đơn vị độ dời ban đầu $x_0$. Chứng tỏ rằng phương trình trở thành $\tilde x'' + 2\zeta \tilde x' + \tilde x = 0$, với $\zeta = b/(2\sqrt{mk})$, và $\tilde x(0) = 1$. (b) Nếu vật bắt đầu từ trạng thái nghỉ thì còn lại bao nhiêu tham số? (c) Tìm đơn vị thời gian và $\zeta$ với $m = 0{,}2$ kg, $k = 50$ N/m và $b = 0{,}3$ kg/s. Một lần chạy dài 100 đơn vị thời gian kéo dài bao nhiêu giây?
+:::
+
+::: exercise exr:flt-argon-state {level=1 kind=computation}
+Argon lỏng sôi ở 87,3 K dưới áp suất một atmôtphe, khi đó khối lượng riêng của nó là 1395,4 kg/m³. Lấy $\varepsilon/k_\mathrm{B} = 120$ K, $\sigma = 0{,}34$ nm và $m = 39{,}948$ u, với $1\ \mathrm{u} = 1{,}66053906660 \times 10^{-27}$ kg. (a) Cho nhiệt độ rút gọn $T^* = k_\mathrm{B}T/\varepsilon$. (b) Cho mật độ hạt $n$ và mật độ rút gọn $\rho^* = n\sigma^3$. (c) Khoảng cách trung bình $n^{-1/3}$ giữa hai nguyên tử lân cận, tính theo đơn vị $\sigma$, là bao nhiêu? So nó với cực tiểu của thế năng, $2^{1/6}$.
+:::
+
+::: exercise exr:flt-clock-fix {level=2 kind=computation}
+(a) Sửa `Clock` để nó trả về thêm `float64(n) * 0.1` như một đồng hồ thứ năm. Tìm độ lớn lớn nhất của sai số của nó qua mọi nhịp trong 100 giờ, nhịp mà tại đó nó xảy ra, và sai số tại 100 giờ. Giải thích độ lớn ấy bằng các khoảng cách của `float64`. (b) Thanh ghi của Patriot cắt 1/10 sau 23 chữ số nhị phân. Nó cần bao nhiêu chữ số sau dấu phẩy để giữ độ trôi dưới 1 ms sau 100 giờ? Dùng `ChoppedTenth`, và lưu ý rằng không phải chữ số nào được thêm vào cũng làm phần bị bỏ nhỏ đi.
 :::

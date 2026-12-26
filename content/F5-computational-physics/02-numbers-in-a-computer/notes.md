@@ -18,7 +18,7 @@ The board of inquiry into Ariane 501 was chaired by the mathematician Jacques-Lo
 
 ## Where it goes
 
-The second half of this chapter takes up the loss of digits when two close numbers are subtracted. It then measures each quantity of a model in units that suit it, and rebuilds the clock of the Patriot in a lab. Chapter 3 stops a search for a root when the interval reaches the gap between floats. Chapter 4 finds the step of a numerical derivative by balancing the error of the method against round-off. Chapter 6 meets the same floor in the step of an integrator. Chapter 12 uses the generator SplitMix64 of @sec:flt-roundoff and draws random numbers with it. The model of rounding and the error of a sum are treated as mathematics in math3:C1.
+Chapter 3 finds the minimum of the Lennard-Jones pair at $2^{1/6}\sigma$, in the reduced units of @sec:flt-units. Chapters 13 and 14 set up their models in reduced units, and Chapter 14 simulates the argon of @sec:flt-units with the same $\varepsilon$ and $\sigma$. Chapter 3 stops a search for a root when the interval reaches the gap between floats. Chapter 4 finds the step of a numerical derivative by balancing the error of the method against round-off. Chapter 6 meets the same floor in the step of an integrator. Chapter 12 uses the generator SplitMix64 of @sec:flt-roundoff and draws random numbers with it. The model of rounding and the error of a sum are treated as mathematics in math3:C1.
 
 ## Other books
 

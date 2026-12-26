@@ -1,8 +1,9 @@
 title: Numbers in a computer
-budget: 26  # the plan of docs/plan/volumes/F5.md; set to the draft pages, rounded up to even, at the last PR (#390)
-concepts: []
+budget: 34  # the draft of 33 pages, rounded up to even (#390)
+concepts: [reduced-units]
 figures: [f5-02-opening, f5-02-wrap, f5-02-bits, f5-02-number-line, f5-02-spacing, f5-02-basel, f5-02-kahan,
-  f5-02-sum-error]
+  f5-02-sum-error, f5-02-cosine, f5-02-quadratic, f5-02-scales, f5-02-clock]
 sims: [flt-spacing]
 data: []
-sources: [gao1992, lions1996, ieee2019, goldberg1991, kahan1965, higham2002, newman2013, press2007]
+sources: [gao1992, lions1996, ieee2019, goldberg1991, kahan1965, higham2002, newman2013, press2007,
+  rahman1964]

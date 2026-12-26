@@ -1291,3 +1291,9 @@
     vi: kiểm thử hồi quy
   home: F5/01-go-for-physicists/05-gop-debugging
   prerequisites: [unit-test]
+- id: reduced-units
+  term:
+    en: reduced units
+    vi: đơn vị rút gọn
+  home: F5/02-numbers-in-a-computer/05-flt-units
+  prerequisites: []
