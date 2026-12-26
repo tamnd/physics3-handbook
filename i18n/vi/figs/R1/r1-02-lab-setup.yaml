@@ -1,0 +1,12 @@
+# The labels of figs/R1/r1-02-lab-setup.py in Vietnamese.
+'computer': 'máy tính'
+'USB': 'USB'
+'A': 'A'
+'B': 'B'
+'Pico': 'Pico'
+'GP15': 'GP15'
+'GP14': 'GP14'
+'coaxial cable, 50 m': 'cáp đồng trục, 50 m'
+'button': 'nút bấm'
+'ground': 'đất'
+'A diagram. Two small boards, A on the left and B on the right, sit on a line. A computer above them is joined to each board by a USB cable. Pin GP15 of each board goes through a resistor of 50 ohm to the end of a long coaxial cable of 50 metres, drawn coiled between the boards. Pin GP14 of each board goes by a lead of the same length to one side of a push button between the boards, and the other side of the button goes to ground.': 'Một sơ đồ. Hai bo mạch nhỏ, A bên trái và B bên phải, nằm trên một đường. Một máy tính ở phía trên nối với mỗi bo bằng một dây USB. Chân GP15 của mỗi bo đi qua một điện trở 50 ôm tới một đầu của cuộn cáp đồng trục dài 50 mét, vẽ cuộn lại giữa hai bo. Chân GP14 của mỗi bo đi bằng một dây dài như nhau tới một bên của nút bấm đặt giữa hai bo, và bên kia của nút bấm nối xuống đất.'

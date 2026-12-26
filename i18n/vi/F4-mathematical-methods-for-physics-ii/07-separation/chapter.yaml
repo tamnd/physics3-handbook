@@ -1,0 +1,10 @@
+source: content/F4-mathematical-methods-for-physics-ii/07-separation/chapter.yaml
+source_hash: "e076c2f0"
+translator: agent
+reviewed_by: ""
+title: Phương pháp tách biến
+budget: 34
+concepts: [mode-decay-rate, steady-plus-transient]
+figures: [f4-07-opening, f4-07-predict, f4-07-sign, f4-07-modes, f4-07-mix, f4-07-orthogonality, f4-07-tent-sum, f4-07-tent, f4-07-steady, f4-07-cosine, f4-07-quarter, f4-07-string, f4-07-energy, f4-07-plate, f4-07-plate-factors, f4-07-lab-setup, f4-07-lab-readings, f4-07-lab-steady, f4-07-exr-decay, f4-07-exr-block, f4-07-exr-half, f4-07-exr-sensors, f4-07-exr-struck, f4-07-exr-strip, f4-07-exr-noloss]
+sims: []
+sources: [fourier1822, dalembert1747, wilbraham1848, gibbs1899, helmholtz1885, haynes2016, boas2006, riley2006, arfken2013, maxim2019ds18b20]

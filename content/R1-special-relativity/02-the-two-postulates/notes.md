@@ -16,9 +16,13 @@ Poincaré had seen part of the problem earlier. In 1898 he wrote that the equali
 De Sitter used double stars in 1913 against theories in which light takes up the speed of its source. A star in orbit moves toward us and then away from us. Its light would arrive at different speeds, and the orbits would look scrambled. They do not. Later critics noted that gas between the stars absorbs light and sends it out again. The light may then forget the speed of its source. The test with fast pions at CERN in 1964 closes this gap. The matter on the path of its photons was too thin to reset their speed [@alvager1964].
 :::
 
+::: note {for=history}
+The light clock is not in Einstein's paper of 1905. Einstein found the slow clocks from the transformation of coordinates, in the way of Chapter 4. Gilbert Lewis and Richard Tolman drew the clock of two mirrors in 1909 [@lewis1909]. They sent light across a moving frame and back, and found the factor $1/\sqrt{1 - v^2/c^2}$ from the slanted path, as @sec:pst-light-clock does. The clock has been the first step in many textbooks since.
+:::
+
 ## Where it goes
 
-The rest of this chapter builds a light clock, two mirrors with a pulse of light between them. Seen from a frame in which the clock moves, the light runs on a slanted path, longer than the path at rest. The second postulate then makes the moving clock run slow by the factor $1/\sqrt{1 - v^2/c^2}$. A lab sets the clocks of two microcontrollers by a pulse in a cable, with the rule of @sec:pst-synchronising. Chapter 3 shows that every clock runs slow when it moves, and tests it with muons. It also shows that moving rods are short, and that this makes the lag of @eq:pst-lag exact. Chapter 4 puts the lag, the slow clocks and the short rods into one transformation, the Lorentz transformation, which replaces $t' = t$. Chapter 5 draws events in spacetime and shows why cause and effect keep their order.
+The light clock gave the factor $\gamma$, and the first postulate carried it from light clocks to every clock. Chapter 3 calls this time dilation and tests it with muons, whose lives grow longer in flight by the factor $\gamma$. It also asks the question that the upright clock avoided, the length of a rod along the motion. @exr:pst-clock-along hints at the answer: moving rods are short, and this makes the lag of @eq:pst-lag exact. Chapter 4 puts the lag, the slow clocks and the short rods into one transformation, the Lorentz transformation, which replaces $t' = t$. Chapter 5 draws events in spacetime and shows why cause and effect keep their order.
 
 ## Other books
 
