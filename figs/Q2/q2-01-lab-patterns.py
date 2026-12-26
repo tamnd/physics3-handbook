@@ -48,5 +48,5 @@ def lab_patterns(*panels):
         g.axes("y", "E" if c is panels[0] else "", "mm", "lux", xticks=[-40, 0, 40], yticks=[0, 20, 40], over=(0.05, 0.08))
         g.curve(lambda y, s=s: light(y, s), n=481, color="accent", width=style.CURVE)
         for y in (0, -GAP / 2):
-            c.point(g(y, light(y, s)), r=2.4, color="series2")
+            c.point(g(y, light(y, s)), r=2.4, color="ink")
         c.caption = words

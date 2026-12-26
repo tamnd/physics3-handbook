@@ -34,6 +34,6 @@ def flow(*panels):
         for x, j in zip((X1, X2), js):
             c.segment(g(x, 0), g(x, 0.5), color="muted", dash="dashed", width=style.CTRL)
             if j > 0.02:
-                c.arrow(g(x, 0.45), g(x + 14 * j, 0.45), color="series2")
+                c.arrow(g(x, 0.45), g(x + 14 * j, 0.45), color="ink")
         c.label(g(4.5, 0), f"{p:.2f}", pos="above", size="footnotesize", gap=4)
         c.caption = rf"$t = \qty{{{name}}}{{fs}}$"

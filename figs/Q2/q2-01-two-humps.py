@@ -29,5 +29,5 @@ def two_humps(c):
     g.axes("x", r"|\Psi|^2", "nm", "", xticks=[-200, -100, 0, 100, 200], yticks=[], over=(0.05, 0.1))
     y = -1.35
     for s in (-1, 1):
-        c.arrow((g(0, 0)[0], y), (g(s * DX, 0)[0], y), color="series2")
-    c.label((g(DX, 0)[0], y), r"\Delta x", pos="right", color="series2", gap=4)
+        c.arrow((g(0, 0)[0], y), (g(s * DX, 0)[0], y), color="ink")
+    c.label((g(DX, 0)[0], y), r"\Delta x", pos="right", color="ink", gap=4)

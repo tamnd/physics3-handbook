@@ -34,7 +34,7 @@ def slope(c):
     ts = [k / 1000 for k in range(101)]
     c.region([g(t, y(t) + width(t)) for t in ts] + [g(t, y(t) - width(t)) for t in reversed(ts)], color="accent", k=0.75)
     g.axes("t", "x", "s", "mm", xticks=[0, 0.02, 0.04, 0.06, 0.08, 0.1], yticks=[-60, -40, -20, 0], over=(0.05, 0.08))
-    g.curve(y, hi=0.1, n=101, color="accent", width=style.VECTOR)
+    g.curve(y, 0, 0.1, n=101, color="accent", width=style.VECTOR)
     for k in range(6):
-        c.point(g(k * 0.02, y(k * 0.02)), r=2.6, color="series2")
+        c.point(g(k * 0.02, y(k * 0.02)), r=2.6, color="ink")
     c.label(g(0.1, y(0.1)), r"\langle x \rangle", pos="right", color="accent", gap=4)

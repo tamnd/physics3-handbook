@@ -18,5 +18,5 @@ def two_way(c):
     g = ph.Frame(c, (0, 1), (0, 2.5), box=(0, 0, 9.0, 3.0))
     g.axes("x", r"|\Psi|^2", "nm", r"10^6\,m^{-1}", xticks=[0, 0.2, 0.4, 0.6, 0.8, 1], yticks=[0, 1, 2], over=(0.05, 0.1))
     g.curve(lambda x: 1.25 + math.cos(2 * K * x), n=601, color="accent", width=style.VECTOR)
-    g.curve(lambda x: 0.75, n=2, color="series2", dash="dashed", width=style.VECTOR)
-    c.label(g(1, 0.75), "j/v", pos="right", color="series2", gap=4)
+    g.curve(lambda x: 0.75, n=2, color="ink", dash="dashed", width=style.VECTOR)
+    c.label(g(1, 0.75), "j/v", pos="right", color="ink", gap=4)
