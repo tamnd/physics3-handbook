@@ -707,3 +707,31 @@
     en: [Sankey diagrams]
   home: S15/04-energy-is-conserved/05-cen-energy-forms
   prerequisites: [energy-store, conservation-of-energy-s15]
+- id: power-s15
+  term:
+    en: power
+    vi: công suất
+  home: S15/05-power-and-efficiency/01-pwr-energy-per-time
+  prerequisites: [energy-s15, work-s15]
+- id: watt-s15
+  term:
+    en: watt
+    vi: oát
+  forms:
+    en: [watts]
+  home: S15/05-power-and-efficiency/01-pwr-energy-per-time
+  prerequisites: [power-s15, joule]
+- id: kilowatt-hour
+  term:
+    en: kilowatt hour
+    vi: kilôoát giờ
+  forms:
+    en: [kilowatt hours]
+  home: S15/05-power-and-efficiency/01-pwr-energy-per-time
+  prerequisites: [watt-s15, energy-s15]
+- id: efficiency-s15
+  term:
+    en: efficiency
+    vi: hiệu suất
+  home: S15/05-power-and-efficiency/03-pwr-efficiency
+  prerequisites: [power-s15, conservation-of-energy-s15, sankey-diagram]
