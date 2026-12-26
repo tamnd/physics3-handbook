@@ -29,7 +29,7 @@ It rises as $x(L - x')/L$ from the left nail, and it falls as $x'(L - x)/L$ to t
 ::: example ex:grn-quarter (A bag at a quarter)
 The elastic cord of @fig:grn-opening is \qty{1.20}{m} long with the tension \qty{6.0}{N}. A bag of \qty{50}{g} hangs at $x' = \qty{30}{cm}$. How far down does the cord go under the bag, and at the middle?
 
-*Estimate.* At the middle the bag would pull the cord down by $FL/(4F_\mathrm{T})$. The weight is $F = \qty{0.050}{kg}\times\qty{9.81}{m/s^2} = \qty{0.49}{N}$, so that is about $0.49\times 1.2/24$ metres, near \qty{25}{mm}. A bag nearer a nail pulls less, so the dip under the bag is somewhat smaller.
+*Estimate.* At the middle the bag would pull the cord down by $FL/(4F_\mathrm{T})$. The weight is $F = \qty{0.050}{kg}\times\qty{9.81}{m/s^2} = \qty{0.49}{N}$, so that is about $0.49\times 1.2/24$ metres, near \qty{25}{mm}. A bag nearer a nail pulls the cord down less, so the dip under the bag is somewhat smaller.
 
 *Solution.* By @eq:grn-tent-depth the dip under the bag is
 $$ d = \frac{\qty{0.4905}{N}}{\qty{6.0}{N}}\times\frac{\qty{0.30}{m}\times\qty{0.90}{m}}{\qty{1.20}{m}} = \qty{18.4}{mm} . $$
