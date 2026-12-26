@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Q1 chapter 10, "Space quantization", part 1 (en, vi) (Part of #112): the opening with the trace of silver of Gerlach and Stern (1922) against the single band that classical physics expects, the Predict box, and four sections. Atoms as small magnets: the current loop of an orbit, the gyromagnetic ratio for any central force, the Bohr magneton, $\mu_\mathrm{B}B$ against $k_\mathrm{B}T$, and Larmor precession. The force in a non-uniform field: $F_z = \mu_z G$, the knife edge and the groove with field lines of a Laplace model and the four gradients measured in 1922 (data set `gerlach-stern1922`), and the even spread of $\mu_z$ for random directions. The Stern-Gerlach experiment: $L_z = m_l\hbar$, the apparatus from the numbers of 1922, the splitting $\mu G D^2/(2K)$, the peak of a band at $K = 3k_\mathrm{B}T$ and a moment of 1.07 $\mu_\mathrm{B}$ (0.73 to 1.26 for the unknown distance from the edge). Spin: $s = \tfrac12$, $g = 2.00231930436$, the coincidence of 1922, and hydrogen in 1927. It adds 11 exercises with solutions and hints, the summary, the notes and 13 figures with their Vietnamese labels. The plan row of chapter 9 is now 42 pages, and the volume budget 670.
+
 ## [0.1.24] - 2026-12-25
 
 ### Added
