@@ -1,7 +1,7 @@
 ---
-title: Những cách hiểu sai
+title: Những quan niệm sai
 source: content/Q2-quantum-mechanics/01-the-wave-function/11-wfn-misconceptions.md
-source_hash: "00000000"
+source_hash: "d6767248"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Nếu vậy thì số đếm của hai khe phải cộng lại, như cát chảy
 :::
 
 ::: misconception mis:wfn-more-slits (Mở thêm khe thứ hai thì chỗ nào cũng có nhiều hạt hơn)
-Tính tổng cộng thì có nhiều hạt hơn. Nhưng ở những chỗ tối, khe thứ hai lấy đi gần hết số hạt mà khe thứ nhất vốn gửi đến đó. Bạn thấy điều này trong thí nghiệm tại nhà: chữ thập tối đi khi khe thứ hai mở ra (@lab:wfn-two-slits). Tính trên trọn một khoảng vân thì phần mất và phần được bù nhau, và trung bình bằng tổng của hai khe.
+Tính tổng cộng thì có nhiều hạt hơn. Nhưng ở những chỗ tối, khe thứ hai lấy đi gần hết số hạt mà khe thứ nhất vốn gửi đến đó. Bạn thấy điều này trong bài thực hành: chữ thập tối đi khi khe thứ hai mở ra (@lab:wfn-two-slits). Tính trên trọn một khoảng vân thì phần mất và phần được bù nhau, và trung bình bằng tổng của hai khe.
 :::
 
 ::: misconception mis:wfn-charge-cloud ($\Psi$ là một đám mây điện tích đập vào màn)

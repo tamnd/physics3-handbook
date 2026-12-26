@@ -72,7 +72,7 @@ Khi $p$ nhỏ, $1 - p$ gần bằng 1, và $\Delta n = \sqrt{\langle n \rangle}$
 
 @fig:wfn-histogram so sánh một bản ghi như vậy, gồm 6235 electron mô phỏng, với các số đếm kì vọng. Trong bản ghi này, 40 trong 50 cột lệch khỏi đường cong không quá một độ lệch chuẩn, còn mười cột lệch nhiều hơn. Tính trung bình, bạn trông đợi khoảng 34 cột nằm trong, tức hai phần ba. Những cột nằm ngoài không phải là lỗi của lí thuyết. Một bản ghi mà cột nào cũng nằm đúng trên đường cong mới đáng ngờ.
 
-::: figure fig:wfn-histogram {fig=q2-01-histogram width=1}
+::: figure fig:wfn-histogram {fig=q2-01-histogram width=1 interactive=wfn-counts}
 Số đếm của 6235 electron mô phỏng trong 50 dải, trên năm vân ở giữa (các cột). Đường cong là số đếm kì vọng $Np$, và dải màu quanh nó có nửa bề rộng bằng $\Delta n$ của @eq:wfn-scatter.
 :::
 

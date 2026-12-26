@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bài tập mức 1 chỉ dùng một ý trong một mục, còn bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 đòi hỏi bạn tự lập kế hoạch giải. Lời giải nằm ở cuối chương. Danh sách này gồm các bài tập của nửa đầu chương.
+Bài tập mức 1 chỉ dùng một ý trong một mục, còn bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 đòi hỏi bạn tự lập kế hoạch giải. Lời giải nằm ở cuối chương.
 
 ## Hai đường đến một chỗ
 
@@ -104,4 +104,62 @@ Một lớp học làm lại phép kiểm tra với ba khe. Các số đếm tro
 
 ::: exercise exr:wfn-dead-time (Máy đếm bị mù trong chốc lát) {level=3 kind=derivation}
 Sau mỗi photon, máy đếm bị mù trong một khoảng thời gian ngắn $\tau$, gọi là thời gian chết. Nếu photon tới với tốc độ đếm $r$ thì máy chỉ khoảng $r(1 - r\tau)$. (a) Giải thích công thức này. (b) Khi một khe mở, tốc độ đếm ở giữa màn là $r_1$. Chứng minh rằng máy đếm cho $\kappa = -6r_1\tau$, dù quy tắc Born vẫn đúng. (c) Tìm $\kappa$ khi $\tau = \qty{50}{ns}$ và tốc độ đếm là $\qty{1.0e5}{s^-1}$ với cả ba khe mở. (d) Muốn sai số này dưới 0,001 thì tốc độ đếm ở chỗ sáng nhiều nhất là bao nhiêu?
+:::
+
+## Trung bình của nhiều lần đo
+
+::: exercise exr:wfn-read-mean (Hai con số từ một đồ thị) {level=1 kind=computation}
+Lấy lại mật độ ở @fig:wfn-ex-density. (a) Tìm $\langle x \rangle$. Mỗi bậc của đồ thị thăng bằng ở chính giữa nó. (b) Tìm $\langle x^2 \rangle$ và $\Delta x$. (c) Phải đo bao nhiêu hạt để trung bình của các kết quả chỉ tản mạn $\qty{0.10}{nm}$? (d) Một bạn đo một hạt và tìm thấy nó ở $\qty{4.4}{nm}$. Có gì sai không?
+:::
+
+::: exercise exr:wfn-exponential-mean (Một trạng thái có đuôi dài) {level=2 kind=computation}
+Một hạt ở trạng thái $\Psi = e^{-|x|/b}/\sqrt{b}$ của @sec:wfn-normalization. (a) Tìm $\langle x \rangle$ và $\Delta x$. Dùng $\int_0^{\infty} x^2e^{-2x/b}\,\mathrm{d}x = b^3/4$. (b) Tìm xác suất để hạt nằm cách trung bình không quá $\Delta x$. (c) Với hàm Gauss, xác suất này là 0,683. Vì sao ở đây nó lớn hơn, dù đuôi dài hơn?
+:::
+
+## Xác suất đi đâu
+
+::: exercise exr:wfn-marks (Giữ sổ cho cân) {level=1 kind=computation}
+@fig:wfn-ex-marks cho biết dòng xác suất của một bó sóng tại bốn mốc vào một thời điểm. (a) Trong những đoạn nào xác suất tăng, trong những đoạn nào nó giảm, và nhanh bao nhiêu? (b) Tìm tốc độ thay đổi của cả đoạn từ $A$ đến $D$ bằng hai cách. (c) Trong $\qty{2.0}{fs}$ tiếp theo, xác suất ở giữa $B$ và $C$ thay đổi khoảng bao nhiêu? (d) Tại $D$, dòng có giá trị âm. Điều đó có nghĩa gì?
+:::
+
+::: figure fig:wfn-ex-marks {fig=q2-01-ex-marks width=0.8}
+Bốn mốc trên một đường thẳng, với dòng xác suất tại mỗi mốc, tính bằng $\unit{fs^-1}$. Mũi tên hướng sang phải là dòng dương.
+:::
+
+::: exercise exr:wfn-mirror (Các vân ở phía trước một tấm gương) {level=2 kind=computation}
+Các electron $\qty{10}{eV}$ bay vuông góc vào một lá kim loại mỏng. Một số quay lại. Ở phía trước lá kim loại, mật độ có vân: nó dao động giữa 0,36 và 1,96, tính theo mật độ của chùm tới. (a) Phần nào của số electron quay lại? (b) Dòng bằng bao nhiêu lần dòng của chùm tới? (c) Hai vân sáng kề nhau cách nhau bao xa? (d) Nếu mọi electron đều quay lại thì mật độ và dòng trông thế nào?
+:::
+
+::: exercise exr:wfn-spreading-current (Dòng của một bó sóng chỉ loe ra) {level=3 kind=derivation}
+Một bó sóng Gauss có tâm ở $x = 0$ và tâm đứng yên ở đó. Bề rộng $\sigma(t)$ của nó tăng dần. Mật độ là $\rho = e^{-x^2/(2\sigma^2)}/(\sqrt{2\pi}\,\sigma)$. (a) Chứng minh rằng dòng là $j = \rho\,x\,\dot{\sigma}/\sigma$, trong đó $\dot{\sigma} = \mathrm{d}\sigma/\mathrm{d}t$. (b) Dòng chảy theo những chiều nào? (c) Xác suất ở giữa $-\sigma$ và $\sigma$ lúc nào cũng là 0,683, nhưng dòng tại $\sigma$ không bằng không. Hai điều này đi với nhau thế nào? (d) Một electron bắt đầu với bề rộng $s = \qty{1.0}{nm}$, và $\sigma = s\sqrt{1 + (t/\tau)^2}$ với $\tau = 2ms^2/\hbar$. Tìm $\tau$. Tìm vận tốc $j/\rho$ tại chỗ $x = \sigma$ sau một thời gian rất dài, và so sánh nó với $\Delta p/m$.
+:::
+
+## Động lượng từ hàm sóng
+
+::: exercise exr:wfn-squeeze (Ép một electron, ép một proton) {level=1 kind=estimation}
+(a) Một electron ở trạng thái Gauss với $\Delta x = \qty{0.050}{nm}$. Tìm $\Delta p$ và động năng trung bình trong một chiều. (b) Một proton bị giữ trong hạt nhân nguyên tử, với $\Delta x = \qty{1.0}{fm}$. Tìm hai con số tương tự. (c) Với một electron trong hạt nhân, cũng có $\Delta x = \qty{1.0}{fm}$, bạn được năng lượng bao nhiêu? Vì sao không thể tin công thức trong trường hợp này? (d) Đã có thời người ta nghĩ rằng electron sống trong hạt nhân. Điều gì chống lại ý ấy?
+:::
+
+::: exercise exr:wfn-screen-momentum (Đọc động lượng trên màn) {level=2 kind=computation}
+Lấy hai khe của @ex:wfn-bach, với các electron có động lượng $p = \qty{1.323e-23}{kg m/s}$. (a) Vân sáng cạnh vân trung tâm ứng với động lượng ngang nào? Chỗ tối đầu tiên ứng với động lượng ngang nào? (b) Viết động lượng ngang của các vân sáng thành một công thức chứa $h$ và $d$. Năng lượng của chùm có mặt trong đó không? (c) Động lượng ngang trung bình là bao nhiêu? (d) Ngay phía sau hai khe, mật độ là hai cái hộp. Bạn thấy pha tương đối $\varphi$ của hai khe ở đâu, trong $|\Psi|^2$ hay trong $|\Phi|^2$?
+:::
+
+::: exercise exr:wfn-boost (Cho một sóng chuyển động) {level=2 kind=derivation}
+Cho $f(x)$ là một hàm sóng thực, đã chuẩn hoá, có động năng $K_0$. Nhân nó với một pha tăng đều theo vị trí: $\Psi = f(x)\,e^{ik_0x}$. (a) Chứng minh rằng mật độ không đổi, và tìm dòng. (b) Tìm $\langle p \rangle$. (c) Chứng minh rằng $\langle K \rangle = \hbar^2k_0^2/(2m) + K_0$. (d) Bó sóng ở @fig:wfn-flow là một electron có $s = \qty{1.0}{nm}$ và $\hbar^2k_0^2/(2m) = \qty{1.0}{eV}$. $K_0$ chiếm phần nào trong năng lượng trung bình của nó?
+:::
+
+## Khi electron chuyển động như quả bóng
+
+::: exercise exr:wfn-neutron-fall (Những neutron rơi) {level=2 kind=context}
+Các neutron bay với tốc độ $\qty{1000}{m/s}$ qua một ống nằm ngang dài $\qty{180}{m}$ [@dabbs1965]. Lấy $g = \qty{9.80}{m/s^2}$. (a) Trên đường đi, tâm của chùm rơi xuống bao nhiêu? (b) Mỗi neutron xuất phát ở dạng một bó sóng có $\Delta x = \qty{1.0}{\micro m}$ theo phương thẳng đứng. Ở cuối ống, nó rộng bao nhiêu? (c) Việc bó sóng loe ra có làm thay đổi câu trả lời ở (a) không? (d) Thí nghiệm đếm 10 000 neutron. Độ cao trung bình được xác định chính xác đến đâu, nếu chỉ có sự loe ra gây tản mạn?
+:::
+
+::: exercise exr:wfn-quartic (Lực trung bình không phải là lực tại vị trí trung bình) {level=3 kind=derivation}
+Một hạt có thế năng $U = Cx^4$. Bó sóng của nó đối xứng quanh tâm $X = \langle x \rangle$ và có bề rộng $\Delta x$. (a) Chứng minh rằng lực trung bình bằng lực tại tâm nhân với $1 + 3(\Delta x)^2/X^2$. (b) Bó sóng phải hẹp đến mức nào so với $X$, để một quả bóng đặt tại tâm chịu cùng một lực, sai lệch không quá 1 phần trăm? (c) Làm tương tự với $U = \frac12m\omega^2x^2$. (d) Lực trung bình bằng bao nhiêu khi tâm đi qua $X = 0$?
+:::
+
+## Thực hành: đóng khe này, rồi khe kia
+
+::: exercise exr:wfn-lab-data (Một cặp khe khác) {level=2 kind=data}
+Một nhóm khác kẹp một mẩu giấy giữa hai lưỡi dao. Các số đọc ở đây là số mô phỏng. Bức tường của nhóm cách $\qty{4.20}{m}$, và nhãn của bút laser ghi $\qty{650}{nm}$. Vân sáng thứ ba phía trên tâm và vân sáng thứ ba phía dưới cách nhau $\qty{82}{mm}$. Vệt sáng rộng kết thúc ở $\qty{68}{mm}$ phía trên và phía dưới tâm. (a) Tìm khoảng cách giữa hai khe. Mẩu giấy dày bao nhiêu, nếu một lưỡi dao dày $\qty{0.10}{mm}$? (b) Tìm bề rộng của một khe. (c) Trong vệt sáng có bao nhiêu vân sáng? (d) Ở tâm, cảm biến chỉ 10,2 lux với khe 1, 12,6 lux với khe 2, và 0,4 lux khi che kín laser. Khi mở cả hai khe, bạn trông đợi số đọc bao nhiêu ở tâm và ở chỗ tối đầu tiên?
 :::

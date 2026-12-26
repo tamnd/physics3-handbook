@@ -55,7 +55,7 @@ Số hạng thứ ba chính là thứ mà cát không có. Nó dương ở nơi 
 
 Mỗi số phức là một mũi tên trong mặt phẳng. Độ dài của mũi tên là môđun, và góc của nó là pha. Muốn cộng hai số phức, hãy đặt gốc của mũi tên thứ hai vào ngọn của mũi tên thứ nhất. Tổng là mũi tên đi từ điểm đầu đến điểm cuối. @fig:wfn-arrows làm phép cộng này ở ba chỗ trong bảng.
 
-::: figure fig:wfn-arrows {fig=q2-01-arrows width=1}
+::: figure fig:wfn-arrows {fig=q2-01-arrows width=1 interactive=wfn-arrows}
 Biên độ của hai khe vẽ thành hai mũi tên dài bằng nhau, cùng với tổng của chúng (mũi tên đậm). (a) Ở giữa màn, hai mũi tên cùng hướng, và tổng dài gấp đôi mỗi mũi tên. (b) Ở nửa đường tới chỗ tối, chúng vuông góc với nhau. (c) Ở chỗ tối, chúng ngược hướng, và tổng có độ dài bằng không. Số đếm là bình phương độ dài của tổng.
 :::
 

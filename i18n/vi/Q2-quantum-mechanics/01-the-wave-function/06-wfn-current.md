@@ -1,7 +1,7 @@
 ---
 title: Xác suất chảy đi đâu
 source: content/Q2-quantum-mechanics/01-the-wave-function/06-wfn-current.md
-source_hash: "00000000"
+source_hash: "15e40a94"
 translator: agent
 reviewed_by: ""
 ---

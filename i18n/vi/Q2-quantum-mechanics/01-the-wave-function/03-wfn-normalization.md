@@ -51,7 +51,7 @@ $$ \Psi(x) = \frac{1}{(2\pi s^2)^{1/4}}\,e^{-x^2/(4s^2)} . $$ {#eq:wfn-gaussian}
 
 Với $s = \qty{0.1}{nm}$, cỡ của một nguyên tử, ta được $N = \qty{2.00}{nm^{-1/2}}$ và mật độ $\qty{3.99}{nm^-1}$ ở tâm. Giữa $-s$ và $s$ là xác suất 0,683, con số bạn đã biết từ độ tản mạn của các phép đo (math3:P1).
 
-Bạn chỉ cần chuẩn hoá một lần. Nếu @eq:wfn-norm đúng ở một thời điểm thì nó đúng ở mọi thời điểm sau đó, dù sóng chuyển động và trải rộng ra. Phương trình Schrödinger bảo đảm điều này. Bạn sẽ thấy vì sao ở nửa sau của chương, khi ta theo dõi dòng chảy của xác suất.
+Bạn chỉ cần chuẩn hoá một lần. Nếu @eq:wfn-norm đúng ở một thời điểm thì nó đúng ở mọi thời điểm sau đó, dù sóng chuyển động và trải rộng ra. Phương trình Schrödinger bảo đảm điều này. Bạn sẽ thấy vì sao ở @sec:wfn-current, khi ta theo dõi xác suất chảy đi đâu.
 
 ## Một sóng không có hai đầu
 

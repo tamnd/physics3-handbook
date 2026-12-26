@@ -1,7 +1,7 @@
 ---
 title: Hàm sóng là gì?
 source: content/Q2-quantum-mechanics/01-the-wave-function/09-wfn-meaning.md
-source_hash: "00000000"
+source_hash: "86fbf343"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Một cặp khe khéo hơn có cho biết ai đúng không? Không. Ba cách hi�
 
 Chuyện sẽ khác nếu có người sửa phương trình. Năm 1986, Giancarlo Ghirardi, Alberto Rimini và Tullio Weber đề xuất rằng các bước nhảy tự xảy ra, không cần phép đo nào [@ghirardi1986]. Một hạt đơn lẻ nhảy khoảng ba trăm triệu năm một lần. Trong một quả bóng gồm $10^{23}$ hạt thì cứ một phần mười micrô giây lại có một hạt nhảy, và nó kéo cả quả bóng theo. Vì thế một electron có thể đi hai đường, còn một quả bóng thì không. Đề xuất này có thể sai, và kiểm tra được, vì theo nó các vật nặng phải mất vân giao thoa.
 
-Vậy là người ta đi tìm vân giao thoa của những vật ngày càng nặng. Năm 2019, một nhóm ở Wien cho các phân tử bay qua một dãy cách tử. Mỗi phân tử gồm tới 2000 nguyên tử và có khối lượng hơn 25 000 đơn vị khối lượng nguyên tử. Vân vẫn hiện ra, rõ đúng như phương trình Schrödinger đòi hỏi [@fein2019]. Kết quả này loại bỏ một số phiên bản có bước nhảy dày. Phiên bản năm 1986 thì vẫn đứng vững: với tốc độ của nó, một phân tử như vậy chỉ nhảy khoảng mười nghìn năm một lần.
+Vậy là người ta đi tìm vân giao thoa của những vật ngày càng nặng. Năm 2019, một nhóm ở Viên cho các phân tử bay qua một dãy cách tử. Mỗi phân tử gồm tới 2000 nguyên tử và có khối lượng hơn 25 000 đơn vị khối lượng nguyên tử. Vân vẫn hiện ra, rõ đúng như phương trình Schrödinger đòi hỏi [@fein2019]. Kết quả này loại bỏ một số phiên bản có bước nhảy dày. Phiên bản năm 1986 thì vẫn đứng vững: với tốc độ của nó, một phân tử như vậy chỉ nhảy khoảng mười nghìn năm một lần.
 
 ## Đi tiếp thế nào
 

@@ -261,12 +261,9 @@ The true rates at the centre are in the ratio $1 : 4 : 9$. Put $r - r^2\tau$ int
 :::
 
 ::: solution exr:wfn-read-mean
-(a) The three steps hold the probabilities 0.10, 0.60 and 0.30, and their middles are at 0.5, 2 and $\qty{4}{nm}$. So
-$$ \langle x \rangle = (0.10 \times 0.5 + 0.60 \times 2 + 0.30 \times 4)\,\unit{nm} = \qty{2.45}{nm} . $$
+(a) The three steps hold the probabilities 0.10, 0.60 and 0.30, and their middles are at 0.5, 2 and $\qty{4}{nm}$. The sum $0.10 \times 0.5 + 0.60 \times 2 + 0.30 \times 4$ is 2.45, so $\langle x \rangle = \qty{2.45}{nm}$.
 
-(b) Over a step from $x_1$ to $x_2$ the integral of $x^2$ is $(x_2^3 - x_1^3)/3$. The heights 0.10, 0.30 and 0.15 then give
-$$ \langle x^2 \rangle = \frac{0.10 \times 1 + 0.30 \times 26 + 0.15 \times 98}{3}\,\unit{nm^2} = \qty{7.53}{nm^2} . $$
-Subtract $2.45^2 = 6.00$ and take the root: $\Delta x = \qty{1.24}{nm}$.
+(b) Over a step from $x_1$ to $x_2$ the integral of $x^2$ is $(x_2^3 - x_1^3)/3$. The differences $x_2^3 - x_1^3$ of the three steps are 1, 26 and $\qty{98}{nm^3}$. With the heights 0.10, 0.30 and $\qty{0.15}{nm^-1}$ the sum of the products is $\qty{22.6}{nm^2}$. A third of it is $\langle x^2 \rangle = \qty{7.53}{nm^2}$. Subtract $2.45^2 = 6.00$ and take the root: $\Delta x = \qty{1.24}{nm}$.
 
 (c) From $\Delta x/\sqrt{N} = \qty{0.10}{nm}$ follows $N = (1.237/0.10)^2 = 153$.
 

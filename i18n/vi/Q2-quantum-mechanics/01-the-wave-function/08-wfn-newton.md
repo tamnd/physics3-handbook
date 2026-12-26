@@ -1,7 +1,7 @@
 ---
 title: Khi electron chuyển động như quả bóng
 source: content/Q2-quantum-mechanics/01-the-wave-function/08-wfn-newton.md
-source_hash: "00000000"
+source_hash: "4ac2b17b"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Động lượng từ hàm sóng
 source: content/Q2-quantum-mechanics/01-the-wave-function/07-wfn-momentum.md
-source_hash: "00000000"
+source_hash: "0ee82a7f"
 translator: agent
 reviewed_by: ""
 ---
