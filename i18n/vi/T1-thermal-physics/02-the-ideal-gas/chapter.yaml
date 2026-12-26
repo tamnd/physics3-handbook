@@ -1,11 +1,11 @@
 source: content/T1-thermal-physics/02-the-ideal-gas/chapter.yaml
-source_hash: "11714443"
+source_hash: "3c2fcef5"
 translator: agent
 reviewed_by: ""
 title: Khí lí tưởng
 budget: 34
 concepts: [pressure, boyles-law, charles-law, equation-of-state, amount-of-substance, ideal-gas, ideal-gas-law, kinetic-theory-of-gases, rms-speed, partial-pressure]
 figures: [t1-02-opening, t1-02-predict, t1-02-boyle-tube, t1-02-boyle-data, t1-02-isotherms, t1-02-charles, t1-02-molar-volume, t1-02-box, t1-02-wall-force, t1-02-speeds, t1-02-real-gases, t1-02-lab-setup, t1-02-lab-fit, t1-02-exr-syringe, t1-02-exr-cycle]
-sims: []
+sims: [gasbox]
 data: []
 sources: [boyle1662, gaylussac1802, avogadro1811, bipm2019, dymond1980, west1983, clausius1857, maxwell1860, schroeder2000, blundell2010, bosch2021bmp280, maxim2019ds18b20]

@@ -1,0 +1,67 @@
+# R1, chapter 3, fig:tdl-survival. Muons fall from the summit of Mount Washington, 1907 m above sea level, as
+# figs/R1/r1-03-survival.py and eq:tdl-decay-moving. The time of the ground for the fall is t = 1907 m/(beta c), and
+# the fraction left at sea level is e^{-t/(gamma tau)} with tau = 2.197 us. The reader sets gamma. The start value
+# gamma = 9 is the still picture: t = 6.40 us, 0.723 of the muons are left, and 563 an hour become 407.
+inputs:
+  - key: gamma
+    label:
+      en: "Lorentz factor of the muons, <var>γ</var>"
+      vi: "Hệ số Lorentz của muon, <var>γ</var>"
+    min: 2
+    max: 30
+    step: 0.5
+    start: 9
+readout:
+  - key: beta
+    label:
+      en: "Speed, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ, <var>v</var>/<var>c</var>"
+    unit: ""
+    digits: 5
+  - key: t
+    label:
+      en: "Time of the fall on the ground, <var>t</var>"
+      vi: "Thời gian rơi theo mặt đất, <var>t</var>"
+    unit: "µs"
+    digits: 2
+  - key: sdil
+    label:
+      en: "Fraction left, with dilation"
+      vi: "Phần còn lại, có giãn thời gian"
+    unit: ""
+    digits: 3
+  - key: sno
+    label:
+      en: "Fraction left, without dilation"
+      vi: "Phần còn lại, không giãn thời gian"
+    unit: ""
+    digits: 3
+  - key: nsea
+    label:
+      en: "Count at sea level, from 563 an hour"
+      vi: "Số đếm ở mực nước biển, từ 563 mỗi giờ"
+    unit: "h⁻¹"
+    digits: 0
+  - key: energy
+    label:
+      en: "Energy of a muon, <var>γ</var><var>mc</var>²"
+      vi: "Năng lượng của một muon, <var>γ</var><var>mc</var>²"
+    unit: "GeV"
+    digits: 2
+say:
+  fs:
+    en: "These are the muons Frisch and Smith chose. The fall takes {t} µs on the ground, and a fraction {sdil} survives, so 563 an hour become {nsea}. They counted 408."
+    vi: "Đây là những muon mà Frisch và Smith đã chọn. Theo mặt đất, cú rơi kéo dài {t} µs và phần sống sót là {sdil}, nên 563 mỗi giờ còn lại {nsea}. Hai ông đếm được 408."
+  fall:
+    en: "The fall takes {t} µs on the ground. With dilation a fraction {sdil} survives, and 563 an hour become {nsea}. Without it only {sno} would survive."
+    vi: "Theo mặt đất, cú rơi kéo dài {t} µs. Có giãn thời gian thì phần sống sót là {sdil}, và 563 mỗi giờ còn lại {nsea}. Không có nó thì chỉ còn {sno}."
+checks:
+  # fig:tdl-survival: gamma = 9, beta = sqrt(80)/9, t = 1907/(beta c) = 6.40 us
+  - in: {}
+    out: {beta: 0.9938079899999065, t: 6.40070049691325, sdil: 0.7234606495538152, sno: 0.054291798141662365, nsea: 407.30834569879795, energy: 0.9509256, say: fs}
+  # the low end of the slider: gamma = 2, beta = sqrt(3)/2
+  - in: {gamma: 2}
+    out: {beta: 0.8660254037844386, t: 7.345127830698239, sdil: 0.1879410883239713, sno: 0.03532185268039878, nsea: 105.81083272639584, energy: 0.2113168, say: fall}
+  # the high end of the slider: gamma = 30
+  - in: {gamma: 30}
+    out: {beta: 0.9994442900376633, t: 6.36460416937201, sdil: 0.9079508097295943, sno: 0.05519117097217098, nsea: 511.1763058777616, energy: 3.169752, say: fall}

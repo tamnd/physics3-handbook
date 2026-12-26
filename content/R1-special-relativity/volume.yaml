@@ -5,8 +5,8 @@ description: >-
 slug: special-relativity
 level: undergraduate
 year: 2
-budget: 350
-# The budget of the plan, docs/plan/volumes/R1.md: chapters of 316 pages and an apparatus of 34 pages, against the 300 pages of the roadmap; the sizes measured in T1 and S15 give the reason. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+budget: 364
+# The budget of the plan, docs/plan/volumes/R1.md: chapters of 330 pages and an apparatus of 34 pages, against the 300 pages of the roadmap; the sizes measured in T1 and S15 give the reason. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build: chapter 1 has 42 pages, from 41 in the draft build of 2026-12-25.
 prerequisites: [E1]
 math3: [A1, N1]
 units: SI

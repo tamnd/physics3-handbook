@@ -65,7 +65,7 @@ func Bisect(f func(float64) float64, a, b, tol float64) (float64, int, error) {
 }
 ```
 
-Có ba chi tiết đáng chú ý. Phép thử `(fm > 0) == (fa > 0)` so sánh dấu mà không cần nhân. Tích `fa*fm` của hai giá trị cỡ $10^{-200}$ sẽ bị tràn dưới về 0 và mất dấu. Hàm từ chối một khoảng không đổi dấu và trả về `ErrBracket`, vì chia đôi một khoảng như thế sẽ cho một đáp số sai mà không có cảnh báo nào. Và vòng lặp dừng khi không còn số `float64` nào giữa $a$ và $b$, nên nó không thể chạy mãi, dù `tol` là bao nhiêu.
+Có ba chi tiết đáng chú ý. Phép thử `(fm > 0) == (fa > 0)` so sánh dấu mà không cần nhân. Tích `fa*fm` của hai giá trị cỡ $10^{-200}$ sẽ bị tràn dưới về 0 và mất dấu. Hàm từ chối một khoảng không đổi dấu và trả về `ErrBracket`, vì chia đôi một khoảng như thế sẽ cho một kết quả sai mà không có cảnh báo nào. Và vòng lặp dừng khi không còn số `float64` nào giữa $a$ và $b$, nên nó không thể chạy mãi, dù `tol` là bao nhiêu.
 
 ## Hội tụ nhanh tới đâu
 

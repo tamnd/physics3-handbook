@@ -99,6 +99,48 @@ symbols:
     concept: ""
     volume: R1/01-the-problem
     local: false
+  - latex: '\varphi'
+    macro: ""
+    meaning: angle between an arm and the ether wind
+    concept: "ether-wind"
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: shift of the fringes, in fringes
+    concept: "michelson-morley-experiment"
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: amplitude of the swing of the fringes
+    concept: "michelson-morley-experiment"
+    volume: R1/01-the-problem
+    local: true
+  - latex: '\alpha'
+    macro: ""
+    meaning: angle of aberration
+    concept: "aberration-of-starlight"
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: distance to a star
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
+  - latex: 'L_\parallel'
+    macro: ""
+    meaning: length of an arm along its motion, contracted
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
+  - latex: '\kappa'
+    macro: ""
+    meaning: dielectric constant of the plastic of a cable
+    concept: ""
+    volume: R1/01-the-problem
+    local: true
   # R1 Special Relativity, chapter 2
   - latex: 'k'
     macro: ""
@@ -159,4 +201,65 @@ symbols:
     meaning: lag of the front clock behind the rear clock
     concept: ""
     volume: R1/02-the-two-postulates
+    local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: tick of a light clock in its own frame
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: tick of a moving light clock, by the clocks of the platform
+    concept: ""
+    volume: R1/02-the-two-postulates
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: Lorentz factor
+    concept: "lorentz-factor"
+    volume: R1/02-the-two-postulates
+    local: false
+  # R1 Special Relativity, chapter 3
+  - latex: '\Delta t_0'
+    macro: ""
+    meaning: time between two events on the one clock that is present at both
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: '\Delta t'
+    macro: ""
+    meaning: time between the same two events by the clocks of a frame in which that clock moves
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: mean life of an unstable particle at rest
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: '\tau_\mu'
+    macro: ""
+    meaning: mean life of the muon at rest
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: 'N_0'
+    macro: ""
+    meaning: number of particles at the start
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of particles left at the time t
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: 'L_0'
+    macro: ""
+    meaning: length of a rod in its own frame
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
     local: true

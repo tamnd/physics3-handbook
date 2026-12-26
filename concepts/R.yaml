@@ -23,6 +23,18 @@
     vi: gió ête
   home: R1/01-the-problem/04-gal-ether-wind
   prerequisites: [ether, relative-velocity]
+- id: michelson-morley-experiment
+  term:
+    en: Michelson-Morley experiment
+    vi: thí nghiệm Michelson-Morley
+  home: R1/01-the-problem/05-gal-michelson-morley
+  prerequisites: [ether-wind, michelson-interferometer, interference]
+- id: aberration-of-starlight
+  term:
+    en: aberration of starlight
+    vi: quang sai của ánh sao
+  home: R1/01-the-problem/06-gal-ways-out
+  prerequisites: [ether, relative-velocity]
 - id: postulates-of-special-relativity
   term:
     en: postulates of special relativity
@@ -45,13 +57,19 @@
   term:
     en: time dilation
     vi: sự giãn thời gian
-  home: R1/03-time-dilation-and-length-contraction
-  prerequisites: []
+  home: R1/03-time-dilation-and-length-contraction/01-tdl-time-dilation
+  prerequisites: [lorentz-factor, relativity-of-simultaneity]
+- id: mean-life-of-a-moving-particle
+  term:
+    en: mean life of a moving particle
+    vi: thời gian sống trung bình của hạt chuyển động
+  home: R1/03-time-dilation-and-length-contraction/02-tdl-muons-cosmic
+  prerequisites: [mean-life, time-dilation]
 - id: length-contraction
   term:
     en: length contraction
     vi: sự co độ dài
-  home: R1/03-time-dilation-and-length-contraction
+  home: R1/03-time-dilation-and-length-contraction/04-tdl-length-contraction
   prerequisites: [time-dilation]
 - id: lorentz-transformation
   term:
@@ -72,3 +90,9 @@
     en: [four-momenta]
   home: R1/07-four-vectors
   prerequisites: [lorentz-transformation, momentum, energy]
+- id: lorentz-factor
+  term:
+    en: Lorentz factor
+    vi: hệ số Lorentz
+  home: R1/02-the-two-postulates/05-pst-light-clock
+  prerequisites: [speed-of-light]

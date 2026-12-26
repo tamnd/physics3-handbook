@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-06-area.py in Vietnamese.
+'$t\;(\mathrm{ms})$': '$t\;(\mathrm{ms})$'
+'$F\;(\mathrm{N})$': '$F\;(\mathrm{N})$'
+'$\text{area} = J$': '$\text{diện tích} = J$'
+'$F_\text{avg}$': '$F_\text{avg}$'
+'A graph of force F in newtons, from 0 to 2000, against time t in milliseconds, from 0 to 10. The force rises in a straight line from 0 at 0 ms to 2000 N at 4 ms and falls in a straight line back to 0 at 8 ms. The triangle under it is shaded and marked area = J. A dashed horizontal line at 1000 N from 0 to 8 ms, marked F avg, closes a rectangle with the same base.': 'Đồ thị lực F tính bằng niutơn, từ 0 đến 2000, theo thời gian t tính bằng mili giây, từ 0 đến 10. Lực tăng theo đường thẳng từ 0 lúc 0 ms đến 2000 N lúc 4 ms rồi giảm theo đường thẳng về 0 lúc 8 ms. Tam giác dưới đồ thị được tô màu và ghi diện tích = J. Một đường nằm ngang nét đứt ở 1000 N từ 0 đến 8 ms, ghi F avg, khép lại một hình chữ nhật có cùng đáy.'

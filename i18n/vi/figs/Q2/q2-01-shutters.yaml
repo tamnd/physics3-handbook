@@ -1,0 +1,3 @@
+# The labels of figs/Q2/q2-01-shutters.py in Vietnamese.
+'closed': 'đóng'
+'Eight bars in a row, each above a small picture of a wall with three slits A, B and C. With no slit open the count is 0. With one slit open it is 1, three times, marked plus. With two slits open it is 4, three times, marked minus. With all three open it is 9, marked plus.': 'Tám cột xếp thành hàng, mỗi cột ở trên một hình nhỏ của vách có ba khe A, B và C. Khi không khe nào mở, số đếm là 0. Khi một khe mở, số đếm là 1, ba lần, ghi dấu cộng. Khi hai khe mở, số đếm là 4, ba lần, ghi dấu trừ. Khi cả ba khe mở, số đếm là 9, ghi dấu cộng.'

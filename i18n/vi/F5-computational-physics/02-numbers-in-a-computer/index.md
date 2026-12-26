@@ -1,7 +1,7 @@
 ---
 title: Các số trong máy tính
 source: content/F5-computational-physics/02-numbers-in-a-computer/index.md
-source_hash: "5cba5aed"
+source_hash: "e92bfb8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ngày 25 tháng 2 năm 1991, một tên lửa Scud rơi trúng một doanh trạ
 
 Trong hệ nhị phân, 1/10 không bao giờ dừng: $0{,}000110011001100\dots$, với nhóm 0011 lặp lại mãi. Một thanh ghi 24 bit giữ vài chữ số và bỏ phần còn lại. Phần bị bỏ nhỏ hơn $10^{-7}$, nhưng cứ mỗi phần mười giây nó lại mất một lần. Sau 100 giờ, đồng hồ chậm 0,34 s. Một tên lửa Scud bay với tốc độ khoảng 1700 m/s, nên trong thời gian đó nó đi được hơn nửa kilômét. Vì thế máy tính tìm mục tiêu ở sai chỗ trên bầu trời. @fig:flt-opening cho thấy sai số tăng theo thời gian khẩu đội đã chạy. Chương trình đã sửa tới Dhahran ngày 26 tháng 2, muộn một ngày.
 
-Phép tính của Patriot không hề cẩu thả. Mỗi bước đều là giá trị gần nhất mà thanh ghi giữ được, và sai số của một bước quá nhỏ để nhận ra. Nó gây hại vì được lặp lại hàng triệu lần theo cùng một chiều. Chương này nói về những sai số như thế. Máy tính lưu số nguyên và số thực bằng một số bit cố định. Số nguyên có thể bị tràn. Số thực bị làm tròn ở mỗi bước. Trước hết ta xem một số `float64` được lưu thế nào và các số lân cận của nó cách nhau bao xa. Sau đó ta theo dõi sai số làm tròn qua một tổng một triệu số hạng. Ta tìm xem khi nào nó lớn dần, khi nào nó tự triệt tiêu trung bình. Nửa sau của chương bàn về sự triệt tiêu và các đơn vị rút gọn, rồi trở lại đồng hồ của Patriot trong một bài thực hành.
+Phép tính của Patriot không hề cẩu thả. Mỗi bước đều đúng tới một đơn vị ở chữ số cuối của thanh ghi, và sai số của một bước quá nhỏ để nhận ra. Nó gây hại vì được lặp lại hàng triệu lần theo cùng một chiều. Chương này nói về những sai số như thế. Máy tính lưu số nguyên và số thực bằng một số bit cố định. Số nguyên có thể bị tràn. Số thực bị làm tròn ở mỗi bước. Trước hết ta xem một số `float64` được lưu thế nào và các số lân cận của nó cách nhau bao xa. Sau đó ta theo dõi sai số làm tròn qua một tổng một triệu số hạng. Ta tìm xem khi nào nó lớn dần, khi nào nó tự triệt tiêu trung bình. Nửa sau của chương bàn về sự triệt tiêu và các đơn vị rút gọn, rồi trở lại đồng hồ của Patriot trong một bài thực hành.
 
 ## Mục tiêu
 

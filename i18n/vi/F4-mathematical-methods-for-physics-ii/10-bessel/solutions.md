@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/10-bessel/solutions.md
-source_hash: "0d03026b"
+source_hash: "9e86c2a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,24 @@ reviewed_by: ""
 1. $f_1 = (2{,}4048/4\pi)\sqrt{9{,}81/1{,}20} = \qty{0.547}{Hz}$ và $f_2 = 2{,}295f_1 = \qty{1.256}{Hz}$.
 2. Thời gian tỉ lệ với $a^2$, nên lâu gấp bốn lần: khoảng \qty{275}{min}, tức bốn tiếng rưỡi.
 3. $J_0(j_{0,1}r/a)$ chỉ bằng $1$ ở tâm và giảm về không ở vành. Để khớp trung bình với một trạng thái đầu phẳng, nó phải bắt đầu trên $1$. Các mode cao hơn sau đó kéo tâm về lại $\theta_0$; hệ số của chúng đổi dấu xen kẽ.
+:::
+
+::: answer chk:bsl-spherical
+1. Với $u = \sin kr$, $R = u/(kr)$ cho $R'' + (2/r)R' = u''/(kr) = -k^2R$, nên phương trình được thỏa mãn. $\cos kr/(kr)$ vô hạn tại $r = 0$, mà tâm lại thuộc quả cầu.
+2. $j_1 = -j_0' = -\bigl(\cos x/x - \sin x/x^2\bigr) = \sin x/x^2 - \cos x/x$.
+3. $f = 2{,}0816\times\qty{343}{m/s}/(2\pi\times\qty{0.050}{m}) = \qty{2.27}{kHz}$. Không khí dồn từ bên này sang bên kia, và một mặt phẳng qua tâm giữ nguyên áp suất trung bình.
+:::
+
+::: answer chk:bsl-airy
+1. $\sin\theta_1 = 1{,}22\times\qty{650e-9}{m}/\qty{1.0e-4}{m} = \qty{7.9e-3}{rad}$. Trên tường, vòng tối có bán kính \qty{2.4}{cm}, nên nó rộng \qty{4.8}{cm}.
+2. Biên độ là $2J_1(v)/v$, tối ở nơi $J_1$ bằng không. $J_0$ chỉ xuất hiện bên trong tích phân trên lỗ.
+3. Góc nhỏ nhất giảm còn một nửa. Lỗ có diện tích gấp bốn, nên gom được ánh sáng gấp bốn.
+:::
+
+::: answer chk:bsl-drum-lab
+1. $350/142 = 2{,}46$. Cú gõ ở tâm chỉ nuôi các mode có $n = 0$, nên hai đỉnh là $(0, 1)$ và $(0, 2)$. Tỉ số cao hơn giá trị lí tưởng $2{,}295$, vì không khí hạ $(0, 1)$, mode có sóng dài nhất, nhiều nhất.
+2. Mode $(1, 1)$ có một đường kính nút đi qua tâm. Mặt trống không chuyển động ở đó, nên đầu ngón tay đặt ở đó không lấy năng lượng của nó.
+3. Ngay phía trên tâm, âm từ hai nửa của một mode có $n \ge 1$ đến cùng lúc với dấu ngược nhau, và triệt tiêu. Điện thoại sẽ chỉ nghe được các mode có $n = 0$.
 :::
 
 ## Phần mở đầu
@@ -160,4 +178,102 @@ Dùng phương pháp Newton cho $g(x) = \sin x - x\cos x$, với $g'(x) = x\sin 
 
 ::: solution exr:bsl-finite-can
 (a) Gọi $C(r, t)$ là nghiệm của hình trụ dài và $P(z, t)$ là nghiệm của tấm phẳng, mỗi nghiệm bắt đầu ở $1$ và bằng không trên biên của nó. Khi đó $(CP)_t = C_tP + CP_t = D(\nabla_r^2C)P + DC\,P_{zz} = D\nabla^2(CP)$. Tích này bằng không trên mặt bên và hai đầu, và bắt đầu ở $1$. Vậy $\theta = \theta_0CP$. (b) Hai tốc độ tắt là $5{,}783D/a^2 = \qty{6.34e-4}{s^{-1}}$ và $\pi^2D/H^2 = \qty{1.16e-4}{s^{-1}}$. Khi đó $6/51 = 1{,}602 \times 1{,}273\,e^{-(\qty{7.50e-4}{s^{-1}})t}$, nên $t = \ln(17{,}34)/\qty{7.50e-4}{s^{-1}} = \qty{3810}{s}$, tức \qty{63}{min}. Chuỗi đầy đủ cho \qty{63.2}{min}. (c) $69 - 63$, khoảng năm phút.
+:::
+
+## Quả cầu
+
+::: answer exr:bsl-spherical-check
+(a) $j_2 = (3/x^3 - 1/x)\sin x - (3/x^2)\cos x$. (b) $j_1 \approx x/3$. (c) $j_1 \approx -\cos x/x = \sin(x - \pi/2)/x$.
+:::
+
+::: solution exr:bsl-spherical-check
+(a) $j_1' = \sin x/x + 2\cos x/x^2 - 2\sin x/x^3$. Khi đó $j_2 = j_1/x - j_1'$ cho $\sin x/x^3 - \cos x/x^2 - \sin x/x - 2\cos x/x^2 + 2\sin x/x^3$. Gom các số hạng lại, ta được dạng trong đáp số. (b) $\sin x/x^2 \approx 1/x - x/6$ và $\cos x/x \approx 1/x - x/2$. Hai số hạng $1/x$ triệt tiêu, còn $-x/6 + x/2 = x/3$. (c) Khi $x$ lớn, số hạng $\sin x/x^2$ nhỏ hơn $\cos x/x$ cỡ $x$ lần. Phần còn lại là $-\cos x/x$, và $-\cos x = \sin(x - \pi/2)$.
+:::
+
+::: answer exr:bsl-helium-ball
+(a) \qty{1136}{Hz}, \qty{1825}{Hz} và \qty{2453}{Hz}. (b) \qty{3336}{Hz}, \qty{5356}{Hz} và \qty{7202}{Hz}, cùng cao gấp $2{,}94$ lần, với tỉ số giữ nguyên. (c) Không.
+:::
+
+::: solution exr:bsl-helium-ball
+(a) $c/(2\pi a) = \qty{343}{m/s}/(2\pi\times\qty{0.100}{m}) = \qty{545.9}{Hz}$. Ba không điểm thấp nhất của @eq:bsl-ball là $2{,}0816$, $3{,}3421$ và $4{,}4934$, ứng với $\ell = 1$, $2$ và $0$. (b) Mọi tần số đều bằng $z\,c/(2\pi a)$, nên cùng tăng theo $c$, gấp $1007/343 = 2{,}94$ lần. Các không điểm không đổi, nên các tỉ số cũng không đổi. (c) Trong chất khí $c = \sqrt{\gamma p/\rho}$. Ở nhiệt độ cố định, khối lượng riêng tăng cùng nhịp với áp suất, nên $c$ giữ nguyên. Chỉ có việc bóng căng ra do áp suất cao hơn mới hạ các tần số đi một chút.
+:::
+
+::: answer exr:bsl-potato
+(a) Quả cầu cần $j_0(qa) = 0$, nên $qa = k\pi$. (b) Sau khoảng \qty{1170}{s}, tức \qty{20}{min}. (c) Số hạng thứ hai bằng $-0{,}0025$, so với $0{,}375$.
+:::
+
+::: solution exr:bsl-potato
+(a) Khi không phụ thuộc góc, phương trình nhiệt trong quả cầu chỉ giữ phần theo bán kính của toán tử Laplace. Các mode của nó là $j_0(qr)$, như @eq:bsl-spherical-radial với $\ell = 0$, ở đây ta viết số sóng là $q$ để dành $k$ cho việc đếm các mode. Mỗi mode tắt dần theo $e^{-q^2Dt}$. Vỏ ở nhiệt độ cố định đòi $\sin(qa) = 0$, nên $qa = k\pi$. (b) Tính $\theta$ từ mốc \qty{100}{°C}, nên $\theta_0 = \qty{-80}{K}$. Ở \qty{70}{°C}, $\theta/\theta_0 = 30/80 = 0{,}375$. Hằng số thời gian là $a^2/(\pi^2D) = (\qty{0.030}{m})^2/(\pi^2\times\qty{1.3e-7}{m^2/s}) = \qty{701}{s}$. Khi đó $2e^{-t/701} = 0{,}375$ cho $t = 701\ln 5{,}33 = \qty{1174}{s}$. (c) Số hạng thứ hai là $-2e^{-4t/701} = -2\times 0{,}1875^4 = -0{,}0025$. Nó chưa tới \qty{1}{\%} của số hạng đầu, nên một số hạng là đủ.
+:::
+
+::: hint exr:bsl-dome
+$P_\ell^m(-\cos\theta) = (-1)^{\ell+m}P_\ell^m(\cos\theta)$.
+:::
+
+::: answer exr:bsl-dome
+(a) Sàn cứng đòi không có dòng khí đi xuyên qua nó, và ảnh qua gương cho đúng điều đó. (b) Các mode có $\ell + m$ chẵn. (c) \qty{22.7}{Hz} ($\ell = 1$, $m = \pm 1$), \qty{36.5}{Hz} ($\ell = 2$, $m = 0, \pm 2$) và \qty{49.1}{Hz} ($\ell = 0$).
+:::
+
+::: solution exr:bsl-dome
+(a) Không khí không thể đi xuyên qua sàn cứng, nên áp suất không có độ dốc theo phương vuông góc với sàn. Đặt ảnh qua gương của áp suất xuống dưới sàn. Khi đó cả quả cầu có một trường thỏa mãn phương trình sóng và giống nhau ở hai phía. Trường ấy thỏa điều kiện của vòm cứng ở mọi nơi. Vậy nó là một mode của quả cầu. (b) Phần góc là $P_\ell^m(\cos\theta)$ nhân với $\cos m\varphi$ hoặc $\sin m\varphi$. Dưới sàn, $\cos\theta$ đổi dấu, và theo gợi ý, mode giống nhau ở hai phía khi $\ell + m$ chẵn. (c) $c/(2\pi a) = \qty{343}{m/s}/(2\pi\times\qty{5.0}{m}) = \qty{10.92}{Hz}$. Không điểm $2{,}0816$ của $\ell = 1$ cho \qty{22.7}{Hz}, được giữ với $m = \pm 1$ nhưng không với $m = 0$. Không điểm $3{,}3421$ của $\ell = 2$ cho \qty{36.5}{Hz}, với $m = 0$ và $\pm 2$. Không điểm $4{,}4934$ của $\ell = 0$ cho \qty{49.1}{Hz}. Tiếp theo là $\ell = 3$ với $m = \pm 1, \pm 3$ ở \qty{49.3}{Hz}.
+:::
+
+## Đĩa Airy
+
+::: answer exr:bsl-pinhole
+(a) \qty{0.10}{mm}. (b) Ở \qty{2.6}{cm}. (c) Có, $D^2/\lambda = \qty{1.6}{cm}$.
+:::
+
+::: solution exr:bsl-pinhole
+(a) Vòng tối có bán kính \qty{1.95}{cm}, nên $\theta_1 = \qty{0.0195}{m}/\qty{2.5}{m} = \qty{7.8e-3}{rad}$. Khi đó $D = 1{,}22\lambda/\theta_1 = 1{,}22\times\qty{650e-9}{m}/(7{,}8\times 10^{-3})$, tức \qty{1.02e-4}{m}. (b) Vòng sáng ở $v = 5{,}1356$, vòng tối ở $v = 3{,}8317$. Các góc có cùng tỉ số $1{,}340$, nên bán kính là $1{,}340\times\qty{1.95}{cm} = \qty{2.6}{cm}$. (c) $D^2/\lambda = (\qty{1.02e-4}{m})^2/\qty{650e-9}{m} = \qty{0.016}{m}$, nhỏ hơn nhiều so với \qty{2.5}{m}.
+:::
+
+::: answer exr:bsl-headlights
+(a) Khoảng \qty{15}{km}. (b) Thủy tinh thể làm nhòe ảnh khi đồng tử mở rộng, và các tế bào nón của võng mạc nằm quá thưa. (c) Khoảng \qty{6}{km}.
+:::
+
+::: solution exr:bsl-headlights
+(a) $\theta_1 = 1{,}22\times\qty{550e-9}{m}/\qty{7e-3}{m} = \qty{9.6e-5}{rad}$, và $\qty{1.4}{m}/\theta_1 = \qty{14.6}{km}$. (b) Khi đồng tử mở rộng, ánh sáng đi qua cả mép thủy tinh thể. Mép không hội tụ ánh sáng về cùng điểm với phần giữa. Các tế bào nón ở giữa võng mạc cách nhau khoảng nửa phút cung. Vì thế mắt không lấy mẫu được một góc nhỏ hơn nhiều so với \qty{1}{′}. Đèn sáng còn bị tán xạ bên trong mắt. (c) $\theta_1 = \qty{2.24e-4}{rad}$ cho \qty{6.3}{km}. Giới hạn \qty{1}{′} cho khoảng \qty{4.8}{km}.
+:::
+
+::: hint exr:bsl-encircled
+Từ $(xJ_1)' = xJ_0$ ta có $J_1' = J_0 - J_1/x$.
+:::
+
+::: answer exr:bsl-encircled
+(a) Các số hạng chứa $J_0J_1$ triệt tiêu. (b) Phần ánh sáng là $1 - J_0(v_0)^2 - J_1(v_0)^2$. (c) $0{,}838$ bên trong vòng tối thứ nhất và $0{,}910$ bên trong vòng thứ hai.
+:::
+
+::: solution exr:bsl-encircled
+(a) $\bigl(J_0^2 + J_1^2\bigr)' = 2J_0J_0' + 2J_1J_1' = -2J_0J_1 + 2J_1\bigl(J_0 - J_1/x\bigr) = -2J_1^2/x$. (b) Tích phân bằng $4\int_0^{v_0}J_1^2/v\,\mathrm{d}v$. Theo (a), nó bằng $-2\bigl[J_0^2 + J_1^2\bigr]_0^{v_0} = 2\bigl(1 - J_0(v_0)^2 - J_1(v_0)^2\bigr)$, vì $J_0(0) = 1$ và $J_1(0) = 0$. Khi $v_0$ lớn, cả hai hàm đều tắt dần, và toàn bộ bằng $2$. (c) Tại một vòng tối, $J_1 = 0$. Vậy các phần là $1 - 0{,}4028^2 = 0{,}838$ và $1 - 0{,}3001^2 = 0{,}910$.
+:::
+
+::: answer exr:bsl-magnification
+(a) \qty{1.38}{″}. (b) Khoảng $43$. (c) \qty{13.8}{′}, một vệt tròn mờ không thêm chi tiết nào.
+:::
+
+::: solution exr:bsl-magnification
+(a) $\theta_1 = 1{,}22\times\qty{550e-9}{m}/\qty{0.10}{m} = \qty{6.7e-6}{rad}$, tức \qty{1.38}{″}. (b) $\qty{60}{″}/\qty{1.38}{″} = 43$. (c) $600\times\qty{1.38}{″} = \qty{830}{″}$, tức \qty{13.8}{′}. Khi ấy đĩa trông rộng gần bằng nửa Mặt Trăng tròn, vốn rộng khoảng \qty{31}{′}. Độ phóng đại thêm chỉ trải cùng một vệt nhòe lên phần lớn hơn của mắt. Không khí làm nhòe ảnh khoảng \qty{1}{″}, ngang với độ nhòe do thấu kính.
+:::
+
+## Thực hành: các âm bồi của một chiếc trống thật
+
+::: answer exr:bsl-lab-peaks
+(a) $n = 0$: $112$ và $281$. $n \ge 1$: $189$, $260$, $328$ và $363$. (b) $1{,}376$, $1{,}735$ và $1{,}921$, tức các mode $(2, 1)$, $(3, 1)$ và $(1, 2)$, với $189$ là $(1, 1)$. (c) $1{,}69$ và $2{,}51$, so với $1{,}593$ và $2{,}295$. Mọi tỉ số đều quá cao, vì không khí hạ mode thấp hơn trong mỗi cặp nhiều nhất.
+:::
+
+::: solution exr:bsl-lab-peaks
+(a) Cú gõ tại C chỉ nuôi các mode có $n = 0$. Đầu ngón tay tại C làm tắt chúng và để lại các mode khác. (b) Các tỉ số lí tưởng so với $(1, 1)$ là $5{,}1356/3{,}8317 = 1{,}340$, $6{,}3802/3{,}8317 = 1{,}665$ và $7{,}0156/3{,}8317 = 1{,}831$. Các tỉ số đo được gần những giá trị này nhất, nên các đỉnh là $(2, 1)$, $(3, 1)$ và $(1, 2)$. Mode $(4, 1)$ sẽ rơi vào gần $2{,}09$, tức khoảng \qty{394}{Hz}, trên đỉnh cuối cùng. Cả ba tỉ số đều cao hơn \qty{3}{\%} tới \qty{5}{\%}. (c) $189/112 = 1{,}69$ cao hơn $1{,}593$ là \qty{6}{\%}, còn $281/112 = 2{,}51$ cao hơn $2{,}295$ là \qty{9}{\%}. Mọi tỉ số đều quá cao. Theo @eq:bsl-air-load, không khí cộng $2\rho_\mathrm{air}a/j_{n,k}$ vào khối lượng của mặt trống, nhiều nhất ở mode có nghiệm nhỏ nhất. Trong mỗi cặp, mode thấp hơn có nghiệm nhỏ hơn, nên không khí hạ nó nhiều hơn mode cao, và tỉ số tăng lên.
+:::
+
+::: hint exr:bsl-lab-speed
+Ở câu (c), tần số vẫn quyết định tốc độ $c$ của sóng trên mặt trống, nhưng giờ $c^2 = S/(\sigma + \sigma_\mathrm{air})$.
+:::
+
+::: answer exr:bsl-lab-speed
+(a) \qty{62}{m/s}. (b) Khoảng \qty{1.9e3}{N/m}. (c) \qty{0.125}{kg/m^2}, và $S \approx \qty{2.4e3}{N/m}$, lớn hơn một phần tư. Khi đó $(2, 1)$ rơi vào \qty{260}{Hz}, đúng đỉnh của @exr:bsl-lab-peaks.
+:::
+
+::: solution exr:bsl-lab-speed
+(a) $f = j_{1,1}c/(2\pi a)$ cho $c = 2\pi\times\qty{0.20}{m}\times\qty{189}{Hz}/3{,}8317 = \qty{62.0}{m/s}$. (b) $S = \sigma c^2 = \qty{0.50}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{1.9e3}{N/m}$. (c) Với $(1, 1)$, số sóng là $q = 3{,}8317/\qty{0.20}{m} = \qty{19.2}{m^{-1}}$, nên không khí thêm $2\rho_\mathrm{air}/q = 2\times\qty{1.2}{kg/m^3}/\qty{19.2}{m^{-1}} = \qty{0.125}{kg/m^2}$. Tần số quyết định tốc độ $c = \sqrt{S/(\sigma + \sigma_\mathrm{air})}$, và tốc độ ấy vẫn là \qty{62.0}{m/s} của câu (a). Vậy $S = \qty{0.625}{kg/m^2}\times(\qty{62.0}{m/s})^2 = \qty{2.4e3}{N/m}$, lớn hơn kết quả (b) một phần tư. Với $(2, 1)$, $q = 5{,}1356/\qty{0.20}{m} = \qty{25.7}{m^{-1}}$, và không khí chỉ thêm \qty{0.093}{kg/m^2}. Khi đó $c = \sqrt{\qty{2.4e3}{N/m}/\qty{0.593}{kg/m^2}} = \qty{63.6}{m/s}$ và $f = 5{,}1356\times\qty{63.6}{m/s}/(2\pi\times\qty{0.20}{m}) = \qty{260}{Hz}$, đúng đỉnh mà @exr:bsl-lab-peaks gọi là $(2, 1)$. Với lực căng của câu (b), nó sẽ ở $189\times 1{,}340 = \qty{253}{Hz}$.
 :::

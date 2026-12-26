@@ -1,0 +1,11 @@
+key: wong2008
+type: book
+authors: [J. Y. Wong]
+title: Theory of Ground Vehicles
+edition: 4th
+publisher: John Wiley & Sons
+address: Hoboken
+year: 2008
+isbn: 978-0-470-17038-0
+open: false
+note: A text on the mechanics of road and off-road vehicles. Its Chapter 1 gives a table of average coefficients of road adhesion; on dry asphalt and concrete the peak value is 0.8 to 0.9 and the sliding value 0.75, on wet asphalt 0.5 to 0.7 and 0.45 to 0.6. B1 Chapter 12 takes its dry and wet coefficients from this table.

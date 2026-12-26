@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.07pt" height="195.21pt" viewBox="0 0 300.07 195.21">
 <!-- figure r1-02-lag from figs/R1/r1-02-lag.py, function lag_plot; fig:pst-lag -->
-<metadata id="m3-figure">{"name": "r1-02-lag", "source": "figs/R1/r1-02-lag.py", "function": "lag_plot", "labels": ["fig:pst-lag"], "sha256": "e90afc83f150680cdd4d8c1f7d61848597385ffb310335af9096aa8dcb1bbd3a", "alt": "A graph on log scales of the lag L v over c squared, in seconds from 10 to the minus 16 to 10 to the minus 2, against the speed v from 1 metre per second to 10 to the 8 metres per second. Three parallel straight lines of slope 1 rise to the right, for a coach of 24 metres, a train of 200 metres, and the diameter of the Earth, 12 742 kilometres, which is highest. A dot on the 200 metre line marks the train at 300 kilometres per hour, at 0.185 picoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "r1-02-lag", "source": "figs/R1/r1-02-lag.py", "function": "lag_plot", "labels": ["fig:pst-lag"], "sha256": "0a2c09582b0e7cf9b979287b42cc1696299c2c056bfff46d43ebbdc675abfd4a", "alt": "A graph on log scales of the lag L v over c squared, in seconds from 10 to the minus 16 to 10 to the minus 2, against the speed v from 1 metre per second to 10 to the 8 metres per second. Three parallel straight lines of slope 1 rise to the right, for a coach of 24 metres, a train of 200 metres, and the diameter of the Earth, 12 742 kilometres, which is highest. A dot on the 200 metre line marks the train at 300 kilometres per hour, at 0.185 picoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

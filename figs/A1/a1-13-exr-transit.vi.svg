@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="155.96pt" viewBox="0 0 370.67 155.96">
 <!-- figure a1-13-exr-transit from figs/A1/a1-13-exr-transit.py, function exr_transit; fig:exo-exr-transit -->
-<metadata id="m3-figure">{"name": "a1-13-exr-transit", "source": "figs/A1/a1-13-exr-transit.py", "function": "exr_transit", "labels": ["fig:exo-exr-transit"], "sha256": "14a216a3db7474b907f219db9fb1a51eb0941f3f44f7fe27c9f187ef788657ea", "sidecar": "468f5993d70f88ade1b29a272ab9f41f746614a5825d4dd1d8effb67a9a788ee", "alt": "A graph of the light of a star, divided by its level outside the transits, from 0.993 to 1.002, against time from 0 to 8 days. Dots scatter in a band about 0.001 wide around 1.000. Twice, near 1.6 and 7.0 days, a few dots drop together to near 0.995 for about 3 hours and then return."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-exr-transit", "source": "figs/A1/a1-13-exr-transit.py", "function": "exr_transit", "labels": ["fig:exo-exr-transit"], "sha256": "97721258230ba17c9e9f9b65fca56d6755f4715011d369c9657c7821e5ed5b05", "sidecar": "468f5993d70f88ade1b29a272ab9f41f746614a5825d4dd1d8effb67a9a788ee", "alt": "A graph of the light of a star, divided by its level outside the transits, from 0.993 to 1.002, against time from 0 to 8 days. Dots scatter in a band about 0.001 wide around 1.000. Twice, near 1.6 and 7.0 days, a few dots drop together to near 0.995 for about 3 hours and then return."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
