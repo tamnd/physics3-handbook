@@ -80,7 +80,7 @@ The fraction of muons left after a fall from \qty{1907}{m}, against the height a
 
 ## A spread of energies
 
-Frisch and Smith chose one narrow band of speeds with the iron and the plastic. Real muons arrive with a wide spread of energies, from below \qty{1}{GeV} to far above \qty{100}{GeV}. A detector without the iron counts them all. The slow ones decay soon, and the fast ones survive a fall of many kilometres. So a simple counter on a mountain and one at its foot differ by far less than a factor of 13. They also differ because the air stops the slowest muons. To predict their ratio, add up @eq:tdl-decay-moving over the spectrum of energies, with the loss of energy in the air. The lab of this chapter does that, with a detector on two floors of a building.
+Frisch and Smith chose one narrow band of speeds with the iron and the plastic. Real muons arrive with a wide spread of energies, from below \qty{1}{GeV} to far above \qty{100}{GeV}. A detector without the iron counts them all. The slow ones decay soon, and the fast ones survive a fall of many kilometres. So a simple counter on a mountain and one at its foot differ by far less than a factor of 13. They also differ because the air stops the slowest muons. To predict their ratio, add up @eq:tdl-decay-moving over the spectrum of energies, with the loss of energy in the air. The lab of this chapter does that, with a detector on the roof of a tall building and on open ground at its foot (@sec:tdl-muon-lab).
 
 ::: check chk:tdl-muons
 1. What fraction of muons at rest is left after \qty{4.4}{\micro s}?

@@ -41,7 +41,7 @@ The muons on the roof have a wide spread of momenta, from below \qty{1}{GeV/c} t
 The program `sims/R1/muons` takes the spectrum of muons at sea level from the fit of Reyna to the measured spectra [@reyna2006]. It splits the spectrum into 300 momenta from \qty{0.05}{GeV/c} to \qty{1000}{GeV/c} and 30 angles from the vertical. A muon at the angle $\theta$ crosses the air along the path $h/\cos\theta$. On the way it loses energy by the Bethe formula for air, about \qty{2}{MeV} for each \qty{1}{g/cm^2}, and it may decay by @eq:tdl-decay-moving. A muon counts at the foot if it survives and keeps the \qty{5}{MeV} that it needs to cross both slabs. For \qty{100}{m} of air, \qty{12}{g/cm^2}, the program gives the ratio 0.9887 with time dilation and 0.8177 without it. With no loss of energy the ratio with dilation is 0.9891, so over \qty{100}{m} the loss changes almost nothing. On the summit of Mount Washington, \qty{1907}{m} up, it would matter more: 6.7 percent of the muons stop in the air on the way down.
 :::
 
-The mean momentum of the muons is a few \qty{}{GeV/c}, so the sum with dilation lies above the estimate for one muon of \qty{1}{GeV/c}. Without dilation the slow muons count most, and the sum lies below it. Either way the two predictions differ by about 17 percent of the rate.
+The mean momentum of the muons is a few \qty{}{GeV/c}, so the sum with dilation lies above the estimate for one muon of \qty{1}{GeV/c}. Without dilation the slow muons weigh most in the sum, and it lies below the estimate. Either way the two predictions differ by about 17 percent of the rate.
 
 ## The analysis
 
@@ -66,12 +66,12 @@ $$
 \sigma_R = R\sqrt{\frac{1}{N_\mathrm{f}} + \frac{1}{N_\mathrm{r}}} = 1.016 \times \sqrt{\frac{1}{3099} + \frac{1}{3050}} = 0.026 .
 $$
 
-The ratio lies $(1.016 - 0.989)/0.026 = 1.1$ errors from the prediction with dilation. It lies $(1.016 - 0.818)/0.026 = 7.7$ errors from the prediction without it. A distance of one error is common, and a distance of 7.7 errors does not happen by chance. So the counts support time dilation.
+The ratio lies $(1.016 - 0.989)/0.026 = 1.0$ error from the prediction with dilation. It lies $(1.016 - 0.818)/0.026 = 7.6$ errors from the prediction without it. A distance of one error is common, and a distance of 7.6 errors does not happen by chance. So the counts support time dilation.
 
 *Check.* The rate on the roof is $3050/(6 \times 1800\ \mathrm{s}) = 0.28$ per second, the rate of step 2. Without dilation the foot would have counted about $0.818 \times 3050 = 2495$ muons, some 600 fewer than it did.
 :::
 
-The ratio came out above 1, though no prediction is above 1. That is not a fault. With an error of 0.026, a ratio that is truly 0.989 lands above 1 in about one run of the lab out of three. The lab can tell dilation from no dilation. It cannot see the small drop of 1.1 percent that dilation still leaves. For that the error must be some five times smaller than 0.011, and the counts some 400 times larger.
+The ratio came out above 1, though no prediction is above 1. That is not a fault. With an error of 0.026, a ratio that is truly 0.989 lands above 1 in about one run of the lab out of three. The lab can tell dilation from no dilation. It cannot see the small drop of 1.1 percent that dilation still leaves. For that the error must be some five times smaller than 0.011, and the counts some 140 times larger.
 
 A floor of concrete \qty{20}{cm} thick weighs about \qty{46}{g/cm^2}, as much as \qty{380}{m} of air. So the lab must not be done inside. Under 30 floors the program gives the ratio 0.40 even with dilation, since most of the slow muons stop in the concrete.
 
