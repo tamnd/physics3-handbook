@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.67pt" height="126.13pt" viewBox="0 0 383.67 126.13">
 <!-- figure f4-11-toner from figs/F4/f4-11-toner.py, function toner; fig:grn-toner -->
-<metadata id="m3-figure">{"name": "f4-11-toner", "source": "figs/F4/f4-11-toner.py", "function": "toner", "labels": ["fig:grn-toner"], "sha256": "d547539ff6d44b8a309c4a9b2ca5eaa5b95d673b8b72c74fc8724589585c885e", "sidecar": "f187d4006773d1872a22598b47b5965cf1b6a73d1b063010457b0025418d388b", "alt": "(a) A sketch of a round speck sitting on a flat metal surface, with a dashed circle for its image inside the metal and a row of dots on the metal, crowded under the speck, for the charge drawn there. A long arrow down for the image force, 4.9 times 10 to the minus 9 newtons, and a short one for the weight, 2.9 times 10 to the minus 12 newtons, drawn far too long. (b) The two forces against the diameter of the speck, both on scales of powers of ten: two straight lines, the image force steeper and far above the weight, with dots at 8 micrometres, where it is 1700 times larger."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-toner", "source": "figs/F4/f4-11-toner.py", "function": "toner", "labels": ["fig:grn-toner"], "sha256": "fe16d31b117f309b75bcf0fe7ab0f9b4887f7c87ff5e91b995b1763ee13ede78", "sidecar": "f187d4006773d1872a22598b47b5965cf1b6a73d1b063010457b0025418d388b", "alt": "(a) A sketch of a round speck sitting on a flat metal surface, with a dashed circle for its image inside the metal and a row of dots on the metal, crowded under the speck, for the charge drawn there. A long arrow down for the image force, 4.9 times 10 to the minus 9 newtons, and a short one for the weight, 2.9 times 10 to the minus 12 newtons, drawn far too long. (b) The two forces against the diameter of the speck, both on scales of powers of ten: two straight lines, the image force steeper and far above the weight, with dots at 8 micrometres, where it is 1700 times larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -433,15 +433,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="251.915" y="9.963"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 278.08 24.4 L 250.29 24.4 C 249.74 24.4 249.3 24.85 249.3 25.39 L 249.3 34.45 C 249.3 35 249.74 35.44 250.29 35.44 L 278.08 35.44 C 278.63 35.44 279.07 35 279.07 34.45 L 279.07 25.39 C 279.07 24.85 278.63 24.4 278.08 24.4 Z M 278.08 24.4 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="237.974" y="36.636"/>
-<use xlink:href="#glyph-2-8" x="240.325" y="36.636"/>
-<use xlink:href="#glyph-2-9" x="245.054" y="36.636"/>
+<use xlink:href="#glyph-2-15" x="250.784" y="32.103"/>
+<use xlink:href="#glyph-2-8" x="253.135" y="32.103"/>
+<use xlink:href="#glyph-2-9" x="257.863" y="32.103"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="251.091" y="36.636"/>
-<use xlink:href="#glyph-2-12" x="255.161" y="36.636"/>
-<use xlink:href="#glyph-2-4" x="259.988" y="36.636"/>
+<use xlink:href="#glyph-2-16" x="263.901" y="32.103"/>
+<use xlink:href="#glyph-2-12" x="267.971" y="32.103"/>
+<use xlink:href="#glyph-2-4" x="272.797" y="32.103"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-6" x="303.311" y="81.598"/>

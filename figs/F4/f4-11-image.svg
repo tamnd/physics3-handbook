@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.39pt" height="133.48pt" viewBox="0 0 361.39 133.48">
 <!-- figure f4-11-image from figs/F4/f4-11-image.py, function image; fig:grn-image -->
-<metadata id="m3-figure">{"name": "f4-11-image", "source": "figs/F4/f4-11-image.py", "function": "image", "labels": ["fig:grn-image"], "sha256": "78562b98df6714fa09d04681a0c2ac2938ce12d4de2bedc559d4e8a0e7cd11b1", "alt": "(a) A charge q a height z0 above a flat grounded sheet, drawn in a cut. Thin closed curves of equal potential surround the charge and flatten toward the sheet; below the sheet a dashed circle marks the image minus q at the same depth. (b) The charge on the sheet against the distance s from the foot of the charge: a bell that is 0.159 high at the foot and falls off over a few heights, with the part out to the square root of 3 times z0, half of the charge, shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-image", "source": "figs/F4/f4-11-image.py", "function": "image", "labels": ["fig:grn-image"], "sha256": "bc0c878a268864770c28693ae0e6a5932ba08f7041eeb3af748a1d28de29a5cb", "alt": "(a) A charge q a height z0 above a flat grounded sheet, drawn in a cut. Thin closed curves of equal potential surround the charge and flatten toward the sheet; below the sheet a dashed circle marks the image minus q at the same depth. (b) The charge on the sheet against the distance s from the foot of the charge: a bell that is 0.159 high at the foot and falls off over a few heights, with the part out to the square root of 3 times z0, half of the charge, shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -176,18 +176,20 @@
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-0" x="74.864" y="54.448"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 88.81 38.07 L 83.65 38.07 C 83.11 38.07 82.66 38.52 82.66 39.07 L 82.66 46.17 C 82.66 46.71 83.11 47.16 83.65 47.16 L 88.81 47.16 C 89.36 47.16 89.8 46.71 89.8 46.17 L 89.8 39.07 C 89.8 38.52 89.36 38.07 88.81 38.07 Z M 88.81 38.07 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="84.235" y="43.46"/>
+<use xlink:href="#glyph-1-0" x="84.15" y="43.545"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="84.15" y="99.341"/>
 <use xlink:href="#glyph-1-0" x="89.937" y="99.341"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.34 61.89 L 109.49 61.89 C 108.94 61.89 108.5 62.34 108.5 62.89 L 108.5 69.78 C 108.5 70.33 108.94 70.77 109.49 70.77 L 117.34 70.77 C 117.89 70.77 118.33 70.33 118.33 69.78 L 118.33 62.89 C 118.33 62.34 117.89 61.89 117.34 61.89 Z M 117.34 61.89 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="94.59" y="67.348"/>
+<use xlink:href="#glyph-1-2" x="109.987" y="67.348"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="98.18" y="69.224"/>
+<use xlink:href="#glyph-2-0" x="113.577" y="69.224"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="11.497" y="74.406"/>
