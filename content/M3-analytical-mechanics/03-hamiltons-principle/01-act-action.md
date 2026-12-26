@@ -46,7 +46,7 @@ The two terms pull against each other. A higher arc spends more time where $U$ i
 
 ## Bend the true path
 
-The family of @ex:act-throw stretches the true path up and down. A general bend adds any curve $\eta(t)$ to the height, with $\eta = 0$ at both ends, so that the ball still leaves and reaches the hands on time. For the throw $\mathcal{L}$ is a quadratic in $\dot z$ and has no higher power of $z$ than the first, so the change of the action is exact:
+The family of @ex:act-throw stretches the true path up and down. A general bend adds any curve $\eta(t)$ to the height, with $\eta = 0$ at both ends. The ball still leaves and reaches the hands on time. For the throw $\mathcal{L}$ is a quadratic in $\dot z$ with no power of $z$ above the first. So the change of the action is exact:
 
 $$ S[z + \eta] = S[z] + \int_0^T \bigl(m\dot z\dot\eta - mg\eta\bigr)\,\mathrm{d}t + \tfrac12 m\int_0^T \dot\eta^2\,\mathrm{d}t . $$ {#eq:act-throw-bend}
 

@@ -71,7 +71,7 @@ title: Solutions
 :::
 
 ::: solution exr:act-lemma
-(a) Since $f$ is continuous and $f(t_0) > 0$, it stays above $\tfrac12 f(t_0)$ on some span $a < t < b$ around $t_0$. (b) The function $(t - a)^2(b - t)^2$ and its first derivative are zero at $a$ and at $b$, so $\eta$ and $\dot\eta$ are continuous across the ends of the span, which is all that the integration by parts needs. On the span both $f$ and $\eta$ are positive, and outside it $\eta = 0$, so $\int f\eta\,\mathrm{d}t > 0$. This contradicts the assumption. (c) So $f(t_0) > 0$ is impossible, and the same argument with $-f$ rules out $f(t_0) < 0$. Hence $f = 0$ everywhere between the ends.
+(a) Since $f$ is continuous and $f(t_0) > 0$, it stays above $\tfrac12 f(t_0)$ on some span $a < t < b$ around $t_0$. (b) The function $(t - a)^2(b - t)^2$ and its first derivative are zero at $a$ and at $b$. So $\eta$ and $\dot\eta$ are continuous across the ends of the span, which is all that the integration by parts needs. On the span both $f$ and $\eta$ are positive, and outside it $\eta = 0$, so $\int f\eta\,\mathrm{d}t > 0$. This contradicts the assumption. (c) So $f(t_0) > 0$ is impossible, and the same argument with $-f$ rules out $f(t_0) < 0$. Hence $f = 0$ everywhere between the ends.
 :::
 
 ::: answer exr:act-free-end
@@ -103,7 +103,7 @@ For (b), write $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) - x\ddot x$ a
 :::
 
 ::: solution exr:act-osc-action
-(a) The solutions of $\ddot x = -\omega_0^2 x$ with $x(0) = 0$ are $x = A\sin\omega_0 t$. The end $x(T) = X$ gives $A = X/\sin\omega_0 T$, which exists if $\sin\omega_0 T \ne 0$. (b) Along a true path, $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) + \omega_0^2 x^2$. So $\mathcal{L} = \tfrac12 m\dot x^2 - \tfrac12 m\omega_0^2 x^2 = \tfrac12 m\,\frac{\mathrm{d}}{\mathrm{d}t}(x\dot x)$, and $S = \tfrac12 m\,x\dot x\,|_0^T = \tfrac12 mX\dot x(T)$. With $\dot x(T) = X\omega_0\cos\omega_0 T/\sin\omega_0 T$ this is $\tfrac12 m\omega_0 X^2\cot\omega_0 T$. (c) Here $\omega_0 T = \pi/2$ and $\cot(\pi/2) = 0$, so $S = 0$. The straight path has $\dot x = X/T$, and $S = \tfrac12 mX^2/T - \tfrac16 m\omega_0^2X^2T = \qty{0.0100}{J.s} - \qty{0.00822}{J.s} = \qty{0.00178}{J.s}$. The true path has the smaller action, since $T$ is shorter than half a period. (d) As $\omega_0 T$ approaches $\pi$, $\sin\omega_0 T$ goes to zero: the true path swings out further and further before it comes back to $X$, and $\cot\omega_0 T$ falls toward minus infinity. At half a period every true path from $x = 0$ is back at $x = 0$, the kinetic focus, and none reaches $X \ne 0$.
+(a) The solutions of $\ddot x = -\omega_0^2 x$ with $x(0) = 0$ are $x = A\sin\omega_0 t$. The end $x(T) = X$ gives $A = X/\sin\omega_0 T$, which exists if $\sin\omega_0 T \ne 0$. (b) Along a true path, $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) + \omega_0^2 x^2$. So $\mathcal{L} = \tfrac12 m\dot x^2 - \tfrac12 m\omega_0^2 x^2 = \tfrac12 m\,\frac{\mathrm{d}}{\mathrm{d}t}(x\dot x)$, and $S = \tfrac12 m\,x\dot x\,|_0^T = \tfrac12 mX\dot x(T)$. With $\dot x(T) = X\omega_0\cos\omega_0 T/\sin\omega_0 T$ this is $\tfrac12 m\omega_0 X^2\cot\omega_0 T$. (c) Here $\omega_0 T = \pi/2$ and $\cot(\pi/2) = 0$, so $S = 0$. The straight path has $\dot x = X/T$, and $S = \tfrac12 mX^2/T - \tfrac16 m\omega_0^2X^2T = \qty{0.0100}{J.s} - \qty{0.00822}{J.s} = \qty{0.00178}{J.s}$. The true path has the smaller action, since $T$ is shorter than half a period. (d) As $\omega_0 T$ approaches $\pi$, $\sin\omega_0 T$ goes to zero. The true path swings out further and further before it comes back to $X$, and $\cot\omega_0 T$ falls toward minus infinity. At half a period every true path from $x = 0$ is back at $x = 0$, the kinetic focus, and none reaches $X \ne 0$.
 :::
 
 ::: answer exr:act-mixed-bend
@@ -119,7 +119,7 @@ For (b), write $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) - x\ddot x$ a
 :::
 
 ::: solution exr:act-globe
-(a) The two ways along the equator add up to $360^\circ$, so the western way is $160^\circ$. (b) The eastern way runs past the point opposite the first town. All great circles from the first town meet again there, so a small bend of the way near that point costs nothing at the second order, and past it bends shorten the way. (c) The point opposite the first town, $180^\circ$ along, is the focus of the great circles from the start, as the end of half a period is for the oscillator.
+(a) The two ways along the equator add up to $360^\circ$, so the western way is $160^\circ$. (b) The eastern way runs past the point opposite the first town. All great circles from the first town meet again there. So a small bend of the way near that point costs nothing at the second order, and past it bends shorten the way. (c) The point opposite the first town, $180^\circ$ along, is the focus of the great circles from the start. The end of half a period plays the same part for the oscillator.
 :::
 
 ::: answer exr:act-buckyball
@@ -127,5 +127,5 @@ For (b), write $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) - x\ddot x$ a
 :::
 
 ::: solution exr:act-buckyball
-(a) The flight lasts $T = \qty{1.0}{m}/\qty{200}{m/s} = \qty{5.0e-3}{s}$. Then $\varepsilon_\hbar = \sqrt{4\hbar T/(\pi^2 m)} = \sqrt{4 \times \qty{1.055e-34}{J.s} \times \qty{5.0e-3}{s}/(9.87 \times \qty{1.2e-24}{kg})} = \qty{4.2e-7}{m}$. (b) This is about 400 times the size of the molecule. (c) The paths that add up spread over far more than the molecule itself, so a molecule sent through two slits a few hundred nanometres apart can go through both. Such molecules do show the stripes of interference.
+(a) The flight lasts $T = \qty{1.0}{m}/\qty{200}{m/s} = \qty{5.0e-3}{s}$. Then $\varepsilon_\hbar = \sqrt{4\hbar T/(\pi^2 m)} = \sqrt{4 \times \qty{1.055e-34}{J.s} \times \qty{5.0e-3}{s}/(9.87 \times \qty{1.2e-24}{kg})} = \qty{4.2e-7}{m}$. (b) This is about 400 times the size of the molecule. (c) The paths that add up spread over far more than the molecule itself. So a molecule sent through two slits a few hundred nanometres apart can go through both. Such molecules do show the stripes of interference.
 :::

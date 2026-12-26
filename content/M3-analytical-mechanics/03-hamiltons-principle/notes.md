@@ -9,12 +9,12 @@ Maupertuis spoke of a least action in 1744, and Euler and Lagrange made the idea
 :::
 
 ::: note {for=history}
-Feynman, as a student of Wheeler at Princeton, looked for a quantum mechanics that started from the action. Dirac had noted in 1933 that the phase of a quantum amplitude goes as the action over $\hbar$. Feynman built the sum over paths on this idea in his thesis of 1942, and published it in 1948 [@feynman1948]. His lecture on the principle of least action, given at Caltech in the early 1960s, explains the classical path with the arrows of @sec:act-why [@feynman1964, Chapter 19].
+Feynman, as a student of Wheeler at Princeton, looked for a quantum mechanics that started from the action. Dirac had noted in 1933 that the phase of a quantum amplitude goes as the action over $\hbar$. Feynman built the sum over paths on this idea in his thesis of 1942, and published it in 1948 [@feynman1948]. His Caltech lecture on the principle of least action, from the early 1960s, explains the classical path with the arrows of @sec:act-why [@feynman1964, Chapter 19].
 :::
 
 ## Where it goes
 
-This chapter got Lagrange's equations from one statement about whole paths, and found that the true path is a minimum of the action only before the first kinetic focus. The rest of the chapter adds constraints with multipliers, shows that Lagrangians that differ by a total derivative give the same motion, and finds paths on a computer by making a sum stationary. Chapter 4 ties each conserved quantity to a symmetry of the action. Chapter 9 writes the motion with momenta, and Chapter 12 uses the action as a function of the end point in the Hamilton-Jacobi equation. Chapter 14 writes the action of a string and a field. In quantum mechanics the action over $\hbar$ is the phase of each path.
+This chapter got Lagrange's equations from one statement about whole paths. It found that the true path is a minimum of the action only before the first kinetic focus. The rest of the chapter adds constraints with multipliers, and shows that Lagrangians that differ by a total derivative give the same motion. It also finds paths on a computer by making a sum stationary. Chapter 4 ties each conserved quantity to a symmetry of the action. Chapter 9 writes the motion with momenta, and Chapter 12 uses the action as a function of the end point in the Hamilton-Jacobi equation. Chapter 14 writes the action of a string and a field. In quantum mechanics the action over $\hbar$ is the phase of each path.
 
 ## Other books
 

@@ -10,11 +10,11 @@ Throw a ball to a friend four metres away. It leaves your hand, rises a little o
 
 Give each curve a number: the integral of $K - U$ along it, from the throw to the catch. A curve that rises higher has more potential energy, and it needs more speed to get there in time. A flatter curve keeps the ball low but slow. Does the true curve have a special number?
 
-It does, and Hamilton said so in 1834. The true path makes this integral, the action, stationary. Bend the path a little and keep its two ends, and the action does not change to first order in the bend. Lagrange's equations follow from this one statement, in any coordinates. The statement looks at the whole path at once, not at one instant.
+It does, and Hamilton said so in 1834 and 1835. The true path makes this integral, the action, stationary. Bend the path a little and keep its two ends, and the action does not change to first order in the bend. Lagrange's equations follow from this one statement, in any coordinates. The statement looks at the whole path at once, not at one instant.
 
-The chapter computes the action of a throw and of the paths near it, and states the principle. It derives Lagrange's equations from it with the calculus of variations of F4, Chapter 13. Then it shows that the action is not always a minimum: the path of an oscillator that lasts longer than half a period sits at a saddle. It asks why nature follows a rule about whole paths, with the least time of light as the model and quantum mechanics as the reason. Later sections add constraints, find paths on a computer by making a sum stationary, and film a thrown ball.
+The chapter computes the action of a throw and of the paths near it, and states the principle. It derives Lagrange's equations from it with the calculus of variations of F4, Chapter 13. Then it shows that the action is not always a minimum. The path of an oscillator that lasts longer than half a period sits at a saddle. It asks why nature follows a rule about whole paths, with the least time of light as the model and quantum mechanics as the reason. Later sections add constraints, find paths on a computer by making a sum stationary, and film a thrown ball.
 
-The chapter uses the Lagrangian and Lagrange's equations of Chapter 2 (@sec:lag-from-dalembert), the motion of a projectile of M1, Chapter 2 (@eq:projectile-position), the oscillator of M2, Chapter 1 (@eq:sho), and the principle of least time of E3, Chapter 2 (@sec:rfr-least-time).
+The chapter uses the Lagrangian and Lagrange's equations of Chapter 2 (@sec:lag-from-dalembert) and the motion of a projectile of M1, Chapter 2 (@eq:projectile-position). It also uses the oscillator of M2, Chapter 1 (@eq:sho), and the principle of least time of E3, Chapter 2 (@sec:rfr-least-time).
 
 ## Goals
 
@@ -29,7 +29,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses Lagrange's equations, the motion of a projectile, the oscillator and a few integrals. Try the questions. If an answer is wrong, read @sec:lag-recipe, M1, Chapter 2 (@eq:projectile-position) or M2, Chapter 1 (@eq:sho) again, or the part of F3, Chapter 3 on integrals.
+This chapter uses Lagrange's equations, the motion of a projectile, the oscillator and a few integrals. Try the questions. If an answer is wrong, reread @sec:lag-recipe, M1, Chapter 2 (@eq:projectile-position) or M2, Chapter 1 (@eq:sho), or the part of F3, Chapter 3 on integrals.
 
 ::: check chk:act-ready
 1. Find $\int_0^T t(T - t)\,\mathrm{d}t$ and $\int_0^T (T - 2t)^2\,\mathrm{d}t$.
@@ -42,7 +42,7 @@ This chapter uses Lagrange's equations, the motion of a projectile, the oscillat
 ## Predict
 
 ::: figure fig:act-predict {fig=m3-03-predict width=0.7}
-Three paths of a ball between two hands \qty{4.0}{m} apart, each taking \qty{1.0}{s}: a straight line at a steady speed, a low arc that rises \qty{0.61}{m} and a high arc that rises \qty{2.45}{m}.
+Three paths of a ball between two hands \qty{4.0}{m} apart, each taking \qty{1.0}{s}. They are a straight line at a steady speed, a low arc that rises \qty{0.61}{m} and a high arc that rises \qty{2.45}{m}.
 :::
 
-Before you read on, look at @fig:act-predict. Each path takes the ball from one hand to the other in the same second. Add up $K - U$ along each path, from the throw to the catch. Which of the three has the smallest total: the straight line, the shortest path, or one of the arcs? Write down your guess and a reason. @sec:act-action answers it.
+Before you read on, look at @fig:act-predict. Each path takes the ball from one hand to the other in the same second. Add up $K - U$ along each path, from the throw to the catch. Which of the three has the smallest total: the straight line, which is the shortest, or one of the arcs? Write down your guess and a reason. @sec:act-action answers it.

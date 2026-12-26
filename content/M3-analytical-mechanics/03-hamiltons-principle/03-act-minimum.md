@@ -31,7 +31,7 @@ The bend $n$ raises the action if $T < n\pi/\omega_0$ and lowers it if $T > n\pi
 :::
 
 ::: figure fig:act-second-variation {fig=m3-03-second-variation width=0.8}
-The change of the action of the oscillator of @ex:act-oscillator for the bends $n = 1$, $2$ and $3$, divided by $\varepsilon^2$, against the time $T$ of the path, from @eq:act-osc-bend. The bend $n$ changes sign at $T = n\pi/\omega_0$, at 1, 2 and \qty{3}{s}. The dots mark the two paths of the example.
+The change of the action of the oscillator of @ex:act-oscillator for the bends $n = 1$, $2$ and $3$, divided by $\varepsilon^2$. It is plotted against the time $T$ of the path, from @eq:act-osc-bend. The bend $n$ changes sign at $T = n\pi/\omega_0$, at 1, 2 and \qty{3}{s}. The dots mark the two paths of the example.
 :::
 
 Any bend with fixed ends is a sum of the sines $\sin(n\pi t/T)$, as in the Fourier series of M2, Chapter 8 (@sec:stw-fourier-series). The cross terms between two sines vanish in @eq:act-second-variation, so the change of the action is the sum of the $\Delta S_n$. A bend that mixes $n = 1$ and $n = 2$ at $T = \qty{1.2}{s}$ can raise $S$, lower it, or leave it the same, as in @fig:act-saddle. A saddle is stationary all the same, so the true path still obeys Lagrange's equations.
@@ -48,7 +48,7 @@ Why does the minimum fail at half a period? Start the oscillator at $x = 0$ at $
 True paths of the oscillator of @ex:act-oscillator, all leaving $x = 0$ at $t = 0$ with different speeds. They meet again at $x = 0$ after half a period, at $t = \qty{1.0}{s}$: this point is the kinetic focus of the start. A true path that ends before it is a minimum of the action; one that ends after it is a saddle.
 :::
 
-A point where true paths from the same start meet again is a **kinetic focus** of the start [@gray2007]. The rule is this: a true path is a minimum of the action if it ends before the first kinetic focus, and only a saddle if it ends after it. In uniform gravity, two throws from one hand with different speeds never meet again at the same time, so the ball has no kinetic focus and its paths are always minima. A pendulum of small swings has its first focus after half a period, as the oscillator does.
+A point where true paths from the same start meet again is a **kinetic focus** of the start [@gray2007]. The rule is this. A true path is a minimum of the action if it ends before the first kinetic focus, and a saddle if it ends after it. In uniform gravity, two throws from one hand with different speeds never meet again at the same time. So the ball has no kinetic focus, and its paths are always minima. A pendulum of small swings has its first focus after half a period, as the oscillator does.
 
 A globe shows the same thing with lengths. The shortest way between two cities runs along a great circle. All the great circles from London meet again at the point opposite London, in the ocean south-east of New Zealand. A great circle that runs past that point is still a straight line on the sphere, but a shorter way goes round the other side. The opposite point is the focus of the great circles.
 

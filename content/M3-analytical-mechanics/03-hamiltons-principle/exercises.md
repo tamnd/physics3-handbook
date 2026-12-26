@@ -13,7 +13,7 @@ A ball of \qty{0.15}{kg} is thrown straight up and caught at the same height aft
 :::
 
 ::: figure fig:act-exr-triangle {fig=m3-03-exr-triangle width=0.6}
-A trial path for a ball thrown up and caught after $T$: up at a steady speed to the height $h$ at $T/2$, and down again (ink). The true parabola with the same top is dashed.
+A trial path for a ball thrown up and caught after $T$ (ink). It goes up at a steady speed to the height $h$ at $T/2$, and down again. The true parabola with the same top is dashed.
 :::
 
 ::: exercise exr:act-wrong-sign {level=1 kind=context}

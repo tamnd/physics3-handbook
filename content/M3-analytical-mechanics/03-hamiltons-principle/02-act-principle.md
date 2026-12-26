@@ -27,19 +27,19 @@ Integrate the second term by parts:
 $$ \int_{t_1}^{t_2} \frac{\partial\mathcal{L}}{\partial\dot q}\,\dot\eta\,\mathrm{d}t = \Bigl[\frac{\partial\mathcal{L}}{\partial\dot q}\,\eta\Bigr]_{t_1}^{t_2} - \int_{t_1}^{t_2} \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q}\,\eta\,\mathrm{d}t . $$
 The bracket is zero by @eq:act-fixed-ends. So
 $$ \delta S = \varepsilon\int_{t_1}^{t_2} \Bigl(\frac{\partial\mathcal{L}}{\partial q} - \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q}\Bigr)\,\eta\,\mathrm{d}t . $$ {#eq:act-first-variation}
-This must vanish for every $\eta$. Suppose the bracket were positive at some time $t_0$. Then it is positive on a short span around $t_0$, and a bump $\eta$ that is positive on that span and zero outside it gives $\delta S > 0$ (@fig:act-bump). So the bracket is zero at every time, and
+This must vanish for every $\eta$. Suppose the bracket were positive at some time $t_0$. Then it is positive on a short span around $t_0$. A bump $\eta$ that is positive on that span and zero outside it gives $\delta S > 0$ (@fig:act-bump). So the bracket is zero at every time, and
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q} - \frac{\partial\mathcal{L}}{\partial q} = 0 . $$
 The step from "zero for every $\eta$" to "the bracket is zero" is the fundamental lemma of the calculus of variations.
 :::
 
 ::: figure fig:act-bump {fig=m3-03-bump width=0.75}
-Why the bracket of @eq:act-first-variation must be zero everywhere. If it were positive near the time $t_0$ (upper curve), the bump $\eta$ that is positive there and zero elsewhere (lower curve) would give a positive $\delta S$.
+Why the bracket of @eq:act-first-variation must be zero everywhere. Suppose it is positive near the time $t_0$ (upper curve). Then the bump $\eta$ that is positive there and zero elsewhere (lower curve) gives a positive $\delta S$.
 :::
 
-The result is Lagrange's equation, @eq:lag-euler-lagrange, which Chapter 2 got from d'Alembert's principle. A system with $n$ holonomic coordinates has $n$ bends $\eta_j(t)$. They are independent, since each coordinate can be bent without the others, so each bracket is zero on its own, and the $n$ equations of @eq:lag-euler-lagrange follow.
+The result is Lagrange's equation, @eq:lag-euler-lagrange, which Chapter 2 got from d'Alembert's principle. A system with $n$ holonomic coordinates has $n$ bends $\eta_j(t)$. They are independent, since each coordinate can be bent without the others. So each bracket is zero on its own, and the $n$ equations of @eq:lag-euler-lagrange follow.
 
 ::: definition def:act-hamilton (Hamilton's principle)
-**Hamilton's principle**: of all the paths $q_j(t)$ that leave given places at the time $t_1$ and reach given places at the time $t_2$, the motion of the system follows the one whose action is stationary. For a holonomic system whose forces come from a potential, it says the same as Lagrange's equations.
+**Hamilton's principle**: take all the paths $q_j(t)$ that leave given places at the time $t_1$ and reach given places at the time $t_2$. The motion of the system follows the one whose action is stationary. For a holonomic system whose forces come from a potential, it says the same as Lagrange's equations.
 :::
 
 In symbols, with the ends of @eq:act-fixed-ends,
@@ -68,13 +68,13 @@ So a wrong path has a slope in the space of paths, and the true path has none. N
 
 Newton's laws and Lagrange's equations need a start: the place and the velocity at one time. Hamilton's principle needs two places at two times instead. Each way gives two numbers for each coordinate, enough to fix one solution of a second-order equation. For the throw, the two hands and the time of one second fix the starting velocity: \qty{4.0}{m/s} across and \qty{4.91}{m/s} up.
 
-The two ways ask different questions about the same motion. Newton asks where a ball goes from a given start. Hamilton asks how a ball gets from here to there in a given time. The ball does not know its end in advance: the principle only picks, among all paths with those ends, the one that obeys Newton's laws at each instant. Usually one path has the two ends. @sec:act-minimum meets a case with many, at the end of half a period of an oscillator.
+The two ways ask different questions about the same motion. Newton asks where a ball goes from a given start. Hamilton asks how a ball gets from here to there in a given time. The ball does not know its end in advance. The principle only picks, among all paths with those ends, the one that obeys Newton's laws at each instant. Usually one path has the two ends. @sec:act-minimum meets a case with many, at the end of half a period of an oscillator.
 
 ## One number, any coordinates
 
-The action is the integral of one number, $\mathcal{L}$, over time. Its value for a given motion does not depend on the coordinates that name the positions. So a path that makes the action stationary does so in any coordinates, and Lagrange's equations hold in all of them, with no need to change the accelerations from one set to another. Chapter 2 needed @eq:lag-dots and @eq:lag-swap for this. Here it comes free. @ex:lag-polar is an example: the term $r\dot\phi^2$ of a free particle in polar coordinates comes from $\partial\mathcal{L}/\partial r$, with no unit vectors to differentiate.
+The action is the integral of one number, $\mathcal{L}$, over time. Its value for a given motion does not depend on the coordinates that name the positions. So a path that makes the action stationary does so in any coordinates. Lagrange's equations hold in all of them, with no need to change the accelerations from one set to another. Chapter 2 needed @eq:lag-dots and @eq:lag-swap for this. Here it comes free. @ex:lag-polar is an example: the term $r\dot\phi^2$ of a free particle in polar coordinates comes from $\partial\mathcal{L}/\partial r$, with no unit vectors to differentiate.
 
-The principle also reaches past particles. Chapter 14 writes the action of a string as an integral over its length and over time, and gets the wave equation of M2 from it. Principles of the same form hold for particles, for fields and, with the time in place of the action, for light.
+The principle also reaches past particles. Chapter 14 writes the action of a string as an integral over its length and time, and gets the wave equation of M2 from it. Principles of the same form hold for particles, for fields and, with the time in place of the action, for light.
 
 ::: check chk:act-principle
 1. Why must the bend $\eta$ be zero at both ends? Which term of the derivation would survive if it were not?
