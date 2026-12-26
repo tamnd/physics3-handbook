@@ -220,3 +220,46 @@ symbols:
     concept: "lorentz-factor"
     volume: R1/02-the-two-postulates
     local: false
+  # R1 Special Relativity, chapter 3
+  - latex: '\Delta t_0'
+    macro: ""
+    meaning: time between two events on the one clock that is present at both
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: '\Delta t'
+    macro: ""
+    meaning: time between the same two events by the clocks of a frame in which that clock moves
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: mean life of an unstable particle at rest
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: '\tau_\mu'
+    macro: ""
+    meaning: mean life of the muon at rest
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: 'N_0'
+    macro: ""
+    meaning: number of particles at the start
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of particles left at the time t
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true
+  - latex: 'L_0'
+    macro: ""
+    meaning: length of a rod in its own frame
+    concept: ""
+    volume: R1/03-time-dilation-and-length-contraction
+    local: true

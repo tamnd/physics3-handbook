@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-12-liner.py in Vietnamese.
+'(a)~constant force': '(a)~lực không đổi'
+'(b)~force in step with crush': '(b)~lực tăng theo quãng nén'
+? 'Two graphs of the force in kilonewtons, 0 to 14, against the crush in millimetres, 0 to 14. A dashed horizontal line at 11.5 kN crosses both. Left, constant force: the force jumps to 11.5 kN and stays there up to 6 mm, where it drops to zero; the rectangle under it is shaded. Right, the force grows in step with the crush: a straight line from the origin to 11.5 kN at 12 mm, then drops to zero; the triangle under it is shaded.'
+: 'Hai đồ thị lực tính bằng kilôniutơn, từ 0 tới 14, theo quãng nén tính bằng milimét, từ 0 tới 14. Một đường nét đứt nằm ngang ở 11,5 kN cắt qua cả hai. Bên trái, lực không đổi: lực nhảy lên 11,5 kN và giữ ở đó tới 6 mm, nơi nó tụt về không; hình chữ nhật dưới nó được tô màu. Bên phải, lực tăng theo quãng nén: một đường thẳng từ gốc tọa độ tới 11,5 kN ở 12 mm, rồi tụt về không; tam giác dưới nó được tô màu.'

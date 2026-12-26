@@ -68,7 +68,7 @@ Two candles are two sources, and each has its own trains. Their phases jump inde
 A simulated model of the light of two independent sources on a screen, not measured data. (a) The irradiance across the screen at three moments, each a coherence time apart: fringes with the same spacing at three random places. (b) The mean over 1000 coherence times: the fringes are gone, and the screen has the sum $I_1 + I_2$ everywhere.
 :::
 
-Two lasers keep their phases far longer, for a microsecond or more, but no two lasers have the same frequency. If their frequencies differ by $\Delta\nu$, their phase difference turns once in the time $1/\Delta\nu$, and their fringes slide across the screen at that rate. In 1963 Magyar and Mandel crossed the beams of two independent ruby lasers and recorded fringes over a time short enough to catch them @magyar1963. So the light of two sources does interfere. Steady fringes need one source split into two beams, with paths equal to within about a coherence length.
+Two lasers keep their phases far longer, for a microsecond or more, but no two lasers have the same frequency. If their frequencies differ by $\Delta\nu$, their phase difference turns once in the time $1/\Delta\nu$, and their fringes slide across the screen at that rate. In 1963 Magyar and Mandel crossed the beams of two independent ruby lasers and recorded fringes over a time short enough to catch them [@magyar1963]. So the light of two sources does interfere. Steady fringes need one source split into two beams, with paths equal to within about a coherence length.
 
 ::: check chk:coh-wave-trains
 1. A train of red light of \qty{650}{nm} lasts \qty{1.0}{ps}. How long is the train, and how many wavelengths does it hold?

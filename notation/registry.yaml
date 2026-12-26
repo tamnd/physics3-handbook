@@ -105,6 +105,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the number of particles at the start and after a time $t$'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the number of electrons, or the factor that normalizes a wave function'
@@ -784,6 +787,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the spacing of two pinholes, or of the outer mirrors of the stellar interferometer'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the distance between the centres of two slits'
@@ -972,6 +978,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the size of a speckle grain'
       - scope: B1/02-running-and-jumping
         meaning: the work of one kilogram of jump muscle in one push
       - scope: E1/07-magnetic-field
@@ -1135,6 +1144,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the move of the mirror from equal paths'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the mass of a body, in kilograms (kg)'
@@ -1243,6 +1255,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the phase difference of a plate'
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the rate at which a normal mode loses its energy'
   - latex: 'I_\text{enc}'
     macro: 'I_\text{enc}'
     meaning: the current through a closed curve
@@ -1555,6 +1570,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the wavelength of light
+      # M3 Analytical Mechanics, chapter 2
+      - scope: M3/02-the-lagrangian
+        meaning: 'the Lagrange multiplier of a constraint $f = 0$'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1567,6 +1585,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the variable $\pi d\theta_\mathrm{s}/\lambda$ of the visibility of a wide source'
       - scope: M2/03-resonance
         meaning: the drive frequency in units of the natural frequency
       - scope: M2/06-wave-equation
@@ -1821,6 +1842,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the length of the rod in a frame in which it moves along its length'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the length of a pendulum'
@@ -2080,6 +2104,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the mean life of a particle at rest'
       # F5 chapter 2, numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the unit of time of a Lennard-Jones model, $\sigma\sqrt{m/\varepsilon}$'
@@ -3178,6 +3205,10 @@ symbols:
     macro: '\theta_\mathrm{s}'
     meaning: the width of the image of a star in seeing
     volume: A1
+    local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the angle that a source fills, seen from the pinholes'
   - latex: 'r_0'
     macro: 'r_0'
     meaning: the Fried parameter of the air
@@ -4770,6 +4801,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the distance from the spot to the screen or the eye'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the redshift of a galaxy'
@@ -5045,6 +5079,9 @@ symbols:
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the time between the same events on two clocks of a frame in which that clock moves'
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a sampling interval
@@ -5426,6 +5463,9 @@ symbols:
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the phase of the wave at one place'
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the angle of one point of a source from the axis'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the right ascension of a galaxy'
@@ -6112,6 +6152,9 @@ symbols:
     meaning: the rest length of the leg
     volume: B1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the length of a rod in the frame in which it is at rest'
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
@@ -6861,6 +6904,10 @@ symbols:
     macro: 'N_0'
     meaning: 'the number of nuclei at $t = 0$'
     volume: Q1
+    local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the number of particles at the start and after a time $t$'
   - latex: 't_{1/2}'
     macro: 't_{1/2}'
     meaning: 'the half-life'
@@ -7583,6 +7630,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the width of the lit spot, or of the pupil'
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the depth of a layer of air
@@ -8107,6 +8157,10 @@ symbols:
     macro: 'd_\mathrm{c}'
     meaning: the distance of an object of known size, for the scale of a camera
     volume: A1
+    local:
+      # E3 chapter 8, Coherence
+      - scope: E3/08-coherence
+        meaning: 'the coherence width'
   - latex: 'd_\mathrm{H}'
     macro: 'd_\mathrm{H}'
     meaning: the distance of a far hill behind a tower
@@ -9630,6 +9684,18 @@ symbols:
     macro: 'x_\mathrm{max}'
     meaning: 'the largest path difference of a scan'
     volume: E3
+  - latex: '\bar I'
+    macro: '\bar I'
+    meaning: 'the mean irradiance of a speckle pattern'
+    volume: E3
+  - latex: '\mathcal{V}_0'
+    macro: '\mathcal{V}_0'
+    meaning: 'the visibility at equal paths'
+    volume: E3
+  - latex: 'x_{1/2}'
+    macro: 'x_{1/2}'
+    meaning: 'the path difference at which the visibility falls to half its peak'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -9670,6 +9736,19 @@ symbols:
   - latex: '\theta_\mathrm{b}'
     macro: '\theta_\mathrm{b}'
     meaning: 'the angle of the tilted place of rest on the turning hoop'
+    volume: M3
+  - latex: '\mathcal{F}'
+    macro: '\mathcal{F}'
+    meaning: 'Rayleigh''s dissipation function, a power'
+    concept: dissipation-function
+    volume: M3
+  - latex: "Q_j'"
+    macro: "Q_j'"
+    meaning: 'the generalized force of the applied forces with no potential'
+    volume: M3
+  - latex: 'm_\mathrm{j}'
+    macro: 'm_\mathrm{j}'
+    meaning: 'the mass of the bolt, nuts, spacer and bearing at the joint'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
@@ -9761,6 +9840,15 @@ symbols:
   - latex: 't_\mathrm{r}'
     macro: 't_\mathrm{r}'
     meaning: 'the time at which light reaches the rear door'
+    volume: R1
+  # R1 Special Relativity, chapter 3
+  - latex: '\Delta t_0'
+    macro: '\Delta t_0'
+    meaning: 'the time between two events on one clock present at both'
+    volume: R1
+  - latex: '\tau_\mu'
+    macro: '\tau_\mu'
+    meaning: 'the mean life of the muon at rest, \qty{2.197}{\micro s}'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
