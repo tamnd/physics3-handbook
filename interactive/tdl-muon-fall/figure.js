@@ -67,7 +67,7 @@ phbFigure("tdl-muon-fall", (function () {
         tx("lab a", kx + 28, ky + 4, vi ? "có giãn thời gian" : "with dilation", "start"));
       out.push(ln("alt", kx, ky + 18, kx + 22, ky + 18),
         tx("lab", kx + 28, ky + 22, vi ? "không giãn thời gian" : "without dilation", "start"));
-      out.push(tx("lab", X(0) + 10, Y(0.97), it("γ") + " = " + n(g, 1), "start"));
+      out.push(tx("lab", X(0) + 40, Y(1) - 6, it("γ") + " = " + n(g, 1), "start"));
       return out.join("");
     },
   };

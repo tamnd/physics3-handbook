@@ -15,7 +15,7 @@ from phb.figlib import physics as ph
 
 L0 = 2.4                          # the rod in the drawing
 L1 = L0 / G_T                     # its length in the frame of the clock
-Y0, Y1 = 0.75, 0.0                # the rows: start and end
+Y0, Y1 = 1.1, 0.0                # the rows: start and end
 WIN = (-L1 - 0.7, L0 + 0.4, -0.75, Y0 + 0.5)
 assert abs(L1 / L0 - 0.8) < 1e-12
 
@@ -36,7 +36,7 @@ def clock(c, x, y, read):
     c.label((x, y + 0.24), read, pos="above", color="accent", gap=5)
 
 
-@figure("r1-03-rod", size=(FULL, 3.2), panels=2, cols=1, alt=ALT)
+@figure("r1-03-rod", size=(FULL, 3.8), panels=2, cols=1, alt=ALT)
 def rod_plot(a, b):
     for c in (a, b):
         c.view(*WIN)

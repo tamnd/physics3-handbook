@@ -45,7 +45,7 @@ readout:
 say:
   two:
     en: "On the ground the fall takes {tg} µs, and the slow muon clock advances {tm} µs. For the muon the air is {L} km thick and passes it in {tm} µs. Both frames give the same fraction, {surv}."
-    vi: "Theo mặt đất, cú rơi kéo dài {tg} µs và đồng hồ chậm của muon chỉ nhích thêm {tm} µs. Đối với muon, lớp không khí chỉ dày {L} km và lướt qua nó trong {tm} µs. Hai hệ quy chiếu cho cùng một phần sống sót, {surv}."
+    vi: "Theo mặt đất, cú rơi kéo dài {tg} µs và đồng hồ chậm của muon chỉ nhích thêm {tm} µs. Đối với muon, lớp không khí chỉ dày {L} km và lướt qua muon trong {tm} µs. Hai hệ quy chiếu cho cùng một phần sống sót, {surv}."
 checks:
   # fig:tdl-two-frames: gamma = 9, t = 15000/(beta c) = 50.3 us, t/9 = 5.59 us, L = 15/9 = 1.67 km
   - in: {}

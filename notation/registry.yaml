@@ -102,6 +102,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the number of particles at the start and after a time $t$'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the number of commits in doubt'
@@ -1760,6 +1763,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the length of the rod in a frame in which it moves along its length'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the length of a pendulum'
@@ -2016,6 +2022,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the mean life of a particle at rest'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the decay time of the amplitude of the sound'
@@ -4841,6 +4850,9 @@ symbols:
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the time between the same events on two clocks of a frame in which that clock moves'
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a sampling interval
@@ -5887,6 +5899,9 @@ symbols:
     meaning: the rest length of the leg
     volume: B1
     local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the length of a rod in the frame in which it is at rest'
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
@@ -6615,6 +6630,10 @@ symbols:
     macro: 'N_0'
     meaning: 'the number of nuclei at $t = 0$'
     volume: Q1
+    local:
+      # R1 Special Relativity, chapter 3
+      - scope: R1/03-time-dilation-and-length-contraction
+        meaning: 'the number of particles at the start and after a time $t$'
   - latex: 't_{1/2}'
     macro: 't_{1/2}'
     meaning: 'the half-life'
@@ -9326,6 +9345,15 @@ symbols:
   - latex: 't_\mathrm{r}'
     macro: 't_\mathrm{r}'
     meaning: 'the time at which light reaches the rear door'
+    volume: R1
+  # R1 Special Relativity, chapter 3
+  - latex: '\Delta t_0'
+    macro: '\Delta t_0'
+    meaning: 'the time between two events on one clock present at both'
+    volume: R1
+  - latex: '\tau_\mu'
+    macro: '\tau_\mu'
+    meaning: 'the mean life of the muon at rest, \qty{2.197}{\micro s}'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'

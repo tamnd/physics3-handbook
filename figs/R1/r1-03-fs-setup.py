@@ -38,11 +38,11 @@ def fs_setup(a, b):
     a.point((0.93, 0.55), color="accent", r=2.8)
     a.text((0.93, 0.55), "stop", pos="left", gap=6)
     a.arrow((0.95, 0.55), (1.5, 0.66), color="ink", width=style.VECTOR, dash="dashed")
-    a.label((1.5, 0.66), r"e", pos="above", gap=3)
+    a.label((1.5, 0.66), r"e", pos="right", gap=3)
     a.caption = "the detector"
     # (b) the two flashes on the sweep
     f = ph.Frame(b, (0, 8), (0, 1.25), box=(0, 0, 2.4, 1.3))
-    f.axes("t", "", xunit=r"\mu s", yticks=[], xticks=[0, 2, 4, 6, 8], grid=False)
+    f.axes(r"t\;(\mu\mathrm{s})", "", xunit="", yticks=[], xticks=[0, 2, 4, 6, 8], grid=False)
     b.path(pulse(f, 0.12) + [f(T_DECAY - 0.12, 0.0)] + pulse(f, T_DECAY, 0.8)[1:] + [f(8.0, 0.0)], color="accent",
            width=style.CURVE)
     b.text(f(0.12, 1.0), "stop", pos="right", gap=4)

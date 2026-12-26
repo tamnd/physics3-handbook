@@ -32,7 +32,7 @@ ALT = ("A graph on a log scale of the fraction of muons left in the ring, from 1
 @figure("r1-03-ring-decay", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def ring_decay(c):
     f = ph.Frame(c, (0, T_END), (YMIN, 0.0), box=(0, 0, 3.0, 1.8))
-    f.axes("t", r"N/N_0", xunit=r"\mu s", xticks=[0, 100, 200, 300, 400, 500, 600], yticks=[-4, -3, -2, -1, 0],
+    f.axes(r"t\;(\mu\mathrm{s})", r"N/N_0", xunit="", xticks=[0, 100, 200, 300, 400, 500, 600], yticks=[-4, -3, -2, -1, 0],
            yticklabels=[r"10^{-4}", r"10^{-3}", r"10^{-2}", r"10^{-1}", "1"])
     f.curve(lambda t: lg(t, TAU_RING), 0, T_SOLID, color="accent", n=2)
     f.curve(lambda t: lg(t, TAU_MU), 0, T_REST, color="ink", width=style.VECTOR, dash="dashed", n=2)

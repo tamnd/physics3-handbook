@@ -36,7 +36,7 @@ def column(c, h):
 def two_frames(a, b):
     h = S * H_AIR / 1e3
     column(a, h)
-    a.text((W / 2, h / 2), "air", pos="center")
+    a.text((W, 0.4 * h), "air", pos="right", gap=4)
     a.point((W / 2, h), color="accent", r=3.2, hollow=True)
     a.label((W / 2, h), r"0", pos="right", color="accent", gap=6)
     a.arrow((W / 2, h - 0.12), (W / 2, h - 0.7), color="accent", width=style.VECTOR, label=r"0.994c", pos="right")

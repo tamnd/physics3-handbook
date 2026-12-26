@@ -16,8 +16,8 @@ from phb.figlib import physics as ph
 K = 1.15                          # inches of drawing per km
 XB = K * D_TRAIN / 1e3            # B in the frame of the platform
 XC = K * D_TRAIN / G_T / 1e3      # A to B in the frame of the train
-Y0, Y1 = 0.85, 0.0                # the rows: start and end
-WIN = (-XC - 0.75, XB + 0.45, -0.8, Y0 + 0.5)
+Y0, Y1 = 1.2, 0.0                # the rows: start and end
+WIN = (-XC - 1.05, XB + 0.45, -0.8, Y0 + 0.5)
 US = r"\ \mu\mathrm{s}"
 assert round(XC / K, 2) == 1.44
 READ = {k: f"{v * 1e6:.1f}" for k, v in (("trip", T_TRIP), ("train", T_TRAIN), ("lag", LAG_T), ("adv", T_ADV))}
@@ -46,7 +46,7 @@ def train(c, x, y, read):
     c.label((x, y + 0.17), read, pos="above", color="accent", gap=5)
 
 
-@figure("r1-03-reciprocal", size=(FULL, 3.6), panels=2, cols=1, alt=ALT)
+@figure("r1-03-reciprocal", size=(FULL, 4.3), panels=2, cols=1, alt=ALT)
 def reciprocal(a, b):
     for c in (a, b):
         c.view(*WIN)

@@ -24,7 +24,7 @@ $$ {#eq:tdl-decay-moving}
 Let a particle have the mean life $\tau$ at rest. In a frame in which it moves at the speed $v$, its mean life is $\gamma\tau$. This is the **mean life of a moving particle**. A beam of such particles decays by @eq:tdl-decay-moving.
 :::
 
-At $0.995c$, $\gamma = 10.0$, and a muon lives \qty{22}{\micro s} on average for the ground. In that time it covers \qty{6.6}{km}, ten times the \qty{660}{m} of @fig:tdl-opening. A fall of \qty{15}{km} at $0.995c$ takes \qty{50.3}{\micro s}. Without dilation a fraction $e^{-50.3/2.197} = \num{1.1e-10}$ would survive it. With dilation the fraction is $e^{-50.3/22.0} = 0.10$.
+At $0.995c$, $\gamma = 10.0$, and a muon lives \qty{22}{\micro s} on average for the ground. In that time it covers \qty{6.6}{km}, ten times the \qty{660}{m} of @fig:tdl-opening. A fall of \qty{15}{km} at $0.995c$ takes \qty{50.3}{\micro s}. Without dilation a fraction $e^{-50.3/2.197} = 1.1 \times 10^{-10}$ would survive it. With dilation the fraction is $e^{-50.3/22.0} = 0.10$.
 
 ## Rossi and Hall, 1941
 

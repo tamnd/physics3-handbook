@@ -31,8 +31,8 @@ ALT = ("A side view of the air above the ground, with heights to scale. Near the
 @figure("r1-03-opening", size=(FULL, 3.1), alt=ALT)
 def opening(c):
     ph.ground(c, -0.2, 3.6, 0.0)
-    c.rounded_rect(X0 - 0.3, 0.0, X0 + 0.3, 0.14, 0.03, color="ink", width=ph.PART, fill="white")
-    c.text((X0 + 0.3, 0.07), "detector", pos="right", gap=4)
+    c.rounded_rect(X0 + 0.1, 0.0, X0 + 0.7, 0.14, 0.03, color="ink", width=ph.PART, fill="white")
+    c.text((X0 + 0.7, 0.07), "detector", pos="right", gap=4)
     # the proton and the collision
     c.arrow((X0 - 0.75, TOP + 0.45), (X0 - 0.05, TOP + 0.03), color="ink", width=style.VECTOR)
     c.text((X0 - 0.75, TOP + 0.45), "proton", pos="left", gap=3)

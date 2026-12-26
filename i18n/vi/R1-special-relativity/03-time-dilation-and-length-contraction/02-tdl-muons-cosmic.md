@@ -28,7 +28,7 @@ $$ {#eq:tdl-decay-moving}
 Cho một hạt có thời gian sống trung bình $\tau$ khi đứng yên. Trong một hệ quy chiếu mà hạt chuyển động với tốc độ $v$, thời gian sống trung bình của nó là $\gamma\tau$. Đó là **thời gian sống trung bình của hạt chuyển động**. Một chùm hạt như vậy phân rã theo @eq:tdl-decay-moving.
 :::
 
-Ở tốc độ $0{,}995c$ thì $\gamma = 10{,}0$, và đối với mặt đất một muon sống trung bình \qty{22}{\micro s}. Trong thời gian đó nó đi được \qty{6.6}{km}, gấp mười lần quãng \qty{660}{m} ở @fig:tdl-opening. Một cú rơi \qty{15}{km} với tốc độ $0{,}995c$ kéo dài \qty{50.3}{\micro s}. Nếu không có sự giãn thời gian, phần sống sót sau cú rơi chỉ là $e^{-50{,}3/2{,}197} = \num{1.1e-10}$. Có sự giãn thời gian thì phần đó là $e^{-50{,}3/22{,}0} = 0{,}10$.
+Ở tốc độ $0{,}995c$ thì $\gamma = 10{,}0$, và đối với mặt đất một muon sống trung bình \qty{22}{\micro s}. Trong thời gian đó nó đi được \qty{6.6}{km}, gấp mười lần quãng \qty{660}{m} ở @fig:tdl-opening. Một cú rơi \qty{15}{km} với tốc độ $0{,}995c$ kéo dài \qty{50.3}{\micro s}. Nếu không có sự giãn thời gian, phần sống sót sau cú rơi chỉ là $e^{-50{,}3/2{,}197} = 1{,}1 \times 10^{-10}$. Có sự giãn thời gian thì phần đó là $e^{-50{,}3/22{,}0} = 0{,}10$.
 
 ## Rossi và Hall, 1941
 
