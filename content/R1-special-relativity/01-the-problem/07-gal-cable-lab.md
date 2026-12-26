@@ -48,9 +48,9 @@ which is 31.3 counts.
 1. Lay the long cable flat on the floor along a wall. Measure its length with a tape, or read it from the label.
 2. Set the board so that pin GP21 gives out its ring oscillator, divided down to about \qty{10}{kHz}. The ring oscillator is a loop of gates inside the chip. It does not use the crystal, so its edges fall at random moments of the counting clock.
 3. Join GP21 through one \qty{50}{\ohm} resistor to the centre of the short cable, and through the other resistor to the centre of the long cable. Join the far end of the short cable to GP16 and of the long one to GP17. Join all the shields to ground. The resistor at the sending end absorbs the echo, so that each edge arrives only once.
-4. Program the programmable I/O to count the cycles of the system clock, 125 million each second. A state machine waits for a rising edge on GP16, then counts until GP17 goes high. It takes two cycles for each step of its loop, one to count and one to test the pin. So one machine sees steps of \qty{16}{ns}. Run the same loop on two state machines, started one cycle apart. Between them they test the pin on every cycle, and each count is \qty{8}{ns}.
-5. Record the counts of \num{10000} edges, about one second of running. Each input passes through a synchroniser of two cycles, but both arrivals pass through one, so the two delays cancel in the difference.
-6. Replace the long cable with the second short cable, and record again. The two cables are now equal, and the mean count is the zero of the measurement. It holds the small differences of the pins and the leads.
+4. Program the programmable I/O to read GP16 and GP17 together in every cycle of the system clock, 125 million times each second. One state machine does this with a single instruction that repeats, and the memory controller of the chip stores the readings in blocks of half a millisecond. After each block the program finds the edges in it. For each edge it counts the cycles from the rise of GP16 to the rise of GP17. One count is \qty{8}{ns}.
+5. Record blocks until you have the counts of \num{10000} edges. Each input passes through a synchroniser of two cycles, but both arrivals pass through one, so the two delays cancel in the difference.
+6. Replace the long cable with the second short cable, and record again. The two cables are now equal, and the mean count is the zero of the measurement. It holds the small differences of the pins and the leads. It may be slightly negative, when GP17 tends to rise first.
 
 ::: safety
 The board works at \qty{3.3}{V} from USB, and the lab uses no other supply. Do not join the cable to mains equipment or to an aerial. The long cable lies flat along a wall, and is coiled up after the lab, since a loop of cable across a room trips people.
@@ -76,7 +76,7 @@ $$
 
 By @eq:gal-cable-speed, $\kappa = (c/u)^2 = 1.50^2 = 2.25$.
 
-*Check.* The answer is the value of polyethylene, as @ex:gal-cable-delay assumed. A length of \qty{49}{m} known to \qty{5}{cm} limits the speed to one part in a thousand, much more than the error of the counts.
+*Check.* The answer is the value of polyethylene, as @ex:gal-cable-delay assumed. A length of \qty{49}{m} known to \qty{5}{cm} limits the speed to one part in a thousand, much more than the error of the counts. In a real run the long cable also rounds the edge, and GP17 then goes high a little late. A delay of a few nanoseconds of this kind makes the speed come out about one percent too low.
 :::
 
 @fig:gal-lab-speed sets the result beside other cables. Cables with a foam of polyethylene hold more air, a lower $\kappa$ and a higher speed. In each one the signal is slower than $c$, and @eq:gal-cable-speed gives the speed from the plastic. The signal that moves at $0.667c$ is a wave in matter, and this does not break the rule that nothing outruns light in empty space. @sec:gal-misconceptions comes back to this point.

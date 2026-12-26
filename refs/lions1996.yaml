@@ -1,0 +1,10 @@
+key: lions1996
+type: report
+authors: [J. L. Lions]
+title: "Ariane 5 Flight 501 Failure: Report by the Inquiry Board"
+publisher: European Space Agency and CNES
+address: Paris
+year: 1996
+url: https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf
+open: true
+note: The report of the board chaired by Jacques-Louis Lions, dated 19 July 1996, on the loss of the first Ariane 5 on 4 June 1996. It traces the failure to an unprotected conversion of a 64-bit floating-point number to a 16-bit signed integer in the inertial reference systems, reused from Ariane 4, and lists its recommendations. F5 Chapter 2 uses it for the conversion and its range check.

@@ -21,11 +21,11 @@ Không thí nghiệm cơ học nào trong một khoang tàu chuyển động êm
 :::
 
 ::: misconception mis:gal-mm-speed (Michelson và Morley đã đo tốc độ ánh sáng)
-Họ hoàn toàn không đo tốc độ ánh sáng. Dụng cụ của họ so sánh thời gian của hai chuyến đi về trong hai nhánh vuông góc. Nó tìm một thay đổi của hiệu thời gian khi khối đá xoay (@sec:gal-michelson-morley). Một sự dịch chuyển của các vân sẽ cho thấy một tốc độ của Trái Đất qua ête. Họ không thấy tốc độ nào lớn hơn khoảng \qty{9}{km/s} (@ex:gal-mm-bound). Michelson đo tốc độ ánh sáng trong những thí nghiệm khác, với một gương quay.
+Họ hoàn toàn không đo tốc độ ánh sáng. Dụng cụ của họ so sánh thời gian của hai chuyến đi và về trong hai nhánh vuông góc. Nó tìm một thay đổi của hiệu thời gian khi khối đá xoay (@sec:gal-michelson-morley). Một sự dịch chuyển của các vân sẽ cho thấy một tốc độ của Trái Đất qua ête. Họ không thấy tốc độ nào lớn hơn khoảng \qty{9}{km/s} (@ex:gal-mm-bound). Michelson đo tốc độ ánh sáng trong những thí nghiệm khác, với một gương quay.
 :::
 
 ::: misconception mis:gal-proved-no-ether (Kết quả năm 1887 đã chứng minh rằng ête không tồn tại)
-Một kết quả không có gì không thể chứng minh rằng một thứ không tồn tại. Các nhà vật lí sau năm 1887 vẫn giữ ête và tìm cách che giấu cơn gió của nó (@sec:gal-ways-out). Trái Đất có thể kéo theo ête, ánh sáng có thể giữ tốc độ của nguồn, hoặc các nhánh chuyển động có thể co lại. Những phép thử khác loại bỏ hai cách đầu, và sự co cần cả các đồng hồ chạy chậm. Einstein bỏ ête vì nó đã thành một thứ mà không thí nghiệm nào thấy được. Nền tảng cho bước ấy là nguyên lí tương đối, chứ không riêng kết quả năm 1887.
+Không tìm thấy một thứ chưa chứng minh được rằng thứ ấy không tồn tại. Các nhà vật lí sau năm 1887 vẫn giữ ête và tìm cách che giấu cơn gió của nó (@sec:gal-ways-out). Trái Đất có thể kéo theo ête, ánh sáng có thể giữ tốc độ của nguồn, hoặc các nhánh chuyển động có thể co lại. Những phép thử khác loại bỏ hai cách đầu, và sự co cần cả các đồng hồ chạy chậm. Einstein bỏ ête vì nó đã thành một thứ mà không thí nghiệm nào thấy được. Nền tảng cho bước ấy là nguyên lí tương đối, chứ không riêng kết quả năm 1887.
 :::
 
 ::: misconception mis:gal-cable-slow (Tín hiệu chậm hơn ánh sáng trong dây cáp hay trong thủy tinh vi phạm thuyết tương đối)
