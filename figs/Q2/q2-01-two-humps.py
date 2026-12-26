@@ -27,7 +27,7 @@ def two_humps(c):
     c.segment(g(0, 0), g(0, 1.2), color="ink", dash="dashed")
     c.label(g(0, 1.1), r"\langle x \rangle", pos="right", gap=4)
     g.axes("x", r"|\Psi|^2", "nm", "", xticks=[-200, -100, 0, 100, 200], yticks=[], over=(0.05, 0.1))
-    y = -1.35
+    y = -0.95
     for s in (-1, 1):
         c.arrow((g(0, 0)[0], y), (g(s * DX, 0)[0], y), color="ink")
     c.label((g(DX, 0)[0], y), r"\Delta x", pos="right", color="ink", gap=4)

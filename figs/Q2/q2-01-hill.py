@@ -34,7 +34,7 @@ def hill(a, b):
     g.curve(([x for x in XS if -15 <= x <= 15], [d for x, d in zip(XS, D1) if -15 <= x <= 15]), color="accent",
             width=style.VECTOR)
     a.label(g(-7.4, 0.24), r"t = 0", pos="right", size="footnotesize", gap=2)
-    a.label(g(8.5, 0.11), r"\qty{30}{fs}", pos="above", color="accent", size="footnotesize", gap=2)
+    a.label(g(8.5, 0.11), r"t = 30\,\mathrm{fs}", pos="above", color="accent", size="footnotesize", gap=2)
     h = ph.Frame(b, (0, 31), (-11, 4), box=(0, 0, 5.0, 3.0))
     h.axes("t", r"\langle x \rangle", "fs", "nm", xticks=[0, 10, 20, 30], yticks=[-10, -5, 0], over=(0.05, 0.08))
     h.curve(([0, T0, 30], [-9, 0, -(30 - T0) * V]), color="ink", dash="dashed", width=style.CURVE)

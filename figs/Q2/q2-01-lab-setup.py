@@ -16,7 +16,7 @@ def lab_setup(c):
     c.polygon([(-0.4, -0.15), (5.0, -0.15), (5.0, 0), (-0.4, 0)], fill="muted!50", color="muted")
     c.segment((0.2, -0.15), (0.2, -1.1), color="muted", width=1.8)
     c.segment((4.6, -0.15), (4.6, -1.1), color="muted", width=1.8)
-    c.polygon([(0.2, 0), (2.1, 0), (2.1, 0.42), (0.2, 0.42)], fill=tint("series1", 0.25), color="series1")
+    c.polygon([(0.2, 0), (2.1, 0), (2.1, 0.42), (0.2, 0.42)], fill=tint("series1", 0.7), color="series1")
     c.text((1.15, 0.2), "book", pos="center", size="footnotesize")
     c.polygon([(0.4, 0.42), (1.9, 0.42), (1.9, 0.74), (0.4, 0.74)], fill="ink!80", color="ink")
     c.text((1.15, 0.74), "laser", pos="above", size="footnotesize", gap=3)

@@ -16,9 +16,9 @@ ALT = ("Panel a: two flat blades, one in front of the other, the front one shift
 @figure("q2-01-lab-slide", size=(FULL, 1.9), panels=2, alt=ALT)
 def lab_slide(a, b):
     for x, col in ((0.0, "series1"), (0.8, "series2")):
-        a.polygon([(x, 0), (x + 3.7, 0), (x + 3.7, 1.3), (x, 1.3)], fill=tint(col, 0.25), color=col, width=style.CURVE)
+        a.polygon([(x, 0), (x + 3.7, 0), (x + 3.7, 1.3), (x, 1.3)], fill=tint(col, 0.7), color=col, width=style.CURVE)
         a.segment((x, 0), (x + 3.7, 0), color=col, width=1.8)
-    ph.dimension(a, (0, 1.3), (0.8, 1.3), r"\qty{8}{mm}", offset=0.35)
+    ph.dimension(a, (0, 1.3), (0.8, 1.3), r"8\,\mathrm{mm}", offset=0.35)
     a.text((2.2, 0), "edges", pos="below", size="footnotesize", gap=4)
     a.caption = "blades"
     k = 0.09                                                         # cm of the drawing for 1 mm of the slide

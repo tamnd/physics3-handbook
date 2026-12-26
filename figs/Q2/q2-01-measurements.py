@@ -33,16 +33,16 @@ COUNT = [sum(int(20 * x) == k for x in PLACES) for k in range(20)]
 
 @figure("q2-01-measurements", size=(FULL, 2.6), alt=ALT)
 def measurements(c):
-    g = ph.Frame(c, (0, 1), (0, 25), box=(0, 0, 9.6, 3.4))
+    g = ph.Frame(c, (0, 1), (0, 28), box=(0, 0, 9.6, 3.4))
     for k, n in enumerate(COUNT):
         if n:
             c.polygon([g(k / 20, 0), g(k / 20, n), g((k + 1) / 20, n), g((k + 1) / 20, 0)], fill="accent!30",
                       color="white", width=style.CONSTR)
     g.curve(lambda x: 200 / 20 * 2 * math.sin(math.pi * x) ** 2, n=201, color="ink", width=style.VECTOR)
-    c.segment(g(MEAN, 0), g(MEAN, 24.5), color="ink", dash="dashed")
-    c.text(g(MEAN, 24), "mean of the 200 results", pos="right", size="footnotesize", gap=4)
+    c.segment(g(MEAN, 0), g(MEAN, 28), color="ink", dash="dashed")
+    c.text(g(MEAN, 26.4), "mean of the 200 results", pos="right", size="footnotesize", gap=4)
     g.axes("x", "n", "nm", "", xticks=[0, 0.2, 0.4, 0.6, 0.8, 1], yticks=[0, 5, 10, 15, 20], over=(0.05, 0.1))
-    y = -1.35
+    y = -0.95
     p, q = (g(0.5 - DX, 0)[0], y), (g(0.5 + DX, 0)[0], y)
     c.arrow((g(0.5, 0)[0], y), p, color="accent")
     c.arrow((g(0.5, 0)[0], y), q, color="accent")

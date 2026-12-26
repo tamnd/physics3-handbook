@@ -40,5 +40,5 @@ def packet(c):
     h.curve(lambda x: env(x) ** 2, n=301, color="accent", width=style.CURVE)
     h.curve(lambda x: 0.8 * env(x) ** 2, n=301, color="ink", width=1.8)
     c.label(h(0.75, 0.78), r"|\Psi|^2", pos="right", color="accent", gap=3)
-    c.label(h(-0.95, 0.5), "j", pos="left", color="ink", gap=4)
+    c.label(h(0, 0.8), "j", pos="below", color="ink", gap=4)
     c.label(h(-3.6, 1.1), "(b)", pos="left", math=False, gap=4)

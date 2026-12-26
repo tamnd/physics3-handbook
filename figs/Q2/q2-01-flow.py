@@ -36,4 +36,4 @@ def flow(*panels):
             if j > 0.02:
                 c.arrow(g(x, 0.45), g(x + 14 * j, 0.45), color="ink")
         c.label(g(4.5, 0), f"{p:.2f}", pos="above", size="footnotesize", gap=4)
-        c.caption = rf"$t = \qty{{{name}}}{{fs}}$"
+        c.caption = rf"$t = {name}\,\mathrm{{fs}}$"
