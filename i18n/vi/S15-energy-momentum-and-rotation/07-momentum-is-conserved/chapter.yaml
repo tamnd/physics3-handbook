@@ -6,6 +6,6 @@ sims: []
 data: [dart-dimorphos]
 sources: [urone2022]
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/chapter.yaml
-source_hash: "00000000"
+source_hash: "45b3162a"
 translator: agent
 reviewed_by: ""

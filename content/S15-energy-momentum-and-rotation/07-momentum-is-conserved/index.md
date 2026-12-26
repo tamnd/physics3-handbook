@@ -6,7 +6,7 @@ title: Conservation of momentum
 Two toy cars roll toward each other on a table, a moment before they hit. The positive direction is to the right.
 :::
 
-Roll two toy cars toward each other across a table, @fig:mom-opening. In a few thousandths of a second they hit, and both cars change their velocities. Sometimes they bounce apart, and sometimes they lock and roll on together. The forces of the hit are large and change too fast to measure. Can we still predict how the cars move after the hit?
+Roll two toy cars toward each other across a table, @fig:mom-opening. In a few thousandths of a second they hit, and both cars change their velocities. Sometimes they bounce apart, and sometimes they lock and roll on together. The forces of the hit are large and change fast, so they are hard to measure. Can we still predict how the cars move after the hit?
 
 This chapter answers with one law: in a collision, the total momentum of the two bodies stays the same. The first section finds this law and its condition, and the next three sections use it for bodies that stick together or bounce apart.
 

@@ -1,7 +1,7 @@
 ---
 title: Va chạm mềm
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/02-mom-sticky.md
-source_hash: "00000000"
+source_hash: "8d2f13d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,10 +82,10 @@ Kiểm tra: ô tô đang đỗ nhẹ hơn, nên hai xe giữ lại hơn một n�
 :::
 
 ::: figure fig:mom-parked {fig=s15-07-parked width=0.9}
-Vụ va chạm của @ex:mom-parked, với chiều dương hướng sang phải. Trước va chạm, ô tô đang đỗ đứng yên. Sau va chạm, hai ô tô cùng chuyển động như một vật. Hãy nhìn các đầu xe bị bẹp, nơi động năng bị mất đi vào.
+Vụ va chạm của @ex:mom-parked, với chiều dương hướng sang phải. Trước va chạm, ô tô đang đỗ đứng yên. Sau va chạm, hai ô tô cùng chuyển động như một vật. Hãy nhìn các đầu xe bị bẹp, nơi nhận phần động năng bị mất.
 :::
 
-Phần lớn \qty{58}{kJ} bị mất đi vào phần kim loại bị uốn cong ở đầu hai xe. Vùng biến dạng được thiết kế để hấp thụ năng lượng đó, đủ chậm để lực lên người trong xe nhỏ hơn, @sec:imp-crashes. Mặt đường đẩy lốp của ô tô đang đỗ bằng lực ma sát, một ngoại lực. Trong một phần mười giây của vụ va chạm, xung lượng của lực này nhỏ so với \qty{21000}{kg m/s} của ô tô đang chạy. Vậy trong thời gian ngắn của vụ va chạm, hai ô tô tạo thành hệ kín, như hai xe lăn. Tập M1 Cơ học, Chương 7, trình bày va chạm ở trình độ đại học.
+Phần lớn \qty{58}{kJ} bị mất chuyển vào phần kim loại bị uốn cong ở đầu hai xe. Vùng biến dạng được thiết kế để hấp thụ năng lượng đó, đủ chậm để lực lên người trong xe nhỏ hơn, @sec:imp-crashes. Mặt đường đẩy lốp của ô tô đang đỗ bằng lực ma sát, một ngoại lực. Trong một phần mười giây của vụ va chạm, xung lượng của lực này nhỏ so với \qty{21000}{kg m/s} của ô tô đang chạy. Vậy trong thời gian ngắn của vụ va chạm, hai ô tô tạo thành hệ kín, như hai xe lăn. Tập M1 Cơ học, Chương 7, trình bày va chạm ở trình độ đại học.
 
 ::: check chk:mom-sticky
 1. Xe lăn \qty{1.0}{kg} chuyển động với tốc độ \qty{2.0}{m/s} dính vào xe lăn \qty{1.0}{kg} đang đứng yên. Tìm $v'$, $K$ và $K'$.

@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn động lượng
 source: content/S15-energy-momentum-and-rotation/07-momentum-is-conserved/index.md
-source_hash: "00000000"
+source_hash: "f29d0896"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Hai ô tô đồ chơi lăn về phía nhau trên mặt bàn, ngay trước lúc va vào nhau. Chiều dương hướng sang phải.
 :::
 
-Cho hai ô tô đồ chơi lăn về phía nhau trên mặt bàn, @fig:mom-opening. Chỉ trong vài phần nghìn giây, hai xe va vào nhau, và vận tốc của cả hai xe đều thay đổi. Có lúc chúng nảy lại và tách xa nhau, có lúc chúng móc vào nhau rồi cùng lăn tiếp. Lực trong va chạm rất lớn và thay đổi quá nhanh, nên không đo được. Liệu ta vẫn dự đoán được hai xe chuyển động thế nào sau va chạm không?
+Cho hai ô tô đồ chơi lăn về phía nhau trên mặt bàn, @fig:mom-opening. Chỉ trong vài phần nghìn giây, hai xe va vào nhau, và vận tốc của cả hai xe đều thay đổi. Có lúc chúng nảy lại và tách xa nhau, có lúc chúng móc vào nhau rồi cùng lăn tiếp. Lực trong va chạm rất lớn và thay đổi rất nhanh, nên khó đo. Liệu ta vẫn dự đoán được hai xe chuyển động thế nào sau va chạm không?
 
 Chương này trả lời bằng một định luật: trong va chạm, động lượng tổng của hai vật giữ nguyên. Mục đầu tiên tìm ra định luật này cùng điều kiện để định luật đúng. Ba mục tiếp theo dùng định luật cho các vật dính vào nhau hoặc nảy lại.
 

@@ -11,7 +11,7 @@ from phb.figlib import figure
 
 KV = 1.0
 YT, YV = 0.0, 0.42
-X1, X2 = 0.5, 1.75
+X1, X2 = 0.5, 2.0
 assert elastic(SW_M, SW_M, SW_V) == (0.0, SW_V)
 
 ALT = ("Two panels, each with two carts of the same size on a level track. A thin arrow, marked positive, points to "
@@ -21,7 +21,7 @@ ALT = ("Two panels, each with two carts of the same size on a level track. A thi
 
 
 def panel(c, v1, v2, l1, l2):
-    c.path([(-0.05, YT), (2.3, YT)], color="ink", width=0.6)
+    c.path([(-0.05, YT), (2.55, YT)], color="ink", width=0.6)
     for x, v, lab in ((X1, v1, l1), (X2, v2, l2)):
         trolley(c, x, YT, w=0.6, h=0.2, label="m")
         if v == 0:
@@ -36,4 +36,4 @@ def fig(a, b):
     b.caption = "after"
     panel(a, SW_V, 0.0, "v_1", "v_2 = 0")
     panel(b, 0.0, SW_V, "v_1' = 0", "v_2' = v_1")
-    positive(a, (0.95, YV), 0.35)
+    positive(a, (1.12, YV), 0.35)
