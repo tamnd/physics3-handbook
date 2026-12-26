@@ -1,0 +1,10 @@
+# Dingle et al. (1974), Phys. Rev. Lett. 33, 827: absorption peaks at 2 K, from a redrawn figure
+thickness_nm,peak,energy_eV
+400,1,1.513
+21,1,1.517
+21,2,1.546
+21,3,1.592
+21,4,1.651
+14,1,1.529
+14,2,1.588
+14,3,1.679
