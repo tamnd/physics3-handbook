@@ -62,7 +62,7 @@ title: Solutions
 :::
 
 ::: solution exr:tdl-iss
-(a) $\beta = 7660/(2.998 \times 10^8) = 2.56 \times 10^{-5}$, so $\beta^2/2 = 3.26 \times 10^{-10}$. In \qty{340}{d}, which is $2.94 \times 10^{7}$ s, the watch falls behind by $3.26 \times 10^{-10} \times 2.94 \times 10^{7} = \qty{9.6}{ms}$. (b) One second needs $1/(3.26 \times 10^{-10}) = 3.1 \times 10^{9}$ s, about 97 years.
+(a) $\beta = 7660/(2.998 \times 10^8) = 2.56 \times 10^{-5}$, so $\beta^2/2 = 3.26 \times 10^{-10}$. In \qty{340}{d}, which is \qty{2.94e7}{s}, the watch falls behind by $3.26 \times 10^{-10} \times 2.94 \times 10^{7} = \qty{9.6}{ms}$. (b) One second needs $1/(3.26 \times 10^{-10}) = \qty{3.1e9}{s}$, about 97 years.
 :::
 
 ::: answer exr:tdl-pion
@@ -98,11 +98,15 @@ title: Solutions
 :::
 
 ::: answer exr:tdl-decay-length
-(a) $\beta\gamma c\tau$. (b) See the hint. (c) \qty{6.2}{km}. (d) Only 9 percent reach the ground.
+(a) $\beta\gamma c\tau$. (b) $p/(mc) = \gamma\beta$, because $v = \beta c$. (c) \qty{6.2}{km}. (d) Only 9 percent reach the ground.
 :::
 
 ::: hint exr:tdl-decay-length
-(a) The mean life in the laboratory is $\gamma\tau$, and the particle moves at $\beta c$ during it. (b) Divide $p = \gamma m \beta c$ by $mc$. (c) $\beta\gamma = 1000/105.7 = 9.46$, and $9.46 \times \qty{658.6}{m} = \qty{6.2}{km}$. (d) The fraction is $e^{-15/6.23} = 0.09$. Most muons of this momentum decay on the way, and many muons at sea level started with more energy.
+For (a), find the mean life in the laboratory first, then the speed during it. For (d), write the decay law with the distance $x = \beta c t$ in place of the time $t$.
+:::
+
+::: solution exr:tdl-decay-length
+(a) In the laboratory the particle lives $\gamma\tau$ on average (@def:tdl-mean-life), and it moves at $\beta c$ all that time. On average it goes $\beta c \times \gamma\tau = \beta\gamma c\tau$. (b) With $v = \beta c$ the momentum is $p = \gamma m \beta c$. Divide both sides by $mc$: $p/(mc) = \beta\gamma$. (c) Multiply the top and the bottom by $c$: $\beta\gamma = pc/(mc^2) = 1000/105.7 = 9.46$. For the muon $c\tau_\mu = 2.998 \times 10^8 \times 2.197 \times 10^{-6} = \qty{658.6}{m}$. So the average distance is $9.46 \times \qty{658.6}{m} = \qty{6.2}{km}$. (d) After the distance $x = \beta c t$ the exponent of @eq:tdl-decay-moving is $t/(\gamma\tau) = x/(\beta\gamma c\tau)$. So the fraction left at the ground is $e^{-15/6.23} = 0.09$. Most muons of this momentum decay on the way, and many muons at sea level started with more energy.
 :::
 
 ::: answer exr:tdl-ring-time
@@ -122,11 +126,11 @@ title: Solutions
 :::
 
 ::: answer exr:tdl-two-frames
-(a) $\gamma = 9.46$, $\beta = 0.99440$. (b) \qty{50.3}{\micro s}, \qty{20.8}{\micro s}, 0.089. (c) \qty{1.58}{km}, \qty{5.32}{\micro s}, 0.089. (d) The same fraction.
+(a) $\gamma = 9.46$, $\beta = 0.99440$. (b) \qty{50.3}{\micro s}, \qty{20.8}{\micro s}, 0.089. (c) \qty{1.59}{km}, \qty{5.32}{\micro s}, 0.089. (d) The same fraction.
 :::
 
 ::: solution exr:tdl-two-frames
-(a) $\gamma = 1000/105.7 = 9.46$ and $\beta = \sqrt{1 - 1/9.46^2} = 0.99440$. (b) The fall takes $15\,000/(0.99440 \times 2.998 \times 10^8) = \qty{50.3}{\micro s}$. The mean life is $9.46 \times 2.197 = \qty{20.8}{\micro s}$, and the fraction is $e^{-50.3/20.8} = 0.089$. (c) The air is $15\,000/9.46 = \qty{1.58}{km}$ thick and moves up at $0.99440c$, so the crossing takes $1585/(0.99440 \times 2.998 \times 10^8) = \qty{5.32}{\micro s}$. The fraction is $e^{-5.32/2.197} = 0.089$. (d) The frames tell different stories and give the same count.
+(a) $\gamma = 1000/105.7 = 9.46$ and $\beta = \sqrt{1 - 1/9.46^2} = 0.99440$. (b) The fall takes $15\,000/(0.99440 \times 2.998 \times 10^8) = \qty{50.3}{\micro s}$. The mean life is $9.46 \times 2.197 = \qty{20.8}{\micro s}$, and the fraction is $e^{-50.3/20.8} = 0.089$. (c) The air is $15\,000/9.46 = \qty{1.59}{km}$ thick and moves up at $0.99440c$, so the crossing takes $1586/(0.99440 \times 2.998 \times 10^8) = \qty{5.32}{\micro s}$. The fraction is $e^{-5.32/2.197} = 0.089$. (d) The frames tell different stories and give the same count.
 :::
 
 ::: answer exr:tdl-earth
