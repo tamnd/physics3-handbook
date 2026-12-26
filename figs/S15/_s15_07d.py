@@ -98,6 +98,10 @@ assert abs(PV1P ** 2 + PV2P ** 2 - PV1 ** 2) < 1e-12 and PTH1 - PTH2 == 90.0
 _r = sind(PTH1) / sind(-PTH2)
 _v1p = PV1 / (cosd(PTH1) + _r * cosd(PTH2))
 assert abs(_v1p - PV1P) < 1e-12 and f"{_r:.3f}" == "0.577"
+assert f"{cosd(PTH1):.3f}" == "0.866" and f"{cosd(PTH2):.3f}" == "0.500"
+assert f"{cosd(PTH1) + 0.577 * 0.500:.3f}" == "1.155" and f"{2.0 / 1.155:.2f}" == "1.73"
+assert f"{0.577 * 1.73:.1f}" == "1.0" and f"{1.73 * cosd(30):.2f}" == "1.50" and f"{1.0 * cosd(60):.2f}" == "0.50"
+assert f"{1.73 ** 2:.1f}" == "3.0" and f"{1.732 * sind(30):.3f}" == "0.866" and f"{1.0 * sind(60):.3f}" == "0.866"
 
 # ------------------------------------------------------------------------------------------- the checks
 CHK_RECOIL = {
