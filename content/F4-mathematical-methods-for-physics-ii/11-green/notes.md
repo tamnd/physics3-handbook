@@ -18,7 +18,7 @@ Maxwell found reciprocity in the frames of engineers. In 1864 he gave a way to w
 
 ## Where it goes
 
-The second half of this chapter builds the Green's functions of the heat and the wave equations, and finds the light cone in the retarded one. In E1 and E3 the Green's function of the wave equation gives the retarded potentials and the radiation of an antenna. In Q2 the Green's function of the Schrödinger equation is the propagator, and the scattering of a particle is a sum over its point interactions. Engineers meet the same idea as the influence line of a bridge, the shape that a moving load makes at one point, and as the impulse response of a filter.
+The second half of this chapter builds the Green's functions of the heat and the wave equations, and finds the light cone in the retarded one. Outside this volume, in electrodynamics, the Green's function of the wave equation gives the retarded potentials and the radiation of an antenna. In quantum mechanics the Green's function of the Schrödinger equation is the propagator, and the scattering of a particle is a sum over its point interactions. Engineers meet the same idea as the influence line of a bridge, the shape that a moving load makes at one point, and as the impulse response of a filter.
 
 ## Data
 
