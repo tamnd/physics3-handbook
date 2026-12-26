@@ -36,7 +36,7 @@ def clock(c, x, y, read):
     c.label((x, y + 0.24), read, pos="above", color="accent", gap=5)
 
 
-@figure("r1-03-rod", size=(FULL, 3.8), panels=2, cols=1, alt=ALT)
+@figure("r1-03-rod", size=(FULL, 3.6), panels=2, cols=1, alt=ALT)
 def rod_plot(a, b):
     for c in (a, b):
         c.view(*WIN)

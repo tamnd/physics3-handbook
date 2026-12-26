@@ -46,7 +46,7 @@ def train(c, x, y, read):
     c.label((x, y + 0.17), read, pos="above", color="accent", gap=5)
 
 
-@figure("r1-03-reciprocal", size=(FULL, 4.3), panels=2, cols=1, alt=ALT)
+@figure("r1-03-reciprocal", size=(FULL, 3.6), panels=2, cols=1, alt=ALT)
 def reciprocal(a, b):
     for c in (a, b):
         c.view(*WIN)
