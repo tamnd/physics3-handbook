@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.74pt" height="124.53pt" viewBox="0 0 371.74 124.53">
 <!-- figure f4-11-forces from figs/F4/f4-11-forces.py, function forces; fig:grn-forces -->
-<metadata id="m3-figure">{"name": "f4-11-forces", "source": "figs/F4/f4-11-forces.py", "function": "forces", "labels": ["fig:grn-forces"], "sha256": "0f4e5d0c98a4e263a8ebddb5006b9c20b6b64a39f1e673e9b487d97ef7a605cf", "alt": "(a) A sketch of a cord between two posts, pulled down by a bag into two straight pieces. At the bag two highlighted arrows point back along the pieces, each the tension, and an arrow points down from the bag, the weight F. The dip d under the bag and the lengths x prime and L minus x prime are marked. (b) The slope of the cord against x: a level line at d over x prime to the left of the bag, a level line below zero at minus d over L minus x prime to the right, and a double arrow at the bag showing the drop F over the tension."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-forces", "source": "figs/F4/f4-11-forces.py", "function": "forces", "labels": ["fig:grn-forces"], "sha256": "37e545bb549d7d4fb393e10adf740cc23f3e31ce4b2db05db63f8956adef1843", "alt": "(a) A sketch of a cord between two posts, pulled down by a bag into two straight pieces. At the bag two highlighted arrows point back along the pieces, each the tension, and an arrow points down from the bag, the weight F. The dip d under the bag and the lengths x prime and L minus x prime are marked. (b) The slope of the cord against x: a level line at d over x prime to the left of the bag, a level line below zero at minus d over L minus x prime to the right, and a double arrow at the bag showing the drop F over the tension."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -137,16 +137,16 @@
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.996, 0, 0, 0.996, 69.179, 16.117)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0.996, 0, 0, -0.996, 168.207, 16.117)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="20.253" y="47.018"/>
+<use xlink:href="#glyph-0-0" x="29.772" y="35.303"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="24.407" y="48.894"/>
+<use xlink:href="#glyph-1-0" x="33.925" y="37.179"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.503" y="45.978"/>
+<use xlink:href="#glyph-0-0" x="96.503" y="44.99"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="100.657" y="47.854"/>
+<use xlink:href="#glyph-1-0" x="100.657" y="46.866"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="70.918" y="99.18"/>
