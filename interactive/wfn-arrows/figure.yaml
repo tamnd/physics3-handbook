@@ -1,0 +1,61 @@
+# Q2, chapter 1, fig:wfn-arrows. The two amplitudes and their sum at the angle th on the screen, for the slits of the text.
+# turn is the phase between the arrows in full turns, n the count with both slits, sand twice the count of one slit.
+inputs:
+  - key: th
+    label:
+      en: "Angle θ on the screen, in mrad"
+      vi: "Góc θ trên màn, theo mrad"
+    min: 0
+    max: 0.46
+    step: 0.002
+    start: 0.046
+readout:
+  - key: turn
+    label:
+      en: "The second arrow has turned, in full turns"
+      vi: "Mũi tên thứ hai đã quay, tính theo số vòng"
+    digits: 2
+  - key: sum
+    label:
+      en: "Length of the sum (one arrow at the centre is 1)"
+      vi: "Độ dài của tổng (một mũi tên ở giữa màn là 1)"
+    digits: 2
+  - key: n
+    label:
+      en: "Count with both slits"
+      vi: "Số đếm khi mở cả hai khe"
+    digits: 2
+  - key: sand
+    label:
+      en: "Two single slits added"
+      vi: "Tổng của hai lần mở một khe"
+    digits: 2
+say:
+  centre:
+    en: "At the centre the arrows point the same way. The sum is 2 long, and the count is 4."
+    vi: "Ở giữa màn, hai mũi tên chỉ cùng một hướng. Tổng dài 2, và số đếm là 4."
+  bright:
+    en: "The second arrow has made a full number of turns, or almost. This is a bright stripe."
+    vi: "Mũi tên thứ hai đã quay tròn số vòng, hoặc gần như thế. Đây là một vân sáng."
+  more:
+    en: "The sum is longer than for a right angle, so the count is above that of two single slits (dashed)."
+    vi: "Tổng dài hơn so với khi hai mũi tên vuông góc, nên số đếm lớn hơn tổng của hai lần mở một khe (đường đứt nét)."
+  less:
+    en: "The arrows work against each other. The count is below that of two single slits (dashed)."
+    vi: "Hai mũi tên kéo ngược nhau. Số đếm nhỏ hơn tổng của hai lần mở một khe (đường đứt nét)."
+  dark:
+    en: "The arrows are opposite, and almost nothing is left of the sum. This is a dark place, with both slits open."
+    vi: "Hai mũi tên ngược nhau, và tổng gần như không còn gì. Đây là một chỗ tối, dù cả hai khe đều mở."
+checks:
+  - in: {}
+    out: {turn: 0.24989698953104664, n: 1.980022726267192, sand: 1.97874201751275, sum: 1.4071328033512658, say: more}
+  - in: {th: 0}
+    out: {turn: 0, n: 4, sand: 2, sum: 2, say: centre}
+  - in: {th: 0.092}
+    out: {turn: 0.4997939790620933, n: 0.0000016053107892704885, sand: 1.9160494984077576, sum: 0.0012670085987358131, say: dark}
+  - in: {th: 0.184}
+    out: {turn: 0.9995879581241865, n: 3.3618303693404528, sand: 1.6809180012933616, sum: 1.8335294841753849, say: bright}
+  - in: {th: 0.12}
+    out: {turn: 0.6519051900809912, n: 0.7843339816940719, sand: 1.8588707843347128, sum: 0.8856263217035003, say: less}
+  - in: {th: 0.03}
+    out: {turn: 0.1629762975202478, n: 3.0261125240330053, sand: 1.990936116949425, sum: 1.7395725118640515, say: more}

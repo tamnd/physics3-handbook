@@ -29,7 +29,7 @@ def hill(a, b):
     a.polygon([g(-0.45, 0), g(-0.2, 0.05), g(0, 0.15), g(0.2, 0.05), g(0.45, 0)], fill="muted!50", color="muted")
     a.label(g(0, 0.15), "U", pos="above", color="muted", gap=2)
     g.axes("x", r"|\Psi|^2", "nm", "", xticks=[-10, 0, 10], yticks=[], over=(0.05, 0.08))
-    g.curve(([x for x in XS if -15 <= x <= 15], [d for x, d in zip(XS, D0) if -15 <= x <= 15]), color="ink",
+    g.curve(([x for x in XS if -15 <= x <= -3], [d for x, d in zip(XS, D0) if -15 <= x <= -3]), color="ink",
             dash="dashed", width=style.CURVE)
     g.curve(([x for x in XS if -15 <= x <= 15], [d for x, d in zip(XS, D1) if -15 <= x <= 15]), color="accent",
             width=style.VECTOR)
@@ -40,4 +40,4 @@ def hill(a, b):
     h.curve(([0, T0, 30], [-9, 0, -(30 - T0) * V]), color="ink", dash="dashed", width=style.CURVE)
     h.curve(([t for t, _ in MEANS], [m for _, m in MEANS]), color="accent", width=style.VECTOR)
     b.label(h(29, 0.2), r"\langle x \rangle", pos="above", color="accent", gap=3)
-    b.text(h(21, -5), "ball", pos="right", color="ink", size="footnotesize", gap=5)
+    b.text(h(19, -7), "ball", pos="center", color="ink", size="footnotesize")

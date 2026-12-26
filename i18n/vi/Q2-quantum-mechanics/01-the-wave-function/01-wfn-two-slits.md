@@ -1,7 +1,7 @@
 ---
 title: Hai đường đến một chỗ
 source: content/Q2-quantum-mechanics/01-the-wave-function/01-wfn-two-slits.md
-source_hash: "ccb9f3d5"
+source_hash: "3fa68371"
 translator: agent
 reviewed_by: ""
 ---

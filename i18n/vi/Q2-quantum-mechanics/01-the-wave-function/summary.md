@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/01-the-wave-function/summary.md
-source_hash: "e92d8d8f"
+source_hash: "713e29e0"
 translator: agent
 reviewed_by: ""
 ---

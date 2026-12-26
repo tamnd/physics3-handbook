@@ -9,7 +9,7 @@ from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
 ALT = ("Three graphs of the light in lux against the height on the wall from minus 60 to 60 millimetres. Panel a, slit 1: "
-       "one broad hump with the top at 11 lux. Panel b, both slits: high narrow peaks, 50 lux at the centre and about 35 "
+       "one broad hump with the top at 11 lux. Panel b, both slits: high narrow peaks, 50 lux at the centre and about 28 "
        "beside it, with dark places between them. Panel c, slit 2: one broad hump with the top at 14. Dots mark the "
        "centre and the place at minus 9.5 millimetres. The second dot lies near 10 in panels a and c and at zero in panel "
        "b.")

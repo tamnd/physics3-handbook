@@ -1,7 +1,7 @@
 ---
 title: Từ xác suất đến số đếm
 source: content/Q2-quantum-mechanics/01-the-wave-function/02-wfn-density.md
-source_hash: "f97552af"
+source_hash: "b7c04bae"
 translator: agent
 reviewed_by: ""
 ---

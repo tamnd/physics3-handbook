@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/01-the-wave-function/exercises.md
-source_hash: "7512d680"
+source_hash: "76e1d3b9"
 translator: agent
 reviewed_by: ""
 ---

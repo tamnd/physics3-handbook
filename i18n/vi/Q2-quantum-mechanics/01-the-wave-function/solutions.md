@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/01-the-wave-function/solutions.md
-source_hash: "403ed187"
+source_hash: "fe441e31"
 translator: agent
 reviewed_by: ""
 ---

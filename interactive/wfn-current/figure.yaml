@@ -1,0 +1,70 @@
+# Q2, chapter 1, fig:wfn-flow. The packet of the figure at the time t, with one mark at 3 nm and the other at x2.
+# p is the probability between the marks, j1 and j2 are the currents there, and net = j1 - j2 is the change of p in 1 fs.
+inputs:
+  - key: t
+    label:
+      en: "Time t, in femtoseconds"
+      vi: "Thời gian t, theo femtô giây"
+    min: 0
+    max: 20
+    step: 0.1
+    start: 4
+  - key: x2
+    label:
+      en: "Place of the right mark, in nm"
+      vi: "Vị trí của mốc bên phải, theo nm"
+    min: 4
+    max: 12
+    step: 0.1
+    start: 6
+readout:
+  - key: p
+    label:
+      en: "Probability P between the marks"
+      vi: "Xác suất P giữa hai mốc"
+    digits: 3
+  - key: j1
+    label:
+      en: "Current at the left mark"
+      vi: "Dòng xác suất ở mốc trái"
+    unit: "1/fs"
+    digits: 3
+  - key: j2
+    label:
+      en: "Current at the right mark"
+      vi: "Dòng xác suất ở mốc phải"
+    unit: "1/fs"
+    digits: 3
+  - key: net
+    label:
+      en: "Change of P in each femtosecond"
+      vi: "Độ thay đổi của P trong mỗi femtô giây"
+    unit: "1/fs"
+    digits: 3
+say:
+  none:
+    en: "Nothing flows through the marks, and the electron is almost surely not between them. Move the time."
+    vi: "Không có gì chảy qua hai mốc, và electron gần như chắc chắn không ở giữa chúng. Hãy đổi thời gian."
+  in:
+    en: "More flows in at the left than out at the right, so P grows."
+    vi: "Phần chảy vào ở bên trái nhiều hơn phần chảy ra ở bên phải, nên P tăng."
+  even:
+    en: "Here the two currents are almost equal, so P hardly changes, although the packet moves on."
+    vi: "Ở đây hai dòng gần bằng nhau, nên P hầu như không đổi, dù bó sóng vẫn đi tiếp."
+  out:
+    en: "More flows out at the right than in at the left, so P falls."
+    vi: "Phần chảy ra ở bên phải nhiều hơn phần chảy vào ở bên trái, nên P giảm."
+  inside:
+    en: "The whole packet is between the marks. No current flows through them, and P stays close to 1."
+    vi: "Cả bó sóng nằm giữa hai mốc. Không có dòng nào qua chúng, và P giữ gần bằng 1."
+checks:
+  - in: {}
+    out: {p: 0.27025059360834885, j1: 0.19378551446291048, j2: 0.0004820213267850431, net: 0.19330349313612544, say: in}
+  - in: {t: 7.5}
+    out: {p: 0.8306775823144293, j1: 0.08517398214456008, j2: 0.08316805240901681, net: 0.0020059297355432687, say: even}
+  - in: {t: 10}
+    out: {p: 0.5182242560957536, j1: 0.007186477036841356, j2: 0.20501142510923015, net: -0.1978249480723888, say: out}
+  - in: {t: 0}
+    out: {p: 0.0013498970674777437, j1: 0.0026285158117616628, j2: 3.6035876358388892e-9, net: 0.002628512208174027, say: none}
+  - in: {t: 12, x2: 12}
+    out: {p: 0.999609170003552, j1: 0.0005188416797262459, j2: 0.00007652011329055382, net: 0.0004423215664356921, say: inside}

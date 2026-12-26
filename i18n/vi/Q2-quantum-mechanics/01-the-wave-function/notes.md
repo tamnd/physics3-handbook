@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/01-the-wave-function/notes.md
-source_hash: "d978420b"
+source_hash: "a823145b"
 translator: agent
 reviewed_by: ""
 ---
