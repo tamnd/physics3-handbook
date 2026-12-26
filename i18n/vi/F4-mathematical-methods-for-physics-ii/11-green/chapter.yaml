@@ -1,0 +1,10 @@
+source: content/F4-mathematical-methods-for-physics-ii/11-green/chapter.yaml
+source_hash: "4900f4a5"
+translator: agent
+reviewed_by: ""
+title: Hàm Green
+budget: 35
+concepts: [point-load-response, reciprocity-of-response, retarded-response]
+figures: [f4-11-opening, f4-11-predict, f4-11-forces, f4-11-tents, f4-11-row, f4-11-sag, f4-11-recipe, f4-11-wire, f4-11-reciprocity, f4-11-causal, f4-11-car, f4-11-overshoot, f4-11-charges, f4-11-image, f4-11-toner, f4-11-exr-washing-line, f4-11-exr-free-end, f4-11-exr-ramp, f4-11-exr-corner]
+sims: []
+sources: [green1828, maxwell1864, thomson1845, gillespie1992, schein1992, boas2006, riley2006, arfken2013, jackson1999]
