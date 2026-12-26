@@ -1,0 +1,13 @@
+key: brent1971
+type: article
+authors: [Richard P. Brent]
+title: "An algorithm with guaranteed convergence for finding a zero of a function"
+journal: The Computer Journal
+volume: 14
+number: 4
+year: 1971
+pages: "422-425"
+doi: 10.1093/comjnl/14.4.422
+url: https://maths-people.anu.edu.au/~brent/pub/pub005.html
+open: true
+note: Combines linear and inverse quadratic interpolation with bisection, after versions by van Wijngaarden, Zonneveld and Dijkstra (1963), Wilkinson (1967), Peters and Wilkinson (1969) and Dekker (1969). Dekker's version can need about (b - a)/delta evaluations; a forced bisection at least once in every 2 log2(|b - c|/delta) steps bounds the cost by about (log2((b - a)/delta))^2, 1600 against 10^12 for b - a = 1 and delta = 1e-12. Inverse quadratic interpolation saves about 0.5 evaluations per zero. ALGOL 60 procedures are given. F5 Chapter 3 follows it in Safe and in its history note.

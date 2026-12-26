@@ -86,6 +86,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the eccentricity of the orbit'
       # F5 chapter 2, Numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the biased exponent field of a float'
@@ -596,6 +599,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'a root of $f$'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the radius of the orbit'
@@ -1692,6 +1698,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the constant $f''''(r)/(2f''(r))$ of the error law'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the coefficient of the leading error, $e \approx C\,\Delta t^p$'
@@ -2001,6 +2010,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the mean anomaly, $2\pi(t - t_\mathrm{p})/P$'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the mass of the atom'
@@ -2538,6 +2550,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the order of convergence'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the probability that an electron lands in one strip, or the momentum of a particle'
@@ -2619,6 +2634,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the period of the orbit'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the fraction of the moments'
@@ -3548,6 +3566,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the eccentric anomaly'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the mechanical energy of a system, $K + U_g + U_s$'
@@ -3882,6 +3903,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # F5 chapter 3, Roots and minima
+      - scope: F5/03-roots-and-minima
+        meaning: 'the bound on $\lvert f'''' \rvert/(2\lvert f'' \rvert)$ near the root'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the kinetic energy of a body'
@@ -9850,6 +9874,23 @@ symbols:
     macro: 'U_2'
     meaning: 'the potential energy of a system at moment 2'
     volume: S15
+  # F5 Computational physics, chapter 3
+  - latex: '\mathrm{tol}'
+    macro: '\mathrm{tol}'
+    meaning: 'the tolerance at which a method stops'
+    volume: F5
+  - latex: 'x_n'
+    macro: 'x_n'
+    meaning: 'the guess after $n$ steps'
+    volume: F5
+  - latex: 'e_n'
+    macro: 'e_n'
+    meaning: 'the error $x_n - r$ of the guess'
+    volume: F5
+  - latex: 's_n'
+    macro: 's_n'
+    meaning: 'the slope of the secant through the last two points'
+    volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
     macro: '\Psi'
