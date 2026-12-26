@@ -3,7 +3,7 @@ How much light does it block?
 
 The star has radius 1 and the planet the radius 0.1028, the ratio of the radii of Jupiter and the Sun
 (7.149e7 m / 6.957e8 m), so that the picture is to scale. The light curve on the right has no depth: its floor is a
-question mark, as the reader is asked to guess.
+question mark, as you are asked to guess.
 """
 
 from phb.figlib import WIDE, figure, style, tint
@@ -26,7 +26,8 @@ def predict(c):
     c.arrow((0.35, -0.25), (0.75, -0.25), color="ink")
     c.circle((0.0, -0.25), K, color="ink", width=style.VECTOR, fill="ink")
     c.text((0, 1.12), "star like the Sun", pos="above")
-    c.text((0.0, -0.4), "planet like Jupiter", pos="below", size="footnotesize")
+    c.path([(0.0, -0.25 - K - 0.04), (0.0, -1.12)], color="ink", width=style.CONSTR)
+    c.text((0.0, -1.12), "planet like Jupiter", pos="below", size="footnotesize")
     x0, y0, w = 2.0, -0.4, 2.6
     c.path([(x0, y0), (x0 + w + 0.2, y0)], color="ink", width=style.AXIS, arrow="->")
     c.path([(x0, y0), (x0, y0 + 1.5)], color="ink", width=style.AXIS, arrow="->")
