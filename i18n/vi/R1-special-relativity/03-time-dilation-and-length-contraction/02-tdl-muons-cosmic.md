@@ -1,7 +1,7 @@
 ---
 title: Muon từ bầu trời
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/02-tdl-muons-cosmic.md
-source_hash: "8104f074"
+source_hash: "f912534c"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Hai ông phân loại các muon theo quãng chạy của chúng trong chì, đ�
 
 ## Frisch và Smith trên núi Washington
 
-Năm 1963, David Frisch và James Smith ở MIT làm phép thử này rõ ràng tới mức họ quay thành phim cho sinh viên xem [@frisch1963]. Họ mang một máy dò lên đỉnh núi Washington ở New Hampshire, rồi xuống bờ biển ở Cambridge, Massachusetts. Độ chênh cao giữa hai nơi là \qty{1907}{m}.
+Năm 1963, David Frisch và James Smith ở MIT làm phép thử này rõ ràng tới mức họ quay thành phim cho sinh viên xem [@frisch1963]. Họ mang một máy dò (@fig:tdl-fs-setup) lên đỉnh núi Washington ở New Hampshire, rồi xuống bờ biển ở Cambridge, Massachusetts. Độ chênh cao giữa hai nơi là \qty{1907}{m}.
 
 ::: figure fig:tdl-fs-setup {fig=r1-03-fs-setup width=1}
 Máy dò của Frisch và Smith [@frisch1963]. (a) Một khối nhựa nhấp nháy nằm dưới một lớp sắt. Một muon đi qua lớp sắt mà chỉ còn ít năng lượng sẽ dừng lại trong khối nhựa và tạo ra một chớp sáng. Khi nó phân rã, electron tạo ra chớp sáng thứ hai. (b) Khoảng thời gian giữa hai chớp sáng, trên một dao động ký. Chỉ những sự kiện có đủ cả hai chớp sáng, cách nhau vài micrô giây, mới được tính là muon. Trên đỉnh núi lớp sắt dày \qty{2.5}{ft}, còn ở mực nước biển là \qty{1.5}{ft}.

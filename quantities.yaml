@@ -6873,11 +6873,6 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
-- symbol: '\Delta t'
-  name: lag of the front clock behind the rear clock
-  dim: T
-  unit: s
-  home: R1/02-the-two-postulates
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
@@ -6896,16 +6891,6 @@
 
 # R1 chapter 3, Time dilation and length contraction
 
-- symbol: '\Delta t_0'
-  name: time between two events on the one clock that is present at both
-  dim: T
-  unit: s
-  home: R1/03-time-dilation-and-length-contraction
-- symbol: '\Delta t'
-  name: time between the same two events by the clocks of a frame in which that clock moves
-  dim: T
-  unit: s
-  home: R1/03-time-dilation-and-length-contraction
 - symbol: '\tau'
   name: mean life of an unstable particle at rest
   dim: T

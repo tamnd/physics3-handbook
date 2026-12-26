@@ -36,7 +36,7 @@ They sorted the muons by their range in lead, which measures their momentum. The
 
 ## Frisch and Smith on Mount Washington
 
-In 1963 David Frisch and James Smith of MIT made the test so plain that they filmed it for students [@frisch1963]. They carried one detector to the summit of Mount Washington in New Hampshire, then to the coast at Cambridge, Massachusetts. The vertical path between the two places was \qty{1907}{m}.
+In 1963 David Frisch and James Smith of MIT made the test so plain that they filmed it for students [@frisch1963]. They carried one detector (@fig:tdl-fs-setup) to the summit of Mount Washington in New Hampshire, then to the coast at Cambridge, Massachusetts. The vertical path between the two places was \qty{1907}{m}.
 
 ::: figure fig:tdl-fs-setup {fig=r1-03-fs-setup width=1}
 The detector of Frisch and Smith [@frisch1963]. (a) A block of plastic scintillator lies under a layer of iron. A muon that passes the iron with little energy left stops in the plastic and makes a flash. When it decays, the electron makes a second flash. (b) The time between the two flashes, on an oscilloscope. Only events with both flashes, a few microseconds apart, count as muons. On the summit the iron was \qty{2.5}{ft} thick, and at sea level \qty{1.5}{ft}.
