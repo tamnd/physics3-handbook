@@ -1,12 +1,12 @@
 ---
 title: Thang của tự nhiên
 source: content/F1-estimation-scaling-and-dimensional-analysis/99-back/04-f1-ladder.md
-source_hash: "6ccbb987"
+source_hash: "10a9e142"
 translator: agent
 reviewed_by: ""
 ---
 
-Bảng này gom các nấc của bốn thang ở @sec:oom-ladders vào một chỗ, với các đơn vị Planck của @sec:oom-natural-scales dưới mỗi thang. Mỗi giá trị đã được làm tròn, và chỉ bậc độ lớn của nó là đáng kể. Cột cuối cho lũy thừa của mười gần nó nhất trên thang logarit.
+Bảng này gom các nấc của bốn thang ở @sec:oom-ladders vào một chỗ, và đặt mỗi đơn vị Planck của @sec:oom-natural-scales vào đúng độ cao của nó giữa các nấc. Mỗi giá trị đã được làm tròn, và chỉ bậc độ lớn của nó là đáng kể. Cột cuối cho lũy thừa của mười gần nó nhất trên thang logarit.
 
 ## Độ dài
 

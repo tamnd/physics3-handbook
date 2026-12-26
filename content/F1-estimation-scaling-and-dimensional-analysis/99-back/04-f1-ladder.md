@@ -2,7 +2,7 @@
 title: The ladder of nature
 ---
 
-This table puts the rungs of the four ladders of @sec:oom-ladders in one place, with the Planck units of @sec:oom-natural-scales below each ladder. Each value is rounded, and only its order of magnitude counts. The last column gives the power of ten that is nearest on a log scale.
+This table puts the rungs of the four ladders of @sec:oom-ladders in one place, and puts each of the Planck units of @sec:oom-natural-scales at its height between them. Each value is rounded, and only its order of magnitude counts. The last column gives the power of ten that is nearest on a log scale.
 
 ## Length
 
