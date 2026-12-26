@@ -12,7 +12,7 @@ So a photograph mixes the body at several times. The parts that are far from the
 
 ## The cube at speed
 
-Take a cube of side $L_0$ that moves to the right at $v = \beta c$ past a camera far below it (@fig:tdl-terrell). The camera looks straight up, across the motion. Its rays are parallel, since it is far away. One face of the cube looks down at the camera; call it the near face. The face at the back of the motion is the rear face.
+Take a cube of side $L_0$ that moves to the right at $v = \beta c$ past a camera far to one side of its path (@fig:tdl-terrell). The camera looks across the motion. Its rays are parallel, since it is far away. One face of the cube looks at the camera; call it the near face. The face at the back of the motion is the rear face.
 
 ::: derivation der:tdl-terrell (The two faces in the photograph)
 The near face lies across the line of sight, so the light from all its points has the same way to go. That light leaves at one moment. The picture of the near face is therefore the near face at one time, with its measured length. By @eq:tdl-contraction its width is $L_0/\gamma$.
@@ -26,7 +26,7 @@ w_\mathrm{near} = \frac{L_0}{\gamma} = L_0\sqrt{1 - \beta^2}, \qquad w_\mathrm{r
 $$ {#eq:tdl-terrell-widths}
 :::
 
-Now look at a cube at rest, turned by an angle $\alpha$ about its vertical axis (@fig:tdl-terrell c). Seen from far below, its two faces show the widths $L_0\cos\alpha$ and $L_0\sin\alpha$. These match @eq:tdl-terrell-widths if
+Now look at a cube at rest, turned by an angle $\alpha$ about its vertical axis (@fig:tdl-terrell c). Seen from the camera, its two faces show the widths $L_0\cos\alpha$ and $L_0\sin\alpha$. These match @eq:tdl-terrell-widths if
 
 $$
 \sin\alpha = \beta ,
@@ -35,7 +35,7 @@ $$ {#eq:tdl-terrell}
 since then $\cos\alpha = \sqrt{1 - \beta^2}$. So the photograph of the moving cube is the photograph of a cube at rest, turned by the angle $\alpha$. It looks turned, not squashed. This is the **Terrell rotation**.
 
 ::: figure fig:tdl-terrell {fig=r1-03-terrell width=1 interactive=tdl-terrell}
-A cube of side $L_0$ moves to the right at $0.8c$ past a camera far below it, so $\gamma = 5/3$. (a) From above. The cube is drawn when the light leaves its near face, contracted to $0.6L_0$. Dashed, the cube $L_0/c$ earlier, when the light leaves the far edge of its rear face. The light from the rear face leaves along the slanted line and comes down beside the near face. (b) The photograph: the rear face $0.8L_0$ wide beside the near face $0.6L_0$ wide. (c) A cube at rest, turned by $\alpha = 53.1^\circ$, shows the same two widths.
+A cube of side $L_0$ moves to the right at $0.8c$ past a camera far to one side of its path, so $\gamma = 5/3$. (a) From above, with the camera far away beyond the bottom of the drawing. The cube is drawn when the light leaves its near face, contracted to $0.6L_0$. Dashed, the cube $L_0/c$ earlier, when the light leaves the far edge of its rear face. The slanted line joins the points at which the light of the rear face leaves; from there it goes straight down the drawing to the camera. (b) The photograph: the rear face $0.8L_0$ wide beside the near face $0.6L_0$ wide. (c) A cube at rest, turned by $\alpha = 53.1^\circ$, shows the same two widths.
 :::
 
 ::: example ex:tdl-terrell (A cube at $0.6c$)

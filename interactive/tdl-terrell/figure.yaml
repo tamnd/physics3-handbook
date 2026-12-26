@@ -1,5 +1,5 @@
-# R1, chapter 3, fig:tdl-terrell. A cube of side L0 passes a camera far below it, as figs/R1/r1-03-terrell.py and
-# eq:tdl-terrell-widths. Its near face looks L0/gamma wide and its rear face beta L0 wide, the faces of a cube at rest
+# R1, chapter 3, fig:tdl-terrell. A cube of side L0 passes a camera far to one side of its path, at the same height,
+# as figs/R1/r1-03-terrell.py and eq:tdl-terrell-widths. The camera looks across the motion. Its near face looks L0/gamma wide and its rear face beta L0 wide, the faces of a cube at rest
 # turned by asin(beta) (eq:tdl-terrell). The reader sets beta. The start value 0.8 is the still picture: 0.6 L0,
 # 0.8 L0 and 53.1 degrees.
 inputs:
@@ -21,7 +21,7 @@ readout:
   - key: near
     label:
       en: "Width of the near face, in units of <var>L</var><sub>0</sub>"
-      vi: "Bề rộng mặt trước, theo đơn vị <var>L</var><sub>0</sub>"
+      vi: "Bề rộng mặt gần, theo đơn vị <var>L</var><sub>0</sub>"
     unit: ""
     digits: 3
   - key: rear
@@ -39,7 +39,7 @@ readout:
 say:
   turned:
     en: "The near face looks {near} L0 wide and the rear face {rear} L0 wide. The photograph shows a cube at rest turned by {alpha}°."
-    vi: "Mặt trước trông rộng {near} L0, còn mặt sau rộng {rear} L0. Bức ảnh cho thấy một khối đứng yên bị xoay đi {alpha}°."
+    vi: "Mặt gần trông rộng {near} L0, còn mặt sau rộng {rear} L0. Bức ảnh cho thấy một khối đứng yên bị xoay đi {alpha}°."
 checks:
   # fig:tdl-terrell: beta = 0.8, gamma = 5/3, the faces 0.6 L0 and 0.8 L0, alpha = asin(0.8) = 53.13 deg
   - in: {}

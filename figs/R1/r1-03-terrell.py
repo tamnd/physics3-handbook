@@ -1,10 +1,11 @@
 """R1, Chapter 3, fig:tdl-terrell and ex:tdl-terrell. A cube of side L0 moves to the right at 0.8c past a camera far
-below it, so gamma = 5/3 (_r1_03). The light that reaches the camera together leaves the near face at one time and
+to one side of its path, at the same height, so gamma = 5/3 (_r1_03). The camera looks across the motion. The light that reaches the camera together leaves the near face at one time and
 the rear face earlier, the farther the earlier.
 
-(a) From above: the cube, contracted to L0/gamma = 0.6 L0, when the light leaves its near face; dashed, the cube
-L0/c earlier, when the light leaves the far edge of its rear face. The light from the rear face leaves along the
-diagonal line and comes down beside the near face, over the width beta L0 = 0.8 L0.
+(a) From above, with the camera far away beyond the bottom of the drawing: the cube, contracted to L0/gamma = 0.6 L0, when the light leaves its near face; dashed, the cube
+L0/c earlier, when the light leaves the far edge of its rear face. The slanted line joins the points at which the
+light of the rear face leaves; from there it goes straight down the drawing to the camera, beside the near face,
+over the width beta L0 = 0.8 L0.
 (b) The photograph: the rear face 0.8 L0 wide beside the near face 0.6 L0 wide.
 (c) A cube at rest turned by asin(0.8) = 53.1 deg shows the same two widths, L0 sin(alpha) and L0 cos(alpha).
 All three panels use one scale and one window.
@@ -27,13 +28,14 @@ assert abs(W1 - 0.6 * L) < 1e-12 and abs(WR - 0.8 * L) < 1e-12
 assert abs(L * math.cos(A) - W1) < 1e-12 and abs(L * math.sin(A) - WR) < 1e-12
 
 ALT = ("Three panels on one scale. In the first, seen from above, a cube moves to the right at 0.8 c past a camera "
-       "far below. It is drawn contracted, 0.6 L0 wide and L0 deep, at the moment the light leaves its near face. A "
-       "dashed copy, 0.8 L0 further left, shows it L0 over c earlier, when the light leaves the far edge of its rear "
-       "face. A slanted line joins the two: the light from the rear face leaves along it and comes straight down. "
-       "Below, the near face spans 0.6 L0, and the rear face 0.8 L0 beside it. The second panel is the photograph: "
-       "a rectangle 0.8 L0 wide for the rear face beside one 0.6 L0 wide for the near face. The third shows a cube at "
-       "rest turned by an angle alpha of 53 degrees. Seen from below, its two faces span L0 sine alpha and L0 cosine "
-       "alpha, the same widths.")
+       "far away beyond the bottom of the drawing. It is drawn contracted, 0.6 L0 wide and L0 deep, at the moment "
+       "the light leaves its near face. A dashed copy, 0.8 L0 further left, shows it L0 over c earlier, when the "
+       "light leaves the far edge of its rear face. A slanted line joins the points at which the light of the rear "
+       "face leaves; from there the light goes straight down the drawing to the camera. Below, the near face spans "
+       "0.6 L0, and the rear face 0.8 L0 beside it. The second panel is the photograph: a rectangle 0.8 L0 wide for "
+       "the rear face beside one 0.6 L0 wide for the near face. The third shows a cube at rest turned by an angle "
+       "alpha of 53 degrees. Seen from the camera, its two faces span L0 sine alpha and L0 cosine alpha, the same "
+       "widths.")
 
 
 def soft():

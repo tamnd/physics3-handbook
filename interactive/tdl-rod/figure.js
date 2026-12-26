@@ -15,7 +15,7 @@ phbFigure("tdl-rod", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
+  function sub(s) { return '<tspan class="sub" dx="1.5" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function rect(c, x, y, w, h) {
     return '<rect class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" width="' + f(w) + '" height="' + f(h) + '"/>';
   }
@@ -48,7 +48,7 @@ phbFigure("tdl-rod", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", n = t.num, out = [];
       var l0 = it("L") + sub("0"), unit = " " + l0 + "/" + it("c"), l1 = L * m.len;
-      var rows = vi ? ["đầu", "cuối"] : ["start", "end"];
+      var rows = vi ? ["lúc đầu", "lúc cuối"] : ["start", "end"];
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       // (a) the frame of the platform
       out.push(tx("lab", W / 2, 14, vi ? "hệ quy chiếu của sân ga" : "frame of the platform"));

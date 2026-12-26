@@ -1,7 +1,8 @@
-/* R1, chapter 3, fig:tdl-terrell. A cube of side L0 passes a camera far below it at beta c, as
-   figs/R1/r1-03-terrell.py and eq:tdl-terrell-widths. (a) From above: the cube, contracted to L0/gamma, when the
+/* R1, chapter 3, fig:tdl-terrell. A cube of side L0 passes at beta c a camera far to one side of its path, at the same height, as
+   figs/R1/r1-03-terrell.py and eq:tdl-terrell-widths. (a) From above, with the camera far away beyond the bottom of the drawing: the cube, contracted to L0/gamma, when the
    light leaves its near face, and dashed the cube L0/c earlier, when the light leaves the far edge of its rear face.
-   The light from the rear face leaves along the slanted line and comes straight down. (b) The photograph: the rear
+   The slanted line joins the points at which the light of the rear face leaves; from there it goes straight down
+   the drawing to the camera. (b) The photograph: the rear
    face beta L0 wide beside the near face L0/gamma wide, the faces of a cube at rest turned by asin(beta). The scale
    is 110 px for L0 in both panels. The reader sets beta; the start value 0.8 is the still picture. */
 phbFigure("tdl-terrell", (function () {
@@ -15,9 +16,9 @@ phbFigure("tdl-terrell", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
-  function box(c, x0, y0, x1, y1) {
-    return '<polygon class="' + c + '" points="' + f(x0) + "," + f(y0) + " " + f(x1) + "," + f(y0) + " " + f(x1) +
+  function sub(s) { return '<tspan class="sub" dx="1.5" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
+  function box(c, x0, y0, x1, y1, extra) {
+    return '<polygon class="' + c + '"' + (extra || "") + ' points="' + f(x0) + "," + f(y0) + " " + f(x1) + "," + f(y0) + " " + f(x1) +
       "," + f(y1) + " " + f(x0) + "," + f(y1) + '"/>';
   }
   // an arrow from (x1, y1) to (x2, y2) with a head of 7 px, in the class c
@@ -60,9 +61,9 @@ phbFigure("tdl-terrell", (function () {
       out.push(dim(XA, XA + wn, YD, n(m.near, 2) + l0));
       // (b) the photograph
       out.push(tx("lab", XB, 18, vi ? "bức ảnh" : "the photograph"));
-      if (wr > 1) { out.push(box("fill-a", XB - wr, GY - L, XB, GY)); }
+      if (wr > 1) { out.push(box("fill-a", XB - wr, GY - L, XB, GY, ' fill-opacity="0.3" style="stroke:var(--ink, #1a1a1a);stroke-width:1"')); }
       out.push(box("soft", XB, GY - L, XB + wn, GY));
-      out.push(tx("lab", XB + wn / 2, GY - L - 8, vi ? "mặt trước" : "near"));
+      out.push(tx("lab", XB + wn / 2, GY - L - 8, vi ? "mặt gần" : "near"));
       if (wr > 20) { out.push(tx("lab", XB - wr / 2, GY + 16, vi ? "mặt sau" : "rear")); }
       out.push(tx("lab", XB, H - 12, (vi ? "như khối đứng yên xoay " : "like a cube at rest turned by ") +
         n(m.alpha, 1) + "°"));
