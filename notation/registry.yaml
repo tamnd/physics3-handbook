@@ -668,6 +668,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the tick of a moving light clock, by the clocks of the platform'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the temperature'
@@ -2109,6 +2112,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # R1 Special Relativity
+      - scope: R1
+        meaning: 'the Lorentz factor 1/\sqrt{1 - v^2/c^2}'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the gyromagnetic ratio'
@@ -3471,6 +3477,9 @@ symbols:
     meaning: the period of a pendulum at small amplitude
     volume: M2
     local:
+      # R1 Special Relativity, chapter 2
+      - scope: R1/02-the-two-postulates
+        meaning: 'the tick of a light clock in its own frame'
       # A1 chapter 5, index and sections 05 and 07 (part C)
       - scope: A1/05-spectra
         meaning: the period of the light that a star sends out, in the frame of the star
