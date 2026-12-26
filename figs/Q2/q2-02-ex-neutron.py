@@ -14,7 +14,8 @@ ALT = ("The potential energy in units of a peV against the height from 0 to 40 m
 @figure("q2-02-ex-neutron", size=(WIDE, 2.3), alt=ALT)
 def ex_neutron(c):
     g = ph.Frame(c, (0, 40), (0, 4.2), box=(0, 0, 7.8, 3.6))
-    g.axes("y", "U", r"\text{\textmu m}", "peV", xticks=[0, 10, 20, 30, 40], yticks=[0, 1, 2, 3, 4], over=(0.2, 0.1))
+    g.axes(r"y\;(\mu\mathrm{m})", "U", "", "peV", xticks=[0, 10, 20, 30, 40], yticks=[0, 1, 2, 3, 4],
+           over=(0.2, 0.1))
     c.polygon([g(-1.6, 0), g(0, 0), g(0, 4.2), g(-1.6, 4.2)], fill="muted!50", color="ink", width=style.AXIS)
     g.curve(lambda y: 0.1025 * y, n=2, color="ink")
     c.label(g(30, 3.075), "mgy", pos="above left", gap=3)
