@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/01-circuits-as-models/solutions.md
-source_hash: "2d64ccbf"
+source_hash: "d8706370"
 translator: agent
 reviewed_by: ""
 ---
@@ -194,7 +194,7 @@ Theo @eq:ckt-meter-reading, hai số chỉ là $V_1 = V_\mathrm{Th}R_\mathrm{in}
 :::
 
 ::: solution exr:ckt-square-wave
-(a) Giá trị trung bình là $\qty{5.0}{V} \times 1/4 = \qty{1.25}{V}$. (b) Phần biến thiên là $\qty{3.75}{V}$ trong một phần tư thời gian và $-\qty{1.25}{V}$ trong phần còn lại. Trung bình bình phương của nó là $(3{,}75^2 \times 1 + 1{,}25^2 \times 3)/4 = \qty{4.69}{V^2}$, và giá trị hiệu dụng là $\qty{2.17}{V}$. (c) Trung bình bình phương của toàn bộ sóng là $5{,}0^2/4 = \qty{6.25}{V^2}$, nên giá trị hiệu dụng là $\qty{2.50}{V}$, và công suất trên $\qty{1.0}{kΩ}$ là $\qty{6.25}{V^2}/\qty{1.0}{kΩ} = \qty{6.25}{mW}$. Kiểm tra: $1{,}25^2 + 2{,}17^2 = 6{,}25$; bình phương của giá trị trung bình và bình phương của giá trị hiệu dụng phần biến thiên cộng lại với nhau. (d) Giá trị trung bình của độ lớn phần biến thiên là $(3{,}75 \times 1 + 1{,}25 \times 3)/4 = \qty{1.875}{V}$, và $1{,}11 \times \qty{1.875}{V} = \qty{2.08}{V}$, thấp hơn 4 % so với số chỉ của đồng hồ đo giá trị hiệu dụng thực. Tần số $\qty{100}{Hz}$ nằm trong khoảng $\qty{45}{Hz}$ đến $\qty{500}{Hz}$ của đồng hồ.
+(a) Giá trị trung bình là $\qty{5.0}{V} \times 1/4 = \qty{1.25}{V}$. (b) Phần biến thiên là $\qty{3.75}{V}$ trong một phần tư thời gian và $-\qty{1.25}{V}$ trong phần còn lại. Trung bình bình phương của nó là $(3{,}75^2 \times 1 + 1{,}25^2 \times 3)/4 = \qty{4.69}{V^2}$, và giá trị hiệu dụng là $\qty{2.17}{V}$. (c) Trung bình bình phương của toàn bộ sóng là $5{,}0^2/4 = \qty{6.25}{V^2}$, nên giá trị hiệu dụng là $\qty{2.50}{V}$, và công suất trên $\qty{1.0}{kΩ}$ là $\qty{6.25}{V^2}/\qty{1.0}{kΩ} = \qty{6.25}{mW}$. Kiểm tra: $1{,}25^2 + 4{,}69 = 6{,}25$; bình phương của giá trị trung bình và trung bình bình phương của phần biến thiên cộng lại với nhau. (d) Giá trị trung bình của độ lớn phần biến thiên là $(3{,}75 \times 1 + 1{,}25 \times 3)/4 = \qty{1.875}{V}$, và $1{,}11 \times \qty{1.875}{V} = \qty{2.08}{V}$, thấp hơn 4 % so với số chỉ của đồng hồ đo giá trị hiệu dụng thực. Tần số $\qty{100}{Hz}$ nằm trong khoảng $\qty{45}{Hz}$ đến $\qty{500}{Hz}$ của đồng hồ.
 :::
 
 ::: answer exr:ckt-lab-two-points
@@ -218,5 +218,5 @@ Theo @eq:ckt-meter-reading, hai số chỉ là $V_1 = V_\mathrm{Th}R_\mathrm{in}
 :::
 
 ::: solution exr:ckt-efficiency
-(a) Dòng điện là $\qty{9.40}{V}/\qty{8.0}{Ω} = \qty{1.18}{A}$, và tải nhận $(\qty{1.18}{A})^2 \times \qty{4.0}{Ω} = \qty{5.5}{W}$. Cũng công suất ấy làm nóng $r$, nên một nửa công suất đến được tải. (b) Dòng điện là $\qty{9.40}{V}/\qty{104}{Ω} = \qty{90.4}{mA}$, và tải nhận $\qty{0.82}{W}$. Phần đến được tải là $R/(R + r) = 100/104 = 96\,\%$. (c) Với mỗi jun trên tải, cục pin phải cho $1/0{,}50 = \qty{2.0}{J}$ khi tải là $\qty{4.0}{Ω}$, và $1/0{,}96 = \qty{1.04}{J}$ khi tải là $\qty{100}{Ω}$: gấp 1,9 lần. Trên thực tế hệ số này còn lớn hơn, vì cục pin giữ được ít điện tích hơn khi cho dòng lớn (@fig:ckt-capacity), và $\qty{1.2}{A}$ nằm xa ngoài phạm vi của mô hình.
+(a) Dòng điện là $\qty{9.40}{V}/\qty{8.0}{Ω} = \qty{1.175}{A}$, và tải nhận $(\qty{1.175}{A})^2 \times \qty{4.0}{Ω} = \qty{5.5}{W}$. Cũng công suất ấy làm nóng $r$, nên một nửa công suất đến được tải. (b) Dòng điện là $\qty{9.40}{V}/\qty{104}{Ω} = \qty{90.4}{mA}$, và tải nhận $\qty{0.82}{W}$. Phần đến được tải là $R/(R + r) = 100/104 = 96\,\%$. (c) Với mỗi jun trên tải, cục pin phải cho $1/0{,}50 = \qty{2.0}{J}$ khi tải là $\qty{4.0}{Ω}$, và $1/0{,}96 = \qty{1.04}{J}$ khi tải là $\qty{100}{Ω}$: gấp 1,9 lần. Trên thực tế hệ số này còn lớn hơn, vì cục pin giữ được ít điện tích hơn khi cho dòng lớn (@fig:ckt-capacity), và $\qty{1.2}{A}$ nằm xa ngoài phạm vi của mô hình.
 :::

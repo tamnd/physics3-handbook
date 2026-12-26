@@ -61,7 +61,7 @@ Một nguồn có mạch tương đương Norton $I_\mathrm{N} = \qty{5.0}{mA}$ 
 :::
 
 ::: figure fig:ckt-exr-transform {fig=e2-01-exr-transform width=0.9}
-Mạch hình thang của @exr:ckt-transform-ladder: một nguồn $\qty{10}{V}$ sau $\qty{2.0}{kΩ}$, và hai nút $a$ và $b$ nối với nhau qua $\qty{1.0}{kΩ}$. Mỗi nút có một điện trở $\qty{2.0}{kΩ}$ nối xuống nút gốc. Một nguồn dòng $\qty{1.0}{mA}$ đổ vào nút $b$.
+Mạch bậc thang của @exr:ckt-transform-ladder: một nguồn $\qty{10}{V}$ sau $\qty{2.0}{kΩ}$, và hai nút $a$ và $b$ nối với nhau qua $\qty{1.0}{kΩ}$. Mỗi nút có một điện trở $\qty{2.0}{kΩ}$ nối xuống nút gốc. Một nguồn dòng $\qty{1.0}{mA}$ đổ vào nút $b$.
 :::
 
 ::: exercise exr:ckt-photodiode {level=2 kind=context}

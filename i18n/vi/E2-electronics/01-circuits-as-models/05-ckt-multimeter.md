@@ -34,7 +34,7 @@ Số chỉ của một đồng hồ có $R_\mathrm{in} = \qty{10}{MΩ}$ trên m�
 
 *Lời giải.* Nhìn từ đồng hồ, mạch chia điện áp có $R_\mathrm{Th} = \qty{0.50}{MΩ}$ (@ex:ckt-meter-divider). Theo @eq:ckt-meter-correction, $V_\mathrm{Th} = \qty{4.76}{V} \times (1 + 0{,}50/10) = \qty{4.76}{V} \times 1{,}05 = \qty{5.00}{V}$.
 
-*Kiểm tra.* Mạch chia điện áp gồm hai điện trở bằng nhau cho một nửa của $\qty{10.0}{V}$ khi không có tải, tức $\qty{5.00}{V}$. Phép hiệu chỉnh chỉ tốt bằng hai điện trở có trong nó, và dòng "lớn hơn $\qty{10}{MΩ}$" trên bảng thông số vẫn để ngỏ một sai số. Nếu điện trở vào thực ra là $\qty{11}{MΩ}$ thì phép hiệu chỉnh đúng cho số chỉ $\qty{4.76}{V}$ là $\qty{4.76}{V} \times (1 + 0.50/11) = \qty{4.98}{V}$, chứ không phải $\qty{5.00}{V}$. Khi sai số do tải lớn, hãy đo $R_\mathrm{in}$ của chính đồng hồ mình, hoặc dùng một đồng hồ có điện trở vào lớn hơn.
+*Kiểm tra.* Mạch chia điện áp gồm hai điện trở bằng nhau cho một nửa của $\qty{10.0}{V}$ khi không có tải, tức $\qty{5.00}{V}$. Phép hiệu chỉnh chỉ tốt bằng hai điện trở có trong nó, và dòng "lớn hơn $\qty{10}{MΩ}$" trên bảng thông số vẫn để ngỏ một sai số. Nếu điện trở vào thực ra là $\qty{11}{MΩ}$ thì phép hiệu chỉnh đúng cho số chỉ $\qty{4.76}{V}$ là $\qty{4.76}{V} \times (1 + 0{,}50/11) = \qty{4.98}{V}$, chứ không phải $\qty{5.00}{V}$. Khi sai số do tải lớn, hãy đo $R_\mathrm{in}$ của chính đồng hồ mình, hoặc dùng một đồng hồ có điện trở vào lớn hơn.
 :::
 
 Khi chưa biết $R_\mathrm{Th}$, một số chỉ thứ hai sẽ tìm ra nó. Mắc một điện trở đã biết nối tiếp với đồng hồ rồi đọc lại. Hai số chỉ là hai điểm cùng loại với hai tải ở @ex:ckt-two-readings, và chúng xác định cả $V_\mathrm{Th}$ lẫn $R_\mathrm{Th}$; @exr:ckt-meter-series làm trọn một ví dụ như thế.

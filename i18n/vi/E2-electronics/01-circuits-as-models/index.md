@@ -29,7 +29,7 @@ Sau chương này, bạn có thể:
 - cân bằng một cầu Wheatstone, và nói vì sao nó đo một thay đổi nhỏ tốt hơn một vôn kế đứng riêng;
 - thay một mạng tuyến tính nhìn từ hai cực bằng mạch tương đương Thévenin của nó, và tìm hai con số của mạch đó từ hai phép đo;
 - tìm công suất mà một mạng cho một tải bất kì, và tải nhận công suất lớn nhất;
-- thay một mạng bằng mạch tương đương Norton của nó, và rút gọn một mạch hình thang gồm các nguồn và điện trở bằng phép biến đổi nguồn;
+- thay một mạng bằng mạch tương đương Norton của nó, và rút gọn một mạch bậc thang gồm các nguồn và điện trở bằng phép biến đổi nguồn;
 - mô hình hoá một đồng hồ vạn năng bằng điện trở vào của nó, tìm sai số do tải và sụt áp trên đồng hồ của một số chỉ rồi hiệu chỉnh chúng, và cho độ bất định của một số chỉ từ bảng thông số;
 - đo mạch tương đương Thévenin của một cục pin và của một chiếc hộp kín, rồi kiểm tra mô hình bằng một tải nữa.
 

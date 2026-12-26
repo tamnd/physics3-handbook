@@ -43,6 +43,6 @@ def transform_chain(b, c):
     ph.resistor(c, (1.2, 2.0), (1.2, 0.0), r"1.0\ \Omega", size=0.6, side=1)
     ph.wire(c, [(0.0, 2.0), (1.2, 2.0)])
     ph.wire(c, [(0.0, 0.0), (1.2, 0.0)])
-    c.label((0.6, 2.0), r"V_\mathrm{a} = 8.0\ \mathrm{V}", pos="above", color="accent")
+    c.label((0.6, 2.0), r"V_a = 8.0\ \mathrm{V}", pos="above", color="accent")
     ground(c, (0.6, 0.0))
     c.caption = "one source"

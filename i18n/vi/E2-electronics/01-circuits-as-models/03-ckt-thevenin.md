@@ -1,7 +1,7 @@
 ---
 title: Mạch tương đương Thévenin
 source: content/E2-electronics/01-circuits-as-models/03-ckt-thevenin.md
-source_hash: "bf3efb3a"
+source_hash: "6088fa4d"
 translator: agent
 reviewed_by: ""
 ---

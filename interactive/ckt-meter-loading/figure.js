@@ -120,7 +120,7 @@ phbFigure("ckt-meter-loading", (function () {
       q = P.find(lab, c) || c[0];
       out.push(tx("lab a", q[0], q[1], lab, q[2]));
       // the name of the line of R = R_in, to its left where there is room, else left out
-      var nm = it("R") + " = " + it("R") + '<tspan class="sub" dy="3">in</tspan>';
+      var nm = it("R") + " = " + it("R") + '<tspan class="sub" dx="1.5" dy="3">in</tspan>';
       q = lgin <= 8 ? P.find(nm, [[X(lgin) - 4, Y(VMAX) + 4, "end"], [X(lgin) - 4, Y(VMAX) + 18, "end"]]) : null;
       if (q) { out.push(tx("lab", q[0], q[1], nm, q[2])); }
       return out.join("");

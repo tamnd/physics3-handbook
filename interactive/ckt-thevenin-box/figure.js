@@ -104,7 +104,7 @@ phbFigure("ckt-thevenin-box", (function () {
       var c = around(X(4), Y(4)), up = c.filter(function (d) { return d[2] === "start" && d[1] < Y(4); });
       q = P.find(rd, up.concat(c)) || up[0];
       out.push(tx("num", q[0], q[1], rd, q[2]));
-      var name = it("R") + '<tspan class="sub" dy="3">L</tspan><tspan dy="-3"> = ' + t.num(v.rl, 1) + " kΩ</tspan>";
+      var name = it("R") + '<tspan class="sub" dx="1.5" dy="3">L</tspan><tspan dy="-3">\u00a0= ' + t.num(v.rl, 1) + " kΩ</tspan>";
       var ends = iEnd < IMAX ? [[X(iEnd) + 6, Y(v.rl * iEnd) + 8, "start"], [X(iEnd) - 6, Y(v.rl * iEnd) + 8, "end"]]
                              : [[X(iEnd), Y(v.rl * iEnd) - 8, "end"], [X(iEnd), Y(v.rl * iEnd) + 16, "end"]];
       q = P.find(name, ends) || ends[0];

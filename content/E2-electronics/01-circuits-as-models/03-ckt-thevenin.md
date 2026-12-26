@@ -6,7 +6,7 @@ The battery of the opening has two numbers, $\mathcal{E}$ and $r$, and two readi
 
 ## One source and one resistor
 
-**Thévenin's theorem** says: a linear network of resistors and ideal sources, seen from two of its terminals, acts on whatever is joined to those terminals as an ideal voltage source $V_\mathrm{Th}$ in series with a resistor $R_\mathrm{Th}$ (@fig:ckt-thevenin-idea). The pair is the *Thévenin equivalent* of the network. "Acts on" is the key: for every load, the current and the voltage at the terminals are the same for the network and for its equivalent. What happens inside the box is another matter.
+**Thévenin's theorem** says: a linear network of resistors and ideal sources, seen from two of its terminals, acts on whatever is joined to those terminals as an ideal voltage source $V_\mathrm{Th}$ in series with a resistor $R_\mathrm{Th}$ (@fig:ckt-thevenin-idea). The pair is the *Thévenin equivalent* of the network. "Acts on" means this: for every load, the current and the voltage at the terminals are the same for the network and for its equivalent. What happens inside the box is another matter.
 
 ::: figure fig:ckt-thevenin-idea {fig=e2-01-thevenin-idea width=1}
 (a) A linear network of sources and resistors inside a box, seen from its two terminals $a$ and $b$. (b) Its Thévenin equivalent, an ideal voltage source $V_\mathrm{Th}$ in series with $R_\mathrm{Th}$. (c) Both give the same line of terminal voltage against current, $V = V_\mathrm{Th} - R_\mathrm{Th}I$, so no load can tell them apart.

@@ -54,7 +54,7 @@ trong đó $\mathbf{V}$ là danh sách các điện thế nút chưa biết, $\m
 - phần tử $G_{jk}$ ngoài đường chéo là điện dẫn của điện trở nằm giữa hai nút $j$ và $k$, lấy dấu âm, hoặc bằng không nếu không có điện trở nào;
 - phần tử $I_j$ là dòng điện mà các nguồn đẩy vào nút $j$: $I_\mathrm{s}$ với một nguồn dòng, và $V_\mathrm{s}/R$ với một nguồn áp $V_\mathrm{s}$ nối với nút qua một điện trở $R$.
 
-Vậy $\mathsf{G}$ đối xứng, vì điện trở giữa $j$ và $k$ cũng là điện trở giữa $k$ và $j$. Nếu mỗi nút được nối với nút gốc qua một đường nào đó gồm các điện trở, hệ có đúng một nghiệm: đó là kết quả của Kirchhoff mà E1 đã nêu ở @rem:cur-unique. Một chương trình mô phỏng như SPICE viết ma trận này cho một mạng hàng nghìn nút và giải nó trong chốc lát. Bằng tay, hai hay ba nút là giới hạn, như ba nút của mạch hình thang ở @fig:ckt-ladder.
+Vậy $\mathsf{G}$ đối xứng, vì điện trở giữa $j$ và $k$ cũng là điện trở giữa $k$ và $j$. Nếu mỗi nút được nối với nút gốc qua một đường nào đó gồm các điện trở, hệ có đúng một nghiệm: đó là kết quả của Kirchhoff mà E1 đã nêu ở @rem:cur-unique. Một chương trình mô phỏng như SPICE viết ma trận này cho một mạng hàng nghìn nút và giải nó trong chốc lát. Bằng tay, hai hay ba nút là giới hạn, như ba nút của mạch bậc thang ở @fig:ckt-ladder.
 
 ::: figure fig:ckt-ladder {fig=e2-01-ladder width=1}
 Một thang điện trở gồm các điện trở $\qty{1}{kΩ}$ và $\qty{2}{kΩ}$ được cấp bởi $\qty{8.0}{V}$, với ba nút chưa biết, và ma trận điện dẫn của nó tính bằng milisimen. Mỗi điện thế nút bằng một nửa điện thế nút trước nó: $\qty{4.0}{V}$, $\qty{2.0}{V}$ và $\qty{1.0}{V}$.

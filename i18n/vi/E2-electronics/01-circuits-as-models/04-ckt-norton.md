@@ -44,7 +44,7 @@ Hai mạch tương đương dùng được cho một nguồn và một điện t
 Mạng ở @fig:ckt-nodes, gồm hai nguồn, mỗi nguồn sau một điện trở, và $\qty{6.0}{Ω}$ giữa nút $a$ và nút gốc, được rút gọn bằng phép biến đổi nguồn. (a) Mỗi nguồn cùng điện trở của nó ở dạng Norton: $\qty{6.0}{A}$ song song với $\qty{2.0}{Ω}$ và $\qty{2.0}{A}$ song song với $\qty{3.0}{Ω}$. (b) Các nguồn song song cộng lại thành $\qty{8.0}{A}$, ba điện trở song song bằng $\qty{1.0}{Ω}$, nên nút $a$ ở điện thế $\qty{8.0}{V}$.
 :::
 
-Phép biến đổi nguồn là cách nhanh cho một mạch hình thang gồm các nguồn và điện trở. Một mạng có cầu nối và các nhánh bắt chéo có thể không có hai phần nào nối tiếp hay song song. Với mạng như thế, phương pháp điện thế nút ở @sec:ckt-node-voltages là cách chắc chắn, và máy tính cũng làm đúng như thế cho một mạng trăm nút.
+Phép biến đổi nguồn là cách nhanh cho một mạch bậc thang gồm các nguồn và điện trở. Một mạng có cầu nối và các nhánh bắt chéo có thể không có hai phần nào nối tiếp hay song song. Với mạng như thế, phương pháp điện thế nút ở @sec:ckt-node-voltages là cách chắc chắn, và máy tính cũng làm đúng như thế cho một mạng trăm nút.
 
 ## Giống nhau bên ngoài, khác nhau bên trong
 
