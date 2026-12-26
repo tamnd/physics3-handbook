@@ -10,7 +10,7 @@ The equivalent source is older than its name. In 1853 Hermann von Helmholtz stud
 
 ## Where it goes
 
-The rest of this chapter turns the Thévenin equivalent into its twin with a current source, Norton's, and cuts networks down by moving between the two. It then looks inside the multimeter, whose input resistance and burden voltage set how far you can trust a reading, and measures the equivalent of a 9 V battery and of a closed box in a home lab. Chapter 2 keeps the node method and the equivalents, but with capacitors and inductors and signals that change in time: the conductance becomes a complex number and the matrix depends on the frequency. Chapter 3 draws load lines for diodes, and Chapter 4 for transistors, where the operating point is the first thing a designer chooses. From Chapter 5 on, every amplifier has an input resistance and an output resistance, and the output of each stage is a Thévenin source that drives the next stage as its load.
+Chapter 2 keeps the node method and the equivalents, but with capacitors and inductors and signals that change in time: the conductance becomes a complex number and the matrix depends on the frequency. Chapter 3 draws load lines for diodes, and Chapter 4 for transistors, where the operating point is the first thing a designer chooses. From Chapter 5 on, every amplifier has an input resistance and an output resistance, and the output of each stage is a Thévenin source that drives the next stage as its load. The multimeter of @sec:ckt-multimeter comes back in every lab of the volume, and an oscilloscope needs the same care: its usual input of $\qty{1}{MΩ}$ loads a circuit ten times more than the meter.
 
 ## Other books
 

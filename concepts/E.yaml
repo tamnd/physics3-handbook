@@ -1096,6 +1096,38 @@
     vi: dòng đoản mạch
   home: E2/01-circuits-as-models/03-ckt-thevenin
   prerequisites: [electric-current, internal-resistance]
+- id: nortons-theorem
+  term:
+    en: "Norton's theorem"
+    vi: định lí Norton
+  home: E2/01-circuits-as-models/04-ckt-norton
+  prerequisites: [thevenins-theorem, ideal-current-source, short-circuit-current]
+- id: source-transformation
+  term:
+    en: source transformation
+    vi: phép biến đổi nguồn
+  forms:
+    en: [source transformations]
+  home: E2/01-circuits-as-models/04-ckt-norton
+  prerequisites: [nortons-theorem]
+- id: input-resistance
+  term:
+    en: input resistance
+    vi: điện trở vào
+  home: E2/01-circuits-as-models/05-ckt-multimeter
+  prerequisites: [voltmeter, thevenins-theorem]
+- id: loading-error
+  term:
+    en: loading error
+    vi: sai số do tải
+  home: E2/01-circuits-as-models/05-ckt-multimeter
+  prerequisites: [input-resistance, voltage-divider]
+- id: burden-voltage
+  term:
+    en: burden voltage
+    vi: sụt áp trên đồng hồ
+  home: E2/01-circuits-as-models/05-ckt-multimeter
+  prerequisites: [ammeter, input-resistance]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).

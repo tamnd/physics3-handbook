@@ -93,12 +93,12 @@ When $R_1/R_2 = R_3/R_4$ the two outputs are equal, and the meter reads zero. Th
 :::
 
 ::: example ex:ckt-bridge (A bridge and a meter that takes a current)
-*Problem.* A bridge has $V_\mathrm{s} = \qty{9.0}{V}$, $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, and a sensor $R_4 = \qty{1.010}{kΩ}$. (a) Find the output read by a meter that takes no current. (b) An analog meter on its lowest range has $R_\mathrm{m} = \qty{10}{kΩ}$. Find what it reads.
+*Problem.* A bridge has $V_\mathrm{s} = \qty{9.0}{V}$, $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, and a sensor $R_4 = \qty{1.010}{kΩ}$. (a) Find the output read by a meter that takes no current. (b) An analog meter on its lowest range has $R_\mathrm{in} = \qty{10}{kΩ}$. Find what it reads.
 
 *Solution.* (a) With no current in the meter, each side is a divider: $V_\mathrm{a} = V_\mathrm{s}R_2/(R_1 + R_2) = \qty{4.500}{V}$ and $V_\mathrm{b} = V_\mathrm{s}R_4/(R_3 + R_4) = \qty{4.522}{V}$. The output is $V_\mathrm{b} - V_\mathrm{a} = \qty{22.4}{mV}$.
 
 (b) The meter joins $a$ and $b$ through $\qty{10}{kΩ}$, so the two dividers are no longer separate. Call the node voltages now $V_\mathrm{a}'$ and $V_\mathrm{b}'$. The junction rule at each node gives
-$$ \frac{V_\mathrm{a}' - V_\mathrm{s}}{R_1} + \frac{V_\mathrm{a}'}{R_2} + \frac{V_\mathrm{a}' - V_\mathrm{b}'}{R_\mathrm{m}} = 0 , \qquad \frac{V_\mathrm{b}' - V_\mathrm{s}}{R_3} + \frac{V_\mathrm{b}'}{R_4} + \frac{V_\mathrm{b}' - V_\mathrm{a}'}{R_\mathrm{m}} = 0 . $$
+$$ \frac{V_\mathrm{a}' - V_\mathrm{s}}{R_1} + \frac{V_\mathrm{a}'}{R_2} + \frac{V_\mathrm{a}' - V_\mathrm{b}'}{R_\mathrm{in}} = 0 , \qquad \frac{V_\mathrm{b}' - V_\mathrm{s}}{R_3} + \frac{V_\mathrm{b}'}{R_4} + \frac{V_\mathrm{b}' - V_\mathrm{a}'}{R_\mathrm{in}} = 0 . $$
 Multiply each by $\qty{1}{kΩ}$: $2.1\,V_\mathrm{a}' - 0.1\,V_\mathrm{b}' - \qty{9}{V} = 0$ and $-0.1\,V_\mathrm{a}' + 2.0901\,V_\mathrm{b}' - \qty{9}{V} = 0$, the rows of the conductance matrix in millisiemens. They give $V_\mathrm{a}' = \qty{4.50102}{V}$ and $V_\mathrm{b}' = \qty{4.52137}{V}$, and the meter reads $V_\mathrm{b}' - V_\mathrm{a}' = \qty{20.35}{mV}$.
 
 *Check.* The meter reads about 9 % low, because it takes a current from the bridge. @sec:ckt-thevenin finds the same number with less work.

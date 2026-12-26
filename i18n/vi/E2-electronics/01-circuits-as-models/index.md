@@ -1,7 +1,7 @@
 ---
 title: Mạch điện là những mô hình
 source: content/E2-electronics/01-circuits-as-models/index.md
-source_hash: "7a42c52f"
+source_hash: "d0d888f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy lấy một cục pin 9 V mới và một đồng hồ vạn năng. Đặt 
 
 E1 đã gặp điều này ở @sec:cur-emf, với một nguồn có suất điện động $\mathcal{E}$ và điện trở trong $r$. Chương này biến ý tưởng đó thành công cụ đầu tiên của điện tử học. Một cục pin, một điện trở, một sợi dây, một đồng hồ đo: không cái nào là vật đơn giản như sơ đồ mạch vẽ. Mỗi sơ đồ là một mô hình, một tập các quy tắc giữa dòng điện và hiệu điện thế, đúng trong một phạm vi nào đó. Một mô hình tốt đủ đơn giản để giải, và đủ gần với linh kiện thật cho câu hỏi mà bạn đặt ra.
 
-Chương này dựng các mô hình mà phần còn lại của tập sách dùng đến. Nó bắt đầu với các linh kiện: dây dẫn, điện trở, các nguồn lí tưởng và cục pin, cùng một cách tìm dòng điện qua một tải không tuân theo định luật Ohm. Sau đó nó tìm mọi hiệu điện thế trong một mạng điện bằng một phương trình cho mỗi nút. Cuối cùng, nó chỉ ra rằng mọi mạng gồm các nguồn và điện trở, nhìn từ hai cực của nó, đều hoạt động như một nguồn với một điện trở, và hai phép đo là đủ để tìm cả hai. Điều đó trả lời câu hỏi ở đầu chương cho mọi mạch có hai cực, không chỉ cho cục pin.
+Chương này dựng các mô hình mà phần còn lại của tập sách dùng đến. Nó bắt đầu với các linh kiện: dây dẫn, điện trở, các nguồn lí tưởng và cục pin, cùng một cách tìm dòng điện qua một tải không tuân theo định luật Ohm. Sau đó nó tìm mọi hiệu điện thế trong một mạng điện bằng một phương trình cho mỗi nút. Tiếp theo, nó chỉ ra rằng mọi mạng gồm các nguồn và điện trở, nhìn từ hai cực của nó, đều hoạt động như một nguồn với một điện trở, và hai phép đo là đủ để tìm cả hai. Điều đó trả lời câu hỏi ở đầu chương cho mọi mạch có hai cực, không chỉ cho cục pin. Cũng mạng ấy có thể vẽ thành một nguồn dòng song song với một điện trở, và việc chuyển qua lại giữa hai dạng giúp rút gọn mạng rất nhanh. Cuối cùng, chương dùng chính các mô hình này cho đồng hồ vạn năng, để biết một số chỉ đáng tin đến đâu, và một bài thực hành ở nhà tìm mạch tương đương của một cục pin và của một chiếc hộp kín.
 
 Chương này dùng định luật Ohm, suất điện động và điện trở trong, các quy tắc Kirchhoff, mạch chia điện áp và các đồng hồ đo của E1, Chương 6, và sự chồng chất của các trường ở E1, Chương 1. Nó dùng một hệ hai hoặc ba phương trình tuyến tính, như trong M1.
 
@@ -28,7 +28,10 @@ Sau chương này, bạn có thể:
 - viết các phương trình nút của một mạng gồm điện trở và nguồn, với một nút gốc và các điện dẫn, rồi giải chúng bằng tay và dưới dạng ma trận;
 - cân bằng một cầu Wheatstone, và nói vì sao nó đo một thay đổi nhỏ tốt hơn một vôn kế đứng riêng;
 - thay một mạng tuyến tính nhìn từ hai cực bằng mạch tương đương Thévenin của nó, và tìm hai con số của mạch đó từ hai phép đo;
-- tìm công suất mà một mạng cho một tải bất kì, và tải nhận công suất lớn nhất.
+- tìm công suất mà một mạng cho một tải bất kì, và tải nhận công suất lớn nhất;
+- thay một mạng bằng mạch tương đương Norton của nó, và rút gọn một mạch hình thang gồm các nguồn và điện trở bằng phép biến đổi nguồn;
+- mô hình hoá một đồng hồ vạn năng bằng điện trở vào của nó, tìm sai số do tải và sụt áp trên đồng hồ của một số chỉ rồi hiệu chỉnh chúng, và cho độ bất định của một số chỉ từ bảng thông số;
+- đo mạch tương đương Thévenin của một cục pin và của một chiếc hộp kín, rồi kiểm tra mô hình bằng một tải nữa.
 
 ## Bạn đã sẵn sàng chưa?
 

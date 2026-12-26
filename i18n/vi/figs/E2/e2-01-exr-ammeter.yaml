@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-01-exr-ammeter.py in Vietnamese.
+'Two circuits. In the first, a battery of three cells, 4.5 volts with 0.60 ohms inside, drives a current round a loop through an ammeter with an input resistance of 1.0 ohm and a resistor of 22 ohms. In the second, the ammeter is taken out, and a voltmeter is joined across the 22 ohm resistor.': 'Hai mạch điện. Ở mạch thứ nhất, một bộ pin ba ngăn, 4,5 vôn với 0,60 ôm bên trong, đẩy dòng điện quanh một vòng qua một ampe kế có điện trở vào 1,0 ôm và một điện trở 22 ôm. Ở mạch thứ hai, ampe kế được bỏ ra, và một vôn kế được mắc giữa hai đầu điện trở 22 ôm.'
+'(a)~with an ammeter': '(a)~với một ampe kế'
+'(b)~with a voltmeter': '(b)~với một vôn kế'
+'$R_\mathrm{in} = 1.0\ \Omega$': '$R_\mathrm{in} = 1{,}0\ \Omega$'
