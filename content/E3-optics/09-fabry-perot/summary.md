@@ -41,10 +41,12 @@ title: Summary
 | $f$ | the focal length of the lens behind the etalon | @sec:fpi-etalon |
 | $r_p$ | the radius of the $p$-th bright ring | @sec:fpi-etalon |
 | $q$ | the excess of the order at the centre of the rings | @sec:fpi-etalon |
-| $n_\mathrm{H}$, $n_\mathrm{L}$ | the high and the low index of a stack | @sec:fpi-filters-mirrors |
+| $n_\mathrm{H}$ | the high index of a stack | @sec:fpi-filters-mirrors |
+| $n_\mathrm{L}$ | the low index of a stack | @sec:fpi-filters-mirrors |
 | $n_\mathrm{s}$ | the index of the glass under a stack | @sec:fpi-filters-mirrors |
 | $\lambda_0$ | the wavelength for which a stack is made | @sec:fpi-filters-mirrors |
-| $d_\mathrm{H}$, $d_\mathrm{L}$ | the thicknesses of the films of high and low index | @sec:fpi-filters-mirrors |
+| $d_\mathrm{H}$ | the thickness of a film of high index | @sec:fpi-filters-mirrors |
+| $d_\mathrm{L}$ | the thickness of a film of low index | @sec:fpi-filters-mirrors |
 | $y$ | the ratio $cB/E$ of the fields at a plane in a stack | @sec:fpi-filters-mirrors |
 | $Y_N$ | the value of $y$ at the front of $N$ pairs | @sec:fpi-filters-mirrors |
 | $N$ | the number of pairs of films | @sec:fpi-filters-mirrors |

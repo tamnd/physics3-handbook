@@ -58,7 +58,7 @@ $$ Y_{10} = 1.52 \times 13\,624 = 20\,708 , \qquad R = \left(\frac{20\,707}{20\,
 
 The films are a quarter wave thick only at $\lambda_0$. At other wavelengths the reflected beams drift out of step, and the stack reflects less. A longer calculation, with the method of @der:fpi-quarter for films of any thickness, gives the width of the band of high reflectance. In frequency, its full width is
 $$ \frac{\Delta\nu}{\nu_0} = \frac{4}{\pi}\arcsin\frac{n_\mathrm{H} - n_\mathrm{L}}{n_\mathrm{H} + n_\mathrm{L}} , $$ {#eq:fpi-stop-band}
-where $\nu_0 = c/\lambda_0$. This band is the stop band.
+where $\nu_0 = c/\lambda_0$. This band is the stop band (@fig:fpi-mirror).
 
 For titanium dioxide and silica, the fraction under the arcsine is $0.89/3.81 = 0.234$. The arcsine is 0.236, so $\Delta\nu/\nu_0 = 0.300$. The band reaches from $0.85\,\nu_0$ to $1.15\,\nu_0$, which is from about 478 to \qty{647}{nm} for $\lambda_0 = \qty{550}{nm}$. More pairs make the edges of the band steeper, but they do not make it wider. Only a larger contrast of index does that.
 

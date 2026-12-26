@@ -29,7 +29,7 @@ title: Solutions
 
 ::: answer chk:fpi-filters-mirrors
 1. $d = \qty{1064}{nm}/(4 \times 1.46) = \qty{182}{nm}$.
-2. $Y_3 = 1.52 \times 1.6096^6 = 26.4$, so $R = (25.4/27.4)^2 = 0.860$.
+2. $Y_3 = 1.52 \times 1.6096^6 = 26.4$, so $R = (25.4/27.4)^2 = 0.859$.
 3. At \qty{750}{nm} the films are no longer a quarter wave thick, so the reflected beams do not leave in step. This wavelength lies outside the stop band, from 478 to \qty{647}{nm}. The ten pairs reflect only about 31 percent there.
 4. To a shorter wavelength.
 5. Turn both while you look at them. The colour of the shell moves towards blue at a slant, while the paint keeps its colour at every angle.
@@ -138,15 +138,15 @@ $$ d = \frac{f^2\lambda}{\text{step}} = \frac{(\qty{0.150}{m})^2 \times \qty{632
 :::
 
 ::: answer exr:fpi-thermal
-(a) \qty{103}{GHz}. (b) $7.4 \times 10^{-6}$ per kelvin. (c) \qty{1.44}{GHz} per kelvin, to lower frequency. (d) About \qty{72}{K}.
+(a) \qty{103}{GHz}. (b) $7.45 \times 10^{-6}$ per kelvin. (c) \qty{1.44}{GHz} per kelvin, to lower frequency. (d) About \qty{72}{K}.
 :::
 
 ::: solution exr:fpi-thermal
 (a) @eq:fpi-fsr gives $\qty{2.998e8}{m/s}/(2 \times 1.45 \times \qty{1.00e-3}{m}) = \qty{103}{GHz}$.
 
-(b) The optical thickness is $nd$. Its fractional change is the sum of the fractional changes of $n$ and of $d$. For one kelvin this is $\qty{1.0e-5}{}/1.45 + 0.55 \times 10^{-6} = 7.4 \times 10^{-6}$.
+(b) The optical thickness is $nd$. Its fractional change is the sum of the fractional changes of $n$ and of $d$. For one kelvin this is $\qty{1.0e-5}{}/1.45 + 0.55 \times 10^{-6} = 7.45 \times 10^{-6}$.
 
-(c) A peak has $\nu_m = mc/(2nd)$. A fixed order with a larger $nd$ has a lower frequency, by the same fraction. The light has $\nu = \qty{2.998e8}{m/s}/\qty{1550e-9}{m} = \qty{193.4}{THz}$. So each kelvin moves a peak down by $7.4 \times 10^{-6} \times \qty{193.4}{THz} = \qty{1.44}{GHz}$.
+(c) A peak has $\nu_m = mc/(2nd)$. A fixed order with a larger $nd$ has a lower frequency, by the same fraction. The light has $\nu = \qty{2.998e8}{m/s}/\qty{1550e-9}{m} = \qty{193.4}{THz}$. So each kelvin moves a peak down by $7.45 \times 10^{-6} \times \qty{193.4}{THz} = \qty{1.44}{GHz}$.
 
 (d) One free spectral range needs $\qty{103}{GHz}/(\qty{1.44}{GHz/K}) = \qty{72}{K}$. A change of \qty{0.1}{K} still moves a peak by \qty{0.14}{GHz}, a large part of the width of a good peak. So an etalon used as a fixed filter sits in a small oven held steady. The same effect lets a heater tune it: warm it by a few kelvin and the peaks slide to a chosen line.
 :::
@@ -164,7 +164,7 @@ In (b), write $\Delta(nd)/(nd) = \Delta n/n + \Delta d/d$, from the rule for the
 ::: solution exr:fpi-pairs-needed
 (a) We need $4/Y_N \le 0.001$, so $Y_N \ge 4000$. With $Y_N = 1.52 \times 1.6096^{2N}$ this asks for $1.6096^{2N} \ge 2632$. Take the logarithm: $2N \ge \ln 2632/\ln 1.6096 = 7.875/0.476 = 16.5$. So $N = 9$ pairs.
 
-(b) For $N = 8$, $Y_8 = 1.52 \times 1.6096^{16} = 3085$ and $R = (3084/3086)^2 = 0.99870$, too little. For $N = 9$, $Y_9 = 7993$ and $R = (7992/7994)^2 = 0.99950$.
+(b) For $N = 8$, $Y_8 = 1.52 \times 1.6096^{16} = 3086$ and $R = (3085/3087)^2 = 0.99870$, too little. For $N = 9$, $Y_9 = 7993$ and $R = (7992/7994)^2 = 0.99950$.
 
 (c) @eq:fpi-layers gives $d_\mathrm{H} = \qty{1064}{nm}/(4 \times 2.35) = \qty{113.2}{nm}$ and $d_\mathrm{L} = \qty{1064}{nm}/(4 \times 1.46) = \qty{182.2}{nm}$. Real indices change a little with the wavelength, so a maker uses the values at \qty{1064}{nm}.
 :::
@@ -184,7 +184,7 @@ after multiplying the top and the bottom by $n_\mathrm{g}$. This is @eq:ifr-coat
 :::
 
 ::: answer exr:fpi-filter-tilt
-(b) \qty{529.1}{nm}. (c) $5.1^\circ$.
+(b) \qty{529.1}{nm}. (c) $5.0^\circ$.
 :::
 
 ::: solution exr:fpi-filter-tilt
@@ -192,7 +192,7 @@ after multiplying the top and the bottom by $n_\mathrm{g}$. This is @eq:ifr-coat
 
 (b) $\sin^2 10^\circ = 0.03015$, and $0.03015/1.67^2 = 0.01081$. So $\lambda = \qty{532}{nm} \times \sqrt{0.98919} = \qty{529.1}{nm}$.
 
-(c) The peak must move to $\qty{532}{nm} - \qty{0.74}{nm} = \qty{531.26}{nm}$. Then $1 - \sin^2\theta/1.67^2 = (531.26/532)^2 = 0.99722$. So $\sin^2\theta = 2.789 \times 0.00278 = 0.00776$, $\sin\theta = 0.0881$ and $\theta = 5.1^\circ$.
+(c) The peak must move to $\qty{532}{nm} - \qty{0.74}{nm} = \qty{531.26}{nm}$. Then $1 - \sin^2\theta/1.67^2 = (531.26/532)^2 = 0.99722$. So $\sin^2\theta = 2.789 \times 0.00278 = 0.00775$, $\sin\theta = 0.0880$ and $\theta = 5.0^\circ$.
 
 (d) Each ray of the cone has its own angle, from $0^\circ$ to $8^\circ$. Each angle moves the peak by its own amount, up to more than one width. The filter then passes the sum of all these peaks, a band wider than \qty{0.74}{nm} and with a lower top. A narrow filter must sit in a beam that is nearly parallel.
 :::
@@ -204,9 +204,9 @@ after multiplying the top and the bottom by $n_\mathrm{g}$. This is @eq:ifr-coat
 ::: solution exr:fpi-beetle-angle
 (a) @eq:fpi-layers gives $\qty{530}{nm}/(4 \times 1.7) = \qty{77.9}{nm}$ and $\qty{530}{nm}/(4 \times 1.5) = \qty{88.3}{nm}$. A pair is \qty{166.3}{nm} thick, and ten pairs are \qty{1.66}{\micro m}, thinner than a hair by a factor of fifty.
 
-(b) The ratio of indices is $1.7/1.5 = 1.1333$. For ten pairs, $Y_{10} = 1.56 \times 1.1333^{20} = 19.07$ and $R = (18.07/20.07)^2 = 0.81$. For twenty pairs, $Y_{20} = 1.56 \times 1.1333^{40} = 233.0$ and $R = (232.0/234.0)^2 = 0.983$. A small contrast of index needs many pairs.
+(b) The ratio of indices is $1.7/1.5 = 1.1333$. For ten pairs, $Y_{10} = 1.56 \times (1.7/1.5)^{20} = 19.07$ and $R = (18.07/20.07)^2 = 0.81$. For twenty pairs, $Y_{20} = 1.56 \times (1.7/1.5)^{40} = 233.0$ and $R = (232.0/234.0)^2 = 0.983$. A small contrast of index needs many pairs.
 
-(c) At $45^\circ$, $\sin^2\theta/1.6^2 = 0.500/2.56 = 0.195$, so $\lambda = \qty{530}{nm} \times \sqrt{0.805} = \qty{475}{nm}$. At $70^\circ$, $0.883/2.56 = 0.345$, so $\lambda = \qty{530}{nm} \times \sqrt{0.655} = \qty{429}{nm}$. The full calculation of @fig:fpi-beetle gives \qty{475}{nm} at $45^\circ$ too.
+(c) At $45^\circ$, $\sin^2\theta/1.6^2 = 0.500/2.56 = 0.1953$, so $\lambda = \qty{530}{nm} \times \sqrt{0.8047} = \qty{475}{nm}$. At $70^\circ$, $0.883/2.56 = 0.3449$, so $\lambda = \qty{530}{nm} \times \sqrt{0.6551} = \qty{429}{nm}$. The full calculation of @fig:fpi-beetle gives \qty{475}{nm} at $45^\circ$ too.
 
 (d) Seen from above, the light meets the layers along the normal, and the shell reflects green. Seen from the side, it meets them at a slant, and the peak moves to blue. A paint makes its colour by absorbing the other colours. Its absorption does not depend on the angle, so a painted beetle looks the same green from every side.
 :::
