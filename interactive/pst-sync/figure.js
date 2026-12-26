@@ -37,11 +37,7 @@ phbFigure("pst-sync", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", XB = XA + K * v.d;
-      function n(x, d) {
-        var s = Number(x).toFixed(d);
-        if (s.charAt(0) === "-") { s = /[1-9]/.test(s) ? "\u2212" + s.slice(1) : s.slice(1); }
-        return vi ? s.replace(".", ",") : s;
-      }
+      var n = t.num;                                   // the decimal mark and the minus sign of the page
       function us(x) { return n(x, 1) + " µs"; }
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       out.push(tx("num", 10, 18, vi ? "A và B cách nhau " + n(v.d, 1) + " km; ánh sáng đi mỗi chiều mất " + us(m.T)

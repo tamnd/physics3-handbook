@@ -1,0 +1,5 @@
+# The labels of figs/S15/s15-05-force.py in Vietnamese.
+'$v = 25\,\mathrm{m/s}$': '$v = 25\,\mathrm{m/s}$'
+'$F = 2.0\,\mathrm{kN}$': '$F = 2{,}0\,\mathrm{kN}$'
+'$F_D = 250\,\mathrm{N}$': '$F_D = 250\,\mathrm{N}$'
+'A car on a level road, seen from the side, facing right. An open arrow above it points forward, marked v = 25 m/s. From the middle of the car a long arrow points forward, marked F = 2.0 kN, and a short arrow, an eighth as long, points backward, marked F_D = 250 N.': 'Một ô tô trên đường nằm ngang, nhìn từ bên cạnh, quay sang phải. Một mũi tên rỗng phía trên chỉ về phía trước, ghi v = 25 m/s. Từ giữa ô tô, một mũi tên dài chỉ về phía trước, ghi F = 2,0 kN, và một mũi tên ngắn, dài bằng một phần tám, chỉ về phía sau, ghi F_D = 250 N.'

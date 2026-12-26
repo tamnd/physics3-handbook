@@ -20,7 +20,7 @@ Vế phải là một phép đo trên bàn thí nghiệm: giữ dây ở chiều
 
 Chia @eq:mxr-band-du cho $\mathrm{d}L$ ở nhiệt độ không đổi, rồi thay độ dốc của entropy bằng @eq:mxr-band-maxwell:
 $$ f = \left(\frac{\partial U}{\partial L}\right)_T + T\left(\frac{\partial f}{\partial T}\right)_L . $$ {#eq:mxr-band-f}
-Đây là phương trình năng lượng @eq:mxr-energy của dây. Lực căng có hai phần. Phần thứ nhất đến từ năng lượng, như khi các liên kết giữa những nguyên tử của lò xo thép bị kéo dãn. Phần thứ hai đến từ entropy.
+Đây là phương trình năng lượng @eq:mxr-energy của dây. Lực căng có hai phần. Phần thứ nhất đến từ năng lượng, như khi các liên kết giữa những nguyên tử của lò xo thép bị kéo giãn. Phần thứ hai đến từ entropy.
 
 ## Lực căng tăng theo nhiệt độ
 
@@ -32,7 +32,7 @@ Lực căng trên mỗi mét vuông tiết diện lúc chưa kéo, theo nhiệt 
 
 Nếu $f$ tỉ lệ với $T$ ở $L$ không đổi, thì $T(\partial f/\partial T)_L = f$. Theo @eq:mxr-band-f, phần năng lượng khi đó bằng không, $(\partial U/\partial L)_T = 0$. Toàn bộ lực kéo của dây đến từ entropy. Đó là **tính đàn hồi entropy**. Hệ thức Maxwell khi đó cho
 $$ \left(\frac{\partial S}{\partial L}\right)_T = -\frac{f}{T} < 0 . $$
-Kéo giãn dây làm entropy của nó giảm. Nếu giữ ở nhiệt độ không đổi, dây bị kéo phải nhả entropy ra không khí dưới dạng nhiệt. Lò xo thép thì ngược lại. Lực kéo của nó đến từ năng lượng của các liên kết, năng lượng này tăng khi chúng bị kéo dãn.
+Kéo giãn dây làm entropy của nó giảm. Nếu giữ ở nhiệt độ không đổi, dây bị kéo phải nhả entropy ra không khí dưới dạng nhiệt. Lò xo thép thì ngược lại. Lực kéo của nó đến từ năng lượng của các liên kết, năng lượng này tăng khi chúng bị kéo giãn.
 
 ## Vì sao entropy giảm
 

@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-capacity.py in Vietnamese.
+'A graph of the charge that the battery gives, in milliampere hours, against the steady current, from 0 to 60 milliamperes. Three points read from the data sheet: 600 at 10 milliamperes, run time 60 hours; 560 at 25 milliamperes, 22.4 hours; 440 at 50 milliamperes, 8.8 hours. A dashed level line at 600 marks a fixed store of charge. The points fall below it as the current rises.': 'Đồ thị điện lượng mà pin cho, tính bằng miliampe giờ, theo cường độ dòng điện không đổi, từ 0 đến 60 miliampe. Ba điểm đọc từ bảng dữ liệu: 600 ở 10 miliampe, thời gian chạy 60 giờ; 560 ở 25 miliampe, 22,4 giờ; 440 ở 50 miliampe, 8,8 giờ. Một đường nằm ngang nét đứt ở 600 là một kho điện lượng cố định. Các điểm nằm thấp dần dưới đường đó khi dòng tăng.'
+'a fixed store': 'kho cố định'
+'read from the data sheet': 'đọc từ bảng dữ liệu'
