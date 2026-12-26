@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: con lắc kép bằng hai cái thước"
 source: content/M3-analytical-mechanics/02-the-lagrangian/07-lag-double-pendulum-lab.md
-source_hash: "4736945a"
+source_hash: "f36f28bb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Các thước lí tưởng cho chu kì chậm dài quá 5 phần trăm và chu k
 Mode nhanh còn tắt trong vài giây, trong khi mode chậm dao động tiếp hàng phút, đúng như @ex:lag-bolt-friction dự đoán. Đó là lí do các lần chạy nhanh chỉ đếm năm dao động. @fig:lag-lab-angles (a) cho thấy những giây đầu của lần chạy 1 so với mô hình.
 
 ::: figure fig:lag-lab-angles {fig=m3-02-lab-angles width=1}
-Số đọc mô phỏng, không phải đo thật. (a) Các góc $\theta_1$ và $\theta_2$ trong lần chạy 1, cứ tám khung hình lấy một (các chấm). Các đường cong là mô hình có lỗ lùi vào và khớp \qty{13}{g}. (b) Hai lần chạy lớn từ đường thẳng cao hơn mức ngang $30^\circ$, $\theta_1 = \theta_2 = 120^\circ$, lúc đầu khác nhau $1^\circ$ ở thước dưới. Góc $\theta_2$ theo thời gian: hai lần chạy trùng nhau khoảng một giây, và tách ra sau một giây rưỡi.
+Số đọc mô phỏng, không phải đo thật. (a) Các góc $\theta_1$ và $\theta_2$ trong lần chạy 1, cứ tám khung hình lấy một (các chấm). Các đường cong là mô hình có lỗ lùi vào và khớp \qty{13}{g}. (b) Hai lần chạy lớn từ đường thẳng cao hơn mức ngang $30^\circ$, $\theta_1 = \theta_2 = 120^\circ$, lúc đầu khác nhau $1^\circ$ ở thước dưới. Góc $\theta_2$ theo thời gian: hai lần chạy trùng nhau khoảng một giây, và tách ra sau một giây rưỡi. Góc được đếm qua cả các vòng quay: mỗi lần thước dưới quay qua đỉnh, góc tăng hoặc giảm $360^\circ$.
 :::
 
 ## Dao động lớn

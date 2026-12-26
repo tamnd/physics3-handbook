@@ -82,7 +82,7 @@ The ideal rulers give a slow period 5 percent too long and a fast one 17 percent
 The fast mode also dies within a few seconds, while the slow mode swings on for minutes, as @ex:lag-bolt-friction predicts. That is why the fast runs count only five swings. @fig:lag-lab-angles (a) shows the first seconds of run 1 against the model.
 
 ::: figure fig:lag-lab-angles {fig=m3-02-lab-angles width=1}
-Simulated readings, not a measurement. (a) The angles $\theta_1$ and $\theta_2$ in run 1, every eighth frame (dots). The curves are the model with the holes in and a joint of \qty{13}{g}. (b) Two large runs from the straight line $30^\circ$ above level, $\theta_1 = \theta_2 = 120^\circ$, that differ at the start by $1^\circ$ in the lower ruler. The angle $\theta_2$ against time: the runs agree for about a second, and part after one and a half.
+Simulated readings, not a measurement. (a) The angles $\theta_1$ and $\theta_2$ in run 1, every eighth frame (dots). The curves are the model with the holes in and a joint of \qty{13}{g}. (b) Two large runs from the straight line $30^\circ$ above level, $\theta_1 = \theta_2 = 120^\circ$, that differ at the start by $1^\circ$ in the lower ruler. The angle $\theta_2$ against time: the runs agree for about a second, and part after one and a half. The angle counts whole turns: each turn of the lower ruler over the top adds or takes $360^\circ$.
 :::
 
 ## Large swings
