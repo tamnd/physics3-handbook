@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.74pt" height="124.29pt" viewBox="0 0 371.74 124.29">
 <!-- figure f4-11-forces from figs/F4/f4-11-forces.py, function forces; fig:grn-forces -->
-<metadata id="m3-figure">{"name": "f4-11-forces", "source": "figs/F4/f4-11-forces.py", "function": "forces", "labels": ["fig:grn-forces"], "sha256": "0f4e5d0c98a4e263a8ebddb5006b9c20b6b64a39f1e673e9b487d97ef7a605cf", "sidecar": "2ef46ccf365bcad477aaa02bd372a467e2fd0c31e8b48ae6fa7847eb3109291b", "alt": "(a) A sketch of a cord between two posts, pulled down by a bag into two straight pieces. At the bag two highlighted arrows point back along the pieces, each the tension, and an arrow points down from the bag, the weight F. The dip d under the bag and the lengths x prime and L minus x prime are marked. (b) The slope of the cord against x: a level line at d over x prime to the left of the bag, a level line below zero at minus d over L minus x prime to the right, and a double arrow at the bag showing the drop F over the tension."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-forces", "source": "figs/F4/f4-11-forces.py", "function": "forces", "labels": ["fig:grn-forces"], "sha256": "37e545bb549d7d4fb393e10adf740cc23f3e31ce4b2db05db63f8956adef1843", "sidecar": "2ef46ccf365bcad477aaa02bd372a467e2fd0c31e8b48ae6fa7847eb3109291b", "alt": "(a) A sketch of a cord between two posts, pulled down by a bag into two straight pieces. At the bag two highlighted arrows point back along the pieces, each the tension, and an arrow points down from the bag, the weight F. The dip d under the bag and the lengths x prime and L minus x prime are marked. (b) The slope of the cord against x: a level line at d over x prime to the left of the bag, a level line below zero at minus d over L minus x prime to the right, and a double arrow at the bag showing the drop F over the tension."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,16 +131,16 @@
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.994, 0, 0, 0.994, 69.404, 16.079)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0.994, 0, 0, -0.994, 168.241, 16.079)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="20.573" y="46.92"/>
+<use xlink:href="#glyph-0-0" x="30.073" y="35.228"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="24.718" y="48.793"/>
+<use xlink:href="#glyph-1-0" x="34.218" y="37.101"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="96.675" y="45.882"/>
+<use xlink:href="#glyph-0-0" x="96.675" y="44.896"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="100.821" y="47.755"/>
+<use xlink:href="#glyph-1-0" x="100.821" y="46.769"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="71.139" y="98.982"/>
