@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.97pt" height="120.44pt" viewBox="0 0 375.97 120.44">
 <!-- figure e2-01-transform-chain from figs/E2/e2-01-transform-chain.py, function transform_chain; fig:ckt-transform-chain -->
-<metadata id="m3-figure">{"name": "e2-01-transform-chain", "source": "figs/E2/e2-01-transform-chain.py", "function": "transform_chain", "labels": ["fig:ckt-transform-chain"], "sha256": "5392ac8f62ff93267e7169be099790caabd3676f0f6b2a863dca9291284a9b0c", "alt": "Two circuits in a row. In the first, the two sources of the node figure and their resistors are replaced by current sources beside resistors: 6.0 amperes beside 2.0 ohms on the left and 2.0 amperes beside 3.0 ohms on the right, all in parallel with the 6.0 ohms from node a to the reference node. In the second a single current source of 8.0 amperes is beside 1.0 ohm, and node a is at 8.0 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-transform-chain", "source": "figs/E2/e2-01-transform-chain.py", "function": "transform_chain", "labels": ["fig:ckt-transform-chain"], "sha256": "cad3e7094bf4408128c3ce0cef099a7fb470c49fb9751f5855e04557ba35f8ca", "alt": "Two circuits in a row. In the first, the two sources of the node figure and their resistors are replaced by current sources beside resistors: 6.0 amperes beside 2.0 ohms on the left and 2.0 amperes beside 3.0 ohms on the right, all in parallel with the 6.0 ohms from node a to the reference node. In the second a single current source of 8.0 amperes is beside 1.0 ohm, and node a is at 8.0 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,7 +89,7 @@
 <path d="M 3.55 -0.81 C 3.52 -0.89 3.44 -0.92 3.36 -0.94 C 3.06 -0.55 2.67 -0.34 2.3 -0.34 C 1.64 -0.34 1.09 -1.02 1.09 -2.05 C 1.09 -3.03 1.53 -3.62 2.11 -3.62 C 2.64 -3.62 2.72 -3.31 2.75 -3 C 2.78 -2.75 2.91 -2.67 3.09 -2.67 C 3.28 -2.67 3.53 -2.8 3.53 -3.06 C 3.53 -3.56 3.02 -3.92 2.16 -3.92 C 1.28 -3.92 0.33 -3.12 0.33 -1.86 C 0.33 -0.7 0.97 0.09 2.09 0.09 C 2.62 0.09 3.11 -0.08 3.55 -0.81 Z M 3.55 -0.81 "/>
 </g>
 <g id="glyph-2-0">
-<path d="M 1.75 -0.28 C 1.78 -0.09 1.84 0.06 2.14 0.06 C 2.38 0.06 2.58 -0.05 2.7 -0.16 C 2.7 -0.23 2.67 -0.28 2.61 -0.33 C 2.56 -0.28 2.47 -0.22 2.39 -0.22 C 2.22 -0.22 2.2 -0.45 2.2 -0.73 L 2.2 -1.61 C 2.2 -2.45 1.75 -2.61 1.31 -2.61 C 0.83 -2.61 0.33 -2.3 0.33 -1.95 C 0.33 -1.81 0.41 -1.73 0.53 -1.73 C 0.7 -1.73 0.81 -1.86 0.81 -1.94 C 0.81 -1.98 0.81 -2.03 0.8 -2.05 C 0.8 -2.06 0.78 -2.09 0.78 -2.17 C 0.78 -2.34 1.03 -2.42 1.27 -2.42 C 1.47 -2.42 1.75 -2.31 1.75 -1.64 C 1.75 -1.59 1.72 -1.58 1.7 -1.58 L 1.2 -1.45 C 0.62 -1.3 0.22 -0.98 0.22 -0.58 C 0.22 -0.09 0.55 0.06 0.97 0.06 C 1.17 0.06 1.34 0.02 1.61 -0.19 L 1.73 -0.28 Z M 1.75 -1.39 L 1.75 -0.59 C 1.75 -0.53 1.7 -0.48 1.66 -0.45 C 1.5 -0.33 1.3 -0.19 1.14 -0.19 C 0.84 -0.19 0.7 -0.42 0.7 -0.61 C 0.7 -0.88 0.83 -1.16 1.28 -1.27 Z M 1.75 -1.39 "/>
+<path d="M 2.09 -2.58 C 1.94 -2.59 1.86 -2.61 1.62 -2.61 C 0.98 -2.61 0.12 -1.67 0.12 -0.75 C 0.12 -0.41 0.2 0.06 0.7 0.06 C 1.02 0.06 1.34 -0.27 1.7 -0.8 L 1.72 -0.78 L 1.64 -0.53 C 1.59 -0.41 1.58 -0.28 1.58 -0.2 C 1.58 -0.09 1.62 0.06 1.83 0.06 C 2.19 0.06 2.42 -0.17 2.58 -0.52 C 2.55 -0.58 2.53 -0.61 2.45 -0.61 C 2.28 -0.39 2.17 -0.3 2.11 -0.3 C 2.09 -0.3 2.05 -0.31 2.05 -0.38 C 2.05 -0.44 2.08 -0.59 2.09 -0.72 L 2.52 -2.56 C 2.47 -2.56 2.44 -2.56 2.39 -2.56 C 2.28 -2.56 2.19 -2.55 2.09 -2.58 Z M 1.8 -1.3 C 1.5 -0.77 1.05 -0.27 0.86 -0.27 C 0.66 -0.27 0.59 -0.5 0.59 -0.84 C 0.59 -1.47 1.09 -2.42 1.64 -2.42 C 1.77 -2.42 1.89 -2.39 2 -2.31 C 2 -2.31 1.95 -1.69 1.8 -1.3 Z M 1.8 -1.3 "/>
 </g>
 </g>
 </defs>
@@ -220,21 +220,21 @@
 <use xlink:href="#glyph-0-4" x="365.401" y="55.483"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-9" x="302.712" y="9.244"/>
+<use xlink:href="#glyph-0-9" x="302.721" y="9.244"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="307.246" y="11.118"/>
+<use xlink:href="#glyph-2-0" x="307.255" y="11.118"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-10" x="312.94" y="9.244"/>
+<use xlink:href="#glyph-0-10" x="312.931" y="9.244"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-7" x="321.196" y="9.244"/>
-<use xlink:href="#glyph-0-1" x="325.346" y="9.244"/>
-<use xlink:href="#glyph-0-2" x="327.309" y="9.244"/>
+<use xlink:href="#glyph-0-7" x="321.187" y="9.244"/>
+<use xlink:href="#glyph-0-1" x="325.337" y="9.244"/>
+<use xlink:href="#glyph-0-2" x="327.301" y="9.244"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-12" x="333.698" y="9.244"/>
+<use xlink:href="#glyph-1-12" x="333.689" y="9.244"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="293.614" y="112.775"/>
