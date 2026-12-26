@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/11-green/exercises.md
-source_hash: "f70a8e6c"
+source_hash: "03aee1d5"
 translator: agent
 reviewed_by: ""
 ---

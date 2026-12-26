@@ -1,7 +1,7 @@
 ---
 title: Một đáp ứng biết chờ
 source: content/F4-mathematical-methods-for-physics-ii/11-green/03-grn-oscillator.md
-source_hash: "7e0bd8c9"
+source_hash: "b355b7bb"
 translator: agent
 reviewed_by: ""
 ---
