@@ -1,7 +1,7 @@
 ---
 title: Thế của một điện tích bất kì
 source: content/F4-mathematical-methods-for-physics-ii/11-green/04-grn-poisson.md
-source_hash: "c8b2d5a1"
+source_hash: "4b538bb3"
 translator: agent
 reviewed_by: ""
 ---
