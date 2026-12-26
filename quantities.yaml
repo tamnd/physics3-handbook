@@ -7325,3 +7325,41 @@
   dim: 1
   unit: 1
   home: R1/02-the-two-postulates
+
+# R1 chapter 3, Time dilation and length contraction
+
+- symbol: '\Delta t_0'
+  name: time between two events on the one clock that is present at both
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\Delta t'
+  name: time between the same two events by the clocks of a frame in which that clock moves
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau'
+  name: mean life of an unstable particle at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau_\mu'
+  name: mean life of the muon at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_0'
+  name: number of particles at the start
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N'
+  name: number of particles left at the time t
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'L_0'
+  name: length of a rod in its own frame
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction

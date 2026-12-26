@@ -1,0 +1,58 @@
+# R1, chapter 3, fig:tdl-two-frames. A muon falls through 15 km of air, in the frame of the ground and in the frame
+# of the muon, on one scale, as figs/R1/r1-03-two-frames.py, eq:tdl-dilation and eq:tdl-contraction. The fall takes
+# t = 15 km/(beta c) on the ground and t/gamma on the muon clock; for the muon the air is 15 km/gamma thick. The
+# reader sets gamma. The start value gamma = 9 is the still picture: 50.3 us, 5.59 us and 1.67 km.
+inputs:
+  - key: gamma
+    label:
+      en: "Lorentz factor of the muon, <var>γ</var>"
+      vi: "Hệ số Lorentz của muon, <var>γ</var>"
+    min: 3
+    max: 30
+    step: 0.5
+    start: 9
+readout:
+  - key: beta
+    label:
+      en: "Speed, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ, <var>v</var>/<var>c</var>"
+    unit: ""
+    digits: 4
+  - key: tg
+    label:
+      en: "Time of the fall on the ground, <var>t</var>"
+      vi: "Thời gian rơi theo mặt đất, <var>t</var>"
+    unit: "µs"
+    digits: 1
+  - key: tm
+    label:
+      en: "Time on the muon clock"
+      vi: "Thời gian trên đồng hồ của muon"
+    unit: "µs"
+    digits: 2
+  - key: L
+    label:
+      en: "Thickness of the air for the muon, <var>L</var>"
+      vi: "Bề dày lớp không khí đối với muon, <var>L</var>"
+    unit: "km"
+    digits: 2
+  - key: surv
+    label:
+      en: "Fraction that survives"
+      vi: "Phần sống sót"
+    unit: ""
+    digits: 4
+say:
+  two:
+    en: "On the ground the fall takes {tg} µs, and the slow muon clock advances {tm} µs. For the muon the air is {L} km thick and passes it in {tm} µs. Both frames give the same fraction, {surv}."
+    vi: "Theo mặt đất, cú rơi kéo dài {tg} µs và đồng hồ chậm của muon chỉ nhích thêm {tm} µs. Đối với muon, lớp không khí chỉ dày {L} km và lướt qua muon trong {tm} µs. Hai hệ quy chiếu cho cùng một phần sống sót, {surv}."
+checks:
+  # fig:tdl-two-frames: gamma = 9, t = 15000/(beta c) = 50.3 us, t/9 = 5.59 us, L = 15/9 = 1.67 km
+  - in: {}
+    out: {beta: 0.9938079899999065, L: 1.6666666666666667, tg: 50.34635944084884, tm: 5.594039937872093, surv: 0.07837756595287793, say: two}
+  # the low end of the slider: gamma = 3, L = 5 km
+  - in: {gamma: 3}
+    out: {beta: 0.9428090415820634, L: 5, tg: 53.069722576867896, tm: 17.689907525622633, surv: 0.0003185131335208616, say: two}
+  # the high end of the slider: gamma = 30, L = 0.5 km
+  - in: {gamma: 30}
+    out: {beta: 0.9994442900376633, L: 0.5, tg: 50.062434473298445, tm: 1.668747815776615, surv: 0.46787341769323365, say: two}
