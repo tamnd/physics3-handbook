@@ -5300,8 +5300,24 @@ entries:
     vi: tính kết hợp theo không gian
     home: E3
     source: university textbooks
+  - en: Airy transmission function
+    vi: hàm truyền qua Airy
+    home: E3
+    source: university textbooks
+  - en: coefficient of finesse
+    vi: hệ số độ mịn
+    home: E3
+    source: university textbooks
   - en: Fabry-Pérot interferometer
     vi: giao thoa kế Fabry-Pérot
+    home: E3
+    source: university textbooks
+  - en: free spectral range
+    vi: khoảng phổ tự do
+    home: E3
+    source: university textbooks
+  - en: finesse
+    vi: độ mịn
     home: E3
     source: university textbooks
   - en: dielectric mirror
@@ -5314,6 +5330,10 @@ entries:
     source: university textbooks
   - en: optical cavity
     vi: hốc cộng hưởng quang học
+    home: E3
+    source: university textbooks
+  - en: longitudinal mode
+    vi: mode dọc
     home: E3
     source: university textbooks
   - en: Huygens-Fresnel principle
