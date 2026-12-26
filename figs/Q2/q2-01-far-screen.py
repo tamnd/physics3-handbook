@@ -5,7 +5,6 @@ lands on a far screen at the angle p_x/p. The curve on the screen is both(t) of 
 import sys
 
 from phb.figlib import WIDE, figure, style
-from phb.figlib import physics as ph
 
 sys.path.insert(0, "figs/Q2")
 from _q2_01 import GAP, both  # noqa: E402
@@ -28,8 +27,7 @@ def far_screen(c):
     c.arrow((3.4, 0), tip, color="series2")
     c.label((1.7, 1.7 * y / 6.6), "p", pos="above", color="accent", gap=4)
     c.label((3.4, 0.34), "p_x", pos="right", color="series2", gap=4)
-    ph.angle_arc(c, (0, 0), (6.6, 0), (6.6, y), r"\theta", r=1.6) if hasattr(ph, "angle_arc") else c.label(
-        (1.9, 0.18), r"\theta", pos="center")
+    c.angle((0, 0), (6.6, 0), (6.6, y), r"\theta", r=60)
     c.segment((6.6, -1.9), (6.6, 1.9), color="ink", width=style.CURVE)
     c.point((6.6, y), r=2.2)
     c.curve([(6.6 + 0.42 * both(k / 300 * 2.9 * GAP), k / 300 * 1.85) for k in range(-300, 301)], color="series2")
