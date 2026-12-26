@@ -9408,3 +9408,21 @@ symbols:
     macro: '\delta_2'
     meaning: 'the sum of the absolute values of the three pair terms'
     volume: Q2
+  - latex: '\hat{p}'
+    macro: '\hat{p}'
+    meaning: 'the momentum operator'
+    concept: momentum-operator
+    volume: Q2
+  - latex: '\langle p \rangle'
+    macro: '\langle p \rangle'
+    meaning: 'the mean of the momentum'
+    volume: Q2
+  - latex: '\langle K \rangle'
+    macro: '\langle K \rangle'
+    meaning: 'the mean kinetic energy'
+    volume: Q2
+  - latex: '\langle x \rangle'
+    macro: '\langle x \rangle'
+    meaning: 'the expectation value of the position'
+    concept: expectation-value
+    volume: Q2

@@ -19,12 +19,12 @@ The slide of the lab. (a) The two blades, one shifted along the other, seen from
 
 1. Paint one side of the slide with a thin, even coat, and let it dry overnight. Hold it against a lamp: you must not see the lamp through it.
 2. An adult puts the two blades flat together, shifts one by $\qty{8}{mm}$ along the other, and tapes them together above the edges. Both edges must touch a flat table at the same time.
-3. Lay the slide on the table, paint up, and the ruler on it along the long side. Draw the pair of blades once along the ruler, for about $\qty{10}{mm}$, with light pressure. The blades are close to $\qty{40}{mm}$ long, so the lines become about $\qty{47}{mm}$ long.
+3. Lay the slide on the table, paint up, and the ruler on it along the long side. Draw the pair of blades once along the ruler, for about $\qty{10}{mm}$, with light pressure. The edge of a blade is about $\qty{37}{mm}$ long, so the lines become about $\qty{47}{mm}$ long.
 4. Look through the slide at a bright sky, never at the Sun. You should see one thin line at each end, and a double line between them.
 
 *Set up.* @fig:wfn-lab-setup shows it from the side.
 
-5. Fix the laser on a book, level, so that its beam runs along the table and hits the wall. Let it warm up for five minutes, and do not touch it again.
+5. Fix the laser on a thin book, level, so that its beam runs along the table and hits the wall. Let it warm up for five minutes, and do not touch it again.
 6. Tape the ruler to the table, straight across the beam. Stand the slide on its long edge against the ruler, close to the edge of the table that faces the wall. The scratches are now horizontal. Raise the laser or the ruler until the beam hits the double line.
 7. Darken the room and tape the paper to the wall. The light from horizontal slits spreads up and down, so the pattern is a column of short bright stripes.
 

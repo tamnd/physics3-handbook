@@ -6988,3 +6988,53 @@
   dim: 1
   unit: 1
   home: Q2/01-the-wave-function
+- symbol: 'j'
+  name: probability current in one dimension
+  dim: T^-1
+  unit: 1/s
+  home: Q2/01-the-wave-function
+- symbol: '\Phi'
+  name: wave function in momentum space, in one dimension
+  dim: M^-1/2 L^-1/2 T^1/2
+  unit: kg^-1/2 m^-1/2 s^1/2
+  home: Q2/01-the-wave-function
+- symbol: '\hat{p}'
+  name: momentum operator
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q2/01-the-wave-function
+- symbol: '\Delta x'
+  name: standard deviation of the position of a particle
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\Delta p'
+  name: standard deviation of the momentum of a particle
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q2/01-the-wave-function
+- symbol: '\sigma'
+  name: width of a Gaussian packet at a later time
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\rho'
+  name: density of the probability to find a particle
+  dim: L^-1
+  unit: 1/m
+  home: Q2/01-the-wave-function
+- symbol: 'k_0'
+  name: wave number that sets a wave function in motion
+  dim: L^-1
+  unit: 1/m
+  home: Q2/01-the-wave-function
+- symbol: 'X'
+  name: mean position of a packet
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 't_2'
+  name: time in which a packet doubles its width
+  dim: T
+  unit: s
+  home: Q2/01-the-wave-function

@@ -47,7 +47,7 @@ $$ \Psi(x) = \frac{1}{(2\pi s^2)^{1/4}}\,e^{-x^2/(4s^2)} . $$ {#eq:wfn-gaussian}
 
 For $s = \qty{0.1}{nm}$, the size of an atom, this gives $N = \qty{2.00}{nm^{-1/2}}$ and the density $\qty{3.99}{nm^-1}$ at the centre. Between $-s$ and $s$ lies the probability 0.683, the number you know from the scatter of measurements (math3:P1).
 
-You normalize once. If @eq:wfn-norm holds at one time, it holds at every later time, although the wave moves and spreads. The Schrödinger equation takes care of that. You will see why in the second half of this chapter, when we follow the flow of probability.
+You normalize once. If @eq:wfn-norm holds at one time, it holds at every later time, although the wave moves and spreads. The Schrödinger equation takes care of that. You will see why in @sec:wfn-current, when we follow the flow of probability.
 
 ## A wave without ends
 

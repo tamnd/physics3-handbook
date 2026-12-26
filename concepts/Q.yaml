@@ -923,3 +923,41 @@
     en: [probability densities]
   home: Q2/01-the-wave-function/02-wfn-density
   prerequisites: [born-rule, wave-function]
+- id: expectation-value
+  term:
+    en: expectation value
+    vi: giá trị kì vọng
+  forms:
+    en: [expectation values]
+  home: Q2/01-the-wave-function/05-wfn-expectation
+  prerequisites: [probability-density]
+- id: probability-current
+  term:
+    en: probability current
+    vi: dòng xác suất
+  forms:
+    en: [probability currents]
+  home: Q2/01-the-wave-function/06-wfn-current
+  prerequisites: [probability-density, schrodinger-equation]
+- id: momentum-space-wave-function
+  term:
+    en: momentum-space wave function
+    vi: hàm sóng trong không gian động lượng
+  forms:
+    en: [momentum-space wave functions]
+  home: Q2/01-the-wave-function/07-wfn-momentum
+  prerequisites: [wave-function, momentum, wave-packet]
+- id: momentum-operator
+  term:
+    en: momentum operator
+    vi: toán tử động lượng
+  forms:
+    en: [momentum operators]
+  home: Q2/01-the-wave-function/07-wfn-momentum
+  prerequisites: [wave-function, momentum]
+- id: ehrenfest-theorem
+  term:
+    en: "Ehrenfest's theorem"
+    vi: định lí Ehrenfest
+  home: Q2/01-the-wave-function/08-wfn-newton
+  prerequisites: [expectation-value, momentum-operator, newtons-second-law]

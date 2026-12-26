@@ -55,7 +55,7 @@ The square bracket is the complex conjugate of @eq:wfn-to-momentum, so it is $\P
 $$ \langle p \rangle = \int_{-\infty}^{\infty} \Psi^*\,\hat{p}\,\Psi\,\mathrm{d}x . $$ {#eq:wfn-mean-p-operator}
 :::
 
-Mind the order. The operator acts on the $\Psi$ to its right, and only then you multiply by $\Psi^*$. For $x$ the order would not matter. In Chapter 5 this difference grows into the formalism of the whole theory.
+Mind the order. The operator acts on the $\Psi$ to its right, and only then you multiply by $\Psi^*$. For $x$ the order would not matter. In Chapter 6 you will see that Heisenberg's relation comes from this difference.
 
 The mean of $p^2$ works in the same way: let $\hat{p}$ act twice. That gives $-\hbar^2\,\partial^2/\partial x^2$, and $\langle p^2 \rangle/(2m)$ is the mean kinetic energy. One integration by parts makes it easier to read. The wave is zero far out, so the ends give nothing, and
 $$ \langle K \rangle = \frac{\hbar^2}{2m}\int_{-\infty}^{\infty} \left|\frac{\partial \Psi}{\partial x}\right|^2\mathrm{d}x . $$ {#eq:wfn-kinetic}

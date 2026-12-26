@@ -15,7 +15,7 @@ All physicists use the same four rules, and get the same numbers from them.
 
 Each prediction of this volume comes from these four rules. None of them has ever failed in a test, and some of the tests are sharper than any other in physics. So the argument is not about the numbers. It is about the story behind them.
 
-Look at the rules 1 and 4 side by side. Between measurements the wave changes smoothly, and no chance enters. At a measurement it changes at once, and chance decides how. But a detector is made of atoms, and atoms obey rule 1. Why then does a measurement need a rule of its own? That is the **measurement problem**.
+Look at the rules 1 and 4 side by side. Between measurements the wave changes smoothly, and no chance enters. At a measurement it changes at once, and chance decides how. But a detector is made of atoms, and atoms obey rule 1. Why then does a measurement need a rule of its own? That is the [measurement problem]{.idx}.
 
 ## Three answers
 
