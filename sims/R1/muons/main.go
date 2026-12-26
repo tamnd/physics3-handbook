@@ -36,6 +36,7 @@ type Summary struct {
 	Height      float64 `json:"height_m"`
 	Density     float64 `json:"air_density_kg_m3"`
 	Column      float64 `json:"air_column_g_cm2"`
+	Above       float64 `json:"matter_above_the_foot_g_cm2"`
 	Threshold   float64 `json:"threshold_MeV"`
 	Top         float64 `json:"rate_on_the_roof_per_cm2_s"`
 	Dilated     float64 `json:"ratio_with_dilation"`
@@ -76,6 +77,7 @@ func run(args []string, w io.Writer) error {
 	fs := flag.NewFlagSet("muons", flag.ContinueOnError)
 	height := fs.Float64("height", 100, "the height of the roof above the foot of the building, in m")
 	rho := fs.Float64("rho", 1.2, "the density of the air, in kg/m^3")
+	above := fs.Float64("above", 0, "the matter above the place at the foot, such as floors of concrete, in g/cm^2")
 	thr := fs.Float64("threshold", 5, "the kinetic energy that a muon needs to pass both slabs, in MeV")
 	rate := fs.Float64("rate", 0.28, "the simulated rate of counts on the roof, per second")
 	runs := fs.Int("runs", 6, "the number of simulated runs at each place, taken in turn")
@@ -90,13 +92,15 @@ func run(args []string, w io.Writer) error {
 		return errors.New("need a height from 0 to 3000 m")
 	case !(*rho > 0.5 && *rho < 1.5):
 		return errors.New("need a density of the air from 0.5 to 1.5 kg/m^3")
+	case !(*above >= 0 && *above <= 5000):
+		return errors.New("need the matter above the foot from 0 to 5000 g/cm^2")
 	case !(*thr > 0 && *thr < 1000):
 		return errors.New("need a threshold from 0 to 1000 MeV")
 	case !(*rate > 0) || *runs < 1 || !(*minutes > 0):
 		return errors.New("need a positive rate, number of runs and length of a run")
 	}
 	d := *rho / 1000 // g/cm^3
-	site := model.Site{H: *height, Rho: d, Threshold: *thr}
+	site := model.Site{H: *height, Rho: d, Above: *above, Threshold: *thr}
 	pr := site.Predict()
 
 	r := rand.New(rand.NewPCG(*seed, 1))
@@ -110,24 +114,24 @@ func run(args []string, w io.Writer) error {
 	}
 	ratio := float64(foot) / float64(roof)
 	er := ratio * math.Sqrt(1/float64(roof)+1/float64(foot))
-	s := Summary{Height: *height, Density: *rho, Column: d * *height * 100, Threshold: *thr, Top: pr.Top,
+	s := Summary{Height: *height, Density: *rho, Column: d * *height * 100, Above: *above, Threshold: *thr, Top: pr.Top,
 		Dilated: pr.Dilated, Newton: pr.Newton, NoLoss: pr.NoLoss, Stops: pr.Stops, Rate: *rate, Minutes: *minutes,
 		Seed: *seed, RoofCounts: roof, FootCounts: foot, Ratio: ratio, RatioError: er,
 		SigmaDilate: (ratio - pr.Dilated) / er, SigmaNewton: (ratio - pr.Newton) / er}
-	fmt.Fprintf(w, "%g m of air, %.2f g/cm^2: ratio %.4f with dilation, %.4f without, %.4f with no loss; %.4f stop\n",
-		*height, s.Column, pr.Dilated, pr.Newton, pr.NoLoss, pr.Stops)
+	fmt.Fprintf(w, "%g m of air, %.2f g/cm^2, and %g g/cm^2 above the foot: ratio %.4f with dilation, %.4f without, %.4f with no loss; %.4f stop\n",
+		*height, s.Column, *above, pr.Dilated, pr.Newton, pr.NoLoss, pr.Stops)
 	fmt.Fprintf(w, "simulated: %d counts on the roof, %d at the foot, ratio %.3f +- %.3f (%.1f and %.1f sigma)\n",
 		roof, foot, ratio, er, s.SigmaDilate, s.SigmaNewton)
 	if *out == "" {
 		return nil
 	}
 
-	head := fmt.Sprintf("# muons -height %g -rho %g -threshold %g -rate %g -runs %d -minutes %g -seed %d\n",
-		*height, *rho, *thr, *rate, *runs, *minutes, *seed)
+	head := fmt.Sprintf("# muons -height %g -rho %g -above %g -threshold %g -rate %g -runs %d -minutes %g -seed %d\n",
+		*height, *rho, *above, *thr, *rate, *runs, *minutes, *seed)
 	var a, b strings.Builder
 	a.WriteString(head + "h_m,with_dilation,without_dilation,no_loss,stops\n")
 	for h := 0.0; h <= 400; h += 20 {
-		p := model.Site{H: h, Rho: d, Threshold: *thr}.Predict()
+		p := model.Site{H: h, Rho: d, Above: *above, Threshold: *thr}.Predict()
 		fmt.Fprintf(&a, "%g,%.5f,%.5f,%.5f,%.5f\n", h, p.Dilated, p.Newton, p.NoLoss, p.Stops)
 	}
 	b.WriteString(head + "run,place,counts\n")

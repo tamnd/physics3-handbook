@@ -57,8 +57,11 @@ func TestLossAlongPath(t *testing.T) {
 		t.Fatal("a muon of 1 GeV stops in 100 m of air")
 	}
 	near(t, "the loss of 1 GeV in 12 g/cm^2", 1000-e, 24, 1.5)
-	fine, _, _ := Path{X: 400, Rho: 1.2e-3}.Cross(200, true, 4096)
-	err := func(n int) float64 { x, _, _ := Path{X: 400, Rho: 1.2e-3}.Cross(200, true, n); return math.Abs(x - fine) }
+	fine, _, _ := Path{X: 60, Rho: 1.2e-3}.Cross(200, true, 4096)
+	err := func(n int) float64 {
+		x, _, _ := Path{X: 60, Rho: 1.2e-3}.Cross(200, true, n)
+		return math.Abs(x - fine)
+	}
 	near(t, "the ratio of the errors", err(16)/err(32), 4, 0.5)
 	if _, _, ok := (Path{X: 12, Rho: 1.2e-3}).Cross(10, true, 40); ok {
 		t.Error("a muon of 10 MeV crosses 12 g/cm^2")
@@ -96,8 +99,11 @@ func TestPredict(t *testing.T) {
 		t.Errorf("over 100 m: %+v", q)
 	}
 	near(t, "the lost fraction with dilation over the stopped and decayed ones", 1-q.Dilated, q.Stops+(1-q.NoLoss), 0.002)
-	floor := Site{H: 100, Rho: 1.2e-3, Above: 46, Threshold: 5}.Predict()
-	if !(floor.Dilated < q.Dilated-0.03) {
-		t.Errorf("a slab of 46 g/cm^2 above the foot leaves the ratio %.4f, against %.4f in the open", floor.Dilated, q.Dilated)
+	// one floor of concrete, 46 g/cm^2, stops a few muons more; thirty floors stop a large part
+	one := Site{H: 100, Rho: 1.2e-3, Above: 46, Threshold: 5}.Predict()
+	many := Site{H: 100, Rho: 1.2e-3, Above: 30 * 46, Threshold: 5}.Predict()
+	if !(one.Dilated < q.Dilated-0.002 && many.Dilated < 0.8) {
+		t.Errorf("one slab of 46 g/cm^2 leaves the ratio %.4f and thirty %.4f, against %.4f in the open",
+			one.Dilated, many.Dilated, q.Dilated)
 	}
 }

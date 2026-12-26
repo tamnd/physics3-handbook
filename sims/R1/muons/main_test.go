@@ -73,7 +73,7 @@ func TestCount(t *testing.T) {
 }
 
 func TestRefuses(t *testing.T) {
-	for _, args := range [][]string{{"-height", "-1"}, {"-rho", "3"}, {"-threshold", "0"}, {"-runs", "0"}, {"-rate", "0"}} {
+	for _, args := range [][]string{{"-height", "-1"}, {"-rho", "3"}, {"-threshold", "0"}, {"-runs", "0"}, {"-above", "-5"}, {"-rate", "0"}} {
 		if err := run(args, io.Discard); err == nil {
 			t.Errorf("%v gave no error", args)
 		}

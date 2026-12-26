@@ -81,10 +81,11 @@ func (q Path) Cross(t float64, dilated bool, n int) (end, survive float64, ok bo
 }
 
 // Vertical is the vertical intensity of muons at sea level in /(cm^2 s sr GeV/c) at the momentum p in GeV/c, by
-// the fit of Reyna (2006) to the measured spectra.
+// the fit of Reyna (2006) to the measured spectra. The fit is made for p above 1 GeV/c; below it the program
+// uses the same formula, which falls off fast, so the slowest muons are a guess.
 func Vertical(p float64) float64 {
 	y := math.Log10(p)
-	return 0.00253 * math.Pow(p, -(0.2455 + 1.288*y - 0.2555*y*y + 0.0209*y*y*y))
+	return 0.00253 * math.Pow(p, -(0.2455+1.288*y-0.2555*y*y+0.0209*y*y*y))
 }
 
 // Intensity is the intensity at the momentum p in GeV/c and the zenith angle whose cosine is c, by the same fit.
@@ -165,7 +166,7 @@ func (s Site) Predict() Prediction {
 				continue
 			}
 			out.Top += f
-			if e, sv, ok := s.cross(path, t, true, c); ok {
+			if _, sv, ok := s.cross(path, t, true, c); ok {
 				dil += f * sv
 			} else {
 				stops += f
