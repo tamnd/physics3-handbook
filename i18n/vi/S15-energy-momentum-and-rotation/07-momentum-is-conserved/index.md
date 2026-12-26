@@ -23,7 +23,7 @@ Mục tiêu: trong va chạm của hệ kín, động lượng luôn được b�
 Sau chương này bạn có thể:
 
 - phát biểu định luật bảo toàn động lượng kèm điều kiện áp dụng, và suy ra định luật này từ định luật 3 Newton;
-- giải các va chạm một chiều trong đó hai vật dính vào nhau, nảy lại hoặc nảy lại một phần, và tìm phần động năng bị mất;
+- giải va chạm một chiều khi hai vật dính vào nhau, nảy lại hoặc nảy lại một phần, và tìm động năng bị mất;
 - tìm hệ số phục hồi của quả bóng nảy;
 - giải các bài toán về sự giật lùi và vụ nổ;
 - giải va chạm hai chiều theo các thành phần;
