@@ -1,0 +1,47 @@
+# F1, chapter 12, fig:san-opening. The lowest point of the path of the Mars Climate Orbiter in a simple model, as a
+# side view with the heights to scale. The reader sets the factor by which the program multiplies the numbers of the
+# file of impulses: 1, as it did, or 4.448, the newton seconds in a pound-force second, as it should have. In the
+# model the miss grows in proportion to the part of each push that is lost, from 226 km planned to the 57 km that
+# the board found (mcomib1999). At the start the factor is 1.
+inputs:
+  - key: f
+    label:
+      en: "Factor from the numbers of the file to newton seconds"
+      vi: "Hệ số đổi các số của tệp ra niutơn giây"
+    min: 1
+    max: 4.45
+    step: 0.01
+    start: 1
+readout:
+  - key: h
+    label:
+      en: "lowest point"
+      vi: "điểm thấp nhất"
+    unit: "km"
+    digits: 0
+  - key: lost
+    label:
+      en: "part of each push lost"
+      vi: "phần bị mất của mỗi lần đẩy"
+    unit: "%"
+    digits: 0
+say:
+  low:
+    en: "The program loses {lost} % of each push. In this model the path passes {h} km above Mars, under the 80 km that the orbiter could survive. The model lets the miss grow in proportion to the part of each push that is lost."
+    vi: "Chương trình làm mất {lost} % của mỗi lần đẩy. Trong mô hình này quỹ đạo đi qua ở độ cao {h} km trên Sao Hỏa, dưới mức 80 km mà tàu có thể sống sót. Mô hình cho độ lệch tăng tỉ lệ với phần bị mất của mỗi lần đẩy."
+  safe:
+    en: "The program loses {lost} % of each push. In this model the path passes {h} km above Mars. The orbiter survives, but the path is not the one that was planned."
+    vi: "Chương trình làm mất {lost} % của mỗi lần đẩy. Trong mô hình này quỹ đạo đi qua ở độ cao {h} km trên Sao Hỏa. Tàu sống sót, nhưng quỹ đạo không phải là quỹ đạo đã dự kiến."
+  right:
+    en: "Each number of the file is turned into newton seconds, and no part of a push is lost. The path passes {h} km above Mars, as planned."
+    vi: "Mỗi số của tệp được đổi ra niutơn giây, và không phần nào của lần đẩy bị mất. Quỹ đạo đi qua ở độ cao {h} km trên Sao Hỏa, như dự kiến."
+checks:
+  # The start: the numbers read as newton seconds, the 57 km of the board (mcomib1999)
+  - in: {}
+    out: {h: 57, lost: 77.51910569002895, say: low}
+  # The right factor, 1 lbf s = 4.448 N s: the planned 226 km
+  - in: {f: 4.4482216152605}
+    out: {h: 226, lost: 0, say: right}
+  # A factor of 2.5: 44 % lost, 131 km in the model, above the 80 km of survival
+  - in: {f: 2.5}
+    out: {h: 130.51615652489002, lost: 43.79776422507238, say: safe}

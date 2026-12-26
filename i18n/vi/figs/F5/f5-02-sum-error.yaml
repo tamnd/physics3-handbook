@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-02-sum-error.py in Vietnamese.
+'bound': 'cận'
+'random walk': 'bước ngẫu nhiên'
+'plain': 'tổng thường'
+'Kahan': 'Kahan'
+'A graph with logarithmic scales of the size of the error, from 10 to the -16 to 10 to the -4, against the number of terms N, from 10 to a million. A dashed line labelled bound rises from about 3 times 10 to the -15 to about 2 times 10 to the -5. A solid line labelled random walk rises less steeply, to about 10 to the -8. Filled dots, labelled plain, scatter about the solid line. Hollow dots, labelled Kahan, stay far lower, reaching about 2 times 10 to the -11 at a million.': 'Một đồ thị với thang lôgarit của độ lớn sai số, từ 10 mũ −16 đến 10 mũ −4, theo số số hạng N, từ 10 đến một triệu. Một đường nét đứt có nhãn cận đi lên từ khoảng 3 nhân 10 mũ −15 tới khoảng 2 nhân 10 mũ −5. Một đường liền có nhãn bước ngẫu nhiên đi lên thoải hơn, tới khoảng 10 mũ −8. Các chấm đặc, có nhãn tổng thường, rải quanh đường liền. Các chấm rỗng, có nhãn Kahan, nằm thấp hơn nhiều, tới khoảng 2 nhân 10 mũ −11 tại một triệu.'

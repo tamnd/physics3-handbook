@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/07-optical-interference/summary.md
-source_hash: "affee6b0"
+source_hash: "a99136ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,13 @@ reviewed_by: ""
 - Nêm không khí có góc $\alpha$ cho các vân thẳng cách nhau $\lambda/(2\alpha)$, với đường tiếp xúc tối.
 - Thấu kính bán kính $R$ đặt trên tấm phẳng tạo khe hở $d = r^2/(2R)$ và cho vân tròn Newton, tối ở $r_m = \sqrt{m\lambda R}$. Chính số đo của Newton cho $\lambda = \qty{572}{nm}$ và $r_{10} = \qty{3.64}{mm}$.
 - Lớp một phần tư bước sóng, $d = \lambda/(4n_\mathrm{c})$, làm hai lần phản xạ triệt tiêu nhau. Lớp này phản xạ $R = [(n_\mathrm{g} - n_\mathrm{c}^2)/(n_\mathrm{g} + n_\mathrm{c}^2)]^2$, bằng không khi $n_\mathrm{c} = \sqrt{n_\mathrm{g}}$. MgF₂ dày \qty{99.75}{nm} trên N-BK7 phản xạ 1,25 phần trăm ánh sáng lục, so với 4,24 phần trăm của thủy tinh không phủ.
+- Giao thoa kế Michelson tách sóng ở bản chia chùm thành hai nhánh vuông góc nhau. Hai gương của nó hoạt động như hai mặt của màng không khí độ dày $d$, với hiệu đường đi $2d\cos\theta$. Bản bù làm hai chùm đi qua cùng lượng thủy tinh.
+- Ánh sáng ở nhiều góc tạo ra vân tròn, sáng ở chỗ $2d\cos\theta = m\lambda$. Vân tròn thứ $p$ tính từ tâm sáng nằm ở $\theta_p = \sqrt{p\lambda/d}$: $4{,}6^\circ$ với $d = \qty{0.10}{mm}$ trong ánh sáng đỏ.
+- Gương dịch chuyển $x$ làm $N = 2x/\lambda$ vân đi qua tâm. Vậy số vân đo độ dài theo nửa bước sóng: 31,6 vân với \qty{10}{\micro m} ở \qty{632.8}{nm}. Cảm biến ánh sáng đọc được một phần của vân, xuống tới vài nanômét.
+- Ánh sáng trắng chỉ tạo ra vân ở chỗ hai nhánh bằng nhau trong khoảng một micrômét. Điều này tìm ra vị trí hai đường đi bằng nhau.
+- Michelson và Morley dự kiến độ dịch vân $N = 2L\beta^2/\lambda = 0{,}40$ khi quay $90^\circ$, với các nhánh \qty{11}{m} và tốc độ quỹ đạo của Trái Đất. Các vân phải dao động hai lần trong mỗi vòng quay với biên độ 0,20 vân.
+- Các số đọc năm 1887 trôi theo nhiệt độ nhưng không có dao động. Các phép khớp cho biên độ $0{,}008 \pm 0{,}007$ và $0{,}012 \pm 0{,}006$ vân, dưới khoảng 0,02 vân. Vậy tốc độ đi qua ête dưới khoảng \qty{9}{km/s}, và thuyết tương đối hẹp giải thích vì sao không thấy tốc độ nào.
+- Giao thoa kế Michelson tự làm tìm bước sóng của bút laser từ hệ số góc của $N$ theo độ dịch của vít. Nó tìm hệ số nở dài của nhôm, \qty{23e-6}{K^{-1}}, từ số vân khi thanh nguội đi.
 
 ## Kí hiệu
 
@@ -33,12 +40,21 @@ reviewed_by: ""
 | $\mathcal{V}$ | độ rõ của vân | @sec:ifr-two-beams |
 | $\Delta L_\mathrm{opt}$ | hiệu của hai quang lộ | @sec:ifr-two-beams |
 | $\ell_\mathrm{c}$ | độ dài kết hợp | @sec:ifr-two-beams |
-| $d$ | khoảng cách giữa hai khe; độ dày của màng | @sec:ifr-young |
-| $L$ | khoảng cách từ các khe tới màn | @sec:ifr-young |
+| $d$ | khoảng cách giữa hai khe; độ dày của màng; trong giao thoa kế Michelson, khoảng cách từ M1 tới ảnh M2′ | @sec:ifr-young |
+| $L$ | khoảng cách từ các khe tới màn; chiều dài của nhánh hoặc của thanh | @sec:ifr-young |
 | $\Delta y$ | khoảng vân trên màn | @sec:ifr-young |
 | $h$ | độ cao của khe phía trên gương Lloyd | @sec:ifr-young |
 | $\theta_\mathrm{t}$ | góc của ánh sáng bên trong màng | @sec:ifr-films |
-| $\alpha$ | góc của nêm | @sec:ifr-films |
+| $\alpha$ | góc của nêm; hệ số nở dài | @sec:ifr-films |
 | $R$ | độ phản xạ; trong vân tròn Newton, bán kính mặt cong của thấu kính | @sec:ifr-films |
 | $r_m$ | bán kính của vân tròn Newton tối bậc $m$ | @sec:ifr-films |
 | $n_\mathrm{c}$, $n_\mathrm{g}$ | chiết suất của lớp phủ và của thủy tinh bên dưới | @sec:ifr-films |
+| $\theta$ | góc của tia so với trục của các nhánh | @sec:ifr-michelson |
+| $m$ | bậc của vân | @sec:ifr-michelson |
+| $\theta_p$ | góc của vân tròn sáng thứ $p$ tính từ tâm | @sec:ifr-michelson |
+| $x$ | độ dịch chuyển của gương | @sec:ifr-michelson |
+| $N$ | số vân đi qua; độ dịch dự kiến của Michelson và Morley | @sec:ifr-michelson |
+| $v$, $\beta$ | tốc độ đi qua ête, và $\beta = v/c$ | @sec:ifr-michelson-morley |
+| $\varphi$ | góc giữa nhánh và chuyển động | @sec:ifr-michelson-morley |
+| $A$ | biên độ dao động của các vân | @sec:ifr-michelson-morley |
+| $T$ | nhiệt độ của thanh | @sec:ifr-michelson-lab |

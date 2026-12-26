@@ -1,0 +1,9 @@
+key: iapws2003unc
+type: standard
+title: "IAPWS AN1-03: Uncertainties in Enthalpy for the IAPWS Formulation 1995 and for the Industrial Formulation 1997"
+publisher: International Association for the Properties of Water and Steam
+year: 2003
+url: https://iapws.org/technical-guidance/release/Advise1
+accessed: 2026-12-24
+open: true
+note: "Figure 4 (p. 8) gives the uncertainty of the enthalpy of evaporation of water, 0.4 kJ/kg from the triple point to about 620 K. The back matter of T1 takes it for the latent heat at 20 °C and at 100 °C."

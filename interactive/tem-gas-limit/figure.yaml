@@ -1,0 +1,63 @@
+# T1, chapter 1, fig:tem-gas-limit. The reading of a constant-volume gas thermometer in a bath at 373.15 K, for five
+# gases, against the pressure of the filling at the triple point of water. A real gas reads T* = 373.15 (1 + (B(373) -
+# B(273)) p/(R 273.16)) K, with its second virial coefficient B from figs/T1/_t1_01.py. The start value is the filling
+# of 100 kPa, the last dots of the still picture figs/T1/t1-01-gas-limit.py.
+inputs:
+  - key: p
+    label:
+      en: "Pressure of the filling at the triple point (kPa)"
+      vi: "Áp suất nạp tại điểm ba (kPa)"
+    min: 5
+    max: 100
+    step: 5
+    start: 100
+  - key: k
+    label:
+      en: "Gas: 1 helium, 2 hydrogen, 3 nitrogen, 4 oxygen, 5 carbon dioxide"
+      vi: "Khí: 1 heli, 2 hydro, 3 nitơ, 4 oxy, 5 cacbon đioxit"
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+readout:
+  - key: T
+    label:
+      en: "Reading with this gas"
+      vi: "Số chỉ với khí này"
+    unit: "K"
+    digits: 3
+  - key: dif
+    label:
+      en: "Difference from the limit"
+      vi: "Độ lệch so với giới hạn"
+    unit: "K"
+    digits: 3
+  - key: spread
+    label:
+      en: "Spread of the five readings"
+      vi: "Khoảng cách giữa năm số chỉ"
+    unit: "K"
+    digits: 3
+say:
+  full:
+    en: "In one bath the five gases read temperatures up to {spread} K apart. Lower the filling and watch them."
+    vi: "Trong cùng một bể, năm khí cho các số chỉ cách nhau tới {spread} K. Hãy giảm lượng khí nạp và quan sát."
+  half:
+    en: "With less gas in the bulb the five readings are closer, {spread} K apart at most."
+    vi: "Khi bầu chứa ít khí hơn, năm số chỉ gần nhau hơn, cách nhau nhiều nhất {spread} K."
+  thin:
+    en: "With so little gas the five readings are only {spread} K apart. Their lines meet at 373.15 K at zero filling."
+    vi: "Với lượng khí ít như vậy, năm số chỉ cách nhau nhiều nhất {spread} K. Các đường của chúng gặp nhau tại 373,15 K khi lượng khí nạp bằng không."
+checks:
+  # carbon dioxide at 100 kPa: 373.15 (1 + 77e-6 x 1e5/2271.2) = 374.415 K
+  - in: {}
+    out: {T: 374.41509425060275, dif: 1.2650942506027718, spread: 1.273309148333965, say: full}
+  # nitrogen at 100 kPa: 373.424 K, as the first filling of ex:tem-gas-limit
+  - in: {k: 3}
+    out: {T: 373.4243775842216, dif: 0.27437758422161096, say: full}
+  # nitrogen at 50 kPa: 373.287 K, as the second filling of ex:tem-gas-limit
+  - in: {k: 3, p: 50}
+    out: {T: 373.2871887921108, dif: 0.13718879211080548, spread: 0.6366545741669825, say: half}
+  # helium reads a little low, and at 5 kPa the five gases almost agree
+  - in: {k: 1, p: 5}
+    out: {T: 373.1495892551134, dif: -0.00041074488655112873, spread: 0.06366545741667551, say: thin}

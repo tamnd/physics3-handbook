@@ -1485,6 +1485,30 @@ symbols:
     concept: convergence-test
     volume: F5/01-go-for-physicists
     local: true
+  - latex: 'N'
+    macro: ""
+    meaning: the number of commits in doubt at the start of a bisection
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: the number of runs of a bisection
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: '\bar{t}'
+    macro: ""
+    meaning: the mean of the intervals of free fall in the lab
+    concept: ""
+    volume: F5/01-go-for-physicists
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: the experimental standard deviation of the intervals of free fall
+    concept: experimental-standard-deviation
+    volume: F5/01-go-for-physicists
+    local: true
   - latex: 'f'
     macro: ""
     meaning: focal length of a lens

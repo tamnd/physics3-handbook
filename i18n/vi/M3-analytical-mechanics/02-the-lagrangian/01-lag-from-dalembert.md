@@ -1,7 +1,7 @@
 ---
 title: Từ d'Alembert đến Lagrange
 source: content/M3-analytical-mechanics/02-the-lagrangian/01-lag-from-dalembert.md
-source_hash: "e6d1e73c"
+source_hash: "437273b3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $$
 $$ {#eq:lag-lagrange-k}
 :::
 
-Đây là $n$ phương trình cho $n$ tọa độ. Chúng chứa động năng như một hàm của các $q$ và các $\dot q$, cùng các lực suy rộng của các lực tác dụng. Không có gia tốc của hạt nào xuất hiện, và không có phản lực liên kết nào. Các liên kết có thể chuyển động, vì @eq:cns-velocity cho phép một số hạng $\partial\mathbf{r}_i/\partial t$. Chúng phải là liên kết holonom, vì bước đến @eq:lag-inertia-q cần các $\delta q_j$ độc lập.
+Đây là $n$ phương trình cho $n$ tọa độ. Chúng chứa động năng như một hàm của các $q$ và các $\dot q$, cùng các lực suy rộng của các lực hoạt động. Không có gia tốc của hạt nào xuất hiện, và không có phản lực liên kết nào. Các liên kết có thể chuyển động, vì @eq:cns-velocity cho phép một số hạng $\partial\mathbf{r}_i/\partial t$. Chúng phải là liên kết holonom, vì bước đến @eq:lag-inertia-q cần các $\delta q_j$ độc lập.
 
 ::: example ex:lag-hoop-k (Hạt cườm trên vòng tính từ động năng)
 *Bài toán.* Tìm phương trình chuyển động của hạt cườm trên một vòng cố định từ @eq:lag-lagrange-k.
@@ -71,7 +71,7 @@ và @eq:lag-lagrange-k cho $mR^2\ddot\theta = -mgR\sin\theta$, tức là $\ddot\
 
 ## Hàm Lagrange
 
-Hầu hết các lực tác dụng trong cơ học đến từ một thế năng $U(q, t)$: trọng lực, lực lò xo, lực hấp dẫn giữa các vật. Với chúng, @sec:cns-virtual-work đã chỉ ra rằng $Q_j = -\partial U/\partial q_j$. Chuyển số hạng này sang vế trái của @eq:lag-lagrange-k. Vì $U$ không phụ thuộc các tốc độ biến thiên, $\partial U/\partial\dot q_j = 0$, và có thể đưa $U$ vào trong đạo hàm thứ nhất mà không mất gì. Định nghĩa **hàm Lagrange**
+Hầu hết các lực hoạt động trong cơ học đến từ một thế năng $U(q, t)$: trọng lực, lực lò xo, lực hấp dẫn giữa các vật. Với chúng, @sec:cns-virtual-work đã chỉ ra rằng $Q_j = -\partial U/\partial q_j$. Chuyển số hạng này sang vế trái của @eq:lag-lagrange-k. Vì $U$ không phụ thuộc các tốc độ biến thiên, $\partial U/\partial\dot q_j = 0$, và có thể đưa $U$ vào trong đạo hàm thứ nhất mà không mất gì. Định nghĩa **hàm Lagrange**
 
 $$
 \mathcal{L}(q, \dot q, t) = K - U .
@@ -83,15 +83,15 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial\mathcal{L}}{\partial\dot q_j} - \frac{\partial\mathcal{L}}{\partial q_j} = 0 , \qquad j = 1, \ldots, n .
 $$ {#eq:lag-euler-lagrange}
 
-Giờ đây một hàm vô hướng chứa toàn bộ chuyển động của hệ, và $n$ phương trình suy ra từ nó bằng phép lấy đạo hàm. @fig:lag-steps cho thấy mỗi bước giữ lại những gì. Các định luật Newton cần mọi hạt, mọi lực và mọi vectơ. Nguyên lí d'Alembert bỏ đi phản lực liên kết. Phương trình Lagrange bỏ luôn các vectơ, và giữ lại hai hàm vô hướng của các tọa độ. Vì sao là $K - U$, mà không phải năng lượng $K + U$? Dấu trừ đến từ việc chuyển $Q_j = -\partial U/\partial q_j$ sang vế trái, và Chương 3 cho nó một ý nghĩa riêng.
+Giờ đây một hàm vô hướng chứa toàn bộ chuyển động của hệ, và $n$ phương trình suy ra từ nó bằng phép lấy đạo hàm. @fig:lag-steps cho thấy mỗi bước giữ lại những gì. Các định luật Newton cần mọi hạt, mọi lực và mọi vectơ. Nguyên lí d'Alembert bỏ đi phản lực liên kết. Phương trình Lagrange bỏ luôn các vectơ, và giữ lại hai hàm vô hướng của các tọa độ.
 
 ::: figure fig:lag-steps {fig=m3-02-steps width=1}
 Ba con đường đến phương trình chuyển động. Các định luật Newton: $3N$ phương trình, với phản lực liên kết là ẩn số. Nguyên lí d'Alembert: $n$ phương trình, không có phản lực liên kết, nhưng có gia tốc của từng hạt. Phương trình Lagrange: $n$ phương trình từ một hàm duy nhất $\mathcal{L} = K - U$ của các tọa độ suy rộng và tốc độ biến thiên của chúng.
 :::
 
-Hàm Lagrange có đơn vị của năng lượng, nhưng nó không phải là năng lượng. Năng lượng là $K + U$. Dấu trừ của $K - U$ đến từ việc chuyển $Q_j$ sang vế trái, nên nó là chuyện ghi chép, không phải một phát biểu về năng lượng. Với một quả bóng ném thẳng lên, $K + U$ giữ nguyên trong suốt chuyến bay, còn $K - U$ giảm từ giá trị lúc ném xuống $-U$ ở đỉnh. Chương 3 cho $\mathcal{L}$ một ý nghĩa riêng.
+Vì sao là $K - U$, mà không phải năng lượng $K + U$? Hàm Lagrange có đơn vị của năng lượng, nhưng nó không phải là năng lượng. Dấu trừ của nó đến từ việc chuyển $Q_j = -\partial U/\partial q_j$ sang vế trái, nên đó là chuyện ghi chép, không phải một phát biểu về năng lượng. Với một quả bóng ném thẳng lên, $K + U$ giữ nguyên trong suốt chuyến bay, còn $K - U$ giảm từ giá trị lúc ném xuống $-U$ ở đỉnh. Chương 3 cho $\mathcal{L}$ một ý nghĩa riêng.
 
-Phép kiểm tra đầu tiên của công thức là một trường hợp bạn đã biết. Xét một hạt trong tọa độ Descartes, với $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2 + \dot z^2) - U(x, y, z)$. Khi đó $\partial\mathcal{L}/\partial\dot x = m\dot x$ và $\partial\mathcal{L}/\partial x = -\partial U/\partial x$, và @eq:lag-euler-lagrange cho $m\ddot x = -\partial U/\partial x$. Cùng với $y$ và $z$, đây là định luật II Newton, @eq:second-law, cho lực $-\nabla U$. Phương trình Lagrange không chứa vật lí mới. Chúng là định luật Newton ở một dạng đúng trong mọi hệ tọa độ.
+Phép kiểm tra đầu tiên của quy trình là một trường hợp bạn đã biết. Xét một hạt trong tọa độ Descartes, với $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2 + \dot z^2) - U(x, y, z)$. Khi đó $\partial\mathcal{L}/\partial\dot x = m\dot x$ và $\partial\mathcal{L}/\partial x = -\partial U/\partial x$, và @eq:lag-euler-lagrange cho $m\ddot x = -\partial U/\partial x$. Cùng với $y$ và $z$, đây là định luật II Newton, @eq:second-law, cho lực $-\nabla U$. Phương trình Lagrange không chứa vật lí mới. Chúng là định luật Newton ở một dạng đúng trong mọi hệ tọa độ.
 
 ::: example ex:lag-polar (Một hạt trong tọa độ cực)
 *Bài toán.* Một hạt chuyển động trong mặt phẳng dưới tác dụng của một lực xuyên tâm với thế năng $U(r)$ (@fig:lag-polar). Tìm các phương trình chuyển động của nó theo tọa độ cực $r$ và $\phi$.

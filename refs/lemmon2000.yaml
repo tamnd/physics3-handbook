@@ -1,0 +1,12 @@
+key: lemmon2000
+type: article
+authors: [Eric W. Lemmon, Richard T Jacobsen, Steven G. Penoncello, Daniel G. Friend]
+title: "Thermodynamic Properties of Air and Mixtures of Nitrogen, Argon, and Oxygen From 60 to 2000 K at Pressures to 2000 MPa"
+journal: Journal of Physical and Chemical Reference Data
+volume: 29
+number: 3
+year: 2000
+pages: 331-385
+doi: 10.1063/1.1285884
+open: false
+note: "The reference equation of state of dry air. Its stated uncertainty, at the level of two standard deviations, is 0.1 percent in density, 0.2 percent in the speed of sound and 1 percent in the heat capacities. The back matter of T1 takes from it the density, the heat capacities and the speed of sound of dry air at 20 °C and 101.325 kPa, and the molar mass 28.9586 g/mol."

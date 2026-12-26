@@ -61,7 +61,7 @@ Một con lắc kép có hai quả nặng bằng nhau khối lượng $m$ trên 
 :::
 
 ::: exercise exr:lag-crane {level=2 kind=context}
-Một cần trục giàn có xe con \qty{500}{kg} chạy trên ray, và một container \qty{2000}{kg} treo dưới nó \qty{10}{m}. Coi container là một chất điểm và dây cáp là một thanh nhẹ. (a) Tìm chu kì dao động nhỏ khi xe con lăn tự do, và khi bộ dẫn động giữ yên nó. (b) Vì sao người lái cần trục giữ phanh xe con khi tải đang đu đưa?
+Một cần trục cổng có xe con \qty{500}{kg} chạy trên ray, và một công-te-nơ \qty{2000}{kg} treo dưới nó \qty{10}{m}. Coi công-te-nơ là một chất điểm và dây cáp là một thanh nhẹ. (a) Tìm chu kì dao động nhỏ khi xe con lăn tự do, và khi bộ dẫn động giữ yên nó. (b) Vì sao người lái cần trục giữ phanh xe con khi tải đang đu đưa?
 :::
 
 ::: exercise exr:lag-push-bolt {level=2 kind=computation}
@@ -75,7 +75,7 @@ Một hạt cườm nằm trên một cái vòng bán kính \qty{0.10}{m} quay v
 :::
 
 ::: exercise exr:lag-governor {level=2 kind=context}
-Quả cầu của bộ điều tốc trong @ex:lag-hoop-rates nằm ở độ cao $h = R - g/\Omega^2$ so với điểm thấp nhất của nó. (a) Rút ra điều này từ $\cos\theta_\mathrm{b} = g/(R\Omega^2)$. (b) Tìm $\mathrm{d}h/\mathrm{d}\Omega$ ở $1{,}2\,\Omega_\mathrm{c}$ và ở $2\,\Omega_\mathrm{c}$. (c) Vòng trượt chuyển động cùng các quả cầu và điều khiển van. Ở tốc độ nào trong hai tốc độ trên bộ điều tốc giữ tốc độ chặt hơn, và vì sao khi đó nó phản ứng chậm hơn?
+Quả cầu của bộ điều tốc trong @ex:lag-hoop-rates nằm ở độ cao $h = R - g/\Omega^2$ so với điểm thấp nhất của nó. (a) Rút ra điều này từ $\cos\theta_\mathrm{b} = g/(R\Omega^2)$. (b) Tìm $\mathrm{d}h/\mathrm{d}\Omega$ ở $1{,}2\,\Omega_\mathrm{c}$ và ở $2\,\Omega_\mathrm{c}$. (c) Ống trượt chuyển động cùng các quả cầu và điều khiển van. Ở tốc độ nào trong hai tốc độ trên bộ điều tốc giữ tốc độ chặt hơn, và vì sao khi đó nó phản ứng chậm hơn?
 :::
 
 ## Lực liên kết từ nhân tử

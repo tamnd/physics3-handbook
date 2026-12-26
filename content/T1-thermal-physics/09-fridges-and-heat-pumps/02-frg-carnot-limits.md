@@ -22,6 +22,10 @@ Of each \qty{11.3}{J} that reach the house, \qty{1}{J} is the work and \qty{10.3
 The Carnot limits of @eq:sdl-fridge-limit and @eq:frg-hp-limit against the lift $T_\mathrm{h} - T_\mathrm{c}$, with $T_\mathrm{h} = \qty{294.15}{K}$. The two curves differ by 1 everywhere. The dots mark the house of @ex:frg-winter-limit, with a lift of \qty{26}{K}: 11.3 for the heat pump and 10.3 for the fridge.
 :::
 
+::: simulation sim:frg-cycle (The Carnot cycle run backward) {sim=cycle}
+The program `sims/T1/cycle` of Chapter 6 (@sim:eng-cycle) also runs the Carnot cycle of an ideal gas backward. It holds the warm side at \qty{293}{K} and moves the cold side from \qty{250}{K} up to \qty{290}{K}. For each one it adds up the work and the heats of the four steps and divides. With the cold side at \qty{250}{K} the gas takes in 5.81 joules of heat for each joule of work and gives out 6.81. At \qty{280}{K} the numbers are 21.5 and 22.5, and at \qty{290}{K} they are 96.7 and 97.7. The two always differ by 1, and they agree with @eq:sdl-fridge-limit and @eq:frg-hp-limit. The program writes them to the file `carnot.csv`.
+:::
+
 ## The lift that a machine sees
 
 A real heat pump faces a larger lift than the house and the air. Heat flows only from warmer to colder, so the fluid must be colder than the outside air to take heat from it. It must also be warmer than the water that it heats. In a typical air source heat pump the cold coils run about \qty{6}{K} below the air. The hot side runs about \qty{5}{K} above the water that flows out to the floors or the radiators of the house. @fig:frg-lifts shows the ladder of temperatures on a day at \qty{-5}{°C}.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.03pt" height="117.91pt" viewBox="0 0 191.03 117.91">
 <!-- figure r1-01-exr-swimmer from figs/R1/r1-01-exr-swimmer.py, function swimmer; fig:gal-exr-swimmer -->
-<metadata id="m3-figure">{"name": "r1-01-exr-swimmer", "source": "figs/R1/r1-01-exr-swimmer.py", "function": "swimmer", "labels": ["fig:gal-exr-swimmer"], "sha256": "0983b1cca1443bbb354dcfdaaeca87698ac6559c4e7503e45f9c93871a0f16ca", "alt": "A river 60 metres wide between two banks, flowing to the right at 0.75 metres per second. The point A is on the near bank, B straight across on the far bank, and C 60 metres upstream of A, to the left, on the near bank. Path 1 runs from A across to B and back; path 2 runs from A along the bank to C and back."}</metadata>
+<metadata id="m3-figure">{"name": "r1-01-exr-swimmer", "source": "figs/R1/r1-01-exr-swimmer.py", "function": "swimmer", "labels": ["fig:gal-exr-swimmer"], "sha256": "fdb0b90186f3a2859ce90caafb24addf3cc481c423397c2a366f2411fd36a273", "alt": "A river 60 metres wide between two banks, flowing to the right at 0.75 metres per second. The point A is on the near bank, B straight across on the far bank, and C 60 metres upstream of A, to the left, on the near bank. Path 1 runs from A across to B and back; path 2 runs from A along the bank to C and back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

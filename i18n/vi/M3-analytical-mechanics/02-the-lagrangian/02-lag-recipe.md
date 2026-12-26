@@ -10,7 +10,7 @@ Một xe trên đường ray cong, một người trượt ván trong lòng ch�
 
 ## Sáu bước
 
-Công thức vận hành như nhau cho mọi hệ có liên kết holonom mà các lực tác dụng đến từ một thế năng.
+Quy trình áp dụng như nhau cho mọi hệ có liên kết holonom mà các lực hoạt động đến từ một thế năng.
 
 1. Đếm số bậc tự do bằng @eq:cns-count, và chọn đúng chừng ấy tọa độ suy rộng $q_j$ phù hợp với các liên kết.
 2. Viết vị trí của từng hạt theo các tọa độ. Với một vật rắn, viết vị trí khối tâm và góc quay của nó.

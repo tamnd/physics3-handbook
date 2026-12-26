@@ -1,0 +1,10 @@
+key: mills2003
+type: inproceedings
+authors: [N. J. Mills, A. Gilchrist]
+title: Reassessing bicycle helmet impact protection
+booktitle: Proceedings of the International Research Council on the Biomechanics of Injury (IRCOBI) Conference, Lisbon
+year: 2003
+pages: "15-26"
+url: https://www.ircobi.org/wordpress/downloads/irc0111/2003/Session1/1.1.pdf
+open: true
+note: Drop tests and finite element models of bicycle helmets. A helmet on a flat anvil acts as a spring whose force grows as 2 pi R sigma times the crush, for a head of radius R and a foam of yield stress sigma. A Giro Targa helmet on a 4.7 kg headform at 5.4 m/s gave a slope of 253 N/mm and a peak of 132 g. EPS foam of 83 kg/m^3 yields near 1.0 MPa; a headform with a 4 mm scalp has a stiffness near 2.8 kN/mm. B1 Chapter 12 takes its helmet model and numbers from it.
