@@ -42,6 +42,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - T1 Thermal Physics, the uncertainty of the seven data sets (Part of #101): each `CITATION.md` in `data/T1/` now says how well its numbers are known. For the two sets of the NIST WebBook it is what the WebBook states for each fluid. The papers of Petit and Dulong and of Andrews, the EIA tables and HeatpumpMonitor.org give none for a number, and the note says so and tells what is known instead.
 - T1 Thermal Physics, the page budget (Part of #101), from the draft build of the whole volume: 8 pages of front matter as planned, 12 pages of back matter in place of 4, and 58 pages of solutions in place of 14. Chapter 3 has 36 pages in place of 34 and chapter 7 has 28 in place of 26. The volume has 552 pages.
 
+### Fixed
+
+- The records of the 14 figures of F3 chapter 10 (en, vi) that share a helper. The helper has the resistor name "R1" and also named the data folder, so phb took the new files of `data/R1/` as data of these figures and gave F003 for each. The CO2 data now has its own helper, `figs/F3/_f3_10_co2.py`. The pictures look the same.
+
 ## [0.1.24] - 2026-12-25
 
 ### Added
