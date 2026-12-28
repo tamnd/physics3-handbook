@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.85pt" height="153.74pt" viewBox="0 0 184.85 153.74">
 <!-- figure e3-11-exr-curtain from figs/E3/e3-11-exr-curtain.py, function curtain; fig:fop-exr-curtain -->
-<metadata id="m3-figure">{"name": "e3-11-exr-curtain", "source": "figs/E3/e3-11-exr-curtain.py", "function": "curtain", "labels": ["fig:fop-exr-curtain"], "sha256": "10e0de971606351f0d9c0501ac91e7e152f4b3ba691e7a2fbb4529204ebfede0", "alt": "A sketch of what the eye sees: a dark night sky with a bright yellow street lamp in the middle, labelled lamp. Around it a square grid of smaller yellow spots, seven by seven, evenly spaced in rows and columns. The spots next to the lamp are the brightest; they grow fainter outwards, and the corners of the grid fade into the dark."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-exr-curtain", "source": "figs/E3/e3-11-exr-curtain.py", "function": "curtain", "labels": ["fig:fop-exr-curtain"], "sha256": "7ec5c347eefa9139199518c18a7c0a0ebd046afaebc7619971ebf6e7bebce2c5", "alt": "A sketch of what the eye sees: a dark night sky with a bright yellow street lamp in the middle, labelled lamp. Around it a square grid of smaller yellow spots, seven by seven, evenly spaced in rows and columns. The spots next to the lamp are the brightest; they grow fainter outwards, and the corners of the grid fade into the dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

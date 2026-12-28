@@ -1,0 +1,101 @@
+# E3, chapter 11, fig:fop-lowpass. A card in the Fourier plane of a 4f system (f_1 = f_2 = 200 mm, red light of
+# 650 nm) and the image of the mesh of the chapter (period d = 0.10 mm, open squares 0.07 mm) that the passed dots
+# make (eq:fop-filter). Computed, not simulated. The dots lie at X, Y = 1.3 m, 1.3 n mm with the amplitudes c_m c_n of
+# the square-wave series (c_0 = 0.7, c_m = sin(0.7 pi m)/(pi m)), for |m|, |n| <= 6; the frame shows |m|, |n| <= 3.
+# The image is |sum c_m c_n e^{-i 2 pi (m x + n y)/d}|^2 over 4 x 4 periods, in a linear grey scale where 1 is the
+# top of the full mesh. The input k chooses a card, D sets the iris; the reader also taps dots to block or pass
+# them, and that choice lives in figure.js. f_c = D/(2 lambda f) (eq:fop-lowpass) is given for the iris only. At
+# the start values, k = 1 and D = 3.0 mm: f_c = 11.5 mm^-1, five dots pass, and the image keeps the period 0.10 mm
+# with soft edges, as panel (b) of the still figure.
+inputs:
+  - key: k
+    label:
+      en: "Card: 0 all pass, 1 iris, 2 slot along x, 3 slot along y, 4 slot along a diagonal, 5 dark spot, 6 clear"
+      vi: "Tấm chắn: 0 cho qua hết, 1 màn chắn sáng, 2 khe hở dọc x, 3 khe hở dọc y, 4 khe hở dọc đường chéo, 5 chấm tối, 6 chặn hết"
+    min: 0
+    max: 6
+    step: 1
+    start: 1
+  - key: D
+    label:
+      en: "Diameter of the iris <var>D</var> (mm)"
+      vi: "Đường kính màn chắn sáng <var>D</var> (milimét)"
+    min: 0.5
+    max: 9
+    step: 0.1
+    start: 3.0
+readout:
+  - key: fc
+    label:
+      en: "cut-off <var>f</var><sub>c</sub>"
+      vi: "tần số cắt <var>f</var><sub>c</sub>"
+    unit: "mm<sup>−1</sup>"
+    digits: 1
+  - key: pm
+    label:
+      en: "finest period 1/<var>f</var><sub>c</sub>"
+      vi: "chu kì nhỏ nhất 1/<var>f</var><sub>c</sub>"
+    unit: "mm"
+    digits: 3
+  - key: n
+    label:
+      en: "dots that pass, of 169"
+      vi: "số chấm đi qua, trên 169"
+    unit: ""
+    digits: 0
+  - key: top
+    label:
+      en: "brightest point of the image"
+      vi: "điểm sáng nhất của ảnh"
+    unit: ""
+    digits: 2
+say:
+  all:
+    en: "All the dots pass. The image is the sharp mesh, with a little ringing at the edges of the squares."
+    vi: "Mọi chấm đều đi qua. Ảnh là lưới sắc nét, có chút gợn sóng ở bờ các ô vuông."
+  uniform:
+    en: "Only the middle dot gets through. It is a plane wave, so the image is evenly lit, and the mesh is gone."
+    vi: "Chỉ chấm giữa đi qua. Nó là một sóng phẳng, nên ảnh được rọi đều, và lưới biến mất."
+  five:
+    en: "The middle dot and the four nearest pass. The dots next to the middle carry the period of the mesh, so the image keeps the period 0.10 mm, with soft edges."
+    vi: "Chấm giữa và bốn chấm gần nhất đi qua. Các chấm sát chấm giữa mang chu kì của lưới, nên ảnh giữ chu kì 0,10 mm, với bờ mờ."
+  iris:
+    en: "The iris passes the dots out to the cut-off. Detail finer than 1/f_c = {pm} mm is lost, and the edges grow soft."
+    vi: "Màn chắn sáng cho qua các chấm tới tần số cắt. Chi tiết mịn hơn 1/f_c = {pm} mm bị mất, và bờ trở nên mờ."
+  slotx:
+    en: "A slot along x passes only the middle row of dots. The image keeps the vertical lines only."
+    vi: "Khe hở dọc x chỉ cho qua hàng chấm ở giữa. Ảnh chỉ còn các vạch đứng."
+  sloty:
+    en: "A slot along y passes only the middle column of dots. The image keeps the horizontal lines only."
+    vi: "Khe hở dọc y chỉ cho qua cột chấm ở giữa. Ảnh chỉ còn các vạch ngang."
+  diag:
+    en: "A slot along a diagonal passes the dots with m = n. The lines of the image run at right angles to it, d/√2 = 0.071 mm apart."
+    vi: "Khe hở dọc đường chéo cho qua các chấm có m = n. Các vạch của ảnh vuông góc với nó, cách nhau d/√2 = 0,071 mm."
+  spot:
+    en: "The dark spot blocks only the middle dot, which takes 0.49 from the field everywhere. The squares and the wires come out about equally grey, and each square shows as a dark outline."
+    vi: "Chấm tối chỉ chặn chấm giữa, làm trường giảm 0,49 ở mọi nơi. Ô vuông và dây lưới xám gần như nhau, và mỗi ô vuông chỉ còn là một đường viền tối."
+  clear:
+    en: "The card blocks every dot, so the screen is dark. Tap a dot to let it through."
+    vi: "Tấm chắn chặn mọi chấm, nên màn tối. Chạm vào một chấm để cho nó đi qua."
+  mine:
+    en: "You chose the dots. The image is built from the {n} dots that pass, and from nothing else."
+    vi: "Bạn tự chọn các chấm. Ảnh được dựng từ {n} chấm đi qua, và chỉ từ chúng."
+checks:
+  - in: {k: 1, D: 3.0}
+    out: {fc: 11.538461538461538, pm: 0.08666666666666667, n: 5, per: 0.1, X1: 1.3, Xd: 1.8384776310850237, say: five}
+  - in: {k: 1, D: 2.0}
+    out: {fc: 7.692307692307692, n: 1, per: null, rng: 0, say: uniform}
+  - in: {k: 0}
+    out: {fc: null, pm: 0, n: 169, per: 0.1, top: 1, say: all}
+  - in: {k: 1, D: 9.0}
+    out: {fc: 34.61538461538461, n: 37, say: iris}
+  - in: {k: 2}
+    out: {n: 13, per: 0.1, say: slotx}
+  - in: {k: 3}
+    out: {n: 13, per: null, say: sloty}
+  - in: {k: 4}
+    out: {n: 13, per: 0.1, say: diag}
+  - in: {k: 5}
+    out: {n: 168, say: spot}
+  - in: {k: 6}
+    out: {n: 0, top: 0, say: clear}

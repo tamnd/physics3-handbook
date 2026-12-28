@@ -70,3 +70,44 @@ def key(c, x, y, entries, step=0.22, length=0.35):
         yy = y - k * step
         c.path([(x, yy), (x + length, yy)], color=color, width=style.CURVE, dash=dash)
         c.label((x + length, yy), name, pos="right", gap=2)
+
+
+# ---------------------------------------------------------------------------------------------- part 2 (imaging)
+# bar_c(m): the field coefficient of the order m of a grating of equal bars, t = 1 for |x'| < d/4 (open half the
+# period): 1/2 at m = 0 and sin(m pi/2)/(m pi) else, so 1/pi at m = 1, 0 at the even orders, -1/(3 pi) at m = 3.
+# bar_image(u, ms): the irradiance |sum over the orders ms of c_m exp(-i 2 pi m u)|^2 at u = x/d, in units of the
+# irradiance of the light with no grating. mtf(u): the transfer function of a round pupil with no faults,
+# (2/pi)[acos u - u sqrt(1 - u^2)] for u = f_x/f_c < 1 and 0 above. lens_outline(): a biconvex outline.
+
+
+def bar_c(m):
+    """The field of the order m of a grating of equal bars, open for |x'| < d/4."""
+    if m == 0:
+        return 0.5
+    return 0.0 if m % 2 == 0 else (-1) ** ((abs(m) - 1) // 2) / (abs(m) * math.pi)
+
+
+def bar_image(u, ms):
+    """The irradiance |sum of c_m exp(-i 2 pi m u)|^2 of the orders ms at u = x/d."""
+    u = np.asarray(u, float)
+    s = sum(bar_c(m) * np.exp(-2j * math.pi * m * u) for m in ms)
+    return np.abs(s) ** 2
+
+
+def mtf(u):
+    """The transfer function of a round pupil with no faults at u = f_x/f_c."""
+    u = np.clip(np.asarray(u, float), 0.0, 1.0)
+    return 2 / math.pi * (np.arccos(u) - u * np.sqrt(1 - u * u))
+
+
+def lens_outline(c, x, r, t=0.16, fill="accent!15"):
+    """A biconvex outline of half-height r and half-thickness t at x."""
+    ys = np.linspace(-r, r, 41)
+    bulge = t * (1 - (ys / r) ** 2)
+    pts = [(x + b, y) for b, y in zip(bulge, ys, strict=True)]
+    pts += [(x - b, y) for b, y in zip(bulge[::-1], ys[::-1], strict=True)]
+    c.path(pts, color="accent", width=style.CTRL, closed=True, fill=fill)
+
+
+assert abs(bar_c(1) - 1 / math.pi) < 1e-15 and bar_c(2) == 0 and abs(bar_c(3) + 1 / (3 * math.pi)) < 1e-15
+assert abs(float(mtf(0.0)) - 1) < 1e-15 and float(mtf(1.0)) == 0

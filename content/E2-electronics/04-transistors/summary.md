@@ -15,6 +15,14 @@ title: Summary
 - The threshold of the 2N7000 lies between $\qty{0.8}{V}$ and $\qty{3.0}{V}$. At the threshold the part carries only $\qty{1}{mA}$. Well above it the channel is a resistance, $R_\mathrm{on}$, at most $\qty{5.3}{Ω}$ at $\qty{4.5}{V}$.
 - A MOSFET is a safe switch only at a gate voltage for which its data sheet gives $R_\mathrm{on}$. From a pin of $\qty{3.3}{V}$ the 2N7000 can switch an LED of $\qty{10}{mA}$, but not a fan of $\qty{200}{mA}$.
 - The gate is a capacitor of up to $\qty{50}{pF}$. A small resistor in series limits the rush of current, and a large one to the ground holds the gate off while the pin floats. The oxide breaks above $\qty{20}{V}$ or from a spark of static electricity.
+- An amplifier first needs a steady operating point in the active region, near the middle of the load line. One base resistor sets $I_\mathrm{B}$, and the spread of $\beta$ moves $I_\mathrm{C}$ threefold. A divider on the base and a resistor in the emitter set $I_\mathrm{E} = (V_\mathrm{Th} - V_\mathrm{BE})/(R_\mathrm{E} + R_\mathrm{Th}/(\beta + 1))$. From $\qty{9}{V}$ with $\qty{47}{kΩ}$, $\qty{10}{kΩ}$, $\qty{1.0}{kΩ}$ and $\qty{4.7}{kΩ}$ that is $\qty{0.85}{mA}$ to $\qty{0.90}{mA}$, with the collector near $\qty{4.9}{V}$.
+- The emitter resistor is negative feedback: a rise of the current raises the emitter and cuts the drive. It holds the point against $\beta$, the temperature and a sagging battery.
+- For small signals a transistor is a transconductance $g_\mathrm{m} = I_\mathrm{C}/V_\mathrm{T}$, $\qty{39}{mS}$ at $\qty{1}{mA}$ for every bipolar transistor. The base looks like $r_\pi = \beta/g_\mathrm{m}$, and the Early effect adds $r_\mathrm{o}$ at the collector.
+- A bypassed common-emitter stage has the gain $-g_\mathrm{m}(R_\mathrm{C} \parallel r_\mathrm{o})$, the steady drop across $R_\mathrm{C}$ in units of $V_\mathrm{T}$: $-155$ for the stage of the chapter. The output is upside down. Coupling and bypass capacitors set the low corners, the bypass the highest of them.
+- With an unbypassed $R_\mathrm{E}$ the gain is $-R_\mathrm{C}/(R_\mathrm{E} + 1/g_\mathrm{m})$, close to a ratio of resistors. Degeneration gives up gain and gets a gain that stays put, a larger input resistance and less distortion.
+- The exponential bends a sine. Its second harmonic is about $V/(4V_\mathrm{T})$ of the signal, 1 % at only $\qty{1}{mV}$ at the base. At the same output, degeneration divides it by $1 + g_\mathrm{m}R_\mathrm{E}$.
+- The swing is cut off by saturation below and by the current reaching zero above. The capacitance from the collector to the base acts $1 + |A|$ times larger, the Miller effect, and sets the high corner.
+- The lab builds a stage with a gain of 28 on a $\qty{9}{V}$ battery and measures it with the sound card. The gain is flat above a few hundred hertz, and a wire across the $\qty{100}{Ω}$ of degeneration raises the distortion about five times.
 
 ## Symbols
 
@@ -33,3 +41,8 @@ title: Summary
 | $V_\mathrm{DS}$ | the voltage from the drain to the source of a MOSFET | @sec:trn-mosfet |
 | $V_\mathrm{th}$ | the threshold voltage of a MOSFET | @sec:trn-mosfet |
 | $R_\mathrm{on}$ | the resistance of the channel of a MOSFET that is on | @sec:trn-mosfet |
+| $g_\mathrm{m}$ | the transconductance, $I_\mathrm{C}/V_\mathrm{T}$ | @sec:trn-small-signal |
+| $r_\pi$ | the small-signal resistance of the base, $\beta/g_\mathrm{m}$ | @sec:trn-small-signal |
+| $r_\mathrm{o}$ | the small-signal output resistance from the Early effect | @sec:trn-small-signal |
+| $A$ | the voltage gain of a stage, $v_\mathrm{out}/v_\mathrm{in}$ | @sec:trn-small-signal |
+| $\mathrm{HD}_2$ | the second-harmonic distortion | @sec:trn-limits |
