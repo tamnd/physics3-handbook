@@ -1,7 +1,7 @@
 ---
 title: Định luật hàm mũ
 source: content/E2-electronics/03-diodes/02-dio-shockley.md
-source_hash: "5d932621"
+source_hash: "d08c6c5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ Hãy vẽ dòng điện trên thang logarit, như ở @fig:dio-log-curve. Đư�
 ::: law law:dio-shockley (Định luật điốt) {lean="none: an empirical law with a fitted ideality factor; the evidence is the measured curve of each diode, as in the data sheet of the 1N4148"}
 Khi hiệu điện thế trên điốt là $V_\mathrm{D}$, dòng điện qua nó bằng
 $$ I_\mathrm{D} = I_\mathrm{S}\left(\mathrm{e}^{V_\mathrm{D}/(nV_\mathrm{T})} - 1\right) , \qquad V_\mathrm{T} = \frac{k_\mathrm{B}T}{e} , $$ {#eq:dio-shockley}
-trong đó $T$ là nhiệt độ của lớp chuyển tiếp và $V_\mathrm{T}$ là **điện áp nhiệt**. $I_\mathrm{S}$ là dòng bão hoà của điốt, còn **hệ số lí tưởng** $n$ là một số thuần tuý nằm giữa 1 và 2.
+trong đó $T$ là nhiệt độ của lớp chuyển tiếp và $V_\mathrm{T}$ là *điện áp nhiệt*. $I_\mathrm{S}$ là dòng bão hoà của điốt, còn **hệ số lí tưởng** $n$ là một số thuần tuý nằm giữa 1 và 2.
 :::
 
-Mỗi phần của định luật đều có ý nghĩa riêng. Điện áp nhiệt là năng lượng chuyển động nhiệt $k_\mathrm{B}T$ tính ra vôn: ở $\qty{25}{°C}$, nó bằng $\const{k_B} \times \qty{298.15}{K}/\const{e} = \qty{25.7}{mV}$. **Dòng bão hoà** $I_\mathrm{S}$ rất nhỏ, chỉ vài nanôampe với một điốt silic nhỏ, và nó quyết định vị trí của đường cong dọc theo trục hiệu điện thế. Hệ số lí tưởng $n$ quyết định độ dốc của đường cong. Với điện áp thuận vài phần mười vôn, hàm mũ rất lớn, và số hạng $-1$ không đáng kể. Với điện áp ngược lớn hơn vài lần $nV_\mathrm{T}$, hàm mũ gần bằng không, và dòng điện bằng $-I_\mathrm{S}$ dù hiệu điện thế là bao nhiêu. Đó là dòng ngược nhỏ của điốt, và cũng là lí do của cái tên "bão hoà".
+Mỗi phần của định luật đều có ý nghĩa riêng. Điện áp nhiệt là năng lượng chuyển động nhiệt $k_\mathrm{B}T$ tính ra vôn: ở $\qty{25}{°C}$, nó bằng $\const{k_B} \times \qty{298.15}{K}/\const{e} = \qty{25.7}{mV}$. *Dòng bão hoà* $I_\mathrm{S}$ rất nhỏ, chỉ vài nanôampe với một điốt silic nhỏ, và nó quyết định vị trí của đường cong dọc theo trục hiệu điện thế. Hệ số lí tưởng $n$ quyết định độ dốc của đường cong. Với điện áp thuận vài phần mười vôn, hàm mũ rất lớn, và số hạng $-1$ không đáng kể. Với điện áp ngược lớn hơn vài lần $nV_\mathrm{T}$, hàm mũ gần bằng không, và dòng điện bằng $-I_\mathrm{S}$ dù hiệu điện thế là bao nhiêu. Đó là dòng ngược nhỏ của điốt, và cũng là lí do của cái tên "bão hoà".
 
 Vì sao lại là hàm mũ? Hãy nhớ lại hàng rào thế ở @sec:dio-one-way. Các hạt tải điện ở mỗi bên lớp chuyển tiếp có năng lượng trải trên một khoảng rộng, và số hạt có năng lượng lớn hơn $E$ giảm theo $\mathrm{e}^{-E/(k_\mathrm{B}T)}$. Chỉ những hạt có năng lượng vượt quá đỉnh hàng rào mới đi qua được. Điện áp thuận $V_\mathrm{D}$ hạ hàng rào xuống một lượng $eV_\mathrm{D}$, nên số hạt đi qua được nhân lên $\mathrm{e}^{eV_\mathrm{D}/(k_\mathrm{B}T)} = \mathrm{e}^{V_\mathrm{D}/V_\mathrm{T}}$ lần. Dòng hạt theo chiều ngược lại không phụ thuộc vào hiệu điện thế, và nó cho số hạng $-I_\mathrm{S}$. William Shockley tính ra điều này năm 1949 và được $n = 1$ [@shockley1949]. Trong điốt thật, một số hạt tải điện gặp nhau rồi cùng mất đi ngay trong vùng nghèo, và phần dòng điện đó tăng theo $\mathrm{e}^{V_\mathrm{D}/(2V_\mathrm{T})}$. Vì vậy điốt thật có $n$ nằm giữa 1 và 2, và giá trị này được tìm bằng cách khớp với đường đặc trưng. Với 1N4148, phép khớp ở @fig:dio-log-curve cho $n = 2{,}0$.
 
@@ -54,7 +54,7 @@ Câu cuối của phần kiểm tra đáng được xem lại. Dòng ngược c�
 
 Nhiều mạch giữ điốt ở một dòng điện không đổi và chồng lên đó một thay đổi nhỏ. Điốt làm gì với thay đổi ấy? Chương 1 đã hứa trước câu trả lời: gần một điểm làm việc, hãy thay đường cong bằng tiếp tuyến của nó (@fig:dio-small-signal). Độ dốc của @eq:dio-shockley là
 $$ \frac{\mathrm{d}I_\mathrm{D}}{\mathrm{d}V_\mathrm{D}} = \frac{I_\mathrm{S}}{nV_\mathrm{T}}\,\mathrm{e}^{V_\mathrm{D}/(nV_\mathrm{T})} \approx \frac{I_\mathrm{D}}{nV_\mathrm{T}} , \qquad\text{nên}\qquad r_\mathrm{d} = \frac{nV_\mathrm{T}}{I_\mathrm{D}} . $$ {#eq:dio-rd}
-Với các thay đổi nhỏ, điốt hoạt động như một điện trở $r_\mathrm{d}$, gọi là **điện trở động**. Nó chỉ phụ thuộc vào dòng điện và vào $n$, không phụ thuộc vào kích thước hay hãng sản xuất điốt. Một điốt 1N4148 ở $\qty{1}{mA}$, với $n = 2{,}0$, có $r_\mathrm{d} = \qty{51}{Ω}$, còn ở $\qty{10}{mA}$ thì có $\qty{5.1}{Ω}$. Đường thẳng của mô hình thứ ba ở @sec:dio-one-way có $r = \qty{12}{Ω}$. Đó là độ dốc của một dây cung nối hai điểm cách xa nhau; còn $r_\mathrm{d}$ là độ dốc tại một điểm.
+Với các thay đổi nhỏ, điốt hoạt động như một điện trở $r_\mathrm{d}$, gọi là *điện trở động*. Nó chỉ phụ thuộc vào dòng điện và vào $n$, không phụ thuộc vào kích thước hay hãng sản xuất điốt. Một điốt 1N4148 ở $\qty{1}{mA}$, với $n = 2{,}0$, có $r_\mathrm{d} = \qty{51}{Ω}$, còn ở $\qty{10}{mA}$ thì có $\qty{5.1}{Ω}$. Đường thẳng của mô hình thứ ba ở @sec:dio-one-way có $r = \qty{12}{Ω}$. Đó là độ dốc của một dây cung nối hai điểm cách xa nhau; còn $r_\mathrm{d}$ là độ dốc tại một điểm.
 
 ::: example ex:dio-small-signal (Điốt giữ hiệu điện thế ổn định)
 *Bài toán.* Một điốt 1N4148 được cấp điện từ nguồn $\qty{5.0}{V}$ qua điện trở $\qty{4.3}{kΩ}$. Hiệu điện thế nguồn tăng thêm $\qty{0.50}{V}$. Hiệu điện thế trên điốt thay đổi bao nhiêu?

@@ -1,7 +1,7 @@
 ---
 title: Chiếc van cho dòng điện
 source: content/E2-electronics/03-diodes/01-dio-one-way.md
-source_hash: "2f4f8416"
+source_hash: "ba06d845"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Săm xe đạp có một cái van cho không khí đi vào và giữ không cho 
 
 ## Hai chân và một chiều
 
-::: figure fig:dio-valve {fig=e2-03-valve width=0.9}
+::: figure fig:dio-valve {fig=e2-03-valve width=1}
 (a) Điốt 1N4148, một điốt nhỏ vỏ thuỷ tinh dài khoảng $\qty{3.4}{mm}$, có vạch đen ở một đầu. Kí hiệu của nó là một tam giác chỉ từ anốt sang catốt, có một vạch ngang ở catốt, về phía vạch đen. (b) Điốt mắc nối tiếp với bóng đèn và bộ pin $\qty{4.5}{V}$. Mắc theo một chiều, tam giác hướng theo dòng điện, đèn sáng. Mắc theo chiều kia, không có dòng điện và đèn tắt.
 :::
 
-Điốt có hai chân. Một chân là **anốt**, chân kia là **catốt**, và một vạch in trên thân điốt đánh dấu catốt (@fig:dio-valve (a)). Kí hiệu là một tam giác chỉ theo chiều mà dòng điện được phép đi, với một vạch ngang ở đỉnh. Hãy mắc điốt nối tiếp với bóng đèn và bộ pin $\qty{4.5}{V}$ (@fig:dio-valve (b)). Khi anốt quay về phía cực dương, đèn sáng; khi đảo chiều điốt, đèn tắt. Ta nói điốt được **phân cực thuận** trong trường hợp đầu và **phân cực ngược** trong trường hợp sau.
+Điốt có hai chân. Một chân là *anốt*, chân kia là *catốt*, và một vạch in trên thân điốt đánh dấu catốt (@fig:dio-valve (a)). Kí hiệu là một tam giác chỉ theo chiều mà dòng điện được phép đi, với một vạch ngang ở đỉnh. Hãy mắc điốt nối tiếp với bóng đèn và bộ pin $\qty{4.5}{V}$ (@fig:dio-valve (b)). Khi anốt quay về phía cực dương, đèn sáng; khi đảo chiều điốt, đèn tắt. Ta nói điốt được *phân cực thuận* trong trường hợp đầu và *phân cực ngược* trong trường hợp sau.
 
 ::: definition def:dio-diode (Điốt)
 **Điốt** là linh kiện có hai cực, anốt và catốt. Nó cho dòng điện lớn đi qua khi anốt dương hơn catốt vài phần mười vôn, và chỉ cho dòng rất nhỏ khi hiệu điện thế có dấu ngược lại. Dòng điện $I_\mathrm{D}$ của điốt được tính theo chiều từ anốt qua điốt đến catốt. Hiệu điện thế $V_\mathrm{D}$ của điốt là điện thế của anốt trừ điện thế của catốt.
@@ -42,11 +42,11 @@ Không thể giải một mạch có điốt bằng định luật Ohm. Nhưng p
 Ba mô hình của 1N4148, mỗi mô hình vẽ chồng lên đường đặc trưng của điốt ở @fig:dio-curve, vẽ nhạt. (a) Điốt lí tưởng: một công tắc đóng với dòng thuận, một công tắc mở với điện áp ngược. (b) Sụt áp cố định: không có dòng điện dưới $V_\mathrm{F} = \qty{0.7}{V}$, và dòng thuận bao nhiêu cũng ở $V_\mathrm{F}$. (c) Sụt áp kèm điện trở: một đường thẳng qua các điểm ở $\qty{1}{mA}$ và $\qty{10}{mA}$, có độ dốc $1/r$, với $r = \qty{12}{Ω}$. Nó cắt trục tại $V_0 = \qty{0.61}{V}$.
 :::
 
-**Điốt lí tưởng** là một công tắc (@fig:dio-models (a)). Với dòng thuận, nó là một đoạn dây dẫn, $V_\mathrm{D} = 0$. Với điện áp ngược, nó là mạch hở, $I_\mathrm{D} = 0$. Mô hình này tốt khi các hiệu điện thế khác trong mạch cỡ hàng chục vôn. Khi đó vài phần mười vôn trên điốt không đáng kể.
+*Điốt lí tưởng* là một công tắc (@fig:dio-models (a)). Với dòng thuận, nó là một đoạn dây dẫn, $V_\mathrm{D} = 0$. Với điện áp ngược, nó là mạch hở, $I_\mathrm{D} = 0$. Mô hình này tốt khi các hiệu điện thế khác trong mạch cỡ hàng chục vôn. Khi đó vài phần mười vôn trên điốt không đáng kể.
 
-**Sụt áp cố định** giữ nguyên công tắc và thêm một hiệu điện thế (@fig:dio-models (b)). Khi điốt dẫn, hiệu điện thế trên nó là $V_\mathrm{F}$, điện áp thuận, khoảng $\qty{0.6}{V}$ đến $\qty{0.7}{V}$ với một điốt silic nhỏ. Khi hiệu điện thế lẽ ra nhỏ hơn $V_\mathrm{F}$, dòng điện bằng không. Đây là mô hình mà phần lớn kĩ sư dùng trước tiên, và nó đúng đến khoảng $\qty{0.1}{V}$ trong một khoảng dòng điện rộng.
+*Sụt áp cố định* giữ nguyên công tắc và thêm một hiệu điện thế (@fig:dio-models (b)). Khi điốt dẫn, hiệu điện thế trên nó là $V_\mathrm{F}$, điện áp thuận, khoảng $\qty{0.6}{V}$ đến $\qty{0.7}{V}$ với một điốt silic nhỏ. Khi hiệu điện thế lẽ ra nhỏ hơn $V_\mathrm{F}$, dòng điện bằng không. Đây là mô hình mà phần lớn kĩ sư dùng trước tiên, và nó đúng đến khoảng $\qty{0.1}{V}$ trong một khoảng dòng điện rộng.
 
-**Sụt áp kèm điện trở** thay đường đặc trưng bằng một đường thẳng đi qua hai điểm của nó (@fig:dio-models (c)): $V_\mathrm{D} = V_0 + I_\mathrm{D}r$ với $I_\mathrm{D} > 0$. Qua các điểm ở $\qty{1}{mA}$ và $\qty{10}{mA}$, đường này có $r = (\qty{0.73}{V} - \qty{0.62}{V})/\qty{9}{mA} = \qty{12}{Ω}$ và $V_0 = \qty{0.61}{V}$. Giữa hai điểm đó, mô hình đúng đến vài milivôn. Ra ngoài khoảng ấy, nó nhanh chóng hỏng: ở $\qty{100}{mA}$ nó cho $\qty{1.8}{V}$ thay vì $\qty{0.87}{V}$. Vậy mỗi mô hình gắn với một khoảng dòng điện, và độ dốc $r$ không phải điện trở của điốt. Nó thuộc về hai điểm mà bạn đã chọn.
+*Sụt áp kèm điện trở* thay đường đặc trưng bằng một đường thẳng đi qua hai điểm của nó (@fig:dio-models (c)): $V_\mathrm{D} = V_0 + I_\mathrm{D}r$ với $I_\mathrm{D} > 0$. Qua các điểm ở $\qty{1}{mA}$ và $\qty{10}{mA}$, đường này có $r = (\qty{0.73}{V} - \qty{0.62}{V})/\qty{9}{mA} = \qty{12}{Ω}$ và $V_0 = \qty{0.61}{V}$. Giữa hai điểm đó, mô hình đúng đến vài milivôn. Ra ngoài khoảng ấy, nó nhanh chóng hỏng: ở $\qty{100}{mA}$ nó cho $\qty{1.8}{V}$ thay vì $\qty{0.87}{V}$. Vậy mỗi mô hình gắn với một khoảng dòng điện, và độ dốc $r$ không phải điện trở của điốt. Nó thuộc về hai điểm mà bạn đã chọn.
 
 ::: example ex:dio-load-line (Điốt nối nguồn 5 V qua điện trở 1 kΩ)
 *Bài toán.* Một điốt 1N4148 mắc nối tiếp với điện trở $\qty{1.0}{kΩ}$ vào nguồn $\qty{5.0}{V}$, phân cực thuận. Tìm dòng điện theo từng mô hình trong ba mô hình, và theo đường đặc trưng của điốt. Rồi làm lại với nguồn $\qty{1.5}{V}$ và điện trở $\qty{100}{Ω}$.
@@ -70,9 +70,9 @@ Vì sao một mẩu silic chỉ cho dòng điện đi theo một chiều? Câu t
 Lớp chuyển tiếp pn, không theo tỉ lệ. (a) Khi không có hiệu điện thế: phía p có các lỗ trống, vẽ bằng vòng tròn rỗng; phía n có các êlectron tự do, vẽ bằng chấm. Giữa hai phía là một vùng nghèo mỏng, không có hạt tải điện tự do. Ở đó, điện tích cố định của các nguyên tử tạp chất, âm ở phía p và dương ở phía n, tạo ra một điện trường. (b) Phân cực thuận: vùng nghèo mỏng hơn, hàng rào thế thấp hơn, và các hạt tải điện đi qua. (c) Phân cực ngược: vùng nghèo rộng hơn, hàng rào thế cao hơn, và hầu như không hạt tải điện nào đi qua.
 :::
 
-Silic tinh khiết có rất ít hạt tải điện tự do. Pha thêm một lượng phốtpho rất nhỏ, thường chưa tới một nguyên tử trong một triệu, thì mỗi nguyên tử phốtpho cho một êlectron tự do: silic trở thành **loại n**. Nếu pha bo thay cho phốtpho, mỗi nguyên tử bo lấy một êlectron của các nguyên tử bên cạnh. Nó để lại một chỗ thiếu êlectron, tức một lỗ trống, chuyển động như một điện tích dương, như ở E1: silic trở thành **loại p**. Điốt là một tinh thể silic, loại p ở một đầu và loại n ở đầu kia. Chỗ hai loại gặp nhau là **lớp chuyển tiếp pn**.
+Silic tinh khiết có rất ít hạt tải điện tự do. Pha thêm một lượng phốtpho rất nhỏ, thường chưa tới một nguyên tử trong một triệu, thì mỗi nguyên tử phốtpho cho một êlectron tự do: silic trở thành *loại n*. Nếu pha bo thay cho phốtpho, mỗi nguyên tử bo lấy một êlectron của các nguyên tử bên cạnh. Nó để lại một chỗ thiếu êlectron, tức một lỗ trống, chuyển động như một điện tích dương, như ở E1: silic trở thành *loại p*. Điốt là một tinh thể silic, loại p ở một đầu và loại n ở đầu kia. Chỗ hai loại gặp nhau là *lớp chuyển tiếp pn*.
 
-Tại lớp chuyển tiếp, êlectron từ phía n khuếch tán sang phía p và lấp các lỗ trống ở đó, còn lỗ trống khuếch tán theo chiều ngược lại. Kết quả là một lớp mỏng, dày chưa tới một micrômét, không có hạt tải điện tự do, gọi là **vùng nghèo**. Điện tích cố định của các nguyên tử tạp chất ở lại trong lớp này: âm ở phía p, dương ở phía n. Điện trường của chúng đẩy êlectron về phía n và lỗ trống về phía p. Ở trạng thái cân bằng, điện trường chặn được sự khuếch tán, và hạt tải điện cần năng lượng khoảng $\qty{0.7}{eV}$ để vượt qua hàng rào thế giữa hai phía lớp chuyển tiếp.
+Tại lớp chuyển tiếp, êlectron từ phía n khuếch tán sang phía p và lấp các lỗ trống ở đó, còn lỗ trống khuếch tán theo chiều ngược lại. Kết quả là một lớp mỏng, dày chưa tới một micrômét, không có hạt tải điện tự do, gọi là *vùng nghèo*. Điện tích cố định của các nguyên tử tạp chất ở lại trong lớp này: âm ở phía p, dương ở phía n. Điện trường của chúng đẩy êlectron về phía n và lỗ trống về phía p. Ở trạng thái cân bằng, điện trường chặn được sự khuếch tán, và hạt tải điện cần năng lượng khoảng $\qty{0.7}{eV}$ để vượt qua hàng rào thế giữa hai phía lớp chuyển tiếp.
 
 Điện áp thuận hạ thấp hàng rào thế. Năng lượng của các hạt tải điện trải ra trong một khoảng do nhiệt độ quyết định, và chỉ số ít hạt ở đầu trên của khoảng đó vượt qua được. Mỗi lần hàng rào hạ xuống một chút, số hạt vượt qua lại tăng lên rất nhiều. Đó là lí do dòng điện tăng nhanh như vậy theo hiệu điện thế, và mục sau sẽ nói điều này một cách chính xác. Điện áp ngược nâng hàng rào thế lên, và vùng nghèo rộng ra. Giờ hầu như không hạt tải điện nào vượt qua được, chỉ số ít hạt do nhiệt sinh ra ngay trong lớp chuyển tiếp là đi qua. Chúng tạo nên dòng ngược nhỏ, vài nanôampe ở điốt 1N4148. Khi điện áp ngược đủ lớn, điện trường trong lớp chuyển tiếp tăng tốc hạt tải điện mạnh đến mức mỗi hạt đánh bật ra thêm nhiều hạt khác. Khi đó dòng điện tăng vọt ngay. Đây là hiện tượng đánh thủng ghi trong bảng thông số, và nửa sau của chương dùng nó một cách có chủ ý.
 

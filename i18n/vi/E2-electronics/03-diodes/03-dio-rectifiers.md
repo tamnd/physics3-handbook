@@ -1,7 +1,7 @@
 ---
 title: Mạch chỉnh lưu
 source: content/E2-electronics/03-diodes/03-dio-rectifiers.md
-source_hash: "692fb53c"
+source_hash: "ad0fc9d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,11 @@ Mạch chỉnh lưu nửa chu kì. (a) Nguồn hình sin biên độ $V_\mathrm{
 
 Mạch chỉnh lưu đơn giản nhất là một điốt mắc nối tiếp với tải (@fig:dio-half-wave (a)). Khi nguồn dương hơn $V_\mathrm{F}$, điốt dẫn, và tải nhận hiệu điện thế nguồn trừ đi sụt áp. Khi nguồn âm, điốt chặn, và tải không nhận được gì (@fig:dio-half-wave (b)). Hiệu điện thế ra chỉ có một dấu và có giá trị trung bình khác không. Đồng hồ ở thang điện áp một chiều đọc giá trị trung bình ấy; với điốt lí tưởng, nó bằng $V_\mathrm{p}/\pi$. Ở đây ta được khoảng $\qty{4}{V}$ từ nguồn $\qty{9.0}{V}$ hiệu dụng.
 
-**Mạch chỉnh lưu nửa chu kì** bỏ đi một nửa mỗi chu kì, và phần giữ lại đến thành từng bướu, năm mươi lần mỗi giây. Điốt của nó còn phải chịu toàn bộ điện áp ngược. Trong mỗi nửa chu kì âm, cả hiệu điện thế nguồn $V_\mathrm{p}$ đặt ngược lên điốt. Khi có tụ điện mắc song song với tải, như ở phần dưới, con số này lên gần $2V_\mathrm{p}$. Bảng thông số cho điện áp ngược cực đại, với 1N4148 là $\qty{75}{V}$, và điốt chỉnh lưu cần một khoảng dự phòng trên giá trị đỉnh.
+*Mạch chỉnh lưu nửa chu kì* bỏ đi một nửa mỗi chu kì, và phần giữ lại đến thành từng bướu, năm mươi lần mỗi giây. Điốt của nó còn phải chịu toàn bộ điện áp ngược. Trong mỗi nửa chu kì âm, cả hiệu điện thế nguồn $V_\mathrm{p}$ đặt ngược lên điốt. Khi có tụ điện mắc song song với tải, như ở phần dưới, con số này lên gần $2V_\mathrm{p}$. Bảng thông số cho điện áp ngược cực đại, với 1N4148 là $\qty{75}{V}$, và điốt chỉnh lưu cần một khoảng dự phòng trên giá trị đỉnh.
 
 ## Chỉnh lưu hai nửa chu kì và mạch cầu
 
-Muốn dùng cả hai nửa chu kì, ta phải lật nửa âm lên. **Mạch chỉnh lưu cầu** làm việc đó bằng bốn điốt (@fig:dio-bridge). Trong nửa chu kì dương, dòng điện rời đầu trên của nguồn, qua một điốt tới đầu trên của tải. Nó đi xuống qua tải rồi trở về qua điốt thứ hai. Trong nửa chu kì âm, hai điốt kia dẫn, và dòng điện qua tải theo đúng chiều như trước. Vậy tải nhận $\lvert v\rvert$, độ lớn hiệu điện thế nguồn, trừ đi hai sụt áp, vì trong mỗi nửa chu kì dòng điện đi qua hai điốt.
+Muốn dùng cả hai nửa chu kì, ta phải lật nửa âm lên. *Mạch chỉnh lưu cầu* làm việc đó bằng bốn điốt (@fig:dio-bridge). Trong nửa chu kì dương, dòng điện rời đầu trên của nguồn, qua một điốt tới đầu trên của tải. Nó đi xuống qua tải rồi trở về qua điốt thứ hai. Trong nửa chu kì âm, hai điốt kia dẫn, và dòng điện qua tải theo đúng chiều như trước. Vậy tải nhận $\lvert v\rvert$, độ lớn hiệu điện thế nguồn, trừ đi hai sụt áp, vì trong mỗi nửa chu kì dòng điện đi qua hai điốt.
 
 ::: figure fig:dio-bridge {fig=e2-03-bridge width=1}
 Mạch chỉnh lưu cầu: bốn điốt, nguồn $v$ và tải $R_\mathrm{L}$. (a) Khi đầu trên của nguồn dương, hai điốt dẫn, vẽ đậm, và dòng điện chạy xuống qua tải. (b) Khi đầu dưới dương, hai điốt kia dẫn, và dòng điện vẫn chạy xuống qua tải. Trong mỗi nửa chu kì, dòng điện đi qua hai điốt, còn hai điốt không dẫn thì mỗi chiếc chịu điện áp ngược $V_\mathrm{p}$.
@@ -32,11 +32,11 @@ Mạch chỉnh lưu cầu: bốn điốt, nguồn $v$ và tải $R_\mathrm{L}$. 
 Hiệu điện thế ra của mạch chỉnh lưu cầu, không có tụ điện, trong $\qty{40}{ms}$. (a) Nguồn, biên độ $\qty{12.7}{V}$, tần số $\qty{50}{Hz}$. (b) Hiệu điện thế trên tải: bằng $\lvert v\rvert - 2V_\mathrm{F}$ khi độ lớn của nguồn trên $2V_\mathrm{F}$, và bằng không quanh mỗi lần nguồn đổi dấu. Cứ $\qty{10}{ms}$ có một bướu, với đỉnh $\qty{10.7}{V}$.
 :::
 
-Hiệu điện thế ra của mạch cầu là một chuỗi bướu, giờ là một trăm bướu mỗi giây (@fig:dio-rectified). Giá trị trung bình của nó gần gấp đôi của mạch chỉnh lưu nửa chu kì. Khoảng trống giữa các bướu ngắn, chỉ nằm quanh các lần qua không. Một thiết kế cũ hơn, **mạch chỉnh lưu hai nửa chu kì** dùng biến áp có điểm giữa, đạt cùng kết quả chỉ với hai điốt. Biến áp của nó có một đầu ra ở chính giữa cuộn thứ cấp. Mỗi điốt phục vụ một nửa cuộn thứ cấp, và chỉ mất một sụt áp. Nhưng mỗi nửa cuộn dây chỉ làm việc một nửa thời gian. Ngày nay hầu hết các mạch chỉnh lưu là mạch cầu, và cầu bốn điốt được bán thành một linh kiện có bốn chân.
+Hiệu điện thế ra của mạch cầu là một chuỗi bướu, giờ là một trăm bướu mỗi giây (@fig:dio-rectified). Giá trị trung bình của nó gần gấp đôi của mạch chỉnh lưu nửa chu kì. Khoảng trống giữa các bướu ngắn, chỉ nằm quanh các lần qua không. Một thiết kế cũ hơn, *mạch chỉnh lưu hai nửa chu kì* dùng biến áp có điểm giữa, đạt cùng kết quả chỉ với hai điốt. Biến áp của nó có một đầu ra ở chính giữa cuộn thứ cấp. Mỗi điốt phục vụ một nửa cuộn thứ cấp, và chỉ mất một sụt áp. Nhưng mỗi nửa cuộn dây chỉ làm việc một nửa thời gian. Ngày nay hầu hết các mạch chỉnh lưu là mạch cầu, và cầu bốn điốt được bán thành một linh kiện có bốn chân.
 
 ## Tụ lọc
 
-Một chuỗi bướu vẫn chưa phải là hiệu điện thế ổn định. Hãy mắc một tụ điện lớn song song với tải. Gần mỗi đỉnh, các điốt dẫn và nạp tụ tới giá trị đỉnh. Sau đó nguồn giảm xuống, các điốt chặn, và một mình tụ điện cấp điện cho tải đến tận đỉnh sau (@fig:dio-ripple (a)). Giữa hai đỉnh, tụ phóng điện một chút. Hiệu điện thế ra là một hiệu điện thế ổn định có hình răng cưa nhỏ chồng lên, gọi là **điện áp gợn sóng**, hay gọn hơn là gợn sóng.
+Một chuỗi bướu vẫn chưa phải là hiệu điện thế ổn định. Hãy mắc một tụ điện lớn song song với tải. Gần mỗi đỉnh, các điốt dẫn và nạp tụ tới giá trị đỉnh. Sau đó nguồn giảm xuống, các điốt chặn, và chỉ còn tụ điện cấp điện cho tải đến tận đỉnh sau (@fig:dio-ripple (a)). Giữa hai đỉnh, tụ phóng điện một chút. Hiệu điện thế ra là một hiệu điện thế ổn định có hình răng cưa nhỏ chồng lên, gọi là **điện áp gợn sóng**, hay gọn hơn là gợn sóng.
 
 ::: figure fig:dio-ripple {fig=e2-03-ripple width=1}
 Mạch chỉnh lưu cầu từ nguồn $\qty{9.0}{V}$ hiệu dụng, với $C = \qty{1000}{\mu F}$ và dòng tải không đổi $\qty{100}{mA}$, tính từng bước với sụt áp cố định $\qty{1.0}{V}$. (a) Hiệu điện thế trên tụ, nét đậm, phủ lên các bướu $\lvert v\rvert - 2V_\mathrm{F}$, nét mảnh: tụ được nạp tới $\qty{10.7}{V}$ ở mỗi đỉnh và giảm $\qty{0.88}{V}$ trước đỉnh sau. (b) Dòng điện qua các điốt: một xung dài khoảng $\qty{1.2}{ms}$ gần mỗi đỉnh, và bằng không giữa các xung. Với nguồn không có điện trở trong, xung đạt tới $\qty{1.6}{A}$.
