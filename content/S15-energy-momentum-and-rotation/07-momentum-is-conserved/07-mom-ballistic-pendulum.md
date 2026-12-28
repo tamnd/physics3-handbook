@@ -14,7 +14,7 @@ The two stages of a ballistic pendulum, with the positive direction to the right
 
 *The hit.* Take the ball and the block as the system. The ball sticks in the block, so this is a sticky collision (@sec:mom-sticky). The hit is so short that the block has not yet moved away from below the pivot. The string still pulls straight up, so no external force acts along the line of the hit. Momentum along that line is conserved, and by @eq:mom-sticky the block moves off at
 $$ v' = \frac{m}{m+M}\,v . $$
-Kinetic energy is not conserved. The block keeps only the share $m/(m+M)$ of it, and the rest goes into the wood.
+Kinetic energy is not conserved: the block keeps only the share $m/(m+M)$ of it, and the rest goes into the wood.
 
 *The swing.* Now take the block, the ball and the Earth as the system. The pull of the string and the weight give a net force, so momentum is not conserved. But the string pulls at right angles to the motion and does no work. If we leave out the drag of the air, mechanical energy is conserved (@eq:cen-conservation). The block rises by $h$, so as in @sec:cen-pendulum, $v' = \sqrt{2gh}$. The two stages together give the speed of the ball:
 $$ v = \frac{m+M}{m}\sqrt{2gh} . $$ {#eq:mom-ballistic}
@@ -23,7 +23,7 @@ The method replaces a fast flight that no one can time with a slow swing that an
 
 ## Robins's pendulum
 
-Robins described his machine in *New Principles of Gunnery* [@robins1742, Prop. VIII], @fig:mom-robins. An iron pendulum hung by an axis from a frame of poles. A thick piece of wood on its lower part caught the ball. A narrow ribbon, fixed to the bottom of the pendulum, passed between two steel edges that a screw pressed together. The swing pulled out a length of ribbon, and that length is the chord $c$ of the arc.
+Robins described his machine in *New Principles of Gunnery* [@robins1742, Proposition VIII], @fig:mom-robins. An iron pendulum hung by an axis from a frame of poles. A thick piece of wood on its lower part caught the ball. A narrow ribbon, fixed to the bottom of the pendulum, passed between two steel edges that a screw pressed together. The swing pulled out a length of ribbon, and that length is the chord $c$ of the arc.
 
 ::: figure fig:mom-robins {fig=s15-07-robins width=0.8}
 A sketch of Robins's pendulum, after his words, not a copy of his plate. The dashed outline is the pendulum at the top of its swing. Look at the ribbon: the length that the swing pulls through the steel edges is the chord $c$.
@@ -37,7 +37,7 @@ Robins fired a musket ball of a twelfth of a pound. The iron swings about its ax
 
 Inputs: $m = \qty{0.03780}{kg}$; $M = \qty{19.065}{kg}$; $L = \qty{1.6764}{m}$; $c = \qty{0.4064}{m}$; $g = \const{g}$.
 
-Estimate: the factor $(m+M)/m$ is about 500, and a swing of a few centimetres needs about \qty{1}{m/s}. So $v$ is near \qty{500}{m/s}.
+Estimate: the factor $(m+M)/m$ is about 500, and a swing of a few centimetres needs about \qty{1}{m/s}, so $v$ is near \qty{500}{m/s}.
 
 *The swing.* The block rose by
 $$ h = \frac{c^2}{2L} = \qty{0.04926}{m} , $$
@@ -48,7 +48,7 @@ $$ v = \frac{m+M}{m}\,v' = \qty{497}{m/s} . $$
 
 Units: $\sqrt{\mathrm{m/s^2} \times \mathrm{m}} = \mathrm{m/s}$, and the factor has no unit.
 
-Check: a block of no mass gives $v = \sqrt{2gh}$, the speed of a ball thrown up to the height $h$. Robins found 1641 feet per second, about \qty{500}{m/s}, because he rounded the swing up to 3¼ feet per second. Ours is about 1630 feet per second. The ball brought \qty{4.67}{kJ}, and the swing had only \qty{9.23}{J}, the share $1/505.4$. Energy across the hit would give \qty{22.1}{m/s}, more than twenty times too small.
+Check: a block of no mass gives $v = \sqrt{2gh}$, the speed of a ball thrown up to the height $h$. Ours is about 1630 feet per second, and Robins found 1641, about \qty{500}{m/s}, because he rounded the swing up to 3¼ feet per second. The ball brought \qty{4.67}{kJ}, and the swing had only \qty{9.23}{J}, the share $1/505.4$. Energy across the hit would give \qty{22.1}{m/s}, more than twenty times too small.
 :::
 
 ::: check chk:mom-ballistic-pendulum

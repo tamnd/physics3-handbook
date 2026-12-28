@@ -49,7 +49,7 @@ title: Solutions
 2. Take the direction of skater A as positive. Then $v_B' = -(\qty{60}{kg} / \qty{40}{kg}) \times \qty{1.0}{m/s} = \qty{-1.5}{m/s}$. Skater A has $\tfrac12 \times \qty{60}{kg} \times (\qty{1.0}{m/s})^2 = \qty{30}{J}$, and skater B has $\tfrac12 \times \qty{40}{kg} \times (\qty{1.5}{m/s})^2 = \qty{45}{J}$. The lighter skater gets more of the kinetic energy.
 3. The rocket pushes its hot gas backward, and the gas pushes the rocket forward. The gas carries momentum backward, so the rocket gains the same momentum forward. Nothing outside takes part, so the rocket needs no air to push on.
 4. Take east as positive. The total momentum stays zero, so $v_2' = -(\qty{0.20}{kg} / \qty{0.30}{kg}) \times \qty{30}{m/s} = \qty{-20}{m/s}$. The other piece flies west at \qty{20}{m/s}.
-5. The mass goes as the density, so $M = (1500/2400) \times \qty{4.5e9}{kg} = \qty{2.8e9}{kg}$. Then $\Delta v = \qty{3.45e6}{kg m/s} / \qty{2.8e9}{kg} = \qty{1.23}{mm/s}$, and the measured change is $2.70/1.23 = 2.2$ times this. Even with a light Dimorphos, the ejecta more than double the push.
+5. The mass goes as the density, so it is $(1500/2400) \times \qty{4.5e9}{kg} = \qty{2.8e9}{kg}$. Then $\Delta v = \qty{3.45e6}{kg m/s} / \qty{2.8e9}{kg} = \qty{1.23}{mm/s}$, and the measured change is $2.70/1.23 = 2.2$ times this. Even with a light Dimorphos, the ejecta more than double the push.
 :::
 
 ::: answer chk:mom-two-dimensions

@@ -102,7 +102,7 @@ CHK = {
 }
 
 # ------------------------------------------------------------------------------------------- the drawings
-TH_DRAW = 35.0      # the swing in fig:mom-ballistic, larger than Robins's 14 degrees so that h can be seen
+TH_DRAW = 40.0      # the swing in fig:mom-ballistic, larger than Robins's 14 degrees so that h can be seen
 PHI_DRAW = 16.0     # the swing in fig:mom-robins
 assert TH_DRAW > R_TH and PHI_DRAW > R_TH
 
