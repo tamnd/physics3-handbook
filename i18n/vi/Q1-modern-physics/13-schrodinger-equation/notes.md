@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/13-schrodinger-equation/notes.md
-source_hash: "42d116e6"
+source_hash: "6e6d17ba"
 translator: agent
 reviewed_by: ""
 ---

@@ -53,5 +53,5 @@ def dyes(a, b):
     h.curve(box, 2, 15, color="ink", width=style.VECTOR, dash="dashed", n=200)
     for j, lam in zip(JS, EX):
         h.point(j, lam, color="accent", r=1.8)
-    b.text(h(11, box(11)), "box", pos="left", size="footnotesize")
+    b.text(h(8, box(11)), "box", pos="left", size="footnotesize")
     b.caption = "polyenes"

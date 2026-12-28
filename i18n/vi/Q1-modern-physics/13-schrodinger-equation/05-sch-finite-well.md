@@ -1,7 +1,7 @@
 ---
 title: Giếng thế hữu hạn và hiệu ứng đường hầm
 source: content/Q1-modern-physics/13-schrodinger-equation/05-sch-finite-well.md
-source_hash: "1e0e8eee"
+source_hash: "503e4c53"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Tỉ lệ số hạt đi qua được là hệ số truyền qua $T$. Lời gi�
 $$
 T \approx 16\,\frac{E}{U_0}\left(1 - \frac{E}{U_0}\right)e^{-2\kappa a}, \qquad \kappa = \frac{\sqrt{2m(U_0 - E)}}{\hbar}.
 $$ {#eq:sch-tunnel}
-Quy tắc này cần $\kappa a \gg 1$, tức là sóng đã giảm rất nhiều khi ở trong hàng rào. Khi đó hàm mũ quyết định độ lớn của $T$, còn thừa số phía trước, nhiều nhất bằng 4, chỉ chỉnh lại nó. Biên độ giảm đi $e^{-\kappa a}$ lần khi qua hàng rào, và $T$ là bình phương của tỉ số ấy.
+Quy tắc này cần $\kappa a \gg 1$, tức là sóng đã giảm rất nhiều khi ở trong hàng rào. Khi đó hàm mũ quyết định độ lớn của $T$, còn thừa số phía trước, nhiều nhất bằng 4, chỉ chỉnh lại nó. Khi qua hàng rào, biên độ được nhân với $e^{-\kappa a}$, và $T$ là bình phương của thừa số ấy.
 
 ::: example ex:sch-tunnel-electron (Một electron xuyên qua hàng rào)
 Một electron có $E = \qty{1.0}{eV}$ gặp một hàng rào cao $\qty{2.0}{eV}$ và dày $\qty{1.0}{nm}$. Tìm tỉ lệ số electron đi qua. Điều gì thay đổi nếu hàng rào dày $\qty{0.50}{nm}$, và nếu thay electron bằng proton?
@@ -103,7 +103,7 @@ Với sáu đồng vị chẵn của @fig:dcy-geiger-nuttall, mô hình không c
 
 Một electron trong kim loại cần công thoát $\phi$, vài electronvôn, để rời khỏi nó (@sec:pho-einstein-equation). Giữa một mũi kim loại và một mặt kim loại, khe chân không là một hàng rào cao cỡ $\phi$. Đặt một hiệu điện thế nhỏ qua khe rộng vài phần mười nanômét, các electron sẽ xuyên qua. Dòng điện tuân theo $e^{-2\kappa a}$, với $a$ là bề rộng của khe.
 
-Với $\phi = \qty{4.5}{eV}$, công thoát của vonfram, $1/\kappa = \qty{0.092}{nm}$. Khe rộng thêm $\qty{0.1}{nm}$ thì dòng giảm 8,8 lần, và khe thay đổi $\qty{0.01}{nm}$ thì dòng thay đổi một phần tư. Gerd Binnig, Heinrich Rohrer và cộng sự đo được sự giảm dốc này năm 1982 [@binnig1982]. Sau đó họ cho một mũi nhọn quét trên một bề mặt và giữ dòng không đổi bằng cách nâng hạ mũi kim. Chuyển động của mũi kim vẽ lại các nguyên tử trên bề mặt. Binnig và Rohrer cùng nhận giải Nobel Vật lí năm 1986 cho chiếc kính hiển vi này.
+Với $\phi = \qty{4.5}{eV}$, công thoát của vonfram, $1/\kappa = \qty{0.092}{nm}$. Khe rộng thêm $\qty{0.1}{nm}$ thì dòng giảm 8,8 lần, và khe thay đổi $\qty{0.01}{nm}$ thì dòng thay đổi một phần tư. Gerd Binnig, Heinrich Rohrer và cộng sự đo được sự giảm dốc này năm 1982 [@binnig1982]. Sau đó họ cho một mũi nhọn quét trên một bề mặt và giữ dòng không đổi bằng cách nâng hạ mũi kim. Chuyển động của mũi kim vẽ lại các nguyên tử trên bề mặt. Binnig và Rohrer cùng nhận một nửa giải Nobel Vật lí năm 1986 cho chiếc kính hiển vi này. Nửa còn lại thuộc về Ernst Ruska, người chế tạo kính hiển vi điện tử.
 
 ::: check chk:sch-finite-well
 1. Mức thấp nhất của giếng hữu hạn nằm trên hay dưới mức thấp nhất của hộp cùng bề rộng?

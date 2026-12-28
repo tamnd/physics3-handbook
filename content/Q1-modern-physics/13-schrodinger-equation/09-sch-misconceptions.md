@@ -17,7 +17,7 @@ The levels of the box are $n^2h^2/(8mL^2)$ with $n = 1, 2, 3, \ldots$, and the l
 :::
 
 ::: misconception mis:sch-node-crossing (The particle in the state $n = 2$ must cross the node to get from one half of the box to the other)
-In the state $n = 2$ the density is zero in the middle of the box and the same in both halves (@sec:sch-box). The picture of a particle that runs across the node assumes a path, and Born's rule gives none. It gives the chance of finding the particle in each place, and that chance does not change in time in a stationary state. Measurements in the state $n = 2$ find the particle in the left half half the time and in the right half half the time, and least often close to the node.
+In the state $n = 2$ the density is zero in the middle of the box and the same in both halves (@sec:sch-box). The picture of a particle that runs across the node assumes a path, and Born's rule gives none. It gives the chance of finding the particle in each place, and that chance does not change in time in a stationary state. Measurements in the state $n = 2$ find the particle in the left half as often as in the right half, and least often close to the node.
 :::
 
 ::: misconception mis:sch-tunnel-energy (In tunnelling the particle borrows energy to cross the barrier)

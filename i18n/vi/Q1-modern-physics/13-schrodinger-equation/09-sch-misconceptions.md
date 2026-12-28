@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/13-schrodinger-equation/09-sch-misconceptions.md
-source_hash: "cfd68515"
+source_hash: "46f8f03f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Các mức của hộp là $n^2h^2/(8mL^2)$ với $n = 1, 2, 3, \ldots$, và m�
 :::
 
 ::: misconception mis:sch-node-crossing (Hạt ở trạng thái $n = 2$ phải đi qua nút để sang từ nửa hộp này sang nửa kia)
-Ở trạng thái $n = 2$, mật độ bằng không tại giữa hộp và như nhau ở hai nửa (@sec:sch-box). Hình ảnh một hạt chạy qua nút giả định có một quỹ đạo, mà quy tắc Born không cho quỹ đạo nào. Nó cho khả năng tìm thấy hạt ở mỗi chỗ, và ở trạng thái dừng khả năng ấy không đổi theo thời gian. Các phép đo ở trạng thái $n = 2$ tìm thấy hạt ở nửa trái một nửa số lần và ở nửa phải một nửa số lần, còn ít gặp nhất là ở sát nút.
+Ở trạng thái $n = 2$, mật độ bằng không tại giữa hộp và như nhau ở hai nửa (@sec:sch-box). Hình ảnh một hạt chạy qua nút giả định có một quỹ đạo, mà quy tắc Born không cho quỹ đạo nào. Nó cho khả năng tìm thấy hạt ở mỗi chỗ, và ở trạng thái dừng khả năng ấy không đổi theo thời gian. Các phép đo ở trạng thái $n = 2$ tìm thấy hạt ở nửa trái cũng nhiều như ở nửa phải, và ít gặp nhất ở sát nút.
 :::
 
 ::: misconception mis:sch-tunnel-energy (Trong hiệu ứng đường hầm, hạt vay năng lượng để vượt qua hàng rào)

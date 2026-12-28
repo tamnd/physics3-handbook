@@ -99,7 +99,7 @@ For the six even isotopes of @fig:dcy-geiger-nuttall the model, with no fitted n
 
 An electron in a metal needs the work function $\phi$, a few electronvolts, to leave it (@sec:pho-einstein-equation). Between a metal tip and a metal surface a gap of vacuum is a barrier of height about $\phi$. Put a small voltage across a gap of a few tenths of a nanometre, and electrons tunnel across. The current follows $e^{-2\kappa a}$, where $a$ is the width of the gap.
 
-For $\phi = \qty{4.5}{eV}$, the work function of tungsten, $1/\kappa = \qty{0.092}{nm}$. A gap wider by $\qty{0.1}{nm}$ cuts the current by a factor of 8.8, and a change of $\qty{0.01}{nm}$ changes it by a quarter. Gerd Binnig, Heinrich Rohrer and co-workers measured this steep fall in 1982 [@binnig1982]. They then moved a sharp tip across a surface and kept the current fixed by moving the tip up and down. The motion of the tip traces the atoms of the surface. Binnig and Rohrer shared the Nobel Prize in Physics for 1986 for this microscope.
+For $\phi = \qty{4.5}{eV}$, the work function of tungsten, $1/\kappa = \qty{0.092}{nm}$. A gap wider by $\qty{0.1}{nm}$ cuts the current by a factor of 8.8, and a change of $\qty{0.01}{nm}$ changes it by a quarter. Gerd Binnig, Heinrich Rohrer and co-workers measured this steep fall in 1982 [@binnig1982]. They then moved a sharp tip across a surface and kept the current fixed by moving the tip up and down. The motion of the tip traces the atoms of the surface. Binnig and Rohrer received one half of the Nobel Prize in Physics for 1986 for this microscope. The other half went to Ernst Ruska for the electron microscope.
 
 ::: check chk:sch-finite-well
 1. Does the lowest level of a finite well lie above or below the lowest level of the box of the same width?

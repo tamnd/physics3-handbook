@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.82pt" height="161.44pt" viewBox="0 0 372.82 161.44">
 <!-- figure q1-13-dyes from figs/Q1/q1-13-dyes.py, function dyes; fig:sch-dyes -->
-<metadata id="m3-figure">{"name": "q1-13-dyes", "source": "figs/Q1/q1-13-dyes.py", "function": "dyes", "labels": ["fig:sch-dyes"], "sha256": "76ee449b4830e6a26f9c4e4d731529f5950fef3b679552e7831faf401748545f", "sidecar": "a95d7bc928c5e970fb8f9e370c2124b90999f8783fe874bd5ce7c37f88317abb", "alt": "Two graphs. Graph a: the box length in nanometres, from 0.6 to 1.8, against the number k of extra units, from 0 to 3. Four dots lie on a straight line that rises from 0.81 to 1.57. Graph b: the wavelength in nanometres, from 0 to 2000, against the number of double bonds, from 2 to 15. Eight dots for the measured polyenes rise slowly from 217 to 504 and level off. A dashed line for the box model rises steeply from 325 to about 2000."}</metadata>
+<metadata id="m3-figure">{"name": "q1-13-dyes", "source": "figs/Q1/q1-13-dyes.py", "function": "dyes", "labels": ["fig:sch-dyes"], "sha256": "57a7f673dc996dfd532869026acc91858ba14b789049f56e3ceaa54e87fcba92", "sidecar": "a95d7bc928c5e970fb8f9e370c2124b90999f8783fe874bd5ce7c37f88317abb", "alt": "Two graphs. Graph a: the box length in nanometres, from 0.6 to 1.8, against the number k of extra units, from 0 to 3. Four dots lie on a straight line that rises from 0.81 to 1.57. Graph b: the wavelength in nanometres, from 0 to 2000, against the number of double bonds, from 2 to 15. Eight dots for the measured polyenes rise slowly from 217 to 504 and level off. A dashed line for the box model rises steeply from 325 to about 2000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -298,9 +298,9 @@
 <use xlink:href="#glyph-2-8" x="364.219" y="123.333"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="291.986" y="54.723"/>
-<use xlink:href="#glyph-2-17" x="296.793" y="54.723"/>
-<use xlink:href="#glyph-2-18" x="301.297" y="54.723"/>
+<use xlink:href="#glyph-2-16" x="265.093" y="54.723"/>
+<use xlink:href="#glyph-2-17" x="269.901" y="54.723"/>
+<use xlink:href="#glyph-2-18" x="274.404" y="54.723"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="258.522" y="153.498"/>
