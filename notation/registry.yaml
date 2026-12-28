@@ -1553,6 +1553,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the bound on the error of the central difference'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the incident field'
@@ -4302,6 +4305,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the speed of the sprinter'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the speed of a ball with the same energy at the same place'
@@ -4397,6 +4403,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'a point between the nodes in a Taylor remainder'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: '$ka$ in a finite well'
@@ -4427,6 +4436,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the step of a difference'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the Planck constant; in Section 3, the first index of a set of planes'
@@ -10212,6 +10224,47 @@ symbols:
   - latex: '\hat S_k'
     macro: '\hat S_k'
     meaning: 'the partial sum held after $k$ terms'
+    volume: F5
+  # F5 chapter 4, Derivatives and interpolation
+  - latex: 'D_+'
+    macro: 'D_+'
+    meaning: 'the forward difference'
+    volume: F5
+  - latex: 'D_-'
+    macro: 'D_-'
+    meaning: 'the backward difference'
+    volume: F5
+  - latex: 'D_0'
+    macro: 'D_0'
+    meaning: 'the central difference'
+    volume: F5
+  - latex: 'D^2'
+    macro: 'D^2'
+    meaning: 'the central second difference'
+    volume: F5
+  - latex: 'u(t)'
+    macro: 'u(t)'
+    meaning: 'the standard uncertainty of a split time'
+    volume: F5
+  - latex: 'E_+'
+    macro: 'E_+'
+    meaning: 'the bound on the error of the forward difference'
+    volume: F5
+  - latex: 'h_+'
+    macro: 'h_+'
+    meaning: 'the best step of the forward difference'
+    volume: F5
+  - latex: 'h_0'
+    macro: 'h_0'
+    meaning: 'the best step of the central difference'
+    volume: F5
+  - latex: 'c_j'
+    macro: 'c_j'
+    meaning: 'the constant of the term in $h^{2j}$ of the central error'
+    volume: F5
+  - latex: 'T_{i,j}'
+    macro: 'T_{i,j}'
+    meaning: 'the entry in row $i$ and column $j$ of Richardson''s table'
     volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'
