@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/02-stationary-states/solutions.md
-source_hash: "1fb5c7e7"
+source_hash: "9f56369f"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Bạn cũng thấy được câu (c) trong @eq:sst-beat. Ở đó chỉ có $E_2
 :::
 
 ::: answer exr:sst-push
-(a) Khi vách dịch ra một đoạn $\mathrm{d}a$, electron thực hiện công $F\,\mathrm{d}a$, và năng lượng của nó giảm đi một lượng bằng công ấy. Vậy $F = -\mathrm{d}E_1/\mathrm{d}a$. Vì $E_1 \propto 1/a^2$, lực này là $2E_1/a = \qty{1.2e-10}{N}$. (b) Mỗi lần va chạm làm động lượng thay đổi $2mv$, và cứ sau thời gian $2a/v$ lại có một lần va chạm. Lực trung bình là $mv^2/a = 2K/a$. (c) $E_1$ còn một phần tư, nên phần mất đi là $\tfrac34 \times \qty{0.376}{eV} = \qty{0.28}{eV}$. (d) Ở đó, vách đã đi mất trước khi hàm sóng kịp thay đổi. Mật độ tại vách bằng không, nên trong lúc vách nhảy không có gì đẩy nó, và không có công nào được thực hiện.
+(a) Khi vách dịch ra một đoạn $\mathrm{d}a$, electron thực hiện công $F\,\mathrm{d}a$, và năng lượng của nó giảm đi một lượng bằng công ấy. Vậy $F = -\mathrm{d}E_1/\mathrm{d}a$. Vì $E_1 \propto 1/a^2$, lực này là $2E_1/a = \qty{1.2e-10}{N}$. (b) Mỗi lần va chạm làm động lượng thay đổi $2mv$, và cứ sau thời gian $2a/v$ lại có một lần va chạm. Lực trung bình là $mv^2/a = 2K/a$. (c) $E_1$ còn một phần tư, nên phần mất đi là $\tfrac34 \times \qty{0.376}{eV} = \qty{0.28}{eV}$. (d) Ở đó, vách đã đi mất trước khi hàm sóng kịp thay đổi. Từ lúc ấy electron không còn đẩy vách nữa, nên nó không thực hiện công nào lên vách.
 :::
 
 ::: solution exr:sst-push
