@@ -19,7 +19,7 @@ RIM = [next(y for y in Y if passed(gap(y), 530) <= 1 - (i + 0.5) / SHADES) for i
 ALT = ("Panel a: a dark spot on a light ground, an ellipse that is wider than high. It is black in the middle and "
        "gets lighter little by little. A bar gives the scale of half a millimetre. Panel b: the reflected part from "
        "0 to 1 against the distance from 0 to 1.2 millimetres. Both curves start at 0 and rise to 1. The solid "
-       "curve, blue, crosses the dashed line of one half at 0.40, and the dashed curve, red, at 0.47.")
+       "curve, blue, crosses the line of one half at 0.40, and the dashed curve, red, at 0.47.")
 
 
 @figure("q2-03-lab-spot", size=(FULL, 2.6), panels=2, alt=ALT)

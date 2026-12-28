@@ -127,7 +127,7 @@ trong đó $v$ là tốc độ của hạt này so với hạt kia. (b) Tìm $G$
 ## Những electron rời kim loại
 
 ::: exercise exr:tnl-scan (Đọc một đường quét) {level=2 kind=data}
-Một đầu dò đi trên một kim loại ở độ cao không đổi, và người ta ghi lại dòng điện, @fig:tnl-ex-scan. Công thoát là $\qty{4.5}{eV}$. (a) Các nguyên tử cách nhau bao xa? (b) Ở ngay trên một nguyên tử, bề mặt cao hơn ở giữa hai nguyên tử bao nhiêu? (c) Ở giữa đường quét, đầu dò đi qua mép của một lớp nguyên tử. Bên nào cao hơn, và cao hơn bao nhiêu? (d) Vì sao người ta vẽ dòng điện theo thang lôgarit?
+Một đầu dò đi trên một kim loại ở độ cao không đổi, và người ta ghi lại dòng điện, @fig:tnl-ex-scan. Công thoát là $\qty{4.5}{eV}$. (a) Các nguyên tử cách nhau bao xa? (b) Ở ngay trên một nguyên tử, bề mặt cao hơn ở giữa hai nguyên tử bao nhiêu? (c) Ở giữa đường quét, đầu dò đi qua mép của một lớp nguyên tử. Bên nào cao hơn, và cao hơn bao nhiêu? (d) Vì sao người ta vẽ dòng điện theo thang logarit?
 :::
 
 ::: figure fig:tnl-ex-scan {fig=q2-03-ex-scan width=1}

@@ -261,7 +261,7 @@ Khi $r_1 = 0$, góc $\beta_1$ bằng $\pi/2$. Sau đó hãy viết $E$ thành $\
 ## Những electron rời kim loại
 
 ::: answer exr:tnl-scan
-(a) Cứ $\qty{2}{nm}$ có bảy gợn, nên các nguyên tử cách nhau $\qty{0.29}{nm}$. (b) Giữa một đỉnh và một chỗ trũng, dòng điện thay đổi khoảng 1,9 lần. $\ln 1{,}9 = 0{,}64$, và $2\kappa = \qty{21.7}{nm^{-1}}$, nên độ cao chênh nhau $\qty{0.03}{nm}$. (c) Bên phải cao hơn. Ở đó dòng điện lớn hơn khoảng 165 lần, và $\ln 165/21{,}7 = \qty{0.235}{nm}$. (d) Lôgarit của dòng điện thay đổi theo độ cao, nên đường cong là hình vẽ của bề mặt.
+(a) Cứ $\qty{2}{nm}$ có bảy gợn, nên các nguyên tử cách nhau $\qty{0.29}{nm}$. (b) Giữa một đỉnh và một chỗ trũng, dòng điện thay đổi khoảng 1,9 lần. $\ln 1{,}9 = 0{,}64$, và $2\kappa = \qty{21.7}{nm^{-1}}$, nên độ cao chênh nhau $\qty{0.03}{nm}$. (c) Bên phải cao hơn. Ở đó dòng điện lớn hơn khoảng 165 lần, và $\ln 165/21{,}7 = \qty{0.235}{nm}$. (d) Logarit của dòng điện thay đổi theo độ cao, nên đường cong là hình vẽ của bề mặt.
 :::
 
 ::: solution exr:tnl-scan

@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-03-tip.py in Vietnamese.
+'tip': 'mũi kim'
+'surface': 'bề mặt'
+'(a)~the energy': '(a)~năng lượng'
+'(b)~the atoms': '(b)~các nguyên tử'
+'Panel a: two metals with a gap s between them. In each metal the levels are filled up to an edge, drawn in grey. The edge on the right is lower by e V. Over the gap the potential energy stands as a block with a sloping top, phi above the filled levels on the left. An arrow leads from the edge of the filled levels on the left through the gap to the right. Panel b: a row of round atoms, the surface. Above it hangs a tip whose last atom comes closest, marked 1. The two atoms next to it in the layer above are marked 1/77. Dotted lines lead down.': 'Hình a: hai kim loại với một khe s ở giữa. Trong mỗi kim loại, các mức đã có electron đầy đến một mép, tô xám. Mép ở bên phải thấp hơn e V. Trên khe, thế năng dựng thành một khối có đỉnh dốc nghiêng, cao hơn các mức đã đầy ở bên trái một lượng phi. Một mũi tên đi từ mép của các mức đã đầy ở bên trái, xuyên qua khe, sang bên phải. Hình b: một hàng nguyên tử tròn là bề mặt. Phía trên có một mũi kim, nguyên tử cuối cùng của nó đến gần nhất và ghi số 1. Hai nguyên tử bên cạnh, ở lớp trên, ghi 1/77. Các đường chấm chấm đi xuống.'
