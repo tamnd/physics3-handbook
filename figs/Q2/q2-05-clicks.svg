@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.09pt" height="74.79pt" viewBox="0 0 374.09 74.79">
 <!-- figure q2-05-clicks from figs/Q2/q2-05-clicks.py, function clicks; fig:brk-clicks -->
-<metadata id="m3-figure">{"name": "q2-05-clicks", "source": "figs/Q2/q2-05-clicks.py", "function": "clicks", "labels": ["fig:brk-clicks"], "sha256": "51d5e8abe27c71ec763ce8d8f4151ed8c116f49c4d3ba1b98b0d7817f51ac37b", "alt": "Five rows of forty small dots, one row for each angle of the film. At 0 degrees all forty dots are filled. At 30, 45 and 70 degrees filled dots and rings follow each other without a pattern, with 30, 21 and 4 filled dots. At 90 degrees all forty are rings."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-clicks", "source": "figs/Q2/q2-05-clicks.py", "function": "clicks", "labels": ["fig:brk-clicks"], "sha256": "4fadbeddb08e87c99060b957ec9782a4899f5fd8c7d6ee8d7b5ed997e50a186a", "alt": "Five rows of forty small dots, one row for each angle of the film. At 0 degrees all forty dots are filled. At 30, 45 and 70 degrees filled dots and rings follow each other without a pattern, with 30, 21 and 4 filled dots. At 90 degrees all forty are rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

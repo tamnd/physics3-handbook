@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.61pt" height="130.4pt" viewBox="0 0 375.61 130.4">
 <!-- figure q2-05-two-bases from figs/Q2/q2-05-two-bases.py, function two_bases; fig:brk-two-bases -->
-<metadata id="m3-figure">{"name": "q2-05-two-bases", "source": "figs/Q2/q2-05-two-bases.py", "function": "two_bases", "labels": ["fig:brk-two-bases"], "sha256": "66dbd00999b659e7942cda23df96a98682ba0a8ccfc9fe85fadd3172d464d372", "sidecar": "50aa4b9e89ab8a6f629707c828e8c94d6bce728b4a0f579a0ab11c736c97a618", "alt": "Two pictures with the same red arrow of length 1, which points up to the right at 53 degrees. Picture a: a horizontal axis H and a vertical axis V. Dashed lines lead from the tip to the axes, at 0.6 and at 0.8. Picture b: the axes are turned by 45 degrees. The arrow lies close to the first axis. The dashed lines meet the axes at 0.99 and at 0.14."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-two-bases", "source": "figs/Q2/q2-05-two-bases.py", "function": "two_bases", "labels": ["fig:brk-two-bases"], "sha256": "66dbd00999b659e7942cda23df96a98682ba0a8ccfc9fe85fadd3172d464d372", "sidecar": "b8619523347f7d71a5636769f08dc6ed8ab8e8afb97638c4111db3951749a3de", "alt": "Two pictures with the same red arrow of length 1, which points up to the right at 53 degrees. Picture a: a horizontal axis H and a vertical axis V. Dashed lines lead from the tip to the axes, at 0.6 and at 0.8. Picture b: the axes are turned by 45 degrees. The arrow lies close to the first axis. The dashed lines meet the axes at 0.99 and at 0.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

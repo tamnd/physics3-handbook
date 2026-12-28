@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.13pt" height="106.52pt" viewBox="0 0 363.13 106.52">
 <!-- figure q2-05-crystal from figs/Q2/q2-05-crystal.py, function crystal_figure; fig:brk-crystal -->
-<metadata id="m3-figure">{"name": "q2-05-crystal", "source": "figs/Q2/q2-05-crystal.py", "function": "crystal_figure", "labels": ["fig:brk-crystal"], "sha256": "c80889f5f7d3786c5e56544edde2408923ef45b979fa664b7f7bcf5896a000de", "alt": "Picture a: a photon comes from the left to a slanted crystal with a short line, the mark. Two beams leave it at the right. The upper one ends at a detector labelled plus 1, the lower one at a detector labelled minus 1. Picture b: thirty results in a row, each a dot at plus 1 or at minus 1. Most dots are at plus 1. A dashed line shows the mean, close to 0.6."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-crystal", "source": "figs/Q2/q2-05-crystal.py", "function": "crystal_figure", "labels": ["fig:brk-crystal"], "sha256": "f0ba517c0359703fbd2c2fbf0068058a7ee9ee46a92bd966e12aa9b25ebc634f", "alt": "Picture a: a photon comes from the left to a slanted crystal with a short line, the mark. Two beams leave it at the right. The upper one ends at a detector labelled plus 1, the lower one at a detector labelled minus 1. Picture b: thirty results in a row, each a dot at plus 1 or at minus 1. Most dots are at plus 1. A dashed line shows the mean, close to 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

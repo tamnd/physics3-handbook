@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.25pt" height="158.4pt" viewBox="0 0 302.25 158.4">
 <!-- figure q2-05-ex-counts from figs/Q2/q2-05-ex-counts.py, function ex_counts; fig:brk-ex-counts -->
-<metadata id="m3-figure">{"name": "q2-05-ex-counts", "source": "figs/Q2/q2-05-ex-counts.py", "function": "ex_counts", "labels": ["fig:brk-ex-counts"], "sha256": "af3aa0a6b384ff7b1836fd97cb4c8939f8e4d520a094f2cef0d104e971c4afb3", "sidecar": "a2e1fc81d7694038c3121714c356c2c1e0dada2e0793cc59d62844e6d089931b", "alt": "Dots against the angle of the film, from 0 to 165 degrees in steps of 15. They start near 700, rise to about 1030 at 30 degrees, fall to about 45 at 120 degrees and rise again to about 470 at 165 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-ex-counts", "source": "figs/Q2/q2-05-ex-counts.py", "function": "ex_counts", "labels": ["fig:brk-ex-counts"], "sha256": "e6aa29ce05895ace6bce7c51ba6bc30d6d044153fe2c6ec1b991c273ea9a5e4f", "sidecar": "a2e1fc81d7694038c3121714c356c2c1e0dada2e0793cc59d62844e6d089931b", "alt": "Dots against the angle of the film, from 0 to 165 degrees in steps of 15. They start near 700, rise to about 1030 at 30 degrees, fall to about 45 at 120 degrees and rise again to about 470 at 165 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
