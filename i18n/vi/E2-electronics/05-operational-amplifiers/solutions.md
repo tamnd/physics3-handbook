@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/05-operational-amplifiers/solutions.md
-source_hash: "1eadd349"
+source_hash: "7f6bef51"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,27 @@ reviewed_by: ""
 2. $\qty{300}{lx}$ cho $\qty{22.5}{\mu A}$, nên $R_\mathrm{f} \le \qty{4.5}{V}/\qty{22.5}{\mu A} = \qty{200}{kΩ}$. Giá trị E12 ngay dưới là $\qty{180}{kΩ}$, cho $\qty{4.05}{V}$. Một bước $\qty{4.9}{mV}$ khi đó ứng với $\qty{27}{nA}$, tức $\qty{0.36}{lx}$.
 3. Bộ khuếch đại giữ hiệu điện thế trên điốt ở không, bất kể ánh sáng. Điện dung của điốt giữ nguyên điện tích, nên không cần dòng điện nào để nạp nó. Với một điện trở đứng riêng, hiệu điện thế trên điốt thay đổi theo ánh sáng, và điện tích của điện dung phải chạy qua điện trở.
 4. $C_\mathrm{f} = 1/(2\pi \times \qty{1.0}{MΩ} \times \qty{1.0}{kHz}) = \qty{159}{pF}$; giá trị E12 $\qty{150}{pF}$ cho $\qty{1.06}{kHz}$. Sự nhấp nháy ở $\qty{100}{Hz}$ đi qua với hệ số $0{,}996$, nên vẫn thấy được.
+:::
+
+::: answer chk:opa-integrator
+1. $RC = \qty{47}{ms}$, nên độ dốc là $-\qty{0.50}{V}/\qty{47}{ms} = -\qty{10.6}{V/s}$. Đầu ra giảm $\qty{2.475}{V}$ trong $\qty{0.23}{s}$.
+2. $1/(2\pi \times \qty{1}{kHz} \times \qty{1.0}{ms}) = 0{,}159$. Hệ số khuếch đại bằng 1 ở $1/(2\pi RC) = \qty{159}{Hz}$.
+3. Dịch $(1 + R_\mathrm{p}/R)V_\mathrm{OS} = 101 \times \qty{2.0}{mV} = \qty{0.20}{V}$.
+4. $R/R_\mathrm{s} = 10$, đạt được trên $1/(2\pi R_\mathrm{s}C) = \qty{1.59}{kHz}$.
+:::
+
+::: answer chk:opa-filters
+1. $f_\mathrm{in} = 1/(2\pi \times \qty{4.7}{ms}) = \qty{33.9}{Hz}$ và $f_\mathrm{f} = 1/(2\pi \times \qty{47}{\mu s}) = \qty{3.39}{kHz}$. Hệ số khuếch đại trong dải gần bằng $R_\mathrm{f}/R_\mathrm{in} = 10$, tức $20$ dB.
+2. $f_0 = 1/(2\pi \times \qty{10}{kΩ} \times \qty{10}{nF}) = \qty{1.59}{kHz}$ và $Q = \tfrac{1}{2}\sqrt{1} = 0{,}5$. Chỗ gãy này mềm hơn chỗ gãy của bộ lọc Butterworth, có $Q = 0{,}707$.
+3. $C_1 = 2C_2 = \qty{9.4}{nF}$. Giá trị E12 $\qty{10}{nF}$ cho $Q = \tfrac{1}{2}\sqrt{10/4{,}7} = 0{,}729$.
+4. Đầu ra của một tầng tích cực lấy từ bộ khuếch đại thuật toán, và nó giữ đầu ra ấy dù tầng sau lấy bao nhiêu dòng điện. Đầu ra của một bộ lọc RC là điểm giữa của một cầu chia áp. Bộ lọc sau lấy dòng điện từ đó, và làm đáp ứng của nó thay đổi.
+:::
+
+::: answer chk:opa-real
+1. $\beta_\mathrm{f} = 10/57 = 0{,}175$, nên $f_\mathrm{c} = 0{,}175 \times \qty{1}{MHz} = \qty{175}{kHz}$.
+2. $f_\mathrm{c} = \qty{1}{MHz}/50 = \qty{20}{kHz}$, nên hệ số khuếch đại là $50/\sqrt{1 + 0{,}75^2} = 40{,}0$.
+3. $V_\mathrm{p} = S/(2\pi f) = \qty{4.8}{V}$ ở $\qty{20}{kHz}$, lớn hơn mức mà nguồn $\qty{5}{V}$ cho phép, nên ở đó tốc độ biến thiên không giới hạn gì. Ở $\qty{100}{kHz}$, nó là $\qty{0.95}{V}$.
+4. Có. Các đầu vào làm việc từ $\qty{2.5}{V}$ tới $\qty{8.5}{V}$ và đầu ra từ $\qty{0.5}{V}$ tới $\qty{10.8}{V}$, và $\qty{6}{V}$ nằm trong cả hai khoảng. Đầu ra có thể dao động $\qty{4.8}{V}$ về mỗi phía, bị giới hạn ở phía trên. Một đầu vào không đảo có thể dịch $\qty{2.5}{V}$ về mỗi phía.
 :::
 
 ## Bài tập
@@ -185,4 +206,94 @@ cùng một kết quả. Vòng hồi tiếp vẫn là vòng của @sec:opa-ideal
 (c) Dòng điện tới nút từ $R_\mathrm{in}$ đi ra qua $R_\mathrm{f}$: $i = (v_- - v_\mathrm{out})/R_\mathrm{f} = v_-(1 + A_0)/R_\mathrm{f}$. Nút nhận dòng $i$ ở hiệu điện thế $v_-$, giống như một điện trở $v_-/i = R_\mathrm{f}/(1 + A_0)$ nối xuống đất.
 
 (d) Với chiếc MCP6002 kém nhất, $A_0 = 25\,100$, và $G = -10/(1 + 11/25\,100) = -9{,}9956$. Khi đầu ra cách mức chuẩn $\qty{2.0}{V}$, đầu vào đảo cách nó $\qty{2.0}{V}/25\,100 = \qty{80}{\mu V}$, về phía bên kia. Nút hoạt động như $\qty{100}{kΩ}/25\,100 = \qty{4.0}{Ω}$: bên cạnh $\qty{10}{kΩ}$, đúng là một điểm đất.
+:::
+
+::: answer exr:opa-charge
+(a) $-\qty{1.0}{V}$. (b) $\qty{4.95}{s}$. (c) Tới $\qty{0.094}{V}$, khoảng 9 % số đọc. (d) Đầu ra chỉ tới được $-\qty{0.43}{V}$.
+:::
+
+::: solution exr:opa-charge
+(a) $RC = \qty{0.10}{s}$, nên độ dốc là $-\qty{50}{mV}/\qty{0.10}{s} = -\qty{0.50}{V/s}$. Sau $\qty{2.0}{s}$, đầu ra thấp hơn $V_\mathrm{ref}$ $\qty{1.0}{V}$.
+
+(b) Đầu ra có thể giảm $\qty{2.475}{V}$, mất $\qty{2.475}{V}/(\qty{0.50}{V/s}) = \qty{4.95}{s}$.
+
+(c) Điện áp lệch giữ đầu vào đảo cao hơn $V_\mathrm{ref}$ một lượng $V_\mathrm{OS}$, nên dòng điện là $(v_\mathrm{in} - V_\mathrm{OS})/R$. Đầu ra bắt đầu ở $V_\mathrm{OS}$ và dịch thêm $V_\mathrm{OS}t/(RC)$ so với lẽ ra phải có. Sau $\qty{2.0}{s}$, sai số là $\qty{4.5}{mV} \times (1 + 20) = \qty{0.094}{V}$, khoảng 9 % của $\qty{1.0}{V}$. Một lần hiệu chuẩn với đầu vào bằng không sẽ đo được sai số ấy để trừ đi.
+
+(d) Có $R_\mathrm{p}$, mạch rò với hằng số thời gian $R_\mathrm{p}C = \qty{1.0}{s}$, dài cỡ chính phép đo. Khi đó một đầu vào không đổi đẩy đầu ra về phía $-(R_\mathrm{p}/R) \times \qty{50}{mV} = -\qty{0.50}{V}$. Sau $\qty{2.0}{s}$, nó mới tới $-\qty{0.50}{V} \times (1 - \mathrm{e}^{-2}) = -\qty{0.43}{V}$, chứ không phải $-\qty{1.0}{V}$. Ở đây công tắc làm thay việc của $R_\mathrm{p}$: nó chặn sự trôi bằng cách xả hết tụ trước mỗi phép đo.
+:::
+
+::: answer exr:opa-lab-capacitor
+(a) $\qty{98.4}{nF}$. (b) $\qty{0.253}{V}$, khoảng 52 bước. (c) Không: $\qty{6.28}{V}$ không vừa trong $\qty{4.90}{V}$. (d) $V_\mathrm{OS} = \qty{1.2}{mV}$, sai số khoảng $\pm\qty{0.2}{mV}$.
+:::
+
+::: solution exr:opa-lab-capacitor
+(a) Độ dốc là $V_\mathrm{CC}/(2RC)$, nên $C = \qty{4.950}{V}/(2 \times \qty{99.6}{kΩ} \times \qty{252.6}{V/s}) = \qty{98.4}{nF}$.
+
+(b) Ở $\qty{500}{Hz}$, mỗi nửa chu kì dài $\qty{1.0}{ms}$, và đầu ra dịch $\qty{252.6}{V/s} \times \qty{1.0}{ms} = \qty{0.253}{V}$. Như vậy là $\qty{0.253}{V}/\qty{4.83}{mV} = 52$ bước, trên chỉ 9 số đọc của mỗi đường dốc.
+
+(c) $K = 10{,}04 \times \qty{2.475}{V} = \qty{24.85}{V}$ và $\tau = \qty{1.00}{MΩ} \times \qty{98.4}{nF} = \qty{98.4}{ms}$. Với $T = \qty{50}{ms}$, $T/4\tau = 0{,}127$, và sóng tam giác có $2 \times \qty{24.85}{V} \times \tanh 0{,}127 = \qty{6.28}{V}$ từ đỉnh tới đỉnh. Đầu ra chỉ dịch được từ $\qty{0.025}{V}$ tới $\qty{4.925}{V}$, nên cả hai đỉnh bị cắt, và bản ghi cho thấy một sóng tam giác bị xén đỉnh.
+
+(d) Từ công thức của bài thực hành, $V_\mathrm{OS} = (\Delta + 10{,}04\,\delta)/11{,}04$, trong đó $\Delta$ là độ cao của mức giữa so với $V_\mathrm{ref}$. Bản ghi mẫu cho $(\qty{43}{mV} - \qty{30.1}{mV})/11{,}04 = \qty{1.2}{mV}$. Sai số $\qty{2.4}{mV}$ của $\Delta$ cho $\qty{0.22}{mV}$, và sai số $\qty{0.1}{mV}$ của $\delta$ cho $\qty{0.09}{mV}$. Gộp lại, $V_\mathrm{OS}$ được biết tới khoảng $\pm\qty{0.2}{mV}$, tốt hơn nhiều so với khi đọc thẳng bằng đồng hồ.
+:::
+
+::: answer exr:opa-woofer
+(a) $C_1 = \qty{220}{nF}$, $Q = 0{,}742$. (b) $R = \qty{10}{kΩ}$, $f_0 = \qty{107}{Hz}$. (c) $-38{,}8$ dB so với $-19{,}4$ dB. (d) $\qty{22}{H}$.
+:::
+
+::: solution exr:opa-woofer
+(a) Đáp ứng Butterworth cần $C_1 = 2C_2 = \qty{200}{nF}$. Giá trị E12 gần nhất là $\qty{220}{nF}$, cho $Q = \tfrac{1}{2}\sqrt{2{,}2} = 0{,}742$, như ở @ex:opa-sallen-key.
+
+(b) $\sqrt{C_1C_2} = \qty{148}{nF}$, và tần số gãy $\qty{100}{Hz}$ cần $R = 1/(2\pi \times \qty{100}{Hz} \times \qty{148}{nF}) = \qty{10.7}{kΩ}$. Giá trị E12 $\qty{10}{kΩ}$ cho $f_0 = \qty{107}{Hz}$; $\qty{12}{kΩ}$ sẽ cho $\qty{89}{Hz}$.
+
+(c) Ở $\qty{1}{kHz}$, $x = 9{,}32$, giống như ở $\qty{10}{kHz}$ trong @ex:opa-sallen-key. Mọi linh kiện đều lớn gấp mười, nên cả đáp ứng dời xuống một đêcac. Hệ số khuếch đại là $0{,}0115$, tức $-38{,}8$ dB, so với $-19{,}4$ dB của bộ lọc thông thấp RC.
+
+(d) $L = 1/(\omega_0^2C) = 1/[(2\pi \times \qty{107}{Hz})^2 \times \qty{100}{nF}] = \qty{22}{H}$, một cuộn cảm nặng như một viên gạch. Bộ lọc tích cực làm cùng việc ấy với bốn linh kiện nhỏ và một nửa MCP6002.
+:::
+
+::: answer exr:opa-leak
+(a), (b), (c) Xem lời giải. (d) $0{,}083$ %, so với $5{,}0$ % ở hai đỉnh. (e) $\qty{0.62}{s}$.
+:::
+
+::: hint exr:opa-leak
+Với câu (a), dòng điện của $R$ chia ra giữa $C$ và $R_\mathrm{p}$. Viết định luật về dòng điện ở đất ảo và giải phương trình bậc một. Với câu (b), dùng tính đối xứng: ở trạng thái ổn định, đầu ra ở cuối mỗi nửa chu kì bằng trừ giá trị của nó lúc đầu nửa chu kì ấy. Với câu (c), dùng $\tanh x \approx x - x^3/3$ khi $x$ nhỏ.
+:::
+
+::: solution exr:opa-leak
+(a) Đo mọi hiệu điện thế từ $V_\mathrm{ref}$. Ở đất ảo, dòng điện vào $V/R$ chảy tiếp vào $C$ và $R_\mathrm{p}$: $V/R = -C\,\mathrm{d}v/\mathrm{d}t - v/R_\mathrm{p}$, trong đó $v$ là đầu ra. Nhân với $R_\mathrm{p}$: $\tau\,\mathrm{d}v/\mathrm{d}t = -(K + v)$. Nghiệm là $v(t) = -K + (v_0 + K)\,\mathrm{e}^{-t/\tau}$, tiến dần về $-K$, tức đầu ra của bộ khuếch đại đảo có hệ số khuếch đại $-R_\mathrm{p}/R$.
+
+(b) Ở trạng thái ổn định, nửa chu kì có $+V$ bắt đầu ở $+A$ và kết thúc ở $-A$, còn nửa kia là ảnh đối xứng của nó. Đặt $v_0 = A$ và $v = -A$ lúc $t = T/2$, với $h = T/(2\tau)$:
+$$ -A = -K + (A + K)\,\mathrm{e}^{-h} , \qquad A = K\,\frac{1 - \mathrm{e}^{-h}}{1 + \mathrm{e}^{-h}} = K\tanh\frac{h}{2} = K\tanh\frac{T}{4\tau} . $$
+Đầu ra chạy từ $-A$ tới $+A$, nên sóng tam giác có $2A$ từ đỉnh tới đỉnh.
+
+(c) Với $x = T/4\tau$ nhỏ, $\tanh x \approx x(1 - x^2/3)$. Số hạng đầu cho $2Kx = 2(R_\mathrm{p}/R)V\,T/(4R_\mathrm{p}C) = VT/(2RC)$, tức sóng tam giác lí tưởng, trong đó $R_\mathrm{p}$ không còn xuất hiện. Số hạng tiếp theo làm nó hụt đi một phần $x^2/3$.
+
+(d) $\tau = \qty{0.10}{s}$ và $T = \qty{20}{ms}$, nên $x = 0{,}05$, và phần hụt là $0{,}05^2/3 = 0{,}083$ %. Ở hai đỉnh, đầu ra cách mức giữa $\qty{1.24}{V}$, và $\qty{1.24}{\mu A}$ chảy qua $R_\mathrm{p}$, bằng $5{,}0$ % dòng điện vào $\qty{24.75}{\mu A}$. Mỗi đường dốc dốc hơn $5$ % lúc đầu và thoải hơn $5$ % lúc cuối. Hai phần ấy gần như bù nhau trong nửa chu kì, nên độ lớn của sóng tam giác hầu như không bị ảnh hưởng. Một đường thẳng khớp với một đường dốc thì vẫn cảm thấy chỗ uốn ấy.
+
+(e) Một điểm xuất phát lệch khỏi trạng thái ổn định tắt dần theo $\mathrm{e}^{-t/\tau}$. Nó giảm từ $\qty{2.475}{V}$ xuống $\qty{4.83}{mV}$ trong $\tau\ln(2{,}475/0{,}00483) = \qty{0.10}{s} \times 6{,}24 = \qty{0.62}{s}$. Thời gian chờ $\qty{1}{s}$ trong bài thực hành chỉ để lại $\qty{0.11}{mV}$, nhỏ hơn nhiều so với một bước.
+:::
+
+::: answer exr:opa-gain-1000
+(a) $49{,}9$, $714$ và $943$: ba tầng. (b) $371$ với một tầng và $994$ với hai tầng: hai tầng. (c) Có: nó cần $\qty{0.13}{V/µs}$. (d) Ở một nguồn; một tụ mắc nối tiếp với điện trở vào của mỗi tầng.
+:::
+
+::: solution exr:opa-gain-1000
+(a) Một tầng có hệ số khuếch đại 1000 có tần số gãy ở $\qty{1}{MHz}/1000 = \qty{1}{kHz}$. Ở $\qty{20}{kHz}$, @eq:opa-bandwidth cho $1000/\sqrt{1 + 20^2} = 49{,}9$. Hai tầng có hệ số khuếch đại $31{,}6$ có tần số gãy ở $\qty{31.6}{kHz}$, mỗi tầng cho $31{,}6/\sqrt{1 + 0{,}632^2} = 26{,}7$, nên chuỗi cho $714$, tức $-2{,}9$ dB. Ba tầng có hệ số khuếch đại 10 cho $9{,}81^3 = 943$, tức $-0{,}51$ dB. Ba tầng đáp ứng được yêu cầu.
+
+(b) Một tầng OPA2134 có hệ số khuếch đại 1000 có tần số gãy ở $\qty{8}{kHz}$, và cho $1000/\sqrt{1 + 2{,}5^2} = 371$ ở $\qty{20}{kHz}$, tức $-8{,}6$ dB. Hai tầng có hệ số khuếch đại $31{,}6$ có tần số gãy ở $\qty{253}{kHz}$ và cho $994$, tức $-0{,}05$ dB. Hai tầng là đủ.
+
+(c) Một sóng sin $\qty{1}{V}$ ở $\qty{20}{kHz}$ biến thiên nhanh nhất là $2\pi \times \qty{20}{kHz} \times \qty{1}{V} = \qty{0.13}{V/µs}$, nhỏ hơn nhiều so với $\qty{0.6}{V/µs}$.
+
+(d) Điện áp lệch của tầng đầu, tới $\qty{4.5}{mV}$, được cả ba tầng khuếch đại: tới $\qty{4.5}{V}$ ở đầu ra. Đầu ra chỉ có $\qty{2.475}{V}$ ở mỗi phía của $V_\mathrm{ref}$, nên nó có thể nằm ở một nguồn ngay khi chưa có tín hiệu nào. Điện áp lệch của các tầng sau còn thêm tới $\qty{0.45}{V}$ và $\qty{45}{mV}$. Một tụ mắc nối tiếp với điện trở vào của mỗi tầng, như ở @sec:opa-real, chữa được điều đó. Khi đó mỗi tầng là một bộ lặp điện áp ở tần số không, và mỗi điện áp lệch đi qua với hệ số khuếch đại 1.
+:::
+
+::: answer exr:opa-slew-step
+(a) Khoảng $\qty{5}{\mu s}$, bằng một phần hai mươi của một lần đọc. (b) Khoảng $\qty{95}{kHz}$, do tốc độ biến thiên quyết định; khoảng $\qty{1}{MHz}$, do dải thông quyết định. (c) Có.
+:::
+
+::: solution exr:opa-slew-step
+(a) Đầu ra phải dịch $\qty{3.0}{V}$ với tốc độ $\qty{0.6}{V/µs}$, mất $\qty{5}{\mu s}$. Một lần đọc A0 lâu gấp khoảng hai mươi lần, nên với bo mạch, bước nhảy ấy không hề chậm.
+
+(b) Với $\qty{1}{V}$, @eq:opa-slew cho $\qty{0.6}{V/µs}/(2\pi \times \qty{1}{V}) = \qty{95}{kHz}$, thấp hơn nhiều so với tần số gãy của bộ lặp, $\qty{1}{MHz}$, nên tốc độ biến thiên tác động trước. Với $\qty{0.1}{V}$, tốc độ biến thiên cho phép tới $\qty{955}{kHz}$, gần $\qty{1}{MHz}$, nơi hệ số khuếch đại của bộ lặp đã giảm còn $0{,}71$. Cả hai giới hạn tới gần $\qty{1}{MHz}$, và dải thông tác động trước một chút.
+
+(c) Mỗi sườn là một bước nhảy $\qty{2}{V}$, mất $\qty{3.3}{\mu s}$. Một nửa chu kì dài $\qty{500}{\mu s}$, nên các sườn chiếm chưa tới 1 % thời gian ấy, và mắt vẫn thấy sóng vuông.
 :::

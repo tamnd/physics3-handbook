@@ -32,6 +32,27 @@ title: Solutions
 4. $C_\mathrm{f} = 1/(2\pi \times \qty{1.0}{MΩ} \times \qty{1.0}{kHz}) = \qty{159}{pF}$; the E12 value $\qty{150}{pF}$ gives $\qty{1.06}{kHz}$. The flicker at $\qty{100}{Hz}$ passes with a gain of $0.996$, so it is still seen.
 :::
 
+::: answer chk:opa-integrator
+1. $RC = \qty{47}{ms}$, so the slope is $-\qty{0.50}{V}/\qty{47}{ms} = -\qty{10.6}{V/s}$. The output falls $\qty{2.475}{V}$ in $\qty{0.23}{s}$.
+2. $1/(2\pi \times \qty{1}{kHz} \times \qty{1.0}{ms}) = 0.159$. The gain is 1 at $1/(2\pi RC) = \qty{159}{Hz}$.
+3. By $(1 + R_\mathrm{p}/R)V_\mathrm{OS} = 101 \times \qty{2.0}{mV} = \qty{0.20}{V}$.
+4. $R/R_\mathrm{s} = 10$, reached above $1/(2\pi R_\mathrm{s}C) = \qty{1.59}{kHz}$.
+:::
+
+::: answer chk:opa-filters
+1. $f_\mathrm{in} = 1/(2\pi \times \qty{4.7}{ms}) = \qty{33.9}{Hz}$ and $f_\mathrm{f} = 1/(2\pi \times \qty{47}{\mu s}) = \qty{3.39}{kHz}$. The gain in the band is near $R_\mathrm{f}/R_\mathrm{in} = 10$, or $20$ dB.
+2. $f_0 = 1/(2\pi \times \qty{10}{kΩ} \times \qty{10}{nF}) = \qty{1.59}{kHz}$ and $Q = \tfrac{1}{2}\sqrt{1} = 0.5$. That is softer than the Butterworth corner, $Q = 0.707$.
+3. $C_1 = 2C_2 = \qty{9.4}{nF}$. The E12 value $\qty{10}{nF}$ gives $Q = \tfrac{1}{2}\sqrt{10/4.7} = 0.729$.
+4. The output of an active stage comes from the op-amp, which holds it whatever current the next stage takes. The output of an RC filter is the middle of a divider, and the next filter draws current from it, which changes its response.
+:::
+
+::: answer chk:opa-real
+1. $\beta_\mathrm{f} = 10/57 = 0.175$, so $f_\mathrm{c} = 0.175 \times \qty{1}{MHz} = \qty{175}{kHz}$.
+2. $f_\mathrm{c} = \qty{1}{MHz}/50 = \qty{20}{kHz}$, so the gain is $50/\sqrt{1 + 0.75^2} = 40.0$.
+3. $V_\mathrm{p} = S/(2\pi f) = \qty{4.8}{V}$ at $\qty{20}{kHz}$, more than $\qty{5}{V}$ allows, so the slew rate sets no limit there. At $\qty{100}{kHz}$ it is $\qty{0.95}{V}$.
+4. Yes. The inputs work from $\qty{2.5}{V}$ to $\qty{8.5}{V}$ and the output from $\qty{0.5}{V}$ to $\qty{10.8}{V}$, and $\qty{6}{V}$ lies inside both. The output may swing $\qty{4.8}{V}$ each way, limited at the top. A non-inverting input may move $\qty{2.5}{V}$ each way.
+:::
+
 ## Exercises
 
 ::: answer exr:opa-window
@@ -181,4 +202,94 @@ the same result. The loop is the loop of @sec:opa-ideal; only the input enters t
 (c) The current that reaches the node from $R_\mathrm{in}$ leaves through $R_\mathrm{f}$: $i = (v_- - v_\mathrm{out})/R_\mathrm{f} = v_-(1 + A_0)/R_\mathrm{f}$. The node takes the current $i$ at the voltage $v_-$, as a resistance $v_-/i = R_\mathrm{f}/(1 + A_0)$ to the ground would.
 
 (d) For the worst MCP6002, $A_0 = 25\,100$, and $G = -10/(1 + 11/25\,100) = -9.9956$. At an output $\qty{2.0}{V}$ from the reference the inverting input is $\qty{2.0}{V}/25\,100 = \qty{80}{\mu V}$ from it, on the other side. The node acts as $\qty{100}{kΩ}/25\,100 = \qty{4.0}{Ω}$: beside $\qty{10}{kΩ}$, a ground indeed.
+:::
+
+::: answer exr:opa-charge
+(a) $-\qty{1.0}{V}$. (b) $\qty{4.95}{s}$. (c) Up to $\qty{0.094}{V}$, about 9 % of the reading. (d) The output would reach only $-\qty{0.43}{V}$.
+:::
+
+::: solution exr:opa-charge
+(a) $RC = \qty{0.10}{s}$, so the slope is $-\qty{50}{mV}/\qty{0.10}{s} = -\qty{0.50}{V/s}$. After $\qty{2.0}{s}$ the output is $\qty{1.0}{V}$ below $V_\mathrm{ref}$.
+
+(b) The output may fall $\qty{2.475}{V}$, which takes $\qty{2.475}{V}/(\qty{0.50}{V/s}) = \qty{4.95}{s}$.
+
+(c) The offset holds the inverting input at $V_\mathrm{OS}$ above $V_\mathrm{ref}$, so the current is $(v_\mathrm{in} - V_\mathrm{OS})/R$. The output starts at $V_\mathrm{OS}$ and ramps by $V_\mathrm{OS}t/(RC)$ more than it should. After $\qty{2.0}{s}$ the error is $\qty{4.5}{mV} \times (1 + 20) = \qty{0.094}{V}$, about 9 % of $\qty{1.0}{V}$. A calibration with the input at zero would measure it and take it off.
+
+(d) With $R_\mathrm{p}$ the circuit leaks with the time constant $R_\mathrm{p}C = \qty{1.0}{s}$, as long as the measurement itself. A steady input then drives the output towards $-(R_\mathrm{p}/R) \times \qty{50}{mV} = -\qty{0.50}{V}$. After $\qty{2.0}{s}$ it has reached $-\qty{0.50}{V} \times (1 - \mathrm{e}^{-2}) = -\qty{0.43}{V}$, not $-\qty{1.0}{V}$. The switch does the work of $R_\mathrm{p}$ here: it stops the drift by emptying the capacitor before each measurement.
+:::
+
+::: answer exr:opa-lab-capacitor
+(a) $\qty{98.4}{nF}$. (b) $\qty{0.253}{V}$, about 52 steps. (c) No: $\qty{6.28}{V}$ does not fit in $\qty{4.90}{V}$. (d) $V_\mathrm{OS} = \qty{1.2}{mV}$ to about $\pm\qty{0.2}{mV}$.
+:::
+
+::: solution exr:opa-lab-capacitor
+(a) The slope is $V_\mathrm{CC}/(2RC)$, so $C = \qty{4.950}{V}/(2 \times \qty{99.6}{kΩ} \times \qty{252.6}{V/s}) = \qty{98.4}{nF}$.
+
+(b) At $\qty{500}{Hz}$ a half period lasts $\qty{1.0}{ms}$, and the output moves $\qty{252.6}{V/s} \times \qty{1.0}{ms} = \qty{0.253}{V}$. That is $\qty{0.253}{V}/\qty{4.83}{mV} = 52$ steps, over only 9 readings of each ramp.
+
+(c) $K = 10.04 \times \qty{2.475}{V} = \qty{24.85}{V}$ and $\tau = \qty{1.00}{MΩ} \times \qty{98.4}{nF} = \qty{98.4}{ms}$. With $T = \qty{50}{ms}$, $T/4\tau = 0.127$, and the triangle has $2 \times \qty{24.85}{V} \times \tanh 0.127 = \qty{6.28}{V}$ from peak to peak. The output can move only from $\qty{0.025}{V}$ to $\qty{4.925}{V}$, so both tips are cut off, and the record shows a clipped triangle.
+
+(d) From the formula of the lab, $V_\mathrm{OS} = (\Delta + 10.04\,\delta)/11.04$, where $\Delta$ is the height of the middle above $V_\mathrm{ref}$. The sample gives $(\qty{43}{mV} - \qty{30.1}{mV})/11.04 = \qty{1.2}{mV}$. An error of $\qty{2.4}{mV}$ in $\Delta$ gives $\qty{0.22}{mV}$, and $\qty{0.1}{mV}$ in $\delta$ gives $\qty{0.09}{mV}$. Together they leave $V_\mathrm{OS}$ known to about $\pm\qty{0.2}{mV}$, far better than the meter could read it directly.
+:::
+
+::: answer exr:opa-woofer
+(a) $C_1 = \qty{220}{nF}$, $Q = 0.742$. (b) $R = \qty{10}{kΩ}$, $f_0 = \qty{107}{Hz}$. (c) $-38.8$ dB against $-19.4$ dB. (d) $\qty{22}{H}$.
+:::
+
+::: solution exr:opa-woofer
+(a) Butterworth needs $C_1 = 2C_2 = \qty{200}{nF}$. The nearest E12 value is $\qty{220}{nF}$, which gives $Q = \tfrac{1}{2}\sqrt{2.2} = 0.742$, as in @ex:opa-sallen-key.
+
+(b) $\sqrt{C_1C_2} = \qty{148}{nF}$, and a corner of $\qty{100}{Hz}$ needs $R = 1/(2\pi \times \qty{100}{Hz} \times \qty{148}{nF}) = \qty{10.7}{kΩ}$. The E12 value $\qty{10}{kΩ}$ gives $f_0 = \qty{107}{Hz}$; $\qty{12}{kΩ}$ would give $\qty{89}{Hz}$.
+
+(c) At $\qty{1}{kHz}$, $x = 9.32$, the same as at $\qty{10}{kHz}$ in @ex:opa-sallen-key. Every part is ten times larger, so the whole response moves down a decade. The gain is $0.0115$, or $-38.8$ dB, against $-19.4$ dB for the RC low-pass.
+
+(d) $L = 1/(\omega_0^2C) = 1/[(2\pi \times \qty{107}{Hz})^2 \times \qty{100}{nF}] = \qty{22}{H}$, a coil as heavy as a brick. The active filter does the same job with four small parts and half of an MCP6002.
+:::
+
+::: answer exr:opa-leak
+(a), (b), (c) See the solution. (d) $0.083$ %, against $5.0$ % at the tips. (e) $\qty{0.62}{s}$.
+:::
+
+::: hint exr:opa-leak
+For (a), the current of $R$ splits between $C$ and $R_\mathrm{p}$. Write the law at the virtual ground and solve the equation of the first order. For (b), use the symmetry: in the steady state the output at the end of each half is minus its value at the start. For (c), use $\tanh x \approx x - x^3/3$ for small $x$.
+:::
+
+::: solution exr:opa-leak
+(a) Measure every voltage from $V_\mathrm{ref}$. At the virtual ground the input current $V/R$ flows on into $C$ and $R_\mathrm{p}$: $V/R = -C\,\mathrm{d}v/\mathrm{d}t - v/R_\mathrm{p}$, where $v$ is the output. Multiply by $R_\mathrm{p}$: $\tau\,\mathrm{d}v/\mathrm{d}t = -(K + v)$. The solution is $v(t) = -K + (v_0 + K)\,\mathrm{e}^{-t/\tau}$, which relaxes towards $-K$, the output of the inverting amplifier of gain $-R_\mathrm{p}/R$.
+
+(b) In the steady state the half with $+V$ starts at $+A$ and ends at $-A$, and the other half mirrors it. Put $v_0 = A$ and $v = -A$ at $t = T/2$, with $h = T/(2\tau)$:
+$$ -A = -K + (A + K)\,\mathrm{e}^{-h} , \qquad A = K\,\frac{1 - \mathrm{e}^{-h}}{1 + \mathrm{e}^{-h}} = K\tanh\frac{h}{2} = K\tanh\frac{T}{4\tau} . $$
+The output runs from $-A$ to $+A$, so the triangle has $2A$ from peak to peak.
+
+(c) For small $x = T/4\tau$, $\tanh x \approx x(1 - x^2/3)$. The leading term gives $2Kx = 2(R_\mathrm{p}/R)V\,T/(4R_\mathrm{p}C) = VT/(2RC)$, the ideal triangle, in which $R_\mathrm{p}$ no longer appears. The next term makes it short by the fraction $x^2/3$.
+
+(d) $\tau = \qty{0.10}{s}$ and $T = \qty{20}{ms}$, so $x = 0.05$, and the shortfall is $0.05^2/3 = 0.083$ %. At the tips the output is $\qty{1.24}{V}$ from the middle, and $\qty{1.24}{\mu A}$ flows through $R_\mathrm{p}$, $5.0$ % of the input current of $\qty{24.75}{\mu A}$. Each ramp is $5$ % steeper at its start and $5$ % gentler at its end. The two nearly cancel over the half period, so the size of the triangle hardly suffers. A straight line fitted to a ramp still feels the bend.
+
+(e) A start away from the steady state decays as $\mathrm{e}^{-t/\tau}$. It falls from $\qty{2.475}{V}$ to $\qty{4.83}{mV}$ in $\tau\ln(2.475/0.00483) = \qty{0.10}{s} \times 6.24 = \qty{0.62}{s}$. The wait of $\qty{1}{s}$ in the lab leaves $\qty{0.11}{mV}$, well below a step.
+:::
+
+::: answer exr:opa-gain-1000
+(a) $49.9$, $714$ and $943$: three stages. (b) $371$ for one stage and $994$ for two: two stages. (c) Yes: it needs $\qty{0.13}{V/µs}$. (d) At a supply; a capacitor in series with each input resistor.
+:::
+
+::: solution exr:opa-gain-1000
+(a) One stage of 1000 has its corner at $\qty{1}{MHz}/1000 = \qty{1}{kHz}$. At $\qty{20}{kHz}$, @eq:opa-bandwidth gives $1000/\sqrt{1 + 20^2} = 49.9$. Two stages of $31.6$ have their corners at $\qty{31.6}{kHz}$, and each gives $31.6/\sqrt{1 + 0.632^2} = 26.7$, so the chain gives $714$, or $-2.9$ dB. Three stages of 10 give $9.81^3 = 943$, or $-0.51$ dB. Three stages meet the need.
+
+(b) One OPA2134 stage of 1000 has its corner at $\qty{8}{kHz}$ and gives $1000/\sqrt{1 + 2.5^2} = 371$ at $\qty{20}{kHz}$, or $-8.6$ dB. Two stages of $31.6$ have their corners at $\qty{253}{kHz}$ and give $994$, or $-0.05$ dB. Two stages are enough.
+
+(c) A sine of $\qty{1}{V}$ at $\qty{20}{kHz}$ changes at most at $2\pi \times \qty{20}{kHz} \times \qty{1}{V} = \qty{0.13}{V/µs}$, well below $\qty{0.6}{V/µs}$.
+
+(d) The offset of the first stage, up to $\qty{4.5}{mV}$, is amplified by all three: up to $\qty{4.5}{V}$ at the output. The output has only $\qty{2.475}{V}$ of room on each side of $V_\mathrm{ref}$, so it may sit at a supply with no signal at all. The offsets of the later stages add up to $\qty{0.45}{V}$ and $\qty{45}{mV}$ more. A capacitor in series with the input resistor of each stage, as in @sec:opa-real, cures it. Each stage is then a follower at zero frequency, and each offset passes with a gain of 1.
+:::
+
+::: answer exr:opa-slew-step
+(a) About $\qty{5}{\mu s}$, a twentieth of one reading. (b) About $\qty{95}{kHz}$, set by the slew rate; about $\qty{1}{MHz}$, set by the bandwidth. (c) Yes.
+:::
+
+::: solution exr:opa-slew-step
+(a) The output must move $\qty{3.0}{V}$ at $\qty{0.6}{V/µs}$, which takes $\qty{5}{\mu s}$. One reading of A0 takes about twenty times as long, so the board does not see the step as slow.
+
+(b) For $\qty{1}{V}$, @eq:opa-slew gives $\qty{0.6}{V/µs}/(2\pi \times \qty{1}{V}) = \qty{95}{kHz}$, far below the corner of the follower, $\qty{1}{MHz}$, so the slew rate bites first. For $\qty{0.1}{V}$ the slew rate allows $\qty{955}{kHz}$, close to $\qty{1}{MHz}$, where the gain of the follower has fallen to $0.71$. Both limits arrive near $\qty{1}{MHz}$, and the bandwidth bites a little first.
+
+(c) Each edge is a step of $\qty{2}{V}$, which takes $\qty{3.3}{\mu s}$. A half period lasts $\qty{500}{\mu s}$, so the edges take less than 1 % of it, and the wave stays square to the eye.
 :::
