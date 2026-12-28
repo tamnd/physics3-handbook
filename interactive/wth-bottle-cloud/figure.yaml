@@ -58,7 +58,7 @@ readout:
 say:
   mist:
     en: "The air cools to {t2} °C, {gap} K below its dew point of {td} °C. A mist forms on the smoke."
-    vi: "Không khí nguội tới {t2} °C, thấp hơn điểm sương {td} °C của nó {gap} K. Sương hình thành trên các hạt khói."
+    vi: "Không khí nguội tới {t2} °C, thấp hơn điểm sương {td} °C của nó {gap} K. Làn mù hình thành trên các hạt khói."
   clear:
     en: "The air cools to {t2} °C, but its dew point is only {td} °C. It stays clear."
     vi: "Không khí nguội tới {t2} °C, nhưng điểm sương của nó chỉ là {td} °C. Nó vẫn trong."

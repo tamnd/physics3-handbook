@@ -15,7 +15,7 @@ reviewed_by: ""
 
 **Steadman và chỉ số nhiệt.** Năm 1979, Robert Steadman dựng một mô hình người mặc quần áo đi bộ trong bóng râm. Mô hình cho nhiệt độ của không khí khô gây cùng cảm giác như không khí ẩm [@steadman1979]. Năm 1990, Lans Rothfusz khớp các bảng của ông bằng một công thức theo nhiệt độ và độ ẩm tương đối [@rothfusz1990]. Cơ quan Khí tượng Quốc gia Hoa Kỳ vẫn dùng công thức đó.
 
-**Buys Ballot và gió.** Năm 1857, nhà khí tượng học Hà Lan Christophorus Buys Ballot phát biểu quy tắc mang tên ông. Ở nửa bắc của Trái Đất, khi gió thổi sau lưng bạn thì vùng áp thấp ở bên trái [@wallace2006]. Các đài khí tượng dùng quy tắc này để biết một cơn bão nằm ở đâu chỉ từ hướng gió, rất lâu trước khi có rađa và vệ tinh.
+**Buys Ballot và gió.** Năm 1857, nhà khí tượng học Hà Lan Christophorus Buys Ballot phát biểu quy tắc mang tên ông. Ở nửa bắc của Trái Đất, khi gió thổi sau lưng bạn thì vùng áp thấp ở bên trái [@wallace2006]. Các đài khí tượng dùng quy tắc này để biết một cơn bão nằm ở đâu chỉ từ hướng gió, rất lâu trước khi có radar và vệ tinh.
 :::
 
 ## Nguồn và tài liệu đọc thêm

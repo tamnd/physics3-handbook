@@ -1,7 +1,7 @@
 ---
 title: Mây và sương mù
 source: content/B1-physics-of-everyday-things/11-weather-at-home/04-wth-clouds.md
-source_hash: "478d0818"
+source_hash: "3df55511"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Lấy lon nước lạnh từ tủ lạnh ra vào một ngày hè, chỉ vài gi
 
 Giọt nước có mặt cong, và sức căng mặt ngoài ép nó lại. @sec:srf-pressure-in-drops đã tìm áp suất dư bên trong giọt, @eq:srf-laplace. Áp suất đó đẩy phân tử nước ra khỏi giọt nhanh hơn so với ra khỏi mặt nước phẳng. Vậy giọt nhỏ bay hơi trong không khí đã bão hoà so với mặt nước phẳng. Nó chỉ lớn lên được trong không khí quá bão hoà, tức là có $p_\mathrm{v}$ lớn hơn $p_\mathrm{s}$.
 
-Với nước gần $\qty{20}{°C}$, phần vượt thêm vào khoảng $\qty{1.1}{nm}$ chia cho bán kính giọt [@wallace2006]. Giọt bán kính $\qty{0.01}{µm}$, chừng một trăm nghìn phân tử, cần không khí có độ ẩm tương đối $111\,\%$. Giọt bán kính $\qty{0.1}{µm}$ cần $101\,\%$, và giọt $\qty{1}{µm}$ cần $100{,}1\,\%$. Không khí bốc lên hiếm khi vượt mức bão hoà quá khoảng một phần trăm, nên giọt nước không thể bắt đầu từ chỗ không có gì.
+Với nước gần $\qty{20}{°C}$, phần vượt này vào khoảng $\qty{1.1}{nm}$ chia cho bán kính giọt [@wallace2006]. Giọt bán kính $\qty{0.01}{µm}$, chừng một trăm nghìn phân tử, cần không khí có độ ẩm tương đối $111\,\%$. Giọt bán kính $\qty{0.1}{µm}$ cần $101\,\%$, và giọt $\qty{1}{µm}$ cần $100{,}1\,\%$. Không khí bốc lên hiếm khi vượt mức bão hoà quá khoảng một phần trăm, nên giọt nước không thể bắt đầu từ chỗ không có gì.
 
-Chúng bắt đầu trên những hạt nhỏ mà không khí luôn mang theo: hạt muối biển, khói, bụi và các sunfat sinh ra khi đốt nhiên liệu. Hạt muối hút nước và tan ra, nên giọt của nó ngay từ đầu đã lớn và lớn thêm ngay. Những [nhân ngưng kết]{.idx} này cỡ khoảng $\qty{0.1}{µm}$. Mỗi xentimét khối không khí chứa vài trăm hạt trên biển, và vài nghìn hạt trên thành phố [@wallace2006]. @fig:wth-drops so sánh các kích thước.
+Chúng bắt đầu trên những hạt nhỏ mà không khí luôn mang theo: hạt muối biển, khói, bụi và các sunfat sinh ra khi đốt nhiên liệu. Hạt muối hút nước và tan ra, nên giọt của nó ngay từ đầu đã lớn và lớn thêm ngay. Những [nhân ngưng kết]{.idx} này có bán kính khoảng $\qty{0.1}{µm}$. Mỗi xentimét khối không khí chứa vài trăm hạt trên biển, và vài nghìn hạt trên thành phố [@wallace2006]. @fig:wth-drops so sánh các kích thước.
 
 ::: figure fig:wth-drops {fig=b1-11-drops width=0.9}
 Các kích thước trong đám mây, cho theo bán kính, không vẽ theo cùng tỉ lệ. Nhân ngưng kết $\qty{0.1}{µm}$, giọt mây $\qty{10}{µm}$, giọt mưa phùn $\qty{0.1}{mm}$ và hạt mưa $\qty{1}{mm}$. Mỗi bậc tăng bán kính lên 10 lần trở lên. Dưới mỗi hạt ghi tốc độ rơi của nó trong không khí lặng, theo định luật Stokes với hai hạt nhỏ và theo các phép đo của @gunn1949 với hai hạt lớn.
@@ -82,7 +82,7 @@ Vì sao sương mù ở Hà Nội tới vào cuối đông và mùa xuân? Từ 
 
 Năm 2024, Nội Bài báo sương mù 43 lần, vào bảy ngày từ 31 tháng 1 tới 7 tháng 4 [@smith2011]. Mọi bản tin có sương mù đều rơi vào khoảng từ 1:30 tới 11:00, khi đêm đã làm mặt đất nguội đi. Trong tất cả các bản tin đó, gió không quá $\qty{2.6}{m/s}$, và $T - T_\mathrm{d}$ là 0 hoặc 1 độ. Trong 25 trên 43 bản tin, mưa phùn rơi từ sương mù, dấu hiệu của không khí ẩm từ biển chứ không phải của một đêm quang. Mù thì phổ biến hơn nhiều: nó có trong $41\,\%$ số bản tin của tháng 3 và trong $2\,\%$ số bản tin của tháng 7.
 
-Cũng chính không khí ẩm đó mang tới mây thấp, mù và mưa phùn của nồm. Từ 16 tới 18 tháng 3 năm 2024, khoảng cách $T - T_\mathrm{d}$ ở Nội Bài không quá 2 độ trong 138 trên 143 bản tin. Ba phần tư số bản tin có mù, và chân mây trung vị là $\qty{213}{m}$. Đợt nồm kết thúc ngày 19 tháng 3 với frông của @sec:wth-storms.
+Cũng chính không khí ẩm đó mang tới mây thấp, mù và mưa phùn của nồm. Từ 16 tới 18 tháng 3 năm 2024, khoảng cách $T - T_\mathrm{d}$ ở Nội Bài không quá 2 độ trong 138 trên 143 bản tin. Ba phần tư số bản tin có mù, và trung vị của độ cao chân mây là $\qty{213}{m}$. Đợt nồm kết thúc ngày 19 tháng 3 với frông của @sec:wth-storms.
 
 ## Những đám mây cao nhất
 

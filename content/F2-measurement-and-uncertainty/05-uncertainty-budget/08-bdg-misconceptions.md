@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about budgets turn up in lab reports, each with the evidence against it.
+A budget is a table, and a table looks finished even when it is wrong. Here are six wrong ideas about budgets from lab reports, each with the evidence against it.
 
 ::: misconception mis:bdg-add (The uncertainties add)
 For independent inputs the squares add, not the uncertainties (@eq:bdg-rss, @sec:bdg-combining). The plain sum of the six contributions of @ex:bdg-g-steps is 0.090 m/s², against $u_\mathrm{c} = \qty{0.071}{m/s^2}$. Plain sums overstate $u_\mathrm{c}$, by $\sqrt{N}$ for $N$ equal terms. They have one proper use: an error shared in full by two inputs adds linearly, and Chapter 7 shows how to treat it.

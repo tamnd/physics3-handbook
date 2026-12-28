@@ -39,15 +39,19 @@ phbFigure("wth-parcel", (function () {
       }
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT));
       out.push(tx("num", X1, YB + 34, it("T") + " (°C)", "end"));
-      out.push(tx("num", X0 + 6, YT + 10, it("z") + " (km)", "start"));
+      out.push(tx("num", X0, YT - 8, it("z") + " (km)", "start"));
       // the parcel: solid up to the base, dotted above it; the dew point line
       // both lines stop at the top of the picture or at 0 °C, its left edge
       var z1 = Math.min(ZMAX, v.T / GD), z2 = Math.min(ZMAX, td / gd);
       out.push(ln("path", PX(v.T), PY(0), PX(v.T - GD * zt), PY(zt)));
       if (zt < z1) out.push(ln("alt", PX(v.T - GD * zt), PY(zt), PX(v.T - GD * z1), PY(z1)));
       out.push(ln("line", PX(td), PY(0), PX(td - gd * z2), PY(z2)));
-      out.push(tx("lab a", PX(v.T - GD * 0.25) + 8, PY(0.25), it("T"), "start"));
-      out.push(tx("lab", PX(td - gd * 0.25) - 8, PY(0.25), it("T") + sub("d"), "end"));
+      out.push(zc > 0
+        ? tx("lab a", PX(v.T - GD * 0.25) + 8, PY(0.25), it("T"), "start")
+        : tx("lab a", PX(v.T - GD * 0.5) - 6, PY(0.5) + 12, it("T"), "end"));
+      out.push(zc > 0
+        ? tx("lab", PX(td - gd * 0.25) - 8, PY(0.25), it("T") + sub("d"), "end")
+        : tx("lab", PX(td - gd * 0.75) + 8, PY(0.75), it("T") + sub("d"), "start"));
       if (zc > 0 && zc <= ZMAX) {
         out.push(ln("ref", X0, PY(zc), X1, PY(zc)));
         out.push('<circle class="dot-a" cx="' + f(PX(m.tc)) + '" cy="' + f(PY(zc)) + '" r="4.5"/>');

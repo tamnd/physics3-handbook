@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-10-basketball.py in Vietnamese.
+'Two rows of ten marks along a frequency axis from 0.8 to 4.5 kilohertz. The top row, open circles, holds the frequencies predicted for a ball of air 11.6 centimetres in radius; the bottom row, filled dots, the peaks measured in a basketball. Thin lines join each pair, and they are almost vertical, since every measured peak lies within 2 percent of its prediction. Each pair is labelled with its two numbers (l, k).': 'Hai hàng mười dấu dọc theo một trục tần số từ 0,8 tới 4,5 kilôhéc. Hàng trên, các vòng tròn rỗng, là các tần số dự đoán cho một quả cầu không khí bán kính 11,6 xentimét; hàng dưới, các chấm đặc, là các đỉnh đo được trên một quả bóng rổ. Các đoạn mảnh nối từng cặp và gần như thẳng đứng, vì mọi đỉnh đo được đều nằm trong khoảng 2 phần trăm quanh dự đoán của nó. Mỗi cặp ghi kèm hai số (l, k) của nó.'
+'predicted': 'dự đoán'
+'measured': 'đo được'

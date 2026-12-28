@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-04-exr-bars.py in Vietnamese.
+'(a)': '(a)'
+'(b)': '(b)'
+'(c)': '(c)'
+'start': 'đầu'
+'end': 'cuối'
+'$K$': '$K$'
+'$U_g$': '$U_g$'
+'$U_s$': '$U_s$'
+'$E_\text{th}$': '$E_\text{th}$'
+'Three energy bar charts, marked a, b and c, each with four bars K, U g, U s and E th at the start and four at the end. Chart a: at the start only U g has a bar, 4 units tall; at the end K has a bar 2.5 units tall and E th a bar 1.5 units tall. Chart b: at the start only K has a bar, 3 units tall; at the end only E th has a bar, 3 units tall. Chart c: at the start only U s has a bar, 3 units tall; at the end only K has a bar, 3 units tall.': 'Ba biểu đồ cột năng lượng, ghi a, b và c, mỗi biểu đồ có bốn cột K, U g, U s và E th lúc đầu và bốn cột lúc cuối. Biểu đồ a: lúc đầu chỉ U g có cột, cao 4 đơn vị; lúc cuối K có cột cao 2,5 đơn vị và E th có cột cao 1,5 đơn vị. Biểu đồ b: lúc đầu chỉ K có cột, cao 3 đơn vị; lúc cuối chỉ E th có cột, cao 3 đơn vị. Biểu đồ c: lúc đầu chỉ U s có cột, cao 3 đơn vị; lúc cuối chỉ K có cột, cao 3 đơn vị.'

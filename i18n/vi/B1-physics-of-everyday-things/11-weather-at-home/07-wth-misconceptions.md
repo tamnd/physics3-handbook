@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về thời tiết
 source: content/B1-physics-of-everyday-things/11-weather-at-home/07-wth-misconceptions.md
-source_hash: "47f41794"
+source_hash: "e582d21d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Ai cũng nói chuyện thời tiết, và những câu nói về nó còn cổ h
 :::
 
 ::: misconception mis:wth-cloud-vapour (Mây là hơi nước)
-"Màu trắng của mây, hay của làn hơi bốc lên từ ấm nước, là hơi nước." Hơi nước là chất khí ta không nhìn thấy, và nó có mặt khắp không khí trong suốt quanh ta. Mây gồm những giọt nước lỏng hoặc hạt băng cỡ $\qty{10}{µm}$, và chúng tán xạ ánh sáng (@sec:wth-clouds). Không khí trong mây chứa lượng nước ở dạng hơi vô hình nhiều gấp khoảng 35 lần lượng nước ở dạng giọt (@ex:wth-cloud-water). Mây chỉ là phần nhỏ đã ngưng tụ.
+"Màu trắng của mây, hay của làn hơi bốc lên từ ấm nước, là hơi nước." Hơi nước là chất khí ta không nhìn thấy, và nó có mặt khắp không khí trong suốt quanh ta. Mây gồm những giọt nước lỏng hoặc hạt băng bán kính cỡ $\qty{10}{µm}$, và chúng tán xạ ánh sáng (@sec:wth-clouds). Không khí trong mây chứa lượng nước ở dạng hơi vô hình nhiều gấp khoảng 35 lần lượng nước ở dạng giọt (@ex:wth-cloud-water). Mây chỉ là phần nhỏ đã ngưng tụ.
 :::
 
 ::: misconception mis:wth-rh-full (Ở độ ẩm 100 % không khí toàn là nước)

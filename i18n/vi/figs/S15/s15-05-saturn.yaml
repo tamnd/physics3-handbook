@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-05-saturn.py in Vietnamese.
+'$t\;(\mathrm{s})$': '$t\;(\mathrm{s})$'
+'$P\;(\mathrm{GW})$': '$P\;(\mathrm{GW})$'
+'liftoff': 'rời bệ'
+'centre engine off': 'tắt động cơ giữa'
+'outer engines off': 'tắt các động cơ ngoài'
+'A graph of the power P in gigawatts, from 0 to 80, against the time t in seconds, from 0 to 180. A dot at 0 gigawatts near 0 seconds is marked liftoff. At 135 seconds a dot at about 66 gigawatts and a dot below it at about 53 gigawatts are joined by a dashed upright line, marked centre engine off. At 162 seconds a dot at about 74 gigawatts and a dot at 0 are joined by a dashed upright line, marked outer engines off.': 'Đồ thị công suất P tính bằng gigaoát, từ 0 đến 80, theo thời gian t tính bằng giây, từ 0 đến 180. Một chấm ở 0 gigaoát gần 0 giây được ghi là rời bệ. Ở 135 giây, một chấm ở khoảng 66 gigaoát và một chấm phía dưới ở khoảng 53 gigaoát được nối bằng một đường thẳng đứng nét đứt, ghi tắt động cơ giữa. Ở 162 giây, một chấm ở khoảng 74 gigaoát và một chấm ở 0 được nối bằng một đường thẳng đứng nét đứt, ghi tắt các động cơ ngoài.'

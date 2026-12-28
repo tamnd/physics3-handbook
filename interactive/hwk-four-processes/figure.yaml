@@ -1,0 +1,72 @@
+# T1, chapter 3, fig:hwk-four-processes. A monatomic ideal gas from 1.0 L and 300 kPa: 1 at a fixed volume to 100 kPa,
+# 2 at a fixed pressure, 3 at a fixed temperature and 4 with no heat, each to 3.0 L. W is eq:hwk-work, U = 3/2 p V,
+# and Q = ΔU - W. The start values are the end of the isotherm in the still picture figs/T1/t1-03-four-processes.py,
+# where W = -300 ln 3 = -330 J.
+inputs:
+  - key: k
+    label:
+      en: "Process: 1 isochoric, 2 isobaric, 3 isothermal, 4 adiabatic"
+      vi: "Quá trình: 1 đẳng tích, 2 đẳng áp, 3 đẳng nhiệt, 4 đoạn nhiệt"
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: s
+    label:
+      en: "Part of the path that the gas has gone (%)"
+      vi: "Phần đường đi mà khí đã qua (%)"
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: W
+    label:
+      en: "Work on the gas, <var>W</var>"
+      vi: "Công thực hiện lên khí, <var>W</var>"
+    unit: "J"
+    digits: 0
+  - key: Q
+    label:
+      en: "Heat into the gas, <var>Q</var>"
+      vi: "Nhiệt truyền vào khí, <var>Q</var>"
+    unit: "J"
+    digits: 0
+  - key: dU
+    label:
+      en: "Change of the internal energy, Δ<var>U</var>"
+      vi: "Độ biến thiên nội năng, Δ<var>U</var>"
+    unit: "J"
+    digits: 0
+say:
+  start:
+    en: "The gas is in its first state, at 1.0 L and 300 kPa. Move the second slider to send it along the path."
+    vi: "Khí đang ở trạng thái đầu, 1,0 L và 300 kPa. Hãy kéo thanh trượt thứ hai để đưa nó đi dọc đường."
+  volume:
+    en: "The piston does not move, so there is no work. The gas gives out {lost} J of heat, and its internal energy falls by as much."
+    vi: "Pit-tông không dịch chuyển nên không có công. Khí tỏa ra {lost} J nhiệt, và nội năng giảm đúng chừng ấy."
+  pressure:
+    en: "Of the {Q} J of heat that goes in, {dU} J stays in the gas as internal energy, and {out} J leaves as work on the piston."
+    vi: "Trong {Q} J nhiệt đi vào, {dU} J ở lại trong khí dưới dạng nội năng, còn {out} J đi ra dưới dạng công đẩy pit-tông."
+  temperature:
+    en: "The temperature stays the same, and so does the internal energy. All of the {Q} J of heat that goes in leaves as work."
+    vi: "Nhiệt độ không đổi, nên nội năng cũng không đổi. Toàn bộ {Q} J nhiệt đi vào đều đi ra dưới dạng công."
+  no-heat:
+    en: "No heat goes in, so the gas pays for its {out} J of work with its internal energy, and it cools."
+    vi: "Không có nhiệt đi vào, nên khí lấy nội năng để sinh công {out} J, và nó nguội đi."
+checks:
+  # the isotherm to 3.0 L: W = -300 ln 3 = -329.6 J and Q = 329.6 J
+  - in: {}
+    out: {p: 100, W: -329.5836866004329, Q: 329.5836866004329, dU: 0, say: temperature}
+  # at a fixed volume to 100 kPa: no work, and 300 J of heat out
+  - in: {k: 1}
+    out: {p: 100, W: 0, Q: -300, dU: -300, say: volume}
+  # at 300 kPa to 3.0 L: 600 J of work out, 900 J into U, 1500 J of heat
+  - in: {k: 2}
+    out: {p: 300, W: -600, Q: 1500, dU: 900, say: pressure}
+  # with no heat to 3.0 L: 300/3^(5/3) = 48.1 kPa, and U pays 233.7 J
+  - in: {k: 4}
+    out: {p: 48.0749856769136, W: -233.66256445388882, Q: 0, dU: -233.66256445388882, say: no-heat}
+  # the first state
+  - in: {s: 0}
+    out: {p: 300, say: start}

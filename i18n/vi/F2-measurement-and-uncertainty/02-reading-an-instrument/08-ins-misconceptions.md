@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/02-reading-an-instrument/08-ins-misconceptions.md
-source_hash: "7ea4ff42"
+source_hash: "d18d3eed"
 translator: agent
 reviewed_by: ""
 ---
 
-Sáu ý tưởng sai về việc đọc một dụng cụ đo là phổ biến trong các báo cáo thực hành. Mỗi ý tưởng đi kèm với bằng chứng chống lại nó từ chương này.
+Có sáu ý sai về việc đọc dụng cụ đo cứ lặp lại mãi trong các báo cáo thực hành. Dưới đây là từng ý, đặt cạnh những gì chương này đã chỉ ra.
 
 ::: misconception mis:ins-smallest-division (Độ bất định của một số đọc là độ chia nhỏ nhất)
 Độ chia nhỏ nhất là độ phân giải $\delta x$, độ rộng của khoảng mà số đọc để ngỏ. Nó không phải là một độ bất định chuẩn. Số đọc để lại một nửa độ rộng $a = \delta x/2$. Khi không có gì ưu tiên một chỗ trong khoảng, độ bất định chuẩn là $a/\sqrt{3} = \delta x/\sqrt{12}$, khoảng 0,29 của một độ chia (@sec:ins-rectangular). Nêu cả một độ chia là phóng đại nó lên 3,5 lần. Mặt khác, độ phân giải thường không phải là thành phần lớn nhất. Sự hiệu chuẩn của dụng cụ (@sec:ins-calibration), việc chỉnh số không của nó, hay nhiễu của tín hiệu có thể lớn hơn, và khi đó độ chia hoàn toàn không phải là độ bất định.

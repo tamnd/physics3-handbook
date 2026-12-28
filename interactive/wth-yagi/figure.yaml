@@ -43,7 +43,7 @@ say:
     en: "The pressure is {p} hPa, or {q} hPa with the tide taken away. The wind blows from {dir}° at {v} m/s."
     vi: "Áp suất là {p} hPa, hay {q} hPa khi đã trừ thuỷ triều. Gió thổi từ hướng {dir}° với tốc độ {v} m/s."
   storm:
-    en: "The pressure is {p} hPa, or {q} hPa with the tide taken away. The wind blows from {dir}° at {v} m/s, a gale: the typhoon is close."
+    en: "The pressure is {p} hPa, or {q} hPa with the tide taken away. The wind blows from {dir}° at {v} m/s, a strong wind: the typhoon is close."
     vi: "Áp suất là {p} hPa, hay {q} hPa khi đã trừ thuỷ triều. Gió thổi từ hướng {dir}° với tốc độ {v} m/s, gió mạnh: cơn bão đang ở gần."
 # sec:wth-air-pressure and the still picture: the low of 985 hPa at 18:00 on 7 September (t = 42), with the wind
 # from 330° at 14.9 m/s; the tide of September at 18:00 is -1.86 hPa. sec:wth-storms: the wind turned clockwise,

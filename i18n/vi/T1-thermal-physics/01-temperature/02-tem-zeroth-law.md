@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí thứ không và nhiệt độ
 source: content/T1-thermal-physics/01-temperature/02-tem-zeroth-law.md
-source_hash: "bf935325"
+source_hash: "8221d847"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Kết quả này là một sự thật của kinh nghiệm, không phải một 
 
 ## Một quan hệ không nhất thiết phải đúng
 
-Để thấy rằng nguyên lí thứ không có nói lên một điều gì đó, hãy so sánh nó với một quan hệ mà cùng bước đó không đúng. Gọi hai vật là "hút nhau" khi chúng kéo nhau bằng một lực từ. Một nam châm hút một cái đinh sắt, và nó hút một cái đinh sắt thứ hai. Hai cái đinh, khi ở xa nam châm, không hút nhau. "Cùng bị hút về một vật thứ ba" không dẫn đến "hút nhau". Quan hệ hút nhau không có tính bắc cầu: bước đi từ "A với C" và "B với C" đến "A với B" không đúng.
+Để thấy rằng nguyên lí thứ không thật sự nói lên một điều, hãy so sánh nó với một quan hệ mà cùng bước đó không đúng. Gọi hai vật là "hút nhau" khi chúng kéo nhau bằng một lực từ. Một nam châm hút một cái đinh sắt, và nó hút một cái đinh sắt thứ hai. Hai cái đinh, khi ở xa nam châm, không hút nhau. "Cùng bị hút về một vật thứ ba" không dẫn đến "hút nhau". Quan hệ hút nhau không có tính bắc cầu: bước đi từ "A với C" và "B với C" đến "A với B" không đúng.
 
 Cân bằng thì khác, và chỉ thí nghiệm mới cho biết điều đó. Nguyên lí thứ không nói rằng cân bằng nhiệt có tính bắc cầu. Nó cũng có tính đối xứng, vì nếu A không làm thay đổi B thì B không làm thay đổi A, và mỗi vật cân bằng với chính nó. Một quan hệ có ba tính chất này là một quan hệ tương đương (math3:A1). Nó chia mọi trạng thái của mọi vật thành các lớp: hai trạng thái thuộc một lớp khi chúng cân bằng với nhau, và thuộc hai lớp khác nhau khi chúng không cân bằng với nhau. Mỗi trạng thái thuộc một lớp và chỉ một lớp.
 

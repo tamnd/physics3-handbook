@@ -2,7 +2,7 @@
 title: Covariance and the correlation coefficient
 ---
 
-The budget of @sec:cov-shared-error lost a fact: the two lengths share most of their error. How do we write that fact down? A standard uncertainty describes one estimate. It is the standard deviation of the error you might have made. A pair of estimates needs one more number, which says how their two errors vary together. That number is a covariance.
+The budget of @sec:cov-shared-error lost a fact: the two lengths share most of their error. We now write that fact down. A standard uncertainty describes one estimate. It is the standard deviation of the error you might have made. A pair of estimates needs one more number, which says how their two errors vary together. That number is a covariance.
 
 ## The covariance of two errors
 

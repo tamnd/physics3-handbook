@@ -1,12 +1,12 @@
 ---
 title: Hiệp phương sai và hệ số tương quan
 source: content/F2-measurement-and-uncertainty/07-correlation/02-cov-covariance.md
-source_hash: "2f47fe8c"
+source_hash: "9e326194"
 translator: agent
 reviewed_by: ""
 ---
 
-Bảng tổng hợp ở @sec:cov-shared-error đã đánh mất một điều: hai chiều dài chung phần lớn sai số. Làm sao ghi lại điều đó? Độ bất định chuẩn chỉ mô tả từng ước lượng. Nó là độ lệch chuẩn của sai số mà bạn có thể đã mắc. Một cặp ước lượng cần thêm một con số, cho biết hai sai số biến thiên cùng nhau ra sao. Con số đó là hiệp phương sai.
+Bảng tổng hợp ở @sec:cov-shared-error đã đánh mất một điều: hai chiều dài chung phần lớn sai số. Bây giờ ta ghi lại điều đó. Độ bất định chuẩn chỉ mô tả từng ước lượng. Nó là độ lệch chuẩn của sai số mà bạn có thể đã mắc. Một cặp ước lượng cần thêm một con số, cho biết hai sai số biến thiên cùng nhau ra sao. Con số đó là hiệp phương sai.
 
 ## Hiệp phương sai của hai sai số
 

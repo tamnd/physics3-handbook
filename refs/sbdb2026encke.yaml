@@ -1,0 +1,8 @@
+key: sbdb2026encke
+type: web
+title: JPL Small-Body Database, record of 2P/Encke
+url: https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2P
+year: 2026
+accessed: 2026-12-25
+open: true
+note: The osculating elements of comet 2P/Encke, orbit solution of 2026-12-21 at the epoch JD 2460750.5 (eccentricity 0.8470858, semi-major axis 2.2182116 au, period 1206.7099 d, perihelion JD 2460240.0676). F5 Chapter 3 solves Kepler's equation with them in examples/F5/roots. NASA data are in the public domain.

@@ -30,11 +30,11 @@ title: Summary
 
 *Clouds and fog.*
 
-- A small drop needs air above saturation to grow, by about $\qty{1.1}{nm}$ divided by its radius. Drops start on condensation nuclei of salt, smoke and dust, about $\qty{0.1}{µm}$ across, a few hundred to a few thousand in each cubic centimetre.
+- A small drop needs air above saturation to grow, by about $\qty{1.1}{nm}$ divided by its radius. Drops start on condensation nuclei of salt, smoke and dust, about $\qty{0.1}{µm}$ in radius, a few hundred to a few thousand in each cubic centimetre.
 - A cloud drop of $\qty{10}{µm}$ falls at $\qty{1.2}{cm/s}$, so rising air holds it up. A small cumulus holds about $\qty{0.5}{g}$ of drops in each cubic metre, much less than its vapour. A raindrop holds about a million cloud drops.
 - A squeezed bottle of damp, smoky air makes a cloud when released: it expands, cools by about $\qty{4}{K}$ along $T \propto p^{2/7}$ and falls below its dew point.
 - Radiation fog forms on clear, calm nights and fills valleys. Advection fog forms when damp air from the sea flows over cooler ground. At Noi Bai in 2024 all 43 fog reports came from January to April, between 1:30 and 11:00, with light wind.
-- Above its base, a cloud cools at about $\qty{4}{K/km}$ to $\qty{5}{K/km}$, slower than the air around, so it rises to the tropopause as a thunderstorm. Noi Bai heard thunder on 74 days of 2024, most often in the evening.
+- Above its base, the rising air of a cloud cools at about $\qty{4}{K/km}$ to $\qty{5}{K/km}$, slower than the air around, so it can climb to the tropopause as a thunderstorm. Noi Bai heard thunder on 74 days of 2024, most often in the evening.
 
 *Fronts and storms.*
 

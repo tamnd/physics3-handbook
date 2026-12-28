@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/11-weather-at-home/summary.md
-source_hash: "5271d78d"
+source_hash: "284e4f4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,11 +34,11 @@ reviewed_by: ""
 
 *Mây và sương mù.*
 
-- Một giọt nhỏ chỉ lớn lên được khi không khí vượt quá bão hoà một lượng cỡ $\qty{1.1}{nm}$ chia cho bán kính của giọt. Giọt nước bắt đầu trên các hạt nhân ngưng tụ là muối, khói và bụi, cỡ $\qty{0.1}{µm}$, vài trăm tới vài nghìn hạt trong mỗi xentimét khối.
+- Một giọt nhỏ chỉ lớn lên được khi không khí vượt quá bão hoà một lượng cỡ $\qty{1.1}{nm}$ chia cho bán kính của giọt. Giọt nước bắt đầu trên các nhân ngưng kết là muối, khói và bụi, bán kính cỡ $\qty{0.1}{µm}$, vài trăm tới vài nghìn hạt trong mỗi xentimét khối.
 - Một giọt mây $\qty{10}{µm}$ rơi với tốc độ $\qty{1.2}{cm/s}$, nên không khí bốc lên giữ được nó. Một đám mây tích nhỏ chứa khoảng $\qty{0.5}{g}$ giọt nước trong mỗi mét khối, ít hơn nhiều so với lượng hơi nước của nó. Một hạt mưa chứa khoảng một triệu giọt mây.
 - Bóp một chai chứa không khí ẩm có chút khói rồi thả ra, ta được một đám mây: không khí giãn nở, lạnh đi khoảng $\qty{4}{K}$ theo $T \propto p^{2/7}$ và xuống dưới điểm sương của nó.
 - Sương mù bức xạ hình thành vào những đêm trời quang, lặng gió, và lấp đầy các thung lũng. Sương mù bình lưu hình thành khi không khí ẩm từ biển tràn qua mặt đất lạnh hơn. Ở Nội Bài năm 2024, cả 43 bản tin có sương mù đều rơi vào tháng 1 tới tháng 4, giữa 1:30 và 11:00, khi gió nhẹ.
-- Phía trên chân mây, đám mây lạnh đi khoảng $\qty{4}{K/km}$ tới $\qty{5}{K/km}$, chậm hơn không khí xung quanh, nên nó bốc lên tới đỉnh tầng đối lưu thành một cơn dông. Nội Bài nghe tiếng sấm vào 74 ngày của năm 2024, thường nhất vào buổi tối.
+- Phía trên chân mây, không khí bốc lên trong mây nguội đi khoảng $\qty{4}{K/km}$ tới $\qty{5}{K/km}$, chậm hơn không khí xung quanh, nên nó bốc lên tới đỉnh tầng đối lưu thành một cơn dông. Nội Bài nghe tiếng sấm vào 74 ngày của năm 2024, thường nhất vào buổi tối.
 
 *Frông và bão.*
 

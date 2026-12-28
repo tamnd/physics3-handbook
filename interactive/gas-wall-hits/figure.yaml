@@ -1,0 +1,68 @@
+# T1, chapter 2, fig:gas-wall-force. The force on a small part of a wall, in units of its mean, from hits at random
+# times: 6 in each unit of time in the thin gas, each 0.08 long. The start is panel (a) of the still picture
+# figs/T1/t1-02-wall-force.py, with its hits; at the density 100 the picture is like its panel (b). The force of
+# random hits swings about its mean by about 1/sqrt(6 n 0.08) times a factor for the spread of the speeds, so a gas
+# 100 times as dense swings about a tenth as much. The numbers of the checks hold for this one record and are not a
+# law.
+inputs:
+  - key: n
+    label:
+      en: "Density, in units of the thin gas"
+      vi: "Mật độ, so với khí loãng"
+    min: 1
+    max: 100
+    step: 1
+    start: 1
+  - key: w
+    label:
+      en: "Time over which a gauge takes the mean"
+      vi: "Khoảng thời gian đồng hồ đo lấy trung bình"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 0
+readout:
+  - key: sd
+    label:
+      en: "Swing of the force about its mean"
+      vi: "Độ dao động của lực quanh trung bình"
+    unit: "%"
+    digits: 0
+  - key: gsd
+    label:
+      en: "Swing of the reading of the gauge"
+      vi: "Độ dao động của số chỉ đồng hồ"
+    unit: "%"
+    digits: 0
+  - key: none
+    label:
+      en: "Part of the time with no hit"
+      vi: "Phần thời gian không có va chạm"
+    unit: "%"
+    digits: 0
+say:
+  thin:
+    en: "The hits come one by one. For {none} % of the time nothing pushes on this part of the wall."
+    vi: "Các va chạm đến từng cái một. Trong {none} % thời gian, không có gì đẩy lên phần thành này."
+  some:
+    en: "The hits begin to overlap. The force still swings by {sd} % about its mean."
+    vi: "Các va chạm bắt đầu chồng lên nhau. Lực vẫn dao động {sd} % quanh trung bình."
+  dense:
+    en: "Many hits overlap at each moment, and the force swings by only {sd} %. This steady push is the pressure times the area."
+    vi: "Lúc nào cũng có nhiều va chạm chồng lên nhau, và lực chỉ dao động {sd} %. Sức đẩy đều này chính là áp suất nhân diện tích."
+  gauge:
+    en: "A gauge is slow: it shows the mean of the force over a short time. Its reading swings by {gsd} %, and the force by {sd} %."
+    vi: "Đồng hồ đo phản ứng chậm: nó cho trung bình của lực trong một khoảng thời gian ngắn. Số chỉ dao động {gsd} %, còn lực dao động {sd} %."
+checks:
+  # the thin gas of panel (a)
+  - in: {}
+    out: {sd: 184.63208233252303, gsd: 184.63208233252303, none: 69.13086913086913, say: thin}
+  # ten times as dense: almost no moment without a hit
+  - in: {n: 10}
+    out: {sd: 52.53841100199559, none: 0.6993006993006993, say: some}
+  # 100 times as dense, as in panel (b): about a tenth of the first swing
+  - in: {n: 100}
+    out: {sd: 17.5241179242252, none: 0, say: dense}
+  # a gauge that takes the mean over one unit of time smooths the spikes of the thin gas
+  - in: {w: 1}
+    out: {sd: 184.63208233252303, gsd: 43.715329886858825, say: gauge}

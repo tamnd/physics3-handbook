@@ -33,7 +33,7 @@ The rise of the pressure tells us how deep the cold air is. A layer of cold air 
 ::: example ex:wth-front-depth (How deep is the cold air?)
 From 5:30 to 10:00 on 19 March the pressure at Noi Bai rose by $\qty{6}{hPa}$, and the temperature fell by $\qty{5}{K}$, to $\qty{18}{°C}$. How deep was the cold air behind the front?
 
-*Estimate.* The cold air is $2\,\%$ denser. Adding a few hectopascals, a few tenths of a percent of the weight of the whole air, needs a layer a tenth as deep as $H$, about a kilometre.
+*Estimate.* The cold air is $2\,\%$ denser. Adding a few hectopascals, a few tenths of a percent of the weight of the whole air, needs a layer one or two tenths as deep as $H$, a kilometre or so.
 
 *Solution.* Part of the rise is the daily tide. In March it lifts the pressure from $\qty{-0.25}{hPa}$ at 5:00 to $\qty{2.75}{hPa}$ at 10:00, a rise of $\qty{3}{hPa}$. So the front gave $\Delta p = \qty{3}{hPa}$. At $T = \qty{291.15}{K}$ the scale height is $H = RT/(M g) = \qty{8520}{m}$. Then
 $$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{3}{1016} \times \frac{291.15}{5} \times \qty{8520}{m} = \qty{1.5}{km} . $$

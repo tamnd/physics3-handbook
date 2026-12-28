@@ -1,0 +1,7 @@
+# Licence of the data
+
+The light curve comes from the archive MAST (Barbara A. Mikulski Archive for Space Telescopes) of the Space Telescope Science Institute: the light curve of TIC 420814525 (HD 209458) in sector 56 of TESS, made by the TESS Science Processing Operations Center at NASA Ames Research Center.
+
+The data use page of MAST (<https://archive.stsci.edu/publishing/data-use>, read on 2026-12-24) says: "Most data hosted at MAST are in the public domain. Per NASA policy, they are licensed under CC0 and therefore do not have restrictions on use. There are, however, expectations (or in some cases, requirements) that researchers acknowledge the originating mission and (usually) STScI in all scholarly publications." The data of TESS have no exclusive access period, and none of the restrictions of that page (the Digitized Sky Survey and the Guide Star Catalog) applies to them. CITATION.md gives the acknowledgement that MAST asks for.
+
+The extract keeps four of the columns of the file (the time, the corrected flux, its error and the flag of quality) for the 18 792 times with a flux, with the values rounded as `fetch.py` says. The CSV file of `extract/` is under the licence of the book (LICENSE). `fetch.py` and `SHA256SUMS` are under the code licence of this repository (LICENSE-CODE). The FITS file is not in the repository: `fetch.py` downloads it from MAST, checks its SHA-256 and writes the extract again.

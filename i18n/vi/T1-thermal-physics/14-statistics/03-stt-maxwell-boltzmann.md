@@ -57,7 +57,7 @@ $$ f(v) = 4\pi \left(\frac{m}{2\pi k_\mathrm{B}T}\right)^{3/2} v^2\,e^{-mv^2/(2k
 
 Maxwell tìm ra nó năm 1860, từ rất lâu trước khi có ai thử được nó [@maxwell1860]. Tập F3 đi tới cùng công thức ấy từ ba phân bố chuẩn, mỗi phương một phân bố. Hai thừa số chứa $v$ kéo về hai phía. Có ít cách để chậm, vì một vỏ nhỏ thì chật chội. Có ít cách để nhanh, vì tốc độ thì đắt. Đỉnh nằm ở giữa.
 
-Đường cong này đúng cho mọi chất khí tuân theo cơ học cổ điển, loãng hay đặc, và đúng cả cho chất lỏng. Lực giữa các phân tử thay đổi chỗ ở của chúng, nhưng không thay đổi việc chúng chạy nhanh bao nhiêu. Nó không còn đúng với những hạt nhẹ trong cái lạnh sâu, nơi vật lí lượng tử lên tiếng.
+Đường cong này đúng cho mọi chất khí tuân theo cơ học cổ điển, loãng hay đặc, và đúng cả cho chất lỏng. Lực giữa các phân tử thay đổi chỗ ở của chúng, nhưng không thay đổi việc chúng chạy nhanh bao nhiêu. Nó không còn đúng với những hạt nhẹ ở nhiệt độ rất thấp, nơi vật lí lượng tử lên tiếng.
 
 Đun nóng chất khí, và đường cong thấp xuống, rộng ra (@fig:stt-temperatures). Diện tích bên dưới vẫn bằng 1, vì phân tử nào cũng phải có một tốc độ nào đó.
 

@@ -1,7 +1,7 @@
 ---
 title: Frông và bão
 source: content/B1-physics-of-everyday-things/11-weather-at-home/05-wth-storms.md
-source_hash: "4e0c4208"
+source_hash: "87e5992c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Phần lớn các ngày, thời tiết Hà Nội thay đổi chậm, theo Mặt 
 
 ## Hai loại không khí
 
-Không khí nằm nhiều ngày trên một vùng sẽ mang nhiệt độ và lượng nước của vùng đó. Trên Siberia vào mùa đông, nó trở nên lạnh và khô. Trên Biển Đông vào mùa hè, nó trở nên ấm và ẩm. Một khối không khí như vậy, thường rộng cả nghìn kilômét, là một [khối khí]{.idx}. Mùa đông, gió mùa đông bắc đẩy các khối khí lạnh xuống phía nam vào Việt Nam, còn mùa hè, gió mùa tây nam mang các khối khí ấm từ biển vào.
+Không khí nằm nhiều ngày trên một vùng sẽ mang nhiệt độ và lượng nước của vùng đó. Trên Siberia vào mùa đông, nó trở nên lạnh và khô. Trên Biển Đông vào mùa hè, nó trở nên ấm và ẩm. Một khối không khí như vậy, thường rộng cả nghìn kilômét, là một [khối khí]{.idx}. Ở các mục trước, "khối khí" chỉ một lượng nhỏ không khí đang bốc lên; ở đây nó trải rộng trên cả một vùng. Mùa đông, gió mùa đông bắc đẩy các khối khí lạnh xuống phía nam vào Việt Nam, còn mùa hè, gió mùa tây nam mang các khối khí ấm từ biển vào.
 
 Hai khối khí không trộn vào nhau nhanh. Ở chỗ chúng gặp nhau, sự chuyển từ khối này sang khối kia dồn vào một dải hẹp.
 
@@ -37,12 +37,12 @@ Mức tăng của áp suất cho ta biết lớp không khí lạnh dày bao nhi
 ::: example ex:wth-front-depth (Không khí lạnh dày bao nhiêu?)
 Từ 5:30 tới 10:00 ngày 19 tháng 3, áp suất ở Nội Bài tăng $\qty{6}{hPa}$, và nhiệt độ giảm $\qty{5}{K}$, xuống $\qty{18}{°C}$. Lớp không khí lạnh phía sau frông dày bao nhiêu?
 
-*Ước lượng.* Không khí lạnh đặc hơn $2\,\%$. Muốn thêm vài héctôpascan, tức vài phần nghìn trọng lượng của toàn bộ không khí, cần một lớp dày bằng một phần mười $H$, khoảng một kilômét.
+*Ước lượng.* Không khí lạnh đặc hơn $2\,\%$. Muốn thêm vài héctôpascan, tức vài phần nghìn trọng lượng của toàn bộ không khí, cần một lớp dày bằng một hai phần mười $H$, cỡ một kilômét hơn.
 
 *Lời giải.* Một phần của mức tăng là thuỷ triều hằng ngày. Vào tháng 3, thuỷ triều nâng áp suất từ $\qty{-0.25}{hPa}$ lúc 5:00 lên $\qty{2.75}{hPa}$ lúc 10:00, tức tăng $\qty{3}{hPa}$. Vậy phần do frông là $\Delta p = \qty{3}{hPa}$. Ở $T = \qty{291.15}{K}$, độ cao thang là $H = RT/(M g) = \qty{8520}{m}$. Khi đó
 $$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{3}{1016} \times \frac{291.15}{5} \times \qty{8520}{m} = \qty{1.5}{km} . $$
 
-*Kiểm tra.* Sau frông, sân bay ghi mây có chân ở $\qty{1036}{m}$ lúc 7:00 và $\qty{1494}{m}$ lúc 8:00. Lớp mây đó nằm gần đỉnh cái nêm lạnh, nơi không khí ấm trườn lên trên nó, đúng ở độ sâu ta vừa tìm.
+*Kiểm tra.* Sau frông, sân bay ghi mây có chân ở $\qty{1036}{m}$ lúc 7:00 và $\qty{1494}{m}$ lúc 8:00. Lớp mây đó nằm gần đỉnh cái nêm lạnh, nơi không khí ấm trườn lên trên nó, đúng ở độ dày ta vừa tìm.
 :::
 
 ## Vì sao frông mang tới mây
