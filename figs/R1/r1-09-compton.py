@@ -42,4 +42,7 @@ def compton(c):
     for e, name, col in CURVES:
         xs = [180.0 * i / n for i in range(n + 1)]
         f.curve((xs, [share(e, x) for x in xs]), color=col, dash="dashed" if e > 1000 else "solid")
-        c.text(f(180.0, share(e, 180.0)), name, pos="right", gap=4, color=col)
+        if e > 1000:                 # above the flat end, clear of the name of the axis
+            c.text(f(165.0, share(e, 165.0)), name, pos="above", gap=4, color=col)
+        else:
+            c.text(f(180.0, share(e, 180.0)), name, pos="right", gap=4, color=col)
