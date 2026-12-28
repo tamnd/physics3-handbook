@@ -20,6 +20,13 @@ title: Summary
 - The density at a point is largest at the proton. The chance in a shell is largest at $r = a$ (@eq:hyd-shell). In the ground state the electron is inside $a$ in 32 of 100 measurements (@eq:hyd-share).
 - The size of the states grows as $n^2$ (@eq:hyd-mean-r). For $l = n - 1$ the most likely distance is Bohr's radius $n^2a$.
 - An s electron is found both farther out and closer in than the other electrons of its level (@fig:hyd-shells).
+- An atomic orbital is the wave function of one electron. A cut shows $n - 1$ borders where $\psi$ is zero: $n - l - 1$ circles and $l$ straight lines (@fig:hyd-cuts).
+- A cut hides what lies outside it, a cloud of dots hides the sign, and a surface hides the nodes inside (@tbl:hyd-pictures). The edge of a drawn surface is a choice.
+- In every state with a sharp energy the attraction gives twice the energy of the level, and the motion takes half of it back: $\langle U\rangle = -2\langle T\rangle$ (@eq:hyd-balance).
+- The mean of $1/\rho$ is $1/n^2$. The mean of $1/\rho^2$ is $2/n^3(2l + 1)$ (@eq:hyd-one-over-square).
+- All atoms with two particles have the same picture. Only the scales of length and energy differ (@eq:hyd-scales). For charges $\pm e$ the size times the binding energy is $\qty{0.72}{eV.nm}$ (@eq:hyd-size-energy).
+- The momenta in the ground state have the density $\propto 1/(1 + q^2)^4$ (@eq:hyd-momentum). Experiments that knock the electron out confirm the curve (@fig:hyd-momentum). The momentum zero is the most frequent one, and Bohr's momentum is the root of the mean square.
+- The measured levels agree with $1/n^2$ to about one part in $10^5$. They lie a little deeper, and the gap falls about as $1/n^3$ (@tbl:hyd-lab-result). The likely cause is the speed of the electron.
 
 ## Symbols
 
@@ -51,3 +58,16 @@ title: Summary
 | $\delta$ | quantum defect | @sec:hyd-counting |
 | $P$ | probability to find the electron inside a ball | @sec:hyd-radial |
 | $R$ | part of the wave function that depends on the distance | @sec:hyd-radial |
+| $T$ | kinetic energy; $\langle T\rangle$ is its mean | @sec:hyd-means |
+| $U$ | potential energy; $\langle U\rangle$ is its mean | @sec:hyd-means |
+| $v$ | speed of the electron, as the root of the mean square | @sec:hyd-means |
+| $\alpha$ | fine-structure constant in $v = \alpha c$; in @exr:hyd-bell the constant of a bell | @sec:hyd-means |
+| $Z$ | charge of the nucleus in units of $e$ | @sec:hyd-relatives |
+| $\Phi$ | wave function of the momentum | @sec:hyd-momentum |
+| $q$ | momentum in units of $\hbar/a$ | @sec:hyd-momentum |
+| $p_0$ | momentum of an electron of the beam | @sec:hyd-momentum |
+| $\varphi$ | angle by which one detector is turned around the beam | @sec:hyd-momentum |
+| $T_n$ | depth of the level $n$ as a wave number | @sec:hyd-levels-lab |
+| $R_\mathrm{H}$, $R_\mathrm{D}$ | Rydberg constants of hydrogen and deuterium | @sec:hyd-levels-lab |
+| $m$ | number of the lower level of a line | @sec:hyd-levels-lab |
+| $G_m$ | gap between the measured and the calculated depth of the level $m$ | @sec:hyd-levels-lab |

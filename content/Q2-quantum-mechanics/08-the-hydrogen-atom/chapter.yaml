@@ -1,7 +1,7 @@
 title: The hydrogen atom
-budget: 46
-concepts: [principal-quantum-number, radial-probability-density]
-figures: [q2-08-opening, q2-08-two-particles, q2-08-wells, q2-08-two-ends, q2-08-ground, q2-08-size, q2-08-recursion, q2-08-runaway, q2-08-ladder, q2-08-squares, q2-08-ellipses, q2-08-sodium, q2-08-point-shell, q2-08-radial, q2-08-shells, q2-08-ex-powers, q2-08-ex-curves, q2-08-ex-counts]
+budget: 90
+concepts: [principal-quantum-number, radial-probability-density, atomic-orbital]
+figures: [q2-08-opening, q2-08-two-particles, q2-08-wells, q2-08-two-ends, q2-08-ground, q2-08-size, q2-08-recursion, q2-08-runaway, q2-08-ladder, q2-08-squares, q2-08-ellipses, q2-08-sodium, q2-08-point-shell, q2-08-radial, q2-08-shells, q2-08-cuts, q2-08-three-pictures, q2-08-balance, q2-08-same-cloud, q2-08-relatives, q2-08-knock, q2-08-momentum, q2-08-lab-line, q2-08-lab-gaps, q2-08-ex-powers, q2-08-ex-curves, q2-08-ex-counts, q2-08-ex-cuts, q2-08-ex-momenta, q2-08-ex-mistakes]
 sims: []
-data: []
-sources: [phipps1927, schrodinger1926, pauli1926, sommerfeld1916, griffiths2018, shankar1994, landau1977]
+data: [nist-h-lines, nist-d-lines, lohmann1981]
+sources: [phipps1927, schrodinger1926, pauli1926, sommerfeld1916, mulliken1932, stodolna2013, pohl2010, hoglund1965, kazimierczuk2014, lohmann1981, vos1996, podolsky1929, mccarthy1983, kramida2026, edlen1966, griffiths2018, shankar1994, landau1977]
