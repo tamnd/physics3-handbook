@@ -1,7 +1,7 @@
 ---
 title: Hàm hợp lí
 source: content/F6-data-analysis-for-physicists/02-likelihood/index.md
-source_hash: "2f4336be"
+source_hash: "673a7bf8"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chương 1 đã hỏi liệu 12 sự kiện gần 125 GeV có thể là ngẫu n
 
 Công cụ là hàm hợp lí, mà bạn đã gặp một lần ở @sec:pwl-likelihood, khi nó cho số mũ của một luật lũy thừa. Ở đây nó trở thành công cụ chính của cả tập sách, và ý tưởng của nó gói gọn trong một dòng. Hãy viết xác suất của dữ liệu bạn có như một hàm của đại lượng chưa biết, rồi tìm giá trị của đại lượng ấy làm cho xác suất lớn nhất.
 
-Ba mục đầu xây dựng ý tưởng trên những trường hợp nhỏ đã biết đáp số. Chúng đọc ngược một số đếm Poisson và tìm thời gian sống của muon từ 20 thời điểm phân rã. Chúng tìm tâm của đỉnh Z bằng phương pháp Newton. Chúng chỉ ra bình phương tối thiểu đến từ đâu, và vì sao nó hỏng khi các khoảng thưa sự kiện. Các mục sau khớp một đỉnh trên nền phông mà không chia khoảng, và cho một khoảng tin cậy từ hình dạng của hàm hợp lí. Chúng cũng kiểm tra phương pháp trên các thí nghiệm mô phỏng, và một bài thực hành khớp khối lượng của hạt mới từ các sự kiện của CMS. Mã là gói Go `examples/F6/likelihood`, được kiểm tra trước trên dữ liệu mô phỏng có đáp số đã biết.
+Ba mục đầu xây dựng ý tưởng trên những trường hợp nhỏ đã biết đáp số. Chúng đọc ngược một số đếm Poisson và tìm thời gian sống của muon từ 20 thời điểm phân rã. Chúng tìm tâm của đỉnh Z bằng phương pháp Newton. Chúng chỉ ra bình phương tối thiểu đến từ đâu, và vì sao nó hỏng khi các khoảng thưa sự kiện. Các mục sau khớp một đỉnh trên nền phông mà không chia khoảng, và cho một khoảng từ hình dạng của hàm hợp lí. Chúng cũng kiểm tra phương pháp trên các thí nghiệm mô phỏng, và một bài thực hành khớp khối lượng của hạt mới từ các sự kiện của CMS. Mã là gói Go `examples/F6/likelihood`, còn phép khớp đỉnh nằm trong `examples/F6/higgs4l`. Cả hai được kiểm tra trước trên dữ liệu mô phỏng có đáp số đã biết.
 
 ## Mục tiêu
 

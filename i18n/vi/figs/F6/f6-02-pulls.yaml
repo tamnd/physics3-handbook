@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-02-pulls.py in Vietnamese.
+'$\text{pull}$': '$\text{độ lệch chuẩn hoá}$'
+'(a)~28 events': '(a)~28 sự kiện'
+'(b)~112 events': '(b)~112 sự kiện'
+'Two histograms. (a) The fitted peak position of 10000 simulated experiments of 28 events, from 110 to 150 GeV, on a logarithmic axis from 1 to 10000. A tall narrow peak of a few thousand per bin stands at 125 GeV, and a low flat floor of about twenty per bin runs across the whole range. (b) The pulls of 2000 experiments of 112 events, from minus 4 to 4, in bins of one half. The bars follow a bell curve, the standard Gaussian, with its top near 400 at zero.': 'Hai biểu đồ tần số. (a) Vị trí đỉnh khớp được của 10000 thí nghiệm mô phỏng 28 sự kiện, từ 110 đến 150 GeV, trên trục logarit từ 1 đến 10000. Một đỉnh cao và hẹp vài nghìn mỗi khoảng đứng ở 125 GeV, và một nền thấp, phẳng, chừng hai mươi mỗi khoảng trải khắp miền. (b) Độ lệch chuẩn hoá của 2000 thí nghiệm 112 sự kiện, từ âm 4 đến 4, trong các khoảng rộng một nửa. Các cột theo một đường hình chuông, hàm Gauss chuẩn, với đỉnh gần 400 ở 0.'

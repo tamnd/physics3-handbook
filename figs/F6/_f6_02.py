@@ -176,3 +176,4 @@ assert len(ZEV) == 47 and round(median(ZEV), 2) == 90.68
 assert round(math.exp(logpoisson(12, 12)), 3) == 0.114
 assert abs(sum(TIMES) / 20 - 2.251) < 0.002
 assert len(HIG) == 28
+assert round(-dscore(newton(90.68, 3)[-1]), 3) == 7.148     # the curvature of the Z peak, sec:lik-intervals

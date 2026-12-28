@@ -1356,3 +1356,27 @@
     vi: hàm điểm
   home: F6/02-likelihood/02-lik-maximum
   prerequisites: [maximum-likelihood-estimate]
+- id: unbinned-likelihood
+  term:
+    en: unbinned likelihood
+    vi: hàm hợp lí không chia khoảng
+  forms:
+    en: [unbinned likelihoods]
+  home: F6/02-likelihood/04-lik-binned-unbinned
+  prerequisites: [likelihood-function]
+- id: likelihood-interval
+  term:
+    en: likelihood interval
+    vi: khoảng hợp lí
+  forms:
+    en: [likelihood intervals]
+  home: F6/02-likelihood/05-lik-intervals
+  prerequisites: [maximum-likelihood-estimate]
+- id: pull-distribution
+  term:
+    en: pull distribution
+    vi: phân bố độ lệch chuẩn hoá
+  forms:
+    en: [pull distributions]
+  home: F6/02-likelihood/06-lik-toys
+  prerequisites: [likelihood-interval, coverage-probability]
