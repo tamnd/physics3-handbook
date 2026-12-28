@@ -14,6 +14,14 @@ title: Summary
 - A fair race counts evaluations. If $f'$ costs as much as $f$, Newton's order per evaluation is $\sqrt2 = 1.414$, so the secant method is faster per evaluation.
 - The secant method keeps no bracket, and its line can turn flat far from the root. `Safe` keeps a bracket and takes a secant step only inside it. It bisects when two steps have not halved the bracket, so it needs at most about three times the steps of bisection. Brent's method adds inverse quadratic interpolation.
 - With a bracket and no derivative, use a safe mix. With a good start and a cheap derivative, use Newton's method. Bisection stays the fallback whose cost is known before the start.
+- A minimum is bracketed by three points $a < c < b$ with $f(c)$ below $f(a)$ and $f(b)$. The golden section puts its inner points at the fractions $1 - r$ and $r$ of the bracket, with $r = 1/\varphi = 0.618034$ from @eq:rts-golden. Each evaluation keeps the fraction 0.618 of the bracket.
+- Near a minimum $f$ changes with the square of the distance. A search that compares values finds the place only to about $\sqrt{\epsilon_\mathrm{m}\lvert f \rvert/f''}$, eight digits rather than sixteen. On the Lennard-Jones potential @eq:rts-lj the golden section stops at the error $1.39 \times 10^{-9}$ of @eq:rts-min-floor.
+- Newton's method on $f'$, @eq:rts-newton-min, finds the place of a minimum to full precision when $f''(x_\mathrm{m}) > 0$: seven steps from $r = 1$ reach $r_\mathrm{m} = 2^{1/6}$ within $2.2 \times 10^{-16}$. It seeks any zero of $f'$, so it needs a start where $f'' > 0$. From $r = 1.3$, beyond the inflection, it runs away.
+- Wien's constant comes from the root $x = 4.965114231744277$ of @eq:rts-wien, the peak of Planck's law @eq:rts-planck. With $h$, $c$ and $k$ fixed by the SI, $b = hc/(xk) = 2.8977719552 \times 10^{-3}$ m K, with no uncertainty. The fixed-point iteration $x \leftarrow g(x)$ converges near a root when $\lvert g'(x) \rvert < 1$, linearly with the factor $\lvert g'(x) \rvert$, here 0.0349.
+- The point L1 of the Sun and the Earth is the root of the balance @eq:rts-l1 in the turning frame. Hill's estimate @eq:rts-hill gives the bracket, and `Safe` gives 1 497 621 km from the Earth, 0.34 percent nearer than the estimate.
+- The levels of a finite well are the roots of @eq:rts-well. Multiplying by $\cos\xi$ or $-\sin\xi$ removes the poles, @eq:rts-well-smooth, and puts one level in each quarter period below $z_0$, so the well has $\lceil 2z_0/\pi \rceil$ levels. A well 1.00 nm wide and 2.00 eV deep holds three, lower than those of the infinite well by 39 to 46 percent.
+- In the lab, the angle of a weight pulled over a pulley is the root of the balance of torques @eq:rts-hang in $[0, \pi/2]$. The simulated readings follow the root with a root mean square difference of 0.97°, while $\tan\theta = M/m$ misses by up to 18°. A root moves with an input by @eq:rts-root-shift, which gives the uncertainty 0.395° of the predicted angle at $M = 100$ g. Only $M/m$ enters, so a common error of the scale cancels.
+- The misconceptions correct four ideas. A change of sign need not mean a root, and Newton's method need not converge fast. A minimum cannot be found as closely as a root, and an answer with no formula need not be an estimate.
 
 ## Symbols
 
@@ -33,3 +41,13 @@ title: Summary
 | $K$ | the bound on $\lvert f'' \rvert/(2\lvert f' \rvert)$ near the root | @sec:rts-newton |
 | $s_n$ | the slope of the secant through the last two points | @sec:rts-secant |
 | $p$ | the order of convergence | @sec:rts-secant |
+| $x_\mathrm{m}$ | the place of a minimum | @sec:rts-minima |
+| $\varphi$ | the golden ratio, $(1 + \sqrt5)/2$ | @sec:rts-minima |
+| $V$ | the potential energy of a pair of atoms | @sec:rts-minima |
+| $\varepsilon$, $\sigma$ | the depth and the size of the Lennard-Jones potential | @sec:rts-minima |
+| $b$ | Wien's constant, $\lambda_\mathrm{max}T$ | @sec:rts-physics |
+| $\mu$ | the mass of the smaller body over the total mass | @sec:rts-physics |
+| $z_0$ | the strength $a\sqrt{2mV_0}/\hbar$ of a finite well | @sec:rts-physics |
+| $\xi$, $\eta$ | $ka$ and $\kappa a$ in a finite well | @sec:rts-physics |
+| $\theta$ | the angle of the string from the vertical | @sec:rts-pendulum-lab |
+| $d$ | the distance from the hanging point to the pulley | @sec:rts-pendulum-lab |
