@@ -16,6 +16,9 @@ title: Notes
 - **One person.** MacKay counts the energy of a person in Britain, use by use, in kW h a day. His book is free to read online [@mackay2009].
 - **The data.** Our World in Data gives the energy, the electricity and the population of each country and year in one open file [@owid2026energy]. The data set data/B2/owid-energy of this book is an extract of it, with the script that made it.
 - **The two methods.** Our World in Data explains in a note why it moved to the physical energy content method in 2026, a year after the Statistical Review [@owid2026method]. The note also shows what changed in its charts.
+- **The balance of a country.** The United Nations publishes the energy balance of every country in one form each year, free to read [@unsd2025balances]. The data set data/B2/vietnam-balance keeps the page of Vietnam for 2023 and checks every sum of it.
+- **The flows of the United States.** Each year the Lawrence Livermore National Laboratory draws a Sankey diagram of the energy of the United States [@llnl2026flow]. It shows the energy services and the rejected energy.
+- **Sunlight and land.** The Global Solar Atlas maps the sunlight on the ground for every place on Earth [@gsa2026]. The statistical yearbook of Vietnam gives its area and its people [@nso2025yearbook].
 
 ## Model limits
 
@@ -24,6 +27,9 @@ title: Notes
 - **Where goods are made.** A country is charged with the energy of the goods made inside it. Goods made in China and bought in Europe add to the energy of China, not of Europe.
 - **The chain.** The efficiencies of @ex:enu-chain are model values. A real power station changes its efficiency with its load, and the losses of a grid change with the hour and the distance.
 - **The factor of substitution.** The value $\eta_\text{s} = 0.410$ is a choice of the statistics for 2024, not a property of any power station. Another factor gives other shares.
+- **The balance.** A balance is built from reports of mines, refineries, power stations and sellers of fuel, and the rows do not always meet. Vietnam in 2023 shows a statistical difference of $\qty{30.2}{TW h}$, and coke ovens that seem to make energy.
+- **The users' efficiencies.** The efficiencies of the users in @fig:enu-llnl are round values for the United States. The machines of Vietnam differ: more motorbikes, fewer cars and more coal furnaces.
+- **Estimates and the lab.** The estimates of @sec:enu-estimates rest on model values, and the sample record of the lab is simulated. One hot day of a home is not its year.
 
 ## Uses today
 
@@ -31,12 +37,14 @@ title: Notes
 - **Labels on appliances.** A fridge sold in Vietnam carries an energy label. It gives the electricity of a year in kW h, which turns into a mean power with the factor 8760 hours.
 - **Plans of a country.** A plan for the electricity of a country starts from the energy per person and its growth. It also needs the chain of efficiencies from the fuel to the user.
 - **Comparing sources.** Reports on the share of renewable energy must say which method they use. The same country can show a share of hydro of 7 percent or of 15 percent.
+- **Plans of the grid.** The planners of a grid read the flows of a balance to see how much fuel each new power station would save. They also see how much electricity each sector will need.
 
 ## Talk about it
 
 1. A friend reads that Vietnam uses 1.47 kW for each person and says that their home uses much less. Explain where the rest of the energy goes.
 2. Two reports give the share of wind and solar in a country, one by the substitution method and one by the physical energy content method. Decide which one to quote when you compare the fuel that the country saves, and give your reason.
 3. Discuss whether the energy per person is a fair way to compare a country that makes goods for the world with one that buys them.
+4. In @fig:enu-sankey, find the largest grey band. Discuss which change would shrink it most: better power stations, more wind and sunlight, or less use.
 
 Show a friend: find the energy label of a fridge at home and read its kilowatt hours of a year. Turn them into a mean power in watts with the 8760 hours of a year. Set it beside the 97 W of the friend's own body.
 

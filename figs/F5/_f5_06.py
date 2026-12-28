@@ -1,6 +1,7 @@
 """F5, Chapter 6: shared numbers of the figures, from the code of examples/F5/rk4.
 
-euler, midpoint, step, fixed, double and Solver repeat Euler, Midpoint, Step, Fixed, Double and Solver of rk4.go.
+euler, midpoint, step, fixed, double, Solver and implicit repeat Euler, Midpoint, Step, Fixed, Double, Solver and
+Implicit of rk4.go, and L_BI and L_PO are the decay rates of ExampleEuler_stiff and ExampleImplicit.
 pendulum, kepler and encke repeat Pendulum, Kepler and Encke of systems.go. GM, gm_au, gravity, jets, relativity,
 model_func, read_vectors and run repeat GM, gmAU, Gravity, Jets, Relativity, Model.Func, ReadVectors and Run of
 encke.go, and read the positions of data/F5/horizons-encke. Each loop adds in the order of the Go code, so the
@@ -93,6 +94,16 @@ class Solver:
             if path is not None:
                 path.append(self.y)
         return self.y
+
+
+def implicit(a, y, h):
+    m00, m01 = 1 - h * a[0][0], -h * a[0][1]
+    m10, m11 = -h * a[1][0], 1 - h * a[1][1]
+    det = m00 * m11 - m01 * m10
+    return [(m11 * y[0] - m01 * y[1]) / det, (m00 * y[1] - m10 * y[0]) / det]
+
+
+L_BI, L_PO = math.log(2) / (19.9 * 60), math.log(2) / 163.47e-6
 
 
 def pendulum(w2):

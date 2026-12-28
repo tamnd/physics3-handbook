@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-05-lab-readings.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.5$': '$0{,}5$'
+'share': 'tỉ lệ'
+'(a)~against the angle': '(a)~theo góc'
+'(b)~a straight line': '(b)~một đường thẳng'
+'Picture a: eleven dots against the angle from 0 to 90 degrees. They rise from zero to 0.25 at 45 degrees and fall back to zero, close to a smooth curve. Picture b: the same dots lie along a straight line from zero to 0.25 at the value 1.': 'Hình a: mười một chấm theo góc từ 0 đến 90 độ. Chúng đi lên từ không đến 0,25 tại 45 độ rồi trở về không, nằm sát một đường cong trơn. Hình b: cũng các chấm ấy nằm dọc theo một đường thẳng đi từ không đến 0,25 tại giá trị 1.'

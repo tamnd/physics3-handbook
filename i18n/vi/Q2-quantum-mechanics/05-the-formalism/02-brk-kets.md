@@ -1,7 +1,7 @@
 ---
 title: Trạng thái là một vectơ
 source: content/Q2-quantum-mechanics/05-the-formalism/02-brk-kets.md
-source_hash: "25d49d6c"
+source_hash: "d88eec30"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Ket không phải là một mũi tên trong căn phòng, dù với photon hai th
 
 Bạn của bạn có cơ sở $\lvert\beta\rangle$ và $\lvert\beta + 90°\rangle$ với $\beta = 45°$. Những con số nào nằm trong danh sách thứ hai? Trước hết, hãy vẽ mũi tên của photon. Sau đó vẽ cả hai cặp trục, @fig:brk-two-bases. Khi các trục xoay, mũi tên không nhúc nhích. Chỉ có các hình chiếu của nó thay đổi.
 
-::: figure fig:brk-two-bases {fig=q2-05-two-bases width=1}
+::: figure fig:brk-two-bases {fig=q2-05-two-bases width=1 interactive=brk-basis}
 Một trạng thái và hai danh sách. Mũi tên màu ở hai hình là một. (a) Trong cơ sở của bạn, các thành phần của nó là 0,6 và 0,8. (b) Trong cơ sở của người bạn, xoay đi $45°$, chúng là 0,99 và 0,14.
 :::
 

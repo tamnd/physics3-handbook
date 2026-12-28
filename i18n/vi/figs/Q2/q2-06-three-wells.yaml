@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-06-three-wells.py in Vietnamese.
+'(a)~one hill': '(a)~một cái bướu'
+'(b)~a node in the middle': '(b)~một nút ở giữa'
+'(c)~two nodes': '(c)~hai nút'
+'Three pictures with bars over three wells. a: three bars upwards, the middle one the tallest. The energy is minus root 2 and M is plus 1. b: the left bar goes up, the right one goes down with the same length, and the middle is empty. The energy is 0 and M is minus 1. c: the outer bars go up and the middle one down. The energy is root 2 and M is plus 1.': 'Ba hình có các cột trên ba giếng. a: ba cột hướng lên, cột giữa cao nhất. Năng lượng là trừ căn 2 và M là cộng 1. b: cột trái hướng lên, cột phải hướng xuống với cùng độ dài, và ở giữa trống. Năng lượng là 0 và M là trừ 1. c: hai cột ngoài hướng lên và cột giữa hướng xuống. Năng lượng là căn 2 và M là cộng 1.'

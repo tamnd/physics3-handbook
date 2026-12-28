@@ -52,7 +52,7 @@ $$ \psi = \pi\,\frac{\dot\phi}{\omega_r} = \frac{\pi}{\sqrt{n + 3}} . $$ {#eq:or
 
 For $n = -1$ this is $127.3^\circ$, for $n = 0$ (a pull of fixed size) $103.9^\circ$, and for $n = -2.5$ $254.6^\circ$. If $2\psi$ is not a rational multiple of $360^\circ$, the near points never come back to the same place, and the orbit fills a ring between the circles $r_1$ and $r_2$: a rosette (@fig:orb-rosettes).
 
-::: figure fig:orb-rosettes {fig=m3-05-rosettes width=1}
+::: figure fig:orb-rosettes {fig=m3-05-rosettes interactive=orb-precession width=1}
 Orbits of four forces $-kr^n$ that swing between $r_1 = 1$ and $r_2 = 3$ (dashed circles), from @eq:orb-binet. (a) A spring: an ellipse about the centre. (b) Gravity: an ellipse with the centre at a focus. (c) $n = -1$: $\psi = 124.3^\circ$, so each near point falls $111.4^\circ$ short of a full turn after the one before. (d) $n = -2.5$: $\psi = 259.9^\circ$, and each near point is $159.8^\circ$ past a full turn.
 :::
 

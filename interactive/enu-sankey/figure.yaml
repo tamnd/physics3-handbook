@@ -1,0 +1,58 @@
+# B2, chapter 1, fig:enu-node. The node of the fuel power stations of Vietnam in 2023 of figs/B2/b2-01-node.py, with
+# the efficiency of the fleet set by the reader. The electricity stays at 154.6 TW h, so the fuel is 154.6/eta and the
+# rejected energy is the fuel less 154.6 (eq:enu-node). The fuel keeps the shares of 2023, and the total
+# energy supply is 748.1 TW h plus the fuel. At the start, 0.3281 = 154.6/471.2, it is the still picture.
+inputs:
+  - key: eta
+    label:
+      en: "Efficiency of the fleet, <var>η</var>"
+      vi: "Hiệu suất của các nhà máy, <var>η</var>"
+    min: 0.25
+    max: 0.6
+    step: 0.0001
+    start: 0.3281
+readout:
+  - key: fuel
+    label:
+      en: "fuel"
+      vi: "nhiên liệu"
+    unit: "TW h"
+    digits: 1
+  - key: rejected
+    label:
+      en: "rejected"
+      vi: "thải bỏ"
+    unit: "TW h"
+    digits: 1
+  - key: coal
+    label:
+      en: "coal"
+      vi: "than"
+    unit: "TW h"
+    digits: 1
+  - key: tes
+    label:
+      en: "total energy supply"
+      vi: "tổng cung năng lượng"
+    unit: "TW h"
+    digits: 1
+say:
+  base:
+    en: "This is the fleet of 2023. It burns {fuelr} TW h of fuel and rejects {rejr} TW h."
+    vi: "Đây là các nhà máy năm 2023. Chúng đốt {fuelr} TW h nhiên liệu và thải bỏ {rejr} TW h."
+  less:
+    en: "The fleet burns {fuelr} TW h of fuel, {saver} TW h less than in 2023, and rejects {rejr} TW h."
+    vi: "Các nhà máy đốt {fuelr} TW h nhiên liệu, ít hơn năm 2023 là {saver} TW h, và thải bỏ {rejr} TW h."
+  more:
+    en: "The fleet burns {fuelr} TW h of fuel, {saver} TW h more than in 2023, and rejects {rejr} TW h."
+    vi: "Các nhà máy đốt {fuelr} TW h nhiên liệu, nhiều hơn năm 2023 là {saver} TW h, và thải bỏ {rejr} TW h."
+# Section 4: the fleet of 2023 burns 471.2 TW h and rejects 316.6 TW h; the total energy supply is 1219.3 TW h.
+# A fleet of 45 % would burn 343.6 TW h and reject 189.0 TW h, 127.6 TW h less than in 2023.
+checks:
+  - in: {eta: 0.3281}
+    out: {fuel: 471.1978055470893, rejected: 316.59780554708925, coal: 397.2981497110751, tes: 1219.2978055470894,
+          say: base}
+  - in: {eta: 0.45}
+    out: {fuel: 343.55555555555554, rejected: 188.95555555555555, say: less}
+  - in: {eta: 0.3}
+    out: {say: more}

@@ -1,0 +1,57 @@
+# M3, chapter 5, fig:orb-rosettes. An orbit in the field U = -1/r - beta/r^3, in the units mu = kappa = 1 and l = 1,
+# so p = 1 (section "The shape of an orbit"). The orbit equation u'' + u = 1 + 3 beta u^2 is integrated (RK4, 2000
+# steps a turn) for 8 turns of phi from a near point, u = 1 + e and u' = 0, where e is the eccentricity of the
+# ellipse that beta = 0 would give. The readout gives the turn of the near point in one orbit, measured from the
+# numerical near points (each the top of the parabola through three samples; good to far better than 0.01 degree),
+# and the first-order rate 6 pi beta of the section "Orbits that turn". At the start values, beta = 0.01 and
+# e = 0.3, the near point moves forward by 11.70 degrees an orbit, against 10.80 from 6 pi beta; the second-order
+# part grows with beta. Nothing plunges in the range of the inputs.
+inputs:
+  - key: beta
+    label:
+      en: "Strength of the 1/<var>r</var><sup>3</sup> term, <var>β</var>"
+      vi: "Độ lớn của số hạng 1/<var>r</var><sup>3</sup>, <var>β</var>"
+    min: -0.02
+    max: 0.02
+    step: 0.001
+    start: 0.01
+  - key: e
+    label:
+      en: "Eccentricity at <var>β</var> = 0, <var>e</var>"
+      vi: "Tâm sai khi <var>β</var> = 0, <var>e</var>"
+    min: 0.05
+    max: 0.6
+    step: 0.05
+    start: 0.3
+readout:
+  - key: turn
+    label:
+      en: "turn of the near point per orbit"
+      vi: "góc quay của điểm cận tâm mỗi vòng"
+    unit: "°"
+    digits: 2
+  - key: first
+    label: "6π<var>β</var>"
+    unit: "°"
+    digits: 2
+say:
+  forward:
+    en: "With β above zero the pull is stronger near the centre, so the body needs more than one turn to come back to the near point. The near point moves forward, the way the body goes, by {turn}° each orbit. The first-order rate 6πβ gives {first}°."
+    vi: "Với β dương, lực hút mạnh hơn ở gần tâm, nên vật cần hơn một vòng để trở lại điểm cận tâm. Điểm cận tâm tiến lên, theo chiều chuyển động của vật, {turn}° mỗi vòng. Công thức bậc nhất 6πβ cho {first}°."
+  back:
+    en: "With β below zero the pull is weaker near the centre, so the body comes back to the near point in less than one turn. The near point moves back, against the motion, by {turnb}° each orbit. The first-order rate 6π|β| gives {firstb}°."
+    vi: "Với β âm, lực hút yếu hơn ở gần tâm, nên vật trở lại điểm cận tâm trước khi quay đủ một vòng. Điểm cận tâm lùi lại, ngược chiều chuyển động, {turnb}° mỗi vòng. Công thức bậc nhất 6π|β| cho {firstb}°."
+  closed:
+    en: "With β = 0 the force is the inverse square, and nothing else. Each orbit closes, and the near point stays where it is."
+    vi: "Với β = 0 lực chỉ là lực tỉ lệ nghịch với bình phương khoảng cách. Mỗi vòng quỹ đạo khép kín, và điểm cận tâm đứng yên."
+# For e = 0.05 and beta = 0.02 the orbit is close to the circle u_c = (1 - sqrt(1 - 12 beta))/(6 beta), whose small
+# swings have the rate sqrt(1 - 6 beta u_c): the turn is 360 (1/0.93369 - 1) = 25.57 degrees, as measured.
+checks:
+  - in: {}
+    out: {turn: 11.702135036457252, first: 10.8, say: forward}
+  - in: {beta: -0.02, e: 0.6}
+    out: {turn: -18.66778814489891, first: -21.6, say: back}
+  - in: {beta: 0.02, e: 0.05}
+    out: {turn: 25.56659164727684, first: 21.6, say: forward}
+  - in: {beta: 0}
+    out: {turn: 2.918985864459957e-10, first: 0, say: closed}

@@ -1,7 +1,7 @@
 ---
 title: "Vì sao hai người khác nhau: lúc quay đầu và các đường cùng thời điểm"
 source: content/R1-special-relativity/06-the-twin-paradox/03-twn-not-symmetric.md
-source_hash: "6ae52053"
+source_hash: "fc8a9cce"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $$
 đúng là thời gian ở nhà của @eq:twn-trip. Với $D = 4$ và $\beta = 0{,}8$, các số chỉ chậm cho 3,6 năm và bước nhảy cho 6,4 năm, tổng cộng 10 năm.
 :::
 
-Không có gì xảy ra với đồng hồ ở nhà trong lúc quay đầu. Nó vẫn chạy với nhịp đều đặn của mình, như người ở nhà thấy. Cái nhảy là tập hợp các sự kiện ở nhà mà người du hành gọi là "lúc này". Một đường cùng thời điểm là một cách chọn những sự kiện ở xa để ghép với hiện tại của người du hành, và cách chọn ấy thay đổi khi người du hành đổi hệ quy chiếu. Một giản đồ cho thấy bước nhảy, nhưng không dụng cụ nào trên tàu cho thấy nó. Một đồng hồ ở nhà gửi số chỉ của mình bằng sóng vô tuyến không hề cho thấy bước nhảy nào, như các tín hiệu ở phần sau của chương này sẽ chỉ ra.
+Không có gì xảy ra với đồng hồ ở nhà trong lúc quay đầu. Nó vẫn chạy với nhịp đều đặn của mình, như người ở nhà thấy. Cái nhảy là tập hợp các sự kiện ở nhà mà người du hành gọi là "lúc này". Một đường cùng thời điểm là một cách chọn những sự kiện ở xa để ghép với hiện tại của người du hành, và cách chọn ấy thay đổi khi người du hành đổi hệ quy chiếu. Một giản đồ cho thấy bước nhảy, nhưng không dụng cụ nào trên tàu cho thấy nó. Một đồng hồ ở nhà gửi số chỉ của mình bằng sóng vô tuyến không hề cho thấy bước nhảy nào, như @sec:twn-signals sẽ chỉ ra.
 
 ## Cả chuyến đi trong một hệ quy chiếu
 

@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-06-shift.py in Vietnamese.
+'(a)~first read, then move': '(a)~đọc trước, dời sau'
+'(b)~first move, then read': '(b)~dời trước, đọc sau'
+'Two number lines from 0 to 7. In picture a the reading 3 is taken at the place 3, and then an arrow takes the particle to 5. In picture b an arrow takes the particle from 3 to 5 first, and then the reading 5 is taken there.': 'Hai trục số từ 0 đến 7. Ở hình a, số 3 được đọc tại điểm 3, rồi một mũi tên đưa hạt đến 5. Ở hình b, một mũi tên đưa hạt từ 3 đến 5 trước, rồi số 5 được đọc tại đó.'

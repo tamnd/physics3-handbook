@@ -1,0 +1,70 @@
+# M3, chapter 5, fig:orb-ueff. The effective potential U_eff = -1/r + l^2/(2 r^2) of the field U = -kappa/r, in the
+# units mu = 1 and kappa = 1 (section "The effective potential"). The reader sets the angular momentum l and the
+# energy E. The level line of E runs between the turning points r1 and r2, the roots of E = U_eff, and the orbit at
+# the right is the conic u = 1/r = (1 + e cos phi)/p with p = l^2 and e = sqrt(1 + 2 E l^2): an ellipse for E < 0, a
+# parabola at E = 0 and a hyperbola above. For E >= 0 there is no far point, and r2 is the infinite value (null).
+# Below the bottom of the well, E = -1/(2 l^2), no motion has the energy E; the model gives the circle at the bottom.
+# At the start values, l = 1 and E = -0.42, the text gives r1 = 5/7 = 0.714 and r2 = 5/3 = 1.667.
+inputs:
+  - key: l
+    label:
+      en: "Angular momentum, <var>l</var>"
+      vi: "Mô men động lượng, <var>l</var>"
+    min: 0.3
+    max: 2
+    step: 0.05
+    start: 1
+  - key: E
+    label:
+      en: "Energy, <var>E</var>"
+      vi: "Năng lượng, <var>E</var>"
+    min: -1
+    max: 0.5
+    step: 0.01
+    start: -0.42
+readout:
+  - key: r1
+    label:
+      en: "near point <var>r</var><sub>1</sub>"
+      vi: "điểm cận tâm <var>r</var><sub>1</sub>"
+    digits: 3
+  - key: r2
+    label:
+      en: "far point <var>r</var><sub>2</sub>"
+      vi: "điểm viễn tâm <var>r</var><sub>2</sub>"
+    digits: 3
+  - key: e
+    label:
+      en: "eccentricity <var>e</var>"
+      vi: "tâm sai <var>e</var>"
+    digits: 3
+say:
+  bound:
+    en: "E lies between the bottom of the well and zero, so r swings between r₁ = {r1} and r₂ = {r2}. The orbit is a closed ellipse with the centre at a focus."
+    vi: "E nằm giữa đáy của thế năng hiệu dụng và không, nên r dao động giữa r₁ = {r1} và r₂ = {r2}. Quỹ đạo là một elip khép kín, tâm lực ở một tiêu điểm."
+  circle:
+    en: "E is close to the bottom of the well, {emin}. r stays between {r1} and {r2}, so the orbit is nearly a circle."
+    vi: "E gần đáy của thế năng hiệu dụng, {emin}. r luôn ở giữa {r1} và {r2}, nên quỹ đạo gần như một đường tròn."
+  parabola:
+    en: "E = 0: the body comes in once, turns at r₁ = {r1} and leaves, with no speed left far away. The orbit is a parabola, and there is no far point."
+    vi: "E = 0: vật đi vào một lần, quay lui tại r₁ = {r1} rồi đi ra xa, ở rất xa thì không còn tốc độ. Quỹ đạo là một parabol, và không có điểm viễn tâm."
+  open:
+    en: "E is above zero: the body comes in once, turns at r₁ = {r1} and leaves with speed to spare. The orbit is a hyperbola, and there is no far point."
+    vi: "E lớn hơn không: vật đi vào một lần, quay lui tại r₁ = {r1} rồi đi ra xa với tốc độ còn dư. Quỹ đạo là một hypebol, và không có điểm viễn tâm."
+  none:
+    en: "E is below the bottom of the well, {emin}, so no motion has this energy. The readout gives the circle at the bottom, r = l² = {r1}."
+    vi: "E thấp hơn đáy của thế năng hiệu dụng, {emin}, nên không chuyển động nào có năng lượng này. Số đọc cho đường tròn ở đáy, r = l² = {r1}."
+# r1 = p/(1 + e) and r2 = p/(1 - e); at l = 1 the bottom is E = -1/2 at r = 1.
+checks:
+  - in: {}
+    out: {r1: 0.7142857142857143, r2: 1.6666666666666667, e: 0.4, say: bound}
+  - in: {E: 0.2}
+    out: {r1: 0.45803989154980795, r2: null, e: 1.1832159566199232, say: open}
+  - in: {E: 0}
+    out: {r1: 0.5, r2: null, e: 1, say: parabola}
+  - in: {E: -0.5}
+    out: {r1: 1, r2: 1, e: 0, say: circle}
+  - in: {l: 1.4, E: -0.3}
+    out: {r1: 1.9599999999999997, r2: 1.9599999999999997, e: 0, say: none}
+  - in: {l: 2, E: -0.12}
+    out: {r1: 3.333333333333333, r2: 5, e: 0.2000000000000001, say: bound}

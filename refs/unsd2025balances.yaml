@@ -1,0 +1,14 @@
+key: unsd2025balances
+type: report
+authors: [United Nations Statistics Division]
+last_names: [United Nations Statistics Division]
+title: 2023 Energy Balances
+publisher: United Nations, Department of Economic and Social Affairs
+address: New York
+year: 2025
+number: ST/ESA/STAT/SER.W/44
+isbn: 978-92-1-154650-7
+url: https://unstats.un.org/unsd/energystats/pubs/balance/2023/buz.pdf
+accessed: 2026-12-28
+open: true
+note: "The energy balances of all countries for 2022 and 2023 in terajoules, by physical energy content. Page 349 holds Viet Nam in 2023: supply, the inputs and outputs of the power stations, refineries and coke ovens, own use, losses, and final use by sector. The data set data/B2/vietnam-balance keeps that page, and B2 Chapter 1, Section 4, draws its Sankey diagram from it."
