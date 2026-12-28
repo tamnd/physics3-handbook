@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.36pt" height="163.2pt" viewBox="0 0 313.36 163.2">
 <!-- figure r1-04-fizeau-shift from figs/R1/r1-04-fizeau-shift.py, function fizeau_shift; fig:lrt-fizeau-shift -->
-<metadata id="m3-figure">{"name": "r1-04-fizeau-shift", "source": "figs/R1/r1-04-fizeau-shift.py", "function": "fizeau_shift", "labels": ["fig:lrt-fizeau-shift"], "sha256": "0a8019452c400b9ce995b79e94e85acadf3ee50a26f36f68ee7c8efa173be943", "alt": "A graph of the double shift of the fringes, from 0 to 1 fringe, against the speed of the water, from 0 to 8 metres per second. Three straight lines start at the origin. The line of the full drag reaches 0.92 fringe at 7.059 metres per second. The line of the drag of Fresnel and of relativity reaches 0.40. The line of an ether at rest stays at 0. Fizeau's observation, 0.46 fringe at 7.059 metres per second, is a dot with a short bar from 0.45 to 0.47, a little above the line of Fresnel and far from the other two."}</metadata>
+<metadata id="m3-figure">{"name": "r1-04-fizeau-shift", "source": "figs/R1/r1-04-fizeau-shift.py", "function": "fizeau_shift", "labels": ["fig:lrt-fizeau-shift"], "sha256": "ff2b156346ce88529b1b9e42c9232223aa8be292dfe13ab520d3272c120a32e8", "alt": "A graph of the double shift of the fringes, from 0 to 1 fringe, against the speed of the water, from 0 to 8 metres per second. Three straight lines start at the origin. The line of the full drag reaches 0.92 fringe at 7.059 metres per second. The line of the drag of Fresnel and of relativity reaches 0.40. The line of an ether at rest stays at 0. Fizeau's observation, 0.46 fringe at 7.059 metres per second, is a small open dot between two wide caps at 0.45 and 0.47, a little above the line of Fresnel and far from the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,9 +145,9 @@
 </g>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 53.89 -150.21 L 295.04 -150.21 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 266.66 -92.95 L 266.66 -90.4 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 265.16 -92.95 L 268.16 -92.95 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 265.16 -90.4 L 268.16 -90.4 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
-<path fill="#1f2328" d="M 231.4 91.5 C 231.4 90.18 230.34 89.12 229.02 89.12 C 227.71 89.12 226.64 90.18 226.64 91.5 C 226.64 92.81 227.71 93.88 229.02 93.88 C 230.34 93.88 231.4 92.81 231.4 91.5 Z M 231.4 91.5 "/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 262.69 -92.95 L 270.65 -92.95 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 262.69 -90.4 L 270.65 -90.4 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
+<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 267.55 -91.67 C 267.55 -91.18 267.15 -90.77 266.66 -90.77 C 266.16 -90.77 265.76 -91.18 265.76 -91.67 C 265.76 -92.17 266.16 -92.57 266.66 -92.57 C 267.15 -92.57 267.55 -92.17 267.55 -91.67 Z M 267.55 -91.67 " transform="matrix(0.995, 0, 0, -0.995, -36.335, 0.273)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="15.446" y="158.841"/>
 </g>

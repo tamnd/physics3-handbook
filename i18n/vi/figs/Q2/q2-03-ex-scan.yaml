@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-03-ex-scan.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'$3.5$': '$3{,}5$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'The current on a logarithmic scale from 0.01 to 10 nanoamperes against the way of the tip from 0 to 4 nanometres. On the left the curve goes up and down in equal ripples between 0.020 and 0.038, seven ripples in 2 nanometres. At 2.0 it climbs steeply. On the right the same ripples go on between 3.3 and 6.3.': 'Dòng điện trên thang logarit từ 0,01 đến 10 nanôampe theo quãng đường của đầu dò từ 0 đến 4 nanômét. Ở bên trái, đường cong lên xuống thành những gợn đều nhau giữa 0,020 và 0,038, bảy gợn trong 2 nanômét. Ở 2,0, nó lên dốc nhanh. Ở bên phải, các gợn ấy tiếp tục giữa 3,3 và 6,3.'

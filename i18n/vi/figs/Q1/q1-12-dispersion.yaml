@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-12-dispersion.py in Vietnamese.
+'light': 'ánh sáng'
+'electron': 'electron'
+'(a)~light, $\omega = ck$': '(a)~ánh sáng, $\omega = ck$'
+'(b)~electron, $\omega = \hbar k^2/2m$': '(b)~electron, $\omega = \hbar k^2/2m$'
+'Two graphs of the angular frequency against the wave number, each with a marked point at the wave number k0. Graph a, labelled light: a straight line through the origin; the tangent at the point and the line from the origin to it are the same line, labelled v p equals v g equals c. Graph b, labelled electron: a parabola that starts flat at the origin; a dashed tangent at the point, labelled v g equals v, is steeper than a dotted line from the origin to the point, labelled v p equals v over 2.': 'Hai đồ thị của tần số góc theo số sóng, mỗi đồ thị có một điểm đánh dấu tại số sóng k0. Đồ thị a, ghi ánh sáng: một đường thẳng qua gốc toạ độ; tiếp tuyến tại điểm đó và đường nối gốc toạ độ với điểm là cùng một đường, ghi v p bằng v g bằng c. Đồ thị b, ghi electron: một parabol xuất phát nằm ngang tại gốc toạ độ; một tiếp tuyến nét đứt tại điểm đó, ghi v g bằng v, dốc hơn một đường chấm chấm nối gốc toạ độ với điểm, ghi v p bằng v chia 2.'

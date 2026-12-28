@@ -1638,6 +1638,78 @@ symbols:
     concept: ""
     volume: F6/01-probability-for-data
     local: true
+  - latex: '\theta'
+    macro: ""
+    meaning: 'a parameter of a model'
+    concept: ""
+    volume: F6/02-likelihood
+    local: false
+  - latex: '\hat\theta'
+    macro: ""
+    meaning: 'the maximum-likelihood estimate of $\theta$'
+    concept: maximum-likelihood-estimate
+    volume: F6/02-likelihood
+    local: false
+  - latex: 'L(\theta)'
+    macro: ""
+    meaning: 'the likelihood: the probability of the data as a function of $\theta$'
+    concept: likelihood-function
+    volume: F6/02-likelihood
+    local: false
+  - latex: 'f(x \mid \theta)'
+    macro: ""
+    meaning: 'the density of one value $x$ when the parameter is $\theta$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: 'the mean lifetime of a decay'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 't_i'
+    macro: ""
+    meaning: 'the decay time of event $i$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'M'
+    macro: ""
+    meaning: 'the mass at the centre of a peak'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'm_i'
+    macro: ""
+    meaning: 'the mass of event $i$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'S(\theta)'
+    macro: ""
+    meaning: 'the score, the derivative of $\ln L$ with respect to $\theta$'
+    concept: score
+    volume: F6/02-likelihood
+    local: true
+  - latex: '\Gamma'
+    macro: ""
+    meaning: 'the full width of a Breit-Wigner peak'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: '\chi^2(\theta)'
+    macro: ""
+    meaning: 'the chi-square, the sum of squared residuals in units of their uncertainties'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: 'a flat level: the expected count in each bin'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
   - latex: '\mathbf{p}_i'
     macro: ""
     meaning: 'the momentum of lepton $i$, as $pc$'

@@ -3689,6 +3689,16 @@ entries:
     home: R1
     source: university textbooks
     note: a Lorentz transformation between two frames in relative motion without rotation
+  - en: spacetime diagram
+    vi: giản đồ không thời gian
+    home: R1
+    source: university textbooks
+    note: a graph with the place of an event across and its time ct up, Minkowski 1908
+  - en: world line
+    vi: đường vũ trụ
+    home: R1
+    source: university textbooks
+    note: the line of all the events at which a body is present
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
@@ -6320,6 +6330,31 @@ entries:
     vi: độ phân giải của máy dò
     home: F6
     source: translation of the English term
+  # F6, chapter 2
+  - en: likelihood function
+    vi: hàm hợp lí
+    home: F6
+    source: translation of the English term
+  - en: maximum-likelihood estimate
+    vi: ước lượng hợp lí cực đại
+    home: F6
+    source: translation of the English term
+  - en: score
+    vi: hàm điểm
+    home: F6
+    source: translation of the English term
+  - en: Neyman's chi-square
+    vi: khi bình phương Neyman
+    home: F6
+    source: translation of the English term
+  - en: Pearson's chi-square
+    vi: khi bình phương Pearson
+    home: F6
+    source: translation of the English term
+  - en: Poisson likelihood
+    vi: hàm hợp lí Poisson
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6365,6 +6400,16 @@ entries:
     home: Q2
     source: university textbooks
     note: slow electrons of certain energies pass atoms of argon or xenon almost without scattering
+  - en: Gamow factor
+    vi: hệ số Gamow
+    home: Q2
+    source: university textbooks
+    note: the small factor e to the minus G with which a charged particle tunnels through the electric hill of a nucleus
+  - en: field emission
+    vi: phát xạ trường
+    home: Q2
+    source: university textbooks
+    note: electrons tunnel out of a cold conductor through a barrier that a strong electric field makes thin
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

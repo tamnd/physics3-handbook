@@ -44,5 +44,5 @@ def add_fig(a, b):
     g.point(V, add(V, V), color="accent", r=2.2)
     b.label(g(V, add(V, V)), "0.882", pos="below right", gap=3)
     b.label(g(0.0, V), "0.6", pos="below right", gap=3)
-    b.text(g(-0.45, 0.15), "Galilean", pos="left", gap=4)
-    b.caption = "a rocket at 0.6c"
+    b.text(g(0.25, 0.85), "Galilean", pos="left", gap=4)
+    b.caption = "a rocket at $0.6c$"

@@ -1,0 +1,7 @@
+# The labels of figs/F6/f6-02-three-times.py in Vietnamese.
+'$\tau\;(\mathrm{\text{µs}})$': '$\tau\;(\mathrm{\text{µs}})$'
+'$f(t_i \mid \tau)\;(\mathrm{\text{µs}^{-1}})$': '$f(t_i \mid \tau)\;(\mathrm{\text{µs}^{-1}})$'
+'$L(\tau)\;(\mathrm{\text{µs}^{-3}})$': '$L(\tau)\;(\mathrm{\text{µs}^{-3}})$'
+'(a)~one time each': '(a)~mỗi thời điểm một đường'
+'(b)~the product of the three': '(b)~tích của cả ba'
+'Two graphs against the lifetime tau, from 0 to 10 microseconds. (a) Three curves, each rising from zero to a top and then falling slowly. The tallest has its top of about 0.47 at 0.79; the two lower ones have tops near 0.1 at 3.11 and 3.79. (b) One curve, the product of the three, with its top of 0.0030 at 2.56, marked by a dot.': 'Hai đồ thị theo thời gian sống tau, từ 0 đến 10 micrô giây. (a) Ba đường cong, mỗi đường tăng từ 0 lên một đỉnh rồi giảm chậm. Đường cao nhất có đỉnh khoảng 0,47 ở 0,79; hai đường thấp hơn có đỉnh gần 0,1 ở 3,11 và 3,79. (b) Một đường cong, tích của cả ba, có đỉnh 0,0030 ở 2,56, đánh dấu bằng một chấm.'
