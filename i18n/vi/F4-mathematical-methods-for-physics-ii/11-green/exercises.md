@@ -87,3 +87,41 @@ Hai tấm kim loại nối đất gặp nhau theo một góc vuông dọc trục
 ::: figure fig:grn-exr-corner {fig=f4-11-exr-corner width=0.8}
 Góc vuông kim loại của @exr:grn-corner, nhìn dọc theo đường mà hai tấm gặp nhau. Điện tích $q$ nằm ở $(a, a)$ trong góc (màu nhấn), và ba điện tích ảnh, $-q$, $-q$ và $+q$, nằm ở các điểm đối xứng của nó trong ba góc phần tư còn lại (vòng tròn nét đứt).
 :::
+
+## Lan ra và truyền đi
+
+::: exercise exr:grn-heat-peak {level=1 kind=computation}
+Lấy thanh đồng của @ex:grn-iron, đường kính \qty{4.0}{mm}, được chạm với \qty{10}{J}. (a) Dùng @eq:grn-heat-peak để tìm xem một cảm biến ở \qty{4.5}{cm} nóng nhất vào lúc nào, và nóng thêm bao nhiêu. (b) Bây giờ thanh làm bằng nhôm, cùng kích thước, với $k = \qty{237}{W/(m.K)}$, $\rho = \qty{2700}{kg/m^3}$ và $c_p = \qty{897}{J/(kg.K)}$. Tìm giá trị đỉnh ở \qty{3}{cm}. (c) Nhôm dẫn nhiệt kém hơn đồng, vậy mà cảm biến lại nóng hơn. Vì sao?
+:::
+
+::: exercise exr:grn-lasting-source {level=2 kind=derivation}
+Mỏ hàn của @ex:grn-iron được giữ yên trên thanh đồng và cấp cho nó một công suất không đổi $P = \qty{1.0}{W}$ kể từ $t = 0$. (a) Viết nguồn dưới dạng $q = P\,\delta(x)\,\Theta(t)$ và dùng @eq:grn-heat-response để chứng tỏ độ tăng nhiệt độ ngay dưới mỏ hàn là $T(0, t) = (P/\rho c_pA)\sqrt{t/(\pi D)}$. (b) Tính nó sau \qty{10}{s} và sau \qty{60}{s}. (c) Theo công thức này, độ tăng lớn mãi không dừng. Trong một thanh thật, điều gì chặn nó lại?
+:::
+
+::: exercise exr:grn-thunder {level=1 kind=estimation}
+Tia chớp lóe lên, và \qty{3.0}{s} sau mới nghe tiếng sấm. (a) Chỗ sét đánh cách bao xa? Ánh sáng của nó đi mất bao lâu? (b) Có một quy tắc: đếm số giây rồi chia cho ba thì được số kilômét. Hãy kiểm tra nó. (c) Theo @eq:grn-retarded, nếu không khí không lấy đi chút năng lượng nào, tiếng sấm của một tia sét cách \qty{3}{km} yếu hơn tiếng sấm của một tia sét cách \qty{1}{km} bao nhiêu đêxiben?
+:::
+
+::: exercise exr:grn-flick {level=2 kind=computation}
+Cú búng của @fig:grn-flick, \qty{2.0}{mN s} ở \qty{30}{cm}, được truyền cho sợi dây của @fig:grn-opening giữa hai cột, với $c = \qty{31.6}{m/s}$. (a) Thêm một cú búng ảnh $-\qty{2.0}{mN s}$ ở $-\qty{30}{cm}$, phía sau cột bên trái, và chứng tỏ tổng của hai bậc thang theo @eq:grn-wave-1d giữ cho sợi dây đứng yên tại $x = 0$ ở mọi thời điểm. (b) Tìm hình dạng sợi dây ở \qty{15}{ms}. (c) Cặp bậc thang này mô tả được cả sợi dây cho tới thời điểm nào?
+:::
+
+::: exercise exr:grn-pop-wall {level=2 kind=computation}
+Quả bóng bay của @ex:grn-pop nổ cách một điện thoại \qty{2.0}{m}. Cả hai cùng cách một bức tường cứng \qty{1.0}{m}, bức tường phản xạ toàn bộ âm thanh. (a) Ở sát tường cứng, âm thanh chỉ làm không khí chuyển động dọc theo tường, và một ảnh của quả bóng nằm sau tường, cùng dấu, cho đúng điều đó. Ảnh nằm ở đâu? (b) Tiếng vọng tới lúc nào, và muộn hơn tiếng nổ trực tiếp bao lâu? (c) So với tiếng nổ trực tiếp, tiếng vọng cao bao nhiêu? (d) Vì sao ảnh của một điện tích trước tấm kim loại nối đất mang dấu ngược lại, còn ảnh của quả bóng thì cùng dấu?
+:::
+
+## Hàm Green từ các mode
+
+::: exercise exr:grn-mode-sum {level=2 kind=derivation}
+(a) Đặt $x = x' = L/2$ vào @eq:grn-modes. So sánh với cái lều ở giữa dây, $G = L/4$, và chứng tỏ $1 + 1/3^2 + 1/5^2 + \dots = \pi^2/8$. (b) Cần bao nhiêu số hạng của tổng này để đạt \qty{99}{\%} giá trị của nó? (c) Tổng cho sợi dây võng dưới trọng lượng riêng, @eq:grn-sag, có các số hạng giảm như $1/n^3$. Vì sao các số hạng của một tải trơn giảm nhanh hơn các số hạng của một túi?
+:::
+
+::: exercise exr:grn-shake-node {level=3 kind=derivation}
+Máy rung của @ex:grn-shaker chạy ở tần số $2f_1$, nên $k = 2\pi/L$. (a) Dùng @eq:grn-modes-omega để chứng tỏ biên độ của điểm giữa là $(F_0/F_\mathrm{T})(2L/\pi^2)\sum 1/(n^2 - 4)$, lấy tổng theo các $n$ lẻ. (b) Chứng tỏ tổng này bằng không. (c) Máy rung đẩy liên tục, vậy mà điểm nó đẩy không hề chuyển động. Nó sinh công bao nhiêu, và vì sao sợi dây vẫn dao động được mà không cần nó?
+:::
+
+## Thí nghiệm: sợi dây dưới các tải
+
+::: exercise exr:grn-lab-tension {level=1 kind=computation}
+Trong thí nghiệm, một túi \qty{50}{g} treo ở giữa một sợi dây dài \qty{1.20}{m} làm nó võng xuống \qty{21}{mm}. (a) Tìm lực căng từ @eq:grn-lab-tension. (b) Dự đoán độ võng ngay dưới túi khi túi treo ở \qty{30}{cm}, và độ võng ở giữa dây khi đó. (c) Độ võng \qty{21}{mm} được đọc chính xác tới \qty{1}{mm}. Lực căng được biết chính xác tới đâu?
+:::

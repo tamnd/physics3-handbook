@@ -40,6 +40,24 @@ reviewed_by: ""
 3. Lực tỉ lệ với $1/z_0^2$, nên nó giảm còn một phần tư, \qty{1.2e-9}{N}. Công tỉ lệ với $1/z_0$, nên nó giảm một nửa, còn \qty{9.8e-15}{J}.
 :::
 
+::: answer chk:grn-heat-wave
+1. Theo @eq:grn-heat-peak, phải chờ lâu gấp bốn lần so với cảm biến ở \qty{6}{cm} và chỉ nóng thêm một nửa: \qty{61.9}{s} và \qty{0.47}{K}. Tới lúc ấy bề mặt đã lấy đi khoảng một phần sáu lượng nhiệt, nên đỉnh thật thấp hơn.
+2. Trên sợi dây, cú búng đẩy mọi điểm nằm giữa hai mép lệch đi cùng một khoảng, và vì không còn lực nào kéo về, mỗi điểm cứ ở yên đó. Trong không gian, âm thanh trải ra trên một mặt cầu, và phía sau mặt cầu không còn gì: đó là một tính chất của không gian ba chiều.
+3. $\qty{343}{m/s}\times\qty{3.0}{s} = \qty{1.0}{km}$. Ánh sáng chỉ mất vài micrô giây.
+:::
+
+::: answer chk:grn-modes
+1. Các mode chẵn $\sin(n\pi x/L)$ với $n = 2, 4, 6$ bằng không ở giữa dây, nên số hạng của chúng trong @eq:grn-modes có thừa số $\sin(n\pi/2) = 0$.
+2. Những mode có $\sin(n\pi/4) = 0$, tức là các mode $4$, $8$, $12$, v.v.
+3. $kL/2 = (\pi/2)(12{,}0/13{,}18) = 1{,}431$, nên biên độ là $\qty{5.0}{mm}\times\tan(1{,}431)/1{,}431 = \qty{24.8}{mm}$.
+:::
+
+::: answer chk:grn-cord-lab
+1. $F_\mathrm{T} = \qty{0.4905}{N}\times\qty{1.00}{m}/(4\times\qty{0.020}{m}) = \qty{6.1}{N}$.
+2. Sợi dây đã võng sẵn dưới trọng lượng riêng, và hai cột có thể không cao bằng nhau. Theo nguyên lí chồng chất, túi cộng cái lều của nó vào hình dạng ấy, nên độ võng do túi là phần thay đổi so với tấm ảnh chụp khi chưa treo túi.
+3. Với dây thép, lực căng tăng theo tải, nên hai túi kéo dây căng hơn một túi, và độ võng của hai túi không cộng được với nhau.
+:::
+
 ## Phần mở đầu
 
 ::: answer exr:grn-predict-check
@@ -164,4 +182,79 @@ Cả ba phần được chứng minh trong lời giải.
 
 ::: solution exr:grn-corner
 (a) Đối với tấm $x = 0$, điện tích $q$ ở $(a, a)$ và ảnh $-q$ ở $(-a, a)$ là hai điểm đối xứng gương, và $-q$ ở $(a, -a)$ với $+q$ ở $(-a, -a)$ cũng vậy. Mỗi cặp cho thế bằng không trên mặt phẳng $x = 0$. Ghép cặp tương tự qua $y = 0$ làm thế bằng không trên mặt phẳng ấy. Trong góc, nơi $x > 0$ và $y > 0$, chỉ có điện tích thật. (b) Đặt $K = q^2/(4\pi\varepsilon_0a^2) = \qty{8.99e-5}{N}$. Mỗi điện tích $-q$ ở khoảng cách $2a$ và hút với lực $K/4$, một lực theo chiều $-x$, một lực theo chiều $-y$. Điện tích $+q$ ở khoảng cách $2\sqrt{2}\,a$ và đẩy với lực $K/8$ dọc đường chéo, hướng ra xa góc, tức $K/(8\sqrt{2}) = 0{,}0884\,K$ theo mỗi trục. Mỗi thành phần khi đó là $(-0{,}25 + 0{,}0884)K = -0{,}1616\,K$, và độ lớn là $\sqrt{2}\times 0{,}1616\,K = 0{,}2286\,K = \qty{2.05e-5}{N}$, hướng về phía góc. (c) Một tấm ở khoảng cách $a$ cho $K/4 = \qty{2.25e-5}{N}$. Góc vuông hút yếu hơn, vì tấm thứ hai còn kéo sang ngang và ảnh thứ ba đẩy ngược lại. (d) Các ảnh là những lần phản xạ của $q$ qua hai tấm, lặp đi lặp lại. Chúng khép lại thành một tập hữu hạn chỉ khi góc chia hết $180°$ một số nguyên lần: góc $90°$ cần ba ảnh, góc $60°$ cần năm ảnh. Với góc $120°$, các ảnh phản xạ sẽ rơi vào bên trong góc, nơi không được phép có thêm điện tích nào.
+:::
+
+## Lan ra và truyền đi
+
+::: answer exr:grn-heat-peak
+(a) \qty{8.71}{s} và \qty{1.24}{K}. (b) \qty{2.65}{K} ở \qty{4.60}{s}. (c) Độ cao của đỉnh do lượng nhiệt mà thanh chứa cho mỗi kenvin quyết định, chứ không do thanh dẫn nhiệt tốt hay kém.
+:::
+
+::: solution exr:grn-heat-peak
+(a) $t_\mathrm{p} = (\qty{0.045}{m})^2/(2\times\qty{1.162e-4}{m^2/s}) = \qty{8.71}{s}$. Với $\sqrt{2\pi e} = 4{,}133$, $T_\mathrm{p} = \qty{10}{J}/(\qty{43.35}{J/(K.m)}\times\qty{0.045}{m}\times 4{,}133) = \qty{1.24}{K}$. (b) Với nhôm, $D = 237/(2700\times 897) = \qty{9.79e-5}{m^2/s}$ và $\rho c_pA = \qty{30.4}{J/(K.m)}$. Vậy $t_\mathrm{p} = \qty{4.60}{s}$ và $T_\mathrm{p} = \qty{10}{J}/(\qty{30.4}{J/(K.m)}\times\qty{0.03}{m}\times 4{,}133) = \qty{2.65}{K}$. (c) Trong @eq:grn-heat-peak, hệ số dẫn nhiệt chỉ có mặt qua $D$, và $D$ chỉ quyết định thời điểm. Độ cao cần đến $\rho c_pA$. Một mét khối nhôm chứa \qty{2.42}{MJ} cho mỗi kenvin, còn đồng chứa \qty{3.45}{MJ}, nên cùng \qty{10}{J} làm nhôm nóng hơn. Đỉnh cũng đến muộn hơn, vì $D$ nhỏ hơn.
+:::
+
+::: answer exr:grn-lasting-source
+(a) Xem lời giải. (b) \qty{3.8}{K} sau \qty{10}{s}, \qty{9.4}{K} sau \qty{60}{s}. (c) Nhiệt mất qua bề mặt và qua hai đầu thanh.
+:::
+
+::: solution exr:grn-lasting-source
+(a) Hàm delta theo $x$ chọn ra $x' = 0$, còn hàm bậc thang cho $t'$ chạy từ $0$ tới $t$. Tại $x = 0$ hàm mũ bằng $1$, nên
+$T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}} = \frac{P}{\rho c_pA}\,\frac{2\sqrt{t}}{\sqrt{4\pi D}} = \frac{P}{\rho c_pA}\sqrt{\frac{t}{\pi D}}$. (b) $P/(\rho c_pA) = \qty{0.0231}{K.m/s}$ và $\pi D = \qty{3.65e-4}{m^2/s}$. Sau \qty{10}{s} độ tăng là $0{,}0231\times\sqrt{10/(3{,}65\times10^{-4})} = \qty{3.8}{K}$, sau \qty{60}{s} là \qty{9.4}{K}. Một chương trình cộng các nhân theo những bước nhỏ của $t'$ cũng cho kết quả ấy. (c) Đoạn thanh bị nóng dài ra như $\sqrt{Dt}$, lượng nhiệt thanh có thể nhận cũng vậy, nên độ tăng cứ lớn dần như $\sqrt{t}$. Trong một thanh thật, bề mặt truyền nhiệt cho không khí, đoạn nóng càng dài thì truyền càng nhiều, và thanh còn dừng lại ở các giá đỡ hay ở hai đầu. Khi đó độ tăng chững lại ở trạng thái dừng của một sợi dây mất nhiệt, @eq:grn-wire-green.
+:::
+
+::: answer exr:grn-thunder
+(a) \qty{1.0}{km}, và ánh sáng mất \qty{3.4}{\micro s}. (b) Quy tắc đúng tới \qty{3}{\%}. (c) \qty{9.5}{dB}.
+:::
+
+::: solution exr:grn-thunder
+(a) Trên thực tế ánh sáng tới ngay lập tức, nên chỗ sét đánh cách $\qty{343}{m/s}\times\qty{3.0}{s} = \qty{1029}{m}$. Ánh sáng đi mất $\qty{1029}{m}/(\qty{3.00e8}{m/s}) = \qty{3.4}{\micro s}$. (b) Âm thanh đi một kilômét mất $\qty{1000}{m}/(\qty{343}{m/s}) = \qty{2.92}{s}$, nên ba giây một kilômét là chậm hơn thật \qty{3}{\%}, đủ tốt khi trời giông. (c) Theo @eq:grn-retarded, áp suất giảm như $1/R$, nên ở khoảng cách gấp ba nó còn một phần ba, và $20\log_{10}3 = \qty{9.5}{dB}$. Qua nhiều kilômét, không khí còn lấy bớt các âm cao, vì thế sấm ở xa thì ì ầm, sấm ở gần thì đanh và giòn.
+:::
+
+::: answer exr:grn-flick
+(a) Xem lời giải. (b) Một bậc thang cao \qty{5.27}{mm} từ \qty{17.4}{cm} tới \qty{77.4}{cm}, phần còn lại của sợi dây thẳng. (c) Tới \qty{28.5}{ms}.
+:::
+
+::: solution exr:grn-flick
+(a) Cú búng thật nâng sợi dây lên \qty{5.27}{mm} ở chỗ $\lvert x - 0{,}30\rvert < ct$, cú búng ảnh hạ nó xuống đúng chừng ấy ở chỗ $\lvert x + 0{,}30\rvert < ct$, tính bằng mét. Tại $x = 0$ cả hai điều kiện đều là $0{,}30 < ct$, nên hai bậc thang tới cột cùng lúc và triệt tiêu nhau ở đó tại mọi thời điểm. (b) Ở \qty{15}{ms}, $ct = \qty{0.474}{m}$. Bậc thang thật phủ $-0{,}174 < x < 0{,}774$, bậc thang ảnh phủ $-0{,}774 < x < 0{,}174$. Trên sợi dây, từ $0$ tới \qty{17.4}{cm} có cả hai và chúng triệt tiêu nhau. Từ \qty{17.4}{cm} tới \qty{77.4}{cm} chỉ có bậc thang thật, nên sợi dây lệch \qty{5.27}{mm}. Quá \qty{77.4}{cm} thì chưa bậc nào tới. Mép trái đã dội lại ở cột và bây giờ chạy sang phải, đưa sợi dây về chỗ cũ. (c) Cho tới khi mép phải chạm cột bên phải, lúc $\qty{0.90}{m}/c = \qty{28.5}{ms}$. Sau đó cần thêm một ảnh sau cột bên phải, ở $2L - \qty{0.30}{m} = \qty{2.10}{m}$, rồi ảnh của các ảnh.
+:::
+
+::: answer exr:grn-pop-wall
+(a) Cách \qty{1.0}{m} sau tường, đối diện quả bóng. (b) Ở \qty{8.25}{ms}, muộn hơn tiếng nổ trực tiếp \qty{2.42}{ms}. (c) Bằng $0{,}71$ độ cao của tiếng nổ trực tiếp. (d) Loại biên quyết định dấu: giữ một giá trị bằng không thì cần dấu ngược lại, giữ một dòng chảy bằng không thì cần cùng dấu.
+:::
+
+::: solution exr:grn-pop-wall
+(a) Một nguồn và ảnh gương cùng dấu của nó đẩy không khí ở tường từ hai phía như nhau, nên không khí ở đó chỉ chuyển động dọc theo tường. Ảnh nằm sau tường \qty{1.0}{m}, ngay đối diện quả bóng, cách quả bóng \qty{2.0}{m}. (b) Điện thoại cách quả bóng \qty{2.0}{m} dọc theo tường và cách ảnh \qty{2.0}{m} theo phương vuông góc với tường, nên tiếng vọng đi $\sqrt{2{,}0^2 + 2{,}0^2} = \qty{2.83}{m}$ và tới lúc $\qty{2.83}{m}/(\qty{343}{m/s}) = \qty{8.25}{ms}$. Tiếng nổ trực tiếp tới lúc \qty{5.83}{ms}, nên tiếng vọng theo sau \qty{2.42}{ms}. (c) Theo @eq:grn-retarded, độ cao tỉ lệ với $1/R$, nên tiếng vọng cao bằng $2{,}0/2{,}83 = 0{,}71$ tiếng nổ, kém \qty{3.0}{dB}. (d) Tấm kim loại nối đất giữ thế bằng không, và một cặp điện tích trái dấu cho đúng điều đó trên mặt phẳng giữa chúng. Bức tường cứng giữ dòng không khí đi qua nó bằng không, và một cặp cùng dấu cho điều đó. Một biên mềm giữ áp suất bằng không, như mặt nước nhìn từ bên dưới, sẽ cần một ảnh trái dấu.
+:::
+
+## Hàm Green từ các mode
+
+::: answer exr:grn-mode-sum
+(a) Xem lời giải. (b) $21$ số hạng, tới $n = 41$. (c) Túi tạo ra một góc gãy, và góc gãy cần đến các sóng ngắn. Một tải trơn cấp cho các sóng ngắn ít hơn.
+:::
+
+::: solution exr:grn-mode-sum
+(a) Ở giữa dây, $\sin^2(n\pi/2)$ bằng $1$ khi $n$ lẻ và bằng $0$ khi $n$ chẵn. Vậy $G(L/2, L/2) = (2/L)(L/\pi)^2\sum_\mathrm{odd}1/n^2 = (2L/\pi^2)\sum_\mathrm{odd}1/n^2$. Cái lều cho $L/4$, nên tổng bằng $\pi^2/8 = 1{,}2337$. (b) Các số hạng lẻ sau một số lẻ $N$ nào đó cộng lại xấp xỉ $\int_N^\infty\mathrm{d}n/(2n^2) = 1/(2N)$, và phần này phải nhỏ hơn $0{,}01\times 1{,}2337$. Vậy $N > 40{,}5$, và tổng phải chạy tới $n = 41$, tức $21$ số hạng. Một chương trình cho \qty{98.99}{\%} với $20$ số hạng và \qty{99.04}{\%} với $21$. (c) Túi cấp cho mode $n$ tỉ lệ với $\sin(n\pi x'/L)$, đại lượng này không nhỏ đi khi $n$ tăng, và trị riêng cho thừa số $1/n^2$. Một tải trải đều cấp cho mode $n$ tỉ lệ với hệ số sin của nó, bằng $4/(n\pi)$ khi $n$ lẻ, nên các số hạng có thêm một thừa số $1/n$. Một tải gắt cần các sóng ngắn, một tải trơn thì không.
+:::
+
+::: answer exr:grn-shake-node
+(a) Xem lời giải. (b) Các số hạng triệt tiêu dần, tổng bằng không. (c) Không sinh công nào; sợi dây dao động theo mode 2, có nút ở giữa dây.
+:::
+
+::: hint exr:grn-shake-node
+Tách $1/(n^2 - 4)$ thành $\frac{1}{4}\bigl(1/(n - 2) - 1/(n + 2)\bigr)$, rồi viết tổng ra tới một số lẻ $N$ nào đó. Các số hạng triệt tiêu nhau từng cặp, phần còn lại dần về không khi $N$ tăng.
+:::
+
+::: solution exr:grn-shake-node
+(a) Với $k = 2\pi/L$, mẫu số của @eq:grn-modes-omega là $(\pi/L)^2(n^2 - 4)$. Ở giữa dây, $\sin^2(n\pi/2)$ bằng $1$ khi $n$ lẻ và bằng $0$ khi $n$ chẵn, ở mọi tần số, nên các số hạng chẵn biến mất, kể cả số hạng $n = 2$. Vậy $U(L/2) = (F_0/F_\mathrm{T})(2/L)(L/\pi)^2\sum_\mathrm{odd}1/(n^2 - 4)$, đúng là công thức cần tìm. (b) Tới một số lẻ $N$, các số hạng $1/(n - 2)$ là $-1, 1, 1/3, \dots, 1/(N - 2)$, còn các số hạng $1/(n + 2)$ là $1/3, 1/5, \dots, 1/(N + 2)$. Hiệu của chúng là $-1 + 1 - 1/N - 1/(N + 2)$, dần về không. Vậy tổng bằng không, đúng như dạng đóng $\tan\pi = 0$ của @ex:grn-shaker. (c) Công của một lực bằng lực nhân với quãng đường điểm đặt của nó đi được, mà ở đây điểm đặt không chuyển động. Sợi dây không có giảm chấn, nên một dao động đã bắt đầu thì không cần công nào để duy trì. Ở tần số $2f_1$, hai nửa sợi dây dao động theo mode 2, có nút ở giữa. Một sợi dây thật mất đi một chút năng lượng sau mỗi dao động, khi đó điểm giữa chuyển động một chút, và máy rung bù vào phần đã mất.
+:::
+
+## Thí nghiệm: sợi dây dưới các tải
+
+::: answer exr:grn-lab-tension
+(a) \qty{7.0}{N}. (b) \qty{15.8}{mm} dưới túi, \qty{10.5}{mm} ở giữa dây. (c) Chính xác tới \qty{5}{\%}, tức \qty{0.3}{N}.
+:::
+
+::: solution exr:grn-lab-tension
+(a) $F_\mathrm{T} = \qty{0.4905}{N}\times\qty{1.20}{m}/(4\times\qty{0.021}{m}) = \qty{7.0}{N}$. (b) Theo @eq:grn-tent-depth, độ võng dưới túi ở \qty{30}{cm} là $(0{,}4905/7{,}0)\times 0{,}30\times 0{,}90/1{,}20$ mét, tức \qty{15.8}{mm}, bằng ba phần tư độ võng ở giữa. Khi đó điểm giữa võng $(0{,}4905/7{,}0)\times 0{,}30\times 0{,}60/1{,}20$ mét, tức \qty{10.5}{mm}, một nửa của \qty{21}{mm}. (c) Lực căng tỉ lệ với $1/d$, nên sai một phần hai mươi mốt ở độ võng là sai một phần hai mươi mốt ở lực căng, \qty{5}{\%}: $F_\mathrm{T} = \qty{7.0}{N}$, xê dịch cỡ \qty{0.3}{N}.
 :::
