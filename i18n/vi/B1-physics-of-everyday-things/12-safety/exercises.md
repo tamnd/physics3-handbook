@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/12-safety/exercises.md
-source_hash: "57b8c24a"
+source_hash: "0a6f5747"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,4 +68,32 @@ Một cái đầu có gia tốc không đổi 60 $g$ trong $\qty{20}{ms}$. (a) H
 
 ::: exercise exr:saf-liner-scaling (HIC tăng theo tốc độ thế nào) {level=3 kind=derivation}
 Một lớp lót hoạt động như một lò xo độ cứng $k$ với một cái đầu khối lượng $m$ va chạm ở tốc độ $v$. Khi đó gia tốc của đầu là một nửa hình sin. (a) Dùng các kết quả của @der:saf-spring-front để chứng tỏ rằng gia tốc cực đại là $v\sqrt{k/m}$ và thời gian dừng là $t_\mathrm{s} = \frac{\pi}{2}\sqrt{m/k}$. Cả xung nửa hình sin, tính cả lần bật lại, kéo dài $2t_\mathrm{s}$. (b) Với một xung ngắn hơn khoảng $\qty{20}{ms}$, HIC bằng một phần cố định của $t_\mathrm{s}\,a_\mathrm{max}^{2{,}5}$. Hãy chứng tỏ rằng HIC tăng theo $k^{0{,}75} v^{2{,}5}$. (c) HIC tăng lên bao nhiêu lần khi đầu va chạm nhanh hơn $10\,\%$? (d) Để giữ HIC như cũ ở tốc độ cao hơn, độ cứng phải thay đổi bao nhiêu lần, và khi đó quãng nén tăng bao nhiêu lần?
+:::
+
+## Ngã và rơi
+
+::: exercise exr:saf-stunt (Một cú rơi đóng thế xuống đệm hơi) {level=1 kind=computation}
+Một diễn viên đóng thế nặng $\qty{70}{kg}$ rơi từ trạng thái đứng yên qua độ cao $\qty{12}{m}$ xuống một tấm đệm hơi, và tấm đệm làm cơ thể dừng lại trong $\qty{2.4}{m}$. Bỏ qua không khí. (a) Tìm tốc độ của cơ thể lúc chạm đệm. (b) Dùng @eq:saf-landing để tìm lực trung bình của tấm đệm theo đơn vị trọng lượng, và theo niutơn. (c) Tìm lực trung bình theo đơn vị trọng lượng cho cùng cú rơi ấy xuống một tấm nệm chỉ lún được $\qty{0.30}{m}$.
+:::
+
+::: exercise exr:saf-parachute (Tiếp đất bằng dù) {level=2 kind=context}
+Một người nhảy dù nặng $\qty{80}{kg}$ tiếp đất với tốc độ theo phương thẳng đứng là $\qty{5.0}{m/s}$. (a) Tìm độ cao của một cú nhảy từ trạng thái đứng yên cho cùng tốc độ khi chạm đất. (b) Khối tâm dừng lại trong $\qty{0.08}{m}$ với chân cứng và trong $\qty{0.40}{m}$ khi khuỵu gối. Tìm lực trung bình lên chân trong mỗi trường hợp, theo đơn vị trọng lượng. (c) Người nhảy dù được dạy tiếp đất bằng hai bàn chân rồi lăn nghiêng người. Hãy giải thích vì sao cú lăn làm giảm lực lên cơ thể, dù năng lượng phải hấp thụ vẫn như cũ.
+:::
+
+::: exercise exr:saf-egg-pads (Ba mặt đỡ cho quả trứng) {level=3 kind=data}
+Dùng các số đo mô phỏng của @tbl:saf-lab-egg, với quả trứng có trọng lượng $\qty{0.588}{N}$. (a) Tấm bìa cho lực trung bình $\qty{16.9}{N}$ và bị nén hết ở $\qty{12}{mm}$. Tìm độ cao lớn nhất mà tấm bìa còn đỡ được, rồi so sánh với bảng. (b) Ở lần thả từ $\qty{1.00}{m}$, các ống hút bị nén $\qty{34}{mm}$. Tìm năng lượng quả trứng mang tới mặt đỡ, và năng lượng mà mặt đỡ có thể hấp thụ với lực $\qty{18.1}{N}$ trên quãng nén $\qty{40}{mm}$ của nó. (c) Ở $\qty{1.50}{m}$, chiếc đệm cho lực trung bình nhỏ hơn các ống hút. Hãy giải thích vì sao nó vẫn không phải là mặt đỡ êm hơn cho quả trứng.
+:::
+
+## Tốc độ và nguy cơ
+
+::: exercise exr:saf-risk-odds (Đọc đường cong nguy cơ) {level=1 kind=computation}
+Dùng @eq:saf-risk. (a) Tìm nguy cơ tử vong của một người đi bộ bị đâm ở 20, 60 và $\qty{70}{km/h}$. (b) Tìm tỉ số giữa chết và sống, $P/(1 - P)$, ở 60 và $\qty{70}{km/h}$, và chứng tỏ rằng thương của chúng bằng $e^{1{,}095}$. (c) Tìm tốc độ va chạm mà ở đó nguy cơ bằng $10\,\%$.
+:::
+
+::: exercise exr:saf-motorway (Nâng tốc độ tối đa trên đường tốc độ cao) {level=2 kind=computation}
+Sau khi đổi tốc độ tối đa, tốc độ trung bình của dòng xe trên một đường tốc độ cao tăng từ 110 lên $\qty{120}{km/h}$. Trước khi đổi, mỗi năm có 50 người chết trên con đường này. (a) Dùng @eq:saf-power với $k = 4{,}6$ để tìm số người chết mỗi năm sau khi đổi. (b) Làm lại với hai đầu của khoảng tin cậy, 4,0 và 5,2. (c) Trên một con phố trong thị trấn, tốc độ trung bình tăng từ 30 lên $\qty{40}{km/h}$. Tìm tỉ số số người chết với $k = 3{,}0$, và giải thích vì sao con số này gần như không nói lên điều gì.
+:::
+
+::: exercise exr:saf-weights (Gán trọng số cho một mẫu) {level=3 kind=data}
+Xét một mẫu gồm 40 người đi bộ bị đâm ở khoảng cùng một tốc độ, được thu thập theo cách của @sec:saf-risk. Trong số đó có 12 người chết. (a) Tìm nguy cơ tử vong trong mẫu như nó vốn có. (b) Dùng các trọng số của @sec:saf-risk, 5,26 cho mỗi người chết và 109 cho mỗi người sống sót, để tìm nguy cơ trên đường. (c) Chứng tỏ rằng các trọng số chia tỉ số giữa chết và sống cho khoảng 21. (d) Một số người sống sót bị thương nhẹ không bao giờ có tên trong hồ sơ cảnh sát. Hãy giải thích điều này đẩy nguy cơ có trọng số ở câu (b) theo hướng nào.
 :::

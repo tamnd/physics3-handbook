@@ -1,7 +1,7 @@
 ---
 title: Tốc độ và nguy cơ
 source: content/B1-physics-of-everyday-things/12-safety/05-saf-risk.md
-source_hash: "c88eb782"
+source_hash: "165f3b7f"
 translator: agent
 reviewed_by: ""
 ---

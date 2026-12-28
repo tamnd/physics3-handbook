@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/12-safety/summary.md
-source_hash: "90e7ca06"
+source_hash: "69b6cf3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,3 +27,19 @@ reviewed_by: ""
 - Một lớp lót đẩy lại tỉ lệ với quãng nén, như một lò xo, cần quãng nén gấp đôi so với lớp lót có lực không đổi để có cùng cực đại.
 - Chỉ số chấn thương đầu lấy cửa sổ thời gian của xung cho giá trị lớn nhất của $(t_2 - t_1)\,\bar a^{\,2{,}5}$ (@eq:saf-hic). Người lái chiếc Camry được 140 và hành khách được 335, so với giới hạn 700.
 - Lớp xốp đã bị nén không bật trở lại, nên một chiếc mũ bảo hiểm chỉ dùng cho một cú va đập mạnh. Ở Việt Nam, sau luật đội mũ bảo hiểm tháng 12 năm 2007, số ca chấn thương đầu trong số người bị thương do tai nạn giao thông đã giảm ở các bệnh viện được nghiên cứu.
+
+*Ngã và rơi.*
+
+- Một vật rơi qua độ cao $h$ rồi dừng lại trên quãng $s$ chịu từ mặt đất một lực trung bình $mg(1 + h/s)$ (@eq:saf-landing). Sau cú rơi $\qty{1.0}{m}$, chân cứng phải chịu 11 lần trọng lượng, còn khuỵu gối chỉ 3,5 lần.
+- Nếu chân chịu được nhiều nhất $n$ lần trọng lượng, thì độ cao rơi an toàn lớn nhất là $s(n - 1)$. Quãng dừng dài gấp bốn cho phép rơi từ độ cao gấp bốn. Thảm, cát và lớp vỏ cây dưới xích đu đều làm tăng $s$.
+- Một chiếc điện thoại rơi từ $\qty{1.2}{m}$ xuống nền bê tông dừng lại trong khoảng $\qty{1}{mm}$, với lực $\qty{2.4}{kN}$. Một tấm thảm làm quãng dừng dài gấp mười và lực nhỏ đi mười lần.
+
+*Tốc độ và nguy cơ.*
+
+- Nguy cơ tử vong của người đi bộ bị đầu ô tô đâm tăng theo một đường cong hình chữ S (@eq:saf-risk). Đường khớp cho 197 người đi bộ ở Anh, từ năm 2000 tới 2009, cho $1{,}0\,\%$ ở $\qty{30}{km/h}$, $8{,}5\,\%$ ở $\qty{50}{km/h}$ và $71\,\%$ ở $\qty{80}{km/h}$. Các khoảng tin cậy của nó rộng.
+- Một mẫu gồm những vụ va chạm nặng nhất chứa quá nhiều người chết. Không có trọng số, nó cho tỉ số giữa chết và sống lớn gấp khoảng 21 lần. Các đường cong cũ, được trích dẫn nhiều năm, đã mắc lỗi này.
+- Trên cả một con đường, số người chết thay đổi theo tỉ số các tốc độ trung bình mũ một số gần 4 (@eq:saf-power). Giảm tốc độ trung bình $10\,\%$ thì số người chết giảm khoảng một phần ba. Quy tắc này đúng trên đường chạy nhanh và kém trên phố chạy chậm.
+
+*Thực hành với quả trứng.*
+
+- Một mặt đỡ bị nén với lực gần như không đổi, như một hàng ống hút, làm quả trứng dừng lại với cùng một lực từ bất kì độ cao nào. Điều đó đúng cho tới khi mặt đỡ bị nén hết. Độ cao thả an toàn lớn nhất là $L(\bar F/mg - 1)$ với quãng nén $L$. Một chiếc đệm hoạt động như lò xo có lực cực đại gấp đôi lực trung bình.

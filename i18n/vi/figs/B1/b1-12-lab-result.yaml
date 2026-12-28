@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-12-lab-result.py in Vietnamese.
+'straws': 'ống hút'
+'cushion': 'đệm'
+'card': 'bìa'
+? 'Two graphs against the drop height in metres, 0 to 2. Left: the crush in millimetres, 0 to 90. One square near 0.25 m and 9 mm is labelled card. Four dots labelled straws rise along a straight line from the origin, to 34 mm at 1 m. Six open circles labelled cushion rise steeply at first and then more slowly, from 35 mm at 0.25 m to 79 mm at 1.5 m. Dashed horizontal lines at 12, 40 and 80 mm. Right: the mean force in newtons, 0 to 25. The square is at 16.9 N, the dots stay between 17.5 and 19.0 N near a horizontal line at 18.1 N, and the open circles rise from 4.8 to 11.8 N.'
+: 'Hai đồ thị theo độ cao thả tính bằng mét, từ 0 tới 2. Bên trái: độ bẹp tính bằng milimét, từ 0 tới 90. Một hình vuông gần 0,25 m và 9 mm có nhãn bìa. Bốn chấm có nhãn ống hút đi lên dọc một đường thẳng từ gốc tọa độ, tới 34 mm ở 1 m. Sáu vòng tròn rỗng có nhãn đệm đi lên dốc lúc đầu rồi chậm dần, từ 35 mm ở 0,25 m tới 79 mm ở 1,5 m. Các đường nét đứt nằm ngang ở 12, 40 và 80 mm. Bên phải: lực trung bình tính bằng niutơn, từ 0 tới 25. Hình vuông ở 16,9 N, các chấm nằm trong khoảng 17,5 tới 19,0 N quanh một đường nằm ngang ở 18,1 N, còn các vòng tròn rỗng đi lên từ 4,8 tới 11,8 N.'
