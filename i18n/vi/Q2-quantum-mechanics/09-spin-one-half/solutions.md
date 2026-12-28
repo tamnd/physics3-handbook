@@ -32,6 +32,36 @@ reviewed_by: ""
 3. 50 và 50. Dấu vết vẫn ở đó, dù có ai nhìn nó hay không.
 :::
 
+::: answer chk:spn-field
+1. $\qty{28.0}{GHz/T} \times \qty{0.34}{T} = \qty{9.53}{GHz}$, một vi sóng.
+2. Nó không chuyển động chút nào. Đây là một trạng thái có một năng lượng xác định, và nó chỉ có một kim.
+3. Các tốc độ quay là $\qty{28.0}{GHz/T}$ và $\qty{42.6}{MHz/T}$, nên electron quay nhanh gấp khoảng 660 lần. Hai giá trị $\gamma$ trái dấu, nên chúng quay ngược chiều nhau.
+:::
+
+::: answer chk:spn-full-turn
+1. Có. Mỗi vòng cho thừa số $-1$, quanh trục nào cũng vậy, và $(-1)(-1) = 1$.
+2. $P_1 = \frac12(1 + \cos 60°) = 0{,}75$. Máy đếm thứ hai không nhận được gì ở $0°$, $720°$, $1440°$ và cứ thế.
+3. Giống như khi không có từ trường nào. Cả hai phần đều có thừa số $-1$, nên đó là một dấu chung.
+:::
+
+::: answer chk:spn-two-spins
+1. Trạng thái triplet. Đó là tổng của $\lvert 1, 1\rangle$ và $\lvert 1, -1\rangle$, và cả hai đều có spin toàn phần bằng 1.
+2. $P_{++} = \frac12\sin^2 30° = 0{,}125$, vậy khoảng 125 trong 1000 cặp.
+3. $\frac12$. Tích trong với singlet là $1/\sqrt2$.
+:::
+
+::: answer chk:spn-space
+1. 0,36, ở mọi vị trí mà bạn có thể gặp nguyên tử.
+2. $2 \times 3^2 = 18$.
+3. Hãy nhập hai chùm lại thật chính xác, không để lại dấu vết nào của đường đi, rồi hỏi dọc theo $x$. Nếu mỗi nguyên tử hoặc hướng lên hoặc hướng xuống, nam châm dọc theo $x$ sẽ cho một nửa và một nửa. Thực tế lần nào nó cũng cho câu trả lời cũ.
+:::
+
+::: answer chk:spn-belt
+1. Không. Còn lại một vòng, mà 1 là số lẻ.
+2. Vào chiếc khoá. Trên đường đi nó không được quay, nên hãy theo dõi mũi tên trên nó.
+3. $(-1)^5 = -1$.
+:::
+
 ## Bài tập
 
 ::: answer exr:spn-two-lists
@@ -210,4 +240,168 @@ Hãy viết $\lvert{+z}\rangle$ qua hai trạng thái dọc theo $x$. Nhân mộ
 (c) Hãy tách $e^{i\delta/2}$ ra. Số thứ nhất là $\frac12(e^{-i\delta/2} + e^{i\delta/2}) = \cos\frac{\delta}{2}$. Số thứ hai là $\frac12(e^{-i\delta/2} - e^{i\delta/2}) = -i\sin\frac{\delta}{2}$. So với @eq:spn-n-state: $\theta = \delta$ và $\phi = -90°$. Mũi tên bắt đầu ở $+z$, chạy về phía $-y$ rồi đến $-z$. Nó quay quanh trục $x$. Vậy một con đường dài hơn cho một trong hai chùm làm quay spin.
 
 (d) Trung bình của $\sin^2\frac{\delta}{2}$ trên mọi $\delta$ là $\frac12$. Nam châm cuối cho 50 và 50, như thể một máy đếm đã ghi lại đường đi. Ở đây không có gì ghi lại cả. Nhưng với một chùm có nhiều bước sóng, kết quả trông giống hệt.
+:::
+
+::: answer exr:spn-scanner
+(a) $\qty{128}{MHz}$. (b) $\qty{5.3e-7}{eV}$ và $\qty{2.3}{m}$. (c) Khoảng 10.
+:::
+
+::: solution exr:spn-scanner
+(a) $\qty{42.6}{MHz/T} \times \qty{3.0}{T} = \qty{128}{MHz}$.
+
+(b) $\Delta E = h\nu = \qty{4.136e-15}{eV.s} \times \qty{1.28e8}{Hz} = \qty{5.3e-7}{eV}$. Bước sóng là $c/\nu = \qty{2.3}{m}$, dài hơn chiều cao của hầu hết bệnh nhân.
+
+(c) Tỉ số $\Delta E/k_\mathrm{B}T$ là $2{,}0 \times 10^{-5}$, nên số proton ở mức trên bằng $1 - 2{,}0 \times 10^{-5}$ nhân với số ở mức dưới. Mỗi mức chứa khoảng nửa triệu proton. Phần chênh lệch là nửa triệu nhân với $2{,}0 \times 10^{-5}$, tức là khoảng 10.
+
+(d) Một gam của cơ thể chứa khoảng $10^{22}$ proton góp vào tín hiệu. Mười trong mỗi triệu proton làm thành $10^{17}$ proton trong một gam. Mômen từ của chúng cộng lại cho một tín hiệu mà một cuộn dây thu được.
+:::
+
+::: answer exr:spn-bl
+(a) 6,6. (b) Khoảng $24°$. (c) $\qty{0.10}{\micro T}$.
+:::
+
+::: solution exr:spn-bl
+(a) Trong một giây, spin quay $\qty{29.2}{MHz/T} \times \qty{50}{\micro T} = 1460$ vòng. Chuyến bay kéo dài $\qty{10}{m}/\qty{2200}{m/s} = \qty{4.5}{ms}$. Vậy spin quay 6,6 vòng.
+
+(b) Neutron chậm hơn bay lâu hơn 1 phần trăm. Nó quay thêm 0,066 vòng, tức là $24°$.
+
+(c) $5°$ là $\frac{1}{72}$ vòng. Từ trường chỉ được bằng giá trị cũ chia cho $6{,}6 \times 72 = 477$, tức là $\qty{50}{\micro T}/477 = \qty{0.10}{\micro T}$. Có những căn phòng như thế. Tường của chúng làm bằng một kim loại dẫn từ trường đi vòng quanh phòng.
+:::
+
+::: answer exr:spn-read-precession
+(a) Khoảng $\qty{0.74}{\micro s}$; muon. (b) $40°$ hoặc $140°$. (c) $-60°$. (d) Một nam châm dọc theo $z$.
+:::
+
+::: solution exr:spn-read-precession
+(a) Các chỗ thấp nhất nằm ở 0,25, 0,98 và $\qty{1.72}{\micro s}$. Một vòng mất $\qty{0.74}{\micro s}$, nên tần số quay là $\qty{1.35}{MHz}$. Chia cho $\qty{10}{mT}$: $\qty{135}{MHz/T}$. Đó là muon. Để quay một vòng, proton cần $\qty{2.3}{\micro s}$, neutron cần $\qty{3.4}{\micro s}$, còn electron chỉ cần $\qty{3.6}{ns}$.
+
+(b) Tỉ lệ là $\frac12(1 + \sin\theta\cos\phi)$. Nó dao động giữa 0,18 và 0,82, nên $\sin\theta = 0{,}64$. Từ đó $\theta = 40°$ hoặc $140°$.
+
+(c) Chấm đầu tiên ở 0,66, nên $\cos\phi_0 = 0{,}32/0{,}64 = 0{,}5$ và $\phi_0 = \pm60°$. Với $\gamma$ dương, góc giảm theo thời gian, $\phi = \phi_0 - \omega_\mathrm{L}t$. Nếu bắt đầu từ $+60°$, trước tiên nó sẽ đi về $0°$, và tỉ lệ sẽ tăng. Ở đây tỉ lệ giảm, nên $\phi_0 = -60°$. Sau một phần ba vòng, $\phi$ là $-180°$, và ở đó tỉ lệ thấp nhất.
+
+(d) Một nam châm dọc theo $z$. Nó cho $+\frac12\hbar$ với xác suất $\cos^2 20° = 0{,}88$ nếu góc là $40°$, và với xác suất 0,12 nếu góc là $140°$.
+:::
+
+::: answer exr:spn-tilted-field
+(a) Dọc theo $+x$. (d) Chỉ với $\beta = 90°$.
+:::
+
+::: solution exr:spn-tilted-field
+(a) Mũi tên giữ nguyên góc $45°$ với từ trường. Sau nửa vòng, nó ở phía bên kia của từ trường, và đó chính là hướng $+x$.
+
+(b) Với $180°$, toán tử là $-i\,\hat{\sigma}_{\mathbf{n}}$, trong đó $\hat{\sigma}_{\mathbf{n}} = (\hat{\sigma}_x + \hat{\sigma}_z)/\sqrt2$. $\hat{\sigma}_x$ biến $(1, 0)$ thành $(0, 1)$, còn $\hat{\sigma}_z$ giữ nguyên nó. Kết quả là $-i\,(1, 1)/\sqrt2$, tức là $\lvert{+x}\rangle$ với một thừa số chung.
+
+(c) Bây giờ $\hat{\sigma}_{\mathbf{n}} = \sin\beta\,\hat{\sigma}_x + \cos\beta\,\hat{\sigma}_z$. Trong @eq:spn-turn, chỉ phần có $\hat{\sigma}_x$ dẫn từ $\lvert{+z}\rangle$ đến $\lvert{-z}\rangle$. Biên độ là $-i\sin\beta\sin\frac{\alpha}{2}$ với $\alpha = \omega_\mathrm{L}t$. Hãy bình phương độ lớn của nó.
+
+(d) Giá trị lớn nhất là $\sin^2\beta$. Nó chỉ bằng 1 khi $\beta = 90°$, tức là khi từ trường vuông góc với spin. Một từ trường có một phần dọc theo spin không bao giờ lật ngược được spin hoàn toàn.
+:::
+
+::: answer exr:spn-plate
+(a) Bị xoắn, với khuỷu tay chỉ lên trên. (b) Như lúc đầu. (d) Nó nhận thừa số $-1$, rồi $+1$.
+:::
+
+::: solution exr:spn-plate
+(a) Chiếc đĩa đã trở về, nhưng cánh tay bạn bị xoắn, và khuỷu tay chỉ lên trên. Bạn không thể làm nó thẳng ra mà không xoay đĩa.
+
+(b) Vòng xoắn đã mất, và cánh tay trở lại như cũ. Chiếc đĩa đã quay hai vòng trọn vẹn theo cùng một chiều.
+
+(c) Vai bạn là quyển sách, cánh tay là thắt lưng, và bàn tay cầm đĩa là khoá.
+
+(d) Sau vòng thứ nhất, trạng thái có thừa số $-1$, và sau vòng thứ hai là $+1$.
+:::
+
+::: answer exr:spn-which-neutron
+(a) Ở $\qty{2.4e-4}{T.m}$, góc $720°$. (b) $\qty{3500}{m/s}$ và $\qty{0.113}{nm}$. (c) $\qty{0.057}{nm}$.
+:::
+
+::: solution exr:spn-which-neutron
+(a) Các chấm trở lại 1 ở $B\ell = \qty{2.4e-4}{T.m}$. Theo @eq:spn-paths, đó là $\alpha = 720°$.
+
+(b) Một vòng cần $\qty{1.2e-4}{T.m}$. Theo @eq:spn-angle, $v = \qty{29.2}{MHz/T} \times \qty{1.2e-4}{T.m} = \qty{3500}{m/s}$. Bước sóng là $h/(mv) = \qty{0.113}{nm}$.
+
+(c) Bạn ấy coi $\qty{2.4e-4}{T.m}$ là một vòng. Khi đó vận tốc gấp đôi, $\qty{7000}{m/s}$, và bước sóng còn một nửa, $\qty{0.057}{nm}$.
+
+(d) Hãy đo bước sóng mà không dùng đến spin. Cho chùm đi đến một tinh thể có khoảng cách giữa các mặt đã biết, rồi tìm góc mà ở đó nó bị phản xạ. Bạn cũng có thể đo vận tốc bằng thời gian bay.
+:::
+
+::: hint exr:spn-no-repair
+Với câu (a), hãy ghi lại mỗi nửa vòng làm gì với dấu của $x$, $y$ và $z$. Với câu (c), hãy dùng $\hat{\sigma}_y\hat{\sigma}_x = -i\,\hat{\sigma}_z$ từ @eq:spn-products.
+:::
+
+::: answer exr:spn-no-repair
+(b) $+1$ hoặc $-1$. (c) $\lambda_z$ sẽ phải là $+i$ hoặc $-i$.
+:::
+
+::: solution exr:spn-no-repair
+(a) Nửa vòng quanh $x$ biến $(x, y, z)$ thành $(x, -y, -z)$. Nửa vòng quanh $y$ đổi dấu số thứ nhất và số thứ ba, nên kết quả là $(-x, -y, z)$. Đó là nửa vòng quanh $z$.
+
+(b) $\hat{U}_x^2 = \lambda_x^2\,\hat{\sigma}_x^2 = \lambda_x^2$. Nó phải bằng 1, nên $\lambda_x = \pm1$. Với hai thừa số kia cũng vậy.
+
+(c) $\hat{U}_y\hat{U}_x = \lambda_x\lambda_y\,\hat{\sigma}_y\hat{\sigma}_x = -i\,\lambda_x\lambda_y\,\hat{\sigma}_z$. Tích này là $\hat{U}_z$ nếu $\lambda_z = -i\,\lambda_x\lambda_y$. Với các giá trị của câu (b), vế phải là $+i$ hoặc $-i$. Nhưng theo câu (b), $\lambda_z$ là $+1$ hoặc $-1$. Không thể có cả hai cùng một lúc.
+
+(d) Với $-i$ ở cả ba chỗ, mỗi bình phương là $-1$, và $\hat{U}_y\hat{U}_x = -\hat{U}_z$. Các toán tử chỉ đi theo các phép quay của mũi tên sai khác một dấu. Bạn có thể đẩy cái dấu này từ chỗ này sang chỗ khác. Bạn không thể bỏ nó đi ở mọi chỗ.
+:::
+
+::: answer exr:spn-total
+(a) $(\cos\frac{\vartheta}{2};\ \sin\frac{\vartheta}{2};\ 0;\ 0)$. (c) $180°$, với $\frac12$. (d) Một phần tư số cặp.
+:::
+
+::: solution exr:spn-total
+(a) Spin thứ nhất có danh sách $(1, 0)$ và spin thứ hai có danh sách $(\cos\frac{\vartheta}{2}, \sin\frac{\vartheta}{2})$. Hãy nhân chúng với nhau. Theo thứ tự $++$, $+-$, $-+$, $--$, các biên độ là $\cos\frac{\vartheta}{2}$, $\sin\frac{\vartheta}{2}$, 0 và 0.
+
+(b) Tích trong với singlet (@eq:spn-singlet) là $\frac{1}{\sqrt2}\sin\frac{\vartheta}{2}$. Bình phương của nó là $\frac12\sin^2\frac{\vartheta}{2} = \frac14(1 - \cos\vartheta)$.
+
+(c) Ở $180°$, nó bằng $\frac12$. Khi đó cặp ở trạng thái $\lvert{+}{-}\rangle$, và trạng thái này là $(\lvert 1, 0\rangle + \lvert 0, 0\rangle)/\sqrt2$. Trong singlet, không spin nào có hướng riêng của mình. Vậy hai spin mà mỗi spin có một hướng không bao giờ có thể là một singlet thuần tuý.
+
+(d) Trung bình của $\cos\vartheta$ trên mọi hướng bằng không, nên xác suất là $\frac14$. Bạn cũng thấy được điều này mà không cần tính: có bốn trạng thái cơ sở, và một trong số đó là singlet.
+:::
+
+::: answer exr:spn-three-sources
+(a) Như nhau: một spin đi qua và spin kia bị chặn. (b) 1 là nguồn của $\lvert 1, 0\rangle$, 2 là nguồn có đồng xu, 3 là nguồn singlet. (c) $\frac12$ với $\lvert 1, 0\rangle$, $\frac14$ với đồng xu và 0 với singlet. (d) Nguồn thứ ba.
+:::
+
+::: solution exr:spn-three-sources
+(a) Ở cả ba nguồn, dọc theo $z$ một spin hướng lên và spin kia hướng xuống, mỗi thứ tự chiếm một nửa số lần. Hai bộ lọc không bao giờ cho cả hai đi qua. Phép đo này không phân biệt được các nguồn.
+
+(b) Ở mỗi nguồn, spin bên trái đi qua với xác suất $\frac12$. Sau đó hãy nhìn spin bên phải. Với singlet, nó ở trạng thái $\lvert{-x}\rangle$. Với $\lvert 1, 0\rangle$, tích trong với $\lvert{+x}\rangle$ ở bên trái để lại $\lvert{+}\rangle + \lvert{-}\rangle$ ở bên phải, và đó là $\lvert{+x}\rangle$. Với đồng xu, nó là $\lvert{+z}\rangle$ hoặc $\lvert{-z}\rangle$, thường xuyên như nhau. Góc từ bộ lọc bên phải đến $+x$ là $90° - \beta$. Vậy
+$$ P_{++} = \tfrac14(1 - \sin\beta) , \qquad \tfrac14(1 + \sin\beta) , \qquad \tfrac14 $$
+với singlet, với $\lvert 1, 0\rangle$ và với đồng xu. Đó là các đường cong 3, 1 và 2.
+
+(c) Thay $\sin 90° = 1$: 0, $\frac12$ và $\frac14$.
+
+(d) Nguồn thứ ba. Ở đó, mỗi spin có hướng của mình ngay từ đầu. Với một singlet, hai kết quả dọc theo $x$ cũng ngược nhau, còn với đồng xu thì chúng không liên quan gì đến nhau.
+:::
+
+::: answer exr:spn-short-arrow
+(a) 0,36. (b) $0{,}48\,s\,\hbar$, 0 và $-0{,}14\,\hbar$. (c) 1, 0,56 và 0,28, theo đơn vị $\frac12\hbar$. (d) Chỉ với $s = 1$.
+:::
+
+::: solution exr:spn-short-arrow
+(a) $0{,}6^2 = 0{,}36$, vì $f$ đã chuẩn hoá.
+
+(b) Theo @eq:spn-overlap, $\langle S_x\rangle = \hbar \times 0{,}6 \times 0{,}8 \times s = 0{,}48\,s\,\hbar$. Với $S_y$, cần đến phần ảo của cùng tích phân ấy, và nó bằng không. $\langle S_z\rangle = \frac12\hbar\,(0{,}36 - 0{,}64) = -0{,}14\,\hbar$.
+
+(c) Theo đơn vị $\frac12\hbar$, độ dài là $\sqrt{(0{,}96\,s)^2 + 0{,}28^2}$. Kết quả là 1,00, 0,56 và 0,28.
+
+(d) Một spin chỉ về một hướng nào đó có mũi tên dài bằng 1 (@eq:spn-mean-arrow). Vậy điều ấy chỉ đúng với $s = 1$, khi $f$ và $g$ là cùng một hàm. Trong các trường hợp khác, spin gắn với vị trí. Cả nguyên tử thì có một trạng thái xác định, nhưng spin của nó không có danh sách riêng. Nó giống như một spin của singlet.
+:::
+
+::: hint exr:spn-overlap
+Đường cong hình chuông có độ rộng $\sigma$ là $e^{-z^2/2\sigma^2}/(\sigma\sqrt{2\pi})$, và căn của nó có $e^{-z^2/4\sigma^2}$. Với câu (a), hãy cộng hai số mũ rồi xếp theo luỹ thừa của $z$. Với câu (b), bạn được dùng kết quả sau: trung bình của $\cos\kappa z$ trên đường cong hình chuông là $e^{-\kappa^2\sigma^2/2}$.
+:::
+
+::: answer exr:spn-overlap
+(c) $\qty{0.57}{ns}$ và $1{,}7 \times 10^{-9}$; chuyển động quay. (d) $\qty{4.0}{\micro m}$.
+:::
+
+::: solution exr:spn-overlap
+(a) Theo @eq:spn-overlap, bạn cần $\hbar\int\psi_+^*\psi_-\,\mathrm{d}z$. Tích của hai căn có số mũ
+$$ -\frac{(z - \frac{d}{2})^2 + (z + \frac{d}{2})^2}{4\sigma^2} = -\frac{z^2}{2\sigma^2} - \frac{d^2}{8\sigma^2} . $$
+Phần đầu lại là đường cong hình chuông, và tích phân của nó bằng 1. Phần sau là một con số. Cùng với thừa số $\frac12$ của hai lần $\frac{1}{\sqrt2}$, bạn được $\frac12\hbar\,e^{-d^2/8\sigma^2}$.
+
+(b) Bây giờ $\psi_+^*\psi_- = \frac12\,g^2\,e^{i\kappa z}$. Phần thực của tích phân bằng một nửa trung bình của $\cos\kappa z$ trên đường cong hình chuông. Vậy bạn được $\frac12\hbar\,e^{-\kappa^2\sigma^2/2}$.
+
+(c) $|\gamma|$ là $2\pi \times \qty{28.0}{GHz/T} = \qty{1.76e11}{s^-1.T^-1}$. Vậy $t = 1/(|\gamma|G\sigma) = \qty{0.57}{ns}$. Đến lúc đó, $d = \qty{5.2e4}{m/s^2} \times (\qty{5.7e-10}{s})^2 = \qty{1.7e-14}{m}$, và $d/\sigma = 1{,}7 \times 10^{-9}$. Trên thực tế, số mũ ở câu (a) vẫn bằng không. Chuyển động quay làm mất câu trả lời.
+
+(d) Xác suất của $+\frac12\hbar$ là $\frac12(1 + e^{-d^2/8\sigma^2})$. Nó bằng 0,99 khi hàm mũ bằng 0,98. Khi đó $d^2/8\sigma^2 = 0{,}0202$ và $d = 0{,}40\,\sigma = \qty{4.0}{\micro m}$. Vậy hai bó sóng không cần nằm chồng khít lên nhau. Còn chuyển động quay thì phải được xoá đi chính xác hơn nhiều.
 :::

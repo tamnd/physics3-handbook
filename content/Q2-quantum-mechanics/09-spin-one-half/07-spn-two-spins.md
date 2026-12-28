@@ -93,7 +93,7 @@ With equal directions the two results are always opposite. At $90°$ they have n
 (a) The two spins of a singlet fly to two filters. (b) The probabilities that both pass ($P_{++}$, red) and that the first passes and the second is stopped ($P_{+-}$, black), against the angle between the filters.
 :::
 
-Does it matter which filter is reached first? No. The formula contains only the angle, and you get the same if you begin on the right. Can the person on the left send a message with it? No again. Whatever is done on the left, the right side sees one half and one half. The order appears only when both lists of results are brought together.
+Does it matter which filter is reached first? No. The formula contains only the angle, and you get the same if you begin on the right. Can the person on the left send a message with it? No again. Whatever is done on the left, the right side sees one half and one half. The link between the two appears only when both lists of results are brought together.
 
 Did the two spins agree on their answers at the start? Two gloves in two boxes are left and right before anybody looks. For equal filters this idea works well. For all angles together it does not, and experiments can decide. That is the subject of Volume Q5.
 
