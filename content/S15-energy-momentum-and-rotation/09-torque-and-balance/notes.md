@@ -21,4 +21,4 @@ Ortiz, Heron and Shaffer asked more than a thousand university students about bo
 
 ## Where it goes
 
-The rest of this chapter uses the two conditions for a ladder that leans on a wall and for a body that topples. When the net torque on a body is not zero, the body turns faster or slower, and Chapter 10 studies this turning motion. At university level, M1 Mechanics treats the torque as a vector in its Chapter 8, and statics in its Chapter 10.
+@sec:trq-ladder and @sec:trq-stability use the two conditions for a ladder that leans on a wall and for a body that topples. When the net torque on a body is not zero, the body turns faster or slower, and Chapter 10 studies this turning motion. At university level, M1 Mechanics treats the torque as a vector in its Chapter 8, and statics in its Chapter 10.

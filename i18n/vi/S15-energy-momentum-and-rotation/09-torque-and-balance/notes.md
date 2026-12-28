@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/notes.md
-source_hash: "28462b25"
+source_hash: "04e79f6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,4 +25,4 @@ Ortiz, Heron và Shaffer đã hỏi hơn một nghìn sinh viên đại học v�
 
 ## Tiếp theo
 
-Phần còn lại của chương dùng hai điều kiện cân bằng cho cái thang dựa vào tường và cho vật bị lật. Khi mômen lực tổng tác dụng lên vật khác không, vật quay nhanh dần hoặc chậm dần. Chương 10 nghiên cứu chuyển động quay này. Ở trình độ đại học, Tập M1 Cơ học trình bày mômen lực như một vectơ ở Chương 8, và tĩnh học ở Chương 10.
+@sec:trq-ladder và @sec:trq-stability dùng hai điều kiện cân bằng cho cái thang dựa vào tường và cho vật bị lật. Khi mômen lực tổng tác dụng lên vật khác không, vật quay nhanh dần hoặc chậm dần. Chương 10 nghiên cứu chuyển động quay này. Ở trình độ đại học, Tập M1 Cơ học trình bày mômen lực như một vectơ ở Chương 8, và tĩnh học ở Chương 10.
