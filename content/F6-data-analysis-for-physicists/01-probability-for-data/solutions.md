@@ -29,6 +29,24 @@ title: Solutions
 3. $1 - P(0) = 1 - e^{-1} = 0.632$.
 :::
 
+::: answer chk:prb-gaussian
+1. $z = (34.5 - 25)/5 = 1.9$, so the tail is about 0.029. The Poisson tail is 0.034.
+2. The Poisson distribution of a small mean leans to the right and has a longer tail on that side. The symmetric Gaussian falls as $e^{-z^2/2}$, faster than the Poisson tail.
+3. About $10^8 \times 5.7 \times 10^{-7} = 57$.
+:::
+
+::: answer chk:prb-transform
+1. The total energy is 125 GeV and the total momentum $(-5, 0, 0)$ GeV, so $m = \sqrt{125^2 - 5^2} = 124.9$ GeV.
+2. $x = \sqrt{y}$ and $\mathrm{d}y/\mathrm{d}x = 2x$, so $f_y(y) = 1/(2\sqrt{y}) = 1$ at $y = 0.25$.
+3. The Breit-Wigner has heavy tails, and a few far events pull the standard deviation up. The robust measure is not moved by them.
+:::
+
+::: answer chk:prb-lab
+1. The order of the columns can differ from one file to another, as between the raw files and the extract. A name finds the right column in both, and a missing name gives an error.
+2. Yes for 121.00 GeV, since `Count` includes its lower edge. No for 130.00 GeV, since it leaves out its upper edge.
+3. $b = 18 \times 9/36 = 4.5$.
+:::
+
 ## What a probability is
 
 ::: answer exr:prb-predict-check
@@ -143,4 +161,44 @@ Open. A good answer prefers the main choice, symmetric and wide enough, and fixe
 
 ::: hint exr:prb-sideband-choice
 Look at what each choice puts in its sidebands: how many events, and whether any of them belong to the Z peak below 100 GeV.
+:::
+
+## Gaussian noise and heavy tails
+
+::: answer exr:prb-gauss-nine
+(a) 0.0023 with the half count and 0.0013 without. (b) Factors of 2.3 and 3.9. (c) The larger mean makes the Poisson distribution more nearly symmetric.
+:::
+
+::: solution exr:prb-gauss-nine
+(a) The standard deviation is $\sqrt{9} = 3$. With the half count, $z = (17.5 - 9)/3 = 2.83$, and $1 - \Phi(2.83) = 0.0023$. Without it, $z = (18 - 9)/3 = 3$, and the tail is 0.00135. (b) $0.0053/0.0023 = 2.3$ and $0.0053/0.00135 = 3.9$. (c) Here the count is 3 standard deviations out, against 3.8 for 12 on 4.2, and the mean is larger. The lean of the Poisson distribution falls as $1/\sqrt{\mu}$, so at $\mu = 9$ it is smaller than at 4.2, and the Gaussian is closer.
+:::
+
+::: answer exr:prb-largest-sample
+(a) About 5.4. (b) They agree: 5.47 is where the largest of so many Gaussian samples should lie. (c) Lower: with a quarter as many independent samples it would be about 5.2.
+:::
+
+::: solution exr:prb-largest-sample
+(a) Set the expected number beyond $\pm z$ to 1: $16\,711\,680 \times 2[1 - \Phi(z)] = 1$, so $1 - \Phi(z) = 3.0 \times 10^{-8}$. The tail of @sec:dis-gaussian is $2.9 \times 10^{-7}$ at 5 and falls fast beyond. Trying values gives $z = 5.42$. (b) The largest of $N$ Gaussian samples is near this $z$; its median is 5.48. So 5.47 is what Gaussian noise gives, and the sample of 5.32 at the time of GW150914 is unremarkable. Only the glitch at 11.7 is far beyond. (c) Fewer independent samples give fewer chances to reach a large value, so the expected largest is lower. With a quarter of the samples, $z = 5.17$. The answer moves by only a few tenths, because the tail falls so steeply.
+:::
+
+::: hint exr:prb-largest-sample
+For (a), you want the $z$ at which the expected number of samples beyond it, $N \times 2[1 - \Phi(z)]$, equals 1. Try $z = 5$, where $2[1 - \Phi] = 5.7 \times 10^{-7}$, and then a little larger.
+:::
+
+## Quantities made from data
+
+::: answer exr:prb-two-photons
+(a) See the solution. (b) $\theta = 124^\circ$. (c) $180^\circ$: the photons must go back to back.
+:::
+
+::: solution exr:prb-two-photons
+(a) For two particles, $m^2 = (E_1 + E_2)^2 - |\mathbf{p}_1 + \mathbf{p}_2|^2 = E_1^2 + E_2^2 + 2E_1E_2 - p_1^2 - p_2^2 - 2\,\mathbf{p}_1 \cdot \mathbf{p}_2$. For photons $p_1 = E_1$ and $p_2 = E_2$, and $\mathbf{p}_1 \cdot \mathbf{p}_2 = E_1E_2\cos\theta$. So $m^2 = 2E_1E_2(1 - \cos\theta)$. (b) $1 - \cos\theta = 125^2/(2 \times 100 \times 50) = 1.5625$, so $\cos\theta = -0.5625$ and $\theta = 124^\circ$. (c) $1 - \cos\theta = 125^2/(2 \times 62.5^2) = 2$, so $\cos\theta = -1$. For equal energies the angle cannot be smaller than $180^\circ$. That is the decay at rest.
+:::
+
+::: answer exr:prb-z-width
+(a) 3.35 GeV and 2.49 GeV. (b) 3.13 GeV and 2.46 GeV. (c) The standard deviation, by 6 percent against 1 percent.
+:::
+
+::: solution exr:prb-z-width
+(a) The 47 events have the mean 90.85 GeV, the standard deviation 3.35 GeV and the robust standard deviation 2.49 GeV. (b) The two farthest from the median are at 97.49 and 84.64 GeV. Without them the standard deviation is 3.13 GeV and the robust one 2.46 GeV. (c) The standard deviation fell by 6 percent and the robust measure by 1 percent. Two events of 47 moved the standard deviation that much. A Breit-Wigner peak always has such far events, so its standard deviation depends on the luck of a few, and on where the window is cut.
 :::

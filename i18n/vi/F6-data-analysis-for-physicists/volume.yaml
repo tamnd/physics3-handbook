@@ -5,7 +5,7 @@ description: >-
 slug: data-analysis-for-physicists
 level: undergraduate
 year: 2
-budget: 390  # the first budget of docs/plan/volumes/F6.md, section 2.4: 352 pages of chapters and 38 of apparatus
+budget: 400  # docs/plan/volumes/F6.md, section 2.4: 362 pages of chapters and 38 of apparatus; chapter 1 set to its draft count, 36 (#390)
 prerequisites: [F2, F5]
 math3: [P2]
 units: SI
@@ -27,6 +27,6 @@ chapters:
   - 13-combining-results
   - 14-blind-analysis
 source: content/F6-data-analysis-for-physicists/volume.yaml
-source_hash: "276a8998"
+source_hash: "6babb28a"
 translator: agent:m1ch08
 reviewed_by: ""
