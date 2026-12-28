@@ -2597,6 +2597,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the side of the square cut from a card, in centimetres (cm)'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the fraction of the events that belong to the peak'
@@ -3972,6 +3975,9 @@ symbols:
     meaning: the velocity at t = 0
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the speed of a body at the start, in m/s'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the speed of a body at the start'
@@ -8986,6 +8992,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the acceleration of free fall, in metres per second squared (m/s²)'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the polynomial part of the wave function'

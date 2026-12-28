@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.42pt" height="173.89pt" viewBox="0 0 205.42 173.89">
 <!-- figure s15-08-exr-roundabout from figs/S15/s15-08-exr-roundabout.py, function roundabout; fig:cmo-exr-roundabout -->
-<metadata id="m3-figure">{"name": "s15-08-exr-roundabout", "source": "figs/S15/s15-08-exr-roundabout.py", "function": "roundabout", "labels": ["fig:cmo-exr-roundabout"], "sha256": "2a5fe5b8d7471b8366beefcb19ae7f7e3a0c89dd281631d852c18e6debf1c75f", "alt": "A view from above of a round platform, marked 80 kg. Its middle is O, with an x axis to the right and a y axis up. Three children, drawn as dots on the rim, are marked A, 30 kg on the x axis to the right, B, 40 kg on the y axis at the top, and C, 50 kg on the x axis to the left. A line from O to the rim, down and to the right, is marked 1.5 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-exr-roundabout", "source": "figs/S15/s15-08-exr-roundabout.py", "function": "roundabout", "labels": ["fig:cmo-exr-roundabout"], "sha256": "b895288332e7261aa2d257196ad1627003c3b364ab413d1d7db6c08ca226f40c", "alt": "A view from above of a round platform, marked 80 kg. Its middle is O, with an x axis to the right and a y axis up. Three children, drawn as dots on the rim, are marked A, 30 kg on the x axis to the right, B, 40 kg on the y axis at the top, and C, 50 kg on the x axis to the left. A line from O to the rim, down and to the right, is marked 1.5 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

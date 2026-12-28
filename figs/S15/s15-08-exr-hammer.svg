@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.9pt" height="113.94pt" viewBox="0 0 262.9 113.94">
 <!-- figure s15-08-exr-hammer from figs/S15/s15-08-exr-hammer.py, function hammer; fig:cmo-exr-hammer -->
-<metadata id="m3-figure">{"name": "s15-08-exr-hammer", "source": "figs/S15/s15-08-exr-hammer.py", "function": "hammer", "labels": ["fig:cmo-exr-hammer"], "sha256": "7b089812e13b442b7d9e410514c3744d4435eb4079426ba45365e8e04678250c", "alt": "A hammer seen from the side, lying along an x axis that starts at O, the free end of the handle. The handle is a long thin bar marked 0.25 kg. At its right end a block, the head, crosses it, marked 0.45 kg. A dimension line from O to the middle of the head is marked 30 cm, and the head is marked 3 cm thick."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-exr-hammer", "source": "figs/S15/s15-08-exr-hammer.py", "function": "hammer", "labels": ["fig:cmo-exr-hammer"], "sha256": "1e1d7fc7b1656f1eb38686554386ae74776b5a353daef3faa98518518ed2894c", "alt": "A hammer seen from the side, lying along an x axis that starts at O, the free end of the handle. The handle is a long thin bar marked 0.25 kg. At its right end a block, the head, crosses it, marked 0.45 kg. A dimension line from O to the middle of the head is marked 30 cm, and the head is marked 3 cm thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

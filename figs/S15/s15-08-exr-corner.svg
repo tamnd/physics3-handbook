@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.94pt" height="154.71pt" viewBox="0 0 209.94 154.71">
 <!-- figure s15-08-exr-corner from figs/S15/s15-08-exr-corner.py, function corner; fig:cmo-exr-corner -->
-<metadata id="m3-figure">{"name": "s15-08-exr-corner", "source": "figs/S15/s15-08-exr-corner.py", "function": "corner", "labels": ["fig:cmo-exr-corner"], "sha256": "63979a4644cc15bd336dc23047dbe8ffb13507b68e1d8da278e3935b0827de12", "alt": "A rectangle of card on x and y axes from O, its lower left corner. The bottom edge is marked 30 cm and the left edge 20 cm. A square at the upper right corner is cut away: its outline is dashed and it is empty. Its two sides are marked s."}</metadata>
+<metadata id="m3-figure">{"name": "s15-08-exr-corner", "source": "figs/S15/s15-08-exr-corner.py", "function": "corner", "labels": ["fig:cmo-exr-corner"], "sha256": "e38f22148fb37b743b3ca89fd4a7a70eb3247b9b199d2bb6bec0b3eef02619bc", "alt": "A rectangle of card on x and y axes from O, its lower left corner. The bottom edge is marked 30 cm and the left edge 20 cm. A square at the upper right corner is cut away: its outline is dashed and it is empty. Its two sides are marked s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

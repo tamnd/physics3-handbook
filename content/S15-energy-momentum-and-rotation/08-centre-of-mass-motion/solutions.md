@@ -192,7 +192,7 @@ about \qty{6}{cm}.
 
 (b) From the other three, the mean of $x$ is $(0.0 - 0.1 + 0.1)/3 = \qty{0.0}{cm}$, and half the range is $(0.1 + 0.1)/2 = \qty{0.1}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9)/3 = \qty{7.93}{cm}$, and half the range is \qty{0.05}{cm}. So $x = \qty{0.0}{cm} \pm \qty{0.1}{cm}$ and $y = \qty{7.93}{cm} \pm \qty{0.05}{cm}$. In @exr:cmo-t-shape the centre of mass is on the y axis, at $y = \qty{499.5}{cm^3} / \qty{63}{cm^2} = \qty{7.93}{cm}$. It lies inside both ranges, so the lab agrees with the computed point. Three readings are few, so take the uncertainty as a rough one.
 
-(c) With all four crossings, the mean of $x$ is $(0.0 - 0.1 + 0.1 - 0.4)/4 = \qty{-0.1}{cm}$, and half the range is $(0.1 + 0.4)/2 = \qty{0.25}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9 + 8.2)/4 = \qty{8.00}{cm}$, and half the range is \qty{0.15}{cm}. The computed point still lies inside both ranges, but each range is two and a half to three times as wide. One poor crossing spoils the result. It is better to make a new hole far from the others than to keep it.
+(c) With all four crossings, the mean of $x$ is $(0.0 - 0.1 + 0.1 - 0.4)/4 = \qty{-0.1}{cm}$, and half the range is $(0.1 + 0.4)/2 = \qty{0.25}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9 + 8.2)/4 = \qty{8.00}{cm}$, and half the range is \qty{0.15}{cm}. The computed point still lies inside both ranges, but each range is two and a half to three times as wide. One poor crossing spoils the result. It is better to drop that crossing and make a new hole far from the others.
 :::
 
 ::: answer exr:cmo-cut-corner
