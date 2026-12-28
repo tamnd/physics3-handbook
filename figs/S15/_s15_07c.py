@@ -225,6 +225,58 @@ assert f"{-90 / 120:.2f}" == "-0.75" and f"{-60 / 120 * 3.0:.1f}" == "-1.5"
 assert f"{1500 / 2400 * 4.5e9:.2g}" == "2.8e+09" and f"{2.70 / 1.23:.1f}" == "2.2"
 
 
+# ================================================================================ shapes of the exercise figures
+def water(c, x0, x1, y=0.0, depth=0.22):
+    """Water from x0 to x1 with its surface on the line y: a light blue region and the surface line."""
+    c.region([(x0, y), (x1, y), (x1, y - depth), (x0, y - depth)], color="series1")
+    c.path([(x0, y), (x1, y)], color="series1", width=style.CTRL)
+
+
+def boat(c, x0, x1, y=0.0, top=0.17, keel=0.12):
+    """A rowing boat seen from the side, from x0 to x1, floating with its waterline on y: a white hull with a
+    sloping bow and stern."""
+    c.path([(x0, y + top), (x1, y + top), (x1 - 0.18, y - keel), (x0 + 0.14, y - keel)], color="ink",
+           width=style.VECTOR, closed=True, fill="white")
+
+
+def jetty(c, x0, x1, deck=0.32, y=0.0, depth=0.22):
+    """A jetty from x0 to the edge of the figure at x1: a deck at the height deck above the water line y, on two
+    posts that go down into the water."""
+    c.path([(x0, y + deck), (x1, y + deck), (x1, y + deck - 0.07), (x0, y + deck - 0.07)], color="ink",
+           width=style.VECTOR, closed=True, fill="muted!35")
+    for x in (x0 + 0.06, x1 - 0.1):
+        c.path([(x, y + deck - 0.07), (x, y - depth)], color="ink", width=style.CURVE)
+
+
+def road(c, x0, x1, y0, y1, w):
+    """Two roads that cross at the origin, seen from above: one along x from x0 to x1 and one along y from y0 to
+    y1, each w wide, grey, with their edges and dashed centre lines."""
+    h = w / 2
+    pts = [(x0, -h), (-h, -h), (-h, y0), (h, y0), (h, -h), (x1, -h), (x1, h), (h, h), (h, y1), (-h, y1), (-h, h),
+           (x0, h)]
+    c.region(pts, color="muted", k=0.18)
+    for a, b in ((0, 1), (1, 2), (3, 4), (4, 5), (6, 7), (7, 8), (9, 10), (10, 11)):
+        c.path([pts[a], pts[b]], color="ink", width=style.CTRL)
+    for seg in (((x0, 0), (-h, 0)), ((h, 0), (x1, 0)), ((0, y0), (0, -h)), ((0, h), (0, y1))):
+        c.path(list(seg), color="muted", width=style.CONSTR, dash="dashed")
+
+
+def top_car(c, centre, facing="east", length=0.46, width=0.24, name=None):
+    """A car seen from above, its middle at centre, facing east or north: a rounded body and a windscreen, with
+    its name in the middle."""
+    x, y = centre
+    if facing == "east":
+        a, b = length / 2, width / 2
+        c.rounded_rect(x - a, y - b, x + a, y + b, 0.05, color="ink", width=style.VECTOR, fill="white")
+        c.path([(x + 0.12, y - b + 0.03), (x + 0.17, y), (x + 0.12, y + b - 0.03)], color="ink", width=style.CTRL)
+    else:
+        a, b = width / 2, length / 2
+        c.rounded_rect(x - a, y - b, x + a, y + b, 0.05, color="ink", width=style.VECTOR, fill="white")
+        c.path([(x - a + 0.03, y + 0.12), (x, y + 0.17), (x + a - 0.03, y + 0.12)], color="ink", width=style.CTRL)
+    if name:
+        c.text((x - 0.04, y) if facing == "east" else (x, y - 0.04), name)
+
+
 if __name__ == "__main__":
     print(f"chk recoil 5: M(1500) = {D_M1500:.3g} kg, dv = {D_DV1500:.3f} mm/s, factor {2.70 / D_DV1500:.2f}")
     print(f"magnet carts: uA {MC_UA:.3f}, uB {MC_UB:.3f} m/s; p {MC_P:.3f} -> {MC_PP:.3f}; K {MC_K:.4f} -> "

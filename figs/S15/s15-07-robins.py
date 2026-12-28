@@ -41,15 +41,17 @@ def turn(p, phi):
 def pendulum(c, phi=0.0, dashed=False):
     """The iron and the wood, turned by phi degrees; gives back the bottom of the pendulum."""
     x, yb, yw = AX[0], AX[1] - R_BOT, AX[1] - R_WOOD
-    iron = [(x - IW, AX[1] - 0.06), (x + IW, AX[1] - 0.06), (x + IW, yb), (x - IW, yb)]
+    upper = [(x - IW, yw + WH), (x - IW, AX[1] - 0.06), (x + IW, AX[1] - 0.06), (x + IW, yw + WH)]
+    lower = [(x - IW, yw - WH), (x - IW, yb), (x + IW, yb), (x + IW, yw - WH)]
     wood = [(x - WW, yw - WH), (x + WW, yw - WH), (x + WW, yw + WH), (x - WW, yw + WH)]
-    iron = [tuple(turn(p, phi)) for p in iron]
-    wood = [tuple(turn(p, phi)) for p in wood]
+    upper, lower, wood = ([tuple(turn(p, phi)) for p in pts] for pts in (upper, lower, wood))
     if dashed:
-        for pts in (iron, wood):
-            c.path(pts, color="muted", width=style.CTRL, dash="dashed", closed=True)
+        for pts in (upper, lower):
+            c.path(pts, color="muted", width=style.CTRL, dash="dashed")
+        c.path(wood, color="muted", width=style.CTRL, dash="dashed", closed=True)
     else:
-        c.path(iron, color="ink", width=style.CTRL, closed=True, fill="muted!70")
+        for pts in (upper, lower):
+            c.path(pts, color="ink", width=style.CTRL, closed=True, fill="muted!70")
         c.path(wood, color="ink", width=style.CURVE, closed=True, fill="muted!25")
     return turn((x, yb), phi)
 
@@ -66,7 +68,7 @@ def fig(c):
 
     pendulum(c, PHI_DRAW, dashed=True)
     bot = pendulum(c)
-    c.text(tuple(AX + (0.07, 1.0 - R_WOOD - 0.1)), "iron", pos="right", gap=3)
+    c.text(tuple(AX + (-0.07, 1.0 - R_WOOD - 0.1)), "iron", pos="left", gap=3)
     c.text((AX[0], AX[1] - R_WOOD), "wood", pos="center")
     c.circle(tuple(AX), 0.05, color="ink", width=style.CTRL, fill="white")
     c.text(tuple(AX), "axis", pos="right", gap=8)
@@ -82,7 +84,7 @@ def fig(c):
 
     top = turn(bot, PHI_DRAW)
     c.path([tuple(bot), tuple(top)], color="ink", width=style.CONSTR)
-    c.label(tuple((bot + top) / 2 + (0.08, -0.03)), "c", pos="below", gap=2)
+    c.label(tuple((bot + top) / 2 + (0.15, -0.03)), "c", pos="below", gap=2)
 
     # the gun and the ball
     yg = AX[1] - R_WOOD

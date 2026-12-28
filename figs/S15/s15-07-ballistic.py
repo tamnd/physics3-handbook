@@ -92,14 +92,14 @@ def top(c):
     x = 0.4
     ceiling(c, x)
     low = hanging(c, x, dashed=True)
-    high = hanging(c, x, TH_DRAW, ball=True)
+    high = hanging(c, x, TH_DRAW)
     t = math.radians(TH_DRAW)
     c.label((x + 0.5 * L * math.sin(t), -0.5 * L * math.cos(t)), "L", pos="above right", gap=2)
     for p in (low, high):
         c.circle(tuple(p), 0.018, color="ink", width=style.CTRL, fill="ink")
     c.path([tuple(low), tuple(high)], color="ink", width=style.CONSTR)
     m = (low + high) / 2
-    c.label(tuple(m), "c", pos="below right", gap=3)
+    c.label(tuple(m), "c", pos="above left", gap=2)
     xd = high[0] + BW / 2 + 0.22
     c.path([tuple(high + (0.04, 0.0)), (xd + 0.06, high[1])], color="muted", width=style.CONSTR, dash="dashed")
     c.path([(x + BW / 2 + 0.04, low[1]), (xd + 0.06, low[1])], color="muted", width=style.CONSTR, dash="dashed")

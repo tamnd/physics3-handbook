@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.99pt" height="177.37pt" viewBox="0 0 257.99 177.37">
 <!-- figure s15-07-robins from figs/S15/s15-07-robins.py, function fig; fig:mom-robins -->
-<metadata id="m3-figure">{"name": "s15-07-robins", "source": "figs/S15/s15-07-robins.py", "function": "fig", "labels": ["fig:mom-robins"], "sha256": "123fbc3972372fb952e174318d6f82c2e0de112fef0cf088552c82cd2349a0e9", "alt": "Two poles of a frame lean together and meet at the top at a small circle marked axis. A narrow bar marked iron hangs down from the axis, and a block marked wood is fixed on its lower part. Below the bottom of the bar, a ribbon runs down between two small wedges marked steel edges, which stand on a brace across the frame; the rest of the ribbon lies loose below. On the left, a gun marked gun points to the right, and a small ball with an open arrow flies toward the wood. A dashed outline shows the bar and the block swung up to the right. A thin straight line marked c joins the bottom of the bar at rest and the bottom of the dashed bar."}</metadata>
+<metadata id="m3-figure">{"name": "s15-07-robins", "source": "figs/S15/s15-07-robins.py", "function": "fig", "labels": ["fig:mom-robins"], "sha256": "61c8b24d5231aa548ec9b487af2093579d0102dac9276e35aa89ef92b8ae2d60", "alt": "Two poles of a frame lean together and meet at the top at a small circle marked axis. A narrow bar marked iron hangs down from the axis, and a block marked wood is fixed on its lower part. Below the bottom of the bar, a ribbon runs down between two small wedges marked steel edges, which stand on a brace across the frame; the rest of the ribbon lies loose below. On the left, a gun marked gun points to the right, and a small ball with an open arrow flies toward the wood. A dashed outline shows the bar and the block swung up to the right. A thin straight line marked c joins the bottom of the bar at rest and the bottom of the dashed bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -268,9 +268,11 @@
 </g>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 87.85 -152.25 L 253.36 -152.25 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.9 -152.25 L 167.9 -147.91 L 173.31 -147.91 L 173.31 -152.25 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 168.92 -10.06 L 174.11 -8.56 L 209 -130.23 L 203.79 -131.73 Z M 168.92 -10.06 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 195.73 -103.66 L 168.92 -10.06 L 174.11 -8.56 L 200.95 -102.16 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 202.91 -128.61 L 203.79 -131.73 L 209 -130.23 L 208.09 -127.11 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 192.5 -131.59 L 218.5 -124.13 L 211.35 -99.19 L 185.36 -106.64 Z M 192.5 -131.59 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
-<path fill="#979ca6" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.9 -9.44 L 173.31 -9.44 L 173.31 -136.01 L 167.9 -136.01 Z M 167.9 -9.44 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
+<path fill="#979ca6" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.9 -106.81 L 167.9 -9.44 L 173.31 -9.44 L 173.31 -106.81 Z M 167.9 -106.81 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
+<path fill="#979ca6" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.9 -132.78 L 167.9 -136.01 L 173.31 -136.01 L 173.31 -132.78 Z M 167.9 -132.78 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <path fill="#dadcdf" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 157.1 -132.78 L 184.14 -132.78 L 184.14 -106.81 L 157.1 -106.81 Z M 157.1 -132.78 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 173.31 -6.21 C 173.31 -4.72 172.11 -3.52 170.62 -3.52 C 169.13 -3.52 167.93 -4.72 167.93 -6.21 C 167.93 -7.69 169.13 -8.9 170.62 -8.9 C 172.11 -8.9 173.31 -7.69 173.31 -6.21 Z M 173.31 -6.21 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 170.62 -136.01 L 170.62 -154.94 L 164.13 -159.28 L 177.11 -164.13 L 187.91 -161.98 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
@@ -282,12 +284,12 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 127.08 -119.79 C 127.08 -118.45 125.99 -117.36 124.64 -117.36 C 123.29 -117.36 122.2 -118.45 122.2 -119.79 C 122.2 -121.14 123.29 -122.23 124.64 -122.23 C 125.99 -122.23 127.08 -121.14 127.08 -119.79 Z M 127.08 -119.79 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 128.98 -118.43 L 143.58 -118.43 L 143.58 -116.28 L 148.99 -119.79 L 143.58 -123.31 L 143.58 -121.13 L 128.98 -121.13 Z M 128.98 -118.43 " transform="matrix(0.996, 0, 0, -0.996, -14.623, 0.223)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="163.831" y="73.911"/>
-<use xlink:href="#glyph-0-1" x="166.253" y="73.911"/>
+<use xlink:href="#glyph-0-0" x="131.935" y="73.911"/>
+<use xlink:href="#glyph-0-1" x="134.356" y="73.911"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="169.514" y="73.911"/>
-<use xlink:href="#glyph-0-3" x="174.017" y="73.911"/>
+<use xlink:href="#glyph-0-2" x="137.617" y="73.911"/>
+<use xlink:href="#glyph-0-3" x="142.121" y="73.911"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="145.265" y="122.653"/>
@@ -336,7 +338,7 @@
 <use xlink:href="#glyph-0-3" x="198.599" y="165.762"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="175.84" y="142.461"/>
+<use xlink:href="#glyph-1-0" x="179.598" y="142.461"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="35.182" y="134.843"/>
