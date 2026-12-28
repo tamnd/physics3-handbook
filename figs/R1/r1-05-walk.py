@@ -85,7 +85,7 @@ def walk(a, b):
         f.point(x, t, color="ink", r=1.3, hollow=True)
     for s, i, t0, t1 in ((S_OUT, I_OUT, T_A, T_B), (S_BACK, I_BACK, T_C, T_D)):
         a.path([f(s * t0 + i, t0), f(s * t1 + i, t1)], color="accent", width=style.VECTOR)
-    a.label(f(120.0, T_A + 120.0 / V_OUT), r"1.40\ \mathrm{m/s}", pos="above left", color="accent", gap=5)
+    a.label(f(50.0, 125.0), r"1.40\ \mathrm{m/s}", pos="center", color="accent")
     a.label(f(140.0, T_C + (D - 140.0) / V_BACK), r"1.60\ \mathrm{m/s}", pos="above right", color="accent", gap=5)
     a.caption = "the world line in metres and seconds"
     g = ph.Frame(b, (0, 500), (-7, 7), box=(0, 0, 2.0, 1.9))
