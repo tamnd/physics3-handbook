@@ -1,7 +1,7 @@
 ---
 title: Sin, côsin và tang
 source: content/S15-energy-momentum-and-rotation/01-forces-at-an-angle/01-fan-sine-cosine.md
-source_hash: "ef9a1c48"
+source_hash: "b633b06a"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ trong đó $\sin^2\theta$ nghĩa là $(\sin\theta)^2$. Cuối cùng, $h/L$ chia 
 
 ## Máy tính ở chế độ độ
 
-Trong tập này, góc được đo bằng độ. Radian xuất hiện ở Tập S17, cùng với chuyển động tròn. Máy tính khoa học có các phím sin, cos và tan. Nó chỉ dùng độ khi ở chế độ độ, thường có chữ D hoặc DEG trên màn hình. Hãy thử máy trước khi bắt đầu: $\sin\qty{30}{°}$ phải cho 0,5. Nếu máy cho $-0{,}988$, nó đang ở chế độ radian, và bạn phải đổi chế độ. Máy tính trên điện thoại có nút chuyển giữa deg và rad.
+Trong tập này, góc được đo bằng độ. Radian xuất hiện ở Chương 10, cùng với chuyển động quay. Máy tính khoa học có các phím sin, cos và tan. Nó chỉ dùng độ khi ở chế độ độ, thường có chữ D hoặc DEG trên màn hình. Hãy thử máy trước khi bắt đầu: $\sin\qty{30}{°}$ phải cho 0,5. Nếu máy cho $-0{,}988$, nó đang ở chế độ radian, và bạn phải đổi chế độ. Máy tính trên điện thoại có nút chuyển giữa deg và rad.
 
 ## Hai chiếc ê ke
 
