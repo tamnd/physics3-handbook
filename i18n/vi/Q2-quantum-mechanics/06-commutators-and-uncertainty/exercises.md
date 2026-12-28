@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/exercises.md
-source_hash: "1573f9c2"
+source_hash: "28e2a6fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,4 +104,60 @@ Với các photon có hướng cố định, hệ thức bất định của cá
 Ở bước 3 của chứng minh, ta đã vứt đi phần thực của $z$. (a) Hãy giữ nó lại, và chứng tỏ rằng
 $$ (\Delta A)^2\,(\Delta B)^2 \ge \Bigl(\tfrac12\bigl|\langle[\hat{A}, \hat{B}]\rangle\bigr|\Bigr)^2 + \Bigl(\tfrac12\langle\hat{A}\hat{B} + \hat{B}\hat{A}\rangle - \langle A\rangle\langle B\rangle\Bigr)^2 . $$
 (b) Kiểm tra cho photon trong @fig:cmt-proof. (c) Với photon, đây luôn là một đẳng thức. Vì sao? (d) Chứng tỏ rằng số hạng mới bằng không cho vị trí và động lượng, nếu $\psi$ là hàm thực. Vậy bước nào của chứng minh làm cho chiếc hộp mất đi một phần?
+:::
+
+## Độ tản nhỏ nhất
+
+::: exercise exr:cmt-atom-beam (Những nguyên tử cần ở gần nhau) {level=2 kind=computation}
+Một đám nguyên tử rubiđi lạnh chuyển động tự do trong $\qty{0.10}{s}$. Mỗi nguyên tử có khối lượng $\qty{1.44e-25}{kg}$. (a) Lúc đầu, vị trí của một nguyên tử có độ tản $\qty{1.0}{\micro m}$. Đến cuối, độ tản có thể nhỏ đến đâu? (b) Nếu muốn độ tản lúc đầu và lúc cuối bằng nhau, nó có thể nhỏ đến đâu? (c) Lấy một bó sóng Gauss hẹp nhất ở giữa chặng, với độ tản $s$ tại đó. Dùng công thức ở phía trên @eq:wfn-doubling để tìm $s$ tốt nhất. Bó sóng này có chạm tới giới hạn của câu (b) không? (d) Với một electron thì câu (b) thay đổi thế nào?
+:::
+
+::: exercise exr:cmt-breathing (Ba ion đang thở) {level=2 kind=data}
+Ba ion giống nhau dao động trong ba cái bẫy giống nhau. Vị trí trung bình của ion nào cũng đứng yên ở giữa bẫy. @fig:cmt-ex-breathing cho biết độ tản của vị trí thay đổi theo thời gian thế nào, tính theo đơn vị $x_0$. (a) Tần số của các bẫy là bao nhiêu? (b) Đọc độ tản nhỏ nhất và lớn nhất của ion A và ion B. Lúc $\Delta x$ nhỏ nhất thì độ tản của động lượng bằng bao nhiêu? (c) Lúc ấy ion nào nằm ở giới hạn $\hbar/2$? Nó có ở đó mọi lúc không? (d) Những ion nào ở trạng thái nén? (e) Tìm năng lượng trung bình của A và của B theo đơn vị $\hbar\omega$. (f) Đường của C nằm ngang. Ion này có thể ở trạng thái nào?
+:::
+
+::: figure fig:cmt-ex-breathing {fig=q2-06-ex-breathing width=1}
+Độ tản của vị trí của ba ion, dùng cho @exr:cmt-breathing.
+:::
+
+## Không đổi hay thay đổi
+
+::: exercise exr:cmt-which-constant (Cái gì được giữ nguyên?) {level=1 kind=computation}
+Trong ba đại lượng năng lượng, động lượng và tính chẵn lẻ, đại lượng nào được bảo toàn? Tính chẵn lẻ ở đây ứng với cái gương đặt tại $x = 0$. (a) Một electron tự do. (b) Một ion trên lò xo có điểm giữa ở $x = 0$. (c) Một electron trong điện trường không đổi. (d) Một electron trong chiếc hộp từ $x = 0$ đến $x = a$. (e) Một electron trong hai cái giếng giống nhau ở $x = \pm b$. (f) Trong câu (b), ion ở mức $n = 3$. Lúc này những giá trị trung bình nào không đổi?
+:::
+
+::: exercise exr:cmt-wells-in-time (Ba cái giếng và một chiếc đồng hồ) {level=2 kind=data}
+Lúc 0, một electron ngồi trong giếng trái của ba cái giếng ở @ex:cmt-three-wells. @fig:cmt-ex-wells vẽ xác suất của ba giếng. (a) Lúc nào electron chắc chắn ở trong giếng phải? (b) Trạng thái đầu là tổng của ba trạng thái trong @fig:cmt-three-wells. Tìm xác suất của ba năng lượng. (c) Các bậc giữa những năng lượng này bằng nhau. Từ thời gian ở câu (a), tìm độ lớn của một bậc theo electronvolt. (d) Cho $X$ bằng $-1$, 0 và $+1$ ở ba giếng. Đọc $\langle X\rangle$ và $\Delta X$ lúc $\qty{5}{ps}$. (e) Lúc này $\langle X\rangle$ tăng với nhịp $\pi/(\qty{10}{ps})$. Tìm $t_X$ và tích $\Delta E\,t_X$. (f) Trung bình của cái gương $\hat{M}$ lúc đầu bằng bao nhiêu, và lúc $\qty{7}{ps}$ bằng bao nhiêu?
+:::
+
+::: figure fig:cmt-ex-wells {fig=q2-06-ex-wells width=1}
+Xác suất tìm thấy electron trong từng giếng, dùng cho @exr:cmt-wells-in-time.
+:::
+
+::: exercise exr:cmt-falling-packet (Một bó sóng hình dạng tuỳ ý đang rơi) {level=3 kind=derivation}
+Một lực $F$ không đổi tác dụng lên một hạt, nên $\hat{H} = \hat{p}^2/2m - F\hat{x}$. (a) Hãy để cho các toán tử chuyển động. Chứng tỏ rằng $\hat{p}_t = \hat{p} + Ft$ và $\hat{x}_t = \hat{x} + \hat{p}\,t/m + Ft^2/2m$. (b) Chứng tỏ rằng với mọi bó sóng, $\Delta x_t$ không phụ thuộc vào lực. (c) Chứng tỏ rằng
+$$ (\Delta x_t)^2 = (\Delta x)^2 + \frac{2t}{m}\,K + \Bigl(\frac{\Delta p\,t}{m}\Bigr)^2 , \qquad K = \tfrac12\langle\hat{x}\hat{p} + \hat{p}\hat{x}\rangle - \langle x\rangle\langle p\rangle . $$
+(d) Nếu $K$ âm thì điều gì xảy ra với bó sóng? Khi ấy lúc nào nó hẹp nhất? (e) Một neutron rơi trong $\qty{1.0}{s}$. Lúc đầu, độ cao của nó có độ tản $\qty{10}{\micro m}$. Lúc cuối, độ tản nhỏ nhất có thể là bao nhiêu? Nó đã rơi được bao xa?
+:::
+
+## Năng lượng và thời gian
+
+::: exercise exr:cmt-widths (Thời gian sống và độ rộng) {level=1 kind=computation}
+Dùng $\Gamma = \hbar/\tau$. (a) Hạt $\Delta(1232)$ có độ rộng $\qty{117}{MeV}$ [@navas2024]. Nó sống được bao lâu? Trong thời gian ấy, ánh sáng đi được bao xa? (b) Một muon sống $\qty{2.2}{\micro s}$. Năng lượng nghỉ $\qty{105.7}{MeV}$ của nó có độ rộng bao nhiêu? (c) Mức 2s của hiđrô sống $\qty{0.12}{s}$, vì nó chỉ có thể phân rã bằng cách phát hai photon. Tính độ rộng của nó theo héc. (d) Trong ba trường hợp, trường hợp nào bạn sẽ đo thời gian sống bằng đồng hồ, trường hợp nào bạn sẽ đo độ rộng?
+:::
+
+::: exercise exr:cmt-line-shape (Hai vạch phổ rộng bằng nhau) {level=2 kind=data}
+@fig:cmt-ex-line vẽ hai vạch phổ cao bằng nhau và rộng bằng nhau. Một vạch là của những nguyên tử đứng yên. Vạch kia là của một chất khí ấm gồm những nguyên tử sống lâu, và ở đó bề rộng do chuyển động của các nguyên tử gây ra. (a) Đọc bề rộng ở nửa chiều cao. (b) Đọc cả hai vạch ở chỗ cách điểm giữa $\qty{3}{MHz}$. Vạch nào là của các nguyên tử đứng yên? (c) Tìm thời gian sống của những nguyên tử này. (d) Với vạch @eq:cmt-line, trung bình của bình phương $E - E_0$ trong một cửa sổ từ $-W$ đến $+W$ vào khoảng $\Gamma W/\pi$. Ở đây $W$ phải lớn hơn $\Gamma$ nhiều. Điều này nói gì về độ lệch chuẩn? (e) Từ vạch kia, bạn có tìm được thời gian sống của các nguyên tử trong chất khí ấm không?
+:::
+
+::: figure fig:cmt-ex-line {fig=q2-06-ex-line width=1}
+Hai vạch phổ, dùng cho @exr:cmt-line-shape. Tần số được tính từ điểm giữa của các vạch.
+:::
+
+::: exercise exr:cmt-speed-limit (Tốc độ tối đa của mọi trạng thái) {level=3 kind=derivation}
+Một trạng thái có thể trở thành một trạng thái khác nhanh đến đâu? Gọi $P(t)$ là xác suất để bạn tìm lại trạng thái ban đầu. (a) $P$ là giá trị trung bình của phép chiếu $\hat{A} = \lvert\psi(0)\rangle\langle\psi(0)\rvert$. Chứng tỏ rằng $\Delta A = \sqrt{P(1 - P)}$. (b) Chứng tỏ rằng $|\mathrm{d}P/\mathrm{d}t| \le (2\,\Delta E/\hbar)\sqrt{P(1 - P)}$. (c) Viết $P = \cos^2\varphi$, rồi suy ra rằng $\varphi$ không thể tăng nhanh hơn $\Delta E/\hbar$. Đó là đường đứt nét trong @fig:cmt-needs-time (b). (d) Ít nhất phải mất bao lâu để trạng thái trở nên vuông góc với trạng thái ban đầu? (e) So sánh với nguyên tử nitơ, và với electron của @exr:cmt-wells-in-time. (f) Một máy tính lật một bit với $\Delta E = \qty{1.0}{eV}$. Trong một giây, nó làm được việc này nhiều nhất bao nhiêu lần?
+:::
+
+::: exercise exr:cmt-loan (Câu chuyện về năng lượng đi vay) {level=2 kind=computation}
+Nhiều quyển sách kể câu chuyện này: "Hai proton trao đổi một pion. Năng lượng nghỉ $\qty{140}{MeV}$ của nó được vay trong thời gian $\hbar/\Delta E$. Trong thời gian ấy nó không thể đi xa hơn ánh sáng, và đó là tầm của lực." (a) Tính tầm này. (b) Câu nào trong câu chuyện trái với @eq:cmt-rate? (c) Kể câu chuyện ấy cho một electron đi vào bức tường cao hơn năng lượng của nó $\qty{1.0}{eV}$. Lấy thời gian là $\hbar/(2\,\Delta E)$ và lấy tốc độ ứng với $\qty{1.0}{eV}$. Nó vào sâu đến đâu? (d) Bây giờ hãy dùng điều bạn biết từ Chương 3: trong tường, sóng giảm như $e^{-\kappa x}$. Tính $1/\kappa$. (e) Vì sao một câu chuyện sai lại cho độ dài đúng?
 :::

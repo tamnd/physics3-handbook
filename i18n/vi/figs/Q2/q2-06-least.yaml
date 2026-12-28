@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-06-least.py in Vietnamese.
+'$\Delta x\,\Delta p = 0.50\,\hbar$': '$\Delta x\,\Delta p = 0{,}50\,\hbar$'
+'$\Delta x\,\Delta p = 1.12\,\hbar$': '$\Delta x\,\Delta p = 1{,}12\,\hbar$'
+'$\Delta x\,\Delta p = 1.49\,\hbar$': '$\Delta x\,\Delta p = 1{,}49\,\hbar$'
+'(a)~a Gaussian': '(a)~hàm Gauss'
+'(b)~with a bent wave': '(b)~sóng bị uốn'
+'(c)~two hills': '(c)~hai cái bướu'
+'Three pictures, each with a hill for the place above and one for the momentum below, and a bar under each. a: two hills of equal width, the product of the spreads is 0.50. b: the hill of the place is the same, but a thin wave with shorter and shorter steps lies in it. The hill of the momentum is wider, and the product is 1.12. c: two hills of the place, and a row of narrow peaks for the momentum. The product is 1.49.': 'Ba hình, mỗi hình có đồ thị của vị trí ở trên và của động lượng ở dưới, dưới mỗi đồ thị có một thanh. a: hai cái bướu rộng bằng nhau, tích của hai độ tản là 0,50. b: bướu của vị trí vẫn như cũ, nhưng bên trong có một sóng mảnh với các nhịp ngắn dần. Bướu của động lượng rộng hơn, và tích là 1,12. c: vị trí có hai cái bướu, còn động lượng có một dãy đỉnh hẹp. Tích là 1,49.'

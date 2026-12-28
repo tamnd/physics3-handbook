@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width that is left when the shadow is taken away'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the perihelion distance $a(1 - e)$'
@@ -520,6 +523,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of the beam in the lab; elsewhere half of a window of energy'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the width of the central band'
@@ -1218,6 +1224,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of a spot at half height'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the distance across the strips at an edge, in the unit $\sqrt{\lambda L/2}$'
@@ -1531,6 +1540,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the full width of a line at half height'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the natural linewidth in energy, $\hbar/\tau$'
@@ -2587,6 +2599,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the lifetime of a level'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the torque of a force about an axis, in newton metres (N m)'
@@ -2688,6 +2703,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the factor between the two parts across the state, at the limit'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the degree of coherence, as $\lvert\gamma(\tau)\rvert$'
@@ -3183,6 +3201,12 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the probability that a state is still the same'
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the value of polonium that one step of Euler''s method leaves unchanged'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a probability'
@@ -4117,6 +4141,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of the shadow of the slit'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the Fresnel integral of the sine'
@@ -7597,6 +7624,9 @@ symbols:
     meaning: the size of the first peak of the roll rate
     volume: B1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the radial strength of the jets at 1 au'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the activity of the parent'
@@ -7605,6 +7635,9 @@ symbols:
     meaning: the size of the second peak of the roll rate
     volume: B1
     local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the transverse strength of the jets at 1 au'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the activity of the daughter'
@@ -7680,6 +7713,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the Legendre transform of a function $f(x)$, with the slope $m$'
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the rate of the jets against the distance from the Sun, 1 at 1 au'
   - latex: 'u_\nu'
     macro: 'u_\nu'
     meaning: the energy of radiation per unit volume and unit frequency
@@ -9186,6 +9222,9 @@ symbols:
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the constant term of the parabola through the dips'
+      # F6 chapter 3, Fitting nonlinear models
+      - scope: F6/03-fitting-nonlinear-models
+        meaning: 'the height of the amplitude spectrum of a ring'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -9243,6 +9282,10 @@ symbols:
     macro: '\mathbf{a}_j'
     meaning: 'the column $j$ of a matrix'
     volume: F3
+    local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the share of planet $j$ in the acceleration of the comet relative to the Sun'
   - latex: '\mathsf{R}(\theta)'
     macro: '\mathsf{R}(\theta)'
     meaning: 'the rotation by the angle $\theta$'
@@ -9315,6 +9358,10 @@ symbols:
     macro: 'R(\mathbf{x})'
     meaning: the Rayleigh quotient
     volume: F3
+    local:
+      # F5 chapter 6, Ordinary differential equations
+      - scope: F5/06-ordinary-differential-equations
+        meaning: 'the factor by which a step multiplies $y_n$ for $y'' = \lambda y$'
   # F3 Mathematical Methods for Physics I, chapter 14
   - latex: 'a_n'
     macro: 'a_n'
@@ -11997,6 +12044,11 @@ symbols:
     macro: '\gamma_u'
     meaning: 'the Lorentz factor of a body that moves at the speed $u$'
     volume: R1
+  - latex: 'P^\mu'
+    macro: 'P^\mu'
+    meaning: 'the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$'
+    concept: four-momentum
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'
@@ -12072,6 +12124,51 @@ symbols:
   - latex: '\mathrm{err}'
     macro: '\mathrm{err}'
     meaning: 'the estimated error of a step, relative to the state'
+    volume: F5
+  # F5 chapter 6, Ordinary differential equations
+  - latex: 'N_\mathrm{Bi}'
+    macro: 'N_\mathrm{Bi}'
+    meaning: 'the number of atoms of bismuth-214, as a fraction of the bismuth at the start'
+    volume: F5
+  - latex: 'N_\mathrm{Po}'
+    macro: 'N_\mathrm{Po}'
+    meaning: 'the number of atoms of polonium-214, as a fraction of the bismuth at the start'
+    volume: F5
+  - latex: '\lambda_\mathrm{Bi}'
+    macro: '\lambda_\mathrm{Bi}'
+    meaning: 'the decay rate of bismuth-214'
+    volume: F5
+  - latex: '\lambda_\mathrm{Po}'
+    macro: '\lambda_\mathrm{Po}'
+    meaning: 'the decay rate of polonium-214'
+    volume: F5
+  - latex: 'GM_j'
+    macro: 'GM_j'
+    meaning: 'the gravitational parameter of body $j$'
+    volume: F5
+  - latex: '\mathbf{r}_j'
+    macro: '\mathbf{r}_j'
+    meaning: 'the position of body $j$'
+    volume: F5
+  - latex: '\mathbf{r}_\odot'
+    macro: '\mathbf{r}_\odot'
+    meaning: 'the position of the Sun'
+    volume: F5
+  - latex: '\hat{\mathbf{r}}'
+    macro: '\hat{\mathbf{r}}'
+    meaning: 'the unit vector away from the Sun'
+    volume: F5
+  - latex: '\hat{\mathbf{t}}'
+    macro: '\hat{\mathbf{t}}'
+    meaning: 'the unit vector at right angles to it in the plane of the orbit, on the side of the motion'
+    volume: F5
+  - latex: '\mathbf{a}_\mathrm{jet}'
+    macro: '\mathbf{a}_\mathrm{jet}'
+    meaning: 'the acceleration from the jets'
+    volume: F5
+  - latex: '\mathbf{a}_\mathrm{GR}'
+    macro: '\mathbf{a}_\mathrm{GR}'
+    meaning: 'the acceleration from relativity'
     volume: F5
   # Q2 Quantum Mechanics, chapter 1
   - latex: '\Psi'
@@ -12851,6 +12948,52 @@ symbols:
   - latex: '\lvert g\rangle'
     macro: '\lvert g\rangle'
     meaning: 'the part of $\hat{B}\lvert\psi\rangle$ across the state'
+    concept: commutator-of-operators
+    volume: Q2
+  # Q2 chapter 6, Commutators and uncertainty
+  - latex: '\hat{x}_t'
+    macro: '\hat{x}_t'
+    meaning: 'the operator of the place at the time $t$'
+    concept: squeezed-state
+    volume: Q2
+  - latex: '\hat{p}_t'
+    macro: '\hat{p}_t'
+    meaning: 'the operator of the momentum at the time $t$'
+    concept: squeezed-state
+    volume: Q2
+  - latex: '\hat{A}_t'
+    macro: '\hat{A}_t'
+    meaning: 'the operator of the quantity $A$ at the time $t$'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\Delta x_t'
+    macro: '\Delta x_t'
+    meaning: 'the spread of the place at the time $t$'
+    concept: squeezed-state
+    volume: Q2
+  - latex: '\hat{S}_x'
+    macro: '\hat{S}_x'
+    meaning: 'the first component of a spin'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{S}_y'
+    macro: '\hat{S}_y'
+    meaning: 'the second component of a spin'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{S}_z'
+    macro: '\hat{S}_z'
+    meaning: 'the third component of a spin'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{T}'
+    macro: '\hat{T}'
+    meaning: 'an operator of the time, which does not exist'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: 't_A'
+    macro: 't_A'
+    meaning: 'the time in which $\langle A\rangle$ moves by one spread'
     concept: commutator-of-operators
     volume: Q2
   # S15 Energy, Momentum and Rotation, chapter 9

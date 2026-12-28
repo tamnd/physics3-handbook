@@ -1,0 +1,67 @@
+# R1, chapter 7, fig:fvc-tracks. The track of a particle of one elementary charge, positive, in the 2 m bubble chamber,
+# as figs/R1/r1-07-tracks.py (b): it enters at the left 0.5 m above the floor and bends on a circle of radius
+# r = p/(0.2998 B) (eq:fvc-track). The readout gives the radius and the sagitta over a chord of 1 m,
+# s = r - sqrt(r^2 - 1/4) (eq:fvc-sagitta). The start values are the positron of lab:fvc-tracks, 0.46 GeV/c in 1.7 T,
+# with r = 0.90 m and s = 15.1 cm. A sagitta under 1.6 cm is under 1 mm on the print of the lab, 16 times smaller.
+inputs:
+  - key: p
+    label:
+      en: "Momentum, <var>p</var> (GeV/<var>c</var>)"
+      vi: "Động lượng, <var>p</var> (GeV/<var>c</var>)"
+    min: 0.46
+    max: 24
+    step: 0.02
+    start: 0.46
+  - key: B
+    label:
+      en: "Magnetic field, <var>B</var> (T)"
+      vi: "Từ trường, <var>B</var> (T)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1.7
+readout:
+  - key: r
+    label:
+      en: "Radius of the track, <var>r</var>"
+      vi: "Bán kính của vết, <var>r</var>"
+    unit: "m"
+    digits: 2
+  - key: sag
+    label:
+      en: "Sagitta over a chord of 1 m, <var>s</var>"
+      vi: "Mũi tên trên dây cung dài 1 m, <var>s</var>"
+    unit: "cm"
+    digits: 2
+say:
+  strong:
+    en: "The track bends hard. Its radius is {r} m, and over 1 m it leaves the chord by {sag} cm, which a ruler measures well."
+    vi: "Vết cong mạnh. Bán kính của nó là {r} m, và trên 1 m nó lệch khỏi dây cung {sag} cm, một khoảng thước đo được dễ dàng."
+  bent:
+    en: "The radius is {r} m and the sagitta over 1 m is {sag} cm. On a picture at full size a ruler still measures it."
+    vi: "Bán kính là {r} m và mũi tên trên 1 m là {sag} cm. Trên một bức ảnh in đúng cỡ, thước vẫn đo được khoảng này."
+  straight:
+    en: "The track looks almost straight. Over 1 m its sagitta is only {sag} cm, less than a millimetre on the print of the lab, so its momentum is hard to measure."
+    vi: "Vết trông gần như thẳng. Trên 1 m mũi tên của nó chỉ là {sag} cm, chưa tới một milimét trên bản in của bài thực hành, nên khó đo động lượng của nó."
+checks:
+  # the positron of the lab: 0.46 GeV/c in 1.7 T, r = 0.90 m
+  - in: {}
+    out: {r: 0.9025624926421536, sag: 15.115111854377227, say: strong}
+  # the beam proton of the lab: 24 GeV/c in 1.7 T, r = 47.09 m
+  - in: {p: 24}
+    out: {r: 47.09021700741671, sag: 0.2654553987483155, say: straight}
+  # 1 GeV/c in 1.7 T: r = 1.96 m (chk:fvc-tracks-lab)
+  - in: {p: 1}
+    out: {r: 1.9620923753090296, sag: 6.477677445454089, say: bent}
+  # the lowest momentum in the strongest field: r = 0.51 m
+  - in: {B: 3}
+    out: {r: 0.511452079163887, sag: 40.38266672898181, say: strong}
+  # the highest momentum in the weakest field: r = 160.1 m
+  - in: {p: 24, B: 0.5}
+    out: {r: 160.1067378252168, sag: 0.07807310702219183, say: straight}
+  # the lowest momentum in the weakest field
+  - in: {B: 0.5}
+    out: {r: 3.068712474983322, sag: 4.100769179882757, say: bent}
+  # the highest momentum in the strongest field
+  - in: {p: 24, B: 3}
+    out: {r: 26.684456304202804, sag: 0.46847862360728243, say: straight}

@@ -186,7 +186,7 @@ How common are such failures? The test `TestEckerle4Starts` tries 48 starts, wit
 
 ## Where it fails
 
-LM is much safer than Gauss-Newton, but it is not safe. It goes downhill from where it starts, and it stops at the first minimum it reaches, or on a plain where $\chi^2$ hardly changes. Neither has to be the lowest $\chi^2$. Good starting values come from the physics and from a look at the data. For Eckerle4 the centre is where the readings peak, and the width follows from where they fall to half (@exr:nlf-eckerle-start). Later in the chapter a map of $\chi^2$ shows such traps from above.
+LM is much safer than Gauss-Newton, but it is not safe. It goes downhill from where it starts, and it stops at the first minimum it reaches, or on a plain where $\chi^2$ hardly changes. Neither has to be the lowest $\chi^2$. Good starting values come from the physics and from a look at the data. For Eckerle4 the centre is where the readings peak, and the width follows from where they fall to half (@exr:nlf-eckerle-start). @sec:nlf-traps draws a map of $\chi^2$ that shows such traps from above.
 
 ::: check chk:nlf-gauss-newton
 1. The model $y = \theta x^2$ is fitted to the readings $y = 1.2$ at $x = 1$ and $y = 3.6$ at $x = 2$, with $u = 1$. Where does one step of Gauss-Newton from $\theta = 0$ land?
