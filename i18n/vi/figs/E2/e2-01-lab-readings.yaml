@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-01-lab-readings.py in Vietnamese.
+'Two graphs of voltage against current, marked simulated. The first is the battery, from 0 to 200 milliamperes and from 8.4 to 9.5 volts. Six dots, the new battery, fall on a straight line from 9.40 volts at zero current to 8.66 volts at 184 milliamperes. Six open dots, the battery after ten minutes, fall on a lower and steeper line from 9.28 volts to 8.50 volts. The second graph is the closed box, from 0 to 10 milliamperes and from 0 to 7 volts. Two dots, at 3.8 milliamperes and 3.82 volts and at 5.6 milliamperes and 2.62 volts, fix a line that falls from 6.45 volts at zero current. A third reading, 1.561 volts at 7.1 milliamperes with 220 ohms, lies on the line.': 'Hai đồ thị hiệu điện thế theo dòng điện, có ghi mô phỏng. Đồ thị thứ nhất là cục pin, từ 0 đến 200 miliampe và từ 8,4 đến 9,5 vôn. Sáu chấm, cục pin mới, nằm trên một đường thẳng đi xuống từ 9,40 vôn khi không có dòng đến 8,66 vôn ở 184 miliampe. Sáu chấm rỗng, cục pin sau mười phút, nằm trên một đường thấp hơn và dốc hơn, từ 9,28 vôn đến 8,50 vôn. Đồ thị thứ hai là chiếc hộp kín, từ 0 đến 10 miliampe và từ 0 đến 7 vôn. Hai chấm, ở 3,8 miliampe và 3,82 vôn và ở 5,6 miliampe và 2,62 vôn, xác định một đường thẳng đi xuống từ 6,45 vôn khi không có dòng. Số chỉ thứ ba, 1,561 vôn ở 7,1 miliampe với 220 ôm, nằm trên đường thẳng đó.'
+'(a)~the battery': '(a)~cục pin'
+'(b)~the box': '(b)~chiếc hộp'
+'new': 'mới'
+'after ten minutes': 'sau mười phút'
+'simulated': 'mô phỏng'

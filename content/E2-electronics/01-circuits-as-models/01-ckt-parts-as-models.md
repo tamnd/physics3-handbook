@@ -68,8 +68,8 @@ For a source modelled as $\mathcal{E}$ and $r$, or as any ideal voltage source $
 $$ V = V_\mathrm{s} - IR . $$ {#eq:ckt-load-line}
 It is called the **load line**: it holds whatever load you join, and it meets the voltage axis at $V_\mathrm{s}$ and the current axis at $V_\mathrm{s}/R$. The point where the curve of the load crosses it is the **operating point** of the circuit. For a resistor as the load, the crossing comes from two straight lines, and it is the answer of E1, $I = \mathcal{E}/(R + r)$. The load line earns its name when the load is not a resistor: a lamp, a diode, a transistor. Then the curve of the load has no simple formula, but the crossing can still be read off the plot, as in @fig:ckt-load-line.
 
-::: figure fig:ckt-load-line {fig=e2-01-load-line width=1}
-A lamp rated $\qty{6.0}{V}$ and $\qty{0.30}{A}$ on a source of $\qty{9.0}{V}$ through $\qty{10}{Ω}$. The solid curve is a model of the lamp; the straight lines are the load lines for a source of $\qty{9.0}{V}$ and of $\qty{7.5}{V}$. The operating points are where they cross. The dashed line through the origin is a fixed resistor of $\qty{20}{Ω}$, the resistance of the lamp at its rated point.
+::: figure fig:ckt-load-line {fig=e2-01-load-line width=1 interactive=ckt-load-line}
+A lamp rated $\qty{6.0}{V}$ and $\qty{0.30}{A}$ on a source of $\qty{9.0}{V}$ through $\qty{10}{Ω}$. The solid curve is a model of the lamp; the straight lines are the load lines for a source of $\qty{9.0}{V}$ and of $\qty{7.5}{V}$. The operating points are where they cross. The dashed line through the origin is a fixed resistor of $\qty{20}{Ω}$, the resistance of the lamp at its rated point. On the site you can set the source and the series resistor and watch the operating point move along the curve of the lamp.
 :::
 
 ::: example ex:ckt-lamp (A lamp by its load line)

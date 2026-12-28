@@ -46,11 +46,14 @@ def power_curve(c):
     c.path([f(2, 0), f(2, 20)], color="ink", width=style.AXIS)
     for s in (0, 0.5, 1.0):
         c.tick(f(2, 20 * s), (1, 0))
-        c.label(f(2, 20 * s), f"{s:g}", pos="right", size="footnotesize", gap=2.6, tick=True)
+        # the arrow of the R_L axis runs on past the right scale, so its 0 sits above that arrow
+        c.label(f(2, 20 * s), f"{s:g}", pos="above right" if s == 0 else "right", size="footnotesize", gap=2.6,
+                tick=True)
     f.curve(lambda lg: 20 * share(lg), -2, 2, color="ink", width=style.CTRL, dash="dashed")
     f.curve(power, -2, 2)
     c.path([f(LG_PEAK, 0), f(LG_PEAK, 18)], color="muted", width=style.CONSTR, dash="dotted")
     f.point(LG_PEAK, 18)
     c.label(f(LG_PEAK, 18), r"18\ \mathrm{mW}", pos="above left", size="footnotesize")
     c.label(f(LG_PEAK, 0), r"R_\mathrm{Th}", pos="above right", size="footnotesize")
-    c.label(f(1.3, 20 * share(1.3)), r"R_\mathrm{L}/(R_\mathrm{Th} + R_\mathrm{L})", pos="below", size="footnotesize")
+    # the name of the dashed curve, in the empty space below its flat part (the curve is above 18.7 there)
+    c.label(f(1.35, 16.5), r"R_\mathrm{L}/(R_\mathrm{Th} + R_\mathrm{L})", pos="below", size="footnotesize")
