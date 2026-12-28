@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bài mức 1 dùng một ý của một mục, bài mức 2 nối hai hoặc ba ý. Bài mức 3 cần một kế hoạch của riêng bạn. Lời giải ở cuối chương. Các đường cong ở @fig:hyd-ex-curves và @fig:hyd-ex-momenta được tính ra, còn các số đếm ở @fig:hyd-ex-counts được mô phỏng. Các năng lượng của natri trong @exr:hyd-next-levels và các vạch ở @fig:hyd-ex-mistakes là số đo.
+Bài tập mức 1 chỉ dùng một ý trong một mục, còn bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 đòi hỏi bạn tự lập kế hoạch giải. Lời giải nằm ở cuối chương. Các đường cong trong @fig:hyd-ex-curves và @fig:hyd-ex-momenta là do tính ra, còn các số đếm trong @fig:hyd-ex-counts là do mô phỏng. Các năng lượng của natri trong @exr:hyd-next-levels và các vạch trong @fig:hyd-ex-mistakes là đo được.
 
 ## Một hạt
 
