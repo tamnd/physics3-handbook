@@ -2,7 +2,7 @@
 
 Units of 10 cm, drawn by hung() of _f4_12. (a) The corner A, at +x and +y: the upright line through it and the centre
 is 25.9 degrees from the long edge (the axis y) toward +x. (b) The corner B, at -x and +y: 25.9 degrees toward -x.
-The angle is marked at the centre, between the axis y and the upright line.
+The angle is marked below the centre, between the axis y carried on down and the upright line.
 """
 
 from _f4_12 import DIAG, hung, tilt
@@ -18,7 +18,7 @@ ALT = ("Two drawings of the phone hanging from a short straw by two threads. (a)
 def corner(c, side, name):
     o = hung(c, side, 0.45)
     c.label((0, 0), name, pos="above", gap=3)
-    tilt(c, o, side, f"{DIAG:.1f}^\\circ", 0.2)
+    tilt(c, o, side, f"{DIAG:.1f}^\\circ")
 
 
 @figure("f4-12-exr-corners", size=(WIDE, 2.5), panels=2, alt=ALT)

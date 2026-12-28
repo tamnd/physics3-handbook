@@ -74,6 +74,6 @@ def setup(a, b, c):
     b.caption = "from the side"
 
     centre = hung(c, 1, 0.55)
-    tilt(c, centre, 1, "\\theta", 0.12)
+    tilt(c, centre, 1, "\\theta")
     c.caption = "from a corner"
     assert round(float(-centre[1]) / 5, 4) == round(math.hypot(PA, PB), 4)

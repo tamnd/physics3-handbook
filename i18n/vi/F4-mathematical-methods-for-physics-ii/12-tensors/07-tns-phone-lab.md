@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chiếc điện thoại ở đầu chương có thể treo lên giá trong mười phút. Con quay hồi chuyển của chính nó đo thời gian các dao động xoắn, nên bài thí nghiệm chỉ cần chỉ, băng dính, một cây thước và một ống hút. Bài này kiểm tra khẳng định của @sec:tns-inertia: từ chu kì quanh cạnh dài, chu kì quanh cạnh ngắn và góc của đường chéo, quy tắc $I_{\hat{n}} = n_iI_{ij}n_j$ dự đoán được chu kì quanh đường chéo mà không cần thêm con số nào khác.
+Chiếc điện thoại ở đầu chương có thể treo lên giá trong mười phút. Con quay hồi chuyển của chính nó đo thời gian các dao động xoắn, nên bài thí nghiệm chỉ cần mấy sợi chỉ, băng dính, một cây thước và một ống hút. Bài này kiểm tra khẳng định của @sec:tns-inertia: từ chu kì quanh cạnh dài, chu kì quanh cạnh ngắn và góc của đường chéo, quy tắc $I_{\hat{n}} = n_iI_{ij}n_j$ dự đoán được chu kì quanh đường chéo mà không cần thêm con số nào khác.
 
 ## Vì sao hai sợi chỉ cho ta mômen quán tính
 

@@ -209,13 +209,13 @@ def hung(c, side, up):
     return centre
 
 
-def tilt(c, centre, side, text, off):
+def tilt(c, centre, side, text):
     """The angle between the axis y of the hung phone and the upright line, marked below its centre: the axis y is
-    carried on down as a thin line, the arc joins it to the dashed upright, and `text` sits between that line and the
-    long edge, `off` to the side of the line."""
+    carried on down as a thin line, the arc joins it to the dashed upright, and `text` sits at the end of the arc,
+    on the far side of that line, toward the long edge."""
     t = math.radians(side * DIAG)
     down = np.array([math.sin(t), -math.cos(t)])
-    c.path([centre, centre + 0.7 * down], color="ink", width=style.CONSTR)
+    c.path([centre, centre + 0.5 * down], color="ink", width=style.CONSTR)
     a0, a1 = sorted((-90.0, -90.0 + side * DIAG))
-    c.arc(centre, 0.42, a0, a1, color="ink", width=style.CTRL)
-    c.label(centre + 0.6 * down + np.array([side * off, 0.0]), text, pos="center", size="small")
+    c.arc(centre, 0.3, a0, a1, color="ink", width=style.CTRL)
+    c.label(centre + 0.3 * down, text, pos="right" if side > 0 else "left", size="small", gap=2)

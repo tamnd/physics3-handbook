@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.26pt" height="191.13pt" viewBox="0 0 346.26 191.13">
 <!-- figure f4-12-lab-setup from figs/F4/f4-12-lab-setup.py, function setup; fig:tns-lab-setup -->
-<metadata id="m3-figure">{"name": "f4-12-lab-setup", "source": "figs/F4/f4-12-lab-setup.py", "function": "setup", "labels": ["fig:tns-lab-setup"], "sha256": "0f854f7ceb6dcaeaeaba8a2a477cc9923cfe7dc147c017ed9200d24ce2fdbb88", "alt": "(a) A shelf seen from the front with a ruler lying on it under two books. Two threads hang from the ruler 6.0 centimetres apart, 50 centimetres long but drawn shorter, and hold the phone by its top end, its long edge upright. (b) The same seen from the side: the ruler sticks out past the shelf, and the thread holds the thin phone at the middle of its thickness. (c) The phone hangs from a corner by a short straw taped across it, the threads tied to the straw. The upright line through the corner, dashed, runs along the diagonal of the phone, at the angle theta of about 26 degrees from the long edge. Small arrows x and y at the centre show the axes of the gyroscope, along the short and the long edge."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-lab-setup", "source": "figs/F4/f4-12-lab-setup.py", "function": "setup", "labels": ["fig:tns-lab-setup"], "sha256": "dbcb209ce12bdc63d0d3a38928438b607100b0b379e646a6ee8dbfa2eab7ae46", "alt": "(a) A shelf seen from the front with a ruler lying on it under two books. Two threads hang from the ruler 6.0 centimetres apart, 50 centimetres long but drawn shorter, and hold the phone by its top end, its long edge upright. (b) The same seen from the side: the ruler sticks out past the shelf, and the thread holds the thin phone at the middle of its thickness. (c) The phone hangs from a corner by a short straw taped across it, the threads tied to the straw. The upright line through the corner, dashed, runs along the diagonal of the phone, at the angle theta of about 26 degrees from the long edge. Small arrows x and y at the centre show the axes of the gyroscope, along the short and the long edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -212,15 +212,16 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.896, -0.434, -0.434, -0.896, 316.175, 95.104)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 327.32 -96.66 L 323.12 -88.05 " transform="matrix(0.995, 0, 0, -0.995, -16.569, 2.227)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(-0.436, -0.895, -0.895, 0.436, 305.901, 91.542)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 327.32 -75.18 L 326.5 -75.18 L 326.33 -75.2 L 325.99 -75.2 L 325.85 -75.23 L 325.68 -75.23 L 325.5 -75.26 L 325.34 -75.26 L 325.17 -75.29 L 325.03 -75.29 L 324.85 -75.32 L 324.68 -75.34 L 324.52 -75.34 L 324.37 -75.37 L 324.2 -75.4 L 324.03 -75.43 L 323.86 -75.46 L 323.72 -75.49 L 323.55 -75.52 L 323.38 -75.54 L 323.21 -75.57 L 323.07 -75.6 L 322.9 -75.63 L 322.73 -75.66 L 322.59 -75.71 L 322.42 -75.74 L 322.25 -75.77 L 322.11 -75.83 L 321.93 -75.85 L 321.79 -75.89 L 321.62 -75.94 L 321.45 -76 L 321.31 -76.03 L 321.14 -76.08 L 321 -76.11 L 320.83 -76.17 L 320.69 -76.22 L 320.52 -76.28 L 320.38 -76.34 L 320.21 -76.4 L 320.06 -76.42 L 319.89 -76.48 L 319.75 -76.54 L 319.58 -76.62 L 319.44 -76.68 L 319.27 -76.73 L 319.13 -76.79 L 318.99 -76.85 L 318.82 -76.93 L 318.68 -76.99 L 318.53 -77.05 L 318.36 -77.13 L 318.22 -77.19 L 318.08 -77.24 L 317.94 -77.33 " transform="matrix(0.995, 0, 0, -0.995, -16.569, 2.227)"/>
+<path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 327.32 -96.66 L 341.92 -126.77 " transform="matrix(0.995, 0, 0, -0.995, -16.569, 2.227)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 327.32 -116.73 L 328.23 -116.73 L 328.4 -116.7 L 328.71 -116.7 L 328.85 -116.68 L 328.99 -116.68 L 329.16 -116.65 L 329.3 -116.65 L 329.45 -116.62 L 329.62 -116.62 L 329.76 -116.59 L 329.93 -116.56 L 330.07 -116.56 L 330.21 -116.54 L 330.38 -116.5 L 330.66 -116.45 L 330.84 -116.42 L 330.98 -116.42 L 331.12 -116.39 L 331.29 -116.34 L 331.57 -116.28 L 331.74 -116.25 L 332.03 -116.19 L 332.17 -116.13 L 332.34 -116.11 L 332.48 -116.08 L 332.62 -116.03 L 332.76 -115.99 L 332.93 -115.94 L 333.07 -115.91 L 333.22 -115.85 L 333.36 -115.82 L 333.5 -115.77 L 333.64 -115.71 L 333.81 -115.66 L 333.95 -115.62 L 334.24 -115.51 L 334.38 -115.46 L 334.52 -115.4 L 334.66 -115.34 L 334.8 -115.29 L 334.95 -115.23 L 335.09 -115.17 L 335.23 -115.11 L 335.51 -115 L 335.66 -114.92 L 335.8 -114.86 L 335.94 -114.8 L 336.08 -114.72 " transform="matrix(0.995, 0, 0, -0.995, -16.569, 2.227)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="322.947" y="100.444"/>
+<use xlink:href="#glyph-0-4" x="312.997" y="89.509"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="296.498" y="81.781"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="292.169" y="82.268"/>
+<use xlink:href="#glyph-0-6" x="325.378" y="127.192"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="278.711" y="182.853"/>
