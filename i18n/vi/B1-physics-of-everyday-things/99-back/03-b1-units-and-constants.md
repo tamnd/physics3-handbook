@@ -1,7 +1,7 @@
 ---
 title: Đơn vị và hằng số
 source: content/B1-physics-of-everyday-things/99-back/03-b1-units-and-constants.md
-source_hash: "d8e9806c"
+source_hash: "04fef362"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,19 +13,19 @@ Nhà bếp, đường phố và phòng khám có những đơn vị riêng bên 
 | Đơn vị | Kí hiệu | Giá trị SI | Nơi cuốn sách gặp nó |
 | --- | --- | --- | --- |
 | độ C | $\mathrm{°C}$ | số đọc $\theta$ ứng với nhiệt độ $\theta + \qty{273.15}{K}$; chính xác | nhà bếp và thời tiết, các chương 4, 6, 7 và 11 |
-| độ F | $\mathrm{°F}$ | số đọc $\theta_\mathrm{F}$ ứng với $(\theta_\mathrm{F} - 32)/1{,}8$ độ C; chính xác | thời gian nướng và chỉ số gió lạnh ở Hoa Kỳ, các chương 6 và 11 |
+| độ F | $\mathrm{°F}$ | số đọc $\theta_\mathrm{F}$ ứng với $(\theta_\mathrm{F} - 32)/1{,}8$ độ C; chính xác | thời gian nướng, chỉ số gió lạnh và chỉ số nhiệt ở Hoa Kỳ, các chương 4, 6 và 11 |
 | kilôcalo | $\mathrm{kcal}$ | $\qty{4184}{J}$; chính xác | nhãn thực phẩm, Chương 4 |
 | đương lượng chuyển hóa | $\mathrm{MET}$ | $\qty{1}{kcal/(kg.h)} = \qty{1.162}{W/kg}$ | công suất của một hoạt động, Chương 4 (@eq:bdy-met) |
 | milimét thủy ngân | $\mathrm{mmHg}$ | $\qty{133.322387415}{Pa}$; chính xác theo quy ước | huyết áp, Chương 4 |
 | lít | $\mathrm{L}$ | $\qty{0.001}{m^3}$; chính xác | thể tích của nước và không khí |
 | kilômét trên giờ | $\mathrm{km/h}$ | $1/3{,}6\ \mathrm{m/s} = \qty{0.2778}{m/s}$; chính xác theo định nghĩa của giờ | xe đạp, ô tô và gió, các chương 5, 11 và 12 |
-| dặm trên giờ | $\mathrm{mph}$ | $\qty{0.44704}{m/s}$; chính xác | chỉ số gió lạnh và các nghiên cứu về rủi ro, các chương 11 và 12 |
+| dặm trên giờ | $\mathrm{mph}$ | $\qty{0.44704}{m/s}$; chính xác | tốc độ chạy, chỉ số gió lạnh và các nghiên cứu về rủi ro, các chương 4 và 12 |
 | inch | $\mathrm{in}$ | $\qty{25.4}{mm}$; chính xác | độ rộng của một dây đàn ghi ta và điểm ảnh của màn hình, các chương 9 và 10 |
 | hectôpascan | $\mathrm{hPa}$ | $\qty{100}{Pa}$; chính xác | bản đồ thời tiết, Chương 11 |
 | êlectron-vôn | $\mathrm{eV}$ | $\qty{1.602176634e-19}{J}$; chính xác | năng lượng của một phân tử hay một phôtôn, các chương 6 và 7 |
 | đêxiben | $\mathrm{dB}$ | mức $20\log_{10}(p/p_0)$ với biên độ áp suất $p$, và $p_0 = \qty{20}{µPa}$ | độ to, Chương 9 (@eq:mus-decibel) |
 
-Vài hệ thức xuất hiện đi xuất hiện lại. Tốc độ $\qty{100}{km/h}$ là $\qty{27.8}{m/s}$, và $\qty{30}{mph}$ là $\qty{48.3}{km/h}$. Một ngày ăn $\qty{2000}{kcal}$ là $\qty{8.37}{MJ}$, tức công suất trung bình $\qty{96.9}{W}$. Một độ biến thiên $\qty{1}{K}$ là một độ biến thiên $\qty{1}{°C}$, và là 1,8 độ F.
+Vài hệ thức xuất hiện đi xuất hiện lại. Tốc độ $\qty{100}{km/h}$ là $\qty{27.8}{m/s}$, và 30 dặm trên giờ là $\qty{48.3}{km/h}$. Một ngày ăn $\qty{2000}{kcal}$ là $\qty{8.37}{MJ}$, tức công suất trung bình $\qty{96.9}{W}$. Một độ biến thiên $\qty{1}{K}$ là một độ biến thiên $\qty{1}{°C}$, và là 1,8 độ F.
 
 ## Chính xác theo định nghĩa của SI
 
