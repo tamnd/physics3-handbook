@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-05-ex-list.py in Vietnamese.
+'$-0.6$': '$-0{,}6$'
+'$0.4$': '$0{,}4$'
+'$0.8$': '$0{,}8$'
+'A bar chart for the levels 1 to 5 of a box. The bar for level 1 goes up to 0.8, the bar for level 3 goes down to minus 0.6. The others are zero.': 'Biểu đồ cột cho các mức từ 1 đến 5 của một chiếc hộp. Cột của mức 1 đi lên đến 0,8, cột của mức 3 đi xuống đến trừ 0,6. Các cột khác bằng không.'

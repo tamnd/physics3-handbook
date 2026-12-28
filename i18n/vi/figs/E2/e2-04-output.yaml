@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-04-output.py in Vietnamese.
+'Two graphs of the collector current, from 0 to 9 milliamperes, against the voltage from collector to emitter. In the first, from 0 to 10 volts, five curves for base currents of 10 to 50 microamperes rise steeply from the origin and turn flat within a few tenths of a volt, at 1.5, 3.0, 4.5, 6.0 and 7.5 milliamperes; each then climbs slowly to the right, by about 4 percent from 5 to 10 volts. The steep part at the left is marked saturation, the flat part active region, and the axis itself, for no base current, cut-off. The second graph shows the first volt wider: the curves leave the origin together and bend over between 0.1 and 0.3 volts.': 'Hai đồ thị dòng điện cực góp, từ 0 đến 9 miliampe, theo hiệu điện thế từ cực góp đến cực phát. Ở đồ thị thứ nhất, từ 0 đến 10 vôn, năm đường cong ứng với dòng điện cực gốc từ 10 đến 50 micrôampe vọt lên dốc từ gốc toạ độ rồi nằm ngang chỉ sau vài phần mười vôn, ở 1,5; 3,0; 4,5; 6,0 và 7,5 miliampe; sau đó mỗi đường hơi đi lên về bên phải, khoảng 4 % từ 5 đến 10 vôn. Phần dốc bên trái ghi bão hoà, phần nằm ngang ghi vùng tích cực, còn chính trục hoành, khi không có dòng điện cực gốc, ghi vùng ngắt. Đồ thị thứ hai phóng to vôn đầu tiên: các đường cong cùng rời gốc toạ độ rồi uốn cong trong khoảng 0,1 đến 0,3 vôn.'
+'(a)~up to 10 V': '(a)~đến 10 V'
+'(b)~the first volt': '(b)~vôn đầu tiên'
+'base current': 'dòng cực gốc'
+'saturation': 'bão hoà'
+'active region': 'vùng tích cực'
+'cut-off': 'vùng ngắt'

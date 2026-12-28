@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-11-lens-phase.py in Vietnamese.
+'(a)~the waves': '(a)~các sóng'
+'(b)~the paths, f = 200 mm': '(b)~các quang trình, f = 200 mm'
+'lens to focus': 'đến tiêu điểm'
+'through the glass': 'qua thủy tinh'
+'sum': 'tổng'
+'$\text{change of path}\;(\mathrm{mm})$': '$\text{độ thay đổi quang trình}\;(\mathrm{mm})$'
+'$\rho\;(\mathrm{mm})$': '$\rho\;(\mathrm{mm})$'
+'Two panels. (a) A thin lens, thicker in the middle than at the edge, on a dashed axis. Plane wavefronts, upright lines, come in from the left; behind the lens the wavefronts are arcs that close in on the focus F, a distance f behind the lens. (b) A graph against the distance rho from the axis, from minus 12 to 12 mm, for a lens with f = 200 mm: the change of the path through the glass is a downward parabola, the change of the path from the lens to the focus an upward parabola of the same size, and their sum is a flat dashed line at 0. At rho = 10 mm the two parabolas are at plus and minus 0.25 mm, marked with dots.': 'Hai hình. (a) Thấu kính mỏng, ở giữa dày hơn ở mép, trên trục nét đứt. Các đỉnh sóng phẳng, là các đường thẳng đứng, đi tới từ bên trái; sau thấu kính các đỉnh sóng là các cung tròn thu dần về tiêu điểm F, cách thấu kính khoảng f. (b) Đồ thị theo khoảng cách rho tới trục, từ âm 12 đến 12 mm, cho thấu kính có f = 200 mm: độ thay đổi quang trình qua thủy tinh là parabol hướng xuống, độ thay đổi quang trình từ thấu kính đến tiêu điểm là parabol hướng lên cùng độ lớn, và tổng của chúng là đường nét đứt nằm ngang tại 0. Tại rho = 10 mm hai parabol ở cộng và trừ 0,25 mm, đánh dấu bằng chấm.'

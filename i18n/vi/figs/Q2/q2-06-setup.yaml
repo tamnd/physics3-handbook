@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-06-setup.py in Vietnamese.
+'oven': 'lò'
+'laser': 'laser'
+'$1.13\,\mathrm{m}$': '$1{,}13\,\mathrm{m}$'
+'$1.33\,\mathrm{m}$': '$1{,}33\,\mathrm{m}$'
+'(a)~a wide slit': '(a)~khe rộng'
+'(b)~a narrow slit': '(b)~khe hẹp'
+'Two pictures from above. An oven at the left, a first slit, a second slit and a thin laser beam at the right. In picture a the second slit is wide, and the grey path of the molecules opens a little behind it. In picture b the second slit is very narrow, and behind it the path opens to a broad fan.': 'Hai hình nhìn từ trên xuống. Một chiếc lò ở bên trái, một khe thứ nhất, một khe thứ hai và một chùm laser mảnh ở bên phải. Ở hình a, khe thứ hai rộng, và đường đi màu xám của các phân tử chỉ loe ra một chút sau khe. Ở hình b, khe thứ hai rất hẹp, và sau nó đường đi loe thành một hình quạt rộng.'

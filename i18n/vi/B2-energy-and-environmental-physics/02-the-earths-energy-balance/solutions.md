@@ -71,11 +71,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:ebl-quarter
-(a) và (b) Lấy lôgarit của @eq:ebl-te. (c) Tăng 0,0071, lên 0,298.
+(a) và (b) Lấy logarit của @eq:ebl-te. (c) Tăng 0,0071, lên 0,298.
 :::
 
 ::: solution exr:ebl-quarter
-(a) Lấy lôgarit của @eq:ebl-te, $\ln T_\mathrm{e} = \tfrac14[\ln S_0 + \ln(1-\alpha) - \ln(4\sigma)]$. Khi chỉ riêng $S_0$ thay đổi một lượng nhỏ, vế trái đổi $\Delta T_\mathrm{e}/T_\mathrm{e}$ và vế phải đổi $\tfrac14 \Delta S_0/S_0$. (b) Một thay đổi nhỏ của $\alpha$ làm $\ln(1-\alpha)$ đổi $-\Delta\alpha/(1-\alpha)$, nên $\Delta T_\mathrm{e}/T_\mathrm{e} = -\tfrac14 \Delta\alpha/(1-\alpha)$. (c) Hai thay đổi triệt tiêu nhau khi $\Delta S_0/S_0 = \Delta\alpha/(1-\alpha)$. Vậy $\Delta\alpha = 0{,}709 \times 0{,}01 = 0{,}0071$, và suất phản chiếu phải tăng từ 0,291 lên 0,298. Mức này lớn hơn một chút so với mức giảm 0,005 của suất phản chiếu từ năm 2001 đến năm 2022.
+(a) Lấy logarit của @eq:ebl-te, $\ln T_\mathrm{e} = \tfrac14[\ln S_0 + \ln(1-\alpha) - \ln(4\sigma)]$. Khi chỉ riêng $S_0$ thay đổi một lượng nhỏ, vế trái đổi $\Delta T_\mathrm{e}/T_\mathrm{e}$ và vế phải đổi $\tfrac14 \Delta S_0/S_0$. (b) Một thay đổi nhỏ của $\alpha$ làm $\ln(1-\alpha)$ đổi $-\Delta\alpha/(1-\alpha)$, nên $\Delta T_\mathrm{e}/T_\mathrm{e} = -\tfrac14 \Delta\alpha/(1-\alpha)$. (c) Hai thay đổi triệt tiêu nhau khi $\Delta S_0/S_0 = \Delta\alpha/(1-\alpha)$. Vậy $\Delta\alpha = 0{,}709 \times 0{,}01 = 0{,}0071$, và suất phản chiếu phải tăng từ 0,291 lên 0,298. Mức này lớn hơn một chút so với mức giảm 0,005 của suất phản chiếu từ năm 2001 đến năm 2022.
 :::
 
 ::: answer exr:ebl-halves

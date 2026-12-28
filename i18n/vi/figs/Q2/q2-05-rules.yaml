@@ -1,0 +1,11 @@
+# The labels of figs/Q2/q2-05-rules.py in Vietnamese.
+'a state': 'trạng thái'
+'it moves': 'biến đổi'
+'a question': 'câu hỏi'
+'a result': 'kết quả'
+'rule 1': 'quy tắc 1'
+'rule 6': 'quy tắc 6'
+'rule 2': 'quy tắc 2'
+'rules 3 and 4': 'quy tắc 3 và 4'
+'the new state, rule 5': 'trạng thái mới, quy tắc 5'
+'Four boxes in a row, joined by arrows. State, with rule 1. It moves, with rule 6. A question, with rule 2. A result by chance, with the rules 3 and 4. From the last box an arrow marked new state, with rule 5, runs back under the row to the box in which the state moves.': 'Bốn hộp thành một hàng, nối với nhau bằng mũi tên. Trạng thái, với quy tắc 1. Biến đổi, với quy tắc 6. Câu hỏi, với quy tắc 2. Kết quả ngẫu nhiên, với quy tắc 3 và 4. Từ hộp cuối, một mũi tên ghi trạng thái mới, quy tắc 5, chạy ngược lại bên dưới hàng hộp, đến chiếc hộp nơi trạng thái biến đổi.'

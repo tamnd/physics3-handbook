@@ -1,0 +1,53 @@
+# Chapter 6, fig:ode-steps. The adaptive step of RK4 on the orbit of Encke about the Sun by itself, for one period
+# from perihelion (sec:ode-adaptive). The slider sets lgtol, the base-10 logarithm of the tolerance, from -12 to -8
+# in steps of 0.5. The readout gives the number of accepted steps and the number of correct digits at the end,
+# -lg(error/a), with the error the distance from the start after one period and a = 2.2182116 au. At the tolerances
+# 1e-8 to 1e-12 the steps are 101, 158, 250, 396 and 627 and the errors 1.44e-05 to 1.84e-09 au, as in
+# ExampleSolver. The say is coarse from -9 up, mid from -11 to -9.5 and fine below -11. The check values come from
+# the same solver in Python.
+inputs:
+  - key: lgtol
+    label:
+      en: "Tolerance: lg <var>Tol</var>"
+      vi: "Dung sai: lg <var>Tol</var>"
+    min: -12
+    max: -8
+    step: 0.5
+    start: -10
+readout:
+  - key: steps
+    label:
+      en: "steps"
+      vi: "số bước"
+    digits: 0
+  - key: dg
+    label:
+      en: "correct digits of a at the end"
+      vi: "số chữ số đúng của a ở cuối"
+    digits: 1
+say:
+  coarse:
+    en: "With a loose tolerance the longest steps, near aphelion, last 40 to 55 days. Fewer than 160 steps carry the comet round, and the end is right to 5 or 6 digits of a."
+    vi: "Khi dung sai lỏng, các bước dài nhất, gần điểm viễn nhật, kéo dài 40 đến 55 ngày. Chưa tới 160 bước đã đưa sao chổi đi hết một vòng, và điểm cuối đúng tới 5 hoặc 6 chữ số của a."
+  mid:
+    en: "Each tenfold cut of the tolerance multiplies the number of steps by about 1.6 and adds about one correct digit at the end."
+    vi: "Mỗi lần giảm dung sai mười lần, số bước tăng khoảng 1,6 lần và điểm cuối có thêm khoảng một chữ số đúng."
+  fine:
+    en: "Near perihelion the steps are now shorter than 0.2 days. The error at the end, as a fraction of a, is still about 800 times the tolerance."
+    vi: "Gần điểm cận nhật, các bước giờ ngắn hơn 0,2 ngày. Tính theo phần của a, sai số ở cuối vẫn lớn gấp khoảng 800 lần dung sai."
+checks:
+  # the start, the tolerance 1e-10, as in fig:ode-steps
+  - in: {}
+    out: {steps: 250, dg: 7.1, say: mid}
+  - in: {lgtol: -8}
+    out: {steps: 101, dg: 5.2, say: coarse}
+  - in: {lgtol: -9}
+    out: {steps: 158, dg: 6.1, say: coarse}
+  - in: {lgtol: -9.5}
+    out: {steps: 199, dg: 6.6, say: mid}
+  - in: {lgtol: -11}
+    out: {steps: 396, dg: 8.1, say: mid}
+  - in: {lgtol: -11.5}
+    out: {steps: 498, dg: 8.6, say: fine}
+  - in: {lgtol: -12}
+    out: {steps: 627, dg: 9.1, say: fine}

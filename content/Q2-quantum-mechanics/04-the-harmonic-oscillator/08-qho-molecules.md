@@ -46,7 +46,7 @@ Now we can do the heavier molecule properly. In $\mathrm{^{13}CO}$ the well is t
 ::: example ex:qho-isotope (Carbon 13 to one part in 50 000)
 In wave numbers $\hbar\omega$ becomes $2169.81 \times 0.97771 = \qty{2121.4}{cm^{-1}}$. The correction $\chi\,\hbar\omega = \qty{13.288}{cm^{-1}}$ becomes $13.288 \times 0.95591 = \qty{12.702}{cm^{-1}}$. So the first step is
 $$ 2121.44 - 2 \times 12.702 = \qty{2096.04}{cm^{-1}} . $$
-The measured step is $\qty{2096.07}{cm^{-1}}$ [@mckellar2001]. The simple rule of @sec:qho-everywhere gave 2095.5.
+The lines in the HITRAN tables give $\qty{2096.07}{cm^{-1}}$ [@gordon2022]. The simple rule of @sec:qho-everywhere gave 2095.5.
 :::
 
 ::: figure fig:qho-isotope {fig=q2-04-isotope width=1}

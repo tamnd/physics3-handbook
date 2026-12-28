@@ -1,6 +1,6 @@
 """E2, Chapter 3, fig:dio-models. Three models of the 1N4148, each over its true curve, light.
 
-Each panel draws I_D (mA) from -2 to 10 against V_D (V) from -0.6 to 1.0. (a) The ideal diode: I = 0 for V < 0, and
+Each panel draws I_D (mA) from -2 to 12 against V_D (V) from -0.6 to 1.0. (a) The ideal diode: I = 0 for V < 0, and
 V = 0 for I > 0. (b) The fixed drop: I = 0 below V_F = 0.7 V, any current at 0.7 V. (c) The drop with a resistance:
 V = V_0 + I r through the points of the data sheet at 1 mA (0.62 V) and 10 mA (0.73 V), so r = 0.11 V / 9 mA = 12 ohm
 and V_0 = 0.61 V.
@@ -24,9 +24,11 @@ ALT = ("Three graphs of current against voltage, each with the true curve of the
 
 
 def panel(c, model, caption: str):
-    f = ph.Frame(c, (-0.6, 1.0), (-2, 10), box=(0, 0, 1.45, 1.45))
+    # the axis runs on to 12 mA so that the point at 10 mA stays clear of the axis name; the axes cross at 0, so the
+    # tick 0 is left out, where its label would lie under the line
+    f = ph.Frame(c, (-0.6, 1.0), (-2, 12), box=(0, 0, 1.45, 1.45))
     f.axes(r"V_\mathrm{D}", r"I_\mathrm{D}", "V", "mA", xticks=[-0.4, 0, 0.4, 0.7, 1.0],
-           xticklabels=["-0.4", "", "0.4", "0.7", ""], yticks=[0, 5, 10], yat=0, xat=0, grid=False, over=0.12)
+           xticklabels=["-0.4", "", "0.4", "0.7", ""], yticks=[5, 10], yat=0, xat=0, grid=False, over=0.12)
     f.curve(lambda v: 1e3 * i_of_v(v), -0.6, v_of_i(9.0e-3), color="light", width=2.4, n=300)
     f.curve(model, color="accent")
     c.caption = caption

@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-05-third.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.25$': '$0{,}25$'
+'(a)~two steps': '(a)~hai bước'
+'(b)~all angles of the middle film': '(b)~mọi góc của tấm giữa'
+'Picture a: three arrows of length 1 start at one point, along 0, 30 and 90 degrees. The one at 30 degrees is red. A dashed line leads from the tip of the first arrow to its foot on the line of the second, and another dashed line from the tip of the second to its foot on the line of the third. The two shadows are labelled cosine 30 and cosine 60 degrees. Picture b: a curve against the angle of the middle film from 0 to 90 degrees. It starts at zero, rises to 0.25 at 45 degrees and falls back to zero. Dots mark 0.10 at 20 degrees and 0.25 at 45 degrees.': 'Hình a: ba mũi tên dài 1 xuất phát từ một điểm, theo các hướng 0, 30 và 90 độ. Mũi tên ở 30 độ có màu đỏ. Một đường đứt nét đi từ đầu mũi tên thứ nhất đến chân của nó trên đường thẳng của mũi tên thứ hai, một đường đứt nét khác đi từ đầu mũi tên thứ hai đến chân của nó trên đường thẳng của mũi tên thứ ba. Hai hình chiếu ghi cosin 30 độ và cosin 60 độ. Hình b: một đường cong theo góc của tấm giữa từ 0 đến 90 độ. Nó bắt đầu ở không, lên đến 0,25 tại 45 độ rồi trở về không. Các chấm đánh dấu 0,10 tại 20 độ và 0,25 tại 45 độ.'

@@ -1,0 +1,12 @@
+key: onsemi2021bjt
+type: report
+authors: [onsemi]
+last_names: [onsemi]
+title: "2N3903, 2N3904: general purpose transistors, NPN silicon, data sheet"
+publisher: Semiconductor Components Industries (onsemi)
+year: 2021
+number: 2N3903/D, rev. 9
+url: "https://www.onsemi.com/pdf/datasheet/2n3903-d.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of the 2N3904 NPN transistor in a TO-92 case: a collector-emitter voltage of 40 V, a collector current of 200 mA, a power of 625 mW at 25 °C with a thermal resistance of 200 K/W from junction to air, a current gain of 100 to 300 at 10 mA, a saturation voltage of at most 0.2 V at 10 mA with 1 mA of base current, and a base-emitter voltage of 0.65 to 0.85 V in saturation. E2 Chapter 4 reads its typical curves of the base-emitter voltage and the output admittance."

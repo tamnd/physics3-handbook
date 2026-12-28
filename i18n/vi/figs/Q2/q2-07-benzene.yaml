@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-07-benzene.py in Vietnamese.
+'ring': 'vòng'
+'measured': 'đo được'
+'(a)~benzene': '(a)~benzen'
+'(b)~the levels': '(b)~các mức'
+'(c)~the bands': '(c)~các dải'
+'Picture a: a hexagon with a dark dot at each corner and a dotted circle through the corners. Picture b: energy levels against m. One level at 0 with two electrons, two at 1.95 electronvolts with two electrons each, and two empty ones at 7.8. A red arrow leads from the filled level m equal to 1 up to the empty one m equal to 2. Picture c: a scale of energy from 4 to 8 electronvolts with one line at 5.9 for the ring and three red lines at 4.9, 6.2 and 6.9 for the measured bands.': 'Hình a: một hình lục giác có một chấm sẫm ở mỗi đỉnh và một vòng tròn chấm chấm đi qua các đỉnh. Hình b: các mức năng lượng theo m. Một mức ở 0 có hai electron, hai mức ở 1,95 electronvôn, mỗi mức có hai electron, và hai mức trống ở 7,8. Một mũi tên đỏ đi từ mức đầy có m bằng 1 lên mức trống có m bằng 2. Hình c: một thang năng lượng từ 4 đến 8 electronvôn có một vạch ở 5,9 cho cái vòng và ba vạch đỏ ở 4,9; 6,2 và 6,9 cho các dải đo được.'

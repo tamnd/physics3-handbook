@@ -682,3 +682,87 @@ symbols:
     concept: ripple-voltage
     volume: E2/03-diodes
     local: true
+  - latex: 'V_\mathrm{Z}'
+    macro: ""
+    meaning: Zener voltage
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'r_\mathrm{z}'
+    macro: ""
+    meaning: dynamic resistance of a Zener diode
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{Z}'
+    macro: ""
+    meaning: current through a Zener diode
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{ph}'
+    macro: ""
+    meaning: current that light frees in a photodiode
+    concept: photodiode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{B}'
+    macro: ""
+    meaning: base current of a bipolar transistor
+    concept: bipolar-junction-transistor
+    volume: E2/04-transistors
+    local: true
+  - latex: 'I_\mathrm{C}'
+    macro: ""
+    meaning: collector current of a bipolar transistor
+    concept: bipolar-junction-transistor
+    volume: E2/04-transistors
+    local: true
+  - latex: 'I_\mathrm{E}'
+    macro: ""
+    meaning: emitter current of a bipolar transistor
+    concept: bipolar-junction-transistor
+    volume: E2/04-transistors
+    local: true
+  - latex: 'V_\mathrm{BE}'
+    macro: ""
+    meaning: voltage from the base to the emitter of a bipolar transistor
+    concept: bipolar-junction-transistor
+    volume: E2/04-transistors
+    local: true
+  - latex: 'V_\mathrm{CE}'
+    macro: ""
+    meaning: voltage from the collector to the emitter of a bipolar transistor
+    concept: bipolar-junction-transistor
+    volume: E2/04-transistors
+    local: true
+  - latex: 'V_\mathrm{A}'
+    macro: ""
+    meaning: Early voltage of a bipolar transistor
+    concept: bipolar-junction-transistor
+    volume: E2/04-transistors
+    local: true
+  - latex: 'V_\mathrm{GS}'
+    macro: ""
+    meaning: voltage from the gate to the source of a MOSFET
+    concept: mosfet
+    volume: E2/04-transistors
+    local: true
+  - latex: 'V_\mathrm{DS}'
+    macro: ""
+    meaning: voltage from the drain to the source of a MOSFET
+    concept: mosfet
+    volume: E2/04-transistors
+    local: true
+  - latex: 'R_\mathrm{on}'
+    macro: ""
+    meaning: resistance of the channel of a MOSFET that is on
+    concept: mosfet
+    volume: E2/04-transistors
+    local: true
+  - latex: 'V_\mathrm{th}'
+    macro: ""
+    meaning: threshold voltage of a MOSFET
+    concept: threshold-voltage
+    volume: E2/04-transistors
+    local: true

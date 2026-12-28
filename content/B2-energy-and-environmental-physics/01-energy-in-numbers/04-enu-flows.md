@@ -65,7 +65,7 @@ The node of the fuel power stations of Vietnam in 2023, to scale, in TW h [@unsd
 
 Suppose the fleet had another efficiency and sent out the same $\qty{154.6}{TW h}$. The fuel would then be $\qty{154.6}{TW h}/\eta$. A fleet of $45\,\%$ would burn $\qty{343.6}{TW h}$ and reject $\qty{189.0}{TW h}$, $\qty{127.6}{TW h}$ less than in 2023.
 
-The grid is a node too. It takes $274.1 + 3.5 = \qty{277.6}{TW h}$ and gives $\qty{252.0}{TW h}$ to the users. The other $\qty{25.6}{TW h}$ is the power stations' own use, $\qty{7.5}{TW h}$, and the losses of the lines and transformers, $\qty{18.0}{TW h}$. That is $18.0/277.6 = 6.5\,\%$ of the electricity, near the 6 percent of the model grid of @ex:enu-chain.
+The grid is a node too. It takes $274.1 + 3.5 = \qty{277.6}{TW h}$ and gives $\qty{252.0}{TW h}$ to the users. The other $\qty{25.6}{TW h}$ is the power stations' own use, $\qty{7.52}{TW h}$, and the losses of the lines and transformers, $\qty{18.04}{TW h}$. The losses are $18.04/277.6 = 6.5\,\%$ of the electricity, near the 6 percent of the model grid of @ex:enu-chain.
 
 The rejected energy before the users is then $316.6 + 25.6 + 19.5 = \qty{361.7}{TW h}$, or $29.7\,\%$ of the supply. The last term is a net of several rows. Refineries reject $\qty{13.1}{TW h}$, and other conversions of biomass, such as the making of charcoal, $\qty{15.0}{TW h}$. The table also shows a statistical difference of $\qty{30.2}{TW h}$, energy supplied but not found in any use. Against these, the coke ovens show $\qty{38.5}{TW h}$ of coke made from no coal at all. Their coal is most likely counted in the final use of industry instead. A real conversion cannot make energy, so this gain is a feature of the table, not of the ovens.
 

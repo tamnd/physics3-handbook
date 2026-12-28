@@ -1,0 +1,72 @@
+# Q2, chapter 6, fig:cmt-least. Two Gaussians with the spread s at the distance d, with the factor exp(i c x^2), in units
+# of a length l. dx, dp and prod are the exact spreads of place and momentum and their product in units of hbar.
+inputs:
+  - key: s
+    label:
+      en: "Spread of one hill, in units of ℓ"
+      vi: "Độ tản của một bướu, theo đơn vị ℓ"
+    min: 0.3
+    max: 1.2
+    step: 0.1
+    start: 0.7
+  - key: d
+    label:
+      en: "Distance between two hills, in units of ℓ"
+      vi: "Khoảng cách giữa hai bướu, theo đơn vị ℓ"
+    min: 0
+    max: 4
+    step: 0.5
+    start: 0
+  - key: c
+    label:
+      en: "Bend of the wave (0 for a real state)"
+      vi: "Độ uốn của sóng (0 là trạng thái thực)"
+    min: 0
+    max: 0.6
+    step: 0.1
+    start: 0
+readout:
+  - key: dx
+    label:
+      en: "Δx, in units of ℓ"
+      vi: "Δx, theo đơn vị ℓ"
+    digits: 2
+  - key: dp
+    label:
+      en: "Δp, in units of ħ/ℓ"
+      vi: "Δp, theo đơn vị ħ/ℓ"
+    digits: 2
+  - key: prod
+    label:
+      en: "Δx Δp, in units of ħ"
+      vi: "Δx Δp, theo đơn vị ħ"
+    digits: 2
+say:
+  limit:
+    en: "A Gaussian with a real wave. The product is 0.50 for every width."
+    vi: "Một hàm Gauss với sóng thực. Tích là 0,50 với mọi độ rộng."
+  near:
+    en: "Almost a Gaussian. The product is a tiny bit above 0.50."
+    vi: "Gần như một hàm Gauss. Tích chỉ nhỉnh hơn 0,50 một chút."
+  bend:
+    en: "The hill of the place has not changed, but the bent wave makes the momentum wider."
+    vi: "Bướu của vị trí không đổi, nhưng sóng bị uốn làm động lượng tản rộng ra."
+  hills:
+    en: "Two hills. The place is spread wide, and the momentum shows a row of peaks."
+    vi: "Hai bướu. Vị trí tản rộng, còn động lượng cho một dãy đỉnh."
+  both:
+    en: "Two hills and a bent wave. Both losses add to the product."
+    vi: "Hai bướu và một sóng bị uốn. Cả hai đều làm tích lớn thêm."
+checks:
+  - in: {}
+    out: {dx: 0.7, dp: 0.7142857142857144, prod: 0.5, say: limit}
+  - in: {s: 0.3}
+    out: {dx: 0.3, dp: 1.6666666666666667, prod: 0.49999999999999994, say: limit}
+  - in: {c: 0.5}
+    out: {dx: 0.7, dp: 1.0001020356106936, prod: 0.7000714249274855, say: bend}
+  - in: {d: 3, s: 0.5}
+    out: {dx: 1.5733020622503378, dp: 0.9492720981492405, prod: 1.4934917496549052, say: hills}
+  - in: {d: 0.5, s: 1.2}
+    out: {dx: 1.2130907100849324, dp: 0.4121703390223362, prod: 0.5000000092405531, say: near}
+  - in: {d: 4, c: 0.6, s: 0.3}
+    out: {dx: 2.0223748413947766, dp: 2.9440410576137537, prod: 5.953954566951325, say: both}

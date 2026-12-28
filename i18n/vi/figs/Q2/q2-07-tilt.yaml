@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-07-tilt.py in Vietnamese.
+'$35.3^\circ$': '$35{,}3^\circ$'
+'$17.5^\circ$': '$17{,}5^\circ$'
+'Three pictures with an upright axis z and a red arrow of the same length that starts at the foot of the axis. The angle between them is 45 degrees for l equal to 1, 35.3 degrees for 2 and 17.5 degrees for 10. A dashed ellipse around the axis goes through the tip of each arrow and gets smaller from left to right.': 'Ba hình, mỗi hình có một trục z thẳng đứng và một mũi tên đỏ dài như nhau, bắt đầu từ chân trục. Góc giữa chúng là 45 độ với l bằng 1; 35,3 độ với l bằng 2 và 17,5 độ với l bằng 10. Một hình elip đứt nét quanh trục đi qua đầu của mỗi mũi tên và nhỏ dần từ trái sang phải.'

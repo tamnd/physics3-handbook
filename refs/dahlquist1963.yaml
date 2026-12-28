@@ -1,0 +1,12 @@
+key: dahlquist1963
+type: article
+authors: [Germund G. Dahlquist]
+title: "A special stability problem for linear multistep methods"
+journal: BIT Numerical Mathematics
+volume: 3
+number: 1
+year: 1963
+pages: "27-43"
+doi: 10.1007/BF01963532
+open: false
+note: The definition of A-stability, a method whose stability region holds the whole left half plane, and the proofs that no explicit linear multistep method has it and that an A-stable one has order at most 2. F5 Chapter 6 cites it for the stability of the implicit Euler step.

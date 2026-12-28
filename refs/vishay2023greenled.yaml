@@ -1,0 +1,12 @@
+key: vishay2023greenled
+type: report
+authors: [Vishay]
+last_names: [Vishay]
+title: "TLHR440., TLHO440., TLHY440., TLHG440.: high efficiency LED in 3 mm tinted diffused package, data sheet"
+publisher: Vishay Semiconductors
+year: 2023
+number: document 83006, rev. 3.8
+url: "https://www.vishay.com/docs/83006/tlhr440.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of a series of small LEDs. The green TLHG4400, of GaP on GaP, has a dominant wavelength from 562 nm to 575 nm, a peak at 565 nm, and a forward voltage of 2.4 V typical and 3 V at most at 20 mA; the red TLHR4400, of GaAsP on GaP, has 612 nm to 625 nm and 2 V typical. E2 Chapter 3 compares the forward voltage of LEDs of several colours."

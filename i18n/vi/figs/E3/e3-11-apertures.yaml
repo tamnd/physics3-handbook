@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-11-apertures.py in Vietnamese.
+'(a)~square': '(a)~lỗ vuông'
+'(b)~round hole': '(b)~lỗ tròn'
+'(c)~triangle': '(c)~tam giác'
+'(d)~two holes': '(d)~hai lỗ tròn'
+'log scale': 'thang logarit'
+'Four columns. In each, at the top, a small opening drawn white on black in a box 0.25 mm across, and below it its far pattern, shaded on a logarithmic scale against f x and f y from minus 40 to 40 per mm. (a) A square 0.10 mm wide: a bright centre with two arms of spots along the two axes. (b) A round hole 0.10 mm across: a bright disc inside faint rings. (c) An equilateral triangle with sides of 0.10 mm: a bright centre with six arms like a star, the same after a half turn. (d) Two round holes 0.05 mm across, side by side, 0.15 mm apart: a wider disc and rings, crossed by upright dark fringes.': 'Bốn cột. Trong mỗi cột, phía trên là lỗ nhỏ vẽ trắng trên nền đen trong ô rộng 0,25 mm, phía dưới là ảnh nhiễu xạ ở xa của lỗ, tô theo thang logarit theo f x và f y từ âm 40 đến 40 trên milimét. (a) Lỗ vuông rộng 0,10 mm: tâm sáng với hai nhánh chấm sáng dọc theo hai trục. (b) Lỗ tròn đường kính 0,10 mm: đĩa sáng bên trong các vành mờ. (c) Tam giác đều cạnh 0,10 mm: tâm sáng với sáu nhánh như ngôi sao, giữ nguyên sau nửa vòng quay. (d) Hai lỗ tròn đường kính 0,05 mm, đặt cạnh nhau, cách nhau 0,15 mm: đĩa và các vành rộng hơn, bị cắt bởi các vân tối thẳng đứng.'
