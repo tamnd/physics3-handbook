@@ -241,7 +241,7 @@ $$ \langle x\rangle = x_0\cos\omega t\int\xi\,\psi_0\psi_1\,\mathrm{d}x = \sqrt2
 :::
 
 ::: solution exr:qho-weights
-(a) By @eq:qho-poisson each bar is the one before times $\bar{n}/n$. So the bar for 1 is $\bar{n}$ times the bar for 0. (b) $0.205 \times 2.5/2 = 0.256$ and $0.256 \times 2.5/3 = 0.214$. (c) A moved trap and a moved wave are the same thing, seen from the trap. From @eq:qho-mean-n $d = \sqrt{2\bar{n}}\,x_0$. (d) $\bar{n}$ goes with $d^2$. The scatter is $\sqrt{\bar{n}}$, so it grows from 1.6 to 3.2. The chance of the lowest state falls from 0.08 to $e^{-10} = 5 \times 10^{-5}$.
+(a) By @eq:qho-poisson each bar is the one before times $\bar{n}/n$. So the bar for 1 is $\bar{n}$ times the bar for 0. (b) $0.205 \times 2.5/2 = 0.2563$ and $0.2563 \times 2.5/3 = 0.214$. (c) A moved trap and a moved wave are the same thing, seen from the trap. From @eq:qho-mean-n $d = \sqrt{2\bar{n}}\,x_0$. (d) $\bar{n}$ goes with $d^2$. The scatter is $\sqrt{\bar{n}}$, so it grows from 1.6 to 3.2. The chance of the lowest state falls from 0.08 to $e^{-10} = 5 \times 10^{-5}$.
 :::
 
 ::: hint exr:qho-breathing

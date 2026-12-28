@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/solutions.md
-source_hash: "f65a678e"
+source_hash: "88f2809f"
 translator: agent
 reviewed_by: ""
 ---
@@ -245,7 +245,7 @@ $$ \langle x\rangle = x_0\cos\omega t\int\xi\,\psi_0\psi_1\,\mathrm{d}x = \sqrt2
 :::
 
 ::: solution exr:qho-weights
-(a) Theo @eq:qho-poisson, mỗi cột bằng cột đứng trước nhân với $\bar{n}/n$. Vậy cột 1 bằng $\bar{n}$ lần cột 0. (b) $0{,}205 \times 2{,}5/2 = 0{,}256$ và $0{,}256 \times 2{,}5/3 = 0{,}214$. (c) Dời cái bẫy hay dời sóng thì cũng là một chuyện, nếu nhìn từ cái bẫy. Từ @eq:qho-mean-n, $d = \sqrt{2\bar{n}}\,x_0$. (d) $\bar{n}$ tỉ lệ với $d^2$. Độ tản mạn là $\sqrt{\bar{n}}$, nên nó tăng từ 1,6 lên 3,2. Xác suất của trạng thái thấp nhất giảm từ 0,08 xuống $e^{-10} = 5 \times 10^{-5}$.
+(a) Theo @eq:qho-poisson, mỗi cột bằng cột đứng trước nhân với $\bar{n}/n$. Vậy cột 1 bằng $\bar{n}$ lần cột 0. (b) $0{,}205 \times 2{,}5/2 = 0{,}2563$ và $0{,}2563 \times 2{,}5/3 = 0{,}214$. (c) Dời cái bẫy hay dời sóng thì cũng là một chuyện, nếu nhìn từ cái bẫy. Từ @eq:qho-mean-n, $d = \sqrt{2\bar{n}}\,x_0$. (d) $\bar{n}$ tỉ lệ với $d^2$. Độ tản mạn là $\sqrt{\bar{n}}$, nên nó tăng từ 1,6 lên 3,2. Xác suất của trạng thái thấp nhất giảm từ 0,08 xuống $e^{-10} = 5 \times 10^{-5}$.
 :::
 
 ::: hint exr:qho-breathing
