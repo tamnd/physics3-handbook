@@ -10255,10 +10255,6 @@ symbols:
     macro: 'N_\mathrm{F}'
     meaning: 'the Fresnel number, $b^2/(\lambda L)$'
     volume: E3
-  - latex: 'x'''
-    macro: 'x'''
-    meaning: 'the place across the slit, from its middle'
-    volume: E3
   - latex: '\theta_x'
     macro: '\theta_x'
     meaning: 'the angle of a far point to the side'
@@ -10404,6 +10400,10 @@ symbols:
     macro: "x'"
     meaning: "the position of an event on the $x'$ axis of the frame $S'$"
     volume: R1
+    local:
+      # E3 chapter 10, Diffraction
+      - scope: E3/10-diffraction
+        meaning: 'the place across the slit, from its middle'
   - latex: "u'"
     macro: "u'"
     meaning: "the velocity of a body in the frame $S'$"
