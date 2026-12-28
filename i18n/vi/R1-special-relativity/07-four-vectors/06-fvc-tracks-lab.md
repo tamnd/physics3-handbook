@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: động lượng từ các vết trong buồng bọt"
 source: content/R1-special-relativity/07-four-vectors/06-fvc-tracks-lab.md
-source_hash: "9c646413"
+source_hash: "26d7f97d"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hạt mang điện đi qua buồng bọt để lại trong chất lỏng một dãy bọt nhỏ, và một máy ảnh chụp lại dãy bọt đó. Từ trường uốn dãy bọt thành một cung tròn. Bán kính của cung cho động lượng của hạt, nên một cây thước đặt trên ảnh chụp đo được động lượng. Trong bài thực hành này, em đo các vết trên những ảnh chụp ở CERN năm 1972 đã được công bố cho trường học.
+Một hạt mang điện đi qua buồng bọt để lại trong chất lỏng một dãy bọt nhỏ, và một máy ảnh chụp lại dãy bọt đó. Từ trường uốn dãy bọt thành một cung tròn. Bán kính của cung cho động lượng của hạt, nên một cây thước đặt trên ảnh chụp đo được động lượng. Trong bài thực hành này, bạn đo các vết trên những ảnh chụp ở CERN năm 1972 đã được công bố cho trường học.
 
 ## Bán kính của một vết
 
@@ -24,10 +24,10 @@ $$
 r = \frac{L^2}{8s} + \frac{s}{2} .
 $$ {#eq:fvc-sagitta}
 
-Hình (a) của @fig:fvc-tracks vẽ tam giác vuông này. Hình (b) vẽ ba vết của bài thực hành đúng tỉ lệ. Một vết có động lượng $\qty{24}{GeV}/c$ trông như thẳng, một vết có $\qty{0.46}{GeV}/c$ cong rõ rệt, còn một vết có $\qty{28.5}{MeV}/c$ khép lại thành một vòng tròn nhỏ.
+Hình (a) của @fig:fvc-tracks vẽ tam giác vuông này. Hình (b) vẽ ba vết của bài thực hành đúng tỉ lệ. Một vết có động lượng $\qty{24}{GeV}/c$ trông như thẳng, một vết có $\qty{0.46}{GeV}/c$ cong thành một cung rộng, còn một vết có $\qty{28.5}{MeV}/c$ khép lại thành một vòng tròn nhỏ.
 
 ::: figure fig:fvc-tracks {fig=r1-07-tracks width=1 interactive=fvc-track}
-(a) Một cung bán kính $r$ và một dây cung độ dài $L$. Mũi tên $s$ đi từ trung điểm của dây cung tới cung, còn tâm nằm dưới trung điểm một khoảng $r - s$, nên hai đường nét đứt và nửa dây cung tạo thành một tam giác vuông có các cạnh $r - s$, $L/2$ và $r$. (b) Buồng bọt 2 m của CERN, cao \qty{0.6}{m}, trong từ trường \qty{1.7}{T} hướng ra khỏi trang, vẽ đúng tỉ lệ theo mét. Một proton $p$ của chùm tia, có động lượng $\qty{24}{GeV}/c$, đi vào từ bên trái trên một đường tròn bán kính \qty{47}{m}. Một photon $\gamma$, vẽ nét đứt vì nó không để lại vết, biến thành một positron $e^+$ có động lượng $\qty{0.46}{GeV}/c$, cong xuống trên một đường tròn bán kính \qty{0.9}{m}, và một electron $e^-$ có động lượng $\qty{28.5}{MeV}/c$, cuộn lên trên một đường tròn bán kính \qty{5.6}{cm}.
+(a) Một cung bán kính $r$ và một dây cung độ dài $L$. Mũi tên $s$ đi từ trung điểm của dây cung tới cung, còn tâm nằm dưới trung điểm một khoảng $r - s$. Hai đường nét đứt và nửa dây cung tạo thành một tam giác vuông có các cạnh $r - s$, $L/2$ và $r$. (b) Buồng bọt 2 m của CERN, cao \qty{0.6}{m}, trong từ trường \qty{1.7}{T} hướng ra khỏi trang, vẽ đúng tỉ lệ theo mét. Một proton $p$ của chùm tia, có động lượng $\qty{24}{GeV}/c$, đi vào từ bên trái trên một đường tròn bán kính \qty{47}{m}. Một photon $\gamma$, vẽ nét đứt vì nó không để lại vết, biến thành một positron $e^+$ và một electron $e^-$. Positron, có động lượng $\qty{0.46}{GeV}/c$, cong xuống trên một đường tròn bán kính \qty{0.9}{m}. Electron, có động lượng $\qty{28.5}{MeV}/c$, cuộn lên trên một đường tròn bán kính \qty{5.6}{cm}.
 :::
 
 ::: lab lab:fvc-tracks (Động lượng từ các vết trong buồng bọt) {kind=data data=cern-bubble-1972}
@@ -38,7 +38,7 @@ Hình (a) của @fig:fvc-tracks vẽ tam giác vuông này. Hình (b) vẽ ba v�
 *Các bước.*
 
 1. Mở ảnh của Activity 3 ở trang 6 của phiếu học tập. Một photon đã tạo ra một electron và một positron gần đường xoắn ốc màu xanh lam phía trên. Vết xanh lam phía trên là electron, vết xanh lam phía dưới là positron.
-2. Đo độ dài của các vết chùm tia thẳng dài nhất trên bản in của em. Phiếu học tập coi độ dài đó là \qty{2}{m} của buồng. Chia 2 m cho độ dài đo được để có tỉ lệ.
+2. Đo độ dài của các vết chùm tia thẳng dài nhất trên bản in của bạn. Phiếu học tập coi độ dài đó là \qty{2}{m} của buồng. Chia 2 m cho độ dài đo được để có tỉ lệ.
 3. Đo bán kính của vòng đầu tiên trong đường xoắn ốc của electron, ở chỗ nó bắt đầu.
 4. Trên vết của positron, đánh dấu hai điểm cách nhau xa nhất có thể. Đo dây cung $L$ giữa chúng và mũi tên $s$ ở giữa.
 5. Nhân mỗi độ dài với tỉ lệ. Tìm bán kính của mỗi vết bằng @eq:fvc-sagitta khi cần, và động lượng bằng @eq:fvc-track.
@@ -58,11 +58,11 @@ Cây thước đo các độ dài trên giấy. Tỉ lệ biến chúng thành c
 *Kiểm tra.* Phiếu học tập cho khoảng $\qty{28}{MeV}/c$, với $c$ làm tròn thành $3 \times 10^8$ m/s và bước cuối được làm tròn. Nếu $p = mu$, electron sẽ chuyển động với tốc độ $u = p/m = 28{,}54/0{,}511 = 55{,}9$ lần tốc độ ánh sáng.
 :::
 
-Vậy động lượng làm cong vết là $\gamma_u m u$, và electron chuyển động với tốc độ bằng $1 - 1/(2 \times 55{,}9^2) = 0{,}99984$ lần $c$. Vết của positron thẳng hơn nhiều. Đọc ảnh với cùng tỉ lệ cho một dây cung khoảng \qty{0.38}{m} và một mũi tên khoảng \qty{2.0}{cm}, nên $r = 0{,}38^2/(8 \times 0{,}020) + 0{,}010 = \qty{0.91}{m}$, và $p = 0{,}2998 \times 1{,}7 \times 0{,}91 = \qty{0.46}{GeV}/c$. Giá trị của em có thể lệch hàng chục phần trăm.
+Vậy động lượng làm cong vết là $\gamma_u m u$, và electron chuyển động với tốc độ bằng $1 - 1/(2 \times 55{,}9^2) = 0{,}99984$ lần $c$. Vết của positron thẳng hơn nhiều. Đọc ảnh với cùng tỉ lệ cho một dây cung khoảng \qty{0.38}{m} và một mũi tên khoảng \qty{2.0}{cm}, nên $r = 0{,}38^2/(8 \times 0{,}020) + 0{,}010 = \qty{0.91}{m}$, và $p = 0{,}2998 \times 1{,}7 \times 0{,}91 = \qty{0.46}{GeV}/c$. Giá trị của bạn có thể lệch hàng chục phần trăm.
 
-Sai số lớn, và phần lớn sai số không nằm ở cây thước. Trên bản in, mũi tên của vết positron chỉ khoảng \qty{1.3}{mm}, nên một sai số \qty{0.3}{mm} ở đó làm bán kính thay đổi một phần tư. Tỉ lệ dựa trên giả định rằng các vết dài nhất trải hết chiều dài buồng, và mọi động lượng đều tỉ lệ theo nó. Một vết chúi về phía máy ảnh trông phẳng hơn thực tế, vì ảnh chụp chỉ cho thấy phần động lượng vuông góc với hướng nhìn. Electron còn mất năng lượng trong chất lỏng, nên đường xoắn ốc của nó cuộn dần vào trong, và chỉ vòng đầu tiên cho động lượng lúc ban đầu.
+Sai số lớn, và phần lớn sai số không nằm ở cây thước. Trên bản in, mũi tên của vết positron chỉ khoảng \qty{1.3}{mm}, nên một sai số \qty{0.3}{mm} ở đó làm bán kính thay đổi một phần tư. Tỉ lệ dựa trên giả định rằng các vết dài nhất trải hết chiều dài buồng, và mọi động lượng đều tỉ lệ theo nó. Một vết chúi về phía máy ảnh hoặc ra xa máy ảnh chỉ cho phần động lượng vuông góc với từ trường, nên động lượng toàn phần lớn hơn giá trị bạn đọc được. Electron còn mất năng lượng trong chất lỏng, nên đường xoắn ốc của nó cuộn dần vào trong, và chỉ vòng đầu tiên cho động lượng lúc ban đầu.
 
-Các proton của chùm tia cho thấy giới hạn của phương pháp. Bán kính của chúng là $24/(0{,}2998 \times 1{,}7) = \qty{47}{m}$, và trên \qty{2}{m} của buồng, mũi tên là $2^2/(8 \times 47) = \qty{1.1}{cm}$, chưa tới một milimét trên bản in. Vì thế các vết chùm tia trông như thẳng. Các máy dò lớn như ATLAS uốn các vết trên quãng đường vài mét, để một mũi tên chỉ bằng một phần của milimét vẫn cho động lượng hàng trăm GeV/$c$.
+Các proton của chùm tia cho thấy giới hạn của phương pháp. Bán kính của chúng là $24/(0{,}2998 \times 1{,}7) = \qty{47}{m}$, và trên \qty{2}{m} của buồng, mũi tên là $2^2/(8 \times 47) = \qty{0.0106}{m}$, khoảng \qty{1.1}{cm} và chưa tới một milimét trên bản in. Vì thế các vết chùm tia trông như thẳng. Các máy dò lớn như ATLAS uốn các vết trên quãng đường vài mét, để một mũi tên chỉ bằng một phần của milimét vẫn cho động lượng hàng trăm GeV/$c$.
 
 ::: check chk:fvc-tracks-lab
 1. Hai vết trong cùng một buồng có bán kính \qty{0.1}{m} và \qty{1}{m}. Hạt nào có động lượng lớn hơn, và lớn hơn bao nhiêu lần?

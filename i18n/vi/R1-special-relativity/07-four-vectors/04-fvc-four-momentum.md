@@ -1,7 +1,7 @@
 ---
 title: Động lượng bốn chiều và sự bảo toàn
 source: content/R1-special-relativity/07-four-vectors/04-fvc-four-momentum.md
-source_hash: "913c94d1"
+source_hash: "bebd7b15"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Khi năng lượng tính bằng MeV, động lượng bằng MeV/$c$ và khối 
 ::: example ex:fvc-beam-proton (Một proton của chùm tia)
 *Bài toán.* Năm 1972, máy gia tốc đồng bộ proton của CERN bắn các proton có động lượng $\qty{24}{GeV}/c$ vào một buồng bọt [@woithe2018]. Tìm năng lượng, động năng, hệ số Lorentz và tốc độ của một proton như vậy.
 
-*Lời giải.* Theo @eq:fvc-energy-momentum, tính bằng GeV, $E = \sqrt{24^2 + 0{,}938272^2} = \sqrt{576{,}880354} = \qty{24.0183}{GeV}$. Động năng là $24{,}0183 - 0{,}9383 = \qty{23.0801}{GeV}$. Hệ số Lorentz là $E/mc^2 = 24{,}0183/0{,}938272 = 25{,}598$. Tốc độ suy ra từ hai thành phần, $\beta = pc/E = 24/24{,}0183 = 0{,}999237$.
+*Lời giải.* Theo @eq:fvc-energy-momentum, tính bằng GeV, $E = \sqrt{24^2 + 0{,}938272^2} = \sqrt{576{,}880354} = \qty{24.0183}{GeV}$. Động năng là $24{,}0183 - 0{,}9383 = \qty{23.0801}{GeV}$. Hệ số Lorentz là $E/mc^2 = 24{,}0183/0{,}938272 = 25{,}598$. Tốc độ suy ra từ hai thành phần, $\beta = pc/E = 24/24{,}0183 = 0{,}99924$.
 
 *Kiểm tra.* Khi $pc \gg mc^2$, căn bậc hai gần bằng $pc + (mc^2)^2/2pc = 24 + 0{,}880354/48 = \qty{24.0183}{GeV}$, đúng như trên.
 :::
@@ -83,11 +83,11 @@ $$
 Vậy sự bảo toàn động lượng, khi đòi hỏi ở mọi hệ quy chiếu, kéo theo sự bảo toàn năng lượng. Năng lượng được bảo toàn là toàn bộ $E = \gamma_u mc^2$, kể cả năng lượng nghỉ. Các khối lượng và các động năng không nhất thiết được bảo toàn riêng rẽ. @fig:fvc-decay cho thấy một phân rã trong đó một phần năng lượng nghỉ trở thành động năng.
 
 ::: figure fig:fvc-decay {fig=r1-07-decay width=1}
-Sự phân rã của một kaon trung hoà thành hai pion, trên các trục động lượng theo $x$ và năng lượng, cả hai tính bằng MeV. (a) Trong hệ quy chiếu của kaon, các pion bay ra xa nhau với động lượng $\pm\qty{206.0}{MeV}/c$, và các động lượng bốn chiều của chúng, vẽ nối tiếp nhau, cộng lại thành động lượng bốn chiều của kaon đứng yên, $(0, 497{,}6)$. (b) Trong một hệ quy chiếu mà kaon chuyển động với tốc độ $0{,}6c$, các mũi tên có thành phần mới, $(444{,}1, 465{,}5)$ và $(-70{,}9, 156{,}5)$, và chúng vẫn cộng lại thành động lượng bốn chiều của kaon, $(373{,}2, 622{,}0)$.
+Sự phân rã của một kaon trung hòa thành hai pion, trên các trục động lượng theo $x$ và năng lượng, cả hai tính bằng MeV. (a) Trong hệ quy chiếu của kaon, các pion bay ra xa nhau với động lượng $\pm\qty{206.0}{MeV}/c$, và các động lượng bốn chiều của chúng, vẽ nối tiếp nhau, cộng lại thành động lượng bốn chiều của kaon đứng yên, $(0; 497{,}6)$. (b) Trong một hệ quy chiếu mà kaon chuyển động với tốc độ $0{,}6c$, các mũi tên có thành phần mới, $(444{,}1; 465{,}5)$ và $(-70{,}9; 156{,}5)$, và chúng vẫn cộng lại thành động lượng bốn chiều của kaon, $(373{,}2; 622{,}0)$.
 :::
 
 ::: example ex:fvc-kaon (Một phân rã khi đứng yên)
-*Bài toán.* Một kaon trung hoà đứng yên, có năng lượng nghỉ \qty{497.611}{MeV}, phân rã thành hai pion mang điện, mỗi pion có năng lượng nghỉ \qty{139.570}{MeV} [@navas2024]. Tìm năng lượng, động lượng và động năng của mỗi pion.
+*Bài toán.* Một kaon trung hòa đứng yên, có năng lượng nghỉ \qty{497.611}{MeV}, phân rã thành hai pion mang điện, mỗi pion có năng lượng nghỉ \qty{139.570}{MeV} [@navas2024]. Tìm năng lượng, động lượng và động năng của mỗi pion.
 
 *Lời giải.* Kaon không có động lượng, nên các pion bay ra xa nhau với động lượng bằng nhau và ngược chiều. Động lượng bằng nhau và khối lượng bằng nhau cho năng lượng bằng nhau, theo @eq:fvc-energy-momentum. Các năng lượng cộng lại bằng năng lượng của kaon, nên mỗi pion có $E = 497{,}611/2 = \qty{248.806}{MeV}$. Động lượng của nó là
 

@@ -42,7 +42,11 @@ phbFigure("fvc-track", (function () {
       for (k = 0; k <= 200; k++) {
         x = xe * k / 200;
         y = Y_IN - m.r + Math.sqrt(Math.max(0, m.r * m.r - x * x));
-        if (y < 0) { break; }
+        if (y < 0) {                                          // end on the floor, where the circle meets y = 0
+          x = Math.sqrt(m.r * m.r - (m.r - Y_IN) * (m.r - Y_IN));
+          pts.push(f(px(x)) + "," + f(py(0)));
+          break;
+        }
         pts.push(f(px(x)) + "," + f(py(y)));
       }
       out.push('<polyline class="path" fill="none" points="' + pts.join(" ") + '"/>');

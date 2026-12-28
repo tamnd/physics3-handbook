@@ -1,9 +1,9 @@
 source: content/R1-special-relativity/07-four-vectors/chapter.yaml
-source_hash: "27d0bdfd"
+source_hash: "c9771dba"
 translator: agent
 reviewed_by: ""
 title: Vectơ bốn chiều
-budget: 24
+budget: 30
 concepts: [four-vector, minkowski-metric, lorentz-invariant, four-velocity, four-momentum]
 figures: [r1-07-opening, r1-07-components, r1-07-orthogonal, r1-07-hyperbola, r1-07-decay, r1-07-tracks]
 sources: [poincare1906, minkowski1909, einstein1916, glaser1952, woithe2018, navas2024, taylor1992, rindler1991, french1968, morin2017]

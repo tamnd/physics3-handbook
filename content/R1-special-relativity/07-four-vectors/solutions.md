@@ -164,11 +164,11 @@ The energy is the rest energy plus the kinetic energy, $E = 0.511 + 1.000 = \qty
 :::
 
 ::: answer exr:fvc-boost-momentum
-(a) $E' = \qty{1016.46}{MeV}$, $p'c = \qty{-390.95}{MeV}$. (b) \qty{938.27}{MeV}. (c) $-0.3846c$.
+(a) $E' = \qty{1016.47}{MeV}$, $p'c = \qty{-390.95}{MeV}$. (b) \qty{938.28}{MeV}. (c) $-0.3846c$.
 :::
 
 ::: solution exr:fvc-boost-momentum
-(a) At $0.8c$, $\gamma = 5/3$. The boost of @eq:fvc-boost acts on $(E/c, p)$ as on $(ct, x)$. So $E' = \tfrac{5}{3}(1172.84 - 0.8 \times 703.70) = \tfrac{5}{3} \times 609.88 = \qty{1016.46}{MeV}$ and $p'c = \tfrac{5}{3}(703.70 - 0.8 \times 1172.84) = \tfrac{5}{3} \times (-234.57) = \qty{-390.95}{MeV}$. (b) $1016.46^2 - 390.95^2 = 1\,033\,191 - 152\,842 = 880\,349$, whose root is \qty{938.27}{MeV}. (c) The velocity is $p'c^2/E'$, so $\beta' = -390.95/1016.46 = -0.3846$. In @eq:lrt-add put $u' = 0.6c$ and $v = -0.8c$, the velocity of $S$ in the new frame. It gives $(0.6 - 0.8)/(1 - 0.48) = -0.2/0.52 = -0.3846$, the same.
+(a) At $0.8c$, $\gamma = 5/3$. The boost of @eq:fvc-boost acts on $(E/c, p)$ as on $(ct, x)$. So $E' = \tfrac{5}{3}(1172.84 - 0.8 \times 703.70) = \tfrac{5}{3} \times 609.88 = \qty{1016.47}{MeV}$ and $p'c = \tfrac{5}{3}(703.70 - 0.8 \times 1172.84) = \tfrac{5}{3} \times (-234.57) = \qty{-390.95}{MeV}$. (b) $1016.47^2 - 390.95^2 = 1\,033\,211 - 152\,842 = 880\,369$, whose root is \qty{938.28}{MeV}, the rest energy \qty{938.272}{MeV} to the rounding of the components. (c) The velocity is $p'c^2/E'$, so $\beta' = -390.95/1016.47 = -0.3846$. In @eq:lrt-add put $u' = 0.6c$ and $v = -0.8c$, the velocity of $S$ in the new frame. It gives $(0.6 - 0.8)/(1 - 0.48) = -0.2/0.52 = -0.3846$, the same.
 :::
 
 ::: answer exr:fvc-photon-pair
@@ -212,7 +212,7 @@ At $0.8c$, $\gamma = 5/3$, and at $0.6c$, $\gamma = 1.25$. So $U_A = \tfrac{5}{3
 :::
 
 ::: solution exr:fvc-muon-track
-(a) By @eq:fvc-track, $r = p/(0.2998\,B) = 1/(0.2998 \times 2) = \qty{1.668}{m}$. (b) Solve $(r - s)^2 + (L/2)^2 = r^2$ for $s$: $s = r - \sqrt{r^2 - L^2/4} = 1.6678 - \sqrt{2.7815 - 0.25} = 1.6678 - 1.5911 = \qty{0.0767}{m}$. The first term of @eq:fvc-sagitta, $L^2/8r = \qty{0.0750}{m}$, is close to it. (c) $p/mc = 1000/105.66 = 9.464$, so $\gamma = \sqrt{1 + 9.464^2} = 9.517$ and $\beta = 9.464/9.517 = 0.99446$.
+(a) By @eq:fvc-track, $r = p/(0.2998\,B) = 1/(0.2998 \times 2) = \qty{1.668}{m}$. (b) Solve $(r - s)^2 + (L/2)^2 = r^2$ for $s$: $s = r - \sqrt{r^2 - L^2/4} = 1.6678 - \sqrt{2.7815 - 0.25} = 1.6678 - 1.5911 = \qty{0.0767}{m}$. The first term of @eq:fvc-sagitta, $L^2/8r = \qty{0.0750}{m}$, is close to it. (c) $p/mc = 1000/105.66 = 9.4643$, so $\gamma = \sqrt{1 + 9.4643^2} = 9.5170$ and $\beta = 9.4643/9.5170 = 0.99446$.
 :::
 
 ::: answer exr:fvc-beam-sagitta

@@ -55,7 +55,7 @@ With energies in MeV, momenta in MeV/$c$ and masses in MeV/$c^2$, the factors of
 ::: example ex:fvc-beam-proton (A proton of the beam)
 *Problem.* In 1972 the proton synchrotron of CERN sent protons of momentum $\qty{24}{GeV}/c$ into a bubble chamber [@woithe2018]. Find the energy, the kinetic energy, the Lorentz factor and the speed of such a proton.
 
-*Solution.* By @eq:fvc-energy-momentum, in GeV, $E = \sqrt{24^2 + 0.938272^2} = \sqrt{576.880354} = \qty{24.0183}{GeV}$. The kinetic energy is $24.0183 - 0.9383 = \qty{23.0801}{GeV}$. The Lorentz factor is $E/mc^2 = 24.0183/0.938272 = 25.598$. The speed follows from the two components, $\beta = pc/E = 24/24.0183 = 0.999237$.
+*Solution.* By @eq:fvc-energy-momentum, in GeV, $E = \sqrt{24^2 + 0.938272^2} = \sqrt{576.880354} = \qty{24.0183}{GeV}$. The kinetic energy is $24.0183 - 0.9383 = \qty{23.0801}{GeV}$. The Lorentz factor is $E/mc^2 = 24.0183/0.938272 = 25.598$. The speed follows from the two components, $\beta = pc/E = 24/24.0183 = 0.99924$.
 
 *Check.* For $pc \gg mc^2$ the root is close to $pc + (mc^2)^2/2pc = 24 + 0.880354/48 = \qty{24.0183}{GeV}$, the same.
 :::

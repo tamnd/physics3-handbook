@@ -81,7 +81,7 @@ Trong hệ quy chiếu của Trái Đất, tàu A bay với tốc độ $0{,}8c$
 :::
 
 ::: exercise exr:fvc-two-photons {level=2 kind=computation}
-Một pion trung hoà, có năng lượng nghỉ \qty{134.977}{MeV} [@navas2024], phân rã khi đang bay thành hai photon có năng lượng \qty{100}{MeV} và \qty{300}{MeV}. (a) Dùng @eq:fvc-pair-mass để tìm góc giữa hai photon. (b) Năng lượng của pion bằng bao nhiêu?
+Một pion trung hòa, có năng lượng nghỉ \qty{134.977}{MeV} [@navas2024], phân rã khi đang bay thành hai photon có năng lượng \qty{100}{MeV} và \qty{300}{MeV}. (a) Dùng @eq:fvc-pair-mass để tìm góc giữa hai photon. (b) Năng lượng của pion bằng bao nhiêu?
 :::
 
 ## Các vết

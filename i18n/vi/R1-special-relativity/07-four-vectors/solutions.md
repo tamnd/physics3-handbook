@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/07-four-vectors/solutions.md
-source_hash: "16ff5d32"
+source_hash: "c83e5473"
 translator: agent
 reviewed_by: ""
 ---
@@ -168,11 +168,11 @@ Năng lượng bằng năng lượng nghỉ cộng động năng, $E = 0{,}511 +
 :::
 
 ::: answer exr:fvc-boost-momentum
-(a) $E' = \qty{1016.46}{MeV}$, $p'c = \qty{-390.95}{MeV}$. (b) \qty{938.27}{MeV}. (c) $-0{,}3846c$.
+(a) $E' = \qty{1016.47}{MeV}$, $p'c = \qty{-390.95}{MeV}$. (b) \qty{938.28}{MeV}. (c) $-0{,}3846c$.
 :::
 
 ::: solution exr:fvc-boost-momentum
-(a) Ở $0{,}8c$, $\gamma = 5/3$. Phép chuyển hệ của @eq:fvc-boost tác dụng lên $(E/c, p)$ như lên $(ct, x)$. Vậy $E' = \tfrac{5}{3}(1172{,}84 - 0{,}8 \times 703{,}70) = \tfrac{5}{3} \times 609{,}88 = \qty{1016.46}{MeV}$ và $p'c = \tfrac{5}{3}(703{,}70 - 0{,}8 \times 1172{,}84) = \tfrac{5}{3} \times (-234{,}57) = \qty{-390.95}{MeV}$. (b) $1016{,}46^2 - 390{,}95^2 = 1\,033\,191 - 152\,842 = 880\,349$, căn bậc hai của số này là \qty{938.27}{MeV}. (c) Vận tốc là $p'c^2/E'$, nên $\beta' = -390{,}95/1016{,}46 = -0{,}3846$. Trong @eq:lrt-add, đặt $u' = 0{,}6c$ và $v = -0{,}8c$, vận tốc của $S$ trong hệ quy chiếu mới. Công thức cho $(0{,}6 - 0{,}8)/(1 - 0{,}48) = -0{,}2/0{,}52 = -0{,}3846$, cùng kết quả.
+(a) Ở $0{,}8c$, $\gamma = 5/3$. Phép chuyển hệ của @eq:fvc-boost tác dụng lên $(E/c, p)$ như lên $(ct, x)$. Vậy $E' = \tfrac{5}{3}(1172{,}84 - 0{,}8 \times 703{,}70) = \tfrac{5}{3} \times 609{,}88 = \qty{1016.47}{MeV}$ và $p'c = \tfrac{5}{3}(703{,}70 - 0{,}8 \times 1172{,}84) = \tfrac{5}{3} \times (-234{,}57) = \qty{-390.95}{MeV}$. (b) $1016{,}47^2 - 390{,}95^2 = 1\,033\,211 - 152\,842 = 880\,369$, căn bậc hai của số này là \qty{938.28}{MeV}, bằng năng lượng nghỉ \qty{938.272}{MeV} trong phạm vi làm tròn các thành phần. (c) Vận tốc là $p'c^2/E'$, nên $\beta' = -390{,}95/1016{,}47 = -0{,}3846$. Trong @eq:lrt-add, đặt $u' = 0{,}6c$ và $v = -0{,}8c$, vận tốc của $S$ trong hệ quy chiếu mới. Công thức cho $(0{,}6 - 0{,}8)/(1 - 0{,}48) = -0{,}2/0{,}52 = -0{,}3846$, cùng kết quả.
 :::
 
 ::: answer exr:fvc-photon-pair
@@ -216,7 +216,7 @@ $U_A \cdot U_B = 2{,}0833\,c^2$, nên B chuyển động với tốc độ $0{,}
 :::
 
 ::: solution exr:fvc-muon-track
-(a) Theo @eq:fvc-track, $r = p/(0{,}2998\,B) = 1/(0{,}2998 \times 2) = \qty{1.668}{m}$. (b) Giải $(r - s)^2 + (L/2)^2 = r^2$ theo $s$: $s = r - \sqrt{r^2 - L^2/4} = 1{,}6678 - \sqrt{2{,}7815 - 0{,}25} = 1{,}6678 - 1{,}5911 = \qty{0.0767}{m}$. Số hạng đầu của @eq:fvc-sagitta, $L^2/8r = \qty{0.0750}{m}$, gần với giá trị này. (c) $p/mc = 1000/105{,}66 = 9{,}464$, nên $\gamma = \sqrt{1 + 9{,}464^2} = 9{,}517$ và $\beta = 9{,}464/9{,}517 = 0{,}99446$.
+(a) Theo @eq:fvc-track, $r = p/(0{,}2998\,B) = 1/(0{,}2998 \times 2) = \qty{1.668}{m}$. (b) Giải $(r - s)^2 + (L/2)^2 = r^2$ theo $s$: $s = r - \sqrt{r^2 - L^2/4} = 1{,}6678 - \sqrt{2{,}7815 - 0{,}25} = 1{,}6678 - 1{,}5911 = \qty{0.0767}{m}$. Số hạng đầu của @eq:fvc-sagitta, $L^2/8r = \qty{0.0750}{m}$, gần với giá trị này. (c) $p/mc = 1000/105{,}66 = 9{,}4643$, nên $\gamma = \sqrt{1 + 9{,}4643^2} = 9{,}5170$ và $\beta = 9{,}4643/9{,}5170 = 0{,}99446$.
 :::
 
 ::: answer exr:fvc-beam-sagitta

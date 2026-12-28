@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Có sáu [quan niệm sai về vectơ bốn chiều]{.idx key="misconceptions!about four-vectors"} thường gặp. Mỗi quan niệm dưới đây đi kèm với bằng chứng bác bỏ nó.
 
-::: misconception mis:fvc-time-coordinate (Thành phần thời gian là một toạ độ nữa, giống các toạ độ khác)
+::: misconception mis:fvc-time-coordinate (Thành phần thời gian là một tọa độ nữa, giống các tọa độ khác)
 Thành phần thời gian đi vào tích vô hướng với dấu ngược với các thành phần không gian (@eq:fvc-scalar). Dấu đó làm cho chuẩn của một vectơ bốn chiều dương, bằng không hoặc âm, và nó chia không thời gian thành phần trong và phần ngoài của nón ánh sáng (@sec:fvc-scalar-product). Một phép quay các trục không gian không bao giờ trộn một vectơ bốn chiều thuộc kiểu thời gian với một vectơ thuộc kiểu không gian, và một phép chuyển hệ cũng vậy.
 :::
 
