@@ -177,6 +177,30 @@ HLF_LAST = (0.25 + 0) / 2 * 0.25 / (0.5 * 1.0)   # the last quarter of the time,
 assert HLF_FIRST / HLF_SECOND == 3 and HLF_LAST == 1 / 16
 
 
+# ------------------------------------------------------------------------------------------- printed in the solutions
+# the steps that the solutions print, with the rounded numbers they show
+assert s(0.283 * 57.30, ".1f") == "16.2" and s(6 * 57.30, ".1f") == "343.8" and s(180 / math.pi, ".2f") == "57.30"
+assert s(MW_TRUE * MW_R / MW_R_WORN, ".1f") == "51.3" and s(MW_R / MW_R_WORN, ".3f") == "1.026"
+assert s(75.5 / TAU, ".1f") == "12.0"
+assert s(abs(DRM_W), ".2f") == "146.61" and s(146.61 * DRM_R, ".1f") == "36.7" and s(5.24 * DRM_R, ".2f") == "1.31"
+assert s(OMEGA_E / ORB_W, ".0f") == "366" and s(1.991e-7 * 1.50e11, ".2e") == "2.99e+04" and s(2.99e4 / 465, ".0f") == "64"
+assert s(0.0172 / 7.292e-5, ".0f") == "236" and s(TAU * 1.5e11, ".0e") == "9e+11"
+# exr:rot-potter, to the two figures of the data, and its printed steps
+assert s(POT_W, ".3f") == "9.425" and s(POT_A, ".3f") == "2.356" and s(POT_TH, ".2f") == "18.85"
+assert s(POT_W, ".1f") == "9.4" and s(POT_A, ".1f") == "2.4" and s(POT_TH, ".0f") == "19" and s(POT_TH / TAU, ".1f") == "3.0"
+assert s(POT_W * POT_R, ".3f") == "1.414" and s(POT_W * POT_R, ".1f") == "1.4" and s(POT_A * POT_R, ".2f") == "0.35"
+assert s(1.414 / 4.0, ".2f") == "0.35" and s(2.356 * 0.15, ".2f") == "0.35" and s(0.75 * 4.0, ".1f") == "3.0"
+# exr:rot-centrifuge
+assert s(CEN_W0, ".1f") == "628.3" and s(CEN_A, ".2f") == "-62.83" and s(CEN_W0 / TAU, ".0f") == "100"
+assert s(628.3 * 0.080, ".1f") == "50.3" and s(-62.83 * 0.080, ".2f") == "-5.03" and s(2 * 3141.6 / 10.0, ".1f") == "628.3" and s(CEN_TH, ".1f") == "3141.6"
+# exr:rot-spin-data: the printed fit
+assert s(SPN_W0, ".2f") == "12.02" and s(SPN_A, ".3f") == "-0.457" and s(SPN_STOP, ".1f") == "26.3"
+assert s(12.02 / 0.457, ".1f") == "26.3" and s(0.5 * 12.02 * 26.3, ".0f") == "158"
+assert [s(SPN_W[i] - SPN_W[i + 1], ".1f") for i in range(5)] == ["1.1", "0.8", "0.9", "1.0", "0.8"]
+# exr:rot-half-stop: the fan at 6.0 s
+assert s(FAN_W0 + FAN_A * 6.0, ".1f") == "31.4" and s(0.5 * 31.4 * 2.0 / TAU, ".1f") == "5.0"
+
+
 if __name__ == "__main__":
     print(f"both-ways  0.524 4.71 rad, 14.3 286 deg, left {BTH_LEFT:.4f} rad = {math.degrees(BTH_LEFT):.2f} deg")
     print(f"meas-wheel turn {MW_TURN:.5f} m, hall {MW_THETA:.2f} rad = {MW_TURNS:.3f} turns, worn {MW_TURNS_WORN:.3f} turns reads {MW_READ:.3f} m")
