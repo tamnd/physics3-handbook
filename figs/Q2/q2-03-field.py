@@ -43,7 +43,7 @@ def field(a, b):
     h.axes(r"\mathcal{E}", "e^{-G}", "V/nm", "", xticks=[0, 2, 4, 6, 8], yticks=ticks,
            yticklabels=["10^{-18}", "10^{-12}", "10^{-6}", "1"], over=(0.12, 0.1))
     lo = g_field(1) / (18 * math.log(10))
-    h.curve(lambda f: -g_field(f) / math.log(10), x=(lo, 8), n=200, color="accent")
+    h.curve(lambda f: -g_field(f) / math.log(10), x0=lo, x1=8, n=200, color="accent")
     for f in (2, 4):
         b.point(h(f, -g_field(f) / math.log(10)), color="accent", r=2.6)
     a.caption, b.caption = "the barrier", "the Gamow factor"

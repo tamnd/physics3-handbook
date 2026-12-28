@@ -22,10 +22,10 @@ ALT = ("Four graphs of the density above each other, for x from minus 14 to 14 n
        "24 a large hill is on its way back at minus 8 and a small one goes on at plus 8.")
 
 
-@figure("q2-03-packet", size=(FULL, 4.2), alt=ALT)
+@figure("q2-03-packet", size=(FULL, 3.6), alt=ALT)
 def packet(c):
     for n, t in enumerate(TIMES):
-        g = ph.Frame(c, (-14, 14), (0, 0.8), box=(0, (3 - n) * 1.95, 9.4, (3 - n) * 1.95 + 1.55))
+        g = ph.Frame(c, (-14, 14), (0, 0.8), box=(0, (3 - n) * 1.7, 9.4, (3 - n) * 1.7 + 1.3))
         c.region([g(0, 0), g(0.3, 0), g(0.3, 0.8), g(0, 0.8)], color="muted", k=0.6)
         if n == 3:
             g.axes("x", r"|\psi|^2", "nm", r"nm^{-1}", xticks=[-10, -5, 0, 5, 10], yticks=[0, 0.4, 0.8],
