@@ -63,7 +63,7 @@ Gặp một bức tường như thế, sóng cư xử ra sao? Gần tâm, hàng 
 Từ @eq:agm-radial chỉ còn lại $u'' = l(l + 1)\,u/r^2$. Hãy thử một luỹ thừa, $u = r^s$. Khi đó $s(s - 1) = l(l + 1)$. Một nghiệm là $s = l + 1$, nghiệm kia là $s = -l$.
 
 Nếu $l \ge 1$ thì nghiệm thứ hai ra vô cùng ở tâm, nên bị loại. Với $l = 0$ nó là một hằng số, và như thế thì trái với quy tắc $u(0) = 0$. Vậy
-$$ u \propto r^{\,l + 1} , \qquad \psi \propto r^{\,l}\;Y_l^{m_l} \qquad \text{khi } r \text{ nhỏ} . $$ {#eq:agm-near-centre}
+$$ u \propto r^{\,l + 1} , \qquad \psi \propto r^{\,l}\;Y_l^{m_l} \qquad \text{với các giá trị nhỏ của } r . $$ {#eq:agm-near-centre}
 :::
 
 $l$ càng lớn thì lúc đầu hàm càng nằm sát số không, @fig:agm-near-centre. Chỉ các trạng thái có $l = 0$ mới có mật độ ở ngay tại tâm. Ở mọi trạng thái khác, bạn không bao giờ gặp hạt ở đó. Điều này có một hệ quả thật. Trong nguyên tử, các electron có $l = 0$ chạm đến hạt nhân, và chúng cảm thấy kích thước cũng như từ tính của nó. Các electron khác thì hầu như không.
