@@ -6289,6 +6289,16 @@ entries:
     home: Q2
     source: university textbooks
     note: whether a state keeps or changes its sign in the mirror x to minus x
+  - en: tunnel splitting
+    vi: độ tách đường hầm
+    home: Q2
+    source: university textbooks
+    note: the difference of the two energies that one level of a well becomes when two equal wells stand side by side
+  - en: quantum well
+    vi: giếng lượng tử
+    home: Q2
+    source: university textbooks
+    note: a crystal layer so thin that the electrons in it have separate energies across the layer
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

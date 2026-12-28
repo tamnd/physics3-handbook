@@ -103,3 +103,75 @@ Slow neutrons bounce on a polished glass plate as a ball bounces on a floor. Abo
 ::: figure fig:sst-ex-neutron {fig=q2-02-ex-neutron width=0.8}
 The potential energy of a neutron above a hard plate, and the energy of the lowest state.
 :::
+
+## Any well with a matrix
+
+::: exercise exr:sst-three-points (Three points) {level=1 kind=computation}
+Take the box of $\qty{1.0}{nm}$ with only three points inside it, so $h = \qty{0.25}{nm}$. (a) Find $\varepsilon$ for an electron. (b) Write the matrix. (c) The even states have the values $(u, v, u)$. Find the two even levels. (d) Which level belongs to $(1, 0, -1)$? (e) Compare the three levels with the real ones, 0.376, 1.504 and $\qty{3.384}{eV}$.
+:::
+
+::: exercise exr:sst-grid-test (Trust in digits) {level=2 kind=data}
+The potential $U = F|x|$ with $F = \qty{10}{eV/nm}$ looks like the letter V, @fig:sst-ex-vee. For an electron the program gives these values of $E_1$: $\qty{1.5882}{eV}$ with $h = \qty{0.02}{nm}$, then $\qty{1.5905}{eV}$ with $\qty{0.01}{nm}$, and $\qty{1.5910}{eV}$ with $\qty{0.005}{nm}$. (a) Do the errors fall with $h$ or with $h^2$? (b) Estimate the value for a step of zero. (c) Where are the turning points of the first state? (d) Combine $F$ and $\hbar^2/2m$ to an energy. (e) Use (d) to find $E_1$ for a slope that is 8 times steeper, without the program.
+:::
+
+::: figure fig:sst-ex-vee {fig=q2-02-ex-vee width=0.8}
+The potential of @exr:sst-grid-test with its first three states.
+:::
+
+::: exercise exr:sst-spring-steps (A spring in the program) {level=2 kind=data}
+A student puts $U_j = Kx_j^2$ into the list `u`. For an electron and $K = \qty{5}{eV/nm^2}$ the program gives the levels 0.4364, 1.3092, 2.1819 and $\qty{3.0545}{eV}$. For $K = \qty{20}{eV/nm^2}$ it gives 0.873, 2.619, 4.364 and $\qty{6.110}{eV}$. (a) What do you notice in the first list? (b) How does the distance between two levels depend on $K$? (c) A ball on this spring swings with $\omega = \sqrt{2K/m}$. Compare $\hbar\omega$ with the distance for $K = \qty{5}{eV/nm^2}$. (d) An electron starts in any sum of these states. When is its density the same as at the start?
+:::
+
+::: exercise exr:sst-chain (All the levels of a grid) {level=3 kind=derivation}
+A box of the width $a$ has $N$ points inside, so $a = (N + 1)h$. (a) Show that $\psi_j = \sin(jkh)$ solves @eq:sst-grid with $U = 0$, and find $E(k)$. (b) Which $k$ fit the box? How many different states are there? (c) Derive @eq:sst-grid-error from your $E(k)$. (d) What is the largest energy that a grid can have? Which wave does it belong to? (e) A particle without a grid has levels up to any energy. What does the program do with a state whose half wave is shorter than $h$?
+:::
+
+## Two wells side by side
+
+::: exercise exr:sst-read-split (Read a splitting) {level=1 kind=data}
+Two wells of $\qty{0.4}{nm}$ and $\qty{5}{eV}$ stand next to each other. @fig:sst-ex-split shows the splitting $\Delta$ of the lowest pair for four barriers. One well has the level $\qty{1.11}{eV}$. (a) Read $\Delta$ for the barriers of 0.2 and $\qty{0.5}{nm}$. (b) Find $\kappa$ from these two values. (c) Compare it with the $\kappa$ that follows from the level. (d) Predict $\Delta$ for a barrier of $\qty{0.6}{nm}$. (e) How long does an electron need there for the way over?
+:::
+
+::: figure fig:sst-ex-split {fig=q2-02-ex-split width=0.8}
+The splitting of the lowest pair for two wells of $\qty{0.4}{nm}$ and $\qty{5}{eV}$, on a logarithmic scale.
+:::
+
+::: exercise exr:sst-nd3 (Heavier hydrogen) {level=1 kind=computation}
+In $\mathrm{ND_3}$ each hydrogen atom of ammonia is replaced by deuterium. The line lies near $\qty{1.6}{GHz}$ and not near $\qty{23.87}{GHz}$. (a) Find the splitting. (b) Find the time for the way over. (c) The potential energy is the same in both molecules, because it comes from the electrons and the charges. Why is the splitting so much smaller?
+:::
+
+::: exercise exr:sst-warm (A warm gas on two steps) {level=2 kind=context}
+In a gas of the temperature $T$, the numbers of molecules on two levels have the ratio $e^{-\Delta/k_\mathrm{B}T}$. (a) Compare $k_\mathrm{B}T$ at $\qty{300}{K}$ with the splitting of ammonia. (b) Of 1000 molecules in the lower state, how many partners are there in the upper one? (c) A wave of $\qty{23.87}{GHz}$ lifts a molecule from the lower state, or it brings one down from the upper state. Both are equally probable. Which part of the molecules in the pair is of use for the absorption? (d) What would the wave do in a gas in which most of the molecules are in the upper state?
+:::
+
+::: exercise exr:sst-three-wells (Three in a row) {level=3 kind=derivation}
+Three equal wells stand in a row, @fig:sst-ex-three. In a simple model a state is given by its amplitudes $u$, $v$, $w$ in the three wells. One well has the level $E_1$. Each barrier joins two neighbours. For two wells the model must give the levels $E_1 \mp \Delta/2$. (a) Show that the matrix $\begin{pmatrix} E_1 & -\Delta/2 \\ -\Delta/2 & E_1 \end{pmatrix}$ does this. (b) Write the matrix for three wells. (c) Find its levels and states. Use the mirror. (d) For three wells of $\qty{0.5}{nm}$ and $\qty{10}{eV}$ with barriers of $\qty{0.2}{nm}$ the program gives 0.9374, 0.9605 and $\qty{0.9839}{eV}$. Compare with your model. (e) In a crystal there are $10^8$ wells in a row. What do you expect for the levels?
+:::
+
+::: figure fig:sst-ex-three {fig=q2-02-ex-three width=0.8}
+The three wells of @exr:sst-three-wells, with the amplitudes $u$, $v$ and $w$ of the bumps.
+:::
+
+## Wells made of crystal
+
+::: exercise exr:sst-layer (Order a colour) {level=1 kind=data}
+@fig:sst-ex-thickness shows the energy of the first line of a GaAs layer at $\qty{2}{K}$. (a) A maker wants light of $\qty{780}{nm}$. Find the energy of its photons, and read the thickness of the layer. (b) One sheet of atoms more makes the layer $\qty{0.28}{nm}$ thicker. About how much does the wavelength change? (c) Can a GaAs layer give a first line at $\qty{850}{nm}$?
+:::
+
+::: figure fig:sst-ex-thickness {fig=q2-02-ex-thickness width=0.8}
+The photon energy of the first line against the thickness of the layer, from @eq:sst-photon. Dashed: the energy that a thick crystal needs.
+:::
+
+::: exercise exr:sst-one-level (One level for the electron) {level=2 kind=computation}
+An electron in a GaAs layer has the mass $0.067\,m_\mathrm{e}$ and the depth $\qty{0.155}{eV}$. For the hole the values are $0.38\,m_\mathrm{e}$ and $\qty{0.095}{eV}$. (a) Below which thickness has the electron only one bound state? (b) How many states has the hole at this thickness? (c) How many lines do you expect from such a layer? (d) Why can no thickness remove the last level?
+:::
+
+::: exercise exr:sst-grain (A grain that shines) {level=2 kind=context}
+A tiny cube of the crystal cadmium selenide holds an electron and a hole in all three directions. Each direction adds the energy of a box with hard walls. The gap is $E_\mathrm{g} = \qty{1.74}{eV}$, and the masses are $0.13\,m_\mathrm{e}$ and $0.45\,m_\mathrm{e}$. (a) Show that the lowest photon energy is $E_\mathrm{g} + C/L^2$ for a cube of the side $L$, with $C = \qty{11.2}{eV.nm^2}$. (b) Which $L$ gives red light of $\qty{620}{nm}$? Which gives blue light of $\qty{480}{nm}$? (c) The grains of a real batch differ in size by 5 percent. How much does the wavelength of the blue light differ? (d) Real walls have a finite height. Must a real grain be larger or smaller than your result, for the same colour?
+:::
+
+## Lab: two pipes that share a sound
+
+::: exercise exr:sst-find-hole (Find the hole) {level=2 kind=data}
+A friend joins two closed pipes of $\qty{250}{mm}$ through a washer and does not tell you the size of the hole. The inner diameter of the pipes is $\qty{36.4}{mm}$, the washer is $\qty{1.5}{mm}$ thick, and $v = \qty{343}{m/s}$. You find peaks at 686 and $\qty{853}{Hz}$. (a) Which peak tells you nothing about the hole? What can you check with it? (b) Find $k$ and $kL$ for the other peak. (c) Find $A/l$ from @eq:sst-lab-hole. (d) The friend owns washers with holes of 6, 7, 8 and $\qty{9}{mm}$. Which one is it? Use $l = \qty{1.5}{mm} + 1.7\,r\,(1 - 1.25\,r/R)$.
+:::
