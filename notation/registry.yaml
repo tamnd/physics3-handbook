@@ -232,6 +232,9 @@ symbols:
       # R1 Special Relativity, chapter 1
       - scope: R1/01-the-problem
         meaning: 'the shift of the fringes, in fringes'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the number of slits of a grating'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -389,6 +392,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the number of reflections inside a drop
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the wavenumber, $2\pi/\lambda$'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -716,6 +722,9 @@ symbols:
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the angle of launch above the horizontal'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the angle of a plane wave, or of a far point, from the axis'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -833,6 +842,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the inner resistance of the cell'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the distance from a point of the mask to a point of the focal plane'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -931,6 +943,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the temperature of the air
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the Fourier transform of the transmission of a mask'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -1103,6 +1118,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the distance of the card from the centre of the glass
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the period of a grating, or the distance between the centres of two slits'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1154,6 +1172,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the intensity of the beam at the detector'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the irradiance of the pattern'
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -1235,6 +1256,9 @@ symbols:
       # R1 Special Relativity, chapter 1
       - scope: R1/01-the-problem
         meaning: 'the velocity of a body after a collision'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the radius of a Gaussian beam, where its irradiance falls to $1/e^2$'
   - latex: 't'
     meaning: time
     volume: E1
@@ -1269,6 +1293,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the exposure time'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the transmission of a mask'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -1340,6 +1367,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the scale height of the air
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the transform of the row of spikes'
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1477,6 +1507,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 5
       - scope: S15/05-power-and-efficiency
         meaning: 'the mass of the pupil, in kilograms (kg)'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the order of a dot or of a fringe'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1650,6 +1683,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the number of coins that show heads'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the index of the glass of a lens, or the order of a dot of a mesh upwards'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1906,6 +1942,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 2
       - scope: M3/02-the-lagrangian
         meaning: 'the Lagrange multiplier of a constraint $f = 0$'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the wavelength of the light'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -2100,6 +2139,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the number of substances in the phase rule'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'a constant factor of the far field'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -2378,6 +2420,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the distance between the mirrors of a cavity'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the distance from the mask to a wall'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -2840,6 +2885,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the surplus of heads over one half'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the factor by which a mask is made wider'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2894,6 +2942,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the logarithm of x'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the distance from the axis to the side, on a wall or in a focal plane'
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -2986,6 +3037,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the intensity before the absorber, or the current at $t = 0$'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the irradiance at the centre of the pattern'
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -3387,6 +3441,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the fraction of the irradiance that a sheet passes along its axis'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the transform of one opening'
   - latex: 'L_1'
     macro: 'L_1'
     meaning: 'the length 1 m'
@@ -3845,6 +3902,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 2
       - scope: M3/02-the-lagrangian
         meaning: 'the difference $\theta_1 - \theta_2$ of the angles of a double pendulum'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the thickness of a lens at the distance $\rho$ from its axis'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -4114,6 +4174,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the distance of the coin from the touching edge
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the distance by which a mask moves sideways'
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -4206,6 +4269,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the energy of one molecule'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the field far away, or in the focal plane of a lens'
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -4756,6 +4822,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the power of the green line of a metamer
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the width of a slit, or the side of a square hole'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -4912,6 +4981,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the logarithm of y'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the distance from the axis upwards, on a wall'
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -5075,6 +5147,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the height of the Sun above the horizon
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'a row of narrow spikes, one at the place of each copy'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -5122,6 +5197,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the length of a wire
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'an extra optical path'
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -5269,6 +5347,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 5
       - scope: S15/05-power-and-efficiency
         meaning: 'the drag factor of a car, in kilograms per metre (kg/m)'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the half-width of a mask'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -5593,6 +5674,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the width of a rectangular hole'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the width of a rectangular hole'
   - latex: 'a_y'
     macro: 'a_y'
     meaning: the component of a vector along y
@@ -5604,6 +5688,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: acceleration along the axis y; a_y = -g in free fall
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the height of a rectangular hole'
   - latex: 'a_z'
     macro: 'a_z'
     meaning: the component of a vector along z
@@ -5900,6 +5987,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the Gibbs energy, $H - TS$'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the transform of the profile of a Gaussian beam'
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -5947,6 +6037,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the walk-off angle'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the distance from the axis of a lens'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -6313,6 +6406,9 @@ symbols:
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the range of a projectile on level ground'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the radius of a curved face of a lens'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -6720,6 +6816,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the distribution of the speeds'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the focal length of a lens'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -7337,6 +7436,9 @@ symbols:
       # R1 Special Relativity, chapter 2
       - scope: R1/02-the-two-postulates
         meaning: 'the time at which clock A sends a signal'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the transmission of one opening of a mask of copies'
   - latex: 'F_\mathrm{f}'
     macro: 'F_\mathrm{f}'
     meaning: the friction force of the ground across the wheels
@@ -8944,6 +9046,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the distance from the image of the focus to the card'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the diameter of a round hole'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -9291,6 +9396,9 @@ symbols:
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the acceleration of free fall'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the profile of a beam across its width'
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
@@ -11270,6 +11378,27 @@ symbols:
     macro: 'D_m'
     meaning: 'the distance between the gaps of order $m$ on the two sides'
     volume: E3
+  # E3 chapter 11, Fourier optics
+  - latex: 'f_x'
+    macro: 'f_x'
+    meaning: 'the spatial frequency to the side, $\sin\theta_x/\lambda$'
+    volume: E3
+  - latex: 'f_y'
+    macro: 'f_y'
+    meaning: 'the spatial frequency upwards, $\sin\theta_y/\lambda$'
+    volume: E3
+  - latex: 'f_r'
+    macro: 'f_r'
+    meaning: 'the spatial frequency from the centre of the pattern, $\sqrt{f_x^2 + f_y^2}$'
+    volume: E3
+  - latex: '\Delta_0'
+    macro: '\Delta_0'
+    meaning: 'the thickness of a lens on its axis'
+    volume: E3
+  - latex: 'X_w'
+    macro: 'X_w'
+    meaning: 'the radius of the spot of a Gaussian beam in the focal plane'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -11436,6 +11565,10 @@ symbols:
     macro: 't_\mathrm{L}'
     meaning: 'the time at which the steps meet the ground'
     volume: F5
+    local:
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the transmission of a thin lens'
   - latex: '\bar{t}'
     macro: '\bar{t}'
     meaning: 'the mean of the intervals of free fall'
@@ -11583,6 +11716,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the place across the slit, from its middle'
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the place across a mask, to the side'
   - latex: "u'"
     macro: "u'"
     meaning: "the velocity of a body in the frame $S'$"
@@ -11654,6 +11790,10 @@ symbols:
     macro: "y'"
     meaning: "the position of an event on the $y'$ axis of the frame $S'$"
     volume: R1
+    local:
+      # E3 chapter 11, Fourier optics
+      - scope: E3/11-fourier-optics
+        meaning: 'the place across a mask, upwards'
   - latex: "z'"
     macro: "z'"
     meaning: "the position of an event on the $z'$ axis of the frame $S'$"
