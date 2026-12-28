@@ -4033,6 +4033,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the bound on $\lvert f'''' \rvert/(2\lvert f'' \rvert)$ near the root'
@@ -6326,6 +6329,10 @@ symbols:
     macro: "v'"
     meaning: the speed of the ball at the end of the bounce
     volume: B1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the common velocity of the bodies after a sticky collision, in m/s'
   - latex: 'x_\mathrm{m}'
     macro: 'x_\mathrm{m}'
     meaning: the largest squash
@@ -7385,6 +7392,9 @@ symbols:
     meaning: 'the kinetic energy given to the atom'
     volume: Q1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the change of kinetic energy, $K'' - K$, in J'
       # S15 Energy, Momentum and Rotation, chapter 3
       - scope: S15/03-kinetic-and-potential-energy
         meaning: 'the change of the kinetic energy, final minus initial'
@@ -8316,6 +8326,9 @@ symbols:
     meaning: 'the first of two masses'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the first star of a binary'
@@ -8330,6 +8343,9 @@ symbols:
     meaning: 'the second of two masses'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the second star of a binary'
@@ -8644,10 +8660,18 @@ symbols:
     macro: 'v_1'
     meaning: 'the speed of light on the side of the incident ray'
     volume: E3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
   - latex: 'v_2'
     macro: 'v_2'
     meaning: 'the speed of light on the side of the refracted ray'
     volume: E3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the velocities of the two bodies before a hit, with their signs, in metres per second (m/s)'
   - latex: '\theta_3'
     macro: '\theta_3'
     meaning: 'the angle of the ray inside a prism from the normal of the second face'
@@ -9439,6 +9463,9 @@ symbols:
     meaning: the pressure of a first point on the saturation curve
     volume: B1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the momenta of the two bodies, in kilogram metres per second (kg m/s)'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the part of the electrons in the dark strip if the amplitudes add'
@@ -9448,6 +9475,9 @@ symbols:
     volume: B1
 
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the momenta of the two bodies, in kilogram metres per second (kg m/s)'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure right behind the front'
@@ -10406,6 +10436,52 @@ symbols:
     meaning: 'the resistance of a Thévenin equivalent'
     concept: thevenins-theorem
     volume: E2
+  # S15 Energy, Momentum and Rotation, chapter 7
+  - latex: "v_1'"
+    macro: "v_1'"
+    meaning: 'the velocities of the two bodies after a hit, in m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: "v_2'"
+    macro: "v_2'"
+    meaning: 'the velocities of the two bodies after a hit, in m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'F_{12}'
+    macro: 'F_{12}'
+    meaning: 'the push of body 1 on body 2, and the push of body 2 on body 1, in newtons (N)'
+    concept: newtons-third-law-s14
+    volume: S15
+  - latex: 'F_{21}'
+    macro: 'F_{21}'
+    meaning: 'the push of body 1 on body 2, and the push of body 2 on body 1, in newtons (N)'
+    concept: newtons-third-law-s14
+    volume: S15
+  - latex: '\Delta p_1'
+    macro: '\Delta p_1'
+    meaning: 'the changes of momentum of the two bodies in the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: '\Delta p_2'
+    macro: '\Delta p_2'
+    meaning: 'the changes of momentum of the two bodies in the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'p_\text{total}'
+    macro: 'p_\text{total}'
+    meaning: 'the total momentum of the system before and after the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'p_\text{total}'''
+    macro: 'p_\text{total}'''
+    meaning: 'the total momentum of the system before and after the hit, in kg m/s'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: "K'"
+    macro: "K'"
+    meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
+    concept: inelastic-collision-s15
+    volume: S15
   # F6 Data Analysis for Physicists, chapter 1
   - latex: '\bar{A}'
     macro: '\bar{A}'
