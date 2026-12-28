@@ -3788,6 +3788,16 @@ entries:
     home: R1
     source: university textbooks
     note: the mass times the four-velocity, (E/c, p); động lượng, not xung lượng, which is the impulse
+  - en: invariant mass of a particle
+    vi: khối lượng bất biến của hạt
+    home: R1
+    source: university textbooks
+    note: the mass in the frame in which the particle rests, the same in every frame; the book does not use a mass that grows with the speed
+  - en: mass-energy equivalence
+    vi: sự tương đương giữa khối lượng và năng lượng
+    home: R1
+    source: university textbooks
+    note: the mass of a body is its rest energy divided by c^2, m = E_0/c^2
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1

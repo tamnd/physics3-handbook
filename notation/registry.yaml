@@ -1885,6 +1885,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # R1 Special Relativity, chapter 8
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the rest energy of a body, $mc^2$'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the energy of ammonia without tunnelling'
@@ -4374,6 +4377,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # R1 Special Relativity, chapter 8
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the energy of a body, $\gamma_u mc^2$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the energy of the particle'
@@ -4783,6 +4789,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # R1 Special Relativity, chapter 8
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the kinetic energy of a body, $(\gamma_u - 1)\,mc^2$'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'a tip of a book towards the reader'
@@ -9250,6 +9259,10 @@ symbols:
     macro: '\mathbf{p}'
     meaning: 'the momentum of the photon before the collision'
     volume: Q1
+    local:
+      # R1 chapter 8, Energy and momentum
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the momentum of a body, $\gamma_u m\mathbf{u}$'
   - latex: '\mathbf{p}'''
     macro: '\mathbf{p}'''
     meaning: 'the momentum of the photon after the collision'
