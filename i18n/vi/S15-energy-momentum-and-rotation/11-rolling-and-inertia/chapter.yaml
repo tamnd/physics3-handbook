@@ -6,6 +6,6 @@ sims: []
 data: []
 sources: [urone2022, ling2016, rimoldini2005, sokoloff1997, euler1749, euler1765, bender2015]
 source: content/S15-energy-momentum-and-rotation/11-rolling-and-inertia/chapter.yaml
-source_hash: "1ea5c4f6"
+source_hash: "55819d1b"
 translator: agent
 reviewed_by: ""
