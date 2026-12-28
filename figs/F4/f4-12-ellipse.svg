@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.99pt" height="142.55pt" viewBox="0 0 274.99 142.55">
 <!-- figure f4-12-ellipse from figs/F4/f4-12-ellipse.py, function ellipse; fig:tns-ellipse -->
-<metadata id="m3-figure">{"name": "f4-12-ellipse", "source": "figs/F4/f4-12-ellipse.py", "function": "ellipse", "labels": ["fig:tns-ellipse"], "sha256": "3cc422508abb9ddd9a2240a2e042cf86e192d47e3c991c58ec8aa7b416eeb70d", "alt": "The phone seen face on, its long edge across, with an ellipse drawn over it, centred on its centre. The ellipse is longest along the long edge, where its radius is marked one over the square root of I 1, and about half as tall along the short edge, marked one over the square root of I 2; its shape is close to that of the phone. A dashed line along the diagonal of the face meets the ellipse at a point marked one over the square root of I n."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-ellipse", "source": "figs/F4/f4-12-ellipse.py", "function": "ellipse", "labels": ["fig:tns-ellipse"], "sha256": "021a437a2e03138974b2348c2e7a1ceb361224b774d3596d42853ebe0cf1a59e", "alt": "The phone seen face on, its long edge across, with an ellipse drawn over it, centred on its centre. The ellipse is longest along the long edge, where its radius is marked one over the square root of I 1, and about half as tall along the short edge, marked one over the square root of I 2; its shape is close to that of the phone. A dashed line along the diagonal of the face meets the ellipse at a point marked one over the square root of I n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

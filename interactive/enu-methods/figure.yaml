@@ -1,0 +1,47 @@
+# B2, chapter 1, fig:enu-methods. The primary energy that 1 TW h of electricity counts for, as in
+# figs/B2/b2-01-methods.py, with the factor eta_s of the substitution method set by the reader (eq:enu-substitution).
+# Wind and nuclear power count 1/eta_s by substitution; by physical energy content, wind counts 1.00 and nuclear power
+# 3.07, the heat of its reactor (the world in 2024). A coal station of 38 percent counts 1/0.38 = 2.63 in both methods.
+# At the start, 0.410 (the last substitution count of Our World in Data), it is the still picture.
+inputs:
+  - key: eta
+    label:
+      en: "Factor of the substitution method, <var>η</var><sub>s</sub>"
+      vi: "Hệ số của phương pháp thay thế, <var>η</var><sub>s</sub>"
+    min: 0.3
+    max: 0.6
+    step: 0.001
+    start: 0.41
+readout:
+  - key: sub
+    label:
+      en: "wind or nuclear, substitution"
+      vi: "gió hay hạt nhân, thay thế"
+    unit: "TW h"
+    digits: 2
+  - key: coal
+    label:
+      en: "coal, both methods"
+      vi: "than, cả hai phương pháp"
+    unit: "TW h"
+    digits: 2
+say:
+  less:
+    en: "By substitution, nuclear power counts less than the heat of its reactor, and wind more than its electricity."
+    vi: "Theo phương pháp thay thế, điện hạt nhân được tính ít hơn nhiệt của lò phản ứng, còn điện gió nhiều hơn
+      chính lượng điện của nó."
+  same:
+    en: "The factor equals the efficiency of the reactors, so both methods count nuclear power the same."
+    vi: "Hệ số bằng hiệu suất của các lò phản ứng, nên hai phương pháp tính điện hạt nhân như nhau."
+  more:
+    en: "The factor is below the efficiency of the reactors, so substitution counts nuclear power above its heat."
+    vi: "Hệ số nhỏ hơn hiệu suất của các lò phản ứng, nên phương pháp thay thế tính điện hạt nhân lớn hơn nhiệt của nó."
+# Section 3: with eta_s = 0.410, wind and nuclear power count 1/0.410 = 2.44 by substitution, against 1.00
+# and 3.07 by physical energy content; coal counts 2.63 in both. The reactors of 2024 had the efficiency 32.6 %.
+checks:
+  - in: {eta: 0.41}
+    out: {sub: 2.4390243902439024, coal: 2.6315789473684212, say: less}
+  - in: {eta: 0.326}
+    out: {say: same}
+  - in: {eta: 0.3}
+    out: {say: more}

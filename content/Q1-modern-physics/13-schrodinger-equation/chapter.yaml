@@ -1,0 +1,7 @@
+title: The Schrödinger equation, a first look
+budget: 48
+concepts: [schrodinger-equation, wave-function, normalization, time-independent-schrodinger-equation, particle-in-a-box]
+figures: [q1-13-opening, q1-13-plane-wave, q1-13-born, q1-13-phase-turn, q1-13-curvature, q1-13-step-wall, q1-13-box-levels, q1-13-box-density, q1-13-box-sloshing]
+sims: []
+data: []
+sources: [schrodinger1926, born1926, yu2003, krane2019, eisberg1985, griffiths2018, feynman1965]

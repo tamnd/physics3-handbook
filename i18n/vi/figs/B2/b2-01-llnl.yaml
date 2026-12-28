@@ -1,0 +1,11 @@
+# The labels of figs/B2/b2-01-llnl.py in Vietnamese.
+'United States, all': 'Hoa Kỳ, toàn bộ'
+'electricity generation': 'phát điện'
+'homes': 'hộ gia đình'
+'commerce': 'thương mại'
+'industry': 'công nghiệp'
+'transport': 'giao thông'
+'energy services, or electricity sent out': 'dịch vụ năng lượng, hoặc điện phát ra'
+'rejected energy': 'năng lượng thải bỏ'
+? 'A bar chart of the energy of the United States in 2024 in quads, with an axis from 0 to 100. Six horizontal bars are each split into a coloured part, energy services or electricity sent out, and a grey part, rejected energy. United States, all: 32.34 and 62.27. Electricity generation: 13.56 and 19.21. Homes: 7.30 and 3.93. Commerce: 6.17 and 3.32. Industry: 12.93 and 13.46. Transport: 5.94 and 22.35. A legend above names the two parts.'
+: 'Biểu đồ cột của năng lượng của Hoa Kỳ năm 2024, đơn vị quad, với trục từ 0 tới 100. Sáu cột ngang, mỗi cột chia thành một phần có màu, dịch vụ năng lượng hoặc điện phát ra, và một phần xám, năng lượng thải bỏ. Hoa Kỳ, toàn bộ: 32,34 và 62,27. Phát điện: 13,56 và 19,21. Hộ gia đình: 7,30 và 3,93. Thương mại: 6,17 và 3,32. Công nghiệp: 12,93 và 13,46. Giao thông: 5,94 và 22,35. Chú giải phía trên gọi tên hai phần.'

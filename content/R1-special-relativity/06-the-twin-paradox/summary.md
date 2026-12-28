@@ -10,9 +10,15 @@ title: Summary
 - The twins are not in the same position. The twin at home stays in one inertial frame, and the traveller changes frame at the turn and can feel it.
 - On each leg the traveller counts the clock at home slow, 3.6 years in all. At the turn the traveller's line of simultaneity swings across the world line at home by $2\beta D$, 6.4 years. The two add up to the 10 years at home.
 - The trip worked out in the frame of the outbound leg gives the same ages. There the traveller chases the Earth at $0.976c$ on the way back, and its clock runs slower than the clock at home.
+- Signals sent once a year arrive $\kappa = \sqrt{(1 + \beta)/(1 - \beta)}$ years apart while the twins move apart and $1/\kappa$ years apart while they come closer, 3 and $1/3$ at $0.8c$. The traveller receives 10 signals and the twin at home 6, the readings of the clocks. The traveller sees the rate change at the turn, the twin at home only at 9 years, when the light from the turn arrives. The signals show no jump.
+- A clock flown along the equator at the speed $v$ over the ground and the height $h$ gains $[gh/c^2 - (2uv + v^2)/2c^2]\,\tau_0$ on the ground, with $u = R\Omega$ the speed of the ground in the frame of the centre of the Earth. In 1971 four clocks flown east lost $59 \pm 10$ ns and flown west gained $273 \pm 7$ ns, against the predicted $-40 \pm 23$ and $275 \pm 21$ ns. With gravity only, both would have gained.
+- A muon in the storage ring ages \qty{5.008}{ns} in each lap of \qty{146.9}{ns}, at an acceleration of $10^{18}\,g$. The clock of a GPS satellite loses \qty{7.2}{\micro s} a day by its speed and gains \qty{38.6}{\micro s} a day in all, so its frequency is set low before launch.
+- A walk round a loop of \qty{2.3}{km} with a hill of \qty{24}{m} leaves the walker's clock about \qty{1.16}{ps} ahead: \qty{17.6}{fs} behind by the speed and \qty{1178.8}{fs} ahead by the height. The phone measures the walk, and the lag is calculated. Only optical clocks could see it.
 
 ## Symbols
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\tau$ | the proper time along a world line, the reading of a clock that follows it | @sec:twn-proper-time |
+| $\kappa$ | the ratio of the time between signals received to the time between signals sent, $\sqrt{(1 + \beta)/(1 - \beta)}$ | @sec:twn-signals |
+| $\Omega$ | the rate at which the Earth turns, \qty{7.292e-5}{rad/s} | @sec:twn-clocks-flown |

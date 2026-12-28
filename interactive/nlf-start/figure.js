@@ -116,8 +116,8 @@ phbFigure("nlf-start", (function () {
     for (ia = 0; ia < NA; ia++) {
       for (jf = 0; jf < NF; jf++) {
         out.push('<rect class="fill-a" fill-opacity="' + (0.85 * (HI - GRID[ia][jf]) / (HI - LO)).toFixed(3) +
-          '" x="' + f2(XL + jf * cw) + '" y="' + f2(YB - (ia + 1) * ch) + '" width="' + f2(cw + 0.3) +
-          '" height="' + f2(ch + 0.3) + '"/>');
+          '" x="' + f2(XL + jf * cw) + '" y="' + f2(YB - (ia + 1) * ch) + '" width="' + f2(cw) +
+          '" height="' + f2(ch) + '" shape-rendering="crispEdges"/>');
       }
     }
     return out.join("");
@@ -135,7 +135,7 @@ phbFigure("nlf-start", (function () {
       function X(f) { return XL + (f - F0) / (F1 - F0) * (XR - XL); }
       function Yp(a) { return YB - (a - A0) / (A1 - A0) * (YB - YT); }
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      out.push(tx("lab", 8, 16, vi ? "Bản đồ χ² của sóng sin tắt dần và các bước của LM" :
+      out.push(tx("lab", 8, 16, vi ? "Bản đồ χ² của hàm sin tắt dần và các bước của LM" :
         "The map of χ² for the damped sine, and the steps of LM", "start"));
       if (HEAT === null) HEAT = heat(X, Yp);
       out.push(HEAT);

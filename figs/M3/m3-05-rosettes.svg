@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="98.31pt" viewBox="0 0 377.37 98.31">
 <!-- figure m3-05-rosettes from figs/M3/m3-05-rosettes.py, function rosettes; fig:orb-rosettes -->
-<metadata id="m3-figure">{"name": "m3-05-rosettes", "source": "figs/M3/m3-05-rosettes.py", "function": "rosettes", "labels": ["fig:orb-rosettes"], "sha256": "1887c3841783570f67ef93d8932fefa29381c847c930b950a2bdac8b11bb55ea", "alt": "Four panels, each with a dot at the centre and an orbit between two dashed circles of radius 1 and 3. (a) An ellipse centred on the dot. (b) An ellipse with the dot near one end. (c) A rosette: loops between the two circles whose far points move round backwards. (d) A rosette whose far points move round forwards, with wide loops."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-rosettes", "source": "figs/M3/m3-05-rosettes.py", "function": "rosettes", "labels": ["fig:orb-rosettes"], "sha256": "0959ba31b380086a50a9de2a4e8ce43fb7c283f6078288b64a45fc98e4e4818d", "alt": "Four panels, each with a dot at the centre and an orbit between two dashed circles of radius 1 and 3. (a) An ellipse centred on the dot. (b) An ellipse with the dot near one end. (c) A rosette: loops between the two circles whose far points move round backwards. (d) A rosette whose far points move round forwards, with wide loops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-06-two-places.py in Vietnamese.
+'slit': 'khe'
+'detector': 'máy dò'
+'(a)~equal at both ends': '(a)~hai đầu bằng nhau'
+'(b)~thin at the slit': '(b)~hẹp ở khe'
+'(c)~thin at the detector': '(c)~hẹp ở máy dò'
+'Three bands that run from a slit on the left to a detector on the right. a: the band is 1 micrometre wide at both ends and a little thinner in the middle. b: it is half a micrometre wide at the slit and opens to 2 at the detector. c: it is 2 micrometres wide at the slit and closes to half a micrometre at the detector.': 'Ba dải đi từ một khe ở bên trái đến một máy dò ở bên phải. a: dải rộng 1 micrômét ở cả hai đầu và hẹp hơn một chút ở giữa. b: dải rộng nửa micrômét ở khe và loe ra đến 2 ở máy dò. c: dải rộng 2 micrômét ở khe và khép lại còn nửa micrômét ở máy dò.'

@@ -69,3 +69,53 @@ The Sun pulls on the Earth and the Moon. Over a year its pull on the Moon, relat
 ::: exercise exr:orb-mercury-data {level=2 kind=data}
 Use the extract `clemence1947.csv` of the data set `mercury-perihelion` [@clemence1947; @berche2024]. (a) Add the parts of the planets, the Sun and the general precession, and compare the sum with the printed sum 5557.18. (b) The rest is the observed turn minus the sum. Its uncertainty comes from the uncertainties 0.41 of the observation and 0.85 of the sum, which are independent. Find it. (c) How many uncertainties is the rest from the 43.03 of Clemence and from the 42.98 of Nobili and Will [@nobili1986]? (d) If the mass of Venus were one percent larger than Clemence took it, how much would the rest change? Compare it with the uncertainty of (b).
 :::
+
+## The angle of a deflection
+
+::: exercise exr:orb-coulomb-integral {level=2 kind=derivation}
+For $U = k/r$ with $k > 0$, the integral @eq:orb-deflection is $\phi_0 = \int_0^{u_\mathrm{max}} b\,\mathrm{d}u/\sqrt{1 - du - b^2u^2}$, with $u = 1/r$ and $d = k/E$. (a) Complete the square: write $1 - du - b^2u^2 = A^2 - w^2$ with $w = b\,(u + d/(2b^2))$, and find $A$. (b) Show that $\phi_0 = \pi/2 - \arcsin(d/(2bA))$. (c) Show that $\Theta = \pi - 2\phi_0$ gives $\tan(\Theta/2) = d/(2b)$, @eq:orb-coulomb-angle.
+:::
+
+::: exercise exr:orb-hyperbola {level=2 kind=derivation}
+For the push $U = k/r$, the orbit equation @eq:orb-binet is $u'' + u = -\mu k/\ell^2$. (a) With @eq:orb-far-constants, show that $\mu k/\ell^2 = d/(2b^2)$. (b) Show that the orbit is $u = (d/2b^2)\,(e\cos(\phi - \phi_\mathrm{m}) - 1)$, where $\phi_\mathrm{m}$ is the direction of the near point, and that $u \to 0$ far away gives $e = \sqrt{1 + 4b^2/d^2}$. (c) Show that $e = 1/\sin(\Theta/2)$, so the path is a hyperbola. Which focus is the centre at? (d) For the path turned through $90^\circ$ in @ex:orb-closest, find $e$.
+:::
+
+::: exercise exr:orb-inverse-cube {level=2 kind=derivation}
+A body is pushed away from a centre by the force $2C/r^3$, so $U = C/r^2$ with $C > 0$. (a) Show that the integral @eq:orb-deflection can be done exactly, and that $\Theta = \pi\left(1 - b/\sqrt{b^2 + C/E}\right)$. (b) Find $\Theta$ for $b \to 0$ and for $b^2 \gg C/E$. (c) Show that at small angles $\mathrm{d}\sigma/\mathrm{d}\Omega \approx \pi C/(4E\,\Theta^2\sin\Theta)$, which grows as $\Theta^{-3}$, more slowly than the $\Theta^{-4}$ of @eq:orb-rutherford. Why should a force that falls off faster give fewer particles at small angles?
+:::
+
+::: exercise exr:orb-well {level=2 kind=derivation}
+A sphere of radius $a$ pulls a particle in only at its surface: $U = -U_0$ inside and $U = 0$ outside, with $U_0 > 0$ (@fig:orb-exr-well). (a) At the surface the force is along the radius. Use the angular momentum to show that the particle bends like a ray of light, with $\sin\alpha = n\sin\beta$ and $n = \sqrt{1 + U_0/E}$, where $\alpha$ and $\beta$ are the angles to the radius outside and inside. (b) Show that $\sin\alpha = b/a$ and that $\Theta = 2(\alpha - \beta)$. (c) For $U_0 = 3E$, find $\Theta$ for $b = a/2$, and the largest angle of all. (d) Why are there no particles beyond that angle?
+:::
+
+::: figure fig:orb-exr-well {fig=m3-05-exr-well width=0.6}
+Paths through a sphere that pulls a particle in at its surface, $U_0 = 3E$, at the impact parameters $0.2a$, $0.4a$, $0.6a$, $0.8a$ and $0.95a$. Each path bends towards the radius on the way in and away from it on the way out, like a ray through a glass ball.
+:::
+
+## The cross section
+
+::: exercise exr:orb-sigma-integral {level=2 kind=derivation}
+(a) Integrate @eq:orb-rutherford over the solid angle of all directions with $\Theta > \Theta_0$, and show that the result is @eq:orb-sigma-beyond. Use $\sin\Theta = 2\sin(\Theta/2)\cos(\Theta/2)$ and $x = \sin(\Theta/2)$. (b) Do the same for the hard sphere, and check your answer to @chk:orb-cross-section.
+:::
+
+::: exercise exr:orb-silver-bound {level=1 kind=computation}
+Alpha particles of \qty{7.69}{MeV} hit silver, with $Z = 47$ and a mass of \qty{107.87}{u}. (a) Find the energy of the relative motion and $d$. (b) Find the nearest distance of an alpha turned through $150^\circ$. (c) Nuclear radii are close to $(\qty{1.2}{fm})A^{1/3}$, with $A$ the mass number. Compare the bound with the radius of silver, $A = 108$, and the bound of @sec:orb-geiger-marsden with the radius of gold, $A = 197$.
+:::
+
+## The counts of 1913
+
+::: exercise exr:orb-gm-series2 {level=2 kind=data}
+The second series of Table II of Geiger and Marsden used a thinner gold foil, \qty{0.1}{cm} of air, and a narrower pencil, and reached down to $5^\circ$ [@geiger1913]. Its counts for gold, in other units than the first series, are 3.1, 8.4, 48.2, 200, 607 and 3320 at $30^\circ$, $22.5^\circ$, $15^\circ$, $10^\circ$, $7.5^\circ$ and $5^\circ$. They are in the file `data/Q1/geiger-marsden1913/extract/table2-angle.csv`. (a) Fit $A$ in $N = A/\sin^4(\Theta/2)$ to all six points with @eq:orb-fit. (b) Find the residuals in percent and the scatter $s$. (c) Do the residuals rise towards small angles, as those of the first series do below $45^\circ$? What does that say about the rise in @fig:orb-gm-fit?
+:::
+
+## Scattering seen from the lab
+
+::: exercise exr:orb-recoil {level=2 kind=derivation}
+(a) In the frame of the centre of mass the target moves at $(m_1/M)\,v$ before and after the collision, and its direction turns by $\Theta$. Add the velocity of the centre of mass and show that the target leaves the lab at $(180^\circ - \Theta)/2$ to the beam, with the energy @eq:orb-recoil. (b) An alpha of \qty{7.7}{MeV} is sent straight back by a nucleus at rest. Find its energy after the collision if the nucleus is gold, \qty{196.97}{u}, and if it is aluminium, \qty{26.98}{u}. (c) Why could an observer of 1913 tell a light foil from a heavy one by the brightness of the flashes at large angles?
+:::
+
+::: exercise exr:orb-lab-cross-section {level=3 kind=derivation}
+A counter in the lab sees the solid angle $\mathrm{d}\Omega_1$ round the angle $\theta_1$, which corresponds to the solid angle $\mathrm{d}\Omega$ round $\Theta$ in the frame of the centre of mass. The same particles go through both, so $(\mathrm{d}\sigma/\mathrm{d}\Omega_1)\,\mathrm{d}\Omega_1 = (\mathrm{d}\sigma/\mathrm{d}\Omega)\,\mathrm{d}\Omega$. (a) With $\gamma = m_1/m_2$ and @eq:orb-lab-angle, show that
+$$ \frac{\mathrm{d}\Omega}{\mathrm{d}\Omega_1} = \frac{(1 + 2\gamma\cos\Theta + \gamma^2)^{3/2}}{|1 + \gamma\cos\Theta|} . $$
+(b) For equal masses, show that this is $4\cos\theta_1$. (c) For alphas on gold, find the factor at $\Theta = 30^\circ$, $90^\circ$ and $150^\circ$. (d) At each of these angles, compare $\mathrm{d}\sigma/\mathrm{d}\Omega_1$ with @eq:orb-rutherford taken at the lab angle $\theta_1$ and with the $d = k/K$ of a fixed nucleus. What do you find?
+:::

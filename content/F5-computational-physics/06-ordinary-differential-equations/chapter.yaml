@@ -1,7 +1,7 @@
 title: Ordinary differential equations
-budget: 28
+budget: 46
 concepts: []
-figures: [f5-06-opening, f5-06-euler, f5-06-rk4, f5-06-steps]
+figures: [f5-06-opening, f5-06-euler, f5-06-rk4, f5-06-steps, f5-06-stiff, f5-06-comet, f5-06-lab]
 sims: [ode-step]
 data: [horizons-encke]
-sources: [halley1705, grier2005, whipple1950, marsden1973, horizons2026, park2021, sbdb2026encke, hairer1993, runge1895, kutta1901, dormand1980, press2007, newman2013]
+sources: [halley1705, grier2005, whipple1950, marsden1973, horizons2026, park2021, sbdb2026encke, hairer1993, runge1895, kutta1901, dormand1980, press2007, newman2013, heun1900, kondev2021, curtiss1952, dahlquist1963, hairer1996]

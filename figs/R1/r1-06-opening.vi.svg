@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.67pt" height="201.71pt" viewBox="0 0 364.67 201.71">
 <!-- figure r1-06-opening from figs/R1/r1-06-opening.py, function opening; fig:twn-opening -->
-<metadata id="m3-figure">{"name": "r1-06-opening", "source": "figs/R1/r1-06-opening.py", "function": "opening", "labels": ["fig:twn-opening"], "sha256": "9c17575d2658f8756bc12ba2b237cd838eb0c08e566b77f5cf171b5f8eb674f1", "sidecar": "b42c3c79d420ead82a745a631894b438a9d32d3ecf5e599e0bcb12eafb62c3ff", "alt": "Two spacetime diagrams side by side, in years and light years. In the first, the diagram of the Earth, the world line of the twin at home runs straight up the time axis from 0 to 10 years. A dashed upright line at x equal to 4 is the star. The world line of the traveller leaves the origin, leans to the right up to the star at 5 years, and leans back to meet the twin at home at 10 years. The straight line is labelled 10 years and the bent line 6 years. The second drawing is the mirror image: the traveller runs straight up the time axis and is labelled 10 years, while the world line of the Earth leans out to the left to x equal to minus 4 and back, and is labelled 6 years."}</metadata>
+<metadata id="m3-figure">{"name": "r1-06-opening", "source": "figs/R1/r1-06-opening.py", "function": "opening", "labels": ["fig:twn-opening"], "sha256": "69210a782f8bef04b9bb5237c3942ab7ef12bd16a192e1329f7a821abfba6eb4", "sidecar": "b42c3c79d420ead82a745a631894b438a9d32d3ecf5e599e0bcb12eafb62c3ff", "alt": "Two spacetime diagrams side by side, in years and light years. In the first, the diagram of the Earth, the world line of the twin at home runs straight up the time axis from 0 to 10 years. A dashed upright line at x equal to 4 is the star. The world line of the traveller leaves the origin, leans to the right up to the star at 5 years, and leans back to meet the twin at home at 10 years. The straight line is labelled 10 years and the bent line 6 years. The second drawing is the mirror image: the traveller runs straight up the time axis and is labelled 10 years, while the world line of the Earth leans out to the left to x equal to minus 4 and back, and is labelled 6 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -225,21 +225,21 @@
 <use xlink:href="#glyph-1-12" x="106.208" y="10.873"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="60.199" y="153.468"/>
-<use xlink:href="#glyph-1-7" x="65.052" y="153.468"/>
-<use xlink:href="#glyph-1-13" x="69.529" y="153.468"/>
-<use xlink:href="#glyph-1-14" x="74.283" y="153.468"/>
-<use xlink:href="#glyph-1-10" x="78.769" y="153.468"/>
+<use xlink:href="#glyph-1-1" x="102.064" y="96.748"/>
+<use xlink:href="#glyph-1-7" x="106.917" y="96.748"/>
+<use xlink:href="#glyph-1-13" x="111.393" y="96.748"/>
+<use xlink:href="#glyph-1-14" x="116.148" y="96.748"/>
+<use xlink:href="#glyph-1-10" x="120.633" y="96.748"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-15" x="83.434" y="153.468"/>
-<use xlink:href="#glyph-1-16" x="87.964" y="153.468"/>
+<use xlink:href="#glyph-1-15" x="125.298" y="96.748"/>
+<use xlink:href="#glyph-1-16" x="129.829" y="96.748"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="94.957" y="153.468"/>
-<use xlink:href="#glyph-1-17" x="99.774" y="153.468"/>
-<use xlink:href="#glyph-1-1" x="103.866" y="153.468"/>
-<use xlink:href="#glyph-1-5" x="108.718" y="153.468"/>
+<use xlink:href="#glyph-1-5" x="136.821" y="96.748"/>
+<use xlink:href="#glyph-1-17" x="141.638" y="96.748"/>
+<use xlink:href="#glyph-1-1" x="145.73" y="96.748"/>
+<use xlink:href="#glyph-1-5" x="150.583" y="96.748"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-18" x="60.199" y="42.033"/>

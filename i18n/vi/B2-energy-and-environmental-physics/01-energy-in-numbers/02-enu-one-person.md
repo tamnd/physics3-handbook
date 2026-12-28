@@ -1,7 +1,7 @@
 ---
 title: Một người dùng bao nhiêu
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/02-enu-one-person.md
-source_hash: "dc67f8d8"
+source_hash: "233fab3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,8 +46,8 @@ Cũng phép chia ấy cho thế giới năm 2025 là $\qty{166754}{TW h}$ trên 
 
 @fig:enu-per-person theo dõi năng lượng bình quân đầu người từ năm 1965. Trục là trục logarit, nên những bước lên bằng nhau là những thừa số bằng nhau, và một đường đi lên thẳng là một tốc độ tăng trưởng đều.
 
-::: figure fig:enu-per-person {fig=b2-01-per-person width=0.92}
-Năng lượng sơ cấp bình quân đầu người dưới dạng công suất trung bình, từ 1965 tới 2025, trên trục logarit [@owid2026energy]. Đường nét đứt là công suất của thức ăn, $\qty{96.9}{W}$. Số liệu tính nhiên liệu thương mại và điện, không tính củi mà người dân tự kiếm.
+::: figure fig:enu-per-person {fig=b2-01-per-person width=0.92 interactive=enu-per-person}
+Năng lượng sơ cấp bình quân đầu người dưới dạng công suất trung bình, từ 1965 tới 2025, trên trục logarit [@owid2026energy]. Đường nét đứt là công suất của thức ăn, $\qty{96.9}{W}$. Số liệu tính nhiên liệu thương mại và điện, không tính củi mà người dân tự kiếm. Trong hình động, một thanh trượt chọn năm cuối cùng được vẽ, và ô số đọc cho công suất bình quân đầu người trong năm đó.
 :::
 
 Trên đồ thị có ba kiểu lịch sử. Mỹ và Anh đã giàu từ năm 1965, và từ khoảng năm 2000 mỗi người dùng ít đi. Mỹ giảm từ $\qty{10.6}{kW}$ năm 2000 xuống $\qty{8.57}{kW}$, còn Anh từ $\qty{5.16}{kW}$ năm 2000 xuống $\qty{2.87}{kW}$, gần một nửa. Đỉnh của Anh là $\qty{5.41}{kW}$ vào năm 1973. Cả hai nước dùng năng lượng ít lãng phí hơn, và cả hai nhập hàng hoá sản xuất ở nơi khác. Trung Quốc tăng từ $\qty{236}{W}$ năm 1965 lên $\qty{761}{W}$ năm 1990 và $\qty{3.63}{kW}$ năm 2025. Nước này vượt Anh vào năm 2021.
