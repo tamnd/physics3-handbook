@@ -30,7 +30,7 @@ Griffiths and Schroeter solve the oscillator twice in their second chapter, firs
 
 - The two atoms of a cold molecule have energy, and nobody can take it out. Is it still energy?
 - A solution that runs away solves the equation as well as any other. Who decides that it is not a state?
-- You find a particle beyond its turning point. Has the energy been violated? What did your measurement do?
+- You find a particle beyond its turning point. Is the conservation of energy broken? What did your measurement do?
 - The ball swings, and the states do not. Where does the motion come from when you add things that stand still?
 - An old clock and a molecule are both springs. In what sense does the pendulum of the clock have a number $n$?
 - Air is clear for infrared light because its atoms come in equal pairs. What would the Earth be like if they did not?

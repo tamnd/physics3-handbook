@@ -1,7 +1,7 @@
 ---
 title: Dao động tử điều hoà
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/index.md
-source_hash: "cafc14f5"
+source_hash: "d2f921b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phần ánh sáng mà khí cacbon monoxit ở nhiệt độ phòng lấy đi t�
 
 Một phân tử cacbon monoxit gồm một nguyên tử cacbon và một nguyên tử oxi, gắn với nhau như hai quả bóng ở hai đầu một chiếc lò xo. Hãy chiếu ánh sáng hồng ngoại qua khí này. Phần lớn ánh sáng đi qua như thể ở đó chẳng có gì. Chỉ ở gần số sóng $\qty{2143}{cm^{-1}}$ là có một phần bị mất, @fig:qho-opening.
 
-Mỗi photon của phần ánh sáng này mang $\qty{0.27}{eV}$. Hai nguyên tử nhận lấy nó và dao động mạnh hơn. Một quả bóng trên lò xo nhận được mọi năng lượng, đẩy nhẹ cũng được mà đẩy mạnh cũng được. Phân tử thì bước lên một bậc $\qty{0.27}{eV}$, và bậc tiếp theo cũng cao gần bằng thế. Một phần năng lượng nhỏ hơn thì nó không nhận.
+Mỗi photon của phần ánh sáng này mang $\qty{0.27}{eV}$. Hai nguyên tử nhận lấy nó và dao động mạnh hơn. Một quả bóng trên lò xo nhận được mọi năng lượng, đẩy nhẹ cũng được mà đẩy mạnh cũng được. Phân tử thì bước lên một bậc $\qty{0.27}{eV}$, và bậc tiếp theo cũng cao gần bằng thế. Để dao động mạnh hơn, nó không nhận phần năng lượng nào nhỏ hơn thế.
 
 Còn một câu đố thứ hai. Hãy làm lạnh khí này đến mức nào tuỳ bạn. Quả bóng trên lò xo rồi cũng nằm yên. Hai nguyên tử thì không bao giờ, kể cả ở độ không tuyệt đối. Làm sao ta biết điều đó, và cái gì khiến chúng cứ động mãi?
 

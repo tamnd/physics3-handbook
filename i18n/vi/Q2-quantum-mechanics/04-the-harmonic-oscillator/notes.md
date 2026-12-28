@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/notes.md
-source_hash: "859eceec"
+source_hash: "64bc356f"
 translator: agent
 reviewed_by: ""
 ---

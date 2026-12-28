@@ -8,7 +8,7 @@ The light that warm carbon monoxide takes out of an infrared beam. The band is c
 
 A molecule of carbon monoxide is a carbon atom and an oxygen atom, held together like two balls on a spring. Shine infrared light through the gas. Most of the light passes as if nothing were there. Only near the wave number $\qty{2143}{cm^{-1}}$ something is missing, @fig:qho-opening.
 
-A photon of this light carries $\qty{0.27}{eV}$. The two atoms take it and swing more strongly. A ball on a spring can take any energy, a little push or a large one. The molecule takes one step of $\qty{0.27}{eV}$, and the next step has nearly the same size. A smaller parcel of energy it does not take at all.
+A photon of this light carries $\qty{0.27}{eV}$. The two atoms take it and swing more strongly. A ball on a spring can take any energy, a little push or a large one. The molecule takes one step of $\qty{0.27}{eV}$, and the next step has nearly the same size. For its swing it takes no smaller parcel of energy at all.
 
 There is a second riddle. Cool the gas as far as you like. A ball on a spring comes to rest at last. The two atoms never do, not even at absolute zero. How do we know, and what keeps them moving?
 
