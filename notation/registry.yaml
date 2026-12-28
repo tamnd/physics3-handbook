@@ -48,6 +48,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the conserved quantity of Noether''s theorem'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the energy that a decay sets free'
@@ -4030,6 +4033,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the coefficient of friction between the bead and the wire'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the reduced mass'
@@ -4120,6 +4126,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the constant of the tail in a step or a barrier'
@@ -5401,6 +5410,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the tilt of the long axis of an ellipse'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the half phase across a slit, $\pi a\sin\theta/\lambda$'
@@ -7167,6 +7179,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the function whose rate is the change of $\mathcal{L}$, per unit $\varepsilon$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the amplitude of the wave behind a barrier'
@@ -8411,6 +8426,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the distance from the phone to the axis of the hoop'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the diameter of a round hole'
@@ -10797,6 +10815,26 @@ symbols:
   - latex: 'K_0'
     macro: 'K_0'
     meaning: 'the part of $K$ with no rates'
+    volume: M3
+  - latex: 'K_j'
+    macro: 'K_j'
+    meaning: 'the step of $q_j$ in a family of changes, per unit $\varepsilon$'
+    volume: M3
+  - latex: 'A_{xx}'
+    macro: 'A_{xx}'
+    meaning: 'the energy of the motion along $x$ of a puck on a spring'
+    volume: M3
+  - latex: 'A_{yy}'
+    macro: 'A_{yy}'
+    meaning: 'the energy of the motion along $y$ of a puck on a spring'
+    volume: M3
+  - latex: 'A_{xy}'
+    macro: 'A_{xy}'
+    meaning: 'the third constant of a puck on a spring'
+    volume: M3
+  - latex: '\mathbf{A}'
+    macro: '\mathbf{A}'
+    meaning: 'the Runge-Lenz vector'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

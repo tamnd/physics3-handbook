@@ -129,3 +129,83 @@ title: Solutions
 ::: hint exr:noe-rising-support
 (a) The bob moves at $(l\cos\theta\,\dot\theta,\ u + l\sin\theta\,\dot\theta)$, which gives $K$; and $U = mg(ut - l\cos\theta)$. (b) $\partial\mathcal{L}/\partial\dot\theta = ml^2\dot\theta + mul\sin\theta$, so $h = \tfrac12 ml^2\dot\theta^2 - \tfrac12 mu^2 + mg(ut - l\cos\theta)$, and $\mathrm{d}h/\mathrm{d}t = -\partial\mathcal{L}/\partial t = mgu$. (c) The extra terms are $\mathrm{d}F/\mathrm{d}t$ with $F = -mul\cos\theta + \tfrac12 mu^2t - \tfrac12 mgut^2$. (d) The swings are those of a fixed pendulum. The growth of $h$ is the potential energy of the whole pendulum, which rises at $mgu$ as the support lifts it.
 :::
+
+::: answer exr:noe-slope-shift
+(a) $Q = P_y - Mg\sin\alpha\,t$. (b) \qty{0.43}{kg.m/s}.
+:::
+
+::: solution exr:noe-slope-shift
+(a) $Mg\sin\alpha\,\varepsilon$ is the rate of $\varepsilon Mg\sin\alpha\,t$, so $F = Mg\sin\alpha\,t$. The shift has $\mathbf{K}_i$ the unit vector down the slope for each puck, so $\sum_j p_jK_j = P_y$ and $Q = P_y - Mg\sin\alpha\,t$. (b) $Q = 0$ at the start, so $P_y = Mg\sin\alpha\,t = (\qty{0.50}{kg})(\qty{9.81}{m/s^2})(0.174)(\qty{0.50}{s}) = \qty{0.43}{kg.m/s}$.
+:::
+
+::: answer exr:noe-skaters
+(a) \qty{-75}{kg.m}. (b) \qty{1.0}{m/s}; at \qty{-6.0}{m} and \qty{5.0}{m}. (c) $X = \qty{0.60}{m}$ before and after.
+:::
+
+::: solution exr:noe-skaters
+(a) At the start $P = 0$ and $MX = (\qty{75}{kg})(\qty{1.0}{m}) = \qty{75}{kg.m}$, so $Pt - MX = \qty{-75}{kg.m}$. (b) $P$ stays zero, so the heavier skater moves at $(\qty{50}{kg})(\qty{1.5}{m/s})/(\qty{75}{kg}) = \qty{1.0}{m/s}$. After \qty{4.0}{s} the skaters are at \qty{-6.0}{m} and \qty{5.0}{m}. (c) $X = [(\qty{50}{kg})(\qty{-6.0}{m}) + (\qty{75}{kg})(\qty{5.0}{m})]/(\qty{125}{kg}) = \qty{0.60}{m}$, as at the start. The quantity $Pt - MX$ is still \qty{-75}{kg.m}.
+:::
+
+::: answer exr:noe-plane-turn
+(c) $Q = m(x\dot y - y\dot x) + \tfrac12 qB(x^2 + y^2)$; no.
+:::
+
+::: solution exr:noe-plane-turn
+(a) Here $K_x = -y$, $K_y = x$ and $F = 0$, so @eq:noe-noether gives $Q = -yp_x + xp_y$. (b) Then $p_x = m\dot x$ and $p_y = m\dot y$, so $Q = m(x\dot y - y\dot x) = L_z$. (c) The turn changes $\dot x^2 + \dot y^2$ by $2\varepsilon(-\dot x\dot y + \dot y\dot x) = 0$. It changes $x\dot y - y\dot x$ by $\varepsilon(-y\dot y + x\dot x - x\dot x + y\dot y) = 0$. Now $p_x = m\dot x - \tfrac12 qBy$ and $p_y = m\dot y + \tfrac12 qBx$, so $Q = m(x\dot y - y\dot x) + \tfrac12 qB(x^2 + y^2)$. It is not the angular momentum. As in @sec:noe-cyclic, the conserved momentum need not be $m$ times a velocity.
+:::
+
+::: answer exr:noe-mercury
+(a) About 3 million years. (b) About 0.10 seconds of arc.
+:::
+
+::: solution exr:noe-mercury
+(a) A full turn is $360 \times 3600 = 1\,296\,000$ seconds of arc. At 43 a century it takes about $30\,000$ centuries, or 3 million years. (b) A century has $36\,525/88 = 415$ orbits, so each orbit adds $43/415 = 0.10$ seconds of arc.
+:::
+
+::: answer exr:noe-ex-ey
+(b) $Q = A_{xx} - A_{yy}$.
+:::
+
+::: solution exr:noe-ex-ey
+(a) $\delta\mathcal{L} = \varepsilon(m\dot x\ddot x - m\dot y\ddot y - kx\dot x + ky\dot y)$, the rate of $\varepsilon F$ with $F = \tfrac12 m(\dot x^2 - \dot y^2) - \tfrac12 k(x^2 - y^2)$. (b) With $K_x = \dot x$ and $K_y = -\dot y$, $Q = m\dot x^2 - m\dot y^2 - F = \tfrac12 m\dot x^2 + \tfrac12 kx^2 - \tfrac12 m\dot y^2 - \tfrac12 ky^2 = A_{xx} - A_{yy}$. With the energy $A_{xx} + A_{yy}$, it keeps the two energies one by one.
+:::
+
+::: answer exr:noe-puck-axes
+(a) $A_{xx} = \tfrac12 ka^2$, $A_{yy} = \tfrac12 kb^2$, $A_{xy} = 0$.
+:::
+
+::: solution exr:noe-puck-axes
+(a) With $\dot x = -a\omega\sin\omega t$, $\dot y = b\omega\cos\omega t$ and $m\omega^2 = k$, $A_{xx} = \tfrac12 ka^2(\sin^2\omega t + \cos^2\omega t) = \tfrac12 ka^2$, and $A_{yy} = \tfrac12 kb^2$. $A_{xy} = \tfrac12(-mab\omega^2 + kab)\sin\omega t\cos\omega t = 0$. (b) The equation for $\lambda$ is $\lambda^2 - (A_{xx} + A_{yy})\lambda + (A_{xx}A_{yy} - A_{xy}^2) = 0$. A turn leaves the energy $A_{xx} + A_{yy}$ the same. It also leaves $A_{xx}A_{yy} - A_{xy}^2$ the same, as a direct check with $x\cos\beta - y\sin\beta$ and $x\sin\beta + y\cos\beta$ shows. So the roots do not change. (c) $L_z = m(x\dot y - y\dot x) = mab\omega(\cos^2\omega t + \sin^2\omega t) = m\omega ab$, and a turn does not change $L_z$.
+:::
+
+::: answer exr:noe-lissajous
+(a) $x = (\qty{0.10}{m})\cos(\qty{3.16}{rad/s}\,t)$, $y = (\qty{0.063}{m})\sin(\qty{6.32}{rad/s}\,t)$; after \qty{1.99}{s}. (b) \qty{0.0040}{kg.m^2/s} and 0. (c) $A_{xx}$ and $A_{yy}$.
+:::
+
+::: solution exr:noe-lissajous
+(a) The two directions are separate oscillators, with $\omega_x = \sqrt{k_x/m} = \qty{3.16}{rad/s}$ and $\omega_y = \qty{6.32}{rad/s}$. From the start, $x = (\qty{0.10}{m})\cos\omega_xt$ and $y = (\qty{0.40}{m/s}/\omega_y)\sin\omega_yt = (\qty{0.063}{m})\sin\omega_yt$. Since $\omega_y = 2\omega_x$, both repeat after $2\pi/\omega_x = \qty{1.99}{s}$, and the path closes. (b) At the start $L_z = mx\dot y = (\qty{0.10}{kg})(\qty{0.10}{m})(\qty{0.40}{m/s}) = \qty{0.0040}{kg.m^2/s}$. At $t = \qty{0.50}{s}$, $x = 0$ and $y = 0$, so $L_z = 0$. (c) The energies of the two directions are kept. $L_z$ is not, as (b) shows, because the springs are not the same in every direction.
+:::
+
+::: answer exr:noe-runge-lenz
+(c) $\mathbf{A} = 0$.
+:::
+
+::: hint exr:noe-runge-lenz
+(a) Write $\mathbf{L} = m\,\mathbf{r}\times\dot{\mathbf{r}}$, and use $\mathbf{r}\times(\mathbf{r}\times\dot{\mathbf{r}}) = \mathbf{r}(\mathbf{r}\cdot\dot{\mathbf{r}}) - r^2\dot{\mathbf{r}}$ and $\mathbf{r}\cdot\dot{\mathbf{r}} = r\dot r$. The rate of $\mathbf{r}/r$ is $\dot{\mathbf{r}}/r - \mathbf{r}\dot r/r^2$. (b) $\mathbf{r}\cdot(\mathbf{p}\times\mathbf{L}) = (\mathbf{r}\times\mathbf{p})\cdot\mathbf{L} = L^2$. (c) On a circle $\mathbf{p}\times\mathbf{L}$ points outwards with the length $pL = m\kappa$.
+:::
+
+::: answer exr:noe-hoop-camera
+(a) \qty{0.077}{m} and \qty{0.092}{m}. (b) $43^\circ$, $55^\circ$ and $46^\circ$. (c) About \qty{4.5}{m}.
+:::
+
+::: solution exr:noe-hoop-camera
+(a) The depth is $R\cos 50^\circ = \qty{0.077}{m}$, and the bead is $R\sin 50^\circ = \qty{0.092}{m}$ from the axis. (b) A length at the distance $D - d$ from the phone looks $D/(D - d)$ times as large as the same length in the plane of the axis. At the nearest, $d = \qty{0.092}{m}$, the depth looks like $(\qty{0.077}{m})(0.80)/(0.708) = \qty{0.087}{m}$, and $\cos\theta = 0.726$ gives $43^\circ$. At the farthest, $d = \qty{-0.092}{m}$ gives \qty{0.069}{m} and $55^\circ$. With the hoop at $45^\circ$, $d = (\qty{0.092}{m})\sin 45^\circ = \qty{0.065}{m}$ gives $46^\circ$. (c) The nearest frame is the worst. Trying distances, the error falls below $1^\circ$ only at about \qty{4.5}{m}, too far for a clear picture of the bead. So pick the frames where the hoop faces the camera.
+:::
+
+::: answer exr:noe-friction-band
+(a) \qty{-0.50}{m/s^2}, 0 and \qty{1.32}{m/s^2}; \qty{10.6}{m/s^2}, \qty{12.0}{m/s^2} and \qty{13.2}{m/s^2}. (b) From the bottom to $48^\circ$. (c) From the bottom to $22^\circ$.
+:::
+
+::: solution exr:noe-friction-band
+(a) The force per unit mass towards the bottom is $f = g\sin\theta - R\Omega^2\sin\theta\cos\theta$, with $R\Omega^2 = \qty{12}{m/s^2}$. It is \qty{-0.50}{m/s^2} at $20^\circ$, where the turning wins, zero at $35^\circ$, the hollow, and \qty{1.32}{m/s^2} at $48^\circ$. The press is $g\cos\theta + R\Omega^2\sin^2\theta$: \qty{10.6}{m/s^2}, \qty{12.0}{m/s^2} and \qty{13.2}{m/s^2}. (b) The bead can rest where $|f|$ is at most $\mu$ times the press. At $48^\circ$ the two are equal; below it $|f|$ is smaller, as at $20^\circ$, where $0.50 < 1.06$. So it can rest anywhere from the bottom to $48^\circ$. (c) At \qty{8}{rad/s}, $R\Omega^2 = \qty{7.7}{m/s^2}$ is less than $g$, and $f$ is positive at all angles. It equals $0.1$ times the press at $22^\circ$.
+:::
