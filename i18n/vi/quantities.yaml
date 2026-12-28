@@ -625,6 +625,42 @@ distance across the strips at an edge: khoảng cách theo phương vuông góc 
 value of w at the edge of a screen: giá trị của w tại mép màn chắn
 distance between the gaps of the same order on the two sides: khoảng cách giữa hai vân tối cùng bậc ở hai bên
 
+# E3 chapter 11, Fourier optics
+transmission of a mask: hệ số truyền qua của mặt nạ
+place across a mask: vị trí theo bề ngang của mặt nạ
+place up a mask: vị trí theo chiều cao của mặt nạ
+field of the light beyond a mask: trường của ánh sáng phía sau mặt nạ
+spatial frequency to the side: tần số không gian theo phương ngang
+spatial frequency upwards: tần số không gian theo phương thẳng đứng
+spatial frequency from the centre of a pattern: tần số không gian tính từ tâm ảnh nhiễu xạ
+distance from a mask to a wall: khoảng cách từ mặt nạ đến tường
+distance from the axis to the side: khoảng cách từ trục theo phương ngang
+distance from the axis upwards: khoảng cách từ trục theo phương thẳng đứng
+period of a grating: chu kì của cách tử
+sideways shift of a mask: độ dịch ngang của mặt nạ
+factor of widening of a mask: hệ số giãn của mặt nạ
+half-width of a mask: nửa bề rộng của mặt nạ
+thickness of a lens on its axis: độ dày của thấu kính trên trục
+refractive index of the glass of a lens: chiết suất của thủy tinh làm thấu kính
+radius of a face of a lens: bán kính của một mặt thấu kính
+radius of the first face of a lens: bán kính của mặt thứ nhất của thấu kính
+radius of the second face of a lens: bán kính của mặt thứ hai của thấu kính
+extra optical path: quang trình thêm
+transmission of a thin lens: hệ số truyền qua của thấu kính mỏng
+distance from a point of a mask: khoảng cách từ một điểm của mặt nạ
+transmission of one opening: hệ số truyền qua của một lỗ mở
+row of spikes: dãy xung hẹp
+transform of one opening: biến đổi Fourier của một lỗ mở
+transform of a row of spikes: biến đổi Fourier của dãy xung hẹp
+irradiance of a pattern: độ rọi năng lượng của ảnh nhiễu xạ
+irradiance at the centre of a pattern: độ rọi năng lượng tại tâm ảnh nhiễu xạ
+order of a dot: bậc của một chấm sáng
+number of slits: số khe
+profile of a beam: phân bố trường của chùm tia theo bề ngang
+radius of a Gaussian beam: bán kính của chùm tia Gauss
+transform of the profile of a Gaussian beam: biến đổi Fourier của phân bố trường của chùm tia Gauss
+radius of the spot of a Gaussian beam: bán kính của vết sáng của chùm tia Gauss
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời

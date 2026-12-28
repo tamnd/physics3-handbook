@@ -1850,12 +1850,13 @@
     vi: tần số không gian
   forms:
     en: [spatial frequencies]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/01-fop-transform
   prerequisites: [wave-number, fourier-transform]
 - id: fourier-transform-by-a-lens
   term:
     en: Fourier transform by a lens
-  home: E3/11-fourier-optics
+    vi: phép biến đổi Fourier bằng thấu kính
+  home: E3/11-fourier-optics/02-fop-lens
   prerequisites: [fraunhofer-diffraction, focal-length]
 - id: fourier-plane
   term:
