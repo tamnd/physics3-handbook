@@ -1,11 +1,11 @@
 source: content/E3-optics/11-fourier-optics/chapter.yaml
-source_hash: "484c4c4f"
+source_hash: "f097f591"
 translator: agent
 reviewed_by: ""
 title: Quang học Fourier
 budget: 28  # the first budget of the plan; the draft build sets it when the chapter is complete
 concepts: [spatial-frequency, fourier-transform-by-a-lens, fourier-plane, four-f-system, spatial-filtering, abbe-imaging-theory, optical-transfer-function]
-figures: [e3-11-opening, e3-11-predict, e3-11-tilted-wave, e3-11-gratings, e3-11-apertures, e3-11-lens-phase, e3-11-lens-focus, e3-11-scale, e3-11-convolution, e3-11-n-slits, e3-11-gaussian, e3-11-mesh, e3-11-exr-phase-grating, e3-11-exr-lens-aperture, e3-11-exr-two-slits, e3-11-exr-curtain]
+figures: [e3-11-opening, e3-11-predict, e3-11-tilted-wave, e3-11-gratings, e3-11-apertures, e3-11-lens-phase, e3-11-lens-focus, e3-11-scale, e3-11-convolution, e3-11-n-slits, e3-11-gaussian, e3-11-mesh, e3-11-exr-phase-grating, e3-11-exr-lens-aperture, e3-11-exr-two-slits, e3-11-exr-curtain, e3-11-4f, e3-11-lowpass, e3-11-highpass, e3-11-pinhole, e3-11-orders, e3-11-abbe, e3-11-mtf, e3-11-lab-setup, e3-11-lab-profile, e3-11-exr-slot, e3-11-exr-dark-ground, e3-11-exr-mtf]
 sims: []
 data: []
-sources: [hecht2017, saleh2019, goodman2017, fourier1822, abbe1873]
+sources: [hecht2017, saleh2019, goodman2017, fourier1822, abbe1873, porter1906]

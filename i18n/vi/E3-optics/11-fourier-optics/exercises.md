@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/11-fourier-optics/exercises.md
-source_hash: "0236abdf"
+source_hash: "caa7d37c"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,4 +74,66 @@ Một chùm tia laser \qty{1064}{nm} có bán kính $w = \qty{1.0}{mm}$ đi qua 
 
 ::: exercise exr:fop-random-holes {level=3 kind=derivation}
 Một tấm bìa có $N$ lỗ tròn bằng nhau ở các vị trí ngẫu nhiên $x_n$ dọc theo một đường. (a) Viết tấm bìa thành tích chập của một lỗ với $N$ xung hẹp, và chứng tỏ rằng $|H|^2 = N + \sum_{n \ne m} e^{i2\pi f_x(x_n - x_m)}$. (b) Giải thích vì sao, xa tâm của ảnh nhiễu xạ, tổng thứ hai tính trung bình gần bằng không. (c) Chứng tỏ rằng khi đó ảnh nhiễu xạ bằng $N$ lần ảnh nhiễu xạ Airy của một lỗ. (d) Một tấm kính phủ nhiều hạt tròn bằng nhau được giữ trước một ngọn đèn. Dùng nguyên lí Babinet (@sec:dif-babinet) để giải thích vì sao quanh ngọn đèn hiện ra các vòng màu.
+:::
+
+## Hệ 4f
+
+::: exercise exr:fop-4f-magnification {level=1 kind=computation}
+Hệ 4f có $f_1 = \qty{50}{mm}$ và $f_2 = \qty{150}{mm}$, trong ánh sáng đỏ \qty{650}{nm}. Lưới có các vạch cách nhau \qty{0.10}{mm} đặt trong mặt phẳng tiêu trước của thấu kính thứ nhất. (a) Các chấm trong mặt phẳng Fourier cách nhau bao xa? (b) Các vạch của ảnh cách nhau bao xa, và ảnh quay chiều nào? (c) Đổi chỗ hai thấu kính, rồi trả lời lại (a) và (b).
+:::
+
+::: exercise exr:fop-slot-rotate {level=2 kind=derivation}
+Lưới của @fig:fop-opening đặt trong hệ 4f có hai thấu kính \qty{200}{mm}. Khe hở dọc theo một đường chéo của mặt phẳng Fourier chỉ cho qua các chấm có $m = n$ (@fig:fop-exr-slot). (a) Những tần số không gian $(f_x, f_y)$ nào đi qua được? (b) Chứng tỏ rằng trường của ảnh chỉ phụ thuộc vào $x + y$. Giải thích vì sao ảnh là một tập vạch vuông góc với khe hở. (c) Tìm khoảng cách giữa các vạch.
+
+::: figure fig:fop-exr-slot {fig=e3-11-exr-slot width=0.75}
+Mặt phẳng Fourier của lưới, với khe hở dọc theo một đường chéo. Chỉ các chấm nằm trong khe hở đi qua được.
+:::
+:::
+
+::: exercise exr:fop-pinhole-size {level=2 kind=computation}
+Laser lục \qty{532}{nm} có chùm tia bán kính $w = \qty{1.0}{mm}$. Thấu kính tiêu cự \qty{25}{mm} hội tụ chùm tia vào lỗ kim. (a) Tìm bán kính của vết sáng. (b) Tìm đường kính của lỗ kim cho qua 99 phần trăm chùm tia. (c) Lỗ kim rộng gấp đôi cho qua nhiều ánh sáng hơn một chút. Lỗ kim này cho qua thứ gì mà lỗ nhỏ hơn chặn lại?
+:::
+
+::: exercise exr:fop-dark-ground {level=3 kind=derivation}
+Cách tử có hệ số truyền qua $t = \frac{1}{2} + \frac{1}{2}\cos(2\pi x'/d)$. Cách tử đặt trong hệ 4f có hai thấu kính bằng nhau, và một vật chặn nhỏ chặn chấm giữa (@fig:fop-exr-dark-ground). (a) Viết trường của ảnh khi không có vật chặn và khi có vật chặn. (b) Chứng tỏ rằng khi có vật chặn, ảnh có các vạch sáng với chu kì $d/2$. (c) Ảnh sáng hay tối ở chỗ cách tử trong suốt, và ở chỗ cách tử không cho ánh sáng qua?
+
+::: figure fig:fop-exr-dark-ground {fig=e3-11-exr-dark-ground width=0.75}
+(a) Cách tử có hệ số truyền qua biến thiên theo hàm cosin. (b) Ba chấm của cách tử trong mặt phẳng Fourier, với một vật chặn nhỏ trên chấm giữa.
+:::
+:::
+
+::: exercise exr:fop-phase-contrast {level=3 kind=derivation}
+Tế bào sống trong nước gần như trong suốt. Tế bào làm ánh sáng trễ một pha nhỏ $\phi(x')$, tính so với nước xung quanh, sao cho $t = e^{i\phi}$ với $|\phi| \ll 1$. (a) Dùng $e^{iu} \approx 1 + iu$, và chứng tỏ rằng ảnh trong hệ 4f có độ rọi năng lượng gần như bằng nhau ở mọi chỗ. (b) Nước chiếm phần lớn thị trường, nên chấm giữa mang số hạng 1. Một bản mỏng trong mặt phẳng Fourier chỉ làm chấm giữa trễ một phần tư sóng, tức nhân chấm giữa với $i$. Chứng tỏ rằng độ rọi năng lượng của ảnh trở thành khoảng $1 + 2\phi$. (c) Một tế bào làm ánh sáng trễ hơn nước 0,10 rad. Tìm độ tương phản của tế bào so với nước, tức hiệu của hai độ rọi năng lượng chia cho độ rọi năng lượng của nước.
+:::
+
+## Tạo ảnh như một phép lọc
+
+::: exercise exr:fop-oil-objective {level=1 kind=computation}
+Vật kính dầu có $\mathrm{NA} = 1{,}40$, và ánh sáng là ánh sáng lam \qty{450}{nm}. (a) Tìm chu kì nhỏ nhất mà vật kính cho thấy trong ánh sáng dọc trục. (b) Tìm chu kì đó trong ánh sáng xiên. (c) Trong hai cách tử có chu kì 200 và \qty{150}{nm}, cách tử nào hiện ra trong ánh sáng xiên?
+:::
+
+::: exercise exr:fop-empty-magnification {level=2 kind=context}
+Kính hiển vi ở trường có vật kính với $\mathrm{NA} = 0{,}25$, và kính tụ sáng lấp đầy nón của vật kính. Ánh sáng là ánh sáng lục \qty{550}{nm}. (a) Tìm chu kì nhỏ nhất mà ảnh có thể cho thấy. (b) Mắt dễ dàng thấy các vạch cách nhau \qty{0.15}{mm} ở \qty{25}{cm}. Tìm số bội giác làm chu kì nhỏ nhất rộng bằng chừng ấy. (c) Với vật kính $10\times$, một học sinh thay thị kính $10\times$ bằng thị kính $25\times$. Số bội giác tăng từ 100 lên 250. Học sinh được thêm gì, và không được thêm gì?
+:::
+
+::: exercise exr:fop-mtf-values {level=1 kind=computation}
+Dùng @eq:fop-mtf, hoặc đọc @fig:fop-exr-mtf. Thấu kính không có khuyết tật được dùng trong ánh sáng lục \qty{550}{nm}. (a) Tìm độ tương phản mà thấu kính truyền cho các vạch \qty{200}{mm^{-1}}, ở f/2,8, f/5,6 và f/11. (b) Một người chụp ảnh muốn độ tương phản ở \qty{200}{mm^{-1}} luôn lớn hơn 0,5. Tìm số f lớn nhất cho phép điều đó.
+
+::: figure fig:fop-exr-mtf {fig=e3-11-exr-mtf width=0.75}
+Hàm truyền của đồng tử tròn không có khuyết tật, theo $f_x/f_\mathrm{c}$.
+:::
+:::
+
+::: exercise exr:fop-coherent-cutoff {level=2 kind=derivation}
+Thấu kính đường kính $D$, tiêu cự $f$, tạo ảnh của một vật được laser chiếu dọc trục. (a) Coi vành thấu kính là màn chắn sáng của hệ 4f. Dùng @eq:fop-lowpass để chứng tỏ rằng ảnh giữ các tần số không gian tới $D/(2\lambda f)$. (b) So sánh với @eq:fop-mtf-cutoff cho ánh sáng của đèn. Giải thích thừa số 2 bằng các cặp sóng của @sec:fop-imaging. (c) Tìm cả hai tần số cắt cho thấu kính ở f/1,8, trong ánh sáng \qty{550}{nm}.
+:::
+
+## Bài thực hành
+
+::: exercise exr:fop-lab-gamma {level=1 kind=computation}
+Điện thoại lưu tâm của ảnh nhiễu xạ thành giá trị điểm ảnh 255, và đỉnh của một vân thành 64. Giá trị tối gần bằng 0. (a) Tìm độ rọi năng lượng của vân theo phần của tâm, với $(p/255)^{2{,}2}$. (b) Nếu không đổi, bạn sẽ báo cáo phần nào? (c) Đó có thể là vân nào trong ảnh nhiễu xạ của khe?
+:::
+
+::: exercise exr:fop-lab-mesh {level=2 kind=context}
+Trong bài thực hành, lưới dây có các lỗ mở cách nhau \qty{0.25}{mm}, và áp vào kính đọc sách có $f = \qty{0.50}{m}$. Chùm tia \qty{650}{nm} có bán kính \qty{0.5}{mm}. (a) Hai dải giấy trong mặt phẳng tiêu để hở một khe rộng \qty{0.6}{mm} dọc theo hàng chấm giữa. Kiểm tra rằng khe cho qua hàng ấy và không cho qua hàng nào khác. (b) Sau mặt phẳng tiêu, ánh sáng lại loe ra. Trên bức tường cách mặt phẳng tiêu \qty{2.0}{m}, vệt sáng cho thấy lưới dây, phóng to $2{,}0/0{,}50 = 4$ lần. Tìm khoảng cách giữa các vạch của vệt sáng khi không có khe. (c) Dự đoán khe làm gì với vệt sáng.
 :::

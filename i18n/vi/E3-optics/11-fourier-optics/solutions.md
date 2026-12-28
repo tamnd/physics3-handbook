@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/11-fourier-optics/solutions.md
-source_hash: "4f5322a3"
+source_hash: "7cd01a16"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,20 @@ reviewed_by: ""
 2. Có $N - 1 = 49$ điểm không và $N - 2 = 48$ đỉnh yếu.
 3. $X_w = 532 \times 10^{-9} \times 0{,}100/(\pi \times 1{,}0 \times 10^{-3}) = \qty{16.9}{\micro m}$.
 4. Mỗi chấm trải ra thành biến đổi Fourier của chùm tia. Chùm tia rộng hơn có biến đổi Fourier hẹp hơn, nên các chấm sắc nét hơn. Theo ngôn ngữ của @eq:fop-n-slits, chùm tia rộng hơn chiếu sáng nhiều khe hơn, và các chấm có độ rộng $1/(Nd)$.
+:::
+
+::: answer chk:fop-4f
+1. Theo @eq:fop-4f-image, ảnh ở $x = -(f_2/f_1)x' = -\qty{2.0}{mm}$, tức cách trục \qty{2.0}{mm} về phía dưới. Với thấu kính \qty{100}{mm}, $f_2/f_1 = 0{,}5$, và điểm ảnh nằm dưới trục \qty{1.0}{mm}.
+2. Khe hở thẳng đứng dọc theo cột chấm có $f_x = 0$. Khe chỉ cho qua các tần số theo $y$, nên ảnh giữ các vạch ngang.
+3. $f_\mathrm{c} = D/(2\lambda f_1) = 1{,}0 \times 10^{-3}/(2 \times 650 \times 10^{-9} \times 0{,}200) = \qty{3.8e3}{m^{-1}}$, tức \qty{3.8}{mm^{-1}}. Chu kì nhỏ nhất là $1/f_\mathrm{c} = \qty{0.26}{mm}$.
+4. Chùm tia trơn, nên ánh sáng của chùm tia rơi vào một vết nhỏ trên trục, bên trong lỗ kim. Gợn là chi tiết mịn có tần số không gian cao, nên ánh sáng của gợn rơi xa trục, lên tấm bìa.
+:::
+
+::: answer chk:fop-imaging
+1. Theo @eq:fop-abbe-oblique, $d_\mathrm{min} = 550\,\mathrm{nm}/(2 \times 1{,}25) = \qty{220}{nm}$.
+2. Các bậc một đi ra ở $n\sin\theta = \lambda/d$, lớn hơn $\mathrm{NA}$. Chúng lọt ra ngoài vật kính. Riêng bậc 0 là sóng phẳng, và nó chiếu sáng ảnh đều.
+3. $f_\mathrm{c} = 1/(\lambda N) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4) = \qty{4.5e5}{m^{-1}}$, tức \qty{455}{mm^{-1}}.
+4. Thấu kính nhân độ tương phản với $M = 0{,}6$, nên các vạch đi ra với độ tương phản $0{,}5 \times 0{,}6 = 0{,}3$.
 :::
 
 ## Trường xa là một biến đổi Fourier
@@ -199,4 +213,148 @@ Dùng cùng bước gần đúng góc nhỏ cho $\sqrt{f^2 + X^2}$ như với đ
 
 ::: hint exr:fop-random-holes
 Viết $|H|^2$ thành $H$ nhân với liên hợp phức $H^*$. Rồi chia các số hạng của tổng kép thành các số hạng có $n = m$ và phần còn lại.
+:::
+
+## Hệ 4f
+
+::: answer exr:fop-4f-magnification
+(a) \qty{0.325}{mm}. (b) \qty{0.30}{mm}, lộn ngược. (c) \qty{0.975}{mm}, và các vạch cách nhau \qty{0.033}{mm}, lộn ngược.
+:::
+
+::: solution exr:fop-4f-magnification
+(a) Theo @eq:fop-scale, các chấm cách nhau $\lambda f_1/d = 650 \times 10^{-9} \times 0{,}050/(1{,}0 \times 10^{-4}) = 3{,}25 \times 10^{-4}$ m, tức \qty{0.325}{mm}.
+
+(b) Theo @eq:fop-4f-image, ảnh lớn gấp $f_2/f_1 = 3$ lần, nên các vạch của ảnh cách nhau \qty{0.30}{mm}. Dấu trừ trong @eq:fop-4f-image làm ảnh lộn ngược.
+
+(c) Giờ thấu kính thứ nhất có tiêu cự \qty{150}{mm}, và các chấm cách nhau xa gấp ba, \qty{0.975}{mm}. Ảnh chỉ lớn bằng $50/150 = 1/3$ lần, với các vạch cách nhau \qty{0.033}{mm}. Ảnh vẫn lộn ngược.
+:::
+
+::: answer exr:fop-slot-rotate
+(a) $f_x = f_y = m/d$. (c) $d/\sqrt{2} = \qty{0.071}{mm}$.
+:::
+
+::: solution exr:fop-slot-rotate
+(a) Chấm $(m, n)$ nằm tại $f_x = m/d$, $f_y = n/d$. Khe hở cho qua các chấm có $n = m$, nên $f_x = f_y = m/d$.
+
+(b) Theo @eq:fop-filter, mỗi chấm được cho qua thêm một số hạng chứa $e^{i2\pi(f_x x + f_y y)f_1/f_2}$. Với $f_x = f_y = m/d$ và hai thấu kính bằng nhau, số hạng này là $e^{i2\pi m(x + y)/d}$. Mọi số hạng chỉ phụ thuộc vào $x$ và $y$ qua $x + y$. Vậy ảnh như nhau dọc theo mỗi đường $x + y = $ hằng số. Các đường này vuông góc với đường chéo của khe hở.
+
+(c) Gọi $u = (x + y)/\sqrt{2}$ là khoảng cách theo phương ngang qua các vạch, dọc theo đường chéo. Số hạng $m = 1$ là $e^{i2\pi\sqrt{2}\,u/d}$, lặp lại khi $u$ tăng thêm $d/\sqrt{2}$. Vậy các vạch cách nhau $\qty{0.10}{mm}/\sqrt{2} = \qty{0.071}{mm}$.
+:::
+
+::: hint exr:fop-slot-rotate
+Ở (c), viết $x + y$ thành $\sqrt{2}$ nhân với khoảng cách dọc theo đường chéo.
+:::
+
+::: answer exr:fop-pinhole-size
+(a) \qty{4.2}{\micro m}. (b) Khoảng \qty{13}{\micro m}. (c) Các gợn có chu kì từ khoảng 1 tới \qty{2}{mm}.
+:::
+
+::: solution exr:fop-pinhole-size
+(a) Theo @eq:fop-beam-spot, $X_w = 532 \times 10^{-9} \times 0{,}025/(\pi \times 1{,}0 \times 10^{-3}) = 4{,}2 \times 10^{-6}$ m.
+
+(b) Như ở @ex:fop-pinhole, lỗ kim bán kính $r$ cho qua phần $1 - e^{-2r^2/X_w^2}$ của chùm tia. Với 0,99, $e^{-2r^2/X_w^2} = 0{,}01$, nên $2r^2/X_w^2 = \ln 100 = 4{,}6$. Khi đó $r = 1{,}52\,X_w = \qty{6.4}{\micro m}$, và đường kính khoảng \qty{13}{\micro m}.
+
+(c) Lỗ kim cho qua các tần số tới $r/(\lambda f) = 6{,}4 \times 10^{-6}/(532 \times 10^{-9} \times 0{,}025) = \qty{480}{m^{-1}}$, ứng với chu kì \qty{2.1}{mm}. Lỗ kim rộng gấp đôi cho qua tới tần số gấp đôi. Nó cho qua các gợn có chu kì từ khoảng 1,0 tới \qty{2.1}{mm}, là những gợn mà lỗ nhỏ hơn chặn lại.
+:::
+
+::: answer exr:fop-dark-ground
+(b) $I \propto \frac{1}{8}[1 + \cos(4\pi x/d)]$. (c) Sáng ở cả hai chỗ.
+:::
+
+::: solution exr:fop-dark-ground
+(a) Viết $t = \frac{1}{2} + \frac{1}{4}e^{i2\pi x'/d} + \frac{1}{4}e^{-i2\pi x'/d}$. Chấm giữa mang số hạng $\frac{1}{2}$, còn hai chấm bên mang hai số hạng kia. Với hai thấu kính bằng nhau và không có vật chặn, @eq:fop-4f-image cho trường $t(-x) = \frac{1}{2} + \frac{1}{2}\cos(2\pi x/d)$. Khi có vật chặn, số hạng $\frac{1}{2}$ mất đi, và trường là $\frac{1}{2}\cos(2\pi x/d)$.
+
+(b) Độ rọi năng lượng là bình phương, $\frac{1}{4}\cos^2(2\pi x/d) = \frac{1}{8}[1 + \cos(4\pi x/d)]$. Hàm cosin của $4\pi x/d$ lặp lại khi $x$ tăng thêm $d/2$. Vậy ảnh có số vạch sáng gấp đôi cách tử.
+
+(c) Ở chỗ cách tử trong suốt, $t = 1$ và trường là $\frac{1}{2}$. Ở chỗ cách tử không cho ánh sáng qua, $t = 0$ và trường là $-\frac{1}{2}$. Cả hai cho độ rọi năng lượng $\frac{1}{4}$, nên cả hai đều sáng. Ảnh tối ở chỗ $t = \frac{1}{2}$, nằm giữa hai chỗ ấy.
+:::
+
+::: answer exr:fop-phase-contrast
+(c) Khoảng 0,2.
+:::
+
+::: solution exr:fop-phase-contrast
+(a) Với $t \approx 1 + i\phi$, ảnh của hệ 4f có trường $1 + i\phi$, lộn ngược. Độ rọi năng lượng là $|1 + i\phi|^2 = 1 + \phi^2$. Vì $|\phi| \ll 1$, giá trị này gần bằng 1 ở mọi chỗ, và không thể thấy tế bào.
+
+(b) Bản mỏng nhân chấm giữa, tức số hạng 1, với $i$. Trường trở thành $i + i\phi = i(1 + \phi)$. Độ rọi năng lượng là $(1 + \phi)^2 \approx 1 + 2\phi$. Giờ độ rọi năng lượng đi theo pha.
+
+(c) Nước có $\phi = 0$ và độ rọi năng lượng 1. Tế bào có $(1 + 0{,}10)^2 = 1{,}21$. Độ tương phản của tế bào là 0,21, khoảng 0,2, và mắt thấy ngay. Đây là kính hiển vi tương phản pha của Zernike.
+:::
+
+::: hint exr:fop-phase-contrast
+Ở (b), chỉ nhân số hạng 1 với $i$, và giữ nguyên số hạng $i\phi$.
+:::
+
+## Tạo ảnh như một phép lọc
+
+::: answer exr:fop-oil-objective
+(a) \qty{321}{nm}. (b) \qty{161}{nm}. (c) Cách tử \qty{200}{nm}.
+:::
+
+::: solution exr:fop-oil-objective
+(a) Theo @eq:fop-abbe-axial, $d_\mathrm{min} = 450\,\mathrm{nm}/1{,}40 = \qty{321}{nm}$.
+
+(b) Theo @eq:fop-abbe-oblique, $d_\mathrm{min} = 450\,\mathrm{nm}/2{,}80 = \qty{161}{nm}$.
+
+(c) Chu kì \qty{200}{nm} lớn hơn \qty{161}{nm}, nên bậc 1 của cách tử này đi vào nón, và các vạch hiện ra. Chu kì \qty{150}{nm} nhỏ hơn giá trị đó, nên ảnh của cách tử này chỉ là ánh sáng trơn.
+:::
+
+::: answer exr:fop-empty-magnification
+(a) \qty{1.1}{\micro m}. (b) Khoảng 140. (c) Nhìn dễ hơn, nhưng không có chi tiết mịn hơn.
+:::
+
+::: solution exr:fop-empty-magnification
+(a) Kính tụ sáng lấp đầy nón cho giới hạn của ánh sáng xiên, $d_\mathrm{min} = \lambda/(2\,\mathrm{NA}) = 550\,\mathrm{nm}/0{,}50 = \qty{1.1}{\micro m}$.
+
+(b) Số bội giác là $\qty{0.15}{mm}/\qty{1.1}{\micro m} = 136$, khoảng 140.
+
+(c) Ở 100 lần, chu kì nhỏ nhất trông rộng \qty{0.11}{mm}, hơi nhỏ để nhìn dễ dàng. Ở 250 lần, nó trông rộng \qty{0.28}{mm}, dễ thấy hơn. Nhưng vật kính cho qua cùng các bậc như trước, nên không có chu kì nào mịn hơn hiện ra (@sec:fop-imaging). Vượt xa vài trăm lần, kích thước lớn thêm không cho thấy gì mới.
+:::
+
+::: answer exr:fop-mtf-values
+(a) 0,61; 0,27 và 0. (b) f/3,7.
+:::
+
+::: solution exr:fop-mtf-values
+(a) Theo @eq:fop-mtf-cutoff, các tần số cắt là $1/(\lambda N) = 649$, 325 và \qty{165}{mm^{-1}}. Các vạch \qty{200}{mm^{-1}} nằm ở $f_x/f_\mathrm{c} = 0{,}31$ và 0,62, còn ở f/11 thì ở trên tần số cắt. @eq:fop-mtf cho $M = 0{,}61$ và 0,27, và $M = 0$ ở f/11.
+
+(b) @eq:fop-mtf cho $M = 0{,}5$ tại $f_x/f_\mathrm{c} = 0{,}404$. Vậy tần số cắt phải ít nhất là $\qty{200}{mm^{-1}}/0{,}404 = \qty{495}{mm^{-1}}$. Khi đó $N = 1/(\lambda f_\mathrm{c}) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4{,}95 \times 10^5\,\mathrm{m^{-1}}) = 3{,}7$. Vậy f/3,7 là số f lớn nhất giữ độ tương phản trên 0,5. Trên một ống kính có các nấc thường gặp, điều đó nghĩa là f/3,5 hoặc mở rộng hơn.
+:::
+
+::: answer exr:fop-coherent-cutoff
+(c) \qty{505}{mm^{-1}} với laser, và \qty{1010}{mm^{-1}} với đèn.
+:::
+
+::: solution exr:fop-coherent-cutoff
+(a) Ánh sáng laser dọc trục đặt bậc 0 ở tâm đồng tử. Tần số $f_x$ đi ra ở $\sin\theta = \lambda f_x$. Nó cắt mặt phẳng của vành thấu kính ở cách tâm khoảng $\lambda f f_x$. Nó đi qua được nếu $\lambda f f_x \le D/2$, chính là @eq:fop-lowpass: $f_x \le D/(2\lambda f)$.
+
+(b) Trong ánh sáng laser, mỗi tần số phải đi qua cùng với bậc 0, nằm ở tâm. Trong ánh sáng của đèn, hai sóng của một cặp có thể đi qua đồng tử ở bất cứ đâu, miễn là cả hai nằm bên trong. Chúng có thể nằm ở hai mép đối diện, cách nhau trọn một đường kính. Vậy khoảng cách giữa chúng có thể đạt tới $D$ thay vì $D/2$, và tần số cắt tăng gấp đôi.
+
+(c) Với laser, $f_\mathrm{c} = 1/(2\lambda N) = 1/(2 \times 550 \times 10^{-9}\,\mathrm{m} \times 1{,}8) = \qty{505}{mm^{-1}}$. Với đèn, @eq:fop-mtf-cutoff cho giá trị gấp đôi, \qty{1010}{mm^{-1}}.
+:::
+
+## Bài thực hành
+
+::: answer exr:fop-lab-gamma
+(a) 0,048. (b) 0,25. (c) Vân thứ nhất, với 0,047.
+:::
+
+::: solution exr:fop-lab-gamma
+(a) Độ rọi năng lượng của vân bằng $(64/255)^{2{,}2} = 0{,}251^{2{,}2} = 0{,}048$ lần tâm.
+
+(b) Nếu không đổi, $64/255 = 0{,}25$, lớn gấp năm lần giá trị đúng.
+
+(c) Các vân của khe có đỉnh 0,047; 0,017 và 0,008 (@sec:fop-milestone-lab). Giá trị 0,048 khớp với vân thứ nhất.
+:::
+
+::: answer exr:fop-lab-mesh
+(b) \qty{1.0}{mm}. (c) Chỉ các vạch dọc ở lại, cách nhau \qty{1.0}{mm}.
+:::
+
+::: solution exr:fop-lab-mesh
+(a) Các chấm cách nhau $\lambda f/d = 650 \times 10^{-9} \times 0{,}50/(0{,}25 \times 10^{-3}) = 1{,}3 \times 10^{-3}$ m. Theo @eq:fop-beam-spot, mỗi chấm có bán kính $\lambda f/(\pi w) = \qty{0.21}{mm}$. Khe rộng \qty{0.6}{mm} trải \qty{0.3}{mm} về mỗi bên hàng giữa. Khe chứa phần lớn ánh sáng của hàng ấy. Các hàng kế bên, cách \qty{1.3}{mm}, rơi lên giấy.
+
+(b) Vệt sáng cho thấy lưới dây lớn gấp bốn lần, nên các vạch của vệt sáng cách nhau $4 \times \qty{0.25}{mm} = \qty{1.0}{mm}$.
+
+(c) Khe chỉ cho qua hàng có $f_y = 0$, như ở phần mở đầu (@sec:fop-4f). Vậy vệt sáng chỉ giữ các vạch thay đổi theo $x$, tức các vạch dọc, vẫn cách nhau \qty{1.0}{mm}. Các vạch ngang biến mất. Xoay khe cho thẳng đứng, thì các vạch kia biến mất.
 :::

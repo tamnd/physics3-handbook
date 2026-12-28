@@ -308,13 +308,13 @@ In (b), multiply only the term 1 by $i$, and leave the term $i\phi$ as it is.
 :::
 
 ::: answer exr:fop-mtf-values
-(a) 0.61, 0.27 and 0. (b) About f/3.6.
+(a) 0.61, 0.27 and 0. (b) f/3.7.
 :::
 
 ::: solution exr:fop-mtf-values
 (a) By @eq:fop-mtf-cutoff the cut-offs are $1/(\lambda N) = 649$, 325 and \qty{165}{mm^{-1}}. The bars of \qty{200}{mm^{-1}} lie at $f_x/f_\mathrm{c} = 0.31$ and 0.62, and above the cut-off at f/11. @eq:fop-mtf gives $M = 0.61$ and 0.27, and $M = 0$ at f/11.
 
-(b) @eq:fop-mtf gives $M = 0.5$ at $f_x/f_\mathrm{c} = 0.40$. So the cut-off must be at least $\qty{200}{mm^{-1}}/0.40 = \qty{495}{mm^{-1}}$. Then $N = 1/(\lambda f_\mathrm{c}) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4.95 \times 10^5\,\mathrm{m^{-1}}) = 3.7$. About f/3.5 is the largest f-number that keeps the contrast above 0.5.
+(b) @eq:fop-mtf gives $M = 0.5$ at $f_x/f_\mathrm{c} = 0.404$. So the cut-off must be at least $\qty{200}{mm^{-1}}/0.404 = \qty{495}{mm^{-1}}$. Then $N = 1/(\lambda f_\mathrm{c}) = 1/(550 \times 10^{-9}\,\mathrm{m} \times 4.95 \times 10^5\,\mathrm{m^{-1}}) = 3.7$. So f/3.7 is the largest f-number that keeps the contrast above 0.5. On a lens with the usual stops, that means f/3.5 or wider.
 :::
 
 ::: answer exr:fop-coherent-cutoff
