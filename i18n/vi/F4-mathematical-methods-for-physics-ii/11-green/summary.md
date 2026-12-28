@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/11-green/summary.md
-source_hash: "c37f19bf"
+source_hash: "c93fc012"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ reviewed_by: ""
 - Một góc xe \qty{350}{kg} dao động ở \qty{1.2}{Hz} với $\gamma = 0{,}30\,\omega_0$ lún \qty{3.70}{cm} khi một hành khách \qty{75}{kg} ngồi vào. Đặt tải tức thì thì góc xe vọt lố tới \qty{5.07}{cm}; đặt trong \qty{0.2}{s} thì \qty{4.95}{cm}; trong \qty{1.0}{s} thì \qty{3.95}{cm}. Một tải là đột ngột khi nó được đặt vào trong một phần nhỏ của chu kì.
 - Hàm Green của $-\nabla^2$ trong toàn không gian là $1/(4\pi\lvert\mathbf{r} - \mathbf{r}'\rvert)$, và thế của một phân bố điện tích bất kì là tổng các thế của từng phần nhỏ của nó.
 - Phía trên một tấm kim loại nối đất, một điện tích $q$ ở độ cao $z_0$ có thế bằng thế của $q$ cộng với một điện tích ảnh $-q$ ở độ sâu $z_0$. Tấm mang điện tích mặt $\sigma = -qz_0/\bigl(2\pi(s^2 + z_0^2)^{3/2}\bigr)$, tổng cộng $-q$, một nửa nằm trong bán kính $\sqrt{3}\,z_0$, và điện tích bị hút về phía tấm với lực $q^2/(16\pi\varepsilon_0z_0^2)$.
-- Một hạt mực rộng \qty{8}{\mu m} mang \qty{20}{\mu C/g} bám vào trống kim loại với lực chừng \qty{4.9e-9}{N}, gấp chừng $1700$ lần trọng lượng của nó, nên máy in phải dùng điện trường để di chuyển mực.
+- Một hạt mực rộng \qty{8}{\micro m} mang \qty{20}{\micro C/g} bám vào trống kim loại với lực chừng \qty{4.9e-9}{N}, gấp chừng $1700$ lần trọng lượng của nó, nên máy in phải dùng điện trường để di chuyển mực.

@@ -34,7 +34,8 @@ def sag(a, b):
         a.path([f(x, 0), f(x, TOWER)], color="ink", width=style.CURVE)
     f.curve((XS, TOWER - PAR), color="accent")
     a.label(f(SPAN / 2, TOWER - SAG), "6.42\\,\\mathrm{m}", pos="above", size="small", gap=3)
-    ph.dimension(a, f(0, -20), f(SPAN, -20), "300\\,\\mathrm{m}")
+    ph.dimension(a, f(0, -20), f(SPAN, -20))
+    a.label(f(SPAN / 2, -20), "300\\,\\mathrm{m}", pos="below", color="ink")
     a.caption = "to scale"
 
     g = ph.Frame(b, (0, SPAN), (-7.5, 0.6), box=(0, 0, 2.6, 2.6 * 20 * 8.1 / SPAN))

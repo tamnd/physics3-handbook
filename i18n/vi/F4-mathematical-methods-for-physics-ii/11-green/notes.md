@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/11-green/notes.md
-source_hash: "69249179"
+source_hash: "7714f428"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Nửa sau của chương này dựng hàm Green của phương trình truyền n
 
 ## Dữ liệu
 
-Sợi dây đàn hồi ở phần mở đầu là dây thun mũ hay dây chằng hàng dày chừng \qty{4}{mm}, nặng \qty{4}{g} mỗi mét. Đường dây điện của @ex:grn-power-line dùng loại dây nhôm lõi thép có tên Drake, \qty{1.628}{kg/m}, một cỡ phổ biến cho đường dây cao thế; lực căng của nó lấy chừng một phần năm lực kéo đứt. Sợi dây của @ex:grn-wire dùng độ dẫn nhiệt của đồng, \qty{400}{W/(m K)}. Hệ số tỏa nhiệt ra không khí đứng yên, $h = \qty{20}{W/(m^2 K)}$, là một giá trị vừa phải: một sợi dây mảnh tỏa nhiệt ra không khí nhanh hơn một tấm rộng, và bức xạ thêm vào một chút. Góc xe của @ex:grn-car có dao động nhún của thân xe gần \qty{1.2}{Hz} và độ cản bằng $0{,}3$ giá trị tới hạn, cả hai đều trong khoảng thường gặp ở ô tô [@gillespie1992]. Mực \qty{8}{\mu m} mang \qty{20}{\mu C/g} là điển hình cho máy in dùng mực khô; các hạt mực thật có kích cỡ và điện tích trải trong một khoảng [@schein1992].
+Sợi dây đàn hồi ở phần mở đầu là dây thun mũ hay dây chằng hàng dày chừng \qty{4}{mm}, nặng \qty{4}{g} mỗi mét. Đường dây điện của @ex:grn-power-line dùng loại dây nhôm lõi thép có tên Drake, \qty{1.628}{kg/m}, một cỡ phổ biến cho đường dây cao thế; lực căng của nó lấy chừng một phần năm lực kéo đứt. Sợi dây của @ex:grn-wire dùng độ dẫn nhiệt của đồng, \qty{400}{W/(m K)}. Hệ số tỏa nhiệt ra không khí đứng yên, $h = \qty{20}{W/(m^2 K)}$, là một giá trị vừa phải: một sợi dây mảnh tỏa nhiệt ra không khí nhanh hơn một tấm rộng, và bức xạ thêm vào một chút. Góc xe của @ex:grn-car có dao động nhún của thân xe gần \qty{1.2}{Hz} và độ cản bằng $0{,}3$ giá trị tới hạn, cả hai đều trong khoảng thường gặp ở ô tô [@gillespie1992]. Mực \qty{8}{\micro m} mang \qty{20}{\micro C/g} là điển hình cho máy in dùng mực khô; các hạt mực thật có kích cỡ và điện tích trải trong một khoảng [@schein1992].
 
 ## Các sách khác
 
