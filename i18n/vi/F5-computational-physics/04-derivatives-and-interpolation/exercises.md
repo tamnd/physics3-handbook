@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/04-derivatives-and-interpolation/exercises.md
-source_hash: "235aed13"
+source_hash: "7e1929f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Sai số c
 :::
 
 ::: exercise exr:drv-gay {level=2 kind=computation}
-Tyson Gay về nhì trong cùng cuộc đua. Bộ số liệu `berlin-2009-100m` cho các thời điểm anh qua mười một mốc từ 0 tới 100 m. Chúng là 0,144; 1,91; 2,93; 3,84; 4,70; 5,54; 6,36; 7,19; 8,02; 8,86 và 9,71 s. Hãy lấy độ bất định chuẩn 0,02 s cho mỗi thời điểm, độc lập giữa các mốc. (a) Tìm tốc độ trung bình của anh trên mỗi đoạn 10 m. Nó lớn nhất trên đoạn nào? (b) Tìm tốc độ của anh ở mốc 50 m bằng sai phân tiến, lùi và trung tâm, mỗi giá trị kèm độ bất định của nó. (c) Số liệu laze cho tốc độ cao nhất của anh là 12,20 m/s ở 55,23 m [@graubner2011]. Giá trị đó có phù hợp với (a) không? (d) Tốc độ trung bình lớn nhất trên 10 m của Bolt là 12,35 m/s, trên đoạn từ 60 tới 70 m. Chỉ riêng các thời điểm qua mốc có cho thấy tốc độ cao nhất của Bolt lớn hơn của Gay không?
+Tyson Gay về nhì trong cùng cuộc đua. Bộ số liệu `berlin-2009-100m` cho các thời điểm anh qua mười một mốc từ 0 tới 100 m. Chúng là 0,144; 1,91; 2,93; 3,84; 4,70; 5,54; 6,36; 7,19; 8,02; 8,86 và 9,71 s. Hãy lấy độ bất định chuẩn 0,02 s cho mỗi thời điểm, độc lập giữa các mốc. (a) Tìm tốc độ trung bình của anh trên mỗi đoạn 10 m. Nó lớn nhất trên đoạn nào? (b) Tìm tốc độ của anh ở mốc 50 m bằng sai phân tiến, lùi và trung tâm, mỗi giá trị kèm độ bất định của nó. (c) Số liệu laze cho tốc độ cao nhất của anh là 12,20 m/s ở 55,23 m [@graubner2011]. Giá trị đó có phù hợp với (a) không? (d) Tốc độ trung bình lớn nhất trên 10 m của Bolt là 12,35 m/s, trên đoạn từ 60 tới 70 m. Không dùng số liệu laze, các thời điểm qua mốc có cho thấy tốc độ cao nhất của Bolt lớn hơn của Gay không?
 :::
 
 ## Bước tốt nhất
@@ -27,7 +27,7 @@ Giả sử chỉ các giá trị của $f$ mang sai số làm tròn, mỗi giá 
 :::
 
 ::: exercise exr:drv-large-x {level=2 kind=computation}
-Xét $f(x) = \ln x$ tại $x = 10^6$, nơi $f'(x) = 10^{-6}$. (a) Tìm khoảng cách giữa các số `float64` gần $10^6$. Với $h = 10^{-8}$, máy tính thực hiện bước nào? (b) Chỉ riêng điều đó, một thương chia cho $h$ thay vì cho `xp - x` sẽ mang sai số tương đối lớn đến đâu? (c) `Forward` với $h = 10^{-8}$ cho $1{,}0646 \times 10^{-6}$. Hãy so sánh sai số của nó với số hạng làm tròn của @eq:drv-forward-bound. (d) Tìm bước tốt nhất từ @eq:drv-forward-best, rồi so sánh nó với quy tắc $\sqrt{\epsilon_\mathrm{m}}\max(\lvert x \rvert, 1)$ của @sec:drv-best-step.
+Xét $f(x) = \ln x$ tại $x = 10^6$, nơi $f'(x) = 10^{-6}$. (a) Tìm khoảng cách giữa các số `float64` gần $10^6$. Với $h = 10^{-8}$, máy tính thực hiện bước nào? (b) Điều đó gây ra sai số tương đối lớn đến đâu cho một thương chia cho $h$ thay vì cho `xp - x`? (c) `Forward` với $h = 10^{-8}$ cho $1{,}0646 \times 10^{-6}$. Hãy so sánh sai số của nó với số hạng làm tròn của @eq:drv-forward-bound. (d) Tìm bước tốt nhất từ @eq:drv-forward-best, rồi so sánh nó với quy tắc $\sqrt{\epsilon_\mathrm{m}}\max(\lvert x \rvert, 1)$ của @sec:drv-best-step.
 :::
 
 ## Ngoại suy Richardson

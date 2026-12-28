@@ -13,7 +13,7 @@ Return to your predictions at the start of the chapter. (a) What is the error of
 :::
 
 ::: exercise exr:drv-gay {level=2 kind=computation}
-Tyson Gay ran second in the same race. The data set `berlin-2009-100m` gives his times at the eleven marks from 0 to 100 m as 0.144, 1.91, 2.93, 3.84, 4.70, 5.54, 6.36, 7.19, 8.02, 8.86 and 9.71 s. Take a standard uncertainty of 0.02 s for each time, independent between marks. (a) Find his mean speed over each 10 m. Over which stretch is it largest? (b) Find his speed at 50 m by the forward, backward and central differences, each with its uncertainty. (c) The laser record gives his top speed as 12.20 m/s at 55.23 m [@graubner2011]. Does it agree with (a)? (d) Bolt's largest mean speed over 10 m is 12.35 m/s, over 60 to 70 m. Can the splits alone show that Bolt's top speed was higher than Gay's?
+Tyson Gay ran second in the same race. The data set `berlin-2009-100m` gives his times at the eleven marks from 0 to 100 m as 0.144, 1.91, 2.93, 3.84, 4.70, 5.54, 6.36, 7.19, 8.02, 8.86 and 9.71 s. Take a standard uncertainty of 0.02 s for each time, independent between marks. (a) Find his mean speed over each 10 m. Over which stretch is it largest? (b) Find his speed at 50 m by the forward, backward and central differences, each with its uncertainty. (c) The laser record gives his top speed as 12.20 m/s at 55.23 m [@graubner2011]. Does it agree with (a)? (d) Bolt's largest mean speed over 10 m is 12.35 m/s, over 60 to 70 m. Without the laser record, can the splits show that Bolt's top speed was higher than Gay's?
 :::
 
 ## The best step
@@ -23,7 +23,7 @@ Assume that the values of $f$ carry the only round-off, each with a relative err
 :::
 
 ::: exercise exr:drv-large-x {level=2 kind=computation}
-Take $f(x) = \ln x$ at $x = 10^6$, where $f'(x) = 10^{-6}$. (a) Find the gap between `float64` numbers near $10^6$. Which step does the computer take for $h = 10^{-8}$? (b) How large a relative error would a quotient divided by $h$ rather than by `xp - x` carry from that alone? (c) `Forward` with $h = 10^{-8}$ gives $1.0646 \times 10^{-6}$. Compare its error with the round-off term of @eq:drv-forward-bound. (d) Find the best step from @eq:drv-forward-best, and compare it with the rule $\sqrt{\epsilon_\mathrm{m}}\max(\lvert x \rvert, 1)$ of @sec:drv-best-step.
+Take $f(x) = \ln x$ at $x = 10^6$, where $f'(x) = 10^{-6}$. (a) Find the gap between `float64` numbers near $10^6$. Which step does the computer take for $h = 10^{-8}$? (b) How large a relative error would that give a quotient divided by $h$ rather than by `xp - x`? (c) `Forward` with $h = 10^{-8}$ gives $1.0646 \times 10^{-6}$. Compare its error with the round-off term of @eq:drv-forward-bound. (d) Find the best step from @eq:drv-forward-best, and compare it with the rule $\sqrt{\epsilon_\mathrm{m}}\max(\lvert x \rvert, 1)$ of @sec:drv-best-step.
 :::
 
 ## Richardson extrapolation

@@ -209,7 +209,7 @@ Số liệu laze cho thấy Bolt đạt 99 phần trăm tốc độ cao nhất c
 
 Trung bình của tốc độ tiến và tốc độ lùi là 12,12 m/s, bằng tốc độ trung tâm tới bốn chữ số. Độ bất định của nó là bao nhiêu? Hai tốc độ dùng chung thời điểm ở mốc 50 m. Một sai số làm $t(50)$ quá lớn sẽ làm tốc độ tiến quá lớn và tốc độ lùi quá nhỏ. Vì thế hai tốc độ tương quan với nhau. Hiệp phương sai của chúng là $-v_+^2 v_-^2 u^2(t)/h^2 = -0{,}086$ (m/s)$^2$, trong đó $v_+$ và $v_-$ là tốc độ tiến và tốc độ lùi. Điều đó ứng với hệ số tương quan $-1/2$.
 
-Nếu bỏ qua hiệp phương sai, trung bình có độ bất định $\sqrt{0{,}42^2 + 0{,}41^2}/2 = 0{,}29$ m/s. Khi tính cả hiệp phương sai, phương sai của trung bình là $(0{,}42^2 + 0{,}41^2 - 2 \times 0{,}086)/4$, và độ bất định là 0,21 m/s. Đó đúng là độ bất định của tốc độ trung tâm, như lẽ phải vậy. Sai số của $t(50)$ triệt tiêu trong trung bình tới bậc nhất, và chỉ còn lại các thời điểm ở 40 m và 60 m.
+Nếu bỏ qua hiệp phương sai, trung bình có độ bất định $\sqrt{0{,}42^2 + 0{,}41^2}/2 = 0{,}29$ m/s. Khi tính cả hiệp phương sai, phương sai của trung bình là $(0{,}42^2 + 0{,}41^2 - 2 \times 0{,}086)/4$, và độ bất định là 0,21 m/s. Đúng như ta mong đợi, đó là độ bất định của tốc độ trung tâm. Sai số của $t(50)$ triệt tiêu trong trung bình tới bậc nhất, và chỉ còn lại các thời điểm ở 40 m và 60 m.
 
 ::: check chk:drv-differences
 1. Tìm $D_+ f$, $D_- f$ và $D_0 f$ của $f(x) = x^2$ tại $x = 3$ với $h = 0{,}5$. Thương nào bằng $f'(3) = 6$, và vì sao?

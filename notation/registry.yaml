@@ -2659,6 +2659,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the order of a method'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the order of convergence'
@@ -8294,6 +8297,9 @@ symbols:
     concept: measurement-uncertainty-f2
     volume: F2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the standard uncertainty of a split time'
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the covariance of the intercept and the slope'
@@ -10241,10 +10247,6 @@ symbols:
   - latex: 'D^2'
     macro: 'D^2'
     meaning: 'the central second difference'
-    volume: F5
-  - latex: 'u(t)'
-    macro: 'u(t)'
-    meaning: 'the standard uncertainty of a split time'
     volume: F5
   - latex: 'E_+'
     macro: 'E_+'

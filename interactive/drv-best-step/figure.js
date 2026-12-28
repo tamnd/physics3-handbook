@@ -53,7 +53,9 @@ phbFigure("drv-best-step", (function () {
       else if (l > LHF + 0.5) say = "mid";
       else if (l >= LHF - 0.5) say = "fbest";
       else say = "small";
-      return { l: l, ef: ef, ec: ec, df: digits(ef), dc: digits(ec), say: say };
+      // the digits are rounded to one decimal, as the readout shows them
+      return { l: l, ef: ef, ec: ec, df: Math.round(10 * digits(ef)) / 10, dc: Math.round(10 * digits(ec)) / 10,
+        say: say };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = [];
