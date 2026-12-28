@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/02-signals-in-time-and-frequency/solutions.md
-source_hash: "00394937"
+source_hash: "da788311"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,27 @@ reviewed_by: ""
 2. Tại $f_0$, hệ số khuếch đại là $Q = 6{,}32$, tức $+16{,}0$ dB. Ở xa phía trên, nó giảm $40$ dB mỗi đêcac.
 3. $R = 2\sqrt{L/C} = 2\sqrt{10^5}\,\unit{Ω} = \qty{632}{Ω}$, với $Q = 0{,}5$.
 4. Chu kì $\qty{0.10}{ms}$ cho $f_0 \approx \qty{10}{kHz}$. Dao động giảm còn vài phần trăm sau khoảng $Q$ chu kì, nên $Q \approx 10$.
+:::
+
+::: answer chk:sig-time-frequency
+1. Tần số gãy phía trên là $\qty{20}{kHz}$, nên $t_\mathrm{r} \approx 0{,}35/\qty{20}{kHz} = \qty{17.5}{\mu s}$. Tần số gãy phía dưới không ảnh hưởng gì đến sườn.
+2. $f_\mathrm{c} \approx 0{,}35/\qty{2.0}{\mu s} = \qty{175}{kHz}$.
+3. Nửa chu kì là $\qty{0.25}{ms} = RC$, nên $a = \mathrm{e}^{-1} = 0{,}368$, và theo @eq:sig-square-levels, tín hiệu ra dao động giữa $1/1{,}368 = \qty{0.731}{V}$ và $0{,}368/1{,}368 = \qty{0.269}{V}$.
+4. Theo @eq:sig-tilt, $\pi f_\mathrm{L}/\qty{50}{Hz} < 0{,}02$, nên $f_\mathrm{L} < \qty{0.318}{Hz}$.
+:::
+
+::: answer chk:sig-lumped
+1. $\ell < v/(10f)$ cho $f < v/(10\ell) = \qty{2.0e8}{m/s}/\qty{10}{m} = \qty{20}{MHz}$.
+2. Không, nhưng rất sát giới hạn. Độ trễ trên $\qty{30}{cm}$ là $\qty{1.5}{ns}$, lớn hơn $t_\mathrm{r}/3{,}5 = \qty{1.43}{ns}$; tương tự, $0{,}35/\qty{5}{ns} = \qty{70}{MHz}$ có $\lambda/10 = \qty{0.286}{m}$, ngắn hơn sợi cáp một chút. Sợi cáp nằm ngay ranh giới, và các sườn của nó sẽ có những gợn sóng nhỏ.
+3. $Z_0 = \sqrt{L'/C'} = \sqrt{2500}\,\unit{Ω} = \qty{50}{Ω}$, và $v = 1/\sqrt{L'C'} = \qty{2.0e8}{m/s}$.
+4. Vòng mạch có $\qty{20}{m}$ dây đồng, nên $R = 1{,}68 \times 10^{-8} \times 20/(1{,}5 \times 10^{-6}) = \qty{0.224}{Ω}$. Loa nhận $4/4{,}224 = 0{,}947$ hiệu điện thế, tức mất $0{,}47$ dB.
+:::
+
+::: answer chk:sig-sound-card
+1. $f_\mathrm{L} = 1/(2\pi \times 47000 \times 2{,}2 \times 10^{-6}) = \qty{1.54}{Hz}$, và theo @eq:sig-tilt, độ sụt là $\pi \times 1{,}54/50 = 0{,}097$ của biên độ, khoảng 10 %.
+2. Đến một nửa tần số lấy mẫu, $\qty{22.05}{kHz}$, như Chương 9 sẽ chỉ ra.
+3. Biên độ có thể lên đến $\qty{0.90}{V}$, nên giá trị hiệu dụng là $0{,}90/\sqrt{2} = \qty{0.636}{V}$.
+4. Mỗi đầu vào của card có một đầu là đất của nó, và đầu này được nối với đất của đầu ra. Trong bộ lọc thông dải, không đầu nào của cuộn cảm ở mức đất: cuộn cảm nằm giữa nguồn và tụ điện. Một kênh mắc qua cuộn cảm sẽ nối một đầu của nó xuống đất và làm ngắn mạch một phần của mạch.
 :::
 
 ## Bài tập
@@ -153,4 +174,96 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 (b) Theo @eq:sig-peak, đỉnh là $15{,}8/\sqrt{1 - 0{,}001} = 15{,}8$, tức $+24{,}0$ dB, gần như ngay tại $f_0$.
 
 (c) $\gamma = R/(2L) = \qty{1000}{s^{-1}}$ và $\omega_\mathrm{d} = \qty{31607}{rad/s}$, nên độ vọt lố là $\mathrm{e}^{-\pi \times 1000/31607} = \mathrm{e}^{-0{,}0994} = 0{,}905$, và đỉnh đầu tiên là $\qty{1.91}{V}$. Dao động giảm còn khoảng 4 % sau $Q \approx 16$ chu kì, khoảng $\qty{3}{ms}$. Một cuộn cảm không có điện trở mắc thêm làm thành một bộ lọc thông thấp kém: nó dao động, và khuếch đại dải tần gần $f_0$ lên mười sáu lần.
+:::
+
+::: answer exr:sig-scope-rise
+(a) $\qty{17.5}{ns}$. (b) $\qty{20.2}{ns}$. (c) Ít nhất $\qty{109}{MHz}$.
+:::
+
+::: solution exr:sig-scope-rise
+(a) $t_\mathrm{r} = 0{,}35/\qty{20}{MHz} = \qty{17.5}{ns}$.
+
+(b) Các bình phương cộng lại: $\sqrt{10^2 + 17{,}5^2}\ \mathrm{ns} = \qty{20.2}{ns}$. Màn hình cho thấy thời gian tăng gấp đôi thời gian tăng thật, và phần lớn cái nó cho thấy là của chính máy hiện sóng.
+
+(c) $\sqrt{1 + (t_\mathrm{s}/\qty{10}{ns})^2} \le 1{,}05$ cho $t_\mathrm{s} \le 0{,}320 \times \qty{10}{ns} = \qty{3.20}{ns}$, nên bề rộng dải thông phải ít nhất là $0{,}35/\qty{3.20}{ns} = \qty{109}{MHz}$. Từ đó có quy tắc kinh nghiệm: máy hiện sóng nên nhanh hơn sườn cần đo chừng ba lần.
+:::
+
+::: answer exr:sig-square-design
+(a) $RC \le \qty{109}{\mu s}$ và $f_\mathrm{c} \ge \qty{1.46}{kHz}$. (b) $\qty{239}{\mu s}$. (c) $1{,}46$ lần.
+:::
+
+::: solution exr:sig-square-design
+(a) Tín hiệu ra đạt đến $V_\text{max} = 1/(1 + a)$, và $V_\text{max} \ge 0{,}99$ đòi hỏi $a \le 0{,}0101$. Vậy $T/(2RC) = \pi f_\mathrm{c}/f \ge -\ln 0{,}0101 = 4{,}60$. Với $T/2 = \qty{0.50}{ms}$, điều này cho $RC \le \qty{109}{\mu s}$ và $f_\mathrm{c} \ge 4{,}60 \times \qty{1.0}{kHz}/\pi = \qty{1.46}{kHz}$. Mức thấp nhất là $a/(1 + a) \le 0{,}01$, với cùng con số đó.
+
+(b) $t_\mathrm{r} = RC\ln 9 = 2{,}20 \times \qty{109}{\mu s} = \qty{239}{\mu s}$, khoảng một nửa của nửa chu kì.
+
+(c) Tần số gãy chỉ bằng $1{,}46$ lần tần số của sóng: hoạ âm bậc ba nằm phía trên nó và bị cắt còn $0{,}44$ độ lớn ban đầu. Vậy mà mỗi đỉnh vẫn đạt 99 % của bước nhảy. Sóng không còn vuông ở các sườn, vốn kéo dài một phần tư mili giây, nhưng nó vẫn đạt đến các mức của mình. Một sóng phải giữ vuông đến đâu là tuỳ vào điều ta đòi hỏi ở nó, và một bộ lọc chỉ giữ lại thành phần cơ bản cùng một hoạ âm bậc ba đã yếu đi là đủ cho một tín hiệu số chỉ được đọc ở giữa mỗi bit.
+:::
+
+::: answer exr:sig-card-square
+(a) $1{,}26$ của biên độ. (b) $\qty{1.09}{V}$ ở đầu và $\qty{0.31}{V}$ ở cuối. (c) Có, trong khoảng $\qty{1.7}{ms}$ ở đầu mỗi đoạn đỉnh. (d) $\qty{251}{Hz}$.
+:::
+
+::: solution exr:sig-card-square
+(a) $\pi f_\mathrm{L}/f = \pi \times 8/20 = 1{,}26$: một độ sụt lớn hơn cả biên độ, điều không thể xảy ra. Công thức giả thiết rằng trong mỗi nửa chu kì tín hiệu ra chỉ giảm đi một chút, $f_\mathrm{L} \ll f$, còn ở đây nó giảm xuống chưa đến một phần ba.
+
+(b) Hằng số thời gian là $RC = 1/(2\pi \times \qty{8.0}{Hz}) = \qty{19.9}{ms}$, và trong nửa chu kì $\qty{25}{ms}$ tín hiệu ra giảm theo thừa số $a = \mathrm{e}^{-\pi f_\mathrm{L}/f} = \mathrm{e}^{-1{,}257} = 0{,}285$. Nếu một đoạn đỉnh bắt đầu ở $V_1$, nó kết thúc ở $aV_1$; sườn kéo nó xuống $\qty{1.40}{V}$, đến $aV_1 - \qty{1.40}{V}$, và do tính đối xứng, giá trị đó bằng $-V_1$. Vậy $V_1 = \qty{1.40}{V}/(1 + a) = \qty{1.09}{V}$, và đoạn đỉnh kết thúc ở $\qty{0.31}{V}$.
+
+(c) Mỗi đoạn đỉnh bắt đầu ở $\qty{1.09}{V}$, cao hơn toàn thang $\qty{1.0}{V}$, nên nó bị xén đỉnh cho đến khi giảm xuống $\qty{1.0}{V}$, sau $RC\ln 1{,}09 = \qty{1.7}{ms}$. Sóng ở giắc cắm không bao giờ vượt quá $\qty{0.70}{V}$: chính bộ lọc thông cao đã làm nó lớn hơn, khi dịch mỗi đoạn đỉnh đi sao cho giá trị trung bình bằng không. Đây là thêm một bước của việc làm thử bài thực hành trong đầu: một sóng vuông tần số thấp cần chừa khoảng trống dưới toàn thang nhiều hơn một hàm sin cùng biên độ.
+
+(d) $\pi \times 8/f \le 0{,}10$ cho $f \ge \qty{251}{Hz}$. Ở đó, mức giảm trong mỗi nửa chu kì là nhỏ, và công thức đúng: độ sụt chính xác, $2(1 - a)/(1 + a)$, bằng $0{,}0999$.
+:::
+
+::: answer exr:sig-guitar-cable
+(a) Có, với khoảng dư chừng 170 lần. (b) $\qty{5.3}{kHz}$; tiếng đàn đục hơn. (c) $\qty{159}{kHz}$.
+:::
+
+::: solution exr:sig-guitar-cable
+(a) Ở $\qty{20}{kHz}$, $\lambda = \qty{2.0e8}{m/s}/\qty{2.0e4}{Hz} = \qty{10}{km}$, và $\lambda/10 = \qty{1}{km}$, khoảng 170 lần chiều dài sợi cáp.
+
+(b) Sợi cáp là một điện dung $C = 6{,}0 \times \qty{100}{pF} = \qty{600}{pF}$ mắc qua đầu vào của bộ khuếch đại, và cùng với bộ thu âm nó tạo thành một bộ lọc thông thấp RC với $f_\mathrm{c} = 1/(2\pi \times 50000 \times 6{,}0 \times 10^{-10}) = \qty{5.3}{kHz}$. Các hoạ âm phía trên tần số đó bị cắt, và đàn nghe đục hơn khi dùng cáp dài so với khi dùng cáp ngắn, dù sợi cáp vẫn là thông số tập trung và điện trở của nó rất nhỏ.
+
+(c) $C = \qty{5.0}{nF}$ và $f_\mathrm{c} = 1/(2\pi \times 200 \times 5{,}0 \times 10^{-9}) = \qty{159}{kHz}$, cao hơn hẳn dải âm thanh. Điện dung của một sợi cáp đáng kể đến đâu là tỉ lệ với điện trở của nguồn nạp điện cho nó: với $\qty{50}{kΩ}$, $\qty{600}{pF}$ đã đáng kể trong dải âm thanh, còn với $\qty{200}{Ω}$, $\qty{5}{nF}$ vẫn không đáng kể.
+:::
+
+::: answer exr:sig-twin-lead
+(a) $Z_0 = \qty{301}{Ω}$, $v = \qty{2.46e8}{m/s} = 0{,}82c$. (b) $\qty{0.25}{m}$. (c) $438^\circ$.
+:::
+
+::: solution exr:sig-twin-lead
+(a) $Z_0 = \sqrt{L'/C'} = \sqrt{1{,}22 \times 10^{-6}/1{,}35 \times 10^{-11}}\,\unit{Ω} = \qty{301}{Ω}$, đúng con số "$\qty{300}{Ω}$" in trên dây. $v = 1/\sqrt{L'C'} = 1/\sqrt{1{,}647 \times 10^{-17}}\,\unit{m/s} = \qty{2.46e8}{m/s}$, tức $0{,}82c$.
+
+(b) $\lambda = v/f = \qty{2.46}{m}$, nên $\ell < \lambda/10 = \qty{0.25}{m}$.
+
+(c) Đoạn dây $\qty{3.0}{m}$ chứa $3{,}0/2{,}46 = 1{,}22$ bước sóng, nên độ trễ pha là $1{,}22 \times 360^\circ = 438^\circ$. Dây nối từ ăng-ten trên mái nhà là một đường đi cho sóng, chứ không phải một cặp nút.
+:::
+
+::: answer exr:sig-lab-loading
+(a) $-0{,}42$ dB và $\qty{1.67}{kHz}$. (b) Ít nhất $\qty{86}{kΩ}$. (c) $-15{,}6$ dB và $\qty{9.5}{kHz}$.
+:::
+
+::: solution exr:sig-lab-loading
+(a) Ở tần số thấp, $H = 1/(1 + 1/20) = 0{,}952$, tức $-0{,}42$ dB. Độ lớn của $H$ bằng $1/\sqrt2$ giá trị này khi $\omega RC = 1 + R/R_\mathrm{in} = 1{,}05$, tức tại $f = 1{,}05/(2\pi \times \qty{100}{\mu s}) = \qty{1.67}{kHz}$.
+
+(b) $20\log_{10}(1 + R/R_\mathrm{in}) < 0{,}1$ đòi hỏi $R/R_\mathrm{in} < 10^{0{,}005} - 1 = 0{,}0116$, nên $R_\mathrm{in} > \qty{86}{kΩ}$. Card âm thanh không có điện trở vào lớn như vậy, và đó là lí do bài thực hành đưa tải vào mô hình của mình.
+
+(c) Bây giờ $R/R_\mathrm{in} = 5$, nên hệ số khuếch đại ở tần số thấp là $1/6 = 0{,}167$, tức $-15{,}6$ dB, và tần số gãy nằm ở $\omega RC = 6$, cao gấp sáu lần, $\qty{9.5}{kHz}$. Card ghi lại một bộ lọc khác hẳn. Điện trở của một bộ lọc mà card âm thanh đọc phải nhỏ so với $\qty{20}{kΩ}$, và tụ điện phải lớn tương ứng; vì thế bài thực hành dùng $\qty{1.0}{kΩ}$ và $\qty{100}{nF}$.
+:::
+
+::: answer exr:sig-lab-q
+(a) $\qty{5.04}{kHz}$. (b) $\qty{4.11}{kHz}$ và $\qty{6.18}{kHz}$; $\Delta f = \qty{2.07}{kHz}$, $Q = 2{,}43$. (c) $2{,}43$. (d) $+44^\circ$ và $-44^\circ$; mô hình cho $\pm45^\circ$.
+:::
+
+::: hint exr:sig-lab-q
+Giữa hai điểm $(f_1, y_1)$ và $(f_2, y_2)$ của bảng, mức $y$ đạt được tại $f = f_1 + (f_2 - f_1)(y - y_1)/(y_2 - y_1)$. Ở câu (a), mức đó là độ lệch pha $0^\circ$; ở câu (b), đó là hệ số khuếch đại $-2{,}3 - 3 = -5{,}3$ dB, một lần ở mỗi phía của đỉnh. Ở câu (d), nội suy độ lệch pha theo cùng cách.
+:::
+
+::: solution exr:sig-lab-q
+(a) Pha giảm từ $2^\circ$ ở $\qty{5.0}{kHz}$ xuống $-24^\circ$ ở $\qty{5.5}{kHz}$, và đi qua số không sau một phần $2/26$ của khoảng đó: $f_0 = \qty{5.04}{kHz}$.
+
+(b) Mức thấp hơn đỉnh $3$ dB là $-5{,}3$ dB. Ở phía dưới, mức này nằm giữa $-5{,}8$ dB ở $\qty{4}{kHz}$ và $-3{,}5$ dB ở $\qty{4.5}{kHz}$, sau một phần $0{,}5/2{,}3 = 0{,}22$ của khoảng đó, tức tại $\qty{4.11}{kHz}$. Ở phía trên, nó nằm giữa $-4{,}7$ dB ở $\qty{6}{kHz}$ và $-8{,}0$ dB ở $\qty{7}{kHz}$, sau một phần $0{,}6/3{,}3 = 0{,}18$ của khoảng đó, tức tại $\qty{6.18}{kHz}$. Vậy $\Delta f = \qty{2.07}{kHz}$ và $Q = f_0/\Delta f = 5{,}04/2{,}07 = 2{,}43$.
+
+(c) $\omega_0L = 2\pi \times 5030 \times 0{,}010 = \qty{316}{Ω}$, và $Q = 316/130 = 2{,}43$, đúng giá trị đọc được từ bản ghi. Mô hình lí tưởng, với $R = \qty{100}{Ω}$ và cuộn cảm không có điện trở, sẽ cho $3{,}16$ và bề rộng dải thông $\qty{1.59}{kHz}$.
+
+(d) Nội suy theo cùng cách, pha là $48^\circ - 0{,}22 \times 19^\circ = 44^\circ$ ở $\qty{4.11}{kHz}$, và $-41^\circ - 0{,}18 \times 18^\circ = -44^\circ$ ở $\qty{6.18}{kHz}$. Tại các điểm nửa công suất, nơi $Q(x - 1/x) = \pm1$, pha của bộ lọc thông dải là $\pm45^\circ$, nên hệ số khuếch đại và pha kể cùng một câu chuyện. Tích của hai tần số cũng bằng $4{,}11 \times 6{,}18 = 25{,}4$, gần với $f_0^2 = 25{,}3$, đúng như với hai điểm nửa công suất của một mạch RLC nối tiếp.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Card âm thanh như một dụng cụ đo
 source: content/E2-electronics/02-signals-in-time-and-frequency/07-sig-sound-card.md
-source_hash: "00000000"
+source_hash: "d7c6ed83"
 translator: agent
 reviewed_by: ""
 ---

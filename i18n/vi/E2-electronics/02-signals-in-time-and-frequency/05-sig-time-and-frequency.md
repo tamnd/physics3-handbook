@@ -1,7 +1,7 @@
 ---
 title: Một mạch, hai bức tranh
 source: content/E2-electronics/02-signals-in-time-and-frequency/05-sig-time-and-frequency.md
-source_hash: "00000000"
+source_hash: "f7a6ba1f"
 translator: agent
 reviewed_by: ""
 ---

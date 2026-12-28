@@ -1,7 +1,7 @@
 ---
 title: Khi dây dẫn không chỉ là dây dẫn
 source: content/E2-electronics/02-signals-in-time-and-frequency/06-sig-lumped.md
-source_hash: "00000000"
+source_hash: "41b4ea34"
 translator: agent
 reviewed_by: ""
 ---

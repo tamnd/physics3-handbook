@@ -49,7 +49,7 @@ title: Solutions
 
 ::: answer chk:sig-lumped
 1. $\ell < v/(10f)$ gives $f < v/(10\ell) = \qty{2.0e8}{m/s}/\qty{10}{m} = \qty{20}{MHz}$.
-2. Only just not. The delay of $\qty{30}{cm}$ is $\qty{1.5}{ns}$, more than $t_\mathrm{r}/3.5 = \qty{1.43}{ns}$; in the same way $0.35/\qty{5}{ns} = \qty{70}{MHz}$ has $\lambda/10 = \qty{0.286}{m}$, a little less than the cable. The cable is on the border, and its edges will show small waves.
+2. No, but it is close. The delay of $\qty{30}{cm}$ is $\qty{1.5}{ns}$, more than $t_\mathrm{r}/3.5 = \qty{1.43}{ns}$; in the same way $0.35/\qty{5}{ns} = \qty{70}{MHz}$ has $\lambda/10 = \qty{0.286}{m}$, a little less than the cable. The cable is on the border, and its edges will show small waves.
 3. $Z_0 = \sqrt{L'/C'} = \sqrt{2500}\,\unit{Ω} = \qty{50}{Ω}$, and $v = 1/\sqrt{L'C'} = \qty{2.0e8}{m/s}$.
 4. The loop has $\qty{20}{m}$ of copper, so $R = 1.68 \times 10^{-8} \times 20/(1.5 \times 10^{-6}) = \qty{0.224}{Ω}$. The speaker gets $4/4.224 = 0.947$ of the voltage, a loss of $0.47$ dB.
 :::

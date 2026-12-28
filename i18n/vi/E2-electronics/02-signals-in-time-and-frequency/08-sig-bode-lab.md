@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đồ thị Bode của hai bộ lọc"
 source: content/E2-electronics/02-signals-in-time-and-frequency/08-sig-bode-lab.md
-source_hash: "00000000"
+source_hash: "cddf9073"
 translator: agent
 reviewed_by: ""
 ---
