@@ -355,3 +355,427 @@ func TestEckerle4Flat(t *testing.T) {
 	near(t, "mean", m, 0.0758, 0.00005)
 	near(t, "flat RSS", s, 0.4985, 0.00005)
 }
+
+// ringData returns the 61 readings of the damped sine of sec:nlf-traps:
+// Ring with A = 1 and f = 2 Hz at t = 0, 0.05, ..., 3 s, with u = 0.05,
+// rounded to 0.001.
+func ringData() Data {
+	r := rand.New(rand.NewPCG(3, 7))
+	x := make([]float64, 61)
+	for i := range x {
+		x[i] = 0.05 * float64(i)
+	}
+	d := Simulate(Ring, []float64{1, 2}, x, 0.05, r)
+	for i := range d.Y {
+		d.Y[i] = math.Round(d.Y[i]*1000) / 1000
+	}
+	return d
+}
+
+// region trap
+// The damped sine from two starts. LM goes downhill from where it starts:
+// from f = 1.5 Hz it finds the true frequency, from f = 3.5 Hz it stops at
+// a false minimum, where the chi-square is 38 times larger.
+func TestRingStarts(t *testing.T) {
+	d := ringData()
+	good := LM(Ring, d, []float64{0.5, 1.5})
+	bad := LM(Ring, d, []float64{0.5, 3.5})
+	if !good.Converged || !bad.Converged {
+		t.Fatal("a fit did not converge")
+	}
+	near(t, "A", good.P[0], 1.0398, 0.00005)
+	near(t, "f", good.P[1], 2.0074, 0.00005)
+	near(t, "chi2", good.Chi2, 64.12, 0.005)
+	near(t, "false A", bad.P[0], 0.1277, 0.00005)
+	near(t, "false f", bad.P[1], 3.4693, 0.00005)
+	near(t, "false chi2", bad.Chi2, 2419.2, 0.05)
+}
+
+// endregion
+
+// The profile of the chi-square over f, with A at its best for each f (a
+// straight-line fit through the origin), has three minima from 0.5 to
+// 4.5 Hz, and LM from any A reaches the one whose valley holds the start.
+func TestRingMap(t *testing.T) {
+	d := ringData()
+	if good := LM(Ring, d, []float64{0.5, 1.5}); good.Steps != 10 {
+		t.Errorf("LM from f = 1.5 Hz took %d steps", good.Steps)
+	}
+	if bad := LM(Ring, d, []float64{0.5, 3.5}); bad.Steps != 19 {
+		t.Errorf("LM from f = 3.5 Hz took %d steps", bad.Steps)
+	}
+	profile := func(f float64) float64 {
+		var sy, sg float64
+		for i, x := range d.X {
+			g := math.Exp(-x) * math.Cos(2*math.Pi*f*x)
+			sy += d.Y[i] * g
+			sg += g * g
+		}
+		return Chi2(Ring, d, []float64{sy / sg, f})
+	}
+	var mins, humps []float64
+	for k := 1; k < 4000; k++ {
+		f := 0.5 + 0.001*float64(k)
+		a, b, c := profile(f-0.001), profile(f), profile(f+0.001)
+		if b < a && b < c {
+			mins = append(mins, f)
+		}
+		if b > a && b > c {
+			humps = append(humps, f, b)
+		}
+	}
+	if len(mins) != 3 || len(humps) != 4 {
+		t.Fatalf("minima %v, humps %v", mins, humps)
+	}
+	near(t, "first minimum", mins[0], 2.007, 0.0005)
+	near(t, "second minimum", mins[1], 3.469, 0.0005)
+	near(t, "third minimum", mins[2], 4.183, 0.0005)
+	near(t, "first hump", humps[0], 3.180, 0.0005)
+	near(t, "its chi2", humps[1], 2430.7, 0.05)
+	near(t, "second hump", humps[2], 3.824, 0.0005)
+	near(t, "chi2 with A = 0", Chi2(Ring, d, []float64{0, 2}), 2455.2, 0.05)
+	third := LM(Ring, d, []float64{0.5, 4.2})
+	near(t, "third A", third.P[0], 0.1525, 0.00005)
+	near(t, "third chi2", third.Chi2, 2403.9, 0.05)
+	V, err := Covariance(Ring, d, LM(Ring, d, []float64{0.5, 1.5}).P, false)
+	if err != nil {
+		t.Fatal(err)
+	}
+	near(t, "u(A)", math.Sqrt(V[0][0]), 0.0213, 0.00005)
+	near(t, "u(f)", math.Sqrt(V[1][1]), 0.0050, 0.00005)
+	for _, A := range []float64{0.1, 0.5, 1, 1.5} {
+		for k := 0; k <= 40; k++ {
+			f := 0.5 + 0.1*float64(k)
+			want := 2.0074
+			switch {
+			case f > 3.85:
+				want = 4.1826
+			case f > 3.15:
+				want = 3.4693
+			}
+			res := LM(Ring, d, []float64{A, f})
+			if !res.Converged || math.Abs(res.P[1]-want) > 0.0001 {
+				t.Errorf("start A = %g, f = %g: f = %.4f, want %.4f", A, f, res.P[1], want)
+			}
+		}
+	}
+}
+
+// region mgh09
+// MGH09 from the first start: LM crawls along a valley for 192 steps.
+// From the second start Gauss-Newton converges to a false minimum.
+func TestMGH09Traps(t *testing.T) {
+	d, b, _, rss, st := nist(t, "MGH09", "mgh09.csv")
+	l := LM(MGH09, d, st[0])
+	if !l.Converged || l.Steps != 192 || l.Refused != 193 {
+		t.Errorf("LM: %v after %d steps, %d refused", l.Converged, l.Steps, l.Refused)
+	}
+	near(t, "RSS after 10 steps", Chi2(MGH09, d, l.Path[10]), 0.00191, 0.000005)
+	near(t, "RSS after 140 steps", Chi2(MGH09, d, l.Path[140]), 0.000714, 0.0000005)
+	near(t, "RSS at the end", l.Chi2, rss, 1e-14)
+	g := GaussNewton(MGH09, d, st[1], 1000)
+	if !g.Converged || g.Steps != 97 {
+		t.Errorf("GN: %v after %d steps", g.Converged, g.Steps)
+	}
+	near(t, "false RSS", g.Chi2, 4.2367e-4, 5e-8)
+	for j, want := range []float64{0.225356, -0.414754, -0.024453, -0.177970} {
+		near(t, "false b", g.P[j], want, 5e-7)
+	}
+	if again := LM(MGH09, d, g.P); again.Steps != 0 {
+		t.Errorf("LM moved from the false minimum in %d steps", again.Steps)
+	}
+	_ = b
+}
+
+// endregion
+
+// The valley of MGH09 in more detail, and the false minimum: a true
+// minimum, since the leading minors of the curvature are all positive,
+// with a pole of the model between the readings at x = 0.25 and 0.5.
+func TestMGH09Detail(t *testing.T) {
+	d, b, _, _, st := nist(t, "MGH09", "mgh09.csv")
+	l := LM(MGH09, d, st[0])
+	near(t, "RSS at the start", Chi2(MGH09, d, l.Path[0]), 897.55, 0.005)
+	near(t, "RSS after 3 steps", Chi2(MGH09, d, l.Path[3]), 0.0104, 0.00005)
+	near(t, "RSS after 50 steps", Chi2(MGH09, d, l.Path[50]), 0.00164, 0.000005)
+	near(t, "RSS after 160 steps", Chi2(MGH09, d, l.Path[160]), 0.000308, 0.0000005)
+	m2, m3 := 0.0, 0.0
+	for _, p := range l.Path {
+		m2, m3 = math.Max(m2, p[1]), math.Max(m3, p[2])
+	}
+	near(t, "largest b2", m2, 167.9, 0.05)
+	near(t, "largest b3", m3, 181.0, 0.05)
+	g := GaussNewton(MGH09, d, st[1], 1000)
+	H := Curvature(MGH09, d, g.P)
+	for k := 1; k <= 4; k++ {
+		A := make([][]float64, k)
+		for i := range A {
+			A[i] = append([]float64(nil), H[i][:k]...)
+		}
+		det := 1.0
+		for c := 0; c < k; c++ {
+			for i := c + 1; i < k; i++ {
+				q := A[i][c] / A[c][c]
+				for j := c; j < k; j++ {
+					A[i][j] -= q * A[c][j]
+				}
+			}
+			det *= A[c][c]
+		}
+		if det <= 0 {
+			t.Errorf("leading minor %d = %g", k, det)
+		}
+	}
+	p := g.P
+	near(t, "pole", (-p[2]+math.Sqrt(p[2]*p[2]-4*p[3]))/2, 0.4343, 0.00005)
+	near(t, "zero", -p[1], 0.4148, 0.00005)
+	V, err := Covariance(MGH09, d, b, true)
+	if err != nil {
+		t.Fatal(err)
+	}
+	near(t, "r(b2, b4)", Correlation(V, 1, 3), 0.989, 0.0005)
+}
+
+// least returns the smallest number of digits over the parameters.
+func least(p, b []float64) float64 {
+	m := 11.0
+	for j := range b {
+		m = math.Min(m, Digits(p[j], b[j]))
+	}
+	return m
+}
+
+// region nist
+// Three NIST problems from both starts: the digits that LM and
+// Gauss-Newton share with the certified values, the least over the
+// parameters, and the scaled standard deviations of LM to 1e-6.
+func TestNIST(t *testing.T) {
+	cases := []struct {
+		name, file string
+		f          Model
+		lm, gn     [2]float64
+	}{
+		{"Misra1a", "misra1a.csv", Misra1a, [2]float64{9.6, 9.6}, [2]float64{10.5, 11}},
+		{"Thurber", "thurber.csv", Thurber, [2]float64{7.4, 7.6}, [2]float64{0, 8.5}},
+		{"MGH09", "mgh09.csv", MGH09, [2]float64{8.1, 7.3}, [2]float64{0, 0}},
+	}
+	for _, c := range cases {
+		d, b, sd, rss, st := nist(t, c.name, c.file)
+		for k := 0; k < 2; k++ {
+			l := LM(c.f, d, st[k])
+			g := GaussNewton(c.f, d, st[k], 1000)
+			near(t, c.name+" LM digits", least(l.P, b), c.lm[k], 0.05)
+			near(t, c.name+" GN digits", least(g.P, b), c.gn[k], 0.05)
+			if Digits(l.Chi2, rss) < 10 {
+				t.Errorf("%s: RSS %.10g, certified %.10g", c.name, l.Chi2, rss)
+			}
+			V, err := Covariance(c.f, d, l.P, true)
+			if err != nil {
+				t.Fatal(err)
+			}
+			for j := range sd {
+				near(t, c.name+" sd ratio", math.Sqrt(V[j][j])/sd[j], 1, 1e-6)
+			}
+		}
+	}
+}
+
+// endregion
+
+// How each run of TestNIST ends: the steps of LM, taken and refused, and
+// whether Gauss-Newton converged.
+func TestNISTRuns(t *testing.T) {
+	cases := []struct {
+		name, file string
+		f          Model
+		steps, ref [2]int
+		gn         [2]bool
+	}{
+		{"Misra1a", "misra1a.csv", Misra1a, [2]int{37, 5}, [2]int{32, 0}, [2]bool{true, true}},
+		{"Thurber", "thurber.csv", Thurber, [2]int{40, 30}, [2]int{42, 31}, [2]bool{false, true}},
+		{"MGH09", "mgh09.csv", MGH09, [2]int{192, 33}, [2]int{193, 35}, [2]bool{false, true}},
+	}
+	for _, c := range cases {
+		d, _, _, _, st := nist(t, c.name, c.file)
+		for k := 0; k < 2; k++ {
+			l := LM(c.f, d, st[k])
+			g := GaussNewton(c.f, d, st[k], 1000)
+			if !l.Converged || l.Steps != c.steps[k] || l.Refused != c.ref[k] || g.Converged != c.gn[k] {
+				t.Errorf("%s start %d: LM %v %d steps %d refused, GN %v", c.name, k+1, l.Converged, l.Steps, l.Refused, g.Converged)
+			}
+		}
+	}
+	// Gauss-Newton on Thurber from the first start never settles, and on
+	// MGH09 from the first start it stops after 50 steps, where the
+	// sum of squares has grown past a million.
+	d, _, _, _, st := nist(t, "MGH09", "mgh09.csv")
+	g := GaussNewton(MGH09, d, st[0], 1000)
+	if g.Steps != 50 || g.Chi2 < 1e6 {
+		t.Errorf("GN on MGH09: %d steps, RSS %g", g.Steps, g.Chi2)
+	}
+}
+
+// region misra
+// Misra1a from the first start of NIST, by LM: 37 steps taken and 32
+// refused, 30 of the steps taken with lambda = 0.01.
+func TestMisra1a(t *testing.T) {
+	d, b, _, _, st := nist(t, "Misra1a", "misra1a.csv")
+	l := LM(Misra1a, d, st[0])
+	slow := 0
+	for _, lambda := range l.Lambdas {
+		if lambda == 0.01 {
+			slow++
+		}
+	}
+	if !l.Converged || l.Steps != 37 || l.Refused != 32 || slow != 30 {
+		t.Errorf("%v: %d steps, %d refused, %d at 0.01", l.Converged, l.Steps, l.Refused, slow)
+	}
+	near(t, "RSS at the start", Chi2(Misra1a, d, l.Path[0]), 10780, 0.5)
+	near(t, "b1 after 1 step", l.Path[1][0], 674.17, 0.005)
+	near(t, "RSS after 3 steps", Chi2(Misra1a, d, l.Path[3]), 19.86, 0.005)
+	near(t, "b1 after 30 steps", l.Path[30][0], 280.09, 0.005)
+	near(t, "RSS after 30 steps", Chi2(Misra1a, d, l.Path[30]), 1.808, 0.0005)
+	near(t, "b1", l.P[0], b[0], 1e-7)
+	near(t, "digits", least(l.P, b), 9.6, 0.05)
+}
+
+// endregion
+
+// Gauss-Newton on Misra1a from the first start: its first step throws b1
+// to -3767, yet it converges in 8 steps.
+func TestMisra1aGN(t *testing.T) {
+	d, _, _, _, st := nist(t, "Misra1a", "misra1a.csv")
+	g := GaussNewton(Misra1a, d, st[0], 100)
+	near(t, "b1 after 1 step", g.Path[1][0], -3767, 0.5)
+	if !g.Converged || g.Steps != 8 {
+		t.Errorf("GN: %v after %d steps", g.Converged, g.Steps)
+	}
+}
+
+const glass = "../../../data/F6/phone-resonance/extract/"
+
+// region glass
+// The lab: the simulated spectrum of the held glass, 41 bins within 60 Hz
+// of its highest one, fitted by Line. The readings have no stated
+// uncertainty, so the covariance is scaled.
+func TestGlass(t *testing.T) {
+	d, err := ReadCSV(glass+"held.csv", 725, 845)
+	if err != nil {
+		t.Fatal(err)
+	}
+	res := LM(Line, d, []float64{22.66, 785.16, 10})
+	V, err := Covariance(Line, d, res.P, true)
+	if err != nil || !res.Converged || len(d.X) != 41 {
+		t.Fatal("the fit failed")
+	}
+	f0, G := res.P[1], res.P[2]
+	Q := f0 / G
+	uQ := Q * math.Sqrt(V[1][1]/(f0*f0)+V[2][2]/(G*G)-2*V[1][2]/(f0*G))
+	tau := 1 / (math.Pi * G)
+	near(t, "a0", res.P[0], 23.14, 0.005)
+	near(t, "f0", f0, 783.85, 0.005)
+	near(t, "Gamma", G, 12.20, 0.005)
+	near(t, "u(a0)", math.Sqrt(V[0][0]), 0.115, 0.0005)
+	near(t, "u(f0)", math.Sqrt(V[1][1]), 0.049, 0.0005)
+	near(t, "u(Gamma)", math.Sqrt(V[2][2]), 0.105, 0.0005)
+	near(t, "s", math.Sqrt(res.Chi2/38), 0.167, 0.0005)
+	near(t, "Q", Q, 64.25, 0.005)
+	near(t, "u(Q)", uQ, 0.55, 0.005)
+	near(t, "tau (ms)", 1000*tau, 26.09, 0.005)
+	near(t, "u(tau) (ms)", 1000*tau*math.Sqrt(V[2][2])/G, 0.22, 0.005)
+}
+
+// endregion
+
+// The residuals of the lab fit: 24 of the 41 are positive, in 25 runs.
+func TestGlassResiduals(t *testing.T) {
+	d, err := ReadCSV(glass+"held.csv", 725, 845)
+	if err != nil {
+		t.Fatal(err)
+	}
+	r := Residuals(Line, d, LM(Line, d, []float64{22.66, 785.16, 10}).P)
+	pos, runs := 0, 1
+	for i := range r {
+		if r[i] > 0 {
+			pos++
+		}
+		if i > 0 && (r[i] > 0) != (r[i-1] > 0) {
+			runs++
+		}
+	}
+	if pos != 24 || runs != 25 {
+		t.Errorf("%d positive, %d runs", pos, runs)
+	}
+	near(t, "first bin", d.X[0], 726.562, 0.0005)
+	near(t, "last bin", d.X[40], 843.750, 0.0005)
+}
+
+// exactLine is the amplitude spectrum of the whole ring, not only near its
+// peak: a0 Gamma f0 / sqrt((f0^2 + Gamma^2/4 - f^2)^2 + Gamma^2 f^2).
+func exactLine(f float64, p []float64) float64 {
+	h := p[2] / 2
+	q := p[1]*p[1] + h*h - f*f
+	return p[0] * p[2] * p[1] / math.Sqrt(q*q+p[2]*p[2]*f*f)
+}
+
+// The same spectrum without the noise of the room, by the discrete
+// Fourier transform of fetch.py: Line puts the centre 0.08 Hz low, the
+// exact line finds it, and on the noisy spectrum the exact line gives
+// 783.93 Hz.
+func TestGlassExact(t *testing.T) {
+	const fs, n, t0, tau = 48000.0, 16384, 0.02, 1 / (math.Pi * 12)
+	x := make([]float64, n)
+	for i := range x {
+		if s := float64(i) / fs; s >= t0 {
+			x[i] = 0.3 * math.Exp(-(s-t0)/tau) * math.Sin(2*math.Pi*784*(s-t0))
+		}
+	}
+	var d Data
+	for k := 248; k <= 288; k++ {
+		var re, im float64
+		for i, v := range x {
+			a := -2 * math.Pi * float64(k) * float64(i) / n
+			re += v * math.Cos(a)
+			im += v * math.Sin(a)
+		}
+		d.X = append(d.X, float64(k)*fs/n)
+		d.Y = append(d.Y, 2000*math.Hypot(re, im)/n)
+	}
+	near(t, "first bin", d.X[0], 726.562, 0.0005)
+	approx := LM(Line, d, []float64{22.66, 785.16, 10})
+	near(t, "f0 by Line", approx.P[1], 783.92, 0.005)
+	near(t, "Gamma by Line", approx.P[2], 12.00, 0.005)
+	exact := LM(exactLine, d, []float64{22.66, 785.16, 10})
+	near(t, "f0 by the exact line", exact.P[1], 784.000, 0.0005)
+	near(t, "Gamma by the exact line", exact.P[2], 12.000, 0.0005)
+	held, err := ReadCSV(glass+"held.csv", 725, 845)
+	if err != nil {
+		t.Fatal(err)
+	}
+	e := LM(exactLine, held, []float64{22.66, 785.16, 10})
+	V, err := Covariance(exactLine, held, e.P, true)
+	if err != nil {
+		t.Fatal(err)
+	}
+	near(t, "f0", e.P[1], 783.935, 0.0005)
+	near(t, "u(f0)", math.Sqrt(V[1][1]), 0.049, 0.0005)
+	near(t, "Gamma", e.P[2], 12.20, 0.005)
+}
+
+// The glass held by its stem: its peak is narrower than one bin, and the
+// fit fails. LM uses up its 1000 steps, the width falls below 0.01 Hz and
+// the height climbs past 38 000.
+func TestGlassFree(t *testing.T) {
+	d, err := ReadCSV(glass+"free.csv", 731, 851)
+	if err != nil {
+		t.Fatal(err)
+	}
+	res := LM(Line, d, []float64{162.3, 791.02, 10})
+	if res.Converged || res.Steps != 1000 || len(d.X) != 41 {
+		t.Errorf("%v after %d steps, %d bins", res.Converged, res.Steps, len(d.X))
+	}
+	if res.P[2] > 0.01 || res.P[0] < 38000 {
+		t.Errorf("Gamma = %g, a0 = %g", res.P[2], res.P[0])
+	}
+	near(t, "s", math.Sqrt(res.Chi2/38), 2.81, 0.005)
+}

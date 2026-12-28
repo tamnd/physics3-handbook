@@ -1,7 +1,7 @@
 """F6, Chapter 3, fig:nlf-residuals. The residuals of two fits.
 
-(a) The simulated resonance: the scaled residuals (y - f)/u of the fit of fig:nlf-lorentz scatter about zero, most
-within -1 to 1, with no pattern; chi-square/nu = 39.26/38. (b) Eckerle4: the residuals y - f at the certified values,
+(a) The simulated resonance: the scaled residuals (y - g)/u of the fit of fig:nlf-lorentz scatter about zero, most
+within -1 to 1, with no pattern; chi-square/nu = 39.26/38. (b) Eckerle4: the residuals y - g at the certified values,
 in units of 0.001, with the band of one residual standard deviation, s = 0.0068. The first 14, from 400 to 444 nm, are
 all positive, and 28 of the 35 are; the wings of the data lie above the Gaussian line and the middle swings about it.
 The scatter that s measures is mostly the misfit of the model, not noise.
@@ -33,7 +33,7 @@ def residuals(a, b):
         f.point(x, r, r=1.4, color="ink")
     a.caption = "the resonance"
     g = ph.Frame(b, (400, 500), (-20, 20), box=(0, 0, 2.3, 1.7))
-    g.axes("", "y - f", "", "10^{-3}", xticks=[400, 450, 500], yticks=[-20, -10, 0, 10, 20],
+    g.axes("", "y - g", "", "10^{-3}", xticks=[400, 450, 500], yticks=[-20, -10, 0, 10, 20],
            grid=False, over=0.1)
     s = 1000 * CERT["s"]
     b.region([g(400, -s), g(500, -s), g(500, s), g(400, s)], color="light", k=0.5)
