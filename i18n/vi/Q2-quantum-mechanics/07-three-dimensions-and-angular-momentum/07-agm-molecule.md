@@ -90,7 +90,7 @@ Hãy so sánh hai mức $l = 1$ và $l = 2$ của cacbon monoxit ở 10 và ở 
 
 *Tỉ số.* Theo đơn vị ấy, bước giữa hai mức là $\qty{11.06}{K}$. Vậy
 $$ \frac{p_2}{p_1} = \frac53\,e^{-11.06/T} . $$
-Với $T$ tính bằng kenvin, ta được 0,55 ở $\qty{10}{K}$ và 1,15 ở $\qty{30}{K}$.
+Với $T$ tính bằng kelvin, ta được 0,55 ở $\qty{10}{K}$ và 1,15 ở $\qty{30}{K}$.
 
 *Đi ngược lại.* Nhà thiên văn đo hai vạch, tìm tỉ số, rồi giải ra $T$. Bằng cách ấy, người ta thấy các đám mây tối có khoảng $\qty{10}{K}$.
 
