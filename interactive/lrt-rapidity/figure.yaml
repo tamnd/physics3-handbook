@@ -1,0 +1,80 @@
+# R1, chapter 4, fig:lrt-rapidity. Several boosts in a row, as figs/R1/r1-04-rapidity.py (b), eq:lrt-rapidity and
+# eq:lrt-rapidity-sum. Each boost has the speed beta_1 c and the rapidity phi_1 = artanh(beta_1); N boosts along one
+# line have the rapidity N phi_1, the speed tanh(N phi_1) and the Lorentz factor cosh(N phi_1). The start values are
+# those of ex:lrt-three-boosts: three boosts of 0.5c, phi = 3 x 0.5493 = 1.648 and beta = 26/28 = 0.9286.
+inputs:
+  - key: b1
+    label:
+      en: "Speed of each boost, <var>β</var>₁"
+      vi: "Tốc độ của mỗi phép chuyển hệ, <var>β</var>₁"
+    min: 0.05
+    max: 0.95
+    step: 0.05
+    start: 0.5
+  - key: n
+    label:
+      en: "Number of boosts, <var>N</var>"
+      vi: "Số phép chuyển hệ, <var>N</var>"
+    min: 1
+    max: 10
+    step: 1
+    start: 3
+readout:
+  - key: phi1
+    label:
+      en: "Rapidity of each boost, <var>φ</var>₁"
+      vi: "Độ nhanh của mỗi phép chuyển hệ, <var>φ</var>₁"
+    unit: ""
+    digits: 4
+  - key: phi
+    label:
+      en: "Rapidity of all the boosts, <var>φ</var> = <var>N</var><var>φ</var>₁"
+      vi: "Độ nhanh của cả dãy, <var>φ</var> = <var>N</var><var>φ</var>₁"
+    unit: ""
+    digits: 4
+  - key: beta
+    label:
+      en: "Speed at the end, <var>β</var> = tanh <var>φ</var>"
+      vi: "Tốc độ sau cùng, <var>β</var> = tanh <var>φ</var>"
+    unit: ""
+    digits: 6
+  - key: gap
+    label:
+      en: "Distance from the speed of light, 1 − <var>β</var>"
+      vi: "Khoảng cách tới tốc độ ánh sáng, 1 − <var>β</var>"
+    unit: ""
+    digits: 6
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var> = cosh <var>φ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var> = cosh <var>φ</var>"
+    unit: ""
+    digits: 3
+  - key: gal
+    label:
+      en: "Galilean sum, <var>N</var><var>β</var>₁"
+      vi: "Tổng Galilei, <var>N</var><var>β</var>₁"
+    unit: ""
+    digits: 2
+say:
+  over:
+    en: "The rapidities add to {phi}, so the speed is {beta} c, still below c. The Galilean sum, {gal} c, would pass the speed of light."
+    vi: "Các độ nhanh cộng lại thành {phi}, nên tốc độ bằng {beta} c, vẫn dưới c. Tổng Galilei, {gal} c, sẽ vượt tốc độ ánh sáng."
+  under:
+    en: "The rapidities add to {phi}, so the speed is {beta} c. The Galilean sum is {gal} c."
+    vi: "Các độ nhanh cộng lại thành {phi}, nên tốc độ bằng {beta} c. Tổng Galilei bằng {gal} c."
+checks:
+  # ex:lrt-three-boosts: three boosts of 0.5c make 26/28 = 0.9286c
+  - in: {}
+    out: {phi1: 0.5493061443340548, phi: 1.6479184330021643, beta: 0.9285714285714286, gap: 0.0714285714285714, gamma: 2.694301256218253, gal: 1.5, say: over}
+  # the low end of the speed of each boost: rapidity and speed nearly equal
+  - in: {b1: 0.05}
+    out: {phi1: 0.05004172927849131, phi: 0.15012518783547393, beta: 0.1490074441687346, gap: 0.8509925558312654, gamma: 1.0112899661737786, gal: 0.15000000000000002, say: under}
+  # the high end of the speed of each boost
+  - in: {b1: 0.95}
+    out: {phi1: 1.8317808230648227, phi: 5.495342469194468, beta: 0.9999662845583277, gap: 3.371544167229956e-05, gamma: 121.77951389381737, gal: 2.8499999999999996, say: over}
+  # the ends of the number of boosts
+  - in: {n: 1}
+    out: {phi1: 0.5493061443340548, phi: 0.5493061443340548, beta: 0.49999999999999994, gap: 0.5, gamma: 1.1547005383792515, gal: 0.5, say: under}
+  - in: {n: 10}
+    out: {phi1: 0.5493061443340548, phi: 5.493061443340547, beta: 0.9999661303979678, gap: 3.386960203222156e-05, gamma: 121.5020576131686, gal: 5, say: over}
