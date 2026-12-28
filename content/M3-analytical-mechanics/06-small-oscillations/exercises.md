@@ -67,7 +67,7 @@ Take the cart and pendulum of @ex:sml-cart. (a) Flick the cart with the bob at r
 ## Stable and unstable balances
 
 ::: exercise exr:sml-growth {level=1 kind=computation}
-The hoop of @ex:cns-turning-hoop has $R = \qty{0.20}{m}$ and turns at \qty{10}{rad/s}. Take $g = \qty{9.81}{m/s^2}$. (a) Find the growth rate at the bottom, and the time in which a shift grows by a factor e. (b) A bead is let go at rest \qty{0.50}{mm} along the wire from the bottom. When does the cosh of @eq:sml-runaway put it at \qty{0.10}{rad}? (c) A real bead feels friction with $\mu = 0.1$. Up to what angle from the bottom can it rest on this hoop?
+The hoop of @ex:cns-turning-hoop has $R = \qty{0.20}{m}$ and turns at \qty{10}{rad/s}. Take $g = \qty{9.81}{m/s^2}$. (a) Find the growth rate at the bottom, and the time in which a shift grows by a factor e. (b) A bead is let go at rest \qty{0.50}{mm} along the wire from the bottom. When does the cosh of @eq:sml-runaway put it at \qty{0.10}{rad}? (c) A real bead feels friction with $\mu = 0.1$. Near the bottom, up to what angle from the bottom can it rest on this hoop?
 :::
 
 ::: exercise exr:sml-balances {level=2 kind=computation}

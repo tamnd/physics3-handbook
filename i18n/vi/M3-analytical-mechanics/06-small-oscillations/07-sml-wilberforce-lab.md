@@ -81,7 +81,7 @@ Phách của @ex:sml-wilberforce-detune, tính bằng máy. (a) Dao động nả
 
 Các đồ thị của bạn sẽ trông giống @fig:sml-exchange (a). Tại điểm chỉnh khớp, dao động nảy tắt hẳn rồi quay lại, trong khi lá cờ trên thanh quay vòng rồi quay về. Ra xa điểm đó, dao động nảy chỉ giảm bớt. Trong hình (b), cả hai đường đều đạt cực đại tại điểm chỉnh khớp và phẳng ở đó. Vì vậy sai số nhỏ của các đai ốc hầu như không ảnh hưởng tại điểm chỉnh khớp, và chu kì phách đo ở đó cho $\beta$ khá chính xác. Tỉ phần giảm còn một nửa khi $\Delta = \beta$, tức khi $\omega_\theta$ lệch khỏi $\omega_z$ khoảng 4,4 phần trăm.
 
-Trong phiên bản động của @fig:sml-exchange, bạn đặt $\omega_\theta/\omega_z$ và thời gian, rồi quan sát quả nặng, dao động nảy và chuyển động quay của nó. Chỉ tại điểm chỉnh khớp, dao động nảy mới tắt hẳn, sau \qty{10}{s}.
+Trong bản động của @fig:sml-exchange, bạn đặt $\omega_\theta/\omega_z$ và thời gian, rồi quan sát quả nặng, dao động nảy và chuyển động quay của nó. Chỉ tại điểm chỉnh khớp, dao động nảy mới tắt hẳn, sau \qty{10}{s}.
 
 Một quả nặng thật mất dần dao động trong vài phút, nên hãy đọc các phách đầu tiên. Bản thân lò xo cũng có khối lượng, làm tăng cả $m$ lẫn $I$. Đó là lí do các bước đo $\omega_z$ và $\omega_\theta$ mà không bao giờ tính chúng. Nếu các chu kì phách xa điểm chỉnh khớp của bạn nằm dưới đường cong, nguyên nhân có thể là điểm chỉnh khớp đã sai ngay từ đầu. Một phách chậm mà không bao giờ làm dao động nảy tắt hẳn cũng chỉ ra điều đó.
 

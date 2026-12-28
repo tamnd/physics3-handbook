@@ -70,8 +70,8 @@ phbFigure("sml-wilberforce", (function () {
           '" width="6" height="10"/>');
       });
       out.push('<circle class="dot-a" cx="' + f(XB + ROD * c) + '" cy="' + f(yb) + '" r="3"/>');
-      out.push(tx("lab", XB, 224, '<tspan class="it">θ</tspan> = ' + t.num(m.ang, 1) + " rad"));
-      out.push(tx("lab", XB, 242, '<tspan class="it">z</tspan> = ' + t.num(m.z, 1) + " cm"));
+      out.push(tx("lab", XB, 224, '<tspan class="it">θ</tspan> = ' + t.num(m.ang, 1).replace("-", "\u2212") + " rad"));
+      out.push(tx("lab", XB, 242, '<tspan class="it">z</tspan> = ' + t.num(m.z, 1).replace("-", "\u2212") + " cm"));
       // the strips: the whole motion in grey, the past in red
       var all = [[], []], past = [[], []];
       for (k = 0; k <= 1600; k++) {

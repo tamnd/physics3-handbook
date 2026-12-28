@@ -69,7 +69,7 @@ title: Summary
 | $\omega_\theta$ | the angular frequency of the turn with the bounce held still | @sec:sml-wilberforce-lab |
 | $\beta$ | the coupling $\epsilon/(2\sqrt{mI})$ in the scaled stiffness matrix | @sec:sml-wilberforce-lab |
 | $\omega_\pm$ | the angular frequencies of the two modes of the Wilberforce pendulum | @sec:sml-wilberforce-lab |
-| $\bar\omega$ | the mean angular frequency of the two modes | @sec:sml-wilberforce-lab |
+| $\bar\omega$ | the root of the mean of $\omega_z^2$ and $\omega_\theta^2$ | @sec:sml-wilberforce-lab |
 | $\Delta$ | half the difference $\omega_z^2 - \omega_\theta^2$ | @sec:sml-wilberforce-lab |
 | $T_\mathrm{b}$ | the beat period | @sec:sml-wilberforce-lab |
 | $I_0$ | the moment of inertia of the bob and the rod without the nuts | @sec:sml-wilberforce-lab |

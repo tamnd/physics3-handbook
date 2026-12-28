@@ -5643,6 +5643,10 @@ symbols:
     meaning: the mean angular frequency of the two modes
     concept: beats
     volume: M2
+    local:
+      # M3 Analytical Mechanics, chapter 6
+      - scope: M3/06-small-oscillations
+        meaning: 'the root of the mean of $\omega_z^2$ and $\omega_\theta^2$'
   - latex: 'T_\mathrm{b}'
     macro: 'T_\mathrm{b}'
     meaning: the beat period

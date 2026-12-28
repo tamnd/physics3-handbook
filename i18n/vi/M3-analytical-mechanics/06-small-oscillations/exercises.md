@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/06-small-oscillations/exercises.md
-source_hash: "3f22ff6e"
+source_hash: "a2af1626"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -65,13 +65,13 @@ Ba hạt cườm giống nhau trên một vòng nằm ngang cố định, nối 
 :::
 
 ::: exercise exr:sml-cart-kick {level=2 kind=computation}
-Xét xe và con lắc của @ex:sml-cart. (a) Búng vào xe khi quả lắc đang đứng yên. Chứng minh rằng tỉ phần $M/(M + m)$ năng lượng đi vào mode không, với mọi giá trị khối lượng. (b) Bây giờ để xe đứng yên và gõ nhẹ vào quả lắc, sao cho nó bắt đầu chuyển động với \qty{0.20}{m/s}. Tìm chuyển động trôi, biên độ dao động và tỉ phần năng lượng trong mode không. So sánh năng lượng của dao động với năng lượng trong @ex:sml-cart. (c) Tìm tần số dao động khi $M \gg m$ và khi $M \ll m$, và mô tả từng chuyển động.
+Xét xe và con lắc của @ex:sml-cart. (a) Búng vào xe khi quả nặng đang đứng yên. Chứng minh rằng tỉ phần $M/(M + m)$ năng lượng đi vào mode không, với mọi giá trị khối lượng. (b) Bây giờ để xe đứng yên và gõ nhẹ vào quả nặng, sao cho nó bắt đầu chuyển động với \qty{0.20}{m/s}. Tìm chuyển động trôi, biên độ dao động và tỉ phần năng lượng trong mode không. So sánh năng lượng của dao động với năng lượng trong @ex:sml-cart. (c) Tìm tần số dao động khi $M \gg m$ và khi $M \ll m$, và mô tả từng chuyển động.
 :::
 
 ## Vị trí cân bằng bền và không bền
 
 ::: exercise exr:sml-growth {level=1 kind=computation}
-Vòng của @ex:cns-turning-hoop có $R = \qty{0.20}{m}$ và quay với \qty{10}{rad/s}. Lấy $g = \qty{9.81}{m/s^2}$. (a) Tìm tốc độ tăng ở đáy, và thời gian để một độ lệch tăng lên e lần. (b) Một hạt cườm được thả không vận tốc đầu ở cách đáy \qty{0.50}{mm} dọc theo dây. Khi nào thì hàm cosh của @eq:sml-runaway đưa nó tới \qty{0.10}{rad}? (c) Một hạt cườm thật chịu ma sát với $\mu = 0{,}1$. Nó có thể nằm yên trên vòng này ở góc tối đa bao nhiêu tính từ đáy?
+Vòng của @ex:cns-turning-hoop có $R = \qty{0.20}{m}$ và quay với \qty{10}{rad/s}. Lấy $g = \qty{9.81}{m/s^2}$. (a) Tìm tốc độ tăng ở đáy, và thời gian để một độ lệch tăng lên e lần. (b) Một hạt cườm được thả không vận tốc đầu ở cách đáy \qty{0.50}{mm} dọc theo dây. Khi nào thì hàm cosh của @eq:sml-runaway đưa nó tới \qty{0.10}{rad}? (c) Một hạt cườm thật chịu ma sát với $\mu = 0{,}1$. Ở gần đáy, nó có thể nằm yên trên vòng này tới góc tối đa bao nhiêu tính từ đáy?
 :::
 
 ::: exercise exr:sml-balances {level=2 kind=computation}

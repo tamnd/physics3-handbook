@@ -18,7 +18,7 @@ $$ \mathsf{K}\,\mathbf{a} = \mathbf{0} . $$ {#eq:sml-zero}
 
 Đây là @eq:sml-mode với $\omega = 0$. Cột $\mathbf{a}$ là dạng của một [[zero-mode]], và $\omega^2 = 0$ là một nghiệm của @eq:sml-det. Trong một chuỗi khối lượng nối với nhau bằng lò xo, $U$ chỉ phụ thuộc vào hiệu tọa độ của các khối kề nhau. Phép dời $(1, 1, \dots, 1)$ không làm thay đổi hiệu nào, và đó là lí do tổng mỗi hàng của $\mathsf{K}$ bằng không.
 
-Mode không không phá vỡ phép khai triển của @sec:sml-linearize. Dọc theo $\mathbf{a}$, thế năng phẳng tới mọi bậc, không chỉ tới bậc hai. Mỗi điểm của đường $\mathbf{q}^0 + s\mathbf{a}$ là một vị trí cân bằng. Hệ có thể đi dọc theo đường đó xa bao nhiêu tùy ý mà vẫn ở vị trí cân bằng.
+Phép khai triển của @sec:sml-linearize vẫn đứng vững trước mode không. Dọc theo $\mathbf{a}$, thế năng phẳng tới mọi bậc, không chỉ tới bậc hai. Mỗi điểm của đường $\mathbf{q}^0 + s\mathbf{a}$ là một vị trí cân bằng. Hệ có thể đi dọc theo đường đó xa bao nhiêu tùy ý mà vẫn ở vị trí cân bằng.
 
 ## Một tọa độ trôi
 
@@ -45,7 +45,7 @@ ngoài nghiệm $\omega = 0$. Ở đây $\omega^2 = (\qty{19.62}{s^-2})(1{,}40) 
 
 Mode không có dạng $(1, 0)$: xe và quả nặng cùng trượt đi, còn thanh treo thẳng đứng. Dao động lắc trực giao với nó theo trọng số $\mathsf{M}$, nên $(M + m)b_1 + ml\,b_2 = 0$. Dạng của nó là $(-ml/(M + m), 1) = (\qty{-0.143}{m}, 1)$. Với mỗi radian lắc, xe dời \qty{0.143}{m} về một phía và quả nặng dời $l - \qty{0.143}{m} = \qty{0.357}{m}$ về phía kia. Tỉ số của chúng là $-m/M = -0{,}40$, và khối tâm đứng yên.
 
-Sau cú búng, $\dot x = \qty{0.20}{m/s}$, và để quả nặng đứng yên cần $\dot x + l\dot\theta = 0$, nên $\dot\theta = \qty{-0.40}{rad/s}$. Động lượng toàn phần là $M\times\qty{0.20}{m/s} = \qty{0.10}{kg.m/s}$, và tốc độ trôi là $V = \qty{0.10}{kg.m/s}/(M + m) = \qty{0.143}{m/s}$. Mode không không có $\dot\theta$, nên dao động lắc nhận toàn bộ $\dot\theta$, với biên độ $(\qty{0.40}{rad/s})/\omega = \qty{0.0763}{rad}$, tức $4{,}4^\circ$. Khi đó
+Sau cú búng, $\dot x = \qty{0.20}{m/s}$, và để quả nặng đứng yên cần $\dot x + l\dot\theta = 0$, nên $\dot\theta = \qty{-0.40}{rad/s}$. Động lượng toàn phần là $M\times\qty{0.20}{m/s} = \qty{0.10}{kg.m/s}$, và tốc độ trôi là $V = \qty{0.10}{kg.m/s}/(M + m) = \qty{0.143}{m/s}$. Trong mode không, $\dot\theta = 0$, nên dao động lắc nhận toàn bộ $\dot\theta$, với biên độ $(\qty{0.40}{rad/s})/\omega = \qty{0.0763}{rad}$, tức $4{,}4^\circ$. Khi đó
 $$ \theta = -0.0763\sin\omega t , \qquad x = Vt + \qty{1.09}{cm}\,\sin\omega t . $$
 Năng lượng của cú búng là $\tfrac12 M(\qty{0.20}{m/s})^2 = \qty{10.0}{mJ}$. Chuyển động trôi giữ $\tfrac12(M + m)V^2 = \qty{7.14}{mJ}$, tức 71,4 phần trăm, và dao động lắc giữ \qty{2.86}{mJ} còn lại.
 
@@ -62,5 +62,5 @@ Xe và con lắc của @ex:sml-cart. (a) Hai mode. Xe và quả nặng cùng tr�
 1. Hai hạt cườm trượt không ma sát trên một vòng nằm ngang cố định, nối với nhau bằng một lò xo nằm dọc theo vòng. Có bao nhiêu mode không, và mỗi mode bảo toàn đại lượng nào?
 2. Một phân tử tự do gồm hai nguyên tử trên một đường thẳng có $m_1$ và $m_2$ trên đường chéo của $\mathsf{M}$. Ma trận $\mathsf{K}$ của nó có các hàng $(k, -k)$ và $(-k, k)$. Tìm mode không và tần số còn lại của nó.
 3. Vì sao cột thứ nhất của $\mathsf{K}$ bằng không trong @ex:sml-cart?
-4. Phép gần đúng của @sec:sml-linearize bỏ mọi số hạng bậc cao hơn hai. Vì sao chuyển động trôi của một mode không không làm hỏng nó, dù độ lệch tăng không giới hạn?
+4. Phép gần đúng của @sec:sml-linearize bỏ mọi số hạng bậc cao hơn hai. Vì sao chuyển động trôi của một mode không chẳng làm hỏng nó, dù độ lệch tăng không giới hạn?
 :::

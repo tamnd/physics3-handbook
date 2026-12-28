@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/M3-analytical-mechanics/06-small-oscillations/08-sml-misconceptions.md
-source_hash: "6d27a24c"
+source_hash: "d16b00ef"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -9,11 +9,11 @@ reviewed_by: ""
 Có năm [quan niệm sai]{.idx key="misconceptions!about small oscillations"} phổ biến về dao động nhỏ, kể cả ở những sinh viên giải được các ví dụ của chương này. Mỗi quan niệm dưới đây đi kèm bằng chứng phản bác nó.
 
 ::: misconception mis:sml-count (Một hệ có số mode dao động bằng số tọa độ)
-Hệ có số mode bằng số tọa độ, nhưng một số mode có thể không dao động. Một đối xứng của $U$ cho một mode không, @eq:sml-zero, và tọa độ chuẩn của nó trôi với tốc độ đều, @eq:sml-drift. Con lắc trên một xe tự do có hai tọa độ và một dao động lắc (@ex:sml-cart). Một phân tử gồm $N$ nguyên tử có $3N$ tọa độ nhưng chỉ có $3N - 6$ dao động, @eq:sml-count. Với CO$_2$, đó là chín tọa độ và bốn dao động (@fig:sml-count).
+Hệ có số mode bằng số tọa độ, nhưng một số mode có thể không dao động. Một đối xứng của $U$ cho một mode không, @eq:sml-zero, và tọa độ chuẩn của nó trôi với tốc độ đều, @eq:sml-drift (@sec:sml-zero-modes). Con lắc trên một xe tự do có hai tọa độ và một dao động lắc (@ex:sml-cart). Một phân tử gồm $N$ nguyên tử có $3N$ tọa độ nhưng chỉ có $3N - 6$ dao động, @eq:sml-count. Với CO$_2$, đó là chín tọa độ và bốn dao động (@fig:sml-count).
 :::
 
 ::: misconception mis:sml-right-angles (Các mode chuẩn vuông góc với nhau theo nghĩa thông thường)
-Chúng trực giao theo trọng số $\mathsf{M}$, không phải theo nghĩa thông thường. Hai dạng của con lắc kép bằng thước gặp nhau dưới góc $119{,}6^\circ$ trong mặt phẳng của hai góc. Tích của chúng với trọng số $\mathsf{M}$ bằng không (@ex:sml-ruler-shapes). Trong @ex:sml-cart, hai dạng là $(1, 0)$ và $(\qty{-0.143}{m}, 1)$, tính bằng mét và radian. Góc thông thường giữa chúng hoàn toàn không có nghĩa.
+Chúng trực giao theo trọng số $\mathsf{M}$, không phải theo nghĩa thông thường (@sec:sml-modes). Hai dạng của con lắc kép bằng thước gặp nhau dưới góc $119{,}6^\circ$ trong mặt phẳng của hai góc. Tích của chúng với trọng số $\mathsf{M}$ bằng không (@ex:sml-ruler-shapes). Trong @ex:sml-cart, hai dạng là $(1, 0)$ và $(\qty{-0.143}{m}, 1)$, tính bằng mét và radian. Góc thông thường giữa chúng hoàn toàn không có nghĩa.
 :::
 
 ::: misconception mis:sml-any-balance (Dao động nhỏ xảy ra quanh mọi vị trí cân bằng)

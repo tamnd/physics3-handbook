@@ -5,11 +5,11 @@ title: Misconceptions
 Five [wrong ideas]{.idx key="misconceptions!about small oscillations"} about small oscillations are common, also among students who can work the examples of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:sml-count (A system has as many oscillating modes as coordinates)
-It has as many modes as coordinates, but some of them may not oscillate. A symmetry of $U$ gives a zero mode, @eq:sml-zero, and its normal coordinate drifts at a steady rate, @eq:sml-drift. The pendulum on a free cart has two coordinates and one swing (@ex:sml-cart). A molecule of $N$ atoms has $3N$ coordinates and only $3N - 6$ vibrations, @eq:sml-count. For CO$_2$ that is nine coordinates and four vibrations (@fig:sml-count).
+It has as many modes as coordinates, but some of them may not oscillate. A symmetry of $U$ gives a zero mode, @eq:sml-zero, and its normal coordinate drifts at a steady rate, @eq:sml-drift (@sec:sml-zero-modes). The pendulum on a free cart has two coordinates and one swing (@ex:sml-cart). A molecule of $N$ atoms has $3N$ coordinates and only $3N - 6$ vibrations, @eq:sml-count. For CO$_2$ that is nine coordinates and four vibrations (@fig:sml-count).
 :::
 
 ::: misconception mis:sml-right-angles (Normal modes are at right angles in the plain sense)
-They are orthogonal with the weight $\mathsf{M}$, not in the plain sense. The two shapes of the double pendulum of rulers meet at $119.6^\circ$ in the plane of the two angles. Their product with the weight $\mathsf{M}$ is zero (@ex:sml-ruler-shapes). In @ex:sml-cart the two shapes are $(1, 0)$ and $(\qty{-0.143}{m}, 1)$, in a metre and a radian. A plain angle between them has no meaning at all.
+They are orthogonal with the weight $\mathsf{M}$, not in the plain sense (@sec:sml-modes). The two shapes of the double pendulum of rulers meet at $119.6^\circ$ in the plane of the two angles. Their product with the weight $\mathsf{M}$ is zero (@ex:sml-ruler-shapes). In @ex:sml-cart the two shapes are $(1, 0)$ and $(\qty{-0.143}{m}, 1)$, in a metre and a radian. A plain angle between them has no meaning at all.
 :::
 
 ::: misconception mis:sml-any-balance (Small oscillations happen about any balance)

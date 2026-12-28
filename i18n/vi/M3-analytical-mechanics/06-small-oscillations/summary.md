@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/06-small-oscillations/summary.md
-source_hash: "5de34f4c"
+source_hash: "8e66a84b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 - Cacbon-13 để nguyên dao động co giãn đối xứng, và hạ dao động co giãn phản đối xứng cùng dao động uốn theo cùng một thừa số 0,9715.
 - Một mode chỉ hấp thụ ánh sáng hồng ngoại nếu nó làm dịch chuyển điện tích. Dao động co giãn đối xứng của CO$_2$ giữ nguyên đối xứng gương và không làm dịch chuyển điện tích nào, còn dao động co giãn phản đối xứng và các dao động uốn thì có. N$_2$, O$_2$ và Ar không có mode nào như vậy.
 - Dao động uốn ở \qty{667}{cm^-1} nằm cao hơn một chút so với đỉnh phát xạ của mặt đất ở \qty{288}{K}, đỉnh này ở gần \qty{565}{cm^-1}. Dải từ 600 đến \qty{750}{cm^-1} chứa \qty{15.6}{\%} lượng phát xạ đó.
-- Một phép đối xứng của $U$ dọc theo một cột $\mathbf{a}$ cho $\mathsf{K}\mathbf{a} = \mathbf{0}$, tức một mode không. Tọa độ chuẩn $\zeta_0$ của nó là tọa độ cyclic và trôi với tốc độ không đổi, và xung lượng của nó là động lượng toàn phần hoặc mômen động lượng.
+- Một phép đối xứng của $U$ dọc theo một cột $\mathbf{a}$ cho $\mathsf{K}\mathbf{a} = \mathbf{0}$, tức một mode không. Tọa độ chuẩn $\zeta_0$ của nó là tọa độ cyclic và trôi với tốc độ không đổi, và động lượng của nó là động lượng toàn phần hoặc mômen động lượng.
 - Một con lắc trên một xe tự do có $\omega^2 = (g/l)(1 + m/M)$ bên cạnh $\omega = 0$. Với \qty{0.50}{kg}, \qty{0.20}{kg} và \qty{0.50}{m}, dao động có tần số \qty{5.24}{rad/s}. Một cú búng vào xe đưa tỉ phần $M/(M + m)$ năng lượng của nó, ở đây là 71,4 phần trăm, vào chuyển động trôi.
 - Một vị trí cân bằng là bền nếu mọi $\omega^2$ đều lớn hơn không, và chỉ một giá trị nhỏ hơn không cũng làm nó không bền. Giá trị bằng không được để cho các số hạng bậc cao hơn quyết định. Một giá trị $\omega^2 = -\gamma^2$ làm độ lệch tăng như $\mathrm{e}^{\gamma t}$, và số giá trị như vậy đếm số hướng rơi.
 - Ở đáy một vòng quay với tốc độ $1{,}5\,\Omega_\mathrm{c}$, $\gamma = 1{,}118\,\Omega_\mathrm{c}$. Trên một vòng bán kính \qty{0.12}{m}, một độ lệch \qty{1.0}{mm} đạt \qty{0.2}{rad} sau \qty{0.38}{s}. Các vị trí cân bằng nghiêng ở $63{,}6^\circ$ dao động với \qty{12.15}{rad/s}.
@@ -73,7 +73,7 @@ reviewed_by: ""
 | $\omega_\theta$ | tần số góc của chuyển động quay khi giữ yên dao động nảy | @sec:sml-wilberforce-lab |
 | $\beta$ | hệ số liên kết $\epsilon/(2\sqrt{mI})$ trong ma trận độ cứng đã đổi thang | @sec:sml-wilberforce-lab |
 | $\omega_\pm$ | tần số góc của hai mode của con lắc Wilberforce | @sec:sml-wilberforce-lab |
-| $\bar\omega$ | tần số góc trung bình của hai mode | @sec:sml-wilberforce-lab |
+| $\bar\omega$ | căn bậc hai của trung bình cộng của $\omega_z^2$ và $\omega_\theta^2$ | @sec:sml-wilberforce-lab |
 | $\Delta$ | một nửa hiệu $\omega_z^2 - \omega_\theta^2$ | @sec:sml-wilberforce-lab |
 | $T_\mathrm{b}$ | chu kì phách | @sec:sml-wilberforce-lab |
 | $I_0$ | mômen quán tính của quả nặng và thanh ren, chưa kể các đai ốc | @sec:sml-wilberforce-lab |

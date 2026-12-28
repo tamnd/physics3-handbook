@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/06-small-oscillations/solutions.md
-source_hash: "855de15e"
+source_hash: "301d5dd3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -151,7 +151,7 @@ N$_2$ có hai nguyên tử giống nhau, nên không nguyên tử nào mang đi�
 :::
 
 ::: solution exr:sml-ring
-(a) Mỗi hạt chuyển động dọc theo vòng, nên $K = \tfrac12 m(\dot s_1^2 + \dot s_2^2 + \dot s_3^2)$. Mỗi lò xo giãn một đoạn bằng hiệu các quãng đường của hai hạt ở hai đầu nó, nên $U = \tfrac12 k[(s_2 - s_1)^2 + (s_3 - s_2)^2 + (s_1 - s_3)^2]$. Các đạo hàm bậc hai của nó cho $\mathsf{K}$. (b) Tổng mỗi hàng của $\mathsf{K}$ bằng không, nên $\mathsf{K}(1, 1, 1) = \mathbf{0}$. Cả ba hạt cùng đi quanh vòng và không lò xo nào thay đổi. Xung lượng của mode này là một bội của $m(\dot s_1 + \dot s_2 + \dot s_3)$, tức mômen động lượng đối với trục chia cho bán kính. (c) Viết $\mathsf{K} = k(3\mathsf{I} - \mathsf{J})$, trong đó mọi phần tử của $\mathsf{J}$ đều bằng 1. Một dạng có $b_1 + b_2 + b_3 = 0$ cho $\mathsf{J}\mathbf{b} = \mathbf{0}$, nên $\mathsf{K}\mathbf{b} = 3k\,\mathbf{b}$ và $\omega^2 = 3k/m$. Mọi dạng trong mặt phẳng đó đều là một mode, nên tần số này xuất hiện hai lần. Vòng trông như cũ sau một phép quay $120^\circ$, và một mode bị quay đi vẫn là một mode với cùng tần số. (d) Tổng các thành phần của cả hai dạng đều bằng không, và $m(1 - 1 + 0) = 0$.
+(a) Mỗi hạt chuyển động dọc theo vòng, nên $K = \tfrac12 m(\dot s_1^2 + \dot s_2^2 + \dot s_3^2)$. Mỗi lò xo giãn một đoạn bằng hiệu các quãng đường của hai hạt ở hai đầu nó, nên $U = \tfrac12 k[(s_2 - s_1)^2 + (s_3 - s_2)^2 + (s_1 - s_3)^2]$. Các đạo hàm bậc hai của nó cho $\mathsf{K}$. (b) Tổng mỗi hàng của $\mathsf{K}$ bằng không, nên $\mathsf{K}(1, 1, 1) = \mathbf{0}$. Cả ba hạt cùng đi quanh vòng và không lò xo nào thay đổi. Động lượng của mode này là một bội của $m(\dot s_1 + \dot s_2 + \dot s_3)$, tức mômen động lượng đối với trục chia cho bán kính. (c) Viết $\mathsf{K} = k(3\mathsf{I} - \mathsf{J})$, trong đó mọi phần tử của $\mathsf{J}$ đều bằng 1. Một dạng có $b_1 + b_2 + b_3 = 0$ cho $\mathsf{J}\mathbf{b} = \mathbf{0}$, nên $\mathsf{K}\mathbf{b} = 3k\,\mathbf{b}$ và $\omega^2 = 3k/m$. Mọi dạng trong mặt phẳng đó đều là một mode, nên tần số này xuất hiện hai lần. Vòng trông như cũ sau một phép quay $120^\circ$, và một mode bị quay đi vẫn là một mode với cùng tần số. (d) Tổng các thành phần của cả hai dạng đều bằng không, và $m(1 - 1 + 0) = 0$.
 :::
 
 ::: answer exr:sml-cart-kick
@@ -159,7 +159,7 @@ N$_2$ có hai nguyên tử giống nhau, nên không nguyên tử nào mang đi�
 :::
 
 ::: solution exr:sml-cart-kick
-(a) Một cú búng với tốc độ $v_0$ cho động lượng $Mv_0$ và tốc độ trôi $V = Mv_0/(M + m)$. Mode không chứa $\tfrac12(M + m)V^2 = \tfrac12 Mv_0^2\cdot M/(M + m)$, tức tỉ phần $M/(M + m)$ của năng lượng $\tfrac12 Mv_0^2$. (b) Bây giờ $\dot x = 0$ và $\dot x + l\dot\theta = \qty{0.20}{m/s}$, nên $\dot\theta = \qty{0.40}{rad/s}$. Động lượng là $m \times \qty{0.20}{m/s} = \qty{0.040}{kg.m/s}$, và $V = \qty{0.040}{kg.m/s}/\qty{0.70}{kg} = \qty{0.057}{m/s}$. Biên độ là $(\qty{0.40}{rad/s})/(\qty{5.24}{rad/s}) = \qty{0.0763}{rad}$, như trước. Trong năng lượng \qty{4.0}{mJ}, mode không chứa \qty{1.14}{mJ}, tức tỉ phần $m/(M + m) = 0{,}286$. Dao động chứa \qty{2.86}{mJ} trong cả hai trường hợp. Nó bằng $\tfrac12\mu v^2$ với $\mu = Mm/(M + m) = \qty{0.143}{kg}$, vì dao động chỉ cảm nhận tốc độ của quả lắc so với xe, bằng \qty{0.20}{m/s} trong cả hai cách khởi động. (c) Khi $M \gg m$, @eq:sml-cart cho $\omega^2 \to g/l$: xe hầu như không chuyển động, và quả lắc dao động như trên một điểm treo cố định. Khi $M \ll m$, $\omega^2 \to (g/l)(m/M)$, một giá trị lớn. Quả lắc nặng hầu như không dịch sang ngang, và chiếc xe nhẹ lao tới lao lui bên dưới nó.
+(a) Một cú búng với tốc độ $v_0$ cho động lượng $Mv_0$ và tốc độ trôi $V = Mv_0/(M + m)$. Mode không chứa $\tfrac12(M + m)V^2 = \tfrac12 Mv_0^2\cdot M/(M + m)$, tức tỉ phần $M/(M + m)$ của năng lượng $\tfrac12 Mv_0^2$. (b) Bây giờ $\dot x = 0$ và $\dot x + l\dot\theta = \qty{0.20}{m/s}$, nên $\dot\theta = \qty{0.40}{rad/s}$. Động lượng là $m \times \qty{0.20}{m/s} = \qty{0.040}{kg.m/s}$, và $V = \qty{0.040}{kg.m/s}/\qty{0.70}{kg} = \qty{0.057}{m/s}$. Biên độ là $(\qty{0.40}{rad/s})/(\qty{5.24}{rad/s}) = \qty{0.0763}{rad}$, như trước. Trong năng lượng \qty{4.0}{mJ}, mode không chứa \qty{1.14}{mJ}, tức tỉ phần $m/(M + m) = 0{,}286$. Dao động chứa \qty{2.86}{mJ} trong cả hai trường hợp. Nó bằng $\tfrac12\mu v^2$ với $\mu = Mm/(M + m) = \qty{0.143}{kg}$, vì dao động chỉ cảm nhận tốc độ của quả nặng so với xe, bằng \qty{0.20}{m/s} trong cả hai cách khởi động. (c) Khi $M \gg m$, @eq:sml-cart cho $\omega^2 \to g/l$: xe hầu như không chuyển động, và quả nặng dao động như trên một điểm treo cố định. Khi $M \ll m$, $\omega^2 \to (g/l)(m/M)$, một giá trị lớn. Quả nặng có khối lượng lớn hầu như không dịch sang ngang, và chiếc xe nhẹ lao tới lao lui bên trên nó.
 :::
 
 ::: answer exr:sml-growth
