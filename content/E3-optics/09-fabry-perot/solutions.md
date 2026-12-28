@@ -298,6 +298,10 @@ Over the common denominator the top is $-r + r^2e^{i\delta} + e^{i\delta} - r^2e
 (d) $r = \sqrt{0.986} = 0.99298$, so $(1 + r)/(1 - r) = 1.99298/0.00702 = 284$. With $1 + r \approx 2$ and $1 - r \approx T/2$ the factor is $4/T = 286$. A change $\Delta L$ of the length changes $\delta$ by $4\pi\Delta L/\lambda$. The light that comes back from the arm changes its phase 284 times as much as light that makes one round trip.
 :::
 
+::: hint exr:fpi-arm-phase
+In (a), the first beam is $-rE_0$. The next one carries $(1 - r^2)e^{i\delta}E_0$, and each later one gains a factor $re^{i\delta}$. In (c), write $e^{i\delta} \approx 1 + i\delta$.
+:::
+
 ## The lab
 
 ::: answer exr:fpi-lab-slide
@@ -327,4 +331,8 @@ $$ n = \frac{\qty{154.9e-6}{m^2} \times \qty{1.02e-3}{m}}{(\qty{0.400}{m})^2 \ti
 (c) The caliper reads to \qty{0.01}{mm}, which is \qty{10}{\micro m}. The change is eight times smaller than one step of the caliper.
 
 (d) Where the glass is thicker, $m_0$ grows. Each ring then moves outward, and a new ring appears at the centre each time $m_0$ passes a whole number.
+:::
+
+::: hint exr:fpi-lab-wedge
+In (a), a ring vanishes at the centre each time $m_0$ falls by 1. In (b), the angle is the change of thickness divided by \qty{5.0}{cm}.
 :::

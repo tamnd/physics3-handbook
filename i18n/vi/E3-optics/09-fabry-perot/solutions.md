@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/09-fabry-perot/solutions.md
-source_hash: "7741e62b"
+source_hash: "1e107658"
 translator: agent
 reviewed_by: ""
 ---
@@ -302,6 +302,10 @@ Khi quy đồng mẫu số, tử số là $-r + r^2e^{i\delta} + e^{i\delta} - r
 (d) $r = \sqrt{0{,}986} = 0{,}99298$, nên $(1 + r)/(1 - r) = 1{,}99298/0{,}00702 = 284$. Với $1 + r \approx 2$ và $1 - r \approx T/2$, thừa số là $4/T = 286$. Thay đổi $\Delta L$ của chiều dài làm $\delta$ thay đổi $4\pi\Delta L/\lambda$. Ánh sáng quay về từ nhánh đổi pha gấp 284 lần ánh sáng chỉ đi một vòng đi về.
 :::
 
+::: hint exr:fpi-arm-phase
+Ở câu (a), chùm thứ nhất là $-rE_0$. Chùm tiếp theo mang $(1 - r^2)e^{i\delta}E_0$, và mỗi chùm sau đó nhân thêm thừa số $re^{i\delta}$. Ở câu (c), viết $e^{i\delta} \approx 1 + i\delta$.
+:::
+
 ## Bài thực hành
 
 ::: answer exr:fpi-lab-slide
@@ -331,4 +335,8 @@ $$ n = \frac{\qty{154.9e-6}{m^2} \times \qty{1.02e-3}{m}}{(\qty{0.400}{m})^2 \ti
 (c) Thước kẹp đọc tới \qty{0.01}{mm}, tức \qty{10}{\micro m}. Thay đổi này nhỏ hơn một vạch chia của thước kẹp tám lần.
 
 (d) Ở chỗ thủy tinh dày hơn, $m_0$ tăng. Khi đó mỗi vân dịch ra ngoài, và một vân mới xuất hiện ở tâm mỗi khi $m_0$ vượt qua một số nguyên.
+:::
+
+::: hint exr:fpi-lab-wedge
+Ở câu (a), mỗi khi $m_0$ giảm đi 1 thì một vân tròn biến mất ở tâm. Ở câu (b), góc bằng độ thay đổi bề dày chia cho \qty{5.0}{cm}.
 :::
