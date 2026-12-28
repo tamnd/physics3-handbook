@@ -1,0 +1,130 @@
+# S15, chapter 10, fig:rot-slowdown (03-rot-angular-acceleration.md, ex:rot-fan, eq:rot-theta-mean). A fan turns
+# counterclockwise at the start rate n0 the reader sets (300 to 1800 rpm), omega0 = 2 pi n0 / 60, and slows steadily to
+# rest at the stopping time ts the reader sets (2 to 12 s). The angular acceleration alpha = -omega0 / ts is the slope
+# of the line on the graph of omega against t, and the angle turned up to the time t (0 to 12 s) is the area under the
+# line, Delta theta = omega0 t + alpha t^2 / 2, which stays omega0 ts / 2 after the stop. The turns are
+# N = (n0 / 60)(t - t^2 / (2 ts)), computed from n0 so that 80 turns is exact. A time within 0.005 s of ts / 2 counts as
+# ts / 2, and one within 0.005 s of ts as ts. The start is the still figs/S15/s15-10-slowdown.py (FAN_RPM, FAN_W0 and
+# FAN_TSTOP of _s15_10b.py): 125.7 rad/s falling to zero at 8.0 s, -15.7 rad/s^2, 503 rad, 80 turns.
+inputs:
+  - key: n0
+    label:
+      en: "Start rate of the fan (rpm)"
+      vi: "Tốc độ quay ban đầu của quạt (vòng/phút)"
+    min: 300
+    max: 1800
+    step: 100
+    start: 1200
+  - key: ts
+    label:
+      en: "Stopping time, <var>t</var><sub>stop</sub> (s)"
+      vi: "Thời gian tới lúc dừng, <var>t</var><sub>dừng</sub> (s)"
+    min: 2
+    max: 12
+    step: 0.5
+    start: 8
+  - key: t
+    label:
+      en: "Time after the switch, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc tắt, <var>t</var> (s)"
+    min: 0
+    max: 12
+    step: 0.01
+    start: 0
+readout:
+  - key: w0
+    label:
+      en: "Start angular velocity, <var>ω</var><sub>0</sub>"
+      vi: "Vận tốc góc ban đầu, <var>ω</var><sub>0</sub>"
+    unit: "rad/s"
+    digits: 2
+  - key: al
+    label:
+      en: "Angular acceleration, <var>α</var> (the slope)"
+      vi: "Gia tốc góc, <var>α</var> (độ dốc)"
+    unit: "rad/s²"
+    digits: 2
+  - key: w
+    label:
+      en: "Angular velocity, <var>ω</var>"
+      vi: "Vận tốc góc, <var>ω</var>"
+    unit: "rad/s"
+    digits: 2
+  - key: th
+    label:
+      en: "Angle turned, Δ<var>θ</var> (the area)"
+      vi: "Góc đã quay, Δ<var>θ</var> (diện tích)"
+    unit: "rad"
+    digits: 1
+  - key: N
+    label:
+      en: "Turns made, <var>N</var>"
+      vi: "Số vòng đã quay, <var>N</var>"
+    unit: ""
+    digits: 2
+# The say tells five cases apart by the time: the switch (t = 0), the first half, the middle (t = ts / 2, where the fan
+# has made three quarters of its turns at half its start rate), the second half, and the stop. Every number in a say is
+# a value of the model.
+say:
+  start:
+    en: "At the switch the fan turns at {w0} rad/s. Its angular velocity falls at a steady {da} rad/s², the size of the slope, and it stops after {ts} s."
+    vi: "Lúc vừa tắt, quạt quay với {w0} rad/s. Vận tốc góc giảm đều {da} rad/s², bằng độ lớn của độ dốc, và quạt dừng sau {ts} s."
+  first:
+    en: "After {t} s the fan turns at {w} rad/s. The shaded area under the line, {th} rad, is the angle turned so far: {N} turns."
+    vi: "Sau {t} s, quạt quay với {w} rad/s. Phần tô màu dưới đường thẳng, {th} rad, là góc đã quay tới lúc này: {N} vòng."
+  half:
+    en: "Half way, at {t} s, the fan turns at half its start rate, {w} rad/s. It has made {N} turns, three quarters of the {NT} turns in all."
+    vi: "Ở nửa thời gian, lúc {t} s, quạt quay với nửa tốc độ góc ban đầu, {w} rad/s. Quạt đã quay {N} vòng, bằng ba phần tư của {NT} vòng tất cả."
+  second:
+    en: "After {t} s the fan turns at {w} rad/s and has made {N} of its {NT} turns. It turns slowly near the end, so the last turns take longer."
+    vi: "Sau {t} s, quạt quay với {w} rad/s và đã quay {N} trong {NT} vòng. Gần cuối quạt quay chậm, nên những vòng cuối mất nhiều thời gian hơn."
+  stopped:
+    en: "The fan stopped at {ts} s after {NT} turns, or {thT} rad. That is the mean ω, {wm} rad/s, times the time, {ts} s."
+    vi: "Quạt dừng lúc {ts} s sau {NT} vòng, tức {thT} rad. Đó là ω trung bình, {wm} rad/s, nhân với thời gian, {ts} s."
+checks:
+  # the start, the still and ex:rot-fan: 1200 rpm is 125.66 rad/s, slowing at 15.71 rad/s^2 to rest at 8.0 s
+  - in: {}
+    out: {w0: 125.66370614359172, al: -15.707963267948966, da: 15.707963267948966, w: 125.66370614359172, th: 0.0, N: 0.0, NT: 80.0, thT: 502.6548245743669, wm: 62.83185307179586, say: start}
+  # half way: half the start rate, 60 of the 80 turns (the text: 60 turns in the first 4.0 s, 20 in the last)
+  - in: {t: 4}
+    out: {t: 4.0, w: 62.83185307179586, th: 376.99111843077515, N: 60.0, say: half}
+  - in: {t: 3.996}
+    out: {t: 4.0, N: 60.0, say: half}
+  - in: {t: 3.99}
+    out: {t: 3.99, w: 62.988932704475346, N: 59.899874999999994, say: first}
+  - in: {t: 4.01}
+    out: {t: 4.01, w: 62.67477343911638, N: 60.099875, say: second}
+  # the slope triangle of the still, from 2 s to 6 s: 35 and 75 turns
+  - in: {t: 2}
+    out: {w: 94.24777960769379, th: 219.9114857512855, N: 35.0, say: first}
+  - in: {t: 6}
+    out: {w: 31.41592653589794, th: 471.23889803846896, N: 75.0, say: second}
+  - in: {t: 0.01}
+    out: {w: 125.50662651091224, N: 0.19987500000000002, say: first}
+  # the stop: 80 turns, 503 rad, the mean omega times the time
+  - in: {t: 8}
+    out: {w: 0.0, th: 502.6548245743669, N: 80.0, say: stopped}
+  - in: {t: 7.996}
+    out: {t: 8.0, w: 0.0, N: 80.0, say: stopped}
+  - in: {t: 7.99}
+    out: {w: 0.15707963267948344, N: 79.999875, say: second}
+  - in: {t: 12}
+    out: {w: 0.0, th: 502.6548245743669, N: 80.0, say: stopped}
+  # the ends of the start rate
+  - in: {n0: 300}
+    out: {w0: 31.41592653589793, al: -3.9269908169872414, NT: 20.0, thT: 125.66370614359172, say: start}
+  - in: {n0: 1800}
+    out: {w0: 188.49555921538757, al: -23.561944901923447, NT: 120.0, thT: 753.9822368615503, say: start}
+  # the ends of the stopping time: a steeper slope and a smaller area, or a gentler slope and a larger area
+  - in: {ts: 2}
+    out: {al: -62.83185307179586, NT: 20.0, thT: 125.66370614359172, say: start}
+  - in: {ts: 12}
+    out: {al: -10.471975511965978, NT: 120.0, thT: 753.9822368615503, say: start}
+  - in: {ts: 12, t: 12}
+    out: {w: 0.0, N: 120.0, th: 753.9822368615503, say: stopped}
+  - in: {ts: 2, t: 1}
+    out: {w: 62.83185307179586, N: 15.0, th: 94.24777960769379, say: half}
+  - in: {n0: 1800, ts: 12, t: 6}
+    out: {w: 94.24777960769379, N: 135.0, NT: 180.0, say: half}
+  - in: {n0: 300, ts: 2, t: 12}
+    out: {w: 0.0, N: 5.0, th: 31.41592653589793, wm: 15.707963267948966, say: stopped}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.17pt" height="142.77pt" viewBox="0 0 374.17 142.77">
 <!-- figure f6-04-bayes from figs/F6/f6-04-bayes.py, function bayes; fig:bay-bayes -->
-<metadata id="m3-figure">{"name": "f6-04-bayes", "source": "figs/F6/f6-04-bayes.py", "function": "bayes", "labels": ["fig:bay-bayes"], "sha256": "fc19b8f3fa5f64cb5da15358ba87cf5bc995e3be42e59e580757c4a1e5e65a43", "alt": "A graph of probability density from 0 to 0.2 against the mean mu from 0 to 30. A dashed curve, the prior, peaks at 8 with a height of 0.14. A thin curve, the likelihood of 12 counts, peaks at 12 with a height of 0.11. A solid curve, the posterior, peaks between them near 10, higher, at 0.17, and narrower than both."}</metadata>
+<metadata id="m3-figure">{"name": "f6-04-bayes", "source": "figs/F6/f6-04-bayes.py", "function": "bayes", "labels": ["fig:bay-bayes"], "sha256": "247a97593e36d8ae9d9324fdc76266583eb4c80be9e99651dd8901420750611e", "alt": "A graph of probability density from 0 to 0.2 against the mean mu from 0 to 30. A dashed curve, the prior, peaks at 8 with a height of 0.14. A thin curve, the likelihood of 12 counts, peaks at 12 with a height of 0.11. A solid curve, the posterior, peaks between them near 10, higher, at 0.17, and narrower than both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

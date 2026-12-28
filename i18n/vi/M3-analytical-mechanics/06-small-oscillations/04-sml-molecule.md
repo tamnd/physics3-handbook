@@ -1,7 +1,7 @@
 ---
 title: Các mode của phân tử
 source: content/M3-analytical-mechanics/06-small-oscillations/04-sml-molecule.md
-source_hash: "bf74faa6"
+source_hash: "646c22fe"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,9 +57,11 @@ Giờ câu hỏi dự đoán đã có lời giải. Đặt cacbon-13 vào giữa
 
 Với CO$_2$, đối xứng quyết định điều này mà không cần con số nào. Trong dao động co giãn đối xứng, hai nguyên tử ôxi tách xa rồi lại gần nhau, và phân tử giữ nguyên qua phép phản xạ gương đổi chỗ hai đầu của nó. Phép phản xạ đó biến một lưỡng cực dọc theo đường thẳng thành lưỡng cực ngược hướng. Vậy một lưỡng cực dọc theo đường thẳng mà không đổi qua phép phản xạ phải bằng không, ở mọi thời điểm của dao động co giãn. Trong dao động co giãn phản đối xứng, nguyên tử cacbon dời về một phía của điểm giữa còn các nguyên tử ôxi dời về phía kia, và đối xứng gương đó mất đi. Trong dao động uốn, nguyên tử cacbon dời ra khỏi đường thẳng, còn các nguyên tử ôxi dời theo hướng ngược lại.
 
-::: figure fig:sml-dipole {fig=m3-06-dipole width=1}
+::: figure fig:sml-dipole {fig=m3-06-dipole interactive=sml-co2 width=1}
 Điện tích của CO$_2$ trong ba dao động, với điện tích $-\epsilon$ trên mỗi nguyên tử ôxi và $+2\epsilon$ trên nguyên tử cacbon. (a) Dao động co giãn đối xứng: các điện tích chuyển động thành từng cặp triệt tiêu nhau, và lưỡng cực luôn bằng không. (b) Dao động co giãn phản đối xứng: lưỡng cực dao động dọc theo đường thẳng. (c) Dao động uốn: lưỡng cực dao động vuông góc với đường thẳng.
 :::
+
+Trong bản động của @fig:sml-dipole, bạn chọn mode và nguyên tử cacbon ở giữa. Với cacbon-13, dao động co giãn phản đối xứng và dao động uốn cùng hạ xuống 2,85 phần trăm, còn dao động co giãn đối xứng ở lại \qty{1333}{cm^-1}.
 
 Một mô hình điện tích đơn giản cho thấy độ lớn. Gán cho mỗi nguyên tử ôxi điện tích $-\epsilon$ và cho nguyên tử cacbon điện tích $+2\epsilon$, để phân tử trung hòa, rồi dời các nguyên tử những bước nhỏ $\mathbf{s}_i$. Lưỡng cực thay đổi một lượng $\sum_i \epsilon_i\mathbf{s}_i$, trong đó $\epsilon_i$ là điện tích của nguyên tử $i$. Với dao động co giãn đối xứng, có các bước $(a, 0, -a)$ dọc theo đường thẳng, lượng này là $-\epsilon a + 0 + \epsilon a = 0$. Với dao động co giãn phản đối xứng, có các bước $(a, ca, a)$, nó là $-2\epsilon a(1 - c) = -2\epsilon a(1 + 2m_\mathrm{O}/m_\mathrm{C})$, dọc theo đường thẳng. Dao động uốn có cùng các bước đó nhưng vuông góc với đường thẳng, nên lượng thay đổi của nó cũng như vậy, theo phương vuông góc với đường thẳng (@fig:sml-dipole). Các mode không chẳng thay đổi gì: phép dời thêm vào $\sum_i \epsilon_i = 0$ lần bước dời, còn phép quay chỉ quay một lưỡng cực vốn bằng không.
 
@@ -67,7 +69,7 @@ Nitơ và ôxi gồm hai nguyên tử giống nhau. Hai nguyên tử dùng chung
 
 ## Vị trí của dao động uốn
 
-Mode nào quan trọng đối với nhiệt của mặt đất? Mặt đất ở \qty{288}{K} tỏa nhiệt gần như một vật đen, và tính theo mỗi đơn vị số sóng, bức xạ của nó cực đại ở gần \qty{565}{cm^-1}. Dao động co giãn phản đối xứng ở \qty{2349}{cm^-1} nằm xa ngoài phần đuôi, nơi mặt đất hầu như không bức xạ gì. Dao động uốn ở \qty{667}{cm^-1} nằm ngay phía trên đỉnh. Dải từ 600 đến \qty{750}{cm^-1} mang \qty{15.6}{\%} bức xạ của vật đen ở \qty{288}{K}. Pierrehumbert viết rằng đặc điểm này trong phổ của Trái Đất "sinh ra từ các mode dao động uốn của phân tử ba nguyên tử thẳng" [@pierrehumbert2011, p. 34]. Nhìn từ không gian, ánh sáng của Trái Đất có "cái rãnh khoét vào phổ Planck ở gần 667 cm−1" [@pierrehumbert2011, p. 37].
+Mode nào quan trọng đối với nhiệt của mặt đất? Mặt đất ở \qty{288}{K} tỏa nhiệt gần như một vật đen, và tính theo mỗi đơn vị số sóng, bức xạ của nó cực đại ở gần \qty{565}{cm^-1}. Dao động co giãn phản đối xứng ở \qty{2349}{cm^-1} nằm xa ngoài phần đuôi, nơi mặt đất hầu như không bức xạ gì. Dao động uốn ở \qty{667}{cm^-1} nằm cao hơn đỉnh một chút. Dải từ 600 đến \qty{750}{cm^-1} mang \qty{15.6}{\%} bức xạ của vật đen ở \qty{288}{K}. Pierrehumbert viết rằng đặc điểm này trong phổ của Trái Đất "sinh ra từ các mode dao động uốn của phân tử ba nguyên tử thẳng" [@pierrehumbert2011, p. 34]. Nhìn từ không gian, ánh sáng của Trái Đất có "cái rãnh khoét vào phổ Planck ở gần 667 cm−1" [@pierrehumbert2011, p. 37].
 
 Mode thấp nhất làm việc này vì nó mềm nhất. Tần số của nó thấp vì $\kappa/l^2$ nhỏ so với $k$, và đó là một sự thật về góc ở nguyên tử cacbon, ở đây tìm ra từ hai số sóng đo được. Dải này tác động thế nào đến nhiệt độ của một hành tinh là câu hỏi về cách ánh sáng truyền qua không khí, thuộc về B2.
 

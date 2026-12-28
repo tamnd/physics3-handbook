@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.88pt" height="171.49pt" viewBox="0 0 375.88 171.49">
 <!-- figure f6-04-opening from figs/F6/f6-04-opening.py, function opening; fig:bay-opening -->
-<metadata id="m3-figure">{"name": "f6-04-opening", "source": "figs/F6/f6-04-opening.py", "function": "opening", "labels": ["fig:bay-opening"], "sha256": "9d14c2a3d8973016d1e4fff3f29ed75067d0d2464dcabe4e3eb08b767d185aa0", "alt": "Two graphs against redshift on a logarithmic axis from 0.025 to 0.1. (a) The magnitude of 197 supernovae, from about 15.8 to 19, rises along three nearly straight close parallel lines marked H0 = 65, 70 and 75; the points scatter about the middle line by about 0.11. (b) The same points less the middle line scatter about zero between -0.5 and 0.5; three flat lines sit at 0.16, 0 and -0.15, and six larger dots, the means in bins, lie near zero, five of them a little below it."}</metadata>
+<metadata id="m3-figure">{"name": "f6-04-opening", "source": "figs/F6/f6-04-opening.py", "function": "opening", "labels": ["fig:bay-opening"], "sha256": "f9c7f09a3aed5d148089fc4135fbb168a5ed5dbf60cf9b1df7f56973c1eddde7", "alt": "Two graphs against redshift on a logarithmic axis from 0.025 to 0.1. (a) The magnitude of 197 supernovae, from about 15.8 to 19, rises along three nearly straight close parallel lines marked H0 = 65, 70 and 75; the points scatter about the middle line by about 0.11. (b) The same points less the middle line scatter about zero between -0.5 and 0.5; three flat lines sit at 0.16, 0 and -0.15, and six larger dots, the means in bins, lie near zero, five of them a little below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
