@@ -1,0 +1,12 @@
+key: loeb2018
+type: article
+authors: [Norman G. Loeb, David R. Doelling, Hailan Wang, Wenying Su, Cathy Nguyen, Joseph G. Corbett, Lusheng Liang, Cristian Mitrescu, Fred G. Rose, Seiji Kato]
+title: "Clouds and the Earth's Radiant Energy System (CERES) Energy Balanced and Filled (EBAF) Top-of-Atmosphere (TOA) Edition-4.0 Data Product"
+journal: Journal of Climate
+volume: 31
+number: 2
+year: 2018
+pages: 895-918
+doi: 10.1175/JCLI-D-17-0208.1
+open: true
+note: The method of the CERES EBAF record of the sunlight coming in, the sunlight going out and the infrared going out at the top of the air, monthly on a grid of 1 degree. B2 Chapter 2 uses Edition 4.2 of the record (data/B2/ceres-ebaf) for 2001 to 2022, with 340.5, 99.0 and 240.5 W/m^2 as the global means and the planetary albedo 0.291.

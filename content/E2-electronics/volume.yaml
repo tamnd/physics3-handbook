@@ -5,8 +5,8 @@ description: >-
 slug: electronics
 level: undergraduate
 year: 2
-budget: 470
-# The budget of the plan, docs/plan/volumes/E2.md: chapters of 418 pages and an apparatus of 52 pages, against the 360 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 is set to 38 pages, the count of the draft build of 2026-12-27, chapter 2 to 42 pages, the count of the build of 2026-12-28, and chapter 3 to 38 pages, the count of the build of the same day.
+budget: 474
+# The budget of the plan, docs/plan/volumes/E2.md: chapters of 422 pages and an apparatus of 52 pages, against the 360 pages of the roadmap. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build. Chapter 1 is set to 38 pages, the count of the draft build of 2026-12-27, chapter 2 to 42 pages, the count of the build of 2026-12-28, chapter 3 to 38 pages and chapter 4 to 40 pages, the counts of builds of the same day.
 prerequisites: [E1]
 math3: []
 units: SI
