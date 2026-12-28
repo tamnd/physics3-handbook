@@ -129,7 +129,7 @@ Trên một lò xo, một bó sóng xuất phát từ trạng thái nghỉ, vớ
 ## Phân tử thật
 
 ::: exercise exr:qho-oxygen (Phân tử nặng còn lại) {level=1 kind=computation}
-Cứ 500 phân tử cacbon monoxit thì có một phân tử mà nguyên tử oxi có khối lượng $\qty{17.999}{u}$ chứ không phải $\qty{15.995}{u}$. (a) Tìm khối lượng rút gọn và thừa số $\rho$ của tần số. (b) Đoán bậc thứ nhất như trong @ex:qho-isotope. (c) Trong hai thay đổi, cái nào làm dải lệch nhiều hơn: thêm một nơtron vào cacbon, hay thêm hai nơtron vào oxi? Nêu lí do.
+Cứ 500 phân tử cacbon monoxit thì có một phân tử mà nguyên tử oxi có khối lượng $\qty{17.999}{u}$ chứ không phải $\qty{15.995}{u}$. (a) Tìm khối lượng rút gọn và thừa số $\rho$ của tần số. (b) Đoán bậc thứ nhất như trong @ex:qho-isotope. (c) Trong hai thay đổi, cái nào làm dải lệch nhiều hơn: thêm một neutron vào cacbon, hay thêm hai neutron vào oxi? Nêu lí do.
 :::
 
 ::: exercise exr:qho-chloride (Hai dải của hiđrô clorua) {level=2 kind=computation}

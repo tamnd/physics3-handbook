@@ -86,6 +86,6 @@ The ladder will come back. The oscillators of light have one too, and there one 
 
 ::: check chk:qho-ladder
 1. What does $\hat{a}^\dagger\hat{a}$ do to $\psi_5$, and what does $\hat{a}\,\hat{a}^\dagger$ do to it?
-2. A friend finds a wave with the energy $2\hbar\omega$ on a spring. Use the ladder to show him that he has made a mistake.
+2. A friend finds a wave with the energy $2\hbar\omega$ on a spring. Use the ladder to show where the mistake is.
 3. Apply $\hat{a}$ to $\psi_1 = \sqrt2\,\xi\,\psi_0$ by hand. Do you get what @eq:qho-roots says?
 :::

@@ -11,6 +11,12 @@
   (no gamma: the steps are equal in log v).
 - radial(c, prof, half, k, rmax): paint a pattern that depends only on the radius, prof(r) giving the colour, as discs
   from the outside in, cut to the square of half side `half` (k drawing units per unit of r).
+- simpson(n): the nodes in [0, 1] and the weights of Simpson's rule on n points (n odd), to scale to any interval.
+- j0(x): the Bessel function J0 by its integral J0(x) = (1/pi) int_0^pi cos(x sin t) dt, the midpoint rule on 160
+  points (exact to 1e-12 for x up to 60: it agrees there with the series, asserted at small x, and its zeros 2.4048
+  and 5.5201 are asserted). Works on arrays.
+- band(c, f, ys, values, y0, y1, shade): a pattern along one direction as a horizontal band from y0 to y1 of the frame
+  f, one cell per sample, cells of one shade merged, on a black ground.
 """
 
 from __future__ import annotations
@@ -114,3 +120,50 @@ def radial(c, prof, half, k, rmax, step):
                        for j in (0, 1))
         c.polygon([pts[i] for i in range(n) if not inner(i)], fill=col, color=None)
     return len(bands)
+
+
+def simpson(n):
+    assert n % 2 == 1
+    w = np.ones(n)
+    w[1:-1:2], w[2:-1:2] = 4.0, 2.0
+    return np.linspace(0.0, 1.0, n), w / (3.0 * (n - 1))
+
+
+_T0 = (np.arange(160) + 0.5) * math.pi / 160
+
+
+def j0(x):
+    x = np.asarray(x, float)
+    return np.cos(np.multiply.outer(x, np.sin(_T0))).mean(axis=-1)
+
+
+def _j0_series(x, n=60):
+    return sum((-1) ** k * (x / 2) ** (2 * k) / math.factorial(k) ** 2 for k in range(n))
+
+
+assert all(abs(float(j0(x)) - _j0_series(x)) < 1e-12 for x in (0.3, 1.0, 2.4, 7.0, 12.0))
+assert [round(root(lambda x: float(j0(x)), a, b), 4) for a, b in ((2.0, 3.0), (5.0, 6.0))] == [2.4048, 5.5201]
+_xs, _ws = simpson(101)
+assert abs(float(np.sum(_ws * _xs ** 3)) - 0.25) < 1e-12
+
+
+def band(c, f, xs, values, y0, y1, shade):
+    """Cells centred on the samples xs (evenly spaced), each shaded by shade(value), from y0 to y1 of the frame f.
+    Each cell reaches a quarter cell into the next one to the right, drawn later, so that no seam of the black ground
+    shows."""
+    dx = xs[1] - xs[0]
+    c.polygon([f(xs[0] - dx / 2, y0), f(xs[-1] + dx / 2, y0), f(xs[-1] + dx / 2, y1), f(xs[0] - dx / 2, y1)],
+              fill="#000000", color=None)
+    runs = []
+    for i, v in enumerate(values):
+        col = shade(float(v))
+        if runs and runs[-1][2] == col:
+            runs[-1][1] = i
+        else:
+            runs.append([i, i, col])
+    for i0, i1, col in runs:
+        if col == "#000000":
+            continue
+        a, b = xs[i0] - dx / 2, min(xs[-1] + dx / 2, xs[i1] + 0.75 * dx)
+        c.polygon([f(a, y0), f(b, y0), f(b, y1), f(a, y1)], fill=col, color=None)
+    return len(runs)

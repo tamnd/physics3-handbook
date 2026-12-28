@@ -1,7 +1,7 @@
 ---
 title: Giá trị kì vọng từ chiếc thang
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/06-qho-means.md
-source_hash: "2c6656a3"
+source_hash: "c9c0414a"
 translator: agent
 reviewed_by: ""
 ---

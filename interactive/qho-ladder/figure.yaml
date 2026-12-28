@@ -42,7 +42,7 @@ say:
     en: "From the lowest state there is only a way up. The derivative changes the factor, not the shape."
     vi: "Từ trạng thái thấp nhất chỉ có đường đi lên. Đạo hàm đổi thừa số, không đổi hình dạng."
   place:
-    en: "Without the derivative the state is only multiplied by its place. Both neighbours come in."
+    en: "Without the derivative the state is only multiplied by the position. Both neighbours come in."
     vi: "Không có đạo hàm, trạng thái chỉ được nhân với toạ độ. Cả hai trạng thái bên cạnh đều góp mặt."
   mix:
     en: "The result is a mix of the next higher and the next lower state."

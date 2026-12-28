@@ -11,7 +11,7 @@ Chương này có hai bài thực hành. Ở bài thứ nhất, bạn lấy các
 ::: lab lab:qho-molecule (Lò xo của cacbon monoxit) {kind=data data=nist-co-levels}
 *Mục tiêu.* Tìm $\hbar\omega$ và $\chi$ của cacbon monoxit từ các mức thấp nhất của nó. Sau đó đoán trước dải của $\mathrm{^{13}CO}$ và độ sâu của cái giếng.
 
-*Các con số lấy từ đâu.* Cacbon monoxit nóng phát sáng trong vùng hồng ngoại, vì các phân tử của nó bước xuống thang. Một quang phổ kế đo số sóng của hàng trăm vạch. Người ta khớp chúng với một công thức cho các mức, có sáu hằng số. Các hằng số nằm trong bảng của Huber và Herzberg [@huber1979], và NIST Chemistry WebBook cho xem miễn phí. @tbl:qho-levels ghi các mức suy ra từ chúng. Chúng được tính từ mức thấp nhất chứ không từ đáy giếng, vì ánh sáng chỉ cho thấy các hiệu.
+*Các con số lấy từ đâu.* Cacbon monoxit nóng phát sáng trong vùng hồng ngoại, vì các phân tử của nó bước xuống thang. Một máy quang phổ đo số sóng của hàng trăm vạch. Người ta khớp chúng với một công thức cho các mức, có sáu hằng số. Các hằng số nằm trong bảng của Huber và Herzberg [@huber1979], và NIST Chemistry WebBook cho xem miễn phí. @tbl:qho-levels ghi các mức suy ra từ chúng. Chúng được tính từ mức thấp nhất chứ không từ đáy giếng, vì ánh sáng chỉ cho thấy các hiệu.
 
 | $n$ | $E_n - E_0$ ($\unit{cm^{-1}}$) | $n$ | $E_n - E_0$ ($\unit{cm^{-1}}$) |
 | --- | --- | --- | --- |
