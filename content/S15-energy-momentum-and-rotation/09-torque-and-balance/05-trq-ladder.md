@@ -89,7 +89,7 @@ Units: $\mathrm{kg\,m} \div \mathrm{kg\,m}$ has no unit.
 Check: at \qty{2.0}{m} the formula gives 0.134, the value of the uniform ladder. At the top, \qty{4.0}{m} up, it gives 0.246.
 :::
 
-The need for friction grows as the person climbs, so a ladder slips near the top of the climb, not at the start. This is why a helper stands on the bottom rung of a long ladder. The weight of the helper adds to $F_N$, and so to the most friction the floor can give. It acts at the foot, so it adds no torque.
+The need for friction grows as the person climbs, so a ladder slips near the top of the climb, not at the start. This is why a helper stands on the bottom rung of a long ladder. The weight of the helper adds to $F_N$, and so to the most friction the floor can give. It acts almost at the foot, so it adds almost no torque.
 
 ## The 75 degree rule
 

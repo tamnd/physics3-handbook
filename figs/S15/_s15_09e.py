@@ -148,6 +148,11 @@ MU_W = 0.20
 WALL = {k: with_wall(MU_MODEL, MU_W, f_true(k)) for k in CASES}
 assert [f"{WALL[k]:.2f}" for k in CASES] == ["0.43", "0.46", "0.42"]
 assert WALL["low"] > WALL["none"] > WALL["high"] > MU_MODEL
+# the plastic sheet is not perfectly smooth either: with mu_w = 0.10 the lab reads a little high
+WALL_PLASTIC = {k: with_wall(MU_MODEL, 0.10, f_true(k)) for k in CASES}
+assert [f"{WALL_PLASTIC[k]:.2f}" for k in CASES] == ["0.42", "0.43", "0.41"]
+# the slip lies up to 2 mm beyond the reading (h falls as d grows), about half of that on average
+assert f"{2 * DMU_STEP:.3f}" == "0.007" and f"{0.192 / (2 * height(0.192)):.3f}" == "0.394"
 # check the formula against the force and torque balance directly
 for k in CASES:
     f, m = f_true(k), WALL[k]
@@ -171,6 +176,48 @@ CHK = {
 assert CHK[1] == "0.36" and CHK[3] == "57" and f"{0.62 / 0.40:.2f}" == "1.55"
 C5 = (0.41, 0.37, 0.43, 0.40, 0.39)
 assert f"{sum(C5) / 5:.3f}" == "0.400" and f"{(max(C5) - min(C5)) / 2:.2f}" == "0.03"
+
+
+# the numbers of the text of section 07 that the lines above do not cover
+assert f"{(Decimal('0.401') - Decimal('0.368')) / 2}" == "0.0165"
+assert f"{((Decimal('0.401') - Decimal('0.368')) / 2).quantize(Decimal('0.001'), rounding=ROUND_HALF_UP)}" == "0.017"
+assert f"{round(ANG['high']) - round(ANG['low'])}" == "14"
+assert [f"{100 * d:.1f} {100 * h:.1f}" for d, h in READ["none"]][0] == "19.4 24.2"
+assert f"{F_PUSH:.3f}" == "0.118"
+
+
+# ------------------------------------------------------------------------------------------- the shapes
+# The drawings use decimetres, so that the hatching of figlib keeps its usual size.
+DM = 10.0                                                                     # dm in a metre
+T_R = 0.05                                                                    # dm, the drawn thickness of the ruler
+
+
+def axis_mark(c, p, r=0.05):
+    """The axis of the torques: a small white circle with a dot in it (as in _s15_09b)."""
+    c.circle(tuple(p), r, color="ink", width=style.CTRL, fill="white")
+    c.point(tuple(p), r=1.0)
+
+
+def ruler(c, foot, theta, length=L * DM, t=T_R, coins=None, ticks=True):
+    """A ruler with its lower face from foot at the angle theta (degrees) to the table, thickness t on the upper side.
+    coins is the distance of the centre of the coins from the foot (dm), drawn as a small block on the upper face.
+    Gives back the unit vector along the ruler and the unit normal to its upper face."""
+    u = np.array([math.cos(math.radians(theta)), math.sin(math.radians(theta))])
+    n = np.array([-u[1], u[0]])
+    a = np.asarray(foot, float)
+    b = a + length * u
+    c.polygon([tuple(a), tuple(b), tuple(b + t * n), tuple(a + t * n)], fill="series5!20", color="ink",
+              width=style.VECTOR)
+    if ticks:
+        for k in range(1, 30):
+            q = a + (0.05 + 0.1 * k) * u + t * n
+            c.segment(tuple(q), tuple(q - (0.45 if k % 5 == 0 else 0.25) * t * n), color="ink", width=style.GRID)
+    if coins is not None:
+        w, tc = 0.24, 0.045
+        q0 = a + (coins - w / 2) * u + t * n
+        c.polygon([tuple(q0), tuple(q0 + w * u), tuple(q0 + w * u + tc * n), tuple(q0 + tc * n)], fill="series4!40",
+                  color="ink", width=style.CTRL)
+    return u, n
 
 
 if __name__ == "__main__":

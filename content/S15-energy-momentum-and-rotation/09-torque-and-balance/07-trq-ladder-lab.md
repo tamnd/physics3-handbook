@@ -50,7 +50,7 @@ The ladder of this lab is a ruler against a box. Nobody climbs a real ladder for
 :::
 :::
 
-Use a box taller than the ruler, since a push from its top edge is not level. A box of books holds the push of up to \qty{0.12}{N}, but an empty box may slide. Static friction grows with the time of rest [@persson2000], so wait the same \qty{5}{s} each time, and never tap the table.
+Use a box taller than the ruler, since a push from its top edge is not level. The ruler pushes on the box with at most about \qty{0.12}{N}. A box of books holds this easily, but an empty box may slide. Static friction grows with the time of rest [@persson2000], so wait the same \qty{5}{s} each time, and never tap the table.
 
 ## Results
 
@@ -82,14 +82,16 @@ The simulated values of $\mu_s$, five runs in each set, with the result of each 
 
 ## What the lab shows
 
-All three sets give 0.39 within their uncertainties, while the slip angle moves by \qty{14}{°}, @fig:trq-lab-plot. So $\mu_s$ belongs to the ruler and the table, and the slip angle depends on where the weight acts, as for the climber of @ex:trq-ladder-climber. The results lie a little low, since each reading is the last place that held. The true slip lies up to \qty{2}{mm} further out, about 0.003 in $\mu_s$.
+All three sets give 0.39 within their uncertainties, while the slip angle moves by \qty{14}{°}, @fig:trq-lab-plot. So $\mu_s$ belongs to the ruler and the table, and the slip angle depends on where the weight acts, as for the climber of @ex:trq-ladder-climber. The results lie a little low, since each reading is the last place that held. The true slip lies up to \qty{2}{mm} further out, up to about 0.007 in $\mu_s$, and about half of that on average.
 
 The bare box of step 11 adds friction at the top, which helps to hold the ruler up. So the computed $\mu_s$ comes out too large. With a box friction of 0.20, the model gives 0.43 for the bare ruler, 0.46 for coins low and 0.42 for coins high. Coins low show it most. The ruler then stands at its shallowest, where the friction at the top has its longest lever arm.
+
+The plastic is not perfectly smooth either. With a friction of 0.10 at the top, the model gives 0.42 for the bare ruler, 0.43 for coins low and 0.41 for coins high. You would hardly see this within the uncertainties.
 
 ::: check chk:trq-ladder-lab
 1. A bare ruler slips with its foot \qty{18.0}{cm} from the box and its top \qty{25.0}{cm} up. Find $\mu_s$.
 2. Why do you lift the ruler and set it down further out, and not push its foot along the table?
 3. With coins high, $f = 0.62$, on a table with $\mu_s = 0.40$. At what angle to the table does the ruler slip?
-4. A friend leaves out the file pocket, so the face of the box is rough. Are her values of $\mu_s$ too large or too small? Which set shows it most?
+4. A friend leaves out the file pocket. The face of the box is then rough. Are the values of $\mu_s$ too large or too small? Which set shows it most?
 5. Five runs give 0.41, 0.37, 0.43, 0.40 and 0.39. Write $\mu_s$ with its uncertainty.
 :::
