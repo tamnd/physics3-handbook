@@ -61,8 +61,8 @@ Find the resolving power needed to split the D lines of sodium, at \qty{588.995}
 *Estimate.* The lines differ by about a thousandth of their wavelength. So about a thousand lines must be lit in the first order.
 
 *Solution.* The mean wavelength is \qty{589.29}{nm} and the step is \qty{0.597}{nm}. So
-$$ \mathcal{R} = \frac{\qty{589.29}{nm}}{\qty{0.597}{nm}} = 986 . $$
-By @eq:grt-resolving the first order needs $N \ge 987$ lit lines. At 600 lines per millimetre these fill $987/\qty{600}{mm^{-1}} = \qty{1.65}{mm}$. On the DVD they fill $987/\qty{1351}{mm^{-1}} = \qty{0.73}{mm}$. In the second order half as many lines would do.
+$$ \mathcal{R} = \frac{\qty{589.29}{nm}}{\qty{0.597}{nm}} = 987 . $$
+By @eq:grt-resolving the first order needs about 987 lit lines. At 600 lines per millimetre these fill $987/\qty{600}{mm^{-1}} = \qty{1.65}{mm}$. On the DVD they fill $987/\qty{1351}{mm^{-1}} = \qty{0.73}{mm}$. In the second order half as many lines would do.
 
 *Check.* The light of the last example fills \qty{2.0}{mm}, or 1200 lines. That is more than 987, as its two separate orders showed.
 :::
@@ -70,12 +70,12 @@ By @eq:grt-resolving the first order needs $N \ge 987$ lit lines. At 600 lines p
 @fig:grt-resolve shows the D lines in the first order through 500, 987 and 2000 lit lines. With 500 lines the two make one broad peak. With 987 lines the weaker line D1 stands out as a second top, with a shallow dip before it. Rayleigh's rule is meant for two equal lines, whose dip would fall to 0.81 of the tops. With 2000 lines the two lines stand apart, with a zero between them.
 
 ::: figure fig:grt-resolve {fig=e3-12-resolve width=1}
-The D lines of sodium in the first order, computed from @eq:grt-pattern, with D2 twice as bright as D1. (a) 500 lit lines: one peak. (b) 987 lit lines, the limit $\mathcal{R} = 986$: D1 shows as a second top. (c) 2000 lit lines: two separate peaks.
+The D lines of sodium in the first order, computed from @eq:grt-pattern, with D2 twice as bright as D1. (a) 500 lit lines: one peak. (b) 987 lit lines, the limit $\mathcal{R} = 987$: D1 shows as a second top. (c) 2000 lit lines: two separate peaks.
 :::
 
 So the grating of a DVD can split the D lines, if the light fills a millimetre of it and nothing else blurs the lines. The DVD spectroscope of A1 blurred them all the same. The cause lies in its slit and its camera, which a later section of this chapter takes up.
 
-This also answers the question of @fig:grt-predict. The card leaves half of the lines lit, so $\mathcal{R}$ falls by half. The peaks keep their places, since the angles of @eq:grt-equation do not depend on $N$. But each one becomes twice as wide, and if $\mathcal{R}$ drops below 986, the two merge into one. A grating of the same width with twice as many lines per millimetre doubles $N$. In the first order it also doubles $\sin\theta_m$, so @eq:grt-resolving-max allows the larger $\mathcal{R}$.
+This also answers the question of @fig:grt-predict. The card leaves half of the lines lit, so $\mathcal{R}$ falls by half. The peaks keep their places, since the angles of @eq:grt-equation do not depend on $N$. But each one becomes twice as wide, and if $\mathcal{R}$ drops below 987, the two merge into one. A grating of the same width with twice as many lines per millimetre doubles $N$. In the first order it also doubles $\sin\theta_m$, so @eq:grt-resolving-max allows the larger $\mathcal{R}$.
 
 ## Free spectral range
 

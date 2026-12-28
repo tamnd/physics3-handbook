@@ -12,7 +12,7 @@ title: Summary
 - In the Littrow arrangement a reflection grating sends the order $m$ straight back, with $2d\sin\theta_\mathrm{L} = |m|\lambda$.
 - The angular dispersion is $\mathrm{d}\theta/\mathrm{d}\lambda = m/(d\cos\theta_m)$. For 600 lines per millimetre in the first order near \qty{589}{nm} it is $0.0368^\circ$ per nanometre, and the D lines leave \qty{3.83e-4}{rad} apart.
 - Each order has the half width $\Delta\theta = \lambda/(W\cos\theta_m)$, where $W = Nd$ is the lit width of the grating.
-- The resolving power is $\mathcal{R} = \lambda/\delta\lambda = mN$. The D lines need $\mathcal{R} \ge 986$, which is 987 lit lines in the first order. They fill \qty{1.65}{mm} of a grating of 600 lines per millimetre, or \qty{0.73}{mm} of a DVD.
+- The resolving power is $\mathcal{R} = \lambda/\delta\lambda = mN$. The D lines need $\mathcal{R} = 987$, which is 987 lit lines in the first order. They fill \qty{1.65}{mm} of a grating of 600 lines per millimetre, or \qty{0.73}{mm} of a DVD.
 - $\mathcal{R}$ is the difference of path across the lit grating, counted in wavelengths, so $\mathcal{R} \le 2W/\lambda$. A grating \qty{25}{mm} wide resolves at most $\lambda/84\,800$ at \qty{589}{nm}.
 - Covering half of a grating halves $\mathcal{R}$. The lines keep their places but become twice as wide.
 - The order $m + 1$ of $\lambda$ falls on the order $m$ of a longer wavelength. The free spectral range is $\Delta\lambda_\mathrm{FSR} = \lambda/m$. The ratio of the free spectral range to the smallest step resolved is $N$, the part that the finesse plays for an etalon.

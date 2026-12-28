@@ -244,6 +244,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
         meaning: 'the number of atoms in a molecule'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the number of lit slits or lines'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -564,6 +567,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the energy stored in a cavity'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the lit width of the grating, $Nd$'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -1555,6 +1561,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the order of a dot or of a fringe'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the order, a whole number'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1998,6 +2007,9 @@ symbols:
         meaning: 'the Lagrange multiplier of a constraint $f = 0$'
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
+        meaning: 'the wavelength of the light'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
         meaning: 'the wavelength of the light'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
@@ -2480,6 +2492,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance from the mask to a wall'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the distance from the disc to the card'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3017,6 +3032,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance from the axis to the side, on a wall or in a focal plane'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the distance from the hole to a spot on the card'
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -3112,6 +3130,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the irradiance at the centre of the pattern'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the irradiance straight ahead'
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -3374,6 +3395,10 @@ symbols:
     meaning: the local sidereal time
     concept: sidereal-time
     volume: A1
+    local:
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of the Littrow arrangement'
   - latex: '\delta_\odot'
     macro: '\delta_\odot'
     meaning: the declination of the Sun
@@ -4239,6 +4264,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the step of $r_p^2$ from one ring to the next'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the sum of the $N$ phasors'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -4939,6 +4967,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the width of a slit, or the side of a square hole'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the width of one slit'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -5344,6 +5375,10 @@ symbols:
     meaning: the reflection coefficient of a join
     concept: reflection-coefficient
     volume: M2
+    local:
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the resolving power, $\lambda/\delta\lambda$'
   - latex: '\mathcal{T}'
     macro: '\mathcal{T}'
     meaning: the transmission coefficient of a join
@@ -6011,6 +6046,9 @@ symbols:
       # R1 Special Relativity
       - scope: R1
         meaning: 'a speed in units of $c$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the phase of the slit envelope, $\pi a\sin\theta/\lambda$'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -6172,6 +6210,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance from the axis of a lens or of a beam'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the radius of the circle through the corners of the phasor polygon'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -6864,6 +6905,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the lean angle of the bicycle and the rider from the vertical
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the phase step between two neighbouring slits'
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -9133,6 +9177,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'Brewster''s angle'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the blaze angle'
   - latex: '\theta_\mathrm{B}'''
     macro: '\theta_\mathrm{B}'''
     meaning: 'the glancing angle of the shifted peak'
@@ -11644,6 +11691,19 @@ symbols:
   - latex: '\Delta\rho'
     macro: '\Delta\rho'
     meaning: 'the distance between two points of the pupil of a lens'
+    volume: E3
+  # E3 chapter 12, Gratings and spectroscopy
+  - latex: '\theta_m'
+    macro: '\theta_m'
+    meaning: 'the direction of the order $m$'
+    volume: E3
+  - latex: 'I_m'
+    macro: 'I_m'
+    meaning: 'the irradiance of the order $m$'
+    volume: E3
+  - latex: '\lambda_\mathrm{B}'
+    macro: '\lambda_\mathrm{B}'
+    meaning: 'the blaze wavelength'
     volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'

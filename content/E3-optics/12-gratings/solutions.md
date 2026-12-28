@@ -110,7 +110,7 @@ In (a), use $\sin(x + \pi k) = \pm\sin x$ for a whole number $k$, in the numerat
 ::: solution exr:grt-deuterium
 (a) By @eq:grt-resolving, $\mathcal{R} = \lambda/\delta\lambda = 656.28/0.179 = 3666$.
 
-(b) Here $d = \qty{833.3}{nm}$ and $\lambda/d = 0.7875$. The first order has $\sin\theta_1 = 0.7875$ and exists. The second would need $\sin\theta_2 = 1.575$. In the first order, $N \ge 3666$ lines must be lit, which is $3666 \times \qty{833.3}{nm} = \qty{3.06}{mm}$.
+(b) Here $d = \qty{833.3}{nm}$ and $\lambda/d = 0.7875$. The first order has $\sin\theta_1 = 0.7875$ and exists. The second would need $\sin\theta_2 = 1.575$. In the first order, $N \ge 3666$ lines must be lit, which is $3666 \times \qty{833.3}{nm} = \qty{3.05}{mm}$.
 
 (c) Here $d = \qty{3333}{nm}$, and the third order has $\sin\theta_3 = 3 \times 656.28/3333 = 0.591$, so it exists. In it, $N \ge 3666/3 = 1222$ lines, which is $1222 \times \qty{3.333}{\micro m} = \qty{4.07}{mm}$. The coarse grating needs fewer lines but a wider beam. With the light square on, $W = Nd = \mathcal{R}\lambda/\sin\theta_m$, so the order that leaves at the larger angle needs the narrower beam.
 :::
@@ -120,7 +120,7 @@ In (a), use $\sin(x + \pi k) = \pm\sin x$ for a whole number $k$, in the numerat
 :::
 
 ::: solution exr:grt-echelle
-(a) Here $d = \qty{1}{mm}/79 = \qty{12.66}{\micro m}$. By @eq:grt-blaze, $m\lambda_\mathrm{B} = 2d\sin\theta_\mathrm{B} = 2 \times \qty{12658}{nm} \times 0.8942 = \qty{22637}{nm}$. Then $m = 22\,637/589 = 38.4$, so the nearest order is 38. Its blaze wavelength is $22\,637/38 = \qty{595.7}{nm}$.
+(a) Here $d = \qty{1}{mm}/79 = \qty{12.66}{\micro m}$. By @eq:grt-blaze, $m\lambda_\mathrm{B} = 2d\sin\theta_\mathrm{B} = 2 \times \qty{12658}{nm} \times 0.8942 = \qty{22638}{nm}$. Then $m = 22\,638/589 = 38.4$, so the nearest order is 38. Its blaze wavelength is $22\,638/38 = \qty{595.7}{nm}$.
 
 (b) By @eq:grt-fsr, $\Delta\lambda_\mathrm{FSR} = \qty{595.7}{nm}/38 = \qty{15.7}{nm}$.
 
@@ -170,7 +170,7 @@ In (a), find the amplitude of each order as the average over one period of the f
 :::
 
 ::: solution exr:grt-cd-spots
-(a) Here $\lambda/d = 650/1600 = 0.406$. The first order has $\theta_1 = 23.97^\circ$ and $\tan\theta_1 = 0.445$. So $X = \qty{75}{mm} \times 0.445 = \qty{33.3}{mm}$, and the first spots lie \qty{66.7}{mm} apart. The second order has $\sin\theta_2 = 0.8125$, $\theta_2 = 54.34^\circ$ and $\tan\theta_2 = 1.394$. So $X = \qty{104.5}{mm}$, and the second spots lie \qty{209}{mm} apart.
+(a) Here $\lambda/d = 650/1600 = 0.406$. The first order has $\theta_1 = 23.97^\circ$ and $\tan\theta_1 = 0.4446$. So $X = \qty{75}{mm} \times 0.4446 = \qty{33.3}{mm}$, and the first spots lie \qty{66.7}{mm} apart. The second order has $\sin\theta_2 = 0.8125$, $\theta_2 = 54.34^\circ$ and $\tan\theta_2 = 1.394$. So $X = \qty{104.5}{mm}$, and the second spots lie \qty{209}{mm} apart.
 
 (b) The hole is in the middle, so each spot must lie within \qty{148.5}{mm} of it. All four spots fit.
 
