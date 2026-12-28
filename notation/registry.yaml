@@ -3881,6 +3881,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the trace, the spacing of the crests along the surface'
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the matrix of a boost at the speed $\beta c$, acting on the column $(ct, x)$'
   - latex: 'x_\mathrm{f}'
     macro: 'x_\mathrm{f}'
     meaning: the half width of the dead zone of dry friction
@@ -10227,6 +10230,31 @@ symbols:
   - latex: 'N_\mathrm{f}'
     macro: 'N_\mathrm{f}'
     meaning: 'the number of muons counted at the foot of the building'
+    volume: R1
+  # R1 Special Relativity, chapter 4
+  - latex: "y'"
+    macro: "y'"
+    meaning: "the position of an event on the $y'$ axis of the frame $S'$"
+    volume: R1
+  - latex: "z'"
+    macro: "z'"
+    meaning: "the position of an event on the $z'$ axis of the frame $S'$"
+    volume: R1
+  - latex: '\beta_1'
+    macro: '\beta_1'
+    meaning: 'the speed of the first of two boosts in a row, in units of $c$'
+    volume: R1
+  - latex: '\beta_2'
+    macro: '\beta_2'
+    meaning: 'the speed of the second of two boosts in a row, in units of $c$'
+    volume: R1
+  - latex: '\gamma_1'
+    macro: '\gamma_1'
+    meaning: 'the Lorentz factor of the first of two boosts in a row'
+    volume: R1
+  - latex: '\gamma_2'
+    macro: '\gamma_2'
+    meaning: 'the Lorentz factor of the second of two boosts in a row'
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'

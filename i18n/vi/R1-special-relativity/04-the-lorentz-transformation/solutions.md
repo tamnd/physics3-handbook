@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/04-the-lorentz-transformation/solutions.md
-source_hash: "64761fb1"
+source_hash: "8820dceb"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lrt-coordinates
-(a) Tính bằng mét, $ct = 299{,}79 \times 3{,}00 = \qty{899.4}{m}$, nên $vt = 0{,}8 \times 899{,}4 = \qty{719.5}{m}$. Với $\gamma = 5/3$, $x' = \tfrac{5}{3}(600 - 719{,}5) = \qty{-199}{m}$. Tiếp theo, $vx/c^2 = 0{,}8 \times 600/299{,}79 = \qty{1.601}{\micro s}$, và $t' = \tfrac{5}{3}(3{,}00 - 1{,}601) = \qty{2.33}{\micro s}$. (b) Trong $S$, $899{,}4^2 - 600^2 = \qty{4.49e5}{m^2}$. Trong $S'$, $ct' = 299{,}79 \times 2{,}332 = \qty{699.0}{m}$, và $699{,}0^2 - 199{,}2^2 = \qty{4.49e5}{m^2}$.
+(a) Tính bằng mét, $ct = 299{,}79 \times 3{,}00 = \qty{899.4}{m}$, nên $vt = 0{,}8 \times 899{,}4 = \qty{719.5}{m}$. Với $\gamma = 5/3$, $x' = \tfrac{5}{3}(600 - 719{,}5) = \qty{-199}{m}$. Tiếp theo, $vx/c^2 = 0{,}8 \times 600/299{,}79 = \qty{1.601}{\micro s}$, và $t' = \tfrac{5}{3}(3{,}00 - 1{,}601) = \qty{2.33}{\micro s}$. (b) Trong $S$, $899{,}4^2 - 600^2 = \qty{4.49e5}{m^2}$. Trong $S'$, $ct' = 299{,}79 \times 2{,}3316 = \qty{699.0}{m}$, và $699{,}0^2 - 199{,}2^2 = \qty{4.49e5}{m^2}$.
 :::
 
 ::: answer exr:lrt-inverse
@@ -112,7 +112,7 @@ Với (a) và (b), các vạch dấu được vạch lúc $t = 0$, nên hãy tha
 :::
 
 ::: solution exr:lrt-boost-pair
-(a) $\beta = (0{,}5 + 0{,}8)/(1 + 0{,}4) = 1{,}3/1{,}4 = 0{,}929$. (b) $\gamma_1 = 1{,}155$ và $\gamma_2 = 1{,}667$, nên $\gamma = 1{,}155 \times 1{,}667 \times 1{,}4 = 2{,}69$. Mặt khác $1/\sqrt{1 - 0{,}929^2} = 1/0{,}371 = 2{,}69$. (c) Theo @der:lrt-two-boosts, tích bằng $\gamma_1\gamma_2$ nhân với một ma trận có các phần tử $1 + \beta_1\beta_2$ và $-(\beta_1 + \beta_2)$. Đổi chỗ $\beta_1$ và $\beta_2$ không làm thay đổi lượng nào trong số đó, nên $\Lambda(\beta_1)\Lambda(\beta_2) = \Lambda(\beta_2)\Lambda(\beta_1)$.
+(a) $\beta = (0{,}5 + 0{,}8)/(1 + 0{,}4) = 1{,}3/1{,}4 = 0{,}929$. (b) $\gamma_1 = 1{,}1547$ và $\gamma_2 = 1{,}6667$, nên $\gamma = 1{,}1547 \times 1{,}6667 \times 1{,}4 = 2{,}69$. Mặt khác $1/\sqrt{1 - 0{,}9286^2} = 1/0{,}3711 = 2{,}69$. (c) Theo @der:lrt-two-boosts, tích bằng $\gamma_1\gamma_2$ nhân với một ma trận có các phần tử $1 + \beta_1\beta_2$ và $-(\beta_1 + \beta_2)$. Đổi chỗ $\beta_1$ và $\beta_2$ không làm thay đổi lượng nào trong số đó, nên $\Lambda(\beta_1)\Lambda(\beta_2) = \Lambda(\beta_2)\Lambda(\beta_1)$.
 :::
 
 ::: answer exr:lrt-galilean-matrix

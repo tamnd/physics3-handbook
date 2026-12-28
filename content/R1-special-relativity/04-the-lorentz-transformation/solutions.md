@@ -40,7 +40,7 @@ title: Solutions
 :::
 
 ::: solution exr:lrt-coordinates
-(a) In metres $ct = 299.79 \times 3.00 = \qty{899.4}{m}$, so $vt = 0.8 \times 899.4 = \qty{719.5}{m}$. With $\gamma = 5/3$, $x' = \tfrac{5}{3}(600 - 719.5) = \qty{-199}{m}$. Next $vx/c^2 = 0.8 \times 600/299.79 = \qty{1.601}{\micro s}$, and $t' = \tfrac{5}{3}(3.00 - 1.601) = \qty{2.33}{\micro s}$. (b) In $S$, $899.4^2 - 600^2 = \qty{4.49e5}{m^2}$. In $S'$, $ct' = 299.79 \times 2.332 = \qty{699.0}{m}$, and $699.0^2 - 199.2^2 = \qty{4.49e5}{m^2}$.
+(a) In metres $ct = 299.79 \times 3.00 = \qty{899.4}{m}$, so $vt = 0.8 \times 899.4 = \qty{719.5}{m}$. With $\gamma = 5/3$, $x' = \tfrac{5}{3}(600 - 719.5) = \qty{-199}{m}$. Next $vx/c^2 = 0.8 \times 600/299.79 = \qty{1.601}{\micro s}$, and $t' = \tfrac{5}{3}(3.00 - 1.601) = \qty{2.33}{\micro s}$. (b) In $S$, $899.4^2 - 600^2 = \qty{4.49e5}{m^2}$. In $S'$, $ct' = 299.79 \times 2.3316 = \qty{699.0}{m}$, and $699.0^2 - 199.2^2 = \qty{4.49e5}{m^2}$.
 :::
 
 ::: answer exr:lrt-inverse
@@ -108,7 +108,7 @@ For (a) and (b), the marks are made at $t = 0$, so put $t = 0$ into the two line
 :::
 
 ::: solution exr:lrt-boost-pair
-(a) $\beta = (0.5 + 0.8)/(1 + 0.4) = 1.3/1.4 = 0.929$. (b) $\gamma_1 = 1.155$ and $\gamma_2 = 1.667$, so $\gamma = 1.155 \times 1.667 \times 1.4 = 2.69$. And $1/\sqrt{1 - 0.929^2} = 1/0.371 = 2.69$. (c) By @der:lrt-two-boosts the product is $\gamma_1\gamma_2$ times a matrix with the entries $1 + \beta_1\beta_2$ and $-(\beta_1 + \beta_2)$. Swapping $\beta_1$ and $\beta_2$ changes none of these, so $\Lambda(\beta_1)\Lambda(\beta_2) = \Lambda(\beta_2)\Lambda(\beta_1)$.
+(a) $\beta = (0.5 + 0.8)/(1 + 0.4) = 1.3/1.4 = 0.929$. (b) $\gamma_1 = 1.1547$ and $\gamma_2 = 1.6667$, so $\gamma = 1.1547 \times 1.6667 \times 1.4 = 2.69$. And $1/\sqrt{1 - 0.9286^2} = 1/0.3711 = 2.69$. (c) By @der:lrt-two-boosts the product is $\gamma_1\gamma_2$ times a matrix with the entries $1 + \beta_1\beta_2$ and $-(\beta_1 + \beta_2)$. Swapping $\beta_1$ and $\beta_2$ changes none of these, so $\Lambda(\beta_1)\Lambda(\beta_2) = \Lambda(\beta_2)\Lambda(\beta_1)$.
 :::
 
 ::: answer exr:lrt-galilean-matrix

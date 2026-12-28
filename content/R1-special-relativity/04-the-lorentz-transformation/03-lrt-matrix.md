@@ -97,7 +97,7 @@ The formula is symmetric in $\beta_1$ and $\beta_2$, so two boosts along one lin
 
 *Solution.* By @eq:lrt-two-boosts, $\beta = (0.5 + 0.5)/(1 + 0.25) = 0.8$. So $S''$ moves at $0.8c$, not at $c$ (@fig:lrt-two-boosts).
 
-*Check.* At $0.5c$, $\gamma_1 = \gamma_2 = 1.155$. The product formula gives $\gamma = 1.155^2 \times 1.25 = 1.667$, and @eq:pst-gamma gives $1/\sqrt{1 - 0.64} = 1/0.6 = 1.667$ at $0.8c$. The two agree.
+*Check.* At $0.5c$, $\gamma_1 = \gamma_2 = 1.1547$. The product formula gives $\gamma = 1.1547^2 \times 1.25 = 1.667$, and @eq:pst-gamma gives $1/\sqrt{1 - 0.64} = 1/0.6 = 1.667$ at $0.8c$. The two agree.
 :::
 
 ::: figure fig:lrt-two-boosts {fig=r1-04-two-boosts width=1}

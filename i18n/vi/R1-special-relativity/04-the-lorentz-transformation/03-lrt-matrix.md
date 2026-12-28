@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi dưới dạng ma trận
 source: content/R1-special-relativity/04-the-lorentz-transformation/03-lrt-matrix.md
-source_hash: "0aefc58a"
+source_hash: "6cc1f9ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Công thức đối xứng theo $\beta_1$ và $\beta_2$, nên hai phép chuyển
 
 *Lời giải.* Theo @eq:lrt-two-boosts, $\beta = (0{,}5 + 0{,}5)/(1 + 0{,}25) = 0{,}8$. Vậy $S''$ chuyển động với tốc độ $0{,}8c$, chứ không phải $c$ (@fig:lrt-two-boosts).
 
-*Kiểm tra.* Ở tốc độ $0{,}5c$, $\gamma_1 = \gamma_2 = 1{,}155$. Công thức tích cho $\gamma = 1{,}155^2 \times 1{,}25 = 1{,}667$, còn @eq:pst-gamma cho $1/\sqrt{1 - 0{,}64} = 1/0{,}6 = 1{,}667$ ở tốc độ $0{,}8c$. Hai kết quả khớp nhau.
+*Kiểm tra.* Ở tốc độ $0{,}5c$, $\gamma_1 = \gamma_2 = 1{,}1547$. Công thức tích cho $\gamma = 1{,}1547^2 \times 1{,}25 = 1{,}667$, còn @eq:pst-gamma cho $1/\sqrt{1 - 0{,}64} = 1/0{,}6 = 1{,}667$ ở tốc độ $0{,}8c$. Hai kết quả khớp nhau.
 :::
 
 ::: figure fig:lrt-two-boosts {fig=r1-04-two-boosts width=1}
