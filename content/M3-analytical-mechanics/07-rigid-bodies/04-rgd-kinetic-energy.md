@@ -2,7 +2,7 @@
 title: The kinetic energy of a body
 ---
 
-A tossed phone moves and turns at once. M1 split the kinetic energy of a body that moves in a plane into a part for the centre of mass and a part for the turn (@eq:kinetic-energy-split). This section makes the split for any motion in space. It then holds the angular momentum fixed and asks how much energy a body can have, which answers the question of the book. The answer draws the paths that the angular momentum can take inside a free body.
+A tossed phone moves and turns at once. For a body that moves in a plane, M1 split the kinetic energy into two parts (@eq:kinetic-energy-split). One is for the centre of mass and one is for the turn. This section makes the split for any motion in space. It then holds the angular momentum fixed and asks how much energy a body can have, which answers the question of the book. The answer draws the paths that the angular momentum can take inside a free body.
 
 ## Moving and turning
 
@@ -24,7 +24,7 @@ In the principal axes, $L_i = I_i\omega_i$. Put $\omega_i = L_i/I_i$ into @eq:rg
 
 $$ K = \frac{L_1^2}{2I_1} + \frac{L_2^2}{2I_2} + \frac{L_3^2}{2I_3} . $$ {#eq:rgd-energy-l}
 
-This is $p^2/2m$ with one mass for each axis. For a given size $L$ of the angular momentum, the energy is largest when $\mathbf{L}$ lies along the axis of the least moment, and smallest along the axis of the greatest moment:
+This is $p^2/2m$ with one mass for each axis. Fix the size $L$ of the angular momentum. The energy is then largest when $\mathbf{L}$ lies along the axis of the least moment, and smallest along the axis of the greatest moment:
 
 $$ \frac{L^2}{2I_3} \le K \le \frac{L^2}{2I_1} . $$
 
@@ -49,7 +49,7 @@ So the spin with the most energy is also the fastest one, the answer to the ques
 Now let the body fly freely. Its angular momentum $\mathbf{L}$ stays the same in the room. Its energy stays the same too, since no force does work on the turn. Seen from the body, $\mathbf{L}$ moves, because the body turns under it. Two rules hold for its parts in body axes. The length of $\mathbf{L}$ is the same in any axes, so $L_1^2 + L_2^2 + L_3^2 = L^2$, a sphere. By @eq:rgd-energy-l, $\mathbf{L}$ also lies on an ellipsoid with the half axes $\sqrt{2KI_1}$, $\sqrt{2KI_2}$ and $\sqrt{2KI_3}$. So the tip of $\mathbf{L}$ runs along a curve where the sphere and the ellipsoid cross (@fig:rgd-ellipsoid).
 
 ::: figure fig:rgd-ellipsoid {fig=m3-07-ellipsoid width=0.8}
-The energy ellipsoid of the book in the space of $\mathbf{L}$, with the curves on which the tip of $\mathbf{L}$ can run, one for each size of $L$. Near the axis of the least moment (1) and near the axis of the greatest moment (3) the curves are small loops. Through the middle axis (2) run two curves that cross there, in two planes $59.9^\circ$ from axis 1. They split the loops round axis 1 from the loops round axis 3.
+The energy ellipsoid of the book in the space of $\mathbf{L}$. On it lie the curves on which the tip of $\mathbf{L}$ can run, one for each size of $L$. Near the axis of the least moment (1) and near the axis of the greatest moment (3) the curves are small loops. Through the middle axis (2) run two curves that cross there, in two planes $59.9^\circ$ from axis 1. They split the loops round axis 1 from the loops round axis 3.
 :::
 
 Hold the energy fixed and let $L$ grow from its least value $\sqrt{2KI_1}$. At first the sphere touches the ellipsoid only at the two ends of axis 1, and the crossing is two small loops round them. At the largest value $\sqrt{2KI_3}$ it touches only at the ends of axis 3. In between, at $L^2 = 2KI_2$, the sphere passes through the ends of axis 2. Take twice @eq:rgd-energy-l and subtract the sphere divided by $I_2$:
@@ -64,7 +64,7 @@ The paths tell a story before any equation of motion. A spin close to axis 1 or 
 
 The same idea gives a picture of the motion in the room. Put the energy in the space of $\boldsymbol\omega$: the surface $\boldsymbol\omega\cdot\mathsf{I}\boldsymbol\omega = 2K$ is the **ellipsoid of inertia** of F4 (@sec:tns-inertia), scaled by $\sqrt{2K}$. It is fixed in the body and turns with it. Its normal at the point $\boldsymbol\omega$ is the gradient $2\mathsf{I}\boldsymbol\omega = 2\mathbf{L}$. So the plane that touches the ellipsoid at $\boldsymbol\omega$ is at right angles to $\mathbf{L}$. Its distance from the centre is $\boldsymbol\omega\cdot\mathbf{L}/L = 2K/L$.
 
-For a free body both $\mathbf{L}$ and $2K/L$ stay the same. So the touching plane is fixed in the room. The point where it touches is $\boldsymbol\omega$, which lies on the axis of the turn, and the points of the body on that axis are at rest. So the ellipsoid of inertia rolls on a fixed plane without slipping, while its centre stays at the centre of mass. This is Poinsot's picture of a free body. Each wobble of a free body, however odd it looks, is this one ellipsoid rolling on this one plane.
+For a free body both $\mathbf{L}$ and $2K/L$ stay the same. So the touching plane is fixed in the room. The point where it touches is $\boldsymbol\omega$, which lies on the axis of the turn. The points of the body on that axis are at rest. So the ellipsoid of inertia rolls on a fixed plane without slipping, while its centre stays at the centre of mass. This is Poinsot's picture of a free body. Each wobble of a free body, however odd it looks, is this one ellipsoid rolling on this one plane.
 
 ::: check chk:rgd-kinetic-energy
 1. A solid ball of mass $M$ and radius $R$ rolls without slipping at speed $v$. Use @eq:rgd-split to find its kinetic energy.

@@ -5,7 +5,7 @@ title: Exercises
 ## How a body turns
 
 ::: exercise exr:rgd-two-turns {level=1 kind=computation}
-Let $\mathsf{R}_z$ be the turn by $90^\circ$ about the axis $z$ and $\mathsf{R}_x$ the turn by $90^\circ$ about the axis $x$, both counterclockwise seen from the tip of the axis. (a) Write both matrices. (b) Find $\mathsf{R}_x\mathsf{R}_z$ and $\mathsf{R}_z\mathsf{R}_x$, and say where each sends the vector $(1, 0, 0)$. (c) Now let a body turn with $\mathsf{R}(t) = \mathsf{R}_z(\Omega t)\,\mathsf{R}_x(\omega t)$. Use the rule for adding angular velocities to find $\boldsymbol\omega$ in room axes.
+Let $\mathsf{R}_z$ be the turn by $90^\circ$ about the axis $z$, and $\mathsf{R}_x$ the turn by $90^\circ$ about the axis $x$. Both go counterclockwise, seen from the tip of the axis. (a) Write both matrices. (b) Find $\mathsf{R}_x\mathsf{R}_z$ and $\mathsf{R}_z\mathsf{R}_x$, and say where each sends the vector $(1, 0, 0)$. (c) Now let a body turn with $\mathsf{R}(t) = \mathsf{R}_z(\Omega t)\,\mathsf{R}_x(\omega t)$. Use the rule for adding angular velocities to find $\boldsymbol\omega$ in room axes.
 :::
 
 ::: exercise exr:rgd-screw {level=1 kind=computation}
@@ -13,13 +13,13 @@ Let $\mathsf{R}_z$ be the turn by $90^\circ$ about the axis $z$ and $\mathsf{R}_
 :::
 
 ::: exercise exr:rgd-cone {level=2 kind=derivation}
-A solid cone with the half angle $\alpha$ at its tip lies on its side on a table and rolls without slipping. Its tip stays at one point, and the line of contact goes round once in the time $T$. (a) Explain why $\boldsymbol\omega$ lies along the line of contact. (b) Write $\boldsymbol\omega$ as the turn of the axis of the cone about the vertical plus the spin of the cone about its own axis, and find the size of each. (c) For $\alpha = 30^\circ$ and $T = \qty{2.0}{s}$, find $\lvert\boldsymbol\omega\rvert$.
+A solid cone with the half angle $\alpha$ at its tip lies on its side on a table and rolls without slipping. Its tip stays at one point, and the line of contact goes round once in the time $T$. (a) Explain why $\boldsymbol\omega$ lies along the line of contact. (b) Write $\boldsymbol\omega$ as the turn of the axis of the cone about the vertical plus the spin of the cone about its own axis. Find the size of each. (c) For $\alpha = 30^\circ$ and $T = \qty{2.0}{s}$, find $\lvert\boldsymbol\omega\rvert$.
 :::
 
 ## The inertia tensor and its axes
 
 ::: exercise exr:rgd-trace {level=1 kind=derivation}
-(a) Show that the sum of the moments of a body about three axes at right angles through one point is $2\sum m\,r^2$, the same for any choice of the three axes. (b) Use this to find the moment of a solid ball about a diameter in two lines, from $\int r^2\,\mathrm{d}m = \tfrac35MR^2$. (c) A thin spherical shell has all its mass at the radius $R$. Find its moment about a diameter in the same way.
+(a) Take three axes at right angles through one point. Show that the sum of the moments of a body about them is $2\sum m\,r^2$, whatever the choice of axes. (b) Use this to find the moment of a solid ball about a diameter in two lines, from $\int r^2\,\mathrm{d}m = \tfrac35MR^2$. (c) A thin spherical shell has all its mass at the radius $R$. Find its moment about a diameter in the same way.
 :::
 
 ::: exercise exr:rgd-cube {level=2 kind=computation}
@@ -31,7 +31,7 @@ A cube of side $a$ with the origin at a corner and the axes along its edges. The
 :::
 
 ::: exercise exr:rgd-square {level=2 kind=derivation}
-A carpenter's square is made of two thin straight rods, each of mass $m$ and length $l$, joined at a right angle at the corner $O$ (@fig:rgd-exr-square). (a) Find its inertia tensor about $O$, with axes along the two rods. Show that every line through $O$ in the plane of the square is a principal axis. (b) Find its tensor about the centre of mass, and its principal axes and moments there. (c) Check both results with the triangle rule @eq:rgd-triangle.
+A carpenter's square is made of two thin straight rods, each of mass $m$ and length $l$. They are joined at a right angle at the corner $O$ (@fig:rgd-exr-square). (a) Find its inertia tensor about $O$, with axes along the two rods. Show that every line through $O$ in the plane of the square is a principal axis. (b) Find its tensor about the centre of mass, and its principal axes and moments there. (c) Check both results with the triangle rule @eq:rgd-triangle.
 :::
 
 ::: figure fig:rgd-exr-square {fig=m3-07-exr-square width=0.5}

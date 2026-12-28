@@ -28,9 +28,9 @@ A phone is nearly flat. Its moments give $I_1 + I_2 = \qty{3.852e-4}{kg m^2}$ ag
 
 Often you can name the principal axes without a sum.
 
-**A mirror plane.** If a plane through $O$ leaves the body the same when you reflect it, the line at right angles to that plane is a principal axis. Put $x_3$ along that line. Each bit of mass at $(x_1, x_2, x_3)$ has a partner at $(x_1, x_2, -x_3)$, so $I_{13} = -\sum m\,x_1x_3$ and $I_{23}$ are zero. The third column of $\mathsf{I}$ is then $(0, 0, I_{33})$, which means that $x_3$ is an eigenvector.
+**A mirror plane.** Suppose a reflection in a plane through $O$ leaves the body the same. Then the line at right angles to that plane is a principal axis. Put $x_3$ along that line. Each bit of mass at $(x_1, x_2, x_3)$ has a partner at $(x_1, x_2, -x_3)$, so $I_{13} = -\sum m\,x_1x_3$ and $I_{23}$ are zero. The third column of $\mathsf{I}$ is then $(0, 0, I_{33})$, which means that $x_3$ is an eigenvector.
 
-**An axis of turning.** Suppose a turn by $120^\circ$ or less about a line through $O$ leaves the body the same, as for a triangular prism, a square plate, or a wheel. Then that line is a principal axis, and the two other moments are equal. The cut of the ellipsoid of inertia across that axis is an ellipse, and the turn must carry it into itself. An ellipse that is not a circle goes into itself only by turns of $180^\circ$. So the cut is a circle, and every line across the axis is a principal axis with the same moment. Such a body is a symmetric top. A turn by $180^\circ$ is not enough: a brick has such turns about all three axes and three different moments.
+**An axis of turning.** Suppose a turn by $120^\circ$ or less about a line through $O$ leaves the body the same. A triangular prism, a square plate and a wheel are such bodies. Then that line is a principal axis, and the two other moments are equal. The cut of the ellipsoid of inertia across that axis is an ellipse, and the turn must carry it into itself. An ellipse that is not a circle goes into itself only by turns of $180^\circ$. So the cut is a circle, and every line across the axis is a principal axis with the same moment. Such a body is a symmetric top. A turn by $180^\circ$ is not enough: a brick has such turns about all three axes and three different moments.
 
 **Several axes of turning.** A cube about its centre has axes of order four along all three edges. Each gives two equal moments, so all three are equal, and every line through the centre is a principal axis with the moment $Ma^2/6$. A cube spun about its body diagonal has the same moment as one spun about an edge. In its inertia it is a sphere, though it does not look like one.
 
@@ -39,7 +39,7 @@ Often you can name the principal axes without a sum.
 A body often turns about a point that is not its centre of mass: a hinge, a pivot, the corner by which you hold it. M1 moved the axis of a moment by the parallel-axis theorem (@eq:parallel-axis). The whole tensor moves in the same way.
 
 ::: derivation der:rgd-parallel (The parallel-axis rule for the tensor)
-Let $\mathbf{d}$ be the place of the centre of mass seen from the point $O$, and write each bit of mass at $\mathbf{r} = \mathbf{d} + \mathbf{s}$, with $\mathbf{s}$ measured from the centre. Then $\sum m\,\mathbf{s} = \mathbf{0}$. Put $\mathbf{r}$ into the entries of @eq:rgd-energy:
+Let $\mathbf{d}$ be the place of the centre of mass seen from the point $O$. Write each bit of mass at $\mathbf{r} = \mathbf{d} + \mathbf{s}$, with $\mathbf{s}$ measured from the centre. Then $\sum m\,\mathbf{s} = \mathbf{0}$. Put $\mathbf{r}$ into the entries of @eq:rgd-energy:
 $$ \sum m\,(r^2\delta_{ij} - x_ix_j) = \sum m\,\bigl[(d^2 + 2\mathbf{d}\cdot\mathbf{s} + s^2)\,\delta_{ij} - (d_i + s_i)(d_j + s_j)\bigr] . $$
 Every term with one factor of $\mathbf{s}$ adds up to zero, because $\sum m\,\mathbf{s} = \mathbf{0}$. The terms with $\mathbf{s}$ twice give the tensor about the centre, and the terms with $\mathbf{d}$ twice give $M(d^2\delta_{ij} - d_id_j)$.
 :::
@@ -57,19 +57,19 @@ The face of the phone, with its principal axes about the corner $O$. The axis of
 ::: example ex:rgd-phone-corner (A phone held by a corner)
 *Problem.* Treat the phone of F4 as a uniform box of $M = \qty{171}{g}$ with the sides $a = \qty{147.6}{mm}$, $b = \qty{71.6}{mm}$ and $c = \qty{7.8}{mm}$. About its centre it has $I_1 = \qty{7.39e-5}{kg m^2}$, $I_2 = \qty{3.11e-4}{kg m^2}$ and $I_3 = \qty{3.84e-4}{kg m^2}$. Ignore the thickness when you place the point, and find the principal axes and moments about a corner of the face.
 
-*Estimate.* About the corner, most of the mass lies close to the diagonal of the face. So the axis of least moment should lie near that diagonal, and its moment should be small, not far from the moment about the diagonal through the centre.
+*Estimate.* About the corner, most of the mass lies close to the diagonal of the face. So the axis of least moment should lie near that diagonal. Its moment should be small, close to the moment about the diagonal through the centre.
 
 *Solution.* Put $x_1$ along the long edge, $x_2$ along the short edge and $x_3$ across the screen, with the origin at the corner. The centre of mass is at $\mathbf{d} = (a/2, b/2, 0) = (73.8, 35.8, 0)\,\unit{mm}$. By @eq:rgd-parallel, with $Md_1^2 = \qty{9.31e-4}{kg m^2}$ and $Md_2^2 = \qty{2.19e-4}{kg m^2}$,
 $$ I^O_{11} = I_1 + Md_2^2 = \qty{2.93e-4}{kg m^2} , \qquad I^O_{22} = I_2 + Md_1^2 = \qty{1.243e-3}{kg m^2} , $$
 $$ I^O_{12} = -Md_1d_2 = \qty{-4.52e-4}{kg m^2} , \qquad I^O_{33} = I_3 + M(d_1^2 + d_2^2) = \qty{1.534e-3}{kg m^2} . $$
-The entries $I^O_{13}$ and $I^O_{23}$ are zero, because $d_3 = 0$. So $x_3$ is a principal axis with the moment \qty{1.534e-3}{kg m^2}, and the other two lie in the face. Their moments are the eigenvalues of the block with rows $(2.93, -4.52)$ and $(-4.52, 12.43)$, in units of \qty{1e-4}{kg m^2}. The mean of the diagonal is 7.68 and the half difference is 4.75. So
-$$ I^O = 7.68 \mp \sqrt{4.75^2 + 4.52^2} = 7.68 \mp 6.55 , $$
-that is \qty{1.13e-4}{kg m^2} and \qty{1.423e-3}{kg m^2}. The axis of the smaller moment obeys $(2.93 - 1.13)\,n_1 = 4.52\,n_2$, so $n_2/n_1 = 0.400$, which is $21.8^\circ$ from the long edge.
+The entries $I^O_{13}$ and $I^O_{23}$ are zero, because $d_3 = 0$. So $x_3$ is a principal axis with the moment \qty{1.534e-3}{kg m^2}, and the other two lie in the face. Their moments are the eigenvalues of the block with rows $(2.931, -4.518)$ and $(-4.518, 12.427)$, in units of \qty{1e-4}{kg m^2}. The mean of the diagonal is 7.679 and the half difference is 4.748. So
+$$ I^O = 7.679 \mp \sqrt{4.748^2 + 4.518^2} = 7.679 \mp 6.554 , $$
+that is \qty{1.125e-4}{kg m^2} and \qty{1.423e-3}{kg m^2}. The axis of the smaller moment obeys $(2.931 - 1.125)\,n_1 = 4.518\,n_2$, so $n_2/n_1 = 0.400$, which is $21.8^\circ$ from the long edge.
 
-*Check.* The phone is almost flat, so by @eq:rgd-triangle the two moments in the face should add to the third: $1.13 + 14.23 = 15.36$ against $15.34$, in units of \qty{1e-4}{kg m^2}. The small moment is close to the moment \qty{1.19e-4}{kg m^2} about the diagonal through the centre, as estimated. The trace grows by $2Md^2 = \qty{2.30e-3}{kg m^2}$, as @eq:rgd-parallel says.
+*Check.* The phone is almost flat. So by @eq:rgd-triangle the two moments in the face should add to the third: $1.125 + 14.233 = 15.358$ against $15.34$, in units of \qty{1e-4}{kg m^2}. The small moment is close to the moment \qty{1.19e-4}{kg m^2} about the diagonal through the centre, as estimated. The trace grows by $2Md^2 = \qty{2.30e-3}{kg m^2}$, as @eq:rgd-parallel says.
 :::
 
-The axis of least moment misses the diagonal by $4^\circ$. The part of the phone beyond the diagonal is not a copy of the part in front of it, seen from the corner, so the diagonal is not a mirror line. Hold the corner in a ball joint and let nothing else act. The phone can then spin steadily only about one of these three axes. To spin it about the diagonal, the joint must supply a torque.
+The axis of least moment misses the diagonal by $4^\circ$. Seen from the corner, the part of the phone beyond the diagonal is not a copy of the part in front of it. So the diagonal is not a mirror line. Hold the corner in a ball joint and let nothing else act. The phone can then spin steadily only about one of these three axes. To spin it about the diagonal, the joint must supply a torque.
 
 ::: check chk:rgd-principal-axes
 1. Can a body have the principal moments 1, 2 and 4, in any units? What about 2, 3 and 5?

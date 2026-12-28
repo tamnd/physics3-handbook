@@ -3,16 +3,16 @@ title: Rigid bodies
 ---
 
 ::: figure fig:rgd-opening {fig=m3-07-opening width=1}
-(a) A phone and its three axes through the centre: 1 along the long edge, 2 along the short edge, 3 across the screen. (b) The three parts of its angular velocity after a toss about axis 2 at \qty{10}{rad/s}, with a wobble of one percent about the other two axes. The spin about axis 2 turns over again and again, though nothing pushes the phone in the air.
+(a) A phone and its three axes through the centre: 1 along the long edge, 2 along the short edge, 3 across the screen. (b) The three parts of its angular velocity after a toss about axis 2 at \qty{10}{rad/s}. The wobble about the other two axes is one percent. The spin about axis 2 turns over again and again, though nothing pushes the phone in the air.
 :::
 
 Take your phone over a bed and toss it so that it spins about the long edge. It turns calmly about that edge and lands as it left your hand. Spin it about the axis across the screen, like a dish on a table, and it does the same. Now spin it about the short edge, end over end. However carefully you throw it, it turns half over about the long edge while it spins, and lands with the screen the other way up. A tennis racket does the same when you flip it about the axis that lies in the plane of its strings, across the handle.
 
-Nothing pushes the phone while it flies, apart from gravity, which acts at its centre of mass and gives no torque about it. So its angular momentum stays the same. Yet @fig:rgd-opening (b) shows the spin about axis 2 change sign every \qty{1.61}{s}, and short bursts of spin about the other two axes in between. The angular momentum stays put while the body turns under it. To see how, we need the link between the angular momentum and the spin of a body that is not symmetric.
+Nothing pushes the phone while it flies, apart from gravity, which acts at its centre of mass and gives no torque about it. So its angular momentum stays the same. Yet in @fig:rgd-opening (b) the spin about axis 2 changes sign every \qty{1.61}{s}. In between come short bursts of spin about the other two axes. The angular momentum stays put while the body turns under it. To see how, we need the link between the angular momentum and the spin of a body that is not symmetric.
 
 M1 showed that the angular momentum of a turning body need not lie along its spin (@sec:l-not-parallel-to-omega). F4 wrote the link as a tensor and found its principal axes (@sec:tns-inertia). This chapter puts the rigid body into the mechanics of this volume. It describes the turning of a body by one vector, the angular velocity. It gets the inertia tensor from the kinetic energy, which is what Lagrange's equations need. It then finds Euler's equations of motion and shows that the spin about the middle axis cannot last.
 
-The chapter uses the six degrees of freedom of a rigid body (@sec:cns-degrees-of-freedom) and the moments of inertia and axis theorems of M1 (@sec:moment-of-inertia, @sec:axis-theorems). It also uses the turning frames of M1 (@sec:rotating-frames) and the eigenvalues of symmetric matrices (@sec:eig-symmetric).
+The chapter uses the six degrees of freedom of a rigid body (@sec:cns-degrees-of-freedom). From M1 it uses the moments of inertia and the axis theorems (@sec:moment-of-inertia, @sec:axis-theorems). It also uses the turning frames of M1 (@sec:rotating-frames) and the eigenvalues of symmetric matrices (@sec:eig-symmetric).
 
 ## Goals
 
@@ -41,7 +41,7 @@ This chapter uses the cross product, the moment of inertia, and the eigenvalues 
 ## Predict
 
 ::: figure fig:rgd-predict {fig=m3-07-predict width=0.7}
-A hardback book held shut by a rubber band, with its three axes through the centre: along the spine, across the cover, and through the pages. You give it the same angular momentum about each axis in turn.
+A hardback book held shut by a rubber band. Its three axes through the centre run along the spine, across the cover and through the pages. You give it the same angular momentum about each axis in turn.
 :::
 
 Before you read on, look at @fig:rgd-predict. A book is a box like the phone, but thicker, and its three moments of inertia differ widely. Toss it three times with the same angular momentum, once about each axis. Which of the three spins carries the most kinetic energy, and which the least? Is the spin with the most energy also the fastest one? Write down your guess and a reason. @sec:rgd-kinetic-energy answers it.

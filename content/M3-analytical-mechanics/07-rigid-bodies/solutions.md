@@ -15,13 +15,13 @@ title: Solutions
 ::: answer chk:rgd-angular-velocity
 1. $\boldsymbol\omega\times\mathbf{r} = (0, 1, 0)\,\unit{m/s}$. The part of $\mathbf{r}$ along $\boldsymbol\omega$ gives a cross product of zero, so the height of the point does not count.
 2. From the contact point, the point is at $(r, 0, r)$. So $\boldsymbol\omega\times(r, 0, r) = (15, 0.09, -15)\,\unit{m/s}$: forward at the speed of the car, down at the same speed, and a little toward the centre of the bend.
-3. Stand the book upright with its cover toward you and its spine on the left. A turn about the vertical axis and then one about the axis toward you leaves the spine facing you or facing away, by the senses of the turns. In the other order the spine ends at the top or the bottom.
+3. Stand the book upright with its cover toward you and its spine on the left. Turn it about the vertical axis and then about the axis toward you. The spine then faces you or faces away, by the senses of the turns. In the other order the spine ends at the top or the bottom.
 :::
 
 ::: answer chk:rgd-inertia-tensor
 1. The diagonal entries are $\sum m\,(r^2 - x_i^2)$. Their sum is $\sum m\,(3r^2 - r^2) = 2\sum m\,r^2$.
 2. All points have $x_2 = x_3 = 0$. So $I_{11} = 0$ and every product of inertia is zero. Only $I_{22} = I_{33} = ml^2/12$ remain.
-3. Smaller. For the cylinder $I_3 = \tfrac12MR^2$ and $I_1 = \tfrac14MR^2 + M(2R)^2/12 = \tfrac{7}{12}MR^2$, so $\lvert I_3 - I_1\rvert = MR^2/12$ against $MR^2/4$ for the disc. The torque is three times smaller, and $\mathbf{L}$ leans to the other side of the shaft.
+3. Smaller. For the cylinder $I_3 = \tfrac12MR^2$ and $I_1 = \tfrac14MR^2 + M(2R)^2/12 = \tfrac{7}{12}MR^2$, so $\lvert I_3 - I_1\rvert = MR^2/12$ against $MR^2/4$ for the disc. The torque is a third as large, and $\mathbf{L}$ leans to the other side of the shaft.
 :::
 
 ::: answer chk:rgd-principal-axes
@@ -93,13 +93,13 @@ title: Solutions
 ::: solution exr:rgd-cube
 (a) About its centre the cube has $\tfrac16Ma^2$ about every axis, with no products. The centre is at $\mathbf{d} = (a/2, a/2, a/2)$, so $d^2 = \tfrac34a^2$. By @eq:rgd-parallel each diagonal entry gains $M(\tfrac34a^2 - \tfrac14a^2) = \tfrac12Ma^2$, and each entry off the diagonal gains $-\tfrac14Ma^2$. With $M = \qty{0.085}{kg}$ and $a = \qty{0.050}{m}$, $Ma^2 = \qty{2.125e-4}{kg m^2}$, which gives the numbers above.
 
-(b) A matrix with $p$ on the diagonal and $q$ off it has the eigenvalue $p + 2q$ along $(1, 1, 1)$, and $p - q$ twice, for any vector at right angles to $(1, 1, 1)$. Here $p + 2q = \tfrac23 - \tfrac12 = \tfrac16$ and $p - q = \tfrac23 + \tfrac14 = \tfrac{11}{12}$, in units of $Ma^2$. The moment along the body diagonal does not change, since $\mathbf{d}$ lies along it.
+(b) A matrix with $p$ on the diagonal and $q$ off it has the eigenvalue $p + 2q$ along $(1, 1, 1)$. Every vector at right angles to $(1, 1, 1)$ has the eigenvalue $p - q$. Here $p + 2q = \tfrac23 - \tfrac12 = \tfrac16$ and $p - q = \tfrac23 + \tfrac14 = \tfrac{11}{12}$, in units of $Ma^2$. The moment along the body diagonal does not change, since $\mathbf{d}$ lies along it.
 
 (c) Hung from the corner, the cube rests with its centre straight below, at $d = \tfrac{\sqrt3}{2}a = \qty{4.33}{cm}$. A swing by the small angle $\theta$ about a level axis through the corner gives $K = \tfrac12I\dot\theta^2$ and $U \approx \tfrac12Mgd\,\theta^2$. So $\omega^2 = Mgd/I = 6\sqrt3\,g/(11a) = \qty{185}{s^-2}$, and $T = 2\pi/\omega = \qty{0.461}{s}$. Every level axis through the corner lies across the body diagonal, which is now vertical. All of them have the same moment $\tfrac{11}{12}Ma^2$, so the period is the same in every direction. The mass drops out.
 :::
 
 ::: answer exr:rgd-square
-(a) $\mathrm{diag}(ml^2/3, ml^2/3, 2ml^2/3)$, with no products. (b) $ml^2/3$ about the line that halves the right angle, $ml^2/12$ about the line across it, and $5ml^2/12$ about the line at right angles to the square. (c) $\tfrac13 + \tfrac13 = \tfrac23$ and $\tfrac13 + \tfrac1{12} = \tfrac5{12}$.
+(a) $\mathrm{diag}(ml^2/3, ml^2/3, 2ml^2/3)$, with no products. (b) $ml^2/3$ about the line that halves the right angle and $ml^2/12$ about the line across it. About the line at right angles to the square it is $5ml^2/12$. (c) $\tfrac13 + \tfrac13 = \tfrac23$ and $\tfrac13 + \tfrac1{12} = \tfrac5{12}$.
 :::
 
 ::: solution exr:rgd-square

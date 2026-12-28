@@ -2,7 +2,7 @@
 title: The inertia tensor
 ---
 
-Lagrange's equations need the kinetic energy of a system in its coordinates and their rates. For a turning body the rates of turning are the parts of $\boldsymbol\omega$, so the first task is to write the kinetic energy in terms of $\boldsymbol\omega$. The answer is a table of nine numbers that belongs to the body. It is the same table that F4 found from the angular momentum (@eq:tns-inertia), and seeing it come out of the energy shows why the angular momentum is linked to the spin by it.
+Lagrange's equations need the kinetic energy of a system in its coordinates and their rates. For a turning body the rates of turning are the parts of $\boldsymbol\omega$. So the first task is to write the kinetic energy in terms of $\boldsymbol\omega$. The answer is a table of nine numbers that belongs to the body. It is the same table that F4 found from the angular momentum (@eq:tns-inertia). Seeing it come out of the energy shows why it links the angular momentum to the spin.
 
 ## Energy from the spin
 
@@ -14,7 +14,7 @@ since the size of a cross product is $\omega r\sin\theta$ and $\sin^2\theta = 1 
 
 $$ K = \tfrac12\,\omega_iI_{ij}\,\omega_j = \tfrac12\,\boldsymbol\omega\cdot\mathsf{I}\boldsymbol\omega , \qquad I_{ij} = \sum m\,(r^2\delta_{ij} - x_ix_j) . $$ {#eq:rgd-energy}
 
-The **inertia tensor** $\mathsf{I}$ depends on how the mass of the body is spread about $O$ and on nothing else. For a body with smoothly spread mass the sum is an integral over $\mathrm{d}m$. The kinetic energy is a quadratic in the rates $\omega_i$, as for any system with fixed constraints (@eq:sml-kinetic), and $\mathsf{I}$ plays the part of the mass matrix.
+The **inertia tensor** $\mathsf{I}$ depends on how the mass of the body is spread about $O$ and on nothing else. For a body with smoothly spread mass the sum is an integral over $\mathrm{d}m$. The kinetic energy is a quadratic in the rates $\omega_i$, as for any system with fixed constraints (@eq:sml-kinetic). $\mathsf{I}$ plays the part of the mass matrix.
 
 The angular momentum follows from the energy in the same way as the momentum of a particle, $p = \partial K/\partial v$. Take the rate $\omega_k$ in @eq:rgd-energy. It appears once as $\omega_i$ and once as $\omega_j$, and $\mathsf{I}$ is symmetric, so
 
@@ -26,7 +26,7 @@ F4 found the same result directly from $\mathbf{L} = \sum m\,\mathbf{r}\times(\b
 
 The diagonal entries are moments of inertia. $I_{11} = \sum m\,(x_2^2 + x_3^2)$ adds each mass times the square of its distance from the axis $x_1$. It is the moment about that axis, as in M1 (@eq:moment-of-inertia). The entries off the diagonal, such as $I_{12} = -\sum m\,x_1x_2$, are the products of inertia with a minus sign. They are zero when the mass is spread evenly on both sides of the plane $x_1 = 0$ or of the plane $x_2 = 0$. They are what turns $\mathbf{L}$ away from $\boldsymbol\omega$: a spin $\boldsymbol\omega = (0, 0, \omega)$ gives $\mathbf{L} = (I_{13}, I_{23}, I_{33})\,\omega$, which leans off the axis unless $I_{13}$ and $I_{23}$ are zero.
 
-The tensor is positive. By its definition, $\boldsymbol\omega\cdot\mathsf{I}\boldsymbol\omega$ is twice the kinetic energy, which is a sum of squares. It can be zero only if every bit of mass lies on the line through $O$ along $\boldsymbol\omega$, as for a thin rod spun about its own length.
+The tensor is positive. By its definition, $\boldsymbol\omega\cdot\mathsf{I}\boldsymbol\omega$ is twice the kinetic energy, which is a sum of squares. It can be zero only if every bit of mass lies on the line through $O$ along $\boldsymbol\omega$. A thin rod spun about its own length is such a case.
 
 ## Body axes and room axes
 
@@ -39,7 +39,7 @@ which is the tensor rule of F4 (@eq:tns-tensor-rule) with the turn of the body a
 The tilted dumbbell of M1 (@ex:tilted-dumbbell) shows the rule at work. The rod turns round a fixed axle, so in room axes the table turns with it, and so does $\mathbf{L}$. The bearings must give the torque $\mathrm{d}\mathbf{L}/\mathrm{d}t$ that turns it. A body set a little crooked on its axle does the same, and the push can be large (@fig:rgd-disc).
 
 ::: figure fig:rgd-disc {fig=m3-07-disc width=0.8}
-A thin disc on a shaft, mounted $1.0^\circ$ crooked (the angle is drawn larger). The spin $\boldsymbol\omega$ lies along the shaft. The angular momentum $\mathbf{L}$ lies halfway between the shaft and the axis of the disc, and it sweeps round a cone about the shaft as the disc turns. The bearings must give the torque that turns it.
+A thin disc on a shaft, mounted $1.0^\circ$ crooked (the angle is drawn larger). The spin $\boldsymbol\omega$ lies along the shaft. The angular momentum $\mathbf{L}$ lies halfway between the shaft and the axis of the disc. It sweeps round a cone about the shaft as the disc turns. The bearings must give the torque that turns it.
 :::
 
 ::: example ex:rgd-crooked-disc (A crooked disc)
@@ -56,10 +56,10 @@ and it turns round the shaft at the rate $\omega$. The bearings must give the to
 *Check.* For a thin disc $I_3 = 2I_1$, so the angle of $\mathbf{L}$ from the axis of the disc obeys $\tan\beta = \tfrac12\tan\alpha$, and for small angles $\beta = \alpha/2$, as found. The estimate gives $(I_3 - I_1)\,\omega^2\alpha = \qty{9.77e-5}{kg m^2}\times(\qty{1152}{rad/s})^2\times0.0175 = \qty{2.27}{N m}$, which agrees to within half a percent. The units: $\unit{kg m^2}\,\unit{s^{-2}} = \unit{N m}$.
 :::
 
-A torque of \qty{2.26}{N m} that swings round 183 times a second shakes a tool held in the hand hard. That is one reason why a disc must sit flat against its flange. The same effect makes a car wheel shake at speed when its tyre sits crooked, the dynamic imbalance of M1 (@sec:l-not-parallel-to-omega).
+A torque of \qty{2.26}{N m} that swings round 183 times a second shakes a tool held in the hand hard. That is one reason why a disc must sit flat against its flange. The same effect makes a car wheel with a crooked tyre shake at speed. This is the dynamic imbalance of M1 (@sec:l-not-parallel-to-omega).
 
 ::: check chk:rgd-inertia-tensor
 1. Show from @eq:rgd-energy that the trace $I_{11} + I_{22} + I_{33}$ is $2\sum m\,r^2$.
 2. A thin rod lies along $x_1$, with its centre at the origin. Which entries of its inertia tensor are zero?
-3. In @ex:rgd-crooked-disc, would a solid cylinder as long as it is wide, mounted $1^\circ$ crooked, need a larger or a smaller torque than the disc of the same mass and radius?
+3. Take a solid cylinder as long as it is wide, with the mass and radius of the disc of @ex:rgd-crooked-disc. Mounted $1^\circ$ crooked, would it need a larger or a smaller torque?
 :::

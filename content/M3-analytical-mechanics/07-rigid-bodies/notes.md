@@ -13,7 +13,7 @@ Chasles stated the theorem of @sec:rgd-angular-velocity in a short note of 1830 
 :::
 
 ::: note {for=history}
-Poinsot read his *Théorie nouvelle de la rotation des corps* to the Academy of Sciences in Paris on 19 May 1834 [@poinsot1834]. He wanted a picture, not a formula. He found the free axes of a body by geometry, and he showed that a free body moves as its ellipsoid of inertia rolls on a fixed plane without slipping. That is the picture at the end of @sec:rgd-kinetic-energy. His tangent plane, always the same plane in space, is the plane at right angles to the fixed angular momentum.
+Poinsot read his *Théorie nouvelle de la rotation des corps* to the Academy of Sciences in Paris on 19 May 1834 [@poinsot1834]. He wanted a picture, not a formula. He found the free axes of a body by geometry. He also showed that a free body moves as its ellipsoid of inertia rolls on a fixed plane. That is the picture at the end of @sec:rgd-kinetic-energy. His tangent plane, always the same plane in space, is the plane at right angles to the fixed angular momentum.
 :::
 
 ## Where it goes
