@@ -188,6 +188,6 @@ Cách chữa là đổi biến. Theo $s = \sqrt{\mu}$, @eq:prb-density-change ch
 
 ::: check chk:bay-grid
 1. Một lưới có 50 ô từ 0 đến 10. Các giá trị của $L(\theta)\,p(\theta)$ tại các trung điểm, với một tiên nghiệm đã chuẩn hoá, cộng lại bằng 4,0. Bằng chứng trên lưới này là bao nhiêu?
-2. Một hậu nghiệm của năm tham số được tính trên 100 ô dọc mỗi trục, mỗi ô mất một micro giây. Phép tính mất bao lâu?
+2. Một hậu nghiệm của năm tham số được tính trên 100 ô dọc mỗi trục, mỗi ô mất một micrô giây. Phép tính mất bao lâu?
 3. Vì sao `Posterior` trừ đi logarit lớn nhất trước khi lấy hàm mũ?
 :::
