@@ -164,4 +164,7 @@ func TestDES(t *testing.T) {
 	if len(low) != 197 || sq < 0.3 {
 		t.Errorf("%d below z = 0.1, sd of q0 %.3f", len(low), sq)
 	}
+	if h.Edge() < 0.1 {
+		t.Errorf("below z = 0.1 the posterior should be wider than q0 in [-1.5, 0.5]: edge %.2g", h.Edge())
+	}
 }
