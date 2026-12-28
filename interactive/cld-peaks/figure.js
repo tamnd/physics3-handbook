@@ -10,7 +10,7 @@
    join 1, 2, 5, 10, 20 or 50 fine bins of the J/psi, 1, 2, 4, 8, 12 or 24 of the Upsilon states, and 1, 2, 5, 10, 30
    or 60 of the Z. FIT holds the fitted bell curves on a straight background of r1-09-peaks.py as counts per GeV:
    the amplitudes and the background there, divided by the width of its bins (10 MeV, 40 MeV and 0.5 GeV). The ticks
-   under the axis mark the masses of pdg-masses [navas2024]. The readouts are the width of a bin, the number of bins,
+   up from the axis mark the masses of pdg-masses [navas2024]. The readouts are the width of a bin, the number of bins,
    the tallest bin, and the fit at the centre of the first peak. The start is the J/psi in bins of 10 MeV, as in the
    still figure. */
 phbFigure("cld-peaks", (function () {
@@ -100,7 +100,7 @@ phbFigure("cld-peaks", (function () {
       for (k = 0; k <= ymax; k += dy) {
         out.push(ln("tick", X0 - 4, gy(k), X0, gy(k)), tx("num", X0 - 7, gy(k) + 3.5, String(Math.round(k)), "end"));
       }
-      r.review.forEach(function (x) { out.push(ln("path", gx(x), Y0 + 1, gx(x), Y0 + 9)); });
+      r.review.forEach(function (x) { out.push(ln("path", gx(x), Y0 - 1, gx(x), Y0 - 10)); });   // up, clear of the numbers
       out.push(tx("lab", X1, Y0 + 30, it("Mc") + sup("2") + " (GeV)", "end"));
       out.push(tx("lab", X0 - 4, Y1 - 18, it("N") + (vi ? " trong mỗi khoảng" : " in each bin"), "start"));
       var xc = gx(CENTRE[v.pk]), yc = gy(Math.max(m.top, m.fit));

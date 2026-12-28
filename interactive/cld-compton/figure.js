@@ -71,8 +71,17 @@ phbFigure("cld-compton", (function () {
       out.push(arrow("muted", "fill-ink", OX, OY, OX + L * (1 - m.s * c), OY + L * m.s * sn));
       out.push(dot("dot", OX, OY, 2.4));
       out.push(tx("lab a", qx + (c > 0.3 ? 8 : (c < -0.3 ? -8 : 0)), qy - 8, it("p") + "′", c > 0.3 ? "start" : (c < -0.3 ? "end" : "middle")));
-      if (v.th > 0) {
-        out.push(tx("lab", OX + L * (1 - m.s * c) / 2 + 4 * sn, OY + L * m.s * sn / 2 + 14, it("p") + sub("e"), "start"));
+      // the name of the electron: beside the middle of the shaft, on the side away from p', or past the tip when short
+      var ex = L * (1 - m.s * c), ey = L * m.s * sn, ed = Math.hypot(ex, ey);
+      if (v.th > 0 && ed >= 8) {
+        var eux = ex / ed, euy = ey / ed, lx, ly, an = "start";
+        if (ed < 30) {
+          lx = OX + ex + 9 * eux; ly = OY + ey + 9 * euy + 4;
+          if (eux < 0.3) { an = "middle"; ly += 8; }
+        } else {
+          lx = OX + ex / 2 + 11 * euy; ly = OY + ey / 2 - 11 * eux + 4;
+        }
+        out.push(tx("lab", lx, ly, it("p") + sub("e"), an));
       }
       // the numbers
       var c1 = 20, c2 = 250;
