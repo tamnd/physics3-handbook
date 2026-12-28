@@ -1,7 +1,7 @@
 ---
 title: Cân bằng và môn nhảy cao
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/03-cmo-balance.md
-source_hash: "00000000"
+source_hash: "844c4186"
 translator: agent
 reviewed_by: ""
 ---

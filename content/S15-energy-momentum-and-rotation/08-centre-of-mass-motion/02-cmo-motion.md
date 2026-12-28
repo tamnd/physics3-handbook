@@ -52,7 +52,7 @@ A front somersault in a tuck, without air, with the body drawn to scale at four 
 What does a burst do to the centre of mass? The burst of a firework shell pulls the shell apart with large forces, but they are internal forces. They cannot change the total momentum, so the centre of mass of the parts goes on along the old parabola. This holds until the first part lands and the ground pushes on it.
 
 ::: example ex:cmo-shell (A shell that bursts at the top)
-A shell is fired from flat ground at \qty{20}{m/s} and \qty{60}{°}, the second launch of @ex:fan-kick. At the top it bursts into two equal parts, @fig:cmo-firework. One part stops and falls straight down. Find where the other part lands, without air.
+A shell is fired from flat ground at \qty{20}{m/s} and \qty{60}{°}, the other launch angle found in @ex:fan-kick. At the top it bursts into two equal parts, @fig:cmo-firework. One part stops and falls straight down. Find where the other part lands, without air.
 
 Inputs: $v_0 = \qty{20}{m/s}$; $\theta = \qty{60}{°}$; $g = \const{g}$.
 

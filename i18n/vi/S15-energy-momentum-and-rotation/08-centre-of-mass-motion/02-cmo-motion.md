@@ -1,7 +1,7 @@
 ---
 title: Chuyển động của khối tâm
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/02-cmo-motion.md
-source_hash: "00000000"
+source_hash: "9c02aafa"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cú lộn nhào về phía trước ở tư thế bó gối, không có không k
 Vụ nổ tác động thế nào đến khối tâm? Khi quả pháo hoa nổ, những lực rất lớn xé quả pháo ra, nhưng đó là nội lực. Chúng không thể làm thay đổi động lượng tổng, nên khối tâm của các mảnh vẫn đi tiếp theo parabol cũ. Điều này đúng cho đến khi mảnh đầu tiên chạm đất và mặt đất đẩy lên mảnh đó.
 
 ::: example ex:cmo-shell (Quả pháo nổ ở đỉnh quỹ đạo)
-Quả pháo được bắn từ mặt đất nằm ngang với tốc độ \qty{20}{m/s} và góc \qty{60}{°}, giống góc ném thứ hai ở @ex:fan-kick. Tại đỉnh, quả pháo nổ thành hai mảnh bằng nhau, @fig:cmo-firework. Một mảnh dừng lại và rơi thẳng xuống. Tìm điểm rơi của mảnh kia, bỏ qua không khí.
+Quả pháo được bắn từ mặt đất nằm ngang với tốc độ \qty{20}{m/s} và góc \qty{60}{°}, là góc ném còn lại tìm được ở @ex:fan-kick. Tại đỉnh, quả pháo nổ thành hai mảnh bằng nhau, @fig:cmo-firework. Một mảnh dừng lại và rơi thẳng xuống. Tìm điểm rơi của mảnh kia, bỏ qua không khí.
 
 Dữ kiện: $v_0 = \qty{20}{m/s}$; $\theta = \qty{60}{°}$; $g = \const{g}$.
 

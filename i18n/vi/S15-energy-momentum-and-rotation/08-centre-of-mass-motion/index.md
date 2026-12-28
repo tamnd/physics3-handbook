@@ -1,7 +1,7 @@
 ---
 title: Khối tâm
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/index.md
-source_hash: "00000000"
+source_hash: "5ae531a8"
 translator: agent
 reviewed_by: ""
 ---

@@ -6,7 +6,7 @@ Try to balance a hammer on one finger. Under the middle of the handle, the hamme
 
 ## Two masses on a rod
 
-Fix two small masses on a light rod, @fig:cmo-two-masses. Light means that the mass of the rod is small next to the two masses, so we leave it out. Choose an origin O and a positive direction along the rod. Mass $m_1$ sits at position $x_1$, and mass $m_2$ at $x_2$. Let each position count as often as its mass: the mean position is then a weighted mean (math3:S13, Chapter 3). This mean position is the **centre of mass** [@ling2016, Section 9.6]. For any number of masses on a line,
+Fix two small masses on a light rod, @fig:cmo-two-masses. Light means that the mass of the rod is small next to the two masses, so we leave it out. Choose an origin O and a positive direction along the rod. Mass $m_1$ sits at position $x_1$, and mass $m_2$ at $x_2$. Weight each position by the mass that sits there: the mean position is then a weighted mean (math3:S13, Chapter 3). This mean position is the **centre of mass** [@ling2016, Section 9.6]. For any number of masses on a line,
 $$ x_\text{cm} = \frac{m_1 x_1 + m_2 x_2 + \dots}{m_1 + m_2 + \dots} . $$ {#eq:cmo-line}
 The sum under the line is the total mass $M$.
 
@@ -18,7 +18,7 @@ In @fig:cmo-two-masses, $m_1 = \qty{1.0}{kg}$ sits at $x_1 = \qty{0.20}{m}$, and
 $$ x_\text{cm} = \frac{\qty{1.0}{kg} \times \qty{0.20}{m} + \qty{3.0}{kg} \times \qty{1.00}{m}}{\qty{4.0}{kg}} = \qty{0.80}{m} . $$
 The centre lies \qty{0.60}{m} from the small mass and \qty{0.20}{m} from the large mass. The distances are in the inverse ratio of the masses: three times the mass, a third of the distance. In the moving version of the figure, you can slide and change the masses and watch the centre move.
 
-A light rod balances on a finger under its centre of mass, so the balance point is a way to find it. The next chapter explains why.
+A light rod balances on a finger under its centre of mass, so the balance point is a way to find it. Chapter 9 explains why, with the turning effect of a force.
 
 ::: example ex:cmo-seesaw (A seesaw)
 Children of \qty{30}{kg} and \qty{40}{kg} sit \qty{3.5}{m} apart on a light board, @fig:cmo-seesaw. Where must the pivot be, so that the seesaw balances? Put the origin at the lighter child, with the positive direction toward the heavier child.

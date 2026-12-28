@@ -1,7 +1,7 @@
 ---
 title: Tìm khối tâm
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/01-cmo-finding.md
-source_hash: "00000000"
+source_hash: "f5086e2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vật 1,0 kg ở 0,20 m và vật 3,0 kg ở 1,00 m trên một thanh nhẹ. Kh�
 $$ x_\text{cm} = \frac{\qty{1.0}{kg} \times \qty{0.20}{m} + \qty{3.0}{kg} \times \qty{1.00}{m}}{\qty{4.0}{kg}} = \qty{0.80}{m} . $$
 Khối tâm cách vật nhỏ \qty{0.60}{m} và cách vật lớn \qty{0.20}{m}. Các khoảng cách tỉ lệ nghịch với khối lượng: khối lượng gấp ba thì khoảng cách chỉ bằng một phần ba. Trong hình động, bạn có thể dịch chuyển các vật và đổi khối lượng của chúng, rồi xem khối tâm di chuyển.
 
-Thanh nhẹ cân bằng trên ngón tay đặt ngay dưới khối tâm, nên điểm cân bằng là một cách để tìm khối tâm. Chương sau giải thích vì sao.
+Thanh nhẹ cân bằng trên ngón tay đặt ngay dưới khối tâm, nên điểm cân bằng là một cách để tìm khối tâm. Chương 9 giải thích vì sao, bằng tác dụng làm quay của lực.
 
 ::: example ex:cmo-seesaw (Bập bênh)
 Hai em bé \qty{30}{kg} và \qty{40}{kg} ngồi cách nhau \qty{3.5}{m} trên một tấm ván nhẹ, @fig:cmo-seesaw. Phải đặt điểm tựa ở đâu để bập bênh cân bằng? Đặt gốc tọa độ ở em nhẹ hơn, chiều dương hướng về phía em nặng hơn.
