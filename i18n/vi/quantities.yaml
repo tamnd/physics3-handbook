@@ -1320,6 +1320,11 @@ resistance of a Norton equivalent: điện trở của mạch tương đương N
 output resistance of a stage: điện trở ra của một tầng
 input resistance of a meter or a stage: điện trở vào của một đồng hồ hay một tầng
 reading of a voltmeter: số chỉ của một vôn kế
+frequency response of a network: đáp ứng tần số của một mạng
+corner angular frequency of a first-order filter: tần số góc gãy của một bộ lọc bậc một
+corner frequency of a first-order filter: tần số gãy của một bộ lọc bậc một
+gain in decibels: hệ số khuếch đại tính theo đêxiben
+frequency over the resonance frequency: tỉ số giữa tần số và tần số cộng hưởng
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

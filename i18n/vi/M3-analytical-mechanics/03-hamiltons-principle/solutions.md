@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/03-hamiltons-principle/solutions.md
-source_hash: "25d1c41b"
+source_hash: "64ee554b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -42,6 +42,26 @@ reviewed_by: ""
 2. $S/h = \qty{0.599}{J.s}/\qty{6.63e-34}{J.s} = 9{,}0 \times 10^{32}$ vòng.
 3. Xa đường đi dừng, tác dụng đổi nhiều $\hbar$ giữa các đường đi lân cận, nên các mũi tên của chúng chỉ mọi hướng. Gần nó tác dụng không có biến thiên bậc nhất, nên các mũi tên lân cận chỉ gần như cùng một hướng.
 4. Đường đi thật là dừng, không phải lúc nào cũng nhỏ nhất. Một nguyên lí về đường đi chỉ nói rằng biến thiên bậc nhất bằng không.
+:::
+
+::: answer chk:act-constraints
+1. Liên kết chỉ đi vào $S'$ dưới dạng $\lambda f$, nên một độ uốn $\delta\lambda$ làm $S'$ đổi một lượng $\int f\,\delta\lambda\,\mathrm{d}t$. Lượng này bằng không với mọi $\delta\lambda$ chỉ khi $f = 0$ tại mọi thời điểm.
+2. Mọi độ dài gấp đôi so với @ex:act-chain, và đường dây xích giữ nguyên hình dạng khi mọi độ dài cùng co giãn. Vậy độ võng là $2 \times \qty{0.265}{m} = \qty{0.531}{m}$.
+3. $F = mgtz$, vì $\mathrm{d}F/\mathrm{d}t = mgz + mgt\dot z$.
+4. Ở đây $A = \qty{-2.0}{m/s^2}$, nên quả bóng rơi với gia tốc $g + A = \qty{7.8}{m/s^2}$.
+:::
+
+::: answer chk:act-numerical
+1. $(t + \Delta t)^2 - 2t^2 + (t - \Delta t)^2 = 2\,\Delta t^2$, như nhau tại mọi $t$. Vậy một hàm bậc hai thỏa mãn đúng quy tắc lưới của trọng trường đều.
+2. $m\delta^2/\Delta t = \qty{0.15}{kg} \times (\qty{0.10}{m})^2/\qty{0.05}{s} = \qty{0.030}{J.s}$.
+3. $q_2 = 2 \times \qty{0.4415}{m} - 0 - g\,(\qty{0.1}{s})^2 = \qty{0.7849}{m}$. Parabol cho $\tfrac12 g \times \qty{0.2}{s} \times \qty{0.8}{s} = \qty{0.7848}{m}$, như nhau đến mức làm tròn của $q_1$.
+4. Quá nửa chu kì, đường đi thật là một điểm yên ngựa: một số độ uốn làm giảm tác dụng của nó. Hồi phục chỉ đi xuống dốc, nên nó trượt đi theo một độ uốn như vậy, và $S_\mathrm{d}$ giảm mãi không dừng.
+:::
+
+::: answer chk:act-lab
+1. Độ uốn đi vào số hạng động năng dưới dạng bình phương, nên độ cong là $\pi^2 m/(4T)$ với mọi đường đi theo dõi được. Độ dốc tại $\varepsilon = 0$ là biến thiên bậc nhất, và nó chỉ bằng không nếu đường đi quay được làm tác dụng dừng.
+2. Độ tản mát của các dấu thêm vào bình phương tốc độ một độ lệch hệ thống tăng theo $1/\Delta t$. Khi dùng mọi khung hình nó là \qty{5.8}{mJ.s}, và khi dùng một trong bốn chỉ còn \qty{0.6}{mJ.s}.
+3. Mọi số trong bảng tăng $1/58$, tức 1,7 phần trăm. Đáy ở nguyên chỗ cũ, vì mọi tác dụng nhân với cùng một thừa số.
 :::
 
 ## Bài tập
@@ -132,4 +152,96 @@ Với (b), viết $\dot x^2 = \frac{\mathrm{d}}{\mathrm{d}t}(x\dot x) - x\ddot x
 
 ::: solution exr:act-buckyball
 (a) Chuyến bay kéo dài $T = \qty{1.0}{m}/\qty{200}{m/s} = \qty{5.0e-3}{s}$. Khi đó $\varepsilon_\hbar = \sqrt{4\hbar T/(\pi^2 m)} = \sqrt{4 \times \qty{1.055e-34}{J.s} \times \qty{5.0e-3}{s}/(9{,}87 \times \qty{1.2e-24}{kg})} = \qty{4.2e-7}{m}$. (b) Giá trị này khoảng 400 lần kích thước của phân tử. (c) Các đường đi cộng lại trải ra xa hơn nhiều so với chính phân tử. Vậy một phân tử được gửi qua hai khe cách nhau vài trăm nanômét có thể đi qua cả hai. Các phân tử như vậy quả thật cho các vân giao thoa.
+:::
+
+::: answer exr:act-lift
+(a) $(g + A)T^2/8 = \qty{0.905}{m}$. (b) $gT^2/8 = \qty{0.785}{m}$.
+:::
+
+::: solution exr:act-lift
+(a) Theo @eq:act-lift quả bóng chuyển động trong thang máy như thể trọng trường là $g + A = \qty{11.31}{m/s^2}$. Một quả bóng được bắt ở độ cao của cú ném sau $T$ lên tới $(g + A)T^2/8 = \qty{11.31}{m/s^2} \times (\qty{0.80}{s})^2/8 = \qty{0.905}{m}$. (b) Trong một thang máy đứng yên, $gT^2/8 = \qty{0.785}{m}$. Để ở trên không lâu như vậy trong thang máy đang đi lên, quả bóng phải được tung nhanh hơn, và nó lên cao hơn so với bàn tay.
+:::
+
+::: answer exr:act-gauge-throw
+(a) $F = mgtz$. (c) $S' - S = \qty{1.47}{J.s}$ với mọi đường đi.
+:::
+
+::: solution exr:act-gauge-throw
+(a) $\mathrm{d}(mgtz)/\mathrm{d}t = mgz + mgt\dot z$, nên $\mathcal{L} + \mathrm{d}F/\mathrm{d}t = \tfrac12 m\dot z^2 + mgt\dot z = \mathcal{L}'$. (b) Theo @eq:act-total-derivative, $S' - S = F(z_2, t_2) - F(z_1, t_1) = mgt_2z_2 - 0$, vì $t_1 = 0$. Với $z_2 = 0$ hiệu này bằng không. (c) Bây giờ $S' - S = mgTz_2 = \qty{0.15}{kg} \times \qty{9.81}{m/s^2} \times \qty{1.0}{s} \times \qty{1.0}{m} = \qty{1.47}{J.s}$. Nó như nhau với mọi đường đi giữa hai đầu này, nên đường đi làm $S$ dừng cũng làm $S'$ dừng. Cả hai cho cùng một cú ném.
+:::
+
+::: answer exr:act-dido
+(a) Một cung tròn bán kính $\lambda$. (b) Nửa đường tròn, có diện tích $\ell^2/(2\pi)$. (c) \qty{1590}{m^2} với nửa đường tròn và \qty{1250}{m^2} với hình chữ nhật $25 \times 50 \times 25$ mét.
+:::
+
+::: hint exr:act-dido
+(a) Làm cho $\int\bigl(y - \lambda\sqrt{1 + y'^2}\bigr)\,\mathrm{d}x$ dừng, với một số $\lambda$, và tích phân phương trình Lagrange một lần. (b) Một cung tròn bán kính $r$ và nửa góc $\theta$ có chiều dài $2r\theta$, và diện tích giữa nó và dây cung của nó là $r^2(\theta - \sin\theta\cos\theta)$.
+:::
+
+::: solution exr:act-dido
+(a) Chiều dài $\int\sqrt{1 + y'^2}\,\mathrm{d}x = \ell$ áp dụng cho cả hàng rào, nên nhân tử là một số. Phương trình Lagrange cho $G = y - \lambda\sqrt{1 + y'^2}$ là $\frac{\mathrm{d}}{\mathrm{d}x}\bigl(-\lambda y'/\sqrt{1 + y'^2}\bigr) - 1 = 0$. Tích phân một lần: $y'/\sqrt{1 + y'^2} = -(x - x_0)/\lambda$. Giải ra $y'$ và tích phân lần nữa: $(x - x_0)^2 + (y - y_0)^2 = \lambda^2$, một đường tròn bán kính $\lambda$. (b) Với $r = \ell/(2\theta)$ diện tích là $A(\theta) = \ell^2(\theta - \sin\theta\cos\theta)/(4\theta^2)$. Độ dốc của nó là $\ell^2\cos\theta\,(\sin\theta - \theta\cos\theta)/(2\theta^3)$. Biểu thức trong ngoặc dương với $0 < \theta < \pi$, nên độ dốc chỉ bằng không tại $\theta = \pi/2$: nửa đường tròn. Diện tích của nó là $\pi r^2/2 = \ell^2/(2\pi)$. (c) Với $r = \ell/\pi = \qty{31.8}{m}$, nửa đường tròn bao \qty{1590}{m^2}. Một hình chữ nhật có các cạnh $x$, $\ell - 2x$ và $x$ bao $x(\ell - 2x)$, lớn nhất tại $x = \ell/4$: $\qty{25}{m} \times \qty{50}{m} = \qty{1250}{m^2}$. Nửa đường tròn hơn hơn một phần tư.
+:::
+
+::: answer exr:act-damped
+(b) $\partial\mathcal{L}/\partial\dot x = \mathrm{e}^{\gamma t}m\dot x$, tăng theo thời gian khi tốc độ không đổi.
+:::
+
+::: hint exr:act-damped
+Thừa số $\mathrm{e}^{\gamma t}$ phụ thuộc vào $t$, nên đạo hàm theo thời gian của $\partial\mathcal{L}/\partial\dot x$ có hai số hạng.
+:::
+
+::: solution exr:act-damped
+(a) $\partial\mathcal{L}/\partial\dot x = \mathrm{e}^{\gamma t}m\dot x$, và đạo hàm theo thời gian của nó là $\mathrm{e}^{\gamma t}(m\ddot x + m\gamma\dot x)$. Với $\partial\mathcal{L}/\partial x = -\mathrm{e}^{\gamma t}kx$, phương trình Lagrange là $\mathrm{e}^{\gamma t}(m\ddot x + m\gamma\dot x + kx) = 0$. Thừa số không bao giờ bằng không, nên $m\ddot x + m\gamma\dot x + kx = 0$. (b) Đại lượng $\mathrm{e}^{\gamma t}m\dot x$ không phải là động lượng: với cùng tốc độ nó tăng theo thời gian. Hàm Lagrange cũng không phải là $K - U$, và giá trị của nó không phải là một năng lượng. (c) Mẹo này dùng được cho một lực cản tỉ lệ với tốc độ, nhờ một thừa số được chọn cho khớp với nó. Nó không cho quy tắc nào cho ma sát nói chung, và năng lượng mà lực cản lấy đi không xuất hiện ở đâu trong nó. Quy tắc chung vẫn là @eq:act-nonpotential.
+:::
+
+::: answer exr:act-two-steps
+(a) $S_\mathrm{d} = mq_1^2/\Delta t - mg\,\Delta t\,q_1$. (b) $q_1 = \tfrac12 g\,\Delta t^2 = \qty{1.226}{m}$ và $S_\mathrm{d} = \qty{-0.451}{J.s}$. (c) Cùng đường đi và cùng tác dụng như hình tam giác tốt nhất.
+:::
+
+::: solution exr:act-two-steps
+(a) Với $q_0 = q_2 = 0$, mỗi bước trong hai bước có tốc độ $\pm q_1/\Delta t$ và độ cao trung bình $q_1/2$. Vậy $S_\mathrm{d} = 2\,\Delta t\bigl(\tfrac12 m q_1^2/\Delta t^2 - \tfrac12 mgq_1\bigr) = mq_1^2/\Delta t - mg\,\Delta t\,q_1$. (b) Độ dốc $2mq_1/\Delta t - mg\,\Delta t$ bằng không tại $q_1 = \tfrac12 g\,\Delta t^2 = \qty{1.226}{m}$, đỉnh của parabol thật. Tại đó $S_\mathrm{d} = -\tfrac14 mg^2\Delta t^3 = \qty{-0.451}{J.s}$. (c) Đường đi hai bước trên lưới là hình tam giác của @exr:act-triangle, với $h = gT^2/8$. Vì $U$ tuyến tính theo độ cao, trung bình của hai giá trị ở hai đầu là chính xác, và hai tác dụng bằng nhau.
+:::
+
+::: answer exr:act-euler-energy
+(a) Sau 176 bước, tại \qty{3.52}{s}. (b) Khoảng \qty{1.0e-4}{s}, tức 100 000 bước.
+:::
+
+::: solution exr:act-euler-energy
+(a) Mỗi bước nhân năng lượng với $1 + \omega_0^2\Delta t^2 = 1 + (\pi \times 0{,}02)^2 = 1{,}00395$. Nó tăng gấp đôi sau $\ln 2/\ln 1{,}00395 = 176$ bước, tức \qty{3.52}{s}. (b) Trong khoảng thời gian $t$ thừa số vào khoảng $\mathrm{e}^{\omega_0^2\Delta t\,t}$. Với 1 phần trăm, $\omega_0^2\Delta t \times \qty{10}{s} = \ln 1{,}01 = 0{,}00995$, nên $\Delta t = 0{,}00995/(\pi^2 \times 10)$ tính bằng giây, tức \qty{1.0e-4}{s}. Khi đó cần 100 000 bước cho \qty{10}{s}, trong khi quy tắc nhảy cóc làm tốt hơn với 500.
+:::
+
+::: answer exr:act-leapfrog-energy
+(c) $E_\mathrm{d} = 0{,}99901$ lần năng lượng lúc đầu.
+:::
+
+::: solution exr:act-leapfrog-energy
+(a) Trừ đi $E_\mathrm{d}$ tại bước trước. Các số hạng động năng cho $\frac{m}{2\Delta t^2}\bigl[(x_{k+1} - x_k)^2 - (x_k - x_{k-1})^2\bigr] = \frac{m}{2\Delta t^2}(x_{k+1} - x_{k-1})(x_{k+1} - 2x_k + x_{k-1})$. Các số hạng thế năng cho $\tfrac12 k\,x_k(x_{k+1} - x_{k-1})$. Gộp lại chúng là $\tfrac12(x_{k+1} - x_{k-1})\bigl[m(x_{k+1} - 2x_k + x_{k-1})/\Delta t^2 + kx_k\bigr]$. Biểu thức trong ngoặc bằng không theo @eq:act-grid-rule, nên $E_\mathrm{d}$ không đổi. (b) Khi $\Delta t \to 0$, $(x_{k+1} - x_k)/\Delta t$ tiến tới tốc độ và $x_kx_{k+1}$ tiến tới $x^2$, nên $E_\mathrm{d}$ tiến tới $\tfrac12 mv^2 + \tfrac12 kx^2$. (c) Với $k = m\omega_0^2 = \qty{9.87}{N/m}$, $x_0 = \qty{0.10}{m}$ và $x_1 = x_0(1 - \tfrac12\omega_0^2\Delta t^2) = \qty{0.099803}{m}$, phần động năng là \qty{4.9e-5}{J} và phần thế năng là \qty{0.049251}{J}. Vậy $E_\mathrm{d} = \qty{0.049300}{J}$, trong khi năng lượng lúc đầu là $\tfrac12 kx_0^2 = \qty{0.049348}{J}$. Tỉ số của chúng là 0,99901, giá trị thấp nhất của năng lượng nhảy cóc trên @fig:act-energy.
+:::
+
+::: answer exr:act-leapfrog-period
+(b) \qty{1.739}{s}. (c) Không có $\Omega$ thực nào, và các bước tăng không giới hạn.
+:::
+
+::: hint exr:act-leapfrog-period
+Dùng $\cos(a + b) + \cos(a - b) = 2\cos a\cos b$, rồi $1 - \cos\theta = 2\sin^2(\theta/2)$.
+:::
+
+::: solution exr:act-leapfrog-period
+(a) Với $U' = m\omega_0^2x$ quy tắc là $x_{k+1} + x_{k-1} = (2 - \omega_0^2\Delta t^2)\,x_k$. Thay $x_k = \cos k\theta$, với $\theta = \Omega\,\Delta t$. Vế trái là $2\cos\theta\cos k\theta$, nên quy tắc đúng nếu $2\cos\theta = 2 - \omega_0^2\Delta t^2$. Tức là $1 - \cos\theta = \omega_0^2\Delta t^2/2$, hay $\sin(\theta/2) = \omega_0\Delta t/2$. (b) $\sin(\theta/2) = \pi/4$ cho $\theta = 1{,}807$, nên $\Omega = \theta/\Delta t = 3{,}613$ tính bằng $\mathrm{rad/s}$. Chu kì là $2\pi/\Omega = \qty{1.739}{s}$, so với \qty{2}{s} của dao động tử. (c) Với $\omega_0\Delta t/2 > 1$ không có $\theta$ thực nào, vì khi đó $\cos\theta = 1 - \omega_0^2\Delta t^2/2 < -1$. Khi đó các nghiệm là lũy thừa của một số có độ lớn lớn hơn 1, đổi dấu xen kẽ, và chúng tăng không giới hạn. Quy tắc nhảy cóc chỉ ổn định khi $\Delta t < 2/\omega_0$.
+:::
+
+::: answer exr:act-lab-scale
+(b) $b = 2mT(a' - g)/\pi$ và $c = \pi^2 m/(4T)$. (c) $\varepsilon^* = \qty{0.081}{m}$.
+:::
+
+::: solution exr:act-lab-scale
+(a) Các độ cao thật theo $z = v_zt - \tfrac12 gt^2$, nếu bỏ qua lực cản. Mọi độ cao theo dõi được là $0{,}9z = 0{,}9v_zt - \tfrac12(0{,}9\,g)t^2$, một parabol với gia tốc hướng xuống $a' = 0{,}9\,g$. (b) Độ uốn chỉ đổi độ cao, nên $S(\varepsilon) - S(0) = \int\bigl(m\dot z\,\dot\eta\,\varepsilon + \tfrac12 m\dot\eta^2\varepsilon^2 - mg\,\eta\,\varepsilon\bigr)\,\mathrm{d}t$, với $\eta = \sin(\pi t/T)$. Tích phân từng phần số hạng đầu: $b = \int(-m\ddot z - mg)\,\eta\,\mathrm{d}t = m(a' - g)\int_0^T\sin(\pi t/T)\,\mathrm{d}t = 2mT(a' - g)/\pi$. Số hạng thứ hai cho $c = \tfrac12 m\int\dot\eta^2\,\mathrm{d}t = \pi^2m/(4T)$. Đáy nằm tại $\varepsilon^* = -b/(2c) = 4T^2(g - a')/\pi^3$. (c) Với $g - a' = \qty{0.981}{m/s^2}$ và $T = \qty{0.800}{s}$, $\varepsilon^* = 4 \times \qty{0.64}{s^2} \times \qty{0.981}{m/s^2}/31{,}0 = \qty{0.081}{m}$. Khối lượng triệt tiêu, và thang đo phải đúng tới một phần nghìn để giữ đáy trong vòng một milimét.
+:::
+
+::: answer exr:act-lab-drag
+(a) Hướng xuống khi nó đi lên, hướng lên khi nó rơi xuống. (c) Độ uốn $\sin(2\pi t/T)$.
+:::
+
+::: solution exr:act-lab-drag
+(a) Lực cản ngược chiều vận tốc. Khi quả bóng đi lên, thành phần thẳng đứng của nó hướng xuống; khi quả bóng rơi xuống, hướng lên. (b) Độ dốc của tác dụng tại đường đi quay được là tích phân của lực cản thẳng đứng nhân với độ uốn. Độ uốn $\sin(\pi t/T)$ có cùng dấu trên hai nửa, còn lực cản đổi dấu ở đỉnh. Hai nửa gần như triệt tiêu nhau. Chúng không triệt tiêu hoàn toàn, vì lực cản làm quả bóng chậm lại và lúc rơi chậm hơn lúc lên một chút. (c) Một độ uốn có dấu ngược nhau trên hai nửa, như $\sin(2\pi t/T)$, cộng hai nửa lại. Trong mô hình của bài thực hành đáy của nó dời \qty{3.1}{mm}, xa gấp mười ba lần.
 :::

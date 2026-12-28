@@ -64,7 +64,7 @@ With $m = \qty{0.15}{kg}$ and $T = \qty{1.0}{s}$ the factor $\pi^2 m/(4T)$ is \q
 *Check.* A bend ten times larger raises the action a hundred times more: the change goes as $\varepsilon^2$. The unit of $m\varepsilon^2/T$ is $\mathrm{kg\,m^2/s}$, a joule second.
 :::
 
-::: figure fig:act-bend {fig=m3-03-bend width=1}
+::: figure fig:act-bend {fig=m3-03-bend interactive=act-paths width=1}
 Bending the true throw by $\eta = \varepsilon\sin(\pi t/T)$. (a) The true path in ink, and the paths bent by $\varepsilon = \qty{0.5}{m}$ up and down in grey; the two ends stay at the hands. (b) The rise of the action against $\varepsilon$, from @eq:act-sine-bend: a parabola with no slope at $\varepsilon = 0$.
 :::
 
