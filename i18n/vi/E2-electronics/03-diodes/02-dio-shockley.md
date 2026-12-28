@@ -49,7 +49,7 @@ Câu cuối của phần kiểm tra đáng được xem lại. Dòng ngược c�
 ## Tín hiệu nhỏ trên điốt
 
 ::: figure fig:dio-small-signal {fig=e2-03-small-signal width=0.9}
-Đường đặc trưng của 1N4148 gần $\qty{1}{mA}$, trên các thang tuyến tính. Tiếp tuyến tại điểm làm việc, $\qty{1.02}{mA}$ và $\qty{0.613}{V}$, có hệ số góc $1/r_\mathrm{d}$ với $r_\mathrm{d} = nV_\mathrm{T}/I_\mathrm{D} = \qty{50}{Ω}$. Với thay đổi vài milivôn, không thể phân biệt đường cong với tiếp tuyến của nó.
+Đường đặc trưng của 1N4148 gần $\qty{1}{mA}$, trên các thang tuyến tính. Tiếp tuyến tại điểm làm việc, $\qty{1.02}{mA}$ và $\qty{0.613}{V}$, có độ dốc $1/r_\mathrm{d}$ với $r_\mathrm{d} = nV_\mathrm{T}/I_\mathrm{D} = \qty{50}{Ω}$. Với thay đổi vài milivôn, không thể phân biệt đường cong với tiếp tuyến của nó.
 :::
 
 Nhiều mạch giữ điốt ở một dòng điện không đổi và chồng lên đó một thay đổi nhỏ. Điốt làm gì với thay đổi ấy? Chương 1 đã hứa trước câu trả lời: gần một điểm làm việc, hãy thay đường cong bằng tiếp tuyến của nó (@fig:dio-small-signal). Độ dốc của @eq:dio-shockley là
