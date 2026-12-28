@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.04pt" height="139.7pt" viewBox="0 0 360.04 139.7">
 <!-- figure e2-02-cascade from figs/E2/e2-02-cascade.py, function cascade; fig:sig-cascade -->
-<metadata id="m3-figure">{"name": "e2-02-cascade", "source": "figs/E2/e2-02-cascade.py", "function": "cascade", "labels": ["fig:sig-cascade"], "sha256": "c77f1bf894b257482c9a6651a961454b7aa3e5979c56a30e8197893365aea887", "sidecar": "3e0cd16f2c41783a94995f8e4b84c838b3ed39ae4f6a09aaed3695d6a518fad0", "alt": "Two graphs of gain in decibels, from minus 40 to plus 5, against the frequency on a logarithmic axis from 1 hertz to 1 megahertz. In the first, two dashed straight-line sketches: the high-pass rises at 20 decibels per decade to 0 decibels at 100 hertz and stays flat above; the low-pass is flat up to 10 kilohertz and falls at 20 decibels per decade above. In the second, their sum: a dashed sketch that rises to 100 hertz, is flat at 0 decibels to 10 kilohertz, and falls above, with the solid true curve 3 decibels below it at each corner."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-cascade", "source": "figs/E2/e2-02-cascade.py", "function": "cascade", "labels": ["fig:sig-cascade"], "sha256": "9fdb0c2bca60e1bf6d7200de592e18d45b9619aa970057fb557b59dc81ede573", "sidecar": "44672bf64820de9f924d158ee16219e9df9b2083398bf236fb61e30958dd5631", "alt": "Two graphs of gain in decibels, from minus 40 to plus 5, against the frequency on a logarithmic axis from 1 hertz to 1 megahertz. In the first, two dashed straight-line sketches: the high-pass rises at 20 decibels per decade to 0 decibels at 100 hertz and stays flat above; the low-pass is flat up to 10 kilohertz and falls at 20 decibels per decade above. In the second, their sum: a dashed sketch that rises to 100 hertz, is flat at 0 decibels to 10 kilohertz, and falls above, with the solid true curve 3 decibels below it at each corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -251,17 +251,17 @@
 <use xlink:href="#glyph-4-7" x="76.484" y="88.761"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="79.94" y="88.837"/>
-<use xlink:href="#glyph-4-1" x="82.766" y="88.837"/>
-<use xlink:href="#glyph-4-2" x="87.577" y="88.837"/>
-<use xlink:href="#glyph-4-3" x="92.084" y="88.837"/>
-<use xlink:href="#glyph-4-4" x="96.931" y="88.837"/>
+<use xlink:href="#glyph-4-0" x="65.437" y="55.675"/>
+<use xlink:href="#glyph-4-1" x="68.263" y="55.675"/>
+<use xlink:href="#glyph-4-2" x="73.074" y="55.675"/>
+<use xlink:href="#glyph-4-3" x="77.581" y="55.675"/>
+<use xlink:href="#glyph-4-4" x="82.428" y="55.675"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="103.638" y="88.837"/>
-<use xlink:href="#glyph-4-1" x="106.464" y="88.837"/>
-<use xlink:href="#glyph-4-8" x="111.275" y="88.837"/>
-<use xlink:href="#glyph-4-9" x="115.362" y="88.837"/>
+<use xlink:href="#glyph-4-0" x="89.135" y="55.675"/>
+<use xlink:href="#glyph-4-1" x="91.961" y="55.675"/>
+<use xlink:href="#glyph-4-8" x="96.772" y="55.675"/>
+<use xlink:href="#glyph-4-9" x="100.859" y="55.675"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-10" x="57.389" y="131.939"/>
