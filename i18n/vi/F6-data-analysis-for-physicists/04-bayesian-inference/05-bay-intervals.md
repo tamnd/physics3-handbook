@@ -1,7 +1,7 @@
 ---
 title: Khoảng khả tín
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/05-bay-intervals.md
-source_hash: "c11ce319"
+source_hash: "c77c2f02"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

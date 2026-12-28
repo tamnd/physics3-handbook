@@ -1,7 +1,7 @@
 ---
 title: Tiên nghiệm
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/02-bay-priors.md
-source_hash: "7c3578ad"
+source_hash: "0abee81c"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $$ \hat\theta = \frac{w_1 x_1 + w_2 x_2}{w_1 + w_2} , \qquad \frac{1}{u^2(\hat\t
 Đây là trung bình có trọng số của F2, @eq:cmb-wmean cùng độ bất định @eq:cmb-u-wmean. Vậy trung bình có trọng số chính là định lí Bayes cho sai số Gauss, với kết quả thứ nhất làm tiên nghiệm cho kết quả thứ hai.
 
 Số đếm cũng làm việc theo cách ấy. Giả sử một lần đo trước thấy 16 số đếm trong 4 khoảng thời gian. Xuất phát từ tiên nghiệm phẳng theo $\ln \mu$, nó để lại mật độ gamma có hình dạng 16 và tốc độ 4. Mật độ ấy có trung bình 4 và độ lệch chuẩn 1. Hãy lấy mật độ đó làm tiên nghiệm cho một lần đo mới gồm $n$ khoảng với các số đếm $k_1, \dots, k_n$. Mỗi khoảng nhân mật độ với $\mu^{k_i} e^{-\mu}$, nên hình dạng tăng thêm đúng số đếm và tốc độ tăng thêm một. Với một tiên nghiệm có trung bình $\mu_\mathrm{p}$ và tốc độ 4, trung bình hậu nghiệm là
-$$ \hat\mu = \frac{4\mu_\mathrm{p} + \sum_i k_i}{4 + n} = w\, \mu_\mathrm{p} + (1 - w)\, \bar k , \qquad w = \frac{4}{4 + n} , $$ {#eq:bay-update}
+$$ \hat\mu = \frac{4\mu_\mathrm{p} + \sum_i k_i}{4 + n} = w\, \mu_\mathrm{p} + (1 - w)\, \bar k , \qquad w = \frac{4}{4 + n} , $$ {#eq:bay-gamma-update}
 trong đó $\bar k$ là số đếm trung bình. Đây lại là một trung bình có trọng số của tiên nghiệm và dữ liệu. Tiên nghiệm có giá trị như 4 khoảng, và trọng số của nó giảm dần khi các khoảng mới dồn lại. Hàm `GammaUpdate` làm phép cộng này:
 
 ```go file=examples/F6/posterior/posterior.go region=update

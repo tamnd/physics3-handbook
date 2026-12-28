@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/solutions.md
-source_hash: "8a0f6264"
+source_hash: "a4dda374"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -259,5 +259,5 @@ Với 0 số đếm, hàm hợp lí là $e^{-(s + b)}$, và $e^{-b}$ là một h
 :::
 
 ::: solution exr:bay-update
-(a) Tổng 5 số đếm là 29. `GammaUpdate(16, 4, UpdateCounts[:5])` cho hình dạng $16 + 29 = 45$ và tốc độ $4 + 5 = 9$. Trung bình là $45/9 = 5.00$ và độ lệch chuẩn là $\sqrt{45}/9 = 0.745$. Theo @eq:bay-update, $w = 4/9$, và $\tfrac{4}{9} \times 4 + \tfrac{5}{9} \times 5.8 = 5.00$. (b) Tổng 20 số đếm là 122: hình dạng 138, tốc độ 24, trung bình 5,75 và độ lệch chuẩn $\sqrt{138}/24 = 0.49$. Giờ $w = 4/24 = 1/6$. (c) $1 + 122 = 123$ và $0 + 20 = 20$, nên kết quả là $6.15 \pm 0.555$. Tiên nghiệm phẳng cho số đếm trung bình cộng thêm $1/20$, còn tiên nghiệm gamma kéo nó thấp hơn 0,40, về phía 4. (d) Tiên nghiệm phẳng theo $\ln \mu$ là mật độ gamma có hình dạng 0 và tốc độ 0. Thêm 16 số đếm trong 4 khoảng cho hình dạng 16 và tốc độ 4. Vậy tiên nghiệm tác động như 4 khoảng đo trước đó với số đếm trung bình 4. Sau 20 khoảng mới, dữ liệu nặng gấp năm lần tiên nghiệm.
+(a) Tổng 5 số đếm là 29. `GammaUpdate(16, 4, UpdateCounts[:5])` cho hình dạng $16 + 29 = 45$ và tốc độ $4 + 5 = 9$. Trung bình là $45/9 = 5.00$ và độ lệch chuẩn là $\sqrt{45}/9 = 0.745$. Theo @eq:bay-gamma-update, $w = 4/9$, và $\tfrac{4}{9} \times 4 + \tfrac{5}{9} \times 5.8 = 5.00$. (b) Tổng 20 số đếm là 122: hình dạng 138, tốc độ 24, trung bình 5,75 và độ lệch chuẩn $\sqrt{138}/24 = 0.49$. Giờ $w = 4/24 = 1/6$. (c) $1 + 122 = 123$ và $0 + 20 = 20$, nên kết quả là $6.15 \pm 0.555$. Tiên nghiệm phẳng cho số đếm trung bình cộng thêm $1/20$, còn tiên nghiệm gamma kéo nó thấp hơn 0,40, về phía 4. (d) Tiên nghiệm phẳng theo $\ln \mu$ là mật độ gamma có hình dạng 0 và tốc độ 0. Thêm 16 số đếm trong 4 khoảng cho hình dạng 16 và tốc độ 4. Vậy tiên nghiệm tác động như 4 khoảng đo trước đó với số đếm trung bình 4. Sau 20 khoảng mới, dữ liệu nặng gấp năm lần tiên nghiệm.
 :::

@@ -65,7 +65,7 @@ $$ \hat\theta = \frac{w_1 x_1 + w_2 x_2}{w_1 + w_2} , \qquad \frac{1}{u^2(\hat\t
 This is the weighted mean of F2, @eq:cmb-wmean with its uncertainty @eq:cmb-u-wmean. So the weighted mean is Bayes' theorem for Gaussian errors, with the first result as the prior of the second.
 
 Counts work the same way. Suppose an earlier run saw 16 counts in 4 intervals. Started from the prior flat in $\ln \mu$, it leaves the gamma density of shape 16 and rate 4. That density has mean 4 and standard deviation 1. Take that as the prior of a new run of $n$ intervals with the counts $k_1, \dots, k_n$. Each interval multiplies the density by $\mu^{k_i} e^{-\mu}$, so the shape grows by the count and the rate by one. For a prior of mean $\mu_\mathrm{p}$ and rate 4 the posterior mean is
-$$ \hat\mu = \frac{4\mu_\mathrm{p} + \sum_i k_i}{4 + n} = w\, \mu_\mathrm{p} + (1 - w)\, \bar k , \qquad w = \frac{4}{4 + n} , $$ {#eq:bay-update}
+$$ \hat\mu = \frac{4\mu_\mathrm{p} + \sum_i k_i}{4 + n} = w\, \mu_\mathrm{p} + (1 - w)\, \bar k , \qquad w = \frac{4}{4 + n} , $$ {#eq:bay-gamma-update}
 where $\bar k$ is the mean count. This is again a weighted mean of the prior and the data. The prior counts as 4 intervals, and its weight falls as the new intervals pile up. `GammaUpdate` does the sum:
 
 ```go file=examples/F6/posterior/posterior.go region=update

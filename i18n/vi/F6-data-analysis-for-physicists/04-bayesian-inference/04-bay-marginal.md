@@ -1,7 +1,7 @@
 ---
 title: Biên hoá
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/04-bay-marginal.md
-source_hash: "7d61d2de"
+source_hash: "953a6849"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

@@ -875,6 +875,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance from a point of the mask to a point of the focal plane, or the radius of a pinhole'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the correlation of two parameters'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -1304,6 +1307,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the radius of a Gaussian beam, where its irradiance falls to $1/e^2$'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the weight of the prior in the posterior mean'
   - latex: 't'
     meaning: time
     volume: E1
@@ -2595,6 +2601,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the modulation transfer function, the share of the contrast that a lens keeps'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the absolute magnitude of a type Ia supernova'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -2963,6 +2972,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the factor by which a mask is made wider'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the mean of a signal'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -3356,6 +3368,9 @@ symbols:
     local:
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the Hubble constant'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
         meaning: 'the Hubble constant'
   - latex: 'T_\mathrm{sid}'
     macro: 'T_\mathrm{sid}'
@@ -5485,6 +5500,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the half-width of a mask'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the known mean of a background'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -12852,6 +12870,15 @@ symbols:
     volume: F6
   - latex: 'M_{70}'
     meaning: 'the absolute magnitude that DES subtracts'
+    volume: F6
+  - latex: '\mu_\mathrm{p}'
+    meaning: 'the mean of a gamma prior of rate 4'
+    volume: F6
+  - latex: '\bar k'
+    meaning: 'the mean count of $n$ intervals'
+    volume: F6
+  - latex: '\sigma_{\Delta \mid q_0}'
+    meaning: 'the standard deviation of $\Delta$ on a slice at fixed $q_0$'
     volume: F6
   # E2 Electronics, chapter 4
   - latex: 'I_\mathrm{B}'

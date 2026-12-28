@@ -101,5 +101,5 @@ A smaller lab takes the 50 supernovae of DES-SN5YR with the lowest redshifts, up
 :::
 
 ::: exercise exr:bay-update {level=2 kind=computation}
-Take the prior of @fig:bay-update, the gamma density of shape 16 and rate 4. (a) Use `GammaUpdate` with the first 5 counts of `UpdateCounts`: 5, 5, 6, 8 and 5. Give the posterior mean and standard deviation, and the weight $w$ of @eq:bay-update. (b) Do the same with all 20 counts. (c) Start instead from the flat prior, the shape 1 and the rate 0, and use all 20 counts. (d) How many counts in how many intervals is the prior worth?
+Take the prior of @fig:bay-update, the gamma density of shape 16 and rate 4. (a) Use `GammaUpdate` with the first 5 counts of `UpdateCounts`: 5, 5, 6, 8 and 5. Give the posterior mean and standard deviation, and the weight $w$ of @eq:bay-gamma-update. (b) Do the same with all 20 counts. (c) Start instead from the flat prior, the shape 1 and the rate 0, and use all 20 counts. (d) How many counts in how many intervals is the prior worth?
 :::

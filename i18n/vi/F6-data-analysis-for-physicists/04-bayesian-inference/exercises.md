@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/exercises.md
-source_hash: "7a3b8588"
+source_hash: "8bda3b19"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -105,5 +105,5 @@ Một bài thực hành nhỏ hơn lấy 50 siêu tân tinh của DES-SN5YR có 
 :::
 
 ::: exercise exr:bay-update {level=2 kind=computation}
-Lấy tiên nghiệm của @fig:bay-update, mật độ gamma có hình dạng 16 và tốc độ 4. (a) Dùng `GammaUpdate` với 5 số đếm đầu tiên của `UpdateCounts`: 5, 5, 6, 8 và 5. Cho biết trung bình và độ lệch chuẩn hậu nghiệm, cùng trọng số $w$ của @eq:bay-update. (b) Làm như thế với cả 20 số đếm. (c) Thay vào đó, hãy bắt đầu từ tiên nghiệm phẳng, với hình dạng 1 và tốc độ 0, và dùng cả 20 số đếm. (d) Tiên nghiệm có giá trị bằng bao nhiêu số đếm trong bao nhiêu khoảng?
+Lấy tiên nghiệm của @fig:bay-update, mật độ gamma có hình dạng 16 và tốc độ 4. (a) Dùng `GammaUpdate` với 5 số đếm đầu tiên của `UpdateCounts`: 5, 5, 6, 8 và 5. Cho biết trung bình và độ lệch chuẩn hậu nghiệm, cùng trọng số $w$ của @eq:bay-gamma-update. (b) Làm như thế với cả 20 số đếm. (c) Thay vào đó, hãy bắt đầu từ tiên nghiệm phẳng, với hình dạng 1 và tốc độ 0, và dùng cả 20 số đếm. (d) Tiên nghiệm có giá trị bằng bao nhiêu số đếm trong bao nhiêu khoảng?
 :::

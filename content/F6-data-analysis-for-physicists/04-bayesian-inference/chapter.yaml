@@ -1,5 +1,5 @@
 title: Bayesian inference
-budget: 26
+budget: 36  # the draft count of the whole chapter, 35 pages, rounded up to even (#390)
 concepts: [bayesian-inference, posterior-distribution, prior-distribution, marginalisation, credible-interval]
 figures: [f6-04-opening, f6-04-bayes, f6-04-priors, f6-04-update, f6-04-zero, f6-04-grid2, f6-04-grid1, f6-04-marginal,
   f6-04-intervals, f6-04-hubble]

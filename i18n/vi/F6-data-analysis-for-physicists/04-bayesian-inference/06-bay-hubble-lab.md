@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hằng số Hubble từ siêu tân tinh"
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/06-bay-hubble-lab.md
-source_hash: "81237517"
+source_hash: "4a665f62"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
