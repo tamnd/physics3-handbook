@@ -1,7 +1,7 @@
 ---
 title: Sóng vật chất
 source: content/Q1-modern-physics/11-matter-waves/index.md
-source_hash: "f1121b9c"
+source_hash: "6aeb03f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chương này hỏi electron là sóng theo nghĩa nào. Nó cũng hỏi cái g�
 
 Năm 1924, Louis de Broglie đề xuất rằng mọi hạt đều có một bước sóng, bằng hằng số Planck chia cho động lượng của hạt. Ba năm sau, hai thí nghiệm đã thấy bước sóng ấy. Electron bật ra khỏi một tinh thể niken mạnh nhất ở một số góc nhất định, giống như tia X. Electron nhanh đi qua những lá kim loại mỏng tạo ra các vòng tròn giống như các vòng của tia X đi qua bột tinh thể. Rồi các electron đơn lẻ năm 1989 cho thấy sóng thuộc về từng electron. Nó không sinh ra từ nhiều electron cùng tác động với nhau.
 
-Mục 1 phát biểu hệ thức de Broglie và tính bước sóng của electron, của một neutron và của một quả bóng (@sec:dbw-de-broglie). Mục 2 dựng lại thí nghiệm của Davisson và Germer và tìm góc của cực đại từ các hàng nguyên tử trên bề mặt (@sec:dbw-davisson-germer). Mục 3 khớp các vòng của G. P. Thomson và kiểm tra rằng kích thước của chúng thay đổi theo bước sóng (@sec:dbw-thomson). Mục 4 cho từng electron một đi qua hai khe và phát biểu quy tắc Born cho xác suất (@sec:dbw-one-at-a-time).
+Mục 1 phát biểu hệ thức de Broglie và tính bước sóng của electron, của một neutron và của một quả bóng (@sec:dbw-de-broglie). Mục 2 dựng lại thí nghiệm của Davisson và Germer và tìm góc của cực đại từ các hàng nguyên tử trên bề mặt (@sec:dbw-davisson-germer). Mục 3 khớp các vòng của G. P. Thomson và kiểm tra rằng kích thước của chúng thay đổi theo bước sóng (@sec:dbw-thomson). Mục 4 cho từng electron một đi qua hai khe và phát biểu quy tắc Born cho xác suất (@sec:dbw-one-at-a-time). Mục 5 theo các sóng tới neutron, nguyên tử và phân tử C60 (@sec:dbw-neutrons-molecules). Mục 6 đặt một sóng lên các quỹ đạo của Bohr và chỉ ra chỗ hình ảnh ấy sai (@sec:dbw-standing-waves). Mục 7 giải thích vì sao electron thấy được những nguyên tử mà ánh sáng không thấy (@sec:dbw-microscopes). Trong bài thí nghiệm ở Mục 8, một bút laser đo một sợi tóc và một cái lọc trà (@sec:dbw-diffraction-lab), và Mục 9 nêu sáu quan niệm sai (@sec:dbw-misconceptions).
 
 ## Mục tiêu
 
@@ -30,10 +30,15 @@ Mục 1 phát biểu hệ thức de Broglie và tính bước sóng của electr
 - Mô tả cách một hình giao thoa được dựng lên từ từng electron một.
 - Phát biểu quy tắc Born, và cộng các biên độ xác suất của hai đường đi.
 - Giải thích vì sao phép đo đường đi phá huỷ hình giao thoa.
+- Tìm góc Bragg của một bộ đơn sắc neutron, và bước sóng của các nguyên tử và phân tử bay ra từ một chất khí.
+- Tìm tốc độ của các phân tử C60 từ các cực đại bên trong hình nhiễu xạ của chúng.
+- Suy ra điều kiện Bohr từ một sóng vừa khít quỹ đạo, và liệt kê những chỗ hình ảnh ấy sai.
+- So sánh giới hạn phân giải của kính hiển vi quang học và kính hiển vi điện tử.
+- Đo bề rộng của một sợi tóc và bước lưới của một tấm lưới từ hình nhiễu xạ của chúng, với các sai số cộng theo bình phương.
 
 ## Kiến thức cần có
 
-Từ M2, bạn cần sự giao thoa của hai nguồn và của cách tử (@sec:itf-two-sources; @sec:itf-many-sources), cùng vận tốc pha và vận tốc nhóm (@sec:dsp-phase-group). Từ E3, bạn cần các vân của khe Young (@sec:ifr-young). Từ Chương 2, bạn cần động lượng của hạt nhanh và electronvôn (@sec:fst-energy-momentum; @sec:fst-units). Từ Chương 5, bạn cần điều kiện Bragg cho tia X (@sec:xry-bragg), và từ Chương 4, động lượng của photon (@eq:pho-momentum). Phần toán là mật độ xác suất (math3:P1, Chương 6) và phép khớp đường thẳng (math3:P2, Chương 10).
+Từ M2, bạn cần sự giao thoa của hai nguồn và của cách tử (@sec:itf-two-sources; @sec:itf-many-sources), cùng vận tốc pha và vận tốc nhóm (@sec:dsp-phase-group). Từ E3, bạn cần các vân của khe Young (@sec:ifr-young). Từ Chương 2, bạn cần động lượng của hạt nhanh và electronvôn (@sec:fst-energy-momentum; @sec:fst-units). Từ Chương 5, bạn cần điều kiện Bragg cho tia X (@sec:xry-bragg), từ Chương 4, động lượng của photon (@eq:pho-momentum), và từ Chương 8, mẫu Bohr của nguyên tử hiđrô (@sec:bhr-bohr-model). Giới hạn của kính hiển vi quang học lấy từ E3 (@sec:opi-resolution), còn hình nhiễu xạ của một khe lấy từ F4 (@sec:ftr-diffraction). Phần toán là mật độ xác suất (math3:P1, Chương 6) và phép khớp đường thẳng (math3:P2, Chương 10).
 
 ## Dự đoán
 
@@ -43,3 +48,4 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời. Bạn sẽ kiểm t
 2. Bạn tăng gấp đôi hiệu điện thế tăng tốc một electron. Bước sóng của nó thay đổi thế nào?
 3. Các electron lần lượt đến màn sau hai khe, mỗi electron cách nhau nhiều giây. Có hình vân nào được tạo thành không?
 4. Một ngọn đèn đặt cạnh hai khe cho biết mỗi electron đi qua khe nào. Điều gì xảy ra với các vân?
+5. Nếu thấu kính hoàn hảo, kính hiển vi quang học có cho thấy từng nguyên tử không? Kính hiển vi điện tử thì sao?

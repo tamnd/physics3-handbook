@@ -1,0 +1,57 @@
+# Q1, chapter 11, fig:dbw-wavelength-momentum. You pick a body and its speed. The model uses eq:dbw-de-broglie,
+# lambda = h/(m v), in metres, and lgl = log10 of lambda in metres; the formula is the slow one, good to 0.06 percent
+# for an electron at 1e7 m/s. The bodies: 1 an electron, 2 a neutron, 3 a molecule of C60 of 720.66 u, 4 a baseball
+# of 0.145 kg. A wavelength counts as seen when it is at least 5e-14 m, about that of the molecules of 25 000 u
+# (fein2019). Checks: sec:dbw-de-broglie (a baseball at 40 m/s: 1.14e-34 m) and sec:dbw-neutrons-molecules (C60 at
+# 220 m/s: 2.52 pm; a neutron at 2240 m/s: 0.177 nm). The constants are the CODATA 2022 values.
+inputs:
+  - key: kind
+    label:
+      en: "Body: 1 electron, 2 neutron, 3 C60, 4 baseball"
+      vi: "Vật: 1 electron, 2 neutron, 3 C60, 4 bóng chày"
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: lg
+    label:
+      en: "Speed, log<sub>10</sub> of <var>v</var> in m/s"
+      vi: "Tốc độ, log<sub>10</sub> của <var>v</var> tính bằng m/s"
+    min: 0
+    max: 7
+    step: 0.05
+    start: 3.35
+readout:
+  - key: v
+    label: "<var>v</var>"
+    unit: "m/s"
+    digits: 0
+  - key: lgl
+    label:
+      en: "log<sub>10</sub> of <var>λ</var> in metres"
+      vi: "log<sub>10</sub> của <var>λ</var> tính bằng mét"
+    digits: 2
+say:
+  seen:
+    en: "This wavelength is long enough to be measured: crystals, gratings or slits have shown wavelengths down to about 0.05 pm."
+    vi: "Bước sóng này đủ dài để đo được: tinh thể, cách tử hay khe hẹp đã cho thấy những bước sóng nhỏ tới khoảng 0,05 pm."
+  hidden:
+    en: "This wavelength is far below anything that has been measured. The body behaves as a particle on every scale we can test."
+    vi: "Bước sóng này nhỏ hơn rất nhiều so với mọi bước sóng từng đo được. Ở mọi thang đo mà ta kiểm tra được, vật này xử sự như một hạt."
+checks:
+  # the start: a neutron at 2240 m/s, 0.177 nm
+  - in: {}
+    out: {v: 2238.72113856834, lam: 1.767095480524797e-10, lgl: -9.752739983857834, say: seen}
+  # the electron of Davisson and Germer is near 4.4e6 m/s
+  - in: {kind: 1, lg: 6.65}
+    out: {v: 4466835.921509635, lam: 1.6284222705216168e-10, say: seen}
+  # C60 near 220 m/s: 2.47 pm
+  - in: {kind: 3, lg: 2.35}
+    out: {lam: 2.4732983855446224e-12, lgl: -11.6067234859928, say: seen}
+  # a baseball at 40 m/s: 1.14e-34 m
+  - in: {kind: 4, lg: 1.6}
+    out: {v: 39.810717055349734, lam: 1.1478576347596998e-34, say: hidden}
+  - in: {kind: 4, lg: 7}
+    out: {lam: 4.569703551724138e-40, say: hidden}
+  - in: {kind: 1, lg: 0}
+    out: {v: 1, lam: 0.0007273895093352238, say: seen}

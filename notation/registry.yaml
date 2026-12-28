@@ -111,6 +111,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the number of wavelengths on a circle'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the number of pairs of films'
@@ -617,6 +620,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the radius of an orbit, or the distance from the nucleus'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'a root of $f$'
@@ -716,6 +722,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the temperature'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the transmittance of each mirror'
@@ -1310,7 +1319,7 @@ symbols:
         meaning: 'the count in one strip'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
-        meaning: 'the order of a diffracted beam'
+        meaning: 'the order of a diffracted beam; in Section 6, the number of the orbit'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the number of full swings since the release'
@@ -1904,7 +1913,7 @@ symbols:
         meaning: 'the length of the rod in a frame in which it moves along its length'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
-        meaning: 'the distance from the film or the slits to the plate'
+        meaning: 'the distance from the film or the slits to the plate or the wall; in Section 6, the angular momentum'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the length of a pendulum'
@@ -2061,6 +2070,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the mass of an atom or a molecule'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the mean anomaly, $2\pi(t - t_\mathrm{p})/P$'
@@ -3552,6 +3564,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the slope of $D$ against $n$'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3
         meaning: 'the action of a path, $\int\mathcal{L}\,\mathrm{d}t$'
@@ -4514,6 +4529,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the spacing of the spots of a mesh'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the length over which the two-sided exponential falls'
@@ -5492,6 +5510,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the position of the detector across the beam'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the horizontal coordinate of the bob from the pivot in Tracker'
@@ -5589,6 +5610,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the half-angle of the cone of light that the objective accepts'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the phase of the wave at one place'
@@ -7438,6 +7462,10 @@ symbols:
     macro: '\psi_2'
     meaning: 'the amplitude at the screen with only slit 2 open'
     volume: Q1
+  - latex: '\hbar'
+    macro: '\hbar'
+    meaning: 'the reduced Planck constant, $h/2\pi$'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -7817,7 +7845,7 @@ symbols:
         meaning: the depth of a layer of air
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
-        meaning: 'the diameter of a diffraction ring'
+        meaning: 'the diameter of a diffraction ring; in Section 8, the distance between the two dark places of one order'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the length of the magnet'
@@ -8153,6 +8181,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the pitch of a mesh'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the g-factor'
@@ -8613,6 +8644,9 @@ symbols:
     meaning: 'the numerical aperture of a fibre'
     volume: E3
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the numerical aperture of an objective'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the numerical aperture of an objective'
@@ -9052,7 +9086,7 @@ symbols:
     local:
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
-        meaning: 'the third index of a set of planes'
+        meaning: 'the third index of a set of planes; in Section 6, the orbital quantum number'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the orbital quantum number'
@@ -10021,6 +10055,10 @@ symbols:
     macro: 'y_n'
     meaning: 'the height after $n$ steps'
     volume: F5
+    local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the distance of the dark place of order $n$ from the middle'
   - latex: 't_\mathrm{L}'
     macro: 't_\mathrm{L}'
     meaning: 'the time at which the steps meet the ground'

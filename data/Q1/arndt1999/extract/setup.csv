@@ -1,0 +1,20 @@
+# M. Arndt et al., Nature 401, 680 (1999): the apparatus and the velocities, written by data/Q1/arndt1999/fetch.py
+quantity,value,unit
+oven temperature,900 to 1000,K
+width of each collimation slit,10,um
+distance between the collimation slits,1.04,m
+second slit to grating,0.1,m
+grating period,100,nm
+nominal slit width of the grating,50,nm
+grating to detecting laser,1.25,m
+waist of the detecting laser,8,um
+most probable velocity,220,m/s
+de Broglie wavelength at the most probable velocity,2.5,pm
+full width at half maximum of the velocity distribution,60,percent
+velocity distribution,v^3 exp(-((v - v0)/vm)^2),
+v0 of the velocity distribution,166,m/s
+vm of the velocity distribution,92,m/s
+slit width from the fit with a spread of widths,38,nm
+full width at half maximum of the spread of slit widths,18,nm
+measuring time per point, Figure 2a,50,s
+measuring time per point, Figure 2b,1,s

@@ -915,6 +915,19 @@ voltage from the spark gap of Thomson's camera: hiệu điện thế đo bằng 
 product of the diameter of a ring and the square root of the corrected voltage: tích của đường kính vòng với căn bậc hai của hiệu điện thế đã hiệu chỉnh
 probability amplitude of a particle: biên độ xác suất của một hạt
 probability of finding a particle in a small volume: xác suất tìm thấy hạt trong một thể tích nhỏ
+temperature of a gas: nhiệt độ của chất khí
+mass of an atom or a molecule: khối lượng của một nguyên tử hay một phân tử
+position of a detector across a beam: vị trí của đầu dò theo phương ngang chùm tia
+radius of an orbit: bán kính quỹ đạo
+number of wavelengths on a circle: số bước sóng trên một vòng tròn
+smallest distance that a microscope resolves: khoảng cách nhỏ nhất mà kính hiển vi phân giải được
+numerical aperture of an objective: khẩu độ số của vật kính
+half-angle of the cone of light that an objective accepts: nửa góc của nón ánh sáng mà vật kính thu nhận
+width of a hair or a slit: bề rộng của sợi tóc hay khe hẹp
+distance of a dark place from the middle of a pattern: khoảng cách từ một chỗ tối đến giữa hình nhiễu xạ
+slope of the distance between dark places against their order: hệ số góc của khoảng cách giữa hai chỗ tối theo bậc của chúng
+pitch of a mesh: bước lưới
+spacing of the spots of a mesh: khoảng cách giữa các đốm sáng của lưới
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
