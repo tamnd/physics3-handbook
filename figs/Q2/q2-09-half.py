@@ -33,6 +33,6 @@ def half(c):
             c.segment(e, (e[0], q[1]), color="muted", width=style.CTRL, dash="dashed")
             c.segment(e, (q[0], e[1]), color="muted", width=style.CTRL, dash="dashed")
         c.arrow(q, e, color="accent", width=style.CURVE)
-        c.label((q[0], q[1] + r + 0.35), ket("+z"), pos="above", size="footnotesize", gap=2)
+        c.label((q[0], q[1] + r + 0.35), ket("+z"), pos="right", size="footnotesize", gap=3)
         c.label((q[0] + r + 0.35, q[1]), ket("-z"), pos="below", size="footnotesize", gap=4)
     c.view(-1.25, 11.0, -4.25, 1.05)

@@ -3,7 +3,7 @@ title: Spin one half
 ---
 
 ::: figure fig:spn-opening {fig=q2-09-opening width=1}
-A neutron on two paths. (a) A crystal splits each neutron wave into two parts, and a magnet turns the spin on one of them. Then the parts meet again. (b) The count of the first detector minus the count of the second one, against the field of the magnet, as measured in 1975 [@werner1975]. The dashed lines show the calculated fields that turn the neutron once and twice.
+A neutron on two paths. (a) A crystal splits each neutron wave into two parts, and a magnet turns the spin on one of them. Then the parts meet again. (b) The count of the first detector minus the count of the second one, against the field of the magnet, as measured in 1975 [@werner1975]. The dashed lines show the calculated fields that turn the neutron once ($360°$) and twice ($720°$).
 :::
 
 Take this book and turn it around once, by $360°$. It is back as it was. If your friend has looked away for a moment, nothing tells them that you have turned the book. It seems that this must be true for everything in the world.
