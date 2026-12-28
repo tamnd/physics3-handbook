@@ -61,7 +61,7 @@ def triangle(a, b):
     b.function(lambda x: MC2 + x * x / (2 * MC2), 0.0, top_n, n=100, color="ink", width=style.CURVE,
                dash="dotted")
     b.point((PC, E), color="accent", r=2.4)
-    b.text((2.1, math.sqrt(2.1 ** 2 + MC2 ** 2)), "electron", pos="above left", color="accent", gap=4)
+    b.text((2.55, math.sqrt(2.55 ** 2 + MC2 ** 2)), "electron", pos="above left", color="accent", gap=4)
     b.label((2.2, 2.2), "m = 0", pos="below right", gap=4)
     b.text((top_n, TOP - 0.15), "Newton", pos="right", gap=4)
     b.text((SPAN + 0.25, 0.0), "$pc$ (MeV)", pos="above left", gap=4)
