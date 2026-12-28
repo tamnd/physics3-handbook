@@ -1,0 +1,12 @@
+# The labels of figs/E3/e3-09-filter.py in Vietnamese.
+'glass': 'thủy tinh'
+'air': 'không khí'
+'11 films': '11 màng'
+'spacer': 'lớp đệm'
+'stop band': 'dải chắn'
+'side lobes': 'búp phụ'
+'$0.74\ \mathrm{nm}$': '$0{,}74\ \mathrm{nm}$'
+'(a)~the design': '(a)~thiết kế'
+'(b)~the transmission': '(b)~độ truyền qua'
+'(c)~the peak': '(c)~đỉnh'
+'Three panels. (a) The design of the filter, a column of 23 thin films on glass, with air above: eleven films of titanium dioxide and silica in turn make the upper mirror, then a thicker spacer of silica, half a wave thick, then eleven more films make the lower mirror. (b) The transmission, from 0 to 1, against the wavelength from 420 to 680 nanometres. Across the shaded stop band, from 463 to 626 nanometres, it is close to 0, except for one narrow peak at 532 nanometres that rises to 0.96. Outside the band, side lobes pass much light. (c) The peak drawn wider, from 527 to 535 nanometres: a solid peak at 532 nanometres, 0.96 high and 0.74 nanometre wide at half height, and a dashed peak of the same height at 529.1 nanometres for the filter tilted by 10 degrees.': 'Ba hình. (a) Thiết kế của kính lọc, một cột gồm 23 màng mỏng trên thủy tinh, phía trên là không khí: mười một màng titan điôxit và silica xen kẽ tạo thành gương trên, rồi một lớp đệm silica dày hơn, dày nửa bước sóng, rồi mười một màng nữa tạo thành gương dưới. (b) Độ truyền qua, từ 0 đến 1, theo bước sóng từ 420 đến 680 nanômét. Trên khắp dải chắn tô màu, từ 463 đến 626 nanômét, độ truyền qua gần 0, trừ một đỉnh hẹp tại 532 nanômét cao tới 0,96. Ngoài dải, các búp phụ cho nhiều ánh sáng đi qua. (c) Đỉnh vẽ rộng ra, từ 527 đến 535 nanômét: đỉnh nét liền tại 532 nanômét, cao 0,96 và rộng 0,74 nanômét ở nửa chiều cao, và đỉnh nét đứt cùng chiều cao tại 529,1 nanômét cho kính lọc nghiêng 10 độ.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.44pt" height="137.58pt" viewBox="0 0 350.44 137.58">
 <!-- figure e2-01-thevenin-divider from figs/E2/e2-01-thevenin-divider.py, function thevenin_divider; fig:ckt-thevenin-divider -->
-<metadata id="m3-figure">{"name": "e2-01-thevenin-divider", "source": "figs/E2/e2-01-thevenin-divider.py", "function": "thevenin_divider", "labels": ["fig:ckt-thevenin-divider"], "sha256": "9af952c64fd521e959aa6ac07c00e04c2fab73c7b24d378cdcc90c6c71f29c60", "alt": "Two circuits. In the first, a source of 9.0 volts feeds two resistors of 10 kilohms in series; the output is taken across the lower one, and a load R L is joined across it. In the second, a source of 4.5 volts in series with 5.0 kilohms feeds the same load R L. With R L equal to 10 kilohms, both outputs are 3.0 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-thevenin-divider", "source": "figs/E2/e2-01-thevenin-divider.py", "function": "thevenin_divider", "labels": ["fig:ckt-thevenin-divider"], "sha256": "f4056c8d580fdd542ed9d52c747aa485a9b500beed152c5da0a4221d5d7edd67", "alt": "Two circuits. In the first, a source of 9.0 volts feeds two resistors of 10 kilohms in series; the output is taken across the lower one, and a load R L is joined across it. In the second, a source of 4.5 volts in series with 5.0 kilohms feeds the same load R L. With R L equal to 10 kilohms, both outputs are 3.0 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

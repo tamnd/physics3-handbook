@@ -61,7 +61,8 @@ phbFigure("sst-well", (function () {
       out.push(tx("lab", px(TOP) + 10, OY + 4, it("z"), "start"), tx("lab", OX - 8, py(TOP) + 6, it("ζ"), "end"));
       for (n = 1; n <= 5; n++) {                      // the branches, up to the edge of the plot
         for (d = "", k = 0; k <= 120; k++) {
-          z = (n - 1 + k / 120 * 0.999) * Math.PI / 2;
+          q = 1 - k / 120;                            // small steps where the branch is steep
+          z = (n - 1 + 0.999 * (1 - q * q * q)) * Math.PI / 2;
           y = n % 2 ? z * Math.tan(z) : -z / Math.tan(z);
           if (z > TOP || y > TOP || y < -0.01) continue;
           d += (d ? "L" : "M") + f(px(z)) + " " + f(py(Math.max(0, y)));
