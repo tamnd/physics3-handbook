@@ -37,10 +37,11 @@ SD_ERR = (sum((err(n) - MEAN_ERR) ** 2 for n in LOW) / (len(LOW) - 1)) ** 0.5
 SE_ERR = SD_ERR / len(LOW) ** 0.5
 PRED_A = -1.003   # the catalogue of Hipparchus (128 BCE) moved by 2 degrees 40 minutes, Section 3
 SUN_ERR = 333.05 - 333.769   # Ptolemy's Sun minus the apparent Sun at 17.5 h, 23 February 139 (Meeus, ch. 25)
-MOON_ERR = 65.17 - 66.194    # Ptolemy's Moon minus the geocentric Moon at 17.5 h (Meeus, ch. 47)
+YEAR_ERR = -1.103   # Ptolemy's mean Sun minus the mean Sun of Meeus (ch. 25) at A.D. 137.5: the year of Hipparchus,
+                    # 365 + 1/4 - 1/300 days, in Ptolemy's solar tables (data/F7/almagest-stars/fetch.py, Section 3)
 
 assert len(STARS) == 21 and sorted(LOW + HIGH) == sorted(r["name"] for r in STARS)
 assert all(abs(float(star(n)["lat_ptolemy"])) < 15 for n in LOW)
 assert all(abs(float(star(n)["lat_ptolemy"])) > 15 for n in HIGH)
 assert round(MEAN_ERR, 3) == -1.164 and round(SE_ERR, 3) == 0.044
-assert round(SUN_ERR, 2) == -0.72 and round(MOON_ERR, 2) == -1.02
+assert round(SUN_ERR, 2) == -0.72 and round(YEAR_ERR, 2) == -1.10

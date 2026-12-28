@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:rdp-dating
 1. It would be the true precession from AD 137.5 to 2000, $\qty{25.91}{°}$.
 2. The standard error comes from the scatter of the stars about their mean. An error of the Sun moves every star by the same amount, so it does not add to the scatter, and averaging more stars does not reduce it.
-3. Reading (a) predicts $-1.00°$, $0.16°$ from the data. Reading (b) predicts $-0.72°$ with Ptolemy's Sun of 23 February 139, $0.44°$ from the data, or $-1.02°$ with his Moon, $0.14°$ from the data.
+3. Reading (a) predicts $-1.00°$, $0.16°$ from the data. Reading (b) predicts $-1.10°$, $0.06°$ from the data: this is the error of Ptolemy's mean Sun at AD 137.5, which comes from the year of Hipparchus in his tables. His Sun of 23 February 139 was $0.72°$ behind, because his apogee and eccentricity were also a little off.
 :::
 
 ## Problems
@@ -57,11 +57,11 @@ title: Solutions
 :::
 
 ::: answer exr:rdp-calendar
-(a) The 219th day. (b) 23 February 139. (c) The date is right to the day. (d) On 20 July 137.
+(a) The 219th day. (b) 23 February 139. (c) The Sun fixes the month and the Moon the day, so the date is right to the day. (d) On 20 July 137.
 :::
 
 ::: solution exr:rdp-calendar
-(a) Seven months of 30 days come before Pharmouthi, so 9 Pharmouthi is day $7 × 30 + 9 = 219$. (b) It is 218 days after 20 July 138. From 20 July to 31 July are 11 days, and August to January add $31 + 30 + 31 + 30 + 31 + 31 = 184$ days. So 31 January 139 is 195 days after 20 July 138, and 23 days more give 23 February 139. (c) An error of one day would move the true Moon by about $13°$, and an error of a month or a year would put it in another place again. A difference near $1°$ is the size of the errors of Ptolemy's Moon, so the date is right to the day. (d) The Egyptian year has exactly 365 days. From 20 July 137 to 20 July 138 there is no 29 February, so the first year of Antoninus began on 20 July 137. The epoch of the catalogue is then about AD 137.55.
+(a) Seven months of 30 days come before Pharmouthi, so 9 Pharmouthi is day $7 × 30 + 9 = 219$. (b) It is 218 days after 20 July 138. From 20 July to 31 July are 11 days, and August to January add $31 + 30 + 31 + 30 + 31 + 31 = 184$ days. So 31 January 139 is 195 days after 20 July 138, and 23 days more give 23 February 139. (c) An error of one day would move the true Moon by about $13°$. The Moon comes back to the same place among the stars after about 27 days, so the Moon cannot tell months apart. The Sun can: it moves about $30°$ a month, and Ptolemy's Sun of $\qty{333.05}{°}$ is within $1°$ of the true Sun of 23 February. An error of a year would leave the Sun in place but move the Moon far away. A difference near $1°$ is the size of the errors of Ptolemy's Moon, so the date is right to the day. This test does not use a table of the Egyptian calendar: the Sun and the Moon of that evening check the date 20 July 138 for the first day of Thoth on their own. (d) The Egyptian year has exactly 365 days. From 20 July 137 to 20 July 138 there is no 29 February, so the first year of Antoninus began on 20 July 137. The epoch of the catalogue is then about AD 137.55.
 :::
 
 ::: answer exr:rdp-sun

@@ -21,6 +21,10 @@ ecliptic and equinox of the epoch with the precession angles pi_A, Pi_A and p_A 
 (2003), in the rotation of Meeus, Astronomical Algorithms (1998), chapter 21. It also finds, for each star, the
 year in which the true longitude equals Ptolemy's longitude.
 
+The function year_slip repeats the sum of Section 3: the year of Hipparchus in Ptolemy's solar tables makes his mean
+Sun fall behind the mean Sun of Meeus, Astronomical Algorithms (1998), chapter 25, by about 15.5 arcseconds a year,
+and 1.10 degrees behind at the epoch.
+
 Run: python fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/bright-stars.
 """
 import csv
@@ -115,6 +119,41 @@ def wrap(d: float) -> float:
     return (d + 180.0) % 360.0 - 180.0
 
 
+# Ptolemy's solar theory, Almagest Book III, in Halma's edition, volume 1 (1813): the year of Hipparchus,
+# 365 + 1/4 - 1/300 days (page 164); the daily mean motion 0;59,8,17,13,12,31 degrees (pages 165 and 166); the mean
+# Sun at 330 degrees 45 minutes at noon of 1 Thoth of the first year of Nabonassar at Alexandria (page 205).
+# That noon is 885 Egyptian years of 365 days before 20 July 138, or 26 February 747 BCE: Julian Day 1448638 at
+# Greenwich noon, less the 29.92 degrees of east longitude of Alexandria.
+YEAR_HIPPARCHUS = 365 + 1 / 4 - 1 / 300
+DAILY_PTOLEMY = 59 / 60 + 8 / 60**2 + 17 / 60**3 + 13 / 60**4 + 12 / 60**5 + 31 / 60**6
+NABONASSAR_NOON = 1448638.0 - 29.92 / 360
+DELTA_T = 9000.0 / 86400   # days; Espenak and Meeus give 9220 s for A.D. 139, a change of 0.0001 degree here
+
+
+def julian_day(year: float) -> float:
+    """Julian Day of a decimal year of the Julian calendar (A.D.; year 1.0 is 1 January of A.D. 1)."""
+    return 1721423.5 + (year - 1.0) * 365.25
+
+
+def ptolemy_sun_error(year: float) -> float:
+    """Ptolemy's mean Sun minus the mean Sun of Meeus (1998, chapter 25), in degrees, at a decimal year."""
+    jd = julian_day(year)
+    mean_p = 330.75 + DAILY_PTOLEMY * (jd - NABONASSAR_NOON)
+    t = (jd + DELTA_T - 2451545.0) / 36525
+    return wrap(mean_p - (280.46646 + 36000.76983 * t + 0.0003032 * t * t))
+
+
+def year_slip(year: float = 139.0) -> dict:
+    """The year of Hipparchus against the tropical year of Meeus at a year, and what the difference does."""
+    t = (year - 2000.0) / 100.0
+    rate = 36000.76983 + 2 * 0.0003032 * t           # degrees of mean longitude per Julian century
+    true_year = 360 * 36525 / rate
+    slip = (YEAR_HIPPARCHUS - true_year) * 360 / true_year * 3600   # arcseconds a year
+    return {"year_hipparchus": YEAR_HIPPARCHUS, "true_year": true_year, "slip_arcsec": slip,
+            "slip_285_deg": 285 * slip / 3600, "shift_265_deg": 3.669 - 265 * slip / 3600,
+            "error_146_bce": ptolemy_sun_error(-144.75), "error_epoch": ptolemy_sun_error(EPOCH)}
+
+
 def main():
     stars = fetch()
     rows = []
@@ -151,6 +190,12 @@ def main():
             f.write(f"{digest}  extract/almagest-stars.csv\n")
     errs = [float(r[13]) for r in rows]
     print(f"{len(rows)} stars; mean error in longitude {sum(errs) / len(errs):+.3f} degrees")
+    y = year_slip()
+    assert abs(DAILY_PTOLEMY - 360 / YEAR_HIPPARCHUS) < 1e-9
+    print(f"year of Hipparchus {y['year_hipparchus']:.5f} d, true year {y['true_year']:.5f} d: the Sun slips "
+          f"{y['slip_arcsec']:.2f} arcsec a year, {y['slip_285_deg']:.2f} degrees in 285 years; the shift in 265 years "
+          f"would be {y['shift_265_deg']:.3f} degrees; Ptolemy's mean Sun {y['error_146_bce']:+.2f} degrees in 146 BCE "
+          f"and {y['error_epoch']:+.3f} at the epoch")
 
 
 if __name__ == "__main__":

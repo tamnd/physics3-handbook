@@ -14,7 +14,7 @@ Peters wrote in 1877 that the catalogue of Al Sufi "is formed from the catalogue
 
 ## Uses today
 
-Old catalogues are still used in astronomy. A star that moves across the sky shows its proper motion over two thousand years far better than over a few decades. Records of ancient eclipses are used to measure the slow change in the length of the day. In each case the old numbers must first be read as this chapter reads them: in their notation, with their errors, and for their date.
+Old records are still used in physics. Stephenson, Morrison and Hohenkerk measured the slow change in the length of the day from ancient and medieval eclipses, back to 720 BCE [@stephenson2016]. Records of the same kind give the difference $\Delta T$ that places the Moon of 23 February 139 in @sec:rdp-dating [@espenak2006]. In each case the old numbers must first be read as this chapter reads them: in their notation, with their errors, and for their date.
 
 ## Other books
 

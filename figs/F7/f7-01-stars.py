@@ -3,13 +3,13 @@ its epoch, A.D. 137.5: Ptolemy's longitude minus the true longitude of the mean 
 data/F7/almagest-stars (Peters and Knobel 1915, Catalogue I; the Bright Star Catalogue; the precession of Capitaine
 and others 2003). Filled dots: the 15 stars within 15 degrees of the ecliptic of Section 3. Hollow dots: the six
 others. Lines: the mean of the 15, -1.164 degrees; the error that the catalogue of Hipparchus moved by 2 degrees 40
-minutes predicts, -1.003; the error of Ptolemy's Sun on 23 February 139, -0.72; and zero."""
+minutes predicts, -1.003; and zero."""
 
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from _f7_01 import HIGH, LOW, MEAN_ERR, PRED_A, SUN_ERR, err, star  # noqa: E402
+from _f7_01 import HIGH, LOW, MEAN_ERR, PRED_A, err, star  # noqa: E402
 
 from phb.figlib import figure  # noqa: E402
 from phb.figlib import physics as ph  # noqa: E402
@@ -23,9 +23,8 @@ ALT = ("A graph of the error of longitude in degrees, from minus 2.2 to 0, again
        "degrees. Fifteen filled dots lie between minus 0.9 and minus 1.6. Six hollow dots for stars more than 15 "
        "degrees from the ecliptic lie between minus 0.6 and minus 2.0, with Vega lowest and Deneb highest. A solid "
        "horizontal line at minus 1.16 is labelled mean of 15. A dashed line at minus 1.00 is labelled Hipparchus "
-       "plus 2 degrees 40 minutes. A dotted line at minus 0.72 is labelled Ptolemy's Sun. A line at 0 is labelled "
-       "true at AD 137.5.")
-LINES = [(0.0, "muted", "solid", "true at AD 137.5"), (SUN_ERR, "ink", "dotted", "Ptolemy's Sun"),
+       "plus 2 degrees 40 minutes. A line at 0 is labelled true at AD 137.5.")
+LINES = [(0.0, "muted", "solid", "true at AD 137.5"),
          (PRED_A, "ink", "dashed", "Hipparchus + 2°40′"), (MEAN_ERR, "accent", "solid", "mean of 15")]
 
 
