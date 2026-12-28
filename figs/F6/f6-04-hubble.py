@@ -35,7 +35,7 @@ def bar(c, f, x, sd, y, color, cap):
 @figure("f6-04-hubble", size=(FULL, 2.1), panels=2, share=False, alt=ALT)
 def hubble(a, b):
     f = ph.Frame(a, (66, 76), (0, 0.6), box=(0, 0, 2.3, 1.7))
-    f.axes("H_0", "\\text{density}", "", "", xticks=[66, 68, 70, 72, 74, 76], yticks=[0, 0.2, 0.4, 0.6],
+    f.axes("H_0", "\\text{density}", "km/s/Mpc", "", xticks=[66, 68, 70, 72, 74, 76], yticks=[0, 0.2, 0.4, 0.6],
            grid=False, over=0.1)
     xs = np.linspace(LO, HI, 80)
     a.region([f(LO, 0)] + [f(x, float(at(HS, PH, DH, x))) for x in xs] + [f(HI, 0)], color="accent")
@@ -47,7 +47,7 @@ def hubble(a, b):
     a.label(f(73.04, 0.515), NAMES[4], pos="above", size="footnotesize")
     a.caption = "DES-SN5YR"
     g = ph.Frame(b, (66, 76), (0.4, 5.6), box=(0, 0, 2.3, 1.7))
-    g.axes("H_0", "", "", "", xticks=[66, 68, 70, 72, 74, 76], yticks=[1, 2, 3, 4, 5],
+    g.axes("H_0", "", "km/s/Mpc", "", xticks=[66, 68, 70, 72, 74, 76], yticks=[1, 2, 3, 4, 5],
            yticklabels=[""] * 5, grid=False, over=0.1)
     for i, ((x, sd), name) in enumerate(zip(H0_FIVE, NAMES)):
         y = 5 - i

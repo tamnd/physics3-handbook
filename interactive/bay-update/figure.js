@@ -13,8 +13,9 @@ phbFigure("bay-update", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function ln(c, x1, y1, x2, y2) {
-    return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
+  function ln(c, x1, y1, x2, y2, extra) {
+    return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"' +
+      (extra || "") + "/>";
   }
   function clamp(x, lo, hi) { return Math.max(lo, Math.min(hi, x)); }
   // log Gamma by the Lanczos series (g = 7, nine terms), for x >= 0.5
@@ -59,7 +60,7 @@ phbFigure("bay-update", (function () {
       // the counts seen so far, one number for each interval
       out.push(tx("lab", 8, 38, vi ? "Số đếm trong các khoảng đã thấy:" : "Counts in the intervals seen:", "start"));
       for (i = 0; i < m.n; i++) out.push(tx("num", 30 + i * 17.5, 58, t.num(COUNTS[i], 0)));
-      out.push(ln("ref", X(TRUE), YT, X(TRUE), YB));
+      out.push(ln("ref", X(TRUE), YT, X(TRUE), YB, ' style="stroke-dasharray:1.5 2.5"'));
       out.push(curve("alt", B * m.m, B));
       out.push(curve("path", m.shape, m.rate));
       out.push(ln("axis", XL, YB, XR, YB), ln("axis", XL, YB, XL, YT));

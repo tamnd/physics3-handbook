@@ -1,7 +1,7 @@
 ---
 title: Biên hoá
 source: content/F6-data-analysis-for-physicists/04-bayesian-inference/04-bay-marginal.md
-source_hash: "953a6849"
+source_hash: "ca3e37d1"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -36,12 +36,12 @@ Có một lối tắt hấp dẫn: cố định $q_0$ ở giá trị tốt nhấ
 
 Với một hậu nghiệm Gauss của hai tham số, hai độ rộng liên hệ với nhau bằng một công thức. Nếu hậu nghiệm biên có độ lệch chuẩn $\sigma_\Delta$ và hệ số tương quan là $r$, thì lát cắt qua mốt có
 $$ \sigma_{\Delta \mid q_0} = \sigma_\Delta \sqrt{1 - r^2} . $$ {#eq:bay-slice}
-Với $r = 0.835$, thừa số này là 0,550, và $0.0082 \times 0.550 = 0.0045$, đúng như lưới tìm ra. Hai tham số không tương quan có cùng độ rộng theo cả hai cách. Khi $r = 0.99$, lát cắt hẹp hơn hậu nghiệm biên bảy lần.
+Với $r = 0.835$, thừa số này là 0,550, và $0.0082 \times 0.550 = 0.0045$, đúng như lưới tìm ra. Hai tham số không tương quan có cùng độ rộng theo cả hai cách. Khi $r = 0.99$, độ rộng của lát cắt chỉ bằng một phần bảy độ rộng của hậu nghiệm biên.
 
 Một lát cắt đặt sai chỗ còn tệ hơn. Mô hình chuẩn của vũ trụ học, với 30 phần trăm năng lượng nằm ở vật chất, có $q_0 = -0.55$. Cố định $q_0$ ở đó, và các siêu tân tinh cho $\Delta = 0.0052 \pm 0.0045$. Giá trị ấy nằm dưới trung bình của hậu nghiệm biên 3,2 độ lệch chuẩn biên, với một độ bất định trông nhỏ hơn. Bài thực hành mang độ dịch này sang $H_0$. Chương 2 lấy giá trị tốt nhất của tham số kia tại mỗi điểm (@sec:lik-intervals), và Chương 8 đặt profile ấy cạnh hậu nghiệm biên.
 
 ::: figure fig:bay-marginal {fig=f6-04-marginal width=1}
-Hậu nghiệm biên, lát cắt và các tâm. (a) Hậu nghiệm của độ dời $\Delta$ từ 955 siêu tân tinh dưới $z = 0.5$. Đường cong màu nhấn là hậu nghiệm biên, đã lấy tích phân bỏ $q_0$: $0.0317 \pm 0.0082$. Đường liền mảnh là lát cắt tại mốt, $q_0 = -0.449$: $0.0317 \pm 0.0045$. Đường nét đứt là lát cắt tại $q_0 = -0.55$: $0.0052 \pm 0.0045$. (b) Hậu nghiệm của 12 số đếm với tiên nghiệm phẳng, theo trung bình $\mu$. Các vạch đứng đánh dấu mốt 12 (nét liền), trung vị 12,67 (nét đứt) và trung bình 13 (chấm chấm). (c) Cùng hậu nghiệm ấy theo $\tau = 1/\mu$, với mốt $1/14$, trung vị $1/12.67$ và trung bình $1/12$, đánh dấu theo cùng cách. Đọc thành tốc độ đếm, mốt 14 giờ nằm trên trung bình 12.
+Hậu nghiệm biên, lát cắt và các tâm. (a) Hậu nghiệm của độ dời $\Delta$ từ 955 siêu tân tinh dưới $z = 0.5$. Đường cong màu nhấn là hậu nghiệm biên, đã lấy tích phân bỏ $q_0$: $0.0317 \pm 0.0082$. Đường liền mảnh là lát cắt tại mốt, $q_0 = -0.449$: $0.0317 \pm 0.0045$. Đường nét đứt là lát cắt tại $q_0 = -0.55$: $0.0052 \pm 0.0045$. (b) Hậu nghiệm của 12 số đếm với tiên nghiệm phẳng, theo trung bình $\mu$. Các vạch đứng đánh dấu mốt 12 (nét liền), trung vị 12,67 (nét đứt) và trung bình 13 (chấm chấm). (c) Cùng hậu nghiệm ấy theo $\tau = 1/\mu$, với mốt $1/14$, trung vị $1/12.67$ và trung bình $1/12$, đánh dấu theo cùng cách. Đọc thành tốc độ đếm, mốt 14 lúc này nằm trên trung bình 12.
 :::
 
 ## Trung bình, trung vị hay mốt
@@ -50,7 +50,7 @@ Hậu nghiệm là cả một đường cong, nhưng kết quả thường là m
 
 Ba tâm cũng ứng xử khác nhau khi tham số được đặt tên lại. Viết cùng hậu nghiệm ấy theo thời gian trung bình giữa hai số đếm, $\tau = 1/\mu$. @eq:prb-density-change biến $\mu^{12} e^{-\mu}$ thành một mật độ tỉ lệ với $\tau^{-14} e^{-1/\tau}$. Mốt của nó ở $\tau = 1/14$ và trung bình ở $1/12$. Trong khi đó, nghịch đảo của mốt và của trung bình theo $\mu$ là $1/12$ và $1/13$. Trung vị của nó là $1/12.668$, đúng bằng nghịch đảo của trung vị theo $\mu$. Một phép đổi biến giữ nguyên thứ tự các giá trị thì giữ một nửa xác suất ở mỗi bên của cùng một điểm. Vì thế chỉ có trung vị đi theo biến. Phép kiểm thử `TestCentres` kiểm tra ba giá trị này trên một lưới theo $\tau$.
 
-Với tiên nghiệm phẳng, mốt là cực đại của hàm hợp lí, tức ước lượng của Chương 2. Nhưng cực đại của hàm hợp lí không phụ thuộc vào biến (@sec:lik-function), còn mốt của hậu nghiệm thì có. Theo $\tau$, hàm hợp lí đạt đỉnh tại $1/12$, còn hậu nghiệm tại $1/14$. Với một hậu nghiệm đối xứng quanh một đỉnh, ba tâm trùng nhau, như với $\Delta$. Với một hậu nghiệm lệch, hãy nói rõ bạn đưa ra tâm nào. Phần lớn các nhà vật lí đưa ra mốt hoặc trung vị, kèm một khoảng lấy từ @sec:bay-intervals.
+Với tiên nghiệm phẳng, mốt là cực đại của hàm hợp lí, tức ước lượng của Chương 2. Nhưng cực đại của hàm hợp lí không phụ thuộc vào biến (@sec:lik-function), còn mốt của hậu nghiệm thì có. Theo $\tau$, hàm hợp lí đạt đỉnh tại $1/12$, còn hậu nghiệm tại $1/14$. Với một hậu nghiệm đối xứng quanh một đỉnh, ba tâm trùng nhau, như với $\Delta$. Với một hậu nghiệm lệch, hãy nói rõ bạn đưa ra tâm nào. Nhiều kết quả đưa ra mốt hoặc trung vị, kèm một khoảng lấy từ @sec:bay-intervals.
 
 ## Khi nào nó thất bại
 
