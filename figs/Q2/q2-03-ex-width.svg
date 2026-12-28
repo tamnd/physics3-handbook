@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.18pt" height="148.94pt" viewBox="0 0 299.18 148.94">
-<!-- figure q2-03-ex-width from figs/Q2/q2-03-ex-width.py, function ex_width; no label -->
-<metadata id="m3-figure">{"name": "q2-03-ex-width", "source": "figs/Q2/q2-03-ex-width.py", "function": "ex_width", "labels": [], "sha256": "ea36a159f261ae35d80a3fbca818bf1fd9f67130b68da654906a3f2cdfdf2bda", "alt": "T on a logarithmic scale from ten to the minus 6 to 0.1 against the width from 0.2 to 0.9 nanometres. Six dots lie on a straight line, from 0.025 at 0.3 nanometres to 8 times ten to the minus 6 at 0.8."}</metadata>
+<!-- figure q2-03-ex-width from figs/Q2/q2-03-ex-width.py, function ex_width; fig:tnl-ex-width -->
+<metadata id="m3-figure">{"name": "q2-03-ex-width", "source": "figs/Q2/q2-03-ex-width.py", "function": "ex_width", "labels": ["fig:tnl-ex-width"], "sha256": "ea36a159f261ae35d80a3fbca818bf1fd9f67130b68da654906a3f2cdfdf2bda", "alt": "T on a logarithmic scale from ten to the minus 6 to 0.1 against the width from 0.2 to 0.9 nanometres. Six dots lie on a straight line, from 0.025 at 0.3 nanometres to 8 times ten to the minus 6 at 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

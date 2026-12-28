@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.22pt" height="137.47pt" viewBox="0 0 299.22 137.47">
-<!-- figure q2-03-step-energy from figs/Q2/q2-03-step-energy.py, function step_energy; no label -->
-<metadata id="m3-figure">{"name": "q2-03-step-energy", "source": "figs/Q2/q2-03-step-energy.py", "function": "step_energy", "labels": [], "sha256": "8637e211e297f8c0a4d85ce64fb96c7a1d9066de10e202e90546a8629d925900", "alt": "The reflection probability R from 0 to 1 against E over U 0 from 0 to 3. The solid curve, for a step up, is 1 up to E over U 0 = 1. Then it falls steeply, to 0.07 at 1.5 and to 0.01 at 3. The dashed curve, for a step down, starts at 1 at zero energy and falls in the same way, one unit farther to the left."}</metadata>
+<!-- figure q2-03-step-energy from figs/Q2/q2-03-step-energy.py, function step_energy; fig:tnl-step-energy -->
+<metadata id="m3-figure">{"name": "q2-03-step-energy", "source": "figs/Q2/q2-03-step-energy.py", "function": "step_energy", "labels": ["fig:tnl-step-energy"], "sha256": "8637e211e297f8c0a4d85ce64fb96c7a1d9066de10e202e90546a8629d925900", "alt": "The reflection probability R from 0 to 1 against E over U 0 from 0 to 3. The solid curve, for a step up, is 1 up to E over U 0 = 1. Then it falls steeply, to 0.07 at 1.5 and to 0.01 at 3. The dashed curve, for a step down, starts at 1 at zero energy and falls in the same way, one unit farther to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

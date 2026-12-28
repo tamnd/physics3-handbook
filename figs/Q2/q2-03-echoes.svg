@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.99pt" height="173.78pt" viewBox="0 0 273.99 173.78">
-<!-- figure q2-03-echoes from figs/Q2/q2-03-echoes.py, function echoes; no label -->
-<metadata id="m3-figure">{"name": "q2-03-echoes", "source": "figs/Q2/q2-03-echoes.py", "function": "echoes", "labels": [], "sha256": "14bcabc44df27f478f3c910fa6a41af4c7d6a848d6f03f6e8e080a204bdf518d", "alt": "A grey strip, the barrier, between two upright edges. An arrow 1 comes from the upper left to the front edge. From there a path runs down in a zigzag between the two edges. At the front edge three arrows leave to the left, one below the other, marked 0.208, minus 0.199 and minus 0.009. At the back edge three arrows leave to the right."}</metadata>
+<!-- figure q2-03-echoes from figs/Q2/q2-03-echoes.py, function echoes; fig:tnl-echoes -->
+<metadata id="m3-figure">{"name": "q2-03-echoes", "source": "figs/Q2/q2-03-echoes.py", "function": "echoes", "labels": ["fig:tnl-echoes"], "sha256": "14bcabc44df27f478f3c910fa6a41af4c7d6a848d6f03f6e8e080a204bdf518d", "alt": "A grey strip, the barrier, between two upright edges. An arrow 1 comes from the upper left to the front edge. From there a path runs down in a zigzag between the two edges. At the front edge three arrows leave to the left, one below the other, marked 0.208, minus 0.199 and minus 0.009. At the back edge three arrows leave to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

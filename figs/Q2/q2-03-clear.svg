@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.73pt" height="137.15pt" viewBox="0 0 374.73 137.15">
-<!-- figure q2-03-clear from figs/Q2/q2-03-clear.py, function clear; no label -->
-<metadata id="m3-figure">{"name": "q2-03-clear", "source": "figs/Q2/q2-03-clear.py", "function": "clear", "labels": [], "sha256": "2081dcb229bf248b03b9c641c730fee3b47ce7d317202ae32556028f3900d634", "alt": "Two panels with T from 0 to 1. Panel a: T against the energy from 0 to 10 electronvolts. The solid curve is small below 1, 0.23 at 2, and touches 1 at 3.5 and at 8.0 with a shallow dip to 0.94 between them. The dashed curve stays near zero up to 1.6, then rises steeply and touches 1 at 2.4, 3.5, 5.4 and 8.0, with a dip to 0.69 after the first of these. Panel b: T against the energy from 0 to 16 electronvolts. It rises from zero to 1 at 3.5, dips to 0.85 near 8 and touches 1 again at 14.1."}</metadata>
+<!-- figure q2-03-clear from figs/Q2/q2-03-clear.py, function clear; fig:tnl-clear -->
+<metadata id="m3-figure">{"name": "q2-03-clear", "source": "figs/Q2/q2-03-clear.py", "function": "clear", "labels": ["fig:tnl-clear"], "sha256": "9ff928923d59036fda189657c9bdcd6950bd4d11d3b6966597e765b37dd12263", "alt": "Two panels with T from 0 to 1. Panel a: T against the energy from 0 to 10 electronvolts. The solid curve is small below 1, 0.23 at 2, and touches 1 at 3.5 and at 8.0 with a shallow dip to 0.94 between them. The dashed curve stays near zero up to 1.6, then rises steeply and touches 1 at 2.4, 3.5, 5.4 and 8.0, with a dip to 0.69 after the first of these. Panel b: T against the energy from 0 to 16 electronvolts. It rises from zero to 1 at 3.5, dips to 0.85 near 7.4 and touches 1 again at 14.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

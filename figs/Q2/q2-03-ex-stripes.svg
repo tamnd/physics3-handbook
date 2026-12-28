@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.85pt" height="118.7pt" viewBox="0 0 300.85 118.7">
-<!-- figure q2-03-ex-stripes from figs/Q2/q2-03-ex-stripes.py, function ex_stripes; no label -->
-<metadata id="m3-figure">{"name": "q2-03-ex-stripes", "source": "figs/Q2/q2-03-ex-stripes.py", "function": "ex_stripes", "labels": [], "sha256": "5ca24af2e90c2fce3e6b3717f14e7002155ad798ed3fdce992b7718920494243", "alt": "The density in millions for each metre over x from minus 2 to 0 nanometres, on a grid. It swings regularly between 0.36 and 1.96. The tops are at minus 2, minus 1.5, minus 1, minus 0.5 and 0."}</metadata>
+<!-- figure q2-03-ex-stripes from figs/Q2/q2-03-ex-stripes.py, function ex_stripes; fig:tnl-ex-stripes -->
+<metadata id="m3-figure">{"name": "q2-03-ex-stripes", "source": "figs/Q2/q2-03-ex-stripes.py", "function": "ex_stripes", "labels": ["fig:tnl-ex-stripes"], "sha256": "5ca24af2e90c2fce3e6b3717f14e7002155ad798ed3fdce992b7718920494243", "alt": "The density in millions for each metre over x from minus 2 to 0 nanometres, on a grid. It swings regularly between 0.36 and 1.96. The tops are at minus 2, minus 1.5, minus 1, minus 0.5 and 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

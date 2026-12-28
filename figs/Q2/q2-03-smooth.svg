@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="134.2pt" viewBox="0 0 373.66 134.2">
-<!-- figure q2-03-smooth from figs/Q2/q2-03-smooth.py, function smooth_step; no label -->
-<metadata id="m3-figure">{"name": "q2-03-smooth", "source": "figs/Q2/q2-03-smooth.py", "function": "smooth_step", "labels": [], "sha256": "8ec2973560c5963584952dadc9623d5a18e89605f1e9c58fcbb8b1e8fb19c70d", "alt": "Panel a: the potential energy over x from minus 0.6 to 0.6 nanometres. The solid curve jumps from 0 to 1 electronvolt almost like a step. The dashed curve rises to the same height gently, over half a nanometre. Panel b: R on a logarithmic scale against the width of the rise from 0 to 1 nanometre. The curve starts level at 0.07 and bends down into a straight fall, to 0.004 at 0.5 and 0.00003 at 1.0."}</metadata>
+<!-- figure q2-03-smooth from figs/Q2/q2-03-smooth.py, function smooth_step; fig:tnl-smooth -->
+<metadata id="m3-figure">{"name": "q2-03-smooth", "source": "figs/Q2/q2-03-smooth.py", "function": "smooth_step", "labels": ["fig:tnl-smooth"], "sha256": "8ec2973560c5963584952dadc9623d5a18e89605f1e9c58fcbb8b1e8fb19c70d", "alt": "Panel a: the potential energy over x from minus 0.6 to 0.6 nanometres. The solid curve jumps from 0 to 1 electronvolt almost like a step. The dashed curve rises to the same height gently, over half a nanometre. Panel b: R on a logarithmic scale against the width of the rise from 0 to 1 nanometre. The curve starts level at 0.07 and bends down into a straight fall, to 0.004 at 0.5 and 0.00003 at 1.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

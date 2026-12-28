@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.77pt" height="137.79pt" viewBox="0 0 376.77 137.79">
-<!-- figure q2-03-inside from figs/Q2/q2-03-inside.py, function inside; no label -->
-<metadata id="m3-figure">{"name": "q2-03-inside", "source": "figs/Q2/q2-03-inside.py", "function": "inside", "labels": [], "sha256": "c8a23268db79b0ca4cff4ad287ea3e2f58a8f993658b7c2296687a00a0e71631", "alt": "Two panels over x from minus 10 to 21 nanometres, each with two grey strips, the barriers. Panel a, on a scale up to 50: a high hump of 46 fills the gap between the barriers, and outside them the density is a low level line at 1. Panel b, on a scale up to 4: on the left the density swings between 0 and 4. Inside the first barrier it falls to almost nothing, and it stays there."}</metadata>
+<!-- figure q2-03-inside from figs/Q2/q2-03-inside.py, function inside; fig:tnl-inside -->
+<metadata id="m3-figure">{"name": "q2-03-inside", "source": "figs/Q2/q2-03-inside.py", "function": "inside", "labels": ["fig:tnl-inside"], "sha256": "c8a23268db79b0ca4cff4ad287ea3e2f58a8f993658b7c2296687a00a0e71631", "alt": "Two panels over x from minus 10 to 21 nanometres, each with two grey strips, the barriers. Panel a, on a scale up to 50: a high hump of 46 fills the gap between the barriers, and outside them the density is a low level line at 1. Panel b, on a scale up to 4: on the left the density swings between 0 and 4. Inside the first barrier it falls to almost nothing, and it stays there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

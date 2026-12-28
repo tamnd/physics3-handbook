@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.81pt" height="131.84pt" viewBox="0 0 297.81 131.84">
-<!-- figure q2-03-ex-peaks from figs/Q2/q2-03-ex-peaks.py, function ex_peaks; no label -->
-<metadata id="m3-figure">{"name": "q2-03-ex-peaks", "source": "figs/Q2/q2-03-ex-peaks.py", "function": "ex_peaks", "labels": [], "sha256": "403903ccd76991b2c3c3fc906fc95adf80949d215ad0939f585e30f53b7b65fd", "alt": "T on a logarithmic scale from 0.0001 to 1 against the energy from 0 to 0.3 electronvolts. The curve has two peaks that reach 1. The first, at 0.068, is narrow. The second, at 0.275, is wide. Between them the curve sinks to about 0.05."}</metadata>
+<!-- figure q2-03-ex-peaks from figs/Q2/q2-03-ex-peaks.py, function ex_peaks; fig:tnl-ex-peaks -->
+<metadata id="m3-figure">{"name": "q2-03-ex-peaks", "source": "figs/Q2/q2-03-ex-peaks.py", "function": "ex_peaks", "labels": ["fig:tnl-ex-peaks"], "sha256": "403903ccd76991b2c3c3fc906fc95adf80949d215ad0939f585e30f53b7b65fd", "alt": "T on a logarithmic scale from 0.0001 to 1 against the energy from 0 to 0.3 electronvolts. The curve has two peaks that reach 1. The first, at 0.068, is narrow. The second, at 0.275, is wide. Between them the curve sinks to about 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

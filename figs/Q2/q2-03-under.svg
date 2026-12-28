@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.61pt" height="136.25pt" viewBox="0 0 303.61 136.25">
-<!-- figure q2-03-under from figs/Q2/q2-03-under.py, function under; no label -->
-<metadata id="m3-figure">{"name": "q2-03-under", "source": "figs/Q2/q2-03-under.py", "function": "under", "labels": [], "sha256": "474681d074a3069d45d742dd97dbb388709f82480f4d29bab7f4c544cbb212f4", "alt": "The density over x from minus 1.5 to 0.6 nanometres. On the left it swings between 0 and 4. At the step, x = 0, it has just started down and is at 2. To the right, on a grey ground, it falls towards zero within about 0.3 nanometres. A dotted line marks the place where it has fallen by the factor e, at 0.098."}</metadata>
+<!-- figure q2-03-under from figs/Q2/q2-03-under.py, function under; fig:tnl-under -->
+<metadata id="m3-figure">{"name": "q2-03-under", "source": "figs/Q2/q2-03-under.py", "function": "under", "labels": ["fig:tnl-under"], "sha256": "474681d074a3069d45d742dd97dbb388709f82480f4d29bab7f4c544cbb212f4", "alt": "The density over x from minus 1.5 to 0.6 nanometres. On the left it swings between 0 and 4. At the step, x = 0, it has just started down and is at 2. To the right, on a grey ground, it falls towards zero within about 0.3 nanometres. A dotted line marks the place where it has fallen by the factor e, at 0.098."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

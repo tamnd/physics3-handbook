@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="89.3pt" viewBox="0 0 377.92 89.3">
-<!-- figure q2-03-hard-wall from figs/Q2/q2-03-hard-wall.py, function hard_wall; no label -->
-<metadata id="m3-figure">{"name": "q2-03-hard-wall", "source": "figs/Q2/q2-03-hard-wall.py", "function": "hard_wall", "labels": [], "sha256": "4865fbb0248e0499e1a67843d42622d77a992dab211a05352a8bd8d1b5501d28", "alt": "Three panels, each with a grey ground to the right of x = 0. A wave comes from the left, crosses the edge of the grey and dies away in it. A dashed curve carries the sine of the left side on to the axis, where a dot marks its zero, a little inside the grey. In panel a the wave is long and the tail short. In panel c the wave is short and the tail reaches far beyond the dot."}</metadata>
+<!-- figure q2-03-hard-wall from figs/Q2/q2-03-hard-wall.py, function hard_wall; fig:tnl-hard-wall -->
+<metadata id="m3-figure">{"name": "q2-03-hard-wall", "source": "figs/Q2/q2-03-hard-wall.py", "function": "hard_wall", "labels": ["fig:tnl-hard-wall"], "sha256": "4865fbb0248e0499e1a67843d42622d77a992dab211a05352a8bd8d1b5501d28", "alt": "Three panels, each with a grey ground to the right of x = 0. A wave comes from the left, crosses the edge of the grey and dies away in it. A dashed curve carries the sine of the left side on to the axis, where a dot marks its zero, a little inside the grey. In panel a the wave is long and the tail short. In panel c the wave is short and the tail reaches far beyond the dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

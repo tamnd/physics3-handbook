@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.85pt" height="115.38pt" viewBox="0 0 300.85 115.38">
-<!-- figure q2-03-step-density from figs/Q2/q2-03-step-density.py, function step_density; no label -->
-<metadata id="m3-figure">{"name": "q2-03-step-density", "source": "figs/Q2/q2-03-step-density.py", "function": "step_density", "labels": [], "sha256": "9c4a0cd7ccd1e0e21fc5cd56026bbc7852d4d320cfdec5f51c72e00b0b341e4b", "alt": "The density over x from minus 2 to 1.5 nanometres. On the left it swings between 0.54 and 1.61, once in half a nanometre. At the step, x = 0, it is at its highest value. To the right of the step, on a grey ground, it keeps this value as a level line."}</metadata>
+<!-- figure q2-03-step-density from figs/Q2/q2-03-step-density.py, function step_density; fig:tnl-step-density -->
+<metadata id="m3-figure">{"name": "q2-03-step-density", "source": "figs/Q2/q2-03-step-density.py", "function": "step_density", "labels": ["fig:tnl-step-density"], "sha256": "9c4a0cd7ccd1e0e21fc5cd56026bbc7852d4d320cfdec5f51c72e00b0b341e4b", "alt": "The density over x from minus 2 to 1.5 nanometres. On the left it swings between 0.54 and 1.61, once in half a nanometre. At the step, x = 0, it is at its highest value. To the right of the step, on a grey ground, it keeps this value as a level line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

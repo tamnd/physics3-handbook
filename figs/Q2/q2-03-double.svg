@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.81pt" height="143.55pt" viewBox="0 0 297.81 143.55">
-<!-- figure q2-03-double from figs/Q2/q2-03-double.py, function double; no label -->
-<metadata id="m3-figure">{"name": "q2-03-double", "source": "figs/Q2/q2-03-double.py", "function": "double", "labels": [], "sha256": "a3357c8ba87d2e1c2a5212232506f429d6efa3338827f7fc6311fdb423308aad", "alt": "T on a logarithmic scale from 0.0001 to 1 against the energy from 0 to 0.2 electronvolts. The dashed curve, for one barrier, rises slowly from 0.01 to 0.2. The solid curve, for two barriers, lies far below it at most energies. Near 0.089 it shoots up in a narrow peak that reaches 1, and it falls back below the dashed curve on the other side."}</metadata>
+<!-- figure q2-03-double from figs/Q2/q2-03-double.py, function double; fig:tnl-double -->
+<metadata id="m3-figure">{"name": "q2-03-double", "source": "figs/Q2/q2-03-double.py", "function": "double", "labels": ["fig:tnl-double"], "sha256": "a3357c8ba87d2e1c2a5212232506f429d6efa3338827f7fc6311fdb423308aad", "alt": "T on a logarithmic scale from 0.0001 to 1 against the energy from 0 to 0.2 electronvolts. The dashed curve, for one barrier, rises slowly from 0.01 to 0.2. The solid curve, for two barriers, lies far below it at most energies. Near 0.089 it shoots up in a narrow peak that reaches 1, and it falls back below the dashed curve on the other side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
