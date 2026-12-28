@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/summary.md
-source_hash: "a3b5f15a"
+source_hash: "1153a93c"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,3 +25,38 @@ reviewed_by: ""
 - Mode $n$ của tấm tắt dần qua độ sâu $a/(n\pi)$, độ sâu này chỉ co lại theo $1/n$. Một cạnh nóng rộng \qty{20}{cm} sưởi ấm một dải sâu chừng nửa bề rộng: điểm \qty{30}{°C} của một dải dài nằm sâu \qty{11.73}{cm}.
 - Độ mất nhiệt qua lớp xốp cộng tốc độ $\beta$ vào mọi mode và uốn đường dừng thành $U\cosh\bigl(m(L - x)\bigr)/\cosh mL$, với $m^2 = \beta/D$. Tốc độ chung cho $\lambda = D(\kappa_1^2 + m^2)$, còn các giá trị dừng cho $m$.
 - Lần đo của bài thực hành cho $\lambda = \qty{3.5864e-3}{s^{-1}}$ và $m = \qty{3.0303}{m^{-1}}$, nên $D = \qty{9.799e-5}{m^2/s}$ và $\beta = \qty{9.00e-4}{s^{-1}}$. Bỏ qua độ mất nhiệt thì hệ số khuếch tán lớn quá \qty{34}{\%}.
+
+## Kí hiệu
+
+| Kí hiệu | Ý nghĩa | Mục |
+| --- | --- | --- |
+| $L$ | chiều dài của thanh hay của dây | @sec:sep-modes |
+| $T$ | nhiệt độ | @sec:sep-modes |
+| $D$ | hệ số khuếch tán nhiệt | @sec:sep-modes |
+| $X(x)$ | hình dạng của mode, thừa số theo không gian | @sec:sep-modes |
+| $G(t)$ | thừa số theo thời gian của nghiệm dạng tích | @sec:sep-modes |
+| $k$ | số sóng $n\pi/L$ của mode, cũng là độ dẫn nhiệt | @sec:sep-modes |
+| $\lambda$ | tốc độ tắt dần $Dk^2$ của mode, cộng thêm $\beta$ trong bài thực hành | @sec:sep-modes |
+| $\lambda_n$ | tốc độ tắt dần $D(n\pi/L)^2$ của mode $n$ | @sec:sep-modes |
+| $\tau_n$ | thời gian để mode $n$ giảm đi $e$ lần | @sec:sep-modes |
+| $b_n$ | trọng số của mode sin thứ $n$ | @sec:sep-modes |
+| $f(x)$ | trạng thái lúc đầu của thanh | @sec:sep-series |
+| $\delta_{mn}$ | delta Kronecker, bằng $1$ khi $m = n$ và $0$ trong các trường hợp khác | @sec:sep-series |
+| $u_0$ | đỉnh của hình lều, hay độ chênh nhiệt độ của cạnh nóng | @sec:sep-series |
+| $T_\mathrm{s}$ | phân bố dừng của thanh | @sec:sep-ends |
+| $w$ | phần quá độ $T - T_\mathrm{s}$ | @sec:sep-ends |
+| $a_n$ | trọng số của mode cosin thứ $n$ | @sec:sep-ends |
+| $\kappa_n$ | số sóng $(2n - 1)\pi/2L$ của mode khi một đầu cách nhiệt | @sec:sep-ends |
+| $u$ | độ dịch chuyển của dây, hay nhiệt độ tính từ một mức chuẩn | @sec:sep-string |
+| $c$ | tốc độ truyền sóng trên dây | @sec:sep-string |
+| $A_n$ | biên độ của mode $n$ của dây | @sec:sep-string |
+| $\omega_n$ | tần số góc $n\pi c/L$ của mode $n$ | @sec:sep-string |
+| $f_n$ | tần số $nc/2L$ của mode $n$ | @sec:sep-string |
+| $h$ | độ cao của cú gảy | @sec:sep-string |
+| $d$ | vị trí của cú gảy, khoảng cách tới một đầu dây | @sec:sep-string |
+| $E_n$ | năng lượng của mode $n$ của dây | @sec:sep-string |
+| $a$ | chiều rộng của tấm, dọc theo cạnh nóng | @sec:sep-plate |
+| $b$ | chiều dài của tấm, tính từ cạnh nóng | @sec:sep-plate |
+| $c_n$ | trọng số của mode $n$ của tấm | @sec:sep-plate |
+| $\beta$ | tốc độ mất nhiệt qua lớp xốp | @sec:sep-rod-lab |
+| $m$ | nghịch đảo độ dài $\sqrt{\beta/D}$ của phân bố dừng | @sec:sep-rod-lab |

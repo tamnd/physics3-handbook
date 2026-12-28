@@ -7971,6 +7971,403 @@
   dim: 1
   unit: 1
   home: F4/06-pde
+# F4 chapter 7, Separation of variables
+- symbol: '\lambda'
+  name: decay rate of a mode
+  dim: T^-1
+  unit: 1/s
+  home: F4/07-separation
+- symbol: '\lambda_n'
+  name: decay rate of the mode n
+  dim: T^-1
+  unit: 1/s
+  home: F4/07-separation
+- symbol: '\tau_n'
+  name: time constant of the mode n
+  dim: T
+  unit: s
+  home: F4/07-separation
+- symbol: 'b_n'
+  name: weight of the sine mode n of a rod
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: 'u_0'
+  name: excess temperature of a hot edge or a hot peak
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: 'T_\mathrm{s}'
+  name: steady temperature of a rod
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: 'w'
+  name: transient part of a temperature
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: 'a_n'
+  name: weight of the cosine mode n of a rod
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: '\kappa_n'
+  name: wave number of the mode n
+  dim: L^-1
+  unit: 1/m
+  home: F4/07-separation
+- symbol: 'u'
+  name: temperature above a reference, or the displacement of a string
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: 'a'
+  name: width of a plate
+  dim: L
+  unit: m
+  home: F4/07-separation
+- symbol: 'b'
+  name: length of a plate
+  dim: L
+  unit: m
+  home: F4/07-separation
+- symbol: 'c_n'
+  name: weight of the mode n of a plate
+  dim: Θ
+  unit: K
+  home: F4/07-separation
+- symbol: '\beta'
+  name: rate of heat loss through the side of a rod
+  dim: T^-1
+  unit: 1/s
+  home: F4/07-separation
+- symbol: 'm'
+  name: inverse length of the steady profile of a rod with a side loss
+  dim: L^-1
+  unit: 1/m
+  home: F4/07-separation
+# F4 chapter 8, Sturm-Liouville problems
+- symbol: 's'
+  name: stiffness per length of a bed of springs
+  dim: M L^-1 T^-2
+  unit: N/m^2
+  home: F4/08-sturm-liouville
+- symbol: '\Lambda'
+  name: eigenvalue of a hanging chain times its length
+  dim: 1
+  unit: 1
+  home: F4/08-sturm-liouville
+- symbol: 'T_1'
+  name: period
+  dim: T
+  unit: s
+  home: F4/08-sturm-liouville
+- symbol: 'C'
+  name: ratio of the period of a hanging chain to the root of its length
+  dim: T L^-1/2
+  unit: s m^-1/2
+  home: F4/08-sturm-liouville
+# F4 chapter 9, Legendre polynomials and spherical harmonics
+- symbol: 'a'
+  name: radius of a sphere
+  dim: L
+  unit: m
+  home: F4/09-legendre
+- symbol: 'E_0'
+  name: strength of a uniform electric field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: F4/09-legendre
+- symbol: 'g_n^m'
+  name: Gauss coefficient of a cosine term of the field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: F4/09-legendre
+- symbol: 'h_n^m'
+  name: Gauss coefficient of a sine term of the field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: F4/09-legendre
+- symbol: 'X'
+  name: northward part of the magnetic field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: F4/09-legendre
+- symbol: 'Y'
+  name: eastward part of the magnetic field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: F4/09-legendre
+- symbol: 'F'
+  name: strength of the magnetic field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: F4/09-legendre
+- symbol: 'D'
+  name: declination of the magnetic field of the Earth
+  dim: 1
+  unit: rad
+  home: F4/09-legendre
+- symbol: 'I'
+  name: dip angle of the magnetic field of the Earth
+  dim: 1
+  unit: rad
+  home: F4/09-legendre
+- symbol: '\dot\Omega'
+  name: rate at which the node of an orbit turns
+  dim: T^-1
+  unit: rad/s
+  home: F4/09-legendre
+# F4 chapter 10, Bessel functions
+- symbol: 'a'
+  name: radius of a drum head, a can or a ball
+  dim: L
+  unit: m
+  home: F4/10-bessel
+- symbol: 'u'
+  name: displacement of a membrane
+  dim: L
+  unit: m
+  home: F4/10-bessel
+- symbol: 'f_{n,k}'
+  name: frequency of a mode of a drum head
+  dim: T^-1
+  unit: Hz
+  home: F4/10-bessel
+- symbol: '\theta'
+  name: temperature below that of the surface
+  dim: Θ
+  unit: K
+  home: F4/10-bessel
+- symbol: '\theta_0'
+  name: temperature below that of the surface at the start
+  dim: Θ
+  unit: K
+  home: F4/10-bessel
+- symbol: 'R'
+  name: radius of a round opening
+  dim: L
+  unit: m
+  home: F4/10-bessel
+- symbol: 'I(\theta)'
+  name: intensity of the Airy pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: F4/10-bessel
+- symbol: 'v'
+  name: variable of the Airy pattern
+  dim: 1
+  unit: 1
+  home: F4/10-bessel
+- symbol: '\sigma_\mathrm{air}'
+  name: mass per area of the air that moves with a membrane
+  dim: M L^-2
+  unit: kg/m^2
+  home: F4/10-bessel
+# F4 chapter 11, Green's functions
+- symbol: 'u'
+  name: sag of a cord below the line of its ends
+  dim: L
+  unit: m
+  home: F4/11-green
+- symbol: 'x'''
+  name: position of a point load
+  dim: L
+  unit: m
+  home: F4/11-green
+- symbol: 'd'
+  name: depth of a cord under a load
+  dim: L
+  unit: m
+  home: F4/11-green
+- symbol: 'w'
+  name: load per length of a cord
+  dim: M T^-2
+  unit: N/m
+  home: F4/11-green
+- symbol: '\theta'
+  name: temperature of a wire above the room
+  dim: Θ
+  unit: K
+  home: F4/11-green
+- symbol: 'm'
+  name: inverse of the length that heat travels along a wire
+  dim: L^-1
+  unit: 1/m
+  home: F4/11-green
+- symbol: '\phi'
+  name: electric potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/11-green
+- symbol: 'z_0'
+  name: height of a charge above a grounded sheet
+  dim: L
+  unit: m
+  home: F4/11-green
+# F4 chapter 12, Cartesian tensors
+- symbol: '\boldsymbol{\Omega}'
+  name: angular velocity of a rotating frame
+  dim: T^-1
+  unit: rad/s
+  home: F4/12-tensors
+- symbol: '\Pi_{ij}'
+  name: momentum flux
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\boldsymbol{\omega}'
+  name: angular velocity; angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: F4/12-tensors
+- symbol: '\mathbf{L}'
+  name: angular momentum
+  dim: M L^2 T^-1
+  unit: kg m^2/s
+  home: F4/12-tensors
+- symbol: 'I_{ij}'
+  name: inertia tensor
+  dim: M L^2
+  unit: kg m^2
+  home: F4/12-tensors
+- symbol: 'I_1'
+  name: principal moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: F4/12-tensors
+- symbol: 'I_{\hat{n}}'
+  name: moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: F4/12-tensors
+- symbol: '\mathbf{t}'
+  name: traction on a cut
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\sigma_\mathrm{n}'
+  name: normal stress
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\tau'
+  name: shear stress
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\sigma_0'
+  name: stress of a bar pulled along its axis
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\sigma_{ij}'
+  name: stress tensor
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\sigma_\pm'
+  name: principal stress
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/12-tensors
+- symbol: '\mathbf{q}'
+  name: heat flux density
+  dim: M T^-3
+  unit: W/m^2
+  home: F4/12-tensors
+- symbol: 'k_{ij}'
+  name: thermal conductivity
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: F4/12-tensors
+- symbol: 'k_\parallel'
+  name: thermal conductivity along the axis of a crystal
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: F4/12-tensors
+- symbol: 'k_\perp'
+  name: thermal conductivity across the axis of a crystal
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: F4/12-tensors
+- symbol: '\varepsilon_{ij}'
+  name: relative permittivity tensor
+  dim: 1
+  unit: 1
+  home: F4/12-tensors
+- symbol: '\alpha_{ij}'
+  name: polarizability of a molecule
+  dim: M^-1 T^4 I^2
+  unit: C m^2/V
+  home: F4/12-tensors
+# F4 chapter 13, The calculus of variations
+- symbol: 'y(x)'
+  name: depth of a track below the start
+  dim: L
+  unit: m
+  home: F4/13-variations
+- symbol: 'L[y]'
+  name: length
+  dim: L
+  unit: m
+  home: F4/13-variations
+- symbol: 'z(x)'
+  name: height
+  dim: L
+  unit: m
+  home: F4/13-variations
+- symbol: '\mu'
+  name: mass per unit length
+  dim: M L^-1
+  unit: kg/m
+  home: F4/13-variations
+- symbol: 'U[z]'
+  name: potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F4/13-variations
+- symbol: 'T[y]'
+  name: time
+  dim: T
+  unit: s
+  home: F4/13-variations
+- symbol: 'a'
+  name: sag of a trial track or constant of a catenary
+  dim: L
+  unit: m
+  home: F4/13-variations
+- symbol: 'Z'
+  name: height of a chain above a shifted level
+  dim: L
+  unit: m
+  home: F4/13-variations
+- symbol: '\theta_1'
+  name: angle of a ray from the normal in the first medium
+  dim: 1
+  unit: rad
+  home: F4/13-variations
+- symbol: '\theta_2'
+  name: angle of a ray from the normal in the second medium
+  dim: 1
+  unit: rad
+  home: F4/13-variations
+- symbol: '\alpha'
+  name: angle of a ray from the horizontal
+  dim: 1
+  unit: rad
+  home: F4/13-variations
+- symbol: 'S[\theta]'
+  name: action of a path
+  dim: M L^2 T^-1
+  unit: J s
+  home: F4/13-variations
+- symbol: 'L'
+  name: Lagrangian of a system
+  dim: M L^2 T^-2
+  unit: J
+  home: F4/13-variations
 - symbol: \varepsilon
   name: emissivity of a surface
   dim: 1
