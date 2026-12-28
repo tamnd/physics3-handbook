@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/09-spin-one-half/solutions.md
-source_hash: "fde0ae08"
+source_hash: "d95a0119"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:spn-field
-1. $\qty{28.0}{GHz/T} \times \qty{0.34}{T} = \qty{9.53}{GHz}$, một vi sóng.
+1. $\qty{28.0}{GHz/T} \times \qty{0.34}{T} = \qty{9.52}{GHz}$, một vi sóng.
 2. Nó không chuyển động chút nào. Đây là một trạng thái có một năng lượng xác định, và nó chỉ có một kim.
 3. Các tốc độ quay là $\qty{28.0}{GHz/T}$ và $\qty{42.6}{MHz/T}$, nên electron quay nhanh gấp khoảng 660 lần. Hai giá trị $\gamma$ trái dấu, nên chúng quay ngược chiều nhau.
 :::
@@ -253,7 +253,7 @@ Hãy viết $\lvert{+z}\rangle$ qua hai trạng thái dọc theo $x$. Nhân mộ
 
 (c) Tỉ số $\Delta E/k_\mathrm{B}T$ là $2{,}0 \times 10^{-5}$, nên số proton ở mức trên bằng $1 - 2{,}0 \times 10^{-5}$ nhân với số ở mức dưới. Mỗi mức chứa khoảng nửa triệu proton. Phần chênh lệch là nửa triệu nhân với $2{,}0 \times 10^{-5}$, tức là khoảng 10.
 
-(d) Một gam của cơ thể chứa khoảng $10^{22}$ proton góp vào tín hiệu. Mười trong mỗi triệu proton làm thành $10^{17}$ proton trong một gam. Mômen từ của chúng cộng lại cho một tín hiệu mà một cuộn dây thu được.
+(d) Nước chiếm khoảng 60 phần trăm cơ thể. Vậy nước trong một gam của cơ thể chứa khoảng $4 \times 10^{22}$ proton. Mười trong mỗi triệu proton làm thành $4 \times 10^{17}$ proton trong một gam. Mômen từ của chúng cộng lại cho một tín hiệu mà một cuộn dây thu được.
 :::
 
 ::: answer exr:spn-bl

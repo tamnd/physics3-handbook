@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:spn-field
-1. $\qty{28.0}{GHz/T} \times \qty{0.34}{T} = \qty{9.53}{GHz}$, a microwave.
+1. $\qty{28.0}{GHz/T} \times \qty{0.34}{T} = \qty{9.52}{GHz}$, a microwave.
 2. It does not move at all. This is a state with one sharp energy, and it has only one hand.
 3. The rates are $\qty{28.0}{GHz/T}$ and $\qty{42.6}{MHz/T}$, so the electron is about 660 times faster. The signs of $\gamma$ are opposite, so the two turn in opposite senses.
 :::
@@ -249,7 +249,7 @@ Write $\lvert{+z}\rangle$ with the two states along $x$. Multiply one of them by
 
 (c) The ratio $\Delta E/k_\mathrm{B}T$ is $2.0 \times 10^{-5}$, so the upper level has the share $1 - 2.0 \times 10^{-5}$ of the lower one. Each level holds about half a million protons. The difference is half a million times $2.0 \times 10^{-5}$, which is about 10.
 
-(d) A gram of the body holds about $10^{22}$ protons that count. Ten of each million make $10^{17}$ in a gram. Together their moments give a signal that a coil can receive.
+(d) The body is about 60 percent water. A gram of it holds about $4 \times 10^{22}$ protons in its water. Ten of each million make $4 \times 10^{17}$ in a gram. Together their moments give a signal that a coil can receive.
 :::
 
 ::: answer exr:spn-bl

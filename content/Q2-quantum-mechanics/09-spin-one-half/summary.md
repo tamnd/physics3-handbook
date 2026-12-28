@@ -19,7 +19,7 @@ title: Summary
 - A beam turns by the angle $|\gamma|B\ell/v$ in a piece of field (@eq:spn-angle). In this way you can bring a spin into any direction without losing an atom.
 - After one full turn the direction is back and the state has the factor $-1$. After two full turns the state is back too (@eq:spn-full-turn). Two parts of one neutron wave showed it (@eq:spn-paths, @fig:spn-two-periods).
 - Two spins one half have four states: three with the total spin 1 (@eq:spn-triplet) and one with the total spin 0 (@eq:spn-singlet).
-- In the singlet the pair has a sharp state, and none of the two spins has one of its own. Along each axis one half and one half come out. Along equal axes the two results are always opposite (@eq:spn-pairs).
+- In the singlet the pair has a sharp state, and neither of the two spins has one of its own. Along each axis one half and one half come out. Along equal axes the two results are always opposite (@eq:spn-pairs).
 - An atom with spin has two wave functions, one for each result along $z$ (@eq:spn-two-waves). A magnet with a gradient pushes them apart and joins the spin to the place (@eq:spn-joined-state).
 - The sure answer along $x$ is lost when the two functions no longer fit together (@eq:spn-overlap). Exact joining brings it back, unless something has taken note of the path (@eq:spn-trace).
 - A belt with an even number of twists can become flat without a turn of its ends. With an odd number it cannot (@tbl:spn-belt).
