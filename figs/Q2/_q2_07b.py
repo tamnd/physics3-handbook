@@ -134,7 +134,7 @@ class Ball:
     def line(self, places, **kw):
         """A line through the places (theta, phi), only where you can see it."""
         part = []
-        for t, f in list(places) + [None]:
+        for t, f in [*places, (0, None)]:
             v = direction(t, f) if f is not None else None
             if v is not None and self.front(v) > 0:
                 part.append(self.page(v))

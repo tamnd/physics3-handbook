@@ -25,7 +25,7 @@ def population(*panels):
         g = ph.Frame(p, (-0.6, 9.6), (0, 0.5), box=(0, 0, 3.8, 3.2))
         g.axes("", "", "", "", xticks=[0, 3, 6, 9], yticks=[0, 0.25, 0.5], yticklabels=["0", "25", "50"], over=(0.3, 0.3), grid=False)
         p.label((4.1, 0), "l", pos="above", size="footnotesize", gap=3)
-        p.text((0, 3.5), "part (%)", pos="right", size="footnotesize", gap=4)
+        p.text((0, 3.5), r"part (\%)", pos="right", size="footnotesize", gap=4)
         for l in range(10):
             y = part(l, temp)
             p.path([g(l - 0.36, 0), g(l + 0.36, 0), g(l + 0.36, y), g(l - 0.36, y)], color="accent", width=style.CTRL, closed=True, fill="accent!35", layer=1)
