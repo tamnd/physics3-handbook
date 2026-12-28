@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: góc của một vật treo"
 source: content/F5-computational-physics/03-roots-and-minima/06-rts-pendulum-lab.md
-source_hash: "ff8c6e7d"
+source_hash: "ec97a5f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,10 @@ Một vật nặng treo trên một sợi dây. Một sợi dây thứ hai vắt
 4. Nâng $m$ lên một chút rồi để nó tự dừng từ phía trên, sau đó đẩy nó một chút rồi để nó tự dừng từ phía dưới. Đọc góc mỗi lần. Nếu hai số đọc khác nhau thì ròng rọc có ma sát; hãy lấy trung bình của chúng.
 5. Lặp lại các bước 3 và 4 với năm vật kéo.
 6. Tính các góc dự đoán bằng `HangAngle`, rồi so sánh chúng với các số đọc của bạn và với $\arctan(M/m)$.
+
+::: safety
+Giữ mọi quả nặng dưới 300 g, và đặt bộ dụng cụ phía trên mặt bàn hoặc một chiếc khăn, không phía trên bàn chân. Cố định chắc ròng rọc hoặc thanh tròn bằng kẹp hay băng dính trước khi treo quả nặng lên. Dùng sợi dây chịu được ít nhất 2 kg. Nếu dùng chai nước, hãy vặn chặt nắp và để chai xa điện thoại và ổ điện.
+:::
 :::
 
 ## Điều kiện cân bằng
@@ -43,7 +47,7 @@ Bình phương hai vế sẽ cho một phương trình bậc bốn theo $\sin\th
 // small pulley at the height of O, a distance d from it, and carries a weight
 // of mass mm. The torques about O balance when
 //
-//    m sin θ · s(θ) = mm · d cos θ,   s(θ) = √(d² - 2dl sin θ + l²),
+// m sin θ · s(θ) = mm · d cos θ,   s(θ) = √(d² - 2dl sin θ + l²),
 //
 // with s the length of string from the weight to the pulley. For d ≠ l the
 // two sides differ in sign at θ = 0 and θ = π/2, and Safe finds the root

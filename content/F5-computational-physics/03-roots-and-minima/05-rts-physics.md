@@ -80,7 +80,7 @@ The left side of @eq:rts-l1 is negative at $r_\mathrm{H}/2$ and positive at $2r_
 // mu = m/(M + m). It is the root in (0, 1) of the balance of the two pulls
 // and the centrifugal force in the frame that turns with the bodies,
 //
-//    (1-mu)/(1-r)² - mu/r² - (1-mu-r) = 0,
+// (1-mu)/(1-r)² - mu/r² - (1-mu-r) = 0,
 //
 // found by Safe in the bracket [(mu/3)^(1/3)/2, 2(mu/3)^(1/3)] for mu < 0.01.
 func L1(mu float64) (float64, int, error) {

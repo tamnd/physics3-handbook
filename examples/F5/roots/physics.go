@@ -33,7 +33,7 @@ func WienX() (float64, int) {
 // mu = m/(M + m). It is the root in (0, 1) of the balance of the two pulls
 // and the centrifugal force in the frame that turns with the bodies,
 //
-//	(1-mu)/(1-r)² - mu/r² - (1-mu-r) = 0,
+// (1-mu)/(1-r)² - mu/r² - (1-mu-r) = 0,
 //
 // found by Safe in the bracket [(mu/3)^(1/3)/2, 2(mu/3)^(1/3)] for mu < 0.01.
 func L1(mu float64) (float64, int, error) {
@@ -82,7 +82,7 @@ func WellLevels(z0 float64) []float64 {
 // small pulley at the height of O, a distance d from it, and carries a weight
 // of mass mm. The torques about O balance when
 //
-//	m sin θ · s(θ) = mm · d cos θ,   s(θ) = √(d² - 2dl sin θ + l²),
+// m sin θ · s(θ) = mm · d cos θ,   s(θ) = √(d² - 2dl sin θ + l²),
 //
 // with s the length of string from the weight to the pulley. For d ≠ l the
 // two sides differ in sign at θ = 0 and θ = π/2, and Safe finds the root

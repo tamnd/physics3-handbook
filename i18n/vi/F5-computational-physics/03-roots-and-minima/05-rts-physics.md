@@ -1,7 +1,7 @@
 ---
 title: Nghiệm trong vật lí
 source: content/F5-computational-physics/03-roots-and-minima/05-rts-physics.md
-source_hash: "b994be45"
+source_hash: "c4404afa"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Vế trái của @eq:rts-l1 âm tại $r_\mathrm{H}/2$ và dương tại $2r_\ma
 // mu = m/(M + m). It is the root in (0, 1) of the balance of the two pulls
 // and the centrifugal force in the frame that turns with the bodies,
 //
-//    (1-mu)/(1-r)² - mu/r² - (1-mu-r) = 0,
+// (1-mu)/(1-r)² - mu/r² - (1-mu-r) = 0,
 //
 // found by Safe in the bracket [(mu/3)^(1/3)/2, 2(mu/3)^(1/3)] for mu < 0.01.
 func L1(mu float64) (float64, int, error) {

@@ -17,6 +17,10 @@ A weight hangs on a string. A second string pulls it sideways, over a pulley, wi
 4. Lift $m$ a little and let it settle from above, then push it a little and let it settle from below. Read the angle each time. A difference between the two readings shows friction in the pulley; take their mean.
 5. Repeat steps 3 and 4 for the five pulling weights.
 6. Compute the predicted angles with `HangAngle`, and compare them with your readings and with $\arctan(M/m)$.
+
+::: safety
+Keep every weight under 300 g, and set the kit up over a table or a towel, not over your feet. Fix the pulley or the rod firmly, with a clamp or tape, before you hang a weight on it. Use a string that holds at least 2 kg. If you use bottles of water, close them tightly and keep them away from phones and sockets.
+:::
 :::
 
 ## The balance
@@ -39,7 +43,7 @@ Squaring would give an equation of degree four in $\sin\theta$, so a root finder
 // small pulley at the height of O, a distance d from it, and carries a weight
 // of mass mm. The torques about O balance when
 //
-//    m sin θ · s(θ) = mm · d cos θ,   s(θ) = √(d² - 2dl sin θ + l²),
+// m sin θ · s(θ) = mm · d cos θ,   s(θ) = √(d² - 2dl sin θ + l²),
 //
 // with s the length of string from the weight to the pulley. For d ≠ l the
 // two sides differ in sign at θ = 0 and θ = π/2, and Safe finds the root
