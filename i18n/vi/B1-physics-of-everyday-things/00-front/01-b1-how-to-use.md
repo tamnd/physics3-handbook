@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/B1-physics-of-everyday-things/00-front/01-b1-how-to-use.md
-source_hash: "e49492a9"
+source_hash: "4c8333e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Mười hai hiện tượng của cuốn sách, mỗi chương một hiện tư�
 
 ## Các bài thực hành và bộ dụng cụ
 
-Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài sân hoặc trong công viên, với một chiếc điện thoại và những thứ bạn đã có hoặc mua được với ít tiền. Điện thoại chạy ứng dụng miễn phí phyphox, đọc gia tốc, chuyển động quay, âm thanh, phổ của âm thanh và, trên một số điện thoại, áp suất không khí. Một phần mềm theo dõi video miễn phí, như chương trình Tracker hoặc một ứng dụng điện thoại, cho vị trí của một quả bóng trong mỗi khung hình của một video. Ngoài điện thoại, gian bếp và chiếc xe đạp, bộ dụng cụ giá khoảng 80 đô la Mỹ năm 2026. Nếu bạn không có một món, mỗi bài thực hành nêu một bộ dữ liệu hoặc các số đọc mô phỏng để bạn dùng thay. @fig:b1-kit-map cho thấy chương nào dùng món nào.
+Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài sân hoặc trong công viên, với một chiếc điện thoại và những thứ bạn đã có hoặc mua được với ít tiền. Điện thoại chạy ứng dụng miễn phí phyphox, đọc gia tốc, chuyển động quay, âm thanh, phổ của âm thanh và, trên một số điện thoại, áp suất không khí. Một phần mềm theo dõi video miễn phí, như chương trình Tracker hoặc một ứng dụng điện thoại, cho vị trí của một quả bóng trong mỗi khung hình của một video. Ngoài điện thoại, gian bếp và chiếc xe đạp, bộ dụng cụ giá khoảng 90 đô la Mỹ năm 2026. Nếu bạn không có một món, mỗi bài thực hành nêu một bộ dữ liệu hoặc các số đọc mô phỏng để bạn dùng thay. @fig:b1-kit-map cho thấy chương nào dùng món nào.
 
 | Món | Chương | Giá khoảng (đô la Mỹ) |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài s
 | Một kẹp điện thoại và một chân máy nhỏ | 1, 3, 5, 8, 10 | 10 |
 | Một thước dây 5 m, một thước mét, dây, băng dính | 1, 2, 3, 5, 9, 12 | 5 |
 | Sáu quả bóng: một quả bóng bãi biển hoặc một quả bóng nhựa nhẹ, một quả bóng tennis, một quả bóng bàn, một quả bóng squash, một quả bóng siêu nảy, một quả bóng rổ | 1, 3 | 15 |
-| Một cân nhà bếp đọc tới 1 g, cân được tới 5 kg | 4, 6, 9 | 10 |
+| Một cân nhà bếp đọc tới 1 g, cân được tới 6 kg, và một cân nhỏ đọc tới 0,1 g | 1, 6, 7, 9, 12 | 20 |
 | Một nhiệt kế que nhà bếp đọc tới 0,1 °C | 6, 7 | 10 |
 | Một ấm đun nước, một nồi có nắp, một lò vi sóng có đĩa xoay, một thanh sô-cô-la, trứng | 6, 7 | gian bếp của bạn |
 | Nước đá, muối ăn, một lọ thủy tinh | 7 | 0 |
