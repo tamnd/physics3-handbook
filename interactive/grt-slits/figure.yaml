@@ -22,7 +22,7 @@ inputs:
   - key: r
     label:
       en: "Width of a slit over the period, <var>a</var>/<var>d</var>"
-      vi: "Bề rộng khe chia cho chu kì, <var>a</var>/<var>d</var>"
+      vi: "Độ rộng khe chia cho chu kì, <var>a</var>/<var>d</var>"
     min: 0.1
     max: 1
     step: 0.01
@@ -74,7 +74,7 @@ readout:
     digits: 3
 say:
   one:
-    en: "One slit alone has no array factor, so the pattern is its envelope. Add slits, and the light gathers into orders at whole values of u."
+    en: "One slit by itself has no array factor, so the pattern is its envelope. Add slits, and the light gathers into orders at whole values of u."
     vi: "Một khe đơn lẻ không có thừa số mạng, nên ảnh nhiễu xạ chính là đường bao của khe. Thêm khe, ánh sáng sẽ dồn vào các bậc tại những giá trị nguyên của u."
   touch:
     en: "The slits touch, a = d, so the grating is one wide slit. Every order but 0 falls on a zero of the envelope and is missing. Only the order 0 is left."
