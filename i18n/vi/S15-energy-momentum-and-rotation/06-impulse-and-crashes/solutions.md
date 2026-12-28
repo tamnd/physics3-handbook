@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/solutions.md
-source_hash: "e391936e"
+source_hash: "c89d4f5d"
 translator: agent
 reviewed_by: ""
 ---

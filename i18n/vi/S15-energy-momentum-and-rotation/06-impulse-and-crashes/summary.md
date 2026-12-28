@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/summary.md
-source_hash: "7bb1be4d"
+source_hash: "df09bc85"
 translator: agent
 reviewed_by: ""
 ---

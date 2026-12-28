@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về xung lượng
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/06-imp-misconceptions.md
-source_hash: "00000000"
+source_hash: "ce8e0e32"
 translator: agent
 reviewed_by: ""
 ---

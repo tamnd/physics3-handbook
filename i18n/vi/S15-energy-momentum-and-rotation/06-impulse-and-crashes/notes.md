@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/notes.md
-source_hash: "c36dbfa1"
+source_hash: "e055d56f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bắt và đánh bóng
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/04-imp-sport.md
-source_hash: "00000000"
+source_hash: "edec0a11"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: thả rơi điện thoại có lót"
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/05-imp-drop-lab.md
-source_hash: "00000000"
+source_hash: "f5000b33"
 translator: agent
 reviewed_by: ""
 ---

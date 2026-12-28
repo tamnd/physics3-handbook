@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/exercises.md
-source_hash: "942dd3d1"
+source_hash: "39636871"
 translator: agent
 reviewed_by: ""
 ---
