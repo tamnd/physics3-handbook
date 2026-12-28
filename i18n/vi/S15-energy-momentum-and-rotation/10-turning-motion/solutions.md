@@ -207,7 +207,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:rot-offset
-(a) Mọi số đọc đều tăng thêm cùng một lượng, nên hệ số góc giữ nguyên. (b) Muộn hơn \qty{0.25}{s}, tại \qty{21.25}{s}. (c) 7,19 vòng, nhiều quá khoảng 2,5 phần trăm. (d) Chúng nằm ngang ở \qty{0.05}{rad/s}, không phải ở không.
+(a) Mọi số đọc đều tăng thêm cùng một lượng, nên độ dốc giữ nguyên. (b) Muộn hơn \qty{0.25}{s}, tại \qty{21.25}{s}. (c) 7,19 vòng, nhiều quá khoảng 2,5 phần trăm. (d) Chúng nằm ngang ở \qty{0.05}{rad/s}, không phải ở không.
 :::
 
 ::: hint exr:rot-offset
@@ -215,7 +215,7 @@ Viết mỗi số đọc thô bằng số đọc thật cộng \qty{0.05}{rad/s}
 :::
 
 ::: solution exr:rot-offset
-(a) Các số đọc thật tuân theo $\omega = \omega_0 + \alpha t$. Mỗi số đọc thô bằng $\omega_0 + \alpha t + \qty{0.05}{rad/s}$. Đây là một đường thẳng có cùng hệ số góc $\alpha$, với giá trị lúc đầu là $\omega_0 + \qty{0.05}{rad/s}$. Vì vậy phép khớp cho cùng giá trị $\alpha = \qty{-0.200}{rad/s^2}$.
+(a) Các số đọc thật tuân theo $\omega = \omega_0 + \alpha t$. Mỗi số đọc thô bằng $\omega_0 + \alpha t + \qty{0.05}{rad/s}$. Đây là một đường thẳng có cùng độ dốc $\alpha$, với giá trị lúc đầu là $\omega_0 + \qty{0.05}{rad/s}$. Vì vậy phép khớp cho cùng giá trị $\alpha = \qty{-0.200}{rad/s^2}$.
 
 (b) Đường thẳng mới bắt đầu ở \qty{4.25}{rad/s}. Nó về tới không tại $t = \qty{4.25}{rad/s}/\qty{0.200}{rad/s^2} = \qty{21.25}{s}$. Đường thẳng thật về tới không tại \qty{21.0}{s}. Chênh lệch là $\qty{0.05}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.25}{s}$, bằng độ lệch chia cho độ lớn của $\alpha$.
 

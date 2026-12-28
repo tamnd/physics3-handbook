@@ -75,7 +75,7 @@ Một máy hát đĩa được đặt ở 45 rpm, và nó quay cùng chiều kim
 :::
 
 ::: exercise exr:rot-offset (Quên trừ độ lệch) {level=3 kind=derivation}
-Một học sinh làm bài thực hành ở @sec:rot-gyroscope-lab với điện thoại có độ lệch \qty{0.05}{rad/s}, và quên trừ nó đi. Hãy dùng đường thẳng của mục đó, với $\omega_0 = \qty{4.20}{rad/s}$ và $\alpha = \qty{-0.200}{rad/s^2}$. (a) Chứng minh rằng hệ số góc của đường thẳng, và do đó $\alpha$, không đổi. (b) Chứng minh rằng bây giờ đường thẳng về tới không muộn hơn, một khoảng bằng độ lệch chia cho độ lớn của $\alpha$. Tìm thời điểm dừng mới. (c) Tìm góc quay từ diện tích dưới đường thẳng mới, theo vòng, và so sánh với 7,02 vòng của mục đó. (d) Cho biết các số đọc thô cho thấy gì sau thời điểm dừng thật.
+Một học sinh làm bài thực hành ở @sec:rot-gyroscope-lab với điện thoại có độ lệch \qty{0.05}{rad/s}, và quên trừ nó đi. Hãy dùng đường thẳng của mục đó, với $\omega_0 = \qty{4.20}{rad/s}$ và $\alpha = \qty{-0.200}{rad/s^2}$. (a) Chứng minh rằng độ dốc của đường thẳng, và do đó $\alpha$, không đổi. (b) Chứng minh rằng bây giờ đường thẳng về tới không muộn hơn, một khoảng bằng độ lệch chia cho độ lớn của $\alpha$. Tìm thời điểm dừng mới. (c) Tìm góc quay từ diện tích dưới đường thẳng mới, theo vòng, và so sánh với 7,02 vòng của mục đó. (d) Cho biết các số đọc thô cho thấy gì sau thời điểm dừng thật.
 :::
 
 ## Quan niệm sai

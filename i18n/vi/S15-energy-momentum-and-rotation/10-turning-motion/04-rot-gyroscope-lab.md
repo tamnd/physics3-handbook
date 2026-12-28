@@ -19,7 +19,7 @@ Một con quay hồi chuyển thông thường đo được tới \qty{2000}{°/
 ## Bài thực hành
 
 ::: lab lab:rot-gyroscope (Điện thoại trên bàn xoay) {kind=home kit=phone}
-*Mục tiêu.* Đo vận tốc góc của bàn xoay khi nó tự chậm dần. Tìm $\alpha$ từ hệ số góc của đồ thị $\omega$ theo thời gian.
+*Mục tiêu.* Đo vận tốc góc của bàn xoay khi nó tự chậm dần. Tìm $\alpha$ từ độ dốc của đồ thị $\omega$ theo thời gian.
 
 *Dụng cụ.* Một mâm xoay, hoặc một ghế xoay văn phòng. Một điện thoại có cài phyphox, và băng dính giấy. Một đồng hồ bấm giờ trên điện thoại thứ hai hoặc đồng hồ đeo tay, và một mẩu băng dính ngắn làm vạch. Một máy hát đĩa chạy ở $33\frac13$ hoặc 45 rpm, nếu bạn có, để kiểm tra.
 
@@ -62,7 +62,7 @@ Các số đọc trong mục này là số đọc mô phỏng: máy tính đã t
 Một đường thẳng khớp với cả mười số đọc, lệch không quá \qty{0.06}{rad/s}, @fig:rot-lab-plot. Hệ số góc của nó là $\alpha = \qty{-0.200}{rad/s^2}$, và nó bắt đầu ở $\omega_0 = \qty{4.20}{rad/s}$. Đường thẳng về tới không tại $t = \qty{4.20}{rad/s}/\qty{0.200}{rad/s^2} = \qty{21.0}{s}$. Theo @eq:rot-theta-mean, bàn xoay quay được $\frac{1}{2} \times \qty{4.20}{rad/s} \times \qty{21.0}{s} = \qty{44.1}{rad}$, tức 7,02 vòng. Học sinh mô phỏng đã đếm được 7 vòng.
 
 ::: figure fig:rot-lab-plot {fig=s15-10-lab-plot width=0.9}
-Các số đọc mô phỏng của @tbl:rot-lab-readings, với đường thẳng khớp với chúng. Đường thẳng về tới không ở \qty{21.0}{s}. Hãy nhìn hệ số góc của đường thẳng: nó bằng $\alpha = \qty{-0.200}{rad/s^2}$.
+Các số đọc mô phỏng của @tbl:rot-lab-readings, với đường thẳng khớp với chúng. Đường thẳng về tới không ở \qty{21.0}{s}. Hãy nhìn độ dốc của đường thẳng: nó bằng $\alpha = \qty{-0.200}{rad/s^2}$.
 :::
 
 Trong lần kiểm tra mô phỏng, điện thoại trên máy hát đĩa đọc được trung bình \qty{-3.47}{rad/s} ở $33\frac13$ rpm. Hai mươi vòng mất \qty{36.2}{s}, và $2\pi \times 20/\qty{36.2}{s} = \qty{3.47}{rad/s}$.
