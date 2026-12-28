@@ -8046,6 +8046,10 @@ symbols:
     macro: 'p_y'
     meaning: 'the momentum along the width of a slit'
     volume: Q1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the components of a momentum along the $x$ and $y$ axes, in kg m/s'
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -11285,11 +11289,6 @@ symbols:
     macro: "K'"
     meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
     concept: inelastic-collision-s15
-    volume: S15
-  - latex: 'p_y'
-    macro: 'p_y'
-    meaning: 'the components of a momentum along the $x$ and $y$ axes, in kg m/s'
-    concept: conservation-of-momentum-s15
     volume: S15
   - latex: 'v_{1x}'
     macro: 'v_{1x}'
