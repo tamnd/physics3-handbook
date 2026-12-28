@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.46pt" height="196.17pt" viewBox="0 0 252.46 196.17">
 <!-- figure e2-04-esp32 from figs/E2/e2-04-esp32.py, function esp32; fig:trn-esp32 -->
-<metadata id="m3-figure">{"name": "e2-04-esp32", "source": "figs/E2/e2-04-esp32.py", "function": "esp32", "labels": ["fig:trn-esp32"], "sha256": "8c616834a7e86f468875a154a8a57f9bf09cb0d1b7ff8745e2b029b4c387f57a", "sidecar": "2c81afa03fa9abee413310ee5992b55ef19d67b9937329e78ff7eb48a9601d09", "alt": "A circuit. On the left, a box marked ESP32 has a pin at 3.3 volts. The pin leads through a resistor of 220 ohms to the gate of an n-channel MOSFET, a 2N7000. From the gate a resistor of 100 kilohms goes down to the ground. The source goes down to the ground. The drain goes up, with an arrow of 9.7 milliamperes, through a red LED that points down and a resistor of 330 ohms, to a terminal at plus 5.0 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-esp32", "source": "figs/E2/e2-04-esp32.py", "function": "esp32", "labels": ["fig:trn-esp32"], "sha256": "7728276d1d11c6d4721a9628b8b28650fc968fa6247985b7e5e07117b1538055", "sidecar": "2c81afa03fa9abee413310ee5992b55ef19d67b9937329e78ff7eb48a9601d09", "alt": "A circuit. On the left, a box marked ESP32 has a pin at 3.3 volts. The pin leads through a resistor of 220 ohms to the gate of an n-channel MOSFET, a 2N7000. From the gate a resistor of 100 kilohms goes down to the ground. The source goes down to the ground. The drain goes up, with an arrow of 9.7 milliamperes, through a red LED that points down and a resistor of 330 ohms, to a terminal at plus 5.0 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -140,13 +140,13 @@
 <path fill="#1f2328" d="M 126.84 129.86 C 126.84 128.87 126.05 128.07 125.06 128.07 C 124.07 128.07 123.27 128.87 123.27 129.86 C 123.27 130.84 124.07 131.64 125.06 131.64 C 126.05 131.64 126.84 130.84 126.84 129.86 Z M 126.84 129.86 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 187.69 -6.21 C 187.69 -5.11 186.8 -4.22 185.7 -4.22 C 184.6 -4.22 183.71 -5.11 183.71 -6.21 C 183.71 -7.31 184.6 -8.2 185.7 -8.2 C 186.8 -8.2 187.69 -7.31 187.69 -6.21 Z M 187.69 -6.21 " transform="matrix(0.996, 0, 0, -0.996, -2.528, 0.771)"/>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="188.761" y="106.314"/>
+<use xlink:href="#glyph-0-0" x="169.447" y="99.314"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-1" x="188.761" y="144.068"/>
+<use xlink:href="#glyph-0-1" x="189.044" y="151.068"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="151.216" y="121.7"/>
+<use xlink:href="#glyph-0-2" x="144.357" y="124.636"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="15.948" y="132.184"/>
