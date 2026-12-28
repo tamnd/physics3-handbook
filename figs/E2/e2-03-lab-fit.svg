@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.64pt" height="149.65pt" viewBox="0 0 293.64 149.65">
 <!-- figure e2-03-lab-fit from figs/E2/e2-03-lab-fit.py, function lab_fit_fig; fig:dio-lab-fit -->
-<metadata id="m3-figure">{"name": "e2-03-lab-fit", "source": "figs/E2/e2-03-lab-fit.py", "function": "lab_fit_fig", "labels": ["fig:dio-lab-fit"], "sha256": "98b00cde0e0deebafc1f08b75f8139fa63ca1701da5eb0a5eb831482bccaf65d", "alt": "A graph of current on a logarithmic scale, from 1 microampere to 10 milliamperes, against the voltage of the diode, from 0.2 to 1.8 volts. Seven filled dots for the small silicon diode lie on a straight line from 3 microamperes at 0.31 volts to 2 milliamperes at 0.65 volts, marked n equals 2.04. Seven open dots for the red LED lie on a second straight line, nearly parallel to the first, from 3 microamperes at 1.37 volts to 1.5 milliamperes at 1.68 volts, marked n equals 1.89. The two lines are about 1.05 volts apart."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-lab-fit", "source": "figs/E2/e2-03-lab-fit.py", "function": "lab_fit_fig", "labels": ["fig:dio-lab-fit"], "sha256": "0275176005a17406a5c8663127102e60ccefd56a2dc0fe973d2c70f24d81af9d", "alt": "A graph of current on a logarithmic scale, from 1 microampere to 10 milliamperes, against the voltage of the diode, from 0.2 to 1.8 volts. Seven filled dots for the small silicon diode lie on a straight line from 3 microamperes at 0.31 volts to 2 milliamperes at 0.65 volts, marked n equals 2.04. Seven open dots for the red LED lie on a second straight line, nearly parallel to the first, from 3 microamperes at 1.37 volts to 1.5 milliamperes at 1.68 volts, marked n equals 1.89. The two lines are about 1.05 volts apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -272,6 +272,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="39.037" y="11.143"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 78.83 47.03 L 50.79 47.03 C 50.24 47.03 49.79 47.48 49.79 48.03 L 49.79 54.9 C 49.79 55.45 50.24 55.89 50.79 55.89 L 78.83 55.89 C 79.38 55.89 79.83 55.45 79.83 54.9 L 79.83 48.03 C 79.83 47.48 79.38 47.03 78.83 47.03 Z M 78.83 47.03 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-1" x="51.285" y="54.311"/>
 <use xlink:href="#glyph-4-2" x="55.444" y="54.311"/>
@@ -280,6 +281,7 @@
 <use xlink:href="#glyph-4-3" x="70.016" y="54.311"/>
 <use xlink:href="#glyph-4-4" x="74.176" y="54.311"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 98.21 92.62 L 67.79 92.62 C 67.24 92.62 66.79 93.06 66.79 93.61 L 66.79 100.15 C 66.79 100.7 67.24 101.14 67.79 101.14 L 98.21 101.14 C 98.75 101.14 99.2 100.7 99.2 100.15 L 99.2 93.61 C 99.2 93.06 98.75 92.62 98.21 92.62 Z M 98.21 92.62 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="68.282" y="99.564"/>
 </g>
@@ -292,6 +294,7 @@
 <use xlink:href="#glyph-2-8" x="89.385" y="99.564"/>
 <use xlink:href="#glyph-2-9" x="93.544" y="99.564"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 218.34 46.79 L 187.29 46.79 C 186.74 46.79 186.3 47.23 186.3 47.79 L 186.3 55.14 C 186.3 55.69 186.74 56.13 187.29 56.13 L 218.34 56.13 C 218.89 56.13 219.34 55.69 219.34 55.14 L 219.34 47.79 C 219.34 47.23 218.89 46.79 218.34 46.79 Z M 218.34 46.79 "/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-4-5" x="187.787" y="54.525"/>
 </g>
@@ -306,6 +309,7 @@
 <use xlink:href="#glyph-4-9" x="206.591" y="54.525"/>
 <use xlink:href="#glyph-4-10" x="211.573" y="54.525"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 239.55 92.61 L 209.13 92.61 C 208.58 92.61 208.14 93.05 208.14 93.6 L 208.14 100.16 C 208.14 100.71 208.58 101.15 209.13 101.15 L 239.55 101.15 C 240.1 101.15 240.55 100.71 240.55 100.16 L 240.55 93.6 C 240.55 93.05 240.1 92.61 239.55 92.61 Z M 239.55 92.61 "/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-4" x="209.629" y="99.555"/>
 </g>

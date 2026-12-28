@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.64pt" height="150.62pt" viewBox="0 0 293.64 150.62">
 <!-- figure e2-03-lab-fit from figs/E2/e2-03-lab-fit.py, function lab_fit_fig; fig:dio-lab-fit -->
-<metadata id="m3-figure">{"name": "e2-03-lab-fit", "source": "figs/E2/e2-03-lab-fit.py", "function": "lab_fit_fig", "labels": ["fig:dio-lab-fit"], "sha256": "98b00cde0e0deebafc1f08b75f8139fa63ca1701da5eb0a5eb831482bccaf65d", "sidecar": "4c6f41b3e019fa86d011e55a02021cbfde8e576baece0c0c1e73c74319d92f13", "alt": "A graph of current on a logarithmic scale, from 1 microampere to 10 milliamperes, against the voltage of the diode, from 0.2 to 1.8 volts. Seven filled dots for the small silicon diode lie on a straight line from 3 microamperes at 0.31 volts to 2 milliamperes at 0.65 volts, marked n equals 2.04. Seven open dots for the red LED lie on a second straight line, nearly parallel to the first, from 3 microamperes at 1.37 volts to 1.5 milliamperes at 1.68 volts, marked n equals 1.89. The two lines are about 1.05 volts apart."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-lab-fit", "source": "figs/E2/e2-03-lab-fit.py", "function": "lab_fit_fig", "labels": ["fig:dio-lab-fit"], "sha256": "0275176005a17406a5c8663127102e60ccefd56a2dc0fe973d2c70f24d81af9d", "sidecar": "4c6f41b3e019fa86d011e55a02021cbfde8e576baece0c0c1e73c74319d92f13", "alt": "A graph of current on a logarithmic scale, from 1 microampere to 10 milliamperes, against the voltage of the diode, from 0.2 to 1.8 volts. Seven filled dots for the small silicon diode lie on a straight line from 3 microamperes at 0.31 volts to 2 milliamperes at 0.65 volts, marked n equals 2.04. Seven open dots for the red LED lie on a second straight line, nearly parallel to the first, from 3 microamperes at 1.37 volts to 1.5 milliamperes at 1.68 volts, marked n equals 1.89. The two lines are about 1.05 volts apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -269,6 +269,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="39.057" y="11.139"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 78.84 47.02 L 50.8 47.02 C 50.26 47.02 49.81 47.46 49.81 48.02 L 49.81 54.88 C 49.81 55.43 50.26 55.88 50.8 55.88 L 78.84 55.88 C 79.39 55.88 79.84 55.43 79.84 54.88 L 79.84 48.02 C 79.84 47.46 79.39 47.02 78.84 47.02 Z M 78.84 47.02 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-1" x="51.302" y="54.298"/>
 <use xlink:href="#glyph-4-2" x="55.461" y="54.298"/>
@@ -277,6 +278,7 @@
 <use xlink:href="#glyph-4-3" x="70.03" y="54.298"/>
 <use xlink:href="#glyph-4-4" x="74.189" y="54.298"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 98.21 92.05 L 67.8 92.05 C 67.25 92.05 66.8 92.49 66.8 93.04 L 66.8 100.68 C 66.8 101.23 67.25 101.67 67.8 101.67 L 98.21 101.67 C 98.77 101.67 99.21 101.23 99.21 100.68 L 99.21 93.04 C 99.21 92.49 98.77 92.05 98.21 92.05 Z M 98.21 92.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="68.297" y="98.993"/>
 </g>
@@ -289,6 +291,7 @@
 <use xlink:href="#glyph-2-8" x="89.395" y="98.993"/>
 <use xlink:href="#glyph-2-9" x="93.554" y="98.993"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 218.33 46.78 L 190.09 46.78 C 189.54 46.78 189.1 47.22 189.1 47.77 L 189.1 55.12 C 189.1 55.68 189.54 56.12 190.09 56.12 L 218.33 56.12 C 218.88 56.12 219.32 55.68 219.32 55.12 L 219.32 47.77 C 219.32 47.22 218.88 46.78 218.33 46.78 Z M 218.33 46.78 "/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-4-5" x="190.588" y="54.513"/>
 <use xlink:href="#glyph-4-6" x="195.311" y="54.513"/>
@@ -298,6 +301,7 @@
 <use xlink:href="#glyph-4-8" x="208.798" y="54.513"/>
 <use xlink:href="#glyph-4-9" x="213.323" y="54.513"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 239.54 92.05 L 209.12 92.05 C 208.57 92.05 208.13 92.49 208.13 93.04 L 208.13 100.68 C 208.13 101.23 208.57 101.67 209.12 101.67 L 239.54 101.67 C 240.09 101.67 240.53 101.23 240.53 100.68 L 240.53 93.04 C 240.53 92.49 240.09 92.05 239.54 92.05 Z M 239.54 92.05 "/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-4" x="209.618" y="98.993"/>
 </g>
