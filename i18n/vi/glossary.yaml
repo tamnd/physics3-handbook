@@ -3798,6 +3798,21 @@ entries:
     home: R1
     source: university textbooks
     note: the mass of a body is its rest energy divided by c^2, m = E_0/c^2
+  - en: invariant mass
+    vi: khối lượng bất biến
+    home: R1
+    source: university textbooks
+    note: of a system of particles, from the norm of the total four-momentum; the same in every frame and conserved, and at least the sum of the masses
+  - en: two-body decay
+    vi: phân rã hai hạt
+    home: R1
+    source: university textbooks
+    note: a decay into exactly two particles, whose energies are fixed in the rest frame of the parent
+  - en: threshold energy
+    vi: năng lượng ngưỡng
+    home: R1
+    source: university textbooks
+    note: the least kinetic energy of the moving particle for which a reaction on a target at rest can happen
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
