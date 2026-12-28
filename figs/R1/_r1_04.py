@@ -2,7 +2,7 @@
 
 - The boost of the chapter: beta = 0.6, so gamma = 1.25 and beta gamma = 0.75.
 - The flash of ex:lrt-flash and fig:lrt-flash: x = 1200 m and t = 10.0 us on the Earth. The rocket has moved on to
-  vt = 1798.7 m, and in its frame the flash is at x' = -748 m and t' = 9.50 us (eq:lrt-boost). There the Earth has
+  vt = 1799 m (1798.7 m with c = 299.79 m/us, as in the text), and in its frame the flash is at x' = -748 m and t' = 9.50 us (eq:lrt-boost). There the Earth has
   moved back to -1708 m, and the lamp is 1200/1.25 = 960 m from the Earth. Both frames agree on
   c^2 t^2 - x^2 = 7.55e6 m^2 (eq:lrt-invariant).
 - The light rays of fig:lrt-light-rays: an event on each light ray is scaled by gamma(1 - beta) = 0.5 and
@@ -40,7 +40,7 @@ CT_P, X_P = boost(BETA, C * T_F, X_F)
 T_P = CT_P / C
 X_ROCKET = BETA * C * T_F         # m, where the rocket is in the frame of the Earth at the flash
 X_EARTH = -BETA * C * T_P         # m, where the Earth is in the frame of the rocket at the flash
-assert round(X_ROCKET, 1) == 1798.7 and round(X_P) == -748 and round(T_P * 1e6, 2) == 9.50
+assert round(X_ROCKET) == 1799 and round(X_P) == -748 and round(T_P * 1e6, 2) == 9.50
 assert round(X_EARTH) == -1708 and abs(X_P - X_EARTH - X_F / G) < 1e-9
 assert round(((C * T_F) ** 2 - X_F ** 2) / 1e6, 2) == 7.55
 assert abs(CT_P ** 2 - X_P ** 2 - ((C * T_F) ** 2 - X_F ** 2)) < 1e-3
