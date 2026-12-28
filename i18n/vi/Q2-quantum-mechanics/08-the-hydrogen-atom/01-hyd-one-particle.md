@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nguyên tử hiđrô có một electron và một proton. Cả hai đều nhỏ và cả hai đều chuyển động được. Vậy hàm sóng có sáu biến: ba cho vị trí của electron và ba cho vị trí của proton. Trông thật vô vọng. Nhưng bạn đã gặp nỗi khổ này trong cơ học. Ở đó Mặt Trời và một hành tinh trở thành một vật chuyển động quanh một tâm cố định. Cách ấy cũng dùng được cho sóng, và nó chính xác tuyệt đối.
 
-## Chỗ của nguyên tử và khoảng cách bên trong nó
+## Vị trí của nguyên tử và khoảng cách bên trong nó
 
 Thay cho hai vị trí, ta hãy dùng hai đại lượng khác. Một là khối tâm, nó cho biết nguyên tử ở đâu. Hai là mũi tên từ proton đến electron, nó cho biết bên trong nguyên tử ra sao, @fig:hyd-two-particles.
 
