@@ -6,6 +6,6 @@ sims: []
 data: [water-properties]
 sources: [ussa1976, west1983, lemmon2026, wagner2002, bosch2021bmp280, staacks2018, pascal1648, clapeyron1834, clausius1850, haynes2016, bodnar1993, papin1681, blagden1788]
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/chapter.yaml
-source_hash: "7a2a5672"
+source_hash: "fe1f13d2"
 translator: agent
 reviewed_by: ""
