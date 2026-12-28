@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/B1-physics-of-everyday-things/00-front/01-b1-how-to-use.md
-source_hash: "871d030d"
+source_hash: "6873e54f"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,13 +31,13 @@ Khi học xong cuốn sách, bạn có thể:
 - tìm điểm sương và độ cao của chân mây từ một trạm thời tiết mà bạn tự làm tại nhà;
 - giải thích cách một vùng biến dạng và một chiếc mũ bảo hiểm làm giảm lực lên cơ thể, và ước lượng quãng đường dừng của một chiếc ô tô.
 
-Mười hai phép đo này hợp lại là cột mốc của cuốn sách. Bài kiểm tra cột mốc ở cuối sách đặt chúng trên một trang, mỗi phép đo với bài thực hành của nó, mô hình của nó và kết quả với thanh sai số (@sec:b1-milestone-check).
+Mười hai phép đo này hợp lại là cột mốc của cuốn sách. Bài kiểm tra cột mốc ở cuối sách đặt chúng cạnh nhau trong một bảng, mỗi phép đo với bài thực hành của nó, mô hình của nó và kết quả với thanh sai số (@sec:b1-milestone-check).
 
 ## Cuốn sách dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất đại học đã học xong một khóa cơ học đầu tiên. Sách cũng dành cho người lớn tự học, và cho các giáo viên muốn có những ví dụ từ đời sống cho một khóa học vật lí. Sách đứng sau M1 Cơ học, và là một cuốn tự chọn: không cuốn nào sau nó cần đến nó. Một người đọc thích cuốn sách này có thể đọc tiếp M2 Dao động và sóng, T1 Vật lí nhiệt và B2 Vật lí năng lượng và môi trường.
+Cuốn sách dành cho sinh viên năm thứ nhất đại học đã học xong một khoá cơ học đầu tiên. Sách cũng dành cho người lớn tự học, và cho các giáo viên muốn có những ví dụ từ đời sống cho một khoá học vật lí. Sách đứng sau M1 Cơ học, và là một cuốn tự chọn: không cuốn nào sau nó cần đến nó. Một người đọc thích cuốn sách này có thể đọc tiếp M2 Dao động và sóng, T1 Vật lí nhiệt và B2 Vật lí năng lượng và môi trường.
 
-Bạn cần M1: giản đồ lực, chuyển động ném, lực cản, công, năng lượng và công suất, xung lượng và động lượng, và chuyển động lăn. Bạn cũng cần toán ở trường phổ thông: lũy thừa, hàm mũ và logarit, sin và tang, phép khớp đường thẳng và đồ thị trên trục log-log. Math 3.0 dạy những điều này trong S15 Đa thức, S18 Hàm mũ và logarit, S19 Lượng giác và S22 Thống kê, và N1 Giải tích cho đạo hàm và tích phân. Bạn không cần M2, T1 hay E1. Một chương có thể dùng một kết quả từ một trong các cuốn đó, như một sóng dừng, một nhiệt hóa hơi hay sự khúc xạ ánh sáng. Khi đó chương nêu kết quả trong một đoạn văn cùng các điều kiện của nó, và nêu tên cuốn sách suy ra nó. Hãy làm bài kiểm tra @sec:b1-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu mục của M1 hoặc cuốn của Math 3.0 dạy kĩ năng đó.
+Bạn cần M1: giản đồ lực, chuyển động ném, lực cản, công, năng lượng và công suất, xung lượng và động lượng, và chuyển động lăn. Bạn cũng cần toán ở trường phổ thông: lũy thừa, hàm mũ và logarit, sin và tang, phép khớp đường thẳng và đồ thị trên trục log-log. Math 3.0 dạy những điều này trong S15 Đa thức, S18 Hàm mũ và logarit, S19 Lượng giác và S22 Thống kê, và N1 Giải tích cho đạo hàm và tích phân. Bạn không cần M2, T1 hay E1. Một chương có thể dùng một kết quả từ một trong các cuốn đó, như một sóng dừng, một nhiệt hoá hơi hay sự khúc xạ ánh sáng. Khi đó chương nêu kết quả trong một đoạn văn cùng các điều kiện của nó, và nêu tên cuốn sách suy ra nó. Hãy làm bài kiểm tra @sec:b1-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu mục của M1 hoặc cuốn của Math 3.0 dạy kĩ năng đó.
 
 ## Cuốn sách lấy gì từ M1
 
@@ -88,7 +88,7 @@ Mười hai hiện tượng của cuốn sách, mỗi chương một hiện tư�
 | 4 | Cơ thể sinh ra nhiệt | nhịp tim và công của một bài thử bước bậc | công suất trao đổi chất và hiệu suất của cơ |
 | 5 | Xe đạp nghiêng khi rẽ | độ nghiêng và góc lái của một chiếc xe đạp không người lái | độ nghiêng khi rẽ và chiếc xe đạp tự cân bằng |
 | 6 | Trứng chín từ ngoài vào trong | bán kính phần chín sau một thời gian định trước | sự dẫn nhiệt: thời gian tăng theo bình phương kích thước |
-| 7 | Nước sôi dưới 100 °C trên núi | nhiệt độ sôi và áp suất không khí | áp suất hơi bão hòa của nước |
+| 7 | Nước sôi dưới 100 °C trên núi | nhiệt độ sôi và áp suất không khí | áp suất hơi bão hoà của nước |
 | 8 | Nước dâng lên trong một ống hẹp | độ dâng của nước trong ống hút và giữa hai tấm kính | sức căng bề mặt và góc tiếp xúc |
 | 9 | Dây đàn căng hơn thì kêu cao hơn | cao độ theo lực căng | sóng trên dây và các mode của dây |
 | 10 | Cầu vồng có một góc | góc của cầu vồng từ một cốc nước và từ một vòi phun nước | sự khúc xạ và phản xạ trong một giọt nước |
@@ -97,7 +97,7 @@ Mười hai hiện tượng của cuốn sách, mỗi chương một hiện tư�
 
 ## Các bài thực hành và bộ dụng cụ
 
-Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài sân hoặc trong công viên, với một chiếc điện thoại và những thứ bạn đã có hoặc mua được với ít tiền. Điện thoại chạy ứng dụng miễn phí phyphox, đọc gia tốc, chuyển động quay, âm thanh, phổ của âm thanh và, trên một số điện thoại, áp suất không khí. Một phần mềm theo dõi video miễn phí, như chương trình Tracker hoặc một ứng dụng điện thoại, cho vị trí của một quả bóng trong mỗi khung hình của một video. Ngoài điện thoại, gian bếp và chiếc xe đạp, bộ dụng cụ giá khoảng 80 đô la Mỹ năm 2026. Nếu bạn không có một món, mỗi bài thực hành nêu một bộ dữ liệu hoặc các số đọc mô phỏng để bạn dùng thay. @fig:b1-kit-map cho thấy chương nào dùng món nào.
+Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài sân hoặc trong công viên, với một chiếc điện thoại và những thứ bạn đã có hoặc mua được với ít tiền. Điện thoại chạy ứng dụng miễn phí phyphox, đọc gia tốc, chuyển động quay, âm thanh, phổ của âm thanh và, trên một số điện thoại, áp suất không khí. Một phần mềm theo dõi video miễn phí, như chương trình Tracker hoặc một ứng dụng điện thoại, cho vị trí của một quả bóng trong mỗi khung hình của một video. Ngoài điện thoại, gian bếp và chiếc xe đạp, bộ dụng cụ giá khoảng 90 đô la Mỹ năm 2026. Nếu bạn không có một món, mỗi bài thực hành nêu một bộ dữ liệu hoặc các số đọc mô phỏng để bạn dùng thay. @fig:b1-kit-map cho thấy chương nào dùng món nào.
 
 | Món | Chương | Giá khoảng (đô la Mỹ) |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Bạn làm phần lớn các bài thực hành tại nhà, trong bếp, ngoài s
 | Một kẹp điện thoại và một chân máy nhỏ | 1, 3, 5, 8, 10 | 10 |
 | Một thước dây 5 m, một thước mét, dây, băng dính | 1, 2, 3, 5, 9, 12 | 5 |
 | Sáu quả bóng: một quả bóng bãi biển hoặc một quả bóng nhựa nhẹ, một quả bóng tennis, một quả bóng bàn, một quả bóng squash, một quả bóng siêu nảy, một quả bóng rổ | 1, 3 | 15 |
-| Một cân nhà bếp đọc tới 1 g, cân được tới 5 kg | 4, 6, 9 | 10 |
+| Một cân nhà bếp đọc tới 1 g, cân được tới 6 kg, và một cân nhỏ đọc tới 0,1 g | 1, 6, 7, 9, 12 | 20 |
 | Một nhiệt kế que nhà bếp đọc tới 0,1 °C | 6, 7 | 10 |
 | Một ấm đun nước, một nồi có nắp, một lò vi sóng có đĩa xoay, một thanh sô-cô-la, trứng | 6, 7 | gian bếp của bạn |
 | Nước đá, muối ăn, một lọ thủy tinh | 7 | 0 |
@@ -171,4 +171,4 @@ Bạn có thể đọc cuốn sách theo thứ tự. Bốn lộ trình dưới �
 - Thể thao: các Chương 1 đến 5.
 - Nhà bếp: các Chương 6 đến 8.
 - Âm thanh, ánh sáng và thời tiết: các Chương 6, 7, 9, 10 và 11. Chương 11 dùng áp suất hơi của Chương 7, và Chương 7 dùng dòng nhiệt và nhiệt dung của Chương 6.
-- Một khóa học một học kì: các Chương 1, 3, 6, 7, 10 và 12, mỗi loại một hiện tượng.
+- Một khoá học một học kì: các Chương 1, 3, 6, 7, 10 và 12, mỗi loại một hiện tượng.

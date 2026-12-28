@@ -27,7 +27,7 @@ When you finish the book, you can:
 - find the dew point and the height of the cloud base from a weather station that you build at home;
 - explain how a crumple zone and a helmet decrease the force on a body, and estimate the stopping distance of a car.
 
-The twelve measurements together are the milestone of the book. The milestone check at the end of the book puts them on one page, each with its lab, its model and its result with the error bar (@sec:b1-milestone-check).
+The twelve measurements together are the milestone of the book. The milestone check at the end of the book puts them side by side in one table, each with its lab, its model and its result with the error bar (@sec:b1-milestone-check).
 
 ## Who this book is for
 
@@ -93,7 +93,7 @@ The twelve effects of the book, one for each chapter. Each drawing shows what yo
 
 ## The labs and the kit
 
-You do most labs at home, in the kitchen, in a yard or in a park, with a phone and things that you have or can buy for little money. The phone runs the free app phyphox, which reads the acceleration, the rotation, the sound, the spectrum of a sound and, on some phones, the air pressure. A free video tracker, such as the program Tracker or a phone app, gives the positions of a ball in each frame of a video. The kit costs about 80 US dollars in 2026 besides the phone, the kitchen and the bicycle. If you do not have an item, each lab names a data set or simulated readings that you can use instead. @fig:b1-kit-map shows which chapter uses which item.
+You do most labs at home, in the kitchen, in a yard or in a park, with a phone and things that you have or can buy for little money. The phone runs the free app phyphox, which reads the acceleration, the rotation, the sound, the spectrum of a sound and, on some phones, the air pressure. A free video tracker, such as the program Tracker or a phone app, gives the positions of a ball in each frame of a video. The kit costs about 90 US dollars in 2026 besides the phone, the kitchen and the bicycle. If you do not have an item, each lab names a data set or simulated readings that you can use instead. @fig:b1-kit-map shows which chapter uses which item.
 
 | Item | Chapters | About (US dollars) |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ You do most labs at home, in the kitchen, in a yard or in a park, with a phone a
 | A phone clamp and a small tripod | 1, 3, 5, 8, 10 | 10 |
 | A tape measure of 5 m, a metre rule, string, tape | 1, 2, 3, 5, 9, 12 | 5 |
 | Six balls: a beach ball or a light plastic ball, a tennis ball, a ping-pong ball, a squash ball, a superball, a basketball | 1, 3 | 15 |
-| A kitchen scale that reads to 1 g, up to 5 kg | 4, 6, 9 | 10 |
+| A kitchen scale that reads to 1 g, up to 6 kg, and a small scale that reads to 0.1 g | 1, 6, 7, 9, 12 | 20 |
 | A kitchen probe thermometer that reads to 0.1 °C | 6, 7 | 10 |
 | A kettle, a pot with a lid, a microwave oven with its turntable, a bar of chocolate, eggs | 6, 7 | your own kitchen |
 | Ice, table salt, a glass jar | 7 | 0 |

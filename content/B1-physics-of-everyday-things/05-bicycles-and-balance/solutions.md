@@ -92,7 +92,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-wet-bend
-(a) By @eq:bik-min-radius with $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0.45 \times \const{g} \times \qty{12}{m} = \qty{52.96}{m^2/s^2}$, so $v = \qty{7.28}{m/s}$, which is $\qty{26.2}{km/h}$.
+(a) By @eq:bik-min-radius with $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0.45 \times \const{g} \times \qty{12}{m} = \qty{52.97}{m^2/s^2}$, so $v = \qty{7.28}{m/s}$, which is $\qty{26.2}{km/h}$.
 
 (b) At the limit, $\tan\phi = \mu_s = 0.45$ by @eq:bik-lean-limit, so $\phi = 24.2°$.
 
@@ -114,7 +114,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-velodrome
-(a) The bicycle stands at right angles to the track when $\phi = \beta$. By @eq:bik-lean, $v^2 = \const{g}R\tan\beta = \const{g} \times \qty{25}{m} \times 0.9004 = \qty{220.7}{m^2/s^2}$, so $v = \qty{14.86}{m/s}$, which is $\qty{53.5}{km/h}$. At this speed the force of the track is at right angles to its surface. No friction is needed, as on the banked curve of @eq:banked-curve.
+(a) The bicycle stands at right angles to the track when $\phi = \beta$. By @eq:bik-lean, $v^2 = \const{g}R\tan\beta = \const{g} \times \qty{25}{m} \times 0.9004 = \qty{220.8}{m^2/s^2}$, so $v = \qty{14.86}{m/s}$, which is $\qty{53.5}{km/h}$. At this speed the force of the track is at right angles to its surface. No friction is needed, as on the banked curve of @eq:banked-curve.
 
 (b) $v = \qty{40}{km/h} = \qty{11.11}{m/s}$ and $v^2 = \qty{123.5}{m^2/s^2}$. Then $\tan\phi = \qty{123.5}{m^2/s^2}/(\const{g} \times \qty{25}{m}) = 0.504$, and $\phi = 26.7°$. @eq:bik-lean holds on the banked track too. It uses only the total force of the ground, which must point along the bicycle to the centre of mass.
 
@@ -122,11 +122,11 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: answer exr:bik-rider-lean
-(a) See the hint. (b) $\phi_\mathrm{b} = 36.4°$. (c) About $12°$, in the other direction.
+(a) See the hint. (b) $\phi_\mathrm{b} = 36.4°$. (c) About $13°$, in the other direction.
 :::
 
 ::: hint exr:bik-rider-lean
-(a) Find the horizontal distance of the combined centre of mass from the contact line, and its height. Each is a mean of the two bodies, weighted by their masses. (b) Multiply out and use the formula for $\sin(a - b)$ to get $m_\mathrm{b}h_\mathrm{b}\sin(\phi_\mathrm{b} - \phi) = m_\mathrm{r}h_\mathrm{r}\sin(\phi - \phi_\mathrm{r})$. Here $m_\mathrm{r}h_\mathrm{r}/(m_\mathrm{b}h_\mathrm{b}) = 81.6/6.6 = 12.36$ and $\sin 1.5° = 0.02618$. (c) For small differences, $\sin x \approx x$.
+(a) Find the horizontal distance of the combined centre of mass from the contact line, and its height. Each is a mean of the two bodies, weighted by their masses. (b) Multiply out and use the formula for $\sin(a - b)$ to get $m_\mathrm{b}h_\mathrm{b}\sin(\phi_\mathrm{b} - \phi) = m_\mathrm{r}h_\mathrm{r}\sin(\phi - \phi_\mathrm{r})$. Here $m_\mathrm{r}h_\mathrm{r}/(m_\mathrm{b}h_\mathrm{b}) = 81.6/6.6 = 12.36$ and $\sin 1.5° = 0.02618$. (c) Differentiate the equation of (b) with $\phi$ held fixed: $\cos(\phi_\mathrm{b} - \phi)\,\mathrm{d}\phi_\mathrm{b} = -12.36\cos(\phi - \phi_\mathrm{r})\,\mathrm{d}\phi_\mathrm{r}$. The angle $\phi_\mathrm{b} - \phi$ is not small.
 :::
 
 ::: answer exr:bik-wide-tyre

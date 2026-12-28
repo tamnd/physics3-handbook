@@ -37,7 +37,7 @@ reviewed_by: ""
 
 - **Thử bóng.** Các tổ chức điều hành mỗi môn thể thao thử bóng bằng các phép thử thả rơi và các phép thử bóp trước khi một quả bóng được phép dùng trong thi đấu. Các nhà sản xuất bóng điều chỉnh cao su và áp suất để một quả bóng đạt yêu cầu ở nhiệt độ thi đấu.
 - **Gậy và vợt.** Các nhà sản xuất vợt và gậy đặt khối lượng vào khung vợt hay thân gậy để dịch tâm va chạm và các nút về phía vùng mà người chơi đánh. Một số cây vợt có bộ giảm chấn trên dây để loại bỏ dao động.
-- **Tiếp xúc và va đập.** Các kĩ sư dùng mô hình lò xo và bộ giảm chấn và định luật Hertz cho các va đập trong máy móc và trong việc đóng gói hàng hóa. Các mô phỏng máy tính của nhiều hạt, như cát hay viên thuốc trong một máy trộn, cũng dùng chúng.
+- **Tiếp xúc và va đập.** Các kĩ sư dùng mô hình lò xo và bộ giảm chấn và định luật Hertz cho các va đập trong máy móc và trong việc đóng gói hàng hoá. Các mô phỏng máy tính của nhiều hạt, như cát hay viên thuốc trong một máy trộn, cũng dùng chúng.
 - **Mặt sàn thể thao.** Sàn thi đấu và đường chạy được thử bằng cách thả một khối nặng và một quả bóng lên chúng, và độ nảy cho biết sàn trả lại bao nhiêu năng lượng.
 
 ## Thảo luận

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/solutions.md
-source_hash: "5a2b2695"
+source_hash: "ad005a48"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Thay $C_\mathrm{L} = k r\omega/v$ vào @eq:kck-curve-radius. Với (c), lấy t�
 :::
 
 ::: solution exr:kck-wall-height
-(a) Với $t = x/v_x$, $z = x\tan\theta - g x^2/(2v_x^2) = Tx - ux^2$. (b) Qua hàng rào, $9{,}15\,T - 83{,}72\,u \ge 2{,}0$, và dưới xà ngang, $25\,T - 625\,u \le 2{,}44$, với các độ dài tính bằng mét. Nhân bất đẳng thức thứ nhất với $25/9{,}15$: $25\,T \ge 5{,}464 + 228{,}8\,u$. Cả hai chỉ đúng khi $5{,}464 + 228{,}8\,u \le 2{,}44 + 625\,u$, nên $u \ge \qty{7.633e-3}{m^{-1}}$. Khi đó $v_x^2 = g/(2u) \le \qty{642.4}{m^2/s^2}$, và $v_x \le \qty{25.3}{m/s}$. (c) Ở $v_x$ lớn nhất cả hai điều kiện đều là đẳng thức: $u = \qty{7.633e-3}{m^{-1}}$ và $T = (2{,}0 + 83{,}72\,u)/9{,}15 = 0{,}2884$, nên $\theta = \qty{16.1}{°}$ và $v_0 = v_x/\cos\theta = \qty{26.4}{m/s}$. Quả bóng tới vạch cầu môn sau $\qty{25}{m}/(\qty{25.3}{m/s}) = \qty{0.99}{s}$. (d) Ở đây $T = 0{,}2867$ và $v_x = \qty{28.84}{m/s}$, nên $u = \qty{5.896e-3}{m^{-1}}$. Ở hàng rào $z = \qty{2.624}{m} - \qty{0.494}{m} = \qty{2.13}{m}$, và ở vạch cầu môn $z = \qty{7.169}{m} - \qty{3.685}{m} = \qty{3.48}{m}$, trên xà ngang. Khi không có không khí, một cú sút nhanh qua được hàng rào thì cũng đi trên xà ngang. Lực cản làm quả bóng chậm lại sau hàng rào và làm đường đi của nó cong xuống. Vì vậy khi có không khí, cú sút với $\qty{25}{m/s}$ của @sec:kck-sports đi qua trong một dải góc nâng rộng hơn khoảng 12 lần so với khi không có không khí.
+(a) Với $t = x/v_x$, $z = x\tan\theta - g x^2/(2v_x^2) = Tx - ux^2$. (b) Qua hàng rào, $9{,}15\,T - 83{,}72\,u \ge 2{,}0$, và dưới xà ngang, $25\,T - 625\,u \le 2{,}44$, với các độ dài tính bằng mét. Nhân bất đẳng thức thứ nhất với $25/9{,}15$: $25\,T \ge 5{,}464 + 228{,}8\,u$. Cả hai chỉ đúng khi $5{,}464 + 228{,}8\,u \le 2{,}44 + 625\,u$, nên $u \ge \qty{7.633e-3}{m^{-1}}$. Khi đó $v_x^2 = g/(2u) \le \qty{642.6}{m^2/s^2}$, và $v_x \le \qty{25.3}{m/s}$. (c) Ở $v_x$ lớn nhất cả hai điều kiện đều là đẳng thức: $u = \qty{7.633e-3}{m^{-1}}$ và $T = (2{,}0 + 83{,}72\,u)/9{,}15 = 0{,}2884$, nên $\theta = \qty{16.1}{°}$ và $v_0 = v_x/\cos\theta = \qty{26.4}{m/s}$. Quả bóng tới vạch cầu môn sau $\qty{25}{m}/(\qty{25.3}{m/s}) = \qty{0.99}{s}$. (d) Ở đây $T = 0{,}2867$ và $v_x = \qty{28.84}{m/s}$, nên $u = \qty{5.896e-3}{m^{-1}}$. Ở hàng rào $z = \qty{2.624}{m} - \qty{0.494}{m} = \qty{2.13}{m}$, và ở vạch cầu môn $z = \qty{7.169}{m} - \qty{3.685}{m} = \qty{3.48}{m}$, trên xà ngang. Khi không có không khí, một cú sút nhanh qua được hàng rào thì cũng đi trên xà ngang. Lực cản làm quả bóng chậm lại sau hàng rào và làm đường đi của nó cong xuống. Vì vậy khi có không khí, cú sút với $\qty{25}{m/s}$ của @sec:kck-sports đi qua trong một dải góc nâng rộng hơn khoảng 12 lần so với khi không có không khí.
 :::
 
 ::: answer exr:kck-net-clear

@@ -6128,6 +6128,11 @@ entries:
     home: M3
     source: university textbooks
     note: the sum of each rate times its momentum, less the Lagrangian; kept when time is missing from the Lagrangian
+  - en: Noether's theorem
+    vi: định lí Noether
+    home: M3
+    source: university textbooks
+    note: a continuous family of changes that leaves the Lagrangian unchanged up to a total derivative keeps a quantity
   - en: virtual work
     vi: công ảo
     home: M3

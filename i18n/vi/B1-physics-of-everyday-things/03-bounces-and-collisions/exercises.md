@@ -79,7 +79,7 @@ Một cây vợt mô hình có khối lượng $\qty{0.34}{kg}$ và khối tâm 
 :::
 
 ::: exercise exr:bnc-bat-percussion (Một cây gậy có đầu nặng) {level=2 kind=computation}
-Mô hình hóa một cây gậy gỗ dài $\qty{0.84}{m}$ như một thanh đồng chất $\qty{0.60}{kg}$ và một khối lượng điểm $\qty{0.30}{kg}$ ở $\qty{0.70}{m}$ từ núm cán, tức đầu mút của tay cầm, như trong @fig:bnc-exr-bat. Một người chơi cầm nó ở $\qty{0.15}{m}$ từ núm cán. (a) Tìm khối tâm và mômen quán tính quanh bàn tay. (b) Tìm tâm va chạm bằng @eq:bnc-percussion. Nó cách đầu thân gậy bao xa? (c) So sánh nó với nút mà Cross đã tìm thấy trong @sec:bnc-bats-and-rackets.
+Mô hình hoá một cây gậy gỗ dài $\qty{0.84}{m}$ như một thanh đồng chất $\qty{0.60}{kg}$ và một khối lượng điểm $\qty{0.30}{kg}$ ở $\qty{0.70}{m}$ từ núm cán, tức đầu mút của tay cầm, như trong @fig:bnc-exr-bat. Một người chơi cầm nó ở $\qty{0.15}{m}$ từ núm cán. (a) Tìm khối tâm và mômen quán tính quanh bàn tay. (b) Tìm tâm va chạm bằng @eq:bnc-percussion. Nó cách đầu thân gậy bao xa? (c) So sánh nó với nút mà Cross đã tìm thấy trong @sec:bnc-bats-and-rackets.
 :::
 
 ::: figure fig:bnc-exr-bat {fig=b1-03-exr-bat width=0.8}

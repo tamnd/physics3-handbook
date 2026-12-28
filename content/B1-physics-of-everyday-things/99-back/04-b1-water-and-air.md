@@ -2,7 +2,7 @@
 title: Water and air
 ---
 
-Water and air come into almost every chapter of this book. This page gathers the values that the chapters use, with the chapters that use them and the source of each. The values hold at $\qty{20}{°C}$ and $\const{atm}$ unless the row says otherwise. Each source states its own uncertainty. For the values here it is at most about 1 percent, well below the errors of a home lab.
+Water and air come into almost every chapter of this book. This part gathers the values that the chapters use, with the chapters that use them and the source of each. The values hold at $\qty{20}{°C}$ and $\const{atm}$ unless the row says otherwise. Each source states its own uncertainty. For the values here it is at most about 1 percent, well below the errors of a home lab.
 
 ## Water
 

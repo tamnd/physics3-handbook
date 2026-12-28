@@ -1,7 +1,7 @@
 ---
 title: Ống và chai
 source: content/B1-physics-of-everyday-things/09-music/03-mus-pipes.md
-source_hash: "9cb22d2d"
+source_hash: "911bd4c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,12 +46,12 @@ $$ f_1 = \frac{v}{2L_\mathrm{eff}} = \frac{\qty{343}{m/s}}{2 \times \qty{0.6114}
 Ống kín có một đầu hở, nên $L_\mathrm{eff} = \qty{0.6057}{m}$, và @eq:mus-closed-pipe cho
 $$ f_1 = \frac{v}{4L_\mathrm{eff}} = \frac{\qty{343}{m/s}}{4 \times \qty{0.6057}{m}} = \qty{142}{Hz} . $$
 
-*Kiểm tra.* Không có hiệu chỉnh, hai nốt sẽ là $\qty{286}{Hz}$ và $\qty{143}{Hz}$. Hiệu chỉnh hạ ống hở 1,9 phần trăm, khoảng một phần ba phím đàn, và người chơi nghe được điều đó. Ống kín thấp hơn ống hở hơn một quãng tám một chút, vì nó chỉ có một đầu cần hiệu chỉnh.
+*Kiểm tra.* Không có hiệu chỉnh, hai nốt sẽ là $\qty{286}{Hz}$ và $\qty{143}{Hz}$. Hiệu chỉnh hạ ống hở 1,9 phần trăm, khoảng một phần ba phím đàn, và người chơi nghe được điều đó. Ống kín thấp hơn ống hở chưa tới một quãng tám, $281/142 = 1{,}98$. Nó chỉ có một đầu cần hiệu chỉnh, nên phần hiệu chỉnh hạ nó ít hơn.
 :::
 
 ## Sáo và clarinet
 
-Một cây sáo hòa nhạc dài khoảng $\qty{0.67}{m}$, và nốt thấp nhất của nó là C4, ở $\qty{262}{Hz}$. Người chơi thổi ngang lỗ thổi, lỗ này hở ra phòng, và đầu xa cũng hở. Vậy cây sáo là một ống hở, và nó có mọi hoạ âm. Một ống hở cùng chiều dài cho $\qty{252}{Hz}$, trong vòng 4 phần trăm của nốt thật. Hình dạng của đầu sáo và của lỗ thổi bù phần còn lại.
+Một cây sáo hoà nhạc dài khoảng $\qty{0.67}{m}$, và nốt thấp nhất của nó là C4, ở $\qty{262}{Hz}$. Người chơi thổi ngang lỗ thổi, lỗ này hở ra phòng, và đầu xa cũng hở. Vậy cây sáo là một ống hở, và nó có mọi hoạ âm. Cho nó lòng ống của @ex:mus-flute, bán kính $\qty{9.5}{mm}$, cùng hai hiệu chỉnh đầu ống. Khi đó một ống hở cùng chiều dài cho $\qty{252}{Hz}$, trong vòng 4 phần trăm của nốt thật. Hình dạng của đầu sáo và của lỗ thổi bù phần còn lại.
 
 Một cây clarinet dài cỡ như vậy, nhưng nốt thấp nhất của nó gần $\qty{147}{Hz}$, thấp hơn cây sáo nhiều. Lưỡi gà ở đầu trên đóng ống trong phần lớn mỗi chu kì, nên clarinet hoạt động như một ống kín một đầu. Các nốt trầm của nó mạnh ở các hoạ âm lẻ và yếu ở các hoạ âm chẵn, như @eq:mus-closed-pipe cho biết. Đó là một phần lí do clarinet nghe rỗng và tối hơn khi đặt cạnh cây sáo.
 

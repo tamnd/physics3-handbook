@@ -9,11 +9,11 @@ reviewed_by: ""
 Ai cũng đã thấy nước sôi và nước đông đặc, nên ai cũng có vài ý nghĩ về chuyện đó. Phần lớn các ý nghĩ ấy dùng tạm được ở mực nước biển và trong một căn bếp ấm, rồi sai khi lên núi hay trong một bát nước đá. Mỗi ô dưới đây nêu một ý nghĩ phổ biến, nói vì sao nó sai và chỉ ra mục giải quyết nó.
 
 ::: misconception mis:bol-always-100 (Nước luôn sôi ở 100 °C)
-"Nước sôi thì ở $\qty{100}{°C}$." Nước sôi khi áp suất hơi bão hòa của nó bằng áp suất phía trên nó (@sec:bol-boiling-point). Ở $\qty{101.325}{kPa}$, điều đó xảy ra ở $\qty{99.97}{°C}$. Trên Phan Xi Păng nó xảy ra ở $\qty{89.5}{°C}$, và trong một nồi áp suất ở Hà Nội thì ở $\qty{120.4}{°C}$ (@sec:bol-pressure-cooker). Ngay ở Hà Nội, nhiệt độ sôi cũng dịch đi vài phần mười kelvin theo thời tiết (@sec:bol-lab).
+"Nước sôi thì ở $\qty{100}{°C}$." Nước sôi khi áp suất hơi bão hoà của nó bằng áp suất phía trên nó (@sec:bol-boiling-point). Ở $\qty{101.325}{kPa}$, điều đó xảy ra ở $\qty{99.97}{°C}$. Trên Phan Xi Păng nó xảy ra ở $\qty{89.5}{°C}$, và trong một nồi áp suất ở Hà Nội thì ở $\qty{120.4}{°C}$ (@sec:bol-pressure-cooker). Ngay ở Hà Nội, nhiệt độ sôi cũng dịch đi vài phần mười kelvin theo thời tiết (@sec:bol-lab).
 :::
 
 ::: misconception mis:bol-air-bubbles (Bọt trong nước sôi là không khí)
-"Các bọt nổi lên trong nồi nước sôi là không khí." Nước lạnh có hòa tan một ít không khí, và những bọt nhỏ đầu tiên trong nồi đang nóng lên đúng là không khí thoát ra. Những bọt to khi nước sôi mạnh là hơi nước. Chúng hình thành ở chỗ $p_\mathrm{s}$ đã đạt tới áp suất trong nước. Chúng còn sinh ra chừng nào lửa còn cháy, rất lâu sau khi không khí đã hết (@sec:bol-boiling-point).
+"Các bọt nổi lên trong nồi nước sôi là không khí." Nước lạnh có hoà tan một ít không khí, và những bọt nhỏ đầu tiên trong nồi đang nóng lên đúng là không khí thoát ra. Những bọt to khi nước sôi mạnh là hơi nước. Chúng hình thành ở chỗ $p_\mathrm{s}$ đã đạt tới áp suất trong nước. Chúng còn sinh ra chừng nào lửa còn cháy, rất lâu sau khi không khí đã hết (@sec:bol-boiling-point).
 :::
 
 ::: misconception mis:bol-steam-hotter (Hơi nước 100 °C không nguy hiểm hơn nước 100 °C)
@@ -21,7 +21,7 @@ Ai cũng đã thấy nước sôi và nước đông đặc, nên ai cũng có v
 :::
 
 ::: misconception mis:bol-squeeze (Nồi áp suất ép cho thức ăn mềm)
-"Áp suất trong nồi đè nát thức ăn, và nhờ thế thức ăn mềm." Áp suất thêm vào khoảng một atmôtphe, bằng áp suất mà không khí ép lên tay bạn suốt cả ngày. Thứ làm thức ăn mềm là nhiệt độ. Nước ở $\qty{120.4}{°C}$ làm nhanh các biến đổi hóa học chậm trong đậu và thịt. Trong mô hình của @sec:bol-pressure-cooker, nó làm chúng nhanh lên khoảng bốn lần.
+"Áp suất trong nồi đè nát thức ăn, và nhờ thế thức ăn mềm." Áp suất thêm vào khoảng một atmôtphe, bằng áp suất mà không khí ép lên tay bạn suốt cả ngày. Thứ làm thức ăn mềm là nhiệt độ. Nước ở $\qty{120.4}{°C}$ làm nhanh các biến đổi hoá học chậm trong đậu và thịt. Trong mô hình của @sec:bol-pressure-cooker, nó làm chúng nhanh lên khoảng bốn lần.
 :::
 
 ::: misconception mis:bol-salt-warm (Muối làm tan nước đá bằng cách làm nó ấm lên)

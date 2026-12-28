@@ -294,7 +294,7 @@ Số nguyên gần nhất là $k = -19$, cho $\qty{440}{Hz} \times 2^{-19/12} = 
 
 (b) Lực căng lớn hơn làm cao độ tăng. Nếu hoạ âm thứ tư đã ở $\qty{438}{Hz}$, nó sẽ dịch về phía âm thoa, và các phách sẽ chậm lại. Chúng nhanh hơn, nên hoạ âm đã ở $\qty{442}{Hz}$, và dây ở $\qty{110.5}{Hz}$.
 
-(c) Theo @eq:mus-fundamental, tần số tỉ lệ với $\sqrt{F_\mathrm{T}}$, nên lực căng tỉ lệ với $f^2$. Lực căng mới bằng $(110{,}00/110{,}5)^2 = 0{,}991$ lần lực căng cũ. Từ $\qty{110.5}{Hz}$, cô phải giảm nó 0,90 phần trăm, và thêm một chút nữa để bù lại lần vặn khóa đầu tiên.
+(c) Theo @eq:mus-fundamental, tần số tỉ lệ với $\sqrt{F_\mathrm{T}}$, nên lực căng tỉ lệ với $f^2$. Lực căng mới bằng $(110{,}00/110{,}5)^2 = 0{,}991$ lần lực căng cũ. Từ $\qty{110.5}{Hz}$, cô phải giảm nó 0,90 phần trăm, và thêm một chút nữa để bù lại lần vặn khoá đầu tiên.
 :::
 
 ::: answer exr:mus-thirds

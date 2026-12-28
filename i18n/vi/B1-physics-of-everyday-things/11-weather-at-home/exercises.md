@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/11-weather-at-home/exercises.md
-source_hash: "e011c735"
+source_hash: "5a5af53e"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Không khí trong mây rời chân mây ở $\qty{1}{km}$ với nhiệt độ b�
 ## Frông và bão
 
 ::: exercise exr:wth-surge-depth (Bề dày của đợt không khí lạnh tháng 1) {level=2 kind=data}
-Trong đợt không khí lạnh tháng 1 năm 2024 (@fig:wth-week), áp suất ở Nội Bài tăng $\qty{21}{hPa}$ trong ba ngày, từ khoảng $\qty{1011}{hPa}$. Nhiệt độ ban đêm giảm $\qty{9}{K}$, xuống $\qty{11}{°C}$. (a) Dùng mô hình của @ex:wth-front-depth để tìm bề dày của lớp không khí lạnh. (b) So sánh với bề dày của frông ngày 19 tháng 3. (c) Ở đây mô hình một lớp cho bề dày quá lớn. Nêu hai điều mà nó bỏ qua.
+Trong đợt không khí lạnh tháng 1 năm 2024 (@fig:wth-week), áp suất ở Nội Bài tăng $\qty{21}{hPa}$ trong ba ngày. Nó đi từ khoảng $\qty{1011}{hPa}$ lúc đáy buổi chiều của thuỷ triều tới $\qty{1032}{hPa}$ gần đỉnh buổi sáng của nó. Khoảng $\qty{4}{hPa}$ của mức tăng là thuỷ triều. Nhiệt độ ban đêm giảm $\qty{9}{K}$, xuống $\qty{11}{°C}$. (a) Dùng mô hình của @ex:wth-front-depth để tìm bề dày của lớp không khí lạnh. (b) So sánh với bề dày của frông ngày 19 tháng 3. (c) Ở đây mô hình một lớp cho bề dày quá lớn. Nêu hai điều mà nó bỏ qua.
 :::
 
 ::: exercise exr:wth-front-slope (Dưới cái nêm) {level=1 kind=computation}

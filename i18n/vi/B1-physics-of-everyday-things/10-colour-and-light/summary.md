@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/10-colour-and-light/summary.md
-source_hash: "c79a9df0"
+source_hash: "575edc87"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,6 @@ reviewed_by: ""
 | $\lambda$ | bước sóng của ánh sáng | @sec:col-light-and-colour |
 | $f$ | tần số của ánh sáng | @sec:col-light-and-colour |
 | $c$ | tốc độ ánh sáng trong không gian trống | @sec:col-light-and-colour |
-| $a$, $b$ | công suất của vạch lục và vạch đỏ của một cặp đồng màu | @sec:col-light-and-colour |
 | $P_\mathrm{s}$ | công suất tán xạ bởi một phân tử | @sec:col-scattering |
 | $P_0$ | công suất của một chùm sáng trước khi đi qua không khí | @sec:col-scattering |
 | $P$ | công suất của một chùm sáng sau khi đi qua không khí, hoặc độ phân cực | @sec:col-scattering |
