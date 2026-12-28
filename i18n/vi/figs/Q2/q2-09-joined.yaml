@@ -1,6 +1,6 @@
 # The labels of figs/Q2/q2-09-joined.py in Vietnamese.
 'detector': 'máy đếm'
-'(a)~one beam blocked': '(a)~một chùm bị chặn'
-'(b)~both beams open': '(b)~cả hai chùm mở'
-'(c)~both open, with a detector': '(c)~cả hai mở, có máy đếm'
+'(a) one beam blocked': '(a) một chùm bị chặn'
+'(b) both beams open': '(b) cả hai chùm mở'
+'(c) both open, with a detector': '(c) cả hai mở, có máy đếm'
 'The same apparatus three times. A beam enters a box marked x and leaves it as an upper and a lower beam. A second box marked x joins them, and one beam goes on to a box marked z. Two bars at the right show the atoms in plus z and minus z. Picture a: a black block stops the lower beam, and the bars are 25 and 25. Picture b: both beams are open, and the bars are 100 and 0. Picture c: a small detector stands beside the lower beam, and the bars are 50 and 50.': 'Cùng một dụng cụ vẽ ba lần. Một chùm đi vào hộp ghi chữ x rồi rời hộp thành một chùm trên và một chùm dưới. Hộp thứ hai ghi chữ x nhập chúng lại, và một chùm đi tiếp đến hộp ghi chữ z. Hai cột ở bên phải cho số nguyên tử ở cộng z và ở trừ z. Hình a: một khối đen chặn chùm dưới, và hai cột là 25 và 25. Hình b: cả hai chùm đều mở, và hai cột là 100 và 0. Hình c: một máy đếm nhỏ đứng cạnh chùm dưới, và hai cột là 50 và 50.'

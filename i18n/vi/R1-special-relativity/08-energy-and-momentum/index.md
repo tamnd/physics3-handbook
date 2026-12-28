@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và động lượng
 source: content/R1-special-relativity/08-energy-and-momentum/index.md
-source_hash: "8d4de264"
+source_hash: "e80e1b27"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năng lượng này đến từ lõi, nơi hiđrô cháy thành heli. Bốn prot
 
 Một nhà máy điện hạt nhân trên Trái Đất cũng làm như vậy ở quy mô nhỏ hơn. Một nhà máy cho công suất điện \qty{1}{GW} phải biến khoảng \qty{3}{GW} nhiệt thành điện, và trong một năm lượng nhiệt đó là $\qty{9.47e16}{J}$. Chia cho $c^2$, ta được \qty{1.05}{kg}: urani và các sản phẩm của nó mất khoảng một kilôgam khối lượng mỗi năm. Hệ thức $E = mc^2$ từ đâu mà ra? Nó nói gì về khối lượng?
 
-Chương này trả lời cả hai câu hỏi bằng các công cụ của những chương trước. Chương tìm động lượng của một vật chuyển động nhanh từ một va chạm được quan sát trong hai hệ quy chiếu, và năng lượng của vật từ công thực hiện để tăng tốc nó. Năng lượng của một vật đứng yên là $mc^2$, và một vật nhận thêm hay mất đi năng lượng thì cũng nhận thêm hay mất đi khối lượng. Năng lượng và động lượng của một hạt gắn với nhau bởi $E^2 = (pc)^2 + (mc^2)^2$, hệ thức này cũng đúng cho các hạt có khối lượng bằng không.
+Chương này trả lời cả hai câu hỏi bằng các công cụ của những chương trước. Chương tìm động lượng của một vật chuyển động nhanh từ một va chạm được quan sát trong hai hệ quy chiếu, và năng lượng của vật từ công thực hiện để tăng tốc nó. Năng lượng của một vật đứng yên là $mc^2$, và một vật nhận thêm hay mất đi năng lượng thì cũng nhận thêm hay mất đi khối lượng. Năng lượng và động lượng của một hạt gắn với nhau bởi $E^2 = (pc)^2 + (mc^2)^2$, hệ thức này cũng đúng cho các hạt có khối lượng bằng không. Sau đó chương kiểm tra năng lượng trên các electron mà Bertozzi cho chạy đua trên một đường dài \qty{8.4}{m}. Chương kết thúc với khối lượng của các hạt nhân, từ đó suy ra năng lượng của phân hạch và nhiệt hạch.
 
 Chương dùng phép biến đổi vận tốc theo phương vuông góc với chuyển động (@eq:lrt-add-across), động lượng bốn chiều (@eq:fvc-four-momentum) và tích các hệ số Lorentz (@eq:fvc-gamma-product).
 
@@ -27,7 +27,10 @@ Sau chương này bạn có thể:
 - suy ra động lượng $\gamma_u m\mathbf{u}$ của một vật nhanh từ một va chạm nhìn từ hai hệ quy chiếu, và chỉ ra rằng động lượng của Newton không được bảo toàn trong cả hai;
 - suy ra động năng $(\gamma_u - 1)\,mc^2$ từ công thực hiện lên một vật, và khai triển nó ở tốc độ thấp;
 - giải thích vì sao một vật đứng yên nhận thêm năng lượng thì có thêm khối lượng, và tính độ thay đổi đó;
-- dùng $E^2 = (pc)^2 + (mc^2)^2$ và $\mathbf{u} = \mathbf{p}c^2/E$ cho các hạt có khối lượng và không có khối lượng.
+- dùng $E^2 = (pc)^2 + (mc^2)^2$ và $\mathbf{u} = \mathbf{p}c^2/E$ cho các hạt có khối lượng và không có khối lượng;
+- so sánh tốc độ của các electron nhanh với dự đoán của Newton và của thuyết tương đối;
+- tính năng lượng của một phản ứng hạt nhân từ khối lượng của các hạt nhân;
+- đọc đường cong năng lượng liên kết riêng từ một bảng khối lượng nguyên tử.
 
 ## Bạn đã sẵn sàng chưa?
 

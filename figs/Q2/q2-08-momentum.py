@@ -55,5 +55,5 @@ def momentum(a, b):
     for q, words in ((1 / math.sqrt(3), "most frequent, 0.58"), (0.738, "median, 0.74"), (1.0, "root of the mean square, 1")):
         b.segment(h(q, 0), h(q, chance(q)), color="muted", width=style.CTRL, dash="dotted")
         b.point(h(q, chance(q)), color="ink", r=1.8)
-        b.text(h(q, chance(q)), words, pos="right", size="footnotesize", gap=5)
+        b.text(h(q, chance(q)), words, pos="above right" if q < 0.6 else "right", size="footnotesize", gap=5)
     b.caption = "the chance"

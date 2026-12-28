@@ -22,6 +22,6 @@ def ex_rows(c):
     g = ph.Frame(c, (0, 180), (0, 1.05), box=(0, 0, 6.2, 3.2))
     g.axes(r"\beta", "P", "deg", "", xticks=[0, 45, 90, 135, 180], yticks=[0, 0.25, 0.5, 0.75, 1], over=(0.12, 0.1))
     for last, dash, x, pos, lab in ((180, "solid", 60, "below", "1"), (90, "dashed", 75, "above right", "2"),
-                                    (0, "solid", 22, "above right", "3")):
+                                    (0, "solid", 30, "right", "3")):
         g.curve(lambda b, last=last: row((0, b, last)), n=120, color="accent" if last == 90 else "ink", dash=dash)
         c.label(g(x, row((0, x, last))), lab, pos=pos, size="footnotesize", gap=4)

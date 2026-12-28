@@ -61,7 +61,7 @@ def ball(a, b):
     for z, name in ((1, "+z"), (-1, "-z")):
         p = flat((0, 0, z))
         a.point(p, color="ink")
-        a.label(p, ket(name), pos="left" if z > 0 else "below", size="footnotesize", gap=5)
+        a.label(p, ket(name), pos="above left" if z > 0 else "below", size="footnotesize", gap=5)
     a.view(-1.6, 1.6, -1.35, 1.5)
     clock(b, (0, 0), S[0], 1.0)
     clock(b, (2.4, 0), S[1], 1.0)

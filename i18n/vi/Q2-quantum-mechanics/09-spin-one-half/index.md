@@ -1,13 +1,13 @@
 ---
 title: Spin một nửa
 source: content/Q2-quantum-mechanics/09-spin-one-half/index.md
-source_hash: "a2489f99"
+source_hash: "bd29c0d9"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: figure fig:spn-opening {fig=q2-09-opening width=1}
-Một neutron trên hai con đường. (a) Một tinh thể tách sóng của mỗi neutron thành hai phần, và một nam châm làm quay spin trên một phần. Sau đó hai phần gặp lại nhau. (b) Số đếm của máy đếm thứ nhất trừ đi số đếm của máy đếm thứ hai, theo từ trường của nam châm, đo năm 1975 [@werner1975]. Các đường đứt nét là những từ trường, theo tính toán, làm neutron quay một vòng và hai vòng.
+Một neutron trên hai con đường. (a) Một tinh thể tách sóng của mỗi neutron thành hai phần, và một nam châm làm quay spin trên một phần. Sau đó hai phần gặp lại nhau. (b) Số đếm của máy đếm thứ nhất trừ đi số đếm của máy đếm thứ hai, theo từ trường của nam châm, đo năm 1975 [@werner1975]. Các đường đứt nét là những từ trường, theo tính toán, làm neutron quay một vòng ($360°$) và hai vòng ($720°$).
 :::
 
 Hãy cầm quyển sách này và xoay nó đủ một vòng, $360°$. Nó trở lại như cũ. Nếu bạn của bạn vừa nhìn đi chỗ khác, thì không có gì cho bạn ấy biết quyển sách đã được xoay. Dường như mọi thứ trên đời đều phải như thế.

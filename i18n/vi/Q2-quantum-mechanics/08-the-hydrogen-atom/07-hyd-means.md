@@ -71,7 +71,7 @@ $$ \langle1/\rho^2\rangle = \frac{2}{n^3\,(2l + 1)} . $$ {#eq:hyd-one-over-squar
 
 Với 2p, số này là $\frac1{12}$, và quả đồi cho $2 \times \frac1{12} = \frac16$. Toàn bộ động năng là $\frac14$. Vậy hai phần ba của nó nằm trong chuyển động quanh proton. Với 3p thì là 44 phần trăm, với 3d là 80 phần trăm, @fig:hyd-balance (b). Với $l$ lớn nhất của một mức, $l = n - 1$, tỉ lệ này là
 $$ \frac{2(n - 1)}{2n - 1} . $$ {#eq:hyd-around}
-Nó bằng 0 với $n = 1$, bằng 95 phần trăm với $n = 10$, và càng lúc càng gần 1. Vậy với $n$ lớn, các trạng thái có $l$ lớn nhất hầu như chỉ đi quanh. Chúng là các đường tròn của Bohr. Bức tranh của ông kém nhất ở trạng thái cơ bản, nơi các con số của ông trở nên nổi tiếng, và tốt nhất ở những nguyên tử khổng lồ của mục sau.
+Nó bằng 0 với $n = 1$, bằng 95 phần trăm với $n = 10$, và càng lúc càng gần 1. Vậy với $n$ lớn, các trạng thái có $l$ lớn nhất hầu như chỉ đi quanh. Chúng là các đường tròn của Bohr. Bức tranh của ông kém nhất ở trạng thái cơ bản, dù chính ở đó các con số của ông trở nên nổi tiếng. Nó tốt nhất ở những nguyên tử khổng lồ của mục sau.
 
 ::: check chk:hyd-means
 1. Động năng trung bình và thế năng trung bình của trạng thái 3d là bao nhiêu electronvôn?
