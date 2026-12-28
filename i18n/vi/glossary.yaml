@@ -5355,8 +5355,24 @@ entries:
     vi: tính kết hợp theo không gian
     home: E3
     source: university textbooks
+  - en: Airy transmission function
+    vi: hàm truyền qua Airy
+    home: E3
+    source: university textbooks
+  - en: coefficient of finesse
+    vi: hệ số độ mịn
+    home: E3
+    source: university textbooks
   - en: Fabry-Pérot interferometer
     vi: giao thoa kế Fabry-Pérot
+    home: E3
+    source: university textbooks
+  - en: free spectral range
+    vi: khoảng phổ tự do
+    home: E3
+    source: university textbooks
+  - en: finesse
+    vi: độ mịn
     home: E3
     source: university textbooks
   - en: dielectric mirror
@@ -5369,6 +5385,10 @@ entries:
     source: university textbooks
   - en: optical cavity
     vi: hốc cộng hưởng quang học
+    home: E3
+    source: university textbooks
+  - en: longitudinal mode
+    vi: mode dọc
     home: E3
     source: university textbooks
   - en: Huygens-Fresnel principle
@@ -5997,6 +6017,20 @@ entries:
     home: M3
     source: university textbooks
     note: Rayleigh's function of the velocities whose derivatives give the drag forces
+  - en: action
+    vi: tác dụng
+    home: M3
+    source: university textbooks
+    note: the integral of the Lagrangian over time along a path, in joule seconds
+  - en: "Hamilton's principle"
+    vi: nguyên lí Hamilton
+    home: M3
+    source: university textbooks
+  - en: kinetic focus
+    vi: tiêu điểm động học
+    home: M3
+    source: university textbooks
+    note: a point where true paths from the same start meet again
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6183,3 +6217,77 @@ entries:
     home: E2
     source: university textbooks
     note: dòng ngắn mạch is also in use
+  - en: superposition of states
+    vi: chồng chất trạng thái
+    home: Q2
+    source: university textbooks
+    note: a sum of states with an amplitude for each, itself a possible state
+  - en: quantum revival
+    vi: sự hồi sinh lượng tử
+    home: Q2
+    source: university textbooks
+    note: the return of a spread wave packet to its first form, when all phases agree again
+  - en: bound state
+    vi: trạng thái liên kết
+    home: Q2
+    source: university textbooks
+    note: a state whose energy is too low for the particle to escape
+  - en: parity
+    vi: tính chẵn lẻ
+    home: Q2
+    source: university textbooks
+    note: whether a state keeps or changes its sign in the mirror x to minus x
+  - en: "Norton's theorem"
+    vi: định lí Norton
+    home: E2
+    source: university textbooks
+  - en: Norton equivalent
+    vi: mạch tương đương Norton
+    home: E2
+    source: university textbooks
+  - en: source transformation
+    vi: phép biến đổi nguồn
+    home: E2
+    source: university textbooks
+    note: replacing a voltage source in series with a resistor by a current source in parallel with it, or back
+  - en: output resistance
+    vi: điện trở ra
+    home: E2
+    source: university textbooks
+  - en: input resistance
+    vi: điện trở vào
+    home: E2
+    source: university textbooks
+  - en: loading error
+    vi: sai số do tải
+    home: E2
+    source: translation of the English term
+    note: the change of a quantity caused by the meter that reads it
+  - en: burden voltage
+    vi: sụt áp trên đồng hồ
+    home: E2
+    source: translation of the English term
+    note: the voltage across an ammeter; điện áp rơi trên ampe kế is also in use
+  - en: shunt
+    vi: điện trở sun
+    home: E2
+    source: university textbooks
+  - en: four-wire method
+    vi: phương pháp bốn dây
+    home: E2
+    source: translation of the English term
+    note: also called the Kelvin method, phương pháp Kelvin
+  - en: true rms
+    vi: giá trị hiệu dụng thực
+    home: E2
+    source: translation of the English term
+    note: a meter that reads the rms of any wave, not only of a sine
+  - en: count
+    vi: đơn vị đếm
+    home: E2
+    source: translation of the English term
+    note: one step of the last digit of a digital meter
+  - en: photodiode
+    vi: điốt quang
+    home: E2
+    source: university textbooks

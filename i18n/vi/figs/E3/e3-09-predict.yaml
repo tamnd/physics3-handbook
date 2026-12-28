@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-09-predict.py in Vietnamese.
+'laser': 'laser'
+'a few mm': 'vài mm'
+'meter': 'máy đo'
+'A sketch, not to scale. A laser on the left sends a beam to the right. It meets two flat mirrors that face each other a few millimetres apart, each marked R = 0.99. Behind the second mirror a meter reads the light that gets through; its face shows only a question mark.': 'Hình phác, không theo tỉ lệ. Laser bên trái chiếu một chùm sang phải. Chùm gặp hai gương phẳng đặt đối diện nhau, cách nhau vài milimét, mỗi gương ghi R = 0,99. Sau gương thứ hai, một máy đo đọc phần ánh sáng đi qua được; mặt máy đo chỉ có một dấu hỏi.'

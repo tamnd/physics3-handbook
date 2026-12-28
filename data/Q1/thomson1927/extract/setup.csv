@@ -1,0 +1,11 @@
+# G. P. Thomson, Proc. R. Soc. A 117, 600 (1928): the camera and the results, written by data/Q1/thomson1927/fetch.py
+quantity,value,unit
+fine tube bore,0.23,mm
+fine tube length,6,cm
+film to plate,32.5,cm
+spark gap sphere diameter,4,cm
+mean of the printed product, aluminium,434,cm V^(1/2)
+mean of the printed product, gold,399,cm V^(1/2)
+cube side from the rings, aluminium (Thomson),3.80,angstrom
+cube side from X-rays, aluminium,4.046,angstrom
+cube side from X-rays, gold,4.065,angstrom

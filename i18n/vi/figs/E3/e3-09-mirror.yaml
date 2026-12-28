@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-09-mirror.py in Vietnamese.
+'stop band': 'dải chắn'
+'10 pairs': '10 cặp'
+'5 pairs': '5 cặp'
+'2 pairs': '2 cặp'
+'aluminium': 'nhôm'
+'A graph of the reflectance, from 0 to 1, against the wavelength from 400 to 750 nanometres, for stacks of titanium dioxide and silica on glass made for 550 nanometres. A shaded band from 478 to 647 nanometres marks the stop band. Two pairs give a broad low hump, 0.67 at its top. Five pairs reach 0.98 in the middle of the band and fall at its edges. Ten pairs stay close to 1 across the band, with steep edges, and swing up and down in side lobes outside it. A dashed flat line at 0.92 is aluminium.': 'Đồ thị độ phản xạ, từ 0 đến 1, theo bước sóng từ 400 đến 750 nanômét, cho các chồng màng titan điôxit và silica trên thủy tinh làm cho 550 nanômét. Dải tô màu từ 478 đến 647 nanômét đánh dấu dải chắn. Hai cặp cho một bướu thấp và rộng, cao 0,67 ở đỉnh. Năm cặp đạt 0,98 ở giữa dải và giảm ở hai mép dải. Mười cặp giữ sát 1 trên khắp dải, với mép dốc, và dao động lên xuống thành các búp phụ bên ngoài dải. Đường nét đứt nằm ngang ở 0,92 là nhôm.'

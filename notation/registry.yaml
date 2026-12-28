@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the excess of the order at the centre of the rings'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the mass ratio $M/m_\mathrm{e}$'
@@ -108,6 +111,12 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the number of bound states of a well'
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the number of pairs of films'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the number of particles at the start and after a time $t$'
@@ -194,6 +203,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the bend of a path, zero at both ends'
       # T1 Thermal Physics
       - scope: T1
         meaning: the thermal efficiency of an engine
@@ -222,12 +234,18 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
-      # Q1 chapter 10, Space quantization
-      - scope: Q1/10-space-quantization
-        meaning: 'the product $Bz^3$, the same at every distance on the axis'
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the wave number inside a well'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the wave number of a plane wave'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the wave number; in Section 3, the second index of a set of planes, and the product $D\sqrt{P(1 + eP/2m_\mathrm{e}c^2)}$'
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the product $Bz^3$, the same at every distance on the axis'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the number of runs of a bisection'
@@ -319,6 +337,10 @@ symbols:
     meaning: the vacuum permittivity
     concept: vacuum-permittivity
     volume: E1
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the natural unit of energy of a box or a well'
   - latex: '\mathbf{r}_{12}'
     macro: '\mathbf{r}_{12}'
     meaning: the vector from charge 2 to charge 1
@@ -454,6 +476,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the accelerating voltage; in $\mathrm{d}V$, a small volume'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'Michelson''s speed of light in air'
@@ -701,6 +726,12 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the period of the density of two states'
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the transmittance of each mirror'
       # R1 Special Relativity, chapter 2
       - scope: R1/02-the-two-postulates
         meaning: 'the tick of a moving light clock, by the clocks of the platform'
@@ -796,12 +827,18 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the gap between the mirrors'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the spacing of two pinholes, or of the outer mirrors of the stellar interferometer'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the distance between the centres of two slits'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the spacing of rows or planes of atoms, or the distance between two slits'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the distance of a galaxy'
@@ -1153,6 +1190,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the order of a peak'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the move of the mirror from equal paths'
@@ -1275,9 +1315,18 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the number of a state, counted from the lowest one'
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the index of the gap, or of one film'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count in one strip'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the order of a diffracted beam'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the number of full swings since the release'
@@ -1483,6 +1532,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the incident field'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the energy of the level without a field'
@@ -1510,12 +1562,18 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
-      # Q1 chapter 10, Space quantization
-      - scope: Q1/10-space-quantization
-        meaning: 'the wavelength of a line'
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the local wavelength in a potential'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the wavelength of the electrons'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the de Broglie wavelength of a particle'
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the wavelength of a line'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the wavelength
@@ -1863,6 +1921,9 @@ symbols:
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the length of the rod in a frame in which it moves along its length'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the distance from the film or the slits to the plate'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the length of a pendulum'
@@ -2516,6 +2577,9 @@ symbols:
     meaning: the amplitude of a voltage
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the inner potential of a crystal'
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the stopping potential
@@ -2565,6 +2629,9 @@ symbols:
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the probability that an electron lands in one strip, or the momentum of a particle'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the momentum of a particle and of its wave'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the order of a method'
@@ -2649,6 +2716,9 @@ symbols:
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the period of the orbit'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the voltage from the spark gap of the camera of Thomson'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the fraction of the moments'
@@ -2773,6 +2843,12 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the part of a stationary state that depends on the place'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the probability amplitude of a particle'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the longitude of a spot from the central meridian'
@@ -2981,6 +3057,9 @@ symbols:
     meaning: the frequency of light
     volume: A1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the frequency of a matter wave, $E/h$'
       - scope: F2
         meaning: the degrees of freedom of an uncertainty
       # F2 chapter 9, Fitting a straight line
@@ -3336,6 +3415,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the part of the light that a mirror absorbs'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the amplitude of a plane wave'
@@ -3492,6 +3574,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3
+        meaning: 'the action of a path, $\int\mathcal{L}\,\mathrm{d}t$'
       # F5 chapter 2, Numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the exact sum'
@@ -3581,9 +3666,15 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy of a stationary state'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the eccentric anomaly'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the total energy of a free particle'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the mechanical energy of a system, $K + U_g + U_s$'
@@ -3778,6 +3869,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the constant of the tail outside a well'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the ratio of $\varepsilon$ to the sum of the pair terms'
@@ -3921,6 +4015,9 @@ symbols:
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the bound on $\lvert f'''' \rvert/(2\lvert f'' \rvert)$ near the root'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the kinetic energy of the electron'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the kinetic energy of a body'
@@ -3983,12 +4080,21 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the width of a box or of a well'
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the stretch of the trial paths $z_a$ of a throw'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the acceleration of a body, in metres per second squared'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the width of one slit'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the side of the cubic cell of a crystal'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the size of an acceleration'
@@ -4105,6 +4211,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the ratio $cB/E$ of the fields at a plane in a stack'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the vertical coordinate of the bob from the pivot in Tracker'
@@ -4148,6 +4257,12 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the speed of a ball with the same energy at the same place'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the speed of the particle'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the velocity of recession of a galaxy'
@@ -4237,6 +4352,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the place in units of the width of a box'
       - scope: F3/02-series
         meaning: 'the unknown point of the remainder, between 0 and $x$'
       # F3 chapter 4, Multiple integrals
@@ -4261,6 +4379,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the Planck constant; in Section 3, the first index of a set of planes'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the height above the ellipsoid'
@@ -4607,6 +4728,12 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the size of a bend of a path'
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the full width of a peak at half height, in $\delta$'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'what three slits give beyond pairs and single slits'
@@ -4733,6 +4860,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy of the state number $n$'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the energy of the level $n$'
@@ -4834,6 +4964,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'half of the phase of the wave across a well'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the distance from the centre of a magnet along its axis'
@@ -4944,6 +5077,10 @@ symbols:
     macro: 'U_0'
     meaning: the depth of the Lennard-Jones well
     volume: F3
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the depth of a finite well'
   # F3 Mathematical Methods for Physics I, chapter 3
   - latex: '\int_a^b f(x)\,\mathrm{d}x'
     macro: '\int_a^b f(x)\,\mathrm{d}x'
@@ -5320,6 +5457,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the reflectance of each mirror'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the number of particles that arrive each second'
@@ -5665,6 +5805,9 @@ symbols:
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'half of the width of a well in units of its tail length'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the gap between two results in units of its standard uncertainty'
@@ -5679,6 +5822,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the focal length of the lens behind the etalon'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the shape of a wave function before it is normalized'
@@ -6498,6 +6644,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the binding energy of a particle in a well'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the amplitude of the wave that comes back'
@@ -6553,6 +6702,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the coefficient of finesse, $4R/(1 - R)^2$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the part of the interferogram that changes with $x$'
@@ -6638,6 +6790,9 @@ symbols:
     meaning: the probability that light which enters a hole comes out again
     volume: Q1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the probability to find a bound particle outside its well'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the power that leaves a fibre'
@@ -6815,6 +6970,10 @@ symbols:
     macro: '\Delta E'
     meaning: 'the energy of a level above the ground state'
     volume: A1
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the standard deviation of the energy'
   - latex: 'T_\odot'
     macro: 'T_\odot'
     meaning: 'the effective temperature of the Sun'
@@ -7249,6 +7408,10 @@ symbols:
     macro: 'E_\mathrm{t}'
     meaning: 'the depth of a trap in a crystal'
     volume: Q1
+    local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the transmitted field'
   # Q1 Modern Physics, chapter 10
   - latex: '\boldsymbol{\mu}'
     macro: '\boldsymbol{\mu}'
@@ -7317,6 +7480,23 @@ symbols:
   - latex: '\mu'''
     macro: '\mu'''
     meaning: 'the moment of the second magnet in the lab'
+    volume: Q1
+  # Q1 Modern Physics, chapter 11
+  - latex: 'v_\mathrm{g}'
+    macro: 'v_\mathrm{g}'
+    meaning: 'the group velocity of a matter wave'
+    volume: Q1
+  - latex: '\mathrm{d}P'
+    macro: '\mathrm{d}P'
+    meaning: 'the probability of finding the particle in the small volume $\mathrm{d}V$'
+    volume: Q1
+  - latex: '\psi_1'
+    macro: '\psi_1'
+    meaning: 'the amplitude at the screen with only slit 1 open'
+    volume: Q1
+  - latex: '\psi_2'
+    macro: '\psi_2'
+    meaning: 'the amplitude at the screen with only slit 2 open'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -7670,6 +7850,9 @@ symbols:
     meaning: 'the glancing angle of the unshifted peak'
     volume: Q1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the Bragg angle of a set of planes'
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'Brewster''s angle'
@@ -7692,6 +7875,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the depth of a layer of air
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the diameter of a diffraction ring'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the length of the magnet'
@@ -7984,6 +8170,9 @@ symbols:
     meaning: 'the complex Fourier coefficient of $e^{in\omega t}$'
     volume: F3
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the amplitude of the state $\psi_n$ in a superposition'
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the coefficient of the line at $\omega_n$'
@@ -8221,6 +8410,10 @@ symbols:
     macro: 'd_\mathrm{H}'
     meaning: the distance of a far hill behind a tower
     volume: A1
+    local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the thickness of a film of high index'
   - latex: 'd_0'
     macro: 'd_0'
     meaning: the distance of a tower from its shift against a hill, without the correction for the hill
@@ -8658,6 +8851,10 @@ symbols:
     macro: 'z_0'
     meaning: 'a point inside a closed path'
     volume: F4
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the depth of a well as a pure number'
   - latex: 'f^{(n)}'
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
@@ -8920,6 +9117,9 @@ symbols:
     meaning: 'the length of a limb or of a tube'
     volume: F1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the third index of a set of planes'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the orbital quantum number'
@@ -8996,6 +9196,10 @@ symbols:
     macro: 'v_\mathrm{p}'
     meaning: 'the most likely speed of a molecule'
     volume: T1
+    local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the phase velocity of a matter wave'
   - latex: 'v_\mathrm{m}'
     macro: 'v_\mathrm{m}'
     meaning: 'the speed at the peak of the intensity behind the drum'
@@ -9710,6 +9914,10 @@ symbols:
     macro: 'V_\mathrm{m}'
     meaning: 'the volume of a mole'
     volume: T1
+    local:
+      # E2 Electronics, chapter 1
+      - scope: E2/01-circuits-as-models
+        meaning: 'the reading of a voltmeter'
   - latex: 's_\mathrm{l}'
     macro: 's_\mathrm{l}'
     meaning: 'the entropy per kilogram of the liquid'
@@ -9760,6 +9968,46 @@ symbols:
     macro: 'x_{1/2}'
     meaning: 'the path difference at which the visibility falls to half its peak'
     volume: E3
+  - latex: 'I_\mathrm{t}'
+    macro: 'I_\mathrm{t}'
+    meaning: 'the transmitted irradiance'
+    volume: E3
+  - latex: '\Delta\nu_\mathrm{FSR}'
+    macro: '\Delta\nu_\mathrm{FSR}'
+    meaning: 'the free spectral range in frequency'
+    volume: E3
+  - latex: '\Delta\lambda_\mathrm{FSR}'
+    macro: '\Delta\lambda_\mathrm{FSR}'
+    meaning: 'the free spectral range in wavelength'
+    volume: E3
+  - latex: '\delta\nu'
+    macro: '\delta\nu'
+    meaning: 'the full width of a peak in frequency'
+    volume: E3
+  - latex: '\delta\lambda'
+    macro: '\delta\lambda'
+    meaning: 'the smallest difference of wavelength that an etalon resolves'
+    volume: E3
+  - latex: 'n_\mathrm{H}'
+    macro: 'n_\mathrm{H}'
+    meaning: 'the high index of a stack'
+    volume: E3
+  - latex: 'n_\mathrm{L}'
+    macro: 'n_\mathrm{L}'
+    meaning: 'the low index of a stack'
+    volume: E3
+  - latex: 'n_\mathrm{s}'
+    macro: 'n_\mathrm{s}'
+    meaning: 'the index of the glass under a stack'
+    volume: E3
+  - latex: 'd_\mathrm{L}'
+    macro: 'd_\mathrm{L}'
+    meaning: 'the thickness of a film of low index'
+    volume: E3
+  - latex: 'Y_N'
+    macro: 'Y_N'
+    meaning: 'the value of $y$ at the front of $N$ pairs'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -9806,6 +10054,10 @@ symbols:
     meaning: 'Rayleigh''s dissipation function, a power'
     concept: dissipation-function
     volume: M3
+    local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the finesse'
   - latex: "Q_j'"
     macro: "Q_j'"
     meaning: 'the generalized force of the applied forces with no potential'
@@ -9813,6 +10065,19 @@ symbols:
   - latex: 'm_\mathrm{j}'
     macro: 'm_\mathrm{j}'
     meaning: 'the mass of the bolt, nuts, spacer and bearing at the joint'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 3
+  - latex: '\delta S'
+    macro: '\delta S'
+    meaning: 'the first variation of the action'
+    volume: M3
+  - latex: '\Delta S_n'
+    macro: '\Delta S_n'
+    meaning: 'the change of the action of an oscillator for the bend $\sin(n\pi t/T)$'
+    volume: M3
+  - latex: '\varepsilon_\hbar'
+    macro: '\varepsilon_\hbar'
+    meaning: 'the bend that changes the action by $\hbar$'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
@@ -10091,4 +10356,39 @@ symbols:
     macro: 'R_\mathrm{Th}'
     meaning: 'the resistance of a Thévenin equivalent'
     concept: thevenins-theorem
+    volume: E2
+  # Q2 chapter 2, The time-independent Schrödinger equation
+  - latex: '\psi_n'
+    macro: '\psi_n'
+    meaning: 'the state number $n$ of a box or a well'
+    concept: bound-state
+    volume: Q2
+  - latex: '\langle E \rangle'
+    macro: '\langle E \rangle'
+    meaning: 'the mean energy of a state'
+    concept: superposition-of-states
+    volume: Q2
+  - latex: 'T_\mathrm{rev}'
+    macro: 'T_\mathrm{rev}'
+    meaning: 'the revival time of a box'
+    concept: quantum-revival
+    volume: Q2
+  - latex: 'I_\mathrm{N}'
+    macro: 'I_\mathrm{N}'
+    meaning: 'the current of a Norton equivalent'
+    concept: nortons-theorem
+    volume: E2
+  - latex: 'R_\mathrm{N}'
+    macro: 'R_\mathrm{N}'
+    meaning: 'the resistance of a Norton equivalent'
+    concept: nortons-theorem
+    volume: E2
+  - latex: 'R_\mathrm{out}'
+    macro: 'R_\mathrm{out}'
+    meaning: 'the output resistance of a stage'
+    volume: E2
+  - latex: 'R_\mathrm{in}'
+    macro: 'R_\mathrm{in}'
+    meaning: 'the input resistance of a meter or a stage'
+    concept: input-resistance
     volume: E2

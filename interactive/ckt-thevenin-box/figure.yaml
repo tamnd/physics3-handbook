@@ -1,0 +1,55 @@
+# E2, chapter 1, fig:ckt-two-loads. The box of fig:ckt-predict, V_Th = 6.0 V in series with R_Th = 0.50 kohm, with a
+# load R_L that the reader sets, as figs/E2/e2-01-two-loads.py. The load takes I = V_Th/(R_Th + R_L) at V = R_L I, and
+# the power P = V I is largest, 18 mW, for R_L = R_Th (fig:ckt-power). The start value R_L = 2.0 kohm gives the 4.8 V
+# of Example ex:ckt-box.
+inputs:
+  - key: rl
+    label:
+      en: "Load, <var>R</var><sub>L</sub> (kΩ)"
+      vi: "Tải, <var>R</var><sub>L</sub> (kΩ)"
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 2
+readout:
+  - key: I
+    label:
+      en: "Current, <var>I</var>"
+      vi: "Dòng điện, <var>I</var>"
+    unit: "mA"
+    digits: 2
+  - key: V
+    label:
+      en: "Voltage on the load, <var>V</var>"
+      vi: "Hiệu điện thế trên tải, <var>V</var>"
+    unit: "V"
+    digits: 2
+  - key: P
+    label:
+      en: "Power in the load, <var>P</var>"
+      vi: "Công suất trên tải, <var>P</var>"
+    unit: "mW"
+    digits: 1
+say:
+  small:
+    en: "A load of {rl} kΩ, smaller than the 0.50 kΩ inside the box, takes {I} mA at only {V} V. Most of the power of the box is lost inside it."
+    vi: "Tải {rl} kΩ, nhỏ hơn 0,50 kΩ bên trong hộp, nhận {I} mA ở hiệu điện thế chỉ {V} V. Phần lớn công suất của hộp mất ở bên trong nó."
+  match:
+    en: "The load equals the resistance inside the box, 0.50 kΩ. It takes the most power the box can give, {P} mW, at half the open voltage."
+    vi: "Tải bằng điện trở bên trong hộp, 0,50 kΩ. Nó nhận công suất lớn nhất mà hộp có thể cho, {P} mW, ở một nửa hiệu điện thế hở mạch."
+  large:
+    en: "A load of {rl} kΩ crosses the line of the box at {I} mA and {V} V, and takes {P} mW. The larger the load, the nearer its voltage comes to the 6.0 V of the open box."
+    vi: "Tải {rl} kΩ cắt đường của hộp ở {I} mA và {V} V, và nhận {P} mW. Tải càng lớn, hiệu điện thế trên nó càng gần 6,0 V của hộp để hở."
+checks:
+  # the still picture and Example ex:ckt-box: 2.0 kohm takes 2.4 mA at 4.8 V
+  - in: {}
+    out: {I: 2.4, V: 4.8, P: 11.52, say: large}
+  # the reading that fixed the line: 1.0 kohm at 4.0 mA and 4.0 V
+  - in: {rl: 1}
+    out: {I: 4, V: 4, P: 16, say: large}
+  # the matched load of fig:ckt-power: 18 mW at 3.0 V
+  - in: {rl: 0.5}
+    out: {I: 6, V: 3, P: 18, say: match}
+  # the low end of the slider
+  - in: {rl: 0.1}
+    out: {I: 10, V: 1, P: 10, say: small}
