@@ -1260,6 +1260,24 @@
     vi: điện áp ngưỡng
   home: E2/04-transistors/03-trn-mosfet
   prerequisites: [mosfet]
+- id: transconductance
+  term:
+    en: transconductance
+    vi: hỗ dẫn
+  home: E2/04-transistors/05-trn-small-signal
+  prerequisites: [bipolar-junction-transistor]
+- id: emitter-degeneration
+  term:
+    en: emitter degeneration
+    vi: hồi tiếp âm ở cực phát
+  home: E2/04-transistors/05-trn-small-signal
+  prerequisites: [transconductance]
+- id: harmonic-distortion
+  term:
+    en: harmonic distortion
+    vi: méo hài
+  home: E2/04-transistors/06-trn-limits
+  prerequisites: [harmonic, transconductance]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).

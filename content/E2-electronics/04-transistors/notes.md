@@ -10,7 +10,7 @@ In December 1947 John Bardeen and Walter Brattain at Bell Labs pressed two gold 
 
 ## Where it goes
 
-The second half of this chapter turns the transistor into an amplifier. It sets the operating point so that it does not depend on $\beta$. It finds the gain for small signals from the slope of the exponential law. Chapter 5 hides a few dozen transistors inside an operational amplifier and uses it as one part. Chapter 6 finds why an amplifier with feedback may oscillate. Chapter 8 builds logic gates from pairs of MOSFETs, the switches of this chapter, and finds the energy that each switching costs. The physics of the junction and of the channel, with the energy bands of silicon, is in C5.
+The stage of this chapter has a gain that depends on its current, bends large signals and loses its high frequencies to the Miller effect. Chapter 5 hides a few dozen transistors inside an operational amplifier and uses it as one part, with its gain set by two resistors. Chapter 6 shows how feedback trades gain for linearity and stability, the trade that degeneration made here on a small scale. It also finds why an amplifier with feedback may oscillate. Chapter 8 builds logic gates from pairs of MOSFETs, the switches of this chapter, and finds the energy that each switching costs. The physics of the junction and of the channel, with the energy bands of silicon, is in C5.
 
 ## Other books
 
