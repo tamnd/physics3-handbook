@@ -1,0 +1,10 @@
+key: mccauley2019
+type: web
+authors: [Thomas McCauley]
+title: Higgs candidate events from CMS 2011 and 2012 open data release selected in the Higgs-to-four-lepton analysis example
+publisher: CERN Open Data Portal
+year: 2019
+url: https://doi.org/10.7483/OPENDATA.CMS.YGG7.333M
+accessed: 2026-12-26
+open: true
+note: Record 5200 of the CERN Open Data Portal, six CSV files with the 278 events of four leptons, licensed CC0 1.0. The data set cms-higgs4l of F6, used in Chapters 1, 2, 7, 8 and 9 and in the milestone.

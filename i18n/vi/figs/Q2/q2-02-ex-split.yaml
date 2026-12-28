@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-02-ex-split.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.6$': '$0{,}6$'
+'The splitting in millielectronvolts on a logarithmic scale from 1 to 1000, with lines at 2 and 5 times each power of ten, against the width of the barrier from 0.1 to 0.6 nanometres. Four dots lie on a straight line: about 150 at 0.2, 55 at 0.3, 20 at 0.4 and 7 at 0.5.': 'Độ tách tính bằng mili electronvôn trên thang lôgarit từ 1 đến 1000, có các đường kẻ ở 2 lần và 5 lần mỗi luỹ thừa của mười, theo bề rộng của rào từ 0,1 đến 0,6 nanômét. Bốn chấm nằm trên một đường thẳng: khoảng 150 ở 0,2, 55 ở 0,3, 20 ở 0,4 và 7 ở 0,5.'

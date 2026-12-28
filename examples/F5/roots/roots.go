@@ -1,5 +1,7 @@
 // Package roots solves f(x) = 0 for a function of one variable: bisection, Newton's method, the secant method and
-// a safe mix of bisection and secant steps. It is the code of F5 Chapter 3.
+// a safe mix of bisection and secant steps. It finds a minimum by the golden section, and it solves the equations of
+// physics of the chapter: Wien's law, the point L1, the levels of a finite well and the angle of a hanging weight.
+// It is the code of F5 Chapter 3.
 package roots
 
 import (

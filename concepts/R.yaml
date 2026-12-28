@@ -71,6 +71,12 @@
     vi: sự co độ dài
   home: R1/03-time-dilation-and-length-contraction/04-tdl-length-contraction
   prerequisites: [time-dilation]
+- id: terrell-rotation
+  term:
+    en: Terrell rotation
+    vi: phép xoay Terrell
+  home: R1/03-time-dilation-and-length-contraction/05-tdl-pictures
+  prerequisites: [length-contraction]
 - id: lorentz-transformation
   term:
     en: Lorentz transformation

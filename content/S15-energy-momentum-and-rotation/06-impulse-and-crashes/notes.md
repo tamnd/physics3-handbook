@@ -10,6 +10,8 @@ Newton defined the "quantity of motion" in 1687. He said that it comes from the 
 
 In the United States, NHTSA drives new cars into a barrier to test how well they protect the people inside. Test 10146 recorded 634 channels of data, and @sec:imp-crashes uses the four that sat on the rear seat [@nhtsa10146]. Engineers design the padding of the dashboard and the airbags to make the stop of a person longer and the force smaller [@urone2022, Section 8.2]. The same idea guides the design of seat belts [@ling2016, Section 9.2].
 
+The free app phyphox turns a phone into a lab with its own sensors [@staacks2018]. Its experiment "Acceleration with g" reads about \const{g} on a table and zero in free fall, and @sec:imp-drop-lab uses it to measure a stop [@phyphox-acceleration-g].
+
 ## Other books
 
 - The free OpenStax College Physics, without calculus, gives momentum in its Section 8.1 and impulse in its Section 8.2 [@urone2022].

@@ -1,0 +1,99 @@
+# Q2, chapter 2, fig:sst-slosh. An electron in a box of 1 nm with parts of the first four states; e is the mean energy in
+# eV and x the mean place in nm. The parts are normalized before use, so equal numbers mean equal parts.
+inputs:
+  - key: a1
+    label:
+      en: "Part of state 1"
+      vi: "Phần của trạng thái 1"
+    min: 0
+    max: 1
+    step: 0.1
+    start: 1
+  - key: a2
+    label:
+      en: "Part of state 2"
+      vi: "Phần của trạng thái 2"
+    min: 0
+    max: 1
+    step: 0.1
+    start: 1
+  - key: a3
+    label:
+      en: "Part of state 3"
+      vi: "Phần của trạng thái 3"
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: a4
+    label:
+      en: "Part of state 4"
+      vi: "Phần của trạng thái 4"
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: p
+    label:
+      en: "Clock 2 starts ahead by, in turns"
+      vi: "Đồng hồ 2 chạy trước, tính theo vòng"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+  - key: t
+    label:
+      en: "Time t, in fs"
+      vi: "Thời gian t, tính bằng fs"
+    min: 0
+    max: 11
+    step: 0.05
+    start: 0
+readout:
+  - key: e
+    label:
+      en: "Mean energy, in eV"
+      vi: "Năng lượng trung bình, tính bằng eV"
+    digits: 3
+  - key: x
+    label:
+      en: "Mean place ⟨x⟩, in nm"
+      vi: "Vị trí trung bình ⟨x⟩, tính bằng nm"
+    digits: 2
+say:
+  none:
+    en: "All four parts are zero. Give at least one state a part."
+    vi: "Cả bốn phần đều bằng không. Hãy cho ít nhất một trạng thái một phần."
+  one:
+    en: "There is only one state. Its clock turns, and the density stands still at all times."
+    vi: "Chỉ có một trạng thái. Đồng hồ của nó quay, còn mật độ đứng yên mãi."
+  breathe:
+    en: "The states are all even or all odd. The density changes, but its mean place stays in the middle."
+    vi: "Các trạng thái đều chẵn hoặc đều lẻ. Mật độ thay đổi, nhưng vị trí trung bình vẫn ở chính giữa."
+  left:
+    en: "The mean place is in the left half. Move the time, and watch how the hands turn against each other."
+    vi: "Vị trí trung bình ở nửa trái. Hãy đổi thời gian và xem các kim quay lệch nhau thế nào."
+  right:
+    en: "The mean place is in the right half. The mean energy is still the same as at the start."
+    vi: "Vị trí trung bình ở nửa phải. Năng lượng trung bình vẫn như lúc đầu."
+  middle:
+    en: "The mean place is near the middle of the box, on its way from one side to the other."
+    vi: "Vị trí trung bình ở gần giữa hộp, trên đường đi từ bên này sang bên kia."
+  back:
+    en: "After 11.0 fs all the hands stand as at the start, and so does the density. This is the revival."
+    vi: "Sau 11,0 fs, mọi kim lại chỉ như lúc đầu, và mật độ cũng vậy. Đó là sự hồi sinh."
+checks:
+  - in: {}
+    out: {e: 0.9400754041101765, x: 0.31987345130251066, say: left}
+  - in: {t: 1.85}
+    out: {e: 0.9400754041101765, x: 0.6800504500874966, say: right}
+  - in: {t: 0.9}
+    out: {e: 0.9400754041101765, x: 0.49490088638398416, say: middle}
+  - in: {a2: 0}
+    out: {e: 0.3760301616440707, x: 0.5, say: one}
+  - in: {a2: 0, a3: 1, t: 1}
+    out: {e: 1.8801508082203529, x: 0.5, say: breathe}
+  - in: {a1: 0, a2: 0}
+    out: {e: 0, x: 0, say: none}
+  - in: {a3: 0.5, a4: 0.2, p: 0.25, t: 11}
+    out: {e: 1.295579901909047, x: 0.4801944460291072, say: back}

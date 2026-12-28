@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/notes.md
-source_hash: "005e041f"
+source_hash: "0578fb70"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ Frisch và Smith thực hiện phép đo cho một bộ phim của Ủy ban Nghi
 
 ::: note {for=history}
 Vòng lưu trữ của CERN là thí nghiệm thứ ba trong một loạt thí nghiệm ở CERN về mômen từ của muon [@bailey1977]. Giá trị $\gamma = 29{,}3$ của nó được chọn sao cho điện trường hội tụ chùm hạt không làm nhiễu chuyển động quay của spin. Các thời gian phân rã có được cùng với phép đo chính. Báo cáo đầy đủ của thí nghiệm ra đời năm 1979.
+:::
+
+::: note {for=history}
+Terrell và Penrose tìm ra phép xoay một cách độc lập, và cả hai bài báo đều ra đời năm 1959 [@terrell1959; @penrose1959]. Penrose xét quả cầu. Terrell xét các vật có hình dạng bất kì, chiếm một góc nhìn nhỏ. Trước đó, sách vở vẫn nói rằng một vật bay nhanh sẽ trông dẹt lại. Người ta đã lấy độ dài đo được thay cho bức ảnh, như @sec:tdl-pictures giải thích.
 :::
 
 ## Đi tiếp về đâu

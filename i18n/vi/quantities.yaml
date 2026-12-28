@@ -1321,3 +1321,34 @@ input resistance of a meter or a stage: điện trở vào của một đồng h
 reading of a voltmeter: số chỉ của một vôn kế
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
+
+# Q2 chapter 2, The time-independent Schrödinger equation
+energy of a stationary state: năng lượng của một trạng thái dừng
+energy of the state number n: năng lượng của trạng thái thứ n
+width of a box or of a well: bề rộng của hộp hoặc của giếng
+number of a state: số thứ tự của trạng thái
+amplitude of a state in a superposition: biên độ của một trạng thái trong chồng chất
+place in units of the width of a box: vị trí tính theo bề rộng của hộp
+natural unit of energy of a well: đơn vị năng lượng tự nhiên của giếng
+period of the density of two states: chu kì của mật độ của hai trạng thái
+revival time of a box: thời gian hồi sinh của hộp
+depth of a finite well: độ sâu của giếng hữu hạn
+wave number inside a well: số sóng bên trong giếng
+constant of the tail outside a well: hằng số của cái đuôi bên ngoài giếng
+half of the phase of the wave across a well: một nửa pha của sóng qua bề rộng giếng
+half width of a well in tail lengths: nửa bề rộng của giếng tính theo độ dài đuôi
+depth of a well as a pure number: độ sâu của giếng, viết thành một số thuần tuý
+number of bound states of a well: số trạng thái liên kết của giếng
+probability to find a bound particle outside its well: xác suất tìm thấy hạt bị giữ ở bên ngoài giếng
+binding energy of a particle in a well: năng lượng liên kết của hạt trong giếng
+largest speed of the mean position: tốc độ lớn nhất của vị trí trung bình
+state number n of a well: trạng thái thứ n của giếng
+
+# Q2 chapter 2, The time-independent Schrödinger equation
+step of a grid: bước của lưới
+energy unit of a grid: đơn vị năng lượng của lưới
+tunnel splitting of a pair of levels: độ tách đường hầm của một cặp mức
+width of a barrier between two wells: bề rộng của rào giữa hai giếng
+energy of the even state of a pair: năng lượng của trạng thái chẵn trong cặp
+energy of the odd state of a pair: năng lượng của trạng thái lẻ trong cặp
+time for the way over to the other well: thời gian để sang giếng bên kia

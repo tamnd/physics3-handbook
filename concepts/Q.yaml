@@ -955,3 +955,47 @@
     vi: định lí Ehrenfest
   home: Q2/01-the-wave-function/08-wfn-newton
   prerequisites: [expectation-value, momentum-operator, newtons-second-law]
+- id: superposition-of-states
+  term:
+    en: superposition of states
+    vi: chồng chất trạng thái
+  forms:
+    en: [superpositions of states]
+  home: Q2/02-stationary-states/02-sst-many-states
+  prerequisites: [superposition-principle, stationary-state, particle-in-a-box]
+- id: quantum-revival
+  term:
+    en: quantum revival
+    vi: sự hồi sinh lượng tử
+  forms:
+    en: [quantum revivals]
+  home: Q2/02-stationary-states/03-sst-motion
+  prerequisites: [superposition-of-states, wave-packet]
+- id: bound-state
+  term:
+    en: bound state
+    vi: trạng thái liên kết
+  forms:
+    en: [bound states]
+  home: Q2/02-stationary-states/04-sst-finite-well
+  prerequisites: [potential-well, time-independent-schrodinger-equation]
+- id: parity
+  term:
+    en: parity
+    vi: tính chẵn lẻ
+  home: Q2/02-stationary-states/05-sst-shape
+  prerequisites: [wave-function, time-independent-schrodinger-equation]
+- id: tunnel-splitting
+  term:
+    en: tunnel splitting
+    vi: độ tách đường hầm
+  home: Q2/02-stationary-states/07-sst-double-well
+  prerequisites: [bound-state, parity, quantum-tunnelling]
+- id: quantum-well
+  term:
+    en: quantum well
+    vi: giếng lượng tử
+  forms:
+    en: [quantum wells]
+  home: Q2/02-stationary-states/08-sst-quantum-wells
+  prerequisites: [bound-state]

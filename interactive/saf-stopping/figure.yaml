@@ -1,0 +1,53 @@
+# B1, chapter 12, fig:saf-stop-speed. The stopping distance d = v t_r + v^2/(2 mu g) (eq:saf-stopping) against the
+# speed, on a dry road (mu = 0.8) and a wet road (mu = 0.5), with g = 9.80665 m/s^2, as the still picture
+# figs/B1/b1-12-stop-speed.py. The reader sets the reaction time t_r, which moves the dashed line of the reaction
+# distance and lifts both curves, and the speed of the two dots. The start values are those of the still picture,
+# 50 km/h and 1.5 s: 20.8 m of reaction, 33.1 m dry and 40.5 m wet.
+inputs:
+  - key: v
+    label:
+      en: "Speed of the car, <var>v</var> (km/h)"
+      vi: "Tốc độ của ô tô, <var>v</var> (km/h)"
+    min: 10
+    max: 100
+    step: 1
+    start: 50
+  - key: tr
+    label:
+      en: "Reaction time, <var>t</var><sub>r</sub> (s)"
+      vi: "Thời gian phản ứng, <var>t</var><sub>r</sub> (s)"
+    min: 0.5
+    max: 2.5
+    step: 0.1
+    start: 1.5
+readout:
+  - key: dr
+    label:
+      en: "reaction distance, <var>v</var><var>t</var><sub>r</sub>"
+      vi: "quãng đường phản ứng, <var>v</var><var>t</var><sub>r</sub>"
+    unit: "m"
+    digits: 1
+  - key: dry
+    label:
+      en: "stopping distance, dry road"
+      vi: "quãng đường dừng, đường khô"
+    unit: "m"
+    digits: 1
+  - key: wet
+    label:
+      en: "stopping distance, wet road"
+      vi: "quãng đường dừng, đường ướt"
+    unit: "m"
+    digits: 1
+say:
+  stop:
+    en: "At {v} km/h the car goes {dr} m before the brakes act. It stops in {dry} m on a dry road and in {wet} m on a wet one."
+    vi: "Ở {v} km/h, xe đi {dr} m trước khi phanh bắt đầu tác dụng. Xe dừng sau {dry} m trên đường khô và sau {wet} m trên đường ướt."
+checks:
+  # the start values, 50 km/h with a reaction time of 1.5 s; the values from node with the model of figure.js
+  - in: {}
+    out: {dr: 20.833333333333336, dry: 33.12736560785504, wet: 40.50378497256806, say: stop}
+  - in: {v: 100, tr: 2.5}
+    out: {dr: 69.44444444444444, dry: 118.62057354253126, wet: 148.12625100138337, say: stop}
+  - in: {v: 10, tr: 0.5}
+    out: {dr: 1.3888888888888888, dry: 1.880650179869757, wet: 2.1757069544582777, say: stop}

@@ -1,0 +1,10 @@
+key: jomhari2017
+type: web
+authors: [Nur Zulaiha Jomhari, Achim Geiser, Afiq Aizuddin Bin Anuar]
+title: Higgs-to-four-lepton analysis example using 2011-2012 data
+publisher: CERN Open Data Portal
+year: 2017
+url: https://doi.org/10.7483/OPENDATA.CMS.JKB8.RR42
+accessed: 2026-12-26
+open: true
+note: Record 5500 of the CERN Open Data Portal, the analysis whose selection gives the events of record 5200. Its code is licensed GPL 3.0, and F6 does not copy it. The record gives a significance of about 2 standard deviations for the excess in this sample, against 3.2 in this channel in the paper of the discovery.
