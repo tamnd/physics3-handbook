@@ -1,5 +1,5 @@
 """M3, Chapter 1, fig:cns-dome. A block of ice slides from the top of a smooth dome of radius R (a half circle on the
-ground). It follows the dome to the angle 48.2 degrees from the top, cos theta = 2/3, at the height 2R/3, and then
+ground). It follows the dome to the angle 48.2 degrees from the top, cos phi = 2/3, at the height 2R/3, and then
 flies on the parabola that starts along the tangent with v^2 = 2gR/3, computed here with g = R = 1."""
 
 import math
@@ -24,7 +24,7 @@ assert abs(flight(T_END)[1]) < 1e-9
 
 ALT = ("A half circle of radius R standing on the ground, the dome. A small block sits at the top. A line along "
        "the dome from the top to a point on the right shows where the block slides, and a dashed parabola goes "
-       "from that point to the ground. A dashed radius to the point makes the angle theta with the vertical. A "
+       "from that point to the ground. A dashed radius to the point makes the angle phi with the vertical. A "
        "dashed level line at that point is marked two R over three above the ground.")
 
 
@@ -42,7 +42,7 @@ def dome(c):
     c.point(P, color="accent")
     c.segment((0, 0), P, color="muted", width=style.CTRL, dash="dashed")
     c.segment((0, 0), (0, 1.0), color="muted", width=style.CTRL, dash="dashed")
-    c.angle((0, 0), P, (0, 1), r"\theta", r=16)
+    c.angle((0, 0), P, (0, 1), r"\phi", r=16)
     q = np.array([math.cos(2.3), math.sin(2.3)])
     c.segment((0, 0), q, color="ink", width=style.CTRL)
     c.label(q / 2, "R", pos="below left", gap=2)

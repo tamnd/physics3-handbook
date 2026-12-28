@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-11-dg-apparatus.py in Vietnamese.
+'nickel crystal': 'tinh thể niken'
+'electron gun': 'súng electron'
+'galvanometer': 'điện kế'
+'collector': 'bộ thu'
+'A schematic, not to scale. An electron gun at the top sends a vertical beam down onto a block labelled nickel crystal. A collector box sits on a dashed arc around the spot where the beam hits, at the angle theta from the incoming beam. A curved double arrow along the arc shows that the collector turns, and a curved arrow around the beam just above the crystal shows that the crystal turns about the beam. A wire from the collector goes to a circle labelled G, the galvanometer.': 'Sơ đồ, không theo tỉ lệ. Một súng electron ở trên cùng bắn chùm tia thẳng đứng xuống một khối ghi tinh thể niken. Một hộp bộ thu nằm trên một cung nét đứt quanh điểm chùm tia chạm tinh thể, ở góc theta so với chùm tới. Một mũi tên cong hai đầu dọc theo cung cho biết bộ thu quay được, và một mũi tên cong quanh chùm tia ngay trên tinh thể cho biết tinh thể quay được quanh chùm tia. Một dây nối từ bộ thu tới một vòng tròn ghi G, điện kế.'

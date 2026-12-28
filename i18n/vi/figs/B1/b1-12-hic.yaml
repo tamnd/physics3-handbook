@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-12-hic.py in Vietnamese.
+'passenger, HIC 335': 'hành khách, HIC 335'
+'driver, HIC 140': 'người lái, HIC 140'
+'HIC 415': 'HIC 415'
+'(a)~the heads of the dummies': '(a)~đầu của các hình nộm'
+'(b)~a half sine': '(b)~một nửa hình sin'
+? 'Two graphs of the acceleration in units of g. Left: the heads of the two dummies against the time in milliseconds, 0 to 150. Both curves are noisy, stay near zero until about 25 ms and rise with wiggles. The passenger curve, labelled passenger, HIC 335, peaks near 59 at about 77 ms, and the region under it from about 68 to 83 ms is shaded. The driver curve, labelled driver, HIC 140, peaks near 46 at about 84 ms, and the region under it from about 78 to 93 ms is shaded grey. After 110 ms both curves stay between about 3 and 15. Right: a half sine hump of peak 100 over 10 ms, with the region under it from 1.65 to 8.35 ms shaded, a dashed line at 82.5 across the shaded part, and the label HIC 415.'
+: 'Hai đồ thị gia tốc tính theo đơn vị g. Bên trái: đầu của hai hình nộm theo thời gian tính bằng mili giây, từ 0 tới 150. Cả hai đường đều nhiễu, nằm ở gần không cho tới khoảng 25 ms rồi đi lên và dao động. Đường của hành khách, có nhãn hành khách, HIC 335, đạt đỉnh gần 59 ở khoảng 77 ms, và vùng dưới nó từ khoảng 68 tới 83 ms được tô màu. Đường của người lái, có nhãn người lái, HIC 140, đạt đỉnh gần 46 ở khoảng 84 ms, và vùng dưới nó từ khoảng 78 tới 93 ms được tô màu xám. Sau 110 ms cả hai đường nằm trong khoảng từ 3 tới 15. Bên phải: một bướu nửa hình sin có đỉnh 100 trong 10 ms, với vùng dưới nó từ 1,65 tới 8,35 ms được tô màu, một đường nét đứt ở 82,5 vắt ngang phần tô màu, và nhãn HIC 415.'

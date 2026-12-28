@@ -70,7 +70,7 @@ Năng lượng Gibbs của một mol than chì và của một mol kim cương �
 :::
 
 ::: exercise exr:fre-spring-transform {level=2 kind=derivation}
-Một lò xo dãn ra một đoạn $x$ thì cất năng lượng $f(x) = \tfrac12 kx^2$. (a) Ở đây độ dốc $m$ có nghĩa là gì? (b) Tìm biến đổi Legendre $g(m)$. (c) Kiểm tra rằng $\mathrm{d}g/\mathrm{d}m = -x$. (d) Một vật nặng treo vào lò xo và kéo với lực $m$. Chứng minh rằng $g$ là năng lượng của cả lò xo và vật khi nằm yên. (e) Biến đổi $g$ thêm một lần nữa, với $x' = \mathrm{d}g/\mathrm{d}m$, để gặp lại $f$.
+Một lò xo giãn ra một đoạn $x$ thì cất năng lượng $f(x) = \tfrac12 kx^2$. (a) Ở đây độ dốc $m$ có nghĩa là gì? (b) Tìm biến đổi Legendre $g(m)$. (c) Kiểm tra rằng $\mathrm{d}g/\mathrm{d}m = -x$. (d) Một vật nặng treo vào lò xo và kéo với lực $m$. Chứng minh rằng $g$ là năng lượng của cả lò xo và vật khi nằm yên. (e) Biến đổi $g$ thêm một lần nữa, với $x' = \mathrm{d}g/\mathrm{d}m$, để gặp lại $f$.
 :::
 
 ## Pin và phản ứng

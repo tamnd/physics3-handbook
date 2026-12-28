@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-10-opening.py in Vietnamese.
+'(a) Six discs, the first modes of a drum head seen from above, in two rows. Each is split into patches that are up, highlighted, and down, grey: the first is all up; the next three have one, two and three nodal diameters or a nodal circle; under each are its numbers, such as (0, 1), and its frequency over the lowest, 1, 1.593, 2.136, 2.295, 2.653 and 2.917. (b) On a line from 1 to 4, ten highlighted dots for the drum, crowding closer as they go up, and four grey lines at 1, 2, 3 and 4 for the harmonics of a string; above 1 no dot sits on a line.': '(a) Sáu đĩa, các mode đầu tiên của một mặt trống nhìn từ trên xuống, xếp thành hai hàng. Mỗi đĩa bị chia thành những mảng đi lên, tô màu nhấn, và đi xuống, màu xám: đĩa đầu đi lên toàn bộ; các đĩa sau có một, hai và ba đường kính nút hoặc một đường tròn nút; dưới mỗi đĩa là cặp số của nó, như (0, 1), và tần số của nó chia cho tần số thấp nhất, 1, 1,593, 2,136, 2,295, 2,653 và 2,917. (b) Trên một đường từ 1 tới 4, mười chấm tô màu nhấn cho trống, càng lên càng dày, và bốn vạch xám ở 1, 2, 3 và 4 cho các họa âm của một dây đàn; trên 1 không có chấm nào nằm trên một vạch.'
+'(a)~the first six modes': '(a)~sáu mode đầu tiên'
+'drum': 'trống'
+'string': 'dây đàn'
+'(b)~ten modes and four harmonics': '(b)~mười mode và bốn họa âm'

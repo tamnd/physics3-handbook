@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-01-opening.py in Vietnamese.
+'$\text{events per 3 GeV}$': '$\text{sự kiện mỗi 3 GeV}$'
+'7 events': '7 sự kiện'
+'A histogram of the number of events in bins of 3 GeV against the mass of four leptons, from 70 to 181 GeV. A tall peak near 90 GeV reaches 16 events, labelled Z. Beyond 100 GeV most bins hold 0 to 4 events. One bar, from 124 to 127 GeV, is drawn in a different colour and holds 7 events, labelled 7 events. Its neighbours hold 3 and 2.': 'Một biểu đồ tần số của số sự kiện trong các khoảng 3 GeV theo khối lượng bốn lepton, từ 70 đến 181 GeV. Một đỉnh cao gần 90 GeV đạt 16 sự kiện, ghi Z. Từ 100 GeV trở đi, phần lớn các khoảng chứa 0 đến 4 sự kiện. Một cột, từ 124 đến 127 GeV, được vẽ bằng màu khác và chứa 7 sự kiện, ghi 7 sự kiện. Các cột bên cạnh chứa 3 và 2.'

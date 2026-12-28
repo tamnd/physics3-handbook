@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-09-beetle.py in Vietnamese.
+'body': 'thân'
+'air': 'không khí'
+'white light': 'ánh sáng trắng'
+'green light': 'ánh sáng lục'
+'$n = 1.7$': '$n = 1{,}7$'
+'$n = 1.5$': '$n = 1{,}5$'
+'(a)~the shell': '(a)~vỏ'
+'(b)~the reflectance': '(b)~độ phản xạ'
+'Two panels. (a) A sketch of a cut through the outer shell of a beetle: twenty thin curved layers, darker and lighter in turn, of the indices 1.7 and 1.5, lie on the dark body below, with air above. White light comes in from the upper left and green light goes back up to the upper right. (b) The reflectance, from 0 to 1, against the wavelength from 400 to 700 nanometres. Along the normal, a solid curve, it rises to one peak of 0.81 at 530 nanometres, 70 nanometres wide at half height, with low side lobes on either side. At 45 degrees, a dashed curve, the peak moves to 475 nanometres and falls to 0.76.': 'Hai hình. (a) Hình vẽ phác mặt cắt qua vỏ ngoài của con bọ cánh cứng: hai mươi lớp mỏng cong, đậm và nhạt xen kẽ, có chiết suất 1,7 và 1,5, nằm trên phần thân sẫm màu bên dưới, phía trên là không khí. Ánh sáng trắng đi vào từ phía trên bên trái và ánh sáng lục đi ngược lên về phía trên bên phải. (b) Độ phản xạ, từ 0 đến 1, theo bước sóng từ 400 đến 700 nanômét. Theo phương pháp tuyến, đường nét liền, độ phản xạ tăng tới một đỉnh 0,81 tại 530 nanômét, rộng 70 nanômét ở nửa chiều cao, với các búp phụ thấp ở hai bên. Ở 45 độ, đường nét đứt, đỉnh dời tới 475 nanômét và giảm còn 0,76.'

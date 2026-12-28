@@ -1,0 +1,52 @@
+# Q2, chapter 1, fig:wfn-histogram. A record of n simulated electrons in 50 strips, with the expected part of each strip and
+# one standard deviation (dashed). e and s are the expected count and its scatter in the strip to the right of the centre.
+inputs:
+  - key: n
+    label:
+      en: "Number of electrons N"
+      vi: "Số electron N"
+    min: 235
+    max: 20035
+    step: 200
+    start: 6235
+readout:
+  - key: e
+    label:
+      en: "Expected count in the strip next to the centre"
+      vi: "Số đếm kì vọng ở dải ngay cạnh tâm màn"
+    digits: 0
+  - key: s
+    label:
+      en: "Its standard deviation"
+      vi: "Độ lệch chuẩn của số đếm ấy"
+    digits: 1
+  - key: part
+    label:
+      en: "The same, as a part of the count"
+      vi: "Cũng độ lệch ấy, tính theo phần của số đếm"
+    unit: "%"
+    digits: 1
+  - key: good
+    label:
+      en: "Bars within one standard deviation, of 50"
+      vi: "Số cột cách đường cong không quá một độ lệch chuẩn, trong 50 cột"
+    digits: 0
+say:
+  few:
+    en: "With so few electrons the bars jump, and the dashed band is broad. The stripes are hard to trust."
+    vi: "Với ít electron như thế, các cột nhảy lung tung và khoảng giữa hai đường đứt nét còn rộng. Chưa thể tin chắc vào các vân."
+  some:
+    en: "The stripes stand out. Many bars still miss the curve by a tenth of their height or more."
+    vi: "Các vân đã hiện rõ. Nhiều cột vẫn lệch khỏi đường cong một phần mười chiều cao của chúng hoặc hơn."
+  many:
+    en: "The scatter in each strip has grown, but the count has grown faster. The band is narrow, and about two thirds of the bars lie in it."
+    vi: "Độ tản mạn ở mỗi dải đã lớn lên, nhưng số đếm còn lớn nhanh hơn. Dải giữa hai đường đứt nét nay hẹp, và khoảng hai phần ba số cột nằm trong đó."
+checks:
+  - in: {}
+    out: {e: 332.6233628291462, s: 17.744820294154728, part: 5.334808758839184, good: 40, got: 316, say: many}
+  - in: {n: 235}
+    out: {e: 12.536726586182736, s: 3.444984781645812, part: 27.47914104980703, good: 36, got: 11, say: few}
+  - in: {n: 1035}
+    out: {e: 55.2149447519112, s: 7.229754520676882, part: 13.093836375570461, good: 37, got: 53, say: some}
+  - in: {n: 20035}
+    out: {e: 1068.8226261879622, s: 31.808855994232427, part: 2.976064991034214, good: 36, got: 1029, say: many}

@@ -3826,6 +3826,307 @@
   unit: m
   home: E3/07-optical-interference
 
+# E3 chapter 8, Coherence
+
+- symbol: '\tau_0'
+  name: mean time between phase jumps
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\tau'
+  name: delay of one beam behind the other
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\tau_\mathrm{c}'
+  name: coherence time
+  dim: T
+  unit: s
+  home: E3/08-coherence
+- symbol: '\nu_0'
+  name: mean frequency of the light
+  dim: T^-1
+  unit: Hz
+  home: E3/08-coherence
+- symbol: '\Delta\nu'
+  name: width of a spectrum in frequency
+  dim: T^-1
+  unit: Hz
+  home: E3/08-coherence
+- symbol: '\Delta\lambda'
+  name: width of a spectrum in wavelength
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\Delta'
+  name: path difference of the two arms
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'x'
+  name: path difference in a Michelson interferometer
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'x_\mathrm{max}'
+  name: largest path difference of a scan
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\sigma'
+  name: wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\bar\sigma'
+  name: mean wavenumber of two lines
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\Delta\sigma'
+  name: spacing of two lines in wavenumber
+  dim: L^-1
+  unit: m^-1
+  home: E3/08-coherence
+- symbol: '\gamma'
+  name: degree of coherence
+  dim: 1
+  unit: 1
+  home: E3/08-coherence
+- symbol: '\phi'
+  name: phase of the light of a source
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+- symbol: '\theta_\mathrm{s}'
+  name: angle that a source fills
+  dim: 1
+  unit: rad
+  home: E3/08-coherence
+- symbol: 'd_\mathrm{c}'
+  name: coherence width
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: 'w'
+  name: size of a speckle grain
+  dim: L
+  unit: m
+  home: E3/08-coherence
+- symbol: '\bar I'
+  name: mean irradiance of a speckle pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/08-coherence
+- symbol: 'x_{1/2}'
+  name: path difference at half the peak visibility
+  dim: L
+  unit: m
+  home: E3/08-coherence
+
+# E3 chapter 9, Multiple-beam interference
+
+- symbol: 'R'
+  name: reflectance of a mirror
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'T'
+  name: transmittance of a mirror
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'A'
+  name: part of the light that a mirror absorbs
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\delta'
+  name: phase gained in one round trip
+  dim: 1
+  unit: rad
+  home: E3/09-fabry-perot
+- symbol: 'F'
+  name: coefficient of finesse
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\varepsilon'
+  name: full width of a peak in phase
+  dim: 1
+  unit: rad
+  home: E3/09-fabry-perot
+- symbol: '\Delta\nu_\mathrm{FSR}'
+  name: free spectral range
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: '\Delta\lambda_\mathrm{FSR}'
+  name: free spectral range in wavelength
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\mathcal{F}'
+  name: finesse
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\delta\nu'
+  name: full width of a peak in frequency
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: '\delta\lambda'
+  name: smallest difference of wavelength that is resolved
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'f'
+  name: focal length of the lens behind an etalon
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'r_p'
+  name: radius of a bright ring of an etalon
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'q'
+  name: excess of the order at the centre of the rings
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\lambda_0'
+  name: wavelength for which a stack is made
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'd_\mathrm{H}'
+  name: thickness of a film of high index
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'd_\mathrm{L}'
+  name: thickness of a film of low index
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'n_\mathrm{H}'
+  name: high refractive index of a stack
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'n_\mathrm{L}'
+  name: low refractive index of a stack
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'n_\mathrm{s}'
+  name: refractive index of the glass under a stack
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'Y_N'
+  name: ratio of the fields at the front of a stack
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'N'
+  name: number of pairs of films
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\lambda'
+  name: wavelength of the light
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'd'
+  name: gap between the mirrors
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\Delta d'
+  name: change of the gap
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: 'n'
+  name: refractive index of the gap or of a film
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'm'
+  name: order of a peak
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'm_0'
+  name: order at the centre of the rings
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'm_1'
+  name: order of the first bright ring
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'p'
+  name: number of a bright ring from the centre
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: 'x'
+  name: ratio of the geometric series
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+- symbol: '\theta'
+  name: angle of the beams from the normal
+  dim: 1
+  unit: rad
+  home: E3/09-fabry-perot
+- symbol: 'E_0'
+  name: incident field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/09-fabry-perot
+- symbol: 'E_\mathrm{t}'
+  name: transmitted field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/09-fabry-perot
+- symbol: 'I_0'
+  name: incident irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/09-fabry-perot
+- symbol: 'I_\mathrm{t}'
+  name: transmitted irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/09-fabry-perot
+- symbol: '\Delta\lambda'
+  name: difference of two wavelengths
+  dim: L
+  unit: m
+  home: E3/09-fabry-perot
+- symbol: '\Delta\nu'
+  name: difference of two frequencies
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: '\nu'
+  name: frequency of the light
+  dim: T^-1
+  unit: Hz
+  home: E3/09-fabry-perot
+- symbol: 'y'
+  name: ratio cB/E of the fields at a plane in a stack
+  dim: 1
+  unit: 1
+  home: E3/09-fabry-perot
+
 # A1 Astronomy
 
 - symbol: h
@@ -5601,6 +5902,302 @@
   dim: M L^2 T^-2
   unit: J
   home: Q1/09-franck-hertz
+# Q1 Modern Physics, chapter 10
+- symbol: '\mu'
+  name: magnetic moment of an atom or an orbit
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\mu_z'
+  name: component of a magnetic moment along the field
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\mu_s'
+  name: magnetic moment of the spin of the electron
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: '\gamma'
+  name: gyromagnetic ratio of an orbit
+  dim: M^-1 T I
+  unit: C/kg
+  home: Q1/10-space-quantization
+- symbol: I
+  name: current of an orbiting charge
+  dim: I
+  unit: A
+  home: Q1/10-space-quantization
+- symbol: A
+  name: area enclosed by an orbit
+  dim: L^2
+  unit: m^2
+  home: Q1/10-space-quantization
+- symbol: T
+  name: temperature of the oven
+  dim: Θ
+  unit: K
+  home: Q1/10-space-quantization
+- symbol: 'T_\mathrm{p}'
+  name: period of an orbit
+  dim: T
+  unit: s
+  home: Q1/10-space-quantization
+- symbol: '\omega_\mathrm{L}'
+  name: Larmor angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: Q1/10-space-quantization
+- symbol: G
+  name: magnetic field gradient along the field
+  dim: M T^-2 I^-1 L^-1
+  unit: T/m
+  home: Q1/10-space-quantization
+- symbol: D
+  name: length of the magnet of a beam experiment
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: K
+  name: kinetic energy of an atom of the beam
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: '\Delta'
+  name: distance between two beams at the plate
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: a
+  name: gap between the two bands of the trace
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: b
+  name: distance between the middles of the two bands
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: d
+  name: distance of the beam from the knife edge
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: P
+  name: fraction of the moments in a range
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: n
+  name: number of a Bohr orbit
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: l
+  name: orbital quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: m_l
+  name: magnetic quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: s
+  name: spin quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: m_s
+  name: spin magnetic quantum number
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: g
+  name: g-factor of a magnetic moment
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: S
+  name: spin angular momentum of the electron
+  dim: M L^2 T^-1
+  unit: J s
+  home: Q1/10-space-quantization
+- symbol: 'P_+'
+  name: fraction of the atoms that leave a filter in its plus beam
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: 'P_-'
+  name: fraction of the atoms that leave a filter in its minus beam
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: '\langle S_\theta \rangle'
+  name: mean component of the spin along a tilted axis
+  dim: M L^2 T^-1
+  unit: J s
+  home: Q1/10-space-quantization
+- symbol: E
+  name: energy of a Zeeman sublevel
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: E_0
+  name: energy of a level without a field
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/10-space-quantization
+- symbol: '\Delta f'
+  name: spacing of the Zeeman lines in frequency
+  dim: T^-1
+  unit: Hz
+  home: Q1/10-space-quantization
+- symbol: '\lambda'
+  name: wavelength of a spectral line
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: '\Delta\lambda'
+  name: spacing of the Zeeman lines in wavelength
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: 'g_\mathrm{eff}'
+  name: effective g-factor of a spectral line
+  dim: 1
+  unit: 1
+  home: Q1/10-space-quantization
+- symbol: z
+  name: distance from a magnet along its axis
+  dim: L
+  unit: m
+  home: Q1/10-space-quantization
+- symbol: '\mu'''
+  name: magnetic moment of the second magnet
+  dim: L^2 I
+  unit: J/T
+  home: Q1/10-space-quantization
+- symbol: k
+  name: product of the field and the cube of the distance on the axis of a magnet
+  dim: M T^-2 I^-1 L^3
+  unit: T m^3
+  home: Q1/10-space-quantization
+- symbol: '\Delta M'
+  name: change of the reading of a kitchen scale
+  dim: M
+  unit: kg
+  home: Q1/10-space-quantization
+- symbol: '\lambda'
+  name: de Broglie wavelength of a particle
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: p
+  name: momentum of a particle and of its matter wave
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q1/11-matter-waves
+- symbol: E
+  name: total energy of a free particle
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/11-matter-waves
+- symbol: '\nu'
+  name: frequency of a matter wave
+  dim: T^-1
+  unit: Hz
+  home: Q1/11-matter-waves
+- symbol: V
+  name: accelerating voltage of an electron beam
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: K
+  name: kinetic energy of an accelerated electron
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/11-matter-waves
+- symbol: 'v_\mathrm{p}'
+  name: phase velocity of a matter wave
+  dim: L T^-1
+  unit: m/s
+  home: Q1/11-matter-waves
+- symbol: 'v_\mathrm{g}'
+  name: group velocity of a matter wave
+  dim: L T^-1
+  unit: m/s
+  home: Q1/11-matter-waves
+- symbol: '\omega'
+  name: angular frequency of a matter wave
+  dim: T^-1
+  unit: rad/s
+  home: Q1/11-matter-waves
+- symbol: k
+  name: wave number of a matter wave
+  dim: L^-1
+  unit: rad/m
+  home: Q1/11-matter-waves
+- symbol: '\theta'
+  name: angle of a diffracted beam from the incoming beam
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: d
+  name: spacing of the rows or planes of atoms of a crystal
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: n
+  name: order of a diffracted beam
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: 'V_0'
+  name: inner potential of a crystal for electrons
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: '\theta_\mathrm{B}'
+  name: Bragg angle of a set of planes
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: L
+  name: distance from a film or from slits to the plate
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: D
+  name: diameter of a diffraction ring
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: a
+  name: side of the cubic cell of a crystal
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: P
+  name: voltage from the spark gap of Thomson's camera
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: k
+  name: product of the diameter of a ring and the square root of the corrected voltage
+  dim: M^1/2 L^2 T^-3/2 I^-1/2
+  unit: m V^1/2
+  home: Q1/11-matter-waves
+- symbol: '\psi'
+  name: probability amplitude of a particle
+  dim: L^-3/2
+  unit: m^-3/2
+  home: Q1/11-matter-waves
+- symbol: '\mathrm{d}P'
+  name: probability of finding a particle in a small volume
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
 
 # T1 Thermal Physics
 - symbol: T
@@ -6736,6 +7333,50 @@
   dim: 1
   unit: rad
   home: M3/01-constraints
+- symbol: '\alpha'
+  name: angle of the bars of a scissor lift with the ground
+  dim: 1
+  unit: rad
+  home: M3/01-constraints
+- symbol: 'L'
+  name: length of a bar of a scissor lift
+  dim: L
+  unit: m
+  home: M3/01-constraints
+
+# M3 Analytical Mechanics, chapter 2
+
+- symbol: '\mathcal{L}'
+  name: Lagrangian of a system
+  dim: M L^2 T^-2
+  unit: J
+  home: M3
+
+- symbol: '\mathcal{F}'
+  name: dissipation function of a system
+  dim: M L^2 T^-3
+  unit: W
+  home: M3
+
+- symbol: '\Gamma'
+  name: rate of loss of energy of a mode
+  dim: T^-1
+  unit: 1/s
+  home: M3/02-the-lagrangian
+
+# M3 Analytical Mechanics, chapter 3
+
+- symbol: S
+  name: action of a path
+  dim: M L^2 T^-1
+  unit: J s
+  home: M3/03-hamiltons-principle
+
+- symbol: '\varepsilon_\hbar'
+  name: bend that changes the action by the reduced Planck constant
+  dim: L
+  unit: m
+  home: M3/03-hamiltons-principle
 
 # F5 Computational Physics, chapter 1
 
@@ -6790,3 +7431,489 @@
   dim: T
   unit: s
   home: R1/01-the-problem
+- symbol: '\varphi'
+  name: angle between an arm and the ether wind
+  dim: 1
+  unit: rad
+  home: R1/01-the-problem
+- symbol: 'N'
+  name: shift of the fringes in fringes
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+- symbol: 'A'
+  name: amplitude of the swing of the fringes
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+- symbol: 'A'
+  name: amplitude of a plane wave
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/01-the-wave-function
+- symbol: 'R'
+  name: number of particles that arrive each second
+  dim: T^-1
+  unit: 1/s
+  home: Q2/01-the-wave-function
+- symbol: 'I'
+  name: pair term of two open slits
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\varepsilon'
+  name: what three slits give beyond pairs and single slits
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\delta_2'
+  name: sum of the absolute values of the three pair terms
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\kappa'
+  name: ratio of the three-slit term to the sum of the pair terms
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'L'
+  name: length of a wave train
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\tau'
+  name: time for which a counter is blind after a count
+  dim: T
+  unit: s
+  home: Q2/01-the-wave-function
+- symbol: 'u'
+  name: standard deviation of a result
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\alpha'
+  name: angle of aberration of a star
+  dim: 1
+  unit: rad
+  home: R1/01-the-problem
+- symbol: 'D'
+  name: distance to a star
+  dim: L
+  unit: m
+  home: R1/01-the-problem
+- symbol: 'L_\parallel'
+  name: contracted length of an arm along its motion
+  dim: L
+  unit: m
+  home: R1/01-the-problem
+- symbol: '\kappa'
+  name: dielectric constant of the plastic of a cable
+  dim: 1
+  unit: 1
+  home: R1/01-the-problem
+
+# R1 chapter 2, Einstein's two postulates
+
+- symbol: 'k'
+  name: fraction of the speed of a source that its light would gain
+  dim: 1
+  unit: 1
+  home: R1/02-the-two-postulates
+- symbol: 't_1'
+  name: time at which clock A sends a signal
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_2'
+  name: time on clock B at which the signal arrives
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_3'
+  name: time on clock B at which the reply leaves
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_4'
+  name: time on clock A at which the reply arrives
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\delta'
+  name: offset of clock B from clock A
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{d}'
+  name: delay of a signal on one way
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{r}'
+  name: time at which light reaches the rear door
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 't_\mathrm{f}'
+  name: time at which light reaches the front door
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\Psi'
+  name: wave function in one dimension
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_1'
+  name: wave of slit 1 at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_2'
+  name: wave of slit 2 at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_A'
+  name: wave of slit A at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_B'
+  name: wave of slit B at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\Psi_C'
+  name: wave of slit C at a place on the screen, relative to its value at the centre
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'P'
+  name: count at a place on the screen, or probability
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: '\alpha'
+  name: phase of an amplitude
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\delta'
+  name: relative phase of the waves of two slits
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\varphi'
+  name: extra phase of one way
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: '\beta'
+  name: phase common to all the ways
+  dim: 1
+  unit: rad
+  home: Q2/01-the-wave-function
+- symbol: 'a'
+  name: width of one slit
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'p'
+  name: probability that an electron lands in one strip
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'q'
+  name: number that is 1 for a hit in a strip and 0 for a miss
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'n'
+  name: count in one strip
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'N'
+  name: number of electrons
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'f'
+  name: shape of a wave function before it is normalized
+  dim: 1
+  unit: 1
+  home: Q2/01-the-wave-function
+- symbol: 'b'
+  name: length over which a wave function falls
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 's'
+  name: standard deviation of a Gaussian density
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 'G'
+  name: area under a Gaussian curve
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+
+# E2 chapter 1, Circuits as models
+
+- symbol: 'G'
+  name: conductance
+  dim: M^-1 L^-2 T^3 I^2
+  unit: S
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{s}'
+  name: voltage of an ideal voltage source
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'I_\mathrm{s}'
+  name: current of an ideal current source
+  dim: I
+  unit: A
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{oc}'
+  name: open-circuit voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'I_\mathrm{sc}'
+  name: short-circuit current
+  dim: I
+  unit: A
+  home: E2/01-circuits-as-models
+- symbol: 'V_\mathrm{Th}'
+  name: voltage of a Thévenin equivalent
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/01-circuits-as-models
+- symbol: 'R_\mathrm{Th}'
+  name: resistance of a Thévenin equivalent
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/01-circuits-as-models
+- symbol: 'T_0'
+  name: tick of a light clock in its own frame
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: 'T'
+  name: tick of a moving light clock by the clocks of the platform
+  dim: T
+  unit: s
+  home: R1/02-the-two-postulates
+- symbol: '\gamma'
+  name: Lorentz factor
+  dim: 1
+  unit: 1
+  home: R1/02-the-two-postulates
+- symbol: 'j'
+  name: probability current in one dimension
+  dim: T^-1
+  unit: 1/s
+  home: Q2/01-the-wave-function
+- symbol: '\Phi'
+  name: wave function in momentum space, in one dimension
+  dim: M^-1/2 L^-1/2 T^1/2
+  unit: kg^-1/2 m^-1/2 s^1/2
+  home: Q2/01-the-wave-function
+- symbol: '\hat{p}'
+  name: momentum operator
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q2/01-the-wave-function
+- symbol: '\Delta x'
+  name: standard deviation of the position of a particle
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\Delta p'
+  name: standard deviation of the momentum of a particle
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q2/01-the-wave-function
+- symbol: '\sigma'
+  name: width of a Gaussian packet at a later time
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: '\rho'
+  name: density of the probability to find a particle
+  dim: L^-1
+  unit: 1/m
+  home: Q2/01-the-wave-function
+- symbol: 'k_0'
+  name: wave number that sets a wave function in motion
+  dim: L^-1
+  unit: 1/m
+  home: Q2/01-the-wave-function
+- symbol: 'X'
+  name: mean position of a packet
+  dim: L
+  unit: m
+  home: Q2/01-the-wave-function
+- symbol: 't_2'
+  name: time in which a packet doubles its width
+  dim: T
+  unit: s
+  home: Q2/01-the-wave-function
+- symbol: '\tau'
+  name: mean life of an unstable particle at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\tau_\mu'
+  name: mean life of the muon at rest
+  dim: T
+  unit: s
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_0'
+  name: number of particles at the start
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N'
+  name: number of particles left at the time t
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'L_0'
+  name: length of a rod in its own frame
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{near}'
+  name: width of the near face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{rear}'
+  name: width of the rear face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\alpha'
+  name: angle by which a moving cube seems turned
+  dim: 1
+  unit: rad
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{r}'
+  name: number of muons counted on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{f}'
+  name: number of muons counted at the foot
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'R'
+  name: ratio of the rate at the foot to the rate on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'E'
+  name: energy of a stationary state
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_n'
+  name: energy of the state number n
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'a'
+  name: width of a box or of a well
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'n'
+  name: number of a state
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'c_n'
+  name: amplitude of a state in a superposition
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\xi'
+  name: place in units of the width of a box
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon_0'
+  name: natural unit of energy of a well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'T'
+  name: period of the density of two states
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states
+- symbol: 'T_\mathrm{rev}'
+  name: revival time of a box
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states
+- symbol: 'U_0'
+  name: depth of a finite well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'k'
+  name: wave number inside a well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/02-stationary-states
+- symbol: '\kappa'
+  name: constant of the tail outside a well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/02-stationary-states
+- symbol: 'z'
+  name: half of the phase of the wave across a well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\zeta'
+  name: half width of a well in tail lengths
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'z_0'
+  name: depth of a well as a pure number
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'N'
+  name: number of bound states of a well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'P_\mathrm{out}'
+  name: probability to find a bound particle outside its well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'B'
+  name: binding energy of a particle in a well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'v_\mathrm{max}'
+  name: largest speed of the mean position
+  dim: L T^-1
+  unit: m/s
+  home: Q2/02-stationary-states
+- symbol: '\psi_n'
+  name: state number n of a well
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/02-stationary-states

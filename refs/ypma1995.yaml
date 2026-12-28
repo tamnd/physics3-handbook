@@ -1,0 +1,12 @@
+key: ypma1995
+type: article
+authors: [Tjalling J. Ypma]
+title: "Historical Development of the Newton-Raphson Method"
+journal: SIAM Review
+volume: 37
+number: 4
+year: 1995
+pages: "531-551"
+doi: 10.1137/1037125
+open: false
+note: Traces the method from the texts of Newton, Raphson and Simpson. Newton's De analysi, probably from mid 1669, solves x^3 - 2x - 5 = 0 by expanding a new polynomial at each step, without calculus; it was first described in print by Wallis in 1685 and printed itself in 1711. The second (1713) and third (1726) editions of the Principia apply the step iteratively to Kepler's equation. Raphson (1690) takes each correction from the original polynomial; Simpson (1740) states the step with fluxions for general equations and for systems of two. F5 Chapter 3 takes its history of Newton's method from it.

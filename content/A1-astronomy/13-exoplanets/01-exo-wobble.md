@@ -64,7 +64,7 @@ $$ m \sin i = \qty{56}{m/s} \times \left( \frac{\qty{3.655e5}{s}}{2\pi \times \q
 That is $0.48$ of the mass of Jupiter, or 152 Earth masses. By @eq:hrd-third-law the orbit has $a = (1.11 \times (4.23/365.25)^2)^{1/3}\ \mathrm{au} = \qty{0.053}{au}$. That is seven times closer to its star than Mercury is to the Sun. At that distance the planet must be heated to more than $\qty{1000}{K}$.
 :::
 
-Nobody had expected such a world. A giant planet of the mass of Jupiter, on an orbit of a few days, is a **hot Jupiter**. In the Solar System the giants lie far out, beyond $\qty{5}{au}$. The models of how planets form put the giants there, where ice can freeze. So hot Jupiters most likely formed far out and moved inward later. Later in this chapter we ask how common they are.
+Nobody had expected such a world. A giant planet of the mass of Jupiter, on an orbit of a few days, is a **hot Jupiter**. In the Solar System the giants lie far out, beyond $\qty{5}{au}$. The models of how planets form put the giants there, where ice can freeze. So hot Jupiters most likely formed far out and moved inward later. @sec:exo-census asks how common they are.
 
 ## A metre per second
 

@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-01-kappa.py in Vietnamese.
+'laser': 'laser'
+'weak laser': 'laser yếu'
+'single photons': 'từng photon'
+'Three measured values of kappa with horizontal error bars, one below the other, on an axis from minus 0.02 to 0.02. Laser: 0.0073, with a short bar that does not reach zero. Weak laser: 0.0034, with a bar that reaches just below zero. Single photons: 0.0064, with a long bar from minus 0.006 to 0.018. A grey band covers minus 0.01 to 0.01, and all three dots lie in it. A dotted line marks zero.': 'Ba giá trị đo được của kappa với các thanh sai số nằm ngang, giá trị này dưới giá trị kia, trên một trục từ trừ 0,02 đến 0,02. Laser: 0,0073, với một thanh ngắn không chạm tới không. Laser yếu: 0,0034, với một thanh vượt qua không một chút về phía âm. Từng photon: 0,0064, với một thanh dài từ trừ 0,006 đến 0,018. Một dải màu xám phủ từ trừ 0,01 đến 0,01, và cả ba chấm đều nằm trong đó. Một đường chấm chấm đánh dấu số không.'

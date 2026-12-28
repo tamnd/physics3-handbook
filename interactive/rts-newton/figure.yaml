@@ -1,0 +1,56 @@
+# Chapter 3, fig:rts-newton. Newton's method on f(x) = x^3 - 2x + 2 (sec:rts-newton). The slider sets the start x0
+# from -2.3 to 2. The model repeats Newton of examples/F5/roots with the tolerance 1e-12 and at most 50 steps. The
+# readout gives the number of steps and the last guess. From 0.1, the start, the guesses settle on the cycle of 0
+# and 1; from -2 they reach the root -1.769292 in five steps, as in ExampleNewton_cycle. The say is root for at most
+# 8 steps, slow for more, and cycle when the method gives up. The check values come from the same loop in Python.
+inputs:
+  - key: x0
+    label:
+      en: "Start <var>x</var><sub>0</sub>"
+      vi: "Điểm xuất phát <var>x</var><sub>0</sub>"
+    min: -2.3
+    max: 2
+    step: 0.01
+    start: 0.1
+readout:
+  - key: n
+    label:
+      en: "steps taken"
+      vi: "số bước đã đi"
+    digits: 0
+  - key: x
+    label:
+      en: "the last guess <var>x</var><sub><var>n</var></sub>"
+      vi: "giá trị đoán cuối cùng <var>x</var><sub><var>n</var></sub>"
+    digits: 6
+say:
+  root:
+    en: "The tangents lead straight to the root, and the digits double at each step near it."
+    vi: "Các tiếp tuyến dẫn thẳng tới nghiệm, và gần nghiệm số chữ số đúng tăng gấp đôi sau mỗi bước."
+  slow:
+    en: "The first steps wander, past the hump or the dip or off the picture, before the tangents find the root."
+    vi: "Các bước đầu đi lang thang, qua chỗ lồi, chỗ lõm hoặc ra ngoài hình vẽ, rồi tiếp tuyến mới tìm thấy nghiệm."
+  cycle:
+    en: "The guesses are drawn into the cycle of 0 and 1 and never reach the root."
+    vi: "Các giá trị đoán bị kéo vào chu trình 0 và 1 và không bao giờ tới được nghiệm."
+checks:
+  # the start, 0.1: the cycle of 0 and 1
+  - in: {}
+    out: {n: 50, x: 0, say: cycle}
+  - in: {x0: 0}
+    out: {n: 50, x: 0, say: cycle}
+  - in: {x0: 1}
+    out: {n: 50, x: 1, say: cycle}
+  - in: {x0: 1.5}
+    out: {n: 50, x: 0, say: cycle}
+  # starts that reach the root
+  - in: {x0: -2}
+    out: {n: 5, x: -1.76929235424, say: root}
+  - in: {x0: -2.3}
+    out: {n: 6, x: -1.76929235424, say: root}
+  - in: {x0: 0.9}
+    out: {n: 8, x: -1.76929235424, say: root}
+  - in: {x0: 2}
+    out: {n: 10, x: -1.76929235424, say: slow}
+  - in: {x0: -0.8}
+    out: {n: 24, x: -1.76929235424, say: slow}

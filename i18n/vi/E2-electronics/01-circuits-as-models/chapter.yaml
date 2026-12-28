@@ -1,0 +1,11 @@
+source: content/E2-electronics/01-circuits-as-models/chapter.yaml
+source_hash: "3587e403"
+translator: agent
+reviewed_by: ""
+title: Mạch điện là những mô hình
+budget: 38
+concepts: [ideal-voltage-source, ideal-current-source, load-line, operating-point, reference-node, conductance, node-voltage-method, linear-circuit, wheatstone-bridge, thevenins-theorem, open-circuit-voltage, short-circuit-current, nortons-theorem, source-transformation, input-resistance, loading-error, burden-voltage]
+figures: [e2-01-opening, e2-01-predict, e2-01-ideal-parts, e2-01-real-source, e2-01-capacity, e2-01-load-line, e2-01-nodes, e2-01-ladder, e2-01-superposition, e2-01-bridge, e2-01-thevenin-idea, e2-01-thevenin-divider, e2-01-two-loads, e2-01-power, e2-01-exr-network, e2-01-norton, e2-01-transform-chain, e2-01-meters, e2-01-meter-loading, e2-01-four-wire, e2-01-mean-rms, e2-01-lab-setup, e2-01-lab-readings, e2-01-exr-transform, e2-01-exr-sensor, e2-01-exr-ammeter, e2-01-exr-rms]
+sims: []
+data: []
+sources: [horowitz2015, hayes2016, sedra2015, energizer2019, thevenin1883, helmholtz1853, johnson2003, fluke2020]

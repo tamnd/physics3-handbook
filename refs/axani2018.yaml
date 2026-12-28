@@ -1,0 +1,12 @@
+key: axani2018
+type: article
+authors: [Spencer N. Axani, Katarzyna Frankiewicz, Janet M. Conrad]
+title: "The CosmicWatch Desktop Muon Detector: a self-contained, pocket sized particle detector"
+journal: Journal of Instrumentation
+volume: 13
+year: 2018
+pages: P03019
+doi: 10.1088/1748-0221/13/03/P03019
+url: https://arxiv.org/abs/1801.03029
+open: true
+note: "The design of a detector of a plastic scintillator slab and a silicon photomultiplier that costs about 100 dollars, with the rate of coincidences of two detectors placed one on the other. R1 Chapter 3 uses it for the kit and the rate of 0.28 per second in sec:tdl-muon-lab and in sims/R1/muons."

@@ -67,12 +67,6 @@
     vi: sự sụp đổ của nguyên tử cổ điển
   home: Q1/01-problems-of-1900/04-cri-atoms
   prerequisites: [larmor-formula]
-- id: lorentz-factor
-  term:
-    en: Lorentz factor
-    vi: hệ số Lorentz
-  home: Q1/02-light-and-fast-particles/03-fst-momentum-energy
-  prerequisites: [speed-of-light]
 - id: relativistic-momentum
   term:
     en: relativistic momentum
@@ -906,3 +900,88 @@
   home: Q1/13-schrodinger-equation/06-sch-nature
   prerequisites: [particle-in-a-box]
 # Q2 Quantum Mechanics: its plan adds its concepts
+# Q2 chapter 1, The wave function and its meaning
+- id: relative-phase
+  term:
+    en: relative phase
+    vi: pha tương đối
+  forms:
+    en: [relative phases]
+  home: Q2/01-the-wave-function/01-wfn-two-slits
+  prerequisites: [probability-amplitude, interference]
+- id: probability-density
+  term:
+    en: probability density
+    vi: mật độ xác suất
+  forms:
+    en: [probability densities]
+  home: Q2/01-the-wave-function/02-wfn-density
+  prerequisites: [born-rule, wave-function]
+- id: expectation-value
+  term:
+    en: expectation value
+    vi: giá trị kì vọng
+  forms:
+    en: [expectation values]
+  home: Q2/01-the-wave-function/05-wfn-expectation
+  prerequisites: [probability-density]
+- id: probability-current
+  term:
+    en: probability current
+    vi: dòng xác suất
+  forms:
+    en: [probability currents]
+  home: Q2/01-the-wave-function/06-wfn-current
+  prerequisites: [probability-density, schrodinger-equation]
+- id: momentum-space-wave-function
+  term:
+    en: momentum-space wave function
+    vi: hàm sóng trong không gian động lượng
+  forms:
+    en: [momentum-space wave functions]
+  home: Q2/01-the-wave-function/07-wfn-momentum
+  prerequisites: [wave-function, momentum, wave-packet]
+- id: momentum-operator
+  term:
+    en: momentum operator
+    vi: toán tử động lượng
+  forms:
+    en: [momentum operators]
+  home: Q2/01-the-wave-function/07-wfn-momentum
+  prerequisites: [wave-function, momentum]
+- id: ehrenfest-theorem
+  term:
+    en: "Ehrenfest's theorem"
+    vi: định lí Ehrenfest
+  home: Q2/01-the-wave-function/08-wfn-newton
+  prerequisites: [expectation-value, momentum-operator, newtons-second-law]
+- id: superposition-of-states
+  term:
+    en: superposition of states
+    vi: chồng chất trạng thái
+  forms:
+    en: [superpositions of states]
+  home: Q2/02-stationary-states/02-sst-many-states
+  prerequisites: [superposition-principle, stationary-state, particle-in-a-box]
+- id: quantum-revival
+  term:
+    en: quantum revival
+    vi: sự hồi sinh lượng tử
+  forms:
+    en: [quantum revivals]
+  home: Q2/02-stationary-states/03-sst-motion
+  prerequisites: [superposition-of-states, wave-packet]
+- id: bound-state
+  term:
+    en: bound state
+    vi: trạng thái liên kết
+  forms:
+    en: [bound states]
+  home: Q2/02-stationary-states/04-sst-finite-well
+  prerequisites: [potential-well, time-independent-schrodinger-equation]
+- id: parity
+  term:
+    en: parity
+    vi: tính chẵn lẻ
+  home: Q2/02-stationary-states/05-sst-shape
+  prerequisites: [wave-function, time-independent-schrodinger-equation]

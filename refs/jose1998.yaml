@@ -1,0 +1,10 @@
+key: jose1998
+type: book
+authors: [Jorge V. José, Eugene J. Saletan]
+title: "Classical Dynamics: A Contemporary Approach"
+publisher: Cambridge University Press
+address: Cambridge
+year: 1998
+isbn: 978-0-521-63636-0
+open: false
+note: A graduate text of classical mechanics that treats the configuration space and the phase space as manifolds from the start, with constraints, Lagrange's and Hamilton's equations, and chaos. Read with M3 for the geometry behind its chapters.
