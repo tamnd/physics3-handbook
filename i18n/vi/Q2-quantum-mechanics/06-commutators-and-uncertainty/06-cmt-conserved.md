@@ -60,7 +60,7 @@ Nếu $\hat{A}$ giao hoán với $\hat{H}$ thì sao? Khi ấy vế phải của 
 ::: example ex:cmt-parity (Một bó sóng dao động và ảnh gương của nó)
 Trạng thái thấp nhất của một lò xo được dời sang bên một đoạn $x_0$ rồi được thả ra. Nó dao động. Trong các đại lượng vị trí, động lượng, năng lượng và tính chẵn lẻ, đại lượng nào biến đổi và đại lượng nào giữ nguyên?
 
-*Biến đổi.* Vị trí trung bình đi qua đi lại giữa $+x_0$ và $-x_0$, và động lượng dao động theo nó, sớm hơn một phần tư chu kì. Cả hai đều không giao hoán với $\hat{H}$.
+*Biến đổi.* Vị trí trung bình đi qua đi lại giữa $+x_0$ và $-x_0$, và động lượng cũng dao động, đi trước nó một phần tư chu kì. Cả hai đều không giao hoán với $\hat{H}$.
 
 *Năng lượng.* Nó giữ nguyên ở $\frac12\hbar\omega + \frac12m\omega^2x_0^2 = 1{,}0\,\hbar\omega$.
 
