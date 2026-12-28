@@ -6,6 +6,7 @@ package posterior
 import (
 	"math"
 	"math/rand/v2"
+	"sort"
 	"testing"
 
 	"github.com/tamnd/physics3-handbook/examples/F6/likelihood"
@@ -203,6 +204,29 @@ func TestMarginal(t *testing.T) {
 	}
 	near(t, "sd of the slice", slice.SD(), 0.0045, 0.0001)
 	near(t, "slice against sqrt(1 - r^2)", slice.SD(), sx*math.Sqrt(1-r*r), 0.0002)
+	fixed := Posterior(func(x float64) float64 { return LogLikeSN(sn)(x, -0.55) }, -0.1, 0.2, 3000)
+	near(t, "delta with q0 fixed at -0.55", fixed.Mean(), 0.0052, 0.0001)
+	near(t, "its sd", fixed.SD(), 0.0045, 0.0001)
+	// Below z = 0.1 the data hardly fix q0, and the marginal of delta depends on the range of its prior.
+	low, err := ReadSN(extract, 0.1)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, c := range []struct{ lo, hi, mean, sd float64 }{{-2.5, 1.5, 0.050, 0.025}, {-1, 0, 0.040, 0.015}} {
+		m := Posterior2(LogLikeSN(low), -0.1, 0.2, 150, c.lo, c.hi, 200).MarginalX()
+		near(t, "nearby delta", m.Mean(), c.mean, 0.0006)
+		near(t, "its sd", m.SD(), c.sd, 0.0006)
+	}
+}
+
+// The mean, the median and the mode of 12 counts with a flat prior, written in tau = 1/mu: only the median
+// moves with the variable. The mode of tau is 1/14 and its mean 1/12, while the median is 1/12.668.
+func TestCentres(t *testing.T) {
+	g := Posterior(func(tau float64) float64 { return PoissonPost(12, FlatPrior)(1/tau) - 2*math.Log(tau) },
+		0.005, 1, 99500)
+	near(t, "mode of tau", g.Mode(), 1.0/14, 1e-4)
+	near(t, "mean of tau", g.Mean(), 1.0/12, 1e-5)
+	near(t, "median of tau", 1/g.Quantile(0.5), 12.668, 1e-3)
 }
 
 // The gamma density of shape 13 and rate 1, the posterior of 12 counts with a flat prior: its mean,
@@ -237,6 +261,26 @@ func TestIntervals(t *testing.T) {
 	near(t, "signal hpd lo", lo, 2.20, 0.01)
 	near(t, "signal hpd hi", hi, 15.98, 0.01)
 	near(t, "signal mode", s.Mode(), 7.8, 0.001)
+	// The tail of the posterior above s is P(k <= n | s + b) / P(k <= n | b). The classical upper limit on
+	// the mean of the count solves P(k <= n | mu) = 0.05; less the background it is -1.20, 2.10, 6.31 and
+	// 15.24 for the four counts.
+	cum := func(n int, mu float64) float64 {
+		c, term := 0.0, math.Exp(-mu)
+		for k := 0; k <= n; k++ {
+			c += term
+			term *= mu / float64(k+1)
+		}
+		return c
+	}
+	for _, c := range []struct {
+		n       int
+		classic float64
+	}{{0, -1.20}, {2, 2.10}, {5, 6.31}, {12, 15.24}} {
+		g := signal(c.n)
+		near(t, "tail formula", 1-g.Below(3), cum(c.n, 3+4.2)/cum(c.n, 4.2), 1e-6)
+		near(t, "classical limit", cum(c.n, c.classic+4.2), 0.05, 5e-4)
+	}
+	near(t, "posterior below the classical limit of 2 counts", signal(2).Below(2.10), 0.763, 0.001)
 	empty := Posterior(func(s float64) float64 { return -s }, 0, 60, 60000)
 	near(t, "0 counts, no background", empty.Quantile(0.95), math.Log(20), 1e-3)
 }
@@ -263,6 +307,23 @@ func TestHubble(t *testing.T) {
 	if h.Below(67.4) > 1e-4 {
 		t.Errorf("below Planck: %.2g", h.Below(67.4))
 	}
+	lo, hi = h.HPD(0.68)
+	near(t, "hpd68 lo", lo, 70.33, 0.02)
+	near(t, "hpd68 hi", hi, 72.17, 0.02)
+	k := H0(d.Mean(), MSH0ES) * math.Ln10 / 5
+	near(t, "sd from M alone", k*USH0ES, 0.89, 0.01)
+	near(t, "sd from the supernovae alone", k*d.SD(), 0.27, 0.01)
+	near(t, "the M that gives 73.04", H0(d.Mean(), -19.199), 73.04, 0.02)
+	// q0 fixed at the -0.55 of the standard model, and the nearby supernovae alone with q0 fixed at its mode
+	fixed := Posterior(func(x float64) float64 { return LogLikeSN(sn)(x, -0.55) }, -0.1, 0.2, 3000)
+	near(t, "H0 with q0 = -0.55", H0(fixed.Mean(), MSH0ES), 72.13, 0.01)
+	low, err := ReadSN(extract, 0.1)
+	if err != nil {
+		t.Fatal(err)
+	}
+	nearby := Posterior(func(x float64) float64 { return LogLikeSN(low)(x, -0.449) }, -0.1, 0.2, 3000)
+	near(t, "H0 below z = 0.1", H0(nearby.Mean(), MSH0ES), 71.01, 0.01)
+	near(t, "its sd from the supernovae", H0(nearby.Mean(), MSH0ES)*math.Ln10/5*nearby.SD(), 0.26, 0.01)
 }
 
 // The counts of bay-update: 20 draws of a Poisson mean of 6, each by multiplying uniform numbers until the
@@ -292,4 +353,60 @@ func TestUpdateCounts(t *testing.T) {
 	}, 0, 20, 20000)
 	near(t, "grid mean", g.Mean(), a/b, 1e-4)
 	near(t, "grid sd", g.SD(), math.Sqrt(a)/b, 1e-4)
+}
+
+// The numbers of the exercises of the second half of the chapter.
+func TestExercises(t *testing.T) {
+	sn, err := ReadSN(extract, 0.5)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, c := range []struct{ q0, delta, h0 float64 }{{-0.40, 0.0442, 70.84}, {-0.50, 0.0185, 71.69}} {
+		g := Posterior(func(x float64) float64 { return LogLikeSN(sn)(x, c.q0) }, -0.1, 0.2, 3000)
+		near(t, "slice", g.Mean(), c.delta, 0.0001)
+		near(t, "slice H0", H0(g.Mean(), MSH0ES), c.h0, 0.01)
+	}
+	g := Posterior(PoissonPost(3, FlatPrior), 0, 40, 40000)
+	near(t, "3 counts central lo", g.Quantile(0.025), 1.090, 0.001)
+	near(t, "3 counts central hi", g.Quantile(0.975), 8.767, 0.001)
+	lo, hi := g.HPD(0.95)
+	near(t, "3 counts hpd lo", lo, 0.712, 0.002)
+	near(t, "3 counts hpd hi", hi, 7.948, 0.002)
+	for _, c := range []struct{ b, up float64 }{{1, 2.532}, {4.2, 2.776}} {
+		j := Posterior(func(s float64) float64 { return -0.5*math.Log(s+c.b) - s }, 0, 40, 400000)
+		near(t, "prior 1/sqrt(s+b), 0 counts", j.Quantile(0.95), c.up, 0.001)
+	}
+	one := Posterior(func(s float64) float64 { return math.Log(s+4.2) - s }, 0, 60, 60000)
+	near(t, "1 count, credible", one.Quantile(0.95), 3.512, 0.001)
+	near(t, "1 count, classical", math.Exp(-4.744)*(1+4.744), 0.05, 1e-4)
+	d := Posterior2(LogLikeSN(sn), 0, 0.064, 128, -0.6, -0.3, 120).MarginalX()
+	near(t, "the M that gives 67.4", M70+d.Mean()+5*math.Log10(67.4/70), -19.374, 0.001)
+	hp := PostH0(d, MSH0ES, USH0ES, 60, 85, 1000, 200)
+	s := 0.0
+	for i := range hp.P {
+		hp.P[i] /= hp.X[i]
+		s += hp.P[i] * hp.DX
+	}
+	for i := range hp.P {
+		hp.P[i] /= s
+	}
+	near(t, "flat in ln H0", hp.Mean(), 71.258, 0.001)
+	all, err := ReadSN(extract, 2)
+	if err != nil {
+		t.Fatal(err)
+	}
+	sort.Slice(all, func(i, j int) bool { return all[i].Z < all[j].Z })
+	f := Posterior(func(x float64) float64 { return LogLikeSN(all[:50])(x, -0.449) }, -0.3, 0.4, 7000)
+	h := PostH0(f, MSH0ES, USH0ES, 50, 95, 2000, 200)
+	near(t, "50 nearest, z", all[49].Z, 0.0312, 0.0001)
+	near(t, "50 nearest, delta", f.Mean(), 0.0281, 0.0001)
+	near(t, "its sd", f.SD(), 0.0174, 0.0001)
+	near(t, "50 nearest, H0", h.Mean(), 71.39, 0.01)
+	near(t, "its sd", h.SD(), 1.06, 0.01)
+	a, b := GammaUpdate(16, 4, UpdateCounts[:5])
+	near(t, "after 5 counts", a/b, 5, 1e-12)
+	near(t, "its sd", math.Sqrt(a)/b, 0.745, 0.001)
+	a, b = GammaUpdate(1, 0, UpdateCounts)
+	near(t, "flat prior, 20 counts", a/b, 6.15, 1e-12)
+	near(t, "its sd", math.Sqrt(a)/b, 0.555, 0.001)
 }

@@ -64,6 +64,30 @@ Complete the square in $\theta$ (@exr:bay-gauss-product). The posterior is a Gau
 $$ \hat\theta = \frac{w_1 x_1 + w_2 x_2}{w_1 + w_2} , \qquad \frac{1}{u^2(\hat\theta)} = w_1 + w_2 , \qquad w_i = \frac{1}{u_i^2} . $$ {#eq:bay-gauss-product}
 This is the weighted mean of F2, @eq:cmb-wmean with its uncertainty @eq:cmb-u-wmean. So the weighted mean is Bayes' theorem for Gaussian errors, with the first result as the prior of the second.
 
+Counts work the same way. Suppose an earlier run saw 16 counts in 4 intervals. Started from the prior flat in $\ln \mu$, it leaves the gamma density of shape 16 and rate 4, with mean 4 and standard deviation 1. Take that as the prior of a new run of $n$ intervals with the counts $k_1, \dots, k_n$. Each interval multiplies the density by $\mu^{k_i} e^{-\mu}$, so the shape grows by the count and the rate by one. For a prior of mean $m$ and rate 4 the posterior mean is
+$$ \hat\mu = \frac{4m + \sum_i k_i}{4 + n} = w\, m + (1 - w)\, \bar k , \qquad w = \frac{4}{4 + n} , $$ {#eq:bay-update}
+where $\bar k$ is the mean count. This is again a weighted mean of the prior and the data. The prior counts as 4 intervals, and its weight falls as the new intervals pile up. `GammaUpdate` does the sum:
+
+```go file=examples/F6/posterior/posterior.go region=update
+// GammaUpdate returns the posterior of a Poisson mean for a gamma prior of shape a and rate b: the
+// prior times the likelihood of the counts is the gamma density of shape a plus the sum of the counts,
+// and rate b plus their number. Its mean is a/b, and its standard deviation is sqrt(a)/b.
+func GammaUpdate(a, b float64, counts []int) (shape, rate float64) {
+    shape, rate = a, b
+    for _, k := range counts {
+        shape += float64(k)
+        rate++
+    }
+    return shape, rate
+}
+```
+
+@fig:bay-update draws a simulation with the true mean 6. Its 20 counts add up to 122, a mean count of 6.10. The posterior is the gamma density of shape 138 and rate 24, with mean 5.75 and standard deviation 0.49. The prior still holds one sixth of the weight and pulls the mean down from 6.10 by 0.35. In the moving figure you can change the prior mean and the number of counts.
+
+::: figure fig:bay-update {fig=f6-04-update width=1 interactive=bay-update}
+A prior from an earlier run and the posterior after 20 new counts. The prior is the gamma density of shape 16 and rate 4, with mean 4 (dashed). The 20 counts were drawn with the true mean 6 (dotted line) and add up to 122. The posterior is the gamma density of shape 138 and rate 24: $5.75 \pm 0.49$ (accent).
+:::
+
 ## The prior as a statement you defend
 
 The Hubble constant shows what can go wrong. The Planck satellite found $H_0 = 67.4 \pm 0.5$ km/s/Mpc from the cosmic microwave background [@planck2020]. The SH0ES team found $73.04 \pm 1.04$ from the distance ladder [@riess2022]. Take Planck as the prior and SH0ES as the data. @eq:bay-gauss-product gives $68.46 \pm 0.45$, a narrow posterior that looks precise.
