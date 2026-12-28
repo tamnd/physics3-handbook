@@ -628,3 +628,81 @@ symbols:
     concept: ""
     volume: E2/02-signals-in-time-and-frequency
     local: true
+  - latex: 'I_\mathrm{D}'
+    macro: ""
+    meaning: current through a diode
+    concept: diode
+    volume: E2/03-diodes
+    local: false
+  - latex: 'V_\mathrm{D}'
+    macro: ""
+    meaning: voltage of a diode
+    concept: diode
+    volume: E2/03-diodes
+    local: false
+  - latex: 'V_\mathrm{F}'
+    macro: ""
+    meaning: fixed forward drop of a diode
+    concept: diode
+    volume: E2/03-diodes
+    local: false
+  - latex: 'I_\mathrm{S}'
+    macro: ""
+    meaning: saturation current of a diode
+    concept: diode
+    volume: E2/03-diodes
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: ideality factor of a diode
+    concept: ideality-factor
+    volume: E2/03-diodes
+    local: true
+  - latex: 'V_\mathrm{T}'
+    macro: ""
+    meaning: thermal voltage
+    concept: ""
+    volume: E2/03-diodes
+    local: false
+  - latex: 'r_\mathrm{d}'
+    macro: ""
+    meaning: dynamic resistance of a diode
+    concept: diode
+    volume: E2/03-diodes
+    local: false
+  - latex: 'V_\mathrm{p}'
+    macro: ""
+    meaning: peak of the AC voltage that feeds a rectifier
+    concept: rectifier
+    volume: E2/03-diodes
+    local: true
+  - latex: 'f_\mathrm{r}'
+    macro: ""
+    meaning: frequency of the peaks at the output of a rectifier
+    concept: ripple-voltage
+    volume: E2/03-diodes
+    local: true
+  - latex: 'V_\mathrm{Z}'
+    macro: ""
+    meaning: Zener voltage
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'r_\mathrm{z}'
+    macro: ""
+    meaning: dynamic resistance of a Zener diode
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{Z}'
+    macro: ""
+    meaning: current through a Zener diode
+    concept: zener-diode
+    volume: E2/03-diodes
+    local: true
+  - latex: 'I_\mathrm{ph}'
+    macro: ""
+    meaning: current that light frees in a photodiode
+    concept: photodiode
+    volume: E2/03-diodes
+    local: true

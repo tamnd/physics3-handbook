@@ -14,6 +14,8 @@ Earle Hesse Kennard, an American physicist at Cornell University, gave the exact
 
 The mathematics was older than the physics. A function and its Fourier transform cannot both be narrow. Engineers of radio knew the trade between the length of a signal and its band. Dennis Gabor wrote it as an uncertainty relation for signals in 1946, and he pointed to the quantum relation as its model [@gabor1946]. Gabor later received the Nobel Prize in Physics for 1971, for the invention of holography.
 
+Clifford Shull had used neutrons to find the places of atoms in crystals since the late 1940s, first at Oak Ridge with Ernest Wollan [@shull1995]. At the Massachusetts Institute of Technology he turned to the neutron itself, and the single slit of 1969 was one of those tests [@shull1969]. He shared the Nobel Prize in Physics for 1994 with Bertram Brockhouse, for the scattering of neutrons.
+
 ## Uses today
 
 Lasers now make pulses of light a few femtoseconds long. By the time-frequency relation such a pulse must hold a wide band of colours. A pulse of 5 fs at 800 nm has a band about 90 THz wide, from about 720 to 910 nm at half height (@eq:ftr-fwhm-product). Pulses of attoseconds, which follow electrons in atoms, received the Nobel Prize in Physics for 2023. Their makers must keep every colour in step, because glass and air bend $\omega(k)$ and spread the pulse, as @sec:wpk-spreading describes.
@@ -35,6 +37,7 @@ Krane treats wave packets and the uncertainty relation at the level of this volu
 - An electron packet of the size of an atom doubles in a third of a femtosecond. Why do the electrons in atoms not spread away?
 - A grain of dust would spread in about a year in empty space. Is the classical world of fixed places a result of size, of collisions, or of both?
 - Kennard's form with standard deviations has the constant $\hbar/2$, and the slit gives $h$. Are these two different laws?
+- The natural width of a line is often explained by saying that a level of short life may borrow energy for a while. What is wrong with that picture?
 
 ## Where it goes
 

@@ -1,0 +1,12 @@
+key: hafele1972b
+type: article
+authors: [J. C. Hafele, Richard E. Keating]
+title: "Around-the-World Atomic Clocks: Observed Relativistic Time Gains"
+journal: Science
+volume: 177
+number: 4044
+year: 1972
+pages: 168-170
+doi: 10.1126/science.177.4044.168
+open: false
+note: The result of the flights of 1971. Table 1 gives the time gained by each of the four clocks (serial numbers 120, 361, 408 and 447), -57, -74, -55 and -51 ns east and 277, 284, 266 and 266 ns west, with the means -59 +- 10 and 273 +- 7 ns. The abstract calls it an unambiguous empirical resolution of the famous clock paradox with macroscopic clocks. R1 Chapter 6 uses it in sec:twn-clocks-flown and the data set hafele-keating-1972.

@@ -1,0 +1,4 @@
+# The labels of figs/R1/r1-06-exr-pieces.py in Vietnamese.
+'$x$ (light years)': '$x$ (năm ánh sáng)'
+'$ct$ (years)': '$ct$ (năm)'
+'A spacetime diagram of S, with x across from 0 to 3 light years and c t up from 0 to 9 years. A world line of three straight pieces leaves the origin, leans to the right up to the event 2, 4, runs straight up to the event 2, 6, and leans back to the left to the event 0, 9 on the time axis. The corners are marked with dots and their coordinates.': 'Một giản đồ không thời gian của S, với x nằm ngang từ 0 tới 3 năm ánh sáng và c t hướng lên từ 0 tới 9 năm. Một đường vũ trụ gồm ba đoạn thẳng rời gốc, nghiêng sang phải lên tới sự kiện (2, 4), đi thẳng lên tới sự kiện (2, 6), rồi nghiêng ngược sang trái tới sự kiện (0, 9) trên trục thời gian. Các góc được đánh dấu bằng chấm và tọa độ của chúng.'

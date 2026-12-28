@@ -17,7 +17,7 @@ $$ T = \frac{4\pi}{d}\sqrt{\frac{I\ell}{mg}} , \qquad I = \frac{mgd^2}{16\pi^2\e
 Đây là công thức ở đầu chương. Mômen quán tính quanh đường thẳng đứng tỉ lệ với bình phương chu kì.
 
 ::: figure fig:tns-bifilar {fig=f4-12-bifilar width=1}
-Vì sao vật treo trên hai sợi chỉ xoắn trở lại. (a) Nhìn từ trên xuống: vật bị vặn một góc $\phi$ quanh đường thẳng đứng qua tâm. Đầu dưới của mỗi sợi chỉ, cách đường ấy $d/2$, đã dịch đi $(d/2)\phi$. (b) Nhìn từ bên cạnh, một sợi chỉ dài $\ell$, nghiêng một góc $(d/2)\phi/\ell$. Lực căng $mg/2$ của nó có một thành phần nằm ngang $(mg/2)(d/2)\phi/\ell$ (tô nổi), kéo vật trở lại.
+Vì sao vật treo trên hai sợi chỉ xoắn trở lại. (a) Nhìn từ trên xuống: vật bị vặn một góc $\phi$ quanh đường thẳng đứng qua tâm. Đầu dưới của mỗi sợi chỉ, cách đường ấy $d/2$, đã dịch đi $(d/2)\phi$. (b) Nhìn từ bên cạnh, một sợi chỉ dài $\ell$, nghiêng một góc $(d/2)\phi/\ell$. Lực căng $mg/2$ của nó có một thành phần nằm ngang $(mg/2)(d/2)\phi/\ell$ (màu nhấn), kéo vật trở lại.
 :::
 
 Bài thí nghiệm còn dựa vào một bước nữa. Giữ nguyên hai sợi chỉ, khoảng cách giữa chúng và chiếc điện thoại. Khi đó $m$, $g$, $d$ và $\ell$ như nhau với mọi cách treo, và $I$ tỉ lệ với $T^2$ theo cùng một hệ số. Quy tắc cho đường chéo, $I_{\hat{n}} = I_1\cos^2\theta + I_2\sin^2\theta$, trở thành một quy tắc cho các chu kì:
@@ -72,7 +72,7 @@ Trang này không có bộ số liệu đo. Với hộp đồng chất ở đầ
 Điện thoại của bạn sẽ cho các chu kì khác, lệch vài phần trăm so với các số trên, vì khối lượng của nó không phân bố đều. Điều phải khớp là $T_{\hat{n}}$ bạn đo được và giá trị dự đoán từ chính $T_1$, $T_2$ và $\theta$ của bạn. Đọc từ các đỉnh trên bản ghi của con quay hồi chuyển, mỗi chu kì chính xác đến khoảng \qty{0.3}{\%}. Tỉ số biên độ đọc chính xác đến \qty{2}{\%} cho $\theta$ chính xác đến $0{,}45^\circ$, và $T_{\hat{n}}$ dự đoán chính xác đến khoảng \qty{0.6}{\%}. Đồng hồ bấm giây qua 10 dao động chính xác đến khoảng \qty{0.2}{s}, tức \qty{1.6}{\%} của $T_{\hat{n}}$, vẫn nhỏ hơn rất nhiều so với \qty{20}{\%} giữa quy tắc và giá trị trung bình.
 
 ::: figure fig:tns-lab-expect {fig=f4-12-lab-expect width=1}
-Kết quả bài thí nghiệm nên cho với một hộp đồng chất giống chiếc điện thoại ở đầu chương. (a) Bản ghi của con quay hồi chuyển khi điện thoại treo ở một góc: vận tốc góc quanh $y$ và vận tốc góc quanh $x$, bằng $0{,}485$ lần, cả hai cùng chu kì \qty{1.248}{s}. (b) Chu kì theo góc $\theta$ giữa đường thẳng đứng và cạnh dài, từ @eq:tns-lab-periods (tô nổi), với cạnh dài, đường chéo và cạnh ngắn (các chấm). Trung bình của hai cạnh, \qty{1.500}{s}, được đánh dấu ở đường chéo (vòng tròn rỗng).
+Kết quả bài thí nghiệm nên cho với một hộp đồng chất giống chiếc điện thoại ở đầu chương. (a) Bản ghi của con quay hồi chuyển khi điện thoại treo ở một góc: vận tốc góc quanh $y$ và vận tốc góc quanh $x$, bằng $0{,}485$ lần, cả hai cùng chu kì \qty{1.248}{s}. (b) Chu kì theo góc $\theta$ giữa đường thẳng đứng và cạnh dài, từ @eq:tns-lab-periods (màu nhấn), với cạnh dài, đường chéo và cạnh ngắn (các chấm). Trung bình của hai cạnh, \qty{1.500}{s}, được đánh dấu ở đường chéo (vòng tròn rỗng).
 :::
 
 ## Bài thí nghiệm cho thấy gì

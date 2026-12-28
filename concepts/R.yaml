@@ -121,10 +121,33 @@
     en: [world lines]
   home: R1/05-spacetime-diagrams/01-std-world-lines
   prerequisites: [spacetime-diagram]
+- id: spacetime-interval
+  term:
+    en: spacetime interval
+    vi: khoảng không thời gian
+  forms:
+    en: [spacetime intervals]
+  home: R1/05-spacetime-diagrams/04-std-interval
+  prerequisites: [lorentz-transformation, spacetime-diagram]
+- id: light-cone
+  term:
+    en: light cone
+    vi: nón ánh sáng
+  forms:
+    en: [light cones]
+  home: R1/05-spacetime-diagrams/05-std-causality
+  prerequisites: [spacetime-interval, world-line]
+- id: causality-in-relativity
+  term:
+    en: causality
+    vi: tính nhân quả
+  home: R1/05-spacetime-diagrams/05-std-causality
+  prerequisites: [light-cone]
 - id: proper-time
   term:
     en: proper time
-  home: R1/06-the-twin-paradox
+    vi: thời gian riêng
+  home: R1/06-the-twin-paradox/01-twn-proper-time
   prerequisites: [lorentz-transformation]
 - id: four-momentum
   term:

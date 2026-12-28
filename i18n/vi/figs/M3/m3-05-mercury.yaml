@@ -1,0 +1,11 @@
+# The labels of figs/M3/m3-05-mercury.py in Vietnamese.
+'$\Delta\varpi\;(\mathrm{arcsec/cy})$': '$\Delta\varpi\;(\text{giây cung/thế kỉ})$'
+'Venus': 'Sao Kim'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'Uranus, Neptune, Sun': 'Thiên Vương, Hải Vương, Mặt Trời'
+'the rest': 'phần còn lại'
+'relativity': 'tương đối tính'
+'A bar chart of arcseconds a century, from 0 to 300, one bar for each cause. Venus 277.9, Earth 90.0, Mars 2.5, Jupiter 153.6, Saturn 7.3, Uranus, Neptune and the Sun together 0.2, and the rest 42.6 with an error bar. A dashed line at 43.0 for general relativity passes through the end of the last bar.': 'Biểu đồ cột theo giây cung mỗi thế kỉ, từ 0 đến 300, mỗi nguyên nhân một cột. Sao Kim 277,9, Trái Đất 90,0, Sao Hỏa 2,5, Sao Mộc 153,6, Sao Thổ 7,3, Sao Thiên Vương, Sao Hải Vương và Mặt Trời cộng lại 0,2, và phần còn lại 42,6 với một thanh sai số. Một đường nét đứt ở 43,0 cho thuyết tương đối rộng đi qua đầu cột cuối cùng.'

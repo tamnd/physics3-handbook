@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-04-phase.py in Vietnamese.
+'(a)~balls': '(a)~quả bóng'
+'(b)~states': '(b)~trạng thái'
+'Panel a: five circles about the origin, the place across and the momentum upwards. Their radii are 1, 1.7, 2.2, 2.6 and 3, so they lie closer and closer. The ring between the second and the third circle is shaded. Panel b: dots for the spread against n from 0 to 12. They start at 0.71 and rise more and more slowly to 3.5. A dashed line starts at 0 and comes closer to them.': 'Hình a: năm đường tròn quanh gốc toạ độ, vị trí theo chiều ngang và động lượng theo chiều đứng. Bán kính của chúng là 1; 1,7; 2,2; 2,6 và 3, nên chúng mỗi lúc một sát nhau. Vành giữa đường tròn thứ hai và thứ ba được tô màu. Hình b: các chấm cho độ tản mạn theo n từ 0 đến 12. Chúng bắt đầu ở 0,71 và tăng mỗi lúc một chậm đến 3,5. Một đường đứt nét bắt đầu ở 0 và tiến lại gần chúng.'

@@ -1,0 +1,11 @@
+# The labels of figs/B2/b2-01-shares.py in Vietnamese.
+'coal': 'than'
+'oil': 'dầu'
+'gas': 'khí'
+'hydro': 'thuỷ điện'
+'solar': 'mặt trời'
+'wind': 'gió'
+'substitution': 'thay thế'
+'physical energy content': 'hàm lượng năng lượng vật lí'
+? 'A horizontal bar chart of the share of each source in the primary energy of Vietnam in 2024, in percent from 0 to 60, with two bars for each source: substitution and physical energy content. Coal 47.0 and 55.1; oil 26.3 and 29.1; gas 4.1 and 4.9; hydro 14.7 and 7.0; solar 4.3 and 2.6; wind 2.1 and 1.0.'
+: 'Biểu đồ cột ngang của tỉ trọng mỗi nguồn trong năng lượng sơ cấp của Việt Nam năm 2024, tính bằng phần trăm từ 0 tới 60, với hai cột cho mỗi nguồn: thay thế và hàm lượng năng lượng vật lí. Than 47,0 và 55,1; dầu 26,3 và 29,1; khí 4,1 và 4,9; thuỷ điện 14,7 và 7,0; mặt trời 4,3 và 2,6; gió 2,1 và 1,0.'

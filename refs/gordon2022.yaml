@@ -1,0 +1,11 @@
+key: gordon2022
+type: article
+authors: [I. E. Gordon, L. S. Rothman, R. J. Hargreaves, R. Hashemi, others]
+title: "The HITRAN2020 molecular spectroscopic database"
+journal: Journal of Quantitative Spectroscopy and Radiative Transfer
+volume: 277
+year: 2022
+pages: "107949"
+doi: 10.1016/j.jqsrt.2021.107949
+open: false
+note: "The tables of lines of small molecules. For carbon 13 with oxygen 16 the line P(1) and the energy of the level where it starts add up to 2096.067 per cm, the first step of the swing."

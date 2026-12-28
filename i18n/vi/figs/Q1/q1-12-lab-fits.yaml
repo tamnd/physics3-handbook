@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-12-lab-fits.py in Vietnamese.
+'slope 0.887': 'hệ số góc 0,887'
+'slope $7.64\ \mathrm{mm^2}$': 'hệ số góc $7{,}64\ \mathrm{mm^2}$'
+'(a)~the tone bursts': '(a)~các xung âm'
+'(b)~the slits': '(b)~các khe'
+'Two graphs. Graph a: the width delta f in hertz, from 0 to 200, against 1 over T in 1 over seconds, from 0 to 220. Six dots lie close to a straight line through the origin, the highest at 200 and 177 hertz. Graph b: the distance D3 in millimetres, from 0 to 90, against 1 over a in 1 over millimetres, from 0 to 11. Four dots lie close to a straight line through the origin, the highest at 10 and 75.': 'Hai đồ thị. Đồ thị a: độ rộng delta f tính bằng héc, từ 0 đến 200, theo 1 chia T tính bằng 1 trên giây, từ 0 đến 220. Sáu chấm nằm gần một đường thẳng qua gốc toạ độ, chấm cao nhất ở 200 và 177 héc. Đồ thị b: khoảng cách D3 tính bằng milimét, từ 0 đến 90, theo 1 chia a tính bằng 1 trên milimét, từ 0 đến 11. Bốn chấm nằm gần một đường thẳng qua gốc toạ độ, chấm cao nhất ở 10 và 75.'

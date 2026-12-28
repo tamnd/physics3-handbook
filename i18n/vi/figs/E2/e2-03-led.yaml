@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-03-led.py in Vietnamese.
+'Two panels. The first is a circuit: a USB supply of 5.0 volts, a resistor of 330 ohms along the top wire, and an LED from the top wire down to the bottom wire, pointing down, with two small arrows leaving it for its light. The second is a graph of current, from 0 to 20 milliamperes, against voltage, from 0 to 5 volts. Three steep curves rise one after another: a small silicon diode near 0.7 volts, the red LED near 1.8 volts and the green LED near 2.4 volts. A straight load line falls from 15 milliamperes at zero volts to zero at 5 volts. It crosses the red curve at 9.8 milliamperes and the green curve at 8.0 milliamperes.': 'Hai hình. Hình thứ nhất là một mạch điện: nguồn USB 5,0 vôn, điện trở 330 ôm trên dây trên, và một LED nối từ dây trên xuống dây dưới, hướng xuống, có hai mũi tên nhỏ đi ra chỉ ánh sáng của nó. Hình thứ hai là đồ thị dòng điện, từ 0 đến 20 miliampe, theo hiệu điện thế, từ 0 đến 5 vôn. Ba đường cong dốc lần lượt vọt lên: một điốt silic nhỏ ở gần 0,7 vôn, LED đỏ ở gần 1,8 vôn và LED xanh lục ở gần 2,4 vôn. Một đường tải thẳng đi xuống từ 15 miliampe ở không vôn tới không ở 5 vôn. Nó cắt đường của LED đỏ ở 9,8 miliampe và đường của LED xanh lục ở 8,0 miliampe.'
+'(a)~the circuit': '(a)~mạch điện'
+'(b)~three curves and one load line': '(b)~ba đường cong, một đường tải'
+'USB': 'USB'
+'red': 'đỏ'
+'green': 'xanh lục'
+'load line': 'đường tải'

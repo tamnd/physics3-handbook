@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.4pt" height="98.44pt" viewBox="0 0 369.4 98.44">
 <!-- figure e3-10-rayleigh from figs/E3/e3-10-rayleigh.py, function rayleigh; fig:dif-rayleigh -->
-<metadata id="m3-figure">{"name": "e3-10-rayleigh", "source": "figs/E3/e3-10-rayleigh.py", "function": "rayleigh", "labels": ["fig:dif-rayleigh"], "sha256": "e428564b853f65f6768b524ee772e427c595a6e62b10732f4e039f56ffb02be8", "alt": "Three graphs of irradiance against the angle in units of theta R, from minus 2.5 to 2.5. In each, two thin Airy curves, one for each star, and a thick curve for their sum. (a) At the separation 1.5 theta R the sum has two clear peaks with a deep dip between them. (b) At theta R the sum dips to 0.735 of its peaks halfway between the stars. (c) At 0.6 theta R the sum has one peak, about 1.4 times as high as one star."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-rayleigh", "source": "figs/E3/e3-10-rayleigh.py", "function": "rayleigh", "labels": ["fig:dif-rayleigh"], "sha256": "27324f1b1be5cabb22198ceb83ae8fb7ddcaa30fc768ed48ef743909cff625eb", "alt": "Three graphs of irradiance against the angle in units of theta R, from minus 2.5 to 2.5. In each, two thin Airy curves, one for each star, and a thick curve for their sum. (a) At the separation 1.5 theta R the sum has two clear peaks with a deep dip between them. (b) At theta R the sum dips to 0.735 of its peaks halfway between the stars. (c) At 0.6 theta R the sum has one peak, about 1.4 times as high as one star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -77,9 +77,9 @@ def airy_fig(a, b):
         f.point(r, math.log10(v), color="accent", r=1.6)
         b.segment(p + (0, 0.05), f(r, yl), color="ink", width=style.CONSTR)
         b.label(f(r, yl), f"{v:.4f}", pos="above", gap=1)
-    # a key for the two curves
-    for y, dash, col, w, name in ((-3.0, "solid", "accent", style.CURVE, "hole"),
-                                  (-3.5, "dashed", "ink", style.VECTOR, "slit")):
-        b.segment(f(0.06, y), f(0.30, y), color=col, width=w, dash=dash)
-        b.text(f(0.33, y), name, pos="right", gap=1)
+    # a key for the two curves, between the ticks of 10^-3 and 10^-4 and clear of the axis
+    for y, dash, col, w, name in ((-3.28, "solid", "accent", style.CURVE, "hole"),
+                                  (-3.68, "dashed", "ink", style.VECTOR, "slit")):
+        b.segment(f(0.16, y), f(0.38, y), color=col, width=w, dash=dash)
+        b.text(f(0.41, y), name, pos="right", gap=1)
     b.caption = "a section, log scale"

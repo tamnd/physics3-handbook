@@ -1761,3 +1761,15 @@
     vi: định lí Noether
   home: M3/04-symmetry-and-conservation/05-noe-theorem
   prerequisites: [generalized-momentum, cyclic-coordinate, energy-function]
+- id: apsidal-angle
+  term:
+    en: apsidal angle
+    vi: góc cận viễn
+  home: M3/05-central-forces-and-scattering/03-orb-orbit-equation
+  prerequisites: [central-force, effective-potential, turning-point]
+- id: bertrands-theorem
+  term:
+    en: Bertrand's theorem
+    vi: định lí Bertrand
+  home: M3/05-central-forces-and-scattering/03-orb-orbit-equation
+  prerequisites: [apsidal-angle, keplers-laws]

@@ -1,0 +1,11 @@
+source: content/E2-electronics/03-diodes/chapter.yaml
+source_hash: "4d4c22d5"
+translator: agent
+reviewed_by: ""
+title: Điốt
+budget: 38
+concepts: [diode, ideality-factor, rectifier, ripple-voltage, switching-power-supply, zener-diode, light-emitting-diode, photodiode]
+figures: [e2-03-opening, e2-03-predict, e2-03-valve, e2-03-curve, e2-03-models, e2-03-load-line, e2-03-junction, e2-03-log-curve, e2-03-small-signal, e2-03-temperature, e2-03-half-wave, e2-03-bridge, e2-03-rectified, e2-03-ripple, e2-03-charger, e2-03-core, e2-03-exr-backup, e2-03-exr-supply, e2-03-zener, e2-03-led, e2-03-photodiode, e2-03-lab-setup, e2-03-lab-fit]
+sims: []
+data: []
+sources: [horowitz2015, sedra2015, shockley1949, vishay2011bpw34, vishay2015redled, vishay2023greenled, vishay2024bzx55, vishay2024diode]

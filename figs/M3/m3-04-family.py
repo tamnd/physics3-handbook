@@ -56,8 +56,9 @@ def panel(a, p0, p1, extra=None):
         a.point(x, color=c, r=2.0)
         a.arrow(x, x + 0.12 * v, color=c)
     a.circle((0, 0), 0.008, color="ink", width=style.CTRL, fill="white")
-    a.arc((0, 0), 0.10, 0, 40, color="series2", width=style.CTRL, arrow="->")
-    a.label((0.10 * math.cos(math.radians(20)), 0.10 * math.sin(math.radians(20))), r"40^\circ", pos="right", gap=2,
+    a.arc((0, 0), 0.12, 0, 40, color="series2", width=style.CTRL, arrow="->")
+    # The label sits inside the arc, where no path comes within 0.019 of its box in either panel.
+    a.label((0.07 * math.cos(math.radians(15)), 0.07 * math.sin(math.radians(15))), r"40^\circ", pos="center",
             color="series2")
     a.label((0.27, 0), "x", pos="right", gap=2)
     a.label((0, 0.27), "y", pos="above", gap=2)

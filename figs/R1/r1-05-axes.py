@@ -5,7 +5,7 @@ S, with x and ct in kilometres; the moving figure std-axes lets the reader chang
 dashed ray of light x = ct. Marks of S' at its kilometres, (0.75k, 1.25k) and (1.25k, 0.75k).
 (b) The flash F at x = 1.20 km, ct = 3.00 km (X_FL, CT_FL of _r1_05). The line through F parallel to the x' axis,
 ct - 0.6 x = 2.28, meets the ct' axis at (2.14, 3.56), where ct' = 2.85; the line parallel to the ct' axis,
-x - 0.6 ct = -0.60, meets the x' axis at (-0.94, -0.56), where x' = -0.75.
+x - 0.6 ct = -0.60, meets the x' axis at (-0.94, -0.56), where x' = -0.75. Panel (b) leaves out the number -1 on the x axis, which would touch the label -0.75.
 """
 
 import math
@@ -35,11 +35,11 @@ ALT = ("Two spacetime diagrams side by side, with x across and c t up in kilomet
        "prime axis behind the origin at minus 0.75.")
 
 
-def frame(c):
+def frame(c, xs=(-1, 1, 2, 3)):
     c.view(-1.75, 3.6, -1.1, 4.55)
     light(c, (-1.0, -1.0), (3.3, 3.3))
     axes_st(c, -1.4, 3.0, -0.9, 3.9)
-    ticks_st(c, xs=(-1, 1, 2, 3), ys=(1, 2, 3))
+    ticks_st(c, xs=xs, ys=(1, 2, 3))
     axes_moving(c, B, -0.9, 4.0, -1.4, 3.1, tmarks=(1, 2, 3), xmarks=(-1, 1, 2))
 
 
@@ -49,7 +49,7 @@ def axes_fig(a, b):
     a.angle((0.0, 0.0), (B, 1.0), (0.0, 1.0), label=r"\theta", r=24.0, color="accent")
     a.angle((0.0, 0.0), (1.0, 0.0), (1.0, B), label=r"\theta", r=24.0, color="accent")
     a.caption = "the axes of $S'$ at $0.6c$"
-    frame(b)
+    frame(b, xs=(1, 2, 3))
     b.path([(X_FL, CT_FL), (B * K_T, K_T)], color="ink", width=style.CTRL, dash="dashed")
     b.path([(X_FL, CT_FL), (K_X, B * K_X)], color="ink", width=style.CTRL, dash="dashed")
     b.point((X_FL, CT_FL), color="ink", r=2.4)
@@ -57,5 +57,5 @@ def axes_fig(a, b):
     b.point((B * K_T, K_T), color="accent", r=1.8)
     b.label((B * K_T, K_T), "2.85", pos="right", color="accent", gap=3)
     b.point((K_X, B * K_X), color="accent", r=1.8)
-    b.label((K_X, B * K_X), "-0.75", pos="below", color="accent", gap=4)
+    b.label((K_X, B * K_X), "-0.75", pos="above left", color="accent", gap=3)
     b.caption = "the flash"

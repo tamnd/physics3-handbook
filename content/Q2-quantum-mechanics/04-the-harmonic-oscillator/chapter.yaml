@@ -1,7 +1,7 @@
 title: The harmonic oscillator
-budget: 42
-concepts: [quantum-harmonic-oscillator]
-figures: [q2-04-opening, q2-04-well, q2-04-two-atoms, q2-04-ground, q2-04-costs, q2-04-bonds, q2-04-chains, q2-04-runaway, q2-04-why-equal, q2-04-states, q2-04-tails, q2-04-high, q2-04-ex-well, q2-04-ex-field, q2-04-ex-shots, q2-04-ex-density]
+budget: 48
+concepts: [quantum-harmonic-oscillator, ladder-operators, coherent-state, anharmonicity]
+figures: [q2-04-opening, q2-04-well, q2-04-two-atoms, q2-04-ground, q2-04-costs, q2-04-bonds, q2-04-chains, q2-04-runaway, q2-04-why-equal, q2-04-states, q2-04-tails, q2-04-high, q2-04-ex-well, q2-04-ex-field, q2-04-ex-shots, q2-04-ex-density, q2-04-ladder, q2-04-phase, q2-04-table, q2-04-weights, q2-04-coherent, q2-04-morse, q2-04-isotope, q2-04-lab-steps, q2-04-lab-setup, q2-04-ex-weights]
 sims: []
 data: [nist-co-levels]
-sources: [huber1979, planck1900b, mulliken1925, heisenberg1925, schrodinger1926b, urey1932, griffiths2018, shankar1994, landau1977]
+sources: [huber1979, planck1900b, mulliken1925, heisenberg1925, schrodinger1926b, urey1932, schrodinger1926c, glauber1963, meekhof1996, maki1992, morse1929, gordon2022, whittle2021, griffiths2018, shankar1994, landau1977]
