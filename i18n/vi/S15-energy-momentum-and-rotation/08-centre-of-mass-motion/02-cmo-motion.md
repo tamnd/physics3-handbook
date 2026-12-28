@@ -1,7 +1,7 @@
 ---
 title: Chuyển động của khối tâm
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/02-cmo-motion.md
-source_hash: "9c02aafa"
+source_hash: "97f7921c"
 translator: agent
 reviewed_by: ""
 ---

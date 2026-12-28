@@ -49,7 +49,7 @@ reviewed_by: ""
 ::: solution exr:cmo-dumbbell
 (a) Theo @eq:cmo-line, $x_\text{cm} = (\qty{5.0}{kg} \times 0 + \qty{3.0}{kg} \times \qty{0.40}{m}) / \qty{8.0}{kg} = \qty{1.2}{kg m} / \qty{8.0}{kg} = \qty{0.15}{m}$.
 
-(b) Khối tâm cách quả tạ \qty{5.0}{kg} \qty{0.15}{m} và cách quả tạ \qty{3.0}{kg} \qty{0.25}{m}. Tỉ số $0{,}15/0{,}25 = 3/5$ là nghịch đảo của tỉ số khối lượng. Để kiểm tra, $\qty{5.0}{kg} \times \qty{0.15}{m} = \qty{3.0}{kg} \times \qty{0.25}{m} = \qty{0.75}{kg m}$.
+(b) Khối tâm cách quả tạ \qty{5.0}{kg} một khoảng \qty{0.15}{m}, và cách quả tạ \qty{3.0}{kg} một khoảng \qty{0.25}{m}. Tỉ số $0{,}15/0{,}25 = 3/5$ là nghịch đảo của tỉ số khối lượng. Để kiểm tra, $\qty{5.0}{kg} \times \qty{0.15}{m} = \qty{3.0}{kg} \times \qty{0.25}{m} = \qty{0.75}{kg m}$.
 
 (c) Giờ cả hai đầu đều mang \qty{5.0}{kg}, nên $x_\text{cm} = \qty{5.0}{kg} \times \qty{0.40}{m} / \qty{10.0}{kg} = \qty{0.20}{m}$, tức điểm giữa, đúng như tính đối xứng cho biết. Khối tâm đã dời \qty{0.05}{m} về phía đầu được gắn thêm quả tạ.
 :::

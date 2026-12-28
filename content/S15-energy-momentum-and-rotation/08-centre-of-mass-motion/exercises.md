@@ -11,7 +11,7 @@ A dumbbell has a weight of \qty{5.0}{kg} at one end of a light bar and a weight 
 :::
 
 ::: exercise exr:cmo-sun-jupiter (The Sun and Jupiter) {level=2 kind=context}
-The Sun has a mass of \qty{1.989e30}{kg} and a radius of \qty{6.957e8}{m}. Jupiter has a mass of \qty{1.898e27}{kg}, and its mean distance from the Sun is \qty{7.785e11}{m}. Treat both as points at their centres. (a) Find the distance of the centre of mass of the Sun and Jupiter from the centre of the Sun. (b) Is this point inside the Sun or outside it, and by how much? (c) The Sun and Jupiter both go round this point once in each orbit of Jupiter. Explain how astronomers can use such a motion to find a planet of another star, and why a heavy planet far from its star is the easiest to find.
+The Sun has a mass of \qty{1.989e30}{kg} and a radius of \qty{6.957e8}{m}. Jupiter has a mass of \qty{1.898e27}{kg}, and its mean distance from the Sun is \qty{7.785e11}{m}. Treat both as points at their centres. (a) Find the distance of the centre of mass of the Sun and Jupiter from the centre of the Sun. (b) Is this point inside the Sun or outside it, and by how much? (c) The Sun and Jupiter both go round this point once in each orbit of Jupiter. Explain how astronomers can use such a motion to find a planet of another star, and why a heavy planet far from its star gives the largest wobble.
 :::
 
 ::: exercise exr:cmo-t-shape (A card T) {level=2 kind=computation}

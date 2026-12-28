@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/exercises.md
-source_hash: "e596089a"
+source_hash: "8f60ab76"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Chiếc tạ tay có quả tạ \qty{5.0}{kg} ở một đầu thanh nhẹ, và 
 :::
 
 ::: exercise exr:cmo-sun-jupiter (Mặt Trời và Sao Mộc) {level=2 kind=context}
-Mặt Trời có khối lượng \qty{1.989e30}{kg} và bán kính \qty{6.957e8}{m}. Sao Mộc có khối lượng \qty{1.898e27}{kg}, và khoảng cách trung bình từ Sao Mộc tới Mặt Trời là \qty{7.785e11}{m}. Coi cả hai là chất điểm đặt ở tâm của chúng. (a) Tìm khoảng cách từ tâm Mặt Trời tới khối tâm của Mặt Trời và Sao Mộc. (b) Điểm này nằm trong hay ngoài Mặt Trời, và cách bề mặt bao xa? (c) Mặt Trời và Sao Mộc đều quay quanh điểm này một vòng trong mỗi chu kì quỹ đạo của Sao Mộc. Giải thích cách các nhà thiên văn dùng chuyển động như vậy để tìm hành tinh của ngôi sao khác. Giải thích thêm vì sao hành tinh nặng ở xa ngôi sao dễ tìm nhất.
+Mặt Trời có khối lượng \qty{1.989e30}{kg} và bán kính \qty{6.957e8}{m}. Sao Mộc có khối lượng \qty{1.898e27}{kg}, và khoảng cách trung bình từ Sao Mộc tới Mặt Trời là \qty{7.785e11}{m}. Coi cả hai là chất điểm đặt ở tâm của chúng. (a) Tìm khoảng cách từ tâm Mặt Trời tới khối tâm của Mặt Trời và Sao Mộc. (b) Điểm này nằm trong hay ngoài Mặt Trời, và cách bề mặt bao xa? (c) Mặt Trời và Sao Mộc đều quay quanh điểm này một vòng trong mỗi chu kì quỹ đạo của Sao Mộc. Giải thích cách các nhà thiên văn dùng chuyển động như vậy để tìm hành tinh của ngôi sao khác. Giải thích thêm vì sao hành tinh nặng ở xa ngôi sao làm ngôi sao lắc lư rộng nhất.
 :::
 
 ::: exercise exr:cmo-t-shape (Tấm bìa chữ T) {level=2 kind=computation}

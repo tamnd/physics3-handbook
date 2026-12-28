@@ -71,7 +71,7 @@ Check: one half now carries all the momentum along the ground, so it moves at tw
 :::
 
 ::: figure fig:cmo-firework {fig=s15-08-firework width=1 interactive=cmo-firework}
-The shell of @ex:cmo-shell, without air. The parabola of the centre of mass is in the accent, and the paths of the parts are dashed. Look at the centre of mass at three times after the burst: it stays on the parabola, halfway between the parts.
+The shell of @ex:cmo-shell, without air. The parabola of the centre of mass is in the accent colour, and the paths of the parts are dashed. Look at the centre of mass at three times after the burst: it stays on the parabola, halfway between the parts.
 :::
 
 M1 chapter 5 treats the centre of mass of many bodies at university level, with vectors and calculus.
