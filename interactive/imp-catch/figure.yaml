@@ -55,11 +55,11 @@ readout:
 # longer give makes the stop last longer and the mean force smaller, falling as 1/d.
 say:
   short:
-    en: "The hand gives only {d} cm, so the steady stop lasts just {dtms} ms. The change of momentum is {dp} kg m/s, the same for every give. So the mean force of the hand is {F} N, {w} times the weight of the egg. A push this large can easily break the egg. For a steady stop the force falls as 1/d, so a longer give spreads the same impulse over more time."
-    vi: "Tay chỉ lùi {d} cm, nên lần dừng chậm dần đều chỉ kéo dài {dtms} ms. Độ biến thiên động lượng là {dp} kg m/s, như nhau với mọi quãng tay lùi. Vì vậy lực trung bình của bàn tay là {F} N, gấp {w} lần trọng lượng của quả trứng. Lực đẩy lớn như vậy dễ làm vỡ quả trứng. Với lần dừng chậm dần đều, lực tỉ lệ với 1/d, nên tay lùi xa hơn sẽ trải cùng xung lượng đó ra thời gian dài hơn."
+    en: "The hand gives {d} cm, so the steady stop lasts only {dtms} ms. The change of momentum is {dp} kg m/s, the same for every give. So the mean force of the hand is {F} N, {w} times the weight of the egg. A push this large can easily break the egg. For a steady stop the force falls as 1/d, so a longer give spreads the same impulse over more time."
+    vi: "Tay chỉ lùi {d} cm, nên lần dừng chậm dần đều chỉ kéo dài {dtms} ms. Độ biến thiên động lượng là {dp} kg m/s, như nhau với mọi quãng tay lùi. Vì vậy lực trung bình của bàn tay là {F} N, gấp {w} lần trọng lượng của quả trứng. Lực đẩy lớn như vậy dễ làm vỡ quả trứng. Với lần dừng chậm dần đều, lực tỉ lệ với 1/d, nên tay lùi xa hơn trải cùng xung lượng ra thời gian dài hơn."
   give:
     en: "The hand moves back {d} cm with the egg, so the steady stop lasts {dtms} ms. The change of momentum is {dp} kg m/s, the same for every give, and the impulse of the hand equals it. So the mean force of the hand is {F} N, {w} times the weight of the egg. For a steady stop the force falls as 1/d: twice the give, half the force."
-    vi: "Tay lùi {d} cm cùng quả trứng, nên lần dừng chậm dần đều kéo dài {dtms} ms. Độ biến thiên động lượng là {dp} kg m/s, như nhau với mọi quãng tay lùi, và xung lượng của bàn tay bằng đúng giá trị đó. Vì vậy lực trung bình của bàn tay là {F} N, gấp {w} lần trọng lượng của quả trứng. Với lần dừng chậm dần đều, lực tỉ lệ với 1/d: tay lùi xa gấp đôi thì lực chỉ còn một nửa."
+    vi: "Tay lùi {d} cm cùng quả trứng, nên lần dừng chậm dần đều kéo dài {dtms} ms. Độ biến thiên động lượng là {dp} kg m/s, như nhau với mọi quãng tay lùi. Xung lượng của bàn tay bằng đúng giá trị đó. Vì vậy lực trung bình của bàn tay là {F} N, gấp {w} lần trọng lượng của quả trứng. Với lần dừng chậm dần đều, lực tỉ lệ với 1/d: tay lùi xa gấp đôi thì lực chỉ còn một nửa."
 # The values, from python3 with the same steps as the model (mb13 catch_vals.py), from the unrounded inputs.
 checks:
   # the start: the soft hand of ex:imp-egg, 20 cm: 0.080 s, -3.75 N, 6.4 times the weight

@@ -134,7 +134,7 @@ phbFigure("imp-catch", (function () {
       // the label of this give beside its sloping side, to the right of the outline of 2 cm when the give is shorter
       var lt = Math.max(0.55 * m.dtms, 0.55 * 2 * D2 / 100 / V * 1000);
       out.push(tx(A, X(lt) + 8, Y(0.45 * V) + 2, it(A, "d") + " = " + t.num(m.d, 0) + " cm"));
-      // the key, in the empty corner at the upper right
+      // the legend, in the empty corner at the upper right
       var kx = X(30);
       out.push(tx(A, kx, Y(5.6), "\u0394" + it(A, "t") + " = " + t.num(m.dtms, 0) + " ms"));
       out.push(tx("num", kx, Y(5.6) + 14, WORDS.area[vi] + it("num", "d")));
