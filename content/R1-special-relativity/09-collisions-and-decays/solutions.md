@@ -29,6 +29,18 @@ title: Solutions
 3. On a fixed target the products must carry the momentum of the beam, so they move and have kinetic energy. In a collider of equal beams the total momentum is zero, and the products can be made at rest.
 :::
 
+::: answer chk:cld-compton
+1. Here $E/mc^2 = 511/510.999 = 1.000$. At $90°$, $E' = 511/2 = \qty{255.5}{keV}$; at $180°$, $E' = 511/3 = \qty{170.3}{keV}$.
+2. The norm of a four-momentum is $m^2c^2$ for any speed and any direction of the particle. It depends only on the mass.
+3. No. The photon and the electron at rest have $(Mc^2)^2 = (E + mc^2)^2 - E^2 = (mc^2)^2 + 2Emc^2$, so their invariant mass is larger than $m$. A single electron after the collision would have the invariant mass $m$, and the invariant mass is conserved.
+:::
+
+::: answer chk:cld-peaks
+1. By @eq:cld-width, $\tau = \qty{6.582e-22}{MeV.s}/\qty{0.293}{MeV} = \qty{2.25e-21}{s}$.
+2. No. The J/ψ has the natural width \qty{92.6}{keV}, 335 times less. The \qty{31}{MeV} come from the errors of the momenta that the detector measures.
+3. A common error multiplies every mass by the same factor. A mass near \qty{9.5}{GeV} then moves by 17 times more than the difference of \qty{0.56}{GeV}.
+:::
+
 ## Exercises
 
 ::: answer exr:cld-two-photons
