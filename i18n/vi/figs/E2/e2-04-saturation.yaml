@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-04-saturation.py in Vietnamese.
+'A graph of the collector current, from 0 to 100 milliamperes, against the voltage from collector to emitter, from 0 to 6 volts. Four flat curves for base currents of 0.1 to 0.4 milliamperes lie at about 15, 30, 45 and 60 milliamperes. A fifth curve, for 6.7 milliamperes, rises almost straight up at the left edge. A straight load line falls from 71 milliamperes at no voltage to no current at 5 volts. Three dots on it are marked off, at 5 volts and no current; half on, at 2.85 volts and 31 milliamperes, 87 milliwatts; and on, at 0.17 volts and 69 milliamperes, 12 milliwatts.': 'Đồ thị dòng điện cực góp, từ 0 đến 100 miliampe, theo hiệu điện thế từ cực góp đến cực phát, từ 0 đến 6 vôn. Bốn đường cong nằm ngang ứng với dòng điện cực gốc từ 0,1 đến 0,4 miliampe nằm ở khoảng 15, 30, 45 và 60 miliampe. Đường cong thứ năm, ứng với 6,7 miliampe, vọt lên gần như thẳng đứng ở mép trái. Một đường tải thẳng đi xuống từ 71 miliampe khi không có hiệu điện thế tới dòng điện bằng không ở 5 vôn. Ba điểm trên đường ấy ghi: tắt, ở 5 vôn và không có dòng điện; mở một nửa, ở 2,85 vôn và 31 miliampe, 87 milioát; mở hẳn, ở 0,17 vôn và 69 miliampe, 12 milioát.'
+'load line': 'đường tải'
+'off': 'tắt'
+'half on, 87 mW': 'mở một nửa, 87 mW'
+'on, 12 mW': 'mở hẳn, 12 mW'

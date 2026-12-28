@@ -5876,6 +5876,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the current gain of a bipolar transistor, $I_\mathrm{C}/I_\mathrm{B}$'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the strength of a small extra term $-\beta/r^3$ in $U$'
@@ -11924,6 +11927,50 @@ symbols:
     macro: 's^2'
     meaning: 'the spacetime interval between two events, $c^2\Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2$'
     volume: R1
+  # R1 Special Relativity, chapter 7
+  - latex: 'x^\mu'
+    macro: 'x^\mu'
+    meaning: 'the coordinates of an event, $(ct, x, y, z)$, with $\mu = 0, 1, 2, 3$'
+    volume: R1
+  - latex: '\Lambda^\mu{}_\nu'
+    macro: '\Lambda^\mu{}_\nu'
+    meaning: 'the matrix of a Lorentz transformation, acting on four-vectors'
+    volume: R1
+  - latex: 'A^\mu'
+    macro: 'A^\mu'
+    meaning: 'the components of a four-vector $A$'
+    concept: four-vector
+    volume: R1
+  - latex: '\eta_{\mu\nu}'
+    macro: '\eta_{\mu\nu}'
+    meaning: 'the Minkowski metric, $\mathrm{diag}(1, -1, -1, -1)$'
+    concept: minkowski-metric
+    volume: R1
+  - latex: 'A \cdot B'
+    macro: 'A \cdot B'
+    meaning: 'the scalar product of two four-vectors, $\eta_{\mu\nu} A^\mu B^\nu$'
+    volume: R1
+  - latex: 'A_\mu'
+    macro: 'A_\mu'
+    meaning: 'the components of a four-vector with the index lowered, $\eta_{\mu\nu} A^\nu$'
+    volume: R1
+  - latex: "e'_0"
+    macro: "e'_0"
+    meaning: "the four-vector from the origin to the first mark on the $ct'$ axis of the frame $S'$, of norm 1"
+    volume: R1
+  - latex: "e'_1"
+    macro: "e'_1"
+    meaning: "the four-vector from the origin to the first mark on the $x'$ axis of the frame $S'$, of norm $-1$"
+    volume: R1
+  - latex: 'U^\mu'
+    macro: 'U^\mu'
+    meaning: 'the four-velocity of a body, $dx^\mu/d\tau$'
+    concept: four-velocity
+    volume: R1
+  - latex: '\gamma_u'
+    macro: '\gamma_u'
+    meaning: 'the Lorentz factor of a body that moves at the speed $u$'
+    volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
     macro: 'E_\text{th}'
@@ -12479,6 +12526,10 @@ symbols:
     meaning: 'the current through a diode, from anode to cathode'
     concept: diode
     volume: E2
+    local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the drain current of a MOSFET'
   - latex: 'V_\mathrm{D}'
     macro: 'V_\mathrm{D}'
     meaning: 'the voltage of a diode, anode minus cathode'
@@ -12494,6 +12545,10 @@ symbols:
     meaning: 'the saturation current of a diode'
     concept: diode
     volume: E2
+    local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the saturation current of a transistor'
   - latex: 'V_\mathrm{T}'
     macro: 'V_\mathrm{T}'
     meaning: 'the thermal voltage, $k_\mathrm{B}T/e$'
@@ -12537,6 +12592,57 @@ symbols:
     macro: 'I_\mathrm{ph}'
     meaning: 'the current that light frees in a photodiode'
     concept: photodiode
+    volume: E2
+  # E2 Electronics, chapter 4
+  - latex: 'I_\mathrm{B}'
+    macro: 'I_\mathrm{B}'
+    meaning: 'the base current of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'I_\mathrm{C}'
+    macro: 'I_\mathrm{C}'
+    meaning: 'the collector current of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'I_\mathrm{E}'
+    macro: 'I_\mathrm{E}'
+    meaning: 'the emitter current of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{BE}'
+    macro: 'V_\mathrm{BE}'
+    meaning: 'the voltage from the base to the emitter of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{CE}'
+    macro: 'V_\mathrm{CE}'
+    meaning: 'the voltage from the collector to the emitter of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{A}'
+    macro: 'V_\mathrm{A}'
+    meaning: 'the Early voltage of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{GS}'
+    macro: 'V_\mathrm{GS}'
+    meaning: 'the voltage from the gate to the source of a MOSFET'
+    concept: mosfet
+    volume: E2
+  - latex: 'V_\mathrm{DS}'
+    macro: 'V_\mathrm{DS}'
+    meaning: 'the voltage from the drain to the source of a MOSFET'
+    concept: mosfet
+    volume: E2
+  - latex: 'R_\mathrm{on}'
+    macro: 'R_\mathrm{on}'
+    meaning: 'the resistance of the channel of a MOSFET that is on'
+    concept: mosfet
+    volume: E2
+  - latex: 'V_\mathrm{th}'
+    macro: 'V_\mathrm{th}'
+    meaning: 'the threshold voltage of a MOSFET'
+    concept: threshold-voltage
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'
