@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.57pt" height="180.81pt" viewBox="0 0 301.57 180.81">
-<!-- figure q2-08-ex-powers from figs/Q2/q2-08-ex-powers.py, function powers; no label -->
-<metadata id="m3-figure">{"name": "q2-08-ex-powers", "source": "figs/Q2/q2-08-ex-powers.py", "function": "powers", "labels": [], "sha256": "de54f301db3ed2d0176aa07e6faa1d9028df759bca6e180dfe926fee8d767338", "alt": "Three curves of the energy against the size b from 0 to 5. A falls from the top, has its lowest place at 1 with the energy minus 1 and rises slowly. B falls from the top, has its lowest place at 1.6 with the energy minus 1.2 and stays low. C comes up steeply from far below at the left, crosses zero at 2 and stays just above zero."}</metadata>
+<!-- figure q2-08-ex-powers from figs/Q2/q2-08-ex-powers.py, function powers; fig:hyd-ex-powers -->
+<metadata id="m3-figure">{"name": "q2-08-ex-powers", "source": "figs/Q2/q2-08-ex-powers.py", "function": "powers", "labels": ["fig:hyd-ex-powers"], "sha256": "567761db37d74a73d963736439e697c39df92d5e5d02a73de465f6f417e43894", "alt": "Three curves of the energy against the size b from 0 to 5. A falls from the top, has its lowest place at 1 with the energy minus 1 and rises slowly. B falls from the top, has its lowest place at 1.6 with the energy minus 1.2 and stays low. C comes up steeply from far below at the left, crosses zero at 2 and stays just above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,6 +136,6 @@
 <use xlink:href="#glyph-2-1" x="171.415" y="128.187"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="73.185" y="123.349"/>
+<use xlink:href="#glyph-2-2" x="64.268" y="162.525"/>
 </g>
 </svg>

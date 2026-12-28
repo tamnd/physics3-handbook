@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.33pt" height="157.45pt" viewBox="0 0 375.33 157.45">
-<!-- figure q2-08-wells from figs/Q2/q2-08-wells.py, function wells; no label -->
-<metadata id="m3-figure">{"name": "q2-08-wells", "source": "figs/Q2/q2-08-wells.py", "function": "wells", "labels": [], "sha256": "0bbddbeb3beb3b0f3eed02af02d0aba3487d83a323fda9eb6bf2f1813a49a12a", "alt": "Energy against the distance from 0 to 18, four curves. The curve for l equal to 0 comes up from below at the left and creeps towards zero. The curves for 1, 2 and 3 fall from the top at the left, go below zero, have a lowest place and creep back towards zero. The dots at the lowest places lie at 2, 6 and 12. The deepest is at minus one half. A dashed line lies at minus 1, below all three."}</metadata>
+<!-- figure q2-08-wells from figs/Q2/q2-08-wells.py, function wells; fig:hyd-wells -->
+<metadata id="m3-figure">{"name": "q2-08-wells", "source": "figs/Q2/q2-08-wells.py", "function": "wells", "labels": ["fig:hyd-wells"], "sha256": "5c73d5f1161d01382f6e0db9a5ec0ed82235507c890ad93242e1eefcca015b65", "alt": "Energy against the distance from 0 to 18, four curves. The curve for l equal to 0 comes up from below at the left and creeps towards zero. The curves for 1, 2 and 3 fall from the top at the left, go below zero, have a lowest place and creep back towards zero. The dots at the lowest places lie at 2, 6 and 12. The deepest is at minus one half. A dashed line lies at minus 1, below all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -199,13 +199,13 @@
 <use xlink:href="#glyph-2-5" x="343.83" y="121.095"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="68.483" y="126.082"/>
+<use xlink:href="#glyph-1-2" x="82.24" y="111.901"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="73.264" y="126.082"/>
+<use xlink:href="#glyph-1-3" x="87.021" y="111.901"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="81.538" y="126.082"/>
+<use xlink:href="#glyph-1-4" x="95.294" y="111.901"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="32.197" y="63.493"/>

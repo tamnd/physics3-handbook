@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.14pt" height="189.16pt" viewBox="0 0 374.14 189.16">
-<!-- figure q2-08-sodium from figs/Q2/q2-08-sodium.py, function sodium; no label -->
-<metadata id="m3-figure">{"name": "q2-08-sodium", "source": "figs/Q2/q2-08-sodium.py", "function": "sodium", "labels": [], "sha256": "2742857fa1059f49ddd283b4e1a9396d5f75e2aea5081ae6ad099e98c3941d91", "alt": "a: three curves of the density against the distance from 0 to 28 a. 3s has two small bumps and a large one at 13. 3p has a small bump at 3 and a large one at 12. 3d has only one bump, at 9. A narrow grey band goes from 0 to 1. There 3s has its first small bump, 3p has little and 3d nothing that can be seen. b: levels in electronvolts. Hydrogen has one line at minus 1.51. Sodium has 3s at minus 5.14, 3p at minus 3.04 and 3d at minus 1.52. An arrow goes from 3p down to 3s."}</metadata>
+<!-- figure q2-08-sodium from figs/Q2/q2-08-sodium.py, function sodium; fig:hyd-sodium -->
+<metadata id="m3-figure">{"name": "q2-08-sodium", "source": "figs/Q2/q2-08-sodium.py", "function": "sodium", "labels": ["fig:hyd-sodium"], "sha256": "2742857fa1059f49ddd283b4e1a9396d5f75e2aea5081ae6ad099e98c3941d91", "alt": "a: three curves of the density against the distance from 0 to 28 a. 3s has two small bumps and a large one at 13. 3p has a small bump at 3 and a large one at 12. 3d has only one bump, at 9. A narrow grey band goes from 0 to 1. There 3s has its first small bump, 3p has little and 3d nothing that can be seen. b: levels in electronvolts. Hydrogen has one line at minus 1.51. Sodium has 3s at minus 5.14, 3p at minus 3.04 and 3d at minus 1.52. An arrow goes from 3p down to 3s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

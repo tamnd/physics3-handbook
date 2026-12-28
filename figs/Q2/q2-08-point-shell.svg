@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.92pt" height="113.95pt" viewBox="0 0 372.92 113.95">
-<!-- figure q2-08-point-shell from figs/Q2/q2-08-point-shell.py, function shell; no label -->
-<metadata id="m3-figure">{"name": "q2-08-point-shell", "source": "figs/Q2/q2-08-point-shell.py", "function": "shell", "labels": [], "sha256": "b8369d6f0fe3642c13de8fb8dc0eaf14f3e5d64760f9ec8ad82d175936257d34", "alt": "Three graphs against the distance from 0 to 5 a, each with a dotted line at 1. a: the density starts at its largest value 1 at the proton and falls fast. b: the chance in a shell starts at zero, has its top 0.54 at 1 and falls to almost nothing at 5. c: the share inside a ball starts at zero, is 0.32 at 1, passes one half at 1.34 and comes close to 1 at 4."}</metadata>
+<!-- figure q2-08-point-shell from figs/Q2/q2-08-point-shell.py, function shell; fig:hyd-point-shell -->
+<metadata id="m3-figure">{"name": "q2-08-point-shell", "source": "figs/Q2/q2-08-point-shell.py", "function": "shell", "labels": ["fig:hyd-point-shell"], "sha256": "b8369d6f0fe3642c13de8fb8dc0eaf14f3e5d64760f9ec8ad82d175936257d34", "alt": "Three graphs against the distance from 0 to 5 a, each with a dotted line at 1. a: the density starts at its largest value 1 at the proton and falls fast. b: the chance in a shell starts at zero, has its top 0.54 at 1 and falls to almost nothing at 5. c: the share inside a ball starts at zero, is 0.32 at 1, passes one half at 1.34 and comes close to 1 at 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

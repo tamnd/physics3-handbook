@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.29pt" height="115.75pt" viewBox="0 0 375.29 115.75">
-<!-- figure q2-08-recursion from figs/Q2/q2-08-recursion.py, function recursion; no label -->
-<metadata id="m3-figure">{"name": "q2-08-recursion", "source": "figs/Q2/q2-08-recursion.py", "function": "recursion", "labels": [], "sha256": "a9408ae17330774d18a707e4218fdb6ffddbb82145016b8617c19e12e99c9214", "alt": "Three rows of five boxes for the coefficients c0 to c4, with arrows from box to box. First row, kappa equal to 1: the first box holds 1, the arrow holds 0, and all others are 0. Second row, kappa one half: 1, then minus 0.5, then zeros. Third row, kappa 0.6: 1, minus 0.4, minus 0.027, minus 0.0036, minus 0.0005, and an arrow leads on."}</metadata>
+<!-- figure q2-08-recursion from figs/Q2/q2-08-recursion.py, function recursion; fig:hyd-recursion -->
+<metadata id="m3-figure">{"name": "q2-08-recursion", "source": "figs/Q2/q2-08-recursion.py", "function": "recursion", "labels": ["fig:hyd-recursion"], "sha256": "a9408ae17330774d18a707e4218fdb6ffddbb82145016b8617c19e12e99c9214", "alt": "Three rows of five boxes for the coefficients c0 to c4, with arrows from box to box. First row, kappa equal to 1: the first box holds 1, the arrow holds 0, and all others are 0. Second row, kappa one half: 1, then minus 0.5, then zeros. Third row, kappa 0.6: 1, minus 0.4, minus 0.027, minus 0.0036, minus 0.0005, and an arrow leads on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

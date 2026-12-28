@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="206.18pt" viewBox="0 0 378.1 206.18">
-<!-- figure q2-08-opening from figs/Q2/q2-08-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "q2-08-opening", "source": "figs/Q2/q2-08-opening.py", "function": "opening", "labels": [], "sha256": "406c124c5a24536089ec1152b73332b439dee41fb863dd600897e8d02c0318c8", "alt": "A round cloud of dots on a white ground. It is dense in the middle and gets thinner towards the outside, without an edge. A red circle lies around the middle, and about half of all dots are inside it. A few single dots lie more than four times as far out."}</metadata>
+<!-- figure q2-08-opening from figs/Q2/q2-08-opening.py, function opening; fig:hyd-opening -->
+<metadata id="m3-figure">{"name": "q2-08-opening", "source": "figs/Q2/q2-08-opening.py", "function": "opening", "labels": ["fig:hyd-opening"], "sha256": "406c124c5a24536089ec1152b73332b439dee41fb863dd600897e8d02c0318c8", "alt": "A round cloud of dots on a white ground. It is dense in the middle and gets thinner towards the outside, without an edge. A red circle lies around the middle, and about half of all dots are inside it. A few single dots lie more than four times as far out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

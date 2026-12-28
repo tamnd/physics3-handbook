@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.63pt" height="184.22pt" viewBox="0 0 368.63 184.22">
-<!-- figure q2-08-ellipses from figs/Q2/q2-08-ellipses.py, function ellipses; no label -->
-<metadata id="m3-figure">{"name": "q2-08-ellipses", "source": "figs/Q2/q2-08-ellipses.py", "function": "ellipses", "labels": [], "sha256": "d9072dd05609e785a153ec650795e579ec8ad33f1c840ecf52cf5f946b79e102", "alt": "a: a circle around a dot, and a red ellipse of the same length as the diameter of the circle, with the dot close to its right end. b: a red curve like a flower: a narrow ellipse whose far end moves on by about 23 degrees in each round, so that after five rounds five long loops lie side by side."}</metadata>
+<!-- figure q2-08-ellipses from figs/Q2/q2-08-ellipses.py, function ellipses; fig:hyd-ellipses -->
+<metadata id="m3-figure">{"name": "q2-08-ellipses", "source": "figs/Q2/q2-08-ellipses.py", "function": "ellipses", "labels": ["fig:hyd-ellipses"], "sha256": "d9072dd05609e785a153ec650795e579ec8ad33f1c840ecf52cf5f946b79e102", "alt": "a: a circle around a dot, and a red ellipse of the same length as the diameter of the circle, with the dot close to its right end. b: a red curve like a flower: a narrow ellipse whose far end moves on by about 23 degrees in each round, so that after five rounds five long loops lie side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

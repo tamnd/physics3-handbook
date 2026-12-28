@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="133.33pt" viewBox="0 0 377.47 133.33">
-<!-- figure q2-08-squares from figs/Q2/q2-08-squares.py, function squares; no label -->
-<metadata id="m3-figure">{"name": "q2-08-squares", "source": "figs/Q2/q2-08-squares.py", "function": "squares", "labels": [], "sha256": "3113877a285d4f702aaed21eb8a22c73c179d6016f140f50ffdb2e45cad39f6e", "alt": "Four squares of cells side by side, with 1, 4, 9 and 16 cells. In each square the cell at the lower left is white. Around it lies a light red border of 3 cells, then a stronger one of 5 cells and then a dark one of 7 cells. The letters s, p, d and f stand on the diagonal."}</metadata>
+<!-- figure q2-08-squares from figs/Q2/q2-08-squares.py, function squares; fig:hyd-squares -->
+<metadata id="m3-figure">{"name": "q2-08-squares", "source": "figs/Q2/q2-08-squares.py", "function": "squares", "labels": ["fig:hyd-squares"], "sha256": "3113877a285d4f702aaed21eb8a22c73c179d6016f140f50ffdb2e45cad39f6e", "alt": "Four squares of cells side by side, with 1, 4, 9 and 16 cells. In each square the cell at the lower left is white. Around it lies a light red border of 3 cells, then a stronger one of 5 cells and then a dark one of 7 cells. The letters s, p, d and f stand on the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

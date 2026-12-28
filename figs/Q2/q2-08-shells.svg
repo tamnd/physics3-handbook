@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.92pt" height="193.51pt" viewBox="0 0 372.92 193.51">
-<!-- figure q2-08-shells from figs/Q2/q2-08-shells.py, function shells; no label -->
-<metadata id="m3-figure">{"name": "q2-08-shells", "source": "figs/Q2/q2-08-shells.py", "function": "shells", "labels": [], "sha256": "98f07303bdccd9657421e622666e5a15d8c828ae655136f9568cd1f90a0f5a93", "alt": "Six small graphs of the density against the distance from 0 to 24 a, all with the same scale and dashed lines at 1, 4 and 9. 1s is a tall narrow hill with its top 0.54 exactly at 1. 2s has a tiny bump at 0.8 and a hill at 5.2. 2p has one hill with its top at 4. 3s has two tiny bumps and a low wide hill at 13. 3p has a tiny bump at 3 and a wide hill at 12. 3d has one wide hill with its top at 9."}</metadata>
+<!-- figure q2-08-shells from figs/Q2/q2-08-shells.py, function shells; fig:hyd-shells -->
+<metadata id="m3-figure">{"name": "q2-08-shells", "source": "figs/Q2/q2-08-shells.py", "function": "shells", "labels": ["fig:hyd-shells"], "sha256": "98f07303bdccd9657421e622666e5a15d8c828ae655136f9568cd1f90a0f5a93", "alt": "Six small graphs of the density against the distance from 0 to 24 a, all with the same scale and dashed lines at 1, 4 and 9. 1s is a tall narrow hill with its top 0.54 exactly at 1. 2s has a tiny bump at 0.8 and a hill at 5.2. 2p has one hill with its top at 4. 3s has two tiny bumps and a low wide hill at 13. 3p has a tiny bump at 3 and a wide hill at 12. 3d has one wide hill with its top at 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

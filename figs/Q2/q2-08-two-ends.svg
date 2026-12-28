@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.33pt" height="164.17pt" viewBox="0 0 374.33 164.17">
-<!-- figure q2-08-two-ends from figs/Q2/q2-08-two-ends.py, function ends; no label -->
-<metadata id="m3-figure">{"name": "q2-08-two-ends", "source": "figs/Q2/q2-08-two-ends.py", "function": "ends", "labels": [], "sha256": "abfcd71c2b1d72cfead8d605732679bbaebb5d01c6d563d49e1c82a6cb4b439d", "alt": "Two graphs of the function u against rho. a: from 0 to 1.6. The function starts flat and rises to 1.15. A dashed curve starts in the same way and rises faster, so it leaves the picture at 1.1. b: from 0 to 30 on a logarithmic scale from 0.0001 to 10. The function rises to a round top at 4 and then falls along a line that gets straighter. A dashed straight line comes down from the upper left and meets it at the right end."}</metadata>
+<!-- figure q2-08-two-ends from figs/Q2/q2-08-two-ends.py, function ends; fig:hyd-two-ends -->
+<metadata id="m3-figure">{"name": "q2-08-two-ends", "source": "figs/Q2/q2-08-two-ends.py", "function": "ends", "labels": ["fig:hyd-two-ends"], "sha256": "abfcd71c2b1d72cfead8d605732679bbaebb5d01c6d563d49e1c82a6cb4b439d", "alt": "Two graphs of the function u against rho. a: from 0 to 1.6. The function starts flat and rises to 1.15. A dashed curve starts in the same way and rises faster, so it leaves the picture at 1.1. b: from 0 to 30 on a logarithmic scale from 0.0001 to 10. The function rises to a round top at 4 and then falls along a line that gets straighter. A dashed straight line comes down from the upper left and meets it at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

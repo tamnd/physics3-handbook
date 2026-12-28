@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.57pt" height="191.81pt" viewBox="0 0 301.57 191.81">
-<!-- figure q2-08-size from figs/Q2/q2-08-size.py, function size; no label -->
-<metadata id="m3-figure">{"name": "q2-08-size", "source": "figs/Q2/q2-08-size.py", "function": "size", "labels": [], "sha256": "e1b5ff04599ed9d2a1b66f71cf12d0ea2283ca70c7a6c623271923ed32f69c66", "alt": "Three curves against the size b from 0 to 4. The kinetic energy, brown, comes down steeply from the top and creeps to zero. The attraction, blue, comes up from below and creeps to zero more slowly. Their sum, black, falls from the top, crosses zero at one half, has its lowest place at 1 with the energy minus 1, marked by a dot, and rises slowly towards zero."}</metadata>
+<!-- figure q2-08-size from figs/Q2/q2-08-size.py, function size; fig:hyd-size -->
+<metadata id="m3-figure">{"name": "q2-08-size", "source": "figs/Q2/q2-08-size.py", "function": "size", "labels": ["fig:hyd-size"], "sha256": "e1b5ff04599ed9d2a1b66f71cf12d0ea2283ca70c7a6c623271923ed32f69c66", "alt": "Three curves against the size b from 0 to 4. The kinetic energy, brown, comes down steeply from the top and creeps to zero. The attraction, blue, comes up from below and creeps to zero more slowly. Their sum, black, falls from the top, crosses zero at one half, has its lowest place at 1 with the energy minus 1, marked by a dot, and rises slowly towards zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

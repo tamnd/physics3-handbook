@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.93pt" height="141.02pt" viewBox="0 0 374.93 141.02">
-<!-- figure q2-08-two-particles from figs/Q2/q2-08-two-particles.py, function particles; no label -->
-<metadata id="m3-figure">{"name": "q2-08-two-particles", "source": "figs/Q2/q2-08-two-particles.py", "function": "particles", "labels": [], "sha256": "cff35a3cc8aa2005b7dd3d60fcacc17a67730b1399900514fd108decdbf3e4ec", "alt": "Two pictures with the same three points: an origin O at the lower left, a proton at the right and an electron at the top. a: one arrow from O to the electron, one from O to the proton. b: one arrow from O to the point C, which lies on the line between the two and close to the proton. A red arrow r goes from the proton to the electron."}</metadata>
+<!-- figure q2-08-two-particles from figs/Q2/q2-08-two-particles.py, function particles; fig:hyd-two-particles -->
+<metadata id="m3-figure">{"name": "q2-08-two-particles", "source": "figs/Q2/q2-08-two-particles.py", "function": "particles", "labels": ["fig:hyd-two-particles"], "sha256": "cff35a3cc8aa2005b7dd3d60fcacc17a67730b1399900514fd108decdbf3e4ec", "alt": "Two pictures with the same three points: an origin O at the lower left, a proton at the right and an electron at the top. a: one arrow from O to the electron, one from O to the proton. b: one arrow from O to the point C, which lies on the line between the two and close to the proton. A red arrow r goes from the proton to the electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
