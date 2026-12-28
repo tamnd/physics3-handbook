@@ -1,0 +1,11 @@
+key: madelung2004
+type: book
+authors: [Otfried Madelung]
+title: "Semiconductors: Data Handbook"
+edition: 3
+publisher: Springer
+address: Berlin
+year: 2004
+doi: 10.1007/978-3-642-18865-7
+open: false
+note: "Tables of the properties of the semiconductors. Q1 Chapter 13 takes from it the gap of cadmium selenide, 1.74 eV, and the effective masses of its electrons and holes, 0.13 and 0.45 electron masses."

@@ -133,7 +133,7 @@ title: Solutions
 :::
 
 ::: solution exr:ebl-ice
-(a) $0.04 \times \qty{381}{ZJ} = \qty{15.2}{ZJ}$, or $\qty{1.52e22}{J}$. (b) $\qty{1.52e22}{J}/\qty{3.34e5}{J/kg} = \qty{4.55e16}{kg}$, some $\qty{45000}{Gt}$. (c) Over 50 years this is $\qty{9.1e14}{kg}$ a year. (d) The water fills a volume of $\qty{4.55e16}{kg}/\qty{1000}{kg/m^3} = \qty{4.55e13}{m^3}$. Spread over the ocean it is $\qty{4.55e13}{m^3}/\qty{3.61e14}{m^2} = \qty{0.126}{m}$. Much of the ice was sea ice, which raises the sea by nothing when it melts, so the true rise from melting was smaller. The same energy would have warmed the whole air by about $\qty{3}{K}$.
+(a) $0.04 \times \qty{381}{ZJ} = \qty{15.2}{ZJ}$, or $\qty{1.52e22}{J}$. (b) $\qty{1.52e22}{J}/\qty{3.34e5}{J/kg} = \qty{4.55e16}{kg}$, some $\qty{45000}{Gt}$. (c) Over 50 years this is $\qty{9.1e14}{kg}$ a year. (d) The water fills a volume of $\qty{4.55e16}{kg}/\qty{1000}{kg/m^3} = \qty{4.55e13}{m^3}$. Spread over the ocean it is $\qty{4.55e13}{m^3}/\qty{3.61e14}{m^2} = \qty{0.126}{m}$. Much of this ice was afloat, as sea ice and ice shelves. Floating ice hardly raises the sea when it melts, so the true rise from melting was smaller. The same energy would have warmed the whole air by about $\qty{3}{K}$.
 :::
 
 ::: answer exr:ebl-hazy

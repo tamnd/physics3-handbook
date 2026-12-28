@@ -26,7 +26,7 @@ Mục 1 đọc phương trình từ một sóng phẳng rồi thêm thế năng 
 - Tách thời gian khỏi vị trí, viết phương trình dừng dưới dạng một bài toán giá trị riêng, và nêu các điều kiện cho $\psi$ tại một bậc thế và tại một bức tường.
 - Tìm các năng lượng $n^2h^2/(8mL^2)$ và các hàm sóng của hạt trong hộp thế, và giải thích các nút, năng lượng điểm không và chuyển động của tổng hai trạng thái.
 - Mô tả sóng tắt dần bên ngoài một giếng thế hữu hạn, và ước lượng xác suất chui qua một hàng rào thế.
-- Áp dụng mô hình hộp cho chất màu xyanin, cho β-carotene và cho các hạt cađimi selenua, và so sánh với số liệu đo được.
+- Áp dụng mô hình hộp cho chất màu xianin, cho β-caroten và cho các hạt cađimi selenua, và so sánh với số liệu đo được.
 - Nêu các mức năng lượng của dao động tử điều hoà và của hiđrô, và cho biết Q2 bổ sung điều gì.
 - Đo sự hấp thụ của dầu cà rốt bằng một máy quang phổ làm từ điện thoại, và so sánh đỉnh hấp thụ với mô hình hộp.
 - Nhận ra sáu quan niệm sai thường gặp về hàm sóng và bằng chứng chống lại mỗi quan niệm.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B2-energy-and-environmental-physics/02-the-earths-energy-balance/solutions.md
-source_hash: "b72337c3"
+source_hash: "274d489a"
 translator: agent
 reviewed_by: ""
 ---
@@ -137,7 +137,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ebl-ice
-(a) $0{,}04 \times \qty{381}{ZJ} = \qty{15.2}{ZJ}$, tức $\qty{1.52e22}{J}$. (b) $\qty{1.52e22}{J}/\qty{3.34e5}{J/kg} = \qty{4.55e16}{kg}$, chừng $\qty{45000}{Gt}$. (c) Chia cho 50 năm, con số này là $\qty{9.1e14}{kg}$ mỗi năm. (d) Lượng nước đó chiếm thể tích $\qty{4.55e16}{kg}/\qty{1000}{kg/m^3} = \qty{4.55e13}{m^3}$. Trải đều trên đại dương, nó dày $\qty{4.55e13}{m^3}/\qty{3.61e14}{m^2} = \qty{0.126}{m}$. Phần lớn lượng băng đó là băng biển, vốn không làm nước biển dâng khi tan, nên mức dâng thật do băng tan nhỏ hơn. Cùng năng lượng đó sẽ làm cả bầu không khí nóng thêm khoảng $\qty{3}{K}$.
+(a) $0{,}04 \times \qty{381}{ZJ} = \qty{15.2}{ZJ}$, tức $\qty{1.52e22}{J}$. (b) $\qty{1.52e22}{J}/\qty{3.34e5}{J/kg} = \qty{4.55e16}{kg}$, chừng $\qty{45000}{Gt}$. (c) Chia cho 50 năm, con số này là $\qty{9.1e14}{kg}$ mỗi năm. (d) Lượng nước đó chiếm thể tích $\qty{4.55e16}{kg}/\qty{1000}{kg/m^3} = \qty{4.55e13}{m^3}$. Trải đều trên đại dương, nó dày $\qty{4.55e13}{m^3}/\qty{3.61e14}{m^2} = \qty{0.126}{m}$. Nhiều phần của lượng băng đó vốn đang nổi, là băng biển và thềm băng. Băng nổi hầu như không làm nước biển dâng khi tan, nên mức dâng thật do băng tan nhỏ hơn. Cùng năng lượng đó sẽ làm cả bầu không khí nóng thêm khoảng $\qty{3}{K}$.
 :::
 
 ::: answer exr:ebl-hazy

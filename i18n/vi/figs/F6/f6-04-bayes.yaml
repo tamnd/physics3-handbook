@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-04-bayes.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'$\text{prior}$': '$\text{tiên nghiệm}$'
+'$\text{likelihood}$': '$\text{hàm hợp lí}$'
+'$\text{posterior}$': '$\text{hậu nghiệm}$'
+'A graph of probability density from 0 to 0.2 against the mean mu from 0 to 30. A dashed curve, the prior, peaks at 8 with a height of 0.14. A thin curve, the likelihood of 12 counts, peaks at 12 with a height of 0.11. A solid curve, the posterior, peaks between them near 10, higher, at 0.17, and narrower than both.': 'Một đồ thị của mật độ xác suất từ 0 đến 0,2 theo trung bình mu từ 0 đến 30. Một đường nét đứt, tiên nghiệm, có đỉnh ở 8 với chiều cao 0,14. Một đường mảnh, hàm hợp lí của 12 số đếm, có đỉnh ở 12 với chiều cao 0,11. Một đường liền, hậu nghiệm, có đỉnh nằm giữa hai đường kia, gần 10, cao hơn, ở 0,17, và hẹp hơn cả hai.'
