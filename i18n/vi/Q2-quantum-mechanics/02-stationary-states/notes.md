@@ -18,7 +18,7 @@ Suốt năm mươi năm, hạt trong hộp và giếng hữu hạn chỉ là bà
 
 ## Ứng dụng ngày nay
 
-Một hạt tinh thể chỉ rộng vài nanomét là một chiếc hộp của electron theo cả ba chiều. Hạt càng nhỏ thì các mức càng cao, và ánh sáng nó phát ra càng ngả về phía xanh lam. Cùng một chất, hạt to phát ánh sáng đỏ, hạt nhỏ phát ánh sáng xanh lam. Những hạt như thế, gọi là chấm lượng tử, tạo ra màu sắc trên nhiều màn hình ti vi. Moungi Bawendi, Louis Brus và Aleksey Yekimov nhận giải Nobel hoá học năm 2023 nhờ chúng.
+Một hạt tinh thể chỉ rộng vài nanômét là một chiếc hộp của electron theo cả ba chiều. Hạt càng nhỏ thì các mức càng cao, và ánh sáng nó phát ra càng ngả về phía xanh lam. Cùng một chất, hạt to phát ánh sáng đỏ, hạt nhỏ phát ánh sáng xanh lam. Những hạt như thế, gọi là chấm lượng tử, tạo ra màu sắc trên nhiều màn hình ti vi. Moungi Bawendi, Louis Brus và Aleksey Yekimov nhận giải Nobel hoá học năm 2023 nhờ chúng.
 
 Ai giải phương trình Schrödinger bằng máy tính cũng kiểm tra kết quả bằng các quy tắc của @sec:sst-shape. Số nút sai cho biết ngay là đã sót một mức, ngay cả khi năng lượng trông có vẻ hợp lí.
 

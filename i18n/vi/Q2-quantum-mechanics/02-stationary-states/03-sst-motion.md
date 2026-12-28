@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ những trạng thái đứng yên
 source: content/Q2-quantum-mechanics/02-stationary-states/03-sst-motion.md
-source_hash: "7edc041b"
+source_hash: "b111b7af"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Hai mức cách nhau $E_2 - E_1 = 3E_1$, tức là $\qty{1.81e-19}{J}$ hay $\qty
 $$ T = \frac{h}{E_2 - E_1} = \qty{3.67e-15}{s} , $$
 khoảng $\qty{3.7}{fs}$. Để tìm vị trí trung bình, nhân @eq:sst-beat với $x$ rồi lấy tích phân. Hai số hạng đầu cùng nhau cho $a/2$. Số hạng thứ ba cần tích phân của $x\psi_1\psi_2$, bằng $-16a/(9\pi^2)$. Vậy
 $$ \langle x \rangle = \frac{a}{2} - \frac{16a}{9\pi^2}\cos\frac{2\pi t}{T} . $$
-Vị trí trung bình lệch khỏi điểm giữa nhiều nhất $0{,}18a$, tức là $\qty{0.18}{nm}$, về mỗi phía. Với dao động có dạng này, tốc độ lớn nhất là $2\pi/T$ nhân với độ lệch lớn nhất:
+Vị trí trung bình lệch khỏi điểm giữa nhiều nhất $0{,}18a$, tức là $\qty{0.18}{nm}$, về mỗi phía (@fig:sst-mean). Với dao động có dạng này, tốc độ lớn nhất là $2\pi/T$ nhân với độ lệch lớn nhất:
 $$ v_\mathrm{max} = \frac{2\pi}{T}\,\frac{16a}{9\pi^2} = \qty{3.1e5}{m/s} . $$
 Một quả bóng có năng lượng $E_1$ có tốc độ gần bằng như thế, $\qty{3.6e5}{m/s}$.
 :::

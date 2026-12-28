@@ -85,7 +85,7 @@ For the other $n$, use $\sin\alpha\sin\beta = \tfrac12[\cos(\alpha - \beta) - \c
 $$ c_n = \frac{4\sqrt{2}}{\pi(4 - n^2)}\,\sin\frac{n\pi}{2} . $$
 The other even $n$ give zero. The odd ones give
 $$ |c_1|^2 = \frac{32}{9\pi^2} = 0.360 , \qquad |c_3|^2 = \frac{32}{25\pi^2} = 0.130 , \qquad |c_5|^2 = \frac{32}{441\pi^2} = 0.007 . $$
-The first five add up to 0.997.
+The first five add up to 0.997, @fig:sst-doubled.
 :::
 
 ::: figure fig:sst-doubled {fig=q2-02-doubled width=1}
