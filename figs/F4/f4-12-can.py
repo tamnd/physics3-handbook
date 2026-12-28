@@ -69,7 +69,7 @@ def can(a, b):
     b.path([-c * e1, c * e1], color="accent", width=style.CURVE)
     b.path([(0, 0), (0, 0.78)], color="muted", width=style.CONSTR, dash="dashed")
     b.arc((0, 0), 0.2, 60, 90, color="ink", width=style.CTRL)
-    b.label((0, 0.2), "30^\\circ", pos="above left", size="small", gap=3)
+    b.label((0, 0.1), "30^\\circ", pos="left", size="small", gap=4)
     for k in (1, -1):
         for n_, f, ln in ((e1, e2, K * S11), (e2, e1, K * S22)):
             b.arrow(k * (c + 0.12) * n_, k * (c + 0.12 + ln) * n_, color="ink", width=style.VECTOR)

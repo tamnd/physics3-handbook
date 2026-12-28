@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.56pt" height="144.73pt" viewBox="0 0 367.56 144.73">
 <!-- figure f4-12-mohr from figs/F4/f4-12-mohr.py, function mohrs; fig:tns-mohr -->
-<metadata id="m3-figure">{"name": "f4-12-mohr", "source": "figs/F4/f4-12-mohr.py", "function": "mohrs", "labels": ["fig:tns-mohr"], "sha256": "d538f738c70621667bf87e8a86c3826b8b9d35d2d4b62c55796599dcf6671869", "alt": "(a) A square of the surface of the bolt. Long arrows labelled 400 pull left and right on its side faces, and short arrows labelled 150 run along all four faces. A line through the middle is a cut whose normal n is 30 degrees, theta, above the axis. The traction t on the cut points right and a little up, and splits into sigma n along the normal and a short tau along the cut. (b) A circle in the plane of sigma n across and tau up, centred at 200 on the sigma axis, crossing it at minus 50 and 450. The point at 400 and 150 is the cut at theta equal to 0; the point of the cut of (a) is 60 degrees further round, below the axis, at 429.9 and minus 98.2."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-mohr", "source": "figs/F4/f4-12-mohr.py", "function": "mohrs", "labels": ["fig:tns-mohr"], "sha256": "f8acf362ee760744e36546541f5e0a948238098c26a9e8a6b1efa024b0eca075", "alt": "(a) A square of the surface of the bolt. Long arrows labelled 400 pull left and right on its side faces, and short arrows labelled 150 run along all four faces. A line through the middle is a cut whose normal n is 30 degrees, theta, above the axis. The traction t on the cut points right and a little up, and splits into sigma n along the normal and a short tau along the cut. (b) A circle in the plane of sigma n across and tau up, centred at 200 on the sigma axis, crossing it at minus 50 and 450. The point at 400 and 150 is the cut at theta equal to 0; the point of the cut of (a) is 60 degrees further round, below the axis, at 429.9 and minus 98.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,8 +296,8 @@
 <use xlink:href="#glyph-0-9" x="258.495" y="10.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="278.652" y="72.589"/>
-<use xlink:href="#glyph-0-5" x="282.813" y="72.589"/>
+<use xlink:href="#glyph-0-10" x="278.001" y="69.619"/>
+<use xlink:href="#glyph-0-5" x="282.163" y="69.619"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="301.089" y="40.842"/>

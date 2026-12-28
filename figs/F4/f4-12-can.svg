@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.95pt" height="158.85pt" viewBox="0 0 368.95 158.85">
 <!-- figure f4-12-can from figs/F4/f4-12-can.py, function can; fig:tns-can -->
-<metadata id="m3-figure">{"name": "f4-12-can", "source": "figs/F4/f4-12-can.py", "function": "can", "labels": ["fig:tns-can"], "sha256": "ac144a900298208e709b30936a0e44ac1fdfd6f6b56cb73b062b8f16794edf4e", "alt": "(a) An upright drink can with a small square marked on its wall and a short scratch below it, leaning 30 degrees from the upright. Beside the can the square is drawn larger, with arrows 41.25 pulling up and down and longer arrows 82.5 pulling left and right. (b) A square of the wall turned by 30 degrees, with the scratch through its middle: arrows 51.6 pull along the scratch, longer arrows 72.2 pull across it, and short arrows 17.9 run along all four sides."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-can", "source": "figs/F4/f4-12-can.py", "function": "can", "labels": ["fig:tns-can"], "sha256": "ee48c56e9742a8d4da9fe49fc7366e0923f6ef830f25dbdb2b7da3f49355b35a", "alt": "(a) An upright drink can with a small square marked on its wall and a short scratch below it, leaning 30 degrees from the upright. Beside the can the square is drawn larger, with arrows 41.25 pulling up and down and longer arrows 82.5 pulling left and right. (b) A square of the wall turned by 30 degrees, with the scratch through its middle: arrows 51.6 pull along the scratch, longer arrows 72.2 pull across it, and short arrows 17.9 run along all four sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,11 +184,11 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 279.02 -51.5 L 269.62 -67.73 " transform="matrix(0.999, 0, 0, -0.999, -1.916, 2.235)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(-0.501, 0.865, 0.865, 0.501, 268.232, 68.554)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="292.364" y="58.283"/>
-<use xlink:href="#glyph-0-7" x="296.53" y="58.283"/>
+<use xlink:href="#glyph-0-6" x="278.926" y="57.603"/>
+<use xlink:href="#glyph-0-7" x="283.091" y="57.603"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="300.695" y="54.923"/>
+<use xlink:href="#glyph-2-0" x="287.257" y="54.243"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="324.239" y="33.526"/>
