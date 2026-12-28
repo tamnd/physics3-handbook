@@ -77,7 +77,7 @@ A spatula of area $A$ slides at the speed $v$ over a layer of honey of thickness
 :::
 
 ::: exercise exr:srf-viscosity-data (Warm water flows faster) {level=2 kind=data}
-Use the extract `water-surface.csv` of the data set `water-properties` [@lemmon2026]. (a) Read the viscosity and the density of water at $\qty{20}{°C}$ and at $\qty{80}{°C}$. (b) By what factor does the viscosity fall between the two? (c) A grain of quartz silt, of density $\qty{2650}{kg/m^3}$, sinks in the water by @eq:srf-terminal. By what factor does it sink faster at $\qty{80}{°C}$ than at $\qty{20}{°C}$?
+The extract `water-surface.csv` of the data set `water-properties` [@lemmon2026] gives the viscosity too. (a) Read the viscosity and the density of water at $\qty{20}{°C}$ and at $\qty{80}{°C}$. (b) By what factor does the viscosity fall between the two? (c) A grain of quartz silt, of density $\qty{2650}{kg/m^3}$, sinks in the water by @eq:srf-terminal. By what factor does it sink faster at $\qty{80}{°C}$ than at $\qty{20}{°C}$?
 :::
 
 ::: exercise exr:srf-fog-fall (A drop in a cloud) {level=1 kind=computation}

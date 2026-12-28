@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hiệu suất của việc bước lên bậc"
 source: content/B1-physics-of-everyday-things/04-the-body-as-an-engine/06-bdy-step-lab.md
-source_hash: "b207750a"
+source_hash: "5a691ee5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Dùng một bậc không trượt và không lật, và đi giày có đế ch�
 1. *Nghỉ.* Ngồi yên năm phút, rồi đo nhịp tim $f_\mathrm{rest}$ trong khi vẫn ngồi.
 2. *Đi bộ.* Đi bộ nhanh trên lối đi bằng phẳng trong ba phút với $\qty{100}{m}$ mỗi phút, $\qty{6.0}{km/h}$. Đo nhịp tim $f_\mathrm{walk}$ ngay khi bạn dừng lại. Ngồi nghỉ cho đến khi nhịp tim của bạn trở về gần $f_\mathrm{rest}$.
 3. *Bước lên bậc.* Đặt máy đếm nhịp ở 96 nhịp mỗi phút. Trong bốn nhịp, bước lên bằng một chân, lên bằng chân kia, xuống bằng chân thứ nhất, xuống bằng chân kia. Đó là 24 lần lên mỗi phút. Bước trong ba phút, 72 lần lên, rồi đứng yên và đo nhịp tim $f_\mathrm{step}$ ngay.
-4. *Hồi phục.* Ngồi xuống và đo nhịp tim mỗi $\qty{30}{s}$ trong năm phút.
+4. *Hồi phục.* Ngồi xuống và đo nhịp tim mỗi $\qty{30}{s}$ trong hai phút đầu, rồi mỗi phút cho tới hết phút thứ năm.
 
 Để đo nhịp tim, giữ một đầu ngón tay trên camera và đèn flash trong $\qty{15}{s}$. Ánh sáng đi qua ngón tay trở lại tối đi ở mỗi nhịp, khi máu làm đầy các mạch máu nhỏ (@fig:bdy-lab-ppg). Hoặc đếm mạch ở cổ tay trong $\qty{15}{s}$ và nhân với 4.
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/11-weather-at-home/summary.md
-source_hash: "284e4f4a"
+source_hash: "6de2c55a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bản tin thời tiết cho áp suất quy về mực nước biển, $p_0 = p\,e^{z/H}$, với độ cao thang $H = RT/(Mg)$ (@eq:wth-sea-level). Nhờ đó bản đồ so sánh thời tiết, không phải độ cao của các trạm.
 - Ở nửa phía bắc của Trái Đất, gió xoay ngược chiều kim đồng hồ quanh một vùng áp thấp và cùng chiều kim đồng hồ quanh một vùng áp cao. Nó cắt các đường đẳng áp hơi lệch về phía vùng áp thấp. Mùa đông, Hà Nội nằm dưới một vùng áp cao, với trung bình $\qty{1019.8}{hPa}$ trong tháng 1. Mùa hè, nó ở gần một vùng áp thấp, với $\qty{1002.6}{hPa}$ trong tháng 7.
 - Áp suất có một thuỷ triều hằng ngày do Mặt Trời gây ra: cao nhất gần 9:00 và 23:00, thấp nhất gần 16:00 và 4:00. Ở Nội Bài, nó dao động 3 tới $\qty{5}{hPa}$ từ sáng tới chiều. Một lần giảm áp buổi chiều chỉ báo bão sau khi đã trừ thuỷ triều.
-- Tháng 1 năm 2024, một đợt không khí lạnh làm áp suất ở Nội Bài tăng $\qty{21}{hPa}$, tức khoảng $\qty{210}{kg}$ không khí thêm trên mỗi mét vuông. Bão Yagi hạ nó xuống $\qty{985}{hPa}$, và lấy đi $\qty{84}{kg}$ trên mỗi mét vuông.
+- Tháng 1 năm 2024, một đợt không khí lạnh làm áp suất ở Nội Bài tăng $\qty{21}{hPa}$. Bỏ thuỷ triều đi thì còn $\qty{17}{hPa}$, tức khoảng $\qty{170}{kg}$ không khí thêm trên mỗi mét vuông. Bão Yagi hạ nó xuống $\qty{985}{hPa}$, và lấy đi $\qty{84}{kg}$ trên mỗi mét vuông.
 
 *Nước trong không khí.*
 

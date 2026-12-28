@@ -26,7 +26,7 @@ reviewed_by: ""
 
 *Nhiệt độ sôi.*
 
-- Áp suất hơi bão hòa $p_\mathrm{s}(T)$ là áp suất của hơi cân bằng với chất lỏng (@def:bol-saturation): $\qty{2.34}{kPa}$ ở $\qty{20}{°C}$, $\qty{101.4}{kPa}$ ở $\qty{100}{°C}$.
+- Áp suất hơi bão hoà $p_\mathrm{s}(T)$ là áp suất của hơi cân bằng với chất lỏng (@def:bol-saturation): $\qty{2.34}{kPa}$ ở $\qty{20}{°C}$, $\qty{101.4}{kPa}$ ở $\qty{100}{°C}$.
 - Nước sôi ở $T_\mathrm{b}$ mà tại đó $p_\mathrm{s}(T_\mathrm{b}) = p$ (@eq:bol-boiling), vì chỉ khi ấy bọt hơi mới lớn lên được.
 - Độ dốc của đường cong là $\mathrm{d}p_\mathrm{s}/\mathrm{d}T = L_\mathrm{v}M\,p_\mathrm{s}/(RT^2)$ (@eq:bol-cc-slope), với hơi lí tưởng và thể tích chất lỏng bỏ qua được.
 - Nếu $L_\mathrm{v}$ cũng không đổi, $\ln(p_2/p_1) = -(L_\mathrm{v}M/R)(1/T_2 - 1/T_1)$ (@eq:bol-cc), là phương trình Clausius-Clapeyron.
@@ -38,8 +38,8 @@ reviewed_by: ""
 - Một quả nặng $m$ trên lỗ thoát hơi diện tích $A$ giữ hơi ở $p = p_\mathrm{a} + mg/A$ (@eq:bol-cooker). $mg/A$ là áp suất dư.
 - Quả nặng $\qty{72}{g}$ trên lỗ rộng $\qty{3.0}{mm}$ cho $\qty{99.9}{kPa}$. Nước sôi ở $\qty{120.4}{°C}$ ở Hà Nội và ở $\qty{114.9}{°C}$ trên Phan Xi Păng.
 - Trứng chín trong $\qty{12.5}{min}$ thay vì $\qty{16.9}{min}$, vì dẫn nhiệt chỉ được lợi qua một lôgarit.
-- Các biến đổi hóa học trong đậu và thịt nhanh lên rất dốc theo $T$. Một tốc độ gấp đôi sau mỗi $\qty{10}{K}$ cho thừa số 4,1, từ hai giờ xuống $\qty{29}{min}$.
-- Nồi áp suất mở khi còn nóng thì sôi bùng ngay: ở Hà Nội, 3,8 phần trăm lượng nước hóa hơi tức thì.
+- Các biến đổi hoá học trong đậu và thịt nhanh lên rất dốc theo $T$. Một tốc độ gấp đôi sau mỗi $\qty{10}{K}$ cho thừa số 4,1, từ hai giờ xuống $\qty{29}{min}$.
+- Nồi áp suất mở khi còn nóng thì sôi bùng ngay: ở Hà Nội, 3,8 phần trăm lượng nước hoá hơi tức thì.
 
 *Đông đặc, áp suất và muối.*
 
@@ -75,8 +75,8 @@ reviewed_by: ""
 | áp suất của không khí có một nhiệt độ | $p$ | $p_0 e^{-z/H}$ | $\mathrm{Pa}$ |
 | áp suất của khí quyển chuẩn dưới $\qty{11}{km}$ | $p$ | $p_0(1 - Lz/T_0)^{gM/(RL)}$ | $\mathrm{Pa}$ |
 | nhiệt để làm nóng chảy hay làm sôi cạn khối lượng $m$ | $Q$ | $mL$ | $\mathrm{J}$ |
-| nhiệt hóa hơi riêng | $L_\mathrm{v}$ | $h_\mathrm{v} - h_\mathrm{l}$ | $\mathrm{J/kg}$ |
-| độ dốc của đường cong bão hòa | $\mathrm{d}p_\mathrm{s}/\mathrm{d}T$ | $L_\mathrm{v}M\,p_\mathrm{s}/(RT^2)$ | $\mathrm{Pa/K}$ |
+| nhiệt hoá hơi riêng | $L_\mathrm{v}$ | $h_\mathrm{v} - h_\mathrm{l}$ | $\mathrm{J/kg}$ |
+| độ dốc của đường cong bão hoà | $\mathrm{d}p_\mathrm{s}/\mathrm{d}T$ | $L_\mathrm{v}M\,p_\mathrm{s}/(RT^2)$ | $\mathrm{Pa/K}$ |
 | nhiệt độ sôi ở áp suất $p$ | $T_\mathrm{b}$ | $\bigl(1/T_1 - (R/(L_\mathrm{v}M))\ln(p/p_1)\bigr)^{-1}$ | $\mathrm{K}$ |
 | áp suất trong nồi áp suất | $p$ | $p_\mathrm{a} + mg/A$ | $\mathrm{Pa}$ |
 | độ dốc của một đường nóng chảy hay đường sôi | $\mathrm{d}T/\mathrm{d}p$ | $T\,\Delta v/\Delta h$ | $\mathrm{K/Pa}$ |
@@ -99,19 +99,19 @@ reviewed_by: ""
 | $H$ | độ cao thang | @sec:bol-pressure |
 | $T_0$ | nhiệt độ của khí quyển chuẩn ở mực nước biển | @sec:bol-pressure |
 | $L$ | tốc độ lạnh đi của không khí chuẩn theo độ cao | @sec:bol-pressure |
-| $L_\mathrm{v}$, $L_\mathrm{f}$ | nhiệt hóa hơi riêng và nhiệt nóng chảy riêng | @sec:bol-phase-changes |
+| $L_\mathrm{v}$, $L_\mathrm{f}$ | nhiệt hoá hơi riêng và nhiệt nóng chảy riêng | @sec:bol-phase-changes |
 | $h_\mathrm{v}$, $h_\mathrm{l}$ | entanpi trên một kilôgam của hơi và của chất lỏng | @sec:bol-phase-changes |
 | $N_\mathrm{A}$ | hằng số Avogadro | @sec:bol-phase-changes |
 | $k_\mathrm{B}$ | hằng số Boltzmann | @sec:bol-phase-changes |
-| $p_\mathrm{s}$ | áp suất hơi bão hòa | @sec:bol-boiling-point |
+| $p_\mathrm{s}$ | áp suất hơi bão hoà | @sec:bol-boiling-point |
 | $T_\mathrm{b}$ | nhiệt độ sôi | @sec:bol-boiling-point |
 | $d$ | độ sâu của một bọt dưới mặt nước | @sec:bol-boiling-point |
 | $\gamma$ | sức căng bề mặt | @sec:bol-boiling-point |
 | $r$ | bán kính của một bọt | @sec:bol-boiling-point |
 | $\varepsilon$ | năng lượng của một phân tử | @sec:bol-boiling-point |
-| $p_1$, $T_1$, $p_2$, $T_2$ | hai điểm trên đường cong bão hòa | @sec:bol-boiling-point |
+| $p_1$, $T_1$, $p_2$, $T_2$ | hai điểm trên đường cong bão hoà | @sec:bol-boiling-point |
 | $p_\mathrm{a}$ | áp suất của không khí bên ngoài nồi áp suất | @sec:bol-pressure-cooker |
-| $E$ | năng lượng trên một mol mà một biến đổi hóa học cần | @sec:bol-pressure-cooker |
+| $E$ | năng lượng trên một mol mà một biến đổi hoá học cần | @sec:bol-pressure-cooker |
 | $\Delta v$ | độ biến thiên thể tích trên một kilôgam khi chuyển pha | @sec:bol-freezing |
 | $\Delta h$ | nhiệt ẩn của một sự chuyển pha, trên một kilôgam | @sec:bol-freezing |
 | $T_\mathrm{f}$ | điểm đông đặc của nước tinh khiết | @sec:bol-freezing |

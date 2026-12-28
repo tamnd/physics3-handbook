@@ -244,7 +244,7 @@ and the rainbow angle is $\qty{42.3}{°}$. For blue, $\cos^2\theta_\mathrm{i} = 
 $$ D = 180^\circ + 2 \times 59.15^\circ - 4 \times 39.93^\circ = 138.58^\circ , $$
 and the rainbow angle is $\qty{41.4}{°}$.
 
-(c) The bands lie $42.3^\circ - 41.4^\circ = 0.9^\circ$ apart. The Sun smears each band over $\qty{0.5}{°}$, almost half that gap, so the red and the blue are still told apart, but their edges blur.
+(c) The bands lie $42.3^\circ - 41.4^\circ = 0.9^\circ$ apart. The Sun smears each band over $\qty{0.5}{°}$, more than half that gap, so the red and the blue are still told apart, but their edges blur.
 :::
 
 ::: hint exr:col-third-bow

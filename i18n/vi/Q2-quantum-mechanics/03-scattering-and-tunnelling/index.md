@@ -1,7 +1,7 @@
 ---
 title: Tán xạ và hiệu ứng đường hầm trong một chiều
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/index.md
-source_hash: "3398d3f5"
+source_hash: "a0774cc0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Năm 1928, George Gamow tìm ra câu trả lời trong phương trình Schrödin
 
 Mục 1 bắt đầu với một bậc duy nhất, đi lên hoặc đi xuống. Một chùm electron tách làm đôi ở đó, ngay cả khi electron nào cũng đủ năng lượng để đi tiếp (@sec:tnl-step). Ở Mục 2, bậc cao quá. Mọi electron đều quay về, nhưng chúng đã vào bên trong (@sec:tnl-under-the-step). Mục 3 cắt cái bậc cao ấy ở phía sau, và một số electron ra được ở phía bên kia (@sec:tnl-barrier). Mục 4 xét những năng lượng mà ở đó rào cho tất cả đi qua, và những năng lượng mà ở đó hai rào liên tiếp lại chặn ít hơn một rào (@sec:tnl-resonances).
 
-Với những điều ấy, nửa sau của chương đi ra thế giới bên ngoài. Mục 5 xét các rào có hình dạng bất kì. Mục 6 leo lên ngọn đồi quanh hạt nhân và trở lại với mẩu thori trong ngăn kéo. Mục 7 dùng cái đuôi của electron để nhìn thấy từng nguyên tử, còn Mục 8 đi theo một bó sóng qua rào. Trong bài thực hành ở Mục 9, bạn thấy ánh sáng vượt qua một khe hở mà đáng lẽ nó không qua được.
+Với những điều ấy, nửa sau của chương đi ra thế giới bên ngoài. Mục 5 xét các rào có hình dạng bất kì (@sec:tnl-any-barrier). Mục 6 leo lên ngọn đồi quanh hạt nhân và trở lại với mẩu thori trong ngăn kéo (@sec:tnl-alpha). Mục 7 dùng cái đuôi của electron để nhìn thấy từng nguyên tử (@sec:tnl-microscope), còn Mục 8 đi theo một bó sóng qua rào (@sec:tnl-packets). Trong bài thực hành ở Mục 9, bạn thấy ánh sáng vượt qua một khe hở mà đáng lẽ nó không qua được (@sec:tnl-prism-lab).
 
 ## Mục tiêu
 

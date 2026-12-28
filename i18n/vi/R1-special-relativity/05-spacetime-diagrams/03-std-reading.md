@@ -31,7 +31,7 @@ $$
 :::
 
 ::: figure fig:std-star {fig=r1-05-star width=1}
-Con tàu và ngôi sao của @ex:std-star trên giản đồ của Trái Đất, tính bằng năm và năm ánh sáng. Đường vũ trụ của tàu rời $O$ với tốc độ $0{,}8c$. Vụ nổ $E$ tại $x = 5$, $ct = 3$ nằm phía trên trục $x$, nên đối với Trái Đất nó xảy ra sau sự kiện khởi hành $O$. Nó nằm phía dưới trục $x'$ của tàu, trục đi lên với hệ số góc $0{,}8$ và đi qua $x = 5$ tại $ct = 4$, chỗ chấm rỗng, nên đối với tàu nó xảy ra trước. Đường đứt nét qua $O$ và $E$ là trục $x'$ của một hệ quy chiếu chuyển động với tốc độ $0{,}6c$, trong đó hai sự kiện xảy ra cùng lúc. Tia sáng từ $O$ tới ngôi sao lúc 5 năm, chỗ chấm xám, sau vụ nổ.
+Con tàu và ngôi sao của @ex:std-star trên giản đồ của Trái Đất, tính bằng năm và năm ánh sáng. Đường vũ trụ của tàu rời $O$ với tốc độ $0{,}8c$. Vụ nổ $E$ tại $x = 5$, $ct = 3$ nằm phía trên trục $x$, nên đối với Trái Đất nó xảy ra sau sự kiện khởi hành $O$. Nó nằm phía dưới trục $x'$ của tàu, trục đi lên với độ dốc $0{,}8$ và đi qua $x = 5$ tại $ct = 4$, chỗ chấm rỗng, nên đối với tàu nó xảy ra trước. Đường đứt nét qua $O$ và $E$ là trục $x'$ của một hệ quy chiếu chuyển động với tốc độ $0{,}6c$, trong đó hai sự kiện xảy ra cùng lúc. Tia sáng từ $O$ tới ngôi sao lúc 5 năm, chỗ chấm xám, sau vụ nổ.
 :::
 
 Vậy thứ tự của $O$ và $E$ phụ thuộc vào hệ quy chiếu. Điều đó có vẻ đe dọa quan hệ nhân quả. Nhưng chuyến khởi hành không thể là nguyên nhân của vụ nổ. Một tín hiệu phát từ $O$ với tốc độ ánh sáng tới ngôi sao tại $ct = 5$, hai năm sau $E$, và tia sáng trong @fig:std-star đi phía trên $E$. @sec:std-causality chỉ ra rằng thứ tự chỉ thay đổi với những cặp sự kiện như thế, những cặp mà không tín hiệu nào nối được.

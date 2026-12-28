@@ -63,13 +63,23 @@ phbFigure("grn-loads", (function () {
       xs.sort(function (a, b) { return a - b; });
       pts = xs.map(function (x) { return f(PX(x)) + "," + f(PY(dip(x, bs))); });
       out.push('<polyline class="path" points="' + pts.join(" ") + '"/>');
+      var side = function (b) { return 6 + 8 * Math.sqrt(b.m / 0.1); };
       bs.forEach(function (b, k) {
-        var y = PY(dip(b.x, bs)), s = 6 + 8 * Math.sqrt(b.m / 0.1);
+        var y = PY(dip(b.x, bs)), s = side(b), big = s, first = true;
         if (b.m <= 0) { return; }
         out.push(ln("line", PX(b.x), y, PX(b.x), y + 5));
         out.push('<rect class="body" x="' + f(PX(b.x) - s / 2) + '" y="' + f(y + 5) + '" width="' + f(s) +
           '" height="' + f(s) + '"/>');
-        out.push(tx("lab", PX(b.x), y + 5 + s + 13, tr.num(1000 * dip(b.x, bs), 1) + " mm"));
+        // Bags at the same place share one label, under the largest of them.
+        bs.forEach(function (c, j) {
+          if (c.m > 0 && c.x === b.x) {
+            big = Math.max(big, side(c));
+            if (j < k) { first = false; }
+          }
+        });
+        if (first) {
+          out.push(tx("lab", PX(b.x), y + 5 + big + 13, tr.num(1000 * dip(b.x, bs), 1) + " mm"));
+        }
       });
       out.push(tx("lab", 8, 12, tr.lang === "vi" ? "độ võng vẽ sâu gấp bốn lần" : "dips drawn four times deeper",
         "start"));

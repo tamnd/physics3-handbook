@@ -1,0 +1,12 @@
+# The labels of figs/Q2/q2-03-ex-hill.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'$1.4$': '$1{,}4$'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'$3.5$': '$3{,}5$'
+'The potential energy from 0 to 3.5 electronvolts against x from 0 to 1.4 nanometres, on graph paper. The curve starts at zero, climbs steeply to a top of 3.2 at 0.35 and falls slowly, through 2.4 at 0.7, 1.4 at 1.0 and 0.7 at 1.4.': 'Thế năng từ 0 đến 3,5 electronvôn theo x từ 0 đến 1,4 nanômét, trên giấy kẻ ô. Đường cong bắt đầu từ không, lên dốc nhanh đến đỉnh 3,2 ở 0,35 rồi giảm chậm, qua 2,4 ở 0,7, qua 1,4 ở 1,0 và 0,7 ở 1,4.'

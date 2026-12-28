@@ -1,0 +1,7 @@
+title: Wave packets and the uncertainty relation
+budget: 44
+concepts: [matter-wave-packet, uncertainty-principle, position-momentum-uncertainty, wave-packet-spreading]
+figures: [q1-12-opening, q1-12-sum-waves, q1-12-dispersion, q1-12-moving-packet, q1-12-gauss-widths, q1-12-shapes, q1-12-microscope, q1-12-single-slit, q1-12-spreading, q1-12-sigma-time]
+sims: []
+data: []
+sources: [heisenberg1927, kennard1927, robertson1929, gabor1946, krane2019, eisberg1985, feynman1965, griffiths2018]

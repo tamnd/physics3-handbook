@@ -1,11 +1,11 @@
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/chapter.yaml
-source_hash: "f1a633e3"
+source_hash: "c22019c0"
 translator: agent
 reviewed_by: ""
 title: Tán xạ và hiệu ứng đường hầm trong một chiều
-budget: 42
-concepts: [transmission-probability, resonant-tunnelling, ramsauer-townsend-effect]
-figures: [q2-03-opening, q2-03-step, q2-03-step-density, q2-03-step-energy, q2-03-smooth, q2-03-under, q2-03-hard-wall, q2-03-barrier, q2-03-barrier-graphs, q2-03-clear, q2-03-echoes, q2-03-double, q2-03-inside, q2-03-ex-stripes, q2-03-ex-width, q2-03-ex-peaks]
+budget: 46
+concepts: [transmission-probability, resonant-tunnelling, ramsauer-townsend-effect, gamow-factor, field-emission]
+figures: [q2-03-opening, q2-03-step, q2-03-step-density, q2-03-step-energy, q2-03-smooth, q2-03-under, q2-03-hard-wall, q2-03-barrier, q2-03-barrier-graphs, q2-03-clear, q2-03-echoes, q2-03-double, q2-03-inside, q2-03-ex-stripes, q2-03-ex-width, q2-03-ex-peaks, q2-03-slices, q2-03-alpha-hill, q2-03-alpha-fit, q2-03-tip, q2-03-gap-current, q2-03-field, q2-03-packet, q2-03-filter, q2-03-lab-setup, q2-03-lab-spot, q2-03-ex-hill, q2-03-ex-uranium, q2-03-ex-scan]
 sims: []
 data: [ame2020, nubase2020]
-sources: [wang2021, kondev2021, gamow1928, landau1977, shimizu2001, ramsauer1921, buckman1997, kukolich1968, chang1974, asada2021]
+sources: [wang2021, kondev2021, gamow1928, landau1977, shimizu2001, ramsauer1921, buckman1997, kukolich1968, chang1974, asada2021, binnig1982, fowler1928, ramos2020, sainadh2019, thoennessen2013]

@@ -1,7 +1,7 @@
 ---
 title: Frông và bão
 source: content/B1-physics-of-everyday-things/11-weather-at-home/05-wth-storms.md
-source_hash: "87e5992c"
+source_hash: "130eac00"
 translator: agent
 reviewed_by: ""
 ---
