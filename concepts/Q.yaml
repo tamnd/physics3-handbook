@@ -1033,3 +1033,11 @@
     vi: phát xạ trường
   home: Q2/03-scattering-and-tunnelling/07-tnl-microscope
   prerequisites: [transmission-probability, work-function, quantum-tunnelling]
+- id: quantum-harmonic-oscillator
+  term:
+    en: quantum harmonic oscillator
+    vi: dao động tử điều hoà lượng tử
+  forms:
+    en: [quantum harmonic oscillators]
+  home: Q2/04-the-harmonic-oscillator/02-qho-equation
+  prerequisites: [stationary-state, bound-state, zero-point-energy]

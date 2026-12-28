@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-04-runaway.py in Vietnamese.
+'$0.45$': '$0{,}45$'
+'$0.55$': '$0{,}55$'
+'$0.499$': '$0{,}499$'
+'$0.501$': '$0{,}501$'
+'Five curves against x from 0 to 4.5 lengths x 0. All start at 1 and fall together. The dotted pair leaves near 1.5: the one for 0.45 turns up steeply, the one for 0.55 goes down through zero. The dashed pair, for 0.499 and 0.501, leaves only near 3.4, one up and one down. The solid curve, for 0.5, goes on to zero.': 'Năm đường cong theo x từ 0 đến 4,5 lần độ dài x 0. Tất cả bắt đầu ở 1 và cùng nhau đi xuống. Cặp đường chấm chấm tách ra ở gần 1,5: đường 0,45 quay lên rất dốc, đường 0,55 đi xuống qua số không. Cặp đường đứt nét, 0,499 và 0,501, đến gần 3,4 mới tách ra, một lên một xuống. Đường liền, 0,5, đi tiếp về không.'

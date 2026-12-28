@@ -8483,3 +8483,53 @@
   dim: L
   unit: m
   home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_\mathrm{e}'
+  name: bond length of a molecule
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'k'
+  name: stiffness of the spring between two atoms
+  dim: M T^-2
+  unit: N/m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\mu'
+  name: reduced mass of a molecule
+  dim: M
+  unit: kg
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\omega'
+  name: angular frequency of an oscillator
+  dim: T^-1
+  unit: 1/s
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'x_0'
+  name: length of an oscillator
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\xi'
+  name: distance in units of the length of the oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\varepsilon'
+  name: energy in steps of the oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'E_n'
+  name: levels of the oscillator
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'A_n'
+  name: turning distance of a ball on a spring
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'P_\mathrm{out}'
+  name: chance to be beyond the turning points
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator

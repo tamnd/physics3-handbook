@@ -252,6 +252,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the stiffness of a spring'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the modulus $\sin(\theta_0/2)$'
@@ -681,6 +684,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the distance of two atoms'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the radius of an orbit, or the distance from the nucleus'
@@ -789,6 +795,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the period of the swing'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the temperature; in the exercises, also a time of flight'
@@ -1431,6 +1440,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the number of the state, counted from 0'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the number of panels, or of the points of a Gauss rule'
@@ -1586,6 +1598,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the angular frequency of the spring'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the rate at which a spot turns, in degrees a day'
@@ -2561,6 +2576,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the spread of the position in any state'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the distance between two pieces of metal'
@@ -3667,6 +3685,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the turning distance of a ball'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the amplitude of the incoming wave'
@@ -3896,6 +3917,9 @@ symbols:
     meaning: the position at t = 0
     volume: M2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the length of the oscillator'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the place of the hard wall that reflects like a step'
@@ -4067,6 +4091,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the reduced mass'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the coefficient of friction between the bead and the wire'
@@ -4682,6 +4709,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the distance in units of $x_0$'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'a point of the interval in an error formula'
@@ -5124,6 +5154,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the energy in units of $\hbar\omega$'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the size of a small shift or turn'
@@ -5268,6 +5301,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the levels of the oscillator'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the clear energies of a barrier'
@@ -5524,6 +5560,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the spread of the position in the lowest state'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the standard deviation of the position'
@@ -5996,6 +6035,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the distance from the minimum'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the distance that this point moves out sideways as it rises, in m'
@@ -7334,6 +7376,9 @@ symbols:
     meaning: the probability that light which enters a hole comes out again
     volume: Q1
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the chance to find the particle beyond its turning points'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the probability to find a bound particle outside its well'
@@ -8793,6 +8838,10 @@ symbols:
     meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
     concept: harmonic-amplitude
     volume: F3
+    local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the turning distance of a ball with the energy $E_n$'
   - latex: '\varphi_n'
     macro: '\varphi_n'
     meaning: 'the phase of the harmonic $n$'
@@ -8855,6 +8904,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the polynomial part of the wave function'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the size of a constant proper acceleration'
@@ -11493,6 +11545,10 @@ symbols:
     meaning: 'the state number $n$ of a box or a well'
     concept: bound-state
     volume: Q2
+    local:
+      # Q2 chapter 4, The harmonic oscillator
+      - scope: Q2/04-the-harmonic-oscillator
+        meaning: 'the states of the oscillator'
   - latex: '\langle E \rangle'
     macro: '\langle E \rangle'
     meaning: 'the mean energy of a state'
@@ -11613,3 +11669,19 @@ symbols:
     macro: 'C_\mathrm{in}'
     meaning: 'the coupling capacitor of an input'
     volume: E2
+  # Q2 chapter 4, The harmonic oscillator
+  - latex: 'r_\mathrm{e}'
+    macro: 'r_\mathrm{e}'
+    meaning: 'the bond length of a molecule'
+    concept: quantum-harmonic-oscillator
+    volume: Q2
+  - latex: 'a_j'
+    macro: 'a_j'
+    meaning: 'the coefficient of $\xi^j$ in the polynomial of a state'
+    concept: quantum-harmonic-oscillator
+    volume: Q2
+  - latex: 'H_n'
+    macro: 'H_n'
+    meaning: 'the Hermite polynomial of the degree $n$'
+    concept: quantum-harmonic-oscillator
+    volume: Q2
