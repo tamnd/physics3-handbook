@@ -1,7 +1,7 @@
 ---
 title: Từ dòng điện sang hiệu điện thế
 source: content/E2-electronics/05-operational-amplifiers/03-opa-transimpedance.md
-source_hash: "1e428c63"
+source_hash: "f9a5ce53"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Con số $\qty{75}{\mu A}$ cho mỗi klx đúng với ánh sáng của đèn s�
 $$ v_\mathrm{out} = IR_\mathrm{f} + V_\mathrm{OS}\left(1 + \frac{R_\mathrm{f}}{r_\mathrm{sh}}\right) , $$ {#eq:opa-tia-offset}
 trong đó $r_\mathrm{sh}$ là điện trở của lớp chuyển tiếp. Với $\qty{1}{MΩ}$, biểu thức trong ngoặc bằng $1{,}002$, nên sai số chính là điện áp lệch, tới $\qty{4.5}{mV}$, khoảng một bước của bộ chuyển đổi.
 
-Với một nguồn đơn, không thể chỉ đọc điện áp lệch trong tối rồi trừ nó đi. Trong tối, đầu ra lẽ ra nằm ở $V_\mathrm{OS}$, nhưng nó không xuống được dưới khoảng $\qty{25}{mV}$. Mọi điện áp lệch nhỏ hơn mức ấy, dương hay âm, đều để đầu ra nằm ở giới hạn. Khi đó ánh sáng không cho số đọc nào cho tới khi dòng điện của nó nâng đầu ra vượt quá $\qty{25}{mV}$. Muốn vậy cần khoảng $\qty{0.3}{lx}$ với $\qty{1}{MΩ}$, và tới $\qty{0.4}{lx}$ với điện áp lệch xấu nhất. Số đọc trong tối lấy ở đó là giới hạn, không phải điện áp lệch. Trừ nó khỏi các số đọc khác sẽ bỏ đi $\qty{25}{mV}$ vốn không có trong chúng.
+Với một nguồn đơn, không thể đọc điện áp lệch trong tối rồi trừ nó đi. Trong tối, đầu ra lẽ ra nằm ở $V_\mathrm{OS}$, nhưng nó không xuống được dưới khoảng $\qty{25}{mV}$. Mọi điện áp lệch nhỏ hơn mức ấy, dương hay âm, đều để đầu ra nằm ở giới hạn. Khi đó ánh sáng không cho số đọc nào cho tới khi dòng điện của nó nâng đầu ra vượt quá $\qty{25}{mV}$. Muốn vậy cần khoảng $\qty{0.3}{lx}$ với $\qty{1}{MΩ}$, và tới $\qty{0.4}{lx}$ với điện áp lệch xấu nhất. Số đọc trong tối lấy ở đó là giới hạn, không phải điện áp lệch. Trừ nó khỏi các số đọc khác sẽ bỏ đi $\qty{25}{mV}$ vốn không có trong chúng.
 
 Cách chữa là một nguồn chuẩn nhỏ. Hãy giữ đầu vào không đảo và anốt của điốt ở khoảng $\qty{0.10}{V}$. Một cầu chia áp có điện trở nhỏ cho mức này, với một tụ mắc song song với điện trở dưới. Một điện trở $\qty{100}{Ω}$ dưới một điện trở $\qty{4.7}{kΩ}$ cho $\qty{0.104}{V}$. Điốt vẫn không có hiệu điện thế trên nó, vì hồi tiếp giữ catốt ở cùng mức ấy, trong phạm vi điện áp lệch. Đầu ra là $\qty{0.10}{V} + V_\mathrm{OS} + IR_\mathrm{f}$, nằm trong dải của nó cả khi trời tối. Hãy đọc nó trong tối rồi trừ số đọc ấy khỏi các số đọc khác: số đọc này chứa cả nguồn chuẩn lẫn điện áp lệch. Cái giá phải trả là $\qty{0.10}{V}$ của dải đo.
 
