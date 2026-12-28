@@ -1,0 +1,11 @@
+key: bayes1763
+type: article
+authors: [Thomas Bayes]
+title: "An Essay towards Solving a Problem in the Doctrine of Chances"
+journal: Philosophical Transactions of the Royal Society of London
+volume: 53
+year: 1763
+pages: "370-418"
+doi: 10.1098/rstl.1763.0053
+open: false
+note: "Published after the death of Bayes by Richard Price. It finds the probability that the chance of an event lies between two limits, given how often the event happened, with a uniform prior on the chance. F6 Chapter 4 tells its story in the notes."

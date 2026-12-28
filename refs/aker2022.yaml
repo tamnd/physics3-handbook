@@ -1,0 +1,13 @@
+key: aker2022
+type: article
+authors: [KATRIN Collaboration, M. Aker, others]
+title: "Direct neutrino-mass measurement with sub-electronvolt sensitivity"
+journal: Nature Physics
+volume: 18
+number: 2
+year: 2022
+pages: 160-166
+doi: 10.1038/s41567-021-01463-1
+url: https://doi.org/10.1038/s41567-021-01463-1
+open: true
+note: The KATRIN experiment measures the end of the spectrum of the beta decay of tritium and puts the mass of the electron antineutrino below 0.8 eV/c^2 (90% confidence). R1 Chapter 8 cites it in exr:emc-sn1987a for the bound below one electronvolt.
