@@ -1,0 +1,4 @@
+# The labels of figs/F6/f6-03-opening.py in Vietnamese.
+'$\text{wavelength}\;(\mathrm{\text{nm}})$': '$\text{bước sóng}\;(\mathrm{\text{nm}})$'
+'$\text{transmittance}$': '$\text{độ truyền qua}$'
+'A graph of transmittance, from 0 to 0.4, against wavelength, from 400 to 500 nm. The 35 points lie near zero at both ends and rise in a narrow peak to 0.37 near 451.5 nm. A solid curve, a bell-shaped peak, passes through the points. A dashed curve runs almost flat at about 0.08 across the whole range and misses the peak and the wings.': 'Một đồ thị của độ truyền qua, từ 0 đến 0,4, theo bước sóng, từ 400 đến 500 nm. Ba mươi lăm điểm nằm gần không ở hai đầu và nhô lên thành một đỉnh hẹp tới 0,37 gần 451,5 nm. Một đường liền, một đỉnh hình chuông, đi qua các điểm. Một đường nét đứt chạy gần như phẳng ở khoảng 0,08 trên cả miền và bỏ lỡ cả đỉnh lẫn hai cánh.'

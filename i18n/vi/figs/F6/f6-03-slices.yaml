@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-03-slices.py in Vietnamese.
+'(a)~along A': '(a)~dọc theo A'
+'(b)~along \(\tau\)': '(b)~dọc theo \(\tau\)'
+'Two graphs of the chi-square. (a) Against A from 0.9 to 1.1: a U-shaped curve with its bottom near 33 at A = 1, and a dashed curve that lies exactly on it. (b) Against tau from 0 to 4 s: a narrow dip to 33 at 0.8 s; to the left the curve rises to about 8900 and flattens, and to the right it climbs more slowly and bends over, while a dashed parabola through the same dip rises steeply on both sides and leaves the graph.': 'Hai đồ thị của khi bình phương. (a) Theo A từ 0,9 đến 1,1: một đường hình chữ U có đáy gần 33 ở A bằng 1, và một đường nét đứt nằm trùng lên nó. (b) Theo tau từ 0 đến 4 s: một chỗ trũng hẹp xuống 33 ở 0,8 s; bên trái, đường cong tăng tới khoảng 8900 rồi chững lại, bên phải nó leo chậm hơn và cong xuống, trong khi một parabol nét đứt qua cùng chỗ trũng tăng dốc ở cả hai phía và ra khỏi đồ thị.'
+'$\tau\;(\mathrm{\text{s}})$': '$\tau\;(\mathrm{\text{s}})$'

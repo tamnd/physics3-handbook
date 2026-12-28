@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-03-gn-line.py in Vietnamese.
+'(a)~start at 2 s': '(a)~xuất phát ở 2 s'
+'(b)~start at 1 s': '(b)~xuất phát ở 1 s'
+'Two graphs of the chi-square against tau. (a) From 0 to 2.5 s: a solid curve with a dip at 0.8 s, and a dashed parabola that touches it at 2 s and has its bottom at about 0.34 s, left of the dip; a dot marks the start at 2 s and an arrow runs along the axis from 2 s to 0.34 s. (b) From 0.6 to 1.1 s: the solid dip and a dashed parabola that touches it at 1 s and bottoms out at 0.79 s, near the bottom of the dip.': 'Hai đồ thị của khi bình phương theo tau. (a) Từ 0 đến 2,5 s: một đường liền có chỗ trũng ở 0,8 s, và một parabol nét đứt tiếp xúc với nó ở 2 s và có đáy ở khoảng 0,34 s, bên trái chỗ trũng; một chấm đánh dấu điểm xuất phát ở 2 s và một mũi tên chạy dọc trục từ 2 s tới 0,34 s. (b) Từ 0,6 đến 1,1 s: chỗ trũng của đường liền và một parabol nét đứt tiếp xúc với nó ở 1 s và có đáy ở 0,79 s, gần đáy chỗ trũng.'
+'$\tau\;(\mathrm{\text{s}})$': '$\tau\;(\mathrm{\text{s}})$'
