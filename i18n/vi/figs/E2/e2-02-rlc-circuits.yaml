@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-02-rlc-circuits.py in Vietnamese.
+'Two circuits, each a source of a sine V in in series with a coil L, a capacitor C and a resistor R. In the first, the band-pass, the parts go in the order L, C along the top and R down to ground, and the output V out is taken across the resistor. In the second, the low-pass, the order is R, L along the top and C down to ground, and the output is taken across the capacitor.': 'Hai mạch điện, mỗi mạch gồm một nguồn hình sin V vào mắc nối tiếp với một cuộn cảm L, một tụ điện C và một điện trở R. Ở mạch thứ nhất, bộ lọc thông dải, các linh kiện theo thứ tự L, C ở nhánh trên và R nối xuống đất, và tín hiệu ra V ra lấy trên hai đầu điện trở. Ở mạch thứ hai, bộ lọc thông thấp, thứ tự là R, L ở nhánh trên và C nối xuống đất, và tín hiệu ra lấy trên hai bản tụ.'
+'(a)~band-pass': '(a)~thông dải'
+'(b)~low-pass': '(b)~thông thấp'

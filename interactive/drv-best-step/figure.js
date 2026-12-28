@@ -67,7 +67,7 @@ phbFigure("drv-best-step", (function () {
       }
       if (dots === null) dots = errors();
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      out.push(tx("lab", 8, 16, (vi ? "Sai số sai phân của hàm sin tại 1" : "The error of a difference of sin at 1"),
+      out.push(tx("lab", 8, 16, (vi ? "Sai số của sai phân, hàm sin tại 1" : "The error of a difference of sin at 1"),
         "start"));
       out.push(ln("axis", XL, YB, XR, YB), ln("axis", XL, YB, XL, YT - 4));
       [-16, -12, -8, -4, 0].forEach(function (u) {
@@ -94,9 +94,9 @@ phbFigure("drv-best-step", (function () {
       out.push('<circle class="dot" cx="' + f(X(m.l)) + '" cy="' + f(Y(Math.log10(m.ef))) + '" r="3.6"/>');
       out.push('<circle class="dot-a" cx="' + f(X(m.l)) + '" cy="' + f(Y(Math.log10(m.ec))) + '" r="3.6"/>');
       out.push(tx("num", 8, 268, it("h") + " = " + sci(Math.pow(10, m.l)), "start"));
-      out.push(tx("num", 8, 285, (vi ? "Hiệu số tiến: cận " : "Forward difference: bound ") + sci(m.ef) +
+      out.push(tx("num", 8, 285, (vi ? "Sai phân tiến: cận " : "Forward difference: bound ") + sci(m.ef) +
         (vi ? ", khoảng " : ", about ") + t.num(m.df, 1) + (vi ? " chữ số đúng" : " correct digits"), "start"));
-      out.push(tx("num", 8, 302, (vi ? "Hiệu số trung tâm: cận " : "Central difference: bound ") + sci(m.ec) +
+      out.push(tx("num", 8, 302, (vi ? "Sai phân trung tâm: cận " : "Central difference: bound ") + sci(m.ec) +
         (vi ? ", khoảng " : ", about ") + t.num(m.dc, 1) + (vi ? " chữ số đúng" : " correct digits"), "start"));
       out.push(tx("num", 8, 319, vi ? "Đường liền: cận; đường đứt: hai phần của nó; chấm: sai số tính được" :
         "Solid: the bounds; dashed: their parts; dots: the computed errors", "start"));

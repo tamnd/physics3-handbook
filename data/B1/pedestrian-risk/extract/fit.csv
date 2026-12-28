@@ -1,0 +1,3 @@
+# Typed from Richards (2010), Relationship between speed and risk of fatal injury, DfT Road Safety Web Publication 16, by data/B1/pedestrian-risk/fetch.py; Appendix 2 (page 36); P = 1/(1 + exp(-z)), z = b0 + b1 v, v the impact speed in km/h
+b0,b1_per_kmh
+-7.850,0.1095

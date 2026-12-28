@@ -65,3 +65,31 @@ A head has a constant acceleration of 60 $g$ for $\qty{20}{ms}$. (a) The HIC15 u
 ::: exercise exr:saf-liner-scaling (How the HIC grows with speed) {level=3 kind=derivation}
 A liner acts as a spring of stiffness $k$ on a head of mass $m$ that hits at speed $v$. The acceleration of the head is then half a sine wave. (a) Use the results of @der:saf-spring-front to show that the peak acceleration is $v\sqrt{k/m}$ and the time of the stop is $t_\mathrm{s} = \frac{\pi}{2}\sqrt{m/k}$. The whole half-sine pulse, with the bounce, lasts $2t_\mathrm{s}$. (b) For a pulse shorter than about $\qty{20}{ms}$, the HIC is a fixed fraction of $t_\mathrm{s}\,a_\mathrm{max}^{2.5}$. Show that the HIC grows as $k^{0.75} v^{2.5}$. (c) By what factor does the HIC grow when the head hits $10\,\%$ faster? (d) To keep the HIC the same at the higher speed, by what factor must the stiffness change, and by what factor does the crush then grow?
 :::
+
+## Falls
+
+::: exercise exr:saf-stunt (A stunt fall onto an air bag) {level=1 kind=computation}
+A stunt performer of $\qty{70}{kg}$ falls $\qty{12}{m}$ from rest onto an air bag, which stops the body in $\qty{2.4}{m}$. Leave out the air. (a) Find the speed at which the body meets the bag. (b) Use @eq:saf-landing to find the mean force of the bag in units of the weight, and in newtons. (c) Find the mean force in units of the weight for the same fall onto a mattress that gives only $\qty{0.30}{m}$.
+:::
+
+::: exercise exr:saf-parachute (Landing with a parachute) {level=2 kind=context}
+A parachutist of $\qty{80}{kg}$ lands with a vertical speed of $\qty{5.0}{m/s}$. (a) Find the height of a jump from rest that gives the same speed at the ground. (b) The centre of mass stops in $\qty{0.08}{m}$ with stiff legs and in $\qty{0.40}{m}$ with bent knees. Find the mean force on the legs in each case, in units of the weight. (c) Parachutists learn to land on the feet and then roll onto the side. Explain why the roll lowers the force on the body, though the energy to take is the same.
+:::
+
+::: exercise exr:saf-egg-pads (Three pads for an egg) {level=3 kind=data}
+Use the simulated readings of @tbl:saf-lab-egg, with an egg of weight $\qty{0.588}{N}$. (a) The zigzag gave a mean force of $\qty{16.9}{N}$ and is crushed fully at $\qty{12}{mm}$. Find the highest drop that the zigzag can stop, and compare it with the table. (b) In the drop from $\qty{1.00}{m}$ the tubes crushed by $\qty{34}{mm}$. Find the energy that the egg brings to the pad, and the energy that the pad can take at $\qty{18.1}{N}$ over its $\qty{40}{mm}$. (c) At $\qty{1.50}{m}$ the cushion gave a smaller mean force than the tubes. Explain why it was still not the gentler pad for the egg.
+:::
+
+## Speed and risk
+
+::: exercise exr:saf-risk-odds (Reading the risk curve) {level=1 kind=computation}
+Use @eq:saf-risk. (a) Find the risk of death of a pedestrian hit at 20, 60 and $\qty{70}{km/h}$. (b) Find the odds of death, $P/(1 - P)$, at 60 and $\qty{70}{km/h}$, and show that their ratio is $e^{1.095}$. (c) Find the impact speed at which the risk is $10\,\%$.
+:::
+
+::: exercise exr:saf-motorway (A higher limit on a motorway) {level=2 kind=computation}
+After a new limit the mean speed of the traffic on a motorway rises from 110 to $\qty{120}{km/h}$. Before the change, 50 people died on it each year. (a) Use @eq:saf-power with $k = 4.6$ to find the number of deaths each year after the change. (b) Repeat with the ends of the range of confidence, 4.0 and 5.2. (c) On a town street the mean speed rises from 30 to $\qty{40}{km/h}$. Find the ratio of the deaths with $k = 3.0$, and explain why this number means little.
+:::
+
+::: exercise exr:saf-weights (Weighting a sample) {level=3 kind=data}
+Take a sample of 40 pedestrians hit at about the same speed, collected in the way of @sec:saf-risk. Of them, 12 died. (a) Find the risk of death in the sample as it stands. (b) Use the weights of @sec:saf-risk, 5.26 for each death and 109 for each survivor, to find the risk on the roads. (c) Show that the weights divide the odds of death by about 21. (d) Some survivors with slight injuries never reach the police files. Explain in which direction this moves the weighted risk of (b).
+:::

@@ -17,7 +17,7 @@ Năm 1911, Lewis Fry Richardson giải bằng tay các phương trình ứng su�
 :::
 
 ::: note {for=history}
-Các thiết bị laze ở Berlin năm 2009 đo khoảng cách tới mỗi vận động viên nhiều lần trong một giây [@graubner2011]. Các thời điểm qua mốc của @fig:drv-opening lấy từ số liệu đó. Nhóm nghiên cứu cho tốc độ cao nhất của Bolt là 12,34 m/s, đạt ở 67,9 m. Tốc độ trung bình của anh trên 10 m cuối, 11,90 m/s, thấp hơn 3,6 phần trăm so với trung bình tốt nhất của anh trên 10 m. Một tốc độ lấy từ số liệu laze cũng là đạo hàm của các vị trí được lấy mẫu, nên nó cũng gặp những câu hỏi của chương này.
+Các thiết bị laser ở Berlin năm 2009 đo khoảng cách tới mỗi vận động viên nhiều lần trong một giây [@graubner2011]. Các thời điểm qua mốc của @fig:drv-opening lấy từ số liệu đó. Nhóm nghiên cứu cho tốc độ cao nhất của Bolt là 12,34 m/s, đạt ở 67,9 m. Tốc độ trung bình của anh trên 10 m cuối, 11,90 m/s, thấp hơn 3,6 phần trăm so với trung bình tốt nhất của anh trên 10 m. Một tốc độ lấy từ số liệu laser cũng là đạo hàm của các vị trí được lấy mẫu, nên nó cũng gặp những câu hỏi của chương này.
 :::
 
 ## Đi tiếp về đâu

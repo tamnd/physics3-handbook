@@ -1,7 +1,7 @@
 ---
 title: Ngoại suy Richardson
 source: content/F5-computational-physics/04-derivatives-and-interpolation/03-drv-richardson.md
-source_hash: "682e0d4c"
+source_hash: "bffb4bdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Cũng ba kết quả đó cho phép ước lượng sai số. Sai số của $c$
 
 ## Ngoại suy Richardson cho cuộc chạy
 
-Hãy thử một bước trên các thời điểm qua mốc của @sec:drv-differences ở mốc 50 m. Với $h = 20$ m, sai phân trung tâm là $(7{,}10 - 3{,}78)/40 = 0{,}0830$ s/m. Với $h = 10$ m, nó là 0,0825 s/m. @eq:drv-richardson-step cho $0{,}0825 + (0{,}0825 - 0{,}0830)/3 = 0{,}08233$ s/m, tức tốc độ 12,15 m/s. Bước này dịch tốc độ trung tâm 12,12 m/s về phía giá trị laze 12,22 m/s ở 51,27 m.
+Hãy thử một bước trên các thời điểm qua mốc của @sec:drv-differences ở mốc 50 m. Với $h = 20$ m, sai phân trung tâm là $(7{,}10 - 3{,}78)/40 = 0{,}0830$ s/m. Với $h = 10$ m, nó là 0,0825 s/m. @eq:drv-richardson-step cho $0{,}0825 + (0{,}0825 - 0{,}0830)/3 = 0{,}08233$ s/m, tức tốc độ 12,15 m/s. Bước này dịch tốc độ trung tâm 12,12 m/s về phía giá trị laser 12,22 m/s ở 51,27 m.
 
 Độ bất định lại kể một câu chuyện khác. Hai sai phân dùng các thời điểm khác nhau. Sai phân này dùng 40 m và 60 m, sai phân kia dùng 30 m và 70 m. Vì thế sai số của chúng độc lập. Độ bất định của chúng là $\sqrt2 \times 0{,}02/20 = 1{,}41 \times 10^{-3}$ s/m và $\sqrt2 \times 0{,}02/40 = 7{,}1 \times 10^{-4}$ s/m. Giá trị ngoại suy là $(4D_{10} - D_{20})/3$, trong đó $D_{10}$ và $D_{20}$ là hai sai phân. Vậy độ bất định của nó là $\sqrt{16 \times (1{,}41 \times 10^{-3})^2 + (7{,}1 \times 10^{-4})^2}/3 = 1{,}90 \times 10^{-3}$ s/m.
 
@@ -142,7 +142,7 @@ Tốc độ là nghịch đảo, nên độ bất định của nó lớn gấp 
 | trung tâm, $h = 10$ m | 12,12 | 0,21 |
 | Richardson từ cả hai | 12,15 | 0,28 |
 
-Đi xuống bảng, tốc độ tăng và độ bất định của nó cũng tăng. Bước ngoại suy dịch tốc độ đi 0,025 m/s và làm độ bất định tăng 0,07 m/s. Hiệu của hai giá trị trung tâm cũng ước lượng sai số cắt cụt của giá trị ứng với bước thô, như ở phần trước. Với $h = 20$ m, nó là $(4/3)(0{,}0830 - 0{,}0825) = 6{,}7 \times 10^{-4}$ s/m, tức khoảng 0,10 m/s đối với tốc độ. Vậy với $h = 20$ m, sai số cắt cụt lớn bằng độ bất định. Với $h = 10$ m, nó nhỏ hơn bốn lần, thấp hẳn dưới độ bất định, và phép ngoại suy không còn bao nhiêu để loại bỏ. Trên số liệu có nhiễu, nó chủ yếu khuếch đại nhiễu.
+Đi xuống bảng, tốc độ tăng và độ bất định của nó cũng tăng. Bước ngoại suy dịch tốc độ đi 0,025 m/s và làm độ bất định tăng 0,07 m/s. Hiệu của hai giá trị trung tâm cũng ước lượng sai số cắt cụt của giá trị ứng với bước thô, như ở phần trước. Với $h = 20$ m, nó là $(4/3)(0{,}0830 - 0{,}0825) = 6{,}7 \times 10^{-4}$ s/m, tức khoảng 0,10 m/s đối với tốc độ. Chính ước lượng này cũng có độ bất định, bằng $(4/3)\sqrt{(1{,}41 \times 10^{-3})^2 + (7{,}1 \times 10^{-4})^2} = 2{,}1 \times 10^{-3}$ s/m, tức 0,31 m/s. Vì vậy các thời điểm qua mốc không cho thấy có sai số cắt cụt; chúng chỉ cho biết nó không quá vài phần mười mét trên giây. Nếu nó gần 0,10 m/s thì với $h = 20$ m, nó lớn bằng độ bất định. Khi đó với $h = 10$ m, nó nhỏ hơn bốn lần, thấp hơn hẳn độ bất định, và phép ngoại suy không còn bao nhiêu để loại bỏ. Trên số liệu có nhiễu, nó chủ yếu khuếch đại nhiễu.
 
 ::: check chk:drv-richardson
 1. Sai phân trung tâm của hàm sin tại 1 là 0,536707 ở $h = 0{,}2$ và 0,539402 ở $h = 0{,}1$. Tìm giá trị ngoại suy và sai số của nó.

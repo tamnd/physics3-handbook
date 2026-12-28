@@ -17,7 +17,7 @@ Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Sai số c
 :::
 
 ::: exercise exr:drv-gay {level=2 kind=computation}
-Tyson Gay về nhì trong cùng cuộc đua. Bộ số liệu `berlin-2009-100m` cho các thời điểm anh qua mười một mốc từ 0 tới 100 m. Chúng là 0,144; 1,91; 2,93; 3,84; 4,70; 5,54; 6,36; 7,19; 8,02; 8,86 và 9,71 s. Hãy lấy độ bất định chuẩn 0,02 s cho mỗi thời điểm, độc lập giữa các mốc. (a) Tìm tốc độ trung bình của anh trên mỗi đoạn 10 m. Nó lớn nhất trên đoạn nào? (b) Tìm tốc độ của anh ở mốc 50 m bằng sai phân tiến, lùi và trung tâm, mỗi giá trị kèm độ bất định của nó. (c) Số liệu laze cho tốc độ cao nhất của anh là 12,20 m/s ở 55,23 m [@graubner2011]. Giá trị đó có phù hợp với (a) không? (d) Tốc độ trung bình lớn nhất trên 10 m của Bolt là 12,35 m/s, trên đoạn từ 60 tới 70 m. Không dùng số liệu laze, các thời điểm qua mốc có cho thấy tốc độ cao nhất của Bolt lớn hơn của Gay không?
+Tyson Gay về nhì trong cùng cuộc đua. Bộ số liệu `berlin-2009-100m` cho các thời điểm anh qua mười một mốc từ 0 tới 100 m. Chúng là 0,144; 1,91; 2,93; 3,84; 4,70; 5,54; 6,36; 7,19; 8,02; 8,86 và 9,71 s. Hãy lấy độ bất định chuẩn 0,02 s cho mỗi thời điểm, độc lập giữa các mốc. (a) Tìm tốc độ trung bình của anh trên mỗi đoạn 10 m. Nó lớn nhất trên đoạn nào? (b) Tìm tốc độ của anh ở mốc 50 m bằng sai phân tiến, lùi và trung tâm, mỗi giá trị kèm độ bất định của nó. (c) Số liệu laser cho tốc độ cao nhất của anh là 12,20 m/s ở 55,23 m [@graubner2011]. Giá trị đó có phù hợp với (a) không? (d) Tốc độ trung bình lớn nhất trên 10 m của Bolt là 12,35 m/s, trên đoạn từ 60 tới 70 m. Không dùng số liệu laser, các thời điểm qua mốc có cho thấy tốc độ cao nhất của Bolt lớn hơn của Gay không?
 :::
 
 ## Bước tốt nhất

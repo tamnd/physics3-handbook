@@ -16,6 +16,8 @@ Each of these energies belongs to a state that stands still. The chance to find 
 
 Section 1 shows why a state with one energy cannot move (@sec:sst-one-energy). Section 2 writes any starting state as a sum of the states of a box (@sec:sst-many-states). Section 3 lets the sum run in time, and the electron swings from wall to wall (@sec:sst-motion). Section 4 lowers the walls to a finite height and finds the energies with a circle and a pocket calculator (@sec:sst-finite-well). Section 5 teaches you to sketch a wave function from the shape of the potential, before any calculation (@sec:sst-shape).
 
+Most real wells have no formula, and Section 6 finds their levels with a matrix and a short program (@sec:sst-matrix). Section 7 puts two wells side by side, and an electron goes from one to the other through the wall between them (@sec:sst-double-well). With these tools Section 8 comes back to the layers of gallium arsenide and computes their lines (@sec:sst-quantum-wells). In the lab you build a double well for sound from two pipes (@lab:sst-double-pipe).
+
 ## Goals
 
 After this chapter you can:
@@ -25,11 +27,14 @@ After this chapter you can:
 - compute the motion of the sum, its period and its mean energy;
 - predict what a measurement of the energy gives, and how often;
 - count the bound states of a finite well before you solve it, and then find their energies by hand;
-- sketch a wave function from the shape of $U(x)$: its waves, its tails and its nodes.
+- sketch a wave function from the shape of $U(x)$: its waves, its tails and its nodes;
+- find the levels of any well with a grid, and say how many digits you can trust;
+- compute the splitting of a double well, and the time that a particle needs to go over;
+- compute the light that a thin layer of a crystal absorbs, and name what the model leaves out.
 
 ## Prerequisites
 
-From Q1 you need the Schrödinger equation and the particle in a box of Chapter 13, and the energy levels of an atom (@sec:bhr-bohr-model). From M2 you need the modes of a string (@sec:stw-string-modes), their sums (@sec:stw-fourier-series), and beats (@sec:cpl-beats). The mathematics is the integral of a product of two sines and the equation $f'' = \pm k^2 f$. Of the chapter before, you need the probability density, the current and the mean value of the energy (@sec:wfn-momentum).
+From Q1 you need the Schrödinger equation and the particle in a box of Chapter 13, and the energy levels of an atom (@sec:bhr-bohr-model). From M2 you need the modes of a string (@sec:stw-string-modes), their sums (@sec:stw-fourier-series), beats (@sec:cpl-beats), and the chain of blocks (@sec:chn-matrix). The mathematics is the integral of a product of two sines and the equation $f'' = \pm k^2 f$. Of the chapter before, you need the probability density, the current and the mean value of the energy (@sec:wfn-momentum).
 
 ## Predict
 
@@ -40,3 +45,4 @@ Before you read on, write down your answers. You check them in the chapter.
 3. An electron is in a sum of the two lowest states of a box, with equal parts. You measure its energy. Can you get a value halfway between the two levels?
 4. A well has walls of finite height. You make it less and less deep. At which depth does it lose its last bound state?
 5. Where is a particle more probable: where it moves fast, or where it moves slowly?
+6. An electron starts in the left one of two equal wells, with a thin wall between them. Its energy is below the top of the wall. Where is it after a long time?

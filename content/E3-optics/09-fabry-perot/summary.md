@@ -15,6 +15,10 @@ title: Summary
 - Ten pairs of titanium dioxide and silica reflect 99.98 percent at \qty{550}{nm}, in a dielectric mirror \qty{1.5}{\micro m} thick. The stop band has the full width $\Delta\nu/\nu_0 = (4/\pi)\arcsin[(n_\mathrm{H} - n_\mathrm{L})/(n_\mathrm{H} + n_\mathrm{L})]$, 30 percent for this pair.
 - An interference filter is an etalon of films: two dielectric mirrors with a spacer half a wave thick. A design of 23 films passes 96 percent at \qty{532}{nm} in a band \qty{0.74}{nm} wide. It needs a blocker for the side bands, and a tilt moves its peak to shorter wavelengths.
 - The green of many beetles comes from a stack of thin layers in the shell, not from a pigment. Its peak moves from green to blue as the angle grows, and this iridescence tells a stack from a pigment.
+- Two mirrors a distance $L$ apart form an optical cavity. Its longitudinal modes have $2L = m\lambda$, so $\nu_m = mc/(2L)$, and they lie $c/(2L)$ apart. A helium-neon laser \qty{30}{cm} long has modes \qty{500}{MHz} apart, and two or three of them run under its gain curve.
+- Light stored in a cavity dies away as $e^{-t/\tau}$, with the storage time $\tau = 2L/[c(1 - R_1R_2)]$. A peak of the cavity has the width $\delta\nu = 1/(2\pi\tau)$, which is $\Delta\nu_\mathrm{FSR}/\mathcal{F}$.
+- With one mirror that passes the part $T$ and one that reflects all, $\mathcal{F} = 2\pi/T$ and the power inside builds up $4/T$ times. Each arm of LIGO, \qty{3994.5}{m} long with $T = 1.4$ percent and $\mathcal{F} = 450$, stores light for \qty{1.9}{ms}, about 72 round trips, and holds about \qty{750}{kW}.
+- A glass plate in a cone of laser light sends back dark rings with $r_p^2 = (D^2n\lambda/d)(p - 1 + q)$. The step gives $n/d$, so a caliper reading of $d$ gives the index. The simulated lab finds $n = 1.52 \pm 0.03$.
 
 ## Symbols
 
@@ -51,3 +55,13 @@ title: Summary
 | $Y_N$ | the value of $y$ at the front of $N$ pairs | @sec:fpi-filters-mirrors |
 | $N$ | the number of pairs of films | @sec:fpi-filters-mirrors |
 | $\nu_0$ | the frequency $c/\lambda_0$ | @sec:fpi-filters-mirrors |
+| $L$ | the distance between the mirrors of a cavity | @sec:fpi-cavity |
+| $\nu_m$ | the frequency of the mode $m$ of a cavity | @sec:fpi-cavity |
+| $R_1$ | the reflectance of the first mirror of a cavity | @sec:fpi-cavity |
+| $R_2$ | the reflectance of the second mirror of a cavity | @sec:fpi-cavity |
+| $W$ | the energy stored in a cavity | @sec:fpi-cavity |
+| $\tau$ | the storage time of a cavity | @sec:fpi-cavity |
+| $r_1$ | the field reflection of the input mirror | @sec:fpi-cavity |
+| $p$ | the number of a ring, counted from the centre | @sec:fpi-etalon |
+| $D$ | the distance from the image of the focus to the card | @sec:fpi-plate-lab |
+| $S$ | the step of $r_p^2$ from one ring to the next | @sec:fpi-plate-lab |

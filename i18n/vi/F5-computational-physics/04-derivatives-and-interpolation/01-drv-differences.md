@@ -205,7 +205,7 @@ func ExampleSplits() {
 
 Một tốc độ $v = h/\Delta t$ có độ bất định tương đối $u(v)/v = u(\Delta t)/\Delta t$. Hiệu của hai thời điểm độc lập có $u(\Delta t) = \sqrt2 \times 0{,}02$ s $= 0{,}028$ s. Vậy tốc độ tiến là $12{,}20 \pm 0{,}42$ m/s, và tốc độ lùi là $12{,}05 \pm 0{,}41$ m/s. Tốc độ trung tâm là $12{,}12 \pm 0{,}21$ m/s. Độ bất định của nó chỉ bằng một nửa, vì cùng một $u(\Delta t)$ được chia cho một khoảng thời gian dài gấp đôi.
 
-Số liệu laze cho thấy Bolt đạt 99 phần trăm tốc độ cao nhất của mình, tức 12,22 m/s, ở 51,27 m [@graubner2011]. Vậy ở mốc 50 m anh chạy chậm hơn 12,22 m/s một chút. Cả ba ước lượng đều phù hợp với điều đó trong phạm vi độ bất định của chúng. Ước lượng trung tâm có độ bất định nhỏ nhất, và sai số cắt cụt của nó có bậc $h^2$ chứ không phải $h$.
+Số liệu laser cho thấy Bolt đạt 99 phần trăm tốc độ cao nhất của mình, tức 12,22 m/s, ở 51,27 m [@graubner2011]. Vậy ở mốc 50 m anh chạy chậm hơn 12,22 m/s một chút. Cả ba ước lượng đều phù hợp với điều đó trong phạm vi độ bất định của chúng. Ước lượng trung tâm có độ bất định nhỏ nhất, và sai số cắt cụt của nó có bậc $h^2$ chứ không phải $h$.
 
 Trung bình của tốc độ tiến và tốc độ lùi là 12,12 m/s, bằng tốc độ trung tâm tới bốn chữ số. Độ bất định của nó là bao nhiêu? Hai tốc độ dùng chung thời điểm ở mốc 50 m. Một sai số làm $t(50)$ quá lớn sẽ làm tốc độ tiến quá lớn và tốc độ lùi quá nhỏ. Vì thế hai tốc độ tương quan với nhau. Hiệp phương sai của chúng là $-v_+^2 v_-^2 u^2(t)/h^2 = -0{,}086$ (m/s)$^2$, trong đó $v_+$ và $v_-$ là tốc độ tiến và tốc độ lùi. Điều đó ứng với hệ số tương quan $-1/2$.
 

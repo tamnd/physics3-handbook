@@ -68,9 +68,9 @@ reviewed_by: ""
 
 (b) Tốc độ tiến là $10/(6{,}36 - 5{,}54) = 12{,}20$ m/s và tốc độ lùi là $10/(5{,}54 - 4{,}70) = 11{,}90$ m/s. Tốc độ trung tâm là $20/(6{,}36 - 4{,}70) = 12{,}05$ m/s. Với $u(\Delta t) = 0{,}028$ s và $u(v) = v\,u(\Delta t)/\Delta t$, các độ bất định là 0,42; 0,40 và 0,21 m/s.
 
-(c) Số liệu laze đặt tốc độ cao nhất ở 55,23 m, nằm trong đoạn từ 50 tới 60 m, nơi tốc độ trung bình lớn nhất. Một trung bình trên 10 m không thể vượt quá tốc độ cao nhất, và 12,20 m/s bằng tốc độ cao nhất tới các chữ số đã in. Hai giá trị phù hợp với nhau.
+(c) Số liệu laser đặt tốc độ cao nhất ở 55,23 m, nằm trong đoạn từ 50 tới 60 m, nơi tốc độ trung bình lớn nhất. Một trung bình trên 10 m không thể vượt quá tốc độ cao nhất, và 12,20 m/s bằng tốc độ cao nhất tới các chữ số đã in. Hai giá trị phù hợp với nhau.
 
-(d) Trung bình lớn nhất của Bolt là $12{,}35 \pm 0{,}43$ m/s, của Gay là $12{,}20 \pm 0{,}42$ m/s. Thời điểm của hai vận động viên độc lập với nhau, nên hiệu là $0{,}15 \pm 0{,}60$ m/s. Hiệu này chỉ bằng một phần tư độ bất định của nó, nên các thời điểm qua mốc không phân biệt được hai tốc độ cao nhất. Số liệu laze cho 12,34 và 12,20 m/s, chênh nhau 0,14 m/s.
+(d) Trung bình lớn nhất của Bolt là $12{,}35 \pm 0{,}43$ m/s, của Gay là $12{,}20 \pm 0{,}42$ m/s. Thời điểm của hai vận động viên độc lập với nhau, nên hiệu là $0{,}15 \pm 0{,}60$ m/s. Hiệu này chỉ bằng một phần tư độ bất định của nó, nên các thời điểm qua mốc không phân biệt được hai tốc độ cao nhất. Số liệu laser cho 12,34 và 12,20 m/s, chênh nhau 0,14 m/s.
 :::
 
 ## Bước tốt nhất
