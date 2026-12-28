@@ -1,9 +1,9 @@
 source: content/E3-optics/10-diffraction/chapter.yaml
-source_hash: "1a0edf9a"
+source_hash: "b4b777a8"
 translator: agent
 reviewed_by: ""
 title: Nhiễu xạ
-budget: 29  # the first budget of the plan; the draft build sets it when the chapter is complete
+budget: 40  # the draft build of the whole chapter counts 39 pages
 concepts: [huygens-fresnel-principle, fresnel-number, fraunhofer-diffraction, single-slit-pattern, airy-pattern, babinet-principle, fresnel-diffraction, fresnel-zone, zone-plate]
 figures: [e3-10-opening, e3-10-predict, e3-10-wavelets, e3-10-fresnel-number, e3-10-slit-phasors, e3-10-sinc, e3-10-slit-widths, e3-10-rectangle, e3-10-airy, e3-10-rayleigh, e3-10-babinet, e3-10-zones, e3-10-pinhole-axis, e3-10-zone-plate, e3-10-poisson, e3-10-edge, e3-10-lab-setup, e3-10-lab-gaps, e3-10-exr-side-maxima, e3-10-exr-double-slit, e3-10-exr-oblique, e3-10-exr-microscope, e3-10-exr-wire, e3-10-exr-corona, e3-10-exr-pinhole-camera]
 sims: []
