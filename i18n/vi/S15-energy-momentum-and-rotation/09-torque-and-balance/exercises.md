@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/exercises.md
-source_hash: "30e73660"
+source_hash: "e37db515"
 translator: agent
 reviewed_by: ""
 ---

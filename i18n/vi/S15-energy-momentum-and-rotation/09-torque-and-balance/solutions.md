@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/solutions.md
-source_hash: "8e15a56f"
+source_hash: "ba9d2935"
 translator: agent
 reviewed_by: ""
 ---

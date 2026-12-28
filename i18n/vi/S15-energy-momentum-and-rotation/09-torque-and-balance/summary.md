@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/summary.md
-source_hash: "064d2b40"
+source_hash: "50f49eac"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cái thang bằng thước kẻ"
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/07-trq-ladder-lab.md
-source_hash: "00000000"
+source_hash: "0e03c730"
 translator: agent
 reviewed_by: ""
 ---

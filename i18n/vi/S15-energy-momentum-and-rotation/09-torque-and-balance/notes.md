@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/notes.md
-source_hash: "04e79f6e"
+source_hash: "ad1d9e98"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về mômen lực và cân bằng
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/08-trq-misconceptions.md
-source_hash: "00000000"
+source_hash: "25e89e1c"
 translator: agent
 reviewed_by: ""
 ---

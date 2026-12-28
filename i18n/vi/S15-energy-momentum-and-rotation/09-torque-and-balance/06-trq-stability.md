@@ -1,7 +1,7 @@
 ---
 title: Vật bị lật
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/06-trq-stability.md
-source_hash: "00000000"
+source_hash: "5e1324c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,9 +53,9 @@ Trong mô hình đơn giản này, xe buýt là vật rắn. Ở xe buýt thật
 Xe buýt hai tầng nhìn từ phía sau, đặt trên bệ nghiêng, với trọng tâm và giá của trọng lượng. Hãy nhìn chỗ giá đó gặp mặt bệ: ở phía trong các bánh xe phía thấp.
 :::
 
-## Đứng dạng chân
+## Đứng dang chân
 
-Trên xe buýt đang phanh hay rẽ, mặt chân đế của bạn là phần sàn dưới và giữa hai bàn chân. Hãy đặt hai chân cách xa nhau theo hướng của cú giật. Khi đó giá của trọng lượng phải dời xa hơn mới ra khỏi mặt chân đế. Hãy khuỵu gối, trọng tâm của bạn hạ thấp, và góc lật lại tăng thêm. Võ sĩ judo đứng tấn rộng và thấp cũng vì lí do đó. Để quật ngã đối thủ, võ sĩ judo trước hết kéo giá trọng lượng của đối thủ ra quá mũi chân. Sau đó chính trọng lượng của đối thủ làm cơ thể người đó quay và đổ xuống.
+Trên xe buýt đang phanh hay rẽ, mặt chân đế của bạn là phần sàn dưới và giữa hai bàn chân. Hãy dang hai chân theo hướng của cú giật. Khi đó giá của trọng lượng phải dời xa hơn mới ra khỏi mặt chân đế. Hãy khuỵu gối, trọng tâm của bạn hạ thấp, và góc lật lại tăng thêm. Võ sĩ judo đứng tấn rộng và thấp cũng vì lí do đó. Để quật ngã đối thủ, võ sĩ judo trước hết kéo giá trọng lượng của đối thủ ra quá mũi chân. Sau đó chính trọng lượng của đối thủ làm cơ thể người đó quay và đổ xuống.
 
 ::: check chk:trq-stability
 1. Thùng hàng đồng chất rộng \qty{0.60}{m}, cao \qty{1.2}{m}. Tìm góc lật của thùng.

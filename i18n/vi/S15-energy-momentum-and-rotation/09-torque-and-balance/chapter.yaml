@@ -6,6 +6,6 @@ sims: []
 data: []
 sources: [ortiz2005, sokoloff1997, urone2022, heath1897, ling2016, osha1990, ukpsv1981, persson2000]
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/chapter.yaml
-source_hash: "04015d03"
+source_hash: "2bb0bf12"
 translator: agent
 reviewed_by: ""
