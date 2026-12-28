@@ -38,7 +38,7 @@ $$ \Delta V_\mathrm{D} = nV_\mathrm{T}\ln 10 = n \times \qty{59.2}{mV} \qquad \t
 *Bài toán.* Bảng thông số của 1N4148 cho khoảng $\qty{0.62}{V}$ ở $\qty{1}{mA}$ và $\qty{0.73}{V}$ ở $\qty{10}{mA}$, tại $\qty{25}{°C}$. Từ hai số liệu này, hãy tìm hệ số lí tưởng và dòng bão hoà. Sau đó dự đoán hiệu điện thế ở $\qty{3}{mA}$.
 
 *Lời giải.* Theo @eq:dio-decade, $n = (\qty{0.73}{V} - \qty{0.62}{V})/(\qty{25.69}{mV} \times \ln 10) = 1{,}86$. Khi đó @eq:dio-voltage cho
-$$ I_\mathrm{S} = I_\mathrm{D}\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{1.0}{mA} \times \mathrm{e}^{-\qty{0.62}{V}/(1{,}86 \times \qty{25.69}{mV})} = \qty{2.3}{nA} . $$
+$$ I_\mathrm{S} = I_\mathrm{D}\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{1.0}{mA} \times \mathrm{e}^{-\qty{0.62}{V}/(1.86 \times \qty{25.69}{mV})} = \qty{2.3}{nA} . $$
 Ở $\qty{3}{mA}$, $V_\mathrm{D} = \qty{0.62}{V} + 1{,}86 \times \qty{25.69}{mV} \times \ln 3 = \qty{0.67}{V}$.
 
 *Kiểm tra.* Dòng điện tăng mười lần làm hiệu điện thế tăng thêm $\qty{0.11}{V}$, chứ không làm hiệu điện thế tăng mười lần. Đó là câu trả lời cho câu hỏi ở @fig:dio-predict. Mỗi số liệu chính xác đến khoảng $\qty{0.01}{V}$, nên hiệu của chúng chính xác đến khoảng $\qty{0.014}{V}$, và $n$ chỉ chính xác đến khoảng $\pm 0{,}2$. Phép khớp qua cả bốn số liệu, có tính điện trở nối tiếp, cho $n = 2{,}0$, nằm trong khoảng đó. Còn $I_\mathrm{S}$ thay đổi nhiều hơn hẳn: phép khớp cho $\qty{6.8}{nA}$, gấp ba lần. $I_\mathrm{S}$ là con số làm cho phép khớp đúng với số liệu, chứ không phải một dòng điện mà ta đo được.
