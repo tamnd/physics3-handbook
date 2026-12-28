@@ -1,7 +1,8 @@
 """E2, Chapter 5, fig:opa-lab-setup. The circuit of lab:opa-integrator: pin 8 of the board gives a square wave
 through R = 100 kohm into the inverting input (pin 2) of one half of an MCP6002; C = 100 nF and R_p = 1 Mohm run
 from pin 2 to the output (pin 1), which the input A0 reads; two resistors of 10 kohm, with a ceramic capacitor of
-100 nF across the lower one, halve the 5 V of the board to make V_ref at pin 3; the chip takes its supply at its
+100 nF across the lower one, halve the 5 V of the board to make V_ref at pin 3, which a wire takes to the input A1;
+the chip takes its supply at its
 pins 8 and 4 from the pins 5V and GND of the board.
 """
 
@@ -20,8 +21,8 @@ ALT = ("A circuit. On the left, a terminal marked pin 8 feeds a resistor of 100 
        "of an op-amp. From that node a capacitor of 100 nanofarads, and above it a resistor of 1 megohm, run over "
        "the top of the op-amp to its output, pin 1, which goes on to a terminal marked A0. Below, two resistors of "
        "10 kilohms in series run from a terminal marked 5V down to the ground, with a capacitor of 100 nanofarads "
-       "across the lower one; their middle, V ref, goes to pin 3, the plus input. The op-amp takes its supply from "
-       "5V at its pin 8 and from the ground at its pin 4.")
+       "across the lower one; their middle, V ref, goes to pin 3, the plus input, and on along the bottom to a "
+       "terminal marked A1. The op-amp takes its supply from 5V at its pin 8 and from the ground at its pin 4.")
 
 
 @figure("e2-05-lab-setup", size=(WIDE, 2.7), alt=ALT)
@@ -70,3 +71,9 @@ def lab_setup(c):
     ground(c, (0.55, 0.52))
     ph.wire(c, [(xd, yn), (1.95, yn), (1.95, yp), p["+"]])
     c.label((1.95, yn), r"V_\mathrm{ref}", pos="below right", size="footnotesize", gap=2)
+    # V_ref also goes to the input A1, which reads it with the same converter as A0
+    ya = 0.45
+    ph.junction(c, (1.95, yn))
+    ph.wire(c, [(1.95, yn), (1.95, ya), (3.9, ya)])
+    terminal(c, (3.9, ya))
+    c.label((3.9, ya), r"\mathrm{A1}", pos="right", size="footnotesize", gap=4)

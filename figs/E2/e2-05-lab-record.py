@@ -4,10 +4,15 @@ The model: an ideal op-amp with V_OS = +1.2 mV in series with the non-inverting 
 V_ref = 2.478 V, R = 99.6 kohm, R_p = 1.00 Mohm and a true C = 98.3 nF. Pin 8 is a square wave between 0 and
 V_CC; the current (v_in - v_n)/R flows into C and R_p in parallel, v_n = V_ref + V_OS. Euler steps of 1 us, a
 second to settle, then 300 readings of A0, one each 112 us, each N = int(1024 v / V_CC + noise), the noise
-Gaussian with a standard deviation of half a step from random.Random(1).
+Gaussian with a standard deviation of half a step from random.Random(1). The input A1 reads V_ref 1000 times in the
+same way, the noise from random.Random(2), and V_ref is the mean.
+
+Only whole ramps count: a ramp that the end of the record cuts off is left out (at 50 Hz the last rising ramp, of
+3.6 ms, would give 260 V/s, since the leak makes a ramp steepest at its start). The middle is the mean of the value
+of each fitted line at the middle time of its ramp, averaged over the rising and over the falling ramps apart.
 
 (a) The readings at 125 Hz over 16 ms with straight lines fitted to the ramps (0.3 ms left out at each end), and
-V_ref dashed. (b) The size of the triangle at 50, 125 and 250 Hz against f, on log scales, with the line
+V_ref as A1 reads it dashed. (b) The size of the triangle at 50, 125 and 250 Hz against f, on log scales, with the line
 V_CC / (4 f R C) for C = 100 nF.
 
 The table of the lab prints the slopes, sizes and middles found here.
@@ -46,34 +51,43 @@ def line(pts):
 
 
 def ramps(rec, f):
-    """The readings of each half period, in V, without 0.3 ms at each end: {k: [(t, v)]}."""
+    """The readings of each whole half period, in V, without 0.3 ms at each end: {k: [(t, v)]}."""
     half, segs = 0.5 / f, {}
     for t, n in rec:
         ph_ = t % half
         if 0.3e-3 <= ph_ <= half - 0.3e-3:
             segs.setdefault(int(t // half), []).append((t, n * V_CC / 1024))
-    return {k: v for k, v in segs.items() if len(v) > 5}
+    return {k: v for k, v in segs.items() if (k + 1) * half <= rec[-1][0]}
+
+
+RNG_A1 = random.Random(2)
+A1 = sum(int(1024 * V_REF / V_CC + RNG_A1.gauss(0, 0.5)) for _ in range(1000)) / 1000 * V_CC / 1024
 
 
 RES = {}
 for f_ in FREQS:
     rec_ = record(f_)
-    sl = [line(v)[0] for v in ramps(rec_, f_).values()]
+    up, dn, mu, md = [], [], [], []
+    for k_, v_ in ramps(rec_, f_).items():
+        s_, i_ = line(v_)
+        (up if s_ > 0 else dn).append(s_)
+        (mu if s_ > 0 else md).append(i_ + s_ * (k_ + 0.5) * 0.5 / f_)
     vs = [n * V_CC / 1024 for _, n in rec_]
-    up, dn = [s for s in sl if s > 0], [s for s in sl if s < 0]
-    RES[f_] = (rec_, sum(up) / len(up), sum(dn) / len(dn), max(vs) - min(vs), (max(vs) + min(vs)) / 2)
+    mid = (sum(mu) / len(mu) + sum(md) / len(md)) / 2
+    RES[f_] = (rec_, sum(up) / len(up), sum(dn) / len(dn), max(vs) - min(vs), (mid - A1) * 1e3)
 
-TABLE = {50: (256.7, -252.5, 2.523, 2.523), 125: (252.7, -252.7, 1.010, 2.521), 250: (252.4, -252.3, 0.508, 2.521)}
+TABLE = {50: (252.9, -252.5, 2.523, 43.7), 125: (252.7, -252.4, 1.010, 43.6), 250: (252.4, -252.3, 0.508, 43.4)}
 for f_, (a_, b_, c_, d_) in TABLE.items():
     _, up_, dn_, pp_, mid_ = RES[f_]
-    assert round(up_, 1) == a_ and round(dn_, 1) == b_ and round(pp_, 3) == c_ and round(mid_, 3) == d_, (f_, RES[f_][1:])
+    assert round(up_, 1) == a_ and round(dn_, 1) == b_ and round(pp_, 3) == c_ and round(mid_, 1) == d_, (f_, RES[f_][1:])
 PRED = V_CC / (2 * R * 100e-9)
-SLOPE = sum(RES[f_][1] - RES[f_][2] for f_ in (125, 250)) / 4
-assert round(PRED, 1) == 248.5 and round(SLOPE, 1) == 252.6 and abs(PRED * 100e-9 / SLOPE - 98.4e-9) < 0.05e-9
+SLOPE = sum(RES[f_][1] - RES[f_][2] for f_ in FREQS) / 6
+assert round(PRED, 1) == 248.5 and round(SLOPE, 1) == 252.5 and abs(PRED * 100e-9 / SLOPE - 98.4e-9) < 0.05e-9
 
 ALT = ("Two graphs. (a) Voltage against time from 0 to 16 milliseconds: dots climb and fall in straight lines, a "
        "triangle between about 2.02 and 3.03 volts with four ramps, each with a fitted line through it; a dashed "
-       "line at V ref, 2.478 volts, lies a little below the middle of the triangle. (b) The size of the triangle "
+       "line at V ref, about 2.48 volts as the input A1 reads it, lies a little below the middle of the triangle. "
+       "(b) The size of the triangle "
        "against the frequency, both on logarithmic scales: three dots at 50, 125 and 250 hertz, at about 2.5, 1.0 "
        "and 0.5 volts, sit just above a falling straight line.")
 
@@ -84,8 +98,8 @@ def lab_record(a, b):
     f = ph.Frame(a, (0, 16), (1.9, 3.15), box=(0, 0, 2.4, 1.6))
     f.axes("t", "v", "ms", "V", xticks=[0, 4, 8, 12, 16], xticklabels=["0", "4", "8", "12", "16"],
            yticks=[2.0, 2.5, 3.0], yticklabels=["2.0", "2.5", "3.0"], grid=True)
-    a.path([f(0, V_REF), f(16, V_REF)], color="ink", width=style.CTRL, dash="dashed")
-    a.label(f(16, V_REF), r"V_\mathrm{ref}", pos="right", size="footnotesize", gap=2)
+    a.path([f(0, A1), f(16, A1)], color="ink", width=style.CTRL, dash="dashed")
+    a.label(f(16, A1), r"V_\mathrm{ref}", pos="right", size="footnotesize", gap=2)
     for t, n in rec:
         if t <= 16e-3:
             f.point(t * 1e3, n * V_CC / 1024, r=0.9, color="accent")

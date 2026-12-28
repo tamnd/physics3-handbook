@@ -219,17 +219,17 @@ the same result. The loop is the loop of @sec:opa-ideal; only the input enters t
 :::
 
 ::: answer exr:opa-lab-capacitor
-(a) $\qty{98.4}{nF}$. (b) $\qty{0.253}{V}$, about 52 steps. (c) No: $\qty{6.28}{V}$ does not fit in $\qty{4.90}{V}$. (d) $V_\mathrm{OS} = \qty{1.2}{mV}$ to about $\pm\qty{0.2}{mV}$.
+(a) $\qty{98.4}{nF}$. (b) $\qty{0.25}{V}$, about 52 steps. (c) About $\qty{26}{Hz}$, below $\qty{31}{Hz}$: no frequency of `tone()` clips it. (d) $V_\mathrm{OS} = \qty{1.2}{mV}$ to about $\pm\qty{0.2}{mV}$.
 :::
 
 ::: solution exr:opa-lab-capacitor
-(a) The slope is $V_\mathrm{CC}/(2RC)$, so $C = \qty{4.950}{V}/(2 \times \qty{99.6}{kΩ} \times \qty{252.6}{V/s}) = \qty{98.4}{nF}$.
+(a) The slope is $V_\mathrm{CC}/(2RC)$, so $C = \qty{4.950}{V}/(2 \times \qty{99.6}{kΩ} \times \qty{252.5}{V/s}) = \qty{98.4}{nF}$.
 
-(b) At $\qty{500}{Hz}$ a half period lasts $\qty{1.0}{ms}$, and the output moves $\qty{252.6}{V/s} \times \qty{1.0}{ms} = \qty{0.253}{V}$. That is $\qty{0.253}{V}/\qty{4.83}{mV} = 52$ steps, over only 9 readings of each ramp.
+(b) At $\qty{500}{Hz}$ a half period lasts $\qty{1.0}{ms}$, and the output moves $\qty{252.5}{V/s} \times \qty{1.0}{ms} = \qty{0.25}{V}$. That is $\qty{0.2525}{V}/\qty{4.83}{mV} = 52$ steps, over only 9 readings of each ramp.
 
-(c) $K = 10.04 \times \qty{2.475}{V} = \qty{24.85}{V}$ and $\tau = \qty{1.00}{MΩ} \times \qty{98.4}{nF} = \qty{98.4}{ms}$. With $T = \qty{50}{ms}$, $T/4\tau = 0.127$, and the triangle has $2 \times \qty{24.85}{V} \times \tanh 0.127 = \qty{6.28}{V}$ from peak to peak. The output can move only from $\qty{0.025}{V}$ to $\qty{4.925}{V}$, so both tips are cut off, and the record shows a clipped triangle.
+(c) $K = 10.04 \times \qty{2.475}{V} = \qty{24.85}{V}$ and $\tau = \qty{1.00}{MΩ} \times \qty{98.4}{nF} = \qty{98.4}{ms}$. With the middle at $V_\mathrm{ref} = \qty{2.478}{V}$, the upper tip may rise $\qty{4.925}{V} - \qty{2.478}{V} = \qty{2.447}{V}$, so the triangle may have $\qty{4.894}{V}$ from peak to peak. Then $\tanh(T/4\tau) = \qty{4.894}{V}/\qty{49.70}{V} = 0.0985$, so $T/4\tau = 0.0988$ and $T = \qty{38.9}{ms}$, or $f = \qty{25.7}{Hz}$. Below about $\qty{26}{Hz}$ the tips are cut off. The lowest tone of an Uno, $\qty{31}{Hz}$, gives $T/4\tau = 0.0820$ and $\qty{4.07}{V}$ from peak to peak, with $\qty{0.4}{V}$ to spare at each tip. No frequency that `tone()` plays can clip it.
 
-(d) From the formula of the lab, $V_\mathrm{OS} = (\Delta + 10.04\,\delta)/11.04$, where $\Delta$ is the height of the middle above $V_\mathrm{ref}$. The sample gives $(\qty{43}{mV} - \qty{30.1}{mV})/11.04 = \qty{1.2}{mV}$. An error of $\qty{2.4}{mV}$ in $\Delta$ gives $\qty{0.22}{mV}$, and $\qty{0.1}{mV}$ in $\delta$ gives $\qty{0.09}{mV}$. Together they leave $V_\mathrm{OS}$ known to about $\pm\qty{0.2}{mV}$, far better than the meter could read it directly.
+(d) From the formula of the lab, $V_\mathrm{OS} = (\Delta + 10.04\,\delta)/11.04$, where $\Delta$ is the height of the middle above $V_\mathrm{ref}$. The sample gives $(\qty{43.6}{mV} - \qty{30.1}{mV})/11.04 = \qty{1.2}{mV}$. An error of $\qty{2.4}{mV}$ in $\Delta$ gives $\qty{0.22}{mV}$, and $\qty{0.1}{mV}$ in $\delta$ gives $\qty{0.09}{mV}$. Together they leave $V_\mathrm{OS}$ known to about $\pm\qty{0.2}{mV}$, far better than the meter could read it directly.
 :::
 
 ::: answer exr:opa-woofer
@@ -243,7 +243,7 @@ the same result. The loop is the loop of @sec:opa-ideal; only the input enters t
 
 (c) At $\qty{1}{kHz}$, $x = 9.32$, the same as at $\qty{10}{kHz}$ in @ex:opa-sallen-key. Every part is ten times larger, so the whole response moves down a decade. The gain is $0.0115$, or $-38.8$ dB, against $-19.4$ dB for the RC low-pass.
 
-(d) $L = 1/(\omega_0^2C) = 1/[(2\pi \times \qty{107}{Hz})^2 \times \qty{100}{nF}] = \qty{22}{H}$, a coil as heavy as a brick. The active filter does the same job with four small parts and half of an MCP6002.
+(d) $L = 1/(\omega_0^2C) = 1/[(2\pi \times \qty{107}{Hz})^2 \times \qty{100}{nF}] = \qty{22}{H}$, a large and heavy coil. The active filter does the same job with four small parts and half of an MCP6002.
 :::
 
 ::: answer exr:opa-leak
@@ -269,7 +269,7 @@ The output runs from $-A$ to $+A$, so the triangle has $2A$ from peak to peak.
 :::
 
 ::: answer exr:opa-gain-1000
-(a) $49.9$, $714$ and $943$: three stages. (b) $371$ for one stage and $994$ for two: two stages. (c) Yes: it needs $\qty{0.13}{V/µs}$. (d) At a supply; a capacitor in series with each input resistor.
+(a) $49.9$, $714$ and $943$: three stages. (b) $371$ for one stage and $994$ for two: two stages. (c) Yes: it needs $\qty{0.13}{V/µs}$. (d) At a supply; in each stage, a capacitor in series with the resistor from the inverting input to $V_\mathrm{ref}$.
 :::
 
 ::: solution exr:opa-gain-1000
@@ -279,7 +279,7 @@ The output runs from $-A$ to $+A$, so the triangle has $2A$ from peak to peak.
 
 (c) A sine of $\qty{1}{V}$ at $\qty{20}{kHz}$ changes at most at $2\pi \times \qty{20}{kHz} \times \qty{1}{V} = \qty{0.13}{V/µs}$, well below $\qty{0.6}{V/µs}$.
 
-(d) The offset of the first stage, up to $\qty{4.5}{mV}$, is amplified by all three: up to $\qty{4.5}{V}$ at the output. The output has only $\qty{2.475}{V}$ of room on each side of $V_\mathrm{ref}$, so it may sit at a supply with no signal at all. The offsets of the later stages add up to $\qty{0.45}{V}$ and $\qty{45}{mV}$ more. A capacitor in series with the input resistor of each stage, as in @sec:opa-real, cures it. Each stage is then a follower at zero frequency, and each offset passes with a gain of 1.
+(d) The offset of the first stage, up to $\qty{4.5}{mV}$, is amplified by all three: up to $\qty{4.5}{V}$ at the output. The output has only $\qty{2.475}{V}$ of room on each side of $V_\mathrm{ref}$, so it may sit at a supply with no signal at all. The offsets of the later stages add up to $\qty{0.45}{V}$ and $\qty{45}{mV}$ more. The stages are non-inverting, so the cure of @sec:opa-real is a capacitor in series with the resistor from the inverting input to $V_\mathrm{ref}$ in each stage. Each stage is then a follower at zero frequency, and each offset passes with a gain of 1.
 :::
 
 ::: answer exr:opa-slew-step

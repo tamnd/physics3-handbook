@@ -1,12 +1,12 @@
 ---
 title: Bộ lọc tích cực
 source: content/E2-electronics/05-operational-amplifiers/05-opa-filters.md
-source_hash: "68bb1812"
+source_hash: "e7c32a58"
 translator: agent
 reviewed_by: ""
 ---
 
-Các bộ lọc của Chương 2 chỉ gồm điện trở, tụ điện và cuộn cảm. Mỗi bộ lọc ấy có hệ số khuếch đại nhiều nhất bằng 1 trong dải thông, và mỗi bộ lọc làm tải cho tầng đứng trước nó. Một cuộn cảm cho tần số thấp lại to và nặng. Bộ khuếch đại thuật toán gỡ cả ba rắc rối cùng một lúc. Mục này dựng một bộ lọc bậc một có khuếch đại chỉ trong một tầng, rồi một bộ lọc thông thấp bậc hai không cần cuộn cảm nào.
+Các bộ lọc của Chương 2 chỉ gồm điện trở, tụ điện và cuộn cảm. Trừ khi ở gần một cộng hưởng, không bộ lọc nào trong số đó có hệ số khuếch đại lớn hơn 1, và mỗi bộ lọc làm tải cho tầng đứng trước nó. Một cuộn cảm cho tần số thấp lại to và nặng. Bộ khuếch đại thuật toán gỡ cả ba rắc rối cùng một lúc. Mục này dựng một bộ lọc bậc một có khuếch đại chỉ trong một tầng, rồi một bộ lọc thông thấp bậc hai không cần cuộn cảm nào.
 
 Cũng như ở @sec:opa-integrator, bộ khuếch đại thuật toán chạy bằng một nguồn $\qty{5}{V}$, với mức chuẩn $V_\mathrm{ref} = \qty{2.5}{V}$, và mọi hiệu điện thế đều đo từ mức chuẩn.
 

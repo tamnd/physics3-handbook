@@ -1,7 +1,7 @@
 ---
 title: Mạch tích phân và mạch vi phân
 source: content/E2-electronics/05-operational-amplifiers/04-opa-integrator.md
-source_hash: "71381cdf"
+source_hash: "6387b311"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,16 +68,16 @@ $$ v_\mathrm{out} = -RC\,\frac{\mathrm{d}v_\mathrm{in}}{\mathrm{d}t} . $$ {#eq:o
 **Mạch vi phân** là một bộ khuếch đại đảo có tụ $C$ ở chỗ của điện trở vào. Đầu ra của nó bằng $-RC$ nhân với tốc độ thay đổi của đầu vào, trong đó $R$ là điện trở hồi tiếp.
 :::
 
-Với một hàm sin, hệ số khuếch đại là $-\mathrm{i}\omega RC$, và độ lớn của nó tăng mười lần sau mỗi đêcac của tần số. Rắc rối nằm ở đó. Nhiễu và tiếng ù ở tần số cao đi ra còn lớn hơn tín hiệu. Tiếng xì của một card âm thanh ở $\qty{20}{kHz}$ nhận hệ số khuếch đại $2\pi \times \qty{20}{kHz} \times \qty{1.0}{ms} = 126$. Tệ hơn, tụ điện ở đầu vào làm vòng hồi tiếp dao động ngân, thậm chí tự dao động, vì những lí do mà Chương 6 sẽ trình bày.
+Với một hàm sin, hệ số khuếch đại là $-\mathrm{i}\omega RC$, và độ lớn của nó tăng mười lần sau mỗi đêcac của tần số. Rắc rối nằm ở đó. Nhiễu và tiếng ù ở tần số cao đi ra còn lớn hơn tín hiệu. Với một bộ khuếch đại thuật toán lí tưởng, tiếng xì của một card âm thanh ở $\qty{20}{kHz}$ sẽ nhận hệ số khuếch đại $2\pi \times \qty{20}{kHz} \times \qty{1.0}{ms} = 126$. Tệ hơn, tụ điện ở đầu vào làm vòng hồi tiếp dao động ngân, thậm chí tự dao động, vì những lí do mà Chương 6 sẽ trình bày.
 
 ::: figure fig:opa-differentiator {fig=e2-05-differentiator width=1}
-(a) Mạch vi phân, có một điện trở $R_\mathrm{s}$ mắc nối tiếp với tụ để chặn hệ số khuếch đại tăng mãi. (b) Độ lớn của hệ số khuếch đại theo tần số, trên thang logarit, với $R = \qty{10}{kΩ}$ và $C = \qty{100}{nF}$. Mạch tích phân có $R_\mathrm{p} = \qty{1}{MΩ}$ (đường đi xuống) nằm phẳng ở 100 dưới $\qty{1.6}{Hz}$. Mạch vi phân có $R_\mathrm{s} = \qty{100}{Ω}$ (đường đi lên) nằm phẳng ở 100 trên $\qty{16}{kHz}$. Cả hai đi qua hệ số khuếch đại 1 tại $\qty{159}{Hz}$.
+(a) Mạch vi phân, có một điện trở $R_\mathrm{s}$ mắc nối tiếp với tụ để chặn hệ số khuếch đại tăng mãi. (b) Độ lớn của hệ số khuếch đại theo tần số, trên thang logarit, với $R = \qty{10}{kΩ}$, $C = \qty{100}{nF}$ và một bộ khuếch đại thuật toán lí tưởng. Mạch tích phân có $R_\mathrm{p} = \qty{1}{MΩ}$ (đường đi xuống) nằm phẳng ở 100 dưới $\qty{1.6}{Hz}$. Mạch vi phân có $R_\mathrm{s} = \qty{100}{Ω}$ (đường đi lên) nằm phẳng ở 100 trên $\qty{16}{kHz}$. Cả hai đi qua hệ số khuếch đại 1 tại $\qty{159}{Hz}$. Một MCP6002 thật hết hệ số khuếch đại trước, gần $\qty{12.6}{kHz}$ (@sec:opa-real).
 :::
 
-Cách chữa lại là một điện trở. Một điện trở $R_\mathrm{s}$ mắc nối tiếp với tụ, như trên @fig:opa-differentiator, chặn hệ số khuếch đại ở $R/R_\mathrm{s}$. Với $R_\mathrm{s} = \qty{100}{Ω}$, con số ấy là 100, đạt được trên $1/(2\pi R_\mathrm{s}C) = \qty{16}{kHz}$. Dưới khoảng $\qty{1.6}{kHz}$, mạch vẫn lấy đạo hàm với sai số trong vòng 1 %. Trên đồ thị Bode của @fig:opa-differentiator, hai mạch là ảnh gương của nhau. Trong thực tế, mạch tích phân phổ biến hơn nhiều. Tích phân làm nhiễu mờ đi, còn đạo hàm làm nhiễu lớn thêm.
+Cách chữa lại là một điện trở. Một điện trở $R_\mathrm{s}$ mắc nối tiếp với tụ, như trên @fig:opa-differentiator, chặn hệ số khuếch đại ở $R/R_\mathrm{s}$. Với $R_\mathrm{s} = \qty{100}{Ω}$, con số ấy là 100, đạt được trên $1/(2\pi R_\mathrm{s}C) = \qty{16}{kHz}$, nếu bộ khuếch đại thuật toán là lí tưởng. Một MCP6002 thật hết hệ số khuếch đại trước: hệ số khuếch đại vòng hở của nó chỉ còn 50 ở $\qty{20}{kHz}$, và đường đi lên gặp nó gần $\qty{12.6}{kHz}$, ở khoảng 80 (@sec:opa-real). Dưới khoảng $\qty{1.6}{kHz}$, mạch vẫn lấy đạo hàm với sai số trong vòng 1 %. Trên đồ thị Bode của @fig:opa-differentiator, hai mạch là ảnh gương của nhau. Trong thực tế, mạch tích phân phổ biến hơn nhiều. Tích phân làm nhiễu mờ đi, còn đạo hàm làm nhiễu lớn thêm.
 
 ::: check chk:opa-integrator
-1. Một mạch tích phân có $R = \qty{47}{kΩ}$ và $C = \qty{1.0}{\mu F}$, không có $R_\mathrm{p}$. Một hiệu điện thế không đổi, cao hơn $V_\mathrm{ref}$ $\qty{0.50}{V}$, được đặt vào đầu vào. Tìm độ dốc của đầu ra, và thời gian để nó đi từ $V_\mathrm{ref}$ xuống tới mức cao hơn đất $\qty{25}{mV}$.
+1. Một mạch tích phân có $R = \qty{47}{kΩ}$ và $C = \qty{1.0}{\mu F}$, không có $R_\mathrm{p}$. Một hiệu điện thế không đổi, cao hơn $V_\mathrm{ref}$ một lượng $\qty{0.50}{V}$, được đặt vào đầu vào. Tìm độ dốc của đầu ra, và thời gian để nó đi từ $V_\mathrm{ref}$ xuống tới mức cao hơn đất một lượng $\qty{25}{mV}$.
 2. Tìm độ lớn hệ số khuếch đại của mạch tích phân ở @ex:opa-slope với một sóng sin $\qty{1}{kHz}$. Ở tần số nào nó bằng 1?
 3. Cũng mạch tích phân ấy có $R_\mathrm{p} = \qty{1}{MΩ}$, và vi mạch của nó có điện áp lệch $\qty{2.0}{mV}$. Mức giữa của đầu ra dịch đi bao nhiêu?
 4. Một mạch vi phân có $R = \qty{10}{kΩ}$, $C = \qty{100}{nF}$ và $R_\mathrm{s} = \qty{1.0}{kΩ}$. Hệ số khuếch đại lớn nhất của nó là bao nhiêu, và đạt được trên tần số nào?

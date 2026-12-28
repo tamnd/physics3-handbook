@@ -2,7 +2,7 @@
 title: Active filters
 ---
 
-The filters of Chapter 2 were made only of resistors, capacitors and coils. Each of them has a gain of at most 1 in its pass band, and each loads the stage before it. A coil for low frequencies is also large and heavy. An op-amp removes all three troubles at once. This section builds a first-order filter with gain in one stage, and then a second-order low-pass with no coil at all.
+The filters of Chapter 2 were made only of resistors, capacitors and coils. Away from a resonance, none of them has a gain above 1, and each loads the stage before it. A coil for low frequencies is also large and heavy. An op-amp removes all three troubles at once. This section builds a first-order filter with gain in one stage, and then a second-order low-pass with no coil at all.
 
 As in @sec:opa-integrator, the op-amp runs on one supply of $\qty{5}{V}$, with the reference $V_\mathrm{ref} = \qty{2.5}{V}$, and every voltage is measured from the reference.
 

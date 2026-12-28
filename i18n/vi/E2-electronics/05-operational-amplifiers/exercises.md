@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/05-operational-amplifiers/exercises.md
-source_hash: "4c00356a"
+source_hash: "2cbde3dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ v_\mathrm{out} = \frac{R_4}{R_3 + R_4}\left(1 + \frac{R_2}{R_1}\right)v_2 - \
 :::
 
 ::: exercise exr:opa-psrr {level=2 kind=data}
-Nguồn $\qty{5.0}{V}$ từ USB mang một gợn sóng biên độ $\qty{50}{mV}$ ở $\qty{1}{kHz}$. Bảng thông số cho MCP6002 hệ số nén nguồn nuôi 86 dB ở tần số thấp [@microchip2020mcp6002]. Đọc trên đồ thị theo tần số của bảng thông số, hệ số này giảm xuống khoảng 66 dB ở $\qty{1}{kHz}$. Ở $\qty{1}{kHz}$, một thay đổi của nguồn nuôi khi đó tác dụng như một thay đổi ở đầu vào nhỏ hơn $10^{66/20}$ lần. (a) Tìm gợn sóng ở đầu vào, và ở đầu ra của bộ khuếch đại trong @ex:opa-sixteen, có hệ số khuếch đại 11. (b) Trong @fig:opa-single-supply, bỏ tụ mắc song song với điện trở dưới của cầu chia áp tạo mức chuẩn. Gợn sóng nào tới $V_\mathrm{ref}$, và gợn sóng nào tới đầu ra, với hệ số khuếch đại $1 + R_\mathrm{f}/R_\mathrm{in}$ mà mức chuẩn thấy? (c) Tìm gợn sóng ở đầu ra khi có tụ $\qty{10}{\mu F}$. So sánh mỗi đáp số với một bước của bộ chuyển đổi trên bo Arduino, $\qty{4.9}{mV}$.
+Nguồn $\qty{5.0}{V}$ từ USB mang một gợn sóng biên độ $\qty{50}{mV}$ ở $\qty{1}{kHz}$. Bảng thông số cho MCP6002 hệ số nén nguồn nuôi 86 dB ở tần số thấp [@microchip2020mcp6002]. Đọc trên đồ thị theo tần số của bảng thông số, hệ số này giảm xuống khoảng 66 dB ở $\qty{1}{kHz}$. Ở $\qty{1}{kHz}$, một thay đổi của nguồn nuôi khi đó tác dụng như một thay đổi ở đầu vào bằng $1/10^{66/20}$ của nó. (a) Tìm gợn sóng ở đầu vào, và ở đầu ra của bộ khuếch đại trong @ex:opa-sixteen, có hệ số khuếch đại 11. (b) Trong @fig:opa-single-supply, bỏ tụ mắc song song với điện trở dưới của cầu chia áp tạo mức chuẩn. Gợn sóng nào tới $V_\mathrm{ref}$, và gợn sóng nào tới đầu ra, với hệ số khuếch đại $1 + R_\mathrm{f}/R_\mathrm{in}$ mà mức chuẩn thấy? (c) Tìm gợn sóng ở đầu ra khi có tụ $\qty{10}{\mu F}$. So sánh mỗi đáp số với một bước của bộ chuyển đổi trên bo Arduino, $\qty{4.9}{mV}$.
 :::
 
 ## Từ dòng điện sang hiệu điện thế
@@ -61,11 +61,11 @@ $$ G = -\frac{R_\mathrm{f}/R_\mathrm{in}}{1 + (1 + R_\mathrm{f}/R_\mathrm{in})/A
 ## Mạch tích phân và bộ lọc
 
 ::: exercise exr:opa-charge {level=1 kind=computation}
-Một mạch tích phân có $R = \qty{100}{kΩ}$ và $C = \qty{1.0}{\mu F}$, với một công tắc mắc song song với tụ để xả hết tụ lúc $t = 0$. Mạch không có $R_\mathrm{p}$. (a) Một hiệu điện thế không đổi, cao hơn $V_\mathrm{ref}$ $\qty{50}{mV}$, được đặt vào đầu vào trong $\qty{2.0}{s}$. Tìm đầu ra lúc cuối, đo từ $V_\mathrm{ref}$. (b) Đầu vào có thể kéo dài bao lâu trước khi đầu ra dừng ở nguồn? (c) Tìm sai số lúc cuối của câu (a) do điện áp lệch lớn nhất của MCP6002, $\qty{4.5}{mV}$, gây ra. (d) Vì sao $R_\mathrm{p} = \qty{1}{MΩ}$ sẽ làm hỏng phép đo này?
+Một mạch tích phân có $R = \qty{100}{kΩ}$ và $C = \qty{1.0}{\mu F}$, với một công tắc mắc song song với tụ để xả hết tụ lúc $t = 0$. Mạch không có $R_\mathrm{p}$. (a) Một hiệu điện thế không đổi, cao hơn $V_\mathrm{ref}$ một lượng $\qty{50}{mV}$, được đặt vào đầu vào trong $\qty{2.0}{s}$. Tìm đầu ra lúc cuối, đo từ $V_\mathrm{ref}$. (b) Đầu vào có thể kéo dài bao lâu trước khi đầu ra dừng ở nguồn? (c) Tìm sai số lúc cuối của câu (a) do điện áp lệch lớn nhất của MCP6002, $\qty{4.5}{mV}$, gây ra. (d) Vì sao $R_\mathrm{p} = \qty{1}{MΩ}$ sẽ làm hỏng phép đo này?
 :::
 
 ::: exercise exr:opa-lab-capacitor {level=2 kind=data}
-Dùng bản ghi của bạn trong @lab:opa-integrator, hoặc bản ghi mẫu, cho độ dốc trung bình $\qty{252.6}{V/s}$ ở $125$ và $\qty{250}{Hz}$, với $V_\mathrm{CC} = \qty{4.950}{V}$ và $R = \qty{99.6}{kΩ}$. (a) Tìm $C$. (b) Với $C$ ấy, dự đoán sóng tam giác từ đỉnh tới đỉnh ở $\qty{500}{Hz}$. Như vậy là bao nhiêu bước của đầu vào A0? (c) Ở $\qty{20}{Hz}$, dòng rò qua $R_\mathrm{p}$ trở nên đáng kể. Khi đó sóng tam giác có $2K\tanh(T/4\tau)$ từ đỉnh tới đỉnh, với $K = (R_\mathrm{p}/R)V_\mathrm{CC}/2$, $\tau = R_\mathrm{p}C$ và chu kì $T$ (@exr:opa-leak). Nó có nằm vừa trong dải của đầu ra không? (d) Độ cao của mức giữa so với $V_\mathrm{ref}$ được biết tới khoảng $\pm\qty{2.4}{mV}$, còn $\delta$ tới $\pm\qty{0.1}{mV}$. $V_\mathrm{OS}$ được biết chính xác đến đâu?
+Dùng bản ghi của bạn trong @lab:opa-integrator, hoặc bản ghi mẫu, cho độ dốc trung bình $\qty{252.5}{V/s}$ ở cả ba tần số, với $V_\mathrm{CC} = \qty{4.950}{V}$ và $R = \qty{99.6}{kΩ}$. (a) Tìm $C$. (b) Với $C$ ấy, dự đoán sóng tam giác từ đỉnh tới đỉnh ở $\qty{500}{Hz}$. Như vậy là bao nhiêu bước của đầu vào A0? (c) Ở tần số thấp, dòng rò qua $R_\mathrm{p}$ trở nên đáng kể. Khi đó sóng tam giác có $2K\tanh(T/4\tau)$ từ đỉnh tới đỉnh, với $K = (R_\mathrm{p}/R)V_\mathrm{CC}/2$, $\tau = R_\mathrm{p}C$ và chu kì $T$ (@exr:opa-leak). Tìm tần số thấp nhất mà sóng tam giác vẫn nằm vừa trong dải của đầu ra, với mức giữa ở $V_\mathrm{ref}$. Lệnh `tone()` của Uno không phát được dưới khoảng $\qty{31}{Hz}$. Có tần số nào nó phát được làm sóng tam giác bị xén đỉnh không? (d) Độ cao của mức giữa so với $V_\mathrm{ref}$, đọc bằng cùng một bộ chuyển đổi, được biết tới khoảng nửa bước, $\pm\qty{2.4}{mV}$, còn $\delta$ tới $\pm\qty{0.1}{mV}$. $V_\mathrm{OS}$ được biết chính xác đến đâu?
 :::
 
 ::: exercise exr:opa-woofer {level=2 kind=context}

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/05-operational-amplifiers/solutions.md
-source_hash: "2aa5d444"
+source_hash: "995967a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -213,7 +213,7 @@ cùng một kết quả. Vòng hồi tiếp vẫn là vòng của @sec:opa-ideal
 :::
 
 ::: solution exr:opa-charge
-(a) $RC = \qty{0.10}{s}$, nên độ dốc là $-\qty{50}{mV}/\qty{0.10}{s} = -\qty{0.50}{V/s}$. Sau $\qty{2.0}{s}$, đầu ra thấp hơn $V_\mathrm{ref}$ $\qty{1.0}{V}$.
+(a) $RC = \qty{0.10}{s}$, nên độ dốc là $-\qty{50}{mV}/\qty{0.10}{s} = -\qty{0.50}{V/s}$. Sau $\qty{2.0}{s}$, đầu ra thấp hơn $V_\mathrm{ref}$ một lượng $\qty{1.0}{V}$.
 
 (b) Đầu ra có thể giảm $\qty{2.475}{V}$, mất $\qty{2.475}{V}/(\qty{0.50}{V/s}) = \qty{4.95}{s}$.
 
@@ -223,17 +223,17 @@ cùng một kết quả. Vòng hồi tiếp vẫn là vòng của @sec:opa-ideal
 :::
 
 ::: answer exr:opa-lab-capacitor
-(a) $\qty{98.4}{nF}$. (b) $\qty{0.253}{V}$, khoảng 52 bước. (c) Không: $\qty{6.28}{V}$ không vừa trong $\qty{4.90}{V}$. (d) $V_\mathrm{OS} = \qty{1.2}{mV}$, sai số khoảng $\pm\qty{0.2}{mV}$.
+(a) $\qty{98.4}{nF}$. (b) $\qty{0.25}{V}$, khoảng 52 bước. (c) Khoảng $\qty{26}{Hz}$, thấp hơn $\qty{31}{Hz}$: không tần số nào của `tone()` làm nó bị xén đỉnh. (d) $V_\mathrm{OS} = \qty{1.2}{mV}$, sai số khoảng $\pm\qty{0.2}{mV}$.
 :::
 
 ::: solution exr:opa-lab-capacitor
-(a) Độ dốc là $V_\mathrm{CC}/(2RC)$, nên $C = \qty{4.950}{V}/(2 \times \qty{99.6}{kΩ} \times \qty{252.6}{V/s}) = \qty{98.4}{nF}$.
+(a) Độ dốc là $V_\mathrm{CC}/(2RC)$, nên $C = \qty{4.950}{V}/(2 \times \qty{99.6}{kΩ} \times \qty{252.5}{V/s}) = \qty{98.4}{nF}$.
 
-(b) Ở $\qty{500}{Hz}$, mỗi nửa chu kì dài $\qty{1.0}{ms}$, và đầu ra dịch $\qty{252.6}{V/s} \times \qty{1.0}{ms} = \qty{0.253}{V}$. Như vậy là $\qty{0.253}{V}/\qty{4.83}{mV} = 52$ bước, trên chỉ 9 số đọc của mỗi đường dốc.
+(b) Ở $\qty{500}{Hz}$, mỗi nửa chu kì dài $\qty{1.0}{ms}$, và đầu ra dịch $\qty{252.5}{V/s} \times \qty{1.0}{ms} = \qty{0.25}{V}$. Như vậy là $\qty{0.2525}{V}/\qty{4.83}{mV} = 52$ bước, trên chỉ 9 số đọc của mỗi đường dốc.
 
-(c) $K = 10{,}04 \times \qty{2.475}{V} = \qty{24.85}{V}$ và $\tau = \qty{1.00}{MΩ} \times \qty{98.4}{nF} = \qty{98.4}{ms}$. Với $T = \qty{50}{ms}$, $T/4\tau = 0{,}127$, và sóng tam giác có $2 \times \qty{24.85}{V} \times \tanh 0{,}127 = \qty{6.28}{V}$ từ đỉnh tới đỉnh. Đầu ra chỉ dịch được từ $\qty{0.025}{V}$ tới $\qty{4.925}{V}$, nên cả hai đỉnh bị cắt, và bản ghi cho thấy một sóng tam giác bị xén đỉnh.
+(c) $K = 10{,}04 \times \qty{2.475}{V} = \qty{24.85}{V}$ và $\tau = \qty{1.00}{MΩ} \times \qty{98.4}{nF} = \qty{98.4}{ms}$. Với mức giữa ở $V_\mathrm{ref} = \qty{2.478}{V}$, đỉnh trên được lên thêm $\qty{4.925}{V} - \qty{2.478}{V} = \qty{2.447}{V}$, nên sóng tam giác được phép có $\qty{4.894}{V}$ từ đỉnh tới đỉnh. Khi đó $\tanh(T/4\tau) = \qty{4.894}{V}/\qty{49.70}{V} = 0{,}0985$, nên $T/4\tau = 0{,}0988$ và $T = \qty{38.9}{ms}$, tức $f = \qty{25.7}{Hz}$. Dưới khoảng $\qty{26}{Hz}$, các đỉnh bị cắt. Tần số thấp nhất của Uno, $\qty{31}{Hz}$, cho $T/4\tau = 0{,}0820$ và $\qty{4.07}{V}$ từ đỉnh tới đỉnh, mỗi đỉnh còn dư $\qty{0.4}{V}$. Không tần số nào mà `tone()` phát được có thể làm nó bị xén đỉnh.
 
-(d) Từ công thức của bài thực hành, $V_\mathrm{OS} = (\Delta + 10{,}04\,\delta)/11{,}04$, trong đó $\Delta$ là độ cao của mức giữa so với $V_\mathrm{ref}$. Bản ghi mẫu cho $(\qty{43}{mV} - \qty{30.1}{mV})/11{,}04 = \qty{1.2}{mV}$. Sai số $\qty{2.4}{mV}$ của $\Delta$ cho $\qty{0.22}{mV}$, và sai số $\qty{0.1}{mV}$ của $\delta$ cho $\qty{0.09}{mV}$. Gộp lại, $V_\mathrm{OS}$ được biết tới khoảng $\pm\qty{0.2}{mV}$, tốt hơn nhiều so với khi đọc thẳng bằng đồng hồ.
+(d) Từ công thức của bài thực hành, $V_\mathrm{OS} = (\Delta + 10{,}04\,\delta)/11{,}04$, trong đó $\Delta$ là độ cao của mức giữa so với $V_\mathrm{ref}$. Bản ghi mẫu cho $(\qty{43.6}{mV} - \qty{30.1}{mV})/11{,}04 = \qty{1.2}{mV}$. Sai số $\qty{2.4}{mV}$ của $\Delta$ cho $\qty{0.22}{mV}$, và sai số $\qty{0.1}{mV}$ của $\delta$ cho $\qty{0.09}{mV}$. Gộp lại, $V_\mathrm{OS}$ được biết tới khoảng $\pm\qty{0.2}{mV}$, tốt hơn nhiều so với khi đọc thẳng bằng đồng hồ.
 :::
 
 ::: answer exr:opa-woofer
@@ -247,7 +247,7 @@ cùng một kết quả. Vòng hồi tiếp vẫn là vòng của @sec:opa-ideal
 
 (c) Ở $\qty{1}{kHz}$, $x = 9{,}32$, giống như ở $\qty{10}{kHz}$ trong @ex:opa-sallen-key. Mọi linh kiện đều lớn gấp mười, nên cả đáp ứng dời xuống một đêcac. Hệ số khuếch đại là $0{,}0115$, tức $-38{,}8$ dB, so với $-19{,}4$ dB của bộ lọc thông thấp RC.
 
-(d) $L = 1/(\omega_0^2C) = 1/[(2\pi \times \qty{107}{Hz})^2 \times \qty{100}{nF}] = \qty{22}{H}$, một cuộn cảm nặng như một viên gạch. Bộ lọc tích cực làm cùng việc ấy với bốn linh kiện nhỏ và một nửa MCP6002.
+(d) $L = 1/(\omega_0^2C) = 1/[(2\pi \times \qty{107}{Hz})^2 \times \qty{100}{nF}] = \qty{22}{H}$, một cuộn cảm to và nặng. Bộ lọc tích cực làm cùng việc ấy với bốn linh kiện nhỏ và một nửa MCP6002.
 :::
 
 ::: answer exr:opa-leak
@@ -255,7 +255,7 @@ cùng một kết quả. Vòng hồi tiếp vẫn là vòng của @sec:opa-ideal
 :::
 
 ::: hint exr:opa-leak
-Với câu (a), dòng điện của $R$ chia ra giữa $C$ và $R_\mathrm{p}$. Viết định luật về dòng điện ở đất ảo và giải phương trình bậc một. Với câu (b), dùng tính đối xứng: ở trạng thái ổn định, đầu ra ở cuối mỗi nửa chu kì bằng trừ giá trị của nó lúc đầu nửa chu kì ấy. Với câu (c), dùng $\tanh x \approx x - x^3/3$ khi $x$ nhỏ.
+Với câu (a), dòng điện của $R$ chia ra giữa $C$ và $R_\mathrm{p}$. Viết định luật về dòng điện ở đất ảo và giải phương trình bậc một. Với câu (b), dùng tính đối xứng: ở trạng thái ổn định, đầu ra ở cuối mỗi nửa chu kì bằng số đối của giá trị lúc đầu nửa chu kì ấy. Với câu (c), dùng $\tanh x \approx x - x^3/3$ khi $x$ nhỏ.
 :::
 
 ::: solution exr:opa-leak
@@ -273,7 +273,7 @@ $$ -A = -K + (A + K)\,\mathrm{e}^{-h} , \qquad A = K\,\frac{1 - \mathrm{e}^{-h}}
 :::
 
 ::: answer exr:opa-gain-1000
-(a) $49{,}9$, $714$ và $943$: ba tầng. (b) $371$ với một tầng và $994$ với hai tầng: hai tầng. (c) Có: nó cần $\qty{0.13}{V/µs}$. (d) Ở một nguồn; một tụ mắc nối tiếp với điện trở vào của mỗi tầng.
+(a) $49{,}9$, $714$ và $943$: ba tầng. (b) $371$ với một tầng và $994$ với hai tầng: hai tầng. (c) Có: nó cần $\qty{0.13}{V/µs}$. (d) Ở một nguồn; trong mỗi tầng, một tụ mắc nối tiếp với điện trở nối từ đầu vào đảo tới $V_\mathrm{ref}$.
 :::
 
 ::: solution exr:opa-gain-1000
@@ -283,7 +283,7 @@ $$ -A = -K + (A + K)\,\mathrm{e}^{-h} , \qquad A = K\,\frac{1 - \mathrm{e}^{-h}}
 
 (c) Một sóng sin $\qty{1}{V}$ ở $\qty{20}{kHz}$ biến thiên nhanh nhất là $2\pi \times \qty{20}{kHz} \times \qty{1}{V} = \qty{0.13}{V/µs}$, nhỏ hơn nhiều so với $\qty{0.6}{V/µs}$.
 
-(d) Điện áp lệch của tầng đầu, tới $\qty{4.5}{mV}$, được cả ba tầng khuếch đại: tới $\qty{4.5}{V}$ ở đầu ra. Đầu ra chỉ có $\qty{2.475}{V}$ ở mỗi phía của $V_\mathrm{ref}$, nên nó có thể nằm ở một nguồn ngay khi chưa có tín hiệu nào. Điện áp lệch của các tầng sau còn thêm tới $\qty{0.45}{V}$ và $\qty{45}{mV}$. Một tụ mắc nối tiếp với điện trở vào của mỗi tầng, như ở @sec:opa-real, chữa được điều đó. Khi đó mỗi tầng là một bộ lặp điện áp ở tần số không, và mỗi điện áp lệch đi qua với hệ số khuếch đại 1.
+(d) Điện áp lệch của tầng đầu, tới $\qty{4.5}{mV}$, được cả ba tầng khuếch đại: tới $\qty{4.5}{V}$ ở đầu ra. Đầu ra chỉ có $\qty{2.475}{V}$ ở mỗi phía của $V_\mathrm{ref}$, nên nó có thể nằm ở một nguồn ngay khi chưa có tín hiệu nào. Điện áp lệch của các tầng sau còn thêm tới $\qty{0.45}{V}$ và $\qty{45}{mV}$. Các tầng là tầng không đảo, nên cách chữa của @sec:opa-real là một tụ mắc nối tiếp với điện trở nối từ đầu vào đảo tới $V_\mathrm{ref}$ trong mỗi tầng. Khi đó mỗi tầng là một bộ lặp điện áp ở tần số không, và mỗi điện áp lệch đi qua với hệ số khuếch đại 1.
 :::
 
 ::: answer exr:opa-slew-step

@@ -1,7 +1,7 @@
 ---
 title: Một bộ khuếch đại thuật toán thật
 source: content/E2-electronics/05-operational-amplifiers/06-opa-real.md
-source_hash: "9305f812"
+source_hash: "028d7c3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Dòng phân cực chạy vào mỗi đầu vào, và chạy qua các điện tr�
 
 ## Dải của các hiệu điện thế
 
-Đầu ra của MCP6002 dao động tới cách mỗi nguồn $\qty{25}{mV}$. Các đầu vào của nó hoạt động từ dưới nguồn thấp $\qty{0.3}{V}$ tới trên nguồn cao $\qty{0.3}{V}$. Một vi mạch như thế được gọi là *rail-to-rail*, nghĩa là từ nguồn này tới nguồn kia; trong tiếng Anh, "rail" là dây mang nguồn. Nhiều bộ khuếch đại thuật toán không như vậy, và OPA2134 là một trong số đó. Bảng dưới đây đặt hai vi mạch cạnh nhau, theo bảng thông số của chúng ở $\qty{25}{°C}$.
+Đầu ra của MCP6002 dao động tới cách mỗi nguồn $\qty{25}{mV}$. Các đầu vào của nó hoạt động từ dưới nguồn thấp một lượng $\qty{0.3}{V}$ tới trên nguồn cao một lượng $\qty{0.3}{V}$. Một vi mạch như thế được gọi là *rail-to-rail*, nghĩa là từ nguồn này tới nguồn kia; trong tiếng Anh, "rail" là dây mang nguồn. Nhiều bộ khuếch đại thuật toán không như vậy, và OPA2134 là một trong số đó. @tbl:opa-two-chips đặt hai vi mạch cạnh nhau, theo bảng thông số của chúng ở $\qty{25}{°C}$.
 
 | | MCP6002 | OPA2134 |
 | --- | --- | --- |
@@ -83,9 +83,11 @@ Dòng phân cực chạy vào mỗi đầu vào, và chạy qua các điện tr�
 | hệ số khuếch đại vòng hở, điển hình | $112$ dB | $120$ dB |
 | tích hệ số khuếch đại và dải thông | $\qty{1}{MHz}$ | $\qty{8}{MHz}$ |
 | tốc độ biến thiên | $\qty{0.6}{V/µs}$ | $\qty{20}{V/µs}$ |
-| đầu vào hoạt động từ | dưới $V_-$ $\qty{0.3}{V}$ tới trên $V_+$ $\qty{0.3}{V}$ | trên $V_-$ $\qty{2.5}{V}$ tới dưới $V_+$ $\qty{3.5}{V}$ |
-| đầu ra, với $\qty{10}{kΩ}$ | cách mỗi nguồn $\qty{25}{mV}$ | trên $V_-$ $\qty{0.5}{V}$ tới dưới $V_+$ $\qty{1.2}{V}$ |
+| đầu vào hoạt động từ | $V_- - \qty{0.3}{V}$ tới $V_+ + \qty{0.3}{V}$ | $V_- + \qty{2.5}{V}$ tới $V_+ - \qty{3.5}{V}$ |
+| đầu ra, với $\qty{10}{kΩ}$ | $V_- + \qty{25}{mV}$ tới $V_+ - \qty{25}{mV}$ | $V_- + \qty{0.5}{V}$ tới $V_+ - \qty{1.2}{V}$ |
 | dòng điện cho mỗi bộ khuếch đại | $\qty{100}{µA}$ | $\qty{4}{mA}$ |
+
+: MCP6002 và OPA2134 đặt cạnh nhau, theo bảng thông số của chúng ở $\qty{25}{°C}$ [@microchip2020mcp6002; @ti2024opa2134]. $V_-$ và $V_+$ là nguồn thấp và nguồn cao. {#tbl:opa-two-chips}
 
 OPA2134 hơn ở tốc độ và hệ số khuếch đại, nhưng kém ở dải hiệu điện thế và dòng điện tiêu thụ. Trên nguồn $\qty{5}{V}$ của USB, các đầu vào của nó sẽ phải nằm cùng lúc trên $\qty{2.5}{V}$ và dưới $\qty{1.5}{V}$. Không hiệu điện thế nào làm được như vậy, nên vi mạch hoàn toàn không hoạt động. Trên một pin $\qty{9}{V}$, các đầu vào của nó hoạt động từ $\qty{2.5}{V}$ tới $\qty{5.5}{V}$, và đầu ra từ $\qty{0.5}{V}$ tới $\qty{7.8}{V}$. Một mức chuẩn ở giữa, $\qty{4.5}{V}$, nằm trong cả hai dải, như @fig:opa-ranges cho thấy.
 

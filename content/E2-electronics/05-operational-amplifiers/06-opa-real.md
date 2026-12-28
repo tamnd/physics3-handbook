@@ -69,7 +69,7 @@ The bias current flows into each input, and it flows through the resistors aroun
 
 ## The range of the voltages
 
-The output of the MCP6002 swings to within $\qty{25}{mV}$ of each supply. Its inputs work from $\qty{0.3}{V}$ below the lower supply to $\qty{0.3}{V}$ above the upper one. A chip like this is called *rail-to-rail*, after the "rails", the wires that carry the supply. Many op-amps are not rail-to-rail, and the OPA2134 is one of them. The table sets the two chips side by side, from their data sheets at $\qty{25}{°C}$.
+The output of the MCP6002 swings to within $\qty{25}{mV}$ of each supply. Its inputs work from $\qty{0.3}{V}$ below the lower supply to $\qty{0.3}{V}$ above the upper one. A chip like this is called *rail-to-rail*, after the "rails", the wires that carry the supply. Many op-amps are not rail-to-rail, and the OPA2134 is one of them. @tbl:opa-two-chips sets the two chips side by side, from their data sheets at $\qty{25}{°C}$.
 
 | | MCP6002 | OPA2134 |
 | --- | --- | --- |
@@ -79,9 +79,11 @@ The output of the MCP6002 swings to within $\qty{25}{mV}$ of each supply. Its in
 | open-loop gain, typical | $112$ dB | $120$ dB |
 | gain-bandwidth product | $\qty{1}{MHz}$ | $\qty{8}{MHz}$ |
 | slew rate | $\qty{0.6}{V/µs}$ | $\qty{20}{V/µs}$ |
-| inputs work from | $\qty{0.3}{V}$ below $V_-$ to $\qty{0.3}{V}$ above $V_+$ | $\qty{2.5}{V}$ above $V_-$ to $\qty{3.5}{V}$ below $V_+$ |
-| output, with $\qty{10}{kΩ}$ | $\qty{25}{mV}$ from each supply | $\qty{0.5}{V}$ above $V_-$ to $\qty{1.2}{V}$ below $V_+$ |
+| inputs work from | $V_- - \qty{0.3}{V}$ to $V_+ + \qty{0.3}{V}$ | $V_- + \qty{2.5}{V}$ to $V_+ - \qty{3.5}{V}$ |
+| output, with $\qty{10}{kΩ}$ | $V_- + \qty{25}{mV}$ to $V_+ - \qty{25}{mV}$ | $V_- + \qty{0.5}{V}$ to $V_+ - \qty{1.2}{V}$ |
 | current for each amplifier | $\qty{100}{µA}$ | $\qty{4}{mA}$ |
+
+: The MCP6002 and the OPA2134 side by side, from their data sheets at $\qty{25}{°C}$ [@microchip2020mcp6002; @ti2024opa2134]. $V_-$ and $V_+$ are the lower and the upper supply. {#tbl:opa-two-chips}
 
 The OPA2134 wins on speed and gain, and loses on range and current. On the $\qty{5}{V}$ of USB its inputs would have to sit above $\qty{2.5}{V}$ and below $\qty{1.5}{V}$ at once. No voltage does that, so the chip cannot work at all. On a battery of $\qty{9}{V}$ its inputs work from $\qty{2.5}{V}$ to $\qty{5.5}{V}$, and its output from $\qty{0.5}{V}$ to $\qty{7.8}{V}$. A reference at the middle, $\qty{4.5}{V}$, sits inside both ranges, as @fig:opa-ranges shows.
 
