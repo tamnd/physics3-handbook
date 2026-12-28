@@ -1881,7 +1881,7 @@
 - id: abbe-imaging-theory
   term:
     en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
   home: E3/11-fourier-optics
   prerequisites: [spatial-frequency, fourier-plane]
 - id: optical-transfer-function
