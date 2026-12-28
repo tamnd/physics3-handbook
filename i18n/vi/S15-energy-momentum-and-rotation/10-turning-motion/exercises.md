@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/exercises.md
-source_hash: "3cc8988a"
+source_hash: "6dbe4c68"
 translator: agent
 reviewed_by: ""
 ---

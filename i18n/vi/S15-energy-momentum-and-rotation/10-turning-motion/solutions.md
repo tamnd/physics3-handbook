@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/solutions.md
-source_hash: "2ec61fab"
+source_hash: "4f2a73ef"
 translator: agent
 reviewed_by: ""
 ---
