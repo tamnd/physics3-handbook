@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-12-lab-sodium.py in Vietnamese.
+'$\text{pixel } x$': '$\text{điểm ảnh } x$'
+'brightness': 'độ sáng'
+'D2': 'D2'
+'D1': 'D1'
+'$0.5$': '$0{,}5$'
+'(a)~sunlight on paper': '(a)~ánh sáng Mặt Trời trên giấy'
+'(b)~sodium lamp': '(b)~đèn natri'
+'Two graphs, simulated, of the light against the pixel x from 2160 to 2225, each with a smooth curve and dots at the whole pixels. (a) Sunlight on white paper: the curve stays near 1 and dips twice, close together, to about 0.72 near the pixel 2190 and to about 0.78 near 2194, with a few shallower dips around. (b) A low-pressure sodium lamp: on a dark background two bright peaks at the same pixels, the left one, D2, twice as tall as the right one, D1. A short tick above each line marks the pixel read in the record.': 'Hai đồ thị mô phỏng ánh sáng theo điểm ảnh x từ 2160 tới 2225, mỗi đồ thị có một đường cong trơn và các chấm tại các điểm ảnh nguyên. (a) Ánh sáng Mặt Trời trên giấy trắng: đường cong nằm gần 1 và lõm xuống hai lần, sát nhau, tới khoảng 0,72 gần điểm ảnh 2190 và tới khoảng 0,78 gần 2194, cùng vài chỗ lõm nông hơn xung quanh. (b) Đèn natri áp suất thấp: trên nền tối có hai đỉnh sáng tại cùng các điểm ảnh, đỉnh bên trái, D2, cao gấp đôi đỉnh bên phải, D1. Một vạch ngắn phía trên mỗi vạch phổ đánh dấu điểm ảnh đọc được trong bản ghi.'

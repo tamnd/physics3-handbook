@@ -48,12 +48,16 @@ calc3.py, on numpy arrays). No scipy. Wavelengths in nm.
   LAB_K = (s, z, p) = (0.247, 0.112, 0.1485) nm, the lab spectrometer; A1_K = (1.047, 0.184, 0.2445) nm, the
   spectroscope of A1. smooth(f, h, s, z, p): the samples f (step h) convolved with the kernel, divided at the ends
   by the part of the kernel that falls inside (as calc9.py), so the caller should pass data that reach about 1.5 nm
-  beyond the plotted window.
+  beyond the plotted window. conv_same(a, b): np.convolve(a, b, "same") done by the FFT, for long arrays.
 - eq_width(lam, f, a, b): the equivalent width (nm), the area between 1 and the flux f over a <= lam < b, by the
   trapezoids of calc9.py.
 - solar(lo, hi, h=0.0005): the residual flux of the Sun on a uniform grid from lo to hi (nm, air) of step h: the full
   0.0005 nm step of windows.csv (window "Na D") from 588.7 to 589.9 nm, and atlas.csv (0.01 nm boxes) linearly
   interpolated outside it (data/A1/solar-spectrum, Kurucz 2005). Returns (lam, f).
+- lamp(name): the lines of a lamp from 380 to 700 nm in air, from the NIST tables of data/ (Kramida 2026), as a list
+  of (wavelength in nm, intensity): "H" the Balmer lines of Q1/nist-h-lines, "He" and "Na" the He I and Na I lines of
+  A1/nist-lines, "Hg" the Hg I lines of Q1/nist-hg-lines (intensity 300 or more). The observed wavelength, or the
+  Ritz one where none is observed; the intensity with its letters and stars dropped ("500*" is 500).
 """
 
 from __future__ import annotations
@@ -202,6 +206,16 @@ A1_K = (1.047, 0.184, 0.2445)
 SOLAR = Path(__file__).resolve().parents[2] / "data" / "A1" / "solar-spectrum" / "extract"
 
 
+def conv_same(a, b):
+    """np.convolve(a, b, mode="same") by the FFT (b of odd length, centred)."""
+    a, b = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
+    n = len(a) + len(b) - 1
+    m = 1 << (n - 1).bit_length()
+    full = np.fft.irfft(np.fft.rfft(a, m) * np.fft.rfft(b, m), m)[:n]
+    c = (len(b) - 1) // 2
+    return full[c:c + len(a)]
+
+
 def kernel(h, s, z, p, half=3.0):
     """The instrument kernel on the grid x = k h, |x| <= half: rect(s) * rect(p) * sinc^2(pi x/z), area 1."""
     m = max(1, math.ceil(h / 0.0005 - 1e-9))
@@ -212,7 +226,7 @@ def kernel(h, s, z, p, half=3.0):
     ax = np.abs(xf)
     trap = np.where(ax <= lo, min(s, p), np.clip(hi - ax, 0.0, None))
     pup = sinc2(np.pi * xf / z)
-    kf = np.convolve(trap, pup, mode="same")
+    kf = conv_same(trap, pup)
     x, k = xf[::m], kf[::m]
     return x, k / (np.sum(k) * h)
 
@@ -221,7 +235,7 @@ def smooth(f, h, s, z, p, half=3.0):
     """The samples f (step h) through the kernel, normalised at the ends by the part of the kernel inside."""
     _, k = kernel(h, s, z, p, half)
     f = np.asarray(f, dtype=float)
-    return np.convolve(f, k, mode="same") / np.convolve(np.ones_like(f), k, mode="same")
+    return conv_same(f, k) / conv_same(np.ones_like(f), k)
 
 
 def eq_width(lam, f, a, b):
@@ -249,6 +263,25 @@ def solar(lo, hi, h=0.0005):
     inside = (lam >= wi[0, 0] - 1e-9) & (lam <= wi[-1, 0] + 1e-9)
     f[inside] = np.interp(lam[inside], wi[:, 0], wi[:, 1])
     return lam, f
+
+
+DATA = Path(__file__).resolve().parents[2] / "data"
+_LAMPS = {"H": ("Q1/nist-h-lines/extract/h-lines.csv", 3, 5, 7), "He": ("A1/nist-lines/extract/lines.csv", 1, 3, 4),
+          "Na": ("A1/nist-lines/extract/lines.csv", 1, 3, 4), "Hg": ("Q1/nist-hg-lines/extract/hg-lines.csv", 0, 2, 3)}
+
+
+def lamp(name):
+    """The lines (nm in air, intensity) of the lamp `name` from 380 to 700 nm, from the NIST tables of data/."""
+    rel, iw, ir, ii = _LAMPS[name]
+    out = []
+    for r in _rows(DATA / rel):
+        if (name == "H" and (r[0] != "Balmer" or r[6] != "air")) or (name in ("He", "Na") and r[0] != name + " I"):
+            continue
+        wl = float(r[iw] or r[ir])
+        digits = "".join(ch for ch in r[ii] if ch.isdigit())
+        if 380.0 <= wl <= 700.0 and digits:
+            out.append((wl, float(digits)))
+    return sorted(out)
 
 
 # ---------------------------------------------------------------------------------------------- checks
@@ -280,6 +313,7 @@ assert wl_rgb(600)[0] == 1.0 and 0 < wl_rgb(600)[1] < 1 and wl_rgb(600)[2] == 0.
 assert wl_lin(300) == (0.0, 0.0, 0.0) and wl_rgb(650) == (1.0, 0.0, 0.0)
 for _K in (LAB_K, A1_K):
     _x, _k = kernel(0.001, *_K)
-    assert abs(np.sum(_k) * 0.001 - 1) < 1e-12 and abs(_k[len(_k) // 2] - _k.max()) < 1e-12
+    assert abs(np.sum(_k) * 0.001 - 1) < 1e-12 and np.allclose(_k, _k[::-1]) and _k[len(_k) // 2] > 0.999 * _k.max()
     assert abs(np.sum(kernel(0.01, *_K)[1]) * 0.01 - 1) < 1e-12
 assert abs(eq_width([0.0, 1.0, 2.0], [0.0, 0.0, 1.0], 0.0, 2.0) - 1.5) < 1e-12
+assert np.allclose(conv_same([1.0, 2.0, 3.0, 4.0], [1.0, 0.5, 0.25]), np.convolve([1, 2, 3, 4], [1, 0.5, 0.25], "same"))

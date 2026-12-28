@@ -72,9 +72,9 @@ The D lines of the sample record:
 | light | line | pixel $x$ | $\lambda$ (nm) | NIST (nm) | difference (nm) |
 | --- | --- | --- | --- | --- | --- |
 | sunlight on paper | D2 | 2190.1 | $589.03 \pm 0.07$ | 588.995 | $+0.03$ |
-| sunlight on paper | D1 | 2193.7 | $589.55 \pm 0.07$ | 589.592 | $-0.04$ |
-| low-pressure lamp | D2 | 2189.8 | $588.98 \pm 0.07$ | 588.995 | $-0.01$ |
-| low-pressure lamp | D1 | 2194.2 | $589.62 \pm 0.07$ | 589.592 | $+0.03$ |
+| sunlight on paper | D1 | 2193.7 | $589.56 \pm 0.07$ | 589.592 | $-0.04$ |
+| low-pressure lamp | D2 | 2189.8 | $588.99 \pm 0.07$ | 588.995 | $-0.01$ |
+| low-pressure lamp | D1 | 2194.2 | $589.63 \pm 0.07$ | 589.592 | $+0.04$ |
 
 All four agree with NIST [@kramida2026] within their uncertainty. In sunlight the D lines lie 3.6 pixels apart, so they differ by $3.6 \times \qty{0.146}{nm} = \qty{0.53}{nm} \pm \qty{0.06}{nm}$. In the lamp they lie 4.4 pixels apart, $\qty{0.64}{nm} \pm \qty{0.06}{nm}$. Both agree with the true \qty{0.597}{nm} within about one standard deviation. So the two lines are split, and their distance is measured to 10 percent (@fig:grt-lab-sodium).
 
