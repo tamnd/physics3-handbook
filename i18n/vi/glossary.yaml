@@ -3662,6 +3662,15 @@ entries:
     vi: thời gian sống trung bình của hạt chuyển động
     home: R1
     source: university textbooks
+  - en: Lorentz transformation
+    vi: phép biến đổi Lorentz
+    home: R1
+    source: university textbooks
+  - en: boost
+    vi: phép chuyển hệ
+    home: R1
+    source: university textbooks
+    note: a Lorentz transformation between two frames in relative motion without rotation
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
