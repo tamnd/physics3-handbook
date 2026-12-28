@@ -1,7 +1,7 @@
 ---
 title: Lên và xuống một chiếc thang
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/05-qho-ladder.md
-source_hash: "00000000"
+source_hash: "4fbbb30d"
 translator: agent
 reviewed_by: ""
 ---

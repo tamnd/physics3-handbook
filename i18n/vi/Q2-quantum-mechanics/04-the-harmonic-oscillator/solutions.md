@@ -32,6 +32,36 @@ reviewed_by: ""
 3. Sau một phần tư chu kì, vị trí trung bình của nó ở chính giữa, sau một nửa thì nó ở bên trái, sau cả một chu kì thì nó trở lại. Với nửa chu kì và cả chu kì, ta còn biết cả hình dạng của mọi bó sóng: trước là ảnh gương, sau là chính nó lúc đầu. Sau một phần tư chu kì, hình dạng có thể khác.
 :::
 
+::: answer chk:qho-ladder
+1. $\hat{a}^\dagger\hat{a}\,\psi_5 = 5\,\psi_5$ và $\hat{a}\,\hat{a}^\dagger\,\psi_5 = 6\,\psi_5$. Trạng thái vẫn thế, chỉ con số đứng trước là tuỳ vào thứ tự.
+2. Hãy đi xuống từ $2\hbar\omega$. Các bậc tiếp theo ở $\hbar\omega$ và ở 0, mà 0 thì nhỏ hơn $\frac12\hbar\omega$. Vậy chiếc thang phải hết trước đó. Nhưng nó chỉ có thể hết ở một trạng thái có $\hat{a}\,\psi = 0$, và trạng thái này có năng lượng $\frac12\hbar\omega$. Từ đó, không một số nguyên bậc nào dẫn đến $2\hbar\omega$.
+3. Đạo hàm của $\sqrt2\,\xi\psi_0$ là $\sqrt2\,(1 - \xi^2)\,\psi_0$. Cộng thêm $\xi$ nhân với $\psi_1$, tức là $\sqrt2\,\xi^2\psi_0$. Tổng là $\sqrt2\,\psi_0$, và với thừa số $1/\sqrt2$ ta được $\hat{a}\,\psi_1 = \psi_0$. Công thức nói $\sqrt1\;\psi_0$.
+:::
+
+::: answer chk:qho-means
+1. $1{,}58^2 = 2{,}5$, nên $n + \frac12 = \frac52$ và $n = 2$. Tích của hai độ tản mạn là $\frac52\hbar$, nên $\Delta p = 1{,}58\,\hbar/x_0$.
+2. Tích phân thứ nhất là $\frac{x_0}{\sqrt2}\sqrt4 = \sqrt2\,x_0$. Tích phân thứ hai bằng không, vì $x$ chỉ dẫn đến các trạng thái kề bên.
+3. Năng lượng của trạng thái thấp nhất là $\qty{0.135}{eV}$. Một nửa của nó, $\qty{0.067}{eV}$, là năng lượng của chuyển động, nửa kia là năng lượng của lò xo.
+:::
+
+::: answer chk:qho-coherent
+1. $\bar{n} = d^2/(2x_0^2) = 2$. Xác suất của $n = 0$ là $e^{-2} = 0{,}135$.
+2. Lúc đi qua điểm giữa, tại $x = 0$. Ở đó động lượng lớn nhất, và động lượng lớn nghĩa là bước sóng ngắn.
+3. $\hbar\omega\,\bar{n} = \hbar\omega\,d^2/(2x_0^2)$. Với $x_0^2 = \hbar/(m\omega)$, đó là $\frac12m\omega^2d^2$, năng lượng của một quả bóng được thả ra ở $d$. Phần còn lại là $\frac12\hbar\omega$.
+:::
+
+::: answer chk:qho-molecules
+1. Mỗi bậc thấp hơn bậc trước $\qty{20}{cm^{-1}}$, nên $2\chi\,\hbar\omega = 20$. Bậc thứ nhất là $\hbar\omega$ bớt đi 20, nên $\hbar\omega = \qty{1020}{cm^{-1}}$ và $\chi = 20/2040 = 0{,}0098$. Các bậc xuống đến không ở gần $n + 1 = 1/(2\chi) = 51$, vậy có khoảng 50 bậc.
+2. Độ sâu do điện tích của các electron và của hai hạt nhân quyết định, mà nơtron thì không có điện tích. Nhưng phân tử xuất phát từ mức thấp nhất của nó. Ở phân tử nặng, mức này nằm thấp hơn, nên cần nhiều năng lượng hơn để phá vỡ nó.
+3. Một cái giếng như thế có $b$ âm. Vậy $\langle x\rangle$ âm, và $n$ càng lớn thì nó càng âm. Vị trí trung bình lại dời về phía thoải.
+:::
+
+::: answer chk:qho-lab
+1. Theo @eq:qho-shrink, bậc là $\hbar\omega\,[1 - 2\chi\,(n + 1)]$. Vậy đường thẳng đạt giá trị $\hbar\omega$ tại $n + 1 = 0$. Nếu bạn vẽ theo $n$ thì độ dốc vẫn thế, nhưng tại $n = 0$ bạn đọc được bậc thứ nhất, $\qty{2143}{cm^{-1}}$, chứ không phải $\hbar\omega$.
+2. Hai lò xo kéo cùng một chai, nên lực của chúng cộng lại, và các độ cứng cũng vậy. $\omega^2$ là độ cứng chia cho khối lượng. Bản thân các tần số thì không cộng được.
+3. Hai khối lượng phải có đúng tỉ số. Với cacbon monoxit, tỉ số là 12 với 16, chẳng hạn 0,75 lít và 1 lít. Với hiđrô clorua, nó là 1 với 35. Ngay cả nửa lít và một xô đầy 10 lít cũng chỉ có tỉ số 1 với 20. Ở đó, vật nặng gần như đứng yên.
+:::
+
 ## Cực tiểu là một lò xo
 
 ::: answer exr:qho-gases
@@ -170,4 +200,94 @@ $$ \langle x\rangle = x_0\cos\omega t\int\xi\,\psi_0\psi_1\,\mathrm{d}x = \sqrt2
 
 ::: solution exr:qho-warm
 (a) Bậc năng lượng là $\qty{0.2657}{eV}$, bằng 10,28 lần $\qty{0.02585}{eV}$. (b) $\ln 100 = 4{,}605$, nên $k_\mathrm{B}T = 0{,}2657/4{,}605 = \qty{0.0577}{eV}$. (c) Bậc năng lượng là $\qty{0.0265}{eV}$. Với thừa số $q$, số phân tử ở các mức tỉ lệ với $1$, $q$, $q^2$ và cứ thế. Tổng của chúng là $1/(1 - q)$, nên mức thấp nhất chứa phần $1 - q$. (d) Trong iot, nhiều phân tử xuất phát từ $n = 1$, 2 hoặc 3, và các bậc của chúng nhỏ hơn một chút. Nhưng hai nguyên tử của nó giống nhau, như ở nitơ, và ánh sáng hồng ngoại không lay chuyển được chúng. Người ta thấy dao động của iot bằng những cách khác, chẳng hạn trong màu của hơi iot màu tím.
+:::
+
+## Chiếc thang
+
+::: answer exr:qho-rungs
+(a) $3\,\psi_8$ và $4\,\psi_{16}$. (b) $\sqrt6\,\psi_1$ và không. (c) $4\,\psi_4$ và $5\,\psi_4$. Hiệu là $\psi_4$, đúng như phải có. (d) 13 bậc, và thừa số là $\sqrt{13} = 3{,}6$.
+:::
+
+::: solution exr:qho-rungs
+(b) Bước thứ nhất cho $\sqrt3\,\psi_2$, bước thứ hai cho $\sqrt3\sqrt2\,\psi_1$. Ở trường hợp kia, hai bước dẫn từ $\psi_2$ đến $\sqrt2\,\psi_0$. Bước thứ ba cho số không, vì $\hat{a}\,\psi_0 = 0$. (d) $\frac{27}{2} = 13 + \frac12$.
+:::
+
+::: answer exr:qho-order
+(a) Xem lời giải. Với $\psi_0$, nó cho $\hbar\omega\,(1 - \frac12)\,\psi_0$. (b) $\hat{a}\hat{a} + \hat{a}\hat{a}^\dagger + \hat{a}^\dagger\hat{a} + \hat{a}^\dagger\hat{a}^\dagger$. (c) Chỉ hai số hạng ở giữa, và $\langle x^2\rangle = \frac12x_0^2\,(2n + 1)$. (d) Xem lời giải.
+:::
+
+::: solution exr:qho-order
+(a) Thay $\hat{a}^\dagger\hat{a} = \hat{a}\,\hat{a}^\dagger - 1$ vào @eq:qho-hamiltonian. Tích theo thứ tự mới lớn hơn 1, nên phải bớt đi $\frac12$. (c) $\hat{a}\hat{a}$ đưa xuống hai bậc và $\hat{a}^\dagger\hat{a}^\dagger$ đưa lên hai bậc. Kết quả không chồng phủ lên $\psi_n$. Hai số hạng ở giữa cho $n + 1$ và $n$. (d) Hãy đưa $\hat{a}$ sang phải, mỗi lần một chỗ. $\hat{a}\,\hat{a}^\dagger\hat{a}^\dagger = (\hat{a}^\dagger\hat{a} + 1)\,\hat{a}^\dagger = \hat{a}^\dagger\,(\hat{a}\,\hat{a}^\dagger) + \hat{a}^\dagger = \hat{a}^\dagger\,(\hat{a}^\dagger\hat{a} + 1) + \hat{a}^\dagger$. Đó là $(\hat{a}^\dagger)^2\,\hat{a} + 2\hat{a}^\dagger$. Mỗi lần $\hat{a}$ vượt qua một $\hat{a}^\dagger$, nó để lại một số hạng, giống như đạo hàm của $\xi^2$ là $2\xi$.
+:::
+
+## Giá trị kì vọng và ánh sáng
+
+::: answer exr:qho-shake
+(a) $\qty{12.3}{pm}$. (b) $\qty{8.7}{pm}$, tức là 12 % của liên kết, và $\qty{15.1}{pm}$, tức là 20 %. (c) $\qty{7.2}{km/s}$. (d) Xem lời giải.
+:::
+
+::: solution exr:qho-shake
+(a) $\omega = 2\pi c/\lambda = \qty{8.29e14}{s^{-1}}$ và $\mu = \qty{8.37e-28}{kg}$, rồi $x_0 = \sqrt{\hbar/(\mu\omega)}$. (b) Các độ tản mạn là $x_0\sqrt{1/2}$ và $x_0\sqrt{3/2}$. (c) $\Delta p = \hbar/(\sqrt2\,x_0) = \qty{6.05e-24}{kg.m/s}$. Chia cho $\mu$. (d) Với $\omega = \sqrt{k/\mu}$, độ dài là $x_0 = \hbar^{1/2}/(k\mu)^{1/4}$. Lò xo của hiđrô mềm hơn 3,3 lần, và khối lượng rút gọn của nó nhỏ hơn 13,6 lần. Gộp lại là 45 lần, và căn bậc bốn của 45 là 2,6. Vậy cả hai cùng góp phần, nhưng khối lượng nhỏ góp nhiều hơn.
+:::
+
+::: answer exr:qho-crooked
+(a) $x^2\,\psi_0 = \frac12x_0^2\,(\psi_0 + \sqrt2\,\psi_2)$. (b) Từ 0 lên 2. (c) Xem lời giải. (d) $cx_0 = 0{,}088$. Cái giếng cũng không phải là một parabol.
+:::
+
+::: solution exr:qho-crooked
+(a) Đó là công thức của @ex:qho-x4 với $n = 0$. (c) Thừa số của $\psi_1$ trong $x\,\psi_0$ là $x_0/\sqrt2$. Thừa số của $\psi_2$ trong $cx^2\,\psi_0$ là $cx_0^2/\sqrt2$. Thương của chúng là $cx_0$, và bình phương của nó là $c^2x_0^2$. (d) $1/\sqrt{130} = 0{,}088$. Trong một cái giếng thật, các trạng thái không đúng hẳn là các $\psi_n$ của lò xo. Trạng thái "2" thật có chứa một chút $\psi_1$, nên ngay cả một lực đẩy thẳng cũng dẫn đến nó. Hai hiệu ứng này cỡ bằng nhau, và chúng có thể giúp nhau hoặc cản nhau.
+:::
+
+## Trạng thái biết dao động
+
+::: answer exr:qho-weights
+(a) 0,205 chia cho 0,082 là 2,5, nên $\bar{n} = 2{,}5$. (b) Quy luật cho 0,257 và 0,214, đúng như hình vẽ. (c) $d = \sqrt5\,x_0 = \qty{36}{nm}$. (d) $\bar{n} = 10$. Ngọn đồi dời đến 10 và rộng gấp đôi, còn cột ở 0 hầu như biến mất.
+:::
+
+::: solution exr:qho-weights
+(a) Theo @eq:qho-poisson, mỗi cột bằng cột đứng trước nhân với $\bar{n}/n$. Vậy cột 1 bằng $\bar{n}$ lần cột 0. (b) $0{,}205 \times 2{,}5/2 = 0{,}256$ và $0{,}256 \times 2{,}5/3 = 0{,}214$. (c) Dời cái bẫy hay dời sóng thì cũng là một chuyện, nếu nhìn từ cái bẫy. Từ @eq:qho-mean-n, $d = \sqrt{2\bar{n}}\,x_0$. (d) $\bar{n}$ tỉ lệ với $d^2$. Độ tản mạn là $\sqrt{\bar{n}}$, nên nó tăng từ 1,6 lên 3,2. Xác suất của trạng thái thấp nhất giảm từ 0,08 xuống $e^{-10} = 5 \times 10^{-5}$.
+:::
+
+::: hint exr:qho-breathing
+$x^2\,\psi_n$ chỉ chứa $\psi_{n-2}$, $\psi_n$ và $\psi_{n+2}$. Ở câu (c), hãy nhìn phần có $\psi_n$. Thừa số của nó là $(n + \frac12)\,x_0^2$, tức là $E_n/(m\omega^2)$.
+:::
+
+::: answer exr:qho-breathing
+(a), (b), (c) Xem lời giải. (d) $(\Delta x)^2 = s^2 + \bigl(\frac{\hbar t}{2ms}\bigr)^2$. (e) $\qty{22}{nm}$, sau một phần tư chu kì.
+:::
+
+::: solution exr:qho-breathing
+(a) Trong tích phân của $\Psi^*x^2\Psi$, chỉ những cặp có cùng $n$ hoặc có hai số hơn kém nhau 2 là khác không. Một cặp gồm $n$ và $n + 2$ mang thừa số $e^{\pm2i\omega t}$. (b) Hàm sóng lúc đầu là thực thì các $c_n$ là thực. Vậy mỗi cặp cùng với cặp đối xứng của nó cho một số thực nhân với $\cos2\omega t$, và không có sin. (c) Phần không đổi đến từ các cặp có cùng $n$. Nó là $A = \sum c_n^2\,(n + \frac12)\,x_0^2$. Với $x_0^2 = \hbar\omega/(m\omega^2)$, đó là năng lượng trung bình chia cho $m\omega^2$. Năng lượng trung bình thì ta biết từ lúc đầu: $E = \frac12m\omega^2s^2 + \hbar^2/(8ms^2)$, vì một hàm Gauss có $\Delta p = \hbar/(2s)$. Vậy
+$$ A = \frac{E}{m\omega^2} = \tfrac12\Bigl(s^2 + \frac{\hbar^2}{4m^2\omega^2s^2}\Bigr) . $$
+Lúc đầu, $A + B = s^2$. Với $\cos2\omega t = \cos^2\omega t - \sin^2\omega t$, kết quả là $(A + B)\cos^2\omega t + (A - B)\sin^2\omega t$, và $A - B = 2A - s^2$ là số hạng thứ hai của @eq:qho-breathing. Tâm vẫn ở 0, nên $\langle x^2\rangle = (\Delta x)^2$. (d) Khi $\omega t$ nhỏ, cosin bằng 1 và sin bằng $\omega t$, và $\omega$ biến mất. Bó sóng tự do loe ra mãi không dừng. (e) Sau một phần tư chu kì, độ tản mạn là $\hbar/(2m\omega s) = x_0^2/(2s)$. Với $s = \frac12x_0/\sqrt2$, đó là $\sqrt2\,x_0$, gấp đôi độ tản mạn của trạng thái thấp nhất.
+:::
+
+## Phân tử thật
+
+::: answer exr:qho-oxygen
+(a) $\qty{7.200}{u}$ và 0,97584. (b) $\qty{2092.1}{cm^{-1}}$. (c) Oxi, nhưng chỉ hơn một chút: 51 so với $\qty{47}{cm^{-1}}$.
+:::
+
+::: solution exr:qho-oxygen
+(a) $12 \times 17{,}999/29{,}999 = 7{,}200$, và $\sqrt{6{,}856/7{,}200} = 0{,}9758$. (b) $2169{,}81 \times 0{,}97584 = 2117{,}39$, và $13{,}288 \times 0{,}97584^2 = 12{,}654$. Bậc là $2117{,}39 - 2 \times 12{,}654$. (c) Nguyên tử nhẹ chuyển động nhiều hơn, nên ở đó một nơtron có ảnh hưởng lớn hơn. $1/\mu$ là tổng của $1/m$ của hai nguyên tử. Một nơtron lấy đi 0,0064 từ $1/12$, còn hai nơtron lấy đi 0,0070 từ $1/16$.
+:::
+
+::: answer exr:qho-chloride
+(a) $\qty{52}{cm^{-1}}$. (b) $\qty{2990}{cm^{-1}}$ và 0,0174. (c) $\qty{5.33}{eV}$. (d) Xem lời giải.
+:::
+
+::: solution exr:qho-chloride
+(a) Hai lần dải thứ nhất là $\qty{5772}{cm^{-1}}$. Dải thứ hai thấp hơn 104, và đó là $2\chi\,\hbar\omega$. (b) Bậc thứ nhất là $\hbar\omega - 2\chi\,\hbar\omega$, nên $\hbar\omega = 2886 + 104$. (c) $2990/(4 \times 0{,}0174) = \qty{4.30e4}{cm^{-1}}$. (d) Giá trị này lớn hơn 15 %. Đường thẳng của các bậc xuống đến không ở gần $n + 1 = 29$, mà bạn chỉ có hai điểm của nó, tại 1 và 2. Trong @lab:qho-molecule, số liệu lên đến 10 trong số 82. Ở cả hai trường hợp, phần lớn đường thẳng là phỏng đoán. Ở gần đỉnh, giếng thật lệch khỏi mô hình theo hướng nào thì mỗi phân tử một khác. Kết quả khớp tốt với cacbon monoxit một phần là nhờ may.
+:::
+
+::: hint exr:qho-area
+Mỗi bậc là một dải có bề rộng 1. Hãy đặt nó vào giữa $n + \frac12$ và $n + \frac32$ trên trục, với điểm giữa tại $n + 1$.
+:::
+
+::: answer exr:qho-area
+(a) Mỗi bậc bắt đầu ở chỗ bậc trước kết thúc. (b), (c) Xem lời giải. Dải ở bên trái là năng lượng điểm không. (d) Chúng nhỏ hơn đường thẳng nói.
+:::
+
+::: solution exr:qho-area
+(b) Đường thẳng bắt đầu ở độ cao $\hbar\omega$ và xuống đến không tại $n + 1 = 1/(2\chi)$. Diện tích là $\frac12 \times \hbar\omega \times 1/(2\chi) = \hbar\omega/(4\chi) = D$. (c) Các dải có điểm giữa tại 1, 2, 3 và cứ thế. Dải đầu tiên bắt đầu ở $\frac12$. Với một đường thẳng, mỗi dải có diện tích đúng bằng diện tích ở dưới đường. Vậy thiếu mất phần từ 0 đến $\frac12$. Diện tích của nó là $\frac12\hbar\omega - \frac14\chi\hbar\omega$. Theo @eq:qho-anharmonic, đó là $E_0$. Vậy tam giác được tính từ đáy giếng, còn tổng của các bậc được tính từ trạng thái thấp nhất. (d) Diện tích dưới các bậc thật nhỏ hơn. Những bậc đầu nằm trên đường thẳng, nên những bậc sau phải nằm dưới nó, ít ra là tính trung bình.
 :::
