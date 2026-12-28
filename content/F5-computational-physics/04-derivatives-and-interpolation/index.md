@@ -14,7 +14,7 @@ Which number is the speed at 50 m? The first is a mean over the 10 m before the 
 
 The same conflict appears with no measurement at all. Take a function that the computer evaluates to 16 digits, and shrink the step of a difference quotient. At first the quotient gets better, and then it gets worse, because the computed values are rounded. So the chapter asks two questions. How do you get a velocity from positions sampled 100 times a second? And why does the answer get worse with a smaller step?
 
-The chapter builds the tools in order. @sec:drv-differences forms the forward, backward and central differences and finds their errors from Taylor's theorem. @sec:drv-best-step adds round-off and finds the step that makes the total error smallest. @sec:drv-richardson combines several steps to cancel the leading error, and estimates the order of a method from its results. The second half of the chapter fits curves through tabulated points and takes derivatives of noisy data. Its lab measures a velocity with the sensors of a phone.
+The chapter builds the tools in order. @sec:drv-differences forms the forward, backward and central differences and finds their errors from Taylor's theorem. @sec:drv-best-step adds round-off and finds the step that makes the total error smallest. @sec:drv-richardson combines several steps to cancel the leading error, and estimates the order of a method from its results. @sec:drv-interpolation puts polynomials and splines through tabulated points, and asks where Bolt was fastest. @sec:drv-noisy-data takes derivatives of noisy data and chooses the step from the noise. The lab of @sec:drv-phone-lab finds a velocity from the accelerometer of a phone.
 
 ## Goals
 
