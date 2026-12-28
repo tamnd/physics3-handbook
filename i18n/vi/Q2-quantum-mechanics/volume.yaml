@@ -1,5 +1,5 @@
 source: content/Q2-quantum-mechanics/volume.yaml
-source_hash: "c6fbb4dd"
+source_hash: "a91d80f5"
 translator: agent
 reviewed_by: ""
 code: Q2
@@ -21,7 +21,7 @@ chapters:
   - 04-the-harmonic-oscillator
   - 05-the-formalism
   - 06-commutators-and-uncertainty
-  - 07-angular-momentum
+  - 07-three-dimensions-and-angular-momentum
   - 08-the-hydrogen-atom
   - 09-spin-one-half
   - 10-identical-particles
