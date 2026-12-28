@@ -78,5 +78,5 @@ def differentiator(a, b):
     lo = math.log10(F_0 / 1000 * 1.0001)
     f.curve(lambda x: math.log10(g_dif(10 ** x)), lo, 5, n=300, color="ink")
     b.label(f(-0.9, 2), r"\mathrm{integrator}", pos="above right", size="footnotesize", gap=3, color="accent")
-    b.label(f(5, 2), r"\mathrm{differentiator}", pos="above left", size="footnotesize", gap=3)
+    b.label(f(3.1, 0.45), r"\mathrm{differentiator}", pos="right", size="footnotesize", gap=3)
     b.caption = "the size of the gain"
