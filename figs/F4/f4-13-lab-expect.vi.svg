@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="166.52pt" viewBox="0 0 376.53 166.52">
 <!-- figure f4-13-lab-expect from figs/F4/f4-13-lab-expect.py, function expect; fig:var-lab-expect -->
-<metadata id="m3-figure">{"name": "f4-13-lab-expect", "source": "figs/F4/f4-13-lab-expect.py", "function": "expect", "labels": ["fig:var-lab-expect"], "sha256": "d84eaff5b4b784515d8692ba388e4c4b77b9c08ca84beed15a0e4e9a0aa1d718", "sidecar": "a7b22f09ab484a36ebfd7c36fc26af944cf161afc0d8ec473c1bfb2c0cc88833", "alt": "(a) A graph of the distance along the table against the time for the two rolling marbles. The ramp marble moves ahead at first while the cycloid marble drops; the cycloid marble passes it at 0.225 seconds, 7 centimetres from the start, and reaches the end, 80 centimetres along, at 0.603 seconds, against 0.756 for the ramp. (b) Five dots for each track: those of the cycloid lie near 0.62 seconds and those of the ramp near 0.78. A solid line under each group marks the rolling time and a dashed line lower down the sliding time."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-lab-expect", "source": "figs/F4/f4-13-lab-expect.py", "function": "expect", "labels": ["fig:var-lab-expect"], "sha256": "d6e85b27ceb42e1373ae7f2cea681b117e264ea9070b4fa13af6d34023d567e9", "sidecar": "a7b22f09ab484a36ebfd7c36fc26af944cf161afc0d8ec473c1bfb2c0cc88833", "alt": "(a) A graph of the distance along the table against the time for the two rolling marbles. The ramp marble moves ahead at first while the cycloid marble drops; the cycloid marble passes it at 0.225 seconds, 7 centimetres from the start, and reaches the end, 80 centimetres along, at 0.603 seconds, against 0.756 for the ramp. (b) Five dots for each track: those of the cycloid lie near 0.62 seconds and those of the ramp near 0.78. A solid line under each group marks the rolling time and a dashed line lower down the sliding time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -268,17 +268,17 @@
 <use xlink:href="#glyph-1-2" x="42.503" y="13.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="111.022" y="95.925"/>
-<use xlink:href="#glyph-2-3" x="118.085" y="95.925"/>
-<use xlink:href="#glyph-2-4" x="122.171" y="95.925"/>
-<use xlink:href="#glyph-2-5" x="127.017" y="95.925"/>
+<use xlink:href="#glyph-2-2" x="75.888" y="124.784"/>
+<use xlink:href="#glyph-2-3" x="82.951" y="124.784"/>
+<use xlink:href="#glyph-2-4" x="87.037" y="124.784"/>
+<use xlink:href="#glyph-2-5" x="91.883" y="124.784"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="133.722" y="95.925"/>
-<use xlink:href="#glyph-2-7" x="136.547" y="95.925"/>
-<use xlink:href="#glyph-2-8" x="141.357" y="95.925"/>
-<use xlink:href="#glyph-2-4" x="145.443" y="95.925"/>
-<use xlink:href="#glyph-2-5" x="150.289" y="95.925"/>
+<use xlink:href="#glyph-2-6" x="98.588" y="124.784"/>
+<use xlink:href="#glyph-2-7" x="101.414" y="124.784"/>
+<use xlink:href="#glyph-2-8" x="106.224" y="124.784"/>
+<use xlink:href="#glyph-2-4" x="110.309" y="124.784"/>
+<use xlink:href="#glyph-2-5" x="115.155" y="124.784"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-1" x="59.089" y="81.93"/>
