@@ -1,7 +1,7 @@
 ---
 title: Những cái giếng làm bằng tinh thể
 source: content/Q2-quantum-mechanics/02-stationary-states/08-sst-quantum-wells.md
-source_hash: "80067f7d"
+source_hash: "ddbbb941"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Với vách cứng, ta được $\qty{56.1}{meV}$, gần gấp đôi. Các đuô
 
 : Các vạch của hai lớp, tính bằng meV: tính theo @eq:sst-photon và đo bởi Dingle và các cộng sự [@dingle1974]. Các giá trị đo được đọc từ một bản vẽ lại của hình, chính xác đến khoảng $\qty{2}{meV}$. {#tbl:sst-dingle}
 
-::: figure fig:sst-dingle-model {fig=q2-02-dingle-model width=0.9}
+::: figure fig:sst-dingle-model {fig=q2-02-dingle-model width=1}
 Các vạch đo được (chấm) và các vạch tính được (gạch ngắn) của hai lớp, kể từ vạch thứ nhất của mỗi lớp.
 :::
 

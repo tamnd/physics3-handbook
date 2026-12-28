@@ -60,28 +60,28 @@ The function `Below` of the example `wells` does this. `Level` then finds the le
 // Below counts the levels below the energy e. The list u holds the potential
 // at the inner points of the grid, and eps is hbar^2/(2 m h^2).
 func Below(e float64, u []float64, eps float64) int {
-	n, last, psi := 0, 0.0, 1.0
-	for _, uj := range u {
-		next := (2+(uj-e)/eps)*psi - last // one step of the recurrence
-		if (next < 0) != (psi < 0) {
-			n++ // a node between two points
-		}
-		last, psi = psi, next
-	}
-	return n
+    n, last, psi := 0, 0.0, 1.0
+    for _, uj := range u {
+        next := (2+(uj-e)/eps)*psi - last // one step of the recurrence
+        if (next < 0) != (psi < 0) {
+            n++ // a node between two points
+        }
+        last, psi = psi, next
+    }
+    return n
 }
 
 // Level finds the level number n between the energies lo and hi.
 func Level(n int, u []float64, eps, lo, hi float64) float64 {
-	for i := 0; i < 60; i++ {
-		mid := (lo + hi) / 2
-		if Below(mid, u, eps) >= n {
-			hi = mid
-		} else {
-			lo = mid
-		}
-	}
-	return lo
+    for i := 0; i < 60; i++ {
+        mid := (lo + hi) / 2
+        if Below(mid, u, eps) >= n {
+            hi = mid
+        } else {
+            lo = mid
+        }
+    }
+    return lo
 }
 ```
 
@@ -97,7 +97,7 @@ With 20 points on each wavelength the error is 0.8 percent. The square is the us
 
 *The far walls.* The grid must end somewhere, and there $\psi = 0$. That is a hard wall that the real well does not have. Put it several tail lengths $1/\kappa$ away from the edge of the well. Then move it farther out and see if the digits change.
 
-*The edges.* If the potential jumps at a grid point, which value do you put there? @tbl:sst-grid shows it for the well of $\qty{0.5}{nm}$ and $\qty{10}{eV}$. When the point at the edge gets the full $\qty{10}{eV}$, the well is too narrow by a part of a step, and the levels are too high. This error falls only in proportion to $h$. When the point gets the mean of both sides, $\qty{5}{eV}$, the error falls with $h^2$ again.
+*The edges.* If the potential jumps at a grid point, which value do you put there? @tbl:sst-grid shows it for the well of $\qty{0.5}{nm}$ and $\qty{10}{eV}$. When the point at the edge gets the full $\qty{10}{eV}$, the well is too narrow by a part of a step, and the levels are too high. This error falls only in proportion to $h$. When the point gets the mean of both sides, $\qty{5}{eV}$, the error falls with $h^2$ again (@fig:sst-grid-error).
 
 | Step $h$ (nm) | $E_1$, edge at 10 eV | $E_1$, edge at 5 eV | $E_3$, edge at 5 eV |
 | --- | --- | --- | --- |

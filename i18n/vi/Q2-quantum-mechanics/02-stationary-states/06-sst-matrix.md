@@ -1,7 +1,7 @@
 ---
 title: Giếng nào cũng giải được bằng ma trận
 source: content/Q2-quantum-mechanics/02-stationary-states/06-sst-matrix.md
-source_hash: "b83d8211"
+source_hash: "88dcfe9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,28 +64,28 @@ Hàm `Below` trong ví dụ `wells` làm việc này. Hàm `Level` thì tìm m�
 // Below counts the levels below the energy e. The list u holds the potential
 // at the inner points of the grid, and eps is hbar^2/(2 m h^2).
 func Below(e float64, u []float64, eps float64) int {
-	n, last, psi := 0, 0.0, 1.0
-	for _, uj := range u {
-		next := (2+(uj-e)/eps)*psi - last // one step of the recurrence
-		if (next < 0) != (psi < 0) {
-			n++ // a node between two points
-		}
-		last, psi = psi, next
-	}
-	return n
+    n, last, psi := 0, 0.0, 1.0
+    for _, uj := range u {
+        next := (2+(uj-e)/eps)*psi - last // one step of the recurrence
+        if (next < 0) != (psi < 0) {
+            n++ // a node between two points
+        }
+        last, psi = psi, next
+    }
+    return n
 }
 
 // Level finds the level number n between the energies lo and hi.
 func Level(n int, u []float64, eps, lo, hi float64) float64 {
-	for i := 0; i < 60; i++ {
-		mid := (lo + hi) / 2
-		if Below(mid, u, eps) >= n {
-			hi = mid
-		} else {
-			lo = mid
-		}
-	}
-	return lo
+    for i := 0; i < 60; i++ {
+        mid := (lo + hi) / 2
+        if Below(mid, u, eps) >= n {
+            hi = mid
+        } else {
+            lo = mid
+        }
+    }
+    return lo
 }
 ```
 
@@ -101,7 +101,7 @@ Với 20 điểm trên mỗi bước sóng, sai số là 0,8 phần trăm. Phầ
 
 *Hai vách ở xa.* Lưới phải kết thúc ở đâu đó, và ở đó $\psi = 0$. Đó là một vách cứng mà giếng thật không có. Hãy đặt nó cách mép giếng vài lần độ dài đuôi $1/\kappa$. Rồi dời nó ra xa hơn và xem các chữ số có thay đổi không.
 
-*Mép giếng.* Nếu thế năng nhảy đúng tại một điểm của lưới, bạn đặt giá trị nào vào điểm ấy? @tbl:sst-grid cho thấy điều đó với giếng $\qty{0.5}{nm}$, $\qty{10}{eV}$. Khi điểm ở mép nhận trọn $\qty{10}{eV}$, giếng bị hẹp đi một phần của bước lưới, và các mức cao hơn giá trị đúng. Sai số này chỉ giảm tỉ lệ với $h$. Khi điểm ấy nhận trung bình của hai bên, $\qty{5}{eV}$, sai số lại giảm theo $h^2$.
+*Mép giếng.* Nếu thế năng nhảy đúng tại một điểm của lưới, bạn đặt giá trị nào vào điểm ấy? @tbl:sst-grid cho thấy điều đó với giếng $\qty{0.5}{nm}$, $\qty{10}{eV}$. Khi điểm ở mép nhận trọn $\qty{10}{eV}$, giếng bị hẹp đi một phần của bước lưới, và các mức cao hơn giá trị đúng. Sai số này chỉ giảm tỉ lệ với $h$. Khi điểm ấy nhận trung bình của hai bên, $\qty{5}{eV}$, sai số lại giảm theo $h^2$ (@fig:sst-grid-error).
 
 | Bước $h$ (nm) | $E_1$, mép ở 10 eV | $E_1$, mép ở 5 eV | $E_3$, mép ở 5 eV |
 | --- | --- | --- | --- |

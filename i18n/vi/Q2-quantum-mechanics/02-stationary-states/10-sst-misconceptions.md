@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/02-stationary-states/10-sst-misconceptions.md
-source_hash: "af7c9a44"
+source_hash: "e3c11841"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Mật độ đứng yên, còn hạt thì không. Ở trạng thái thấp nhấ
 :::
 
 ::: misconception mis:sst-sum-solves (Tổng của hai trạng thái dừng cũng là một trạng thái dừng)
-Tổng của hai nghiệm thoả mãn phương trình Schrödinger có chứa thời gian. Nó không thoả mãn phương trình Schrödinger dừng, vì mỗi phần có $E$ riêng, và không có một con số nào hợp với cả hai. Bạn thấy ngay chỗ khác nhau: mật độ của tổng thì chuyển động (@fig:sst-slosh). Chỉ khi hai trạng thái có cùng năng lượng thì tổng mới là trạng thái dừng.
+Tổng của hai nghiệm thoả mãn phương trình Schrödinger có chứa thời gian. Nó không thoả mãn phương trình Schrödinger dừng, vì mỗi phần có $E$ riêng, và không có một con số nào hợp với cả hai. Bạn thấy ngay chỗ khác nhau: mật độ của tổng thì chuyển động (@sec:sst-motion, @fig:sst-slosh). Chỉ khi hai trạng thái có cùng năng lượng thì tổng mới là trạng thái dừng.
 :::
 
 ::: misconception mis:sst-mean-measured (Phép đo năng lượng cho ra năng lượng trung bình)
@@ -21,7 +21,7 @@ Nó cho ra một trong các mức. Tổng của hai trạng thái thấp nhất 
 :::
 
 ::: misconception mis:sst-infinitely-many (Một giếng hữu hạn có vô số trạng thái liên kết)
-Điều đó đúng với vách cứng. Một giếng vuông có độ sâu hữu hạn thì có một số hữu hạn trạng thái, và bạn đếm được chúng từ một con số, $z_0$, trước khi giải bất cứ điều gì (@eq:sst-count). Giếng $\qty{10}{eV}$, $\qty{0.5}{nm}$ có ba trạng thái. Ở phía trên miệng giếng, electron được tự do đi xa.
+Điều đó đúng với vách cứng. Một giếng vuông có độ sâu hữu hạn thì có một số hữu hạn trạng thái, và bạn đếm được chúng từ một con số, $z_0$, trước khi giải bất cứ điều gì (@sec:sst-finite-well, @eq:sst-count). Giếng $\qty{10}{eV}$, $\qty{0.5}{nm}$ có ba trạng thái. Ở phía trên miệng giếng, electron được tự do đi xa.
 :::
 
 ::: misconception mis:sst-one-of-two (Trong giếng đôi, hạt ở trong một giếng, và thỉnh thoảng nhảy sang giếng kia)
@@ -33,5 +33,5 @@ Trong các hình vẽ, trạng thái cao hơn được đặt ở độ cao bằ
 :::
 
 ::: misconception mis:sst-ground-zero (Trạng thái thấp nhất có năng lượng bằng không)
-Với năng lượng bằng đáy giếng, đường cong sẽ không uốn trong giếng. Ở đó nó là một đường thẳng, và không đường thẳng nào có thể kết thúc ở không, hay chuyển thành một cái đuôi giảm dần, ở cả hai bên. Vậy trong mọi giếng, mức thấp nhất nằm trên đáy. Năng lượng tính từ bên ngoài là chuyện khác. Trong một giếng có $U = 0$ ở bên ngoài, mọi trạng thái liên kết có năng lượng âm, và số không chẳng có ý nghĩa gì đặc biệt (@exr:sst-floor).
+Với năng lượng bằng đáy giếng, đường cong sẽ không uốn trong giếng. Ở đó nó là một đường thẳng, và không đường thẳng nào có thể kết thúc ở không, hay chuyển thành một cái đuôi giảm dần, ở cả hai bên. Vậy trong mọi giếng, mức thấp nhất nằm trên đáy. Năng lượng tính từ bên ngoài là chuyện khác. Trong một giếng có $U = 0$ ở bên ngoài, mọi trạng thái liên kết có năng lượng âm, và số không chẳng có ý nghĩa gì đặc biệt (@sec:sst-shape, @exr:sst-floor).
 :::

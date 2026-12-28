@@ -46,7 +46,7 @@ One pipe has one peak between 500 and $\qty{800}{Hz}$, near $\qty{572}{Hz}$. Hal
 Two pipes have two peaks, @fig:sst-lab-peaks. One of them stays at the old place, whatever the hole. The other lies higher, and it climbs when the hole gets larger.
 
 ::: figure fig:sst-lab-peaks {fig=q2-02-lab-peaks width=1}
-The level at the microphone against the frequency, simulated: one pipe, and two pipes joined through holes of 6.4, 8.4 and $\qty{10.5}{mm}$. Each curve is shifted down by $\qty{25}{dB}$ from the one above it.
+The level at the microphone against the frequency, simulated: one pipe, and two pipes joined through holes of 6.4, 8.4 and $\qty{10.5}{mm}$. Each curve is shifted down by 25 dB from the one above it.
 :::
 
 The two patterns of the pressure explain this (@fig:sst-lab-modes). In the first one, the pressure is the same on both sides of the washer at every moment. Nothing pushes air through the hole, so the hole might as well be closed. In the second one, the pressure is high on one side when it is low on the other. Air rushes to and fro through the hole. The air at the washer can now move, so each pipe holds a little more than half a wave. The wave is shorter, and the frequency is higher.
@@ -59,7 +59,7 @@ These are the even and the odd state of a double well. One thing differs. The wa
 
 ## The analysis
 
-*Simulated readings.* The numbers in @tbl:sst-lab come from a computer model of the lab, not from a measurement. The model has pipes of $\qty{300}{mm}$ with an inner diameter of $\qty{36.4}{mm}$, washers $\qty{1.5}{mm}$ thick, and air at $\qty{20}{\degreeCelsius}$. Use your own readings in the same way.
+*Simulated readings.* The numbers in @tbl:sst-lab come from a computer model of the lab, not from a measurement. The model has pipes of $\qty{300}{mm}$ with an inner diameter of $\qty{36.4}{mm}$, washers $\qty{1.5}{mm}$ thick, and air at $\qty{20}{°C}$. Use your own readings in the same way.
 
 | Hole (mm) | Lower peak (Hz) | Upper peak (Hz) | Splitting (Hz) | Splitting by @eq:sst-lab-hole (Hz) |
 | --- | --- | --- | --- | --- |

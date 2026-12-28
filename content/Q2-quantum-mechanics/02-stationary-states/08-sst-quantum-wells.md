@@ -46,7 +46,7 @@ Hard walls would give $\qty{56.1}{meV}$, nearly twice as much. The tails reach $
 
 : Lines of two layers in meV, computed with @eq:sst-photon and measured by Dingle and others [@dingle1974]. The measured values are read from a redrawn copy of the figure, to about $\qty{2}{meV}$. {#tbl:sst-dingle}
 
-::: figure fig:sst-dingle-model {fig=q2-02-dingle-model width=0.9}
+::: figure fig:sst-dingle-model {fig=q2-02-dingle-model width=1}
 The measured lines (dots) and the computed ones (short bars) for the two layers, counted from the first line of each layer.
 :::
 

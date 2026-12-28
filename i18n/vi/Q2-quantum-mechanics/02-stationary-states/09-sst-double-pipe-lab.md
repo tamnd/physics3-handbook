@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hai ống dùng chung một âm thanh"
 source: content/Q2-quantum-mechanics/02-stationary-states/09-sst-double-pipe-lab.md
-source_hash: "f9c46e3b"
+source_hash: "f382a4d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Một ống có một đỉnh trong khoảng từ 500 đến $\qty{800}{Hz}$, �
 Hai ống có hai đỉnh, @fig:sst-lab-peaks. Một đỉnh ở nguyên chỗ cũ, dù lỗ lớn hay nhỏ. Đỉnh kia nằm cao hơn, và lỗ càng lớn thì nó càng lên cao.
 
 ::: figure fig:sst-lab-peaks {fig=q2-02-lab-peaks width=1}
-Mức âm ở micrô theo tần số, mô phỏng: một ống, và hai ống nối qua lỗ 6,4; 8,4 và $\qty{10.5}{mm}$. Mỗi đường cong được dời xuống $\qty{25}{dB}$ so với đường ở trên nó.
+Mức âm ở micrô theo tần số, mô phỏng: một ống, và hai ống nối qua lỗ 6,4; 8,4 và $\qty{10.5}{mm}$. Mỗi đường cong được dời xuống 25 dB so với đường ở trên nó.
 :::
 
 Hai kiểu phân bố áp suất giải thích điều này (@fig:sst-lab-modes). Ở kiểu thứ nhất, áp suất ở hai bên vòng đệm luôn bằng nhau. Không có gì đẩy không khí qua lỗ, nên có lỗ cũng như không. Ở kiểu thứ hai, áp suất cao ở bên này khi nó thấp ở bên kia. Không khí ùa qua ùa lại trong lỗ. Bây giờ không khí ở vòng đệm chuyển động được, nên mỗi ống chứa nhiều hơn nửa bước sóng một chút. Sóng ngắn hơn, và tần số cao hơn.
@@ -63,7 +63,7 @@ Hai kiểu phân bố áp suất giải thích điều này (@fig:sst-lab-modes)
 
 ## Phân tích
 
-*Số đọc mô phỏng.* Các con số trong @tbl:sst-lab lấy từ một mô hình máy tính của bài thực hành, không phải từ một phép đo. Mô hình có các ống $\qty{300}{mm}$ với đường kính trong $\qty{36.4}{mm}$, vòng đệm dày $\qty{1.5}{mm}$, và không khí ở $\qty{20}{\degreeCelsius}$. Hãy dùng số đọc của chính bạn theo cùng một cách.
+*Số đọc mô phỏng.* Các con số trong @tbl:sst-lab lấy từ một mô hình máy tính của bài thực hành, không phải từ một phép đo. Mô hình có các ống $\qty{300}{mm}$ với đường kính trong $\qty{36.4}{mm}$, vòng đệm dày $\qty{1.5}{mm}$, và không khí ở $\qty{20}{°C}$. Hãy dùng số đọc của chính bạn theo cùng một cách.
 
 | Lỗ (mm) | Đỉnh dưới (Hz) | Đỉnh trên (Hz) | Độ tách (Hz) | Độ tách theo @eq:sst-lab-hole (Hz) |
 | --- | --- | --- | --- | --- |
