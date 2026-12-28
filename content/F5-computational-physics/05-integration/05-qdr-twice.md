@@ -89,7 +89,7 @@ So the offset does the harm. Measured over 3.25 s at rest, it carries $u(\hat b)
 
 $$ \frac{u(\hat b)\,t^2/2}{\sigma_x} = \frac{\sqrt3}{2}\sqrt{\frac{t}{T_\mathrm{r}}}. $$ {#eq:qdr-drift-ratio}
 
-The residual offset wins when the motion lasts longer than the rest that measured it. To keep the drift down, measure the offset at rest for longer than the motion. A walking navigator does this at every step. Each time the foot is flat on the ground, it knows that the velocity is 0, and it resets the integral [@woodman2007].
+The two are equal when the motion lasts $\tfrac43$ times as long as the rest that measured the offset. In a longer motion, the residual offset wins. To keep the drift down, measure the offset at rest for longer than the motion. A walking navigator does this at every step. Each time the foot is flat on the ground, it knows that the velocity is 0, and it resets the integral [@woodman2007].
 
 ## Integration smooths
 

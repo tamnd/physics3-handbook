@@ -1,7 +1,7 @@
 ---
 title: Lấy tích phân hai lần
 source: content/F5-computational-physics/05-integration/05-qdr-twice.md
-source_hash: "30d8b256"
+source_hash: "e1994598"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Vậy chính độ lệch nền gây hại. Nếu đo trong 3,25 s lúc đứng 
 
 $$ \frac{u(\hat b)\,t^2/2}{\sigma_x} = \frac{\sqrt3}{2}\sqrt{\frac{t}{T_\mathrm{r}}}. $$ {#eq:qdr-drift-ratio}
 
-Độ lệch nền còn dư thắng thế khi chuyển động kéo dài hơn khoảng thời gian đứng yên dùng để đo nó. Muốn giữ độ trôi nhỏ, hãy đo độ lệch nền lúc đứng yên lâu hơn thời gian chuyển động. Một hệ dẫn đường gắn trên người đi bộ làm điều này ở mỗi bước chân. Mỗi lần bàn chân đặt phẳng trên mặt đất, nó biết vận tốc bằng 0, và nó đặt lại tích phân [@woodman2007].
+Hai độ trôi bằng nhau khi chuyển động kéo dài bằng $\tfrac43$ khoảng thời gian đứng yên dùng để đo độ lệch nền. Khi chuyển động dài hơn thế, độ lệch nền còn dư thắng thế. Muốn giữ độ trôi nhỏ, hãy đo độ lệch nền lúc đứng yên lâu hơn thời gian chuyển động. Một hệ dẫn đường gắn trên người đi bộ làm điều này ở mỗi bước chân. Mỗi lần bàn chân đặt phẳng trên mặt đất, nó biết vận tốc bằng 0, và nó đặt lại tích phân [@woodman2007].
 
 ## Lấy tích phân làm trơn
 

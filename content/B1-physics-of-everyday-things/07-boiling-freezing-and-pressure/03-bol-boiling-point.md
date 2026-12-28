@@ -70,7 +70,7 @@ Find the boiling point of water on the top of Fansipan, where the standard atmos
 $$ \frac{1}{T_\mathrm{b}} = \qty{2.68010e-3}{K^{-1}} + \qty{2.0458e-4}{K^{-1}} \times 0.3863 = \qty{2.75913e-3}{K^{-1}} , $$
 so $T_\mathrm{b} = \qty{362.43}{K} = \qty{89.28}{°C}$.
 
-*Data.* The data set has $\qty{67.898}{kPa}$ at $\qty{89.131}{°C}$ and $\qty{69.530}{kPa}$ at $\qty{89.755}{°C}$. Between two rows $\ln p_\mathrm{s}$ is close to a straight line in $T$. The pressure $\qty{68.86}{kPa}$ lies at the fraction $\ln(68.86/67.898)/\ln(69.530/67.898) = 0.590$ of the step, so $T_\mathrm{b} = 89.131 + 0.590 \times 0.624 = \qty{89.50}{°C}$.
+*Data.* The data set has $\qty{67.898}{kPa}$ at $\qty{89.131}{°C}$ and $\qty{69.530}{kPa}$ at $\qty{89.755}{°C}$. Between two rows $\ln p_\mathrm{s}$ is close to a straight line in $T$. The pressure $\qty{68.86}{kPa}$ lies at the fraction $\ln(68.86/67.898)/\ln(69.530/67.898) = 0.592$ of the step, so $T_\mathrm{b} = 89.131 + 0.592 \times 0.624 = \qty{89.50}{°C}$.
 
 *Check.* The equation is $\qty{0.22}{K}$ below the data. At $\qty{90}{°C}$ the true $L_\mathrm{v}$ is larger than the value at $\qty{100}{°C}$, which @eq:bol-cc leaves out. The boiling point of Chapter 6, $\qty{89.5}{°C}$, is this value of the data.
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy căng một sợi dây chun giữa ngón cái và ngón trỏ rồi gảy nó. Căng nó thêm và gảy lại, tiếng bựt cao hơn. Giờ hãy giữ sợi chun ở cùng độ căng nhưng kẹp nó ở giữa, để chỉ một nửa của nó dao động được. Nốt nhạc lại vọt lên. Một cây guitar dùng cả hai mẹo. Các khóa đàn đặt độ mạnh mà mỗi dây kéo, và các phím đàn đặt phần dây được dao động. Mẹo thứ ba nằm trong chính các dây, dày ở phía dưới cần đàn và mảnh ở phía trên. Cái gì quyết định cao độ của một dây, và ba điều đó thay đổi nó ra sao?
+Hãy căng một sợi dây chun giữa ngón cái và ngón trỏ rồi gảy nó. Căng nó thêm và gảy lại, tiếng bựt cao hơn. Giờ hãy giữ sợi chun ở cùng độ căng nhưng kẹp nó ở giữa, để chỉ một nửa của nó dao động được. Nốt nhạc lại vọt lên. Một cây guitar dùng cả hai mẹo. Các khoá đàn đặt độ mạnh mà mỗi dây kéo, và các phím đàn đặt phần dây được dao động. Mẹo thứ ba nằm trong chính các dây, dày ở phía dưới cần đàn và mảnh ở phía trên. Cái gì quyết định cao độ của một dây, và ba điều đó thay đổi nó ra sao?
 
 ## Một sóng trên dây
 
@@ -59,8 +59,8 @@ $$ F_\mathrm{T} = \mu\,(2Lf_1)^2 = \qty{3.98e-4}{kg/m} \times (2 \times \qty{0.6
 *Kiểm tra.* Đó là trọng lượng của một vật $\qty{7.4}{kg}$, một túi đồ chợ nặng, treo trên một sợi dây rộng một phần tư milimét. Một cây guitar có sáu dây như thế, nên cần đàn của nó chịu cỡ $\qty{400}{N}$.
 :::
 
-::: example ex:mus-ten-percent (Một vòng vặn khóa)
-Một người chơi guitar vặn khóa của một dây để lực căng của nó tăng 10 phần trăm. Cao độ tăng bao nhiêu? Trên một cây guitar, một phím đàn nâng một nốt lên 5,9 phần trăm. Hãy so sánh.
+::: example ex:mus-ten-percent (Một vòng vặn khoá)
+Một người chơi guitar vặn khoá của một dây để lực căng của nó tăng 10 phần trăm. Cao độ tăng bao nhiêu? Trên một cây guitar, một phím đàn nâng một nốt lên 5,9 phần trăm. Hãy so sánh.
 
 *Ước lượng.* Tần số tỉ lệ với căn bậc hai của lực căng. Vậy một mức tăng nhỏ của lực căng cho khoảng một nửa mức tăng đó ở tần số, cỡ 5 phần trăm.
 

@@ -7,7 +7,7 @@ Around 1304 Theodoric of Freiberg filled a round glass flask with water and foll
 ::: lab lab:col-rainbow (A rainbow at home) {kind=home kit=phone}
 *Goal.* Throw the bow of a round glass of water on a card, and measure where its red edge falls at five distances. Find the rainbow angle from the slope of a line. Measure the bow of a garden hose against the height of the Sun. See the colours and the polarisation of light scattered by milky water.
 
-*Kit.* A round, straight-sided glass about $\qty{7}{cm}$ across, filled with water. A white card of size A3 with a slot $\qty{8}{cm}$ wide and $\qty{2}{cm}$ high cut in its middle. Sunlight through a window, or a bright torch at least $\qty{2}{m}$ away. A ruler, a tape measure and a book to stand the card on. For the second part, a garden hose with a spray nozzle, a stick $\qty{1}{m}$ long and a phone with the free app phyphox. Its Inclination tool reads angles. For the third part, a clear glass of water with a few drops of milk, and polarising film or polarised sunglasses.
+*Kit.* A round, straight-sided glass about $\qty{7}{cm}$ across, filled with water. A white card of size A3 with a slot $\qty{8}{cm}$ wide and $\qty{2}{cm}$ high cut in its middle. A bright torch at least $\qty{2}{m}$ away, at the height of the glass. Sunlight through a window also works when the Sun is within a few degrees of the horizon. A ruler, a tape measure and a book to stand the card on. For the second part, a garden hose with a spray nozzle, a stick $\qty{1}{m}$ long and a phone with the free app phyphox. Its Inclination tool reads angles. For the third part, a clear glass of water with a few drops of milk, and polarising film or polarised sunglasses.
 
 ::: safety
 Never look at the Sun, directly or through the glass of water. In the hose part the Sun is behind you, so keep it there. Never look into a bright torch from close by. Keep water away from sockets, leads and the torch charger, and wipe up spills at once.
@@ -21,7 +21,7 @@ The first part seen from above, to scale. Light comes up the page through a slot
 
 *Method.*
 
-1. Darken the room, apart from the beam of sunlight or the torch. Stand the glass in the beam, and the card between the light and the glass, with the beam through the slot.
+1. Darken the room, apart from the beam of sunlight or the torch. Stand the glass in the beam, and the card between the light and the glass, with the beam through the slot. The beam must be level. A beam that slants down crosses the glass at a slant, and the bow on the card comes out smaller. When the Sun is $\qty{10}{°}$ high, it is smaller by more than $\qty{1}{°}$.
 2. Look on the card beside the slot, on the side facing the glass. A band of colours appears on each side, red on the outside. Move the card a little until the bands are sharpest.
 3. Measure $d$ from the card to the centre of the glass. Measure $s$ from the middle of the slot to the red edge of the band on one side. Repeat for the other side, and take the mean.
 4. Repeat for $d$ from $\qty{8}{cm}$ to $\qty{16}{cm}$, in steps of $\qty{2}{cm}$.

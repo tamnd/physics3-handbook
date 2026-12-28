@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.26pt" height="95.62pt" viewBox="0 0 378.26 95.62">
 <!-- figure m3-04-bowl from figs/M3/m3-04-bowl.py, function bowl; fig:noe-bowl -->
-<metadata id="m3-figure">{"name": "m3-04-bowl", "source": "figs/M3/m3-04-bowl.py", "function": "bowl", "labels": ["fig:noe-bowl"], "sha256": "ddc272250f5b8f14a4cca1def2263f1c25b64f0d0bab04efe20a1c2e346569c1", "sidecar": "dc65b89bd803ac9e560e81d05d719dd9d5d35160cf5c183b5433e43f4aa69019", "alt": "Three graphs against the time from 0 to 1.7 seconds. (a) The distance from the axis swings four times between about 0.13 and 0.06 metres. (b) The rate round the axis has a sharp peak near 20 radians per second each time the distance is smallest, and sinks to about 5 between the peaks. (c) The distance squared times the rate is a level line at 0.078 square metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-bowl", "source": "figs/M3/m3-04-bowl.py", "function": "bowl", "labels": ["fig:noe-bowl"], "sha256": "398c31badf4c9edab34ae083fe9e2b1c79e14b6fbd965f874dd04d7380012e7a", "sidecar": "dc65b89bd803ac9e560e81d05d719dd9d5d35160cf5c183b5433e43f4aa69019", "alt": "Three graphs against the time from 0 to 1.7 seconds. (a) The distance from the axis swings four times between about 0.13 and 0.06 metres. (b) The rate round the axis has a sharp peak near 20 radians per second each time the distance is smallest, and sinks to about 5 between the peaks. (c) The distance squared times the rate is a level line at 0.078 square metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -483,11 +483,11 @@
 <use xlink:href="#glyph-1-2" x="326.583" y="11.347"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-7" x="302.628" y="18.74"/>
-<use xlink:href="#glyph-1-8" x="306.781" y="18.74"/>
-<use xlink:href="#glyph-1-7" x="308.746" y="18.74"/>
-<use xlink:href="#glyph-1-9" x="312.899" y="18.74"/>
-<use xlink:href="#glyph-1-10" x="317.052" y="18.74"/>
+<use xlink:href="#glyph-1-7" x="317.6" y="33.868"/>
+<use xlink:href="#glyph-1-8" x="321.753" y="33.868"/>
+<use xlink:href="#glyph-1-7" x="323.718" y="33.868"/>
+<use xlink:href="#glyph-1-9" x="327.871" y="33.868"/>
+<use xlink:href="#glyph-1-10" x="332.024" y="33.868"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="260.334" y="87.825"/>

@@ -22,7 +22,7 @@ The pressure around the parcel falls with the height by @eq:bol-hydrostatic, whi
 $$ \mathrm{d}T = -\frac{\gamma - 1}{\gamma}\,\frac{Mg}{R}\,\mathrm{d}z . $$
 Dry air is mostly nitrogen and oxygen, molecules of two atoms with $\gamma = 7/5$. So $(\gamma - 1)/\gamma = 2/7$, and the specific heat capacity of dry air at constant pressure is $c_p = 7R/(2M)$. The factor in front of $\mathrm{d}z$ is $g/c_p$. The rate at which a rising parcel of dry air cools is the [dry lapse rate]{.idx}
 $$ \Gamma_\mathrm{d} = -\frac{\mathrm{d}T}{\mathrm{d}z} = \frac{g}{c_p} . $$ {#eq:wth-dry-lapse}
-Here "dry" means only that no vapour condenses. The vapour in the parcel changes $c_p$ by less than one percent.
+Here "dry" means only that no vapour condenses. The vapour in the parcel raises $c_p$ by up to about two percent, in the damp air of a Hanoi summer.
 
 The result has a plain meaning in terms of energy. Rearranged, it says that $c_p T + gz$ stays the same for each kilogram of the parcel. The parcel pays for each metre of height with heat, at the rate of $g$ joules for each kilogram [@wallace2006].
 
@@ -81,7 +81,7 @@ The rule also answers the second guess of the chapter opening. On a sunny mornin
 
 : The base of the lowest cloud at Noi Bai on 5 July 2024 [@smith2011]. The last column applies @eq:wth-cloud-base to the reported temperature and dew point. The reports give heights in hundreds of feet, so 1250 m is 4100 ft. {#tbl:wth-july5}
 
-From late morning to late afternoon the rule is within $\qty{150}{m}$ of the report. The reports round the temperatures to whole degrees, and that by itself makes the rule uncertain by about $\qty{90}{m}$.
+From late morning to late afternoon the rule is within $\qty{150}{m}$ of the report. The reports round the temperatures to whole degrees, and that by itself makes the rule uncertain by about $\qty{50}{m}$, and by $\qty{125}{m}$ at most.
 
 ## A year of clouds
 

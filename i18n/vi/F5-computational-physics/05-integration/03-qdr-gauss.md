@@ -1,7 +1,7 @@
 ---
 title: Quy tắc Gauss
 source: content/F5-computational-physics/05-integration/03-qdr-gauss.md
-source_hash: "d414ad95"
+source_hash: "0ccc1580"
 translator: agent
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ Hai điểm cho sai số $-0{,}064$. Vì $\lvert \sin \xi \rvert \le 1$, @eq:qdr
 Độ lớn sai số của bốn quy tắc cho $\int_0^\pi \sin x\,\mathrm{d}x$ theo số giá trị của hàm sin mà chúng dùng, trên trục log-log. Sai số hình thang và sai số Simpson nằm trên các đường thẳng có hệ số góc $-2$ và $-4$. Đường chéo của bảng Romberg và quy tắc Gauss giảm nhanh hơn mọi đường thẳng, cho tới khi sai số làm tròn chặn quy tắc Gauss ở gần $10^{-15}$.
 :::
 
-Chiến thắng này có điều kiện. Các nút là những điểm vô tỉ, nên quy tắc Gauss không dùng được các mẫu lấy với bước bằng nhau, như các số đọc của điện thoại. Các quy tắc $n$ điểm và $2n$ điểm hầu như không có nút chung. Vì vậy, ước lượng sai số từ hai quy tắc Gauss tốn nhiều giá trị hơn ước lượng từ hai quy tắc hình thang. Do đó các thư viện ghép một quy tắc Gauss với một quy tắc *Kronrod* dùng lại các nút của nó [@press2007]. Ngoài ra, sự giảm nhanh đòi hỏi các đạo hàm trơn. @sec:qdr-singular gặp một hàm dưới dấu tích phân vô hạn tại một đầu, và ở đó quy tắc Gauss mất gần hết lợi thế.
+Chiến thắng này có điều kiện. Các nút không cách đều nhau, nên quy tắc Gauss không dùng được các mẫu lấy với bước bằng nhau, như các số đọc của điện thoại. Các quy tắc $n$ điểm và $2n$ điểm hầu như không có nút chung. Vì vậy, ước lượng sai số từ hai quy tắc Gauss tốn nhiều giá trị hơn ước lượng từ hai quy tắc hình thang. Do đó các thư viện ghép một quy tắc Gauss với một quy tắc *Kronrod* dùng lại các nút của nó [@press2007]. Ngoài ra, sự giảm nhanh đòi hỏi các đạo hàm trơn. @sec:qdr-singular gặp một hàm dưới dấu tích phân vô hạn tại một đầu, và ở đó quy tắc Gauss mất gần hết lợi thế.
 
 ::: check chk:qdr-gauss
 1. Kiểm tra rằng quy tắc Gauss hai điểm đúng chính xác với $t^2$ nhưng không đúng với $t^4$ trên $[-1; 1]$. Nó cho kết quả gì với $t^4$?

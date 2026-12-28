@@ -1019,3 +1019,17 @@
     vi: hiệu ứng đường hầm cộng hưởng
   home: Q2/03-scattering-and-tunnelling/04-tnl-resonances
   prerequisites: [transmission-probability, bound-state, quantum-tunnelling]
+- id: gamow-factor
+  term:
+    en: Gamow factor
+    vi: hệ số Gamow
+  forms:
+    en: [Gamow factors]
+  home: Q2/03-scattering-and-tunnelling/06-tnl-alpha
+  prerequisites: [transmission-probability, quantum-tunnelling]
+- id: field-emission
+  term:
+    en: field emission
+    vi: phát xạ trường
+  home: Q2/03-scattering-and-tunnelling/07-tnl-microscope
+  prerequisites: [transmission-probability, work-function, quantum-tunnelling]

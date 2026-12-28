@@ -148,7 +148,7 @@ Two points give the error $-0.064$. @eq:qdr-gauss-error bounds it by $\pi^5 \tim
 The size of the error of four rules for $\int_0^\pi \sin x\,\mathrm{d}x$ against the number of values of the sine they use, on log-log axes. The trapezoid and Simpson errors fall on lines of the slopes $-2$ and $-4$. The diagonal of Romberg's table and the Gauss rule fall faster than any line, until round-off stops the Gauss rule near $10^{-15}$.
 :::
 
-The win has conditions. The nodes are irrational points, so a Gauss rule cannot use samples taken at equal steps, such as the readings of the phone. The rules for $n$ and $2n$ points share almost no nodes. So an error estimate from two Gauss rules costs more values than one from two trapezoid rules. Library routines therefore pair a Gauss rule with a *Kronrod* rule that reuses its nodes [@press2007]. And the fast fall needs smooth derivatives. @sec:qdr-singular meets an integrand that is infinite at one end, and there the Gauss rule loses most of its lead.
+The win has conditions. The nodes are not equally spaced, so a Gauss rule cannot use samples taken at equal steps, such as the readings of the phone. The rules for $n$ and $2n$ points share almost no nodes. So an error estimate from two Gauss rules costs more values than one from two trapezoid rules. Library routines therefore pair a Gauss rule with a *Kronrod* rule that reuses its nodes [@press2007]. And the fast fall needs smooth derivatives. @sec:qdr-singular meets an integrand that is infinite at one end, and there the Gauss rule loses most of its lead.
 
 ::: check chk:qdr-gauss
 1. Check that the two-point Gauss rule is exact for $t^2$ but not for $t^4$ on $[-1, 1]$. What does it give for $t^4$?

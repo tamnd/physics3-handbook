@@ -6,15 +6,15 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một quả trứng sống là mô hình khá tốt của cái đầu. Vỏ của nó vỡ dưới một lực cỡ vài chục niutơn, và vỡ mà không báo trước. Trong bài thực hành này, bạn thả một quả trứng đựng trong túi xuống bốn mặt đỡ. Đó là sàn cứng, một tấm giấy gấp răng cưa, một tấm đệm gồm hai ống giấy và một chiếc đệm ngồi. Bạn quay chậm từng lần chạm rồi đọc xem mặt đỡ bị nén bao nhiêu. Từ độ cao và quãng nén, bạn tìm lực trung bình theo @eq:saf-landing. Hóa ra các ống giấy làm việc giống lớp xốp của lớp lót mũ bảo hiểm.
+Một quả trứng sống là mô hình khá tốt của cái đầu. Vỏ của nó vỡ dưới một lực cỡ vài chục niutơn, và vỡ mà không báo trước. Trong bài thực hành này, bạn thả một quả trứng đựng trong túi xuống bốn mặt đỡ. Đó là sàn cứng, một tấm giấy gấp răng cưa, một tấm đệm gồm hai ống giấy và một chiếc đệm ngồi. Bạn quay chậm từng lần chạm rồi đọc xem mặt đỡ bị nén bao nhiêu. Từ độ cao và quãng nén, bạn tìm lực trung bình theo @eq:saf-landing. Hoá ra các ống giấy làm việc giống lớp xốp của lớp lót mũ bảo hiểm.
 
 ::: lab lab:saf-egg-drop (Một vụ va chạm cho quả trứng) {kind=home kit=kitchen}
 *Mục tiêu.* Tìm độ cao lớn nhất mà từ đó quả trứng còn nguyên trên mỗi mặt đỡ. Đo quãng nén của mỗi mặt đỡ trên video quay chậm, rồi tìm lực trung bình lên quả trứng. Kiểm tra xem lực của tấm đệm ống giấy có giữ nguyên ở mọi độ cao hay không, như lực của lớp xốp khi bị nén.
 
-*Dụng cụ.* Khoảng mười hai quả trứng sống và chừng ấy chiếc túi ni lông nhỏ có khóa kéo. Một chiếc cân nhà bếp. Một viên gạch lát nền hoặc một chiếc thớt gỗ. Giấy in, một tờ báo, bìa mỏng cắt từ hộp ngũ cốc, kéo và băng dính. Một chiếc hộp nhựa nhẹ và một bình nước, hoặc một chồng sách, để thử các tấm đệm. Một chiếc đệm mút dày khoảng $\qty{10}{cm}$. Một thước dây và một thước kẻ. Một chiếc điện thoại quay được video chậm, nếu được thì 240 hình mỗi giây, đặt trên giá hoặc trên chồng sách.
+*Dụng cụ.* Khoảng mười hai quả trứng sống và chừng ấy chiếc túi ni lông nhỏ có khoá kéo. Một chiếc cân nhà bếp. Một viên gạch lát nền hoặc một chiếc thớt gỗ. Giấy in, một tờ báo, bìa mỏng cắt từ hộp ngũ cốc, kéo và băng dính. Một chiếc hộp nhựa nhẹ và một bình nước, hoặc một chồng sách, để thử các tấm đệm. Một chiếc đệm mút dày khoảng $\qty{10}{cm}$. Một thước dây và một thước kẻ. Một chiếc điện thoại quay được video chậm, nếu được thì 240 hình mỗi giây, đặt trên giá hoặc trên chồng sách.
 
 ::: safety
-Thả trứng khi bạn đứng trên sàn, hoặc trên một chiếc ghế hay bậc thang vững chắc có người thứ hai giữ chặt. Không bao giờ nhoài người ra cửa sổ hay ban công, và không bao giờ dùng thang. Mỗi quả trứng được khóa kín trong một túi riêng, vì trứng sống có thể mang khuẩn salmonella. Lau ngay trứng vỡ vì nó làm sàn trơn, và rửa tay sau buổi thực hành. Đặt điện thoại sang một bên mặt đỡ, cách xa quả trứng đang rơi.
+Thả trứng khi bạn đứng trên sàn, hoặc trên một chiếc ghế hay bậc thang vững chắc có người thứ hai giữ chặt. Không bao giờ nhoài người ra cửa sổ hay ban công, và không bao giờ dùng thang. Mỗi quả trứng được khoá kín trong một túi riêng, vì trứng sống có thể mang khuẩn salmonella. Lau ngay trứng vỡ vì nó làm sàn trơn, và rửa tay sau buổi thực hành. Đặt điện thoại sang một bên mặt đỡ, cách xa quả trứng đang rơi.
 :::
 
 @fig:saf-lab-egg vẽ cách bố trí và các mặt đỡ.
@@ -25,7 +25,7 @@ Thả trứng. (a)~Một quả trứng trong túi kín được thả từ độ
 
 *Cách làm.*
 
-1. Cân một quả trứng cùng túi đựng. Khóa kín mỗi quả trứng trong một túi riêng.
+1. Cân một quả trứng cùng túi đựng. Khoá kín mỗi quả trứng trong một túi riêng.
 2. Làm tấm giấy gấp. Gấp một dải giấy in rộng $\qty{8}{cm}$ thành hình răng cưa gồm chín mặt, cao $\qty{13}{mm}$. Dán nó lên một miếng bìa vuông cạnh khoảng $\qty{8}{cm}$. Đặt thêm một miếng bìa vuông lên trên, để quả trứng ép lên mọi nếp gấp.
 3. Làm tấm đệm ống giấy. Cuộn một lớp giấy báo thành một ống rộng $\qty{50}{mm}$, cao $\qty{50}{mm}$, rồi dán mép nối bằng một dải băng dính hẹp. Làm thêm một ống thứ hai như thế. Dựng hai ống cạnh nhau giữa hai miếng bìa cỡ $\qty{11}{cm}$ nhân $\qty{6}{cm}$, rồi dán hai đầu ống vào bìa.
 4. Thử trước một tấm đệm dự phòng của mỗi loại. Đặt chiếc hộp nhẹ vào giữa miếng bìa trên rồi rót nước vào từ từ, hoặc chồng từng quyển sách lên. Ghi lại tải trọng lúc tấm đệm bắt đầu gập, rồi cân tải trọng ấy. Khoảng 1 tới $\qty{3}{kg}$ là vừa, và nếp gập đầu tiên cần tải lớn hơn các nếp sau. Nếu tấm đệm chịu được hơn $\qty{3}{kg}$, hãy dùng giấy mỏng hơn. Nếu nó gập dưới $\qty{1}{kg}$, hãy thêm một lớp giấy.

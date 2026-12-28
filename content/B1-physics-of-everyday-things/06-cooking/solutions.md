@@ -31,7 +31,7 @@ title: Solutions
 :::
 
 ::: answer chk:cok-surface
-1. $\mathrm{Bi} = \qty{40}{W/(m^2 K)} \times \qty{0.0243}{m}/\qty{0.6}{W/(m K)} = 1.6$. Neither step is small, so both set the pace, the inside a little more. The model of @sec:cok-egg, with the surface held at the temperature of the air, would give too short a time.
+1. $\mathrm{Bi} = \qty{40}{W/(m^2 K)} \times \qty{0.0243}{m}/\qty{0.6}{W/(m K)} = 1.6$. Neither step is small, so both set the pace. The ratio $\pi^2/(3\,\mathrm{Bi}) = 2.1$ of @exr:cok-two-times makes the surface the slower of the two. The model of @sec:cok-egg, with the surface held at the temperature of the air, would give too short a time.
 2. By @eq:cok-lumped-tau for a sphere, $\tau = \rho c_p R/(3h)$ grows as $R$, so $\tau = 2 \times \qty{610}{s} = \qty{1220}{s}$.
 3. Both have a large $h$, 1500 and $\qty{10000}{W/(m^2 K)}$, so both have a large Biot number. In both the surface is soon near $\qty{100}{°C}$, and the conduction inside sets the time.
 :::

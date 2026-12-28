@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-10-rectangle.py in Vietnamese.
+'$X\;(\mathrm{mm})$': '$X\;(\mathrm{mm})$'
+'$Y\;(\mathrm{mm})$': '$Y\;(\mathrm{mm})$'
+'(a)~the hole': '(a)~lỗ'
+'(b)~the far pattern': '(b)~ảnh nhiễu xạ ở xa'
+'Two panels. (a) A rectangular hole in an opaque plate, 0.20 millimetres wide and 0.10 millimetres high. (b) Its far pattern on a wall 2.0 metres away in red light of 650 nanometres, shaded on a logarithmic scale, X and Y from minus 40 to 40 millimetres: a grid of spots, brightest along the two axes, with a central spot 13 millimetres wide and 26 millimetres high. The spots are twice as far apart up and down as across, so the pattern is turned a right angle from the shape of the hole.': 'Hai hình. (a) Lỗ hình chữ nhật trên tấm chắn, rộng 0,20 milimét và cao 0,10 milimét. (b) Ảnh nhiễu xạ ở xa của lỗ trên tường cách 2,0 mét, trong ánh sáng đỏ 650 nanômét, tô theo thang logarit, X và Y từ âm 40 đến 40 milimét: lưới các vết sáng, sáng nhất dọc theo hai trục, vết sáng giữa rộng 13 milimét và cao 26 milimét. Theo chiều dọc các vết cách nhau gấp đôi theo chiều ngang, nên ảnh xoay một góc vuông so với hình dạng của lỗ.'

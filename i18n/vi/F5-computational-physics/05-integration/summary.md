@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/05-integration/summary.md
-source_hash: "22a328b8"
+source_hash: "f00bbd97"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,14 +17,14 @@ reviewed_by: ""
 - Với một hàm dưới dấu tích phân trơn và tuần hoàn trên đoạn, mọi hằng số của công thức Euler-Maclaurin đều bằng 0. Khi đó quy tắc hình thang hội tụ nhanh hơn mọi lũy thừa của $h$. Với tích phân lưỡng cực $Z = 2\pi I_0(1)$, nó đạt $1{,}3 \times 10^{-6}$ với 8 khoảng, còn quy tắc Simpson kém hơn ở mọi hàng.
 - Một quy tắc với $n$ nút và $n$ trọng số tự do, @eq:qdr-gauss-form, có thể đúng chính xác với mọi đa thức bậc không quá $2n - 1$. Quy tắc hai điểm dùng $\pm 1/\sqrt3$ với các trọng số bằng 1.
 - Các nút Gauss-Legendre là nghiệm của $P_n$, tìm từ hệ thức truy hồi @eq:qdr-legendre và phương pháp Newton. Các trọng số @eq:qdr-gauss-weights của quy tắc đều dương. Nếu $f$ có đạo hàm cấp $2n$ liên tục, sai số là @eq:qdr-gauss-error.
-- Với hàm sin, 8 điểm Gauss đạt $4 \times 10^{-15}$. Quy tắc Gauss cần giá trị tại các nút vô tỉ, nên nó không hợp với các mẫu lấy ở những bước bằng nhau.
+- Với hàm sin, 8 điểm Gauss đạt $4 \times 10^{-15}$. Quy tắc Gauss cần giá trị tại các nút riêng của nó, nên nó không hợp với các mẫu lấy ở những bước bằng nhau.
 - Chu kì của con lắc, @eq:qdr-pendulum, có hàm dưới dấu tích phân vô hạn tại điểm quay lại. Sai số của quy tắc trung điểm chỉ giảm như $n^{-1/2}$, còn sai số Gauss giảm như $1/n$.
 - Phép thế $\sin(\theta/2) = k\sin\varphi$ cho hàm dưới dấu tích phân trơn của @eq:qdr-pendulum-smooth. Ở 170°, chu kì bằng 2,4394 lần chu kì dao động nhỏ. Với 32 điểm, sai số Gauss là $4 \times 10^{-11}$, và quy tắc hình thang thắng quy tắc Simpson từ 16 khoảng trở đi.
 - Một khoảng vô hạn, như trong tích phân Planck @eq:qdr-planck, có thể được cắt ở chỗ phần đuôi chắc chắn nhỏ. Nó cũng có thể được biến thành $[0; 1]$ bằng $x = u/(1 - u)$. Ở đây, cắt tại 30 đạt $4 \times 10^{-9}$, còn phép biến đổi cần 32 điểm để đạt $3 \times 10^{-6}$.
 - Các tích phân tích lũy @eq:qdr-running cho vận tốc và vị trí từ các số đọc ở bước cố định. Sai số của chính quy tắc nhỏ so với sai số của các số đọc.
 - Một độ lệch nền $b$ cộng thêm đúng $b t$ vào vận tốc và $b t^2/2$ vào vị trí, @eq:qdr-offset-drift. Một độ lệch nền đo từ $N_\mathrm{r}$ số đọc lúc đứng yên để lại độ bất định $\sigma/\sqrt{N_\mathrm{r}}$, và phần này vẫn trôi.
 - Nhiễu độc lập $\sigma$ cho $\sigma_v = \sigma\sqrt{\Delta t\,t}$, @eq:qdr-noise-v, và $\sigma_x = \sigma\sqrt{\Delta t\,t^3/3}$, @eq:qdr-noise-x. Trong một giờ đứng yên, nhiễu của chiếc điện thoại cho khoảng 390 m, so với 106 km do độ lệch nền của nó.
-- Độ lệch nền còn dư trôi nhiều hơn nhiễu khi chuyển động kéo dài hơn khoảng thời gian đứng yên dùng để đo nó, @eq:qdr-drift-ratio. Tích phân lấy trung bình các sai số ngẫu nhiên, nên chính độ lệch nền mới làm hỏng nó.
+- Độ lệch nền còn dư trôi nhiều hơn nhiễu khi chuyển động kéo dài hơn $\tfrac43$ khoảng thời gian đứng yên dùng để đo nó, @eq:qdr-drift-ratio. Tích phân lấy trung bình các sai số ngẫu nhiên, nên chính độ lệch nền mới làm hỏng nó.
 - Trong bài thực hành, các số đọc mô phỏng của một chiếc điện thoại bị đẩy cho độ lệch nền $0{,}01626$ m/s² với $u = 0{,}00174$ m/s². Khi lấy tích phân trên toàn bộ bản ghi mà để nguyên độ lệch nền, vị trí đạt 0,486 m.
 - Khi lấy tích phân từ lúc đứng yên tới lúc đứng yên, giữa 0,95 s và 1,70 s, các số đọc cho $x = 0{,}3627 \pm 0{,}0013$ m. Thước cho $0{,}363 \pm 0{,}002$ m. Vận tốc ở cuối là 0,0022 m/s, nằm trong độ bất định 0,0030 m/s của nó.
 - Các bằng chứng của chương bác bỏ ba quan niệm sai. Quy tắc Simpson không phải lúc nào cũng tốt hơn quy tắc hình thang, và thêm điểm không phải lúc nào cũng có ích. Tích phân của dữ liệu có nhiễu trơn hơn chính dữ liệu.

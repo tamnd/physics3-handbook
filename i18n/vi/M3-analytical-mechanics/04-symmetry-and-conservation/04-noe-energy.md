@@ -1,7 +1,7 @@
 ---
 title: Thời gian lúc nào cũng như nhau
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/04-noe-energy.md
-source_hash: "e54bebf9"
+source_hash: "52c048c2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -56,9 +56,11 @@ với $L_z = mR^2\Omega\sin^2\theta$ là mômen động lượng của hạt cư
 *Kiểm tra.* Tốc độ quay lớn hơn $\Omega_\mathrm{c} = \sqrt{g/R} = \qty{9.04}{rad/s}$, nên hõm của $U_\mathrm{eff}$ ở $\cos\theta_\mathrm{b} = g/(R\Omega^2)$, $\theta_\mathrm{b} = 55{,}4^\circ$. Hạt cườm dao động quanh nó, giữa $20^\circ$ và $78{,}7^\circ$, đúng như phải thế. Tại $\theta_\mathrm{b}$, $h = \tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta_\mathrm{b})$ cho $\dot\theta = \qty{4.46}{rad/s}$, tức tốc độ \qty{0.54}{m/s} dọc theo dây.
 :::
 
-::: figure fig:noe-hoop-energy {fig=m3-04-hoop-energy width=0.97}
+::: figure fig:noe-hoop-energy {fig=m3-04-hoop-energy interactive=noe-hoop width=0.97}
 Hạt cườm của @ex:noe-hoop-energy, tính bằng máy trong \qty{1.6}{s}. (a) Góc $\theta$ của nó, dao động giữa $20^\circ$ và $78{,}7^\circ$ trong \qty{0.79}{s}. (b) Hàm năng lượng $h$, nằm ngang ở \qty{-6.14}{mJ}, và năng lượng $E$, leo lên \qty{3.83}{mJ} rồi rơi trở lại khi động cơ sinh công rồi lấy công đó lại.
 :::
+
+Trong phiên bản chuyển động của @fig:noe-hoop-energy, bạn đặt tốc độ góc của vòng. Dưới \qty{9.18}{rad/s} hạt cườm dao động qua đáy, còn trên \qty{9.33}{rad/s} nó leo ra xa trục. Ở giữa hai mức đó nó trượt vào phía trục. Trong mọi trường hợp $h$ giữ nguyên còn $E$ thay đổi.
 
 Quy tắc của @sec:noe-cyclic và quy tắc này trông khác nhau, nhưng chúng có chung một dạng. Ở đó một tọa độ vắng mặt trong $\mathcal{L}$, và động lượng của nó được giữ. Ở đây thời gian vắng mặt, và $h$ được giữ. Chương 9 làm cho sự giống nhau này chính xác: $h$ viết theo các động lượng là hàm Hamilton, và thời gian đi cặp với nó như $q_j$ đi cặp với $p_j$.
 
