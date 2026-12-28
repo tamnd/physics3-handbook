@@ -20,7 +20,7 @@ It gives one of the levels. An equal sum of the two lowest states of the box has
 That is true for hard walls. A square well of finite depth has a finite number, and you can count it from one number, $z_0$, before you solve anything (@sec:sst-finite-well, @eq:sst-count). The well of $\qty{10}{eV}$ and $\qty{0.5}{nm}$ has three. Above the rim the electron is free to leave.
 :::
 
-::: misconception mis:sst-one-of-two (In a double well the particle is in one well, and now and then it jumps to the other)
+::: misconception mis:sst-one-of-two (In a double well the particle is in one well, and jumps at times)
 Then the energy would have one value, the level of a single well. The measured spectrum has two, and light takes the ammonia molecule from one to the other at $\qty{23.87}{GHz}$ (@sec:sst-double-well). A particle that starts on the left goes over smoothly, and its probabilities on the two sides change as a cosine. There is no moment of a jump.
 :::
 

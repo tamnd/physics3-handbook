@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/02-stationary-states/10-sst-misconceptions.md
-source_hash: "e3c11841"
+source_hash: "e1742b76"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Nó cho ra một trong các mức. Tổng của hai trạng thái thấp nhất 
 Điều đó đúng với vách cứng. Một giếng vuông có độ sâu hữu hạn thì có một số hữu hạn trạng thái, và bạn đếm được chúng từ một con số, $z_0$, trước khi giải bất cứ điều gì (@sec:sst-finite-well, @eq:sst-count). Giếng $\qty{10}{eV}$, $\qty{0.5}{nm}$ có ba trạng thái. Ở phía trên miệng giếng, electron được tự do đi xa.
 :::
 
-::: misconception mis:sst-one-of-two (Trong giếng đôi, hạt ở trong một giếng, và thỉnh thoảng nhảy sang giếng kia)
+::: misconception mis:sst-one-of-two (Trong giếng đôi, hạt ở một giếng và thỉnh thoảng nhảy sang giếng kia)
 Nếu vậy thì năng lượng chỉ có một giá trị, là mức của một giếng đơn. Phổ đo được lại có hai, và ánh sáng đưa phân tử amoniac từ mức này lên mức kia ở $\qty{23.87}{GHz}$ (@sec:sst-double-well). Một hạt bắt đầu ở bên trái thì sang bên kia một cách đều đặn, và xác suất của nó ở hai bên thay đổi theo một hàm cosin. Không có thời điểm nào là lúc nhảy.
 :::
 
