@@ -67,6 +67,7 @@ XLENS, FD = 0.0, 2.2        # the lens and the drawn focal length
 HH = 0.95                   # half the height of the parts
 TH = math.radians(12.0)
 Y0 = -0.65                  # where the ray meets the first coated face
+R_ARC = 1.0                 # the arc of theta at the lens; its label sits below the axis, clear of the rays
 
 ALT = ("Two panels. (a) A sketch of the set-up, from the side: a broad lamp on the left sends light at many angles "
        "through an etalon, two glass plates a gap d apart. One ray at the angle theta bounces to and fro in the gap, "
@@ -144,7 +145,8 @@ def rings_fig(a, b):
         ray(a, (XB, ye), (XLENS, yl), width=style.VECTOR, at=0.55)
         a.segment((XLENS, yl), focus, color="accent", width=style.VECTOR)
     a.segment((XLENS, 0.0), focus, color="muted", width=style.CONSTR, dash="dashed")
-    a.angle((XLENS, 0.0), (xs, 0.0), focus, r"\theta", r=22)
+    a.arc((XLENS, 0.0), R_ARC, 0.0, math.degrees(TH), color="ink", width=style.CTRL)
+    a.label((XLENS + R_ARC, 0.0), r"\theta", pos="below", gap=2)
     a.point(focus, color="accent", r=1.8)
     ph.dimension(a, (xs + 0.15, focus[1]), (xs + 0.15, 0.0), r"f\theta", ext=False)
     a.caption = "the set-up"

@@ -1,0 +1,4 @@
+# The labels of figs/E3/e3-09-exr-ringdown.py in Vietnamese.
+'empty, $\tau_0$': 'rỗng, $\tau_0$'
+'gas, $\tau = 12.0\ \text{µs}$': 'chất khí, $\tau = 12{,}0\ \text{µs}$'
+'A graph of the power that leaks out of a cavity after a short pulse, against the time from 0 to 60 microseconds, on a logarithmic scale from 1 down to 0.005. Two straight lines fall from 1 at the start. The upper, less steep line is the empty cavity, with the storage time tau 0. The lower, steeper line is the cavity filled with a gas that absorbs, with the storage time tau = 12.0 microseconds.': 'Đồ thị công suất rò ra khỏi hốc cộng hưởng sau một xung ngắn, theo thời gian từ 0 đến 60 micrô giây, trên thang lôgarit từ 1 xuống 0,005. Hai đường thẳng đi xuống từ 1 lúc đầu. Đường trên, ít dốc hơn, là hốc cộng hưởng rỗng, với thời gian lưu tau 0. Đường dưới, dốc hơn, là hốc cộng hưởng chứa chất khí hấp thụ, với thời gian lưu tau = 12,0 micrô giây.'

@@ -35,6 +35,14 @@ title: Solutions
 5. Turn both while you look at them. The colour of the shell moves towards blue at a slant, while the paint keeps its colour at every angle.
 :::
 
+::: answer chk:fpi-cavity
+1. $c/(2L) = \qty{2.998e8}{m/s}/\qty{2.00}{m} = \qty{150}{MHz}$.
+2. $L = c/(2 \times \qty{1.2e9}{Hz}) = \qty{0.125}{m}$, which is \qty{12.5}{cm}.
+3. A round trip takes $2L/c = \qty{3.34}{ns}$, and $1 - R_1R_2 = 1 - 0.9603 = 0.0397$. So $\tau = \qty{3.34}{ns}/0.0397 = \qty{84}{ns}$.
+4. The width $\delta\nu = 1/(2\pi\tau)$ falls to half.
+5. $\mathcal{F} = 2\pi/0.005 = 1260$, and the power builds up by $4/T = 800$.
+:::
+
 ## Many beams
 
 ::: answer exr:fpi-width-exact
@@ -213,4 +221,110 @@ after multiplying the top and the bottom by $n_\mathrm{g}$. This is @eq:ifr-coat
 
 ::: hint exr:fpi-beetle-angle
 In (c), the angle in the formula is the angle of the light in air, measured from the normal to the layers.
+:::
+
+## Cavities
+
+::: answer exr:fpi-mode-count
+(a) \qty{999}{MHz}, about \qty{1.00}{GHz}. (c) \qty{0.316}{\micro m}. (d) \qty{316}{MHz}, to a lower frequency.
+:::
+
+::: solution exr:fpi-mode-count
+(a) @eq:fpi-modes gives $\qty{2.998e8}{m/s}/(2 \times \qty{0.150}{m}) = \qty{999}{MHz}$.
+
+(b) The band reaches \qty{0.6}{GHz} on each side of the centre. If a mode sits at the centre, its neighbours lie \qty{1.00}{GHz} away, outside the band, so one mode runs. If two modes sit \qty{0.50}{GHz} on each side of the centre, both lie inside the band, and two modes run.
+
+(c) A mode keeps its number $m = 2L/\lambda$. It moves by one spacing when $L$ changes by $L/m = \lambda/2 = \qty{0.316}{\micro m}$.
+
+(d) The frequency of a mode changes by the same fraction as $L$, in the other direction. The light has $\nu = \qty{2.998e8}{m/s}/\qty{632.8e-9}{m} = \qty{473.8}{THz}$. So the shift is $\qty{473.8}{THz} \times \qty{0.10e-6}{m}/\qty{0.150}{m} = \qty{316}{MHz}$, to a lower frequency. This is about a third of a spacing, as (c) gives.
+:::
+
+::: answer exr:fpi-photon-lifetime
+(a) \qty{48.3}{ns}. (b) \qty{3.29}{MHz}, \qty{300}{MHz} and 91. (c) 88.
+:::
+
+::: solution exr:fpi-photon-lifetime
+(a) A round trip takes $2L/c = \qty{3.336}{ns}$. The loss is $1 - 0.98 \times 0.95 = 0.069$. So $\tau = \qty{3.336}{ns}/0.069 = \qty{48.3}{ns}$.
+
+(b) @eq:fpi-width-time gives $\delta\nu = 1/(2\pi \times \qty{48.3e-9}{s}) = \qty{3.29}{MHz}$. The free spectral range is $c/(2L) = \qty{299.8}{MHz}$. The finesse is $299.8/3.29 = 91$.
+
+(c) $R = \sqrt{0.931} = 0.9649$, so $\mathcal{F} = \pi \times 0.9823/0.0351 = 88$. The derivation of @eq:fpi-storage used $\ln(R_1R_2) \approx -(1 - R_1R_2)$, which holds only for a small loss. Here $-\ln 0.931 = 0.0715$, about 3.5 percent more than 0.069. With this value $\tau = \qty{46.7}{ns}$, and the finesse comes out as 88, in agreement with @eq:fpi-finesse.
+:::
+
+::: answer exr:fpi-ringdown
+(a) \qty{16.7}{\micro s}. (c) $\alpha = \qty{7.8e-5}{m^{-1}}$, and one pass absorbs $3.9 \times 10^{-5}$.
+:::
+
+::: solution exr:fpi-ringdown
+(a) A round trip takes $2L/c = \qty{3.336}{ns}$, and $1 - R^2 = 2.0 \times 10^{-4}$. @eq:fpi-storage gives $\tau_0 = \qty{3.336}{ns}/(2.0 \times 10^{-4}) = \qty{16.7}{\micro s}$.
+
+(b) A round trip crosses the gas twice, a path of $2L$. The gas absorbs the part $2\alpha L$ of the light on the way, and the mirrors lose $1 - R^2$. For small losses these add, so @eq:fpi-storage becomes
+$$ \tau = \frac{2L}{c\,(1 - R^2 + 2\alpha L)} , \qquad \frac{1}{\tau} = \frac{c\,(1 - R^2)}{2L} + c\alpha = \frac{1}{\tau_0} + c\alpha . $$
+
+(c) $1/\tau = \qty{83\,333}{s^{-1}}$ and $1/\tau_0 = \qty{59\,960}{s^{-1}}$. Their difference is \qty{23\,370}{s^{-1}}, so $\alpha = \qty{23\,370}{s^{-1}}/\qty{2.998e8}{m/s} = \qty{7.8e-5}{m^{-1}}$. One pass through \qty{0.50}{m} absorbs $3.9 \times 10^{-5}$ of the light.
+
+(d) In the time $\tau$ the light travels $c\tau = \qty{3.6}{km}$, so it crosses the gas about $7000$ times. The small absorptions of all these passes add up, and they shorten the storage time by more than a quarter. The method measures a time, so a drift in the power of the source does not matter. This is cavity ring-down spectroscopy.
+:::
+
+::: answer exr:fpi-mode-cleaner
+(a) \qty{9.11}{MHz}. (b) \qty{18.2}{kHz}. (c) \qty{8.73}{\micro s} and 80 round trips. (d) 1.26 percent, equal to $2\pi/\mathcal{F}$.
+:::
+
+::: solution exr:fpi-mode-cleaner
+(a) $\qty{2.998e8}{m/s}/\qty{32.9}{m} = \qty{9.11}{MHz}$.
+
+(b) $\delta\nu = \qty{9.11}{MHz}/500 = \qty{18.2}{kHz}$.
+
+(c) @eq:fpi-width-time gives $\tau = 1/(2\pi \times \qty{18\,200}{Hz}) = \qty{8.73}{\micro s}$. A round trip takes $\qty{32.9}{m}/c = \qty{0.110}{\micro s}$, so the light survives $8.73/0.110 = 80$ round trips.
+
+(d) The light survives $1/(\text{loss})$ round trips, so the loss is $1/80 = 0.0126$. The value $2\pi/500 = 0.0126$ is the same, as @eq:fpi-finesse-loss says for any small loss in one round trip.
+
+(e) Off a peak, the waves inside do not add in step, and little light builds up. Then the light that the input mirror reflects is not cancelled, so almost all of it goes back. Only light within about \qty{18}{kHz} of a peak passes. A beam of another shape has its peaks at other frequencies. So the cavity also passes only one shape of beam, which gives it its name.
+:::
+
+::: answer exr:fpi-arm-phase
+(d) $(1 + r)/(1 - r) = 284$, against $4/T = 286$.
+:::
+
+::: solution exr:fpi-arm-phase
+(a) The light reflected at once is $-rE_0$. The light that enters has the field $tE_0$. It goes to the far mirror and back, gaining $e^{i\delta}$, and the part $t'$ leaves: $tt'e^{i\delta}E_0$. The part $r$ goes round again, and each extra round trip multiplies the field by $re^{i\delta}$. So
+$$ E_\mathrm{r} = -rE_0 + (1 - r^2)e^{i\delta}E_0\left(1 + re^{i\delta} + r^2e^{2i\delta} + \ldots\right) = -rE_0 + \frac{(1 - r^2)e^{i\delta}E_0}{1 - re^{i\delta}} . $$
+Over the common denominator the top is $-r + r^2e^{i\delta} + e^{i\delta} - r^2e^{i\delta} = e^{i\delta} - r$. This gives the stated result.
+
+(b) $\lvert e^{i\delta} - r\rvert^2 = 1 - 2r\cos\delta + r^2$, and $\lvert 1 - re^{i\delta}\rvert^2 = 1 - 2r\cos\delta + r^2$. They are equal, so $\lvert E_\mathrm{r}\rvert = \lvert E_0\rvert$. No light is lost, and all of it comes back.
+
+(c) For a small $\delta$, $e^{i\delta} \approx 1 + i\delta$. The top is then $(1 - r) + i\delta$, with the phase $\delta/(1 - r)$. The bottom is $(1 - r) - ir\delta$, with the phase $-r\delta/(1 - r)$. The phase of a ratio is the difference of the two, $\delta(1 + r)/(1 - r)$.
+
+(d) $r = \sqrt{0.986} = 0.99298$, so $(1 + r)/(1 - r) = 1.99298/0.00702 = 284$. With $1 + r \approx 2$ and $1 - r \approx T/2$ the factor is $4/T = 286$. A change $\Delta L$ of the length changes $\delta$ by $4\pi\Delta L/\lambda$. The light that comes back from the arm changes its phase 284 times as much as light that makes one round trip.
+:::
+
+## The lab
+
+::: answer exr:fpi-lab-slide
+(a) 92.2, 249.6, 404.0 and \qty{557.0}{mm^2}, with a mean step of \qty{154.9}{mm^2}. (b) $n = 1.52$. (c) $\theta_4 = 0.059$ and $f = \qty{12.7}{mm}$. (d) \qty{11.8}{mm} and \qty{13.4}{mm}, against the half width of \qty{12.5}{mm}.
+:::
+
+::: solution exr:fpi-lab-slide
+(a) The squares are $9.6^2 = 92.2$, $15.8^2 = 249.6$, $20.1^2 = 404.0$ and $23.6^2 = 557.0$, in \unit{mm^2}. The steps are 157.4, 154.4 and 153.0, and their mean is $(557.0 - 92.2)/3 = \qty{154.9}{mm^2}$.
+
+(b) $D = 2L = \qty{0.400}{m}$. @eq:fpi-plate-index gives
+$$ n = \frac{\qty{154.9e-6}{m^2} \times \qty{1.02e-3}{m}}{(\qty{0.400}{m})^2 \times \qty{650e-9}{m}} = 1.52 . $$
+
+(c) $\theta_4 = r_4/D = \qty{23.6}{mm}/\qty{400}{mm} = 0.059$. A beam of half width \qty{0.75}{mm} spreads at the angle $0.75/f$ beyond the focus. This must reach 0.059, so $f \le \qty{0.75}{mm}/0.059 = \qty{12.7}{mm}$.
+
+(d) The light of the fourth ring meets the slide at $\qty{200}{mm} \times 0.059 = \qty{11.8}{mm}$ from the axis. This is less than the half width of \qty{12.5}{mm}, so the slide catches it. The fifth ring has $\theta_5 = 26.7/400 = 0.0668$, and its light meets the plane of the slide at \qty{13.4}{mm}, beyond the edge.
+:::
+
+::: answer exr:fpi-lab-wedge
+(b) \qty{214}{nm}, \qty{1.28}{\micro m}, and $2.6 \times 10^{-5}$ rad, about 5 seconds of arc.
+:::
+
+::: solution exr:fpi-lab-wedge
+(a) Each dark ring has a fixed order $m$. By @der:fpi-plate-rings its angle obeys $\theta^2 = 2n^2(m_0 - m)/m_0$. As $d$ falls, $m_0$ falls towards $m$, and the ring shrinks. It vanishes at the centre when $m_0 = m$. The next ring vanishes when $m_0$ has fallen by one more. A fall of one in $2nd/\lambda$ is a fall of $\lambda/(2n)$ in $d$.
+
+(b) $\lambda/(2n) = \qty{650}{nm}/3.04 = \qty{214}{nm}$. Six rings give $6 \times \qty{214}{nm} = \qty{1.28}{\micro m}$ over \qty{5.0}{cm}. The angle between the faces is $\qty{1.28e-6}{m}/\qty{0.050}{m} = 2.6 \times 10^{-5}$ rad, about 5 seconds of arc.
+
+(c) The caliper reads to \qty{0.01}{mm}, which is \qty{10}{\micro m}. The change is eight times smaller than one step of the caliper.
+
+(d) Where the glass is thicker, $m_0$ grows. Each ring then moves outward, and a new ring appears at the centre each time $m_0$ passes a whole number.
 :::

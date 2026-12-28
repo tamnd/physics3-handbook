@@ -1,7 +1,7 @@
 ---
 title: Giao thoa nhiều chùm
 source: content/E3-optics/09-fabry-perot/index.md
-source_hash: "e78a961d"
+source_hash: "61eae88c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hai ứng dụng của nhiều chùm. (a) Độ truyền qua của kính lọc g
 
 Chương 7 tạo vân bằng hai chùm, và độ rọi năng lượng của chúng lên xuống theo $\cos^2(\delta/2)$, trơn và rộng. Làm sao nhiều chùm hơn lại cho đỉnh hẹp hơn thế rất nhiều? Chương này cộng nhiều chùm cùng pha và lệch pha. Chương cho thấy tổng gần bằng không với hầu hết mọi màu. Tổng chỉ lớn ở chỗ mọi chùm đều khớp pha. Cũng ý tưởng đó giải thích tấm gương làm hoàn toàn bằng thủy tinh trong suốt mà phản xạ tốt hơn mọi kim loại.
 
-Trước hết, chương cộng các chùm giữa hai gương song song như một cấp số nhân. Chương tìm ra hàm truyền qua Airy cùng hệ số độ mịn (@sec:fpi-many-beams). Sau đó chương xét giao thoa kế Fabry-Pérot, với khoảng phổ tự do, độ mịn và khả năng tách hai vạch sát nhau (@sec:fpi-etalon). Tiếp theo, chương dựng gương điện môi và kính lọc giao thoa từ các lớp dày một phần tư bước sóng. Nhờ chúng, chương giải thích màu của vài loài cánh cứng (@sec:fpi-filters-mirrors). Sau đó chương chuyển sang **hốc cộng hưởng quang học** của laser và các **mode dọc** của hốc. Chương cũng xét ánh sáng tích trữ trong các nhánh của LIGO. Chương kết thúc bằng bài thực hành tìm độ dày và chiết suất của bản thủy tinh từ các vân tròn của nó.
+Trước hết, chương cộng các chùm giữa hai gương song song như một cấp số nhân. Chương tìm ra hàm truyền qua Airy cùng hệ số độ mịn (@sec:fpi-many-beams). Sau đó chương xét giao thoa kế Fabry-Pérot, với khoảng phổ tự do, độ mịn và khả năng tách hai vạch sát nhau (@sec:fpi-etalon). Tiếp theo, chương dựng gương điện môi và kính lọc giao thoa từ các lớp dày một phần tư bước sóng. Nhờ chúng, chương giải thích màu của vài loài cánh cứng (@sec:fpi-filters-mirrors). Sau đó chương chuyển sang hốc cộng hưởng của laser và các mode của hốc, cùng ánh sáng tích trữ trong các nhánh của LIGO (@sec:fpi-cavity). Chương kết thúc bằng bài thực hành tìm chiết suất của bản thủy tinh từ các vân tròn và độ dày của bản (@sec:fpi-plate-lab).
 
 ## Mục tiêu
 
@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - định nghĩa và tính khoảng phổ tự do, độ mịn và năng suất phân giải của giao thoa kế Fabry-Pérot;
 - giải thích các vân tròn của etalon, gương điện môi và kính lọc giao thoa;
 - mô tả hốc cộng hưởng của laser và các mode của hốc, và hốc như nơi tích trữ ánh sáng trong một thời gian sống;
-- đo độ dày và chiết suất của bản thủy tinh từ các vân tròn của nó.
+- tìm chiết suất của bản thủy tinh từ các vân tròn và độ dày của bản.
 
 ## Bạn đã sẵn sàng chưa?
 
