@@ -1,7 +1,7 @@
 ---
 title: Đường vũ trụ và ánh sáng
 source: content/R1-special-relativity/05-spacetime-diagrams/01-std-world-lines.md
-source_hash: "c1db63cc"
+source_hash: "b67c1546"
 translator: agent
 reviewed_by: ""
 ---

@@ -61,7 +61,7 @@ At the unit event of the time axis of $S'$, $x/ct = \beta\gamma/\gamma = \beta$.
 The hyperbola touches the line of each time of $S'$ at the mark where that line meets the $ct'$ axis. For $S$ the same holds: the hyperbola touches the horizontal line $ct = \qty{1}{m}$ at the event $x = 0$. The figure looks the same from every frame, as the principle of relativity demands.
 
 ::: figure fig:std-hyperbolas {fig=r1-05-hyperbolas width=1}
-The hyperbolas that calibrate the axes, on the diagram of $S$ with $x$ and $ct$ in metres. The upper curve, $c^2t^2 - x^2 = \qty{1}{m^2}$, crosses each time axis at its first metre: the $ct$ axis of $S$, the $ct'$ axis of a frame at $0.6c$ at $x = 0.75$, $ct = 1.25$, and the axis of a frame at $-0.6c$. The side curves, $x^2 - c^2t^2 = \qty{1}{m^2}$, cross the space axes at their first metre. The dashed rays of light are the asymptotes of all four branches. At the mark of the $ct'$ axis, the tangent to the hyperbola runs parallel to the $x'$ axis.
+The hyperbolas that calibrate the axes, on the diagram of $S$ with $x$ and $ct$ in metres. The upper curve, $c^2t^2 - x^2 = \qty{1}{m^2}$, crosses each time axis at its first metre. It crosses the $ct$ axis of $S$, the $ct'$ axis of a frame at $0.6c$ at $x = 0.75$, $ct = 1.25$, and the axis of a frame at $-0.6c$. The side curves, $x^2 - c^2t^2 = \qty{1}{m^2}$, cross the space axes at their first metre. The dashed rays of light are the asymptotes of all four branches. At the mark of the $ct'$ axis, the tangent to the hyperbola runs parallel to the $x'$ axis.
 :::
 
 ## The flash on the diagram
@@ -84,5 +84,5 @@ $$
 1. Find the angle by which each axis of $S'$ turns at $0.8c$, and the angle between the two axes.
 2. Where are the unit events of the two axes of $S'$ at $0.8c$, on the diagram of $S$? Check that each lies on its hyperbola.
 3. A line on the diagram of $S$ is parallel to the $x'$ axis of $S'$. What do the events on it have in common?
-4. Why are the axes of $S'$ not perpendicular on the paper, although $S'$ is just as good a frame as $S$?
+4. Why are the axes of $S'$ not perpendicular on the paper, although $S'$ is as good a frame as $S$?
 :::

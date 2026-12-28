@@ -49,7 +49,7 @@ The clock of the ship moves at $0.8c$, so it runs slow by $\gamma = 1/\sqrt{1 - 
 
 The answer leaves the ship at $x = 4$ light years and $ct = 5$ light years, and runs back at $c$. Its world line is $x = 4 - (ct - 5)$, which reaches $x = 0$ at $ct = 9$ light years. The answer reaches the Earth 9 years after the departure.
 
-*Check.* The Earth sent at 1 year and the ship received at 3 years of its own clock, a factor of 3. The ship sent at 3 years of its clock, and the Earth received at 9 years, the same factor of 3. That must be so, since the Earth moves away from the ship at $0.8c$ just as the ship moves away from the Earth. Chapter 10 finds this factor as the Doppler factor of light, $\sqrt{(1 + \beta)/(1 - \beta)} = \sqrt{1.8/0.2} = 3$.
+*Check.* The Earth sent at 1 year and the ship received at 3 years of its own clock, a factor of 3. The ship sent at 3 years of its clock, and the Earth received at 9 years, the same factor of 3. That must be so, since the Earth moves away from the ship at $0.8c$ in the same way as the ship moves away from the Earth. Chapter 10 finds this factor as the Doppler factor of light, $\sqrt{(1 + \beta)/(1 - \beta)} = \sqrt{1.8/0.2} = 3$.
 :::
 
 ::: figure fig:std-chase {fig=r1-05-chase width=0.7}

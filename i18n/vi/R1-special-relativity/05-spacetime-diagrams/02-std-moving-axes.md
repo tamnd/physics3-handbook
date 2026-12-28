@@ -1,7 +1,7 @@
 ---
 title: Các trục của một hệ quy chiếu chuyển động
 source: content/R1-special-relativity/05-spacetime-diagrams/02-std-moving-axes.md
-source_hash: "c90ed4ba"
+source_hash: "5c99a510"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Tại sự kiện đơn vị của trục thời gian của $S'$, $x/ct = \beta\
 Hypebol tiếp xúc với đường của mỗi thời điểm của $S'$ tại vạch mà đường ấy gặp trục $ct'$. Với $S$ cũng vậy: hypebol tiếp xúc với đường nằm ngang $ct = \qty{1}{m}$ tại sự kiện $x = 0$. Nhìn từ hệ quy chiếu nào, hình vẽ cũng như nhau, đúng như nguyên lí tương đối đòi hỏi.
 
 ::: figure fig:std-hyperbolas {fig=r1-05-hyperbolas width=1}
-Các hypebol chia độ cho các trục, trên giản đồ của $S$ với $x$ và $ct$ tính bằng mét. Đường cong phía trên, $c^2t^2 - x^2 = \qty{1}{m^2}$, cắt mỗi trục thời gian tại mét đầu tiên của nó: trục $ct$ của $S$, trục $ct'$ của một hệ quy chiếu chuyển động với tốc độ $0{,}6c$ tại $x = 0{,}75$, $ct = 1{,}25$, và trục thời gian của một hệ quy chiếu chuyển động với vận tốc $-0{,}6c$. Các đường cong hai bên, $x^2 - c^2t^2 = \qty{1}{m^2}$, cắt các trục không gian tại mét đầu tiên của chúng. Các tia sáng đứt nét là tiệm cận của cả bốn nhánh. Tại vạch của trục $ct'$, tiếp tuyến của hypebol song song với trục $x'$.
+Các hypebol chia độ cho các trục, trên giản đồ của $S$ với $x$ và $ct$ tính bằng mét. Đường cong phía trên, $c^2t^2 - x^2 = \qty{1}{m^2}$, cắt mỗi trục thời gian tại mét đầu tiên của nó. Nó cắt trục $ct$ của $S$, trục $ct'$ của một hệ quy chiếu chuyển động với tốc độ $0{,}6c$ tại $x = 0{,}75$, $ct = 1{,}25$, và trục thời gian của một hệ quy chiếu chuyển động với vận tốc $-0{,}6c$. Các đường cong hai bên, $x^2 - c^2t^2 = \qty{1}{m^2}$, cắt các trục không gian tại mét đầu tiên của chúng. Các tia sáng đứt nét là tiệm cận của cả bốn nhánh. Tại vạch của trục $ct'$, tiếp tuyến của hypebol song song với trục $x'$.
 :::
 
 ## Lần lóe sáng trên giản đồ
