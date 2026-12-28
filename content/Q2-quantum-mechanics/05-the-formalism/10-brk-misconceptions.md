@@ -21,7 +21,7 @@ $\hat{A}\,\lvert\psi\rangle$ is one fixed ket, but a measurement has several pos
 :::
 
 ::: misconception mis:brk-no-star (A bra is the same column of numbers, written as a row)
-For real numbers this is true. With complex ones each number needs a star. Without it, $\lvert\mathrm{C}_+\rangle$ would have $1 \cdot 1 + i \cdot i = 0$ as the square of its length. A state that is surely there would have the probability zero. With the star it is $1 + 1 = 2$, and the factor $\frac12$ makes 1 of it (@sec:brk-inner).
+For real numbers this is true. With complex ones each number needs a star. Without it, $\lvert\mathrm{C}_+\rangle$ would have $1 \cdot 1 + i \cdot i = 0$ as the square of its length. A state that is surely there would have the probability zero. With the star it is $1 + 1 = 2$, and the factor $\frac12$ makes 1 of it (@sec:brk-inner-product).
 :::
 
 ::: misconception mis:brk-mixture ($\lvert45°\rangle$ means that half of the photons are H and half are V)

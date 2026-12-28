@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/05-the-formalism/10-brk-misconceptions.md
-source_hash: "a339d2f4"
+source_hash: "36e98b5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $\hat{A}\,\lvert\psi\rangle$ là một ket xác định, còn phép đo thì có
 :::
 
 ::: misconception mis:brk-no-star (Bra cũng là cột số ấy, viết thành hàng)
-Với số thực thì đúng. Với số phức, mỗi số cần một dấu sao. Không có nó, bình phương độ dài của $\lvert\mathrm{C}_+\rangle$ sẽ là $1 \cdot 1 + i \cdot i = 0$. Một trạng thái chắc chắn có đó lại có xác suất bằng không. Có dấu sao, ta được $1 + 1 = 2$, và thừa số $\frac12$ đưa nó về 1 (@sec:brk-inner).
+Với số thực thì đúng. Với số phức, mỗi số cần một dấu sao. Không có nó, bình phương độ dài của $\lvert\mathrm{C}_+\rangle$ sẽ là $1 \cdot 1 + i \cdot i = 0$. Một trạng thái chắc chắn có đó lại có xác suất bằng không. Có dấu sao, ta được $1 + 1 = 2$, và thừa số $\frac12$ đưa nó về 1 (@sec:brk-inner-product).
 :::
 
 ::: misconception mis:brk-mixture ($\lvert45°\rangle$ nghĩa là một nửa số photon là H, một nửa là V)
