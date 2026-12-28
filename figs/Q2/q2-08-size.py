@@ -5,7 +5,7 @@ from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph
 
 LOW, TOP, END = -4.2, 4.2, 4.0
-LAWS = ((lambda b: 1 / b ** 2, "accent"), (lambda b: -2 / b, "series1"), (lambda b: 1 / b ** 2 - 2 / b, "ink"))
+LAWS = ((lambda b: 1 / b ** 2, "series2"), (lambda b: -2 / b, "series1"), (lambda b: 1 / b ** 2 - 2 / b, "ink"))
 ALT = ("Three curves against the size b from 0 to 4. The kinetic energy, red, comes down steeply from the top and creeps to zero. The attraction, blue, "
        "comes up from below and creeps to zero more slowly. Their sum, black, falls from the top, crosses zero at one half, has its "
        "lowest place at 1 with the energy minus 1, marked by a dot, and rises slowly towards zero.")
@@ -20,6 +20,6 @@ def size(c):
         pts = [(END * i / 800, f(END * i / 800)) for i in range(1, 801)]
         c.path([g(*q) for q in pts if LOW <= q[1] <= TOP], color=col, width=style.CURVE)
     c.point(g(1, -1), color="ink", r=2.3)
-    c.text(g(0.62, 1 / 0.62 ** 2), "kinetic energy", pos="above right", color="accent", size="footnotesize", gap=2)
+    c.text(g(0.62, 1 / 0.62 ** 2), "kinetic energy", pos="above right", color="series2", size="footnotesize", gap=2)
     c.text(g(0.85, -2 / 0.85), "attraction", pos="below right", color="series1", size="footnotesize", gap=2)
     c.text(g(2.6, 1 / 2.6 ** 2 - 2 / 2.6), "sum", pos="above", size="footnotesize", gap=3)

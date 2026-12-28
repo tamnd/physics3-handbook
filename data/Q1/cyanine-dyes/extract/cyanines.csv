@@ -1,0 +1,6 @@
+# J. Autschbach, J. Chem. Educ. 84, 1840 (2007), Table 1: symmetric cyanines Me2N-(CH=CH)k-CH=NMe2+, written by data/Q1/cyanine-dyes/fetch.py; the number of pi electrons is 2 n_homo; wavelengths in nm
+k,n_homo,lambda_calc_nm,lambda_exp_nm
+0,3,314,313
+1,4,416,416
+2,5,518,519
+3,6,621,625

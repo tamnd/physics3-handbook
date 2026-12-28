@@ -4,7 +4,7 @@
 from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph
 
-LAWS = [("A", 1, "ink"), ("B", 0.5, "accent"), ("C", 3, "series1")]
+LAWS = [("A", 1, "ink"), ("B", 0.5, "series2"), ("C", 3, "series1")]
 LOW, TOP, END = -2.6, 2.2, 5.0
 
 
@@ -25,5 +25,5 @@ def powers(c):
         pts = [(END * i / 1000, energy(END * i / 1000, s)) for i in range(1, 1001)]
         c.path([g(*q) for q in pts if LOW <= q[1] <= TOP], color=col, width=style.CURVE)
     c.text(g(3.0, energy(3.0, 1)), "A", pos="above", size="footnotesize", gap=3)
-    c.text(g(3.0, energy(3.0, 0.5)), "B", pos="below", size="footnotesize", color="accent", gap=3)
+    c.text(g(3.0, energy(3.0, 0.5)), "B", pos="below", size="footnotesize", color="series2", gap=3)
     c.text(g(0.97, energy(0.97, 3) if energy(0.97, 3) > LOW else -1.0), "C", pos="right", size="footnotesize", color="series1", gap=4)

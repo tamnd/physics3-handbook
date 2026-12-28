@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-13-hydrogen.py in Vietnamese.
+'(a)~the lowest state': '(a)~trạng thái thấp nhất'
+'(b)~the levels': '(b)~các mức'
+'Bohr orbit': 'quỹ đạo Bohr'
+'Two graphs. Graph a: the probability per unit distance against r in units of a0, from 0 to 6. A solid curve starts at zero, rises to a peak at r equal to 1 and falls slowly towards zero. A dashed vertical line at 1 is labelled Bohr orbit, and the area under the curve from 0 to 1 is shaded. Graph b: horizontal lines at minus 13.6, minus 3.4, minus 1.5, minus 0.85 and minus 0.54 electronvolts, labelled n equals 1 to 5, on an energy axis from minus 14 to 0. Beside each line is the number of states, 1, 4, 9, 16 and 25.': 'Hai đồ thị. Đồ thị a: xác suất trên một đơn vị khoảng cách theo r tính theo đơn vị a0, từ 0 đến 6. Một đường nét liền bắt đầu từ không, lên tới đỉnh tại r bằng 1 rồi giảm chậm về không. Một đường thẳng đứng nét đứt tại 1 được ghi quỹ đạo Bohr, và diện tích dưới đường cong từ 0 đến 1 được tô màu. Đồ thị b: các đường nằm ngang tại trừ 13,6; trừ 3,4; trừ 1,5; trừ 0,85 và trừ 0,54 eV, ghi n bằng 1 đến 5, trên một trục năng lượng từ trừ 14 đến 0. Bên cạnh mỗi đường là số trạng thái: 1, 4, 9, 16 và 25.'
+'states': 'trạng thái'
