@@ -6080,6 +6080,21 @@ entries:
     home: M3
     source: university textbooks
     note: two Lagrangians that differ by the time derivative of a function of the coordinates and time
+  - en: generalized momentum
+    vi: động lượng suy rộng
+    home: M3
+    source: university textbooks
+    note: the derivative of the Lagrangian with respect to the rate of a coordinate
+  - en: cyclic coordinate
+    vi: tọa độ cyclic
+    home: M3
+    source: university textbooks
+    note: a coordinate that does not appear in the Lagrangian; its generalized momentum is constant
+  - en: energy function
+    vi: hàm năng lượng
+    home: M3
+    source: university textbooks
+    note: the sum of each rate times its momentum, less the Lagrangian; kept when time is missing from the Lagrangian
   - en: virtual work
     vi: công ảo
     home: M3
