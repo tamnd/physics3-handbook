@@ -22,7 +22,7 @@ ALT = ("Three pictures with three bars each, for magnets along x, y and z. Beam 
 @figure("q2-09-ex-bars", size=(FULL, 2.0), panels=3, share=False, alt=ALT)
 def ex_bars(*panels):
     for c, (name, chances) in zip(panels, BEAMS.items()):
-        g = ph.Frame(c, (0, 3), (0, 1.1), box=(0, 0, 2.9, 2.5))
+        g = ph.Frame(c, (0, 3), (0, 1.25), box=(0, 0, 2.9, 2.6))
         g.axes("", "P_+", "", "", xticks=[], yticks=[0, 0.5, 1], over=(0.12, 0.1), grid=False)
         for i, (p, axis) in enumerate(zip(chances, "xyz")):
             x, y = g(i + 0.5, 0)

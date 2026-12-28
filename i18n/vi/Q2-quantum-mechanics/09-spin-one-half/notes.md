@@ -26,7 +26,7 @@ Các neutron có spin đã biết là một công cụ để nhìn vào bên tro
 
 ## Sách khác
 
-Feynman mở đầu cả giáo trình cơ học lượng tử của ông bằng những nam châm nối tiếp nhau, và ông tìm các danh sách cho mọi hướng mà không cần bảng nào [@feynman1965]. Griffiths và Schroeter viết gần với chương này, với nhiều bài tập về các bảng số [@griffiths2018]. Shankar bàn sâu hơn về các phép quay của spin [@shankar1994].
+Feynman mở đầu cả giáo trình cơ học lượng tử của ông bằng những nam châm nối tiếp nhau. Ông tìm các danh sách cho mọi hướng mà không cần bảng nào [@feynman1965]. Griffiths và Schroeter viết gần với chương này, với nhiều bài tập về các bảng số [@griffiths2018]. Shankar bàn sâu hơn về các phép quay của spin [@shankar1994].
 
 ## Thảo luận
 
