@@ -47,7 +47,7 @@ A regulator gives a steady $\qty{5.0}{V}$ at $\qty{200}{mA}$, but only while its
 :::
 
 ::: figure fig:dio-exr-supply {fig=e2-03-exr-supply width=1}
-A small mains supply: a transformer of $\qty{9.0}{V}$ rms, a bridge rectifier, a capacitor $C$ and a regulator, which gives $\qty{5.0}{V}$ at $\qty{200}{mA}$ as long as its input stays above $\qty{7.0}{V}$.
+A small mains supply has a transformer of $\qty{9.0}{V}$ rms, a bridge rectifier, a capacitor $C$ and a regulator. The regulator gives $\qty{5.0}{V}$ at $\qty{200}{mA}$ as long as its input stays above $\qty{7.0}{V}$.
 :::
 
 ::: exercise exr:dio-pulse-rms {level=2 kind=estimation}

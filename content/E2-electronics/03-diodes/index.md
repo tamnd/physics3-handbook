@@ -10,7 +10,7 @@ Plug a phone charger into the wall and put a multimeter on DC volts across the p
 
 Chapter 2 showed what a network of resistors, capacitors and coils can do to a sine. It makes the sine larger or smaller and shifts it, and that is all. A sine of $\qty{50}{Hz}$ goes in, and a sine of $\qty{50}{Hz}$ comes out. A transformer can make it smaller, but it is still a sine with a mean of zero. No such network can make a steady voltage out of a sine, because every part of it is linear. To get one sign out of two, the charger needs a part that treats the two signs differently. That part is the diode.
 
-A diode lets current through in one direction and almost none in the other. It is the first part of this volume that does not obey Ohm's law, and also the simplest. Its curve of current against voltage is not a line but an exponential, and the exponential comes from the physics of the junction inside it. So the question of this chapter sounds practical and turns out to be one of physics too: how does a phone charger turn AC into DC?
+A diode lets current through in one direction and almost none in the other. It is the first part of this volume that does not obey Ohm's law, and also the simplest. Its curve of current against voltage is not a line but an exponential, and the exponential comes from the physics of the junction inside it. So the question of this chapter sounds practical but is one of physics too: how does a phone charger turn AC into DC?
 
 The chapter first describes the diode as a device, from the data sheet of a common small diode, the 1N4148. It gives three models of it, each good for some questions. Then it gives the exponential law of the diode, which says how its voltage changes with the current and with the temperature. With the diode in hand, it builds rectifiers, smooths their output with a capacitor and finds the ripple that is left. Then it opens a phone charger on paper, to see why it is so small. The second half of the chapter meets diodes with other jobs. The Zener diode holds a voltage, the LED gives light, and the photodiode measures it. It ends with a lab that measures the curve of a diode with an Arduino board.
 
@@ -20,9 +20,9 @@ The chapter uses the load line and the Norton equivalent of Chapter 1, and the f
 
 After this chapter you can:
 
-- read the curve of a diode from its data sheet, and choose the model of the diode, as a switch, as a fixed drop or as a drop with a resistance, that is good enough for a question;
+- read the curve of a diode from its data sheet, and choose the model that is good enough for a question: a switch, a fixed drop or a drop with a resistance;
 - find the current of a circuit with a diode from its load line, and say how far each model is off;
-- use the exponential law of the diode, find the change of its voltage for a factor of ten in its current, and find its ideality factor from two readings;
+- use the exponential law of the diode, find how much its voltage rises for ten times the current, and find its ideality factor from two readings;
 - design a rectifier with a smoothing capacitor, find its ripple, and say why its diodes carry short pulses of large current;
 - describe the stages of a phone charger, and say why it can be small and why it must not be opened;
 - choose the resistor of an LED, use a Zener diode as a reference, and use a photodiode as a source of current;

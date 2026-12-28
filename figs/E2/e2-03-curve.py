@@ -30,8 +30,9 @@ def panel(c, top: float, ticks, caption: str, knee: float):
     for i, v in SHEET:
         if i <= top:
             f.point(v, i, r=1.6, color="ink")
-    c.path([f(knee, 0), f(knee, 0.3 * top)], color="muted", width=style.CTRL, dash="dashed")
-    c.text(f(knee, 0.3 * top), "seems to start", pos="left", size="footnotesize", color="muted")
+    # the words stand above the dash, from the axis on, where neither scale has the curve
+    c.path([f(knee, 0), f(knee, 0.45 * top)], color="muted", width=style.CTRL, dash="dashed")
+    c.text(f(0.03, 0.53 * top), "seems to start", pos="right", size="footnotesize", color="muted")
     c.caption = caption
 
 

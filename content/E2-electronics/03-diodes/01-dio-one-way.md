@@ -2,18 +2,18 @@
 title: A valve for current
 ---
 
-A bicycle tyre has a valve that lets air in and keeps it from coming out. Pump, and the air goes in; stop, and the valve closes. A diode does the same for charge. It lets a current through in one direction and stops almost all of it in the other. This section describes the diode the way an engineer meets it: a part with two leads, a curve on a data sheet and a few numbers. It then gives three models of it, from rough to close, and says which model answers which question.
+A bicycle tyre has a valve that lets air in and keeps it from coming out. Pump, and the air goes in; stop, and the valve closes. A diode does the same for charge. It lets a current through in one direction and stops almost all of it in the other. This section describes the diode as an engineer meets it: a part with two leads, a curve on a data sheet and a few numbers. It then gives three models of it, from rough to close, and says which model answers which question.
 
 ## Two leads and one direction
 
 ::: figure fig:dio-valve {fig=e2-03-valve width=0.9}
-(a) A 1N4148, a small glass diode about $\qty{3.4}{mm}$ long, with a black band at one end, and its symbol: a triangle that points from the anode to the cathode, and a bar at the cathode, on the side of the band. (b) A diode in series with a lamp and a battery of $\qty{4.5}{V}$. Turned one way, with the triangle along the current, the lamp lights. Turned the other way, no current flows and the lamp stays dark.
+(a) A 1N4148, a small glass diode about $\qty{3.4}{mm}$ long, with a black band at one end. Its symbol is a triangle that points from the anode to the cathode, with a bar at the cathode, on the side of the band. (b) A diode in series with a lamp and a battery of $\qty{4.5}{V}$. Turned one way, with the triangle along the current, the lamp lights. Turned the other way, no current flows and the lamp stays dark.
 :::
 
 A diode has two leads. One is the **anode** and the other the **cathode**, and a band printed on the body marks the cathode (@fig:dio-valve (a)). The symbol is a triangle that points along the direction in which current may flow, with a bar across its tip. Put a diode in series with a lamp and a battery of $\qty{4.5}{V}$ (@fig:dio-valve (b)). With the anode towards the positive terminal the lamp lights, and with the diode turned round it stays dark. We say that the diode is **forward biased** in the first case and **reverse biased** in the second.
 
 ::: definition def:dio-diode (Diode)
-A **diode** is a part with two terminals, the anode and the cathode, that passes a large current when the anode is a few tenths of a volt positive with respect to the cathode, and a very small current when the voltage has the other sign. Its current $I_\mathrm{D}$ is counted from the anode to the cathode through the diode, and its voltage $V_\mathrm{D}$ is the potential of the anode less that of the cathode.
+A **diode** is a part with two terminals, the anode and the cathode. It passes a large current when the anode is a few tenths of a volt positive with respect to the cathode, and a very small current when the voltage has the other sign. Its current $I_\mathrm{D}$ is counted from the anode to the cathode through the diode. Its voltage $V_\mathrm{D}$ is the potential of the anode less that of the cathode.
 :::
 
 The signs in the definition matter. A forward current and a forward voltage are both positive. So the curve of the diode lies in the first quadrant when it conducts, and in the third, close to the axis, when it blocks.
@@ -35,7 +35,7 @@ Look at these numbers for a moment. Each step of the current by a factor of ten 
 A circuit with a diode cannot be solved with Ohm's law. But most questions do not need the whole curve, and a simple model of the diode often gives the answer to a few percent. Chapter 1 did the same with the lamp: over the range that matters, a simpler rule can stand in for a part that does not obey Ohm's law. @fig:dio-models draws three rules for the diode, each over the true curve.
 
 ::: figure fig:dio-models {fig=e2-03-models width=1}
-Three models of the 1N4148, each drawn over its curve from @fig:dio-curve, light. (a) The ideal diode: a closed switch for a forward current, an open switch for a reverse voltage. (b) The fixed drop: no current below $V_\mathrm{F} = \qty{0.7}{V}$, and any forward current at $V_\mathrm{F}$. (c) The drop with a resistance: a line through the points at $\qty{1}{mA}$ and $\qty{10}{mA}$, with the slope $1/r$ and $r = \qty{12}{Ω}$, that meets the axis at $V_0 = \qty{0.61}{V}$.
+Three models of the 1N4148, each drawn over its curve from @fig:dio-curve, light. (a) The ideal diode: a closed switch for a forward current, an open switch for a reverse voltage. (b) The fixed drop: no current below $V_\mathrm{F} = \qty{0.7}{V}$, and any forward current at $V_\mathrm{F}$. (c) The drop with a resistance: a line through the points at $\qty{1}{mA}$ and $\qty{10}{mA}$, with the slope $1/r$, where $r = \qty{12}{Ω}$. It meets the axis at $V_0 = \qty{0.61}{V}$.
 :::
 
 The **ideal diode** is a switch (@fig:dio-models (a)). With a forward current it is a wire, $V_\mathrm{D} = 0$. With a reverse voltage it is an open circuit, $I_\mathrm{D} = 0$. This model is good when the other voltages in the circuit are tens of volts. Then a few tenths of a volt across the diode do not matter.
@@ -63,7 +63,7 @@ The example gives the rule for choosing a model. Compare the drop of the diode w
 Why does a piece of silicon pass current one way only? A full answer needs the energy bands of a solid, and C5 gives it. Here is the picture in words, enough to read the rest of this chapter (@fig:dio-junction).
 
 ::: figure fig:dio-junction {fig=e2-03-junction width=1}
-A pn junction, not to scale. (a) With no voltage: on the p side, holes, drawn as open circles; on the n side, free electrons, drawn as dots. Between them lies a thin depletion region with no free carriers, where the fixed charges of the dopant atoms, negative on the p side and positive on the n side, make an electric field. (b) Forward bias: the depletion region is thinner, the barrier is lower, and carriers cross. (c) Reverse bias: the region is wider, the barrier is higher, and almost no carriers cross.
+A pn junction, not to scale. (a) With no voltage: on the p side, holes, drawn as open circles; on the n side, free electrons, drawn as dots. Between them lies a thin depletion region with no free carriers. There the fixed charges of the dopant atoms, negative on the p side and positive on the n side, make an electric field. (b) Forward bias: the depletion region is thinner, the barrier is lower, and carriers cross. (c) Reverse bias: the region is wider, the barrier is higher, and almost no carriers cross.
 :::
 
 Pure silicon has very few free charge carriers. Add a trace of phosphorus, often less than one atom in a million, and each phosphorus atom gives a free electron: the silicon becomes **n-type**. Add boron instead, and each boron atom takes an electron from its neighbours. It leaves a missing electron, a hole, that moves like a positive charge, as in E1: the silicon becomes **p-type**. A diode is one crystal of silicon, p-type at one end and n-type at the other. The meeting place is the **pn junction**.

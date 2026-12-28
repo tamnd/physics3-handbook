@@ -16,7 +16,7 @@ title: Solutions
 1. $\qty{4.5}{V} - \qty{0.7}{V} = \qty{3.8}{V}$, just the rating of the lamp.
 2. $\qty{0.73}{V}/\qty{10}{mA} = \qty{73}{Ω}$. At $\qty{1}{mA}$ it is $\qty{0.62}{V}/\qty{1}{mA} = \qty{620}{Ω}$, more than eight times as large. The ratio is not a fixed property of the diode.
 3. Almost all of the $\qty{9.0}{V}$ lies across the diode. The current is at most $\qty{25}{nA}$, which drops only $\qty{25}{nA} \times \qty{470}{Ω} = \qty{12}{\mu V}$ across the resistor.
-4. On $\qty{24}{V}$ through $\qty{2.2}{kΩ}$ the ideal model is good: it gives $\qty{10.9}{mA}$ against $\qty{10.6}{mA}$ with the drop, 3 percent high. On a cell of $\qty{1.5}{V}$ the drop is half of the source, and the answer depends on its exact value, so use the curve, or at least the model with the resistance.
+4. On $\qty{24}{V}$ through $\qty{2.2}{kΩ}$ the ideal model is good: it gives $\qty{10.9}{mA}$ against $\qty{10.6}{mA}$ with the drop, 3 percent high. On a cell of $\qty{1.5}{V}$ the drop is half of the source, and the answer depends on its exact value. So use the curve, or at least the model with the resistance.
 :::
 
 ::: answer chk:dio-shockley
@@ -169,7 +169,7 @@ Design for the worst case: the peak at the low mains, less the two drops, must s
 
 (b) The mains has the period $\qty{20}{ms}$, so the charger rides through a gap of one and a half periods.
 
-(c) The switching stage takes a power, not a current: as the capacitor falls, the feedback keeps the switch closed longer, and the stage draws more current at the lower voltage. The output stays at $\qty{5.0}{V}$ until the capacitor is too low for the stage to work. Only the energy of the capacitor and the power of the load count.
+(c) The switching stage takes a power, not a current. As the capacitor falls, the feedback keeps the switch closed longer, and the stage draws more current at the lower voltage. The output stays at $\qty{5.0}{V}$ until the capacitor is too low for the stage to work. Only the energy of the capacitor and the power of the load count.
 :::
 
 ::: answer exr:dio-charger-losses

@@ -15,7 +15,7 @@ Draw the current on a log scale, as @fig:dio-log-curve does. The curve that bent
 ::: law law:dio-shockley (The diode law) {lean="none: an empirical law with a fitted ideality factor; the evidence is the measured curve of each diode, as in the data sheet of the 1N4148"}
 The current of a diode at the voltage $V_\mathrm{D}$ is
 $$ I_\mathrm{D} = I_\mathrm{S}\left(\mathrm{e}^{V_\mathrm{D}/(nV_\mathrm{T})} - 1\right) , \qquad V_\mathrm{T} = \frac{k_\mathrm{B}T}{e} , $$ {#eq:dio-shockley}
-where $T$ is the temperature of the junction, $V_\mathrm{T}$ is the **thermal voltage**, $I_\mathrm{S}$ is the saturation current of the diode, and $n$ is its **ideality factor**, a pure number between 1 and 2.
+where $T$ is the temperature of the junction and $V_\mathrm{T}$ is the **thermal voltage**. The saturation current of the diode is $I_\mathrm{S}$, and its **ideality factor** $n$ is a pure number between 1 and 2.
 :::
 
 Each part of the law has a meaning. The thermal voltage is the energy $k_\mathrm{B}T$ of the heat motion, in volts: at $\qty{25}{°C}$ it is $\const{k_B} \times \qty{298.15}{K}/\const{e} = \qty{25.7}{mV}$. The **saturation current** $I_\mathrm{S}$ is tiny, a few nanoamperes in a small silicon diode, and it sets where the curve lies along the voltage axis. The ideality factor $n$ sets its slope. For a forward voltage of a few tenths of a volt the exponential is huge, and the $-1$ does not matter. For a reverse voltage of more than a few $nV_\mathrm{T}$ the exponential is close to zero, and the current is $-I_\mathrm{S}$, whatever the voltage. That is the small reverse current of the diode, and the reason for the name "saturation".
