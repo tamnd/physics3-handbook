@@ -45,5 +45,5 @@ def lab_fit_fig(c):
             """The voltage where the fitted line reaches the current 10^k A."""
             return (k * math.log(10) - a) / b
         # the name to the left of the line at 1 mA, the slope to the right of it at 25 uA, clear of the points
-        c.text(f(on_line(-3.0) - 0.03, -3.0), name, pos="left", size="footnotesize", color=color)
-        c.label(f(on_line(-4.6) + 0.03, -4.6), rf"n = {n:.2f}", pos="right", size="footnotesize", color=color)
+        c.text(f(on_line(-3.0) - 0.03, -3.0), name, pos="left", size="footnotesize", color=color, halo=True)
+        c.label(f(on_line(-4.6) + 0.03, -4.6), rf"n = {n:.2f}", pos="right", size="footnotesize", color=color, halo=True)
