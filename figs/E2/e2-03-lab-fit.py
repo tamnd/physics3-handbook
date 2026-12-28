@@ -34,14 +34,16 @@ def lab_fit_fig(c):
     for k in range(-6, -2):
         for m in range(2, 10):
             c.tick(f(0.2, k + math.log10(m)), (1, 0), length=1.6)
-    for (vs, cs, a, b, _, n), hollow, color, name, side in (
-            (FITS[0], False, "ink", "1N4148", "left"), (FITS[1], True, "accent", "red LED", "right")):
+    for (vs, cs, a, b, _, n), hollow, color, name in (
+            (FITS[0], False, "ink", "1N4148"), (FITS[1], True, "accent", "red LED")):
         lo, hi = vs[0] - 0.04, vs[-1] + 0.04
         f.curve(lambda v, a=a, b=b: (a + b * v) / math.log(10), lo, hi, color=color, width=style.VECTOR)
         for v, i in zip(vs, cs):
             c.point(f(v, math.log10(i)), r=1.9, color=color, hollow=hollow)
-        mid = (vs[0] + vs[-1]) / 2
-        y = (a + b * mid) / math.log(10)
-        c.text(f(mid, y), name, pos="above " + side, size="footnotesize", color=color)
-        c.label(f(mid, y), rf"n = {n:.2f}", pos="below " + ("right" if side == "left" else "left"),
-                size="footnotesize", color=color)
+
+        def on_line(k, a=a, b=b):
+            """The voltage where the fitted line reaches the current 10^k A."""
+            return (k * math.log(10) - a) / b
+        # the name to the left of the line at 1 mA, the slope to the right of it at 25 uA, clear of the points
+        c.text(f(on_line(-3.0) - 0.03, -3.0), name, pos="left", size="footnotesize", color=color)
+        c.label(f(on_line(-4.6) + 0.03, -4.6), rf"n = {n:.2f}", pos="right", size="footnotesize", color=color)

@@ -24,7 +24,7 @@ ALT = ("A circuit beside a box marked Arduino, which has four pins on its right 
 @figure("e2-03-lab-setup", size=(WIDE, 2.1), alt=ALT)
 def lab_setup(c):
     black_box(c, 0.0, -0.05, XB, 2.0, None)
-    c.text((XB / 2, 1.0), "Arduino", pos="center", size="footnotesize")
+    c.text((XB / 2, 0.6), "Arduino", pos="center", size="footnotesize")
     for y, name in ((YA1, "A1"), (Y9, "9"), (YA0, "A0"), (YG, "GND")):
         c.text((XB - 0.04, y), name, pos="left", size="footnotesize")
     ph.wire(c, [(XB, Y9), (1.0, Y9)])

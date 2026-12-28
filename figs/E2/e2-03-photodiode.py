@@ -51,7 +51,7 @@ def photodiode(a, b):
 
     f = ph.Frame(b, (-5.5, 0.6), (-15, 100), box=(0, 0, 2.3, 1.6))
     f.axes(r"V_\mathrm{D}", r"-I_\mathrm{D}\;(\mu\mathrm{A})", "V", "", xticks=[-5, -4, -3, -2, -1],
-           xticklabels=["-5", "-4", "-3", "-2", "-1"], yticks=[25, 50, 75], yat=0, xat=0, grid=False, over=0.12)
+           xticklabels=["-5", "-4", "-3", "-2", "-1"], yticks=[25, 50, 75], yat=-5.5, xat=0, grid=False, over=0.12)
     for klx, name in LIGHTS:
         iph = klx * PH_PER_KLX
         top = V_T * math.log((iph + 15e-6) / PD_I_S + 1)

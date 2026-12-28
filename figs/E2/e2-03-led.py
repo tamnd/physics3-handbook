@@ -75,7 +75,7 @@ def led_fig(a, b):
     f.curve(lambda v: 1e3 * led_i(v, N_RED, V_RED), 1.2, led_v(20e-3, N_RED, V_RED), n=300)
     f.curve(lambda v: 1e3 * led_i(v, N_GREEN, V_GREEN), 1.8, led_v(20e-3, N_GREEN, V_GREEN), color="ink",
             width=style.VECTOR, n=300)
-    b.text(f(v_of_i(17e-3) + 0.05, 17), "1N4148", pos="right", size="footnotesize", color="muted")
+    b.text(f(v_of_i(3e-3) + 0.08, 3), "1N4148", pos="right", size="footnotesize", color="muted")
     b.text(f(led_v(17e-3, N_RED, V_RED) + 0.05, 17), "red", pos="right", size="footnotesize", color="accent")
     b.text(f(led_v(17e-3, N_GREEN, V_GREEN) + 0.05, 17), "green", pos="right", size="footnotesize")
     f.curve(lambda v: 1e3 * (V_USB - v) / R_LED, 0, V_USB, color="ink", width=style.CTRL)

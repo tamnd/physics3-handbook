@@ -40,6 +40,13 @@ title: Solutions
 4. The Schottky diode takes $\qty{0.45}{V} \times \qty{3.0}{A} = \qty{1.35}{W}$, 9 percent of the $\qty{15}{W}$ output. The transistor takes $(\qty{3.0}{A})^2 \times \qty{0.010}{Ω} = \qty{0.09}{W}$.
 :::
 
+::: answer chk:dio-zener-led
+1. The resistor has $\qty{12}{V} - \qty{5.1}{V} = \qty{6.9}{V}$ across it and carries $\qty{6.9}{mA}$, all through the diode. The diode takes $\qty{6.9}{mA} \times \qty{5.1}{V} = \qty{35}{mW}$.
+2. $R = (\qty{5.0}{V} - \qty{2.4}{V})/\qty{10}{mA} = \qty{260}{Ω}$. The common value $\qty{270}{Ω}$ gives $\qty{2.6}{V}/\qty{270}{Ω} = \qty{9.6}{mA}$.
+3. $\qty{1240}{eV nm}/\qty{940}{nm} = \qty{1.32}{eV}$, so the forward voltage is about $\qty{1.3}{V}$.
+4. The current is $0.2 \times \qty{75}{\mu A} = \qty{15}{\mu A}$. It gives $\qty{71}{mV}$ across $\qty{4.7}{kΩ}$ and $\qty{1.5}{V}$ across $\qty{100}{kΩ}$, which still leaves the diode $\qty{3.5}{V}$ in reverse.
+:::
+
 ## Exercises
 
 ::: answer exr:dio-two-in-series
@@ -183,3 +190,86 @@ Design for the worst case: the peak at the low mains, less the two drops, must s
 
 (c) All the lost power turns into heat in the parts, and the heat must leave through the plastic, which conducts it poorly. Each watt of loss warms the inside by many kelvin. Less loss means a cooler charger, which lasts longer, or a smaller box for the same temperature.
 :::
+
+::: answer exr:dio-led-battery
+(a) $\qty{120}{Ω}$. (b) About $\qty{5}{mA}$. (c) $\qty{6.7}{mA}$, a third less; on $\qty{5.0}{V}$ only an eighth less.
+:::
+
+::: solution exr:dio-led-battery
+(a) $R = (\qty{3.0}{V} - \qty{1.8}{V})/\qty{10}{mA} = \qty{120}{Ω}$, a common value.
+
+(b) $(\qty{2.4}{V} - \qty{1.8}{V})/\qty{120}{Ω} = \qty{5.0}{mA}$, half the current. At half the current the LED needs a little less voltage, about $\qty{1.73}{V}$ by its model, so the current is nearer $\qty{5.6}{mA}$.
+
+(c) $(\qty{3.0}{V} - \qty{2.2}{V})/\qty{120}{Ω} = \qty{6.7}{mA}$, a third less than $\qty{10}{mA}$. On $\qty{5.0}{V}$ the same LED lost only an eighth. A change $\Delta V_\mathrm{F}$ changes the current by $\Delta V_\mathrm{F}/R$, and the current itself is $(V_\mathrm{s} - V_\mathrm{F})/R$. Their ratio is $\Delta V_\mathrm{F}/(V_\mathrm{s} - V_\mathrm{F})$: the larger the part of the supply across the resistor, the smaller the change. The price is the power in the resistor.
+:::
+
+::: answer exr:dio-zener-design
+(a) $\qty{380}{Ω}$; take $\qty{330}{Ω}$. (b) $\qty{69}{mW}$; between $\qty{5.8}{mA}$ and $\qty{13.6}{mA}$. (c) $\qty{63}{mV}$. (d) About $\qty{60}{h}$.
+:::
+
+::: solution exr:dio-zener-design
+(a) At $\qty{7.0}{V}$ the resistor must pass $\qty{2.0}{mA} + \qty{3.0}{mA} = \qty{5.0}{mA}$ with $\qty{1.9}{V}$ across it, so $R \le \qty{1.9}{V}/\qty{5.0}{mA} = \qty{380}{Ω}$. The common value below is $\qty{330}{Ω}$, which gives $\qty{5.8}{mA}$ at $\qty{7.0}{V}$ and leaves $\qty{3.8}{mA}$ for the diode.
+
+(b) The diode takes the most with a fresh battery and no load: $(\qty{9.6}{V} - \qty{5.1}{V})/\qty{330}{Ω} = \qty{13.6}{mA}$, and $\qty{13.6}{mA} \times \qty{5.1}{V} = \qty{69}{mW}$, well below $\qty{500}{mW}$. The battery gives the current of the resistor, from $\qty{13.6}{mA}$ when fresh to $\qty{5.8}{mA}$ when nearly flat, whatever the load takes.
+
+(c) The output sees $\qty{330}{Ω}$ in parallel with $\qty{35}{Ω}$, $\qty{32}{Ω}$. A change of $\qty{2.0}{mA}$ in the load moves it by $\qty{2.0}{mA} \times \qty{32}{Ω} = \qty{63}{mV}$.
+
+(d) The battery gives about $\qty{10}{mA}$ on average, so $\qty{600}{mA h}$ lasts about $\qty{60}{h}$, two or three days. The current flows all the time, even while the sensor sleeps and needs almost nothing. A reference for such a sensor must take microamperes, not milliamperes.
+:::
+
+::: answer exr:dio-led-colour
+(a) $\qty{1.91}{eV}$, $\qty{2.00}{eV}$ and $\qty{2.19}{eV}$; differences $\qty{-0.11}{V}$, $\qty{0.00}{V}$ and $\qty{+0.21}{V}$. (b) Within about $\qty{0.2}{V}$. (c) About $\qty{2.1}{V}$.
+:::
+
+::: solution exr:dio-led-colour
+(a) With $hc = \qty{1240}{eV nm}$: $1240/648 = 1.91$, $1240/620 = 2.00$ and $1240/565 = 2.19$, in electronvolts. The forward voltages less these are $\qty{1.8}{V} - \qty{1.91}{V} = \qty{-0.11}{V}$, $\qty{2.0}{V} - \qty{2.00}{V} = \qty{0.00}{V}$ and $\qty{2.4}{V} - \qty{2.19}{V} = \qty{+0.21}{V}$.
+
+(b) The rule holds within about $\qty{0.2}{V}$, a tenth of the voltage. The first red LED gives photons with more energy than $eV_\mathrm{F}$; the heat of the crystal makes up the difference. The green one needs more than its photons carry, because a part of its voltage drops across the resistance of the crystal.
+
+(c) $\qty{1240}{eV nm}/\qty{590}{nm} = \qty{2.10}{eV}$, so about $\qty{2.1}{V}$, between the red and the green.
+:::
+
+::: answer exr:dio-photodiode-voc
+(b) $I_\mathrm{S} = \qty{5.7e-11}{A}$; $\qty{0.24}{V}$ at $\qty{10}{lx}$ and $\qty{0.42}{V}$ at $\qty{10}{klx}$. (c) $\qty{0.63}{A/W}$; 0.82 of the photons.
+:::
+
+::: hint exr:dio-photodiode-voc
+With nothing joined, the net current through the diode is zero: the forward current of the junction must equal $I_\mathrm{ph}$. For (c), a current $I$ carries $I/e$ electrons each second, and a power $P$ of light carries $P\lambda/(hc)$ photons each second.
+:::
+
+::: solution exr:dio-photodiode-voc
+(a) The current that leaves the diode is the forward current of the junction less the current of the light, $I_\mathrm{S}(\mathrm{e}^{V/V_\mathrm{T}} - 1) - I_\mathrm{ph}$. With nothing joined it is zero, so $\mathrm{e}^{V_\mathrm{oc}/V_\mathrm{T}} = I_\mathrm{ph}/I_\mathrm{S} + 1$ and $V_\mathrm{oc} = V_\mathrm{T}\ln(I_\mathrm{ph}/I_\mathrm{S} + 1)$. When $I_\mathrm{ph} \gg I_\mathrm{S}$ the $1$ drops out, and ten times the light adds $V_\mathrm{T}\ln 10 = \qty{59.2}{mV}$ at $\qty{25}{°C}$.
+
+(b) $I_\mathrm{S} = \qty{47}{\mu A}/(\mathrm{e}^{0.350/0.02569} - 1) = \qty{47}{\mu A}/(8.25 \times 10^{5}) = \qty{5.7e-11}{A}$. At $\qty{10}{lx}$, $I_\mathrm{ph} = \qty{0.75}{\mu A}$ and $V_\mathrm{oc} = \qty{25.69}{mV} \times \ln(1.32 \times 10^{4}) = \qty{0.24}{V}$. At $\qty{10}{klx}$, $I_\mathrm{ph} = \qty{750}{\mu A}$ and $V_\mathrm{oc} = \qty{25.69}{mV} \times \ln(1.32 \times 10^{7}) = \qty{0.42}{V}$. A thousand times the light adds three times $\qty{59}{mV}$.
+
+(c) The window takes $\qty{1}{mW/cm^2} \times \qty{0.075}{cm^2} = \qty{75}{\mu W}$, so the diode gives $\qty{47}{\mu A}/\qty{75}{\mu W} = \qty{0.63}{A/W}$. A photon of $\qty{950}{nm}$ carries $\qty{1240}{eV nm}/\qty{950}{nm} = \qty{1.31}{eV}$. If each photon gave one electron, a watt would give $1/\qty{1.31}{V} = \qty{0.77}{A}$. The diode gives $0.63/0.77 = 0.82$ of that: four photons in five free an electron that reaches the leads.
+:::
+
+::: answer exr:dio-lab-resolution
+(a) $\qty{3.3}{\mu A}$, $\pm 15$ percent. (b) About $\qty{7.5}{mV}$. (c) About 6 percent and $\qty{3}{mV}$. (d) Below $\qty{20}{mV}$ the error of the current passes 10 percent.
+:::
+
+::: solution exr:dio-lab-resolution
+(a) $I = \qty{33}{mV}/\qty{10}{kΩ} = \qty{3.3}{\mu A}$. Each reading may be off by $\qty{2.4}{mV}$, so the difference may be off by up to $\qty{4.8}{mV}$, which is 15 percent of $\qty{33}{mV}$.
+
+(b) An error of 15 percent in $I$ is an error of $0.15$ in $\ln I$. Along the curve that is $nV_\mathrm{T} \times 0.15 = 2.0 \times \qty{25.7}{mV} \times 0.15 = \qty{7.5}{mV}$ of voltage, a large error next to the other points.
+
+(c) Two independent errors of $\qty{1.5}{mV}$ give $\sqrt2 \times \qty{1.5}{mV} = \qty{2.1}{mV}$ in the difference, 6 percent of $\qty{33}{mV}$. That stands for $2.0 \times \qty{25.7}{mV} \times 0.064 = \qty{3.3}{mV}$ along the curve.
+
+(d) With $\qty{2.1}{mV}$ of error, a difference below $\qty{20}{mV}$ gives the current to worse than 10 percent. Such points would pull the fit more than they help it. The larger currents come from the run with $\qty{1.0}{kΩ}$, where the difference is large.
+:::
+
+::: answer exr:dio-lab-fit
+(a) $n = 2.05$ from both pairs. (b) About $\qty{9}{nA}$. (c) $n = 2.01$ to $2.02$. (d) $n$ grows by 1 percent, to $2.07$; the currents grow by 1 percent too.
+:::
+
+::: solution exr:dio-lab-fit
+(a) By @eq:dio-voltage, $n = \Delta V_\mathrm{D}/(V_\mathrm{T}\ln(I_2/I_1))$. The first and third lines give $\qty{0.237}{V}/(\qty{25.69}{mV} \times \ln 90.9) = 2.05$. The second and fourth give $\qty{0.221}{V}/(\qty{25.69}{mV} \times \ln 66.2) = 2.05$.
+
+(b) $I_\mathrm{S} = I\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{300}{\mu A} \times \mathrm{e}^{-0.548/(2.05 \times 0.02569)} = \qty{8.9}{nA}$, close to the $\qty{8.2}{nA}$ of the fit through all seven lines.
+
+(c) At $\qty{30}{°C}$, $V_\mathrm{T} = \qty{25.69}{mV} \times 303.15/298.15 = \qty{26.12}{mV}$. The same slope then means $n = 2.05 \times 25.69/26.12 = 2.01$ from the first pair and $2.02$ from the second.
+
+(d) Every voltage was read 1 percent too low, by $4.95/5.00$. The differences of $V_\mathrm{D}$ grow by 1 percent, so $n$ grows by 1 percent, to $2.07$. The currents grow by 1 percent too, but their ratios do not change. An error of the supply is an error of the scale of $n$, and the lab measures the supply for that reason.
+:::
+
