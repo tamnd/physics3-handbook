@@ -1,7 +1,7 @@
 ---
 title: Một hệ số khuếch đại rất lớn
 source: content/E2-electronics/05-operational-amplifiers/01-opa-ideal.md
-source_hash: "00000000"
+source_hash: "984af5b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,11 +53,11 @@ Kết quả cho biết hệ số khuếch đại do cầu chia áp đặt ra, ch
 Vì sao đầu ra dừng lại? Giả sử đầu ra quá cao. Khi đó cầu chia áp nâng $v_-$ lên trên $v_+$, hiệu trở thành âm, và đầu ra giảm. Nếu đầu ra quá thấp, cùng lập luận ấy nâng nó lên. Đầu ra chỉ đứng yên ở chỗ $v_-$ gần bằng $v_+$. Bộ điều nhiệt cũng làm việc như vậy: nó bật lò sưởi khi dưới nhiệt độ đặt và tắt khi vượt lên trên. Đây là hồi tiếp âm, vì hiệu điện thế hồi tiếp đi vào đầu vào đảo và chống lại sự thay đổi. Cũng cầu chia áp ấy mà nối vào đầu vào không đảo thì sẽ đẩy đầu ra đi xa hơn theo hướng nó đang đi, tới một nguồn.
 
 ::: example ex:opa-sixteen (Hệ số khuếch đại nhỏ hơn mười sáu lần)
-*Bài toán.* Bộ khuếch đại của @fig:opa-predict có $R_\mathrm{f} = \qty{100}{kΩ}$ và $R_\mathrm{g} = \qty{10}{kΩ}$, với $\qty{0.20}{V}$ ở đầu vào. Tìm đầu ra với MCP6002 điển hình và với vi mạch có hệ số khuếch đại vòng hở nhỏ nhất. Tìm hiệu của hai đầu vào trong mỗi trường hợp.
+*Bài toán.* Bộ khuếch đại của @fig:opa-predict có $R_\mathrm{f} = \qty{100}{kΩ}$ và $R_\mathrm{g} = \qty{10}{kΩ}$, với $\qty{0.20}{V}$ ở đầu vào. Tìm đầu ra với MCP6002 điển hình và với vi mạch có hệ số khuếch đại vòng hở nhỏ nhất. Tìm hiệu của hai đầu vào trong mỗi trường hợp. Điện áp lệch của vi mạch có thể làm đầu ra dịch đi bao nhiêu?
 
-*Lời giải.* Cầu chia áp cho $\beta_\mathrm{f} = \qty{10}{kΩ}/\qty{110}{kΩ} = 1/11$. Với vi mạch điển hình, $A_0\beta_\mathrm{f} = 398\,000/11 = 36\,200$. Theo @eq:opa-loop, $G = 11/(1 + 1/36\,200) = 10{,}9997$, và đầu ra là $\qty{2.19994}{V}$. Với vi mạch có hệ số khuếch đại nhỏ nhất, $A_0\beta_\mathrm{f} = 25\,100/11 = 2280$, và $G = 11/(1 + 1/2280) = 10{,}9952$. Đầu ra của nó là $\qty{2.1990}{V}$. Hệ số $A_0$ thay đổi 16 lần làm đầu ra đổi $\qty{0.9}{mV}$, tức 0,04 %. Hiệu của hai đầu vào là $v_\mathrm{out}/A_0$: $\qty{5.5}{\mu V}$ với vi mạch điển hình và $\qty{88}{\mu V}$ với vi mạch kia.
+*Lời giải.* Cầu chia áp cho $\beta_\mathrm{f} = \qty{10}{kΩ}/\qty{110}{kΩ} = 1/11$. Với vi mạch điển hình, $A_0\beta_\mathrm{f} = 398\,000/11 = 36\,200$. Theo @eq:opa-loop, $G = 11/(1 + 1/36\,200) = 10{,}9997$, và đầu ra là $\qty{2.19994}{V}$. Với vi mạch có hệ số khuếch đại nhỏ nhất, $A_0\beta_\mathrm{f} = 25\,100/11 = 2280$, và $G = 11/(1 + 1/2280) = 10{,}9952$. Đầu ra của nó là $\qty{2.1990}{V}$. Hệ số $A_0$ thay đổi 16 lần làm đầu ra đổi $\qty{0.9}{mV}$, tức 0,04 %. Hiệu của hai đầu vào là $v_\mathrm{out}/A_0$: $\qty{5.5}{\mu V}$ với vi mạch điển hình và $\qty{88}{\mu V}$ với vi mạch kia. Các con số này chỉ so sánh hệ số khuếch đại. Điện áp lệch tới $\qty{4.5}{mV}$ tác dụng như một nguồn nhỏ mắc nối tiếp với đầu vào. Hệ số khuếch đại 11 biến nó thành tới $11 \times \qty{4.5}{mV} = \qty{50}{mV}$ ở đầu ra. Lượng này như nhau với mọi đầu vào, nên nó dịch đầu ra đi mà không làm thay đổi hệ số khuếch đại.
 
-*Kiểm tra.* Một vôn kế hiện $\qty{2.20}{V}$ với hai chữ số thập phân không thể phân biệt được hai vi mạch. Các điện trở quan trọng hơn nhiều: hai điện trở sai số 1 % có thể làm $1 + R_\mathrm{f}/R_\mathrm{g}$ thay đổi tới 1,8 %, gấp bốn mươi lần ảnh hưởng của vi mạch.
+*Kiểm tra.* Một vôn kế hiện $\qty{2.20}{V}$ với hai chữ số thập phân không thể phân biệt được hai hệ số khuếch đại, vì $\qty{0.9}{mV}$ nhỏ hơn chữ số cuối của nó. Nó lại phân biệt được hai điện áp lệch, vốn có thể dịch đầu ra tới $\qty{50}{mV}$. Hãy đọc đầu ra ở hai đầu vào đã biết, chẳng hạn $\qty{0.10}{V}$ và $\qty{0.30}{V}$. Độ dốc của đường thẳng là hệ số khuếch đại, còn điện áp lệch nằm trong tung độ gốc của nó. Các điện trở quan trọng hơn nhiều so với hệ số khuếch đại của vi mạch. Hai điện trở sai số 1 % có thể làm $1 + R_\mathrm{f}/R_\mathrm{g}$ thay đổi tới 1,8 %, gấp bốn mươi lần.
 :::
 
 ::: figure fig:opa-gain-vs-a {fig=e2-05-gain-vs-a width=0.9 interactive=opa-golden-rules}
@@ -69,13 +69,13 @@ Hệ số khuếch đại vòng kín của bộ khuếch đại trong @fig:opa-l
 ## Hai quy tắc vàng
 
 ::: figure fig:opa-rules {fig=e2-05-rules width=0.8}
-Hai quy tắc vàng trong bộ khuếch đại của @fig:opa-predict, với vi mạch điển hình. Đầu vào đảo nằm dưới đầu vào không đảo $\qty{5.5}{\mu V}$, nhỏ hơn rất nhiều so với mức vôn kế đọc được. Các đầu vào lấy khoảng $\qty{1}{pA}$, nên toàn bộ dòng điện của cầu chia áp, $\qty{20}{\mu A}$, chạy qua cả hai điện trở.
+Hai quy tắc vàng trong bộ khuếch đại của @fig:opa-predict, với vi mạch điển hình và không có điện áp lệch. Đầu vào đảo nằm dưới đầu vào không đảo $\qty{5.5}{\mu V}$, nhỏ hơn rất nhiều so với mức vôn kế đọc được. Một vi mạch thật cộng thêm điện áp lệch của nó, tới $\qty{4.5}{mV}$, nên hai đầu vào bằng nhau trong phạm vi điện áp lệch. Các đầu vào lấy khoảng $\qty{1}{pA}$, nên toàn bộ dòng điện của cầu chia áp, $\qty{20}{\mu A}$, chạy qua cả hai điện trở.
 :::
 
-@ex:opa-sixteen tìm ra hiệu vài micrôvôn giữa hai đầu vào. Đầu ra vẫn nằm trong khoảng vài vôn của nó. Vậy khi có hồi tiếp, hiệu của hai đầu vào nhiều nhất bằng biên độ dao động của đầu ra chia cho $A_0$, tức vài micrôvôn. Vôn kế thậm chí không thấy được nó. Còn các đầu vào của MCP6002 chỉ lấy khoảng $\qty{1}{pA}$, một phần triệu dòng điện trong một điện trở $\qty{100}{kΩ}$. Hai sự kiện này, vẽ trong @fig:opa-rules, là tất cả những gì phần lớn các thiết kế cần.
+@ex:opa-sixteen cho thấy hệ số khuếch đại hữu hạn để lại một hiệu nhỏ giữa hai đầu vào. Đầu ra vẫn nằm trong khoảng vài vôn của nó. Vậy khi có hồi tiếp, hệ số khuếch đại để lại một hiệu nhiều nhất bằng biên độ dao động của đầu ra chia cho $A_0$. Hiệu đó là vài micrôvôn với vi mạch điển hình và tới $\qty{0.2}{mV}$ với vi mạch kém nhất. Điện áp lệch cộng thêm tới $\qty{4.5}{mV}$, nên hai đầu vào bằng nhau trong phạm vi điện áp lệch, cỡ vài milivôn. Phần lớn các tín hiệu lớn hơn thế rất nhiều. Còn các đầu vào của MCP6002 chỉ lấy khoảng $\qty{1}{pA}$, một phần hai mươi triệu của dòng $\qty{20}{\mu A}$ trong cầu chia áp. Hai sự kiện này, vẽ trong @fig:opa-rules, là tất cả những gì phần lớn các thiết kế cần.
 
 ::: definition def:opa-rules (Hai quy tắc vàng của bộ khuếch đại thuật toán)
-**Hai quy tắc vàng của bộ khuếch đại thuật toán** đúng cho bộ khuếch đại thuật toán có hồi tiếp âm và có đầu ra nằm trong khoảng của nó. (1) Đầu ra làm mọi điều cần thiết để hiệu điện thế của hai đầu vào bằng nhau. (2) Các đầu vào không lấy dòng điện.
+**Hai quy tắc vàng của bộ khuếch đại thuật toán** đúng cho bộ khuếch đại thuật toán có hồi tiếp âm và có đầu ra nằm trong khoảng của nó. (1) Đầu ra làm mọi điều cần thiết để hiệu điện thế của hai đầu vào bằng nhau, trong phạm vi điện áp lệch. (2) Các đầu vào không lấy dòng điện.
 :::
 
 Quy tắc thứ nhất nói về việc đầu ra làm, chứ không nói về thứ gì nối hai đầu vào. Không có gì nối chúng cả. Không có dòng điện nào chạy từ đầu vào này sang đầu vào kia, và chúng là hai chân riêng biệt. Nếu bạn cắt hồi tiếp, quy tắc biến mất, và hai đầu vào có thể chênh nhau hàng vôn. Quy tắc chỉ đúng khi vòng hồi tiếp còn làm việc.
@@ -84,7 +84,7 @@ Khi nào vòng hồi tiếp làm việc? Phải thoả ba điều kiện. Hồi 
 
 ## Đất ảo
 
-Hãy nối đầu vào không đảo với đất và đặt một điện trở từ đầu ra về đầu vào đảo. Lúc này quy tắc vàng thứ nhất cũng giữ đầu vào đảo ở mức đất, sai trong vòng vài micrôvôn. Thế nhưng không có dây nào nối nó với đất. Khi đó đầu vào đảo là một đất ảo.
+Hãy nối đầu vào không đảo với đất và đặt một điện trở từ đầu ra về đầu vào đảo. Lúc này quy tắc vàng thứ nhất cũng giữ đầu vào đảo ở mức đất, trong phạm vi điện áp lệch. Thế nhưng không có dây nào nối nó với đất. Khi đó đầu vào đảo là một đất ảo.
 
 ::: definition def:opa-virtual-ground (Đất ảo)
 **Đất ảo** là một đầu vào của bộ khuếch đại thuật toán được hồi tiếp giữ ở điện thế của đất mà không nối với đất. Hiệu điện thế của nút bằng không, nhưng dòng điện chạy vào nút không thể xuống đất. Nó đi tiếp qua đường hồi tiếp.

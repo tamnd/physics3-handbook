@@ -1,7 +1,7 @@
 ---
 title: Bộ khuếch đại thuật toán
 source: content/E2-electronics/05-operational-amplifiers/index.md
-source_hash: "00000000"
+source_hash: "7262aa35"
 translator: agent
 reviewed_by: ""
 ---

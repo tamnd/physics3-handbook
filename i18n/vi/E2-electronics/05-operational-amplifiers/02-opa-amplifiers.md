@@ -1,7 +1,7 @@
 ---
 title: Các bộ khuếch đại
 source: content/E2-electronics/05-operational-amplifiers/02-opa-amplifiers.md
-source_hash: "00000000"
+source_hash: "bd3cf233"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ G = \frac{v_\mathrm{out}}{v_\mathrm{in}} = -\frac{R_\mathrm{f}}{R_\mathrm{in}
 **Bộ khuếch đại đảo** là một bộ khuếch đại thuật toán có đầu vào không đảo nối đất. Một điện trở $R_\mathrm{in}$ nối đầu vào của mạch với đầu vào đảo, và một điện trở $R_\mathrm{f}$ nối đầu ra trở về đó. Hệ số khuếch đại của nó là $-R_\mathrm{f}/R_\mathrm{in}$, và điện trở vào của nó là $R_\mathrm{in}$.
 :::
 
-Dấu trừ nghĩa là đầu ra bị lộn ngược: đầu vào dương cho đầu ra âm. Hệ số khuếch đại có thể nhỏ hơn 1, điều mà không mạch nào khác trong mục này làm được. Điện trở vào là $R_\mathrm{in}$, vì nguồn chỉ thấy một điện trở nối tới một nút ở không vôn. Điều đó đặt ra một giới hạn cho thiết kế. Một nguồn có điện trở Thévenin $R_\mathrm{Th}$ sẽ cộng nó vào $R_\mathrm{in}$, và hạ hệ số khuếch đại xuống $-R_\mathrm{f}/(R_\mathrm{in} + R_\mathrm{Th})$. Vậy $R_\mathrm{in}$ nên lớn so với điện trở của nguồn, và khi đó $R_\mathrm{f}$ còn lớn hơn nữa. Điện trở trên vài megaôm lại mang theo rắc rối riêng, như dòng rò trên bo mạch và nhiễu. Phần lớn các bộ khuếch đại đảo dùng điện trở từ $\qty{1}{kΩ}$ đến $\qty{1}{MΩ}$.
+Dấu trừ nghĩa là đầu ra bị lộn ngược: đầu vào dương cho đầu ra âm. Hệ số khuếch đại có thể nhỏ hơn 1, điều mà bộ khuếch đại không đảo không làm được. Điện trở vào là $R_\mathrm{in}$, vì nguồn chỉ thấy một điện trở nối tới một nút ở không vôn. Điều đó đặt ra một giới hạn cho thiết kế. Một nguồn có điện trở Thévenin $R_\mathrm{Th}$ sẽ cộng nó vào $R_\mathrm{in}$, và hạ hệ số khuếch đại xuống $-R_\mathrm{f}/(R_\mathrm{in} + R_\mathrm{Th})$. Vậy $R_\mathrm{in}$ nên lớn so với điện trở của nguồn, và khi đó $R_\mathrm{f}$ còn lớn hơn nữa. Điện trở trên vài megaôm lại mang theo rắc rối riêng, như dòng rò trên bo mạch và nhiễu. Phần lớn các bộ khuếch đại đảo dùng điện trở từ $\qty{1}{kΩ}$ đến $\qty{1}{MΩ}$.
 
 ## Bộ khuếch đại không đảo và bộ lặp điện áp
 
@@ -60,7 +60,7 @@ Các mạch cho tới giờ có đất nằm giữa hai nguồn, nên đầu ra 
 Cách giải quen thuộc là chọn một mức không mới. Một mức chuẩn $V_\mathrm{ref}$ ở nửa nguồn, $\qty{2.5}{V}$, thay cho đất trong mọi mạch của mục. Mỗi tín hiệu khi đó được tính từ $V_\mathrm{ref}$, và đầu ra có thể dao động $\qty{2.475}{V}$ về mỗi phía. Hai tụ điện cho tín hiệu đi vào và đi ra, để nguồn tín hiệu và tải không thấy $\qty{2.5}{V}$. Đó là các tụ ghép của Chương 4.
 
 ::: figure fig:opa-single-supply {fig=e2-05-single-supply width=1}
-Bộ khuếch đại đảo của @ex:opa-minus-ten trên nguồn $\qty{5.0}{V}$ của USB. Hai điện trở $\qty{100}{kΩ}$ tạo ra mức chuẩn $V_\mathrm{ref} = \qty{2.5}{V}$, và tụ $\qty{10}{\mu F}$ mắc song song với điện trở dưới ngăn nhiễu của nguồn lọt vào. Đầu vào không đảo nằm ở $V_\mathrm{ref}$, nên hồi tiếp cũng giữ đầu vào đảo ở đó. Một tụ điện $\qty{10}{\mu F}$ ghép nguồn tín hiệu vào qua $R_\mathrm{in} = \qty{10}{kΩ}$, và $R_\mathrm{f} = \qty{100}{kΩ}$ đặt hệ số khuếch đại bằng $-10$. Một tụ điện $\qty{0.1}{\mu F}$ ở chân nguồn được mắc theo bảng thông số [@microchip2020mcp6002].
+Bộ khuếch đại đảo của @ex:opa-minus-ten trên nguồn $\qty{5.0}{V}$ của USB. Hai điện trở $\qty{100}{kΩ}$ tạo ra mức chuẩn $V_\mathrm{ref} = \qty{2.5}{V}$, và tụ $\qty{10}{\mu F}$ mắc song song với điện trở dưới ngăn nhiễu của nguồn lọt vào. Đầu vào không đảo nằm ở $V_\mathrm{ref}$, nên hồi tiếp cũng giữ đầu vào đảo ở đó. Một tụ điện $\qty{10}{\mu F}$ ghép nguồn tín hiệu vào qua $R_\mathrm{in} = \qty{10}{kΩ}$. Tụ này thường là tụ điện hoá, cực dương quay về phía bộ khuếch đại thuật toán, nơi giữ bản tụ ấy ở $\qty{2.5}{V}$; nguồn tín hiệu trung bình ở $\qty{0}{V}$. Điện trở $R_\mathrm{f} = \qty{100}{kΩ}$ đặt hệ số khuếch đại bằng $-10$. Một tụ điện $\qty{0.1}{\mu F}$ ở chân nguồn được mắc theo bảng thông số [@microchip2020mcp6002].
 :::
 
 @fig:opa-single-supply cho thấy bộ khuếch đại đảo được lắp theo cách này. Đầu vào không đảo không lấy dòng điện, nên cầu chia áp có thể cấp thẳng cho nó, không cần bộ lặp điện áp. Tụ điện mắc song song với điện trở dưới tạo thành một bộ lọc thông thấp với $\qty{50}{kΩ}$ của cầu chia áp. Tần số gãy của nó là $1/(2\pi \times \qty{50}{kΩ} \times \qty{10}{\mu F}) = \qty{0.32}{Hz}$, nên độ gợn của nguồn hầu như không tới được mức chuẩn. Khi mức chuẩn còn phải cấp cho một tải, nửa kia của vi mạch làm cho nó vững như trong @fig:opa-buffer (b).
@@ -99,7 +99,7 @@ Bộ khuếch đại hiệu. $v_1$ cấp cho đầu vào đảo qua $R_1$, với
 
 Đôi khi tín hiệu là hiệu của hai hiệu điện thế, không cái nào ở mức đất. Mạch cầu của @eq:ckt-bridge là một ví dụ. Hai điểm giữa của nó nằm gần nửa nguồn, và tín hiệu là hiệu nhỏ giữa chúng. Mạch của @fig:opa-difference lấy hiệu đó. Cầu chia áp cho đầu vào không đảo $v_+ = v_2R_2/(R_1 + R_2)$, và quy tắc thứ nhất cũng đặt đầu vào đảo ở đó. Dòng điện từ $v_1$ qua $R_1$ đi tiếp qua $R_2$. Giải ra đầu ra, ta được
 $$ v_\mathrm{out} = \frac{R_2}{R_1}\,(v_2 - v_1) . $$ {#eq:opa-difference}
-Một hiệu điện thế chung cho cả hai đầu vào bị triệt tiêu. Tuy vậy, hai đầu vào thấy hai điện trở khác nhau: $R_1 + R_2$ ở $v_2$, và nhỏ hơn ở $v_1$.
+Một hiệu điện thế chung cho cả hai đầu vào bị triệt tiêu. Tuy vậy, hai đầu vào làm tải các nguồn của chúng theo hai cách khác nhau. $v_2$ luôn thấy $R_1 + R_2$. Khi $v_2$ nối đất, $v_1$ chỉ thấy $R_1$, vì khi đó đầu vào đảo là một đất ảo.
 
 Sự triệt tiêu phụ thuộc vào độ khớp của hai cặp điện trở. Giả sử cả bốn điện trở đều là $\qty{10}{kΩ}$ với sai số 1 %. Trong trường hợp xấu nhất, một hiệu điện thế chung cho cả hai đầu vào khi đó tới đầu ra sau khi nhân với 0,02. Mạch cầu có $\qty{2.5}{V}$ trên cả hai đầu vào, nên tới $\qty{50}{mV}$ sai số xuất hiện ở đầu ra. Một tín hiệu vài milivôn sẽ chìm trong đó. Với những tín hiệu như thế, người ta bán các điện trở khớp nhau trên cùng một vi mạch, và có thể ghép ba bộ khuếch đại thuật toán thành một bộ khuếch đại đo lường [@horowitz2015, Chương 5].
 
