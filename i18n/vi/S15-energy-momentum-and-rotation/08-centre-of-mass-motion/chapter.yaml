@@ -1,0 +1,11 @@
+title: Khối tâm
+budget: 20
+concepts: [centre-of-mass-s15, motion-of-the-centre-of-mass, centre-of-gravity-s15]
+figures: [s15-08-opening, s15-08-predict, s15-08-two-masses, s15-08-seesaw, s15-08-earth-moon, s15-08-l-shape, s15-08-skaters, s15-08-gymnast, s15-08-firework, s15-08-lean, s15-08-box, s15-08-flop]
+sims: []
+data: []
+sources: [sokoloff1997, ling2016, williams2024, urone2022, dapena2002, heath1897, newton1999]
+source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/chapter.yaml
+source_hash: "cea986bd"
+translator: agent
+reviewed_by: ""

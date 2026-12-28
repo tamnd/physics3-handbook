@@ -11,8 +11,9 @@ import math
 
 from phb.figlib import FILL, FULL, figure, style, tint
 
-# per panel: the width of the depletion region and the height of the barrier, in units of the drawing
-CASES = ((0.44, 0.5), (0.22, 0.25), (0.78, 0.8))
+# per panel: the width of the depletion region and the height of the barrier, in units of the drawing; the thin
+# region of forward bias stays wide enough for its - and + to stand apart
+CASES = ((0.44, 0.5), (0.30, 0.25), (0.78, 0.8))
 X0, X1, Y0, Y1 = 0.0, 2.0, 0.9, 1.6          # the bar
 assert CASES[1][0] < CASES[0][0] < CASES[2][0] and CASES[1][1] < CASES[0][1] < CASES[2][1]
 

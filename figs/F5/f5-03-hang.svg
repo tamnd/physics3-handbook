@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.36pt" height="151.68pt" viewBox="0 0 380.36 151.68">
 <!-- figure f5-03-hang from figs/F5/f5-03-hang.py, function hang; fig:rts-hang -->
-<metadata id="m3-figure">{"name": "f5-03-hang", "source": "figs/F5/f5-03-hang.py", "function": "hang", "labels": ["fig:rts-hang"], "sha256": "9fdab76ee9947f77bf71324b7891aedf69ad7d20c4d429ba6b2ffb3d0b27f8ab", "alt": "Two panels. Left: a sketch. A short hatched ceiling holds the point O. A string of length l runs down and to the right from O to a small ball labelled m. A dotted vertical line goes down from O, and an arc between it and the string is labelled theta. A dashed horizontal line from O to a pulley P on the right is labelled d. The pulley hangs from a hatched wall on the right. A second string runs from the ball up over the pulley and down to a block labelled M. Right: theta in degrees, from 0 to 80, against M in grams, from 0 to 270. An accent curve labelled root rises from 0, steeply at first and then more slowly, to about 70 degrees at 250 g. A dashed curve labelled tan theta = M/m rises more slowly, to about 51 degrees at 250 g. Five hollow dots with short vertical bars, labelled simulated readings, at 50, 100, 150, 200 and 250 g, lie close to the accent curve."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-hang", "source": "figs/F5/f5-03-hang.py", "function": "hang", "labels": ["fig:rts-hang"], "sha256": "ddb92f85bd01c62386bd82a62593a016bcdf1d077603fd5ad4188564d5686d93", "alt": "Two panels. Left: a sketch. A short hatched ceiling holds the point O. A string of length l runs down and to the right from O to a small ball labelled m. A dotted vertical line goes down from O, and an arc between it and the string is labelled theta. A dashed horizontal line from O to a pulley P on the right is labelled d. The pulley hangs from a hatched wall on the right. A second string runs from the ball up over the pulley and down to a block labelled M. Right: theta in degrees, from 0 to 80, against M in grams, from 0 to 270. An accent curve labelled root rises from 0, steeply at first and then more slowly, to about 70 degrees at 250 g. A dashed curve labelled tan theta = M/m rises more slowly, to about 51 degrees at 250 g. Five hollow dots with short vertical bars, labelled simulated readings, at 50, 100, 150, 200 and 250 g, lie close to the accent curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,7 +169,7 @@
 <use xlink:href="#glyph-0-5" x="34.585" y="52.898"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="12.61" y="13.077"/>
+<use xlink:href="#glyph-0-6" x="12.61" y="25.518"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="65.729" y="143.931"/>

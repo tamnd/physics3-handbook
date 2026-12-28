@@ -20,7 +20,7 @@ e^{ik_1x} + e^{ik_2x} = 2\cos\!\left(\frac{\delta k\,x}{2}\right)e^{i\bar{k}x}, 
 $$ {#eq:wpk-two-waves}
 The fast wave $e^{i\bar{k}x}$ sits inside a slow envelope. The density has peaks a distance $2\pi/\delta k$ apart, the beats of M2 in space (@eq:dsp-two-wave-sum). Two waves with close wave numbers make long beats, @fig:wpk-sum-waves (a).
 
-::: figure fig:wpk-sum-waves {fig=q1-12-sum-waves width=1 alt="Two graphs side by side, each of a wave against the position from minus 1.5 to 1.5 in units of 2 pi over delta k. Graph a: the sum of two waves, an oscillation whose size swells and shrinks inside a dashed envelope; it has three swellings, at minus 1, 0 and 1. Graph b: the sum of five waves, a tall narrow burst of oscillation at 0 and again at minus 1 and 1, with small ripples between them."}
+::: figure fig:wpk-sum-waves {fig=q1-12-sum-waves width=1 interactive=wpk-sum alt="Two graphs side by side, each of a wave against the position from minus 1.5 to 1.5 in units of 2 pi over delta k. Graph a: the sum of two waves, an oscillation whose size swells and shrinks inside a dashed envelope; it has three swellings, at minus 1, 0 and 1. Graph b: the sum of five waves, a tall narrow burst of oscillation at 0 and again at minus 1 and 1, with small ripples between them."}
 Sums of plane waves at $t = 0$; the real part is drawn. (a) Two waves of equal size whose wave numbers differ by $\delta k$. The envelope (dashed) repeats every $2\pi/\delta k$. (b) Five waves, $\delta k$ apart, with sizes that fall off from the middle one. The bursts are narrower, and they still repeat every $2\pi/\delta k$. The position is in units of $2\pi/\delta k$.
 :::
 

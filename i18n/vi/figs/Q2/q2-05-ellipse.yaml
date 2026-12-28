@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-05-ellipse.py in Vietnamese.
+'$1.5$': '$1{,}5$'
+'$0.5$': '$0{,}5$'
+'(a)~before': '(a)~trước'
+'(b)~after the matrix': '(b)~sau khi qua ma trận'
+'Picture a: eight arrows of length 1 from the middle of a circle, 45 degrees apart. The ones at 45 and at 135 degrees are red and heavy. Picture b: the tips of the arrows now lie on an ellipse that is long along 45 degrees. The red arrow at 45 degrees has the length 1.5, the red one at 135 degrees has the length 0.5. The other arrows have turned towards the long axis of the ellipse.': 'Hình a: tám mũi tên dài 1 đi từ tâm của một đường tròn, cách nhau 45 độ. Các mũi tên ở 45 và 135 độ có màu đỏ và đậm. Hình b: đầu các mũi tên bây giờ nằm trên một elip dài theo hướng 45 độ. Mũi tên đỏ ở 45 độ dài 1,5, mũi tên đỏ ở 135 độ dài 0,5. Các mũi tên khác đã xoay về phía trục dài của elip.'
