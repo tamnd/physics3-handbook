@@ -601,6 +601,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the angle from the direction of the beam'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'a parameter of a model'
@@ -672,6 +675,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the distance of the electron from the proton, or the radius of a nucleus'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the radius of an orbit, or the distance from the nucleus'
@@ -782,7 +788,7 @@ symbols:
     local:
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
-        meaning: 'the temperature; in the exercises, also a time of flight'
+        meaning: 'the temperature; in Section 7, the length of a burst; in the exercises, also a time of flight'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the transmission probability'
@@ -1039,6 +1045,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the intensity behind a slit'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the current through a gap'
@@ -1399,6 +1408,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the natural linewidth in energy, $\hbar/\tau$'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the full width of a Breit-Wigner peak'
@@ -1792,6 +1804,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the half phase across a slit, $\pi a\theta/\lambda$; in Section 7, $\pi(f - f_0)T$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: '$\pi D\sin\theta/\lambda$'
@@ -2076,6 +2091,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the distance from the slit to the wall'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the distance from the opening to the screen'
@@ -2362,6 +2380,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the time scale of the spreading, $2m\sigma_0^2/\hbar$; in Section 5, the lifetime of a level'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the mean lifetime of a decay'
@@ -2791,6 +2812,9 @@ symbols:
     meaning: the amplitude of a current
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the intensity at the peak of the pattern'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the irradiance straight ahead'
@@ -2916,6 +2940,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the power spectrum of a burst'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the probability to find the particle between two marks'
@@ -3633,6 +3660,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the rate of decay of a level'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the amplitude of the incoming wave'
@@ -3859,6 +3889,9 @@ symbols:
     meaning: the position at t = 0
     volume: M2
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the width of the ground state of a spring, $\sqrt{\hbar/(2m\omega)}$'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the place of the hard wall that reflects like a step'
@@ -4600,6 +4633,10 @@ symbols:
     macro: 'k_\mathrm{s}'
     meaning: the spring constant of a whole spring
     volume: M2
+    local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the stiffness of a spring'
   - latex: 'Y'
     meaning: Young's modulus
     volume: M2
@@ -5066,6 +5103,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the angle through which the second crystal is turned'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the size of a small shift or turn'
@@ -5636,6 +5676,9 @@ symbols:
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the time over which a state changes'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the step of a grid in time'
@@ -7442,6 +7485,9 @@ symbols:
     meaning: 'the energy of a level above the ground state'
     volume: A1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the spread of the energy of a state'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the standard deviation of the energy'
@@ -8023,6 +8069,26 @@ symbols:
   - latex: 'p_y'
     macro: 'p_y'
     meaning: 'the momentum along the width of a slit'
+    volume: Q1
+  - latex: 'f_0'
+    macro: 'f_0'
+    meaning: 'the frequency at the middle of a line or a spectrum'
+    volume: Q1
+  - latex: '\Delta\theta'
+    macro: '\Delta\theta'
+    meaning: 'the full width of the pattern of a slit at half height'
+    volume: Q1
+  - latex: '\Delta p_y'
+    macro: '\Delta p_y'
+    meaning: 'the full width of the distribution of $p_y$ at half height'
+    volume: Q1
+  - latex: 'D_3'
+    macro: 'D_3'
+    meaning: 'the distance between the third dark places on both sides'
+    volume: Q1
+  - latex: 'p_{y,1}'
+    macro: 'p_{y,1}'
+    meaning: 'the momentum along the width of the slit at the first dark place'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -9368,6 +9434,9 @@ symbols:
     meaning: 'the distance between the blue and the red focus'
     volume: E3
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the full width of a line or a spectrum at half height'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the spacing of the Zeeman lines in frequency'
@@ -10225,6 +10294,10 @@ symbols:
     macro: 'P_0'
     meaning: the power of a beam before it crosses the air
     volume: B1
+    local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the power spectrum at its peak'
   # B1 chapter 11, Weather at home
   - latex: 'p_\mathrm{v}'
     macro: 'p_\mathrm{v}'
