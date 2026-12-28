@@ -1,0 +1,47 @@
+# F4, chapter 12, fig:tns-spin. The phone of the chapter, a box of 171 g, 147.6 mm by 71.6 mm by 7.8 mm, spun at
+# omega = 10 rad/s about an axis in the plane of its face, at the angle a from the long edge. L = I omega has the
+# components I1 omega cos a and I2 omega sin a, with I1 = 7.39e-5 and I2 = 3.11e-4 kg m^2. The reader turns omega; L
+# lines up with it only along the two edges. At a = 25.9 degrees, the diagonal of the face, it is panel (b) of the
+# still picture figs/F4/f4-12-spin.py: L at 63.9 degrees, 38.0 degrees off the spin.
+inputs:
+  - key: a
+    label:
+      en: "Angle of <var>ω</var> from the long edge (°)"
+      vi: "Góc của <var>ω</var> so với cạnh dài (°)"
+    min: 0
+    max: 90
+    step: 0.1
+    start: 25.9
+readout:
+  - key: dir
+    label:
+      en: "angle of L from the long edge"
+      vi: "góc của L so với cạnh dài"
+    unit: "°"
+    digits: 1
+  - key: off
+    label:
+      en: "angle between L and ω"
+      vi: "góc giữa L và ω"
+    unit: "°"
+    digits: 1
+say:
+  edge:
+    en: "Computed from L = Iω. The spin is along an edge of the phone, a principal axis, and L lies along it."
+    vi: "Tính từ L = Iω. Vectơ quay nằm dọc theo một cạnh của điện thoại, một trục chính, và L nằm dọc theo nó."
+  between:
+    en: "Computed from L = Iω. L points {dir}° from the long edge, {off}° off the spin, pulled toward the short edge, which has the larger moment."
+    vi: "Tính từ L = Iω. L chỉ theo góc {dir}° so với cạnh dài, lệch {off}° khỏi vectơ quay, bị kéo về phía cạnh ngắn, nơi có mômen lớn hơn."
+# a = 25.9 is the diagonal of the face, as in section 3; at 45 degrees L is at 76.6 degrees, nearer the short edge, as
+# in chk:tns-inertia.
+checks:
+  - in: {a: 25.9}
+    out: {dir: 63.941279470169185, off: 38.04127947016919, say: between}
+  - in: {a: 0}
+    out: {dir: 0.0, off: 0.0, say: edge}
+  - in: {a: 90}
+    out: {dir: 90.0, off: 0.0, say: edge}
+  - in: {a: 45}
+    out: {dir: 76.64268003264688, off: 31.64268003264688, say: between}
+  - in: {a: 10}
+    out: {dir: 36.59744986764977, off: 26.59744986764977, say: between}

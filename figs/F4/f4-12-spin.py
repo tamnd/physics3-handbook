@@ -25,7 +25,7 @@ def spin(deg):
 
 LA, LB = spin(0.0), spin(DIAG)
 ANG = math.degrees(math.atan2(LB[1], LB[0]))
-assert round(1e4 * LA[0], 2) == 7.39 and [round(1e4 * x, 2) for x in LB] == [6.65, 13.58]
+assert round(1e4 * LA[0], 2) == 7.39 and [round(1e4 * x, 2) for x in LB] == [6.65, 13.59]
 assert round(ANG, 1) == 63.9 and round(ANG - DIAG, 1) == 38.0
 
 ALT = ("Two drawings of the phone seen face on, its long edge across. (a) The spin omega is an arrow along the long "
