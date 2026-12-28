@@ -16,7 +16,7 @@ t = 2000 - \frac{D}{\bar p}.
 $$ {#eq:rdp-years}
 Reading the year of a table from its longitudes in this way is **dating by precession**. From the precession of Capitaine and co-workers, the mean rate between AD 137.5 and 2000 is $\bar p = \qty{50.08}{″}$ a year [@capitaine2003]. The mean rate depends a little on the year, so for an exact answer the year and the rate are found together: try a year, find its rate and repeat.
 
-One star gives one year, and its errors of measurement and of copying pass straight into that year. An error of $10′$ in a longitude is an error of $10 × 60/50.08 = 12$ years. So the method needs many stars and a mean.
+One star gives one year, and its errors of measurement and of copying pass straight into that year. An error of $10'$ in a longitude is an error of $10 × 60/50.08 = 12$ years. So the method needs many stars and a mean.
 
 ## Fifteen stars
 
@@ -49,7 +49,7 @@ Find the mean shift $\bar D$ of the 15 stars of @tbl:rdp-stars, its standard err
 
 *Solution.* The sum of the 15 shifts is $\qty{406.12}{°}$, so $\bar D = 406.12°/15 = \qty{27.075}{°}$. The standard deviation of the shifts is $s = \qty{0.179}{°}$ (@sec:rep-standard-deviation), and the standard error of the mean is $s/\sqrt{15} = \qty{0.046}{°}$ (@sec:rep-standard-error). With @eq:rdp-years,
 $$
-t = 2000 - \frac{27.075° × 3600″/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
+t = 2000 - \frac{27.075° × 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
 $$
 and the standard error in years is $0.046 × 3600/50.08 = 3.3$ years. The numbers of the catalogue are right, on average, for AD $54 ± 3$.
 
@@ -60,11 +60,11 @@ The year of the numbers, AD 54, is 84 years before the epoch that Ptolemy claims
 
 ## Why stars near the ecliptic
 
-@eq:rdp-years assumes that precession changes every longitude by the same amount. That holds near the ecliptic. The ecliptic itself turns slowly, by about $\qty{47}{″}$ a century, and far from it this turn changes the longitudes by different amounts. For the 15 stars the precession from AD 137.5 to 2000 lies between $\qty{25.87}{°}$ and $\qty{25.97}{°}$, within $0.05°$ of its value on the ecliptic, $\qty{25.91}{°}$. For Vega, at a latitude of $62°$, it is $\qty{25.79}{°}$, and for Deneb, at $60°$, $\qty{25.52}{°}$. A star like Deneb would move the year by about 28 years for this reason, even with a perfect longitude. So the high stars are left out of the mean. Arcturus is left out too: its proper motion of more than 2″ a year moves it by about a degree in 1860 years, and a small error in that motion would move its year.
+@eq:rdp-years assumes that precession changes every longitude by the same amount. That holds near the ecliptic. The ecliptic itself turns slowly, by about $\qty{47}{″}$ a century, and far from it this turn changes the longitudes by different amounts. For the 15 stars the precession from AD 137.5 to 2000 lies between $\qty{25.87}{°}$ and $\qty{25.97}{°}$, within $0.05°$ of its value on the ecliptic, $\qty{25.91}{°}$. For Vega, at a latitude of $62°$, it is $\qty{25.79}{°}$, and for Deneb, at $60°$, $\qty{25.52}{°}$. A star like Deneb would move the year by about 28 years for this reason, even with a perfect longitude. So the high stars are left out of the mean. Arcturus is left out too. Its proper motion of more than 2″ a year moves it by about a degree in 1860 years, and a small error in that motion would move its year.
 
 ## How certain is the year
 
-The scatter of the shifts tells how good each longitude is. Ptolemy's longitudes are given to $10′$, so the rounding by itself spreads them evenly over $10′$. An even spread of width $w$ has a standard deviation $w/\sqrt{12}$, here $10′/\sqrt{12} = 2.9′ = 0.048°$. The shifts scatter by $0.179°$, almost four times more. Most of the scatter comes from the measurement or the copying of the longitudes, not from the rounding.
+The scatter of the shifts tells how good each longitude is. Ptolemy's longitudes are given to $10'$, so the rounding by itself spreads them evenly over $10'$. An even spread of width $w$ has a standard deviation $w/\sqrt{12}$, here $10'/\sqrt{12} = 2.9' = 0.048°$. The shifts scatter by $0.179°$, almost four times more. Most of the scatter comes from the measurement or the copying of the longitudes, not from the rounding.
 
 The standard error of 3 years measures only the part of the error that changes from star to star. An error that is the same for every star does not show in the scatter, and it does not shrink with $\sqrt{15}$. It moves the year, and nothing in the 15 numbers can show it. This is a systematic error, in the words of F2 (@sec:sys-what). A common error of $0.72°$ in the longitudes would move the year by $0.72 × 3600/49.85 = 52$ years. To read the result, you must ask where a common error could come from.
 
@@ -80,7 +80,7 @@ with a standard error of $0.04°$. All 15 stars are behind their true places: th
 The error of each longitude of the catalogue at its epoch, AD 137.5, against the longitude. Filled dots: the 15 stars of @tbl:rdp-stars. Hollow dots: six bright stars more than $\qty{15}{°}$ from the ecliptic, not used. Lines: the mean of the 15, and the errors that the two readings predict. Data: [@peters1915] and [@hoffleit1991].
 :::
 
-**Reading (a): the catalogue of Hipparchus.** Delambre, Peters and Knobel held that the catalogue is that of Hipparchus with $2°40′$ added to every longitude. Knobel wrote that it is "in all probability that of Hipparchus reduced by the addition of a constant to the longitudes, and retaining his original latitudes" [@peters1915, p. 15]. Suppose that Hipparchus's longitudes were right in 128 BCE, the year of his Regulus. The true precession from 128 BCE to AD 137.5 is $\qty{3.669}{°}$. Adding Ptolemy's $2.667°$ leaves every longitude behind by
+**Reading (a): the catalogue of Hipparchus.** Delambre, Peters and Knobel held that the catalogue is that of Hipparchus with $2°40'$ added to every longitude. Knobel wrote that it is "in all probability that of Hipparchus reduced by the addition of a constant to the longitudes, and retaining his original latitudes" [@peters1915, p. 15]. Suppose that Hipparchus's longitudes were right in 128 BCE, the year of his Regulus. The true precession from 128 BCE to AD 137.5 is $\qty{3.669}{°}$. Adding Ptolemy's $2.667°$ leaves every longitude behind by
 $$
 2.667° - 3.669° = \qty{-1.003}{°}.
 $$
@@ -93,7 +93,7 @@ The mean error of the 15 longitudes beside the errors that the two readings pred
 :::
 
 ::: experiment xp:rdp-catalogues (Two catalogues, 1860 years apart)
-Peters began to compare Ptolemy's catalogue with modern positions in 1876 or early 1877, to learn "in how far a position of Ptolemy could be in all probability faulty" [@peters1915, p. 7]. He computed the places of all of Ptolemy's stars from the modern catalogue of Piazzi, for an epoch of AD 100 that he assumed, rather than the AD 138 that Ptolemy gives [@peters1915, p. 8]. The data set of this book repeats the comparison for 21 bright stars with the Bright Star Catalogue [@hoffleit1991] and the precession of Capitaine and co-workers [@capitaine2003]. The program and the table are in `data/F7/almagest-stars`.
+Peters began to compare Ptolemy's catalogue with modern positions in 1876 or early 1877, to learn "in how far a position of Ptolemy could be in all probability faulty" [@peters1915, p. 7]. He computed the places of all of Ptolemy's stars from the modern catalogue of Piazzi [@peters1915, p. 8]. He did it for an epoch of AD 100 that he assumed, rather than the AD 138 that Ptolemy gives. The data set of this book repeats the comparison for 21 bright stars with the Bright Star Catalogue [@hoffleit1991] and the precession of Capitaine and co-workers [@capitaine2003]. The program and the table are in `data/F7/almagest-stars`.
 :::
 
 What do the two readings explain? Reading (a) predicts $-1.00°$, and the data give $-1.16° ± 0.04°$. The remaining $0.16°$ is four standard errors, but the standard error does not include a common error of Hipparchus. His own Regulus, $\qty{119.83}{°}$, was $0.54°$ behind its true place in 128 BCE, so his longitudes could carry a common error of a few tenths of a degree. Reading (b) explains $0.72°$ with the Sun of one evening, or $1.02°$ with the Moon. One evening is not the whole catalogue, and the errors of other evenings are not known from this one. Drayson pointed out a further cause: refraction near the horizon can move a measured place by up to a degree [@peters1915, p. 14].

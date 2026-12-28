@@ -1,7 +1,7 @@
 ---
 title: Đọc một bảng số cũ
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/02-rdp-old-table.md
-source_hash: "cbfc0198"
+source_hash: "7435336f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một cung kèm số độ và số phút cho hoàng kinh tính bằng độ t�
 $$
 \lambda = 30°\,(n - 1) + d + \frac{m}{60}.
 $$ {#eq:rdp-longitude}
-Sư Tử là cung thứ năm, nên Regulus có $\lambda = 120° + 2° + 30/60 = \qty{122.5}{°}$. Spica, ở Xử Nữ 26°40′, có $\lambda = 150° + 26° + 40/60 = 176{,}667°$. Ptolemy viết phần lẻ của độ bằng phân số, còn một phút trong ấn bản hiện đại là $1/60$ độ. Khi tính toán, hãy viết mỗi giá trị bằng độ thập phân và chỉ làm tròn ở bước cuối.
+Sư Tử là cung thứ năm, nên Regulus có $\lambda = 120° + 2° + 30/60 = \qty{122.5}{°}$. Spica, ở Xử Nữ 26°40', có $\lambda = 150° + 26° + 40/60 = 176{,}667°$. Ptolemy viết phần lẻ của độ bằng phân số, còn một phút trong ấn bản hiện đại là $1/60$ độ. Khi tính toán, hãy viết mỗi giá trị bằng độ thập phân và chỉ làm tròn ở bước cuối.
 
 ## Hoàng kinh, hoàng vĩ và kỉ nguyên
 
@@ -56,14 +56,14 @@ trong đó $t_\mathrm{e}$ là kỉ nguyên của danh mục. Quy tắc của Pto
 
 Ptolemy đo một hoàng kinh như thế nào? Không thể thấy sao cùng lúc với Mặt Trời, nên ông không thể đo trực tiếp một ngôi sao từ Mặt Trời. Ông đo Mặt Trăng từ Mặt Trời lúc trời còn sáng hoặc lúc chạng vạng, rồi đo ngôi sao từ Mặt Trăng sau khi Mặt Trời lặn. Theo lời ông, "bằng cách ấy, chúng tôi lấy vị trí của mỗi sao sáng theo khoảng cách của nó đến Mặt Trăng" [@ptolemy1816, p. 12], bản dịch của chúng tôi. Dụng cụ của ông là một astrolabe, một bộ vòng có thể xoay cho khớp với hoàng đạo, với một vòng ngắm vào Mặt Trăng và một vòng khác ngắm vào ngôi sao [@ptolemy1816, p. 12].
 
-Ông thuật lại đầy đủ một lần quan sát, @fig:rdp-regulus-chain. Vào ngày 9 tháng Pharmouthi của lịch Ai Cập, năm thứ hai triều Antoninus, tại Alexandria, ông đo khoảng cách từ Mặt Trời đến Mặt Trăng lúc $5\tfrac{1}{2}$ giờ phân sau giữa trưa, khi Mặt Trời đang lặn. Nửa giờ sau, khi Mặt Trời đã lặn, ông đo khoảng cách từ Mặt Trăng đến Regulus [@ptolemy1816, p. 12]. Ngày ấy là 23 tháng 2 năm 139 theo lịch của chúng ta, như một bài tập ở cuối chương cho thấy.
+Ông thuật lại đầy đủ một lần quan sát, @fig:rdp-regulus-chain. Hôm ấy là ngày 9 tháng Pharmouthi của lịch Ai Cập, năm thứ hai triều Antoninus, tại Alexandria. Ông đo khoảng cách từ Mặt Trời đến Mặt Trăng lúc $5\tfrac{1}{2}$ giờ phân sau giữa trưa, khi Mặt Trời đang lặn. Nửa giờ sau, khi Mặt Trời đã lặn, ông đo khoảng cách từ Mặt Trăng đến Regulus [@ptolemy1816, p. 12]. Ngày ấy là 23 tháng 2 năm 139 theo lịch của chúng ta, như một bài tập ở cuối chương cho thấy.
 
 ::: figure fig:rdp-regulus-chain {fig=f7-01-regulus-chain width=1}
 Chuỗi đo của Ptolemy từ Mặt Trời đến Regulus vào ngày 9 Pharmouthi năm thứ hai triều Antoninus [@ptolemy1816, p. 12]. Mỗi cung là một hiệu hoàng kinh đo được hoặc tính được. Bước nhảy tại Mặt Trăng là chuyển động của nó trong nửa giờ và sự thay đổi thị sai của nó.
 :::
 
 ::: example ex:rdp-regulus (Regulus của Ptolemy)
-Ptolemy cho các con số sau [@ptolemy1816, p. 12]. Mặt Trời ở Song Ngư $3\tfrac{1}{20}$°. Lúc $5\tfrac{1}{2}$ giờ sau giữa trưa, Mặt Trăng ở phía đông Mặt Trời $92\tfrac{1}{8}$°. Trong nửa giờ tiếp theo, Mặt Trăng dịch về phía đông khoảng $\tfrac{1}{4}$°, và thị sai của nó, tức độ dịch của vị trí nhìn thấy do người quan sát đứng trên mặt Trái Đất chứ không ở tâm Trái Đất, đẩy nó về phía tây khoảng $\tfrac{1}{12}$°. Khi đó Regulus ở phía đông Mặt Trăng $57\tfrac{1}{6}$°. Hãy tìm hoàng kinh của Regulus, và viết nó thành cung và số độ.
+Ptolemy cho các con số sau [@ptolemy1816, p. 12]. Mặt Trời ở Song Ngư $3\tfrac{1}{20}$°. Lúc $5\tfrac{1}{2}$ giờ sau giữa trưa, Mặt Trăng ở phía đông Mặt Trời $92\tfrac{1}{8}$°. Trong nửa giờ tiếp theo, Mặt Trăng dịch về phía đông khoảng $\tfrac{1}{4}$°. Thị sai đẩy nó về phía tây khoảng $\tfrac{1}{12}$°. Thị sai là độ dịch của vị trí nhìn thấy, do người quan sát đứng trên mặt Trái Đất chứ không ở tâm Trái Đất. Khi đó Regulus ở phía đông Mặt Trăng $57\tfrac{1}{6}$°. Hãy tìm hoàng kinh của Regulus, và viết nó thành cung và số độ.
 
 *Ước lượng.* Mặt Trời ở gần $\qty{333}{°}$. Cộng thêm khoảng $92° + 57° = 149°$ đưa ngôi sao đến gần $\qty{122}{°}$, ở đầu cung Sư Tử.
 
@@ -90,7 +90,7 @@ Rồi ông trích cuốn sách của Hipparchus về độ dài của năm, theo
 
 Tốc độ của Ptolemy theo đơn vị hiện đại là
 $$
-p_\mathrm{P} = \frac{2\tfrac{2}{3}° \times 3600″/°}{265\ \text{years}} = \qty{36.2}{″}\ \text{a year},
+p_\mathrm{P} = \frac{2\tfrac{2}{3}° \times 3600''/°}{265\ \text{years}} = \qty{36.2}{″}\ \text{a year},
 $$ {#eq:rdp-ptolemy-rate}
 so với tốc độ trung bình thực $\qty{49.85}{″}$ mỗi năm trong cùng những năm đó. Tốc độ của ông bằng 0,73 lần tốc độ thực. @fig:rdp-regulus-time vẽ hai tốc độ này trên hoàng kinh của Regulus. Từ các vị trí hiện đại, hoàng kinh thực của Regulus là $\qty{120.37}{°}$ vào năm 128 TCN và $\qty{124.04}{°}$ tại kỉ nguyên của Ptolemy, năm 137,5. Giá trị của Hipparchus nhỏ hơn $0{,}54°$, và của Ptolemy nhỏ hơn $1{,}5°$. Hiệu giữa hai giá trị, $2{,}67°$, nhỏ hơn độ thay đổi thực, $3{,}67°$.
 
@@ -99,7 +99,7 @@ Hoàng kinh của Regulus theo thời gian. Đường liền là hoàng kinh th�
 :::
 
 ::: check chk:rdp-old-table
-1. Antares ở Thiên Yết 12°40′. Hãy tìm hoàng kinh của nó bằng độ thập phân.
+1. Antares ở Thiên Yết 12°40'. Hãy tìm hoàng kinh của nó bằng độ thập phân.
 2. Theo quy tắc của Ptolemy, Regulus sẽ có hoàng kinh bao nhiêu vào năm 2000? Hoàng kinh thực của nó ứng với điểm xuân phân J2000 vào khoảng $\qty{149.8}{°}$. Chênh lệch là bao nhiêu?
 3. Vì sao một sai số về vị trí của Mặt Trời vào ngày 23 tháng 2 năm 139 lại truyền vào hoàng kinh của Regulus?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/exercises.md
-source_hash: "0c446bc6"
+source_hash: "fb98e10e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một người chép sách chép hoàng kinh ΙΔ độ của một ngôi sao th
 ## Đọc một bảng số cũ
 
 ::: exercise exr:rdp-sexagesimal (Phần lẻ của một độ) {level=1 kind=computation}
-Ptolemy viết phần lẻ của độ bằng phân số, còn các ấn bản hiện đại viết bằng phút. (a) Hãy viết $92\tfrac{1}{8}$° và $57\tfrac{1}{6}$° của Ptolemy theo độ và phút. (b) Hãy viết $29°50′$ của Hipparchus và $2°40′$ của Ptolemy thành phân số tối giản của một độ. (c) Các hoàng kinh của Ptolemy được cho đến $10′$. Đó là phân số nào của một độ?
+Ptolemy viết phần lẻ của độ bằng phân số, còn các ấn bản hiện đại viết bằng phút. (a) Hãy viết $92\tfrac{1}{8}$° và $57\tfrac{1}{6}$° của Ptolemy theo độ và phút. (b) Hãy viết $29°50'$ của Hipparchus và $2°40'$ của Ptolemy thành phân số tối giản của một độ. (c) Các hoàng kinh của Ptolemy được cho đến $10'$. Đó là phân số nào của một độ?
 :::
 
 ::: exercise exr:rdp-signs (Cung và hoàng kinh) {level=1 kind=computation}
@@ -35,11 +35,7 @@ Năm Ai Cập có 12 tháng, mỗi tháng 30 ngày, rồi thêm 5 ngày nữa. C
 ::: exercise exr:rdp-sun (Mặt Trời của Ptolemy và Mặt Trời thực) {level=2 kind=computation}
 Với buổi tối ngày 23 tháng 2 năm 139 tại Alexandria, $5\tfrac{1}{2}$ giờ sau giữa trưa, thời gian tính theo thế kỉ Julius kể từ J2000 là $T = -18{,}6081791$. Meeus cho hoàng kinh trung bình $L_0$, dị thường trung bình $M$ và phương trình tâm $C$ của Mặt Trời, tính bằng độ [@meeus1998, ch. 25]:
 $$
-\begin{aligned}
-L_0 &= 280.46646 + 36000.76983\,T + 0.0003032\,T^2,\\
-M &= 357.52911 + 35999.05029\,T - 0.0001537\,T^2,\\
-C &= (1.914602 - 0.004817\,T - 0.000014\,T^2)\sin M + (0.019993 - 0.000101\,T)\sin 2M + 0.000289\sin 3M.
-\end{aligned}
+\begin{aligned} L_0 &= 280.46646 + 36000.76983\,T + 0.0003032\,T^2,\\ M &= 357.52911 + 35999.05029\,T - 0.0001537\,T^2,\\ C &= (1.914602 - 0.004817\,T - 0.000014\,T^2)\sin M + (0.019993 - 0.000101\,T)\sin 2M + 0.000289\sin 3M. \end{aligned}
 $$
 (a) Hãy tìm $L_0$ và $M$, mỗi giá trị đưa về khoảng từ $0°$ đến $360°$. Giữ mọi chữ số của $T$. (b) Hãy tìm $C$ và hoàng kinh thực $L_0 + C$. (c) Các hiệu chỉnh nhỏ cho quang sai và chương động trừ đi $0{,}010°$. Hãy so sánh kết quả với Mặt Trời của Ptolemy ở Song Ngư $3\tfrac{1}{20}$°.
 :::
@@ -55,5 +51,5 @@ Vega có $D = \qty{27.723}{°}$ và Deneb có $D = \qty{26.158}{°}$. (a) Hãy t
 :::
 
 ::: exercise exr:rdp-hipparchus-test (Kiểm tra danh mục của Hipparchus) {level=3 kind=data}
-Giả sử các hoàng kinh của Ptolemy là các hoàng kinh của Hipparchus cộng thêm $2°40′$. Tuế sai thực từ năm 128 TCN đến năm 137,5 là $\qty{3.669}{°}$, và sai số trung bình của 15 hoàng kinh tại năm 137,5 là $\qty{-1.164}{°}$ với sai số chuẩn $\qty{0.044}{°}$. (a) Giả thiết này dự đoán sai số trung bình bao nhiêu nếu các hoàng kinh của Hipparchus đúng vào năm 128 TCN? (b) Sai số chung nào trong các hoàng kinh của Hipparchus sẽ làm dự đoán khớp với dữ liệu? (c) Regulus của Hipparchus là $\qty{119.83}{°}$, so với giá trị thực $\qty{120.37}{°}$. Điều đó có phù hợp với (b) không? (d) Hipparchus phải quan sát vào năm nào, khi không có sai số chung, để giả thiết khớp với dữ liệu? Dùng $\qty{49.85}{″}$ mỗi năm.
+Giả sử các hoàng kinh của Ptolemy là các hoàng kinh của Hipparchus cộng thêm $2°40'$. Tuế sai thực từ năm 128 TCN đến năm 137,5 là $\qty{3.669}{°}$, và sai số trung bình của 15 hoàng kinh tại năm 137,5 là $\qty{-1.164}{°}$ với sai số chuẩn $\qty{0.044}{°}$. (a) Giả thiết này dự đoán sai số trung bình bao nhiêu nếu các hoàng kinh của Hipparchus đúng vào năm 128 TCN? (b) Sai số chung nào trong các hoàng kinh của Hipparchus sẽ làm dự đoán khớp với dữ liệu? (c) Regulus của Hipparchus là $\qty{119.83}{°}$, so với giá trị thực $\qty{120.37}{°}$. Điều đó có phù hợp với (b) không? (d) Hipparchus phải quan sát vào năm nào, khi không có sai số chung, để giả thiết khớp với dữ liệu? Dùng $\qty{49.85}{″}$ mỗi năm.
 :::

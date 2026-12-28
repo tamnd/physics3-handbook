@@ -30,7 +30,7 @@ A sign with its degrees and minutes gives the longitude in degrees from the equi
 $$
 \lambda = 30°\,(n - 1) + d + \frac{m}{60}.
 $$ {#eq:rdp-longitude}
-Leo is the fifth sign, so Regulus has $\lambda = 120° + 2° + 30/60 = \qty{122.5}{°}$. Spica, at Virgo 26°40′, has $\lambda = 150° + 26° + 40/60 = 176.667°$. Ptolemy wrote fractions of a degree, and a minute of a modern edition is $1/60$ of a degree. For the arithmetic, write each value in decimal degrees and round only at the end.
+Leo is the fifth sign, so Regulus has $\lambda = 120° + 2° + 30/60 = \qty{122.5}{°}$. Spica, at Virgo 26°40', has $\lambda = 150° + 26° + 40/60 = 176.667°$. Ptolemy wrote fractions of a degree, and a minute of a modern edition is $1/60$ of a degree. For the arithmetic, write each value in decimal degrees and round only at the end.
 
 ## Longitude, latitude and the epoch
 
@@ -52,14 +52,14 @@ where $t_\mathrm{e}$ is the epoch of the catalogue. Ptolemy's rule is @eq:rdp-sh
 
 How did Ptolemy measure a longitude? Stars are not seen with the Sun, so he could not measure a star from the Sun directly. He measured the Moon from the Sun in daylight or at dusk, and then the star from the Moon after sunset. In his words, "we take in this way the place of each bright star by its distance from the Moon" [@ptolemy1816, p. 12], our translation. His instrument was an astrolabe, a set of rings that could be turned to the ecliptic, with one ring set on the Moon and another on the star [@ptolemy1816, p. 12].
 
-He gives one observation in full, @fig:rdp-regulus-chain. On the 9th of the Egyptian month Pharmouthi, in the second year of Antoninus, at Alexandria, he measured the distance from the Sun to the Moon at $5\tfrac{1}{2}$ equinoctial hours after noon, as the Sun was setting. Half an hour later, the Sun having set, he measured the distance from the Moon to Regulus [@ptolemy1816, p. 12]. The day was 23 February 139 in our calendar, as an exercise at the end of the chapter shows.
+He gives one observation in full, @fig:rdp-regulus-chain. The day was the 9th of the Egyptian month Pharmouthi, in the second year of Antoninus, and the place Alexandria. He measured the distance from the Sun to the Moon at $5\tfrac{1}{2}$ equinoctial hours after noon, as the Sun was setting. Half an hour later, the Sun having set, he measured the distance from the Moon to Regulus [@ptolemy1816, p. 12]. The day was 23 February 139 in our calendar, as an exercise at the end of the chapter shows.
 
 ::: figure fig:rdp-regulus-chain {fig=f7-01-regulus-chain width=1 alt="A horizontal line of ecliptic longitude, which grows to the right, with ticks at 0, 30, 60 and 90 degrees. A hollow mark on the left is labelled Sun, 333.05 degrees. A curved arrow from the Sun to a hollow mark labelled Moon, 65.17 degrees, is labelled 92 and one eighth degrees at 5 and a half hours. Under the Moon a note reads then 65.33 degrees, plus one quarter degree, minus one twelfth degree. A curved arrow from the Moon to a hollow mark labelled Regulus, 122.5 degrees, is labelled 57 and one sixth degrees at 6 hours."}
 Ptolemy's chain from the Sun to Regulus on 9 Pharmouthi of the second year of Antoninus [@ptolemy1816, p. 12]. Each arc is a measured or computed difference of longitude. The step at the Moon is its motion in half an hour and the change of its parallax.
 :::
 
 ::: example ex:rdp-regulus (Ptolemy's Regulus)
-Ptolemy gives these numbers [@ptolemy1816, p. 12]. The Sun was at Pisces $3\tfrac{1}{20}$°. At $5\tfrac{1}{2}$ hours after noon the Moon was $92\tfrac{1}{8}$° east of the Sun. In the next half hour the Moon moved east by about $\tfrac{1}{4}$°, and its parallax, the shift of its seen place because the observer stands on the surface of the Earth and not at its centre, moved it about $\tfrac{1}{12}$° to the west. Regulus was then $57\tfrac{1}{6}$° east of the Moon. Find the longitude of Regulus, and give it as a sign and degrees.
+Ptolemy gives these numbers [@ptolemy1816, p. 12]. The Sun was at Pisces $3\tfrac{1}{20}$°. At $5\tfrac{1}{2}$ hours after noon the Moon was $92\tfrac{1}{8}$° east of the Sun. In the next half hour the Moon moved east by about $\tfrac{1}{4}$°. Its parallax moved it about $\tfrac{1}{12}$° to the west. The parallax is the shift of its seen place, because the observer stands on the surface of the Earth and not at its centre. Regulus was then $57\tfrac{1}{6}$° east of the Moon. Find the longitude of Regulus, and give it as a sign and degrees.
 
 *Estimate.* The Sun is near $\qty{333}{°}$. Adding about $92° + 57° = 149°$ brings the star near $\qty{122}{°}$, early in Leo.
 
@@ -86,7 +86,7 @@ He then quotes Hipparchus's book on the length of the year, in our translation: 
 
 Ptolemy's rate in modern units is
 $$
-p_\mathrm{P} = \frac{2\tfrac{2}{3}° \times 3600″/°}{265\ \text{years}} = \qty{36.2}{″}\ \text{a year},
+p_\mathrm{P} = \frac{2\tfrac{2}{3}° \times 3600''/°}{265\ \text{years}} = \qty{36.2}{″}\ \text{a year},
 $$ {#eq:rdp-ptolemy-rate}
 against the true mean rate of $\qty{49.85}{″}$ a year over the same years. His rate is 0.73 of the true one. @fig:rdp-regulus-time shows the two rates on the longitude of Regulus. From modern positions, the true longitude of Regulus was $\qty{120.37}{°}$ in 128 BCE and $\qty{124.04}{°}$ at Ptolemy's epoch, AD 137.5. Hipparchus's value is $0.54°$ too small, and Ptolemy's $1.5°$ too small. The difference between them, $2.67°$, is smaller than the true change, $3.67°$.
 
@@ -95,7 +95,7 @@ The longitude of Regulus against time. The solid line is the true longitude, fro
 :::
 
 ::: check chk:rdp-old-table
-1. Antares is at Scorpius 12°40′. Find its longitude in decimal degrees.
+1. Antares is at Scorpius 12°40'. Find its longitude in decimal degrees.
 2. By Ptolemy's rule, what longitude would Regulus have in AD 2000? Its true longitude for the equinox of J2000 is about $\qty{149.8}{°}$. How large is the difference?
 3. Why does an error in the place of the Sun on 23 February 139 pass into the longitude of Regulus?
 :::

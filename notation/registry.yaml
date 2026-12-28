@@ -1344,6 +1344,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F7 chapter 1, Reading the past
+      - scope: F7/01-reading-the-past
+        meaning: 'a year of the common era; $t_\mathrm{e}$ the epoch of a catalogue'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'a time, or the life of the Sun'
@@ -1945,6 +1948,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F7 chapter 1, Reading the past
+      - scope: F7/01-reading-the-past
+        meaning: 'the ecliptic longitude'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the value of $\hat{L}^2$ in units of $\hbar^2$; elsewhere a wavelength'
@@ -3231,6 +3237,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F7 chapter 1, Reading the past
+      - scope: F7/01-reading-the-past
+        meaning: 'the rate of precession in longitude; $\bar p$ its mean over a span of years'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the momentum, equal to the velocity for a unit mass'
@@ -3588,6 +3597,9 @@ symbols:
     concept: elongation
     volume: A1
     local:
+      # F7 chapter 1, Reading the past
+      - scope: F7/01-reading-the-past
+        meaning: 'the error of a longitude, the value of the catalogue minus the true value'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the width of a spectrum in wavelength'
@@ -6135,6 +6147,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # F7 chapter 1, Reading the past
+      - scope: F7/01-reading-the-past
+        meaning: 'the ecliptic latitude'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the strength of an extra attraction close to the centre'
@@ -9412,6 +9427,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # F7 chapter 1, Reading the past
+      - scope: F7/01-reading-the-past
+        meaning: 'the shift from Ptolemy''s longitude to the longitude for J2000'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the diameter of a quantum dot'

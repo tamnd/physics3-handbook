@@ -13,7 +13,7 @@ A scribe copies the longitude ΙΔ degrees of a star as ΙΑ degrees, where iota
 ## Reading an old table
 
 ::: exercise exr:rdp-sexagesimal (Fractions of a degree) {level=1 kind=computation}
-Ptolemy writes fractions of a degree, and modern editions write minutes. (a) Write Ptolemy's $92\tfrac{1}{8}$° and $57\tfrac{1}{6}$° in degrees and minutes. (b) Write Hipparchus's $29°50′$ and Ptolemy's $2°40′$ as fractions of a degree in lowest terms. (c) Ptolemy's longitudes are given to $10′$. What fraction of a degree is that?
+Ptolemy writes fractions of a degree, and modern editions write minutes. (a) Write Ptolemy's $92\tfrac{1}{8}$° and $57\tfrac{1}{6}$° in degrees and minutes. (b) Write Hipparchus's $29°50'$ and Ptolemy's $2°40'$ as fractions of a degree in lowest terms. (c) Ptolemy's longitudes are given to $10'$. What fraction of a degree is that?
 :::
 
 ::: exercise exr:rdp-signs (Signs and longitudes) {level=1 kind=computation}
@@ -31,11 +31,7 @@ The Egyptian year has 12 months of 30 days and then 5 more days. Its months begi
 ::: exercise exr:rdp-sun (Ptolemy's Sun and the true Sun) {level=2 kind=computation}
 For the evening of 23 February 139 at Alexandria, $5\tfrac{1}{2}$ hours after noon, the time in Julian centuries from J2000 is $T = -18.6081791$. Meeus gives the mean longitude $L_0$, the mean anomaly $M$ and the equation of centre $C$ of the Sun, in degrees [@meeus1998, ch. 25]:
 $$
-\begin{aligned}
-L_0 &= 280.46646 + 36000.76983\,T + 0.0003032\,T^2,\\
-M &= 357.52911 + 35999.05029\,T - 0.0001537\,T^2,\\
-C &= (1.914602 - 0.004817\,T - 0.000014\,T^2)\sin M + (0.019993 - 0.000101\,T)\sin 2M + 0.000289\sin 3M.
-\end{aligned}
+\begin{aligned} L_0 &= 280.46646 + 36000.76983\,T + 0.0003032\,T^2,\\ M &= 357.52911 + 35999.05029\,T - 0.0001537\,T^2,\\ C &= (1.914602 - 0.004817\,T - 0.000014\,T^2)\sin M + (0.019993 - 0.000101\,T)\sin 2M + 0.000289\sin 3M. \end{aligned}
 $$
 (a) Find $L_0$ and $M$, each reduced to between $0°$ and $360°$. Keep all the digits of $T$. (b) Find $C$ and the true longitude $L_0 + C$. (c) Small corrections for aberration and nutation take $0.010°$ off. Compare the result with Ptolemy's Sun at Pisces $3\tfrac{1}{20}$°.
 :::
@@ -51,5 +47,5 @@ Vega has $D = \qty{27.723}{°}$ and Deneb $D = \qty{26.158}{°}$. (a) Find the y
 :::
 
 ::: exercise exr:rdp-hipparchus-test (Testing the catalogue of Hipparchus) {level=3 kind=data}
-Suppose that Ptolemy's longitudes are those of Hipparchus with $2°40′$ added. The true precession from 128 BCE to AD 137.5 is $\qty{3.669}{°}$, and the mean error of the 15 longitudes at AD 137.5 is $\qty{-1.164}{°}$ with a standard error of $\qty{0.044}{°}$. (a) What mean error does the supposition predict if Hipparchus's longitudes were right in 128 BCE? (b) What common error in Hipparchus's longitudes would make the prediction agree with the data? (c) Hipparchus's Regulus was $\qty{119.83}{°}$ against the true $\qty{120.37}{°}$. Is that consistent with (b)? (d) In which year would Hipparchus have had to observe, with no common error, for the supposition to fit the data? Use $\qty{49.85}{″}$ a year.
+Suppose that Ptolemy's longitudes are those of Hipparchus with $2°40'$ added. The true precession from 128 BCE to AD 137.5 is $\qty{3.669}{°}$, and the mean error of the 15 longitudes at AD 137.5 is $\qty{-1.164}{°}$ with a standard error of $\qty{0.044}{°}$. (a) What mean error does the supposition predict if Hipparchus's longitudes were right in 128 BCE? (b) What common error in Hipparchus's longitudes would make the prediction agree with the data? (c) Hipparchus's Regulus was $\qty{119.83}{°}$ against the true $\qty{120.37}{°}$. Is that consistent with (b)? (d) In which year would Hipparchus have had to observe, with no common error, for the supposition to fit the data? Use $\qty{49.85}{″}$ a year.
 :::

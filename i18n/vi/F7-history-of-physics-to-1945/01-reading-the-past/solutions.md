@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/solutions.md
-source_hash: "2814b0d9"
+source_hash: "f05d5129"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,15 +33,15 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rdp-numerals
-(a) ΙΔ là 14 và ΙΑ là 11, nên hoàng kinh chép lại nhỏ hơn $3°$ và ngôi sao lùi về phía tây $3°$. (b) $3° × 3600″/° \div \qty{50.08}{″}\ \text{mỗi năm} = 216$ năm. (c) Độ dịch $D$ của ngôi sao này tăng $3°$, nên trung bình của 15 độ dịch tăng $3°/15 = 0{,}2°$. Đó là $0{,}2 × 3600/50{,}08 = 14$ năm, và vì độ dịch lớn hơn ứng với năm sớm hơn, nên năm trung bình sớm đi 14 năm. Một lỗi như thế sẽ dễ thấy, vì ngôi sao ấy sẽ nằm cách các sao khác $3°$ trên @fig:rdp-stars.
+(a) ΙΔ là 14 và ΙΑ là 11, nên hoàng kinh chép lại nhỏ hơn $3°$ và ngôi sao lùi về phía tây $3°$. (b) $3° × 3600''/° \div \qty{50.08}{″}\ \text{mỗi năm} = 216$ năm. (c) Độ dịch $D$ của ngôi sao này tăng $3°$, nên trung bình của 15 độ dịch tăng $3°/15 = 0{,}2°$. Đó là $0{,}2 × 3600/50{,}08 = 14$ năm, và vì độ dịch lớn hơn ứng với năm sớm hơn, nên năm trung bình sớm đi 14 năm. Một lỗi như thế sẽ dễ thấy, vì ngôi sao ấy sẽ nằm cách các sao khác $3°$ trên @fig:rdp-stars.
 :::
 
 ::: answer exr:rdp-sexagesimal
-(a) $92°7′30″$ và $57°10′$. (b) $179/6$ và $8/3$. (c) $1/6$ độ.
+(a) $92°7'30''$ và $57°10'$. (b) $179/6$ và $8/3$. (c) $1/6$ độ.
 :::
 
 ::: solution exr:rdp-sexagesimal
-(a) $\tfrac{1}{8}$ của $60′$ là $7{,}5′$, tức $7′30″$, nên $92\tfrac{1}{8}° = 92°7′30″$. $\tfrac{1}{6}$ của $60′$ là $10′$, nên $57\tfrac{1}{6}° = 57°10′$. (b) $29°50′ = 29 + 50/60 = 29 + 5/6 = 179/6$ độ. $2°40′ = 2 + 40/60 = 2 + 2/3 = 8/3$ độ. (c) $10′ = 10/60 = 1/6$ độ.
+(a) $\tfrac{1}{8}$ của $60'$ là $7{,}5'$, tức $7'30''$, nên $92\tfrac{1}{8}° = 92°7'30''$. $\tfrac{1}{6}$ của $60'$ là $10'$, nên $57\tfrac{1}{6}° = 57°10'$. (b) $29°50' = 29 + 50/60 = 29 + 5/6 = 179/6$ độ. $2°40' = 2 + 40/60 = 2 + 2/3 = 8/3$ độ. (c) $10' = 10/60 = 1/6$ độ.
 :::
 
 ::: answer exr:rdp-signs
@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rdp-signs
-(a) Song Tử là cung thứ ba, nên Sirius ở $60° + 17° + 40/60 = \qty{77.667}{°}$. Bảo Bình là cung thứ mười một, nên Fomalhaut ở $300° + 7° = \qty{307.000}{°}$. (b) $296{,}333° = 270° + 26{,}333°$, và $270°$ là đầu cung thứ mười, Ma Kết. $0{,}333° = 20′$, nên vị trí là Ma Kết 26°20′. (c) $359{,}5° = 330° + 29{,}5°$, tức Song Ngư 29°30′. $0{,}5°$ là Bạch Dương 0°30′. Hai ngôi sao chỉ cách nhau $1°$, dù cung của chúng là cung cuối và cung đầu.
+(a) Song Tử là cung thứ ba, nên Sirius ở $60° + 17° + 40/60 = \qty{77.667}{°}$. Bảo Bình là cung thứ mười một, nên Fomalhaut ở $300° + 7° = \qty{307.000}{°}$. (b) $296{,}333° = 270° + 26{,}333°$, và $270°$ là đầu cung thứ mười, Ma Kết. $0{,}333° = 20'$, nên vị trí là Ma Kết 26°20′. (c) $359{,}5° = 330° + 29{,}5°$, tức Song Ngư 29°30′. $0{,}5°$ là Bạch Dương 0°30′. Hai ngôi sao chỉ cách nhau $1°$, dù cung của chúng là cung cuối và cung đầu.
 :::
 
 ::: answer exr:rdp-rate
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rdp-rate
-(a) $3600″ \div \qty{49.85}{″}\ \text{mỗi năm} = 72{,}2$ năm. (b) Từ năm 137,5 đến năm 1000 là 862,5 năm. Quy tắc cộng thêm $8{,}625°$, nên nhà thiên văn tìm được $122{,}500° + 8{,}625° = \qty{131.125}{°}$. (c) Hoàng kinh thực là $124{,}04° + 11{,}97° = \qty{136.01}{°}$. Giá trị tính được lùi sau $136{,}01° - 131{,}125° = 4{,}885°$. Trong đó, $124{,}04° - 122{,}50° = 1{,}54°$ đã có sẵn trong danh mục tại kỉ nguyên của nó. Phần còn lại, $11{,}97° - 8{,}625° = 3{,}345°$, là do quy tắc, vốn chậm khoảng $\qty{14}{″}$ mỗi năm. Sai số của quy tắc tăng theo thời gian, và sau vài thế kỉ nó lớn hơn sai số của danh mục.
+(a) $3600'' \div \qty{49.85}{″}\ \text{mỗi năm} = 72{,}2$ năm. (b) Từ năm 137,5 đến năm 1000 là 862,5 năm. Quy tắc cộng thêm $8{,}625°$, nên nhà thiên văn tìm được $122{,}500° + 8{,}625° = \qty{131.125}{°}$. (c) Hoàng kinh thực là $124{,}04° + 11{,}97° = \qty{136.01}{°}$. Giá trị tính được lùi sau $136{,}01° - 131{,}125° = 4{,}885°$. Trong đó, $124{,}04° - 122{,}50° = 1{,}54°$ đã có sẵn trong danh mục tại kỉ nguyên của nó. Phần còn lại, $11{,}97° - 8{,}625° = 3{,}345°$, là do quy tắc, vốn chậm khoảng $\qty{14}{″}$ mỗi năm. Sai số của quy tắc tăng theo thời gian, và sau vài thế kỉ nó lớn hơn sai số của danh mục.
 :::
 
 ::: answer exr:rdp-calendar
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rdp-calendar
-(a) Trước tháng Pharmouthi có bảy tháng, mỗi tháng 30 ngày, nên ngày 9 Pharmouthi là ngày $7 × 30 + 9 = 219$. (b) Ngày ấy cách ngày 20 tháng 7 năm 138 là 218 ngày. Từ ngày 20 đến ngày 31 tháng 7 là 11 ngày, và các tháng 8 đến tháng 1 thêm $31 + 30 + 31 + 30 + 31 + 31 = 184$ ngày. Vậy ngày 31 tháng 1 năm 139 cách ngày 20 tháng 7 năm 138 là 195 ngày, và thêm 23 ngày nữa là ngày 23 tháng 2 năm 139. (c) Lệch một ngày sẽ làm Mặt Trăng thực dịch khoảng $13°$, còn lệch một tháng hay một năm sẽ đặt nó vào một chỗ khác hẳn. Hiệu số cỡ $1°$ đúng bằng cỡ sai số của Mặt Trăng của Ptolemy, nên ngày ấy đúng đến từng ngày. (d) Năm Ai Cập có đúng 365 ngày. Từ ngày 20 tháng 7 năm 137 đến ngày 20 tháng 7 năm 138 không có ngày 29 tháng 2, nên năm thứ nhất triều Antoninus bắt đầu ngày 20 tháng 7 năm 137, và kỉ nguyên của danh mục vào khoảng năm 137,55.
+(a) Trước tháng Pharmouthi có bảy tháng, mỗi tháng 30 ngày, nên ngày 9 Pharmouthi là ngày $7 × 30 + 9 = 219$. (b) Ngày ấy cách ngày 20 tháng 7 năm 138 là 218 ngày. Từ ngày 20 đến ngày 31 tháng 7 là 11 ngày, và các tháng 8 đến tháng 1 thêm $31 + 30 + 31 + 30 + 31 + 31 = 184$ ngày. Vậy ngày 31 tháng 1 năm 139 cách ngày 20 tháng 7 năm 138 là 195 ngày, và thêm 23 ngày nữa là ngày 23 tháng 2 năm 139. (c) Lệch một ngày sẽ làm Mặt Trăng thực dịch khoảng $13°$, còn lệch một tháng hay một năm sẽ đặt nó vào một chỗ khác hẳn. Hiệu số cỡ $1°$ đúng bằng cỡ sai số của Mặt Trăng của Ptolemy, nên ngày ấy đúng đến từng ngày. (d) Năm Ai Cập có đúng 365 ngày. Từ ngày 20 tháng 7 năm 137 đến ngày 20 tháng 7 năm 138 không có ngày 29 tháng 2, nên năm thứ nhất triều Antoninus bắt đầu ngày 20 tháng 7 năm 137. Khi đó kỉ nguyên của danh mục vào khoảng năm 137,55.
 :::
 
 ::: answer exr:rdp-sun
@@ -93,7 +93,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:rdp-hipparchus-test
-(a) $-1{,}00°$. (b) $-0{,}16° ± 0{,}04°$. (c) Có thể: Regulus của Ptolemy bằng Regulus của Hipparchus cộng $2°40′$, và sai số của nó là sai số của một ngôi sao. (d) Khoảng năm 140 TCN.
+(a) $-1{,}00°$. (b) $-0{,}16° ± 0{,}04°$. (c) Có thể: Regulus của Ptolemy bằng Regulus của Hipparchus cộng $2°40'$, và sai số của nó là sai số của một ngôi sao. (d) Khoảng năm 140 TCN.
 :::
 
 ::: hint exr:rdp-hipparchus-test
@@ -101,5 +101,5 @@ Viết mỗi hoàng kinh của Ptolemy thành hoàng kinh của Hipparchus cộn
 :::
 
 ::: solution exr:rdp-hipparchus-test
-(a) Theo gợi ý, sai số tại năm 137,5 là $\varepsilon + 2{,}667° - 3{,}669° = \varepsilon - 1{,}003°$. Với $\varepsilon = 0$, dự đoán là $-1{,}003°$. (b) Đặt $\varepsilon - 1{,}003° = -1{,}164°$ được $\varepsilon = -0{,}161°$, với sai số chuẩn của dữ liệu là $0{,}044°$. Trung bình, các hoàng kinh của Hipparchus phải lùi sau vị trí thực của chúng $0{,}16°$. (c) $119{,}83° + 2{,}67° = 122{,}50°$, nên Regulus của Ptolemy bằng Regulus của Hipparchus cộng $2°40′$, đúng như giả thiết. Sai số của Hipparchus cho sao này là $119{,}83° - 120{,}37° = -0{,}54°$. Con số này lớn hơn giá trị trung bình ở (b) $0{,}38°$. Với độ tản mát cỡ $0{,}18°$ giữa các sao, một ngôi sao cách giá trị trung bình $0{,}38°$ là có thể xảy ra, nên Regulus không ủng hộ mà cũng không bác bỏ (b). (d) Với $\varepsilon = 0$, tuế sai thực từ năm của Hipparchus đến năm 137,5 phải là $2{,}667° + 1{,}164° = 3{,}831°$. Điều đó cần $3{,}831 × 3600/49{,}85 = 277$ năm, nên năm ấy là $137{,}5 - 277 = -139$ theo cách đếm thiên văn, tức năm 140 TCN. Ptolemy định niên đại Regulus của Hipparchus vào năm thứ năm mươi của chu kì Callippus thứ ba, nên một quan sát trong năm đó mà không có sai số thì không khớp, và giả thiết cần một sai số của Hipparchus hoặc một nguyên nhân thứ hai.
+(a) Theo gợi ý, sai số tại năm 137,5 là $\varepsilon + 2{,}667° - 3{,}669° = \varepsilon - 1{,}003°$. Với $\varepsilon = 0$, dự đoán là $-1{,}003°$. (b) Đặt $\varepsilon - 1{,}003° = -1{,}164°$ được $\varepsilon = -0{,}161°$, với sai số chuẩn của dữ liệu là $0{,}044°$. Trung bình, các hoàng kinh của Hipparchus phải lùi sau vị trí thực của chúng $0{,}16°$. (c) $119{,}83° + 2{,}67° = 122{,}50°$, nên Regulus của Ptolemy bằng Regulus của Hipparchus cộng $2°40'$, đúng như giả thiết. Sai số của Hipparchus cho sao này là $119{,}83° - 120{,}37° = -0{,}54°$. Con số này lớn hơn giá trị trung bình ở (b) $0{,}38°$. Với độ tản mát cỡ $0{,}18°$ giữa các sao, một ngôi sao cách giá trị trung bình $0{,}38°$ là có thể xảy ra, nên Regulus không ủng hộ mà cũng không bác bỏ (b). (d) Với $\varepsilon = 0$, tuế sai thực từ năm của Hipparchus đến năm 137,5 phải là $2{,}667° + 1{,}164° = 3{,}831°$. Điều đó cần $3{,}831 × 3600/49{,}85 = 277$ năm, nên năm ấy là $137{,}5 - 277 = -139$ theo cách đếm thiên văn, tức năm 140 TCN. Ptolemy định niên đại Regulus của Hipparchus vào năm thứ năm mươi của chu kì Callippus thứ ba. Một quan sát trong năm đó mà không có sai số thì không khớp, nên giả thiết cần một sai số của Hipparchus hoặc một nguyên nhân thứ hai.
 :::

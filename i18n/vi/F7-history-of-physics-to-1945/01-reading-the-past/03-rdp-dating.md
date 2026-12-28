@@ -1,7 +1,7 @@
 ---
 title: Định niên đại một bảng số từ các con số của nó
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/03-rdp-dating.md
-source_hash: "2c79a754"
+source_hash: "650c6b57"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ t = 2000 - \frac{D}{\bar p}.
 $$ {#eq:rdp-years}
 Đọc ra năm của một bảng số từ các hoàng kinh của nó theo cách này là **định niên đại bằng tuế sai**. Theo tuế sai của Capitaine và cộng sự, tốc độ trung bình giữa năm 137,5 và năm 2000 là $\bar p = \qty{50.08}{″}$ mỗi năm [@capitaine2003]. Tốc độ trung bình phụ thuộc một chút vào năm, nên muốn có đáp số chính xác thì phải tìm năm và tốc độ cùng lúc: thử một năm, tìm tốc độ của nó rồi lặp lại.
 
-Một ngôi sao cho một năm, và các sai số đo đạc và sai số chép tay của nó truyền thẳng vào năm ấy. Sai số $10′$ của một hoàng kinh là sai số $10 × 60/50{,}08 = 12$ năm. Vì thế phương pháp này cần nhiều sao và một giá trị trung bình.
+Một ngôi sao cho một năm, và các sai số đo đạc và sai số chép tay của nó truyền thẳng vào năm ấy. Sai số $10'$ của một hoàng kinh là sai số $10 × 60/50{,}08 = 12$ năm. Vì thế phương pháp này cần nhiều sao và một giá trị trung bình.
 
 ## Mười lăm ngôi sao
 
@@ -53,7 +53,7 @@ Hãy tìm độ dịch trung bình $\bar D$ của 15 sao trong @tbl:rdp-stars, s
 
 *Lời giải.* Tổng của 15 độ dịch là $\qty{406.12}{°}$, nên $\bar D = 406{,}12°/15 = \qty{27.075}{°}$. Độ lệch chuẩn của các độ dịch là $s = \qty{0.179}{°}$ (@sec:rep-standard-deviation), và sai số chuẩn của giá trị trung bình là $s/\sqrt{15} = \qty{0.046}{°}$ (@sec:rep-standard-error). Với @eq:rdp-years,
 $$
-t = 2000 - \frac{27.075° × 3600″/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
+t = 2000 - \frac{27.075° × 3600''/°}{\qty{50.08}{″}\ \text{a year}} = 2000 - 1946 = 54,
 $$
 và sai số chuẩn tính theo năm là $0{,}046 × 3600/50{,}08 = 3{,}3$ năm. Trung bình, các con số của danh mục đúng cho năm $54 ± 3$.
 
@@ -64,11 +64,11 @@ Năm của các con số, năm 54, sớm hơn kỉ nguyên mà Ptolemy nêu 84 n
 
 ## Vì sao chọn các sao gần hoàng đạo
 
-@eq:rdp-years giả thiết rằng tuế sai làm mọi hoàng kinh thay đổi cùng một lượng. Điều đó đúng ở gần hoàng đạo. Chính hoàng đạo cũng xoay chậm, khoảng $\qty{47}{″}$ mỗi thế kỉ, và ở xa nó sự xoay này làm các hoàng kinh thay đổi những lượng khác nhau. Với 15 sao, tuế sai từ năm 137,5 đến năm 2000 nằm giữa $\qty{25.87}{°}$ và $\qty{25.97}{°}$, lệch không quá $0{,}05°$ so với giá trị của nó trên hoàng đạo, $\qty{25.91}{°}$. Với Vega, ở hoàng vĩ $62°$, nó là $\qty{25.79}{°}$, và với Deneb, ở $60°$, là $\qty{25.52}{°}$. Vì lí do này, một ngôi sao như Deneb sẽ làm năm tìm được dịch đi khoảng 28 năm, ngay cả khi hoàng kinh của nó hoàn toàn chính xác. Vì thế các sao ở cao bị loại khỏi giá trị trung bình. Arcturus cũng bị loại: chuyển động riêng hơn 2″ mỗi năm làm nó dịch khoảng một độ trong 1860 năm, và một sai số nhỏ của chuyển động ấy sẽ làm năm của nó dịch đi.
+@eq:rdp-years giả thiết rằng tuế sai làm mọi hoàng kinh thay đổi cùng một lượng. Điều đó đúng ở gần hoàng đạo. Chính hoàng đạo cũng xoay chậm, khoảng $\qty{47}{″}$ mỗi thế kỉ, và ở xa nó sự xoay này làm các hoàng kinh thay đổi những lượng khác nhau. Với 15 sao, tuế sai từ năm 137,5 đến năm 2000 nằm giữa $\qty{25.87}{°}$ và $\qty{25.97}{°}$, lệch không quá $0{,}05°$ so với giá trị của nó trên hoàng đạo, $\qty{25.91}{°}$. Với Vega, ở hoàng vĩ $62°$, nó là $\qty{25.79}{°}$, và với Deneb, ở $60°$, là $\qty{25.52}{°}$. Vì lí do này, một ngôi sao như Deneb sẽ làm năm tìm được dịch đi khoảng 28 năm, ngay cả khi hoàng kinh của nó hoàn toàn chính xác. Vì thế các sao ở cao bị loại khỏi giá trị trung bình. Arcturus cũng bị loại. Chuyển động riêng hơn 2″ mỗi năm làm nó dịch khoảng một độ trong 1860 năm, và một sai số nhỏ của chuyển động ấy sẽ làm năm của nó dịch đi.
 
 ## Năm tìm được chắc chắn đến đâu
 
-Độ tản mát của các độ dịch cho biết mỗi hoàng kinh tốt đến đâu. Các hoàng kinh của Ptolemy được cho đến $10′$, nên riêng việc làm tròn đã rải chúng đều trên một khoảng $10′$. Một phân bố đều có bề rộng $w$ có độ lệch chuẩn $w/\sqrt{12}$, ở đây là $10′/\sqrt{12} = 2{,}9′ = 0{,}048°$. Các độ dịch tản mát $0{,}179°$, gần gấp bốn lần. Phần lớn độ tản mát đến từ việc đo hoặc chép các hoàng kinh, không phải từ việc làm tròn.
+Độ tản mát của các độ dịch cho biết mỗi hoàng kinh tốt đến đâu. Các hoàng kinh của Ptolemy được cho đến $10'$, nên riêng việc làm tròn đã rải chúng đều trên một khoảng $10'$. Một phân bố đều có bề rộng $w$ có độ lệch chuẩn $w/\sqrt{12}$, ở đây là $10'/\sqrt{12} = 2{,}9' = 0{,}048°$. Các độ dịch tản mát $0{,}179°$, gần gấp bốn lần. Phần lớn độ tản mát đến từ việc đo hoặc chép các hoàng kinh, không phải từ việc làm tròn.
 
 Sai số chuẩn 3 năm chỉ đo phần sai số thay đổi từ sao này sang sao khác. Một sai số giống nhau cho mọi sao không hiện ra trong độ tản mát, và nó không giảm theo $\sqrt{15}$. Nó làm dịch năm tìm được, và không gì trong 15 con số có thể cho thấy nó. Đó là một sai số hệ thống, theo cách nói của F2 (@sec:sys-what). Một sai số chung $0{,}72°$ của các hoàng kinh sẽ làm năm dịch đi $0{,}72 × 3600/49{,}85 = 52$ năm. Để hiểu kết quả, bạn phải hỏi một sai số chung có thể đến từ đâu.
 
@@ -84,7 +84,7 @@ với sai số chuẩn $0{,}04°$. Cả 15 sao đều lùi sau vị trí thực 
 Sai số của mỗi hoàng kinh trong danh mục tại kỉ nguyên của nó, năm 137,5, theo hoàng kinh. Chấm đặc: 15 sao của @tbl:rdp-stars. Chấm rỗng: sáu sao sáng cách hoàng đạo hơn $\qty{15}{°}$, không dùng. Các đường: giá trị trung bình của 15 sao, và các sai số mà hai cách hiểu dự đoán. Dữ liệu: [@peters1915] và [@hoffleit1991].
 :::
 
-**Cách hiểu (a): danh mục của Hipparchus.** Delambre, Peters và Knobel cho rằng danh mục này là danh mục của Hipparchus, với $2°40′$ được cộng vào mọi hoàng kinh. Knobel viết rằng nó "rất có thể là danh mục của Hipparchus, được quy đổi bằng cách cộng một hằng số vào các hoàng kinh, và giữ nguyên các hoàng vĩ gốc của ông" [@peters1915, p. 15], bản dịch của chúng tôi. Giả sử các hoàng kinh của Hipparchus đúng vào năm 128 TCN, năm ông đo Regulus. Tuế sai thực từ năm 128 TCN đến năm 137,5 là $\qty{3.669}{°}$. Cộng thêm $2{,}667°$ của Ptolemy thì mọi hoàng kinh vẫn lùi sau một lượng
+**Cách hiểu (a): danh mục của Hipparchus.** Delambre, Peters và Knobel cho rằng danh mục này là danh mục của Hipparchus, với $2°40'$ được cộng vào mọi hoàng kinh. Knobel viết rằng nó "rất có thể là danh mục của Hipparchus, được quy đổi bằng cách cộng một hằng số vào các hoàng kinh, và giữ nguyên các hoàng vĩ gốc của ông" [@peters1915, p. 15], bản dịch của chúng tôi. Giả sử các hoàng kinh của Hipparchus đúng vào năm 128 TCN, năm ông đo Regulus. Tuế sai thực từ năm 128 TCN đến năm 137,5 là $\qty{3.669}{°}$. Cộng thêm $2{,}667°$ của Ptolemy thì mọi hoàng kinh vẫn lùi sau một lượng
 $$
 2.667° - 3.669° = \qty{-1.003}{°}.
 $$
@@ -97,7 +97,7 @@ Sai số trung bình của 15 hoàng kinh bên cạnh các sai số mà hai các
 :::
 
 ::: experiment xp:rdp-catalogues (Hai danh mục cách nhau 1860 năm)
-Peters bắt đầu so sánh danh mục của Ptolemy với các vị trí hiện đại vào năm 1876 hoặc đầu năm 1877, để biết "một vị trí của Ptolemy có thể sai đến mức nào" [@peters1915, p. 7], bản dịch của chúng tôi. Ông tính vị trí của mọi sao trong danh mục của Ptolemy từ danh mục hiện đại của Piazzi, cho một kỉ nguyên mà ông giả định là năm 100, chứ không phải năm 138 mà Ptolemy nêu [@peters1915, p. 8]. Bộ dữ liệu của cuốn sách này làm lại phép so sánh cho 21 sao sáng với Bright Star Catalogue [@hoffleit1991] và tuế sai của Capitaine và cộng sự [@capitaine2003]. Chương trình và bảng số nằm trong `data/F7/almagest-stars`.
+Peters bắt đầu so sánh danh mục của Ptolemy với các vị trí hiện đại vào năm 1876 hoặc đầu năm 1877, để biết "một vị trí của Ptolemy có thể sai đến mức nào" [@peters1915, p. 7], bản dịch của chúng tôi. Ông tính vị trí của mọi sao trong danh mục của Ptolemy từ danh mục hiện đại của Piazzi [@peters1915, p. 8]. Ông tính cho một kỉ nguyên mà ông giả định là năm 100, chứ không phải năm 138 mà Ptolemy nêu. Bộ dữ liệu của cuốn sách này làm lại phép so sánh cho 21 sao sáng với Bright Star Catalogue [@hoffleit1991] và tuế sai của Capitaine và cộng sự [@capitaine2003]. Chương trình và bảng số nằm trong `data/F7/almagest-stars`.
 :::
 
 Hai cách hiểu giải thích được những gì? Cách hiểu (a) dự đoán $-1{,}00°$, còn dữ liệu cho $-1{,}16° ± 0{,}04°$. Phần còn lại, $0{,}16°$, bằng bốn sai số chuẩn, nhưng sai số chuẩn không bao gồm một sai số chung của Hipparchus. Chính Regulus của ông, $\qty{119.83}{°}$, lùi sau vị trí thực vào năm 128 TCN $0{,}54°$, nên các hoàng kinh của ông có thể mang một sai số chung vài phần mười độ. Cách hiểu (b) giải thích được $0{,}72°$ với Mặt Trời của một buổi tối, hoặc $1{,}02°$ với Mặt Trăng. Một buổi tối không phải là cả danh mục, và sai số của những buổi tối khác không thể biết từ buổi tối này. Drayson đã chỉ ra thêm một nguyên nhân: khúc xạ ở gần đường chân trời có thể làm một vị trí đo được dịch đi đến một độ [@peters1915, p. 14].
