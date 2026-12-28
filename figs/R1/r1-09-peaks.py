@@ -116,8 +116,8 @@ ALT = ("Three histograms side by side, each with the mass of the pair of muons a
 def panel(c, region):
     key, lo, hi, w, model, _, centres, names, ymax, xticks, yticks = region
     e, n = histogram(lo, hi, w)
-    f = ph.Frame(c, (lo, hi), (0.0, ymax), box=(0.0, 0.0, 1.0, 1.0))
-    f.axes("", r"N" if key == "a" else "", xticks=xticks, yticks=yticks, grid=False, over=(0.06, 0.1))
+    f = ph.Frame(c, (lo, hi), (0.0, ymax), box=(0.0, 0.0, 1.0, 1.15))
+    f.axes("", r"N" if key == "a" else "", xticks=xticks, yticks=yticks, grid=False, over=(0.04, 0.07))
     # the name of the axis goes under its numbers, so that the axis can fill the width of the panel
     c.label(f(0.5 * (lo + hi), 0.0), r"$Mc^2$ (GeV)", pos="below", gap=13)
     pts = [f(lo, 0.0)]
@@ -131,11 +131,12 @@ def panel(c, region):
         m = REVIEW[name]
         c.path([f(m, 0.0), f(m, -0.022 * ymax)], color="accent", width=style.VECTOR)   # ends above the numbers
     top = FITS[key][centres[0]]
-    c.label(f(top, model(np.array([top]), FITS[key])[0]), NAMES[key], pos="above right", gap=3, size="footnotesize")
+    high = max(model(np.array([top]), FITS[key])[0], n.max())      # the name stands above the highest bar too
+    c.label(f(top, high), NAMES[key], pos="above right", gap=3, size="footnotesize")
     c.caption = {"a": "bins of 10 MeV", "b": "bins of 40 MeV", "c": "bins of 0.5 GeV"}[key]
 
 
-@figure("r1-09-peaks", size=(FULL, 2.2), panels=3, alt=ALT)
+@figure("r1-09-peaks", size=(FULL, 2.3), panels=3, alt=ALT)
 def peaks(a, b, c):
     for cv, region in zip((a, b, c), REGIONS):
         panel(cv, region)
