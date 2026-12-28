@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/10-diffraction/notes.md
-source_hash: "4b041f18"
+source_hash: "05594fbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Chương 11 lấy biến đổi Fourier của lỗ làm điểm xuất phát, v�
 
 ## Dữ liệu
 
-Các nghiệm của $J_1$ là 3,832; 7,016 và 10,17. Chúng và các đỉnh của các vòng lấy từ chuỗi của $J_1$, do chương trình vẽ hình tính tổng (math3:N23). Cùng chương trình đó tính tích phân số của các ảnh nhiễu xạ. Chương trình tìm được 84 phần trăm ánh sáng bên trong vân tối thứ nhất, và 90 phần trăm giữa hai điểm không thứ nhất của khe. Mọi ảnh nhiễu xạ của chương được tính từ @eq:dif-huygens-fresnel hoặc các dạng trường xa của tổng này, chứ không chụp ảnh. Sợi tóc \qty{70}{\micro m} là một giá trị điển hình. Trong @exr:dif-moon-laser, kính thiên văn đường kính \qty{3.5}{m} và các gương phản xạ góc cỡ \qty{3.8}{cm} là điển hình. Phép đo khoảng cách tới Mặt Trăng bằng laser dùng những kích thước như vậy. Các tích phân Fresnel của @fig:dif-edge lấy từ chuỗi của chúng, do cùng chương trình đó tính tổng. Chương trình tìm được vân sáng nhất của mép ở $w_0 = -1{,}215$, với $1{,}370I_A$. Vết sáng của @fig:dif-poisson bằng chùm sáng không bị chắn trừ đi trường của lỗ, do chương trình cộng từng vành một. Các số đo ở @tbl:dif-lab-gaps là mô phỏng. Chúng được tính từ các góc chính xác cho sợi tóc dày \qty{74}{\micro m} và khe rộng \qty{100}{\micro m}, với sai số ngẫu nhiên \qty{1}{mm} do chương trình rút ra. Độ rộng của tóc người lấy từ một khảo sát trên 823 thanh niên [@loussouarn2016].
+Các nghiệm của $J_1$ là 3,832; 7,016 và 10,17. Chúng và các đỉnh của các vòng lấy từ chuỗi của $J_1$, do chương trình vẽ hình tính tổng (math3:N23). Cùng chương trình đó tính tích phân số của các ảnh nhiễu xạ. Chương trình tìm được 84 phần trăm ánh sáng bên trong vân tối thứ nhất, và 90 phần trăm giữa hai điểm không thứ nhất của khe. Mọi ảnh nhiễu xạ của chương được tính từ @eq:dif-huygens-fresnel hoặc các dạng trường xa của tổng này, chứ không chụp ảnh. Sợi tóc \qty{70}{\micro m} là một giá trị điển hình. Trong @exr:dif-moon-laser, kính thiên văn đường kính \qty{3.5}{m} và các gương phản xạ góc cỡ \qty{3.8}{cm} là điển hình. Phép đo khoảng cách tới Mặt Trăng bằng laser dùng những kích thước như vậy. Các tích phân Fresnel của @fig:dif-edge lấy từ chuỗi của chúng, do cùng chương trình đó tính tổng. Chương trình tìm được vân sáng nhất của mép ở $w_0 = -1{,}217$, với $1{,}370I_A$. Vết sáng của @fig:dif-poisson bằng chùm sáng không bị chắn trừ đi trường của lỗ, do chương trình cộng từng vành một. Các số đo ở @tbl:dif-lab-gaps là mô phỏng. Chúng được tính từ các góc chính xác cho sợi tóc dày \qty{74}{\micro m} và khe rộng \qty{100}{\micro m}, với sai số ngẫu nhiên \qty{1}{mm} do chương trình rút ra. Độ rộng của tóc người lấy từ một khảo sát trên 823 thanh niên [@loussouarn2016].
 
 ## Các sách khác
 

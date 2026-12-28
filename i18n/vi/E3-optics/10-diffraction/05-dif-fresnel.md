@@ -1,7 +1,7 @@
 ---
 title: Nhiễu xạ Fresnel
 source: content/E3-optics/10-diffraction/05-dif-fresnel.md
-source_hash: "0d0db325"
+source_hash: "72899361"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Vành nằm giữa hai đường chia được gọi là một **đới Fresnel*
 Các đới có diện tích bằng nhau. Đới thứ $n$ có diện tích $\pi\rho_n^2 - \pi\rho_{n-1}^2 = \pi n\lambda L - \pi(n - 1)\lambda L = \pi\lambda L$. Trong ánh sáng đỏ \qty{650}{nm}, nhìn từ \qty{1.0}{m}, đới thứ nhất là một đĩa bán kính \qty{0.81}{mm}. Các đường chia tiếp theo nằm ở 1,14; \qty{1.40}{mm}, ngày càng sít nhau. Một lỗ bán kính $b$ chứa $b^2/(\lambda L)$ đới. Đây là số Fresnel của @eq:dif-fresnel-number. Vậy $N_\mathrm{F}$ đếm số đới mà một lỗ tròn để hở.
 
 ::: figure fig:dif-zones {fig=e3-10-zones width=1 interactive=dif-zones}
-Các đới Fresnel của điểm $P$ trên trục, ở sau một lỗ tròn \qty{1.0}{m}, trong ánh sáng \qty{650}{nm}, tính toán. (a) Tám đới đầu tiên, tô xen kẽ. Các đới có diện tích bằng nhau, nên càng ra ngoài càng hẹp. (b) Các phasor của những vành mỏng của lỗ, nối đuôi nhau. Mỗi đới quay nửa vòng. Dây cung qua nửa vòng đầu là trường của một đới để hở. Dây cung từ điểm đầu tới tâm là trường của sóng không bị chắn. Trong hình động, hãy mở lỗ từng đới một, và xem ánh sáng trên trục tăng lên rồi giảm xuống.
+Các đới Fresnel của điểm $P$ trên trục, ở sau một lỗ tròn \qty{1.0}{m}, trong ánh sáng \qty{650}{nm}, tính toán. (a) Tám đới đầu tiên, tô xen kẽ. Các đới có diện tích bằng nhau, nên càng ra ngoài càng hẹp. (b) Các phasor của những vành mỏng của lỗ, nối đuôi nhau. Mỗi đới quay nửa vòng. Dây cung qua nửa vòng đầu là trường của một đới để hở. Mũi tên bên dưới, dài bằng dây cung từ điểm đầu tới tâm, là trường của sóng không bị chắn. Trong hình động, hãy mở lỗ từng đới một, và xem ánh sáng trên trục tăng lên rồi giảm xuống.
 :::
 
 ## Ánh sáng trên trục
