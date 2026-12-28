@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: muon trên mái nhà và dưới chân tòa nhà"
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/06-tdl-muon-lab.md
-source_hash: ""
+source_hash: "7639035f"
 translator: agent
 reviewed_by: ""
 ---

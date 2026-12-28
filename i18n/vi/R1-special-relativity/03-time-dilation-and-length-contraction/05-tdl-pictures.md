@@ -1,7 +1,7 @@
 ---
 title: Máy ảnh thấy gì
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/05-tdl-pictures.md
-source_hash: ""
+source_hash: "b1294537"
 translator: agent
 reviewed_by: ""
 ---

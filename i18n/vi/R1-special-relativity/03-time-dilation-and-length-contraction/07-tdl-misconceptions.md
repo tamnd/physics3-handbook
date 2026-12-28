@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/07-tdl-misconceptions.md
-source_hash: ""
+source_hash: "c3c0c63e"
 translator: agent
 reviewed_by: ""
 ---

@@ -71,11 +71,11 @@ A car \qty{4}{m} long passes a distant camera at \qty{30}{m/s}. (a) How wide doe
 ## The lab
 
 ::: exercise exr:tdl-lab-time {level=2 kind=computation}
-Two detectors count 0.28 muons each second on the roof of @sec:tdl-muon-lab. The ratio of the rates has the error $\sigma_R \approx R\sqrt{2/N}$ when each place counts about $N$ muons. (a) How many muons must each place count so that the predictions 0.989 and 0.818 lie five errors apart? How many hours is that at each place? (b) How many muons, and how many days at each place, would show the drop of 0.011 from 1 that dilation still leaves, at three errors?
+Two detectors count 0.28 muons each second on the roof of @sec:tdl-muon-lab. The ratio of the rates has the error $\sigma_R \approx R\sqrt{2/N}$ when each place counts about $N$ muons. (a) How many muons must each place count so that the predictions 0.989 and 0.818 lie five errors apart? How many hours is that at each place? (b) Dilation still leaves a drop of 0.011 from 1. How many muons, and how many days at each place, would show it at three errors?
 :::
 
 ::: exercise exr:tdl-lab-mountain {level=2 kind=computation sim=muons}
-For a detector on the summit of Mount Washington and one at sea level, \qty{1907}{m} lower, the program `sims/R1/muons` gives the ratio 0.771 with time dilation and 0.028 without it. It takes \qty{1.2}{kg/m^3} for the air all the way down. (a) The summit counts 0.28 muons each second. How many does sea level count in one hour, in each case? (b) Frisch and Smith found 0.722 for their narrow band of speeds near $0.995c$. Why is the ratio for all speeds higher? (c) The program uses the spectrum of sea level on the summit too. The true spectrum on the summit has more slow muons, since fewer have decayed or stopped. Which way does that move the ratio with dilation?
+Put one detector on the summit of Mount Washington and one at sea level, \qty{1907}{m} lower. The program `sims/R1/muons` gives the ratio 0.771 with time dilation and 0.028 without it. It takes \qty{1.2}{kg/m^3} for the air all the way down. (a) The summit counts 0.28 muons each second. How many does sea level count in one hour, in each case? (b) Frisch and Smith found 0.722 for their narrow band of speeds near $0.995c$. Why is the ratio for all speeds higher? (c) The program uses the spectrum of sea level on the summit too. The true spectrum on the summit has more slow muons, since fewer have decayed or stopped. Which way does that move the ratio with dilation?
 :::
 
 ::: exercise exr:tdl-lab-floors {level=2 kind=estimation}
