@@ -67,7 +67,7 @@ The spin of @ex:spn-list in three magnets. In each pair the left bar is the prob
 
 How many real numbers are in the list? Two complex numbers have four real parts. The length 1 fixes one of them, and the common phase does not count. So two are left. A direction in space needs two numbers as well, for example a height above the horizon and a compass angle. That is a hint, and it is worth following.
 
-Is something missing in the list? An atom from the beam $+z$ gives an open answer along $x$. You may think that the atom has a hidden component along $x$, and that we do not know it. But no list gives sure answers along $x$ and $z$ together. A sure answer along $x$ needs two numbers of the same size, and a sure answer along $z$ needs a zero. If the rules of Chapter 5 hold, there is nothing hidden that the list has left out. Volume Q5 shows how experiments test this.
+Is something missing in the list? An atom from the beam $+z$ gives an open answer along $x$. You may think that the atom has a hidden component along $x$, and that we do not know it. But no list gives sure answers along $x$ and $z$ together. A sure answer along $x$ needs two numbers of the same size, and a sure answer along $z$ needs a zero. By the rules of Chapter 5 the list is the whole description. Could something hidden stand behind it all the same? Volume Q5 shows how experiments with pairs of particles test this.
 
 ::: check chk:spn-two-numbers
 1. A spin has the list $(1, -1)/\sqrt2$. What does a magnet along $x$ show? What does a magnet along $z$ show?

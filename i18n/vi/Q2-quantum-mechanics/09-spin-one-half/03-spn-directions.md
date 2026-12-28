@@ -1,7 +1,7 @@
 ---
 title: Spin theo hướng bất kì
 source: content/Q2-quantum-mechanics/09-spin-one-half/03-spn-directions.md
-source_hash: "0a17b09e"
+source_hash: "26a624d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Dòng đầu của $\hat{\sigma}_{\mathbf{n}}\lvert\psi\rangle = \lvert\psi\rang
 $$ (1 - \cos\theta)\,a = \sin\theta\,e^{-i\phi}\,b . $$
 Hãy dùng hai công thức $1 - \cos\theta = 2\sin^2\frac{\theta}{2}$ và $\sin\theta = 2\sin\frac{\theta}{2}\cos\frac{\theta}{2}$. Thừa số $2\sin\frac{\theta}{2}$ mất đi, và
 $$ \sin\tfrac{\theta}{2}\;a = \cos\tfrac{\theta}{2}\;e^{-i\phi}\,b . $$
-Vậy $a = \cos\frac{\theta}{2}$ và $b = e^{i\phi}\sin\frac{\theta}{2}$ là một nghiệm. Nó có độ dài 1.
+Vậy $a = \cos\frac{\theta}{2}$ và $b = e^{i\phi}\sin\frac{\theta}{2}$ là một nghiệm. Nó có độ dài 1. Khi $\theta = 0$, bạn không được chia cho $\sin\frac{\theta}{2}$. Nhưng lúc ấy $\mathbf{n}$ là trục $z$, và nghiệm cho $(1, 0)$, đúng như phải có.
 :::
 
 Trạng thái của một spin dọc theo $\mathbf{n}$ là
@@ -35,7 +35,7 @@ Hướng có góc $\theta$, còn trạng thái có một nửa của góc ấy. 
 Bây giờ quy tắc của Q1 chỉ là một dòng. Một nguyên tử đến từ bộ lọc $+z$, và nam châm tiếp theo hướng dọc theo $\mathbf{n}$. Tích trong $\langle{+\mathbf{n}}\vert{+z}\rangle$ là $\cos\frac{\theta}{2}$. Xác suất là bình phương của nó,
 $$ P_+ = \cos^2\tfrac{\theta}{2} = \tfrac12\,(1 + \cos\theta) . $$ {#eq:spn-tilted}
 
-Vì sao lại một nửa? Hai hướng ngược nhau, cách nhau $180°$ trong không gian, loại trừ nhau. Vậy các trạng thái của chúng phải trực giao, tức là vuông góc, ở $90°$. Các trạng thái làm với $90°$ điều mà các hướng làm với $180°$, @fig:spn-half. Với photon không có hệ số hai này, vì ở đó đối lập với một tấm phim là tấm phim xoay đi $90°$. Công thức với $\theta$ cho ánh sáng và công thức với $\frac{\theta}{2}$ cho nguyên tử là cùng một công thức.
+Vì sao lại một nửa? Hai hướng ngược nhau, cách nhau $180°$ trong không gian, loại trừ nhau. Vậy các trạng thái của chúng phải trực giao, tức là vuông góc, ở $90°$. Góc vuông giữa hai trạng thái đóng vai trò mà góc $180°$ đóng giữa hai hướng, @fig:spn-half. Với photon không có hệ số hai này, vì ở đó đối lập với một tấm phim là tấm phim xoay đi $90°$. Công thức với $\theta$ cho ánh sáng và công thức với $\frac{\theta}{2}$ cho nguyên tử là cùng một công thức.
 
 ::: figure fig:spn-half {fig=q2-09-half width=1}
 Bốn hướng trong không gian (hàng trên) và các trạng thái của chúng (hàng dưới). Mũi tên của trạng thái có hai hình chiếu là hai thành phần. Nó quay chậm bằng một nửa. Khi hướng đã đến phía đối diện, trạng thái mới vuông góc với trạng thái đầu.

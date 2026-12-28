@@ -1,7 +1,7 @@
 ---
 title: Hai chùm, hai con số
 source: content/Q2-quantum-mechanics/09-spin-one-half/01-spn-two-numbers.md
-source_hash: "a088c35c"
+source_hash: "673a88a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Spin của @ex:spn-list trong ba nam châm. Trong mỗi cặp, cột bên trái 
 
 Trong danh sách có bao nhiêu số thực? Hai số phức có bốn phần thực và ảo. Độ dài bằng 1 định một phần, và pha chung không tính. Vậy còn lại hai. Một hướng trong không gian cũng cần hai số, chẳng hạn độ cao trên đường chân trời và góc của la bàn. Đó là một gợi ý, và đáng để đi theo.
 
-Danh sách có thiếu điều gì không? Một nguyên tử từ chùm $+z$ cho câu trả lời bỏ ngỏ dọc theo $x$. Bạn có thể nghĩ rằng nguyên tử có một thành phần ẩn dọc theo $x$, chỉ là ta không biết nó. Nhưng không danh sách nào cho câu trả lời chắc chắn dọc theo cả $x$ lẫn $z$. Câu trả lời chắc chắn dọc theo $x$ cần hai số có cùng độ lớn. Câu trả lời chắc chắn dọc theo $z$ cần một số không. Nếu các quy tắc của Chương 5 đúng, thì không có gì ẩn mà danh sách đã bỏ sót. Tập Q5 cho thấy người ta kiểm tra điều này bằng thí nghiệm ra sao.
+Danh sách có thiếu điều gì không? Một nguyên tử từ chùm $+z$ cho câu trả lời bỏ ngỏ dọc theo $x$. Bạn có thể nghĩ rằng nguyên tử có một thành phần ẩn dọc theo $x$, chỉ là ta không biết nó. Nhưng không danh sách nào cho câu trả lời chắc chắn dọc theo cả $x$ lẫn $z$. Câu trả lời chắc chắn dọc theo $x$ cần hai số có cùng độ lớn. Câu trả lời chắc chắn dọc theo $z$ cần một số không. Theo các quy tắc của Chương 5, danh sách là toàn bộ sự mô tả. Dù vậy, liệu có gì ẩn phía sau nó không? Tập Q5 cho thấy người ta kiểm tra điều này ra sao, bằng những thí nghiệm với các cặp hạt.
 
 ::: check chk:spn-two-numbers
 1. Một spin có danh sách $(1, -1)/\sqrt2$. Nam châm dọc theo $x$ cho thấy gì? Nam châm dọc theo $z$ cho thấy gì?

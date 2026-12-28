@@ -50,7 +50,9 @@ Multiply the tables:
 $$ \hat{\sigma}_x\hat{\sigma}_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} = i\,\hat{\sigma}_z . $$
 In the other order the entries on the diagonal are $-i$ and $i$, so the sign changes.
 
-The rest needs no tables. Multiply $\hat{\sigma}_x\hat{\sigma}_y = i\,\hat{\sigma}_z$ from the left by $\hat{\sigma}_x$. The square is 1, so $\hat{\sigma}_y = i\,\hat{\sigma}_x\hat{\sigma}_z$. Multiply by $-i$, and $\hat{\sigma}_x\hat{\sigma}_z = -i\,\hat{\sigma}_y$. In the same way you get the last one by multiplying from the right by $\hat{\sigma}_y$.
+The rest needs no tables. Multiply $\hat{\sigma}_x\hat{\sigma}_y = i\,\hat{\sigma}_z$ from the left by $\hat{\sigma}_x$. The square is 1, so $\hat{\sigma}_y = i\,\hat{\sigma}_x\hat{\sigma}_z$. Multiply by $-i$, and $\hat{\sigma}_x\hat{\sigma}_z = -i\,\hat{\sigma}_y$. If you multiply from the right by $\hat{\sigma}_y$ instead, you get $\hat{\sigma}_z\hat{\sigma}_y = -i\,\hat{\sigma}_x$.
+
+These two are in the other order. For the order of @eq:spn-products start from $\hat{\sigma}_y\hat{\sigma}_x = -i\,\hat{\sigma}_z$. The same two steps, now with $\hat{\sigma}_y$ from the left and $\hat{\sigma}_x$ from the right, give $\hat{\sigma}_y\hat{\sigma}_z = i\,\hat{\sigma}_x$ and $\hat{\sigma}_z\hat{\sigma}_x = i\,\hat{\sigma}_y$.
 :::
 
 Subtract the two orders and you get the commutators:

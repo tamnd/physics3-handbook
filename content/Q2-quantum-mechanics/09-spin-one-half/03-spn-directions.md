@@ -21,7 +21,7 @@ The first line of $\hat{\sigma}_{\mathbf{n}}\lvert\psi\rangle = \lvert\psi\rangl
 $$ (1 - \cos\theta)\,a = \sin\theta\,e^{-i\phi}\,b . $$
 Use the two formulas $1 - \cos\theta = 2\sin^2\frac{\theta}{2}$ and $\sin\theta = 2\sin\frac{\theta}{2}\cos\frac{\theta}{2}$. The factor $2\sin\frac{\theta}{2}$ goes away, and
 $$ \sin\tfrac{\theta}{2}\;a = \cos\tfrac{\theta}{2}\;e^{-i\phi}\,b . $$
-So $a = \cos\frac{\theta}{2}$ and $b = e^{i\phi}\sin\frac{\theta}{2}$ is a solution. It has the length 1.
+So $a = \cos\frac{\theta}{2}$ and $b = e^{i\phi}\sin\frac{\theta}{2}$ is a solution. It has the length 1. At $\theta = 0$ you may not divide by $\sin\frac{\theta}{2}$. But there $\mathbf{n}$ is the axis $z$, and the solution gives $(1, 0)$, as it must.
 :::
 
 The state of a spin along $\mathbf{n}$ is
@@ -31,7 +31,7 @@ The direction has the angle $\theta$, and the state has half of it. The compass 
 Now the rule of Q1 is one line. An atom comes from the filter $+z$, and the next magnet points along $\mathbf{n}$. The bracket $\langle{+\mathbf{n}}\vert{+z}\rangle$ is $\cos\frac{\theta}{2}$. The probability is its square,
 $$ P_+ = \cos^2\tfrac{\theta}{2} = \tfrac12\,(1 + \cos\theta) . $$ {#eq:spn-tilted}
 
-Why half? Two opposite directions, at $180°$ in space, exclude each other. So their states must be orthogonal, at $90°$. The states have to do with $90°$ what the directions do with $180°$, @fig:spn-half. For the photon there is no such factor, because there the opposite of a film is a film at $90°$. The formula with $\theta$ for light and the one with $\frac{\theta}{2}$ for atoms are the same formula.
+Why half? Two opposite directions, at $180°$ in space, exclude each other. So their states must be orthogonal, at $90°$. A right angle between states plays the part that $180°$ plays between directions, @fig:spn-half. For the photon there is no such factor, because there the opposite of a film is a film at $90°$. The formula with $\theta$ for light and the one with $\frac{\theta}{2}$ for atoms are the same formula.
 
 ::: figure fig:spn-half {fig=q2-09-half width=1}
 Four directions in space (upper row) and their states (lower row). The arrow of the state has the two components as its shadows. It turns half as fast. When the direction has reached the opposite, the state stands at a right angle to the first one.
