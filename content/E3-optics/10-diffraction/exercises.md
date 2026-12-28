@@ -95,7 +95,7 @@ The Airy patterns of droplets \qty{22.7}{\micro m} across, in blue, green and re
 ## Fresnel diffraction
 
 ::: exercise exr:dif-zone-count {level=1 kind=computation}
-A round hole \qty{2.0}{mm} across is lit by green light of \qty{550}{nm}. For a point on its axis at \qty{0.50}{m}, \qty{1.0}{m} and \qty{2.0}{m}, find the number of Fresnel zones in the hole and the irradiance relative to the open beam.
+A round hole \qty{2.0}{mm} across is lit by green light of \qty{550}{nm}. Take a point on its axis at \qty{0.50}{m}, \qty{1.0}{m} and \qty{2.0}{m}. For each, find the number of Fresnel zones in the hole and the irradiance relative to the open beam.
 :::
 
 ::: exercise exr:dif-pinhole-camera {level=2 kind=context}
@@ -125,5 +125,5 @@ The slit of @lab:dif-hair-width is made with two sheets of paper as the spacer, 
 :::
 
 ::: exercise exr:dif-lab-tan {level=3 kind=derivation}
-The model of @sec:dif-hair-lab takes $\tan\theta \approx \sin\theta$. (a) With $\sin\theta = m\lambda/a$ and $y_m = L\tan\theta$, show that $D_m \approx (2\lambda L/a)\,m\,[1 + (m\lambda/a)^2/2]$ for small angles. (b) Find the order at which this correction reaches 1 percent, for a fibre \qty{30}{\micro m} thick and for a hair \qty{74}{\micro m} thick, in light of \qty{650}{nm}. (c) Say how the fit of a straight line to ten orders is changed by the correction.
+The model of @sec:dif-hair-lab takes $\tan\theta \approx \sin\theta$. (a) With $\sin\theta = m\lambda/a$ and $y_m = L\tan\theta$, show that $D_m \approx (2\lambda L/a)\,m\,[1 + (m\lambda/a)^2/2]$ for small angles. (b) In light of \qty{650}{nm}, find the order at which this correction reaches 1 percent, for a fibre \qty{30}{\micro m} thick and for a hair \qty{74}{\micro m} thick. (c) Say how the fit of a straight line to ten orders is changed by the correction.
 :::

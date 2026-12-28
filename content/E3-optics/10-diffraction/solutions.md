@@ -36,7 +36,7 @@ title: Solutions
 ::: answer chk:dif-babinet
 1. Only in the middle, inside the patch of the direct beam. Outside it the two patterns are the same.
 2. The gaps lie $\lambda L/a$ apart, so $a = 650 \times 10^{-9} \times 2.0/(6.5 \times 10^{-3}) = \qty{0.20}{mm}$.
-3. The direct beam hides the centre, so its place is hard to mark. The distance between two gaps does not need the centre, and it is twice as long, so the same error of a mark counts half as much.
+3. The direct beam hides the centre, so its place is hard to mark. The distance between two gaps does not need the centre. It is also twice as long, so the same error of a mark counts half as much.
 :::
 
 ::: answer chk:dif-fresnel

@@ -50,7 +50,7 @@ Two zones give a dark middle at \qty{0.192}{m}, and three a bright one at \qty{0
 :::
 
 ::: figure fig:dif-pinhole-axis {fig=e3-10-pinhole-axis width=1}
-The irradiance on the axis behind a pinhole \qty{1.0}{mm} across in light of \qty{650}{nm}, relative to the open beam, against the distance $L$ on a logarithmic scale, computed from @eq:dif-axis. It reaches $4I_A$ where the hole holds 1, 3 or 5 zones, and falls to zero where it holds 2, 4 or 6. Beyond \qty{0.385}{m} the hole holds less than one zone. There the curve follows the centre of the far pattern (dashed).
+The irradiance on the axis behind a pinhole \qty{1.0}{mm} across in light of \qty{650}{nm}, computed from @eq:dif-axis. It is relative to the open beam, against the distance $L$ on a logarithmic scale. It reaches $4I_A$ where the hole holds 1, 3 or 5 zones, and falls to zero where it holds 2, 4 or 6. Beyond \qty{0.385}{m} the hole holds less than one zone. There the curve follows the centre of the far pattern (dashed).
 :::
 
 ## The zone plate
@@ -77,7 +77,7 @@ A zone plate has its first zone \qty{0.50}{mm} in radius, and 20 zones in all, o
 
 ## Poisson's spot
 
-In 1818 Fresnel sent his memoir on diffraction to the Academy of Sciences in Paris. One of the judges, Siméon Denis Poisson, did not believe in waves of light. He worked out from Fresnel's sums that the centre of the shadow of a round disc must be as bright as if the disc were not there. To him this was absurd. François Arago, another judge, did the experiment and found the bright spot [@arago1819]. It is now called Poisson's spot, or the spot of Arago.
+In 1818 Fresnel sent his memoir on diffraction to the Academy of Sciences in Paris. One of the judges, Siméon Denis Poisson, did not believe in waves of light. From Fresnel's sums he worked out that the centre of the shadow of a round disc must be as bright as the open beam. To him this was absurd. François Arago, another judge, did the experiment and found the bright spot [@arago1819]. It is now called Poisson's spot, or the spot of Arago.
 
 Babinet's principle gives the spot in one line. A disc and a hole of the same radius $b$ are complementary screens. By @eq:dif-babinet the field on the axis behind the disc is the field of the open wave minus the field behind the hole. The derivation above gives both:
 $$ E_P = E_A e^{-ikL} - E_A e^{-ikL}\left[1 - e^{-i\pi N_\mathrm{F}}\right] = E_A e^{-ikL}e^{-i\pi N_\mathrm{F}} . $$
@@ -91,9 +91,9 @@ The shadow of a round disc \qty{3.0}{mm} across, in a plane wave of \qty{650}{nm
 
 ## The edge
 
-A straight edge, such as a razor blade, is the simplest screen of all. Chapter 1 showed its pattern: a quarter of the light at the edge of the shadow, fringes on the lit side, and a smooth fall into the dark (@fig:lit-edge-fringes). For a straight edge, strips parallel to the edge serve better than rings.
+A straight edge, such as a razor blade, is the simplest screen of all. Chapter 1 showed its pattern (@fig:lit-edge-fringes). The edge of the shadow gets a quarter of the light, the lit side has fringes, and the dark side fades smoothly. For a straight edge, strips parallel to the edge serve better than rings.
 
-Put the edge along the line $x' = 0$, with the open half at $x' > 0$, and look at a point $P$ a distance $L$ behind, at the height $X$ above the edge. The strip at $x'$ adds the extra path $(x' - X)^2/(2L)$, as in @sec:dif-huygens-fresnel. So its phase lags by $\pi(x' - X)^2/(\lambda L)$. Measure the distance from the foot of $P$ in the unit $\sqrt{\lambda L/2}$, with $w = (x' - X)\sqrt{2/(\lambda L)}$. Then the phase is $\pi w^2/2$, and the sum over the open strips needs two integrals,
+Put the edge along the line $x' = 0$, with the open half at $x' > 0$. Look at a point $P$ a distance $L$ behind, at the height $X$ above the edge. The strip at $x'$ adds the extra path $(x' - X)^2/(2L)$, as in @sec:dif-huygens-fresnel. So its phase lags by $\pi(x' - X)^2/(\lambda L)$. Measure the distance from the foot of $P$ in the unit $\sqrt{\lambda L/2}$, with $w = (x' - X)\sqrt{2/(\lambda L)}$. Then the phase is $\pi w^2/2$, and the sum over the open strips needs two integrals,
 $$ C(w) = \int_0^w \cos\frac{\pi t^2}{2}\,\mathrm{d}t , \qquad S(w) = \int_0^w \sin\frac{\pi t^2}{2}\,\mathrm{d}t , $$
 called the Fresnel integrals. They have no answer in sines and cosines, so they are tabled and computed.
 
@@ -103,7 +103,7 @@ $$ \frac{I}{I_A} = \frac{1}{2}\left\{\left[\tfrac{1}{2} - C(w_0)\right]^2 + \lef
 At the edge of the shadow $X = 0$, so $w_0 = 0$, and the chord runs from the centre of the spiral to one end. It is half the full chord, and $I = I_A/4$. Into the shadow, $w_0$ moves up the arm that winds into $(\tfrac{1}{2}, \tfrac{1}{2})$, and the chord shrinks steadily. So the light fades with no fringes. Into the lit side, $w_0$ moves round the other arm, and the chord grows and shrinks as it goes round. The longest chord comes at $w_0 = -1.22$, where $I = 1.37I_A$. In red light at \qty{2.0}{m} the unit $\sqrt{\lambda L/2}$ is \qty{0.81}{mm}, so this first fringe lies \qty{0.98}{mm} from the edge of the shadow. The next fringes lie at 1.89 and \qty{2.48}{mm}, closer and closer together (@fig:dif-edge (b)).
 
 ::: figure fig:dif-edge {fig=e3-10-edge width=1}
-A straight edge in light of \qty{650}{nm}, computed. (a) The Cornu spiral, the points $(C(w), S(w))$, with the chord from one point to the end $(\tfrac{1}{2}, \tfrac{1}{2})$ that gives the field. (b) The irradiance on a screen \qty{2.0}{m} behind the edge, relative to the open beam, against the height $X$ above the edge of the shadow, from @eq:dif-edge. The ray model gives the dashed step.
+A straight edge in light of \qty{650}{nm}, computed. (a) The Cornu spiral, the points $(C(w), S(w))$, with the chord from one point to the end $(\tfrac{1}{2}, \tfrac{1}{2})$ that gives the field. (b) The irradiance on a screen \qty{2.0}{m} behind the edge, from @eq:dif-edge. It is relative to the open beam, against the height $X$ above the edge of the shadow. The ray model gives the dashed step.
 :::
 
 All the lengths of the edge pattern scale as $\sqrt{\lambda L}$. Move the screen four times as far, and the fringes grow twice as wide. A far pattern grows in proportion to $L$, so the edge fringes grow more slowly than a far pattern. Every shadow in sunlight has such fringes at its edge, but sunlight comes from a disc half a degree across. Each point of the Sun makes its own fringes, shifted a little, and together they blur out. A laser comes from one point, so it shows them.

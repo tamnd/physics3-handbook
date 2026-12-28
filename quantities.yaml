@@ -4394,6 +4394,86 @@
   dim: L
   unit: m
   home: E3/10-diffraction
+- symbol: 'E_1'
+  name: field behind a screen
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E_2'
+  name: field behind the complementary screen
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E_\mathrm{free}'
+  name: field with no screen
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'y_m'
+  name: height of a zero on a wall
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\rho'
+  name: radius of a ring of a round hole
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\rho_n'
+  name: radius of a cut between Fresnel zones
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\rho_1'
+  name: radius of the first Fresnel zone
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'R'
+  name: distance from the rim of a round hole to a point on its axis
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'I_A'
+  name: irradiance of the open beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/10-diffraction
+- symbol: 'I_P'
+  name: irradiance at a point on the axis
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/10-diffraction
+- symbol: 'N'
+  name: number of open zones of a zone plate
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'C'
+  name: Fresnel integral of the cosine
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'S'
+  name: Fresnel integral of the sine
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'w'
+  name: distance across the strips at an edge
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'w_0'
+  name: value of w at the edge of a screen
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'D_m'
+  name: distance between the gaps of the same order on the two sides
+  dim: L
+  unit: m
+  home: E3/10-diffraction
 
 # A1 Astronomy
 

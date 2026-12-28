@@ -10,13 +10,13 @@ Cut a slit of width $a$ in a large card. Now take a strip of card of the same wi
 
 The sum of @eq:dif-huygens-fresnel runs over the open part of a screen. Call the field at a point $P$ behind the slit $E_1$, and the field behind the strip $E_2$. The open parts of the two screens together make the whole plane. So the two sums together make the sum over the whole plane, which is the field $E_\mathrm{free}$ of the light with no screen at all:
 $$ E_1 + E_2 = E_\mathrm{free} . $$ {#eq:dif-babinet}
-The pattern of an obstacle and the pattern of a hole of the same shape add up, field by field, to the light with no screen. This rule is **Babinet's principle**. It follows from Fresnel's choice of the field in the opening, and it holds wherever that choice holds.
+An obstacle and a hole of the same shape give two patterns. Field by field, they add up to the light with no screen. This rule is **Babinet's principle**. It follows from Fresnel's choice of the field in the opening, and it holds wherever that choice holds.
 
 ## The hair as a slit
 
 The light of a laser pointer with no screen is a narrow beam. On a wall \qty{2.0}{m} away it makes a spot a few millimetres across. Everywhere outside this spot $E_\mathrm{free}$ is close to zero. There @eq:dif-babinet gives $E_2 = -E_1$. The two fields point opposite ways, but their squares are equal. So outside the spot of the direct beam, a hair makes the same pattern as a slit of the same width (@fig:dif-babinet (b)).
 
-The zeros of a hair therefore lie where @eq:dif-slit-zeros puts the zeros of a slit, at $a\sin\theta = m\lambda$ with $m = \pm 1, \pm 2, \ldots$ On a wall at the distance $L$ the angles are small, and the zero of order $m$ lies at the height
+The zeros of a hair therefore lie where @eq:dif-slit-zeros puts the zeros of a slit, at $a\sin\theta = m\lambda$ with $m = \pm 1, \pm 2, \ldots$. On a wall at the distance $L$ the angles are small, and the zero of order $m$ lies at the height
 $$ y_m = \frac{m\lambda L}{a} $$ {#eq:dif-hair-zeros}
 from the centre. The gaps lie the same distance $\lambda L/a$ apart, all the way out. For the hair of @fig:dif-opening this is $\qty{650e-9}{m} \times \qty{2.0}{m}/\qty{70e-6}{m} = \qty{18.6}{mm}$.
 
@@ -26,7 +26,7 @@ Babinet's principle, computed for a beam of red light \qty{650}{nm}, \qty{1.5}{m
 
 ## The direct beam
 
-In the middle the two patterns differ. The slit lets through only the light that falls on it. The hair lets through almost the whole beam. A hair \qty{70}{\micro m} thick blocks $0.070/1.5 = 4.7$ percent of a beam \qty{1.5}{mm} wide. The rest goes straight on and makes a bright spot that hides the central band of the hair. So the first gap that you can see beside the spot is the zero of order 1. The spot is too bright to look at for long, and it dazzles the eye near it. A small piece of black tape on a glass plate in front of the wall stops the direct beam and leaves the bands on either side. This piece of tape is called a beam stop.
+In the middle the two patterns differ. The slit lets through only the light that falls on it. The hair lets through almost the whole beam. A hair \qty{70}{\micro m} thick blocks $0.070/1.5 = 4.7$ percent of a beam \qty{1.5}{mm} wide. The rest goes straight on and makes a bright spot that hides the central band of the hair. So the first gap that you can see beside the spot is the zero of order 1. The spot is too bright to look at for long, and it dazzles the eye near it. A small piece of black tape on a glass plate in front of the wall stops the direct beam. It leaves the bands on either side. This piece of tape is called a beam stop.
 
 The light that the hair sends into the bands is the light it blocks. The slit passes the same 4.7 percent, and spreads it into the same bands. So the bands of a hair are faint, and a dark room helps to see them. They also need a beam much wider than the hair, so that the light at the hair is the same across its width.
 
@@ -46,5 +46,5 @@ The same rule measures any thin thing that a beam can pass: a wire, a fibre, a t
 ::: check chk:dif-babinet
 1. A disc and a round hole of the same diameter are complementary screens. Where on a far wall do their patterns differ?
 2. A thin wire in a red beam of \qty{650}{nm} gives gaps \qty{6.5}{mm} apart on a wall \qty{2.0}{m} away. Find its thickness.
-3. Why is it better to measure the distance between the gaps of order $m$ on both sides than the height of one gap above the centre?
+3. Why measure the distance between the gaps of order $m$ on the two sides, rather than the height of one gap above the centre?
 :::
