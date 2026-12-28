@@ -2,7 +2,7 @@
 title: One electron at a time
 ---
 
-A crystal sends a beam of many electrons into a few directions. That fact does not say what one electron does. Perhaps the wave belongs to the crowd, as a wave on water belongs to many molecules. The experiments of this section sent electrons through two openings and recorded them one by one. The answer they gave is the base of quantum mechanics.
+A crystal sends a beam of many electrons into a few directions. That fact does not say what one electron does. Perhaps the wave belongs to the crowd, as a wave on water belongs to many molecules. The experiments of this section sent electrons through two openings and recorded them one by one. The answer they gave is the basis of quantum mechanics.
 
 ## Two slits for electrons
 

@@ -10,7 +10,7 @@ Take a new 9 V battery and a multimeter. Set the meter to DC volts and touch its
 
 E1 met this in @sec:cur-emf, with a cell of emf $\mathcal{E}$ and internal resistance $r$. This chapter turns that idea into the first tool of electronics. A battery, a resistor, a wire, a meter: none of them is the simple thing that a circuit diagram draws. Each diagram is a model, a set of rules between currents and voltages that holds over some range. A good model is simple enough to solve and close enough to the real part for the question you ask.
 
-The chapter builds the models that the rest of the volume uses. It starts with the parts: the wire, the resistor, the ideal sources and the battery, and a way to find the current of a load that does not obey Ohm's law. It then finds every voltage in a network with one equation for each node. Last, it shows that any network of sources and resistors, seen from two of its terminals, acts like one source with one resistor, and that two measurements find both. That answers the question of the opening for every circuit with two terminals, not only for a battery.
+The chapter builds the models that the rest of the volume uses. It starts with the parts: the wire, the resistor, the ideal sources and the battery, and a way to find the current of a load that does not obey Ohm's law. It then finds every voltage in a network with one equation for each node. Then it shows that any network of sources and resistors, seen from two of its terminals, acts like one source with one resistor, and that two measurements find both. That answers the question of the opening for every circuit with two terminals, not only for a battery. The same network can also be drawn as a current source beside a resistor, and moving between the two forms cuts networks down quickly. Last, the chapter turns the models on the multimeter itself, to say how far a reading can be trusted, and a home lab finds the equivalent of a battery and of a closed box.
 
 The chapter uses Ohm's law, the emf and the internal resistance, the rules of Kirchhoff, the divider and the meters of E1, Chapter 6, and the superposition of fields of E1, Chapter 1. It uses a system of two or three linear equations, as in M1.
 
@@ -24,7 +24,10 @@ After this chapter you can:
 - write the node equations of a network of resistors and sources, with a reference node and conductances, and solve them by hand and as a matrix;
 - balance a Wheatstone bridge, and say why it measures a small change better than a voltmeter by itself;
 - replace a linear network seen from two terminals by its Thévenin equivalent, and find its two numbers from two measurements;
-- find the power that a network gives to any load, and the load that takes the most.
+- find the power that a network gives to any load, and the load that takes the most;
+- replace a network by its Norton equivalent, and cut a ladder of sources and resistors down by source transformations;
+- model a multimeter by its input resistance, find the loading error and the burden voltage of a reading and correct for them, and give the uncertainty of a reading from a data sheet;
+- measure the Thévenin equivalent of a battery and of a closed box, and test the model with a further load.
 
 ## Are you ready?
 

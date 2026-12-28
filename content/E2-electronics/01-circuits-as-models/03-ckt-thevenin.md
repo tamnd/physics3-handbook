@@ -6,7 +6,7 @@ The battery of the opening has two numbers, $\mathcal{E}$ and $r$, and two readi
 
 ## One source and one resistor
 
-**Thévenin's theorem** says: a linear network of resistors and ideal sources, seen from two of its terminals, acts on whatever is joined to those terminals as an ideal voltage source $V_\mathrm{Th}$ in series with a resistor $R_\mathrm{Th}$ (@fig:ckt-thevenin-idea). The pair is the *Thévenin equivalent* of the network. "Acts on" is the key: for every load, the current and the voltage at the terminals are the same for the network and for its equivalent. What happens inside the box is another matter.
+**Thévenin's theorem** says: a linear network of resistors and ideal sources, seen from two of its terminals, acts on whatever is joined to those terminals as an ideal voltage source $V_\mathrm{Th}$ in series with a resistor $R_\mathrm{Th}$ (@fig:ckt-thevenin-idea). The pair is the *Thévenin equivalent* of the network. "Acts on" means this: for every load, the current and the voltage at the terminals are the same for the network and for its equivalent. What happens inside the box is another matter.
 
 ::: figure fig:ckt-thevenin-idea {fig=e2-01-thevenin-idea width=1}
 (a) A linear network of sources and resistors inside a box, seen from its two terminals $a$ and $b$. (b) Its Thévenin equivalent, an ideal voltage source $V_\mathrm{Th}$ in series with $R_\mathrm{Th}$. (c) Both give the same line of terminal voltage against current, $V = V_\mathrm{Th} - R_\mathrm{Th}I$, so no load can tell them apart.
@@ -56,11 +56,11 @@ The equivalent gives the same voltage and current at the output, but not the sam
 Every voltmeter is a load. E1 found in @ex:cur-voltmeter-load that a meter of $\qty{10}{MΩ}$ across one half of a divider of two resistors of $\qty{1.0}{MΩ}$ reads 5 % low. With the equivalent, the error has a simple form.
 
 ::: example ex:ckt-meter-divider (A good meter on a divider of large resistances)
-*Problem.* Two resistors, $R_1 = \qty{1.0}{MΩ}$ and $R_2 = \qty{1.0}{MΩ}$, are in series across $V_\mathrm{s} = \qty{10.0}{V}$. A voltmeter of $R_\mathrm{m} = \qty{10}{MΩ}$ reads the voltage across $R_2$. What does it read, and by what fraction is it low?
+*Problem.* Two resistors, $R_1 = \qty{1.0}{MΩ}$ and $R_2 = \qty{1.0}{MΩ}$, are in series across $V_\mathrm{s} = \qty{10.0}{V}$. A voltmeter of $R_\mathrm{in} = \qty{10}{MΩ}$ reads the voltage across $R_2$. What does it read, and by what fraction is it low?
 
-*Solution.* Seen from the meter, the divider has $V_\mathrm{Th} = V_\mathrm{s}R_2/(R_1 + R_2) = \qty{5.00}{V}$ and $R_\mathrm{Th} = R_1R_2/(R_1 + R_2) = \qty{0.50}{MΩ}$. The meter and $R_\mathrm{Th}$ form a divider, and the meter reads $V_\mathrm{Th}R_\mathrm{m}/(R_\mathrm{Th} + R_\mathrm{m}) = \qty{4.76}{V}$. It is low by the fraction $R_\mathrm{Th}/(R_\mathrm{Th} + R_\mathrm{m}) = 0.048$, about 5 %.
+*Solution.* Seen from the meter, the divider has $V_\mathrm{Th} = V_\mathrm{s}R_2/(R_1 + R_2) = \qty{5.00}{V}$ and $R_\mathrm{Th} = R_1R_2/(R_1 + R_2) = \qty{0.50}{MΩ}$. The meter and $R_\mathrm{Th}$ form a divider, and the meter reads $V_\mathrm{Th}R_\mathrm{in}/(R_\mathrm{Th} + R_\mathrm{in}) = \qty{4.76}{V}$. It is low by the fraction $R_\mathrm{Th}/(R_\mathrm{Th} + R_\mathrm{in}) = 0.048$, about 5 %.
 
-*Check.* This is the reading of E1. For a meter much larger than $R_\mathrm{Th}$ the fraction is close to $R_\mathrm{Th}/R_\mathrm{m}$, here $0.05$: the error depends only on the ratio of the two.
+*Check.* This is the reading of E1. For a meter much larger than $R_\mathrm{Th}$ the fraction is close to $R_\mathrm{Th}/R_\mathrm{in}$, here $0.05$: the error depends only on the ratio of the two.
 :::
 
 So a reading is good when the input resistance of the meter is large next to the Thévenin resistance of what it reads. A multimeter of $\qty{10}{MΩ}$ is a perfect meter for a battery, and a poor one for a divider of megohms. A later section of this chapter returns to the meter and its limits.
@@ -69,8 +69,8 @@ So a reading is good when the input resistance of the meter is large next to the
 
 Now the box of @fig:ckt-predict. It is linear inside, batteries and resistors, so it has a Thévenin equivalent, and its two readings fix it (@fig:ckt-two-loads).
 
-::: figure fig:ckt-two-loads {fig=e2-01-two-loads width=1}
-The box of @fig:ckt-predict on the plot of $V$ against $I$. The two readings, $\qty{6.0}{V}$ open and $\qty{4.0}{V}$ with $\qty{1.0}{kΩ}$, fix the line $V = V_\mathrm{Th} - R_\mathrm{Th}I$ of the box. The thin lines through the origin are the loads of $\qty{1.0}{kΩ}$ and $\qty{2.0}{kΩ}$. The second load crosses the line of the box at $\qty{4.8}{V}$.
+::: figure fig:ckt-two-loads {fig=e2-01-two-loads width=1 interactive=ckt-thevenin-box}
+The box of @fig:ckt-predict on the plot of $V$ against $I$. The two readings, $\qty{6.0}{V}$ open and $\qty{4.0}{V}$ with $\qty{1.0}{kΩ}$, fix the line $V = V_\mathrm{Th} - R_\mathrm{Th}I$ of the box. The thin lines through the origin are the loads of $\qty{1.0}{kΩ}$ and $\qty{2.0}{kΩ}$. The second load crosses the line of the box at $\qty{4.8}{V}$. On the site you can set the load and read its current, voltage and power.
 :::
 
 ::: example ex:ckt-box (The box of the prediction)
@@ -104,11 +104,11 @@ So the largest power and the best use of energy are not the same thing. A power 
 The bridge of @ex:ckt-bridge needed two node equations to find what a meter of $\qty{10}{kΩ}$ reads. Its equivalent does it with one divider.
 
 ::: example ex:ckt-bridge-thevenin (The bridge by its Thévenin equivalent)
-*Problem.* For the bridge of @ex:ckt-bridge, with $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, $R_4 = \qty{1.010}{kΩ}$ and an open output of $V_\mathrm{Th} = \qty{22.39}{mV}$, find the Thévenin equivalent between $a$ and $b$, and the readings of meters of $R_\mathrm{m} = \qty{10}{kΩ}$ and of $R_\mathrm{m}' = \qty{10}{MΩ}$.
+*Problem.* For the bridge of @ex:ckt-bridge, with $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, $R_4 = \qty{1.010}{kΩ}$ and an open output of $V_\mathrm{Th} = \qty{22.39}{mV}$, find the Thévenin equivalent between $a$ and $b$, and the readings of meters of $R_\mathrm{in} = \qty{10}{kΩ}$ and of $R_\mathrm{in}' = \qty{10}{MΩ}$.
 
 *Solution.* Make the source a wire. The top and the bottom of the bridge are then one node. Seen from $a$, $R_1$ and $R_2$ are in parallel; seen from $b$, $R_3$ and $R_4$ are in parallel; and the meter sees the two pairs in series:
 $$ R_\mathrm{Th} = \frac{R_1R_2}{R_1 + R_2} + \frac{R_3R_4}{R_3 + R_4} = \qty{1002.5}{Ω} . $$
-The meter of $\qty{10}{kΩ}$ reads $V_\mathrm{Th}R_\mathrm{m}/(R_\mathrm{Th} + R_\mathrm{m}) = \qty{20.35}{mV}$, and the meter of $\qty{10}{MΩ}$ reads $V_\mathrm{Th}R_\mathrm{m}'/(R_\mathrm{Th} + R_\mathrm{m}') = \qty{22.39}{mV}$.
+The meter of $\qty{10}{kΩ}$ reads $V_\mathrm{Th}R_\mathrm{in}/(R_\mathrm{Th} + R_\mathrm{in}) = \qty{20.35}{mV}$, and the meter of $\qty{10}{MΩ}$ reads $V_\mathrm{Th}R_\mathrm{in}'/(R_\mathrm{Th} + R_\mathrm{in}') = \qty{22.39}{mV}$.
 
 *Check.* The first reading is that of the two node equations of @ex:ckt-bridge. A multimeter of $\qty{10}{MΩ}$ loads the bridge by only 0.01 %, so for it the open output is the reading.
 :::

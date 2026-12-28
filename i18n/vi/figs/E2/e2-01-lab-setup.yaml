@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-lab-setup.py in Vietnamese.
+'Two panels. The first is a circuit: a 9 volt battery, a voltmeter across its terminals, and a load resistor R joined across them through a push button. The second is a closed grey box with two terminals a and b; a voltmeter is across the terminals, and a load R is joined across them through a push button.': 'Hai hình. Hình thứ nhất là một mạch điện: một cục pin 9 vôn, một vôn kế mắc giữa hai cực của nó, và một điện trở tải R nối vào hai cực qua một nút bấm. Hình thứ hai là một hộp kín màu xám với hai cực a và b; một vôn kế mắc giữa hai cực, và một tải R nối vào hai cực qua một nút bấm.'
+'(a)~the battery': '(a)~cục pin'
+'(b)~the box': '(b)~chiếc hộp'

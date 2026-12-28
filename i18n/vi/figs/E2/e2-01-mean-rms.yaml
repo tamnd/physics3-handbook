@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-mean-rms.py in Vietnamese.
+'A graph of voltage against time over three periods. The wave jumps between 0 and 5.0 volts, spending half of each period at each. A dashed level line at 2.5 volts is the mean, which a meter reads on DC volts. A dotted level line at 3.54 volts is the rms of the whole wave.': 'Đồ thị hiệu điện thế theo thời gian trong ba chu kì. Sóng nhảy giữa 0 và 5,0 vôn, ở mỗi mức một nửa chu kì. Một đường nằm ngang nét đứt ở 2,5 vôn là giá trị trung bình, mà đồng hồ chỉ ở thang vôn một chiều. Một đường nằm ngang chấm chấm ở 3,54 vôn là giá trị hiệu dụng của cả sóng.'
+'mean 2.5 V': 'trung bình 2,5 V'
+'rms 3.54 V': 'hiệu dụng 3,54 V'

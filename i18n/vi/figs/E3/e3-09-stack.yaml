@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-09-stack.py in Vietnamese.
+'glass': 'thủy tinh'
+'air': 'không khí'
+'in step': 'cùng pha'
+'bare glass, 0.043': 'thủy tinh trần, 0,043'
+'$58.5\ \mathrm{nm}$': '$58{,}5\ \mathrm{nm}$'
+'$94.2\ \mathrm{nm}$': '$94{,}2\ \mathrm{nm}$'
+'(a)~the layers': '(a)~các lớp màng'
+'(b)~at $550\ \mathrm{nm}$': '(b)~ở $550\ \mathrm{nm}$'
+'Two panels. (a) A sketch of four thin films on glass, with air above: titanium dioxide 58.5 nanometres thick, silica 94.2 nanometres thick, then again titanium dioxide and silica. A ray comes down from the upper left and is bent at each boundary. At each of the five boundaries part of the light is reflected and leaves the top face, so five parallel beams go up to the right. They are drawn as waves, and their crests line up across all five beams along a dotted line: they leave in step. (b) The reflectance at 550 nanometres, from 0 to 1, against the number of pairs N from 0 to 10, as dots: 0.043 for bare glass at N = 0, then 0.354, 0.675, 0.86, 0.94, and 0.978 at N = 5, rising to 0.9998 at N = 10, close to the line R = 1.': 'Hai hình. (a) Hình vẽ phác bốn màng mỏng trên thủy tinh, phía trên là không khí: titan điôxit dày 58,5 nanômét, silica dày 94,2 nanômét, rồi lại titan điôxit và silica. Một tia đi xuống từ phía trên bên trái và bị lệch tại mỗi mặt phân cách. Tại mỗi mặt trong năm mặt phân cách, một phần ánh sáng bị phản xạ và ra khỏi mặt trên, nên năm chùm song song đi lên về bên phải. Các chùm được vẽ như sóng, và các đỉnh sóng thẳng hàng qua cả năm chùm dọc theo một đường chấm chấm: các chùm ra cùng pha. (b) Độ phản xạ ở 550 nanômét, từ 0 đến 1, theo số cặp N từ 0 đến 10, vẽ bằng các chấm: 0,043 cho thủy tinh trần tại N = 0, rồi 0,354, 0,675, 0,86, 0,94, và 0,978 tại N = 5, tăng tới 0,9998 tại N = 10, sát đường R = 1.'

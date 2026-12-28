@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.15pt" height="164.31pt" viewBox="0 0 269.15 164.31">
 <!-- figure e2-01-two-loads from figs/E2/e2-01-two-loads.py, function two_loads; fig:ckt-two-loads -->
-<metadata id="m3-figure">{"name": "e2-01-two-loads", "source": "figs/E2/e2-01-two-loads.py", "function": "two_loads", "labels": ["fig:ckt-two-loads"], "sha256": "95a394bf113c25efb466c89d4a7d3a8bab78820cee4687575c104c56a256efd4", "sidecar": "0e0a8fc60d80a2315bac51232ecbaac5fae407684b1edd97a97ed9ed502160ad", "alt": "A graph of voltage V against current I in milliamperes, from 0 to 12. The line of the box falls from 6.0 volts at zero current to zero at 12 milliamperes. Two thin lines through the origin are the loads of 1.0 and 2.0 kilohms. The first crosses the line of the box at 4.0 milliamperes and 4.0 volts, the measured reading. The second crosses it at 2.4 milliamperes and 4.8 volts. The open reading, 6.0 volts at zero current, is marked too."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-two-loads", "source": "figs/E2/e2-01-two-loads.py", "function": "two_loads", "labels": ["fig:ckt-two-loads"], "sha256": "a3bf8dbf31cd221373a17c4279a47ec42d115c9a6a00bdcb53390d114c1f5a5a", "sidecar": "b1bf3d34bdcca8d97d98623a4e58049ba6c5e4e0b652692ae5de0c1cfc5c90ec", "alt": "A graph of voltage V against current I in milliamperes, from 0 to 12. The line of the box falls from 6.0 volts at zero current to zero at 12 milliamperes. Two thin lines through the origin are the loads of 1.0 and 2.0 kilohms. The first crosses the line of the box at 4.0 milliamperes and 4.0 volts, the measured reading. The second crosses it at 2.4 milliamperes and 4.8 volts. The open reading, 6.0 volts at zero current, is marked too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -239,12 +239,12 @@
 <use xlink:href="#glyph-1-2" x="148.165" y="76.495"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-10" x="27.681" y="65.381"/>
-<use xlink:href="#glyph-1-5" x="31.833" y="65.381"/>
-<use xlink:href="#glyph-1-11" x="33.797" y="65.381"/>
+<use xlink:href="#glyph-1-10" x="19.693" y="72.692"/>
+<use xlink:href="#glyph-1-5" x="23.845" y="72.692"/>
+<use xlink:href="#glyph-1-11" x="25.809" y="72.692"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-2" x="40.182" y="65.381"/>
+<use xlink:href="#glyph-2-2" x="32.193" y="72.692"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="158.423" y="118.368"/>

@@ -1,0 +1,5 @@
+# The labels of figs/M3/m3-03-family.py in Vietnamese.
+'true path': 'đường đi thật'
+'(a)~the paths': '(a)~các đường đi'
+'(b)~the action of each path': '(b)~tác dụng của mỗi đường đi'
+'Two panels. (a) A graph of the height in metres, from 0 to 2.5, against the distance across from 0 to 4 metres. Five arcs join the two ends: a straight line along the bottom, marked a equals 0, and arcs that rise 0.6, 1.2, 1.8 and 2.5 metres, marked a equals 0.5, 1, 1.5 and 2. The arc a equals 1 is black. (b) A graph of the action S in joule seconds, from 0.4 to 1.4, against a from 0 to 2. A parabola opens upward with its lowest point at a equals 1, at 0.6 joule seconds, and dots at the five values of a.': 'Hai hình. (a) Đồ thị độ cao tính bằng mét, từ 0 đến 2,5, theo khoảng cách ngang từ 0 đến 4 mét. Năm cung nối hai đầu: một đường thẳng dọc đáy, được đánh dấu a bằng 0, và các cung lên tới 0,6, 1,2, 1,8 và 2,5 mét, được đánh dấu a bằng 0,5, 1, 1,5 và 2. Cung a bằng 1 màu đen. (b) Đồ thị tác dụng S tính bằng jun giây, từ 0,4 đến 1,4, theo a từ 0 đến 2. Một parabol mở lên có điểm thấp nhất tại a bằng 1, ở 0,6 jun giây, và các chấm tại năm giá trị của a.'

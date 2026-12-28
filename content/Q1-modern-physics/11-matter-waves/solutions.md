@@ -99,7 +99,7 @@ For (c), find the standard deviation of the four products that agree, and divide
 :::
 
 ::: solution exr:dbw-thomson-relativity
-(a) With $2m_\mathrm{e}c^2/e = \qty{1.022e6}{V}$, the factor is $\sqrt{1 + 17500/1.022 \times 10^{6}} = 1.0085$ at the lowest voltage and $\sqrt{1 + 61200/1.022 \times 10^{6}} = 1.0295$ at the highest. (b) $425.6/434.2 - 1 = -2.0$ percent. (c) A single plate scatters by 2 to 3 percent, so one plate could not show the factor. The mean of nine plates has the standard uncertainty $4.0/434.2 = 0.9$ percent, and the change is twice that. The factor also grows with the voltage, so leaving it out would bend the line of @fig:dbw-thomson-fit. Thomson was right to keep it.
+(a) With $2m_\mathrm{e}c^2/e = \qty{1.022e6}{V}$, the factor is $\sqrt{1 + 17500/(1.022 \times 10^{6})} = 1.0085$ at the lowest voltage and $\sqrt{1 + 61200/(1.022 \times 10^{6})} = 1.0295$ at the highest. (b) $425.6/434.2 - 1 = -2.0$ percent. (c) A single plate scatters by 2 to 3 percent, so one plate could not show the factor. The mean of nine plates has the standard uncertainty $4.0/434.2 = 0.9$ percent, and the change is twice that. The factor also grows with the voltage, so leaving it out would bend the line of @fig:dbw-thomson-fit. Thomson was right to keep it.
 :::
 
 ::: answer exr:dbw-aluminium-50kv

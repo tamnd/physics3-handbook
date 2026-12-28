@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/11-matter-waves/solutions.md
-source_hash: "e0b0ae27"
+source_hash: "685d3629"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dbw-thomson-relativity
-(a) Với $2m_\mathrm{e}c^2/e = \qty{1.022e6}{V}$, thừa số là $\sqrt{1 + 17500/1{,}022 \times 10^{6}} = 1{,}0085$ ở hiệu điện thế thấp nhất và $\sqrt{1 + 61200/1{,}022 \times 10^{6}} = 1{,}0295$ ở hiệu điện thế cao nhất. (b) $425{,}6/434{,}2 - 1 = -2{,}0$ phần trăm. (c) Một tấm kính tản mạn từ 2 đến 3 phần trăm, nên một tấm kính không thể cho thấy thừa số này. Giá trị trung bình của chín tấm kính có độ bất định chuẩn $4{,}0/434{,}2 = 0{,}9$ phần trăm, và độ thay đổi gấp đôi con số ấy. Thừa số cũng tăng theo hiệu điện thế, nên bỏ nó đi sẽ làm cong đường thẳng của @fig:dbw-thomson-fit. Thomson giữ nó là đúng.
+(a) Với $2m_\mathrm{e}c^2/e = \qty{1.022e6}{V}$, thừa số là $\sqrt{1 + 17500/(1{,}022 \times 10^{6})} = 1{,}0085$ ở hiệu điện thế thấp nhất và $\sqrt{1 + 61200/(1{,}022 \times 10^{6})} = 1{,}0295$ ở hiệu điện thế cao nhất. (b) $425{,}6/434{,}2 - 1 = -2{,}0$ phần trăm. (c) Một tấm kính tản mạn từ 2 đến 3 phần trăm, nên một tấm kính không thể cho thấy thừa số này. Giá trị trung bình của chín tấm kính có độ bất định chuẩn $4{,}0/434{,}2 = 0{,}9$ phần trăm, và độ thay đổi gấp đôi con số ấy. Thừa số cũng tăng theo hiệu điện thế, nên bỏ nó đi sẽ làm cong đường thẳng của @fig:dbw-thomson-fit. Thomson giữ nó là đúng.
 :::
 
 ::: answer exr:dbw-aluminium-50kv

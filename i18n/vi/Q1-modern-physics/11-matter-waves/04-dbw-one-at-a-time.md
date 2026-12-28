@@ -1,7 +1,7 @@
 ---
 title: Từng electron một
 source: content/Q1-modern-physics/11-matter-waves/04-dbw-one-at-a-time.md
-source_hash: "26e9872a"
+source_hash: "5b884b61"
 translator: agent
 reviewed_by: ""
 ---

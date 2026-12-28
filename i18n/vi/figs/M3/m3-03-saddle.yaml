@@ -1,0 +1,6 @@
+# The labels of figs/M3/m3-03-saddle.py in Vietnamese.
+'rises': 'tăng'
+'falls': 'giảm'
+'(a)~$T = 0.8$ s, a minimum': '(a)~$T = 0{,}8$ s, một cực tiểu'
+'(b)~$T = 1.2$ s, a saddle': '(b)~$T = 1{,}2$ s, một điểm yên ngựa'
+'Two panels, each a plane of epsilon 1 across and epsilon 2 up, in metres, from minus 0.12 to 0.12. (a) Three flat ellipses around the centre, long along epsilon 1 and short along epsilon 2. (b) Two families of hyperbolas around the centre: one pair opens up and down, marked rises, and one pair opens left and right, marked falls. Two dashed lines cross at the centre between them.': 'Hai hình, mỗi hình là một mặt phẳng với epsilon 1 theo phương ngang và epsilon 2 hướng lên, tính bằng mét, từ âm 0,12 đến 0,12. (a) Ba elip dẹt quanh tâm, dài theo epsilon 1 và ngắn theo epsilon 2. (b) Hai họ hyperbol quanh tâm: một cặp mở lên và xuống, được đánh dấu tăng, và một cặp mở sang trái và phải, được đánh dấu giảm. Hai đường nét đứt cắt nhau tại tâm giữa chúng.'
