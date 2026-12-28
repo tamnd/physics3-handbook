@@ -22,8 +22,8 @@ assert abs(shot(2.5, 1.0) + math.exp(-0.5)) < 1e-12
 ROWS = [(1.35, 0, [("-2", None), ("0", None), (None, None)]),
         (0.0, 1, [(r"-\tfrac{1}{3}", None), (r"\tfrac{1}{10}", None), (r"\tfrac{1}{7}", None)])]
 ALT = ("Two rows of circles joined by arrows. Upper row: a 0, an arrow with the factor minus 2 to a 2, an arrow "
-       "with the factor 0 to a 4, which is crossed out and grey, as is everything after it. Lower row: a 1, minus "
-       "one third to a 3, one tenth to a 5, one seventh to a 7, and an arrow that goes on.")
+       "with the factor 0 to the place of a 4. There stands a grey 0 in a dashed circle, and another one after it. "
+       "Lower row: a 1, minus one third to a 3, one tenth to a 5, one seventh to a 7, and an arrow that goes on.")
 
 
 @figure("q2-04-chains", size=(WIDE, 1.7), alt=ALT)

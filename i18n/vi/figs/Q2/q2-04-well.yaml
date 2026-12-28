@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-04-well.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'(a)~the whole well': '(a)~cả cái giếng'
+'(b)~the bottom': '(b)~đáy giếng'
+'Two graphs of the potential energy, each with a dashed parabola. Panel a, distance r from 80 to 260 picometres and energy to 14 electronvolts: the curve falls from the left as a steep wall to zero at 113, then rises more and more gently towards 11.2. The parabola leaves it on both sides. Panel b, the bottom enlarged, x from minus 12 to 12 picometres and energy to 0.8 electronvolts: the two curves lie almost on each other below 0.1. At 10 the curve is at 0.47, at minus 10 it is at 0.75, and the parabola is at 0.59.': 'Hai đồ thị của thế năng, mỗi đồ thị có một parabol vẽ bằng nét đứt. Hình a, khoảng cách r từ 80 đến 260 picômét và năng lượng đến 14 electronvôn: từ bên trái, đường cong đi xuống như một vách dốc, bằng không tại 113, rồi đi lên mỗi lúc một thoải về phía 11,2. Parabol tách khỏi nó ở cả hai phía. Hình b là phần đáy phóng to, x từ trừ 12 đến 12 picômét và năng lượng đến 0,8 electronvôn: dưới 0,1, hai đường gần như chồng lên nhau. Tại 10, đường cong ở 0,47, tại trừ 10 nó ở 0,75, còn parabol ở 0,59.'
