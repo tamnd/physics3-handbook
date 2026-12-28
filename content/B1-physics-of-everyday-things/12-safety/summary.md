@@ -38,4 +38,4 @@ title: Summary
 
 *The egg lab.*
 
-- A pad that crushes at a nearly constant force, as a row of straws does, stops an egg at the same force from any height. This holds until the pad is crushed fully. The highest safe drop is $L(\bar F/mg - 1)$ for a crush $L$. A cushion that acts as a spring has a peak twice its mean force.
+- A pad that crushes at a nearly constant force, as a pad of paper tubes does, stops an egg at the same force from any height. This holds until the pad is crushed fully. The highest safe drop is $L(\bar F/mg - 1)$ for a crush $L$. A cushion that acts as a spring has a peak twice its mean force.

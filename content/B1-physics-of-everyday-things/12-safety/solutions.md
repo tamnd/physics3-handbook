@@ -260,7 +260,7 @@ For (a), solve @eq:saf-landing for the height, with the full crush as $s$. For (
 
 (b) The egg falls the height and then the crush, so gravity does the work $mg(h + s) = \qty{0.588}{N} \times \qty{1.034}{m} = \qty{0.608}{J}$. The pad can take $\qty{18.1}{N} \times \qty{0.040}{m} = \qty{0.724}{J}$ before it is crushed fully. About a sixth of its room was left over.
 
-(c) The straws buckle at a near constant force, so their peak is close to their mean, $\qty{18.1}{N}$. The cushion pushes back like a spring: its force starts at zero and grows with the crush. For a spring the peak is twice the mean, so at $\qty{1.50}{m}$ the cushion pushed with about $2 \times \qty{11.8}{N} = \qty{24}{N}$ at the end of the stop. A shell breaks at the peak force, not at the mean.
+(c) The tubes fold at a near constant force, so their peak is close to their mean, $\qty{18.1}{N}$. The cushion pushes back like a spring: its force starts at zero and grows with the crush. For a spring the peak is twice the mean, so at $\qty{1.50}{m}$ the cushion pushed with about $2 \times \qty{11.8}{N} = \qty{24}{N}$ at the end of the stop. A shell breaks at the peak force, not at the mean.
 :::
 
 ::: answer exr:saf-risk-odds

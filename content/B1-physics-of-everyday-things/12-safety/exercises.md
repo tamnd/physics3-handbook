@@ -77,7 +77,7 @@ A parachutist of $\qty{80}{kg}$ lands with a vertical speed of $\qty{5.0}{m/s}$.
 :::
 
 ::: exercise exr:saf-egg-pads (Three pads for an egg) {level=3 kind=data}
-Use the simulated readings of @tbl:saf-lab-egg, with an egg of weight $\qty{0.588}{N}$. (a) The card gave a mean force of $\qty{16.9}{N}$ and is crushed fully at $\qty{12}{mm}$. Find the highest drop that the card can stop, and compare it with the table. (b) In the drop from $\qty{1.00}{m}$ the straws crushed by $\qty{34}{mm}$. Find the energy that the egg brings to the pad, and the energy that the pad can take at $\qty{18.1}{N}$ over its $\qty{40}{mm}$. (c) At $\qty{1.50}{m}$ the cushion gave a smaller mean force than the straws. Explain why it was still not the gentler pad for the egg.
+Use the simulated readings of @tbl:saf-lab-egg, with an egg of weight $\qty{0.588}{N}$. (a) The zigzag gave a mean force of $\qty{16.9}{N}$ and is crushed fully at $\qty{12}{mm}$. Find the highest drop that the zigzag can stop, and compare it with the table. (b) In the drop from $\qty{1.00}{m}$ the tubes crushed by $\qty{34}{mm}$. Find the energy that the egg brings to the pad, and the energy that the pad can take at $\qty{18.1}{N}$ over its $\qty{40}{mm}$. (c) At $\qty{1.50}{m}$ the cushion gave a smaller mean force than the tubes. Explain why it was still not the gentler pad for the egg.
 :::
 
 ## Speed and risk

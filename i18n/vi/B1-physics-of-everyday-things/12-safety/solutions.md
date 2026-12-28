@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/12-safety/solutions.md
-source_hash: "80fa7237"
+source_hash: "8c9f391a"
 translator: agent
 reviewed_by: ""
 ---
@@ -264,7 +264,7 @@ Với một cái đầu cho trước, HIC tăng theo $k^{0{,}75} v^{2{,}5}$.
 
 (b) Quả trứng rơi qua độ cao rồi qua quãng nén, nên trọng lực thực hiện công $mg(h + s) = \qty{0.588}{N} \times \qty{1.034}{m} = \qty{0.608}{J}$. Mặt đỡ có thể hấp thụ $\qty{18.1}{N} \times \qty{0.040}{m} = \qty{0.724}{J}$ trước khi bị nén hết. Nó còn dư khoảng một phần sáu.
 
-(c) Các ống hút gập lại với lực gần như không đổi, nên lực cực đại của chúng gần bằng lực trung bình, $\qty{18.1}{N}$. Chiếc đệm đẩy lại như một lò xo: lực của nó bắt đầu từ không và tăng theo quãng nén. Với lò xo, lực cực đại gấp đôi lực trung bình, nên ở $\qty{1.50}{m}$ chiếc đệm đẩy với khoảng $2 \times \qty{11.8}{N} = \qty{24}{N}$ ở cuối quãng dừng. Vỏ trứng vỡ do lực cực đại, không phải do lực trung bình.
+(c) Hai ống giấy gập lại với lực gần như không đổi, nên lực cực đại của chúng gần bằng lực trung bình, $\qty{18.1}{N}$. Chiếc đệm đẩy lại như một lò xo: lực của nó bắt đầu từ không và tăng theo quãng nén. Với lò xo, lực cực đại gấp đôi lực trung bình, nên ở $\qty{1.50}{m}$ chiếc đệm đẩy với khoảng $2 \times \qty{11.8}{N} = \qty{24}{N}$ ở cuối quãng dừng. Vỏ trứng vỡ do lực cực đại, không phải do lực trung bình.
 :::
 
 ::: answer exr:saf-risk-odds

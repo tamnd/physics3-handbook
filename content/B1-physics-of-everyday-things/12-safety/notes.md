@@ -26,6 +26,7 @@ title: Notes
 - **Helmet foam.** Mills and Gilchrist study how the foam of a bicycle helmet crushes, and how thick it must be [@mills2003].
 - **Do helmets work?** The Cochrane review of Liu and colleagues pools the studies of motorbike helmets and crashes [@liu2008].
 - **Playground surfaces.** EN 1177 sets out the drop test of a headform onto the ground under play equipment. It defines the critical fall height [@en1177].
+- **Crushing tubes.** Alexander found the force that folds a thin metal tube into rings as it is crushed. His rule gives the rough forces of the pads in the egg lab [@alexander1960].
 - **The risk curve.** Richards gives the weighted fits of three samples with their ranges of confidence, and explains the weights step by step [@richards2010]. The data set `pedestrian-risk` holds the numbers of @fig:saf-risk. Rosén and Sander fit the German sample [@rosen2009].
 - **The power model.** Elvik describes the 115 studies, the fit and the limits of the rule [@elvik2009].
 
@@ -51,7 +52,7 @@ title: Notes
 - **Helmets.** Bicycle and motorbike helmets both use a hard shell over a foam liner that crushes, tested by drops onto anvils.
 - **Playgrounds.** The ground under swings and climbing frames is chosen by its critical fall height, from drop tests of a headform [@en1177].
 - **Road policy.** Road agencies use the power model to estimate the deaths that a lower limit or a speed camera would save.
-- **Packaging.** Foam and folded card around a product stretch its stop in a drop, as the straws of the egg lab do.
+- **Packaging.** Foam and folded card around a product stretch its stop in a drop, as the paper tubes of the egg lab do.
 
 ## Talk about it
 
@@ -67,4 +68,4 @@ title: Notes
 
 ## Where it goes
 
-A car, a body and a head are stopped by the same rule. The kinetic energy must be taken away by a force over a distance, so a longer distance means a smaller force. The reaction time and the friction of the road set the distance a car needs to stop. The crumple zone, the belt and the airbag set the distance over which a car and a body stop in a crash. The foam of a helmet sets the distance for a head. In a fall the legs, a mat or a pad of straws set it. The head injury criterion turns the measured pulse into one number for the risk. The last sections leave single crashes for many. The logistic curve and the weights of a sample are tools of statistics, and the power model is a rule measured on roads. The impulse and the work come from M1, where the crash pulse first appears in @lab:crash-pulse. The chapter on traffic in Volume B13 uses the reaction time and the gap between cars again, in its models of traffic jams.
+A car, a body and a head are stopped by the same rule. The kinetic energy must be taken away by a force over a distance, so a longer distance means a smaller force. The reaction time and the friction of the road set the distance a car needs to stop. The crumple zone, the belt and the airbag set the distance over which a car and a body stop in a crash. The foam of a helmet sets the distance for a head. In a fall the legs, a mat or a pad of paper tubes set it. The head injury criterion turns the measured pulse into one number for the risk. The last sections leave single crashes for many. The logistic curve and the weights of a sample are tools of statistics, and the power model is a rule measured on roads. The impulse and the work come from M1, where the crash pulse first appears in @lab:crash-pulse. The chapter on traffic in Volume B13 uses the reaction time and the gap between cars again, in its models of traffic jams.

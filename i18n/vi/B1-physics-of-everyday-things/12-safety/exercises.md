@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/12-safety/exercises.md
-source_hash: "0a6f5747"
+source_hash: "fa8f383a"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Một người nhảy dù nặng $\qty{80}{kg}$ tiếp đất với tốc độ 
 :::
 
 ::: exercise exr:saf-egg-pads (Ba mặt đỡ cho quả trứng) {level=3 kind=data}
-Dùng các số đo mô phỏng của @tbl:saf-lab-egg, với quả trứng có trọng lượng $\qty{0.588}{N}$. (a) Tấm bìa cho lực trung bình $\qty{16.9}{N}$ và bị nén hết ở $\qty{12}{mm}$. Tìm độ cao lớn nhất mà tấm bìa còn đỡ được, rồi so sánh với bảng. (b) Ở lần thả từ $\qty{1.00}{m}$, các ống hút bị nén $\qty{34}{mm}$. Tìm năng lượng quả trứng mang tới mặt đỡ, và năng lượng mà mặt đỡ có thể hấp thụ với lực $\qty{18.1}{N}$ trên quãng nén $\qty{40}{mm}$ của nó. (c) Ở $\qty{1.50}{m}$, chiếc đệm cho lực trung bình nhỏ hơn các ống hút. Hãy giải thích vì sao nó vẫn không phải là mặt đỡ êm hơn cho quả trứng.
+Dùng các số đo mô phỏng của @tbl:saf-lab-egg, với quả trứng có trọng lượng $\qty{0.588}{N}$. (a) Tấm giấy gấp cho lực trung bình $\qty{16.9}{N}$ và bị nén hết ở $\qty{12}{mm}$. Tìm độ cao lớn nhất mà tấm giấy gấp còn đỡ được, rồi so sánh với bảng. (b) Ở lần thả từ $\qty{1.00}{m}$, hai ống giấy bị nén $\qty{34}{mm}$. Tìm năng lượng quả trứng mang tới mặt đỡ, và năng lượng mà mặt đỡ có thể hấp thụ với lực $\qty{18.1}{N}$ trên quãng nén $\qty{40}{mm}$ của nó. (c) Ở $\qty{1.50}{m}$, chiếc đệm cho lực trung bình nhỏ hơn hai ống giấy. Hãy giải thích vì sao nó vẫn không phải là mặt đỡ êm hơn cho quả trứng.
 :::
 
 ## Tốc độ và nguy cơ

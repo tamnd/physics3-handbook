@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/12-safety/notes.md
-source_hash: "b7e6322f"
+source_hash: "a0cd626c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,7 @@ reviewed_by: ""
 - **Xốp của mũ bảo hiểm.** Mills và Gilchrist nghiên cứu cách lớp xốp của mũ bảo hiểm xe đạp bị nén bẹp, và nó phải dày bao nhiêu [@mills2003].
 - **Mũ bảo hiểm có tác dụng không?** Bài tổng quan Cochrane của Liu và các cộng sự gộp các nghiên cứu về mũ bảo hiểm xe máy và tai nạn [@liu2008].
 - **Mặt nền sân chơi.** EN 1177 mô tả phép thử thả một đầu giả xuống mặt nền dưới các thiết bị vui chơi. Nó định nghĩa độ cao rơi tới hạn [@en1177].
+- **Ống bị nén.** Alexander tìm ra lực làm một ống kim loại thành mỏng gập lại thành từng vòng khi bị nén dọc trục. Quy tắc của ông cho lực gần đúng của các tấm đệm trong bài thực hành với quả trứng [@alexander1960].
 - **Đường cong nguy cơ.** Richards đưa ra các đường khớp có trọng số của ba mẫu cùng với khoảng tin cậy của chúng, và giải thích từng bước cách gán trọng số [@richards2010]. Bộ dữ liệu `pedestrian-risk` chứa các số liệu của @fig:saf-risk. Rosén và Sander khớp mẫu của Đức [@rosen2009].
 - **Mô hình lũy thừa.** Elvik mô tả 115 nghiên cứu, phép khớp và giới hạn của quy tắc [@elvik2009].
 
@@ -55,7 +56,7 @@ reviewed_by: ""
 - **Mũ bảo hiểm.** Cả mũ bảo hiểm xe đạp và mũ bảo hiểm xe máy đều có một lớp vỏ cứng bọc ngoài một lớp lót xốp bị nén bẹp được, và được thử bằng cách thả xuống đe.
 - **Sân chơi.** Mặt nền dưới xích đu và khung leo trèo được chọn theo độ cao rơi tới hạn của nó, đo bằng các phép thử thả đầu giả [@en1177].
 - **Chính sách giao thông.** Các cơ quan quản lí đường bộ dùng mô hình lũy thừa để ước lượng số người được cứu khi hạ tốc độ tối đa hay đặt camera bắn tốc độ.
-- **Đóng gói.** Xốp và bìa gấp quanh một món hàng kéo dài quãng dừng của nó khi kiện hàng rơi, như các ống hút trong bài thực hành với quả trứng.
+- **Đóng gói.** Xốp và bìa gấp quanh một món hàng kéo dài quãng dừng của nó khi kiện hàng rơi, như các ống giấy trong bài thực hành với quả trứng.
 
 ## Thảo luận
 
@@ -71,4 +72,4 @@ reviewed_by: ""
 
 ## Đi tiếp đến đâu
 
-Một chiếc xe, một cơ thể và một cái đầu đều được dừng lại theo cùng một quy tắc. Động năng phải được lấy đi bởi một lực trên một quãng đường, nên quãng đường dài hơn thì lực nhỏ hơn. Thời gian phản ứng và ma sát của mặt đường quyết định quãng đường mà xe cần để dừng. Vùng biến dạng, dây an toàn và túi khí quyết định quãng đường mà xe và cơ thể dừng lại trong một vụ va chạm. Lớp xốp của mũ bảo hiểm quyết định quãng đường cho cái đầu. Khi ngã, đôi chân, tấm thảm hay một mặt đỡ bằng ống hút quyết định quãng đường ấy. Chỉ số chấn thương đầu biến xung đo được thành một con số cho nguy cơ. Các mục cuối rời từng vụ va chạm riêng lẻ để xét nhiều vụ cùng lúc. Đường cong logistic và trọng số của một mẫu là công cụ của thống kê, còn mô hình lũy thừa là một quy tắc đo được trên đường. Xung lượng và công đến từ M1, nơi xung va chạm xuất hiện lần đầu ở @lab:crash-pulse. Chương về giao thông trong Tập B13 lại dùng thời gian phản ứng và khoảng cách giữa các xe, trong các mô hình tắc đường của nó.
+Một chiếc xe, một cơ thể và một cái đầu đều được dừng lại theo cùng một quy tắc. Động năng phải được lấy đi bởi một lực trên một quãng đường, nên quãng đường dài hơn thì lực nhỏ hơn. Thời gian phản ứng và ma sát của mặt đường quyết định quãng đường mà xe cần để dừng. Vùng biến dạng, dây an toàn và túi khí quyết định quãng đường mà xe và cơ thể dừng lại trong một vụ va chạm. Lớp xốp của mũ bảo hiểm quyết định quãng đường cho cái đầu. Khi ngã, đôi chân, tấm thảm hay một tấm đệm ống giấy quyết định quãng đường ấy. Chỉ số chấn thương đầu biến xung đo được thành một con số cho nguy cơ. Các mục cuối rời từng vụ va chạm riêng lẻ để xét nhiều vụ cùng lúc. Đường cong logistic và trọng số của một mẫu là công cụ của thống kê, còn mô hình lũy thừa là một quy tắc đo được trên đường. Xung lượng và công đến từ M1, nơi xung va chạm xuất hiện lần đầu ở @lab:crash-pulse. Chương về giao thông trong Tập B13 lại dùng thời gian phản ứng và khoảng cách giữa các xe, trong các mô hình tắc đường của nó.
