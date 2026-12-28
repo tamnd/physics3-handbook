@@ -22,7 +22,7 @@ A mirror for neutrons uses the step of @sec:tnl-step. For a slow neutron a piece
 
 ## Other books
 
-Griffiths and Schroeter treat the well in their second chapter, after the simpler case of the thin sheet of @exr:tnl-sheet, and leave the barrier to an exercise [@griffiths2018]. Shankar follows a packet through a step, and he shows with care why the currents of plane waves give the right answer for it [@shankar1994]. Landau and Lifshitz solve the smooth step of @fig:tnl-smooth and some other shapes that have exact solutions [@landau1977].
+Griffiths and Schroeter treat the thin sheet of @exr:tnl-sheet and then the well in their second chapter [@griffiths2018]. They leave the barrier to an exercise. Shankar follows a packet through a step, and he shows with care why the currents of plane waves give the right answer for it [@shankar1994]. Landau and Lifshitz solve the smooth step of @fig:tnl-smooth and some other shapes that have exact solutions [@landau1977].
 
 ## Talk about it
 
@@ -35,9 +35,3 @@ Griffiths and Schroeter treat the well in their second chapter, after the simple
 ## Where it goes
 
 The barriers of this part were boxes with flat tops. The second part of the chapter turns to hills of any shape, and to the nucleus. Chapter 4 leaves the open line again and puts the particle into the potential of a spring.
-
-**Math 3.0 links.** Systems of linear equations (math3:A1); complex numbers and hyperbolic functions (math3:N1).
-
-**Concepts homed.** `transmission-probability` (section 1), `resonant-tunnelling` (section 4), `ramsauer-townsend-effect` (section 4).
-
-**Terms that Q1 and M2 already define.** Tunnelling, alpha decay, half-life (Q1); reflection and transmission coefficients (M2).
