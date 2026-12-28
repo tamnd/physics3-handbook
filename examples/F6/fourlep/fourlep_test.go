@@ -179,6 +179,21 @@ func TestCMS(t *testing.T) {
 
 // endregion
 
+// A file without one of the columns is an error, not a wrong number.
+func TestMissingColumn(t *testing.T) {
+	b, err := os.ReadFile(events)
+	if err != nil {
+		t.Fatal(err)
+	}
+	path := t.TempDir() + "/bad.csv"
+	if err := os.WriteFile(path, []byte(strings.Replace(string(b), ",E3,", ",X3,", 1)), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := Read(path); err == nil || !strings.Contains(err.Error(), "no column E3") {
+		t.Errorf("Read of a file without E3: %v, want an error that names the column", err)
+	}
+}
+
 // The event of the worked example: four muons of 2012 with the mass
 // 125.34 GeV, and the mass of each muon by itself, which is near zero.
 func TestOneEvent(t *testing.T) {

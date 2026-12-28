@@ -1,7 +1,7 @@
 ---
 title: Những đại lượng tính từ dữ liệu
 source: content/F6-data-analysis-for-physicists/01-probability-for-data/05-prb-transform.md
-source_hash: "3676620b"
+source_hash: "59833025"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Sự kiện 1203594102 của lượt chạy 199319, ghi năm 2012, có bốn muo
 
 *Giải.* Bốn năng lượng cộng lại được 141,85 GeV. Các động lượng cộng lại được $(-12.01, 15.87, -63.36)$ GeV. Bình phương của tổng năng lượng là $141.85^2 = 20\,121$. Bình phương của tổng động lượng là $12.01^2 + 15.87^2 + 63.36^2 = 4410$. Theo @eq:prb-mass, $m_{4\ell} = \sqrt{20\,121 - 4410} = \sqrt{15\,711} = 125.34$ GeV.
 
-*Kiểm tra.* Các tệp in 125,34 GeV cho sự kiện này ở cột `M`. Tổng động lượng 66,4 GeV khác không: hạt đã phân rã đang chuyển động dọc theo chùm tia.
+*Kiểm tra.* Các tệp in 125,34 GeV cho sự kiện này ở cột `M`. Tổng động lượng 66,4 GeV khác không: hạt đã phân rã đang chuyển động, chủ yếu dọc theo chùm tia.
 :::
 
 ::: figure fig:prb-four-momenta {fig=f6-01-four-momenta width=0.6}

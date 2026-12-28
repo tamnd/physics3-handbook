@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: các sự kiện bốn lepton"
 source: content/F6-data-analysis-for-physicists/01-probability-for-data/06-prb-cms-lab.md
-source_hash: "fcfca58d"
+source_hash: "ed0d94af"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -48,7 +48,14 @@ func Read(path string) ([]Event, error) {
     var evs []Event
     for _, r := range rows[1:] {
         num := func(name string) float64 {
-            v, e := strconv.ParseFloat(r[col[name]], 64)
+            i, ok := col[name]
+            if !ok {
+                if err == nil {
+                    err = fmt.Errorf("%s: no column %s", path, name)
+                }
+                return 0
+            }
+            v, e := strconv.ParseFloat(r[i], 64)
             if e != nil && err == nil {
                 err = fmt.Errorf("%s: column %s: %w", path, name, e)
             }
@@ -68,7 +75,7 @@ func Read(path string) ([]Event, error) {
 }
 ```
 
-Một lỗi ở bất kì con số nào cũng dừng việc đọc, với tên tệp và tên cột trong thông báo. Nếu không kiểm tra dòng tiêu đề, một tệp thiếu cột sẽ cho các số 0, mà số 0 thì không báo lỗi. Phép kiểm thử ở bước 4 của bạn bắt được điều đó.
+Một lỗi ở bất kì con số nào cũng dừng việc đọc, với tên tệp và tên cột trong thông báo. Thiếu một cột cũng vậy. Nếu không có bước kiểm tra ấy, map sẽ trả về vị trí 0, và chương trình đọc cột đầu tiên thay cho cột bị thiếu mà không báo lỗi nào.
 
 Biểu đồ tần số và các số đếm chỉ cần vài dòng mỗi thứ:
 

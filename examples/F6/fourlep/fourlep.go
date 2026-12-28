@@ -115,7 +115,14 @@ func Read(path string) ([]Event, error) {
 	var evs []Event
 	for _, r := range rows[1:] {
 		num := func(name string) float64 {
-			v, e := strconv.ParseFloat(r[col[name]], 64)
+			i, ok := col[name]
+			if !ok {
+				if err == nil {
+					err = fmt.Errorf("%s: no column %s", path, name)
+				}
+				return 0
+			}
+			v, e := strconv.ParseFloat(r[i], 64)
 			if e != nil && err == nil {
 				err = fmt.Errorf("%s: column %s: %w", path, name, e)
 			}

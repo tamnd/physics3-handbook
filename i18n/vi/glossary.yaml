@@ -6075,6 +6075,11 @@ entries:
     home: M3
     source: university textbooks
     note: a point where true paths from the same start meet again
+  - en: equivalent Lagrangians
+    vi: hàm Lagrange tương đương
+    home: M3
+    source: university textbooks
+    note: two Lagrangians that differ by the time derivative of a function of the coordinates and time
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6312,6 +6317,21 @@ entries:
     home: Q2
     source: university textbooks
     note: a crystal layer so thin that the electrons in it have separate energies across the layer
+  - en: transmission probability
+    vi: xác suất truyền qua
+    home: Q2
+    source: university textbooks
+    note: the part of a steady beam that goes on at a step or a barrier, as a ratio of currents
+  - en: resonant tunnelling
+    vi: hiệu ứng đường hầm cộng hưởng
+    home: Q2
+    source: university textbooks
+    note: tunnelling through two barriers at the energy of a level between them, where all particles can pass
+  - en: Ramsauer-Townsend effect
+    vi: hiệu ứng Ramsauer-Townsend
+    home: Q2
+    source: university textbooks
+    note: slow electrons of certain energies pass atoms of argon or xenon almost without scattering
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

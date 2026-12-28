@@ -1,7 +1,7 @@
 ---
 title: Nhiễu Gauss và đuôi dày
 source: content/F6-data-analysis-for-physicists/01-probability-for-data/04-prb-gaussian.md
-source_hash: "ae37e030"
+source_hash: "127404a9"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -78,10 +78,10 @@ Nếu nhiễu là Gauss, số mẫu nằm ngoài $\pm k$ độ lệch chuẩn ph
 | 7 | 3 | $4.3 \times 10^{-5}$ |
 | 8 | 3 | $2.1 \times 10^{-8}$ |
 
-Tới 3 độ lệch chuẩn, các số đếm khớp với phân bố Gauss trong phạm vi 0,7 phần trăm. Tại 4, số mẫu nhiều hơn 8 phần trăm. 9 mẫu ngoài 5 khớp với con số 9,58 mà đuôi $5.7 \times 10^{-7}$ của @sec:dis-gaussian dự đoán. Rồi quy tắc gãy. Ba mẫu nằm ngoài 8, nơi phân bố Gauss chỉ cho một mẫu như thế trong 50 triệu lần chạy 4080 giây.
+Tới 3 độ lệch chuẩn, các số đếm khớp với phân bố Gauss trong phạm vi 0,7 phần trăm. Tại 4, số mẫu nhiều hơn 8 phần trăm. Ngoài 5, đuôi $5.7 \times 10^{-7}$ của @sec:dis-gaussian dự đoán 9,58 mẫu, và có 9 mẫu. Ba trong 9 mẫu ấy nằm ngoài 8, cách xa các mẫu còn lại. Sáu mẫu kia vẫn hợp với phân bố Gauss: giá trị trung bình 9,58 cho từ 6 mẫu trở xuống khoảng một lần trong sáu. Ba mẫu này thì không. Ngoài 8, phân bố Gauss chỉ cho một mẫu như thế trong 50 triệu lần chạy 4080 giây.
 
 ::: figure fig:prb-ligo-noise {fig=f6-01-ligo-noise width=1}
-Biến dạng đã làm trắng của LIGO Hanford quanh GW150914, 4080 giây với 4096 mẫu mỗi giây, tính theo đơn vị độ lệch chuẩn bền vững của nó. (a) Số mẫu trong các khoảng rộng 0,25 theo $z$, trên trục logarit, cùng với phân bố Gauss có cùng số mẫu vẽ bằng đường cong. Các chấm bám theo đường cong qua bảy bậc lũy thừa của mười. Ba mẫu gần $-8$, $-10$ và $-12$ nằm xa hẳn đường cong. (b) Giá trị $|z|$ lớn nhất trong mỗi đoạn 8 giây. Nó dao động giữa 4 và 5,5, với một lần nhảy lên 11,7 tại giây thứ 2308, 261 giây sau GW150914.
+Biến dạng đã làm trắng của LIGO Hanford quanh GW150914, 4080 giây với 4096 mẫu mỗi giây, tính theo đơn vị độ lệch chuẩn bền vững của nó. (a) Số mẫu trong các khoảng rộng 0,25 theo $z$, trên trục logarit, cùng với phân bố Gauss có cùng số mẫu vẽ bằng đường cong. Các chấm bám theo đường cong qua bảy bậc lũy thừa của mười. Ba mẫu gần $-8$, $-10$ và $-12$ nằm xa hẳn đường cong. (b) Giá trị $|z|$ lớn nhất trong mỗi đoạn 8 giây. Nó dao động trong khoảng từ 3,7 đến 5,5, với một lần nhảy lên 11,7 tại giây thứ 2308, 261 giây sau GW150914.
 :::
 
 @fig:prb-ligo-noise cho thấy ba mẫu ấy đến từ đâu. Cả ba nằm trong cùng một giây, giây thứ 2308 của tệp: $-11.7$, $-10.1$ và $-8.1$. Đó là một nhiễu đột biến, một loạt nhiễu ngắn đến từ dụng cụ hay môi trường quanh nó. Phân bố Gauss chỉ đặt $1.4 \times 10^{-31}$ diện tích của nó ngoài 11,7 độ lệch chuẩn. Các máy dò này có nhiều loại nhiễu đột biến đã biết, và mọi cuộc tìm kiếm đều phải sống chung với chúng.
@@ -92,7 +92,7 @@ Một nhiễu đột biến có thể giả dạng tín hiệu, nên đuôi củ
 
 ## Khi nào nó thất bại
 
-@eq:prb-gauss-tail tốt ở gần tâm và kém ở đuôi, và sai số tăng theo khoảng cách tới giá trị trung bình. Với một số đếm nhỏ, hãy dùng đuôi Poisson, như gói vẫn làm. Ngay cả khi $\mu = 1000$, đuôi Gauss ở 3,8 độ lệch chuẩn vẫn sai 31 phần trăm.
+@eq:prb-gauss-tail tốt ở gần tâm và kém ở đuôi, và sai số tăng theo khoảng cách tới giá trị trung bình. Với một số đếm nhỏ, hãy dùng đuôi Poisson, như gói vẫn làm. Ngay cả khi $\mu = 1000$, đuôi Poisson ở 3,8 độ lệch chuẩn vẫn lớn hơn đuôi Gauss 31 phần trăm.
 
 Bảng nhiễu cũng cần thận trọng. Các mẫu liền nhau không độc lập, vì dải từ 20 đến 1000 Hz buộc mỗi mẫu với vài mẫu kế tiếp. Vì vậy các số đếm trong bảng dao động nhiều hơn số đếm Poisson. Điều đó không cứu được phân bố Gauss. Ngoài 7 độ lệch chuẩn, nó chỉ cho phép $4.3 \times 10^{-5}$ mẫu, còn một nhiễu đột biến đã cho 3. Đuôi dày đến từ những nguyên nhân hiếm mà phân bố Gauss không hề biết, các sai lầm thô của @sec:dis-gaussian. Một mức ý nghĩa tính bằng sigma, đọc từ bảng Gauss, là một khẳng định về đuôi của nhiễu. Nó phải được kiểm tra trên chính nhiễu.
 

@@ -44,7 +44,14 @@ func Read(path string) ([]Event, error) {
     var evs []Event
     for _, r := range rows[1:] {
         num := func(name string) float64 {
-            v, e := strconv.ParseFloat(r[col[name]], 64)
+            i, ok := col[name]
+            if !ok {
+                if err == nil {
+                    err = fmt.Errorf("%s: no column %s", path, name)
+                }
+                return 0
+            }
+            v, e := strconv.ParseFloat(r[i], 64)
             if e != nil && err == nil {
                 err = fmt.Errorf("%s: column %s: %w", path, name, e)
             }
@@ -64,7 +71,7 @@ func Read(path string) ([]Event, error) {
 }
 ```
 
-An error in any number stops the reading, with the file and the column in the message. A file with a missing column would give zeros without the check of the header, and zeros give no error. Your test of step 4 catches that.
+An error in any number stops the reading, with the file and the column in the message. So does a missing column. Without that check the map would give the place 0, and the program would read the first column in its stead without any error.
 
 The histogram and the counts take a few lines each:
 

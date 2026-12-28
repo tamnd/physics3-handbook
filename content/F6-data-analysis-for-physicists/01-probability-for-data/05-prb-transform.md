@@ -17,7 +17,7 @@ Event 1203594102 of run 199319, recorded in 2012, has four muons. What is their 
 
 *Solve.* The four energies add up to 141.85 GeV. The momenta add up to $(-12.01, 15.87, -63.36)$ GeV. The square of the total energy is $141.85^2 = 20\,121$. The square of the total momentum is $12.01^2 + 15.87^2 + 63.36^2 = 4410$. By @eq:prb-mass, $m_{4\ell} = \sqrt{20\,121 - 4410} = \sqrt{15\,711} = 125.34$ GeV.
 
-*Check.* The files print 125.34 GeV for this event in the column `M`. The total momentum of 66.4 GeV is not zero: whatever decayed was moving along the beam.
+*Check.* The files print 125.34 GeV for this event in the column `M`. The total momentum of 66.4 GeV is not zero: whatever decayed was moving, mostly along the beam.
 :::
 
 ::: figure fig:prb-four-momenta {fig=f6-01-four-momenta width=0.6}

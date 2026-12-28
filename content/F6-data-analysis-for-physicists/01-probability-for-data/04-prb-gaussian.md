@@ -74,10 +74,10 @@ If the noise is Gaussian, the samples beyond $\pm k$ standard deviations should 
 | 7 | 3 | $4.3 \times 10^{-5}$ |
 | 8 | 3 | $2.1 \times 10^{-8}$ |
 
-Out to 3 standard deviations the counts agree with the Gaussian within 0.7 percent. At 4 there are 8 percent too many. The 9 samples beyond 5 match the 9.58 that the tail $5.7 \times 10^{-7}$ of @sec:dis-gaussian predicts. Then the rule breaks. Three samples lie beyond 8, where a Gaussian would give one such sample in 50 million runs of 4080 seconds.
+Out to 3 standard deviations the counts agree with the Gaussian within 0.7 percent. At 4 there are 8 percent too many. Beyond 5 the tail $5.7 \times 10^{-7}$ of @sec:dis-gaussian predicts 9.58 samples, and there are 9. Three of those 9 lie beyond 8, far from the rest. The other 6 still agree with the Gaussian: a mean of 9.58 gives 6 or fewer about one time in six. The three do not agree with it. Beyond 8 a Gaussian would give one such sample in 50 million runs of 4080 seconds.
 
 ::: figure fig:prb-ligo-noise {fig=f6-01-ligo-noise width=1}
-The whitened strain of LIGO Hanford around GW150914, 4080 seconds at 4096 samples a second, in units of its robust standard deviation. (a) The number of samples in bins of 0.25 against $z$, on a logarithmic axis, with the Gaussian of the same number of samples as a curve. The dots follow the curve over seven powers of ten. Three samples near $-8$, $-10$ and $-12$ lie far off it. (b) The largest $|z|$ in each stretch of 8 seconds. It wavers between 4 and 5.5, with one jump to 11.7 at 2308 seconds, 261 seconds after GW150914.
+The whitened strain of LIGO Hanford around GW150914, 4080 seconds at 4096 samples a second, in units of its robust standard deviation. (a) The number of samples in bins of 0.25 against $z$, on a logarithmic axis, with the Gaussian of the same number of samples as a curve. The dots follow the curve over seven powers of ten. Three samples near $-8$, $-10$ and $-12$ lie far off it. (b) The largest $|z|$ in each stretch of 8 seconds. It wavers between about 3.7 and 5.5, with one jump to 11.7 at 2308 seconds, 261 seconds after GW150914.
 :::
 
 @fig:prb-ligo-noise shows where the three come from. All three lie in the same second, 2308 seconds into the file: $-11.7$, $-10.1$ and $-8.1$. It is a glitch, a short burst of noise from the instrument or its surroundings. A Gaussian puts $1.4 \times 10^{-31}$ of its area beyond 11.7 standard deviations. Glitches of many kinds are known in these detectors, and every search must live with them.
@@ -88,7 +88,7 @@ A glitch can mimic a signal, so the tail of the noise must be measured, not assu
 
 ## Where it fails
 
-@eq:prb-gauss-tail is good near the centre and poor in the tail, and the error grows with the distance from the mean. For a small count use the Poisson tail, as the package does. Even at $\mu = 1000$ the Gaussian tail 3.8 standard deviations out is wrong by 31 percent.
+@eq:prb-gauss-tail is good near the centre and poor in the tail, and the error grows with the distance from the mean. For a small count use the Poisson tail, as the package does. Even at $\mu = 1000$ the Poisson tail 3.8 standard deviations out is 31 percent larger than the Gaussian one.
 
 The table of the noise needs care too. Neighbouring samples are not independent, since the band from 20 to 1000 Hz ties each to the next few. So the counts in the table scatter more than Poisson counts would. That does not save the Gaussian. Beyond 7 standard deviations it allows $4.3 \times 10^{-5}$ samples, and one glitch gave 3. Heavy tails come from rare causes that the Gaussian knows nothing of, the blunders of @sec:dis-gaussian. A significance in sigma, read from a Gaussian table, is a claim about the tail of the noise. It must be checked on the noise.
 
