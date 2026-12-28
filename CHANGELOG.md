@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F5 chapter 4, "Derivatives and interpolation", part 1 (en, vi): Bolt's splits in Berlin 2009 as the problem, forward, backward and central differences with their Taylor errors and conditions, the covariance of the forward and backward speeds at 50 m, round-off and the best step, and Richardson extrapolation with its error estimate; 7 problems with answers and solutions, 4 figures, the moving figure `drv-best-step`, and Go code in `examples/F5/diff`. Part of #60 (#964).
+
 ## [0.1.27] - 2026-12-28
 
 ### Added
