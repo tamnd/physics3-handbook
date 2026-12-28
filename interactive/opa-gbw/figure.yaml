@@ -1,0 +1,92 @@
+# E2, chapter 5, fig:opa-gbw. The open-loop gain of an op-amp with one pole, A_0 = 10^5.6 = 398 107 and f_a =
+# f_GBW/A_0, and the closed loop G = A/(1 + A beta_f) of eq:opa-loop, as figs/E2/e2-05-gbw.py. The reader sets the
+# ideal gain g = 1/beta_f by its power of ten lgg, the gain-bandwidth product gbw in MHz, and the frequency f by its
+# power of ten lgf. The start values, g = 100, 1 MHz and 10^4.3 Hz = 19.95 kHz, are near those of ex:opa-gbw: the
+# corner at 10 kHz and |G| = 44.8 (the text has 44.7 at 20 kHz exactly).
+inputs:
+  - key: lgg
+    label:
+      en: "Ideal gain, 1/<var>β</var><sub>f</sub>, as a power of ten (2 is 100)"
+      vi: "Hệ số khuếch đại lí tưởng, 1/<var>β</var><sub>f</sub>, theo luỹ thừa của mười (2 là 100)"
+    min: 0
+    max: 3
+    step: 0.05
+    start: 2
+  - key: gbw
+    label:
+      en: "Gain-bandwidth product, <var>f</var><sub>GBW</sub> (MHz): 1 for the MCP6002, 8 for the OPA2134"
+      vi: "Tích hệ số khuếch đại và dải thông, <var>f</var><sub>GBW</sub> (MHz): 1 với MCP6002, 8 với OPA2134"
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 1
+  - key: lgf
+    label:
+      en: "Frequency, <var>f</var>, as a power of ten (4.3 is 20 kHz)"
+      vi: "Tần số, <var>f</var>, theo luỹ thừa của mười (4,3 là 20 kHz)"
+    min: 0
+    max: 7
+    step: 0.05
+    start: 4.3
+readout:
+  - key: fc
+    label:
+      en: "Corner of the closed loop, <var>f</var><sub>c</sub>"
+      vi: "Tần số gãy của vòng kín, <var>f</var><sub>c</sub>"
+    unit: "kHz"
+    digits: 2
+  - key: fk
+    label:
+      en: "Frequency, <var>f</var>"
+      vi: "Tần số, <var>f</var>"
+    unit: "kHz"
+    digits: 2
+  - key: Gf
+    label:
+      en: "Closed-loop gain at <var>f</var>, |<var>G</var>|"
+      vi: "Hệ số khuếch đại vòng kín ở <var>f</var>, |<var>G</var>|"
+    digits: 2
+  - key: pct
+    label:
+      en: "As a share of the ideal gain"
+      vi: "So với hệ số khuếch đại lí tưởng"
+    unit: "%"
+    digits: 1
+say:
+  flat:
+    en: "{fk} kHz is far below the corner, {fc} kHz. The gain is {Gf}, {pct} % of the ideal: the loop still has gain to spare."
+    vi: "{fk} kHz thấp hơn nhiều so với tần số gãy {fc} kHz. Hệ số khuếch đại là {Gf}, bằng {pct} % giá trị lí tưởng: vòng vẫn còn dư hệ số khuếch đại."
+  corner:
+    en: "{fk} kHz is not far from the corner, {fc} kHz. The gain is {Gf}, {pct} % of the ideal: the open loop has less gain to spare here."
+    vi: "{fk} kHz không xa tần số gãy {fc} kHz. Hệ số khuếch đại là {Gf}, bằng {pct} % giá trị lí tưởng: ở đây vòng hở ít dư hệ số khuếch đại hơn."
+  above:
+    en: "{fk} kHz is far above the corner, {fc} kHz. The gain is {Gf}, {pct} % of the ideal: it follows the falling line of the open loop."
+    vi: "{fk} kHz ở cao hơn nhiều so với tần số gãy {fc} kHz. Hệ số khuếch đại là {Gf}, bằng {pct} % giá trị lí tưởng: nó đi theo đường dốc xuống của vòng hở."
+checks:
+  # the start of ex:opa-gbw: corner 10 kHz, 44.8 at 19.95 kHz
+  - in: {}
+    out: {fc: 10, fk: 19.95262314968879, Gf: 44.803990927864035, pct: 44.803990927864035, say: corner}
+  # at the corner: 70.7, a factor 1/sqrt 2
+  - in: {lgf: 4}
+    out: {fc: 10, fk: 10, Gf: 70.70179781677109, pct: 70.70179781677109, say: corner}
+  # a gain of 10: 9.81 of 10
+  - in: {lgg: 1}
+    out: {fc: 100, fk: 19.95262314968879, Gf: 9.80646232472794, pct: 98.0646232472794, say: corner}
+  # the OPA2134 at a gain of 100: 97.0
+  - in: {gbw: 8}
+    out: {fc: 80, fk: 19.95262314968879, Gf: 97.00481540696475, pct: 97.00481540696475, say: corner}
+  # a follower at 1 MHz
+  - in: {lgg: 0, lgf: 6}
+    out: {fc: 1000, fk: 1000, Gf: 0.7071058931011406, pct: 70.71058931011406, say: corner}
+  # a gain of 1000 at 100 Hz
+  - in: {lgg: 3, lgf: 2}
+    out: {fc: 1, fk: 0.1, Gf: 992.5686252707476, pct: 99.25686252707476, say: flat}
+  # far above the corner
+  - in: {lgf: 6.5}
+    out: {fc: 10, fk: 3162.2776601683795, Gf: 0.3162261840954501, pct: 0.3162261840954501, say: above}
+  # the left end
+  - in: {lgg: 0, gbw: 0.5, lgf: 0}
+    out: {fc: 500, fk: 0.001, Gf: 0.9999974881178781, pct: 99.99974881178781, say: flat}
+  # the right end
+  - in: {lgg: 3, gbw: 10, lgf: 7}
+    out: {fc: 10, fk: 10000, Gf: 0.9999994974853376, pct: 0.09999994974853375, say: above}
