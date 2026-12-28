@@ -6,7 +6,7 @@ The cord of the opening can be built on a table. Two posts, an elastic cord and 
 
 ## What to measure
 
-The tension is the one number that is hard to know beforehand, so the lab measures it with the cord itself. A bag of the weight $F$ at the middle dips the cord by $d = FL/(4F_\mathrm{T})$, by @eq:grn-tent-depth, so
+The tension is the one number that is hard to know beforehand, so the lab measures it with the cord itself (@fig:grn-lab-setup). A bag of the weight $F$ at the middle dips the cord by $d = FL/(4F_\mathrm{T})$, by @eq:grn-tent-depth, so
 $$ F_\mathrm{T} = \frac{FL}{4d} . $$ {#eq:grn-lab-tension}
 With $F_\mathrm{T}$ known, every other dip of the lab is a prediction with no free number in it. The bag then moves to a quarter of the way along, a second bag joins it, and each dip is compared with the tents of @sec:grn-string.
 

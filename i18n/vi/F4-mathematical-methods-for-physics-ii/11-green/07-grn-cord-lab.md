@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: sợi dây dưới các tải"
 source: content/F4-mathematical-methods-for-physics-ii/11-green/07-grn-cord-lab.md
-source_hash: "3144baf0"
+source_hash: "637340f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Sợi dây ở đầu chương có thể dựng ngay trên mặt bàn. Hai cái 
 
 ## Đo cái gì
 
-Lực căng là con số duy nhất khó biết trước, nên thí nghiệm đo nó bằng chính sợi dây. Theo @eq:grn-tent-depth, một túi trọng lượng $F$ ở giữa làm dây võng $d = FL/(4F_\mathrm{T})$, nên
+Lực căng là con số duy nhất khó biết trước, nên thí nghiệm đo nó bằng chính sợi dây (@fig:grn-lab-setup). Theo @eq:grn-tent-depth, một túi trọng lượng $F$ ở giữa làm dây võng $d = FL/(4F_\mathrm{T})$, nên
 $$ F_\mathrm{T} = \frac{FL}{4d} . $$ {#eq:grn-lab-tension}
 Khi đã biết $F_\mathrm{T}$, mọi độ võng khác của thí nghiệm đều là một dự đoán không còn con số nào để chỉnh. Sau đó túi được dời tới một phần tư chiều dài, một túi thứ hai được treo thêm, và mỗi độ võng được so với các hình lều của @sec:grn-string.
 
