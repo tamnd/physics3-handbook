@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.66pt" height="129.4pt" viewBox="0 0 378.66 129.4">
 <!-- figure m3-05-two-body from figs/M3/m3-05-two-body.py, function two_body; fig:orb-two-body -->
-<metadata id="m3-figure">{"name": "m3-05-two-body", "source": "figs/M3/m3-05-two-body.py", "function": "two_body", "labels": ["fig:orb-two-body"], "sha256": "8d7b549eaf720208df72f48ef62c3f1561c99beb08019bbbb58bd501e960c1ff", "alt": "Two panels. (a) An origin, a large dot m1 and a small dot m2. An arrow R goes from the origin to the centre of mass, which lies on the line between the bodies, nearer the large one. An arrow r goes from m1 to m2. (b) A disc for the Sun. A cross just outside its edge on the right marks the barycentre, 1.07 solar radii from the centre. A dashed circle through the Sun's centre round the barycentre is the path of the centre, and an arrow points to Jupiter far away."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-two-body", "source": "figs/M3/m3-05-two-body.py", "function": "two_body", "labels": ["fig:orb-two-body"], "sha256": "56652ac0829b11af5c29a0ecb459cc44da156b3e10f8cf58847ec512e856cf90", "alt": "Two panels. (a) An origin, a large dot m1 and a small dot m2. An arrow R goes from the origin to the centre of mass, which lies on the line between the bodies, nearer the large one. An arrow r goes from m1 to m2. (b) A disc for the Sun. A cross just outside its edge on the right marks the barycentre, 1.07 solar radii from the centre. A dashed circle through the Sun's centre round the barycentre is the path of the centre, and an arrow points to Jupiter far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
