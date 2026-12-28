@@ -39,7 +39,7 @@ ALT = ("A graph with the energy of the decay from 4 to 12 megaelectronvolts and 
 
 @figure("q2-03-opening", size=(FULL, 3.0), alt=ALT)
 def opening(c):
-    g = ph.Frame(c, (4, 12), (-8, 20), box=(0, 0, 9.4, 5.2))
+    g = ph.Frame(c, (4, 12), (-10, 20), box=(0, 0, 9.4, 5.2))
     ticks = [-6, 0, 6, 12, 18]
     g.axes("Q", r"t_{1/2}", "MeV", "s", xticks=[4, 5, 6, 7, 8, 9, 10, 11, 12], yticks=ticks,
            yticklabels=[f"10^{{{t}}}" if t else "1" for t in ticks], over=(0.2, 0.8))
@@ -48,4 +48,4 @@ def opening(c):
             c.point(g(q, math.log10(t)), color="muted", r=1.8)
     for (q, t), name in ((TH, r"^{232}\mathrm{Th}"), (PO, r"^{212}\mathrm{Po}")):
         c.point(g(q, math.log10(t)), color="accent", r=2.8)
-        c.label(g(q, math.log10(t)), name, pos="right" if t > 1 else "below left", gap=6)
+        c.label(g(q, math.log10(t)), name, pos="above right" if t > 1 else "below left", gap=6)

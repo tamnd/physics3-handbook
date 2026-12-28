@@ -19,7 +19,7 @@ ALT = ("Two panels with T from 0 to 1. Panel a: T against the energy from 0 to 1
        "small below 1, 0.23 at 2, and touches 1 at 3.5 and at 8.0 with a shallow dip to 0.94 between them. The "
        "dashed curve stays near zero up to 1.6, then rises steeply and touches 1 at 2.4, 3.5, 5.4 and 8.0, with a "
        "dip to 0.69 after the first of these. Panel b: T against the energy from 0 to 16 electronvolts. It rises "
-       "from zero to 1 at 3.5, dips to 0.85 near 8 and touches 1 again at 14.1.")
+       "from zero to 1 at 3.5, dips to 0.85 near 7.4 and touches 1 again at 14.1.")
 
 
 @figure("q2-03-clear", size=(FULL, 2.4), panels=2, alt=ALT)

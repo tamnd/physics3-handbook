@@ -21,13 +21,13 @@ ALT = ("Two parts, one above the other. Below, the potential energy runs along z
 
 @figure("q2-03-step", size=(FULL, 2.9), alt=ALT)
 def step(c):
-    for x0, x1, y, k, amp, way, name in ((-2.6, -0.3, 3.7, STEP.k, 1, 1, "A"), (-2.6, -0.3, 2.35, STEP.k, B, -1, "B"),
-                                         (0.3, 2.6, 3.7, STEP.out.real, C, 1, "C")):
+    for x0, x1, y, k, amp, way, name in ((-2.7, -0.85, 3.7, STEP.k, 1, 1, "A"), (-2.2, -0.35, 2.35, STEP.k, B, -1, "B"),
+                                         (0.4, 2.3, 3.7, STEP.out.real, C, 1, "C")):
         xs = [x0 + (x1 - x0) * i / 200 for i in range(201)]
         c.path([(S * x, y + 0.5 * amp * math.cos(k * x)) for x in xs], color="accent", width=style.CURVE)
-        tip, tail = (x1, x1 - 0.7) if way > 0 else (x0, x0 + 0.7)
-        c.arrow((S * tail + 0.95 * way, y), (S * tip + 0.6 * way, y), color="ink", width=style.CURVE)
-        c.label((S * x0 - (0.7 if way < 0 else 0.1), y), name, pos="left", gap=5)
+        end = S * (x1 if way > 0 else x0) + 0.2 * way
+        c.arrow((end, y), (end + 0.75 * way, y), color="ink", width=style.CURVE)
+        c.label((S * x0 - (0.95 if way < 0 else 0), y), name, pos="left", gap=5)
     c.region([(0, 0), (S * 2.8, 0), (S * 2.8, 0.8), (0, 0.8)], color="muted", k=0.7)
     c.path([(-S * 2.8, 0), (0, 0), (0, 0.8), (S * 2.8, 0.8)], color="ink", width=style.CURVE)
     c.segment((-S * 2.8, 1.2), (S * 2.8, 1.2), color="muted", width=style.CTRL, dash="dashed")
