@@ -7,6 +7,8 @@ import (
 	"math"
 	"math/rand/v2"
 	"testing"
+
+	"github.com/tamnd/physics3-handbook/examples/F6/likelihood"
 )
 
 const extract = "../../../data/F6/des-sn5yr/extract/hd.csv"
@@ -167,4 +169,127 @@ func TestDES(t *testing.T) {
 	if h.Edge() < 0.1 {
 		t.Errorf("below z = 0.1 the posterior should be wider than q0 in [-1.5, 0.5]: edge %.2g", h.Edge())
 	}
+}
+
+// Integrating q0 out of the grid of TestDES widens the posterior of the offset: the slice at the mode of
+// q0 is narrower by the factor sqrt(1 - r^2) of a Gaussian with the correlation r.
+func TestMarginal(t *testing.T) {
+	sn, err := ReadSN(extract, 0.5)
+	if err != nil {
+		t.Fatal(err)
+	}
+	g := Posterior2(LogLikeSN(sn), 0, 0.064, 128, -0.6, -0.3, 120)
+	d, q := g.MarginalX(), g.MarginalY()
+	sx, sy, r := g.Cov()
+	near(t, "marginal delta", d.Mean(), 0.0317, 0.0002)
+	near(t, "sd delta", d.SD(), sx, 1e-9)
+	near(t, "sd q0", q.SD(), sy, 1e-9)
+	near(t, "median delta", d.Quantile(0.5), 0.0317, 0.0002)
+	_, ay := g.Mode()
+	j := 0
+	for k, y := range g.Y {
+		if y == ay {
+			j = k
+		}
+	}
+	slice := Grid{X: g.X, P: make([]float64, len(g.X)), DX: g.DX}
+	sum := 0.0
+	for i := range g.X {
+		slice.P[i] = g.P[i][j]
+		sum += slice.P[i] * g.DX
+	}
+	for i := range slice.P {
+		slice.P[i] /= sum
+	}
+	near(t, "sd of the slice", slice.SD(), 0.0045, 0.0001)
+	near(t, "slice against sqrt(1 - r^2)", slice.SD(), sx*math.Sqrt(1-r*r), 0.0002)
+}
+
+// The gamma density of shape 13 and rate 1, the posterior of 12 counts with a flat prior: its mean,
+// mode and median differ, its interval of highest density at 68 percent is the likelihood interval of
+// Chapter 2, and its central interval at 95 percent is not the shortest. A signal on a known
+// background of 4.2 with a flat prior on the signal from 0 gives the limits of the text; for 0 counts
+// the limit is ln 20 = 2.996 whatever the background.
+func TestIntervals(t *testing.T) {
+	g := Posterior(PoissonPost(12, FlatPrior), 0, 60, 60000)
+	near(t, "mean", g.Mean(), 13, 1e-4)
+	near(t, "mode", g.Mode(), 12, 1e-3)
+	near(t, "median", g.Quantile(0.5), 12.668, 1e-3)
+	lo, hi := g.HPD(0.68)
+	near(t, "hpd68 lo", lo, 8.86, 0.01)
+	near(t, "hpd68 hi", hi, 15.81, 0.01)
+	lo, hi = g.HPD(0.95)
+	near(t, "hpd95 lo", lo, 6.40, 0.01)
+	near(t, "hpd95 hi", hi, 20.19, 0.01)
+	near(t, "central95 lo", g.Quantile(0.025), 6.92, 0.01)
+	near(t, "central95 hi", g.Quantile(0.975), 20.96, 0.01)
+	signal := func(n int) Grid {
+		return Posterior(func(s float64) float64 { return float64(n)*math.Log(s+4.2) - s }, 0, 60, 60000)
+	}
+	for _, c := range []struct {
+		n  int
+		up float64
+	}{{0, math.Log(20)}, {2, 4.14}, {5, 6.79}, {12, 15.24}} {
+		near(t, "upper limit", signal(c.n).Quantile(0.95), c.up, 0.01)
+	}
+	s := signal(12)
+	lo, hi = s.HPD(0.95)
+	near(t, "signal hpd lo", lo, 2.20, 0.01)
+	near(t, "signal hpd hi", hi, 15.98, 0.01)
+	near(t, "signal mode", s.Mode(), 7.8, 0.001)
+	empty := Posterior(func(s float64) float64 { return -s }, 0, 60, 60000)
+	near(t, "0 counts, no background", empty.Quantile(0.95), math.Log(20), 1e-3)
+}
+
+// The lab: the offset of TestMarginal with the absolute magnitude of SH0ES gives H0 = 71.27 +- 0.93.
+// A Gaussian error propagation gives the same: 70 x 10^((M - M70 - delta)/5), with the two uncertainties
+// added in quadrature and multiplied by ln 10 / 5 times H0.
+func TestHubble(t *testing.T) {
+	sn, err := ReadSN(extract, 0.5)
+	if err != nil {
+		t.Fatal(err)
+	}
+	d := Posterior2(LogLikeSN(sn), 0, 0.064, 128, -0.6, -0.3, 120).MarginalX()
+	h := PostH0(d, MSH0ES, USH0ES, 60, 85, 1000, 200)
+	near(t, "H0", h.Mean(), 71.27, 0.01)
+	near(t, "sd", h.SD(), 0.93, 0.01)
+	near(t, "median", h.Quantile(0.5), 71.26, 0.01)
+	near(t, "propagated H0", H0(d.Mean(), MSH0ES), 71.25, 0.01)
+	near(t, "propagated sd", H0(d.Mean(), MSH0ES)*math.Ln10/5*math.Hypot(d.SD(), USH0ES), 0.93, 0.01)
+	lo, hi := h.HPD(0.95)
+	near(t, "hpd95 lo", lo, 69.45, 0.03)
+	near(t, "hpd95 hi", hi, 73.10, 0.03)
+	near(t, "above SH0ES", 1-h.Below(73.04), 0.029, 0.001)
+	if h.Below(67.4) > 1e-4 {
+		t.Errorf("below Planck: %.2g", h.Below(67.4))
+	}
+}
+
+// The counts of bay-update: 20 draws of a Poisson mean of 6, each by multiplying uniform numbers until the
+// product falls below e^-6. A gamma prior of mean 4 and rate 4 (shape 16) moves to the shape 138 and rate
+// 24 after the 20 counts, the mean 5.75; the grid gives the same.
+func TestUpdateCounts(t *testing.T) {
+	r := rand.New(rand.NewPCG(2026, 4))
+	for i, want := range UpdateCounts {
+		k, p := 0, r.Float64()
+		for p >= math.Exp(-6) {
+			k++
+			p *= r.Float64()
+		}
+		if k != want {
+			t.Fatalf("count %d is %d, want %d", i, k, want)
+		}
+	}
+	a, b := GammaUpdate(16, 4, UpdateCounts)
+	near(t, "shape", a, 138, 0)
+	near(t, "rate", b, 24, 0)
+	g := Posterior(func(mu float64) float64 {
+		s := 15*math.Log(mu) - 4*mu
+		for _, k := range UpdateCounts {
+			s += likelihood.LogPoisson(k, mu)
+		}
+		return s
+	}, 0, 20, 20000)
+	near(t, "grid mean", g.Mean(), a/b, 1e-4)
+	near(t, "grid sd", g.SD(), math.Sqrt(a)/b, 1e-4)
 }
