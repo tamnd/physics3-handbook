@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/10-colour-and-light/solutions.md
-source_hash: "52d1092a"
+source_hash: "27377328"
 translator: agent
 reviewed_by: ""
 ---
@@ -248,7 +248,7 @@ và góc cầu vồng là $\qty{42.3}{°}$. Với màu lam, $\cos^2\theta_\mathr
 $$ D = 180^\circ + 2 \times 59.15^\circ - 4 \times 39.93^\circ = 138.58^\circ , $$
 và góc cầu vồng là $\qty{41.4}{°}$.
 
-(c) Hai dải cách nhau $42{,}3^\circ - 41{,}4^\circ = 0{,}9^\circ$. Mặt Trời làm nhòe mỗi dải trên $\qty{0.5}{°}$, gần bằng một nửa khoảng cách đó, nên vẫn phân biệt được màu đỏ với màu lam, nhưng các mép của chúng bị nhòe.
+(c) Hai dải cách nhau $42{,}3^\circ - 41{,}4^\circ = 0{,}9^\circ$. Mặt Trời làm nhòe mỗi dải trên $\qty{0.5}{°}$, hơn một nửa khoảng cách đó, nên vẫn phân biệt được màu đỏ với màu lam, nhưng các mép của chúng bị nhòe.
 :::
 
 ::: hint exr:col-third-bow

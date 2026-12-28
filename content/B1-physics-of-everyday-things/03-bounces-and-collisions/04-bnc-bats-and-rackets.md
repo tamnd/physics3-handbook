@@ -15,7 +15,7 @@ $$ J_\mathrm{P} = J\left(\frac{m d q}{I_\mathrm{P}} - 1\right) . $$ {#eq:bnc-han
 
 The impulse at the hand is zero at one point:
 $$ q_\mathrm{c} = \frac{I_\mathrm{P}}{m d} . $$ {#eq:bnc-percussion}
-This point is the **centre of percussion** of the rod for that hand position. A ball that hits there makes the rod turn about the hand with no push or pull on the hand. A ball that hits nearer to the hand, $q < q_\mathrm{c}$, gives $J_\mathrm{P}$ opposite to $J$: the hand must hold the handle back. A ball that hits beyond the centre of percussion gives $J_\mathrm{P}$ in the direction of $J$: the handle tries to jump forward out of the hand. @fig:bnc-percussion shows the impulse at the hand against the point of the hit.
+This point is the **centre of percussion** of the rod for that hand position. A ball that hits there makes the rod turn about the hand with no push or pull on the hand. A ball that hits nearer to the hand, $q < q_\mathrm{c}$, gives $J_\mathrm{P}$ opposite to $J$: the hand must hold the handle back. A ball that hits beyond the centre of percussion gives $J_\mathrm{P}$ in the direction of $J$: the handle tries to move backward, and the hand must push it forward. @fig:bnc-percussion shows the impulse at the hand against the point of the hit.
 
 The centre of percussion depends on where the rod is held. If you move your hand, $d$ and $I_\mathrm{P}$ change, and the point moves. The pair of points has a symmetric rule. By @eq:parallel-axis, $I_\mathrm{P} = I_\mathrm{cm} + md^2$, so $q_\mathrm{c} - d = I_\mathrm{cm}/(md)$: the distances of the hand and of the centre of percussion from the centre of mass, on opposite sides of it, multiply to $I_\mathrm{cm}/m$.
 
@@ -32,7 +32,7 @@ $$ q_\mathrm{c} = \frac{\frac13 mL^2}{m\,L/2} = \frac23 L = \qty{0.60}{m} . $$
 :::
 
 ::: figure fig:bnc-percussion {fig=b1-03-percussion width=0.8 interactive=bnc-sweet-spot}
-The impulse at the hand, $J_\mathrm{P}/J$, against the point of the hit, $q/L$, for a uniform rod held at one end, from @eq:bnc-hand-impulse. The line crosses zero at the centre of percussion, $q = 2L/3$. Left of it the hand must hold the rod back; right of it the handle pushes forward against the hand. In the moving figure, sliders set the point of the hit and the place of the hand. The impulse at the hand, the centre of percussion and the vibration of the rod change with them.
+The impulse at the hand, $J_\mathrm{P}/J$, against the point of the hit, $q/L$, for a uniform rod held at one end, from @eq:bnc-hand-impulse. The line crosses zero at the centre of percussion, $q = 2L/3$. Left of it the hand must hold the rod back; right of it the hand must push the rod forward, and the handle pushes back on the hand. In the moving figure, sliders set the point of the hit and the place of the hand. The impulse at the hand, the centre of percussion and the vibration of the rod change with them.
 :::
 
 ## How fast the ball leaves

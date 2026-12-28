@@ -1,7 +1,7 @@
 ---
 title: Nhiệt độ sôi
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/03-bol-boiling-point.md
-source_hash: "714fdd15"
+source_hash: "24ad74fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Hãy tìm nhiệt độ sôi của nước trên đỉnh Phan Xi Păng, nơi kh�
 $$ \frac{1}{T_\mathrm{b}} = \qty{2.68010e-3}{K^{-1}} + \qty{2.0458e-4}{K^{-1}} \times 0.3863 = \qty{2.75913e-3}{K^{-1}} , $$
 nên $T_\mathrm{b} = \qty{362.43}{K} = \qty{89.28}{°C}$.
 
-*Dữ liệu.* Bộ dữ liệu có $\qty{67.898}{kPa}$ ở $\qty{89.131}{°C}$ và $\qty{69.530}{kPa}$ ở $\qty{89.755}{°C}$. Giữa hai hàng, $\ln p_\mathrm{s}$ gần như là một đường thẳng theo $T$. Áp suất $\qty{68.86}{kPa}$ nằm ở phần $\ln(68{,}86/67{,}898)/\ln(69{,}530/67{,}898) = 0{,}590$ của bước, nên $T_\mathrm{b} = 89{,}131 + 0{,}590 \times 0{,}624 = \qty{89.50}{°C}$.
+*Dữ liệu.* Bộ dữ liệu có $\qty{67.898}{kPa}$ ở $\qty{89.131}{°C}$ và $\qty{69.530}{kPa}$ ở $\qty{89.755}{°C}$. Giữa hai hàng, $\ln p_\mathrm{s}$ gần như là một đường thẳng theo $T$. Áp suất $\qty{68.86}{kPa}$ nằm ở phần $\ln(68{,}86/67{,}898)/\ln(69{,}530/67{,}898) = 0{,}592$ của bước, nên $T_\mathrm{b} = 89{,}131 + 0{,}592 \times 0{,}624 = \qty{89.50}{°C}$.
 
 *Kiểm tra.* Phương trình thấp hơn dữ liệu $\qty{0.22}{K}$. Ở $\qty{90}{°C}$, $L_\mathrm{v}$ thật lớn hơn giá trị ở $\qty{100}{°C}$, và @eq:bol-cc bỏ qua điều đó. Nhiệt độ sôi của Chương 6, $\qty{89.5}{°C}$, chính là giá trị này của dữ liệu.
 :::

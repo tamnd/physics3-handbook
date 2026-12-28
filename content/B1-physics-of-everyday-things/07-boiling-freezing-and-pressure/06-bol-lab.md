@@ -29,7 +29,7 @@ Work with an adult in the kitchen. Boiling water and steam burn, so keep the han
 4. The reading falls, often below the freezing point, until the first crystals appear. Then it jumps up and stays flat for a while. Note the flat reading: this is the freezing point.
 5. Repeat for each brine. Last, put the probe straight into the bath, add salt until some stays undissolved, stir, and note the lowest steady reading.
 
-*Analysis, part 1.* For each pressure $p$, find the boiling point $T_\mathrm{b}$ from the data, by @tbl:bol-places or @eq:bol-cc-boiling, and the difference $T - T_\mathrm{b}$. Then plot $\ln p$ against $1/T$. By @eq:bol-cc the points lie on a line with the slope $-L_\mathrm{v}M/R$, so the slope gives $L_\mathrm{v}$.
+*Analysis, part 1.* For each pressure $p$, find the boiling point $T_\mathrm{b}$ in the data set `water-properties`, between two rows as in @ex:bol-fansipan-boiling, and the difference $T - T_\mathrm{b}$. @eq:bol-cc-boiling is not close enough here: on Fansipan it is $\qty{0.22}{K}$ off. Then plot $\ln p$ against $1/T$. By @eq:bol-cc the points lie on a line with the slope $-L_\mathrm{v}M/R$, so the slope gives $L_\mathrm{v}$.
 
 *Analysis, part 2.* For each brine, find $b$ and the freezing point of the model, as in @ex:bol-brine. Compare both with your reading and with the data of @tbl:bol-brine.
 

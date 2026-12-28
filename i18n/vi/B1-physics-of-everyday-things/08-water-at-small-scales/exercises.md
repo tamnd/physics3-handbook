@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/exercises.md
-source_hash: "27359e36"
+source_hash: "aea4e2fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Một con dao phết diện tích $A$ trượt với tốc độ $v$ trên một
 :::
 
 ::: exercise exr:srf-viscosity-data (Nước ấm chảy nhanh hơn) {level=2 kind=data}
-Dùng phần trích `water-surface.csv` của bộ dữ liệu `water-properties` [@lemmon2026]. (a) Đọc độ nhớt và khối lượng riêng của nước ở $\qty{20}{°C}$ và ở $\qty{80}{°C}$. (b) Độ nhớt giảm bao nhiêu lần giữa hai nhiệt độ ấy? (c) Một hạt phù sa thạch anh, khối lượng riêng $\qty{2650}{kg/m^3}$, chìm trong nước theo @eq:srf-terminal. Ở $\qty{80}{°C}$ nó chìm nhanh hơn ở $\qty{20}{°C}$ bao nhiêu lần?
+Tệp trích `water-surface.csv` của bộ dữ liệu `water-properties` [@lemmon2026] cũng cho độ nhớt. (a) Đọc độ nhớt và khối lượng riêng của nước ở $\qty{20}{°C}$ và ở $\qty{80}{°C}$. (b) Độ nhớt giảm bao nhiêu lần giữa hai nhiệt độ ấy? (c) Một hạt phù sa thạch anh, khối lượng riêng $\qty{2650}{kg/m^3}$, chìm trong nước theo @eq:srf-terminal. Ở $\qty{80}{°C}$ nó chìm nhanh hơn ở $\qty{20}{°C}$ bao nhiêu lần?
 :::
 
 ::: exercise exr:srf-fog-fall (Một giọt nước trong đám mây) {level=1 kind=computation}

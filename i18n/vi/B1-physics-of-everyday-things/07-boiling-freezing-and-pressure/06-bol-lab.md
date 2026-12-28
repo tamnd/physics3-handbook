@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: sôi và đông đặc ở nhà"
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/06-bol-lab.md
-source_hash: "038b492d"
+source_hash: "7cc61258"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Làm cùng một người lớn trong bếp. Nước sôi và hơi nước gây 
 4. Số đọc giảm xuống, thường xuống dưới điểm đông đặc, cho tới khi các tinh thể đầu tiên xuất hiện. Rồi nó nhảy lên và đứng yên một lúc. Ghi lại số đọc đứng yên ấy: đó là điểm đông đặc.
 5. Lặp lại với mỗi dung dịch. Cuối cùng, cắm que đo thẳng vào bể, thêm muối tới khi có muối không tan hết, khuấy, và ghi lại số đọc ổn định thấp nhất.
 
-*Phân tích, phần 1.* Với mỗi áp suất $p$, tìm nhiệt độ sôi $T_\mathrm{b}$ từ dữ liệu, bằng @tbl:bol-places hoặc @eq:bol-cc-boiling, và hiệu $T - T_\mathrm{b}$. Rồi vẽ $\ln p$ theo $1/T$. Theo @eq:bol-cc, các điểm nằm trên một đường thẳng có độ dốc $-L_\mathrm{v}M/R$, nên độ dốc cho $L_\mathrm{v}$.
+*Phân tích, phần 1.* Với mỗi áp suất $p$, tìm nhiệt độ sôi $T_\mathrm{b}$ trong bộ dữ liệu `water-properties`, giữa hai hàng như trong @ex:bol-fansipan-boiling, và hiệu $T - T_\mathrm{b}$. @eq:bol-cc-boiling không đủ chính xác ở đây: trên Fansipan nó lệch $\qty{0.22}{K}$. Rồi vẽ $\ln p$ theo $1/T$. Theo @eq:bol-cc, các điểm nằm trên một đường thẳng có độ dốc $-L_\mathrm{v}M/R$, nên độ dốc cho $L_\mathrm{v}$.
 
 *Phân tích, phần 2.* Với mỗi dung dịch nước muối, tìm $b$ và điểm đông đặc theo mô hình, như ở @ex:bol-brine. So cả hai với số đọc của bạn và với dữ liệu của @tbl:bol-brine.
 

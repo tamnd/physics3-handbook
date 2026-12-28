@@ -1,7 +1,7 @@
 ---
 title: Gậy và vợt
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/04-bnc-bats-and-rackets.md
-source_hash: "b83f1db3"
+source_hash: "d0fa9448"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ J_\mathrm{P} = J\left(\frac{m d q}{I_\mathrm{P}} - 1\right) . $$ {#eq:bnc-han
 
 Xung lượng tại bàn tay bằng không tại một điểm:
 $$ q_\mathrm{c} = \frac{I_\mathrm{P}}{m d} . $$ {#eq:bnc-percussion}
-Điểm này là **tâm va chạm** của thanh đối với vị trí cầm đó. Một quả bóng đập vào đó làm thanh quay quanh bàn tay mà không đẩy hay kéo bàn tay. Một quả bóng đập gần bàn tay hơn, $q < q_\mathrm{c}$, cho $J_\mathrm{P}$ ngược chiều với $J$: bàn tay phải giữ cán lại. Một quả bóng đập xa hơn tâm va chạm cho $J_\mathrm{P}$ cùng chiều với $J$: cán có xu hướng bật về phía trước ra khỏi bàn tay. @fig:bnc-percussion cho thấy xung lượng tại bàn tay theo điểm đánh.
+Điểm này là **tâm va chạm** của thanh đối với vị trí cầm đó. Một quả bóng đập vào đó làm thanh quay quanh bàn tay mà không đẩy hay kéo bàn tay. Một quả bóng đập gần bàn tay hơn, $q < q_\mathrm{c}$, cho $J_\mathrm{P}$ ngược chiều với $J$: bàn tay phải giữ cán lại. Một quả bóng đập xa hơn tâm va chạm cho $J_\mathrm{P}$ cùng chiều với $J$: cán có xu hướng lùi về phía sau, và bàn tay phải đẩy nó về phía trước. @fig:bnc-percussion cho thấy xung lượng tại bàn tay theo điểm đánh.
 
 Tâm va chạm phụ thuộc vào chỗ cầm thanh. Nếu bạn dịch bàn tay, $d$ và $I_\mathrm{P}$ thay đổi, và điểm này dịch chuyển. Cặp điểm này có một quy tắc đối xứng. Theo @eq:parallel-axis, $I_\mathrm{P} = I_\mathrm{cm} + md^2$, nên $q_\mathrm{c} - d = I_\mathrm{cm}/(md)$: khoảng cách từ bàn tay và từ tâm va chạm tới khối tâm, ở hai phía của nó, có tích bằng $I_\mathrm{cm}/m$.
 
@@ -36,7 +36,7 @@ $$ q_\mathrm{c} = \frac{\frac13 mL^2}{m\,L/2} = \frac23 L = \qty{0.60}{m} . $$
 :::
 
 ::: figure fig:bnc-percussion {fig=b1-03-percussion width=0.8 interactive=bnc-sweet-spot}
-Xung lượng tại bàn tay, $J_\mathrm{P}/J$, theo điểm đánh, $q/L$, đối với một thanh đồng chất được cầm ở một đầu, từ @eq:bnc-hand-impulse. Đường thẳng cắt không tại tâm va chạm, $q = 2L/3$. Bên trái điểm này bàn tay phải giữ thanh lại; bên phải điểm này cán đẩy về phía trước vào bàn tay. Trong hình động, các thanh trượt đặt điểm đánh và chỗ cầm. Xung lượng tại bàn tay, tâm va chạm và dao động của thanh thay đổi theo.
+Xung lượng tại bàn tay, $J_\mathrm{P}/J$, theo điểm đánh, $q/L$, đối với một thanh đồng chất được cầm ở một đầu, từ @eq:bnc-hand-impulse. Đường thẳng cắt không tại tâm va chạm, $q = 2L/3$. Bên trái điểm này bàn tay phải giữ thanh lại; bên phải điểm này bàn tay phải đẩy thanh về phía trước, và cán đẩy ngược lại vào bàn tay. Trong hình động, các thanh trượt đặt điểm đánh và chỗ cầm. Xung lượng tại bàn tay, tâm va chạm và dao động của thanh thay đổi theo.
 :::
 
 ## Quả bóng bật ra nhanh tới mức nào
