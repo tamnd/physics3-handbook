@@ -1,7 +1,7 @@
 ---
 title: Ba chiều và mômen động lượng
 source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/index.md
-source_hash: "f3f6c4a1"
+source_hash: "75ef6701"
 translator: agent
 reviewed_by: ""
 ---

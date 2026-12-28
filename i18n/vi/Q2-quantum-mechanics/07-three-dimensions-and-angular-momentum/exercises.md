@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/exercises.md
-source_hash: "bc063a58"
+source_hash: "d26c2d42"
 translator: agent
 reviewed_by: ""
 ---

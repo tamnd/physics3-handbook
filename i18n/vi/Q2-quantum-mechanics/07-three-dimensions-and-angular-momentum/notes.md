@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/notes.md
-source_hash: "7cb1629e"
+source_hash: "bea953db"
 translator: agent
 reviewed_by: ""
 ---

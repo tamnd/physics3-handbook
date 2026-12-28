@@ -35,7 +35,7 @@ $$ \psi = \frac{u(r)}{r}\;Y_l^{m_l}(\theta, \phi) , \qquad \left(\frac{\partial^
 Put this into $\hat{H}\psi = E\psi$. The spherical harmonic is untouched, and it drops out together with the factor $1/r$:
 $$ -\frac{\hbar^2}{2m}\,u'' + \left(U(r) + \frac{\hbar^2\,l(l + 1)}{2mr^2}\right)u = E\,u . $$ {#eq:agm-radial}
 
-This is the equation of Chapter 2 for a particle on a line, word for word (@eq:sst-tise). The bracket is the effective potential. There are two differences from a real line. The distance is never negative, so the line begins at $r = 0$. And there $u$ must be zero, because $u/r$ has to stay finite. It is as if a hard wall stood at the centre.
+This is the equation of Chapter 2 for a particle on a line, word for word (@eq:sst-tise). The bracket is the effective potential. There are two differences from a real line. The distance is never negative, so the line begins at $r = 0$. And there $u$ must be zero, because $u/r$ has to stay finite. It is as if a hard wall stood at the centre. You used this wall for the deuteron in @exr:sst-deuteron.
 
 The meaning of $u$ is simple too. The chance to find the particle at a distance between $r$ and $r + \mathrm{d}r$, in any direction, is
 $$ \mathrm{d}P = |u(r)|^2\,\mathrm{d}r . $$ {#eq:agm-shell}

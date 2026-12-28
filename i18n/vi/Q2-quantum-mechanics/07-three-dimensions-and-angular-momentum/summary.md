@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/summary.md
-source_hash: "c492fdf9"
+source_hash: "89b6bd06"
 translator: agent
 reviewed_by: ""
 ---
