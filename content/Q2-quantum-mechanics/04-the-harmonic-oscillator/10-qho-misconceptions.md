@@ -12,15 +12,15 @@ To take energy out of something, you must leave it in a state with less energy. 
 Then its place and its momentum would both be sharp. Measure the place of many molecules in the lowest state, and you find a spread of $\qty{3.4}{pm}$ in carbon monoxide. Half of its energy, $\qty{0.067}{eV}$, is energy of motion (@sec:qho-means). The mean of $x$ is zero. That is not the same as rest.
 :::
 
-::: misconception mis:qho-frequency (A particle with the energy $E_n$ swings at the frequency $E_n/h$)
+::: misconception mis:qho-frequency (Each state swings at its own frequency, given by its energy)
 $E_n/h$ is the pace of the phase of one state, and no measurement shows it. What you can see comes from differences of energies (@sec:qho-states). On a spring each difference of neighbours is $\hbar\omega$, so everything swings with $\omega$, at any energy. The light that the molecule takes has this frequency too.
 :::
 
-::: misconception mis:qho-states-swing (The states $\psi_n$ move to and fro, and the higher ones faster)
+::: misconception mis:qho-states-swing (The states move to and fro, and the higher ones faster)
 The pictures with waves on their levels suggest this. But the density of each $\psi_n$ stands still for ever. A swing needs a sum of at least two neighbouring states (@sec:qho-states, @sec:qho-coherent). The waves of a high state are short because its momentum is large, in both directions at the same time.
 :::
 
-::: misconception mis:qho-destroys (The operator $\hat{a}$ destroys a particle)
+::: misconception mis:qho-destroys (The operator that leads down destroys a particle)
 You find this name in many books, and in the theory of light it is right: there one step down means one photon less. Here there is one particle on one spring, before and after. $\hat{a}$ makes one of its states into the next lower one (@sec:qho-ladder). What it takes away is one step of energy.
 :::
 
