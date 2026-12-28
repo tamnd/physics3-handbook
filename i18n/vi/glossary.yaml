@@ -3666,6 +3666,24 @@ entries:
     vi: phép biến đổi Lorentz
     home: R1
     source: university textbooks
+  - en: relativistic velocity addition
+    vi: công thức cộng vận tốc tương đối tính
+    home: R1
+    source: university textbooks
+  - en: rapidity
+    vi: độ nhanh
+    home: R1
+    source: university textbooks
+    note: the artanh of v/c, which adds for boosts along one line
+  - en: Fresnel drag
+    vi: sự kéo theo ánh sáng
+    home: R1
+    source: university textbooks
+    note: the part of the speed of a moving medium that light in it takes up, Fresnel 1818 and Fizeau 1851
+  - en: Fresnel drag coefficient
+    vi: hệ số kéo theo Fresnel
+    home: R1
+    source: university textbooks
   - en: boost
     vi: phép chuyển hệ
     home: R1

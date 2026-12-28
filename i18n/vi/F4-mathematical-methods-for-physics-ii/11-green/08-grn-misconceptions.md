@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F4-mathematical-methods-for-physics-ii/11-green/08-grn-misconceptions.md
-source_hash: "15f26e29"
+source_hash: "e4105002"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Mọi hàm Green trong chương này đều là thứ đo được. Trên sợi 
 :::
 
 ::: misconception mis:grn-not-reciprocal (Một tải ở A làm B dịch chuyển khác với một tải ở B làm A dịch chuyển)
-Hai hình dạng thì khác nhau: một hình lều có góc ở A, hình kia có góc ở B. Nhưng hai con số thì bằng nhau, vì sợi dây có cùng một kiểu điều kiện ở cả hai đầu và $G(x, x') = G(x', x)$ (@sec:grn-construction). Bài thí nghiệm đo cả hai và được cùng \qty{12.3}{mm} (@sec:grn-cord-lab). Tính thuận nghịch chỉ mất đi khi biến là thời gian, nơi cả hai điều kiện đều nằm ở lúc bắt đầu.
+Hai hình dạng thì khác nhau: một hình lều có góc ở A, hình kia có góc ở B. Nhưng hai con số thì bằng nhau, vì sợi dây có cùng một kiểu điều kiện ở cả hai đầu và $G(x, x') = G(x', x)$ (@sec:grn-construction). Bài thí nghiệm đo cả hai và được cùng \qty{12.3}{mm} (@sec:grn-cord-lab). Tính thuận nghịch mất đi khi biến là thời gian, nơi cả hai điều kiện đều nằm ở lúc bắt đầu, và trên một sợi dây được kéo đi dọc theo chính nó.
 :::
 
 ::: misconception mis:grn-before-push (Một hàm Green nhân quả có thể đáp ứng sớm hơn cú đẩy một chút)

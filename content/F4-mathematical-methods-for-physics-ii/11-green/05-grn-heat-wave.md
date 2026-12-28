@@ -23,7 +23,7 @@ A soldering iron touches a copper rod \qty{4.0}{mm} across, for a moment, at its
 $$ t_\mathrm{p} = \frac{x^2}{2D} , \qquad T_\mathrm{p} = \frac{Q}{\rho c_pA\;x\,\sqrt{2\pi e}} . $$ {#eq:grn-heat-peak}
 At \qty{3}{cm} this is $t_\mathrm{p} = \qty{3.87}{s}$ and $T_\mathrm{p} = \qty{1.86}{K}$. At \qty{6}{cm} it is $t_\mathrm{p} = \qty{15.5}{s}$ and $T_\mathrm{p} = \qty{0.93}{K}$. Twice the distance means four times the wait and half the rise.
 
-*Check.* The heat stays in the rod: the area under $\rho c_pA\,T$ along the rod is $Q$ at every moment, since the kernel has the area $1$. The units of $T_\mathrm{p}$ are \unit{J} over $\unit{J/(K.m)}\times\unit{m}$, a kelvin. The rod also loses heat from its surface, which the model leaves out. With $h = \qty{10}{W/(m^2 K)}$ for still air, the loss is $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ of the rise, about \qty{3}{\%} in ten seconds. That lowers the second peak by a few per cent and does not move the first.
+*Check.* The heat stays in the rod: the area under $\rho c_pA\,T$ along the rod is $Q$ at every moment, since the kernel has the area $1$. The units of $T_\mathrm{p}$ are \unit{J} over $\unit{J/(K.m)}\times\unit{m}$, a kelvin. The rod also loses heat from its surface, which the model leaves out. With $h = \qty{10}{W/(m^2 K)}$ for still air, the loss is $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ of the rise, about \qty{3}{\%} in ten seconds. That lowers the second peak by a few per cent and the first by about one.
 :::
 
 ::: figure fig:grn-iron {fig=f4-11-iron width=1}
@@ -43,7 +43,7 @@ The flicked point jumps aside, and the cord follows it in a flat step whose two 
 The cord of the opening is \qty{1.20}{m} long and weighs \qty{7.2}{g}, so $\mu = \qty{6.0}{g/m}$. At the tension \qty{6.0}{N} its waves run at $c = \sqrt{\qty{6.0}{N}/(\qty{0.0060}{kg/m})} = \qty{31.6}{m/s}$. A flick with the impulse $J = \qty{2.0}{mN s}$ at \qty{30}{cm} raises a step $J/(2\mu c) = \qty{5.27}{mm}$ high. Its left edge reaches the left post after $\qty{0.30}{m}/c = \qty{9.5}{ms}$, and its right edge the right post after \qty{28.5}{ms} (@fig:grn-flick). Up to \qty{9.5}{ms} the posts do not matter, and @eq:grn-wave-1d is the whole answer. After that each post sends the edge back. An image of the flick behind the post, with the opposite sign, gives the reflection, as the image charge did for the sheet (@exr:grn-flick).
 
 ::: figure fig:grn-flick {fig=f4-11-flick width=1}
-A flick of \qty{2.0}{mN s} at \qty{30}{cm} on the cord of @fig:grn-opening, with $c = \qty{31.6}{m/s}$. (a) The cord at \qty{3}{ms}, \qty{6}{ms} and \qty{9}{ms} (accent): a flat step \qty{5.27}{mm} high, whose edges run apart at the speed $c$. (b) The plane of $x$ and $t$. The cord moves only inside the wedge $\lvert x - x'\rvert < ct$ (shaded), the light cone of the flick. Its edges reach the left post at \qty{9.5}{ms} and the right post at \qty{28.5}{ms}.
+A flick of \qty{2.0}{mN s} at \qty{30}{cm} on the cord of @fig:grn-opening, with $c = \qty{31.6}{m/s}$. (a) The cord at \qty{3}{ms}, \qty{6}{ms} and \qty{9}{ms}: a flat step \qty{5.27}{mm} high, whose edges run apart at the speed $c$. (b) The plane of $x$ and $t$. The cord has left its place only inside the wedge $\lvert x - x'\rvert < ct$ (shaded), the light cone of the flick. Its edges reach the left post at \qty{9.5}{ms} and the right post at \qty{28.5}{ms}.
 :::
 
 ## A pop in a room

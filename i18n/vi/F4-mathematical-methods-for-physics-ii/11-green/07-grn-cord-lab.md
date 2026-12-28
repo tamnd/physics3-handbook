@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: sợi dây dưới các tải"
 source: content/F4-mathematical-methods-for-physics-ii/11-green/07-grn-cord-lab.md
-source_hash: "637340f6"
+source_hash: "fb8a50ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cách bố trí thí nghiệm. (a) Nhìn từ phía trước: sợi dây căng g
 
 *Dụng cụ.* Khoảng \qty{1.5}{m} dây chun tròn loại bán ở hàng may, dày chừng \qty{3}{mm}. Hai cái cột đứng vững, chẳng hạn hai thanh gỗ tròn được kẹp thẳng đứng ở hai đầu bàn. Ba túi xu nhỏ, mỗi túi \qty{50}{g}, cân bằng cân nhà bếp, mỗi túi có một cái kẹp giấy uốn thành móc. Một cây thước, một thước dây và ít băng dính. Một điện thoại có máy ảnh. Một cân treo hành lí, nếu bạn có.
 
-*Bố trí.* Buộc sợi dây vào một cột, kéo sang cột kia và buộc lại sao cho dây thẳng và căng. Có cân treo hành lí thì bạn có thể kéo tới khi cân chỉ \qty{0.61}{kg}, tức \qty{6.0}{N}. Đo chiều dài $L$ giữa hai cột, dán các mẩu băng dính ở một phần tư, một nửa và ba phần tư chiều dài ấy, và ở \qty{80}{cm} nếu $L$ bằng \qty{1.20}{m}. Dựng cây thước thẳng đứng trên một quyển sách, sau mẩu băng dính nơi đọc, cho vạch chia chạm vào sợi dây. Giữ điện thoại ngang tầm sợi dây, để bạn nhìn dọc theo dây vào cây thước chứ không nhìn từ trên xuống.
+*Bố trí.* Buộc sợi dây vào một cột, kéo sang cột kia và buộc lại sao cho dây thẳng và căng. Có cân treo hành lí thì bạn có thể kéo tới khi cân chỉ \qty{0.61}{kg}, tức \qty{6.0}{N}. Đo chiều dài $L$ giữa hai cột, dán các mẩu băng dính ở một phần tư, một nửa và ba phần tư chiều dài ấy, và ở \qty{80}{cm} nếu $L$ bằng \qty{1.20}{m}. Dựng cây thước thẳng đứng trên một quyển sách, sau mẩu băng dính nơi đọc, cho vạch chia chạm vào sợi dây. Giữ điện thoại ngang tầm sợi dây, để bạn nhìn ngang qua sợi dây vào cây thước chứ không nhìn từ trên xuống.
 
 *Các bước.*
 

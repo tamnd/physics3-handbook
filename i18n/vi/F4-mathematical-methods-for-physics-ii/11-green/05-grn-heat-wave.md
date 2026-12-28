@@ -1,7 +1,7 @@
 ---
 title: Lan ra và truyền đi
 source: content/F4-mathematical-methods-for-physics-ii/11-green/05-grn-heat-wave.md
-source_hash: "17c25f13"
+source_hash: "9c7ec11c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho tới giờ, tải hoặc nằm yên ở một chỗ, như trên sợi dây,
 
 ## Một cú chạm nhiệt
 
-Một thanh có tiết diện $A$, khối lượng riêng $\rho$, nhiệt dung riêng $c_p$ và hệ số dẫn nhiệt $k$. Một nguồn đưa vào nhiệt lượng $q(x, t)$, tính bằng oát trên một mét thanh. Phương trình nhiệt @eq:pde-heat có nguồn này viết là
+Một thanh có tiết diện $A$, khối lượng riêng $\rho$, nhiệt dung riêng $c_p$ và độ dẫn nhiệt $k$. Một nguồn đưa vào nhiệt lượng $q(x, t)$, tính bằng oát trên một mét thanh. Phương trình nhiệt @eq:pde-heat có nguồn này viết là
 $$ \rho c_pA\,\frac{\partial T}{\partial t} - kA\,\frac{\partial^2 T}{\partial x^2} = q(x, t) . $$
 Hàm Green của nó là độ tăng nhiệt độ khi một jun được đưa vào tại điểm $x'$ ở thời điểm $t'$. Trước $t'$ không có gì xảy ra. Sau $t'$, jun nhiệt ấy lan ra như nguồn điểm của @eq:pde-kernel, với $D = k/(\rho c_p)$, và cứ mỗi mét thanh cần $\rho c_pA$ jun để nóng thêm một kelvin:
 $$ G(x, t; x', t') = \frac{\Theta(t - t')}{\rho c_pA\,\sqrt{4\pi D(t - t')}}\,\exp\!\left(-\frac{(x - x')^2}{4D(t - t')}\right) . $$ {#eq:grn-heat}
@@ -27,7 +27,7 @@ Một mỏ hàn chạm thoáng qua vào giữa một thanh đồng đường kí
 $$ t_\mathrm{p} = \frac{x^2}{2D} , \qquad T_\mathrm{p} = \frac{Q}{\rho c_pA\;x\,\sqrt{2\pi e}} . $$ {#eq:grn-heat-peak}
 Ở \qty{3}{cm}, $t_\mathrm{p} = \qty{3.87}{s}$ và $T_\mathrm{p} = \qty{1.86}{K}$. Ở \qty{6}{cm}, $t_\mathrm{p} = \qty{15.5}{s}$ và $T_\mathrm{p} = \qty{0.93}{K}$. Xa gấp đôi thì phải chờ lâu gấp bốn, và chỉ nóng thêm được một nửa.
 
-*Kiểm tra.* Nhiệt không thoát khỏi thanh: diện tích dưới đường $\rho c_pA\,T$ dọc thanh luôn bằng $Q$, vì nhân có diện tích bằng $1$. Đơn vị của $T_\mathrm{p}$ là \unit{J} chia cho $\unit{J/(K.m)}\times\unit{m}$, tức là kelvin. Thanh còn mất nhiệt qua bề mặt, điều mà mô hình bỏ qua. Với $h = \qty{10}{W/(m^2 K)}$ cho không khí lặng, phần mất đi là $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ của độ tăng, cỡ \qty{3}{\%} trong mười giây. Điều đó làm đỉnh thứ hai thấp đi vài phần trăm và không làm dời đỉnh thứ nhất.
+*Kiểm tra.* Nhiệt không thoát khỏi thanh: diện tích dưới đường $\rho c_pA\,T$ dọc thanh luôn bằng $Q$, vì nhân có diện tích bằng $1$. Đơn vị của $T_\mathrm{p}$ là \unit{J} chia cho $\unit{J/(K.m)}\times\unit{m}$, tức là kelvin. Thanh còn mất nhiệt qua bề mặt, điều mà mô hình bỏ qua. Với $h = \qty{10}{W/(m^2 K)}$ cho không khí lặng, phần mất đi là $h\pi d/(\rho c_pA) = \qty{0.0029}{s^{-1}}$ của độ tăng, cỡ \qty{3}{\%} trong mười giây. Điều đó làm đỉnh thứ hai thấp đi vài phần trăm và đỉnh thứ nhất chừng một phần trăm.
 :::
 
 ::: figure fig:grn-iron {fig=f4-11-iron width=1}
@@ -47,7 +47,7 @@ $$ G(x, t; x', t') = \frac{1}{2\mu c}\,\Theta\bigl(c(t - t') - \lvert x - x'\rve
 Sợi dây ở đầu chương dài \qty{1.20}{m} và nặng \qty{7.2}{g}, nên $\mu = \qty{6.0}{g/m}$. Với lực căng \qty{6.0}{N}, sóng trên dây chạy với tốc độ $c = \sqrt{\qty{6.0}{N}/(\qty{0.0060}{kg/m})} = \qty{31.6}{m/s}$. Một cú búng với xung lực $J = \qty{2.0}{mN s}$ tại \qty{30}{cm} nâng lên một bậc cao $J/(2\mu c) = \qty{5.27}{mm}$. Mép trái của bậc tới cột trái sau $\qty{0.30}{m}/c = \qty{9.5}{ms}$, còn mép phải tới cột phải sau \qty{28.5}{ms} (@fig:grn-flick). Cho tới \qty{9.5}{ms}, hai cái cột chưa đóng vai trò gì, và @eq:grn-wave-1d là toàn bộ lời giải. Sau đó mỗi cột hắt mép bậc trở lại. Một ảnh của cú búng nằm sau cột, với dấu ngược lại, cho sóng phản xạ, như điện tích ảnh đã làm với tấm kim loại (@exr:grn-flick).
 
 ::: figure fig:grn-flick {fig=f4-11-flick width=1}
-Một cú búng \qty{2.0}{mN s} tại \qty{30}{cm} trên sợi dây của @fig:grn-opening, với $c = \qty{31.6}{m/s}$. (a) Sợi dây lúc \qty{3}{ms}, \qty{6}{ms} và \qty{9}{ms} (màu nhấn): một bậc phẳng cao \qty{5.27}{mm}, hai mép chạy xa nhau với tốc độ $c$. (b) Mặt phẳng $x$, $t$. Sợi dây chỉ chuyển động bên trong hình nêm $\lvert x - x'\rvert < ct$ (tô nhạt), tức nón ánh sáng của cú búng. Hai mép của nó tới cột trái lúc \qty{9.5}{ms} và tới cột phải lúc \qty{28.5}{ms}.
+Một cú búng \qty{2.0}{mN s} tại \qty{30}{cm} trên sợi dây của @fig:grn-opening, với $c = \qty{31.6}{m/s}$. (a) Sợi dây lúc \qty{3}{ms}, \qty{6}{ms} và \qty{9}{ms}: một bậc phẳng cao \qty{5.27}{mm}, hai mép chạy xa nhau với tốc độ $c$. (b) Mặt phẳng $x$, $t$. Sợi dây chỉ rời chỗ cũ ở bên trong hình nêm $\lvert x - x'\rvert < ct$ (tô nhạt), tức nón ánh sáng của cú búng. Hai mép của nó tới cột trái lúc \qty{9.5}{ms} và tới cột phải lúc \qty{28.5}{ms}.
 :::
 
 ## Tiếng nổ trong phòng

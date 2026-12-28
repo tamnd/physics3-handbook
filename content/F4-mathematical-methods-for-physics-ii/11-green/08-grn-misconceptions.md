@@ -9,7 +9,7 @@ Every Green's function of this chapter is something you can measure. On the cord
 :::
 
 ::: misconception mis:grn-not-reciprocal (A load at A moves B by a different amount from what a load at B moves A)
-The two shapes differ: one tent has its corner at A, the other at B. The two numbers agree, because the cord has the same kind of condition at both ends and $G(x, x') = G(x', x)$ (@sec:grn-construction). The lab measures both and finds the same \qty{12.3}{mm} (@sec:grn-cord-lab). Reciprocity fails only in time, where both conditions sit at the start.
+The two shapes differ: one tent has its corner at A, the other at B. The two numbers agree, because the cord has the same kind of condition at both ends and $G(x, x') = G(x', x)$ (@sec:grn-construction). The lab measures both and finds the same \qty{12.3}{mm} (@sec:grn-cord-lab). Reciprocity fails in time, where both conditions sit at the start, and on a wire that is drawn along its length.
 :::
 
 ::: misconception mis:grn-before-push (A causal Green's function can respond a little before the push)

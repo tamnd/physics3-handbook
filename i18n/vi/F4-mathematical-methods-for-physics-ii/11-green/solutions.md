@@ -191,7 +191,7 @@ Cả ba phần được chứng minh trong lời giải.
 :::
 
 ::: solution exr:grn-heat-peak
-(a) $t_\mathrm{p} = (\qty{0.045}{m})^2/(2\times\qty{1.162e-4}{m^2/s}) = \qty{8.71}{s}$. Với $\sqrt{2\pi e} = 4{,}133$, $T_\mathrm{p} = \qty{10}{J}/(\qty{43.35}{J/(K.m)}\times\qty{0.045}{m}\times 4{,}133) = \qty{1.24}{K}$. (b) Với nhôm, $D = 237/(2700\times 897) = \qty{9.79e-5}{m^2/s}$ và $\rho c_pA = \qty{30.4}{J/(K.m)}$. Vậy $t_\mathrm{p} = \qty{4.60}{s}$ và $T_\mathrm{p} = \qty{10}{J}/(\qty{30.4}{J/(K.m)}\times\qty{0.03}{m}\times 4{,}133) = \qty{2.65}{K}$. (c) Trong @eq:grn-heat-peak, hệ số dẫn nhiệt chỉ có mặt qua $D$, và $D$ chỉ quyết định thời điểm. Độ cao cần đến $\rho c_pA$. Một mét khối nhôm chứa \qty{2.42}{MJ} cho mỗi kelvin, còn đồng chứa \qty{3.45}{MJ}, nên cùng \qty{10}{J} làm nhôm nóng hơn. Đỉnh cũng đến muộn hơn, vì $D$ nhỏ hơn.
+(a) $t_\mathrm{p} = (\qty{0.045}{m})^2/(2\times\qty{1.162e-4}{m^2/s}) = \qty{8.71}{s}$. Với $\sqrt{2\pi e} = 4{,}133$, $T_\mathrm{p} = \qty{10}{J}/(\qty{43.35}{J/(K.m)}\times\qty{0.045}{m}\times 4{,}133) = \qty{1.24}{K}$. (b) Với nhôm, $D = 237/(2700\times 897) = \qty{9.79e-5}{m^2/s}$ và $\rho c_pA = \qty{30.4}{J/(K.m)}$. Vậy $t_\mathrm{p} = \qty{4.60}{s}$ và $T_\mathrm{p} = \qty{10}{J}/(\qty{30.4}{J/(K.m)}\times\qty{0.03}{m}\times 4{,}133) = \qty{2.65}{K}$. (c) Trong @eq:grn-heat-peak, độ dẫn nhiệt chỉ có mặt qua $D$, và $D$ chỉ quyết định thời điểm. Độ cao cần đến $\rho c_pA$. Một mét khối nhôm chứa \qty{2.42}{MJ} cho mỗi kelvin, còn đồng chứa \qty{3.45}{MJ}, nên cùng \qty{10}{J} làm nhôm nóng hơn. Đỉnh cũng đến muộn hơn, vì $D$ nhỏ hơn.
 :::
 
 ::: answer exr:grn-lasting-source

@@ -13,7 +13,7 @@ With $F_\mathrm{T}$ known, every other dip of the lab is a prediction with no fr
 The cord should be elastic, and that is not a detail. A bag stretches the cord a little, since the two straight pieces of a tent are longer than the straight cord. A bag of \qty{50}{g} at \qty{30}{cm} lengthens the cord of the opening by \qty{0.75}{mm}. Suppose \qty{6.0}{N} stretches your cord by \qty{20}{cm}. Then its stiffness is \qty{30}{N/m}, and the extra \qty{0.75}{mm} adds \qty{0.023}{N}, \qty{0.4}{\%} of the tension. The tension stays put, and the cord is linear. A thin steel wire \qty{0.3}{mm} across has a stiffness of about \qty{12000}{N/m} over the same length, and the same \qty{0.75}{mm} would add \qty{8.9}{N}, more than the whole tension. On a wire the tension depends on the load, and the tents no longer add.
 
 ::: figure fig:grn-lab-setup {fig=f4-11-lab-setup width=1}
-The set-up of the lab. (a) From the front: the cord between two posts \qty{1.20}{m} apart, with tape flags at \qty{30}{cm}, \qty{60}{cm} and \qty{90}{cm}, a bag of coins hanging from a hook at one flag, and a ruler standing upright on a book behind the cord at the flag where the dip is read. (b) From the side: the phone at the height of the cord, about \qty{50}{cm} in front of it, so that the cord and the ruler are seen edge on.
+The set-up of the lab. (a) From the front: the cord between two posts \qty{1.20}{m} apart, with tape flags at \qty{30}{cm}, \qty{60}{cm} and \qty{90}{cm}, a bag of coins hanging from a hook at one flag, and a ruler standing upright on a book behind the cord at the flag where the dip is read. (b) From the side: the phone at the height of the cord, about \qty{50}{cm} in front of it, so that the cord is read against the ruler from straight in front.
 :::
 
 ## The lab
@@ -23,7 +23,7 @@ The set-up of the lab. (a) From the front: the cord between two posts \qty{1.20}
 
 *Kit.* About \qty{1.5}{m} of round elastic cord, as sold for sewing, about \qty{3}{mm} thick. Two posts that stand firm, such as two dowels held upright by clamps at the ends of a table. Three small bags of coins of \qty{50}{g} each, weighed on a kitchen scale, each with a paper clip bent into a hook. A ruler, a tape measure and some tape. A phone with a camera. A luggage scale, if you have one.
 
-*Set-up.* Tie the cord to one post, pull it to the other, and tie it there so that the cord is straight and taut. With a luggage scale you can pull to a reading of \qty{0.61}{kg}, which is \qty{6.0}{N}. Measure the length $L$ between the posts, and stick tape flags at a quarter, a half and three quarters of it, and at \qty{80}{cm} if $L$ is \qty{1.20}{m}. Stand the ruler upright on a book behind the flag where you read, with its scale touching the cord. Hold the phone at the height of the cord, so that you look along the cord at the ruler and not down on it.
+*Set-up.* Tie the cord to one post, pull it to the other, and tie it there so that the cord is straight and taut. With a luggage scale you can pull to a reading of \qty{0.61}{kg}, which is \qty{6.0}{N}. Measure the length $L$ between the posts, and stick tape flags at a quarter, a half and three quarters of it, and at \qty{80}{cm} if $L$ is \qty{1.20}{m}. Stand the ruler upright on a book behind the flag where you read, with its scale touching the cord. Hold the phone at the height of the cord, so that you look level past the cord at the ruler and not down on it.
 
 *Steps.*
 

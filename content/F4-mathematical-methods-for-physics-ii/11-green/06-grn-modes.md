@@ -31,7 +31,7 @@ The middle of the cord of @fig:grn-opening is tied to a small shaker, which push
 
 *Solution.* The first frequency is $f_1 = c/(2L) = \qty{31.6}{m/s}/\qty{2.40}{m} = \qty{13.2}{Hz}$. The sum @eq:grn-modes-omega has a closed form, which the recipe @eq:grn-recipe gives with $u_1 = \sin kx$ and $u_2 = \sin k(L - x)$, for which $C = k\sin kL$. At the middle it is
 $$ U\bigl(\tfrac{L}{2}\bigr) = \frac{F_0}{2F_\mathrm{T}k}\,\tan\frac{kL}{2} , \qquad \frac{kL}{2} = \frac{\pi}{2}\,\frac{f}{f_1} . $$
-At half of $f_1$, $kL/2 = \pi/4$, and the swing is $\qty{5.0}{mm}\times(4/\pi)\tan(\pi/4) = \qty{6.37}{mm}$. At $0.9\,f_1$ it is \qty{22.3}{mm}. At $1.1\,f_1$ it is \qty{-18.3}{mm}: as large, and moving against the shaker, down while it pushes up. At $2f_1 = \qty{26.4}{Hz}$, $\tan\pi = 0$, and the middle does not move at all, though the two halves of the cord swing on either side of it (@fig:grn-pole).
+At half of $f_1$, $kL/2 = \pi/4$, and the swing is $\qty{5.0}{mm}\times(4/\pi)\tan(\pi/4) = \qty{6.37}{mm}$. At $0.9\,f_1$ it is \qty{22.3}{mm}. At $1.1\,f_1$ it is \qty{-18.3}{mm}: nearly as large, and moving against the shaker, down while it pushes up. At $2f_1 = \qty{26.4}{Hz}$, $\tan\pi = 0$, and the middle does not move at all, though the two halves of the cord swing on either side of it (@fig:grn-pole).
 
 *Check.* A program sums @eq:grn-modes-omega to \num{4001} modes and agrees with the closed form to \qty{0.001}{mm}. As $f$ goes to zero, $\tan(kL/2)/k$ goes to $L/2$, and the swing to the steady \qty{5.0}{mm}. The even modes are zero at the middle, so they have no pole there: the next pole is mode 3, at \qty{39.5}{Hz}.
 :::

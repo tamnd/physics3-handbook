@@ -1,7 +1,7 @@
 ---
 title: Hàm Green từ các mode
 source: content/F4-mathematical-methods-for-physics-ii/11-green/06-grn-modes.md
-source_hash: "c2a872e3"
+source_hash: "a862a368"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Với $k = 0$, đây lại là hình lều. Khi $k$ tăng, mỗi mẫu số nh�
 
 *Lời giải.* Tần số thứ nhất là $f_1 = c/(2L) = \qty{31.6}{m/s}/\qty{2.40}{m} = \qty{13.2}{Hz}$. Tổng @eq:grn-modes-omega có một dạng đóng, mà công thức @eq:grn-recipe cho ta với $u_1 = \sin kx$ và $u_2 = \sin k(L - x)$, khi đó $C = k\sin kL$. Ở điểm giữa, nó là
 $$ U\bigl(\tfrac{L}{2}\bigr) = \frac{F_0}{2F_\mathrm{T}k}\,\tan\frac{kL}{2} , \qquad \frac{kL}{2} = \frac{\pi}{2}\,\frac{f}{f_1} . $$
-Ở một nửa $f_1$, $kL/2 = \pi/4$, và biên độ là $\qty{5.0}{mm}\times(4/\pi)\tan(\pi/4) = \qty{6.37}{mm}$. Ở $0{,}9\,f_1$, nó bằng \qty{22.3}{mm}. Ở $1{,}1\,f_1$, nó bằng \qty{-18.3}{mm}: lớn ngang thế, và chuyển động ngược với máy rung, đi xuống khi máy đẩy lên. Ở $2f_1 = \qty{26.4}{Hz}$, $\tan\pi = 0$, và điểm giữa hoàn toàn đứng yên, dù hai nửa sợi dây vẫn dao động ở hai bên nó (@fig:grn-pole).
+Ở một nửa $f_1$, $kL/2 = \pi/4$, và biên độ là $\qty{5.0}{mm}\times(4/\pi)\tan(\pi/4) = \qty{6.37}{mm}$. Ở $0{,}9\,f_1$, nó bằng \qty{22.3}{mm}. Ở $1{,}1\,f_1$, nó bằng \qty{-18.3}{mm}: gần lớn bằng thế, và chuyển động ngược với máy rung, đi xuống khi máy đẩy lên. Ở $2f_1 = \qty{26.4}{Hz}$, $\tan\pi = 0$, và điểm giữa hoàn toàn đứng yên, dù hai nửa sợi dây vẫn dao động ở hai bên nó (@fig:grn-pole).
 
 *Kiểm tra.* Một chương trình cộng @eq:grn-modes-omega tới \num{4001} mode và khớp với dạng đóng tới \qty{0.001}{mm}. Khi $f$ tiến về không, $\tan(kL/2)/k$ tiến về $L/2$, và biên độ tiến về \qty{5.0}{mm} của lực không đổi. Các mode chẵn bằng không ở giữa dây, nên ở đó chúng không có cực điểm: cực điểm tiếp theo là của mode 3, ở \qty{39.5}{Hz}.
 :::

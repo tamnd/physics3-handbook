@@ -1074,6 +1074,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the speed of the water in the laboratory'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the length over which a smooth step rises from 10 % to 90 %'
@@ -1371,6 +1374,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the refractive index of water'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the number of half waves in a barrier'
@@ -2275,6 +2281,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the time of the clock of an accelerated rocket'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the delay of a reflected packet'
@@ -6001,6 +6010,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the rapidity of a boost, $\tanh\phi = \beta$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the phase of the light of a source'
@@ -6046,6 +6058,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the drag coefficient of Fresnel, $1 - 1/n^2$'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the focal length of the lens behind the etalon'
@@ -7828,6 +7843,10 @@ symbols:
     macro: '\Delta N'
     meaning: 'the number of particles counted'
     volume: Q1
+    local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the double shift of the fringes in Fizeau''s apparatus'
   - latex: 'm_\alpha'
     macro: 'm_\alpha'
     meaning: 'the mass of a helium-4 nucleus'
@@ -8489,6 +8508,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # R1 Special Relativity, chapter 4
+      - scope: R1/04-the-lorentz-transformation
+        meaning: 'the size of a constant proper acceleration'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the pitch of a mesh'
@@ -10605,6 +10627,22 @@ symbols:
   - latex: '\gamma_2'
     macro: '\gamma_2'
     meaning: 'the Lorentz factor of the second of two boosts in a row'
+    volume: R1
+  - latex: "u_x"
+    macro: "u_x"
+    meaning: "the component along $x$ of the velocity of a body in $S$"
+    volume: R1
+  - latex: "u_y"
+    macro: "u_y"
+    meaning: "the component along $y$ of the velocity of a body in $S$"
+    volume: R1
+  - latex: "u'_x"
+    macro: "u'_x"
+    meaning: "the component along $x$ of the velocity of a body in $S'$"
+    volume: R1
+  - latex: "u'_y"
+    macro: "u'_y"
+    meaning: "the component along $y$ of the velocity of a body in $S'$"
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
