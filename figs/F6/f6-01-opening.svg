@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="171.44pt" viewBox="0 0 376.97 171.44">
-<!-- figure f6-01-opening from figs/F6/f6-01-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "f6-01-opening", "source": "figs/F6/f6-01-opening.py", "function": "opening", "labels": [], "sha256": "1a6fbea0972aa47e4eda4028207bb188671614cd4691e28f1a10ec7ea9b01e89", "alt": "A histogram of the number of events in bins of 3 GeV against the mass of four leptons, from 70 to 181 GeV. A tall peak near 90 GeV reaches 16 events, labelled Z. Beyond 100 GeV most bins hold 0 to 4 events. One bar, from 124 to 127 GeV, is drawn in a different colour and holds 7 events, labelled 7 events. Its neighbours hold 3 and 2."}</metadata>
+<!-- figure f6-01-opening from figs/F6/f6-01-opening.py, function opening; fig:prb-opening -->
+<metadata id="m3-figure">{"name": "f6-01-opening", "source": "figs/F6/f6-01-opening.py", "function": "opening", "labels": ["fig:prb-opening"], "sha256": "1a6fbea0972aa47e4eda4028207bb188671614cd4691e28f1a10ec7ea9b01e89", "alt": "A histogram of the number of events in bins of 3 GeV against the mass of four leptons, from 70 to 181 GeV. A tall peak near 90 GeV reaches 16 events, labelled Z. Beyond 100 GeV most bins hold 0 to 4 events. One bar, from 124 to 127 GeV, is drawn in a different colour and holds 7 events, labelled 7 events. Its neighbours hold 3 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

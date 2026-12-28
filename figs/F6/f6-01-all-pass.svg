@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="157.33pt" viewBox="0 0 372.91 157.33">
-<!-- figure f6-01-all-pass from figs/F6/f6-01-all-pass.py, function allpass; no label -->
-<metadata id="m3-figure">{"name": "f6-01-all-pass", "source": "figs/F6/f6-01-all-pass.py", "function": "allpass", "labels": [], "sha256": "2a437487eede99d3f4342e79f6730d032cf80bb94d947c084c63b3aea49dc568", "alt": "A graph of the probability that all 20 trials pass, from 0 to 1, against the inefficiency, from 0 to 0.3. The curve starts at 1 and falls, steeply at first, to near 0 at 0.3. A dashed horizontal line at 0.05 meets it at 0.139, marked by a dot and a dotted line down to the axis. A tick at 0.15 is labelled 3 over n."}</metadata>
+<!-- figure f6-01-all-pass from figs/F6/f6-01-all-pass.py, function allpass; fig:prb-all-pass -->
+<metadata id="m3-figure">{"name": "f6-01-all-pass", "source": "figs/F6/f6-01-all-pass.py", "function": "allpass", "labels": ["fig:prb-all-pass"], "sha256": "2a437487eede99d3f4342e79f6730d032cf80bb94d947c084c63b3aea49dc568", "alt": "A graph of the probability that all 20 trials pass, from 0 to 1, against the inefficiency, from 0 to 0.3. The curve starts at 1 and falls, steeply at first, to near 0 at 0.3. A dashed horizontal line at 0.05 meets it at 0.139, marked by a dot and a dotted line down to the axis. A tick at 0.15 is labelled 3 over n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

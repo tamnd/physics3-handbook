@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.97pt" height="150.52pt" viewBox="0 0 365.97 150.52">
-<!-- figure f6-01-tree from figs/F6/f6-01-tree.py, function tree; no label -->
-<metadata id="m3-figure">{"name": "f6-01-tree", "source": "figs/F6/f6-01-tree.py", "function": "tree", "labels": [], "sha256": "b93228575512b801a21b43410ed6940ce7602644fa8752cd6976c3389a45654a", "alt": "A tree that grows from left to right. The root, a candidate, splits into two branches: real, with the probability 0.1, and fake, with 0.9. Each splits again into passes and fails: real passes 0.95 and fails 0.05, fake passes 0.01 and fails 0.99. The four leaves read 0.095, 0.005, 0.009 and 0.891. The two leaves where the candidate passes are in a different colour."}</metadata>
+<!-- figure f6-01-tree from figs/F6/f6-01-tree.py, function tree; fig:prb-tree -->
+<metadata id="m3-figure">{"name": "f6-01-tree", "source": "figs/F6/f6-01-tree.py", "function": "tree", "labels": ["fig:prb-tree"], "sha256": "b93228575512b801a21b43410ed6940ce7602644fa8752cd6976c3389a45654a", "alt": "A tree that grows from left to right. The root, a candidate, splits into two branches: real, with the probability 0.1, and fake, with 0.9. Each splits again into passes and fails: real passes 0.95 and fails 0.05, fake passes 0.01 and fails 0.99. The four leaves read 0.095, 0.005, 0.009 and 0.891. The two leaves where the candidate passes are in a different colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

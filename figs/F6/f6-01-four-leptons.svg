@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.92pt" height="157.18pt" viewBox="0 0 372.92 157.18">
-<!-- figure f6-01-four-leptons from figs/F6/f6-01-four-leptons.py, function four; no label -->
-<metadata id="m3-figure">{"name": "f6-01-four-leptons", "source": "figs/F6/f6-01-four-leptons.py", "function": "four", "labels": [], "sha256": "1ce680df764e8c06dc16ca0088f884884129eb4cc1efb0ddd643c6688cc68aec", "alt": "A graph of the efficiency for the whole event, from 0.4 to 1, against the efficiency for one lepton, from 0.8 to 1. A dashed straight line, labelled one lepton, runs from 0.8 to 1. A curve, labelled four leptons, lies below it, from 0.41 at 0.8 up to 1 at 1. A dot on the curve at 0.95 reads 0.81."}</metadata>
+<!-- figure f6-01-four-leptons from figs/F6/f6-01-four-leptons.py, function four; fig:prb-four-leptons -->
+<metadata id="m3-figure">{"name": "f6-01-four-leptons", "source": "figs/F6/f6-01-four-leptons.py", "function": "four", "labels": ["fig:prb-four-leptons"], "sha256": "1ce680df764e8c06dc16ca0088f884884129eb4cc1efb0ddd643c6688cc68aec", "alt": "A graph of the efficiency for the whole event, from 0.4 to 1, against the efficiency for one lepton, from 0.8 to 1. A dashed straight line, labelled one lepton, runs from 0.8 to 1. A curve, labelled four leptons, lies below it, from 0.41 at 0.8 up to 1 at 1. A dot on the curve at 0.95 reads 0.81."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

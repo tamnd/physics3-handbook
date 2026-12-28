@@ -6183,3 +6183,20 @@ entries:
     home: E2
     source: university textbooks
     note: dòng ngắn mạch is also in use
+  # F6, chapter 1
+  - en: selection efficiency
+    vi: hiệu suất chọn lọc
+    home: F6
+    source: translation of the English term
+  - en: sideband
+    vi: dải biên
+    home: F6
+    source: translation of the English term
+  - en: sideband estimate
+    vi: ước lượng từ dải biên
+    home: F6
+    source: translation of the English term
+  - en: tail probability
+    vi: xác suất đuôi
+    home: F6
+    source: translation of the English term

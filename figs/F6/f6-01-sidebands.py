@@ -17,8 +17,9 @@ assert sum(n for x, n in BINS if WIN[0] <= x < WIN[1]) == 12
 
 ALT = ("A histogram of events in bins of 3 GeV against the mass of four leptons, from 97 to 154 GeV. Two shaded "
        "bands, from 103 to 118 GeV and from 133 to 148 GeV, are labelled sideband, and a band of another shade "
-       "from 121 to 130 GeV is labelled window. The bars in the window hold 2, 7 and 3 events. A dashed horizontal "
-       "line at 1.4 events per bin runs across the plot, labelled flat background.")
+       "from 121 to 130 GeV is labelled window. The bars in the window hold 3, 7 and 2 events. A dashed horizontal "
+       "line at 1.4 events per bin, the flat background, runs across the plot and is labelled 1.4 in the empty gap "
+       "just right of the window.")
 
 
 @figure("f6-01-sidebands", size=(FULL, 2.4), aspect="auto", alt=ALT)
@@ -34,4 +35,4 @@ def sidebands(c):
     for x, n in BINS:
         hbar(c, f, x, x + W, n, color="accent" if WIN[0] <= x < WIN[1] else "ink", k=0.55)
     c.segment(f(97, LEVEL), f(154, LEVEL), color="ink", width=style.CTRL, dash="dashed")
-    c.text(f(97.5, LEVEL), "flat background", pos="above right")
+    c.text(f(130.4, LEVEL), "1.4", pos="above right")

@@ -18,8 +18,8 @@ assert round(binomial(2, 10, 0.2), 3) == 0.302
 
 ALT = ("Two bar charts of probability, from 0 to 0.35, against the count k, from 0 to 8. Each has bars of a binomial "
        "distribution and dots of the Poisson distribution of mean 2. (a) 1000 trials with probability 0.002: every "
-       "dot sits on the top of its bar. (b) 10 trials with probability 0.2: the bars at 1, 2 and 3 stand above "
-       "their dots, those at 0 and at 5 and beyond below them.")
+       "dot sits on the top of its bar. (b) 10 trials with probability 0.2: the bars at 2 and 3 stand above "
+       "their dots, and the others end below them, the farthest at 0.")
 
 
 @figure("f6-01-poisson-limit", size=(FULL, 2.1), panels=2, share=False, alt=ALT)
@@ -30,4 +30,4 @@ def limit(a, b):
         for k in range(9):
             hbar(cv, f, k - 0.36, k + 0.36, binomial(k, n, eps), color="accent", k=0.65)
             f.point(k, poisson(k, 2), r=1.9, color="ink")
-        cv.caption = f"n = {n},\\ \\varepsilon = {eps}"
+        cv.caption = f"$n = {n}$, $\\varepsilon = {eps}$"

@@ -174,3 +174,31 @@ func TestChannels(t *testing.T) {
 		}
 	}
 }
+
+// The sidebands of exr:prb-sideband-choice: narrow, 112 to 118 and 133 to 139 GeV, and wide, 100 to 118 and 133 to
+// 151 GeV. Each gives b, and with it the tail of 12 or more, as the text prints them.
+func TestOtherSidebands(t *testing.T) {
+	ev, err := Read(extract)
+	if err != nil {
+		t.Fatal(err)
+	}
+	narrow := Count(ev, 112, 118) + Count(ev, 133, 139)
+	wide := Count(ev, 100, 118) + Count(ev, 133, 151)
+	if narrow != 3 || wide != 18 {
+		t.Fatalf("narrow %d, wide %d events, want 3 and 18", narrow, wide)
+	}
+	b, _ := Sideband(narrow, 12, 9)
+	near(t, "b narrow", b, 2.25, 1e-12)
+	near(t, "tail narrow", Tail(12, b), 4.466e-6, 5e-10)
+	b, _ = Sideband(wide, 36, 9)
+	near(t, "b wide", b, 4.5, 1e-12)
+	near(t, "tail wide", Tail(12, b), 0.0024043, 5e-8)
+}
+
+// One of the 37 bins of 3 GeV from 70 to 181 GeV holding 7 or more, if each held background of mean 1.4 alone.
+func TestAnyBin(t *testing.T) {
+	p := Tail(7, 1.4)
+	near(t, "P(7 or more | 1.4)", p, 0.00062231, 5e-9)
+	near(t, "P(7 | 1.4)", Poisson(7, 1.4), 0.00051577, 5e-9)
+	near(t, "any of 37", 1-math.Pow(1-p, 37), 0.02277, 5e-6)
+}

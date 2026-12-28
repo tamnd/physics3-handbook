@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="158.97pt" viewBox="0 0 373.2 158.97">
-<!-- figure f6-01-frequency from figs/F6/f6-01-frequency.py, function frequency; no label -->
-<metadata id="m3-figure">{"name": "f6-01-frequency", "source": "figs/F6/f6-01-frequency.py", "function": "frequency", "labels": [], "sha256": "50cd2aa220a220b1151027cb7e8b3e9779a72250aa47e9c93842fa4a28b1fccc", "alt": "Simulated data. A graph of the fraction of passes, from 0.85 to 1, against the number of trials, from 10 to 10 000 on a logarithmic axis. A shaded band around a dashed line at 0.94 narrows from left to right. A jagged curve starts with wide swings and settles inside the band, close to the dashed line."}</metadata>
+<!-- figure f6-01-frequency from figs/F6/f6-01-frequency.py, function frequency; fig:prb-frequency -->
+<metadata id="m3-figure">{"name": "f6-01-frequency", "source": "figs/F6/f6-01-frequency.py", "function": "frequency", "labels": ["fig:prb-frequency"], "sha256": "50cd2aa220a220b1151027cb7e8b3e9779a72250aa47e9c93842fa4a28b1fccc", "alt": "Simulated data. A graph of the fraction of passes, from 0.85 to 1, against the number of trials, from 10 to 10 000 on a logarithmic axis. A shaded band around a dashed line at 0.94 narrows from left to right. A jagged curve starts with wide swings and settles inside the band, close to the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

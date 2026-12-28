@@ -108,6 +108,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the observed count in the window'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the number of particles at the start and after a time $t$'
@@ -222,6 +225,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the number of passes, or a count'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the product $Bz^3$, the same at every distance on the axis'
@@ -1275,6 +1281,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the number of trials'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count in one strip'
@@ -1600,6 +1609,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'a standard uncertainty'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the variable $\pi d\theta_\mathrm{s}/\lambda$ of the visibility of a wide source'
@@ -1783,6 +1795,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the standard deviation of $k$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the wavenumber $1/\lambda$'
@@ -2288,6 +2303,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the expected signal in a window'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the standard deviation of a Gaussian density, or the power in the rule of the count'
@@ -3700,6 +3718,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the mean of a Poisson count'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the value of the measurand'
@@ -4430,6 +4451,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the expected background in a window'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the length over which the two-sided exponential falls'
@@ -4607,6 +4631,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # F6 chapter 1, Probability for data
+      - scope: F6/01-probability-for-data
+        meaning: 'the selection efficiency'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'what three slits give beyond pairs and single slits'
@@ -10092,3 +10119,24 @@ symbols:
     meaning: 'the resistance of a Thévenin equivalent'
     concept: thevenins-theorem
     volume: E2
+  # F6 Data Analysis for Physicists, chapter 1
+  - latex: '\bar{A}'
+    macro: '\bar{A}'
+    meaning: 'the negation of $A$'
+    volume: F6
+  - latex: '\varepsilon_{4\ell}'
+    macro: '\varepsilon_{4\ell}'
+    meaning: 'the efficiency of a whole event of four leptons'
+    volume: F6
+  - latex: '\hat\varepsilon'
+    macro: '\hat\varepsilon'
+    meaning: 'the estimate $k/n$ of an efficiency'
+    volume: F6
+  - latex: 'N_\mathrm{sb}'
+    macro: 'N_\mathrm{sb}'
+    meaning: 'the number of events in the sidebands'
+    volume: F6
+  - latex: 'w_\mathrm{sb}'
+    macro: 'w_\mathrm{sb}'
+    meaning: 'the total width of the sidebands'
+    volume: F6

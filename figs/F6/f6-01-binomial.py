@@ -35,4 +35,4 @@ def binom(a, b):
         cv.segment(f(m - s, 0.3), f(m + s, 0.3), color="ink", width=style.CTRL)
         for x in (m - s, m + s):
             cv.segment(f(x, 0.29), f(x, 0.31), color="ink", width=style.CTRL)
-        cv.caption = f"\\varepsilon = {eps}"
+        cv.caption = f"$\\varepsilon = {eps}$"

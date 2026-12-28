@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="157.12pt" viewBox="0 0 376.25 157.12">
-<!-- figure f6-01-tail from figs/F6/f6-01-tail.py, function tailfig; no label -->
-<metadata id="m3-figure">{"name": "f6-01-tail", "source": "figs/F6/f6-01-tail.py", "function": "tailfig", "labels": [], "sha256": "a1efaee472403be78c4ff9978eaa52a965f8d0c0d79b510f7475acbde131f5ee", "alt": "A bar chart of probability on a logarithmic axis, from 0.00001 to 1, against the count k, from 0 to 15. The bars rise to a top of about 0.19 at k = 4 and fall steadily after it. The bars from k = 12 to 15, near 0.001 and below, are in a different colour, and a label reads 12 or more, 0.00137. A dashed vertical line marks the mean 4.2."}</metadata>
+<!-- figure f6-01-tail from figs/F6/f6-01-tail.py, function tailfig; fig:prb-tail -->
+<metadata id="m3-figure">{"name": "f6-01-tail", "source": "figs/F6/f6-01-tail.py", "function": "tailfig", "labels": ["fig:prb-tail"], "sha256": "a1efaee472403be78c4ff9978eaa52a965f8d0c0d79b510f7475acbde131f5ee", "alt": "A bar chart of probability on a logarithmic axis, from 0.00001 to 1, against the count k, from 0 to 15. The bars rise to a top of about 0.19 at k = 4 and fall steadily after it. The bars from k = 12 to 15, near 0.001 and below, are in a different colour, and a label reads 12 or more, 0.00137. A dashed vertical line marks the mean 4.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

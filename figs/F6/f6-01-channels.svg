@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.93pt" height="150.24pt" viewBox="0 0 374.93 150.24">
-<!-- figure f6-01-channels from figs/F6/f6-01-channels.py, function channels; no label -->
-<metadata id="m3-figure">{"name": "f6-01-channels", "source": "figs/F6/f6-01-channels.py", "function": "channels", "labels": [], "sha256": "b6cc037592b0ac11a0058dd4ec2543586c819a11c98aa2eba261f0e0cee8b2d4", "alt": "A bar chart of the number of events in the window from 121 to 130 GeV, from 0 to 7, for three final states, each with a bar for 2011 and a bar for 2012. Four muons: 0 and 3. Four electrons: 1 and 2. Two electrons and two muons: 0 and 6. A legend names the two years by their colours."}</metadata>
+<!-- figure f6-01-channels from figs/F6/f6-01-channels.py, function channels; fig:prb-channels -->
+<metadata id="m3-figure">{"name": "f6-01-channels", "source": "figs/F6/f6-01-channels.py", "function": "channels", "labels": ["fig:prb-channels"], "sha256": "b6cc037592b0ac11a0058dd4ec2543586c819a11c98aa2eba261f0e0cee8b2d4", "alt": "A bar chart of the number of events in the window from 121 to 130 GeV, from 0 to 7, for three final states, each with a bar for 2011 and a bar for 2012. Four muons: 0 and 3. Four electrons: 1 and 2. Two electrons and two muons: 0 and 6. A legend names the two years by their colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
