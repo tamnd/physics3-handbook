@@ -42,4 +42,4 @@ Chương này dùng phép biến đổi Galilei, hệ số Lorentz, hai hiệu �
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy thử đoán về tàu thăm dò của @fig:lrt-opening. Đối với Trái Đất, tốc độ của nó phải lớn hơn $0{,}6c$, vì nó bay về phía trước so với tên lửa. Việc quy tắc Galilei thất bại với ánh sáng gợi ý rằng tốc độ ấy không phải là $1{,}2c$. Nó gần $0{,}6c$ hơn hay gần $c$ hơn? Hãy viết ra một con số kèm lí do. @sec:lrt-matrix tìm câu trả lời đầu tiên từ hai phép chuyển hệ, và mục thứ tư của chương tìm quy tắc cho hai tốc độ bất kì.
+Trước khi đọc tiếp, hãy thử đoán về tàu thăm dò của @fig:lrt-opening. Đối với Trái Đất, tốc độ của nó phải lớn hơn $0{,}6c$, vì nó bay về phía trước so với tên lửa. Việc quy tắc Galilei thất bại với ánh sáng gợi ý rằng tốc độ ấy không phải là $1{,}2c$. Nó gần $0{,}6c$ hơn hay gần $c$ hơn? Hãy viết ra một con số kèm lí do. @sec:lrt-matrix tìm câu trả lời đầu tiên từ hai phép chuyển hệ, và @sec:lrt-velocities tìm quy tắc cho hai tốc độ bất kì.

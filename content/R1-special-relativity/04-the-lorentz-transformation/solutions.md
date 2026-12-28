@@ -33,6 +33,27 @@ title: Solutions
 4. $\Lambda(-\beta)$ takes the coordinates of $S'$ back to $S$, since $S$ moves at $-v$ along $S'$. A trip to $S'$ and back gives every event its own coordinates again, and the matrix that does that is the unit matrix.
 :::
 
+::: answer chk:lrt-velocities
+1. By @eq:lrt-add, $u = (-0.5c + 0.5c)/(1 - 0.25) = 0$. The probe is at rest for the Earth.
+2. $u = (c + 0.8c)/(1 + 0.8) = 1.8c/1.8 = c$.
+3. $1 - \beta_u = 0.1 \times 0.1/(1 + 0.81) = 0.01/1.81 = 0.0055$, so $\beta_u = 0.9945$.
+4. $u_x = (0 + 0.8c)/(1 + 0) = 0.8c$ and $u_y = 0$. The stone keeps the velocity of the rocket.
+:::
+
+::: answer chk:lrt-rapidity
+1. $\phi = \tfrac12 \ln(1.8/0.2) = \tfrac12 \ln 9 = \ln 3 = 1.099$.
+2. The rapidity is 2, so $\beta = \tanh 2 = (e^4 - 1)/(e^4 + 1) = 53.60/55.60 = 0.964$.
+3. The series gives $\phi = \beta + \beta^3/3 + \dots$, and $\beta^3/3 = 3.3 \times 10^{-7}$ at $\beta = 0.01$.
+4. $g\tau/c = 0.5 \times 1.0326 = 0.5163$, so $\beta = \tanh 0.5163 = 0.475$.
+:::
+
+::: answer chk:lrt-fizeau
+1. $f = 1 - 1/1.50^2 = 1 - 0.444 = 0.556$.
+2. By @eq:lrt-fizeau-shift both shifts carry the same factor $8Ln^2w/(\lambda c)$. Their ratio is $f/1 = f$, and the wavelength cancels.
+3. The shift is proportional to $w$, so $0.40 \times 4/7.059 = 0.23$ fringe.
+4. $f = 1 - 1/1.0003^2 = 0.0006$. The shift is that fraction of the shift for the full drag, far below a tenth of a fringe.
+:::
+
 ## Exercises
 
 ::: answer exr:lrt-coordinates
@@ -117,4 +138,118 @@ For (a) and (b), the marks are made at $t = 0$, so put $t = 0$ into the two line
 
 ::: solution exr:lrt-galilean-matrix
 (a) In metres the rule reads $ct' = ct$ and $x' = x - \beta ct$. So the matrix has the rows $(1, 0)$ and $(-\beta, 1)$. Its determinant is $1 \times 1 - 0 \times (-\beta) = 1$. The inverse is the same matrix with $+\beta$, the Galilean rule at the speed $-v$. (b) Row by column, the product of the matrices for $\beta_2$ and $\beta_1$ has the rows $(1, 0)$ and $(-\beta_1 - \beta_2, 1)$. That is the rule for the speed $(\beta_1 + \beta_2)c$, with no limit. (c) The column $(1, 1)$ goes to $(1, 1 - \beta)$, so $x' = (1 - \beta)\,ct'$. The light moves at $(1 - \beta)c = c - v$ in $S'$. The Galilean matrix keeps areas, as a boost does, but it does not keep light.
+:::
+
+::: answer exr:lrt-add-numbers
+(a) $0.966c$. (b) $0.727c$, still forward. (c) $1.4c$ and $0.4c$.
+:::
+
+::: solution exr:lrt-add-numbers
+(a) By @eq:lrt-add with $u' = 0.5c$ and $v = 0.9c$, $u = (0.5 + 0.9)c/(1 + 0.45) = 1.4c/1.45 = 0.966c$. (b) Now $u' = -0.5c$, so $u = (-0.5 + 0.9)c/(1 - 0.45) = 0.4c/0.55 = 0.727c$. The probe still moves forward for the Earth. (c) The Galilean sums are $1.4c$ and $0.4c$. The first exceeds $c$, and the second is too small, since the denominator $1 - 0.45$ enlarges the result.
+:::
+
+::: answer exr:lrt-closing
+(a) $0.9945c$. (b) $1.8c$. (c) No body and no signal moves at that rate.
+:::
+
+::: solution exr:lrt-closing
+(a) Let rocket A move at $v = 0.9c$, and rocket B at $u = -0.9c$ in the frame of the Earth. By @eq:lrt-add-inverse, B moves in the frame of A at $u' = (-0.9 - 0.9)c/(1 + 0.81) = -1.8c/1.81 = -0.9945c$. (b) In the frame of the Earth each rocket covers $0.9c$ each second toward the other, so the gap shrinks at $1.8c$. (c) The rate in (b) is the change of a distance between two bodies, both measured in the frame of the Earth. It is not the velocity of any body in any frame, and nothing travels across the gap at that rate. The postulates limit the speed of bodies and signals, so a rate of $1.8c$ breaks no rule.
+:::
+
+::: answer exr:lrt-across-numbers
+(a) $u_x = 0.8c$ and $u_y = 0.36c$. (b) $0.877c$ at $24.2^\circ$. (c) $1.00c$.
+:::
+
+::: solution exr:lrt-across-numbers
+(a) Here $u'_x = 0$, $u'_y = 0.6c$ and $\gamma = 5/3$. By @eq:lrt-add-across, $u_x = 0.8c$ and $u_y = 0.6c/(5/3) = 0.36c$. (b) The speed is $\sqrt{0.64 + 0.1296}\,c = \sqrt{0.7696}\,c = 0.877c$. The angle is $\arctan(0.36/0.8) = 24.2^\circ$. (c) The Galilean rule keeps $u_y = 0.6c$, so its speed is $\sqrt{0.64 + 0.36}\,c = 1.00c$, as fast as light.
+:::
+
+::: answer exr:lrt-light-any-angle
+(a) The square of the speed comes out as $c^2$. (b) $\cos\theta = u_x/c$. (c) $53.1^\circ$.
+:::
+
+::: hint exr:lrt-light-any-angle
+In (a), use $1 - \beta^2 = 1/\gamma^2$ and $\sin^2\theta' = 1 - \cos^2\theta'$ in the numerator.
+:::
+
+::: solution exr:lrt-light-any-angle
+(a) By @eq:lrt-add-across with $v = \beta c$,
+
+$$
+u_x = c\,\frac{\cos\theta' + \beta}{1 + \beta\cos\theta'} , \qquad u_y = c\,\frac{\sin\theta'}{\gamma\,(1 + \beta\cos\theta')} .
+$$
+
+The sum of the squares has the denominator $(1 + \beta\cos\theta')^2$. With $1/\gamma^2 = 1 - \beta^2$ its numerator is $c^2$ times
+
+$$
+(\cos\theta' + \beta)^2 + (1 - \beta^2)\sin^2\theta' = 1 + 2\beta\cos\theta' + \beta^2\cos^2\theta' = (1 + \beta\cos\theta')^2 .
+$$
+
+The middle step uses $\cos^2\theta' + \sin^2\theta' = 1$ and $\beta^2 - \beta^2\sin^2\theta' = \beta^2\cos^2\theta'$. So $u_x^2 + u_y^2 = c^2$. (b) The speed is $c$, so $\cos\theta = u_x/c$, which is the formula. (c) At $\theta' = 90^\circ$, $\cos\theta = 0.6$ and $\theta = 53.1^\circ$. The light leans forward in $S$. Chapter 10 meets this shift of directions as the aberration of light.
+:::
+
+::: answer exr:lrt-rapidity-numbers
+(a) $\ln 2 = 0.693$ and $\ln 3 = 1.099$. (b) $\ln 6$, and $\beta = 35/37 = 0.9459$. (c) The same.
+:::
+
+::: solution exr:lrt-rapidity-numbers
+(a) By @eq:lrt-rapidity, $\tfrac12 \ln(1.6/0.4) = \tfrac12 \ln 4 = \ln 2$ and $\tfrac12 \ln(1.8/0.2) = \tfrac12 \ln 9 = \ln 3$. (b) The sum is $\ln 2 + \ln 3 = \ln 6$. Then $e^{2\phi} = 36$ and $\beta = (36 - 1)/(36 + 1) = 35/37 = 0.9459$. (c) By @eq:lrt-two-boosts, $\beta = (0.6 + 0.8)/(1 + 0.48) = 1.4/1.48 = 0.9459$.
+:::
+
+::: answer exr:lrt-ten-boosts
+(a) $0.763c$. (b) 27 boosts. (c) $1.0c$.
+:::
+
+::: solution exr:lrt-ten-boosts
+(a) One boost has the rapidity $\tfrac12 \ln(1.1/0.9) = 0.10034$. Ten have $1.0034$, so $\beta = \tanh 1.0034 = 0.763$. (b) The rapidity of $0.99c$ is $\tfrac12 \ln(1.99/0.01) = \tfrac12 \ln 199 = 2.6467$. Then $2.6467/0.10034 = 26.4$, so 26 boosts fall short and 27 boosts pass $0.99c$. (c) The Galilean rule adds ten times $0.1c$ and gives $1.0c$, the speed of light.
+:::
+
+::: answer exr:lrt-doppler-rapidity
+(a) Both equal $\sqrt{(1 \pm \beta)/(1 \mp \beta)}$. (b) The factor of two boosts is $e^{\phi_1}e^{\phi_2}$, which must equal $e^{\phi}$.
+:::
+
+::: solution exr:lrt-doppler-rapidity
+(a) Since $\gamma = 1/\sqrt{(1 - \beta)(1 + \beta)}$, the product $\gamma(1 + \beta)$ is $\sqrt{(1 + \beta)/(1 - \beta)}$. By @eq:lrt-rapidity that root is $e^\phi$. In the same way $\gamma(1 - \beta) = \sqrt{(1 - \beta)/(1 + \beta)} = e^{-\phi}$. (b) By @eq:lrt-light-rays the first boost multiplies the column $(1, -1)$ by $e^{\phi_1}$, and the second multiplies the result by $e^{\phi_2}$. The combined boost multiplies it by $e^{\phi}$, by the same equation. So $e^{\phi} = e^{\phi_1}e^{\phi_2} = e^{\phi_1 + \phi_2}$, and $\phi = \phi_1 + \phi_2$.
+:::
+
+::: answer exr:lrt-rocket-trip
+(a) $0.950c$. (b) 3.54 years. (c) 5.87 years.
+:::
+
+::: hint exr:lrt-rocket-trip
+Use the second line of @eq:lrt-rocket to find $g\tau/c$ at the middle of the trip. The second half mirrors the first.
+:::
+
+::: solution exr:lrt-rocket-trip
+(a) At the middle $x = 2.12$ light years. By @eq:lrt-rocket, $\cosh(g\tau/c) = 1 + 2.12/0.9684 = 3.1892$. Then $\sinh(g\tau/c) = \sqrt{3.1892^2 - 1} = 3.0284$, and the top speed is $\beta = \sinh/\cosh = 3.0284/3.1892 = 0.950$. (b) The rapidity is $g\tau/c = \ln(3.1892 + 3.0284) = \ln 6.2176 = 1.8274$. So the first half takes $\tau = 1.8274 \times 0.9684 = 1.7697$ years of the crew. The second half is the mirror image and takes as long, 3.54 years in all. (c) For the Earth the first half takes $t = 0.9684 \times 3.0284 = 2.9327$ years, so the trip lasts 5.87 years. Light needs 4.24 years, so the rocket arrives later than light, as it must.
+:::
+
+::: answer exr:lrt-drag-second-order
+(a) The series of $1/(1 + w/(nc))$ to the second order gives the result. (b) \qty{5.5e-8}{m/s}, about $2 \times 10^{-8}$ of $fw$.
+:::
+
+::: solution exr:lrt-drag-second-order
+(a) Write $\epsilon = w/(nc)$. To the second order $1/(1 + \epsilon) = 1 - \epsilon + \epsilon^2$. Then
+
+$$
+u = \left(\frac{c}{n} + w\right)\left(1 - \frac{w}{nc} + \frac{w^2}{n^2c^2}\right) = \frac{c}{n} + w - \frac{w}{n^2} - \frac{w^2}{nc} + \frac{w^2}{n^3c} ,
+$$
+
+with a term of the third order dropped. The last two terms make $-(w^2/(nc))(1 - 1/n^2) = -fw^2/(nc)$. (b) With $f = 0.4372$, $fw^2/(nc) = 0.4372 \times 7.059^2/(1.333 \times 2.998 \times 10^8) = 21.79/(3.996 \times 10^8) = \qty{5.45e-8}{m/s}$. The first-order gain is $fw = \qty{3.086}{m/s}$, so the ratio is $1.8 \times 10^{-8}$.
+:::
+
+::: answer exr:lrt-fizeau-air
+(a) $f = 0.00058$. (b) 0.00048 fringe. (c) No.
+:::
+
+::: solution exr:lrt-fizeau-air
+(a) $f = 1 - 1/1.00029^2 = 1 - 0.99942 = 0.00058$. For $n$ near 1, $f$ is close to $2(n - 1)$. (b) The double shift is proportional to $f$, so it is $0.82 \times 0.00058 = 0.00048$ fringe. Fizeau printed 0.000465, from a slightly different index of air. (c) A tenth of a fringe is about 200 times larger, so the shift was far too small to see. A full drag would have given 0.82 fringe, which he would have seen at once.
+:::
+
+::: answer exr:lrt-fizeau-wavelength
+(a) \qty{541}{nm}. (b) Green.
+:::
+
+::: solution exr:lrt-fizeau-wavelength
+(a) Solve @eq:lrt-fizeau-shift for the wavelength: $\lambda = 8Ln^2fw/(c\,\Delta N)$. With $f = 1$ and $n^2 = 1.7769$, $\lambda = 8 \times 1.487 \times 1.7769 \times 7.059/(2.998 \times 10^8 \times 0.92) = 149.21/(2.758 \times 10^8) = \qty{5.41e-7}{m}$, or \qty{541}{nm}. (b) Light of \qty{541}{nm} is green, near the middle of the visible range and near the peak of sunlight. A different wavelength would change both of Fizeau's predictions by the same factor, and their ratio not at all.
 :::
