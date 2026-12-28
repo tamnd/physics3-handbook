@@ -1,0 +1,72 @@
+# R1, chapter 8, fig:emc-triangle. The right triangle of E^2 = (pc)^2 + (mc^2)^2 (eq:emc-relation) for an electron
+# of kinetic energy K, with E = mc^2 + K and mc^2 = 0.51099895 MeV, and the point (pc, E) on the curve of the
+# electron in a graph of E against pc. The angle theta at the top of the triangle has sin theta = pc/E = beta
+# (eq:emc-velocity) and cos theta = 1/gamma. As K grows, theta nears 90 degrees, the triangle grows thin and E nears
+# pc; Newton's E = mc^2 + p^2/2m runs far above. The start value is the electron of K = 1 MeV of the figure and of
+# ex:emc-electron-mev: E = 1.511 MeV, pc = 1.422 MeV, beta = 0.941, theta = 70.2 degrees.
+inputs:
+  - key: K
+    label:
+      en: "Kinetic energy of the electron, <var>K</var> (MeV)"
+      vi: "Động năng của electron, <var>K</var> (MeV)"
+    min: 0
+    max: 3
+    step: 0.01
+    start: 1
+readout:
+  - key: E
+    label:
+      en: "Energy, <var>E</var> = <var>mc</var><sup>2</sup> + <var>K</var>"
+      vi: "Năng lượng, <var>E</var> = <var>mc</var><sup>2</sup> + <var>K</var>"
+    unit: "MeV"
+    digits: 3
+  - key: pc
+    label:
+      en: "Momentum times <var>c</var>, <var>pc</var>"
+      vi: "Động lượng nhân <var>c</var>, <var>pc</var>"
+    unit: "MeV"
+    digits: 3
+  - key: beta
+    label:
+      en: "Speed, <var>u</var>/<var>c</var> = sin <var>θ</var>"
+      vi: "Tốc độ, <var>u</var>/<var>c</var> = sin <var>θ</var>"
+    unit: ""
+    digits: 3
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var> = 1/cos <var>θ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var> = 1/cos <var>θ</var>"
+    unit: ""
+    digits: 3
+say:
+  rest:
+    en: "At rest only the upright side of the triangle is left: E = mc² = 0.511 MeV, pc = 0 and θ = 0."
+    vi: "Khi đứng yên, tam giác chỉ còn cạnh đứng: E = mc² = 0,511 MeV, pc = 0 và θ = 0."
+  slow:
+    en: "A slow electron: pc is small beside mc², and Newton's curve still lies close to the solid one."
+    vi: "Một electron chậm: pc nhỏ so với mc², và đường của Newton vẫn còn sát đường liền."
+  move:
+    en: "The long side E = {E} MeV is longer than pc = {pc} MeV. The angle at the top has sin θ = u/c = {beta}."
+    vi: "Cạnh dài E = {E} MeV lớn hơn pc = {pc} MeV. Góc ở đỉnh trên có sin θ = u/c = {beta}."
+  fast:
+    en: "The triangle has grown thin: E = {E} MeV and pc = {pc} MeV are nearly equal, and u/c = {beta} is close to 1."
+    vi: "Tam giác đã rất dẹt: E = {E} MeV và pc = {pc} MeV gần bằng nhau, còn u/c = {beta} đã gần bằng 1."
+checks:
+  # the electron of the figure, K = 1 MeV, computed in Python with mc^2 = 0.51099895 MeV
+  - in: {}
+    out: {E: 1.5109989499999998, pc: 1.4219697254161214, beta: 0.9410792280273402, gamma: 2.9569511835591835, theta: 70.23359569295549, newton: 2.4894745417795914, say: move}
+  # at rest
+  - in: {K: 0}
+    out: {E: 0.51099895, pc: 0, beta: 0, gamma: 1, theta: 0, say: rest}
+  # a slow electron, K = 0.05 MeV: theta = 24.4 degrees, below the 25 degrees at which the angle is drawn
+  - in: {K: 0.05}
+    out: {E: 0.56099895, pc: 0.23151651129023176, beta: 0.41268617577667793, say: slow}
+  # K = 0.1 MeV, the first step of move
+  - in: {K: 0.1}
+    out: {pc: 0.3349623710209849, beta: 0.5482208619523568, say: move}
+  # K = 2 MeV, the first step of fast
+  - in: {K: 2}
+    out: {E: 2.51099895, pc: 2.4584539450638485, beta: 0.9790740633578714, say: fast}
+  # the high end, K = 3 MeV
+  - in: {K: 3}
+    out: {E: 3.51099895, pc: 3.4736139250066347, beta: 0.9893520261538771, gamma: 6.870853550677551, say: fast}

@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-08-size.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'kinetic energy': 'động năng'
+'attraction': 'lực hút'
+'sum': 'tổng'
+'Three curves against the size b from 0 to 4. The kinetic energy, brown, comes down steeply from the top and creeps to zero. The attraction, blue, comes up from below and creeps to zero more slowly. Their sum, black, falls from the top, crosses zero at one half, has its lowest place at 1 with the energy minus 1, marked by a dot, and rises slowly towards zero.': 'Ba đường cong theo kích thước b từ 0 đến 4. Động năng, màu nâu, từ trên cao xuống dốc rồi tiến chậm về không. Phần của lực hút, màu xanh, từ phía dưới lên và tiến về không chậm hơn. Tổng của chúng, màu đen, từ trên cao xuống, cắt số không tại một phần hai, có chỗ thấp nhất tại 1 với năng lượng trừ 1, đánh dấu bằng một chấm, rồi tăng chậm về không.'

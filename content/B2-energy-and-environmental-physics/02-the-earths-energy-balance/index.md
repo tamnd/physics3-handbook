@@ -10,7 +10,7 @@ The Sun gives each square metre at the top of the air $\qty{1361}{W}$ when it st
 
 These numbers raise a question. If the Earth were a ball that took in its sunlight and gave it all back as infrared, how warm would it be? The answer, about $\qty{255}{K}$, is far colder than the ground we live on. The figure shows a first clue. The ground sends up more infrared than the sunlight it receives, because the air sends infrared back down to it.
 
-This chapter builds the energy balance of a planet step by step. We start with the sunlight that reaches the Earth, how a round planet shares it, and how it changes with the latitude and the season. Then we measure the part sent back, the albedo, with the data of CERES. Then we balance the absorbed sunlight against the infrared output and find the emission temperature. The Moon, with its hot days and cold nights, tests the result against real measurements.
+This chapter builds the energy balance of a planet step by step. We start with the sunlight that reaches the Earth, how a round planet shares it, and how it changes with the latitude and the season. Then we measure the part sent back, the albedo, with the data of CERES. Then we balance the absorbed sunlight against the infrared output and find the emission temperature. The Moon, with its hot days and cold nights, tests the result against real measurements. Mercury, Venus and Mars test it again, and show what the air of a planet adds. Last we give the Earth a heat capacity, read how far it is from balance today, and measure the sunlight at the ground with a black can.
 
 ## Goals
 
@@ -22,7 +22,10 @@ After this chapter you can:
 - write the energy balance of a planet and compute its emission temperature, $\qty{255}{K}$ for the Earth;
 - find how the emission temperature changes with the solar irradiance and with the albedo;
 - explain why hot days and cold nights give a mean temperature below $(\overline{T^4})^{1/4}$, and test it on the Moon;
-- read from CERES data how the air and the ocean carry energy from the tropics to the poles.
+- read from CERES data how the air and the ocean carry energy from the tropics to the poles;
+- compare the emission and the surface temperatures of Mercury, Venus, the Earth and Mars, and name the $\qty{33}{K}$ that the air of the Earth adds;
+- write the equation of a planet with a heat capacity, find its relaxation time, and read the present imbalance of about $\qty{1}{W/m^2}$;
+- measure the direct sunlight with a black can of water, and extrapolate it to a path with no air.
 
 ## Are you ready?
 

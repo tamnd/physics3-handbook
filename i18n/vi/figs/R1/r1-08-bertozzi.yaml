@@ -1,0 +1,7 @@
+# The labels of figs/R1/r1-08-bertozzi.py in Vietnamese.
+'(a)~speed': '(a)~tốc độ'
+'(b)~time of flight': '(b)~thời gian bay'
+'Newton': 'Newton'
+'Einstein': 'Einstein'
+'light': 'ánh sáng'
+'Two graphs side by side against the kinetic energy of an electron on a log scale, from 0.05 to 20 MeV. The first shows the speed over c. Newton''s dashed curve rises steeply, crosses 1 at 0.255 MeV and leaves the top. Einstein''s solid curve rises more slowly and bends over below the dotted line at 1. Five dots, at 0.5, 1, 1.5, 4.5 and 15 MeV, lie on or near the solid curve, from 0.87 to 1.00. The second shows the time of flight over 8.4 metres, in units of 10 to the minus 8 seconds. The solid curve falls towards the dotted line of light at 2.80, the dashed curve of Newton falls far below it, and the five dots lie near the solid curve, from 3.23 to 2.80.': 'Hai đồ thị đặt cạnh nhau theo động năng của electron trên thang logarit, từ 0,05 tới 20 MeV. Đồ thị thứ nhất cho tốc độ chia cho c. Đường nét đứt của Newton vọt lên dốc, cắt mức 1 tại 0,255 MeV rồi ra khỏi đỉnh hình. Đường liền của Einstein lên chậm hơn và uốn cong lại bên dưới đường chấm chấm tại 1. Năm chấm, tại 0,5; 1; 1,5; 4,5 và 15 MeV, nằm trên hoặc sát đường liền, từ 0,87 tới 1,00. Đồ thị thứ hai cho thời gian bay qua 8,4 mét, theo đơn vị 10 mũ trừ 8 giây. Đường liền giảm dần về đường chấm chấm của ánh sáng tại 2,80, đường nét đứt của Newton xuống thấp hơn nhiều, và năm chấm nằm sát đường liền, từ 3,23 tới 2,80.'

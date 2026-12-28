@@ -1,0 +1,63 @@
+# Q2, chapter 8, fig:hyd-runaway. The function u of the distance for any energy, up to rho = 30. The strip at the left shows
+# the levels n = 1 to 3 that exist for this l, and the chosen energy as a dot. nodes counts the nodes between 0 and 30.
+inputs:
+  - key: e
+    label:
+      en: "Energy, in units of 13.6 eV"
+      vi: "Năng lượng, theo đơn vị 13,6 eV"
+    min: -1.1
+    max: -0.1
+    step: 0.0005
+    start: -0.95
+  - key: l
+    label:
+      en: "Angular momentum number l"
+      vi: "Số lượng tử mômen động lượng l"
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: ev
+    label:
+      en: "Energy, in electronvolts"
+      vi: "Năng lượng, tính bằng electronvôn"
+    digits: 2
+  - key: nodes
+    label:
+      en: "Nodes in the picture"
+      vi: "Số nút trong hình"
+    digits: 0
+say:
+  level:
+    en: "The curve ends in a tail. This energy is a level."
+    vi: "Đường cong kết thúc bằng một cái đuôi. Năng lượng này là một mức."
+  up:
+    en: "The curve runs away upwards. No state has this energy. Go on until the tail flips."
+    vi: "Đường cong chạy mất về phía trên. Không trạng thái nào có năng lượng này. Hãy đổi tiếp cho đến khi cái đuôi lật sang phía kia."
+  down:
+    en: "The curve runs away downwards. No state has this energy. Go on until the tail flips."
+    vi: "Đường cong chạy mất về phía dưới. Không trạng thái nào có năng lượng này. Hãy đổi tiếp cho đến khi cái đuôi lật sang phía kia."
+checks:
+  - in: {}
+    out: {ev: -12.9181, nodes: 1, say: down}
+  - in: {e: -1}
+    out: {ev: -13.598, nodes: 0, say: level}
+  - in: {e: -1.05}
+    out: {ev: -14.2779, nodes: 0, say: up}
+  - in: {e: -0.9995}
+    out: {ev: -13.591201000000002, nodes: 1, say: down}
+  - in: {e: -0.25}
+    out: {ev: -3.3995, nodes: 1, say: level}
+  - in: {e: -0.25, l: 1}
+    out: {ev: -3.3995, nodes: 0, say: level}
+  - in: {e: -0.25, l: 2}
+    out: {ev: -3.3995, nodes: 0, say: up}
+  - in: {e: -0.111}
+    out: {ev: -1.509378, nodes: 2, say: up}
+  - in: {e: -0.1115}
+    out: {ev: -1.516177, nodes: 2, say: up}
+  - in: {e: -0.1115, l: 2}
+    out: {ev: -1.516177, nodes: 0, say: up}
+  - in: {e: -0.2, l: 1}
+    out: {ev: -2.7196000000000002, nodes: 1, say: down}
