@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.19pt" height="146.84pt" viewBox="0 0 371.19 146.84">
-<!-- figure f6-04-intervals from figs/F6/f6-04-intervals.py, function intervals; no label -->
-<metadata id="m3-figure">{"name": "f6-04-intervals", "source": "figs/F6/f6-04-intervals.py", "function": "intervals", "labels": [], "sha256": "fe7dce7e62e569ab10204e7138e04ebb7b3f95b9da3429457b177a78e3173ed3", "alt": "Two graphs. (a) A skewed density of mu from 0 to 30 with its peak near 12. Above it two horizontal bars: the upper from 6.9 to 21.0, the lower from 6.4 to 20.2. A dotted horizontal line joins the two points of the curve at 6.4 and 20.2, which stand at the same low height. (b) A density of the signal s from 0 to 10 that is highest at s = 0, at 0.63, and falls away to the right. The area under it from 0 to 4.14 is shaded, and a dashed vertical line stands at 2.10."}</metadata>
+<!-- figure f6-04-intervals from figs/F6/f6-04-intervals.py, function intervals; fig:bay-intervals -->
+<metadata id="m3-figure">{"name": "f6-04-intervals", "source": "figs/F6/f6-04-intervals.py", "function": "intervals", "labels": ["fig:bay-intervals"], "sha256": "fe7dce7e62e569ab10204e7138e04ebb7b3f95b9da3429457b177a78e3173ed3", "alt": "Two graphs. (a) A skewed density of mu from 0 to 30 with its peak near 12. Above it two horizontal bars: the upper from 6.9 to 21.0, the lower from 6.4 to 20.2. A dotted horizontal line joins the two points of the curve at 6.4 and 20.2, which stand at the same low height. (b) A density of the signal s from 0 to 10 that is highest at s = 0, at 0.63, and falls away to the right. The area under it from 0 to 4.14 is shaded, and a dashed vertical line stands at 2.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.17pt" height="135.57pt" viewBox="0 0 374.17 135.57">
-<!-- figure f6-04-update from figs/F6/f6-04-update.py, function update; no label -->
-<metadata id="m3-figure">{"name": "f6-04-update", "source": "figs/F6/f6-04-update.py", "function": "update", "labels": [], "sha256": "46619212e3aa54bd19d013513ea88dfa541c54f67b312f67d7e88fdbc2292aac", "alt": "A graph of probability density from 0 to 1 against the mean mu from 0 to 12. A dashed bell-shaped curve, the prior, peaks near 4 with a height of 0.4. A taller and narrower solid curve, the posterior after 20 counts, peaks near 5.7 with a height of 0.8. A dotted vertical line marks the true mean 6, just to the right of the peak of the posterior."}</metadata>
+<!-- figure f6-04-update from figs/F6/f6-04-update.py, function update; fig:bay-update -->
+<metadata id="m3-figure">{"name": "f6-04-update", "source": "figs/F6/f6-04-update.py", "function": "update", "labels": ["fig:bay-update"], "sha256": "46619212e3aa54bd19d013513ea88dfa541c54f67b312f67d7e88fdbc2292aac", "alt": "A graph of probability density from 0 to 1 against the mean mu from 0 to 12. A dashed bell-shaped curve, the prior, peaks near 4 with a height of 0.4. A taller and narrower solid curve, the posterior after 20 counts, peaks near 5.7 with a height of 0.8. A dotted vertical line marks the true mean 6, just to the right of the peak of the posterior."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

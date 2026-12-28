@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.38pt" height="107.4pt" viewBox="0 0 376.38 107.4">
-<!-- figure f6-04-marginal from figs/F6/f6-04-marginal.py, function marginal; no label -->
-<metadata id="m3-figure">{"name": "f6-04-marginal", "source": "figs/F6/f6-04-marginal.py", "function": "marginal", "labels": [], "sha256": "0babb6c483a1c146e74e8bd5490340cbb6a057efde5cef3ec5b799f5770813cb", "alt": "Three small graphs. (a) Three bell-shaped curves of the offset delta from -0.01 to 0.065. A low wide accent curve and a tall narrow solid curve both peak at 0.032; a tall narrow dashed curve peaks at 0.005. (b) A skewed density of mu from 0 to 30 with three vertical marks close together at 12, 12.7 and 13. (c) A skewed density of tau from 0.03 to 0.16 with three vertical marks at 0.071, 0.079 and 0.083."}</metadata>
+<!-- figure f6-04-marginal from figs/F6/f6-04-marginal.py, function marginal; fig:bay-marginal -->
+<metadata id="m3-figure">{"name": "f6-04-marginal", "source": "figs/F6/f6-04-marginal.py", "function": "marginal", "labels": ["fig:bay-marginal"], "sha256": "0babb6c483a1c146e74e8bd5490340cbb6a057efde5cef3ec5b799f5770813cb", "alt": "Three small graphs. (a) Three bell-shaped curves of the offset delta from -0.01 to 0.065. A low wide accent curve and a tall narrow solid curve both peak at 0.032; a tall narrow dashed curve peaks at 0.005. (b) A skewed density of mu from 0 to 30 with three vertical marks close together at 12, 12.7 and 13. (c) A skewed density of tau from 0.03 to 0.16 with three vertical marks at 0.071, 0.079 and 0.083."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
