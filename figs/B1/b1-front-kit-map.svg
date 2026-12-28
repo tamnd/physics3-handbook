@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.83pt" height="206.44pt" viewBox="0 0 359.83 206.44">
 <!-- figure b1-front-kit-map from figs/B1/b1-front-kit-map.py, function kit_map; fig:b1-kit-map -->
-<metadata id="m3-figure">{"name": "b1-front-kit-map", "source": "figs/B1/b1-front-kit-map.py", "function": "kit_map", "labels": ["fig:b1-kit-map"], "sha256": "8d5e9d51f6cb89acf6291b538441b4d07da63762daeeeba396dafb640e50e3fe", "alt": "A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone is used in all twelve chapters. The tape measure is used in Chapters 1, 2, 3, 5, 9 and 12, the tripod in Chapters 1, 3, 5, 8 and 10. Each of the last eight items is used in one or two chapters."}</metadata>
+<metadata id="m3-figure">{"name": "b1-front-kit-map", "source": "figs/B1/b1-front-kit-map.py", "function": "kit_map", "labels": ["fig:b1-kit-map"], "sha256": "c901a0025c72fbc06baa47bfc19a2dd861e0c75c11c51f6a1dcc28fdf9e46957", "alt": "A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone is used in all twelve chapters. The tape measure is used in Chapters 1, 2, 3, 5, 9 and 12, the tripod in Chapters 1, 3, 5, 8 and 10. Each of the last eight items is used in one or two chapters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,9 +192,11 @@
 <path fill="#a1381b" d="M 350.75 65.32 C 350.75 64 349.68 62.93 348.37 62.93 C 347.05 62.93 345.98 64 345.98 65.32 C 345.98 66.63 347.05 67.7 348.37 67.7 C 349.68 67.7 350.75 66.63 350.75 65.32 Z M 350.75 65.32 "/>
 <path fill="#a1381b" d="M 155.07 77.39 C 155.07 76.07 154 75 152.68 75 C 151.36 75 150.3 76.07 150.3 77.39 C 150.3 78.7 151.36 79.77 152.68 79.77 C 154 79.77 155.07 78.7 155.07 77.39 Z M 155.07 77.39 "/>
 <path fill="#a1381b" d="M 190.66 77.39 C 190.66 76.07 189.59 75 188.27 75 C 186.96 75 185.89 76.07 185.89 77.39 C 185.89 78.7 186.96 79.77 188.27 79.77 C 189.59 79.77 190.66 78.7 190.66 77.39 Z M 190.66 77.39 "/>
-<path fill="#a1381b" d="M 208.44 89.43 C 208.44 88.11 207.37 87.05 206.05 87.05 C 204.74 87.05 203.67 88.11 203.67 89.43 C 203.67 90.75 204.74 91.82 206.05 91.82 C 207.37 91.82 208.44 90.75 208.44 89.43 Z M 208.44 89.43 "/>
+<path fill="#a1381b" d="M 155.07 89.43 C 155.07 88.11 154 87.05 152.68 87.05 C 151.36 87.05 150.3 88.11 150.3 89.43 C 150.3 90.75 151.36 91.82 152.68 91.82 C 154 91.82 155.07 90.75 155.07 89.43 Z M 155.07 89.43 "/>
 <path fill="#a1381b" d="M 244 89.43 C 244 88.11 242.94 87.05 241.62 87.05 C 240.3 87.05 239.23 88.11 239.23 89.43 C 239.23 90.75 240.3 91.82 241.62 91.82 C 242.94 91.82 244 90.75 244 89.43 Z M 244 89.43 "/>
+<path fill="#a1381b" d="M 261.81 89.43 C 261.81 88.11 260.75 87.05 259.43 87.05 C 258.11 87.05 257.04 88.11 257.04 89.43 C 257.04 90.75 258.11 91.82 259.43 91.82 C 260.75 91.82 261.81 90.75 261.81 89.43 Z M 261.81 89.43 "/>
 <path fill="#a1381b" d="M 297.38 89.43 C 297.38 88.11 296.31 87.05 294.99 87.05 C 293.68 87.05 292.61 88.11 292.61 89.43 C 292.61 90.75 293.68 91.82 294.99 91.82 C 296.31 91.82 297.38 90.75 297.38 89.43 Z M 297.38 89.43 "/>
+<path fill="#a1381b" d="M 350.75 89.43 C 350.75 88.11 349.68 87.05 348.37 87.05 C 347.05 87.05 345.98 88.11 345.98 89.43 C 345.98 90.75 347.05 91.82 348.37 91.82 C 349.68 91.82 350.75 90.75 350.75 89.43 Z M 350.75 89.43 "/>
 <path fill="#a1381b" d="M 244 101.47 C 244 100.16 242.94 99.09 241.62 99.09 C 240.3 99.09 239.23 100.16 239.23 101.47 C 239.23 102.79 240.3 103.86 241.62 103.86 C 242.94 103.86 244 102.79 244 101.47 Z M 244 101.47 "/>
 <path fill="#a1381b" d="M 261.81 101.47 C 261.81 100.16 260.75 99.09 259.43 99.09 C 258.11 99.09 257.04 100.16 257.04 101.47 C 257.04 102.79 258.11 103.86 259.43 103.86 C 260.75 103.86 261.81 102.79 261.81 101.47 Z M 261.81 101.47 "/>
 <path fill="#a1381b" d="M 244 113.52 C 244 112.2 242.94 111.13 241.62 111.13 C 240.3 111.13 239.23 112.2 239.23 113.52 C 239.23 114.84 240.3 115.9 241.62 115.9 C 242.94 115.9 244 114.84 244 113.52 Z M 244 113.52 "/>
@@ -407,20 +409,21 @@
 <use xlink:href="#glyph-0-30" x="130.966" y="79.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-36" x="86.032" y="92.507"/>
-<use xlink:href="#glyph-0-24" x="91.728" y="92.507"/>
-<use xlink:href="#glyph-0-4" x="94.151" y="92.507"/>
-<use xlink:href="#glyph-0-26" x="96.977" y="92.507"/>
-<use xlink:href="#glyph-0-1" x="100.804" y="92.507"/>
-<use xlink:href="#glyph-0-5" x="105.615" y="92.507"/>
-<use xlink:href="#glyph-0-19" x="109.612" y="92.507"/>
+<use xlink:href="#glyph-0-36" x="82.545" y="92.507"/>
+<use xlink:href="#glyph-0-24" x="88.241" y="92.507"/>
+<use xlink:href="#glyph-0-4" x="90.664" y="92.507"/>
+<use xlink:href="#glyph-0-26" x="93.49" y="92.507"/>
+<use xlink:href="#glyph-0-1" x="97.317" y="92.507"/>
+<use xlink:href="#glyph-0-5" x="102.128" y="92.507"/>
+<use xlink:href="#glyph-0-19" x="106.125" y="92.507"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-30" x="116.695" y="92.507"/>
-<use xlink:href="#glyph-0-26" x="120.182" y="92.507"/>
-<use xlink:href="#glyph-0-2" x="124.009" y="92.507"/>
-<use xlink:href="#glyph-0-28" x="128.096" y="92.507"/>
-<use xlink:href="#glyph-0-5" x="130.456" y="92.507"/>
+<use xlink:href="#glyph-0-30" x="113.207" y="92.507"/>
+<use xlink:href="#glyph-0-26" x="116.695" y="92.507"/>
+<use xlink:href="#glyph-0-2" x="120.522" y="92.507"/>
+<use xlink:href="#glyph-0-28" x="124.608" y="92.507"/>
+<use xlink:href="#glyph-0-5" x="126.969" y="92.507"/>
+<use xlink:href="#glyph-0-30" x="130.966" y="92.507"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-17" x="63.381" y="104.541"/>
