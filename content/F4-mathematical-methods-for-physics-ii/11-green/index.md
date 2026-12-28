@@ -2,7 +2,7 @@
 title: Green's functions
 ---
 
-Stretch an elastic cord between two nails and hang a small bag of coins on it. The cord does not bend into a curve. It bends into two straight lines that meet at the bag, a tent turned upside down. Hang a second bag, and the cord takes a new shape with a corner under each bag. That shape is the sum of the two tents, each drawn as if its bag were the only one (@fig:grn-opening). Why should one shape, the tent, hold the answer for two bags, or ten, or a load spread along the whole cord?
+Stretch an elastic cord between two posts and hang a small bag of coins on it. The cord does not bend into a curve. It bends into two straight lines that meet at the bag, a tent turned upside down. Hang a second bag, and the cord takes a new shape with a corner under each bag. That shape is the sum of the two tents, each drawn as if its bag were the only one (@fig:grn-opening). Why should one shape, the tent, hold the answer for two bags, or ten, or a load spread along the whole cord?
 
 ::: figure fig:grn-opening {fig=f4-11-opening width=1}
 An elastic cord \qty{1.20}{m} long, stretched with the tension \qty{6.0}{N}, under bags of \qty{50}{g}, with the dips drawn ten times deeper than they are. (a) One bag at \qty{30}{cm}, a quarter of the way along: two straight pieces that meet at the bag, \qty{18.4}{mm} down. (b) Bags at \qty{30}{cm} and \qty{80}{cm} (accent): \qty{26.6}{mm} and \qty{30.0}{mm} down. The tent of each bag on its own (dashed) adds up to that shape at every point.
