@@ -41,10 +41,10 @@ def two_filters(a, b):
         a.arrow((2.3 * s - d[0], -d[1]), (2.3 * s + d[0], d[1]), color="ink", width=style.CURVE)
         a.label((2.3 * s, -0.62), name, pos="below", size="footnotesize", gap=4)
     a.view(-3.1, 3.1, -1.3, 1.3)
-    g = ph.Frame(b, (0, 180), (0, 0.5), box=(0, 0, 4.2, 2.8))
+    g = ph.Frame(b, (0, 180), (0, 0.57), box=(0, 0, 4.2, 2.8))
     g.axes(r"\vartheta", "P", "deg", "", xticks=[0, 45, 90, 135, 180], yticks=[0, 0.25, 0.5], over=(0.12, 0.1))
     g.curve(lambda k: pair(spin(0), spin(k)), n=90, color="accent")
     g.curve(lambda k: pair(spin(0), spin(180 + k)), n=90, color="ink")
-    b.label(g(140, 0.44), "P_{++}", pos="above left", size="footnotesize", gap=3, color="accent")
-    b.label(g(35, 0.455), "P_{+-}", pos="above right", size="footnotesize", gap=3)
+    b.label(g(132, 0.46), "P_{++}", pos="above left", size="footnotesize", gap=3, color="accent")
+    b.label(g(42, 0.465), "P_{+-}", pos="above right", size="footnotesize", gap=3)
     a.caption, b.caption = "one filter on each side", "two probabilities"

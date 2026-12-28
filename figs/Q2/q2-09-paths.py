@@ -40,10 +40,10 @@ def paths(a, b):
             a.arrow((x, y - lift), (tip[0], tip[1] - lift), color="ink", width=style.VECTOR, dash="dashed")
         a.label((x + 1, y + 0.18), rf"{k}^\circ", pos="above", size="footnotesize", gap=3)
     a.view(-0.2, 5.1, -2.1, 0.7)
-    g = ph.Frame(b, (0, 720), (0, 1), box=(0, 0, 4.4, 2.9))
+    g = ph.Frame(b, (0, 720), (0, 1.14), box=(0, 0, 4.4, 2.9))
     g.axes(r"\alpha", "P", "deg", "", xticks=[0, 180, 360, 540, 720], yticks=[0, 0.5, 1], over=(0.12, 0.1))
     g.curve(share, n=160, color="accent")
     g.curve(lambda k: 1 - share(k), n=160, color="ink")
-    b.label(g(120, share(120)), "P_1", pos="above right", size="footnotesize", gap=2, color="accent")
-    b.label(g(290, 1 - share(290)), "P_2", pos="above left", size="footnotesize", gap=2)
+    b.label(g(125, 0.8), "P_1", pos="above right", size="footnotesize", gap=2, color="accent")
+    b.label(g(270, 0.93), "P_2", pos="above left", size="footnotesize", gap=2)
     a.caption, b.caption = "two parts and their sum", "two detectors"

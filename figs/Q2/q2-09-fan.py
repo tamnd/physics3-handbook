@@ -25,10 +25,10 @@ def fan(c):
         x = 1.8 * i
         for k in range(-2, 3):
             clock(c, (x, 1.25 * k), 0.95 * cmath.exp(2j * math.pi * i / 4 * k / 4), 0.52)
-        name = ("t = 0", r"t = \tfrac14", r"t = \tfrac12", r"t = \tfrac34", "t = 1")[i]
+        name = ("t = 0", "t = 1/4", "t = 1/2", "t = 3/4", "t = 1")[i]
         c.label((x, -3.1), name, pos="below", size="footnotesize", gap=5)
     c.arrow((-1.1, -2.8), (-1.1, 2.9), color="muted", width=style.VECTOR)
     c.text((-1.2, 2.5), "top", pos="left", size="footnotesize", gap=3)
     c.text((-1.2, 0), "middle", pos="left", size="footnotesize", gap=3)
     c.text((-1.2, -2.5), "bottom", pos="left", size="footnotesize", gap=3)
-    c.view(-2.9, 7.9, -3.9, 3.0)
+    c.view(-2.9, 7.9, -3.9, 3.1)

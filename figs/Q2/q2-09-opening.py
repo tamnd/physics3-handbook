@@ -36,7 +36,7 @@ def opening(a, b):
     a.text((0.0, -0.8), "neutron", pos="below", size="footnotesize", gap=3)
     a.text((6.4, -1.05), "detectors", pos="below", size="footnotesize", gap=3)
     a.view(-0.8, 7.1, -1.8, 2.0)
-    g = ph.Frame(b, (-1.2, 18), (2200, 3500), box=(0, 0, 4.4, 3.0))
+    g = ph.Frame(b, (-1.2, 18), (2200, 3700), box=(0, 0, 4.4, 3.0))
     g.axes("B", "N_1 - N_2", "mT", "", xticks=[0, 5, 10, 15], yticks=[2200, 2400, 2600, 2800, 3000, 3200], over=(0.12, 0.1))
     for x, name in ((ONCE, r"360^\circ"), (TWICE, r"720^\circ")):
         b.segment(g(x, 2200), g(x, 3330), color="ink", width=style.CTRL, dash="dashed")

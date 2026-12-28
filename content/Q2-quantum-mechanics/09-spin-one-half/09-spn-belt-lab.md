@@ -33,7 +33,7 @@ Is there a thing at home that comes back only after two turns? There is, and you
 9. Do the same after three turns and after four. For each start write down every number of twists that you can reach. Count twists in the other sense as negative.
 
 ::: figure fig:spn-lab-steps {fig=q2-09-lab-steps width=1}
-The belt after two turns. (a) Flat, before the twist. (b) With two full twists. (c) Slack, with the buckle on its way around the belt. (d) Pulled straight again. The marked face is red. The buckle has not turned between (b) and (d).
+The belt after two turns. (a) Flat, before the twist. (b) With two full twists. (c) Slack, with the buckle on its way around the belt. The dashed line is the whole of this way. (d) Pulled straight again. The marked face is red. The buckle has not turned between (b) and (d).
 :::
 
 ::: safety

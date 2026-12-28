@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _q2_09 import near  # noqa: E402
 
 SHIFT = 0.36  # half of the distance of the two packets, in units of their spread, at the first of the equal times
+LOW = 0.78  # the scale of the drawing along the height
 
 
 def bell(z):
@@ -28,12 +29,12 @@ ALT = ("Four pictures side by side, for the times 0, 1, 2 and 3 in equal steps. 
 def magnet_waves(c):
     for i in range(4):
         x = 4.2 * i
-        c.arrow((x, -6), (x, 6.2), color="muted", width=style.AXIS)
-        c.label((x, 6.2), "z", pos="right", size="footnotesize", gap=4)
+        c.arrow((x, -6 * LOW), (x, 6.3 * LOW), color="muted", width=style.AXIS)
+        c.label((x, 6.3 * LOW), "z", pos="right", size="footnotesize", gap=4)
         for s, color, dash in ((-1, "ink", "solid"), (1, "accent", "dashed" if i == 0 else "solid")):
             mid = s * SHIFT * i * i
-            c.path([(x + 2.6 * bell(z / 10 - mid), z / 10) for z in range(-60, 61)], color=color, width=style.CURVE, dash=dash)
-        c.label((x + 1.2, -6), "t = 0" if i == 0 else ("t = T" if i == 1 else f"t = {i}T"), pos="below", size="footnotesize", gap=4)
-    c.label((12.6 + 2.6, SHIFT * 9), r"|\psi_+|^2", pos="right", size="footnotesize", gap=4, color="accent")
-    c.label((12.6 + 2.6, -SHIFT * 9), r"|\psi_-|^2", pos="right", size="footnotesize", gap=4)
-    c.view(-0.6, 17.6, -7.2, 6.8)
+            c.path([(x + 2.6 * bell(z / 10 - mid), LOW * z / 10) for z in range(-60, 61)], color=color, width=style.CURVE, dash=dash)
+        c.label((x + 1.2, -6 * LOW), "t = 0" if i == 0 else ("t = T" if i == 1 else f"t = {i}T"), pos="below", size="footnotesize", gap=4)
+    c.label((12.6 + 2.6, LOW * SHIFT * 9), r"|\psi_+|^2", pos="right", size="footnotesize", gap=4, color="accent")
+    c.label((12.6 + 2.6, -LOW * SHIFT * 9), r"|\psi_-|^2", pos="right", size="footnotesize", gap=4)
+    c.view(-0.6, 17.6, -5.8, 5.4)

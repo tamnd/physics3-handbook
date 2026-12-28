@@ -71,6 +71,7 @@ def draw(c, at, angle, name, wide=0.055, way=False):
     if way:
         ends = [belt(k)[-1][0] for k in range(90, -1, -3)]
         c.path([put(p) for p in ends], color="ink", width=style.CTRL, dash="dashed")
+        c.arrow(put(ends[21]), put(ends[22]), color="ink", width=style.CTRL)
     for _, four, top in sorted(tiles, key=lambda u: -u[0]):
         q = [put(v) for v in four]
         c.region(q, color="accent" if top else "muted", k=0.35 if top else 0.75)
@@ -80,7 +81,7 @@ def draw(c, at, angle, name, wide=0.055, way=False):
     c.path([put((x + a, y + b, z)) for a, b in ((0, -0.085), (0.13, -0.085), (0.13, 0.085), (0, 0.085))], color="ink", width=style.CURVE,
            closed=True)
     c.arrow(put((x + 0.115, y, z)), put((x + 0.015, y, z)), color="ink", width=style.VECTOR)
-    c.label((at[0] + 0.2, at[1] - 1.3), name, pos="right", size="footnotesize", gap=3)
+    c.text((at[0] + 0.2, at[1] - 1.3), name, pos="right", size="footnotesize", gap=3)
 
 
 @figure("q2-09-lab-steps", size=(FULL, 3.2), alt=ALT)
