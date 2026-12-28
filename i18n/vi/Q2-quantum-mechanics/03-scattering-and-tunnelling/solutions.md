@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/solutions.md
-source_hash: "608789ab"
+source_hash: "8940d11d"
 translator: agent
 reviewed_by: ""
 ---
@@ -231,11 +231,11 @@ Trong lát cuối của câu (d), đồi thấp hơn $\qty{1.5}{eV}$, nên lát 
 ## Phân rã alpha
 
 ::: answer exr:tnl-radon
-(a) $r_2 = 2 \times 84 \times 1{,}440/5{,}590 = \qty{43.3}{fm}$. (b) $\cos\beta_1 = \sqrt{8{,}79/43{,}3} = 0{,}4507$, $\beta_1 = 1{,}1033$ và $\sin\beta_1\cos\beta_1 = 0{,}4023$. Thừa số đứng trước là 88,7, nên $G = 88{,}7 \times 0{,}7010 = 62{,}2$. (c) $v = 0{,}0553\,c = \qty{1.66e7}{m/s}$, và $v/(2r_1) = 9{,}4 \times 10^{20}$ lần mỗi giây. (d) $t_{1/2} = 0{,}693 \times e^{62{,}2}/(9{,}4 \times 10^{20})$ giây, khoảng $\qty{7.6e5}{s}$ hay 9 ngày. Chu kì bán rã đo được ngắn hơn 2,3 lần.
+(a) $r_2 = 2 \times 84 \times 1{,}440/5{,}590 = \qty{43.28}{fm}$. (b) $\cos\beta_1 = \sqrt{8{,}79/43{,}28} = 0{,}4507$, $\beta_1 = 1{,}1033$ và $\sin\beta_1\cos\beta_1 = 0{,}4023$. Thừa số đứng trước là 88,7, nên $G = 88{,}7 \times 0{,}7010 = 62{,}2$. (c) $v = 0{,}0553\,c = \qty{1.66e7}{m/s}$, và $v/(2r_1) = 9{,}4 \times 10^{20}$ lần mỗi giây. (d) $t_{1/2} = 0{,}693 \times e^{62{,}2}/(9{,}4 \times 10^{20})$ giây, khoảng $\qty{7.6e5}{s}$ hay 9 ngày. Chu kì bán rã đo được ngắn hơn 2,3 lần.
 :::
 
 ::: solution exr:tnl-radon
-Thừa số đứng trước là $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43{,}28 \times 202{,}3/197{,}3 = 88{,}7$. Lệch 2,3 lần là chuyện thường gặp với mô hình này. Nó ứng với một sai lệch 0,8 trong $G$. Chu kì bán rã vài ngày làm cho radon nguy hiểm. Nó đủ dài để khí kịp lên khỏi mặt đất. Nó cũng đủ ngắn để nhiều nguyên tử phân rã ngay trong phổi bạn.
+Thừa số đứng trước là $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43{,}28 \times 202{,}3/197{,}33 = 88{,}7$. Lệch 2,3 lần là chuyện thường gặp với mô hình này. Nó ứng với một sai lệch 0,8 trong $G$. Chu kì bán rã vài ngày làm cho radon nguy hiểm. Nó đủ dài để khí kịp lên khỏi mặt đất. Nó cũng đủ ngắn để nhiều nguyên tử phân rã ngay trong phổi bạn.
 :::
 
 ::: answer exr:tnl-uranium

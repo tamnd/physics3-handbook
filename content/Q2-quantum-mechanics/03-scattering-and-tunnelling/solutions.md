@@ -227,11 +227,11 @@ In the last slice of (d) the hill is lower than $\qty{1.5}{eV}$, so this slice a
 ## Alpha decay
 
 ::: answer exr:tnl-radon
-(a) $r_2 = 2 \times 84 \times 1.440/5.590 = \qty{43.3}{fm}$. (b) $\cos\beta_1 = \sqrt{8.79/43.3} = 0.4507$, $\beta_1 = 1.1033$ and $\sin\beta_1\cos\beta_1 = 0.4023$. The factor in front is 88.7, so $G = 88.7 \times 0.7010 = 62.2$. (c) $v = 0.0553\,c = \qty{1.66e7}{m/s}$, and $v/(2r_1) = 9.4 \times 10^{20}$ per second. (d) $t_{1/2} = 0.693 \times e^{62.2}/(9.4 \times 10^{20})$ seconds, which is about $\qty{7.6e5}{s}$ or 9 days. The measured half-life is 2.3 times shorter.
+(a) $r_2 = 2 \times 84 \times 1.440/5.590 = \qty{43.28}{fm}$. (b) $\cos\beta_1 = \sqrt{8.79/43.28} = 0.4507$, $\beta_1 = 1.1033$ and $\sin\beta_1\cos\beta_1 = 0.4023$. The factor in front is 88.7, so $G = 88.7 \times 0.7010 = 62.2$. (c) $v = 0.0553\,c = \qty{1.66e7}{m/s}$, and $v/(2r_1) = 9.4 \times 10^{20}$ per second. (d) $t_{1/2} = 0.693 \times e^{62.2}/(9.4 \times 10^{20})$ seconds, which is about $\qty{7.6e5}{s}$ or 9 days. The measured half-life is 2.3 times shorter.
 :::
 
 ::: solution exr:tnl-radon
-The factor in front is $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43.28 \times 202.3/197.3 = 88.7$. A factor of 2.3 is typical for the model. It corresponds to a mistake of 0.8 in $G$. The half-life of some days makes radon a danger. It is long enough for the gas to come up through the ground. It is also short enough for many atoms to decay in your lungs.
+The factor in front is $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43.28 \times 202.3/197.33 = 88.7$. A factor of 2.3 is typical for the model. It corresponds to a mistake of 0.8 in $G$. The half-life of some days makes radon a danger. It is long enough for the gas to come up through the ground. It is also short enough for many atoms to decay in your lungs.
 :::
 
 ::: answer exr:tnl-uranium

@@ -53,8 +53,8 @@ For thorium 232 take $Q = \qty{4.082}{MeV}$, $Z_\mathrm{d} = 88$ and $r_1 = \qty
 
 The reduced mass is $\mu c^2 = \qty{3663}{MeV}$. So $v/c = \sqrt{2 \times 4.082/3663} = 0.0472$, and $v = \qty{1.42e7}{m/s}$. The particle knocks $v/(2r_1) = 7.9 \times 10^{20}$ times a second.
 
-The outer turning point is $r_2 = 2 \times 88 \times 1.440/4.082 = \qty{62.1}{fm}$. Then $\cos\beta_1 = \sqrt{8.92/62.1} = 0.379$, $\beta_1 = 1.1820$ and $\sin\beta_1\cos\beta_1 = 0.3508$. With $\hbar c = \qty{197.3}{MeV.fm}$,
-$$ \frac{2r_2\sqrt{2\mu c^2Q}}{\hbar c} = \frac{2 \times 62.09 \times 172.9}{197.3} = 108.8 , \qquad G = 108.8 \times 0.8312 \approx 90.5 . $$
+The outer turning point is $r_2 = 2 \times 88 \times 1.440/4.082 = \qty{62.1}{fm}$. Then $\cos\beta_1 = \sqrt{8.92/62.1} = 0.379$, $\beta_1 = 1.1821$ and $\sin\beta_1\cos\beta_1 = 0.3507$. With $\hbar c = \qty{197.3}{MeV.fm}$,
+$$ \frac{2r_2\sqrt{2\mu c^2Q}}{\hbar c} = \frac{2 \times 62.09 \times 172.9}{197.3} = 108.82 , \qquad G = 108.82 \times 0.8314 \approx 90.5 . $$
 One attempt succeeds with the probability $e^{-90.5} = 5 \times 10^{-40}$. The half-life is $0.693 \times 1.26 \times 10^{-21} \times e^{90.5}$ seconds, which is about $\qty{1.7e18}{s}$ or 55 billion years. The measured value is 14 billion years.
 :::
 
@@ -74,13 +74,13 @@ Here is the answer to the question of this chapter. Between polonium 212 and tho
 
 ## One number for 81 nuclei
 
-The masses give $Q$, and the charge number is known. Only the edge $r_1$ is open. We take $r_1 = r_0A_\mathrm{d}^{1/3}$, because the volume of a nucleus grows with its number of nucleons $A_\mathrm{d}$ (@sec:rth-size). The constant $r_0$ must be the same for all nuclei. We choose it so that the model is right on the average, and get $r_0 = \qty{1.46}{fm}$.
+The masses give $Q$, and the charge number is known. Only the edge $r_1$ is open. We take $r_1 = r_0A_\mathrm{d}^{1/3}$, because the volume of a nucleus grows with its number of nucleons $A_\mathrm{d}$ (@sec:rth-size). The constant $r_0$ must be the same for all nuclei. We choose it so that the model is right on the average, and get $r_0 = \qty{1.46}{fm}$. @fig:tnl-alpha-fit shows the result.
 
 ::: figure fig:tnl-alpha-fit {fig=q2-03-alpha-fit width=1}
 The half-lives of the 82 nuclei of @fig:tnl-opening. (a) The measured values against $Z_\mathrm{d}/\sqrt Q$, with $Q$ in MeV. The dots lie closer to one line than in the first figure. (b) The computed values against the measured ones. On the line both are equal. The two marked dots are polonium 210 (Po) and hassium 264 (Hs).
 :::
 
-@fig:tnl-alpha-fit shows the result. The half-lives span 25 powers of ten. The model with one fitted number misses them by a factor of 2.2 in the typical case. The largest miss of the 81 nuclei in the fit is a factor of 10, for polonium 210.
+The half-lives span 25 powers of ten. The model with one fitted number misses them by a factor of 2.2 in the typical case. The largest miss of the 81 nuclei in the fit is a factor of 10, for polonium 210.
 
 The 82nd nucleus lies far off the line. For hassium 264 the table has a half-life of $\qty{0.7}{s}$, which makes $\qty{1.0}{s}$ when only alpha decay counts. The model gives $\qty{0.2}{ms}$. No other nucleus misses by more than a factor of 10, and this one misses by 4000. The group that saw the first atom of it decay, in 1986, found a half-life of $\qty{76}{\micro s}$ [@thoennessen2013]. So the entry in the table is probably a slip, with seconds in place of milliseconds. We left this nucleus out of the fit. When you leave out a point, always say so, and say why.
 

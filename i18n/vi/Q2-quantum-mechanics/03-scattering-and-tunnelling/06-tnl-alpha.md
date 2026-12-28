@@ -1,7 +1,7 @@
 ---
 title: Phân rã alpha
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/06-tnl-alpha.md
-source_hash: "2f67aa2b"
+source_hash: "4bcf5d67"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,8 +57,8 @@ Với thori 232, lấy $Q = \qty{4.082}{MeV}$, $Z_\mathrm{d} = 88$ và $r_1 = \q
 
 Khối lượng rút gọn là $\mu c^2 = \qty{3663}{MeV}$. Vậy $v/c = \sqrt{2 \times 4{,}082/3663} = 0{,}0472$, và $v = \qty{1.42e7}{m/s}$. Mỗi giây hạt gõ cửa $v/(2r_1) = 7{,}9 \times 10^{20}$ lần.
 
-Điểm quay lui phía ngoài là $r_2 = 2 \times 88 \times 1{,}440/4{,}082 = \qty{62.1}{fm}$. Khi đó $\cos\beta_1 = \sqrt{8{,}92/62{,}1} = 0{,}379$, $\beta_1 = 1{,}1820$ và $\sin\beta_1\cos\beta_1 = 0{,}3508$. Với $\hbar c = \qty{197.3}{MeV.fm}$,
-$$ \frac{2r_2\sqrt{2\mu c^2Q}}{\hbar c} = \frac{2 \times 62.09 \times 172.9}{197.3} = 108.8 , \qquad G = 108.8 \times 0.8312 \approx 90.5 . $$
+Điểm quay lui phía ngoài là $r_2 = 2 \times 88 \times 1{,}440/4{,}082 = \qty{62.1}{fm}$. Khi đó $\cos\beta_1 = \sqrt{8{,}92/62{,}1} = 0{,}379$, $\beta_1 = 1{,}1821$ và $\sin\beta_1\cos\beta_1 = 0{,}3507$. Với $\hbar c = \qty{197.3}{MeV.fm}$,
+$$ \frac{2r_2\sqrt{2\mu c^2Q}}{\hbar c} = \frac{2 \times 62.09 \times 172.9}{197.3} = 108.82 , \qquad G = 108.82 \times 0.8314 \approx 90.5 . $$
 Một lần thử thành công với xác suất $e^{-90{,}5} = 5 \times 10^{-40}$. Chu kì bán rã là $0{,}693 \times 1{,}26 \times 10^{-21} \times e^{90{,}5}$ giây, tức là khoảng $\qty{1.7e18}{s}$ hay 55 tỉ năm. Giá trị đo được là 14 tỉ năm.
 :::
 
@@ -78,13 +78,13 @@ Kết quả dài gấp bốn lần giá trị thật. Thế là tốt hay xấu?
 
 ## Một con số cho 81 hạt nhân
 
-Khối lượng cho ta $Q$, và số hiệu nguyên tử thì đã biết. Chỉ còn mép $r_1$ là chưa rõ. Ta lấy $r_1 = r_0A_\mathrm{d}^{1/3}$, vì thể tích hạt nhân tăng theo số nucleon $A_\mathrm{d}$ của nó (@sec:rth-size). Hằng số $r_0$ phải giống nhau ở mọi hạt nhân. Ta chọn nó sao cho tính trung bình thì mô hình đúng, và được $r_0 = \qty{1.46}{fm}$.
+Khối lượng cho ta $Q$, và số hiệu nguyên tử thì đã biết. Chỉ còn mép $r_1$ là chưa rõ. Ta lấy $r_1 = r_0A_\mathrm{d}^{1/3}$, vì thể tích hạt nhân tăng theo số nucleon $A_\mathrm{d}$ của nó (@sec:rth-size). Hằng số $r_0$ phải giống nhau ở mọi hạt nhân. Ta chọn nó sao cho tính trung bình thì mô hình đúng, và được $r_0 = \qty{1.46}{fm}$. Kết quả có trong @fig:tnl-alpha-fit.
 
 ::: figure fig:tnl-alpha-fit {fig=q2-03-alpha-fit width=1}
 Chu kì bán rã của 82 hạt nhân trong @fig:tnl-opening. (a) Các giá trị đo theo $Z_\mathrm{d}/\sqrt Q$, với $Q$ tính bằng MeV. Các chấm nằm sát một đường thẳng hơn so với hình đầu tiên. (b) Giá trị tính theo giá trị đo. Trên đường thẳng, hai giá trị bằng nhau. Hai chấm được đánh dấu là poloni 210 (Po) và hassi 264 (Hs).
 :::
 
-@fig:tnl-alpha-fit cho thấy kết quả. Các chu kì bán rã trải trên 25 bậc độ lớn. Mô hình chỉ có một con số được chỉnh cho khớp, và nó thường lệch khoảng 2,2 lần. Trong 81 hạt nhân được dùng để chỉnh, chỗ lệch lớn nhất là 10 lần, ở poloni 210.
+Các chu kì bán rã trải trên 25 bậc độ lớn. Mô hình chỉ có một con số được chỉnh cho khớp, và nó thường lệch khoảng 2,2 lần. Trong 81 hạt nhân được dùng để chỉnh, chỗ lệch lớn nhất là 10 lần, ở poloni 210.
 
 Hạt nhân thứ 82 nằm rất xa đường thẳng. Với hassi 264, bảng số liệu ghi chu kì bán rã $\qty{0.7}{s}$, tức là $\qty{1.0}{s}$ nếu chỉ kể phân rã alpha. Mô hình thì cho $\qty{0.2}{ms}$. Không hạt nhân nào khác lệch quá 10 lần, mà hạt nhân này lệch đến 4000 lần. Nhóm đã thấy nguyên tử đầu tiên của nó phân rã, năm 1986, tìm được chu kì bán rã $\qty{76}{\micro s}$ [@thoennessen2013]. Vậy con số trong bảng có lẽ là một lỗi ghi, giây thay cho mili giây. Ta đã để hạt nhân này ra ngoài khi chỉnh $r_0$. Mỗi khi bỏ một điểm số liệu, bạn hãy nói rõ là đã bỏ, và nói vì sao.
 
