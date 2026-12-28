@@ -10,9 +10,9 @@ reviewed_by: ""
 Trái Đất quay quanh một Mặt Trời đứng yên, xuất phát từ điểm cận nhật với tâm sai 0,0167 và được tính với 32 bước mỗi năm. RK4 tính lực bốn lần mỗi bước, còn phương pháp nhảy cóc chỉ một lần. (a) Bán trục lớn $a$, suy ra từ năng lượng, theo thời gian trên thang logarit. Quỹ đạo của RK4 co dần cho đến khi sụp đổ vào thập niên 2140, nơi đường cong của nó dừng lại. Quỹ đạo của phương pháp nhảy cóc giữ $a$ lệch khỏi 1 au không quá 0,1 phần trăm. (b) Độ lớn lớn nhất của $E/E_0 - 1$ trong mỗi năm, trên thang logarit ở cả hai trục. Sai số của RK4 tăng tỉ lệ với thời gian. Sai số của phương pháp nhảy cóc luôn dưới $10^{-3}$.
 :::
 
-Năm 1989, Jacques Laskar theo dõi tám hành tinh trong 200 triệu năm [@laskar1989]. Ông nhận thấy chuyển động của chúng là hỗn loạn. Hai Hệ Mặt Trời xuất phát gần như giống hệt nhau cứ khoảng 5 triệu năm lại tách xa nhau thêm $e$ lần. Hai mươi năm sau, ông cùng Mickaël Gastineau theo dõi 2501 Hệ Mặt Trời, mỗi hệ trong 5 tỉ năm [@laskar2009]. Quỹ đạo ban đầu của Sao Thủy trong các lượt chạy lệch nhau từng nấc 0,38 mm. Trong khoảng 1 phần trăm số lượt chạy, quỹ đạo của Sao Thủy trở nên dẹt đến mức nó có thể va vào Sao Kim hoặc Mặt Trời.
+Năm 1989, Jacques Laskar theo dõi tám hành tinh trong 200 triệu năm [@laskar1989]. Ông nhận thấy chuyển động của chúng là hỗn loạn. Hai Hệ Mặt Trời xuất phát gần như giống hệt nhau cứ khoảng 5 triệu năm lại tách xa nhau thêm $e$ lần. Hai mươi năm sau, ông cùng Mickaël Gastineau theo dõi 2501 Hệ Mặt Trời, mỗi hệ trong 5 tỉ năm [@laskar2009]. Quỹ đạo ban đầu của Sao Thủy trong các lần chạy lệch nhau từng nấc 0,38 mm. Trong khoảng 1 phần trăm số lần chạy, quỹ đạo của Sao Thủy trở nên dẹt đến mức nó có thể va vào Sao Kim hoặc Mặt Trời.
 
-Một lượt chạy dài 5 tỉ năm phải theo Trái Đất qua 5 tỉ vòng quỹ đạo, và Sao Thủy qua 20 tỉ vòng. Một phương pháp làm mất một phần triệu năng lượng sau mỗi vòng sẽ mất sạch năng lượng từ lâu trước khi lượt chạy kết thúc. Laskar và Gastineau dùng một kiểu bước được xây dựng riêng cho những lượt chạy như thế. Sai số năng lượng của nó bị chặn, chứ không tăng theo độ dài lượt chạy.
+Một lần chạy dài 5 tỉ năm phải theo Trái Đất qua 5 tỉ vòng quỹ đạo, và Sao Thủy qua 20 tỉ vòng. Một phương pháp làm mất một phần triệu năng lượng sau mỗi vòng sẽ mất sạch năng lượng từ lâu trước khi lần chạy kết thúc. Laskar và Gastineau dùng một kiểu bước được xây dựng riêng cho những lần chạy như thế. Sai số năng lượng của nó bị chặn, chứ không tăng theo độ dài lần chạy.
 
 Chương này so sánh hai kiểu bước như vậy trên Trái Đất, với Mặt Trời đứng yên và không có hành tinh nào khác. RK4, phương pháp bậc 4 của Chương 6 (@sec:ode-runge-kutta), đi 32 bước mỗi năm. Như vậy là 128 lần tính lực mỗi năm. Phương pháp nhảy cóc cũng đi 32 bước cùng độ dài, mỗi bước một lần tính lực. Nó chỉ là một phương pháp bậc 2, và không hề chăm chút cho từng bước riêng lẻ như RK4.
 
@@ -20,7 +20,7 @@ Chương này so sánh hai kiểu bước như vậy trên Trái Đất, với M
 
 Vậy chương này đặt câu hỏi: vì sao RK4 làm Trái Đất văng khỏi quỹ đạo, trong khi một phương pháp đơn giản hơn lại giữ được nó? Câu trả lời không nằm ở độ lớn sai số của một bước. Nó nằm ở việc bước tính làm gì với cả một mảng trạng thái. Phương trình Hamilton chi phối mọi hệ cơ học không có ma sát, và chúng dời một mảng trạng thái đi mà không làm thay đổi diện tích của nó. Phương pháp nhảy cóc cũng giữ diện tích đó, còn RK4 thì không.
 
-@sec:ham-phase-space vẽ chuyển động trong mặt phẳng của vị trí và động lượng, và chứng tỏ rằng chuyển động thật giữ nguyên diện tích trong mặt phẳng ấy. @sec:ham-leapfrog dựng phương pháp nhảy cóc từ các cú hích và các bước trôi, rồi tính ma trận của một bước. @sec:ham-energy theo dõi năng lượng qua một triệu chu kì. Mục ấy tìm ra một năng lượng ở gần mà phương pháp nhảy cóc giữ gần như đúng tuyệt đối, gọi là hàm Hamilton bóng. Các mục sau quay lại quỹ đạo của Trái Đất, cho phương pháp nhảy cóc chạy ngược thời gian, và thử nó trên một con lắc thả từ góc 90 độ. Chương khép lại với ba ý nghĩ sai về những lượt chạy dài.
+@sec:ham-phase-space vẽ chuyển động trong mặt phẳng của vị trí và động lượng, và chứng tỏ rằng chuyển động thật giữ nguyên diện tích trong mặt phẳng ấy. @sec:ham-leapfrog dựng phương pháp nhảy cóc từ các cú hích và các bước trôi, rồi tính ma trận của một bước. @sec:ham-energy theo dõi năng lượng qua một triệu chu kì. Mục ấy tìm ra một năng lượng ở gần mà phương pháp nhảy cóc giữ gần như đúng tuyệt đối, gọi là hàm Hamilton bóng. Các mục sau quay lại quỹ đạo của Trái Đất, cho phương pháp nhảy cóc chạy ngược thời gian, và thử nó trên một con lắc thả từ góc 90 độ. Chương khép lại với ba ý nghĩ sai về những lần chạy dài.
 
 ## Mục tiêu
 
@@ -30,7 +30,7 @@ Sau chương này, bạn có thể:
 - phát biểu định lí Liouville, và kiểm tra một bước có giữ diện tích hay không qua định thức của ma trận của nó;
 - dựng phương pháp nhảy cóc từ các cú hích và các bước trôi, dưới ba dạng tương đương của nó, và nêu bậc cùng chi phí của nó;
 - tính ma trận của một bước của một phương pháp trên dao động tử, và từ đó tìm bước ổn định lớn nhất;
-- phân biệt sự trôi của năng lượng với một sai số bị chặn, và dự đoán từng loại qua một lượt chạy dài;
+- phân biệt sự trôi của năng lượng với một sai số bị chặn, và dự đoán từng loại qua một lần chạy dài;
 - tìm hàm Hamilton bóng của phương pháp nhảy cóc trên dao động tử, và nêu khi nào các hệ khác có hàm Hamilton bóng.
 
 ## Bạn đã sẵn sàng chưa?

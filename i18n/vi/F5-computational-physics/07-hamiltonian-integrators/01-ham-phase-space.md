@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một con lắc không ma sát dao động mãi mãi. Một hành tinh quay quanh Mặt Trời hàng tỉ năm. Các nguyên tử trong tinh thể rung quanh vị trí của chúng mà không truyền năng lượng cho thứ gì khác. Mỗi hệ như thế đều giữ nguyên năng lượng của mình. Một phương pháp dành cho các lượt chạy dài cần tôn trọng điều đó. Muốn thấy cách làm, ta phải viết chuyển động sao cho năng lượng đứng ở vị trí trung tâm.
+Một con lắc không ma sát dao động mãi mãi. Một hành tinh quay quanh Mặt Trời hàng tỉ năm. Các nguyên tử trong tinh thể rung quanh vị trí của chúng mà không truyền năng lượng cho thứ gì khác. Mỗi hệ như thế đều giữ nguyên năng lượng của mình. Một phương pháp dành cho các lần chạy dài cần tôn trọng điều đó. Muốn thấy cách làm, ta phải viết chuyển động sao cho năng lượng đứng ở vị trí trung tâm.
 
 ## Phương trình Hamilton
 
@@ -18,7 +18,7 @@ $H$ được gọi là *hàm Hamilton*. Năm 1835, William Rowan Hamilton viết
 
 $$ \dot q = \frac{\partial H}{\partial p}, \qquad \dot p = -\frac{\partial H}{\partial q}. $$ {#eq:ham-equations}
 
-Với @eq:ham-energy, phương trình thứ nhất cho $\dot q = p/m$, còn phương trình thứ hai cho $\dot p = -V'(q)$, tức là lực. Gộp lại, chúng chính là định luật II Newton, tách thành hai phương trình cấp một như ở Chương 6 (@sec:ode-first-order). Khi có nhiều tọa độ, $q$ và $p$ trở thành vectơ, và @eq:ham-equations đúng cho từng cặp $(q_i, p_i)$.
+Với @eq:ham-energy, phương trình thứ nhất cho $\dot q = p/m$, còn phương trình thứ hai cho $\dot p = -V'(q)$, tức là lực. Gộp lại, chúng chính là định luật II Newton, tách thành hai phương trình cấp một như ở Chương 6 (@sec:ode-first-order). Khi có nhiều toạ độ, $q$ và $p$ trở thành vectơ, và @eq:ham-equations đúng cho từng cặp $(q_i, p_i)$.
 
 Vì sao lại viết theo cách này? Vì khi đó năng lượng được bảo toàn nhờ chính dạng của các phương trình. Giả sử $H$ không phụ thuộc tường minh vào $t$. Các bước như sau:
 
@@ -56,21 +56,21 @@ Bây giờ ta không theo một trạng thái nữa mà theo cả một mảng t
 - $\det J = 1 + (H_{pq} - H_{qp})\,\delta t + O(\delta t^2)$. Các đạo hàm hỗn hợp bằng nhau, nên $\det J = 1 + O(\delta t^2)$.
 - Một khoảng thời gian $t$ gồm $t/\delta t$ khoảng ngắn. Diện tích thay đổi theo thừa số $(1 + O(\delta t^2))^{t/\delta t} = 1 + O(\delta t)$, và thừa số này tiến tới 1 khi $\delta t$ nhỏ dần.
 
-Vậy diện tích được giữ nguyên một cách chính xác. Nếu xem chuyển động như một dòng chảy, thì vận tốc $(H_p, -H_q)$ trong mặt phẳng pha có độ phân kì bằng không. Các trạng thái di chuyển như một chất lỏng không nén được. Với $n$ tọa độ, cũng các bước ấy cho thấy thể tích trong không gian $2n$ chiều được bảo toàn.
+Vậy diện tích được giữ nguyên một cách chính xác. Nếu xem chuyển động như một dòng chảy, thì vận tốc $(H_p, -H_q)$ trong mặt phẳng pha có độ phân kì bằng không. Các trạng thái di chuyển như một chất lỏng không nén được. Với $n$ toạ độ, cũng các bước ấy cho thấy thể tích trong không gian $2n$ chiều được bảo toàn.
 
-Một phép biến đổi của mặt phẳng pha giữ nguyên diện tích cùng với hướng của nó được gọi là *symplectic*. Trong mặt phẳng, điều này có nghĩa là ma trận các đạo hàm của nó có định thức bằng $+1$ tại mọi điểm. Khi có nhiều tọa độ hơn, tính symplectic đòi hỏi nhiều hơn việc giữ thể tích. Một phép biến đổi symplectic giữ nguyên tổng các diện tích hình chiếu của một mảng lên các mặt phẳng $(q_i, p_i)$. Chuyển động theo @eq:ham-equations là symplectic trên mọi khoảng thời gian [@hairer2006]. Một phương pháp có bước tính là một phép biến đổi symplectic được gọi là *phương pháp tích phân symplectic*.
+Một phép biến đổi của mặt phẳng pha giữ nguyên diện tích cùng với hướng của nó được gọi là *symplectic*. Trong mặt phẳng, điều này có nghĩa là ma trận các đạo hàm của nó có định thức bằng $+1$ tại mọi điểm. Khi có nhiều toạ độ hơn, tính symplectic đòi hỏi nhiều hơn việc giữ thể tích. Một phép biến đổi symplectic giữ nguyên tổng các diện tích hình chiếu của một mảng lên các mặt phẳng $(q_i, p_i)$. Chuyển động theo @eq:ham-equations là symplectic trên mọi khoảng thời gian [@hairer2006]. Một phương pháp có bước tính là một phép biến đổi symplectic được gọi là *phương pháp tích phân symplectic*.
 
 Ma sát phá vỡ quy tắc này. Với $\ddot q = -q - \gamma\dot q$, độ phân kì của dòng chảy là $-\gamma$, và diện tích co lại theo $e^{-\gamma t}$ (@exr:ham-friction). Mảng trạng thái dồn dần về điểm nghỉ.
 
 ## Phương pháp Euler trong mặt phẳng pha
 
-Phương pháp Euler dời cả hai tọa độ theo độ dốc tại đầu bước:
+Phương pháp Euler dời cả hai toạ độ theo độ dốc tại đầu bước:
 
 $$ q_{n+1} = q_n + h\,p_n, \qquad p_{n+1} = p_n + h\,a(q_n), $$ {#eq:ham-euler}
 
 trong đó $a(q) = -V'(q)$ là gia tốc. Ma trận các đạo hàm của bước này là $\begin{pmatrix} 1 & h \\ h\,a'(q_n) & 1 \end{pmatrix}$, với định thức $1 - h^2 a'(q_n)$. Định thức này khác 1, nên phương pháp Euler không symplectic.
 
-Với dao động tử, $a'(q) = -1$, và mỗi bước nhân mọi diện tích lên $1 + h^2$ lần. Bước tính là tuyến tính và biến các đường tròn tâm gốc tọa độ thành các đường tròn. Vì thế bình phương bán kính, tức hai lần năng lượng, cũng tăng $1 + h^2$ lần. Đó chính là @eq:ode-euler-growth của Chương 6, nhìn dưới góc độ diện tích. Với 64 bước mỗi chu kì, năng lượng tăng $(1 + h^2)^{64} = 1{,}84762$ lần sau một chu kì.
+Với dao động tử, $a'(q) = -1$, và mỗi bước nhân mọi diện tích lên $1 + h^2$ lần. Bước tính là tuyến tính và biến các đường tròn tâm gốc toạ độ thành các đường tròn. Vì thế bình phương bán kính, tức hai lần năng lượng, cũng tăng $1 + h^2$ lần. Đó chính là @eq:ode-euler-growth của Chương 6, nhìn dưới góc độ diện tích. Với 64 bước mỗi chu kì, năng lượng tăng $(1 + h^2)^{64} = 1{,}84762$ lần sau một chu kì.
 
 ::: example ex:ham-euler-area (Diện tích qua một bước Euler trên con lắc)
 Tìm xem một bước Euler với $h = 0{,}1$ làm thay đổi các diện tích nhỏ của con lắc ra sao, tại $q = 1{,}2$ và tại $q = 2{,}5$. Sau đó so sánh với mảng trạng thái trong @fig:ham-phase.

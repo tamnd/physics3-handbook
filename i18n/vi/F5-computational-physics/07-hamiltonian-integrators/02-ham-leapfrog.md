@@ -1,7 +1,7 @@
 ---
 title: Phương pháp nhảy cóc
 source: content/F5-computational-physics/07-hamiltonian-integrators/02-ham-leapfrog.md
-source_hash: "54ed1b0a"
+source_hash: "5f3e7147"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Các bước như sau:
 - Nửa cú hích kết thúc bước liền trước và nửa cú hích mở đầu bước thứ $n$ dùng cùng một lực $a(q_n)$. Gộp lại, chúng cho $p_{n+1/2} - p_{n-1/2} = h\,a(q_n)$.
 - Lấy dòng thứ nhất trừ dòng thứ hai, rồi thay dòng thứ ba vào.
 
-Vế trái của @eq:ham-stormer bằng $h^2$ nhân với sai phân trung tâm của $\ddot q$. Vậy dạng thứ ba nói rằng: sai phân cấp hai của các vị trí bằng $h^2$ nhân với gia tốc. Năm 1907, Carl Størmer dùng nó để theo các hạt mang điện trong từ trường của Trái Đất. Năm 1967, Loup Verlet dùng nó để theo 864 nguyên tử argon [@verlet1967]. Cái tên nhảy cóc đến từ các nửa bước: vị trí nằm ở các bước nguyên, động lượng nằm ở các nửa bước, và đại lượng này nhảy qua đại lượng kia.
+Vế trái của @eq:ham-stormer bằng $h^2$ nhân với sai phân trung tâm của $\ddot q$. Vậy dạng thứ ba nói rằng: sai phân cấp hai của các vị trí bằng $h^2$ nhân với gia tốc. Năm 1907, Carl Størmer dùng nó, cùng những biến thể bậc cao hơn, để theo các hạt mang điện trong từ trường của Trái Đất [@hairer2003]. Năm 1967, Loup Verlet dùng nó để theo 864 nguyên tử argon [@verlet1967]. Cái tên nhảy cóc đến từ các nửa bước: vị trí nằm ở các bước nguyên, động lượng nằm ở các nửa bước, và đại lượng này nhảy qua đại lượng kia.
 
 Ba điều khiến phương pháp nhảy cóc là bước dành cho các lần chạy dài [@hairer2003]:
 

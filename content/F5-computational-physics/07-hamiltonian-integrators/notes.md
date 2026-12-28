@@ -9,7 +9,7 @@ The leapfrog is older than the computer. In Book I of the Principia, Proposition
 :::
 
 ::: note {for=history}
-Carl Størmer used @eq:ham-stormer from 1907 to follow electrons from the Sun in the magnetic field of the Earth, to explain the aurora. The computations were done by hand. Loup Verlet used the same rule in 1967 for 864 atoms of a model of liquid argon [@verlet1967]. Molecular dynamics still calls it by his name. Richard Feynman taught it to first-year students in 1961, with the velocities at half steps, for a planet about the Sun [@feynman1963].
+From 1907 Carl Størmer used @eq:ham-stormer and variants of higher order to explain the aurora [@hairer2003]. He followed electrons from the Sun in the magnetic field of the Earth. The computations were done by hand. Loup Verlet used the same rule in 1967 for 864 atoms of a model of liquid argon [@verlet1967]. Molecular dynamics still calls it by his name. Richard Feynman taught it to first-year students in 1961, with the velocities at half steps, for a planet about the Sun [@feynman1963].
 :::
 
 ::: note {for=history}

@@ -46,7 +46,7 @@ The steps are:
 - The half kick that ends the step before and the half kick that starts step $n$ use the same force $a(q_n)$. Together they give $p_{n+1/2} - p_{n-1/2} = h\,a(q_n)$.
 - Subtract the second line from the first, and put in the third.
 
-The left side of @eq:ham-stormer is $h^2$ times the central difference for $\ddot q$. So the third form says: the second difference of the positions is $h^2$ times the acceleration. Carl Størmer used it in 1907 to follow charged particles in the magnetic field of the Earth. Loup Verlet used it in 1967 to follow 864 atoms of argon [@verlet1967]. The name leapfrog comes from the half steps: positions sit at whole steps, momenta at half steps, and each jumps over the other.
+The left side of @eq:ham-stormer is $h^2$ times the central difference for $\ddot q$. So the third form says: the second difference of the positions is $h^2$ times the acceleration. Carl Størmer used it in 1907, with variants of higher order, to follow charged particles in the magnetic field of the Earth [@hairer2003]. Loup Verlet used it in 1967 to follow 864 atoms of argon [@verlet1967]. The name leapfrog comes from the half steps: positions sit at whole steps, momenta at half steps, and each jumps over the other.
 
 Three facts make the leapfrog the step for long runs [@hairer2003]:
 

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-computational-physics/07-hamiltonian-integrators/notes.md
-source_hash: "e595e7ac"
+source_hash: "9feba131"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Phương pháp nhảy cóc còn có trước cả máy tính. Trong Quyển I c�
 :::
 
 ::: note {for=history}
-Từ năm 1907, Carl Størmer dùng @eq:ham-stormer để theo các electron từ Mặt Trời trong từ trường của Trái Đất, nhằm giải thích cực quang. Các phép tính đều làm bằng tay. Năm 1967, Loup Verlet dùng cùng quy tắc ấy cho 864 nguyên tử trong một mô hình argon lỏng [@verlet1967]. Ngành động lực học phân tử đến nay vẫn gọi nó theo tên ông. Năm 1961, Richard Feynman dạy nó cho sinh viên năm thứ nhất, với vận tốc đặt ở các nửa bước, cho một hành tinh quay quanh Mặt Trời [@feynman1963].
+Từ năm 1907, Carl Størmer dùng @eq:ham-stormer cùng những biến thể bậc cao hơn để giải thích cực quang [@hairer2003]. Ông theo dấu các electron từ Mặt Trời bay trong từ trường của Trái Đất. Các phép tính đều làm bằng tay. Năm 1967, Loup Verlet dùng cùng quy tắc ấy cho 864 nguyên tử trong một mô hình argon lỏng [@verlet1967]. Ngành động lực học phân tử đến nay vẫn gọi nó theo tên ông. Năm 1961, Richard Feynman dạy nó cho sinh viên năm thứ nhất, với vận tốc đặt ở các nửa bước, cho một hành tinh quay quanh Mặt Trời [@feynman1963].
 :::
 
 ::: note {for=history}
