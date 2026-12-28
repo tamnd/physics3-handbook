@@ -13,7 +13,10 @@ title: Summary
 - Recoil and explosions. Bodies that push apart from rest keep a total momentum of zero, so $v_1' = -(m_2/m_1) v_2'$ (@sec:mom-recoil, @eq:mom-recoil). A skater of \qty{50}{kg} on ice who throws a ball of \qty{2.0}{kg} at \qty{10}{m/s} slides back at \qty{0.40}{m/s}. The throw makes \qty{104}{J} of kinetic energy from the chemical energy of the muscles, and most of it goes to the light ball. A rocket pushes its gas back in the same way.
 - DART. In 2022 the DART spacecraft, of \qty{579.4}{kg} at \qty{6.14}{km/s}, hit the small moon Dimorphos. Without ejecta, a sticky collision would change its velocity by about \qty{0.77}{mm/s}. The measured change was \qty{2.70}{mm/s}, about 3.5 times more, because the ejecta thrown back gave Dimorphos extra momentum forward.
 - Collisions in a plane. Momentum is a vector, so each of its components is conserved by itself (@sec:mom-two-dimensions, @eq:mom-components). A pool ball at \qty{2.0}{m/s} hits an equal ball at rest off centre and leaves at \qty{30}{°} to its path at \qty{1.7}{m/s}. The other ball leaves at \qty{60}{°} on the other side at \qty{1.0}{m/s}. When equal masses collide elastically with one at rest, their paths make a right angle.
+- The ballistic pendulum. A heavy block that hangs from a pivot catches a fast ball (@sec:mom-ballistic-pendulum). In the short hit, momentum along the line of the hit is conserved, but kinetic energy is not. In the swing, the string does no work, so mechanical energy is conserved, but momentum is not. Together the two stages give $v = (m+M)\sqrt{2gh}/m$ (@eq:mom-ballistic). The chord $c$ of the swing gives the rise, $h = c^2/(2L)$. Robins's musket ball of 1742 comes out at \qty{497}{m/s}. Kinetic energy kept across the hit would give only \qty{22.1}{m/s}.
 - The lab. Toy cars filmed at 240 frames per second and marked in Tracker test the law (@sec:mom-cars-lab). Each speed is uncertain by about \qty{0.034}{m/s}, and the uncertainties of two momenta add. In both runs the total momentum stayed the same within the uncertainty. The kinetic energy fell by about a quarter in the bouncy run and by about a third in the sticky run.
+
+- Misconceptions. Kinetic energy is conserved only in an elastic collision, but momentum is conserved even when the bodies stick (@sec:mom-misconceptions). In a hit, the two bodies get equal and opposite changes of momentum, whatever their masses. A body at rest pushes back from the first instant of contact. Momentum and energy are different quantities, and the ballistic pendulum needs both.
 
 ## Symbols
 
@@ -32,9 +35,14 @@ title: Summary
 | $\Delta K$ | the change of kinetic energy, $K' - K$, in J | @sec:mom-sticky |
 | $e$ | the coefficient of restitution, the speed of separation over the speed of approach, with no unit | @sec:mom-restitution |
 | $t$ | the time that a ball stays in the air between two bounces, in s | @sec:mom-restitution |
-| $h$, $h_0$, $h_1$ | the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m) | @sec:mom-restitution |
+| $h$, $h_0$, $h_1$ | the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m); $h$ is also the rise of the block of a ballistic pendulum | @sec:mom-restitution, @sec:mom-ballistic-pendulum |
 | $\Delta v$ | the change of velocity of Dimorphos in the hit of DART, in m/s | @sec:mom-recoil |
 | $\mathbf{p}$, $\mathbf{v}$ | a momentum and a velocity as vectors in a plane | @sec:mom-two-dimensions |
 | $p_x$, $p_y$ | the components of a momentum along the $x$ and $y$ axes, in kg m/s | @sec:mom-two-dimensions |
 | $v_{1x}$, $v_{1y}$ | the components of the velocity of body 1 along the $x$ and $y$ axes, in m/s, and in the same way for body 2 and after the hit | @sec:mom-two-dimensions |
+| $m$, $M$ | the masses of the ball and of the block of a ballistic pendulum, in kg | @sec:mom-ballistic-pendulum |
+| $v$ | the velocity of the ball before it hits the block, in m/s | @sec:mom-ballistic-pendulum |
+| $c$ | the chord of the swing, the straight line between the lowest and highest places of a point of the block, in m | @sec:mom-ballistic-pendulum |
+| $L$ | the distance from the axis of the pendulum to that point of the block, in m | @sec:mom-ballistic-pendulum |
+| $x$ | the distance that this point moves out sideways as it rises, in m | @sec:mom-ballistic-pendulum |
 | $\delta v$ | the uncertainty of a speed read from the marks of a video, in m/s | @sec:mom-cars-lab |

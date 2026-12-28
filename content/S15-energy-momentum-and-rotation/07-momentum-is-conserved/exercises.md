@@ -80,6 +80,12 @@ At a crossroads, car A of \qty{1200}{kg} drives east and car B of \qty{1600}{kg}
 The crossroads of @exr:mom-crossroads from above, with $x$ to the east and $y$ to the north. The dashed line shows the path of the wreck.
 :::
 
+## The ballistic pendulum
+
+::: exercise exr:mom-ballistic (A ballistic pendulum in the lab) {level=3 kind=derivation}
+A spring gun fires a steel ball of mass $m = \qty{0.0650}{kg}$ level into a catcher of mass $M = \qty{0.250}{kg}$ at rest. The catcher hangs from a pivot, and its centre is $L = \qty{0.300}{m}$ below the pivot. The ball sticks, and the catcher swings up. A pointer shows that the centre of the catcher moved along a chord of $c = \qty{0.200}{m}$. The direction in which the ball flies is positive, and the drag of the air is left out. In the hit, the system is the ball and the catcher. In the swing, it is the ball, the catcher and the Earth. (a) Show that the speed of the ball is $v = \frac{m+M}{m}\, c \sqrt{g/L}$. (b) Find the rise of the catcher, its speed right after the hit, and the speed of the ball. (c) A student puts the kinetic energy of the ball equal to that of the catcher after the hit. What speed does he find, and by what factor is it wrong? (d) The chord is read to within \qty{0.005}{m}, and the other values are exact. Between which two speeds does the speed of the ball lie?
+:::
+
 ## The lab
 
 ::: exercise exr:mom-tracker (The marks of a bouncy run) {level=2 kind=data}

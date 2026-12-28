@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.22pt" height="183.04pt" viewBox="0 0 282.22 183.04">
 <!-- figure s15-07-exr-crossroads from figs/S15/s15-07-exr-crossroads.py, function fig; fig:mom-exr-crossroads -->
-<metadata id="m3-figure">{"name": "s15-07-exr-crossroads", "source": "figs/S15/s15-07-exr-crossroads.py", "function": "fig", "labels": ["fig:mom-exr-crossroads"], "sha256": "2a34958714b9e6215de585ba04e66240d54f23ff144d2e4124ec9dc471a352c7", "sidecar": "18ca2b64e1fa01e8276d1a91167daf87d970c60a338b0180667af1bb23426e09", "alt": "Two roads cross, seen from above, with a dashed line along the middle of each. Car A, marked 1200 kg, comes from the left along the road from west to east, with an open arrow to the right marked v A. Car B, marked 1600 kg, comes from the bottom along the road from south to north, with an open arrow up marked v B. From the middle of the crossing, a dashed line goes up and to the right; past the corner of the roads it ends in an open arrow marked 9.0 m/s. The angle between this line and a dotted line to the right is marked 35 degrees. Small axes in the lower left corner show x to the right and y up."}</metadata>
+<metadata id="m3-figure">{"name": "s15-07-exr-crossroads", "source": "figs/S15/s15-07-exr-crossroads.py", "function": "fig", "labels": ["fig:mom-exr-crossroads"], "sha256": "39324d7693b9bfca6a1ee94d1cc6da6e7017d70d9b756161fbc2ba96cfeae5bd", "sidecar": "18ca2b64e1fa01e8276d1a91167daf87d970c60a338b0180667af1bb23426e09", "alt": "Two roads cross, seen from above, with a dashed line along the middle of each. Car A, marked 1200 kg, comes from the left along the road from west to east, with an open arrow to the right marked v A. Car B, marked 1600 kg, comes from the bottom along the road from south to north, with an open arrow up marked v B. From the middle of the crossing, a dashed line goes up and to the right; past the corner of the roads it ends in an open arrow marked 9.0 m/s. The angle between this line and a dotted line to the right is marked 35 degrees. Small axes in the lower left corner show x to the right and y up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,7 +72,7 @@
 <path clip-rule="nonzero" d="M 129 133 L 168 133 L 168 182.09 L 129 182.09 Z M 129 133 "/>
 </clipPath>
 </defs>
-<path fill="#868b97" d="M 2.58 107.5 L 124.29 107.5 L 124.29 179.86 L 157.16 179.86 L 157.16 107.5 L 278.87 107.5 L 278.87 74.59 L 157.16 74.59 L 157.16 2.23 L 124.29 2.23 L 124.29 74.59 L 2.58 74.59 Z M 2.58 107.5 "/>
+<path fill="#e1e3e6" d="M 2.58 107.5 L 124.29 107.5 L 124.29 179.86 L 157.16 179.86 L 157.16 107.5 L 278.87 107.5 L 278.87 74.59 L 157.16 74.59 L 157.16 2.23 L 124.29 2.23 L 124.29 74.59 L 2.58 74.59 Z M 2.58 107.5 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 12.33 -105.82 L 134.68 -105.82 " transform="matrix(0.995, 0, 0, -0.995, -9.688, 2.233)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 134.68 -105.82 L 134.68 -178.55 " transform="matrix(0.995, 0, 0, -0.995, -9.688, 2.233)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 167.73 -178.55 L 167.73 -105.82 " transform="matrix(0.995, 0, 0, -0.995, -9.688, 2.233)"/>

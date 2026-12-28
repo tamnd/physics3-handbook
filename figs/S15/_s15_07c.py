@@ -200,6 +200,32 @@ TK_E = (TK_U2 - TK_U1) / TK_V1
 assert f"{TK_E:.2f}" == "0.72" and f"{TK_E:.3f}" == "0.722"
 assert f"{0.25 * TK_DT:.3f}" == "0.010"
 
+# ---- chk:mom-ballistic-pendulum (07, W6): ball 0.010 kg in a block of 1.99 kg, rise 0.050 m
+_vp = math.sqrt(2 * G * 0.050)
+assert G == 9.81 and f"{_vp:.3f}" == "0.990" and f"{(0.010 + 1.99) / 0.010:.0f}" == "200"
+assert f"{200 * _vp:.0f}" == "198" and f"{200 * 0.990:.0f}" == "198"
+assert f"{0.010 / 2.00:.3f}" == "0.005" and f"{math.sqrt(200) * 0.990:.1f}" == "14.0"
+_r = (2 * 0.010 / 2.01) / (0.010 / 2.00)
+assert f"{_r:.2f}" == "1.99" and f"{_r ** 2:.2f}" == "3.96"
+
+# ---- exr:mom-ballistic (07): the flight of the ball positive; ball 0.0650 kg, catcher 0.250 kg,
+# centre of the catcher 0.300 m below the pivot, chord 0.200 m read to 0.005 m
+BP_M, BP_MC, BP_L, BP_C, BP_DC = 0.0650, 0.250, 0.300, 0.200, 0.005
+BP_H = BP_C ** 2 / (2 * BP_L)
+BP_VP = math.sqrt(2 * G * BP_H)
+BP_F = (BP_M + BP_MC) / BP_M
+BP_V = BP_F * BP_VP
+BP_W = math.sqrt(BP_F) * BP_VP              # the wrong answer: kinetic energy kept across the hit
+assert abs(BP_VP - BP_C * math.sqrt(G / BP_L)) < 1e-12
+assert f"{BP_H:.4f}" == "0.0667" and f"{BP_VP:.3f}" == "1.144" and f"{BP_F:.3f}" == "4.846"
+assert f"{BP_V:.2f}" == "5.54" and f"{4.846 * 1.144:.2f}" == "5.54"
+assert f"{math.sqrt(2 * G * 0.0667):.3f}" == "1.144" and f"{0.315 / 0.0650:.3f}" == "4.846"
+assert f"{BP_W:.2f}" == "2.52" and f"{math.sqrt(4.846) * 1.144:.2f}" == "2.52"
+assert f"{math.sqrt(4.846):.2f}" == "2.20" and f"{BP_V / BP_W:.2f}" == "2.20"
+assert f"{BP_DC / BP_C:.3f}" == "0.025" and f"{0.025 * 5.54:.2f}" == "0.14"
+assert f"{5.54 - 0.14:.2f}" == "5.40" and f"{5.54 + 0.14:.2f}" == "5.68"
+assert f"{BP_M / (BP_M + BP_MC):.2f}" == "0.21"
+
 # ---- the printed intermediates of the solutions, recomputed from the printed values
 GC_J = 200 * 0.0005                              # N s, the most that the shaft gives during the hit
 assert f"{GC_J:.2f}" == "0.10" and f"{GC_MB * GC_UB:.1f}" == "3.0" and f"{GC_J / 3.0:.2f}" == "0.03"
@@ -254,7 +280,7 @@ def road(c, x0, x1, y0, y1, w):
     h = w / 2
     pts = [(x0, -h), (-h, -h), (-h, y0), (h, y0), (h, -h), (x1, -h), (x1, h), (h, h), (h, y1), (-h, y1), (-h, h),
            (x0, h)]
-    c.region(pts, color="muted", k=0.18)
+    c.region(pts, color="muted", k=0.8)
     for a, b in ((0, 1), (1, 2), (3, 4), (4, 5), (6, 7), (7, 8), (9, 10), (10, 11)):
         c.path([pts[a], pts[b]], color="ink", width=style.CTRL)
     for seg in (((x0, 0), (-h, 0)), ((h, 0), (x1, 0)), ((0, y0), (0, -h)), ((0, h), (0, y1))):

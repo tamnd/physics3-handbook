@@ -31,22 +31,22 @@ def scene(c):
 
 def before(a):
     scene(a)
-    ph.person(a, (0.95, 0.0), h=H, arm=-70)
-    boat(a, 0.3, 1.65)
-    a.label((0.97, -0.12), r"120\,\mathrm{kg}", pos="below", gap=3)
-    a.label((1.08, 0.88), r"60\,\mathrm{kg}", pos="right", gap=4)
-    a.text((0.95, H + 0.05), "at rest", pos="above")
-    positive(a, (-0.35, 1.0), 0.55)
+    ph.person(a, (1.45, 0.0), h=H, arm=-70)
+    boat(a, 0.55, 1.9)
+    a.label((1.1, 0.03), r"120\,\mathrm{kg}", pos="center")
+    a.label((1.58, 0.88), r"60\,\mathrm{kg}", pos="right", gap=4)
+    a.text((1.45, H + 0.05), "at rest", pos="above")
+    positive(a, (-0.35, 1.12), 0.55)
 
 
 def after(b):
     scene(b)
     boat(b, -0.05, 1.3)
-    xs, ys = 1.62, 0.42
-    ph.person(b, (xs, ys), h=H, arm=15, lean=0.08)
-    yv = ys + 0.48 * H
-    open_arrow(b, (xs + 0.25, yv), (xs + 0.25 + KV * BJ_V, yv))
-    b.label((xs + 0.25 + KV * BJ_V / 2, yv + 0.06), r"3.0\,\mathrm{m/s}", pos="above", gap=3)
+    xs, ys = 1.62, 0.25
+    ph.person(b, (xs, ys), h=H, arm=30, lean=0.08)
+    yv = ys + 0.36
+    open_arrow(b, (xs + 0.33, yv), (xs + 0.33 + KV * BJ_V, yv))
+    b.label((xs + 0.33 + KV * BJ_V / 2, yv + 0.06), r"3.0\,\mathrm{m/s}", pos="above", gap=3)
     open_arrow(b, (0.4, 0.5), (0.4 + KV * BJ_UB, 0.5))
     b.label((0.4 + KV * BJ_UB / 2, 0.56), "?", pos="above", gap=3)
 

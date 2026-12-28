@@ -60,6 +60,14 @@ title: Solutions
 5. No. For equal masses, momentum gives $v_1^2 = v_1'^2 + v_2'^2 + 2 v_1' v_2' \cos\qty{70}{°}$. The last term is positive, so $v_1'^2 + v_2'^2$ is less than $v_1^2$, and some kinetic energy was lost.
 :::
 
+::: answer chk:mom-ballistic-pendulum
+1. In the hit, the system is the ball and the block. The hit is so short that the string still hangs straight down, so no external force acts along the line of the hit. Momentum along that line is conserved, but kinetic energy is not, because the collision is sticky. In the swing, the system is the block, the ball and the Earth. The string pulls at right angles to the motion and does no work, so mechanical energy is conserved if we leave out the drag of the air. Momentum is not conserved, because the string and the weight give a net force.
+2. The swing gives $v' = \sqrt{2 \times \const{g} \times \qty{0.050}{m}} = \qty{0.990}{m/s}$. The factor is $(m+M)/m = \qty{2.00}{kg} / \qty{0.010}{kg} = 200$, so by @eq:mom-ballistic $v = 200 \times \qty{0.990}{m/s} = \qty{198}{m/s}$.
+3. The block keeps the share $m/(m+M) = \qty{0.010}{kg} / \qty{2.00}{kg} = 0.005$, half of one percent. The other 99.5 percent goes into the wood as internal energy.
+4. She finds $\sqrt{200} \times \qty{0.990}{m/s} = \qty{14.0}{m/s}$, far less than the true \qty{198}{m/s}. Kinetic energy is not conserved in the sticky hit, so she may use energy only in the swing.
+5. By @eq:mom-sticky, the block now moves off at $v' = 2 m v/(2m + M)$. This is $2 \times \qty{2.00}{kg} / \qty{2.01}{kg} = 1.99$ times larger than before. The rise grows as $v'^2$, so the block rises about 4 times higher (3.96 times).
+:::
+
 ::: answer chk:mom-cars-lab
 1. Car 1 moves at \qty{0.960}{m/s}, so it goes \qty{32}{mm} in each frame of $1/30$ of a second. The marks of step 7 then lie \qty{0.33}{s} apart. In that time friction changes the speed by about $\qty{0.20}{m/s^2} \times \qty{0.33}{s} = \qty{0.067}{m/s}$, twice the uncertainty of a speed.
 2. Yes, within the uncertainty. The total changed by \qty{0.003}{kg m/s}, less than the sum of the two uncertainties, $\qty{0.006}{kg m/s} + \qty{0.010}{kg m/s} = \qty{0.016}{kg m/s}$.
@@ -269,6 +277,28 @@ $$ h_1 = \frac{(e v)^2}{2 g} = e^2\, \frac{v^2}{2 g} = e^2 h_0 . $$
 (c) Car A went at about \qty{62}{km/h}, above the limit of \qty{50}{km/h}. Car B kept to the limit.
 
 (d) Before the crash, $K = \tfrac12 \times \qty{1200}{kg} \times (\qty{17.2}{m/s})^2 + \tfrac12 \times \qty{1600}{kg} \times (\qty{9.03}{m/s})^2 = \qty{177.5}{kJ} + \qty{65.2}{kJ} = \qty{242.7}{kJ}$. After it, $K' = \tfrac12 \times \qty{2800}{kg} \times (\qty{9.0}{m/s})^2 = \qty{113.4}{kJ}$. The crash takes \qty{129}{kJ}, which is $129/243 = 0.53$, or 53 percent.
+:::
+
+::: answer exr:mom-ballistic
+(b) \qty{0.0667}{m}, \qty{1.144}{m/s} and \qty{5.54}{m/s}; (c) \qty{2.52}{m/s}, too small by the factor 2.20; (d) between \qty{5.40}{m/s} and \qty{5.68}{m/s}.
+:::
+
+::: hint exr:mom-ballistic
+Put the rise that the chord gives into @eq:mom-ballistic. In (d), ask how $v$ changes when $c$ grows by a small share.
+:::
+
+::: solution exr:mom-ballistic
+(a) By @eq:mom-ballistic, $v = \frac{m+M}{m}\sqrt{2gh}$. As in @sec:mom-ballistic-pendulum, the chord gives the rise, $h = c^2/(2L)$. Then $2gh = g c^2/L$, so $\sqrt{2gh} = c\sqrt{g/L}$, and
+$$ v = \frac{m+M}{m}\, c \sqrt{\frac{g}{L}} . $$
+The speed of the ball is proportional to the chord.
+
+(b) The catcher rises by $h = (\qty{0.200}{m})^2 / (2 \times \qty{0.300}{m}) = \qty{0.0667}{m}$. Energy in the swing gives its speed right after the hit, $v' = \sqrt{2 \times \const{g} \times \qty{0.0667}{m}} = \qty{1.144}{m/s}$. The factor is $(m+M)/m = \qty{0.315}{kg} / \qty{0.0650}{kg} = 4.846$. So momentum in the hit gives $v = 4.846 \times \qty{1.144}{m/s} = \qty{5.54}{m/s}$.
+
+Units: $\sqrt{\mathrm{m/s^2} / \mathrm{m}} \times \mathrm{m} = \mathrm{m/s}$, and the factor has no unit.
+
+(c) He writes $\tfrac12 m v^2 = \tfrac12 (m+M) v'^2$, so $v = \sqrt{(m+M)/m}\; v' = \sqrt{4.846} \times \qty{1.144}{m/s} = \qty{2.52}{m/s}$. This is too small by the factor $\sqrt{4.846} = 2.20$. The hit is sticky, so kinetic energy is not conserved in it. Here the catcher is light, so the error is small. Robins's heavy block made the same error more than twenty times too small (@ex:mom-robins).
+
+(d) By (a), $v$ is proportional to $c$. An error of \qty{0.005}{m} in \qty{0.200}{m} is 2.5 percent, so the speed is uncertain by 2.5 percent too. That is $0.025 \times \qty{5.54}{m/s} = \qty{0.14}{m/s}$. The speed of the ball lies between \qty{5.40}{m/s} and \qty{5.68}{m/s}.
 :::
 
 ::: answer exr:mom-tracker
