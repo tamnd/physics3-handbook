@@ -51,3 +51,33 @@ The Tevatron near Chicago collided protons and antiprotons of \qty{0.98}{TeV} ea
 ::: exercise exr:cld-gzk {level=3 kind=estimation}
 Space is full of the photons of the cosmic microwave background, with a typical energy of $\qty{6.3e-4}{eV}$. A proton of extreme energy that meets one head-on can make a pion, $\mathrm{p} + \gamma \to \mathrm{p} + \pi^0$. (a) Find the least energy of the proton for this reaction. (b) What does this mean for protons of higher energy that come from far away?
 :::
+
+## Compton scattering
+
+::: exercise exr:cld-cobalt-back {level=1 kind=computation}
+Cobalt 60 sends out gamma rays of \qty{1173.228}{keV}. Find the energy of such a photon after it is scattered straight back by a free electron at rest.
+:::
+
+::: exercise exr:cld-compton-edge {level=2 kind=computation}
+A detector of gamma rays records the energy that each photon leaves in it. When a photon of \qty{661.657}{keV} scatters once and then escapes, the detector records the kinetic energy of the electron. (a) Find the largest energy that it can record in this way. (b) At what angle does the photon then leave?
+:::
+
+::: exercise exr:cld-inverse-compton {level=3 kind=derivation}
+An electron of energy $E$ and speed $\beta c$ meets a photon of energy $\varepsilon$ head-on. (a) With four-momenta, show that a photon scattered straight forward, along the electron, has the energy
+$$ \varepsilon' = \frac{\varepsilon E (1 + \beta)}{E(1 - \beta) + 2\varepsilon} . $$
+(b) For $E \gg mc^2$, show that $\varepsilon' \approx E x/(1 + x)$ with $x = 4\varepsilon E/(mc^2)^2$. (c) Green laser light of \qty{2.33}{eV} meets electrons of \qty{10}{GeV}. Find $\varepsilon'$.
+:::
+
+## Peaks
+
+::: exercise exr:cld-z-lifetime {level=1 kind=computation}
+The Z has the width $\Gamma = \qty{2.4955}{GeV}$. (a) Find its lifetime. (b) How far does light go in that time? Compare it with the radius of a proton, about \qty{0.84}{fm}.
+:::
+
+::: exercise exr:cld-upsilon-gaps {level=2 kind=computation}
+The fit of @fig:cld-peaks puts the three Υ states at \qty{9.447}{GeV}, \qty{10.003}{GeV} and \qty{10.343}{GeV}. (a) Find the gaps between the 2S and the 1S and between the 3S and the 1S, and compare them with the Review. (b) Suppose every momentum in the file were too small by the same fraction $f$. Show that every mass would then be too small by about $f$, and find $f$ from the Υ(1S). (c) Correct the gaps with this $f$. Does the correction matter?
+:::
+
+::: exercise exr:cld-side-bands {level=2 kind=computation}
+In `masses.csv` the window from \qty{9.30}{GeV} to \qty{9.60}{GeV} around the Υ(1S) holds 3025 events. The side bands from \qty{9.00}{GeV} to \qty{9.15}{GeV} and from \qty{9.75}{GeV} to \qty{9.90}{GeV} hold 481 and 725 events. The peak has the width $\sigma = \qty{0.102}{GeV}$. (a) Estimate the number of events of the Υ(1S) in the window, as in @lab:cld-dimuons. (b) Find the uncertainty of its centre. (c) The upper band ends \qty{0.12}{GeV} below the Υ(2S). What does that do to your answer to (a)?
+:::
