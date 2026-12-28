@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/summary.md
-source_hash: "3b68a92a"
+source_hash: "0e83a068"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ reviewed_by: ""
 - Gia tốc góc. Gia tốc góc bằng độ biến thiên vận tốc góc chia cho thời gian, $\alpha = \Delta\omega/\Delta t$, tính bằng rad/s² (@sec:rot-angular-acceleration, @eq:rot-alpha). Khi $\alpha$ và $\omega$ cùng dấu, vật quay nhanh dần. Khi hai dấu khác nhau, vật quay chậm dần.
 - Gia tốc góc không đổi. Bốn phương trình ở @tbl:rot-twins chỉ đúng khi $\alpha$ không đổi: $\omega = \omega_0 + \alpha t$, $\Delta\theta = \frac{1}{2}(\omega_0 + \omega)t$, $\Delta\theta = \omega_0 t + \frac{1}{2}\alpha t^2$ và $\omega^2 = \omega_0^2 + 2\alpha\Delta\theta$ (@eq:rot-omega-t, @eq:rot-theta-mean, @eq:rot-theta-t, @eq:rot-omega2). Đó là các phương trình của chuyển động thẳng, với $\theta$, $\omega$ và $\alpha$ thay cho $x$, $v$ và $a$. Hãy chọn phương trình không chứa đại lượng mà bạn không biết và cũng không cần tìm.
 - Gia tốc tiếp tuyến. Một điểm cách trục quay một khoảng $r$ tăng tốc dọc theo đường tròn của nó với gia tốc tiếp tuyến $a_t = \alpha r$ (@eq:rot-tangential). Quạt quay 1200 rpm, dừng đều trong \qty{8.0}{s}, có $\alpha = -\qty{15.7}{rad/s^2}$ và quay được 80 vòng trước khi dừng.
+- Bài thực hành. Điện thoại đặt ngửa trên bàn xoay đọc được $\omega_z$, tức vận tốc góc của nó quanh trục hướng ra khỏi màn hình (@sec:rot-gyroscope-lab). Trên điện thoại Android, chuyển động quay ngược chiều kim đồng hồ khi nhìn từ trên xuống cho số đọc dương. Bàn xoay tự chậm dần cho đồ thị $\omega_z$ theo thời gian là một đường thẳng, và hệ số góc của đường thẳng là $\alpha$. Với số đọc mô phỏng, mâm xoay được buông ở \qty{4.20}{rad/s} chậm dần với \qty{-0.200}{rad/s^2} và dừng sau \qty{21.0}{s}. Diện tích dưới đường thẳng cho 7,02 vòng, còn số vòng đếm được là 7.
+- Quan niệm sai. Các điểm của vật quay có chung một vận tốc góc, nhưng mỗi điểm có tốc độ riêng. Radian là một tỉ số, như nhau trên mọi đường tròn. Vận tốc góc, tính bằng rad/s, thuộc về cả vật, còn tốc độ, tính bằng m/s, thuộc về một điểm. Một điểm của vật quay đều vẫn có gia tốc, hướng vào tâm (@sec:rot-misconceptions).
 
 ## Kí hiệu
 
@@ -30,3 +32,4 @@ reviewed_by: ""
 | $\alpha$ | gia tốc góc, tính bằng rad/s² | @sec:rot-angular-acceleration |
 | $t$ | thời gian tính từ lúc đầu, tính bằng s | @sec:rot-angular-acceleration |
 | $a_t$ | gia tốc tiếp tuyến của một điểm, tính bằng m/s² | @sec:rot-angular-acceleration |
+| $\omega_z$ | số đọc của con quay hồi chuyển trong điện thoại: vận tốc góc của điện thoại quanh trục $z$ của chính nó, hướng ra khỏi màn hình, tính bằng rad/s | @sec:rot-gyroscope-lab |

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện thoại trên bàn xoay"
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/04-rot-gyroscope-lab.md
-source_hash: "77c41ef7"
+source_hash: "a15c3747"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Trong lần kiểm tra mô phỏng, điện thoại trên máy hát đĩa đọc
 
 Các số đọc nằm trên một đường thẳng, nên $\alpha$ đã giữ không đổi. Điều này đúng như dự đoán khi ma sát gần như bằng nhau ở mọi tốc độ. Độ lệch \qty{0.012}{rad/s} chỉ làm thời điểm dừng xê dịch $\qty{0.012}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.06}{s}$.
 
-Trong lần kiểm tra, cả hai cách đều cho \qty{3.47}{rad/s}, thấp hơn \qty{3.49}{rad/s} khoảng 0,6 phần trăm. Bấm đồng hồ muộn lúc đầu và sớm lúc cuối, mỗi lần khoảng \qty{0.1}{s}, làm khoảng thời gian sai khoảng \qty{0.2}{s}. Con số này cũng bằng 0,6 phần trăm của \qty{36.2}{s}. Ở đây không nguồn nào cho biết thang đo của con quay hồi chuyển trong điện thoại đúng tới mức nào. Vì vậy, nếu dùng riêng, không cách nào phân xử được chênh lệch này. Đo thời gian 100 vòng, khoảng 3 phút, làm sai số của đồng hồ bấm giờ giảm xuống khoảng 0,1 phần trăm.
+Trong lần kiểm tra, cả hai cách đều cho \qty{3.47}{rad/s}, thấp hơn \qty{3.49}{rad/s} khoảng 0,6 phần trăm. Bấm đồng hồ muộn lúc đầu và sớm lúc cuối, mỗi lần khoảng \qty{0.1}{s}, làm khoảng thời gian sai khoảng \qty{0.2}{s}. Con số này cũng bằng 0,6 phần trăm của \qty{36.2}{s}. Ở đây không nguồn nào cho biết thang đo của con quay hồi chuyển trong điện thoại đúng tới mức nào. Đồng hồ bấm giờ chỉ chính xác tới 0,6 phần trăm. Vì vậy các số đọc này không cho biết được máy hát có quay chậm hay không. Đo thời gian 100 vòng, khoảng 3 phút, làm sai số của đồng hồ bấm giờ giảm xuống khoảng 0,1 phần trăm.
 
 ::: check chk:rot-gyroscope-lab
 1. Một máy hát đĩa quay 45 rpm, cùng chiều kim đồng hồ khi nhìn từ trên xuống. Điện thoại đặt ngửa trên đó đọc được $\omega_z$ bằng bao nhiêu?

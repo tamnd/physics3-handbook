@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/10-turning-motion/exercises.md
-source_hash: "0880da1e"
+source_hash: "3cc8988a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,4 +52,38 @@ Các số đọc mô phỏng của @exr:rot-spin-data: vận tốc góc của b�
 
 ::: exercise exr:rot-half-stop (Hai nửa của một lần dừng) {level=3 kind=derivation}
 Bánh xe chậm dần đều từ vận tốc góc $\omega_0$ tới khi dừng, trong thời gian $t$. (a) Chứng minh rằng trong nửa đầu của khoảng thời gian, bánh xe quay được góc gấp ba lần trong nửa sau. (b) Kiểm tra kết quả này bằng diện tích dưới đồ thị của $\omega$ theo thời gian, và bằng cái quạt ở @ex:rot-fan. (c) Chứng minh rằng phần tư cuối của khoảng thời gian chỉ chứa 1/16 của cả góc quay. (d) Người lái xe hãm phanh cho ô tô chậm dần đều tới khi dừng. Cho biết câu (a) nói gì về quãng đường xe đi trong hai nửa của thời gian hãm phanh.
+:::
+
+## Bài thực hành
+
+::: exercise exr:rot-chair-data (Ghế xoay văn phòng chậm dần) {level=2 kind=data}
+Một học sinh dán điện thoại nằm ngửa ở tâm mặt ghế của một ghế xoay văn phòng không có người ngồi. Học sinh đẩy mặt ghế bằng tay, ngược chiều kim đồng hồ khi nhìn từ trên xuống, và buông tay tại $t = 0$. Bảng cho $\omega_z$ mỗi giây một lần, đã trừ độ lệch. Đây là các số đọc mô phỏng: máy tính đã tạo ra chúng để cho thấy một lần đo như vậy cho kết quả gì.
+
+| $t$ (s) | 0,0 | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $\omega_z$ (rad/s) | 3,01 | 2,46 | 2,05 | 1,51 | 1,03 | 0,51 |
+
+(a) Tìm $\alpha$ từ số đọc đầu tiên và số đọc cuối cùng, và cho biết dấu của nó có nghĩa gì. (b) Tìm thời điểm ghế dừng, nếu $\alpha$ giữ không đổi. (c) Tìm số vòng quay từ lúc buông tay tới lúc dừng. (d) Cho biết điều gì trong các số đọc cho thấy $\alpha$ gần như không đổi.
+:::
+
+::: exercise exr:rot-phone-grip (Vì sao phải dán điện thoại?) {level=2 kind=estimation}
+Một học sinh đặt điện thoại lên mâm đĩa của máy hát mà không dán, cách trục một khoảng $d$. Hệ số ma sát nghỉ giữa điện thoại và tấm lót mâm là $\mu_s = 0{,}30$. Để đi đúng trên đường tròn của nó, điện thoại cần gia tốc hướng vào tâm bằng $\omega^2 d$, và Tập S17 cho thấy vì sao. Ma sát chỉ cho được nhiều nhất $\mu_s \const{g}$. (a) Ở 45 rpm, điện thoại có trượt không khi $d = \qty{0.15}{m}$, tức ở mép đĩa hát? (b) Tìm $d$ lớn nhất để điện thoại còn nằm yên ở 45 rpm. (c) Tìm khoảng cách này ở $33\frac13$ rpm, và so sánh với \qty{0.15}{m}. (d) Trục giữa giữ điểm giữa của điện thoại cách trục khoảng \qty{6}{cm}. Tìm gia tốc mà điện thoại cần ở đó khi quay 45 rpm, và cho biết vì sao vẫn phải dán điện thoại.
+:::
+
+::: exercise exr:rot-slow-record (Máy hát quay chậm) {level=2 kind=computation}
+Một máy hát đĩa được đặt ở 45 rpm, và nó quay cùng chiều kim đồng hồ khi nhìn từ trên xuống. Điện thoại đặt ngửa ở tâm mâm đọc được trung bình \qty{-4.60}{rad/s}. (a) Tìm tốc độ quay thật theo rpm. (b) Tìm xem máy hát quay chậm bao nhiêu phần trăm. (c) Tìm thời gian của 20 vòng với tốc độ quay này và với 45 rpm. Bấm đồng hồ muộn lúc đầu và sớm lúc cuối có thể làm khoảng thời gian đo được sai khoảng \qty{0.2}{s}. Đồng hồ bấm giờ có cho thấy được chênh lệch này không?
+:::
+
+::: exercise exr:rot-offset (Quên trừ độ lệch) {level=3 kind=derivation}
+Một học sinh làm bài thực hành ở @sec:rot-gyroscope-lab với điện thoại có độ lệch \qty{0.05}{rad/s}, và quên trừ nó đi. Hãy dùng đường thẳng của mục đó, với $\omega_0 = \qty{4.20}{rad/s}$ và $\alpha = \qty{-0.200}{rad/s^2}$. (a) Chứng minh rằng hệ số góc của đường thẳng, và do đó $\alpha$, không đổi. (b) Chứng minh rằng bây giờ đường thẳng về tới không muộn hơn, một khoảng bằng độ lệch chia cho độ lớn của $\alpha$. Tìm thời điểm dừng mới. (c) Tìm góc quay từ diện tích dưới đường thẳng mới, theo vòng, và so sánh với 7,02 vòng của mục đó. (d) Cho biết các số đọc thô cho thấy gì sau thời điểm dừng thật.
+:::
+
+## Quan niệm sai
+
+::: exercise exr:rot-mis-speeds (Hai cái cốc trên mâm xoay) {level=1 kind=context}
+Hai cái cốc đặt trên một mâm xoay đang quay với \qty{3.0}{rad/s}. Một cốc cách trục \qty{0.10}{m}, cốc kia cách trục \qty{0.20}{m}. Một người bạn nói rằng hai cốc chuyển động với cùng tốc độ, vì chúng cùng nhau quay tròn. (a) Tìm vận tốc góc của mỗi cốc. (b) Tìm tốc độ của mỗi cốc. (c) Tìm thời gian quay một vòng, và quãng đường mỗi cốc đi được trong thời gian đó. Cho biết ý của người bạn đúng ở chỗ nào.
+:::
+
+::: exercise exr:rot-mis-radian (Radian lớn?) {level=2 kind=context}
+Một người bạn nghĩ rằng radian trên đường tròn lớn thì lớn hơn radian trên đường tròn nhỏ. (a) Một cung dài \qty{1.5}{m} nằm trên một cái vòng bán kính \qty{1.0}{m}. Một cung dài \qty{1.5}{km} nằm trên một đường tròn bán kính \qty{1.0}{km}. Tìm mỗi góc theo radian và theo độ. (b) Viết cung và bán kính của cái vòng theo kilômét, rồi tìm lại góc của nó. (c) Một bánh xe bán kính \qty{0.35}{m} quay được \qty{10}{rad}. Tìm cung mà một điểm trên vành đi được, theo mét và theo xentimét. Cho biết vì sao đơn vị rad không xuất hiện trong cung.
 :::
