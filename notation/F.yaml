@@ -1710,6 +1710,36 @@ symbols:
     concept: ""
     volume: F6/02-likelihood
     local: true
+  - latex: 's'
+    macro: ""
+    meaning: 'the fraction of the events that belong to the peak'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'A(M)'
+    macro: ""
+    meaning: 'the area of the Gaussian peak that lies inside the range of the fit'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: '\hat\sigma'
+    macro: ""
+    meaning: 'the uncertainty of $\hat\theta$ from the curvature of $\ln L$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: 'the decay rate, $1/\tau$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
+  - latex: 'I(\theta)'
+    macro: ""
+    meaning: 'the Fisher information, the mean curvature of $\ln L$'
+    concept: ""
+    volume: F6/02-likelihood
+    local: true
   - latex: '\mathbf{p}_i'
     macro: ""
     meaning: 'the momentum of lepton $i$, as $pc$'

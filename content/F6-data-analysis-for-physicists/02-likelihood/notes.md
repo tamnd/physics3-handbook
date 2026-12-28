@@ -18,7 +18,7 @@ Karl Pearson introduced his chi-square in 1900, to test how well counts agree wi
 
 ## Where it goes
 
-The rest of this chapter fits a peak on a background from the events themselves and reads an interval from the shape of $\ln L$. Chapter 3 fits models that are not linear in their parameters and asks how good an estimate can be. Chapter 4 adds a prior to the likelihood and gives a probability for the parameter, which the likelihood cannot give (@sec:lik-function). Chapter 7 turns the ratio of two likelihoods into a test. Chapter 8 handles parameters that the question does not ask about, such as the level of the background, through the profile likelihood.
+This chapter fitted models with one or two parameters. Chapter 3 fits models that are not linear in their parameters and asks how good an estimate can be. Chapter 4 adds a prior to the likelihood and gives a probability for the parameter, which the likelihood cannot give (@sec:lik-function). Chapter 7 turns the ratio of two likelihoods into a test. Chapter 8 handles parameters that the question does not ask about, such as the level of the background, through the profile likelihood.
 
 Maximum likelihood, the score and the properties of estimators are treated as mathematics in math3:P2. The convergence of Newton's method is treated in math3:C1.
 

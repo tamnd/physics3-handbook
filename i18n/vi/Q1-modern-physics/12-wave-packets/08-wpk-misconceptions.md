@@ -9,7 +9,7 @@ reviewed_by: ""
 Hệ thức bất định được trích dẫn nhiều hơn bất kì kết quả nào khác của vật lí lượng tử, và cũng hay bị trích dẫn sai. Dưới đây là sáu ý nghĩ sai về nó, mỗi ý nghĩ kèm theo bằng chứng bác bỏ.
 
 ::: misconception mis:wpk-clumsy (Độ bất định sinh ra do dụng cụ đo vụng về)
-Kính hiển vi của Heisenberg gợi ra hình ảnh này: photon tìm thấy electron thì đẩy nó đi (@sec:wpk-heisenberg). Hệ thức của Kennard nói một điều khác. Các độ trải $\Delta x$ và $\Delta p_x$ thuộc về trạng thái trước mọi phép đo, và không trạng thái nào có cả hai cùng nhỏ. Một khe hẹp làm trải động lượng của những hạt không chạm vào gì cả. Trong phép thử của Shull, mọi neutron chạm vào mép gađolini đều bị hấp thụ. Những neutron tới được máy dò đã đi qua mà không va chạm, vậy mà chúng vẫn trải ra đúng mức mà bề rộng của khe dự đoán (@sec:wpk-neutron-slit).
+Kính hiển vi của Heisenberg gợi ra hình ảnh này: photon tìm thấy electron thì đẩy nó đi (@sec:wpk-heisenberg). Hệ thức của Kennard nói một điều khác. Các độ trải $\Delta x$ và $\Delta p_x$ thuộc về trạng thái trước mọi phép đo, và không trạng thái nào có cả hai cùng nhỏ. Một khe hẹp làm trải động lượng của những hạt không chạm vào gì cả. Trong phép thử của Shull, mọi neutron chạm vào mép gađolini đều bị hấp thụ. Những neutron tới được đầu dò đã đi qua mà không va chạm, vậy mà chúng vẫn trải ra đúng mức mà bề rộng của khe dự đoán (@sec:wpk-neutron-slit).
 :::
 
 ::: misconception mis:wpk-hidden-values (Hạt có vị trí và động lượng chính xác mà ta không biết được)

@@ -54,8 +54,8 @@ This is the forbidden solution of the last section. It is back.
 
 @fig:qho-runaway shows how it happens. All curves start alike. If the energy is wrong by 0.05, the curve leaves the right one near $\xi = 1.5$. If it is wrong by only 0.001, it holds on until 3.4 and then runs away as well. You can make the error a million times smaller still. The curve lasts until 6.4, and then it runs away. No energy is close enough. It has to be exact.
 
-::: figure fig:qho-runaway {fig=q2-04-runaway width=1}
-Solutions of @eq:qho-unitless that start with the height 1 and the slope 0. The numbers are the values of $\varepsilon$. For $\varepsilon = 0.5$ (solid) the curve ends in a tail. With a little less energy it runs up, with a little more it runs down.
+::: figure fig:qho-runaway {fig=q2-04-runaway width=1 interactive=qho-shoot}
+Solutions of @eq:qho-unitless that start with the height 1 and the slope 0. The numbers are the values of $\varepsilon$. For $\varepsilon = 0.5$ (solid) the curve ends in a tail. With a little less energy it runs up, with a little more it runs down. In the moving figure, choose any energy and look for the levels. The upright lines mark the turning points of a ball.
 :::
 
 It is easy to say this the wrong way round. We do not end the series because we want to. @eq:qho-unitless has a solution for every energy, as a curve on paper. But a curve that grows like $e^{\xi^2/2}$ says that the particle is infinitely far away. No particle on a spring is like that. A state of the world is a solution that comes back to zero on both sides, and only the chains that end give one.

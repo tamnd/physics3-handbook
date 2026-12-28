@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.03pt" height="134.95pt" viewBox="0 0 379.03 134.95">
 <!-- figure f6-02-mass-likelihood from figs/F6/f6-02-mass-likelihood.py, function mass; fig:lik-mass -->
-<metadata id="m3-figure">{"name": "f6-02-mass-likelihood", "source": "figs/F6/f6-02-mass-likelihood.py", "function": "mass", "labels": ["fig:lik-mass"], "sha256": "e8cfb3770d4ab9085df105d5cfbfb9d85a733e4bbaf0606a29e611cbea463b90", "sidecar": "bd3f149b01f55da31918c0b4f50623fcb68ef954418d3c321a00f52e1c065eed", "alt": "Two graphs against the peak position M. (a) From 116 to 135 GeV: twelve bell curves of the same width, each centred on one event, with short marks on the axis at the 12 masses from 121.6 to 129.9 GeV. (b) From 122 to 128.5 GeV: an upside-down parabola of the log-likelihood minus its maximum, from minus 8.5 at 122.8 and 127.6 GeV up to 0, with its top at 125.22 GeV marked by a dot."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-mass-likelihood", "source": "figs/F6/f6-02-mass-likelihood.py", "function": "mass", "labels": ["fig:lik-mass"], "sha256": "5ac0cd58a1d2a81e87dd615846725955dc9af2b6cedcce8ad780324647b923ea", "sidecar": "bd3f149b01f55da31918c0b4f50623fcb68ef954418d3c321a00f52e1c065eed", "alt": "Two graphs against the peak position M. (a) From 116 to 135 GeV: twelve bell curves of the same width, each centred on one event, with short marks on the axis at the 12 masses from 121.6 to 129.9 GeV. (b) From 122 to 128.5 GeV: an upside-down parabola of the log-likelihood minus its maximum, from minus 8.5 at 122.8 and 127.6 GeV up to 0, with its top at 125.22 GeV marked by a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

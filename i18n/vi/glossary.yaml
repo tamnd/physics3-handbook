@@ -6380,6 +6380,18 @@ entries:
     vi: hàm hợp lí Poisson
     home: F6
     source: translation of the English term
+  - en: unbinned likelihood
+    vi: hàm hợp lí không chia khoảng
+    home: F6
+    source: translation of the English term
+  - en: likelihood interval
+    vi: khoảng hợp lí
+    home: F6
+    source: translation of the English term
+  - en: pull distribution
+    vi: phân bố độ lệch chuẩn hoá
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6440,6 +6452,21 @@ entries:
     home: Q2
     source: university textbooks
     note: a particle in a parabolic potential energy; dao động tử is short for it in the running text
+  - en: ladder operators
+    vi: toán tử bậc thang
+    home: Q2
+    source: university textbooks
+    note: two operators that lead a state of the oscillator one step up or one step down; books also say toán tử sinh and toán tử huỷ
+  - en: coherent state
+    vi: trạng thái kết hợp
+    home: Q2
+    source: university textbooks
+    note: the wave of an oscillator that swings like a ball and keeps its shape
+  - en: anharmonicity
+    vi: độ phi điều hoà
+    home: Q2
+    source: university textbooks
+    note: the departure of a real well from the parabola, and the number that measures it
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

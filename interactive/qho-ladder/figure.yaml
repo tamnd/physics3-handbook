@@ -1,0 +1,62 @@
+# Q2, chapter 4, fig:qho-ladder. The state psi_n (dashed) and what xi psi_n minus w times its derivative makes of it, over
+# the root of 2. up and down are the factors of the next higher and the next lower state in the result.
+inputs:
+  - key: n
+    label:
+      en: "State n"
+      vi: "Trạng thái n"
+    min: 0
+    max: 6
+    step: 1
+    start: 1
+  - key: w
+    label:
+      en: "Share of the derivative (+1: step up, −1: step down)"
+      vi: "Phần của đạo hàm (+1: lên một bậc, −1: xuống một bậc)"
+    min: -1
+    max: 1
+    step: 0.1
+    start: 1
+readout:
+  - key: up
+    label:
+      en: "Factor of the next higher state"
+      vi: "Thừa số của trạng thái cao hơn một bậc"
+    digits: 2
+  - key: down
+    label:
+      en: "Factor of the next lower state"
+      vi: "Thừa số của trạng thái thấp hơn một bậc"
+    digits: 2
+say:
+  up:
+    en: "A pure step up. The solid curve is the next higher state, times its factor."
+    vi: "Đúng một bậc đi lên. Đường liền là trạng thái cao hơn một bậc, nhân với thừa số của nó."
+  down:
+    en: "A pure step down. The solid curve is the next lower state, times its factor."
+    vi: "Đúng một bậc đi xuống. Đường liền là trạng thái thấp hơn một bậc, nhân với thừa số của nó."
+  nothing:
+    en: "Below the lowest state there is nothing. The two parts cancel everywhere."
+    vi: "Bên dưới trạng thái thấp nhất không có gì. Hai phần triệt tiêu nhau ở mọi nơi."
+  ground:
+    en: "From the lowest state there is only a way up. The derivative changes the factor, not the shape."
+    vi: "Từ trạng thái thấp nhất chỉ có đường đi lên. Đạo hàm đổi thừa số, không đổi hình dạng."
+  place:
+    en: "Without the derivative the state is only multiplied by the position. Both neighbours come in."
+    vi: "Không có đạo hàm, trạng thái chỉ được nhân với toạ độ. Cả hai trạng thái bên cạnh đều góp mặt."
+  mix:
+    en: "The result is a mix of the next higher and the next lower state."
+    vi: "Kết quả là hỗn hợp của trạng thái cao hơn một bậc và trạng thái thấp hơn một bậc."
+checks:
+  - in: {}
+    out: {up: 1.4142135623730951, down: 0, say: up}
+  - in: {w: -1}
+    out: {up: 0, down: 1, say: down}
+  - in: {n: 0, w: -1}
+    out: {up: 0, down: 0, say: nothing}
+  - in: {n: 0}
+    out: {up: 1, down: 0, say: ground}
+  - in: {n: 4, w: 0}
+    out: {up: 1.118033988749895, down: 1, say: place}
+  - in: {n: 6, w: 0.5}
+    out: {up: 1.984313483298443, down: 0.6123724356957945, say: mix}

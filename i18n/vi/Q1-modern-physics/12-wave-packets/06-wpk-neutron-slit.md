@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục 3 đã cho thấy một khe rộng $a$ làm động lượng của các hạt đi qua nó trải ra cỡ $h/a$ (@eq:wpk-slit). Với ánh sáng, đó là sự loe ra quen thuộc của chùm sáng sau một khe. Năm 1969, Clifford Shull công bố một phép thử quy tắc này với neutron, những hạt có khối lượng mà trong đời thường không ai gọi là sóng. Các góc chỉ cỡ vài giây cung, và muốn đo chúng phải có một quang phổ kế đặc biệt. Mục này kể lại phép thử của ông và một phép thử sau đó với neutron chậm hơn.
+Mục 3 đã cho thấy một khe rộng $a$ làm động lượng của các hạt đi qua nó trải ra cỡ $h/a$ (@eq:wpk-slit). Với ánh sáng, đó là sự loe ra quen thuộc của chùm sáng sau một khe. Năm 1969, Clifford Shull công bố một phép thử quy tắc này với neutron, những hạt có khối lượng mà trong đời thường không ai gọi là sóng. Các góc chỉ cỡ vài giây cung, và muốn đo chúng phải có một máy quang phổ đặc biệt. Mục này kể lại phép thử của ông và một phép thử sau đó với neutron chậm hơn.
 
 ## Các góc cần đo
 
@@ -24,12 +24,12 @@ $$
 
 Một chùm được làm song song bằng hai khe đặt cách nhau một mét không thể cho thấy điều này. Các hướng của chính chùm ấy đã trải trên nhiều giây cung, trừ khi hai khe hẹp bằng khe cần thử, và khi đó gần như không neutron nào lọt qua. Thay vào đó, Shull dùng sự phản xạ neutron trên các tinh thể hoàn hảo, cách này chọn hướng sắc nét hơn nhiều.
 
-## Quang phổ kế của Shull
+## Máy quang phổ của Shull
 
-Một tinh thể silic hoàn hảo chỉ phản xạ neutron có một bước sóng khi chúng tới lệch góc Bragg không quá vài giây cung, @eq:xry-bragg. Hai tinh thể như vậy với các mặt mạng song song tạo thành một quang phổ kế hai tinh thể, @fig:wpk-shull-setup. Tinh thể thứ nhất gửi đi một chùm có các hướng nằm trong phạm vi vài giây cung. Tinh thể thứ hai chỉ phản xạ một neutron vào máy dò nếu hướng của nó khớp với vị trí đặt tinh thể, sai lệch không quá vài giây cung. Xoay tinh thể thứ hai những góc nhỏ $\varepsilon$ và đếm ở mỗi vị trí, ta được độ trải của các hướng trong chùm.
+Một tinh thể silic hoàn hảo chỉ phản xạ neutron có một bước sóng khi chúng tới lệch góc Bragg không quá vài giây cung, @eq:xry-bragg. Hai tinh thể như vậy với các mặt mạng song song tạo thành một máy quang phổ hai tinh thể, @fig:wpk-shull-setup. Tinh thể thứ nhất gửi đi một chùm có các hướng nằm trong phạm vi vài giây cung. Tinh thể thứ hai chỉ phản xạ một neutron vào đầu dò nếu hướng của nó khớp với vị trí đặt tinh thể, sai lệch không quá vài giây cung. Xoay tinh thể thứ hai những góc nhỏ $\varepsilon$ và đếm ở mỗi vị trí, ta được độ trải của các hướng trong chùm.
 
 ::: figure fig:wpk-shull-setup {fig=q1-12-shull-setup width=1}
-Quang phổ kế hai tinh thể của Shull, nhìn từ trên xuống, không theo tỉ lệ. Tinh thể silic thứ nhất phản xạ một chùm neutron có $\lambda = \qty{0.443}{nm}$, với các hướng sắc nét tới vài giây cung. Khe đặt giữa hai tinh thể làm chùm loe ra. Tinh thể thứ hai, xoay một góc nhỏ $\varepsilon$, chỉ phản xạ những neutron có một hướng vào máy dò. Hình quạt sau khe được vẽ rộng hơn thực tế rất nhiều.
+Máy quang phổ hai tinh thể của Shull, nhìn từ trên xuống, không theo tỉ lệ. Tinh thể silic thứ nhất phản xạ một chùm neutron có $\lambda = \qty{0.443}{nm}$, với các hướng sắc nét tới vài giây cung. Khe đặt giữa hai tinh thể làm chùm loe ra. Tinh thể thứ hai, xoay một góc nhỏ $\varepsilon$, chỉ phản xạ những neutron có một hướng vào đầu dò. Hình quạt sau khe được vẽ rộng hơn thực tế rất nhiều.
 :::
 
 Khi không có khe trên đường đi của chùm, số đếm theo $\varepsilon$ tạo thành một đỉnh hẹp, đó là độ rộng của dụng cụ. Một khe đặt giữa hai tinh thể làm đỉnh rộng ra, và phần rộng thêm chính là độ trải do khe gây ra. Tinh thể thứ hai đo hướng, nên nó đọc trực tiếp phân bố của $p_y$. Không cần một màn đặt xa phía sau khe.
@@ -60,7 +60,7 @@ a\,\Delta p_y = 0.886\,h,
 $$
 trong đó $\Delta p_y$ là bề rộng toàn phần ở nửa chiều cao của đỉnh trung tâm của $p_y$. Khe hẹp đi một nửa thì độ trải rộng gấp đôi. Đây là các bề rộng toàn phần ở nửa chiều cao, không phải các độ lệch chuẩn của @thm:wpk-heisenberg. Độ lệch chuẩn của hình ảnh @eq:wpk-slit-pattern là vô hạn, vì các đỉnh phụ chỉ giảm theo $1/\theta^2$. Vì vậy khe kiểm tra sự đánh đổi giữa hai độ rộng, chứ không kiểm tra hằng số $\hbar/2$.
 
-Mép bằng gađolini quyết định ý nghĩa của phép thử. Neutron nào chạm mép đều bị hấp thụ, nên những neutron tới được máy dò đã đi qua mà không va chạm. Độ trải không đến từ những cú đẩy của hai má khe. Nó đến từ bề rộng của sóng trong khe. Ngay cả hình ảnh của khe rộng nhất cũng cho thấy sóng của mỗi neutron kết hợp trên ít nhất $\qty{21}{\micro m}$ [@shull1969].
+Mép bằng gađolini quyết định ý nghĩa của phép thử. Neutron nào chạm mép đều bị hấp thụ, nên những neutron tới được đầu dò đã đi qua mà không va chạm. Độ trải không đến từ những cú đẩy của hai má khe. Nó đến từ bề rộng của sóng trong khe. Ngay cả hình ảnh của khe rộng nhất cũng cho thấy sóng của mỗi neutron kết hợp trên ít nhất $\qty{21}{\micro m}$ [@shull1969].
 
 ## Neutron chậm hơn, hình ảnh rộng hơn
 

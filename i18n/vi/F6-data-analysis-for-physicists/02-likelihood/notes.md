@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-data-analysis-for-physicists/02-likelihood/notes.md
-source_hash: "e8de50cd"
+source_hash: "261bdcfd"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Karl Pearson đưa ra khi bình phương của ông năm 1900, để kiểm đ�
 
 ## Đi tiếp về đâu
 
-Phần còn lại của chương này khớp một đỉnh trên nền phông trực tiếp từ các sự kiện, và đọc một khoảng từ hình dạng của $\ln L$. Chương 3 khớp các mô hình không tuyến tính theo tham số và hỏi một ước lượng có thể tốt đến mức nào. Chương 4 thêm một phân bố tiên nghiệm vào hàm hợp lí và cho một xác suất của tham số, điều mà hàm hợp lí không cho được (@sec:lik-function). Chương 7 biến tỉ số của hai hàm hợp lí thành một phép kiểm định. Chương 8 xử lí những tham số mà câu hỏi không quan tâm, chẳng hạn mức phông, thông qua hàm hợp lí profile.
+Chương này khớp các mô hình có một hoặc hai tham số. Chương 3 khớp các mô hình không tuyến tính theo tham số và hỏi một ước lượng có thể tốt đến mức nào. Chương 4 thêm một phân bố tiên nghiệm vào hàm hợp lí và cho một xác suất của tham số, điều mà hàm hợp lí không cho được (@sec:lik-function). Chương 7 biến tỉ số của hai hàm hợp lí thành một phép kiểm định. Chương 8 xử lí những tham số mà câu hỏi không quan tâm, chẳng hạn mức phông, thông qua hàm hợp lí profile.
 
 Hợp lí cực đại, hàm điểm và các tính chất của ước lượng được trình bày như toán học trong math3:P2. Sự hội tụ của phương pháp Newton được trình bày trong math3:C1.
 

@@ -182,7 +182,7 @@ Write $E(z) = \hbar^2/(2mz^2) + mgz$ and set $\mathrm{d}E/\mathrm{d}z = 0$, as f
 :::
 
 ::: solution exr:wpk-bouncing
-(a) $\mathrm{d}E/\mathrm{d}z = -\hbar^2/(mz^3) + mg = 0$ gives $z^3 = \hbar^2/(m^2g)$. With $m = \qty{1.675e-27}{kg}$ and $g = \qty{9.81}{m/s^2}$, $z^3 = (\qty{1.0546e-34}{J.s})^2/((\qty{1.675e-27}{kg})^2 \times \qty{9.81}{m/s^2}) = \qty{4.04e-16}{m^3}$, so $z = \qty{7.39e-6}{m}$. Then $\hbar^2/(2mz^2) = \frac{1}{2}mgz$, and $E = \frac{3}{2}mgz = \qty{1.82e-31}{J} = \qty{1.14}{peV}$. (b) $1.14/1.41 = 0.81$. The estimate gives the scale of a few micrometres and a few peV, and it misses the factor in front, as for hydrogen. (c) $z_1 = E_1/(mg) = \qty{1.41}{peV} \times \qty{1.602e-31}{J/peV}/(\qty{1.675e-27}{kg} \times \qty{9.81}{m/s^2}) = \qty{13.7}{\micro m}$. A neutron in the lowest state is found up to about the width of a hair above the mirror.
+(a) $\mathrm{d}E/\mathrm{d}z = -\hbar^2/(mz^3) + mg = 0$ gives $z^3 = \hbar^2/(m^2g)$. With $m = \qty{1.675e-27}{kg}$ and $g = \qty{9.81}{m/s^2}$, $z^3 = (\qty{1.0546e-34}{J.s})^2/((\qty{1.675e-27}{kg})^2 \times \qty{9.81}{m/s^2}) = \qty{4.04e-16}{m^3}$, so $z = \qty{7.39e-6}{m}$. Then $\hbar^2/(2mz^2) = \frac{1}{2}mgz$, and $E = \frac{3}{2}mgz = \qty{1.82e-31}{J} = \qty{1.14}{peV}$. (b) $1.14/1.41 = 0.81$. The estimate gives the scale of a few micrometres and a few peV, and it misses the factor in front, as for hydrogen. (c) $z_1 = E_1/(mg) = \qty{1.41}{peV} \times \qty{1.602e-31}{J/peV}/(\qty{1.675e-27}{kg} \times \qty{9.81}{m/s^2}) = \qty{13.7}{\micro m}$. A neutron in the lowest state is mostly found less than $\qty{20}{\micro m}$ above the mirror, a fraction of the width of a hair.
 :::
 
 ::: answer exr:wpk-cold-slit
@@ -230,7 +230,7 @@ Newton's method for $g(u) = \sin u/u - 1/\sqrt{2}$ uses $u_{n+1} = u_n - g(u_n)/
 :::
 
 ::: answer exr:wpk-gauss-burst
-(a) $(2\sqrt{2\ln 2})^2\sigma_t\sigma_f = 8\ln 2/(4\pi) = 0.441$. (b) The rectangle gives 0.886, twice as much. (c) The Gaussian has no sharp edges, and it is the shape with the least spread in both domains.
+(a) $(2\sqrt{2\ln 2})^2\sigma_t\sigma_f = 8\ln 2/(4\pi) = 0.441$. (b) The rectangle gives 0.886, twice as much. (c) Its power goes on in soft tails beyond its width at half height, so the burst is longer than that width says, and it has no sharp edges to put side peaks in the spectrum.
 :::
 
 ::: hint exr:wpk-gauss-burst
@@ -238,5 +238,5 @@ A Gaussian with the standard deviation $\sigma$ falls to half its peak at $\pm\s
 :::
 
 ::: solution exr:wpk-gauss-burst
-(a) The full widths are $2.355\,\sigma_t$ in time and $2.355\,\sigma_f$ in frequency. Their product is $8\ln 2\,\sigma_t\sigma_f = 8\ln 2/(4\pi) = 2\ln 2/\pi = 0.441$. (b) A rectangular burst of length $T$ has its power $T$ wide in time, and by @eq:wpk-burst-width its spectrum is $0.886/T$ wide. The product is 0.886, twice that of the Gaussian. (c) The Gaussian reaches the bound $\sigma_t\sigma_f = 1/(4\pi)$ of @sec:fou-bound. The sharp edges of the rectangle need high frequencies, which make the side peaks and widen the central peak too. A burst with a smooth envelope is sharper in frequency for the same length.
+(a) The full widths are $2.355\,\sigma_t$ in time and $2.355\,\sigma_f$ in frequency. Their product is $8\ln 2\,\sigma_t\sigma_f = 8\ln 2/(4\pi) = 2\ln 2/\pi = 0.441$. (b) A rectangular burst of length $T$ has its power $T$ wide in time, and by @eq:wpk-burst-width its spectrum is $0.886/T$ wide. The product is 0.886, twice that of the Gaussian. (c) The Gaussian reaches the bound $\sigma_t\sigma_f = 1/(4\pi)$ of @sec:fou-bound. Its power goes on in soft tails outside its full width at half height. The wave lasts longer than that width says, and a longer wave has a narrower spectrum. The rectangle stops dead at its two edges, so it has no such tails in time. Its sharp edges put the tails into the spectrum instead, as side peaks that fall off slowly.
 :::

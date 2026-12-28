@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/12-wave-packets/solutions.md
-source_hash: "935d5e6e"
+source_hash: "765025ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -186,7 +186,7 @@ Viết $E(z) = \hbar^2/(2mz^2) + mgz$ và cho $\mathrm{d}E/\mathrm{d}z = 0$, nh�
 :::
 
 ::: solution exr:wpk-bouncing
-(a) $\mathrm{d}E/\mathrm{d}z = -\hbar^2/(mz^3) + mg = 0$ cho $z^3 = \hbar^2/(m^2g)$. Với $m = \qty{1.675e-27}{kg}$ và $g = \qty{9.81}{m/s^2}$, ta có $z^3 = (\qty{1.0546e-34}{J.s})^2/((\qty{1.675e-27}{kg})^2 \times \qty{9.81}{m/s^2}) = \qty{4.04e-16}{m^3}$, nên $z = \qty{7.39e-6}{m}$. Khi đó $\hbar^2/(2mz^2) = \frac{1}{2}mgz$, và $E = \frac{3}{2}mgz = \qty{1.82e-31}{J} = \qty{1.14}{peV}$. (b) $1{,}14/1{,}41 = 0{,}81$. Phép ước lượng cho đúng thang đo vài micrômét và vài peV, nhưng sai hệ số đứng trước, như với nguyên tử hiđrô. (c) $z_1 = E_1/(mg) = \qty{1.41}{peV} \times \qty{1.602e-31}{J/peV}/(\qty{1.675e-27}{kg} \times \qty{9.81}{m/s^2}) = \qty{13.7}{\micro m}$. Một neutron ở trạng thái thấp nhất được tìm thấy ở độ cao tới cỡ bề dày một sợi tóc phía trên gương.
+(a) $\mathrm{d}E/\mathrm{d}z = -\hbar^2/(mz^3) + mg = 0$ cho $z^3 = \hbar^2/(m^2g)$. Với $m = \qty{1.675e-27}{kg}$ và $g = \qty{9.81}{m/s^2}$, ta có $z^3 = (\qty{1.0546e-34}{J.s})^2/((\qty{1.675e-27}{kg})^2 \times \qty{9.81}{m/s^2}) = \qty{4.04e-16}{m^3}$, nên $z = \qty{7.39e-6}{m}$. Khi đó $\hbar^2/(2mz^2) = \frac{1}{2}mgz$, và $E = \frac{3}{2}mgz = \qty{1.82e-31}{J} = \qty{1.14}{peV}$. (b) $1{,}14/1{,}41 = 0{,}81$. Phép ước lượng cho đúng thang đo vài micrômét và vài peV, nhưng sai hệ số đứng trước, như với nguyên tử hiđrô. (c) $z_1 = E_1/(mg) = \qty{1.41}{peV} \times \qty{1.602e-31}{J/peV}/(\qty{1.675e-27}{kg} \times \qty{9.81}{m/s^2}) = \qty{13.7}{\micro m}$. Một neutron ở trạng thái thấp nhất phần lớn được tìm thấy ở độ cao dưới $\qty{20}{\micro m}$ phía trên gương, chỉ bằng một phần bề dày của một sợi tóc.
 :::
 
 ::: answer exr:wpk-cold-slit
@@ -234,7 +234,7 @@ Phương pháp Newton cho $g(u) = \sin u/u - 1/\sqrt{2}$ dùng $u_{n+1} = u_n - 
 :::
 
 ::: answer exr:wpk-gauss-burst
-(a) $(2\sqrt{2\ln 2})^2\sigma_t\sigma_f = 8\ln 2/(4\pi) = 0{,}441$. (b) Hàm chữ nhật cho 0,886, gấp đôi. (c) Hàm Gauss không có mép sắc, và nó là dạng có độ trải nhỏ nhất ở cả hai miền.
+(a) $(2\sqrt{2\ln 2})^2\sigma_t\sigma_f = 8\ln 2/(4\pi) = 0{,}441$. (b) Hàm chữ nhật cho 0,886, gấp đôi. (c) Công suất của nó còn kéo dài thành hai đuôi thoai thoải ra ngoài bề rộng ở nửa chiều cao, nên xung dài hơn con số của bề rộng ấy, và nó không có mép sắc để tạo ra các đỉnh phụ trong phổ.
 :::
 
 ::: hint exr:wpk-gauss-burst
@@ -242,5 +242,5 @@ Một hàm Gauss có độ lệch chuẩn $\sigma$ giảm xuống một nửa gi
 :::
 
 ::: solution exr:wpk-gauss-burst
-(a) Các bề rộng toàn phần là $2{,}355\,\sigma_t$ theo thời gian và $2{,}355\,\sigma_f$ theo tần số. Tích của chúng là $8\ln 2\,\sigma_t\sigma_f = 8\ln 2/(4\pi) = 2\ln 2/\pi = 0{,}441$. (b) Một xung chữ nhật dài $T$ có công suất rộng $T$ theo thời gian, và theo @eq:wpk-burst-width phổ của nó rộng $0{,}886/T$. Tích bằng 0,886, gấp đôi tích của hàm Gauss. (c) Hàm Gauss đạt cận $\sigma_t\sigma_f = 1/(4\pi)$ của @sec:fou-bound. Mép sắc của hàm chữ nhật cần các tần số cao, chúng tạo ra các đỉnh phụ và cũng làm đỉnh trung tâm rộng ra. Với cùng độ dài, một xung có đường bao trơn sẽ sắc nét hơn theo tần số.
+(a) Các bề rộng toàn phần là $2{,}355\,\sigma_t$ theo thời gian và $2{,}355\,\sigma_f$ theo tần số. Tích của chúng là $8\ln 2\,\sigma_t\sigma_f = 8\ln 2/(4\pi) = 2\ln 2/\pi = 0{,}441$. (b) Một xung chữ nhật dài $T$ có công suất rộng $T$ theo thời gian, và theo @eq:wpk-burst-width phổ của nó rộng $0{,}886/T$. Tích bằng 0,886, gấp đôi tích của hàm Gauss. (c) Hàm Gauss đạt cận $\sigma_t\sigma_f = 1/(4\pi)$ của @sec:fou-bound. Công suất của nó còn kéo dài thành hai đuôi thoai thoải ra ngoài bề rộng toàn phần ở nửa chiều cao. Sóng kéo dài lâu hơn con số của bề rộng ấy, mà sóng dài hơn thì có phổ hẹp hơn. Hàm chữ nhật dừng đột ngột ở hai mép, nên theo thời gian nó không có đuôi như vậy. Thay vào đó, mép sắc của nó đưa phần đuôi vào phổ, dưới dạng các đỉnh phụ giảm chậm.
 :::
