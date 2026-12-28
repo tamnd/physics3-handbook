@@ -2,7 +2,7 @@
 title: Shapes
 ---
 
-A ring and a disc can have the same mass and the same radius. Turn each one about its axle with the same torque, and the disc gains angular velocity faster. All the mass of the ring is at the rim, but much of the mass of the disc lies near the axle. How much does the shape of a body change its moment of inertia?
+A ring and a disc can have the same mass and the same radius. Turn each one about its axle with the same torque, and the disc gains angular velocity faster. All the mass of the ring is at the rim, but much of the mass of the disc lies near the axle. How much does the way the mass is spread change the moment of inertia?
 
 ## The ring
 
@@ -12,7 +12,7 @@ A thin-walled tube is a row of rings side by side, so its moment of inertia is $
 
 ## The table
 
-In other shapes, the mass lies at many distances from the axis. To add up the pieces then needs calculus, which this book does not use. @tbl:moi-shapes gives the results, and @fig:moi-shapes draws each body with its axis. Each body is uniform: its mass is spread evenly through it. The radius of the round bodies is $r$, and the length of the rod is $L$.
+In other bodies, the mass lies at many distances from the axis. To add up the pieces then needs calculus, which this book does not use. @tbl:moi-shapes gives the results, and @fig:moi-shapes draws each body with its axis. Each body is uniform: its mass is spread evenly through it. The radius of the round bodies is $r$, and the length of the rod is $L$.
 
 | Body | Axis | $I$ | $I/(m r^2)$ |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ The rod shows the effect of the axis once more. About its middle, no part of the
 
 ## One number for each shape
 
-For the ring, the disc and the spheres, the table writes $I$ as a number times $m r^2$. Divide $I$ by $m r^2$, and only this number is left. The ratio $I/(m r^2)$ has no unit, and it does not depend on the mass or the size of the body. A small disc and a large disc both have 0.5, and a light ring and a heavy ring both have 1. So $I/(m r^2)$ is one number for each shape. It tells how far out the mass of the body sits. The scale runs from 0, with all the mass on the axis, to 1, with all the mass at the rim.
+For the ring, the disc and the spheres, the table writes $I$ as a number times $m r^2$. Divide $I$ by $m r^2$, and only this number is left. The ratio $I/(m r^2)$ has no unit, and it does not depend on the mass or the size of the body. A small disc and a large disc both have 0.5, and a light ring and a heavy ring both have 1. So $I/(m r^2)$ is one number for each shape, shared by all bodies of one shape. Here a shape means how the mass is spread through the body, solid or hollow, and not only its outer form. The number tells how far out the mass of the body sits. The scale runs from 0, with all the mass on the axis, to 1, with all the mass at the rim.
 
 Physlib, a library of physics in Lean, defines a uniform solid sphere as a rigid body (RigidBody.solidSphere). Lean is a language whose proofs a computer checks. Physlib states that the moment of inertia of the sphere about any axis through its centre is $\frac{2}{5} m r^2$, so far without a proof (RigidBody.solidSphere_inertiaTensor).
 
@@ -60,7 +60,7 @@ $$ I = \frac{1}{2} m r^2 = \frac{1}{2} \times \qty{0.045}{kg m^2} = \qty{0.0225}
 
 Units: $I$ and $m r^2$ are both in $\mathrm{kg\,m^2}$, so the ratio has no unit.
 
-Check: with twice the mass, both $I$ and $m r^2$ double, so the ratios stay 0.5 and 1. With twice the radius, both grow four times, with the same result. The ring has twice the moment of inertia of the disc, because all its mass is at the rim.
+Check: with twice the mass, both $I$ and $m r^2$ double, so the ratios stay 0.5 and 1. With twice the radius, both grow four times, with the same result.
 :::
 
 ## The full can
@@ -73,9 +73,9 @@ Two full cans that roll to the right, seen end on. (a) A thin drink: the wall tu
 
 Only the wall turns, so $I$ is about the mass of the wall times $r^2$. The mass $m$ in $m r^2$ is the mass of the whole can, wall and drink. A rough value for the full can is then
 $$ \frac{I}{m r^2} \approx \frac{\qty{15}{g}}{\qty{15}{g} + \qty{330}{g}} \approx 0.04 . $$
-This value holds only for a thin liquid and a short run, and it leaves out the ends of the can. Over a long run, the wall drags the drink round more and more, and the share grows. A can of thick soup is different. The soup turns with the wall, and the can rolls like a solid cylinder, with a share of about 0.5. An empty can, with all its mass in the wall, is close to 1. @sec:moi-rolling shows how these numbers decide the race of the opening.
+This value holds only for a thin liquid and a short run, and it leaves out the ends of the can. Over a long run, the wall drags the drink round more and more, and the share grows. A can of thick soup is different. The soup turns with the wall, and the can rolls like a solid cylinder, with a share of about 0.5. An empty can, with all its mass in the wall, is close to 1. The full can and the empty can look alike from outside, but their mass is spread in different ways. @sec:moi-rolling shows how these numbers decide the race of the opening.
 
-The moment of inertia comes back in Chapter 12, where a turning body has an angular momentum $L = I\omega$. At university level, Chapter 8 of M1 adds up the pieces of a body with calculus, and finds the values of @tbl:moi-shapes in that way.
+The moment of inertia comes back in Chapter 12, where a turning body has an angular momentum $L = I\omega$. At university level, Chapter 8 of M1 finds the values of @tbl:moi-shapes with calculus.
 
 ::: check chk:moi-shapes
 1. A solid disc of \qty{4.0}{kg} has a radius of \qty{0.20}{m}. Find its moment of inertia about its axle.

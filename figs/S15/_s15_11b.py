@@ -9,7 +9,7 @@ The cases (g = 9.81 m/s^2; angles of turn in radians; the slope of a board in de
 - ex:moi-ball: a solid ball rolls from rest down 0.50 m of height; a block slides down the same height with no
   friction (BALL_*); fig:moi-speed draws the speed at the bottom against I/(m r^2) for this height;
 - ex:moi-board: a ring and a solid disc roll from rest down a board 1.5 m long at 10 degrees (BRD_*);
-- ex:moi-two-cans: cans of 400 g and 200 g of the same shape (both of thick soup, 0.5) on that board (CAN_*);
+- ex:moi-two-cans: cans of 400 g and 200 g, both full of thick soup (0.5), on that board (CAN_*);
 - fig:moi-energy-bars and fig:moi-race (the still of the moving figure moi-race): the four bodies of the opening
   on that board (RACE_*). I/(m r^2) is about 0.04 for the full can (a rough value: a thin liquid that does not
   turn, a short run), 0.4 for the ball, about 0.9 for the empty can (its two ends hold about a fifth of its metal,
@@ -138,7 +138,7 @@ assert f"{math.sqrt(3 / 0.85):.2f}" == "1.88"                     # the estimate
 # K_rot of the disc of ex:moi-pulley at 40 rad/s (the short case in the text)
 assert f"{0.5 * PUL_I * 40.0 ** 2:.1f}" == "4.0"
 
-# ex:moi-two-cans: same shape (thick soup, 0.5), 400 g and 200 g, the board of ex:moi-board
+# ex:moi-two-cans: both full of thick soup (0.5), 400 g and 200 g, the board of ex:moi-board
 CAN_M = (0.400, 0.200)        # kg
 CAN_K = 0.5
 CAN_V = roll_speed(BRD_H, CAN_K)

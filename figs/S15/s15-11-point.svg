@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.98pt" height="127.72pt" viewBox="0 0 134.98 127.72">
 <!-- figure s15-11-point from figs/S15/s15-11-point.py, function point; fig:moi-point -->
-<metadata id="m3-figure">{"name": "s15-11-point", "source": "figs/S15/s15-11-point.py", "function": "point", "labels": ["fig:moi-point"], "sha256": "3cbc78730ac6c859e8dfcf057238c79c6e0280d40f81e7ab9ad1c128b18d6f9d", "alt": "A small round body, labelled m, sits at the end of a straight rod. The other end of the rod is an axle seen end on, a small circle with a dot. The distance from the axle to the body is marked r. A dashed arc, the path of the body, passes through it round the axle. An arrow in colour, labelled F, starts at the body and points along the path, at right angles to the rod, with a small square mark for the right angle. A curved arrow round the axle, labelled alpha, turns counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-point", "source": "figs/S15/s15-11-point.py", "function": "point", "labels": ["fig:moi-point"], "sha256": "1a17db06fda34f3aba89acbc8e7963fe88f794453e499df83c811c5faabafbaa", "alt": "A small round body, labelled m, sits at the end of a straight rod. The other end of the rod is an axle seen end on, a small circle with a dot. The distance from the axle to the body is marked r. A dashed arc, the path of the body, passes through it round the axle. An arrow in colour, labelled F, starts at the body and points along the path, at right angles to the rod. A curved arrow round the axle, labelled alpha, turns counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -34,7 +34,6 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 62.38 -110.32 L 135.02 -76.46 " transform="matrix(0.998, 0, 0, -0.998, -15.982, -2.67)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.904, 0.422, 0.422, 0.904, 47.578, 106.798)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(0.904, -0.422, -0.422, -0.904, 117.433, 74.231)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 126.54 -65.37 L 124.24 -60.41 L 129.21 -58.11 " transform="matrix(0.998, 0, 0, -0.998, -15.982, -2.67)"/>
 <path fill="none" stroke-width="1.096" stroke="#a1381b" stroke-miterlimit="10" d="M 131.53 -63.07 L 110.56 -18.1 " transform="matrix(0.998, 0, 0, -0.998, -15.982, -2.67)"/>
 <path fill="#a1381b" stroke-width="0.889" stroke="#a1381b" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.422, -0.904, -0.904, 0.422, 95.221, 17.285)"/>
 <g clip-path="url(#clip-1)">

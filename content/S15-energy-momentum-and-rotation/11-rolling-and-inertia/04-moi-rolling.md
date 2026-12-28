@@ -8,10 +8,10 @@ Let a ball roll down a board, and let a block slide down a smooth board of the s
 
 A wheel that rolls along the ground has two motions at once. Its centre moves forward with the speed $v$, and the wheel turns about its centre with the angular velocity $\omega$. A wheel **rolls without slipping** when the point that touches the ground is at rest for an instant [@ling2016, Section 11.1]. A tyre that grips the road rolls in this way.
 
-Each point of the wheel adds the two motions. Seen from the centre, the turn moves each point of the rim at the speed $\omega r$, along the rim, by @eq:rot-speed. At the bottom point, the turn moves the rim backward while the centre moves forward. This point is at rest only when the two speeds are equal:
+Seen from the centre, the turn moves each point of the rim at the speed $\omega r$, along the rim, by @eq:rot-speed. At the bottom point, the turn moves the rim backward while the centre moves forward. This point is at rest only when the two speeds are equal:
 $$ v = \omega r . $$ {#eq:moi-rolling}
 
-At the top, both motions point forward, so the top moves at $v + \omega r = 2v$, @fig:moi-rolling-wheel. In one turn, the wheel moves forward by its circumference $2\pi r$. The formula looks like @eq:rot-speed, but here $v$ is the speed of the centre over the ground. As in Chapter 10, $\omega$ is in rad/s (math3:S19, Chapter 6).
+At the top, both motions point forward, so the top moves at $v + \omega r = 2v$, @fig:moi-rolling-wheel. In one turn, the wheel moves forward by its circumference $2\pi r$. Here $v$ is the speed of the centre over the ground. As in Chapter 10, $\omega$ is in rad/s (math3:S19, Chapter 6).
 
 ::: figure fig:moi-rolling-wheel {fig=s15-11-rolling-wheel width=0.9}
 A wheel that rolls to the right without slipping, seen from the ground. (a) The motion of the centre moves every point at $v$. (b) The turn about the centre moves the top forward and the bottom back, each at $\omega r$. (c) Their sum, with $v = \omega r$: the top moves at $2v$, and the bottom point is at rest for an instant.
@@ -30,14 +30,14 @@ A rolling body has both kinds. Its kinetic energy is the kinetic energy of the m
 $$ K = \frac{1}{2} m v^2 + \frac{1}{2} I\omega^2 . $$
 Here the sum is taken as given; at university level, M1 shows why the two parts add. For rolling without slipping, $\omega = v/r$, so $\frac{1}{2} I\omega^2 = \frac{1}{2} m v^2 \times I/(m r^2)$. Then
 $$ K = \frac{1}{2} m v^2 \left(1 + \frac{I}{m r^2}\right) . $$
-The number $I/(m r^2)$ is one number for each shape, from @tbl:moi-shapes. It is also the ratio of the rotational part to the part of the centre. A ring, with $I/(m r^2) = 1$, puts half of its kinetic energy into turning. A solid ball, with 0.4, puts in less.
+The number $I/(m r^2)$ depends only on how the mass is spread, as @tbl:moi-shapes shows. It is also the ratio of the rotational part to the part of the centre. A ring, with $I/(m r^2) = 1$, puts half of its kinetic energy into turning. A solid ball, with 0.4, puts in less.
 
 ## Rolling down a slope
 
 ::: derivation der:moi-rolling-speed (The speed of a body that rolls down a slope)
 A body of mass $m > 0$ and radius $r > 0$, with the moment of inertia $I \ge 0$ about its axis, starts from rest and rolls without slipping down a height $h > 0$. Air drag and the squash of the body and the board are small, so the mechanical energy is conserved, @eq:cen-conservation.
 
-Take the level of zero at the bottom. At the top, $K = 0$ and $U_g = m g h$, by @eq:kpe-gravity. At the bottom, $U_g = 0$, and $K$ is the rolling kinetic energy above. So
+Take the zero level at the bottom. At the top, $K = 0$ and $U_g = m g h$, by @eq:kpe-gravity. At the bottom, $U_g = 0$, and $K$ is the rolling kinetic energy above. So
 $$ m g h = \frac{1}{2} m v^2 \left(1 + \frac{I}{m r^2}\right) . $$
 Divide both sides by $m$, which is not zero, and then by $\frac{1}{2}(1 + I/(m r^2))$, which is positive:
 $$ v^2 = \frac{2 g h}{1 + I/(m r^2)} . $$
@@ -45,7 +45,7 @@ The speed is the positive square root (math3:S15, Chapter 2):
 $$ v = \sqrt{\frac{2 g h}{1 + I/(m r^2)}} . $$ {#eq:moi-rolling-speed}
 :::
 
-The mass and the radius do not appear on their own; only the number $I/(m r^2)$ does. So all bodies of one shape reach the same speed, whatever their mass and size. A block that slides with no friction does not turn, and $I = 0$ gives $v = \sqrt{2 g h}$, as in Chapter 4. A larger $I/(m r^2)$ gives a smaller speed, because more of the energy goes into turning.
+The mass and the radius do not appear on their own; only the number $I/(m r^2)$ does. So all bodies with the mass spread in the same way reach the same speed, whatever their mass and size. A block that slides with no friction does not turn, and $I = 0$ gives $v = \sqrt{2 g h}$, as in Chapter 4. A larger $I/(m r^2)$ gives a smaller speed, because more of the energy goes into turning.
 
 On a board of length $L$ at the angle $\theta$, a body that has rolled a distance $d$ along it has lost the height $d\sin\theta$. By @eq:moi-rolling-speed, $v^2$ then grows in proportion to $d$. By S14's @eq:acc-v2, $v^2 = 2 a d$ from rest, so the acceleration is constant [@ling2016, Section 11.1]:
 $$ a = \frac{g\sin\theta}{1 + I/(m r^2)} . $$ {#eq:moi-slope-a}
@@ -94,7 +94,7 @@ Check: the ring ends at $v = a t = \qty{0.852}{m/s^2} \times \qty{1.88}{s} = \qt
 :::
 
 ::: example ex:moi-two-cans (Two cans of soup)
-A can of thick soup of \qty{400}{g} and a can of \qty{200}{g} of the same shape roll from rest down the board of @ex:moi-board. Thick soup turns with the can, so both have $I/(m r^2) = 0.5$. Which can wins?
+A can of \qty{400}{g} and a can of \qty{200}{g}, both full of thick soup, roll from rest down the board of @ex:moi-board. Thick soup turns with the can, so both have $I/(m r^2) = 0.5$. Which can wins?
 
 Inputs: $m = \qty{0.400}{kg}$ and \qty{0.200}{kg}; $h = \qty{0.260}{m}$; $I/(m r^2) = 0.5$.
 
@@ -125,7 +125,7 @@ So the full can wins, then the ball, and the empty can and the ring come last, c
 The race on a board 1.5 m long at 10°, drawn as four lanes, at the moment the full can reaches the bottom. The ball has rolled 1.11 m, the empty can 0.82 m and the ring 0.78 m.
 :::
 
-This answers the question of the opening. The full can wins because almost none of its energy goes into turning, not because it is heavy. Two cans of one shape tie, as @ex:moi-two-cans showed. Mass and radius cancel, and only the shape counts. Chapter 12 uses the same moment of inertia for the angular momentum of a turning body. At university level, M1 Chapter 8 finds the moment of inertia of any shape with calculus, as a sum over thin pieces of the body.
+This answers the question of the opening. The full can wins because almost none of its energy goes into turning, not because it is heavy. Two cans with the mass spread in the same way tie, as @ex:moi-two-cans showed. Mass and radius cancel, and only the way the mass is spread counts. Chapter 12 uses the same moment of inertia for the angular momentum of a turning body. At university level, M1 Chapter 8 finds the moment of inertia of any body with calculus, as a sum over thin pieces of the body.
 
 ::: check chk:moi-rolling
 1. A wheel of radius \qty{0.30}{m} rolls without slipping at \qty{6.0}{m/s}. Find its angular velocity and the speed of its top point.
