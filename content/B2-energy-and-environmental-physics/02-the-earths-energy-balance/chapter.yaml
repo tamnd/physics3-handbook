@@ -1,7 +1,7 @@
 title: The Earth's energy balance
 budget: 36
-concepts: [insolation, albedo, planetary-energy-balance, emission-temperature]
-figures: [b2-02-opening, b2-02-inverse, b2-02-tsi, b2-02-disc, b2-02-insolation, b2-02-surfaces, b2-02-albedo-lat, b2-02-balance, b2-02-te-albedo, b2-02-moon, b2-02-zonal, b2-02-ex-orbit, b2-02-ex-roof, b2-02-ex-years, b2-02-ex-halves]
+concepts: [insolation, albedo, planetary-energy-balance, emission-temperature, climate-heat-capacity, earth-energy-imbalance]
+figures: [b2-02-opening, b2-02-inverse, b2-02-tsi, b2-02-disc, b2-02-insolation, b2-02-surfaces, b2-02-albedo-lat, b2-02-balance, b2-02-te-albedo, b2-02-moon, b2-02-zonal, b2-02-ex-orbit, b2-02-ex-roof, b2-02-ex-years, b2-02-ex-halves, b2-02-planets, b2-02-step, b2-02-imbalance, b2-02-heat-store, b2-02-lab-kit, b2-02-lab-curves, b2-02-lab-angle, b2-02-ex-step]
 sims: []
 data: [ceres-ebaf, tsi-composite, diviner-equator]
-sources: [pierrehumbert2010, kopp2011, kopp2025tsi, prsa2016, loeb2018, kato2018, williams2017moon, williams2024, ceres2026dqs, davies2010]
+sources: [pierrehumbert2010, kopp2011, kopp2025tsi, prsa2016, loeb2018, kato2018, williams2017moon, williams2024, ceres2026dqs, davies2010, williams2024mercury, williams2024venus, williams2024earth, williams2025mars, vonschuckmann2023]

@@ -1,0 +1,149 @@
+# E3, chapter 12, fig:grt-n-slits. The pattern of a grating of N slits of width a, a period d apart (eq:grt-pattern):
+# I / I_0 = (sin beta / beta)^2 (sin(N phi / 2) / (N sin(phi / 2)))^2, with phi = 2 pi u and beta = pi (a / d) u,
+# where u = d sin(theta) / lambda. Computed, not simulated. The reader sets N (1 to 40), a / d (0.10 to 1.00) and the
+# place u of a marker (-5 to 5), by its slider or by dragging the marker on the plot; under the plot, the chain of
+# the N phasors at the marker and its sum (eq:grt-sum). The phase step phi is shown brought into -180 to 180 degrees.
+# |S| / N is the length of the sum over its length at an order; its square is the array factor. An order m is
+# missing where m a / d is a whole number. delta u = 1 / N is the width of an order from its top to its first zero;
+# top is the highest weak top of the array factor, over the principal maximum. Neither is in the readout, since for
+# N = 1 there is no order and for N < 3 no weak top: the picture shows 1 / N, or "no orders" for N = 1, and the
+# sentences take them as text, 1 / N with three decimals and the top with four (duE, topE; duV, topV with a
+# decimal comma). The sentence says one for N = 1, touch for a = d, centre, order, missing or faint when the marker
+# is within 0.2 / N of an order (faint: the envelope leaves it less than 0.02), two for N = 2 elsewhere, first or
+# zero within 0.05 / N of a zero of the array factor, weak elsewhere. At the start values, N = 5, a / d = 0.25 and
+# u = 0.3, the plot is panel (b) of the still figure e3-12-n-slits and the marker stands on the first weak top:
+# phi = 108 degrees, |S| = 1.236.
+inputs:
+  - key: n
+    label:
+      en: "Number of slits, <var>N</var>"
+      vi: "Số khe của cách tử nhiễu xạ, <var>N</var>"
+    min: 1
+    max: 40
+    step: 1
+    start: 5
+  - key: r
+    label:
+      en: "Width of a slit over the period, <var>a</var>/<var>d</var>"
+      vi: "Độ rộng khe chia cho chu kì, <var>a</var>/<var>d</var>"
+    min: 0.1
+    max: 1
+    step: 0.01
+    start: 0.25
+  - key: u
+    label:
+      en: "Marker at <var>u</var> = <var>d</var> sin <var>θ</var>/<var>λ</var> (or drag it on the plot)"
+      vi: "Vạch đánh dấu tại <var>u</var> = <var>d</var> sin <var>θ</var>/<var>λ</var> (hoặc kéo vạch trên đồ thị)"
+    min: -5
+    max: 5
+    step: 0.001
+    start: 0.3
+readout:
+  - key: phid
+    label:
+      en: "phase step <var>φ</var>, brought into −180° to 180°"
+      vi: "độ lệch pha <var>φ</var>, đưa về khoảng −180° đến 180°"
+    unit: "°"
+    digits: 1
+  - key: A
+    label:
+      en: "sum of the phasors |<var>S</var>|/<var>N</var>"
+      vi: "tổng các phasor |<var>S</var>|/<var>N</var>"
+    unit: ""
+    digits: 3
+  - key: E
+    label:
+      en: "envelope (sin <var>β</var>/<var>β</var>)<sup>2</sup>"
+      vi: "đường bao (sin <var>β</var>/<var>β</var>)<sup>2</sup>"
+    unit: ""
+    digits: 3
+  - key: I
+    label:
+      en: "irradiance <var>I</var>/<var>I</var><sub>0</sub> at the marker"
+      vi: "độ rọi năng lượng <var>I</var>/<var>I</var><sub>0</sub> tại vạch đánh dấu"
+    unit: ""
+    digits: 4
+say:
+  one:
+    en: "One slit by itself has no array factor, so the pattern is its envelope. Add slits, and the light gathers into orders at whole values of u."
+    vi: "Một khe đơn lẻ không có thừa số mạng, nên ảnh nhiễu xạ chính là đường bao của khe. Thêm khe, ánh sáng sẽ dồn vào các bậc tại những giá trị nguyên của u."
+  touch:
+    en: "The slits touch, a = d, so the grating is one wide slit. Every order but 0 falls on a zero of the envelope and is missing. Only the order 0 is left."
+    vi: "Các khe chạm nhau, a = d, nên cách tử thành một khe rộng duy nhất. Mọi bậc trừ bậc 0 đều rơi vào một điểm không của đường bao và bị khuyết. Chỉ còn lại bậc 0."
+  centre:
+    en: "The marker is on the order 0. All {n} phasors point the same way, so the chain is straight and I = I0. The first zero lies 1/N = {duE} away, so more slits make a narrower order."
+    vi: "Vạch đánh dấu nằm ở bậc 0. Cả {n} phasor cùng hướng, nên chuỗi thẳng và I = I0. Điểm không đầu tiên cách đó 1/N = {duV}, nên càng nhiều khe thì bậc càng hẹp."
+  order:
+    en: "The marker is on the order {mo}. The chain is straight again, so the array factor is 1, for any N. The envelope leaves this order {Em} of the order 0."
+    vi: "Vạch đánh dấu nằm ở bậc {mo}. Chuỗi phasor lại thẳng, nên thừa số mạng bằng 1, với mọi N. Đường bao chỉ để lại cho bậc này {Em} của bậc 0."
+  missing:
+    en: "The order {mo} falls on a zero of the envelope, where |m| a/d = {mr} is a whole number. Each phasor has zero length, so the order is missing. At a = d/4 the order 4 is missing, at a = d/2 every even order."
+    vi: "Bậc {mo} rơi vào một điểm không của đường bao, nơi |m| a/d = {mr} là số nguyên. Mỗi phasor có độ dài bằng không, nên bậc này bị khuyết. Với a = d/4 thì bậc 4 bị khuyết, với a = d/2 thì mọi bậc chẵn bị khuyết."
+  faint:
+    en: "The order {mo} lies near a zero of the envelope, at |m| a/d = {mr}, so it is nearly missing. It would be missing if |m| a/d were a whole number."
+    vi: "Bậc {mo} nằm gần một điểm không của đường bao, tại |m| a/d = {mr}, nên gần như bị khuyết. Nó sẽ bị khuyết nếu |m| a/d là số nguyên."
+  two:
+    en: "With two slits the chain has two phasors. Between two orders lie one zero, halfway, and no weak top. Add slits to see weak tops."
+    vi: "Với hai khe, chuỗi chỉ có hai phasor. Giữa hai bậc có một điểm không, ở chính giữa, và không có cực đại phụ nào. Thêm khe để thấy các cực đại phụ."
+  first:
+    en: "The chain makes one full turn and closes, so the array factor is zero. This is the first zero beside an order, 1/N = {duE} from it."
+    vi: "Chuỗi phasor quay đúng một vòng rồi khép kín, nên thừa số mạng bằng không. Đây là điểm không đầu tiên cạnh một bậc, cách bậc đó 1/N = {duV}."
+  zero:
+    en: "The chain turns {k} × 360° in all and closes, so the array factor is zero. Between two orders lie N − 1 zeros and N − 2 weak tops, here {z} and {t}."
+    vi: "Chuỗi phasor quay tổng cộng {k} × 360° rồi khép kín, nên thừa số mạng bằng không. Giữa hai bậc có N − 1 điểm không và N − 2 cực đại phụ, ở đây là {z} và {t}."
+  weak:
+    en: "Between two orders lie N − 1 zeros and N − 2 weak tops, here {z} and {t}. The highest weak top has {topE} of an order, and about 0.047 for a large N."
+    vi: "Giữa hai bậc có N − 1 điểm không và N − 2 cực đại phụ, ở đây là {z} và {t}. Cực đại phụ cao nhất bằng {topV} cực đại chính, và khoảng 0,047 khi N lớn."
+# The values come from the formulas above, computed with Python apart from the JS
+# (~/.cache/physics3/e3/work/mov12/ref12.py). Six slits (fig:grt-phasors): |S| = 6 at phi = 0, 3.86 at 30 degrees,
+# 0 at 60 degrees and 1.41 at 90 degrees. The highest weak top is 0.0480 for N = 20 and 0.0472 for a large N (0.0474
+# for N = 40). With a = d/4 the orders 1, 2 and 3 carry 0.81, 0.41 and 0.090 of the order 0 (eq:grt-order-share), and
+# the order 4 is missing; with a = d/2 the order 2 is missing and the order 3 carries 0.045. The first zero beside the
+# order 0 lies at u = 1/N: 0.2 for N = 5, 0.025 for N = 40.
+checks:
+  - in: {}
+    out: {phid: 108.0, S: 1.2360679774997896, A: 0.24721359549995792, E: 0.9816309314246291, I: 0.05999194422335856, du: 0.2, top: 0.06249999999999997, duE: "0.200", duV: "0,200", topE: "0.0625", topV: "0,0625", say: weak}
+  - in: {n: 6, u: 0}
+    out: {phid: 0, S: 6, A: 1, I: 1, say: centre}
+  - in: {n: 6, u: 0.08333333333333333}
+    out: {phid: 30.0, S: 3.8637033051562737, A: 0.6439505508593789, say: weak}
+  - in: {n: 6, u: 0.16666666666666666}
+    out: {phid: 60.0, S: 0, k: 1, say: first}
+  - in: {n: 6, u: 0.25}
+    out: {phid: 90.0, S: 1.4142135623730951, A: 0.23570226039551587, top: 0.05720662607560143, say: weak}
+  - in: {n: 20}
+    out: {top: 0.04799321609625886, topE: "0.0480", du: 0.05, k: 6, say: zero}
+  - in: {n: 40}
+    out: {top: 0.04738949482176073, topV: "0,0474", du: 0.025, duE: "0.025", duV: "0,025"}
+  - in: {u: 1}
+    out: {S: 5, A: 1, E: 0.8105694691387021, I: 0.8105694691387021, Em: 0.8105694691387021, mo: "1", say: order}
+  - in: {u: 2}
+    out: {I: 0.40528473456935116, say: order}
+  - in: {u: 3}
+    out: {I: 0.0900632743487447, say: order}
+  - in: {u: 4}
+    out: {S: 5, I: 0, mr: 1, mo: "4", say: missing}
+  - in: {u: -4}
+    out: {I: 0, mr: 1, mo: "−4", say: missing}
+  - in: {u: 0.2}
+    out: {phid: 72.0, S: 0, I: 0, du: 0.2, say: first}
+  - in: {u: 0.5}
+    out: {phid: 180.0, S: 1, A: 0.2, E: 0.9496412035517837, I: 0.03798564814207136, say: weak}
+  - in: {u: -2.6}
+    out: {phid: 144, S: 0, k: 2, say: zero}
+  - in: {n: 40, u: 0.025}
+    out: {phid: 9.0, S: 0, du: 0.025, say: first}
+  - in: {r: 0.5, u: 2}
+    out: {I: 0, mr: 1, say: missing}
+  - in: {r: 0.5, u: 3}
+    out: {I: 0.04503163717437235, say: order}
+  - in: {r: 0.3, u: 3}
+    out: {I: 0.011944829744136786, mr: 0.8999999999999999, say: faint}
+  - in: {r: 1, u: 1}
+    out: {I: 0, say: touch}
+  - in: {n: 1, u: 1.5}
+    out: {phid: 180.0, S: 1, A: 1, I: 0.6149905055064261, du: 1, top: 0, say: one}
+  - in: {n: 2, u: 0.5}
+    out: {S: 0, du: 0.5, top: 0, say: two}
+  - in: {n: 3, u: 0.5}
+    out: {S: 1, I: 0.10551568928353151, top: 0.11111111111111106, say: weak}

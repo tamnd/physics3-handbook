@@ -1,0 +1,73 @@
+# R1, chapter 8, fig:emc-collision. The glancing collision of two equal balls, A and B, seen from a frame that moves
+# at the speed f along x, between Alice's frame S (f = 0) and Bob's frame S' (f = v = 0.6c). Ball A moves along y at
+# u in S, ball B along -y' at u in S' (eq:emc-ball-b). The velocities in the frame follow from eq:lrt-add. Newton's
+# sum of the y velocities is +0.2u in S, -0.2u in S', and zero at f = c/3, the middle frame, where the two balls are
+# mirror images; it changes sign in the collision, so it is not conserved anywhere else. The sum of gamma u_y is
+# zero in every frame (der:emc-momentum). The start value is the figure: Alice's frame, u = 0.5c.
+inputs:
+  - key: f
+    label:
+      en: "Speed of the frame along <var>x</var>, from <var>S</var> to <var>S</var>′, in units of <var>c</var>"
+      vi: "Tốc độ của hệ quy chiếu theo <var>x</var>, từ <var>S</var> tới <var>S</var>′, theo đơn vị <var>c</var>"
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0
+  - key: u
+    label:
+      en: "Speed of each ball along <var>y</var> in its own frame, <var>u</var>/<var>c</var>"
+      vi: "Tốc độ của mỗi quả bóng theo <var>y</var> trong hệ quy chiếu của nó, <var>u</var>/<var>c</var>"
+    min: 0.2
+    max: 0.8
+    step: 0.1
+    start: 0.5
+readout:
+  - key: newton
+    label:
+      en: "Newton's momentum along <var>y</var> before the collision, in units of <var>mc</var>"
+      vi: "Động lượng theo <var>y</var> của Newton trước va chạm, theo đơn vị <var>mc</var>"
+    unit: ""
+    digits: 3
+  - key: change
+    label:
+      en: "Its change in the collision"
+      vi: "Độ thay đổi của nó trong va chạm"
+    unit: ""
+    digits: 3
+  - key: rel
+    label:
+      en: "Relativistic momentum along <var>y</var>, the sum of <var>γu</var><sub>y</sub>/<var>c</var>"
+      vi: "Động lượng tương đối tính theo <var>y</var>, tổng các <var>γu</var><sub>y</sub>/<var>c</var>"
+    unit: ""
+    digits: 3
+say:
+  alice:
+    en: "Alice's frame S. Ball A only goes up and down; ball B also moves along x. Newton's momentum along y goes from {newton} to minus that, a change of {change}."
+    vi: "Hệ quy chiếu S của Alice. Quả bóng A chỉ đi lên rồi đi xuống, quả bóng B còn chuyển động theo x. Động lượng theo y của Newton đi từ {newton} sang giá trị đối của nó, thay đổi một lượng {change}."
+  bob:
+    en: "Bob's frame S'. Now ball B only goes down and up, and the picture is that of S turned by half a turn. Newton's momentum changes by {change}, with the opposite sign to Alice's frame."
+    vi: "Hệ quy chiếu S' của Bob. Giờ quả bóng B chỉ đi xuống rồi đi lên, và hình vẽ là hình của S quay nửa vòng. Động lượng của Newton thay đổi một lượng {change}, ngược dấu với trong hệ của Alice."
+  middle:
+    en: "Near the middle frame, at c/3, the two balls are mirror images and Newton's momentum along y hardly changes: {change}. At c/3 exactly the change is zero."
+    vi: "Gần hệ quy chiếu ở giữa, tại c/3, hai quả bóng là ảnh gương của nhau và động lượng theo y của Newton gần như không đổi: {change}. Đúng tại c/3 thì độ thay đổi bằng không."
+  between:
+    en: "Newton's momentum along y changes by {change} in the collision. The sum of γu_y stays zero, in this frame as in every other."
+    vi: "Động lượng theo y của Newton thay đổi một lượng {change} trong va chạm. Tổng các γu_y vẫn bằng không, trong hệ này cũng như trong mọi hệ khác."
+checks:
+  # the figure: Alice's frame, u = 0.5c; B has (0.6, -0.4), Newton's sum 0.5 - 0.4 = 0.1
+  - in: {}
+    out: {ax: 0, ay: 0.5, bx: 0.6, by: -0.4, newton: 0.1, change: -0.2, rel: 0, say: alice}
+  # Bob's frame: A has (-0.6, 0.4), B (0, -0.5); Newton's sum -0.1
+  - in: {f: 0.6}
+    out: {ax: -0.6, ay: 0.4, bx: 0, by: -0.5, newton: -0.1, change: 0.2, rel: 0, say: bob}
+  # the step nearest the middle frame, 0.33c
+  - in: {f: 0.33}
+    out: {say: middle, rel: 0}
+  # between, at 0.2c
+  - in: {f: 0.2}
+    out: {say: between, rel: 0}
+  # the corners of u at f = 0: Newton's sum 0.2u
+  - in: {u: 0.8}
+    out: {newton: 0.16, change: -0.32, rel: 0, say: alice}
+  - in: {u: 0.2, f: 0.6}
+    out: {newton: -0.04, change: 0.08, rel: 0, say: bob}

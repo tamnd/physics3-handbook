@@ -1269,6 +1269,7 @@
 - id: fermat-principle
   term:
     en: Fermat's principle
+    vi: nguyên lí Fermat
   home: F4/13-variations/05-var-fermat
   prerequisites: [stationary-path]
 
@@ -1306,6 +1307,18 @@
     vi: đơn vị rút gọn
   home: F5/02-numbers-in-a-computer/05-flt-units
   prerequisites: []
+- id: energy-drift
+  term:
+    en: energy drift
+    vi: sự trôi năng lượng
+  home: F5/07-hamiltonian-integrators/03-ham-energy
+  prerequisites: [mechanical-energy]
+- id: shadow-hamiltonian
+  term:
+    en: shadow Hamiltonian
+    vi: hàm Hamilton bóng
+  home: F5/07-hamiltonian-integrators/03-ham-energy
+  prerequisites: [energy-drift]
 - id: bayes-theorem
   term:
     en: Bayes' theorem

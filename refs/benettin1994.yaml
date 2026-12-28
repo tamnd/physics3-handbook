@@ -1,0 +1,12 @@
+key: benettin1994
+type: article
+authors: [Giancarlo Benettin, Antonio Giorgilli]
+title: "On the Hamiltonian interpolation of near-to-the identity symplectic mappings with application to symplectic integration algorithms"
+journal: Journal of Statistical Physics
+volume: 74
+number: 5-6
+year: 1994
+pages: "1117-1143"
+doi: 10.1007/BF02188219
+open: false
+note: Proves that a symplectic step close to the identity follows the exact flow of a nearby Hamiltonian up to an error that is exponentially small in the inverse step. F5 Chapter 7 cites it for the shadow Hamiltonian.

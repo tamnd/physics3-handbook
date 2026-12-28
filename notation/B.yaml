@@ -479,3 +479,33 @@ symbols:
     concept: emission-temperature
     volume: B2/02-the-earths-energy-balance
     local: false
+  - latex: 'c_\mathrm{a}'
+    macro: ""
+    meaning: heat capacity of a column of the climate system per area, in J/(m^2 K)
+    concept: climate-heat-capacity
+    volume: B2/02-the-earths-energy-balance
+    local: false
+  - latex: '\lambda_\mathrm{c}'
+    macro: ""
+    meaning: climate feedback parameter, the change of the outgoing flux per kelvin, in W/(m^2 K)
+    concept: ""
+    volume: B2/02-the-earths-energy-balance
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: relaxation time of the climate
+    concept: ""
+    volume: B2/02-the-earths-energy-balance
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: depth of the ocean mixed layer
+    concept: ""
+    volume: B2/02-the-earths-energy-balance
+    local: true
+  - latex: 'F_\text{net}'
+    macro: ""
+    meaning: net flux into the Earth at the top of the air, in W/m^2
+    concept: earth-energy-imbalance
+    volume: B2/02-the-earths-energy-balance
+    local: true
