@@ -1,12 +1,12 @@
 ---
 title: Nước và không khí
 source: content/B1-physics-of-everyday-things/99-back/04-b1-water-and-air.md
-source_hash: "4c18375d"
+source_hash: "338a6468"
 translator: agent
 reviewed_by: ""
 ---
 
-Nước và không khí có mặt trong gần như mọi chương của cuốn sách. Trang này gom các giá trị mà các chương dùng, cùng các chương dùng chúng và nguồn của mỗi giá trị. Các giá trị ứng với $\qty{20}{°C}$ và $\qty{101.325}{kPa}$, trừ khi dòng đó ghi khác. Mỗi nguồn nêu độ bất định riêng của nó. Với các giá trị ở đây, độ bất định nhiều nhất khoảng 1 phần trăm, nhỏ hơn hẳn sai số của một bài thực hành ở nhà.
+Nước và không khí có mặt trong gần như mọi chương của cuốn sách. Trang này gom các giá trị mà các chương dùng, cùng các chương dùng chúng và nguồn của mỗi giá trị. Các giá trị ứng với $\qty{20}{°C}$ và $\const{atm}$, trừ khi dòng đó ghi khác. Mỗi nguồn nêu độ bất định riêng của nó. Với các giá trị ở đây, độ bất định nhiều nhất khoảng 1 phần trăm, nhỏ hơn hẳn sai số của một bài thực hành ở nhà.
 
 ## Nước
 
@@ -25,7 +25,7 @@ Nước và không khí có mặt trong gần như mọi chương của cuốn s
 
 Một số giá trị thuộc về trạng thái khác.
 
-- Ở $\qty{101.325}{kPa}$, nước sôi ở $\qty{99.97}{°C}$. Ở $\qty{100}{°C}$, $L_\mathrm{v} = \qty{2256}{kJ/kg}$, $\gamma = \qty{0.0589}{N/m}$, và $p_\mathrm{s}$ tăng $\qty{3.62}{kPa}$ cho mỗi kelvin (các chương 6 và 7) [@lemmon2026].
+- Ở $\const{atm}$, nước sôi ở $\qty{99.97}{°C}$. Ở $\qty{100}{°C}$, $L_\mathrm{v} = \qty{2256}{kJ/kg}$, $\gamma = \qty{0.0589}{N/m}$, và $p_\mathrm{s}$ tăng $\qty{3.62}{kPa}$ cho mỗi kelvin (các chương 6 và 7) [@lemmon2026].
 - Nước đá nóng chảy ở $\qty{0}{°C}$ với $L_\mathrm{f} = \qty{333.4}{kJ/kg}$ [@feistel2006], và Chương 7 làm tròn thành $\qty{334}{kJ/kg}$. Nước đá ở $\qty{0}{°C}$ có khối lượng riêng $\qty{916.7}{kg/m^3}$ [@haynes2016], còn nước ở $\qty{0.01}{°C}$ có $\qty{999.79}{kg/m^3}$ [@lemmon2026].
 - Từ $\qty{0}{°C}$ đến $\qty{50}{°C}$, công thức Magnus $p_\mathrm{s} = \qty{6.1094}{hPa} \times \exp\bigl(17{,}625\,\theta/(243{,}04 + \theta)\bigr)$, với $\theta$ là số đọc theo độ C, cho $p_\mathrm{s}$ sai không quá 0,26 phần trăm (Chương 11) [@alduchov1996].
 

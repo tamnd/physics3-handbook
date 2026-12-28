@@ -2,7 +2,7 @@
 title: Water and air
 ---
 
-Water and air come into almost every chapter of this book. This page gathers the values that the chapters use, with the chapters that use them and the source of each. The values hold at $\qty{20}{°C}$ and $\qty{101.325}{kPa}$ unless the row says otherwise. Each source states its own uncertainty. For the values here it is at most about 1 percent, well below the errors of a home lab.
+Water and air come into almost every chapter of this book. This page gathers the values that the chapters use, with the chapters that use them and the source of each. The values hold at $\qty{20}{°C}$ and $\const{atm}$ unless the row says otherwise. Each source states its own uncertainty. For the values here it is at most about 1 percent, well below the errors of a home lab.
 
 ## Water
 
@@ -21,7 +21,7 @@ Water and air come into almost every chapter of this book. This page gathers the
 
 Some values belong to another state.
 
-- At $\qty{101.325}{kPa}$ water boils at $\qty{99.97}{°C}$. At $\qty{100}{°C}$, $L_\mathrm{v} = \qty{2256}{kJ/kg}$, $\gamma = \qty{0.0589}{N/m}$, and $p_\mathrm{s}$ grows by $\qty{3.62}{kPa}$ for each kelvin (Chapters 6 and 7) [@lemmon2026].
+- At $\const{atm}$ water boils at $\qty{99.97}{°C}$. At $\qty{100}{°C}$, $L_\mathrm{v} = \qty{2256}{kJ/kg}$, $\gamma = \qty{0.0589}{N/m}$, and $p_\mathrm{s}$ grows by $\qty{3.62}{kPa}$ for each kelvin (Chapters 6 and 7) [@lemmon2026].
 - Ice melts at $\qty{0}{°C}$ with $L_\mathrm{f} = \qty{333.4}{kJ/kg}$ [@feistel2006], which Chapter 7 rounds to $\qty{334}{kJ/kg}$. Ice at $\qty{0}{°C}$ has the density $\qty{916.7}{kg/m^3}$ [@haynes2016], and water at $\qty{0.01}{°C}$ has $\qty{999.79}{kg/m^3}$ [@lemmon2026].
 - From $\qty{0}{°C}$ to $\qty{50}{°C}$ the formula of Magnus, $p_\mathrm{s} = \qty{6.1094}{hPa} \times \exp\bigl(17.625\,\theta/(243.04 + \theta)\bigr)$ with $\theta$ the reading in degrees Celsius, gives $p_\mathrm{s}$ within 0.26 percent (Chapter 11) [@alduchov1996].
 
