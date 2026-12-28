@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/11-green/summary.md
-source_hash: "83416e4d"
+source_hash: "3ca35cae"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 - Một hạt mực rộng \qty{8}{\micro m} mang \qty{20}{\micro C/g} bám vào trống kim loại với lực chừng \qty{4.9e-9}{N}, gấp chừng $1700$ lần trọng lượng của nó, nên máy in phải dùng điện trường để di chuyển mực.
 - Hàm Green của phương trình truyền nhiệt là nhân của Chương 6, bật lên đúng lúc chạm và chia cho $\rho c_pA$. Một cảm biến ở khoảng cách $x$ nóng nhất sau $x^2/(2D)$. Một cú chạm \qty{10}{J} vào thanh đồng đường kính \qty{4.0}{mm} làm điểm cách \qty{3}{cm} nóng thêm \qty{1.86}{K} sau \qty{3.87}{s}, và điểm cách \qty{6}{cm} nóng thêm \qty{0.93}{K} sau \qty{15.5}{s}. Nhiệt không có mặt đầu.
 - Trên một sợi dây, một xung lực $J$ nâng lên một bậc thang phẳng cao $J/(2\mu c)$, có hai mép chạy ra xa nhau với tốc độ $c$. Hàm Green bằng không bên ngoài nón ánh sáng $\lvert x - x'\rvert < c(t - t')$. Trên sợi dây của phần mở đầu, $c = \qty{31.6}{m/s}$, và \qty{2.0}{mN s} nâng dây lên \qty{5.27}{mm}.
-- Trong không gian, hàm Green trễ là $\delta(t - t' - R/c)/(4\pi R)$: một tiếng tách gọn, trễ một khoảng $R/c$, giảm như $1/R$, và phía sau là im lặng. Hai điện thoại ở \qty{2.0}{m} và \qty{5.0}{m} nghe tiếng nổ sau \qty{5.83}{ms} và \qty{14.58}{ms}, chênh nhau \qty{8}{dB}.
+- Trong không gian, hàm Green trễ là $\delta(t - t' - R/c)/(4\pi R)$: một tiếng tách gọn, trễ một khoảng $R/c$, giảm như $1/R$, và phía sau là im lặng. Hai điện thoại ở \qty{2.0}{m} và \qty{5.0}{m} nghe tiếng nổ sau \qty{5.83}{ms} và \qty{14.58}{ms}, chênh nhau $8$ đêxiben.
 - Một hàm Green là một tổng theo các mode, $\sum_n X_n(x)X_n(x')/(N_n\lambda_n)$, và nhìn qua là thấy nó đối xứng. Ở giữa sợi dây, mode đầu tiên đã cho \qty{81}{\%} của hình lều; một túi ở gần cột cần nhiều mode hơn hẳn.
 - Khi rung với $\omega = ck$, mỗi số hạng có mẫu số $(n\pi/L)^2 - k^2$, với một cực điểm ở tần số của mode ấy. Một lực \qty{0.10}{N} ở giữa sợi dây làm nó dao động với biên độ \qty{5.0}{mm} khi rung chậm, \qty{6.37}{mm} ở một nửa của $f_1 = \qty{13.2}{Hz}$, lớn không giới hạn ở $f_1$, và hoàn toàn không dao động ở $2f_1$.
 - Một độ võng của túi treo ở giữa dây cho ra lực căng, $F_\mathrm{T} = FL/(4d)$, và từ đó mọi độ võng khác đều là một dự đoán. Một sợi dây đàn hồi giữ nguyên lực căng dưới các túi và vẫn tuyến tính; một sợi dây thép thì không.
