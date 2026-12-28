@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-06-line.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$\tau = 1.6\ \mathrm{ns}$': '$\tau = 1{,}6\ \mathrm{ns}$'
+'$0.8\ \mathrm{ns}$': '$0{,}8\ \mathrm{ns}$'
+'(a)~still excited': '(a)~vẫn còn kích thích'
+'(b)~the lines': '(b)~hai vạch phổ'
+'Panel a: two curves against the time from 0 to 5 nanoseconds. Both start at 1 and die away, the dashed one twice as fast. Panel b: two peaks against the frequency from minus 400 to 400 megahertz, with long sides. The solid one is 99 megahertz wide at half its height, the dashed one 199 megahertz.': 'Hình a: hai đường cong theo thời gian từ 0 đến 5 nanô giây. Cả hai bắt đầu ở 1 và tắt dần, đường đứt nét tắt nhanh gấp đôi. Hình b: hai đỉnh theo tần số từ trừ 400 đến 400 mêgahéc, có hai sườn dài. Đỉnh liền nét rộng 99 mêgahéc ở nửa chiều cao, đỉnh đứt nét rộng 199 mêgahéc.'

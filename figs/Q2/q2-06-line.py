@@ -25,5 +25,5 @@ def line(a, b):
         g.curve(lambda x, t=t: math.exp(-x / t), n=120, color="accent", **kw)
         h.curve(lambda f, w=w: 1 / (1 + (2 * f / w) ** 2), n=300, color="accent", **kw)
     a.label(g(1.75, 0.42), r"\tau = 1.6\ \mathrm{ns}", pos="right", size="footnotesize")
-    a.label(g(0.75, 0.16), r"0.8\ \mathrm{ns}", pos="left", size="footnotesize")
+    a.label(g(0.5, 0.14), r"0.8\ \mathrm{ns}", pos="center", size="footnotesize")
     a.caption, b.caption = "still excited", "the lines"

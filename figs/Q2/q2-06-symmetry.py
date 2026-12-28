@@ -5,9 +5,9 @@ import math
 
 from phb.figlib import FULL, figure, style
 
-W1 = 1.7                             # a free packet after the waiting time, in units of its first width
+W1 = 1.5                             # a free packet after the waiting time, in units of its first width
 SETS = [  # for each picture: centre and width of start, moved, waited, moved then waited, waited then moved
-    [(-1, 1), (1, 1), (-1, W1), (1, W1), (1, W1)],
+    [(-0.8, 1), (0.8, 1), (-0.8, W1), (0.8, W1), (0.8, W1)],
     [(0, 1), (1.4, 1), (0, 1), (-1.4, 1), (1.4, 1)],
 ]
 PLACES = [(0, 0), (4.1, 1.75), (4.1, -1.75), (8.2, 1.75), (8.2, -1.75)]

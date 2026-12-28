@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-06-ex-breathing.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'The spread of the place in units of x 0, from 0 to 2.2, against the time from 0 to 0.5 microseconds, on squared paper. Curve A starts at 0.35, rises to 1.41 and is back at 0.35 at 0.25 microseconds, and repeats. Curve B starts at 2.0, falls to 0.5 at 0.125 and is back at 2.0 at 0.25. Curve C is level at 1.22.': 'Độ tản của vị trí theo đơn vị x 0, từ 0 đến 2,2, theo thời gian từ 0 đến 0,5 micrô giây, vẽ trên giấy kẻ ô. Đường A bắt đầu ở 0,35, lên đến 1,41, trở về 0,35 tại 0,25 micrô giây, rồi lặp lại. Đường B bắt đầu ở 2,0, xuống 0,5 tại 0,125 và trở lại 2,0 tại 0,25. Đường C nằm ngang ở 1,22.'

@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-06-symmetry.py in Vietnamese.
+'move': 'dời'
+'wait': 'chờ'
+'(a)~in empty space': '(a)~trong không gian trống'
+'(b)~on a spring': '(b)~trên lò xo'
+'Two pictures. Each starts with a hill on the left. An upper path moves it and then waits, a lower path waits and then moves it. a: in empty space waiting makes the hill wider. Both paths end with the same wide hill at the same place. b: on a spring the moved hill swings to the other side while you wait. The upper path ends with a hill on the left of the middle, the lower path with one on the right.': 'Hai hình. Mỗi hình bắt đầu bằng một cái bướu ở bên trái. Đường trên dời nó rồi chờ, đường dưới chờ rồi mới dời. a: trong không gian trống, chờ làm cái bướu rộng ra. Hai đường kết thúc với cùng một cái bướu rộng ở cùng một chỗ. b: trên lò xo, cái bướu đã dời lắc sang phía bên kia trong lúc chờ. Đường trên kết thúc với cái bướu ở bên trái điểm giữa, đường dưới với cái bướu ở bên phải.'

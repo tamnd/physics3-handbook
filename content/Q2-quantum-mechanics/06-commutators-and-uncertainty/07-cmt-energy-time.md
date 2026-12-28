@@ -39,7 +39,7 @@ In ammonia the nitrogen atom starts above the three hydrogen atoms. After $\qty{
 :::
 
 ::: figure fig:cmt-needs-time {fig=q2-06-needs-time width=1}
-Change needs a spread of energy. (a) The mean place of the nitrogen atom, with a band of one spread up and down. The slope is steepest where the band is widest. (b) The probability that a state is still the same as at the start, for three states with equal $\Delta E$. None of them falls below the dashed curve.
+Change needs a spread of energy. (a) The mean place of the nitrogen atom, with a band of one spread up and down. The slope is steepest where the band is widest. (b) The probability that a state is still the same as at the start, for three states with equal $\Delta E$: two equal levels (thin), two unequal levels (thick) and many levels (dotted). None of them falls below the dashed curve.
 :::
 
 ## Lifetime and width

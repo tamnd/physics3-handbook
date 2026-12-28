@@ -29,7 +29,7 @@ def breathing(c):
         c.segment(g(i / 40, 0), g(i / 40, 2.2), color="light", width=style.GRID)
     for i in range(23):
         c.segment(g(0, i / 10), g(0.5, i / 10), color="light", width=style.GRID)
-    g.axes("t", r"\Delta x/x_0", r"\mathrm{\mu s}", "", xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5], yticks=[0, 0.5, 1, 1.5, 2],
+    g.axes(r"t\;(\mu\mathrm{s})", r"\Delta x/x_0", "", "", xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5], yticks=[0, 0.5, 1, 1.5, 2],
            over=(0.15, 0.1))
     for name, dash, at in (("A", None, None), ("B", "dashed", None), ("C", "dotted", None)):
         g.curve(lambda t, q=IONS[name]: spread(q, t), n=500, color="accent" if name != "C" else "ink",

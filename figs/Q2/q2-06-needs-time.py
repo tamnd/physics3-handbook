@@ -43,5 +43,4 @@ def needs_time(a, b):
         b.path([h(u, same(k, u)) for u in US], color="accent", width=style.CURVE, **({"dash": dash} if dash else {}))
     b.path([h(u, same(0, u)) for u in US], color="ink", width=style.VECTOR)
     b.path([h(u, same(0, u)) for u in US if u <= math.pi / 2], color="ink", width=style.CURVE, dash="dashed")
-    b.text(h(1.75, 0.72), "two unequal levels", pos="right", size="scriptsize")
     a.caption, b.caption = "above or below", "still the same state"

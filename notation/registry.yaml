@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width that is left when the shadow is taken away'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the perihelion distance $a(1 - e)$'
@@ -499,6 +502,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of the beam in the lab; elsewhere half of a window of energy'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the width of the central band'
@@ -1170,6 +1176,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of a spot at half height'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the distance across the strips at an edge, in the unit $\sqrt{\lambda L/2}$'
@@ -1465,6 +1474,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the full width of a line at half height'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the natural linewidth in energy, $\hbar/\tau$'
@@ -2491,6 +2503,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the lifetime of a level'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the time scale of the spreading, $2m\sigma_0^2/\hbar$; in Section 5, the lifetime of a level'
@@ -2589,6 +2604,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the factor between the two parts across the state, at the limit'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the degree of coherence, as $\lvert\gamma(\tau)\rvert$'
@@ -3069,6 +3087,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the probability that a state is still the same'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the probability of a result'
@@ -3988,6 +4009,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of the shadow of the slit'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the Fresnel integral of the sine'
@@ -12388,5 +12412,51 @@ symbols:
   - latex: '\lvert g\rangle'
     macro: '\lvert g\rangle'
     meaning: 'the part of $\hat{B}\lvert\psi\rangle$ across the state'
+    concept: commutator-of-operators
+    volume: Q2
+  # Q2 chapter 6, Commutators and uncertainty
+  - latex: '\hat{x}_t'
+    macro: '\hat{x}_t'
+    meaning: 'the operator of the place at the time $t$'
+    concept: squeezed-state
+    volume: Q2
+  - latex: '\hat{p}_t'
+    macro: '\hat{p}_t'
+    meaning: 'the operator of the momentum at the time $t$'
+    concept: squeezed-state
+    volume: Q2
+  - latex: '\hat{A}_t'
+    macro: '\hat{A}_t'
+    meaning: 'the operator of the quantity $A$ at the time $t$'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\Delta x_t'
+    macro: '\Delta x_t'
+    meaning: 'the spread of the place at the time $t$'
+    concept: squeezed-state
+    volume: Q2
+  - latex: '\hat{S}_x'
+    macro: '\hat{S}_x'
+    meaning: 'the first component of a spin'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{S}_y'
+    macro: '\hat{S}_y'
+    meaning: 'the second component of a spin'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{S}_z'
+    macro: '\hat{S}_z'
+    meaning: 'the third component of a spin'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{T}'
+    macro: '\hat{T}'
+    meaning: 'an operator of the time, which does not exist'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: 't_A'
+    macro: 't_A'
+    meaning: 'the time in which $\langle A\rangle$ moves by one spread'
     concept: commutator-of-operators
     volume: Q2

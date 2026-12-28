@@ -35,10 +35,10 @@ ALT = ("Three pictures, each with a hill for the place above and one for the mom
 def least(*canvases):
     for i, c in enumerate(canvases):
         psi, dk, sx, sk = CASES[i]
-        for y, f, xs, k, s, name in ((3.0, ENV[i], XS, 0.9, sx, "x"), (0, dk, KS, 0.65, sk, "p")):
+        for y, f, xs, k, s, name in ((4.6, ENV[i], XS, 0.9, sx, "x"), (0, dk, KS, 0.65, sk, "p")):
             area = sum(f(x) for x in xs) * 0.02
-            up = 2.3 / area
-            pts = [(k * x, y + min(up, 9) * f(x)) for x in xs]
+            up = 4.2 / area
+            pts = [(k * x, y + up * f(x)) for x in xs]
             c.region([(k * xs[0], y)] + pts + [(k * xs[-1], y)], color="accent", k=0.75, edge=None)
             c.path(pts, color="accent", width=style.VECTOR)
             if name == "x":
@@ -50,6 +50,6 @@ def least(*canvases):
             for e in (-1, 1):
                 c.segment((e * k * s, b - 0.1), (e * k * s, b + 0.1), color="ink", width=style.VECTOR)
         c.label((0, -0.95), rf"\Delta x\,\Delta p = {sx * sk:.2f}\,\hbar", pos="center", size="footnotesize")
-        c.view(-3.8, 4.1, -1.3, 5.0)
+        c.view(-3.8, 4.1, -1.3, 7.3)
     for c, t in zip(canvases, ("a Gaussian", "with a bent wave", "two hills")):
         c.caption = t

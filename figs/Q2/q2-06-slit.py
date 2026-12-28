@@ -40,14 +40,14 @@ ALT = ("Three curves of the number of molecules on a screen, 20 micrometres acro
 def slit(*canvases):
     for c, a in zip(canvases, SLITS):
         g = ph.Frame(c, (-10, 10), (0, 1.1), box=(0, 0, 3.8, 2.8))
-        c.region([g(-a / 2, 0), g(a / 2, 0), g(a / 2, 1.1), g(-a / 2, 1.1)], color="muted", k=0.2, edge=None)
+        c.region([g(-a / 2, 0), g(a / 2, 0), g(a / 2, 1.1), g(-a / 2, 1.1)], color="muted", k=0.7, edge=None)
         v = [spot(a, x) for x in XS]
         c.path([g(x, y / max(v)) for x, y in zip(XS, v)], color="accent", width=style.CURVE)
         c.segment(g(-10, 0), g(10, 0), color="ink", width=style.AXIS)
         for x in (-10, -5, 0, 5, 10):
             c.tick(g(x, 0), (0, 1))
             c.label(g(x, 0), str(x), pos="below", size="footnotesize", gap=3, tick=True)
-        c.label(g(0, 0), r"x\ (\mathrm{\mu m})", pos="below", size="footnotesize", gap=16)
+        c.label(g(0, 0), r"x\;(\mu\mathrm{m})", pos="below", size="footnotesize", gap=16)
         c.view(-0.3, 4.1, -1.0, 3.0)
     for c, t in zip(canvases, (r"a slit of 10 micrometres", "3 micrometres", "0.5 micrometres")):
         c.caption = t

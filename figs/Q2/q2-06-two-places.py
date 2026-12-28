@@ -45,7 +45,7 @@ def places(*canvases):
             if i == 0:
                 c.label(g(0, y), str(y), pos="left", size="footnotesize", gap=5, tick=True)
         if i == 0:
-            c.label(g(0, 1.3), r"x\ (\mathrm{\mu m})", pos="above", size="footnotesize", gap=4)
+            c.label(g(0, 1.3), r"x\;(\mu\mathrm{m})", pos="above", size="footnotesize", gap=4)
         c.text(g(0.03, -1.3), "slit", pos="below", size="footnotesize", gap=4)
         c.text(g(1.3, -1.3), "detector", pos="below", size="footnotesize", gap=4)
         c.view(-0.6, 3.9, -0.6, 3.6)
