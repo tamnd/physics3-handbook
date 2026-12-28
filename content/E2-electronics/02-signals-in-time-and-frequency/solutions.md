@@ -250,6 +250,10 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 (a) $\qty{5.04}{kHz}$. (b) $\qty{4.11}{kHz}$ and $\qty{6.18}{kHz}$; $\Delta f = \qty{2.07}{kHz}$, $Q = 2.43$. (c) $2.43$. (d) $+44^\circ$ and $-44^\circ$; the model says $\pm45^\circ$.
 :::
 
+::: hint exr:sig-lab-q
+Between two points $(f_1, y_1)$ and $(f_2, y_2)$ of the table, a level $y$ is reached at $f = f_1 + (f_2 - f_1)(y - y_1)/(y_2 - y_1)$. In (a) the level is a phase of $0^\circ$; in (b) it is a gain of $-2.3 - 3 = -5.3$ dB, once on each side of the top. In (d) interpolate the phase in the same way.
+:::
+
 ::: solution exr:sig-lab-q
 (a) The phase falls from $2^\circ$ at $\qty{5.0}{kHz}$ to $-24^\circ$ at $\qty{5.5}{kHz}$, and passes zero a fraction $2/26$ of the way: $f_0 = \qty{5.04}{kHz}$.
 

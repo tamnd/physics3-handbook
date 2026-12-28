@@ -23,14 +23,14 @@ The corner is $f_\mathrm{c} = 1/(2\pi RC)$ by @eq:sig-corner, so $RC = 1/(2\pi f
 $$ t_\mathrm{r}\,f_\mathrm{c} = \frac{\ln 9}{2\pi} = 0.350 . $$ {#eq:sig-rise-time}
 :::
 
-A narrow band means a slow edge, and a wide band a fast one. The product of the two is a pure number that does not depend on $R$ or $C$. For other filters with no peak the number is close to $0.35$ as well, from about $0.33$ to $0.35$, so @eq:sig-rise-time serves as a rule of thumb for any amplifier, cable or instrument: give the bandwidth and you know the fastest edge that comes through, and the other way round. A filter with a peak rises faster than the rule says, but it overshoots and rings, as @fig:sig-rlc-step showed.
+A narrow band means a slow edge, and a wide band a fast one (@fig:sig-two-pictures). The product of the two is a pure number that does not depend on $R$ or $C$. For other filters with no peak the number is close to $0.35$ as well, from about $0.33$ to $0.35$, so @eq:sig-rise-time serves as a rule of thumb for any amplifier, cable or instrument: give the bandwidth and you know the fastest edge that comes through, and the other way round. A filter with a peak rises faster than the rule says, but it overshoots and rings, as @fig:sig-rlc-step showed.
 
 ::: figure fig:sig-two-pictures {fig=e2-02-two-pictures width=1}
 The RC low-pass of @ex:sig-corner, $\qty{10}{kΩ}$ and $\qty{10}{nF}$, in two pictures. (a) The step response: the output rises from 10 percent to 90 percent of the step in $t_\mathrm{r} = \qty{220}{\mu s}$, which is $2.20$ time constants. (b) The frequency response: the gain is $-3$ dB at $f_\mathrm{c} = \qty{1.59}{kHz}$. The product $t_\mathrm{r}f_\mathrm{c}$ is $0.350$.
 :::
 
 ::: example ex:sig-rise-time (Rise times from bandwidths)
-*Problem.* (a) Find the rise time of the RC low-pass of @ex:sig-corner. (b) An oscilloscope is sold as "$\qty{100}{MHz}$", which is the $-3$ dB frequency of its input. What is the shortest rise time it can show? (c) An edge that really rises in $\qty{10}{ns}$ is viewed on this oscilloscope. About what rise time does the screen show?
+*Problem.* (a) Find the rise time of the RC low-pass of @ex:sig-corner. (b) An oscilloscope is sold as "$\qty{100}{MHz}$", which is the $-3$ dB frequency of its input. What is the shortest rise time it can show? (c) An edge whose true rise time is $\qty{10}{ns}$ is viewed on this oscilloscope. About what rise time does the screen show?
 
 *Solution.* (a) $RC = \qty{100}{\mu s}$, so $t_\mathrm{r} = 2.20 \times \qty{100}{\mu s} = \qty{220}{\mu s}$, which is also $0.350/\qty{1592}{Hz}$. (b) A perfect step on the input comes out with the rise time of the instrument, $0.35/\qty{100}{MHz} = \qty{3.5}{ns}$. Nothing faster can be seen. (c) An edge that passes through two stages that are each slow is slowed by both. A rule of thumb for stages with no peaks adds the squares: $\sqrt{(10)^2 + (3.5)^2}\ \mathrm{ns} = \qty{10.6}{ns}$.
 
@@ -57,7 +57,7 @@ So the sines and the edges say the same thing in two languages. To keep a square
 
 The high-pass of @fig:sig-rc-filters(b) has the opposite step response. When the input jumps by $V_0$, the capacitor cannot change its voltage at once, so the whole jump appears across the resistor. Then the capacitor charges, and the output decays as $V_0\,\mathrm{e}^{-t/RC}$. The edges pass in full; what the filter loses is the flat part after them.
 
-A square wave between $-A$ and $+A$ through a high-pass whose corner $f_\mathrm{L} = 1/(2\pi RC)$ is far below the frequency $f$ of the wave keeps its edges but sags along each flat top. In a half period the output decays by the factor $\mathrm{e}^{-T/(2RC)}$, close to 1. Each top starts at nearly $+A$, so it falls by about $A\,T/(2RC)$, and as a fraction of the amplitude the sag is
+A square wave between $-A$ and $+A$ through a high-pass whose corner $f_\mathrm{L} = 1/(2\pi RC)$ is far below the frequency $f$ of the wave keeps its edges but sags along each flat top. In a half period the output decays by the factor $\mathrm{e}^{-T/(2RC)}$, close to 1. Each top starts close to $+A$, above it by half the drop, so it falls by about $A\,T/(2RC)$, and as a fraction of the amplitude the sag is
 $$ \frac{\Delta V}{A} \approx \frac{T}{2RC} = \frac{\pi f_\mathrm{L}}{f} \qquad (f_\mathrm{L} \ll f) . $$ {#eq:sig-tilt}
 A high-pass with its corner at $\qty{8}{Hz}$ makes a square wave of $\qty{100}{Hz}$ sag by $\pi \times 8/100 = 0.25$ of its amplitude, as in @fig:sig-square-filters(b), and a square wave of $\qty{1}{kHz}$ by $0.025$. The sines say the same. The sag is the loss of the lowest harmonics, which sit closest to the corner: at $\qty{100}{Hz}$ the high-pass of $\qty{8}{Hz}$ takes only $0.3$ percent from the size of the fundamental, but it turns its phase by $\arctan(8/100) = 4.6^\circ$, and a fundamental that is out of step with the higher harmonics no longer adds up to a flat top.
 

@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-02-card-input.py in Vietnamese.
+'Two panels. The first is a chain from left to right: a terminal marked jack, a capacitor C in, a node with a resistor R in down to ground, a triangle for the amplifier, a box marked low-pass, and a box marked ADC, 48 kilohertz. The second is a graph of voltage against time over 10 milliseconds: a thin grey sine of amplitude 1.3 volts, and dots for every eighth sample, which follow the sine but stop at plus and minus 1.0 volt, dashed lines marked full scale, so that the tops and the bottoms of the recorded wave are flat.': 'Hai hình. Hình thứ nhất là một chuỗi từ trái sang phải: một đầu nối ghi giắc cắm, một tụ điện C in, một nút có điện trở R in nối xuống đất, một hình tam giác là bộ khuếch đại, một khối ghi thông thấp, và một khối ghi ADC, 48 kilôhéc. Hình thứ hai là đồ thị hiệu điện thế theo thời gian trong 10 mili giây: một đường hình sin nét mảnh màu xám có biên độ 1,3 vôn, và các chấm cho mỗi mẫu thứ tám, bám theo đường hình sin nhưng dừng lại ở cộng và trừ 1,0 vôn, hai đường nét đứt ghi toàn thang, nên đỉnh và đáy của sóng ghi được bị bằng phẳng.'
+'(a)~one channel': '(a)~một kênh'
+'(b)~clipping': '(b)~xén đỉnh'
+'jack': 'giắc cắm'
+'low-pass': 'thông thấp'
+'full scale': 'toàn thang'

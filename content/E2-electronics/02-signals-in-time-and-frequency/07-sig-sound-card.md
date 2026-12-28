@@ -2,7 +2,7 @@
 title: The sound card as an instrument
 ---
 
-A computer that can play and record sound holds a signal generator and a two-channel oscilloscope for the band from about $\qty{20}{Hz}$ to $\qty{20}{kHz}$. The output makes any waveform that a program writes, and the input turns two voltages into numbers many thousands of times a second. A small sound card on a USB lead costs less than a multimeter and does the same. It was built for music, not for measurement, so before it can measure a Bode plot you must know what it does to a signal on the way in and on the way out. This section opens it up, in a model, and shows how to calibrate it.
+A computer that can play and record sound holds a signal generator and a two-channel oscilloscope for the band from about $\qty{20}{Hz}$ to $\qty{20}{kHz}$. The output makes any waveform that a program writes, and the input turns two voltages into numbers many thousands of times a second. A small sound card on a USB lead costs less than a multimeter and does both jobs. It was built for music, not for measurement, so before it can measure a Bode plot you must know what it does to a signal on the way in and on the way out. This section opens it up, in a model, and shows how to calibrate it.
 
 ## The input
 
