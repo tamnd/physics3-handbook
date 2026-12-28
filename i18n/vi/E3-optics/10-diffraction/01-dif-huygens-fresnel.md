@@ -1,7 +1,7 @@
 ---
 title: Huygens và Fresnel
 source: content/E3-optics/10-diffraction/01-dif-huygens-fresnel.md
-source_hash: "f51360fa"
+source_hash: "f58f2041"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ gọi là **số Fresnel**. Ở đây $b$ là nửa độ rộng của khe hoặ
 Khi $N_\mathrm{F} \ll 1$, pha cuối vẫn nhỏ hơn nhiều so với $\pi$ ngay cả ở mép, và có thể bỏ nó đi. Khi đó pha của mỗi sóng con chỉ phụ thuộc vào $x'$ qua $x'\theta$. Tổng chỉ phụ thuộc vào hướng $\theta$. Nên ảnh nhiễu xạ giữ nguyên hình dạng khi $L$ tăng, và độ rộng của ảnh tăng tỉ lệ với $L$. Đây là **nhiễu xạ Fraunhofer**, hay nhiễu xạ trong trường xa. Khi $N_\mathrm{F}$ cỡ 1 hoặc lớn hơn, số hạng cuối làm các sóng con gần mép quay đi một phần lớn của một vòng. Khi đó ảnh nhiễu xạ đổi hình dạng theo khoảng cách, và được gọi là nhiễu xạ Fresnel, hay nhiễu xạ trong trường gần. Với $N_\mathrm{F} \gg 1$, tổng cho lại bóng sắc nét của mô hình tia, với các vân mảnh ở mép bóng. @fig:dif-fresnel-number cho thấy cả ba trường hợp với một khe.
 
 ::: figure fig:dif-fresnel-number {fig=e3-10-fresnel-number width=1}
-Độ rọi năng lượng sau một khe rộng \qty{1.0}{mm} trong ánh sáng đỏ \qty{650}{nm}, tính từ @eq:dif-huygens-fresnel, theo khoảng cách $X$ tới trục. Mỗi ô có thang riêng, và một dải xám đánh dấu độ rộng của khe. (a) Ở \qty{0.10}{m}, $N_\mathrm{F} = 3{,}85$: đỉnh phẳng rộng bằng khe, có gợn. (b) Ở \qty{1.0}{m}, $N_\mathrm{F} = 0{,}385$: một bướu, rộng hơn khe một chút. (c) Ở \qty{10}{m}, $N_\mathrm{F} = 0{,}0385$: ảnh nhiễu xạ xa, gồm vân sáng giữa rộng \qty{13}{mm} và các vân sáng yếu ở hai bên.
+Độ rọi năng lượng sau một khe rộng \qty{1.0}{mm} trong ánh sáng đỏ \qty{650}{nm}, tính từ @eq:dif-huygens-fresnel, theo khoảng cách $X$ tới trục. Mỗi ô có thang riêng, và một dải xám đánh dấu độ rộng của khe. (a) Ở \qty{0.10}{m}, $N_\mathrm{F} = 3{,}85$: đỉnh phẳng rộng bằng khe, có gợn. (b) Ở \qty{1.0}{m}, $N_\mathrm{F} = 0{,}385$: một bướu, rộng cỡ bằng khe. (c) Ở \qty{10}{m}, $N_\mathrm{F} = 0{,}0385$: ảnh nhiễu xạ xa, gồm vân sáng giữa rộng \qty{13}{mm} và các vân sáng yếu ở hai bên.
 :::
 
 Chương 1 dùng tỉ số $a^2/(\lambda L)$, với độ rộng toàn phần $a$ của khe. Vì $a = 2b$, tỉ số đó bằng $4N_\mathrm{F}$. Với ba khe của @fig:lit-rays-or-waves, các số Fresnel là 4,8; 0,048 và 0,00048. Trường xa bắt đầu ở chỗ $L \gg b^2/\lambda$. M2 đặt điểm bắt đầu ở khoảng $a^2/\lambda$, tức là $4b^2/\lambda$, nên đòi hỏi nhiều hơn một chút. Với sợi tóc dày \qty{70}{\micro m}, $b^2/\lambda$ bằng \qty{1.9}{mm} trong ánh sáng đỏ. Bức tường cách \qty{2.0}{m} xa hơn thế một nghìn lần, nên các đốm của @fig:dif-opening là ảnh nhiễu xạ xa.
