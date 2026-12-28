@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một bộ khuếch đại chạy bằng pin"
 source: content/E2-electronics/04-transistors/07-trn-amp-lab.md
-source_hash: "dc8a6a11"
+source_hash: "39b7c914"
 translator: agent
 reviewed_by: ""
 ---
