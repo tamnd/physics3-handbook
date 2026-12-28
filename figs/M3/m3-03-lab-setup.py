@@ -37,9 +37,9 @@ def lab_setup(a, b):
         a.point(p, color="series1", r=1.3)
     a.caption = "as the phone sees it"
     b.view(-1.0, 3.4, -4.3, 0.5)
-    ph.surface(b, (-0.8, 0.0), (3.2, 0.0))
+    ph.ceiling(b, -0.8, 3.2, 0.0)
     b.segment((0.0, -0.25), (END, -0.25), color="series1", width=style.VECTOR)
-    b.text((END / 2, -0.25), "line of the throw", pos="below", gap=3)
+    b.text((END / 2, -0.40), "line of the throw", pos="below", gap=3)
     for x in (0.0, END):
         b.circle((x, -0.25), 0.12, color="ink", width=style.CTRL, fill="white")
     cam = np.array([END / 2, -3.9])

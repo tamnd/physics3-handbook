@@ -10,7 +10,7 @@ The set-up, not to scale. (a) As the phone sees it: a ball tossed along a plain 
 
 ## What the model leaves out
 
-The action of @sec:act-action has $\mathcal{L} = K - U$ for a ball in uniform gravity, with no air. A tennis ball feels the drag of the air. At \qty{5}{m/s} it is about a twentieth of its weight, so the filmed path is not quite a parabola. The lab still uses $\mathcal{L}$ without drag, and asks how far the bottom of the action moves.
+The action of @sec:act-action has $\mathcal{L} = K - U$ for a ball in uniform gravity, with no air. A tennis ball feels the drag of the air. At \qty{5}{m/s} it is about a twentieth of its weight, so the filmed path is not exactly a parabola. The lab still uses $\mathcal{L}$ without drag, and asks how far the bottom of the action moves.
 
 It moves little. The bends of the lab are $\varepsilon\sin(\pi t/T)$, the same on both halves of the flight. The vertical part of the drag points down while the ball rises and up while it falls. Its effects on the symmetric bend nearly cancel, and the bottom moves by less than a millimetre.
 
@@ -23,7 +23,7 @@ It moves little. The bends of the lab are $\varepsilon\sin(\pi t/T)$, the same o
 
 1. Weigh the ball.
 2. Tape the metre stick level to a plain wall, about \qty{1}{m} above the floor.
-3. Stand with your friend about \qty{2.5}{m} apart, both with your shoulders to the wall, so that the throw passes just in front of the stick.
+3. Stand with your friend about \qty{2.5}{m} apart, both with your shoulders to the wall, so that the throw passes close in front of the stick.
 4. Set up the phone square to the wall, about \qty{4}{m} in front of it, so that the whole flight and the stick fill the picture.
 5. Toss the ball underarm along the wall, so that it rises about \qty{0.8}{m}, and let your friend catch it. Film ten throws.
 6. In Tracker, set the frame rate to 240 by hand, set the scale with the stick, and track the ball in each frame of its free flight.

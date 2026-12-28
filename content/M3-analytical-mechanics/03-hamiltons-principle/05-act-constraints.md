@@ -52,7 +52,7 @@ The change depends only on the ends, and every path between the same ends shares
 The actions of the trial paths $z_a$ of a throw, against $a$. The upper parabola uses the Lagrangian of the thrower, the lower one that of the cyclist. They differ by the same amount for every path, so both have their lowest point at the true path $a = 1$.
 :::
 
-A frame that speeds up gives more. A lift rises with the steady acceleration $A$, and $z'$ is the height of a ball above its floor, $z = z' + Z(t)$. Expand $\tfrac12 m\dot z^2 - mgz$, and drop the terms that are a total derivative. The term $m\dot z'\dot Z$ is $\frac{\mathrm{d}}{\mathrm{d}t}(mz'\dot Z) - mz'A$, and terms in $t$ alone are total derivatives too. What is left is
+A frame that speeds up gives more. A lift rises with the steady acceleration $A$, and $z'$ is the height of a ball above its floor, $z = z' + Z(t)$. Expand $\tfrac12 m\dot z^2 - mgz$, and drop the terms that are a total derivative. The term $m\dot z'\dot Z$ is $\frac{\mathrm{d}}{\mathrm{d}t}(mz'\dot Z) - mz'A$, and terms in $t$ only are total derivatives too. What is left is
 
 $$ \mathcal{L}' = \tfrac12 m\dot z'^2 - m(g + A)\,z' . $$ {#eq:act-lift}
 
@@ -67,7 +67,7 @@ $$ \delta S + \int_{t_1}^{t_2}\sum_j Q_j'\,\delta q_j\,\mathrm{d}t = 0 $$ {#eq:a
 for every bend with fixed ends. The steps of @der:act-euler-lagrange then give @eq:lag-nonpotential. But the rule is no longer the statement that one number is stationary. The extra term is the work of $Q_j'$ along the bend, and it is not the change of any integral. Friction comes from many atoms whose forces do have a potential. The energy it takes goes into their motion, which the coordinates $q_j$ do not follow.
 
 ::: check chk:act-constraints
-1. Why does a bend of $\lambda$ alone in @eq:act-constrained-action bring back the constraint?
+1. Why does a bend of $\lambda$ by itself in @eq:act-constrained-action bring back the constraint?
 2. A chain \qty{2.0}{m} long hangs between nails \qty{1.6}{m} apart at the same height. Use @ex:act-chain to find its sag without a new computation.
 3. Which function $F(z, t)$ turns $\tfrac12 m\dot z^2 - mgz$ into $\tfrac12 m\dot z^2 + mgt\dot z$?
 4. A lift going up slows down at \qty{2.0}{m/s^2}. With what acceleration does a ball fall inside it?

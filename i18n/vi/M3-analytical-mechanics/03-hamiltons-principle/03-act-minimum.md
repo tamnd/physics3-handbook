@@ -1,7 +1,7 @@
 ---
 title: Dừng, không phải lúc nào cũng nhỏ nhất
 source: content/M3-analytical-mechanics/03-hamiltons-principle/03-act-minimum.md
-source_hash: "3fd1058b"
+source_hash: "f22214a0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ \Delta S_n = \frac{m\varepsilon^2 T}{4}\Bigl(\frac{n^2\pi^2}{T^2} - \omega_0^
 *Kiểm tra.* Tại \qty{0.8}{s} đường đi ngắn hơn nửa chu kì, và tác dụng là cực tiểu. Tại \qty{1.2}{s} độ uốn thứ nhất làm giảm nó và độ uốn thứ hai làm tăng nó: đường đi thật là một điểm yên ngựa. Nó vẫn dừng, vì không độ uốn nào làm $S$ đổi ở bậc nhất. Đơn vị của $m\varepsilon^2/T$ là jun giây, đúng như phải thế.
 :::
 
-::: figure fig:act-second-variation {fig=m3-03-second-variation width=0.8}
+::: figure fig:act-second-variation {fig=m3-03-second-variation interactive=act-oscillator-focus width=0.8}
 Độ biến thiên của tác dụng của dao động tử trong @ex:act-oscillator với các độ uốn $n = 1$, $2$ và $3$, chia cho $\varepsilon^2$. Nó được vẽ theo thời gian $T$ của đường đi, từ @eq:act-osc-bend. Độ uốn $n$ đổi dấu tại $T = n\pi/\omega_0$, tại 1, 2 và \qty{3}{s}. Các chấm đánh dấu hai đường đi của ví dụ.
 :::
 
