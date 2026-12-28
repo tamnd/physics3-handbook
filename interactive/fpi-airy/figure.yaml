@@ -1,0 +1,105 @@
+# E3, chapter 9, fig:fpi-airy. The Airy transmission of two mirrors that absorb nothing (eq:fpi-airy-lossless) and
+# the phasor spiral of the beams that leave (eq:fpi-sum, fig:fpi-phasors): computed, not simulated. The reader sets
+# the reflectance R of each mirror (0.04 to 0.99) and the phase delta of one round trip (-360 to 720 degrees). The
+# transmission is I_t / I_0 = 1 / (1 + F sin^2(delta/2)) with F = 4 R / (1 - R)^2, and the sum of the phasors has the
+# length |E_t| / E_0 = (1 - R) / sqrt(1 - 2 R cos delta + R^2), whose square is I_t / I_0. The readout gives F, the
+# width eps = 4 / sqrt(F) of a peak (eq:fpi-width), the finesse pi sqrt(R) / (1 - R) (eq:fpi-finesse), the
+# transmission and the length of the sum. The sentence says ripple for F < 10 (R below 0.54, where the width formula
+# fails), peak for I_t / I_0 >= 1/2 (within half a width of a peak) and dark below. At the start values, R = 0.90 and
+# delta = 20 degrees, F = 360 and eps = 0.21 rad, as in the still picture e3-09-airy, which also has R = 0.04 and 0.50.
+inputs:
+  - key: R
+    label:
+      en: "Reflectance of each mirror, <var>R</var>"
+      vi: "Độ phản xạ của mỗi gương, <var>R</var>"
+    min: 0.04
+    max: 0.99
+    step: 0.01
+    start: 0.9
+  - key: d
+    label:
+      en: "Phase of one round trip, <var>δ</var> (degrees)"
+      vi: "Pha của một vòng khứ hồi, <var>δ</var> (độ)"
+    min: -360
+    max: 720
+    step: 1
+    start: 20
+readout:
+  - key: F
+    label:
+      en: "coefficient of finesse <var>F</var> = 4<var>R</var>/(1 − <var>R</var>)<sup>2</sup>"
+      vi: "hệ số độ mịn <var>F</var> = 4<var>R</var>/(1 − <var>R</var>)<sup>2</sup>"
+    unit: ""
+    digits: 2
+  - key: eps
+    label:
+      en: "width of a peak <var>ε</var> = 4/√<var>F</var>"
+      vi: "độ rộng của một đỉnh <var>ε</var> = 4/√<var>F</var>"
+    unit: "rad"
+    digits: 3
+  - key: fin
+    label:
+      en: "finesse π√<var>R</var>/(1 − <var>R</var>)"
+      vi: "độ mịn π√<var>R</var>/(1 − <var>R</var>)"
+    unit: ""
+    digits: 1
+  - key: T
+    label:
+      en: "transmission <var>I</var><sub>t</sub>/<var>I</var><sub>0</sub> at <var>δ</var>"
+      vi: "độ truyền qua <var>I</var><sub>t</sub>/<var>I</var><sub>0</sub> tại <var>δ</var>"
+    unit: ""
+    digits: 4
+  - key: E
+    label:
+      en: "length of the sum of the phasors, |<var>E</var><sub>t</sub>|/<var>E</var><sub>0</sub>"
+      vi: "độ dài của tổng các phasor, |<var>E</var><sub>t</sub>|/<var>E</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+say:
+  ripple:
+    en: "The mirrors reflect only {R} of the light, so few beams count. The transmission swings gently, between 1 and {Tmin}. Here {T} of the light gets through. The width 4/√F holds only for F above about 10."
+    vi: "Mỗi gương chỉ phản xạ {R} ánh sáng, nên chỉ vài chùm tia có đóng góp đáng kể. Độ truyền qua dao động nhẹ, giữa 1 và {Tmin}. Ở đây {T} ánh sáng truyền qua. Công thức độ rộng 4/√F chỉ đúng khi F lớn hơn khoảng 10."
+  peak:
+    en: "About {nb} beams count. The phase lies within half a width of a peak. The phasors nearly line up, and {T} of the light gets through."
+    vi: "Khoảng {nb} chùm tia có đóng góp đáng kể. Pha nằm trong khoảng nửa độ rộng quanh một đỉnh. Các phasor gần như thẳng hàng, và {T} ánh sáng truyền qua."
+  dark:
+    en: "About {nb} beams count. The phase is more than half a width from a peak. The phasors curl into a spiral, and only {T} of the light gets through."
+    vi: "Khoảng {nb} chùm tia có đóng góp đáng kể. Pha cách đỉnh gần nhất hơn nửa độ rộng. Các phasor cuộn lại thành hình xoắn ốc, và chỉ {T} ánh sáng truyền qua."
+# The values come from the formulas above, computed with Python; the length E also agrees with the sum of 20 000
+# phasors (1 - R) (R e^{i delta})^k. R = 0.90: F = 360, eps = 0.211 rad, finesse 29.8, and at 20 degrees 0.0844 of
+# the light passes; the half width is eps / 2 = 6.04 degrees, so 6 degrees gives 0.504 (peak) and 7 degrees 0.427
+# (dark). R = 0.50: F = 8.0. R = 0.99: F = 39 600, eps = 0.0201 rad, 2.5 x 10^-5 halfway (ex:fpi-two-mirrors).
+# R = 0.80 (fig:fpi-phasors): the sum has the length 1 at 0 degrees, 0.541 at 20 degrees (0.293 of the light) and
+# 0.111 at 180 degrees. R = 0.04: F = 0.174, and the transmission falls only to 0.852 (sec. Sharp peaks). F = 10
+# lies between R = 0.53 (F = 9.60) and R = 0.54 (F = 10.2).
+checks:
+  - in: {R: 0.9, d: 20}
+    out: {F: 360.00000000000017, eps: 0.21081851067789192, fin: 29.803764797388308, T: 0.08435025822924343, E: 0.290431159191371, Tmin: 0.0027700831024930735, nb: 10, say: "dark"}
+  - in: {d: 0}
+    out: {T: 1.0, E: 0.9999999999999993, say: "peak"}
+  - in: {d: 6}
+    out: {T: 0.5035097566226556, E: 0.7095842139046301, say: "peak"}
+  - in: {d: 7}
+    out: {T: 0.4270415149057867, E: 0.6534841351599792, say: "dark"}
+  - in: {d: 720}
+    out: {T: 1.0, say: "peak"}
+  - in: {R: 0.5, d: 0}
+    out: {F: 8.0, eps: 1.414213562373095, fin: 4.442882938158366, T: 1.0, Tmin: 0.1111111111111111, say: "ripple"}
+  - in: {R: 0.99}
+    out: {F: 39599.99999999993, eps: 0.02010075630518426, fin: 312.5845222828291, T: 0.0008367597890550098, E: 0.028926800532637714, nb: 100, say: "dark"}
+  - in: {R: 0.99, d: 180}
+    out: {T: 2.5251887578596547e-05, E: 0.005025125628140708, Tmin: 2.5251887578596547e-05, say: "dark"}
+  - in: {R: 0.8, d: 20}
+    out: {F: 80.00000000000004, T: 0.2930578835068741, E: 0.5413482091102494, nb: 5, say: "dark"}
+  - in: {R: 0.8, d: 0}
+    out: {T: 1.0, E: 0.9999999999999993, say: "peak"}
+  - in: {R: 0.8, d: 180}
+    out: {T: 0.012345679012345673, E: 0.11111111111111108, say: "dark"}
+  - in: {R: 0.04, d: 180}
+    out: {F: 0.17361111111111113, eps: 9.6, T: 0.8520710059171597, E: 0.923076923076923, Tmin: 0.8520710059171597, say: "ripple"}
+  - in: {R: 0.53, d: 0}
+    out: {F: 9.597102761430513, say: "ripple"}
+  - in: {R: 0.54, d: 0}
+    out: {F: 10.20793950850662, say: "peak"}
+  - in: {R: 0.95, d: -360}
+    out: {F: 1519.9999999999973, fin: 61.2409150194047, T: 1.0, nb: 20, say: "peak"}

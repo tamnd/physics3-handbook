@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the excess of the order at the centre of the rings'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the mass ratio $M/m_\mathrm{e}$'
@@ -108,6 +111,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the number of pairs of films'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the number of particles at the start and after a time $t$'
@@ -701,6 +707,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the transmittance of each mirror'
       # R1 Special Relativity, chapter 2
       - scope: R1/02-the-two-postulates
         meaning: 'the tick of a moving light clock, by the clocks of the platform'
@@ -796,6 +805,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the gap between the mirrors'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the spacing of two pinholes, or of the outer mirrors of the stellar interferometer'
@@ -1153,6 +1165,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the order of a peak'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the move of the mirror from equal paths'
@@ -1275,6 +1290,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the index of the gap, or of one film'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count in one strip'
@@ -1483,6 +1501,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the incident field'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the energy of the level without a field'
@@ -3336,6 +3357,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the part of the light that a mirror absorbs'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the amplitude of a plane wave'
@@ -4105,6 +4129,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the ratio $cB/E$ of the fields at a plane in a stack'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the vertical coordinate of the bob from the pivot in Tracker'
@@ -4607,6 +4634,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the full width of a peak at half height, in $\delta$'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'what three slits give beyond pairs and single slits'
@@ -5320,6 +5350,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the reflectance of each mirror'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the number of particles that arrive each second'
@@ -5679,6 +5712,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the focal length of the lens behind the etalon'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the shape of a wave function before it is normalized'
@@ -6553,6 +6589,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the coefficient of finesse, $4R/(1 - R)^2$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the part of the interferogram that changes with $x$'
@@ -7249,6 +7288,10 @@ symbols:
     macro: 'E_\mathrm{t}'
     meaning: 'the depth of a trap in a crystal'
     volume: Q1
+    local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the transmitted field'
   # Q1 Modern Physics, chapter 10
   - latex: '\boldsymbol{\mu}'
     macro: '\boldsymbol{\mu}'
@@ -8221,6 +8264,10 @@ symbols:
     macro: 'd_\mathrm{H}'
     meaning: the distance of a far hill behind a tower
     volume: A1
+    local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the thickness of a film of high index'
   - latex: 'd_0'
     macro: 'd_0'
     meaning: the distance of a tower from its shift against a hill, without the correction for the hill
@@ -9764,6 +9811,46 @@ symbols:
     macro: 'x_{1/2}'
     meaning: 'the path difference at which the visibility falls to half its peak'
     volume: E3
+  - latex: 'I_\mathrm{t}'
+    macro: 'I_\mathrm{t}'
+    meaning: 'the transmitted irradiance'
+    volume: E3
+  - latex: '\Delta\nu_\mathrm{FSR}'
+    macro: '\Delta\nu_\mathrm{FSR}'
+    meaning: 'the free spectral range in frequency'
+    volume: E3
+  - latex: '\Delta\lambda_\mathrm{FSR}'
+    macro: '\Delta\lambda_\mathrm{FSR}'
+    meaning: 'the free spectral range in wavelength'
+    volume: E3
+  - latex: '\delta\nu'
+    macro: '\delta\nu'
+    meaning: 'the full width of a peak in frequency'
+    volume: E3
+  - latex: '\delta\lambda'
+    macro: '\delta\lambda'
+    meaning: 'the smallest difference of wavelength that an etalon resolves'
+    volume: E3
+  - latex: 'n_\mathrm{H}'
+    macro: 'n_\mathrm{H}'
+    meaning: 'the high index of a stack'
+    volume: E3
+  - latex: 'n_\mathrm{L}'
+    macro: 'n_\mathrm{L}'
+    meaning: 'the low index of a stack'
+    volume: E3
+  - latex: 'n_\mathrm{s}'
+    macro: 'n_\mathrm{s}'
+    meaning: 'the index of the glass under a stack'
+    volume: E3
+  - latex: 'd_\mathrm{L}'
+    macro: 'd_\mathrm{L}'
+    meaning: 'the thickness of a film of low index'
+    volume: E3
+  - latex: 'Y_N'
+    macro: 'Y_N'
+    meaning: 'the value of $y$ at the front of $N$ pairs'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -9810,6 +9897,10 @@ symbols:
     meaning: 'Rayleigh''s dissipation function, a power'
     concept: dissipation-function
     volume: M3
+    local:
+      # E3 chapter 9, Multiple-beam interference
+      - scope: E3/09-fabry-perot
+        meaning: 'the finesse'
   - latex: "Q_j'"
     macro: "Q_j'"
     meaning: 'the generalized force of the applied forces with no potential'

@@ -516,6 +516,49 @@ size of a speckle grain: kích thước một hạt đốm sáng
 mean irradiance of a speckle pattern: độ rọi năng lượng trung bình của ảnh đốm sáng
 path difference at half the peak visibility: hiệu đường đi tại đó độ rõ của vân bằng một nửa giá trị cực đại
 
+# E3 chapter 9, Multiple-beam interference
+
+reflectance of a mirror: độ phản xạ của gương
+transmittance of a mirror: độ truyền qua của gương
+part of the light that a mirror absorbs: phần ánh sáng mà gương hấp thụ
+phase gained in one round trip: độ lệch pha sau một lượt đi và về
+coefficient of finesse: hệ số độ mịn
+full width of a peak in phase: độ rộng toàn phần của một đỉnh theo pha
+free spectral range: khoảng phổ tự do
+free spectral range in wavelength: khoảng phổ tự do theo bước sóng
+finesse: độ mịn
+full width of a peak in frequency: độ rộng toàn phần của một đỉnh theo tần số
+smallest difference of wavelength that is resolved: hiệu bước sóng nhỏ nhất còn phân giải được
+focal length of the lens behind an etalon: tiêu cự của thấu kính đặt sau etalon
+radius of a bright ring of an etalon: bán kính của một vân tròn sáng của etalon
+excess of the order at the centre of the rings: phần lẻ của bậc giao thoa tại tâm các vân tròn
+wavelength for which a stack is made: bước sóng mà chồng lớp được thiết kế cho
+thickness of a film of high index: độ dày của lớp chiết suất cao
+thickness of a film of low index: độ dày của lớp chiết suất thấp
+high refractive index of a stack: chiết suất cao của chồng lớp
+low refractive index of a stack: chiết suất thấp của chồng lớp
+refractive index of the glass under a stack: chiết suất của thủy tinh dưới chồng lớp
+ratio of the fields at the front of a stack: tỉ số các trường ở mặt trước của chồng lớp
+number of pairs of films: số cặp lớp
+wavelength of the light: bước sóng của ánh sáng
+gap between the mirrors: khoảng cách giữa hai gương
+change of the gap: độ thay đổi khoảng cách giữa hai gương
+refractive index of the gap or of a film: chiết suất của khe hoặc của màng
+order of a peak: bậc của đỉnh
+order at the centre of the rings: bậc ở tâm các vân tròn
+order of the first bright ring: bậc của vân sáng thứ nhất
+number of a bright ring from the centre: số thứ tự của vân sáng tính từ tâm
+ratio of the geometric series: công bội của cấp số nhân
+angle of the beams from the normal: góc của các chùm so với pháp tuyến
+incident field: trường tới
+transmitted field: trường truyền qua
+incident irradiance: độ rọi năng lượng tới
+transmitted irradiance: độ rọi năng lượng truyền qua
+difference of two wavelengths: hiệu hai bước sóng
+difference of two frequencies: hiệu hai tần số
+frequency of the light: tần số của ánh sáng
+ratio cB/E of the fields at a plane in a stack: tỉ số cB/E của các trường tại một mặt trong chồng lớp
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời

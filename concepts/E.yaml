@@ -1641,12 +1641,14 @@
 - id: airy-transmission-function
   term:
     en: Airy transmission function
-  home: E3/09-fabry-perot
+    vi: hàm truyền qua Airy
+  home: E3/09-fabry-perot/01-fpi-many-beams
   prerequisites: [thin-film-interference]
 - id: coefficient-of-finesse
   term:
     en: coefficient of finesse
-  home: E3/09-fabry-perot
+    vi: hệ số độ mịn
+  home: E3/09-fabry-perot/01-fpi-many-beams
   prerequisites: [airy-transmission-function]
 - id: fabry-perot-interferometer
   term:
@@ -1654,17 +1656,19 @@
     vi: giao thoa kế Fabry-Pérot
   forms:
     en: [Fabry-Pérot interferometers]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/02-fpi-etalon
   prerequisites: [airy-transmission-function]
 - id: free-spectral-range
   term:
     en: free spectral range
-  home: E3/09-fabry-perot
+    vi: khoảng phổ tự do
+  home: E3/09-fabry-perot/02-fpi-etalon
   prerequisites: [fabry-perot-interferometer]
 - id: finesse
   term:
     en: finesse
-  home: E3/09-fabry-perot
+    vi: độ mịn
+  home: E3/09-fabry-perot/02-fpi-etalon
   prerequisites: [coefficient-of-finesse, free-spectral-range]
 - id: dielectric-mirror
   term:
@@ -1672,7 +1676,7 @@
     vi: gương điện môi
   forms:
     en: [dielectric mirrors]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/03-fpi-filters-mirrors
   prerequisites: [thin-film-interference]
 - id: interference-filter
   term:
@@ -1680,7 +1684,7 @@
     vi: kính lọc giao thoa
   forms:
     en: [interference filters]
-  home: E3/09-fabry-perot
+  home: E3/09-fabry-perot/03-fpi-filters-mirrors
   prerequisites: [fabry-perot-interferometer]
 - id: optical-cavity
   term:
@@ -1693,6 +1697,7 @@
 - id: longitudinal-mode
   term:
     en: longitudinal mode
+    vi: mode dọc
   forms:
     en: [longitudinal modes]
   home: E3/09-fabry-perot
