@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="159.61pt" viewBox="0 0 378.1 159.61">
 <!-- figure r1-03-lab-setup from figs/R1/r1-03-lab-setup.py, function lab_setup; fig:tdl-lab-setup -->
-<metadata id="m3-figure">{"name": "r1-03-lab-setup", "source": "figs/R1/r1-03-lab-setup.py", "function": "lab_setup", "labels": ["fig:tdl-lab-setup"], "sha256": "b802d36800e2c2dfadba687c69a95fbd70fda5183e338c371c9f448bfe938430", "alt": "Two panels. The first is the kit: two flat boxes, one on the other, each holding a slab of plastic scintillator. A muon comes down through both slabs. A short cable joins the two boxes on one side, and another cable runs to a power bank. The second panel shows a building 100 metres tall. A detector stands on its roof, away from the edge, and another on open ground some way from its foot. Muons come down through the sky to both."}</metadata>
+<metadata id="m3-figure">{"name": "r1-03-lab-setup", "source": "figs/R1/r1-03-lab-setup.py", "function": "lab_setup", "labels": ["fig:tdl-lab-setup"], "sha256": "445ba377d2282e3f2e682b3ea1856370c29b6997ee5b33076290574eeac17af9", "alt": "Two panels. The first is the kit: two flat boxes, one on the other, each holding a slab of plastic scintillator. A muon comes down through both slabs. A short cable joins the two boxes on one side, and two more cables run from a power bank, one to each box. The second panel shows a building 100 metres tall. A detector stands on its roof, away from the edge, and another on open ground some way from its foot. Muons come down through the sky to both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,6 +92,7 @@
 <path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.153, 0.986, 0.986, -0.153, 59.135, 114.081)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 86.35 -66.7 L 100.01 -66.7 L 100.01 -94.06 L 86.35 -94.06 " transform="matrix(0.998, 0, 0, -0.998, -1.733, 2.552)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 26.19 -95.67 L 15.25 -95.67 L 15.25 -123.03 L 119.14 -123.03 L 119.14 -114.81 " transform="matrix(0.998, 0, 0, -0.998, -1.733, 2.552)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 26.19 -68.35 L 9.78 -68.35 L 9.78 -128.5 L 130.09 -128.5 L 130.09 -114.81 " transform="matrix(0.998, 0, 0, -0.998, -1.733, 2.552)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 152.48 -114.81 L 153.04 -114.75 L 153.58 -114.52 L 154.04 -114.18 L 154.38 -113.73 L 154.6 -113.19 L 154.69 -112.62 L 154.69 -100.6 L 154.6 -100.04 L 154.38 -99.5 L 154.04 -99.05 L 153.58 -98.7 L 153.04 -98.48 L 152.48 -98.42 L 113.13 -98.42 L 112.57 -98.48 L 112.03 -98.7 L 111.57 -99.05 L 111.23 -99.5 L 111.01 -100.04 L 110.95 -100.6 L 110.95 -112.62 L 111.01 -113.19 L 111.23 -113.73 L 111.57 -114.18 L 112.03 -114.52 L 112.57 -114.75 L 113.13 -114.81 Z M 152.48 -114.81 " transform="matrix(0.998, 0, 0, -0.998, -1.733, 2.552)"/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-0" x="34.102" y="14.379"/>
@@ -207,22 +208,22 @@
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 323.04 -70.98 L 328.98 -93.77 " transform="matrix(0.998, 0, 0, -0.998, -1.733, 2.552)"/>
 <path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.252, 0.965, 0.965, -0.252, 325.981, 94.298)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="239.674" y="43.973"/>
+<use xlink:href="#glyph-1-8" x="237.92" y="35.575"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="242.938" y="43.973"/>
+<use xlink:href="#glyph-1-7" x="241.185" y="35.575"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="247.5" y="43.973"/>
-<use xlink:href="#glyph-1-17" x="252.008" y="43.973"/>
+<use xlink:href="#glyph-1-7" x="245.747" y="35.575"/>
+<use xlink:href="#glyph-1-17" x="250.255" y="35.575"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="339.147" y="106.806"/>
-<use xlink:href="#glyph-1-7" x="341.92" y="106.806"/>
+<use xlink:href="#glyph-1-17" x="340.901" y="97.361"/>
+<use xlink:href="#glyph-1-7" x="343.674" y="97.361"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="346.491" y="106.806"/>
-<use xlink:href="#glyph-1-4" x="350.999" y="106.806"/>
+<use xlink:href="#glyph-1-7" x="348.244" y="97.361"/>
+<use xlink:href="#glyph-1-4" x="352.752" y="97.361"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="207.359" y="77.767"/>
