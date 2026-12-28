@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/11-hyd-misconceptions.md
-source_hash: "1e183600"
+source_hash: "922d58b4"
 translator: agent
 reviewed_by: ""
 ---

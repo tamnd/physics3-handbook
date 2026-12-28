@@ -121,7 +121,7 @@ Cho thế năng $U = C\,r^s$ với hằng số $C$. (a) Hãy kéo giãn một tr
 ## Họ hàng
 
 ::: exercise exr:hyd-exciton (Một nguyên tử trong tinh thể) {level=2 kind=estimation}
-Trong tinh thể đồng oxit, lực hút giữa hai điện tích yếu hơn khoảng 7,5 lần so với trong chân không. Một electron và chỗ trống mà nó để lại làm thành một cặp. Các mức của cặp này theo $-\qty{0.092}{eV}/n^2$ [@kazimierczuk2014]. (a) Tìm khối lượng rút gọn của cặp theo đơn vị $m_\mathrm{e}$. (b) Tìm độ dài $a$ của nó theo nanômét. (c) Với $n = 25$ thì $n^2a$ lớn chừng nào? (d) Tìm năng lượng liên kết với $n = 25$. Vì sao người ta làm thí nghiệm ở nhiệt độ gần $\qty{1}{K}$?
+Trong tinh thể đồng oxit, lực hút giữa hai điện tích chỉ bằng lực hút trong chân không chia cho khoảng 7,5. Một electron và chỗ trống mà nó để lại làm thành một cặp. Các mức của cặp này theo $-\qty{0.092}{eV}/n^2$ [@kazimierczuk2014]. (a) Tìm khối lượng rút gọn của cặp theo đơn vị $m_\mathrm{e}$. (b) Tìm độ dài $a$ của nó theo nanômét. (c) Với $n = 25$ thì $n^2a$ lớn chừng nào? (d) Tìm năng lượng liên kết với $n = 25$. Vì sao người ta làm thí nghiệm ở nhiệt độ gần $\qty{1}{K}$?
 :::
 
 ::: exercise exr:hyd-tritium (Hạt nhân biến đổi) {level=3 kind=derivation}

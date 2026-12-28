@@ -76,7 +76,7 @@ Một chút dư nhỏ đáng giá hơn một sự khớp hoàn hảo, vì nó ch
 
 *Một hằng số sai?* Nếu $R_\mathrm{H}$ quá nhỏ thì mọi mức sẽ sai theo cùng một tỉ lệ. Các tỉ lệ ở đây là 10,9, 8,0 và 5,2 phần triệu. Vậy không phải tại hằng số. Và đơteri cho thấy cùng một điều với một hằng số khác.
 
-*Kích thước của proton?* Bên trong proton, lực hút yếu hơn so với $1/r$. Điều này làm các mức nông hơn, còn các mức của ta lại sâu hơn. Ngoài ra nó còn quá nhỏ, nhỏ hơn đến trên mười nghìn lần (@ex:hyd-muon).
+*Kích thước của proton?* Bên trong proton, lực hút yếu hơn so với $1/r$. Điều này làm các mức nông hơn, còn các mức của ta lại sâu hơn. Ngoài ra nó còn quá nhỏ, chưa bằng một phần mười nghìn độ lệch ấy (@ex:hyd-muon).
 
 *Một thứ gì đó ở gần proton?* Hãy so các độ lệch với độ hụt lượng tử ở @eq:hyd-defect. Một độ hụt nhỏ làm mức sâu thêm $2R_\mathrm{H}\,\delta/n^3$. Từ các độ lệch, bạn có $\delta = 5{,}5$, 8,0 và 7,8 phần triệu cho $n = 1$, 2 và 3. Nó không phải là hằng số, nhưng thay đổi ít, trong khi chính độ lệch giảm đi 20 lần. Vậy hiđrô xử sự như natri với một cái lõi tí hon. Phần lực hút thêm vào phải nằm ở nơi electron gần proton.
 

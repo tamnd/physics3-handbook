@@ -21,7 +21,7 @@ For an s state the density is largest at the nucleus. The electron of hydrogen i
 :::
 
 ::: misconception mis:hyd-cross-node (In a p state the electron must cross the plane without density to get to the other half)
-The sentence thinks of a small ball that is always at one place. The state has both halves at once. A measurement finds the electron in one of them, and before it there was no place that the electron had to leave. The same holds for the empty ball of 2s (@sec:hyd-radial).
+The sentence thinks of a small ball that is always at one place. The state has both halves at once. A measurement finds the electron in one of them, and before it there was no place that the electron had to leave. The same holds for the empty sphere of 2s (@sec:hyd-radial).
 :::
 
 ::: misconception mis:hyd-only-n (The energy of an electron in an atom depends only on $n$)

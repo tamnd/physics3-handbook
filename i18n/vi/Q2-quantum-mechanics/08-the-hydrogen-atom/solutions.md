@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/solutions.md
-source_hash: "c013869e"
+source_hash: "f223da05"
 translator: agent
 reviewed_by: ""
 ---

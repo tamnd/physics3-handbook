@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:hyd-orbitals
 1. One circle, because $n - l - 1 = 1$, and one line, because $l = 1$. The line is the axis across, at $z = 0$.
-2. The surface of 2s hides that $\psi$ changes its sign at $r = 2a$. There is an empty ball inside, and 1s has none.
+2. The surface of 2s hides that $\psi$ changes its sign at $r = 2a$. There is an empty sphere inside, and 1s has none.
 3. The electron is not a ball that is always in one of the halves. The state has both halves at once, and a measurement finds the electron in one of them. Nothing has to cross.
 :::
 

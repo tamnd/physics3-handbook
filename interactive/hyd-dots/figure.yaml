@@ -41,7 +41,7 @@ say:
     en: "A round cloud, densest at the proton. The mean distance settles at 1.5."
     vi: "Một đám mây tròn, dày nhất tại proton. Khoảng cách trung bình tiến về 1,5."
   state2:
-    en: "The ball at r = 2a stays empty, but other dots in front of it hide it. The bars show the gap. The mean settles at 6."
+    en: "The sphere at r = 2a stays empty, but other dots in front of it hide it. The bars show the gap. The mean settles at 6."
     vi: "Mặt cầu r = 2a luôn trống, nhưng các chấm ở phía trước che nó đi. Các cột cho thấy khe trống. Trung bình tiến về 6."
   state3:
     en: "Two clouds with an empty plane between them. Seen from above they lie one over the other. The mean settles at 5."
@@ -50,7 +50,7 @@ say:
     en: "A round cloud with three layers. The bars show the two gaps. The mean settles at 13.5."
     vi: "Một đám mây tròn có ba lớp. Các cột cho thấy hai khe trống. Trung bình tiến về 13,5."
   state5:
-    en: "An empty plane and an empty ball. The bars show the ball at 6a. The mean settles at 12.5."
+    en: "An empty plane and an empty sphere. The bars show the sphere at 6a. The mean settles at 12.5."
     vi: "Một mặt phẳng trống và một mặt cầu trống. Các cột cho thấy mặt cầu tại 6a. Trung bình tiến về 12,5."
   state6:
     en: "One cloud above, one below, and a ring around the middle. The empty places are two cones. The mean settles at 10.5."
