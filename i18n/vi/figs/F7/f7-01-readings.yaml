@@ -1,0 +1,7 @@
+# The labels of figs/F7/f7-01-readings.py in Vietnamese.
+'found, 15 stars': 'đo được, 15 sao'
+'reading a, Hipparchus + 2°40′': 'cách hiểu a, Hipparchus + 2°40′'
+'reading b, Ptolemy''s Sun': 'cách hiểu b, Mặt Trời của Ptolemy'
+'reading b, Ptolemy''s Moon': 'cách hiểu b, Mặt Trăng của Ptolemy'
+? 'A horizontal bar chart of the mean error of longitude in degrees, from minus 1.4 to 0. The top bar, labelled found, 15 stars, ends at minus 1.16 with a short error bar. The next bar, labelled reading a, Hipparchus plus 2 degrees 40 minutes, ends at minus 1.00. The next, labelled reading b, Ptolemy''s Sun, ends at minus 0.72. The last, labelled reading b, Ptolemy''s Moon, ends at minus 1.02.'
+: 'Biểu đồ thanh nằm ngang của sai số trung bình của hoàng kinh tính bằng độ, từ âm 1,4 đến 0. Thanh trên cùng, ghi đo được, 15 sao, dừng ở âm 1,16 với một thanh sai số ngắn. Thanh tiếp theo, ghi cách hiểu a, Hipparchus cộng 2 độ 40 phút, dừng ở âm 1,00. Thanh tiếp theo, ghi cách hiểu b, Mặt Trời của Ptolemy, dừng ở âm 0,72. Thanh cuối, ghi cách hiểu b, Mặt Trăng của Ptolemy, dừng ở âm 1,02.'
