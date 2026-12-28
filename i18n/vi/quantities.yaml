@@ -1214,6 +1214,16 @@ ratio of the three-slit term to the sum of the pair terms: tỉ số giữa ph�
 length of a wave train: chiều dài của một đoàn sóng
 time for which a counter is blind after a count: khoảng thời gian máy đếm bị mù sau mỗi lần đếm
 standard deviation of a result: độ lệch chuẩn của một kết quả
+probability current in one dimension: dòng xác suất trong một chiều
+wave function in momentum space, in one dimension: hàm sóng trong không gian động lượng, trong một chiều
+momentum operator: toán tử động lượng
+standard deviation of the position of a particle: độ lệch chuẩn của vị trí một hạt
+standard deviation of the momentum of a particle: độ lệch chuẩn của động lượng một hạt
+width of a Gaussian packet at a later time: bề rộng của một bó sóng Gauss ở thời điểm sau
+density of the probability to find a particle: mật độ của xác suất tìm thấy hạt
+wave number that sets a wave function in motion: số sóng làm cho một hàm sóng chuyển động
+mean position of a packet: vị trí trung bình của một bó sóng
+time in which a packet doubles its width: thời gian để bề rộng của bó sóng tăng gấp đôi
 
 # E2 Electronics
 conductance: điện dẫn

@@ -28,6 +28,36 @@ title: Solutions
 3. The detector also counts in the dark, and this count $P_0$ is part of every other count. In $\varepsilon$ four counts have a plus and three have a minus, so one $P_0$ remains. You must measure it and subtract it.
 :::
 
+::: answer chk:wfn-expectation
+1. The mean is $15/5 = \qty{3}{nm}$. The squares of the distances are 4, 1, 1, 0 and 16, with the mean 4.4, so the standard deviation is $\qty{2.1}{nm}$. The place that came out most often is $\qty{2}{nm}$. The single result at $\qty{7}{nm}$ pulls the mean to the right.
+2. By symmetry $\langle x \rangle = \qty{2}{nm}$. For an even box $\Delta x = a/\sqrt{12} = \qty{1.15}{nm}$.
+3. The friend finds the first place again and again, because the first measurement leaves the electron in a narrow state there. To find $\langle x \rangle$, prepare a hundred electrons in the state of the box, and measure each of them once.
+:::
+
+::: answer chk:wfn-current
+1. By @eq:wfn-books, $j(x_2) = 0.010 + 0.025 = \qty{0.035}{fs^-1}$. More flows out on the right than comes in on the left.
+2. The lowest state is a real function times a phase common to all places, so $j = 0$ everywhere. It is a sum of a wave to the right and an equal wave to the left. The two currents cancel.
+3. Not in general. The density at this moment does not tell the phase. One of the particles may move to the right and the other to the left.
+:::
+
+::: answer chk:wfn-momentum
+1. $\Delta p = \hbar/(2s)$ falls to a third. The mean kinetic energy goes with $(\Delta p)^2$ and falls to a ninth.
+2. It is $\hbar k$. The real function has the mean momentum zero, and the factor $e^{ikx}$ adds $\hbar k$ to each of its plane waves.
+3. The mean is zero because momenta to the left and to the right are equally probable. A measurement still finds one of them, and the mean kinetic energy is not zero. No normalized state has a kinetic energy of zero, since a wave that never changes with $x$ cannot be normalized.
+:::
+
+::: answer chk:wfn-newton
+1. For the first three. The force of $U = Cx^4$ does not grow evenly with $x$, so the mean force differs from the force at the mean.
+2. The mean is near $x = 0$. Each measurement finds the particle near $\qty{-10}{nm}$ or near $\qty{10}{nm}$, each about half of the time, and never near the mean.
+3. The mass grows with the third power of the diameter, so it is 1000 times larger, and so is the time. It becomes 4000 days, about eleven years.
+:::
+
+::: answer chk:wfn-lab
+1. The stripes come half as far apart, since their distance is $\lambda L/d$. The wide patch depends on the width of a slit. It stays the same if the edges cut lines of the same width.
+2. The mark of the centre. The middle of the wide patch stays on it, whichever slit is open.
+3. The two amplitudes have different lengths there, so they cannot cancel fully. What is left is $(\sqrt{P_1} - \sqrt{P_2})^2$, as in @exr:wfn-unequal.
+:::
+
 ## Problems
 
 ::: answer exr:wfn-faster-electrons
@@ -224,4 +254,146 @@ So $N = \sqrt{b/\pi}$.
 
 ::: hint exr:wfn-dead-time
 The true rates at the centre are in the ratio $1 : 4 : 9$. Put $r - r^2\tau$ into $\varepsilon$ for each case. The terms with $r$ cancel, and the terms with $r^2$ do not.
+:::
+
+::: answer exr:wfn-read-mean
+(a) $\qty{2.45}{nm}$. (b) $\langle x^2 \rangle = \qty{7.53}{nm^2}$ and $\Delta x = \qty{1.24}{nm}$. (c) About 153. (d) No.
+:::
+
+::: solution exr:wfn-read-mean
+(a) The three steps hold the probabilities 0.10, 0.60 and 0.30, and their middles are at 0.5, 2 and $\qty{4}{nm}$. The sum $0.10 \times 0.5 + 0.60 \times 2 + 0.30 \times 4$ is 2.45, so $\langle x \rangle = \qty{2.45}{nm}$.
+
+(b) Over a step from $x_1$ to $x_2$ the integral of $x^2$ is $(x_2^3 - x_1^3)/3$. The differences $x_2^3 - x_1^3$ of the three steps are 1, 26 and $\qty{98}{nm^3}$. With the heights 0.10, 0.30 and $\qty{0.15}{nm^-1}$ the sum of the products is $\qty{22.6}{nm^2}$. A third of it is $\langle x^2 \rangle = \qty{7.53}{nm^2}$. Subtract $2.45^2 = 6.00$ and take the root: $\Delta x = \qty{1.24}{nm}$.
+
+(c) From $\Delta x/\sqrt{N} = \qty{0.10}{nm}$ follows $N = (1.237/0.10)^2 = 153$.
+
+(d) No. The place $\qty{4.4}{nm}$ lies in the last step, where 30 percent of the particles are found. It is 1.6 standard deviations from the mean, and one result says little about a mean.
+:::
+
+::: answer exr:wfn-exponential-mean
+(a) $\langle x \rangle = 0$ and $\Delta x = b/\sqrt{2}$. (b) 0.757.
+:::
+
+::: solution exr:wfn-exponential-mean
+(a) The density $e^{-2|x|/b}/b$ is the same on both sides, so it balances at 0. Then
+$$ \langle x^2 \rangle = \frac{2}{b}\int_0^{\infty} x^2e^{-2x/b}\,\mathrm{d}x = \frac{2}{b} \times \frac{b^3}{4} = \frac{b^2}{2} , $$
+and $\Delta x = b/\sqrt{2}$.
+
+(b) The probability to be farther than $x$ from the centre is $e^{-2x/b}$. With $x = b/\sqrt{2}$ this is $e^{-\sqrt{2}} = 0.243$. So 0.757 lies inside.
+
+(c) The few results far out in the tails count strongly in $\langle x^2 \rangle$ and make $\Delta x$ large. The range $\pm\Delta x$ then covers more of the high middle. So "two thirds lie within one standard deviation" is a rule for the Gaussian, not for every density.
+:::
+
+::: answer exr:wfn-marks
+(a) From $A$ to $B$ it falls by $\qty{0.020}{fs^-1}$. From $B$ to $C$ it grows by $\qty{0.040}{fs^-1}$, and from $C$ to $D$ by $\qty{0.020}{fs^-1}$. (b) It grows by $\qty{0.040}{fs^-1}$. (c) By about 0.08. (d) At $D$ probability flows to the left.
+:::
+
+::: solution exr:wfn-marks
+(a) What comes in at the left mark minus what goes out at the right mark: $0.030 - 0.050 = -0.020$ for $A$ to $B$, $0.050 - 0.010 = 0.040$ for $B$ to $C$, and $0.010 - (-0.010) = 0.020$ for $C$ to $D$, all in $\unit{fs^-1}$.
+
+(b) The sum of the three is $-0.020 + 0.040 + 0.020 = 0.040$. The two outer marks give the same: $0.030 - (-0.010) = 0.040$. The currents at $B$ and $C$ drop out, because what leaves one stretch enters the next.
+
+(c) If the currents do not change much in this time, $0.040 \times 2.0 = 0.08$.
+
+(d) The probability passes $D$ from the right to the left. So the stretch from $C$ to $D$ gets probability through both of its ends.
+:::
+
+::: answer exr:wfn-mirror
+(a) 16 percent. (b) 84 percent of the incoming current. (c) $\qty{0.194}{nm}$. (d) The density swings between 0 and 4, and the current is zero.
+:::
+
+::: solution exr:wfn-mirror
+(a) Let the incoming wave have $|A| = 1$. The density swings between $(1 - |B|)^2$ and $(1 + |B|)^2$. The roots of 0.36 and 1.96 are 0.6 and 1.4, so $|B| = 0.4$. The part that comes back is $|B|^2 = 0.16$.
+
+(b) By @ex:wfn-two-way the current is $v(|A|^2 - |B|^2)$. That is $1 - 0.16 = 0.84$ of the incoming current. These electrons pass the foil or stay in it.
+
+(c) The two waves are $e^{ikx}$ and $e^{-ikx}$, so their relative phase changes by $2k$ for each unit of length. A bright stripe follows after $\pi/k$, half a wavelength. For $\qty{10}{eV}$ the wave number is $k = \sqrt{2mE}/\hbar = \qty{16.2}{nm^-1}$, and $\pi/k = \qty{0.194}{nm}$.
+
+(d) Then $|B| = 1$. The density swings between 0 and 4, and between the stripes there are places with no electrons at all. The current is zero: as many electrons go to the left as to the right.
+:::
+
+::: answer exr:wfn-spreading-current
+(b) Away from the centre on both sides, and at the centre it is zero. (c) The place $\sigma$ itself moves outwards, as fast as the probability there. (d) $\tau = \qty{17.3}{fs}$, and the velocity is $s/\tau = \hbar/(2ms) = \Delta p/m = \qty{5.8e4}{m/s}$.
+:::
+
+::: hint exr:wfn-spreading-current
+For (a), compute $\partial\rho/\partial t$ and $\partial j/\partial x$, and compare them. In (c), a mark that moves with the velocity $u$ is passed by $j - \rho u$ in each second. In (d), $\sigma$ is close to $st/\tau$ when $t$ is much larger than $\tau$.
+:::
+
+::: answer exr:wfn-squeeze
+(a) $\qty{1.05e-24}{kg m/s}$ and $\qty{3.81}{eV}$. (b) $\qty{5.27e-20}{kg m/s}$ and $\qty{5.19}{MeV}$. (c) The formula gives $\qty{9.5}{GeV}$, far above the rest energy $\qty{0.511}{MeV}$, so it does not hold. The right energy is about $\qty{99}{MeV}$.
+:::
+
+::: solution exr:wfn-squeeze
+(a) By @eq:wfn-gaussian-dp, $\Delta p = \hbar/(2 \times \qty{0.050}{nm}) = \qty{1.05e-24}{kg m/s}$. The energy $(\Delta p)^2/(2m)$ is $\qty{3.81}{eV}$, four times the value of @ex:wfn-gaussian-energy, because the state is half as wide.
+
+(b) The same steps with $s = \qty{1.0}{fm}$ and the mass of a proton give $\Delta p = \qty{5.27e-20}{kg m/s}$ and $\qty{5.19}{MeV}$. Energies in nuclei are of this size.
+
+(c) The momentum is the same as in (b), and the mass is 1836 times smaller, so the formula gives $\qty{9.5}{GeV}$. The formula $p^2/(2m)$ holds only for energies far below $mc^2$. For a momentum this large the energy is close to $pc$, which is $\qty{99}{MeV}$.
+
+(d) An electron in the nucleus would need an energy of about $\qty{100}{MeV}$. The electrons that come out in beta decay have a few MeV at most, and no known force would hold an electron with 100. So they are made at the moment of the decay.
+:::
+
+::: answer exr:wfn-screen-momentum
+(a) $\qty{2.44e-27}{kg m/s}$ and $\qty{1.22e-27}{kg m/s}$. (b) $p_x = nh/d$ with a whole number $n$. The energy does not appear. (c) Zero. (d) In $|\Phi|^2$.
+:::
+
+::: solution exr:wfn-screen-momentum
+(a) The bright stripe is at the angle $\qty{0.1841}{mrad}$, so $p_x = p\,\theta = \qty{1.323e-23}{kg m/s} \times 1.841 \times 10^{-4} = \qty{2.44e-27}{kg m/s}$. The first dark place is at half the angle and has half of this momentum.
+
+(b) The bright stripes are at $\theta = n\lambda/d$, and $\lambda = h/p$. So $p_x = p\,\theta = nh/d$. The momentum of the beam drops out. Faster electrons get the same sideways momenta from the slits, and the angles are smaller only because the forward momentum is larger.
+
+(c) The pattern is the same on both sides, so the mean is zero.
+
+(d) In $|\Psi|^2$ directly behind the slits you see two boxes, whatever $\varphi$ is. The stripes on the far screen move with $\varphi$, and they are the graph of $|\Phi|^2$. The momentum density shows what the density in position hides, and the other way round.
+:::
+
+::: answer exr:wfn-boost
+(a) $j = (\hbar k_0/m)f^2$. (b) $\langle p \rangle = \hbar k_0$. (d) $K_0 = \qty{0.0095}{eV}$, about 1 percent.
+:::
+
+::: solution exr:wfn-boost
+(a) The absolute value of $e^{ik_0x}$ is 1, so $|\Psi|^2 = f^2$. The angle of the arrow is $k_0x$, and @eq:wfn-current-phase gives $j = (\hbar k_0/m)f^2$.
+
+(b) The first law of @eq:wfn-ehrenfest came from $\langle p \rangle = m\int j\,\mathrm{d}x$. With $\int f^2\,\mathrm{d}x = 1$ this is $\hbar k_0$.
+
+(c) The derivative is $\partial\Psi/\partial x = (f' + ik_0f)\,e^{ik_0x}$. Since $f$ is real, the square of its absolute value is $f'^2 + k_0^2f^2$. Put this into @eq:wfn-kinetic. The first term gives $K_0$, and the second gives $\hbar^2k_0^2/(2m)$.
+
+(d) For a Gaussian $K_0 = \hbar^2/(8ms^2)$, by @eq:wfn-gaussian-dp. For an electron with $s = \qty{1.0}{nm}$ this is $\qty{0.0095}{eV}$, a hundredth of the value in @ex:wfn-gaussian-energy. The mean energy is $\qty{1.01}{eV}$, and $K_0$ is about 1 percent of it.
+:::
+
+::: answer exr:wfn-neutron-fall
+(a) $\qty{15.9}{cm}$. (b) $\Delta x = \qty{5.7}{mm}$. (c) No. (d) To $\qty{0.057}{mm}$.
+:::
+
+::: solution exr:wfn-neutron-fall
+(a) The flight takes $t = 180/1000 = \qty{0.180}{s}$. The force is constant, so the centre falls like a stone, $\frac12gt^2 = \qty{0.159}{m}$.
+
+(b) The momentum spread is $\Delta p = \hbar/(2s)$, and it gives velocities that scatter by $\hbar/(2ms) = \qty{0.0315}{m/s}$. In $\qty{0.180}{s}$ this becomes $\qty{5.7}{mm}$. The starting width of $\qty{1.0}{\micro m}$ does not matter any more.
+
+(c) No. By @eq:wfn-ehrenfest the centre feels the mean force $-mg$, however broad the packet is.
+
+(d) The mean of $N$ results scatters by $\Delta x/\sqrt{N} = \qty{5.7}{mm}/100 = \qty{0.057}{mm}$. That is less than a thousandth of the fall. In the real experiment the size and the directions of the beam matter much more.
+:::
+
+::: answer exr:wfn-quartic
+(b) $\Delta x$ may be at most $0.058\,X$. (c) The two forces are equal for every width. (d) Zero.
+:::
+
+::: hint exr:wfn-quartic
+Write $x = X + u$, where $u$ is the distance from the centre. For a symmetric packet $\langle u \rangle = \langle u^3 \rangle = 0$, and $\langle u^2 \rangle = (\Delta x)^2$.
+:::
+
+::: answer exr:wfn-lab-data
+(a) $d = \qty{0.20}{mm}$, and the paper is $\qty{0.10}{mm}$ thick. (b) $\qty{0.040}{mm}$. (c) Nine. (d) 44.3 lux at the centre and 0.5 lux at the dark place.
+:::
+
+::: solution exr:wfn-lab-data
+(a) From the third stripe above to the third below there are six stripes, so one takes $82/6 = \qty{13.7}{mm}$. Then $d = \lambda L/\qty{13.7}{mm} = \qty{0.20}{mm}$. One blade takes $\qty{0.10}{mm}$ of this, and the paper the other $\qty{0.10}{mm}$.
+
+(b) The patch of one slit ends at the angle $\lambda/a$, so $a = \lambda L/\qty{68}{mm} = \qty{0.040}{mm}$.
+
+(c) The patch ends after $68/13.7 = 5.0$ stripes on each side. The fifth bright stripe falls on the dark end of the patch and is missing. So you see the central stripe and four on each side, nine in all.
+
+(d) First subtract the dark reading: 9.8 and 12.2 lux. The amplitudes are the roots, 3.130 and 3.493. In step they give $(3.130 + 3.493)^2 = 43.9$, and the sensor shows 0.4 more, 44.3 lux. Out of step they give $(3.493 - 3.130)^2 = 0.1$, and the sensor shows 0.5 lux. The hole in front of the sensor averages a little, so the real readings will be less extreme.
 :::

@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Level 1 exercises use one idea of a section, and level 2 exercises join two or three. Level 3 exercises need a plan of your own. The solutions are at the end of the chapter. This list holds the exercises of the first half of the chapter.
+Level 1 exercises use one idea of a section, and level 2 exercises join two or three. Level 3 exercises need a plan of your own. The solutions are at the end of the chapter.
 
 ## Two ways to one place
 
@@ -100,4 +100,62 @@ A class repeats the test with three slits. The counts of this table are invented
 
 ::: exercise exr:wfn-dead-time (A counter that is blind for a moment) {level=3 kind=derivation}
 After each photon a counter is blind for a short time $\tau$. If photons arrive at the rate $r$, it shows about $r(1 - r\tau)$. (a) Explain this formula. (b) The rate at the centre with one slit open is $r_1$. Show that the counter gives $\kappa = -6r_1\tau$ although Born's rule holds. (c) Find $\kappa$ for $\tau = \qty{50}{ns}$ and $\qty{1.0e5}{s^-1}$ with all three slits open. (d) Which rate may the bright place have at most, if this error must stay below 0.001?
+:::
+
+## The mean of many measurements
+
+::: exercise exr:wfn-read-mean (Two numbers from a graph) {level=1 kind=computation}
+Take the density of @fig:wfn-ex-density again. (a) Find $\langle x \rangle$. Each step of the graph balances at its middle. (b) Find $\langle x^2 \rangle$ and $\Delta x$. (c) How many particles must you measure until the mean of the results scatters by only $\qty{0.10}{nm}$? (d) A friend measures one particle and finds it at $\qty{4.4}{nm}$. Has something gone wrong?
+:::
+
+::: exercise exr:wfn-exponential-mean (A state with long tails) {level=2 kind=computation}
+A particle is in the state $\Psi = e^{-|x|/b}/\sqrt{b}$ of @sec:wfn-normalization. (a) Find $\langle x \rangle$ and $\Delta x$. Use $\int_0^{\infty} x^2e^{-2x/b}\,\mathrm{d}x = b^3/4$. (b) Find the probability to find the particle within $\Delta x$ of the mean. (c) For a Gaussian this probability is 0.683. Why is it larger here, although the tails are longer?
+:::
+
+## Where the probability goes
+
+::: exercise exr:wfn-marks (Keep the books) {level=1 kind=computation}
+@fig:wfn-ex-marks shows the current of a wave packet at four marks at one moment. (a) In which stretches does the probability grow, in which does it fall, and how fast? (b) Find the change for the whole stretch from $A$ to $D$ in two ways. (c) By about how much does the probability between $B$ and $C$ change in the next $\qty{2.0}{fs}$? (d) At $D$ the current is negative. What does this mean?
+:::
+
+::: figure fig:wfn-ex-marks {fig=q2-01-ex-marks width=0.8}
+Four marks on a line, with the probability current at each, in $\unit{fs^-1}$. An arrow to the right is a positive current.
+:::
+
+::: exercise exr:wfn-mirror (Stripes in front of a mirror) {level=2 kind=computation}
+Electrons of $\qty{10}{eV}$ meet a thin foil at a right angle. Some come back. In front of the foil the density has stripes, and it swings between 0.36 and 1.96 in units of the density of the incoming beam. (a) Which part of the electrons comes back? (b) What is the current, compared with the current of the incoming beam? (c) How far apart are two bright stripes? (d) What do the density and the current look like if all the electrons come back?
+:::
+
+::: exercise exr:wfn-spreading-current (The current of a packet that only spreads) {level=3 kind=derivation}
+A Gaussian packet has its centre at $x = 0$ and stays there. Its width $\sigma(t)$ grows. The density is $\rho = e^{-x^2/(2\sigma^2)}/(\sqrt{2\pi}\,\sigma)$. (a) Show that the current is $j = \rho\,x\,\dot{\sigma}/\sigma$, where $\dot{\sigma} = \mathrm{d}\sigma/\mathrm{d}t$. (b) In which directions does it flow? (c) The probability between $-\sigma$ and $\sigma$ is 0.683 at every moment, but the current at $\sigma$ is not zero. How do these two go together? (d) An electron starts with the width $s = \qty{1.0}{nm}$, and $\sigma = s\sqrt{1 + (t/\tau)^2}$ with $\tau = 2ms^2/\hbar$. Find $\tau$. Find the velocity $j/\rho$ at the place $x = \sigma$ at a time much later than $\tau$, and compare it with $\Delta p/m$.
+:::
+
+## Momentum from a wave function
+
+::: exercise exr:wfn-squeeze (Squeeze an electron, squeeze a proton) {level=1 kind=estimation}
+(a) An electron is in a Gaussian state with $\Delta x = \qty{0.050}{nm}$. Find $\Delta p$ and the mean kinetic energy in one dimension. (b) A proton is held in an atomic nucleus, with $\Delta x = \qty{1.0}{fm}$. Find the same two numbers. (c) What do you get for the energy of an electron in the nucleus, with $\Delta x = \qty{1.0}{fm}$ as well? Why can you not trust the formula here? (d) People once thought that electrons live in the nucleus. What speaks against it?
+:::
+
+::: exercise exr:wfn-screen-momentum (Read momenta from the screen) {level=2 kind=computation}
+Take the two slits of @ex:wfn-bach, with electrons of the momentum $p = \qty{1.323e-23}{kg m/s}$. (a) Which sideways momentum belongs to the bright stripe next to the centre? Which belongs to the first dark place? (b) Write the sideways momenta of the bright stripes as a formula with $h$ and $d$. Does the energy of the beam appear in it? (c) What is the mean sideways momentum? (d) Directly behind the slits the density is two boxes. Where do you see the relative phase $\varphi$ of the two slits, in $|\Psi|^2$ or in $|\Phi|^2$?
+:::
+
+::: exercise exr:wfn-boost (Set a wave in motion) {level=2 kind=derivation}
+Let $f(x)$ be a real, normalized wave function with the kinetic energy $K_0$. Multiply it by a phase that grows evenly with the place: $\Psi = f(x)\,e^{ik_0x}$. (a) Show that the density stays the same, and find the current. (b) Find $\langle p \rangle$. (c) Show that $\langle K \rangle = \hbar^2k_0^2/(2m) + K_0$. (d) The packet of @fig:wfn-flow is an electron with $s = \qty{1.0}{nm}$ and $\hbar^2k_0^2/(2m) = \qty{1.0}{eV}$. Which part of its mean energy is $K_0$?
+:::
+
+## When an electron moves like a ball
+
+::: exercise exr:wfn-neutron-fall (Neutrons that fall) {level=2 kind=context}
+Neutrons fly through a level tube $\qty{180}{m}$ long, with $\qty{1000}{m/s}$ [@dabbs1965]. Take $g = \qty{9.80}{m/s^2}$. (a) How far does the centre of the beam fall on the way? (b) Each neutron starts as a packet with $\Delta x = \qty{1.0}{\micro m}$ up and down. How broad is it at the end of the tube? (c) Does the spreading change the answer to (a)? (d) The experiment counts 10 000 neutrons. How well do they fix the mean height, if the spreading is the only scatter?
+:::
+
+::: exercise exr:wfn-quartic (The mean force is not the force at the mean) {level=3 kind=derivation}
+A particle has the potential energy $U = Cx^4$. Its packet is symmetric about its centre $X = \langle x \rangle$ and has the width $\Delta x$. (a) Show that the mean force is the force at the centre times $1 + 3(\Delta x)^2/X^2$. (b) How narrow must the packet be, compared with $X$, if a ball at the centre is to feel the same force to 1 percent? (c) Do the same for $U = \frac12m\omega^2x^2$. (d) What is the mean force when the centre passes $X = 0$?
+:::
+
+## Lab: close one slit, then the other
+
+::: exercise exr:wfn-lab-data (Another pair of slits) {level=2 kind=data}
+A second group puts a piece of paper between the two blades. The readings are simulated. Their wall is $\qty{4.20}{m}$ away, and the label of the laser says $\qty{650}{nm}$. The third bright stripe above the centre and the third one below are $\qty{82}{mm}$ apart. The wide patch ends $\qty{68}{mm}$ above and below the centre. (a) Find the distance of the slits. How thick is the paper, if a blade is $\qty{0.10}{mm}$ thick? (b) Find the width of a slit. (c) How many bright stripes are in the patch? (d) At the centre the sensor shows 10.2 lux with slit 1, 12.6 lux with slit 2, and 0.4 lux with the laser covered. What do you expect with both slits open, at the centre and at the first dark place?
 :::

@@ -2643,6 +2643,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the probability to find the particle between two marks'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the period of the orbit'
@@ -3116,6 +3119,9 @@ symbols:
     meaning: the pressure difference across a pump
     volume: B1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of the momentum'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the change of momentum, $p_\text{final} - p_\text{initial}$, in kg m/s'
@@ -4948,6 +4954,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the standard deviation of the position'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: displacement, x_\text{final} - x_\text{initial}
@@ -5487,6 +5496,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the phase of the wave at one place'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the angle of one point of a source from the axis'
@@ -5750,6 +5762,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the momentum-space wave function'
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'a relation between groups'
@@ -6483,6 +6498,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 1, The wave function and its meaning
+      - scope: Q2/01-the-wave-function
+        meaning: 'the amplitude of the wave that comes back'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the bulk modulus'
@@ -9952,6 +9970,34 @@ symbols:
   - latex: '\delta_2'
     macro: '\delta_2'
     meaning: 'the sum of the absolute values of the three pair terms'
+    volume: Q2
+  - latex: '\hat{p}'
+    macro: '\hat{p}'
+    meaning: 'the momentum operator'
+    concept: momentum-operator
+    volume: Q2
+  - latex: '\langle p \rangle'
+    macro: '\langle p \rangle'
+    meaning: 'the mean of the momentum'
+    volume: Q2
+  - latex: '\langle K \rangle'
+    macro: '\langle K \rangle'
+    meaning: 'the mean kinetic energy'
+    volume: Q2
+  - latex: '\langle x \rangle'
+    macro: '\langle x \rangle'
+    meaning: 'the expectation value of the position'
+    concept: expectation-value
+    volume: Q2
+  - latex: 'U(x)'
+    macro: 'U(x)'
+    meaning: 'the potential energy of a particle at the place x'
+    concept: potential-energy
+    volume: Q2
+  - latex: 'j(x,t)'
+    macro: 'j(x,t)'
+    meaning: 'the probability current'
+    concept: probability-current
     volume: Q2
   # S15 Energy, Momentum and Rotation, chapter 5
   - latex: 'E_\text{in}'

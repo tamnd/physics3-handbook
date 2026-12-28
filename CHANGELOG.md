@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Q2 chapter 1, "The wave function and its meaning", part 2 (en, vi), which completes the chapter (Part of #113). The mean of many measurements: the density cut out of card that balances at $\langle x \rangle$, the standard deviation $\Delta x$, and the mean behind two slits, which lies in the wall between them. Where the probability goes: the balance between two marks, the current $j = (\hbar/m)\,\mathrm{Im}(\Psi^*\,\partial\Psi/\partial x)$ from the Schrödinger equation, why a wave function stays normalized, and the current of two beams against each other. Momentum from a wave function: $\Phi(p)$ and the far screen that draws it, the operator $\hat{p}$, and the 0.95 eV of an electron held to 0.1 nm. When an electron moves like a ball: Ehrenfest's theorem, its three good cases, and a packet of 1.0 eV that splits at a thin hill. What is the wave function?: the four rules on which all agree, three readings of them, and what a test can add. A home lab closes one slit and then the other with a laser pointer and a slide scratched by two razor blades (simulated readings: slits 0.104 mm apart, and a cross with 1.2 lux where the single slits add to 20.9). Seven misconceptions, 11 more exercises with answers, hints and solutions (27 in all), 14 more figures (30 in all), and the moving figures `wfn-arrows`, `wfn-counts` and `wfn-current`.
+
 ## [0.1.25] - 2026-12-27
 
 ### Added
