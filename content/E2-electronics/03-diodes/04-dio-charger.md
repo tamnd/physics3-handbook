@@ -31,7 +31,7 @@ For the transformer of E1 the turns times the area are $2160 \times \qty{4.0}{cm
 :::
 
 ::: figure fig:dio-core {fig=e2-03-core width=1}
-Two transformer cores at the same scale. (a) The core of iron sheets of @ex:far-transformer, for $\qty{230}{V}$ at $\qty{50}{Hz}$, with a cross-section of $\qty{4.0}{cm^2}$ and 2160 turns on the primary. (b) A core of ferrite for a charger at $\qty{100}{kHz}$, with a cross-section of $\qty{0.2}{cm^2}$ and about 130 turns. Both stand the same voltage per turn times turns, because $fB_0A$ is 330 times larger per unit area in (b).
+Two transformer cores at the same scale. (a) The core of iron sheets of @ex:far-transformer, for $\qty{230}{V}$ at $\qty{50}{Hz}$, with a cross-section of $\qty{4.0}{cm^2}$ and 2160 turns on the primary. (b) A core of ferrite for a charger at $\qty{100}{kHz}$, with a cross-section of $\qty{0.2}{cm^2}$ and about 130 turns. Both stand the same voltage: $fB_0$ is 330 times larger in (b), so the turns times the area may be 330 times smaller.
 :::
 
 So the high frequency shrinks the transformer by a large factor, and the capacitors with it (@fig:dio-core). The price is a circuit of a few dozen parts in place of a coil of copper on iron, and each part must work at $\qty{100}{kHz}$. A good charger turns 85 to 90 percent of its input into output, more than a mains transformer and a rectifier do. With no phone joined, it takes less than a tenth of a watt.
