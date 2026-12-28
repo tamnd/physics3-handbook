@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/05-spacetime-diagrams/solutions.md
-source_hash: "fd1c2ad8"
+source_hash: "efbb4e3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,7 +159,7 @@ Làm theo @der:std-tangent, đổi vai trò của $x$ và $ct$ cho nhau. So sán
 :::
 
 ::: solution exr:std-moon-radar
-(a) Ánh sáng đi và về trong \qty{2.564}{s}, nên mỗi chiều mất \qty{1.282}{s}. Mặt Trăng ở cách 1,282 giây ánh sáng, tức $1{,}282 \times 2{,}998 \times 10^5 = 3{,}843 \times 10^5$ km. (b) Đặt lúc phát ở gốc, sự phản xạ tại $(x, ct) = (1{,}282, 1{,}282)$ và lúc tín hiệu về tại $(0, 2{,}564)$, tính bằng giây ánh sáng. Hai cặp đầu nằm trên các tia sáng, nên khoảng không thời gian của chúng bằng không. Với lúc phát và lúc tín hiệu về, $s^2 = 2{,}564^2 - 0 = 6{,}574$ giây ánh sáng bình phương. Cặp này thuộc kiểu thời gian, và đài thiên văn thấy nó ở cùng một chỗ, cách nhau 2,564 s. (c) Ở $0{,}5c$, $\gamma = 1{,}155$. Theo @eq:lrt-boost, sự phản xạ có $ct' = 1{,}155 \times (1{,}282 - 0{,}5 \times 1{,}282) = 0{,}740$ s và $x' = 1{,}155 \times (1{,}282 - 0{,}5 \times 1{,}282) = 0{,}740$ giây ánh sáng. Lúc tín hiệu về có $ct' = 1{,}155 \times 2{,}564 = 2{,}961$ s và $x' = 1{,}155 \times (0 - 0{,}5 \times 2{,}564) = -1{,}480$ giây ánh sáng. Từ lúc phát tới sự phản xạ, $0{,}740^2 - 0{,}740^2 = 0$. Từ sự phản xạ tới lúc tín hiệu về, $\Delta(ct') = 2{,}22$ và $\Delta x' = -2{,}22$, nên khoảng không thời gian lại bằng không. Từ lúc phát tới lúc tín hiệu về, lấy thêm một chữ số, $2{,}9607^2 - 1{,}4803^2 = 8{,}7657 - 2{,}1913 = 6{,}574$, như ở (b).
+(a) Ánh sáng đi và về trong \qty{2.564}{s}, nên mỗi chiều mất \qty{1.282}{s}. Mặt Trăng ở cách 1,282 giây ánh sáng, tức $1{,}282 \times 2{,}998 \times 10^5 = 3{,}843 \times 10^5$ km. (b) Đặt lúc phát ở gốc, sự phản xạ tại $(x, ct) = (1{,}282, 1{,}282)$ và lúc tín hiệu về tại $(0, 2{,}564)$, tính bằng giây ánh sáng. Hai cặp đầu nằm trên các tia sáng, nên khoảng không thời gian của chúng bằng không. Với lúc phát và lúc tín hiệu về, $s^2 = 2{,}564^2 - 0 = 6{,}574$ giây ánh sáng bình phương. Cặp này thuộc kiểu thời gian, và đài thiên văn thấy nó ở cùng một chỗ, cách nhau 2,564 s. (c) Ở $0{,}5c$, $\gamma = 1{,}1547$. Theo @eq:lrt-boost, sự phản xạ có $ct' = 1{,}1547 \times (1{,}282 - 0{,}5 \times 1{,}282) = 0{,}740$ s và $x' = 1{,}1547 \times (1{,}282 - 0{,}5 \times 1{,}282) = 0{,}740$ giây ánh sáng. Lúc tín hiệu về có $ct' = 1{,}1547 \times 2{,}564 = 2{,}961$ s và $x' = 1{,}1547 \times (0 - 0{,}5 \times 2{,}564) = -1{,}480$ giây ánh sáng. Từ lúc phát tới sự phản xạ, $0{,}740^2 - 0{,}740^2 = 0$. Từ sự phản xạ tới lúc tín hiệu về, $\Delta(ct') = 2{,}22$ và $\Delta x' = -2{,}22$, nên khoảng không thời gian lại bằng không. Từ lúc phát tới lúc tín hiệu về, lấy thêm một chữ số, $2{,}9607^2 - 1{,}4803^2 = 8{,}7657 - 2{,}1913 = 6{,}574$, như ở (b).
 :::
 
 ::: answer exr:std-proper-distance
@@ -211,7 +211,7 @@ Tốt nhất thì tin ấy chạy ngược lại với tốc độ $c$, theo đ�
 :::
 
 ::: solution exr:std-barn-stop
-(a) Tin nhanh nhất về sự dừng lại rời $(x, ct) = (6, 0)$ với tốc độ $c$ về phía $-x$, theo đường $x = 6 - ct$. Đầu sau chuyển động theo đường $x = 0{,}8\,ct$. Chúng gặp nhau khi $6 - ct = 0{,}8\,ct$, nên $ct = 6/1{,}8 = \qty{3.33}{m}$ và $x = 0{,}8 \times 3{,}33 = \qty{2.67}{m}$. Đó là $3{,}33/(2{,}998 \times 10^8) = \qty{11.1}{ns}$ sau lúc dừng. (b) Đầu sau không thể dừng trước khi tin tới nơi, nên nó dừng tại $x = \qty{2.67}{m}$ hoặc sâu hơn vào trong. Đầu trước nằm yên ở \qty{6}{m}, nên cây sào khi đã dừng dài nhiều nhất là $6 - 2{,}67 = \qty{3.33}{m}$, và cả cây sào nằm trong nhà kho. (c) Khi đứng yên, cây sào dài \qty{10}{m}. Giờ nó bị ép còn một phần ba độ dài ấy, nên nó phải gãy hoặc bật ngược lại vào cửa. Một cây sào rắn tuyệt đối sẽ phải dừng toàn bộ cùng một lúc, và điều đó cần tin truyền nhanh hơn ánh sáng. Vậy trong thuyết tương đối, không vật nào có thể rắn tuyệt đối.
+(a) Tin nhanh nhất về sự dừng lại rời $(x, ct) = (6, 0)$ với tốc độ $c$ về phía $-x$, theo đường $x = 6 - ct$. Đầu sau chuyển động theo đường $x = 0{,}8\,ct$. Chúng gặp nhau khi $6 - ct = 0{,}8\,ct$, nên $ct = 6/1{,}8 = \qty{3.33}{m}$ và $x = 0{,}8 \times 3{,}333 = \qty{2.67}{m}$. Đó là $3{,}33/(2{,}998 \times 10^8) = \qty{11.1}{ns}$ sau lúc dừng. (b) Đầu sau không thể dừng trước khi tin tới nơi, nên nó dừng tại $x = \qty{2.67}{m}$ hoặc sâu hơn vào trong. Đầu trước nằm yên ở \qty{6}{m}, nên cây sào khi đã dừng dài nhiều nhất là $6 - 2{,}67 = \qty{3.33}{m}$, và cả cây sào nằm trong nhà kho. (c) Khi đứng yên, cây sào dài \qty{10}{m}. Giờ nó bị ép còn một phần ba độ dài ấy, nên nó phải gãy hoặc bật ngược lại vào cửa. Một cây sào rắn tuyệt đối sẽ phải dừng toàn bộ cùng một lúc, và điều đó cần tin truyền nhanh hơn ánh sáng. Vậy trong thuyết tương đối, không vật nào có thể rắn tuyệt đối.
 :::
 
 ::: answer exr:std-ride
