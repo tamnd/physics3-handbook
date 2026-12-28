@@ -51,3 +51,41 @@ Work out the trip of @fig:twn-trip in the frame $S''$ of the inbound leg, which 
 ::: exercise exr:twn-circle {level=3 kind=derivation}
 A traveller flies round a circle of radius $R$ at the constant speed $v$ in an inertial frame $S$, and comes back to a twin who rests at the start. (a) Show that one lap takes $2\pi R/v$ at home and $(2\pi R/v)\sqrt{1 - v^2/c^2}$ on the clock of the traveller. (b) Find both times for $R = 1$ light year and $v = 0.6c$. (c) At each moment the traveller finds the twin at home moving at $0.6c$, so the traveller expects the clock at home to run slow. Yet it reads more at the meeting. Which step in the traveller's argument fails?
 :::
+
+## The signals
+
+::: exercise exr:twn-signals-slow {level=1 kind=computation}
+The twins send each other a signal once a year by their own clocks. One flies at $0.6c$ to a star 3 light years away and back, and turns at once. (a) Find $\kappa$ of @eq:twn-signal-rate. (b) How many signals does each twin receive on each leg of the trip, and in all? (c) Check that the totals are the ages of the twins at the meeting.
+:::
+
+::: exercise exr:twn-signals-stop {level=3 kind=derivation}
+The traveller of @ex:twn-signals flies at $0.8c$ to the star 4 light years away, rests there for 2 years and flies back at $0.8c$. Both twins send a signal at each birthday of their own clocks. (a) Find the ages of the twins at the meeting. (b) Count the signals that the traveller receives on the way out, during the rest and on the way back. (c) Count the signals that the twin at home receives, and say when the rate changes. (d) Explain why the rest adds 2 to the count of each twin.
+:::
+
+## Real clocks
+
+::: exercise exr:twn-hk-data {level=2 kind=data}
+*Data.* The data set `hafele-keating-1972` holds the times gained by the four flown clocks of 1971 [@hafele1972b]. To the east they are $-57$, $-74$, $-55$ and $-51$ ns, and to the west 277, 284, 266 and 266 ns. (a) Find the mean of each trip. (b) Subtract the predicted effect of gravity, 144 ns to the east and 179 ns to the west, to find the observed effect of speed. Compare it with the predicted $-184 \pm 18$ and $96 \pm 10$ ns. (c) Which clock lies farthest from the mean of its trip, and by how much?
+:::
+
+::: exercise exr:twn-sky-west {level=1 kind=computation}
+A plane flies west along the equator at \qty{465.1}{m/s} over the ground, the speed at which the ground moves east in the frame of the centre of the Earth. Leave out gravity. (a) What is the speed of the plane in the frame of the centre? (b) One lap takes $2\pi R/v$, with $R = \qty{6378}{km}$. How much does the flown clock gain on the clock on the ground in one lap?
+:::
+
+::: exercise exr:twn-station {level=2 kind=estimation}
+The International Space Station circles the Earth at about \qty{7.66}{km/s}, \qty{400}{km} up. Gravity makes its clocks gain $4.1 \times 10^{-11}$ of each second on the clocks on the ground (Chapter 12). Leave out the motion of the ground. (a) Find the loss of each second by the speed. (b) An astronaut stays on the station for six months, \qty{1.58e7}{s}. By how much is the astronaut younger than a twin on the ground at the return?
+:::
+
+::: exercise exr:twn-pilot {level=1 kind=context}
+A pilot flies 900 hours a year for 30 years, at \qty{250}{m/s} and \qty{11}{km} up. The flights go east and west alike, so the terms that come from the turning of the Earth cancel on average. (a) Find the rate at which the pilot's clock falls behind by the speed, and the rate at which it runs ahead by the height. (b) After the 30 years, is the pilot older or younger than a twin who stayed on the ground, and by how much?
+:::
+
+## The lab
+
+::: exercise exr:twn-lab-floor {level=1 kind=estimation}
+You ride a bicycle round a flat loop at \qty{5.0}{m/s} for an hour and come home. Your twin spends the hour in a flat \qty{6.0}{m} above the street. (a) How much does your clock lose by your speed? (b) How much does the clock of your twin gain by its height, against a clock in the street? (c) Whose clock is ahead at the end, and by how much?
+:::
+
+::: exercise exr:twn-lab-noise {level=2 kind=estimation}
+The speeds in the log of @lab:twn-trip scatter about the true speed $v_0$ by errors $e$ that are random from row to row, with a mean of zero and a spread $\sigma = \qty{0.3}{m/s}$. (a) Show that the mean of $v^2$ over many rows is $v_0^2 + \sigma^2$. (b) For a walk at \qty{1.4}{m/s}, by what fraction does the scatter raise the lag from the speed? (c) The heights scatter by \qty{5}{m} at random from row to row. Why does this matter less for the gain from the height than an error of \qty{5}{m} in the height of the door?
+:::

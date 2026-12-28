@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/summary.md
-source_hash: "9eab9a03"
+source_hash: "b01130b2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ reviewed_by: ""
 - Tiết diện tán xạ vi phân là $\mathrm{d}\sigma/\mathrm{d}\Omega = (b/\sin\Theta)\,|\mathrm{d}b/\mathrm{d}\Theta|$. Một lá có $nt$ tâm trên mỗi đơn vị diện tích gửi phần $nt\,(\mathrm{d}\sigma/\mathrm{d}\Omega)\,\Delta\Omega$ của chùm vào một máy đếm có góc khối $\Delta\Omega$.
 - Một quả cầu cứng gửi chùm đều về mọi hướng, $\mathrm{d}\sigma/\mathrm{d}\Omega = a^2/4$, và tiết diện tán xạ toàn phần của nó là $\pi a^2$. Hai điện tích cho công thức Rutherford $\mathrm{d}\sigma/\mathrm{d}\Omega = (d/4)^2/\sin^4(\Theta/2)$.
 - Với các hạt alpha tới vàng, công thức cho \qty{2.27}{b/sr} tại $90^\circ$. Một lá vàng dày \qty{0.40}{\micro m} làm lệch quá $90^\circ$ một hạt alpha trong $59\,000$ hạt.
-- Tiết diện tán xạ Rutherford toàn phần không có giới hạn, vì hạt nào cũng bị lệch một chút. Sự chắn của các electron, với $a_\mathrm{s} = \qty{0.011}{nm}$ cho vàng, làm nó thay đổi chưa tới nửa phần trăm trên $10^\circ$ và làm phần bị lệch quá $0{,}01^\circ$ nhỏ đi 36 lần.
+- Tiết diện tán xạ Rutherford toàn phần không có giới hạn, vì hạt nào cũng bị lệch một chút. Sự chắn của các electron, với $a_\mathrm{s} = \qty{0.011}{nm}$ cho vàng, làm tiết diện tán xạ vi phân thay đổi chưa tới nửa phần trăm ở trên $10^\circ$ và làm phần bị lệch quá $0{,}01^\circ$ nhỏ đi 36 lần.
 - Một hệ số tỉ lệ khớp với các số đếm vàng của Geiger và Marsden từ $45^\circ$ đến $150^\circ$: $A = 29{,}5 \pm 0{,}5$ mỗi phút, với độ tản 4,3 phần trăm. Dưới $45^\circ$ các số đếm nằm trên đường cong 19 đến 34 phần trăm, ở đó bề rộng của chùm hẹp hạt alpha có ảnh hưởng.
 - Các hệ số tỉ lệ của bạc và vàng cho $Z_\mathrm{Ag}/Z_\mathrm{Au} = 0{,}571 \pm 0{,}007$, so với $47/79 = 0{,}595$. Các hạt alpha bị lệch $150^\circ$ đã tới \qty{30.7}{fm}, nên hạt nhân vàng nhỏ hơn khoảng \qty{30}{fm}.
 - Trong phòng thí nghiệm, chuyển động tương đối có $E = m_2K/(m_1 + m_2)$, và hạt của chùm rời đi theo $\tan\theta_1 = \sin\Theta/(\cos\Theta + m_1/m_2)$. Với vàng, hai góc khác nhau nhiều nhất $1{,}2^\circ$. Với hiđrô, một hạt alpha không bao giờ vượt quá $14{,}6^\circ$.

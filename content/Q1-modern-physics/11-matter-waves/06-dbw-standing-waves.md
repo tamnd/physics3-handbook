@@ -49,7 +49,7 @@ The wave on a circle gives the right levels, but it is not how the electron is. 
 
 First, the ground state of hydrogen has no orbital angular momentum, $L = 0$, not $\hbar$. In Chapter 10 a beam of hydrogen atoms in the ground state split into two in a field gradient, by the spin and nothing else [@phipps1927]. An orbit with $L = \hbar$ would have split it into three, even without the spin (@sec:stg-spin).
 
-Second, quantum mechanics gives the size of the angular momentum as $\sqrt{l(l+1)}\,\hbar$, with $l = 0, 1, \ldots, n - 1$, not $n\hbar$. Chapter 13 derives it.
+Second, quantum mechanics gives the size of the angular momentum as $\sqrt{l(l+1)}\,\hbar$, with $l = 0, 1, \ldots, n - 1$, not $n\hbar$. Q2 derives it.
 
 Third, the electron has no orbit. Its wave fills a volume around the nucleus, and Born's rule gives the chance of finding it at each place (@eq:dbw-born). @fig:dbw-radial shows the probability of finding the electron at the distance $r$, for the states with $l = n - 1$. Each curve peaks at $r = n^2a_0$, the radius of Bohr's orbit, but it is spread over a wide range of radii.
 
@@ -57,7 +57,7 @@ Third, the electron has no orbit. Its wave fills a volume around the nucleus, an
 The probability density in $r$ of the states 1s, 2p and 3d of hydrogen, with $\mathrm{d}P/\mathrm{d}r \propto r^{2n}e^{-2r/(na_0)}$. Each peaks at the radius $n^2a_0$ of Bohr's orbit (dashed), but the electron is found over a wide range of distances.
 :::
 
-Fourth, the wave is not a wave on a line bent into a circle. It is a standing wave in three dimensions, in the distance from the nucleus and in two angles. Chapter 13 finds these waves from Schrödinger's equation.
+Fourth, the wave is not a wave on a line bent into a circle. It is a standing wave in three dimensions, in the distance from the nucleus and in two angles. Chapter 13 checks the simplest of them with Schrödinger's equation, and Q2 finds them all.
 
 One part of de Broglie's idea survives. Around the axis of the atom the wave must come back to itself after one turn. That makes the component of the angular momentum along the axis a whole number times $\hbar$, the $L_z = m_l\hbar$ of Chapter 10. The condition of fitting a whole number of waves holds for the angle, not for the orbit.
 

@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-13-plane-wave.py in Vietnamese.
+'(a)~the wave at one instant': '(a)~sóng tại một thời điểm'
+'(b)~the value at one place': '(b)~giá trị tại một chỗ'
+'Two panels. Panel a: a graph against the position, from 0 to 2 wavelengths. A solid cosine wave labelled real part and a dashed wave labelled imaginary part, shifted by a quarter of a wavelength, both between minus A and A. A flat line at A is labelled absolute value of Psi. Panel b: a complex plane with a real axis across and an imaginary axis up, and a dashed circle of radius A. Three arrows from the centre end on the circle: one along the real axis labelled t equals 0, one turned 45 degrees clockwise labelled T over 8, and one pointing straight down labelled T over 4.': 'Hai hình. Hình a: đồ thị theo vị trí, từ 0 đến 2 bước sóng. Một sóng côsin nét liền ghi phần thực và một sóng nét đứt ghi phần ảo, lệch nhau một phần tư bước sóng, cả hai nằm giữa trừ A và A. Một đường nằm ngang tại A ghi giá trị tuyệt đối của Psi. Hình b: mặt phẳng phức với trục thực nằm ngang và trục ảo hướng lên, cùng một đường tròn nét đứt bán kính A. Ba mũi tên từ tâm kết thúc trên đường tròn: một mũi dọc theo trục thực ghi t bằng 0, một mũi quay 45 độ theo chiều kim đồng hồ ghi T chia 8, và một mũi chỉ thẳng xuống ghi T chia 4.'
+'imaginary part': 'phần ảo'
+'real part': 'phần thực'

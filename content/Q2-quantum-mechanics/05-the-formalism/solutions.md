@@ -28,6 +28,36 @@ title: Solutions
 3. Only the second one. Mirror the first table at its diagonal and put the stars: its $i$ becomes $-i$. In the third one, 2 and 3 stand at places that must be equal.
 :::
 
+::: answer chk:brk-measurement
+1. It is $\lvert\mathrm{H}\rangle$, whatever it was before. A crystal at $45°$ gives $+1$ or $-1$ with equal chances.
+2. The detector is silent with the probability $0.36 + 0.2304 = 0.590$. The part in the plane is $(0.60, 0.48, 0)$ with the length 0.768, so the new state is $(0.781, 0.625, 0)$.
+3. Only that it was not $\lvert\mathrm{V}\rangle$. Every other state can give $+1$. One result excludes one state and nothing more.
+:::
+
+::: answer chk:brk-basis
+1. The rows are $\frac12(1, -i)$ and $\frac12(i, 1)$. Mirrored and starred it is the same. The first entry of the square is $\frac14(1 + (-i)(i)) = \frac12$, and the others work in the same way.
+2. The values of $\hat{A}^3$ are 0 and 8, with the same states. So $\hat{A}^3 = 4\hat{A}$.
+3. $d\mathcal{E} = \qty{9.2}{\micro eV}$, and $\sqrt{49.4^2 + 9.2^2} - 49.4 = 0.85$. The level goes up by $\qty{0.85}{\micro eV}$, less than one percent of $\Delta$. The field is still weak.
+:::
+
+::: answer chk:brk-continuous
+1. The value of $x^2$ at zero, which is 0. And $\cos\pi = -1$.
+2. The square times a length is a probability, so $\langle x\vert\psi\rangle$ has the unit $\unit{m^{-1/2}}$. In the same way $\langle p\vert\psi\rangle$ has the unit $(\unit{kg.m/s})^{-1/2}$. A photon has a chance for each direction, but a point on a line has none. Only a piece of the line has a chance.
+3. Prepare many equal boxes, take the walls away at once and measure the momentum. The results nearest to zero are the most frequent ones, and any value between can come.
+:::
+
+::: answer chk:brk-time
+1. $\cos^2$ is 0.75 at the angle $\pi/6$. So $\pi t/(2t_\mathrm{over}) = \pi/6$, and $t = t_\mathrm{over}/3 = \qty{7.0}{ps}$.
+2. Its phase has turned many times. Nothing that you can measure has changed: it still has the lower energy, and the nitrogen atom is above or below with equal chances.
+3. No. Each part of $\lvert45°\rangle$ is copied by itself, so a sum of "both H" and "both V" comes out. Two photons in the state $\lvert45°\rangle$ would also contain "one H and one V". Chapter 10 comes back to such pairs.
+:::
+
+::: answer chk:brk-lab
+1. The plastic takes away some light even when the arrows are parallel. With three films in both readings this loss cancels in the ratio.
+2. None. Only the angles between the films count, and they stay the same.
+3. Behind the disc the light has the direction $45°$. The upper film of the pair passes a half and leaves the direction $0°$, and the crossed film below stops all of it. The share is zero.
+:::
+
 ## Films in a row
 
 ::: answer exr:brk-stack
@@ -224,4 +254,153 @@ Read from the right to the left, this is @eq:brk-hermitian-bracket for $\hat{p}$
 (c) $\hat{p}\,e^{ikx} = \hbar k\,e^{ikx}$ and $\frac{\mathrm{d}}{\mathrm{d}x}e^{ikx} = ik\,e^{ikx}$. The first eigenvalue is real and can be a result. The second one is imaginary.
 
 (d) The integration by parts brings one minus sign. The star turns $i$ into $-i$ and brings another one. The two cancel. This is why there is an $i$ in the momentum operator.
+:::
+
+## Measurements
+
+::: answer exr:brk-tree-count
+(a) About $+36°$ or $-36°$. (b) About $30°$. (c) About 88 up and 265 down, and the shown counts fit. (d) About $+36°$. (e) The first crystal has left no photon in its old state.
+:::
+
+::: solution exr:brk-tree-count
+(a) $\cos^2\alpha = 0.647$, so $\alpha = \pm36.5°$. The crystal cannot tell the sign.
+
+(b) The 647 photons in the upper beam have the direction $0°$ now. Of them 481 go up again, $481/647 = 0.743 = \cos^2\varphi$, and $\varphi = 30.4°$.
+
+(c) The 353 photons in the lower beam have the direction $90°$. The part $\sin^2 30° = \frac14$ goes up, 88 photons, and 265 go down. The spread is $\sqrt{353 \times 0.25 \times 0.75} = 8$, so 86 and 267 fit well.
+
+(d) Without the first crystal the angle between photon and mark counts. $\cos^2(\alpha - \varphi) = 0.981$ gives a difference of $8°$. For $\alpha = 36.5°$ and $\varphi = 30°$ it is $6.5°$, which fits. For $\alpha = -36.5°$ it would be $66.5°$, and only 160 photons would go up.
+
+(e) The photons were almost sure to go up. The question about $0°$ has replaced their state by $\lvert\mathrm{H}\rangle$ or $\lvert\mathrm{V}\rangle$, and neither of them is close to $30°$. The number 567 is close to the mean of 981 and 160: the sign of the direction is lost.
+:::
+
+::: answer exr:brk-shared-value
+(a) It exchanges $\lvert1\rangle$ and $\lvert2\rangle$ and keeps $\lvert3\rangle$. (b) $(1, -1, 0)/\sqrt2$ for $-1$, and $(1, 1, 0)/\sqrt2$ and $(0, 0, 1)$ for $+1$. (c) The rows are $(\frac12, \frac12, 0)$, $(\frac12, \frac12, 0)$ and $(0, 0, 1)$. (d) 0.82, and then $(0.331, 0.331, 0.883)$. (e) 0.64.
+:::
+
+::: solution exr:brk-shared-value
+(a) The columns of the matrix are the answers: $\lvert2\rangle$, $\lvert1\rangle$ and $\lvert3\rangle$. (b) A sum of $\lvert1\rangle$ and $\lvert2\rangle$ with equal amplitudes is not changed by an exchange, and a difference gets the factor $-1$. The third cell stays as it is. (c) Add the tables of the two projections for $+1$, as in @eq:brk-plane. (d) The projection makes $(0.3, 0.3, 0.8)$ out of the state. The square of the length is $0.09 + 0.09 + 0.64 = 0.82$. Divide by $\sqrt{0.82} = 0.906$. The part in cell 3 has grown, and half of the rest has moved to cell 2. (e) $0.82 - 0.18 = 0.64$. The matrix makes $(0, 0.6, 0.8)$ out of the state, and the bracket with $(0.6, 0, 0.8)$ is 0.64.
+:::
+
+::: hint exr:brk-zeno
+After each answer "above" the molecule starts again from $\lvert\mathrm{a}\rangle$. How far does it get in the time $t_\mathrm{over}/N$?
+:::
+
+::: answer exr:brk-zeno
+(a) $\frac14$. (b) $\bigl[\cos^2(\pi/2N)\bigr]^N$. (c) 0.78. (d) It goes to 1, and the molecule hardly moves. (e) The row that leads light to $90°$ in $N$ equal steps.
+:::
+
+::: solution exr:brk-zeno
+(a) After half of the time the probability for "above" is $\cos^2 45° = \frac12$. This answer puts the molecule back into $\lvert\mathrm{a}\rangle$. The second half gives $\frac12$ again, and together it is $\frac14$. Without the look in the middle it would be 0.
+
+(b) In the time $t_\mathrm{over}/N$ the angle in @eq:brk-above is $\pi/(2N)$. The $N$ steps are alike and independent.
+
+(c) $\cos^2 9° = 0.9755$, and $0.9755^{10} = 0.780$.
+
+(d) For a small angle $\cos^2 x \approx 1 - x^2$. So the probability to lose the molecule is about $N\pi^2/(4N^2) = \pi^2/(4N)$, and it goes to zero. The reason is the start of the motion: the probability for "below" grows with the square of the time. $N$ short pieces lose less than one long piece. In 1990 a group in Colorado saw this with ions that short radio pulses drove from one level to another [@itano1990].
+
+(e) The row of films in @ex:brk-row gives $\cos^2(90°/N)$ for each step. There the state is led along by the questions, and here it is held back by them. In both cases the state and the question move apart by the angle $90°/N$ between two looks.
+:::
+
+## A change of basis
+
+::: answer exr:brk-projections
+(a) 2 and $-3$. (b) $(2, 1)/\sqrt5$ and $(1, -2)/\sqrt5$. (c) See the solution. (d) The square has the rows $(5, -2)$ and $(-2, 8)$, and the inverse has $(\frac13, \frac13)$ and $(\frac13, -\frac16)$. (e) The product is 1.
+:::
+
+::: solution exr:brk-projections
+(a) $(1 - \lambda)(-2 - \lambda) - 4 = \lambda^2 + \lambda - 6 = 0$. (b) For 2 the first line says $-a + 2b = 0$. For $-3$ it says $4a + 2b = 0$. (c) The projections are
+$$ \hat{P}_1 = \tfrac15\begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix} , \qquad \hat{P}_2 = \tfrac15\begin{pmatrix} 1 & -2 \\ -2 & 4 \end{pmatrix} , \qquad \hat{A} = 2\hat{P}_1 - 3\hat{P}_2 . $$
+(d) By @eq:brk-function the square is $4\hat{P}_1 + 9\hat{P}_2$, and the inverse is $\frac12\hat{P}_1 - \frac13\hat{P}_2$. Its first entry is $\frac15\bigl(2 - \frac13\bigr) = \frac13$. (e) The first row of the matrix with the first column of the inverse gives $\frac13 + \frac23 = 1$. With the second column it gives $\frac13 - \frac13 = 0$. The second row gives $\frac23 - \frac23 = 0$ and $\frac23 + \frac13 = 1$.
+:::
+
+::: answer exr:brk-circular-basis
+(a) The rows are $(1, -i)/\sqrt2$ and $(1, i)/\sqrt2$. (b) See the solution. (c) They get the factors $e^{-i\beta}$ and $e^{i\beta}$. (d) See the solution. (e) The diagonal of the table is zero.
+:::
+
+::: solution exr:brk-circular-basis
+(a) Each row is the bra of a new state. The columns of $\hat{U}^\dagger$ are the stars of these rows, $(1, i)/\sqrt2$ and $(1, -i)/\sqrt2$. They have the length 1 and are orthogonal, and so are the two columns of $\hat{U}$. This is what $\hat{U}^\dagger\hat{U} = 1$ says.
+
+(b) The first component is $(\cos\alpha - i\sin\alpha)/\sqrt2 = e^{-i\alpha}/\sqrt2$. The second one has a plus.
+
+(c) $\alpha$ becomes $\alpha + \beta$. So a turn only gives phases to the circular states, with opposite signs. For a single circular state this phase is common to everything, and the state is not changed at all. That is as it should be, for a circle looks the same when you turn it.
+
+(d) Let the operator act on $\lvert\mathrm{C}_-\rangle$. With @eq:brk-crystal the components are $\bigl(\cos2\theta - i\sin2\theta,\ \sin2\theta + i\cos2\theta\bigr)/\sqrt2 = e^{-2i\theta}(1, i)/\sqrt2$. This is $e^{-2i\theta}\lvert\mathrm{C}_+\rangle$, the second column. In the same way $\lvert\mathrm{C}_+\rangle$ becomes $e^{2i\theta}\lvert\mathrm{C}_-\rangle$.
+
+(e) The mean value for $\lvert\mathrm{C}_+\rangle$ is the entry at the upper left, and this is 0. A circular photon has no direction, so no angle of the crystal is better than another.
+:::
+
+::: answer exr:brk-field-line
+(a) $\qty{41}{\micro eV}$. (b) $\qty{50}{ps}$. (c) $\qty{3.0e-30}{C.m}$. (d) $\qty{1.1}{MV/m}$. (e) 0.97.
+:::
+
+::: solution exr:brk-field-line
+(a) Without a field the line is at $\qty{10}{GHz}$, and $\Delta = hf = \qty{6.63e-24}{J} = \qty{41}{\micro eV}$.
+
+(b) $t_\mathrm{over} = h/(2\Delta) = 1/(2f) = \qty{50}{ps}$.
+
+(c) By @eq:brk-ammonia-field the distance of the levels is $\sqrt{\Delta^2 + (2d\mathcal{E})^2}$. At $\qty{3.0}{MV/m}$ the frequency is $\qty{29}{GHz}$. So $2d\mathcal{E}/h = \sqrt{29^2 - 10^2} = \qty{27.2}{GHz}$, and
+$$ d = \frac{\qty{6.63e-34}{J.s} \times \qty{27.2e9}{s^{-1}}}{2 \times \qty{3.0e6}{V/m}} = \qty{3.0e-30}{C.m} . $$
+
+(d) There $2d\mathcal{E} = \Delta$, so $2d\mathcal{E}/h = \qty{10}{GHz}$. This is at $3.0 \times 10/27.2 = \qty{1.1}{MV/m}$.
+
+(e) Let $w = d\mathcal{E}$ and $s = \sqrt{(\Delta/2)^2 + w^2}$. The favourable side has the energy $-w$, the other one $+w$. The lower state has the energy $-s$. For its components @eq:brk-eigen says $(-w + s)\,a = (\Delta/2)\,b$. So $b^2/a^2 = (s - w)^2/(s^2 - w^2) = (s - w)/(s + w)$, and $a^2 = \frac12(1 + w/s)$. With $w/s = 27.2/29 = 0.94$ this is 0.97.
+:::
+
+## Position and momentum
+
+::: answer exr:brk-delta
+(a) 5. (b) $\unit{m^{-1}}$. (c) $\frac12 f(0)$. (d) A step from 0 to 1 at $x = 0$.
+:::
+
+::: solution exr:brk-delta
+(a) The value of $x^2 + 1$ at $x = 2$. (b) The integral over $\mathrm{d}x$ is a pure number. (c) The box $\delta(2x)$ has the height $1/h$ where $2x$ lies between $-h/2$ and $h/2$. In $x$ this piece has the length $h/2$, so the area is only $\frac12$. (d) Left of zero nothing has been added, and right of it the whole area 1. The slope of a step is zero everywhere but at the step. So $\delta$ is the derivative of a step.
+:::
+
+::: answer exr:brk-two-places
+(a) $\qty{1.0}{nm}$. (b) $\qty{0.20}{nm}$. (c) $d = 5w$. (d) In $x$ nothing changes. In $p$ the bright and the dark stripes change places. (e) One broad hump without stripes.
+:::
+
+::: solution exr:brk-two-places
+(a) The two pieces give amplitudes with the phases $\pm pd/(2\hbar)$, and the density gets the factor $\cos^2(pd/2\hbar)$. Two stripes are $h/d$ apart. In the figure five stripes take $\qty{3.3e-24}{kg.m/s}$, so one takes $\qty{6.6e-25}{kg.m/s}$ and $d = \qty{1.0}{nm}$.
+
+(b) The hump is the pattern of one piece, and it ends at $h/w$ (@ex:wfn-slit-momentum). This is at $\qty{3.3e-24}{kg.m/s}$, so $w = \qty{0.20}{nm}$.
+
+(c) The fifth stripe lies where the hump is zero: $5h/d = h/w$.
+
+(d) $|\psi|^2$ does not know the sign. In $p$ the cosine becomes a sine. A detector of places cannot tell the two states apart, but a far screen can.
+
+(e) After the measurement the state is one piece by itself. The density is the broad hump, half as high as the tops of the stripes. The area under both curves is 1. It is the two slits again, with a detector at one of them.
+:::
+
+::: hint exr:brk-shift
+Write $\psi$ as a sum of plane waves with @eq:wfn-from-momentum, and look at what happens to each one.
+:::
+
+::: answer exr:brk-shift
+(a) $e^{-ipb/\hbar}\,\lvert p\rangle$. (b) See the solution. (c) It is not Hermitian, but unitary. (d) See the solution. (e) $e^{iq\hat{x}/\hbar}$.
+:::
+
+::: solution exr:brk-shift
+(a) A function of an operator multiplies each eigenvector by the function of its value (@eq:brk-function).
+
+(b) In @eq:wfn-from-momentum each plane wave gets its factor:
+$$ \frac{1}{\sqrt{2\pi\hbar}}\int \Phi(p)\,e^{-ipb/\hbar}\,e^{ipx/\hbar}\,\mathrm{d}p = \frac{1}{\sqrt{2\pi\hbar}}\int \Phi(p)\,e^{ip(x - b)/\hbar}\,\mathrm{d}p = \psi(x - b) . $$
+The wave has moved to the right by $b$.
+
+(c) Its eigenvalues $e^{-ipb/\hbar}$ are not real, so it is no observable. Their size is 1, so it keeps all lengths and brackets. A step to the side does not change what a state is.
+
+(d) For a small $b$ the operator is $1 - i\hat{p}b/\hbar$, and $\psi(x - b) \approx \psi(x) - b\,\psi'(x)$. Compare the terms with $b$: $i\hat{p}\,\psi/\hbar = \psi'$, so $\hat{p}\,\psi = -i\hbar\,\psi'$. The momentum is the operator of small steps. In the same way @eq:brk-evolution makes the energy the operator of small steps in time.
+
+(e) Multiply $\psi$ by $e^{iqx/\hbar}$. Each plane wave with $p$ becomes the one with $p + q$.
+:::
+
+## A state in time
+
+::: answer exr:brk-hands
+(a) $\qty{2.0}{fs}$. (b) $(0.6, -0.8i)$ and $(0.6, -0.8)$. (c) 0.64 at all times. (d) 0.54 and 0.078.
+:::
+
+::: solution exr:brk-hands
+(a) $T = h/\Delta E = \qty{4.136e-15}{eV.s}/\qty{2.07}{eV} = \qty{2.0e-15}{s}$. (b) After $T/4$ the second hand has turned by a quarter of a turn, with the factor $e^{-i\pi/2} = -i$. After $T/2$ the factor is $-1$. (c) $0.8^2 = 0.64$, because a hand that turns keeps its length. (d) The bracket with the start is $0.36 + 0.64 \times (-i)$ at $T/4$, with the square $0.36^2 + 0.64^2 = 0.539$. At $T/2$ it is $0.36 - 0.64 = -0.28$, with the square 0.078.
 :::

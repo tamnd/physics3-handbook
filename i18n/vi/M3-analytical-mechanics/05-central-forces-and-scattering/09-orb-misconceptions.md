@@ -13,7 +13,7 @@ Không có vật nào nằm ở đầu mút của vectơ $\mathbf{r}$. Khối l�
 :::
 
 ::: misconception mis:orb-closed (Mọi lực xuyên tâm đều cho quỹ đạo khép kín)
-Một lực xuyên tâm giữ $\ell$ và $E$ và giữ quỹ đạo trong một mặt phẳng, nhưng nó không làm quỹ đạo khép kín. Các quỹ đạo của $F = -kr^n$ với $n = -1$ và $n = -2{,}5$ là những hình hoa thị, không phải đường cong khép kín (@fig:orb-rosettes). Theo định lí Bertrand (@sec:orb-orbit-equation), chỉ lực nghịch đảo bình phương và lò xo làm mọi quỹ đạo liên kết khép kín. Bất kì lực thêm nhỏ nào cũng làm elip quay, như độ dẹt của Trái Đất làm quỹ đạo một vệ tinh quay $7{,}2^\circ$ một ngày (@ex:orb-j2, @sec:orb-precession).
+Một lực xuyên tâm giữ $\ell$ và $E$ và giữ quỹ đạo trong một mặt phẳng, nhưng nó không làm quỹ đạo khép kín. Các quỹ đạo của $F = -kr^n$ với $n = -1$ và $n = -2{,}5$ là những hình hoa hồng, không phải đường cong khép kín (@fig:orb-rosettes). Theo định lí Bertrand (@sec:orb-orbit-equation), chỉ lực nghịch đảo bình phương và lò xo làm mọi quỹ đạo liên kết khép kín. Bất kì lực thêm nhỏ nào cũng làm elip quay, như độ dẹt của Trái Đất làm quỹ đạo một vệ tinh quay $7{,}2^\circ$ một ngày (@ex:orb-j2, @sec:orb-precession).
 :::
 
 ::: misconception mis:orb-mercury (Điểm cận nhật của Sao Thủy dịch chuyển chỉ vì thuyết tương đối rộng)

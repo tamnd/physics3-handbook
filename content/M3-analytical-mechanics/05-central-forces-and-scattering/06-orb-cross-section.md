@@ -68,13 +68,13 @@ In matter the nucleus is not bare. Its electrons surround it, and far out the at
 
 $$ U = \frac{k}{r}\,e^{-r/a_\mathrm{s}} . $$ {#eq:orb-screened}
 
-For gold a common choice is $a_\mathrm{s} = \qty{0.011}{nm}$, 362 times $d$. @eq:orb-deflection gives the angle for this force, and @eq:orb-dsigma its cross section, by a computer (@fig:orb-cross-section). Above $10^\circ$ the two cross sections agree to half a percent, since those alphas pass far inside the electrons. At $1^\circ$ the screened one is ten percent lower, and below $0.1^\circ$ it falls far below. The share turned beyond $0.01^\circ$ is 36 times smaller with the screening.
+For gold a common choice is $a_\mathrm{s} = \qty{0.011}{nm}$, about 360 times $d$. @eq:orb-deflection gives the angle for this force, and @eq:orb-dsigma its cross section, by a computer (@fig:orb-cross-section). Above $10^\circ$ the two cross sections agree to half a percent, since those alphas pass far inside the electrons. At $1^\circ$ the screened one is ten percent lower, and below $0.1^\circ$ it falls far below. The share turned beyond $0.01^\circ$ is 36 times smaller with the screening.
 
 ::: figure fig:orb-cross-section {fig=m3-05-cross-section width=1}
 Cross sections of \qty{7.7}{MeV} alpha particles on gold. (a) The differential cross section against the angle, both on logarithmic scales: the Rutherford formula @eq:orb-rutherford (solid) and the screened push @eq:orb-screened with $a_\mathrm{s} = \qty{0.011}{nm}$ (dashed), computed from @eq:orb-deflection. (b) The cross section for an angle larger than $\Theta_0$. The screened curve still has no limit as $\Theta_0 \to 0$, but it grows far more slowly.
 :::
 
-The screened total still has no limit, though. The exponential in @eq:orb-screened is never exactly zero, so every particle is still turned by some tiny angle. A counter cannot see angles below some smallest one, and a measured total is always the cross section beyond that angle. Quantum mechanics changes this: there, a force that falls off faster than $1/r^2$ has a finite total cross section.
+The screened total still has no limit, though. The exponential in @eq:orb-screened is never exactly zero, so every particle is still turned by some tiny angle. A counter cannot see angles below some smallest one, and a measured total is always the cross section beyond that angle. Quantum mechanics changes this: there, a force whose potential energy falls off faster than $1/r^2$ has a finite total cross section.
 
 ::: check chk:orb-cross-section
 1. Show that $\sigma(\Theta > \Theta_0) = \pi a^2\cos^2(\Theta_0/2)$ for a hard sphere, and that it is $\pi a^2$ for $\Theta_0 = 0$.

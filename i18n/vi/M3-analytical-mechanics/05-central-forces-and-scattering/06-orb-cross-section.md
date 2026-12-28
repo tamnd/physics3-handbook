@@ -1,7 +1,7 @@
 ---
 title: Tiết diện tán xạ
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/06-orb-cross-section.md
-source_hash: "a507e7cf"
+source_hash: "9628c9e1"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -72,13 +72,13 @@ Trong vật chất, hạt nhân không trần. Các electron của nó bao quanh
 
 $$ U = \frac{k}{r}\,e^{-r/a_\mathrm{s}} . $$ {#eq:orb-screened}
 
-Với vàng, một lựa chọn thường dùng là $a_\mathrm{s} = \qty{0.011}{nm}$, bằng 362 lần $d$. Tính bằng máy, @eq:orb-deflection cho góc lệch của lực này, và @eq:orb-dsigma cho tiết diện tán xạ của nó (@fig:orb-cross-section). Trên $10^\circ$, hai tiết diện tán xạ khớp nhau đến nửa phần trăm, vì các hạt alpha đó đi qua sâu bên trong lớp electron. Ở $1^\circ$, tiết diện có chắn thấp hơn mười phần trăm, và dưới $0{,}1^\circ$ nó giảm xuống thấp hơn nhiều. Tỉ lệ bị lệch quá $0{,}01^\circ$ nhỏ hơn 36 lần khi có chắn.
+Với vàng, một lựa chọn thường dùng là $a_\mathrm{s} = \qty{0.011}{nm}$, bằng khoảng 360 lần $d$. Tính bằng máy, @eq:orb-deflection cho góc lệch của lực này, và @eq:orb-dsigma cho tiết diện tán xạ của nó (@fig:orb-cross-section). Trên $10^\circ$, hai tiết diện tán xạ khớp nhau đến nửa phần trăm, vì các hạt alpha đó đi qua sâu bên trong lớp electron. Ở $1^\circ$, tiết diện có chắn thấp hơn mười phần trăm, và dưới $0{,}1^\circ$ nó giảm xuống thấp hơn nhiều. Tỉ lệ bị lệch quá $0{,}01^\circ$ nhỏ hơn 36 lần khi có chắn.
 
 ::: figure fig:orb-cross-section {fig=m3-05-cross-section width=1}
 Tiết diện tán xạ của hạt alpha \qty{7.7}{MeV} trên vàng. (a) Tiết diện tán xạ vi phân theo góc, cả hai trục theo thang logarit. Các đường là công thức Rutherford @eq:orb-rutherford (nét liền) và lực đẩy có chắn @eq:orb-screened với $a_\mathrm{s} = \qty{0.011}{nm}$ (nét đứt), tính từ @eq:orb-deflection. (b) Tiết diện tán xạ ứng với góc lớn hơn $\Theta_0$. Đường cong có chắn vẫn không có giới hạn khi $\Theta_0 \to 0$, nhưng nó tăng chậm hơn nhiều.
 :::
 
-Tuy vậy, tiết diện tán xạ toàn phần có chắn vẫn không có giới hạn. Hàm mũ trong @eq:orb-screened không bao giờ đúng bằng không, nên mọi hạt vẫn bị lệch một góc nhỏ xíu nào đó. Máy đếm không thấy được các góc dưới một góc nhỏ nhất nào đó. Vì thế một tiết diện toàn phần đo được luôn là tiết diện tán xạ ứng với các góc lớn hơn góc đó. Cơ học lượng tử thay đổi điều này: ở đó, một lực giảm nhanh hơn $1/r^2$ có tiết diện tán xạ toàn phần hữu hạn.
+Tuy vậy, tiết diện tán xạ toàn phần có chắn vẫn không có giới hạn. Hàm mũ trong @eq:orb-screened không bao giờ đúng bằng không, nên mọi hạt vẫn bị lệch một góc nhỏ xíu nào đó. Máy đếm không thấy được các góc dưới một góc nhỏ nhất nào đó. Vì thế một tiết diện toàn phần đo được luôn là tiết diện tán xạ ứng với các góc lớn hơn góc đó. Cơ học lượng tử thay đổi điều này: ở đó, một lực có thế năng giảm nhanh hơn $1/r^2$ có tiết diện tán xạ toàn phần hữu hạn.
 
 ::: check chk:orb-cross-section
 1. Chứng tỏ rằng $\sigma(\Theta > \Theta_0) = \pi a^2\cos^2(\Theta_0/2)$ với một quả cầu cứng, và nó bằng $\pi a^2$ khi $\Theta_0 = 0$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.56pt" height="144.73pt" viewBox="0 0 367.56 144.73">
 <!-- figure f4-12-mohr from figs/F4/f4-12-mohr.py, function mohrs; fig:tns-mohr -->
-<metadata id="m3-figure">{"name": "f4-12-mohr", "source": "figs/F4/f4-12-mohr.py", "function": "mohrs", "labels": ["fig:tns-mohr"], "sha256": "d538f738c70621667bf87e8a86c3826b8b9d35d2d4b62c55796599dcf6671869", "sidecar": "131fb96d44fe79dab45354d75b091282a782455a27c3237972a786d8d2921e96", "alt": "(a) A square of the surface of the bolt. Long arrows labelled 400 pull left and right on its side faces, and short arrows labelled 150 run along all four faces. A line through the middle is a cut whose normal n is 30 degrees, theta, above the axis. The traction t on the cut points right and a little up, and splits into sigma n along the normal and a short tau along the cut. (b) A circle in the plane of sigma n across and tau up, centred at 200 on the sigma axis, crossing it at minus 50 and 450. The point at 400 and 150 is the cut at theta equal to 0; the point of the cut of (a) is 60 degrees further round, below the axis, at 429.9 and minus 98.2."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-mohr", "source": "figs/F4/f4-12-mohr.py", "function": "mohrs", "labels": ["fig:tns-mohr"], "sha256": "1c17000cf518b7f3e0faddafe55331d40d461518cce219efd531b437b923f8a7", "sidecar": "85e3184cf7947da9cb93f38a28b8cf4b2c742edae363866628f834223c274484", "alt": "(a) A square of the surface of the bolt. Long arrows labelled 400 pull left and right on its side faces, and short arrows labelled 150 run along all four faces. A line through the middle is a cut whose normal n is 30 degrees, theta, above the axis. The traction t on the cut points right and a little up, and splits into sigma n along the normal and a short tau along the cut. (b) A circle in the plane of sigma n across and tau up, centred at 200 on the sigma axis, crossing it at minus 50 and 450. The point at 400 and 150 is the cut at theta equal to 0; the point of the cut of (a) is 60 degrees further round, below the axis, at 429.9 and minus 98.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -205,39 +205,41 @@
 <use xlink:href="#glyph-0-7" x="80.925" y="78.784"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="34.93" y="137.029"/>
+<use xlink:href="#glyph-3-0" x="33.812" y="137.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="37.499" y="137.029"/>
-<use xlink:href="#glyph-3-2" x="41.589" y="137.029"/>
+<use xlink:href="#glyph-3-1" x="36.38" y="137.029"/>
+<use xlink:href="#glyph-3-2" x="40.47" y="137.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="46.484" y="137.029"/>
-<use xlink:href="#glyph-3-4" x="53.555" y="137.029"/>
-<use xlink:href="#glyph-3-5" x="58.065" y="137.029"/>
+<use xlink:href="#glyph-3-3" x="45.366" y="137.029"/>
+<use xlink:href="#glyph-3-4" x="52.436" y="137.029"/>
+<use xlink:href="#glyph-3-5" x="56.946" y="137.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="63.131" y="137.029"/>
-<use xlink:href="#glyph-3-6" x="70.201" y="137.029"/>
-<use xlink:href="#glyph-3-5" x="74.291" y="137.029"/>
+<use xlink:href="#glyph-3-3" x="62.012" y="137.029"/>
+<use xlink:href="#glyph-3-6" x="69.082" y="137.029"/>
+<use xlink:href="#glyph-3-5" x="73.172" y="137.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="79.357" y="137.029"/>
-<use xlink:href="#glyph-3-8" x="83.187" y="137.029"/>
-<use xlink:href="#glyph-3-5" x="87.277" y="137.029"/>
+<use xlink:href="#glyph-3-7" x="78.238" y="137.029"/>
+<use xlink:href="#glyph-3-8" x="82.068" y="137.029"/>
+<use xlink:href="#glyph-3-5" x="86.158" y="137.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="92.343" y="137.029"/>
-<use xlink:href="#glyph-3-10" x="96.844" y="137.029"/>
-<use xlink:href="#glyph-3-1" x="101.596" y="137.029"/>
+<use xlink:href="#glyph-3-9" x="91.224" y="137.029"/>
+<use xlink:href="#glyph-3-10" x="95.725" y="137.029"/>
+<use xlink:href="#glyph-3-1" x="100.478" y="137.029"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="107.924" y="137.029"/>
-<use xlink:href="#glyph-3-10" x="112.336" y="137.029"/>
-<use xlink:href="#glyph-3-12" x="117.088" y="137.029"/>
-<use xlink:href="#glyph-3-13" x="119.451" y="137.029"/>
-<use xlink:href="#glyph-3-14" x="123.962" y="137.029"/>
-<use xlink:href="#glyph-3-15" x="128.812" y="137.029"/>
+<use xlink:href="#glyph-3-11" x="106.805" y="137.029"/>
+<use xlink:href="#glyph-3-10" x="111.217" y="137.029"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-12" x="118.207" y="137.029"/>
+<use xlink:href="#glyph-3-13" x="120.57" y="137.029"/>
+<use xlink:href="#glyph-3-14" x="125.08" y="137.029"/>
+<use xlink:href="#glyph-3-15" x="129.931" y="137.029"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 223.46 -70.08 L 337.61 -70.08 " transform="matrix(0.998, 0, 0, -0.998, -13.901, 1.387)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 321.528, 71.33)"/>
@@ -307,8 +309,8 @@
 <use xlink:href="#glyph-0-9" x="258.495" y="10.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="278.652" y="72.589"/>
-<use xlink:href="#glyph-0-5" x="282.813" y="72.589"/>
+<use xlink:href="#glyph-0-10" x="278.001" y="69.619"/>
+<use xlink:href="#glyph-0-5" x="282.163" y="69.619"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="301.089" y="40.842"/>
