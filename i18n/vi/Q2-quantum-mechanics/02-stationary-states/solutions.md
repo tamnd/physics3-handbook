@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/02-stationary-states/solutions.md
-source_hash: "71cb0f96"
+source_hash: "1fb5c7e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,30 @@ reviewed_by: ""
 1. Trạng thái số $n$ có $n - 1$ nút, nên đây là trạng thái số 5. Trạng thái thấp nhất là chẵn, và các trạng thái luân phiên chẵn lẻ, nên trạng thái số 5 cũng chẵn.
 2. Nơi $U > E$, đường cong uốn ra xa trục. Ở phía dưới trục, điều đó có nghĩa là nó uốn xuống.
 3. Bướu của nó ở bên có đáy thấp hơn. Ở đó $E - U$ lớn hơn, và đường cong uốn mạnh hơn. Phía trên phần đáy cao, trạng thái thấp nhất có ít hoặc không có động năng, và nó giảm dần như một cái đuôi.
+:::
+
+::: answer chk:sst-matrix
+1. $\psi'' = (0{,}50 - 1{,}20 + 0{,}50)/(\qty{0.1}{nm})^2 = -20$ trên mỗi nanômét vuông. Đường cong uốn xuống.
+2. $\frac{\pi^2}{3}(h/\lambda)^2 = 0{,}01$ cho $h/\lambda = 0{,}055$. Vậy $h = \qty{0.022}{nm}$, khoảng 18 điểm trên một bước sóng.
+3. Nó nằm giữa 4 và $\qty{5}{eV}$. Đếm thêm một lần nữa ở $\qty{4.5}{eV}$ sẽ thu khoảng này còn một nửa.
+:::
+
+::: answer chk:sst-double-well
+1. $h/(2\Delta) = \qty{2.1}{\micro s}$. Với một nguyên tử, đó là khoảng thời gian dài.
+2. Trạng thái chẵn không phải hạ xuống đến không ở giữa. Vì thế bước sóng của nó trong các giếng dài hơn, và động năng của nó thấp hơn.
+3. Ở tần số thấp hơn. Khối lượng lớn hơn, nên $\kappa$ lớn hơn, và độ tách nhỏ hơn.
+:::
+
+::: answer chk:sst-quantum-wells
+1. Dày hơn. Khi đó các mức của electron và của lỗ trống nằm thấp hơn, và photon có ít năng lượng hơn.
+2. Electron có khối lượng nhỏ hơn. Trong hộp, các mức tỉ lệ với $1/m$, và trong những giếng ở đây, các mức của electron vẫn cao hơn.
+3. Với vách cứng, $E_2 - E_1 = 3 \times 0{,}376/(0{,}067 \times 400^2) = \qty{1.1e-4}{eV}$. Giá trị này nhỏ hơn bề rộng của chính các vạch, nên tất cả nhoà vào nhau.
+:::
+
+::: answer chk:sst-lab
+1. Trong kiểu này không có không khí đi qua lỗ. Vậy áp suất ở hai bên vòng đệm luôn bằng nhau, và kiểu này là kiểu chẵn.
+2. Vòng đệm không còn nữa, và ta có một ống dài $\qty{600}{mm}$. Các cộng hưởng của nó là bội số của $343/1{,}2 = \qty{286}{Hz}$. Thành viên chẵn trong cặp của chúng ta là cái thứ hai, $\qty{572}{Hz}$, và thành viên lẻ là cái thứ ba, $\qty{858}{Hz}$.
+3. Sau $1/(2\,\Delta f)$, với $\Delta f = \qty{126}{Hz}$. Đó là $\qty{4.0}{ms}$.
 :::
 
 ## Trạng thái có một năng lượng
@@ -174,4 +198,110 @@ Trước hết hãy đếm số nút. Như thế đã loại được hình (b) 
 
 ::: solution exr:sst-neutron
 Một quả bóng có thể nảy cao một milimét hoặc một phần nghìn của nó, nên khe nào cũng sẽ có vài quả bóng đi qua. Khe không cho neutron nào qua là dấu hiệu của một trạng thái thấp nhất. Năng lượng của trạng thái này khoảng một phần triệu của một phần triệu electronvôn. Các năng lượng này đến từ những không điểm của một hàm mà Chương 12 sẽ giới thiệu.
+:::
+
+## Giếng nào cũng giải được bằng ma trận
+
+::: answer exr:sst-three-points
+(a) $\varepsilon = 0{,}0381/0{,}25^2 = \qty{0.610}{eV}$. (b) Nó có số 2 trên đường chéo và số $-1$ ở hai bên, ba hàng ba cột, tất cả nhân với $\varepsilon$. (c) Các hàng cho $2u - v = \lambda u$ và $-2u + 2v = \lambda v$. Vậy $(2 - \lambda)^2 = 2$ và $\lambda = 2 \mp \sqrt2$. Hai mức là 0,357 và $\qty{2.08}{eV}$. (d) $\lambda = 2$, tức là $\qty{1.22}{eV}$. (e) Chúng thấp hơn 5, 19 và 39 phần trăm.
+:::
+
+::: solution exr:sst-three-points
+@eq:sst-grid-error cho một phép kiểm tra. Trạng thái thứ nhất có $\lambda = \qty{2}{nm}$ và $h/\lambda = 1/8$, nên sai số là $\frac{\pi^2}{3}\cdot\frac{1}{64} = 5$ phần trăm. Với trạng thái thứ ba, công thức cho 46 phần trăm, còn giá trị thật là 39. Ở đó bước lưới không còn nhỏ nữa, và số hạng đầu của một chuỗi thì không đủ.
+:::
+
+::: answer exr:sst-grid-test
+(a) Các hiệu là 0,0023 và $\qty{0.0005}{eV}$. Tỉ số của chúng khoảng 4, nên sai số giảm theo $h^2$. (b) Sai số cuối bằng một phần ba hiệu cuối, tức là $\qty{0.0002}{eV}$. Vậy $E_1 = \qty{1.5912}{eV}$. (c) Tại $|x| = E_1/F = \qty{0.159}{nm}$. (d) $\left(\frac{\hbar^2F^2}{2m}\right)^{1/3} = \qty{1.56}{eV}$. (e) Năng lượng tăng theo $F^{2/3}$, và $8^{2/3} = 4$. Vậy $E_1 = \qty{6.36}{eV}$.
+:::
+
+::: solution exr:sst-grid-test
+Trong câu (b), gọi $e$ là sai số ứng với bước nhỏ nhất. Với bước gấp đôi, sai số là $4e$, nên hiệu của hai kết quả là $3e$. Trong câu (d), đơn vị chỉ đường. $\hbar^2/2m$ có đơn vị $\unit{eV.nm^2}$ và $F$ có đơn vị $\unit{eV/nm}$. Chỉ có tích $\frac{\hbar^2}{2m}F^2$ là không còn độ dài, và nó là lập phương của một năng lượng.
+
+Thế năng có một góc nhọn tại $x = 0$, vậy mà sai số vẫn giảm theo $h^2$. Một góc nhọn nằm đúng trên một điểm của lưới thì vô hại, còn một bước nhảy thì không.
+:::
+
+::: answer exr:sst-spring-steps
+(a) Các bước đều bằng $\qty{0.873}{eV}$, và mức thứ nhất nằm trên đáy nửa bước. (b) $K$ gấp bốn thì khoảng cách gấp đôi, nên nó tỉ lệ với $\sqrt K$. (c) $\hbar\omega = 2\sqrt{\frac{\hbar^2}{2m}K} = 2\sqrt{0{,}0381 \times 5}\,\unit{eV} = \qty{0.873}{eV}$, đúng bằng khoảng cách ấy. (d) Sau $h/\qty{0.873}{eV} = \qty{4.74}{fs}$, và sau mỗi bội số của nó. Mọi hiệu giữa hai mức đều là bội số của một bước. Thời gian này là $2\pi/\omega$, một dao động trọn vẹn của quả bóng.
+:::
+
+::: solution exr:sst-spring-steps
+Chương trình đã tìm ra một định luật mà không ai bảo nó. Chương 4 sẽ suy ra định luật ấy. Trong hộp, các mức tăng theo $n^2$, và mật độ của một tổng cần khoảng thời gian dài $h/E_1$ để trở lại. Với lò xo, nó trở lại sau mỗi dao động, dù bắt đầu thế nào.
+:::
+
+::: answer exr:sst-chain
+(a) Với $\sin((j+1)kh) + \sin((j-1)kh) = 2\sin(jkh)\cos kh$, ta được $E(k) = 2\varepsilon(1 - \cos kh) = 4\varepsilon\sin^2\frac{kh}{2}$. (b) $\sin((N+1)kh) = 0$ cho $k = n\pi/a$, với $n = 1$ đến $N$. Vậy $N$ điểm có $N$ trạng thái. (c) $\sin^2 y \approx y^2 - \frac{y^4}{3}$ với $y = kh/2$ cho $E \approx \varepsilon k^2h^2\left(1 - \frac{(kh)^2}{12}\right)$. (d) Gần bằng $4\varepsilon$, khi $kh$ gần bằng $\pi$. Dấu thay đổi từ mỗi điểm sang điểm kế tiếp, và nửa bước sóng dài đúng một bước lưới. (e) Nó không thể hiện được trạng thái này. Các giá trị tại những điểm của lưới giống hệt các giá trị của một sóng dài hơn.
+:::
+
+::: hint exr:sst-chain
+Với câu (a), hãy viết tổng của hai điểm bên cạnh thành một tích. Với câu (b), hãy xem điều gì xảy ra khi $n$ vượt quá $N + 1$. Khi đó hàm sin cho lại các giá trị cũ, có thể đổi dấu.
+:::
+
+## Hai giếng cạnh nhau
+
+::: answer exr:sst-read-split
+(a) Khoảng 150 và $\qty{7.3}{meV}$. (b) $\kappa = \ln(150/7{,}3)/\qty{0.3}{nm} = \qty{10}{nm^{-1}}$. (c) $\kappa = \sqrt{(5 - 1{,}11)/0{,}0381}\,\unit{nm^{-1}} = \qty{10.1}{nm^{-1}}$. Hai giá trị khớp nhau. (d) Thêm một bước $\qty{0.1}{nm}$ nghĩa là chia cho $e^{1{,}01} = 2{,}75$, nên $\Delta \approx \qty{2.7}{meV}$. (e) $h/(2\Delta) = \qty{0.77}{ps}$.
+:::
+
+::: solution exr:sst-read-split
+Hai chấm là đủ để tìm độ dốc, nhưng hãy lấy hai chấm ở xa nhau. Nếu mỗi giá trị đọc sai 3 phần trăm, lôgarit thay đổi khoảng 0,04, còn lôgarit giữa hai chấm ngoài cùng là 3,0. Vậy $\kappa$ được biết chính xác đến khoảng 1 phần trăm. Giữa hai chấm cạnh nhau, cùng sai số đọc ấy sẽ cho 4 phần trăm.
+:::
+
+::: answer exr:sst-nd3
+(a) $\Delta = hf = \qty{6.6}{\micro eV}$. (b) $1/(2f) = \qty{0.31}{ns}$. (c) Các nguyên tử nặng hơn làm khối lượng chuyển động lớn hơn. $\kappa$ tăng theo $\sqrt m$, nên các đuôi trong rào ngắn hơn. Độ tách chứa $\kappa$ trong số mũ, nên nó giảm 15 lần.
+:::
+
+::: solution exr:sst-nd3
+Thời gian để sang bên kia dài hơn 15 lần so với amoniac thường. Tính chất hoá học của hai chất khí gần như giống nhau, và nhìn hình dạng phân tử thì không ai phân biệt được chúng. Chính hàm mũ làm nên chỗ khác nhau.
+:::
+
+::: answer exr:sst-warm
+(a) $k_\mathrm{B}T = \qty{25.9}{meV}$, gấp 262 lần độ tách $\qty{98.7}{\micro eV}$. (b) $e^{-1/262} = 0{,}9962$, nên khoảng 996. (c) Trong 1996 phân tử, chỉ có phần chênh lệch 4 phân tử là đáng kể, tức là 0,2 phần trăm. Tác dụng của tất cả các phân tử còn lại bù trừ nhau. (d) Nó kéo xuống nhiều phân tử hơn số nó nâng lên. Mỗi phân tử bị kéo xuống góp năng lượng của mình cho sóng, nên sóng mạnh lên.
+:::
+
+::: solution exr:sst-warm
+Năm 1954, James Gordon, Herbert Zeiger và Charles Townes làm đúng điều ở câu (d). Họ cho một chùm amoniac đi qua những điện trường chỉ để phần lớn các phân tử ở trạng thái trên lọt vào một hộp kim loại [@gordon1954]. Chiếc hộp phát ra một sóng đều đặn $\qty{23.87}{GHz}$. Đó là maser đầu tiên, và laser ra đời từ cùng một ý tưởng.
+:::
+
+::: answer exr:sst-three-wells
+(a) $(1, 1)$ cho $E_1 - \Delta/2$, và $(1, -1)$ cho $E_1 + \Delta/2$. (b) $E_1$ nằm trên đường chéo, $-\Delta/2$ ở hai bên, và 0 ở hai góc, vì hai giếng ngoài không chạm nhau. (c) $(1, 0, -1)$ có mức $E_1$. Các trạng thái $(1, \pm\sqrt2, 1)$ có mức $E_1 \mp \Delta/\sqrt2$. (d) Với $\Delta = \qty{0.0329}{eV}$, mô hình cho các bước $\qty{0.0233}{eV}$. Chương trình cho 0,0231 và $\qty{0.0234}{eV}$. (e) Chúng tạo thành một dải dày đặc giữa $E_1 - \Delta$ và $E_1 + \Delta$.
+:::
+
+::: hint exr:sst-three-wells
+Hãy thử trạng thái lẻ trước. Nó có $v = 0$. Với câu (e), hãy so sánh ma trận của bạn với @eq:sst-four, và dùng kết quả của @exr:sst-chain.
+:::
+
+## Những cái giếng làm bằng tinh thể
+
+::: answer exr:sst-layer
+(a) $hf = 1240/780 = \qty{1.59}{eV}$, và lớp dày $\qty{6}{nm}$. (b) Ở gần $\qty{6}{nm}$, đường cong giảm khoảng $\qty{13}{meV}$ trên mỗi nanômét. Một mặt phẳng nguyên tử làm năng lượng thay đổi $\qty{4}{meV}$, và bước sóng dài thêm khoảng $\qty{2}{nm}$. (c) Không. $1240/850 = \qty{1.46}{eV}$ nhỏ hơn $\qty{1.519}{eV}$ mà một tinh thể dày cần đến. Cái giếng chỉ có thể cộng thêm năng lượng.
+:::
+
+::: solution exr:sst-layer
+Ở nhiệt độ phòng, năng lượng để bứt electron ra trong GaAs nhỏ hơn, bằng $\qty{1.42}{eV}$. Khi đó cùng những lớp ấy cho ánh sáng có bước sóng dài hơn, và $\qty{850}{nm}$ trở thành có thể. Cả đường cong hạ xuống cùng một lúc, vì các mức trong giếng gần như không đổi.
+:::
+
+::: answer exr:sst-one-level
+(a) Một trạng thái nghĩa là $z_0 < \pi/2$. Vậy $L < \pi\sqrt{\frac{\hbar^2}{2mU_0}} = \pi\sqrt{\frac{0{,}0381}{0{,}067 \times 0{,}155}}\,\unit{nm} = \qty{6.0}{nm}$. (b) Với lỗ trống, $z_0 = 2{,}92$, và @eq:sst-count cho $N = 1 + 1 = 2$. (c) Một vạch mạnh, với $n = 1$ ở cả hai bên. Mức thứ hai của lỗ trống không có bạn cùng số. (d) Một giếng một chiều có hai vách bằng nhau luôn giữ một trạng thái liên kết, dù nó hẹp đến đâu (@eq:sst-shallow).
+:::
+
+::: solution exr:sst-one-level
+Lỗ trống nặng hơn, nên ở cùng một năng lượng bước sóng của nó ngắn hơn, và nhiều nửa bước sóng hơn vừa vào lớp. Giếng của nó nông hơn, và điều này tác dụng theo chiều ngược lại. Tích $mU_0$ quyết định: 0,0104 với electron và 0,0361 với lỗ trống, tính theo $m_\mathrm{e}$ và eV.
+:::
+
+::: answer exr:sst-grain
+(a) $C = 3 \times 0{,}376 \times \left(\frac{1}{0{,}13} + \frac{1}{0{,}45}\right)\,\unit{eV.nm^2} = \qty{11.2}{eV.nm^2}$. (b) Đỏ: $1240/620 = \qty{2.00}{eV}$ để lại $\qty{0.26}{eV}$, nên $L = \qty{6.6}{nm}$. Xanh lam: $\qty{2.58}{eV}$ để lại $\qty{0.84}{eV}$, nên $L = \qty{3.6}{nm}$. (c) Phần $C/L^2$ thay đổi 10 phần trăm, tức là $\qty{0.084}{eV}$. Đó là 3,3 phần trăm năng lượng của photon, hay $\qty{16}{nm}$. (d) Nhỏ hơn. Khi có đuôi, các mức nằm thấp hơn, và một hạt nhỏ hơn đưa chúng lên trở lại.
+:::
+
+::: solution exr:sst-grain
+Lực hút giữa electron và lỗ trống cũng làm năng lượng giảm, nên nó cũng đòi hỏi hạt nhỏ hơn. Câu (c) cho thấy vì sao nhà sản xuất tốn nhiều công đến thế để làm các hạt đều nhau. Màu của một mẻ chỉ tinh khiết khi cỡ các hạt đều nhau.
+:::
+
+## Thực hành: hai ống dùng chung một âm thanh
+
+::: answer exr:sst-find-hole
+(a) Đỉnh dưới. Kiểu phân bố áp suất của nó là chẵn, và không có không khí đi qua lỗ. Nó kiểm tra độ dài: $343/(2 \times 0{,}250) = \qty{686}{Hz}$. (b) $k = 2\pi \times 853/343 = \qty{15.6}{m^{-1}}$ và $kL = 3{,}91$. (c) $\tan 3{,}91 = 0{,}96$ và $S = \qty{1.04e-3}{m^2}$. Vậy $A/l = \tfrac12kS\tan kL = \qty{7.8}{mm}$. (d) Bốn vòng đệm cho 5,1; 6,4; 7,8 và $\qty{9.4}{mm}$. Đó là lỗ $\qty{8}{mm}$.
+:::
+
+::: solution exr:sst-find-hole
+Với lỗ $\qty{8}{mm}$: $r = \qty{4}{mm}$, nên $l = 1{,}5 + 6{,}8 \times (1 - 0{,}275) = \qty{6.4}{mm}$. Diện tích là $A = \qty{50.3}{mm^2}$, và $A/l = \qty{7.8}{mm}$. Bạn vừa đo một cái lỗ mà bạn không nhìn thấy, chỉ nhờ âm thanh ở bên ngoài. Cũng theo cách ấy, người ta đọc được cái rào của một giếng đôi từ độ tách của các mức.
 :::
