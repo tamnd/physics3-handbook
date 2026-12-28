@@ -1,5 +1,5 @@
 title: Likelihood
-budget: 26  # the plan, docs/plan/volumes/F6.md; the last PR of the chapter sets the draft count, rounded up to even (#390)
+budget: 38  # the draft count of the whole chapter, 38 pages, rounded up to even (#390)
 concepts: [likelihood-function, maximum-likelihood-estimate, score, unbinned-likelihood, likelihood-interval,
   pull-distribution]
 figures: [f6-02-opening, f6-02-poisson-12, f6-02-three-times, f6-02-mass-likelihood, f6-02-newton, f6-02-chi2-bias,

@@ -113,14 +113,15 @@ ALT = ("Two histograms. (a) The fitted peak position of 10000 simulated experime
 
 @figure("f6-02-pulls", size=(FULL, 2.1), panels=2, share=False, alt=ALT)
 def pulls(a, b):
-    f = ph.Frame(a, (LO, HI), (0, 4), box=(0, 0, 2.0, 1.7))
+    f = ph.Frame(a, (LO, HI), (0, 4), box=(0, 0, 2.3, 1.7))
     f.axes("\\hat M", "", "GeV", "", xticks=[110, 120, 130, 140, 150], yticks=[], grid=False, over=0.1)
     logticks(a, f, (1, 10, 100, 1000, 10000), "y")
     for i, k in enumerate(H28):
         logbar(a, f, LO + i, LO + i + 1, k, 0, color="ink", k=0.8)
     a.caption = "28 events"
-    g = ph.Frame(b, (-4, 4), (0, 460), box=(0, 0, 2.0, 1.7))
-    g.axes("\\text{pull}", "", "", "", xticks=[-4, -2, 0, 2, 4], yticks=[0, 200, 400], grid=False, over=0.1)
+    g = ph.Frame(b, (-4, 4), (0, 460), box=(0, 0, 2.3, 1.7))
+    g.axes("", "", "", "", xticks=[-4, -2, 0, 2, 4], yticks=[0, 200, 400], grid=False, over=0.1)
+    b.label(g(0, 0), "\\text{pull}", pos="below", gap=13)   # under the numbers: the Vietnamese name is long
     for i, k in enumerate(H112):
         hbar(b, g, -4 + 0.5 * i, -3.5 + 0.5 * i, k)
     g.curve(lambda x: 2000 * 0.5 * math.exp(-x * x / 2) / math.sqrt(2 * math.pi), -4, 4, color="accent")
