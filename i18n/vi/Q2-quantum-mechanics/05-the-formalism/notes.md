@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/05-the-formalism/notes.md
-source_hash: "b3ea00f2"
+source_hash: "da74ed5e"
 translator: agent
 reviewed_by: ""
 ---

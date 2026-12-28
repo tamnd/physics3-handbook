@@ -95,3 +95,63 @@ Someone offers you an instrument with the matrix with the rows $(0, 2)$ and $(\f
 ::: exercise exr:brk-momentum (Is the momentum allowed?) {level=3 kind=derivation}
 For wave functions the bracket with an operator is $\int\phi^*\,\hat{A}\,\psi\,\mathrm{d}x$. (a) Show with an integration by parts that $\hat{p} = -i\hbar\,\mathrm{d}/\mathrm{d}x$ obeys @eq:brk-hermitian-bracket, if $\phi$ and $\psi$ are zero far out. (b) Show that the derivative $\mathrm{d}/\mathrm{d}x$ without the factor does not obey it. (c) Let both operators act on $e^{ikx}$, and find the two eigenvalues. How do they fit to (a) and (b)? (d) What does the $i$ in $\hat{p}$ do?
 :::
+
+## Measurements
+
+::: exercise exr:brk-tree-count (Two questions, one direction) {level=2 kind=data}
+A source sends 1000 photons with the same unknown direction to a crystal at $0°$. Behind each of its exits stands another crystal, and both of these have the same unknown angle, between $0°$ and $90°$. @fig:brk-ex-tree shows the counts. (a) Which directions can the photons of the source have? (b) Find the angle of the later crystals. (c) Which counts do you expect in the lower branch? Do the shown ones fit? (d) Now the first crystal is taken away. Of 1000 new photons the crystal behind it sends 981 up. Which direction do the photons have? (e) With the first crystal in its place, 567 photons end in an upper exit. Explain without a formula why this is not 981.
+:::
+
+::: figure fig:brk-ex-tree {fig=q2-05-ex-tree width=0.85}
+The counts behind two crystals in a row, for @exr:brk-tree-count.
+:::
+
+::: exercise exr:brk-shared-value (Two states with one value) {level=2 kind=computation}
+A particle sits in one of three cells. An observable has the matrix with the rows $(0, 1, 0)$, $(1, 0, 0)$ and $(0, 0, 1)$. (a) What does it make of $\lvert1\rangle$, $\lvert2\rangle$ and $\lvert3\rangle$? (b) Find an eigenvector for the value $-1$ and two orthogonal ones for the value $+1$. (c) Write down the projection for the value $+1$ as a table. (d) The state is $(0.6, 0, 0.8)$. How probable is $+1$, and what is the state after it? (e) Compute the mean value in two ways.
+:::
+
+::: exercise exr:brk-zeno (A watched molecule) {level=3 kind=derivation}
+Ammonia starts above the plane. Without a look it is below for sure after $t_\mathrm{over}$. Now somebody asks $N$ times "above or below?", at equal distances in time, the last time at $t_\mathrm{over}$. (a) $N = 2$: how probable is the answer "above" both times? (b) Find the probability of the answer "above" at all $N$ times. (c) Compute it for $N = 10$. (d) What happens for a large $N$? (e) Which row of films has the same formula, and why is this no accident?
+:::
+
+## A change of basis
+
+::: exercise exr:brk-projections (A table in two pieces) {level=1 kind=computation}
+An observable has the matrix with the rows $(1, 2)$ and $(2, -2)$. (a) Find its eigenvalues. (b) Find the two eigenvectors with the length 1. (c) Write it as a sum of two projections with their values. (d) Use the sum to find its square and its inverse. (e) Check the inverse: the product with the matrix must be 1.
+:::
+
+::: exercise exr:brk-circular-basis (Everything in circles) {level=2 kind=derivation}
+Use the two circular states as the basis. (a) Write down the table $\hat{U}$ that leads from $\lvert\mathrm{H}\rangle$ and $\lvert\mathrm{V}\rangle$ to this basis, and show that it is unitary. (b) Show that a photon with the direction $\alpha$ has the components $(e^{-i\alpha}, e^{i\alpha})/\sqrt2$. (c) You turn the photon by the angle $\beta$. What happens to these components? (d) Show that the crystal at the angle $\theta$ has the table with the rows $(0, e^{-2i\theta})$ and $(e^{2i\theta}, 0)$. (e) Why has a circular photon the mean value 0 for every $\theta$?
+:::
+
+::: exercise exr:brk-field-line (A molecule in a field) {level=2 kind=data}
+A molecule tunnels like ammonia, and light can lift it from the lower level of its pair to the upper one. @fig:brk-ex-line shows the frequency of this line in an electric field along the axis of the molecule. (a) Find the tunnel splitting $\Delta$ in $\unit{\micro eV}$. (b) How long does the way over take without a field? (c) Find the dipole $d$ from the point at the largest field. (d) At which field is the frequency $\sqrt2$ times as large as at the start? (e) How probable is it to find the molecule on its favourable side, in the lower state at the largest field?
+:::
+
+::: figure fig:brk-ex-line {fig=q2-05-ex-line width=0.8}
+The frequency of the line between two levels of a molecule in an electric field, for @exr:brk-field-line. The points are computed.
+:::
+
+## Position and momentum
+
+::: exercise exr:brk-delta (Work with the delta) {level=1 kind=computation}
+(a) Find $\int (x^2 + 1)\,\delta(x - 2)\,\mathrm{d}x$. (b) In which unit do you measure $\delta(x)$, when $x$ is a length? (c) Use the narrow box to find $\int f(x)\,\delta(2x)\,\mathrm{d}x$. (d) Draw the integral of $\delta$ from far left up to the point $x$, as a function of $x$.
+:::
+
+::: exercise exr:brk-two-places (A particle at two places) {level=2 kind=data}
+An electron is near one of two places, with equal amplitudes. The wave function has a constant value on two short pieces of the length $w$, and it is zero elsewhere. The middles of the pieces are the distance $d$ apart. @fig:brk-ex-momentum shows the density of its momentum. (a) Find $d$ from the distance of the narrow stripes. (b) Find $w$ from the place where the broad hump ends. (c) One stripe seems to be missing there. What does this say about $d$ and $w$? (d) The amplitude at the right place gets the factor $-1$. What happens to the density in $x$ and to the one in $p$? (e) A detector finds the electron at the left place. Draw the new density of the momentum.
+:::
+
+::: figure fig:brk-ex-momentum {fig=q2-05-ex-momentum width=1}
+The density of the momentum of an electron that is at two places, for @exr:brk-two-places.
+:::
+
+::: exercise exr:brk-shift (The operator of a step) {level=3 kind=derivation}
+For a length $b$ look at the operator $\hat{T} = e^{-i\hat{p}b/\hbar}$. (a) What does it make of $\lvert p\rangle$? (b) Show that it makes $\psi(x - b)$ out of $\psi(x)$. (c) Is it Hermitian? Is it unitary? (d) Take a tiny $b$ and find the operator $\hat{p}$ in @eq:wfn-p-operator from (b). (e) Which operator adds the momentum $q$ to every state?
+:::
+
+## A state in time
+
+::: exercise exr:brk-hands (Two hands) {level=1 kind=computation}
+An atom is in a sum of two states with the amplitudes 0.6 and 0.8. The second one has the higher energy, by $\qty{2.07}{eV}$. (a) After which time $T$ is the state the same again? (b) Write down the two components at $T/4$ and at $T/2$. The first one may stay as it is. (c) How probable is the higher energy at these times? (d) How probable is it to find the atom in the state of the start, at $T/4$ and at $T/2$?
+:::

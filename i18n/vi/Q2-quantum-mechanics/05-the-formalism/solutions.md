@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/05-the-formalism/solutions.md
-source_hash: "b52aa788"
+source_hash: "324dfa67"
 translator: agent
 reviewed_by: ""
 ---

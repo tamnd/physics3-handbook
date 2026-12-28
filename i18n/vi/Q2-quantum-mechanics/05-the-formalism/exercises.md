@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/05-the-formalism/exercises.md
-source_hash: "b7de99b2"
+source_hash: "3ccdfc63"
 translator: agent
 reviewed_by: ""
 ---

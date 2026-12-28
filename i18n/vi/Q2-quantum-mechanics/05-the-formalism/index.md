@@ -1,7 +1,7 @@
 ---
 title: Bộ khung của cơ học lượng tử
 source: content/Q2-quantum-mechanics/05-the-formalism/index.md
-source_hash: "3cb78e25"
+source_hash: "64f99f17"
 translator: agent
 reviewed_by: ""
 ---

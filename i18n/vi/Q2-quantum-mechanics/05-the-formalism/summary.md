@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/05-the-formalism/summary.md
-source_hash: "f205456f"
+source_hash: "5ee5a97c"
 translator: agent
 reviewed_by: ""
 ---
