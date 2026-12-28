@@ -2283,6 +2283,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the total mass of a system, in kg'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the mass at the centre of a peak'
@@ -5047,6 +5050,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the positions of body 1 and body 2 along a line, in m'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the inner turning point of a hill'
@@ -5062,6 +5068,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the positions of body 1 and body 2 along a line, in m'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the outer turning point of a hill'
@@ -5681,6 +5690,10 @@ symbols:
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
     volume: F3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the coordinates of the centre of mass, in metres (m)'
   - latex: 'v_\text{esc}'
     macro: 'v_\text{esc}'
     meaning: the escape speed
@@ -5947,6 +5960,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the range of a shell that does not burst, in m'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the reflection probability'
@@ -8980,6 +8996,9 @@ symbols:
     meaning: 'the first of two masses'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
@@ -8997,6 +9016,9 @@ symbols:
     meaning: 'the second of two masses'
     volume: F1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 8
+      - scope: S15/08-centre-of-mass-motion
+        meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
@@ -11481,6 +11503,21 @@ symbols:
     macro: 'v_{1y}'
     meaning: 'the components of the velocity of body 1 along the $x$ and $y$ axes, in m/s, and in the same way for body 2 and after the hit'
     concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'y_\text{cm}'
+    macro: 'y_\text{cm}'
+    meaning: 'the coordinates of the centre of mass, in metres (m)'
+    concept: centre-of-mass-s15
+    volume: S15
+  - latex: 'a_\text{cm}'
+    macro: 'a_\text{cm}'
+    meaning: 'the acceleration of the centre of mass, in metres per second squared'
+    concept: motion-of-the-centre-of-mass
+    volume: S15
+  - latex: 'v_\text{cm}'
+    macro: 'v_\text{cm}'
+    meaning: 'the velocity of the centre of mass, in metres per second (m/s)'
+    concept: motion-of-the-centre-of-mass
     volume: S15
   # F6 Data Analysis for Physicists, chapter 1
   - latex: '\bar{A}'
