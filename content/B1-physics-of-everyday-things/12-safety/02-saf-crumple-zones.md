@@ -52,7 +52,7 @@ The peak is twice the mean of @eq:saf-mean-decel, because a spring pushes hardes
 
 Now make the front four times as stiff. The crush halves, to $\qty{0.37}{m}$. The peak doubles, to 69 $g$, and the stop takes $\qty{37}{ms}$. @fig:saf-stiff-soft compares the two pulses. Both have the same area under them, the same change of speed, because the impulse is the same. The stiff car squeezes it into half the time, at twice the height.
 
-::: figure fig:saf-stiff-soft {fig=b1-12-stiff-soft width=0.9}
+::: figure fig:saf-stiff-soft {fig=b1-12-stiff-soft width=0.9 interactive=saf-crush}
 The pulse of the spring model of @der:saf-spring-front for a car that hits a wall at $\qty{15.86}{m/s}$. A soft front that crushes by $\qty{0.74}{m}$ stops the car in $\qty{73}{ms}$ at a peak of 34.7 $g$. A front four times as stiff crushes by $\qty{0.37}{m}$ and peaks at 69 $g$. The thin curve is the measured pulse of @fig:saf-crash-pulse.
 :::
 

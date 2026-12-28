@@ -1,0 +1,5 @@
+# Typed from Richards (2010), Relationship between speed and risk of fatal injury, DfT Road Safety Web Publication 16, by data/B1/pedestrian-risk/fetch.py; Table 2.2 (page 9); pedestrian casualties with the front of cars in Great Britain, mean of 2005-07, and the OTS and police fatal file sample
+severity,national,percent,sample,weight
+fatal,347,2.4,66,5.26
+serious,3171,21.7,74,42.9
+slight,11116,76.0,57,195.0

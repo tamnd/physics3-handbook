@@ -10,7 +10,7 @@ A car drives into a concrete wall at $\qty{57}{km/h}$. Fast cameras film it, and
 
 The crash lasted the same time for the car and for the dummy, near a tenth of a second. What changed the outcome was the distance. The car stopped from $\qty{57}{km/h}$ in $\qty{0.74}{m}$, and the dummy in about a metre. A head that hits a wall with no helmet stops in a few millimetres. So the question of this chapter is: why does a helmet work, when it adds only a few centimetres?
 
-The answer runs through the whole chapter. The force that stops a body is its kinetic energy divided by the distance it stops in. Stretch the distance, and the force falls in the same ratio. We start with the distance that a car needs to stop before anything is hit, and why it grows as the square of the speed. Then we stop the car in a wall, and see how a crumple zone, a belt and an airbag stretch the stop. Then we stop a head, and see how a few centimetres of foam turn hundreds of $g$ into about a hundred.
+The answer runs through the whole chapter. The force that stops a body is its kinetic energy divided by the distance it stops in. Stretch the distance, and the force falls in the same ratio. We start with the distance that a car needs to stop before anything is hit, and why it grows as the square of the speed. Then we stop the car in a wall, and see how a crumple zone, a belt and an airbag stretch the stop. Then we stop a head, and see how a few centimetres of foam turn hundreds of $g$ into about a hundred. Last we stop a body that falls, and then look at many crashes at once, to see how the speed sets the risk of death.
 
 ## Goals
 
@@ -21,7 +21,11 @@ After this chapter you can:
 - use the impulse (M1) and the work to explain how a crumple zone lowers the force on a car: the same change of momentum over a longer distance;
 - read the measured pulse of a crash test, find its mean and peak deceleration, and follow the belted dummy inside the car;
 - explain a helmet as a layer of foam that crushes, and find the peak deceleration of a head with and without it;
-- compute the head injury criterion of a pulse, and read the measured HIC of a crash test.
+- compute the head injury criterion of a pulse, and read the measured HIC of a crash test;
+- find the mean force of a landing from its height and stop, and explain how bent knees, a roll and soft ground help;
+- read the risk curve of pedestrians with its ranges of confidence, and explain why a sample of the worst crashes overstates the risk;
+- use the power model to estimate how the deaths on a road change with its mean speed;
+- test pads that crush under a falling egg, and predict the highest safe drop from the measured force.
 
 ## Are you ready?
 

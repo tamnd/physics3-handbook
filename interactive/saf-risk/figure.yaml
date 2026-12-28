@@ -1,0 +1,53 @@
+# B1, chapter 12, fig:saf-risk. The weighted logistic fit of Richards (2010) to 197 pedestrians of all ages hit by the
+# front of a car in Great Britain, 2000 to 2009: P = 1/(1 + exp(-z)), z = -7.850 + 0.1095 v (eq:saf-risk), with its
+# ranges of 95 percent confidence and the weighted fits of two other studies, as the still picture
+# figs/B1/b1-12-risk.py (data/B1/pedestrian-risk/extract). The reader moves a dot along the curve, and sets the
+# factor f of outcome-based sampling of sec:saf-risk: a fit without weights to a sample with f times too many deaths
+# for each survivor gives odds f times too large, the dashed curve. For the sample of Richards f = 109/5.26 = 21; at
+# 48 km/h the odds 0.0747 become 1.57, a risk of 61 percent in place of 7 percent (the text, at 30 mph = 48.28 km/h
+# and with rounded odds, says 62 percent).
+inputs:
+  - key: v
+    label:
+      en: "Impact speed, <var>v</var> (km/h)"
+      vi: "Tốc độ va chạm, <var>v</var> (km/h)"
+    min: 0
+    max: 120
+    step: 1
+    start: 50
+  - key: f
+    label:
+      en: "Too many deaths in the sample, by a factor <var>f</var>"
+      vi: "Số người chết trong mẫu bị thừa, gấp <var>f</var> lần"
+    min: 1
+    max: 25
+    step: 0.5
+    start: 1
+readout:
+  - key: P
+    label:
+      en: "risk of death, weighted fit"
+      vi: "nguy cơ tử vong, đường khớp có trọng số"
+    unit: "%"
+    digits: 1
+  - key: Pu
+    label:
+      en: "risk from the sample without weights"
+      vi: "nguy cơ từ mẫu không có trọng số"
+    unit: "%"
+    digits: 1
+say:
+  fit:
+    en: "At {v} km/h the weighted fit gives a risk of death of {P} %."
+    vi: "Ở {v} km/h, đường khớp có trọng số cho nguy cơ tử vong {P} %."
+  biased:
+    en: "At {v} km/h the weighted fit gives {P} %. A fit without weights, to a sample with {f} times too many deaths for each survivor, gives {Pu} %."
+    vi: "Ở {v} km/h, đường khớp có trọng số cho {P} %. Nếu mẫu có số người chết trên mỗi người sống sót gấp {f} lần thực tế, đường khớp không có trọng số cho {Pu} %."
+checks:
+  # the start values, 50 km/h and a sample with weights; the values from node with figure.js
+  - in: {}
+    out: {P: 8.509904500702024, Pu: 8.509904500702024, say: fit}
+  - in: {v: 48, f: 21}
+    out: {P: 6.952556982397447, Pu: 61.076344101670585, say: biased}
+  - in: {v: 120, f: 25}
+    out: {P: 99.49835315714759, Pu: 99.97983702523663, say: biased}

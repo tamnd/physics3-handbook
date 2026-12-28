@@ -48,7 +48,7 @@ and @eq:saf-stopping gives $d = \qty{20.8}{m} + \qty{12.3}{m} = \qty{33.1}{m}$. 
 The stopping distance on one road, to scale, for a car at $\qty{30}{km/h}$, $\qty{50}{km/h}$ and $\qty{70}{km/h}$, from @eq:saf-stopping with $t_\mathrm{r} = \qty{1.5}{s}$. Each bar is the reaction distance (grey) and then the braking distance (shaded), for a dry road with $\mu = 0.8$ and a wet road with $\mu = 0.5$ [@wong2008].
 :::
 
-::: figure fig:saf-stop-speed {fig=b1-12-stop-speed width=0.9}
+::: figure fig:saf-stop-speed {fig=b1-12-stop-speed width=0.9 interactive=saf-stopping}
 The stopping distance against the speed, from @eq:saf-stopping with $t_\mathrm{r} = \qty{1.5}{s}$, on a dry road ($\mu = 0.8$) and a wet road ($\mu = 0.5$). The straight dashed line is the reaction distance by itself. The gap between it and each curve is the braking distance, which grows as the square of the speed.
 :::
 
