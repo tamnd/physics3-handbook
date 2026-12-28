@@ -37,7 +37,7 @@ def table(c):
 def before(a):
     table(a)
     s = HIT - np.array([1.05, 0.0])
-    a.segment(s, HIT, color="muted", width=0.5, dash="dashed")
+    a.segment(s + (R, 0.0), HIT - (R, 0.0), color="muted", width=0.5, dash="dashed")
     pool_ball(a, s, r=R, label="1")
     open_arrow(a, s + (R + 0.04, 0.0), s + (R + 0.04 + KV * PV1, 0.0))
     a.label(s + (R + 0.04 + KV * PV1 / 2, 0.08), r"v_1 = 2.0\,\mathrm{m/s}", pos="above", gap=3)
@@ -56,8 +56,8 @@ def after(b):
     b.segment(B2, B2 + (0.75, 0.0), color="muted", width=0.5, dash="dashed")
     p1 = HIT + T * PV1P * E1
     p2 = B2 + T * PV2P * E2
-    b.segment(HIT, p1, color="muted", width=0.5, dash="dashed")
-    b.segment(B2, p2, color="muted", width=0.5, dash="dashed")
+    b.segment(HIT + R * E1, p1 - R * E1, color="muted", width=0.5, dash="dashed")
+    b.segment(B2 + R * E2, p2 - R * E2, color="muted", width=0.5, dash="dashed")
     pool_ball(b, p1, r=R, label="1")
     pool_ball(b, p2, r=R, label="2")
     open_arrow(b, p1 + (R + 0.03) * E1, p1 + (R + 0.03 + KV * PV1P) * E1)

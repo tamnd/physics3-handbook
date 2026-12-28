@@ -28,13 +28,18 @@ def part(c, vx, vy, th, name, lx, ly, ang):
     c.path([(0.0, -1.05), (0.0, 1.05)], color="muted", width=0.5, arrow="->")
     c.label((1.85, 0.0), "x", pos="right", color="muted", gap=2)
     c.label((0.0, 1.05), "y", pos="above", color="muted", gap=2)
-    ph.components(c, o, (vx, vy), labels=(lx, ly), pos=("below" if vy > 0 else "above", "left"))
+    if vy > 0:
+        ph.components(c, o, (vx, vy), labels=(lx, ly), pos=("below", "left"))
+    else:                                 # the short x part: its name right of its tip, clear of the y axis
+        ph.components(c, o, (vx, vy), labels=(None, ly), pos=("above", "left"))
+        c.label((vx, 0.0), lx, pos="above right", gap=3)
     open_arrow(c, o, (vx, vy), w=0.03, head=0.12)
     c.label((vx, vy), name, pos="above right" if vy > 0 else "below right", gap=3)
     if vy > 0:
         c.angle(o, (1.0, 0.0), (vx, vy), label=ang, r=22)
     else:
-        c.angle(o, (vx, vy), (1.0, 0.0), label=ang, r=18)
+        c.angle(o, (vx, vy), (1.0, 0.0), label=None, r=14)   # its name right of the dashed line, clear of it
+        c.label((vx, -0.2), ang, pos="right", gap=3)
 
 
 @figure("s15-07-pool-parts", size=(4.68, 1.9), panels=2, alt=ALT)
