@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/summary.md
-source_hash: "a9575ae2"
+source_hash: "494d5061"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -47,9 +47,9 @@ reviewed_by: ""
 | $K_j$ | bước dời của $q_j$ trong một họ biến đổi, trên một đơn vị $\varepsilon$ | @sec:noe-theorem |
 | $F$ | hàm có tốc độ biến thiên bằng sự thay đổi của $\mathcal{L}$, trên một đơn vị $\varepsilon$ | @sec:noe-theorem |
 | $Q$ | đại lượng bảo toàn của định lí Noether | @sec:noe-theorem |
-| $A_{xx}$ | năng lượng của chuyển động theo $x$ của đĩa trượt trên lò xo tròn | @sec:noe-hidden |
-| $A_{yy}$ | năng lượng của chuyển động theo $y$ của đĩa trượt trên lò xo tròn | @sec:noe-hidden |
-| $A_{xy}$ | hằng số thứ ba của đĩa trượt trên lò xo tròn, $\tfrac12(m\dot x\dot y + kxy)$ | @sec:noe-hidden |
+| $A_{xx}$ | năng lượng của chuyển động theo $x$ của đĩa trượt buộc vào lò xo | @sec:noe-hidden |
+| $A_{yy}$ | năng lượng của chuyển động theo $y$ của đĩa trượt buộc vào lò xo | @sec:noe-hidden |
+| $A_{xy}$ | hằng số thứ ba của đĩa trượt buộc vào lò xo, $\tfrac12(m\dot x\dot y + kxy)$ | @sec:noe-hidden |
 | $\beta$ | độ nghiêng của trục lớn của elip | @sec:noe-hidden |
 | $\mathbf{A}$ | vectơ Runge-Lenz | @sec:noe-hidden |
 | $\kappa$ | cường độ của lực kéo $1/r^2$, trong $U = -\kappa/r$ | @sec:noe-hidden |

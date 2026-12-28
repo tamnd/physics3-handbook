@@ -252,6 +252,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the wavenumber, $2\pi/\lambda$'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the wave number'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of passes, or a count'
@@ -780,6 +783,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the temperature; in the exercises, also a time of flight'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the transmission probability'
@@ -1282,6 +1288,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the order of a zero'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the mass of the particle'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the order of a peak'
@@ -1681,6 +1690,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the wavelength'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the multiplier of a constraint'
@@ -1896,6 +1908,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'a constant added to the energy; in the exercises, a constant of normalization'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the amplitude of the wave behind a step'
@@ -1978,6 +1993,9 @@ symbols:
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the standard deviation of the noise of a reading'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the standard deviation of $\lvert\psi\rvert^2$ for a Gaussian packet; $\sigma(t)$, the width of a free packet at the time $t$'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the size of the Lennard-Jones potential'
@@ -3034,6 +3052,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the amplitude of a packet as a function of the position'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the part of a stationary state that depends on the place'
@@ -4331,6 +4352,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the width of a slit'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the width of a barrier or a well'
@@ -4847,6 +4871,9 @@ symbols:
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'a flat level: the expected count in each bin'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the half width of a triangle or a square packet'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the scale of a catenary'
@@ -5389,6 +5416,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the half phase across a slit, $\pi a\sin\theta/\lambda$'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'a real number in the proof of the width relation'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the moment of inertia factor, I over M R squared
@@ -5445,6 +5475,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the standard deviation of the position'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the standard deviation of the position'
@@ -6017,6 +6050,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the half-angle of the cone that an objective takes in'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the half-angle of the lens of a microscope'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the angle by which a moving cube seems turned in a photograph'
@@ -6170,6 +6206,9 @@ symbols:
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the rapidity of a boost, $\tanh\phi = \beta$'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the amplitude of the plane wave with the wave number $k$'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the phase of the light of a source'
@@ -6697,6 +6736,10 @@ symbols:
     macro: '\sigma_0'
     meaning: the standard uncertainty of the drop height
     volume: B1
+    local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the width of a free Gaussian packet at the start'
   - latex: '\sigma_1'
     macro: '\sigma_1'
     meaning: the standard uncertainty of the bounce height
@@ -7971,6 +8014,31 @@ symbols:
     macro: '\hbar'
     meaning: 'the reduced Planck constant, $h/2\pi$'
     volume: Q1
+  # Q1 Modern Physics, chapter 12
+  - latex: '\delta k'
+    macro: '\delta k'
+    meaning: 'the difference of two wave numbers; the spacing of wave numbers'
+    volume: Q1
+  - latex: '\langle k\rangle'
+    macro: '\langle k\rangle'
+    meaning: 'the mean wave number of a packet'
+    volume: Q1
+  - latex: '\Delta k'
+    macro: '\Delta k'
+    meaning: 'the standard deviation of the wave number'
+    volume: Q1
+  - latex: '\sigma_f'
+    macro: '\sigma_f'
+    meaning: 'the standard deviation of a signal in frequency'
+    volume: Q1
+  - latex: '\Delta p_x'
+    macro: '\Delta p_x'
+    meaning: 'the standard deviation of the momentum along $x$'
+    volume: Q1
+  - latex: 'p_y'
+    macro: 'p_y'
+    meaning: 'the momentum along the width of a slit'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -9128,6 +9196,9 @@ symbols:
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the angle of the first dark ring'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the angle of the first dark places of a slit'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the angles of incidence and of refraction'
@@ -9768,6 +9839,9 @@ symbols:
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the speed of the phone at the start of its slide'
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the phase velocity'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the phase velocity of a matter wave'
@@ -10368,6 +10442,10 @@ symbols:
     macro: 'k_0'
     meaning: 'the wavenumber in vacuum, 2 pi over the wavelength'
     volume: E3
+    local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the mean wave number of a packet'
   # T1 Thermal Physics, chapter 11
   - latex: '(\partial x/\partial y)_z'
     macro: '(\partial x/\partial y)_z'
@@ -10744,15 +10822,15 @@ symbols:
     volume: M3
   - latex: 'A_{xx}'
     macro: 'A_{xx}'
-    meaning: 'the energy of the motion along $x$ of a puck on a round spring'
+    meaning: 'the energy of the motion along $x$ of a puck on a spring'
     volume: M3
   - latex: 'A_{yy}'
     macro: 'A_{yy}'
-    meaning: 'the energy of the motion along $y$ of a puck on a round spring'
+    meaning: 'the energy of the motion along $y$ of a puck on a spring'
     volume: M3
   - latex: 'A_{xy}'
     macro: 'A_{xy}'
-    meaning: 'the third constant of a puck on a round spring'
+    meaning: 'the third constant of a puck on a spring'
     volume: M3
   - latex: '\mathbf{A}'
     macro: '\mathbf{A}'
@@ -11063,6 +11141,10 @@ symbols:
     meaning: 'the expectation value of the position'
     concept: expectation-value
     volume: Q2
+    local:
+      # Q1 chapter 12, Wave packets and the uncertainty relation
+      - scope: Q1/12-wave-packets
+        meaning: 'the mean position'
   - latex: 'U(x)'
     macro: 'U(x)'
     meaning: 'the potential energy of a particle at the place x'

@@ -74,11 +74,11 @@ phbFigure("noe-bowl", (function () {
       // the plot of u against theta: grid, ticks, titles
       for (k = -1; k <= 2; k++) {
         out.push(ln(k === 0 ? "ref" : "grid", X0, PY(k), X1, PY(k)));
-        out.push(tx("num", X0 - 4, PY(k) + 3.5, t.num(k, 0), "end"));
+        out.push(tx("num", X0 - 4, PY(k) + 3.5, t.num(k, 0).replace("-", "\u2212"), "end"));
       }
       for (k = 0; k <= 90; k += 30) {
         out.push(ln("tick", PX(k), YB, PX(k), YB + 4));
-        out.push(tx("num", PX(k), YB + 14, t.num(k, 0)));
+        out.push(tx("num", PX(k), YB + 14, t.num(k, 0).replace("-", "\u2212")));
       }
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 8));
       out.push(tx("num", X0 - 24, YT - 10, it("U") + sub("eff") + "/" + it("m") + " (J/kg)", "start"));

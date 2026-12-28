@@ -35,6 +35,9 @@ readout:
     unit: "mJ"
     digits: 2
 say:
+  still:
+    en: "The hoop stands still, so the bead swings through the bottom to 20° on the other side. The energy is h, and it stays at {h} mJ."
+    vi: "Vòng đứng yên, nên hạt cườm dao động qua đáy đến 20° ở phía bên kia. Năng lượng chính là h, và nó giữ nguyên {h} mJ."
   through:
     en: "The hoop turns slowly, so the bottom is the one hollow. The bead swings through it to 20° on the other side. The energy changes on the way and comes back to {e1} mJ, while h stays at {h} mJ."
     vi: "Vòng quay chậm, nên đáy là chỗ trũng duy nhất. Hạt cườm dao động qua đáy đến 20° ở phía bên kia. Năng lượng thay đổi trên đường đi rồi trở về {e1} mJ, còn h giữ nguyên {h} mJ."
@@ -49,7 +52,7 @@ checks:
   - in: {om: 12}
     out: {th2: 78.71297656609796, h: -6.137443569381467, e1: -4.924617962510249, e2: 3.8333801012731756, say: out}
   - in: {om: 0}
-    out: {th2: -20, h: -5.531030765945858, e1: -5.531030765945858, e2: -5.531030765945858, say: through}
+    out: {th2: -20, h: -5.531030765945858, e1: -5.531030765945858, e2: -5.531030765945858, say: still}
   - in: {om: 9.2}
     out: {th2: 7.244002501031814, e2: -5.7905709759994, say: in}
   - in: {om: 20}

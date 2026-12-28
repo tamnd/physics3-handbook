@@ -29,5 +29,5 @@ Cái không đổi là động lượng $p_j$, không phải tốc độ biến 
 :::
 
 ::: misconception mis:noe-unchanged-lagrangian (Định lí Noether cần một hàm Lagrange hoàn toàn không đổi)
-Một hàm Lagrange thay đổi một đạo hàm toàn phần là đủ. Nâng một quả bóng đang bay làm $\mathcal{L}$ thay đổi $-mg\varepsilon$, tức tốc độ biến thiên của $-mg\varepsilon t$, và định lí giữ $m\dot z + mgt$ (@eq:noe-fall). Một phép đổi vận tốc làm thay đổi động năng, và định lí giữ vị trí ban đầu của khối tâm (@ex:noe-boost trong @sec:noe-theorem).
+Một hàm Lagrange thay đổi một đạo hàm toàn phần là đủ. Nâng một quả bóng đang bay làm $\mathcal{L}$ thay đổi $-mg\varepsilon$, tức tốc độ biến thiên của $-mg\varepsilon t$, và định lí giữ $m\dot z + mgt$ (@eq:noe-fall). Một phép chuyển hệ làm thay đổi động năng, và định lí giữ vị trí ban đầu của khối tâm (@ex:noe-boost trong @sec:noe-theorem).
 :::

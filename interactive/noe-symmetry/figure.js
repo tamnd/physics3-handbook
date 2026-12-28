@@ -8,7 +8,7 @@
 phbFigure("noe-symmetry", (function () {
   var RAD = Math.PI / 180, M = 0.10, KX = 4.0, X0 = [0.20, 0], V0 = [0.30, 0.60], N = 200, T1 = 1.0;
   var W = 360, H = 200, CX = 88, CY = 100, S = 300;                  // pixels per metre on the table
-  var P0 = 224, P1 = 352, PT = 34, PB = 166, LMIN = -0.04, LMAX = 0.04;
+  var P0 = 224, P1 = 344, PT = 34, PB = 166, LMIN = -0.04, LMAX = 0.04;
   function TX(x) { return CX + S * x; }
   function TY(y) { return CY - S * y; }
   function PX(tt) { return P0 + (P1 - P0) * tt / T1; }
@@ -81,12 +81,12 @@ phbFigure("noe-symmetry", (function () {
           " 0 " + big + " 0 " + f(TX(ea[0])) + " " + f(TY(ea[1])) + '"/>');
       }
       out.push(circ("body", CX, CY, 2.6));
-      out.push(tx("num", CX, H - 4, it("k") + sub("y") + "/" + it("k") + sub("x") + " = " + t.num(v.r, 1) + ",  " +
+      out.push(tx("num", CX, H - 8, it("k") + sub("y") + "/" + it("k") + sub("x") + " = " + t.num(v.r, 1) + ",  " +
         t.num(v.a, 0) + "°"));
       // L_z of the path from the turned start against time
       for (k = -4; k <= 4; k += 2) {
         out.push(ln(k === 0 ? "ref" : "grid", P0, PY(k / 100), P1, PY(k / 100)));
-        out.push(tx("num", P0 - 4, PY(k / 100) + 3.5, t.num(k / 100, 2), "end"));
+        out.push(tx("num", P0 - 4, PY(k / 100) + 3.5, t.num(k / 100, 2).replace("-", "\u2212"), "end"));
       }
       for (k = 0; k <= 4; k++) {
         out.push(ln("tick", PX(k / 4), PB, PX(k / 4), PB + 4));

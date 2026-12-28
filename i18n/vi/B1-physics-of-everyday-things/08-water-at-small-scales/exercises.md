@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/exercises.md
-source_hash: "27359e36"
+source_hash: "aea4e2fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Một giọt bán kính $R$ có độ chênh áp suất $\Delta p$ qua mặt ngo
 :::
 
 ::: exercise exr:srf-mercury (Sáp và thủy ngân) {level=2 kind=computation}
-(a) Một ống thủy tinh bán kính trong $\qty{0.50}{mm}$ được phủ sáp parafin bên trong và đứng trong nước ở $\qty{20}{°C}$. Dùng @tbl:srf-contact để tìm nước bên trong đứng ở đâu. (b) Một ống thủy tinh sạch bán kính trong $\qty{1.0}{mm}$ đứng trong thủy ngân, với $\gamma = \qty{0.465}{N/m}$ và $\rho = \qty{13600}{kg/m^3}$. Thủy ngân bên trong đứng ở đâu? (c) Hãy phác họa mặt khum trong mỗi ống.
+(a) Một ống thủy tinh bán kính trong $\qty{0.50}{mm}$ được phủ sáp parafin bên trong và đứng trong nước ở $\qty{20}{°C}$. Dùng @tbl:srf-contact để tìm nước bên trong đứng ở đâu. (b) Một ống thủy tinh sạch bán kính trong $\qty{1.0}{mm}$ đứng trong thủy ngân, với $\gamma = \qty{0.465}{N/m}$ và $\rho = \qty{13600}{kg/m^3}$. Thủy ngân bên trong đứng ở đâu? (c) Hãy phác hoạ mặt khum trong mỗi ống.
 :::
 
 ::: exercise exr:srf-plates (Một đồng xu giữa hai tấm kính) {level=2 kind=computation}
@@ -81,7 +81,7 @@ Một con dao phết diện tích $A$ trượt với tốc độ $v$ trên một
 :::
 
 ::: exercise exr:srf-viscosity-data (Nước ấm chảy nhanh hơn) {level=2 kind=data}
-Dùng phần trích `water-surface.csv` của bộ dữ liệu `water-properties` [@lemmon2026]. (a) Đọc độ nhớt và khối lượng riêng của nước ở $\qty{20}{°C}$ và ở $\qty{80}{°C}$. (b) Độ nhớt giảm bao nhiêu lần giữa hai nhiệt độ ấy? (c) Một hạt phù sa thạch anh, khối lượng riêng $\qty{2650}{kg/m^3}$, chìm trong nước theo @eq:srf-terminal. Ở $\qty{80}{°C}$ nó chìm nhanh hơn ở $\qty{20}{°C}$ bao nhiêu lần?
+Tệp trích `water-surface.csv` của bộ dữ liệu `water-properties` [@lemmon2026] cũng cho độ nhớt. (a) Đọc độ nhớt và khối lượng riêng của nước ở $\qty{20}{°C}$ và ở $\qty{80}{°C}$. (b) Độ nhớt giảm bao nhiêu lần giữa hai nhiệt độ ấy? (c) Một hạt phù sa thạch anh, khối lượng riêng $\qty{2650}{kg/m^3}$, chìm trong nước theo @eq:srf-terminal. Ở $\qty{80}{°C}$ nó chìm nhanh hơn ở $\qty{20}{°C}$ bao nhiêu lần?
 :::
 
 ::: exercise exr:srf-fog-fall (Một giọt nước trong đám mây) {level=1 kind=computation}

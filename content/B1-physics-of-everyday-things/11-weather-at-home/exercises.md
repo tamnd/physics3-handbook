@@ -101,7 +101,7 @@ Cloud air leaves its base at $\qty{1}{km}$ at the temperature of the air around,
 ## Fronts and storms
 
 ::: exercise exr:wth-surge-depth (The depth of the January surge) {level=2 kind=data}
-In the cold surge of January 2024 (@fig:wth-week), the pressure at Noi Bai rose by $\qty{21}{hPa}$ in three days, from about $\qty{1011}{hPa}$. The night temperature fell by $\qty{9}{K}$, to $\qty{11}{°C}$. (a) Use the model of @ex:wth-front-depth to find the depth of the cold air. (b) Compare it with the depth of the front of 19 March. (c) The model of one layer gives too large a depth here. Name two things that it leaves out.
+In the cold surge of January 2024 (@fig:wth-week), the pressure at Noi Bai rose by $\qty{21}{hPa}$ in three days. It went from about $\qty{1011}{hPa}$ at the afternoon low of the tide to $\qty{1032}{hPa}$ near its morning high. About $\qty{4}{hPa}$ of the rise is the tide. The night temperature fell by $\qty{9}{K}$, to $\qty{11}{°C}$. (a) Use the model of @ex:wth-front-depth to find the depth of the cold air. (b) Compare it with the depth of the front of 19 March. (c) The model of one layer gives too large a depth here. Name two things that it leaves out.
 :::
 
 ::: exercise exr:wth-front-slope (Under the wedge) {level=1 kind=computation}

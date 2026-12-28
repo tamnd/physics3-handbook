@@ -37,16 +37,16 @@ readout:
 say:
   same:
     en: "With equal springs the path from the turned start is the old path turned by the same angle. Every turn is a symmetry, and L<sub>z</sub> stays at {lmax} kg m²/s."
-    vi: "Với lò xo như nhau, đường đi từ điểm đầu đã quay chính là đường cũ quay đi cùng góc ấy. Mọi phép quay đều là đối xứng, và L<sub>z</sub> giữ nguyên {lmax} kg m²/s."
+    vi: "Với lò xo như nhau, quỹ đạo từ điểm đầu đã quay chính là quỹ đạo cũ quay đi cùng góc ấy. Mọi phép quay đều là đối xứng, và L<sub>z</sub> giữ nguyên {lmax} kg m²/s."
   none:
     en: "With no turn the two paths are one. Turn the start to compare them. L<sub>z</sub> swings between {lmin} and {lmax} kg m²/s, since these springs pull harder along y."
-    vi: "Khi không quay, hai đường đi là một. Hãy quay điểm đầu để so sánh. L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s, vì các lò xo này kéo mạnh hơn theo y."
+    vi: "Khi không quay, hai quỹ đạo là một. Hãy quay điểm đầu để so sánh. L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s, vì các lò xo này kéo mạnh hơn theo y."
   flip:
     en: "This one turn takes the path to a path, since each spring pulls the same at −x as at x. Small turns do not, so there is no family, and L<sub>z</sub> swings between {lmin} and {lmax} kg m²/s."
-    vi: "Riêng phép quay này đưa đường đi thành đường đi, vì mỗi lò xo kéo ở −x như ở x. Các phép quay nhỏ thì không, nên không có họ biến đổi, và L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s."
+    vi: "Riêng phép quay này đưa quỹ đạo thành quỹ đạo, vì mỗi lò xo kéo ở −x như ở x. Các phép quay nhỏ thì không, nên không có họ biến đổi, và L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s."
   differ:
     en: "The path from the turned start is not the turned path (dashed), so the turn is not a symmetry. L<sub>z</sub> swings between {lmin} and {lmax} kg m²/s."
-    vi: "Đường đi từ điểm đầu đã quay không phải là đường cũ quay đi (nét đứt), nên phép quay không là đối xứng. L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s."
+    vi: "Quỹ đạo từ điểm đầu đã quay không phải là quỹ đạo cũ quay đi (nét đứt), nên phép quay không là đối xứng. L<sub>z</sub> dao động giữa {lmin} và {lmax} kg m²/s."
 # The puck starts at (0.20 m, 0) with (0.30 m/s, 0.60 m/s), so L_z = 0.10 kg x 0.20 m x 0.60 m/s = 0.012 kg m^2/s.
 checks:
   - in: {a: 40, r: 1}

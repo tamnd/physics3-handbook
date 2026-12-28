@@ -19,7 +19,7 @@ Một gói bim bim được hàn kín ở Hà Nội, ở $\qty{101.20}{kPa}$ và
 :::
 
 ::: exercise exr:bol-scale-height (Độ cao thang) {level=2 kind=computation}
-(a) Dùng @eq:bol-scale-height để tìm độ cao thang của không khí trên Hà Nội vào mùa hè, ở $\qty{303}{K}$. Làm như vậy cho Siberia vào mùa đông, ở $\qty{243}{K}$. (b) Khí quyển của Sao Hỏa phần lớn là cacbon điôxit, với $M = \qty{0.0440}{kg/mol}$, ở khoảng $\qty{210}{K}$, với $g = \qty{3.71}{m/s^2}$. Hãy tìm độ cao thang của nó. (c) Hãy giải thích bằng lời vì sao khí quyển lạnh hơn có độ cao thang nhỏ hơn.
+(a) Dùng @eq:bol-scale-height để tìm độ cao thang của không khí trên Hà Nội vào mùa hè, ở $\qty{303}{K}$. Làm như vậy cho Siberia vào mùa đông, ở $\qty{243}{K}$. (b) Khí quyển của Sao Hoả phần lớn là cacbon điôxit, với $M = \qty{0.0440}{kg/mol}$, ở khoảng $\qty{210}{K}$, với $g = \qty{3.71}{m/s^2}$. Hãy tìm độ cao thang của nó. (c) Hãy giải thích bằng lời vì sao khí quyển lạnh hơn có độ cao thang nhỏ hơn.
 :::
 
 ::: exercise exr:bol-trip (Điện thoại trên đường lên Đà Lạt) {level=2 kind=data}
@@ -34,7 +34,7 @@ Các số đọc mô phỏng của khí áp kế điện thoại trên đường
 
 ## Nóng chảy, sôi, bay hơi
 
-::: exercise exr:bol-meter (Nhiệt hóa hơi từ công tơ điện cắm) {level=2 kind=data}
+::: exercise exr:bol-meter (Nhiệt hoá hơi từ công tơ điện cắm) {level=2 kind=data}
 Một ấm đun nước đặt trên cân nhà bếp, và phích cắm của nó đi qua một công tơ điện cắm. Nước sôi, và nắp ấm được giữ mở để ấm không tự ngắt. Trong $\qty{300}{s}$ sôi, công tơ đếm được $\qty{0.154}{kW.h}$, và khối lượng giảm từ $\qty{1.712}{kg}$ xuống $\qty{1.483}{kg}$. Các số đọc này là mô phỏng. (a) Hãy tìm năng lượng tính bằng jun và khối lượng nước đã sôi bay đi. (b) Hãy tìm $L_\mathrm{v}$ từ các số đọc này, và so sánh với $\qty{2256}{kJ/kg}$. (c) Nếu giá trị đúng là $\qty{2256}{kJ/kg}$, hãy tìm công suất trung bình mà ấm mất cho căn phòng khi đang sôi. (d) Vì sao phương pháp này cần nước sôi suốt thời gian đo, chứ không chỉ nóng?
 :::
 
@@ -43,7 +43,7 @@ Một cốc chứa $\qty{0.30}{kg}$ trà ở $\qty{30}{°C}$. Coi trà là nư�
 :::
 
 ::: exercise exr:bol-sweat (Mồ hôi khi chạy) {level=2 kind=computation}
-Một người chạy vào ngày nóng mất $\qty{1.0}{kg}$ mồ hôi mỗi giờ. Trên da, ở $\qty{34}{°C}$, nhiệt hóa hơi riêng là $\qty{2420}{kJ/kg}$ (@fig:bol-latent). (a) Hãy tìm công suất mà mồ hôi mang đi nếu tất cả đều bay hơi. (b) Vào ngày ẩm, 40 phần trăm mồ hôi nhỏ giọt xuống mà không bay hơi. Hãy tìm công suất lúc này. (c) Vì sao mồ hôi nhỏ giọt xuống không làm mát cơ thể?
+Một người chạy vào ngày nóng mất $\qty{1.0}{kg}$ mồ hôi mỗi giờ. Trên da, ở $\qty{34}{°C}$, nhiệt hoá hơi riêng là $\qty{2420}{kJ/kg}$ (@fig:bol-latent). (a) Hãy tìm công suất mà mồ hôi mang đi nếu tất cả đều bay hơi. (b) Vào ngày ẩm, 40 phần trăm mồ hôi nhỏ giọt xuống mà không bay hơi. Hãy tìm công suất lúc này. (c) Vì sao mồ hôi nhỏ giọt xuống không làm mát cơ thể?
 :::
 
 ::: exercise exr:bol-puddle (Vũng nước khô dần) {level=2 kind=estimation}

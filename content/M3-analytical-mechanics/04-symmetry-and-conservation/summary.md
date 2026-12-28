@@ -43,9 +43,9 @@ title: Summary
 | $K_j$ | the step of $q_j$ in a family of changes, per unit $\varepsilon$ | @sec:noe-theorem |
 | $F$ | the function whose rate is the change of $\mathcal{L}$, per unit $\varepsilon$ | @sec:noe-theorem |
 | $Q$ | the conserved quantity of Noether's theorem | @sec:noe-theorem |
-| $A_{xx}$ | the energy of the motion along $x$ of a puck on a round spring | @sec:noe-hidden |
-| $A_{yy}$ | the energy of the motion along $y$ of a puck on a round spring | @sec:noe-hidden |
-| $A_{xy}$ | the third constant of a puck on a round spring, $\tfrac12(m\dot x\dot y + kxy)$ | @sec:noe-hidden |
+| $A_{xx}$ | the energy of the motion along $x$ of a puck on a spring | @sec:noe-hidden |
+| $A_{yy}$ | the energy of the motion along $y$ of a puck on a spring | @sec:noe-hidden |
+| $A_{xy}$ | the third constant of a puck on a spring, $\tfrac12(m\dot x\dot y + kxy)$ | @sec:noe-hidden |
 | $\beta$ | the tilt of the long axis of an ellipse | @sec:noe-hidden |
 | $\mathbf{A}$ | the Runge-Lenz vector | @sec:noe-hidden |
 | $\kappa$ | the strength of a pull of $1/r^2$, in $U = -\kappa/r$ | @sec:noe-hidden |

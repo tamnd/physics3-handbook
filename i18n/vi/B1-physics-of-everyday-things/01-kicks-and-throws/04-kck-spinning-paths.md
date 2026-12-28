@@ -1,7 +1,7 @@
 ---
 title: Đường đi có lực cản và xoáy
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/04-kck-spinning-paths.md
-source_hash: "32e9cc18"
+source_hash: "09e6bb2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Sai số của vị trí của một cú sút phạt sau $\qty{1}{s}$ theo bư�
 
 ## Đường xoắn ốc
 
-Với một độ xoáy cố định, lực Magnus không tăng theo $v^2$. Dupeux và các đồng nghiệp mô hình hóa lực Magnus lên một quả bóng xoáy là tỉ lệ với $\omega v$ [@dupeux2010]. Theo kí hiệu của chúng ta, $C_\mathrm{L}$ tỉ lệ với $S$, nên $C_\mathrm{L} = C_\mathrm{L0}\, v_0/v$, trong đó $C_\mathrm{L0}$ là giá trị lúc sút. Khi lực cản làm quả bóng chậm lại, $C_\mathrm{L}$ tăng và bán kính của đường cong giảm.
+Với một độ xoáy cố định, lực Magnus không tăng theo $v^2$. Dupeux và các đồng nghiệp mô hình hoá lực Magnus lên một quả bóng xoáy là tỉ lệ với $\omega v$ [@dupeux2010]. Theo kí hiệu của chúng ta, $C_\mathrm{L}$ tỉ lệ với $S$, nên $C_\mathrm{L} = C_\mathrm{L0}\, v_0/v$, trong đó $C_\mathrm{L0}$ là giá trị lúc sút. Khi lực cản làm quả bóng chậm lại, $C_\mathrm{L}$ tăng và bán kính của đường cong giảm.
 
 ::: derivation der:kck-spiral (Đường xoắn ốc của một quả bóng xoáy)
 Lấy một đường nằm ngang với một trục quay thẳng đứng, bỏ qua trọng lực, và gọi $s$ là quãng đường dọc theo đường đi và $\theta$ là hướng của vận tốc. Lực cản tác dụng dọc theo đường đi, nên @eq:kck-speed-decay đúng với $s$ thay cho $x$: $v = v_0 e^{-s/L_\mathrm{D}}$. Hướng quay với tốc độ $\mathrm{d}\theta/\mathrm{d}s = 1/R$, với $R$ từ @eq:kck-curve-radius. Với $C_\mathrm{L} = C_\mathrm{L0}\, v_0/v$, bán kính là $R = R_\mathrm{k}\, v/v_0$, trong đó $R_\mathrm{k}$ là bán kính lúc sút. Vậy
@@ -80,7 +80,7 @@ Một quả bóng được sút gần như không xoáy không có lực Magnus,
 
 Texier và các đồng nghiệp đã nghiên cứu bóng không xoáy trong nhiều môn thể thao [@texier2016]. Trong bóng đá, nó xuất hiện ở các cú sút từ 20 đến $\qty{25}{m/s}$ [@texier2016]. Các tốc độ này gần khủng hoảng lực cản, nơi các lực ngang thay đổi nhiều nhất. Độ dịch ngang tăng theo quãng đường mà quả bóng đi, nên đường zíc zắc cần một đường bay dài. Mô hình của họ cho độ dài ngắn nhất của một zíc zắc,
 $$ \lambda = 2\pi d\, \sqrt{\frac{4\rho_\mathrm{b}}{3\rho}} , $$ {#eq:kck-knuckle-length}
-trong đó $d$ là đường kính của quả bóng và $\rho_\mathrm{b}$ là khối lượng riêng trung bình của nó [@texier2016]. Độ dài tăng theo đường kính và theo căn bậc hai của khối lượng riêng, nên một quả bóng nhẹ có zíc zắc ngắn: Texier và các đồng nghiệp cho $\qty{9.1}{m}$ với một quả bóng chuyền [@texier2016]. Trong mô hình của họ, độ dịch ngang tăng theo $(x/\lambda)^2$, nên một quả bóng phải bay xa hơn $\lambda$ để có độ dịch lớn hơn đường kính của nó [@texier2016]. Với một quả bóng đá, họ cho $\lambda = \qty{13.5}{m}$, và một cú sút điển hình $\qty{30}{m}$, bằng $2{,}2\lambda$ và có đủ chỗ cho một zíc zắc trọn vẹn [@texier2016]. Một đường chuyền ngắn thì ngắn hơn $\lambda$. @fig:kck-knuckle cho thấy một mô hình của những đường đi như vậy.
+trong đó $d$ là đường kính của quả bóng và $\rho_\mathrm{b}$ là khối lượng riêng trung bình của nó [@texier2016]. Độ dài tăng theo đường kính và theo căn bậc hai của khối lượng riêng, nên một quả bóng nhẹ có zíc zắc ngắn: Texier và các đồng nghiệp cho $\qty{9.1}{m}$ với một quả bóng chuyền [@texier2016]. Trong mô hình của họ, độ dịch ngang tăng theo $(x/\lambda)^2$, nên một quả bóng phải bay xa hơn $\lambda$ để có độ dịch lớn hơn đường kính của nó [@texier2016]. Với một quả bóng đá, họ cho $\lambda = \qty{13.5}{m}$, và một cú sút điển hình $\qty{30}{m}$, bằng $2{,}2\lambda$ và có đủ chỗ cho một zíc zắc trọn vẹn [@texier2016]. Quả bóng đá của @sec:kck-flight-without-air có $\rho_\mathrm{b} = \qty{77}{kg/m^3}$. Với nó, @eq:kck-knuckle-length cho $\lambda = \qty{12.8}{m}$, gần với giá trị của họ. Một đường chuyền ngắn thì ngắn hơn $\lambda$. @fig:kck-knuckle cho thấy một mô hình của những đường đi như vậy.
 
 ::: figure fig:kck-knuckle {fig=b1-01-knuckle width=0.9}
 Một mô hình của bóng không xoáy nhìn từ trên xuống: độ dịch ngang $y$ của một quả bóng đá không xoáy theo quãng đường $x$, với một lực ngang đổi dấu sau mỗi nửa $\lambda = \qty{13.5}{m}$. Bốn đường cong chỉ khác nhau ở pha của lực. Độ lớn của lực được chọn cho hình vẽ, sao cho các độ dịch sau $\qty{30}{m}$ gần bằng một đường kính của quả bóng.

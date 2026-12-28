@@ -75,7 +75,7 @@ Xét các đĩa trượt của @ex:noe-slope, tổng khối lượng \qty{0.50}{
 :::
 
 ::: exercise exr:noe-skaters {level=1 kind=computation}
-Hai người trượt băng \qty{50}{kg} và \qty{75}{kg} đứng yên trên mặt băng nhẵn, ở $x = 0$ và $x = \qty{1.0}{m}$. Họ đẩy nhau ra, và người nhẹ hơn chạy đi với \qty{-1.5}{m/s}. (a) Tìm đại lượng bảo toàn $Pt - MX$ của phép đổi vận tốc. (b) Tìm tốc độ của người nặng hơn, và vị trí của cả hai sau \qty{4.0}{s}. (c) Kiểm tra rằng khối tâm không dịch chuyển.
+Hai người trượt băng \qty{50}{kg} và \qty{75}{kg} đứng yên trên mặt băng nhẵn, ở $x = 0$ và $x = \qty{1.0}{m}$. Họ đẩy nhau ra, và người nhẹ hơn chạy đi với \qty{-1.5}{m/s}. (a) Tìm đại lượng bảo toàn $Pt - MX$ của phép chuyển hệ. (b) Tìm tốc độ của người nặng hơn, và vị trí của cả hai sau \qty{4.0}{s}. (c) Kiểm tra rằng khối tâm không dịch chuyển.
 :::
 
 ::: exercise exr:noe-plane-turn {level=2 kind=derivation}

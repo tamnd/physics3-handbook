@@ -70,7 +70,7 @@ Bát không sinh công, nên $\tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta)
 Thế năng hiệu dụng @eq:noe-bowl-ueff của viên bi của @ex:noe-bowl, trên một đơn vị khối lượng, theo $\theta$. Đường nằm ngang là năng lượng của nó. Viên bi chuyển động giữa $24{,}5^\circ$ và $60^\circ$, nơi đường này cắt đường cong. Chấm đánh dấu đáy của đường cong, tại $38^\circ$, nơi một viên bi có $p_\phi$ này có thể chạy vòng ở một độ cao cố định.
 :::
 
-Trong bản chuyển động của @fig:noe-bowl-ueff, bạn đặt tốc độ ban đầu của viên bi. Dưới khoảng \qty{1.49}{m/s} viên bi chìm xuống từ chỗ xuất phát, còn trên mức đó nó leo lên. Hình cho biết góc mà viên bi quay lại và tốc độ của nó ở đó.
+Trong phiên bản chuyển động của @fig:noe-bowl-ueff, bạn đặt tốc độ ban đầu của viên bi. Dưới khoảng \qty{1.49}{m/s} viên bi chìm xuống từ chỗ xuất phát, còn trên mức đó nó leo lên. Hình cho biết góc mà viên bi quay lại và tốc độ của nó ở đó.
 
 ## Một tọa độ có thể che giấu một đối xứng
 

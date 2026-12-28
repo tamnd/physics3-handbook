@@ -23,7 +23,7 @@ reviewed_by: ""
 ## Nguồn và tài liệu đọc thêm
 
 - **Sức căng mặt ngoài và góc tiếp xúc.** OpenStax College Physics trình bày sức căng mặt ngoài, áp suất trong bong bóng và sự dâng mao dẫn trong Mục 11.8 [@urone2022]. Các bảng sức căng mặt ngoài và góc tiếp xúc của sách là những bảng mà chương này dùng. Sách cũng giải bài toán nhựa cây dâng lên trong thân cây.
-- **Nước.** NIST WebBook cho sức căng mặt ngoài, khối lượng riêng và độ nhớt của nước dọc theo đường cong bão hòa của nó [@lemmon2026]. Nó tính sức căng mặt ngoài từ công thức của IAPWS [@iapws2014] và khối lượng riêng từ hệ công thức của Wagner và Pruss [@wagner2002].
+- **Nước.** NIST WebBook cho sức căng mặt ngoài, khối lượng riêng và độ nhớt của nước dọc theo đường cong bão hoà của nó [@lemmon2026]. Nó tính sức căng mặt ngoài từ công thức của IAPWS [@iapws2014] và khối lượng riêng từ hệ công thức của Wagner và Pruss [@wagner2002].
 - **Mao dẫn.** De Gennes, Brochard-Wyart và Quéré viết một cuốn sách ngắn và rõ ràng về giọt, vũng, sự dính ướt và sự dâng mao dẫn, kèm những thí nghiệm đơn giản [@degennes2004]. Sách bàn về độ dày của một vũng và về những chiếc lá sen nhám.
 - **Độ nhớt của nước.** Độ nhớt trong WebBook lấy từ hệ công thức của Huber và nhóm của ông, được IAPWS chấp nhận năm 2008 [@huber2009].
 - **Dòng chảy chậm.** Bài nói của Purcell về sự sống ở số Reynolds thấp giải thích vì sao một con vi khuẩn không thể lướt và vì sao con sò điệp không đi tới đâu [@purcell1977]. Bài cần rất ít phương trình.

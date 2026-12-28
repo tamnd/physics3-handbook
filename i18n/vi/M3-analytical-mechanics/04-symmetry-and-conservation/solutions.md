@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/solutions.md
-source_hash: "e64afe9d"
+source_hash: "d660e9f6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -199,11 +199,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:noe-hoop-camera
-(a) \qty{0.077}{m} và \qty{0.092}{m}. (b) $43^\circ$, $55^\circ$ và $46^\circ$. (c) Khoảng \qty{4.6}{m}.
+(a) \qty{0.077}{m} và \qty{0.092}{m}. (b) $43^\circ$, $55^\circ$ và $46^\circ$. (c) Khoảng \qty{4.5}{m}.
 :::
 
 ::: solution exr:noe-hoop-camera
-(a) Độ sâu là $R\cos 50^\circ = \qty{0.077}{m}$, và hạt cườm cách trục $R\sin 50^\circ = \qty{0.092}{m}$. (b) Một độ dài ở khoảng cách $D - d$ từ điện thoại trông lớn gấp $D/(D - d)$ lần cùng độ dài đó trong mặt phẳng chứa trục. Ở gần nhất, $d = \qty{0.092}{m}$, độ sâu trông như $(\qty{0.077}{m})(0{,}80)/(0{,}708) = \qty{0.087}{m}$, và $\cos\theta = 0{,}726$ cho $43^\circ$. Ở xa nhất, $d = \qty{-0.092}{m}$ cho \qty{0.069}{m} và $55^\circ$. Với vòng nghiêng $45^\circ$, $d = (\qty{0.092}{m})\sin 45^\circ = \qty{0.065}{m}$ cho $46^\circ$. (c) Khung hình ở gần nhất là tệ nhất. Thử các khoảng cách, sai số chỉ xuống dưới $1^\circ$ ở khoảng \qty{4.6}{m}, quá xa để thấy rõ hạt cườm. Vậy hãy chọn những khung hình mà vòng quay mặt về phía máy ảnh.
+(a) Độ sâu là $R\cos 50^\circ = \qty{0.077}{m}$, và hạt cườm cách trục $R\sin 50^\circ = \qty{0.092}{m}$. (b) Một độ dài ở khoảng cách $D - d$ từ điện thoại trông lớn gấp $D/(D - d)$ lần cùng độ dài đó trong mặt phẳng chứa trục. Ở gần nhất, $d = \qty{0.092}{m}$, độ sâu trông như $(\qty{0.077}{m})(0{,}80)/(0{,}708) = \qty{0.087}{m}$, và $\cos\theta = 0{,}726$ cho $43^\circ$. Ở xa nhất, $d = \qty{-0.092}{m}$ cho \qty{0.069}{m} và $55^\circ$. Với vòng nghiêng $45^\circ$, $d = (\qty{0.092}{m})\sin 45^\circ = \qty{0.065}{m}$ cho $46^\circ$. (c) Khung hình ở gần nhất là tệ nhất. Thử các khoảng cách, sai số chỉ xuống dưới $1^\circ$ ở khoảng \qty{4.5}{m}, quá xa để thấy rõ hạt cườm. Vậy hãy chọn những khung hình mà vòng quay mặt về phía máy ảnh.
 :::
 
 ::: answer exr:noe-friction-band

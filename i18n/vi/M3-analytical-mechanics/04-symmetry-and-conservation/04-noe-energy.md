@@ -60,7 +60,7 @@ với $L_z = mR^2\Omega\sin^2\theta$ là mômen động lượng của hạt cư
 Hạt cườm của @ex:noe-hoop-energy, tính bằng máy trong \qty{1.6}{s}. (a) Góc $\theta$ của nó, dao động giữa $20^\circ$ và $78{,}7^\circ$ trong \qty{0.79}{s}. (b) Hàm năng lượng $h$, nằm ngang ở \qty{-6.14}{mJ}, và năng lượng $E$, leo lên \qty{3.83}{mJ} rồi rơi trở lại khi động cơ sinh công rồi lấy công đó lại.
 :::
 
-Trong bản chuyển động của @fig:noe-hoop-energy, bạn đặt tốc độ góc của vòng. Dưới \qty{9.18}{rad/s} hạt cườm dao động qua đáy, còn trên \qty{9.33}{rad/s} nó leo ra xa trục. Ở giữa hai mức đó nó trượt vào phía trục. Trong mọi trường hợp $h$ giữ nguyên còn $E$ thay đổi.
+Trong phiên bản chuyển động của @fig:noe-hoop-energy, bạn đặt tốc độ góc của vòng. Dưới \qty{9.18}{rad/s} hạt cườm dao động qua đáy, còn trên \qty{9.33}{rad/s} nó leo ra xa trục. Ở giữa hai mức đó nó trượt vào phía trục. Trong mọi trường hợp $h$ giữ nguyên còn $E$ thay đổi.
 
 Quy tắc của @sec:noe-cyclic và quy tắc này trông khác nhau, nhưng chúng có chung một dạng. Ở đó một tọa độ vắng mặt trong $\mathcal{L}$, và động lượng của nó được giữ. Ở đây thời gian vắng mặt, và $h$ được giữ. Chương 9 làm cho sự giống nhau này chính xác: $h$ viết theo các động lượng là hàm Hamilton, và thời gian đi cặp với nó như $q_j$ đi cặp với $p_j$.
 

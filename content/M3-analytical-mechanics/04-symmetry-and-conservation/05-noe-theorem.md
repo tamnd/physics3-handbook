@@ -73,7 +73,7 @@ Since $\mathbf{P}$ is constant too, $\mathbf{R} = \mathbf{R}(0) + \mathbf{P}t/M$
 
 *Solution.* The momentum is $P = (\qty{1.0}{kg})(\qty{0.40}{m/s}) + (\qty{3.0}{kg})(\qty{-0.20}{m/s}) = \qty{-0.20}{kg.m/s}$. At $t = 0$, $MX = (\qty{3.0}{kg})(\qty{0.50}{m}) = \qty{1.5}{kg.m}$. So @eq:noe-boost gives $Q = Pt - MX = \qty{-1.5}{kg.m}$, at every time. At \qty{2.0}{s}, $MX = Pt - Q = \qty{1.1}{kg.m}$, and $X = \qty{0.275}{m}$.
 
-*Check.* The spring enters neither $P$ nor $Q$. It makes the carts swing about the centre of mass at $\omega = \sqrt{k(m_1 + m_2)/(m_1m_2)} = \qty{4.0}{rad/s}$. Their speeds about it at the start are $\pm\qty{0.60}{m/s}$ apart, so the spring stretches by at most $\qty{0.60}{m/s}/\omega = \qty{0.15}{m}$, and the carts never meet.
+*Check.* The spring enters neither $P$ nor $Q$. It makes the carts swing about the centre of mass at $\omega = \sqrt{k(m_1 + m_2)/(m_1m_2)} = \qty{4.0}{rad/s}$. At the start the carts approach each other at $\qty{0.60}{m/s}$, so the length of the spring changes by at most $\qty{0.60}{m/s}/\omega = \qty{0.15}{m}$, and the carts never meet.
 :::
 
 ::: figure fig:noe-boost {fig=m3-04-boost width=0.8}

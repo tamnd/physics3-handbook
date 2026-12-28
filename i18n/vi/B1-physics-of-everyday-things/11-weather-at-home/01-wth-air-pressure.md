@@ -1,7 +1,7 @@
 ---
 title: Áp suất không khí
 source: content/B1-physics-of-everyday-things/11-weather-at-home/01-wth-air-pressure.md
-source_hash: "28ef49de"
+source_hash: "2786e97b"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Một đợt không khí lạnh ở Nội Bài, 18 tới 26 tháng 1 năm 2024, 
 
 Cho tới tối ngày 20 tháng 1, gió đông nam mang không khí ấm và ẩm từ biển vào. Nhiệt độ dao động giữa $\qty{20}{°C}$ ban đêm và $\qty{27}{°C}$ buổi chiều. Áp suất lên xuống theo thuỷ triều hằng ngày, trong khoảng từ $\qty{1011}{hPa}$ tới $\qty{1018}{hPa}$. Số đọc thấp nhất rơi vào 15:00 ngày 19 tháng 1, đúng giờ áp suất xuống thấp nhất của thuỷ triều buổi chiều. Từ 21:00 tới nửa đêm ngày 20 tháng 1, gió chuyển sang hướng đông bắc, có mưa nhỏ, và không khí lạnh đi 4 độ. Tới đêm ngày 22 tháng 1, nhiệt độ là $\qty{11}{°C}$, và áp suất ở mức $\qty{1028}{hPa}$. Nó lên tới $\qty{1032}{hPa}$ lúc 9:30 ngày 24 tháng 1.
 
-Ranh giới giữa khối không khí ấm và khối không khí lạnh là một [frông lạnh]{.idx}. Phía sau nó, không khí lạnh từ vùng áp cao trên Trung Quốc tràn xuống phía nam sát mặt đất. Ở cùng áp suất, không khí lạnh đặc hơn không khí ấm, nên một cột không khí lạnh nặng hơn. Áp suất tăng $\qty{21}{hPa}$ ứng với khoảng $\qty{210}{kg}$ không khí nhiều hơn trên mỗi mét vuông. Điểm sương cũng giảm, từ $\qty{20}{°C}$ xuống khoảng $\qty{4}{°C}$, điều mà @sec:wth-humidity giải thích. @sec:wth-storms sẽ trở lại với frông này.
+Ranh giới giữa khối không khí ấm và khối không khí lạnh là một [frông lạnh]{.idx}. Phía sau nó, không khí lạnh từ vùng áp cao trên Trung Quốc tràn xuống phía nam sát mặt đất. Ở cùng áp suất, không khí lạnh đặc hơn không khí ấm, nên một cột không khí lạnh nặng hơn. Mức tăng $\qty{21}{hPa}$ đi từ một đáy của thuỷ triều ngày tới một đỉnh, và khoảng $\qty{4}{hPa}$ trong đó là thuỷ triều. Phần còn lại, $\qty{17}{hPa}$, ứng với khoảng $\qty{170}{kg}$ không khí nhiều hơn trên mỗi mét vuông. Điểm sương cũng giảm, từ $\qty{20}{°C}$ xuống khoảng $\qty{4}{°C}$, điều mà @sec:wth-humidity giải thích. @sec:wth-storms sẽ trở lại với frông này.
 
 ## Bão Yagi
 

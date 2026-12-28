@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nhiều căn bếp có một chiếc nồi áp suất để hầm xương, nấu đậu và thịt dai. Khóa nắp, đặt lên bếp, và sau một lúc quả nặng nhỏ trên nắp bắt đầu lắc lư và xì hơi. Đậu cần hai giờ trong nồi để hở thì chỉ nửa giờ đã mềm. Ngọn lửa vẫn thế, nước cũng vẫn thế, vậy cái gì đã đổi? Chỉ có áp suất bên trong, và @sec:bol-boiling-point đã cho thấy áp suất làm gì với nhiệt độ sôi.
+Nhiều căn bếp có một chiếc nồi áp suất để hầm xương, nấu đậu và thịt dai. Khoá nắp, đặt lên bếp, và sau một lúc quả nặng nhỏ trên nắp bắt đầu lắc lư và xì hơi. Đậu cần hai giờ trong nồi để hở thì chỉ nửa giờ đã mềm. Ngọn lửa vẫn thế, nước cũng vẫn thế, vậy cái gì đã đổi? Chỉ có áp suất bên trong, và @sec:bol-boiling-point đã cho thấy áp suất làm gì với nhiệt độ sôi.
 
 ## Quả nặng trên van
 
-Trong nồi để hở, hơi thoát đi nhanh bằng tốc độ nó sinh ra, và nước sôi ở nhiệt độ sôi của nơi đó. Khóa nắp lại, và hơi không còn chỗ thoát. Nó dồn lại phía trên mặt nước và áp suất của nó tăng lên. Vì nước chỉ sôi khi $p_\mathrm{s}(T)$ bằng áp suất phía trên nó, nhiệt độ sôi cũng tăng theo.
+Trong nồi để hở, hơi thoát đi nhanh bằng tốc độ nó sinh ra, và nước sôi ở nhiệt độ sôi của nơi đó. Khoá nắp lại, và hơi không còn chỗ thoát. Nó dồn lại phía trên mặt nước và áp suất của nó tăng lên. Vì nước chỉ sôi khi $p_\mathrm{s}(T)$ bằng áp suất phía trên nó, nhiệt độ sôi cũng tăng theo.
 
 Phải có gì đó chặn sự tăng ấy, nếu không nồi sẽ nổ. Trên nắp có một ống nhỏ, gọi là lỗ thoát hơi, được đậy bằng một quả nặng đặt lỏng (@fig:bol-cooker). Hơi đẩy quả nặng lên trên diện tích $A$ của lỗ, còn không khí và trọng lực đẩy nó xuống. Khi lực đẩy của hơi thắng, quả nặng nhấc lên, một luồng hơi thoát ra, rồi quả nặng rơi trở lại. Đó là tiếng lắc lư và tiếng xì. Vì vậy áp suất bên trong luôn ở gần
 $$ p = p_\mathrm{a} + \frac{mg}{A} , $$ {#eq:bol-cooker}
@@ -36,19 +36,19 @@ $$ \frac{mg}{A} = \frac{\qty{0.072}{kg} \times \qty{9.81}{m/s^2}}{\qty{7.07e-6}{
 *Kiểm tra.* Gần $\qty{100}{°C}$ đường cong tăng $\qty{3.62}{kPa}$ cho mỗi kelvin, nên $\qty{99.9}{kPa}$ sẽ ứng với $\qty{28}{K}$. Đường cong dốc dần khi lên cao, nên mức tăng thật tới $\qty{120.4}{°C}$ nhỏ hơn. Trên Phan Xi Păng nồi áp suất nguội hơn ở Hà Nội $\qty{5.5}{K}$, nhưng vẫn nóng hơn mọi nồi để hở ở mực nước biển.
 :::
 
-@fig:bol-cooker-curve cho thấy bốn nhiệt độ sôi trên đường cong bão hòa. Cùng một quả nặng thêm cùng $\qty{99.9}{kPa}$ ở mọi nơi, nhưng không thêm cùng một số kelvin. Trên Phan Xi Păng nó thêm $\qty{25.4}{K}$, ở Hà Nội $\qty{20.5}{K}$, vì đường cong thoải hơn ở phía dưới.
+@fig:bol-cooker-curve cho thấy bốn nhiệt độ sôi trên đường cong bão hoà. Cùng một quả nặng thêm cùng $\qty{99.9}{kPa}$ ở mọi nơi, nhưng không thêm cùng một số kelvin. Trên Phan Xi Păng nó thêm $\qty{25.4}{K}$, ở Hà Nội $\qty{20.5}{K}$, vì đường cong thoải hơn ở phía dưới.
 
 ::: figure fig:bol-cooker-curve {fig=b1-07-cooker-curve width=0.85}
-Áp suất hơi bão hòa của nước từ $\qty{60}{°C}$ đến $\qty{130}{°C}$, từ bộ dữ liệu `water-properties` [@lemmon2026]. Các đường chấm đánh dấu một nồi để hở và một nồi áp suất có áp suất dư $\qty{99.9}{kPa}$, ở Hà Nội và trên Phan Xi Păng. Chúng gặp đường cong tại $\qty{99.9}{°C}$ và $\qty{120.4}{°C}$ ở Hà Nội, và tại $\qty{89.5}{°C}$ và $\qty{114.9}{°C}$ trên Phan Xi Păng.
+Áp suất hơi bão hoà của nước từ $\qty{60}{°C}$ đến $\qty{130}{°C}$, từ bộ dữ liệu `water-properties` [@lemmon2026]. Các đường chấm đánh dấu một nồi để hở và một nồi áp suất có áp suất dư $\qty{99.9}{kPa}$, ở Hà Nội và trên Phan Xi Păng. Chúng gặp đường cong tại $\qty{99.9}{°C}$ và $\qty{120.4}{°C}$ ở Hà Nội, và tại $\qty{89.5}{°C}$ và $\qty{114.9}{°C}$ trên Phan Xi Păng.
 :::
 
-Nắp nồi phải chịu được áp suất này. Một cái nắp rộng $\qty{22}{cm}$ có diện tích $\qty{0.0380}{m^2}$, và $\qty{99.9}{kPa}$ ép lên nó với $\qty{3.80}{kN}$. Đó là trọng lượng của $\qty{387}{kg}$, như thể năm người lớn đứng trên nắp, chỉ khác là lực đẩy từ bên trong ra. Vì vậy nắp khóa chặt vào miệng nồi, và nồi có thêm một van thứ hai, mở ra nếu lỗ thoát hơi bị tắc.
+Nắp nồi phải chịu được áp suất này. Một cái nắp rộng $\qty{22}{cm}$ có diện tích $\qty{0.0380}{m^2}$, và $\qty{99.9}{kPa}$ ép lên nó với $\qty{3.80}{kN}$. Đó là trọng lượng của $\qty{387}{kg}$, như thể năm người lớn đứng trên nắp, chỉ khác là lực đẩy từ bên trong ra. Vì vậy nắp khoá chặt vào miệng nồi, và nồi có thêm một van thứ hai, mở ra nếu lỗ thoát hơi bị tắc.
 
 ## Vì sao thức ăn chín nhanh hơn
 
 Nước nóng hơn làm thức ăn nóng nhanh hơn, nhưng nhanh hơn bao nhiêu thì tùy vào việc nấu phải làm gì. Lấy quả trứng của @ex:cok-egg-60, chín khi tâm của nó đạt $\qty{85}{°C}$. Trong nước $\qty{100}{°C}$, @eq:cok-egg-time cho $\qty{16.9}{min}$ khi lấy trứng từ tủ lạnh. Trong nồi áp suất ở $\qty{120.4}{°C}$, lôgarit là $\ln[2 \times 116{,}4/35{,}4] = 1{,}883$. Thời gian thành $\qty{398.4}{s} \times 1{,}883 = \qty{750}{s}$, hay $\qty{12.5}{min}$, chỉ ngắn hơn khoảng một phần tư. Với quả trứng, nhiệt vẫn phải bò vào bằng dẫn nhiệt, và nước nóng hơn chỉ làm sự bò ấy nhanh lên một chút.
 
-Đậu và thịt dai thì khác. Phần giữa của chúng đạt nhiệt độ của nước trong vài phút, rồi chúng chờ. Phần chậm là một biến đổi hóa học: tinh bột hút nước và các thớ dai của thịt mềm ra. Những biến đổi như vậy cần mỗi phân tử gom được một năng lượng $E$ cho mỗi mol, giống như một phân tử cần $L_\mathrm{v}M$ cho mỗi mol để rời khỏi nước. Vì thế tốc độ của chúng tăng theo cùng thừa số dốc $e^{-E/(RT)}$ như sự bay hơi ở @sec:bol-boiling-point.
+Đậu và thịt dai thì khác. Phần giữa của chúng đạt nhiệt độ của nước trong vài phút, rồi chúng chờ. Phần chậm là một biến đổi hoá học: tinh bột hút nước và các thớ dai của thịt mềm ra. Những biến đổi như vậy cần mỗi phân tử gom được một năng lượng $E$ cho mỗi mol, giống như một phân tử cần $L_\mathrm{v}M$ cho mỗi mol để rời khỏi nước. Vì thế tốc độ của chúng tăng theo cùng thừa số dốc $e^{-E/(RT)}$ như sự bay hơi ở @sec:bol-boiling-point.
 
 Giả sử, như một mô hình, tốc độ của các biến đổi này gấp đôi sau mỗi $\qty{10}{K}$. Nồi áp suất ở Hà Nội nóng hơn nồi để hở $\qty{20.5}{K}$, nên tốc độ tăng $2^{2{,}05} = 4{,}1$ lần. Đậu cần hai giờ trong nồi để hở thì cần $\qty{120}{min}/4{,}1 = \qty{29}{min}$. Việc gấp đôi sau mỗi $\qty{10}{K}$ là một giả thiết, không phải một định luật. Nó ứng với một năng lượng khoảng $\qty{82}{kJ/mol}$ gần $\qty{100}{°C}$, và thức ăn thật khác với nó (@exr:bol-rate).
 

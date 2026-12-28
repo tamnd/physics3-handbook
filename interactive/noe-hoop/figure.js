@@ -10,7 +10,7 @@
 phbFigure("noe-hoop", (function () {
   var RAD = Math.PI / 180, G = 9.81, R = 0.12, MB = 0.005, TH1 = 20 * RAD;
   var W = 360, H = 200, CX = 62, CY = 96, RP = 46;
-  var X0 = 150, X1 = 348, YT = 22, YB = 172, UMIN = -16, UMAX = 24;
+  var X0 = 150, X1 = 348, YT = 22, YB = 168, UMIN = -16, UMAX = 24;
   function PX(d) { return X0 + (X1 - X0) * (d + 180) / 360; }
   function PY(u) { return YB - (YB - YT) * (u - UMIN) / (UMAX - UMIN); }
   function f(x) { return Number(x).toFixed(2); }
@@ -39,7 +39,7 @@ phbFigure("noe-hoop", (function () {
       var a = 0.5 * MB * R * R * v.om * v.om * 1e3, b = MB * G * R * 1e3;      // mJ
       var ueff = function (th) { var s = Math.sin(th); return -a * s * s - b * Math.cos(th); };
       var h = ueff(TH1), c2 = a > 0 ? b / a - Math.cos(TH1) : Infinity, th2, say;
-      if (c2 >= 1) { th2 = -TH1; say = "through"; }
+      if (c2 >= 1) { th2 = -TH1; say = v.om === 0 ? "still" : "through"; }
       else { th2 = Math.acos(c2); say = th2 < TH1 ? "in" : "out"; }
       var e1 = h + 2 * a * Math.sin(TH1) * Math.sin(TH1), e2 = h + 2 * a * Math.sin(th2) * Math.sin(th2);
       return { a: a, b: b, h: h, th2: th2 / RAD, e1: e1, e2: e2, w: e2 - e1, say: say };
@@ -66,11 +66,11 @@ phbFigure("noe-hoop", (function () {
       // the plot: grid, ticks, titles
       for (k = -16; k <= 24; k += 8) {
         out.push(ln(k === 0 ? "ref" : "grid", X0, PY(k), X1, PY(k)));
-        out.push(tx("num", X0 - 4, PY(k) + 3.5, t.num(k, 0), "end"));
+        out.push(tx("num", X0 - 4, PY(k) + 3.5, t.num(k, 0).replace("-", "\u2212"), "end"));
       }
       for (k = -180; k <= 180; k += 90) {
         out.push(ln("tick", PX(k), YB, PX(k), YB + 4));
-        out.push(tx("num", PX(k), YB + 14, t.num(k, 0)));
+        out.push(tx("num", PX(k), YB + 14, t.num(k, 0).replace("-", "\u2212")));
       }
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 8));
       out.push(tx("num", X0 - 20, YT - 10, "(mJ)", "start"));
@@ -86,8 +86,8 @@ phbFigure("noe-hoop", (function () {
       }
       out.push('<polyline class="alt" points="' + pe.join(" ") + '"/>');
       out.push(circ("dot", PX(20), PY(m.h), 3.2), circ("dot-a", PX(m.th2), PY(m.h), 3.2));
-      out.push(tx("num", CX, H - 32, it("h") + " = " + t.num(m.h, 2) + " mJ"));
-      out.push(tx("num", CX, H - 19, it("E") + ": " + t.num(m.e1, 2) + " → " + t.num(m.e2, 2) + " mJ"));
+      out.push(tx("num", CX, H - 32, it("h") + " = " + t.num(m.h, 2).replace("-", "\u2212") + " mJ"));
+      out.push(tx("num", CX, H - 19, it("E") + ": " + t.num(m.e1, 2).replace("-", "\u2212") + " → " + t.num(m.e2, 2).replace("-", "\u2212") + " mJ"));
       return out.join("");
     },
   };

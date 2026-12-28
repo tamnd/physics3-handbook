@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/11-weather-at-home/solutions.md
-source_hash: "242bd004"
+source_hash: "12b01bff"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wth-humidity
-1. Theo @eq:wth-rh, $\varphi = 15{,}8/31{,}7 = 0{,}498$, tức $50\,\%$.
+1. Theo @eq:wth-rh, $\varphi = 15{,}8/31{,}6 = 0{,}500$, tức $50\,\%$.
 2. Không. Điểm sương giữ ở gần $\qty{24}{°C}$ tới $\qty{26}{°C}$ suốt ngày, nên áp suất hơi nước hầu như không đổi. Không khí ấm lên từ $\qty{26}{°C}$ tới $\qty{35}{°C}$, và áp suất bão hoà tăng gần gấp đôi. Cùng một lượng hơi nước chỉ còn là một phần nhỏ hơn của áp suất đó.
 3. Vào tháng 7, điểm sương ở Hà Nội gần $\qty{25}{°C}$, cao hơn nhiều so với $\qty{8}{°C}$ của lon nước. Không khí sát lon nguội xuống dưới điểm sương của nó, và nước đọng lại. Trong đợt không khí lạnh, điểm sương $\qty{4}{°C}$ thấp hơn nhiệt độ của lon, nên không khí sát lon vẫn chưa bão hoà.
 :::
@@ -298,16 +298,16 @@ Hiệu nhiệt độ tăng $6{,}0 - 4{,}5 = \qty{1.5}{K}$ cho mỗi kilômét. V
 :::
 
 ::: answer exr:wth-surge-depth
-(a) Khoảng $\qty{5.5}{km}$. (b) Dày gần gấp bốn lần. (c) Áp suất tăng trên cả vùng áp cao, và không khí phía trên lớp cũng nguội đi.
+(a) Khoảng $\qty{4.4}{km}$. (b) Dày khoảng gấp ba lần. (c) Áp suất tăng trên cả vùng áp cao, và không khí phía trên lớp cũng nguội đi.
 :::
 
 ::: solution exr:wth-surge-depth
-(a) Ở $T = \qty{284.15}{K}$, độ cao thang là $H = \qty{8318}{m}$. Khi đó
-$$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{21}{1011} \times \frac{284.15}{9} \times \qty{8318}{m} = \qty{5.5}{km} . $$
+(a) Bỏ thuỷ triều đi, mức tăng là $\Delta p = 21 - 4 = \qty{17}{hPa}$. Ở $T = \qty{284.15}{K}$, độ cao thang là $H = \qty{8318}{m}$. Khi đó
+$$ D = \frac{\Delta p}{p}\,\frac{T}{\Delta T}\,H = \frac{17}{1011} \times \frac{284.15}{9} \times \qty{8318}{m} = \qty{4.4}{km} . $$
 
-(b) Frông ngày 19 tháng 3 dày $\qty{1.5}{km}$, nên lớp này dày gấp $5{,}5/1{,}5 = 3{,}7$ lần.
+(b) Frông ngày 19 tháng 3 dày $\qty{1.5}{km}$, nên lớp này dày gấp $4{,}4/1{,}5 = 2{,}9$ lần.
 
-(c) Mô hình dồn toàn bộ mức tăng áp suất vào một lớp lạnh sát mặt đất. Nhưng trong ba ngày đó, cả vùng áp cao trên Trung Quốc đã dịch xuống phía nam, và áp suất tăng trên một vùng rộng hàng nghìn kilômét. Không khí phía trên lớp cũng nguội đi. Cả hai thêm trọng lượng mà mô hình gán cho lớp lạnh, nên bề dày tính ra quá lớn. Qua ba ngày, thuỷ triều cũng không triệt tiêu hoàn toàn.
+(c) Mô hình dồn toàn bộ mức tăng áp suất vào một lớp lạnh sát mặt đất. Nhưng trong ba ngày đó, cả vùng áp cao trên Trung Quốc đã dịch xuống phía nam, và áp suất tăng trên một vùng rộng hàng nghìn kilômét. Không khí phía trên lớp cũng nguội đi. Cả hai thêm trọng lượng mà mô hình gán cho lớp lạnh, nên bề dày tính ra quá lớn.
 :::
 
 ::: answer exr:wth-front-slope

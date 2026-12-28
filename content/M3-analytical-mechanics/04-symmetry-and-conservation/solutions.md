@@ -195,11 +195,11 @@ title: Solutions
 :::
 
 ::: answer exr:noe-hoop-camera
-(a) \qty{0.077}{m} and \qty{0.092}{m}. (b) $43^\circ$, $55^\circ$ and $46^\circ$. (c) About \qty{4.6}{m}.
+(a) \qty{0.077}{m} and \qty{0.092}{m}. (b) $43^\circ$, $55^\circ$ and $46^\circ$. (c) About \qty{4.5}{m}.
 :::
 
 ::: solution exr:noe-hoop-camera
-(a) The depth is $R\cos 50^\circ = \qty{0.077}{m}$, and the bead is $R\sin 50^\circ = \qty{0.092}{m}$ from the axis. (b) A length at the distance $D - d$ from the phone looks $D/(D - d)$ times as large as the same length in the plane of the axis. At the nearest, $d = \qty{0.092}{m}$, the depth looks like $(\qty{0.077}{m})(0.80)/(0.708) = \qty{0.087}{m}$, and $\cos\theta = 0.726$ gives $43^\circ$. At the farthest, $d = \qty{-0.092}{m}$ gives \qty{0.069}{m} and $55^\circ$. With the hoop at $45^\circ$, $d = (\qty{0.092}{m})\sin 45^\circ = \qty{0.065}{m}$ gives $46^\circ$. (c) The nearest frame is the worst. Trying distances, the error falls below $1^\circ$ only at about \qty{4.6}{m}, too far for a clear picture of the bead. So pick the frames where the hoop faces the camera.
+(a) The depth is $R\cos 50^\circ = \qty{0.077}{m}$, and the bead is $R\sin 50^\circ = \qty{0.092}{m}$ from the axis. (b) A length at the distance $D - d$ from the phone looks $D/(D - d)$ times as large as the same length in the plane of the axis. At the nearest, $d = \qty{0.092}{m}$, the depth looks like $(\qty{0.077}{m})(0.80)/(0.708) = \qty{0.087}{m}$, and $\cos\theta = 0.726$ gives $43^\circ$. At the farthest, $d = \qty{-0.092}{m}$ gives \qty{0.069}{m} and $55^\circ$. With the hoop at $45^\circ$, $d = (\qty{0.092}{m})\sin 45^\circ = \qty{0.065}{m}$ gives $46^\circ$. (c) The nearest frame is the worst. Trying distances, the error falls below $1^\circ$ only at about \qty{4.5}{m}, too far for a clear picture of the bead. So pick the frames where the hoop faces the camera.
 :::
 
 ::: answer exr:noe-friction-band

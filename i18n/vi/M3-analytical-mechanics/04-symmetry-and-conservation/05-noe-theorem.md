@@ -1,7 +1,7 @@
 ---
 title: Định lí Noether
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/05-noe-theorem.md
-source_hash: "2119f808"
+source_hash: "b3560940"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Họ biến đổi là một đối xứng khi nó biến các chuyển động 
 Một đĩa trượt trên bàn đệm khí, buộc vào chốt bằng lò xo, tính trong \qty{1}{s}. (a) Lò xo kéo như nhau theo mọi phương. Quỹ đạo (xám) và quỹ đạo từ điểm đầu đã quay (đen) là cùng một elip, quay đi $40^\circ$. (b) Lò xo cứng gấp đôi theo $y$: quỹ đạo từ điểm đầu đã quay (đen) không phải là quỹ đạo đã quay (nét đứt).
 :::
 
-Trong bản chuyển động của @fig:noe-family, bạn quay điểm đầu của đĩa trượt một góc bất kì và đặt độ cứng theo $y$. Với các lò xo như nhau, quỹ đạo mới luôn là quỹ đạo cũ đã quay, và hình cho thấy $L_z$ giữ nguyên dọc theo nó. Với các lò xo khác nhau, $L_z$ lúc tăng lúc giảm, và hình cho giá trị nhỏ nhất và lớn nhất của nó.
+Trong phiên bản chuyển động của @fig:noe-family, bạn quay điểm đầu của đĩa trượt một góc bất kì và đặt độ cứng theo $y$. Với các lò xo như nhau, quỹ đạo mới luôn là quỹ đạo cũ đã quay, và hình cho thấy $L_z$ giữ nguyên dọc theo nó. Với các lò xo khác nhau, $L_z$ lúc tăng lúc giảm, và hình cho giá trị nhỏ nhất và lớn nhất của nó.
 
 ## Định lí
 
@@ -62,7 +62,7 @@ $$ Q = m\dot z + mgt . $$ {#eq:noe-fall}
 
 ## Phép biến đổi Galilei
 
-Một đoàn tàu chạy với tốc độ không đổi là một phòng thí nghiệm tốt như sân ga. Trong tàu, mọi hạt có thêm vận tốc $\varepsilon\mathbf{n}$, nên vị trí của chúng thay đổi $\varepsilon\mathbf{n}\,t$ và $\mathbf{K}_i = \mathbf{n}\,t$. Sự đổi hệ quy chiếu này là một phép biến đổi Galilei, một phép đổi vận tốc. Khoảng cách giữa các hạt không đổi, nên $U$ không đổi. Động năng thay đổi, đến bậc nhất, một lượng
+Một đoàn tàu chạy với tốc độ không đổi là một phòng thí nghiệm tốt như sân ga. Trong tàu, mọi hạt có thêm vận tốc $\varepsilon\mathbf{n}$, nên vị trí của chúng thay đổi $\varepsilon\mathbf{n}\,t$ và $\mathbf{K}_i = \mathbf{n}\,t$. Sự đổi hệ quy chiếu này là một phép biến đổi Galilei, một phép chuyển hệ. Khoảng cách giữa các hạt không đổi, nên $U$ không đổi. Động năng thay đổi, đến bậc nhất, một lượng
 
 $$ \delta K = \varepsilon\sum_i m_i\dot{\mathbf{r}}_i\cdot\mathbf{n} = \varepsilon\,\frac{\mathrm{d}}{\mathrm{d}t}\bigl(M\mathbf{R}\cdot\mathbf{n}\bigr) , $$
 
@@ -70,14 +70,14 @@ với $\mathbf{R}$ là vị trí khối tâm. Đó là một đạo hàm toàn p
 
 $$ \mathbf{P}\,t - M\mathbf{R} = \text{hằng số} = -M\mathbf{R}(0) . $$ {#eq:noe-boost}
 
-Vì $\mathbf{P}$ cũng không đổi, $\mathbf{R} = \mathbf{R}(0) + \mathbf{P}t/M$. Khối tâm chuyển động thẳng với tốc độ không đổi. M1 tìm ra điều này từ định luật thứ ba (@eq:cm-motion). Ở đây nó là đại lượng bảo toàn của phép đổi vận tốc.
+Vì $\mathbf{P}$ cũng không đổi, $\mathbf{R} = \mathbf{R}(0) + \mathbf{P}t/M$. Khối tâm chuyển động thẳng với tốc độ không đổi. M1 tìm ra điều này từ định luật thứ ba (@eq:cm-motion). Ở đây nó là đại lượng bảo toàn của phép chuyển hệ.
 
-::: example ex:noe-boost (Đại lượng bảo toàn của phép đổi vận tốc)
-*Bài toán.* Hai xe $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{3.0}{kg}$ trên đệm khí được nối bằng lò xo độ cứng \qty{12}{N/m}, ở chiều dài tự nhiên \qty{0.50}{m}. Lúc $t = 0$ xe 1 ở $x = 0$ và chạy với \qty{0.40}{m/s}, còn xe 2 ở $x = \qty{0.50}{m}$ và chạy với \qty{-0.20}{m/s}. Tìm đại lượng bảo toàn của phép đổi vận tốc dọc theo đường ray, và vị trí khối tâm lúc $t = \qty{2.0}{s}$.
+::: example ex:noe-boost (Đại lượng bảo toàn của phép chuyển hệ)
+*Bài toán.* Hai xe $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{3.0}{kg}$ trên đệm khí được nối bằng lò xo độ cứng \qty{12}{N/m}, ở chiều dài tự nhiên \qty{0.50}{m}. Lúc $t = 0$ xe 1 ở $x = 0$ và chạy với \qty{0.40}{m/s}, còn xe 2 ở $x = \qty{0.50}{m}$ và chạy với \qty{-0.20}{m/s}. Tìm đại lượng bảo toàn của phép chuyển hệ dọc theo đường ray, và vị trí khối tâm lúc $t = \qty{2.0}{s}$.
 
 *Lời giải.* Động lượng là $P = (\qty{1.0}{kg})(\qty{0.40}{m/s}) + (\qty{3.0}{kg})(\qty{-0.20}{m/s}) = \qty{-0.20}{kg.m/s}$. Lúc $t = 0$, $MX = (\qty{3.0}{kg})(\qty{0.50}{m}) = \qty{1.5}{kg.m}$. Vậy @eq:noe-boost cho $Q = Pt - MX = \qty{-1.5}{kg.m}$, ở mọi thời điểm. Lúc \qty{2.0}{s}, $MX = Pt - Q = \qty{1.1}{kg.m}$, và $X = \qty{0.275}{m}$.
 
-*Kiểm tra.* Lò xo không có mặt trong $P$ lẫn $Q$. Nó làm hai xe dao động quanh khối tâm với $\omega = \sqrt{k(m_1 + m_2)/(m_1m_2)} = \qty{4.0}{rad/s}$. Lúc đầu tốc độ của chúng đối với khối tâm chênh nhau $\pm\qty{0.60}{m/s}$, nên lò xo giãn nhiều nhất $\qty{0.60}{m/s}/\omega = \qty{0.15}{m}$, và hai xe không bao giờ chạm nhau.
+*Kiểm tra.* Lò xo không có mặt trong $P$ lẫn $Q$. Nó làm hai xe dao động quanh khối tâm với $\omega = \sqrt{k(m_1 + m_2)/(m_1m_2)} = \qty{4.0}{rad/s}$. Lúc đầu hai xe lại gần nhau với tốc độ $\qty{0.60}{m/s}$, nên chiều dài lò xo thay đổi nhiều nhất $\qty{0.60}{m/s}/\omega = \qty{0.15}{m}$, và hai xe không bao giờ chạm nhau.
 :::
 
 ::: figure fig:noe-boost {fig=m3-04-boost width=0.8}
