@@ -1,7 +1,7 @@
 ---
 title: Các bất biến
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/06-tns-invariants.md
-source_hash: "5ea6dfbe"
+source_hash: "8a96f7fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Với các phép quay, $\det\mathsf{R} = 1$, và một giả vectơ biến đổ
 Một định luật vật lí đặt một vectơ bằng một vectơ, hay một giả vectơ bằng một giả vectơ, vẫn giữ nguyên dạng khi nhìn qua gương. Lực tác dụng lên một điện tích, $q\,\mathbf{v}\times\mathbf{B}$, là tích có hướng của một vectơ với một giả vectơ, nên nó là một vectơ, như $m\mathbf{a}$ mà nó bằng. Trong một thời gian dài, người ta cho rằng mọi định luật đều thuộc loại này. Năm 1956, Ngô Kiện Hùng (Chien-Shiung Wu) và các cộng sự cho spin của các hạt nhân coban-60, vốn là những giả vectơ, xếp thẳng hàng, và thấy rằng các electron sinh ra khi chúng phân rã bay ra chủ yếu theo hướng ngược với spin [@wu1957]. Trong gương, các spin sẽ quay ngược lại nhưng đường đi của các electron thì không, nên các electron sẽ bay ra chủ yếu theo hướng của spin. Thế giới trong gương không phải là thế giới của chúng ta: lực yếu phân biệt được trái với phải.
 
 ::: check chk:tns-invariants
-1. Một trạng thái ứng suất phẳng có $\sigma_{11} = \qty{80}{MPa}$, $\sigma_{22} = \qty{20}{MPa}$ và $\sigma_{12} = \qty{40}{MPa}$. Chỉ từ vết và định thức, hãy tìm các ứng suất chính.
+1. Một trạng thái ứng suất phẳng có $\sigma_{11} = \qty{80}{MPa}$, $\sigma_{22} = \qty{20}{MPa}$ và $\sigma_{12} = \qty{40}{MPa}$. Hãy tìm các ứng suất chính từ vết và định thức, không cần tìm góc của các trục trước.
 2. Bảng có $2$, $2$ và $3$ trên đường chéo và các số không ở ngoài đường chéo có đẳng hướng không? Nó có thể là độ dẫn nhiệt của một tinh thể lập phương không?
 3. Mômen lực $\mathbf{r}\times\mathbf{F}$ là một vectơ hay một giả vectơ? Còn tích $\mathbf{L}\cdot\boldsymbol{\omega}$ thì sao?
 :::

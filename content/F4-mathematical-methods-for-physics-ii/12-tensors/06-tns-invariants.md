@@ -41,7 +41,7 @@ Under turns $\det\mathsf{R} = 1$, and a pseudovector changes exactly as a vector
 A law of physics that sets a vector equal to a vector, or a pseudovector equal to a pseudovector, reads the same in a mirror. The force on a charge, $q\,\mathbf{v}\times\mathbf{B}$, is a vector times a pseudovector in a cross product, so it is a vector, like the $m\mathbf{a}$ it equals. For a long time every law was thought to be of this kind. In 1956 Chien-Shiung Wu and her colleagues lined up the spins of cobalt-60 nuclei, which are pseudovectors, and found that the electrons of their decay come out mostly opposite to the spins [@wu1957]. In a mirror the spins would turn round but the paths of the electrons would not, so the electrons would come out mostly along the spins. The mirror world is not ours: the weak force tells left from right.
 
 ::: check chk:tns-invariants
-1. A plane stress has $\sigma_{11} = \qty{80}{MPa}$, $\sigma_{22} = \qty{20}{MPa}$ and $\sigma_{12} = \qty{40}{MPa}$. Find the principal stresses from the trace and the determinant alone.
+1. A plane stress has $\sigma_{11} = \qty{80}{MPa}$, $\sigma_{22} = \qty{20}{MPa}$ and $\sigma_{12} = \qty{40}{MPa}$. Find the principal stresses from the trace and the determinant, without first finding the angle of the axes.
 2. Is the table with $2$, $2$ and $3$ on its diagonal and zeros off it isotropic? Could it be the conductivity of a cubic crystal?
 3. Is the torque $\mathbf{r}\times\mathbf{F}$ a vector or a pseudovector? And the product $\mathbf{L}\cdot\boldsymbol{\omega}$?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/08-tns-misconceptions.md
-source_hash: "e0faf6cc"
+source_hash: "cc8a6020"
 translator: agent
 reviewed_by: ""
 ---

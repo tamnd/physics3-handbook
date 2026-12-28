@@ -25,5 +25,5 @@ Each diagonal entry does depend on the axes, but their sum does not. The trace i
 :::
 
 ::: misconception mis:tns-pseudo-sign (A pseudovector is a vector with a sign error)
-Under turns a pseudovector changes exactly as a vector does, so no sign is wrong in any set of right-handed axes. Only in a mirror does it pick up the extra factor $\det\mathsf{R} = -1$ (@sec:tns-invariants). The image of a spinning wheel really does turn the way that the factor says (@fig:tns-mirror). A pseudovector is the antisymmetric table $a_jb_k - a_kb_j$ written with three numbers, and the weak force, which tells left from right, shows that the difference is physics, not bookkeeping.
+Under turns a pseudovector changes exactly as a vector does, so no sign is wrong in any set of right-handed axes. Only in a mirror does it pick up the extra factor $\det\mathsf{R} = -1$ (@sec:tns-invariants). The image of a spinning wheel does turn the way that the factor says (@fig:tns-mirror). A pseudovector is the antisymmetric table $a_jb_k - a_kb_j$ written with three numbers, and the weak force, which tells left from right, shows that the difference is physics, not bookkeeping.
 :::

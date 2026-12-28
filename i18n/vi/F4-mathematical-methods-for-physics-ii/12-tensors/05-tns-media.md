@@ -1,7 +1,7 @@
 ---
 title: Tenxơ của một môi trường
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/05-tns-media.md
-source_hash: "32afd9eb"
+source_hash: "fa69194c"
 translator: agent
 reviewed_by: ""
 ---

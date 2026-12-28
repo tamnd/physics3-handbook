@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/exercises.md
-source_hash: "bbe7c799"
+source_hash: "970b906d"
 translator: agent
 reviewed_by: ""
 ---

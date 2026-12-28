@@ -109,7 +109,7 @@ In a plate of quartz cut along its axis, the slope $-\nabla T$ makes the angle $
 ## Invariants
 
 ::: exercise exr:tns-invariants-phone {level=1 kind=computation}
-In axes turned by $25.9^\circ$ in the face of the phone, so that $x'_1$ runs along the diagonal, the face block of its inertia tensor has $I'_{11} = \qty{1.191e-4}{kg m^2}$, $I'_{22} = \qty{2.661e-4}{kg m^2}$ and $I'_{12} = \qty{9.322e-5}{kg m^2}$. (a) Find the trace and the determinant of the block. (b) Find the principal moments from them alone, and compare them with $I_1$ and $I_2$ of @ex:tns-phone. (c) Find the trace of the whole tensor, with $I_3 = \qty{3.84e-4}{kg m^2}$.
+In axes turned by $25.9^\circ$ in the face of the phone, so that $x'_1$ runs along the diagonal, the face block of its inertia tensor has $I'_{11} = \qty{1.191e-4}{kg m^2}$, $I'_{22} = \qty{2.661e-4}{kg m^2}$ and $I'_{12} = \qty{9.322e-5}{kg m^2}$. (a) Find the trace and the determinant of the block. (b) Find the principal moments from these two numbers only, and compare them with $I_1$ and $I_2$ of @ex:tns-phone. (c) Find the trace of the whole tensor, with $I_3 = \qty{3.84e-4}{kg m^2}$.
 :::
 
 ::: exercise exr:tns-cubic {level=2 kind=derivation}
