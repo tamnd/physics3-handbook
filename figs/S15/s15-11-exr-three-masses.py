@@ -26,7 +26,7 @@ ALT = ("A straight light rod drawn from left to right with three round bodies on
        "A small circle with a dot on A and another on B mark the two axes, at right angles to the page.")
 
 
-@figure("s15-11-exr-three-masses", size=(3.4, 0.95), alt=ALT)
+@figure("s15-11-exr-three-masses", size=(3.7, 1.5), alt=ALT)
 def picture(c):
     c.segment((XS[0], 0.0), (XS[2], 0.0), color="ink", width=style.CURVE)
     for x, r, m, n in zip(XS, RB, MASS, NAMES):
