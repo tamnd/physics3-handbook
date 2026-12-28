@@ -1,7 +1,7 @@
 ---
 title: Tốc độ và nguy cơ
 source: content/B1-physics-of-everyday-things/12-safety/05-saf-risk.md
-source_hash: "165f3b7f"
+source_hash: "3a5eaefc"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ P = \frac{1}{1 + e^{-z}} , \qquad z = -7.850 + 0.1095\, \frac{v}{\qty{1}{km/h
 
 Đường cong này không chính xác tuyệt đối. Mẫu chỉ có 66 ca tử vong, nên sai số của đường khớp khá rộng. Ở $\qty{48}{km/h}$ (30 dặm một giờ), giá trị tốt nhất là $7{,}1\,\%$, nhưng khoảng tin cậy $95\,\%$ trải từ 2,5 tới $19\,\%$. Ở $\qty{64}{km/h}$, giá trị tốt nhất là $31\,\%$, và khoảng tin cậy trải từ 7,8 tới $70\,\%$. @fig:saf-risk vẽ đường cong cùng các khoảng ấy. Hình còn vẽ nguy cơ ở 30 và 40 dặm một giờ theo hai nghiên cứu khác, được Richards khớp theo cùng một cách. Nghiên cứu của Ashton và Mackay ở Anh vào thập niên 1970 cho nguy cơ cao hơn. Nghiên cứu GIDAS của Đức, với 490 người đi bộ từ 15 tuổi trở lên bị đâm từ năm 1999 tới 2007, cho nguy cơ thấp hơn [@rosen2009]. Khoảng tin cậy của mỗi đường cong đều chứa các đường cong kia.
 
-::: figure fig:saf-risk {fig=b1-12-risk width=0.9}
+::: figure fig:saf-risk {fig=b1-12-risk width=0.9 interactive=saf-risk}
 Nguy cơ tử vong của người đi bộ bị đầu ô tô đâm, theo tốc độ va chạm. Đường cong là đường khớp logistic của @eq:saf-risk cho 197 người đi bộ ở mọi lứa tuổi ở Anh, từ năm 2000 tới 2009, có trọng số theo số liệu toàn quốc. Các vạch là khoảng tin cậy $95\,\%$ của nó [@richards2010]. Các vòng tròn rỗng là nghiên cứu của Ashton và Mackay (Anh, thập niên 1970, mọi lứa tuổi) ở 30 và 40 dặm một giờ. Các chấm đặc là GIDAS (Đức, 1999 tới 2007, từ 15 tuổi trở lên) ở cùng các tốc độ ấy [@richards2010; @rosen2009]. Cả hai được vẽ lệch sang hai bên tốc độ một chút để không che các vạch.
 :::
 

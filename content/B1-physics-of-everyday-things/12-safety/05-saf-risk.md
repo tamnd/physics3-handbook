@@ -16,7 +16,7 @@ The logistic curve rises from 0 to 1 in the shape of an S (math3:P2). At $\qty{3
 
 The curve is not exact. With 66 deaths in the sample, the fit has a wide range of error. At $\qty{48}{km/h}$ (30 miles per hour) the best value is $7.1\,\%$, but the range of $95\,\%$ confidence runs from 2.5 to $19\,\%$. At $\qty{64}{km/h}$ the best value is $31\,\%$, and the range runs from 7.8 to $70\,\%$. @fig:saf-risk shows the curve with these ranges. It also shows the risks at 30 and 40 miles per hour from two other studies, which Richards fitted in the same way. The study of Ashton and Mackay in Great Britain in the 1970s gives higher risks. The German study GIDAS, of 490 pedestrians aged 15 and over hit from 1999 to 2007, gives lower ones [@rosen2009]. The ranges of each curve enclose the other curves.
 
-::: figure fig:saf-risk {fig=b1-12-risk width=0.9}
+::: figure fig:saf-risk {fig=b1-12-risk width=0.9 interactive=saf-risk}
 The risk of death of a pedestrian hit by the front of a car, against the impact speed. The curve is the logistic fit of @eq:saf-risk to 197 pedestrians of all ages in Great Britain, 2000 to 2009, weighted to the national numbers. The bars are its ranges of $95\,\%$ confidence [@richards2010]. The open circles are the study of Ashton and Mackay (Great Britain, 1970s, all ages) at 30 and 40 miles per hour. The filled dots are GIDAS (Germany, 1999 to 2007, ages 15 and over) at the same speeds [@richards2010; @rosen2009]. Both are drawn a little to each side of the speed, so that they do not cover the bars.
 :::
 

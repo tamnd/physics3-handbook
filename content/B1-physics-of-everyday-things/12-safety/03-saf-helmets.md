@@ -68,7 +68,7 @@ Mills and Gilchrist measured the force against the crush for a real helmet on a 
 $$ a_\mathrm{max} = \qty{5.42}{m/s} \times \sqrt{\frac{\qty{2.53e5}{N/m}}{\qty{4.7}{kg}}} = \qty{1.26e3}{m/s^2} = 128\,g . $$
 The foam crushes by $\qty{23}{mm}$, and the head stops in a quarter of a period, $\qty{6.8}{ms}$. The whole pulse of the model, with its bounce, lasts $\qty{13.5}{ms}$. The measured peak of the same helmet in that test was 132 $g$. @fig:saf-head-drop compares the head with and without the helmet.
 
-::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9}
+::: figure fig:saf-head-drop {fig=b1-12-head-drop width=0.9 interactive=saf-helmet}
 The deceleration of a head of $\qty{4.7}{kg}$ that hits a flat surface at $\qty{5.42}{m/s}$, in the spring model. The model gives all the energy back, so each pulse includes the bounce. With a helmet ($\qty{253}{N/mm}$, the slope measured by @mills2003), the pulse peaks at 128 $g$ and lasts $\qty{13.5}{ms}$. Without a helmet (the headform with a scalp, $\qty{2800}{N/mm}$), it peaks at 427 $g$ and lasts $\qty{4.1}{ms}$. The dashed line is the limit of 250 $g$ of EN 1078 [@en1078].
 :::
 
