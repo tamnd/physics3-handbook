@@ -1,7 +1,7 @@
 ---
 title: Thế của một điện tích bất kì
 source: content/F4-mathematical-methods-for-physics-ii/11-green/04-grn-poisson.md
-source_hash: "4b538bb3"
+source_hash: "24247234"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,21 +41,21 @@ Một điện tích $q$ ở độ cao $z_0$ phía trên một tấm nối đất
 :::
 
 ::: example ex:grn-toner (Một hạt mực trên trống)
-Máy in laser vẽ hình của một trang giấy bằng điện tích lên một cái trống, rồi rắc mực lên trống. Mỗi hạt mực là một viên nhựa đường kính khoảng \qty{8}{\mu m}, khối lượng riêng \qty{1100}{kg/m^3}, mang điện tích \qty{20}{\mu C} trên mỗi gam. Coi trống là một tấm phẳng nối đất, và điện tích của hạt là một điểm ở tâm của nó. Hạt bám vào kim loại với lực bao nhiêu, và lực ấy so với trọng lượng của nó thế nào?
+Máy in laser vẽ hình của một trang giấy bằng điện tích lên một cái trống, rồi rắc mực lên trống. Mỗi hạt mực là một viên nhựa đường kính khoảng \qty{8}{\micro m}, khối lượng riêng \qty{1100}{kg/m^3}, mang điện tích \qty{20}{\micro C} trên mỗi gam. Coi trống là một tấm phẳng nối đất, và điện tích của hạt là một điểm ở tâm của nó. Hạt bám vào kim loại với lực bao nhiêu, và lực ấy so với trọng lượng của nó thế nào?
 
-*Ước lượng.* Ảnh nằm cách hạt \qty{8}{\mu m}. Với điện tích cỡ $q \approx \qty{6e-15}{C}$, lực vào khoảng $9\times 10^9\times(6\times 10^{-15})^2/(8\times 10^{-6})^2$ niutơn, cỡ \qty{5e-9}{N}. Hạt nặng khoảng \qty{3e-12}{N}, nên lực ảnh hẳn phải lớn hơn vài nghìn lần.
+*Ước lượng.* Ảnh nằm cách hạt \qty{8}{\micro m}. Với điện tích cỡ $q \approx \qty{6e-15}{C}$, lực vào khoảng $9\times 10^9\times(6\times 10^{-15})^2/(8\times 10^{-6})^2$ niutơn, cỡ \qty{5e-9}{N}. Hạt nặng khoảng \qty{3e-12}{N}, nên lực ảnh hẳn phải lớn hơn vài nghìn lần.
 
-*Lời giải.* Hạt có bán kính $z_0 = \qty{4}{\mu m}$ và khối lượng $\tfrac{4}{3}\pi z_0^3\times\qty{1100}{kg/m^3} = \qty{2.95e-13}{kg}$, nên nó mang $q = \qty{20}{\mu C/g}\times\qty{2.95e-10}{g} = \qty{5.90e-15}{C}$. Theo @eq:grn-image-force
+*Lời giải.* Hạt có bán kính $z_0 = \qty{4}{\micro m}$ và khối lượng $\tfrac{4}{3}\pi z_0^3\times\qty{1100}{kg/m^3} = \qty{2.95e-13}{kg}$, nên nó mang $q = \qty{20}{\micro C/g}\times\qty{2.95e-10}{g} = \qty{5.90e-15}{C}$. Theo @eq:grn-image-force
 $$ F = \frac{(\qty{5.90e-15}{C})^2}{16\pi\times\qty{8.854e-12}{F/m}\times(\qty{4.0e-6}{m})^2} = \qty{4.9e-9}{N} . $$
 Trọng lượng là $mg = \qty{2.89e-12}{N}$, nên hạt bám với lực khoảng $1700$ lần trọng lượng của nó. Trọng lực không thể làm nó rơi ra, và lật ngược trống cũng chẳng thay đổi gì.
 
-*Kiểm tra.* Lực này là lực giữa hai điện tích $q$ và $-q$ cách nhau \qty{8}{\mu m}, đúng như ước lượng. Một cách kiểm tra khác là công. Kéo hạt từ trống ra thật xa cần một công bằng tích phân của @eq:grn-image-force theo $z_0$, tức $q^2/(16\pi\varepsilon_0 z_0) = \qty{1.95e-14}{J}$. Nâng nó lên \qty{1}{mm} ngược trọng lực cần $mgh = \qty{2.9e-15}{J}$, nên gỡ nó khỏi kim loại cũng tốn như nâng nó lên \qty{7}{mm}.
+*Kiểm tra.* Lực này là lực giữa hai điện tích $q$ và $-q$ cách nhau \qty{8}{\micro m}, đúng như ước lượng. Một cách kiểm tra khác là công. Kéo hạt từ trống ra thật xa cần một công bằng tích phân của @eq:grn-image-force theo $z_0$, tức $q^2/(16\pi\varepsilon_0 z_0) = \qty{1.95e-14}{J}$. Nâng nó lên \qty{1}{mm} ngược trọng lực cần $mgh = \qty{2.9e-15}{J}$, nên gỡ nó khỏi kim loại cũng tốn như nâng nó lên \qty{7}{mm}.
 :::
 
-Vì vậy máy in di chuyển mực bằng điện trường, chứ không bằng trọng lực hay không khí. Một điện trường $E$ kéo hạt với lực $qE$, và muốn thắng lực ảnh thì cần $E > F/q = \qty{8.3e5}{V/m}$, tức \qty{0.83}{V} trên mỗi micromét. Máy in chuyển mực sang giấy bằng một điện trường cỡ đó hoặc mạnh hơn. Lực đo được giữa mực và kim loại thường lớn gấp vài lần lực ảnh, vì điện tích nằm thành từng mảng gần chỗ tiếp xúc chứ không ở tâm [@schein1992]. Mô hình ảnh cho bậc độ lớn của lực và cho biết lực thay đổi thế nào khi hạt nhỏ đi: với điện tích trên mỗi gam cố định, $q$ tỉ lệ với $z_0^3$, nên lực tỉ lệ với $z_0^4$, trọng lượng tỉ lệ với $z_0^3$, và tỉ số của chúng tỉ lệ với $z_0$. Hạt nhỏ đi một nửa thì số lần trọng lượng mà nó bám được cũng giảm một nửa (@fig:grn-toner).
+Vì vậy máy in di chuyển mực bằng điện trường, chứ không bằng trọng lực hay không khí. Một điện trường $E$ kéo hạt với lực $qE$, và muốn thắng lực ảnh thì cần $E > F/q = \qty{8.3e5}{V/m}$, tức \qty{0.83}{V} trên mỗi micrômét. Máy in chuyển mực sang giấy bằng một điện trường cỡ đó hoặc mạnh hơn. Lực đo được giữa mực và kim loại thường lớn gấp vài lần lực ảnh, vì điện tích nằm thành từng mảng gần chỗ tiếp xúc chứ không ở tâm [@schein1992]. Mô hình ảnh cho bậc độ lớn của lực và cho biết lực thay đổi thế nào khi hạt nhỏ đi: với điện tích trên mỗi gam cố định, $q$ tỉ lệ với $z_0^3$, nên lực tỉ lệ với $z_0^4$, trọng lượng tỉ lệ với $z_0^3$, và tỉ số của chúng tỉ lệ với $z_0$. Hạt nhỏ đi một nửa thì số lần trọng lượng mà nó bám được cũng giảm một nửa (@fig:grn-toner).
 
 ::: figure fig:grn-toner {fig=f4-11-toner width=1}
-Hạt mực của @ex:grn-toner. (a) Hạt nằm trên trống, ảnh $-q$ của nó bên trong kim loại (nét đứt), điện tích trên kim loại (các chấm màu nhấn), và lực ảnh, \qty{4.9e-9}{N}, đặt cạnh trọng lượng, \qty{2.9e-12}{N}, vẽ dài hơn thật rất nhiều. (b) Lực ảnh và trọng lượng tính bằng niutơn theo đường kính hạt, từ \qty{2}{\mu m} tới \qty{20}{\mu m}, với \qty{20}{\mu C/g}, trên các thang lũy thừa của mười. Cả hai đường đều đi lên, lực ảnh theo $d^4$ và trọng lượng theo $d^3$; ở \qty{8}{\mu m} tỉ số của chúng là $1700$ (các chấm).
+Hạt mực của @ex:grn-toner. (a) Hạt nằm trên trống, ảnh $-q$ của nó bên trong kim loại (nét đứt), điện tích trên kim loại (các chấm màu nhấn), và lực ảnh, \qty{4.9e-9}{N}, đặt cạnh trọng lượng, \qty{2.9e-12}{N}, vẽ dài hơn thật rất nhiều. (b) Lực ảnh và trọng lượng tính bằng niutơn theo đường kính hạt, từ \qty{2}{\micro m} tới \qty{20}{\micro m}, với \qty{20}{\micro C/g}, trên các thang lũy thừa của mười. Cả hai đường đều đi lên, lực ảnh theo $d^4$ và trọng lượng theo $d^3$; ở \qty{8}{\micro m} tỉ số của chúng là $1700$ (các chấm).
 :::
 
 ::: check chk:grn-poisson
