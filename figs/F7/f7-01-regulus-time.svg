@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.3pt" height="179.08pt" viewBox="0 0 309.3 179.08">
 <!-- figure f7-01-regulus-time from figs/F7/f7-01-regulus-time.py, function regulus_time; fig:rdp-regulus-time -->
-<metadata id="m3-figure">{"name": "f7-01-regulus-time", "source": "figs/F7/f7-01-regulus-time.py", "function": "regulus_time", "labels": ["fig:rdp-regulus-time"], "sha256": "0687a1f773eb76322d1fdc24d9b25a40e5960d9698c000c82be7f8b419e872c3", "alt": "A graph of the longitude of Regulus in degrees, from 118 to 126, against the year from 200 BCE to AD 200. A solid straight line rises from about 119.4 to about 124.9, labelled true. A hollow mark at 128 BCE and 119.83 degrees is labelled Hipparchus, and a hollow mark at AD 139 and 122.5 degrees is labelled Ptolemy. A dashed line through the two hollow marks rises less steeply and is labelled 1 degree in 100 years."}</metadata>
+<metadata id="m3-figure">{"name": "f7-01-regulus-time", "source": "figs/F7/f7-01-regulus-time.py", "function": "regulus_time", "labels": ["fig:rdp-regulus-time"], "sha256": "4c226fc938c7a1e9a60e304b0c74d665983c95459cbb784f3d3d3ed0dc0dbab9", "alt": "A graph of the longitude of Regulus in degrees, from 118 to 126, against the year from 200 BCE to AD 200. A solid straight line rises from about 119.4 to about 124.9, labelled true. A hollow mark at 128 BCE and 119.83 degrees is labelled Hipparchus, and a hollow mark at AD 139 and 122.5 degrees is labelled Ptolemy. A dashed line through the two hollow marks rises less steeply and is labelled 1 degree in 100 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
