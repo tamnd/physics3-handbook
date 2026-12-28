@@ -22,7 +22,7 @@ For our packet it is 0.171. The beam of one energy had 0.169. When the energies 
 
 The fast waves of the packet get through more easily than the slow ones. So the packet behind the barrier is not a small copy of the first. It contains more of the fast waves, @fig:tnl-filter.
 
-::: figure fig:tnl-filter {fig=q2-03-filter width=1}
+::: figure fig:tnl-filter {fig=q2-03-filter width=0.8}
 The energies in a packet of $\sigma_x = \qty{1.0}{nm}$ before and behind a barrier of $\qty{2.0}{eV}$ and $\qty{1.0}{nm}$. Dashed: the incoming packet, $w(E)$. Solid: the packet behind the barrier. Both have the area 1.
 :::
 

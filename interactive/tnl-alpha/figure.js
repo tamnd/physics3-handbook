@@ -33,7 +33,7 @@ phbFigure("tnl-alpha", (function () {
     ["Th", 90, 218, 9.8491, 1.220e-07], ["Sg", 106, 260, 9.9006, 1.707e-02], ["Hs", 108, 266, 10.3457, 3.947e-03],
     ["Hs", 108, 264, 10.5908, 1.000e+00]
   ];
-  var W = 420, HT = 226, X0 = 34, X1 = 262, Y0 = 196, XA = 352, RM = 70;
+  var W = 420, HT = 226, X0 = 34, X1 = 262, Y0 = 196, XA = 330, RM = 70;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
@@ -53,7 +53,7 @@ phbFigure("tnl-alpha", (function () {
       var g = 2 * r2 * Math.sqrt(2 * mu * d[3]) / HC * (b - Math.sin(b) * Math.cos(b));
       var t = Math.LN2 * 2 * r1 / (Math.sqrt(2 * d[3] / mu) * C) * Math.exp(g), x = log10(t / d[4]);
       return { q: d[3], r2: r2, g: g, lc: log10(t), lm: log10(d[4]),
-        say: x < -2 ? "off" : x < -0.6 ? "short" : x > 0.6 ? "long" : "good" };
+        say: x < -2 ? "off" : x < -0.6 ? "short" : "good" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + HT + '"/>'];
@@ -86,10 +86,11 @@ phbFigure("tnl-alpha", (function () {
         out.push(ln("tick", XA - 4, sl(l), XA + 4, sl(l)),
           tx("num", XA - 8, sl(l) + 4, l ? "10" + sup(t.num(l, 0)) : "1", "end"));
       });
-      out.push(tx("lab", XA, 16, vi ? "chu kì bán rã (s)" : "half-life (s)"));
+      out.push(tx("lab", XA + 25, 16, vi ? "chu kì bán rã (s)" : "half-life (s)"));
       out.push('<circle class="fill-a" cx="' + f(XA + 14) + '" cy="' + f(sl(m.lc)) + '" r="4"/>');
       out.push('<circle class="fill-ink" cx="' + f(XA + 36) + '" cy="' + f(sl(m.lm)) + '" r="4"/>');
-      out.push(tx("num", XA + 14, Y0 + 16, vi ? "tính" : "comp."), tx("num", XA + 40, Y0 + 28, vi ? "đo" : "meas."));
+      out.push(tx("num", XA + 14, Y0 + 14, vi ? "tính" : "computed"));
+      out.push(tx("num", XA + 36, Y0 + 26, vi ? "đo" : "measured"));
       return out.join("");
     },
   };

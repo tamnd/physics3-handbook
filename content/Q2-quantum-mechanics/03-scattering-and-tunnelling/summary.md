@@ -15,7 +15,7 @@ title: Summary
 - A barrier of any shape. $T \approx e^{-G}$, where $G$ is twice the area under $\kappa(x)$ between the turning points (@eq:tnl-gamow). A round hill has $G = \pi\kappa_\mathrm{m}c$ (@eq:tnl-round), and a box of the same height and width $4\kappa_\mathrm{m}c$.
 - Alpha decay. The alpha particle tunnels through the electric hill of the nucleus. The half-life is $\ln 2\,(2r_1/v)\,e^G$ (@eq:tnl-gamow-hill, @eq:tnl-alpha-life). With one fitted radius constant the model follows 81 half-lives over 25 powers of ten, with a typical miss of a factor of 2.2 (@fig:tnl-alpha-fit).
 - A gap between two metals. The current goes as $e^{-2\kappa s}$ (@eq:tnl-gap-current). For $\qty{4.5}{eV}$ it falls by a factor of 8.8 for each $\qty{0.10}{nm}$. The scanning tunnelling microscope uses this.
-- Field emission. A strong field makes the barrier at a metal surface thin, with $G = \frac43\kappa\phi/(e\mathcal E)$ (@eq:tnl-field). At $\qty{4}{V/nm}$ and $\qty{4.5}{eV}$, $G = 16.3$.
+- Field emission. A strong field makes the barrier at a metal surface thin, with $G = \frac43\kappa\phi/(e\mathcal{E})$ (@eq:tnl-field). At $\qty{4}{V/nm}$ and $\qty{4.5}{eV}$, $G = 16.3$.
 - A packet. The wave splits and the electron does not. $T$ is the mean of $T(E)$ over the energies in the packet (@eq:tnl-packet). The barrier is a filter that prefers the fast waves.
 - Time. The peak behind a thick barrier comes out early, but no signal is faster than light. A tunnelling time has a meaning only together with the clock that measures it (@sec:tnl-packets).
 - Light has a tail too. Beyond the critical angle it crosses a thin gap of air. For green light and glass at $45^\circ$ half of it crosses a gap of $\qty{0.16}{\micro m}$ (@lab:tnl-prism).
@@ -58,7 +58,7 @@ title: Summary
 | $\phi$ | work function | @sec:tnl-microscope |
 | $s$ | distance between two pieces of metal | @sec:tnl-microscope |
 | $V$, $I$ | voltage and current | @sec:tnl-microscope |
-| $\mathcal E$ | electric field strength | @sec:tnl-microscope |
+| $\mathcal{E}$ | electric field strength | @sec:tnl-microscope |
 | $w(E)$ | distribution of the energy in a packet | @sec:tnl-packets |
 | $\sigma_x$ | width of a packet | @sec:tnl-packets |
 | $n$ | refractive index | @sec:tnl-prism-lab |

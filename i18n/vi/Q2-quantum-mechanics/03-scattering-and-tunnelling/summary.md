@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/summary.md
-source_hash: "6aa7387e"
+source_hash: "91a1000e"
 translator: agent
 reviewed_by: ""
 ---

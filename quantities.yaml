@@ -8130,3 +8130,93 @@
   dim: L^3 M T^-2
   unit: J m
   home: Q2/03-scattering-and-tunnelling
+- symbol: 'G'
+  name: exponent of the transmission through a hill
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_1'
+  name: inner turning point of a hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_2'
+  name: outer turning point of a hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\kappa_\mathrm{m}'
+  name: largest constant of the tail in a hill
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'b'
+  name: half of the width of a hill at its foot
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'c'
+  name: half of the width of a hill at the energy of the particle
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'Q'
+  name: energy that an alpha decay sets free
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_1'
+  name: inner turning point of the nuclear hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_2'
+  name: outer turning point of the nuclear hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_0'
+  name: constant of the nuclear radius
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\beta_1'
+  name: angle with the cosine of the root of r_1 over r_2
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 't_{1/2}'
+  name: half-life of an alpha decay
+  dim: T
+  unit: s
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 's'
+  name: distance between two pieces of metal
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\mathcal{E}'
+  name: field strength at the surface of a metal
+  dim: L M T^-3 I^-1
+  unit: V/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\sigma_x'
+  name: width of a packet in front of a barrier
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'd'
+  name: gap between a prism and a lens
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'y'
+  name: distance from the middle of a dark spot
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'R_\mathrm{L}'
+  name: radius of curvature of the face of a lens
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling

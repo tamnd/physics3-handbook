@@ -45,7 +45,7 @@ Never look at the Sun through a prism or a lens, and never let the Sun shine on 
 The long face returns all the light, except in the spot. There the light has gone down through the gap into the lens. Nobody lights the lens from below, so the spot is dark, @fig:tnl-lab-spot. It has no sharp edge, because the light that crosses gets weaker little by little as the gap opens.
 
 ::: figure fig:tnl-lab-spot {fig=q2-03-lab-spot width=1}
-(a) The spot in green light, computed. You look at the face at $45^\circ$, so the round spot appears as an ellipse. (b) The part of the light that is reflected, against the distance from the middle of the spot, for blue light (solid, $\qty{460}{nm}$) and red light (dashed, $\qty{625}{nm}$). The line at one half marks the edge that you measure.
+(a) The spot in green light, computed. You look at the face at $45^\circ$, so the round spot appears as an ellipse. (b) The part of the light that is reflected, against the distance from the middle of the spot. The solid line is for blue light, $\qty{460}{nm}$, and the dashed one for red light, $\qty{625}{nm}$. The line at one half marks the edge that you measure.
 :::
 
 The rings of step 8 are the rings of Newton (@sec:ifr-films). They appear when the light meets the long face more steeply than at the critical angle of $41^\circ$. Then a real wave runs through the gap, and the waves from its two sides add or cancel. At $45^\circ$ there is no such wave. The light only gets weaker with the gap, and there are no rings. So the spot is not a pattern of interference.
@@ -72,7 +72,7 @@ A flat face and one curved face make a lens with this $f$ (@sec:ifr-films has th
 
 *What the theory says.* In the gap the light has the same kind of tail as an electron under a barrier. By @eq:frs-evanescent its density falls by the factor $e$ over
 $$ \delta = \frac{1}{2\kappa} = \frac{\lambda}{4\pi\sqrt{n^2\sin^2 45^\circ - 1}} . $$ {#eq:tnl-lab-depth}
-For green light this is $\qty{107}{nm}$. For light with its electric field along the faces, the transmission is @eq:tnl-barrier word for word, with $\sinh^2\kappa d$ and a fixed number in front of it. Half of the light crosses a gap of $0.30\,\lambda$, about one and a half times $\delta$. A gap of a whole micrometre passes 2 parts in 10 000.
+For green light this is $\qty{107}{nm}$. For light with its electric field along the faces, the transmission is @eq:tnl-barrier word for word. It has $\sinh^2\kappa d$ with a fixed number in front. Half of the light crosses a gap of $0.30\,\lambda$, about one and a half times $\delta$. A gap of a whole micrometre passes 2 parts in 10 000.
 
 *Is it the contact?* You may suspect that the spot is only the place where the two pieces of glass touch. Your three colours decide this. A contact has one size, whatever the light. But the spot is wider in red than in blue. The longer wave has the longer tail, and it crosses a wider gap. So at the rim of the spot light goes through air.
 

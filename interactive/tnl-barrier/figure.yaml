@@ -1,0 +1,67 @@
+# Q2, chapter 3, fig:tnl-barrier. Electrons of the energy e meet a barrier of the height u and the width a. t and r are
+# T and R of eq:tnl-barrier, and one electron in n gets through on average, n = 1/T.
+inputs:
+  - key: e
+    label:
+      en: "Energy of the electrons, in eV"
+      vi: "Năng lượng của electron, tính bằng eV"
+    min: 0.1
+    max: 4
+    step: 0.05
+    start: 1
+  - key: u
+    label:
+      en: "Height of the barrier, in eV"
+      vi: "Độ cao của rào, tính bằng eV"
+    min: 0
+    max: 4
+    step: 0.1
+    start: 2
+  - key: a
+    label:
+      en: "Width of the barrier, in nm"
+      vi: "Bề rộng của rào, tính bằng nm"
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.3
+readout:
+  - key: t
+    label:
+      en: "Probability T to pass"
+      vi: "Xác suất truyền qua T"
+    digits: 4
+  - key: r
+    label:
+      en: "Probability R to turn back"
+      vi: "Xác suất phản xạ R"
+    digits: 4
+  - key: n
+    label:
+      en: "One electron passes out of"
+      vi: "Trung bình cứ bao nhiêu electron thì một electron qua được"
+    digits: 0
+say:
+  clear:
+    en: "At this energy the barrier is clear. The two waves that come back cancel."
+    vi: "Ở năng lượng này, rào trong suốt. Hai sóng quay về triệt tiêu nhau."
+  over:
+    en: "The energy is above the top. Some electrons still turn back, and T goes up and down with the energy."
+    vi: "Năng lượng cao hơn đỉnh rào. Vẫn có electron quay lại, và T lên xuống theo năng lượng."
+  thick:
+    en: "The barrier is thick. A little more width divides T by a large factor."
+    vi: "Rào dày. Chỉ cần rộng thêm một chút, T đã nhỏ đi rất nhiều lần."
+  thin:
+    en: "The barrier is thin. The density has not died away at the back edge, and part of the beam gets through."
+    vi: "Rào mỏng. Tới mép sau, mật độ chưa tắt hẳn, nên một phần chùm hạt lọt qua."
+checks:
+  - in: {}
+    out: {t: 0.1689736652033008, r: 0.8310263347966992, n: 5.918081961451503, say: thin}
+  - in: {a: 0.8}
+    out: {t: 0.001101233850621446, r: 0.9988987661493786, n: 908.072340344135, say: thick}
+  - in: {e: 0.2, u: 4, a: 1}
+    out: {t: 1.6080882552240859e-9, r: 0.9999999983919118, n: 621856416.6185336, say: thick}
+  - in: {e: 3.5, a: 0.5}
+    out: {t: 0.999996467866388, r: 0.000003532133612038635, n: 1.000003532146088, say: clear}
+  - in: {e: 2.5, u: 2, a: 0.3}
+    out: {t: 0.6147136484934577, r: 0.38528635150654233, n: 1.6267737058560574, say: over}

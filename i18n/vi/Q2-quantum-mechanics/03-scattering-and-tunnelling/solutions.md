@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/solutions.md
-source_hash: "747eff46"
+source_hash: "608789ab"
 translator: agent
 reviewed_by: ""
 ---

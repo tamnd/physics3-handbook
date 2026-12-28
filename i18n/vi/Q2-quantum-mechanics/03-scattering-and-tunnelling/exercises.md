@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/exercises.md
-source_hash: "273c6e99"
+source_hash: "ba165b47"
 translator: agent
 reviewed_by: ""
 ---

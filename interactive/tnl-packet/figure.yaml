@@ -1,0 +1,65 @@
+# Q2, chapter 3, fig:tnl-packet. One electron, a packet of 1.5 nm and 1.0 eV, starts 6 nm in front of a barrier of the
+# height u (negative: a well) and the width a. b is the probability behind the barrier at the time t, t the one at the
+# end, in percent, and e the mean energy of the electrons that pass, all from a sum of 120 waves.
+inputs:
+  - key: t
+    label:
+      en: "Time, in fs"
+      vi: "Thời gian, tính bằng fs"
+    min: 0
+    max: 24
+    step: 0.5
+    start: 0
+  - key: u
+    label:
+      en: "Height of the barrier, in eV (below zero: a well)"
+      vi: "Độ cao của rào, tính bằng eV (số âm: giếng)"
+    min: -4
+    max: 4
+    step: 0.1
+    start: 2
+  - key: a
+    label:
+      en: "Width, in nm"
+      vi: "Bề rộng, tính bằng nm"
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.3
+readout:
+  - key: b
+    label:
+      en: "Probability behind the barrier now, in %"
+      vi: "Xác suất ở phía sau rào lúc này, tính bằng %"
+    digits: 1
+  - key: t
+    label:
+      en: "Probability behind the barrier at the end, in %"
+      vi: "Xác suất ở phía sau rào khi kết thúc, tính bằng %"
+    digits: 1
+  - key: e
+    label:
+      en: "Mean energy of the electrons that pass, in eV"
+      vi: "Năng lượng trung bình của các electron đi qua, tính bằng eV"
+    digits: 3
+say:
+  before:
+    en: "The packet runs to the right and gets wider. It has not met the barrier yet."
+    vi: "Bó sóng chạy sang phải và rộng dần ra. Nó chưa gặp rào."
+  meets:
+    en: "The packet meets the barrier. In front of it, the part that comes and the part that goes back make stripes."
+    vi: "Bó sóng gặp rào. Ở phía trước rào, phần đang tới và phần quay về tạo thành các vân."
+  after:
+    en: "Two packets run apart. They belong to one electron, and their areas are the two probabilities."
+    vi: "Hai bó sóng chạy xa nhau. Chúng thuộc về cùng một electron, và diện tích của chúng là hai xác suất."
+checks:
+  - in: {}
+    out: {b: 0.00020727634679426236, t: 17.111535398606044, e: 1.0278992803201412, say: before}
+  - in: {t: 12}
+    out: {b: 12.048533464706491, t: 17.111535398606044, e: 1.0278992803201412, say: meets}
+  - in: {t: 24}
+    out: {b: 17.111493067294017, t: 17.111535398606044, e: 1.0278992803201412, say: after}
+  - in: {t: 24, u: -4, a: 0.5}
+    out: {b: 81.40590871820677, t: 81.40613791423381, e: 1.0134949898992063, say: after}
+  - in: {t: 13.5, u: 4, a: 1}
+    out: {b: 0.000006007700602970147, t: 0.00000666322973001167, e: 1.0681903252483573, say: meets}

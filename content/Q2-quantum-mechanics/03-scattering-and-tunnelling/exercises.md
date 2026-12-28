@@ -131,7 +131,7 @@ The current along a line of $\qty{4}{nm}$, for @exr:tnl-scan.
 :::
 
 ::: exercise exr:tnl-cold-tip (A cold tip) {level=2 kind=computation}
-At the end of a tip with the radius $r$ the field is about $\mathcal E = V/(5r)$. A tungsten tip has $r = \qty{100}{nm}$ and $\phi = \qty{4.5}{eV}$. (a) Which voltage gives $\qty{4.0}{V/nm}$? (b) How wide is the barrier then? (c) Lower the voltage by 10 %. By which factor does $e^{-G}$ fall? (d) The current of such a tip is not steady: it changes when single atoms of gas settle on it. Explain this with $G$.
+At the end of a tip with the radius $r$ the field is about $\mathcal{E} = V/(5r)$. A tungsten tip has $r = \qty{100}{nm}$ and $\phi = \qty{4.5}{eV}$. (a) Which voltage gives $\qty{4.0}{V/nm}$? (b) How wide is the barrier then? (c) Lower the voltage by 10 %. By which factor does $e^{-G}$ fall? (d) The current of such a tip is not steady: it changes when single atoms of gas settle on it. Explain this with $G$.
 :::
 
 ## A packet meets a barrier

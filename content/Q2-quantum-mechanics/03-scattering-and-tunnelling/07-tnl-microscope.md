@@ -23,7 +23,7 @@ An atom is about $\qty{0.3}{nm}$ wide. A tenth of a nanometre more, a third of a
 
 Gerd Binnig, Heinrich Rohrer, Christoph Gerber and Edmund Weibel in Zurich first showed this law with a gap that they could change. They held a tungsten tip above a plate of platinum. The tip hung on a crystal that gets a little longer or shorter with a voltage. The resistance of the gap grew exponentially with the distance, over four powers of ten [@binnig1982]. The slope of such a line gives the work function, @fig:tnl-gap-current. At first the slope belonged to only 0.6 to $\qty{0.7}{eV}$. After they had cleaned the surfaces again and again, it belonged to $\qty{3.2}{eV}$. For clean metals they expected about $\qty{5}{eV}$. Foreign atoms on the metal change the barrier, and the slope tells you so.
 
-::: figure fig:tnl-gap-current {fig=q2-03-gap-current width=1}
+::: figure fig:tnl-gap-current {fig=q2-03-gap-current width=0.8}
 The current against the distance by which the gap has opened, by @eq:tnl-gap-current. The lines belong to work functions of 0.6, 3.2 and $\qty{4.5}{eV}$. The current is given as a part of its first value.
 :::
 
@@ -37,14 +37,14 @@ What you see is not the shape of little balls. The current counts the electrons 
 
 ## Pull harder, and the wall gets thin
 
-Now take the second metal far away and make the voltage large. Then the electric field $\mathcal E$ at the surface pulls the electrons outwards. Outside the metal the potential energy falls with the slope $e\mathcal E$, @fig:tnl-field. The barrier has become a triangle. It is still $\phi$ high, but its width at the energy of the electrons is only $\phi/(e\mathcal E)$. On the far side the electron is free.
+Now take the second metal far away and make the voltage large. Then the electric field $\mathcal{E}$ at the surface pulls the electrons outwards. Outside the metal the potential energy falls with the slope $e\mathcal{E}$, @fig:tnl-field. The barrier has become a triangle. It is still $\phi$ high, but its width at the energy of the electrons is only $\phi/(e\mathcal{E})$. On the far side the electron is free.
 
 ::: figure fig:tnl-field {fig=q2-03-field width=1}
 (a) The barrier of $\qty{4.5}{eV}$ at a metal surface in fields of 2 and $\qty{4}{V/nm}$. (b) The Gamow factor $e^{-G}$ of @eq:tnl-field against the field.
 :::
 
-With the rule of @eq:tnl-gamow the exponent is quickly found. With $x$ from the surface, $\kappa(x) = \kappa\sqrt{1 - x/w}$, where $w = \phi/(e\mathcal E)$ is the width. The integral of the root from 0 to $w$ is $\frac23w$. So
-$$ G = \frac43\,\kappa\,\frac{\phi}{e\mathcal E} , \qquad \kappa = \frac{\sqrt{2m\phi}}{\hbar} . $$ {#eq:tnl-field}
+With the rule of @eq:tnl-gamow the exponent is quickly found. With $x$ from the surface, $\kappa(x) = \kappa\sqrt{1 - x/w}$, where $w = \phi/(e\mathcal{E})$ is the width. The integral of the root from 0 to $w$ is $\frac23w$. So
+$$ G = \frac43\,\kappa\,\frac{\phi}{e\mathcal{E}} , \qquad \kappa = \frac{\sqrt{2m\phi}}{\hbar} . $$ {#eq:tnl-field}
 
 ::: definition def:tnl-field-emission (Field emission)
 **Field emission** is the tunnelling of electrons out of a cold conductor through a barrier that a strong electric field has made thin.

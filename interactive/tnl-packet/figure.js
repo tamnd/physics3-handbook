@@ -1,6 +1,6 @@
 /* Q2, chapter 3, fig:tnl-packet. One electron in a packet of 1.5 nm and 1.0 eV starts at -6 nm and meets a barrier of
-   the height u (eV, negative for a well) and the width a (nm). t is the time in fs. The packet is a sum of 120 waves with
-   their exact amplitudes, as in figs/Q2/_q2_03b.py. */
+   the height u (eV, negative for a well) and the width a (nm). t is the time in fs. The packet is a sum of 120 waves
+   with their exact amplitudes, as in figs/Q2/_q2_03b.py. */
 phbFigure("tnl-packet", (function () {
   var EPS = Math.pow(1.054571817e-34, 2) / (2 * 9.1093837139e-31) / 1.602176634e-19 * 1e18;   // hbar^2/2m, eV nm^2
   var HB = 1.054571817e-34 / 1.602176634e-19 * 1e15, S = 1.5, START = -6, N = 120;   // hbar in eV fs

@@ -48,6 +48,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the energy that a decay sets free'
       - scope: E1/11-inductance-ac
         meaning: the quality factor of a resonant circuit
       - scope: M2
@@ -488,6 +491,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the voltage between two pieces of metal'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the potential energy of a pair of atoms'
@@ -862,6 +868,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the gap between prism and lens'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the distance over which a body stops, the give, in metres (m)'
@@ -1000,6 +1009,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the current through a gap'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the brightness of the disk at a point'
@@ -1361,7 +1373,7 @@ symbols:
     local:
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
-        meaning: 'the number of half waves in a barrier'
+        meaning: 'the refractive index, and earlier the number of half waves in a barrier'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the number of trials'
@@ -1529,6 +1541,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'half of the width of a hill at the energy $E$'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the speed of sound, or the speed of light in $mc^{2}$'
@@ -2241,6 +2256,9 @@ symbols:
     concept: electromotive-force
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the electric field strength'
       - scope: E1/06-current
         meaning: the electromotive force of a source
       - scope: F3/10-matrices
@@ -2423,6 +2441,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the distance between two pieces of metal'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the expected signal in a window'
@@ -3403,6 +3424,9 @@ symbols:
     meaning: the Fried parameter of the air
     volume: A1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the constant of the nuclear radius'
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the distance of the effective source point of a lamp behind its glass'
@@ -3895,6 +3919,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the reduced mass'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the mass of the smaller body over the total mass'
@@ -4336,6 +4363,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the distance from the middle of the spot'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the ratio $cB/E$ of the fields at a plane in a stack'
@@ -4382,6 +4412,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the speed of the alpha particle'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the speed of a ball with the same energy at the same place'
@@ -4685,6 +4718,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'half of the width of a hill at its foot'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the scale of a catenary'
@@ -4773,6 +4809,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the inner turning point of a hill'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'an older recommended value'
@@ -4785,6 +4824,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the outer turning point of a hill'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the value that replaced $x_1$'
@@ -5278,6 +5320,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the exponent of the transmission'
       # E2 Electronics, chapter 1
       - scope: E2/01-circuits-as-models
         meaning: 'the conductance of a resistor, $1/R$'
@@ -5953,6 +5998,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the work function'
       # E3 chapter 8, Coherence
       - scope: E3/08-coherence
         meaning: 'the phase of the light of a source'
@@ -5998,6 +6046,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the focal length of the lens'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the focal length of the lens behind the etalon'
@@ -7213,6 +7264,9 @@ symbols:
     meaning: 'the radius of the larger star of an eclipsing binary'
     volume: A1
     local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the radius of curvature of the lens'
       # E2 Electronics, chapter 1
       - scope: E2/01-circuits-as-models
         meaning: 'the resistance of a load'
@@ -7305,6 +7359,10 @@ symbols:
     meaning: 'the half-life'
     concept: half-life
     volume: Q1
+    local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the half-life'
   - latex: 'O_k'
     macro: 'O_k'
     meaning: 'the observed number of intervals in the class $k$'
@@ -8678,6 +8736,10 @@ symbols:
     macro: '\sigma_x'
     meaning: the reading error of the pixel of a line
     volume: A1
+    local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the width of a packet'
   # F4 Mathematical Methods for Physics II, chapter 1
   - latex: '\ln z'
     macro: '\ln z'
@@ -10277,6 +10339,10 @@ symbols:
     macro: 'r_1'
     meaning: 'the field reflection of the input mirror'
     volume: E3
+    local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the inner turning point of the nuclear hill'
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -10481,6 +10547,10 @@ symbols:
     macro: '\beta_1'
     meaning: 'the speed of the first of two boosts in a row, in units of $c$'
     volume: R1
+    local:
+      # Q2 chapter 3, Scattering and tunnelling in one dimension
+      - scope: Q2/03-scattering-and-tunnelling
+        meaning: 'the angle with the cosine $\sqrt{r_1/r_2}$'
   - latex: '\beta_2'
     macro: '\beta_2'
     meaning: 'the speed of the second of two boosts in a row, in units of $c$'
@@ -10826,3 +10896,29 @@ symbols:
     meaning: 'a gain in decibels, $20\log_{10}\lvert H\rvert$'
     concept: decibel-gain
     volume: E2
+  # Q2 chapter 3, Scattering and tunnelling in one dimension
+  - latex: '\kappa_\mathrm{m}'
+    macro: '\kappa_\mathrm{m}'
+    meaning: 'the largest value of $\kappa$ in a hill'
+    concept: gamow-factor
+    volume: Q2
+  - latex: 'Z_\mathrm{d}'
+    macro: 'Z_\mathrm{d}'
+    meaning: 'the charge number of the nucleus that stays behind'
+    concept: gamow-factor
+    volume: Q2
+  - latex: 'A_\mathrm{d}'
+    macro: 'A_\mathrm{d}'
+    meaning: 'the nucleon number of the nucleus that stays behind'
+    concept: gamow-factor
+    volume: Q2
+  - latex: 'r_2'
+    macro: 'r_2'
+    meaning: 'the outer turning point of the nuclear hill'
+    concept: gamow-factor
+    volume: Q2
+  - latex: 'w(E)'
+    macro: 'w(E)'
+    meaning: 'the distribution of the energy in a packet'
+    concept: transmission-probability
+    volume: Q2

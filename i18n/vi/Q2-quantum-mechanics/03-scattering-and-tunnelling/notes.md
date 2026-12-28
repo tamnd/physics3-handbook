@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/notes.md
-source_hash: "6a25ed1e"
+source_hash: "c9bdede4"
 translator: agent
 reviewed_by: ""
 ---

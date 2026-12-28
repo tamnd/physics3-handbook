@@ -58,7 +58,7 @@ $$ \frac{2r_2\sqrt{2\mu c^2Q}}{\hbar c} = \frac{2 \times 62.09 \times 172.9}{197
 One attempt succeeds with the probability $e^{-90.5} = 5 \times 10^{-40}$. The half-life is $0.693 \times 1.26 \times 10^{-21} \times e^{90.5}$ seconds, which is about $\qty{1.7e18}{s}$ or 55 billion years. The measured value is 14 billion years.
 :::
 
-The result is four times too long. Is that good or bad? The factor $e^{G}$ alone is $2 \times 10^{39}$. An error of 1.4 in $G$, out of 90, explains the whole difference. @tbl:tnl-alpha shows five nuclei.
+The result is four times too long. Is that good or bad? The factor $e^{G}$ is $2 \times 10^{39}$. An error of 1.4 in $G$, out of 90, explains the whole difference. @tbl:tnl-alpha shows five nuclei.
 
 | Nucleus | $Q$ in MeV | $r_2$ in fm | $G$ | $t_{1/2}$, computed | $t_{1/2}$, measured |
 | --- | --- | --- | --- | --- | --- |

@@ -221,7 +221,7 @@ Above the energy $E$ the tent is again a tent, with the half width $c$. By symme
 :::
 
 ::: solution exr:tnl-skew
-In the last slice of (d) the hill is lower than $\qty{1.5}{eV}$, so this slice adds nothing. Your own readings may differ by some hundredths of an electronvolt, and $G$ then moves by a few tenths. With very thin slices the exponents are 12.3 and 8.9. A computer that solves the Schrödinger equation finds $T = 8 \times 10^{-6}$ and $2.1 \times 10^{-4}$, a growth by a factor of 27. Six slices and a pencil get the power of ten.
+In the last slice of (d) the hill is lower than $\qty{1.5}{eV}$, so this slice adds nothing. Your own readings may differ by some hundredths of an electronvolt, and $G$ then moves by a few tenths. With much thinner slices the exponents are 12.3 and 8.9. A computer that solves the Schrödinger equation finds $T = 8 \times 10^{-6}$ and $2.1 \times 10^{-4}$, a growth by a factor of 27. Six slices and a pencil get the power of ten.
 :::
 
 ## Alpha decay
@@ -231,7 +231,7 @@ In the last slice of (d) the hill is lower than $\qty{1.5}{eV}$, so this slice a
 :::
 
 ::: solution exr:tnl-radon
-The factor in front is $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43.28 \times 202.3/197.3 = 88.7$. A factor of 2.3 is typical for the model. It corresponds to a mistake of 0.8 in $G$. The half-life of some days makes radon a danger. It is long enough for the gas to come up through the ground, and short enough for many atoms to decay while they are in your lungs.
+The factor in front is $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43.28 \times 202.3/197.3 = 88.7$. A factor of 2.3 is typical for the model. It corresponds to a mistake of 0.8 in $G$. The half-life of some days makes radon a danger. It is long enough for the gas to come up through the ground. It is also short enough for many atoms to decay in your lungs.
 :::
 
 ::: answer exr:tnl-uranium
@@ -265,7 +265,7 @@ On the right the surface is higher, so the gap is smaller and the current larger
 :::
 
 ::: answer exr:tnl-cold-tip
-(a) $V = 5r\mathcal E = 5 \times 100 \times 4.0 = \qty{2000}{V}$. (b) $\phi/(e\mathcal E) = \qty{1.1}{nm}$. (c) $G$ grows from 16.3 to $16.3/0.9 = 18.1$. The factor is $e^{1.81} = 6.1$. (d) A foreign atom changes the work function at its place, and so it changes $G$.
+(a) $V = 5r\mathcal{E} = 5 \times 100 \times 4.0 = \qty{2000}{V}$. (b) $\phi/(e\mathcal{E}) = \qty{1.1}{nm}$. (c) $G$ grows from 16.3 to $16.3/0.9 = 18.1$. The factor is $e^{1.81} = 6.1$. (d) A foreign atom changes the work function at its place, and so it changes $G$.
 :::
 
 ::: solution exr:tnl-cold-tip

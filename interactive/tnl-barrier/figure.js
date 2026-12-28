@@ -63,7 +63,7 @@ phbFigure("tnl-barrier", (function () {
         function (p) { return f(sx(p[0])) + " " + f(su(p[1])); }).join("L") + '"/>');
       out.push(ln("ref", X0, su(v.e), X1, su(v.e)), tx("lab", X0 - 5, su(v.e) + 4, it("E"), "end"));
       out.push(tx("lab", X0, 14, vi ? "thế năng" : "potential energy", "start"));
-      out.push(tx("lab", X0, sd(4) - 3, vi ? "mật độ" : "density", "start"));
+      out.push(tx("lab", X0, sd(4) - 7, vi ? "mật độ" : "density", "start"));
       d = path(dens, XL, XR, 480, sx, sd);
       out.push('<path class="path" fill="none" d="' + d + '"/>');
       out.push(ln("axis", X0, Y0, X1, Y0), ln("axis", X0, Y0, X0, sd(4)));
@@ -71,7 +71,7 @@ phbFigure("tnl-barrier", (function () {
       [-1, 0, 1].forEach(function (x) {
         out.push(ln("tick", sx(x), Y0, sx(x), Y0 + 4), tx("num", sx(x), Y0 + 16, t.num(x, 0)));
       });
-      out.push(tx("lab", X1, Y0 + 16, "nm", "end"));
+      out.push(tx("lab", X1 + 5, Y0 + 16, "nm", "start"));
       [0, 0.5, 1].forEach(function (y) {
         out.push(ln("grid", X2, st(y), X3, st(y)), tx("num", X2 - 5, st(y) + 4, t.num(y, y === 0.5 ? 1 : 0), "end"));
       });

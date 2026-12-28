@@ -1,7 +1,7 @@
 ---
 title: Rào vuông
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/03-tnl-barrier.md
-source_hash: "50d37834"
+source_hash: "c44bbe40"
 translator: agent
 reviewed_by: ""
 ---
