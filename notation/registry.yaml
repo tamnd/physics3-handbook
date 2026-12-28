@@ -120,6 +120,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'a constant of normalization'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the number of open zones of a zone plate'
@@ -255,6 +258,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the wave number'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the stiffness of a spring'
@@ -455,6 +461,9 @@ symbols:
     concept: electric-potential-energy
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the potential energy of the particle'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the potential energy of a system, $U_g + U_s$'
@@ -804,6 +813,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the period of the turning of $\Psi$; in Section 4, the period $h/(E_2 - E_1)$ of a sum of two states'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the period of the swing'
@@ -1321,6 +1333,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the mass of the particle'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the order of a zero'
@@ -1461,6 +1476,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the number of a state of a box'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the number of the state, counted from 0'
@@ -1622,6 +1640,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the angular frequency'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the angular frequency of the spring'
@@ -2145,6 +2166,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the distance between the walls of a box'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the distance from the axis of the pendulum to that point of the block, in m'
@@ -2919,6 +2943,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the momentum of the particle'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the order of a method'
@@ -3012,6 +3039,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'a probability'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the period of a pendulum'
@@ -3151,6 +3181,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the part of a stationary state that depends on the place'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the amplitude of a packet as a function of the position'
@@ -3742,6 +3775,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the amplitude of a plane wave; in Section 4, the factor of the sine in a box'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the turning distance of a ball'
@@ -4029,6 +4065,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the energy of the particle'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the energy of the particles of a beam'
@@ -4253,6 +4292,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the rate at which $\psi$ dies away where $E < U$'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
@@ -4479,6 +4521,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the lower end of an interval'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the width of a slit'
@@ -5011,6 +5056,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the upper end of an interval; in the exercises, a length'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the constant in the exponent of the Morse well'
@@ -5391,6 +5439,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the energy of the state $n$ of a box'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the levels of the oscillator'
@@ -5634,6 +5685,9 @@ symbols:
     meaning: the depth of the Lennard-Jones well
     volume: F3
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the height of a step, or a constant added to the potential energy'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the height of a step or a barrier, or the depth of a well'
@@ -5650,6 +5704,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the standard deviation of the position'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the spread of the position in the lowest state'
@@ -6253,6 +6310,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'a phase angle'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the number that belongs to a coherent state'
@@ -6463,6 +6523,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the part of a stationary state that depends on the time'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the focal length of the lens'
@@ -7511,6 +7574,9 @@ symbols:
     meaning: 'the first constant of Wien''s law'
     volume: Q1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'complex numbers that multiply two solutions'
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the coefficient of the linear term of a parabola in the logarithms'
@@ -7519,6 +7585,9 @@ symbols:
     meaning: 'the second constant of Wien''s law, $hc/k_\mathrm{B}$'
     volume: Q1
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'complex numbers that multiply two solutions'
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the coefficient of the square term of a parabola in the logarithms'
@@ -11486,6 +11555,10 @@ symbols:
     meaning: 'the wave function'
     concept: wave-function
     volume: Q2
+    local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the wave function, a function of the place and the time'
   - latex: '\Psi_1'
     macro: '\Psi_1'
     meaning: 'the wave of slit 1 at the screen'
@@ -11525,6 +11598,9 @@ symbols:
     concept: expectation-value
     volume: Q2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the mean position'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the mean position'
@@ -11774,6 +11850,9 @@ symbols:
     concept: bound-state
     volume: Q2
     local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the state number $n$ of a box'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the states of the oscillator'
@@ -11929,6 +12008,10 @@ symbols:
     meaning: 'the operator of the energy'
     concept: ladder-operators
     volume: Q2
+    local:
+      # Q1 chapter 13, The Schrödinger equation, a first look
+      - scope: Q1/13-schrodinger-equation
+        meaning: 'the Hamiltonian, the operator of the energy'
   # E2 Electronics, chapter 3
   - latex: 'I_\mathrm{D}'
     macro: 'I_\mathrm{D}'
