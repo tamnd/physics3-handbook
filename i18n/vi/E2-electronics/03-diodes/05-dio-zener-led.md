@@ -1,7 +1,7 @@
 ---
 title: Điốt Zener, LED và điốt quang
 source: content/E2-electronics/03-diodes/05-dio-zener-led.md
-source_hash: "c2e4c2e0"
+source_hash: "5b767c72"
 translator: agent
 reviewed_by: ""
 ---

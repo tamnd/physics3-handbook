@@ -212,7 +212,7 @@ Design for the worst case: the peak at the low mains, less the two drops, must s
 
 (b) The diode takes the most with a fresh battery and no load: $(\qty{9.6}{V} - \qty{5.1}{V})/\qty{330}{Ω} = \qty{13.6}{mA}$, and $\qty{13.6}{mA} \times \qty{5.1}{V} = \qty{69}{mW}$, well below $\qty{500}{mW}$. The battery gives the current of the resistor, from $\qty{13.6}{mA}$ when fresh to $\qty{5.8}{mA}$ when nearly flat, whatever the load takes.
 
-(c) The output sees $\qty{330}{Ω}$ in parallel with $\qty{35}{Ω}$, $\qty{32}{Ω}$. A change of $\qty{2.0}{mA}$ in the load moves it by $\qty{2.0}{mA} \times \qty{32}{Ω} = \qty{63}{mV}$.
+(c) The output sees $\qty{330}{Ω}$ in parallel with $\qty{35}{Ω}$, $\qty{31.6}{Ω}$. A change of $\qty{2.0}{mA}$ in the load moves it by $\qty{2.0}{mA} \times \qty{31.6}{Ω} = \qty{63}{mV}$.
 
 (d) The battery gives about $\qty{10}{mA}$ on average, so $\qty{600}{mA h}$ lasts about $\qty{60}{h}$, two or three days. The current flows all the time, even while the sensor sleeps and needs almost nothing. A reference for such a sensor must take microamperes, not milliamperes.
 :::
@@ -246,13 +246,13 @@ With nothing joined, the net current through the diode is zero: the forward curr
 :::
 
 ::: answer exr:dio-lab-resolution
-(a) $\qty{3.3}{\mu A}$, $\pm 15$ percent. (b) About $\qty{7.5}{mV}$. (c) About 6 percent and $\qty{3}{mV}$. (d) Below $\qty{20}{mV}$ the error of the current passes 10 percent.
+(a) $\qty{3.3}{\mu A}$, $\pm 15$ percent. (b) About $\qty{7.7}{mV}$. (c) About 6 percent and $\qty{3}{mV}$. (d) Below $\qty{20}{mV}$ the error of the current passes 10 percent.
 :::
 
 ::: solution exr:dio-lab-resolution
 (a) $I = \qty{33}{mV}/\qty{10}{kΩ} = \qty{3.3}{\mu A}$. Each reading may be off by $\qty{2.4}{mV}$, so the difference may be off by up to $\qty{4.8}{mV}$, which is 15 percent of $\qty{33}{mV}$.
 
-(b) An error of 15 percent in $I$ is an error of $0.15$ in $\ln I$. Along the curve that is $nV_\mathrm{T} \times 0.15 = 2.0 \times \qty{25.7}{mV} \times 0.15 = \qty{7.5}{mV}$ of voltage, a large error next to the other points.
+(b) An error of 15 percent in $I$ is an error of $0.15$ in $\ln I$. Along the curve that is $nV_\mathrm{T} \times 0.15 = 2.0 \times \qty{25.7}{mV} \times 0.15 = \qty{7.7}{mV}$ of voltage, a large error next to the other points.
 
 (c) Two independent errors of $\qty{1.5}{mV}$ give $\sqrt2 \times \qty{1.5}{mV} = \qty{2.1}{mV}$ in the difference, 6 percent of $\qty{33}{mV}$. That stands for $2.0 \times \qty{25.7}{mV} \times 0.064 = \qty{3.3}{mV}$ along the curve.
 
@@ -264,11 +264,11 @@ With nothing joined, the net current through the diode is zero: the forward curr
 :::
 
 ::: solution exr:dio-lab-fit
-(a) By @eq:dio-voltage, $n = \Delta V_\mathrm{D}/(V_\mathrm{T}\ln(I_2/I_1))$. The first and third lines give $\qty{0.237}{V}/(\qty{25.69}{mV} \times \ln 90.9) = 2.05$. The second and fourth give $\qty{0.221}{V}/(\qty{25.69}{mV} \times \ln 66.2) = 2.05$.
+(a) By @eq:dio-voltage, $n = \Delta V_\mathrm{D}/(V_\mathrm{T}\ln(I_2/I_1))$. The first and third lines give $\qty{0.237}{V}/(\qty{25.69}{mV} \times \ln 90.9) = 2.046$. The second and fourth give $\qty{0.221}{V}/(\qty{25.69}{mV} \times \ln 66.2) = 2.052$. Both round to $2.05$.
 
-(b) $I_\mathrm{S} = I\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{300}{\mu A} \times \mathrm{e}^{-0.548/(2.05 \times 0.02569)} = \qty{8.9}{nA}$, close to the $\qty{8.2}{nA}$ of the fit through all seven lines.
+(b) With $n = 2.046$ from the first pair, $I_\mathrm{S} = I\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{300}{\mu A} \times \mathrm{e}^{-0.548/(2.046 \times 0.02569)} = \qty{8.9}{nA}$, close to the $\qty{8.2}{nA}$ of the fit through all seven lines.
 
-(c) At $\qty{30}{°C}$, $V_\mathrm{T} = \qty{25.69}{mV} \times 303.15/298.15 = \qty{26.12}{mV}$. The same slope then means $n = 2.05 \times 25.69/26.12 = 2.01$ from the first pair and $2.02$ from the second.
+(c) At $\qty{30}{°C}$, $V_\mathrm{T} = \qty{25.69}{mV} \times 303.15/298.15 = \qty{26.12}{mV}$. The same slope then means $n = 2.046 \times 25.69/26.12 = 2.01$ from the first pair and $2.052 \times 25.69/26.12 = 2.02$ from the second.
 
 (d) Every voltage was read 1 percent too low, by $4.95/5.00$. The differences of $V_\mathrm{D}$ grow by 1 percent, so $n$ grows by 1 percent, to $2.07$. The currents grow by 1 percent too, but their ratios do not change. An error of the supply is an error of the scale of $n$, and the lab measures the supply for that reason.
 :::

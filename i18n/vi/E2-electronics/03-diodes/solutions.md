@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/03-diodes/solutions.md
-source_hash: "fed22f36"
+source_hash: "f0b6c97e"
 translator: agent
 reviewed_by: ""
 ---
@@ -216,7 +216,7 @@ Hãy thiết kế cho trường hợp xấu nhất: giá trị đỉnh khi đi�
 
 (b) Điốt tiêu thụ nhiều nhất khi pin mới và không có tải: $(\qty{9.6}{V} - \qty{5.1}{V})/\qty{330}{Ω} = \qty{13.6}{mA}$, và $\qty{13.6}{mA} \times \qty{5.1}{V} = \qty{69}{mW}$, thấp hơn nhiều so với $\qty{500}{mW}$. Pin cung cấp đúng dòng điện qua điện trở, từ $\qty{13.6}{mA}$ khi mới đến $\qty{5.8}{mA}$ khi gần hết, bất kể tải lấy bao nhiêu.
 
-(c) Đầu ra thấy $\qty{330}{Ω}$ mắc song song với $\qty{35}{Ω}$, tức $\qty{32}{Ω}$. Tải thay đổi $\qty{2.0}{mA}$ làm điện áp ra dịch đi $\qty{2.0}{mA} \times \qty{32}{Ω} = \qty{63}{mV}$.
+(c) Đầu ra thấy $\qty{330}{Ω}$ mắc song song với $\qty{35}{Ω}$, tức $\qty{31.6}{Ω}$. Tải thay đổi $\qty{2.0}{mA}$ làm điện áp ra dịch đi $\qty{2.0}{mA} \times \qty{31.6}{Ω} = \qty{63}{mV}$.
 
 (d) Pin cung cấp trung bình khoảng $\qty{10}{mA}$, nên $\qty{600}{mA h}$ dùng được khoảng $\qty{60}{h}$, chừng hai ba ngày. Dòng điện chạy suốt, cả khi cảm biến ngủ và gần như không cần gì. Nguồn chuẩn cho một cảm biến như vậy phải chỉ tốn vài micrôampe, chứ không phải vài miliampe.
 :::
@@ -250,13 +250,13 @@ Khi không có gì nối vào, dòng điện tổng qua điốt bằng không: d
 :::
 
 ::: answer exr:dio-lab-resolution
-(a) $\qty{3.3}{\mu A}$, $\pm 15$ %. (b) Khoảng $\qty{7.5}{mV}$. (c) Khoảng 6 % và $\qty{3}{mV}$. (d) Dưới $\qty{20}{mV}$, sai số của dòng điện vượt quá 10 %.
+(a) $\qty{3.3}{\mu A}$, $\pm 15$ %. (b) Khoảng $\qty{7.7}{mV}$. (c) Khoảng 6 % và $\qty{3}{mV}$. (d) Dưới $\qty{20}{mV}$, sai số của dòng điện vượt quá 10 %.
 :::
 
 ::: solution exr:dio-lab-resolution
 (a) $I = \qty{33}{mV}/\qty{10}{kΩ} = \qty{3.3}{\mu A}$. Mỗi số đọc có thể lệch $\qty{2.4}{mV}$, nên hiệu có thể lệch đến $\qty{4.8}{mV}$, tức 15 % của $\qty{33}{mV}$.
 
-(b) Sai số 15 % của $I$ là sai số $0{,}15$ của $\ln I$. Dọc theo đường đặc trưng, nó ứng với $nV_\mathrm{T} \times 0{,}15 = 2{,}0 \times \qty{25.7}{mV} \times 0{,}15 = \qty{7.5}{mV}$ hiệu điện thế, một sai số lớn so với các điểm khác.
+(b) Sai số 15 % của $I$ là sai số $0{,}15$ của $\ln I$. Dọc theo đường đặc trưng, nó ứng với $nV_\mathrm{T} \times 0{,}15 = 2{,}0 \times \qty{25.7}{mV} \times 0{,}15 = \qty{7.7}{mV}$ hiệu điện thế, một sai số lớn so với các điểm khác.
 
 (c) Hai sai số độc lập $\qty{1.5}{mV}$ cho $\sqrt2 \times \qty{1.5}{mV} = \qty{2.1}{mV}$ ở hiệu, tức 6 % của $\qty{33}{mV}$. Sai số này ứng với $2{,}0 \times \qty{25.7}{mV} \times 0{,}064 = \qty{3.3}{mV}$ dọc theo đường đặc trưng.
 
@@ -268,11 +268,11 @@ Khi không có gì nối vào, dòng điện tổng qua điốt bằng không: d
 :::
 
 ::: solution exr:dio-lab-fit
-(a) Theo @eq:dio-voltage, $n = \Delta V_\mathrm{D}/(V_\mathrm{T}\ln(I_2/I_1))$. Dòng thứ nhất và thứ ba cho $\qty{0.237}{V}/(\qty{25.69}{mV} \times \ln 90{,}9) = 2{,}05$. Dòng thứ hai và thứ tư cho $\qty{0.221}{V}/(\qty{25.69}{mV} \times \ln 66{,}2) = 2{,}05$.
+(a) Theo @eq:dio-voltage, $n = \Delta V_\mathrm{D}/(V_\mathrm{T}\ln(I_2/I_1))$. Dòng thứ nhất và thứ ba cho $\qty{0.237}{V}/(\qty{25.69}{mV} \times \ln 90{,}9) = 2{,}046$. Dòng thứ hai và thứ tư cho $\qty{0.221}{V}/(\qty{25.69}{mV} \times \ln 66{,}2) = 2{,}052$. Làm tròn, cả hai đều là $2{,}05$.
 
-(b) $I_\mathrm{S} = I\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{300}{\mu A} \times \mathrm{e}^{-0{,}548/(2{,}05 \times 0{,}02569)} = \qty{8.9}{nA}$, gần với $\qty{8.2}{nA}$ của đường khớp qua cả bảy dòng.
+(b) Với $n = 2{,}046$ từ cặp thứ nhất, $I_\mathrm{S} = I\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{300}{\mu A} \times \mathrm{e}^{-0{,}548/(2{,}046 \times 0{,}02569)} = \qty{8.9}{nA}$, gần với $\qty{8.2}{nA}$ của đường khớp qua cả bảy dòng.
 
-(c) Ở $\qty{30}{°C}$, $V_\mathrm{T} = \qty{25.69}{mV} \times 303{,}15/298{,}15 = \qty{26.12}{mV}$. Cùng một độ dốc khi đó cho $n = 2{,}05 \times 25{,}69/26{,}12 = 2{,}01$ từ cặp thứ nhất và $2{,}02$ từ cặp thứ hai.
+(c) Ở $\qty{30}{°C}$, $V_\mathrm{T} = \qty{25.69}{mV} \times 303{,}15/298{,}15 = \qty{26.12}{mV}$. Cùng một độ dốc khi đó cho $n = 2{,}046 \times 25{,}69/26{,}12 = 2{,}01$ từ cặp thứ nhất và $2{,}052 \times 25{,}69/26{,}12 = 2{,}02$ từ cặp thứ hai.
 
 (d) Mọi hiệu điện thế đều bị đọc thấp đi 1 %, theo tỉ số $4{,}95/5{,}00$. Các hiệu của $V_\mathrm{D}$ tăng 1 %, nên $n$ tăng 1 %, thành $2{,}07$. Các dòng điện cũng tăng 1 %, nhưng tỉ số giữa chúng không đổi. Sai số của nguồn là sai số về thang đo của $n$, và vì thế bài thực hành đo hiệu điện thế nguồn.
 :::
