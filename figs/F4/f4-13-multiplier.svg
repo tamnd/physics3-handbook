@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.63pt" height="185.91pt" viewBox="0 0 249.63 185.91">
 <!-- figure f4-13-multiplier from figs/F4/f4-13-multiplier.py, function multiplier; fig:var-multiplier -->
-<metadata id="m3-figure">{"name": "f4-13-multiplier", "source": "figs/F4/f4-13-multiplier.py", "function": "multiplier", "labels": ["fig:var-multiplier"], "sha256": "6848c622c2058aa3cd2a2c4aa82d1ac05858aaf0069501fc3c00d87d531de024", "alt": "A graph with the radius r of a can across, 2 to 6 centimetres, and its height h up, 2 to 15 centimetres. Four curved contour lines of the area of metal, 200, 264, 340 and 420 square centimetres, run from the upper left to the lower right. A curve of the cans that hold 330 cubic centimetres falls steeply from the top. It touches the contour 264 at r = 3.74, h = 7.49, where two arrows, the gradients of the area and of the volume, point the same way. A second dot on the curve at r = 3.3 marks a can of the usual width."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-multiplier", "source": "figs/F4/f4-13-multiplier.py", "function": "multiplier", "labels": ["fig:var-multiplier"], "sha256": "2b4ee96a207aab3f6b278cc41b17c0b70775433d71fa561457113ee157778313", "alt": "A graph with the radius r of a can across, 2 to 6 centimetres, and its height h up, 2 to 15 centimetres. Four curved contour lines of the area of metal, 200, 264, 340 and 420 square centimetres, run from the upper left to the lower right. A curve of the cans that hold 330 cubic centimetres falls steeply from the top. It touches the contour 264 at r = 3.74, h = 7.49, where two arrows, the gradients of the area and of the volume, point the same way. A second dot on the curve at r = 3.3 marks a can of the usual width."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -186,9 +186,10 @@
 <use xlink:href="#glyph-1-4" x="95.804" y="48.996"/>
 <use xlink:href="#glyph-1-5" x="99.967" y="48.996"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.2 73.06 L 103.11 73.06 C 102.56 73.06 102.11 73.51 102.11 74.05 L 102.11 80.95 C 102.11 81.5 102.56 81.95 103.11 81.95 L 115.2 81.95 C 115.75 81.95 116.2 81.5 116.2 80.95 L 116.2 74.05 C 116.2 73.51 115.75 73.06 115.2 73.06 Z M 115.2 73.06 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-9" x="121.485" y="86.374"/>
-<use xlink:href="#glyph-1-10" x="126.714" y="86.374"/>
+<use xlink:href="#glyph-1-9" x="103.604" y="80.346"/>
+<use xlink:href="#glyph-1-10" x="108.832" y="80.346"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-9" x="105.125" y="112.201"/>

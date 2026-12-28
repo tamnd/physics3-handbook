@@ -135,7 +135,7 @@ In a channel narrower than itself, a marble touches the two walls and rolls abou
 :::
 
 ::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.7}
-A marble of radius $r$ in two channels, cut across. (a) In a round channel wider than itself it touches along the bottom and rolls on its full radius. (b) In a channel with flat walls at $90^\circ$ it touches both walls and rolls about the line through the two contacts, $r_\text{c} = r/\sqrt 2$ below its centre (accent).
+A marble of radius $r$ in two channels, cut across. (a) In a round channel wider than itself it touches at the bottom and rolls on its full radius. (b) In a channel with flat walls at $90^\circ$ it touches both walls and rolls about the line through the two contacts, $r_\text{c} = r/\sqrt 2$ below its centre (accent).
 :::
 
 ::: exercise exr:var-marble-drag {level=2 kind=estimation}

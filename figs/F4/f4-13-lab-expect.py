@@ -23,7 +23,7 @@ K = int(np.argmax(GAP > 0))
 T_PASS = float(np.interp(0.0, GAP[K - 1:K + 1], T_GRID[K - 1:K + 1]))
 X_PASS = float(np.interp(T_PASS, TC, XC))
 assert round(T_PASS, 3) == 0.225 and round(X_PASS * 100, 1) == 7.1
-assert round(TC[-1], 3) == 0.603 and round(TR[-1], 3) == 0.756 and round(TR[-1] - TC[-1], 3) == 0.153
+assert abs(TC[-1] - T_ROLL_C) < 3e-4 and abs(TR[-1] - T_ROLL_R) < 3e-4 and round(T_ROLL_R - T_ROLL_C, 3) == 0.153
 
 ALT = ("(a) A graph of the distance along the table against the time for the two rolling marbles. The ramp marble "
        "moves ahead at first while the cycloid marble drops; the cycloid marble passes it at 0.225 seconds, 7 "
@@ -37,8 +37,11 @@ ALT = ("(a) A graph of the distance along the table against the time for the two
 def expect(a, b):
     f = ph.Frame(a, (0, 0.8), (0, 85), box=(0, 0, 2.8, 2.0))
     f.axes("t", "x", "s", "cm", xticks=(0, 0.2, 0.4, 0.6, 0.8), yticks=(0, 20, 40, 60, 80))
-    f.curve((TR, XR * 100), color="ink", label="ramp", at=0.55, pos="below right")
-    f.curve((TC, XC * 100), color="accent", label="cycloid", at=0.75, pos="above left")
+    f.curve((TR[::20], XR[::20] * 100), color="ink")
+    f.curve((TC[::200], XC[::200] * 100), color="accent")
+    a.label(f(0.50, float(np.interp(0.50, TR, XR)) * 100), "ramp", math=False, pos="below right", gap=3)
+    a.label(f(0.40, float(np.interp(0.40, TC, XC)) * 100), "cycloid", math=False, pos="above left", gap=3,
+            color="accent")
     f.point(T_PASS, X_PASS * 100, r=2.2)
     a.label(f(T_PASS, X_PASS * 100), "passes", math=False, pos="above left", size="small", gap=4)
     for t, col in ((T_ROLL_C, "accent"), (T_ROLL_R, "ink")):

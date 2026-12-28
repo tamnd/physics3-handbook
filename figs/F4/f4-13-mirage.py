@@ -60,11 +60,11 @@ ALT = ("(a) A graph of the index of the air, as ten thousand times n minus 1, ag
        "road; the steepest reaches the road. The heights are stretched a hundred times.")
 
 
-@figure("f4-13-mirage", size=(FULL, 2.5), panels=2, ratios=(0.6, 1.5), share=False, alt=ALT)
+@figure("f4-13-mirage", size=(FULL, 2.5), panels=2, ratios=(0.85, 1.5), share=False, alt=ALT)
 def mirage(a, b):
-    f = ph.Frame(a, (2.45, 2.75), (0, 40), box=(0, 0, 1.3, 2.2))
+    f = ph.Frame(a, (2.45, 2.75), (0, 40), box=(0, 0, 1.7, 2.2))
     a.region(f.pts([2.45, 2.75, 2.75, 2.45], [0, 0, 20, 20]), color="accent", k=0.88)
-    f.axes("10^4(n - 1)", "y", "", "cm", xticks=(2.5, 2.6, 2.7), yticks=(0, 20, 40))
+    f.axes("10^4(n - 1)", "y", "", "cm", xticks=(2.5, 2.6, 2.7), yticks=(0, 10, 20, 30, 40))
     ys = np.linspace(0, 40, 201)
     f.curve(((n_at(ys / 100) - 1) * 1e4, ys), color="accent")
     a.caption = "index of the air"
@@ -78,8 +78,10 @@ def mirage(a, b):
             b.label(g(XMAX, ys_[-1]), f"{d:.2f}^\\circ", pos="right", size="small", gap=2)
         else:
             g.point(xend, 0.0, r=2.0)
-            b.label(g(xend, 0.0), f"{d:.2f}^\\circ", pos="above right", size="small", gap=2)
+            xl = 150.0
+            b.label(g(xl, EYE - math.tan(math.radians(d)) * xl), f"{d:.2f}^\\circ", pos="below left", size="small",
+                    gap=2)
     g.point(0, EYE, r=2.4)
     b.label(g(0, EYE), "eye", math=False, pos="above right", gap=3)
-    b.label(g(470, 0.1), "hot layer", math=False, pos="center", size="small")
+    b.label(g(70, 0.1), "hot layer", math=False, pos="center", size="small")
     b.caption = "rays from the eye"

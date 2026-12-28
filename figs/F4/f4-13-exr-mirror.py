@@ -49,4 +49,3 @@ def mirror(c):
     c.point(B, "B", pos="below", r=2.2)
     c.point(P, "P", pos="above", r=2.2, color="accent", lcolor="accent")
     c.point(Q, r=2.2)
-    c.label(Q, "\\varphi = 60^\\circ", pos="right", gap=4, halo=True)

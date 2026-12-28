@@ -37,7 +37,7 @@ def snell(a, b):
     a.path([lamp, entry, peb], color="accent", width=style.CURVE)
     a.path([(X_ENTRY, 0.75), (X_ENTRY, -0.65)], color="muted", width=style.CONSTR, dash="dashed")
     a.angle(entry, entry + (0, 1), lamp, label="\\theta_1", r=22)
-    a.angle(entry, peb, entry - (0, 1), label="\\theta_2", r=22)
+    a.angle(entry, entry - (0, 1), peb, label="\\theta_2", r=22)
     a.point(lamp, r=2.6)
     a.label(lamp, "lamp", math=False, pos="left", gap=4)
     a.point(peb, r=2.4)
@@ -59,7 +59,7 @@ def snell(a, b):
     b.path(f.pts([X_ENTRY, X_ENTRY], [9.38, T_BEST]), color="muted", width=style.CTRL, dash="dashed")
     f.point(X_ENTRY, T_BEST, r=2.2)
     f.point(X_STRAIGHT, T_LINE, hollow=True, r=2.2)
-    b.label(f(X_STRAIGHT, T_LINE), "straight line", math=False, pos="above left", gap=3, size="small")
+    b.label(f(X_STRAIGHT + 0.03, T_LINE + 0.02), "straight line", math=False, pos="above right", gap=2, size="small")
     b.label(f(X_ENTRY, T_BEST), "Snell", math=False, pos="above", gap=4, size="small")
     b.caption = "time of the path"
     assert math.isclose(TH_AIR, math.degrees(math.atan(X_ENTRY / A_LAMP)))
