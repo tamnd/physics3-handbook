@@ -1,0 +1,14 @@
+key: pickett1998
+type: article
+authors: [H. M. Pickett, R. L. Poynter, E. A. Cohen, M. L. Delitsky, J. C. Pearson, H. S. P. Müller]
+title: "Submillimeter, millimeter, and microwave spectral line catalog"
+journal: Journal of Quantitative Spectroscopy and Radiative Transfer
+volume: 60
+issue: 5
+year: 1998
+pages: 883-890
+doi: 10.1016/S0022-4073(98)00091-0
+url: https://spec.jpl.nasa.gov
+accessed: 2026-12-28
+open: false
+note: "The catalog of the Jet Propulsion Laboratory. The files c028001 (CO), c027001 (HCN) and c044001 (CS) give the lines used here (data/Q2/jpl-co-rotation); the catalog is free on the web."
