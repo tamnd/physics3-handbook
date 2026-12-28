@@ -93,10 +93,10 @@ For photons $E^* = p^* c$, and then the distance from the centre of the ellipse 
 ::: example ex:cld-pi0-flight (Photons from a fast neutral pion)
 *Problem.* A neutral pion, of rest energy \qty{134.977}{MeV} [@navas2024], has the energy \qty{1}{GeV} in the laboratory. It decays into two photons. Find the range of the energies of the photons, and the angle between the two photons when they have equal energies.
 
-*Solution.* The Lorentz factor of the pion is $\gamma = 1000/134.977 = 7.4087$, and its speed is $\beta = \sqrt{1 - 1/\gamma^2} = 0.99085$. In its rest frame each photon has $E^* = p^* c = \qty{67.488}{MeV}$, so $\gamma E^* = \qty{500.00}{MeV}$, half the energy of the pion. By @eq:cld-flight the energies run from
+*Solution.* The Lorentz factor of the pion is $\gamma = 1000/134.977 = 7.4087$, and its speed is $\beta = \sqrt{1 - 1/\gamma^2} = 0.99085$. In its rest frame each photon has $E^* = p^* c = \qty{67.488}{MeV}$, so $\gamma E^* = \qty{500.00}{MeV}$, half the energy of the pion. By @eq:cld-flight the smallest and the largest energy are
 
 $$
-500.00 \times (1 - 0.99085) = \qty{4.58}{MeV} \quad \text{to} \quad 500.00 \times (1 + 0.99085) = \qty{995.42}{MeV} .
+500.00 \times (1 - 0.99085) = \qty{4.58}{MeV} , \qquad 500.00 \times (1 + 0.99085) = \qty{995.42}{MeV} .
 $$
 
 When the photons share the energy equally, each has \qty{500}{MeV}. By @eq:cld-two-photons, $(134.977)^2 = 2 \times 500^2 \times (1 - \cos\theta)$, so $1 - \cos\theta = 0.036437$ and $\theta = 15.51°$.

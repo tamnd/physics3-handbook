@@ -37,7 +37,7 @@ CX, A_, B_ = G * B * PS, G * PS, PS
 assert round(CX, 2) == 89.98 and round(A_, 2) == 112.48
 assert abs(math.sqrt(A_ ** 2 - B_ ** 2) - CX) < 1e-9          # the origin is a focus
 
-SPAN, Y0, Y1 = 290.0, -95.0, 100.0
+SPAN, Y0, Y1 = 360.0, -95.0, 100.0
 ALT = ("Two graphs side by side, on one scale, with the momentum along x times c across and the momentum along y "
        "times c up, both in MeV. In the first, the rest frame of the pion, a circle of radius 67 is centred on the "
        "origin, and two arrows from the origin end on it in opposite directions, one up and to the right at 45 "
@@ -47,15 +47,16 @@ ALT = ("Two graphs side by side, on one scale, with the momentum along x times c
 
 
 def frame(c, x0, xticks):
-    """The two axes through the origin, with ticks and names; the view starts a little left of x0."""
+    """The two axes through the origin, with ticks and names; the view starts a little left of x0. The name of the
+    x axis stands right of its arrow, where neither the circle nor the ellipse reaches."""
     c.view(x0, x0 + SPAN, Y0, Y1)
-    x1 = x0 + SPAN - 30.0
+    x1 = x0 + SPAN - 100.0
     c.path([(x0 + 10.0, 0.0), (x1, 0.0)], color="ink", width=style.AXIS, arrow="->")
     c.path([(0.0, Y0 + 5.0), (0.0, Y1 - 15.0)], color="ink", width=style.AXIS, arrow="->")
     for x in xticks:
         c.tick((x, 0.0), (0, 1))
         c.label((x, 0.0), f"{x:g}".replace("-", "\u2212"), pos="below", size="footnotesize", gap=2.6, tick=True)
-    c.text((x1, 0.0), "$p_x c$ (MeV)", pos="above left", gap=4)
+    c.text((x1, 0.0), "$p_x c$ (MeV)", pos="right", gap=4)
     c.text((0.0, Y1 - 15.0), "$p_y c$ (MeV)", pos="right", gap=5)
 
 
@@ -68,7 +69,7 @@ def photons(c, pts):
 @figure("r1-09-decay", size=(FULL, 2.6), panels=2, alt=ALT)
 def decay(a, b):
     frame(a, -140.0, (-100, 100))
-    frame(b, -45.0, (100, 200))
+    frame(b, -45.0, (50, 100, 150))
     n = 120
     a.path([(PS * math.cos(2 * math.pi * k / n), PS * math.sin(2 * math.pi * k / n)) for k in range(n)],
            color="ink", width=style.CURVE, closed=True)
