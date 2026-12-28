@@ -1383,6 +1383,10 @@ thermal voltage: điện áp nhiệt
 dynamic resistance of a diode: điện trở động của điốt
 peak of the AC voltage that feeds a rectifier: biên độ của điện áp xoay chiều cấp cho mạch chỉnh lưu
 frequency of the peaks at the output of a rectifier: tần số các đỉnh ở đầu ra của mạch chỉnh lưu
+Zener voltage: điện áp Zener
+dynamic resistance of a Zener diode: điện trở động của điốt Zener
+current through a Zener diode: dòng điện qua điốt Zener
+current that light frees in a photodiode: dòng điện do ánh sáng giải phóng trong điốt quang
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

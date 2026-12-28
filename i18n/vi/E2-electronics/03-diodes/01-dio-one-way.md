@@ -32,7 +32,7 @@ Nhà sản xuất cho biết hoạt động của điốt trong bảng thông s�
 
 Hãy dừng lại ở các con số này một chút. Mỗi lần dòng điện tăng mười lần, hiệu điện thế chỉ tăng thêm khoảng $\qty{0.12}{V}$. Từ $\qty{0.1}{mA}$ đến $\qty{100}{mA}$, dòng điện tăng một nghìn lần, còn hiệu điện thế chỉ tăng từ $\qty{0.49}{V}$ lên $\qty{0.87}{V}$. Theo chiều ngược, hiệu điện thế $\qty{20}{V}$ chỉ đẩy được một dòng nhỏ hơn một triệu lần so với dòng thuận ở dưới một vôn. Vậy tỉ số giữa dòng điện và hiệu điện thế, vốn cố định với một điện trở, ở đây thay đổi nhiều bậc độ lớn. Điốt không tuân theo định luật Ohm, và nó không có điện trở theo nghĩa của một cái điện trở.
 
-@fig:dio-curve vẽ đường đặc trưng thuận. Với thang đến $\qty{100}{mA}$ (a), dòng điện có vẻ bằng không cho đến khoảng $\qty{0.65}{V}$ rồi vọt lên. Với thang đến $\qty{1}{mA}$ (b), cũng đường ấy có vẻ bắt đầu ở gần $\qty{0.45}{V}$. Không chỗ gập nào là tính chất của điốt. Đường cong có vẻ ngoặt lên ở đâu là do thang vẽ. Đường cong gần với một hàm mũ, mà hàm mũ thì không có góc. Vì thế mục sau vẽ nó trên thang logarit.
+Điốt bắt đầu dẫn điện từ hiệu điện thế nào? @fig:dio-curve vẽ đường đặc trưng thuận. Với thang đến $\qty{100}{mA}$ (a), dòng điện có vẻ bằng không cho đến khoảng $\qty{0.65}{V}$ rồi vọt lên. Với thang đến $\qty{1}{mA}$ (b), cũng đường ấy có vẻ bắt đầu ở gần $\qty{0.45}{V}$. Không chỗ gập nào là tính chất của điốt. Đường cong có vẻ ngoặt lên ở đâu là do thang vẽ. Đường cong gần với một hàm mũ, mà hàm mũ thì không có góc. Vì thế mục sau vẽ nó trên thang logarit.
 
 ## Ba mô hình
 

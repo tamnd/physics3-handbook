@@ -11728,3 +11728,23 @@ symbols:
     meaning: 'the frequency of the peaks at the output of a rectifier'
     concept: ripple-voltage
     volume: E2
+  - latex: 'V_\mathrm{Z}'
+    macro: 'V_\mathrm{Z}'
+    meaning: 'the Zener voltage, the voltage of a Zener diode in breakdown'
+    concept: zener-diode
+    volume: E2
+  - latex: 'r_\mathrm{z}'
+    macro: 'r_\mathrm{z}'
+    meaning: 'the dynamic resistance of a Zener diode in breakdown'
+    concept: zener-diode
+    volume: E2
+  - latex: 'I_\mathrm{Z}'
+    macro: 'I_\mathrm{Z}'
+    meaning: 'the reverse current through a Zener diode in breakdown'
+    concept: zener-diode
+    volume: E2
+  - latex: 'I_\mathrm{ph}'
+    macro: 'I_\mathrm{ph}'
+    meaning: 'the current that light frees in a photodiode'
+    concept: photodiode
+    volume: E2
