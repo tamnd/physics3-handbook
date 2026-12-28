@@ -20,7 +20,7 @@ inputs:
   - key: D
     label:
       en: "Diameter of the opening, <var>D</var> (m)"
-      vi: "Đường kính khẩu độ, <var>D</var> (m)"
+      vi: "Đường kính của lỗ, <var>D</var> (m)"
     min: 0.005
     max: 2.4
     step: 0.005
@@ -35,7 +35,7 @@ readout:
   - key: dip
     label:
       en: "dip at the midpoint, as a fraction of the peak (1 for one peak)"
-      vi: "tỉ số giữa chỗ trũng ở điểm giữa và đỉnh (bằng 1 khi chỉ có một đỉnh)"
+      vi: "tỉ số giữa chỗ lõm ở điểm giữa và đỉnh (bằng 1 khi chỉ có một đỉnh)"
     unit: ""
     digits: 3
   - key: tR
@@ -53,16 +53,16 @@ readout:
 say:
   apart:
     en: "The stars are {s} θR apart, wider than the Rayleigh limit. Between them the sum dips to {dip} of its peaks. The stars are incoherent, so their irradiances add."
-    vi: "Hai sao cách nhau {s} θR, xa hơn giới hạn Rayleigh. Ở giữa hai sao, tổng giảm xuống còn {dip} lần đỉnh. Hai sao không kết hợp, nên độ rọi năng lượng của chúng cộng lại."
+    vi: "Hai sao cách nhau {s} θR, xa hơn giới hạn Rayleigh. Ở giữa hai sao, tổng lõm xuống còn {dip} lần đỉnh. Hai sao không kết hợp, nên độ rọi năng lượng của chúng cộng lại."
   rayleigh:
     en: "The centre of each pattern falls on the first dark ring of the other. This is the Rayleigh criterion, and the sum dips to {dip} of its peaks. The irradiances add, since the stars are incoherent."
-    vi: "Tâm của mỗi hình nhiễu xạ rơi đúng vào vân tối thứ nhất của hình kia. Đây là tiêu chuẩn Rayleigh, và tổng ở chỗ trũng bằng {dip} lần đỉnh. Độ rọi năng lượng cộng lại, vì hai sao không kết hợp."
+    vi: "Tâm của mỗi ảnh nhiễu xạ rơi đúng vào vân tối thứ nhất của ảnh kia. Đây là tiêu chuẩn Rayleigh, và tổng ở chỗ lõm bằng {dip} lần đỉnh. Độ rọi năng lượng cộng lại, vì hai sao không kết hợp."
   close:
     en: "The stars are closer than θR. The dip is shallow, {dip} of the peaks. It vanishes at 0.777 θR, where the midpoint stops being a minimum."
-    vi: "Hai sao gần nhau hơn θR. Chỗ trũng nông, tổng ở đó bằng {dip} lần đỉnh. Chỗ trũng biến mất ở 0,777 θR, khi điểm giữa không còn là cực tiểu."
+    vi: "Hai sao gần nhau hơn θR. Chỗ lõm nông, tổng ở đó bằng {dip} lần đỉnh. Chỗ lõm biến mất ở 0,777 θR, khi điểm giữa không còn là cực tiểu."
   one:
     en: "The midpoint is now the brightest point, and the sum has one peak. Below 0.777 θR the dip is gone, and the two stars blur into one."
-    vi: "Giờ điểm giữa là điểm sáng nhất, và tổng chỉ còn một đỉnh. Dưới 0,777 θR thì chỗ trũng biến mất, và hai sao nhòe thành một."
+    vi: "Giờ điểm giữa là điểm sáng nhất, và tổng chỉ còn một đỉnh. Dưới 0,777 θR thì chỗ lõm biến mất, và hai sao nhòe thành một."
 # The values come from the Bessel series in Python with 50 digits (~/.cache/physics3/e3/work/mov9/ref10.py) and agree
 # with the model to all printed digits. s = 1: the peaks lie at the centres of the stars (the other pattern is zero
 # there) and the dip is 2 A(0.5) = 0.735. s = 0.6: one peak, as in panel (c). s = 1.5: dip 0.142, panel (a). s = 0.78

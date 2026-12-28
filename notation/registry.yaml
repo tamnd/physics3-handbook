@@ -404,6 +404,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the rate at which a motor turns a hoop'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the rate of precession
@@ -1083,6 +1086,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the node product $\prod_j (x - x_j)$'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the speed of the water in the laboratory'
@@ -1945,6 +1951,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the standard deviation of the noise of a reading'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the size of the Lennard-Jones potential'
@@ -4591,6 +4600,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the energy function'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the step of a difference'
@@ -4967,6 +4979,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the size of a small shift or turn'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the energy unit of a grid'
@@ -5443,6 +5458,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the distance from the axis'
       # T1 chapter 6, Engines
       - scope: T1/06-engines
         meaning: the cutoff ratio of the Diesel cycle
@@ -6366,6 +6384,9 @@ symbols:
     meaning: the push time of a jump
     volume: B1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the time at which the phone starts its slide'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmission coefficients of the field for s and p light'
@@ -6447,6 +6468,9 @@ symbols:
     meaning: 'the counting time with the source'
     volume: F2
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the time at which the phone stops'
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmission coefficients of the field for s and p light'
@@ -6716,6 +6740,10 @@ symbols:
     macro: 'm_i'
     meaning: 'the mass of nutrient $i$ in a food'
     volume: B1
+    local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the second derivative of a spline at node $i$'
   - latex: 'P_\mathrm{m}'
     macro: 'P_\mathrm{m}'
     meaning: the metabolic rate, the power that the body uses
@@ -7307,10 +7335,18 @@ symbols:
     macro: 'K_1'
     meaning: 'the amplitude of the radial velocity of the first star of a binary'
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the part of $K$ with one rate'
   - latex: 'K_2'
     macro: 'K_2'
     meaning: 'the amplitude of the radial velocity of the second star of a binary'
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the part of $K$ with two rates'
   - latex: 'a_1'
     macro: 'a_1'
     meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
@@ -7756,6 +7792,10 @@ symbols:
     macro: '\mathbf{L}'
     meaning: 'the orbital angular momentum of an electron'
     volume: Q1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the total angular momentum about the origin'
   - latex: '\omega_\mathrm{L}'
     macro: '\omega_\mathrm{L}'
     meaning: 'the Larmor angular frequency'
@@ -9612,6 +9652,9 @@ symbols:
     meaning: 'the most likely speed of a molecule'
     volume: T1
     local:
+      # F5 chapter 4, Derivatives and interpolation
+      - scope: F5/04-derivatives-and-interpolation
+        meaning: 'the speed of the phone at the start of its slide'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the phase velocity of a matter wave'
@@ -10549,6 +10592,35 @@ symbols:
     macro: 'S_\mathrm{d}'
     meaning: 'the discrete action of a grid path'
     volume: M3
+  # M3 Analytical Mechanics, chapter 4
+  - latex: 'p_j'
+    macro: 'p_j'
+    meaning: 'the generalized momentum of the coordinate $q_j$'
+    volume: M3
+  - latex: 'p_\phi'
+    macro: 'p_\phi'
+    meaning: 'the momentum of the angle round the axis, the angular momentum $L_z$'
+    volume: M3
+  - latex: 'v_\phi'
+    macro: 'v_\phi'
+    meaning: 'the speed round the axis'
+    volume: M3
+  - latex: '\mathbf{n}'
+    macro: '\mathbf{n}'
+    meaning: 'a unit vector along a shift or the axis of a turn'
+    volume: M3
+  - latex: '\mathbf{P}'
+    macro: '\mathbf{P}'
+    meaning: 'the total momentum of a system'
+    volume: M3
+  - latex: '\mathbf{R}'
+    macro: '\mathbf{R}'
+    meaning: 'the place of the centre of mass'
+    volume: M3
+  - latex: 'K_0'
+    macro: 'K_0'
+    meaning: 'the part of $K$ with no rates'
+    volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
     macro: 't_n'
@@ -10623,6 +10695,26 @@ symbols:
   - latex: 'T_{i,j}'
     macro: 'T_{i,j}'
     meaning: 'the entry in row $i$ and column $j$ of Richardson''s table'
+    volume: F5
+  - latex: 'L_j'
+    macro: 'L_j'
+    meaning: 'the Lagrange polynomial of node $j$'
+    volume: F5
+  - latex: 'w_j'
+    macro: 'w_j'
+    meaning: 'the weight of the value at node $j$ in the slope of a spline'
+    volume: F5
+  - latex: 'h_\sigma'
+    macro: 'h_\sigma'
+    meaning: 'the best step of the central difference for noisy readings'
+    volume: F5
+  - latex: '\hat b'
+    macro: '\hat b'
+    meaning: 'the slope of the least-squares line through a window'
+    volume: F5
+  - latex: 'a_\mathrm{f}'
+    macro: 'a_\mathrm{f}'
+    meaning: 'the deceleration of the phone by friction'
     volume: F5
   # S15 Energy, Momentum and Rotation, chapter 3
   - latex: 'U_g'

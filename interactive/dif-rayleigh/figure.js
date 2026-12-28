@@ -18,7 +18,7 @@ phbFigure("dif-rayleigh", (function () {
   var PX = [40, 385], PT = 40, PB = 196, YM = 2;
   var WORDS = {
     en: { irr: "irradiance", one: "one peak", dip: "dip" },
-    vi: { irr: "độ rọi năng lượng", one: "một đỉnh", dip: "chỗ trũng" },
+    vi: { irr: "độ rọi năng lượng", one: "một đỉnh", dip: "chỗ lõm" },
   };
 
   function f(x) { return Number(x).toFixed(2); }
@@ -31,6 +31,7 @@ phbFigure("dif-rayleigh", (function () {
       s + "</text>";
   }
   function sym(a, k) { return '<tspan class="it">' + a + '</tspan><tspan class="sub" dy="3">' + k + '</tspan><tspan dy="-3">\u200a</tspan>'; }
+  function neg(s) { return String(s).replace("-", "\u2212"); }   // a true minus sign
   function it(a) { return '<tspan class="it">' + a + "</tspan>"; }
   function clamp(x, a, b) { return Math.max(a, Math.min(b, Number(x) || 0)); }
   function inputs(v) { return { s: clamp(v.s, 0.3, 2.5), D: clamp(v.D, 0.005, 2.4) }; }
@@ -88,7 +89,7 @@ phbFigure("dif-rayleigh", (function () {
     out.push(ln("axis", x0, PB, x1, PB), ln("axis", x0, PB, x0, PT - 6));
     for (k = -2 * XR; k <= 2 * XR; k++) {
       out.push(ln("tick", X(k / 2), PB, X(k / 2), PB - (k % 2 ? 2.5 : 4)));
-      if (k % 2 === 0) out.push(tx("num", X(k / 2), PB + 13, t.num(k / 2, 0), "middle"));
+      if (k % 2 === 0) out.push(tx("num", X(k / 2), PB + 13, neg(t.num(k / 2, 0)), "middle"));
     }
     // text with a tspan is placed from its start (an estimate of its width), not by its end or middle
     out.push(tx("num", (x0 + x1) / 2 - 12, PB + 30, it("θ") + "/" + sym("θ", "R")));

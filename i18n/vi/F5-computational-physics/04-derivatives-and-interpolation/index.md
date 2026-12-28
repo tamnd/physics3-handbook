@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm và nội suy
 source: content/F5-computational-physics/04-derivatives-and-interpolation/index.md
-source_hash: "b26bbe1d"
+source_hash: "c2647468"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Số nào là tốc độ ở mốc 50 m? Số thứ nhất là trung bình trê
 
 Mâu thuẫn ấy vẫn xuất hiện cả khi không có phép đo nào. Lấy một hàm mà máy tính tính được tới 16 chữ số, rồi thu nhỏ bước của một thương sai phân. Lúc đầu thương sai phân tốt dần lên, rồi nó lại tệ đi, vì các giá trị tính được đã bị làm tròn. Vì thế chương này đặt ra hai câu hỏi. Làm sao tìm vận tốc từ các vị trí được lấy mẫu 100 lần mỗi giây? Và vì sao kết quả lại tệ đi khi bước nhỏ hơn?
 
-Chương này xây dựng các công cụ theo thứ tự. @sec:drv-differences lập các sai phân tiến, lùi và trung tâm, rồi tìm sai số của chúng từ định lí Taylor. @sec:drv-best-step thêm sai số làm tròn và tìm bước làm tổng sai số nhỏ nhất. @sec:drv-richardson kết hợp nhiều bước để khử số hạng sai số chính, và ước lượng bậc của một phương pháp từ các kết quả của nó. Nửa sau của chương dựng các đường cong qua những điểm cho trong bảng và lấy đạo hàm của số liệu có nhiễu. Bài thực hành của nó đo một vận tốc bằng các cảm biến của điện thoại.
+Chương này xây dựng các công cụ theo thứ tự. @sec:drv-differences lập các sai phân tiến, lùi và trung tâm, rồi tìm sai số của chúng từ định lí Taylor. @sec:drv-best-step thêm sai số làm tròn và tìm bước làm tổng sai số nhỏ nhất. @sec:drv-richardson kết hợp nhiều bước để khử số hạng sai số chính, và ước lượng bậc của một phương pháp từ các kết quả của nó. @sec:drv-interpolation cho các đa thức và spline đi qua những điểm cho trong bảng, và đặt câu hỏi Bolt chạy nhanh nhất ở đâu. @sec:drv-noisy-data lấy đạo hàm của số liệu có nhiễu và chọn bước theo nhiễu. Bài thực hành ở @sec:drv-phone-lab tìm một vận tốc từ gia tốc kế của điện thoại.
 
 ## Mục tiêu
 

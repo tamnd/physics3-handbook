@@ -76,7 +76,7 @@ $$ I = I_0\left(\frac{\sin\beta_x}{\beta_x}\right)^2\left(\frac{\sin\beta_y}{\be
 Ảnh nhiễu xạ là một lưới đốm sáng, các đốm sáng nhất nằm dọc theo hai trục (@fig:dif-rectangle). Cạnh hẹp của lỗ cho độ loe rộng. Lỗ rộng và thấp cho ảnh nhiễu xạ hẹp và cao.
 
 ::: figure fig:dif-rectangle {fig=e3-10-rectangle width=1}
-(a) Lỗ chữ nhật rộng \qty{0.20}{mm} và cao \qty{0.10}{mm}. (b) Ảnh nhiễu xạ xa của lỗ trên bức tường cách \qty{2.0}{m} trong ánh sáng đỏ \qty{650}{nm}, tính từ @eq:dif-rectangle và tô bóng theo thang lôgarit. Đốm sáng giữa rộng \qty{13}{mm} và cao \qty{26}{mm}, xoay một góc vuông so với hình dạng của lỗ.
+(a) Lỗ chữ nhật rộng \qty{0.20}{mm} và cao \qty{0.10}{mm}. (b) Ảnh nhiễu xạ xa của lỗ trên bức tường cách \qty{2.0}{m} trong ánh sáng đỏ \qty{650}{nm}, tính từ @eq:dif-rectangle và tô bóng theo thang logarit. Đốm sáng giữa rộng \qty{13}{mm} và cao \qty{26}{mm}, xoay một góc vuông so với hình dạng của lỗ.
 :::
 
 ::: check chk:dif-slit

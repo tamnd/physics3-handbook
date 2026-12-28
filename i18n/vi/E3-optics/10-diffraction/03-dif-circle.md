@@ -17,7 +17,7 @@ $$ I = I_0\left[\frac{2J_1(u)}{u}\right]^2 , \qquad u = \frac{\pi D\sin\theta}{\
 Đây là **ảnh nhiễu xạ Airy**: một đĩa sáng ở giữa, gọi là đĩa Airy, có các vòng mờ bao quanh (@fig:dif-airy). Chương 8 đã gặp cùng hàm này trong độ rõ của vân do một nguồn tròn tạo ra (@eq:coh-disc).
 
 ::: figure fig:dif-airy {fig=e3-10-airy width=1}
-Ảnh nhiễu xạ Airy, tính từ @eq:dif-airy. (a) Ảnh nhìn chính diện, tô bóng theo thang lôgarit để thấy các vòng. (b) Mặt cắt qua tâm theo $D\sin\theta/\lambda$, trên thang lôgarit, với ảnh nhiễu xạ của một khe rộng $D$ vẽ nét đứt. Các điểm không của lỗ nằm ở 1,22; 2,23 và 3,24, còn của khe ở 1, 2 và 3. Hai vòng đầu tiên đạt 0,0175 và 0,0042 của tâm.
+Ảnh nhiễu xạ Airy, tính từ @eq:dif-airy. (a) Ảnh nhìn chính diện, tô bóng theo thang logarit để thấy các vòng. (b) Mặt cắt qua tâm theo $D\sin\theta/\lambda$, trên thang logarit, với ảnh nhiễu xạ của một khe rộng $D$ vẽ nét đứt. Các điểm không của lỗ nằm ở 1,22; 2,23 và 3,24, còn của khe ở 1, 2 và 3. Hai vòng đầu tiên đạt 0,0175 và 0,0042 của tâm.
 :::
 
 Các nghiệm của $J_1$ nằm ở $u = 3{,}832$; $7{,}016$ và $10{,}17$. Chia cho $\pi$, và các vân tối nằm ở $\sin\theta = 1{,}220$; 2,233 và $3{,}238$ lần $\lambda/D$. Vậy vân tối thứ nhất nằm ở

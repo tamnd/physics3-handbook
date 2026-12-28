@@ -17,7 +17,7 @@ Một khe dài có nửa độ rộng $b$ được chiếu vuông góc. Điểm 
 :::
 
 ::: exercise exr:dif-slit-eye {level=2 kind=context}
-Cầm một khe rộng \qty{0.20}{mm} sát trước mắt, và nhìn qua khe một ngọn đèn đường natri ở xa, \qty{589}{nm}. Mắt bạn điều tiết vào ngọn đèn. (a) Giải thích vì sao võng mạc cho thấy ảnh nhiễu xạ xa của khe, dù khe ở sát mắt. (b) Tìm góc mà vân sáng giữa chiếm, tính bằng phút cung, và so sánh với Mặt Trăng, rộng khoảng $31'$. (c) Mắt rút gọn của Chương 4 có \qty{16.7}{mm} giữa thấu kính và võng mạc. Tìm độ rộng của vân sáng giữa trên võng mạc.
+Cầm một khe rộng \qty{0.20}{mm} sát trước mắt, và nhìn qua khe một ngọn đèn đường natri ở xa, \qty{589}{nm}. Mắt bạn điều tiết vào ngọn đèn. (a) Giải thích vì sao màng lưới cho thấy ảnh nhiễu xạ xa của khe, dù khe ở sát mắt. (b) Tìm góc mà vân sáng giữa chiếm, tính bằng phút cung, và so sánh với Mặt Trăng, rộng khoảng $31'$. (c) Mắt rút gọn của Chương 4 có \qty{16.7}{mm} giữa thấu kính và màng lưới. Tìm độ rộng của vân sáng giữa trên màng lưới.
 :::
 
 ## Nhiễu xạ qua một khe
@@ -75,5 +75,5 @@ Vật kính của kính hiển vi đặt trên một điểm của vật, với 
 :::
 
 ::: exercise exr:dif-pupil-cones {level=2 kind=context}
-Trong ánh sáng mạnh, đồng tử của mắt co lại còn khoảng \qty{2.0}{mm}. Mắt rút gọn có \qty{16.7}{mm} từ thấu kính tới võng mạc, và các tế bào nón ở giữa điểm vàng cách nhau \qty{2.4}{\micro m}. Lấy \qty{550}{nm}. (a) Tìm góc Rayleigh của mắt, tính bằng phút cung, và bán kính của đĩa Airy trên võng mạc. (b) Họa tiết mảnh nhất mà các tế bào nón báo về có chu kì bằng hai tế bào nón. Tìm đồng tử có đĩa Airy với bán kính này. (c) Giải thích vì sao đồng tử rộng hơn thế nhiều không giúp bạn thấy chi tiết mảnh hơn.
+Trong ánh sáng mạnh, đồng tử của mắt co lại còn khoảng \qty{2.0}{mm}. Mắt rút gọn có \qty{16.7}{mm} từ thấu kính tới màng lưới, và các tế bào nón ở giữa điểm vàng cách nhau \qty{2.4}{\micro m}. Lấy \qty{550}{nm}. (a) Tìm góc Rayleigh của mắt, tính bằng phút cung, và bán kính của đĩa Airy trên màng lưới. (b) Họa tiết mảnh nhất mà các tế bào nón báo về có chu kì bằng hai tế bào nón. Tìm đồng tử có đĩa Airy với bán kính này. (c) Giải thích vì sao đồng tử rộng hơn thế nhiều không giúp bạn thấy chi tiết mảnh hơn.
 :::

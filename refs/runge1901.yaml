@@ -1,0 +1,10 @@
+key: runge1901
+type: article
+authors: [Carl Runge]
+title: Über empirische Funktionen und die Interpolation zwischen äquidistanten Ordinaten
+journal: Zeitschrift für Mathematik und Physik
+volume: 46
+year: 1901
+pages: 224-243
+open: false
+note: Runge's paper on interpolation at equally spaced points, with the function 1/(1 + 25x^2) whose interpolating polynomials diverge near the ends of the interval. F5 Chapter 4 cites it for Runge's function.

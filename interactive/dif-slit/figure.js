@@ -34,6 +34,7 @@ phbFigure("dif-slit", (function () {
       s + "</text>";
   }
   function sym(a, k) { return '<tspan class="it">' + a + '</tspan><tspan class="sub" dy="3">' + k + '</tspan><tspan dy="-3">\u200a</tspan>'; }
+  function neg(s) { return String(s).replace("-", "\u2212"); }   // a true minus sign
   function it(a) { return '<tspan class="it">' + a + "</tspan>"; }
   function clamp(x, a, b) { return Math.max(a, Math.min(b, Number(x) || 0)); }
   function inputs(v) { return { a: clamp(v.a, 0.02, 0.3), y: clamp(v.y, -YR, YR) }; }
@@ -83,9 +84,9 @@ phbFigure("dif-slit", (function () {
     } else {
       out.push('<circle class="dot-a" cx="' + f(X(s1)) + '" cy="' + f(Y(s1)) + '" r="2.5"/>');
     }
-    out.push(tx("num", 20, PB - 4, it("β") + "/π = " + t.num(m.bp, 2)));
+    out.push(tx("num", 20, PB - 4, it("β") + "/π = " + neg(t.num(m.bp, 2))));
     out.push(tx("num", 20, PB + 13, it("E") + "/" + sym("E", "0") + " = sin " + it("β") + "/" + it("β") + " = " +
-      t.num(m.S, 3)));
+      neg(t.num(m.S, 3))));
     return out.join("");
   }
 
@@ -103,7 +104,7 @@ phbFigure("dif-slit", (function () {
     out.push(ln("axis", x0, PB, x1, PB), ln("axis", x0, PB, x0, PT - 6));
     for (k = -YR; k <= YR; k += 10) {
       out.push(ln("tick", X(k), PB, X(k), PB - (k % 20 ? 2.5 : 4)));
-      if (k % 20 === 0) out.push(tx("num", X(k), PB + 13, t.num(k, 0), "middle"));
+      if (k % 20 === 0) out.push(tx("num", X(k), PB + 13, neg(t.num(k, 0)), "middle"));
     }
     // text with a tspan is placed from its start (an estimate of its width), not by its end or middle
     out.push(tx("num", (x0 + x1) / 2 - (t.lang === "vi" ? 34 : 38), PB + 30, it("y") + " " + w.y + " (mm)"));
@@ -131,7 +132,7 @@ phbFigure("dif-slit", (function () {
     model: function (v0) {
       var v = inputs(v0), b = beta(v.a, v.y), S = sinc(b), bp = b / Math.PI, ab = Math.abs(bp);
       var k = Math.round(ab), r = LAM / (v.a * 1e-3);
-      var say = ab < 0.97 ? "band" : Math.abs(ab - k) < 0.03 ? (k === 1 ? "zero" : "zeros") : ab < 2 ? "side" : "far";
+      var say = ab < 0.005 ? "centre" : ab < 0.97 ? "band" : Math.abs(ab - k) < 0.03 ? (k === 1 ? "zero" : "zeros") : ab < 2 ? "side" : "far";
       return { a: v.a, y: v.y, bp: bp, S: S, I: S * S, W: 2 * LAM * LW / (v.a * 1e-3) * 1e3,
         y1: r < 1 ? LW * Math.tan(Math.asin(r)) * 1e3 : null, k: say === "far" ? Math.floor(ab) : k, say: say };
     },

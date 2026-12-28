@@ -70,11 +70,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dif-slit-eye
-(a) Mắt điều tiết vào một ngọn đèn ở xa. Nên mắt đưa mọi ánh sáng tới theo một hướng về một điểm của võng mạc. Vì vậy ánh sáng rời khe theo hướng $\theta$ gặp nhau tại một điểm. Đó là ảnh nhiễu xạ xa, xếp theo hướng, như thấu kính cho thấy trên mặt phẳng tiêu.
+(a) Mắt điều tiết vào một ngọn đèn ở xa. Nên mắt đưa mọi ánh sáng tới theo một hướng về một điểm của màng lưới. Vì vậy ánh sáng rời khe theo hướng $\theta$ gặp nhau tại một điểm. Đó là ảnh nhiễu xạ xa, xếp theo hướng, như thấu kính cho thấy trên mặt phẳng tiêu.
 
 (b) Vân sáng giữa chiếm góc $2\lambda/a = 2 \times 589 \times 10^{-9}/(2{,}0 \times 10^{-4}) = 5{,}89 \times 10^{-3}$ rad, tức là $20'$. Mặt Trăng rộng $31'$, nên vân rộng khoảng hai phần ba Mặt Trăng.
 
-(c) Trên võng mạc, vân rộng $\qty{16.7}{mm} \times 5{,}89 \times 10^{-3} = \qty{0.098}{mm}$.
+(c) Trên màng lưới, vân rộng $\qty{16.7}{mm} \times 5{,}89 \times 10^{-3} = \qty{0.098}{mm}$.
 :::
 
 ## Nhiễu xạ qua một khe
@@ -190,7 +190,7 @@ Với (a), tìm góc của vân tối từ @eq:dif-airy-zero rồi đổi nó th
 :::
 
 ::: solution exr:dif-pupil-cones
-(a) $\theta_\mathrm{R} = 1{,}22 \times 550 \times 10^{-9}/(2{,}0 \times 10^{-3}) = 3{,}36 \times 10^{-4}$ rad, tức là $1{,}15'$. Trên võng mạc, bán kính của đĩa Airy là $\qty{16.7}{mm} \times 3{,}36 \times 10^{-4} = \qty{5.6}{\micro m}$.
+(a) $\theta_\mathrm{R} = 1{,}22 \times 550 \times 10^{-9}/(2{,}0 \times 10^{-3}) = 3{,}36 \times 10^{-4}$ rad, tức là $1{,}15'$. Trên màng lưới, bán kính của đĩa Airy là $\qty{16.7}{mm} \times 3{,}36 \times 10^{-4} = \qty{5.6}{\micro m}$.
 
 (b) Hai tế bào nón tạo thành chu kì $\qty{4.8}{\micro m}$. Bán kính $1{,}22\lambda f/D$ bằng giá trị này khi $D = 1{,}22 \times 550 \times 10^{-9} \times 0{,}0167/(4{,}8 \times 10^{-6}) = \qty{2.3}{mm}$.
 

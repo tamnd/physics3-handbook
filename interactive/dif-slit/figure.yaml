@@ -5,14 +5,14 @@
 # (negative between beta = pi and 2 pi, where it points backwards). I / I_0 is its square. The chain keeps the length
 # E_0 of the current slit, as in the still figure, so a wider slit makes it curl more at the same y. W = 2 lambda L / a
 # is the width of the central band (eq:dif-band-width), and y_1 = L tan(asin(lambda / a)) is the first zero
-# (eq:dif-slit-zeros). The sentence says band inside the central band, zero or zeros within 0.03 of a whole number of
+# (eq:dif-slit-zeros). The sentence says centre at y = 0, band inside the central band, zero or zeros within 0.03 of a whole number of
 # beta / pi (the chain closes), side in the first side band and far beyond it. At the start values, a = 0.10 mm and
 # y = 6.5 mm, beta = 0.500 pi and the sum is 0.637 E_0, panel (a) of the still figure e3-10-slit-phasors.
 inputs:
   - key: a
     label:
       en: "Width of the slit, <var>a</var> (mm)"
-      vi: "Bề rộng khe, <var>a</var> (mm)"
+      vi: "Độ rộng của khe, <var>a</var> (mm)"
     min: 0.02
     max: 0.3
     step: 0.01
@@ -47,7 +47,7 @@ readout:
   - key: W
     label:
       en: "width of the central band <var>W</var> = 2<var>λL</var>/<var>a</var>"
-      vi: "bề rộng vân sáng giữa <var>W</var> = 2<var>λL</var>/<var>a</var>"
+      vi: "độ rộng của vân sáng giữa <var>W</var> = 2<var>λL</var>/<var>a</var>"
     unit: "mm"
     digits: 1
   - key: y1
@@ -57,21 +57,24 @@ readout:
     unit: "mm"
     digits: 1
 say:
+  centre:
+    en: "The point lies straight ahead of the slit. All the phasors point the same way, so the chain is straight and the sum has its full length. This is the brightest point of the pattern."
+    vi: "Điểm này nằm ở phía thẳng trước khe. Mọi phasor cùng chỉ một hướng, nên chuỗi thẳng và tổng dài bằng cả chuỗi. Đây là điểm sáng nhất của ảnh nhiễu xạ."
   band:
     en: "The point lies in the central band, which is {W} mm wide. The chain bends into an arc, and the sum is {S} of its length. A narrower slit gives a wider band."
     vi: "Điểm này nằm trong vân sáng giữa, rộng {W} mm. Chuỗi phasor uốn thành một cung tròn, và tổng dài bằng {S} chiều dài chuỗi. Khe càng hẹp thì vân sáng giữa càng rộng."
   zero:
     en: "The edges of the slit differ in path by about one wavelength. The chain closes into a full circle, so the sum is nearly zero. This is the first zero, {y1} mm from the centre."
-    vi: "Hiệu đường đi giữa hai mép khe gần bằng một bước sóng. Chuỗi phasor khép lại thành một vòng tròn trọn vẹn, nên tổng gần bằng không. Đây là điểm không thứ nhất, cách tâm {y1} mm."
+    vi: "Hiệu đường đi giữa hai mép khe gần bằng một bước sóng. Chuỗi phasor khép lại thành một đường tròn đầy đủ, nên tổng gần bằng không. Đây là điểm không thứ nhất, cách tâm {y1} mm."
   zeros:
     en: "The edges of the slit differ in path by about {k} wavelengths. The chain closes after {k} full turns, so the sum is nearly zero. This is a dark zero of the pattern."
-    vi: "Hiệu đường đi giữa hai mép khe gần bằng {k} bước sóng. Chuỗi phasor khép lại sau {k} vòng trọn vẹn, nên tổng gần bằng không. Đây là một điểm không của hình nhiễu xạ."
+    vi: "Hiệu đường đi giữa hai mép khe gần bằng {k} bước sóng. Chuỗi phasor khép lại sau {k} vòng đầy đủ, nên tổng gần bằng không. Đây là một điểm không của ảnh nhiễu xạ."
   side:
     en: "The point lies in the first side band. Here the chain curls round more than once, about one and a half times at the top of the band. The sum is the diameter of a small circle, and I/I0 is only {I}."
-    vi: "Điểm này nằm trong vân sáng phụ thứ nhất. Chuỗi phasor cuộn hơn một vòng, khoảng một vòng rưỡi ở đỉnh vân. Tổng chỉ là đường kính của một vòng tròn nhỏ, và I/I0 chỉ bằng {I}."
+    vi: "Điểm này nằm trong vân sáng phụ thứ nhất. Chuỗi phasor cuộn hơn một vòng, khoảng một vòng rưỡi ở đỉnh vân. Tổng chỉ là đường kính của một đường tròn nhỏ, và I/I0 chỉ bằng {I}."
   far:
     en: "The chain curls round {k} times or more, into a small circle. The sum is short, so the outer side bands are weak. Here I/I0 is {I}."
-    vi: "Chuỗi phasor cuộn từ {k} vòng trở lên, thành một vòng tròn nhỏ. Tổng rất ngắn, nên các vân sáng phụ ở xa đều yếu. Ở đây I/I0 bằng {I}."
+    vi: "Chuỗi phasor cuộn từ {k} vòng trở lên, thành một đường tròn nhỏ. Tổng rất ngắn, nên các vân sáng phụ ở xa đều yếu. Ở đây I/I0 bằng {I}."
 # The values come from the formulas above, computed with Python (~/.cache/physics3/e3/work/mov9/ref10.py). At
 # a = 0.10 mm: W = 26.0 mm and the first zero lies at 13.0 mm (13.0003 with the exact angle); 6.5 mm gives
 # beta = 0.500 pi and the sum 0.637; 13.0 mm gives beta = 1.000 pi and the sum 0; 19.5 mm gives 1.500 pi and the sum
@@ -82,7 +85,7 @@ checks:
   - in: {a: 0.1, y: 6.5}
     out: {bp: 0.4999973593959185, S: 0.6366231344849703, I: 0.4052890153614686, W: 26.0, y1: 13.000274633702485, say: "band"}
   - in: {y: 0}
-    out: {bp: 0.0, S: 1.0, I: 1.0, say: "band"}
+    out: {bp: 0.0, S: 1.0, I: 1.0, say: "centre"}
   - in: {y: -6.5}
     out: {bp: -0.4999973593959185, S: 0.6366231344849703, say: "band"}
   - in: {y: 13.0}
