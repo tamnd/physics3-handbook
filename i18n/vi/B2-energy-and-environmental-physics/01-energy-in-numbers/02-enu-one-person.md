@@ -1,7 +1,7 @@
 ---
 title: Một người dùng bao nhiêu
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/02-enu-one-person.md
-source_hash: "468cb2bc"
+source_hash: "dc67f8d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Các nước năm 2024, xếp theo năng lượng sơ cấp bình quân đầu n
 
 Mức trung bình thế giới năm 2024 là $\qty{2.29}{kW}$, và 61 phần trăm dân số sống ở những nước dưới mức đó. Một nửa nghèo hơn của dân số, ở các nước tính tới Indonesia, dùng 13 phần trăm năng lượng. Đầu trên có vài nước nhỏ với điện rẻ và công nghiệp nặng. Iceland luyện nhôm bằng điện từ thuỷ điện và địa nhiệt, và dùng $\qty{25}{kW}$ cho mỗi người. Một giá trị trung bình cũng che giấu sự chênh lệch ngay trong một nước. Một gia đình ở thành phố có ô tô và máy điều hoà dùng năng lượng gấp nhiều lần một gia đình ở nông thôn. @fig:enu-population không thể cho thấy điều đó.
 
-Ở đầu dưới, các con số xuống thấp hơn cả công suất của thức ăn. Burundi chỉ có $\qty{32}{W}$ mỗi người, còn Cộng hoà Dân chủ Congo $\qty{36}{W}$. Không ai ở đó sống bằng một phần ba lượng thức ăn của mình. Thống kê chỉ tính nhiên liệu được mua bán, và bỏ qua củi và than củi mà các gia đình tự kiếm hay tự làm để nấu ăn. Ở những nước như vậy, phần lớn năng lượng người dân dùng chính là củi, và số liệu bỏ sót nó. Vì thế đầu bên trái của @fig:enu-population quá thấp, và một con số dưới $\qty{97}{W}$ là dấu hiệu có một nguồn bị bỏ sót khỏi phép đếm.
+Ở đầu dưới, các con số xuống thấp hơn cả công suất của thức ăn. Burundi chỉ có $\qty{32}{W}$ mỗi người, còn Cộng hoà Dân chủ Congo $\qty{36}{W}$. Người dân ở đó không sống bằng một phần ba khẩu phần thức ăn của một ngày. Thống kê chỉ tính nhiên liệu được mua bán, và bỏ qua củi và than củi mà các gia đình tự kiếm hay tự làm để nấu ăn. Ở những nước như vậy, phần lớn năng lượng người dân dùng chính là củi, và số liệu bỏ sót nó. Vì thế đầu bên trái của @fig:enu-population quá thấp, và một con số dưới $\qty{97}{W}$ là dấu hiệu có một nguồn bị bỏ sót khỏi phép đếm.
 
 ::: check chk:enu-one-person
 1. Năm 2025 Thái Lan có 71,6 triệu dân và năng lượng bình quân đầu người $\qty{2.22}{kW}$. Tìm năng lượng sơ cấp của nước này trong năm, tính bằng TW h.

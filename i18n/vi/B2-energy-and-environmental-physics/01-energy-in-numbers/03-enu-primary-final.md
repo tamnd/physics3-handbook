@@ -1,7 +1,7 @@
 ---
 title: Năng lượng sơ cấp, cuối cùng và hữu ích
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/03-enu-primary-final.md
-source_hash: "03c8239d"
+source_hash: "7a222645"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$ E_\text{p} = \frac{E_\text{el}}{\eta_\text{s}} . $$ {#eq:enu-substitution}
 **Phương pháp hàm lượng năng lượng vật lí** tính chính điện năng, $E_\text{p} = E_\text{el}$, cho thuỷ điện, điện gió và điện mặt trời. Với điện hạt nhân và địa nhiệt, nó tính nhiệt lượng của nguồn.
 :::
 
-Báo cáo Thống kê Năng lượng Thế giới (Statistical Review of World Energy) dùng phương pháp thay thế cho tới ấn bản năm 2025 [@ei2025]. Hệ số $\eta_\text{s}$ của nó tăng chậm theo từng năm, và cho năm 2024 là $0{,}410$. Cơ quan Năng lượng Quốc tế dùng phương pháp hàm lượng năng lượng vật lí, và từ ấn bản năm 2026 báo cáo này cũng dùng phương pháp đó [@ei2026; @owid2026method]. Lò phản ứng tạo ra nhiệt trước, và tua bin hơi biến khoảng một phần ba nhiệt lượng đó thành điện. Trong số liệu thế giới năm 2024, nhiệt lượng là $\qty{8531}{TW h}$ cho $\qty{2777}{TW h}$ điện, tỉ số $3{,}07$, tức hiệu suất $32{,}6\,\%$.
+Báo cáo Thống kê Năng lượng Thế giới (Statistical Review of World Energy) dùng phương pháp thay thế trong nhiều năm, với một hệ số $\eta_\text{s}$ tăng chậm theo từng năm. Cơ quan Năng lượng Quốc tế dùng phương pháp hàm lượng năng lượng vật lí, và từ ấn bản năm 2025 báo cáo này cũng chuyển sang phương pháp đó [@ei2025]. Our World in Data làm theo vào năm 2026 [@owid2026method]. Lần đếm cuối cùng của họ theo phương pháp thay thế, cho năm 2024, có $\eta_\text{s} = 0{,}410$. Lò phản ứng tạo ra nhiệt trước, và tua bin hơi biến khoảng một phần ba nhiệt lượng đó thành điện. Trong số liệu thế giới năm 2024, nhiệt lượng là $\qty{8531}{TW h}$ cho $\qty{2777}{TW h}$ điện, tỉ số $3{,}07$, tức hiệu suất $32{,}6\,\%$.
 
 @fig:enu-methods cho thấy $\qty{1}{TW h}$ điện được tính bằng bao nhiêu năng lượng sơ cấp theo mỗi phương pháp. Với than, cả hai phương pháp đều tính lượng than, $1/0{,}38 = 2{,}63$ TW h. Với gió, phương pháp thay thế tính $1/0{,}410 = 2{,}44$ TW h, còn phương pháp kia tính $\qty{1.00}{TW h}$. Với điện hạt nhân, thứ tự đảo ngược: $2{,}44$ so với $3{,}07$.
 
@@ -71,13 +71,13 @@ $$ s_\text{sub} = \frac{216.4}{1476.3} = 0.147 = 14.7\,\% . $$
 *Kiểm tra.* Cách đếm thay thế cho thuỷ điện lớn hơn, và tổng cũng lớn hơn, riêng phần thuỷ điện đã thêm $\qty{216.4}{TW h} - \qty{88.72}{TW h} = \qty{127.7}{TW h}$. Tỉ trọng tăng theo thừa số $14{,}7/7{,}0 = 2{,}1$, nhỏ hơn $1/0{,}410 = 2{,}44$, vì tổng cũng tăng.
 :::
 
-@fig:enu-shares đặt hai cách đếm cạnh nhau cho mỗi nguồn. Than chiếm gần một nửa theo cả hai phương pháp. Tỉ trọng của thuỷ điện và điện gió theo phương pháp thay thế lớn khoảng gấp đôi theo phương pháp hàm lượng năng lượng vật lí, còn của điện mặt trời gấp $1{,}7$ lần.
+@fig:enu-shares đặt hai cách đếm cạnh nhau cho mỗi nguồn. Than chiếm gần một nửa theo cả hai phương pháp. Tỉ trọng của thuỷ điện và điện gió theo phương pháp thay thế lớn khoảng gấp đôi theo phương pháp hàm lượng năng lượng vật lí, còn của điện mặt trời gấp $1{,}6$ lần.
 
 ::: figure fig:enu-shares {fig=b2-01-shares width=0.9}
-Tỉ trọng của mỗi nguồn trong năng lượng sơ cấp của Việt Nam năm 2024 [@owid2026energy]. Một thanh dùng phương pháp thay thế của ấn bản năm 2025, với tổng cộng $\qty{1476.3}{TW h}$. Thanh kia dùng phương pháp hàm lượng năng lượng vật lí của ấn bản năm 2026, với tổng cộng $\qty{1258.6}{TW h}$. Hai ấn bản còn khác nhau ở một số số liệu; chẳng hạn dầu là $\qty{389.0}{TW h}$ trong ấn bản thứ nhất và $\qty{366.4}{TW h}$ trong ấn bản thứ hai.
+Tỉ trọng của mỗi nguồn trong năng lượng sơ cấp của Việt Nam năm 2024 [@owid2026energy]. Một thanh là lần đếm cuối cùng của Our World in Data theo phương pháp thay thế, với tổng cộng $\qty{1476.3}{TW h}$. Thanh kia là lần đếm mới của họ theo phương pháp hàm lượng năng lượng vật lí, với tổng cộng $\qty{1258.6}{TW h}$. Hai lần đếm còn khác nhau ở một số số liệu; chẳng hạn dầu là $\qty{389.0}{TW h}$ trong lần thứ nhất và $\qty{366.4}{TW h}$ trong lần thứ hai.
 :::
 
-Như vậy, tỉ trọng thuỷ điện của Việt Nam là 7 phần trăm hay 15 phần trăm đều có thể đúng. Trước khi so sánh hai báo cáo, hãy tìm xem mỗi báo cáo dùng phương pháp nào. Cuốn sách này dùng phương pháp hàm lượng năng lượng vật lí, phương pháp của ấn bản năm 2026, trừ khi có nói khác.
+Như vậy, tỉ trọng thuỷ điện của Việt Nam là 7 phần trăm hay 15 phần trăm đều có thể đúng. Trước khi so sánh hai báo cáo, hãy tìm xem mỗi báo cáo dùng phương pháp nào. Cuốn sách này dùng phương pháp hàm lượng năng lượng vật lí, phương pháp của Báo cáo Thống kê từ năm 2025, trừ khi có nói khác.
 
 ::: check chk:enu-primary-final
 1. Nói xem mỗi thứ sau là năng lượng sơ cấp, cuối cùng hay hữu ích: than ở mỏ; điện ở ổ cắm; xăng trong bình của ô tô; nhiệt trong nồi nước trên bếp ga.

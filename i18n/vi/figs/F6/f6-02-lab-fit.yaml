@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-02-lab-fit.py in Vietnamese.
+'$\text{events}$': '$\text{sự kiện}$'
+'(a)~the peak near 125 GeV': '(a)~đỉnh gần 125 GeV'
+'(b)~the Z peak': '(b)~đỉnh Z'
+'Two histograms with fitted curves. (a) Counts in bins of 2 GeV from 110 to 150 GeV, mostly 0 to 2 a bin, with a cluster of taller bars near 125 GeV. A dashed horizontal line at about 1 marks the background, and a curve follows it and rises to a narrow peak of about 3 at 124.6 GeV. (b) Counts in bins of 1 GeV from 80 to 100 GeV, rising to about 8 near 91 GeV. A smooth bell-shaped curve with wide tails follows the bars, with its top near 7 at 90.6 GeV.': 'Hai biểu đồ tần số với các đường cong khớp. (a) Số đếm trong các khoảng 2 GeV từ 110 đến 150 GeV, phần lớn 0 đến 2 mỗi khoảng, với một cụm cột cao hơn gần 125 GeV. Một đường ngang nét đứt ở chừng 1 đánh dấu phông, và một đường cong đi theo nó rồi nhô lên thành một đỉnh hẹp chừng 3 ở 124,6 GeV. (b) Số đếm trong các khoảng 1 GeV từ 80 đến 100 GeV, tăng tới chừng 8 gần 91 GeV. Một đường hình chuông trơn có đuôi rộng đi theo các cột, với đỉnh gần 7 ở 90,6 GeV.'

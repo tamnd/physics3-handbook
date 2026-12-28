@@ -44,7 +44,7 @@ $$ E_\text{p} = \frac{E_\text{el}}{\eta_\text{s}} . $$ {#eq:enu-substitution}
 The **physical energy content method** counts the electricity itself, $E_\text{p} = E_\text{el}$, for hydro, wind and solar power. For nuclear power and geothermal heat it counts the heat of the source.
 :::
 
-The Statistical Review of World Energy used the substitution method until its edition of 2025 [@ei2025]. Its factor $\eta_\text{s}$ grows slowly year by year, and for 2024 it was 0.410. The International Energy Agency uses the physical energy content method, and from its edition of 2026 the Review uses it too [@ei2026; @owid2026method]. A reactor makes heat first, and its steam turbines turn about a third of the heat into electricity. In the world data of 2024 the heat was $\qty{8531}{TW h}$ for $\qty{2777}{TW h}$ of electricity, a ratio of 3.07, or an efficiency of $32.6\,\%$.
+The Statistical Review of World Energy used the substitution method for many years, with a factor $\eta_\text{s}$ that grows slowly year by year. The International Energy Agency uses the physical energy content method, and the Review moved to it with its edition of 2025 [@ei2025]. Our World in Data followed in 2026 [@owid2026method]. Its last count by substitution, for 2024, has $\eta_\text{s} = 0.410$. A reactor makes heat first, and its steam turbines turn about a third of the heat into electricity. In the world data of 2024 the heat was $\qty{8531}{TW h}$ for $\qty{2777}{TW h}$ of electricity, a ratio of 3.07, or an efficiency of $32.6\,\%$.
 
 @fig:enu-methods shows what $\qty{1}{TW h}$ of electricity counts for in each method. For coal both methods count the coal, $1/0.38 = 2.63$ TW h. For wind the substitution method counts $1/0.410 = 2.44$ TW h and the other method $\qty{1.00}{TW h}$. For nuclear power the order turns round: 2.44 against 3.07.
 
@@ -67,13 +67,13 @@ $$ s_\text{sub} = \frac{216.4}{1476.3} = 0.147 = 14.7\,\% . $$
 *Check.* The substitution count is larger for hydro, and its total is larger too, by $\qty{216.4}{TW h} - \qty{88.72}{TW h} = \qty{127.7}{TW h}$ from hydro. The share grows by a factor of $14.7/7.0 = 2.1$, less than $1/0.410 = 2.44$, because the total grows as well.
 :::
 
-@fig:enu-shares sets the two counts side by side for each source. Coal is near half by both methods. The shares of hydro and wind are about twice as large by substitution as by physical energy content, and that of solar 1.7 times.
+@fig:enu-shares sets the two counts side by side for each source. Coal is near half by both methods. The shares of hydro and wind are about twice as large by substitution as by physical energy content, and that of solar 1.6 times.
 
 ::: figure fig:enu-shares {fig=b2-01-shares width=0.9}
-The share of each source in the primary energy of Vietnam in 2024 [@owid2026energy]. One bar uses the substitution method of the Review of 2025, with $\qty{1476.3}{TW h}$ in all. The other uses the physical energy content method of the Review of 2026, with $\qty{1258.6}{TW h}$ in all. The two editions also differ in some data; oil, for one, is $\qty{389.0}{TW h}$ in the first and $\qty{366.4}{TW h}$ in the second.
+The share of each source in the primary energy of Vietnam in 2024 [@owid2026energy]. One bar uses the last count of Our World in Data by the substitution method, with $\qty{1476.3}{TW h}$ in all. The other uses its new count by the physical energy content method, with $\qty{1258.6}{TW h}$ in all. The two counts also differ in some data; oil, for one, is $\qty{389.0}{TW h}$ in the first and $\qty{366.4}{TW h}$ in the second.
 :::
 
-So a share of hydro in Vietnam of 7 percent and one of 15 percent can both be right. Before you compare two reports, find which method each one uses. This book uses the physical energy content method, the one of the Review of 2026, unless it says otherwise.
+So a share of hydro in Vietnam of 7 percent and one of 15 percent can both be right. Before you compare two reports, find which method each one uses. This book uses the physical energy content method, the one of the Review since 2025, unless it says otherwise.
 
 ::: check chk:enu-primary-final
 1. Say whether each is primary, final or useful energy: coal at a mine; electricity at a socket; petrol in the tank of a car; the heat in a pan of water on a gas stove.

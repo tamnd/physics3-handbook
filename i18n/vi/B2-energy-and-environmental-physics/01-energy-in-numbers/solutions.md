@@ -91,5 +91,5 @@ Theo phương pháp thay thế, nguồn được tính là $e/\eta_\text{s}$, n�
 :::
 
 ::: solution exr:enu-gas-stove
-(a) $Q = mc\Delta T = \qty{1.0}{kg} \times \qty{4.19}{kJ/(kg.K)} \times \qty{75}{K} = \qty{314}{kJ}$. (b) Chuỗi của @ex:enu-chain có $\eta = 0{,}311$, nên than phải chứa $\qty{314}{kJ}/0{,}311 = \qty{1010}{kJ}$. (c) Cần $\qty{314}{kJ}/0{,}40 = \qty{785}{kJ}$ khí. Bếp ga hao phí ở nồi nhiều hơn ấm điện, nhưng trước nó không có nhà máy điện nào. (d) Lúc này $\eta = 0{,}55 \times 0{,}94 \times 0{,}87 = 0{,}450$, và $\qty{314}{kJ}/0{,}450 = \qty{698}{kJ}$. Ấm điện dùng điện từ khí tốn ít năng lượng sơ cấp nhất, còn ấm điện dùng điện từ than tốn nhiều nhất. Hiệu suất ở người dùng ít quyết định hơn nhà máy điện ở đầu chuỗi.
+(a) $Q = mc\Delta T = \qty{1.0}{kg} \times \qty{4.19}{kJ/(kg.K)} \times \qty{75}{K} = \qty{314}{kJ}$. (b) Chuỗi của @ex:enu-chain có $\eta = 0{,}311$, nên than phải chứa $\qty{314}{kJ}/0{,}311 = \qty{1010}{kJ}$. (c) Cần $\qty{314}{kJ}/0{,}40 = \qty{785}{kJ}$ khí. Bếp ga hao phí ở nồi nhiều hơn ấm điện, nhưng trước nó không có nhà máy điện nào. (d) Lúc này $\eta = 0{,}55 \times 0{,}94 \times 0{,}87 = 0{,}450$, và $\qty{314}{kJ}/0{,}450 = \qty{698}{kJ}$. Ấm điện dùng điện từ khí tốn ít năng lượng sơ cấp nhất, còn ấm điện dùng điện từ than tốn nhiều nhất. Hiệu suất của nhà máy điện ở đầu chuỗi quan trọng hơn hiệu suất ở phía người dùng.
 :::

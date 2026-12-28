@@ -15,7 +15,7 @@ title: Notes
 - **Units and the chain of conversions.** Andrews and Jelley wrote a text on energy for students of physics and engineering [@andrews2017]. It gives the units, the efficiencies of power stations and the chain from primary to useful energy.
 - **One person.** MacKay counts the energy of a person in Britain, use by use, in kW h a day. His book is free to read online [@mackay2009].
 - **The data.** Our World in Data gives the energy, the electricity and the population of each country and year in one open file [@owid2026energy]. The data set data/B2/owid-energy of this book is an extract of it, with the script that made it.
-- **The two methods.** Our World in Data explains in a note why the Statistical Review moved to the physical energy content method in 2026 [@owid2026method]. The note also shows what changed in its charts.
+- **The two methods.** Our World in Data explains in a note why it moved to the physical energy content method in 2026, a year after the Statistical Review [@owid2026method]. The note also shows what changed in its charts.
 
 ## Model limits
 
@@ -23,7 +23,7 @@ title: Notes
 - **What the data count.** The data count traded fuels and electricity. They leave out wood, charcoal and dung that families gather or make, and the food of people and animals. Where people cook on wood, the energy per person in the data is far too low.
 - **Where goods are made.** A country is charged with the energy of the goods made inside it. Goods made in China and bought in Europe add to the energy of China, not of Europe.
 - **The chain.** The efficiencies of @ex:enu-chain are model values. A real power station changes its efficiency with its load, and the losses of a grid change with the hour and the distance.
-- **The factor of substitution.** The value $\eta_\text{s} = 0.410$ is a choice of the Statistical Review for 2024, not a property of any power station. Another factor gives other shares.
+- **The factor of substitution.** The value $\eta_\text{s} = 0.410$ is a choice of the statistics for 2024, not a property of any power station. Another factor gives other shares.
 
 ## Uses today
 

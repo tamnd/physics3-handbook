@@ -1,0 +1,13 @@
+key: shockley1949
+type: article
+authors: [W. Shockley]
+title: "The theory of p-n junctions in semiconductors and p-n junction transistors"
+journal: Bell System Technical Journal
+volume: 28
+number: 3
+year: 1949
+pages: "435-489"
+doi: 10.1002/j.1538-7305.1949.tb03645.x
+url: https://archive.org/details/bstj28-3-435
+open: true
+note: The theory of the junction of p-type and n-type semiconductor, with the depletion region, the flow of holes and electrons over the barrier, and the current that grows as the exponential of the voltage over kT/e, with the saturation current set by the diffusion of carriers. E2 Chapter 3 cites it for the origin of the diode law.

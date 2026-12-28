@@ -1,0 +1,10 @@
+key: cauchy1827
+type: article
+authors: [Augustin-Louis Cauchy]
+title: "De la pression ou tension dans un corps solide"
+journal: Exercices de mathématiques
+volume: 2
+year: 1827
+pages: "42-56"
+open: true
+note: Cauchy's paper, in French, that shows that the force on each unit of area of a plane through a body is fixed by six numbers at the point, through a small tetrahedron, and finds the three principal directions on which the force is normal. He had presented the idea to the Academy of Sciences in 1822. F4 Chapter 12 cites it for the stress tensor.

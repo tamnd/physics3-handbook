@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/notes.md
-source_hash: "03211141"
+source_hash: "0eb8a469"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 - **Đơn vị và chuỗi biến đổi.** Andrews và Jelley viết một cuốn giáo trình về năng lượng cho sinh viên vật lí và kĩ thuật [@andrews2017]. Sách trình bày các đơn vị, hiệu suất của nhà máy điện và chuỗi từ năng lượng sơ cấp tới năng lượng hữu ích.
 - **Một người.** MacKay đếm năng lượng của một người Anh, từng việc một, bằng kW h mỗi ngày. Sách của ông được đọc miễn phí trên mạng [@mackay2009].
 - **Số liệu.** Our World in Data cho năng lượng, điện năng và dân số của mỗi nước theo từng năm trong một tệp mở [@owid2026energy]. Bộ dữ liệu data/B2/owid-energy của cuốn sách này là một phần trích từ tệp đó, kèm chương trình đã tạo ra nó.
-- **Hai phương pháp.** Our World in Data giải thích trong một bài ghi chú vì sao Báo cáo Thống kê chuyển sang phương pháp hàm lượng năng lượng vật lí vào năm 2026 [@owid2026method]. Bài ghi chú cũng cho thấy các biểu đồ của họ đã thay đổi những gì.
+- **Hai phương pháp.** Our World in Data giải thích trong một bài ghi chú vì sao họ chuyển sang phương pháp hàm lượng năng lượng vật lí vào năm 2026, một năm sau Báo cáo Thống kê [@owid2026method]. Bài ghi chú cũng cho thấy các biểu đồ của họ đã thay đổi những gì.
 
 ## Giới hạn của mô hình
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 - **Số liệu đếm những gì.** Số liệu đếm nhiên liệu được mua bán và điện. Nó bỏ qua củi, than củi và phân gia súc mà các gia đình tự kiếm hay tự làm, cùng thức ăn của người và vật nuôi. Ở nơi người dân nấu bằng củi, năng lượng bình quân đầu người trong số liệu thấp hơn thực tế rất nhiều.
 - **Hàng hoá làm ra ở đâu.** Mỗi nước bị tính năng lượng của hàng hoá sản xuất trong nước. Hàng làm ở Trung Quốc và bán sang châu Âu được cộng vào năng lượng của Trung Quốc, không phải của châu Âu.
 - **Chuỗi biến đổi.** Các hiệu suất của @ex:enu-chain là giá trị mô hình. Hiệu suất của một nhà máy điện thật thay đổi theo mức tải, và mất mát của lưới điện thay đổi theo giờ và theo khoảng cách.
-- **Hệ số thay thế.** Giá trị $\eta_\text{s} = 0{,}410$ là một lựa chọn của Báo cáo Thống kê cho năm 2024, không phải tính chất của một nhà máy điện nào. Một hệ số khác cho những tỉ trọng khác.
+- **Hệ số thay thế.** Giá trị $\eta_\text{s} = 0{,}410$ là một lựa chọn của người làm thống kê cho năm 2024, không phải tính chất của một nhà máy điện nào. Một hệ số khác cho những tỉ trọng khác.
 
 ## Ứng dụng ngày nay
 

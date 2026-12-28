@@ -1,0 +1,9 @@
+# The labels of figs/E2/e2-03-valve.py in Vietnamese.
+'Two panels. The first shows a small glass diode drawn large: a rounded body about 3.4 millimetres long with a wire lead at each end and a black band near the right end. The left lead is the anode and the right lead, by the band, is the cathode. Below it is the symbol, a triangle pointing right with a bar at its tip, on the side of the band. The second panel shows two circuits, each a battery of 4.5 volts, a diode and a lamp in a loop. In the left circuit the diode points along the current from the positive terminal and the lamp is lit, drawn with short rays. In the right circuit the diode is turned round and the lamp is dark.': 'Hai hình. Hình thứ nhất vẽ phóng to một điốt nhỏ vỏ thuỷ tinh: thân bo tròn dài khoảng 3,4 mili mét, mỗi đầu có một chân dây, và một vạch đen gần đầu bên phải. Chân bên trái là anốt, chân bên phải, phía có vạch, là catốt. Bên dưới là kí hiệu: một tam giác chỉ sang phải, có một vạch ở đỉnh, về phía vạch đen. Hình thứ hai vẽ hai mạch, mỗi mạch gồm pin 4,5 vôn, điốt và bóng đèn mắc thành vòng. Ở mạch bên trái, điốt hướng theo chiều dòng điện đi ra từ cực dương và đèn sáng, có vẽ các tia ngắn. Ở mạch bên phải, điốt bị đảo chiều và đèn tắt.'
+'(a)~the part and its symbol': '(a)~linh kiện và kí hiệu'
+'(b)~two ways round': '(b)~hai chiều mắc'
+'anode': 'anốt'
+'cathode': 'catốt'
+'band': 'vạch'
+'lit': 'sáng'
+'dark': 'tắt'
