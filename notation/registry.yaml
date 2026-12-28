@@ -672,7 +672,7 @@ symbols:
         meaning: 'the angle from the axis $z$'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
-        meaning: 'the angle between the line from the axis and the force, in degrees (°)'
+        meaning: 'an angle, in degrees (°): between the line from the axis and the force (@sec:trq-angle), or of a ladder to the floor (@sec:trq-ladder)'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the angle of a film or of a crystal'
@@ -1009,6 +1009,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the distance by which a state is moved'
@@ -2313,6 +2316,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the length of a ladder, in m'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the distance between the walls of a box'
@@ -5145,6 +5151,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the distance of the foot of the ruler from the box, and the height of its top, in m'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the step in time'
@@ -6390,11 +6399,18 @@ symbols:
     macro: 'F_g'
     meaning: 'the weight of a body, the pull of the Earth on it; $F_g = mg$'
     volume: S14
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the weight of a body, in N'
   - latex: 'F_N'
     macro: 'F_N'
     meaning: the normal force, the push of a surface perpendicular to it
     volume: S14
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the normal force of the floor on the foot of a ladder, in N'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the size of the normal force'
@@ -6422,6 +6438,10 @@ symbols:
     macro: 'F_{f,s}'
     meaning: static friction, while the surfaces do not slide
     volume: S14
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the static friction of the floor on the foot of a ladder, in N'
   - latex: 'F_{f,k}'
     macro: 'F_{f,k}'
     meaning: kinetic friction, while the surfaces slide
@@ -6886,6 +6906,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the fraction of the length from the foot to the centre of gravity, with no unit'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the frequency of the drive'
@@ -7599,6 +7622,9 @@ symbols:
     meaning: the coefficient of static friction
     volume: M1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 9
+      - scope: S15/09-torque-and-balance
+        meaning: 'the coefficient of static friction, with no unit'
       - scope: S14
         meaning: the coefficient of static friction of two surfaces, with no unit
   - latex: '\mu_k'
@@ -13179,6 +13205,11 @@ symbols:
   - latex: '\tau_\text{net}'
     macro: '\tau_\text{net}'
     meaning: 'the net force on a body, in N, and the net torque on it, in N m'
+    concept: static-equilibrium-s15
+    volume: S15
+  - latex: 'F_W'
+    macro: 'F_W'
+    meaning: 'the push of the wall on the top of a ladder, in N'
     concept: static-equilibrium-s15
     volume: S15
   # M3 Analytical Mechanics, chapter 6
