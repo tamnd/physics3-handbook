@@ -1,0 +1,86 @@
+# R1, chapter 6, fig:twn-trip. The trip of the twins on the diagram of the Earth for any speed and distance. The
+# traveller flies at beta c to a star D light years away and back. By eq:twn-trip the clock at home reads 2D/beta
+# years at the meeting and the clock of the traveller (2D/beta) sqrt(1 - beta^2); light needs 2D years to go and come
+# back. The start values are ex:twn-ages: 0.8c and 4 light years, 10 years at home and 6 for the traveller.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the traveller, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của người du hành, <var>v</var>/<var>c</var>"
+    min: 0.5
+    max: 0.99
+    step: 0.01
+    start: 0.8
+  - key: D
+    label:
+      en: "Distance to the star, <var>D</var> (light years)"
+      vi: "Khoảng cách tới ngôi sao, <var>D</var> (năm ánh sáng)"
+    min: 1
+    max: 10
+    step: 0.5
+    start: 4
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: home
+    label:
+      en: "Time of the trip at home, 2<var>D</var>/<var>v</var>"
+      vi: "Thời gian chuyến đi ở nhà, 2<var>D</var>/<var>v</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: tau
+    label:
+      en: "Proper time of the traveller, <var>τ</var>"
+      vi: "Thời gian riêng của người du hành, <var>τ</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: diff
+    label:
+      en: "Difference of the ages"
+      vi: "Chênh lệch tuổi"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: light
+    label:
+      en: "Time for light to go and come back, 2<var>D</var>/<var>c</var>"
+      vi: "Thời gian để ánh sáng đi và về, 2<var>D</var>/<var>c</var>"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+say:
+  trip:
+    en: "The twin at home waits {home} years. The clock of the traveller reads {tau} years at the meeting, so the traveller comes back {diff} years younger."
+    vi: "Người ở nhà chờ {home} năm. Đồng hồ của người du hành chỉ {tau} năm lúc gặp lại, nên người du hành trở về trẻ hơn {diff} năm."
+  fast:
+    en: "Close to the speed of light the trip takes {home} years at home, a little more than the {light} years that light needs. The traveller ages only {tau} years."
+    vi: "Khi gần tốc độ ánh sáng, chuyến đi kéo dài {home} năm ở nhà, nhỉnh hơn {light} năm mà ánh sáng cần. Người du hành chỉ già thêm {tau} năm."
+checks:
+  # the trip of ex:twn-ages: 10 years at home, 6 for the traveller
+  - in: {}
+    out: {gamma: 1.666666666666667, home: 10, tau: 5.999999999999999, diff: 4.000000000000001, light: 8, say: trip}
+  # the slowest trip of the slider: 16 years at home, 13.86 away
+  - in: {beta: 0.5}
+    out: {gamma: 1.1547005383792517, home: 16, tau: 13.856406460551016, diff: 2.1435935394489842, light: 8, say: trip}
+  # 0.9c, as in fig:twn-ages: 8.89 and 3.87 years
+  - in: {beta: 0.9}
+    out: {gamma: 2.294157338705618, home: 8.88888888888889, tau: 3.8745768387028203, diff: 5.014312050186069, light: 8, say: trip}
+  # 0.99c to a star 1 light year away, close to the 2 years of light
+  - in: {beta: 0.99, D: 1}
+    out: {gamma: 7.088812050083354, home: 2.0202020202020203, tau: 0.28498456524577565, diff: 1.7352174549562447, light: 2, say: fast}
+  # the longest trip of the slider
+  - in: {beta: 0.5, D: 10}
+    out: {gamma: 1.1547005383792517, home: 40, tau: 34.64101615137754, diff: 5.358983848622458, light: 20, say: trip}
+  # the far corner: 20.2 years at home, 2.85 away
+  - in: {beta: 0.99, D: 10}
+    out: {gamma: 7.088812050083354, home: 20.2020202020202, tau: 2.849845652457756, diff: 17.352174549562445, light: 20, say: fast}
