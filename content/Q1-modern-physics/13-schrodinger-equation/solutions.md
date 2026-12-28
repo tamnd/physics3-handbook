@@ -28,6 +28,24 @@ title: Solutions
 3. $E_3 - E_2 = (9 - 4)E_1 = 5E_1$.
 :::
 
+::: answer chk:sch-finite-well
+1. Below. The wave reaches into the walls, so it is a little longer and bends less. In the well of @fig:sch-finite-well the level is $\qty{0.272}{eV}$, against $\qty{0.376}{eV}$ in the box.
+2. It is squared, since the exponent doubles.
+3. By tunnelling through the wall. The chance at each hit is tiny, about $e^{-33}$ for $^{212}\mathrm{Po}$, but the alpha particle hits the wall about $10^{21}$ times a second.
+:::
+
+::: answer chk:sch-nature
+1. Six electrons fill the levels 1, 2 and 3, two in each. The weakest jump lifts one from level 3 to level 4.
+2. In a cyanine the double bonds can sit in two places with equal right, so all the bonds of the chain are alike and the box is flat. In β-carotene the bonds stay short and long in turn. The bumps of the potential open a gap that the box does not have.
+3. Towards the red. A larger dot has lower levels, so it absorbs and glows at longer wavelengths.
+:::
+
+::: answer chk:sch-oscillator-hydrogen
+1. By $\hbar\omega$, the same for every pair. The wave in the parabola must bend, and bending costs kinetic energy, so the lowest level is $\frac{1}{2}\hbar\omega$.
+2. The terms with $1/r$ must cancel, since the energy is a constant. That fixes $a = a_0$. The constant terms that are left give $E$.
+3. Most often at $r = a_0$, where $P(r)$ peaks. The density $|\psi|^2$ is largest at the proton, but the shells there are small.
+:::
+
 ## Problems
 
 ::: answer exr:sch-plane-check
@@ -144,4 +162,124 @@ Integrate @eq:sch-two-density over the left half. By the symmetry of $\psi_1^2$ 
 
 ::: solution exr:sch-box-sloshing
 (a) $E_2 - E_1 = 3E_1 = \qty{1.128}{eV}$, so $T = h/(E_2 - E_1) = \qty{3.67e-15}{s}$. (b) By @eq:sch-two-mean, $\langle x\rangle$ swings between $L/2 - 16L/(9\pi^2) = 0.320\,L$ and $L/2 + 16L/(9\pi^2) = 0.680\,L$. (c) The first two terms of @eq:sch-two-density give $\frac{1}{2} \times \frac{1}{2} + \frac{1}{2} \times \frac{1}{2} = \frac{1}{2}$ over the left half. For the last, with $u = \pi x/L$, $\int_0^{L/2}\psi_1\psi_2\,\mathrm{d}x = (2/\pi)\int_0^{\pi/2}2\sin^2u\cos u\,\mathrm{d}u = 4/(3\pi) = 0.424$. So $P = \frac{1}{2} + 0.424\cos(2\pi t/T)$, between $0.076$ and $0.924$. (d) The frequency is $1/T = \qty{2.73e14}{Hz}$, and light of that frequency has $\lambda = cT = \qty{1099}{nm}$, the wavelength of @ex:sch-box-electron.
+:::
+
+::: answer exr:sch-well-count
+(a) 2. (b) 8. (c) 8.
+:::
+
+::: solution exr:sch-well-count
+The number $L\sqrt{8m_\mathrm{e}U_0}/h$ is $3.65$ for the well of $\qty{1.0}{nm}$ and $\qty{5.0}{eV}$, and it grows as $L\sqrt{U_0}$. (a) Half the width gives $1.82$, so the well holds 2 levels. (b) Twice the width gives $7.29$, so 8 levels. (c) Four times the depth doubles $\sqrt{U_0}$ and gives $7.29$ again, so 8 levels. A well twice as wide and a well four times as deep hold the same number.
+:::
+
+::: answer exr:sch-shoot-run
+(a) $\qty{1.079}{eV}$, $\qty{0.002}{eV}$ above the level. (b) $\qty{1.078}{eV}$: the error halves. (c) $\qty{0.816}{eV}$, against $\qty{1.504}{eV}$ in the box.
+:::
+
+::: solution exr:sch-shoot-run
+(a) At $\qty{0.8}{eV}$ and $\qty{1.3}{eV}$ the end of the wave shoots off on opposite sides, so a level lies between them. Forty halvings give $\qty{1.0791}{eV}$. The exact level is $\qty{1.0774}{eV}$, so the program is $\qty{0.0017}{eV}$ too high. The second derivative on a grid is only close to the true one. (b) With $h = \qty{0.0005}{nm}$ and 6000 steps the program gives $\qty{1.0782}{eV}$, and the error halves. (c) With `U = 0.0 if 0 < x < 0.5 else 5.0` the program gives $\qty{0.816}{eV}$; the exact level is $\qty{0.814}{eV}$. The box of $\qty{0.50}{nm}$ has $E_1 = 4 \times \qty{0.376}{eV} = \qty{1.504}{eV}$. The narrow well lets more of the wave into the walls, so its level lies far below that of the box.
+:::
+
+::: answer exr:sch-barrier-energy
+(a) $\kappa = \qty{3.62e9}{m^{-1}}$, $\kappa a = 3.62$. (b) $T = 2.1 \times 10^{-3}$. (c) By a factor of 15.
+:::
+
+::: solution exr:sch-barrier-energy
+(a) Now $U_0 - E = \qty{0.50}{eV}$, and $\kappa = \sqrt{2m_\mathrm{e}(U_0 - E)}/\hbar = \qty{3.62e9}{m^{-1}}$. So $\kappa a = 3.62$, large enough for an estimate. (b) $e^{-2\kappa a} = 7.14 \times 10^{-4}$, and the factor in front is $16 \times 0.75 \times 0.25 = 3$. So $T = 2.14 \times 10^{-3}$, and the full solution gives the same to three figures. (c) $2.14 \times 10^{-3}/1.42 \times 10^{-4} = 15$. The exponent fell from $10.2$ to $7.2$, and that sets nearly all of the change.
+:::
+
+::: answer exr:sch-stm-gap
+Within $\qty{0.92}{pm}$, about $1/270$ of an atom.
+:::
+
+::: solution exr:sch-stm-gap
+The current goes as $e^{-2\kappa a}$, so a small change $\delta a$ changes it by the fraction $2\kappa\,\delta a$. With $1/\kappa = \qty{0.092}{nm}$, a fraction of 0.02 needs $\delta a = 0.02/(2\kappa) = \qty{9.2e-4}{nm} = \qty{0.92}{pm}$. That is $1/270$ of $\qty{0.25}{nm}$. The microscope sees heights far smaller than an atom.
+:::
+
+::: answer exr:sch-gamow-u238
+$R = \qty{9.3}{fm}$, $b = \qty{60.7}{fm}$, $2G = 88.7$, $t_{1/2} = 9.9 \times 10^9$ years, 2.2 times the measured value.
+:::
+
+::: hint exr:sch-gamow-u238
+With $x = R/b$ the integral of @eq:sch-gamow is $2G = (2b/\hbar)\sqrt{2m_\alpha E}\,\bigl[\arccos\sqrt{x} - \sqrt{x(1 - x)}\bigr]$. Use $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$ and $m_\alpha c^2 = \qty{3727.4}{MeV}$.
+:::
+
+::: solution exr:sch-gamow-u238
+The radius is $R = \qty{1.2}{fm} \times (234^{1/3} + 4^{1/3}) = \qty{9.30}{fm}$, and the wall is met again at $b = 2 \times 90 \times \qty{1.440}{MeV.fm}/\qty{4.270}{MeV} = \qty{60.7}{fm}$. So $x = 0.153$, and the bracket is $1.1686 - 0.3602 = 0.8084$. With $\sqrt{2m_\alpha E} = \qty{178.4}{MeV}/c$ and $\hbar c = \qty{197.33}{MeV.fm}$, $2G = 2 \times \qty{60.7}{fm} \times 178.4 \times 0.8084/\qty{197.33}{fm} = 88.7$. The speed is $v = \sqrt{2E/m_\alpha} = 0.0479\,c$, so the alpha particle hits the wall $v/(2R) = \qty{7.7e20}{s^{-1}}$ times a second. Then $\lambda = \qty{7.7e20}{s^{-1}} \times e^{-88.7} = \qty{2.2e-18}{s^{-1}}$, and $t_{1/2} = \ln 2/\lambda = \qty{3.1e17}{s} = 9.9 \times 10^9$ years. That is 2.2 times the measured value, within the factors of 1.4 to 22 of the polonium isotopes. The exponent is 2.7 times that of $^{212}\mathrm{Po}$, and the half-life is 24 powers of ten longer.
+:::
+
+::: answer exr:sch-dye-ten
+(a) $E_1 = \qty{0.195}{eV}$, and the jump from 5 to 6 is $11E_1 = \qty{2.14}{eV}$. (b) $\qty{579}{nm}$; it absorbs yellow light.
+:::
+
+::: solution exr:sch-dye-ten
+(a) $L = 10 \times \qty{0.139}{nm} = \qty{1.39}{nm}$, so $E_1 = h^2/(8m_\mathrm{e}L^2) = \qty{0.1946}{eV}$. Ten electrons fill the levels 1 to 5. The jump from 5 to 6 takes $(36 - 25)E_1 = 11E_1 = \qty{2.141}{eV}$. (b) $\lambda = hc/\Delta E = \qty{1239.8}{eV.nm}/\qty{2.141}{eV} = \qty{579}{nm}$. The dye absorbs yellow light, and the light that is left looks blue to violet. Two more electrons and two more bonds moved the band from $\qty{453}{nm}$ to $\qty{579}{nm}$.
+:::
+
+::: answer exr:sch-dye-fit
+(a) $\qty{0.815}{nm}$, $\qty{1.066}{nm}$, $\qty{1.316}{nm}$, $\qty{1.570}{nm}$. (b) $L_0 = \qty{0.814}{nm}$, $s = \qty{0.251}{nm}$, residuals within $\qty{0.0015}{nm}$. (c) $\qty{728}{nm}$.
+:::
+
+::: solution exr:sch-dye-fit
+(a) $L = \sqrt{\lambda h(N + 1)/(8m_\mathrm{e}c)}$ with $N + 1 = 7$, 9, 11 and 13 gives $\qty{0.8152}{nm}$, $\qty{1.0656}{nm}$, $\qty{1.3159}{nm}$ and $\qty{1.5698}{nm}$. (b) With $\bar{k} = 1.5$ the least-squares slope is $s = \sum(k - \bar{k})(L - \bar{L})/\sum(k - \bar{k})^2 = \qty{0.2514}{nm}$, and $L_0 = \bar{L} - s\bar{k} = \qty{0.8145}{nm}$. The residuals are $+0.0007$, $-0.0003$, $-0.0015$ and $+0.0011$ in nanometres. (c) For $k = 4$, $L = \qty{1.820}{nm}$ and $N = 14$, so $\lambda = 8m_\mathrm{e}cL^2/(15h) = \qty{728}{nm}$, at the far red end of the visible.
+:::
+
+::: answer exr:sch-dot-colour
+(a) $\qty{2.56}{nm}$ and $\qty{4.58}{nm}$. (b) $\qty{0.644}{eV}$ and $\qty{0.326}{eV}$.
+:::
+
+::: solution exr:sch-dot-colour
+(a) Put $\lambda = 520$ and $\lambda = 600$ into @eq:sch-yu: $D = \qty{2.56}{nm}$ and $D = \qty{4.58}{nm}$. (b) The peak photons carry $\qty{1239.8}{eV.nm}/\qty{520}{nm} = \qty{2.384}{eV}$ and $\qty{2.066}{eV}$. Less the gap of $\qty{1.74}{eV}$, that is $\qty{0.644}{eV}$ and $\qty{0.326}{eV}$. The dot 1.8 times larger has half the energy above the gap, not a third as $1/D^2$ would give.
+:::
+
+::: answer exr:sch-polyene-gap
+(a) $\Delta E = h^2/(8ml^2(N + 1))$. (b) $E_\mathrm{g} = \qty{1.92}{eV}$. (c) $\qty{216}{nm}$ and $\qty{489}{nm}$, within 3 percent.
+:::
+
+::: hint exr:sch-polyene-gap
+Put $L = (N + 1)l$ into @eq:sch-dye. The jump of β-carotene is $hc/\qty{451}{nm}$, and the box with $N = 22$ by itself gives $\qty{1497}{nm}$.
+:::
+
+::: solution exr:sch-polyene-gap
+(a) With $L = (N + 1)l$, $\Delta E = h^2(N + 1)/(8m(N + 1)^2l^2) = h^2/(8ml^2(N + 1))$. A longer chain has a smaller jump, without limit. (b) For $N = 22$ the box gives $\qty{1239.8}{eV.nm}/\qty{1497}{nm} = \qty{0.8282}{eV}$, and the band gives $\qty{1239.8}{eV.nm}/\qty{451}{nm} = \qty{2.749}{eV}$. So $E_\mathrm{g} = \qty{1.921}{eV}$. (c) The box part scales as $23/(N + 1)$. For butadiene it is $\qty{0.8282}{eV} \times 23/5 = \qty{3.810}{eV}$, so $\Delta E = \qty{5.731}{eV}$ and $\lambda = \qty{216}{nm}$, against $\qty{217}{nm}$. For dehydrolycopene it is $\qty{0.614}{eV}$, so $\Delta E = \qty{2.535}{eV}$ and $\lambda = \qty{489}{nm}$, 3 percent short of $\qty{504}{nm}$. The other five polyenes of the table also come out within 3 percent. As the chain grows, the jump falls towards $E_\mathrm{g}$, and the bands level off near $\qty{645}{nm}$.
+:::
+
+::: answer exr:sch-oscillator-first
+(a) $E = \frac{3}{2}\hbar\omega$. (b) One, at $x = 0$. (c) It is @eq:sch-oscillator with $n = 1$.
+:::
+
+::: solution exr:sch-oscillator-first
+(a) Let $g = e^{-x^2/(2b^2)}$. Then $\psi_1' = (1 - x^2/b^2)g$ and $\psi_1'' = (-3x/b^2 + x^3/b^4)g = (x^2/b^4 - 3/b^2)\psi_1$. Put into @eq:sch-tise and divided by $\psi_1$, the equation reads $-(\hbar^2/2m)(x^2/b^4 - 3/b^2) + \frac{1}{2}m\omega^2x^2 = E$. The terms with $x^2$ cancel for the same $b^2 = \hbar/(m\omega)$ as in @exr:sch-oscillator-check. The constant terms give $E = 3\hbar^2/(2mb^2) = \frac{3}{2}\hbar\omega$. (b) $\psi_1$ is zero only at $x = 0$, so it has one node. (c) $(1 + \frac{1}{2})\hbar\omega = \frac{3}{2}\hbar\omega$, one step $\hbar\omega$ above the lowest level.
+:::
+
+::: answer exr:sch-radial
+(a) and (b) follow from the chain rule; (c) $(1/r)(r\psi)'' = (1/r)(2\psi' + r\psi'') = \psi'' + (2/r)\psi'$.
+:::
+
+::: solution exr:sch-radial
+(a) By the chain rule, $\partial\psi/\partial x = \psi'\,x/r$. A second derivative acts on $\psi'$ and on $x/r$. The first gives $\psi''\,x^2/r^2$. The second gives $\psi'\,\partial(x/r)/\partial x = \psi'(1/r - x^2/r^3)$, since $\partial(1/r)/\partial x = -x/r^3$. (b) The terms along $y$ and $z$ have $y$ and $z$ in place of $x$. With $x^2 + y^2 + z^2 = r^2$ the sum is $\psi'' + (3/r - 1/r)\psi' = \psi'' + (2/r)\psi'$. (c) $(r\psi)' = \psi + r\psi'$ and $(r\psi)'' = 2\psi' + r\psi''$. Divided by $r$ this is $\psi'' + (2/r)\psi'$.
+:::
+
+::: answer exr:sch-h-shells
+(a) The integral is $\frac{1}{2} \times 2 = 1$. (b) $5e^{-2} = 0.677$ beyond $a_0$, and $13e^{-4} = 0.238$ beyond $2a_0$.
+:::
+
+::: solution exr:sch-h-shells
+(a) Let $u = 2r/a_0$, so $r = a_0u/2$ and $\mathrm{d}r = a_0\,\mathrm{d}u/2$. Then $P(r)\,\mathrm{d}r = \frac{1}{2}u^2e^{-u}\,\mathrm{d}u$, and with $X = 0$ the integral gives $\frac{1}{2} \times 2 = 1$. (b) Beyond the distance $R$ the probability is $\frac{1}{2}(X^2 + 2X + 2)e^{-X}$ with $X = 2R/a_0$. For $R = a_0$, $X = 2$ and the probability is $5e^{-2} = 0.677$, so 32 percent lie inside $a_0$, as in @sec:sch-oscillator-hydrogen. For $R = 2a_0$, $X = 4$ and the probability is $13e^{-4} = 0.238$. The electron is found beyond twice the Bohr radius in nearly a quarter of all measurements.
+:::
+
+::: answer exr:sch-he-ion
+(a) $a = \qty{0.0265}{nm}$, $E = \qty{-54.42}{eV}$. (b) $\qty{54.415}{eV}$, $\qty{0.002}{eV}$ below the measured value.
+:::
+
+::: solution exr:sch-he-ion
+(a) With $2e^2$ in place of $e^2$ in @eq:sch-h-check, the terms with $1/r$ cancel for $a = a_0/2 = \qty{0.0265}{nm}$. The constant terms give $E = -\hbar^2/(2m_\mathrm{e}a^2) = -4 \times \qty{13.606}{eV} = \qty{-54.42}{eV}$. (b) $E$ is proportional to the mass, so the reduced mass gives $\qty{54.4228}{eV}/(1 + 1/7294.3) = \qty{54.415}{eV}$. The measured $\qty{54.418}{eV}$ [@kramida2026] is $\qty{0.002}{eV}$ higher, 0.005 percent. The small rest comes from relativity and other small effects that this equation leaves out.
+:::
+
+::: answer exr:sch-lab-extract
+(a) $\qty{0.031}{mg}$. (b) $\qty{1.6}{mg}$. (c) About 39 percent.
+:::
+
+::: solution exr:sch-lab-extract
+(a) Across $\qty{1}{cm}$, $A = 0.529/6.5 = 0.0814$. By the law of Beer and Lambert the mass is $0.0814/2592 \times \qty{1}{g} = \qty{3.14e-5}{g}$, $\qty{0.031}{mg}$ in $\qty{100}{mL}$. (b) The teaspoon was diluted $255/5 = 51$ times, so the orange oil holds $51 \times \qty{0.0314}{mg} = \qty{1.60}{mg}$ in $\qty{100}{mL}$. (c) The $\qty{100}{mL}$ of oil took $\qty{1.60}{mg}$ of the $\qty{4.14}{mg}$ in the carrot, about 39 percent. The readings are simulated, so this fraction comes from the model; with your own readings it tells how well your extraction worked.
 :::

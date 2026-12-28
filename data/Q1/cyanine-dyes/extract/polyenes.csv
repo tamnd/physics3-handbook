@@ -1,0 +1,10 @@
+# H. Kuhn, J. Chem. Phys. 17, 1198 (1949), Table I: polyenes in hexane, written by data/Q1/cyanine-dyes/fetch.py; j is the number of double bonds; wavelengths in nm, computed for V0 = 2.00 eV
+polyene,double_bonds,lambda_exp_nm,lambda_calc_nm
+butadiene,2,217.0,233.0
+hexatriene,3,260.0,282.0
+octatetraene,4,302.0,320.0
+axerophtene,5,346.0,350.0
+anhydro vitamin A,6,369.0,375.0
+beta-carotene,11,451.0,451.0
+dehydro-beta-carotene,12,475.0,461.0
+dehydrolycopene,15,504.0,486.0
