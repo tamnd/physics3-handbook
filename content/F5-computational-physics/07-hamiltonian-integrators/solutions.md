@@ -32,7 +32,7 @@ title: Solutions
 ::: answer chk:ham-orbits
 1. The turn goes as $h^2$, and the step is 4 times shorter. So the turn is $-0.0150/16 = -9.4 \times 10^{-4}$ rad an orbit.
 2. The size $a$ of an orbit is fixed by its energy, $a = -GM/(2E)$. The leapfrog keeps the energy in a narrow band, so $a$ stays right. No quantity that it keeps fixes the direction. The force of the shadow is not exactly $1/r^2$, so $\mathbf{A}$ is not constant. The error of the direction adds up from orbit to orbit, like the phase of the oscillator.
-3. Choose each step from both of its ends, so that the rule reads the same backwards. Or change the time, so that a fixed step in the new time is short near perihelion.
+3. Choose each step from both of its ends, so that the rule reads the same backwards. The method is then reversible, which stops the drift on such orbits, but in general it has no shadow Hamiltonian. Or change the time, so that a fixed step in the new time is short near perihelion. Only this second way keeps a shadow, because the step in the new time is fixed.
 :::
 
 ::: answer chk:ham-reversal
@@ -252,7 +252,7 @@ Subtract the second from the first. The terms $q_xq_yp_y$ cancel, and what is le
 :::
 
 ::: answer exr:ham-adaptive-cost
-(a) $1.0 \times 10^{-7}$ an orbit, so after about 58 000 orbits. (b) 16.2, order 2. (c) 65. (d) The fixed step, or a step that changes in a reversible way.
+(a) $1.0 \times 10^{-7}$ an orbit, so after about 58 000 orbits. (b) 16.2, order 2. (c) 65. (d) The fixed step, or a step that changes in a reversible way or through a change of time.
 :::
 
 ::: solution exr:ham-adaptive-cost
@@ -262,7 +262,7 @@ Subtract the second from the first. The terms $q_xq_yp_y$ cancel, and what is le
 
 (c) The growth per orbit falls from $6.52 \times 10^{-6}$ to $9.99 \times 10^{-8}$, by the factor 65. That is close to $4^3 = 64$.
 
-(d) With 4000 steps an orbit, the step from $r$ drifts by about $1.0 \times 10^{-7} \times 10^6 = 0.1$ in a million orbits. The fixed step stays at $5.76 \times 10^{-3}$, 17 times smaller. The fixed step wins. Better still is a step that changes but keeps the method reversible, as at the end of @sec:ham-orbits. It is short at perihelion and keeps a shadow.
+(d) With 4000 steps an orbit, the step from $r$ drifts by about $1.0 \times 10^{-7} \times 10^6 = 0.1$ in a million orbits. The fixed step stays at $5.76 \times 10^{-3}$, 17 times smaller. The fixed step wins. Better still is a step that is short at perihelion and does not drift, as at the end of @sec:ham-orbits. A step chosen from both ends keeps the method reversible, which stops the drift on such orbits, though it gives no shadow Hamiltonian in general. A change of time, with a fixed step in the new time, does keep a shadow.
 :::
 
 ## Time reversal
@@ -308,7 +308,7 @@ Subtract the second from the first. The terms $q_xq_yp_y$ cancel, and what is le
 :::
 
 ::: answer exr:ham-lab-size
-(a) 2.5 mm. (b) 0.17 percent, or 3.4 ms. (c) It is 22 standard errors, so it would show.
+(a) 2.5 mm. (b) 0.17 percent, or 3.4 ms. (c) It is about 85 standard errors, so it would show.
 :::
 
 ::: solution exr:ham-lab-size
@@ -316,7 +316,7 @@ Subtract the second from the first. The terms $q_xq_yp_y$ cancel, and what is le
 
 (b) The period goes as $\sqrt L$. So a small extra length $\Delta L$ lengthens it by the fraction $\Delta L/(2L) = 0.0025/1.5 = 0.0017$. A period of 2.047 s grows by 3.4 ms.
 
-(c) $3.4/0.15 \approx 22$. Every measured period would be about 3.4 ms longer than the leapfrog. The mean difference would then lie 22 standard errors from 0, so it would show.
+(c) $3.4/0.04 \approx 85$. Every measured period would be about 3.4 ms longer than the leapfrog. The mean difference would then lie about 85 standard errors from 0, so it would show.
 
 (d) Use the length $L + I/(mL)$ in $\omega_0 = \sqrt{g/L}$. Or find the effective length from the record itself, by choosing the length that makes the mean difference 0.
 :::

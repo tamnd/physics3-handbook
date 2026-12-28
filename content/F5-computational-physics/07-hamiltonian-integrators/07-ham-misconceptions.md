@@ -17,5 +17,5 @@ It conserves the shadow Hamiltonian, not $H$ (@sec:ham-energy). On the oscillato
 :::
 
 ::: misconception mis:ham-adaptive (Letting the step change can only help)
-Take an orbit with $e = 0.9$. A step chosen from the distance at its start cuts the error after one orbit more than 12 000 times (@sec:ham-orbits). But it makes the leapfrog neither reversible nor symplectic. Its energy drifts, and after about 14 000 orbits a fixed step of the same cost is better. A step that changes must be chosen in a symmetric way, or the time itself must be changed, for the shadow to survive.
+Take an orbit with $e = 0.9$. A step chosen from the distance at its start cuts the error after one orbit more than 12 000 times (@sec:ham-orbits). But it makes the leapfrog neither reversible nor symplectic. Its energy drifts, and after about 14 000 orbits a fixed step of the same cost is better. To stop the drift, a step that changes must be chosen in a symmetric way, which makes the method reversible. Or the time itself must be changed. A fixed step in the new time keeps a shadow Hamiltonian as well as stopping the drift.
 :::

@@ -18,7 +18,7 @@ Hãy quay phim một con lắc đang dao động rồi chiếu ngược đoạn 
 
 Mỗi giai đoạn hoàn tác một giai đoạn của bước tới, theo thứ tự ngược lại. Điều này đúng vì bước đọc từ đầu nào cũng như nhau. Một bước với $-h$ tương đương với ba việc lần lượt: đảo chiều động lượng, đi một bước với $h$, rồi lại đảo chiều động lượng. Một phương pháp có tính chất này được gọi là *khả nghịch theo thời gian*.
 
-Phương pháp Euler không qua được phép thử này. Một bước tới từ $(q, p)$ dùng các hệ số góc ở đầu bước. Một bước lui từ điểm cuối dùng các hệ số góc ở điểm cuối, và chúng khác nhau. Trên dao động tử, bước tới nhân biên độ với $\sqrt{1 + h^2}$, và bước lui cũng vậy. Một bước tới và một bước lui để lại trạng thái xa gốc toạ độ gấp $1 + h^2$ lần.
+Phương pháp Euler không qua được phép thử này. Một bước tới từ $(q, p)$ dùng các độ dốc ở đầu bước. Một bước lui từ điểm cuối dùng các độ dốc ở điểm cuối, và chúng khác nhau. Trên dao động tử, bước tới nhân biên độ với $\sqrt{1 + h^2}$, và bước lui cũng vậy. Một bước tới và một bước lui để lại trạng thái xa gốc toạ độ gấp $1 + h^2$ lần.
 
 RK4 cũng không qua được, dù sai lệch nhỏ hơn. Trên dao động tử, một bước với $h$ nhân biên độ phức với $R(ih)$, và một bước với $-h$ nhân với $R(-ih)$. Vì $R$ có các hệ số thực nên $R(-ih)$ là liên hợp phức của $R(ih)$. Tích của chúng là $|R(ih)|^2 = 1 - h^6/72 + h^8/576$, thừa số của @sec:ham-energy. Một lần chạy tới rồi chạy lui làm biên độ co lại theo thừa số này sau mỗi cặp bước.
 

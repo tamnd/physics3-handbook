@@ -1,9 +1,9 @@
 source: content/F5-computational-physics/07-hamiltonian-integrators/chapter.yaml
-source_hash: "75142c47"
+source_hash: "fdee658b"
 translator: agent
 reviewed_by: ""
 title: Các phương pháp tích phân Hamilton
-budget: 26
+budget: 36
 concepts: [energy-drift, shadow-hamiltonian]
 figures: [f5-07-opening, f5-07-phase, f5-07-maps, f5-07-energy, f5-07-orbits, f5-07-reversal, f5-07-lab]
 sims: [ham-phase-area]

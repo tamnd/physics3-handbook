@@ -83,5 +83,5 @@ For a pendulum let go from the angle $\theta_0$, the period has the series $T = 
 :::
 
 ::: exercise exr:ham-lab-size {level=2 kind=context}
-In a real run the phone is not a point. Take it as a thin rod 15 cm long, with its centre 0.75 m below the hook. Its moment of inertia about its centre is $mb^2/12$, with $b$ its length. (a) The pendulum behaves as a point at the length $L + I/(mL)$. Find the extra length. (b) By what fraction, and by how many milliseconds, does this lengthen a period of 2.047 s? (c) Compare that with the standard error of 0.15 ms of the mean difference in @sec:ham-pendulum-lab. Would it show in your run? (d) How would you change the analysis to allow for it?
+In a real run the phone is not a point. Take it as a thin rod 15 cm long, with its centre 0.75 m below the line of the hooks. Its moment of inertia about its centre is $mb^2/12$, with $b$ its length. (a) The pendulum behaves as a point at the length $L + I/(mL)$. Find the extra length. (b) By what fraction, and by how many milliseconds, does this lengthen a period of 2.047 s? (c) Compare that with the standard error of 0.04 ms of the mean difference in @sec:ham-pendulum-lab. Would it show in your run? (d) How would you change the analysis to allow for it?
 :::

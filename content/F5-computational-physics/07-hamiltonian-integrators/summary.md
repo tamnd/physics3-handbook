@@ -21,10 +21,10 @@ title: Summary
 - The Laplace-Runge-Lenz vector @eq:ham-lrl points from the Sun to the perihelion and has the length $GMe$. Under a force of exactly $1/r^2$ it is constant. Its angle, read once an orbit, gives the direction of the perihelion.
 - The leapfrog follows a shadow whose force is not exactly $1/r^2$, so its orbits turn backward. With 32 steps a year the perihelion of the Earth turns 3.35 degrees an orbit, while the size of the orbit stays within 0.1 percent. The turn falls as $h^2$.
 - For Mercury the turn is $71.32/n^2$ rad an orbit with $n$ steps an orbit. Below 1 arcsecond a century needs $n \ge 78\,200$. With 11 900 steps the computed turn equals the 43 arcseconds of relativity, while the energy stays within $7.6 \times 10^{-8}$.
-- A step taken as $\eta r^{3/2}$ from the state at its start makes the leapfrog neither reversible nor symplectic. Take an orbit with $e = 0.9$ and 1000 steps an orbit. After one orbit, its error is more than 12 000 times smaller than that of the fixed step. But it grows in proportion to the number of orbits, and passes the fixed step after about 14 000 orbits. A step chosen from both ends, or a change of time, keeps a shadow.
+- A step taken as $\eta r^{3/2}$ from the state at its start makes the leapfrog neither reversible nor symplectic. Take an orbit with $e = 0.9$ and 1000 steps an orbit. After one orbit, its error is more than 12 000 times smaller than that of the fixed step. But it grows in proportion to the number of orbits, and passes the fixed step after about 14 000 orbits. A step chosen from both ends makes the method reversible again, which stops the drift on such orbits. A change of time keeps a shadow Hamiltonian.
 - A step with $-h$ undoes a leapfrog step stage by stage, so the leapfrog is time-reversible. A step of Euler's method forward and back multiplies the distance from the origin by $1 + h^2$. On the oscillator a pair of RK4 steps multiplies the amplitude by $1 - h^6/72 + h^8/576$.
 - Run forward and back, the leapfrog returns the pendulum to its start to within $6.2 \times 10^{-12}$, the level of rounding. RK4 misses by an amount that goes as $Th^5$ at first and grows faster later, as its energy drifts and its phase falls behind. Levesque and Verlet made the leapfrog exactly reversible with integer arithmetic.
-- The lab swings a phone from 90 degrees and times each period from the gyroscope; the readings shown are simulated. The period falls from 2.048 to 1.976 s as the amplitude falls from 89.55 to 79.85 degrees. These periods are 18 and 14 percent longer than the small-swing period 1.7373 s. The leapfrog at each measured amplitude agrees within the noise: the differences have the mean 0.04 ms and the spread 0.82 ms over 29 periods.
+- The lab swings a phone from 90 degrees and times each period from the gyroscope; the readings shown are simulated. The period falls from 2.048 to 1.976 s as the amplitude falls from 89.55 to 79.85 degrees. These periods are 18 and 14 percent longer than the small-swing period 1.7373 s. The leapfrog at each measured amplitude agrees within the noise: the differences have the mean 0.04 ms and the spread 0.82 ms over 29 periods. Neighbouring periods share a turning point, so the mean has the standard error 0.04 ms, not $0.82/\sqrt{29}$.
 - A higher order does not mean a better long run. Keeping the energy does not mean the code is right. The leapfrog does not keep $H$ exactly, only its shadow. A step that changes along the run can destroy the shadow.
 
 ## Symbols
@@ -56,6 +56,6 @@ title: Summary
 | $e$ | the eccentricity of an orbit | @sec:ham-orbits |
 | $C$ | the constant in the turn $C/n^2$ of the perihelion per orbit | @sec:ham-orbits |
 | $\eta$ | the factor in the step $\eta r^{3/2}$ that changes along an orbit | @sec:ham-orbits |
-| $L$ | the length of the pendulum, from the hook to the centre of the phone | @sec:ham-pendulum-lab |
+| $L$ | the length of the pendulum, from the line of the hooks to the centre of the phone | @sec:ham-pendulum-lab |
 | $g$ | the acceleration of gravity | @sec:ham-pendulum-lab |
 | $\omega_0$ | $\sqrt{g/L}$, the angular frequency of small swings | @sec:ham-pendulum-lab |

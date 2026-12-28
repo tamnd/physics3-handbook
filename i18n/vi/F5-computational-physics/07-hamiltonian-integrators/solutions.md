@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/07-hamiltonian-integrators/solutions.md
-source_hash: "c678f57b"
+source_hash: "b905934c"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ reviewed_by: ""
 ::: answer chk:ham-orbits
 1. Độ quay tỉ lệ với $h^2$, và bước ngắn đi 4 lần. Vậy độ quay là $-0{,}0150/16 = -9{,}4 \times 10^{-4}$ rad mỗi vòng.
 2. Kích thước $a$ của một quỹ đạo do năng lượng quyết định, $a = -GM/(2E)$. Phương pháp nhảy cóc giữ năng lượng trong một dải hẹp, nên $a$ vẫn đúng. Không đại lượng nào mà nó giữ lại quyết định hướng của quỹ đạo. Lực của hàm Hamilton bóng không đúng bằng $1/r^2$, nên $\mathbf{A}$ không cố định. Sai số về hướng cộng dồn từ vòng này sang vòng khác, giống như pha của dao động tử.
-3. Chọn mỗi bước theo cả hai đầu của nó, để quy tắc đọc ngược cũng như đọc xuôi. Hoặc đổi thời gian, để một bước cố định trong thời gian mới trở nên ngắn khi gần điểm cận nhật.
+3. Chọn mỗi bước theo cả hai đầu của nó, để quy tắc đọc ngược cũng như đọc xuôi. Khi đó phương pháp khả nghịch, và điều này chặn được sự trôi trên những quỹ đạo như vậy, nhưng nói chung không có hàm Hamilton bóng. Hoặc đổi thời gian, để một bước cố định trong thời gian mới trở nên ngắn khi gần điểm cận nhật. Chỉ cách thứ hai giữ được hàm bóng, vì theo thời gian mới bước là cố định.
 :::
 
 ::: answer chk:ham-reversal
@@ -256,7 +256,7 @@ Lấy đạo hàm thứ nhất trừ đạo hàm thứ hai. Các số hạng $q_
 :::
 
 ::: answer exr:ham-adaptive-cost
-(a) $1{,}0 \times 10^{-7}$ mỗi vòng, nên sau khoảng 58 000 vòng. (b) 16,2, bậc 2. (c) 65. (d) Bước cố định, hoặc một bước thay đổi theo cách khả nghịch.
+(a) $1{,}0 \times 10^{-7}$ mỗi vòng, nên sau khoảng 58 000 vòng. (b) 16,2, bậc 2. (c) 65. (d) Bước cố định, hoặc một bước thay đổi theo cách khả nghịch hay qua một phép đổi thời gian.
 :::
 
 ::: solution exr:ham-adaptive-cost
@@ -266,7 +266,7 @@ Lấy đạo hàm thứ nhất trừ đạo hàm thứ hai. Các số hạng $q_
 
 (c) Mức tăng mỗi vòng giảm từ $6{,}52 \times 10^{-6}$ xuống $9{,}99 \times 10^{-8}$, tức 65 lần. Con số này gần với $4^3 = 64$.
 
-(d) Với 4000 bước mỗi vòng, bước theo $r$ trôi khoảng $1{,}0 \times 10^{-7} \times 10^6 = 0{,}1$ sau một triệu vòng. Bước cố định vẫn ở mức $5{,}76 \times 10^{-3}$, nhỏ hơn 17 lần. Bước cố định thắng. Tốt hơn nữa là một bước thay đổi nhưng vẫn giữ phương pháp khả nghịch, như ở cuối @sec:ham-orbits. Bước ấy ngắn ở điểm cận nhật và vẫn giữ một hàm Hamilton bóng.
+(d) Với 4000 bước mỗi vòng, bước theo $r$ trôi khoảng $1{,}0 \times 10^{-7} \times 10^6 = 0{,}1$ sau một triệu vòng. Bước cố định vẫn ở mức $5{,}76 \times 10^{-3}$, nhỏ hơn 17 lần. Bước cố định thắng. Tốt hơn nữa là một bước ngắn ở điểm cận nhật mà không trôi, như ở cuối @sec:ham-orbits. Một bước chọn theo cả hai đầu giữ cho phương pháp khả nghịch, và điều đó chặn được sự trôi trên những quỹ đạo như vậy, dù nói chung nó không cho hàm Hamilton bóng. Một phép đổi thời gian, với bước cố định theo thời gian mới, thì giữ được hàm bóng.
 :::
 
 ## Đảo ngược thời gian
@@ -312,7 +312,7 @@ Lấy đạo hàm thứ nhất trừ đạo hàm thứ hai. Các số hạng $q_
 :::
 
 ::: answer exr:ham-lab-size
-(a) 2,5 mm. (b) 0,17 phần trăm, tức 3,4 ms. (c) Nó bằng 22 lần sai số chuẩn, nên sẽ lộ ra.
+(a) 2,5 mm. (b) 0,17 phần trăm, tức 3,4 ms. (c) Nó vào cỡ 85 lần sai số chuẩn, nên sẽ lộ ra.
 :::
 
 ::: solution exr:ham-lab-size
@@ -320,7 +320,7 @@ Lấy đạo hàm thứ nhất trừ đạo hàm thứ hai. Các số hạng $q_
 
 (b) Chu kì tỉ lệ với $\sqrt L$. Vì thế một phần chiều dài nhỏ tăng thêm $\Delta L$ làm chu kì dài thêm một phần $\Delta L/(2L) = 0{,}0025/1{,}5 = 0{,}0017$. Một chu kì 2,047 s dài thêm 3,4 ms.
 
-(c) $3{,}4/0{,}15 \approx 22$. Mọi chu kì đo được sẽ dài hơn chu kì của phương pháp nhảy cóc khoảng 3,4 ms. Khi đó hiệu trung bình cách 0 tới 22 lần sai số chuẩn, nên nó sẽ lộ ra.
+(c) $3{,}4/0{,}04 \approx 85$. Mọi chu kì đo được sẽ dài hơn chu kì của phương pháp nhảy cóc khoảng 3,4 ms. Khi đó hiệu trung bình cách 0 khoảng 85 lần sai số chuẩn, nên nó sẽ lộ ra.
 
 (d) Dùng chiều dài $L + I/(mL)$ trong $\omega_0 = \sqrt{g/L}$. Hoặc tìm chiều dài hiệu dụng từ chính bản ghi, bằng cách chọn chiều dài làm hiệu trung bình bằng 0.
 :::

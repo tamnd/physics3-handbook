@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F5-computational-physics/07-hamiltonian-integrators/07-ham-misconceptions.md
-source_hash: "284175b2"
+source_hash: "68682aa8"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ Nó bảo toàn hàm Hamilton bóng, chứ không phải $H$ (@sec:ham-energy). 
 :::
 
 ::: misconception mis:ham-adaptive (Cho bước thay đổi thì chỉ có lợi)
-Xét một quỹ đạo có $e = 0{,}9$. Một bước chọn theo khoảng cách ở đầu bước làm sai số sau một vòng quỹ đạo giảm hơn 12 000 lần (@sec:ham-orbits). Nhưng nó làm phương pháp nhảy cóc không còn khả nghịch, cũng không còn symplectic. Năng lượng của nó trôi, và sau khoảng 14 000 vòng thì một bước cố định có cùng chi phí lại tốt hơn. Muốn giữ được hàm Hamilton bóng, bước thay đổi phải được chọn một cách đối xứng, hoặc phải đổi chính thời gian.
+Xét một quỹ đạo có $e = 0{,}9$. Một bước chọn theo khoảng cách ở đầu bước làm sai số sau một vòng quỹ đạo giảm hơn 12 000 lần (@sec:ham-orbits). Nhưng nó làm phương pháp nhảy cóc không còn khả nghịch, cũng không còn symplectic. Năng lượng của nó trôi, và sau khoảng 14 000 vòng thì một bước cố định có cùng chi phí lại tốt hơn. Muốn chặn sự trôi, bước thay đổi phải được chọn một cách đối xứng, để phương pháp khả nghịch. Hoặc phải đổi chính thời gian. Một bước cố định theo thời gian mới vừa chặn được sự trôi, vừa giữ được hàm Hamilton bóng.
 :::

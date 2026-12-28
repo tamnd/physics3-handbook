@@ -83,7 +83,7 @@ Read the table one row at a time. With 1000 steps an orbit, the step from $r$ wi
 
 Why does the error grow? The step is chosen from the state at its start. Run back from the end, the leapfrog would choose its step from the state at the end, and that gives a different length. So the step with $-h$ no longer undoes the step with $h$, and the method is not reversible. Nor is it symplectic: a step whose length depends on $q$ does not keep areas. The theorem of the shadow in @sec:ham-energy asked for a fixed step, and this step is not fixed. Without a shadow Hamiltonian, nothing holds the energy back, and it drifts.
 
-A step that changes can still keep a shadow. One way chooses the step from both ends at once, so that it reads the same backwards. Another stretches time, so that a fixed step in the new time is short at perihelion. Hairer, Lubich and Wanner give both [@hairer2006].
+A step that changes can still do better. One way chooses the step from both ends at once, so that the rule reads the same backwards. The method is then reversible again. On orbits like these, that is enough to stop the drift of the energy. It does not give a shadow Hamiltonian in general, though. Another way stretches time, so that a fixed step in the new time is short at perihelion. In the new time the step is fixed, and a symplectic method keeps a shadow again. Hairer, Lubich and Wanner give both [@hairer2006].
 
 ::: figure fig:ham-orbits {fig=f5-07-orbits width=1}
 Orbits with the leapfrog. (a) The first 30 orbits of a planet with the eccentricity 0.3 and 32 steps a year, about a Sun at the origin. Each orbit is drawn as the ellipse found from the energy and $\mathbf{A}$ at its end. The ellipses keep nearly the right size, but each turns backward a little. The dots mark the perihelion of each orbit. (b) The relative error of the energy, $|E/E_0 - 1|$, on an orbit with $e = 0.9$, against the number of orbits, on log axes. The fixed step (black) makes its error in the first orbit and keeps it. The step from $r$ (accent) starts far smaller and grows in proportion to the number of orbits. Both use 1000 steps an orbit. Each point is the error at the end of an orbit. The narrow dips of the fixed step are orbits that end close to perihelion, where its energy comes back near the starting value.
@@ -92,5 +92,5 @@ Orbits with the leapfrog. (a) The first 30 orbits of a planet with the eccentric
 ::: check chk:ham-orbits
 1. A run with 64 steps a year turns the perihelion of the Earth by $-0.0150$ rad an orbit. Predict the turn with 256 steps a year.
 2. Why does the size of the computed orbit stay right while its direction turns?
-3. Give two ways to change the step along an orbit that keep the shadow Hamiltonian.
+3. Give two ways to change the step along an orbit that stop the drift of the energy. Which of them keeps a shadow Hamiltonian?
 :::

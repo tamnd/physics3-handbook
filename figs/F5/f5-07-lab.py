@@ -1,4 +1,4 @@
-"""F5, Chapter 7, fig:ham-lab. Simulated readings of a phone swung on a string from 90 degrees.
+"""F5, Chapter 7, fig:ham-lab. Simulated readings of a phone swung on two strings from 90 degrees.
 
 The readings are the simulated data set data/F5/phone-pendulum: a damped pendulum with L = 0.75 m, g = 9.81 m/s^2 and
 gamma = 0.004 1/s, let go from 90 degrees at t = 1 s, read by a gyroscope every 0.01 s with the bias 0.003 rad/s and the

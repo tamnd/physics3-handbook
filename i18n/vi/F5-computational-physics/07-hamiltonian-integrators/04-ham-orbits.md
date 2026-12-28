@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo
 source: content/F5-computational-physics/07-hamiltonian-integrators/04-ham-orbits.md
-source_hash: "7f000621"
+source_hash: "cfff2cb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Hãy đọc bảng từng hàng một. Với 1000 bước mỗi vòng, bước t
 
 Vì sao sai số tăng? Bước được chọn theo trạng thái ở đầu của nó. Nếu chạy ngược từ cuối, phương pháp nhảy cóc sẽ chọn bước theo trạng thái ở cuối, và độ dài thu được sẽ khác. Vì thế bước $-h$ không còn hoàn tác bước $h$, và phương pháp không còn khả nghịch. Nó cũng không còn symplectic: một bước có độ dài phụ thuộc vào $q$ thì không giữ diện tích. Định lí về hàm Hamilton bóng ở @sec:ham-energy đòi hỏi bước cố định, mà bước này không cố định. Không có hàm Hamilton bóng thì không gì giữ năng lượng lại, và năng lượng trôi.
 
-Một bước thay đổi vẫn có thể giữ được hàm bóng. Cách thứ nhất chọn bước theo cả hai đầu cùng lúc, để quy tắc đọc ngược cũng như đọc xuôi. Cách thứ hai co giãn thời gian, để một bước cố định theo thời gian mới trở nên ngắn ở điểm cận nhật. Hairer, Lubich và Wanner trình bày cả hai cách [@hairer2006].
+Một bước thay đổi vẫn có thể làm tốt hơn. Cách thứ nhất chọn bước theo cả hai đầu cùng lúc, để quy tắc đọc ngược cũng như đọc xuôi. Khi đó phương pháp lại khả nghịch. Trên những quỹ đạo như thế này, chừng ấy đủ để chặn sự trôi năng lượng. Tuy vậy, nói chung nó không cho một hàm Hamilton bóng. Cách thứ hai co giãn thời gian, để một bước cố định theo thời gian mới trở nên ngắn ở điểm cận nhật. Theo thời gian mới, bước là cố định, nên một phương pháp symplectic lại giữ được hàm bóng. Hairer, Lubich và Wanner trình bày cả hai cách [@hairer2006].
 
 ::: figure fig:ham-orbits {fig=f5-07-orbits width=1}
 Các quỹ đạo với phương pháp nhảy cóc. (a) 30 vòng đầu của một hành tinh có tâm sai 0,3, với 32 bước mỗi năm, quanh Mặt Trời đặt ở gốc toạ độ. Mỗi vòng được vẽ bằng elip tìm từ năng lượng và vectơ $\mathbf{A}$ ở cuối vòng. Các elip giữ gần đúng kích thước, nhưng elip sau quay lùi một chút so với elip trước. Các chấm đánh dấu điểm cận nhật của từng vòng. (b) Sai số tương đối của năng lượng, $|E/E_0 - 1|$, trên một quỹ đạo có $e = 0{,}9$, theo số vòng, trên các trục logarit. Bước cố định (màu đen) mắc sai số trong vòng đầu tiên rồi giữ nguyên. Bước theo $r$ (màu nhấn) bắt đầu nhỏ hơn rất nhiều và tăng tỉ lệ với số vòng. Cả hai đều dùng 1000 bước mỗi vòng. Mỗi điểm là sai số ở cuối một vòng. Những chỗ trũng hẹp của bước cố định là các vòng kết thúc gần điểm cận nhật, nơi năng lượng của nó trở về gần giá trị ban đầu.
@@ -100,5 +100,5 @@ Các quỹ đạo với phương pháp nhảy cóc. (a) 30 vòng đầu của m�
 ::: check chk:ham-orbits
 1. Một lần chạy với 64 bước mỗi năm làm điểm cận nhật của Trái Đất quay $-0{,}0150$ rad mỗi vòng. Hãy dự đoán độ quay với 256 bước mỗi năm.
 2. Vì sao kích thước của quỹ đạo tính được vẫn đúng trong khi hướng của nó quay?
-3. Nêu hai cách cho bước thay đổi dọc theo quỹ đạo mà vẫn giữ được hàm Hamilton bóng.
+3. Nêu hai cách cho bước thay đổi dọc theo quỹ đạo mà vẫn chặn được sự trôi năng lượng. Cách nào giữ được hàm Hamilton bóng?
 :::

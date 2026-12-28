@@ -4,11 +4,11 @@ These are simulated readings, not a measurement. Nothing is fetched: the script 
 from a model and adds the errors of a phone gyroscope, so that the analysis of the lab can be repeated and checked.
 A run with a real phone should take their place (README.md says how to record one).
 
-The model. A phone in a pouch hangs on a light string, its centre L = 0.75 m below the pivot, and swings in a plane
-(the string stays taut for swings up to 90 degrees).
+The model. A phone hangs on two light strings in a V, its centre L = 0.75 m below the line of the two hooks, and
+swings in the plane at right angles to that line (the strings stay taut for swings up to 90 degrees).
 The angle obeys theta'' = -(g/L) sin(theta) - gamma theta', with g = 9.81 m/s^2 and a linear damping gamma = 0.004
-1/s from the air. The phone is held at theta = pi/2 (the string level) until t = 1 s and is then let go. The swing is
-computed with classical RK4 and the step 1e-4 s, far finer than the readings.
+1/s from the air. The phone is held at theta = pi/2 (the strings horizontal) until t = 1 s and is then let go.
+The swing is computed with classical RK4 and the step 1e-4 s, far finer than the readings.
 
 The errors. The gyroscope reads the rate theta' 100 times a second for 61 s (6100 readings, the first at t = 0).
 Each reading gets a constant bias of 0.003 rad/s and a random error of standard deviation 0.010 rad/s, from

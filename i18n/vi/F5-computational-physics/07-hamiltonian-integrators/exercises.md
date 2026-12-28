@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/07-hamiltonian-integrators/exercises.md
-source_hash: "c878703f"
+source_hash: "09431bd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,5 +87,5 @@ Với một con lắc thả từ góc $\theta_0$, chu kì có chuỗi $T = T_0\b
 :::
 
 ::: exercise exr:ham-lab-size {level=2 kind=context}
-Trong một lần chạy thật, điện thoại không phải là một chất điểm. Hãy coi nó là một thanh mảnh dài 15 cm, có tâm thấp hơn móc 0,75 m. Mômen quán tính của nó đối với tâm là $mb^2/12$, với $b$ là chiều dài của nó. (a) Con lắc hoạt động như một chất điểm ở chiều dài $L + I/(mL)$. Tìm phần chiều dài tăng thêm. (b) Điều này làm một chu kì 2,047 s dài thêm bao nhiêu phần, và bao nhiêu mili giây? (c) So kết quả với sai số chuẩn 0,15 ms của hiệu trung bình trong @sec:ham-pendulum-lab. Nó có lộ ra trong lần chạy của bạn không? (d) Bạn sẽ sửa phép phân tích thế nào để tính đến nó?
+Trong một lần chạy thật, điện thoại không phải là một chất điểm. Hãy coi nó là một thanh mảnh dài 15 cm, có tâm thấp hơn đường nối hai móc 0,75 m. Mômen quán tính của nó đối với tâm là $mb^2/12$, với $b$ là chiều dài của nó. (a) Con lắc hoạt động như một chất điểm ở chiều dài $L + I/(mL)$. Tìm phần chiều dài tăng thêm. (b) Điều này làm một chu kì 2,047 s dài thêm bao nhiêu phần, và bao nhiêu mili giây? (c) So kết quả với sai số chuẩn 0,04 ms của hiệu trung bình trong @sec:ham-pendulum-lab. Nó có lộ ra trong lần chạy của bạn không? (d) Bạn sẽ sửa phép phân tích thế nào để tính đến nó?
 :::
