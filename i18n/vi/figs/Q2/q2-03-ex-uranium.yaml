@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-03-ex-uranium.py in Vietnamese.
+'$0.4$': '$0{,}4$'
+'$0.42$': '$0{,}42$'
+'$0.44$': '$0{,}44$'
+'$0.46$': '$0{,}46$'
+'$0.48$': '$0{,}48$'
+'$0.01$': '$0{,}01$'
+'Five dots on graph paper. The horizontal axis is one over the root of Q, from 0.40 to 0.49, the vertical one the half-life in years on a logarithmic scale from 0.01 to ten to the 10. The dots lie nearly on a straight line, from 0.4085 and 0.055 years up to 0.4839 and 4.5 billion years.': 'Năm chấm trên giấy kẻ ô. Trục ngang là một chia cho căn bậc hai của Q, từ 0,40 đến 0,49, trục đứng là chu kì bán rã tính bằng năm, trên thang logarit từ 0,01 đến mười mũ 10. Các chấm nằm gần như trên một đường thẳng, từ 0,4085 và 0,055 năm lên đến 0,4839 và 4,5 tỉ năm.'

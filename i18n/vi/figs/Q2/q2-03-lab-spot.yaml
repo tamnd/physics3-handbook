@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-03-lab-spot.py in Vietnamese.
+'$0.4$': '$0{,}4$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'$0.5$': '$0{,}5$'
+'$0.5\,\mathrm{mm}$': '$0{,}5\,\mathrm{mm}$'
+'(a)~the spot': '(a)~vết tối'
+'(b)~the light that comes back': '(b)~phần ánh sáng quay lại'
+'Panel a: a dark spot on a light ground, an ellipse that is wider than high. It is black in the middle and gets lighter little by little. A bar gives the scale of half a millimetre. Panel b: the reflected part from 0 to 1 against the distance from 0 to 1.2 millimetres. Both curves start at 0 and rise to 1. The solid curve, blue, crosses the line of one half at 0.40, and the dashed curve, red, at 0.47.': 'Hình a: một vết tối trên nền sáng, hình elip có chiều ngang lớn hơn chiều cao. Ở giữa nó đen, rồi sáng dần ra phía ngoài. Một đoạn thẳng cho tỉ lệ nửa milimét. Hình b: phần phản xạ từ 0 đến 1 theo khoảng cách từ 0 đến 1,2 milimét. Cả hai đường cong bắt đầu từ 0 và tăng đến 1. Đường liền nét, ánh sáng lam, cắt đường ngang ở mức một nửa tại 0,40, còn đường đứt nét, ánh sáng đỏ, cắt tại 0,47.'

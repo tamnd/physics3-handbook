@@ -1,7 +1,7 @@
 ---
 title: Hệ thức Heisenberg
 source: content/Q1-modern-physics/12-wave-packets/03-wpk-heisenberg.md
-source_hash: "cd60f09a"
+source_hash: "0bf7e345"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ {#eq:wpk-slit}
 Khe hẹp hơn xác định $y$ tốt hơn nhưng làm động lượng trải rộng hơn. Bước sóng bị triệt tiêu, nên cùng một quy tắc đúng cho electron, neutron và photon.
 
 ::: figure fig:wpk-single-slit {fig=q1-12-single-slit width=1}
-Một khe hẹp có độ rộng $a$. (a) Một sóng phẳng của các hạt có động lượng $p$ đi qua khe và toả ra. Hình nhiễu xạ trên màn có các chỗ tối đầu tiên ở góc $\theta_1$, với $\sin\theta_1 = \lambda/a$. (b) Một hạt đi tới mép của đỉnh trung tâm có động lượng $p_y = p\sin\theta_1 = h/a$ dọc theo khe.
+Một khe hẹp có độ rộng $a$. (a) Một sóng phẳng của các hạt có động lượng $p$ đi qua khe và toả ra. Hình nhiễu xạ trên màn có các chỗ tối đầu tiên ở góc $\theta_1$, với $\sin\theta_1 = \lambda/a$. (b) Một hạt đi tới mép của đỉnh trung tâm có động lượng $p_y = p\sin\theta_1 = h/a$ theo bề rộng của khe.
 :::
 
 Với một khe có mép sắc, độ lệch chuẩn của $p_y$ bằng vô cùng. Các thuỳ bên của hình nhiễu xạ giảm theo $1/p_y^2$, giống như biến đổi Fourier của bó sóng vuông trong @sec:wpk-widths. Đó là lí do @eq:wpk-slit đo độ trải bằng chỗ tối đầu tiên, và vì sao nó có $h$ chứ không phải $\hbar/2$. Hằng số phụ thuộc vào thước đo độ rộng, còn sự đánh đổi thì không.

@@ -1,0 +1,105 @@
+# R1, chapter 5, fig:std-axes. The axes of a moving frame on the spacetime diagram of S, as figs/R1/r1-05-axes.py,
+# eq:std-axes and eq:std-tilt. The frame S' moves at beta c; its axes turn by theta = arctan(beta) toward the ray of
+# light and meet at 90 - 2 theta degrees, and one kilometre of S' is gamma sqrt(1 + beta^2) km long on the paper. An
+# event at x and t in S has x' and ct' (eq:lrt-boost), read off where the lines through it parallel to the axes of S'
+# cross them, and c^2t^2 - x^2 is the same in both frames. The start values are the flash of ex:lrt-flash: 0.6c,
+# 1.20 km and 10.0 us, so theta = 31.0 degrees, ct' = 2.85 km and x' = -0.75 km.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of S′, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của S′, <var>v</var>/<var>c</var>"
+    min: -0.8
+    max: 0.8
+    step: 0.05
+    start: 0.6
+  - key: x
+    label:
+      en: "Place of the event in S, <var>x</var> (km)"
+      vi: "Vị trí của sự kiện trong S, <var>x</var> (km)"
+    min: -3
+    max: 3
+    step: 0.1
+    start: 1.2
+  - key: t
+    label:
+      en: "Time of the event in S, <var>t</var> (µs)"
+      vi: "Thời điểm của sự kiện trong S, <var>t</var> (µs)"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 10
+readout:
+  - key: th
+    label:
+      en: "Turn of each axis of S′, <var>θ</var>"
+      vi: "Góc quay của mỗi trục của S′, <var>θ</var>"
+    unit: "°"
+    digits: 1
+  - key: open
+    label:
+      en: "Angle between the axes of S′"
+      vi: "Góc giữa hai trục của S′"
+    unit: "°"
+    digits: 1
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: unit
+    label:
+      en: "Length of one kilometre of S′ on the paper"
+      vi: "Độ dài của một kilômét của S′ trên giấy"
+    unit: "km"
+    digits: 3
+  - key: xp
+    label:
+      en: "Place of the event in S′, <var>x</var>′"
+      vi: "Vị trí của sự kiện trong S′, <var>x</var>′"
+    unit: "km"
+    digits: 2
+  - key: ctp
+    label:
+      en: "Time of the event in S′, <var>ct</var>′"
+      vi: "Thời điểm của sự kiện trong S′, <var>ct</var>′"
+    unit: "km"
+    digits: 2
+  - key: s2
+    label:
+      en: "<var>c</var>²<var>t</var>² − <var>x</var>², the same in both frames"
+      vi: "<var>c</var>²<var>t</var>² − <var>x</var>², như nhau trong hai hệ quy chiếu"
+    unit: "km²"
+    digits: 2
+say:
+  rest:
+    en: "S′ is at rest in S, so its axes are those of S and meet at 90°. One kilometre of S′ is one kilometre on the paper."
+    vi: "S′ đứng yên trong S, nên các trục của nó trùng với các trục của S và vuông góc với nhau. Một kilômét của S′ dài đúng một kilômét trên giấy."
+  right:
+    en: "S′ moves to the right. Each of its axes turns by {th}° toward the ray of light that runs to the right, and they meet at {open}°. One kilometre of S′ is {unit} km long on the paper."
+    vi: "S′ chuyển động sang phải. Mỗi trục của nó quay một góc {th}° về phía tia sáng đi sang phải, và hai trục hợp với nhau một góc {open}°. Một kilômét của S′ dài {unit} km trên giấy."
+  left:
+    en: "S′ moves to the left. Each of its axes turns by {th}° toward the ray of light that runs to the left, and they meet at {open}°. One kilometre of S′ is {unit} km long on the paper."
+    vi: "S′ chuyển động sang trái. Mỗi trục của nó quay một góc {th}° về phía tia sáng đi sang trái, và hai trục hợp với nhau một góc {open}°. Một kilômét của S′ dài {unit} km trên giấy."
+checks:
+  # ex:lrt-flash: 0.6c, x = 1.20 km, t = 10.0 us; theta = 31.0 degrees, ct' = 2.85 km, x' = -0.75 km
+  - in: {}
+    out: {th: 30.96375653207352, open: 28.072486935852957, gamma: 1.25, unit: 1.457737973711325, xp: -0.748443435, ctp: 2.8474057249999998, s2: 7.547551787368176, say: right}
+  # at rest: the axes of S
+  - in: {beta: 0}
+    out: {th: 0, open: 90, gamma: 1, unit: 1, xp: 1.2, ctp: 2.99792458, s2: 7.547551787368176, say: rest}
+  # the low end of the speed: the axes turn to the left
+  - in: {beta: -0.8}
+    out: {th: 38.659808254090095, open: 12.68038349181981, gamma: 1.666666666666667, unit: 2.13437474581095, xp: 5.997232773333335, ctp: 6.596540966666668, s2: 7.547551787368176, say: left}
+  # the high end of the speed: the axes meet at 12.7 degrees, gamma = 5/3
+  - in: {beta: 0.8}
+    out: {th: 38.659808254090095, open: 12.68038349181981, gamma: 1.666666666666667, unit: 2.13437474581095, xp: -1.9972327733333335, ctp: 3.396540966666667, s2: 7.547551787368176, say: right}
+  # the ends of the place
+  - in: {x: -3}
+    out: {th: 30.96375653207352, open: 28.072486935852957, gamma: 1.25, unit: 1.457737973711325, xp: -5.998443435, ctp: 5.997405725, s2: -0.012448212631824163, say: right}
+  - in: {x: 3}
+    out: {th: 30.96375653207352, open: 28.072486935852957, gamma: 1.25, unit: 1.457737973711325, xp: 1.501556565, ctp: 1.4974057250000001, s2: -0.012448212631824163, say: right}
+  # the low end of the time: an event on the x axis of S
+  - in: {t: 0}
+    out: {th: 30.96375653207352, open: 28.072486935852957, gamma: 1.25, unit: 1.457737973711325, xp: 1.5, ctp: -0.8999999999999999, s2: -1.44, say: right}

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/12-wave-packets/summary.md
-source_hash: "60fc337b"
+source_hash: "f41c39fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 | $\alpha$ | nửa góc mở của thấu kính kính hiển vi | @sec:wpk-heisenberg |
 | $a$ | độ rộng của khe | @sec:wpk-heisenberg |
 | $\theta_1$ | góc của các chỗ tối đầu tiên sau khe | @sec:wpk-heisenberg |
-| $p_y$ | động lượng dọc theo khe | @sec:wpk-heisenberg |
+| $p_y$ | động lượng theo bề rộng của khe | @sec:wpk-heisenberg |
 | $\sigma_0$, $\sigma(t)$ | độ rộng của bó sóng Gauss tự do lúc đầu và tại thời điểm $t$ | @sec:wpk-spreading |
 | $\tau$ | thang thời gian của sự nhoè, $2m\sigma_0^2/\hbar$ | @sec:wpk-spreading |
 | $t_2$ | thời gian để độ rộng tăng gấp đôi | @sec:wpk-spreading |

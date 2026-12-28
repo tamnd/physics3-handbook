@@ -36,7 +36,7 @@ title: Summary
 | $\alpha$ | half-angle of the lens of a microscope | @sec:wpk-heisenberg |
 | $a$ | width of a slit | @sec:wpk-heisenberg |
 | $\theta_1$ | angle of the first dark places of a slit | @sec:wpk-heisenberg |
-| $p_y$ | momentum along the slit | @sec:wpk-heisenberg |
+| $p_y$ | momentum along the width of the slit | @sec:wpk-heisenberg |
 | $\sigma_0$, $\sigma(t)$ | width of a free Gaussian packet at the start and at the time $t$ | @sec:wpk-spreading |
 | $\tau$ | time scale of the spreading, $2m\sigma_0^2/\hbar$ | @sec:wpk-spreading |
 | $t_2$ | time for the width to double | @sec:wpk-spreading |

@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và hệ thức bất định
 source: content/Q1-modern-physics/12-wave-packets/index.md
-source_hash: "35ccc273"
+source_hash: "251cdb53"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Một tiếng bíp ngắn và một bó sóng vật chất ngắn. (a) Áp suất của một tiếng bíp $\qty{1000}{Hz}$ có độ to tăng rồi giảm theo dạng Gauss. Đường bao của công suất có độ lệch chuẩn $\sigma_t = \qty{2}{ms}$. (b) Phổ công suất của tiếng bíp: một đỉnh tại $\qty{1000}{Hz}$ với độ lệch chuẩn $\qty{40}{Hz}$. (c) Phần thực của một bó sóng Gauss của electron với $\Delta x = \qty{1}{nm}$ và bước sóng trung bình $\qty{0.2}{nm}$. (d) Mật độ xác suất của động lượng của nó: một đỉnh với độ lệch chuẩn $\hbar/(2\Delta x)$. Hai cặp hình này tuân theo cùng một quy luật toán học.
 :::
 
-Một chiếc điện thoại phát một âm đều $\qty{1000}{Hz}$ cho ta một cao độ rõ ràng. Cắt âm ấy thành một tiếng bíp dài vài mili giây thì cao độ không còn chắc chắn nữa. Một tiếng bíp 2 ms chỉ chứa vài chu kì, và phổ của nó là một dải rộng khoảng 40 Hz, @fig:wpk-opening. Chỉ một âm vang mãi mãi mới có đúng một tần số.
+Một chiếc điện thoại phát một âm đều $\qty{1000}{Hz}$ cho ta một cao độ rõ ràng. Cắt âm ấy thành một tiếng bíp dài vài mili giây thì cao độ không còn chắc chắn nữa. Tiếng bíp trên @fig:wpk-opening chứa khoảng mười chu kì, và phổ của nó trải ra khoảng 40 Hz về mỗi phía của 1000 Hz. Chỉ một âm vang mãi mãi mới có đúng một tần số.
 
 Chương 11 gán cho mỗi hạt một sóng có bước sóng $h/p$. Một sóng có đúng một bước sóng thì trải khắp không gian, nên một hạt có động lượng chính xác có thể được tìm thấy ở bất cứ đâu. Thế nhưng một electron rời catôt rồi đập vào màn thì phải ở một chỗ nào đó. Sóng của nó phải là một bó sóng, tức là tổng của nhiều sóng có bước sóng trải trong một khoảng, và vì thế động lượng cũng trải trong một khoảng. Chương này hỏi khoảng trải ấy phải lớn đến đâu.
 

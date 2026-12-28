@@ -6,7 +6,7 @@ title: Wave packets and the uncertainty relation
 A short beep and a short packet of a matter wave. (a) The pressure of a beep of $\qty{1000}{Hz}$ whose loudness rises and falls in a Gaussian. The envelope of the power has the standard deviation $\sigma_t = \qty{2}{ms}$. (b) The power spectrum of the beep: a peak at $\qty{1000}{Hz}$ with the standard deviation $\qty{40}{Hz}$. (c) The real part of a Gaussian packet of an electron with $\Delta x = \qty{1}{nm}$ and the mean wavelength $\qty{0.2}{nm}$. (d) The probability density of its momentum: a peak with the standard deviation $\hbar/(2\Delta x)$. Both pairs follow from the same mathematics.
 :::
 
-A phone that plays a steady tone of $\qty{1000}{Hz}$ has a clear pitch. Cut the tone to a beep of a few milliseconds and the pitch is less sure. A beep of 2 ms holds only a few cycles, and its spectrum is a band about 40 Hz wide, @fig:wpk-opening. Only a tone that sounds forever has a single frequency.
+A phone that plays a steady tone of $\qty{1000}{Hz}$ has a clear pitch. Cut the tone to a beep of a few milliseconds and the pitch is less sure. The beep of @fig:wpk-opening holds about ten cycles, and its spectrum spreads by about 40 Hz on each side of 1000 Hz. Only a tone that sounds forever has a single frequency.
 
 Chapter 11 gave every particle a wave with the wavelength $h/p$. A wave of one exact wavelength fills all of space, so a particle with an exact momentum could be found anywhere. An electron that leaves a cathode and lands on a screen is somewhere. Its wave must be a packet, a sum of waves with a spread of wavelengths, and so with a spread of momenta. This chapter asks how large that spread must be.
 
