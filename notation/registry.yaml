@@ -2416,6 +2416,9 @@ symbols:
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the mean life of a particle at rest'
+      # R1 Special Relativity, chapter 6
+      - scope: R1/06-the-twin-paradox
+        meaning: 'the proper time along a world line'
       # F5 chapter 2, numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the unit of time of a Lennard-Jones model, $\sigma\sqrt{m/\varepsilon}$'

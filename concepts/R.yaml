@@ -146,6 +146,7 @@
 - id: proper-time
   term:
     en: proper time
+    vi: thời gian riêng
   home: R1/06-the-twin-paradox
   prerequisites: [lorentz-transformation]
 - id: four-momentum

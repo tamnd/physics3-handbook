@@ -3719,6 +3719,11 @@ entries:
     home: R1
     source: university textbooks
     note: a cause comes before its effect in every frame
+  - en: proper time
+    vi: thời gian riêng
+    home: R1
+    source: university textbooks
+    note: the time read by a clock that follows a world line between two events on it
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
