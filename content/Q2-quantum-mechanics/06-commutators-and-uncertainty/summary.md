@@ -49,6 +49,7 @@ title: Summary
 | $\varphi$ | angle between the two components of a photon | @sec:cmt-robertson |
 | $\gamma$ | factor between the two parts across, at the limit | @sec:cmt-least |
 | $\hat{x}_t$, $\hat{p}_t$ | operators of the place and the momentum at the time $t$ | @sec:cmt-least |
+| $\Delta x_t$ | spread of the place at the time $t$ | @sec:cmt-least |
 | $\hat{A}_t$ | operator of the quantity $A$ at the time $t$ | @sec:cmt-conserved |
 | $\hat{S}_x$, $\hat{S}_y$, $\hat{S}_z$ | components of a spin | @sec:cmt-least |
 | $w$ | width of the spot at half height | @sec:cmt-least |

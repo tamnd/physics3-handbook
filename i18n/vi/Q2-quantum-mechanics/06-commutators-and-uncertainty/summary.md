@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/summary.md
-source_hash: "854e9865"
+source_hash: "8d21de95"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,7 @@ reviewed_by: ""
 | $\varphi$ | góc giữa hai thành phần của một photon | @sec:cmt-robertson |
 | $\gamma$ | thừa số giữa hai phần vuông góc, khi ở giới hạn | @sec:cmt-least |
 | $\hat{x}_t$, $\hat{p}_t$ | toán tử của vị trí và của động lượng tại thời điểm $t$ | @sec:cmt-least |
+| $\Delta x_t$ | độ tản của vị trí tại thời điểm $t$ | @sec:cmt-least |
 | $\hat{A}_t$ | toán tử của đại lượng $A$ tại thời điểm $t$ | @sec:cmt-conserved |
 | $\hat{S}_x$, $\hat{S}_y$, $\hat{S}_z$ | các thành phần của một spin | @sec:cmt-least |
 | $w$ | bề rộng của vệt ở nửa chiều cao | @sec:cmt-least |
