@@ -98,6 +98,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the coefficient of restitution, the speed of separation over the speed of approach, with no unit'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the eccentricity of a conic'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the eccentricity of the orbit'
@@ -261,6 +264,9 @@ symbols:
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the modulus $\sin(\theta_0/2)$'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the strength of a force $-kr^n$, or of a spring'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the wavenumber, $2\pi/\lambda$'
@@ -696,6 +702,9 @@ symbols:
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the distance of the electron from the proton, or the radius of a nucleus'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the distance between the bodies'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the radius of an orbit, or the distance from the nucleus'
@@ -1470,6 +1479,9 @@ symbols:
       # E2 chapter 3, Diodes
       - scope: E2/03-diodes
         meaning: 'the ideality factor of a diode'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the power of the distance in a force $F = -kr^n$'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the refractive index of water'
@@ -1855,6 +1867,9 @@ symbols:
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the half phase across a slit, $\pi a\theta/\lambda$; in Section 7, $\pi(f - f_0)T$'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the inverse distance $1/r$'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: '$\pi D\sin\theta/\lambda$'
@@ -2322,6 +2337,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the total mass of a system, in kg'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the total mass $m_1 + m_2$'
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the mass at the centre of a peak'
@@ -2922,6 +2940,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the semi-latus rectum of a conic, $\ell^2/(\mu\kappa)$'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the order of a method'
@@ -3154,6 +3175,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the apsidal angle, from a near point to the next far point'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the amplitude of a packet as a function of the position'
@@ -4256,6 +4280,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
@@ -4935,6 +4962,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the length of $\boldsymbol{\ell}$, $\mu r^2\dot\phi$'
       # E2 chapter 2, Signals in time and frequency
       - scope: E2/02-signals-in-time-and-frequency
         meaning: 'the length of a circuit or a cable'
@@ -5588,6 +5618,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the strength of a small extra term $-\beta/r^3$ in $U$'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the tilt of the long axis of an ellipse'
@@ -8850,6 +8883,10 @@ symbols:
     macro: '\mathbf{r}'
     meaning: 'the residual, $\mathbf{b} - \mathsf{A}\mathbf{x}$'
     volume: F3
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the place of body 2 seen from body 1'
   - latex: '\mathbf{a}_j'
     macro: '\mathbf{a}_j'
     meaning: 'the column $j$ of a matrix'
@@ -9134,6 +9171,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the masses of the two bodies'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
@@ -9154,6 +9194,9 @@ symbols:
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the masses of the two bodies'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the masses of body 1 and body 2, in kilograms (kg)'
@@ -9300,6 +9343,10 @@ symbols:
     meaning: the parallax of a star
     concept: parallax
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the direction of a near point'
   # A1 chapter 5, section 06 (part D)
   - latex: '\bar{x}'
     macro: '\bar{x}'
@@ -10976,6 +11023,9 @@ symbols:
     meaning: 'the field reflection of the input mirror'
     volume: E3
     local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the near and far apses of a bound orbit'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the inner turning point of the nuclear hill'
@@ -11167,6 +11217,27 @@ symbols:
   - latex: '\mathbf{A}'
     macro: '\mathbf{A}'
     meaning: 'the Runge-Lenz vector'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 5
+  - latex: '\boldsymbol{\ell}'
+    macro: '\boldsymbol{\ell}'
+    meaning: 'the angular momentum of the relative motion'
+    volume: M3
+  - latex: '\omega_r'
+    macro: '\omega_r'
+    meaning: 'the angular frequency of a small swing in $r$ about a circle'
+    volume: M3
+  - latex: '\Delta\varpi'
+    macro: '\Delta\varpi'
+    meaning: 'the turn of the near point in each orbit'
+    volume: M3
+  - latex: 'J_2'
+    macro: 'J_2'
+    meaning: 'the number that measures the flattening of the Earth'
+    volume: M3
+  - latex: 'R_\mathrm{E}'
+    macro: 'R_\mathrm{E}'
+    meaning: 'the equatorial radius of the Earth'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
@@ -11883,6 +11954,10 @@ symbols:
     meaning: 'the outer turning point of the nuclear hill'
     concept: gamow-factor
     volume: Q2
+    local:
+      # M3 Analytical Mechanics, chapter 5
+      - scope: M3/05-central-forces-and-scattering
+        meaning: 'the near and far apses of a bound orbit'
   - latex: 'w(E)'
     macro: 'w(E)'
     meaning: 'the distribution of the energy in a packet'

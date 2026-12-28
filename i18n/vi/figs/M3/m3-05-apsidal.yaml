@@ -1,0 +1,4 @@
+# The labels of figs/M3/m3-05-apsidal.py in Vietnamese.
+'Kepler': 'Kepler'
+'spring': 'lò xo'
+'A graph of the apsidal angle in degrees, from 0 to 360, against the power n from minus 3 to 1.5. A curve falls from high on the left, through 180 degrees at n = minus 2 and 90 degrees at n = 1. Dots for wide orbits lie close to the curve, below it to the right of n = minus 2 and above it to the left, and on it at n = minus 2 and n = 1.': 'Đồ thị góc cận viễn tính bằng độ, từ 0 đến 360, theo lũy thừa n từ âm 3 đến 1,5. Một đường cong đi xuống từ trên cao bên trái, qua 180 độ tại n = âm 2 và 90 độ tại n = 1. Các chấm cho các quỹ đạo rộng nằm sát đường cong, dưới nó ở bên phải n = âm 2 và trên nó ở bên trái, và nằm đúng trên nó tại n = âm 2 và n = 1.'

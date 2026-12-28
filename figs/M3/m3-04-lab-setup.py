@@ -25,7 +25,7 @@ ALT = ("Two sketches. (a) A drill at the top holds a straight shank with a tape 
 @figure("m3-04-lab-setup", size=(FULL, 2.8), panels=2, share=False, alt=ALT)
 def lab_setup(a, b):
     # (a) front view
-    a.polygon([(-1.35, -1.3), (1.35, -1.3), (1.35, 1.2), (-1.35, 1.2)], color="muted", fill=None,
+    a.polygon([(-1.8, -1.3), (1.8, -1.3), (1.8, 1.2), (-1.8, 1.2)], color="muted", fill=None,
               width=style.CTRL)
     a.polygon([(-0.3, 1.45), (0.3, 1.45), (0.3, 2.05), (-0.3, 2.05)], color="ink", fill="light", width=style.CTRL)
     a.polygon([(-0.12, 1.3), (0.12, 1.3), (0.12, 1.45), (-0.12, 1.45)], color="ink", fill="muted",
@@ -42,7 +42,7 @@ def lab_setup(a, b):
     a.text(B, "bead", pos="right", gap=4, color="series1")
     a.text((0.3, 1.75), "drill", pos="right", gap=3)
     a.text((0.18, 1.08), "flag", pos="right", gap=2, color="series2")
-    a.text((-1.35, -1.3), "clear box", pos="above right", gap=3, color="mutedtext")
+    a.text((-1.8, -1.3), "clear box", pos="above right", gap=3, color="mutedtext")
     a.caption = "as the phone sees it"
     # (b) from above
     u = np.array([math.cos(PHI), math.sin(PHI)])
