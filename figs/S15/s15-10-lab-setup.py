@@ -56,7 +56,7 @@ def above(c):
     c.path([(0.0, 0.0), (0.0, 0.55)], color="ink", width=style.AXIS, arrow="->")
     c.label((0.0, 0.55), "y", pos="above")
     axis_mark(c, (0.0, 0.0), 0.05)
-    c.label((0.04, -0.04), "z", pos="below right")
+    c.label((0.0, -0.07), "z", pos="below")
     turn_arrow(c, (0.0, 0.0), 0.92, 100.0, 170.0, color="accent")
     c.label((0.92 * math.cos(math.radians(120)), 0.92 * math.sin(math.radians(120))), r"+\omega_z", pos="above")
 

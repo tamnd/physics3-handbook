@@ -67,7 +67,7 @@ Một học sinh dán điện thoại nằm ngửa ở tâm mặt ghế của m�
 :::
 
 ::: exercise exr:rot-phone-grip (Vì sao phải dán điện thoại?) {level=2 kind=estimation}
-Một học sinh đặt điện thoại lên mâm đĩa của máy hát mà không dán, cách trục một khoảng $d$. Hệ số ma sát nghỉ giữa điện thoại và tấm lót mâm là $\mu_s = 0{,}30$. Để đi đúng trên đường tròn của nó, điện thoại cần gia tốc hướng vào tâm bằng $\omega^2 d$, và Tập S17 cho thấy vì sao. Ma sát chỉ cho được nhiều nhất $\mu_s \const{g}$. (a) Ở 45 rpm, điện thoại có trượt không khi $d = \qty{0.15}{m}$, tức ở mép đĩa hát? (b) Tìm $d$ lớn nhất để điện thoại còn nằm yên ở 45 rpm. (c) Tìm khoảng cách này ở $33\frac13$ rpm, và so sánh với \qty{0.15}{m}. (d) Trục giữa giữ điểm giữa của điện thoại cách trục khoảng \qty{6}{cm}. Tìm gia tốc mà điện thoại cần ở đó khi quay 45 rpm, và cho biết vì sao vẫn phải dán điện thoại.
+Một học sinh muốn đặt điện thoại lên mâm đĩa của máy hát mà không dán. Hệ số ma sát nghỉ trên tấm lót mâm là $\mu_s = 0{,}30$, với điện thoại cũng như với một đồng xu. Một vật cách trục một khoảng $d$ cần gia tốc hướng vào tâm bằng $\omega^2 d$ để đi đúng trên đường tròn của nó. Tập S17 cho thấy vì sao. Ma sát chỉ cho được nhiều nhất $\mu_s \const{g}$. (a) Ở 45 rpm, một đồng xu nằm trên tấm lót mâm ở $d = \qty{0.14}{m}$ có trượt không? (b) Tìm $d$ lớn nhất để đồng xu còn nằm yên ở 45 rpm. (c) Tìm khoảng cách này ở $33\frac13$ rpm, và so sánh với \qty{0.15}{m}, tức mép đĩa hát. (d) Điện thoại quá lớn để nằm gần mép mâm. Trục giữa giữ điểm giữa của điện thoại cách trục khoảng \qty{6}{cm}. Tìm gia tốc mà điện thoại cần ở đó khi quay 45 rpm, và cho biết vì sao vẫn phải dán điện thoại.
 :::
 
 ::: exercise exr:rot-slow-record (Máy hát quay chậm) {level=2 kind=computation}

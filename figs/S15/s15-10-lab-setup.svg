@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.23pt" height="138.96pt" viewBox="0 0 308.23 138.96">
 <!-- figure s15-10-lab-setup from figs/S15/s15-10-lab-setup.py, function lab_setup; fig:rot-lab-setup -->
-<metadata id="m3-figure">{"name": "s15-10-lab-setup", "source": "figs/S15/s15-10-lab-setup.py", "function": "lab_setup", "labels": ["fig:rot-lab-setup"], "sha256": "cfbe98797717202dc35877341c3f68015d9f4a2e53d201dd3172d895222e4b4e", "alt": "Two drawings of a phone taped at the centre of a lazy Susan. (a) The side view: the lazy Susan stands on a hatched table, a thin top disc on a small bearing and a base. The phone lies flat on the top disc. An arrow from the phone points straight up, marked z. A curved arrow goes round this axis, with its near side moving to the right, marked plus omega z. (b) The view from above: a large circle with the phone at its centre. An arrow to the right is marked x, and an arrow up the long side of the phone is marked y. A white circle with a dot at the centre is marked z. A curved arrow outside the circle turns counterclockwise, marked plus omega z, and a short thick mark on the rim is marked tape mark."}</metadata>
+<metadata id="m3-figure">{"name": "s15-10-lab-setup", "source": "figs/S15/s15-10-lab-setup.py", "function": "lab_setup", "labels": ["fig:rot-lab-setup"], "sha256": "656425621c13dae1a7e08103e0570831125b8d718d999b839df552d91d97aca3", "alt": "Two drawings of a phone taped at the centre of a lazy Susan. (a) The side view: the lazy Susan stands on a hatched table, a thin top disc on a small bearing and a base. The phone lies flat on the top disc. An arrow from the phone points straight up, marked z. A curved arrow goes round this axis, with its near side moving to the right, marked plus omega z. (b) The view from above: a large circle with the phone at its centre. An arrow to the right is marked x, and an arrow up the long side of the phone is marked y. A white circle with a dot at the centre is marked z. A curved arrow outside the circle turns counterclockwise, marked plus omega z, and a short thick mark on the rim is marked tape mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -288,7 +288,7 @@
 <use xlink:href="#glyph-1-4" x="241.956" y="21.939"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="249.623" y="64.889"/>
+<use xlink:href="#glyph-1-0" x="242.345" y="67.039"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="214.039" y="9.641"/>

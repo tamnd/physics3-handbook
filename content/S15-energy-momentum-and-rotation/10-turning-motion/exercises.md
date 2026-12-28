@@ -63,7 +63,7 @@ A student tapes a phone face up at the centre of the seat of an empty office cha
 :::
 
 ::: exercise exr:rot-phone-grip (Why tape the phone?) {level=2 kind=estimation}
-A student lays a phone on the platter of a record player without tape, at the distance $d$ from the axis. The coefficient of static friction between the phone and the mat is $\mu_s = 0.30$. To stay on its circle, the phone needs an acceleration toward the centre of $\omega^2 d$, and S17 shows why. Friction can give at most $\mu_s \const{g}$. (a) At 45 rpm, does the phone slide at $d = \qty{0.15}{m}$, the edge of a record? (b) Find the largest $d$ at which it stays at 45 rpm. (c) Find this distance at $33\frac13$ rpm, and compare it with \qty{0.15}{m}. (d) The spindle keeps the middle of the phone about \qty{6}{cm} from the axis. Find the acceleration it needs there at 45 rpm, and say why you tape it all the same.
+A student wants to lay a phone on the platter of a record player without tape. The coefficient of static friction on the mat is $\mu_s = 0.30$, for the phone and for a coin alike. A body at the distance $d$ from the axis needs an acceleration toward the centre of $\omega^2 d$ to stay on its circle. S17 shows why. Friction can give at most $\mu_s \const{g}$. (a) At 45 rpm, does a coin on the mat at $d = \qty{0.14}{m}$ slide? (b) Find the largest $d$ at which the coin stays at 45 rpm. (c) Find this distance at $33\frac13$ rpm, and compare it with \qty{0.15}{m}, the edge of a record. (d) The phone is too big to lie near the rim. The spindle keeps its middle about \qty{6}{cm} from the axis. Find the acceleration it needs there at 45 rpm, and say why you tape it all the same.
 :::
 
 ::: exercise exr:rot-slow-record (A slow record player) {level=2 kind=computation}

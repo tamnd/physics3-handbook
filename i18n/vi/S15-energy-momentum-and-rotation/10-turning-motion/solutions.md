@@ -181,21 +181,21 @@ reviewed_by: ""
 :::
 
 ::: answer exr:rot-phone-grip
-(a) Có: điện thoại cần \qty{3.33}{m/s^2}, lớn hơn \qty{2.94}{m/s^2}. (b) Khoảng \qty{0.13}{m}. (c) Khoảng \qty{0.24}{m}, xa hơn mép đĩa. (d) \qty{1.33}{m/s^2}, nhưng $\mu_s$ không chắc chắn và mâm đĩa bị giật.
+(a) Có: đồng xu cần \qty{3.11}{m/s^2}, lớn hơn \qty{2.94}{m/s^2}. (b) Khoảng \qty{0.13}{m}. (c) Khoảng \qty{0.24}{m}, xa hơn mép đĩa hát ở \qty{0.15}{m}. (d) \qty{1.33}{m/s^2}, nhưng $\mu_s$ không chắc chắn và mâm đĩa bị giật.
 :::
 
 ::: solution exr:rot-phone-grip
-(a) Theo @eq:rot-period, 45 rpm là \qty{4.71}{rad/s}, và $\omega^2 = \qty{22.2}{s^{-2}}$. Ở \qty{0.15}{m}, điện thoại cần $\qty{22.2}{s^{-2}} \times \qty{0.15}{m} = \qty{3.33}{m/s^2}$. Ma sát cho được nhiều nhất $0{,}30 \times \qty{9.81}{m/s^2} = \qty{2.94}{m/s^2}$. Vì vậy điện thoại trượt.
+(a) Theo @eq:rot-period, 45 rpm là \qty{4.71}{rad/s}, và $\omega^2 = \qty{22.2}{s^{-2}}$. Ở \qty{0.14}{m}, đồng xu cần $\qty{22.2}{s^{-2}} \times \qty{0.14}{m} = \qty{3.11}{m/s^2}$. Ma sát cho được nhiều nhất $0{,}30 \times \qty{9.81}{m/s^2} = \qty{2.94}{m/s^2}$. Vì vậy đồng xu trượt.
 
-(b) Điện thoại nằm yên khi $\omega^2 d \le \mu_s \const{g}$. Vậy $d \le \qty{2.94}{m/s^2}/\qty{22.2}{s^{-2}} = \qty{0.13}{m}$.
+(b) Đồng xu nằm yên khi $\omega^2 d \le \mu_s \const{g}$. Vậy $d \le \qty{2.94}{m/s^2}/\qty{22.2}{s^{-2}} = \qty{0.13}{m}$.
 
-(c) Ở $33\frac13$ rpm, $\omega = \qty{3.49}{rad/s}$ và $\omega^2 = \qty{12.2}{s^{-2}}$. Khi đó $d \le \qty{2.94}{m/s^2}/\qty{12.2}{s^{-2}} = \qty{0.24}{m}$. Giá trị này lớn hơn \qty{0.15}{m}, nên điện thoại nằm yên ở bất kì chỗ nào trên mâm đĩa.
+(c) Ở $33\frac13$ rpm, $\omega = \qty{3.49}{rad/s}$ và $\omega^2 = \qty{12.2}{s^{-2}}$. Khi đó $d \le \qty{2.94}{m/s^2}/\qty{12.2}{s^{-2}} = \qty{0.24}{m}$. Giá trị này lớn hơn \qty{0.15}{m}, nên đồng xu nằm yên ở bất kì chỗ nào trên đĩa hát.
 
 (d) Ở \qty{0.06}{m}, điện thoại cần $\qty{22.2}{s^{-2}} \times \qty{0.06}{m} = \qty{1.33}{m/s^2}$, nhỏ hơn nhiều so với \qty{2.94}{m/s^2}. Dù vậy vẫn phải dán điện thoại. Giá trị của $\mu_s$ không chắc chắn, vì bụi hay một ốp lưng trơn có thể làm nó nhỏ đi. Mâm đĩa cũng bị giật khi khởi động. Điện thoại bị trượt sẽ cho số đọc sai.
 :::
 
 ::: answer exr:rot-slow-record
-(a) 43,9 rpm. (b) 2,4 phần trăm. (c) \qty{27.3}{s} và \qty{26.7}{s}. Có, chênh lệch \qty{0.6}{s} lớn hơn sai số khoảng \qty{0.2}{s}.
+(a) 43,9 rpm. (b) 2,4 phần trăm. (c) \qty{27.32}{s} và \qty{26.67}{s}. Có, chênh lệch \qty{0.65}{s} lớn gấp khoảng ba lần sai số khoảng \qty{0.2}{s}.
 :::
 
 ::: solution exr:rot-slow-record
@@ -203,11 +203,11 @@ reviewed_by: ""
 
 (b) Máy hát chậm đi $(45 - 43{,}9)/45$, tức 2,4 phần trăm.
 
-(c) Hai mươi vòng là $2\pi \times 20$ rad. Ở \qty{4.60}{rad/s}, chúng mất $2\pi \times 20/\qty{4.60}{rad/s} = \qty{27.3}{s}$. Ở 45 rpm, chúng mất $20 \times \qty{60}{s}/45 = \qty{26.7}{s}$. Chênh lệch là \qty{0.6}{s}. Bấm đồng hồ muộn lúc đầu và sớm lúc cuối, mỗi lần khoảng \qty{0.1}{s}, làm khoảng thời gian sai khoảng \qty{0.2}{s}. Chênh lệch lớn gấp ba lần sai số này, nên đồng hồ bấm giờ cho thấy được nó.
+(c) Hai mươi vòng là $2\pi \times 20$ rad. Ở \qty{4.60}{rad/s}, chúng mất $2\pi \times 20/\qty{4.60}{rad/s} = \qty{27.32}{s}$. Ở 45 rpm, chúng mất $20 \times \qty{60}{s}/45 = \qty{26.67}{s}$. Chênh lệch là \qty{0.65}{s}. Bấm đồng hồ muộn lúc đầu và sớm lúc cuối, mỗi lần khoảng \qty{0.1}{s}, làm khoảng thời gian sai khoảng \qty{0.2}{s}. Chênh lệch lớn gấp khoảng ba lần sai số này, nên đồng hồ bấm giờ cho thấy được nó.
 :::
 
 ::: answer exr:rot-offset
-(a) Mọi số đọc đều tăng thêm cùng một lượng, nên độ dốc giữ nguyên. (b) Muộn hơn \qty{0.25}{s}, tại \qty{21.25}{s}. (c) 7,19 vòng, nhiều quá khoảng 2,5 phần trăm. (d) Chúng nằm ngang ở \qty{0.05}{rad/s}, không phải ở không.
+(a) Mọi số đọc đều tăng thêm cùng một lượng, nên độ dốc giữ nguyên. (b) Muộn hơn \qty{0.25}{s}, tại \qty{21.25}{s}. (c) 7,19 vòng, nhiều quá khoảng 2,4 phần trăm. (d) Chúng nằm ngang ở \qty{0.05}{rad/s}, không phải ở không.
 :::
 
 ::: hint exr:rot-offset
@@ -219,7 +219,7 @@ Viết mỗi số đọc thô bằng số đọc thật cộng \qty{0.05}{rad/s}
 
 (b) Đường thẳng mới bắt đầu ở \qty{4.25}{rad/s}. Nó về tới không tại $t = \qty{4.25}{rad/s}/\qty{0.200}{rad/s^2} = \qty{21.25}{s}$. Đường thẳng thật về tới không tại \qty{21.0}{s}. Chênh lệch là $\qty{0.05}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.25}{s}$, bằng độ lệch chia cho độ lớn của $\alpha$.
 
-(c) Theo @eq:rot-theta-mean, góc quay mới là $\frac{1}{2} \times \qty{4.25}{rad/s} \times \qty{21.25}{s} = \qty{45.2}{rad}$, tức 7,19 vòng. Góc thật là \qty{44.1}{rad}, tức 7,02 vòng. Độ lệch làm góc tăng thêm khoảng 2,5 phần trăm.
+(c) Theo @eq:rot-theta-mean, góc quay mới là $\frac{1}{2} \times \qty{4.25}{rad/s} \times \qty{21.25}{s} = \qty{45.2}{rad}$, tức 7,19 vòng. Góc thật là \qty{44.1}{rad}, tức 7,02 vòng. Độ lệch làm góc tăng thêm khoảng 2,4 phần trăm.
 
 (d) Sau thời điểm dừng thật, các số đọc thô giữ ở \qty{0.05}{rad/s}. Đồ thị nằm ngang phía trên không và không bao giờ về tới không. Đoạn nằm ngang này cho thấy độ lệch, và nó cho một cách thứ hai để tìm độ lệch.
 :::

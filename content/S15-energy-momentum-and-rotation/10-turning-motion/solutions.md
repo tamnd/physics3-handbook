@@ -61,7 +61,7 @@ title: Solutions
 :::
 
 ::: answer exr:rot-measuring-wheel
-(a) \qty{0.999}{m}; (b) $\Delta\theta = \qty{-75.5}{rad}$, which is 12.0 turns clockwise; (c) The counter reads \qty{51.3}{m}, about \qty{1.3}{m} or 2.6 % too long.
+(a) \qty{0.999}{m}; (b) $\Delta\theta = \qty{-75.5}{rad}$, which is 12.0 turns clockwise; (c) The counter reads \qty{51.3}{m}, about \qty{1.3}{m} or 2.6 per cent too long.
 :::
 
 ::: solution exr:rot-measuring-wheel
@@ -69,11 +69,11 @@ title: Solutions
 
 (b) Seen from the side of the figure, the wheel rolls to the right while its bottom stays on the floor. So its top moves to the right, and the wheel turns clockwise. As it rolls \qty{12.0}{m}, the tyre lays an arc of \qty{12.0}{m} on the floor. By @eq:rot-radian, the size of the angle is $\qty{12.0}{m}/\qty{0.159}{m} = \qty{75.5}{rad}$. The turn is clockwise, so $\Delta\theta = \qty{-75.5}{rad}$, which is $75.5/2\pi = 12.0$ turns.
 
-(c) The worn wheel rolls only $2\pi \times \qty{0.155}{m} = \qty{0.974}{m}$ in each turn, so over the true \qty{50.0}{m} it turns more often. The counter adds \qty{0.999}{m} for each turn, so it reads $\qty{50.0}{m} \times \qty{0.159}{m}/\qty{0.155}{m} = \qty{51.3}{m}$, after 51.3 turns. The reading is about \qty{1.3}{m} too long, by the factor $0.159/0.155 = 1.026$, or 2.6 %. A worn wheel always reads too long, by the same part of each length.
+(c) The worn wheel rolls only $2\pi \times \qty{0.155}{m} = \qty{0.974}{m}$ in each turn, so over the true \qty{50.0}{m} it turns more often. The counter adds \qty{0.999}{m} for each turn, so it reads $\qty{50.0}{m} \times \qty{0.159}{m}/\qty{0.155}{m} = \qty{51.3}{m}$, after 51.3 turns. The reading is about \qty{1.3}{m} too long, by the factor $0.159/0.155 = 1.026$, or 2.6 per cent. A worn wheel always reads too long, by the same part of each length.
 :::
 
 ::: answer exr:rot-drum
-(a) $f = \qty{23.3}{Hz}$, $T = \qty{0.0429}{s}$ and $\omega = \qty{-147}{rad/s}$; (b) \qty{36.7}{m/s}, or \qty{132}{km/h}; (c) \qty{1.31}{m/s}, 28 times slower than in (b).
+(a) $f = \qty{23.3}{Hz}$, $T = \qty{0.0429}{s}$ and $\omega = \qty{-147}{rad/s}$; (b) \qty{36.7}{m/s}, or \qty{132}{km/h}; (c) \qty{1.31}{m/s}, 1/28 of the speed in (b).
 :::
 
 ::: solution exr:rot-drum
@@ -81,7 +81,7 @@ title: Solutions
 
 (b) By @eq:rot-speed, the wall moves at $\qty{146.61}{rad/s} \times \qty{0.250}{m} = \qty{36.7}{m/s}$. Times 3.6, this is \qty{132}{km/h}, the speed of a car on a fast road. The speed of a point needs no sign: it is the same for either sense of the turn.
 
-(c) At 50 rpm, $\omega = 2\pi \times 50/\qty{60}{s} = \qty{5.24}{rad/s}$, and the wall moves at $\qty{5.24}{rad/s} \times \qty{0.250}{m} = \qty{1.31}{m/s}$. The speed is in proportion to the rate, so the wall moves $1400/50 = 28$ times slower than in (b).
+(c) At 50 rpm, $\omega = 2\pi \times 50/\qty{60}{s} = \qty{5.24}{rad/s}$, and the wall moves at $\qty{5.24}{rad/s} \times \qty{0.250}{m} = \qty{1.31}{m/s}$. The speed is in proportion to the rate, so the wall moves at $50/1400 = 1/28$ of the speed in (b).
 :::
 
 ::: answer exr:rot-earth-orbit
@@ -95,7 +95,7 @@ Estimate: the orbit is about $2\pi \times \qty{1.5e11}{m} \approx \qty{9e11}{m}$
 
 (b) By @eq:rot-speed, $v = \qty{1.991e-7}{rad/s} \times \qty{1.50e11}{m} = \qty{2.99e4}{m/s}$, about \qty{30}{km/s}, as the estimate gave.
 
-(c) The ratio is $\qty{2.99e4}{m/s} / \qty{465}{m/s} = 64$. The angular velocity of the orbit is 366 times smaller than that of the spin, but its radius is far larger.
+(c) The ratio is $\qty{2.99e4}{m/s} / \qty{465}{m/s} = 64$. The angular velocity of the orbit is 1/366 of that of the spin, but its radius is far larger.
 
 (d) In one day the line turns through $2\pi/365.25 = \qty{0.0172}{rad}$, which is \qty{0.99}{°}, about one degree. The Earth spins at \qty{7.292e-5}{rad/s}, so it needs $\qty{0.0172}{rad}/\qty{7.292e-5}{rad/s} = \qty{236}{s}$ to turn through this angle. After one spin, the Sun is not yet back in the same place in the sky, so the Earth must spin about 4 min more. This is why the sidereal day of \qty{86164}{s} in @ex:rot-equator is shorter than the solar day of \qty{86400}{s}.
 :::
@@ -177,21 +177,21 @@ At half the time, the angular velocity is $\omega_0/2$, so use @eq:rot-theta-mea
 :::
 
 ::: answer exr:rot-phone-grip
-(a) Yes: it needs \qty{3.33}{m/s^2}, more than \qty{2.94}{m/s^2}. (b) About \qty{0.13}{m}. (c) About \qty{0.24}{m}, beyond the edge. (d) \qty{1.33}{m/s^2}, but $\mu_s$ is not sure and the platter jerks.
+(a) Yes: it needs \qty{3.11}{m/s^2}, more than \qty{2.94}{m/s^2}. (b) About \qty{0.13}{m}. (c) About \qty{0.24}{m}, beyond the edge of a record at \qty{0.15}{m}. (d) \qty{1.33}{m/s^2}, but $\mu_s$ is not sure and the platter jerks.
 :::
 
 ::: solution exr:rot-phone-grip
-(a) By @eq:rot-period, 45 rpm is \qty{4.71}{rad/s}, and $\omega^2 = \qty{22.2}{s^{-2}}$. At \qty{0.15}{m} the phone needs $\qty{22.2}{s^{-2}} \times \qty{0.15}{m} = \qty{3.33}{m/s^2}$. Friction gives at most $0.30 \times \qty{9.81}{m/s^2} = \qty{2.94}{m/s^2}$. So the phone slides.
+(a) By @eq:rot-period, 45 rpm is \qty{4.71}{rad/s}, and $\omega^2 = \qty{22.2}{s^{-2}}$. At \qty{0.14}{m} the coin needs $\qty{22.2}{s^{-2}} \times \qty{0.14}{m} = \qty{3.11}{m/s^2}$. Friction gives at most $0.30 \times \qty{9.81}{m/s^2} = \qty{2.94}{m/s^2}$. So the coin slides.
 
-(b) The phone stays while $\omega^2 d \le \mu_s \const{g}$. So $d \le \qty{2.94}{m/s^2}/\qty{22.2}{s^{-2}} = \qty{0.13}{m}$.
+(b) The coin stays while $\omega^2 d \le \mu_s \const{g}$. So $d \le \qty{2.94}{m/s^2}/\qty{22.2}{s^{-2}} = \qty{0.13}{m}$.
 
-(c) At $33\frac13$ rpm, $\omega = \qty{3.49}{rad/s}$ and $\omega^2 = \qty{12.2}{s^{-2}}$. Then $d \le \qty{2.94}{m/s^2}/\qty{12.2}{s^{-2}} = \qty{0.24}{m}$. This is more than \qty{0.15}{m}, so the phone holds anywhere on the platter.
+(c) At $33\frac13$ rpm, $\omega = \qty{3.49}{rad/s}$ and $\omega^2 = \qty{12.2}{s^{-2}}$. Then $d \le \qty{2.94}{m/s^2}/\qty{12.2}{s^{-2}} = \qty{0.24}{m}$. This is more than \qty{0.15}{m}, so the coin holds anywhere on a record.
 
 (d) At \qty{0.06}{m}, the phone needs $\qty{22.2}{s^{-2}} \times \qty{0.06}{m} = \qty{1.33}{m/s^2}$, well below \qty{2.94}{m/s^2}. Tape it all the same. The value of $\mu_s$ is not sure, since dust or a smooth case can make it smaller, and the platter jerks as it starts. A phone that slides gives wrong readings.
 :::
 
 ::: answer exr:rot-slow-record
-(a) 43.9 rpm. (b) 2.4 per cent. (c) \qty{27.3}{s} and \qty{26.7}{s}. Yes, the difference of \qty{0.6}{s} is larger than the error of about \qty{0.2}{s}.
+(a) 43.9 rpm. (b) 2.4 per cent. (c) \qty{27.32}{s} and \qty{26.67}{s}. Yes, the difference of \qty{0.65}{s} is about three times as large as the error of about \qty{0.2}{s}.
 :::
 
 ::: solution exr:rot-slow-record
@@ -199,11 +199,11 @@ At half the time, the angular velocity is $\omega_0/2$, so use @eq:rot-theta-mea
 
 (b) The player is slow by $(45 - 43.9)/45$, which is 2.4 per cent.
 
-(c) Twenty turns are $2\pi \times 20$ rad. At \qty{4.60}{rad/s} they take $2\pi \times 20/\qty{4.60}{rad/s} = \qty{27.3}{s}$. At 45 rpm they take $20 \times \qty{60}{s}/45 = \qty{26.7}{s}$. The difference is \qty{0.6}{s}. A late start and an early stop of about \qty{0.1}{s} each make the interval wrong by about \qty{0.2}{s}. The difference is three times larger, so the stopwatch shows it.
+(c) Twenty turns are $2\pi \times 20$ rad. At \qty{4.60}{rad/s} they take $2\pi \times 20/\qty{4.60}{rad/s} = \qty{27.32}{s}$. At 45 rpm they take $20 \times \qty{60}{s}/45 = \qty{26.67}{s}$. The difference is \qty{0.65}{s}. A late start and an early stop of about \qty{0.1}{s} each make the interval wrong by about \qty{0.2}{s}. The difference is about three times as large as this error, so the stopwatch shows it.
 :::
 
 ::: answer exr:rot-offset
-(a) Every reading rises by the same amount, so the slope stays. (b) \qty{0.25}{s} later, at \qty{21.25}{s}. (c) 7.19 turns, about 2.5 per cent too many. (d) They level out at \qty{0.05}{rad/s}, not at zero.
+(a) Every reading rises by the same amount, so the slope stays. (b) \qty{0.25}{s} later, at \qty{21.25}{s}. (c) 7.19 turns, about 2.4 per cent too many. (d) They level out at \qty{0.05}{rad/s}, not at zero.
 :::
 
 ::: hint exr:rot-offset
@@ -215,7 +215,7 @@ Write each raw reading as the true reading plus \qty{0.05}{rad/s}, and put this 
 
 (b) The new line starts at \qty{4.25}{rad/s}. It reaches zero at $t = \qty{4.25}{rad/s}/\qty{0.200}{rad/s^2} = \qty{21.25}{s}$. The true line reaches zero at \qty{21.0}{s}. The difference is $\qty{0.05}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.25}{s}$, the offset divided by the size of $\alpha$.
 
-(c) By @eq:rot-theta-mean, the new angle is $\frac{1}{2} \times \qty{4.25}{rad/s} \times \qty{21.25}{s} = \qty{45.2}{rad}$, or 7.19 turns. The true angle is \qty{44.1}{rad}, or 7.02 turns. The offset adds about 2.5 per cent.
+(c) By @eq:rot-theta-mean, the new angle is $\frac{1}{2} \times \qty{4.25}{rad/s} \times \qty{21.25}{s} = \qty{45.2}{rad}$, or 7.19 turns. The true angle is \qty{44.1}{rad}, or 7.02 turns. The offset adds about 2.4 per cent.
 
 (d) After the true stop, the raw readings stay at \qty{0.05}{rad/s}. The graph levels out above zero and never reaches it. This flat part shows the offset, and it gives a second way to find it.
 :::
