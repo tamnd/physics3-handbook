@@ -64,7 +64,7 @@ def lab_setup(c):
     ph.resistor(c, (xd, 1.35), (xd, 0.97), r"10\ \mathrm{k}\Omega", size=0.35, side=-1)
     ph.wire(c, [(xd, 0.97), (xd, 0.85)])
     ph.junction(c, (xd, yn))
-    ph.resistor(c, (xd, 0.85), (xd, 0.4), r"10\ \mathrm{k}\Omega", size=0.35, side=-1)
+    ph.resistor(c, (xd, 0.85), (xd, 0.4), r"10\ \mathrm{k}\Omega", size=0.35, side=1)
     ground(c, (xd, 0.4))
     ph.wire(c, [(xd, yn), (0.55, yn), (0.55, 0.78)])
     ph.capacitor(c, (0.55, 0.78), (0.55, 0.52), r"100\ \mathrm{nF}", side=-1)
