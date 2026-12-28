@@ -2283,7 +2283,7 @@
 - id: characteristic-impedance
   term:
     en: characteristic impedance
-    vi: trở kháng đặc trưng
+    vi: tổng trở đặc trưng
   home: E4/07-waveguides
   prerequisites: [transmission-line, impedance]
 - id: lorenz-gauge
