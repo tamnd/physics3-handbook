@@ -79,7 +79,7 @@ def beetle(a, b):
     a.arc((0, -RC), RC, A0, A1, color="ink", width=style.CTRL)
     a.arc((0, -RC), radii[-1], A0, A1, color="ink", width=style.CONSTR)
     a.text(at(0.5 * (r + rb), 90.0), "body", pos="center", color="white")
-    a.text(at(RC, 102.0) + (0.0, 0.12), "air", pos="above left", gap=2)
+    a.text((-1.05, 0.05), "air", pos="above", gap=2)
     # two leaders to the outer pair of layers
     for k, txt, dy in ((0, r"n = 1.7", 0.32), (1, r"n = 1.5", -0.05)):
         p = at(0.5 * (radii[k] + radii[k + 1]), A0 + 3.0)
