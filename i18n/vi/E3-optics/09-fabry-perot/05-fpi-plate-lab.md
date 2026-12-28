@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: các vân tròn của bản thủy tinh"
 source: content/E3-optics/09-fabry-perot/05-fpi-plate-lab.md
-source_hash: "c4c13743"
+source_hash: "970e5cdc"
 translator: agent
 reviewed_by: ""
 ---

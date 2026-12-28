@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/09-fabry-perot/solutions.md
-source_hash: "1e107658"
+source_hash: "2c67aeed"
 translator: agent
 reviewed_by: ""
 ---
@@ -250,7 +250,7 @@ sau khi nhân cả tử và mẫu với $n_\mathrm{g}$. Đây là @eq:ifr-coatin
 ::: solution exr:fpi-photon-lifetime
 (a) Một vòng đi về mất $2L/c = \qty{3.336}{ns}$. Độ hao hụt là $1 - 0{,}98 \times 0{,}95 = 0{,}069$. Vậy $\tau = \qty{3.336}{ns}/0{,}069 = \qty{48.3}{ns}$.
 
-(b) @eq:fpi-width-time cho $\delta\nu = 1/(2\pi \times \qty{48.3e-9}{s}) = \qty{3.29}{MHz}$. Khoảng phổ tự do là $c/(2L) = \qty{299.8}{MHz}$. Độ mịn là $299{,}8/3{,}29 = 91$.
+(b) @eq:fpi-width-time cho $\delta\nu = 1/(2\pi\tau) = 0{,}069/(2\pi \times \qty{3.336}{ns}) = \qty{3.29}{MHz}$. Khoảng phổ tự do là $c/(2L) = \qty{299.8}{MHz}$. Độ mịn là $299{,}8/3{,}29 = 91$.
 
 (c) $R = \sqrt{0{,}931} = 0{,}9649$, nên $\mathcal{F} = \pi \times 0{,}9823/0{,}0351 = 88$. Phép suy ra @eq:fpi-storage đã dùng $\ln(R_1R_2) \approx -(1 - R_1R_2)$, chỉ đúng khi độ hao hụt nhỏ. Ở đây $-\ln 0{,}931 = 0{,}0715$, lớn hơn 0,069 khoảng 3,5 phần trăm. Với giá trị này, $\tau = \qty{46.7}{ns}$, và độ mịn ra 88, khớp với @eq:fpi-finesse.
 :::
@@ -279,9 +279,9 @@ $$ \tau = \frac{2L}{c\,(1 - R^2 + 2\alpha L)} , \qquad \frac{1}{\tau} = \frac{c\
 
 (b) $\delta\nu = \qty{9.11}{MHz}/500 = \qty{18.2}{kHz}$.
 
-(c) @eq:fpi-width-time cho $\tau = 1/(2\pi \times \qty{18\,200}{Hz}) = \qty{8.73}{\micro s}$. Một vòng đi về mất $\qty{32.9}{m}/c = \qty{0.110}{\micro s}$, nên ánh sáng tồn tại được $8{,}73/0{,}110 = 80$ vòng đi về.
+(c) @eq:fpi-width-time với $\delta\nu = \Delta\nu_\mathrm{FSR}/\mathcal{F}$ cho $\tau = 500/(2\pi \times \qty{9.112}{MHz}) = \qty{8.73}{\micro s}$. Một vòng đi về mất $\qty{32.9}{m}/c = \qty{0.1097}{\micro s}$, nên ánh sáng tồn tại được $8{,}73/0{,}1097 = 79{,}6$ vòng đi về, khoảng 80.
 
-(d) Ánh sáng tồn tại được $1/(\text{độ hao hụt})$ vòng đi về, nên độ hao hụt là $1/80 = 0{,}0126$. Giá trị $2\pi/500 = 0{,}0126$ cũng vậy, đúng như @eq:fpi-finesse-loss nói cho mọi độ hao hụt nhỏ trong một vòng đi về.
+(d) Ánh sáng tồn tại được $1/(\text{độ hao hụt})$ vòng đi về, nên độ hao hụt là $1/79{,}6 = 0{,}0126$. Giá trị $2\pi/500 = 0{,}0126$ cũng vậy, đúng như @eq:fpi-finesse-loss nói cho mọi độ hao hụt nhỏ trong một vòng đi về.
 
 (e) Ngoài đỉnh, các sóng bên trong không cộng cùng pha, và ít ánh sáng tích lũy được. Khi đó ánh sáng mà gương vào phản xạ không bị triệt tiêu, nên gần như toàn bộ quay trở lại. Chỉ ánh sáng trong khoảng \qty{18}{kHz} quanh một đỉnh mới đi qua. Chùm tia có hình dạng khác có các đỉnh ở tần số khác. Vậy hốc cũng chỉ cho đi qua một hình dạng chùm tia, và vì thế có tên là hốc lọc mode.
 :::

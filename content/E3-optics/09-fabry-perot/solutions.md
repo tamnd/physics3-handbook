@@ -246,7 +246,7 @@ In (c), the angle in the formula is the angle of the light in air, measured from
 ::: solution exr:fpi-photon-lifetime
 (a) A round trip takes $2L/c = \qty{3.336}{ns}$. The loss is $1 - 0.98 \times 0.95 = 0.069$. So $\tau = \qty{3.336}{ns}/0.069 = \qty{48.3}{ns}$.
 
-(b) @eq:fpi-width-time gives $\delta\nu = 1/(2\pi \times \qty{48.3e-9}{s}) = \qty{3.29}{MHz}$. The free spectral range is $c/(2L) = \qty{299.8}{MHz}$. The finesse is $299.8/3.29 = 91$.
+(b) @eq:fpi-width-time gives $\delta\nu = 1/(2\pi\tau) = 0.069/(2\pi \times \qty{3.336}{ns}) = \qty{3.29}{MHz}$. The free spectral range is $c/(2L) = \qty{299.8}{MHz}$. The finesse is $299.8/3.29 = 91$.
 
 (c) $R = \sqrt{0.931} = 0.9649$, so $\mathcal{F} = \pi \times 0.9823/0.0351 = 88$. The derivation of @eq:fpi-storage used $\ln(R_1R_2) \approx -(1 - R_1R_2)$, which holds only for a small loss. Here $-\ln 0.931 = 0.0715$, about 3.5 percent more than 0.069. With this value $\tau = \qty{46.7}{ns}$, and the finesse comes out as 88, in agreement with @eq:fpi-finesse.
 :::
@@ -275,9 +275,9 @@ $$ \tau = \frac{2L}{c\,(1 - R^2 + 2\alpha L)} , \qquad \frac{1}{\tau} = \frac{c\
 
 (b) $\delta\nu = \qty{9.11}{MHz}/500 = \qty{18.2}{kHz}$.
 
-(c) @eq:fpi-width-time gives $\tau = 1/(2\pi \times \qty{18\,200}{Hz}) = \qty{8.73}{\micro s}$. A round trip takes $\qty{32.9}{m}/c = \qty{0.110}{\micro s}$, so the light survives $8.73/0.110 = 80$ round trips.
+(c) @eq:fpi-width-time with $\delta\nu = \Delta\nu_\mathrm{FSR}/\mathcal{F}$ gives $\tau = 500/(2\pi \times \qty{9.112}{MHz}) = \qty{8.73}{\micro s}$. A round trip takes $\qty{32.9}{m}/c = \qty{0.1097}{\micro s}$, so the light survives $8.73/0.1097 = 79.6$ round trips, about 80.
 
-(d) The light survives $1/(\text{loss})$ round trips, so the loss is $1/80 = 0.0126$. The value $2\pi/500 = 0.0126$ is the same, as @eq:fpi-finesse-loss says for any small loss in one round trip.
+(d) The light survives $1/(\text{loss})$ round trips, so the loss is $1/79.6 = 0.0126$. The value $2\pi/500 = 0.0126$ is the same, as @eq:fpi-finesse-loss says for any small loss in one round trip.
 
 (e) Off a peak, the waves inside do not add in step, and little light builds up. Then the light that the input mirror reflects is not cancelled, so almost all of it goes back. Only light within about \qty{18}{kHz} of a peak passes. A beam of another shape has its peaks at other frequencies. So the cavity also passes only one shape of beam, which gives it its name.
 :::

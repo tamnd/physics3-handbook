@@ -60,7 +60,7 @@ The laser is a red pointer of class 2, below 1 mW. Never look into the beam, int
 
 The radii grow more slowly as $p$ grows, but their squares grow by nearly equal steps of about \qty{1000}{mm^2}. A straight line fitted to the eight points has the slope $S = \qty{986}{mm^2}$, with an error of \qty{11}{mm^2} (@fig:fpi-lab-rings (b)). The caliper gave $d = \qty{4.00}{mm}$, so @eq:fpi-plate-index gives
 $$ n = \frac{\qty{986e-6}{m^2} \times \qty{4.00e-3}{m}}{(\qty{2.00}{m})^2 \times \qty{650e-9}{m}} = 1.52 , $$
-the index of common soda-lime glass. The line meets $p = 1$ at \qty{413}{mm^2}, so the excess is $q = 413/986 = 0.42$. This differs from the 0.37 put into the simulation, since a small error in the slope moves the line a lot at $p = 1$.
+the index of common soda-lime glass. The line meets $p = 1$ at \qty{413}{mm^2}, so the excess is $q = 413/986 = 0.42$. This differs from the 0.37 put into the simulation, since a small error in the slope moves the line far at $p = 1$.
 
 ::: figure fig:fpi-lab-rings {fig=e3-09-lab-rings width=1}
 The rings of the glass plate, from the simulated readings of @tbl:fpi-lab-rings, not a measurement. (a) The dark rings on the card, computed from the model with the same numbers. (b) The square of the radius against the ring number $p$, with the fitted line of slope \qty{986}{mm^2}.
