@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ánh sáng trong nước chảy"
 source: content/R1-special-relativity/04-the-lorentz-transformation/06-lrt-fizeau-lab.md
-source_hash: "8cebaf8c"
+source_hash: "b48b29c8"
 translator: agent
 reviewed_by: ""
 ---
