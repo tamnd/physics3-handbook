@@ -9,7 +9,7 @@ from phb.figlib import FULL, figure, style
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _q2_07b import lobes, theta  # noqa: E402
 
-TOP = (theta(0, 0, 0) + theta(1, 0, 0)) ** 2 / 2
+TOP = (theta(0, 0, 0) + theta(2, 0, 0)) ** 2 / 2
 ALT = ("Four shapes around a centre with the axis z. a: a large lobe that points up, with a tiny one below. b: the same upside down. c: "
        "two equal lobes up and down with a narrow waist. d: a broad shape that is longer to the sides than along the axis, and "
        "equal above and below.")

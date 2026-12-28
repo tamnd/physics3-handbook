@@ -23,10 +23,10 @@ ALT = ("Picture a: the density against theta from 0 to 180 degrees. It starts at
 
 @figure("q2-07-shapes", size=(FULL, 2.2), panels=3, share=False, alt=ALT)
 def shapes(a, b, c):
-    a.view(-0.75, 4.2, -0.75, 4.0)
+    a.view(-0.75, 4.75, -0.75, 4.0)
     g = ph.Frame(a, (0, 180), (0, 0.4), box=(0, 0, 3.6, 3.2))
     g.axes("", "", "", "", xticks=[0, 90, 180], yticks=[0, 0.2, 0.4], over=(0.25, 0.25))
-    a.label((3.85, 0), r"\theta\ ({}^\circ)", pos="above", size="footnotesize", gap=3)
+    a.label((3.85, 0), r"\theta\ ({}^\circ)", pos="right", size="footnotesize", gap=3)
     a.label((0, 3.45), "|Y|^2", pos="right", size="footnotesize", gap=4)
     a.segment(g(0, EVEN), g(180, EVEN), color="ink", width=style.VECTOR, dash="dashed")
     g.curve(lambda t: theta(2, 0, t) ** 2)

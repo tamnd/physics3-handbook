@@ -22,7 +22,7 @@ def well(c):
     for e in range(0, 13, 2):
         c.tick((0, k * e), (1, 0))
         c.label((0, k * e), str(e), pos="left", size="footnotesize", gap=3, tick=True)
-        c.segment((0, k * e), (10.6, k * e), color="light", width=style.GRID, layer=0)
+        c.segment((0, k * e), (12.0, k * e), color="light", width=style.GRID, layer=0)
     x = 0.35
     for l in range(7):
         w = (2 * l + 1) * (d + g) - g
@@ -35,6 +35,6 @@ def well(c):
                 u = mid - w / 2 + i * (d + g)
                 c.segment((u, k * e), (u + d, k * e), color="accent", width=style.CURVE)
             c.label((mid, k * e), r"\mathrm{" + name + "}", pos="above", size="footnotesize", gap=2)
-        c.label((mid, 0), r"\mathrm{" + LETTERS[l] + "}", pos="below", size="footnotesize", gap=3)
+        c.label((mid, 0), r"\vphantom{\mathrm{fp}}\mathrm{" + LETTERS[l] + "}", pos="below", size="footnotesize", gap=3)
         c.label((mid, -0.42), (f"l = {l}" if l == 0 else str(l)), pos="below", size="footnotesize", gap=3)
         x += room + 0.42

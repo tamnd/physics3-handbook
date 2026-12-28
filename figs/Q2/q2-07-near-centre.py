@@ -34,7 +34,7 @@ def centre(c):
     g.axes("r/R", "u/r", "", "", xticks=[0, 0.5, 1], yticks=[0, 1], over=(0.3, 0.35))
     for l, (col, dash) in enumerate(LOOK):
         c.path([g(*q) for q in DATA[l]], color=col, width=style.CURVE, dash=dash)
-    for l, y, pos in ((0, 0.93, "above right"), (1, 0.5, "above left"), (2, 0.34, "above left"), (3, 0.12, "below right")):
+    for l, y, pos in ((0, 0.9, "below left"), (1, 0.5, "above left"), (2, 0.34, "above left"), (3, 0.12, "below right")):
         side = DATA[l] if l == 0 else [q for q in DATA[l] if q[0] < PEAK[l]]
         x, y = min(side, key=lambda q: abs(q[1] - y))
         c.label(g(x, y), f"l = {l}" if l == 0 else str(l), pos=pos, size="footnotesize", gap=2)

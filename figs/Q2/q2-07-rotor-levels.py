@@ -22,8 +22,8 @@ ALT = ("Picture a: six levels at 0, 0.48, 1.43, 2.86, 4.77 and 7.15 millielectro
 
 @figure("q2-07-rotor-levels", size=(FULL, 2.9), panels=2, share=False, alt=ALT)
 def rotor(a, b):
-    a.view(-1.1, 4.6, -0.7, 5.1)
-    b.view(-0.3, 5.4, -0.7, 5.1)
+    a.view(-1.1, 4.6, -0.85, 5.1)
+    b.view(-0.3, 5.4, -0.85, 5.1)
     k = 4.3 / 7.5
     a.arrow((0, 0), (0, 4.6), color="ink", width=style.AXIS)
     a.label((0, 4.6), r"E\ (\mathrm{meV})", pos="above right", size="footnotesize", gap=2)
@@ -40,7 +40,7 @@ def rotor(a, b):
             a.arrow((x, y), (x, k * B * l * (l - 1)), color="accent", width=style.VECTOR)
     x0, w = 0.1, 4.7 / 600
     b.arrow((x0, 0), (x0 + 5.1, 0), color="ink", width=style.AXIS)
-    b.label((x0 + 5.1, 0), r"\nu\ (\mathrm{GHz})", pos="above left", size="footnotesize", gap=4)
+    b.label((x0 + 2.35, -0.4), r"\nu\ (\mathrm{GHz})", pos="below", size="footnotesize", gap=2)
     for f in range(0, 601, 200):
         b.tick((x0 + w * f, 0), (0, 1))
         b.label((x0 + w * f, 0), str(f), pos="below", size="footnotesize", gap=3, tick=True)

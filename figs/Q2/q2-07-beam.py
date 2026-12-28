@@ -26,7 +26,7 @@ ALT = ("Picture a: a beam comes from the left into a box with an upright arrow. 
 @figure("q2-07-beam", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
 def beam(a, b):
     a.view(-1.3, 5.6, -2.5, 2.9)
-    b.view(-0.75, 5.0, -0.8, 3.7)
+    b.view(-0.75, 5.4, -0.8, 3.7)
     a.arrow((-1.2, 0), (0, 0), color="ink", width=style.CURVE)
     out = {1: 1.15, 0: 0.0, -1: -1.15}
     for m, y in out.items():
@@ -55,7 +55,7 @@ def beam(a, b):
         a.label((q[0] + 0.45, q[1]), name, pos="right", size="footnotesize", gap=2)
     g = ph.Frame(b, (0, 180), (0, 1), box=(0, 0, 4.2, 2.9))
     g.axes("", "", "", "", xticks=[0, 90, 180], yticks=[0, 0.5, 1], over=(0.3, 0.3))
-    b.label((4.4, 0), r"\beta\ ({}^\circ)", pos="above", size="footnotesize", gap=3)
+    b.label((4.5, 0), r"\beta\ ({}^\circ)", pos="right", size="footnotesize", gap=3)
     b.text((0, 3.2), "chance", pos="right", size="footnotesize", gap=4)
     for i, (col, dash, name, at, pos) in enumerate((("accent", "solid", "P_+", 40, "above right"), ("ink", "solid", "P_0", 90, "above"), ("accent", "dashed", "P_-", 140, "above left"))):
         g.curve(lambda t: chances(t)[i], color=col, dash=dash)
