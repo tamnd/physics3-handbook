@@ -187,7 +187,7 @@
 - id: saturation-vapour-pressure
   term:
     en: saturation vapour pressure
-    vi: áp suất hơi bão hòa
+    vi: áp suất hơi bão hoà
   home: B1/07-boiling-freezing-and-pressure/03-bol-boiling-point
   prerequisites: [temperature, ideal-gas]
 - id: boiling-point
