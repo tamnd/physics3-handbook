@@ -6916,3 +6916,28 @@
   dim: L
   unit: m
   home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{near}'
+  name: width of the near face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{rear}'
+  name: width of the rear face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\alpha'
+  name: angle by which a moving cube seems turned
+  dim: 1
+  unit: rad
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{r}'
+  name: number of muons counted on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{f}'
+  name: number of muons counted at the foot
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction

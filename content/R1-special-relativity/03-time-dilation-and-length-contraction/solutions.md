@@ -39,6 +39,18 @@ title: Solutions
 4. $\gamma = 1000/105.7 = 9.46$, so the air is $15\,000/9.46 = \qty{1.59}{km}$ thick.
 :::
 
+::: answer chk:tdl-pictures
+1. The near face lies across the line of sight, and the camera is far away. So all its points are at the same distance from the camera, and light that arrives together has gone the same way. It left at one moment.
+2. $\beta L_0 = 0.8 \times 2.0 = \qty{1.6}{m}$, by @eq:tdl-terrell-widths.
+3. By @eq:tdl-terrell, $\beta = \sin 30^\circ = 0.5$, so at $0.5c$.
+:::
+
+::: answer chk:tdl-lab
+1. The noise of a light sensor and most gamma rays hit only one slab. A muon crosses both within a fraction of a microsecond. So a count in both at once is a muon.
+2. The air pressure and the rate of muons change slowly with the weather. Runs in turn make such changes fall on both places alike, so they cancel in the ratio.
+3. $R = 820/1000 = 0.820$ and $\sigma_R = 0.820\sqrt{1/820 + 1/1000} = 0.039$. The ratio supports 0.818, the prediction without dilation, and misses 0.989 by $(0.989 - 0.820)/0.039 = 4.4$ errors. A result like this means that something else stopped muons, such as floors of concrete above the detector at the foot.
+:::
+
 ## Exercises
 
 ::: answer exr:tdl-predict-check
@@ -139,4 +151,52 @@ For (a), find the mean life in the laboratory first, then the speed during it. F
 
 ::: solution exr:tdl-earth
 (a) For $\beta \ll 1$, $\sqrt{1 - \beta^2} \approx 1 - \beta^2/2$, so $L_0 - L \approx L_0\beta^2/2$. (b) $\beta = 29.8/299\,792 = 9.94 \times 10^{-5}$, and $\beta^2/2 = 4.9 \times 10^{-9}$. So the diameter is shorter by $1.2742 \times 10^{7} \times 4.9 \times 10^{-9} = \qty{0.063}{m}$. (c) $4.9 \times 10^{-9}$ of the diameter.
+:::
+
+::: answer exr:tdl-terrell-cube
+(a) \qty{0.87}{m} and \qty{1.80}{m}. (b) $64.2^\circ$. (c) $0.87^2 + 1.80^2 = 4.0 = 2.0^2$.
+:::
+
+::: solution exr:tdl-terrell-cube
+(a) At $\beta = 0.9$, $\gamma = 1/\sqrt{1 - 0.81} = 2.294$. By @eq:tdl-terrell-widths the near face looks $2.0/2.294 = \qty{0.87}{m}$ wide, and the rear face $0.9 \times 2.0 = \qty{1.80}{m}$. (b) By @eq:tdl-terrell, $\alpha = \arcsin 0.9 = 64.2^\circ$. (c) A cube of side $L_0$ at rest, turned by $\alpha$, shows $L_0\cos\alpha$ and $L_0\sin\alpha$, and the squares of these add up to $L_0^2$. Here $0.87^2 + 1.80^2 = 0.76 + 3.24 = 4.0$, which is $2.0^2$.
+:::
+
+::: answer exr:tdl-terrell-car
+(a) About \qty{0.4}{\micro m}. (b) About $6 \times 10^{-6}$ degrees. (c) About $2 \times 10^{-14}$ m. Both effects are far too small to see at the speeds of cars.
+:::
+
+::: solution exr:tdl-terrell-car
+(a) $\beta = 30/(2.998 \times 10^8) = 1.0 \times 10^{-7}$, so the rear face looks $\beta L_0 = 4 \times 10^{-7}$ m wide, \qty{0.4}{\micro m}. (b) For so small an angle $\sin\alpha \approx \alpha$ in radians, so $\alpha = 1.0 \times 10^{-7}$ rad, or $5.7 \times 10^{-6}$ degrees. (c) For $\beta \ll 1$ the side is shorter by about $L_0\beta^2/2 = 4 \times (1.0 \times 10^{-7})^2/2 = 2 \times 10^{-14}$ m (@exr:tdl-earth). The rotation and the contraction both need speeds near $c$, and no camera had seen a body that fast. Physicists only thought about the photograph, and they assumed that it would show the measured length.
+:::
+
+::: answer exr:tdl-lab-time
+(a) About 1700 muons, or about 1.7 hours at each place. (b) About $1.5 \times 10^5$ muons, or about 6 days at each place.
+:::
+
+::: solution exr:tdl-lab-time
+(a) Five errors must span $0.989 - 0.818 = 0.171$, so $\sigma_R = 0.0342$. With $R \approx 0.989$, $\sqrt{2/N} = 0.0342/0.989$, so $N = 2 \times (0.989/0.0342)^2 = 1670$. At 0.28 muons each second that takes $1670/0.28 = \qty{5960}{s}$, about 1.7 hours. The six runs of 30 minutes in the lab give 3 hours at each place, enough. (b) Now $\sigma_R = 0.011/3 = 0.0037$, and $N = 2 \times (0.989/0.0037)^2 = 1.5 \times 10^5$. That takes $1.5 \times 10^5/0.28 = 5.2 \times 10^5$ s, about 144 hours or 6 days at each place.
+:::
+
+::: answer exr:tdl-lab-mountain
+(a) 777 with dilation and 28 without it, out of 1008 on the summit. (b) Most muons are faster than the band of Frisch and Smith, so they live longer in the frame of the ground. (c) Down: more slow muons would decay or stop on the way.
+:::
+
+::: solution exr:tdl-lab-mountain
+(a) In one hour the summit counts $0.28 \times 3600 = 1008$ muons. Sea level counts $0.771 \times 1008 = 777$ with dilation, and $0.028 \times 1008 = 28$ without it. (b) The band of Frisch and Smith had $\gamma \approx 10$, a momentum near \qty{1}{GeV/c}. The mean momentum of all the muons is about \qty{6.4}{GeV/c} (@sec:tdl-muon-lab). With dilation a muon covers $\gamma\beta c\tau_\mu$ on average, which grows with the momentum, so the faster muons survive the fall better. (c) Slow muons survive the fall worst, by decay and by the loss of energy. A spectrum with more of them loses a larger share, so the true ratio with dilation is lower than 0.771.
+:::
+
+::: answer exr:tdl-lab-floors
+(a) About \qty{11.5}{km} of air. (b) About \qty{2.8}{GeV}. (c) The ratio lies far below both predictions, so she would wrongly reject time dilation.
+:::
+
+::: solution exr:tdl-lab-floors
+(a) The floors weigh $30 \times 46 = \qty{1380}{g/cm^2}$. Air at \qty{1.2}{kg/m^3} is \qty{1.2e-3}{g/cm^3}, so one metre of it weighs \qty{0.12}{g/cm^2}. The floors weigh as much as $1380/0.12 = \qty{11500}{m}$ of air. (b) $2 \times 1380 = \qty{2760}{MeV}$, about \qty{2.8}{GeV}. A muon with less stops in the concrete. (c) For \qty{100}{m} of air the predictions are 0.989 with dilation and 0.818 without it. A ratio of 0.40 lies far below both. She might conclude that moving clocks do not run slow, but the muons were not lost by decay. The concrete stopped them. The lab compares two places with only air between them for this reason.
+:::
+
+::: answer exr:tdl-ticks
+(a) \qty{1.25}{s}. (b) \qty{0.50}{s}. (c) \qty{2.0}{s}. (d) \qty{1.25}{s} both ways.
+:::
+
+::: solution exr:tdl-ticks
+(a) At $0.6c$, $\gamma = 1.25$, so by @eq:tdl-dilation the flashes leave \qty{1.25}{s} apart in your frame. (b) In \qty{1.25}{s} the clock comes nearer by $0.6c \times 1.25 = 0.75$ light seconds. So each flash has \qty{0.75}{s} less to travel than the one before, and the flashes arrive $1.25 - 0.75 = \qty{0.50}{s}$ apart. The clock looks fast. (c) Going away, each flash has \qty{0.75}{s} more to travel, so they arrive $1.25 + 0.75 = \qty{2.0}{s}$ apart. The clock looks slow. (d) Taking out the time of travel leaves the times at which the flashes left, \qty{1.25}{s} apart both ways. That interval is time dilation. The delay of light changes how the clock looks, and Chapter 10 treats it as the Doppler effect.
 :::
