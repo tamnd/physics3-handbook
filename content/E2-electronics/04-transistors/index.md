@@ -12,7 +12,7 @@ A plant on a balcony needs water every morning, and an Arduino board can tell th
 
 Chapter 3 met a part with a curve: the diode, whose current grows as an exponential of its voltage. A transistor is two such junctions back to back in one crystal, so close together that one controls the other. It has three terminals. The small current or voltage at one terminal sets the large current between the other two. The large current comes from a supply, not from the small signal. That is why a transistor can switch and amplify.
 
-The chapter first describes the bipolar transistor, from the data sheet of the 2N3904. It gives its exponential law and its current gain, then its curves and its limits. Next it uses the transistor as a switch, for a lamp and for the coil of the relay. It finds what the diode across the coil is for. Then it meets the other kind of transistor, the MOSFET, which a voltage controls with almost no current. It switches one from the $\qty{3.3}{V}$ pin of an ESP32 board. The second half of the chapter turns the transistor into an amplifier. It chooses an operating point, finds the gain for small signals, and meets the limits of one transistor. It ends with a lab that builds an amplifier on a $\qty{9}{V}$ battery and measures its gain with the sound card.
+The chapter first describes the bipolar transistor, from the data sheet of the 2N3904. It gives its exponential law and its current gain, then its curves and its limits. Next it uses the transistor as a switch, for a lamp and for the coil of the relay. It finds what the diode across the coil is for. Then it meets the other kind of transistor, the MOSFET, which a voltage controls with almost no current. It switches one from the $\qty{3.3}{V}$ pin of an ESP32 board. The second half of the chapter turns the transistor into an amplifier. It chooses an operating point that the spread of $\beta$ hardly moves. It finds the gain for small signals from the slope of the exponential law. Then it meets the limits of one transistor: distortion, a swing cut off at both ends, and the Miller effect. It ends with a lab that builds an amplifier on a $\qty{9}{V}$ battery and measures its gain and distortion with the sound card.
 
 The chapter uses the load line and the operating point of Chapter 1, and the diode law and the thermal voltage of Chapter 3. From E1 it takes the coil, whose current cannot stop at once. It uses the exponential function and the logarithm.
 
@@ -25,7 +25,8 @@ After this chapter you can:
 - choose the base resistor of a transistor switch from the data sheet of a microcontroller, and check that the transistor saturates for the worst part;
 - protect a transistor that switches a coil with a diode, and find how long the current of the coil takes to die away;
 - model a MOSFET by its threshold and its curves, with the numbers of the data sheet of the 2N7000, and say whether a pin of $\qty{3.3}{V}$ turns it on;
-- bias a transistor as an amplifier, find its gain for small signals, and measure it.
+- bias a transistor as an amplifier so that its operating point hardly depends on $\beta$, and find its gain for small signals;
+- say how a resistor in the emitter trades gain for a steady gain and less distortion, and measure both on a stage of your own.
 
 ## Are you ready?
 

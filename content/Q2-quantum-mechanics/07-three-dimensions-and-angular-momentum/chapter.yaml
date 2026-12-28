@@ -1,7 +1,7 @@
 title: Three dimensions and angular momentum
-budget: 44
-concepts: [degeneracy, orbital-quantum-number]
-figures: [q2-07-opening, q2-07-two-ladders, q2-07-cube-states, q2-07-cube-levels, q2-07-dots, q2-07-arrow, q2-07-turns, q2-07-compatible, q2-07-ladder, q2-07-tilt, q2-07-sideways, q2-07-angles, q2-07-ring, q2-07-benzene, q2-07-poles, q2-07-ex-boxes, q2-07-ex-lines, q2-07-ex-ring]
+budget: 54
+concepts: [degeneracy, orbital-quantum-number, centrifugal-barrier, rigid-rotor]
+figures: [q2-07-opening, q2-07-two-ladders, q2-07-cube-states, q2-07-cube-levels, q2-07-dots, q2-07-arrow, q2-07-turns, q2-07-compatible, q2-07-ladder, q2-07-tilt, q2-07-sideways, q2-07-angles, q2-07-ring, q2-07-benzene, q2-07-poles, q2-07-harmonics, q2-07-shapes, q2-07-nodes, q2-07-parity, q2-07-side-step, q2-07-centrifugal, q2-07-near-centre, q2-07-round-well, q2-07-rotor-levels, q2-07-light, q2-07-population, q2-07-real, q2-07-full-shell, q2-07-beam, q2-07-lab-line, q2-07-lab-spring, q2-07-ex-boxes, q2-07-ex-lines, q2-07-ex-ring, q2-07-ex-balls, q2-07-ex-clusters, q2-07-ex-hole, q2-07-ex-cloud]
 sims: []
 data: [jpl-co-rotation]
-sources: [pickett1998, wilson1970, born1926b, feng2002, platt1949, lungerich2016, griffiths2018, shankar1994, landau1977, feynman1965, dirac1930]
+sources: [pickett1998, wilson1970, born1926b, feng2002, platt1949, lungerich2016, huber1979, guyot1998, knight1984, griffiths2018, shankar1994, landau1977, feynman1965, dirac1930]

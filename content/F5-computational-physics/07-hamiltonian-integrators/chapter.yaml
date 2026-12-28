@@ -1,0 +1,7 @@
+title: Hamiltonian integrators
+budget: 26
+concepts: [energy-drift, shadow-hamiltonian]
+figures: [f5-07-opening, f5-07-phase, f5-07-maps, f5-07-energy]
+sims: [ham-phase-area]
+data: []
+sources: [laskar1989, laskar2009, hamilton1835, hairer2006, verlet1967, hairer2003, benettin1994, newton1687, feynman1963, ruth1983, yoshida1990, newman2013]

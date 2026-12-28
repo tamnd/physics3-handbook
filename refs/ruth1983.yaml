@@ -1,0 +1,12 @@
+key: ruth1983
+type: article
+authors: [Ronald D. Ruth]
+title: "A Canonical Integration Technique"
+journal: IEEE Transactions on Nuclear Science
+volume: 30
+number: 4
+year: 1983
+pages: "2669-2671"
+doi: 10.1109/TNS.1983.4332919
+open: false
+note: Builds integrators of orders 2 and 3 as products of canonical maps, for particles in accelerators. F5 Chapter 7 cites it in the history of symplectic methods.

@@ -1,0 +1,41 @@
+# Q1, chapter 13, fig:sch-box-sloshing. The sum of the two lowest states of a box at the time t in units of the period
+# T = h/(E_2 - E_1). The model gives the mean position, eq:sch-two-mean, mean = 1/2 - (16/(9 pi^2)) cos(2 pi t/T),
+# in units of L. Checks: 0.320 L at t = 0 and T, 0.680 L at T/2, the middle at T/4 and 3T/4, as in the figure.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: mean
+    label: "⟨<var>x</var>⟩/<var>L</var>"
+    digits: 3
+say:
+  left:
+    en: "The density leans to the left half of the box, and the mean position is {mean} L."
+    vi: "Mật độ dồn về nửa bên trái của hộp, và vị trí trung bình là {mean} L."
+  middle:
+    en: "The density is nearly symmetric, and the mean position {mean} L lies close to the middle."
+    vi: "Mật độ gần như đối xứng, và vị trí trung bình {mean} L nằm gần chính giữa."
+  right:
+    en: "The density leans to the right half of the box, and the mean position is {mean} L."
+    vi: "Mật độ dồn về nửa bên phải của hộp, và vị trí trung bình là {mean} L."
+checks:
+  - in: {}
+    out: {mean: 0.31987345130251066, say: left}
+  - in: {t: 0.25}
+    out: {mean: 0.5, say: middle}
+  - in: {t: 0.5}
+    out: {mean: 0.6801265486974893, say: right}
+  - in: {t: 0.75}
+    out: {mean: 0.5, say: middle}
+  - in: {t: 1}
+    out: {mean: 0.31987345130251066, say: left}
+  - in: {t: 0.2}
+    out: {mean: 0.4443378353143692, say: left}
+  - in: {t: 0.3}
+    out: {mean: 0.5556621646856308, say: right}

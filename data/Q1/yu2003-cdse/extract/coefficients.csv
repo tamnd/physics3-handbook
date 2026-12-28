@@ -1,0 +1,7 @@
+# W. W. Yu, L. Qu, W. Guo and X. Peng, Chem. Mater. 15, 2854 (2003): the fit of the diameter D (nm) of CdSe dots against the wavelength lambda (nm) of the first absorption peak, D = sum of coefficient * lambda^power, written by data/Q1/yu2003-cdse/fetch.py
+power,coefficient
+4,1.6122e-9
+3,-2.6575e-6
+2,1.6242e-3
+1,-0.4277
+0,41.57

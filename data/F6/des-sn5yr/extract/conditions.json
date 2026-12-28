@@ -1,0 +1,37 @@
+{
+ "source": "The DES SN Working Group, DES Supernova 5YR Data Release, version 1.2, Zenodo 12720778",
+ "url": "https://zenodo.org/api/records/12720778/files/DES-SN5YR-1.2.zip/content",
+ "doi": "10.5281/zenodo.12720778",
+ "licence": "CC-BY-4.0",
+ "read_on": "2026-12-28",
+ "source_sha256_as_read": "fd8e4a5c84c044c4ca6032b308fcb74a314f37246975c3633411146164ec7dba",
+ "source_bytes": 1534568826,
+ "hd_member": "DES-SN5YR-1.2/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv",
+ "metadata_member": "DES-SN5YR-1.2/4_DISTANCES_COVMAT/DES-SN5YR_HD+MetaData.csv",
+ "supernovae": 1829,
+ "by_survey": {
+  "DES": 1635,
+  "Foundation": 118,
+  "CFA3K": 31,
+  "CFA4p2": 19,
+  "CFA3S": 15,
+  "CSP": 8,
+  "CFA4p3": 3
+ },
+ "zHD_min": 0.02509,
+ "zHD_max": 1.12132,
+ "below_z_0.1": 197,
+ "M70": -19.3232,
+ "columns": {
+  "CID": "the name of the supernova in its survey",
+  "IDSURVEY": "the survey: 10 DES, 5 CSP, 61 CFA1, 62 CFA2, 63 CFA3S, 64 CFA3K, 65 CFA4p2, 66 CFA4p3, 150 Foundation",
+  "zCMB, zHEL": "the redshift in the frame of the cosmic microwave background, and as seen from the Sun",
+  "zHD": "the redshift of the Hubble diagram, in the frame of the background and corrected for the peculiar velocity of the host",
+  "MU": "the distance modulus, computed for H0 = 70 km/s/Mpc (MU = mB_corr - M70)",
+  "MUERR_FINAL": "the statistical uncertainty of MU, with the intrinsic scatter, enlarged for the chance that the supernova is not of type Ia"
+ },
+ "notes": [
+  "MU fixes only the difference M - 5 log10 H0; H0 needs an absolute magnitude calibrated elsewhere.",
+  "The covariance with the systematic uncertainties is in the zip and is not kept here."
+ ]
+}

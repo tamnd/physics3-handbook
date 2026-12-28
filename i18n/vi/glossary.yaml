@@ -6383,6 +6383,16 @@ entries:
     home: F5
     source: university textbooks
     note: units built from the scales of a model, as sigma, epsilon and tau for argon; rút gọn as in khối lượng rút gọn
+  - en: energy drift
+    vi: sự trôi năng lượng
+    home: F5
+    source: translation of the English term
+    note: a steady change of the computed energy that grows with the length of a run; trôi as in vận tốc trôi
+  - en: shadow Hamiltonian
+    vi: hàm Hamilton bóng
+    home: F5
+    source: translation of the English term
+    note: the nearby energy that a symplectic method keeps; bóng renders the English shadow
   # E2, chapter 1
   - en: ideal voltage source
     vi: nguồn áp lí tưởng
@@ -6524,6 +6534,18 @@ entries:
     source: translation of the English term
   - en: covariance from the curvature
     vi: hiệp phương sai từ độ cong
+    home: F6
+    source: translation of the English term
+  - en: Bayesian inference
+    vi: suy luận Bayes
+    home: F6
+    source: translation of the English term
+  - en: posterior distribution
+    vi: phân bố hậu nghiệm
+    home: F6
+    source: translation of the English term
+  - en: prior distribution
+    vi: phân bố tiên nghiệm
     home: F6
     source: translation of the English term
   - en: superposition of states
@@ -7015,3 +7037,45 @@ entries:
     home: E2
     source: translation of the English term
     note: the diode between the body and the drain of a MOSFET
+  - en: biasing
+    vi: phân cực
+    home: E2
+    source: university textbooks
+    note: setting the operating point of a transistor; also định thiên
+  - en: common-emitter stage
+    vi: tầng phát chung
+    home: E2
+    source: university textbooks
+    note: also tầng khuếch đại mắc kiểu cực phát chung
+  - en: transconductance
+    vi: hỗ dẫn
+    home: E2
+    source: university textbooks
+    note: g_m, in siemens
+  - en: small-signal model
+    vi: mô hình tín hiệu nhỏ
+    home: E2
+    source: university textbooks
+  - en: bypass capacitor
+    vi: tụ thoát
+    home: E2
+    source: university textbooks
+    note: the capacitor across the emitter resistor
+  - en: emitter degeneration
+    vi: hồi tiếp âm ở cực phát
+    home: E2
+    source: university textbooks
+    note: an emitter resistor that the signal also sees
+  - en: negative feedback
+    vi: hồi tiếp âm
+    home: E2
+    source: university textbooks
+  - en: harmonic distortion
+    vi: méo hài
+    home: E2
+    source: university textbooks
+    note: HD2 is độ méo hoạ âm bậc hai
+  - en: Miller effect
+    vi: hiệu ứng Miller
+    home: E2
+    source: university textbooks

@@ -1,0 +1,12 @@
+key: sanchez2024
+type: article
+authors: [B. O. Sánchez, D. Brout, M. Vincenzi, M. Sako, others]
+title: "The Dark Energy Survey Supernova Program: Light Curves and 5 Yr Data Release"
+journal: The Astrophysical Journal
+volume: 975
+year: 2024
+pages: "5"
+doi: 10.3847/1538-4357/ad739a
+url: "https://arxiv.org/abs/2406.05046"
+open: true
+note: "The data release paper of DES-SN5YR (Zenodo 12720778, CC BY 4.0): the light curves and the Hubble diagram of 1829 type Ia supernovae, which F6 Chapters 4 and 5 use as data/F6/des-sn5yr."

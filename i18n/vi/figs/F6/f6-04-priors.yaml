@@ -1,0 +1,7 @@
+# The labels of figs/F6/f6-04-priors.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'$\text{Jeffreys}$': '$\text{Jeffreys}$'
+'$\text{flat}$': '$\text{phẳng}$'
+'(a)~$k = 3$': '(a)~$k = 3$'
+'(b)~$k = 300$': '(b)~$k = 300$'
+'Two graphs of probability density against the mean mu. (a) For 3 counts, mu from 0 to 12: three skewed curves, solid, dashed and dotted, peak at 3, 2.5 and 2 with heights of about 0.22, 0.24 and 0.27; they stand apart. (b) For 300 counts, mu from 240 to 360: three bell-shaped curves peak near 300 with a height of 0.023 and lie almost on top of each other.': 'Hai đồ thị của mật độ xác suất theo trung bình mu. (a) Với 3 số đếm, mu từ 0 đến 12: ba đường cong lệch, nét liền, nét đứt và chấm chấm, có đỉnh ở 3, 2,5 và 2 với chiều cao khoảng 0,22, 0,24 và 0,27; chúng tách rời nhau. (b) Với 300 số đếm, mu từ 240 đến 360: ba đường hình chuông có đỉnh gần 300 với chiều cao 0,023 và nằm gần như chồng lên nhau.'
