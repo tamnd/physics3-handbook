@@ -18,7 +18,7 @@ ALT = ("Nine pictures in three rows of three. Top row: 1s is a red disc, stronge
        "ones left and right. In 4d and 5d the same pattern comes back outside with exchanged colours, first once, then twice.")
 
 
-@figure("q2-08-cuts", size=(FULL, 4.7), panels=9, share=False, cols=3, alt=ALT)
+@figure("q2-08-cuts", size=(FULL, 3.6), panels=9, share=False, cols=3, alt=ALT)
 def cuts(*panels):
     for p, (n, l) in zip(panels, SHOW):
         p.view(-1.5, 1.5, -1.08, 1.08)
