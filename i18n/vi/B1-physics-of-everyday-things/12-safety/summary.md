@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/12-safety/summary.md
-source_hash: "98264e67"
+source_hash: "3647d282"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,4 +42,4 @@ reviewed_by: ""
 
 *Thực hành với quả trứng.*
 
-- Một mặt đỡ bị nén với lực gần như không đổi, như một tấm đệm ống giấy, làm quả trứng dừng lại với cùng một lực từ bất kì độ cao nào. Điều đó đúng cho tới khi mặt đỡ bị nén hết. Độ cao thả an toàn lớn nhất là $L(\bar F/mg - 1)$ với quãng nén $L$. Một chiếc đệm hoạt động như lò xo có lực cực đại gấp đôi lực trung bình.
+- Một tấm đệm ống giấy bị nén với lực gần như không đổi. Nó làm quả trứng dừng lại với cùng một lực từ bất kì độ cao nào. Điều đó đúng cho tới khi mặt đỡ bị nén hết. Độ cao thả an toàn lớn nhất là $L(\bar F/mg - 1)$ với quãng nén $L$. Một chiếc đệm hoạt động như lò xo có lực cực đại gấp đôi lực trung bình.
