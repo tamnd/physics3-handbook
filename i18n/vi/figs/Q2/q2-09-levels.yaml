@@ -1,7 +1,7 @@
 # The labels of figs/Q2/q2-09-levels.py in Vietnamese.
 '$0.5$': '$0{,}5$'
 'spin': 'spin'
-'moment': 'mômen từ'
+'moment': 'mômen'
 '(a)~two levels': '(a)~hai mức'
-'(b)~spin and moment': '(b)~spin và mômen từ'
-'Picture a: energy against the field from 0 to 1.2 tesla. Two straight lines start together at zero. The line of plus z rises and the line of minus z falls. At one tesla an arrow between them is marked 116 micro-electronvolts. Picture b: two level lines one above the other, and the field as an arrow that points up. On the upper level the arrow of the spin points up and that of the moment down. On the lower level it is the other way round.': 'Hình a: năng lượng theo từ trường từ 0 đến 1,2 tesla. Hai đường thẳng cùng bắt đầu ở số không. Đường của cộng z đi lên và đường của trừ z đi xuống. Tại một tesla, một mũi tên giữa hai đường ghi 116 micrô electronvôn. Hình b: hai vạch mức, vạch này trên vạch kia, và từ trường là một mũi tên chỉ lên. Ở mức trên, mũi tên của spin chỉ lên còn mũi tên của mômen từ chỉ xuống. Ở mức dưới thì ngược lại.'
+'(b)~spin and moment': '(b)~spin và mômen'
+'Picture a: energy against the field from 0 to 1.2 tesla. Two straight lines start together at zero. The line of plus z rises and the line of minus z falls. At one tesla an arrow between them is marked 116 micro-electronvolts. Picture b: two level lines one above the other, and the field as an arrow that points up. On the upper level the arrow of the spin points up and that of the moment down. On the lower level it is the other way round.': 'Hình a: năng lượng theo từ trường từ 0 đến 1,2 tesla. Hai đường thẳng cùng bắt đầu ở số không. Đường của cộng z đi lên và đường của trừ z đi xuống. Tại một tesla, một mũi tên giữa hai đường ghi 116 micrô electronvôn. Hình b: hai vạch mức, vạch này trên vạch kia, và từ trường là một mũi tên chỉ lên. Ở mức trên, mũi tên của spin chỉ lên còn mũi tên của mômen chỉ xuống. Ở mức dưới thì ngược lại.'
