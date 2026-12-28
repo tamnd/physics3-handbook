@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi Lorentz
 source: content/R1-special-relativity/04-the-lorentz-transformation/index.md
-source_hash: "b176c8d6"
+source_hash: "6500847d"
 translator: agent
 reviewed_by: ""
 ---

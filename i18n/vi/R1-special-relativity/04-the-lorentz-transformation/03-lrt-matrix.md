@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi dưới dạng ma trận
 source: content/R1-special-relativity/04-the-lorentz-transformation/03-lrt-matrix.md
-source_hash: "6cc1f9ff"
+source_hash: "e4cda627"
 translator: agent
 reviewed_by: ""
 ---
