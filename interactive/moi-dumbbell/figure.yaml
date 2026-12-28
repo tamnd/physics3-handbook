@@ -69,6 +69,12 @@ readout:
       vi: "Thời gian quay một phần tư vòng từ lúc đứng yên"
     unit: "s"
     digits: 3
+  - key: tm
+    label:
+      en: "The same time about the middle"
+      vi: "Thời gian ấy khi trục quay ở giữa"
+    unit: "s"
+    digits: 3
   - key: th
     label:
       en: "Angle turned so far, <var>θ</var>"
@@ -87,10 +93,10 @@ say:
     vi: "Mỗi quả nặng vẫn là {m} kg, như ở mọi vị trí, nhưng chỉ cách trục {r1} m. Vì vậy I chỉ còn {I} kg m², và sẽ bằng không nếu cả hai quả nặng nằm trên trục."
   end:
     en: "About one end, the masses are {r1} m and {r2} m from the axis, and I = {I} kg m². The same masses turn more slowly than about the middle: {tq} s for a quarter turn, not {tm} s."
-    vi: "Khi trục quay ở một đầu, hai quả nặng cách trục {r1} m và {r2} m, và I = {I} kg m². Vẫn hai quả nặng ấy nhưng quay chậm hơn khi trục ở giữa: một phần tư vòng mất {tq} s, chứ không phải {tm} s."
+    vi: "Khi trục quay ở một đầu, hai quả nặng cách trục {r1} m và {r2} m, và I = {I} kg m². Vẫn hai quả nặng ấy nhưng quay chậm hơn so với khi trục ở giữa: một phần tư vòng mất {tq} s, chứ không phải {tm} s."
   endon:
     en: "About one end, one mass sits on the axis and adds nothing, and the other is {r2} m away. So I = {I} kg m², twice the value about the middle, and a quarter turn takes {tq} s, not {tm} s."
-    vi: "Khi trục quay ở một đầu, một quả nặng nằm trên trục và không góp gì, còn quả kia cách trục {r2} m. Vì vậy I = {I} kg m², gấp đôi khi trục ở giữa, và một phần tư vòng mất {tq} s, chứ không phải {tm} s."
+    vi: "Khi trục quay ở một đầu, một quả nặng nằm trên trục và không góp gì, còn quả kia cách trục {r2} m. Vì vậy I = {I} kg m², gấp đôi so với khi trục ở giữa, và một phần tư vòng mất {tq} s, chứ không phải {tm} s."
 checks:
   # the start, the still (a) and ex:moi-dumbbell about the middle: 0.18 kg m^2; alpha = 0.556 rad/s^2; 2.378 s
   - in: {}

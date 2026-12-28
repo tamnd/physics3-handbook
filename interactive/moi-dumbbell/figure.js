@@ -162,7 +162,7 @@ phbFigure("moi-dumbbell", (function () {
       // the masses are drawn smaller when they come close, so that they never cover each other; about the middle they
       // keep clear of the axis too, and its ring is left out when they come near it (the dot stays)
       var rb = Math.min(RB, K * m.x - 0.5), ring = true;
-      if (!m.axis) { rb = Math.min(rb, K * m.x - 2.5); ring = K * m.x - rb >= 6.5; }
+      if (!m.axis) { rb = Math.max(3, Math.min(rb, K * m.x - 5)); ring = K * m.x - rb >= 8; }
       // the start place of the rod, once it has turned
       if (th > 0.005) {
         var s0 = [AX + K * u0, AY], s1 = [AX + K * u1, AY];
