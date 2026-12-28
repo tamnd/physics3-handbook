@@ -1,0 +1,6 @@
+# The labels of figs/B2/b2-02-balance.py in Vietnamese.
+'absorbed sunlight': 'ánh nắng được hấp thụ'
+'warms': 'nóng lên'
+'cools': 'nguội đi'
+? 'A graph of the flux in watts per square metre, from 0 to 500, against the temperature from 150 to 310 kelvin. A level line at 241 is labelled absorbed sunlight. A rising curve, labelled sigma T to the fourth, starts near 29 at 150 K and reaches about 524 at 310 K. They cross at a dot labelled T sub e equals 255 K. Short arrows on the temperature axis point right below the crossing and left above it.'
+: 'Một đồ thị thông lượng theo oát trên mét vuông, từ 0 đến 500, theo nhiệt độ từ 150 đến 310 kelvin. Một đường nằm ngang ở 241 ghi ánh nắng được hấp thụ. Một đường cong đi lên, ghi sigma T mũ bốn, bắt đầu gần 29 ở 150 K và lên tới khoảng 524 ở 310 K. Hai đường cắt nhau tại một chấm ghi T e bằng 255 K. Trên trục nhiệt độ, các mũi tên ngắn chỉ sang phải ở dưới điểm cắt và sang trái ở trên điểm cắt.'

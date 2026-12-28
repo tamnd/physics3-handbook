@@ -1,0 +1,12 @@
+key: hafele1972a
+type: article
+authors: [J. C. Hafele, Richard E. Keating]
+title: "Around-the-World Atomic Clocks: Predicted Relativistic Time Gains"
+journal: Science
+volume: 177
+number: 4044
+year: 1972
+pages: 166-168
+doi: 10.1126/science.177.4044.166
+open: false
+note: The prediction for the flights of four caesium clocks round the world in October 1971. Eq. 2 gives the time gained on a flight along the equator, [gh/c^2 - (2 R Omega v + v^2)/2c^2] tau_0, and Table 1 the predicted gains for the logged flights, in ns, gravity 144 +- 14 east and 179 +- 18 west, speed -184 +- 18 east and 96 +- 10 west, sum -40 +- 23 east and 275 +- 21 west. The trip east began on 4 October and took 65.4 h, 41.2 h in the air; the trip west began on 13 October and took 80.3 h, 48.6 h in the air. R1 Chapter 6 uses it in sec:twn-clocks-flown.

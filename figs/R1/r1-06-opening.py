@@ -48,8 +48,10 @@ def opening(a, b):
             c.text((D, TOP), "star", pos="above", gap=2)
         c.point((0.0, 0.0), color="ink", r=2.2)
         c.point((0.0, CT_MEET), color="ink", r=2.2)
-        c.text((s * 1.2, 1.5), "Earth" if s < 0 else "traveller",
-               pos="below right" if s > 0 else "below left", color=away, gap=3)
+        if s > 0:
+            c.text((D, CT_TURN), "traveller", pos="right", color=away, gap=5)
+        else:
+            c.text((s * 1.2, 1.5), "Earth", pos="below left", color=away, gap=3)
         c.text((s * 1.2, 8.5), "6 years", pos="above right" if s > 0 else "above left", color=away, gap=3)
         c.text((0.0, 0.7 * CT_MEET), "10 years", pos="left" if s > 0 else "right", color=home, gap=4)
         c.text((0.0, 0.3 * CT_MEET), "Earth" if s > 0 else "traveller", pos="left" if s > 0 else "right",

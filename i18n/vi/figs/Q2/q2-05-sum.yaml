@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-05-sum.py in Vietnamese.
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$-0.6$': '$-0{,}6$'
+'$0.4$': '$0{,}4$'
+'$0.2$': '$0{,}2$'
+'$-0.4$': '$-0{,}4$'
+'Three square tables with four fields each. The first has the numbers 0.6 and 0.8, 0.8 and minus 0.6. It equals the second with 0.8, 0.4, 0.4 and 0.2, less the third with 0.2, minus 0.4, minus 0.4 and 0.8. Positive fields are red, negative ones grey, large numbers have a strong tone.': 'Ba bảng vuông, mỗi bảng bốn ô. Bảng thứ nhất có các số 0,6 và 0,8, rồi 0,8 và trừ 0,6. Nó bằng bảng thứ hai với 0,8; 0,4; 0,4 và 0,2, trừ đi bảng thứ ba với 0,2; trừ 0,4; trừ 0,4 và 0,8. Các ô dương màu đỏ, các ô âm màu xám, số càng lớn thì màu càng đậm.'

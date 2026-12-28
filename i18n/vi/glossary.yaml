@@ -203,6 +203,11 @@ entries:
     home: S15
     source: school practice
     note: reading positions frame by frame from a video, as with the program Tracker
+  - en: lever
+    vi: đòn bẩy
+    home: S15
+    source: GDPT 2018
+    note: a rigid bar that turns about a fixed point, the fulcrum (điểm tựa)
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -3758,6 +3763,31 @@ entries:
     home: R1
     source: university textbooks
     note: the time read by a clock that follows a world line between two events on it
+  - en: four-vector
+    vi: vectơ bốn chiều
+    home: R1
+    source: university textbooks
+    note: four components that change from one inertial frame to another by the Lorentz matrix, as (c dt, dx, dy, dz) does
+  - en: Minkowski metric
+    vi: mêtric Minkowski
+    home: R1
+    source: university textbooks
+    note: the table eta_{mu nu} = diag(1, -1, -1, -1) that gives the interval and the scalar product of four-vectors
+  - en: Lorentz invariant
+    vi: bất biến Lorentz
+    home: R1
+    source: university textbooks
+    note: a quantity that has the same value in every inertial frame
+  - en: four-velocity
+    vi: vận tốc bốn chiều
+    home: R1
+    source: university textbooks
+    note: the rate of change of the position four-vector of a body with its proper time, dx^mu/dtau
+  - en: four-momentum
+    vi: động lượng bốn chiều
+    home: R1
+    source: university textbooks
+    note: the mass times the four-velocity, (E/c, p); động lượng, not xung lượng, which is the impulse
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
@@ -5571,7 +5601,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
     home: E3
     source: university textbooks
   - en: optical transfer function
@@ -6197,6 +6227,11 @@ entries:
     home: M3
     source: university textbooks
     note: only the inverse-square pull and the spring close every bound orbit
+  - en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+    home: M3
+    source: university textbooks
+    note: the area across a beam whose particles a centre of force sends into a given set of directions
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6253,6 +6288,34 @@ entries:
     vi: cơ cấu bốn thanh
     home: M3
     source: university textbooks
+  - en: mass matrix
+    vi: ma trận khối lượng
+    home: M3
+    source: university textbooks
+    note: the matrix M of the kinetic energy near a balance, T = (1/2) qdot^T M qdot
+  - en: small-oscillation approximation
+    vi: gần đúng dao động nhỏ
+    home: M3
+    source: university textbooks
+    note: keep the Lagrangian near a stable balance to second order in the shifts and their rates
+  - en: vibrational mode count
+    vi: số mode dao động
+    home: M3
+    source: translation of the English term
+    note: 3N - 6 for a bent molecule of N atoms, 3N - 5 for a straight one
+  - en: symmetric stretch
+    vi: dao động co giãn đối xứng
+    home: M3
+    source: university textbooks
+  - en: antisymmetric stretch
+    vi: dao động co giãn phản đối xứng
+    home: M3
+    source: university textbooks
+  - en: bend
+    vi: dao động uốn
+    home: M3
+    source: university textbooks
+    note: the vibration of a molecule that changes the angle between two bonds
   # F5, chapter 1
   - en: time step
     vi: bước thời gian
@@ -6550,6 +6613,26 @@ entries:
     home: Q2
     source: university textbooks
     note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
+  - en: quantum measurement
+    vi: phép đo lượng tử
+    home: Q2
+    source: university textbooks
+    note: it gives one eigenvalue by chance and leaves the state that belongs to it
+  - en: Hamiltonian operator
+    vi: toán tử Hamilton
+    home: Q2
+    source: university textbooks
+    note: the operator of the energy; it moves every state in time
+  - en: commutator of two operators
+    vi: giao hoán tử của hai toán tử
+    home: Q2
+    source: university textbooks
+    note: AB - BA; the running text says giao hoán tử after the first use
+  - en: compatible observables
+    vi: các đại lượng quan sát được tương thích
+    home: Q2
+    source: university textbooks
+    note: observables with a common basis; their operators commute
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
@@ -6833,3 +6916,146 @@ entries:
     vi: pin mặt trời
     home: E2
     source: common use
+  # E2, chapter 4
+  - en: transistor
+    vi: tranzito
+    home: E2
+    source: university textbooks
+    note: E1 uses the same word
+  - en: bipolar transistor
+    vi: tranzito lưỡng cực
+    home: E2
+    source: university textbooks
+    note: also BJT
+  - en: emitter
+    vi: cực phát
+    home: E2
+    source: university textbooks
+    note: the terminal E of a bipolar transistor
+  - en: base (of a transistor)
+    vi: cực gốc
+    home: E2
+    source: university textbooks
+    note: the terminal B; some books say cực bazơ
+  - en: collector
+    vi: cực góp
+    home: E2
+    source: university textbooks
+    note: the terminal C; some books say cực colectơ
+  - en: current gain
+    vi: hệ số khuếch đại dòng điện
+    home: E2
+    source: university textbooks
+    note: beta or h_FE of a bipolar transistor
+  - en: active region
+    vi: vùng tích cực
+    home: E2
+    source: university textbooks
+    note: also vùng khuếch đại
+  - en: cut-off
+    vi: vùng ngắt
+    home: E2
+    source: university textbooks
+    note: the transistor carries no current
+  - en: saturation (of a transistor)
+    vi: bão hoà
+    home: E2
+    source: university textbooks
+    note: both junctions forward biased; the switch is fully on
+  - en: Early voltage
+    vi: điện áp Early
+    home: E2
+    source: university textbooks
+    note: after James Early
+  - en: field-effect transistor
+    vi: tranzito hiệu ứng trường
+    home: E2
+    source: university textbooks
+    note: also FET
+  - en: MOSFET
+    vi: MOSFET
+    home: E2
+    source: university textbooks
+    note: the English abbreviation is kept
+    kept: true
+  - en: gate
+    vi: cực cổng
+    home: E2
+    source: university textbooks
+    note: the terminal G of a field-effect transistor
+  - en: source (of a field-effect transistor)
+    vi: cực nguồn
+    home: E2
+    source: university textbooks
+    note: the terminal S
+  - en: drain
+    vi: cực máng
+    home: E2
+    source: university textbooks
+    note: the terminal D of a field-effect transistor
+  - en: threshold voltage
+    vi: điện áp ngưỡng
+    home: E2
+    source: university textbooks
+  - en: on resistance
+    vi: điện trở khi mở
+    home: E2
+    source: translation of the English term
+    note: the resistance of the channel of a MOSFET that is on
+  - en: flyback diode
+    vi: điốt dập
+    home: E2
+    source: common use
+    note: a diode across a coil; also điốt dập xung or điốt chống ngược
+  - en: relay
+    vi: rơle
+    home: E2
+    source: university textbooks
+    note: E1 uses the same word
+  - en: body diode
+    vi: điốt thân
+    home: E2
+    source: translation of the English term
+    note: the diode between the body and the drain of a MOSFET
+  - en: biasing
+    vi: phân cực
+    home: E2
+    source: university textbooks
+    note: setting the operating point of a transistor; also định thiên
+  - en: common-emitter stage
+    vi: tầng phát chung
+    home: E2
+    source: university textbooks
+    note: also tầng khuếch đại mắc kiểu cực phát chung
+  - en: transconductance
+    vi: hỗ dẫn
+    home: E2
+    source: university textbooks
+    note: g_m, in siemens
+  - en: small-signal model
+    vi: mô hình tín hiệu nhỏ
+    home: E2
+    source: university textbooks
+  - en: bypass capacitor
+    vi: tụ thoát
+    home: E2
+    source: university textbooks
+    note: the capacitor across the emitter resistor
+  - en: emitter degeneration
+    vi: hồi tiếp âm ở cực phát
+    home: E2
+    source: university textbooks
+    note: an emitter resistor that the signal also sees
+  - en: negative feedback
+    vi: hồi tiếp âm
+    home: E2
+    source: university textbooks
+  - en: harmonic distortion
+    vi: méo hài
+    home: E2
+    source: university textbooks
+    note: HD2 is độ méo hoạ âm bậc hai
+  - en: Miller effect
+    vi: hiệu ứng Miller
+    home: E2
+    source: university textbooks

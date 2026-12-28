@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-07-two-ladders.py in Vietnamese.
+'(a)~energies $l^2$': '(a)~năng lượng $l^2$'
+'(b)~energies $l(l + 1)$': '(b)~năng lượng $l(l + 1)$'
+'Two ladders of energy levels at the same scale. Picture a: levels at 0, 1, 4, 9 and 16, and red arrows downwards from each level to the next with the numbers 1, 3, 5 and 7. Picture b: levels at 0, 2, 6, 12 and 20, and red arrows with the numbers 2, 4, 6 and 8.': 'Hai cái thang mức năng lượng vẽ cùng tỉ lệ. Hình a: các mức ở 0, 1, 4, 9 và 16, có các mũi tên đỏ đi từ mỗi mức xuống mức dưới với các số 1, 3, 5 và 7. Hình b: các mức ở 0, 2, 6, 12 và 20, có các mũi tên đỏ với các số 2, 4, 6 và 8.'

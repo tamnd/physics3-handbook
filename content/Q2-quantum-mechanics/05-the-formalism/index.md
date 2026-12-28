@@ -16,6 +16,8 @@ The way to the answer is worth more than the answer. It needs no wavelength and 
 
 Section 1 follows one photon through three films (@sec:brk-three-films). Section 2 gives its state a name that does not depend on the angle of the films. It also finds that a wave function is an arrow (@sec:brk-kets). Section 3 asks how much of one state is in another (@sec:brk-inner-product). Section 4 puts numbers on the results, and packs a whole measurement into a small table (@sec:brk-observables).
 
+Section 5 asks what a measurement leaves behind, and collects all rules on one page (@sec:brk-measurement). Section 6 changes the basis, and solves the ammonia molecule with four numbers (@sec:brk-basis). Section 7 goes from photons back to particles: places and momenta are bases too (@sec:brk-continuous). Section 8 sets the state in motion (@sec:brk-time). Then you do the opening with your own hands (@sec:brk-films-lab), and the last section looks at seven wrong ideas (@sec:brk-misconceptions).
+
 ## Goals
 
 After this chapter you can:
@@ -24,7 +26,11 @@ After this chapter you can:
 - write a state as a ket, and find its components in two different bases;
 - compute the inner product of two states with complex components, and turn it into a probability;
 - say what an observable is, and find its possible values and their probabilities from a matrix;
-- show why the eigenvalues of a Hermitian matrix are real, and why its eigenvectors stand at right angles.
+- show why the eigenvalues of a Hermitian matrix are real, and why its eigenvectors stand at right angles;
+- follow a state through one or more measurements;
+- change from one basis to another, also from positions to momenta;
+- find how a state with two components moves in time;
+- say what the rules of quantum mechanics state, and name an experiment behind each of them.
 
 ## Prerequisites
 
@@ -40,3 +46,6 @@ Before you read on, write down your answers. You check them in the chapter.
 4. You put ten films between the crossed ones, each turned a little more than the one before. Does more light come through than with one film?
 5. You describe a photon by two numbers. A friend with other films uses two other numbers. Must one of you be wrong?
 6. A meter can show only the values $+1$ and $-1$. Can its mean value be 0.6?
+7. A photon has passed a film at $0°$ and then one at $45°$. Does it now pass a second film at $0°$ for sure?
+8. A particle is in one of three cells. A detector at the first cell stays silent. Has the state of the particle changed?
+9. Can there be a machine that makes two equal photons out of one, whatever its direction is?
