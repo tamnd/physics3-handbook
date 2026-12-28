@@ -40,12 +40,12 @@ def action(a, b):
     f.point(T1, TH1, r=2.2)
     a.caption = "trial motions and the true one"
 
-    g = ph.Frame(b, (-0.04, 0.16), (25, 38), box=(0, 0, 2.4, 2.0))
+    g = ph.Frame(b, (-0.04, 0.16), (24, 38), box=(0, 0, 2.4, 2.0))
     g.axes("a", "S", "", "mJ\\,s", xticks=(0, 0.05, 0.1, 0.15), yticks=(26, 30, 34, 38))
     av = np.linspace(-0.04, 0.16, 81)
     g.curve((av, [family_action(x) * 1e3 for x in av]), color="ink")
     b.path(g.pts([-0.04, 0.16], [S_TRUE * 1e3] * 2), color="accent", width=style.CTRL, dash="dashed")
-    b.label(g(0.12, S_TRUE * 1e3), "true motion", math=False, pos="below", size="small", gap=3, color="accent")
+    b.label(g(0.115, S_TRUE * 1e3), "true motion", math=False, pos="below", size="small", gap=3, color="accent")
     g.point(A_BEST, S_BEST * 1e3, r=2.2)
     b.label(g(A_BEST, S_BEST * 1e3), f"{S_BEST * 1e3:.2f}", pos="above", gap=4)
     g.point(0, S_STEADY * 1e3, hollow=True, r=2.2)

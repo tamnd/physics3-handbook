@@ -39,7 +39,7 @@ def expect(a, b):
     f.axes("t", "x", "s", "cm", xticks=(0, 0.2, 0.4, 0.6, 0.8), yticks=(0, 20, 40, 60, 80))
     f.curve((TR[::20], XR[::20] * 100), color="ink")
     f.curve((TC[::200], XC[::200] * 100), color="accent")
-    a.label(f(0.50, float(np.interp(0.50, TR, XR)) * 100), "ramp", math=False, pos="below right", gap=3)
+    a.label(f(0.32, 5), "ramp", math=False, pos="right", gap=0)
     a.label(f(0.40, float(np.interp(0.40, TC, XC)) * 100), "cycloid", math=False, pos="above left", gap=3,
             color="accent")
     f.point(T_PASS, X_PASS * 100, r=2.2)
