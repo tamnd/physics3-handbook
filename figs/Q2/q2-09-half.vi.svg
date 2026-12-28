@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.66pt" height="165.08pt" viewBox="0 0 375.66 165.08">
 <!-- figure q2-09-half from figs/Q2/q2-09-half.py, function half; fig:spn-half -->
-<metadata id="m3-figure">{"name": "q2-09-half", "source": "figs/Q2/q2-09-half.py", "function": "half", "labels": ["fig:spn-half"], "sha256": "099f101e5d99f4f089bb3533341fbced27e15f089a5c2ab9eb8f953a76ffea3e", "sidecar": "6231302e1ec450ee898d24e6cf1de2a1547a68709deddfac100bd3828a48f611", "alt": "Two rows with four pictures each. In the upper row an arrow in a circle points up, then 60, 120 and 180 degrees away from up, so the last one points down. In the lower row an arrow in a quarter of a circle has the axes plus z upwards and minus z to the right. It points up, then 30, 60 and 90 degrees away from up, so the last one points to the right. Dashed lines mark its two components."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-half", "source": "figs/Q2/q2-09-half.py", "function": "half", "labels": ["fig:spn-half"], "sha256": "f4672d9ac5f4a06589d2cec03358834ab99f41f6b5f18f21f608b23f36c92241", "sidecar": "6231302e1ec450ee898d24e6cf1de2a1547a68709deddfac100bd3828a48f611", "alt": "Two rows with four pictures each. In the upper row an arrow in a circle points up, then 60, 120 and 180 degrees away from up, so the last one points down. In the lower row an arrow in a quarter of a circle has the axes plus z upwards and minus z to the right. It points up, then 30, 60 and 90 degrees away from up, so the last one points to the right. Dashed lines mark its two components."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,12 +128,12 @@
 <use xlink:href="#glyph-1-0" x="49.122" y="71.102"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="14.007" y="82.67"/>
-<use xlink:href="#glyph-0-4" x="15.835" y="82.67"/>
-<use xlink:href="#glyph-0-5" x="21.613" y="82.67"/>
+<use xlink:href="#glyph-0-3" x="26.103" y="90.51"/>
+<use xlink:href="#glyph-0-4" x="27.931" y="90.51"/>
+<use xlink:href="#glyph-0-5" x="33.709" y="90.51"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="25.652" y="82.67"/>
+<use xlink:href="#glyph-0-6" x="37.748" y="90.51"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="68.019" y="154.336"/>
@@ -157,12 +157,12 @@
 <use xlink:href="#glyph-1-0" x="147.237" y="71.102"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="110.049" y="82.67"/>
-<use xlink:href="#glyph-0-4" x="111.877" y="82.67"/>
-<use xlink:href="#glyph-0-5" x="117.655" y="82.67"/>
+<use xlink:href="#glyph-0-3" x="122.117" y="90.51"/>
+<use xlink:href="#glyph-0-4" x="123.945" y="90.51"/>
+<use xlink:href="#glyph-0-5" x="129.723" y="90.51"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="121.695" y="82.67"/>
+<use xlink:href="#glyph-0-6" x="133.762" y="90.51"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="164.061" y="154.336"/>
@@ -187,12 +187,12 @@
 <use xlink:href="#glyph-1-0" x="245.353" y="71.102"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="206.092" y="82.67"/>
-<use xlink:href="#glyph-0-4" x="207.92" y="82.67"/>
-<use xlink:href="#glyph-0-5" x="213.698" y="82.67"/>
+<use xlink:href="#glyph-0-3" x="218.159" y="90.51"/>
+<use xlink:href="#glyph-0-4" x="219.987" y="90.51"/>
+<use xlink:href="#glyph-0-5" x="225.765" y="90.51"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="217.737" y="82.67"/>
+<use xlink:href="#glyph-0-6" x="229.805" y="90.51"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="260.103" y="154.336"/>
@@ -217,12 +217,12 @@
 <use xlink:href="#glyph-1-0" x="341.395" y="71.102"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="302.134" y="82.67"/>
-<use xlink:href="#glyph-0-4" x="303.962" y="82.67"/>
-<use xlink:href="#glyph-0-5" x="309.74" y="82.67"/>
+<use xlink:href="#glyph-0-3" x="314.202" y="90.51"/>
+<use xlink:href="#glyph-0-4" x="316.03" y="90.51"/>
+<use xlink:href="#glyph-0-5" x="321.808" y="90.51"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="313.779" y="82.67"/>
+<use xlink:href="#glyph-0-6" x="325.847" y="90.51"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="356.145" y="154.336"/>

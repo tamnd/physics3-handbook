@@ -22,7 +22,7 @@ Nine orbitals with $m_l = 0$, cut through the proton. Red: $\psi$ is positive. G
 
 Look at the borders between red and grey. There $\psi$ is zero, and the electron is never found. The borders come in two kinds.
 
-- *Circles.* They come from the nodes of $R$. There are $n - l - 1$ of them. In space each circle is a ball.
+- *Circles.* They come from the nodes of $R$. There are $n - l - 1$ of them. In space each circle is a sphere.
 - *Straight lines through the proton.* They come from the zeros of $Y_l^{m_l}$, and there are $l$ of them. In space a line is a plane or a cone.
 
 Together these are $n - 1$ borders. So the number of all borders fixes $n$, and the number of straight ones fixes $l$. Go one panel to the right, and one circle more appears. Go one panel down, and one line more appears.
@@ -45,7 +45,7 @@ A cut shows $\psi$. An experiment does not find $\psi$, it finds electrons at pl
 The state $2\mathrm{p}_z$ in three pictures of the same scale. (a) A cut with the sign of $\psi$. (b) The results of 900 measurements, seen from the side. (c) A surface that holds the electron in 90 of 100 measurements. In the moving figure you choose a state and let the dots come one after the other. You can also look down on the cloud from above.
 :::
 
-The cloud shows the density, and with it all balls and planes that stay empty. It does not show the sign of $\psi$. And it is easy to misread. The dots are many results, but there is one electron in the atom. It is not spread out like fog, and it is not running from dot to dot. Each dot belongs to a new atom that was prepared in the same way.
+The cloud shows the density, and with it all spheres and planes that stay empty. It does not show the sign of $\psi$. And it is easy to misread. The dots are many results, but there is one electron in the atom. It is not spread out like fog, and it is not running from dot to dot. Each dot belongs to a new atom that was prepared in the same way.
 
 ## Third picture: a surface
 
@@ -54,7 +54,7 @@ The balls and dumbbells of the poster are surfaces, @fig:hyd-three-pictures (c).
 A surface is easy to draw and shows the directions at one look. Chemists need this most. But it has the largest traps:
 
 - *It looks like a skin.* There is none. In 10 of 100 measurements the electron is outside. For the ground state the 90 percent ball has the radius $2.66\,a$. For 99 percent it is $4.20\,a$. The edge is a choice of the person who draws.
-- *It hides the inside.* The surface of 2s is a ball, like that of 1s. The empty ball at $r = 2a$ is not to be seen.
+- *It hides the inside.* The surface of 2s is a sphere, like that of 1s. The empty sphere at $r = 2a$ is not to be seen.
 - *Its colours look like charges.* They show the sign of $\psi$. The charge of the electron is negative in both halves of the dumbbell.
 
 | Picture | It shows | It hides |

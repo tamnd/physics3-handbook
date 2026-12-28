@@ -1,7 +1,7 @@
 ---
 title: Thực hành: thử các mức trên những vạch thật
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/10-hyd-levels-lab.md
-source_hash: "972cfb24"
+source_hash: "9c3fd104"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mọi công thức của chương này đều dựa vào một kết quả, $E_n
 ::: lab lab:hyd-levels (Cái còn thừa ra) {kind=data data=nist-h-lines}
 *Mục tiêu.* Từ các vạch đã đo, hãy tìm xem ba mức đầu tiên của hiđrô nằm sâu bao nhiêu, rồi so với $1/n^2$. Hãy làm như thế với đơteri. Sau đó hãy xác định xem lí thuyết mắc loại sai lệch nào.
 
-*Các con số lấy từ đâu.* Các vạch được đo ở nhiều phòng thí nghiệm, và NIST tập hợp chúng lại [@kramida2026]. @tbl:hyd-lines cho một số vạch, tính trong chân không. Mỗi vạch là một nhóm hẹp, và bảng cho vị trí giữa nhóm. Với các vạch đo trong không khí, chúng tôi đã nhân với chiết suất của không khí [@edlen1966].
+*Các con số lấy từ đâu.* Các vạch được đo ở nhiều phòng thí nghiệm, và NIST tập hợp chúng lại [@kramida2026]. @tbl:hyd-lines cho một số vạch, tính trong chân không. Mỗi vạch là một nhóm hẹp, và bảng cho vị trí giữa nhóm. Chỉ có vạch đầu tiên của đơteri là ngoại lệ, và ta sẽ trở lại với nó. Với các vạch đo trong không khí, chúng tôi đã nhân với chiết suất của không khí [@edlen1966].
 
 | Bước | Hiđrô: $\lambda$ (nm) | Bước | Đơteri: $\lambda$ (nm) |
 | --- | --- | --- | --- |
@@ -62,6 +62,8 @@ Bây giờ hãy nhìn các mức. Với $m = 2$, bốn vạch cho 27419.60, 2741
 
 : Các mức ghi bằng số sóng, tính theo $\mathrm{cm^{-1}}$. Mức nào cũng nằm sâu hơn lí thuyết nói. {#tbl:hyd-lab-result}
 
+Mức đầu tiên của đơteri có vẻ sâu hơn của hiđrô, với độ lệch lớn hơn $\qty{0.12}{cm^{-1}}$. Đó không phải là do hạt nhân. Vạch đầu tiên của đơteri là một cặp vạch, và bước sóng của nó được đo chính xác đến mức con số này thuộc về vạch mạnh hơn trong cặp. Theo các mức trong bảng của NIST, vạch mạnh hơn nằm cao hơn điểm giữa của cặp $\qty{0.12}{cm^{-1}}$. Nếu lấy điểm giữa, độ lệch của đơteri giảm còn khoảng 1,2, như ở hiđrô.
+
 Với mọi vạch trong các bảng, độ lệch là $0{,}215 \pm 0{,}010$ cho $n = 2$ và $0{,}060 \pm 0{,}004$ cho $n = 3$, @fig:hyd-lab-gaps. Vậy các độ lệch là có thật. Lí thuyết đúng đến một phần $10^5$, và ở chữ số tiếp theo thì nó sai.
 
 ::: figure fig:hyd-lab-gaps {fig=q2-08-lab-gaps width=1}
@@ -74,7 +76,7 @@ Một chút dư nhỏ đáng giá hơn một sự khớp hoàn hảo, vì nó ch
 
 *Một hằng số sai?* Nếu $R_\mathrm{H}$ quá nhỏ thì mọi mức sẽ sai theo cùng một tỉ lệ. Các tỉ lệ ở đây là 10,9, 8,0 và 5,2 phần triệu. Vậy không phải tại hằng số. Và đơteri cho thấy cùng một điều với một hằng số khác.
 
-*Kích thước của proton?* Bên trong proton, lực hút yếu hơn so với $1/r$. Điều này làm các mức nông hơn, còn các mức của ta lại sâu hơn. Ngoài ra nó còn quá nhỏ, nhỏ hơn đến trên mười nghìn lần (@ex:hyd-muon).
+*Kích thước của proton?* Bên trong proton, lực hút yếu hơn so với $1/r$. Điều này làm các mức nông hơn, còn các mức của ta lại sâu hơn. Ngoài ra nó còn quá nhỏ, chưa bằng một phần mười nghìn độ lệch ấy (@ex:hyd-muon).
 
 *Một thứ gì đó ở gần proton?* Hãy so các độ lệch với độ hụt lượng tử ở @eq:hyd-defect. Một độ hụt nhỏ làm mức sâu thêm $2R_\mathrm{H}\,\delta/n^3$. Từ các độ lệch, bạn có $\delta = 5{,}5$, 8,0 và 7,8 phần triệu cho $n = 1$, 2 và 3. Nó không phải là hằng số, nhưng thay đổi ít, trong khi chính độ lệch giảm đi 20 lần. Vậy hiđrô xử sự như natri với một cái lõi tí hon. Phần lực hút thêm vào phải nằm ở nơi electron gần proton.
 
