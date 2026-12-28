@@ -11,9 +11,7 @@ diagonal upright (dashed) and 25.9 degrees from the long edge, and the axes x an
 
 import math
 
-import numpy as np
-
-from _f4_12 import DIAG, PA, PB, PC, TD, hung, phone
+from _f4_12 import PA, PB, PC, TD, hung, phone, tilt
 
 from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph
@@ -76,8 +74,6 @@ def setup(a, b, c):
     b.caption = "from the side"
 
     centre = hung(c, 1, 0.55)
-    c.arc((0, 0), 0.5, -90.0, -90.0 + DIAG, color="ink", width=style.CTRL)
-    m = math.radians(-90.0 + DIAG / 2)
-    c.label(0.5 * np.array([math.cos(m), math.sin(m)]), "\\theta", pos=-90.0 + DIAG / 2, size="small", gap=2)
+    tilt(c, centre, 1, "\\theta")
     c.caption = "from a corner"
     assert round(float(-centre[1]) / 5, 4) == round(math.hypot(PA, PB), 4)

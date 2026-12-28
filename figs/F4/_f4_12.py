@@ -41,7 +41,8 @@ faces tinted. threads(c, tops, h) hangs a body from a ceiling on two threads h l
 is a rectangle with round corners turned by deg; phone(c, w, h, deg, centre) draws the phone with its screen.
 hung(c, side, up) draws the phone, in units of 10 cm, hanging from its top corner on the side +1 (+x) or -1 (-x) by a
 straw 7 cm long, with the threads 3.0 cm each side going up by `up`, the upright line through the corner (dashed),
-and the axes x and y of the gyroscope; it gives back the centre of the phone.
+and the axes x and y of the gyroscope; it gives back the centre of the phone. tilt(c, centre, side, text) marks the
+angle between y and the upright line.
 """
 
 import math
@@ -202,7 +203,16 @@ def hung(c, side, up):
     c.path([(0, 0.0), (0, -2 * r - 0.15)], color="muted", width=style.CONSTR, dash="dashed")
     t = math.radians(deg)
     ex, ey = np.array([math.cos(t), math.sin(t)]), np.array([-math.sin(t), math.cos(t)])
-    for e, name in ((ex, "x"), (ey, "y")):
-        c.arrow(centre, centre + 0.32 * e, color="ink", width=style.VECTOR)
-        c.label(centre + 0.32 * e, name, pos=math.degrees(math.atan2(e[1], e[0])), gap=1.5)
+    for e, name, turn in ((ex, "x", -side * 90), (ey, "y", 0)):
+        c.arrow(centre, centre + 0.26 * e, color="ink", width=style.VECTOR)
+        c.label(centre + 0.26 * e, name, pos=math.degrees(math.atan2(e[1], e[0])) + turn, gap=2)
     return centre
+
+
+def tilt(c, centre, side, text):
+    """The angle between the axis y of the hung phone and the upright line, marked at its centre with `text`."""
+    a0, a1 = sorted((90.0, 90.0 + side * DIAG))
+    c.arc(centre, 0.45, a0, a1, color="ink", width=style.CTRL)
+    end = math.radians(90.0 + side * DIAG)
+    c.label(centre + 0.45 * np.array([math.cos(end), math.sin(end)]), text, pos="left" if side > 0 else "right",
+            size="small", gap=2)

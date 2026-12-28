@@ -50,7 +50,7 @@ def wax(a, b, c):
     b.text((0.8, -SQ - 0.22), "axis", pos="right", size="small")
     b.caption = "quartz"
 
-    s = 1.9
+    s = 1.45
     c.path(ell(s * A, s * B), color="ink", width=style.CTRL, closed=True, fill=tint("ink", 0.85))
     c.path([(-s * A - 0.15, 0), (s * A + 0.25, 0)], color="muted", width=style.CONSTR, dash="dashed")
     c.point((0, 0), r=1.8)
@@ -62,16 +62,16 @@ def wax(a, b, c):
     nrm = nrm / np.linalg.norm(nrm)
     assert round(math.degrees(math.atan2(nrm[1], nrm[0])), 1) == 45.0
     c.path([(0, 0), p], color="muted", width=style.CONSTR, dash="dashed")
-    g = p + 0.62 * nrm
-    q = p + 0.7 * np.array([math.cos(t), math.sin(t)])
+    g = p + 1.0 * nrm
+    q = p + 1.1 * np.array([math.cos(t), math.sin(t)])
     c.arrow(p, g, color="ink", width=style.VECTOR)
     c.label(g, "-\\nabla T", pos="above", gap=2)
     c.arrow(p, q, color="accent", width=style.CURVE)
     c.label(q, "\\mathbf{q}", pos="right", gap=2)
     c.point(p, r=1.5)
-    c.arc(p, 0.42, WAXPT, 45.0, color="ink", width=style.CTRL)
-    m = math.radians((WAXPT + 45.0) / 2)
-    c.label(p + 0.42 * np.array([math.cos(m), math.sin(m)]), f"{45.0 - WAXPT:.1f}^\\circ", pos=math.degrees(m) - 60,
+    c.arc(p, 0.6, WAXPT, 45.0, color="ink", width=style.CTRL)
+    m = math.radians(WAXPT)
+    c.label(p + 0.6 * np.array([math.cos(m), math.sin(m)]), f"{45.0 - WAXPT:.1f}^\\circ", pos=WAXPT - 90,
             size="small", gap=2)
     c.arc((0, 0), 0.5, 0.0, WAXPT, color="ink", width=style.CTRL)
     m = math.radians(WAXPT / 2)

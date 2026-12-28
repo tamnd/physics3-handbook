@@ -2,7 +2,7 @@
 
 (a) The gyroscope when the phone hangs from a corner, turned by 10 degrees and let go: the spin about the upright line
 has the amplitude (10 degrees) * 2 pi / T = 0.879 rad/s with T = 1.248 s, so the spin about y has the amplitude
-0.879 cos 25.9 = 0.791 rad/s and the spin about x, 0.485 times as large, 0.384 rad/s, in step. No damping is drawn.
+0.879 cos 25.9 = 0.791 rad/s and the spin about x, 0.485 times as large, 0.383 rad/s, in step. No damping is drawn.
 (b) T(theta) = sqrt(T1^2 cos^2 + T2^2 sin^2) with T1 = 0.983 s and T2 = 2.017 s, the dots at 0, 25.9 and 90 degrees,
 and an open circle for the mean of the two edges, 1.500 s, at the diagonal.
 """
@@ -17,7 +17,7 @@ from phb.figlib import physics as ph
 W0 = math.radians(10.0) * 2 * math.pi / TPD
 WY, WX = W0 * math.cos(math.radians(DIAG)), W0 * math.sin(math.radians(DIAG))
 MEAN = (TP1 + TP2) / 2
-assert round(W0, 3) == 0.879 and round(WY, 3) == 0.791 and round(WX, 3) == 0.384 and round(WX / WY, 3) == 0.485
+assert round(W0, 3) == 0.879 and round(WY, 3) == 0.791 and round(WX, 3) == 0.383 and round(WX / WY, 3) == 0.485
 assert round(MEAN, 3) == 1.500
 
 

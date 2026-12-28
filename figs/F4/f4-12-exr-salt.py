@@ -38,13 +38,13 @@ def salt(c):
             site(c, (u, v, H), i + j)
             site(c, (H, u, v), i + j)
     o = np.array([-H, -H, H])
-    for e, name, pos in (((1.35, 0, 0), "x_1", "right"), ((0, 1.3, 0), "x_2", "above right"),
+    for e, name, pos in (((1.35, 0, 0), "x_1", "right"), ((0, 1.3, 0), "x_2", "left"),
                          ((0, 0, 0.6), "x_3", "left")):
         tip = o + np.array(e)
         c.arrow(P3(o), P3(tip), color="ink", width=style.VECTOR)
         c.label(P3(tip), name, pos=pos, gap=2)
-    c.path([P3(0, 0, H), P3(0, 0, H + 1.05)], color="muted", width=style.CONSTR, dash="dashed")
+    c.path([P3(0, 0, H), P3(0, 0, H + 0.8)], color="muted", width=style.CONSTR, dash="dashed")
     t = np.radians(np.linspace(-60, 200, 60))
-    ring = [P3(0.3 * math.cos(a), 0.3 * math.sin(a), H + 0.85) for a in t]
+    ring = [P3(0.3 * math.cos(a), 0.3 * math.sin(a), H + 0.6) for a in t]
     c.path(ring, color="ink", width=style.VECTOR, arrow="->")
-    c.label(P3(0.3, 0, H + 0.85), "90^\\circ", pos="right", size="small", gap=4)
+    c.label(P3(0.3, 0, H + 0.6), "90^\\circ", pos="right", size="small", gap=4)

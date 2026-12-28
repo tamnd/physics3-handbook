@@ -1,6 +1,7 @@
 """F4, Chapter 12, fig:tns-mirror. A spinning wheel and its image in a mirror, the plane x = 0.
 
-The drawing is in the oblique view P3 of _f4_12 (x to the right, z up, y into the page). The wheel has the radius 0.55
+The drawing is in the oblique view P3 of _f4_12 (x to the right, z up, y into the page); the mirror is a
+tinted upright plate 1.8 wide, seen at a slant. The wheel has the radius 0.55
 and its centre 1.3 from the mirror; omega is drawn 0.8 long from the centre. Every point of the image is the point of
 the wheel with x turned to -x, and so is the arrow that shows the way the rim moves.
 (a) The axle along x, at right angles to the mirror. The rim of the image moves the same way, so its omega (accent) is
@@ -15,17 +16,17 @@ import numpy as np
 
 from _f4_12 import P3
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import FULL, figure, style, tint
 
 R, X0, W = 0.55, 1.3, 0.8
 
-ALT = ("Two drawings, each with a mirror as an upright line in the middle and a wheel on each side, the real wheel "
-       "on the left and its image on the right. (a) The axle points at the mirror. A curved arrow on each rim shows "
-       "it turning the same way. The real omega points at the mirror; the image of that arrow, dashed, points back "
-       "at the mirror from the other side, but the highlighted omega of the image wheel points away from the "
-       "mirror, the same way in the room as the real one. (b) The axle is upright, parallel to the mirror. The real "
-       "omega points up and its image, dashed, points up too, but the curved arrows show the image wheel turning the "
-       "other way, and its highlighted omega points down.")
+ALT = ("Two drawings, each with a mirror as an upright plate in the middle, seen at a slant, and a wheel on each "
+       "side, the real wheel on the left and its image on the right. (a) The axle points at the mirror. A curved "
+       "arrow on each rim shows it turning the same way. The real omega points at the mirror; the image of that "
+       "arrow, dashed, points back at the mirror from the other side, but the highlighted omega of the image wheel "
+       "points away from the mirror, the same way in the room as the real one. (b) The axle is upright, parallel to "
+       "the mirror. The real omega points up and its image, dashed, points up too, but the curved arrows show the "
+       "image wheel turning the other way, and its highlighted omega points down.")
 
 
 def rim(axis, t0, t1, n=60):
@@ -55,8 +56,9 @@ def wheel(c, axis, side, spin):
 
 
 def mirror(c, axis):
-    h = 1.15 if axis == "x" else 0.95
-    c.path([P3(0, 0, -h), P3(0, 0, h)], color="ink", width=style.CURVE)
+    h = 1.1 if axis == "x" else 0.95
+    c.path([P3(0, -0.9, -h), P3(0, 0.9, -h), P3(0, 0.9, h), P3(0, -0.9, h)], color="ink", width=style.CTRL,
+           closed=True, fill=tint("ink", 0.9))
 
 
 @figure("f4-12-mirror", size=(FULL, 2.0), panels=2, alt=ALT)

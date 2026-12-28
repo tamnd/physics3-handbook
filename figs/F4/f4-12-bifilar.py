@@ -70,8 +70,7 @@ def bifilar(a, b):
     b.path([top, end], color="ink", width=style.CTRL)
     b.label(top + 0.45 * (end - top), "\\ell", pos="right", gap=3)
     b.arc(top, 0.35, -90.0, -90.0 + TILT, color="ink", width=style.CTRL)
-    b.label(top + 0.35 * np.array([math.sin(t / 2), -math.cos(t / 2)]), "\\frac{d\\phi}{2\\ell}", pos="below",
-            size="small", gap=3)
+    b.label(top + np.array([0.0, -0.42]), "\\frac{d\\phi}{2\\ell}", pos="left", size="small", gap=3)
     b.point(end, r=2.0)
     v = KT * np.array([-math.sin(t), math.cos(t)])
     b.arrow(end, end + v, color="ink", width=style.VECTOR)
