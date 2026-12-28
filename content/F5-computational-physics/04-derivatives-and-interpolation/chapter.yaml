@@ -1,5 +1,5 @@
 title: Derivatives and interpolation
-budget: 26  # the plan; set from the draft at the last part of the chapter (#390)
+budget: 42  # the draft of 42 pages, rounded up to even (#390)
 concepts: []
 figures: [f5-04-opening, f5-04-secants, f5-04-vee, f5-04-richardson, f5-04-runge, f5-04-sprint, f5-04-noise, f5-04-lab]
 sims: [drv-best-step]

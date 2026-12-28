@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: vận tốc từ một chiếc điện thoại"
 source: content/F5-computational-physics/04-derivatives-and-interpolation/06-drv-phone-lab.md
-source_hash: "8ad5d54c"
+source_hash: "71239b5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,8 +109,8 @@ Với gia tốc hãm không đổi, tốc độ giảm theo một đường th�
 
 $$ v_\mathrm{p} = a_\mathrm{f}(t_\mathrm{s} - t_\mathrm{p}) = 2.451 \times 0.465 = 1.140\ \mathrm{m/s}. $$
 
-Mỗi thời điểm trong hai thời điểm đó nằm đâu đó trong phạm vi nửa khoảng lấy mẫu, $\pm 0{,}005$ s, quanh giá trị của nó. Một phân bố chữ nhật có bề rộng đó có độ bất định chuẩn $0{,}005/\sqrt3 = 0{,}0029$ s. Hai thời điểm là độc lập, nên $u(t_\mathrm{s} - t_\mathrm{p}) = 0{,}0041$ s, bằng 0,88 phần trăm của 0,465 s. Gia tốc hãm góp thêm 0,19 phần trăm. Gộp lại, ta có $v_\mathrm{p} = 1{,}140 \pm 0{,}010$ m/s. Tốc độ trong mô hình là 1,143 m/s tại 1,16 s, nằm trong phạm vi độ bất định.
+Mỗi thời điểm ấy chỉ được biết trong phạm vi nửa khoảng lấy mẫu, $\pm 0{,}005$ s, quanh giá trị đã lấy. Một phân bố chữ nhật có nửa bề rộng đó có độ bất định chuẩn $0{,}005/\sqrt3 = 0{,}0029$ s. Hai thời điểm là độc lập, nên $u(t_\mathrm{s} - t_\mathrm{p}) = 0{,}0041$ s, bằng 0,88 phần trăm của 0,465 s. Gia tốc hãm góp thêm 0,19 phần trăm. Gộp lại, ta có $v_\mathrm{p} = 1{,}140 \pm 0{,}010$ m/s. Tốc độ trong mô hình là 1,143 m/s tại 1,16 s, nằm trong phạm vi độ bất định.
 
 Trong đoạn trượt, điện thoại đi được quãng đường $v_\mathrm{p}(t_\mathrm{s} - t_\mathrm{p})/2 = 0{,}265$ m. Độ bất định tương đối của quãng đường đó là $\sqrt{(2 \times 0{,}0088)^2 + 0{,}0019^2} = 1{,}8$ phần trăm, nên nó bằng $0{,}265 \pm 0{,}005$ m. Thước cho $0{,}363 \pm 0{,}002$ m tính từ vạch xuất phát. Hiệu số, $0{,}098 \pm 0{,}005$ m, là quãng đường đi được trước 1,16 s. Con số đó có hợp lí không? Điện thoại rời chỗ gần 1,02 s và đạt 1,14 m/s lúc 1,16 s. Trong 0,14 s đó, tốc độ trung bình của nó nằm giữa 0 và 1,14 m/s. Vậy trong lúc đẩy, điện thoại đi được từ 0 đến 0,16 m, và 0,098 m nằm trong khoảng đó. Muốn kiểm tra chặt hơn, cần toàn bộ bản ghi tốc độ trong lúc đẩy, và việc đó cần một tích phân, chủ đề của chương sau.
 
-Bản ghi của chính bạn sẽ khác. Một gia tốc kế thật có lọc các số đọc, nên bước nhảy lúc dừng bị trải ra trên vài số đọc. Độ lệch không có thể trôi, và mặt bàn có thể không nằm ngang. Một độ nghiêng 1° cộng thêm $g \sin 1° = 0{,}17$ m/s² vào mọi số đọc dọc theo mặt nghiêng, nên hãy đo độ lệch không cả trước và sau thí nghiệm.
+Bản ghi của chính bạn sẽ khác. Một gia tốc kế thật thường lọc các số đọc, nên bước nhảy lúc dừng bị trải ra trên vài số đọc. Độ lệch không có thể trôi, và mặt bàn có thể không nằm ngang. Một độ nghiêng 1° cộng thêm $g \sin 1° = 0{,}17$ m/s² vào mọi số đọc dọc theo mặt nghiêng, nên hãy đo độ lệch không cả trước và sau thí nghiệm.

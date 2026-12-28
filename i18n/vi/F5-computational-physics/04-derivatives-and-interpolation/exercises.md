@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/04-derivatives-and-interpolation/exercises.md
-source_hash: "22e60bd7"
+source_hash: "569ca099"
 translator: agent
 reviewed_by: ""
 ---

@@ -13,7 +13,7 @@ Return to your predictions at the start of the chapter. (a) What is the error of
 :::
 
 ::: exercise exr:drv-gay {level=2 kind=computation}
-Tyson Gay ran second in the same race. The data set `berlin-2009-100m` gives his times at the eleven marks from 0 to 100 m as 0.144, 1.91, 2.93, 3.84, 4.70, 5.54, 6.36, 7.19, 8.02, 8.86 and 9.71 s. Take a standard uncertainty of 0.02 s for each time, independent between marks. (a) Find his mean speed over each 10 m. Over which stretch is it largest? (b) Find his speed at 50 m by the forward, backward and central differences, each with its uncertainty. (c) The laser record gives his top speed as 12.20 m/s at 55.23 m [@graubner2011]. Does it agree with (a)? (d) Bolt's largest mean speed over 10 m is 12.35 m/s, over 60 to 70 m. Without the laser record, can the splits show that Bolt's top speed was higher than Gay's?
+Tyson Gay ran second in the same race. The data set `berlin-2009-100m` gives his times at the eleven marks from 0 to 100 m. They are 0.144, 1.91, 2.93, 3.84, 4.70, 5.54, 6.36, 7.19, 8.02, 8.86 and 9.71 s. Take a standard uncertainty of 0.02 s for each time, independent between marks. (a) Find his mean speed over each 10 m. Over which stretch is it largest? (b) Find his speed at 50 m by the forward, backward and central differences, each with its uncertainty. (c) The laser record gives his top speed as 12.20 m/s at 55.23 m [@graubner2011]. Does it agree with (a)? (d) Bolt's largest mean speed over 10 m is 12.35 m/s, over 60 to 70 m. Without the laser record, can the splits show that Bolt's top speed was higher than Gay's?
 :::
 
 ## The best step
@@ -45,7 +45,7 @@ $$ \frac{f(x - 2k) - 8f(x - k) + 8f(x + k) - f(x + 2k)}{12k}. $$
 :::
 
 ::: exercise exr:drv-chebyshev-sine {level=2 kind=computation}
-(a) Map the Chebyshev nodes to $[a; b]$ as in @sec:drv-interpolation. Show that the node product then satisfies $\lvert w(x) \rvert \le 2\big((b - a)/4\big)^{n+1}$. (b) Use @eq:drv-interp-error to bound the error of the polynomial through 11 Chebyshev nodes of $\sin x$ on $[0; \pi]$. (c) How many Chebyshev nodes make the bound smaller than $10^{-12}$?
+(a) Map the Chebyshev nodes to $[a, b]$ as in @sec:drv-interpolation. Show that the node product then satisfies $\lvert w(x) \rvert \le 2\big((b - a)/4\big)^{n+1}$. (b) Use @eq:drv-interp-error to bound the error of the polynomial through 11 Chebyshev nodes of $\sin x$ on $[0, \pi]$. (c) How many Chebyshev nodes make the bound smaller than $10^{-12}$?
 :::
 
 ::: exercise exr:drv-spline-decay {level=2 kind=derivation}

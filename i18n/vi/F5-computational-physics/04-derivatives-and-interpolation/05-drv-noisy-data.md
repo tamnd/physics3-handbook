@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm của số liệu đo
 source: content/F5-computational-physics/04-derivatives-and-interpolation/05-drv-noisy-data.md
-source_hash: "9a7b347f"
+source_hash: "2910e599"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ func ExampleLineSlope() {
 }
 ```
 
-Sai số giảm từ 0,065 m/s ở $h = 0{,}01$ s xuống 0,019 m/s ở $h = 0{,}04$ s, rồi lại tăng ở các bước dài hơn. Nhiễu và sai số cắt cụt độc lập với nhau, nên các bình phương trung bình của chúng cộng lại. Sai số cắt cụt có bình phương trung bình $(A\omega^3 h^2/6)^2/2$, vì $\cos^2$ có trung bình $1/2$ trên một chu kì. Cùng với nhiễu từ @eq:drv-noise, điều này dự đoán 0,071; 0,035; 0,018; 0,021 và 0,075 m/s cho năm bước. Các giá trị đo được khớp với dự đoán trong phạm vi 10 phần trăm. Ở $h = 0{,}16$ s, ước lượng Taylor hơi cao, vì $\omega h = 1$ không nhỏ.
+Sai số giảm từ 0,065 m/s ở $h = 0{,}01$ s xuống 0,019 m/s ở $h = 0{,}04$ s, rồi lại tăng ở các bước dài hơn. Các chấm rỗng trên @fig:drv-noise (b) biểu diễn các sai số này. Nhiễu và sai số cắt cụt độc lập với nhau, nên các bình phương trung bình của chúng cộng lại. Sai số cắt cụt có bình phương trung bình $(A\omega^3 h^2/6)^2/2$, vì $\cos^2$ có trung bình $1/2$ trên một chu kì. Cùng với nhiễu từ @eq:drv-noise, điều này dự đoán 0,071; 0,035; 0,018; 0,021 và 0,075 m/s cho năm bước. Các giá trị đo được khớp với dự đoán trong phạm vi 10 phần trăm. Ở $h = 0{,}16$ s, ước lượng Taylor hơi cao, vì $\omega h = 1$ không nhỏ.
 
 ## Một đường thẳng qua cửa sổ
 

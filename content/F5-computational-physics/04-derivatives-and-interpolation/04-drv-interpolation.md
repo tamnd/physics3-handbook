@@ -50,7 +50,7 @@ The error has two factors. The derivative depends on $f$. The node product depen
 
 ## Runge's function
 
-In 1901 Carl Runge took the function $f(x) = 1/(1 + 25x^2)$ on $[-1; 1]$ [@trefethen2019, Chapter 13]. It is a smooth bump with no corner. He put polynomials through it at more and more equally spaced nodes, and they got worse. The test below repeats his experiment. It prints the largest error on 2001 points of $[-1; 1]$, for 5 to 21 nodes. In the code, `n` counts the nodes, so the degree is `n - 1`. The other columns are explained below.
+In 1901 Carl Runge took the function $f(x) = 1/(1 + 25x^2)$ on $[-1, 1]$ [@trefethen2019, Chapter 13]. It is a smooth bump with no corner. He put polynomials through it at more and more equally spaced nodes, and they got worse. The test below repeats his experiment. It prints the largest error on 2001 points of $[-1, 1]$, for 5 to 21 nodes. In the code, `n` counts the nodes, so the degree is `n - 1`. The other columns are explained below.
 
 ```go file=examples/F5/spline/spline_test.go region=rungeexample
 func ExampleLagrange() {
@@ -82,16 +82,16 @@ Both factors of @eq:drv-interp-error play a part. The function has the series $f
 The node product makes it worse near the ends. For 11 equal nodes, $\lvert w(x) \rvert$ reaches $8.53 \times 10^{-3}$ at $x = \pm 0.943$. That is 87 times its largest value for $\lvert x \rvert \le 0.1$. So the error is largest between the outer nodes.
 
 ::: figure fig:drv-runge {fig=f5-04-runge width=1}
-Interpolating Runge's function $1/(1 + 25x^2)$ on $[-1; 1]$. (a) The function (black) and the polynomial of degree 10 through 11 equally spaced nodes (hollow dots, dashed curve). The accent dots and curve show the polynomial through 11 Chebyshev nodes. (b) The largest error on $[-1; 1]$ against the number of nodes. Hollow dots: polynomial on equally spaced nodes. Accent dots: polynomial on Chebyshev nodes. Black dots: natural cubic spline on equally spaced nodes.
+Interpolating Runge's function $1/(1 + 25x^2)$ on $[-1, 1]$. (a) The function (black) and the polynomial of degree 10 through 11 equally spaced nodes (hollow dots, dashed curve). The accent dots and curve show the polynomial through 11 Chebyshev nodes. (b) The largest error on $[-1, 1]$ against the number of nodes. Hollow dots: polynomial on equally spaced nodes. Accent dots: polynomial on Chebyshev nodes. Black dots: natural cubic spline on equally spaced nodes.
 :::
 
 ## Chebyshev nodes
 
-If you may choose the nodes, choose them to make the largest $\lvert w \rvert$ small. On $[-1; 1]$ the best choice for $n + 1$ nodes is
+If you may choose the nodes, choose them to make the largest $\lvert w \rvert$ small. On $[-1, 1]$ the best choice for $n + 1$ nodes is
 
 $$ x_k = \cos \frac{(2k + 1)\pi}{2n + 2}, \qquad k = 0, 1, \dots, n. $$ {#eq:drv-chebyshev}
 
-These are the *Chebyshev nodes*. They are the shadows on the axis of $n + 1$ points spread evenly over a half circle, so they crowd towards the ends. For them, $\lvert w(x) \rvert \le 2^{-n}$ on the whole interval. No other choice of nodes gives a smaller maximum. For 11 nodes the bound is $2^{-10} = 9.77 \times 10^{-4}$, nearly nine times below the $8.53 \times 10^{-3}$ of equal spacing. On another interval $[a; b]$, map each node to $(a + b)/2 + (b - a) x_k/2$:
+These are the *Chebyshev nodes*. They are the shadows on the axis of $n + 1$ points spread evenly over a half circle, so they crowd towards the ends. For them, $\lvert w(x) \rvert \le 2^{-n}$ on the whole interval. No other choice of nodes gives a smaller maximum. For 11 nodes the bound is $2^{-10} = 9.77 \times 10^{-4}$, nearly nine times below the $8.53 \times 10^{-3}$ of equal spacing. On another interval $[a, b]$, map each node to $(a + b)/2 + (b - a) x_k/2$:
 
 ```go file=examples/F5/spline/spline.go region=nodes
 // Equal returns n equally spaced nodes from a to b, both ends included.
@@ -120,11 +120,11 @@ In the table above, the Chebyshev error falls with every row, from 0.40 with 5 n
 
 ## Cubic splines
 
-Instead of one polynomial of high degree, join many of low degree. A *cubic spline* is a cubic on each interval $[x_i; x_{i+1}]$. Each cubic passes through the values at both ends of its interval. At each inner node, the first and second derivatives of the two cubics agree. So the curve has no corner and no jump in its curvature. The name comes from the thin strips of wood that draughtsmen bent through pegs to draw smooth curves.
+Instead of one polynomial of high degree, join many of low degree. A *cubic spline* is a cubic on each interval $[x_i, x_{i+1}]$. Each cubic passes through the values at both ends of its interval. At each inner node, the first and second derivatives of the two cubics agree. So the curve has no corner and no jump in its curvature. The name comes from the thin strips of wood that draughtsmen bent through pegs to draw smooth curves.
 
 Count the conditions. There are $n$ intervals with 4 coefficients each, $4n$ unknowns. The values give $2n$ conditions, and the derivatives give $2(n - 1)$ at the inner nodes. Two conditions are missing. The *natural* spline takes a second derivative of 0 at both ends.
 
-The unknowns are best taken as the second derivatives $m_i$ at the nodes [@press2007, Section 3.3]. On each interval the second derivative of a cubic is linear, so it runs from $m_i$ to $m_{i+1}$. Integrate it twice, and fix the two constants by the values $y_i$ and $y_{i+1}$. With $h_i = x_{i+1} - x_i$, $A = (x_{i+1} - x)/h_i$ and $B = 1 - A$, the cubic on $[x_i; x_{i+1}]$ is
+The unknowns are best taken as the second derivatives $m_i$ at the nodes [@press2007, Section 3.3]. On each interval the second derivative of a cubic is linear, so it runs from $m_i$ to $m_{i+1}$. Integrate it twice, and fix the two constants by the values $y_i$ and $y_{i+1}$. With $h_i = x_{i+1} - x_i$, $A = (x_{i+1} - x)/h_i$ and $B = 1 - A$, the cubic on $[x_i, x_{i+1}]$ is
 
 $$ s(x) = A y_i + B y_{i+1} + \left[(A^3 - A) m_i + (B^3 - B) m_{i+1}\right] \frac{h_i^2}{6}. $$ {#eq:drv-spline-piece}
 
@@ -192,7 +192,7 @@ func (s *Spline) Slope(t float64) float64 {
 }
 ```
 
-How good is a spline? Let $f$ have four continuous derivatives, and let the end conditions hold for $f$ as well. Then the error of the spline falls as $h^4$ and the error of its slope as $h^3$, where $h$ is the largest interval. For the sine on $[0; \pi]$ the natural conditions hold, since $\sin'' = -\sin$ vanishes at both ends. With 11, 21, 41 and 81 nodes the largest value error falls by a factor of about 16 at each halving of $h$. The largest slope error falls by about 8. For the cosine on the same interval the natural conditions are false, since $\cos''$ is $-1$ at 0. There the largest errors sit at the ends and fall only by 4 and 2. A wrong end condition spoils the spline near the ends.
+How good is a spline? Let $f$ have four continuous derivatives, and let the end conditions hold for $f$ as well. Then the error of the spline falls as $h^4$ and the error of its slope as $h^3$, where $h$ is the largest interval. For the sine on $[0, \pi]$ the natural conditions hold, since $\sin'' = -\sin$ vanishes at both ends. With 11, 21, 41 and 81 nodes the largest value error falls by a factor of about 16 at each halving of $h$. The largest slope error falls by about 8. For the cosine on the same interval the natural conditions are false, since $\cos''$ is $-1$ at 0. There the largest errors sit at the ends and fall only by 4 and 2. A wrong end condition spoils the spline near the ends.
 
 On Runge's function the spline does well; see the last column of the table. Its error is below the Chebyshev error in every row, with equally spaced nodes.
 
@@ -296,6 +296,6 @@ Between the marks the uncertainty is larger still. At 64.6 m it is 0.56 m/s, so 
 
 ::: check chk:drv-interpolation
 1. Find the polynomial of degree at most 2 through the points $(0, 1)$, $(1, 3)$ and $(2, 7)$.
-2. How many Chebyshev nodes on $[-1; 1]$ keep $\lvert w(x) \rvert$ below $10^{-6}$?
-3. A natural spline is put through points of $f(x) = x^2$ on $[0; 1]$. Is the spline equal to $x^2$? Why?
+2. How many Chebyshev nodes on $[-1, 1]$ keep $\lvert w(x) \rvert$ below $10^{-6}$?
+3. A natural spline is put through points of $f(x) = x^2$ on $[0, 1]$. Is the spline equal to $x^2$? Why?
 :::

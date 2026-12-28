@@ -156,9 +156,9 @@ Their derivatives with respect to $s$ are $(2s - h)/(2h^2)$, $-2s/h^2$ and $(2s 
 :::
 
 ::: solution exr:drv-chebyshev-sine
-(a) Let $c = (a + b)/2$ and $r = (b - a)/2$. A point of $[a; b]$ is $x = c + r t$ with $t$ in $[-1; 1]$, and the nodes are $x_k = c + r t_k$. Each factor of the node product is $x - x_k = r(t - t_k)$. So $w(x) = r^{n+1} \prod_k (t - t_k)$, and the product over the Chebyshev nodes is at most $2^{-n}$. This gives $\lvert w \rvert \le r^{n+1} 2^{-n} = 2\big((b - a)/4\big)^{n+1}$.
+(a) Let $c = (a + b)/2$ and $r = (b - a)/2$. A point of $[a, b]$ is $x = c + r t$ with $t$ in $[-1, 1]$, and the nodes are $x_k = c + r t_k$. Each factor of the node product is $x - x_k = r(t - t_k)$. So $w(x) = r^{n+1} \prod_k (t - t_k)$, and the product over the Chebyshev nodes is at most $2^{-n}$. This gives $\lvert w \rvert \le r^{n+1} 2^{-n} = 2\big((b - a)/4\big)^{n+1}$.
 
-(b) With 11 nodes, $n = 10$. Every derivative of the sine is at most 1 in size. On $[0; \pi]$, $b - a = \pi$, so the bound is $(\pi/2)^{11}\,2^{-10}/11! = 3.51 \times 10^{-9}$. A run of `Lagrange` on 2001 points gives the largest error $4.4 \times 10^{-10}$, inside the bound.
+(b) With 11 nodes, $n = 10$. Every derivative of the sine is at most 1 in size. On $[0, \pi]$, $b - a = \pi$, so the bound is $(\pi/2)^{11}\,2^{-10}/11! = 3.51 \times 10^{-9}$. A run of `Lagrange` on 2001 points gives the largest error $4.4 \times 10^{-10}$, inside the bound.
 
 (c) The bound $(\pi/2)^{n+1}\,2^{-n}/(n + 1)!$ is $1.39 \times 10^{-11}$ for 13 nodes and $7.80 \times 10^{-13}$ for 14 nodes. So 14 nodes are enough.
 :::
@@ -194,7 +194,7 @@ Their derivatives with respect to $s$ are $(2s - h)/(2h^2)$, $-2s/h^2$ and $(2s 
 :::
 
 ::: solution exr:drv-phone-sum
-(a) $\mu = a_\mathrm{f}/g = 2.451/9.81 = 0.2499$. The noise gives $u(a_\mathrm{f}) = 0.005$ m/s², so $u(\mu) = 0.005/9.81 = 0.0005$, if $g$ is taken as exact. On a table that is not level, the tilt adds a larger error.
+(a) Take $g = 9.81$ m/s² as exact, and the unrounded $a_\mathrm{f} = 2.4514$ m/s². Then $\mu = a_\mathrm{f}/g = 0.2499$. The noise gives $u(a_\mathrm{f}) = 0.005$ m/s², so $u(\mu) = u(a_\mathrm{f})/g = 0.0005$. On a table that is not level, the tilt adds a larger error.
 
 (b) Each reading stands for the acceleration over the 0.01 s around it, from 0.005 s before to 0.005 s after. So the sum is the change of the speed from 0.995 s to 1.155 s. The phone was at rest until about 1.02 s, so the sum is the speed at 1.155 s. In the last 0.005 s before 1.16 s the phone slows by $2.451 \times 0.005 = 0.012$ m/s. That gives $1.154 - 0.012 = 1.142$ m/s at 1.16 s. It agrees with $v_\mathrm{p} = 1.140 \pm 0.010$ m/s from the slide, and with the 1.143 m/s of the model.
 

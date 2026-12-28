@@ -9,7 +9,7 @@ A smaller step reduces the truncation error, and it raises every error that is d
 :::
 
 ::: misconception mis:drv-more-points (A polynomial through more points fits better)
-Through equally spaced points of Runge's function, the polynomial gets worse with every row of the table in @sec:drv-interpolation. With 21 points its error is 60, while the function lies between 0 and 1. The error formula @eq:drv-interp-error shows why. The node product grows near the ends, and the high derivatives of the function grow faster than the factorial. More points help when they are Chebyshev nodes, or when they are joined by a spline instead of one polynomial. With measured values, a curve through every point also follows every error. A fit with fewer parameters, such as the line through a window of readings, does better (@sec:drv-noisy-data).
+Through equally spaced points of Runge's function, the polynomial gets worse with every row of the table in @sec:drv-interpolation. With 21 points its error is about 60, while the function lies between 0 and 1. The error formula @eq:drv-interp-error shows why. The node product grows near the ends, and the high derivatives of the function grow faster than the factorial. More points help when they are Chebyshev nodes, or when they are joined by a spline instead of one polynomial. With measured values, a curve through every point also follows every error. A fit with fewer parameters, such as the line through a window of readings, does better (@sec:drv-noisy-data).
 :::
 
 ::: misconception mis:drv-data-derivative (The derivative of data is as good as the data)

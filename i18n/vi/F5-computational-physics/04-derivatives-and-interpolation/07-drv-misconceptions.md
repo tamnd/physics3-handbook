@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F5-computational-physics/04-derivatives-and-interpolation/07-drv-misconceptions.md
-source_hash: "0453ac8a"
+source_hash: "f5d68df0"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bước nhỏ hơn làm giảm sai số cắt cụt, nhưng nó làm tăng mọi
 :::
 
 ::: misconception mis:drv-more-points (Đa thức qua càng nhiều điểm thì càng khớp)
-Qua các điểm cách đều của hàm Runge, đa thức tệ hơn sau mỗi dòng của bảng trong @sec:drv-interpolation. Với 21 điểm, sai số của nó là 60, trong khi hàm số chỉ nằm giữa 0 và 1. Công thức sai số @eq:drv-interp-error cho thấy lí do. Tích nút tăng gần hai đầu, và các đạo hàm cấp cao của hàm số tăng nhanh hơn giai thừa. Thêm điểm chỉ có ích khi đó là các nút Chebyshev, hoặc khi chúng được nối bằng một spline thay vì một đa thức duy nhất. Với các giá trị đo, một đường cong đi qua mọi điểm cũng đi theo mọi sai số. Một phép khớp với ít tham số hơn, như đường thẳng qua một cửa sổ số đọc, cho kết quả tốt hơn (@sec:drv-noisy-data).
+Qua các điểm cách đều của hàm Runge, đa thức tệ hơn sau mỗi dòng của bảng trong @sec:drv-interpolation. Với 21 điểm, sai số của nó vào khoảng 60, trong khi hàm số chỉ nằm giữa 0 và 1. Công thức sai số @eq:drv-interp-error cho thấy lí do. Tích nút tăng gần hai đầu, và các đạo hàm cấp cao của hàm số tăng nhanh hơn giai thừa. Thêm điểm chỉ có ích khi đó là các nút Chebyshev, hoặc khi chúng được nối bằng một spline thay vì một đa thức duy nhất. Với các giá trị đo, một đường cong đi qua mọi điểm cũng đi theo mọi sai số. Một phép khớp với ít tham số hơn, như đường thẳng qua một cửa sổ số đọc, cho kết quả tốt hơn (@sec:drv-noisy-data).
 :::
 
 ::: misconception mis:drv-data-derivative (Đạo hàm của số liệu cũng tốt như chính số liệu)

@@ -56,7 +56,7 @@ func ExampleLineSlope() {
 }
 ```
 
-The error falls from 0.065 m/s at $h = 0.01$ s to 0.019 m/s at $h = 0.04$ s, and grows again at longer steps. The noise and the truncation are independent, so their mean squares add. The truncation error has the mean square $(A\omega^3 h^2/6)^2/2$, because $\cos^2$ averages to $1/2$ over a period. With the noise from @eq:drv-noise, this predicts 0.071, 0.035, 0.018, 0.021 and 0.075 m/s for the five steps. The measured values agree within 10 percent. At $h = 0.16$ s the Taylor estimate runs high, because $\omega h = 1$ is not small.
+The error falls from 0.065 m/s at $h = 0.01$ s to 0.019 m/s at $h = 0.04$ s, and grows again at longer steps. The hollow dots of @fig:drv-noise (b) show these errors. The noise and the truncation are independent, so their mean squares add. The truncation error has the mean square $(A\omega^3 h^2/6)^2/2$, because $\cos^2$ averages to $1/2$ over a period. With the noise from @eq:drv-noise, this predicts 0.071, 0.035, 0.018, 0.021 and 0.075 m/s for the five steps. The measured values agree within 10 percent. At $h = 0.16$ s the Taylor estimate runs high, because $\omega h = 1$ is not small.
 
 ## A line through the window
 

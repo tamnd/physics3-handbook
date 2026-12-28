@@ -1,7 +1,7 @@
 ---
 title: Nội suy
 source: content/F5-computational-physics/04-derivatives-and-interpolation/04-drv-interpolation.md
-source_hash: "49caf9df"
+source_hash: "7fc3f762"
 translator: agent
 reviewed_by: ""
 ---

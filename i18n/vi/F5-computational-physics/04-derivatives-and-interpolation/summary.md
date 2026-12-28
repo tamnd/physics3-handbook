@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/04-derivatives-and-interpolation/summary.md
-source_hash: "1f02c73a"
+source_hash: "0dff1272"
 translator: agent
 reviewed_by: ""
 ---

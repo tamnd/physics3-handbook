@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/04-derivatives-and-interpolation/solutions.md
-source_hash: "2474dc5c"
+source_hash: "07bc56aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -198,7 +198,7 @@ $$ L_- = \frac{s(s - h)}{2h^2}, \qquad L_0 = -\frac{(s + h)(s - h)}{h^2}, \qquad
 :::
 
 ::: solution exr:drv-phone-sum
-(a) $\mu = a_\mathrm{f}/g = 2{,}451/9{,}81 = 0{,}2499$. Nhiễu cho $u(a_\mathrm{f}) = 0{,}005$ m/s², nên $u(\mu) = 0{,}005/9{,}81 = 0{,}0005$, nếu coi $g$ là chính xác. Trên một mặt bàn không nằm ngang, độ nghiêng gây ra một sai số lớn hơn.
+(a) Coi $g = 9{,}81$ m/s² là chính xác, và lấy giá trị chưa làm tròn $a_\mathrm{f} = 2{,}4514$ m/s². Khi đó $\mu = a_\mathrm{f}/g = 0{,}2499$. Nhiễu cho $u(a_\mathrm{f}) = 0{,}005$ m/s², nên $u(\mu) = u(a_\mathrm{f})/g = 0{,}0005$. Trên một mặt bàn không nằm ngang, độ nghiêng gây ra một sai số lớn hơn.
 
 (b) Mỗi số đọc đại diện cho gia tốc trong 0,01 s quanh nó, từ 0,005 s trước tới 0,005 s sau. Vậy tổng là độ biến thiên của tốc độ từ 0,995 s tới 1,155 s. Điện thoại đứng yên cho tới khoảng 1,02 s, nên tổng chính là tốc độ tại 1,155 s. Trong 0,005 s cuối trước 1,16 s, điện thoại chậm đi $2{,}451 \times 0{,}005 = 0{,}012$ m/s. Từ đó tốc độ tại 1,16 s là $1{,}154 - 0{,}012 = 1{,}142$ m/s. Giá trị này khớp với $v_\mathrm{p} = 1{,}140 \pm 0{,}010$ m/s tính từ đoạn trượt, và với 1,143 m/s của mô hình.
 
