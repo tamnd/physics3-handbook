@@ -12,9 +12,9 @@ The parabolas y = x/2 + a x (2 - x): 1.0096, 0.8625, 0.8302 and 0.8808 s for a =
 time 0.8301 s at a = 0.52.
 
 cycloid_through(X, H)  phi and R of the cycloid from the start through the end (X, H).
-cycloid(phi, R)        the points x = R (phi - sin phi), y = R (1 - cos phi) for an array phi.
+cycloid(phi, R)        the points x = R (phi - sin phi), y = R (1 - cos phi) = 2 R sin^2(phi/2).
 circle(th)             the points of the circle track for the angle th turned from the start, x = r (1 - cos th),
-                       y = r sin th.
+                       y = r sin th (the forms with sin^2 keep the first steps of a dense track apart).
 walk(x, y, k)          the times at the points of a track given by dense arrays x, y from the start, for a bead
                        (k = 1) or a rolling marble (k = 7/5): the sum of ds/v with v at the middle of each step.
 at_time(t, ts, x, y)   the point of the track reached at the time t.
@@ -53,7 +53,7 @@ def cycloid_through(x, h):
 
 def cycloid(phi, r):
     phi = np.asarray(phi, float)
-    return r * (phi - np.sin(phi)), r * (1 - np.cos(phi))
+    return r * (phi - np.sin(phi)), 2 * r * np.sin(phi / 2) ** 2
 
 
 PHI, R = cycloid_through(X, H)
@@ -67,7 +67,7 @@ TH_END = math.pi - math.acos(0.6)
 
 def circle(th):
     th = np.asarray(th, float)
-    return R_CIRC * (1 - np.cos(th)), R_CIRC * np.sin(th)
+    return 2 * R_CIRC * np.sin(th / 2) ** 2, R_CIRC * np.sin(th)
 
 
 def walk(x, y, k=1.0):

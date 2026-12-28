@@ -1,7 +1,7 @@
 """F4, Chapter 13, fig:var-variation. A path, a changed path and the change, in arbitrary units.
 
 Above: the path y = 0.5 + 0.2 x + 0.2 sin(1.3 x) from x1 = 0 to x2 = 3 (ink) and y + eps eta with eps = 0.25 and
-eta = sin(pi x/3) + 0.35 sin(2 pi x/3) (accent), with eps eta marked at x = 2.2. Below: eta (ink), zero at x1 and
+eta = sin(pi x/3) + 0.35 sin(2 pi x/3) (accent), with eps eta marked at x = 1.0. Below: eta (ink), zero at x1 and
 x2, and a narrow bump 0.8 exp(-((x - 1.9)/0.15)^2) about x0 = 1.9 (dashed), which is zero outside a short stretch.
 """
 
@@ -12,7 +12,7 @@ import numpy as np
 from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph
 
-EPS, XM, X0 = 0.25, 2.2, 1.9
+EPS, XM, X0 = 0.25, 1.0, 1.9
 
 ALT = ("Above, two curves between the same two end points over x 1 and x 2: a path y of x, and the changed path y "
        "plus epsilon eta, which lies a little above it in between. A short double arrow marks the gap epsilon eta "

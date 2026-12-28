@@ -24,7 +24,7 @@ RU = 3.3
 HU = V / (math.pi * RU ** 2)
 assert round(HU, 2) == 9.65 and round(2 * math.pi * RU ** 2 + 2 * math.pi * RU * HU, 1) == 268.4
 LEVELS = (200.0, 264.0, 340.0, 420.0)
-SPOT = {200.0: 3.5, 264.0: 3.5, 340.0: 3.5, 420.0: 10.0}
+SPOT = {200.0: 3.5, 264.0: 3.5, 340.0: 6.0, 420.0: 13.0}
 
 ALT = ("A graph with the radius r of a can across, 2 to 6 centimetres, and its height h up, 2 to 15 centimetres. "
        "Four curved contour lines of the area of metal, 200, 264, 340 and 420 square centimetres, run from the "

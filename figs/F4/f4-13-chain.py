@@ -3,7 +3,7 @@
 A chain 2.0 m long between nails 1.5 m apart at the same height, drawn in metres. The catenary
 z = a cosh(x/a) - a cosh(0.75/a) with a = 0.555 m (from sinh u = 4u/3, u = 1.3512) sags 0.589 m and leaves the
 nails at 61.0 degrees below the level. The parabola z = k x^2 - k 0.75^2 with k = 1.066 per metre, of the same
-length 2.0 m, sags 0.600 m (dashed). The two differ by at most 1.1 cm.
+length 2.0 m, sags 0.600 m (dashed). The two differ by at most 1.6 cm, at 0.57 m from the middle.
 """
 
 import math
@@ -22,7 +22,7 @@ assert round(math.degrees(math.atan(math.sinh(S / A_CHAIN))), 1) == 61.0
 xs = np.linspace(-S, S, 400)
 ZC = A_CHAIN * (np.cosh(xs / A_CHAIN) - math.cosh(S / A_CHAIN))
 ZP = K_CHAIN * (xs * xs - S * S)
-assert float(np.max(np.abs(ZC - ZP))) < 0.012
+assert float(np.max(np.abs(ZC - ZP))) < 0.017
 assert abs(float(np.sum(np.hypot(np.diff(xs), np.diff(ZC)))) - 2.0) < 1e-4
 
 ALT = ("Two nails 1.5 metres apart at the same height, and a chain 2.0 metres long hanging between them in a deep "

@@ -2,7 +2,7 @@
 
 (a) Four members, a = 0, 0.25, 0.5 and 1.0, drawn to scale in metres with the depth downward, from the start (0, 0)
 to the end (2.0, 1.0). (b) The sliding time T(a) from family_time (x = u^2 and the midpoint rule, N = 600) for
-a from 0 to 1.2, with the four members marked: 1.010, 0.863, 0.830 and 0.881 s. The least time is 0.830 s at
+a from 0 to 1.2, with the four members marked: 1.010, 0.862, 0.830 and 0.881 s. The least time is 0.830 s at
 a = 0.52, where a short level line marks the zero slope. The dashed line is the time on the cycloid, 0.806 s.
 """
 
@@ -20,7 +20,7 @@ A_BEST = float(GRID[int(np.argmin(TG))])
 FINE = np.linspace(A_BEST - 0.01, A_BEST + 0.01, 21)
 A_BEST = float(FINE[int(np.argmin([family_time(a) for a in FINE]))])
 T_BEST = family_time(A_BEST)
-assert [round(t, 3) for t in TS] == [1.010, 0.863, 0.830, 0.881]
+assert [round(t, 3) for t in TS] == [1.010, 0.862, 0.830, 0.881]
 assert round(A_BEST, 2) == 0.52 and round(T_BEST, 3) == 0.830 and round(T_CYC, 3) == 0.806
 
 ALT = ("(a) Four tracks from the start down to the end, 2 metres along and 1 metre lower: the straight ramp, a = 0, "

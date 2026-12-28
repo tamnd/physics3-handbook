@@ -52,7 +52,7 @@ To beat the ramp, let the track sag below it. Take the family
 
 $$ y_a(x) = \frac{x}{2} + a\,x\,(2 - x) , $$ {#eq:var-family}
 
-with $x$ and $y$ in metres. Each member has the right ends, and it lies the distance $a$ below the ramp at the middle. For $a = 0$ it is the ramp. Put $y_a$ into @eq:var-time, and a computer gives the integral in a moment, after the change $x = u^2$ removes the infinite start. The times fall from \qty{1.01}{s} at $a = 0$ to \qty{0.863}{s} at $a = 0.25$ and \qty{0.830}{s} at $a = 0.5$. Then they rise again, to \qty{0.881}{s} at $a = 1.0$ (@fig:var-trials). The track that sags too far drops fast, but it has too long a way to go: \qty{3.07}{m} against \qty{2.24}{m} for the ramp.
+with $x$ and $y$ in metres. Each member has the right ends, and it lies the distance $a$ below the ramp at the middle. For $a = 0$ it is the ramp. Put $y_a$ into @eq:var-time, and a computer gives the integral in a moment, after the change $x = u^2$ removes the infinite start. The times fall from \qty{1.01}{s} at $a = 0$ to \qty{0.862}{s} at $a = 0.25$ and \qty{0.830}{s} at $a = 0.5$. Then they rise again, to \qty{0.881}{s} at $a = 1.0$ (@fig:var-trials). The track that sags too far drops fast, but it has too long a way to go: \qty{3.07}{m} against \qty{2.24}{m} for the ramp.
 
 ::: figure fig:var-trials {fig=f4-13-trials width=1}
 The family of @eq:var-family. (a) Four tracks, $a = 0$, $0.25$, $0.5$ and $1.0$. (b) The time of a bead as a function of $a$, in seconds, with the four tracks marked. It is smallest, \qty{0.830}{s}, at $a = 0.52$, where its slope is zero. The dashed line is the time on the cycloid of @sec:var-brachistochrone, \qty{0.806}{s}, below every member of the family.

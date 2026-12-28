@@ -63,11 +63,11 @@ def loop(a, b, c):
     b.circle((0, 0), RL, color="ink", width=style.VECTOR)
     for k in range(8):
         u = np.array([math.cos(k * math.pi / 4 + 0.39), math.sin(k * math.pi / 4 + 0.39)])
-        b.arrow(RL * u, (RL + 1.3) * u, color="ink", width=style.VECTOR)
-    b.label((RL + 1.3) * np.array([math.cos(0.39), math.sin(0.39)]), "2\\gamma", pos=22, gap=2)
+        b.arrow(RL * u, (RL + 1.1) * u, color="ink", width=style.VECTOR)
+    b.label(4.4 * np.array([math.cos(0.39 + math.pi / 8), math.sin(0.39 + math.pi / 8)]), "2\\gamma", pos="center")
     b.path([(0, 0), (-RL, 0)], color="ink", width=style.CTRL)
     b.point((0, 0), r=1.4)
-    b.label((-RL / 2, 0), "3.18\\,\\mathrm{cm}", pos="above", gap=2, size="small")
+    b.label((-RL / 2, 0), "r", pos="above", gap=2)
     b.caption = "after"
 
     gap = 1.6

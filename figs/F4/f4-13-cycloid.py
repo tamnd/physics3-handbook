@@ -17,7 +17,7 @@ from phb.figlib import physics as ph
 
 TURNS = (0.8, math.pi / 2, math.pi, 4.5)
 NAMES = ("0.8", "\\pi/2", "\\pi", "4.5")
-SIDES = ("left", "left", "below", "right")
+SIDES = ("left", "below left", "below", "right")
 RIM = [cycloid(p, R) for p in TURNS]
 assert [(round(float(x), 3), round(float(y), 3)) for x, y in RIM] == [(0.043, 0.157), (0.295, 0.517),
                                                                      (1.625, 1.034), (2.833, 0.626)]

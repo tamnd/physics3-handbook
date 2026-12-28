@@ -3,7 +3,7 @@
 Drawn in centimetres. Two rings of radius R = 5.0 cm on one axis, 6.0 cm apart, drawn as narrow ellipses (half
 width 0.7 cm, as seen a little from the side). The two solutions of a cosh(3/a) = 5: a = 3.725 cm (the wide catenoid,
 accent, the least area, 175.0 cm^2) and a = 1.759 cm (the thin waist, dashed, 180.2 cm^2). The neck radius of each
-is a, marked from the axis (dash-dot) upward for the wide one and downward for the thin one.
+is a, marked from the axis (dash-dot) upward for the thin one and downward for the wide one.
 """
 
 import math
@@ -51,7 +51,8 @@ def soap(c):
     t = np.linspace(0, 2 * math.pi, 145)
     for x in (-X0, X0):
         c.path(np.stack([x + 0.7 * np.cos(t), RR * np.sin(t)], axis=1), color="ink", width=style.CURVE, closed=True)
-    ph.dimension(c, (0, 0), (0, A_WIDE), f"{A_WIDE:.2f}\\,\\mathrm{{cm}}", offset=0.0)
-    ph.dimension(c, (0, 0), (0, -A_THIN), f"{A_THIN:.2f}\\,\\mathrm{{cm}}", offset=0.0)
+    ph.dimension(c, (0, 0), (0, A_THIN), f"{A_THIN:.2f}\\,\\mathrm{{cm}}", offset=0.0)
+    ph.dimension(c, (0, 0), (0, -A_WIDE), None, offset=0.0)
+    c.label((0, -1.0), f"{A_WIDE:.2f}\\,\\mathrm{{cm}}", pos="right", gap=3)
     ph.dimension(c, (-X0, -RR), (X0, -RR), "6.0\\,\\mathrm{cm}", offset=-0.7)
     ph.dimension(c, (-X0, 0), (-X0, RR), "5.0\\,\\mathrm{cm}", offset=1.4)
