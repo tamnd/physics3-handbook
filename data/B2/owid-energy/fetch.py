@@ -4,23 +4,23 @@ and year (B2 Chapter 1, Energy in numbers, and Chapter 13, Scenarios).
 Sources, both of Our World in Data, under CC BY 4.0:
 
 - The energy data set of the OWID catalog, https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv,
-  with its codebook owid_energy.codebook.csv beside it. It counts primary energy as "total energy supply", the method
-  of the Energy Institute Statistical Review of World Energy 2026: fossil fuels by their heat of combustion, wind,
-  solar and hydro electricity by the energy of the electricity they send out, and nuclear electricity by the heat of
-  the reactor, about three times the electricity. Its years run to 2025. The catalog file is not versioned, so the
-  script checks a few values and SHA256SUMS keeps the hash of the extract.
+  with its codebook owid_energy.codebook.csv beside it. It counts primary energy as "total energy supply", by physical
+  energy content, the method of the Energy Institute Statistical Review of World Energy since its edition of 2025:
+  fossil fuels by their heat of combustion, wind, solar and hydro electricity by the energy of the electricity they
+  send out, and nuclear electricity by the heat of the reactor, about three times the electricity. Its years run to
+  2025. The catalog file is not versioned, so the script checks a few values and SHA256SUMS keeps the hash of the
+  extract.
 - The last legacy file of the archived repository owid/energy-data, at commit e7897aed55b5 of 27 April 2026, which
-  counts primary energy by the substitution method of the Statistical Review of 2025: the electricity of wind, solar,
-  hydro and nuclear is divided by the efficiency of a fossil power station of the same year, about 0.41. Its years
-  run to 2024.
+  holds the last substitution count of Our World in Data: the electricity of wind, solar, hydro and nuclear is divided
+  by the efficiency of a fossil power station of the same year, about 0.41. Its years run to 2024.
 
 Fetched on 2026-12-28. The extract keeps:
 
-- per-person.csv: nineteen countries, Africa and the world, 1965 to 2025, by the method of 2026: the population,
+- per-person.csv: nineteen countries, Africa and the world, 1965 to 2025, by physical energy content: the population,
   the total energy supply (TWh) and its value per person (kWh), the electricity generated (TWh) and its value per
   person (kWh), and the energy supply and the electricity of each source (TWh).
 - countries.csv: every country with an ISO code in 2024 and 2025, with the population, the total energy supply (TWh)
-  and its value per person (kWh), by the method of 2026; a blank where OWID gives no value.
+  and its value per person (kWh), by physical energy content; a blank where OWID gives no value.
 - substitution-2024.csv: the same places in 2024 by the substitution method of the legacy
   file: the population, the primary energy (TWh), its value per person (kWh), and the primary energy and the
   electricity of each source (TWh).
@@ -110,16 +110,17 @@ def main():
                    + [num(r, f"{s}_electricity", 3) for s in OLD_ELEC])
     src = "Our World in Data, CC BY 4.0, by data/B2/owid-energy/fetch.py"
     sums = {
-        FILES[0]: write(FILES[0], f"Energy by country and year, total energy supply (method of 2026), from the OWID"
-                        f" catalog; {src}; energy in TWh, per person in kWh",
+        FILES[0]: write(FILES[0], f"Energy by country and year, total energy supply (physical energy content), from"
+                        f" the OWID catalog; {src}; energy in TWh, per person in kWh",
                         ["country", "year", "population", "energy_twh", "energy_per_person_kwh", "elec_twh",
                          "elec_per_person_kwh"] + [f"{s}_energy_twh" for s in SOURCES]
                         + [f"{s}_elec_twh" for s in ELEC], per),
-        FILES[1]: write(FILES[1], f"Every country with an ISO code in 2024 and 2025, total energy supply (method of"
-                        f" 2026), from the OWID catalog; {src}; energy in TWh, per person in kWh",
+        FILES[1]: write(FILES[1], f"Every country with an ISO code in 2024 and 2025, total energy supply (physical"
+                        f" energy content), from the OWID catalog; {src}; energy in TWh, per person in kWh",
                         ["country", "iso_code", "year", "population", "energy_twh", "energy_per_person_kwh"], cty),
-        FILES[2]: write(FILES[2], f"Primary energy in 2024 by the substitution method, from the legacy file of"
-                        f" owid/energy-data at commit e7897ae; {src}; energy in TWh, per person in kWh",
+        FILES[2]: write(FILES[2], f"Primary energy in 2024, the last substitution count of Our World in Data,"
+                        f" from the legacy file of owid/energy-data at commit e7897ae; {src}; energy in TWh,"
+                        f" per person in kWh",
                         ["country", "year", "population", "energy_twh", "energy_per_person_kwh"]
                         + [f"{s}_energy_twh" for s in OLD_SOURCES] + [f"{s}_elec_twh" for s in OLD_ELEC], sub),
     }

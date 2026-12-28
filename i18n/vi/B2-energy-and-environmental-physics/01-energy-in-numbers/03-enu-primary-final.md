@@ -1,7 +1,7 @@
 ---
 title: Năng lượng sơ cấp, cuối cùng và hữu ích
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/03-enu-primary-final.md
-source_hash: "7a222645"
+source_hash: "4de784f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,8 +52,8 @@ Báo cáo Thống kê Năng lượng Thế giới (Statistical Review of World E
 
 @fig:enu-methods cho thấy $\qty{1}{TW h}$ điện được tính bằng bao nhiêu năng lượng sơ cấp theo mỗi phương pháp. Với than, cả hai phương pháp đều tính lượng than, $1/0{,}38 = 2{,}63$ TW h. Với gió, phương pháp thay thế tính $1/0{,}410 = 2{,}44$ TW h, còn phương pháp kia tính $\qty{1.00}{TW h}$. Với điện hạt nhân, thứ tự đảo ngược: $2{,}44$ so với $3{,}07$.
 
-::: figure fig:enu-methods {fig=b2-01-methods width=0.85}
-Năng lượng sơ cấp được tính cho $\qty{1}{TW h}$ điện theo phương pháp thay thế, với $\eta_\text{s} = 0{,}410$, và theo phương pháp hàm lượng năng lượng vật lí. Nhà máy điện than là mô hình của @ex:enu-chain. Tỉ số của điện hạt nhân là tỉ số của thế giới năm 2024 [@owid2026energy].
+::: figure fig:enu-methods {fig=b2-01-methods width=0.85 interactive=enu-methods}
+Năng lượng sơ cấp được tính cho $\qty{1}{TW h}$ điện theo phương pháp thay thế, với $\eta_\text{s} = 0{,}410$, và theo phương pháp hàm lượng năng lượng vật lí. Nhà máy điện than là mô hình của @ex:enu-chain. Tỉ số của điện hạt nhân là tỉ số của thế giới năm 2024 [@owid2026energy]. Trong hình động, một thanh trượt chọn $\eta_\text{s}$. Khi $\eta_\text{s}$ nhỏ hơn $1/3{,}07 = 0{,}326$, phương pháp thay thế tính điện hạt nhân lớn hơn cả nhiệt của các lò phản ứng.
 :::
 
 Không phương pháp nào sai. Phương pháp thay thế hỏi một nguồn tiết kiệm được bao nhiêu nhiên liệu, nên hợp với một nước mà lựa chọn kia là một nhà máy nhiệt điện than. Phương pháp hàm lượng năng lượng vật lí đếm năng lượng thực sự chảy qua. Nó hợp với một lưới điện chạy bằng gió và nắng, nơi đằng nào cũng không đốt nhiên liệu. Hai phương pháp cho tỉ trọng khác nhau với mỗi nguồn, và chênh lệch lớn với một nước có nhiều thuỷ điện.

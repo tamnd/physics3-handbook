@@ -10,7 +10,7 @@ A person eats about 2000 kilocalories a day. Spread over the 24 hours, that is a
 
 Where all that power goes is the question of this chapter. It is not in the body of each person. Most of it burns in power stations, engines, furnaces and stoves. A large part leaves them as heat before any of it does a job that a person wanted. To follow it we need numbers that we can compare: the energy of a meal, a tank of petrol, a power station and a country.
 
-This chapter builds those numbers. We start with the units that energy statistics use, and turn any energy of a year into watts per person. Then we read the real numbers of the world, Vietnam and other countries, from 1965 to 2025. Last we split the energy of a country into primary, final and useful energy. We see that even the count of primary energy depends on a choice of method.
+This chapter builds those numbers. We start with the units that energy statistics use, and turn any energy of a year into watts per person. Then we read the real numbers of the world, Vietnam and other countries, from 1965 to 2025. Then we split the energy of a country into primary, final and useful energy, and see that even the count of primary energy depends on a choice of method. Last we follow all the flows of Vietnam in one diagram, make estimates of our own, and measure the electricity of a home.
 
 ## Goals
 
@@ -20,7 +20,10 @@ After this chapter you can:
 - turn the energy of a country into a power per person, and compare it with the power of food, with the year and the source of the data;
 - read the growth of the energy and the electricity of Vietnam since 1965, and say what a mean over a country hides;
 - tell primary, final and useful energy apart, and follow one kilowatt hour from coal to hot water with the losses at each step;
-- explain the substitution method and the method of physical energy content, and compute the share of a source by both.
+- explain the substitution method and the method of physical energy content, and compute the share of a source by both;
+- read and draw the Sankey diagram of a country from its energy balance, and check that each node conserves energy;
+- estimate the energy of a trip, a shower or a flight to within a factor of two, and check the estimate against a mean;
+- measure the electricity of a home over a day, and compare it with the mean of the country.
 
 ## Are you ready?
 

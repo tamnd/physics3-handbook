@@ -1,0 +1,5 @@
+# The labels of figs/B2/b2-01-ex-cooker.py in Vietnamese.
+'cook, 600 W for 30 min': 'nấu, 600 W trong 30 phút'
+'keep warm, 40 W for 3 h': 'giữ ấm, 40 W trong 3 giờ'
+? 'A graph of power in watts against time in hours, from 0 to 4 hours. A tall shaded block of 600 W from 0 to 0.5 h is labelled cook. A low shaded block of 40 W from 0.5 to 3.5 h is labelled keep warm. The power is 0 after 3.5 h.'
+: 'Đồ thị công suất, đơn vị oát, theo thời gian, đơn vị giờ, từ 0 tới 4 giờ. Một khối tô màu cao 600 W từ 0 tới 0,5 h ghi nấu. Một khối tô màu thấp 40 W từ 0,5 tới 3,5 h ghi giữ ấm. Sau 3,5 h công suất bằng 0.'
