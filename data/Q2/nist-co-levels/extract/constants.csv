@@ -1,0 +1,14 @@
+# Constants of 12C16O in its ground state, from the NIST Chemistry WebBook (SRD 69; Huber and Herzberg), by data/Q2/nist-co-levels/fetch.py; in 1/cm, r_e in angstrom
+name,value,meaning
+w_e,2169.81358,"wave number of small vibrations"
+a2,-13.28831,"factor of (n + 1/2)^2 in the energy"
+a3,0.010511,"factor of (n + 1/2)^3 in the energy"
+a4,5.74E-5,"factor of (n + 1/2)^4 in the energy"
+a5,9.83E-7,"factor of (n + 1/2)^5 in the energy"
+a6,-3.166E-8,"factor of (n + 1/2)^6 in the energy"
+B_e,1.93128087,"rotational constant at the bottom of the well"
+b1,-0.01750441,"factor of (n + 1/2) in the rotational constant"
+b2,5.487E-7,"factor of (n + 1/2)^2 in the rotational constant"
+b3,2.54E-8,"factor of (n + 1/2)^3 in the rotational constant"
+D_e,6.12147E-6,"factor of -J^2 (J + 1)^2 for the stretch of a turning molecule"
+r_e,1.128323,"distance of the nuclei at the bottom of the well in angstrom"
