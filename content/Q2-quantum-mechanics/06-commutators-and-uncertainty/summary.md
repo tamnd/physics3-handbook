@@ -19,6 +19,15 @@ title: Summary
 - The states of a box have $\Delta x\,\Delta p = 0.57\,\hbar$, $1.67\,\hbar$, $2.63\,\hbar$ and so on (@eq:cmt-box). States with one hill are close to the limit (@fig:cmt-eight).
 - In general the limit depends on the state (@fig:cmt-photon). It can be zero, and then the relation says nothing.
 - The spreads belong to the state. They are the scatter of results from many fresh copies, and not the error of an instrument.
+- A state reaches the limit if its two parts across lie on one line, with an imaginary factor (@eq:cmt-equality). For the place and the momentum this is the Gaussian and no other shape (@der:cmt-gaussian).
+- In a squeezed state one spread is smaller than in the lowest state, and the other one is larger. On a spring the two change their roles after each quarter of a period (@fig:cmt-squeezed).
+- The place now and the place later do not commute. So $\Delta x\,\Delta x_t \ge \hbar t/2m$ (@eq:cmt-two-places): a beam cannot be thin at both ends.
+- Behind a slit with sharp edges the standard deviation of the momentum is infinite. There one uses other widths, and their product is about $h$. The narrow slit spreads the beam by $0.89\,\lambda L/a$ (@eq:cmt-beam).
+- The pace of a mean value is $\frac{i}{\hbar}\langle[\hat{H}, \hat{A}]\rangle$ (@eq:cmt-rate). The laws of Ehrenfest follow in two lines.
+- For a free particle $\hat{x}_t = \hat{x} + \hat{p}\,t/m$ (@eq:cmt-free-motion), and the width of every packet follows from it (@eq:cmt-spreading).
+- A quantity that commutes with $\hat{H}$ is conserved. Its mean value and all its probabilities are constant, in every state (@fig:cmt-rates).
+- The time is not an observable. In $\Delta E\,t_A \ge \hbar/2$ the time $t_A$ tells how long the mean of $A$ takes to move by one spread (@eq:cmt-energy-time).
+- A level with the lifetime $\tau$ has a line of the width $\Gamma = \hbar/\tau$ at half height (@eq:cmt-line). No energy is ever borrowed.
 
 ## Symbols
 
@@ -38,3 +47,11 @@ title: Summary
 | $\lvert g\rangle$ | part of $\hat{B}\lvert\psi\rangle$ across the state | @sec:cmt-robertson |
 | $z$ | the complex number $\langle f\vert g\rangle$ | @sec:cmt-robertson |
 | $\varphi$ | angle between the two components of a photon | @sec:cmt-robertson |
+| $\gamma$ | factor between the two parts across, at the limit | @sec:cmt-least |
+| $\hat{x}_t$, $\hat{p}_t$ | operators of the place and the momentum at the time $t$ | @sec:cmt-least |
+| $\hat{S}_x$, $\hat{S}_y$, $\hat{S}_z$ | components of a spin | @sec:cmt-least |
+| $w$ | width of the spot at half height | @sec:cmt-least |
+| $\hat{T}$ | operator of the time, which does not exist | @sec:cmt-energy-time |
+| $t_A$ | time in which $\langle A\rangle$ moves by one spread | @sec:cmt-energy-time |
+| $\Gamma$, $\tau$ | width of a line at half height, and lifetime | @sec:cmt-energy-time |
+| $W$, $S$, $q$ | width of the beam, its shadow, and what is left | @sec:cmt-molecules-lab |

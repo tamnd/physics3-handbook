@@ -28,6 +28,30 @@ title: Solutions
 3. It says $\Delta A\,\Delta B \ge 0$, and this is no limit at all. They do not have to be sharp. A sum of two common states has a spread in both. But for compatible quantities you can find states where both are sharp.
 :::
 
+::: answer chk:cmt-least
+1. $\Delta x$ is halved and $\Delta p$ doubles. So $\gamma$ becomes four times as large.
+2. Now $\Delta p = 0.5/0.35 = 1.4$ in units of $\hbar/x_0$. After a quarter of a period the two have changed their roles: $\Delta x = 1.4\,x_0$ and $\Delta p = 0.35\,\hbar/x_0$.
+3. The wavelength is halved. The best slit goes with the root of it, so it is narrower by the factor 0.71.
+:::
+
+::: answer chk:cmt-conserved
+1. Only the energy. The weight is a force, so the momentum changes. The energy $mgx$ has no mirror.
+2. No. In a state with a sharp energy all mean values are constant. Take a packet that flies to and fro in the box: its momentum changes at each wall.
+3. $-1$ again, as long as nothing from outside disturbs the ion. After the first measurement it is in an odd state, and the parity is conserved.
+:::
+
+::: answer chk:cmt-energy-time
+1. It is infinite. $\Delta E = 0$, and no mean value moves at all.
+2. $t_A = \hbar/(2\,\Delta E) = \qty{6.58e-16}{eV.s}/\qty{2.0}{eV} = \qty{0.33}{fs}$.
+3. The line of the first nucleus is half as wide.
+:::
+
+::: answer chk:cmt-lab
+1. In the time $L/v$ the molecule moves sideways by $q$. So its sideways velocity is $qv/L$, and the momentum is $mvq/L$. The angle must be small, and here it is about $3 \times 10^{-5}$.
+2. The slit would have $\qty{0.037}{\micro m}$. The beam is as wide as before, so $\Delta p$ stays, and the product falls from 0.93 to 0.5.
+3. Narrower ones, because then the beam is much wider than the shadow. But fewer molecules get through. And the width of so narrow a slit must be known to 5 %, a few millionths of a millimetre.
+:::
+
 ## The order of two instructions
 
 ::: answer exr:cmt-half-turns
@@ -314,4 +338,168 @@ $|z|^2$ is the square of the real part plus the square of the imaginary part. Th
 (c) $\lvert f\rangle$ and $\lvert g\rangle$ are both orthogonal to $\lvert\psi\rangle$. For a photon there is only one such state, apart from a factor. So the two arrows lie on one line, and step 2 loses nothing. The new relation keeps all of step 3. So nothing is lost at all.
 
 (d) For a real $\psi$ the mean momentum is zero, and $\langle\hat{x}\hat{p}\rangle = -i\hbar\int x\psi\psi'\,\mathrm{d}x$ is an imaginary number. The mean of $\hat{p}\hat{x}$ is its star. So the sum of both is zero, and the new term too. Step 3 costs nothing, and the box loses only in step 2: $x\psi$ and $\psi'$ are not multiples of each other. For which functions are they? This is the way to the state of the least spread.
+:::
+
+## The least spread
+
+::: answer exr:cmt-atom-beam
+(a) $\qty{37}{\micro m}$. (b) $\qty{6.1}{\micro m}$. (c) $s = \qty{4.3}{\micro m}$, and yes. (d) $\qty{2.4}{mm}$.
+:::
+
+::: solution exr:cmt-atom-beam
+(a) The limit @eq:cmt-two-places is $\hbar t/2m = \qty{1.055e-34}{J.s} \times \qty{0.10}{s}/\qty{2.88e-25}{kg} = \qty{3.66e-11}{m^2}$. Divide by $\qty{1.0e-6}{m}$: at least $\qty{37}{\micro m}$.
+
+(b) Both spreads are the root of this, $\qty{6.1}{\micro m}$.
+
+(c) The time from the middle to each end is $t/2$. So at both ends the square of the spread is $s^2 + (\hbar t/4ms)^2$. The two terms have a constant product, and their sum is smallest when they are equal. This gives $s^2 = \hbar t/4m$, so $s = \qty{4.3}{\micro m}$. The sum is then $2s^2 = \hbar t/2m$. This is exactly the limit.
+
+(d) The mass is smaller by the factor $1.6 \times 10^5$, and the spread is larger by its root, 400. The electron needs at least $\qty{2.4}{mm}$.
+:::
+
+::: answer exr:cmt-breathing
+(a) $\qty{2.0}{MHz}$. (b) A: 0.35 and 1.41, B: 0.50 and 2.0. The momentum has 1.41 and 2.0. (c) A, but not all the time. (d) A and B. (e) 1.1 and 2.1. (f) The level $n = 1$.
+:::
+
+::: solution exr:cmt-breathing
+(a) The curves repeat after $\qty{0.25}{\micro s}$. This is half a period, for the packet is equally wide on both sides of the turn. So the period is $\qty{0.50}{\micro s}$ and the frequency $\qty{2.0}{MHz}$.
+
+(b) A has 0.35 and 1.41, B has 0.50 and 2.0. In a quarter of a period the momentum becomes the place. So the momentum at the narrowest moment, in units of $\hbar/x_0$, is the number that the place shows a quarter of a period later: 1.41 for A and 2.0 for B.
+
+(c) A has $0.35 \times 1.41 = 0.49$, which is $\frac12$ within the reading. B has 1.0, twice the limit. A quarter of a period later A is at the limit again. In between its ellipse is tilted, and the product is larger.
+
+(d) In the lowest state both spreads are 0.71. A and B have spreads below this number, so both are squeezed. A squeezed state need not be at the limit.
+
+(e) The mean place rests at zero, so the mean momentum is zero too. Then the energy is $\frac12\bigl((\Delta p)^2 + (\Delta x)^2\bigr)$ in these units. For A this is $\frac12(1.99 + 0.12) = 1.1$, for B it is $\frac12(4.0 + 0.25) = 2.1$.
+
+(f) A level curve needs equal spreads of place and momentum. C reads 1.22, and $1.22^2 = 1.5 = n + \frac12$. So it can be the level $n = 1$. It is at 1.5 and not at the limit $\frac12$. Other states with a level curve are possible.
+:::
+
+## Constant or not
+
+::: answer exr:cmt-which-constant
+(a) All three. (b) Energy and parity. (c) Energy. (d) Energy. (e) Energy and parity. (f) All of them.
+:::
+
+::: solution exr:cmt-which-constant
+Nothing outside changes in time, so the energy is conserved in all cases.
+
+(a) There is no force, and empty space has a mirror everywhere. Momentum and parity are conserved.
+
+(b) The spring pulls, so the momentum changes. $U = \frac12m\omega^2x^2$ has its mirror at $x = 0$, and the parity is conserved.
+
+(c) The potential energy is a straight slope. There is a force and no mirror.
+
+(d) The walls turn the momentum round. The box has a mirror, but it stands at $x = a/2$. The mirror at $x = 0$ would put the box on the other side of zero, so this parity is not conserved.
+
+(e) As in (b): there are forces, and there is the mirror at $x = 0$.
+
+(f) A level is a state with a sharp energy. The mean value of every quantity is constant, for example $\langle x\rangle = 0$, $\langle p\rangle = 0$ and $\langle x^2\rangle = 3.5\,x_0^2$. Still the momentum of the ion is not a conserved quantity.
+:::
+
+::: answer exr:cmt-wells-in-time
+(a) $\qty{10}{ps}$. (b) $\frac14$, $\frac12$, $\frac14$. (c) $\qty{2.1e-4}{eV}$. (d) 0 and 0.71. (e) $\qty{2.3}{ps}$ and $\hbar/2$. (f) 0 at all times.
+:::
+
+::: solution exr:cmt-wells-in-time
+(a) At $\qty{10}{ps}$ the probability of the right well is 1.
+
+(b) The first entry of each state is its amplitude. The states are $(1, \sqrt2, 1)/2$, $(1, 0, -1)/\sqrt2$ and $(1, -\sqrt2, 1)/2$. The squares are $\frac14$, $\frac12$ and $\frac14$.
+
+(c) Let the step be $\hbar\omega$. The hands of the three states turn with the frequencies $-\omega$, 0 and $+\omega$. After the time $t$ with $\omega t = \pi$ the outer hands have made half a turn. The list is then $-(0, 0, 1)$, the right well. So $\hbar\omega = \pi\hbar/\qty{10}{ps} = h/\qty{20}{ps} = \qty{2.1e-4}{eV}$.
+
+(d) At $\qty{5}{ps}$ the probabilities are $\frac14$, $\frac12$ and $\frac14$. So $\langle X\rangle = 0$ and $\langle X^2\rangle = \frac12$. The spread is 0.71.
+
+(e) $t_X = 0.707 \times \qty{10}{ps}/\pi = \qty{2.25}{ps}$. The energies are $-\hbar\omega$, 0, $\hbar\omega$ with the probabilities from (b), so $\Delta E = \hbar\omega/\sqrt2 = \qty{1.46e-4}{eV}$. The product is $\qty{3.3e-16}{eV.s}$, and that is $\hbar/2$. The place $X$ moves as fast as the spread of the energy allows.
+
+(f) At the start the mirror image is the right well, and it has no overlap with the left one. So $\langle M\rangle = 0$. The mirror commutes with $\hat{H}$, and its mean stays zero for ever. You can also use (b): the outer two states have $M = +1$ and together the probability $\frac12$, and the middle one has $M = -1$ and also $\frac12$.
+:::
+
+::: hint exr:cmt-falling-packet
+With @eq:cmt-rate an operator has the pace $\frac{i}{\hbar}[\hat{H}, \hat{A}]$. Start with $\hat{p}$. For (b) remember what a constant does to a spread.
+:::
+
+::: answer exr:cmt-falling-packet
+(d) The packet gets narrower first. It is narrowest at $t = -mK/(\Delta p)^2$. (e) $\qty{3.1}{mm}$, after $\qty{4.9}{m}$.
+:::
+
+::: solution exr:cmt-falling-packet
+(a) $[\hat{H}, \hat{p}] = -F\,[\hat{x}, \hat{p}] = -i\hbar F$, so the pace of the momentum is $\frac{i}{\hbar}(-i\hbar F) = F$. This is a number, and it adds up to $\hat{p}_t = \hat{p} + Ft$. The pace of the place is $\hat{p}_t/m = \hat{p}/m + Ft/m$. Add it up over the time, and you get the formula for $\hat{x}_t$.
+
+(b) The force comes in only through the number $Ft^2/2m$. It moves all results by the same length, and that does not change their scatter.
+
+(c) So take $\hat{x} + \hat{p}\,t/m$. Its square is $\hat{x}^2 + (\hat{x}\hat{p} + \hat{p}\hat{x})\,t/m + \hat{p}^2t^2/m^2$. Take the mean and subtract the square of the mean, $(\langle x\rangle + \langle p\rangle t/m)^2$. Sort by powers of $t$.
+
+(d) If $K$ is negative, the parts of the packet run together: what stands on the right moves to the left, compared with the mean. The square of the width is a parabola in $t$. Its derivative $2K/m + 2(\Delta p)^2t/m^2$ is zero at $t = -mK/(\Delta p)^2$. After that the packet gets wider for ever. A lens for atoms makes such a $K$.
+
+(e) @eq:cmt-two-places gives $\hbar t/2m = \qty{1.055e-34}{J.s} \times \qty{1.0}{s}/\qty{3.35e-27}{kg} = \qty{3.15e-8}{m^2}$. Divide by $\qty{10}{\micro m}$: at least $\qty{3.1}{mm}$. The neutron falls by $\frac12gt^2 = \qty{4.9}{m}$, and by (b) this has no effect on the spread.
+:::
+
+## Energy and time
+
+::: answer exr:cmt-widths
+(a) $\qty{5.6e-24}{s}$ and $\qty{1.7}{fm}$. (b) $\qty{3.0e-10}{eV}$. (c) $\qty{1.3}{Hz}$. (d) The width for (a), a clock for (b) and (c).
+:::
+
+::: solution exr:cmt-widths
+(a) $\tau = \hbar/\Gamma = \qty{6.58e-22}{MeV.s}/\qty{117}{MeV} = \qty{5.6e-24}{s}$. Light gets $\qty{1.7}{fm}$ far, about the diameter of a proton.
+
+(b) $\Gamma = \qty{6.58e-16}{eV.s}/\qty{2.2e-6}{s} = \qty{3.0e-10}{eV}$. This is $3 \times 10^{-18}$ of the rest energy. The mass of the muon is as good as sharp.
+
+(c) $\Gamma/h = 1/(2\pi\tau) = 1/(2\pi \times \qty{0.12}{s}) = \qty{1.3}{Hz}$.
+
+(d) No clock can follow $\qty{e-24}{s}$, but a width of $\qty{117}{MeV}$ is easy to see. For the muon it is the other way round: microseconds are long for a clock, and nobody can see a width of $\qty{e-10}{eV}$ in $\qty{105.7}{MeV}$. The lifetime of 0.12 s is easy for a clock too. The width of 1.3 Hz is hard to see, though the best lasers are sharp enough.
+:::
+
+::: answer exr:cmt-line-shape
+(a) $\qty{2.0}{MHz}$. (b) 0.10 and almost 0. The line with the long sides belongs to the atoms at rest. (c) $\qty{80}{ns}$. (d) It is infinite. (e) No.
+:::
+
+::: solution exr:cmt-line-shape
+(a) Both are at half height at $\qty{1.0}{MHz}$ on each side, so the width is $\qty{2.0}{MHz}$.
+
+(b) At $\qty{3}{MHz}$ one line still has 0.10 of its height. @eq:cmt-line gives $1/(1 + 3^2) = 0.10$. So this is the line of the atoms at rest. The other one is a Gaussian, because the velocities in a gas are spread like that. It has $2^{-9} = 0.002$ there.
+
+(c) $\tau = 1/(2\pi \times \qty{2.0}{MHz}) = \qty{80}{ns}$.
+
+(d) The mean square grows with the window, without end. So the standard deviation is infinite, and no measurement would find a fixed number: whoever looks further out gets a larger one. The width at half height does not have this problem.
+
+(e) No. Its width tells how fast the atoms move. You can only say that the natural width is much smaller than $\qty{2}{MHz}$, so the lifetime is much longer than $\qty{80}{ns}$.
+:::
+
+::: hint exr:cmt-speed-limit
+A projection satisfies $\hat{A}^2 = \hat{A}$. For (b) put (a) into the inequality of @der:cmt-energy-time. For (c) differentiate $\cos^2\varphi$.
+:::
+
+::: answer exr:cmt-speed-limit
+(d) $h/(4\,\Delta E)$. (e) The atom takes exactly this time, $\qty{20.9}{ps}$. The electron needs $\qty{10}{ps}$, and the limit is $\qty{7.1}{ps}$. (f) About $10^{15}$ times.
+:::
+
+::: solution exr:cmt-speed-limit
+(a) $\langle A^2\rangle = \langle A\rangle = P$, because a second projection changes nothing. So $(\Delta A)^2 = P - P^2$.
+
+(b) The inequality in @der:cmt-energy-time is $\frac{\hbar}{2}\,|\mathrm{d}P/\mathrm{d}t| \le \Delta E\,\Delta A$. Put in (a).
+
+(c) $\mathrm{d}P/\mathrm{d}t = -2\cos\varphi\sin\varphi\,\mathrm{d}\varphi/\mathrm{d}t$, and $\sqrt{P(1 - P)} = \cos\varphi\sin\varphi$ for angles up to $90°$. The factor cancels, and $|\mathrm{d}\varphi/\mathrm{d}t| \le \Delta E/\hbar$ is left. At the start $\varphi = 0$. So $\varphi \le \Delta E\,t/\hbar$, and $P \ge \cos^2(\Delta E\,t/\hbar)$ until the angle is $90°$.
+
+(d) Orthogonal means $\varphi = \pi/2$. This takes at least $t = \pi\hbar/(2\,\Delta E) = h/(4\,\Delta E)$.
+
+(e) For ammonia $\Delta E = \Delta/2$, so the limit is $h/(2\Delta)$. This is $t_\mathrm{over}$ in @eq:brk-above. For the three wells $\Delta E = \qty{1.46e-4}{eV}$ and $h/(4\,\Delta E) = \qty{7.1}{ps}$. The electron needs $\qty{10}{ps}$, because it has to cross the middle well.
+
+(f) $h/(4\,\Delta E) = \qty{4.14e-15}{eV.s}/\qty{4.0}{eV} = \qty{1.0e-15}{s}$. So it can switch at most $10^{15}$ times in a second. Real chips are more than $10^5$ times slower.
+:::
+
+::: answer exr:cmt-loan
+(a) $\qty{1.4}{fm}$. (b) That energy is borrowed. (c) $\qty{0.20}{nm}$. (d) $\qty{0.20}{nm}$. (e) Because there is only one length to be had.
+:::
+
+::: solution exr:cmt-loan
+(a) $\hbar c/\qty{140}{MeV} = \qty{197.3}{MeV.fm}/\qty{140}{MeV} = \qty{1.41}{fm}$.
+
+(b) That the energy is borrowed. $\hat{H}$ commutes with itself, and the probability of each energy is constant at every moment. There is no short time in which this is different. And @eq:cmt-energy-time speaks about the pace of changes, not about a debt.
+
+(c) The time is $\qty{6.58e-16}{eV.s}/\qty{2.0}{eV} = \qty{0.33}{fs}$. The speed is $\sqrt{2 \times \qty{1.602e-19}{J}/\qty{9.11e-31}{kg}} = \qty{5.93e5}{m/s}$. So the electron gets $\qty{0.20}{nm}$ deep.
+
+(d) $1/\kappa = \hbar/\sqrt{2m \times \qty{1.0}{eV}} = \qty{0.20}{nm}$. Here nothing was borrowed. The tail belongs to a state with one sharp energy.
+
+(e) Out of $\hbar$, the mass and one energy you can make only one length, up to a factor. For the electron this is $\hbar/\sqrt{2mE}$, and for the pion $\hbar/mc$. Any story with these three quantities must arrive there. The right story for the pion is like (d): its field falls as a tail with this length. That the numbers fit does not show that the story is true.
 :::
