@@ -203,6 +203,11 @@ entries:
     home: S15
     source: school practice
     note: reading positions frame by frame from a video, as with the program Tracker
+  - en: lever
+    vi: đòn bẩy
+    home: S15
+    source: GDPT 2018
+    note: a rigid bar that turns about a fixed point, the fulcrum (điểm tựa)
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
