@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Rốt cuộc, một mảnh đĩa DVD và một chiếc điện thoại có tách được hai vạch D không? @sec:grt-spectrometer trả lời là có, nếu khe hẹp, ánh sáng được làm cho song song, và camera nhìn vào một bậc ra dưới góc lớn. Bài thực hành này dựng một máy quang phổ như thế. Nó khác kính quang phổ của A1 ở bốn điểm (@sec:spc-dvd-lab). Một mắt kính lão làm cho ánh sáng song song, để mọi màu cùng nét một lúc. Khe hẹp hơn ba lần. Ánh sáng tới đĩa DVD theo phương vuông góc, và điện thoại xoay đi để bắt bậc một. Phép hiệu chuẩn dùng @eq:grt-calibration thay cho một đường thẳng.
+Rốt cuộc, một mảnh đĩa DVD và một chiếc điện thoại có tách được hai vạch D không? @sec:grt-spectrometer trả lời là có, nếu khe hẹp, ánh sáng được làm cho song song, và camera nhìn vào một bậc ra dưới góc lớn. Bài thực hành này dựng một máy quang phổ như thế. Nó khác kính quang phổ của A1 ở bốn điểm (@sec:spc-dvd-lab). Một mắt kính lão làm cho ánh sáng song song, để mọi màu cùng nét một lúc. Khe chỉ rộng bằng một phần ba. Ánh sáng tới đĩa DVD theo phương vuông góc, và điện thoại xoay đi để bắt bậc một. Phép hiệu chuẩn dùng @eq:grt-calibration thay cho một đường thẳng.
 
 ## Thiết kế
 

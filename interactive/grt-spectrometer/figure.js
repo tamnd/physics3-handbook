@@ -58,7 +58,7 @@ phbFigure("grt-spectrometer", (function () {
       grat: ["DVD", "1000 lines/mm", "600 lines/mm", "CD"] },
     vi: { a: "(a) nhìn từ trên xuống", b: "(b) một hàng điểm ảnh của cảm biến", px: "điểm ảnh", off: "ngoài cảm biến",
       inset: ["(c) hai vạch vàng của thủy ngân", "(c) hai vạch D của natri", "(c) vạch 587,56 nm của heli",
-        "(c) H\u03b1, 656,28 nm"], apart: " điểm ảnh", slit: "khe ", pupil: "con ngươi ",
+        "(c) H\u03b1, 656,28 nm"], apart: " điểm ảnh", slit: "khe ", pupil: "đồng tử ",
       grat: ["DVD", "1000 vạch/mm", "600 vạch/mm", "CD"] },
   };
 

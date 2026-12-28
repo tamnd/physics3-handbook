@@ -30,7 +30,7 @@ title: Summary
 - The lines of a low-pressure lamp are about \qty{0.001}{nm} wide, so a line in the photo shows the instrument. Only its centre belongs to the atoms.
 - The D lines come from the two levels 3p of sodium, \qty{2.13e-3}{eV} apart. A high-pressure sodium lamp widens them into a band with a dark gap in the middle.
 - A spectrometer makes a dark line shallower but keeps its area, the equivalent width. Over the D lines of the Sun it is \qty{0.236}{nm} in the atlas and \qty{0.233}{nm} through the phone spectrometer, where D2 dips only to 0.71.
-- A grating measures wavelengths in the air around it. The wavelength in vacuum is longer by $n_\mathrm{air}$, about $1.00028$ in the visible. H$\alpha$ lies at \qty{656.279}{nm} in air and \qty{656.460}{nm} in vacuum.
+- A grating measures wavelengths in the air around it. The wavelength in vacuum is $n_\mathrm{air}$ times the wavelength in air, with $n_\mathrm{air}$ about $1.00028$ in the visible. H$\alpha$ lies at \qty{656.279}{nm} in air and \qty{656.460}{nm} in vacuum.
 - A home spectrometer splits the D lines. It has a slit between two razor blades, a lens of reading glasses as collimator and two sliding tubes of A4 card. A clear piece of DVD and a phone turned by $50^\circ$ complete it. In the simulated sample record the fit gives $d = \qty{736.2}{nm}$, and the D lines lie $\qty{0.61}{nm} \pm \qty{0.06}{nm}$ apart in sunlight.
 
 ## Symbols

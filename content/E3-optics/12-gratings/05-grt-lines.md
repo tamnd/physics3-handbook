@@ -40,7 +40,7 @@ The centres of the dips also agree with the laboratory. In the atlas, the cores 
 
 ## Air and vacuum
 
-Which wavelength does the grating measure? The phase step of @eq:grt-phase-step counts the path between two slits in wavelengths. The path runs through the air around the grating, so the wavelength is the one in air. A spectrometer calibrated on wavelengths in air therefore gives wavelengths in air. This is why NIST lists the visible lines in air, and so does this chapter. The energy of a photon needs the wavelength in vacuum, which is longer by the refractive index of air (@sec:spc-lines).
+Which wavelength does the grating measure? The phase step of @eq:grt-phase-step counts the path between two slits in wavelengths. The path runs through the air around the grating, so the wavelength is the one in air. A spectrometer calibrated on wavelengths in air therefore gives wavelengths in air. This is why NIST lists the visible lines in air, and so does this chapter. The energy of a photon needs the wavelength in vacuum, which is the wavelength in air times the refractive index of air (@sec:spc-lines).
 
 The index of air depends on the wavelength. Edlén fitted it for standard dry air at \qty{15}{°C} [@edlen1966], and Q1 gives his fit (@eq:bhr-edlen). It also depends on the density of the air. On a warm day $n_\mathrm{air} - 1$ is a few percent smaller, which moves the D lines by less than \qty{0.01}{nm}. A phone spectrometer reads \qty{0.15}{nm} per pixel. So for it the air of the room and standard air are the same.
 

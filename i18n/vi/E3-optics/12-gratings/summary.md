@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/12-gratings/summary.md
-source_hash: "c9dda0ba"
+source_hash: "0e8178c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 - Các vạch của đèn áp suất thấp rộng khoảng \qty{0.001}{nm}, nên vạch trên ảnh cho thấy dụng cụ. Chỉ tâm của vạch là thuộc về nguyên tử.
 - Hai vạch D đến từ hai mức 3p của natri, cách nhau \qty{2.13e-3}{eV}. Đèn natri áp suất cao làm chúng rộng ra thành một dải có khe tối ở giữa.
 - Máy quang phổ làm vạch tối nông đi nhưng giữ nguyên diện tích của nó, tức độ rộng tương đương. Với hai vạch D của Mặt Trời, độ rộng này là \qty{0.236}{nm} trong atlas. Qua máy quang phổ điện thoại, nó là \qty{0.233}{nm}, và D2 chỉ lõm xuống tới 0,71.
-- Cách tử đo bước sóng trong không khí quanh nó. Bước sóng trong chân không dài hơn $n_\mathrm{air}$ lần, khoảng $1{,}00028$ trong vùng nhìn thấy. H$\alpha$ nằm ở \qty{656.279}{nm} trong không khí và \qty{656.460}{nm} trong chân không.
+- Cách tử đo bước sóng trong không khí quanh nó. Bước sóng trong chân không bằng $n_\mathrm{air}$ lần bước sóng trong không khí, với $n_\mathrm{air}$ khoảng $1{,}00028$ trong vùng nhìn thấy. H$\alpha$ nằm ở \qty{656.279}{nm} trong không khí và \qty{656.460}{nm} trong chân không.
 - Một máy quang phổ tự làm ở nhà tách được hai vạch D. Nó có một khe giữa hai lưỡi dao cạo, một mắt kính lão làm ống chuẩn trực và hai ống bìa A4 trượt trong nhau. Một mảnh DVD trong suốt và một điện thoại xoay $50^\circ$ làm nên phần còn lại. Trong bản ghi mẫu mô phỏng, phép khớp cho $d = \qty{736.2}{nm}$. Hai vạch D trong ánh sáng Mặt Trời cách nhau $\qty{0.61}{nm} \pm \qty{0.06}{nm}$.
 
 ## Kí hiệu

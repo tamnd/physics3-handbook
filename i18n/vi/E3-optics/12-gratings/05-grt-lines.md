@@ -1,7 +1,7 @@
 ---
 title: Đọc các vạch
 source: content/E3-optics/12-gratings/05-grt-lines.md
-source_hash: "ed28a2af"
+source_hash: "61a952ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Tâm của các chỗ lõm cũng khớp với phòng thí nghiệm. Trong atlas,
 
 ## Không khí và chân không
 
-Cách tử đo bước sóng nào? Bước pha của @eq:grt-phase-step đếm quãng đường giữa hai khe theo số bước sóng. Quãng đường đó đi qua không khí quanh cách tử, nên bước sóng là bước sóng trong không khí. Vì thế máy quang phổ hiệu chuẩn trên các bước sóng trong không khí sẽ cho bước sóng trong không khí. Đây là lí do NIST liệt kê các vạch nhìn thấy trong không khí, và chương này cũng vậy. Năng lượng của photon cần bước sóng trong chân không, dài hơn một lượng bằng chiết suất của không khí (@sec:spc-lines).
+Cách tử đo bước sóng nào? Bước pha của @eq:grt-phase-step đếm quãng đường giữa hai khe theo số bước sóng. Quãng đường đó đi qua không khí quanh cách tử, nên bước sóng là bước sóng trong không khí. Vì thế máy quang phổ hiệu chuẩn trên các bước sóng trong không khí sẽ cho bước sóng trong không khí. Đây là lí do NIST liệt kê các vạch nhìn thấy trong không khí, và chương này cũng vậy. Năng lượng của photon cần bước sóng trong chân không, bằng bước sóng trong không khí nhân với chiết suất của không khí (@sec:spc-lines).
 
 Chiết suất của không khí phụ thuộc vào bước sóng. Edlén đã khớp nó cho không khí khô tiêu chuẩn ở \qty{15}{°C} [@edlen1966], và Q1 nêu công thức khớp của ông (@eq:bhr-edlen). Chiết suất còn phụ thuộc vào khối lượng riêng của không khí. Vào một ngày ấm, $n_\mathrm{air} - 1$ nhỏ hơn vài phần trăm, làm hai vạch D dịch chưa tới \qty{0.01}{nm}. Máy quang phổ điện thoại đọc \qty{0.15}{nm} mỗi điểm ảnh. Nên với nó, không khí trong phòng và không khí tiêu chuẩn là như nhau.
 

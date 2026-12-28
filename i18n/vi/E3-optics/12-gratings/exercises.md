@@ -97,7 +97,7 @@ Một camera nhìn lệch góc $\theta_\mathrm{c}$ so với pháp tuyến của 
 ## Đọc các vạch
 
 ::: exercise exr:grt-doppler-hg {level=1 kind=computation}
-Thủy ngân trong đèn huỳnh quang có nhiệt độ gần \qty{310}{K}. Một nguyên tử thủy ngân có khối lượng \qty{200.59}{u}. (a) Tìm tốc độ điển hình $\sqrt{k_\mathrm{B}T/m}$ của các nguyên tử dọc theo phương nhìn. (b) Tìm độ dịch Doppler mà tốc độ này gây ra cho vạch lục ở \qty{546.075}{nm}. (c) Vạch này hẹp hơn bao nhiêu lần so với các vạch của máy quang phổ điện thoại, rộng khoảng \qty{0.24}{nm}?
+Thủy ngân trong đèn huỳnh quang có nhiệt độ gần \qty{310}{K}. Một nguyên tử thủy ngân có khối lượng \qty{200.59}{u}. (a) Tìm tốc độ điển hình $\sqrt{k_\mathrm{B}T/m}$ của các nguyên tử dọc theo phương nhìn. (b) Tìm độ dịch Doppler mà tốc độ này gây ra cho vạch lục ở \qty{546.075}{nm}. (c) Các vạch của máy quang phổ điện thoại, rộng khoảng \qty{0.24}{nm}, rộng gấp bao nhiêu lần vạch này?
 :::
 
 ::: exercise exr:grt-unknown-lamp {level=2 kind=computation}

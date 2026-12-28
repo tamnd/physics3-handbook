@@ -72,7 +72,7 @@ readout:
   - key: pu
     label:
       en: "blur of the pupil, first zero"
-      vi: "độ nhòe do con ngươi, điểm không đầu tiên"
+      vi: "độ nhòe do đồng tử, điểm không đầu tiên"
     unit: "px"
     digits: 2
 say:
@@ -84,7 +84,7 @@ say:
     vi: "Ảnh của khe rộng {sp} điểm ảnh, lớn hơn khoảng cách {sep} điểm ảnh giữa hai vạch, nên chúng nhập làm một. Trên đĩa DVD, hai vạch D nhập lại khi khe rộng hơn khoảng 0,26 mm."
   close:
     en: "With this grating the two lines lie only {sep} pixels apart, and the pupil alone blurs each over about {pu} pixels. A DVD spreads them further apart."
-    vi: "Với cách tử này, hai vạch chỉ cách nhau {sep} điểm ảnh, và riêng con ngươi đã làm mỗi vạch nhòe ra khoảng {pu} điểm ảnh. Đĩa DVD trải chúng ra xa nhau hơn."
+    vi: "Với cách tử này, hai vạch chỉ cách nhau {sep} điểm ảnh, và riêng đồng tử đã làm mỗi vạch nhòe ra khoảng {pu} điểm ảnh. Đĩa DVD trải chúng ra xa nhau hơn."
   single:
     en: "The inset shows one line. Its slit image is {sn} nm wide at any angle of the camera, and {sp} pixels wide here. Turn the camera and only the pixels change."
     vi: "Khung phóng to cho thấy một vạch. Ảnh của khe rộng {sn} nm ở mọi góc của máy ảnh, và rộng {sp} điểm ảnh tại đây. Quay máy ảnh thì chỉ số điểm ảnh thay đổi."
