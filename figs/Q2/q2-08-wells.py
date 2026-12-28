@@ -28,7 +28,8 @@ ALT = ("Energy against the distance from 0 to 18, four curves. The curve for l e
 @figure("q2-08-wells", size=(FULL, 2.75), alt=ALT)
 def wells(c):
     g = ph.Frame(c, (0, END), (LOW, TOP), box=(0, 0, 12.6, 5.0))
-    g.axes(r"\rho", r"\varepsilon", "", "", xticks=[2, 6, 12, 18], yticks=[-1, -0.5, 0, 0.5], xat=0, over=(0.35, 0.3))
+    g.axes(r"\rho", r"\varepsilon", "", "", xticks=[2, 6, 12, 18], yticks=[-1, -0.5, 0, 0.5], over=(0.35, 0.3))
+    c.segment(g(0, 0), g(END, 0), color="muted", width=style.CTRL)
     c.segment(g(0, -1), g(END, -1), color="ink", width=style.CTRL, dash="dashed")
     c.text(g(END, -1), "ground state, measured", pos="above left", size="footnotesize", gap=3)
     for l, (col, dash) in enumerate(LOOK):
@@ -36,7 +37,7 @@ def wells(c):
         c.path([g(*q) for q in pts if LOW <= q[1] <= TOP], color=col, width=style.CURVE, dash=dash)
         if l:
             c.point(g(l * (l + 1), well(l * (l + 1), l)), color=col, r=2.2)
-    c.label(g(1.75, well(1.75, 0)), "l = 0", pos="below right", size="footnotesize", gap=2)
+    c.label(g(2.35, well(2.35, 0)), "l = 0", pos="below right", size="footnotesize", gap=2)
     c.label(g(1.02, well(1.02, 1)), "1", pos="left", size="footnotesize", gap=3)
     c.label(g(2.0, well(2.0, 2)), "2", pos="above right", size="footnotesize", gap=2)
     c.label(g(3.6, well(3.6, 3)), "3", pos="above right", size="footnotesize", gap=2)

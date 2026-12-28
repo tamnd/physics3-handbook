@@ -6,7 +6,7 @@ import math
 from phb.figlib import FULL, figure, style
 
 EXC, GAMMA, TURNS = 0.75, 0.94, 5
-ALT = ("a: a circle around a dot, and a red ellipse of the same length as the diameter of the circle, with the dot close to its left end. "
+ALT = ("a: a circle around a dot, and a red ellipse of the same length as the diameter of the circle, with the dot close to its right end. "
        "b: a red curve like a flower: a narrow ellipse whose far end moves on by about 23 degrees in each round, so that after five rounds five long loops lie side by side.")
 
 

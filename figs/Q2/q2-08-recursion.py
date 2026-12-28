@@ -11,10 +11,10 @@ from _q2_08 import factor, near  # noqa: E402
 
 ROWS = [(1.0, r"\kappa = 1", ["1", "0", "0", "0", "0"], ["0", "", "", ""]),
         (0.5, r"\kappa = \tfrac12", ["1", "-0.5", "0", "0", "0"], ["-0.5", "0", "", ""]),
-        (0.6, r"\kappa = 0.6", ["1", "-0.4", "-0.027", "-0.0036", "-0.00050"], ["-0.4", "0.067", "0.13", "0.14"])]
+        (0.6, r"\kappa = 0.6", ["1", "-0.4", "-0.027", "-0.0036", "-0.0005"], ["-0.4", "0.067", "0.13", "0.14"])]
 ALT = ("Three rows of five boxes for the coefficients c0 to c4, with arrows from box to box. First row, kappa equal to 1: the first box "
        "holds 1, the arrow holds 0, and all others are 0. Second row, kappa one half: 1, then minus 0.5, then zeros. Third row, kappa 0.6: "
-       "1, minus 0.4, minus 0.027, minus 0.0036, minus 0.00050, and an arrow leads on.")
+       "1, minus 0.4, minus 0.027, minus 0.0036, minus 0.0005, and an arrow leads on.")
 for kappa, _, cs, fs in ROWS:
     c = 1.0
     for k in range(4):

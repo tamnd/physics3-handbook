@@ -20,7 +20,8 @@ ALT = ("Three curves of the energy against the size b from 0 to 5. A falls from 
 @figure("q2-08-ex-powers", size=(WIDE, 2.8), alt=ALT)
 def powers(c):
     g = ph.Frame(c, (0, END), (LOW, TOP), box=(0, 0, 7.8, 4.6))
-    g.axes("b", "E", "", "", xticks=[1, 2, 3, 4, 5], yticks=[-2, -1, 0, 1, 2], xat=0, over=(0.3, 0.2))
+    g.axes("b", "E", "", "", xticks=[1, 2, 3, 4, 5], yticks=[-2, -1, 0, 1, 2], over=(0.3, 0.2))
+    c.segment(g(0, 0), g(END, 0), color="muted", width=style.CTRL)
     for name, s, col in LAWS:
         pts = [(END * i / 1000, energy(END * i / 1000, s)) for i in range(1, 1001)]
         c.path([g(*q) for q in pts if LOW <= q[1] <= TOP], color=col, width=style.CURVE)

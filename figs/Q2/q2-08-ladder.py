@@ -44,6 +44,6 @@ def ladder(c):
             if n <= 3:
                 c.text((x - w, high(n)), NAME[n, l], pos="above right", size="footnotesize", gap=2)
     for i, n in enumerate((3, 4, 5)):
-        c.arrow((2 * dx - 0.35 + 0.33 * i, high(n)), (dx + 0.08 + 0.24 * i, high(2) + 0.05), color="accent", width=style.VECTOR)
+        c.arrow((2 * dx - w, high(n)), (dx + 0.5 - 0.3 * i, high(2) + 0.05), color="accent", width=style.VECTOR)
     for l in range(5):
         c.label((l * dx, 0.7), f"l = {l}" if l == 0 else str(l), pos="above", size="footnotesize", gap=4)

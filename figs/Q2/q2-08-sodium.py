@@ -31,7 +31,7 @@ def sodium(a, b):
         top[l] = max(pts, key=lambda q: q[1])
         a.path([g(*q) for q in pts], color=col, width=style.CURVE, dash=dash)
     a.text(g(17.5, reduced(3, 0)(17.5) ** 2), "3s", pos="above right", size="footnotesize", gap=2)
-    a.text(g(10.3, reduced(3, 1)(10.3) ** 2), "3p", pos="below", size="footnotesize", color="accent", gap=3)
+    a.text(g(12.0, reduced(3, 1)(12.0) ** 2), "3p", pos="above right", size="footnotesize", color="accent", gap=2)
     a.text(g(6.0, reduced(3, 2)(6.0) ** 2), "3d", pos="above left", size="footnotesize", color="accent", gap=2)
     h = ph.Frame(b, (0, 5.6), (-5.6, 0), box=(0, 0, 5.0, 4.0))
     b.arrow(h(0, -5.6), h(0, 0) + (0, 0.35), color="ink", width=style.AXIS, layer=0)

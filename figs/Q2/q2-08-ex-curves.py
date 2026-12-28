@@ -28,8 +28,9 @@ def curves(*panels):
                 break
             pts.append(q)
         assert len(pts) * 10 < len(run)
-        p.view(-0.6, 6.3, -0.2, 3.3)
+        p.view(-0.6, 6.3, -0.5, 3.3)
         g = ph.Frame(p, (0, end), (LOW, TOP), box=(0, 0, 5.7, 2.8))
-        g.axes(r"\rho", "u", "", "", xticks=[end * i / 5 for i in range(1, 6)], yticks=[], xat=0, over=(0.25, 0.25), grid=False)
+        g.axes(r"\rho", "u", "", "", xticks=[end * i / 5 for i in range(1, 6)], yticks=[], over=(0.25, 0.25), grid=False)
+        p.segment(g(0, 0), g(end, 0), color="muted", width=style.CTRL)
         p.path([g(*q) for q in pts], color="accent", width=style.CURVE)
         p.caption = ""

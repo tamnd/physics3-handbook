@@ -19,12 +19,13 @@ ALT = ("Six small graphs of R against the distance from 0 to 20 a. 1s falls from
 @figure("q2-08-radial", size=(FULL, 3.5), panels=6, share=False, cols=3, alt=ALT)
 def radials(*panels):
     for p, (n, l) in zip(panels, STATES):
-        p.view(-0.45, 4.35, -0.75, 3.3)
+        p.view(-0.45, 4.35, -0.55, 3.3)
         f = radial(n, l)
         top = max(abs(f(i / 50)) for i in range(50 * END))
         low = min(f(i / 50) for i in range(50 * END)) / top
         g = ph.Frame(p, (0, END), (-0.45, 1.05), box=(0, 0, 3.8, 2.8))
         assert low > -0.45
-        g.axes("r/a", "R", "", "", xticks=[5, 10, 15, 20], yticks=[], xat=0, over=(0.25, 0.25), grid=False)
+        g.axes("r/a", "R", "", "", xticks=[5, 10, 15, 20], yticks=[], over=(0.25, 0.25), grid=False)
+        p.segment(g(0, 0), g(END, 0), color="muted", width=style.CTRL)
         p.path([g(i / 20, f(i / 20) / top) for i in range(20 * END + 1)], color="accent", width=style.CURVE)
         p.caption = NAME[n, l]

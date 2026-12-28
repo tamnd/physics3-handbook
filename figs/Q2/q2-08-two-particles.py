@@ -14,7 +14,8 @@ ALT = ("Two pictures with the same three points: an origin O at the lower left, 
 def particles(a, b):
     for c in (a, b):
         c.view(-0.6, 6.0, -0.5, 4.0)
-        c.point(O, "O", pos="below left")
+        c.point(O)
+        c.text(O, "O", pos="below left")
         c.point(E, r=2.4)
         c.point(P, color="accent", r=4.0)
         c.text(E, "electron", pos="above", size="footnotesize", gap=5)
@@ -25,7 +26,7 @@ def particles(a, b):
     a.label((2.2, 0.45), r"\mathbf{r}_2", pos="below")
     b.arrow(O, tuple(0.985 * q for q in C))
     b.point(C, r=1.7)
-    b.label(C, "C", pos="above right", gap=3)
+    b.text(C, "C", pos="above right", gap=3)
     b.label((2.0, 0.63), r"\mathbf{R}", pos="below")
     b.arrow(P, tuple(e + 0.04 * (p - e) for p, e in zip(P, E)), color="accent", width=1.2)
     b.label((3.1, 2.4), r"\mathbf{r}", pos="above right", color="accent", gap=3)
