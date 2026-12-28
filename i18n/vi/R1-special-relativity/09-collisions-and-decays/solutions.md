@@ -41,7 +41,7 @@ reviewed_by: ""
 
 ::: answer chk:cld-peaks
 1. Theo @eq:cld-width, $\tau = \qty{6.582e-22}{MeV.s}/\qty{0.293}{MeV} = \qty{2.25e-21}{s}$.
-2. Không. Hạt J/ψ có độ rộng tự nhiên \qty{92.6}{keV}, nhỏ hơn 335 lần. Độ rộng \qty{31}{MeV} đến từ sai số của các động lượng mà máy dò đo.
+2. Không. Hạt J/ψ có độ rộng tự nhiên \qty{92.6}{keV}, chỉ bằng 1/335 độ rộng ấy. Độ rộng \qty{31}{MeV} đến từ sai số của các động lượng mà máy dò đo.
 3. Một sai số chung nhân mọi khối lượng với cùng một hệ số. Khi đó một khối lượng gần \qty{9.5}{GeV} dịch đi nhiều gấp 17 lần so với hiệu \qty{0.56}{GeV}.
 :::
 
@@ -241,7 +241,7 @@ $$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \fra
 
 (b) Một muon cỡ vài GeV có $E \approx pc$, vì năng lượng nghỉ của nó là \qty{0.106}{GeV}. Nếu mọi động lượng đều nhân với $1 - f$ thì mọi năng lượng cũng vậy, và theo @eq:cld-invariant-mass, $(Mc^2)^2$ nhân với $(1 - f)^2$. Vậy mọi khối lượng đều nhỏ đi một tỉ lệ $f$. Hạt Υ(1S) cho $f = (9{,}4604 - 9{,}447)/9{,}4604 = 0{,}00142$.
 
-(c) Mỗi khoảng cách tăng cùng một tỉ lệ: $0{,}556 \times 1{,}00142 = \qty{0.557}{GeV}$ và $0{,}896 \times 1{,}00142 = \qty{0.897}{GeV}$. Các thay đổi, khoảng \qty{1}{MeV}, nhỏ hơn mười lần so với độ bất định của các tâm theo phép khớp, \qty{9}{MeV} và \qty{11}{MeV}. Với một khoảng cách, sai số chung về thang đo không đáng kể.
+(c) Mỗi khoảng cách tăng cùng một tỉ lệ: $0{,}556 \times 1{,}00142 = \qty{0.557}{GeV}$ và $0{,}896 \times 1{,}00142 = \qty{0.897}{GeV}$. Các thay đổi, khoảng \qty{1}{MeV}, chỉ bằng khoảng một phần mười độ bất định của các tâm theo phép khớp, \qty{9}{MeV} và \qty{11}{MeV}. Với một khoảng cách, sai số chung về thang đo không đáng kể.
 :::
 
 ::: answer exr:cld-side-bands

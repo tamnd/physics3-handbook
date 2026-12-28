@@ -13,7 +13,7 @@ Owen Chamberlain, Emilio Segrè, Clyde Wiegand và Thomas Ypsilantis công bố 
 :::
 
 ::: note {for=history}
-Năm 1923, Compton cho vạch K-alpha của molypden tán xạ trên than chì và đo các tia tán xạ bằng một phổ kế Bragg ở các góc $45°$, $90°$ và $135°$ [@compton1923]. Mỗi phổ có một đỉnh ở bước sóng của vạch ban đầu và một đỉnh thứ hai ở bước sóng dài hơn. Độ dịch tăng theo góc, đúng như lí thuyết lượng tử của ông về va chạm giữa một photon và một electron đã tiên đoán.
+Năm 1923, Compton cho vạch K-alpha của molypden tán xạ trên than chì và đo các tia tán xạ bằng một máy quang phổ Bragg ở các góc $45°$, $90°$ và $135°$ [@compton1923]. Mỗi phổ có một đỉnh ở bước sóng của vạch ban đầu và một đỉnh thứ hai ở bước sóng dài hơn. Độ dịch tăng theo góc, đúng như lí thuyết lượng tử của ông về va chạm giữa một photon và một electron đã tiên đoán.
 :::
 
 ::: note {for=history}
