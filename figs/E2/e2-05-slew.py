@@ -49,5 +49,5 @@ def slew(c):
     f.curve(lambda t: VP * math.sin(2 * math.pi * F * t * 1e-6), 0, 20, n=400, color="ink", dash="dashed",
             width=style.CTRL)
     c.path([f(t, v) for t, v in OUT], color="accent", width=style.CURVE)
-    c.label(f(2.5, VP), "asked", pos="above", size="footnotesize", gap=2)
+    c.label(f(2.5, VP), r"\mathrm{asked}", pos="above", size="footnotesize", gap=2)
     c.label(f(7.6, -PEAK), r"\mathrm{output}", pos="below", size="footnotesize", gap=3, color="accent")

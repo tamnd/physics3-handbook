@@ -110,7 +110,8 @@ def lab_record(a, b):
             a.path([f(t0 * 1e3, i + s * t0), f(t1 * 1e3, i + s * t1)], color="ink", width=style.CTRL)
     a.caption = "the record at 125 Hz"
     g = ph.Frame(b, (math.log10(30), math.log10(400)), (math.log10(0.3), math.log10(4)), box=(0, 0, 1.8, 1.6))
-    g.axes("f", "size", "Hz", "V", xticks=[math.log10(x) for x in (50, 100, 200)], xticklabels=["50", "100", "200"],
+    g.axes("f", r"\mathrm{size}", "Hz", "V", xticks=[math.log10(x) for x in (50, 100, 200)],
+           xticklabels=["50", "100", "200"],
            yticks=[math.log10(y) for y in (0.5, 1, 2)], yticklabels=["0.5", "1", "2"], grid=True)
     g.curve(lambda x: math.log10(V_CC / (4 * 10 ** x * R * 100e-9)), math.log10(30), math.log10(400), n=50,
             color="ink", width=style.CTRL)
