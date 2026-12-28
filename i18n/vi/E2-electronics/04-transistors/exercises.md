@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/04-transistors/exercises.md
-source_hash: "1ebcc025"
+source_hash: "23b93ace"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,4 +52,30 @@ Một chân của ESP32 điều khiển cực cổng của một 2N7000 qua $\qt
 
 ::: exercise exr:trn-square-law {level=3 kind=derivation}
 Một mô hình đơn giản của MOSFET kênh n cho $I_\mathrm{D} = K(V_\mathrm{GS} - V_\mathrm{th})^2$ khi $V_\mathrm{DS} > V_\mathrm{GS} - V_\mathrm{th}$, và $I_\mathrm{D} = K\bigl(2(V_\mathrm{GS} - V_\mathrm{th})V_\mathrm{DS} - V_\mathrm{DS}^2\bigr)$ khi thấp hơn, với $K$ là một hằng số. (a) Chứng minh rằng hai phần gặp nhau ở $V_\mathrm{DS} = V_\mathrm{GS} - V_\mathrm{th}$, và gần $V_\mathrm{DS} = 0$ kênh dẫn có điện trở $R_\mathrm{on} = 1/\bigl(2K(V_\mathrm{GS} - V_\mathrm{th})\bigr)$. (b) Một 2N7000 điển hình có $V_\mathrm{th} = \qty{2.1}{V}$ và $R_\mathrm{on} = \qty{1.8}{Ω}$ ở $V_\mathrm{GS} = \qty{4.5}{V}$. Tìm $K$, và dòng điện của phần nằm ngang ở $\qty{4.5}{V}$. So sánh với @fig:trn-mosfet-curves (b). (c) Với cùng $K$, tìm $R_\mathrm{on}$ ở $V_\mathrm{GS} = \qty{3.3}{V}$ cho một linh kiện có $V_\mathrm{th} = \qty{3.0}{V}$. LED trên @fig:trn-esp32 có còn nhận đủ dòng điện không?
+:::
+
+## Bộ khuếch đại
+
+::: exercise exr:trn-bias-design {level=2 kind=computation}
+Thiết kế một tầng như trên @fig:trn-bias cho nguồn $\qty{12}{V}$ và dòng điện cực góp $\qty{1.0}{mA}$. Lấy $V_\mathrm{BE} = \qty{0.65}{V}$. (a) Chọn $R_\mathrm{E}$ để cực phát ở $\qty{1.2}{V}$. (b) Đặt cực góp ở chính giữa nguồn và mép vùng bão hoà, cao hơn cực phát $\qty{0.2}{V}$. Chọn $R_\mathrm{C}$ trong các giá trị 4,7; 5,6 và $\qty{6.8}{kΩ}$. (c) Lấy $R_\mathrm{Th}$ bằng một phần mười của $\beta R_\mathrm{E}$ với $\beta = 100$. Tìm $V_\mathrm{Th}$ với dòng điện cực gốc của một linh kiện có $\beta = 150$, rồi tìm $R_1$ và $R_2$. Làm tròn $R_2$ thành 12 hoặc $\qty{15}{kΩ}$, rồi chọn $R_1$ là 68 hoặc $\qty{82}{kΩ}$ để giữ $V_\mathrm{Th}$. (d) Tìm $I_\mathrm{C}$ và hiệu điện thế cực góp với $\beta = 100$, 150 và 300.
+:::
+
+::: exercise exr:trn-input-resistance {level=3 kind=derivation}
+Tầng trên @fig:trn-amp có một điện trở $R_\mathrm{E}$ không nối thoát ở cực phát. Bỏ qua $r_\mathrm{o}$. (a) Dùng mô hình trên @fig:trn-model để chứng tỏ rằng cực gốc có điện trở vào $r_\pi + (\beta + 1)R_\mathrm{E}$. (b) Chứng tỏ rằng hệ số khuếch đại là $-\beta R_\mathrm{C}/\bigl(r_\pi + (\beta + 1)R_\mathrm{E}\bigr)$, và đó chính là @eq:trn-degen với một thừa số $\beta/(\beta + 1)$ ở $R_\mathrm{E}$. (c) Lấy tầng của bài thực hành khi không có tải: $R_\mathrm{C} = \qty{4.7}{kΩ}$, $R_\mathrm{E} = \qty{100}{Ω}$ đối với tín hiệu và $I_\mathrm{C} = \qty{0.947}{mA}$. Tìm điện trở vào của tầng, kể cả cầu chia áp, và hệ số khuếch đại của nó với $\beta = 100$, 150 và 300. Đại lượng nào trong hai đại lượng ấy phụ thuộc vào $\beta$?
+:::
+
+::: exercise exr:trn-mic-distortion {level=2 kind=estimation}
+Một micrô cho các đỉnh $\qty{5}{mV}$. (a) Ước tính độ méo hoạ âm bậc hai và đầu ra của tầng có nối thoát trên @fig:trn-amp, với hệ số khuếch đại 155. (b) Cũng micrô ấy cấp tín hiệu cho tầng có $\qty{100}{Ω}$ hồi tiếp âm ở cực phát và hệ số khuếch đại 37. Tìm đầu ra của nó. Ở đầu ra ấy, tầng có nối thoát sẽ có độ méo bao nhiêu? Dùng thừa số 4,7 ở @sec:trn-limits để ước tính độ méo của tầng có hồi tiếp âm.
+:::
+
+::: exercise exr:trn-pickup {level=2 kind=context}
+Lấy điện dung giữa cực góp và cực gốc bằng $\qty{4}{pF}$, và bỏ qua các điện dung khác. (a) Trong bài thực hành, tầng có hệ số khuếch đại 28 và được cấp từ $\qty{212}{Ω}$, với điện trở vào $\qty{5.8}{kΩ}$. Tìm tần số góc do hiệu ứng Miller quyết định. (b) Một bộ thu âm của đàn ghi-ta, coi như một nguồn có $\qty{100}{kΩ}$, cấp tín hiệu cho tầng của bài thực hành khi không có tải: hệ số khuếch đại 37, điện trở vào $\qty{5.8}{kΩ}$. Bao nhiêu phần hiệu điện thế của nó tới được tầng? Tìm tần số góc Miller. (c) Hệ số khuếch đại bằng bao nhiêu thì đưa tần số góc ấy xuống $\qty{20}{kHz}$? Với đàn ghi-ta, vấn đề nào ở câu (b) quan trọng hơn?
+:::
+
+::: exercise exr:trn-lab-corner {level=2 kind=data}
+Dùng bản ghi mẫu của @lab:trn-amp. (a) Tìm hệ số khuếch đại ở giữa dải, là trung bình từ $\qty{1}{kHz}$ đến $\qty{20}{kHz}$. (b) Tìm nơi hệ số khuếch đại giảm còn $1/\sqrt2$ giá trị ấy. Nội suy giữa hai tần số gần nhất, trên thang logarit của tần số. (c) Tần số góc gần bằng $1/(2\pi RC)$ với $R = \qty{820}{Ω} \parallel (1/g_\mathrm{m} + \qty{100}{Ω})$ và $1/g_\mathrm{m} = \qty{27}{Ω}$. Tìm điện dung của tụ thoát mà bản ghi cho thấy. (d) Ở các tần số thấp nhất, hệ số khuếch đại của tầng giảm dần về giá trị nào?
+:::
+
+::: exercise exr:trn-battery-power {level=1 kind=computation}
+Tầng của bài thực hành chạy bằng pin $\qty{9.0}{V}$, với $I_\mathrm{C} = \qty{0.95}{mA}$ và cực góp ở $\qty{4.5}{V}$. (a) Tìm dòng điện của pin, kể cả cầu chia áp. Một cục pin $\qty{500}{mAh}$ dùng được bao lâu? (b) Tìm công suất pin cấp, và công suất của tranzito, với cực phát ở $\qty{0.88}{V}$. (c) Một đầu ra có đỉnh $\qty{0.29}{V}$ đi vào tải $\qty{16.7}{kΩ}$, từ một đầu vào có đỉnh $\qty{10.4}{mV}$ đặt lên $\qty{5.8}{kΩ}$. Tìm hai công suất tín hiệu và tỉ số của chúng. Công suất của đầu ra lấy từ đâu?
 :::

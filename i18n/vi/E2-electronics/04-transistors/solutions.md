@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/04-transistors/solutions.md
-source_hash: "b0db6205"
+source_hash: "5d5531a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,26 @@ reviewed_by: ""
 3. $RC = \qty{1.0}{kΩ} \times \qty{50}{pF} = \qty{50}{ns}$.
 4. Không. Theo định nghĩa, ở ngưỡng nó chỉ mang $\qty{1}{mA}$. Mô hình của @fig:trn-mosfet-curves, dịch tới ngưỡng $\qty{2.1}{V}$, cho nhiều nhất $\qty{57}{mA}$ ở $\qty{2.5}{V}$, với $R_\mathrm{on}$ khoảng $\qty{4}{Ω}$. Bảng thông số không cam kết gì ở đó.
 :::
+
+::: answer chk:trn-bias
+1. $V_\mathrm{Th} = \qty{9.0}{V} \times 12/59 = \qty{1.83}{V}$ và $R_\mathrm{Th} = \qty{9.56}{kΩ}$. Khi đó $I_\mathrm{C} \approx (\qty{1.83}{V} - \qty{0.65}{V})/(\qty{1.0}{kΩ} + \qty{9.56}{kΩ}/151) = \qty{1.1}{mA}$. Cực góp tụt xuống $\qty{9.0}{V} - \qty{1.1}{mA} \times \qty{4.7}{kΩ} = \qty{3.8}{V}$, thấp hơn điểm giữa.
+2. Dòng điện bằng hiệu điện thế trên $R_\mathrm{E}$ chia cho $R_\mathrm{E}$. Một thay đổi của $V_\mathrm{BE}$ bị trừ thẳng vào hiệu điện thế ấy, nên nó phải là một phần nhỏ của hiệu điện thế ấy. Với $\qty{100}{Ω}$ ở $\qty{0.88}{mA}$, cực phát chỉ ở $\qty{88}{mV}$. Nếu $V_\mathrm{BE}$ giảm $\qty{0.1}{V}$ thì cực phát lên $\qty{188}{mV}$, và dòng điện tăng hơn hai lần. Số hạng $R_\mathrm{Th}/(\beta + 1)$ cũng không còn nhỏ so với $R_\mathrm{E}$ nữa.
+3. Với một điện trở cực gốc duy nhất, dòng điện tăng gấp đôi, lên $\qty{1.7}{mA}$. Trên @fig:trn-bias, nó chỉ tăng từ $\qty{0.88}{mA}$ lên $\qty{0.90}{mA}$, tức là 1,03 lần.
+:::
+
+::: answer chk:trn-small-signal
+1. Ở $\qty{0.10}{mA}$, $g_\mathrm{m} = \qty{3.9}{mS}$ và $r_\pi = 200/g_\mathrm{m} = \qty{51}{kΩ}$. Ở $\qty{10}{mA}$, $g_\mathrm{m} = \qty{0.39}{S}$ và $r_\pi = \qty{514}{Ω}$.
+2. Hệ số khuếch đại tăng gấp đôi, lên khoảng $-300$. Nhưng hiệu điện thế tĩnh ở cực góp sẽ là $\qty{9.0}{V} - \qty{0.88}{mA} \times \qty{9.4}{kΩ} = \qty{0.76}{V}$, thấp hơn cực phát, nên tranzito bão hoà. Hệ số khuếch đại $I_\mathrm{C}R_\mathrm{C}/V_\mathrm{T}$ chỉ tăng theo sụt áp tĩnh trên $R_\mathrm{C}$, và nguồn giới hạn sụt áp ấy.
+3. Một pin lí tưởng giữ nguyên hiệu điện thế dù dòng điện bằng bao nhiêu, nên hai cực của nó không mang hiệu điện thế tín hiệu nào. Một pin có điện trở trong lớn biến dòng điện tín hiệu thành một hiệu điện thế tín hiệu trên nguồn. Hiệu điện thế ấy tới cầu chia áp và các tầng khác, thậm chí có thể làm mạch tự dao động. Một tụ điện lớn mắc song song với nguồn giữ cho nguồn là một chỗ nối tắt đối với tín hiệu.
+4. Chưa tới 1 %. Hệ số khuếch đại là $-R_\mathrm{C}/(R_\mathrm{E} + 1/g_\mathrm{m})$, và $1/g_\mathrm{m}$ chỉ đổi từ $\qty{30}{Ω}$ thành $\qty{28}{Ω}$, bên cạnh $\qty{1.0}{kΩ}$. Mô hình cho $-4{,}52$ và $-4{,}56$.
+:::
+
+::: answer chk:trn-limits
+1. $V = 4 \times 0{,}05 \times \qty{25.7}{mV} = \qty{5.1}{mV}$, và đầu ra là $155 \times \qty{5.1}{mV} = \qty{0.80}{V}$.
+2. Đi xuống. Hiệu điện thế cực góp là $V_\mathrm{CC} - I_\mathrm{C}R_\mathrm{C}$, nên khi dòng điện tăng nhiều hơn thì hiệu điện thế giảm nhiều hơn. Với $\qty{10}{mV}$, cực góp giảm $\qty{1.9}{V}$ và chỉ tăng $\qty{1.3}{V}$.
+3. Tụ điện chịu một hiệu điện thế gấp $1 + A$ lần hiệu điện thế của cực gốc. Với hệ số khuếch đại 10, nó tác dụng như $11 \times \qty{4}{pF} = \qty{44}{pF}$, nhỏ hơn $\qty{620}{pF}$ mười bốn lần. Tần số góc cao hơn mười bốn lần.
+:::
+
 
 ## Bài tập
 
@@ -168,4 +188,84 @@ Vòng mạch giống của @ex:trn-flyback, với $V_\mathrm{D}$ thay bằng $V_
 (b) $x = \qty{2.4}{V}$, nên $K = 1/(2 \times \qty{1.8}{Ω} \times \qty{2.4}{V}) = \qty{0.116}{A/V^2}$. Phần nằm ngang là $Kx^2 = 0{,}116 \times 2{,}4^2 = \qty{0.67}{A}$. Mô hình của @fig:trn-mosfet-curves cho $\qty{604}{mA}$ ở $\qty{4.5}{V}$, ít hơn 10 %, vì dòng điện của nó tăng chậm hơn khi dòng điện lớn.
 
 (c) Lúc này $x = \qty{0.3}{V}$ và $R_\mathrm{on} = 1/(2 \times 0{,}116 \times 0{,}3) = \qty{14}{Ω}$. Với LED ở $\qty{1.76}{V}$, dòng điện sẽ là $(\qty{5.0}{V} - \qty{1.76}{V})/(\qty{330}{Ω} + \qty{14}{Ω}) = \qty{9.4}{mA}$. Nhưng phần nằm ngang chỉ là $Kx^2 = \qty{10.4}{mA}$, nên kênh dẫn ở gần chỗ gập, và điện trở của nó ở đó lớn hơn $R_\mathrm{on}$. Giải định luật của phần dưới cùng với đường của điện trở cho $V_\mathrm{DS} = \qty{0.20}{V}$ và $\qty{9.2}{mA}$. LED vẫn sáng, nhưng khoảng dư nhỏ. Mô hình đơn giản này bi quan hơn mô hình trên hình.
+:::
+
+::: answer exr:trn-bias-design
+(a) $\qty{1.2}{kΩ}$. (b) $\qty{5.6}{kΩ}$. (c) $R_\mathrm{Th} = \qty{12}{kΩ}$, $V_\mathrm{Th} = \qty{1.93}{V}$; $R_1 = \qty{82}{kΩ}$, $R_2 = \qty{15}{kΩ}$. (d) $\qty{0.90}{mA}$, $\qty{0.93}{mA}$ và $\qty{0.97}{mA}$; cực góp ở $\qty{7.0}{V}$, $\qty{6.8}{V}$ và $\qty{6.6}{V}$.
+:::
+
+::: solution exr:trn-bias-design
+(a) $R_\mathrm{E} = \qty{1.2}{V}/\qty{1.0}{mA} = \qty{1.2}{kΩ}$, với $I_\mathrm{E} \approx I_\mathrm{C}$.
+
+(b) Mép vùng bão hoà ở $\qty{1.4}{V}$, nên cực góp cần nằm ở $(\qty{12}{V} + \qty{1.4}{V})/2 = \qty{6.7}{V}$. Khi đó $R_\mathrm{C} = \qty{5.3}{V}/\qty{1.0}{mA} = \qty{5.3}{kΩ}$, và giá trị gần nhất là $\qty{5.6}{kΩ}$.
+
+(c) $R_\mathrm{Th} = 100 \times \qty{1.2}{kΩ}/10 = \qty{12}{kΩ}$. Dòng điện cực gốc là $\qty{1.0}{mA}/150 = \qty{6.7}{\mu A}$, nên $V_\mathrm{Th} = \qty{1.2}{V} + \qty{0.65}{V} + \qty{6.7}{\mu A} \times \qty{12}{kΩ} = \qty{1.93}{V}$. Từ $R_\mathrm{Th} = R_1R_2/(R_1 + R_2)$ và $V_\mathrm{Th} = V_\mathrm{CC}R_2/(R_1 + R_2)$ suy ra $R_1 = R_\mathrm{Th}V_\mathrm{CC}/V_\mathrm{Th} = \qty{75}{kΩ}$ và $R_2 = R_\mathrm{Th}V_\mathrm{CC}/(V_\mathrm{CC} - V_\mathrm{Th}) = \qty{14.3}{kΩ}$. Làm tròn $R_2$ thành $\qty{15}{kΩ}$, thì muốn giữ $V_\mathrm{Th}$ cần $R_1 = \qty{78}{kΩ}$, nên chọn $\qty{82}{kΩ}$.
+
+(d) Bây giờ $V_\mathrm{Th} = \qty{12}{V} \times 15/97 = \qty{1.86}{V}$ và $R_\mathrm{Th} = \qty{12.7}{kΩ}$. Với $\beta = 150$, @eq:trn-bias cho $I_\mathrm{E} = \qty{1.21}{V}/(\qty{1.2}{kΩ} + \qty{0.084}{kΩ}) = \qty{0.94}{mA}$, nên $I_\mathrm{C} = \qty{0.93}{mA}$ và cực góp nằm ở $\qty{12}{V} - \qty{0.93}{mA} \times \qty{5.6}{kΩ} = \qty{6.8}{V}$. Với 100 và 300, cũng các bước ấy cho $\qty{0.90}{mA}$ và $\qty{0.97}{mA}$. Việc làm tròn hạ dòng điện 7 %, không có hại gì. Khoảng chênh của $\beta$ làm dòng điện đổi 7 % từ đầu này tới đầu kia.
+:::
+
+::: answer exr:trn-input-resistance
+(c) Điện trở vào là $\qty{5.0}{kΩ}$, $\qty{5.8}{kΩ}$ và $\qty{6.8}{kΩ}$; hệ số khuếch đại là $-36{,}7$, $-36{,}8$ và $-36{,}9$. Điện trở vào phụ thuộc vào $\beta$, còn hệ số khuếch đại hầu như không.
+:::
+
+::: hint exr:trn-input-resistance
+Dòng điện $i_\mathrm{b}$ vào cực gốc và dòng điện $\beta i_\mathrm{b}$ của nguồn dòng đều chảy ra qua $R_\mathrm{E}$. Viết $v_\mathrm{in}$ theo vòng mạch qua cực gốc và cực phát.
+:::
+
+::: solution exr:trn-input-resistance
+(a) Dòng điện cực gốc chảy qua $r_\pi$, nên $v_\mathrm{be} = i_\mathrm{b}r_\pi$, và nguồn dòng mang $g_\mathrm{m}v_\mathrm{be} = \beta i_\mathrm{b}$. Cả hai cùng ra qua $R_\mathrm{E}$, nên $R_\mathrm{E}$ mang $(\beta + 1)i_\mathrm{b}$. Theo vòng mạch, $v_\mathrm{in} = i_\mathrm{b}r_\pi + (\beta + 1)i_\mathrm{b}R_\mathrm{E}$. Vậy cực gốc có điện trở vào $v_\mathrm{in}/i_\mathrm{b} = r_\pi + (\beta + 1)R_\mathrm{E}$. Nhìn từ cực gốc, điện trở cực phát như lớn lên $\beta + 1$ lần.
+
+(b) Đầu ra là $v_\mathrm{out} = -\beta i_\mathrm{b}R_\mathrm{C}$, và cùng với (a)
+$$ A = -\frac{\beta R_\mathrm{C}}{r_\pi + (\beta + 1)R_\mathrm{E}} = -\frac{R_\mathrm{C}}{1/g_\mathrm{m} + R_\mathrm{E}(\beta + 1)/\beta} , $$
+vì $r_\pi/\beta = 1/g_\mathrm{m}$. Khi $\beta$ lớn, đây chính là @eq:trn-degen.
+
+(c) $g_\mathrm{m} = \qty{0.947}{mA}/\qty{25.69}{mV} = \qty{36.9}{mS}$. Với $\beta = 150$, $r_\pi = \qty{4.07}{kΩ}$ và cực gốc có $\qty{4.07}{kΩ} + 151 \times \qty{100}{Ω} = \qty{19.2}{kΩ}$. Mắc song song với cầu chia áp $\qty{8.25}{kΩ}$, tầng có $\qty{5.8}{kΩ}$. Hệ số khuếch đại là $-150 \times \qty{4.7}{kΩ}/\qty{19.2}{kΩ} = -36{,}8$. Với $\beta = 100$, cực gốc có $\qty{12.8}{kΩ}$, tầng có $\qty{5.0}{kΩ}$, và hệ số khuếch đại là $-36{,}7$. Với $\beta = 300$, các giá trị ấy là $\qty{38.2}{kΩ}$, $\qty{6.8}{kΩ}$ và $-36{,}9$. Điện trở vào thay đổi một phần ba, còn hệ số khuếch đại chỉ đổi nửa phần trăm.
+:::
+
+::: answer exr:trn-mic-distortion
+(a) Khoảng 5 %, với đầu ra $\qty{0.78}{V}$. (b) Đầu ra $\qty{0.19}{V}$; ở đó tầng có nối thoát có độ méo 1,2 %, còn tầng có hồi tiếp âm khoảng 0,25 %.
+:::
+
+::: solution exr:trn-mic-distortion
+(a) Theo @eq:trn-hd2, $\mathrm{HD}_2 \approx \qty{5}{mV}/(4 \times \qty{25.7}{mV}) = 4{,}9 \%$. Đầu ra là $155 \times \qty{5}{mV} = \qty{0.78}{V}$.
+
+(b) Đầu ra là $37 \times \qty{5}{mV} = \qty{0.19}{V}$. Tầng có nối thoát cho đầu ra ấy từ $\qty{0.19}{V}/155 = \qty{1.2}{mV}$, với độ méo $\qty{1.2}{mV}/\qty{103}{mV} = 1{,}2 \%$. Tầng có hồi tiếp âm có khoảng $1{,}2 \%/4{,}7 = 0{,}25 \%$. Mô hình của @fig:trn-distortion cho 0,22 %. Tầng có hồi tiếp âm cho một phần tư đầu ra, với độ méo bằng một phần hai mươi độ méo ở câu (a).
+:::
+
+::: answer exr:trn-pickup
+(a) Khoảng $\qty{6.7}{MHz}$. (b) 5,5 %; khoảng $\qty{0.19}{MHz}$. (c) Khoảng 360. Sự mất tín hiệu ở câu (b) quan trọng hơn nhiều.
+:::
+
+::: solution exr:trn-pickup
+(a) Điện dung tác dụng như $(1 + 28) \times \qty{4}{pF} = \qty{116}{pF}$. Nó thấy $\qty{212}{Ω} \parallel \qty{5.8}{kΩ} = \qty{204}{Ω}$, nên tần số góc là $1/(2\pi \times \qty{204}{Ω} \times \qty{116}{pF}) = \qty{6.7}{MHz}$.
+
+(b) Bộ thu âm và tầng tạo thành một cầu chia áp: $\qty{5.8}{kΩ}/(\qty{100}{kΩ} + \qty{5.8}{kΩ}) = 5{,}5 \%$. Điện dung tác dụng như $38 \times \qty{4}{pF} = \qty{152}{pF}$, và nó thấy $\qty{100}{kΩ} \parallel \qty{5.8}{kΩ} = \qty{5.45}{kΩ}$. Tần số góc là $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{152}{pF}) = \qty{0.19}{MHz}$.
+
+(c) Tần số góc $\qty{20}{kHz}$ cần $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{20}{kHz}) = \qty{1.46}{nF}$, tức là $365 \times \qty{4}{pF}$. Vậy hệ số khuếch đại phải khoảng 360. Tầng đã bỏ mất 95 % tín hiệu của bộ thu âm trước khi khuếch đại. Đàn ghi-ta cần một điện trở vào cỡ một megaôm. Một tầng phát chung không cho được điện trở ấy, còn một bộ khuếch đại thuật toán ở Chương 5 thì cho được.
+:::
+
+::: answer exr:trn-lab-corner
+(a) 28,0. (b) Khoảng $\qty{65}{Hz}$. (c) Khoảng $\qty{22}{\mu F}$. (d) Khoảng 3,8.
+:::
+
+::: solution exr:trn-lab-corner
+(a) Trung bình của 28,1; 27,9; 28,0; 28,2 và 28,0 là 28,0.
+
+(b) Giá trị cần tìm là $28{,}0/\sqrt2 = 19{,}8$. Nó nằm giữa 17,2 ở $\qty{50}{Hz}$ và 20,5 ở $\qty{70}{Hz}$. Trên thang logarit, $f = \qty{50}{Hz} \times 1{,}4^{(19{,}8 - 17{,}2)/(20{,}5 - 17{,}2)} = \qty{65}{Hz}$. Mô hình của tầng cho $\qty{64.5}{Hz}$.
+
+(c) $R = \qty{820}{Ω} \parallel \qty{127}{Ω} = \qty{110}{Ω}$, nên $C = 1/(2\pi \times \qty{110}{Ω} \times \qty{65}{Hz}) = \qty{22}{\mu F}$. Đó đúng là linh kiện trên bảng mạch. Một tụ điện hoá thật có thể lệch 20 %, và bản ghi thực hành sẽ cho thấy điều đó ở đây.
+
+(d) Khi tụ thoát coi như hở, cực phát có $\qty{920}{Ω}$, và hệ số khuếch đại là $\qty{3.57}{kΩ}/(\qty{27}{Ω} + \qty{920}{Ω}) = 3{,}8$. Số đọc 8,9 ở $\qty{20}{Hz}$ vẫn còn đang giảm.
+:::
+
+::: answer exr:trn-battery-power
+(a) $\qty{1.1}{mA}$; khoảng 450 giờ. (b) $\qty{10}{mW}$ và $\qty{3.4}{mW}$. (c) $\qty{2.5}{\mu W}$ và $\qty{9.3}{nW}$, tỉ số khoảng 270. Nó lấy từ pin.
+:::
+
+::: solution exr:trn-battery-power
+(a) Cầu chia áp lấy $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, và cực góp lấy $\qty{0.95}{mA}$. Tổng cộng là $\qty{1.1}{mA}$, nên pin $\qty{500}{mAh}$ dùng được $\qty{500}{mAh}/\qty{1.1}{mA} = 450$ giờ, gần ba tuần.
+
+(b) Pin cấp $\qty{9.0}{V} \times \qty{1.1}{mA} = \qty{10}{mW}$. Tranzito có $V_\mathrm{CE} = \qty{4.5}{V} - \qty{0.88}{V} = \qty{3.6}{V}$, và tiêu thụ $\qty{3.6}{V} \times \qty{0.95}{mA} = \qty{3.4}{mW}$.
+
+(c) Một hình sin có đỉnh $V$ cho công suất $V^2/(2R)$. Đầu ra có $(\qty{0.29}{V})^2/(2 \times \qty{16.7}{kΩ}) = \qty{2.5}{\mu W}$, còn đầu vào có $(\qty{10.4}{mV})^2/(2 \times \qty{5.8}{kΩ}) = \qty{9.3}{nW}$. Tỉ số khoảng 270. Tín hiệu ở cực gốc không cấp công suất cho đầu ra: nó chỉ điều khiển dòng điện của pin. Chỉ một phần bốn nghìn của $\qty{10}{mW}$ từ pin tới được tải dưới dạng tín hiệu; phần còn lại biến thành nhiệt.
 :::

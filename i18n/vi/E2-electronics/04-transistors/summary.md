@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E2-electronics/04-transistors/summary.md
-source_hash: "ce53056c"
+source_hash: "3a08be74"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,14 @@ reviewed_by: ""
 - Ngưỡng của 2N7000 nằm giữa $\qty{0.8}{V}$ và $\qty{3.0}{V}$. Ở ngưỡng, linh kiện chỉ mang $\qty{1}{mA}$. Khi cực cổng cao hơn ngưỡng nhiều, kênh dẫn là một điện trở, $R_\mathrm{on}$, nhiều nhất $\qty{5.3}{Ω}$ ở $\qty{4.5}{V}$.
 - MOSFET chỉ là một khoá an toàn ở hiệu điện thế cực cổng mà bảng thông số của nó cho $R_\mathrm{on}$. Từ một chân $\qty{3.3}{V}$, 2N7000 đóng ngắt được một LED $\qty{10}{mA}$, nhưng không đóng ngắt được một quạt $\qty{200}{mA}$.
 - Cực cổng là một tụ điện tới $\qty{50}{pF}$. Một điện trở nhỏ mắc nối tiếp giới hạn dòng điện ồ vào, còn một điện trở lớn xuống đất giữ cực cổng ở trạng thái tắt khi chân bị thả nổi. Lớp ôxit bị đánh thủng khi hiệu điện thế trên $\qty{20}{V}$, hoặc bởi một tia lửa tĩnh điện.
+- Bộ khuếch đại trước hết cần một điểm làm việc ổn định trong vùng tích cực, gần giữa đường tải. Một điện trở cực gốc chỉ đặt $I_\mathrm{B}$, và độ phân tán của $\beta$ làm $I_\mathrm{C}$ đổi tới ba lần. Cầu chia áp ở cực gốc và điện trở ở cực phát đặt $I_\mathrm{E} = (V_\mathrm{Th} - V_\mathrm{BE})/(R_\mathrm{E} + R_\mathrm{Th}/(\beta + 1))$. Từ $\qty{9}{V}$ với $\qty{47}{kΩ}$, $\qty{10}{kΩ}$, $\qty{1.0}{kΩ}$ và $\qty{4.7}{kΩ}$, dòng điện ấy nằm trong khoảng từ $\qty{0.85}{mA}$ đến $\qty{0.90}{mA}$, với cực góp ở gần $\qty{4.9}{V}$.
+- Điện trở cực phát là hồi tiếp âm: dòng điện tăng thì cực phát lên cao và phần điều khiển bị giảm. Nó giữ điểm làm việc trước sự phân tán của $\beta$, trước nhiệt độ và khi pin sụt dần.
+- Với tín hiệu nhỏ, tranzito là một hỗ dẫn $g_\mathrm{m} = I_\mathrm{C}/V_\mathrm{T}$, bằng $\qty{39}{mS}$ ở $\qty{1}{mA}$ với mọi tranzito lưỡng cực. Cực gốc trông như một điện trở $r_\pi = \beta/g_\mathrm{m}$, và hiệu ứng Early thêm $r_\mathrm{o}$ ở cực góp.
+- Tầng phát chung có nối thoát có hệ số khuếch đại $-g_\mathrm{m}(R_\mathrm{C} \parallel r_\mathrm{o})$, tức sụt áp không đổi trên $R_\mathrm{C}$ tính theo đơn vị $V_\mathrm{T}$: bằng $-155$ với tầng của chương. Đầu ra bị lộn ngược. Các tụ ghép và tụ thoát quyết định các tần số góc thấp, trong đó tụ thoát cho tần số góc cao nhất.
+- Khi $R_\mathrm{E}$ không được nối thoát, hệ số khuếch đại là $-R_\mathrm{C}/(R_\mathrm{E} + 1/g_\mathrm{m})$, gần bằng một tỉ số của các điện trở. Hồi tiếp âm ở cực phát bỏ bớt hệ số khuếch đại để có một hệ số khuếch đại ổn định, điện trở vào lớn hơn và độ méo nhỏ hơn.
+- Hàm mũ làm méo một hình sin. Hoạ âm bậc hai của nó bằng khoảng $V/(4V_\mathrm{T})$ lần tín hiệu, tức 1 % khi cực gốc chỉ có $\qty{1}{mV}$. Ở cùng một đầu ra, hồi tiếp âm ở cực phát chia độ méo cho $1 + g_\mathrm{m}R_\mathrm{E}$.
+- Phần dao động bị xén ở dưới bởi vùng bão hoà và ở trên khi dòng điện về không. Điện dung giữa cực góp và cực gốc tác động như một điện dung lớn gấp $1 + |A|$ lần, gọi là hiệu ứng Miller, và quyết định tần số góc trên.
+- Bài thực hành lắp một tầng có hệ số khuếch đại 28 chạy bằng pin $\qty{9}{V}$ và đo nó bằng card âm thanh. Hệ số khuếch đại phẳng từ vài trăm héc trở lên, và một dây nối tắt $\qty{100}{Ω}$ của hồi tiếp âm làm độ méo tăng khoảng năm lần.
 
 ## Kí hiệu
 
@@ -37,3 +45,8 @@ reviewed_by: ""
 | $V_\mathrm{DS}$ | hiệu điện thế từ cực máng đến cực nguồn của MOSFET | @sec:trn-mosfet |
 | $V_\mathrm{th}$ | điện áp ngưỡng của MOSFET | @sec:trn-mosfet |
 | $R_\mathrm{on}$ | điện trở của kênh dẫn khi MOSFET mở | @sec:trn-mosfet |
+| $g_\mathrm{m}$ | hỗ dẫn, $I_\mathrm{C}/V_\mathrm{T}$ | @sec:trn-small-signal |
+| $r_\pi$ | điện trở tín hiệu nhỏ của cực gốc, $\beta/g_\mathrm{m}$ | @sec:trn-small-signal |
+| $r_\mathrm{o}$ | điện trở ra tín hiệu nhỏ do hiệu ứng Early | @sec:trn-small-signal |
+| $A$ | hệ số khuếch đại điện áp của một tầng, $v_\mathrm{out}/v_\mathrm{in}$ | @sec:trn-small-signal |
+| $\mathrm{HD}_2$ | độ méo hoạ âm bậc hai | @sec:trn-limits |
