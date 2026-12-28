@@ -32,7 +32,7 @@ The first factor is the envelope of one slit, and the second is the factor of th
 The array factor shows three things. First, wherever $\phi$ is a whole number of turns, $\phi = 2\pi m$, the chain is straight again, and the factor is 1. These are the principal maxima. Their irradiance is $N^2$ times that of one slit, and they stay at the same angles for any $N$. Second, between two principal maxima the chain closes $N - 1$ times, so there are $N - 1$ zeros. The first lies at $\phi = 2\pi m + 2\pi/N$, where the chain makes one full turn. Third, between those zeros lie $N - 2$ weak tops. The highest of them has 0.048 of the principal maximum for 20 slits, and 0.047 for a large $N$.
 
 ::: figure fig:grt-n-slits {fig=e3-12-n-slits width=1 interactive=grt-slits}
-The irradiance of @eq:grt-pattern against $\sin\theta$, in units of $\lambda/d$, for slits a quarter of a period wide, $a = d/4$. The envelope of one slit is dashed. (a) 2 slits. (b) 5 slits, with 4 zeros and 3 weak tops between two orders. (c) 20 slits: the orders are narrow, and the order $\pm 4$ is missing, on the first zero of the envelope.
+The irradiance of @eq:grt-pattern against $\sin\theta$, in units of $\lambda/d$, for slits a quarter of a period wide, $a = d/4$. The envelope of one slit is dashed. (a) 2 slits. (b) 5 slits, with 4 zeros and 3 weak tops between two orders. (c) 20 slits: the orders are narrow, and the order $\pm 4$ is missing, on the first zero of the envelope. In the moving figure, add slits and change their width, and watch the orders sharpen and the missing orders move.
 :::
 
 ## The grating equation
@@ -73,7 +73,7 @@ For $m = 3$, $\sin\theta = 1.139$ is larger than 1, so there is no third order. 
 @fig:grt-orders draws the beams of this example. The tilt of the grating does more than move the beams: it changes which orders exist at all.
 
 ::: figure fig:grt-orders {fig=e3-12-orders width=1}
-The orders of a grating of 600 lines per millimetre in red light of \qty{632.8}{nm}, at their true angles, for @ex:grt-orders-600. (a) The light falls square on: the orders $-2$ to 2. (b) The light falls at $30^\circ$: the orders $-3$ to 1. The ticks on the arc below each grating mark equal steps of $\lambda/d$ in $\sin\theta$.
+The orders of a grating of 600 lines per millimetre in red light of \qty{632.8}{nm}, at their true angles, for @ex:grt-orders-600. (a) The light falls square on: the orders $-2$ to 2. (b) The light falls at $30^\circ$: the orders $-3$ to 1. Each ray meets a circle of radius 1, and a dotted line drops from there to a line along the grating. The marks on that line lie $\lambda/d$ apart, since the orders take equal steps in $\sin\theta$.
 :::
 
 ## Missing orders
