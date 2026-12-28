@@ -200,6 +200,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the bend of a path, zero at both ends'
       # T1 Thermal Physics
       - scope: T1
         meaning: the thermal efficiency of an engine
@@ -3516,6 +3519,9 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3
+        meaning: 'the action of a path, $\int\mathcal{L}\,\mathrm{d}t$'
       # F5 chapter 2, Numbers in a computer
       - scope: F5/02-numbers-in-a-computer
         meaning: 'the exact sum'
@@ -4007,6 +4013,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the stretch of the trial paths $z_a$ of a throw'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the acceleration of a body, in metres per second squared'
@@ -4634,6 +4643,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 3
+      - scope: M3/03-hamiltons-principle
+        meaning: 'the size of a bend of a path'
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the full width of a peak at half height, in $\delta$'
@@ -9908,6 +9920,19 @@ symbols:
   - latex: 'm_\mathrm{j}'
     macro: 'm_\mathrm{j}'
     meaning: 'the mass of the bolt, nuts, spacer and bearing at the joint'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 3
+  - latex: '\delta S'
+    macro: '\delta S'
+    meaning: 'the first variation of the action'
+    volume: M3
+  - latex: '\Delta S_n'
+    macro: '\Delta S_n'
+    meaning: 'the change of the action of an oscillator for the bend $\sin(n\pi t/T)$'
+    volume: M3
+  - latex: '\varepsilon_\hbar'
+    macro: '\varepsilon_\hbar'
+    meaning: 'the bend that changes the action by $\hbar$'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'

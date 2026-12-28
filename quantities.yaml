@@ -7254,6 +7254,20 @@
   unit: 1/s
   home: M3/02-the-lagrangian
 
+# M3 Analytical Mechanics, chapter 3
+
+- symbol: S
+  name: action of a path
+  dim: M L^2 T^-1
+  unit: J s
+  home: M3/03-hamiltons-principle
+
+- symbol: '\varepsilon_\hbar'
+  name: bend that changes the action by the reduced Planck constant
+  dim: L
+  unit: m
+  home: M3/03-hamiltons-principle
+
 # F5 Computational Physics, chapter 1
 
 - symbol: e
