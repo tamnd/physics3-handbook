@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đọc giới hạn từ những phân tử thật"
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/08-cmt-molecules-lab.md
-source_hash: "00000000"
+source_hash: "59efd2b0"
 translator: agent
 reviewed_by: ""
 ---

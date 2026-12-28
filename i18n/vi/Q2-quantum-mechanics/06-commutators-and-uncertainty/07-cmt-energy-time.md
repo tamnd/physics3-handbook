@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và thời gian
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/07-cmt-energy-time.md
-source_hash: "00000000"
+source_hash: "f87ff820"
 translator: agent
 reviewed_by: ""
 ---

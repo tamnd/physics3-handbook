@@ -1,7 +1,7 @@
 ---
 title: Độ tản nhỏ nhất, và một chùm phân tử
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/05-cmt-least.md
-source_hash: "00000000"
+source_hash: "eafe4344"
 translator: agent
 reviewed_by: ""
 ---

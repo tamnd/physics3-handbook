@@ -1,7 +1,7 @@
 ---
 title: Những gì không đổi
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/06-cmt-conserved.md
-source_hash: "00000000"
+source_hash: "91c16cc4"
 translator: agent
 reviewed_by: ""
 ---
