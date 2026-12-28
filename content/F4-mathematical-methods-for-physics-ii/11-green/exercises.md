@@ -83,3 +83,41 @@ Two grounded sheets of metal meet at a right angle along the $z$ axis, and fill 
 ::: figure fig:grn-exr-corner {fig=f4-11-exr-corner width=0.8}
 The corner of @exr:grn-corner, seen along the line where the two sheets meet. The charge $q$ sits at $(a, a)$ in the corner (accent), and the three images, $-q$, $-q$ and $+q$, sit at its mirror points in the other three quarters (dashed circles).
 :::
+
+## Spreading and travelling
+
+::: exercise exr:grn-heat-peak {level=1 kind=computation}
+Take the copper rod of @ex:grn-iron, \qty{4.0}{mm} across, touched with \qty{10}{J}. (a) Use @eq:grn-heat-peak to find when a sensor at \qty{4.5}{cm} is warmest, and by how much. (b) The rod is now aluminium of the same size, with $k = \qty{237}{W/(m.K)}$, $\rho = \qty{2700}{kg/m^3}$ and $c_p = \qty{897}{J/(kg.K)}$. Find the peak at \qty{3}{cm}. (c) Aluminium conducts heat worse than copper, yet the sensor gets warmer. Why?
+:::
+
+::: exercise exr:grn-lasting-source {level=2 kind=derivation}
+The soldering iron of @ex:grn-iron is held on the copper rod and feeds it a steady $P = \qty{1.0}{W}$ from $t = 0$. (a) Write the source as $q = P\,\delta(x)\,\Theta(t)$ and use @eq:grn-heat-response to show that the rise under the iron is $T(0, t) = (P/\rho c_pA)\sqrt{t/(\pi D)}$. (b) Find it after \qty{10}{s} and after \qty{60}{s}. (c) By this formula the rise grows without end. What stops it in a real rod?
+:::
+
+::: exercise exr:grn-thunder {level=1 kind=estimation}
+Lightning flashes, and the thunder comes \qty{3.0}{s} later. (a) How far away was the strike? How long did its light take? (b) A rule says: count the seconds and divide by three to get kilometres. Check it. (c) By @eq:grn-retarded, how many decibels weaker is the thunder of a strike \qty{3}{km} away than one \qty{1}{km} away, if the air took nothing out?
+:::
+
+::: exercise exr:grn-flick {level=2 kind=computation}
+The flick of @fig:grn-flick, \qty{2.0}{mN s} at \qty{30}{cm}, is given to the cord of @fig:grn-opening between its posts, with $c = \qty{31.6}{m/s}$. (a) Add an image flick of $-\qty{2.0}{mN s}$ at $-\qty{30}{cm}$, behind the left post, and show that the sum of the two steps of @eq:grn-wave-1d keeps the cord still at $x = 0$ at every time. (b) Find the shape of the cord at \qty{15}{ms}. (c) Until what time does this pair of steps describe the whole cord?
+:::
+
+::: exercise exr:grn-pop-wall {level=2 kind=computation}
+The balloon of @ex:grn-pop pops \qty{2.0}{m} from a phone. Both stand \qty{1.0}{m} from a hard wall, which reflects all the sound. (a) The sound at a hard wall makes the air there move along the wall only, which an image of the balloon behind the wall, of the same sign, gives. Where is the image? (b) When does the echo arrive, and how long after the direct pop? (c) How high is the echo next to the direct pop? (d) Why does the image of a charge in front of a grounded sheet have the opposite sign, and the image of the balloon the same sign?
+:::
+
+## Green's functions from modes
+
+::: exercise exr:grn-mode-sum {level=2 kind=derivation}
+(a) Put $x = x' = L/2$ into @eq:grn-modes. Compare with the tent at the middle, $G = L/4$, and show that $1 + 1/3^2 + 1/5^2 + \dots = \pi^2/8$. (b) How many terms of this sum are needed to reach \qty{99}{\%} of it? (c) The sum for the cord under its own weight, @eq:grn-sag, has terms that fall as $1/n^3$. Why do the terms of a smooth load fall faster than those of a bag?
+:::
+
+::: exercise exr:grn-shake-node {level=3 kind=derivation}
+The shaker of @ex:grn-shaker runs at $2f_1$, so that $k = 2\pi/L$. (a) Use @eq:grn-modes-omega to show that the swing of the middle is $(F_0/F_\mathrm{T})(2L/\pi^2)\sum 1/(n^2 - 4)$, summed over odd $n$. (b) Show that this sum is zero. (c) The shaker pushes all the time, yet the point it pushes does not move. What work does it do, and why can the cord swing on without it?
+:::
+
+## Lab: a cord under loads
+
+::: exercise exr:grn-lab-tension {level=1 kind=computation}
+In the lab a bag of \qty{50}{g} at the middle of a cord \qty{1.20}{m} long dips it by \qty{21}{mm}. (a) Find the tension from @eq:grn-lab-tension. (b) Predict the dip under the bag when it hangs at \qty{30}{cm}, and the dip at the middle then. (c) The dip of \qty{21}{mm} is read to \qty{1}{mm}. How well is the tension known?
+:::

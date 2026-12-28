@@ -1,6 +1,6 @@
 title: Green's functions
 budget: 35
 concepts: [point-load-response, reciprocity-of-response, retarded-response]
-figures: [f4-11-opening, f4-11-predict, f4-11-forces, f4-11-tents, f4-11-row, f4-11-sag, f4-11-recipe, f4-11-wire, f4-11-reciprocity, f4-11-causal, f4-11-car, f4-11-overshoot, f4-11-charges, f4-11-image, f4-11-toner, f4-11-exr-washing-line, f4-11-exr-free-end, f4-11-exr-ramp, f4-11-exr-corner]
+figures: [f4-11-opening, f4-11-predict, f4-11-forces, f4-11-tents, f4-11-row, f4-11-sag, f4-11-recipe, f4-11-wire, f4-11-reciprocity, f4-11-causal, f4-11-car, f4-11-overshoot, f4-11-charges, f4-11-image, f4-11-toner, f4-11-iron, f4-11-flick, f4-11-pop, f4-11-modes, f4-11-pole, f4-11-lab-setup, f4-11-lab-expect, f4-11-exr-washing-line, f4-11-exr-free-end, f4-11-exr-ramp, f4-11-exr-corner]
 sims: []
-sources: [green1828, maxwell1864, thomson1845, gillespie1992, schein1992, boas2006, riley2006, arfken2013, jackson1999]
+sources: [green1828, maxwell1864, thomson1845, gillespie1992, schein1992, haynes2016, pierce2019, boas2006, riley2006, arfken2013, jackson1999]
