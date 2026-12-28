@@ -1233,5 +1233,10 @@ open-circuit voltage: điện áp hở mạch
 short-circuit current: dòng đoản mạch
 voltage of a Thévenin equivalent: điện áp của mạch tương đương Thévenin
 resistance of a Thévenin equivalent: điện trở của mạch tương đương Thévenin
+current of a Norton equivalent: cường độ dòng điện của mạch tương đương Norton
+resistance of a Norton equivalent: điện trở của mạch tương đương Norton
+output resistance of a stage: điện trở ra của một tầng
+input resistance of a meter or a stage: điện trở vào của một đồng hồ hay một tầng
+reading of a voltmeter: số chỉ của một vôn kế
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga

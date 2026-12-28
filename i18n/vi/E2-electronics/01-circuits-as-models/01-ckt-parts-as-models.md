@@ -1,7 +1,7 @@
 ---
 title: Linh kiện là những mô hình
 source: content/E2-electronics/01-circuits-as-models/01-ckt-parts-as-models.md
-source_hash: "a9580e92"
+source_hash: "aacfa3ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,8 +72,8 @@ Với một nguồn được mô hình hoá bằng $\mathcal{E}$ và $r$, hoặc
 $$ V = V_\mathrm{s} - IR . $$ {#eq:ckt-load-line}
 Nó được gọi là **đường tải**: nó đúng với bất kì tải nào bạn nối vào, và nó cắt trục hiệu điện thế ở $V_\mathrm{s}$ và trục dòng điện ở $V_\mathrm{s}/R$. Điểm mà đường cong của tải cắt nó là **điểm làm việc** của mạch. Với tải là một điện trở, giao điểm đến từ hai đường thẳng, và nó là kết quả của E1, $I = \mathcal{E}/(R + r)$. Đường tải xứng đáng với tên của nó khi tải không phải là điện trở: một bóng đèn, một điốt, một tranzito. Khi đó đường cong của tải không có công thức đơn giản, nhưng giao điểm vẫn đọc được trên đồ thị, như ở @fig:ckt-load-line.
 
-::: figure fig:ckt-load-line {fig=e2-01-load-line width=1}
-Một bóng đèn định mức $\qty{6.0}{V}$ và $\qty{0.30}{A}$ mắc vào một nguồn $\qty{9.0}{V}$ qua $\qty{10}{Ω}$. Đường cong liền là một mô hình của bóng đèn; các đường thẳng là đường tải với nguồn $\qty{9.0}{V}$ và $\qty{7.5}{V}$. Các điểm làm việc là nơi chúng cắt nhau. Đường nét đứt qua gốc là một điện trở cố định $\qty{20}{Ω}$, điện trở của bóng đèn ở điểm định mức.
+::: figure fig:ckt-load-line {fig=e2-01-load-line width=1 interactive=ckt-load-line}
+Một bóng đèn định mức $\qty{6.0}{V}$ và $\qty{0.30}{A}$ mắc vào một nguồn $\qty{9.0}{V}$ qua $\qty{10}{Ω}$. Đường cong liền là một mô hình của bóng đèn; các đường thẳng là đường tải với nguồn $\qty{9.0}{V}$ và $\qty{7.5}{V}$. Các điểm làm việc là nơi chúng cắt nhau. Đường nét đứt qua gốc là một điện trở cố định $\qty{20}{Ω}$, điện trở của bóng đèn ở điểm định mức. Trên trang web, bạn có thể chỉnh nguồn và điện trở nối tiếp rồi xem điểm làm việc trượt trên đường cong của bóng đèn.
 :::
 
 ::: example ex:ckt-lamp (Bóng đèn và đường tải)

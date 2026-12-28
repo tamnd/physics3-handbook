@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E2-electronics/01-circuits-as-models/notes.md
-source_hash: "495e7413"
+source_hash: "011e1fc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nguồn tương đương có trước tên gọi của nó. Năm 1853, Hermann v
 
 ## Đi tiếp về đâu
 
-Phần còn lại của chương này biến mạch tương đương Thévenin thành người anh em song sinh của nó với một nguồn dòng, mạch tương đương Norton, và thu gọn các mạng bằng cách chuyển qua lại giữa hai dạng. Sau đó nó nhìn vào bên trong đồng hồ vạn năng, mà điện trở vào và điện áp rơi trên nó quyết định ta có thể tin một số chỉ tới đâu, và đo mạch tương đương của một cục pin 9 V và của một chiếc hộp kín trong một bài thực hành ở nhà. Chương 2 giữ phương pháp nút và các mạch tương đương, nhưng với tụ điện, cuộn cảm và các tín hiệu thay đổi theo thời gian: điện dẫn trở thành một số phức và ma trận phụ thuộc vào tần số. Chương 3 vẽ đường tải cho điốt, và Chương 4 cho tranzito, nơi điểm làm việc là điều đầu tiên người thiết kế chọn. Từ Chương 5 trở đi, mọi bộ khuếch đại có một điện trở vào và một điện trở ra, và đầu ra của mỗi tầng là một nguồn Thévenin cấp điện cho tầng sau như tải của nó.
+Chương 2 giữ phương pháp nút và các mạch tương đương, nhưng với tụ điện, cuộn cảm và các tín hiệu thay đổi theo thời gian: điện dẫn trở thành một số phức và ma trận phụ thuộc vào tần số. Chương 3 vẽ đường tải cho điốt, và Chương 4 cho tranzito, nơi điểm làm việc là điều đầu tiên người thiết kế chọn. Từ Chương 5 trở đi, mọi bộ khuếch đại có một điện trở vào và một điện trở ra, và đầu ra của mỗi tầng là một nguồn Thévenin cấp điện cho tầng sau như tải của nó. Đồng hồ vạn năng ở @sec:ckt-multimeter trở lại trong mọi bài thực hành của tập này, và máy hiện sóng cũng cần được dùng cẩn thận như vậy: đầu vào thường gặp $\qty{1}{MΩ}$ của nó làm thay đổi mạch gấp mười lần đồng hồ.
 
 ## Các sách khác
 

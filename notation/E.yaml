@@ -568,3 +568,33 @@ symbols:
     concept: thevenins-theorem
     volume: E2/01-circuits-as-models
     local: false
+  - latex: 'I_\mathrm{N}'
+    macro: ""
+    meaning: current of a Norton equivalent
+    concept: nortons-theorem
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'R_\mathrm{N}'
+    macro: ""
+    meaning: resistance of a Norton equivalent
+    concept: nortons-theorem
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'R_\mathrm{out}'
+    macro: ""
+    meaning: output resistance of a stage
+    concept: ""
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'R_\mathrm{in}'
+    macro: ""
+    meaning: input resistance of a meter or a stage
+    concept: input-resistance
+    volume: E2/01-circuits-as-models
+    local: false
+  - latex: 'V_\mathrm{m}'
+    macro: ""
+    meaning: reading of a voltmeter
+    concept: ""
+    volume: E2/01-circuits-as-models
+    local: true

@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-01-exr-sensor.py in Vietnamese.
+'Two circuits. In the first, a 5.0 volt source on the left, with its positive terminal at the top, is in series with a photodiode and a resistor R on the right. The photodiode is upright with its cathode at the top, towards the positive terminal, and two arrows of light fall on it. The signal is taken across R. In the second, the photodiode is replaced by a current source of 50 microamperes pointing down, beside a resistor of 100 megohms; the source and R are the same.': 'Hai mạch điện. Ở mạch thứ nhất, một nguồn 5,0 vôn ở bên trái, cực dương ở trên, mắc nối tiếp với một điốt quang và một điện trở R ở bên phải. Điốt quang đặt đứng, catốt ở trên, hướng về cực dương, và có hai mũi tên ánh sáng chiếu vào nó. Tín hiệu lấy trên R. Ở mạch thứ hai, điốt quang được thay bằng một nguồn dòng 50 micrôampe hướng xuống, bên cạnh một điện trở 100 megaôm; nguồn và R vẫn như cũ.'
+'(a)~the circuit': '(a)~mạch điện'
+'(b)~the model': '(b)~mô hình'
+'signal': 'tín hiệu'
