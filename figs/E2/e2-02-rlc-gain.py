@@ -54,7 +54,9 @@ def rlc_gain(a, b):
     gains(a, f, bandpass, -50, 5)
     lo, hi = math.log10(F_LO), math.log10(F_HI)
     a.path([f(lo, -3), f(hi, -3)], color="ink", width=1.6)
-    a.label(f(hi, -3), r"\Delta f", pos="right", size="footnotesize")
+    # the name of the bar sits below the peak, where no curve passes, with a leader up to the bar
+    a.path([f(L0, -5), f(L0, -30)], color="ink", width=style.CONSTR)
+    a.label(f(L0, -30), r"\Delta f", pos="below", size="footnotesize")
     a.label(f(L0, 0), "f_0", pos="above", size="footnotesize")
     a.caption = "band-pass"
     g = ph.Frame(b, (2, 5), (-60, 15), box=(0, 0, 2.1, 1.4))
@@ -64,5 +66,5 @@ def rlc_gain(a, b):
     lp_ = math.log10(X_PEAK * F0)
     g.point(lp_, db(lowpass2(X_PEAK, q_of(R_RLC[0]))), r=1.5)
     b.label(g(lp_, db(lowpass2(X_PEAK, q_of(R_RLC[0])))), r"+10.1\ \mathrm{dB}", pos="left", size="footnotesize")
-    b.label(g(4.45, -40 * (4.45 - L0)), r"-40\ \mathrm{dB/decade}", pos="right", size="footnotesize")
+    b.label(g(4.45, -40 * (4.45 - L0)), r"-40\ \mathrm{dB/decade}", pos="above right", size="footnotesize")
     b.caption = "low-pass"

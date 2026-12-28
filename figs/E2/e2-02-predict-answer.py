@@ -60,6 +60,8 @@ def predict_answer(a, b):
         ys += [1.0, 0.0, 0.0, 1.0]
     g.curve((xs[:-1], ys[:-1]), color="muted", width=style.CTRL)
     g.curve(out, 0, 3, n=900)
-    b.label(g(1.5, V_MAX), r"0.959\ \mathrm{V}", pos="above right", size="footnotesize")
+    g.point(2.5, V_MAX, r=1.5)
+    g.point(2.0, V_MIN, r=1.5)
+    b.label(g(2.5, V_MAX), r"0.959\ \mathrm{V}", pos="right", size="footnotesize")
     b.label(g(2.0, V_MIN), r"0.041\ \mathrm{V}", pos="above right", size="footnotesize")
     b.caption = "in time"

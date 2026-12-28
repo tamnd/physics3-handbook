@@ -37,4 +37,4 @@ def phasor_divider(c):
     c.path([o, v], color="ink", width=style.CURVE, arrow="->")
     c.label((L * S / 2, -L * S / 2), r"\hat{V}_\mathrm{in}", pos="below left")
     c.right_angle(r, o, v)
-    c.angle(o, r, v, r"45^\circ", r=26.0)
+    c.angle(o, v, r, r"45^\circ", r=30.0)

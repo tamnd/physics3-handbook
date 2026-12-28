@@ -46,6 +46,10 @@ def rlc_step(c):
     for r, (col, dash) in zip(R_RLC, STYLES):
         f.curve(lambda t, r=r: step2(t * 1e-3, r), 0, 1, color=col, dash=dash,
                 width=style.CURVE if col == "accent" else style.VECTOR * 1.25, n=800)
-    for (t, v), col, name in zip(TOPS, ("ink", "accent"), (r"1.60\ \mathrm{V}", r"1.16\ \mathrm{V}")):
-        f.point(t, v, r=1.5)
-        c.label(f(t, v), name, pos="right", size="footnotesize", color=col)
+    (t1, v1), (t2, v2) = TOPS
+    f.point(t1, v1, r=1.5)
+    c.label(f(t1, v1), r"1.60\ \mathrm{V}", pos="right", size="footnotesize")
+    # the second top is crowded by the first curve: its name stands up and to the right, with a leader
+    f.point(t2, v2, r=1.5)
+    c.path([f(t2, v2), f(0.2, 1.42)], color="accent", width=style.CONSTR)
+    c.label(f(0.2, 1.42), r"1.16\ \mathrm{V}", pos="right", size="footnotesize", color="accent")
