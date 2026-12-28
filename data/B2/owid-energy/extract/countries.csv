@@ -1,4 +1,4 @@
-# Every country with an ISO code in 2024 and 2025, total energy supply (method of 2026), from the OWID catalog; Our World in Data, CC BY 4.0, by data/B2/owid-energy/fetch.py; energy in TWh, per person in kWh
+# Every country with an ISO code in 2024 and 2025, total energy supply (physical energy content), from the OWID catalog; Our World in Data, CC BY 4.0, by data/B2/owid-energy/fetch.py; energy in TWh, per person in kWh
 country,iso_code,year,population,energy_twh,energy_per_person_kwh
 Afghanistan,AFG,2024,42647502,39.453,925.1
 Albania,ALB,2024,2791756,25.594,9167.6

@@ -837,3 +837,31 @@
     vi: trọng tâm
   home: S15/08-centre-of-mass-motion/03-cmo-balance
   prerequisites: [centre-of-mass-s15, weight-s14]
+- id: torque-s15
+  term:
+    en: torque
+    vi: mômen lực
+  forms:
+    en: [torques]
+  home: S15/09-torque-and-balance/01-trq-turning-effect
+  prerequisites: [force-s14]
+- id: lever-arm-s15
+  term:
+    en: lever arm
+    vi: cánh tay đòn
+  home: S15/09-torque-and-balance/01-trq-turning-effect
+  prerequisites: [torque-s15]
+- id: static-equilibrium-s15
+  term:
+    en: static equilibrium
+    vi: cân bằng tĩnh
+  home: S15/09-torque-and-balance/03-trq-balance
+  prerequisites: [equilibrium, torque-s15]
+- id: lever-s15
+  term:
+    en: lever
+    vi: đòn bẩy
+  forms:
+    en: [levers]
+  home: S15/09-torque-and-balance/03-trq-balance
+  prerequisites: [static-equilibrium-s15]

@@ -1,0 +1,13 @@
+# CERES EBAF Ed4.2 (obs4MIPs v20240513), NASA LaRC, CC BY 4.0; region means 2001-2022, W m-2
+region,south,north,west,east,rsdt,rsut,rsds,rsus
+Antarctic plateau,-90,-80,0,360,175.59,120.97,130.89,102.71
+Greenland ice sheet,70,78,-45,-35,187.78,128.17,132.99,107.89
+Arctic Ocean,82,90,0,360,173.31,103.22,92.33,63.10
+Sahara,18,28,-5,25,385.33,127.27,266.36,95.75
+Australian desert,-30,-20,120,140,380.55,94.17,257.16,49.60
+Sahel,10,15,0,20,406.66,117.32,247.02,59.39
+Siberian forest,55,65,90,120,237.20,92.29,117.15,25.32
+Amazon forest,-10,0,-70,-55,414.03,130.28,197.09,25.72
+North Vietnam,20,23,103,106,389.32,143.21,162.27,20.12
+Tropical Pacific,-10,10,180,220,413.97,79.45,251.02,12.32
+Southeast Pacific,-30,-10,-90,-75,392.00,108.50,210.58,11.93

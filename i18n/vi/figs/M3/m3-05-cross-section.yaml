@@ -1,0 +1,9 @@
+# The labels of figs/M3/m3-05-cross-section.py in Vietnamese.
+'Rutherford': 'Rutherford'
+'screened': 'có chắn'
+'bare': 'trần'
+'$\mathrm{d}\sigma/\mathrm{d}\Omega\;(\mathrm{barn/sr})$': '$\mathrm{d}\sigma/\mathrm{d}\Omega\;(\mathrm{barn/sr})$'
+'$\sigma(\Theta > \Theta_0)\;(\mathrm{barn})$': '$\sigma(\Theta > \Theta_0)\;(\mathrm{barn})$'
+'(a)~the differential cross section': '(a)~tiết diện vi phân'
+'(b)~the share beyond an angle': '(b)~phần bị lệch quá một góc'
+'Two graphs on logarithmic scales against the angle, from 0.01 to 180 degrees. (a) The differential cross section falls from about ten to the sixteenth barns per steradian at 0.01 degree to below one at 180 degrees. The solid Rutherford line and the dashed screened curve lie together above a few degrees; below one degree the screened curve bends down and ends far below. (b) The cross section beyond an angle, from about ten to the ninth barns at 0.01 degree down to below one barn at 150 degrees, for the bare and the screened push; the screened curve again bends down at small angles.': 'Hai đồ thị theo thang logarit theo góc, từ 0,01 đến 180 độ. (a) Tiết diện vi phân giảm từ khoảng mười mũ mười sáu barn trên steradian ở 0,01 độ xuống dưới một ở 180 độ. Đường Rutherford liền nét và đường có chắn nét đứt trùng nhau ở trên vài độ; dưới một độ đường có chắn cong xuống và kết thúc ở rất thấp. (b) Tiết diện ứng với các góc lớn hơn một góc cho trước, từ khoảng mười mũ chín barn ở 0,01 độ xuống dưới một barn ở 150 độ, cho lực đẩy trần và lực đẩy có chắn; đường có chắn lại cong xuống ở các góc nhỏ.'

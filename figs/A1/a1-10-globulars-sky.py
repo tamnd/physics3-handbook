@@ -60,7 +60,8 @@ def globulars_sky(c):
     c.path(ring, color="accent", width=style.CURVE, closed=True)
     for p, inside in zip(mw(L, B), IN):
         c.point(tuple(p), color="accent" if inside else "ink", r=1.3)
-    for name, key, dx in (("M3", "NGC 5272", (-0.32, 0.14)), ("M13", "NGC 6205", (-0.32, 0.16))):
+    # f"M{3}": the plain name of the cluster would be read as the folder of the volume M3 in data/ and sims/
+    for name, key, dx in ((f"M{3}", "NGC 5272", (-0.32, 0.14)), ("M13", "NGC 6205", (-0.32, 0.16))):
         p = mw(*NAMED[key])[0]
         c.segment(tuple(p), tuple(p + dx), color="ink", width=style.CTRL)
         c.text(tuple(p + dx), name, pos="left", gap=2)

@@ -1,0 +1,85 @@
+# E3, chapter 11, fig:fop-abbe. Abbe's microscope: a grating of equal bars of period d in green light of 550 nm, in
+# air. Light enters at sin theta_0, and the order m leaves at sin theta_m = sin theta_0 + m lambda/d (only the orders
+# with |sin theta_m| < 1 exist). The objective accepts |sin theta_m| <= NA, and the image is the coherent sum of the
+# accepted orders, |sum c_m e^{-i 2 pi m x/d}|^2, with c_m of the bars (c_0 = 1/2, c_m = sin(pi m/2)/(pi m)).
+# Computed, not simulated. The tilt is held at -NA at most, so order 0 always enters; d_min = lambda/(NA + |sin
+# theta_0|) is lambda/NA in axial light and lambda/(2 NA) at the edge of the cone (eq:fop-abbe-axial,
+# eq:fop-abbe-oblique). At the start values, NA = 0.65, d = 1.00 um and axial light: the orders 0 and +-1 enter at
+# sin theta = 0 and +-0.55, d_min = 846 nm, and the image shows bars, as panel (a) of the still figure.
+inputs:
+  - key: NA
+    label:
+      en: "Numerical aperture NA of the objective"
+      vi: "Khẩu độ số NA của vật kính"
+    min: 0.1
+    max: 0.95
+    step: 0.01
+    start: 0.65
+  - key: d
+    label:
+      en: "Period of the grating <var>d</var> (µm)"
+      vi: "Chu kì của cách tử <var>d</var> (micrômét)"
+    min: 0.3
+    max: 2
+    step: 0.01
+    start: 1
+  - key: s
+    label:
+      en: "Tilt of the light, sin <var>θ</var><sub>0</sub>: 0 along the axis, at most −NA (oblique light)"
+      vi: "Độ nghiêng của ánh sáng, sin <var>θ</var><sub>0</sub>: 0 là chiếu sáng dọc trục, nhỏ nhất −NA (chiếu sáng xiên)"
+    min: -0.95
+    max: 0
+    step: 0.01
+    start: 0
+readout:
+  - key: n
+    label:
+      en: "orders that enter"
+      vi: "số bậc lọt vào"
+    unit: ""
+    digits: 0
+  - key: dmin
+    label:
+      en: "finest period <var>d</var><sub>min</sub>"
+      vi: "chu kì nhỏ nhất <var>d</var><sub>min</sub>"
+    unit: "nm"
+    digits: 0
+  - key: s0
+    label:
+      en: "sin <var>θ</var><sub>0</sub> in use"
+      vi: "sin <var>θ</var><sub>0</sub> đang dùng"
+    unit: ""
+    digits: 2
+say:
+  plain:
+    en: "Only order 0 enters. It is a plane wave and lights the image evenly, so the bars are gone. A larger aperture or tilted light can let a first order in."
+    vi: "Chỉ bậc 0 lọt vào. Nó là một sóng phẳng và rọi đều lên ảnh, nên các vạch biến mất. Khẩu độ số lớn hơn hoặc chiếu sáng xiên có thể đưa một bậc thứ nhất vào."
+  bars:
+    en: "Order 0 and the first orders enter. They interfere, and the bars show with the period d of the grating, with soft edges. A larger aperture lets more orders in."
+    vi: "Bậc 0 và các bậc thứ nhất lọt vào. Chúng giao thoa, và các vạch hiện ra với chu kì d của cách tử, bờ còn mờ. Khẩu độ số lớn hơn cho nhiều bậc lọt vào hơn."
+  even:
+    en: "An even order enters too, but equal bars send no light into the even orders. The image is the same as without it."
+    vi: "Một bậc chẵn cũng lọt vào, nhưng các vạch đều nhau không gửi ánh sáng vào các bậc chẵn. Ảnh vẫn như khi không có bậc đó."
+  sharp:
+    en: "More orders enter. They make the bars sharper, with steeper edges, but not finer. The period stays d."
+    vi: "Nhiều bậc hơn lọt vào. Chúng làm các vạch sắc nét hơn, bờ dốc hơn, nhưng không mịn hơn. Chu kì vẫn là d."
+  oblique:
+    en: "The tilted light moves order 0 toward the edge of the cone, so order 1 gets in, and the bars come back. At the edge, oblique light halves the finest period."
+    vi: "Ánh sáng nghiêng đẩy bậc 0 về phía mép nón ánh sáng, nên bậc 1 lọt vào, và các vạch trở lại. Ở mép nón, chiếu sáng xiên làm chu kì nhỏ nhất giảm một nửa."
+checks:
+  - in: {NA: 0.65, d: 1, s: 0}
+    out: {n: 3, dmin: 846.1538461538461, s1: 0.55, sm1: -0.55, bars: true, say: bars}
+  - in: {d: 0.7}
+    out: {n: 1, s1: 0.7857142857142858, bars: false, say: plain}
+  - in: {d: 0.7, s: -0.6}
+    out: {n: 2, s0: -0.6, s1: 0.18571428571428583, bars: true, say: oblique}
+  - in: {s: -0.65}
+    out: {s0: -0.65, dmin: 423.07692307692304}
+  - in: {s: -0.95}
+    out: {s0: -0.65, dmin: 423.07692307692304}
+  - in: {NA: 0.95, d: 2}
+    out: {n: 7, bars: true, say: sharp}
+  - in: {d: 1.8}
+    out: {n: 5, say: even}
+  - in: {d: 0.5}
+    out: {n: 1, bars: false, say: plain}

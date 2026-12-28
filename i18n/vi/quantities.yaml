@@ -625,6 +625,57 @@ distance across the strips at an edge: khoảng cách theo phương vuông góc 
 value of w at the edge of a screen: giá trị của w tại mép màn chắn
 distance between the gaps of the same order on the two sides: khoảng cách giữa hai vân tối cùng bậc ở hai bên
 
+# E3 chapter 11, Fourier optics
+transmission of a mask: hệ số truyền qua của mặt nạ
+place across a mask: vị trí theo bề ngang của mặt nạ
+place up a mask: vị trí theo chiều cao của mặt nạ
+field of the light beyond a mask: trường của ánh sáng phía sau mặt nạ
+spatial frequency to the side: tần số không gian theo phương ngang
+spatial frequency upwards: tần số không gian theo phương thẳng đứng
+spatial frequency from the centre of a pattern: tần số không gian tính từ tâm ảnh nhiễu xạ
+distance from a mask to a wall: khoảng cách từ mặt nạ đến tường
+distance from the axis to the side: khoảng cách từ trục theo phương ngang
+distance from the axis upwards: khoảng cách từ trục theo phương thẳng đứng
+period of a grating: chu kì của cách tử
+sideways shift of a mask: độ dịch ngang của mặt nạ
+factor of widening of a mask: hệ số giãn của mặt nạ
+half-width of a mask: nửa bề rộng của mặt nạ
+thickness of a lens on its axis: độ dày của thấu kính trên trục
+refractive index of the glass of a lens: chiết suất của thủy tinh làm thấu kính
+radius of a face of a lens: bán kính của một mặt thấu kính
+radius of the first face of a lens: bán kính của mặt thứ nhất của thấu kính
+radius of the second face of a lens: bán kính của mặt thứ hai của thấu kính
+extra optical path: quang trình thêm
+transmission of a thin lens: hệ số truyền qua của thấu kính mỏng
+distance from a point of a mask: khoảng cách từ một điểm của mặt nạ
+transmission of one opening: hệ số truyền qua của một lỗ mở
+row of spikes: dãy xung hẹp
+transform of one opening: biến đổi Fourier của một lỗ mở
+transform of a row of spikes: biến đổi Fourier của dãy xung hẹp
+irradiance of a pattern: độ rọi năng lượng của ảnh nhiễu xạ
+irradiance at the centre of a pattern: độ rọi năng lượng tại tâm ảnh nhiễu xạ
+order of a dot: bậc của một chấm sáng
+number of slits: số khe
+profile of a beam: phân bố trường của chùm tia theo bề ngang
+radius of a Gaussian beam: bán kính của chùm tia Gauss
+transform of the profile of a Gaussian beam: biến đổi Fourier của phân bố trường của chùm tia Gauss
+Fourier transform of the transmission of a mask: biến đổi Fourier của hệ số truyền qua của mặt nạ
+variable of integration across a mask: biến tích phân theo bề ngang của mặt nạ
+second variable of integration across a mask: biến tích phân thứ hai theo bề ngang của mặt nạ
+radius of the spot of a Gaussian beam: bán kính của vết sáng của chùm tia Gauss
+place on the screen of a 4f system: vị trí trên màn của hệ 4f
+focal length of the first lens of a 4f system: tiêu cự của thấu kính thứ nhất trong hệ 4f
+focal length of the second lens of a 4f system: tiêu cự của thấu kính thứ hai trong hệ 4f
+transmission of a card in the Fourier plane: hệ số truyền qua của tấm bìa đặt ở mặt phẳng Fourier
+cut-off spatial frequency: tần số không gian cắt
+finest period that an objective shows: chu kì nhỏ nhất mà vật kính còn cho thấy
+contrast of a pattern of bars: độ tương phản của các vạch
+largest irradiance of a pattern of bars: độ rọi năng lượng lớn nhất của các vạch
+smallest irradiance of a pattern of bars: độ rọi năng lượng nhỏ nhất của các vạch
+modulation transfer function: hàm truyền điều biến
+distance between two points of the pupil of a lens: khoảng cách giữa hai điểm trên đồng tử của thấu kính
+value of a pixel: giá trị của một điểm ảnh
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời
@@ -1399,6 +1450,23 @@ thermal voltage: điện áp nhiệt
 dynamic resistance of a diode: điện trở động của điốt
 peak of the AC voltage that feeds a rectifier: biên độ của điện áp xoay chiều cấp cho mạch chỉnh lưu
 frequency of the peaks at the output of a rectifier: tần số các đỉnh ở đầu ra của mạch chỉnh lưu
+Zener voltage: điện áp Zener
+dynamic resistance of a Zener diode: điện trở động của điốt Zener
+current through a Zener diode: dòng điện qua điốt Zener
+current that light frees in a photodiode: dòng điện do ánh sáng giải phóng trong điốt quang
+base current of a bipolar transistor: dòng điện cực gốc của tranzito lưỡng cực
+collector current of a bipolar transistor: dòng điện cực góp của tranzito lưỡng cực
+emitter current of a bipolar transistor: dòng điện cực phát của tranzito lưỡng cực
+voltage from the base to the emitter of a bipolar transistor: hiệu điện thế từ cực gốc đến cực phát của tranzito lưỡng cực
+voltage from the collector to the emitter of a bipolar transistor: hiệu điện thế từ cực góp đến cực phát của tranzito lưỡng cực
+Early voltage of a bipolar transistor: điện áp Early của tranzito lưỡng cực
+voltage from the gate to the source of a MOSFET: hiệu điện thế từ cực cổng đến cực nguồn của MOSFET
+voltage from the drain to the source of a MOSFET: hiệu điện thế từ cực máng đến cực nguồn của MOSFET
+resistance of the channel of a MOSFET that is on: điện trở của kênh dẫn khi MOSFET mở
+threshold voltage of a MOSFET: điện áp ngưỡng của MOSFET
+current gain of a bipolar transistor: hệ số khuếch đại dòng điện của tranzito lưỡng cực
+drain current of a MOSFET: dòng điện cực máng của MOSFET
+saturation current of a transistor: dòng điện bão hoà của tranzito
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 

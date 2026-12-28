@@ -348,8 +348,31 @@
 - id: albedo
   term:
     en: albedo
-  home: B2/02-the-earths-energy-balance
-  prerequisites: [energy]
+    vi: suất phản chiếu
+  home: B2/02-the-earths-energy-balance/02-ebl-albedo
+  prerequisites: [energy, irradiance]
+- id: insolation
+  term:
+    en: insolation
+    vi: bức xạ mặt trời tới
+  forms:
+    en: [daily insolation]
+  home: B2/02-the-earths-energy-balance/01-ebl-sunlight
+  prerequisites: [irradiance, solar-constant, inverse-square-law-of-intensity]
+- id: planetary-energy-balance
+  term:
+    en: planetary energy balance
+    vi: cân bằng năng lượng của hành tinh
+  forms:
+    en: [energy balance of a planet]
+  home: B2/02-the-earths-energy-balance/03-ebl-balance
+  prerequisites: [albedo, insolation, thermal-radiation]
+- id: emission-temperature
+  term:
+    en: emission temperature
+    vi: nhiệt độ phát xạ
+  home: B2/02-the-earths-energy-balance/03-ebl-balance
+  prerequisites: [planetary-energy-balance, stefan-boltzmann-law, temperature]
 - id: greenhouse-effect
   term:
     en: greenhouse effect
@@ -407,3 +430,17 @@
     en: [method of physical energy content]
   home: B2/01-energy-in-numbers/03-enu-primary-final
   prerequisites: [primary-energy, substitution-method]
+- id: national-energy-balance
+  term:
+    en: national energy balance
+    vi: bảng cân bằng năng lượng quốc gia
+  forms:
+    en: [energy balance of a country, national energy balances]
+  home: B2/01-energy-in-numbers/04-enu-flows
+  prerequisites: [primary-energy, final-energy, conservation-of-energy-s15]
+- id: rejected-energy
+  term:
+    en: rejected energy
+    vi: năng lượng thải bỏ
+  home: B2/01-energy-in-numbers/04-enu-flows
+  prerequisites: [national-energy-balance, sankey-diagram, useful-energy]

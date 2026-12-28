@@ -1,0 +1,154 @@
+# S15, chapter 9, fig:trq-seesaw (03-trq-balance.md, ex:trq-seesaw and eq:trq-torque-balance). A uniform board 5.0 m
+# long, of mass 20 kg, turns about a pivot at its middle. The reader sets the mass m1 and the distance r1 of the child
+# on the left, and the mass m2 and the distance r2 of the child on the right (10 kg to 60 kg, and 0 to 2.5 m, the
+# half length of the board). About the axis at the pivot, counterclockwise positive seen from the front, as in the
+# text: tau1 = +m1 g r1, tau2 = -m2 g r2, and the board weight acts at the pivot with no torque. The board balances
+# when tau1 + tau2 = 0, that is m1 r1 = m2 r2; else it is drawn turned toward the larger torque. The start is the still
+# figs/S15/s15-09-seesaw.py (SS_* of _s15_09b.py): 40 kg at 1.8 m and 30 kg at 2.4 m, level, tau1 = 706 N m.
+inputs:
+  - key: m1
+    label:
+      en: "Mass of the child on the left, <var>m</var><sub>1</sub> (kg)"
+      vi: "Khối lượng em bé bên trái, <var>m</var><sub>1</sub> (kg)"
+    min: 10
+    max: 60
+    step: 5
+    start: 40
+  - key: r1
+    label:
+      en: "Distance of the left child from the pivot, <var>r</var><sub>1</sub> (m)"
+      vi: "Khoảng cách từ em bé bên trái tới điểm tựa, <var>r</var><sub>1</sub> (m)"
+    min: 0
+    max: 2.5
+    step: 0.1
+    start: 1.8
+  - key: m2
+    label:
+      en: "Mass of the child on the right, <var>m</var><sub>2</sub> (kg)"
+      vi: "Khối lượng em bé bên phải, <var>m</var><sub>2</sub> (kg)"
+    min: 10
+    max: 60
+    step: 5
+    start: 30
+  - key: r2
+    label:
+      en: "Distance of the right child from the pivot, <var>r</var><sub>2</sub> (m)"
+      vi: "Khoảng cách từ em bé bên phải tới điểm tựa, <var>r</var><sub>2</sub> (m)"
+    min: 0
+    max: 2.5
+    step: 0.1
+    start: 2.4
+readout:
+  - key: Fg1
+    label:
+      en: "Weight of the left child, <var>F</var><sub>g1</sub> = <var>m</var><sub>1</sub><var>g</var>"
+      vi: "Trọng lượng em bé bên trái, <var>F</var><sub>g1</sub> = <var>m</var><sub>1</sub><var>g</var>"
+    unit: "N"
+    digits: 1
+  - key: Fg2
+    label:
+      en: "Weight of the right child, <var>F</var><sub>g2</sub> = <var>m</var><sub>2</sub><var>g</var>"
+      vi: "Trọng lượng em bé bên phải, <var>F</var><sub>g2</sub> = <var>m</var><sub>2</sub><var>g</var>"
+    unit: "N"
+    digits: 1
+  - key: Fgb
+    label:
+      en: "Weight of the board, at the pivot, so with no torque"
+      vi: "Trọng lượng tấm ván, đặt tại điểm tựa, nên không có mômen lực"
+    unit: "N"
+    digits: 1
+  - key: t1
+    label:
+      en: "Torque of the left child, <var>τ</var><sub>1</sub> = +<var>F</var><sub>g1</sub><var>r</var><sub>1</sub>"
+      vi: "Mômen lực của em bé bên trái, <var>τ</var><sub>1</sub> = +<var>F</var><sub>g1</sub><var>r</var><sub>1</sub>"
+    unit: "N m"
+    digits: 1
+  - key: t2
+    label:
+      en: "Torque of the right child, <var>τ</var><sub>2</sub> = −<var>F</var><sub>g2</sub><var>r</var><sub>2</sub>"
+      vi: "Mômen lực của em bé bên phải, <var>τ</var><sub>2</sub> = −<var>F</var><sub>g2</sub><var>r</var><sub>2</sub>"
+    unit: "N m"
+    digits: 1
+  - key: net
+    label:
+      en: "Net torque about the pivot, <var>τ</var><sub>1</sub> + <var>τ</var><sub>2</sub> (counterclockwise positive)"
+      vi: "Tổng mômen lực, <var>τ</var><sub>1</sub> + <var>τ</var><sub>2</sub> (ngược chiều kim đồng hồ là dương)"
+    unit: "N m"
+    digits: 1
+# The say tells nine cases apart: both children at the pivot; balanced with equal children (equal distances) or with
+# unequal children (the lighter one further out); one child at the pivot; the left or the right side down, with the
+# heavier child winning or with the lighter child winning because it sits further out. Every number in a say is a
+# readout of the model.
+say:
+  pivots:
+    en: "Both children sit at the pivot, so neither weight has a lever arm. Both torques are zero, and the board stays balanced."
+    vi: "Cả hai em bé ngồi ngay tại điểm tựa, nên trọng lượng của mỗi em không có cánh tay đòn. Cả hai mômen lực bằng không, và tấm ván giữ cân bằng."
+  same:
+    en: "Equal children sit at equal distances, so the torques {t1} N m and {t2} N m add to zero. The board stays balanced."
+    vi: "Hai em bé nặng bằng nhau ngồi cách đều điểm tựa, nên hai mômen lực {t1} N m và {t2} N m triệt tiêu nhau. Tấm ván giữ cân bằng."
+  balanced:
+    en: "The torques {t1} N m and {t2} N m add to zero, so the board stays balanced. The lighter child balances the heavier one by sitting further out. The weight of the board, {Fgb} N, acts at the pivot and gives no torque."
+    vi: "Hai mômen lực {t1} N m và {t2} N m cộng lại bằng không, nên tấm ván giữ cân bằng. Em nhẹ hơn cân bằng được em nặng hơn nhờ ngồi xa điểm tựa hơn. Trọng lượng tấm ván, {Fgb} N, đặt tại điểm tựa nên không có mômen lực."
+  pivot1:
+    en: "The left child sits at the pivot, so that weight has no lever arm and no torque. Only the right torque, {t2} N m, acts, so the right side goes down."
+    vi: "Em bé bên trái ngồi ngay tại điểm tựa, nên trọng lượng em không có cánh tay đòn và không có mômen lực. Chỉ còn mômen lực bên phải, {t2} N m, nên bên phải đi xuống."
+  pivot2:
+    en: "The right child sits at the pivot, so that weight has no lever arm and no torque. Only the left torque, {t1} N m, acts, so the left side goes down."
+    vi: "Em bé bên phải ngồi ngay tại điểm tựa, nên trọng lượng em không có cánh tay đòn và không có mômen lực. Chỉ còn mômen lực bên trái, {t1} N m, nên bên trái đi xuống."
+  left:
+    en: "The left torque, {t1} N m, is larger in size than the right one, {t2} N m. The net torque is {net} N m, counterclockwise, so the left side goes down. The tilt shows which way the board starts to turn, not how fast."
+    vi: "Mômen lực bên trái, {t1} N m, có độ lớn lớn hơn mômen lực bên phải, {t2} N m. Tổng mômen lực bằng {net} N m, ngược chiều kim đồng hồ, nên bên trái đi xuống. Độ nghiêng chỉ cho biết tấm ván bắt đầu quay theo chiều nào, không cho biết quay nhanh hay chậm."
+  right:
+    en: "The right torque, {t2} N m, is larger in size than the left one, {t1} N m. The net torque is {net} N m, clockwise, so the right side goes down. The tilt shows which way the board starts to turn, not how fast."
+    vi: "Mômen lực bên phải, {t2} N m, có độ lớn lớn hơn mômen lực bên trái, {t1} N m. Tổng mômen lực bằng {net} N m, cùng chiều kim đồng hồ, nên bên phải đi xuống. Độ nghiêng chỉ cho biết tấm ván bắt đầu quay theo chiều nào, không cho biết quay nhanh hay chậm."
+  leftlight:
+    en: "The left child is lighter but sits further out, so the left torque, {t1} N m, is larger in size. The net torque is {net} N m, and the left side goes down. The larger torque wins, not always the heavier child."
+    vi: "Em bé bên trái nhẹ hơn nhưng ngồi xa hơn, nên mômen lực bên trái, {t1} N m, có độ lớn lớn hơn. Tổng mômen lực bằng {net} N m, và bên trái đi xuống. Bên có mômen lực lớn hơn thắng, không phải lúc nào cũng là em nặng hơn."
+  rightlight:
+    en: "The right child is lighter but sits further out, so the right torque, {t2} N m, is larger in size. The net torque is {net} N m, and the right side goes down. The larger torque wins, not always the heavier child."
+    vi: "Em bé bên phải nhẹ hơn nhưng ngồi xa hơn, nên mômen lực bên phải, {t2} N m, có độ lớn lớn hơn. Tổng mômen lực bằng {net} N m, và bên phải đi xuống. Bên có mômen lực lớn hơn thắng, không phải lúc nào cũng là em nặng hơn."
+# The values, from python3 with the same steps as the model (mb16 seesaw_vals.py), from the unrounded inputs.
+checks:
+  # the start, the still and ex:trq-seesaw: 392 N and 294 N, 706 N m each way, balanced
+  - in: {}
+    out: {Fg1: 392.40000000000003, Fg2: 294.3, Fgb: 196.20000000000002, t1: 706.32, t2: -706.32, net: 0, say: balanced}
+  # chk:trq-balance 2: 30 kg at 2.0 m balanced by 40 kg at 1.5 m
+  - in: {m1: 40, r1: 1.5, m2: 30, r2: 2.0}
+    out: {t1: 588.6, t2: -588.6, net: 0, say: balanced}
+  # the right child 0.1 m further out or nearer: the board turns, 29.43 N m either way
+  - in: {r2: 2.5}
+    out: {t1: 706.32, t2: -735.75, net: -29.42999999999995, say: rightlight}
+  - in: {r2: 2.3}
+    out: {t1: 706.32, t2: -676.89, net: 29.430000000000064, say: left}
+  # a child at the pivot gives no torque
+  - in: {r1: 0, r2: 0}
+    out: {t1: 0, t2: 0, net: 0, say: pivots}
+  - in: {r1: 0}
+    out: {t1: 0, t2: -706.32, net: -706.32, say: pivot1}
+  - in: {r2: 0}
+    out: {t1: 706.32, t2: 0, net: 706.32, say: pivot2}
+  - in: {m1: 10, r1: 0.1, m2: 10, r2: 0}
+    out: {Fg1: 98.10000000000001, t1: 9.810000000000002, t2: 0, net: 9.810000000000002, say: pivot2}
+  # equal children at equal distances, at the start, at the middle and at the ends of the sliders
+  - in: {m1: 30, r1: 2.0, m2: 30, r2: 2.0}
+    out: {t1: 588.6, t2: -588.6, net: 0, say: same}
+  - in: {m1: 40, r1: 1.8, m2: 40, r2: 1.8}
+    out: {t1: 706.32, t2: -706.32, net: 0, say: same}
+  - in: {m1: 60, r1: 2.5, m2: 60, r2: 2.5}
+    out: {Fg1: 588.6, Fg2: 588.6, t1: 1471.5, t2: -1471.5, net: 0, say: same}
+  # the ends of the sliders
+  - in: {m1: 60, r1: 2.5, m2: 60, r2: 0.1}
+    out: {t1: 1471.5, t2: -58.86000000000001, net: 1412.64, say: left}
+  - in: {m1: 10, r1: 2.5, m2: 60, r2: 2.5}
+    out: {Fg1: 98.10000000000001, t1: 245.25000000000003, t2: -1471.5, net: -1226.25, say: right}
+  - in: {m1: 60, r1: 2.5, m2: 10, r2: 2.5}
+    out: {Fg2: 98.10000000000001, t1: 1471.5, t2: -245.25000000000003, net: 1226.25, say: left}
+  # the lighter child further out wins; the switch from balanced to turning
+  - in: {m1: 30, r1: 2.5, m2: 40, r2: 1.8}
+    out: {t1: 735.75, t2: -706.32, net: 29.42999999999995, say: leftlight}
+  - in: {m1: 10, r1: 2.5, m2: 50, r2: 0.5}
+    out: {t1: 245.25000000000003, t2: -245.25, net: 0, say: balanced}
+  - in: {m1: 60, r1: 0.5, m2: 10, r2: 2.5}
+    out: {t1: 294.3, t2: -245.25000000000003, net: 49.04999999999998, say: left}
+  - in: {m1: 60, r1: 1.0, m2: 10, r2: 2.5}
+    out: {t1: 588.6, t2: -245.25000000000003, net: 343.35, say: left}

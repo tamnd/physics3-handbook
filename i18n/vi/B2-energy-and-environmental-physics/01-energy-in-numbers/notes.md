@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/notes.md
-source_hash: "0eb8a469"
+source_hash: "30d6da3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ reviewed_by: ""
 - **Một người.** MacKay đếm năng lượng của một người Anh, từng việc một, bằng kW h mỗi ngày. Sách của ông được đọc miễn phí trên mạng [@mackay2009].
 - **Số liệu.** Our World in Data cho năng lượng, điện năng và dân số của mỗi nước theo từng năm trong một tệp mở [@owid2026energy]. Bộ dữ liệu data/B2/owid-energy của cuốn sách này là một phần trích từ tệp đó, kèm chương trình đã tạo ra nó.
 - **Hai phương pháp.** Our World in Data giải thích trong một bài ghi chú vì sao họ chuyển sang phương pháp hàm lượng năng lượng vật lí vào năm 2026, một năm sau Báo cáo Thống kê [@owid2026method]. Bài ghi chú cũng cho thấy các biểu đồ của họ đã thay đổi những gì.
+- **Cân bằng năng lượng của một nước.** Liên Hợp Quốc mỗi năm công bố cân bằng năng lượng của mọi nước theo cùng một mẫu, đọc miễn phí [@unsd2025balances]. Bộ dữ liệu data/B2/vietnam-balance lưu trang của Việt Nam năm 2023 và kiểm tra mọi tổng trên trang đó.
+- **Các dòng năng lượng của Hoa Kỳ.** Phòng thí nghiệm Quốc gia Lawrence Livermore mỗi năm vẽ một giản đồ Sankey về năng lượng của Hoa Kỳ, với dịch vụ năng lượng và năng lượng thải bỏ [@llnl2026flow].
+- **Ánh nắng và đất đai.** Global Solar Atlas vẽ bản đồ ánh nắng trên mặt đất cho mọi nơi trên Trái Đất [@gsa2026]. Niên giám thống kê của Việt Nam cho diện tích và dân số của cả nước [@nso2025yearbook].
 
 ## Giới hạn của mô hình
 
@@ -28,6 +31,9 @@ reviewed_by: ""
 - **Hàng hoá làm ra ở đâu.** Mỗi nước bị tính năng lượng của hàng hoá sản xuất trong nước. Hàng làm ở Trung Quốc và bán sang châu Âu được cộng vào năng lượng của Trung Quốc, không phải của châu Âu.
 - **Chuỗi biến đổi.** Các hiệu suất của @ex:enu-chain là giá trị mô hình. Hiệu suất của một nhà máy điện thật thay đổi theo mức tải, và mất mát của lưới điện thay đổi theo giờ và theo khoảng cách.
 - **Hệ số thay thế.** Giá trị $\eta_\text{s} = 0{,}410$ là một lựa chọn của người làm thống kê cho năm 2024, không phải tính chất của một nhà máy điện nào. Một hệ số khác cho những tỉ trọng khác.
+- **Cân bằng năng lượng.** Một bảng cân bằng được lập từ báo cáo của mỏ, nhà máy lọc dầu, nhà máy điện và người bán nhiên liệu, và các hàng không phải lúc nào cũng khớp nhau. Bảng của Việt Nam năm 2023 có chênh lệch thống kê $\qty{30.2}{TW h}$, và các lò luyện cốc có vẻ tạo ra năng lượng.
+- **Hiệu suất của người dùng.** Hiệu suất của người dùng ở @fig:enu-llnl là các giá trị tròn cho Hoa Kỳ. Máy móc của Việt Nam khác: nhiều xe máy hơn, ít ô tô hơn và nhiều lò đốt than hơn.
+- **Ước lượng và bài thực hành.** Các ước lượng ở @sec:enu-estimates dựa trên giá trị mô hình, và bản ghi mẫu của bài thực hành là mô phỏng. Một ngày nóng của một ngôi nhà không phải là cả năm của nó.
 
 ## Ứng dụng ngày nay
 
@@ -35,12 +41,14 @@ reviewed_by: ""
 - **Nhãn năng lượng.** Tủ lạnh bán ở Việt Nam có dán nhãn năng lượng. Nhãn cho điện năng tiêu thụ trong một năm bằng kW h, có thể đổi ra công suất trung bình với hệ số 8760 giờ.
 - **Quy hoạch của một nước.** Quy hoạch điện của một nước bắt đầu từ năng lượng bình quân đầu người và tốc độ tăng của nó. Quy hoạch còn cần chuỗi hiệu suất từ nhiên liệu tới người dùng.
 - **So sánh các nguồn.** Các báo cáo về tỉ trọng năng lượng tái tạo phải nói rõ chúng dùng phương pháp nào. Cùng một nước có thể có tỉ trọng thuỷ điện 7 phần trăm hay 15 phần trăm.
+- **Quy hoạch lưới điện.** Người quy hoạch lưới điện đọc các dòng của bảng cân bằng để biết mỗi nhà máy điện mới sẽ tiết kiệm bao nhiêu nhiên liệu, và mỗi khu vực sẽ cần bao nhiêu điện.
 
 ## Thảo luận
 
 1. Một người bạn đọc thấy Việt Nam dùng 1,47 kW cho mỗi người và nói rằng nhà mình dùng ít hơn nhiều. Hãy giải thích phần năng lượng còn lại đi đâu.
 2. Hai báo cáo cho tỉ trọng điện gió và điện mặt trời của một nước, một theo phương pháp thay thế và một theo phương pháp hàm lượng năng lượng vật lí. Hãy quyết định nên trích báo cáo nào khi so sánh lượng nhiên liệu mà nước đó tiết kiệm được, và nêu lí do.
 3. Hãy thảo luận xem năng lượng bình quân đầu người có phải là cách công bằng để so sánh một nước sản xuất hàng hoá cho cả thế giới với một nước mua hàng hoá ấy hay không.
+4. Trên @fig:enu-sankey, hãy tìm dải xám lớn nhất. Hãy thảo luận xem thay đổi nào làm nó nhỏ đi nhiều nhất: nhà máy điện tốt hơn, nhiều điện gió và điện mặt trời hơn, hay dùng ít hơn.
 
 Chỉ cho một người bạn: hãy tìm nhãn năng lượng của tủ lạnh ở nhà và đọc số kilôoát giờ trong một năm. Đổi nó ra công suất trung bình tính bằng oát với 8760 giờ của một năm. Đặt con số đó cạnh 97 W của chính cơ thể người bạn.
 

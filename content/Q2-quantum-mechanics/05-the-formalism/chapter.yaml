@@ -1,0 +1,7 @@
+title: The formalism
+budget: 50
+concepts: [state-vector, observable, quantum-measurement, hamiltonian-operator]
+figures: [q2-05-opening, q2-05-clicks, q2-05-one-photon, q2-05-third, q2-05-row, q2-05-two-bases, q2-05-clock, q2-05-bars, q2-05-shadow, q2-05-circle-film, q2-05-crystal, q2-05-mean, q2-05-ellipse, q2-05-tree, q2-05-projection, q2-05-plane, q2-05-rules, q2-05-sum, q2-05-ammonia, q2-05-delta, q2-05-box-momentum, q2-05-hands, q2-05-two-changes, q2-05-lab-setup, q2-05-lab-readings, q2-05-ex-films, q2-05-ex-counts, q2-05-ex-list, q2-05-ex-ellipse, q2-05-ex-tree, q2-05-ex-line, q2-05-ex-momentum]
+sims: []
+data: []
+sources: [thorn2004, kahr2008, gordon1954, shimizu1970, wootters1982, itano1990, schadt1971, liao2017, grangier1986, dirac1939, beth1936, land1951, heisenberg1925, born1925, dirac1930, jones1941, griffiths2018, shankar1994, feynman1965]

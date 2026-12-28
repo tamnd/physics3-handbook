@@ -1,7 +1,7 @@
 """B2, Chapter 1, fig:enu-shares, Section 3 (primary, final, useful). The share of each source in the primary energy
-of Vietnam in 2024, by the substitution method (the legacy file of Our World in Data, from the Statistical Review of
-2025: 1476.3 TW h in all) and by the method of physical energy content (the OWID catalog, from the Review of 2026:
-1258.6 TW h in all), from data/B2/owid-energy. The asserts check the numbers of the text."""
+of Vietnam in 2024, by the substitution method (the last substitution count of Our World in Data, 1476.3 TW h in
+all) and by physical energy content (the catalog of Our World in Data, 1258.6 TW h in all),
+from data/B2/owid-energy. The asserts check the numbers of the text."""
 
 import os
 import sys

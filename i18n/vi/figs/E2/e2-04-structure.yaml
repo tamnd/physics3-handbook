@@ -1,0 +1,10 @@
+# The labels of figs/E2/e2-04-structure.py in Vietnamese.
+'Two panels. The first shows a block cut into three layers side by side: a wide emitter of n type on the left, shaded dark, a thin base of p type in the middle, and a wide collector of n type on the right. Each layer has a lead at the bottom, E, B and C. Three long arrows of electrons run from the emitter across the base into the collector; one short arrow bends down from the base into its lead. Labels say forward across the left junction and reverse across the right one. The second panel shows the symbol of an npn transistor: a bar for the base, a lead to the collector at the top, and a lead with an outward arrow to the emitter at the bottom. Arrows mark I B into the base, I C into the collector and I E out of the emitter. Beside it, a small black case with a flat face and three legs, marked E, B and C from left to right.': 'Hai hình. Hình thứ nhất là một khối cắt thành ba lớp nằm cạnh nhau: bên trái là cực phát loại n, rộng, tô đậm; ở giữa là cực gốc loại p, mỏng; bên phải là cực góp loại n, rộng. Mỗi lớp có một chân ở dưới, E, B và C. Ba mũi tên dài chỉ electron đi từ cực phát qua cực gốc sang cực góp; một mũi tên ngắn rẽ xuống từ cực gốc vào chân của nó. Lớp chuyển tiếp bên trái ghi thuận, lớp chuyển tiếp bên phải ghi ngược. Hình thứ hai là kí hiệu của tranzito npn: một vạch cho cực gốc, một nhánh lên cực góp ở trên, và một nhánh có mũi tên chỉ ra ngoài xuống cực phát ở dưới. Các mũi tên chỉ I B đi vào cực gốc, I C đi vào cực góp và I E đi ra khỏi cực phát. Bên cạnh là một vỏ nhỏ màu đen có một mặt phẳng và ba chân, ghi E, B và C từ trái sang phải.'
+'(a)~three layers': '(a)~ba lớp'
+'(b)~the symbol and the legs': '(b)~kí hiệu và các chân'
+'emitter': 'cực phát'
+'base': 'cực gốc'
+'collector': 'cực góp'
+'electrons': 'electron'
+'forward': 'thuận'
+'reverse': 'ngược'

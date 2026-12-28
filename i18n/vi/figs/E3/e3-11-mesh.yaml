@@ -1,0 +1,11 @@
+# The labels of figs/E3/e3-11-mesh.py in Vietnamese.
+'(a)~one hole': '(a)~lỗ vuông'
+'(b)~spikes': '(b)~các xung hẹp'
+'(c)~the mesh': '(c)~lưới'
+'(d)~one hole': '(d)~lỗ vuông'
+'(e)~the grid': '(e)~lưới chấm sáng'
+'(f)~the mesh': '(f)~lưới'
+'log scale': 'thang logarit'
+'$X\;(\mathrm{mm})$': '$X\;(\mathrm{mm})$'
+'$Y\;(\mathrm{mm})$': '$Y\;(\mathrm{mm})$'
+'Six panels in two rows. Top row, three masks at one scale, each a square 0.4 millimetres wide: (a) one square hole 0.07 millimetres wide in a grey plate; (b) a square grid of 16 dots, the spikes, 0.10 millimetres apart; (c) the mesh, a grey plate with 16 square holes on that grid. Bottom row, the pattern of each in the focal plane of a lens of 200 millimetres in red light of 650 nanometres, X and Y from minus 6 to 6 millimetres, shaded on a logarithmic scale: (d) the pattern of one hole, a bright square centre with dark lines 1.86 millimetres from it and fainter spots along the two axes; (e) a square grid of equal bright dots 1.3 millimetres apart; (f) the pattern of the mesh, the same grid of dots, bright at the centre and fading outwards as the pattern of one hole.': 'Sáu hình xếp thành hai hàng. Hàng trên, ba mặt nạ cùng tỉ lệ, mỗi mặt nạ là hình vuông rộng 0,4 milimét: (a) lỗ vuông rộng 0,07 milimét trên tấm chắn xám; (b) lưới vuông gồm 16 chấm, tức các xung hẹp, cách nhau 0,10 milimét; (c) lưới, tấm chắn xám với 16 lỗ vuông trên lưới đó. Hàng dưới, ảnh nhiễu xạ của mỗi mặt nạ trong mặt phẳng tiêu của thấu kính 200 milimét, trong ánh sáng đỏ 650 nanômét, X và Y từ âm 6 đến 6 milimét, tô bóng theo thang logarit: (d) ảnh nhiễu xạ của một lỗ, tâm vuông sáng với các đường tối cách tâm 1,86 milimét và các vết mờ hơn dọc theo hai trục; (e) lưới vuông gồm các chấm sáng như nhau, cách nhau 1,3 milimét; (f) ảnh nhiễu xạ của lưới, cùng lưới chấm sáng đó, sáng ở tâm và mờ dần ra ngoài theo ảnh nhiễu xạ của một lỗ.'
