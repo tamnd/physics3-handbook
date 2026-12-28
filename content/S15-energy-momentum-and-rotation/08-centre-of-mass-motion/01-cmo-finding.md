@@ -55,7 +55,7 @@ about \qty{4700}{km}. The radius of the Earth is \const{R_E_mean}, so the centre
 
 Units: $\mathrm{kg} \times \mathrm{m} \div \mathrm{kg} = \mathrm{m}$.
 
-Check: the Earth has 81 times the mass of the Moon, and the Moon is 81 times as far from the centre of mass as the centre of the Earth is. With no Moon, the centre of mass is the centre of the Earth.
+Check: the Earth has 81 times the mass of the Moon. So the Moon is 81 times as far from the centre of mass as the centre of the Earth is. With no Moon, the centre of mass is the centre of the Earth.
 :::
 
 ::: figure fig:cmo-earth-moon {fig=s15-08-earth-moon width=0.9}
