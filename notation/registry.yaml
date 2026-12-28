@@ -113,6 +113,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the eccentricity of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the coefficient of restitution, the speed of separation over the speed of approach, with no unit'
@@ -141,6 +144,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the factor that normalizes the ground state; in the exercises, a number of atoms per volume'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the number of states below an energy'
@@ -253,10 +259,16 @@ symbols:
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
         meaning: 'the number of atoms in a molecule'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the number of lit slits or lines'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the factor in the step $\eta r^{3/2}$ that changes along an orbit'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: '$\kappa a$ in a finite well'
@@ -291,6 +303,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the number of a term of the series'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the wave number in a round well; in the lab, the stiffness of a bond'
@@ -594,6 +609,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the energy stored in a cavity'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the lit width of the grating, $Nd$'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -1320,6 +1338,9 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the root of $\alpha$'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the width of a spot at half height'
@@ -1651,6 +1672,9 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the inverse heat length $\sqrt{hP/kA}$ of a wire, or a mass'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the order, a whole number'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1683,6 +1707,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the principal quantum number'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the number of a state of a box; in Section 7, of an oscillator or of hydrogen'
@@ -1895,6 +1922,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'a coefficient of a series'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: '$1 - h^2/4$, the factor of $q^2$ in the shadow of the oscillator'
@@ -2146,6 +2176,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the Lagrange multiplier'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the wavelength of the light'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -2158,6 +2191,9 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the distance $r$ times the part of the wave function that depends on it'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the distance $r$ times the part of the wave function that depends on it'
@@ -2295,6 +2331,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the constant in the turn $C/n^2$ of the perihelion per orbit'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the Fresnel integral of the cosine'
@@ -2499,6 +2538,12 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the length of the pendulum, from the hook to the centre of the phone'
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the angular momentum in units of $\hbar$'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the length of a ladder, in m'
@@ -2684,6 +2729,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the Lagrangian $T - V$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the distance from the disc to the card'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -2700,6 +2748,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the mass of the whole atom'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the matrix of one leapfrog step on the oscillator'
@@ -2932,6 +2983,9 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: '$\sqrt{g/L}$, the angular frequency of small swings'
       - scope: M2
         meaning: the natural angular frequency
       # F4 chapter 4, The Dirac delta
@@ -3035,6 +3089,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the power of the distance in another law of attraction'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a small step to the side; in the lab, the amount by which a bond gets longer'
@@ -3206,6 +3263,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the place of the centre of mass'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the part of a wave function that depends on $x$'
@@ -3245,6 +3305,9 @@ symbols:
       # F4 chapter 9, Legendre polynomials and spherical harmonics
       - scope: F4/09-legendre
         meaning: 'the northward part of the field of the Earth'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the distance from the hole to a spot on the card'
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -3355,6 +3418,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the irradiance at the centre of the pattern'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the irradiance straight ahead'
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -3492,6 +3558,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the probability to find the electron inside a ball'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the probability that a state is still the same'
@@ -3632,6 +3701,10 @@ symbols:
     meaning: the local sidereal time
     concept: sidereal-time
     volume: A1
+    local:
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of the Littrow arrangement'
   - latex: '\delta_\odot'
     macro: '\delta_\odot'
     meaning: the declination of the Sun
@@ -3643,6 +3716,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the wave function of the arrow from the proton to the electron'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the part of a stationary state that depends on the place'
@@ -3816,6 +3892,9 @@ symbols:
     meaning: 'the density of the air ahead of the shock'
     volume: F1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the radius of a small ball in units of $a$'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the density of the air at the ground
@@ -4537,6 +4616,9 @@ symbols:
       # F4 chapter 10, Bessel functions
       - scope: F4/10-bessel
         meaning: 'the tension of a membrane, a force per length'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the sum of the $N$ phasors'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -4597,6 +4679,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the energy of a cloud of the size $b$ in units of $E_\mathrm{R}$; elsewhere the energy of a state'
       # R1 Special Relativity, chapter 8
       - scope: R1/08-energy-and-momentum
         meaning: 'the energy of a body, $\gamma_u mc^2$'
@@ -4737,6 +4822,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the reduced mass'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: '$GM$ of the Sun'
@@ -4854,6 +4942,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the constant of the tail, $\sqrt{-\varepsilon}$'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the constant of the tail outside a well'
@@ -4939,6 +5030,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the quantum defect'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the step of the parameters'
@@ -5110,6 +5204,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the unit of length of the hydrogen atom'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a side of a box; in the lab, the value of $\nu/l$ at $l = 0$'
@@ -5276,6 +5373,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the sag of a trial track, or the catenary constant'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the width of one slit'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -5633,6 +5733,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the angular momentum of a planet per unit mass'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the length of $\boldsymbol{\ell}$, $\mu r^2\dot\phi$'
@@ -5721,6 +5824,10 @@ symbols:
     meaning: the reflection coefficient of a join
     concept: reflection-coefficient
     volume: M2
+    local:
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the resolving power, $\lambda/\delta\lambda$'
   - latex: '\mathcal{T}'
     macro: '\mathcal{T}'
     meaning: the transmission coefficient of a join
@@ -5730,6 +5837,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the size of a cloud in units of $a$'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a side of a box; in the lab, the fall of $\nu/l$ for each unit of $l^2$'
@@ -5970,6 +6080,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the energy in units of $E_\mathrm{R}$'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the angle of a small turn'
@@ -6141,6 +6254,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the level of hydrogen with the number $n$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the energy of the state $n$ of a box; in Section 7, of an oscillator or of hydrogen'
@@ -6350,6 +6466,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the strength of an extra attraction close to the centre'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the tilt of the second magnet'
@@ -6404,6 +6523,9 @@ symbols:
       # F4 chapter 7, Separation of variables
       - scope: F4/07-separation
         meaning: 'the rate of heat loss through the foam'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the phase of the slit envelope, $\pi a\sin\theta/\lambda$'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -6542,6 +6664,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the distance from the proton in units of $a$'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the factor of the frequency for a heavier isotope'
@@ -6574,6 +6699,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance from the axis of a lens or of a beam'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the radius of the circle through the corners of the phasor polygon'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -6880,6 +7008,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the part of the wave function that depends on the distance'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the radius of a nucleus'
@@ -6983,6 +7114,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the difference of the places of two particles'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the distance from the minimum'
@@ -7098,6 +7232,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the constant of a bell'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a phase angle'
@@ -7224,6 +7361,9 @@ symbols:
     meaning: the heat flux density
     volume: F3
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the position of a planet'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the column of the lean and the steer
@@ -7310,6 +7450,9 @@ symbols:
       # F4 chapter 13, The calculus of variations
       - scope: F4/13-variations
         meaning: 'the angle through which the wheel has turned'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the phase step between two neighbouring slits'
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -9606,6 +9749,9 @@ symbols:
     meaning: 'the momentum of the photon before the collision'
     volume: Q1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the momentum of a planet per unit mass'
       # R1 chapter 8, Energy and momentum
       - scope: R1/08-energy-and-momentum
         meaning: 'the momentum of a body, $\gamma_u m\mathbf{u}$'
@@ -9648,6 +9794,9 @@ symbols:
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'Brewster''s angle'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the blaze angle'
   - latex: '\theta_\mathrm{B}'''
     macro: '\theta_\mathrm{B}'''
     meaning: 'the glancing angle of the shifted peak'
@@ -10055,6 +10204,10 @@ symbols:
       # F4 chapter 8, Sturm-Liouville problems
       - scope: F4/08-sturm-liouville
         meaning: 'the coefficient of mode $n$ in an expansion'
+  - latex: 'c_k'
+    macro: 'c_k'
+    meaning: 'the coefficient of the power $k$ in a series'
+    volume: Q2
   - latex: '\sigma_n'
     macro: '\sigma_n'
     meaning: 'the factor of the harmonic $n$ in a smooth filter'
@@ -10102,6 +10255,12 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the acceleration of gravity'
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the power series between the two ends of $u$'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the acceleration of free fall, in metres per second squared (m/s²)'
@@ -11176,6 +11335,9 @@ symbols:
     meaning: 'the length of a limb or of a tube'
     volume: F1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the orbital quantum number'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the orbital quantum number'
@@ -11813,6 +11975,10 @@ symbols:
     macro: 'E_\mathrm{R}'
     meaning: 'the amplitude of the reflected field'
     volume: E3
+    local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the unit of energy of the hydrogen atom'
   - latex: 'E_\mathrm{T}'
     macro: 'E_\mathrm{T}'
     meaning: 'the amplitude of the transmitted field'
@@ -12248,6 +12414,19 @@ symbols:
     macro: '\Delta\rho'
     meaning: 'the distance between two points of the pupil of a lens'
     volume: E3
+  # E3 chapter 12, Gratings and spectroscopy
+  - latex: '\theta_m'
+    macro: '\theta_m'
+    meaning: 'the direction of the order $m$'
+    volume: E3
+  - latex: 'I_m'
+    macro: 'I_m'
+    meaning: 'the irradiance of the order $m$'
+    volume: E3
+  - latex: '\lambda_\mathrm{B}'
+    macro: '\lambda_\mathrm{B}'
+    meaning: 'the blaze wavelength'
+    volume: E3
   # M3 Analytical Mechanics, chapter 1
   - latex: 'q_j'
     macro: 'q_j'
@@ -12383,6 +12562,10 @@ symbols:
     macro: '\mathbf{A}'
     meaning: 'the Runge-Lenz vector'
     volume: M3
+    local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the Laplace-Runge-Lenz vector, pointing to the perihelion'
   # M3 Analytical Mechanics, chapter 5
   - latex: '\boldsymbol{\ell}'
     macro: '\boldsymbol{\ell}'

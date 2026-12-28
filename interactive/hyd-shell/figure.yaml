@@ -1,0 +1,68 @@
+# Q2, chapter 8, fig:hyd-point-shell. A state of hydrogen and a ball around the proton. share is the probability that the
+# electron is inside the ball. The six states have the numbers 1 to 6 on the slider.
+inputs:
+  - key: s
+    label:
+      en: "State (1: 1s, 2: 2s, 3: 2p, 4: 3s, 5: 3p, 6: 3d)"
+      vi: "Trạng thái (1: 1s, 2: 2s, 3: 2p, 4: 3s, 5: 3p, 6: 3d)"
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: r
+    label:
+      en: "Radius of the ball, in units of a"
+      vi: "Bán kính quả cầu, theo đơn vị a"
+    min: 0
+    max: 27
+    step: 0.1
+    start: 1
+readout:
+  - key: pm
+    label:
+      en: "Radius of the ball, in picometres"
+      vi: "Bán kính quả cầu, tính bằng picômét"
+    digits: 0
+  - key: share
+    label:
+      en: "Share of the measurements inside the ball, in percent"
+      vi: "Phần các phép đo nằm trong quả cầu, tính bằng phần trăm"
+    digits: 1
+say:
+  state1:
+    en: "One bump. The most likely distance is a."
+    vi: "Một bướu. Khoảng cách dễ gặp nhất là a."
+  state2:
+    en: "The gap at 2a is a node. A small part of the cloud lies inside it."
+    vi: "Khe trống tại 2a là một nút. Một phần nhỏ của đám mây nằm bên trong nó."
+  state3:
+    en: "One bump with its top at 4a, and almost nothing close to the proton."
+    vi: "Một bướu có đỉnh tại 4a, và gần proton hầu như không có gì."
+  state4:
+    en: "Two gaps, and three layers of the cloud."
+    vi: "Hai khe trống, và đám mây có ba lớp."
+  state5:
+    en: "One gap at 6a. The inner layer holds about one ninth of the measurements."
+    vi: "Một khe trống tại 6a. Lớp trong chứa khoảng một phần chín số phép đo."
+  state6:
+    en: "One wide bump with its top at 9a, and nothing close to the proton."
+    vi: "Một bướu rộng có đỉnh tại 9a, và gần proton không có gì."
+checks:
+  - in: {}
+    out: {pm: 52.9465, share: 32.332358660348945, say: state1}
+  - in: {r: 2.7}
+    out: {pm: 142.95555000000002, share: 90.52421344846888, say: state1}
+  - in: {s: 2, r: 2}
+    out: {pm: 105.893, share: 5.26530176770077, say: state2}
+  - in: {s: 3, r: 2}
+    out: {pm: 105.893, share: 5.265301733869535, say: state3}
+  - in: {s: 4, r: 1.9}
+    out: {pm: 100.59835, share: 1.4346196790297627, say: state4}
+  - in: {s: 5, r: 6}
+    out: {pm: 317.679, share: 11.06739784025725, say: state5}
+  - in: {s: 6, r: 9}
+    out: {pm: 476.5185, share: 39.36972175875066, say: state6}
+  - in: {s: 6, r: 27}
+    out: {pm: 1429.5555, share: 99.89565544897397, say: state6}
+  - in: {r: 0}
+    out: {pm: 0, share: 0, say: state1}

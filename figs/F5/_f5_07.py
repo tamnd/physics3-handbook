@@ -3,10 +3,15 @@
 euler, symplectic_euler, leapfrog, oscillator, pendulum, kepler, energy and axis repeat Euler, SymplecticEuler,
 Leapfrog, Oscillator, Pendulum, Kepler, Energy and Axis of verlet.go, and rk4 repeats Step of examples/F5/rk4 for a
 state (q, p). earth runs the planet of ExampleRun_earth, and patch carries the disk of the pendulum of Section 7.1.
-Each loop adds in the order of the Go code, so the numbers agree with the Go output to the digits it prints.
+perihelion, start, turns and adapt repeat Perihelion of verlet.go and start, turn and adapt of orbits_test.go.
+read_gyro, swing and leapfrog_period repeat readGyro, Example_swing and LeapfrogPeriod of swing_test.go, on the
+simulated readings of data/F5/phone-pendulum. Each loop adds in the order of the Go code, so the numbers agree with
+the Go output to the digits it prints.
 """
 
+import csv
 import math
+import pathlib
 
 GM = 4 * math.pi * math.pi
 
@@ -152,3 +157,98 @@ def patch(step, h, times, pts=None):
             t += 1
         out[end] = pts
     return out
+
+
+def perihelion(q, p):
+    """The angle of the Laplace-Runge-Lenz vector, the direction of the perihelion."""
+    ell = q[0] * p[1] - q[1] * p[0]
+    r = math.hypot(q[0], q[1])
+    return math.atan2(-p[0] * ell - GM * q[1] / r, p[1] * ell - GM * q[0] / r)
+
+
+def start(e):
+    """The state at perihelion of an orbit with a = 1 au and the eccentricity e."""
+    r = 1 - e
+    return [r, 0.0], [0.0, math.sqrt(GM * (1 + e) / r)]
+
+
+def turns(e, n, orbits):
+    """The leapfrog with n steps an orbit: the states after each orbit, and the unwrapped angle of the perihelion
+    at the start and after each orbit."""
+    q, p = start(e)
+    h = 1.0 / n
+    last = perihelion(q, p)
+    angles, states = [last], [(list(q), list(p))]
+    for _ in range(orbits):
+        for _ in range(n):
+            leapfrog(kepler, q, p, h)
+        w = perihelion(q, p)
+        d = w - last
+        d -= 2 * math.pi * round(d / (2 * math.pi))
+        angles.append(angles[-1] + d)
+        states.append((list(q), list(p)))
+        last = w
+    return states, angles
+
+
+def adapt(e, eta, t):
+    """The leapfrog with the step eta r^(3/2) from r at the start of each step, until the time t: the end state and
+    the number of steps."""
+    q, p = start(e)
+    k, s = 0, 0.0
+    while s < t:
+        h = eta * math.hypot(q[0], q[1]) ** 1.5
+        leapfrog(kepler, q, p, h)
+        s += h
+        k += 1
+    return q, p, k
+
+
+def read_gyro():
+    """The columns t_s and w_rad_s of the simulated gyroscope record of data/F5/phone-pendulum."""
+    root = pathlib.Path(__file__).resolve().parents[2]
+    t, w = [], []
+    with open(root / "data/F5/phone-pendulum/extract/gyro.csv", newline="") as fh:
+        for row in csv.DictReader(fh):
+            t.append(float(row["t_s"]))
+            w.append(float(row["w_rad_s"]))
+    return t, w
+
+
+def leapfrog_period(a, h):
+    """The period of the pendulum released at rest from the angle a, in units of 1/omega0, as LeapfrogPeriod."""
+    q, p = [a], [0.0]
+    t = 0.0
+    while True:
+        q0 = q[0]
+        leapfrog(pendulum, q, p, h)
+        if q[0] <= 0:
+            return 4 * (t + h * q0 / (q0 - q[0]))
+        t += h
+
+
+def swing():
+    """The analysis of Example_swing: the times, the rates less the bias, the bias, the noise, the turning points,
+    and for each period its amplitude in radians and its measured length in s."""
+    t, w = read_gyro()
+    quiet = [x for s, x in zip(t, w) if s < 0.95]
+    bias = sum(quiet) / len(quiet)
+    noise = math.sqrt(sum(x * x for x in quiet) / len(quiet) - bias * bias)
+    w = [x - bias for x in w]
+    tps, area = [], []
+    acc = 0.0
+    for i in range(1, len(t)):
+        if t[i] < 1.05:
+            continue
+        dt = t[i] - t[i - 1]
+        if w[i - 1] != 0 and (w[i - 1] > 0) != (w[i] > 0):
+            s = t[i - 1] + dt * w[i - 1] / (w[i - 1] - w[i])
+            acc += w[i - 1] * (s - t[i - 1]) / 2
+            if tps:
+                area.append(acc)
+            tps.append(s)
+            acc = w[i] * (t[i] - s) / 2
+            continue
+        acc += (w[i - 1] + w[i]) / 2 * dt
+    periods = [((abs(area[k]) + abs(area[k + 1])) / 4, tps[k + 2] - tps[k]) for k in range(0, len(tps) - 2, 2)]
+    return t, w, bias, noise, tps, periods
