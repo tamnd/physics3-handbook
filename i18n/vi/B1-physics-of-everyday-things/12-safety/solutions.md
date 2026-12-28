@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/12-safety/solutions.md
-source_hash: "f4486aa4"
+source_hash: "3c40ad33"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,18 @@ reviewed_by: ""
 1. Gia tốc hãm là $\qty{5000}{N}/\qty{4.7}{kg} = \qty{1064}{m/s^2}$, tức 108 $g$. Theo @eq:saf-liner, quãng nén là $(\qty{5.42}{m/s})^2/(2 \times \qty{1064}{m/s^2}) = \qty{13.8}{mm}$.
 2. Gia tốc không đổi, nên giá trị trung bình trong mọi cửa sổ đều là 80, và @eq:saf-hic tăng theo độ dài của cửa sổ. Cả xung dài $\qty{12}{ms}$, ngắn hơn $\qty{15}{ms}$, nên chính nó cho giá trị lớn nhất: $0{,}012 \times 80^{2{,}5} = 687$.
 3. Xốp của lớp lót nhận năng lượng bằng cách bị nén, và xốp đã bị nén thì không bật trở lại. Một lớp lót đã bị nén ở một chỗ thì ở chỗ đó còn ít phần để nén trong lần ngã sau. Hư hỏng nằm dưới lớp vỏ và không nhìn thấy được.
+:::
+
+::: answer chk:saf-falls
+1. Theo $v = \sqrt{2gh}$, $v = \sqrt{2 \times \const{g_n} \times \qty{2.0}{m}} = \qty{6.26}{m/s}$, tức $\qty{22.5}{km/h}$.
+2. Theo @eq:saf-landing, $\bar F/mg = 1 + h/s = 1 + \qty{1.5}{m}/\qty{0.15}{m} = 11$. Chân con mèo đẩy với lực bằng 11 lần trọng lượng của nó.
+3. Với chân cứng, $\bar F/mg = 1 + 0{,}5/0{,}10 = 6$. Khi khuỵu gối, cùng lực ấy cần $1 + h/0{,}40 = 6$, nên $h = 5 \times \qty{0.40}{m} = \qty{2.0}{m}$.
+:::
+
+::: answer chk:saf-risk
+1. Ở $\qty{40}{km/h}$, $z = -7{,}850 + 0{,}1095 \times 40 = -3{,}470$, và $P = 1/(1 + e^{3{,}470}) = 1/(1 + 32{,}1) = 0{,}030$, tức nguy cơ $3{,}0\,\%$.
+2. Số người chết thay đổi theo hệ số $(81/90)^{4{,}6} = 0{,}9^{4{,}6} = 0{,}62$, nên giảm đi $38\,\%$.
+3. Một nghiên cứu như vậy chọn các vụ va chạm theo kết cục, nên tỉ lệ người chết trong mẫu lớn hơn nhiều so với trên đường. Một phần ba mẫu của Richards đã chết, nhưng chỉ $2{,}4\,\%$ người đi bộ bị thương trên đường tử vong. Không có trọng số, phép khớp coi tỉ lệ ấy là nguy cơ ở mọi tốc độ, và cho tỉ số giữa chết và sống lớn gấp khoảng 21 lần.
 :::
 
 ## Bài tập
@@ -134,7 +146,7 @@ Chọn chiều chuyển động của xe lớn làm chiều dương. Khi đó xe
 
 (b) Xe nhỏ chuyển từ $\qty{13.89}{m/s}$ theo một chiều sang $\qty{4.63}{m/s}$ theo chiều kia, tốc độ thay đổi $\qty{18.52}{m/s}$, tức $\qty{66.7}{km/h}$. Xe lớn chuyển từ $\qty{13.89}{m/s}$ xuống $\qty{4.63}{m/s}$ theo cùng chiều, tốc độ thay đổi $\qty{9.26}{m/s}$, tức $\qty{33.3}{km/h}$. Xe nhỏ chịu va chạm như thể nó đâm vào tường ở $\qty{67}{km/h}$.
 
-(c) Trước va chạm, động năng là $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.2}{kJ}$. Sau va chạm, nó là $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. Va chạm lấy đi $\qty{309}{kJ}$, tức $89\,\%$ năng lượng, và biến nó thành thép bị bẻ cong, nhiệt và âm thanh.
+(c) Trước va chạm, động năng là $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.3}{kJ}$. Sau va chạm, nó là $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. Va chạm lấy đi $\qty{309}{kJ}$, tức $89\,\%$ năng lượng, và biến nó thành thép bị bẻ cong, nhiệt và âm thanh.
 
 (d) Gia tốc hãm trung bình bằng độ thay đổi tốc độ chia cho thời gian. Với cùng thời gian, những người ngồi trong xe nhỏ có gia tốc hãm trung bình gấp đôi những người trong xe lớn. Lực mà hai xe tác dụng lên nhau bằng nhau và ngược chiều. Nhưng cùng một lực làm xe nhẹ hơn thay đổi tốc độ gấp đôi. Ngồi trong xe lớn thì an toàn hơn, nhưng gặp xe lớn thì nguy hiểm hơn.
 :::
@@ -188,7 +200,7 @@ Công thực hiện lên lớp lót bằng diện tích dưới đường cong c
 :::
 
 ::: solution exr:saf-hic-plateau
-(a) Bên trong xung, gia tốc trung bình trong mọi cửa sổ đều là 60. Khi đó @eq:saf-hic cho $(t_2 - t_1) \times 60^{2{,}5}$, tăng theo độ dài của cửa sổ. Cửa sổ dài nhất được phép là $\qty{15}{ms}$, và nó nằm gọn trong xung $\qty{20}{ms}$. Một cửa sổ vượt quá cuối xung thì có giá trị trung bình nhỏ hơn. Vậy HIC15 $= 0{,}015 \times 60^{2{,}5}$. Vì $60^{2{,}5} = 60^2 \times \sqrt{60} = 3600 \times 7{,}746 = 27885$, nên HIC15 là 418.
+(a) Bên trong xung, gia tốc trung bình trong mọi cửa sổ đều là 60. Khi đó @eq:saf-hic cho $(t_2 - t_1) \times 60^{2{,}5}$, tăng theo độ dài của cửa sổ. Cửa sổ dài nhất được phép là $\qty{15}{ms}$, và nó nằm gọn trong xung $\qty{20}{ms}$. Một cửa sổ vượt quá cuối xung thì có giá trị trung bình nhỏ hơn. Vậy HIC15 $= 0{,}015 \times 60^{2{,}5}$. Vì $60^{2{,}5} = 60^2 \times \sqrt{60} = 3600 \times 7{,}746 = 27886$, nên HIC15 là 418.
 
 (b) Độ thay đổi tốc độ là $60 \times \const{g_n} \times \qty{0.020}{s} = \qty{11.8}{m/s}$.
 
@@ -213,4 +225,86 @@ Với một cái đầu cho trước, HIC tăng theo $k^{0{,}75} v^{2{,}5}$.
 (c) Hệ số là $1{,}1^{2{,}5} = 1{,}27$. Một cái đầu va chạm nhanh hơn $10\,\%$ có HIC cao hơn $27\,\%$.
 
 (d) Gọi $f$ là số lần thay đổi của độ cứng. HIC giữ nguyên nếu $f^{0{,}75} \times 1{,}1^{2{,}5} = 1$, nên $f = 1{,}1^{-2{,}5/0{,}75} = 1{,}1^{-3{,}33} = 0{,}73$. Khi đó quãng nén $v\sqrt{m/k}$ tăng $1{,}1/\sqrt{0{,}73} = 1{,}1 \times 1{,}17 = 1{,}29$ lần. Một lớp lót mềm hơn chỉ giữ đầu an toàn ở tốc độ cao hơn nếu nó dày hơn $29\,\%$.
+:::
+
+::: answer exr:saf-stunt
+(a) $\qty{15.3}{m/s}$. (b) 6,0 lần trọng lượng, $\qty{4.1}{kN}$. (c) 41 lần trọng lượng.
+:::
+
+::: solution exr:saf-stunt
+(a) Theo $v = \sqrt{2gh}$, $v = \sqrt{2 \times \const{g_n} \times \qty{12}{m}} = \qty{15.3}{m/s}$.
+
+(b) Theo @eq:saf-landing, $\bar F/mg = 1 + h/s = 1 + \qty{12}{m}/\qty{2.4}{m} = 6{,}0$. Trọng lượng là $\qty{70}{kg} \times \const{g_n} = \qty{686}{N}$, nên lực trung bình là $6{,}0 \times \qty{686}{N} = \qty{4.1}{kN}$.
+
+(c) Với tấm nệm, $\bar F/mg = 1 + \qty{12}{m}/\qty{0.30}{m} = 41$. Đệm hơi phải dày vì quãng dừng càng dài thì lực càng nhỏ.
+:::
+
+::: answer exr:saf-parachute
+(a) $\qty{1.27}{m}$. (b) Khoảng 17 lần trọng lượng với chân cứng, và 4,2 lần khi khuỵu gối. (c) Cú lăn trải sự dừng lại trên một quãng dài hơn và trên một phần lớn hơn của cơ thể.
+:::
+
+::: solution exr:saf-parachute
+(a) Từ $v = \sqrt{2gh}$, $h = v^2/(2g) = (\qty{5.0}{m/s})^2/(2 \times \const{g_n}) = \qty{1.27}{m}$.
+
+(b) Theo @eq:saf-landing với độ cao này, $\bar F/mg = 1 + 1{,}27/0{,}08 = 16{,}9$ với chân cứng, khoảng 17. Khi khuỵu gối, $\bar F/mg = 1 + 1{,}27/0{,}40 = 4{,}2$.
+
+(c) Năng lượng phải hấp thụ do tốc độ và khối lượng quyết định. Lực bằng năng lượng ấy chia cho quãng đường mà cơ thể dừng lại. Khi lăn, khối tâm vẫn tiếp tục chuyển động sau khi bàn chân dừng, và cơ thể đi tiếp xuống dưới và sang bên. Quãng dừng dài hơn, nên lực trung bình nhỏ đi. Cú lăn còn trải cú va lên bắp chân, đùi, hông và lưng, nên không bộ phận nào phải chịu toàn bộ.
+:::
+
+::: hint exr:saf-egg-pads
+Ở câu (a), giải @eq:saf-landing để tìm độ cao, với $s$ là quãng nén hết. Ở câu (c), hãy xem lực của một lò xo thay đổi thế nào khi nó bị nén.
+:::
+
+::: answer exr:saf-egg-pads
+(a) $\qty{0.33}{m}$, nằm giữa lần thả $\qty{0.25}{m}$ mà trứng còn nguyên và lần thả $\qty{0.50}{m}$ làm trứng vỡ. (b) $\qty{0.608}{J}$ so với $\qty{0.724}{J}$. (c) Lực của chiếc đệm đạt cực đại khoảng gấp đôi lực trung bình, gần $\qty{24}{N}$.
+:::
+
+::: solution exr:saf-egg-pads
+(a) Từ @eq:saf-landing, $h = s(\bar F/mg - 1)$. Với quãng nén hết, $h = \qty{0.012}{m} \times (16{,}9/0{,}588 - 1) = \qty{0.012}{m} \times 27{,}7 = \qty{0.33}{m}$. Bảng phù hợp với kết quả này: trứng còn nguyên ở $\qty{0.25}{m}$ và vỡ ở $\qty{0.50}{m}$.
+
+(b) Quả trứng rơi qua độ cao rồi qua quãng nén, nên trọng lực thực hiện công $mg(h + s) = \qty{0.588}{N} \times \qty{1.034}{m} = \qty{0.608}{J}$. Mặt đỡ có thể hấp thụ $\qty{18.1}{N} \times \qty{0.040}{m} = \qty{0.724}{J}$ trước khi bị nén hết. Nó còn dư khoảng một phần sáu.
+
+(c) Hai ống giấy gập lại với lực gần như không đổi, nên lực cực đại của chúng gần bằng lực trung bình, $\qty{18.1}{N}$. Chiếc đệm đẩy lại như một lò xo: lực của nó bắt đầu từ không và tăng theo quãng nén. Với lò xo, lực cực đại gấp đôi lực trung bình, nên ở $\qty{1.50}{m}$ chiếc đệm đẩy với khoảng $2 \times \qty{11.8}{N} = \qty{24}{N}$ ở cuối quãng dừng. Vỏ trứng vỡ do lực cực đại, không phải do lực trung bình.
+:::
+
+::: answer exr:saf-risk-odds
+(a) $0{,}35\,\%$, $22\,\%$ và $45\,\%$. (b) 0,278 và 0,831, thương bằng 2,99. (c) $\qty{52}{km/h}$.
+:::
+
+::: solution exr:saf-risk-odds
+(a) Ở $\qty{20}{km/h}$, $z = -7{,}850 + 2{,}190 = -5{,}660$ và $P = 1/(1 + e^{5{,}660}) = 1/(1 + 287) = 0{,}0035$. Ở $\qty{60}{km/h}$, $z = -1{,}280$ và $P = 1/(1 + 3{,}60) = 0{,}22$. Ở $\qty{70}{km/h}$, $z = -0{,}185$ và $P = 1/(1 + 1{,}20) = 0{,}45$.
+
+(b) Từ @eq:saf-risk, $1 - P = e^{-z}/(1 + e^{-z})$, nên tỉ số giữa chết và sống là $P/(1 - P) = e^{z}$. Ở $\qty{60}{km/h}$ nó bằng $e^{-1{,}280} = 0{,}278$, và ở $\qty{70}{km/h}$ nó bằng $e^{-0{,}185} = 0{,}831$. Thương của chúng là $0{,}831/0{,}278 = 2{,}99 = e^{0{,}1095 \times 10} = e^{1{,}095}$.
+
+(c) Nguy cơ $10\,\%$ ứng với tỉ số $0{,}1/0{,}9$, nên $z = \ln(0{,}1/0{,}9) = -2{,}197$. Khi đó $0{,}1095\,v/(\qty{1}{km/h}) = 7{,}850 - 2{,}197 = 5{,}653$, và $v = \qty{52}{km/h}$.
+:::
+
+::: answer exr:saf-motorway
+(a) Khoảng 75 người chết mỗi năm. (b) Từ 71 tới 79. (c) 2,4, với một khoảng tin cậy rộng tới mức nó gần như không nói lên điều gì.
+:::
+
+::: solution exr:saf-motorway
+(a) Tỉ số các tốc độ là $120/110 = 1{,}091$. Theo @eq:saf-power, số người chết thay đổi theo hệ số $1{,}091^{4{,}6} = 1{,}49$, nên mỗi năm có $50 \times 1{,}49 = 75$ người chết.
+
+(b) Với $k = 4{,}0$, hệ số là $1{,}091^{4{,}0} = 1{,}42$, và với $k = 5{,}2$ nó là $1{,}091^{5{,}2} = 1{,}57$. Số người chết nằm trong khoảng từ 71 tới 79 mỗi năm.
+
+(c) Tỉ số là $(40/30)^{3{,}0} = 2{,}4$. Trên đường đô thị, khoảng của $k$ chạy từ $-0{,}5$ tới $6{,}5$. Hai đầu khoảng ấy cho $(40/30)^{-0{,}5} = 0{,}87$ và $(40/30)^{6{,}5} = 6{,}5$. Dữ liệu cho phép số người chết ít đi, mà cũng cho phép gấp sáu lần, nên ở đây mô hình lũy thừa gần như không xác định được gì. Trên một con phố chạy chậm, đường cong nguy cơ của người đi bộ nói được nhiều hơn.
+:::
+
+::: hint exr:saf-weights
+Nhân số người chết và số người sống sót, mỗi số với trọng số của nó, như thể mỗi người trong mẫu đại diện cho ngần ấy người trên đường.
+:::
+
+::: answer exr:saf-weights
+(a) $30\,\%$. (b) $2{,}0\,\%$. (c) Tỉ số giữa chết và sống giảm từ 0,429 xuống 0,0207, tức 20,7 lần. (d) Nó làm nguy cơ nhỏ đi.
+:::
+
+::: solution exr:saf-weights
+(a) Trong mẫu, 12 trên 40 người chết, tức nguy cơ $12/40 = 30\,\%$.
+
+(b) 12 người chết đại diện cho $12 \times 5{,}26 = 63{,}1$ người chết trên đường, và 28 người sống sót đại diện cho $28 \times 109 = 3052$ người sống sót. Nguy cơ là $63{,}1/(63{,}1 + 3052) = 2{,}0\,\%$.
+
+(c) Trong mẫu, tỉ số giữa chết và sống là $12/28 = 0{,}429$. Sau khi gán trọng số, nó là $63{,}1/3052 = 0{,}0207$. Thương của hai số là $0{,}429/0{,}0207 = 20{,}7$, đúng bằng $109/5{,}26$, khoảng 21.
+
+(d) Các trọng số lấy từ số liệu toàn quốc. Nếu số liệu ấy thiếu một số người sống sót, thì trọng số thật của mỗi người sống sót lớn hơn 109. Trọng số của người sống sót lớn hơn thì nguy cơ nhỏ hơn, nên nguy cơ có trọng số ở câu (b) hơi cao.
 :::

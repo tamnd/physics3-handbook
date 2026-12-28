@@ -1,7 +1,7 @@
 ---
 title: Vùng biến dạng
 source: content/B1-physics-of-everyday-things/12-safety/02-saf-crumple-zones.md
-source_hash: "e5432811"
+source_hash: "21296cdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Giá trị cực đại gấp đôi giá trị trung bình của @eq:saf-mean-de
 
 Bây giờ làm đầu xe cứng gấp bốn lần. Độ bẹp giảm một nửa, còn $\qty{0.37}{m}$. Giá trị cực đại tăng gấp đôi, lên 69 $g$, và lần dừng chỉ mất $\qty{37}{ms}$. @fig:saf-stiff-soft so sánh hai xung. Diện tích dưới hai đường cong bằng nhau, tức là độ biến thiên tốc độ như nhau, vì xung lượng như nhau. Xe cứng ép nó vào một nửa thời gian, với chiều cao gấp đôi.
 
-::: figure fig:saf-stiff-soft {fig=b1-12-stiff-soft width=0.9}
+::: figure fig:saf-stiff-soft {fig=b1-12-stiff-soft width=0.9 interactive=saf-crush}
 Xung va chạm theo mô hình lò xo của @der:saf-spring-front cho một chiếc xe va vào tường với tốc độ $\qty{15.86}{m/s}$. Đầu xe mềm bẹp $\qty{0.74}{m}$ dừng xe trong $\qty{73}{ms}$, với cực đại 34,7 $g$. Đầu xe cứng gấp bốn lần bẹp $\qty{0.37}{m}$ và đạt cực đại 69 $g$. Đường cong mảnh là xung đo được của @fig:saf-crash-pulse.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/06-impulse-and-crashes/solutions.md
-source_hash: "e391936e"
+source_hash: "c89d4f5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,22 @@ reviewed_by: ""
 3. Lấy chiều về phía trước làm chiều dương như ở @ex:imp-person, nên $\Delta p = \qty{-1110}{kg m/s}$. Khi đó $F_\text{avg} = \qty{-1110}{kg m/s} / \qty{0.20}{s} = \qty{-5550}{N}$, khoảng \qty{-5.6}{kN}. Lực này bằng một nửa lực khi dừng lại trong \qty{0.10}{s}.
 4. Khi đầu ép vào túi, các lỗ thoát khí cho khí thoát ra. Vì vậy túi xẹp dần và không hất đầu ngược lại. Lần dừng kéo dài hơn, và đầu không nảy lại, vì nảy lại cần xung lượng lớn hơn.
 5. Hai ô tô có cùng độ biến thiên động lượng. Đầu xe cứng làm ô tô dừng lại trong thời gian ngắn hơn, nên lực trung bình lên người bên trong lớn hơn. Đầu xe gập lại làm lần dừng dài hơn và lực nhỏ hơn, nên an toàn hơn cho người bên trong.
+:::
+
+::: answer chk:imp-sport
+1. Theo @eq:imp-give, $\Delta t = 2 \times \qty{0.25}{m} / \qty{10}{m/s} = \qty{0.050}{s}$.
+2. $\Delta p = 0 - \qty{0.40}{kg} \times \qty{10}{m/s} = \qty{-4.0}{kg m/s}$, nên $F_\text{avg} = \qty{-4.0}{kg m/s} / \qty{0.050}{s} = \qty{-80}{N}$. Dấu trừ cho biết bàn tay đẩy ngược chiều chuyển động của quả bóng.
+3. Dù bắt kiểu nào, quả bóng cũng có cùng độ biến thiên động lượng, nên xung lượng của hai tay như nhau. Khi tay lùi theo quả bóng, lần dừng kéo dài hơn. Vậy lực trung bình lên quả bóng, và lên hai tay, nhỏ hơn.
+4. $\Delta p = 0 - \qty{50}{kg} \times (\qty{-4.0}{m/s}) = \qty{200}{kg m/s}$, nên hợp lực trung bình là $\qty{200}{kg m/s} / \qty{0.20}{s} = \qty{1000}{N}$, hướng lên. Trọng lượng là $\qty{50}{kg} \times \const{g} = \qty{490.5}{N}$, hướng xuống. Vậy lực đẩy của mặt đất là $\qty{1000}{N} + \qty{490.5}{N} = \qty{1490.5}{N}$, khoảng \qty{1.5}{kN}, hướng lên.
+5. Không. Quả bóng chỉ nằm trên gậy khoảng \qty{1.5}{ms}, và thời gian này chủ yếu do độ cứng của quả bóng và cây gậy quyết định. Động tác vung theo giữ gậy ở tốc độ tối đa suốt cú đánh. Vậy gậy nhanh hơn trong lúc tiếp xúc, và quả bóng nhận độ biến thiên động lượng lớn hơn.
+:::
+
+::: answer chk:imp-drop-lab
+1. Trên bàn, nó chỉ khoảng \const{g} dọc theo trục $z$, hướng lên. Khi rơi tự do, nó chỉ gần bằng không.
+2. $v = \sqrt{2 \times \const{g} \times \qty{0.80}{m}} = \qty{3.96}{m/s}$.
+3. $400 \times \qty{0.030}{s} = 12$ mẫu.
+4. Hộp đã nảy lại. Diện tích bằng tốc độ va chạm cộng với tốc độ nảy lại. Vậy hộp rời tấm đệm với tốc độ khoảng $\qty{3.4}{m/s} - \qty{3.13}{m/s} = \qty{0.27}{m/s}$, khoảng \qty{0.3}{m/s}, hướng lên.
+5. Đỉnh đã vượt thang đo của điện thoại, nên các số đọc trên $8g$ bị mất và diện tích ra quá nhỏ. Tấm đệm dày hơn hoặc lớp lót dày hơn làm lần dừng dài hơn và đỉnh thấp hơn. Thả từ độ cao nhỏ hơn cũng làm đỉnh thấp hơn.
 :::
 
 ## Bài tập
@@ -206,4 +222,80 @@ Diện tích của một cột là giá trị trung bình của cột nhân vớ
 (c) Mỗi cột là giá trị trung bình của mười số đọc. Đỉnh chỉ kéo dài vài số đọc, và các số đọc khác trong cùng dải nhỏ hơn. Vì vậy giá trị trung bình nhỏ hơn đỉnh. Nhưng giá trị trung bình nhân với \qty{0.010}{s} bằng tổng mười số đọc nhân với \qty{0.001}{s}. Vậy mỗi cột có cùng diện tích với mười dải mỏng bên dưới cột đó.
 
 (d) Giá trị trung bình của ba cột là $(-271 - 301 - 370) / 3 = \qty{-314}{m/s^2}$. Giá trị này bằng $\qty{314}{m/s^2} / \const{g} = 32{,}0$ lần $g$, nên gia tốc trung bình khoảng $32g$, hướng về phía sau. Giá trị đó gấp $32 / 19 = 1{,}7$ lần giá trị trung bình của cả lần dừng. Giá trị trung bình $19g$ che khuất phần giữa dữ dội này của vụ va chạm.
+:::
+
+::: answer exr:imp-water-balloon
+(a) \qty{3.0}{kg m/s}; (b) \qty{0.10}{s} và \qty{-30}{N}; (c) \qty{0.017}{s} và \qty{-180}{N}; (d) trọng lượng là \qty{4.9}{N}, nên các lực gấp khoảng 6 lần và 37 lần trọng lượng.
+:::
+
+::: solution exr:imp-water-balloon
+(a) Theo @eq:imp-momentum, $p = \qty{0.50}{kg} \times \qty{6.0}{m/s} = \qty{3.0}{kg m/s}$.
+
+(b) Theo @eq:imp-give, $\Delta t = 2 \times \qty{0.30}{m} / \qty{6.0}{m/s} = \qty{0.10}{s}$. Quả bóng mất hết động lượng, nên $\Delta p = \qty{-3.0}{kg m/s}$ và $F_\text{avg} = \qty{-3.0}{kg m/s} / \qty{0.10}{s} = \qty{-30}{N}$. Dấu trừ cho biết hai tay đẩy ngược chiều chuyển động.
+
+(c) $\Delta t = 2 \times \qty{0.05}{m} / \qty{6.0}{m/s} = \qty{0.0167}{s}$, và $F_\text{avg} = \qty{-3.0}{kg m/s} / \qty{0.0167}{s} = \qty{-180}{N}$. Quãng tay lùi ngắn hơn sáu lần cho lực lớn hơn sáu lần.
+
+(d) Trọng lượng là $\qty{0.50}{kg} \times \const{g} = \qty{4.905}{N}$. Cú bắt mềm đẩy với lực gấp $30 / 4{,}905 = 6{,}1$ lần trọng lượng, còn cú bắt cứng gấp $180 / 4{,}905 = 36{,}7$ lần. Trọng lượng vuông góc với đường bay của quả bóng, nên không làm thay đổi động lượng dọc theo đường bay. Các đáp số bỏ qua không khí.
+:::
+
+::: answer exr:imp-jump
+(a) \qty{3.96}{m/s} hướng xuống và \qty{-277}{kg m/s}; (b) \qty{10.1}{ms}, \qty{27.5}{kN} và \qty{28.2}{kN}, hướng lên; (c) \qty{0.202}{s}, \qty{1.37}{kN} và \qty{2.06}{kN}, hướng lên; (d) 41 và 3,0 lần trọng lượng cơ thể.
+:::
+
+::: solution exr:imp-jump
+(a) Theo @eq:cen-conservation, $v = \sqrt{2 \times \const{g} \times \qty{0.80}{m}} = \qty{3.96}{m/s}$, hướng xuống. Với chiều dương hướng lên, $p = \qty{70}{kg} \times (\qty{-3.96}{m/s}) = \qty{-277}{kg m/s}$.
+
+(b) Theo @eq:imp-give, $\Delta t = 2 \times \qty{0.020}{m} / \qty{3.96}{m/s} = \qty{0.0101}{s}$. Người mất hết động lượng, nên $\Delta p = \qty{277}{kg m/s}$. Hợp lực trung bình là $\qty{277}{kg m/s} / \qty{0.0101}{s} = \qty{27.5}{kN}$, hướng lên. Mặt đất còn phải đỡ trọng lượng, $\qty{70}{kg} \times \const{g} = \qty{686.7}{N}$. Vậy lực đẩy của mặt đất là $\qty{27.5}{kN} + \qty{0.69}{kN} = \qty{28.2}{kN}$.
+
+(c) $\Delta t = 2 \times \qty{0.40}{m} / \qty{3.96}{m/s} = \qty{0.202}{s}$. Hợp lực trung bình là $\qty{277}{kg m/s} / \qty{0.202}{s} = \qty{1373}{N}$, và lực đẩy của mặt đất là $\qty{1373}{N} + \qty{687}{N} = \qty{2060}{N}$.
+
+(d) Hợp lực trung bình là $m v / \Delta t$, và $\Delta t = 2d / v$, nên hợp lực là $m v^2 / (2d)$. Từ (a), $v^2 = 2 g h$, nên hợp lực là $m g h / d$, tức $h / d$ lần trọng lượng cơ thể. Cộng thêm trọng lượng, lực đẩy của mặt đất bằng $1 + h/d$ lần trọng lượng cơ thể. Với (b), $1 + 0{,}80 / 0{,}020 = 41$, và $\qty{28.2}{kN} / \qty{686.7}{N} = 41$. Với (c), $1 + 0{,}80 / 0{,}40 = 3{,}0$, và $\qty{2060}{N} / \qty{686.7}{N} = 3{,}0$. Các đáp số coi mỗi lực là không đổi và bỏ qua không khí.
+:::
+
+::: answer exr:imp-bat
+(a) \qty{11.6}{kg m/s}; (b) khoảng \qty{7.7}{kN}, gấp khoảng 5400 lần trọng lượng; (c) \qty{4.5}{cm}; (d) thời gian tiếp xúc chủ yếu do độ cứng của quả bóng và cây gậy quyết định, không phải do động tác vung theo.
+:::
+
+::: solution exr:imp-bat
+(a) Quả bóng bay tới với vận tốc \qty{-35}{m/s} và bật ra với vận tốc \qty{45}{m/s}. Vậy $\Delta p = \qty{0.145}{kg} \times (\qty{45}{m/s} - (\qty{-35}{m/s})) = \qty{11.6}{kg m/s}$.
+
+(b) Theo @eq:imp-theorem, xung lượng của gậy là \qty{11.6}{N s}, nên $F_\text{avg} = \qty{11.6}{N s} / \qty{0.0015}{s} = \qty{7733}{N}$, khoảng \qty{7.7}{kN}. Trọng lượng của quả bóng là $\qty{0.145}{kg} \times \const{g} = \qty{1.42}{N}$. Vậy lực của gậy gấp khoảng 5400 lần trọng lượng, và trọng lượng hầu như không làm thay đổi động lượng trong cú đánh.
+
+(c) $\qty{30}{m/s} \times \qty{0.0015}{s} = \qty{0.045}{m}$, tức \qty{4.5}{cm}.
+
+(d) Thời gian tiếp xúc chỉ khoảng \qty{1.5}{ms} vì quả bóng và cây gậy đều cứng. Động tác vung theo diễn ra sau khi quả bóng đã bay đi. Nó có ích vì người đánh không làm gậy chậm lại trước cú đánh. Khi đó gậy giữ nguyên tốc độ tối đa suốt thời gian tiếp xúc, và quả bóng nhận độ biến thiên động lượng lớn hơn.
+:::
+
+::: answer exr:imp-lab-strips
+(a) \qty{2.43}{m/s}; (b) \qty{2.59}{m/s}; (c) lớn hơn \qty{0.17}{m/s}, là tốc độ của một lần nảy lại nhỏ; (d) $11{,}2g$; (e) \qty{2.22}{m/s}, nhỏ hơn tốc độ va chạm.
+:::
+
+::: hint exr:imp-lab-strips
+Mỗi dải cho $(\text{số đọc} - g) \times \qty{0.005}{s}$. Hãy cộng mười số đọc trước, rồi trừ đi mười lần $g$ và nhân với \qty{0.005}{s}.
+:::
+
+::: solution exr:imp-lab-strips
+(a) Theo @eq:cen-conservation, $v = \sqrt{2 \times \const{g} \times \qty{0.30}{m}} = \qty{2.43}{m/s}$, hướng xuống.
+
+(b) Theo @eq:imp-reading, mỗi dải cho $(\text{số đọc} - g) \times \qty{0.005}{s}$. Mười số đọc cộng lại được \qty{617}{m/s^2}, và mười lần $g$ là \qty{98.1}{m/s^2}. Vậy $\Delta v = (\qty{617}{m/s^2} - \qty{98.1}{m/s^2}) \times \qty{0.005}{s} = \qty{2.59}{m/s}$, hướng lên.
+
+(c) Hộp dừng lại từ tốc độ \qty{2.43}{m/s} hướng xuống, việc này cần \qty{2.43}{m/s} hướng lên. Phần dư $\qty{2.59}{m/s} - \qty{2.43}{m/s} = \qty{0.17}{m/s}$ là tốc độ hộp nảy lên khỏi gối. Lần nảy chậm như vậy chỉ nâng hộp lên khoảng \qty{1.5}{mm}.
+
+(d) $\qty{110}{m/s^2} / \const{g} = 11{,}2$, nên đỉnh là $11{,}2g$.
+
+(e) $8g$ là \qty{78.48}{m/s^2}. Ba số đọc 100, 110 và \qty{100}{m/s^2} đều thành \qty{78.48}{m/s^2}. Tổng các số đọc giảm còn \qty{542.44}{m/s^2}, và $\Delta v = (\qty{542.44}{m/s^2} - \qty{98.1}{m/s^2}) \times \qty{0.005}{s} = \qty{2.22}{m/s}$. Giá trị này nhỏ hơn tốc độ va chạm. Hộp dừng lại thì phải nhận ít nhất bằng tốc độ va chạm, nên đỉnh bị cắt lộ ra qua diện tích quá nhỏ.
+:::
+
+::: answer exr:imp-two-cars
+(a) \qty{12000}{N s}; (b) \qty{-12000}{N s}; (c) \qty{-4.8}{m/s}; (d) \qty{120}{kN} lên mỗi xe; $12{,}2g$ với ô tô và $4{,}9g$ với xe tải.
+:::
+
+::: solution exr:imp-two-cars
+(a) Theo @eq:imp-theorem, $J = m \Delta v = \qty{1000}{kg} \times \qty{12}{m/s} = \qty{12000}{N s}$, theo chiều dương.
+
+(b) Theo định luật 3 Newton, hai lực đẩy giữa ô tô và xe tải luôn có cùng độ lớn và ngược chiều. Cả hai lực tác dụng trong cùng \qty{0.10}{s}. Vậy xung lượng lên xe tải là \qty{-12000}{N s}.
+
+(c) $\Delta v = J / m = \qty{-12000}{N s} / \qty{2500}{kg} = \qty{-4.8}{m/s}$.
+
+(d) Mỗi lực trung bình có độ lớn $\qty{12000}{N s} / \qty{0.10}{s} = \qty{120000}{N}$, tức \qty{120}{kN}. Ô tô có gia tốc trung bình $\qty{12}{m/s} / \qty{0.10}{s} = \qty{120}{m/s^2}$, tức $12{,}2g$. Xe tải có $\qty{4.8}{m/s} / \qty{0.10}{s} = \qty{48}{m/s^2}$, tức $4{,}9g$. Người chuyển động cùng xe của mình, nên người trong ô tô có độ thay đổi vận tốc lớn hơn trong cùng thời gian. Họ cần lực lớn hơn cho mỗi kilôgam cơ thể. Các đáp số bỏ qua ma sát của mặt đường trong lúc va chạm.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Sự giãn thời gian và sự co độ dài
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/index.md
-source_hash: "4d431f87"
+source_hash: "a5163e13"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,9 @@ Học xong chương này, bạn có thể:
 - dự đoán có bao nhiêu muon sống sót sau khi rơi qua không khí, khi có và khi không có sự giãn thời gian, rồi so với số đếm của Frisch và Smith;
 - tìm thời gian sống trung bình của muon trong một vòng lưu trữ từ hệ số Lorentz của nó, và nói vòng lưu trữ kiểm chứng được điều gì mà không khí không kiểm chứng được;
 - tìm độ dài của một thanh chuyển động từ độ dài khi nó đứng yên, và nói vì sao độ dài theo phương vuông góc với chuyển động không đổi;
-- mô tả cú rơi của một muon qua không khí trong hệ quy chiếu của Trái Đất và trong hệ quy chiếu của muon, và chứng tỏ rằng hai cách mô tả cho cùng một số đếm.
+- mô tả cú rơi của một muon qua không khí trong hệ quy chiếu của Trái Đất và trong hệ quy chiếu của muon, và chứng tỏ rằng hai cách mô tả cho cùng một số đếm;
+- giải thích vì sao ảnh chụp một khối lập phương bay nhanh cho thấy nó bị xoay đi chứ không bị dẹt lại, và tìm góc xoay;
+- lên kế hoạch đếm muon trên mái và dưới chân một tòa nhà, rồi dựa vào số đếm và sai số của chúng để quyết định chúng có cho thấy sự giãn thời gian hay không.
 
 ## Bạn đã sẵn sàng chưa?
 

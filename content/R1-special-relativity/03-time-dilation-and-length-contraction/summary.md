@@ -13,6 +13,10 @@ title: Summary
 - With the short coach and its slow clocks, the lag of the moving clocks is exactly $Lv/c^2$. Here $L$ is the length of the coach in its own frame.
 - For a muon of $\gamma = 9$ the \qty{1907}{m} of the mountain is \qty{212}{m}, crossed in \qty{0.711}{\micro s} of its own time. For a muon of \qty{10}{GeV} the \qty{15}{km} of air is \qty{158.5}{m}. The frame of the ground and the frame of the muon tell different stories and give the same count.
 - Lengths across the motion do not change. A moving body is flattened along its motion, and the contraction presses no atoms together.
+- A photograph is not a measurement. It is made of the light that reaches the camera at one moment, and light from the far parts left earlier.
+- A cube of side $L_0$ passes far from a camera at $\beta c$. Its near face shows the width $w_\mathrm{near} = L_0/\gamma$, and its rear face $w_\mathrm{rear} = \beta L_0$. That is the picture of a cube at rest turned by $\alpha$, with $\sin\alpha = \beta$: the Terrell rotation of 1959. The outline of a moving sphere stays a circle.
+- Two detectors stacked together count a muon only when both fire. They count in turn on a roof and at the foot of a building \qty{100}{m} tall, and so test dilation. The program `sims/R1/muons` predicts the ratio $R$ of the two rates, foot over roof. It gives 0.989 with dilation and 0.818 without it.
+- Six runs of 30 minutes in each place give $R = N_\mathrm{f}/N_\mathrm{r} = 3099/3050 = 1.016 \pm 0.026$. That is 1.0 error from the prediction with dilation and 7.6 errors from the prediction without it.
 
 ## Symbols
 
@@ -25,3 +29,7 @@ title: Summary
 | $\tau_\mu$ | the mean life of the muon at rest, \qty{2.197}{\micro s} | @sec:tdl-muons-cosmic |
 | $L_0$ | the length of a rod in the frame in which it is at rest | @sec:tdl-length-contraction |
 | $L$ | the length of the rod in a frame in which it moves along its length | @sec:tdl-length-contraction |
+| $w_\mathrm{near}$, $w_\mathrm{rear}$ | the widths of the near face and the rear face of a moving cube in a photograph | @sec:tdl-pictures |
+| $\alpha$ | the angle by which a moving cube seems turned | @sec:tdl-pictures |
+| $N_\mathrm{r}$, $N_\mathrm{f}$ | the numbers of muons counted on the roof and at the foot | @sec:tdl-muon-lab |
+| $R$ | the ratio of the rate at the foot to the rate on the roof | @sec:tdl-muon-lab |

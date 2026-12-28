@@ -168,6 +168,36 @@ entries:
     home: S15
     source: GDPT 2018
     note: the area under it is the impulse
+  - en: closed system
+    vi: hệ kín
+    home: S15
+    source: GDPT 2018
+    note: a system with no net outside force on it, so its total momentum stays the same; M1 says isolated system, hệ cô lập
+  - en: speed of approach
+    vi: tốc độ lại gần
+    home: S15
+    source: university textbooks
+    note: how fast two bodies close the gap before a collision
+  - en: speed of separation
+    vi: tốc độ tách ra
+    home: S15
+    source: university textbooks
+    note: how fast two bodies open the gap after a collision; e is its ratio to the speed of approach
+  - en: explosion
+    vi: vụ nổ
+    home: S15
+    source: GDPT 2018
+    note: the parts of a body at rest fly apart, and their total momentum stays zero
+  - en: glancing collision
+    vi: va chạm xiên
+    home: S15
+    source: university textbooks
+    note: a collision in which the bodies leave along different lines; also va chạm lệch tâm
+  - en: video analysis
+    vi: phân tích video
+    home: S15
+    source: school practice
+    note: reading positions frame by frame from a video, as with the program Tracker
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -3632,6 +3662,20 @@ entries:
     vi: thời gian sống trung bình của hạt chuyển động
     home: R1
     source: university textbooks
+  - en: Lorentz transformation
+    vi: phép biến đổi Lorentz
+    home: R1
+    source: university textbooks
+  - en: boost
+    vi: phép chuyển hệ
+    home: R1
+    source: university textbooks
+    note: a Lorentz transformation between two frames in relative motion without rotation
+  - en: Terrell rotation
+    vi: phép xoay Terrell
+    home: R1
+    source: university textbooks
+    note: the turned look of a fast body in a photograph, Terrell and Penrose 1959; Vietnamese texts keep the name of Terrell
   - en: postulates of special relativity
     vi: tiên đề Einstein
     home: R1
@@ -6258,6 +6302,16 @@ entries:
     home: Q2
     source: university textbooks
     note: whether a state keeps or changes its sign in the mirror x to minus x
+  - en: tunnel splitting
+    vi: độ tách đường hầm
+    home: Q2
+    source: university textbooks
+    note: the difference of the two energies that one level of a well becomes when two equal wells stand side by side
+  - en: quantum well
+    vi: giếng lượng tử
+    home: Q2
+    source: university textbooks
+    note: a crystal layer so thin that the electrons in it have separate energies across the layer
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
@@ -6312,3 +6366,41 @@ entries:
     vi: điốt quang
     home: E2
     source: university textbooks
+  # E2, chapter 2
+  - en: frequency response
+    vi: đáp ứng tần số
+    home: E2
+    source: university textbooks
+    note: the ratio H(ω) of the output phasor to the input phasor of a network, at each frequency
+  - en: corner frequency
+    vi: tần số gãy
+    home: E2
+    source: university textbooks
+    note: the corner of a first-order filter, 1/(2πRC), where the gain is 1/√2; the Bode sketch breaks there, as in the textbooks of control; many books of electronics say tần số cắt, which this handbook keeps for the cut-off frequency of M2
+  - en: high-pass filter
+    vi: bộ lọc thông cao
+    home: E2
+    source: university textbooks
+  - en: band-pass filter
+    vi: bộ lọc thông dải
+    home: E2
+    source: university textbooks
+  - en: gain in decibels
+    vi: hệ số khuếch đại tính theo đêxiben
+    home: E2
+    source: translation of the English term
+    note: 20 log10 |H|; for short, độ lợi theo dB is heard in workshops, but the text keeps hệ số khuếch đại
+  - en: Bode plot
+    vi: đồ thị Bode
+    home: E2
+    source: university textbooks
+  - en: decade
+    vi: đêcac
+    home: E2
+    source: university textbooks
+    note: a factor of ten in frequency, on a log axis
+  - en: octave
+    vi: quãng tám
+    home: E2
+    source: translation of the English term
+    note: a factor of two in frequency, the name it has in music

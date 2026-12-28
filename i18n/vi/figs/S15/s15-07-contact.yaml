@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-07-contact.py in Vietnamese.
+'(a)~the pushes': '(a)~các lực đẩy'
+'(b)~force against time': '(b)~lực theo thời gian'
+'$F_{12}$': '$F_{12}$'
+'$F_{21}$': '$F_{21}$'
+'system': 'hệ'
+'positive': 'chiều dương'
+'$t$': '$t$'
+'$F$': '$F$'
+'$\Delta t$': '$\Delta t$'
+'Two panels. (a) Two carts touch on a level track, inside a dashed box marked system. From the face where they touch, an arrow points to the right into the right cart, marked F 1 2, and an arrow of the same length points to the left into the left cart, marked F 2 1. Each arrow has one small stroke across it. A thin arrow above, marked positive, points to the right. (b) A graph of F against t. The curve F 1 2 is a smooth hump above the t axis, and the curve F 2 1 is the same hump turned upside down below it. Both humps are shaded and start and end at the same times, and a mark above them is labelled delta t.': 'Hai hình. (a) Hai xe lăn chạm nhau trên một đường ray nằm ngang, bên trong một khung nét đứt ghi hệ. Từ mặt tiếp xúc của hai xe, một mũi tên hướng sang phải vào xe bên phải, ghi F 1 2, và một mũi tên dài bằng nó hướng sang trái vào xe bên trái, ghi F 2 1. Mỗi mũi tên có một vạch nhỏ cắt ngang. Một mũi tên mảnh phía trên, ghi chiều dương, hướng sang phải. (b) Đồ thị của F theo t. Đường F 1 2 là một bướu trơn phía trên trục t, và đường F 2 1 là chính bướu đó lộn ngược phía dưới trục. Cả hai bướu được tô màu, bắt đầu và kết thúc cùng lúc, và một vạch đo phía trên chúng ghi delta t.'

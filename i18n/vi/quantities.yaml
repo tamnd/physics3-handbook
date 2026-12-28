@@ -558,6 +558,20 @@ difference of two wavelengths: hiệu hai bước sóng
 difference of two frequencies: hiệu hai tần số
 frequency of the light: tần số của ánh sáng
 ratio cB/E of the fields at a plane in a stack: tỉ số cB/E của các trường tại một mặt trong chồng lớp
+distance between the mirrors of a cavity: khoảng cách giữa hai gương của hốc cộng hưởng
+frequency of a mode of a cavity: tần số của một mode của hốc cộng hưởng
+reflectance of the first mirror of a cavity: độ phản xạ của gương thứ nhất của hốc cộng hưởng
+reflectance of the second mirror of a cavity: độ phản xạ của gương thứ hai của hốc cộng hưởng
+energy stored in a cavity: năng lượng lưu trong hốc cộng hưởng
+energy stored in a cavity at the start: năng lượng lưu trong hốc cộng hưởng lúc đầu
+storage time of a cavity: thời gian lưu của hốc cộng hưởng
+storage time of an empty cavity: thời gian lưu của hốc cộng hưởng rỗng
+field reflection of the input mirror: hệ số phản xạ trường của gương vào
+field reflection of a mirror: hệ số phản xạ trường của gương
+number of round trips: số vòng đi về
+distance from the image of the focus to the card: khoảng cách từ ảnh của tiêu điểm đến tấm bìa
+step of the squared radius from one ring to the next: bước tăng của bình phương bán kính từ vân này sang vân kế tiếp
+part of the light absorbed on each metre of path: phần ánh sáng bị hấp thụ trên mỗi mét đường đi
 
 # A1 Astronomy
 
@@ -1306,6 +1320,11 @@ resistance of a Norton equivalent: điện trở của mạch tương đương N
 output resistance of a stage: điện trở ra của một tầng
 input resistance of a meter or a stage: điện trở vào của một đồng hồ hay một tầng
 reading of a voltmeter: số chỉ của một vôn kế
+frequency response of a network: đáp ứng tần số của một mạng
+corner angular frequency of a first-order filter: tần số góc gãy của một bộ lọc bậc một
+corner frequency of a first-order filter: tần số gãy của một bộ lọc bậc một
+gain in decibels: hệ số khuếch đại tính theo đêxiben
+frequency over the resonance frequency: tỉ số giữa tần số và tần số cộng hưởng
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 
@@ -1330,3 +1349,12 @@ probability to find a bound particle outside its well: xác suất tìm thấy h
 binding energy of a particle in a well: năng lượng liên kết của hạt trong giếng
 largest speed of the mean position: tốc độ lớn nhất của vị trí trung bình
 state number n of a well: trạng thái thứ n của giếng
+
+# Q2 chapter 2, The time-independent Schrödinger equation
+step of a grid: bước của lưới
+energy unit of a grid: đơn vị năng lượng của lưới
+tunnel splitting of a pair of levels: độ tách đường hầm của một cặp mức
+width of a barrier between two wells: bề rộng của rào giữa hai giếng
+energy of the even state of a pair: năng lượng của trạng thái chẵn trong cặp
+energy of the odd state of a pair: năng lượng của trạng thái lẻ trong cặp
+time for the way over to the other well: thời gian để sang giếng bên kia

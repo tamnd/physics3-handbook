@@ -29,6 +29,18 @@ title: Solutions
 3. The foam of the liner takes the energy by crushing, and crushed foam does not spring back. A liner that has crushed in one place has less left to crush there in the next fall. The damage is under the shell and cannot be seen.
 :::
 
+::: answer chk:saf-falls
+1. By $v = \sqrt{2gh}$, $v = \sqrt{2 \times \const{g_n} \times \qty{2.0}{m}} = \qty{6.26}{m/s}$, which is $\qty{22.5}{km/h}$.
+2. By @eq:saf-landing, $\bar F/mg = 1 + h/s = 1 + \qty{1.5}{m}/\qty{0.15}{m} = 11$. The legs push with 11 times the weight of the cat.
+3. With stiff legs, $\bar F/mg = 1 + 0.5/0.10 = 6$. With bent knees the same force needs $1 + h/0.40 = 6$, so $h = 5 \times \qty{0.40}{m} = \qty{2.0}{m}$.
+:::
+
+::: answer chk:saf-risk
+1. At $\qty{40}{km/h}$, $z = -7.850 + 0.1095 \times 40 = -3.470$, and $P = 1/(1 + e^{3.470}) = 1/(1 + 32.1) = 0.030$, a risk of $3.0\,\%$.
+2. The deaths change by $(81/90)^{4.6} = 0.9^{4.6} = 0.62$, so they fall by $38\,\%$.
+3. Such a study holds a far larger share of deaths than the roads do, because it picks the crashes by their outcome. A third of the sample of Richards died, but only $2.4\,\%$ of the pedestrians hurt on the roads. Without weights, the fit takes this share as the risk at every speed, and gives odds of death about 21 times too large.
+:::
+
 ## Problems
 
 ::: answer exr:saf-wet-town
@@ -130,7 +142,7 @@ Take the direction in which the large car moves as positive. Then the small car 
 
 (b) The small car goes from $\qty{13.89}{m/s}$ one way to $\qty{4.63}{m/s}$ the other way, a change of $\qty{18.52}{m/s}$, or $\qty{66.7}{km/h}$. The large car goes from $\qty{13.89}{m/s}$ to $\qty{4.63}{m/s}$ in the same direction, a change of $\qty{9.26}{m/s}$, or $\qty{33.3}{km/h}$. The small car is hit as if it had driven into a wall at $\qty{67}{km/h}$.
 
-(c) Before the crash the kinetic energy is $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.2}{kJ}$. After it, it is $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. The crash takes $\qty{309}{kJ}$, which is $89\,\%$ of the energy, into bent steel, heat and sound.
+(c) Before the crash the kinetic energy is $\tfrac12 \times \qty{3600}{kg} \times (\qty{13.89}{m/s})^2 = \qty{347.3}{kJ}$. After it, it is $\tfrac12 \times \qty{3600}{kg} \times (\qty{4.63}{m/s})^2 = \qty{38.6}{kJ}$. The crash takes $\qty{309}{kJ}$, which is $89\,\%$ of the energy, into bent steel, heat and sound.
 
 (d) The mean deceleration is the change of speed divided by the time. With the same time, the occupants of the small car have twice the mean deceleration of those in the large car. The forces of the two cars on each other are equal and opposite, but the same force gives the lighter car twice the change of speed. The large car is safer to be in, and more dangerous to meet.
 :::
@@ -184,7 +196,7 @@ The work done on the liner is the area under the curve of the force against the 
 :::
 
 ::: solution exr:saf-hic-plateau
-(a) Inside the pulse the mean acceleration over any window is 60. Then @eq:saf-hic gives $(t_2 - t_1) \times 60^{2.5}$, which grows with the length of the window. The longest allowed window is $\qty{15}{ms}$, and it fits inside the pulse of $\qty{20}{ms}$. A window that reaches past the end of the pulse has a smaller mean. So HIC15 $= 0.015 \times 60^{2.5}$. Since $60^{2.5} = 60^2 \times \sqrt{60} = 3600 \times 7.746 = 27885$, HIC15 is 418.
+(a) Inside the pulse the mean acceleration over any window is 60. Then @eq:saf-hic gives $(t_2 - t_1) \times 60^{2.5}$, which grows with the length of the window. The longest allowed window is $\qty{15}{ms}$, and it fits inside the pulse of $\qty{20}{ms}$. A window that reaches past the end of the pulse has a smaller mean. So HIC15 $= 0.015 \times 60^{2.5}$. Since $60^{2.5} = 60^2 \times \sqrt{60} = 3600 \times 7.746 = 27886$, HIC15 is 418.
 
 (b) The change of speed is $60 \times \const{g_n} \times \qty{0.020}{s} = \qty{11.8}{m/s}$.
 
@@ -209,4 +221,86 @@ For a given head, the HIC grows as $k^{0.75} v^{2.5}$.
 (c) The factor is $1.1^{2.5} = 1.27$. A head that hits $10\,\%$ faster gets a HIC $27\,\%$ higher.
 
 (d) Let the stiffness change by a factor $f$. The HIC stays the same if $f^{0.75} \times 1.1^{2.5} = 1$, so $f = 1.1^{-2.5/0.75} = 1.1^{-3.33} = 0.73$. The crush $v\sqrt{m/k}$ then grows by $1.1/\sqrt{0.73} = 1.1 \times 1.17 = 1.29$. A softer liner keeps the head safe at the higher speed only if it is $29\,\%$ thicker.
+:::
+
+::: answer exr:saf-stunt
+(a) $\qty{15.3}{m/s}$. (b) 6.0 times the weight, $\qty{4.1}{kN}$. (c) 41 times the weight.
+:::
+
+::: solution exr:saf-stunt
+(a) By $v = \sqrt{2gh}$, $v = \sqrt{2 \times \const{g_n} \times \qty{12}{m}} = \qty{15.3}{m/s}$.
+
+(b) By @eq:saf-landing, $\bar F/mg = 1 + h/s = 1 + \qty{12}{m}/\qty{2.4}{m} = 6.0$. The weight is $\qty{70}{kg} \times \const{g_n} = \qty{686}{N}$, so the mean force is $6.0 \times \qty{686}{N} = \qty{4.1}{kN}$.
+
+(c) On the mattress, $\bar F/mg = 1 + \qty{12}{m}/\qty{0.30}{m} = 41$. The bag is thick because the force falls as the stop grows longer.
+:::
+
+::: answer exr:saf-parachute
+(a) $\qty{1.27}{m}$. (b) About 17 times the weight with stiff legs, and 4.2 times with bent knees. (c) The roll spreads the stop over a longer path and over a larger part of the body.
+:::
+
+::: solution exr:saf-parachute
+(a) From $v = \sqrt{2gh}$, $h = v^2/(2g) = (\qty{5.0}{m/s})^2/(2 \times \const{g_n}) = \qty{1.27}{m}$.
+
+(b) By @eq:saf-landing with this height, $\bar F/mg = 1 + 1.27/0.08 = 16.9$ with stiff legs, about 17. With bent knees, $\bar F/mg = 1 + 1.27/0.40 = 4.2$.
+
+(c) The energy to take is fixed by the speed and the mass. The force is this energy divided by the distance over which the body stops. In the roll, the centre of mass keeps moving after the feet stop, and the body goes on down and sideways. The path of the stop grows longer, so the mean force falls. The roll also spreads the blow over the calf, the thigh, the hip and the back, so no single part takes all of it.
+:::
+
+::: hint exr:saf-egg-pads
+For (a), solve @eq:saf-landing for the height, with the full crush as $s$. For (c), look at how the force of a spring changes as it is pressed.
+:::
+
+::: answer exr:saf-egg-pads
+(a) $\qty{0.33}{m}$, between the drop of $\qty{0.25}{m}$ that the egg survived and the drop of $\qty{0.50}{m}$ that broke it. (b) $\qty{0.608}{J}$ against $\qty{0.724}{J}$. (c) The force of the cushion peaks at about twice its mean, near $\qty{24}{N}$.
+:::
+
+::: solution exr:saf-egg-pads
+(a) From @eq:saf-landing, $h = s(\bar F/mg - 1)$. With the full crush, $h = \qty{0.012}{m} \times (16.9/0.588 - 1) = \qty{0.012}{m} \times 27.7 = \qty{0.33}{m}$. The table agrees: the egg survived $\qty{0.25}{m}$ and broke at $\qty{0.50}{m}$.
+
+(b) The egg falls the height and then the crush, so gravity does the work $mg(h + s) = \qty{0.588}{N} \times \qty{1.034}{m} = \qty{0.608}{J}$. The pad can take $\qty{18.1}{N} \times \qty{0.040}{m} = \qty{0.724}{J}$ before it is crushed fully. About a sixth of its room was left over.
+
+(c) The tubes fold at a near constant force, so their peak is close to their mean, $\qty{18.1}{N}$. The cushion pushes back like a spring: its force starts at zero and grows with the crush. For a spring the peak is twice the mean, so at $\qty{1.50}{m}$ the cushion pushed with about $2 \times \qty{11.8}{N} = \qty{24}{N}$ at the end of the stop. A shell breaks at the peak force, not at the mean.
+:::
+
+::: answer exr:saf-risk-odds
+(a) $0.35\,\%$, $22\,\%$ and $45\,\%$. (b) 0.278 and 0.831, ratio 2.99. (c) $\qty{52}{km/h}$.
+:::
+
+::: solution exr:saf-risk-odds
+(a) At $\qty{20}{km/h}$, $z = -7.850 + 2.190 = -5.660$ and $P = 1/(1 + e^{5.660}) = 1/(1 + 287) = 0.0035$. At $\qty{60}{km/h}$, $z = -1.280$ and $P = 1/(1 + 3.60) = 0.22$. At $\qty{70}{km/h}$, $z = -0.185$ and $P = 1/(1 + 1.20) = 0.45$.
+
+(b) From @eq:saf-risk, $1 - P = e^{-z}/(1 + e^{-z})$, so the odds are $P/(1 - P) = e^{z}$. At $\qty{60}{km/h}$ they are $e^{-1.280} = 0.278$, and at $\qty{70}{km/h}$ they are $e^{-0.185} = 0.831$. The ratio is $0.831/0.278 = 2.99 = e^{0.1095 \times 10} = e^{1.095}$.
+
+(c) A risk of $10\,\%$ has odds $0.1/0.9$, so $z = \ln(0.1/0.9) = -2.197$. Then $0.1095\,v/(\qty{1}{km/h}) = 7.850 - 2.197 = 5.653$, and $v = \qty{52}{km/h}$.
+:::
+
+::: answer exr:saf-motorway
+(a) About 75 deaths each year. (b) From 71 to 79. (c) 2.4, with a range of confidence so wide that it says almost nothing.
+:::
+
+::: solution exr:saf-motorway
+(a) The ratio of the speeds is $120/110 = 1.091$. By @eq:saf-power the deaths change by $1.091^{4.6} = 1.49$, so $50 \times 1.49 = 75$ people die each year.
+
+(b) With $k = 4.0$ the factor is $1.091^{4.0} = 1.42$, and with $k = 5.2$ it is $1.091^{5.2} = 1.57$. The deaths lie between 71 and 79 a year.
+
+(c) The ratio is $(40/30)^{3.0} = 2.4$. On urban roads the range of $k$ runs from $-0.5$ to $6.5$. The ends of that range give $(40/30)^{-0.5} = 0.87$ and $(40/30)^{6.5} = 6.5$. The data allow fewer deaths as well as six times as many, so the power model fixes almost nothing here. On a slow street the risk curve of the pedestrian says more.
+:::
+
+::: hint exr:saf-weights
+Multiply the deaths and the survivors each by its weight. Each person in the sample then stands for that many people on the roads.
+:::
+
+::: answer exr:saf-weights
+(a) $30\,\%$. (b) $2.0\,\%$. (c) The odds fall from 0.429 to 0.0207, by a factor of 20.7. (d) It lowers the risk.
+:::
+
+::: solution exr:saf-weights
+(a) In the sample, 12 of 40 died, a risk of $12/40 = 30\,\%$.
+
+(b) The 12 deaths stand for $12 \times 5.26 = 63.1$ deaths on the roads, and the 28 survivors stand for $28 \times 109 = 3052$ survivors. The risk is $63.1/(63.1 + 3052) = 2.0\,\%$.
+
+(c) In the sample the odds are $12/28 = 0.429$. Weighted, they are $63.1/3052 = 0.0207$. The ratio is $0.429/0.0207 = 20.7$, which is $109/5.26$, about 21.
+
+(d) The weights come from the national numbers. If some survivors are missing from those numbers, the true weight of each survivor is larger than 109. A larger weight for the survivors gives a smaller risk, so the weighted risk of (b) is a little too high.
 :::

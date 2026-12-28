@@ -1,7 +1,7 @@
 ---
 title: Muon từ bầu trời
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/02-tdl-muons-cosmic.md
-source_hash: "8104f074"
+source_hash: "8d98eaad"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Hai ông phân loại các muon theo quãng chạy của chúng trong chì, đ�
 
 ## Frisch và Smith trên núi Washington
 
-Năm 1963, David Frisch và James Smith ở MIT làm phép thử này rõ ràng tới mức họ quay thành phim cho sinh viên xem [@frisch1963]. Họ mang một máy dò lên đỉnh núi Washington ở New Hampshire, rồi xuống bờ biển ở Cambridge, Massachusetts. Độ chênh cao giữa hai nơi là \qty{1907}{m}.
+Năm 1963, David Frisch và James Smith ở MIT làm phép thử này rõ ràng tới mức họ quay thành phim cho sinh viên xem [@frisch1963]. Họ mang một máy dò (@fig:tdl-fs-setup) lên đỉnh núi Washington ở New Hampshire, rồi xuống bờ biển ở Cambridge, Massachusetts. Độ chênh cao giữa hai nơi là \qty{1907}{m}.
 
 ::: figure fig:tdl-fs-setup {fig=r1-03-fs-setup width=1}
 Máy dò của Frisch và Smith [@frisch1963]. (a) Một khối nhựa nhấp nháy nằm dưới một lớp sắt. Một muon đi qua lớp sắt mà chỉ còn ít năng lượng sẽ dừng lại trong khối nhựa và tạo ra một chớp sáng. Khi nó phân rã, electron tạo ra chớp sáng thứ hai. (b) Khoảng thời gian giữa hai chớp sáng, trên một dao động ký. Chỉ những sự kiện có đủ cả hai chớp sáng, cách nhau vài micrô giây, mới được tính là muon. Trên đỉnh núi lớp sắt dày \qty{2.5}{ft}, còn ở mực nước biển là \qty{1.5}{ft}.
@@ -84,7 +84,7 @@ Phần muon còn lại sau khi rơi từ độ cao \qty{1907}{m}, theo độ cao
 
 ## Một dải năng lượng rộng
 
-Bằng lớp sắt và khối nhựa, Frisch và Smith chọn ra một dải tốc độ hẹp. Các muon thật tới với năng lượng trải rộng, từ dưới \qty{1}{GeV} tới hơn hẳn \qty{100}{GeV}. Một máy dò không có lớp sắt đếm tất cả chúng. Các muon chậm phân rã sớm, còn các muon nhanh sống sót qua cú rơi dài nhiều kilômét. Vì thế số đếm của một ống đếm đơn giản trên núi và một ống đếm dưới chân núi chênh nhau ít hơn nhiều so với 13 lần. Chúng cũng chênh nhau vì không khí chặn lại những muon chậm nhất. Muốn dự đoán tỉ số của chúng, hãy cộng @eq:tdl-decay-moving trên cả phổ năng lượng, có tính đến sự mất năng lượng trong không khí. Bài thực hành của chương này làm việc đó, với một máy dò đặt ở hai tầng của một tòa nhà.
+Bằng lớp sắt và khối nhựa, Frisch và Smith chọn ra một dải tốc độ hẹp. Các muon thật tới với năng lượng trải rộng, từ dưới \qty{1}{GeV} tới hơn hẳn \qty{100}{GeV}. Một máy dò không có lớp sắt đếm tất cả chúng. Các muon chậm phân rã sớm, còn các muon nhanh sống sót qua cú rơi dài nhiều kilômét. Vì thế số đếm của một ống đếm đơn giản trên núi và một ống đếm dưới chân núi chênh nhau ít hơn nhiều so với 13 lần. Chúng cũng chênh nhau vì không khí chặn lại những muon chậm nhất. Muốn dự đoán tỉ số của chúng, hãy cộng @eq:tdl-decay-moving trên cả phổ năng lượng, có tính đến sự mất năng lượng trong không khí. Bài thực hành của chương này làm việc đó, với một máy dò đặt trên mái một tòa nhà cao và trên bãi đất trống dưới chân tòa nhà (@sec:tdl-muon-lab).
 
 ::: check chk:tdl-muons
 1. Sau \qty{4.4}{\micro s}, phần muon đứng yên còn lại là bao nhiêu?

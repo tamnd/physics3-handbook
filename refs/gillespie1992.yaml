@@ -1,0 +1,11 @@
+key: gillespie1992
+type: book
+authors: [Thomas D. Gillespie]
+title: Fundamentals of Vehicle Dynamics
+publisher: Society of Automotive Engineers
+address: Warrendale, PA
+year: 1992
+isbn: 978-1-56091-199-9
+doi: 10.4271/R-114
+open: false
+note: A text on the mechanics of road vehicles, with chapters on acceleration, braking, ride and handling. Its chapter on ride treats the body on its springs as an oscillator near 1 Hz. F4 Chapter 11 cites it for the car corner.
