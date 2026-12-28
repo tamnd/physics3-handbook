@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="86.29pt" viewBox="0 0 377.37 86.29">
 <!-- figure f4-11-reciprocity from figs/F4/f4-11-reciprocity.py, function reciprocity; fig:grn-reciprocity -->
-<metadata id="m3-figure">{"name": "f4-11-reciprocity", "source": "figs/F4/f4-11-reciprocity.py", "function": "reciprocity", "labels": ["fig:grn-reciprocity"], "sha256": "3295bdbf95f6dfa02c77023966c482f47bd1a1b66c48e7ee337225de2848a6b2", "sidecar": "44693a77a9bc001f729012ba4c928141625471368909c58da9e061545b45080e", "alt": "(a) A cord between two posts with a bag of 50 grams at the point A, a quarter of the way along: it is 18.4 millimetres down at A and 12.3 millimetres down at the middle B, marked by a dot. (b) The same bag at B: the cord is 24.5 millimetres down at B and 12.3 millimetres down at A, marked by a dot, the same as before."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-reciprocity", "source": "figs/F4/f4-11-reciprocity.py", "function": "reciprocity", "labels": ["fig:grn-reciprocity"], "sha256": "1b1af32c6318b2a62f5582c3f24ccbe81e8d17935773b6e395e1d571bf5238c6", "sidecar": "44693a77a9bc001f729012ba4c928141625471368909c58da9e061545b45080e", "alt": "(a) A cord between two posts with a bag of 50 grams at the point A, a quarter of the way along: it is 18.4 millimetres down at A and 12.3 millimetres down at the middle B, marked by a dot. (b) The same bag at B: the cord is 24.5 millimetres down at B and 12.3 millimetres down at A, marked by a dot, the same as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

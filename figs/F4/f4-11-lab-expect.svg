@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.69pt" height="132.68pt" viewBox="0 0 377.69 132.68">
-<!-- figure f4-11-lab-expect from figs/F4/f4-11-lab-expect.py, function lab_expect; no label -->
-<metadata id="m3-figure">{"name": "f4-11-lab-expect", "source": "figs/F4/f4-11-lab-expect.py", "function": "lab_expect", "labels": [], "sha256": "0ed887aabfa4d699c285b2d75cc8ec692532f33c6b9fbe2cd7786fa14e5beefc", "alt": "(a) The dip under one bag of 50 grams against the place of the bag along a cord 1.2 metres long: a parabola, zero at the posts and deepest at the middle, with dots at 18.4 millimetres for a quarter and three quarters and 24.5 millimetres for the middle. (b) The cord under two bags at 30 and 80 centimetres, drawn downward: three straight pieces, 26.6 millimetres down at the first bag, 28.6 at the middle and 30.0 at the second bag."}</metadata>
+<!-- figure f4-11-lab-expect from figs/F4/f4-11-lab-expect.py, function lab_expect; fig:grn-lab-expect -->
+<metadata id="m3-figure">{"name": "f4-11-lab-expect", "source": "figs/F4/f4-11-lab-expect.py", "function": "lab_expect", "labels": ["fig:grn-lab-expect"], "sha256": "0ed887aabfa4d699c285b2d75cc8ec692532f33c6b9fbe2cd7786fa14e5beefc", "alt": "(a) The dip under one bag of 50 grams against the place of the bag along a cord 1.2 metres long: a parabola, zero at the posts and deepest at the middle, with dots at 18.4 millimetres for a quarter and three quarters and 24.5 millimetres for the middle. (b) The cord under two bags at 30 and 80 centimetres, drawn downward: three straight pieces, 26.6 millimetres down at the first bag, 28.6 at the middle and 30.0 at the second bag."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

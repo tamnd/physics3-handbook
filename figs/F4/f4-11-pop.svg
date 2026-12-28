@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.08pt" height="132.68pt" viewBox="0 0 372.08 132.68">
-<!-- figure f4-11-pop from figs/F4/f4-11-pop.py, function pop; no label -->
-<metadata id="m3-figure">{"name": "f4-11-pop", "source": "figs/F4/f4-11-pop.py", "function": "pop", "labels": [], "sha256": "f62005d5ef4312c1381ca3940ef6241c41695470a01545a0fdbb63e5d7f8de3e", "alt": "(a) The plane of the distance from the pop, up to 6 metres, and the time, up to 18 milliseconds: the sound lies on a straight line from the origin, and meets the phones at 2 and 5 metres at 5.83 and 14.58 milliseconds, two dots. (b) The pressure at the two phones against the time: a short spike of height 1 at 5.83 milliseconds, and the same spike, 0.40 as high, 8.75 milliseconds later."}</metadata>
+<!-- figure f4-11-pop from figs/F4/f4-11-pop.py, function pop; fig:grn-pop -->
+<metadata id="m3-figure">{"name": "f4-11-pop", "source": "figs/F4/f4-11-pop.py", "function": "pop", "labels": ["fig:grn-pop"], "sha256": "f62005d5ef4312c1381ca3940ef6241c41695470a01545a0fdbb63e5d7f8de3e", "alt": "(a) The plane of the distance from the pop, up to 6 metres, and the time, up to 18 milliseconds: the sound lies on a straight line from the origin, and meets the phones at 2 and 5 metres at 5.83 and 14.58 milliseconds, two dots. (b) The pressure at the two phones against the time: a short spike of height 1 at 5.83 milliseconds, and the same spike, 0.40 as high, 8.75 milliseconds later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

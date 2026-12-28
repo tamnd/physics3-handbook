@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365pt" height="132.41pt" viewBox="0 0 365 132.41">
-<!-- figure f4-11-iron from figs/F4/f4-11-iron.py, function iron; no label -->
-<metadata id="m3-figure">{"name": "f4-11-iron", "source": "figs/F4/f4-11-iron.py", "function": "iron", "labels": [], "sha256": "b2d307fb90f0aad532432f422b802fd5827dfeaa4a2afdc52fc7e9781bf44db2", "sidecar": "c2aeaadba6be9faeba1791eda1b45397327f462f5cffd4b590f7bb9576301567", "alt": "(a) The rise of temperature along a copper rod, from 8 centimetres on one side of the touch to 8 on the other, after 1, 4 and 16 seconds: three bells centred on the touch, each lower and wider than the one before, 6.04, 3.02 and 1.51 kelvin high. (b) The rise at two sensors against the time, up to 40 seconds: the one at 3 centimetres rises fast to 1.86 kelvin at 3.87 seconds and falls slowly; the one at 6 centimetres rises late and slowly to 0.93 kelvin at 15.5 seconds."}</metadata>
+<!-- figure f4-11-iron from figs/F4/f4-11-iron.py, function iron; fig:grn-iron -->
+<metadata id="m3-figure">{"name": "f4-11-iron", "source": "figs/F4/f4-11-iron.py", "function": "iron", "labels": ["fig:grn-iron"], "sha256": "b2d307fb90f0aad532432f422b802fd5827dfeaa4a2afdc52fc7e9781bf44db2", "sidecar": "ebcf47ca4d433f5b404ea07a22ba1c7a62526092f740d8f2ea5a901588554827", "alt": "(a) The rise of temperature along a copper rod, from 8 centimetres on one side of the touch to 8 on the other, after 1, 4 and 16 seconds: three bells centred on the touch, each lower and wider than the one before, 6.04, 3.02 and 1.51 kelvin high. (b) The rise at two sensors against the time, up to 40 seconds: the one at 3 centimetres rises fast to 1.86 kelvin at 3.87 seconds and falls slowly; the one at 6 centimetres rises late and slowly to 0.93 kelvin at 15.5 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
