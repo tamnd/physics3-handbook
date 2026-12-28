@@ -15,7 +15,7 @@ $$ r_\perp = r\sin\theta . $$ {#eq:trq-lever-arm}
 Thay biểu thức này vào @eq:trq-torque, ta được mômen lực
 $$ \tau = rF\sin\theta . $$ {#eq:trq-angle}
 
-Tích này còn có cách hiểu thứ hai, @fig:trq-angle (b). Hãy tách lực thành hai thành phần: một dọc theo đường thẳng nối từ trục quay, một vuông góc với đường đó. Thành phần dọc theo đường đó, $F\cos\theta$, hướng vào trục quay hoặc ra xa trục quay. Giá của nó đi qua trục quay, nên mômen của nó bằng không. Thành phần vuông góc là $F\sin\theta$, và cánh tay đòn của nó là $r$. Mômen của thành phần này, $r \times F\sin\theta$, chính là toàn bộ mômen lực. Hãy dùng cách hiểu nào hợp với hình vẽ. Cánh tay đòn dễ dùng hơn với lực có giá dễ vẽ, chẳng hạn trọng lượng hướng thẳng xuống. Thành phần vuông góc dễ dùng hơn với lực cho theo một góc so với thanh hay cán.
+Tích này còn có cách hiểu thứ hai, @fig:trq-angle (b). Hãy tách lực thành hai thành phần, dọc theo và vuông góc với đường thẳng nối từ trục quay. Thành phần dọc theo đường đó, $F\cos\theta$, hướng vào trục quay hoặc ra xa trục quay. Giá của nó đi qua trục quay, nên mômen của nó bằng không. Thành phần vuông góc là $F\sin\theta$, và cánh tay đòn của nó là $r$. Mômen của thành phần này, $r \times F\sin\theta$, chính là toàn bộ mômen lực. Hãy dùng cách hiểu nào hợp với hình vẽ. Cánh tay đòn dễ dùng hơn với lực có giá dễ vẽ, chẳng hạn trọng lượng hướng thẳng xuống. Thành phần vuông góc dễ dùng hơn với lực cho theo một góc so với thanh hay cán.
 
 Góc quyết định độ lớn. Ở \qty{90}{°}, $\sin\theta = 1$ và mômen lực lớn nhất, bằng $rF$. Ở \qty{0}{°} hay \qty{180}{°}, lực hướng dọc theo đường thẳng qua trục quay, $\sin\theta = 0$, và mômen lực bằng không.
 
@@ -56,7 +56,7 @@ Mômen lực tổng tác dụng lên vật làm vật quay nhanh hơn, như Chư
 ::: check chk:trq-angle
 1. Lực \qty{50}{N} tác dụng cách trục quay \qty{0.40}{m}, hợp góc \qty{30}{°} với đường thẳng nối từ trục quay. Tìm mômen lực.
 2. Tìm cánh tay đòn của lực ở câu 1.
-3. Cho biết góc mà tại đó lực đẩy cho mômen lực lớn nhất, và các góc mà tại đó lực không có mômen.
+3. Cho biết góc làm lực đẩy có mômen lực lớn nhất, và các góc làm lực không có mômen.
 4. Hai lực đẩy cùng độ lớn tác dụng tại cùng một điểm. Một lực hợp góc \qty{30}{°}, lực kia hợp góc \qty{150}{°} với đường thẳng nối từ trục quay. So sánh mômen của hai lực.
 5. Bạn kéo tay nắm cửa cách bản lề \qty{0.75}{m} với lực \qty{20}{N}, hợp với cánh cửa góc \qty{60}{°}. Tìm mômen lực đối với bản lề.
 :::

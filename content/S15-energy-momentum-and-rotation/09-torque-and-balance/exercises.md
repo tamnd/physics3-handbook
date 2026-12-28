@@ -27,7 +27,7 @@ The metre stick of @exr:trq-metre-stick on its knife edge, seen from the front. 
 :::
 
 ::: exercise exr:trq-tools (Three tools and a wheelbarrow) {level=1 kind=context}
-(a) Name the kind of lever in each tool, and say where its pivot, its load and its effort are: a bottle opener that lifts a cap, a claw hammer that pulls out a nail, and a pair of kitchen tongs. (b) A wheelbarrow and its load weigh \qty{700}{N}, and their centre of gravity lies \qty{0.45}{m} behind the axle of the wheel. A gardener lifts the handles straight up, \qty{1.35}{m} behind the axle, until the legs just leave the ground. The body is the wheelbarrow, seen from the side with the wheel on your left, and the axis is at the axle. Find the lift of the gardener and the push of the ground on the wheel. (c) Find how far the handles rise when the load rises \qty{1}{cm}.
+(a) Name the kind of lever in each tool, and say where its pivot, its load and its effort are: a bottle opener that lifts a cap, a claw hammer that pulls out a nail, and a pair of kitchen tongs. (b) A wheelbarrow and its load weigh \qty{700}{N}, and their centre of gravity lies \qty{0.45}{m} behind the axle of the wheel. A gardener lifts the handles straight up, \qty{1.35}{m} behind the axle, until the legs leave the ground. The body is the wheelbarrow, seen from the side with the wheel on your left, and the axis is at the axle. Find the lift of the gardener and the push of the ground on the wheel. (c) Find how far the handles rise when the load rises \qty{1}{cm}.
 :::
 
 ## Beams and arms
