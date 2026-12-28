@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.02pt" height="109.06pt" viewBox="0 0 369.02 109.06">
 <!-- figure e2-03-junction from figs/E2/e2-03-junction.py, function junction; fig:dio-junction -->
-<metadata id="m3-figure">{"name": "e2-03-junction", "source": "figs/E2/e2-03-junction.py", "function": "junction", "labels": ["fig:dio-junction"], "sha256": "1d240ff4c3bef15ccfd7bc4ac004af9669a66f2452828b88f336636285f39314", "alt": "Three panels, each a bar of silicon with the p side on the left, filled with small open circles for holes, and the n side on the right, filled with dots for free electrons. A clear band in the middle, the depletion region, holds minus signs on its p half and plus signs on its n half. Below each bar a curve steps down from left to right: the barrier. With no voltage the band is of middle width and an arrow marks the field from the n side to the p side. In forward bias, with plus on the p end, the band is thin, the step is low and arrows show carriers crossing. In reverse bias, with minus on the p end, the band is wide and the step is high."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-junction", "source": "figs/E2/e2-03-junction.py", "function": "junction", "labels": ["fig:dio-junction"], "sha256": "c62930d38f70a8a2f913a966e1c03f2df84680768da2163556f04fa2f9ddd486", "alt": "Three panels, each a bar of silicon with the p side on the left, filled with small open circles for holes, and the n side on the right, filled with dots for free electrons. A clear band in the middle, the depletion region, holds minus signs on its p half and plus signs on its n half. Below each bar a curve steps down from left to right: the barrier. With no voltage the band is of middle width and an arrow marks the field from the n side to the p side. In forward bias, with plus on the p end, the band is thin, the step is low and arrows show carriers crossing. In reverse bias, with minus on the p end, the band is wide and the step is high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -176,13 +176,13 @@
 <use xlink:href="#glyph-2-0" x="45.189" y="9.227"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-2" x="7.502" y="79.878"/>
-<use xlink:href="#glyph-1-3" x="11.885" y="79.878"/>
-<use xlink:href="#glyph-1-4" x="15.948" y="79.878"/>
-<use xlink:href="#glyph-1-4" x="19.255" y="79.878"/>
-<use xlink:href="#glyph-1-5" x="22.562" y="79.878"/>
-<use xlink:href="#glyph-1-6" x="24.971" y="79.878"/>
-<use xlink:href="#glyph-1-4" x="28.944" y="79.878"/>
+<use xlink:href="#glyph-1-2" x="7.502" y="83.194"/>
+<use xlink:href="#glyph-1-3" x="11.885" y="83.194"/>
+<use xlink:href="#glyph-1-4" x="15.948" y="83.194"/>
+<use xlink:href="#glyph-1-4" x="19.255" y="83.194"/>
+<use xlink:href="#glyph-1-5" x="22.562" y="83.194"/>
+<use xlink:href="#glyph-1-6" x="24.971" y="83.194"/>
+<use xlink:href="#glyph-1-4" x="28.944" y="83.194"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="23.164" y="100.746"/>
@@ -211,10 +211,10 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 146.19 -48.96 L 235.45 -48.96 L 235.45 -17.72 L 146.19 -17.72 Z M 146.19 -48.96 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 185.9 -48.96 L 185.9 -17.72 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 195.73 -48.96 L 195.73 -17.72 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 204.21 -37.36 L 180.26 -37.36 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.991, 0, 0, 0.991, 170.176, 35.684)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 177.42 -29.31 L 201.37 -29.31 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.991, 0, 0, -0.991, 187.41, 27.702)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 204.21 -35.58 L 180.26 -35.58 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.991, 0, 0, 0.991, 170.176, 33.913)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 177.42 -30.67 L 201.37 -30.67 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
+<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.991, 0, 0, -0.991, 187.41, 29.051)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 146.19 -75.74 L 176.97 -75.74 L 177.42 -75.77 L 179.66 -75.77 L 180.09 -75.8 L 180.54 -75.8 L 180.99 -75.83 L 181.45 -75.83 L 181.87 -75.86 L 182.33 -75.89 L 182.78 -75.94 L 183.23 -75.97 L 183.66 -76.03 L 184.11 -76.11 L 184.57 -76.2 L 185.02 -76.31 L 185.45 -76.42 L 185.9 -76.59 L 186.35 -76.79 L 186.81 -77.02 L 187.23 -77.3 L 187.68 -77.64 L 188.14 -78.01 L 188.59 -78.46 L 189.02 -78.95 L 189.47 -79.49 L 189.92 -80.08 L 190.38 -80.7 L 190.8 -81.33 L 191.25 -81.95 L 191.71 -82.58 L 192.16 -83.17 L 192.59 -83.71 L 193.04 -84.19 L 193.5 -84.64 L 193.95 -85.01 L 194.37 -85.35 L 194.83 -85.64 L 195.28 -85.86 L 195.73 -86.06 L 196.16 -86.23 L 196.61 -86.35 L 197.07 -86.46 L 197.52 -86.54 L 197.94 -86.63 L 198.4 -86.68 L 198.85 -86.71 L 199.31 -86.77 L 199.73 -86.8 L 200.19 -86.8 L 201.09 -86.85 L 201.97 -86.85 L 202.42 -86.88 L 205.09 -86.88 L 205.54 -86.91 L 235.45 -86.91 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 224.28 -84.33 L 224.28 -78.32 " transform="matrix(0.991, 0, 0, -0.991, -10.393, -1.358)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, 0.991, 0.991, 0, 211.97, 80.711)"/>
@@ -265,12 +265,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="178.343" y="41.986"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="173.482" y="32.96"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="178.343" y="34.004"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="173.482" y="25.006"/>

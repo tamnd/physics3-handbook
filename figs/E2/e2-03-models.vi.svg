@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.06pt" height="102.38pt" viewBox="0 0 378.06 102.38">
 <!-- figure e2-03-models from figs/E2/e2-03-models.py, function models; fig:dio-models -->
-<metadata id="m3-figure">{"name": "e2-03-models", "source": "figs/E2/e2-03-models.py", "function": "models", "labels": ["fig:dio-models"], "sha256": "a58aee9799dcaeb946151c0840c24a0326aacc324beeefb377d3f26d263325dd", "sidecar": "61c3f7bde41ce553ed0d8db3533dadfb4001d84acb282b9005eb755f80b0be5d", "alt": "Three graphs of current against voltage, each with the true curve of the diode drawn light: zero current for negative voltage and a steep rise near 0.7 volts. The first model, the ideal diode, is drawn thick along the negative voltage axis and then straight up the current axis at zero volts. The second, the fixed drop, runs along the voltage axis up to 0.7 volts and then straight up. The third, the drop with a resistance, runs along the axis up to 0.61 volts and then rises as a steep straight line through the points at 1 and 10 milliamperes."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-models", "source": "figs/E2/e2-03-models.py", "function": "models", "labels": ["fig:dio-models"], "sha256": "4673ac91d23c8109cce6e28d4e20637ad0fb160a6742b16479f776f5470a4a34", "sidecar": "61c3f7bde41ce553ed0d8db3533dadfb4001d84acb282b9005eb755f80b0be5d", "alt": "Three graphs of current against voltage, each with the true curve of the diode drawn light: zero current for negative voltage and a steep rise near 0.7 volts. The first model, the ideal diode, is drawn thick along the negative voltage axis and then straight up the current axis at zero volts. The second, the fixed drop, runs along the voltage axis up to 0.7 volts and then straight up. The third, the drop with a resistance, runs along the axis up to 0.61 volts and then rises as a steep straight line through the points at 1 and 10 milliamperes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,9 +179,6 @@
 <use xlink:href="#glyph-0-3" x="14.697" y="76.704"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="28.097" y="76.704"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="44.093" y="76.704"/>
 <use xlink:href="#glyph-0-2" x="47.777" y="76.704"/>
 <use xlink:href="#glyph-0-3" x="49.52" y="76.704"/>
@@ -245,16 +242,16 @@
 <use xlink:href="#glyph-1-5" x="53.7" y="34.119"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-3" x="8.637" y="58.618"/>
+<use xlink:href="#glyph-1-3" x="8.637" y="54.251"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="11.142" y="60.49"/>
+<use xlink:href="#glyph-2-0" x="11.142" y="56.123"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-4" x="18.278" y="58.618"/>
+<use xlink:href="#glyph-1-4" x="18.278" y="54.251"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="26.522" y="58.618"/>
+<use xlink:href="#glyph-1-5" x="26.522" y="54.251"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-3" x="27.532" y="94.363"/>
@@ -301,9 +298,6 @@
 <use xlink:href="#glyph-0-1" x="140.487" y="76.704"/>
 <use xlink:href="#glyph-0-2" x="144.17" y="76.704"/>
 <use xlink:href="#glyph-0-3" x="145.913" y="76.704"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="159.314" y="76.704"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="175.31" y="76.704"/>
@@ -411,9 +405,6 @@
 <use xlink:href="#glyph-0-1" x="271.675" y="76.704"/>
 <use xlink:href="#glyph-0-2" x="275.359" y="76.704"/>
 <use xlink:href="#glyph-0-3" x="277.102" y="76.704"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="290.502" y="76.704"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="306.498" y="76.704"/>

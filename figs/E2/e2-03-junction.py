@@ -72,7 +72,7 @@ def bar(c, w: float, h: float, ends: tuple[str, str] | None, crossing: bool, fie
 @figure("e2-03-junction", size=(FULL, 1.95), panels=3, alt=ALT)
 def junction(a, b, c):
     bar(a, *CASES[0], None, False, True)
-    a.text((X0, 0.05 + 0.35 * CASES[0][1]), "barrier", pos="right", size="footnotesize", color="accent")
+    a.text((X0, 0.05 + CASES[0][1]), "barrier", pos="above right", size="footnotesize", color="accent")
     a.caption = "no voltage"
     bar(b, *CASES[1], ("+", "-"), True, False)
     b.caption = "forward bias"
