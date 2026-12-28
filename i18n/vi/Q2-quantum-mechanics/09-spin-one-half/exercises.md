@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/09-spin-one-half/exercises.md
-source_hash: "0529e01e"
+source_hash: "d36fdba2"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Spin một nửa
 source: content/Q2-quantum-mechanics/09-spin-one-half/index.md
-source_hash: "bd29c0d9"
+source_hash: "ecc9289c"
 translator: agent
 reviewed_by: ""
 ---

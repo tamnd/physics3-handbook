@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/09-spin-one-half/summary.md
-source_hash: "d40b845b"
+source_hash: "9a2ed60b"
 translator: agent
 reviewed_by: ""
 ---

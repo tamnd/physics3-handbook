@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/09-spin-one-half/notes.md
-source_hash: "b92a2de1"
+source_hash: "28f0d397"
 translator: agent
 reviewed_by: ""
 ---

@@ -16,7 +16,7 @@ In the simplest case both functions have the same shape, $\psi_+ = a\,\psi$ and 
 
 The field between the poles is strong, and it changes with the height $z$. Near the beam it is $B_0 + Gz$ with the gradient $G$. We take only the component along $z$. The parts across it turn the force around many times, and their effect averages out (@sec:stg-gradient). The energy has the motion and the magnet in it, and $\hat{S}_z$ gives $\pm\frac12\hbar$. So the Schrödinger equation falls apart into two:
 $$ i\hbar\,\frac{\partial\psi_\pm}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi_\pm \mp \tfrac12\gamma\hbar\,(B_0 + Gz)\,\psi_\pm . $$ {#eq:spn-two-equations}
-One equation has a slope that falls upwards, and the other has the same slope the other way. By the rule for the means (@eq:wfn-ehrenfest) each packet is pushed with a constant force $\pm\frac12\gamma\hbar G$. For a silver atom this is one Bohr magneton times the gradient, the force of Q1. But there we had to say that an atom goes up or down. Here one atom has two packets, and both of them move, @fig:spn-magnet-waves.
+In one equation the energy grows with the height, and in the other it falls by the same amount. By the rule for the means (@eq:wfn-ehrenfest) each packet is pushed with a constant force $\pm\frac12\gamma\hbar G$. For a silver atom this is one Bohr magneton times the gradient, the force of Q1. But there we had to say that an atom goes up or down. Here one atom has two packets, and both of them move, @fig:spn-magnet-waves. Which one goes up depends on the signs of $\gamma$ and $G$. We let the field get weaker upwards. Then the part with the spin up is the one that moves up.
 
 ::: figure fig:spn-magnet-waves {fig=q2-09-magnet-waves width=1}
 An atom with the spin along $+x$ in a magnet with a gradient along $z$. The densities $|\psi_+|^2$ (red) and $|\psi_-|^2$ (black) against the height, at four times. At first they lie on top of each other, and then they part.
@@ -43,7 +43,7 @@ The gradient is $\qty{1000}{T/m}$, the beam is $\qty{0.03}{mm}$ high, and the at
 
 *Turning.* At each height the spin turns around the field with the rate $\omega_\mathrm{L} = |\gamma|(B_0 + Gz)$. Between the top and the bottom of the beam the field differs by $\qty{1000}{T/m} \times \qty{3e-5}{m} = \qty{0.030}{T}$. So the rates differ by $\qty{28.0}{GHz/T} \times \qty{0.030}{T} = \qty{0.84}{GHz}$.
 
-*Time.* After $1/\qty{0.84}{GHz} = \qty{1.2}{ns}$ the top is one full turn ahead of the bottom. Now the spins in the beam point in all directions across the field, and their mean is zero.
+*Time.* After $1/\qty{0.84}{GHz} = \qty{1.2}{ns}$ the bottom is one full turn ahead of the top. Now the spins in the beam point in all directions across the field, and their mean is zero.
 
 *Way.* In this time the atom flies $\qty{0.76}{\micro m}$. The magnet is $\qty{3.5}{cm}$ long. By then the two packets have moved apart by $\qty{0.07}{pm}$, and an atom is thousands of times larger.
 
@@ -51,12 +51,12 @@ The gradient is $\qty{1000}{T/m}$, the beam is $\qty{0.03}{mm}$ high, and the at
 :::
 
 ::: figure fig:spn-fan {fig=q2-09-fan width=1}
-The direction across the field for five heights in the beam, seen against the field, at five times. The time is in units in which the top gains one full turn on the bottom. The turning of the middle is left out.
+The direction across the field for five heights in the beam, seen against the field, at five times. The time is in units in which the bottom gains one full turn on the top. The turning of the middle is left out.
 :::
 
 ## Lost, or only spread out?
 
-Look at @fig:spn-fan again. Nothing has been destroyed. At each height the spin still has a sharp direction, and you can calculate it. A second magnet with the opposite gradient turns the top back as much as the first one turned it forward. It brings the packets together as well. If it does so exactly, the atoms leave with $\lvert{+x}\rangle$, all of them. This is what the joined beams in @tbl:spn-joined did. Every step was a step of the Schrödinger equation, and such a step can be undone.
+Look at @fig:spn-fan again. Nothing has been destroyed. At each height the spin still has a sharp direction, and you can calculate it. A second magnet with the opposite gradient gives back to the top what it has lost against the bottom. It brings the packets together as well. If it does so exactly, the atoms leave with $\lvert{+x}\rangle$, all of them. This is what the joined beams in @tbl:spn-joined did. Every step was a step of the Schrödinger equation, and such a step can be undone.
 
 It is different when something else takes note of the path. Let a detector go into the state $\lvert D_+\rangle$ for the upper beam and into $\lvert D_-\rangle$ for the lower one. Then the state of all is
 $$ \psi_+\,\lvert{+z}\rangle\,\lvert D_+\rangle + \psi_-\,\lvert{-z}\rangle\,\lvert D_-\rangle . $$ {#eq:spn-trace}

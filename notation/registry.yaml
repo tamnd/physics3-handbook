@@ -1956,6 +1956,9 @@ symbols:
     meaning: the amplitude of the magnetic field of a sine wave
     volume: E1
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the field at the height of the middle of the beam'
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the slope of a line forced through the origin'
@@ -2835,6 +2838,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the gyromagnetic ratio of a particle, with its sign'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the damping rate of the oscillator with friction'
@@ -5469,6 +5475,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the length of a piece of field on the path of a beam'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the length of $\boldsymbol{\ell}$, $\mu r^2\dot\phi$'
@@ -6301,6 +6310,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the gradient of the field along $z$'
       # E2 chapter 5, Operational amplifiers
       - scope: E2/05-operational-amplifiers
         meaning: 'the closed-loop gain of an amplifier, $v_\mathrm{out}/v_\mathrm{in}$'
@@ -6925,6 +6937,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the angle by which a spin is turned'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the fine-structure constant; in an exercise the constant of a bell'
@@ -8073,6 +8088,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the size of the magnetic field'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the amplitude of the reflected wave'
@@ -9901,6 +9919,52 @@ symbols:
     meaning: 'the component of the spin along $\mathbf{n}$ in units of $\frac12\hbar$'
     concept: pauli-matrices
     volume: Q2
+  - latex: '\hat{R}_{\mathbf{n}}'
+    macro: '\hat{R}_{\mathbf{n}}'
+    meaning: 'the operator of a turn of a spin around $\mathbf{n}$'
+    volume: Q2
+  - latex: '\hat{\mathbf{S}}_1'
+    macro: '\hat{\mathbf{S}}_1'
+    meaning: 'the spin operator of the first particle of a pair'
+    volume: Q2
+  - latex: '\hat{\mathbf{S}}_2'
+    macro: '\hat{\mathbf{S}}_2'
+    meaning: 'the spin operator of the second particle of a pair'
+    volume: Q2
+  - latex: '\lvert 1, 0\rangle'
+    macro: '\lvert 1, 0\rangle'
+    meaning: 'the triplet state with the component 0 along $z$'
+    concept: triplet-state
+    volume: Q2
+  - latex: '\lvert 0, 0\rangle'
+    macro: '\lvert 0, 0\rangle'
+    meaning: 'the singlet state of two spins one half'
+    concept: singlet-state
+    volume: Q2
+  - latex: 'P_{++}'
+    macro: 'P_{++}'
+    meaning: 'the probability that both spins of a pair pass their filters'
+    volume: Q2
+  - latex: 'P_{+-}'
+    macro: 'P_{+-}'
+    meaning: 'the probability that only the first spin of a pair passes its filter'
+    volume: Q2
+  - latex: '\psi_+'
+    macro: '\psi_+'
+    meaning: 'the wave function for the spin up along $z$'
+    volume: Q2
+  - latex: '\psi_-'
+    macro: '\psi_-'
+    meaning: 'the wave function for the spin down along $z$'
+    volume: Q2
+  - latex: '\lvert D_+\rangle'
+    macro: '\lvert D_+\rangle'
+    meaning: 'the state of a detector that has noted the upper path'
+    volume: Q2
+  - latex: '\lvert D_-\rangle'
+    macro: '\lvert D_-\rangle'
+    meaning: 'the state of a detector that has noted the lower path'
+    volume: Q2
   - latex: '\vartheta'
     macro: '\vartheta'
     meaning: 'the angle between two directions'
@@ -10623,6 +10687,9 @@ symbols:
     meaning: 'the power of the crown lens of an achromat'
     volume: E3
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the share of the first detector behind two paths'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count at a place with only slit 1 open'
@@ -10631,6 +10698,9 @@ symbols:
     meaning: 'the power of the flint lens of an achromat'
     volume: E3
     local:
+      # Q2 chapter 9, Spin one half
+      - scope: Q2/09-spin-one-half
+        meaning: 'the share of the second detector behind two paths'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count at a place with only slit 2 open'

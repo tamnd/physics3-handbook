@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/09-spin-one-half/solutions.md
-source_hash: "dc1bfe20"
+source_hash: "fde0ae08"
 translator: agent
 reviewed_by: ""
 ---
