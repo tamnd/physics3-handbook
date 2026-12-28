@@ -1,7 +1,7 @@
 ---
 title: Các ma trận Pauli
 source: content/Q2-quantum-mechanics/09-spin-one-half/02-spn-pauli.md
-source_hash: "ed3bd061"
+source_hash: "dd55aca0"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,9 @@ Hãy nhân hai bảng:
 $$ \hat{\sigma}_x\hat{\sigma}_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} = i\,\hat{\sigma}_z . $$
 Theo thứ tự ngược lại, các số trên đường chéo là $-i$ và $i$, nên dấu đổi.
 
-Phần còn lại không cần đến bảng. Nhân $\hat{\sigma}_x\hat{\sigma}_y = i\,\hat{\sigma}_z$ từ bên trái với $\hat{\sigma}_x$. Bình phương bằng 1, nên $\hat{\sigma}_y = i\,\hat{\sigma}_x\hat{\sigma}_z$. Nhân với $-i$, ta được $\hat{\sigma}_x\hat{\sigma}_z = -i\,\hat{\sigma}_y$. Tương tự, nhân từ bên phải với $\hat{\sigma}_y$ thì được tích cuối cùng.
+Phần còn lại không cần đến bảng. Nhân $\hat{\sigma}_x\hat{\sigma}_y = i\,\hat{\sigma}_z$ từ bên trái với $\hat{\sigma}_x$. Bình phương bằng 1, nên $\hat{\sigma}_y = i\,\hat{\sigma}_x\hat{\sigma}_z$. Nhân với $-i$, ta được $\hat{\sigma}_x\hat{\sigma}_z = -i\,\hat{\sigma}_y$. Còn nếu nhân từ bên phải với $\hat{\sigma}_y$, ta được $\hat{\sigma}_z\hat{\sigma}_y = -i\,\hat{\sigma}_x$.
+
+Hai tích này theo thứ tự ngược lại. Muốn có thứ tự như trong @eq:spn-products, hãy bắt đầu từ $\hat{\sigma}_y\hat{\sigma}_x = -i\,\hat{\sigma}_z$. Vẫn hai bước ấy, nhưng bây giờ nhân với $\hat{\sigma}_y$ từ bên trái và với $\hat{\sigma}_x$ từ bên phải. Ta được $\hat{\sigma}_y\hat{\sigma}_z = i\,\hat{\sigma}_x$ và $\hat{\sigma}_z\hat{\sigma}_x = i\,\hat{\sigma}_y$.
 :::
 
 Trừ hai thứ tự cho nhau, bạn được các giao hoán tử:
