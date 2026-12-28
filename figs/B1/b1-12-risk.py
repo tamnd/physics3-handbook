@@ -25,8 +25,10 @@ def table(name: str) -> list[dict]:
 
 FIT = table("fit.csv")[0]
 B0, B1 = float(FIT["b0"]), float(FIT["b1_per_kmh"])
-RISK = [(float(r["v_kmh"]), float(r["logistic"]), float(r["lower95"]), float(r["upper95"])) for r in table("risk.csv")]
-STUDY = {(r["study"], r["ages"]): (float(r["risk_30mph_pct"]), float(r["risk_40mph_pct"])) for r in table("studies.csv")}
+RISK = [(float(r["v_kmh"]), float(r["logistic"]), float(r["lower95"]), float(r["upper95"]))
+        for r in table("risk.csv")]
+STUDY = {(r["study"], r["ages"]): (float(r["risk_30mph_pct"]), float(r["risk_40mph_pct"]))
+         for r in table("studies.csv")}
 MPH = (48.28, 64.37)
 DODGE = 2.5
 
