@@ -51,3 +51,41 @@ An event $A$ has $x = 4$ light years and $ct = 2$ years in $S$. The event $O$ is
 ::: exercise exr:std-lag-diagram {level=3 kind=derivation}
 A rod of rest length $L_0$ rests in a frame $S'$ that moves at $\beta c$, from $x' = 0$ to $x' = L_0$. A clock at each end of the rod is set by Einstein's rule in $S'$, and the rear clock reads zero at the origin $O$. (a) Find the event on the diagram of $S$ where the front end crosses the $x$ axis. (b) Find the reading $ct'$ of the front clock there, and show that it lags the rear clock by $\beta L_0$, the lag of @eq:pst-lag with time in metres. (c) Find the event where the front clock reads zero, and its time in $S$. (d) Check that the front clock, which runs slow, goes from the reading of (b) to zero in the time of (c).
 :::
+
+## The interval
+
+::: exercise exr:std-classify {level=1 kind=computation}
+Find the interval between each pair of events in $S$, and its kind. For a timelike pair, find the frame that finds both events at one place and the time between them there. For a spacelike pair, find the frame that finds them at once and the distance between them there. (a) $\Delta x = \qty{3}{m}$ and $c\,\Delta t = \qty{5}{m}$. (b) $\Delta x = \qty{12}{m}$ and $\Delta t = \qty{20}{ns}$. (c) A lamp flashes at $x = 0$, $t = 0$, and a detector at $x = \qty{2.998}{m}$ catches the light at $t = \qty{10.0}{ns}$.
+:::
+
+::: exercise exr:std-moon-radar {level=2 kind=context}
+An observatory sends a pulse of laser light to a reflector that astronauts left on the Moon. The echo returns \qty{2.564}{s} after the pulse left. Treat the Earth and the Moon as at rest in a frame $S$, and use seconds and light seconds. (a) How far away is the Moon? (b) Find the interval between the sending and the reflection, between the reflection and the return, and between the sending and the return. (c) A spacecraft passes the observatory at the moment of sending, at $0.5c$ toward the Moon. Find the time and the place of the reflection and of the return in its frame, and check the intervals of (b).
+:::
+
+::: exercise exr:std-proper-distance {level=2 kind=derivation}
+Two events have $\Delta x > c\,|\Delta t|$ in $S$. (a) Show that the frame at $\beta = c\,\Delta t/\Delta x$ finds them at once, at the distance $\sqrt{\Delta x^2 - c^2\Delta t^2}$. (b) Show from the invariance of the interval that every other frame finds a larger distance between them. (c) Show in the same way that, for a timelike pair, the frame that finds both events at one place finds the shortest time between them.
+:::
+
+## Light cones and causality
+
+::: exercise exr:std-two-stars {level=2 kind=computation}
+Two stars A and B rest 6 light years apart in the frame of the Earth. Star A explodes, and star B explodes 4 years later by the clocks of that frame. (a) Could the explosion of A have caused the explosion of B? (b) In which frames does B explode first? (c) Answer (a) again if B explodes 8 years after A. Then find the frame that finds both explosions at one place, and the time between them there.
+:::
+
+::: exercise exr:std-garage {level=1 kind=computation}
+A car \qty{5.0}{m} long drives into a garage \qty{4.0}{m} long. (a) How fast must the car go for the frame of the garage to find it shorter than the garage? (b) At $0.8c$, how long is the garage in the frame of the car? (c) At $0.8c$, take the event $R$ where the rear of the car passes the door and the event $F$ where the front reaches the back wall. Which comes first in the frame of the garage, and which in the frame of the car? Find the interval between them.
+:::
+
+::: exercise exr:std-ftl-paradox {level=3 kind=derivation}
+A device sends a signal at a speed $u = Uc$ with $U > 1$ in the frame of the sender. A ship leaves the Earth at $\beta c$, and the clocks of both read zero as it goes. At the time $T$ of its clock, the Earth sends a signal after the ship. The ship answers at once, with the same device, back toward the Earth. (a) Show that a frame at $\beta c$ finds the signal of the Earth arrive before it is sent when $\beta > 1/U$. (b) Show that the answer reaches the Earth at the time $T U^2 (1 - \beta^2)/(U - \beta)^2$ of its clock. (c) Find this time for $U = 3$, $\beta = 0.8$ and $T = 1$ year. (d) Show that the answer arrives before the question leaves whenever $\beta > 2U/(1 + U^2)$.
+:::
+
+::: exercise exr:std-barn-stop {level=3 kind=derivation}
+Take the pole and the barn of @ex:std-barn at $0.8c$, but with the back door shut and as strong as a wall. In the frame of the barn the front of the pole hits the back door at $x = \qty{6}{m}$, $ct = 0$, and stops there at once. (a) The news of the stop runs back along the pole no faster than light. Where and when can it reach the rear end at the earliest? (b) Until then the rear moves on at $0.8c$. How long is the pole at least when all of it has stopped, and is it inside the barn? (c) What does the answer say about a rigid body in relativity?
+:::
+
+## The lab
+
+::: exercise exr:std-ride {level=2 kind=data}
+A cyclist records a ride with the method of @lab:std-walk. The track shows \qty{2.4}{km} along a straight road in \qty{6.0}{min}, a stop of \qty{2.0}{min}, and the way back in \qty{8.0}{min}. (a) Find the two speeds, and the angle by which each leg leans on a diagram in metres. (b) How tall is that diagram for the whole ride, compared with the distance from the Earth to the Sun? (c) By how much does a clock on the bicycle fall behind a clock at the start, with the rule of @ex:std-walk-lean?
+:::

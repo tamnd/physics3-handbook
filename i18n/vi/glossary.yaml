@@ -3699,6 +3699,21 @@ entries:
     home: R1
     source: university textbooks
     note: the line of all the events at which a body is present
+  - en: spacetime interval
+    vi: khoảng không thời gian
+    home: R1
+    source: university textbooks
+    note: the quantity c^2 dt^2 - dx^2 - dy^2 - dz^2 that all inertial frames agree on
+  - en: light cone
+    vi: nón ánh sáng
+    home: R1
+    source: university textbooks
+    note: the events that a flash of light from one event reaches, or from which light reaches it
+  - en: causality
+    vi: tính nhân quả
+    home: R1
+    source: university textbooks
+    note: a cause comes before its effect in every frame
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
