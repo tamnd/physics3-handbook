@@ -62,7 +62,7 @@ At high energy the photon that comes back keeps a fixed energy. At $\theta = 180
 The share $E'/E$ of its energy that a photon keeps after Compton scattering on a free electron at rest, against the angle $\theta$, by @eq:cld-compton-energy. The three curves are for molybdenum K-alpha X-rays of \qty{17.4}{keV}, gamma rays of caesium 137 of \qty{662}{keV} and photons of \qty{10}{MeV}. At high energy the photon gives most of its energy to the electron at all but small angles.
 :::
 
-The same formula holds for any target at rest. The electron mass $m$ is then the mass of the target. A proton has $h/m_\mathrm{p} c = \qty{1.3214}{fm}$, 1836 times less than the electron. A gamma ray of \qty{662}{keV} scattered at $90°$ by a free proton keeps \qty{661.53}{keV}.
+The same formula holds for any target at rest. The electron mass $m$ is then the mass of the target. A proton has $h/m_\mathrm{p} c = \qty{1.3214}{fm}$, 1836 times less than the electron. A gamma ray of \qty{661.657}{keV} scattered at $90°$ by a free proton loses only \qty{0.47}{keV}.
 
 The shift has a simple meaning in the centre-of-momentum frame. There, the photon and the electron have the same masses and the same total energy before and after the collision. By @eq:cld-e1 each keeps its energy, and the collision only turns the two momenta. The photon changes its energy only in the laboratory, because the centre-of-momentum frame moves along the beam and the photon leaves it in a new direction. Chapter 10 treats this change of energy with direction as the Doppler effect.
 

@@ -31,7 +31,7 @@ title: Summary
 | $E'$ | the energy of the scattered photon | @sec:cld-compton |
 | $\Gamma$ | the natural width of a peak in energy, $\hbar/\tau$ | @sec:cld-peaks |
 | $\tau$ | the mean lifetime of a particle | @sec:cld-peaks |
-| $\sigma$ | the width of a peak that the detector adds | @sec:cld-peaks |
+| $\sigma$ | the width of a peak in the data, the standard deviation of a bell curve | @sec:cld-peaks |
 | $N_\mathrm{b}$ | the number of background events under a peak, from the side bands | @sec:cld-dimuon-lab |
 | $N_\mathrm{s}$ | the number of events in a peak above the background | @sec:cld-dimuon-lab |
 | $M_\mathrm{c}$ | the middle of a window of masses | @sec:cld-dimuon-lab |

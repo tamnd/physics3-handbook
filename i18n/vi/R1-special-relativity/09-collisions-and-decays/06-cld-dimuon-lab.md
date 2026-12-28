@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: khối lượng từ các muon của CMS"
 source: content/R1-special-relativity/09-collisions-and-decays/06-cld-dimuon-lab.md
-source_hash: "6669bed2"
+source_hash: "0041e090"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Các sự kiện này không phải là một mẫu công bằng của những g
 $$ Mc^2 = \sqrt{(E_1 + E_2)^2 - |\mathbf{p}_1 c + \mathbf{p}_2 c|^2} , $$
 rồi so với cột `M`. (3) Vẽ biểu đồ tần số của `masses.csv` với các khoảng có độ rộng bằng nhau theo $\log M$, như ở @fig:cld-opening, và tìm các đỉnh. (4) Với hạt J/ψ, đếm $N$ sự kiện trong cửa sổ từ \qty{3.0}{GeV} đến \qty{3.2}{GeV}, và đếm các sự kiện trong hai dải bên, từ \qty{2.8}{GeV} đến \qty{2.9}{GeV} và từ \qty{3.3}{GeV} đến \qty{3.4}{GeV}. (5) Trừ phông và tìm tâm của đỉnh cùng độ bất định của nó, như trình bày dưới đây. (6) Làm tương tự với hạt Z, với cửa sổ từ \qty{86}{GeV} đến \qty{96}{GeV} và các dải bên từ \qty{76}{GeV} đến \qty{81}{GeV} và từ \qty{101}{GeV} đến \qty{106}{GeV}. Dùng `events.csv` trước, rồi `masses.csv`, và so mỗi tâm với `pdg-masses`.
 
-*Phông.* Không phải mọi cặp trong cửa sổ đều đến từ hạt cần tìm. Các cặp từ những nguồn khác trải đều trên mọi khối lượng, và một số cũng rơi vào cửa sổ. Các dải bên không chứa đỉnh nào, nên chúng chỉ cho thấy phông này. Gộp lại, chúng rộng bằng cửa sổ, nên nếu phông phẳng thì số đếm $N_\mathrm{b}$ của chúng là ước lượng của phông trong cửa sổ. Khi đó đỉnh chứa $N_\mathrm{s} = N - N_\mathrm{b}$ sự kiện. Một phông phẳng có giá trị trung bình ở giữa cửa sổ, tại $M_\mathrm{c}$, nên tổng các khối lượng trong cửa sổ có một phần $N_\mathrm{b} M_\mathrm{c}$ đến từ phông. Trừ phần đó đi rồi chia cho $N_\mathrm{s}$:
+*Phông.* Không phải mọi cặp trong cửa sổ đều đến từ hạt cần tìm. Các cặp từ những nguồn khác trải đều trên mọi khối lượng, và một số cũng rơi vào cửa sổ. Các dải bên nằm cách xa đỉnh, nên chủ yếu chúng chỉ cho thấy phông này. Gộp lại, chúng rộng bằng cửa sổ, nên nếu phông phẳng thì số đếm $N_\mathrm{b}$ của chúng là ước lượng của phông trong cửa sổ. Khi đó đỉnh chứa $N_\mathrm{s} = N - N_\mathrm{b}$ sự kiện. Một phông phẳng có giá trị trung bình ở giữa cửa sổ, tại $M_\mathrm{c}$, nên tổng các khối lượng trong cửa sổ có một phần $N_\mathrm{b} M_\mathrm{c}$ đến từ phông. Trừ phần đó đi rồi chia cho $N_\mathrm{s}$:
 
 $$
 \bar{M}_\mathrm{s} = \frac{\sum M - N_\mathrm{b} M_\mathrm{c}}{N_\mathrm{s}} .
@@ -33,11 +33,13 @@ $$
 \delta \bar{M}_\mathrm{s} = \frac{\sigma}{\sqrt{N_\mathrm{s}}} .
 $$ {#eq:cld-peak-error}
 
-Tâm được biết chính xác hơn nhiều so với độ rộng của đỉnh: chính xác hơn bốn lần với 16 sự kiện, một trăm lần với 10 000 sự kiện. Phông làm độ bất định này lớn thêm một chút, vì bản thân $N_\mathrm{b}$ cũng là một số đếm có dao động.
+Tâm được biết chính xác hơn nhiều so với độ rộng của đỉnh: chính xác hơn bốn lần với 16 sự kiện, một trăm lần với 10 000 sự kiện. Phông làm độ bất định này lớn thêm, vì bản thân $N_\mathrm{b}$ cũng là một số đếm có dao động. Với hạt Z trong `events.csv`, @eq:cld-peak-error cho \qty{0.16}{GeV}, còn phép khớp ở dưới, có tính cả phông, cho \qty{0.20}{GeV}.
 
 *Kết quả.* Bước (1) cho trung vị $\qty{0.011164}{GeV^2}$, nên $mc^2 = \qty{0.10566}{GeV}$, đúng khối lượng của muon. Điều này kiểm tra phép tính của tệp, không kiểm tra khối lượng. Bộ dò vết chỉ đo động lượng của muon, và năng lượng của nó phải tính từ động lượng và khối lượng đã biết. Với 39 trong số 8000 muon, hiệu này âm, vì các cột chỉ giữ bốn chữ số thập phân, mà $E^2$ và $|\mathbf{p}c|^2$ lại gần bằng nhau.
 
 Bước (2) khớp với cột `M` ở cả 4000 sự kiện, sai lệch không quá \qty{0.017}{GeV}. Các sai lệch lớn nhất nằm dưới \qty{3.5}{GeV}, nơi khối lượng nhỏ còn động lượng có thể lớn.
+
+Các dải bên của J/ψ hầu như không chứa sự kiện nào của nó. Hạt Z rộng hơn, và đường cong của @eq:cld-bw có đuôi dài: từ 2 đến 3 phần trăm số sự kiện Z rơi vào hai dải bên của nó. Chúng bị tính là phông, nên $N_\mathrm{s}$ nhỏ đi đúng chừng ấy, nhưng chúng nằm ở cả hai phía nên hầu như không làm dịch tâm. Cửa sổ từ \qty{86}{GeV} đến \qty{96}{GeV} cũng cắt đỉnh ở cách tâm khoảng $2{,}4\sigma$, và phép cắt này nâng giá trị trung bình lên khoảng \qty{0.02}{GeV}, về phía giá trị của Nhóm Dữ liệu Hạt. Không hiệu ứng nào giải thích được khoảng chênh của hạt Z ở dưới đây.
 
 Biểu đồ tần số ở bước (3) cho thấy các đỉnh của @fig:cld-opening. Các bước (4) đến (6) cho các số sau:
 

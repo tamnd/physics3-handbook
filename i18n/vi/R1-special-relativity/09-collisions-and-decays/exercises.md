@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/09-collisions-and-decays/exercises.md
-source_hash: "3ea34034"
+source_hash: "e1c99210"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,5 +83,5 @@ Phép khớp ở @fig:cld-peaks đặt ba trạng thái Υ tại \qty{9.447}{GeV
 :::
 
 ::: exercise exr:cld-side-bands {level=2 kind=computation}
-Trong `masses.csv`, cửa sổ từ \qty{9.30}{GeV} đến \qty{9.60}{GeV} quanh Υ(1S) chứa 3025 sự kiện. Dải bên từ \qty{9.00}{GeV} đến \qty{9.15}{GeV} chứa 481 sự kiện, dải bên từ \qty{9.75}{GeV} đến \qty{9.90}{GeV} chứa 725 sự kiện. Đỉnh có độ rộng $\sigma = \qty{0.102}{GeV}$. (a) Ước lượng số sự kiện của Υ(1S) trong cửa sổ, như ở @lab:cld-dimuons. (b) Tìm độ bất định của tâm. (c) Dải bên phía trên kết thúc ở dưới Υ(2S) \qty{0.12}{GeV}. Điều đó ảnh hưởng thế nào đến câu trả lời của bạn ở (a)?
+Trong `masses.csv`, cửa sổ từ \qty{9.30}{GeV} đến \qty{9.60}{GeV} quanh Υ(1S) chứa 3025 sự kiện. Dải bên từ \qty{9.00}{GeV} đến \qty{9.15}{GeV} chứa 481 sự kiện, dải bên từ \qty{9.75}{GeV} đến \qty{9.90}{GeV} chứa 725 sự kiện. Đỉnh có độ rộng $\sigma = \qty{0.102}{GeV}$. (a) Ước lượng số sự kiện $N_\mathrm{s}$ của Υ(1S) trong cửa sổ, như ở @lab:cld-dimuons. Đó là số sự kiện trong cửa sổ, không phải của cả đỉnh. (b) Tìm độ bất định của tâm. (c) Trong tệp này Υ(2S) nằm ở \qty{10.003}{GeV}, nên dải bên phía trên kết thúc ở dưới nó \qty{0.10}{GeV}. Điều đó ảnh hưởng thế nào đến câu trả lời của bạn ở (a)? (d) Cửa sổ trải ra $1{,}5\sigma$ về mỗi phía của tâm và chứa 86 phần trăm của một đường hình chuông. Hãy dùng điều này để ước lượng số sự kiện của cả đỉnh, rồi so với @sec:cld-peaks.
 :::

@@ -18,11 +18,11 @@ $$
 N(M) \propto \frac{(\Gamma/2)^2}{(Mc^2 - M_0 c^2)^2 + (\Gamma/2)^2} ,
 $$ {#eq:cld-bw}
 
-which has its top at the mass $M_0$ and falls to half its height at $M_0 c^2 \pm \Gamma/2$. The Z has $\Gamma = \qty{2.4955}{GeV}$ [@navas2024], and @eq:cld-width gives $\tau = \qty{6.582e-25}{GeV.s}/\qty{2.4955}{GeV} = \qty{2.64e-25}{s}$, the lifetime of the opening. The J/ψ is far narrower, $\Gamma = \qty{92.6}{keV}$, and lives $\qty{7.1e-21}{s}$. The Υ(1S) has $\Gamma = \qty{54.0}{keV}$ and lives $\qty{1.2e-20}{s}$.
+which has its top at the mass $M_0$ and falls to half its height at $M_0 c^2 \pm \Gamma/2$. So $\Gamma$ is the full width at half height. The Z has $\Gamma = \qty{2.4955}{GeV}$ [@navas2024], and @eq:cld-width gives $\tau = \qty{6.582e-25}{GeV.s}/\qty{2.4955}{GeV} = \qty{2.64e-25}{s}$, the lifetime of the opening. The J/ψ is far narrower, $\Gamma = \qty{92.6}{keV}$, and lives $\qty{7.1e-21}{s}$. The Υ(1S) has $\Gamma = \qty{54.0}{keV}$ and lives $\qty{1.2e-20}{s}$.
 
 ## The width that the detector adds
 
-CMS measures the momentum of each muon from the bend of its track in a magnetic field, to about one percent at these energies. The error passes into $M$. A peak in the data is the curve of @eq:cld-bw smeared by this error, which a bell curve of width $\sigma$ describes. For the J/ψ the natural width is 335 times smaller than the smearing, and the peak shows only the detector.
+CMS measures the momentum of each muon from the bend of its track in a magnetic field, to about one percent at these energies. The error passes into $M$. A peak in the data is the curve of @eq:cld-bw smeared by this error, which a bell curve of width $\sigma$ describes. Here $\sigma$ is not a full width: a bell curve falls to half its height $1.18\sigma$ from its centre, so its full width at half height is $2.35\sigma$. For the J/ψ, $\sigma$ is 335 times the natural width $\Gamma$, and the peak shows only the detector.
 
 @fig:cld-peaks shows the three regions of the spectrum with bins of fixed width, and a fit to each: a bell curve on a straight background. The fit makes the sum of the squared differences, each divided by the count, as small as possible.
 
@@ -40,7 +40,7 @@ The fits give these centres and widths:
 | Υ(3S) | $10.343 \pm 0.011$ | | | 10.3551 |
 | Z | $90.83 \pm 0.04$ | 2.09 | 2.3 % | 91.188 |
 
-The J/ψ peak holds about 6500 events above the background, the Υ(1S) about 2400 and the Z about 4000.
+For the Z the fitted $\sigma$ holds both widths. Its full width at half height, $2.35 \times 2.09 = \qty{4.9}{GeV}$, is about twice the natural width of \qty{2.50}{GeV}, and the detector adds the rest. The J/ψ peak holds about 6500 events above the background, the Υ(1S) about 2400 and the Z about 4000.
 
 ## How close the centres come
 

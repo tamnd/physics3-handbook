@@ -1,7 +1,7 @@
 ---
 title: "Các đỉnh: J/ψ, Υ và Z trong các cặp muon"
 source: content/R1-special-relativity/09-collisions-and-decays/05-cld-peaks.md
-source_hash: "bc6acc64"
+source_hash: "225bdcc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ $$
 N(M) \propto \frac{(\Gamma/2)^2}{(Mc^2 - M_0 c^2)^2 + (\Gamma/2)^2} ,
 $$ {#eq:cld-bw}
 
-có đỉnh tại khối lượng $M_0$ và giảm còn một nửa chiều cao tại $M_0 c^2 \pm \Gamma/2$. Hạt Z có $\Gamma = \qty{2.4955}{GeV}$ [@navas2024], và @eq:cld-width cho $\tau = \qty{6.582e-25}{GeV.s}/\qty{2.4955}{GeV} = \qty{2.64e-25}{s}$, đúng thời gian sống nêu ở đầu chương. Hạt J/ψ hẹp hơn nhiều, $\Gamma = \qty{92.6}{keV}$, và sống $\qty{7.1e-21}{s}$. Hạt Υ(1S) có $\Gamma = \qty{54.0}{keV}$ và sống $\qty{1.2e-20}{s}$.
+có đỉnh tại khối lượng $M_0$ và giảm còn một nửa chiều cao tại $M_0 c^2 \pm \Gamma/2$. Vậy $\Gamma$ là độ rộng toàn phần tại nửa chiều cao đỉnh. Hạt Z có $\Gamma = \qty{2.4955}{GeV}$ [@navas2024], và @eq:cld-width cho $\tau = \qty{6.582e-25}{GeV.s}/\qty{2.4955}{GeV} = \qty{2.64e-25}{s}$, đúng thời gian sống nêu ở đầu chương. Hạt J/ψ hẹp hơn nhiều, $\Gamma = \qty{92.6}{keV}$, và sống $\qty{7.1e-21}{s}$. Hạt Υ(1S) có $\Gamma = \qty{54.0}{keV}$ và sống $\qty{1.2e-20}{s}$.
 
 ## Độ rộng do máy dò thêm vào
 
-CMS đo động lượng của mỗi muon từ độ cong của vết hạt trong từ trường, với sai số khoảng một phần trăm ở các năng lượng này. Sai số ấy truyền sang $M$. Một đỉnh trong dữ liệu là đường cong của @eq:cld-bw bị sai số này làm nhòe đi, và một đường hình chuông có độ rộng $\sigma$ mô tả được sự nhòe ấy. Với hạt J/ψ, độ rộng tự nhiên nhỏ hơn độ nhòe 335 lần, nên đỉnh chỉ cho thấy máy dò.
+CMS đo động lượng của mỗi muon từ độ cong của vết hạt trong từ trường, với sai số khoảng một phần trăm ở các năng lượng này. Sai số ấy truyền sang $M$. Một đỉnh trong dữ liệu là đường cong của @eq:cld-bw bị sai số này làm nhòe đi, và một đường hình chuông có độ rộng $\sigma$ mô tả được sự nhòe ấy. Ở đây $\sigma$ không phải là độ rộng toàn phần: một đường hình chuông giảm còn một nửa chiều cao ở cách tâm $1{,}18\sigma$, nên độ rộng toàn phần tại nửa chiều cao đỉnh của nó là $2{,}35\sigma$. Với hạt J/ψ, $\sigma$ gấp 335 lần độ rộng tự nhiên $\Gamma$, nên đỉnh chỉ cho thấy máy dò.
 
 @fig:cld-peaks vẽ ba vùng của phổ với các khoảng có độ rộng cố định, và một đường khớp cho mỗi vùng: một đường hình chuông trên một phông thẳng. Phép khớp làm cho tổng các bình phương độ lệch, mỗi bình phương chia cho số đếm, nhỏ nhất có thể.
 
@@ -44,7 +44,7 @@ Các phép khớp cho các tâm và độ rộng sau:
 | Υ(3S) | $10{,}343 \pm 0{,}011$ | | | 10,3551 |
 | Z | $90{,}83 \pm 0{,}04$ | 2,09 | 2,3 % | 91,188 |
 
-Trên phông, đỉnh J/ψ chứa khoảng 6500 sự kiện, đỉnh Υ(1S) khoảng 2400 và đỉnh Z khoảng 4000.
+Với hạt Z, $\sigma$ theo phép khớp chứa cả hai độ rộng. Độ rộng toàn phần tại nửa chiều cao đỉnh của nó, $2{,}35 \times 2{,}09 = \qty{4.9}{GeV}$, xấp xỉ gấp đôi độ rộng tự nhiên \qty{2.50}{GeV}, và phần còn lại do máy dò thêm vào. Trên phông, đỉnh J/ψ chứa khoảng 6500 sự kiện, đỉnh Υ(1S) khoảng 2400 và đỉnh Z khoảng 4000.
 
 ## Các tâm gần đến đâu
 

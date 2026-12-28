@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/09-collisions-and-decays/summary.md
-source_hash: "6fb64a0f"
+source_hash: "0032e6c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ reviewed_by: ""
 | $E'$ | năng lượng của photon tán xạ | @sec:cld-compton |
 | $\Gamma$ | độ rộng tự nhiên của một đỉnh theo năng lượng, $\hbar/\tau$ | @sec:cld-peaks |
 | $\tau$ | thời gian sống trung bình của một hạt | @sec:cld-peaks |
-| $\sigma$ | độ rộng của một đỉnh do máy dò thêm vào | @sec:cld-peaks |
+| $\sigma$ | độ rộng của một đỉnh trong dữ liệu, độ lệch chuẩn của một đường hình chuông | @sec:cld-peaks |
 | $N_\mathrm{b}$ | số sự kiện phông dưới một đỉnh, ước lượng từ các dải bên | @sec:cld-dimuon-lab |
 | $N_\mathrm{s}$ | số sự kiện trong một đỉnh, trên phông | @sec:cld-dimuon-lab |
 | $M_\mathrm{c}$ | điểm giữa của một cửa sổ khối lượng | @sec:cld-dimuon-lab |

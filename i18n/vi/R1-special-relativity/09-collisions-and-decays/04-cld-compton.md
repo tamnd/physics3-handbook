@@ -1,7 +1,7 @@
 ---
 title: Công thức Compton từ động lượng bốn chiều
 source: content/R1-special-relativity/09-collisions-and-decays/04-cld-compton.md
-source_hash: "18e0e323"
+source_hash: "c69fd4e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Electron nhận động năng $661{,}657 - 288{,}33 = \qty{373.33}{keV}$. Độn
 Phần $E'/E$ của năng lượng mà photon giữ lại sau tán xạ Compton trên một electron tự do đứng yên, theo góc $\theta$, tính bằng @eq:cld-compton-energy. Ba đường cong ứng với tia X K-alpha \qty{17.4}{keV} của molypden, tia gamma \qty{662}{keV} của caesium 137 và photon \qty{10}{MeV}. Ở năng lượng cao, photon trao phần lớn năng lượng cho electron ở mọi góc trừ các góc nhỏ.
 :::
 
-Cùng một công thức đúng cho mọi bia đứng yên. Khi đó khối lượng electron $m$ được thay bằng khối lượng của bia. Một proton có $h/m_\mathrm{p} c = \qty{1.3214}{fm}$, nhỏ hơn của electron 1836 lần. Một tia gamma \qty{662}{keV} bị một proton tự do tán xạ dưới góc $90°$ vẫn giữ \qty{661.53}{keV}.
+Cùng một công thức đúng cho mọi bia đứng yên. Khi đó khối lượng electron $m$ được thay bằng khối lượng của bia. Một proton có $h/m_\mathrm{p} c = \qty{1.3214}{fm}$, nhỏ hơn của electron 1836 lần. Một tia gamma \qty{661.657}{keV} bị một proton tự do tán xạ dưới góc $90°$ chỉ mất \qty{0.47}{keV}.
 
 Độ dịch có một ý nghĩa đơn giản trong hệ quy chiếu khối tâm. Ở đó, photon và electron có cùng khối lượng và cùng năng lượng toàn phần trước và sau va chạm. Theo @eq:cld-e1, mỗi hạt giữ nguyên năng lượng của nó, và va chạm chỉ làm quay hai động lượng. Photon chỉ đổi năng lượng trong phòng thí nghiệm, vì hệ quy chiếu khối tâm chuyển động dọc theo chùm tia và photon rời nó theo một hướng mới. Chương 10 xét sự thay đổi năng lượng theo hướng này như hiệu ứng Doppler.
 

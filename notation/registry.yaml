@@ -2271,7 +2271,7 @@ symbols:
     local:
       # R1 chapter 9, Collisions and decays
       - scope: R1/09-collisions-and-decays
-        meaning: 'the width of a peak that the detector adds, the standard deviation of a bell curve'
+        meaning: 'the width of a peak in the data, the standard deviation of a bell curve'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the standard deviation of the random error'

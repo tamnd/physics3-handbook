@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/R1-special-relativity/09-collisions-and-decays/07-cld-misconceptions.md
-source_hash: "0504e5a0"
+source_hash: "5395c5e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Một photon ở bất kì năng lượng nào cũng có khối lượng bất b
 :::
 
 ::: misconception mis:cld-one-mass (Một đỉnh là một hạt có đúng một khối lượng)
-Một hạt phân rã có khối lượng trải ra trên một độ rộng $\Gamma$, với $\Gamma \tau = \hbar$, trong đó $\tau$ là thời gian sống của nó (@sec:cld-peaks). Hạt Z rộng \qty{2.50}{GeV}. Máy dò còn làm mọi đỉnh rộng thêm: hạt J/ψ rộng \qty{0.093}{MeV}, nhưng đỉnh của nó trong dữ liệu CMS rộng khoảng \qty{31}{MeV}.
+Một hạt phân rã có khối lượng trải ra trên một độ rộng $\Gamma$, với $\Gamma \tau = \hbar$, trong đó $\tau$ là thời gian sống của nó (@sec:cld-peaks). Hạt Z rộng \qty{2.50}{GeV}. Máy dò còn làm mọi đỉnh rộng thêm: hạt J/ψ rộng \qty{0.093}{MeV}, nhưng đỉnh của nó trong dữ liệu CMS có $\sigma = \qty{31}{MeV}$, tức là độ rộng toàn phần tại nửa chiều cao đỉnh khoảng \qty{73}{MeV}.
 :::
 
 ::: misconception mis:cld-heights (Đỉnh cao nhất là hạt mà máy va chạm tạo ra nhiều nhất)

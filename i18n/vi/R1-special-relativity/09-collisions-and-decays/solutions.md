@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/09-collisions-and-decays/solutions.md
-source_hash: "efdbfa76"
+source_hash: "24c3777f"
 translator: agent
 reviewed_by: ""
 ---
@@ -245,7 +245,7 @@ $$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \fra
 :::
 
 ::: answer exr:cld-side-bands
-(a) $N_\mathrm{b} = 1206$, nên $N_\mathrm{s} = 1819$. (b) \qty{2.4}{MeV}. (c) Dải bên phía trên chứa một phần đỉnh Υ(2S), nên $N_\mathrm{s}$ ra nhỏ hơn thực tế khoảng 140.
+(a) $N_\mathrm{b} = 1206$, nên $N_\mathrm{s} = 1819$. (b) \qty{2.4}{MeV}. (c) Dải bên phía trên chứa một phần đỉnh Υ(2S), nên $N_\mathrm{s}$ ra nhỏ hơn thực tế khoảng 140. (d) Khoảng 2300, gần với con số 2400 của phép khớp.
 :::
 
 ::: solution exr:cld-side-bands
@@ -253,5 +253,7 @@ $$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \fra
 
 (b) Theo @eq:cld-peak-error, $\delta\bar{M}_\mathrm{s} = 0{,}102/\sqrt{1819} = 0{,}102/42{,}65 = \qty{0.0024}{GeV}$, tức là \qty{2.4}{MeV}.
 
-(c) Hạt Υ(2S) nằm ở \qty{10.023}{GeV}, và đỉnh của nó rộng khoảng \qty{0.11}{GeV}. Dải bên kết thúc cách nó một độ rộng, nên đuôi của đỉnh lấn vào dải. Phép khớp ở @fig:cld-peaks cho thấy khoảng 140 sự kiện của Υ(2S) nằm ở đó. Chúng bị tính là phông, nên $N_\mathrm{b}$ lớn hơn thực tế khoảng 140 và $N_\mathrm{s}$ nhỏ hơn thực tế khoảng 140, gần 1960 thay vì 1819. Giữa hai đỉnh gần nhau, không dải nào hoàn toàn thoát khỏi cả hai đỉnh, và một phép khớp cả ba đỉnh cùng lúc cho kết quả tốt hơn.
+(c) Trong tệp này hạt Υ(2S) nằm ở \qty{10.003}{GeV}, và đỉnh của nó có $\sigma$ khoảng \qty{0.11}{GeV}. Dải bên kết thúc ở dưới nó khoảng $1\sigma$, nên đuôi của đỉnh lấn vào dải. Phép khớp ở @fig:cld-peaks cho thấy khoảng 140 sự kiện của Υ(2S) nằm ở đó. Chúng bị tính là phông, nên $N_\mathrm{b}$ lớn hơn thực tế khoảng 140 và $N_\mathrm{s}$ nhỏ hơn thực tế khoảng 140, gần 1960 thay vì 1819. Giữa hai đỉnh gần nhau, không dải nào hoàn toàn thoát khỏi cả hai đỉnh, và một phép khớp cả ba đỉnh cùng lúc cho kết quả tốt hơn.
+
+(d) Sau khi hiệu chỉnh như ở (c), khoảng 1960 sự kiện nằm trong cửa sổ. Chúng là 86 phần trăm của đỉnh, nên cả đỉnh chứa khoảng $1960/0{,}86 = 2280$, tức là khoảng 2300 sự kiện. Phép khớp ở @sec:cld-peaks cho khoảng 2400.
 :::

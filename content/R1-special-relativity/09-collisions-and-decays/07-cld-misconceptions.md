@@ -17,7 +17,7 @@ A photon of any energy has the invariant mass zero, and a pair of particles with
 :::
 
 ::: misconception mis:cld-one-mass (A peak is a particle of exactly one mass)
-A particle that decays has a spread of masses, its width $\Gamma$, with $\Gamma \tau = \hbar$ for its lifetime $\tau$ (@sec:cld-peaks). The Z is \qty{2.50}{GeV} wide. The detector widens every peak further: the J/ψ is \qty{0.093}{MeV} wide, but its peak in the CMS data is about \qty{31}{MeV} wide.
+A particle that decays has a spread of masses, its width $\Gamma$, with $\Gamma \tau = \hbar$ for its lifetime $\tau$ (@sec:cld-peaks). The Z is \qty{2.50}{GeV} wide. The detector widens every peak further: the J/ψ is \qty{0.093}{MeV} wide, but its peak in the CMS data has $\sigma = \qty{31}{MeV}$, a full width at half height of about \qty{73}{MeV}.
 :::
 
 ::: misconception mis:cld-heights (The highest peak is the particle that the collider makes most often)

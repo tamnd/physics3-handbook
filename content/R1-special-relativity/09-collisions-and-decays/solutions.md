@@ -241,7 +241,7 @@ $$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \fra
 :::
 
 ::: answer exr:cld-side-bands
-(a) $N_\mathrm{b} = 1206$, so $N_\mathrm{s} = 1819$. (b) \qty{2.4}{MeV}. (c) The upper band holds part of the Υ(2S) peak, so $N_\mathrm{s}$ comes out too small, by about 140.
+(a) $N_\mathrm{b} = 1206$, so $N_\mathrm{s} = 1819$. (b) \qty{2.4}{MeV}. (c) The upper band holds part of the Υ(2S) peak, so $N_\mathrm{s}$ comes out too small, by about 140. (d) About 2300, near the 2400 of the fit.
 :::
 
 ::: solution exr:cld-side-bands
@@ -249,5 +249,7 @@ $$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \fra
 
 (b) By @eq:cld-peak-error, $\delta\bar{M}_\mathrm{s} = 0.102/\sqrt{1819} = 0.102/42.65 = \qty{0.0024}{GeV}$, or \qty{2.4}{MeV}.
 
-(c) The Υ(2S) sits at \qty{10.023}{GeV}, and its peak is about \qty{0.11}{GeV} wide. The band ends one width below it, so the tail of the peak reaches into the band. The fit of @fig:cld-peaks puts about 140 events of the Υ(2S) there. They count as background, so $N_\mathrm{b}$ is about 140 too large and $N_\mathrm{s}$ about 140 too small, near 1960 instead of 1819. Between two close peaks no band is free of both, and a fit of all three peaks at once does better.
+(c) The Υ(2S) sits at \qty{10.003}{GeV} in this file, and its peak has $\sigma$ of about \qty{0.11}{GeV}. The band ends about $1\sigma$ below it, so the tail of the peak reaches into the band. The fit of @fig:cld-peaks puts about 140 events of the Υ(2S) there. They count as background, so $N_\mathrm{b}$ is about 140 too large and $N_\mathrm{s}$ about 140 too small, near 1960 instead of 1819. Between two close peaks no band is free of both, and a fit of all three peaks at once does better.
+
+(d) With the correction of (c), about 1960 events lie in the window. They are 86 percent of the peak, so the whole peak holds about $1960/0.86 = 2280$, or about 2300 events. The fit of @sec:cld-peaks finds about 2400.
 :::
