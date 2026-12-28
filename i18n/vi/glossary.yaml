@@ -6187,6 +6187,16 @@ entries:
     home: M3
     source: university textbooks
     note: a continuous family of changes that leaves the Lagrangian unchanged up to a total derivative keeps a quantity
+  - en: apsidal angle
+    vi: góc cận viễn
+    home: M3
+    source: translation of the English term
+    note: the angle that an orbit turns from a near point to the next far point
+  - en: Bertrand's theorem
+    vi: định lí Bertrand
+    home: M3
+    source: university textbooks
+    note: only the inverse-square pull and the spring close every bound orbit
   - en: virtual work
     vi: công ảo
     home: M3
