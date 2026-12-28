@@ -43,7 +43,7 @@ Sách vở vẽ các hàm này theo hai cách. Quả cầu có chỗ đậm ch�
 Ba hình của trạng thái $\lvert 2, 0\rangle$. (a) Mật độ $|Y|^2$ theo góc $\theta$. Đường đứt nét là $1/4\pi$. (b) Vẫn mật độ ấy, vẽ bằng độ đậm nhạt trên quả cầu. (c) Vẫn mật độ ấy, vẽ thành hình khối, cắt qua trục $z$. Đoạn đỏ dài đúng bằng $|Y|^2$ theo hướng của nó.
 :::
 
-Hình khối có hai thùy lớn dọc theo trục và một cái vành nhỏ quanh thắt lưng. Rất dễ đọc sai hình này. Mặt ấy không phải là một bức tường, và hạt không nằm trên đó. Hình khối không nói gì về khoảng cách. Nó là một đồ thị cuốn quanh một điểm. Một thùy dài có nghĩa là "hay gặp theo hướng này", và chỉ có thế.
+Hình khối có hai thuỳ lớn dọc theo trục và một cái vành nhỏ quanh thắt lưng. Rất dễ đọc sai hình này. Mặt ấy không phải là một bức tường, và hạt không nằm trên đó. Hình khối không nói gì về khoảng cách. Nó là một đồ thị cuốn quanh một điểm. Một thuỳ dài có nghĩa là "hay gặp theo hướng này", và chỉ có thế.
 
 ::: example ex:agm-cones (Gần trục thì hay gặp đến đâu?)
 Một người tìm hạt theo mọi hướng lệch khỏi trục $z$ chưa đến $45°$, ở phía trên hay ở phía dưới. Nếu $l = 1$ thì hạt ở đó thường xuyên đến đâu?
@@ -87,7 +87,7 @@ $$ Y_l^{m_l}(180° - \theta,\; \phi + 180°) = (-1)^l\;Y_l^{m_l}(\theta, \phi) .
 Bạn đã biết điều này dưới tên tính chẵn lẻ (@sec:sst-shape). Khi $l$ chẵn, hai phía có cùng dấu, khi $l$ lẻ thì trái dấu, @fig:agm-parity. Dù thế nào thì mật độ ở hai phía cũng bằng nhau. Cái dấu trở nên quan trọng ngay khi ánh sáng xen vào (@sec:agm-molecule).
 
 ::: figure fig:agm-parity {fig=q2-07-parity width=1}
-Các hình cắt qua trục $z$ của ba trạng thái có $m_l = 0$. Độ dài của đoạn thẳng theo mỗi hướng là $|Y|$, còn các dấu là dấu của $Y$. Hãy đi từ một thùy, qua tâm, sang phía bên kia. (a) $l = 1$: dấu thay đổi. (b) $l = 2$: dấu giữ nguyên. (c) $l = 3$: dấu thay đổi.
+Các hình cắt qua trục $z$ của ba trạng thái có $m_l = 0$. Độ dài của đoạn thẳng theo mỗi hướng là $|Y|$, còn các dấu là dấu của $Y$. Hãy đi từ một thuỳ, qua tâm, sang phía bên kia. (a) $l = 1$: dấu thay đổi. (b) $l = 2$: dấu giữ nguyên. (c) $l = 3$: dấu thay đổi.
 :::
 
 ## Mọi hàm trên quả cầu

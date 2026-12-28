@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:agm-radial
 1. Trong $\psi$ có $u/r$. Nếu $u$ không tiến đến không, $\psi$ sẽ vô cùng lớn ở tâm. Nếu $u$ tiến đến không như $r$ thì $u/r$ vẫn hữu hạn và không nhất thiết bằng không.
 2. Có, số hạng ấy là $3\hbar^2/mr^2$. Không có lực nào tác dụng. Số hạng này là động năng của chuyển động quanh tâm.
-3. Mức tách ra. Trạng thái có $m_l = 0$ có hai thùy nằm dọc theo trục ngắn. Nó bị ép lại và đi lên. Hai trạng thái có $m_l = \pm 1$ vẫn chung một năng lượng, vì quả cầu vẫn tròn quanh $z$.
+3. Mức tách ra. Trạng thái có $m_l = 0$ có hai thuỳ nằm dọc theo trục ngắn. Nó bị ép lại và đi lên. Hai trạng thái có $m_l = \pm 1$ vẫn chung một năng lượng, vì quả cầu vẫn tròn quanh $z$.
 :::
 
 ::: answer chk:agm-molecule

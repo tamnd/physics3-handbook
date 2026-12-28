@@ -13,7 +13,7 @@ Sao chổi Halley rơi về phía Mặt Trời hàng chục năm mà không bao 
 Giả sử thế năng chỉ phụ thuộc vào khoảng cách $r$. Lực hấp dẫn là như thế, và lực mà hạt nhân kéo electron cũng vậy. Theo Mục 2, năng lượng, $L^2$ và $L_z$ có thể cùng xác định. Vậy ta tìm những trạng thái có dạng "hàm của khoảng cách nhân với hàm điều hoà cầu". Động năng làm gì với một tích như thế?
 
 ::: derivation der:agm-side-step (Động năng tại một điểm)
-Hãy chọn trục $z$ sao cho nó đi qua điểm mà ta đang xét, ở khoảng cách $r$ kể từ tâm. Ta được tùy ý chọn các trục, nên không mất gì cả. Ta cần các đạo hàm bậc hai theo $x$, $y$ và $z$.
+Hãy chọn trục $z$ sao cho nó đi qua điểm mà ta đang xét, ở khoảng cách $r$ kể từ tâm. Ta được tuỳ ý chọn các trục, nên không mất gì cả. Ta cần các đạo hàm bậc hai theo $x$, $y$ và $z$.
 
 *Theo $z$.* Đây là hướng đi thẳng ra xa tâm. Đạo hàm là $\partial^2\psi/\partial r^2$.
 
@@ -60,7 +60,7 @@ Ba thế năng đã cộng thêm hàng rào li tâm, với $l = 0$, 1 và 2. (a)
 Gặp một bức tường như thế, sóng cư xử ra sao? Gần tâm, hàng rào lớn hơn $U$ và $E$ rất nhiều, nên ta hãy quên hai đại lượng này đi.
 
 ::: derivation der:agm-near-centre (Hàm ở gần tâm)
-Từ @eq:agm-radial chỉ còn lại $u'' = l(l + 1)\,u/r^2$. Hãy thử một lũy thừa, $u = r^s$. Khi đó $s(s - 1) = l(l + 1)$. Một nghiệm là $s = l + 1$, nghiệm kia là $s = -l$.
+Từ @eq:agm-radial chỉ còn lại $u'' = l(l + 1)\,u/r^2$. Hãy thử một luỹ thừa, $u = r^s$. Khi đó $s(s - 1) = l(l + 1)$. Một nghiệm là $s = l + 1$, nghiệm kia là $s = -l$.
 
 Nếu $l \ge 1$ thì nghiệm thứ hai ra vô cùng ở tâm, nên bị loại. Với $l = 0$ nó là một hằng số, và như thế thì trái với quy tắc $u(0) = 0$. Vậy
 $$ u \propto r^{\,l + 1} , \qquad \psi \propto r^{\,l}\;Y_l^{m_l} \qquad \text{khi } r \text{ nhỏ} . $$ {#eq:agm-near-centre}

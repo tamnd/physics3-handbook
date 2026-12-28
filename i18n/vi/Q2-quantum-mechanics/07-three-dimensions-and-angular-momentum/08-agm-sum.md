@@ -30,7 +30,7 @@ là một quả tạ nằm dọc theo $\mathbf{n}$. Với nó, thành phần c�
 
 Giả sử hạt ở một trong ba trạng thái, mỗi trạng thái với cùng xác suất. Bạn hay gặp nó nhất ở hướng nào? Hãy cộng bình phương của ba quả tạ:
 $$ p_x^2 + p_y^2 + p_z^2 = \frac{3}{4\pi}\;\frac{x^2 + y^2 + z^2}{r^2} = \frac{3}{4\pi} . $$
-Không có hướng nào như thế cả. Các thùy lấp vừa khít chỗ trống của nhau. Điều này đúng cho mọi cột, @fig:agm-full-shell.
+Không có hướng nào như thế cả. Các thuỳ lấp vừa khít chỗ trống của nhau. Điều này đúng cho mọi cột, @fig:agm-full-shell.
 
 ::: derivation der:agm-full (Tổng trên một cột)
 Hãy quay các trục. Mỗi trạng thái của hệ trục mới là một tổng của $2l + 1$ trạng thái cũ, và ngược lại. Cả hai bộ đều là cơ sở của cùng một không gian $2l + 1$ chiều.
@@ -45,7 +45,7 @@ $$ \sum_{m_l = -l}^{l} \bigl|Y_l^{m_l}(\theta, \phi)\bigr|^2 = \frac{2l + 1}{4\p
 Mật độ của năm trạng thái có $l = 2$ theo góc tính từ trục, xếp chồng lên nhau. Trạng thái nào cũng có đồi và thung lũng. Tổng của chúng thì phẳng.
 :::
 
-Các nguyên tử dùng đến quy tắc này. Nếu mỗi trạng thái của một cột đều có đủ electron thì nguyên tử không có thùy nào và không ưu tiên hướng nào. Nó là một quả cầu. Neon và argon là những nguyên tử như thế, và chúng hầu như không liên kết với chất nào. Một nguyên tử còn trống một trạng thái thì có chỗ khuyết ở một hướng, và một nguyên tử bên cạnh có thể bám vào đó. Chương 10 sẽ trở lại chuyện này.
+Các nguyên tử dùng đến quy tắc này. Nếu mỗi trạng thái của một cột đều có đủ electron thì nguyên tử không có thuỳ nào và không ưu tiên hướng nào. Nó là một quả cầu. Neon và argon là những nguyên tử như thế, và chúng hầu như không liên kết với chất nào. Một nguyên tử còn trống một trạng thái thì có chỗ khuyết ở một hướng, và một nguyên tử bên cạnh có thể bám vào đó. Chương 10 sẽ trở lại chuyện này.
 
 ## Nam châm thứ hai
 
