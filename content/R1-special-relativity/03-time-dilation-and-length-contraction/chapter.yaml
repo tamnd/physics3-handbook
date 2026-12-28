@@ -1,7 +1,7 @@
 title: Time dilation and length contraction
 budget: 30
-concepts: [time-dilation, mean-life-of-a-moving-particle, length-contraction]
-figures: [r1-03-opening, r1-03-reciprocal, r1-03-fs-setup, r1-03-fs-counts, r1-03-survival, r1-03-ring, r1-03-ring-decay, r1-03-rod, r1-03-two-frames]
-sims: []
+concepts: [time-dilation, mean-life-of-a-moving-particle, length-contraction, terrell-rotation]
+figures: [r1-03-opening, r1-03-reciprocal, r1-03-fs-setup, r1-03-fs-counts, r1-03-survival, r1-03-ring, r1-03-ring-decay, r1-03-rod, r1-03-two-frames, r1-03-terrell, r1-03-lab-setup, r1-03-lab-counts]
+sims: [muons]
 data: [frisch-smith-1963, bailey-1977]
-sources: [rossi1941, frisch1963, bailey1977, navas2024, taylor1992, french1968, morin2017]
+sources: [rossi1941, frisch1963, bailey1977, navas2024, taylor1992, french1968, morin2017, terrell1959, penrose1959, axani2018, reyna2006]
