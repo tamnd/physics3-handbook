@@ -52,7 +52,7 @@ $$ \Delta v = \frac{\qty{3.45e6}{kg m/s}}{\qty{4.5e9}{kg} + \qty{579.4}{kg}} = \
 DART and Dimorphos, not to scale. (a) DART hits Dimorphos nearly head on. (b) The ejecta carry momentum backward, so Dimorphos gets more momentum than DART brought.
 :::
 
-The orbital period of Dimorphos fell from \qty{11.92}{h} to \qty{11.37}{h}, 33 minutes shorter [@thomas2023]. From this, @cheng2023 find a change of velocity of \qty{2.70}{mm/s} along the track, about 3.5 times the estimate. The extra came from recoil. The hit threw rock and dust, the ejecta, back along the path of DART, so Dimorphos got extra momentum forward. In this simple picture the ejecta carried about 2.5 times the momentum of DART. The factor depends on the assumed density, and @cheng2023 give 2.2 to 4.9 for densities from 1500 to \qty{3300}{kg/m^3}.
+The orbital period of Dimorphos fell from \qty{11.92}{h} to \qty{11.37}{h}, 33 minutes shorter [@thomas2023]. From this, @cheng2023 find a change of velocity of \qty{2.70}{mm/s} along the track, about 3.5 times the estimate. The extra came from recoil. The hit threw rock and dust, the ejecta, back along the path of DART, so Dimorphos got extra momentum forward. In this simple picture the ejecta carried about 2.5 times the momentum of DART. A fuller calculation by @cheng2023 gives 3.61 in place of 3.5. The value depends on the assumed density of Dimorphos, from 2.2 to 4.9 for densities from 1500 to \qty{3300}{kg/m^3}.
 
 ::: check chk:mom-recoil
 1. A rifle of \qty{4.0}{kg} fires a bullet of \qty{0.010}{kg} at \qty{400}{m/s}. Find the recoil velocity of the rifle.

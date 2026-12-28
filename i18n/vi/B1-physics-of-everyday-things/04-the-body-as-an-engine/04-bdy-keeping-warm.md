@@ -1,7 +1,7 @@
 ---
 title: Giữ ấm và giữ mát
 source: content/B1-physics-of-everyday-things/04-the-body-as-an-engine/04-bdy-keeping-warm.md
-source_hash: "a3b1edf9"
+source_hash: "4e93857f"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,7 +129,7 @@ Công thức đúng với $T_\mathrm{a} \le \qty{0}{°C}$ và $v_{10} \ge \qty{5
 Chỉ số gió lạnh $T_\mathrm{wc}$ theo tốc độ gió $v_{10}$ ở độ cao $\qty{10}{m}$, theo @eq:bdy-wind-chill, với không khí ở $0$, $-10$, $-20$ và $\qty{-30}{°C}$ [@eccc2023windchill]. Công thức đúng từ $\qty{5}{km/h}$ và với không khí ở hoặc dưới $\qty{0}{°C}$. Chấm đánh dấu $\qty{-19.5}{°C}$ ở $\qty{-10}{°C}$ và $\qty{30}{km/h}$.
 :::
 
-Chỉ số gió lạnh không phải là nhiệt độ của bất kì vật nào. Một chiếc khăn ướt, một chiếc ô tô hay một chai nước trong gió nguội đi nhanh hơn, nhưng không bao giờ xuống dưới nhiệt độ của không khí, trừ khi nước bay hơi khỏi nó. Chỉ số gió lạnh mô tả tốc độ mất nhiệt của da trần, qua nhiệt độ của không khí lặng gió sẽ cho cùng mức mất nhiệt đó.
+Chỉ số gió lạnh không phải là nhiệt độ của bất kì vật nào. Một hòn đá, một chiếc ô tô hay một chai nước trong gió nguội đi nhanh hơn, nhưng không bao giờ xuống dưới nhiệt độ của không khí, trừ khi nước bay hơi khỏi nó. Chỉ số gió lạnh mô tả tốc độ mất nhiệt của da trần, qua nhiệt độ của không khí lặng gió sẽ cho cùng mức mất nhiệt đó.
 
 ::: check chk:bdy-keeping-warm
 1. Hãy kể tên ba cách mà nhiệt rời khỏi da, và cho biết cách nào vẫn hoạt động khi không khí ấm hơn da.

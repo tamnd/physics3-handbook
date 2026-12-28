@@ -1,0 +1,63 @@
+# Q2, chapter 3, fig:tnl-alpha-hill. The 82 nuclei of fig:tnl-opening, in the order of the energy Q; n is the place in the
+# list. r2 is the outer edge of the hill, g the Gamow factor G, lc and lm are the powers of ten of the computed and of the
+# measured half-life in seconds. The computed one is that of eq:tnl-alpha-life with r_0 = 1.46 fm.
+inputs:
+  - key: n
+    label:
+      en: "Nucleus, from the smallest energy (1, thorium 232) to the largest (82, hassium 264)"
+      vi: "Hạt nhân, từ năng lượng nhỏ nhất (1, thori 232) đến lớn nhất (82, hassi 264)"
+    min: 1
+    max: 82
+    step: 1
+    start: 73
+readout:
+  - key: q
+    label:
+      en: "Energy Q of the decay, in MeV"
+      vi: "Năng lượng phân rã Q, tính bằng MeV"
+    digits: 2
+  - key: r2
+    label:
+      en: "Outer edge of the hill, in fm"
+      vi: "Mép ngoài của đồi, tính bằng fm"
+    digits: 1
+  - key: g
+    label:
+      en: "Gamow factor G"
+      vi: "Hệ số Gamow G"
+    digits: 1
+  - key: lc
+    label:
+      en: "Computed half-life: 10 to the power, in s"
+      vi: "Chu kì bán rã tính được: luỹ thừa của 10, theo giây"
+    digits: 1
+  - key: lm
+    label:
+      en: "Measured half-life: 10 to the power, in s"
+      vi: "Chu kì bán rã đo được: luỹ thừa của 10, theo giây"
+    digits: 1
+say:
+  good:
+    en: "The computed half-life agrees with the measured one to better than a factor of 4."
+    vi: "Chu kì bán rã tính được chỉ lệch giá trị đo dưới 4 lần."
+  short:
+    en: "The model lets this nucleus decay too fast, by a factor between 4 and 100."
+    vi: "Mô hình cho hạt nhân này phân rã nhanh hơn thực tế, từ 4 đến 100 lần."
+  far:
+    en: "The two half-lives are far apart. The text says what may be wrong with this one."
+    vi: "Hai chu kì bán rã khác nhau rất xa. Trong bài có nói trường hợp này có thể sai ở đâu."
+checks:
+  - in: {}
+    out: {q: 8.9542, r2: 26.373565254294075, g: 33.62724175958572, lc: -6.638702579753225, lm: -6.531062194334538, say: good}
+  - in: {n: 1}
+    out: {q: 4.0816, r2: 62.0917659741278, g: 90.48388636370854, lc: 18.23807280402322, lm: 17.645225711535414, say: good}
+  - in: {n: 12}
+    out: {q: 5.4075, r2: 43.671600184928344, g: 62.703696668187085, lc: 6.0971179924957095, lm: 7.077731179652392, say: short}
+  - in: {n: 7}
+    out: {q: 4.8707, r2: 50.849753423532555, g: 74.1517381982226, lc: 11.10276872067934, lm: 10.703205370695485, say: good}
+  - in: {n: 82}
+    out: {q: 10.5908, r2: 28.82430732333724, g: 40.59814057899108, lc: -3.6146063655032226, lm: 0, say: far}
+  - in: {n: 40}
+    out: {q: 6.6779, r2: 37.08858982614295, g: 52.97127078999043, lc: 1.8329816676351673, lm: 1.5263392773898439, say: good}
+  - in: {n: 78}
+    out: {q: 9.5258, r2: 26.00032480211636, g: 33.52440360130244, lc: -6.693967132139827, lm: -6.76447155309245, say: good}

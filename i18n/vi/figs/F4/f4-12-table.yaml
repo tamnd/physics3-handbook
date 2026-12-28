@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-12-table.py in Vietnamese.
+'(a) Two tables of two by two numbers, one above the other, joined by a downward arrow marked by the rule. The upper one, for east and north, has 120 in the lower right corner and zeros elsewhere. The lower one, for the runway axes, has 90.0 and 30.0 on the diagonal and 52.0 off it. (b) The same upper table, joined by an arrow marked by the recipe to a lower table with 90.0 and 30.0 on the diagonal and highlighted zeros off it, where the rule demands 52.0.': '(a) Hai bảng số hai hàng hai cột, bảng này trên bảng kia, nối với nhau bằng một mũi tên chỉ xuống ghi theo quy tắc. Bảng trên, cho các trục đông và bắc, có 120 ở góc dưới bên phải và các số không ở những chỗ còn lại. Bảng dưới, cho các trục của đường băng, có 90,0 và 30,0 trên đường chéo và 52,0 ngoài đường chéo. (b) Cùng bảng trên đó, nối bằng một mũi tên ghi theo cách lập với một bảng dưới có 90,0 và 30,0 trên đường chéo và các số không được tô nổi ngoài đường chéo, ở chỗ quy tắc đòi 52,0.'
+'by the recipe': 'theo cách lập'
+'by the rule': 'theo quy tắc'
+'east and north': 'đông và bắc'
+'runway axes': 'trục đường băng'
+'(a)~a tensor': '(a)~một tenxơ'
+'(b)~not a tensor': '(b)~không phải tenxơ'

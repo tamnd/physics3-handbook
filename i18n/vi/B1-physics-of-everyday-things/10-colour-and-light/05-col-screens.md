@@ -26,7 +26,7 @@ Một màn hình điện thoại có 460 điểm ảnh mỗi inch, tức $\qty{2
 *Lời giải.* Các điểm ảnh cách nhau $\qty{25.4}{mm}/460 = \qty{0.0552}{mm}$. Một phút góc bằng $(1/60) \times \pi/180 = 2{,}909 \times 10^{-4}$ radian. Với một góc nhỏ, khoảng cách bằng kích thước chia cho góc:
 $$ L = \frac{\qty{0.0552}{mm}}{2.909 \times 10^{-4}} = \qty{190}{mm} . $$
 
-*Kiểm tra.* Ta cầm điện thoại cách mắt khoảng $\qty{300}{mm}$, xa hơn $\qty{190}{mm}$. Vậy các điểm ảnh hòa vào nhau và trang trông mịn, đúng như ta thấy. Giọt nước ở phần mở đầu, về hiệu quả, đưa mắt lại đủ gần để thấy chúng.
+*Kiểm tra.* Ta cầm điện thoại cách mắt khoảng $\qty{300}{mm}$, xa hơn $\qty{190}{mm}$. Vậy các điểm ảnh hoà vào nhau và trang trông mịn, đúng như ta thấy. Giọt nước ở phần mở đầu, về hiệu quả, đưa mắt lại đủ gần để thấy chúng.
 :::
 
 ## Những màu một màn hình hiện được

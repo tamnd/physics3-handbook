@@ -32,5 +32,5 @@ def bowl(a, b, c):
     h = ph.Frame(c, (0, 1.7), (0, 0.10), box=(0, 0, 2.4, 2.0))
     h.axes("t", r"\rho^2\dot\phi", xunit="s", yunit="m^2/s", xticks=[0, 0.5, 1, 1.5], yticks=[0, 0.05, 0.10])
     h.curve((TS[P], RHO[P] ** 2 * PHD[P]), color="series2", width=style.VECTOR)
-    c.label(h(0.85, k.LZ), r"0.078", pos="above", gap=3, color="series2")
+    c.label(h(1.7, k.LZ), r"0.078", pos="below left", gap=3, color="series2")
     c.caption = "momentum per mass"

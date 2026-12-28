@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở một bữa tiệc sinh nhật, một người cha và một đứa con nhỏ hát cùng một bài. Giọng ông thấp hơn giọng con một quãng tám, ở một nửa tần số, vậy mà họ có vẻ hát cùng những nốt. Trên một cây guitar, hãy gảy dây A buông rồi gảy cùng dây đó khi bấm ở phím đàn thứ mười hai. Hai nốt hòa vào nhau tốt đến mức chúng được đặt cùng một chữ cái. Những cặp khác nghe chói, như hai nốt kề nhau của một cây piano gõ cùng lúc. Vì sao một số cặp nốt nghe êm khi vang cùng nhau, và vì sao một cây guitar có mười hai phím đàn cho một quãng tám?
+Ở một bữa tiệc sinh nhật, một người cha và một đứa con nhỏ hát cùng một bài. Giọng ông thấp hơn giọng con một quãng tám, ở một nửa tần số, vậy mà họ có vẻ hát cùng những nốt. Trên một cây guitar, hãy gảy dây A buông rồi gảy cùng dây đó khi bấm ở phím đàn thứ mười hai. Hai nốt hoà vào nhau tốt đến mức chúng được đặt cùng một chữ cái. Những cặp khác nghe chói, như hai nốt kề nhau của một cây piano gõ cùng lúc. Vì sao một số cặp nốt nghe êm khi vang cùng nhau, và vì sao một cây guitar có mười hai phím đàn cho một quãng tám?
 
 ## Những nốt có chung hoạ âm
 
@@ -30,7 +30,7 @@ Hai âm thuần $\qty{440}{Hz}$ và $\qty{443}{Hz}$ trong một giây, và tổn
 
 Phách chậm, vài lần mỗi giây, nghe như một nhịp đập. Phách nhanh hơn, vài chục lần mỗi giây, nhòe thành một âm chói và chua. Vậy hai nốt nghe chói khi vang cùng nhau nếu các hoạ âm của chúng gần trùng nhưng lệch vài chục héc.
 
-Người chơi guitar lên dây bằng phách. Bấm dây E trầm ở phím đàn thứ năm, chỗ phải cho nốt A2, và gảy nó cùng với dây A buông. Nếu hai nốt lệch nhau $\qty{2}{Hz}$, bạn nghe hai phách mỗi giây. Vặn khóa đàn của dây E một chút. Nếu phách chậm lại, cứ vặn tiếp tới khi chúng dừng. Nếu chúng nhanh lên, hãy vặn theo chiều ngược lại.
+Người chơi guitar lên dây bằng phách. Bấm dây E trầm ở phím đàn thứ năm, chỗ phải cho nốt A2, và gảy nó cùng với dây A buông. Nếu hai nốt lệch nhau $\qty{2}{Hz}$, bạn nghe hai phách mỗi giây. Vặn khoá đàn của dây E một chút. Nếu phách chậm lại, cứ vặn tiếp tới khi chúng dừng. Nếu chúng nhanh lên, hãy vặn theo chiều ngược lại.
 
 ## Mười hai quãng năm không bằng bảy quãng tám
 

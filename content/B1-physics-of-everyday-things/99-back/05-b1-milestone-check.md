@@ -2,7 +2,7 @@
 title: The milestone check
 ---
 
-Each chapter of this book ends with a lab that measures its effect. This page puts the twelve results side by side, each with the model that it tests. Before you read a row, find the number of your own run, or redo the sample analysis of the lab on paper. If a row puzzles you, read the lab again.
+Each chapter of this book ends with a lab that measures its effect. This part puts the twelve results side by side, each with the model that it tests. Before you read a row, find the number of your own run, or redo the sample analysis of the lab on paper. If a row puzzles you, read the lab again.
 
 The numbers below come from the sample records of the labs, which are simulated readings, not a measurement. A computer made each record from the model with a known input and added a random error. So a row shows that the method finds the input again, and how well. Only your own readings can test the model itself. The cup and the airport of Chapter 11 are the one exception: the airport reports are real, and only the cup readings are simulated.
 

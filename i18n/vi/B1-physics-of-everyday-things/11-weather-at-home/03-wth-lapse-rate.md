@@ -1,7 +1,7 @@
 ---
 title: Không khí bốc lên
 source: content/B1-physics-of-everyday-things/11-weather-at-home/03-wth-lapse-rate.md
-source_hash: "4155d24f"
+source_hash: "dc37898e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \frac{\mathrm{d}T}{T} = \frac{\gamma - 1}{\gamma}\,\frac{\mathrm{d}p}{p} . $$
 $$ \mathrm{d}T = -\frac{\gamma - 1}{\gamma}\,\frac{Mg}{R}\,\mathrm{d}z . $$
 Không khí khô chủ yếu là nitơ và ôxi, những phân tử hai nguyên tử có $\gamma = 7/5$. Vậy $(\gamma - 1)/\gamma = 2/7$, và nhiệt dung riêng đẳng áp của không khí khô là $c_p = 7R/(2M)$. Thừa số đứng trước $\mathrm{d}z$ là $g/c_p$. Tốc độ nguội đi của một khối khí khô khi bốc lên là [gradien đoạn nhiệt khô]{.idx}
 $$ \Gamma_\mathrm{d} = -\frac{\mathrm{d}T}{\mathrm{d}z} = \frac{g}{c_p} . $$ {#eq:wth-dry-lapse}
-Ở đây chữ "khô" chỉ có nghĩa là không có hơi nước ngưng tụ. Hơi nước trong khối khí làm $c_p$ thay đổi chưa tới một phần trăm.
+Ở đây chữ "khô" chỉ có nghĩa là không có hơi nước ngưng tụ. Hơi nước trong khối khí làm $c_p$ tăng tới khoảng hai phần trăm, trong không khí ẩm của mùa hè Hà Nội.
 
 Kết quả này có một ý nghĩa dễ hiểu về năng lượng. Viết lại, nó nói rằng $c_p T + gz$ giữ nguyên cho mỗi kilôgam của khối khí. Khối khí trả cho mỗi mét độ cao bằng nhiệt, với mức $g$ jun cho mỗi kilôgam [@wallace2006].
 
@@ -85,7 +85,7 @@ Quy tắc này cũng trả lời dự đoán thứ hai ở đầu chương. Vào
 
 : Chân của lớp mây thấp nhất ở Nội Bài ngày 5 tháng 7 năm 2024 [@smith2011]. Cột cuối áp dụng @eq:wth-cloud-base cho nhiệt độ và điểm sương trong bản tin. Các bản tin cho độ cao theo hàng trăm foot, nên 1250 m là 4100 ft. {#tbl:wth-july5}
 
-Từ cuối buổi sáng tới cuối buổi chiều, quy tắc lệch khỏi bản tin không quá $\qty{150}{m}$. Các bản tin làm tròn nhiệt độ tới độ nguyên, và riêng điều đó đã làm quy tắc bất định khoảng $\qty{90}{m}$.
+Từ cuối buổi sáng tới cuối buổi chiều, quy tắc lệch khỏi bản tin không quá $\qty{150}{m}$. Các bản tin làm tròn nhiệt độ tới độ nguyên, và riêng điều đó đã làm quy tắc bất định khoảng $\qty{50}{m}$, và nhiều nhất $\qty{125}{m}$.
 
 ## Mây của cả một năm
 

@@ -55,5 +55,5 @@ def two_pictures(a, b):
     g.point(LC, db(lp(1.0)), r=1.5, color="accent")
     b.path([g(LC, -3), g(LC, -60)], color="accent", width=style.CONSTR)
     b.label(g(LC, -3), r"-3\ \mathrm{dB}", pos="below left", size="footnotesize")
-    b.label(g(LC, -45), r"f_\mathrm{c} = 1.59\ \mathrm{kHz}", pos="right", size="footnotesize", color="accent")
+    b.label(g(LC, -30), r"f_\mathrm{c} = 1.59\ \mathrm{kHz}", pos="left", size="footnotesize", color="accent")
     b.caption = "the frequency response"

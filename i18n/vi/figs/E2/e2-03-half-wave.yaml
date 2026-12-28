@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-03-half-wave.py in Vietnamese.
+'Two panels. The first is a circuit: a source of a sine on the left, a diode along the top wire pointing right, and a load resistor R L on the right. The second is a graph of voltage against time over 40 milliseconds. A thin sine swings between plus and minus 12.7 volts. A thick line follows the positive half-cycles about 1 volt lower, peaking at 11.7 volts, and stays at zero during the negative half-cycles.': 'Hai hình. Hình thứ nhất là một mạch điện: bên trái là nguồn hình sin, dọc dây trên là điốt hướng sang phải, bên phải là điện trở tải R L. Hình thứ hai là đồ thị hiệu điện thế theo thời gian trong 40 mili giây. Một đường hình sin nét mảnh dao động giữa cộng và trừ 12,7 vôn. Một đường nét đậm bám theo các nửa chu kì dương nhưng thấp hơn khoảng 1 vôn, đạt đỉnh 11,7 vôn, và nằm ở không trong các nửa chu kì âm.'
+'(a)~the circuit': '(a)~mạch điện'
+'(b)~the voltages': '(b)~các hiệu điện thế'
+'source': 'nguồn'
+'load': 'tải'
