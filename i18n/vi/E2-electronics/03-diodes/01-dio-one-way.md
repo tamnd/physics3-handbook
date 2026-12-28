@@ -1,7 +1,7 @@
 ---
 title: Chiếc van cho dòng điện
 source: content/E2-electronics/03-diodes/01-dio-one-way.md
-source_hash: "ba06d845"
+source_hash: "85305424"
 translator: agent
 reviewed_by: ""
 ---

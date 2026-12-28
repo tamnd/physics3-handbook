@@ -1,7 +1,7 @@
 ---
 title: Định luật hàm mũ
 source: content/E2-electronics/03-diodes/02-dio-shockley.md
-source_hash: "db9f3e2a"
+source_hash: "abb45a5c"
 translator: agent
 reviewed_by: ""
 ---
