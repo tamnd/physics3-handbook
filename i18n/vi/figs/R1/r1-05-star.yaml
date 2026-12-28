@@ -1,0 +1,7 @@
+# The labels of figs/R1/r1-05-star.py in Vietnamese.
+'star': 'ngôi sao'
+'ship': 'tàu'
+'now for the ship': 'lúc này đối với tàu'
+'now at $0.6c$': 'lúc này ở $0{,}6c$'
+'light': 'ánh sáng'
+'A spacetime diagram of the frame of the Earth, with x across from 0 to 6 light years and c t up from 0 to 6 years. The star rests at x equal to 5, and a dot E on its world line at c t equal to 3 marks the explosion. The world line of the ship leaves the origin O and leans to the right. Three lines leave O to the right: the x prime axis of the ship, which rises with the slope 0.8 and passes above E at an open dot at c t equal to 4, labelled now for the ship; a dashed line through E, labelled now at 0.6 c; and a grey dashed ray of light, which reaches the star at a grey dot at c t equal to 5.': 'Một giản đồ không thời gian trong hệ quy chiếu của Trái Đất, x theo phương ngang từ 0 tới 6 năm ánh sáng và c t theo phương đứng từ 0 tới 6 năm. Ngôi sao đứng yên tại x bằng 5, và một chấm E trên đường vũ trụ của nó tại c t bằng 3 đánh dấu vụ nổ. Đường vũ trụ của tàu rời gốc O và nghiêng sang phải. Ba đường rời O sang phải: trục x phẩy của tàu, đi lên với hệ số góc 0,8 và đi phía trên E tại một chấm rỗng ở c t bằng 4, được ghi là lúc này đối với tàu; một đường đứt nét qua E, được ghi là lúc này ở 0,6 c; và một tia sáng đứt nét màu xám, tới ngôi sao tại một chấm xám ở c t bằng 5.'
