@@ -1,0 +1,9 @@
+key: android-motion-sensors
+type: web
+authors: [Android Developers]
+title: Motion sensors
+publisher: Google
+url: https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion
+accessed: 2026-12-29
+open: true
+note: The guide to the motion sensors of Android. It says that the gyroscope measures the rate of rotation in rad/s about the x, y and z axes of the device, and that a rotation is positive when it is counterclockwise, seen from a point on the positive part of the axis. S15 Chapter 10 uses it in its notes.

@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-07-lab.py in Vietnamese.
+'leapfrog': 'nhảy cóc'
+'small swings': 'dao động nhỏ'
+'(a)~the gyroscope, simulated': '(a)~con quay hồi chuyển, mô phỏng'
+'(b)~period against amplitude': '(b)~chu kì theo biên độ'
+'Two panels. Left: the rate of turn in rad/s, from -6 to 6, against the time from 0 to 8 s. The line is flat at 0 with a little scatter until 1 s, then swings smoothly down and up between about -5 and 5 rad/s; about three and a half whole swings fill the time from 1 to 8 s. Right: the period in s, from 1.7 to 2.1, against the amplitude from 78 to 91 degrees. Accent dots rise from about 1.97 s at 79 degrees to 2.05 s at 89.5 degrees and lie on a rising black curve labelled leapfrog. A dashed horizontal line at 1.737 s, labelled small swings, runs far below them.': 'Hai hình. Bên trái: tốc độ quay tính bằng rad/s, từ −6 đến 6, theo thời gian từ 0 đến 8 s. Đường nằm ngang ở mức 0 với một chút phân tán cho tới 1 s, rồi dao động đều xuống và lên giữa khoảng −5 và 5 rad/s; khoảng ba dao động rưỡi lấp đầy thời gian từ 1 đến 8 s. Bên phải: chu kì tính bằng s, từ 1,7 đến 2,1, theo biên độ từ 78 đến 91 độ. Các chấm màu nhấn đi lên từ khoảng 1,97 s ở 79 độ tới 2,05 s ở 89,5 độ và nằm trên một đường cong đen đi lên có nhãn nhảy cóc. Một đường ngang đứt nét ở 1,737 s, có nhãn dao động nhỏ, nằm rất xa bên dưới các chấm.'

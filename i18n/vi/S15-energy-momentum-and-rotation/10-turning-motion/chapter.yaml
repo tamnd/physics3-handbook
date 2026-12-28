@@ -1,0 +1,11 @@
+title: Chuyển động quay
+budget: 20
+concepts: [radian-s15, angular-displacement, angular-velocity-s15, revolutions-per-minute, angular-acceleration-s15]
+figures: [s15-10-opening, s15-10-predict, s15-10-radian, s15-10-dial, s15-10-door, s15-10-clock, s15-10-disc, s15-10-earth, s15-10-slowdown, s15-10-blade, s15-10-exr-measuring-wheel, s15-10-exr-spin-data]
+sims: []
+data: []
+sources: [urone2022, ling2016, sokoloff1997, petit2010, bipm2019, mactutor-words-r, oconnor2005, android-motion-sensors]
+source: content/S15-energy-momentum-and-rotation/10-turning-motion/chapter.yaml
+source_hash: "7d005012"
+translator: agent
+reviewed_by: ""

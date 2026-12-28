@@ -208,6 +208,21 @@ entries:
     home: S15
     source: GDPT 2018
     note: a rigid bar that turns about a fixed point, the fulcrum (điểm tựa)
+  - en: radian
+    vi: radian
+    home: S15
+    source: TCVN
+    note: the SI unit of angle, symbol rad; an angle in radians is the arc over the radius
+  - en: angular displacement
+    vi: độ dịch chuyển góc
+    home: S15
+    source: GDPT 2018
+    note: the angle through which a body turns about an axis; also góc quay
+  - en: tangential acceleration
+    vi: gia tốc tiếp tuyến
+    home: S15
+    source: university textbooks
+    note: the part of the acceleration of a point of a turning body along its path, the radius times the angular acceleration
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -6119,6 +6134,37 @@ entries:
     home: F4
     source: university textbooks
     note: an upper bound on the lowest frequency from a guessed shape
+  # F4, chapter 13
+  - en: calculus of variations
+    vi: phép tính biến phân
+    home: F4
+    source: university textbooks
+    note: the search for the paths or functions that make a functional stationary
+  - en: functional
+    vi: phiếm hàm
+    home: F4
+    source: university textbooks
+    note: a rule that turns a whole path or function into one number, as a travel time or a length
+  - en: stationary path
+    vi: đường đi dừng
+    home: F4
+    source: university textbooks
+    note: a path whose functional does not change to first order when the path is changed a little
+  - en: Euler-Lagrange equation
+    vi: phương trình Euler-Lagrange
+    home: F4
+    source: university textbooks
+    note: the differential equation that a stationary path obeys
+  - en: first integral
+    vi: tích phân đầu
+    home: F4
+    source: university textbooks
+    note: a combination of the path and its slope that stays constant along every solution
+  - en: brachistochrone
+    vi: đường đoản thời
+    home: F4
+    source: university textbooks
+    note: the curve of fastest descent between two points, a cycloid
   # M3, chapter 1
   - en: number of degrees of freedom
     vi: số bậc tự do

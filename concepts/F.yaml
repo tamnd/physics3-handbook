@@ -1269,6 +1269,7 @@
 - id: fermat-principle
   term:
     en: Fermat's principle
+    vi: nguyên lí Fermat
   home: F4/13-variations/05-var-fermat
   prerequisites: [stationary-path]
 
