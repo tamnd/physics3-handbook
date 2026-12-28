@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.33pt" viewBox="0 0 378.07 121.33">
 <!-- figure q2-07-population from figs/Q2/q2-07-population.py, function population; fig:agm-population -->
-<metadata id="m3-figure">{"name": "q2-07-population", "source": "figs/Q2/q2-07-population.py", "function": "population", "labels": ["fig:agm-population"], "sha256": "f5a62851c0c09e76a2a87a5be5ab91b737833c81094cac52301d2022360e3fe9", "sidecar": "27229777602b763105551624fff9db32eb908f6accf1b0fcd5e74c651f304b50", "alt": "Three bar charts against l from 0 to 9, with the part of the molecules from 0 to 50 percent. At 10 kelvin: 25, 44, 24, 6 and 1 percent. At 30 kelvin the highest bar is at 2 with 26 percent, and the bars reach to 7. At 100 kelvin there is a broad hill with its top of 14 percent at 4, and at 9 there are still 4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-population", "source": "figs/Q2/q2-07-population.py", "function": "population", "labels": ["fig:agm-population"], "sha256": "f5a62851c0c09e76a2a87a5be5ab91b737833c81094cac52301d2022360e3fe9", "sidecar": "e326c277c10de917b5a6b5924d5bdfff08755db4047a518e41e8d04979ea3ca3", "alt": "Three bar charts against l from 0 to 9, with the part of the molecules from 0 to 50 percent. At 10 kelvin: 25, 44, 24, 6 and 1 percent. At 30 kelvin the highest bar is at 2 with 26 percent, and the bars reach to 7. At 100 kelvin there is a broad hill with its top of 14 percent at 4, and at 9 there are still 4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
