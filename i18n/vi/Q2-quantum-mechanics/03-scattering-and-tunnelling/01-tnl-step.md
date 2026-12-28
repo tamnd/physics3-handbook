@@ -1,7 +1,7 @@
 ---
 title: Một bậc thế năng
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/01-tnl-step.md
-source_hash: "f944503b"
+source_hash: "e7e561ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chùm hạt chảy đều, và mọi electron có một năng lượng. Vậy ta
 $$ k_1 = \frac{\sqrt{2mE}}{\hbar} , \qquad k_2 = \frac{\sqrt{2m(E - U_0)}}{\hbar} . $$ {#eq:tnl-wave-numbers}
 Phía sau bậc, electron có ít động năng hơn. Vì thế $k_2$ nhỏ hơn $k_1$, và sóng ở đó dài hơn.
 
-::: figure fig:tnl-step {fig=q2-03-step width=0.95}
+::: figure fig:tnl-step {fig=q2-03-step width=1}
 Một bậc $U_0 = \qty{1.0}{eV}$ và các electron có $E = \qty{1.5}{eV}$. Ba sóng được vẽ ở phía trên, mỗi sóng tại một thời điểm. Sóng phản xạ $B$ có cùng bước sóng với sóng tới $A$. Sóng $C$ ở phía sau bậc dài gấp 1,73 lần.
 :::
 

@@ -8,7 +8,7 @@ The tail under a high step dies away, and all electrons return. Now cut the step
 
 The barrier has the height $U_0$ and reaches from $x = 0$ to $x = a$, @fig:tnl-barrier. The energy $E$ is below the top. In front there are again an incoming wave $A$ and a reflected wave $B$. Behind there is one wave to the right, $\psi = Fe^{ik_1x}$, with the same wave number as in front. The electron has its old kinetic energy back.
 
-::: figure fig:tnl-barrier {fig=q2-03-barrier width=0.95}
+::: figure fig:tnl-barrier {fig=q2-03-barrier width=1}
 Above: a barrier of $U_0 = \qty{2.0}{eV}$ and $a = \qty{0.30}{nm}$, electrons of $E = \qty{1.0}{eV}$, and the three waves outside. Below: the density, with $|A|^2 = 1$. Behind the barrier it is $T = 0.169$.
 :::
 
@@ -82,7 +82,7 @@ Transmission through a barrier of $\qty{2.0}{eV}$, on a logarithmic scale. (a) A
 
 Now send protons of the same energy at the same barrier. A proton is 1836 times as heavy, so $\kappa$ is 42.9 times larger. For $\qty{0.50}{nm}$ the exponent $2\kappa a$ grows from 5.12 to 220, and
 $$ T \approx 4e^{-220} \approx 2 \times 10^{-95} . $$
-Let as many protons arrive each second as electrons in our beam, and let the beam run since the start of the universe, $\qty{13.8}{Gyr}$. About $3 \times 10^{27}$ protons have come. The chance that a single one is through is about 1 in $10^{67}$.
+Let as many protons arrive each second as electrons in our beam, and let the beam run since the start of the universe, 13.8 billion years. About $3 \times 10^{27}$ protons have come. The chance that a single one is through is about 1 in $10^{67}$.
 
 That is why tunnelling is part of the daily life of electrons and hardly ever shows in heavier things. An electron crosses the space between two atoms with ease. A proton can only do it over a few hundredths of a nanometre, as in @exr:tnl-hydrogen. A grain of sand never does.
 

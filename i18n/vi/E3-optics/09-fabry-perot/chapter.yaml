@@ -1,11 +1,11 @@
 source: content/E3-optics/09-fabry-perot/chapter.yaml
-source_hash: "ea3fd364"
+source_hash: "ff6a5d20"
 translator: agent
 reviewed_by: ""
 title: Giao thoa nhiều chùm
-budget: 27  # the first budget of the plan; the draft build sets it when the chapter is complete
+budget: 36  # the draft build of the whole chapter counts 35 pages
 concepts: [airy-transmission-function, coefficient-of-finesse, fabry-perot-interferometer, free-spectral-range, finesse, dielectric-mirror, interference-filter, optical-cavity, longitudinal-mode]
-figures: [e3-09-opening, e3-09-predict, e3-09-beams, e3-09-phasors, e3-09-airy, e3-09-fsr-width, e3-09-resolved, e3-09-rings, e3-09-stack, e3-09-mirror, e3-09-filter, e3-09-beetle]
+figures: [e3-09-opening, e3-09-predict, e3-09-beams, e3-09-phasors, e3-09-airy, e3-09-fsr-width, e3-09-resolved, e3-09-rings, e3-09-stack, e3-09-mirror, e3-09-filter, e3-09-beetle, e3-09-cavity-modes, e3-09-cavity-decay, e3-09-lab-setup, e3-09-lab-rings, e3-09-exr-modes, e3-09-exr-ringdown, e3-09-exr-ring, e3-09-exr-arm, e3-09-exr-slide, e3-09-exr-wedge]
 sims: []
 data: []
-sources: [hecht2017, pedrotti2017, saleh2019, hariharan2007, fabry1899, abbott2016, seago2009]
+sources: [hecht2017, pedrotti2017, saleh2019, hariharan2007, fabry1899, abbott2016, seago2009, aasi2015]

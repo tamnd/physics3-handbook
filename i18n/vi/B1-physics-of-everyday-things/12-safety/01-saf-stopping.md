@@ -1,7 +1,7 @@
 ---
 title: Quãng đường dừng
 source: content/B1-physics-of-everyday-things/12-safety/01-saf-stopping.md
-source_hash: "86fe1202"
+source_hash: "f36d2e2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ và @eq:saf-stopping cho $d = \qty{20.8}{m} + \qty{12.3}{m} = \qty{33.1}{m}$. Tr
 Quãng đường dừng trên cùng một con đường, vẽ đúng tỉ lệ, cho một chiếc xe chạy $\qty{30}{km/h}$, $\qty{50}{km/h}$ và $\qty{70}{km/h}$, theo @eq:saf-stopping với $t_\mathrm{r} = \qty{1.5}{s}$. Mỗi thanh gồm quãng đường phản ứng (màu xám) rồi tới quãng đường phanh (tô đậm), cho đường khô với $\mu = 0{,}8$ và đường ướt với $\mu = 0{,}5$ [@wong2008].
 :::
 
-::: figure fig:saf-stop-speed {fig=b1-12-stop-speed width=0.9}
+::: figure fig:saf-stop-speed {fig=b1-12-stop-speed width=0.9 interactive=saf-stopping}
 Quãng đường dừng theo tốc độ, tính bằng @eq:saf-stopping với $t_\mathrm{r} = \qty{1.5}{s}$, trên đường khô ($\mu = 0{,}8$) và đường ướt ($\mu = 0{,}5$). Đường thẳng nét đứt là riêng quãng đường phản ứng. Khoảng cách giữa nó và mỗi đường cong là quãng đường phanh, tăng theo bình phương tốc độ.
 :::
 

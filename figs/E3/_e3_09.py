@@ -17,6 +17,8 @@
   (eq:fpi-finesse).
 - fwhm(x, y): the full width of the highest peak of y(x) at half its height, from the two crossings of the half
   height found by linear interpolation.
+- part 2 (cavities): gain(x, width), the Gaussian gain curve of neon, peak 1 and full width `width` GHz at half
+  height (1.5 GHz in the text); mirror(c, x, face, ...), a flat mirror drawn edge on, as in part 1.
 """
 
 from __future__ import annotations
@@ -115,3 +117,26 @@ def finesse(R):
 
 assert round(coef_F(0.04), 2) == 0.17 and round(coef_F(0.50), 1) == 8.0 and round(coef_F(0.90)) == 360
 assert round(finesse(0.95), 1) == 61.2
+
+
+# ---------------------------------------------------------------------------------------------- cavities (part 2)
+C = 2.998e8                               # m/s, as in the text
+
+
+def gain(x, width=1.5):
+    """The gain curve of neon: a Gaussian of peak 1 and full width `width` (GHz) at half height, at the offset x
+    (GHz) from the centre of the line."""
+    return np.exp(-4 * math.log(2) * (np.asarray(x, float) / width) ** 2)
+
+
+def mirror(c, x, face, mt=0.1, mh=0.9, y0=0.0):
+    """A flat mirror seen edge on: a block of glass mt thick and mh high, centred at height y0, with its coated face
+    (a thick line) at x, looking right (face = 1) or left (face = -1)."""
+    from phb.figlib import style
+    x0, x1 = (x - mt, x) if face > 0 else (x, x + mt)
+    c.path([(x0, y0 - mh / 2), (x1, y0 - mh / 2), (x1, y0 + mh / 2), (x0, y0 + mh / 2)], color="ink",
+           width=style.CTRL, fill="muted!30", closed=True)
+    c.segment((x, y0 - mh / 2), (x, y0 + mh / 2), color="ink", width=2.0)
+
+
+assert abs(float(gain(0.75)) - 0.5) < 1e-12

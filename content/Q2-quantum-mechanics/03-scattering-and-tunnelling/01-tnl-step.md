@@ -12,7 +12,7 @@ The beam is steady, and all electrons have one energy. So we need a solution of 
 $$ k_1 = \frac{\sqrt{2mE}}{\hbar} , \qquad k_2 = \frac{\sqrt{2m(E - U_0)}}{\hbar} . $$ {#eq:tnl-wave-numbers}
 Behind the step the electron has less kinetic energy. So $k_2$ is smaller than $k_1$, and the wave there is longer.
 
-::: figure fig:tnl-step {fig=q2-03-step width=0.95}
+::: figure fig:tnl-step {fig=q2-03-step width=1}
 A step of $U_0 = \qty{1.0}{eV}$ and electrons of $E = \qty{1.5}{eV}$. The three waves are drawn above it, each at one moment. The reflected wave $B$ has the wavelength of the incoming wave $A$. The wave $C$ behind the step is 1.73 times as long.
 :::
 

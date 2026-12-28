@@ -26,7 +26,7 @@ title: Summary
 | $w$ | width of a smooth step, from 10 % to 90 % | @sec:tnl-step |
 | $\kappa$ | constant of the tail | @sec:tnl-under-the-step |
 | $\delta$ | depth of the tail, $1/(2\kappa)$ | @sec:tnl-under-the-step |
-| $\theta$ | angle with $\tan\theta = \kappa/k_1$; the reflected wave has the phase $-2\theta$ | @sec:tnl-under-the-step |
+| $\theta$ | the angle with the tangent $\kappa/k_1$ | @sec:tnl-under-the-step |
 | $x_0$ | place of the hard wall that reflects in the same way | @sec:tnl-under-the-step |
 | $\tau$ | delay of a reflected packet | @sec:tnl-under-the-step |
 | $a$ | width of a barrier or a well | @sec:tnl-barrier |

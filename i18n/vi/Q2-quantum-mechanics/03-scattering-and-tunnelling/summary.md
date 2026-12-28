@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/summary.md
-source_hash: "942b6e55"
+source_hash: "6aa7387e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ reviewed_by: ""
 | $w$ | bề rộng của bậc thoải, từ 10 % đến 90 % | @sec:tnl-step |
 | $\kappa$ | hằng số của cái đuôi | @sec:tnl-under-the-step |
 | $\delta$ | độ sâu của cái đuôi, $1/(2\kappa)$ | @sec:tnl-under-the-step |
-| $\theta$ | góc có $\tan\theta = \kappa/k_1$; sóng phản xạ có pha $-2\theta$ | @sec:tnl-under-the-step |
+| $\theta$ | góc có tang bằng $\kappa/k_1$ | @sec:tnl-under-the-step |
 | $x_0$ | vị trí của vách cứng cho cùng sóng phản xạ | @sec:tnl-under-the-step |
 | $\tau$ | độ trễ của một bó sóng phản xạ | @sec:tnl-under-the-step |
 | $a$ | bề rộng của rào hoặc của giếng | @sec:tnl-barrier |

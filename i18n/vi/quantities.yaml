@@ -558,6 +558,20 @@ difference of two wavelengths: hiệu hai bước sóng
 difference of two frequencies: hiệu hai tần số
 frequency of the light: tần số của ánh sáng
 ratio cB/E of the fields at a plane in a stack: tỉ số cB/E của các trường tại một mặt trong chồng lớp
+distance between the mirrors of a cavity: khoảng cách giữa hai gương của hốc cộng hưởng
+frequency of a mode of a cavity: tần số của một mode của hốc cộng hưởng
+reflectance of the first mirror of a cavity: độ phản xạ của gương thứ nhất của hốc cộng hưởng
+reflectance of the second mirror of a cavity: độ phản xạ của gương thứ hai của hốc cộng hưởng
+energy stored in a cavity: năng lượng lưu trong hốc cộng hưởng
+energy stored in a cavity at the start: năng lượng lưu trong hốc cộng hưởng lúc đầu
+storage time of a cavity: thời gian lưu của hốc cộng hưởng
+storage time of an empty cavity: thời gian lưu của hốc cộng hưởng rỗng
+field reflection of the input mirror: hệ số phản xạ trường của gương vào
+field reflection of a mirror: hệ số phản xạ trường của gương
+number of round trips: số vòng đi về
+distance from the image of the focus to the card: khoảng cách từ ảnh của tiêu điểm đến tấm bìa
+step of the squared radius from one ring to the next: bước tăng của bình phương bán kính từ vân này sang vân kế tiếp
+part of the light absorbed on each metre of path: phần ánh sáng bị hấp thụ trên mỗi mét đường đi
 
 # A1 Astronomy
 

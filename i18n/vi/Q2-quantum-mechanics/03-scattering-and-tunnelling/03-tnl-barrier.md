@@ -1,7 +1,7 @@
 ---
 title: Rào vuông
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/03-tnl-barrier.md
-source_hash: "8faa34a2"
+source_hash: "fb852909"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cái đuôi dưới một bậc cao tắt dần, và mọi electron trở về. 
 
 Rào có độ cao $U_0$ và kéo dài từ $x = 0$ đến $x = a$, @fig:tnl-barrier. Năng lượng $E$ thấp hơn đỉnh rào. Phía trước lại có sóng tới $A$ và sóng phản xạ $B$. Phía sau chỉ có một sóng đi sang phải, $\psi = Fe^{ik_1x}$, với cùng số sóng như ở phía trước. Electron đã có lại động năng cũ của mình.
 
-::: figure fig:tnl-barrier {fig=q2-03-barrier width=0.95}
+::: figure fig:tnl-barrier {fig=q2-03-barrier width=1}
 Phía trên: một rào $U_0 = \qty{2.0}{eV}$ và $a = \qty{0.30}{nm}$, các electron $E = \qty{1.0}{eV}$, và ba sóng ở ngoài rào. Phía dưới: mật độ, với $|A|^2 = 1$. Sau rào, nó bằng $T = 0{,}169$.
 :::
 
@@ -86,7 +86,7 @@ Xác suất truyền qua một rào $\qty{2.0}{eV}$, trên thang logarit. (a) Th
 
 Bây giờ hãy bắn các proton có cùng năng lượng vào chính cái rào ấy. Proton nặng gấp 1836 lần, nên $\kappa$ lớn hơn 42,9 lần. Với $\qty{0.50}{nm}$, số mũ $2\kappa a$ tăng từ 5,12 lên 220, và
 $$ T \approx 4e^{-220} \approx 2 \times 10^{-95} . $$
-Cho mỗi giây có số proton đi tới bằng số electron trong chùm của ta, và để chùm ấy chạy từ thuở vũ trụ bắt đầu, $\qty{13.8}{Gyr}$. Đã có khoảng $3 \times 10^{27}$ proton đi tới. Khả năng để có lấy một hạt qua được là khoảng 1 phần $10^{67}$.
+Cho mỗi giây có số proton đi tới bằng số electron trong chùm của ta, và để chùm ấy chạy từ thuở vũ trụ bắt đầu, suốt 13,8 tỉ năm. Đã có khoảng $3 \times 10^{27}$ proton đi tới. Khả năng để có lấy một hạt qua được là khoảng 1 phần $10^{67}$.
 
 Vì thế hiệu ứng đường hầm là chuyện hằng ngày của electron, và hầu như không thấy ở những vật nặng hơn. Electron dễ dàng vượt qua khoảng trống giữa hai nguyên tử. Proton chỉ làm được điều đó trên vài phần trăm nanômét, như trong @exr:tnl-hydrogen. Hạt cát thì không bao giờ.
 
