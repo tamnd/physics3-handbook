@@ -3632,6 +3632,11 @@ entries:
     vi: thời gian sống trung bình của hạt chuyển động
     home: R1
     source: university textbooks
+  - en: Terrell rotation
+    vi: phép xoay Terrell
+    home: R1
+    source: university textbooks
+    note: the turned look of a fast body in a photograph, Terrell and Penrose 1959; Vietnamese texts keep the name of Terrell
   - en: postulates of special relativity
     vi: tiên đề Einstein
     home: R1

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/solutions.md
-source_hash: "b9bedd7d"
+source_hash: "d28cb04f"
 translator: agent
 reviewed_by: ""
 ---
@@ -186,7 +186,7 @@ Với (a), trước hết hãy tìm thời gian sống trung bình trong phòng 
 :::
 
 ::: solution exr:tdl-lab-mountain
-(a) Trong một giờ, đỉnh núi đếm được $0{,}28 \times 3600 = 1008$ muon. Mực nước biển đếm được $0{,}771 \times 1008 = 777$ muon nếu có sự giãn thời gian, và $0{,}028 \times 1008 = 28$ muon nếu không có. (b) Dải tốc độ của Frisch và Smith có $\gamma \approx 10$, ứng với động lượng gần \qty{1}{GeV/c}. Động lượng trung bình của mọi muon là chừng \qty{6.4}{GeV/c} (@sec:tdl-muon-lab). Khi có sự giãn thời gian, trung bình một muon đi được $\gamma\beta c\tau_\mu$, đại lượng này tăng theo động lượng, nên các muon nhanh hơn dễ sống sót qua cú rơi hơn. (c) Muon chậm khó sống sót qua cú rơi nhất, vì phân rã và vì mất năng lượng. Một phổ có nhiều muon chậm hơn thì mất một phần lớn hơn, nên tỉ số thật khi có sự giãn thời gian thấp hơn 0,771.
+(a) Trong một giờ, đỉnh núi đếm được $0{,}28 \times 3600 = 1008$ muon. Mực nước biển đếm được $0{,}771 \times 1008 = 777$ muon nếu có sự giãn thời gian, và $0{,}028 \times 1008 = 28$ muon nếu không có. (b) Dải tốc độ của Frisch và Smith có $\gamma \approx 10$, ứng với động lượng gần $\qty{1}{GeV}/c$. Động lượng trung bình của mọi muon là chừng $\qty{6.4}{GeV}/c$ (@sec:tdl-muon-lab). Khi có sự giãn thời gian, trung bình một muon đi được $\gamma\beta c\tau_\mu$, đại lượng này tăng theo động lượng, nên các muon nhanh hơn dễ sống sót qua cú rơi hơn. (c) Muon chậm khó sống sót qua cú rơi nhất, vì phân rã và vì mất năng lượng. Một phổ có nhiều muon chậm hơn thì mất một phần lớn hơn, nên tỉ số thật khi có sự giãn thời gian thấp hơn 0,771.
 :::
 
 ::: answer exr:tdl-lab-floors

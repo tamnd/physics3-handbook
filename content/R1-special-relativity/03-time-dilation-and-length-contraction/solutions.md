@@ -182,7 +182,7 @@ For (a), find the mean life in the laboratory first, then the speed during it. F
 :::
 
 ::: solution exr:tdl-lab-mountain
-(a) In one hour the summit counts $0.28 \times 3600 = 1008$ muons. Sea level counts $0.771 \times 1008 = 777$ with dilation, and $0.028 \times 1008 = 28$ without it. (b) The band of Frisch and Smith had $\gamma \approx 10$, a momentum near \qty{1}{GeV/c}. The mean momentum of all the muons is about \qty{6.4}{GeV/c} (@sec:tdl-muon-lab). With dilation a muon covers $\gamma\beta c\tau_\mu$ on average, which grows with the momentum, so the faster muons survive the fall better. (c) Slow muons survive the fall worst, by decay and by the loss of energy. A spectrum with more of them loses a larger share, so the true ratio with dilation is lower than 0.771.
+(a) In one hour the summit counts $0.28 \times 3600 = 1008$ muons. Sea level counts $0.771 \times 1008 = 777$ with dilation, and $0.028 \times 1008 = 28$ without it. (b) The band of Frisch and Smith had $\gamma \approx 10$, a momentum near $\qty{1}{GeV}/c$. The mean momentum of all the muons is about $\qty{6.4}{GeV}/c$ (@sec:tdl-muon-lab). With dilation a muon covers $\gamma\beta c\tau_\mu$ on average, which grows with the momentum, so the faster muons survive the fall better. (c) Slow muons survive the fall worst, by decay and by the loss of energy. A spectrum with more of them loses a larger share, so the true ratio with dilation is lower than 0.771.
 :::
 
 ::: answer exr:tdl-lab-floors

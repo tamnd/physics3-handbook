@@ -11,7 +11,7 @@ and the simulated ratio at 100 m, 3099/3050 = 1.016 with the error 0.026.
 import math
 import os
 
-from _r1_03 import MU_OUT, lab_runs, lab_summary
+from _r1_03b import MU_OUT, lab_runs, lab_summary
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph

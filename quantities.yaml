@@ -7488,3 +7488,8 @@
   dim: 1
   unit: 1
   home: R1/03-time-dilation-and-length-contraction
+- symbol: 'R'
+  name: ratio of the rate at the foot to the rate on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction

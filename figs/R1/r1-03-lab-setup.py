@@ -3,7 +3,7 @@
 (a) Two CosmicWatch detectors, one on the other, each a slab of plastic scintillator 5 x 5 x 1 cm in its case. A
 cable joins them, so that they count only a muon that crosses both, and a power bank runs them.
 (b) The two places: the roof of a building 100 m tall, away from its edge, and open ground at its foot, away from
-the walls. Between them a muon crosses 100 m of air, 12 g/cm^2 (_r1_03).
+the walls. Between them a muon crosses 100 m of air, 12 g/cm^2 (_r1_03b).
 """
 
 from phb.figlib import FULL, figure, style, tikz

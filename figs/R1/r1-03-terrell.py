@@ -1,5 +1,5 @@
 """R1, Chapter 3, fig:tdl-terrell and ex:tdl-terrell. A cube of side L0 moves to the right at 0.8c past a camera far
-to one side of its path, at the same height, so gamma = 5/3 (_r1_03). The camera looks across the motion. The light that reaches the camera together leaves the near face at one time and
+to one side of its path, at the same height, so gamma = 5/3 (_r1_03b). The camera looks across the motion. The light that reaches the camera together leaves the near face at one time and
 the rear face earlier, the farther the earlier.
 
 (a) From above, with the camera far away beyond the bottom of the drawing: the cube, contracted to L0/gamma = 0.6 L0, when the light leaves its near face; dashed, the cube
@@ -13,7 +13,7 @@ All three panels use one scale and one window.
 
 import math
 
-from _r1_03 import ALPHA_CAM, BETA_CAM, G_CAM
+from _r1_03b import ALPHA_CAM, BETA_CAM, G_CAM
 
 from phb.figlib import FULL, figure, style, tikz
 from phb.figlib import physics as ph

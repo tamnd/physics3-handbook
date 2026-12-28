@@ -41,7 +41,7 @@ A cube of side $L_0$ moves to the right at $0.8c$ past a camera far to one side 
 ::: example ex:tdl-terrell (A cube at $0.6c$)
 *Problem.* A cube of side \qty{1.00}{m} passes a distant camera at $0.6c$, across the line of sight. How wide do its two faces look in the photograph, and by what angle does the cube seem turned? What would the photograph show if moving bodies did not contract?
 
-*Solution.* At $\beta = 0.6$, $\gamma = 1.25$. By @eq:tdl-terrell-widths the near face looks $1.00/1.25 = \qty{0.80}{m}$ wide, and the rear face $0.6 \times 1.00 = \qty{0.60}{m}$. By @eq:tdl-terrell the cube seems turned by
+*Solution.* At $\beta = 0.6$, $\gamma = 1.25$. By @eq:tdl-terrell-widths the near face looks $\qty{1.00}{m}/1.25 = \qty{0.80}{m}$ wide, and the rear face $0.6 \times \qty{1.00}{m} = \qty{0.60}{m}$. By @eq:tdl-terrell the cube seems turned by
 
 $$
 \alpha = \arcsin 0.6 = 36.9^\circ .

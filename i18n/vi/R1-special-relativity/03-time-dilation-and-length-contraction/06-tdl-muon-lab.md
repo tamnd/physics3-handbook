@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: muon trên mái nhà và dưới chân tòa nhà"
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/06-tdl-muon-lab.md
-source_hash: "7639035f"
+source_hash: "40f45356"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Chỉ lên mái khi được ban quản lí tòa nhà cho phép, và chỉ lên 
 
 ## Dự đoán
 
-Con số cần so sánh là tỉ số giữa tốc độ đếm dưới chân và tốc độ đếm trên mái. Một muon cho ta ước lượng đầu tiên. Lấy một muon có động lượng \qty{1}{GeV/c}. Khối lượng của nó là \qty{105.7}{MeV/c^2}, nên $\gamma\beta = p/(mc) = 9{,}46$. Với đồng hồ chạy chậm, trung bình nó đi được quãng $\gamma\beta c\tau_\mu$ trước khi phân rã, với $c\tau_\mu = \qty{658.6}{m}$. Quãng đó vào khoảng \qty{6230}{m}. Xác suất để nó sống sót qua \qty{100}{m} là
+Con số cần so sánh là tỉ số giữa tốc độ đếm dưới chân và tốc độ đếm trên mái. Một muon cho ta ước lượng đầu tiên. Lấy một muon có động lượng $\qty{1}{GeV}/c$. Khối lượng của nó là $\qty{105.7}{MeV}/c^2$, nên $\gamma\beta = p/(mc) = 9{,}46$. Với đồng hồ chạy chậm, trung bình nó đi được quãng $\gamma\beta c\tau_\mu$ trước khi phân rã, với $c\tau_\mu = \qty{658.6}{m}$. Quãng đó vào khoảng \qty{6230}{m}. Xác suất để nó sống sót qua \qty{100}{m} là
 
 $$
 e^{-100/6230} = 0.984 .
@@ -39,13 +39,13 @@ $$
 
 Nếu đồng hồ của nó chạy theo thời gian của mặt đất, trung bình nó chỉ đi được $\beta c\tau_\mu = \qty{655}{m}$, và xác suất đó là $e^{-100/655} = 0{,}858$.
 
-Các muon tới mái nhà có động lượng trải rộng, từ dưới \qty{1}{GeV/c} tới hơn \qty{100}{GeV/c}. Những muon nhanh sống sót tốt hơn ước lượng trên, còn những muon chậm thì kém hơn. Chương trình dưới đây cộng tất cả chúng lại.
+Các muon tới mái nhà có động lượng trải rộng, từ dưới $\qty{1}{GeV}/c$ tới hơn $\qty{100}{GeV}/c$. Những muon nhanh sống sót tốt hơn ước lượng trên, còn những muon chậm thì kém hơn. Chương trình dưới đây cộng tất cả chúng lại.
 
 ::: simulation sim:tdl-muons (Tỉ số các tốc độ đếm tính bằng chương trình) {sim=muons}
-Chương trình `sims/R1/muons` lấy phổ muon ở mực nước biển từ đường khớp của Reyna với các phổ đo được [@reyna2006]. Nó chia phổ thành 300 giá trị động lượng từ \qty{0.05}{GeV/c} tới \qty{1000}{GeV/c} và 30 góc so với phương thẳng đứng. Một muon tới theo góc $\theta$ đi qua không khí dọc theo quãng $h/\cos\theta$. Dọc đường nó mất năng lượng theo công thức Bethe cho không khí, khoảng \qty{2}{MeV} cho mỗi \qty{1}{g/cm^2}, và nó có thể phân rã theo @eq:tdl-decay-moving. Một muon được đếm dưới chân nếu nó sống sót và còn giữ được \qty{5}{MeV} cần để đi qua cả hai tấm. Với \qty{100}{m} không khí, tức \qty{12}{g/cm^2}, chương trình cho tỉ số 0,9887 khi có sự giãn thời gian và 0,8177 khi không có. Nếu không mất năng lượng, tỉ số khi có sự giãn thời gian là 0,9891, nên qua \qty{100}{m} sự mất năng lượng hầu như không thay đổi gì. Trên đỉnh núi Washington, cao \qty{1907}{m}, nó sẽ quan trọng hơn: 6,7 phần trăm số muon dừng lại trong không khí trên đường xuống.
+Chương trình `sims/R1/muons` lấy phổ muon ở mực nước biển từ đường khớp của Reyna với các phổ đo được [@reyna2006]. Nó chia phổ thành 300 giá trị động lượng từ $\qty{0.05}{GeV}/c$ tới $\qty{1000}{GeV}/c$ và 30 góc so với phương thẳng đứng. Một muon tới theo góc $\theta$ đi qua không khí dọc theo quãng $h/\cos\theta$. Dọc đường nó mất năng lượng theo công thức Bethe cho không khí, khoảng \qty{2}{MeV} cho mỗi \qty{1}{g/cm^2}, và nó có thể phân rã theo @eq:tdl-decay-moving. Một muon được đếm dưới chân nếu nó sống sót và còn giữ được \qty{5}{MeV} cần để đi qua cả hai tấm. Với \qty{100}{m} không khí, tức \qty{12}{g/cm^2}, chương trình cho tỉ số 0,9887 khi có sự giãn thời gian và 0,8177 khi không có. Nếu không mất năng lượng, tỉ số khi có sự giãn thời gian là 0,9891, nên qua \qty{100}{m} sự mất năng lượng hầu như không thay đổi gì. Trên đỉnh núi Washington, cao \qty{1907}{m}, nó sẽ quan trọng hơn: 6,7 phần trăm số muon dừng lại trong không khí trên đường xuống.
 :::
 
-Theo chương trình, động lượng trung bình của các muon tới mái nhà vào khoảng \qty{6.4}{GeV/c}. Vì thế tổng khi có sự giãn thời gian nằm trên ước lượng cho một muon \qty{1}{GeV/c}. Khi không có sự giãn thời gian, động lượng hầu như không quan trọng. Gần như mọi muon này đều có $\beta$ sát 1, nên mỗi muon đi được trung bình khoảng \qty{655}{m}, như trong ước lượng.
+Theo chương trình, động lượng trung bình của các muon tới mái nhà vào khoảng $\qty{6.4}{GeV}/c$. Vì thế tổng khi có sự giãn thời gian nằm trên ước lượng cho một muon $\qty{1}{GeV}/c$. Khi không có sự giãn thời gian, động lượng hầu như không quan trọng. Gần như mọi muon này đều có $\beta$ sát 1, nên mỗi muon đi được trung bình khoảng \qty{655}{m}, như trong ước lượng.
 
 Tổng khi không có sự giãn thời gian thấp hơn vì một lí do khác: phần lớn muon tới theo phương xiên. Một muon tới theo góc $\theta$ đi qua không khí dọc theo quãng $h/\cos\theta$. Với các muon mà một máy dò phẳng đếm được, giá trị trung bình của $1/\cos\theta$ là 1,33. Điều đó cho khoảng $e^{-1{,}33 \times 100/655} = 0{,}816$, gần với 0,818 của chương trình. Riêng với các muon tới theo phương thẳng đứng, chương trình cho 0,858. Khi có sự giãn thời gian, phương xiên ít ảnh hưởng hơn, vì các muon tới theo phương xiên có động lượng lớn hơn. Chương trình cho 0,9885 với các muon thẳng đứng và 0,9887 với tất cả. Dù thế nào, hai dự đoán cũng chênh nhau khoảng 17 phần trăm tốc độ đếm.
 

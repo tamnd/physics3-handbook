@@ -1,7 +1,7 @@
 ---
 title: Máy ảnh thấy gì
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/05-tdl-pictures.md
-source_hash: "b1294537"
+source_hash: "8978a011"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Một khối lập phương cạnh $L_0$ chuyển động sang phải với tố
 ::: example ex:tdl-terrell (Một khối lập phương bay với tốc độ $0{,}6c$)
 *Bài toán.* Một khối lập phương cạnh \qty{1.00}{m} bay ngang qua một máy ảnh ở xa với tốc độ $0{,}6c$, vuông góc với đường nhìn. Trong bức ảnh, hai mặt của nó trông rộng bao nhiêu, và khối có vẻ bị xoay đi một góc bằng bao nhiêu? Nếu vật chuyển động không co lại thì bức ảnh sẽ cho thấy gì?
 
-*Lời giải.* Với $\beta = 0{,}6$ thì $\gamma = 1{,}25$. Theo @eq:tdl-terrell-widths, mặt gần trông rộng $1{,}00/1{,}25 = \qty{0.80}{m}$, còn mặt sau rộng $0{,}6 \times 1{,}00 = \qty{0.60}{m}$. Theo @eq:tdl-terrell, khối có vẻ bị xoay đi
+*Lời giải.* Với $\beta = 0{,}6$ thì $\gamma = 1{,}25$. Theo @eq:tdl-terrell-widths, mặt gần trông rộng $\qty{1.00}{m}/1{,}25 = \qty{0.80}{m}$, còn mặt sau rộng $0{,}6 \times \qty{1.00}{m} = \qty{0.60}{m}$. Theo @eq:tdl-terrell, khối có vẻ bị xoay đi
 
 $$
 \alpha = \arcsin 0.6 = 36.9^\circ .
