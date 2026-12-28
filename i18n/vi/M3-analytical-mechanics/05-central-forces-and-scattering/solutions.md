@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:orb-creep
-(a) Gần $r_0$, mẫu số của tích phân thời gian là $\sqrt{|U_\mathrm{eff}''|/\mu}\;|r - r_0|$, nên $t = \sqrt{\mu/|U_\mathrm{eff}''|}\int\mathrm{d}r/|r - r_0|$. Đó là một hàm lôgarit của $|r - r_0|$, không có giới hạn khi $r \to r_0$. (b) Từ @eq:orb-radial-energy, $\dot r = -\lambda\,(r - r_0)$ với một vật đi vào từ bên ngoài, nên $r - r_0$ giảm theo $e^{-\lambda t}$, với $\lambda = \sqrt{|U_\mathrm{eff}''(r_0)|/\mu}$. (c) $U_\mathrm{eff}' = -1/r^3 + 1/r^4$ bằng không tại $r_0 = 1$, và ở đó $U_\mathrm{eff}'' = 3/r^4 - 4/r^5 = -1$. Vậy $\lambda = 1$: khoảng cách giảm $e$ lần trong mỗi đơn vị thời gian, trong khi vật đi vòng được một radian. Quỹ đạo quấn quanh đường tròn $r = 1$ hết vòng này đến vòng khác và đến ngày càng gần nó, nhưng không bao giờ chạm tới.
+(a) Gần $r_0$, mẫu số của tích phân thời gian là $\sqrt{|U_\mathrm{eff}''|/\mu}\;|r - r_0|$, nên $t = \sqrt{\mu/|U_\mathrm{eff}''|}\int\mathrm{d}r/|r - r_0|$. Đó là một hàm logarit của $|r - r_0|$, không có giới hạn khi $r \to r_0$. (b) Từ @eq:orb-radial-energy, $\dot r = -\lambda\,(r - r_0)$ với một vật đi vào từ bên ngoài, nên $r - r_0$ giảm theo $e^{-\lambda t}$, với $\lambda = \sqrt{|U_\mathrm{eff}''(r_0)|/\mu}$. (c) $U_\mathrm{eff}' = -1/r^3 + 1/r^4$ bằng không tại $r_0 = 1$, và ở đó $U_\mathrm{eff}'' = 3/r^4 - 4/r^5 = -1$. Vậy $\lambda = 1$: khoảng cách giảm $e$ lần trong mỗi đơn vị thời gian, trong khi vật đi vòng được một radian. Quỹ đạo quấn quanh đường tròn $r = 1$ hết vòng này đến vòng khác và đến ngày càng gần nó, nhưng không bao giờ chạm tới.
 :::
 
 ::: answer exr:orb-yukawa
@@ -75,7 +75,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:orb-yukawa
-(a) $U' = \kappa e^{-r/a}(1/r^2 + 1/(ar)) > 0$ ở mọi $r$, nên @eq:orb-circle cho mômen động lượng $\ell^2 = \mu r_0^3U'(r_0)$ của một đường tròn ở mọi $r_0$. (b) $rU''/U' = \mathrm{d}\ln U'/\mathrm{d}\ln r$. Với $x = r/a$, $\ln U' = -x - 2\ln r + \ln(1 + x) + \text{constant}$, nên $rU''/U' = -x - 2 + x/(1 + x) = -x - (2 + x)/(1 + x)$. Đường tròn bền khi @eq:orb-ratio dương: $3 - x - (2 + x)/(1 + x) > 0$. Nhân với $1 + x$: $1 + x - x^2 > 0$, nên $x < \tfrac12(1 + \sqrt5) = 1{,}618$. (c) Tại chỗ, lực giảm theo $r^n$ với $n = rU''/U'$, và ở $x$ lớn số mũ này vào khoảng $-x - 1$, thấp hơn $-3$ rất nhiều. Theo @eq:orb-power-ratio, một đường tròn cần $n > -3$: rào thế $\ell^2/(2\mu r^2)$ phải giảm nhanh hơn lực kéo.
+(a) $U' = \kappa e^{-r/a}(1/r^2 + 1/(ar)) > 0$ ở mọi $r$, nên @eq:orb-circle cho mômen động lượng $\ell^2 = \mu r_0^3U'(r_0)$ của một đường tròn ở mọi $r_0$. (b) $rU''/U' = \mathrm{d}\ln U'/\mathrm{d}\ln r$. Với $x = r/a$, $\ln U' = -x - 2\ln r + \ln(1 + x) + \text{hằng số}$, nên $rU''/U' = -x - 2 + x/(1 + x) = -x - (2 + x)/(1 + x)$. Đường tròn bền khi @eq:orb-ratio dương: $3 - x - (2 + x)/(1 + x) > 0$. Nhân với $1 + x$: $1 + x - x^2 > 0$, nên $x < \tfrac12(1 + \sqrt5) = 1{,}618$. (c) Tại chỗ, lực giảm theo $r^n$ với $n = rU''/U'$, và ở $x$ lớn số mũ này vào khoảng $-x - 1$, thấp hơn $-3$ rất nhiều. Theo @eq:orb-power-ratio, một đường tròn cần $n > -3$: rào thế $\ell^2/(2\mu r^2)$ phải giảm nhanh hơn lực kéo.
 :::
 
 ::: answer exr:orb-hooke

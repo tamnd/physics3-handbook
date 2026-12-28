@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo quay
 source: content/M3-analytical-mechanics/05-central-forces-and-scattering/04-orb-precession.md
-source_hash: "853680a6"
+source_hash: "028c4963"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \Delta\varpi = 3\pi\,(1.08263\times10^{-3})\left(\frac{6378.1}{6998.6}\right)
 
 trong mỗi vòng quỹ đạo. Chu kì là $2\pi\sqrt{a^3/GM_\mathrm{E}} = \qty{5829}{s}$, nên vệ tinh bay 14,82 vòng một ngày, và điểm gần của nó tiến lên $7{,}2^\circ$ một ngày. Sau 50 ngày nó đi hết một vòng quanh Trái Đất.
 
-*Kiểm tra.* @fig:orb-j2 theo dõi quỹ đạo với lực của @eq:orb-j2-potential, từng bước một, từ phương trình quỹ đạo. Các điểm gần nằm trên một đường thẳng có độ dốc $7{,}23^\circ$ một ngày. Phần chênh lệch, $0{,}4$ phần trăm, đến từ các số hạng bậc hai theo $J_2$ và $e$ mà @eq:orb-turn bỏ qua. Với một vệ tinh có quỹ đạo nghiêng so với xích đạo, mặt phẳng quỹ đạo cũng quay, và cả hai tốc độ đều phụ thuộc vào độ nghiêng.
+*Kiểm tra.* @fig:orb-j2 theo dõi quỹ đạo với lực của @eq:orb-j2-potential, từng bước một, từ phương trình quỹ đạo. Các điểm gần nằm trên một đường thẳng có hệ số góc $7{,}23^\circ$ một ngày. Phần chênh lệch, $0{,}4$ phần trăm, đến từ các số hạng bậc hai theo $J_2$ và $e$ mà @eq:orb-turn bỏ qua. Với một vệ tinh có quỹ đạo nghiêng so với xích đạo, mặt phẳng quỹ đạo cũng quay, và cả hai tốc độ đều phụ thuộc vào độ nghiêng.
 :::
 
 ::: figure fig:orb-j2 {fig=m3-05-j2 width=0.65}
@@ -74,7 +74,7 @@ Bây giờ đến câu hỏi của @fig:orb-predict: vì sao các hành tinh kh�
 
 $$ \Delta\varpi = \frac{3\pi}{2}\,\frac{m_\mathrm{p}}{M_\odot}\left(\frac{a}{a_\mathrm{p}}\right)^3 $$ {#eq:orb-ring}
 
-trong mỗi vòng quỹ đạo của Sao Thủy, với một quỹ đạo gần tròn bán kính $a$. Với $a = \qty{0.387}{au}$, 415,2 vòng quỹ đạo mỗi thế kỉ, và $m_\mathrm{p}/M_\odot = 1/1047{,}35$ của Sao Mộc ở $a_\mathrm{p} = \qty{5.203}{au}$, công thức này cho 158,7 giây cung mỗi thế kỉ; Clemence có 153,6.
+trong mỗi vòng quỹ đạo của Sao Thủy, với một quỹ đạo gần tròn bán kính $a$. Với $a = \qty{0.3871}{au}$, 415,2 vòng quỹ đạo mỗi thế kỉ, và $m_\mathrm{p}/M_\odot = 1/1047{,}35$ của Sao Mộc ở $a_\mathrm{p} = \qty{5.203}{au}$, công thức này cho 158,7 giây cung mỗi thế kỉ; Clemence có 153,6.
 
 Số hạng chính tốt cho các hành tinh ở xa Sao Thủy và kém cho các hành tinh ở gần nó. Với Sao Kim, ở $a/a_\mathrm{p} = 0{,}535$, nó cho 151 giây cung mỗi thế kỉ, khoảng một nửa con số 278 của Clemence. @fig:orb-ring so sánh nó với lực kéo của cả vành, tính bằng cách theo dõi Sao Thủy qua vài vòng quỹ đạo. Cả vành cho 293 với Sao Kim và 157 với Sao Mộc, sai khác dưới bảy phần trăm so với Clemence cho mỗi hành tinh. Phần chênh lệch còn lại đến từ hình elip và độ nghiêng của các quỹ đạo thật, những thứ mà các vành bỏ qua.
 

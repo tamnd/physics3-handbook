@@ -70,7 +70,7 @@ Now the question of @fig:orb-predict: why do the other planets move the periheli
 
 $$ \Delta\varpi = \frac{3\pi}{2}\,\frac{m_\mathrm{p}}{M_\odot}\left(\frac{a}{a_\mathrm{p}}\right)^3 $$ {#eq:orb-ring}
 
-in each orbit of Mercury, for a nearly circular orbit of radius $a$. With $a = \qty{0.387}{au}$, 415.2 orbits a century, and Jupiter's $m_\mathrm{p}/M_\odot = 1/1047.35$ at $a_\mathrm{p} = \qty{5.203}{au}$, this gives 158.7 arcseconds a century; Clemence has 153.6.
+in each orbit of Mercury, for a nearly circular orbit of radius $a$. With $a = \qty{0.3871}{au}$, 415.2 orbits a century, and Jupiter's $m_\mathrm{p}/M_\odot = 1/1047.35$ at $a_\mathrm{p} = \qty{5.203}{au}$, this gives 158.7 arcseconds a century; Clemence has 153.6.
 
 The leading term is good for planets far from Mercury and poor for planets near it. For Venus, at $a/a_\mathrm{p} = 0.535$, it gives 151 arcseconds a century, about half of Clemence's 278. @fig:orb-ring compares it with the pull of the whole ring, computed by following Mercury for a few orbits. The whole ring gives 293 for Venus and 157 for Jupiter, within seven percent of Clemence for each planet. The rest of the difference comes from the ellipses and the tilts of the real orbits, which the rings leave out.
 

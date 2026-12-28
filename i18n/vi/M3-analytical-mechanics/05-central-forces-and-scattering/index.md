@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 ::: figure fig:orb-opening {fig=m3-05-opening width=1}
-(a) Thiết bị của Geiger và Marsden, nhìn từ trên xuống. Các hạt alpha từ nguồn đập vào một lá vàng mỏng. Một màn chắn và một kính hiển vi quay quanh lá vàng, và một người quan sát đếm các chớp sáng ở góc $\Theta$. (b) Đường đi của các hạt alpha khi qua một hạt nhân vàng, tính cho một lực đẩy $k/r^2$. Chỉ những hạt đi tới gần mới bị lệch nhiều.
+(a) Thiết bị của Geiger và Marsden, nhìn từ trên xuống. Các hạt alpha từ nguồn đập vào một lá vàng mỏng. Một màn huỳnh quang và một kính hiển vi quay quanh lá vàng, và một người quan sát đếm các chớp sáng ở góc $\Theta$. (b) Đường đi của các hạt alpha khi qua một hạt nhân vàng, tính cho một lực đẩy $k/r^2$. Chỉ những hạt đi tới gần mới bị lệch nhiều.
 :::
 
-Năm 1909, Hans Geiger và Ernest Marsden bắn các hạt alpha vào một tấm kim loại mỏng. Phần lớn đi xuyên qua và bị lệch chưa tới một độ. Một số ít bật trở lại, khoảng một trên tám nghìn với một tấm platin [@geiger1909]. Về sau Rutherford nói rằng điều đó giống như một quả đạn pháo bắn vào tờ giấy lụa lại bật trở lại và trúng ông [@rutherford1938]. Năm 1911 ông giải thích nó bằng một hạt nhân nhỏ và nặng ở tâm mỗi nguyên tử [@rutherford1911]. Năm 1913 Geiger và Marsden kiểm tra công thức của ông bằng một lá vàng đặt trên một bàn xoay (@fig:orb-opening) [@geiger1913]. Họ đếm từng chớp sáng một trên màn chắn, qua kính hiển vi, ở các góc từ 5° đến 150°.
+Năm 1909, Hans Geiger và Ernest Marsden bắn các hạt alpha vào một tấm kim loại mỏng. Phần lớn đi xuyên qua và bị lệch chưa tới một độ. Một số ít bật trở lại, khoảng một trên tám nghìn với một tấm platin [@geiger1909]. Về sau Rutherford nói rằng điều đó giống như một quả đạn pháo bắn vào tờ giấy lụa lại bật trở lại và trúng ông [@rutherford1938]. Năm 1911 ông giải thích nó bằng một hạt nhân nhỏ và nặng ở tâm mỗi nguyên tử [@rutherford1911]. Năm 1913 Geiger và Marsden kiểm tra công thức của ông bằng một lá vàng đặt trên một bàn xoay (@fig:orb-opening) [@geiger1913]. Họ đếm từng chớp sáng một trên màn huỳnh quang, qua kính hiển vi, ở các góc từ 5° đến 150°.
 
 Lập luận của Rutherford là một lập luận về quỹ đạo. Một hạt alpha đi qua một hạt nhân chịu một lực dọc theo đường nối giữa chúng, với độ lớn chỉ phụ thuộc vào khoảng cách giữa chúng. Đó là một lực xuyên tâm, cùng loại với lực kéo của Mặt Trời lên một hành tinh, nhưng ngược dấu. Các đường đi trong @fig:orb-opening (b) là các hypebol, giống như đường đi của những sao chổi đi qua Mặt Trời một lần rồi không trở lại.
 

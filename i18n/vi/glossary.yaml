@@ -6516,6 +6516,16 @@ entries:
     home: Q2
     source: university textbooks
     note: the departure of a real well from the parabola, and the number that measures it
+  - en: state vector
+    vi: vectơ trạng thái
+    home: Q2
+    source: university textbooks
+    note: the ket of a state; its components are probability amplitudes
+  - en: observable
+    vi: đại lượng quan sát được
+    home: Q2
+    source: university textbooks
+    note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

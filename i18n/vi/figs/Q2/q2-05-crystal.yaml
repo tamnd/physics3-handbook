@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-05-crystal.py in Vietnamese.
+'photon': 'photon'
+'mark': 'vạch'
+'detectors': 'máy dò'
+'(a)~two exits': '(a)~hai lối ra'
+'(b)~thirty results and their mean': '(b)~ba mươi kết quả và trung bình của chúng'
+'Picture a: a photon comes from the left to a slanted crystal with a short line, the mark. Two beams leave it at the right. The upper one ends at a detector labelled plus 1, the lower one at a detector labelled minus 1. Picture b: thirty results in a row, each a dot at plus 1 or at minus 1. Most dots are at plus 1. A dashed line shows the mean, close to 0.6.': 'Hình a: một photon đi từ bên trái đến một tinh thể nghiêng có một đoạn thẳng ngắn, đó là vạch. Hai chùm sáng đi ra ở bên phải. Chùm trên kết thúc ở máy dò ghi cộng 1, chùm dưới kết thúc ở máy dò ghi trừ 1. Hình b: ba mươi kết quả thành một hàng, mỗi kết quả là một chấm ở cộng 1 hoặc trừ 1. Phần lớn các chấm ở cộng 1. Một đường đứt nét cho giá trị trung bình, gần 0,6.'
