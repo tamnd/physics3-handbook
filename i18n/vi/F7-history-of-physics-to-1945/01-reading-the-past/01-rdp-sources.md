@@ -1,7 +1,7 @@
 ---
 title: Tư liệu và các bản chép
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/01-rdp-sources.md
-source_hash: "e868d169"
+source_hash: "54e8d420"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Tư liệu gốc không phải lúc nào cũng đúng. Nó cho thấy một ngư
 Không còn bản Almagest nào do chính tay Ptolemy viết. @fig:rdp-chain theo dõi danh mục sao từ Ptolemy đến các ấn bản ngày nay. Các bản chép tay tiếng Hy Lạp cổ nhất của nó là hai cuốn sách chép tay thế kỉ IX, một ở Paris (Codex 2389) và một ở Vatican (Codex 1594) [@peters1915, p. 9]. Chúng được viết ra khoảng bảy trăm năm sau Ptolemy. Peters và Knobel cho rằng văn bản của chính Ptolemy được viết bằng loại chữ hoa gọi là chữ uncial, vì một tác phẩm như thế khó có thể được viết bằng chữ thảo [@peters1915, p. 9].
 
 ::: figure fig:rdp-chain {fig=f7-01-chain width=0.95}
-Danh mục sao của Almagest từ Ptolemy đến các ấn bản hiện đại, theo Peters và Knobel [@peters1915, pp. 7 to 14]. Bên trái là truyền thống Hy Lạp, bên phải là truyền thống Ả Rập. Mỗi mũi tên là một lần chép hoặc một lần dịch, và lần nào cũng có thể làm thay đổi các con số.
+Danh mục sao của Almagest từ Ptolemy đến các ấn bản hiện đại, theo Peters và Knobel [@peters1915, pp. 7 to 14]. Bên trái là truyền thống Hy Lạp, bên phải là truyền thống Ả Rập. Mỗi mũi tên là một lần chép hoặc một lần dịch, và lần nào cũng có thể làm thay đổi các con số. Grynaeus không có mũi tên, vì người ta không biết ông đã dùng bản chép tay nào [@peters1915, p. 10]. Các nguồn của Toomer không được vẽ.
 :::
 
 Khoảng năm 827, danh mục được dịch sang tiếng Ả Rập cho khalip al-Ma'mun. Peters và Knobel biết hai bản dịch tiếng Ả Rập làm ở Baghdad, và các bản chép tay của bản thứ hai bắt nguồn từ bản của al-Ma'mun [@peters1915, p. 13]. Vào thế kỉ XII, Gerard xứ Cremona, sống từ năm 1114 đến năm 1187, chuyển một bản tiếng Ả Rập sang tiếng Latinh [@peters1915, p. 14]. Năm 1450, một hoặc hai cuốn Almagest chép tay tiếng Hy Lạp được mang từ Hy Lạp đến Roma. George xứ Trebizond, còn gọi là Trapezuntius, dịch chúng sang tiếng Latinh vào khoảng năm 1460, và bản dịch của ông được in ở Venezia năm 1528 [@peters1915, p. 11].

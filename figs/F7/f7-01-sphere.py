@@ -71,12 +71,15 @@ def sphere(c):
     draw(c, [ecl(LAM, b) for b in np.linspace(0, BET, 40)], color="accent", width=1.6)
     c.point(onscreen(pole), color="ink", r=1.8, label="P", pos="above")
     c.point(onscreen(eq), color="ink", r=1.8)
-    c.text(onscreen(eq), "spring equinox", pos="below", gap=3)
+    lab = (onscreen(eq)[0] + 0.12, onscreen(eq)[1] - 0.36)   # below the ecliptic and the equator, with a leader
+    c.segment(onscreen(eq), (lab[0], lab[1] + 0.05), color="ink", width=0.4)
+    c.text(lab, "spring equinox", pos="below", gap=1)
     c.point(onscreen(star), color="accent", r=2.4)
     c.text(onscreen(star), "star", pos="right", gap=3, color="accent")
     c.point(onscreen(foot), color="ink", r=1.4)
     c.label(onscreen(ecl(LAM / 2, 0)), r"\lambda", pos="below", color="accent", gap=3)
     c.label(onscreen(ecl(LAM, BET / 2)), r"\beta", pos="right", color="accent", gap=3)
-    c.text(onscreen(ecl(math.radians(80), 0)), "ecliptic", pos="below right", gap=2)
+    east = max((ecl(a, 0) for a in t), key=lambda v: view(v)[0])
+    c.text(onscreen(east), "ecliptic", pos="right", gap=3)   # outside the sphere
     right = max((equ(a) for a in t), key=lambda v: view(v)[0])
     c.text(onscreen(right), "celestial equator", pos="above right", gap=2, color="muted", halo=True)

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/notes.md
-source_hash: "57508477"
+source_hash: "0522ef69"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Năm 1877, Peters viết rằng danh mục của Al Sufi "được lập từ da
 
 ## Ứng dụng ngày nay
 
-Các danh mục cổ vẫn được dùng trong thiên văn học. Một ngôi sao di chuyển trên bầu trời cho thấy chuyển động riêng của nó qua hai nghìn năm rõ hơn nhiều so với qua vài chục năm. Các ghi chép về những lần nhật thực cổ được dùng để đo sự thay đổi chậm của độ dài ngày. Trong mỗi trường hợp, các con số cũ trước hết phải được đọc như chương này đã đọc: theo cách ghi của chúng, với các sai số của chúng, và cho đúng thời điểm của chúng.
+Các ghi chép cổ vẫn được dùng trong vật lí. Stephenson, Morrison và Hohenkerk đo sự thay đổi chậm của độ dài ngày từ các lần nhật thực cổ đại và trung đại, lùi đến năm 720 TCN [@stephenson2016]. Các ghi chép cùng loại cho hiệu số $\Delta T$ dùng để đặt Mặt Trăng ngày 23 tháng 2 năm 139 trong @sec:rdp-dating [@espenak2006]. Trong mỗi trường hợp, các con số cũ trước hết phải được đọc như chương này đã đọc: theo cách ghi của chúng, với các sai số của chúng, và cho đúng thời điểm của chúng.
 
 ## Sách đọc thêm
 

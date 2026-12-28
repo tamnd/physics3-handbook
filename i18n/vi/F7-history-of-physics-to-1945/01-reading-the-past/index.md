@@ -1,7 +1,7 @@
 ---
 title: Đọc quá khứ
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/index.md
-source_hash: "9660f775"
+source_hash: "5b4ad428"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Bốn mốc thời gian của danh mục sao của Ptolemy. Ptolemy lấy đầu triều đại Antoninus, năm 137 hoặc 138, làm thời điểm của các hoàng kinh, và đặt lần quan sát của Hipparchus sớm hơn 265 năm [@ptolemy1816, pp. 13, 30]. Hoàng kinh của 15 sao gần hoàng đạo ứng với năm 54, với sai số chuẩn 3 năm (@sec:rdp-dating). Peters và Knobel tìm được năm 58 từ các sao của dải hoàng đạo [@peters1915, p. 15].
 :::
 
-Vào thế kỉ II, tại Alexandria, Claudius Ptolemy viết một cuốn sách dày về chuyển động của Mặt Trời, Mặt Trăng, các hành tinh và các ngôi sao. Ngày nay ta gọi nó là Almagest. Quyển bảy và quyển tám của sách chứa một danh mục hơn một nghìn ngôi sao [@ptolemy1998]. Với mỗi sao, danh mục cho hai góc và một độ sáng. Ptolemy nói rằng các góc này đúng cho đầu triều đại của hoàng đế Antoninus [@ptolemy1816, p. 30], tức là năm 137 hoặc 138.
+Vào thế kỉ II, tại Alexandria, Claudius Ptolemy viết một cuốn sách dày về chuyển động của Mặt Trời, Mặt Trăng, các hành tinh và các ngôi sao. Ngày nay ta gọi nó là Almagest. Quyển bảy và quyển tám của sách chứa một danh mục hơn một nghìn ngôi sao [@ptolemy1998]. Với mỗi sao, danh mục cho hai góc và một độ sáng. Ptolemy nói rằng các góc này đúng cho đầu triều đại của hoàng đế Antoninus [@ptolemy1816, p. 30], tức là năm 137 hoặc 138 (@sec:rdp-dating giải thích vì sao có hai năm).
 
 Các góc ấy không đứng yên. Hoàng kinh của mọi ngôi sao tăng khoảng một độ trong 72 năm, vì trục Trái Đất quay chậm, giống như trục của một con quay. Vì thế một danh sách hoàng kinh mang trong các con số của nó một niên đại riêng. Trong chương này, bạn đọc ra niên đại ấy. Với 15 sao và một danh mục hiện đại, kết quả là năm 54, sai lệch chừng 3 năm. Tức là sớm hơn thời điểm mà Ptolemy nêu hơn 80 năm.
 

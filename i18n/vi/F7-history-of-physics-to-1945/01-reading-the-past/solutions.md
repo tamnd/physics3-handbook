@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-history-of-physics-to-1945/01-reading-the-past/solutions.md
-source_hash: "f05d5129"
+source_hash: "436415b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:rdp-dating
 1. Đó sẽ là tuế sai thực từ năm 137,5 đến năm 2000, tức $\qty{25.91}{°}$.
 2. Sai số chuẩn sinh ra từ độ tản mát của các ngôi sao quanh giá trị trung bình. Một sai số của Mặt Trời làm mọi ngôi sao dịch cùng một lượng, nên nó không làm tăng độ tản mát, và lấy trung bình trên nhiều sao hơn cũng không làm nó giảm.
-3. Cách hiểu (a) dự đoán $-1{,}00°$, cách dữ liệu $0{,}16°$. Cách hiểu (b) dự đoán $-0{,}72°$ nếu dùng Mặt Trời của Ptolemy ngày 23 tháng 2 năm 139, cách dữ liệu $0{,}44°$, hoặc $-1{,}02°$ nếu dùng Mặt Trăng của ông, cách dữ liệu $0{,}14°$.
+3. Cách hiểu (a) dự đoán $-1{,}00°$, cách dữ liệu $0{,}16°$. Cách hiểu (b) dự đoán $-1{,}10°$, cách dữ liệu $0{,}06°$: đây là sai số của Mặt Trời trung bình của Ptolemy vào năm 137,5, sinh ra từ năm của Hipparchus trong các bảng của ông. Mặt Trời của ông ngày 23 tháng 2 năm 139 lùi sau $0{,}72°$, vì điểm viễn địa và tâm sai của ông cũng hơi lệch.
 :::
 
 ## Bài tập
@@ -61,11 +61,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:rdp-calendar
-(a) Ngày thứ 219. (b) Ngày 23 tháng 2 năm 139. (c) Ngày ấy đúng đến từng ngày. (d) Ngày 20 tháng 7 năm 137.
+(a) Ngày thứ 219. (b) Ngày 23 tháng 2 năm 139. (c) Mặt Trời xác định tháng, còn Mặt Trăng xác định ngày, nên ngày ấy đúng đến từng ngày. (d) Ngày 20 tháng 7 năm 137.
 :::
 
 ::: solution exr:rdp-calendar
-(a) Trước tháng Pharmouthi có bảy tháng, mỗi tháng 30 ngày, nên ngày 9 Pharmouthi là ngày $7 × 30 + 9 = 219$. (b) Ngày ấy cách ngày 20 tháng 7 năm 138 là 218 ngày. Từ ngày 20 đến ngày 31 tháng 7 là 11 ngày, và các tháng 8 đến tháng 1 thêm $31 + 30 + 31 + 30 + 31 + 31 = 184$ ngày. Vậy ngày 31 tháng 1 năm 139 cách ngày 20 tháng 7 năm 138 là 195 ngày, và thêm 23 ngày nữa là ngày 23 tháng 2 năm 139. (c) Lệch một ngày sẽ làm Mặt Trăng thực dịch khoảng $13°$, còn lệch một tháng hay một năm sẽ đặt nó vào một chỗ khác hẳn. Hiệu số cỡ $1°$ đúng bằng cỡ sai số của Mặt Trăng của Ptolemy, nên ngày ấy đúng đến từng ngày. (d) Năm Ai Cập có đúng 365 ngày. Từ ngày 20 tháng 7 năm 137 đến ngày 20 tháng 7 năm 138 không có ngày 29 tháng 2, nên năm thứ nhất triều Antoninus bắt đầu ngày 20 tháng 7 năm 137. Khi đó kỉ nguyên của danh mục vào khoảng năm 137,55.
+(a) Trước tháng Pharmouthi có bảy tháng, mỗi tháng 30 ngày, nên ngày 9 Pharmouthi là ngày $7 × 30 + 9 = 219$. (b) Ngày ấy cách ngày 20 tháng 7 năm 138 là 218 ngày. Từ ngày 20 đến ngày 31 tháng 7 là 11 ngày, và các tháng 8 đến tháng 1 thêm $31 + 30 + 31 + 30 + 31 + 31 = 184$ ngày. Vậy ngày 31 tháng 1 năm 139 cách ngày 20 tháng 7 năm 138 là 195 ngày, và thêm 23 ngày nữa là ngày 23 tháng 2 năm 139. (c) Lệch một ngày sẽ làm Mặt Trăng thực dịch khoảng $13°$. Sau khoảng 27 ngày Mặt Trăng trở lại cùng chỗ giữa các ngôi sao, nên Mặt Trăng không phân biệt được các tháng. Mặt Trời thì phân biệt được: nó đi khoảng $30°$ mỗi tháng, và Mặt Trời $\qty{333.05}{°}$ của Ptolemy cách Mặt Trời thực ngày 23 tháng 2 chưa tới $1°$. Lệch một năm sẽ để Mặt Trời ở nguyên chỗ nhưng đưa Mặt Trăng đi xa. Hiệu số cỡ $1°$ đúng bằng cỡ sai số của Mặt Trăng của Ptolemy, nên ngày ấy đúng đến từng ngày. Phép kiểm tra này không dùng bảng lịch Ai Cập nào: Mặt Trời và Mặt Trăng của buổi tối hôm ấy tự kiểm tra ngày 20 tháng 7 năm 138 là ngày đầu tháng Thoth. (d) Năm Ai Cập có đúng 365 ngày. Từ ngày 20 tháng 7 năm 137 đến ngày 20 tháng 7 năm 138 không có ngày 29 tháng 2, nên năm thứ nhất triều Antoninus bắt đầu ngày 20 tháng 7 năm 137. Khi đó kỉ nguyên của danh mục vào khoảng năm 137,55.
 :::
 
 ::: answer exr:rdp-sun
