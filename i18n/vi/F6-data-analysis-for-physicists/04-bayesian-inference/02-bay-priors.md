@@ -39,7 +39,7 @@ Lí do mang tính tổng quát. Mỗi tiên nghiệm dời hậu nghiệm khoả
 Khi dữ liệu ít nhất, tiên nghiệm quan trọng nhất. Một phép tìm kiếm quá trình hiếm mà không thấy gì là trường hợp cực đoan.
 
 ::: example ex:bay-zero (Giới hạn từ không số đếm)
-Một phép tìm kiếm một phân rã hiếm không thấy sự kiện nào, và không có nền dự kiến. Tìm giới hạn trên 95 phần trăm của trung bình $\mu$ với mỗi tiên nghiệm trong ba: giá trị mà hậu nghiệm chứa 95 phần trăm ở phía dưới nó.
+Một phép tìm kiếm một phân rã hiếm không thấy sự kiện nào, và không có phông dự kiến. Tìm giới hạn trên 95 phần trăm của trung bình $\mu$ với mỗi tiên nghiệm trong ba: giá trị mà hậu nghiệm chứa 95 phần trăm ở phía dưới nó.
 
 *Ước lượng.* Không có số đếm nào chỉ dễ xảy ra khi $\mu$ nhỏ. Xác suất của nó là $P(0 \mid \mu) = e^{-\mu}$, bằng 0,05 tại $\mu = 3$. Vậy hãy chờ đợi các giới hạn gần 3, và nhỏ hơn với một tiên nghiệm nghiêng về $\mu$ nhỏ.
 
@@ -74,7 +74,7 @@ Hằng số Hubble cho thấy điều gì có thể sai. Vệ tinh Planck tìm �
 
 Nhưng hai kết quả chênh nhau 5,64 km/s/Mpc, và độ bất định của hiệu là $\sqrt{0.5^2 + 1.04^2} = 1.15$. Chúng vênh nhau 4,9 độ lệch chuẩn. Định lí Bayes kết hợp chúng mà không phàn nàn gì, vì nó giả định rằng tiên nghiệm và dữ liệu mô tả cùng một con số. Trước khi dùng kết quả này làm tiên nghiệm cho kết quả kia, hãy kiểm tra xem chúng có phù hợp nhau không, như ở @sec:cmb-consistency. Ở đây chúng không phù hợp, và giá trị 68,46 không mô tả kết quả nào cả. Chương 12 của A1 quay lại sự bất đồng này.
 
-Vậy hãy coi tiên nghiệm là một phát biểu bạn viết ra và bảo vệ. Hãy nói nó là gì và từ đâu ra. Tính lại hậu nghiệm với một tiên nghiệm thứ hai cũng hợp lí. Nếu hai hậu nghiệm trùng nhau, dữ liệu đã quyết định. Nếu chúng khác nhau, hãy báo cáo cả hai: dữ liệu chưa quyết định, và tiên nghiệm không nên giả vờ là đã quyết định.
+Vậy hãy coi tiên nghiệm là một phát biểu bạn viết ra và bảo vệ. Hãy nói nó là gì và từ đâu ra. Hãy tính lại hậu nghiệm với một tiên nghiệm hợp lí thứ hai. Nếu hai hậu nghiệm trùng nhau, dữ liệu đã quyết định. Nếu chúng khác nhau, hãy báo cáo cả hai: dữ liệu chưa quyết định, và tiên nghiệm không nên giả vờ là đã quyết định.
 
 ## Khi nào nó thất bại
 

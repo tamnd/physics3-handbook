@@ -23,7 +23,7 @@ Bằng chứng không phụ thuộc vào $\theta$. Nó làm cho diện tích dư
 $$ p(\theta \mid D) \propto L(\theta)\, p(\theta) . $$ {#eq:bay-proportional}
 Hậu nghiệm là hàm hợp lí nhân với tiên nghiệm, rồi chỉnh cho diện tích bằng 1. Tìm hiểu một tham số theo cách này, với một xác suất cho mọi giá trị nó có thể nhận, gọi là **suy luận Bayes**. Nó hiểu xác suất là mức độ tin tưởng, cách hiểu thứ hai của @sec:prb-rules. Tham số không đổi từ lần đo này sang lần đo khác; hiểu biết của bạn về nó mới thay đổi.
 
-Khi tham số chỉ có hai giá trị, tích phân trong @eq:bay-theorem là tổng của hai số hạng, như trong @eq:prb-total. Chương 1 đã hỏi xác suất để 12 sự kiện trên nền 4,2 không chứa tín hiệu nào là bao nhiêu. @exr:bay-signal trả lời bằng dạng này, và đáp số phụ thuộc vào điều bạn đã tin từ trước.
+Khi tham số chỉ có hai giá trị, tích phân trong @eq:bay-theorem là tổng của hai số hạng, như trong @eq:prb-total. Chương 1 đã hỏi xác suất để 12 sự kiện trên phông 4,2 không chứa tín hiệu nào là bao nhiêu. @exr:bay-signal trả lời bằng dạng này, và đáp số phụ thuộc vào điều bạn đã tin từ trước.
 
 ## Mười hai số đếm
 

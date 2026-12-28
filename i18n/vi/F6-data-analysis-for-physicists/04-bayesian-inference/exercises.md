@@ -13,7 +13,7 @@ Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Xem @fig:b
 :::
 
 ::: exercise exr:bay-signal {level=2 kind=computation}
-Chương 1 đã thấy 12 sự kiện trong một cửa sổ mà riêng nền cho trung bình 4,2, và xác suất để nền cho từ 12 trở lên là 0,00137 (@sec:prb-poisson). So sánh hai giả thuyết: không có tín hiệu, tức $\mu = 4.2$, và có thêm một tín hiệu 8 sự kiện, tức $\mu = 12.2$. (a) Tính $P(12 \mid \mu)$ cho cả hai. (b) Trước khi có dữ liệu, bạn cho tín hiệu xác suất 0,5. Khi đã biết 12 sự kiện, xác suất để không có tín hiệu là bao nhiêu? (c) Làm lại với xác suất 0,01 cho tín hiệu, ứng với một phép tìm kiếm không có lí do gì để chờ đợi nó. (d) Vì sao không đáp số nào bằng xác suất đuôi 0,00137?
+Chương 1 đã thấy 12 sự kiện trong một cửa sổ mà riêng phông cho trung bình 4,2, và xác suất để phông cho từ 12 trở lên là 0,00137 (@sec:prb-poisson). So sánh hai giả thuyết: không có tín hiệu, tức $\mu = 4.2$, và có thêm một tín hiệu 8 sự kiện, tức $\mu = 12.2$. (a) Tính $P(12 \mid \mu)$ cho cả hai. (b) Trước khi có dữ liệu, bạn cho tín hiệu xác suất 0,5. Khi đã biết 12 sự kiện, xác suất để không có tín hiệu là bao nhiêu? (c) Làm lại với xác suất 0,01 cho tín hiệu, ứng với một phép tìm kiếm không có lí do gì để chờ đợi nó. (d) Vì sao không đáp số nào bằng xác suất đuôi 0,00137?
 :::
 
 ::: exercise exr:bay-gamma {level=2 kind=derivation}
@@ -35,7 +35,7 @@ Tiên nghiệm Jeffreys tỉ lệ với $\sqrt{I(\theta)}$, trong đó $I(\theta
 :::
 
 ::: exercise exr:bay-zero-levels {level=1 kind=computation}
-Một phép tìm kiếm thấy 0 sự kiện và không có nền. (a) Với tiên nghiệm phẳng, tìm các giới hạn trên ở mức 90 phần trăm và 99 phần trăm. (b) Làm như vậy với tiên nghiệm Jeffreys, dùng $\mu = z^2/2$ với $z$ là Gauss, như trong @ex:bay-zero. Phân bố Gauss chứa 90 phần trăm trong $\pm 1.645$ và 99 phần trăm trong $\pm 2.576$. (c) Ở mỗi mức, hai giới hạn chênh nhau bao nhiêu lần?
+Một phép tìm kiếm thấy 0 sự kiện và không có phông. (a) Với tiên nghiệm phẳng, tìm các giới hạn trên ở mức 90 phần trăm và 99 phần trăm. (b) Làm như vậy với tiên nghiệm Jeffreys, dùng $\mu = z^2/2$ với $z$ là Gauss, như trong @ex:bay-zero. Phân bố Gauss chứa 90 phần trăm trong $\pm 1.645$ và 99 phần trăm trong $\pm 2.576$. (c) Ở mỗi mức, hai giới hạn chênh nhau bao nhiêu lần?
 :::
 
 ::: exercise exr:bay-gauss-product {level=2 kind=derivation}
