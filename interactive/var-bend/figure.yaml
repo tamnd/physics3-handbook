@@ -1,0 +1,52 @@
+# F4, chapter 13, fig:var-bend. The ramp y = x/2 of ex:var-bend, from (0, 0) to (2.0 m, 1.0 m), bent into
+# y = x/2 + eps sin(pi x/2). The reader sets eps; the model gives the exact length of the track from eq:var-length,
+# its extra length over sqrt 5 m and the estimate 0.883 eps^2 of the second variation (eq:var-second-variation).
+# At the start, eps = 0.10 m, the track is 2.2449 m long, 8.83 mm more than the ramp, as in the example.
+inputs:
+  - key: eps
+    label:
+      en: "Bend <var>ε</var> (m)"
+      vi: "Độ uốn <var>ε</var> (m)"
+    min: -0.3
+    max: 0.3
+    step: 0.01
+    start: 0.1
+readout:
+  - key: len
+    label:
+      en: "length of the track"
+      vi: "chiều dài đường ray"
+    unit: "m"
+    digits: 4
+  - key: dl
+    label:
+      en: "extra length"
+      vi: "phần dài thêm"
+    unit: "mm"
+    digits: 2
+  - key: est
+    label:
+      en: "second variation 0.883<var>ε</var><sup>2</sup>"
+      vi: "biến phân thứ hai 0,883<var>ε</var><sup>2</sup>"
+    unit: "mm"
+    digits: 2
+say:
+  straight:
+    en: "Computed from the length integral. With no bend the track is the ramp, √5 = 2.2361 m, the shortest of all."
+    vi: "Tính từ tích phân độ dài. Khi không uốn, đường ray chính là mặt dốc, dài √5 = 2,2361 m, ngắn nhất trong mọi đường."
+  bent:
+    en: "Computed from the length integral. The bend adds {dl} mm, and the second variation gives {est} mm. Bend it twice as far and the extra length grows four times."
+    vi: "Tính từ tích phân độ dài. Chỗ uốn làm đường dài thêm {dl} mm, còn biến phân thứ hai cho {est} mm. Uốn gấp đôi thì phần dài thêm tăng gấp bốn."
+# eps = 0.10 is the example; 0.20 its check, 35.3 mm both ways; -0.20 the same length as 0.20; 0.30 the largest
+# bend, where the estimate is 0.17 mm above the exact value.
+checks:
+  - in: {eps: 0.1}
+    out: {len: 2.2448953653261214, dl: 8.827387826330302, est: 8.827642540746762, say: bent}
+  - in: {eps: 0}
+    out: {len: 2.236067977499791, dl: 0, est: 0, say: straight}
+  - in: {eps: 0.2}
+    out: {dl: 35.29488141985748, est: 35.31057016298705, say: bent}
+  - in: {eps: -0.2}
+    out: {dl: 35.294881419856154, est: 35.31057016298705, say: bent}
+  - in: {eps: 0.3}
+    out: {len: 2.315349191015705, dl: 79.28121351591378, est: 79.44878286672085, say: bent}
