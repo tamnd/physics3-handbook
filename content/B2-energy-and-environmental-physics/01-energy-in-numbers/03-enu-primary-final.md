@@ -48,8 +48,8 @@ The Statistical Review of World Energy used the substitution method for many yea
 
 @fig:enu-methods shows what $\qty{1}{TW h}$ of electricity counts for in each method. For coal both methods count the coal, $1/0.38 = 2.63$ TW h. For wind the substitution method counts $1/0.410 = 2.44$ TW h and the other method $\qty{1.00}{TW h}$. For nuclear power the order turns round: 2.44 against 3.07.
 
-::: figure fig:enu-methods {fig=b2-01-methods width=0.85}
-The primary energy counted for $\qty{1}{TW h}$ of electricity by the substitution method, with $\eta_\text{s} = 0.410$, and by the physical energy content method. The coal station is the model of @ex:enu-chain. The nuclear ratio is that of the world in 2024 [@owid2026energy].
+::: figure fig:enu-methods {fig=b2-01-methods width=0.85 interactive=enu-methods}
+The primary energy counted for $\qty{1}{TW h}$ of electricity by the substitution method, with $\eta_\text{s} = 0.410$, and by the physical energy content method. The coal station is the model of @ex:enu-chain. The nuclear ratio is that of the world in 2024 [@owid2026energy]. In the moving figure a slider sets $\eta_\text{s}$. Below $\eta_\text{s} = 1/3.07 = 0.326$ the substitution method counts nuclear power above the heat of its reactors.
 :::
 
 Neither method is wrong. The substitution method asks how much fuel a source saves, which suits a country where the other choice is a coal station. The physical energy content method counts the energy that flows. It suits a grid run on wind and sunlight, where no fuel would be burned in any case. The two give different shares for each source, and the difference is large for a country with much hydro power.

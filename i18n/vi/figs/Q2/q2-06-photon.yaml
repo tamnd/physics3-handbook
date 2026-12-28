@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-06-photon.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'A graph against the phase from 0 to 90 degrees. The solid curve starts at 0.43 and rises to 0.87. The dashed curve starts at 0, stays below the solid one, comes close to it, and meets it at 90 degrees.': 'Một đồ thị theo pha từ 0 đến 90 độ. Đường liền bắt đầu ở 0,43 và lên đến 0,87. Đường đứt nét bắt đầu ở 0, luôn nằm dưới đường liền, tiến lại gần nó và gặp nó tại 90 độ.'

@@ -1,0 +1,80 @@
+# Q2, chapter 5, fig:brk-tree. A photon with the direction a meets crystals at 0, q and 0 degrees. r and s are the results
+# of the first two. p1 and p2 are the chances of these results, p3 the chance that the third crystal repeats the first.
+inputs:
+  - key: a
+    label:
+      en: "Direction of the photon, in degrees"
+      vi: "Hướng của photon, tính bằng độ"
+    min: 0
+    max: 180
+    step: 5
+    start: 30
+  - key: q
+    label:
+      en: "Second crystal, in degrees"
+      vi: "Tinh thể thứ hai, tính bằng độ"
+    min: 0
+    max: 90
+    step: 5
+    start: 45
+  - key: r
+    label:
+      en: "First result (+1 or −1)"
+      vi: "Kết quả thứ nhất (+1 hoặc −1)"
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+  - key: s
+    label:
+      en: "Second result (+1 or −1)"
+      vi: "Kết quả thứ hai (+1 hoặc −1)"
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+readout:
+  - key: p1
+    label:
+      en: "Probability of the first result"
+      vi: "Xác suất của kết quả thứ nhất"
+    digits: 2
+  - key: p2
+    label:
+      en: "Probability of the second result"
+      vi: "Xác suất của kết quả thứ hai"
+    digits: 2
+  - key: p3
+    label:
+      en: "Probability that the first result comes back"
+      vi: "Xác suất để kết quả thứ nhất trở lại"
+    digits: 2
+say:
+  never1:
+    en: "This photon never gives this first result. Choose the other one."
+    vi: "Photon này không bao giờ cho kết quả thứ nhất như thế. Hãy chọn kết quả kia."
+  never2:
+    en: "After the first result this second one never comes. Choose the other one."
+    vi: "Sau kết quả thứ nhất, kết quả thứ hai này không bao giờ xuất hiện. Hãy chọn kết quả kia."
+  same:
+    en: "The second crystal has changed nothing. The first result comes back for sure."
+    vi: "Tinh thể thứ hai không làm thay đổi gì. Kết quả thứ nhất chắc chắn trở lại."
+  half:
+    en: "The first result is wiped out. The third crystal gives +1 or −1 with equal chances."
+    vi: "Kết quả thứ nhất đã bị xoá sạch. Tinh thể thứ ba cho +1 hoặc −1 với khả năng như nhau."
+  part:
+    en: "The first result comes back only sometimes. The direction at the start plays no part any more."
+    vi: "Kết quả thứ nhất chỉ thỉnh thoảng trở lại. Hướng lúc đầu không còn vai trò gì."
+checks:
+  - in: {}
+    out: {p1: 0.7500000000000001, p2: 0.5000000000000001, p3: 0.5000000000000001, say: half}
+  - in: {q: 0}
+    out: {p1: 0.7500000000000001, p2: 1, p3: 1, say: same}
+  - in: {q: 0, s: -1}
+    out: {p1: 0.7500000000000001, p2: 0, p3: 0, say: never2}
+  - in: {a: 0, r: -1}
+    out: {p1: 0, p2: 0.5000000000000001, p3: 0.5000000000000001, say: never1}
+  - in: {q: 20, r: -1, s: -1}
+    out: {p1: 0.2500000000000001, p2: 0.8830222215594891, p3: 0.8830222215594891, say: part}
+  - in: {a: 150, q: 60}
+    out: {p1: 0.7500000000000001, p2: 0.2500000000000001, p3: 0.2500000000000001, say: part}

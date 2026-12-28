@@ -1,0 +1,58 @@
+# R1, chapter 7, fig:fvc-hyperbola. The four-velocity divided by c of a body that moves along x at the speed u: the
+# arrow from the origin to (beta gamma, gamma) of eq:fvc-u-components. Its tip slides up the hyperbola of norm 1
+# (eq:fvc-u-norm) toward the ray of light and never reaches it; the norm stays 1. The space part beta gamma passes 1
+# at u = c/sqrt(2) = 0.707c. The start value is the body at 0.6c of the figure, with the tip at (0.75, 1.25).
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the body, <var>u</var>/<var>c</var>"
+      vi: "Tốc độ của vật, <var>u</var>/<var>c</var>"
+    min: 0
+    max: 0.95
+    step: 0.01
+    start: 0.6
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>, the time part <var>U</var>⁰/<var>c</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>, cũng là phần thời gian <var>U</var>⁰/<var>c</var>"
+    unit: ""
+    digits: 3
+  - key: bg
+    label:
+      en: "Space part, <var>U</var>¹/<var>c</var> = <var>βγ</var>"
+      vi: "Phần không gian, <var>U</var>¹/<var>c</var> = <var>βγ</var>"
+    unit: ""
+    digits: 3
+  - key: norm
+    label:
+      en: "Norm, <var>U</var>·<var>U</var>/<var>c</var>², the same at every speed"
+      vi: "Chuẩn, <var>U</var>·<var>U</var>/<var>c</var>², như nhau ở mọi tốc độ"
+    unit: ""
+    digits: 3
+say:
+  rest:
+    en: "The body is at rest. Its four-velocity has only a time part, so the arrow points up the time axis to 1."
+    vi: "Vật đứng yên. Vận tốc bốn chiều của nó chỉ có phần thời gian, nên mũi tên hướng dọc trục thời gian, tới điểm 1."
+  move:
+    en: "The tip sits on the hyperbola at U¹/c = {bg} and U⁰/c = {gamma}. The arrow looks longer than at rest, but its norm is still 1."
+    vi: "Đầu mũi tên nằm trên hypebol, tại U¹/c = {bg} và U⁰/c = {gamma}. Trông mũi tên dài hơn lúc đứng yên, nhưng chuẩn của nó vẫn bằng 1."
+  fast:
+    en: "Near the speed of light the tip climbs toward the ray of light but never reaches it. U¹/c = {bg} is more than 1, yet the speed stays below c."
+    vi: "Gần tốc độ ánh sáng, đầu mũi tên leo dần về phía tia sáng nhưng không bao giờ chạm tới. U¹/c = {bg} lớn hơn 1, còn tốc độ vẫn nhỏ hơn c."
+checks:
+  # the body of the figure at 0.6c: the tip at (0.75, 1.25)
+  - in: {}
+    out: {u: 0.6, gamma: 1.25, bg: 0.75, norm: 1, say: move}
+  # at rest: the arrow (0, 1)
+  - in: {beta: 0}
+    out: {u: 0, gamma: 1, bg: 0, norm: 1, say: rest}
+  # 0.8c: the tip at (4/3, 5/3)
+  - in: {beta: 0.8}
+    out: {u: 0.8, gamma: 1.666666666666667, bg: 1.3333333333333337, norm: 0.9999999999999998, say: move}
+  # 0.9c, the first fast step
+  - in: {beta: 0.9}
+    out: {u: 0.9, gamma: 2.294157338705618, bg: 2.0647416048350564, norm: 0.9999999999999991, say: fast}
+  # the high end of the speed, 0.95c
+  - in: {beta: 0.95}
+    out: {u: 0.95, gamma: 3.202563076101742, bg: 3.0424349222966547, norm: 1, say: fast}

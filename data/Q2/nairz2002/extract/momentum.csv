@@ -1,0 +1,8 @@
+# Nairz et al. (2002), Phys. Rev. A 65, 032109: momentum spread, read from figure 4
+slit_um,dp_1e-27_kg_m_s,error_1e-27_kg_m_s
+0.066,9.54,1.47
+0.266,2.86,0.17
+0.475,1.19,0.17
+0.665,0.952,0.17
+1.368,0.357,0.17
+2.527,0.324,0.17

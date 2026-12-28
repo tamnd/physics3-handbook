@@ -13,10 +13,10 @@ A grating has the transmission $t = \frac{1}{2}[1 + \mu\cos(2\pi x'/d)]$, where 
 :::
 
 ::: exercise exr:fop-phase-grating {level=2 kind=derivation}
-A clear plastic sheet has fine ridges. It absorbs no light. It delays the light by a phase that varies as a cosine across it, so that $t = e^{i\phi_0\cos(2\pi x'/d)}$ with $\phi_0 = 0.20$ rad (@fig:fop-exr-phase-grating). (a) For a small $\phi_0$, use $e^{iu} \approx 1 + iu$ to write $t$ as a sum of three exponentials. (b) Find the irradiance of each side dot as a fraction of the middle dot. (c) Explain why the sheet makes dots although it absorbs nothing, and why you cannot see its ridges in a wide, even beam.
+A clear plastic sheet has fine ridges. It absorbs no light. It shifts the phase of the light by an amount that varies as a cosine across it, so that $t = e^{i\phi_0\cos(2\pi x'/d)}$ with $\phi_0 = 0.20$ rad (@fig:fop-exr-phase-grating). (a) For a small $\phi_0$, use $e^{iu} \approx 1 + iu$ to write $t$ as a sum of three exponentials. (b) Find the irradiance of each side dot as a fraction of the middle dot. (c) Explain why the sheet makes dots although it absorbs nothing, and why you cannot see its ridges in a wide, even beam.
 
 ::: figure fig:fop-exr-phase-grating {fig=e3-11-exr-phase-grating width=0.75}
-(a) The phase delay of a clear sheet with ridges, a cosine of amplitude $\phi_0$ and period $d$, against $x'$. (b) Its dots in the far field, with the side dots drawn on a scale ten times taller than the middle dot.
+(a) The phase shift of a clear sheet with ridges, a cosine of amplitude $\phi_0$ and period $d$, against $x'$. (b) Its dots in the far field, with the side dots drawn on a scale ten times taller than the middle dot.
 :::
 :::
 
