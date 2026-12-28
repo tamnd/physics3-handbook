@@ -1,0 +1,12 @@
+key: vishay2024bzx55
+type: report
+authors: [Vishay]
+last_names: [Vishay]
+title: "BZX55 series: small signal Zener diodes, data sheet"
+publisher: Vishay Semiconductors
+year: 2024
+number: document 85604, rev. 2.0
+url: "https://www.vishay.com/docs/85604/bzx55.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of the BZX55 Zener diodes in the glass case DO-35: a power of 500 mW and a thermal resistance of 300 K/W from junction to air. For the BZX55C5V1 it gives a Zener voltage from 4.8 V to 5.4 V, 5.1 V nominal, at 5 mA, a dynamic resistance of at most 35 ohm at 5 mA and 550 ohm at 1 mA, and a temperature coefficient from -0.02 to +0.02 percent for each kelvin. The BZX55C3V3 has -0.08 to -0.05 percent for each kelvin and the BZX55C6V8 +0.03 to +0.07. E2 Chapter 3 builds a reference of voltage with the BZX55C5V1."

@@ -1,0 +1,33 @@
+# Energy balance of Viet Nam in 2023, UNSD 2023 Energy Balances, page 349, physical energy content; by data/B2/vietnam-balance/fetch.py; values in TJ, a blank for '..' in the book
+flow,coal,coal_products,crude_oil,oil_products,gas,biofuels_waste,nuclear,electricity,heat,total,renewables,estimates
+"Primary production",1108035,,376924,,271221,396636,,430135,11,2582962,826782,biofuels_waste
+"Imports",1198255,20642,477409,570667,,118,,15199,,2282290,118,
+"Exports",-18921,,-117978,-66245,,-7077,,-2660,,-212881,-7077,
+"International marine bunkers",,,,-10746,,,,,,-10746,,
+"International aviation bunkers",,,,-64562,,,,,,-64562,,
+"Stock changes",-187568,,,-39,,,,,,-187607,,coal;total
+"Total energy supply",2099800,20642,736356,429075,271221,389676,,442674,11,4389456,819822,biofuels_waste
+"Statistical difference",0,0,59117,54273,-4786,59,,0,0,108662,430194,biofuels_waste
+"Transformation",-1430323,138603,-677239,604372,-190374,-102920,,556621,,-1101260,-102920,
+"Electricity plants",-1430323,,,-26527,-190374,-49027,,556621,,-1139630,-49027,
+"Coke ovens",,138603,,,,,,,,138603,,
+"NGL plants & gas blending",,,-9182,10170,,,,,,988,,
+"Oil refineries",,,-668057,620729,,,,,,-47328,,
+"Other transformation",,,,,,-53893,,,,-53893,-53893,
+"Energy industries own use",,,,,,,,-27083,,-27083,,
+"Losses",,,,,,,,-64940,,-64940,,
+"Final consumption",669477,159245,,979175,85633,286697,,907272,11,3087510,286708,coal;biofuels_waste;total;renewables
+"Final energy consumption",669477,159245,,909986,43167,286697,,907272,11,2975856,286708,coal;biofuels_waste;total;renewables
+"Manufacturing, const., mining",661412,159245,,70588,42999,215118,,450817,,1600179,215118,coal;biofuels_waste;total;renewables
+"Transport",,,,640564,167,831,,,,641562,831,
+"Road",,,,549796,,831,,,,550627,831,
+"Rail",,,,1419,,,,,,1419,,
+"Domestic aviation",,,,51597,,,,,,51597,,
+"Domestic navigation",,,,37752,,,,,,37752,,
+"Transport, n.e.s",,,,,167,,,,,167,,
+"Other",8065,,,198835,,70749,,456455,11,734114,70760,
+"Agriculture, forestry, fishing",1055,,,106452,,20013,,32890,,160410,20013,
+"Commerce, public services",94,,,10230,,3806,,91184,,105313,3806,
+"Households",6917,,,82153,,46930,,308441,11,444451,46941,
+"Other consumers",,,,,,,,23940,,23940,,electricity;total
+"Non-energy use",,,,69188,42467,,,,,111655,,

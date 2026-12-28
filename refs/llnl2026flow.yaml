@@ -1,0 +1,13 @@
+key: llnl2026flow
+type: report
+authors: [Lawrence Livermore National Laboratory]
+last_names: [Lawrence Livermore National Laboratory]
+title: "United States Energy Consumption in 2024: 94.6 Quads"
+publisher: Lawrence Livermore National Laboratory and the US Department of Energy
+address: Livermore, California
+year: 2026
+number: LLNL-MI-410527
+url: https://flowcharts.llnl.gov/commodities/energy
+accessed: 2026-12-28
+open: true
+note: "The Sankey diagram of the energy of the United States in 2024, drawn by LLNL in July 2026 from the State Energy Data System of the EIA. Of 94.6 quads (about 100 EJ), 62.27 quads are drawn as rejected energy and 32.34 quads as energy services. It takes the end-use efficiency as 65 percent for homes and commerce, 49 percent for industry and 21 percent for transport. B2 Chapter 1, Section 4, redraws it in a simpler form."

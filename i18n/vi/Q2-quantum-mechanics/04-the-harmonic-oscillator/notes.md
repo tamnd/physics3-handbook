@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/notes.md
-source_hash: "121b6381"
+source_hash: "2649b7c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các bác sĩ dùng độ lệch giữa các đồng vị. Người bệnh nuố
 
 Các ion đơn lẻ trong bẫy là những lò xo sạch nhất hiện có. Ánh sáng laser làm lạnh chúng đến trạng thái thấp nhất rồi nâng chúng lên từng bậc một. Một số đồng hồ tốt nhất và một số máy tính lượng tử hoạt động với những ion như thế.
 
-Các gương trong máy dò sóng hấp dẫn treo trên những sợi dây, và mỗi gương có khối lượng 40 kilôgam. Một máy dò theo dõi bốn gương của nó bằng ánh sáng laser, và đẩy ngược lại mỗi chuyển động. Năm 2021, nó giữ cho dao động chung của các gương yên đến mức chỉ còn khoảng 11 bậc [@whittle2021]. Ở trạng thái thấp nhất, $\Delta x$ sẽ vào khoảng $\qty{1e-19}{m}$.
+Các gương trong máy dò sóng hấp dẫn treo trên những sợi dây, và mỗi gương có khối lượng 40 kilôgam. Một máy dò theo dõi bốn gương của nó bằng ánh sáng laser, và đẩy ngược lại mỗi chuyển động. Năm 2021, nó giữ cho dao động chung của các gương yên đến mức chỉ còn khoảng 11 bậc [@whittle2021]. Ở trạng thái thấp nhất, $\Delta x$ sẽ vào khoảng $\qty{8e-20}{m}$.
 
 ## Sách khác
 

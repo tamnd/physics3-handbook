@@ -1,0 +1,12 @@
+# The labels of figs/B2/b2-01-sectors.py in Vietnamese.
+'industry': 'công nghiệp'
+'transport': 'giao thông'
+'homes': 'hộ gia đình'
+'other': 'khác'
+'coal': 'than'
+'oil': 'dầu'
+'gas': 'khí'
+'biomass': 'sinh khối'
+'electricity': 'điện'
+? 'A bar chart of the final energy of Vietnam in 2023 in terawatt-hours, with an axis from 0 to 400. Four horizontal bars are split by carrier, with a legend above them: coal, oil, gas, biomass and electricity. Industry, 444.5, is about half coal, with a large part of electricity and smaller parts of biomass, oil and gas. Transport, 178.2, is almost all oil. Homes, 123.5, are mostly electricity, with oil and biomass. Other, 80.5, is about half electricity and a large part of oil.'
+: 'Biểu đồ cột của năng lượng cuối cùng của Việt Nam năm 2023, đơn vị teraoát giờ, với trục từ 0 tới 400. Bốn cột ngang được chia theo dạng năng lượng, với chú giải phía trên: than, dầu, khí, sinh khối và điện. Công nghiệp, 444,5, khoảng một nửa là than, với một phần lớn là điện và các phần nhỏ hơn là sinh khối, dầu và khí. Giao thông, 178,2, gần như toàn bộ là dầu. Hộ gia đình, 123,5, phần lớn là điện, cùng với dầu và sinh khối. Khác, 80,5, khoảng một nửa là điện và một phần lớn là dầu.'

@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/E2-electronics/03-diodes/exercises.md
-source_hash: "3b85e4f3"
+source_hash: "60ae5551"
 translator: agent
 reviewed_by: ""
 ---
 
-Các bài tập đi theo thứ tự các mục của chương, từ đường đặc trưng của một điốt đến bên trong một bộ sạc. Khi bài toán cần đến điốt 1N4148, hãy dùng các số đọc ở @fig:dio-curve hoặc định luật đã khớp ở @fig:dio-log-curve.
+Các bài tập đi theo thứ tự các mục của chương, từ đường đặc trưng của một điốt đến bên trong một bộ sạc, LED và bài thực hành. Khi bài toán cần đến điốt 1N4148, hãy dùng các số đọc ở @fig:dio-curve hoặc định luật đã khớp ở @fig:dio-log-curve.
 
 ## Chiếc van cho dòng điện
 
@@ -66,4 +66,32 @@ Tụ lọc nguồn $\qty{10}{\mu F}$ của bộ sạc ở @sec:dio-charger còn 
 
 ::: exercise exr:dio-charger-losses {level=1 kind=computation}
 Một bộ sạc cho $\qty{10}{W}$ và biến 88 % công suất vào thành công suất ra. (a) Tìm công suất vào và công suất hao phí. (b) Điốt ở đầu ra là một điốt Schottky tiêu hao $\qty{0.80}{W}$. Người ta thay nó bằng một tranzito chỉ tiêu hao $\qty{0.04}{W}$. Tìm hiệu suất mới, nếu mọi thứ khác không đổi. (c) Công suất hao phí đi đâu, và vì sao điều đó quan trọng với một bộ sạc nằm trong vỏ nhựa kín?
+:::
+
+## Điốt Zener, LED và điốt quang
+
+::: exercise exr:dio-led-battery {level=1 kind=computation}
+Cần cho một LED đỏ TLDR5800 sáng ở $\qty{10}{mA}$ bằng hai pin AA mắc nối tiếp, $\qty{3.0}{V}$. (a) Tìm điện trở mắc nối tiếp, lấy $\qty{1.8}{V}$ cho LED. (b) Pin yếu dần, chỉ còn $\qty{2.4}{V}$. Khi đó dòng điện bằng bao nhiêu? (c) Tìm dòng điện trên $\qty{3.0}{V}$ với một LED ở đầu trên của khoảng chênh, $\qty{2.2}{V}$. So sánh với @ex:dio-led-resistor trên $\qty{5.0}{V}$, và giải thích vì sao nguồn lớn hơn giữ dòng điện ổn định hơn.
+:::
+
+::: exercise exr:dio-zener-design {level=2 kind=context}
+Một cảm biến cần $\qty{5.1}{V}$ với dòng đến $\qty{2.0}{mA}$. Một BZX55C5V1 tạo ra điện áp này từ pin $\qty{9}{V}$; pin giảm từ $\qty{9.6}{V}$ khi mới xuống $\qty{7.0}{V}$ khi gần hết. Điốt cần giữ ít nhất $\qty{3.0}{mA}$, quá chỗ gập một khoảng xa. (a) Tìm điện trở mắc nối tiếp lớn nhất còn bảo đảm điều đó ở $\qty{7.0}{V}$ và đủ tải, rồi chọn một giá trị thông dụng. (b) Với điện trở ấy, tìm công suất lớn nhất trên điốt, và dòng điện mà pin cung cấp. (c) Điện áp ra thay đổi bao nhiêu giữa lúc không tải và lúc đủ tải, với $r_\mathrm{z} = \qty{35}{Ω}$? (d) Ở những dòng cỡ này, pin cho khoảng $\qty{600}{mA h}$ (@fig:ckt-capacity). Pin dùng được bao lâu? Vì sao nguồn chuẩn Zener là lựa chọn kém cho một cảm biến ngủ gần như suốt thời gian?
+:::
+
+::: exercise exr:dio-led-colour {level=2 kind=data}
+Ba LED lấy từ các bảng thông số của chương này [@vishay2015redled; @vishay2023greenled]: LED đỏ TLDR5800 ở $\qty{648}{nm}$ với $\qty{1.8}{V}$, LED đỏ TLHR4400 ở gần $\qty{620}{nm}$ với $\qty{2.0}{V}$, và LED xanh lục TLHG4400 ở $\qty{565}{nm}$ với $\qty{2.4}{V}$, đều ở $\qty{20}{mA}$. (a) Với mỗi LED, tìm $hc/(e\lambda)$ và hiệu $V_\mathrm{F} - hc/(e\lambda)$. (b) Với ba LED này, @eq:dio-colour đúng đến mức nào? (c) Một LED vàng phát ánh sáng ở gần $\qty{590}{nm}$. Ước lượng điện áp thuận của nó.
+:::
+
+::: exercise exr:dio-photodiode-voc {level=3 kind=derivation}
+(a) Một điốt quang được chiếu sáng, ánh sáng giải phóng dòng điện $I_\mathrm{ph}$, và không có gì nối vào điốt. Dùng @eq:dio-shockley với $n = 1$, chứng minh rằng hiệu điện thế của nó là $V_\mathrm{oc} = V_\mathrm{T}\ln(I_\mathrm{ph}/I_\mathrm{S} + 1)$. Chứng minh rằng khi $I_\mathrm{ph} \gg I_\mathrm{S}$, mỗi lần ánh sáng mạnh gấp mười thì hiệu điện thế tăng thêm $\qty{59}{mV}$. (b) BPW34 cho $\qty{350}{mV}$ ở $\qty{47}{\mu A}$ [@vishay2011bpw34]. Tìm $I_\mathrm{S}$, và $V_\mathrm{oc}$ ở $\qty{10}{lx}$ và ở $\qty{10}{klx}$ ánh sáng đèn, với $\qty{75}{\mu A}$ cho mỗi klx. (c) Cũng dòng $\qty{47}{\mu A}$ ấy được cho ứng với $\qty{1}{mW}$ trên mỗi xentimét vuông ở $\qty{950}{nm}$, chiếu lên cửa sổ $\qty{7.5}{mm^2}$. Tìm dòng điện ứng với mỗi oát ánh sáng, và tỉ lệ số photon tạo ra được một electron.
+:::
+
+## Thực hành: đường đặc trưng của điốt
+
+::: exercise exr:dio-lab-resolution {level=2 kind=estimation}
+Trong @lab:dio-iv, mỗi bước của một đầu vào là $\qty{4.83}{mV}$. (a) Một cặp số đọc cho $V_\mathrm{A} - V_\mathrm{D} = \qty{33}{mV}$ với $R = \qty{10}{kΩ}$. Tìm dòng điện, và sai số tỉ đối của nó nếu mỗi số đọc có thể lệch nửa bước. (b) Với $n = 2{,}0$, sai số ấy của dòng điện ứng với sai số bao nhiêu về hiệu điện thế dọc theo đường đặc trưng? (c) Giá trị trung bình của 100 số đọc chính xác đến khoảng $\qty{1.5}{mV}$. Làm lại (a) và (b). (d) Vì sao bài thực hành bỏ các dòng có $V_\mathrm{A} - V_\mathrm{D}$ dưới $\qty{20}{mV}$?
+:::
+
+::: exercise exr:dio-lab-fit {level=2 kind=data}
+Bốn dòng trong bản ghi mẫu của 1N4148 ở @lab:dio-iv cho $(V_\mathrm{D}, I)$ = $(\qty{0.311}{V}, \qty{3.3}{\mu A})$, $(\qty{0.429}{V}, \qty{30.2}{\mu A})$, $(\qty{0.548}{V}, \qty{300}{\mu A})$ và $(\qty{0.650}{V}, \qty{1999}{\mu A})$. (a) Ở $\qty{25}{°C}$, tìm $n$ từ dòng thứ nhất và dòng thứ ba, rồi từ dòng thứ hai và dòng thứ tư. (b) Tìm $I_\mathrm{S}$ từ dòng thứ ba. (c) Phòng ở $\qty{30}{°C}$ chứ không phải $\qty{25}{°C}$. Tìm lại $n$. (d) Nguồn thực ra là $\qty{5.00}{V}$, không phải $\qty{4.95}{V}$ đã dùng để đổi số đọc ra vôn. Điều đó ảnh hưởng thế nào đến $n$ và đến các dòng điện?
 :::

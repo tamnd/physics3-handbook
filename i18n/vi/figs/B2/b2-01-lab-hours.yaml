@@ -1,0 +1,7 @@
+# The labels of figs/B2/b2-01-lab-hours.py in Vietnamese.
+'water heater': 'bình nóng lạnh'
+'air conditioner': 'điều hoà'
+'fridge 0.046 kW': 'tủ lạnh 0,046 kW'
+'simulated readings': 'số đọc mô phỏng'
+? 'A step chart of power in kilowatts against the time of day, from 6:00 to 6:00 the next morning. One bar for each hour from 6:00 to 23:00, mostly between 0.1 and 0.4 kW, with a peak of 1.5 kW from 19:00 to 20:00 and 0.7 kW from 22:00 to 23:00. One wide bar from 23:00 to 6:00 at 0.71 kW. Each bar has an error bar. A dashed horizontal line is labelled fridge 0.046 kW. The peak is labelled water heater and the wide bar air conditioner. A note says the readings are simulated.'
+: 'Biểu đồ bậc thang của công suất, đơn vị kilôoát, theo giờ trong ngày, từ 6:00 tới 6:00 sáng hôm sau. Mỗi giờ từ 6:00 tới 23:00 có một cột, phần lớn từ 0,1 tới 0,4 kW, với đỉnh 1,5 kW từ 19:00 tới 20:00 và 0,7 kW từ 22:00 tới 23:00. Một cột rộng từ 23:00 tới 6:00 ở mức 0,71 kW. Mỗi cột có một thanh sai số. Một đường ngang nét đứt ghi tủ lạnh 0,046 kW. Đỉnh được ghi bình nóng lạnh, còn cột rộng ghi điều hoà. Một dòng ghi chú nói rằng các số đọc là mô phỏng.'

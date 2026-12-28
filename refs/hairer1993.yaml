@@ -1,0 +1,11 @@
+key: hairer1993
+type: book
+authors: [Ernst Hairer, Syvert P. Nørsett, Gerhard Wanner]
+title: "Solving Ordinary Differential Equations I: Nonstiff Problems"
+edition: 2
+publisher: Springer
+address: Berlin
+year: 1993
+doi: 10.1007/978-3-540-78862-1
+open: false
+note: The standard work on Runge-Kutta and multistep methods for problems that are not stiff, with the order conditions, the error bounds, step control and the history of the methods. F5 Chapter 6 cites it for the bounds on the global error and for the pair of Dormand and Prince.

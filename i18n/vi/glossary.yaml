@@ -5591,7 +5591,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
     home: E3
     source: university textbooks
   - en: optical transfer function
@@ -6207,6 +6207,21 @@ entries:
     home: M3
     source: university textbooks
     note: a continuous family of changes that leaves the Lagrangian unchanged up to a total derivative keeps a quantity
+  - en: apsidal angle
+    vi: góc cận viễn
+    home: M3
+    source: translation of the English term
+    note: the angle that an orbit turns from a near point to the next far point
+  - en: Bertrand's theorem
+    vi: định lí Bertrand
+    home: M3
+    source: university textbooks
+    note: only the inverse-square pull and the spring close every bound orbit
+  - en: classical cross section
+    vi: tiết diện tán xạ cổ điển
+    home: M3
+    source: university textbooks
+    note: the area across a beam whose particles a centre of force sends into a given set of directions
   - en: virtual work
     vi: công ảo
     home: M3
@@ -6451,6 +6466,18 @@ entries:
     vi: phân bố độ lệch chuẩn hoá
     home: F6
     source: translation of the English term
+  - en: nonlinear fit
+    vi: phép khớp phi tuyến
+    home: F6
+    source: translation of the English term
+  - en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+    home: F6
+    source: translation of the English term
+  - en: covariance from the curvature
+    vi: hiệp phương sai từ độ cong
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2
@@ -6526,6 +6553,36 @@ entries:
     home: Q2
     source: university textbooks
     note: the departure of a real well from the parabola, and the number that measures it
+  - en: state vector
+    vi: vectơ trạng thái
+    home: Q2
+    source: university textbooks
+    note: the ket of a state; its components are probability amplitudes
+  - en: observable
+    vi: đại lượng quan sát được
+    home: Q2
+    source: university textbooks
+    note: a quantity that can be measured, given by a Hermitian operator; some books write quan sát được or only đại lượng vật lí
+  - en: quantum measurement
+    vi: phép đo lượng tử
+    home: Q2
+    source: university textbooks
+    note: it gives one eigenvalue by chance and leaves the state that belongs to it
+  - en: Hamiltonian operator
+    vi: toán tử Hamilton
+    home: Q2
+    source: university textbooks
+    note: the operator of the energy; it moves every state in time
+  - en: commutator of two operators
+    vi: giao hoán tử của hai toán tử
+    home: Q2
+    source: university textbooks
+    note: AB - BA; the running text says giao hoán tử after the first use
+  - en: compatible observables
+    vi: các đại lượng quan sát được tương thích
+    home: Q2
+    source: university textbooks
+    note: observables with a common basis; their operators commute
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2
@@ -6766,3 +6823,46 @@ entries:
     home: E2
     source: university textbooks
     note: a junction of a metal and a semiconductor
+  - en: breakdown
+    vi: đánh thủng
+    home: E2
+    source: university textbooks
+    note: the sudden large reverse current of a junction past a certain voltage
+  - en: Zener diode
+    vi: điốt Zener
+    home: E2
+    source: university textbooks
+    note: a diode made to break down at a low, chosen voltage; also điốt ổn áp
+  - en: Zener voltage
+    vi: điện áp Zener
+    home: E2
+    source: university textbooks
+  - en: avalanche breakdown
+    vi: đánh thủng thác lũ
+    home: E2
+    source: university textbooks
+    note: breakdown by carriers that knock more carriers free
+  - en: voltage reference
+    vi: nguồn chuẩn
+    home: E2
+    source: common use
+    note: a circuit that holds a known, steady voltage; also nguồn điện áp chuẩn
+  - en: light-emitting diode
+    vi: điốt phát quang
+    home: E2
+    source: university textbooks
+    note: usually written LED in Vietnamese as well
+  - en: PIN photodiode
+    vi: điốt quang PIN
+    home: E2
+    source: university textbooks
+    note: a layer of pure silicon lies between the p and the n side
+  - en: lux
+    vi: lux
+    home: E2
+    source: TCVN
+    note: the unit of illuminance, symbol lx
+  - en: solar cell
+    vi: pin mặt trời
+    home: E2
+    source: common use

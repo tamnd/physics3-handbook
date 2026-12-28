@@ -1206,6 +1206,24 @@
     vi: nguồn xung
   home: E2/03-diodes/04-dio-charger
   prerequisites: [rectifier, transformer]
+- id: zener-diode
+  term:
+    en: Zener diode
+    vi: điốt Zener
+  home: E2/03-diodes/05-dio-zener-led
+  prerequisites: [diode]
+- id: light-emitting-diode
+  term:
+    en: light-emitting diode
+    vi: điốt phát quang
+  home: E2/03-diodes/05-dio-zener-led
+  prerequisites: [diode]
+- id: photodiode
+  term:
+    en: photodiode
+    vi: điốt quang
+  home: E2/03-diodes/05-dio-zener-led
+  prerequisites: [diode, nortons-theorem]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
@@ -1850,12 +1868,13 @@
     vi: tần số không gian
   forms:
     en: [spatial frequencies]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/01-fop-transform
   prerequisites: [wave-number, fourier-transform]
 - id: fourier-transform-by-a-lens
   term:
     en: Fourier transform by a lens
-  home: E3/11-fourier-optics
+    vi: phép biến đổi Fourier bằng thấu kính
+  home: E3/11-fourier-optics/02-fop-lens
   prerequisites: [fraunhofer-diffraction, focal-length]
 - id: fourier-plane
   term:
@@ -1880,7 +1899,7 @@
 - id: abbe-imaging-theory
   term:
     en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
+    vi: lí thuyết tạo ảnh Abbe
   home: E3/11-fourier-optics
   prerequisites: [spatial-frequency, fourier-plane]
 - id: optical-transfer-function
