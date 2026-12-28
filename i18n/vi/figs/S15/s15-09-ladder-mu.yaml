@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-09-ladder-mu.py in Vietnamese.
+'$\theta\;(^\circ)$': '$\theta\;(^\circ)$'
+'$\mu_s$': '$\mu_s$'
+'$\mu_s = 1/(2\tan\theta)$': '$\mu_s = 1/(2\tan\theta)$'
+'$75^\circ\ \text{rule}$': '$\text{quy tắc}\ 75^\circ$'
+'$0.13$': '$0{,}13$'
+'$70^\circ,\ 0.18$': '$70^\circ;\ 0{,}18$'
+'stays': 'đứng yên'
+'slips': 'trượt'
+'A graph of the least coefficient of static friction mu s, from 0 to 0.7, against the angle theta of the ladder to the floor, from 40 to 85 degrees. The curve starts near 0.6 at 40 degrees and falls ever more slowly, to 0.29 at 60 degrees and near 0.04 at 85 degrees. It is marked mu s equals 1 over 2 tan theta. A dot on the curve at 70 degrees is marked 70 degrees, 0.18. A dashed upright line at 75.5 degrees is marked 75 degree rule, with a dot where it meets the curve, at 0.13. The word stays sits above the curve and the word slips below it.': 'Đồ thị của hệ số ma sát nghỉ nhỏ nhất mu s, từ 0 đến 0,7, theo góc theta giữa thang và sàn, từ 40 đến 85 độ. Đường cong bắt đầu gần 0,6 ở 40 độ và giảm ngày càng chậm, còn 0,29 ở 60 độ và gần 0,04 ở 85 độ. Đường cong ghi mu s bằng 1 chia 2 tan theta. Một chấm trên đường cong ở 70 độ ghi 70 độ; 0,18. Một đường thẳng đứng nét đứt ở 75,5 độ ghi quy tắc 75 độ, với một chấm ở chỗ nó gặp đường cong, tại 0,13. Chữ đứng yên nằm phía trên đường cong và chữ trượt nằm phía dưới.'

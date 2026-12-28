@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-07-cube-states.py in Vietnamese.
+'(a)~the state 211': '(a)~trạng thái 211'
+'(b)~the state 121': '(b)~trạng thái 121'
+'(c)~their sum': '(c)~tổng của chúng'
+'Three squares, seen from above, each with two red spots. a: one spot at the left with a plus sign, one at the right with a minus sign. b: the plus spot in front, below, and the minus spot at the back, above. c: the plus spot in the lower left corner and the minus spot in the upper right one. A dashed line between the two spots is the node.': 'Ba hình vuông nhìn từ trên xuống, mỗi hình có hai vệt đỏ. a: một vệt ở bên trái có dấu cộng, một vệt ở bên phải có dấu trừ. b: vệt cộng ở phía trước, bên dưới, và vệt trừ ở phía sau, bên trên. c: vệt cộng ở góc dưới bên trái và vệt trừ ở góc trên bên phải. Đường đứt nét giữa hai vệt là nút.'

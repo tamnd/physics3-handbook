@@ -1,7 +1,7 @@
 ---
 title: Khớp các mô hình phi tuyến
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/index.md
-source_hash: "fa60b400"
+source_hash: "d48be0b5"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Vậy câu hỏi của chương này có hai phần. Làm sao khớp một đư�
 
 Bạn đã gặp ba mảnh của câu trả lời. F2 khớp đường thẳng bằng bình phương tối thiểu, và đường tốt nhất đến từ hai phương trình tuyến tính (@sec:lsq-least-squares). Chương 2 cho thấy bình phương tối thiểu là hợp lí cực đại với sai số Gauss, và đọc ra độ bất định từ độ cong của $\ln L$ (@sec:lik-least-squares, @sec:lik-intervals). F5 tìm cực tiểu của một hàm và cho thấy vị trí của nó chỉ biết được tới một nửa số chữ số của phép tính (@sec:rts-minima). Chương này ghép ba mảnh ấy lại.
 
-@sec:nlf-models cho thấy vì sao các phương trình của F2 không có công thức cho một đường cong như đường ở trên. @sec:nlf-gauss-newton cải thiện một phỏng đoán từng bước và thêm một hệ số hãm để các bước được an toàn. @sec:nlf-covariance đọc ra độ bất định và tương quan của các tham số đã khớp từ hình dạng của khi bình phương tại cực tiểu. Các mục sau sẽ tìm những cực tiểu giả, thử chương trình trên ba bài toán nữa của NIST, và khớp tiếng ngân của một chiếc ly được ghi bằng điện thoại. Mã nguồn là gói Go `examples/F6/nlfit`, chỉ dùng thư viện chuẩn. Nó được kiểm thử trước hết trên dữ liệu mô phỏng có đáp số đã biết, rồi trên Eckerle4 đối chiếu với các giá trị được chứng nhận.
+@sec:nlf-models cho thấy vì sao các phương trình của F2 không có công thức cho một đường cong như đường ở trên. @sec:nlf-gauss-newton cải thiện một phỏng đoán từng bước và thêm một hệ số hãm để các bước được an toàn. @sec:nlf-covariance đọc ra độ bất định và tương quan của các tham số đã khớp từ hình dạng của khi bình phương tại cực tiểu. @sec:nlf-traps tìm những cực tiểu giả và những thung lũng dài và phẳng. @sec:nlf-nist thử chương trình trên ba bài toán nữa của NIST. Thí nghiệm của @sec:nlf-resonance-lab khớp đỉnh trong phổ của một chiếc ly đang ngân, từ những số đọc mô phỏng mà điện thoại của bạn có thể thay thế. Mã nguồn là gói Go `examples/F6/nlfit`, chỉ dùng thư viện chuẩn. Nó được kiểm thử trước hết trên dữ liệu mô phỏng có đáp số đã biết, rồi trên Eckerle4 đối chiếu với các giá trị được chứng nhận.
 
 ## Mục tiêu
 
@@ -30,7 +30,10 @@ Sau chương này bạn có thể:
 - tính tay một bước của phương pháp Gauss-Newton, và nói khi nào bước ấy rơi gần cực tiểu;
 - khớp một mô hình bằng phương pháp Levenberg-Marquardt, và nói khi nào phép khớp nên dừng;
 - cho độ bất định và tương quan của các tham số đã khớp từ độ cong của khi bình phương;
-- quyết định có nên nhân các độ bất định ấy theo khi bình phương trên mỗi bậc tự do hay không.
+- quyết định có nên nhân các độ bất định ấy theo khi bình phương trên mỗi bậc tự do hay không;
+- nhận ra một cực tiểu giả, và đề phòng nó bằng điểm xuất phát lấy từ vật lí và bằng nhiều điểm xuất phát;
+- thử một chương trình khớp với các đáp số được chứng nhận của NIST, và đếm số chữ số nó đạt được;
+- tìm hệ số phẩm chất của một cộng hưởng từ đỉnh trong phổ của nó, và nói khi nào phổ không phân giải được đỉnh.
 
 ## Bạn đã sẵn sàng chưa?
 

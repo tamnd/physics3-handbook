@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-06-ex-wells.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'left': 'trái'
+'middle': 'giữa'
+'right': 'phải'
+'Three curves against the time from 0 to 20 picoseconds. The left well starts at 1, falls to 0 at 10 and is back at 1 at 20. The right well starts at 0, reaches 1 at 10 and falls again. The middle well starts at 0, has the value one half at 5 and at 15, and is 0 at 10. At 5 the outer two have one quarter each.': 'Ba đường cong theo thời gian từ 0 đến 20 picô giây. Giếng bên trái bắt đầu ở 1, xuống 0 tại 10 và trở lại 1 tại 20. Giếng bên phải bắt đầu ở 0, đạt 1 tại 10 rồi lại hạ xuống. Giếng ở giữa bắt đầu ở 0, có giá trị một nửa tại 5 và tại 15, và bằng 0 tại 10. Tại 5, hai giếng ngoài mỗi giếng có một phần tư.'

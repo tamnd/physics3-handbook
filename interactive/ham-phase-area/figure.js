@@ -97,13 +97,19 @@ phbFigure("ham-phase-area", (function () {
           '" r="1.6"/>');
       }
       seen = Math.abs(area(cut)) / Math.max(1e-300, Math.abs(area(m.sq)));
+      // a large value as 1.7 x 10^8, so that the line stays inside the figure
+      const big = v => {
+        if (v < 1000) return t.num(v, 3);
+        const e = Math.floor(Math.log10(v));
+        return t.num(v / 10 ** e, 1) + " \u00d7 10<tspan dy=\"-5\" font-size=\"9\">" + e + "</tspan>";
+      };
       out.push(tx("num", x, 60, it("h") + " = " + t.num(m.h, 1), "start"));
       out.push(tx("num", x, 78, it("n") + " = " + t.num(m.n, 0) + (vi ? " bước" : " steps"), "start"));
       out.push(tx("num", x, 96, (vi ? "thời gian " : "time ") + it("nh") + " = " + t.num(m.n * m.h, 1), "start"));
-      out.push(tx("num", x, 124, (vi ? "Diện tích: " : "Area: ") + t.num(m.area, 3), "start"));
+      out.push(tx("num", x, 124, (vi ? "Diện tích: " : "Area: ") + big(m.area), "start"));
       out.push(tx("num", x, 142, (vi ? "lúc đầu " : "at the start ") + t.num(SIDE * SIDE, 2), "start"));
       out.push(tx("num", x, 170, (vi ? "Tâm: " : "Centre: ") + it("E") + "/" + it("E") + sub("0") + " = " +
-        t.num(m.energy, 3), "start"));
+        big(m.energy), "start"));
       if (seen < 1e-9) {
         out.push(tx("num", x, 192, vi ? "Hình vuông đã ra" : "The square has left", "start"));
         out.push(tx("num", x, 206, vi ? "khỏi hình vẽ" : "the plot", "start"));

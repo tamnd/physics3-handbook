@@ -16,9 +16,13 @@ Hermann Minkowski spoke on space and time in Cologne in September 1908 [@minkows
 The rule that a repeated index is summed comes from Einstein's paper on general relativity of 1916 [@einstein1916]. He noted that an index to be summed nearly always appears twice in a term, so the sign of the sum can be left out without loss of clarity. In his rule any index that appears twice in a term is summed. Physicists now call it the Einstein summation convention.
 :::
 
+::: note {for=history}
+Donald Glaser reported in 1952 that ionizing radiation starts bubbles in a superheated liquid [@glaser1952]. A charged particle that crosses such a liquid leaves a line of bubbles, which a camera can photograph. Glaser received the Nobel Prize in Physics in 1960 for the bubble chamber. Chambers filled with liquid hydrogen, such as the 2 m chamber of CERN in @sec:fvc-tracks-lab, then photographed the tracks of particles from accelerators.
+:::
+
 ## Where it goes
 
-The rest of this chapter builds the four-momentum from the four-velocity and the mass, uses its norm to work out decays and collisions, and reads momenta from the tracks of particles. Chapter 8 finds the momentum and the energy of a fast body, and Chapter 9 works collisions and decays with four-momenta. Chapter 11 transforms the electric and magnetic fields for a boost and finds two quantities of the field that every frame agrees on. General relativity, in R2, keeps the four-vectors and the scalar product, but lets the metric change from place to place.
+Chapter 8 finds the momentum and the energy of a fast body from a collision and tests them on fast electrons, so that $P^\mu = (E/c, \mathbf{p})$ rests on experiment. Chapter 9 works collisions and decays with four-momenta, with thresholds and the scattering of photons. Chapter 11 transforms the electric and magnetic fields for a boost and finds two quantities of the field that every frame agrees on. General relativity, in R2, keeps the four-vectors and the scalar product, but lets the metric change from place to place.
 
 ## Other books
 

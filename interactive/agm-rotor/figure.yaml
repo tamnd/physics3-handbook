@@ -1,0 +1,64 @@
+# Q2, chapter 7, fig:agm-rotor-levels. Two masses at the ends of a stiff stick. The lines of this stick stand under the axis,
+# the first five measured lines of carbon monoxide above it (data/Q2/jpl-co-rotation). The first line is h/(4 pi^2 I).
+inputs:
+  - key: r
+    label:
+      en: "Length of the bond, in picometres"
+      vi: "Độ dài liên kết, tính bằng picômét"
+    min: 80
+    max: 160
+    step: 0.5
+    start: 130
+  - key: a
+    label:
+      en: "First mass, in atomic mass units"
+      vi: "Khối lượng thứ nhất, tính bằng đơn vị khối lượng nguyên tử"
+    min: 1
+    max: 40
+    step: 1
+    start: 12
+  - key: b
+    label:
+      en: "Second mass, in atomic mass units"
+      vi: "Khối lượng thứ hai, tính bằng đơn vị khối lượng nguyên tử"
+    min: 1
+    max: 40
+    step: 1
+    start: 16
+readout:
+  - key: mu
+    label:
+      en: "Reduced mass, in atomic mass units"
+      vi: "Khối lượng rút gọn, tính bằng đơn vị khối lượng nguyên tử"
+    digits: 3
+  - key: inertia
+    label:
+      en: "Moment of inertia, in 10⁻⁴⁶ kg m²"
+      vi: "Mômen quán tính, tính bằng 10⁻⁴⁶ kg m²"
+    digits: 3
+  - key: line
+    label:
+      en: "First line, in gigahertz"
+      vi: "Vạch đầu tiên, tính bằng gigahéc"
+    digits: 1
+say:
+  match:
+    en: "Your lines stand on the measured ones. Now change a mass and find a new length that fits. The lines know only the moment of inertia."
+    vi: "Các vạch của bạn trùng với các vạch đo được. Bây giờ hãy đổi một khối lượng và tìm độ dài mới cho khớp. Các vạch chỉ biết mômen quán tính."
+  high:
+    en: "Your lines are too far apart. The moment of inertia is too small."
+    vi: "Các vạch của bạn cách nhau quá xa. Mômen quán tính quá nhỏ."
+  low:
+    en: "Your lines are too close together. The moment of inertia is too large."
+    vi: "Các vạch của bạn sát nhau quá. Mômen quán tính quá lớn."
+checks:
+  - in: {}
+    out: {mu: 6.857142857142857, inertia: 1.9243275583227424, line: 87.22024319502106, say: low}
+  - in: {r: 113}
+    out: {mu: 6.857142857142857, inertia: 1.4539490291256272, line: 115.43755266628989, say: match}
+  - in: {r: 112, a: 14, b: 14}
+    out: {mu: 7, inertia: 1.458086143600128, line: 115.11001483724402, say: match}
+  - in: {r: 128, a: 1, b: 35}
+    out: {mu: 0.9722222222222222, inertia: 0.26450542287530665, line: 634.5439567903078, say: high}
+  - in: {r: 160, a: 40, b: 40}
+    out: {mu: 20, inertia: 8.501960020992, line: 19.74136754458735, say: low}

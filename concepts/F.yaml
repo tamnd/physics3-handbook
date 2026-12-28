@@ -929,6 +929,7 @@
 - id: zero-mode
   term:
     en: zero mode
+    vi: mode không
   forms:
     en: [zero modes]
   home: F3/11-eigenvalues/05-eig-molecules
@@ -1254,19 +1255,21 @@
 - id: stationary-path
   term:
     en: stationary path
+    vi: đường đi dừng
   forms:
     en: [stationary paths]
-  home: F4/13-variations
+  home: F4/13-variations/01-var-functionals
   prerequisites: []
 - id: brachistochrone-curve
   term:
     en: brachistochrone
-  home: F4/13-variations
+    vi: đường đoản thời
+  home: F4/13-variations/03-var-brachistochrone
   prerequisites: [stationary-path]
 - id: fermat-principle
   term:
     en: Fermat's principle
-  home: F4/13-variations
+  home: F4/13-variations/05-var-fermat
   prerequisites: [stationary-path]
 
 # F5 Computational Physics
