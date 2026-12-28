@@ -17,5 +17,5 @@ The chi-square is $-2\ln L$ for Gaussian errors (@eq:lik-chi2 of @sec:lik-least-
 :::
 
 ::: misconception mis:lik-narrow (A narrower interval is always a better one)
-An interval is good when it holds the truth as often as it promises. Slightly above $\mu = 0.5$, the interval of one count holds the true mean only 31 percent of the time (@fig:lik-coverage of @sec:lik-toys). Fixing the fraction of the peak at its best value would sharpen the top of $\ln L$ and shorten the interval of $M$, but only by ignoring what is not known about $s$ (@sec:lik-intervals). A short interval that misses too often is worse than a longer honest one.
+An interval is good when it holds the truth as often as it promises. Slightly above $\mu = 0.5$, the interval of one count holds the true mean only 30 percent of the time (@fig:lik-coverage of @sec:lik-toys). Fixing the fraction of the peak at its best value would sharpen the top of $\ln L$ and shorten the interval of $M$, but only by ignoring what is not known about $s$ (@sec:lik-intervals). A short interval that misses too often is worse than a longer honest one.
 :::

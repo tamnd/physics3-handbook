@@ -1,0 +1,56 @@
+# Q2, chapter 4, fig:qho-runaway. The solution of the equation of the spring for any energy e, in units of h bar omega:
+# the even one (o = 0) or the odd one (o = 1). nodes counts its nodes up to 5 x_0 (the tail of a true state left out),
+# near is the next level of the same symmetry.
+inputs:
+  - key: e
+    label:
+      en: "Energy, in units of ħω"
+      vi: "Năng lượng, theo đơn vị ħω"
+    min: 0
+    max: 5
+    step: 0.01
+    start: 0.45
+  - key: o
+    label:
+      en: "Symmetry (0: even, 1: odd)"
+      vi: "Tính đối xứng (0: chẵn, 1: lẻ)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: nodes
+    label:
+      en: "Nodes"
+      vi: "Số nút"
+    digits: 0
+  - key: near
+    label:
+      en: "Nearest level of this symmetry, in ħω"
+      vi: "Mức gần nhất có tính đối xứng này, theo ħω"
+    digits: 1
+say:
+  level:
+    en: "The curve comes back to zero on both sides. This energy is a level."
+    vi: "Đường cong trở về không ở cả hai phía. Năng lượng này là một mức."
+  up:
+    en: "On the right the curve runs away upwards. This energy is no level."
+    vi: "Ở bên phải đường cong chạy mất về phía trên. Năng lượng này không phải là một mức."
+  down:
+    en: "On the right the curve runs away downwards. This energy is no level."
+    vi: "Ở bên phải đường cong chạy mất về phía dưới. Năng lượng này không phải là một mức."
+checks:
+  - in: {}
+    out: {nodes: 0, near: 0.5, say: up}
+  - in: {e: 0.5}
+    out: {nodes: 0, near: 0.5, say: level}
+  - in: {e: 0.55}
+    out: {nodes: 2, near: 0.5, say: down}
+  - in: {e: 1.5, o: 1}
+    out: {nodes: 1, near: 1.5, say: level}
+  - in: {e: 1.5}
+    out: {nodes: 2, near: 2.5, say: down}
+  - in: {e: 4.51}
+    out: {nodes: 6, near: 4.5, say: down}
+  - in: {e: 4.5}
+    out: {nodes: 4, near: 4.5, say: level}

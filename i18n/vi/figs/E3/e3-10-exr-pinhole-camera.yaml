@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-10-exr-pinhole-camera.py in Vietnamese.
+'rays': 'tia sáng'
+'Airy disc': 'đĩa Airy'
+'$2b\;(\mathrm{mm})$': '$2b\;(\mathrm{mm})$'
+'$\text{width}\;(\mathrm{mm})$': '$\text{bề rộng}\;(\mathrm{mm})$'
+'A graph of the width of the blur on the film against the diameter of the hole, from 0.1 to 1.2 millimetres, the width from 0 to 1.4 millimetres. The straight line of the rays rises from the lower left to the upper right. The curve of the Airy disc comes down from the top at the left and flattens out to the right. They cross at one marked point.': 'Đồ thị bề rộng của độ nhòe trên phim theo đường kính của lỗ, từ 0,1 đến 1,2 milimét, bề rộng từ 0 đến 1,4 milimét. Đường thẳng của các tia sáng đi lên từ dưới bên trái tới trên bên phải. Đường cong của đĩa Airy đi xuống từ đỉnh bên trái và thoải dần về bên phải. Hai đường cắt nhau tại một điểm được đánh dấu.'

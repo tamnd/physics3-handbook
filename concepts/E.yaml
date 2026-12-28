@@ -1820,13 +1820,13 @@
   term:
     en: "Babinet's principle"
     vi: nguyên lí Babinet
-  home: E3/10-diffraction
+  home: E3/10-diffraction/04-dif-babinet
   prerequisites: [fraunhofer-diffraction]
 - id: fresnel-diffraction
   term:
     en: Fresnel diffraction
     vi: nhiễu xạ Fresnel
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-number]
 - id: fresnel-zone
   term:
@@ -1834,7 +1834,7 @@
     vi: đới Fresnel
   forms:
     en: [Fresnel zones]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-diffraction]
 - id: zone-plate
   term:
@@ -1842,7 +1842,7 @@
     vi: bản đới Fresnel
   forms:
     en: [zone plates]
-  home: E3/10-diffraction
+  home: E3/10-diffraction/05-dif-fresnel
   prerequisites: [fresnel-zone]
 - id: spatial-frequency
   term:

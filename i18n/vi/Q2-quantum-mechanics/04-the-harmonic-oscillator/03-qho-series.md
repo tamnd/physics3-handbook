@@ -1,7 +1,7 @@
 ---
 title: Một chuỗi bắt buộc phải kết thúc
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/03-qho-series.md
-source_hash: "1dfd771f"
+source_hash: "fe841374"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,8 +58,8 @@ $$ \psi \sim e^{\xi^2}\,e^{-\xi^2/2} = e^{+\xi^2/2} . $$
 
 @fig:qho-runaway cho thấy chuyện ấy diễn ra thế nào. Mọi đường cong đều bắt đầu như nhau. Nếu năng lượng sai 0,05, đường cong rời khỏi đường đúng ở gần $\xi = 1{,}5$. Nếu chỉ sai 0,001, nó trụ được đến 3,4 rồi cũng chạy mất. Bạn có thể giảm sai lệch thêm một triệu lần nữa. Đường cong trụ được đến 6,4, rồi chạy mất. Không có năng lượng nào là đủ gần. Nó phải đúng hoàn toàn.
 
-::: figure fig:qho-runaway {fig=q2-04-runaway width=1}
-Các nghiệm của @eq:qho-unitless bắt đầu ở độ cao 1 với độ dốc 0. Các con số là giá trị của $\varepsilon$. Với $\varepsilon = 0{,}5$ (đường liền), đường cong kết thúc bằng một cái đuôi. Năng lượng ít hơn một chút thì nó chạy lên, nhiều hơn một chút thì nó chạy xuống.
+::: figure fig:qho-runaway {fig=q2-04-runaway width=1 interactive=qho-shoot}
+Các nghiệm của @eq:qho-unitless bắt đầu ở độ cao 1 với độ dốc 0. Các con số là giá trị của $\varepsilon$. Với $\varepsilon = 0{,}5$ (đường liền), đường cong kết thúc bằng một cái đuôi. Năng lượng ít hơn một chút thì nó chạy lên, nhiều hơn một chút thì nó chạy xuống. Trong hình động, hãy chọn một năng lượng bất kì và đi tìm các mức. Hai vạch đứng đánh dấu hai điểm quay lui của một quả bóng.
 :::
 
 Chuyện này dễ bị nói ngược. Ta không cắt chuỗi vì ta muốn thế. @eq:qho-unitless có nghiệm với mọi năng lượng, hiểu là một đường cong trên giấy. Nhưng một đường cong tăng như $e^{\xi^2/2}$ nói rằng hạt ở xa vô cùng. Không hạt nào trên lò xo lại như thế. Một trạng thái có thật là một nghiệm trở về không ở cả hai phía, và chỉ những dây có kết thúc mới cho nghiệm như vậy.
