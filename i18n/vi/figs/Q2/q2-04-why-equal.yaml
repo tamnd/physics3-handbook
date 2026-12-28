@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-04-why-equal.py in Vietnamese.
+'(a)~a box': '(a)~chiếc hộp'
+'(b)~the spring': '(b)~lò xo'
+'(c)~a slope': '(c)~sườn thẳng'
+'Three potentials with four levels each, drawn as lines between the walls. Panel a, a box: all lines have the same length, and the gaps grow as 3, 5, 7. Panel b, the parabola: the lines grow longer upwards, and the gaps are equal. Panel c, a valley with two straight slopes: the lines grow longer faster, and the gaps shrink.': 'Ba thế năng, mỗi thế năng có bốn mức, vẽ bằng các vạch ngang nối hai vách. Hình a, chiếc hộp: mọi vạch dài như nhau, và các khoảng cách tăng theo 3, 5, 7. Hình b, parabol: càng lên cao vạch càng dài, và các khoảng cách bằng nhau. Hình c, thung lũng có hai sườn thẳng: các vạch dài ra nhanh hơn, và các khoảng cách nhỏ dần.'

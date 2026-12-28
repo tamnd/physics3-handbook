@@ -1,0 +1,12 @@
+key: vishay2024diode
+type: report
+authors: [Vishay]
+last_names: [Vishay]
+title: "1N4148: small signal fast switching diodes, data sheet"
+publisher: Vishay Semiconductors
+year: 2024
+number: document 81857, rev. 1.6
+url: "https://www.vishay.com/docs/81857/1n4148.pdf"
+accessed: 2026-12-28
+open: true
+note: "The data sheet of the 1N4148 silicon diode: a reverse voltage of 75 V and a breakdown above 100 V, a forward current of 300 mA, a power of 500 mW, a thermal resistance of 350 K/W from junction to air, a forward voltage of at most 1 V at 10 mA, a reverse current of at most 25 nA at 20 V, and a reverse recovery time of at most 4 ns. E2 Chapter 3 reads its typical curves of the forward voltage against the temperature at 0.1, 1, 10 and 100 mA."

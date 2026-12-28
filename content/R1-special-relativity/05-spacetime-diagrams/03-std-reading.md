@@ -30,7 +30,7 @@ For the crew the star explodes 1.67 years before the departure, 4.33 light years
 The ship and the star of @ex:std-star on the diagram of the Earth, in years and light years. The world line of the ship leaves $O$ at $0.8c$. The explosion $E$ at $x = 5$, $ct = 3$ lies above the $x$ axis, so for the Earth it comes after the departure $O$. It lies below the $x'$ axis of the ship, which rises with the slope $0.8$ and passes $x = 5$ at $ct = 4$, the open dot, so for the ship it comes first. The dashed line through $O$ and $E$ is the $x'$ axis of a frame at $0.6c$, in which the two happen at once. The ray of light from $O$ reaches the star at 5 years, the grey dot, after the explosion.
 :::
 
-So the order of $O$ and $E$ depends on the frame. That could seem to threaten cause and effect. But the departure cannot cause the explosion. A signal sent from $O$ at the speed of light reaches the star at $ct = 5$, two years after $E$, and the ray in @fig:std-star passes above $E$. The fifth section of the chapter shows that the order changes only for pairs of events like these, which no signal can link.
+So the order of $O$ and $E$ depends on the frame. That could seem to threaten cause and effect. But the departure cannot cause the explosion. A signal sent from $O$ at the speed of light reaches the star at $ct = 5$, two years after $E$, and the ray in @fig:std-star passes above $E$. @sec:std-causality shows that the order changes only for pairs of events like these, which no signal can link.
 
 ## Time dilation
 

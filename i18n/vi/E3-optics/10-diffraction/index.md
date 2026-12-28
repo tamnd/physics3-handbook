@@ -1,7 +1,7 @@
 ---
 title: Nhiễu xạ
 source: content/E3-optics/10-diffraction/index.md
-source_hash: "62a37035"
+source_hash: "d01fd476"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy dán một sợi tóc ngang qua chùm tia của bút laser đỏ, rồi nh�
 
 Chương 1 đã gặp cùng hiệu ứng này ở mép của một lưỡi dao cạo, nơi bóng có các vân ở phía được chiếu sáng (@fig:lit-edge-fringes). Chương đó đưa ra quy tắc: một lỗ rộng $a$ làm ánh sáng loe ra một góc khoảng $\lambda/a$ (@eq:lit-spread). Vì sao ánh sáng lại uốn quanh một mép, và làm sao một hàng đốm đo được sợi tóc? Ánh sáng đi qua một mép hoặc một lỗ nhỏ rồi loe vào vùng bóng được gọi là bị nhiễu xạ. Chương này tìm ảnh nhiễu xạ của ánh sáng bằng cách cộng các sóng, như Chương 7 cộng hai chùm và Chương 9 cộng nhiều chùm.
 
-Trước hết, chương thiết lập tổng. Mỗi điểm của lỗ phát ra một sóng con với pha riêng, và số Fresnel cho biết khi nào tổng trở nên đơn giản (@sec:dif-huygens-fresnel). Sau đó chương tìm ảnh nhiễu xạ xa của một khe, với vân sáng giữa và các điểm không tối (@sec:dif-slit). Chương cũng suy ra ảnh nhiễu xạ Airy của lỗ tròn, và giới hạn Rayleigh của kính thiên văn và của mắt (@sec:dif-circle). Tiếp theo, chương dùng **nguyên lí Babinet** để xét một sợi tóc. Nguyên lí này nối ảnh nhiễu xạ của một vật chắn với ảnh nhiễu xạ của một lỗ cùng hình dạng. Rồi chương chuyển sang **nhiễu xạ Fresnel**, ở gần lỗ. Chương chia lỗ tròn thành các vành, mỗi vành là một **đới Fresnel**, và dựng một **bản đới Fresnel** hội tụ ánh sáng. Chương kết thúc bằng một bài thực hành đo một sợi tóc.
+Trước hết, chương thiết lập tổng. Mỗi điểm của lỗ phát ra một sóng con với pha riêng, và số Fresnel cho biết khi nào tổng trở nên đơn giản (@sec:dif-huygens-fresnel). Sau đó chương tìm ảnh nhiễu xạ xa của một khe, với vân sáng giữa và các điểm không tối (@sec:dif-slit). Chương cũng suy ra ảnh nhiễu xạ Airy của lỗ tròn, và giới hạn Rayleigh của kính thiên văn và của mắt (@sec:dif-circle). Tiếp theo, chương dùng nguyên lí Babinet để xét một sợi tóc. Nguyên lí này nối ảnh nhiễu xạ của một vật cản với ảnh nhiễu xạ của một lỗ cùng hình dạng (@sec:dif-babinet). Rồi chương chuyển sang nhiễu xạ Fresnel, ở gần lỗ. Chương chia lỗ tròn thành các vành, mỗi vành là một đới Fresnel, và dựng một bản đới Fresnel hội tụ ánh sáng. Chương cũng tìm ra vết Poisson và các vân ở mép (@sec:dif-fresnel). Chương kết thúc bằng một bài thực hành đo một sợi tóc (@sec:dif-hair-lab).
 
 ## Mục tiêu
 
@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - phân biệt gần với xa bằng số Fresnel, và tìm ảnh nhiễu xạ xa của khe và của lỗ chữ nhật;
 - tìm ảnh nhiễu xạ Airy của lỗ tròn và tiêu chuẩn Rayleigh;
 - dùng nguyên lí Babinet cho sợi tóc và khe;
-- mô tả ảnh nhiễu xạ ở mép, bản đới Fresnel và đốm Poisson;
+- mô tả ảnh nhiễu xạ ở mép, bản đới Fresnel và vết Poisson;
 - đo độ rộng của sợi tóc và của khe bằng laser.
 
 ## Bạn đã sẵn sàng chưa?

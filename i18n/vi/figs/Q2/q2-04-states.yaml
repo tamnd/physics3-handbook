@@ -1,0 +1,9 @@
+# The labels of figs/Q2/q2-04-states.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'$3.5$': '$3{,}5$'
+'$4.5$': '$4{,}5$'
+'(a)~the waves': '(a)~các hàm sóng'
+'(b)~the densities': '(b)~các mật độ'
+'Two panels, each with a parabola and five dashed lines at the energies 0.5, 1.5, 2.5, 3.5 and 4.5 in units of h bar omega, for x from minus 4.6 to 4.6 lengths x 0. Panel a: on each line stands a wave, with one, two, three, four and five bumps from the bottom up. Panel b: on each line stands the density, with the same number of bumps, all above the line. The outer bumps are the highest. All curves run a little past the parabola.': 'Hai hình, mỗi hình có một parabol và năm đường đứt nét ở các năng lượng 0,5; 1,5; 2,5; 3,5 và 4,5 theo đơn vị h ngang nhân ômêga, với x từ trừ 4,6 đến 4,6 lần độ dài x 0. Hình a: trên mỗi đường có một sóng, từ dưới lên có một, hai, ba, bốn và năm bướu. Hình b: trên mỗi đường là mật độ, có cùng số bướu, tất cả nằm phía trên đường. Các bướu ngoài cùng là cao nhất. Mọi đường cong đều chạy ra ngoài parabol một chút.'

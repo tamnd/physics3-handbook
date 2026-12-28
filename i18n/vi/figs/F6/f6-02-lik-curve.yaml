@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-02-lik-curve.py in Vietnamese.
+'$\tau\;(\mathrm{\text{µs}})$': '$\tau\;(\mathrm{\text{µs}})$'
+'(a)~20 times': '(a)~20 thời gian'
+'(b)~5 times': '(b)~5 thời gian'
+'Two graphs of the log-likelihood of a lifetime minus its top, against tau from 0 to 8 microseconds, each with a shaded band where the curve lies above minus one half and a dashed vertical line at the true 2.197. (a) 20 times: a narrow curve with its top at 2.25, the band from 1.81 to 2.84 holding the dashed line. (b) 5 times: a wide lopsided curve with its top at 3.43, the band from 2.26 to 5.56 lying to the right of the dashed line.': 'Hai đồ thị của logarit hàm hợp lí của một thời gian sống trừ giá trị ở đỉnh, theo tau từ 0 đến 8 micrô giây, mỗi đồ thị có một dải tô nơi đường cong nằm trên âm một nửa và một đường đứng nét đứt ở giá trị thật 2,197. (a) 20 thời gian: một đường cong hẹp có đỉnh ở 2,25, dải từ 1,81 đến 2,84 chứa đường nét đứt. (b) 5 thời gian: một đường cong rộng và lệch có đỉnh ở 3,43, dải từ 2,26 đến 5,56 nằm bên phải đường nét đứt.'

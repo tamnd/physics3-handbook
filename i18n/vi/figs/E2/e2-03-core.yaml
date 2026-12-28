@@ -1,0 +1,8 @@
+# The labels of figs/E2/e2-03-core.py in Vietnamese.
+'Two transformer cores drawn at the same scale, each a frame of core material with two windows filled with copper winding round the centre leg. The first, of iron sheets for 50 hertz, is 6 centimetres wide and 5 high, with a centre leg of 4.0 square centimetres and 2160 turns. The second, of ferrite for 100 kilohertz, is only 1.6 centimetres wide and about as high, with a centre leg of 0.2 square centimetres and 130 turns. A bar of 1 centimetre is drawn beside each.': 'Hai lõi biến áp vẽ cùng tỉ lệ, mỗi lõi là một khung vật liệu từ có hai cửa sổ chứa đầy dây đồng quấn quanh trụ giữa. Lõi thứ nhất, bằng lá thép cho 50 héc, rộng 6 xentimét và cao 5 xentimét, trụ giữa có tiết diện 4,0 xentimét vuông và 2160 vòng dây. Lõi thứ hai, bằng ferit cho 100 kilôhéc, chỉ rộng 1,6 xentimét và cao gần như thế, trụ giữa có tiết diện 0,2 xentimét vuông và 130 vòng dây. Cạnh mỗi lõi có một vạch dài 1 xentimét.'
+'(a)~a mains transformer': '(a)~biến áp điện lưới'
+'(b)~a charger transformer': '(b)~biến áp bộ sạc'
+'iron sheets, 50 Hz': 'lá thép, 50 Hz'
+'2160 turns': '2160 vòng'
+'ferrite, 100 kHz': 'ferit, 100 kHz'
+'130 turns': '130 vòng'

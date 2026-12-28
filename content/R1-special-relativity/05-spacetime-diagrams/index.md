@@ -37,4 +37,4 @@ This chapter draws what Chapter 4 computed. Try the questions. If an answer is w
 
 ## Predict
 
-Before you read on, make a guess about the ship of @fig:std-opening. Think of frames that move along the line from the Earth to the star at other speeds. In some of them the departure comes first, and in the frame of the ship the explosion does. So there may be a frame in which the two happen at the same moment. How fast would it move, and in which direction? Write down a guess and a reason. @sec:std-reading finds the frame. The fifth section of the chapter asks whether a signal from the departure could ever reach the star in time.
+Before you read on, make a guess about the ship of @fig:std-opening. Think of frames that move along the line from the Earth to the star at other speeds. In some of them the departure comes first, and in the frame of the ship the explosion does. So there may be a frame in which the two happen at the same moment. How fast would it move, and in which direction? Write down a guess and a reason. @sec:std-reading finds the frame. @sec:std-causality asks whether a signal from the departure could ever reach the star in time.

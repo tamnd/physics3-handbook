@@ -81,5 +81,5 @@ def square_filters(a, b):
         b.path([g(10 * k + 5, TOP * B), g(10 * k + 5, -TOP)], color="accent", width=style.CURVE)
         if k < 2:
             b.path([g(10 * k + 10, -TOP * B), g(10 * k + 10, TOP)], color="accent", width=style.CURVE)
-    b.text(g(25.3, TOP * B), "a quarter lost", pos="above right", size="footnotesize", color="accent")
+    b.text(g(22.5, TOP + 0.04), "a quarter lost", pos="above", size="footnotesize", color="accent")
     b.caption = "high-pass"

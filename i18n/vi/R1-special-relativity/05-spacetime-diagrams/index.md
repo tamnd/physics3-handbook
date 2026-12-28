@@ -1,7 +1,7 @@
 ---
 title: Giản đồ không thời gian
 source: content/R1-special-relativity/05-spacetime-diagrams/index.md
-source_hash: "424a59cd"
+source_hash: "591da2bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,4 +41,4 @@ Chương này vẽ ra những gì Chương 4 đã tính. Hãy thử các câu h�
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy thử đoán về con tàu của @fig:std-opening. Hãy nghĩ tới những hệ quy chiếu chuyển động với các tốc độ khác dọc theo đường nối Trái Đất với ngôi sao. Trong một số hệ, chuyến khởi hành xảy ra trước, còn trong hệ quy chiếu của tàu thì vụ nổ xảy ra trước. Vậy có thể có một hệ quy chiếu trong đó hai sự kiện xảy ra cùng một lúc. Hệ ấy chuyển động nhanh tới đâu, và theo chiều nào? Hãy viết ra một dự đoán kèm lí do. @sec:std-reading tìm ra hệ quy chiếu ấy. Mục thứ năm của chương xét xem một tín hiệu phát đi từ lúc khởi hành có thể nào tới ngôi sao kịp lúc không.
+Trước khi đọc tiếp, hãy thử đoán về con tàu của @fig:std-opening. Hãy nghĩ tới những hệ quy chiếu chuyển động với các tốc độ khác dọc theo đường nối Trái Đất với ngôi sao. Trong một số hệ, chuyến khởi hành xảy ra trước, còn trong hệ quy chiếu của tàu thì vụ nổ xảy ra trước. Vậy có thể có một hệ quy chiếu trong đó hai sự kiện xảy ra cùng một lúc. Hệ ấy chuyển động nhanh tới đâu, và theo chiều nào? Hãy viết ra một dự đoán kèm lí do. @sec:std-reading tìm ra hệ quy chiếu ấy. @sec:std-causality xét xem một tín hiệu phát đi từ lúc khởi hành có thể nào tới ngôi sao kịp lúc không.

@@ -1,0 +1,43 @@
+# Q1, chapter 12, fig:wpk-single-slit. You set the width of the slit in wavelengths, a/lambda. The model gives th1,
+# the angle of the first dark place in degrees, from sin(th1) = lambda/a (eq:wpk-slit), and py = p_y/p = lambda/a,
+# so that a p_y = h at every width. Checks: the still has th1 = 20 degrees, a/lambda = 2.92; a/lambda = 1.5 gives
+# 41.8 degrees and p_y = 2p/3; a/lambda = 20 gives 2.87 degrees and p_y = p/20.
+inputs:
+  - key: a
+    label:
+      en: "Width of the slit, <var>a</var>/<var>λ</var>"
+      vi: "Bề rộng của khe, <var>a</var>/<var>λ</var>"
+    min: 1.5
+    max: 20
+    step: 0.05
+    start: 2.9
+readout:
+  - key: th1
+    label: "<var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 1
+  - key: py
+    label: "<var>p</var><sub><var>y</var></sub>/<var>p</var>"
+    digits: 3
+say:
+  wide:
+    en: "The slit is only a few wavelengths wide. The central peak fills ±{th1}°, and the momentum along the width of the slit is a large part of p."
+    vi: "Khe chỉ rộng vài bước sóng. Đỉnh trung tâm trải ra tới ±{th1}°, và động lượng theo bề rộng của khe là một phần lớn của p."
+  middle:
+    en: "A wider slit gives a narrower peak, with its first dark places at ±{th1}°. The width a times the momentum along it stays h."
+    vi: "Khe càng rộng thì đỉnh càng hẹp, với các chỗ tối đầu tiên ở ±{th1}°. Bề rộng a nhân với động lượng theo bề rộng ấy vẫn bằng h."
+  narrow:
+    en: "The slit is many wavelengths wide, and the beam spreads little, ±{th1}°. The width a times the momentum along it is still h."
+    vi: "Khe rộng nhiều bước sóng, nên chùm hạt loe ra rất ít, ±{th1}°. Bề rộng a nhân với động lượng theo bề rộng ấy vẫn bằng h."
+checks:
+  # the start, near the 20 degrees of the still
+  - in: {}
+    out: {th1: 20.17127134646498, py: 0.3448275862068966, say: wide}
+  - in: {a: 1.5}
+    out: {th1: 41.810314895778596, py: 0.6666666666666666, say: wide}
+  - in: {a: 20}
+    out: {th1: 2.8659839825988622, py: 0.05, say: narrow}
+  - in: {a: 2.95}
+    out: {th1: 19.814928148506922, say: middle}
+  - in: {a: 11.5}
+    out: {th1: 4.9885419755560605, say: narrow}
