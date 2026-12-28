@@ -1,0 +1,12 @@
+key: feynman1948
+type: article
+authors: [Richard P. Feynman]
+title: "Space-Time Approach to Non-Relativistic Quantum Mechanics"
+journal: Reviews of Modern Physics
+volume: 20
+number: 2
+year: 1948
+pages: "367-387"
+doi: 10.1103/RevModPhys.20.367
+open: false
+note: The paper of the sum over paths. Each path carries a phase equal to its action over the reduced Planck constant, and the classical path is where the phases agree. M3 Chapter 3 cites it to explain why mechanics has a principle of paths.

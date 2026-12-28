@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.19pt" height="150.01pt" viewBox="0 0 263.19 150.01">
 <!-- figure e2-01-capacity from figs/E2/e2-01-capacity.py, function capacity; fig:ckt-capacity -->
-<metadata id="m3-figure">{"name": "e2-01-capacity", "source": "figs/E2/e2-01-capacity.py", "function": "capacity", "labels": ["fig:ckt-capacity"], "sha256": "9b3a61e85032a9fc1923bb7b4ca35b6a38ada5fafb7553126d39e41e7548d5b5", "sidecar": "274218492be8d59c06367f8a7f4115b9140c79329a09a21f34f77b95bdcfc101", "alt": "A graph of the charge that the battery gives, in milliampere hours, against the steady current, from 0 to 60 milliamperes. Three points read from the data sheet: 600 at 10 milliamperes, run time 60 hours; 560 at 25 milliamperes, 22.4 hours; 440 at 50 milliamperes, 8.8 hours. A dashed level line at 600 marks a fixed store of charge. The points fall below it as the current rises."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-capacity", "source": "figs/E2/e2-01-capacity.py", "function": "capacity", "labels": ["fig:ckt-capacity"], "sha256": "ff7969d15f5a9e3dd8a268306fed2b9742972963f4c2f96000e5e388b54691d6", "sidecar": "274218492be8d59c06367f8a7f4115b9140c79329a09a21f34f77b95bdcfc101", "alt": "A graph of the charge that the battery gives, in milliampere hours, against the steady current, from 0 to 60 milliamperes. Three points read from the data sheet: 600 at 10 milliamperes, run time 60 hours; 560 at 25 milliamperes, 22.4 hours; 440 at 50 milliamperes, 8.8 hours. A dashed level line at 600 marks a fixed store of charge. The points fall below it as the current rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

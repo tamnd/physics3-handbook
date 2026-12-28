@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-11-biprism.py in Vietnamese.
+'source': 'nguồn'
+'virtual sources': 'nguồn ảo'
+'earthed plates': 'các bản nối đất'
+'wire': 'dây'
+'screen': 'màn'
+'fringes': 'vân'
+'A schematic, not to scale, seen from above. A source at the left sends electron paths to the right. A small dot in the middle of the beam, labelled wire, has two horizontal lines above and below it labelled earthed plates. Paths above the wire bend down and paths below bend up, so that they cross in a shaded region on the right. Dashed lines traced back from the bent paths meet at two points above and below the source, labelled virtual sources. At the right, a screen shows short dark fringes in the shaded region.': 'Sơ đồ, không theo tỉ lệ, nhìn từ trên xuống. Một nguồn ở bên trái phát các đường đi của electron sang phải. Một chấm nhỏ ở giữa chùm, ghi dây, có hai đường ngang phía trên và phía dưới ghi các bản nối đất. Các đường đi phía trên dây bẻ xuống và các đường phía dưới bẻ lên, nên chúng cắt nhau trong một vùng tô màu ở bên phải. Các đường nét đứt kéo ngược từ các đường đã bẻ gặp nhau tại hai điểm phía trên và phía dưới nguồn, ghi nguồn ảo. Ở bên phải, một màn có các vân tối ngắn trong vùng tô màu.'

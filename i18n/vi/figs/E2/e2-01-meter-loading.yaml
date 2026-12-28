@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-01-meter-loading.py in Vietnamese.
+'A graph of the reading of the meter in volts, from 0 to 6, against the resistance R of each half of the divider on a logarithmic scale, from 1 kilohm to 100 megohms. A dashed level line at 5.00 volts is the true voltage. The solid curve of the reading stays on it up to about 100 kilohms, is at 4.76 volts at 1 megohm, falls to a third of the 10 volt source at 10 megohms, where R equals R in, and to 0.83 volts at 100 megohms.': 'Đồ thị số chỉ của đồng hồ tính bằng vôn, từ 0 đến 6, theo điện trở R của mỗi nửa mạch chia điện áp trên thang lôgarit, từ 1 kilôôm đến 100 megaôm. Một đường nằm ngang nét đứt ở 5,00 vôn là hiệu điện thế thật. Đường cong liền của số chỉ nằm trên nó cho đến khoảng 100 kilôôm, ở 4,76 vôn tại 1 megaôm, giảm xuống một phần ba của nguồn 10 vôn tại 10 megaôm, nơi R bằng R in, và xuống 0,83 vôn tại 100 megaôm.'
+'true voltage': 'hiệu điện thế thật'
+'reading': 'số chỉ'
+'$R = R_\mathrm{in}$': '$R = R_\mathrm{in}$'

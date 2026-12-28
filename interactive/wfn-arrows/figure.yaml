@@ -36,7 +36,7 @@ say:
     vi: "Ở giữa màn, hai mũi tên chỉ cùng một hướng. Tổng dài 2, và số đếm là 4."
   bright:
     en: "The second arrow has made a full number of turns, or almost. This is a bright stripe."
-    vi: "Mũi tên thứ hai đã quay tròn số vòng, hoặc gần như thế. Đây là một vân sáng."
+    vi: "Mũi tên thứ hai đã quay một số nguyên vòng, hoặc gần như thế. Đây là một vân sáng."
   more:
     en: "The sum is longer than for a right angle, so the count is above that of two single slits (dashed)."
     vi: "Tổng dài hơn so với khi hai mũi tên vuông góc, nên số đếm lớn hơn tổng của hai lần mở một khe (đường đứt nét)."

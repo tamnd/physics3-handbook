@@ -1,0 +1,69 @@
+# E2, chapter 1, fig:ckt-meter-loading. A meter of input resistance R_in on a divider of two equal resistors R across
+# 10.0 V, as figs/E2/e2-01-meter-loading.py. The true voltage across the lower resistor is 5.00 V for every R; the
+# meter reads V = 10.0 R'/(R + R') with R' = R R_in/(R + R_in). The reader sets R (on a log scale, by its power of
+# ten lg) and R_in. The start values, R = 1.0 Mohm and R_in = 10 Mohm, give the 4.76 V of Example ex:ckt-meter-divider.
+inputs:
+  - key: lg
+    label:
+      en: "Resistance of each half, <var>R</var>, as a power of ten in ohms (3 is 1 kΩ, 8 is 100 MΩ)"
+      vi: "Điện trở mỗi nửa, <var>R</var>, theo lũy thừa của mười tính bằng ôm (3 là 1 kΩ, 8 là 100 MΩ)"
+    min: 3
+    max: 8
+    step: 0.1
+    start: 6
+  - key: rin
+    label:
+      en: "Input resistance of the meter, <var>R</var><sub>in</sub> (MΩ)"
+      vi: "Điện trở vào của đồng hồ, <var>R</var><sub>in</sub> (MΩ)"
+    min: 1
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: R
+    label:
+      en: "Each half, <var>R</var>"
+      vi: "Mỗi nửa, <var>R</var>"
+    unit: "MΩ"
+    digits: 3
+  - key: V
+    label:
+      en: "Reading, <var>V</var>"
+      vi: "Số chỉ, <var>V</var>"
+    unit: "V"
+    digits: 2
+  - key: err
+    label:
+      en: "Error of the reading"
+      vi: "Sai số của số chỉ"
+    unit: "%"
+    digits: 1
+say:
+  good:
+    en: "Each half is {R} MΩ, far below the {rin} MΩ of the meter. The meter reads {V} V, within 1 % of the true 5.00 V, so it hardly changes the circuit it measures."
+    vi: "Mỗi nửa là {R} MΩ, nhỏ hơn nhiều so với {rin} MΩ của đồng hồ. Đồng hồ chỉ {V} V, lệch dưới 1 % so với 5,00 V thật, nên nó hầu như không làm thay đổi mạch mà nó đo."
+  fair:
+    en: "Each half is {R} MΩ and the meter has {rin} MΩ. The meter draws enough current to pull the voltage down: it reads {V} V instead of 5.00 V, an error of {err} %."
+    vi: "Mỗi nửa là {R} MΩ, đồng hồ có {rin} MΩ. Đồng hồ lấy đủ dòng để kéo hiệu điện thế xuống: nó chỉ {V} V thay vì 5,00 V, sai số {err} %."
+  poor:
+    en: "Each half is {R} MΩ, not small beside the {rin} MΩ of the meter. The meter now sets the voltage it reads, {V} V instead of 5.00 V, an error of {err} %."
+    vi: "Mỗi nửa là {R} MΩ, không còn nhỏ so với {rin} MΩ của đồng hồ. Lúc này chính đồng hồ quyết định hiệu điện thế nó đọc: {V} V thay vì 5,00 V, sai số {err} %."
+checks:
+  # the still picture and Example ex:ckt-meter-divider: 1.0 Mohm halves read 4.76 V on a 10 Mohm meter
+  - in: {}
+    out: {R: 1, V: 4.761904761904761, err: -4.761904761904779, say: fair}
+  # the right end of the still picture: 100 Mohm halves read 0.83 V
+  - in: {lg: 8}
+    out: {R: 100, V: 0.8333333333333334, err: -83.33333333333333, say: poor}
+  # R = R_in: the reading is a third of the source
+  - in: {lg: 7}
+    out: {R: 10, V: 3.3333333333333335, err: -33.33333333333333, say: poor}
+  # a meter ten times better at the same R
+  - in: {lg: 7, rin: 100}
+    out: {R: 10, V: 4.761904761904762, err: -4.761904761904767, say: fair}
+  # a 100 kohm divider on the 10 Mohm meter
+  - in: {lg: 5}
+    out: {R: 0.1, V: 4.975124378109452, err: -0.4975124378109541, say: good}
+  # the low corner of both sliders
+  - in: {lg: 3, rin: 1}
+    out: {R: 0.001, V: 4.997501249375312, err: -0.04997501249375258, say: good}
