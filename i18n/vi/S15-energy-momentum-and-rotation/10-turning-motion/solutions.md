@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:rot-measuring-wheel
-(a) \qty{0.999}{m}; (b) $\Delta\theta = \qty{-75.5}{rad}$, tức là 12,0 vòng cùng chiều kim đồng hồ; (c) Bộ đếm chỉ \qty{51.3}{m}, dài quá khoảng \qty{1.3}{m}, hay 2,6 phần trăm.
+(a) \qty{0.999}{m}; (b) $\Delta\theta = \qty{-75.5}{rad}$, tức là 12,0 vòng cùng chiều kim đồng hồ; (c) Bộ đếm chỉ \qty{51.3}{m}, thừa khoảng \qty{1.3}{m}, hay 2,6 phần trăm.
 :::
 
 ::: solution exr:rot-measuring-wheel
@@ -65,7 +65,7 @@ reviewed_by: ""
 
 (b) Nhìn từ phía như trong hình, bánh xe lăn sang phải, trong khi điểm thấp nhất của nó tựa trên sàn. Vì vậy đỉnh bánh xe đi sang phải, và bánh xe quay cùng chiều kim đồng hồ. Khi lăn được \qty{12.0}{m}, lốp trải một cung dài \qty{12.0}{m} trên sàn. Theo @eq:rot-radian, độ lớn của góc là $\qty{12.0}{m}/\qty{0.159}{m} = \qty{75.5}{rad}$. Bánh xe quay cùng chiều kim đồng hồ, nên $\Delta\theta = \qty{-75.5}{rad}$, tức là $75{,}5/2\pi = 12{,}0$ vòng.
 
-(c) Bánh xe mòn mỗi vòng chỉ lăn được $2\pi \times \qty{0.155}{m} = \qty{0.974}{m}$, nên trên quãng đường thật \qty{50.0}{m}, nó quay nhiều vòng hơn. Bộ đếm cộng \qty{0.999}{m} cho mỗi vòng, nên sau 51,3 vòng, nó chỉ $\qty{50.0}{m} \times \qty{0.159}{m}/\qty{0.155}{m} = \qty{51.3}{m}$. Số đọc dài quá khoảng \qty{1.3}{m}, theo thừa số $0{,}159/0{,}155 = 1{,}026$, tức 2,6 phần trăm. Bánh xe mòn luôn cho số đọc dài quá, với cùng một tỉ lệ trên mọi chiều dài.
+(c) Bánh xe mòn mỗi vòng chỉ lăn được $2\pi \times \qty{0.155}{m} = \qty{0.974}{m}$, nên trên quãng đường thật \qty{50.0}{m}, nó quay nhiều vòng hơn. Bộ đếm cộng \qty{0.999}{m} cho mỗi vòng, nên sau 51,3 vòng, nó chỉ $\qty{50.0}{m} \times \qty{0.159}{m}/\qty{0.155}{m} = \qty{51.3}{m}$. Số đọc thừa khoảng \qty{1.3}{m}, theo thừa số $0{,}159/0{,}155 = 1{,}026$, tức 2,6 phần trăm. Bánh xe mòn luôn cho số đọc quá lớn, với cùng một tỉ lệ trên mọi chiều dài.
 :::
 
 ::: answer exr:rot-drum
