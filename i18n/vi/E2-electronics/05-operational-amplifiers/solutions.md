@@ -18,8 +18,8 @@ reviewed_by: ""
 ::: answer chk:opa-ideal
 1. $\qty{4.9}{V}/200\,000 = \qty{24.5}{\mu V}$.
 2. $\beta_\mathrm{f} = 4{,}7/51{,}7 = 0{,}0909$, và hệ số khuếch đại lí tưởng là $1/\beta_\mathrm{f} = 11$. Với $A_0\beta_\mathrm{f} = 2280$, hệ số khuếch đại thấp đi $1/2281 = 4{,}4 \times 10^{-4}$, tức 0,044 %.
-3. Giờ đây hồi tiếp là hồi tiếp dương. Nếu đầu ra tăng, đầu vào không đảo tăng theo, và đầu ra còn tăng nữa. Đầu ra chạy tới một thanh ray và nằm yên ở đó cho tới khi đầu vào vượt qua một ngưỡng mới.
-4. (a) Không: không có hồi tiếp, đầu ra nằm ở một thanh ray. (b) Có: đầu ra được đòi hỏi là $11 \times \qty{0.30}{V} = \qty{3.3}{V}$, nằm trong dải của nó. (c) Không: $\qty{6.6}{V}$ cao hơn nguồn nuôi, nên đầu ra dừng ở $\qty{4.975}{V}$ và hai đầu vào tách khỏi nhau.
+3. Giờ đây hồi tiếp là hồi tiếp dương. Nếu đầu ra tăng, đầu vào không đảo tăng theo, và đầu ra còn tăng nữa. Đầu ra chạy tới một trong hai nguồn và nằm yên ở đó cho tới khi đầu vào vượt qua một ngưỡng mới.
+4. (a) Không: không có hồi tiếp, đầu ra nằm kẹt ở một trong hai nguồn. (b) Có: đầu ra được đòi hỏi là $11 \times \qty{0.30}{V} = \qty{3.3}{V}$, nằm trong dải của nó. (c) Không: $\qty{6.6}{V}$ cao hơn nguồn nuôi, nên đầu ra dừng ở $\qty{4.975}{V}$ và hai đầu vào tách khỏi nhau.
 :::
 
 ::: answer chk:opa-amplifiers
@@ -47,7 +47,7 @@ reviewed_by: ""
 
 (b) Đầu ra đi được trên $\qty{3.3}{V} - 2 \times \qty{0.05}{V} = \qty{3.2}{V}$. Cửa sổ rộng $\qty{3.2}{V}/100\,000 = \qty{32}{\mu V}$.
 
-(c) $\qty{2}{mV}/\qty{32}{\mu V} = 62$. Không có hồi tiếp, riêng điện áp lệch cũng đủ giữ đầu ra ở một thanh ray, và không ai nói trước được là thanh ray nào.
+(c) $\qty{2}{mV}/\qty{32}{\mu V} = 62$. Không có hồi tiếp, riêng điện áp lệch cũng đủ giữ đầu ra ở một trong hai nguồn, và không ai nói trước được là nguồn nào.
 :::
 
 ::: answer exr:opa-a0-needed
@@ -126,15 +126,15 @@ Nó bằng không khi $R_4/R_3 = R_2/R_1$: hai cặp phải có cùng tỉ số.
 :::
 
 ::: answer exr:opa-psrr
-(a) $\qty{25}{\mu V}$ ở đầu vào, $\qty{0.28}{mV}$ ở đầu ra. (b) $\qty{25}{mV}$ ở $V_\mathrm{ref}$, $\qty{0.28}{V}$ ở đầu ra. (c) $\qty{88}{\mu V}$ qua nguồn chuẩn và $\qty{0.28}{mV}$ từ vi mạch, tổng cộng tới $\qty{0.36}{mV}$.
+(a) $\qty{25}{\mu V}$ ở đầu vào, $\qty{0.28}{mV}$ ở đầu ra. (b) $\qty{25}{mV}$ ở $V_\mathrm{ref}$, $\qty{0.28}{V}$ ở đầu ra. (c) $\qty{88}{\mu V}$ qua mức chuẩn và $\qty{0.28}{mV}$ từ vi mạch, tổng cộng tới $\qty{0.36}{mV}$.
 :::
 
 ::: solution exr:opa-psrr
 (a) $10^{66/20} = 2000$. Gợn sóng tác dụng như $\qty{50}{mV}/2000 = \qty{25}{\mu V}$ ở đầu vào, và hệ số khuếch đại 11 biến nó thành $\qty{0.28}{mV}$ ở đầu ra. Mức này thấp hơn nhiều so với một bước của bộ chuyển đổi: bản thân vi mạch nén gợn sóng tốt. Ở $\qty{100}{Hz}$ trở xuống, với 86 dB, nó còn để lọt ít hơn mười lần.
 
-(b) Cầu chia áp gồm hai điện trở bằng nhau đưa một nửa gợn sóng, $\qty{25}{mV}$, tới $V_\mathrm{ref}$. Đối với nguồn chuẩn, mạch là một bộ khuếch đại không đảo: tụ ở đầu vào nối $R_\mathrm{in}$ với nguồn tín hiệu, vốn ở mức đất đối với gợn sóng. Vậy hệ số khuếch đại là $1 + R_\mathrm{f}/R_\mathrm{in} = 11$, và đầu ra mang $\qty{0.28}{V}$ gợn sóng, bằng 56 bước của bộ chuyển đổi. Phần $\qty{0.28}{mV}$ từ vi mạch nhỏ hơn một nghìn lần.
+(b) Cầu chia áp gồm hai điện trở bằng nhau đưa một nửa gợn sóng, $\qty{25}{mV}$, tới $V_\mathrm{ref}$. Đối với mức chuẩn, mạch là một bộ khuếch đại không đảo: tụ ở đầu vào nối $R_\mathrm{in}$ với nguồn tín hiệu, vốn ở mức đất đối với gợn sóng. Vậy hệ số khuếch đại là $1 + R_\mathrm{f}/R_\mathrm{in} = 11$, và đầu ra mang $\qty{0.28}{V}$ gợn sóng, bằng 56 bước của bộ chuyển đổi. Phần $\qty{0.28}{mV}$ từ vi mạch nhỏ hơn một nghìn lần.
 
-(c) Tụ và $\qty{50}{kΩ}$ của cầu chia áp tạo thành một mạch lọc thông thấp có tần số gãy $\qty{0.32}{Hz}$. Ở $\qty{1}{kHz}$, nó để lọt $0{,}32/1000$ của gợn sóng, tức $\qty{8}{\mu V}$ ở $V_\mathrm{ref}$. Đầu ra mang $11 \times \qty{8}{\mu V} = \qty{88}{\mu V}$ từ nguồn chuẩn. Vi mạch cộng thêm $\qty{0.28}{mV}$ của nó, nên đầu ra mang nhiều nhất $\qty{0.36}{mV}$ nếu hai phần cùng pha, thấp hơn nhiều so với một bước. Khi thiếu tụ, nguồn chuẩn là điểm yếu của một nguồn đơn. Khi có tụ, vi mạch để lọt nhiều hơn nguồn chuẩn.
+(c) Tụ và $\qty{50}{kΩ}$ của cầu chia áp tạo thành một bộ lọc thông thấp có tần số gãy $\qty{0.32}{Hz}$. Ở $\qty{1}{kHz}$, nó để lọt $0{,}32/1000$ của gợn sóng, tức $\qty{8}{\mu V}$ ở $V_\mathrm{ref}$. Đầu ra mang $11 \times \qty{8}{\mu V} = \qty{88}{\mu V}$ từ mức chuẩn. Vi mạch cộng thêm $\qty{0.28}{mV}$ của nó, nên đầu ra mang nhiều nhất $\qty{0.36}{mV}$ nếu hai phần cùng pha, thấp hơn nhiều so với một bước. Khi thiếu tụ, mức chuẩn là điểm yếu của một nguồn đơn. Khi có tụ, vi mạch để lọt nhiều hơn mức chuẩn.
 :::
 
 ::: answer exr:opa-tia-daylight
@@ -160,13 +160,13 @@ Nó bằng không khi $R_4/R_3 = R_2/R_1$: hai cặp phải có cùng tỉ số.
 
 (b) $\qty{16}{lx}$ cho $0{,}016 \times \qty{75}{\mu A} = \qty{1.2}{\mu A}$, và $\qty{1.2}{V}$ với $\qty{1}{MΩ}$. Mức đó nằm gọn trong dải $\qty{66}{lx}$.
 
-(c) Giảm 10 % là dao động khoảng $\pm 5\,\%$ quanh giá trị trung bình, tức $\pm\qty{60}{mV}$ ở $\qty{100}{Hz}$. Với $\qty{10}{pF}$, tần số gãy là $\qty{16}{kHz}$, và gợn sóng đi qua trọn vẹn. Với $\qty{1}{\mu F}$, tần số gãy là $1/(2\pi \times \qty{1}{MΩ} \times \qty{1}{\mu F}) = \qty{0.16}{Hz}$. Ở $\qty{100}{Hz}$, mạch lọc để lọt $0{,}16/100$, nên còn lại khoảng $\qty{0.1}{mV}$ gợn sóng, thấp hơn nhiều so với một bước của bộ chuyển đổi.
+(c) Giảm 10 % là dao động khoảng $\pm 5\,\%$ quanh giá trị trung bình, tức $\pm\qty{60}{mV}$ ở $\qty{100}{Hz}$. Với $\qty{10}{pF}$, tần số gãy là $\qty{16}{kHz}$, và gợn sóng đi qua trọn vẹn. Với $\qty{1}{\mu F}$, tần số gãy là $1/(2\pi \times \qty{1}{MΩ} \times \qty{1}{\mu F}) = \qty{0.16}{Hz}$. Ở $\qty{100}{Hz}$, bộ lọc để lọt $0{,}16/100$, nên còn lại khoảng $\qty{0.1}{mV}$ gợn sóng, thấp hơn nhiều so với một bước của bộ chuyển đổi.
 
 (d) Để ghi ánh sáng trung bình, chọn $\qty{1}{\mu F}$: mỗi số đọc là giá trị trung bình, và một bộ ghi chậm không cần gì hơn. Sau khi ánh sáng thay đổi, nó cần vài giây, năm lần $\qty{1}{s}$, để ổn định. Để nghiên cứu sự nhấp nháy, chọn $\qty{10}{pF}$, và khi đó bo mạch phải lấy mẫu nhanh hơn $\qty{100}{Hz}$ rất nhiều, vài nghìn lần mỗi giây.
 :::
 
 ::: answer exr:opa-inverting-finite
-(a), (b), (c) Xem lời giải. (d) $G = -9{,}9956$; đầu vào đảo cách nguồn chuẩn $\qty{80}{\mu V}$; điện trở là $\qty{4.0}{Ω}$.
+(a), (b), (c) Xem lời giải. (d) $G = -9{,}9956$; đầu vào đảo cách mức chuẩn $\qty{80}{\mu V}$; điện trở là $\qty{4.0}{Ω}$.
 :::
 
 ::: hint exr:opa-inverting-finite
@@ -184,5 +184,5 @@ cùng một kết quả. Vòng hồi tiếp vẫn là vòng của @sec:opa-ideal
 
 (c) Dòng điện tới nút từ $R_\mathrm{in}$ đi ra qua $R_\mathrm{f}$: $i = (v_- - v_\mathrm{out})/R_\mathrm{f} = v_-(1 + A_0)/R_\mathrm{f}$. Nút nhận dòng $i$ ở hiệu điện thế $v_-$, giống như một điện trở $v_-/i = R_\mathrm{f}/(1 + A_0)$ nối xuống đất.
 
-(d) Với chiếc MCP6002 kém nhất, $A_0 = 25\,100$, và $G = -10/(1 + 11/25\,100) = -9{,}9956$. Khi đầu ra cách nguồn chuẩn $\qty{2.0}{V}$, đầu vào đảo cách nó $\qty{2.0}{V}/25\,100 = \qty{80}{\mu V}$, về phía bên kia. Nút hoạt động như $\qty{100}{kΩ}/25\,100 = \qty{4.0}{Ω}$: bên cạnh $\qty{10}{kΩ}$, đúng là một điểm đất.
+(d) Với chiếc MCP6002 kém nhất, $A_0 = 25\,100$, và $G = -10/(1 + 11/25\,100) = -9{,}9956$. Khi đầu ra cách mức chuẩn $\qty{2.0}{V}$, đầu vào đảo cách nó $\qty{2.0}{V}/25\,100 = \qty{80}{\mu V}$, về phía bên kia. Nút hoạt động như $\qty{100}{kΩ}/25\,100 = \qty{4.0}{Ω}$: bên cạnh $\qty{10}{kΩ}$, đúng là một điểm đất.
 :::

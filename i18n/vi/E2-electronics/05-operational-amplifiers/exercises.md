@@ -6,12 +6,12 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các bài tập đi theo thứ tự các mục của chương. Khi bài toán cần đến MCP6002 hoặc BPW34, hãy dùng các con số trong bài, vốn lấy từ bảng thông số của chúng. MCP6002 chạy bằng nguồn $\qty{5.0}{V}$ từ USB, và đầu ra của nó tới được cách mỗi thanh ray $\qty{25}{mV}$. BPW34 cho $\qty{75}{\mu A}$ dưới $\qty{1}{klx}$ ánh đèn, tỉ lệ với ánh sáng.
+Các bài tập đi theo thứ tự các mục của chương. Khi bài toán cần đến MCP6002 hoặc BPW34, hãy dùng các con số trong bài, vốn lấy từ bảng thông số của chúng. MCP6002 chạy bằng nguồn $\qty{5.0}{V}$ từ USB, và đầu ra của nó tới được cách mỗi nguồn $\qty{25}{mV}$. BPW34 cho $\qty{75}{\mu A}$ dưới $\qty{1}{klx}$ ánh đèn, tỉ lệ với ánh sáng.
 
 ## Hệ số khuếch đại vòng hở và hồi tiếp
 
 ::: exercise exr:opa-window {level=1 kind=computation}
-Một bộ khuếch đại thuật toán có hệ số khuếch đại vòng hở 100 dB và chạy bằng nguồn $\qty{3.3}{V}$. Đầu ra của nó tới được cách mỗi thanh ray $\qty{50}{mV}$. (a) Viết $A_0$ dưới dạng một con số. (b) Cửa sổ hiệu điện thế giữa hai đầu vào, trong đó đầu ra không nằm ở thanh ray, rộng bao nhiêu? (c) Bảng thông số cho phép điện áp lệch $\qty{2}{mV}$. Điện áp lệch ấy rộng bằng bao nhiêu cửa sổ?
+Một bộ khuếch đại thuật toán có hệ số khuếch đại vòng hở 100 dB và chạy bằng nguồn $\qty{3.3}{V}$. Đầu ra của nó tới được cách mỗi nguồn $\qty{50}{mV}$. (a) Viết $A_0$ dưới dạng một con số. (b) Cửa sổ hiệu điện thế giữa hai đầu vào, trong đó đầu ra không nằm kẹt ở một trong hai nguồn, rộng bao nhiêu? (c) Bảng thông số cho phép điện áp lệch $\qty{2}{mV}$. Điện áp lệch ấy rộng bằng bao nhiêu cửa sổ?
 :::
 
 ::: exercise exr:opa-a0-needed {level=2 kind=derivation}
@@ -39,7 +39,7 @@ $$ v_\mathrm{out} = \frac{R_4}{R_3 + R_4}\left(1 + \frac{R_2}{R_1}\right)v_2 - \
 :::
 
 ::: exercise exr:opa-psrr {level=2 kind=data}
-Nguồn $\qty{5.0}{V}$ từ USB mang một gợn sóng biên độ $\qty{50}{mV}$ ở $\qty{1}{kHz}$. Bảng thông số cho MCP6002 hệ số nén nguồn nuôi 86 dB ở tần số thấp, và đồ thị theo tần số của nó giảm xuống khoảng 66 dB ở $\qty{1}{kHz}$ [@microchip2020mcp6002]. Ở $\qty{1}{kHz}$, một thay đổi của nguồn nuôi khi đó tác dụng như một thay đổi ở đầu vào nhỏ hơn $10^{66/20}$ lần. (a) Tìm gợn sóng ở đầu vào, và ở đầu ra của bộ khuếch đại trong @ex:opa-sixteen, có hệ số khuếch đại 11. (b) Trong @fig:opa-single-supply, bỏ tụ mắc song song với điện trở dưới của nguồn chuẩn. Gợn sóng nào tới $V_\mathrm{ref}$, và gợn sóng nào tới đầu ra, với hệ số khuếch đại $1 + R_\mathrm{f}/R_\mathrm{in}$ mà nguồn chuẩn thấy? (c) Tìm gợn sóng ở đầu ra khi có tụ $\qty{10}{\mu F}$. So sánh mỗi đáp số với một bước của bộ chuyển đổi trên bo Arduino, $\qty{4.9}{mV}$.
+Nguồn $\qty{5.0}{V}$ từ USB mang một gợn sóng biên độ $\qty{50}{mV}$ ở $\qty{1}{kHz}$. Bảng thông số cho MCP6002 hệ số nén nguồn nuôi 86 dB ở tần số thấp, và đồ thị theo tần số của nó giảm xuống khoảng 66 dB ở $\qty{1}{kHz}$ [@microchip2020mcp6002]. Ở $\qty{1}{kHz}$, một thay đổi của nguồn nuôi khi đó tác dụng như một thay đổi ở đầu vào nhỏ hơn $10^{66/20}$ lần. (a) Tìm gợn sóng ở đầu vào, và ở đầu ra của bộ khuếch đại trong @ex:opa-sixteen, có hệ số khuếch đại 11. (b) Trong @fig:opa-single-supply, bỏ tụ mắc song song với điện trở dưới của cầu chia áp tạo mức chuẩn. Gợn sóng nào tới $V_\mathrm{ref}$, và gợn sóng nào tới đầu ra, với hệ số khuếch đại $1 + R_\mathrm{f}/R_\mathrm{in}$ mà mức chuẩn thấy? (c) Tìm gợn sóng ở đầu ra khi có tụ $\qty{10}{\mu F}$. So sánh mỗi đáp số với một bước của bộ chuyển đổi trên bo Arduino, $\qty{4.9}{mV}$.
 :::
 
 ## Từ dòng điện sang hiệu điện thế
@@ -55,5 +55,5 @@ Một bóng đèn trần $\qty{800}{lm}$ treo cao $\qty{2.0}{m}$ trên mặt bà
 ::: exercise exr:opa-inverting-finite {level=3 kind=derivation}
 Một bộ khuếch đại đảo có hệ số khuếch đại vòng hở hữu hạn $A_0$. (a) Viết định luật Kirchhoff về dòng điện tại đầu vào đảo, với $v_\mathrm{out} = -A_0v_-$, và chứng minh rằng
 $$ G = -\frac{R_\mathrm{f}/R_\mathrm{in}}{1 + (1 + R_\mathrm{f}/R_\mathrm{in})/A_0} . $$
-(b) Chứng minh rằng biểu thức này bằng @eq:opa-loop nhân với $-R_\mathrm{f}/(R_\mathrm{f} + R_\mathrm{in})$, trong đó $\beta_\mathrm{f}$ là của cầu chia áp từ đầu ra tới đầu vào. (c) Chứng minh rằng, đối với dòng điện từ $R_\mathrm{in}$, nút ở đầu vào đảo hoạt động như một điện trở $R_\mathrm{f}/(1 + A_0)$ nối xuống đất. (d) Với $R_\mathrm{in} = \qty{10}{kΩ}$, $R_\mathrm{f} = \qty{100}{kΩ}$ và chiếc MCP6002 kém nhất, tìm $G$ và điện trở đó. Đầu vào đảo cách nguồn chuẩn bao xa khi đầu ra cách nguồn chuẩn $\qty{2.0}{V}$?
+(b) Chứng minh rằng biểu thức này bằng @eq:opa-loop nhân với $-R_\mathrm{f}/(R_\mathrm{f} + R_\mathrm{in})$, trong đó $\beta_\mathrm{f}$ là của cầu chia áp từ đầu ra tới đầu vào. (c) Chứng minh rằng, đối với dòng điện từ $R_\mathrm{in}$, nút ở đầu vào đảo hoạt động như một điện trở $R_\mathrm{f}/(1 + A_0)$ nối xuống đất. (d) Với $R_\mathrm{in} = \qty{10}{kΩ}$, $R_\mathrm{f} = \qty{100}{kΩ}$ và chiếc MCP6002 kém nhất, tìm $G$ và điện trở đó. Đầu vào đảo cách mức chuẩn bao xa khi đầu ra cách mức chuẩn $\qty{2.0}{V}$?
 :::
