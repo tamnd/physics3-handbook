@@ -9109,6 +9109,10 @@ symbols:
     macro: '\mathbf{p}'
     meaning: 'the momentum of the photon before the collision'
     volume: Q1
+    local:
+      # R1 chapter 8, Energy and momentum
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the momentum of a body, $\gamma_u m\mathbf{u}$'
   - latex: '\mathbf{p}'''
     macro: '\mathbf{p}'''
     meaning: 'the momentum of the photon after the collision'
@@ -12156,11 +12160,6 @@ symbols:
     macro: 'P^\mu'
     meaning: 'the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$'
     concept: four-momentum
-    volume: R1
-  - latex: '\mathbf{p}'
-    macro: '\mathbf{p}'
-    meaning: 'the momentum of a body, $\gamma_u m\mathbf{u}$'
-    concept: relativistic-momentum
     volume: R1
   # S15 Energy, Momentum and Rotation, chapter 4
   - latex: 'E_\text{th}'
