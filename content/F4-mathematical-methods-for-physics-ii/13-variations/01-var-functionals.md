@@ -77,5 +77,5 @@ Each functional has its own stationary paths. For the length @eq:var-length, the
 ::: check chk:var-functionals
 1. A curve is given in polar coordinates as $r(\theta)$. Use $\mathrm{d}s^2 = \mathrm{d}r^2 + r^2\,\mathrm{d}\theta^2$ to write its length as a functional.
 2. A straight track drops $h$ over the distance $X$ along. Use @eq:var-time to show that a bead from rest takes $T = \sqrt{2(X^2 + h^2)/(gh)}$.
-3. Why must the change $\eta$ be zero at both ends? What would a change that moves the end mean for the race?
+3. Why must the change $\eta$ be zero at both ends? Say what a change that moves the end would mean for the race.
 :::

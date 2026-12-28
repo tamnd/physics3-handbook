@@ -57,7 +57,7 @@ title: Solutions
 :::
 
 ::: hint exr:var-chords
-The angle in a semicircle is a right angle, so the chord, the diameter and the line from the end of the chord to the bottom of the circle make a right triangle.
+The angle in a semicircle is a right angle. So the chord, the diameter and the line from the chord's end to the bottom make a right triangle.
 :::
 
 ::: solution exr:var-chords
@@ -123,7 +123,7 @@ Near the start $y \approx (\tfrac12 + 2a)\,x$. With $x = u^2$, $\mathrm{d}x = 2u
 
 (c) Up and across the lid: $11.5 + 6.6 = \qty{18.1}{cm}$. Half round the rim and up: $10.37 + 11.5 = \qty{21.9}{cm}$.
 
-(d) Laid flat, the half of the side that the ant crosses is a rectangle \qty{10.37}{cm} wide and \qty{11.5}{cm} tall, and the helix is its diagonal, the straight line between the corners. Rolling the paper does not stretch it, so lengths on the can are lengths on the flat sheet.
+(d) Laid flat, the half of the side that the ant crosses is a rectangle \qty{10.37}{cm} wide and \qty{11.5}{cm} tall. The helix is its diagonal, the straight line between the corners. Rolling the paper does not stretch it, so lengths on the can are lengths on the flat sheet.
 :::
 
 ::: answer exr:var-polar-line
@@ -261,5 +261,5 @@ A full period is four times the time from an end of the swing to the bottom.
 
 (b) $r = T/2\gamma = \qty{0.0050}{N}/\qty{0.050}{N/m} = \qty{0.10}{m}$, a loop of $2\pi r = \qty{63}{cm}$.
 
-(c) A short piece $\mathrm{d}s$ of thread is pulled outward with $2\gamma\,\mathrm{d}s$ and held by the tension at its two ends, which bend through $\mathrm{d}s/\rho$, where $\rho$ is the radius of curvature. The balance is $T/\rho = 2\gamma$. The film cannot pull along the thread, so $T$ is the same all round, and so is $\rho$: the loop can rest only as a circle.
+(c) A short piece $\mathrm{d}s$ of thread is pulled outward with $2\gamma\,\mathrm{d}s$. The tension at its two ends holds it, and the ends bend through $\mathrm{d}s/\rho$, where $\rho$ is the radius of curvature. The balance is $T/\rho = 2\gamma$. The film cannot pull along the thread, so $T$ is the same all round, and so is $\rho$: the loop can rest only as a circle.
 :::

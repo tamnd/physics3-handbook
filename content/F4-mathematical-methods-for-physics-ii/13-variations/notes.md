@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Huygens found the tautochrone first. In 1659 he showed that a body sliding on an upside-down cycloid reaches the bottom in the same time from every start, and that a thread unwrapping from two cheeks shaped as cycloids makes a bob swing on a cycloid of the same size. He built clocks on the idea and published the whole account in 1673 [@huygens1986]. At sea the clocks did not keep time well enough, since the friction of the cheeks and the rolling of the ship mattered more than the shape of the swing. The mathematics outlived the clocks: out of the cheeks grew his theory of evolutes, the curves from which a thread unwraps.
+Huygens found the tautochrone first. In 1659 he showed that a body sliding on an upside-down cycloid reaches the bottom in the same time from every start. He also showed that a thread unwrapping from two cheeks shaped as cycloids makes a bob swing on a cycloid of the same size. He built clocks on the idea and published the whole account in 1673 [@huygens1986]. At sea the clocks did not keep time well enough, since the friction of the cheeks and the rolling of the ship mattered more than the shape of the swing. The mathematics outlived the clocks: out of the cheeks grew his theory of evolutes, the curves from which a thread unwraps.
 :::
 
 ::: note {for=history}
@@ -30,7 +30,7 @@ The same method finds the path of light through glass and air, and the motion of
 
 ## Data
 
-The value $g = \qty{9.81}{m/s^2}$ holds within about \qty{0.3}{\%} anywhere on the Earth. A solid ball that rolls without slipping has $\tfrac75$ of the sliding kinetic energy at each speed, so all its times are longer by $\sqrt{7/5} = 1.18$; a hollow ball, or a ball on two rails, is slower still. The drink can is a usual can of \qty{330}{ml}, \qty{6.6}{cm} across. Soapy water has a surface tension of about \qty{0.025}{N/m} to \qty{0.03}{N/m}, against \qty{0.072}{N/m} for clean water at room temperature. A power line with a span of \qty{200}{m} and a sag of \qty{4.0}{m} is a common size; real lines sag more on hot days, when the wire is longer. Balls timed on tracks of several shapes, built with care, follow the computed order of times, with the cycloid first [@deshmukh2017].
+The value $g = \qty{9.81}{m/s^2}$ holds within about \qty{0.3}{\%} anywhere on the Earth. A solid ball that rolls without slipping has $\tfrac75$ of the sliding kinetic energy at each speed, so all its times are longer by $\sqrt{7/5} = 1.18$. A hollow ball, or a ball on two rails, is slower still. The drink can is a usual can of \qty{330}{ml}, \qty{6.6}{cm} across. Soapy water has a surface tension of about \qty{0.025}{N/m} to \qty{0.03}{N/m}, against \qty{0.072}{N/m} for clean water at room temperature. A power line with a span of \qty{200}{m} and a sag of \qty{4.0}{m} is a common size; real lines sag more on hot days, when the wire is longer. Balls timed on tracks of several shapes, built with care, follow the computed order of times [@deshmukh2017]. The cycloid comes first.
 
 ## Other books
 

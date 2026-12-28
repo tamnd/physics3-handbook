@@ -85,11 +85,11 @@ The start has dropped out. From any point of the cycloid the bead reaches the bo
 @fig:var-tautochrone shows the three beads. Measured along the track from the lowest point, each moves exactly as a mass on a spring, and the three arrive together.
 
 ::: figure fig:var-tautochrone {fig=f4-13-tautochrone width=1}
-The tautochrone. (a) The cycloid of @ex:var-cycloid with beads let go together from the start and from the depths \qty{0.52}{m} and \qty{0.78}{m}, drawn when they are let go (hollow dots) and \qty{0.30}{s} later (filled dots). (b) The distance $s$ of each bead from the lowest point, measured along the track, against the time. All three are cosines of one period, and they reach zero together at \qty{0.721}{s}.
+The tautochrone. (a) The cycloid of @ex:var-cycloid with beads let go together from the start and from the depths \qty{0.52}{m} and \qty{0.78}{m}, drawn when they are let go (hollow dots). The filled dots show them \qty{0.30}{s} later. (b) The distance $s$ of each bead from the lowest point, measured along the track, against the time. All three are cosines of one period, and they reach zero together at \qty{0.721}{s}.
 :::
 
 ::: check chk:var-brachistochrone
 1. Show that the cycloid @eq:var-cycloid satisfies @eq:var-brach-first. Use $y' = (\mathrm{d}y/\mathrm{d}\phi)/(\mathrm{d}x/\mathrm{d}\phi)$.
-2. A cycloid has $R = \qty{1.0}{m}$. How long does a bead take from the start to the lowest point, and how far along is that point?
+2. A cycloid has $R = \qty{1.0}{m}$. Find the time of a bead from the start to the lowest point, and how far along that point is.
 3. At the start the cycloid runs straight down, as steep as a track can be. Why does that not make it lose to the drop of @fig:var-predict, which is also straight down at first?
 :::

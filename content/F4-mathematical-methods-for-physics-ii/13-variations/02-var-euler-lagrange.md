@@ -90,6 +90,6 @@ with $\varepsilon$ in metres, since $\cos^2$ has the mean $\tfrac12$ over the tw
 
 ::: check chk:var-euler-lagrange
 1. Write the Euler-Lagrange equation for $F = y'^2 + y^2$, and find its solutions.
-2. Which shortcut does $F = y\sqrt{1 + y'^2}$ allow? Write the first integral.
-3. For the travel time @eq:var-time, find $\partial^2F/\partial y'^2$. Does Legendre's condition hold on every track?
+2. Name the shortcut that $F = y\sqrt{1 + y'^2}$ allows, and write the first integral.
+3. For the travel time @eq:var-time, find $\partial^2F/\partial y'^2$. Decide whether Legendre's condition holds on every track.
 :::

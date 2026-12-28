@@ -32,11 +32,11 @@ After this chapter you can:
 This chapter uses five tools of F3 and M1. Try the questions. If an answer is wrong, read the part that the question names.
 
 ::: check chk:var-ready
-1. Expand $\sqrt{1 + (m + u)^2}$ in powers of $u$ up to $u^2$. What are the three numbers for $m = 0.5$? (F3, Chapter 2, Taylor series)
+1. Expand $\sqrt{1 + (m + u)^2}$ in powers of $u$ up to $u^2$. Give the three numbers for $m = 0.5$. (F3, Chapter 2, Taylor series)
 2. Let $\eta(x) = \sin\pi x$, which is zero at $x = 0$ and $x = 1$. Show by parts that $\int_0^1 x^2\,\eta'\,\mathrm{d}x = -\int_0^1 2x\,\eta\,\mathrm{d}x$, and find the value. (F3, Chapter 3, Substitution and parts)
 3. Let $F(y, p) = y\sqrt{1 + p^2}$. Find $\partial F/\partial y$ and $\partial F/\partial p$ at $y = 2$ and $p = 0.75$. (F3, Chapter 5, Partial derivatives)
 4. Separate the variables in $\mathrm{d}y/\mathrm{d}x = \sqrt{y^2 - 1}$, and check that $y = \cosh x$ is a solution. (F3, Chapter 12, Separable equations)
-5. A bead slides without friction from rest down a track of any shape. How fast does it move when it is \qty{1.0}{m} lower? (M1, Chapter 6, @eq:energy-conservation)
+5. A bead slides without friction from rest down a track of any shape. Find its speed when it is \qty{1.0}{m} lower. (M1, Chapter 6, @eq:energy-conservation)
 :::
 
 ## Predict

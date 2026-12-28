@@ -5,13 +5,13 @@ title: Exercises
 ## The opening
 
 ::: exercise exr:var-predict-check {level=1 kind=computation}
-Go back to @fig:var-predict and to your prediction. A bead slides without friction from rest, \qty{1.0}{m} down and \qty{2.0}{m} along. (a) Find its time on the straight ramp and on the drop with a level run. (b) The arc of the circle has its centre at the height of the start, \qty{1.25}{m} along, and the radius \qty{1.25}{m}. Let $\theta$ be the angle turned from the start. Show that the time is $\sqrt{r/2g}\int_0^{\theta_\mathrm{e}}\mathrm{d}\theta/\sqrt{\sin\theta}$, find $\theta_\mathrm{e}$, and evaluate the integral with a program. (c) Put the three in order. Was your prediction right? Where does the cycloid of @ex:var-cycloid come in the order?
+Go back to @fig:var-predict and to your prediction. A bead slides without friction from rest, \qty{1.0}{m} down and \qty{2.0}{m} along. (a) Find its time on the straight ramp and on the drop with a level run. (b) The arc of the circle has its centre at the height of the start, \qty{1.25}{m} along, and the radius \qty{1.25}{m}. Let $\theta$ be the angle turned from the start. Show that the time is $\sqrt{r/2g}\int_0^{\theta_\mathrm{e}}\mathrm{d}\theta/\sqrt{\sin\theta}$, find $\theta_\mathrm{e}$, and evaluate the integral with a program. (c) Put the three in order. Check your prediction, and place the cycloid of @ex:var-cycloid in the order.
 :::
 
 ## Numbers from paths
 
 ::: exercise exr:var-chords {level=1 kind=derivation}
-Galileo let balls run down straight chords of a vertical circle, all from its top point (@fig:var-exr-chords). (a) A chord makes the angle $\alpha$ with the vertical. Show that its length is $D\cos\alpha$, where $D$ is the diameter, and that a bead slides down it from rest in $\sqrt{2D/g}$, whatever $\alpha$ is. (b) Find the time for $D = \qty{1.0}{m}$. (c) Use the result to explain why, among straight tracks from a point to a slanted line below it, the fastest is not the one that meets the line at a right angle.
+Galileo let balls run down straight chords of a vertical circle, all from its top point (@fig:var-exr-chords). (a) A chord makes the angle $\alpha$ with the vertical. Show that its length is $D\cos\alpha$, where $D$ is the diameter, and that a bead slides down it from rest in $\sqrt{2D/g}$, whatever $\alpha$ is. (b) Find the time for $D = \qty{1.0}{m}$. (c) Take straight tracks from a point to a slanted line below it. Use the result to explain why the fastest does not meet the line at a right angle.
 :::
 
 ::: figure fig:var-exr-chords {fig=f4-13-exr-chords width=0.6}
@@ -23,7 +23,7 @@ Chords of a vertical circle of diameter $D$, all from its top point, at the angl
 :::
 
 ::: exercise exr:var-trial-program {level=2 kind=computation}
-Write a program that finds the time @eq:var-time on the tracks $y_a$ of @eq:var-family. (a) The integrand grows like $1/\sqrt{x}$ near the start. Show that the substitution $x = u^2$ removes this, and write the integral in $u$. (b) Use the midpoint rule with $N$ steps in $u$. Check that $a = 0$ gives \qty{1.010}{s}, and that doubling $N$ changes the times of @fig:var-trials only in the fourth figure. (c) Find the best $a$ to two figures, and its time. How far is it from the cycloid's \qty{0.806}{s}?
+Write a program that finds the time @eq:var-time on the tracks $y_a$ of @eq:var-family. (a) The integrand grows like $1/\sqrt{x}$ near the start. Show that the substitution $x = u^2$ removes this, and write the integral in $u$. (b) Use the midpoint rule with $N$ steps in $u$. Check that $a = 0$ gives \qty{1.010}{s}, and that doubling $N$ changes the times of @fig:var-trials only in the fourth figure. (c) Find the best $a$ to two figures, and its time. Compare it with the cycloid's \qty{0.806}{s}.
 :::
 
 ## The Euler-Lagrange equation
@@ -33,11 +33,11 @@ Let $J[y] = \int_0^1 (y'^2 + y^2)\,\mathrm{d}x$ with $y(0) = 0$ and $y(1) = 1$. 
 :::
 
 ::: exercise exr:var-can-helix {level=2 kind=computation}
-An ant walks on a can of radius \qty{3.3}{cm} and height \qty{11.5}{cm}, from a point on the bottom rim to the point on the top rim on the opposite side (@fig:var-exr-can). (a) Describe a path on the side of the can by its height $z(\theta)$ against the angle round the can. Write its length as a functional, and show that the stationary path has $z' = $ constant, a helix. (b) Find its length. (c) Compare it with the path straight up and then across the lid, and with the path half round the bottom rim and then straight up. (d) Explain the helix by cutting the side of the can along a line and laying it flat.
+An ant walks on a can of radius \qty{3.3}{cm} and height \qty{11.5}{cm}, from a point on the bottom rim to the opposite point on the top rim (@fig:var-exr-can). (a) Describe a path on the side of the can by its height $z(\theta)$ against the angle round the can. Write its length as a functional, and show that the stationary path has $z' = $ constant, a helix. (b) Find its length. (c) Compare it with the path straight up and then across the lid, and with the path half round the bottom rim and then straight up. (d) Explain the helix by cutting the side of the can along a line and laying it flat.
 :::
 
 ::: figure fig:var-exr-can {fig=f4-13-exr-can width=0.8}
-(a) A can of radius \qty{3.3}{cm} and height \qty{11.5}{cm}, with three paths of an ant from A on the bottom rim to B on the top rim, opposite: the helix, up the side and across the lid, and half round the rim and up. (b) The side of the can cut open and laid flat, where the helix is a straight line.
+(a) A can of radius \qty{3.3}{cm} and height \qty{11.5}{cm}, and three paths of an ant from A on the bottom rim to B on the top rim, opposite. They are the helix, up the side and across the lid, and half round the rim and up. (b) The side of the can cut open and laid flat, where the helix is a straight line.
 :::
 
 ::: exercise exr:var-polar-line {level=2 kind=derivation}
@@ -45,7 +45,7 @@ In polar coordinates the length of a curve $r(\theta)$ is $\int\sqrt{r^2 + r'^2}
 :::
 
 ::: exercise exr:var-second-n2 {level=2 kind=computation}
-Bend the ramp of @ex:var-bend into $y = x/2 + \varepsilon\sin(\pi x)$, with two humps instead of one. (a) Use @eq:var-second-variation to find how much longer the track becomes. (b) Compare with the one-hump bend of the same $\varepsilon$, and explain the factor. (c) Which bends of a given size lengthen the track least, and why?
+Bend the ramp of @ex:var-bend into $y = x/2 + \varepsilon\sin(\pi x)$, with two humps instead of one. (a) Use @eq:var-second-variation to find how much longer the track becomes. (b) Compare with the one-hump bend of the same $\varepsilon$, and explain the factor. (c) Say which bends of a given size lengthen the track least, and why.
 :::
 
 ::: exercise exr:var-soap-film {level=3 kind=computation}
@@ -59,15 +59,15 @@ Two rings of radius \qty{5.0}{cm}, \qty{6.0}{cm} apart, and the two catenoids th
 ## The fastest slide
 
 ::: exercise exr:var-cycloid-11 {level=2 kind=computation}
-The end is \qty{1.0}{m} along and \qty{1.0}{m} down. (a) Find $\phi$ and $R$ of the cycloid through it with @eq:var-cycloid-end. (b) Find the time on it and on the straight chord. (c) Does the cycloid dip below the end? Find the angle at which the track meets the end.
+The end is \qty{1.0}{m} along and \qty{1.0}{m} down. (a) Find $\phi$ and $R$ of the cycloid through it with @eq:var-cycloid-end. (b) Find the time on it and on the straight chord. (c) Decide whether the cycloid dips below the end. Find the angle at which the track meets the end.
 :::
 
 ::: exercise exr:var-climb {level=1 kind=computation}
-On the cycloid of @ex:var-cycloid, (a) find the time from the lowest point to the end, and (b) the speed at the lowest point and at the end. (c) A bead is let go from rest at the depth \qty{0.90}{m} on the same cycloid. When does it reach the lowest point?
+On the cycloid of @ex:var-cycloid, (a) find the time from the lowest point to the end, and (b) the speed at the lowest point and at the end. (c) A bead is let go from rest at the depth \qty{0.90}{m} on the same cycloid. Find when it reaches the lowest point.
 :::
 
 ::: exercise exr:var-huygens-clock {level=2 kind=computation}
-In Huygens's clock (@fig:var-exr-clock) the bob swings on a cycloid of radius $R$, and the time from either end of a swing to the bottom is $\pi\sqrt{R/g}$. (a) Show that the period is $4\pi\sqrt{R/g}$, the period of a simple pendulum of length $4R$. (b) Find $R$ and $4R$ for a period of \qty{2.0}{s}. (c) A simple pendulum of the same length with a swing of $20^\circ$ has a period longer by a factor of about $1 + \theta_0^2/16$. How many seconds a day would a clock with such a pendulum lose against the cycloid clock?
+In Huygens's clock (@fig:var-exr-clock) the bob swings on a cycloid of radius $R$, and the time from either end of a swing to the bottom is $\pi\sqrt{R/g}$. (a) Show that the period is $4\pi\sqrt{R/g}$, the period of a simple pendulum of length $4R$. (b) Find $R$ and $4R$ for a period of \qty{2.0}{s}. (c) A simple pendulum of the same length with a swing of $20^\circ$ has a period longer by a factor of about $1 + \theta_0^2/16$. Find how many seconds a day a clock with such a pendulum would lose against the cycloid clock.
 :::
 
 ::: figure fig:var-exr-clock {fig=f4-13-exr-clock width=0.6}
@@ -81,13 +81,13 @@ A farmer has \qty{20}{m} of fence for a rectangular pen. (a) Use a multiplier to
 :::
 
 ::: exercise exr:var-power-line {level=2 kind=computation}
-A power line hangs between two towers \qty{200}{m} apart and sags \qty{4.0}{m} at the middle. (a) Find $a$ of its catenary. (b) Find its length. (c) A parabola of the same length sags how much? (d) Engineers use the parabola for lines like this. Why does it serve them so well here, and not for the chain of @ex:var-chain?
+A power line hangs between two towers \qty{200}{m} apart and sags \qty{4.0}{m} at the middle. (a) Find $a$ of its catenary. (b) Find its length. (c) Find the sag of a parabola of the same length. (d) Engineers use the parabola for lines like this. Why does it serve them so well here, and not for the chain of @ex:var-chain?
 :::
 
 ::: exercise exr:var-short-chain {level=2 kind=computation}
-A chain \qty{1.2}{m} long hangs from two nails \qty{1.0}{m} apart at the same height. (a) Find $a$ and the sag. (b) Find the sag of a parabola of the same length. (c) Is the difference larger or smaller than for the chain of @ex:var-chain, relative to the sag? Why?
+A chain \qty{1.2}{m} long hangs from two nails \qty{1.0}{m} apart at the same height. (a) Find $a$ and the sag. (b) Find the sag of a parabola of the same length. (c) Compare the difference, relative to the sag, with that for the chain of @ex:var-chain, and explain it.
 :::
 
 ::: exercise exr:var-loop-tension {level=2 kind=computation}
-In the thread loop of @fig:var-loop, the tension is $2\gamma r$. (a) Check this by a force balance on half the loop. (b) A thin thread breaks under \qty{5.0}{mN}. How long must a loop of it be for a soap film of $\gamma = \qty{0.025}{N/m}$ to break it? (c) Why does the loop take its circle at once when the film inside breaks, whatever its shape before?
+In the thread loop of @fig:var-loop, the tension is $2\gamma r$. (a) Check this by a force balance on half the loop. (b) A thin thread breaks under \qty{5.0}{mN}. Find how long a loop of it must be for a soap film of $\gamma = \qty{0.025}{N/m}$ to break it. (c) Why does the loop take its circle at once when the film inside breaks, whatever its shape before?
 :::
