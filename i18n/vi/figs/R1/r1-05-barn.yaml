@@ -1,0 +1,7 @@
+# The labels of figs/R1/r1-05-barn.py in Vietnamese.
+'pole': 'sào'
+'front': 'cửa trước'
+'back': 'cửa sau'
+'(a)~frame of the barn': '(a)~hệ quy chiếu của nhà kho'
+'(b)~frame of the pole': '(b)~hệ quy chiếu của cây sào'
+'Two spacetime diagrams side by side, in metres. In the first, the frame of the barn, the front door and the back door are upright lines at x equal to 0 and 6. A shaded strip 6 metres wide, labelled pole, leans to the right through them. Dots F and B on the two doors at c t equal to 0 mark the shutting of the doors, with the strip between them. In the second, the frame of the pole, the pole is an upright shaded strip from x prime equal to 0 to 10, and the two doors are lines that lean to the left, 3.6 metres apart. The dot B on the back door lies at the front end of the strip at c t prime equal to minus 8, and the dot F on the front door at the rear end at c t prime equal to 0.': 'Hai giản đồ không thời gian cạnh nhau, tính bằng mét. Ở giản đồ thứ nhất, hệ quy chiếu của nhà kho, cửa trước và cửa sau là hai đường thẳng đứng tại x bằng 0 và 6. Một dải tô đậm rộng 6 mét, ghi sào, nghiêng sang phải đi qua hai cửa. Hai chấm F và B trên hai cửa tại c t bằng 0 đánh dấu lúc đóng cửa, với dải nằm giữa chúng. Ở giản đồ thứ hai, hệ quy chiếu của cây sào, cây sào là một dải tô đậm thẳng đứng từ x phẩy bằng 0 tới 10, còn hai cửa là hai đường nghiêng sang trái, cách nhau 3,6 mét. Chấm B trên cửa sau nằm ở đầu trước của dải tại c t phẩy bằng âm 8, và chấm F trên cửa trước nằm ở đầu sau của dải tại c t phẩy bằng 0.'

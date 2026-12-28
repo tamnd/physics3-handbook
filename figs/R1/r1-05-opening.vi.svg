@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.34pt" height="238.61pt" viewBox="0 0 276.34 238.61">
 <!-- figure r1-05-opening from figs/R1/r1-05-opening.py, function opening; fig:std-opening -->
-<metadata id="m3-figure">{"name": "r1-05-opening", "source": "figs/R1/r1-05-opening.py", "function": "opening", "labels": ["fig:std-opening"], "sha256": "2ea061aec3ae5ab94b336a66a52baeee1a5d8cc835aa6123d7bfa37faae6aa24", "sidecar": "da0a5888c22330d84d1f84fdc1aab9e05aa0820b6e10309589e2b740ec334576", "alt": "A spacetime diagram of the frame of the Earth, with x across from 0 to 6 light years and c t up from 0 to 8 years. The world line of the Earth runs up the time axis, and the world line of the star runs straight up at x equal to 5. The world line of the ship leaves the origin O and leans to the right, reaching the star at c t equal to 6.25. A dot E on the world line of the star at c t equal to 3 marks the explosion. A grey dashed ray of light runs from E up and to the left and reaches the Earth at c t equal to 8. A dashed line through O rises to the right with the slope 0.8. It passes above E and is labelled now for the ship."}</metadata>
+<metadata id="m3-figure">{"name": "r1-05-opening", "source": "figs/R1/r1-05-opening.py", "function": "opening", "labels": ["fig:std-opening"], "sha256": "a44f34869781d7790950fff71d30a8f5c48cf5dc6212fde3b240793feac7ac8d", "sidecar": "da0a5888c22330d84d1f84fdc1aab9e05aa0820b6e10309589e2b740ec334576", "alt": "A spacetime diagram of the frame of the Earth, with x across from 0 to 6 light years and c t up from 0 to 8 years. The world line of the Earth runs up the time axis, and the world line of the star runs straight up at x equal to 5. The world line of the ship leaves the origin O and leans to the right, reaching the star at c t equal to 6.25. A dot E on the world line of the star at c t equal to 3 marks the explosion. A grey dashed ray of light runs from E up and to the left and reaches the Earth at c t equal to 8. A dashed line through O rises to the right with the slope 0.8. It passes above E and is labelled now for the ship."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,7 +131,7 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 210.84 -214.92 L 210.84 -12.1 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 92.92 -214.92 L 210.84 -67.52 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 210.84 -144.17 L 92.92 -26.25 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
-<path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 78.78 -226.26 L 243.87 -94.17 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
+<path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 92.92 -214.92 L 243.87 -94.17 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 116.51 -216.43 L 116.51 -213.42 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 140.09 -216.43 L 140.09 -213.42 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 163.67 -216.43 L 163.67 -213.42 " transform="matrix(0.998, 0, 0, -0.998, -52.506, -0.014)"/>
@@ -207,17 +207,17 @@
 <use xlink:href="#glyph-0-4" x="163.512" y="146.708"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="45.871" y="62.271"/>
+<use xlink:href="#glyph-2-0" x="45.871" y="85.8"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="51.041" y="62.271"/>
-<use xlink:href="#glyph-2-2" x="54.369" y="62.271"/>
-<use xlink:href="#glyph-2-3" x="58.457" y="62.271"/>
+<use xlink:href="#glyph-2-1" x="51.041" y="85.8"/>
+<use xlink:href="#glyph-2-2" x="54.369" y="85.8"/>
+<use xlink:href="#glyph-2-3" x="58.457" y="85.8"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="63.108" y="62.271"/>
-<use xlink:href="#glyph-2-5" x="69.378" y="62.271"/>
-<use xlink:href="#glyph-2-6" x="73.466" y="62.271"/>
+<use xlink:href="#glyph-2-4" x="63.108" y="85.8"/>
+<use xlink:href="#glyph-2-5" x="69.378" y="85.8"/>
+<use xlink:href="#glyph-2-6" x="73.466" y="85.8"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-7" x="163.512" y="39.838"/>

@@ -1,0 +1,73 @@
+# R1, chapter 5, fig:std-barn. The pole and the barn of ex:std-barn on the diagram of the barn, in metres. The pole is
+# 10 m long at rest and 10/gamma m long in S; the barn is 6 m long at rest and 6/gamma m long in S'. The doors shut at
+# F = (0, 0) and B = (6, 0), and by eq:lrt-boost ct'_B = -6 beta gamma, so in S' the back door shuts first by
+# 6 beta gamma metres of light time. The pole fits in S above 0.8c, where gamma = 5/3. The start value is the example,
+# 0.8c: the pole is 6 m long in S, the barn 3.6 m long in S', and B comes 8 m, or 26.7 ns, before F.
+inputs:
+  - key: beta
+    label:
+      en: "Speed of the pole, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của cây sào, <var>v</var>/<var>c</var>"
+    min: 0
+    max: 0.95
+    step: 0.05
+    start: 0.8
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: Lc
+    label:
+      en: "Length of the pole in the frame of the barn"
+      vi: "Chiều dài của cây sào trong hệ quy chiếu của nhà kho"
+    unit: "m"
+    digits: 2
+  - key: Lb
+    label:
+      en: "Length of the barn in the frame of the pole"
+      vi: "Chiều dài của nhà kho trong hệ quy chiếu của cây sào"
+    unit: "m"
+    digits: 2
+  - key: dct
+    label:
+      en: "Time from <var>B</var> to <var>F</var> in the frame of the pole, <var>c</var>Δ<var>t</var>′"
+      vi: "Khoảng thời gian từ <var>B</var> tới <var>F</var> trong hệ quy chiếu của cây sào, <var>c</var>Δ<var>t</var>′"
+    unit: "m"
+    digits: 2
+  - key: dns
+    label:
+      en: "The same time, Δ<var>t</var>′"
+      vi: "Cũng khoảng thời gian đó, Δ<var>t</var>′"
+    unit: "ns"
+    digits: 1
+say:
+  rest:
+    en: "At rest the pole is 10 m long and the barn 6 m, so the pole does not fit. Both frames are one, and F and B happen at once."
+    vi: "Khi đứng yên, cây sào dài 10 m còn nhà kho dài 6 m, nên cây sào không vừa. Hai hệ quy chiếu là một, và F với B xảy ra cùng lúc."
+  nofit:
+    en: "In the frame of the barn the pole is {Lc} m long, longer than the barn. When its rear end passes the front door, its front end is already beyond the back door, so the doors cannot both shut on it."
+    vi: "Trong hệ quy chiếu của nhà kho, cây sào dài {Lc} m, dài hơn nhà kho. Khi đầu sau của nó đi qua cửa trước thì đầu trước đã ra khỏi cửa sau, nên không thể đóng cả hai cửa khi sào ở trong."
+  exact:
+    en: "In the frame of the barn the pole is exactly 6 m long and fills the barn when both doors shut. In the frame of the pole the barn is {Lb} m long, and the back door shuts first, by {dct} m of light time, or {dns} ns."
+    vi: "Trong hệ quy chiếu của nhà kho, cây sào dài đúng 6 m và lấp đầy nhà kho khi cả hai cửa đóng. Trong hệ quy chiếu của cây sào, nhà kho dài {Lb} m, và cửa sau đóng trước, sớm hơn {dct} m thời gian ánh sáng, tức {dns} ns."
+  fits:
+    en: "In the frame of the barn the pole is {Lc} m long and is inside when both doors shut. In the frame of the pole the barn is {Lb} m long, and the back door shuts first, by {dct} m of light time, or {dns} ns."
+    vi: "Trong hệ quy chiếu của nhà kho, cây sào dài {Lc} m và nằm trọn bên trong khi cả hai cửa đóng. Trong hệ quy chiếu của cây sào, nhà kho dài {Lb} m, và cửa sau đóng trước, sớm hơn {dct} m thời gian ánh sáng, tức {dns} ns."
+checks:
+  # the example: the pole exactly 6 m in S, the barn 3.6 m in S', B first by 8 m or 26.7 ns
+  - in: {}
+    out: {gamma: 1.666666666666667, Lc: 5.999999999999999, Lb: 3.599999999999999, dct: 8.000000000000002, dns: 26.68512761585217, say: exact}
+  # at rest: one frame, F and B at once
+  - in: {beta: 0}
+    out: {gamma: 1, Lc: 10, Lb: 6, dct: 0, dns: 0, say: rest}
+  # too slow to fit: 8 m in S
+  - in: {beta: 0.6}
+    out: {gamma: 1.25, Lc: 8, Lb: 4.8, dct: 4.5, dns: 15.010384283916842, say: nofit}
+  # fits, and the end of the slider
+  - in: {beta: 0.9}
+    out: {gamma: 2.294157338705618, Lc: 4.358898943540673, Lb: 2.6153393661244038, dct: 12.388449629010339, dns: 41.32341991408716, say: fits}
+  - in: {beta: 0.95}
+    out: {gamma: 3.202563076101742, Lc: 3.1224989991992, Lb: 1.87349939951952, dct: 18.254609533779927, dns: 60.89082312330862, say: fits}
