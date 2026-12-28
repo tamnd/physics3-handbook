@@ -91,3 +91,53 @@ A chain \qty{1.2}{m} long hangs from two nails \qty{1.0}{m} apart at the same he
 ::: exercise exr:var-loop-tension {level=2 kind=computation}
 In the thread loop of @fig:var-loop, the tension is $2\gamma r$. (a) Check this by a force balance on half the loop. (b) A thin thread breaks under \qty{5.0}{mN}. Find how long a loop of it must be for a soap film of $\gamma = \qty{0.025}{N/m}$ to break it. (c) Why does the loop take its circle at once when the film inside breaks, whatever its shape before?
 :::
+
+## Light takes the quickest path
+
+::: exercise exr:var-pool-torch {level=1 kind=computation}
+A torch lies on the bottom of a pool \qty{1.5}{m} deep, with $n = 1.333$ for the water. (a) It shines up at $30^\circ$ from the upright line. Where does the beam meet the surface, and at what angle does it leave into the air? (b) Repeat for $45^\circ$. (c) Beyond what angle does no light leave? (d) Find the radius of the circle on the surface, above the torch, through which all the light that leaves must pass.
+:::
+
+::: exercise exr:var-round-mirror {level=2 kind=derivation}
+A round mirror of radius $R = \qty{1.0}{m}$ has two points $A$ and $B$ on a diameter, each $d = \qty{0.50}{m}$ from the centre, on opposite sides (@fig:var-exr-mirror). Light goes from $A$ to a point $P$ of the mirror and on to $B$. Let $\varphi$ be the angle of $P$ from the line $AB$, seen from the centre. (a) Show that the length of the path is $\sqrt{R^2 + d^2 - 2Rd\cos\varphi} + \sqrt{R^2 + d^2 + 2Rd\cos\varphi}$. (b) Find where it is stationary, and its values there. (c) Show that the path through $P$ at $\varphi = 90^\circ$ obeys the law of reflection, and that its length is a maximum among its neighbours. (d) Explain in words why Fermat's principle must say stationary and not least.
+:::
+
+::: figure fig:var-exr-mirror {fig=f4-13-exr-mirror width=0.6}
+A round mirror of radius \qty{1.0}{m} with $A$ and $B$ on a diameter, \qty{0.50}{m} from the centre on either side. The path through the top point $P$ (accent), at $\varphi = 90^\circ$, is \qty{2.236}{m} long and obeys the law of reflection. A neighbouring path through a point at $\varphi = 60^\circ$ (ink) is shorter, \qty{2.189}{m}. The dashed ellipse with foci $A$ and $B$ through $P$ lies outside the mirror on either side of $P$.
+:::
+
+::: exercise exr:var-bernoulli-layers {level=2 kind=computation}
+(a) Put $n$ in proportion to $1/\sqrt{y}$ in @eq:var-ray-layers, and show that it gives @eq:var-brach-first. (b) Follow Johann Bernoulli. Cut the depth from the start of the race to the lowest point of its cycloid, $2R = \qty{1.034}{m}$, into $N$ layers, and give each layer the speed $\sqrt{2gy}$ at its middle. Write a program that follows a ray from layer to layer with $\sin\theta/v$ the same in all, and finds the value of $\sin\theta/v$ for which the ray ends at $x = \pi R$. (c) Find the time for $N = 8$, $64$ and $512$, and compare it with $\pi\sqrt{R/g} = \qty{0.721}{s}$. (d) Why is the time of the layers too short?
+:::
+
+::: exercise exr:var-crouch {level=1 kind=computation}
+In the mirage of @fig:var-mirage, (a) show that the angle of the ray that grazes the road, $\sqrt{2\Delta n}$, does not depend on the thickness of the hot layer. (b) A child whose eyes are \qty{0.50}{m} up looks along the same road. Where does the wet patch begin for the child? (c) Why does the patch come nearer when you crouch?
+:::
+
+::: exercise exr:var-horizon {level=3 kind=computation}
+The air bends nearly level rays all over the Earth, not only over a hot road. At the ground take $p = \qty{101.3}{kPa}$ and $T = \qty{288}{K}$. The temperature falls by \qty{6.5}{K} for each kilometre up. The pressure falls as $\mathrm{d}p/\mathrm{d}y = -pg/(R_\text{s}T)$, with $R_\text{s} = \qty{287}{J/(kg K)}$, and $n - 1 = 2.93\times 10^{-4}\times(p/\qty{101.3}{kPa})(\qty{273}{K}/T)$. (a) Find $\mathrm{d}n/\mathrm{d}y$ at the ground. (b) Show from @eq:var-ray-layers that a level ray bends with the radius $n/|\mathrm{d}n/\mathrm{d}y|$, and find it. Compare it with the radius of the Earth, \qty{6371}{km}. (c) A ray that bends with the Earth lets you see a little beyond the geometric horizon. Find the distance to the horizon from an eye \qty{1.7}{m} up, without the bending and with it, by treating the bending as a larger Earth.
+:::
+
+## A look at Hamilton's principle
+
+::: exercise exr:var-small-swings {level=2 kind=computation}
+For small swings take $1 - \cos\theta \approx \theta^2/2$ in @eq:var-action. (a) Find the Euler-Lagrange equation and its solution with $\theta = 0$ at $t = 0$ and $\theta = 0.50$ at $t = \qty{0.40}{s}$, for $\ell = \qty{1.00}{m}$. Compare its speed at $t = 0$ with the \qty{1.64}{rad/s} of the full pendulum. (b) Find the action of the steady turning $\theta = 0.50\,t/t_1$ in closed form, and compare it with the \qty{30.21}{mJ.s} of @sec:var-action. (c) Integrate $\dot\theta^2$ by parts on the true motion to show that its action is $\tfrac12 m\ell^2\theta_1\dot\theta(t_1)$, and evaluate it.
+:::
+
+::: exercise exr:var-angular-momentum {level=1 kind=derivation}
+A body moves in a plane under a force toward a fixed centre, with the Lagrangian $L = \tfrac12 m(\dot r^2 + r^2\dot\varphi^2) - U(r)$ in polar coordinates. (a) Which first integral of @sec:var-euler-lagrange applies to $\varphi$, and what does it give? (b) Which applies to the time, and what does it give? (c) A comet is \qty{1.0}{au} from the Sun at its nearest, moving at \qty{40}{km/s} at right angles to the line to the Sun. How fast does it move at right angles to that line when it is \qty{4.0}{au} away?
+:::
+
+## Lab: the marble race
+
+::: exercise exr:var-groove {level=2 kind=derivation}
+In a channel narrower than itself, a marble touches the two walls and rolls about the line through the two points of contact (@fig:var-exr-groove). (a) The line is the distance $r_\text{c}$ below the centre of a marble of radius $r$. Show that the kinetic energy is $\tfrac12 mv^2\bigl(1 + \tfrac25 r^2/r_\text{c}^2\bigr)$. (b) Find $r_\text{c}$ for a channel with flat walls at $90^\circ$ to each other. (c) Find the times on the two tracks of the lab in such a channel, and their ratio.
+:::
+
+::: figure fig:var-exr-groove {fig=f4-13-exr-groove width=0.79}
+A marble of radius $r$ in two channels, cut across. (a) In a round channel wider than itself it touches at the bottom and rolls on its full radius. (b) In a channel with flat walls at $90^\circ$ it touches both walls and rolls about the line through the two contacts, $r_\text{c} = r/\sqrt 2$ below its centre (accent).
+:::
+
+::: exercise exr:var-marble-drag {level=2 kind=estimation}
+Check that air does not slow the marble of the lab. (a) A glass marble \qty{16}{mm} across has the density \qty{2500}{kg/m^3}. Find its mass and its weight. (b) Find its fastest speed on the cycloid, rolling, at the depth $2R = \qty{41.4}{cm}$. (c) The drag on a ball is $\tfrac12\rho C_\text{d}Av^2$, with $\rho = \qty{1.2}{kg/m^3}$ and $C_\text{d} \approx 0.47$. Compare the largest drag with the weight. (d) Estimate the share of the energy that drag takes on the ramp, and say whether it can explain a time \qty{3}{\%} too long.
+:::

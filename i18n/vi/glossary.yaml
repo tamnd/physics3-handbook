@@ -6119,6 +6119,37 @@ entries:
     home: F4
     source: university textbooks
     note: an upper bound on the lowest frequency from a guessed shape
+  # F4, chapter 13
+  - en: calculus of variations
+    vi: phép tính biến phân
+    home: F4
+    source: university textbooks
+    note: the search for the paths or functions that make a functional stationary
+  - en: functional
+    vi: phiếm hàm
+    home: F4
+    source: university textbooks
+    note: a rule that turns a whole path or function into one number, as a travel time or a length
+  - en: stationary path
+    vi: đường đi dừng
+    home: F4
+    source: university textbooks
+    note: a path whose functional does not change to first order when the path is changed a little
+  - en: Euler-Lagrange equation
+    vi: phương trình Euler-Lagrange
+    home: F4
+    source: university textbooks
+    note: the differential equation that a stationary path obeys
+  - en: first integral
+    vi: tích phân đầu
+    home: F4
+    source: university textbooks
+    note: a combination of the path and its slope that stays constant along every solution
+  - en: brachistochrone
+    vi: đường đoản thời
+    home: F4
+    source: university textbooks
+    note: the curve of fastest descent between two points, a cycloid
   # M3, chapter 1
   - en: number of degrees of freedom
     vi: số bậc tự do
@@ -7092,5 +7123,58 @@ entries:
     note: HD2 is độ méo hoạ âm bậc hai
   - en: Miller effect
     vi: hiệu ứng Miller
+    home: E2
+    source: university textbooks
+  - en: operational amplifier
+    vi: bộ khuếch đại thuật toán
+    home: E2
+    source: university textbooks
+    note: op-amp; vi mạch khuếch đại vi sai có hệ số khuếch đại rất lớn
+  - en: golden rules of op-amps
+    vi: hai quy tắc vàng của bộ khuếch đại thuật toán
+    home: E2
+    source: university textbooks
+  - en: virtual ground
+    vi: đất ảo
+    home: E2
+    source: university textbooks
+  - en: inverting amplifier
+    vi: bộ khuếch đại đảo
+    home: E2
+    source: university textbooks
+  - en: non-inverting amplifier
+    vi: bộ khuếch đại không đảo
+    home: E2
+    source: university textbooks
+  - en: voltage follower
+    vi: bộ lặp điện áp
+    home: E2
+    source: university textbooks
+    note: gain 1; also called a buffer
+  - en: transimpedance amplifier
+    vi: bộ khuếch đại xuyên trở
+    home: E2
+    source: university textbooks
+    note: current to voltage
+  - en: open-loop gain
+    vi: hệ số khuếch đại vòng hở
+    home: E2
+    source: university textbooks
+  - en: feedback fraction
+    vi: hệ số hồi tiếp
+    home: E2
+    source: university textbooks
+    note: beta_f
+  - en: input offset voltage
+    vi: điện áp lệch đầu vào
+    home: E2
+    source: university textbooks
+    note: V_OS
+  - en: summing amplifier
+    vi: bộ khuếch đại cộng
+    home: E2
+    source: university textbooks
+  - en: difference amplifier
+    vi: bộ khuếch đại hiệu
     home: E2
     source: university textbooks

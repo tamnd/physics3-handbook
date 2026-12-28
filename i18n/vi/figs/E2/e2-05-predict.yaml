@@ -1,0 +1,5 @@
+# The labels of figs/E2/e2-05-predict.py in Vietnamese.
+'A circuit. An op-amp marked MCP6002 has its top pin at plus 5.0 volts and its bottom pin at the ground. A battery of 0.20 volts on the left feeds its plus input. Its output, on the right, goes down through a voltmeter to the ground; the meter reads 2.20 volts. From the output a resistor of 100 kilohms runs back to the left along the bottom, to a point that joins the minus input; from there a resistor of 10 kilohms goes down to the ground. Beside the meter: A zero divided by 16, and a question mark.': 'Một mạch điện. Một bộ khuếch đại thuật toán ghi MCP6002 có chân trên nối với cộng 5,0 vôn và chân dưới nối đất. Một pin 0,20 vôn ở bên trái cấp cho đầu vào không đảo của nó. Đầu ra, ở bên phải, đi xuống qua một vôn kế tới đất; vôn kế có số đọc 2,20 vôn. Từ đầu ra, một điện trở 100 kilôôm chạy ngược sang trái dọc phía dưới, tới một điểm nối với đầu vào đảo; từ đó một điện trở 10 kilôôm đi xuống đất. Cạnh vôn kế ghi A không chia 16 và một dấu hỏi.'
+'$+5.0\ \mathrm{V}$': '$+5{,}0\ \mathrm{V}$'
+'$0.20\ \mathrm{V}$': '$0{,}20\ \mathrm{V}$'
+'$2.20\ \mathrm{V}$': '$2{,}20\ \mathrm{V}$'

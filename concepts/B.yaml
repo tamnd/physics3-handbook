@@ -373,6 +373,18 @@
     vi: nhiệt độ phát xạ
   home: B2/02-the-earths-energy-balance/03-ebl-balance
   prerequisites: [planetary-energy-balance, stefan-boltzmann-law, temperature]
+- id: climate-heat-capacity
+  term:
+    en: climate heat capacity
+    vi: nhiệt dung của khí hậu
+  home: B2/02-the-earths-energy-balance/05-ebl-imbalance
+  prerequisites: [heat-capacity, specific-heat-capacity, planetary-energy-balance]
+- id: earth-energy-imbalance
+  term:
+    en: Earth's energy imbalance
+    vi: mất cân bằng năng lượng của Trái Đất
+  home: B2/02-the-earths-energy-balance/05-ebl-imbalance
+  prerequisites: [planetary-energy-balance, climate-heat-capacity]
 - id: greenhouse-effect
   term:
     en: greenhouse effect

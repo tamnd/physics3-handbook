@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/08-energy-and-momentum/exercises.md
-source_hash: "4dc9abe8"
+source_hash: "1d86454e"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,32 @@ Một proton \qty{6.8}{TeV} chạy quanh vòng của Máy va chạm Hadron Lớn
 
 ::: exercise exr:emc-sn1987a {level=3 kind=estimation}
 Siêu tân tinh SN 1987A, cách 168 000 năm ánh sáng, đã phát ra một loạt neutrino. Hai máy dò Kamiokande II và IMB đã bắt được 19 hạt trong số đó trong vòng 13 giây, với năng lượng từ 7,5 đến 40 MeV [@hirata1987; @bionta1987]. (a) Một neutrino khối lượng $m$ và năng lượng $E \gg mc^2$ đến muộn hơn ánh sáng một khoảng thời gian $t\,(1 - \beta_u)$, trong đó $t$ là thời gian ánh sáng đi hết quãng đường. Tìm độ trễ với $mc^2 = \qty{1}{eV}$ và $E = \qty{10}{MeV}$. (b) Nếu các neutrino xuất phát cùng một lúc, thì khối lượng bằng bao nhiêu sẽ làm thời điểm đến của các neutrino 10 và 20 MeV trải ra trong 13 giây? (c) Điều này cho biết gì về khối lượng của neutrino?
+:::
+
+## Các electron của Bertozzi
+
+::: exercise exr:emc-proton-race {level=1 kind=computation}
+Một proton có năng lượng nghỉ \qty{938.272}{MeV} nhận động năng \qty{15}{MeV} và bay trên đường bay \qty{8.4}{m} của Bertozzi. Tìm tốc độ của nó theo @eq:emc-beta-k và thời gian bay. So sánh chúng với electron có cùng năng lượng, và với tốc độ của proton theo Newton.
+:::
+
+::: exercise exr:emc-weigh-electron {level=2 kind=computation}
+Có thể đọc các lần đo của @sec:emc-bertozzi theo chiều ngược lại để cân electron. (a) Từ lần đo ở \qty{0.5}{MeV}, với $t = \qty{3.23e-8}{s}$, tìm $u/c$, rồi $\gamma_u$, rồi $mc^2 = K/(\gamma_u - 1)$. (b) Làm lại với lần đo ở \qty{4.5}{MeV}, với $t = \qty{2.84e-8}{s}$, và thêm hai lần với $t$ ngắn hơn và dài hơn $\qty{0.01e-8}{s}$. (c) Vì sao các lần đo nhanh cân electron kém như vậy?
+:::
+
+::: exercise exr:emc-field-track {level=2 kind=computation}
+Một electron xuất phát từ trạng thái nghỉ trong điện trường \qty{1}{MV/m} của @ex:emc-push. (a) Nó phải đi bao xa để đạt động năng \qty{15}{MeV} của lần đo nhanh nhất của Bertozzi? (b) Việc đó mất bao lâu? Dùng @eq:emc-constant-force. (c) Tìm tốc độ trung bình của nó trên quãng đường đó.
+:::
+
+## Khối lượng hạt nhân
+
+::: exercise exr:emc-dd {level=1 kind=computation}
+Hai hạt nhân đơteri có thể tổng hợp theo hai cách: $^2\mathrm{H} + {}^2\mathrm{H} \to {}^3\mathrm{He} + \mathrm{n}$ và $^2\mathrm{H} + {}^2\mathrm{H} \to {}^3\mathrm{H} + {}^1\mathrm{H}$. Các khối lượng nguyên tử là \qty{2.014101778}{u} của hiđrô 2, \qty{3.016029322}{u} của heli 3, \qty{3.016049281}{u} của hiđrô 3 và \qty{1.007825032}{u} của hiđrô 1, còn neutron có \qty{1.008664916}{u} [@wang2021]. Tìm $Q$ của mỗi cách. Heli 3 và neutron chia nhau năng lượng của cách thứ nhất như thế nào?
+:::
+
+::: exercise exr:emc-deuteron-split {level=3 kind=derivation}
+Một tia gamma có thể tách một hạt nhân đơteri đứng yên thành một proton và một neutron: $\gamma + {}^2\mathrm{H} \to \mathrm{p} + \mathrm{n}$. Dùng các khối lượng của @exr:emc-dd. (a) Tìm năng lượng liên kết $B$ của đơteron theo @eq:emc-binding. (b) Chứng minh rằng tia gamma cần năng lượng ít nhất $E_\gamma = (M_\mathrm{f}^2 - M^2)\,c^2/(2M)$, trong đó $M$ là khối lượng của đơteron và $M_\mathrm{f}$ là tổng khối lượng của proton và neutron. (c) Tính giá trị đó, và chứng minh rằng nó lớn hơn $B$ một lượng $B^2/(2Mc^2)$. Phần năng lượng dư đi đâu?
+:::
+
+::: exercise exr:emc-sun-life {level=2 kind=estimation}
+Mỗi giây Mặt Trời đốt $\qty{5.98e11}{kg}$ hiđrô (@sec:emc-nuclear). Khoảng 70 phần trăm khối lượng $\qty{1.99e30}{kg}$ của nó lúc đầu là hiđrô, và khoảng một phần mười lượng hiđrô đó nằm trong lõi, đủ nóng để cháy. (a) Với công suất như ngày nay, cả cuộc đời của Mặt Trời dài bao lâu, từ lúc bắt đầu cho tới khi hết hiđrô trong lõi? (b) Đến cuối đời, nó sẽ mất bao nhiêu phần khối lượng của mình?
 :::

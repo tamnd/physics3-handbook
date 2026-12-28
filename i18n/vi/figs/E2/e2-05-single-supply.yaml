@@ -1,0 +1,6 @@
+# The labels of figs/E2/e2-05-single-supply.py in Vietnamese.
+'A circuit on one supply. A source v in, on the left, feeds a capacitor of 10 microfarads and then a resistor R in of 10 kilohms into the minus input of an op-amp. A resistor R f of 100 kilohms runs over the top from the minus input to the output, v out. Below, a resistor of 100 kilohms runs from plus 5.0 volts to a point marked V ref equals 2.5 volts, and a second resistor of 100 kilohms and a capacitor of 10 microfarads go from that point down to the ground. The point feeds the plus input. At the top right, a capacitor of 0.1 microfarads goes from plus 5.0 volts at pin 8 to the ground at pin 4.': 'Một mạch điện dùng một nguồn. Một nguồn v vào, ở bên trái, cấp qua một tụ điện 10 micrôfara rồi một điện trở R vào 10 kilôôm tới đầu vào đảo của một bộ khuếch đại thuật toán. Một điện trở R f 100 kilôôm chạy vòng qua phía trên, từ đầu vào đảo tới đầu ra, v ra. Phía dưới, một điện trở 100 kilôôm chạy từ cộng 5,0 vôn tới một điểm ghi V ref bằng 2,5 vôn, và một điện trở 100 kilôôm thứ hai cùng một tụ điện 10 micrôfara đi từ điểm đó xuống đất. Điểm đó cấp cho đầu vào không đảo. Ở góc trên bên phải, một tụ điện 0,1 micrôfara đi từ cộng 5,0 vôn ở chân 8 tới đất ở chân 4.'
+'pin 8': 'chân 8'
+'pin 4': 'chân 4'
+'$+5.0\ \mathrm{V}$': '$+5{,}0\ \mathrm{V}$'
+'$0.1\ \mu\mathrm{F}$': '$0{,}1\ \mu\mathrm{F}$'

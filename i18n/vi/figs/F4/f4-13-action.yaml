@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-13-action.py in Vietnamese.
+'(a) A graph of the angle against the time, from 0 at t = 0 to 0.50 at 0.40 seconds. Three trial motions join the two ends: a straight line, a curve a little above it and a curve higher still. The true motion starts steeply and flattens, close to the middle trial curve. (b) A graph of the action against the number a of the family: a bowl with its lowest point, 26.59 millijoule seconds, at a = 0.059. A dashed level line just below it marks the action of the true motion, 26.35.': '(a) Đồ thị góc theo thời gian, từ 0 tại t = 0 tới 0,50 tại 0,40 giây. Ba chuyển động thử nối hai đầu: một đường thẳng, một đường cong cao hơn nó một chút và một đường cong cao hơn nữa. Chuyển động thật lúc đầu dốc rồi thoải dần, sát đường cong thử ở giữa. (b) Đồ thị tác dụng theo số a của họ: một cái bát có điểm thấp nhất 26,59 milijun giây tại a = 0,059. Một đường nằm ngang nét đứt ngay dưới đó đánh dấu tác dụng của chuyển động thật, 26,35.'
+'(a)~trial motions and the true one': '(a)~các chuyển động thử và chuyển động thật'
+'(b)~action of the family': '(b)~tác dụng của họ'
+'true motion': 'chuyển động thật'
