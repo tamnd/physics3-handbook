@@ -20,10 +20,10 @@ K_J = s.semi_amplitude(s.M_JUP, 11.86 * s.YEAR)
 K_E = s.semi_amplitude(s.M_EARTH, s.YEAR)
 assert 12.4 < K_J < 12.6 and 0.088 < K_E < 0.090, (K_J, K_E)
 
-ALT = ("Two graphs of the radial velocity of the Sun over 24 years. Top: from Jupiter alone, a slow sine between "
+ALT = ("Two graphs of the radial velocity of the Sun over 24 years. Top: from Jupiter, a slow sine between "
        "plus and minus 12.5 metres per second with a period of 11.9 years; dashed lines at plus and minus 1 metre "
-       "per second hug the zero line. Bottom, on a scale from minus 1.2 to 1.2 metres per second: from the Earth "
-       "alone, a fast ripple of plus and minus 0.09 metres per second, once a year, inside dashed lines at plus "
+       "per second hug the zero line. Bottom, on a scale from minus 1.5 to 1.3 metres per second: from the Earth, a "
+       "fast ripple of plus and minus 0.09 metres per second, once a year, inside dashed lines at plus "
        "and minus 0.1; the same ripple drawn 10 times larger reaches nearly to the dashed lines at plus and minus "
        "1.")
 
@@ -35,19 +35,20 @@ def dashes(c, f, levels, x1=24.0):
 
 @figure("a1-13-sun-wobble", size=(FULL, 3.3), aspect="auto", alt=ALT)
 def sun_wobble(c):
-    top = ph.Frame(c, (0.0, 24.0), (-15.0, 15.0), box=(0, 2.9, 10.0, 5.4))
+    top = ph.Frame(c, (0.0, 24.0), (-15.0, 15.0), box=(0, 3.15, 10.0, 5.65))
     top.axes("", r"v_\mathrm{r}", "", r"m/s", xticks=[0, 4, 8, 12, 16, 20, 24], yticks=[-10, 0, 10], grid=False,
              xticklabels=[""] * 7)
     dashes(c, top, (-1, 1))
     c.path([top(0, 0), top(24, 0)], color="light", width=style.GRID)
     top.curve(lambda t: K_J * math.sin(2 * math.pi * t / 11.86), 0, 24, color="accent", n=400)
     c.text(top(24, 13.5), "Jupiter", pos="left", size="footnotesize")
-    c.text(top(24, -2.2), r"$\pm 1$ m/s", pos="left", size="footnotesize")
-    bot = ph.Frame(c, (0.0, 24.0), (-1.3, 1.3), box=(0, 0, 10.0, 2.5))
+    c.text(top(8.9, 1.6), r"$\pm 1$ m/s", pos="above", size="footnotesize")
+    bot = ph.Frame(c, (0.0, 24.0), (-1.55, 1.3), box=(0, 0, 10.0, 2.75))
     bot.axes("t", r"v_\mathrm{r}", r"yr", r"m/s", xticks=[0, 4, 8, 12, 16, 20, 24], yticks=[-1, 0, 1],
              grid=False)
     dashes(c, bot, (-1, -0.1, 0.1, 1))
     bot.curve(lambda t: 10 * K_E * math.sin(2 * math.pi * t), 0, 24, color="accent", width=style.CTRL, n=2400)
     bot.curve(lambda t: K_E * math.sin(2 * math.pi * t), 0, 24, color="ink", width=style.CURVE, n=2400)
     c.text(bot(24, 1.12), r"Earth $\times\,10$", pos="left", size="footnotesize")
-    c.text(bot(24, -0.32), r"Earth, inside $\pm 0.1$ m/s", pos="left", size="footnotesize")
+    c.path([bot(21.75, -1.2), bot(21.75, -0.13)], color="ink", width=style.CONSTR)
+    c.text(bot(21.75, -1.3), r"Earth, inside $\pm 0.1$ m/s", pos="left", size="footnotesize")

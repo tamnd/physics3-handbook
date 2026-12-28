@@ -1,0 +1,6 @@
+# The labels of figs/R1/r1-03-fs-counts.py in Vietnamese.
+'$\text{run}$': '$\text{lần đo}$'
+'Mount Washington': 'núi Washington'
+'Cambridge': 'Cambridge'
+'no dilation': 'không giãn thời gian'
+'A graph of the counts of muons in runs of one hour, from 0 to 700. On the left, six dots for the runs on the summit of Mount Washington lie between 527 and 588, each with a short error bar, around a solid line at the average of 563. On the right, five dots for the runs at Cambridge lie between 393 and 436, around a solid line at 408. A dashed line near the bottom, at 31, shows the count expected at sea level if the muons lived only 2.2 microseconds in flight.': 'Đồ thị số muon đếm được trong các lần đo dài một giờ, từ 0 đến 700. Bên trái, sáu chấm của các lần đo trên đỉnh núi Washington nằm trong khoảng từ 527 đến 588, mỗi chấm có một thanh sai số ngắn, quanh một đường liền ở giá trị trung bình 563. Bên phải, năm chấm của các lần đo ở Cambridge nằm trong khoảng từ 393 đến 436, quanh một đường liền ở 408. Một đường nét đứt gần đáy, ở 31, là số đếm dự kiến ở mực nước biển nếu muon khi bay chỉ sống 2,2 micrô giây.'

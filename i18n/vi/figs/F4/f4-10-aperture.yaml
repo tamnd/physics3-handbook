@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-10-aperture.py in Vietnamese.
+'(a) A circle, the opening seen face on, with a dashed line from its centre to the right and a point inside it; a line from the centre to the point has the length rho and makes the angle phi with the dashed line. (b) The opening seen from the side as a gap in a wall, with plane waves coming in from the left. Two parallel rays leave at the angle theta, one from the centre and one from a point higher up. A dashed line across the rays shows the wave front; the ray from the centre has an extra piece, highlighted, of length rho sin theta cos phi.': '(a) Một đường tròn, là lỗ nhìn chính diện, với một đường nét đứt từ tâm sang phải và một điểm bên trong; đoạn thẳng từ tâm tới điểm ấy dài rho và hợp với đường nét đứt góc phi. (b) Lỗ nhìn từ bên cạnh, là một khe trên một bức tường, với các sóng phẳng tới từ bên trái. Hai tia song song rời đi theo góc theta, một tia từ tâm và một tia từ một điểm cao hơn. Một đường nét đứt cắt ngang các tia chỉ mặt sóng; tia từ tâm có thêm một đoạn, tô màu nhấn, dài rho sin theta cos phi.'
+'tilt': 'hướng nghiêng'
+'(a)~face on': '(a)~nhìn chính diện'
+'light': 'ánh sáng'
+'(b)~from the side': '(b)~nhìn từ bên cạnh'

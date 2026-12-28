@@ -1,7 +1,7 @@
 ---
 title: Sai số làm tròn trong một phép tính
 source: content/F5-computational-physics/02-numbers-in-a-computer/03-flt-roundoff.md
-source_hash: "15224a1f"
+source_hash: "f1b2a361"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,9 @@ Chuẩn IEEE yêu cầu $+$, $-$, $\times$, $/$ và căn bậc hai cho số dấ
 $$ \mathrm{fl}(a \circ b) = (a \circ b)(1 + \delta) , \qquad \lvert \delta \rvert \le \tfrac12\,\epsilon_\mathrm{m} , $$ {#eq:flt-model}
 trong đó $\circ$ là một trong bốn phép tính. Mô hình đúng chừng nào kết quả chính xác nằm trong khoảng chuẩn, không tràn trên và không tràn dưới. Nó chỉ mô tả việc làm tròn của riêng phép tính này. Các sai số đã có sẵn trong $a$ và $b$ được mang theo và không thuộc về $\delta$.
 
-Lấy tổng của @sec:flt-floats. Hai số dấu phẩy động 0,1 và 0,2 cộng lại đúng bằng $0{,}30000000000000001665\dots$, nằm chính giữa hai số lân cận, nên ta chọn số chẵn, $0{,}30000000000000004441\dots$. Điều đó cho $\delta = 9{,}25 \times 10^{-17} = 0{,}417\,\epsilon_\mathrm{m}$, nằm trong cận. Kết quả khác 3/10 một lượng bằng $1{,}48 \times 10^{-16}$ lần giá trị của nó. Phần lớn sai số đó đến từ việc làm tròn 0,1 và 0,2, không phải từ phép cộng.
+Lấy tổng của @sec:flt-floats. Hai số dấu phẩy động 0,1 và 0,2 cộng lại đúng bằng $0{,}30000000000000001665\dots$, nằm chính giữa hai số lân cận, nên ta chọn số chẵn, $0{,}30000000000000004441\dots$. Điều đó cho $\delta = 9{,}25 \times 10^{-17} = 0{,}417\,\epsilon_\mathrm{m}$, nằm trong cận. Kết quả khác 3/10 một lượng bằng $1{,}48 \times 10^{-16}$ lần giá trị của nó. Trong đó, $0{,}925 \times 10^{-16}$ đến từ phép cộng và $0{,}555 \times 10^{-16}$ đến từ việc làm tròn 0,1 và 0,2, tất cả theo cùng một chiều.
 
-Go tuân theo mô hình này trên các máy của cuốn sách, với một ngoại lệ. Đặc tả cho phép trình biên dịch gộp một tích và một tổng, `x*y + z`, thành một phép tính chỉ làm tròn một lần. Trên một số bộ xử lý, nó làm thế. Kết quả gộp như vậy chính xác hơn, nhưng có thể khác ở bit cuối so với cùng dòng đó trên một máy khác. Các số của chương này lấy từ một máy `amd64`, loại máy không gộp.
+Go tuân theo mô hình này trên các máy của cuốn sách, với một ngoại lệ. Đặc tả cho phép trình biên dịch gộp một tích và một tổng, `x*y + z`, thành một phép tính chỉ làm tròn một lần. Trên một số bộ xử lý, nó làm thế. Kết quả gộp như vậy chính xác hơn, nhưng có thể khác ở bit cuối so với cùng dòng đó trên một máy khác. Các số của chương này lấy từ một máy `amd64`, nơi Go không gộp trừ khi được yêu cầu.
 
 ## Sai số của một tổng
 

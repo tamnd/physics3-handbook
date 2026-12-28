@@ -67,7 +67,7 @@ def finite_can(a, b):
         for line in ph.contour(lambda x, y: temp(x, y, 40), (-A, A, 0.0, H), lev, n=48):
             a.path(line, color="accent", width=style.CTRL, closed=True, fill=tint("accent", k), layer=1)
     a.point((0, H / 2), color="ink", r=1.8)
-    a.label((0, H / 2), "104\\,^\\circ\\mathrm{C}", pos="below", size="small", gap=3)
+    a.label((0, H / 2), "104\\,^\\circ\\mathrm{C}", pos="below", size="small", gap=3, halo=True)
     a.label((A, H), "121\\,^\\circ\\mathrm{C}", pos="above", size="small", gap=2)
     a.caption = "after 40 min"
 

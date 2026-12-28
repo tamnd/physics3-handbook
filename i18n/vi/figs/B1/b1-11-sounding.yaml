@@ -1,0 +1,10 @@
+# The labels of figs/B1/b1-11-sounding.py in Vietnamese.
+'tropopause': 'đỉnh tầng đối lưu'
+'Hanoi': 'Hà Nội'
+'standard': 'khí quyển chuẩn'
+'(a)~15 July 2024, 7:00': '(a)~15 tháng 7 năm 2024, 7:00'
+'dry rate': 'gradien khô'
+'dew line': 'đường điểm sương'
+'(b)~5 July 2024, 19:00': '(b)~5 tháng 7 năm 2024, 19:00'
+? 'Two graphs side by side. Left: height in kilometres, from 0 to 18, against temperature from minus 90 to 40 degrees Celsius. A solid line for the air over Hanoi on 15 July 2024 slopes up to the left from about 28 at the ground to a dot at about minus 82 at almost 18 kilometres, labelled tropopause. A dashed line for the standard atmosphere starts at 15, slopes up to minus 56.5 at 11 kilometres and goes straight up. Right: height in kilometres from 0 to 2 against temperature from 15 to 35, for the evening of 5 July 2024. Dots for the temperature lie along a sloping line labelled dry rate from 31 at the ground; dots for the dew point lie close to a nearly upright dashed line from 25, until about 0.7 kilometres. Higher up, near 1.5 kilometres, the temperature dots lie right of the dry line and the dew point dots left of the dashed line.'
+: 'Hai đồ thị cạnh nhau. Bên trái: độ cao tính bằng kilômét, từ 0 tới 18, theo nhiệt độ từ âm 90 tới 40 độ C. Một đường liền cho không khí trên Hà Nội ngày 15 tháng 7 năm 2024 đi lên về bên trái, từ khoảng 28 ở mặt đất tới một chấm ở khoảng âm 82 ở gần 18 kilômét, có nhãn đỉnh tầng đối lưu. Một đường nét đứt cho khí quyển chuẩn bắt đầu ở 15, đi lên tới âm 56,5 ở 11 kilômét rồi đi thẳng lên. Bên phải: độ cao tính bằng kilômét từ 0 tới 2 theo nhiệt độ từ 15 tới 35, cho buổi tối ngày 5 tháng 7 năm 2024. Các chấm nhiệt độ nằm dọc theo một đường xiên có nhãn gradien khô, từ 31 ở mặt đất; các chấm điểm sương nằm sát một đường nét đứt gần thẳng đứng từ 25, cho tới khoảng 0,7 kilômét. Cao hơn, gần 1,5 kilômét, các chấm nhiệt độ nằm bên phải đường khô và các chấm điểm sương nằm bên trái đường nét đứt.'

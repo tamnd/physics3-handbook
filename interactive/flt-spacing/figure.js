@@ -59,7 +59,7 @@ phbFigure("flt-spacing", (function () {
       function YR(r) { return YB - (r - RLO) / (RHI - RLO) * (YB - YT); }
       var gapw = vi ? "khoảng cách" : "gap";
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      out.push(tx("lab", 8, 16, vi ? "Các số float64 cạnh " + it("x") + " = " + it("m") + " \u00d7 10" + sup(it("p")) :
+      out.push(tx("num", 8, 16, vi ? "Các số float64 cạnh " + it("x") + " = " + it("m") + " \u00d7 10" + sup(it("p")) :
         "The float64 numbers next to " + it("x") + " = " + it("m") + " \u00d7 10" + sup(it("p")), "start"));
       // upper panel: x and four floats on each side
       y = m.x; xs.push(0);
@@ -80,7 +80,7 @@ phbFigure("flt-spacing", (function () {
       out.push(ln("line", XA(0), YA - 26, XA(1), YA - 26), ln("line", XA(0), YA - 30, XA(0), YA - 22),
         ln("line", XA(1), YA - 30, XA(1), YA - 22), tx("num", XA(0.5), YA - 33, gapw));
       // lower panel: gap/(eps_m |y|) across the decade of x
-      out.push(tx("lab", 8, 134, gapw + "/(" + it("\u03b5") + sub("m") + "|" + it("y") + "|) " +
+      out.push(tx("num", 8, 134, gapw + "/(" + it("\u03b5") + sub("m") + "|" + it("y") + "|) " +
         (vi ? "với " : "for ") + it("y") + (vi ? " từ 10" : " from 10") + sup(it("p")) + (vi ? " đến 10" : " to 10") +
         sup(it("p") + " + 1"), "start"));
       out.push(ln("axis", XL, YB, XR, YB), ln("axis", XL, YB, XL, YT - 6));

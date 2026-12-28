@@ -60,3 +60,31 @@ assert abs(diff(0.3) - (1 / 0.91 - 1 / math.sqrt(0.91))) < 1e-12
 # the boats: 133.3 s and 115.5 s, 100 s in still water
 assert round(boat_along(100, 2, 1), 1) == 133.3 and round(boat_across(100, 2, 1), 1) == 115.5
 assert boat_along(100, 2, 0) == 100.0
+
+
+# ---------------------------------------------------------------------------------------------- part 2
+# The swing of eq:gal-swing, N = (L beta^2 / lambda) cos 2 phi, for the arms of 11 m and light of 550 nm of the text.
+L_MM = 11.0                       # m
+LAM = 550e-9                      # m
+
+
+def amp(v_kms: float) -> float:
+    """The amplitude L beta^2 / lambda of the swing, in fringes, for a speed of v_kms km/s through the ether."""
+    return L_MM * (v_kms * 1e3 / C) ** 2 / LAM
+
+
+assert round(amp(29.8), 2) == 0.20
+assert round(amp(9.4), 2) == 0.02
+# ex:gal-mm-bound: v < 29.8 km/s x sqrt(0.02 / 0.20) = 9.4 km/s
+assert round(29.8 * math.sqrt(0.02 / 0.20), 1) == 9.4
+
+# The cable of the lab, sec:gal-cable-lab: RG-58 with polyethylene, kappa = 2.25, so u = c / 1.5 = 2.00e8 m/s; a
+# count of the board is 8 ns (two state machines one cycle apart at 125 MHz).
+KAPPA_PE = 2.25
+COUNT = 8e-9                      # s
+U_PE = C / math.sqrt(KAPPA_PE)
+assert round(U_PE / 1e8, 2) == 2.00
+# ex:gal-cable-delay: 50 m takes 250 ns, 31.3 counts; light in vacuum takes 167 ns
+assert round(50 / U_PE * 1e9) == 250 and round(50 / U_PE / COUNT, 1) == 31.3 and round(50 / C * 1e9) == 167
+# the simulated readings of fig:gal-lab-counts: 30 or 31 counts, mean 30.62 counts = 245.0 ns for 49 m
+assert round(30.62 * 8, 1) == 245.0 and round(49 / 245.0e-9 / 1e8, 2) == 2.00

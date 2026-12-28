@@ -39,7 +39,7 @@ phbFigure("pst-coach", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", b = v.beta, vel = b * C;   // vel in m/ns
-      function n(x, d) { var s = Number(x).toFixed(d); return vi ? s.replace(".", ",") : s; }
+      var n = t.num;                                   // the decimal mark and the minus sign of the page
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       var times = b === 0 ? [0, m.tr / 2, m.tr] : [0, m.tr, m.tf];
       times.forEach(function (tt, k) {
