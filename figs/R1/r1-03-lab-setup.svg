@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="159.61pt" viewBox="0 0 378.1 159.61">
 <!-- figure r1-03-lab-setup from figs/R1/r1-03-lab-setup.py, function lab_setup; fig:tdl-lab-setup -->
-<metadata id="m3-figure">{"name": "r1-03-lab-setup", "source": "figs/R1/r1-03-lab-setup.py", "function": "lab_setup", "labels": ["fig:tdl-lab-setup"], "sha256": "9831c529a1ae95736759414dba676da4c2b225f5ff513b271562929d7a5888d7", "alt": "Two panels. The first is the kit: two flat boxes, one on the other, each holding a slab of plastic scintillator. A muon comes down through both slabs. A short cable joins the two boxes on one side, and another cable runs to a power bank. The second panel shows a building 100 metres tall. A detector stands on its roof, away from the edge, and another on open ground some way from its foot. Muons come down through the sky to both."}</metadata>
+<metadata id="m3-figure">{"name": "r1-03-lab-setup", "source": "figs/R1/r1-03-lab-setup.py", "function": "lab_setup", "labels": ["fig:tdl-lab-setup"], "sha256": "b802d36800e2c2dfadba687c69a95fbd70fda5183e338c371c9f448bfe938430", "alt": "Two panels. The first is the kit: two flat boxes, one on the other, each holding a slab of plastic scintillator. A muon comes down through both slabs. A short cable joins the two boxes on one side, and another cable runs to a power bank. The second panel shows a building 100 metres tall. A detector stands on its roof, away from the edge, and another on open ground some way from its foot. Muons come down through the sky to both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
