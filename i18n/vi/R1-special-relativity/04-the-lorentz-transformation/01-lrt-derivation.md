@@ -1,7 +1,7 @@
 ---
 title: Những ánh xạ tuyến tính giữ nguyên ánh sáng
 source: content/R1-special-relativity/04-the-lorentz-transformation/01-lrt-derivation.md
-source_hash: "00000000"
+source_hash: "d0447e64"
 translator: agent
 reviewed_by: ""
 ---

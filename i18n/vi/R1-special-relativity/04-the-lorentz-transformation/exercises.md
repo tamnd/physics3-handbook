@@ -1,0 +1,57 @@
+---
+title: Bài tập
+source: content/R1-special-relativity/04-the-lorentz-transformation/exercises.md
+source_hash: "43e6fb4d"
+translator: agent
+reviewed_by: ""
+---
+
+## Phép biến đổi
+
+::: exercise exr:lrt-coordinates {level=1 kind=computation}
+Hệ quy chiếu $S'$ chuyển động với tốc độ $0{,}8c$ dọc theo trục $x$ của $S$, và hai gốc tọa độ gặp nhau ở thời điểm không. Một sự kiện có $x = \qty{600}{m}$ và $t = \qty{3.00}{\micro s}$ trong $S$. (a) Tìm $x'$ và $t'$. (b) Kiểm tra rằng $c^2t^2 - x^2$ có cùng giá trị trong cả hai hệ quy chiếu.
+:::
+
+::: exercise exr:lrt-inverse {level=1 kind=derivation}
+Giải hai dòng của @eq:lrt-boost để tìm $x$ và $t$. Chứng tỏ rằng kết quả chính là @eq:lrt-inverse.
+:::
+
+::: exercise exr:lrt-slow {level=2 kind=estimation}
+Một máy bay chở khách bay với tốc độ \qty{250}{m/s}. Gọi $S'$ là hệ quy chiếu của nó, với hai gốc tọa độ trùng nhau ở thời điểm không. Một sự kiện xảy ra lúc $t = 0$, ở phía trước \qty{5000}{km} dọc theo đường bay. (a) Tìm số hạng $vx/c^2$ trong thời điểm $t'$ của nó. (b) Hệ số $\gamma$ làm $x'$ thay đổi chừng $x(\gamma - 1)$. Hãy tìm lượng ấy. (c) Một đồng hồ chính xác tới một nano giây có thể phát hiện được lượng nào trong hai lượng trên?
+:::
+
+::: exercise exr:lrt-sideways-light {level=2 kind=derivation}
+(a) Từ @eq:lrt-boost, chứng tỏ rằng ánh sáng phát về phía sau, theo $x = -ct$, có $x' = -ct'$. (b) Một chớp sáng ở gốc tọa độ vào thời điểm không phát ánh sáng dọc theo trục $y$ của $S$, nên $x = 0$ và $y = ct$. Tìm $x'$, $y'$ và $t'$ của đầu sóng. (c) Chứng tỏ rằng tốc độ của nó trong $S'$ bằng $c$, dù ở đó nó đi xiên.
+:::
+
+## Sự giãn thời gian, sự co độ dài và độ trễ
+
+::: exercise exr:lrt-two-lamps {level=2 kind=computation}
+Hai ngọn đèn trên mặt đất cách nhau \qty{900}{m}, cùng chớp sáng một lúc theo các đồng hồ của mặt đất. Một tên lửa chuyển động với tốc độ $0{,}6c$ dọc theo đường thẳng từ đèn sau tới đèn trước (@fig:lrt-exr-lamps). (a) Trong hệ quy chiếu của tên lửa, đèn nào chớp trước, và sớm hơn bao lâu? (b) Trong hệ quy chiếu của tên lửa, hai chớp sáng cách nhau bao xa? (c) Trong hệ quy chiếu của tên lửa, hai ngọn đèn chỉ cách nhau $900/1{,}25 = \qty{720}{m}$. Hãy giải thích chỗ khác biệt so với (b).
+:::
+
+::: figure fig:lrt-exr-lamps {fig=r1-04-exr-lamps width=0.8}
+Hai ngọn đèn của @exr:lrt-two-lamps. Chúng đứng cách nhau \qty{900}{m} trên mặt đất và cùng chớp sáng một lúc theo các đồng hồ của mặt đất. Một tên lửa đi từ đèn sau về phía đèn trước với tốc độ $0{,}6c$.
+:::
+
+::: exercise exr:lrt-rod-marks {level=3 kind=derivation}
+Một thanh dài \qty{2.00}{m} đứng yên trong $S'$ nằm từ $x' = 0$ tới $x' = \qty{2.00}{m}$, và $S'$ chuyển động với tốc độ $0{,}8c$ dọc theo $S$. Lúc $t = 0$ trong $S$, cả hai đầu thanh vạch dấu lên một cây thước đứng yên trong $S$. (a) Hai vạch dấu nằm ở đâu trên thước? (b) Vạch dấu ở đầu trước được vạch vào thời điểm $t'$ nào? (c) Trong hệ quy chiếu của thanh, cây thước chuyển động lùi với tốc độ $0{,}8c$. Lúc $t' = 0$, khi vạch dấu ở đầu sau được vạch, vạch dấu ở đầu trước nằm ở đâu? (d) Chứng tỏ rằng trong hệ quy chiếu của thanh hai vạch dấu cách nhau \qty{0.72}{m}, và giải thích con số ấy.
+:::
+
+::: exercise exr:lrt-rocket-flash {level=2 kind=computation}
+Một tên lửa đi qua Trái Đất với tốc độ $0{,}6c$ rồi bay ra xa. Một ngọn đèn ở gốc tọa độ của nó chớp sáng một lần sau mỗi \qty{1.00}{\micro s} theo các đồng hồ của tên lửa, bắt đầu từ $t' = 0$ khi nó đi qua Trái Đất. (a) Dùng @eq:lrt-inverse để tìm $x$ và $t$ của chớp sáng lúc $t' = \qty{1.00}{\micro s}$. (b) Khi nào ánh sáng của chớp ấy tới Trái Đất? (c) Các chớp sáng tới Trái Đất cách nhau bao lâu? So sánh với các hệ số của @eq:lrt-light-rays.
+:::
+
+## Ma trận
+
+::: exercise exr:lrt-matrix-numbers {level=1 kind=computation}
+Một sự kiện có $ct = \qty{5}{m}$ và $x = \qty{3}{m}$ trong $S$. (a) Dùng $\Lambda(0{,}8)$ để tìm $ct'$ và $x'$ dưới dạng phân số. (b) Kiểm tra rằng $c^2t^2 - x^2$ như nhau trong cả hai hệ quy chiếu.
+:::
+
+::: exercise exr:lrt-boost-pair {level=2 kind=computation}
+Hệ quy chiếu $S'$ chuyển động với tốc độ $0{,}5c$ dọc theo $S$, và $S''$ chuyển động với tốc độ $0{,}8c$ dọc theo $S'$. (a) Từ @eq:lrt-two-boosts, tìm tốc độ của $S''$ dọc theo $S$. (b) Tìm $\gamma$ ứng với nó từ $\gamma_1\gamma_2(1 + \beta_1\beta_2)$, rồi đối chiếu với @eq:pst-gamma. (c) Chứng tỏ rằng tích của hai ma trận không phụ thuộc vào thứ tự nhân.
+:::
+
+::: exercise exr:lrt-galilean-matrix {level=2 kind=derivation}
+Viết phép biến đổi Galilei $x' = x - vt$, $t' = t$ dưới dạng một ma trận tác dụng lên cột $(ct, x)$. (a) Tìm định thức và ma trận nghịch đảo của nó. (b) Tìm tích của hai ma trận như thế với $\beta_1$ và $\beta_2$, và tốc độ của hệ quy chiếu gộp. (c) Cho ma trận tác dụng lên tia sáng $(1, 1)$. Kết quả có nằm trên một tia sáng không? Theo quy tắc này, ánh sáng có tốc độ bao nhiêu trong $S'$?
+:::
