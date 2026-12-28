@@ -57,7 +57,11 @@ def led(c, p, q, side: int = 1):
 
 @figure("e2-04-esp32", size=(3.6, 2.8), alt=ALT)
 def esp32(c):
-    t = nmos(c, (1.55, 0.95), s=0.6)
+    t = nmos(c, (1.55, 0.95), s=0.6, names=False)
+    # D on the left of its lead, so that it keeps clear of the arrow of the current on the right
+    c.text((t["D"][0] - 0.04, 1.32), "D", pos="left", size="scriptsize", color="muted")
+    c.text((t["S"][0] + 0.04, 0.58), "S", pos="right", size="scriptsize", color="muted")
+    c.text((1.32, 0.86), "G", pos="above", size="scriptsize", color="muted")
     gy = t["G"][1]
     black_box(c, -0.75, 0.45, -0.05, 1.25, "ESP32")
     c.label((0.15, gy), r"3.3\ \mathrm{V}", pos="above", size="scriptsize")

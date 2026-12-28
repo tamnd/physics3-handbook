@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.78pt" height="110.51pt" viewBox="0 0 386.78 110.51">
 <!-- figure e2-03-zener from figs/E2/e2-03-zener.py, function zener_fig; fig:dio-zener -->
-<metadata id="m3-figure">{"name": "e2-03-zener", "source": "figs/E2/e2-03-zener.py", "function": "zener_fig", "labels": ["fig:dio-zener"], "sha256": "a943a809523600a2f7e9f274e1c618af63be68e4d0da84fd7e6639c6ea685b34", "sidecar": "17f6bce06bd5ff82e30aac7a41396b29704767f5806a96998d6915517fd6b15c", "alt": "Two panels. The first is a graph of the current of a Zener diode against its voltage, from minus 6.5 to plus 1.2 volts. For positive voltage the curve rises steeply near 0.7 volts, like any silicon diode. For negative voltage it lies on the axis down to about minus 5 volts and then falls almost straight down: the breakdown. A point marks minus 5 milliamperes at minus 5.1 volts. The second panel is a circuit: a battery of 9.0 volts, a resistor of 680 ohms, and the Zener diode from the bottom wire up to the top wire, with its bar at the top, so in reverse. A box marked load sits across the diode. Arrows mark 5.7 milliamperes in the resistor, 4.7 milliamperes down through the diode and 1.0 milliampere through the load."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-zener", "source": "figs/E2/e2-03-zener.py", "function": "zener_fig", "labels": ["fig:dio-zener"], "sha256": "4bef793a1aba028b3f4c9161f70151498b463b0bd6cec74572deed8ce6a01fa4", "sidecar": "17f6bce06bd5ff82e30aac7a41396b29704767f5806a96998d6915517fd6b15c", "alt": "Two panels. The first is a graph of the current of a Zener diode against its voltage, from minus 6.5 to plus 1.2 volts. For positive voltage the curve rises steeply near 0.7 volts, like any silicon diode. For negative voltage it lies on the axis down to about minus 5 volts and then falls almost straight down: the breakdown. A point marks minus 5 milliamperes at minus 5.1 volts. The second panel is a circuit: a battery of 9.0 volts, a resistor of 680 ohms, and the Zener diode from the bottom wire up to the top wire, with its bar at the top, so in reverse. A box marked load sits across the diode. Arrows mark 5.7 milliamperes in the resistor, 4.7 milliamperes down through the diode and 1.0 milliampere through the load."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -270,11 +270,11 @@
 <use xlink:href="#glyph-3-9" x="56.945" y="82.142"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-7" x="120.531" y="23.292"/>
-<use xlink:href="#glyph-3-6" x="123.352" y="23.292"/>
-<use xlink:href="#glyph-3-10" x="128.154" y="23.292"/>
-<use xlink:href="#glyph-3-11" x="132.894" y="23.292"/>
-<use xlink:href="#glyph-3-5" x="136.974" y="23.292"/>
+<use xlink:href="#glyph-3-7" x="108.198" y="23.292"/>
+<use xlink:href="#glyph-3-6" x="111.019" y="23.292"/>
+<use xlink:href="#glyph-3-10" x="115.821" y="23.292"/>
+<use xlink:href="#glyph-3-11" x="120.562" y="23.292"/>
+<use xlink:href="#glyph-3-5" x="124.641" y="23.292"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-12" x="61.01" y="102.609"/>

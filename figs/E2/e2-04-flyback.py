@@ -41,7 +41,7 @@ assert R_BASE == 470.0
 ALT = ("Two panels. The first is a circuit: a coil of 70 ohms and 0.10 henries hangs from plus 5 volts to the "
        "collector of an npn transistor, whose emitter is grounded and whose base is fed through 470 ohms. A diode "
        "sits across the coil, pointing up towards plus 5 volts. The second is a graph of the coil current, from 0 to "
-       "70 milliamperes, against time, from minus 2.5 to 4 milliseconds. Before time zero the current is steady "
+       "70 milliamperes, against time, from minus 3 to 4 milliseconds. Before time zero the current is steady "
        "at 69 milliamperes. With the diode it then falls along a smooth curve and reaches zero near 2.9 "
        "milliseconds, while the collector stays near 5.8 volts. With no diode, a dashed line drops almost straight "
        "down to zero in about 0.1 milliseconds, while the collector jumps to the breakdown of the transistor.")
@@ -72,9 +72,9 @@ def flyback(a, b):
     a.label((x + 0.05, 0.98), r"V_\mathrm{C}", pos="right", size="footnotesize")
     a.caption = "the coil and its diode"
 
-    f = ph.Frame(b, (-2.5, 4.0), (0, 80), box=(0, 0, 2.6, 1.6))
-    f.axes("t", "i", "ms", "mA", xticks=[0, 1, 2, 3, 4], yticks=[0, 20, 40, 60, 80], grid=False, yat=-2.5)
-    f.curve(([-2.5, 0.0] + [1e3 * s for s in TS], [1e3 * I0, 1e3 * I0] + [1e3 * i for i in CS]))
+    f = ph.Frame(b, (-3.0, 4.0), (0, 80), box=(0, 0, 2.6, 1.6))
+    f.axes("t", "i", "ms", "mA", xticks=[0, 1, 2, 3, 4], yticks=[0, 20, 40, 60, 80], grid=False, yat=-3.0)
+    f.curve(([-3.0, 0.0] + [1e3 * s for s in TS], [1e3 * I0, 1e3 * I0] + [1e3 * i for i in CS]))
     f.curve(([0.0, 1e3 * T_NONE], [1e3 * I0, 0.0]), color="ink", width=style.VECTOR, dash="dashed")
     b.text(f(1.4, 60), "with the diode:", pos="right", size="scriptsize", color="accent", halo=True)
     b.label(f(1.45, 50), r"V_\mathrm{C} < 5.9\ \mathrm{V}", pos="right", size="scriptsize", color="accent", halo=True)

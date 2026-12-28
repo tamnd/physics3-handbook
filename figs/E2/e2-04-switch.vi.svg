@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="228.37pt" height="145.25pt" viewBox="0 0 228.37 145.25">
 <!-- figure e2-04-switch from figs/E2/e2-04-switch.py, function switch; fig:trn-switch -->
-<metadata id="m3-figure">{"name": "e2-04-switch", "source": "figs/E2/e2-04-switch.py", "function": "switch", "labels": ["fig:trn-switch"], "sha256": "99a841e58b908ea5cd5a220ad6426e07b76e8bbab80acd9132a907c665891627", "sidecar": "0d7fbeec4decbb50870be646233e86e4a8db29b3e82517d8de059bce9027d6fd", "alt": "A circuit. On the left, a terminal marked pin, 0 or 5 volts, leads through a resistor of 470 ohms to the base of an npn transistor, with an arrow I B. The emitter goes down to the ground. The collector goes up, with an arrow I C, into a box marked LED lamp, 12 volts, 60 milliamperes, whose top is joined to a terminal at plus 12 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-switch", "source": "figs/E2/e2-04-switch.py", "function": "switch", "labels": ["fig:trn-switch"], "sha256": "bae9bdde93cb091a84905379837eb08facc0d187ee5de496357cad786eb6db93", "sidecar": "0d7fbeec4decbb50870be646233e86e4a8db29b3e82517d8de059bce9027d6fd", "alt": "A circuit. On the left, a terminal marked pin, 0 or 5 volts, leads through a resistor of 470 ohms to the base of an npn transistor, with an arrow I B. The emitter goes down to the ground. The collector goes up, with an arrow I C, into a box marked LED lamp, 12 volts, 60 milliamperes, whose top is joined to a terminal at plus 12 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,7 +159,7 @@
 <use xlink:href="#glyph-0-10" x="148.283" y="98.065"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="110.98" y="74.328"/>
+<use xlink:href="#glyph-0-11" x="103.873" y="77.091"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-4" x="65.569" y="107.599"/>

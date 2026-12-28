@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.85pt" height="150.91pt" viewBox="0 0 296.85 150.91">
 <!-- figure e2-04-opening from figs/E2/e2-04-opening.py, function opening; fig:trn-opening -->
-<metadata id="m3-figure">{"name": "e2-04-opening", "source": "figs/E2/e2-04-opening.py", "function": "opening", "labels": ["fig:trn-opening"], "sha256": "f56e165c1ee3a6a603363e12e1b6897b67a384d74a7d23b1850c4845f3d0c826", "alt": "A circuit in two loops. On the left, a grey box marked Arduino has a pin, D7, that leads through a resistor of 470 ohms to the base of an npn transistor, with an arrow of 7 milliamperes. The emitter of the transistor goes down to the ground, and the box is grounded too. The collector goes up through the coil of a relay, 70 ohms, to plus 5 volts, with an arrow of 69 milliamperes; a diode sits across the coil, pointing up towards plus 5 volts. A dashed line joins the coil to a switch in the second loop, on the right, where a battery of 12 volts drives a box marked pump, with an arrow of 2 amperes."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-opening", "source": "figs/E2/e2-04-opening.py", "function": "opening", "labels": ["fig:trn-opening"], "sha256": "01956134254215864ad2fbee23f34c2f5ebf4b7b9ee35587e10889e69c25b761", "alt": "A circuit in two loops. On the left, a grey box marked Arduino has a pin, D7, that leads through a resistor of 470 ohms to the base of an npn transistor, with an arrow of 7 milliamperes. The emitter of the transistor goes down to the ground, and the box is grounded too. The collector goes up through the coil of a relay, 70 ohms, to plus 5 volts, with an arrow of 69 milliamperes; a diode sits across the coil, pointing up towards plus 5 volts. A dashed line joins the coil to a switch in the second loop, on the right, where a battery of 12 volts drives a box marked pump, with an arrow of 2 amperes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,7 +192,7 @@
 <use xlink:href="#glyph-0-11" x="141.32" y="104.707"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="109.513" y="83.949"/>
+<use xlink:href="#glyph-0-12" x="103.676" y="86.244"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="147.382" y="33.751"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.83pt" height="149.41pt" viewBox="0 0 223.83 149.41">
 <!-- figure e2-04-predict from figs/E2/e2-04-predict.py, function predict; fig:trn-predict -->
-<metadata id="m3-figure">{"name": "e2-04-predict", "source": "figs/E2/e2-04-predict.py", "function": "predict", "labels": ["fig:trn-predict"], "sha256": "a16a8147a6d8cac8e07a14a730ea7d4b23b14fbdfa4b165b6dd53da2e84a26af", "sidecar": "1b6badc0f64c6eb6ca92c36848bbb8d013904021767de286e80e87d18511a367", "alt": "A circuit. An npn transistor sits in the middle. On the left, a battery with an arrow drawn across it, a source that can be adjusted, feeds the base, and a voltmeter across the base and the emitter reads 0.60 volts, then 0.66 volts. On the right, the collector goes up through an ammeter to a battery of 5.0 volts. Beside the ammeter, the reading 0.14 milliamperes and a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-predict", "source": "figs/E2/e2-04-predict.py", "function": "predict", "labels": ["fig:trn-predict"], "sha256": "718d5bd1c145b45b1df2022c3cd956fff5e6b62a3fa12e2ff412f5bcdd89906b", "sidecar": "1b6badc0f64c6eb6ca92c36848bbb8d013904021767de286e80e87d18511a367", "alt": "A circuit. An npn transistor sits in the middle. On the left, a battery with an arrow drawn across it, a source that can be adjusted, feeds the base, and a voltmeter across the base and the emitter reads 0.60 volts, then 0.66 volts. On the right, the collector goes up through an ammeter to a battery of 5.0 volts. Beside the ammeter, the reading 0.14 milliamperes and a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,7 +103,7 @@
 <use xlink:href="#glyph-0-1" x="115.28" y="93.366"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="81.376" y="71.463"/>
+<use xlink:href="#glyph-0-2" x="75.052" y="73.92"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="3.829" y="104.252"/>
