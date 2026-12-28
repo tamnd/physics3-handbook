@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/12-gratings/solutions.md
-source_hash: "6cd5c7e6"
+source_hash: "46b470b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -299,6 +299,10 @@ Giải hệ này được $a = \qty{562.62}{nm}$ và $b = \qty{474.75}{nm}$. Khi
 (c) Đường thẳng giả thiết một bước tăng duy nhất cho cả bức ảnh. Ở đây bước tăng giảm $0{,}188/0{,}104 = 1{,}8$ lần từ tím tới đỏ, chủ yếu do $\cos(\theta_\mathrm{c} + \psi)$. Camera của A1 nhìn dọc theo pháp tuyến, và các vạch của nó ra trong khoảng từ $-9{,}2^\circ$ tới $13{,}8^\circ$ (@sec:spc-dvd-lab). Ở đó bước tăng biến thiên theo $\cos^3\theta$ và thay đổi chưa tới 9 phần trăm.
 :::
 
+::: hint exr:grt-step-pixel
+Ở câu (a), lấy đạo hàm của $\lambda = d\sin(\theta_\mathrm{c} + \psi)$ theo $\psi$ và của $\tan\psi = (x - x_0)/f$ theo $x$. Rồi nhân hai kết quả với nhau.
+:::
+
 ## Đọc các vạch
 
 ::: answer exr:grt-doppler-hg
@@ -374,7 +378,11 @@ Giải hệ này được $a = \qty{562.62}{nm}$ và $b = \qty{474.75}{nm}$. Khi
 
 (c) Theo @eq:grt-dispersion, $\mathrm{d}\theta/\mathrm{d}\lambda = 2/(\qty{740}{nm} \times 0{,}6048) = \qty{4.47e-3}{rad/nm}$, gấp đôi giá trị ở bậc một khi chiếu vuông góc. Một điểm ảnh chắn $1/3014$ rad, nên nó phủ $1/(3014 \times \qty{4.47e-3}{rad/nm}) = \qty{0.074}{nm}$. Hai vạch D cách nhau $0{,}597/0{,}074 = 8{,}0$ điểm ảnh.
 
-(d) Ở đây $\theta_\mathrm{i} = \theta_\mathrm{L}$, và hai vạch D rời đi dưới cùng góc đó. Vậy $\cos\theta_m = \cos\theta_\mathrm{i}$, và theo @eq:grt-virtual-source chúng dường như đến từ chính khe, $L' = L$. Camera lấy nét vào khe sẽ vẽ chúng sắc nét mà không cần ống chuẩn trực. Với $m = 2$ và $L$ thay cho $f_\mathrm{c}$, @eq:grt-slit-width cho $\qty{740}{nm} \times 0{,}6048 \times 0{,}1/(2 \times 297) = \qty{0.075}{nm}$. Con số này bằng một phần ba độ rộng ở bậc một khi chiếu vuông góc. Cả góc xiên lẫn bậc đều có lợi.
+(d) Ở đây $\theta_\mathrm{i} = \theta_\mathrm{L}$, và hai vạch D rời đi dưới cùng góc đó. Vậy $\cos\theta_m = \cos\theta_\mathrm{i}$, và theo @eq:grt-virtual-source chúng dường như đến từ chính khe, $L_\mathrm{a} = L$. Camera lấy nét vào khe sẽ vẽ chúng sắc nét mà không cần ống chuẩn trực. Với $m = 2$ và $L$ thay cho $f_\mathrm{c}$, @eq:grt-slit-width cho $\qty{740}{nm} \times 0{,}6048 \times 0{,}1/(2 \times 297) = \qty{0.075}{nm}$. Con số này bằng một phần ba độ rộng ở bậc một khi chiếu vuông góc. Cả góc xiên lẫn bậc đều có lợi.
 
 (e) Các góc chỉ phụ thuộc vào $m\lambda$, nên bậc một của $2 \times \qty{589.29}{nm} = \qty{1179}{nm}$ quay về cùng góc đó. Ánh sáng này là hồng ngoại. Camera điện thoại ghi được rất ít ánh sáng dài hơn khoảng \qty{700}{nm}, nên nó không làm hỏng bức ảnh (@sec:grt-resolving).
+:::
+
+::: hint exr:grt-dvd-littrow
+Ở câu (d), ánh sáng tới và ánh sáng đi ra hợp với pháp tuyến cùng một góc. Vậy hãy đặt $\theta_m = \theta_\mathrm{i}$ vào @eq:grt-virtual-source.
 :::

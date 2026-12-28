@@ -17,15 +17,15 @@ Could a phone do without the collimator? Let the slit stand at the distance $L$ 
 ::: derivation der:grt-virtual-source (Where a diffracted beam seems to come from)
 Keep the wavelength fixed, and let the direction in change by a small angle $\Delta\theta_\mathrm{i}$. The left side of @eq:grt-equation must stay equal to $m\lambda$, so $d\cos\theta_m\,\Delta\theta_m = d\cos\theta_\mathrm{i}\,\Delta\theta_\mathrm{i}$. The direction out therefore changes by
 $$ \Delta\theta_m = \frac{\cos\theta_\mathrm{i}}{\cos\theta_m}\,\Delta\theta_\mathrm{i} . $$ {#eq:grt-slit-angle}
-Now take two rays from one point of the slit, which meet the grating a small distance $\Delta x$ apart. Across the beam they lie $\Delta x\cos\theta_\mathrm{i}$ apart, so their directions differ by $\Delta\theta_\mathrm{i} = \Delta x\cos\theta_\mathrm{i}/L$. After the grating they lie $\Delta x\cos\theta_m$ apart across the beam. Traced back, they meet at the distance $L' = \Delta x\cos\theta_m/\Delta\theta_m$ from the grating. Put in $\Delta\theta_m$ and $\Delta\theta_\mathrm{i}$:
-$$ L' = L\,\frac{\cos^2\theta_m}{\cos^2\theta_\mathrm{i}} . $$ {#eq:grt-virtual-source}
+Now take two rays from one point of the slit, which meet the grating a small distance $\Delta x$ apart. Across the beam they lie $\Delta x\cos\theta_\mathrm{i}$ apart, so their directions differ by $\Delta\theta_\mathrm{i} = \Delta x\cos\theta_\mathrm{i}/L$. After the grating they lie $\Delta x\cos\theta_m$ apart across the beam. Traced back, they meet at the distance $L_\mathrm{a} = \Delta x\cos\theta_m/\Delta\theta_m$ from the grating. Put in $\Delta\theta_m$ and $\Delta\theta_\mathrm{i}$:
+$$ L_\mathrm{a} = L\,\frac{\cos^2\theta_m}{\cos^2\theta_\mathrm{i}} . $$ {#eq:grt-virtual-source}
 :::
 
 So the camera sees each colour come from its own distance. Take a DVD lit square on and a slit at $L = \qty{297}{mm}$. The D lines, at $52.8^\circ$, then seem to come from \qty{109}{mm}. The blue line of mercury at \qty{436}{nm} seems to come from \qty{194}{mm}, and red light of \qty{700}{nm} from \qty{31}{mm}. A camera focuses on one distance at a time. For the phone of Chapter 4, an error of one dioptre in the focus blurs a line over $\qty{2.36}{mm} \times \qty{1}{m^{-1}} = \qty{2.36e-3}{rad}$, or 7 pixels. Set its lens \qty{1}{cm} from the DVD and focus it on the D lines. It then blurs the line at \qty{436}{nm} over 25 pixels and H$\alpha$ at \qty{656}{nm} over 37.
 
-The collimator cures this. With the slit in its focal plane, $L$ is infinite, and by @eq:grt-virtual-source so is $L'$ for every colour. A camera focused at infinity then draws every line sharp.
+The collimator cures this. With the slit in its focal plane, $L$ is infinite, and by @eq:grt-virtual-source so is $L_\mathrm{a}$ for every colour. A camera focused at infinity then draws every line sharp.
 
-The spectroscope of A1 has no collimator, and it does not need one (@sec:spc-dvd-lab). Its light meets the DVD at $45^\circ$, so $\cos^2\theta_\mathrm{i} = 1/2$ and $L' = 2L\cos^2\theta_m$. Its camera looks near the normal, where the lines leave between $-9.2^\circ$ and $13.8^\circ$. With $L = \qty{150}{mm}$, $L'$ stays between 283 and \qty{300}{mm} for all colours, so one focus serves them all.
+The spectroscope of A1 has no collimator, and it does not need one (@sec:spc-dvd-lab). Its light meets the DVD at $45^\circ$, so $\cos^2\theta_\mathrm{i} = 1/2$ and $L_\mathrm{a} = 2L\cos^2\theta_m$. Its camera looks near the normal, where the lines leave between $-9.2^\circ$ and $13.8^\circ$. With $L = \qty{150}{mm}$, $L_\mathrm{a}$ stays between 283 and \qty{300}{mm} for all colours, so one focus serves them all.
 
 In both instruments only one thing about the slit matters: the angle that its width $w$ spans as seen from the grating. With a collimator of focal length $f_\mathrm{c}$ it is $w/f_\mathrm{c}$, and without one it is $w/L$.
 
@@ -62,7 +62,7 @@ Unlike the slit width, @eq:grt-pixel holds $\cos\theta_m$. So a camera that look
 ::: example ex:grt-phone-dispersion (A phone spectrometer in nanometres per pixel)
 Light falls square onto a DVD, with $d = \qty{740}{nm}$. A phone camera with $f = \qty{4.25}{mm}$, f/1.8 and pixels \qty{1.41}{\micro m} apart looks at the first order of the D lines. Find the step in wavelength from one pixel to the next, and how many pixels apart the two D lines lie. Compare the widths that the slit, \qty{0.1}{mm} wide in the focal plane of a collimator of \qty{333}{mm}, and the pupil add.
 
-*Estimate.* The lens spans about 3000 pixels for each radian. The order lies near $53^\circ$, where the dispersion is about $1/(\qty{740}{nm} \times 0.6) = \qty{1/450}{rad/nm}$. That makes about 7 pixels for each nanometre.
+*Estimate.* The lens spans about 3000 pixels for each radian. The order lies near $53^\circ$, where the dispersion is about $1/(\qty{740}{nm} \times 0.6) = \qty{0.0022}{rad/nm}$. That makes about 7 pixels for each nanometre.
 
 *Solution.* The mean of the D lines is \qty{589.29}{nm}, so $\sin\theta_1 = 589.29/740 = 0.79634$, $\theta_1 = 52.78^\circ$ and $\cos\theta_1 = 0.6048$. The lens has $f/p = \qty{4.25}{mm}/\qty{1.41}{\micro m} = 3014$ pixels. By @eq:grt-pixel,
 $$ \delta\lambda_\mathrm{px} = \frac{\qty{740}{nm} \times 0.6048}{3014} = \qty{0.1485}{nm} . $$
@@ -75,7 +75,7 @@ Each line in the photo is then less than two pixels wide at half its height, and
 
 ## Calibration
 
-The photo gives pixels, but we want wavelengths. The link between the two needs four numbers: $d$, the angle of the camera, its focal length in pixels and the pixel of its axis. None of these is known well. The tracks of a DVD may differ from \qty{740}{nm} by \qty{30}{nm} [@ecma267], and the phone is turned by hand. So we fix the link by **spectrometer calibration**: we photograph lines whose wavelengths are known and fit the link to them. A fluorescent lamp gives five sharp lines of mercury, from \qty{404.66}{nm} to \qty{579.07}{nm} in air [@kramida2026].
+The photo gives pixels, but we want wavelengths. The link between the two needs four numbers: $d$, the angle of the camera, its focal length in pixels and the pixel of its axis. None of these is known well. The tracks of a DVD may differ from \qty{740}{nm} by \qty{30}{nm} [@ecma267], and the phone is turned by hand. So we fix the link by spectrometer calibration: we photograph lines whose wavelengths are known and fit the link to them. A fluorescent lamp gives five sharp lines of mercury, from \qty{404.66}{nm} to \qty{579.07}{nm} in air [@kramida2026].
 
 A1 fitted a straight line, $\lambda = \bar{\lambda} + k(x - \bar{x})$, for a camera that looks along the normal (@eq:spc-lab-line). For a camera turned to a steep order this is not good enough. Let the axis of the camera point at the angle $\theta_\mathrm{c}$ from the normal of the grating. A pixel at $x$, counted along a row, then sees the direction $\theta = \theta_\mathrm{c} + \psi$. Here $\tan\psi = (x - x_0)/f$, where $x_0$ is the pixel of the axis and $f$ the focal length in pixels. Both the factor $\cos\theta$ of @eq:grt-pixel and the slope of $\tan\psi$ change across the photo. With the camera at $50^\circ$, a straight line through the five lines of mercury misses them by up to \qty{2.3}{nm}.
 

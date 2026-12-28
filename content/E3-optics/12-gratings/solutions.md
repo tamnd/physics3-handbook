@@ -295,6 +295,10 @@ Solving them gives $a = \qty{562.62}{nm}$ and $b = \qty{474.75}{nm}$. Then $d = 
 (c) A straight line assumes one step for the whole photo. Here the step shrinks by a factor $0.188/0.104 = 1.8$ from the violet to the red, mostly through $\cos(\theta_\mathrm{c} + \psi)$. The camera of A1 looks along the normal, and its lines leave between $-9.2^\circ$ and $13.8^\circ$ (@sec:spc-dvd-lab). There the step goes as $\cos^3\theta$ and changes by less than 9 percent.
 :::
 
+::: hint exr:grt-step-pixel
+In (a), differentiate $\lambda = d\sin(\theta_\mathrm{c} + \psi)$ with respect to $\psi$, and $\tan\psi = (x - x_0)/f$ with respect to $x$. Then multiply the two.
+:::
+
 ## Reading lines
 
 ::: answer exr:grt-doppler-hg
@@ -370,7 +374,11 @@ Solving them gives $a = \qty{562.62}{nm}$ and $b = \qty{474.75}{nm}$. Then $d = 
 
 (c) By @eq:grt-dispersion, $\mathrm{d}\theta/\mathrm{d}\lambda = 2/(\qty{740}{nm} \times 0.6048) = \qty{4.47e-3}{rad/nm}$, twice the value of the first order lit square on. One pixel spans $1/3014$ rad, so it covers $1/(3014 \times \qty{4.47e-3}{rad/nm}) = \qty{0.074}{nm}$. The D lines lie $0.597/0.074 = 8.0$ pixels apart.
 
-(d) Here $\theta_\mathrm{i} = \theta_\mathrm{L}$, and the D lines leave at the same angle. So $\cos\theta_m = \cos\theta_\mathrm{i}$, and by @eq:grt-virtual-source they seem to come from the slit itself, $L' = L$. A camera focused on the slit draws them sharp without a collimator. With $m = 2$ and $L$ in place of $f_\mathrm{c}$, @eq:grt-slit-width gives $\qty{740}{nm} \times 0.6048 \times 0.1/(2 \times 297) = \qty{0.075}{nm}$, a third of the width for the light square on in the first order. The slant and the order both help.
+(d) Here $\theta_\mathrm{i} = \theta_\mathrm{L}$, and the D lines leave at the same angle. So $\cos\theta_m = \cos\theta_\mathrm{i}$, and by @eq:grt-virtual-source they seem to come from the slit itself, $L_\mathrm{a} = L$. A camera focused on the slit draws them sharp without a collimator. With $m = 2$ and $L$ in place of $f_\mathrm{c}$, @eq:grt-slit-width gives $\qty{740}{nm} \times 0.6048 \times 0.1/(2 \times 297) = \qty{0.075}{nm}$, a third of the width for the light square on in the first order. The slant and the order both help.
 
 (e) The angles depend on $m\lambda$ only, so the first order of $2 \times \qty{589.29}{nm} = \qty{1179}{nm}$ comes back at the same angle. That light is infrared. A phone camera records little light beyond about \qty{700}{nm}, so it does not spoil the photo (@sec:grt-resolving).
+:::
+
+::: hint exr:grt-dvd-littrow
+In (d), the light comes in and goes out at the same angle from the normal. So put $\theta_m = \theta_\mathrm{i}$ in @eq:grt-virtual-source.
 :::

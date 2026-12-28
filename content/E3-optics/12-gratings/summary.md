@@ -22,7 +22,7 @@ title: Summary
 - At steep angles the errors of the ruler count for little, by the factor $\cos^2\theta_1$, and the error of the wavelength counts in full. A green pointer of \qty{532}{nm} is better than a red diode.
 - Under a lamp, a disc sends the wavelength $\lambda = d\sin\theta/m$ to the eye at the angle $\theta$. A CD shows several bands of colour from several orders, and a DVD one broad band at steep angles.
 - A spectrometer sorts the light by its direction with a slit parallel to the lines of the grating. Each wavelength makes its own image of the slit, and these images are the lines of the spectrum.
-- Without a collimator, the light of a slit at the distance $L$ leaves the grating as if from $L' = L\cos^2\theta_m/\cos^2\theta_\mathrm{i}$. This distance differs from colour to colour. A camera focused on one colour then blurs the others. With the slit in the focal plane of a collimator, every colour is sharp at infinity.
+- Without a collimator, the light of a slit at the distance $L$ leaves the grating as if from $L_\mathrm{a} = L\cos^2\theta_m/\cos^2\theta_\mathrm{i}$. This distance differs from colour to colour. A camera focused on one colour then blurs the others. With the slit in the focal plane of a collimator, every colour is sharp at infinity.
 - A slit of width $w$ in the focal plane of a collimator of focal length $f_\mathrm{c}$ draws lines $\Delta\lambda_\mathrm{s} = (d\cos\theta_\mathrm{i}/m)(w/f_\mathrm{c})$ wide. The angle at which the camera looks does not change this. Without a collimator $L$ takes the place of $f_\mathrm{c}$, and the slit of A1 gives \qty{1.05}{nm}. A slit \qty{0.1}{mm} wide behind a lens of reading glasses of \qty{333}{mm}, lit square on, gives \qty{0.222}{nm}.
 - A camera close to the grating sees a strip $D/\cos\theta_m$ of it through its pupil, so $\mathcal{R} = mD/(d\cos\theta_m)$. One pixel covers $\delta\lambda_\mathrm{px} = (d\cos\theta_m/m)(p/f)$, and two lines need tops at least two pixels apart.
 - A phone turned to the first order of a DVD lit square on reads \qty{0.1485}{nm} per pixel near the D lines. They lie 4.0 pixels apart, in lines less than two pixels wide, so they show as two.
@@ -64,7 +64,7 @@ title: Summary
 | $X$ | the distance from the hole to a spot on the card | @sec:grt-cd-dvd |
 | $w$ | the width of the slit | @sec:grt-spectrometer |
 | $f_\mathrm{c}$ | the focal length of the collimator | @sec:grt-spectrometer |
-| $L'$ | the distance from which a diffracted beam seems to come | @sec:grt-spectrometer |
+| $L_\mathrm{a}$ | the distance from which a diffracted beam seems to come | @sec:grt-spectrometer |
 | $\Delta\lambda_\mathrm{s}$ | the range of wavelengths that the image of the slit covers | @sec:grt-spectrometer |
 | $D$ | the diameter of the pupil of the camera | @sec:grt-spectrometer |
 | $p$ | the size of a pixel | @sec:grt-spectrometer |

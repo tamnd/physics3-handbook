@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E3-optics/12-gratings/07-grt-misconceptions.md
-source_hash: "1cb973d3"
+source_hash: "5651d1a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có năm ý sai về cách tử và quang phổ khá phổ biến. Mỗi ý dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:grt-prism (Cách tử hoạt động như lăng kính)
-Cả hai đều trải ánh sáng trắng thành các màu, nhưng theo thứ tự ngược nhau và vì những lí do khác nhau. Lăng kính bẻ ánh sáng tím nhiều nhất, vì chiết suất của thủy tinh lớn hơn với sóng ngắn. Cách tử làm ánh sáng đỏ lệch nhiều nhất, vì $\sin\theta_m$ tăng theo $\lambda$ (@eq:grt-equation). Cách tử còn tạo ra nhiều bậc, và cho một phần ánh sáng đi thẳng, không tách màu, ở bậc 0. Các góc của nó chỉ phụ thuộc vào $d$ và $\lambda$, không chứa tính chất nào của vật liệu.
+Cả hai đều trải ánh sáng trắng thành các màu, nhưng theo thứ tự ngược nhau và vì những lí do khác nhau. Lăng kính bẻ ánh sáng tím nhiều nhất, vì chiết suất của thủy tinh lớn hơn với sóng ngắn. Cách tử làm ánh sáng đỏ lệch nhiều nhất, vì $\sin\theta_m$ tăng theo $\lambda$ (@eq:grt-equation). Cách tử còn tạo ra nhiều bậc, và cho một phần ánh sáng đi thẳng, không tách màu, ở bậc 0. Các góc của nó chỉ phụ thuộc vào $d$ và $\lambda$, không chứa tính chất nào của vật liệu (@sec:grt-equation).
 :::
 
 ::: misconception mis:grt-more-lines (Càng nhiều vạch trên milimét thì phân giải càng tốt)

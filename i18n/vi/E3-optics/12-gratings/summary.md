@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/12-gratings/summary.md
-source_hash: "0e8178c9"
+source_hash: "dcd0a405"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ reviewed_by: ""
 - Ở góc lớn, sai số của thước ít ảnh hưởng nhờ thừa số $\cos^2\theta_1$, còn sai số của bước sóng ảnh hưởng trọn vẹn. Bút laser lục \qty{532}{nm} tốt hơn laser điốt đỏ.
 - Dưới ngọn đèn, đĩa gửi bước sóng $\lambda = d\sin\theta/m$ tới mắt ở góc $\theta$. Đĩa CD cho thấy nhiều dải màu từ nhiều bậc, còn đĩa DVD cho thấy một dải rộng ở góc lớn.
 - Máy quang phổ phân loại ánh sáng theo hướng bằng một khe song song với các vạch của cách tử. Mỗi bước sóng tạo một ảnh riêng của khe, và các ảnh này là các vạch của quang phổ.
-- Khi không có ống chuẩn trực, ánh sáng từ khe ở cách một khoảng $L$ rời cách tử như thể đến từ $L' = L\cos^2\theta_m/\cos^2\theta_\mathrm{i}$. Khoảng cách này thay đổi theo màu. Camera lấy nét vào một màu thì làm nhòe các màu khác. Khi khe nằm ở mặt phẳng tiêu của ống chuẩn trực, mọi màu đều nét ở vô cực.
+- Khi không có ống chuẩn trực, ánh sáng từ khe ở cách một khoảng $L$ rời cách tử như thể đến từ $L_\mathrm{a} = L\cos^2\theta_m/\cos^2\theta_\mathrm{i}$. Khoảng cách này thay đổi theo màu. Camera lấy nét vào một màu thì làm nhòe các màu khác. Khi khe nằm ở mặt phẳng tiêu của ống chuẩn trực, mọi màu đều nét ở vô cực.
 - Khe có độ rộng $w$ ở mặt phẳng tiêu của ống chuẩn trực có tiêu cự $f_\mathrm{c}$ vẽ ra các vạch rộng $\Delta\lambda_\mathrm{s} = (d\cos\theta_\mathrm{i}/m)(w/f_\mathrm{c})$. Góc nhìn của camera không làm thay đổi độ rộng này. Khi không có ống chuẩn trực, $L$ thay cho $f_\mathrm{c}$, và khe của A1 cho \qty{1.05}{nm}. Khe rộng \qty{0.1}{mm} đặt sau một mắt kính lão \qty{333}{mm}, với ánh sáng tới vuông góc, cho \qty{0.222}{nm}.
 - Camera đặt sát cách tử thấy một dải $D/\cos\theta_m$ của cách tử qua đồng tử của nó, nên $\mathcal{R} = mD/(d\cos\theta_m)$. Một điểm ảnh phủ $\delta\lambda_\mathrm{px} = (d\cos\theta_m/m)(p/f)$, và đỉnh của hai vạch phải cách nhau ít nhất hai điểm ảnh.
 - Điện thoại xoay về bậc một của đĩa DVD được chiếu vuông góc đọc \qty{0.1485}{nm} mỗi điểm ảnh gần hai vạch D. Hai vạch cách nhau 4,0 điểm ảnh, mỗi vạch rộng chưa tới hai điểm ảnh, nên chúng hiện thành hai.
@@ -68,7 +68,7 @@ reviewed_by: ""
 | $X$ | khoảng cách từ lỗ tới một chấm sáng trên tấm bìa | @sec:grt-cd-dvd |
 | $w$ | độ rộng của khe | @sec:grt-spectrometer |
 | $f_\mathrm{c}$ | tiêu cự của ống chuẩn trực | @sec:grt-spectrometer |
-| $L'$ | khoảng cách mà chùm nhiễu xạ dường như đến từ đó | @sec:grt-spectrometer |
+| $L_\mathrm{a}$ | khoảng cách mà chùm nhiễu xạ dường như đến từ đó | @sec:grt-spectrometer |
 | $\Delta\lambda_\mathrm{s}$ | khoảng bước sóng mà ảnh của khe phủ | @sec:grt-spectrometer |
 | $D$ | đường kính đồng tử của camera | @sec:grt-spectrometer |
 | $p$ | kích thước một điểm ảnh | @sec:grt-spectrometer |

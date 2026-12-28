@@ -5,7 +5,7 @@ title: Misconceptions
 Five wrong ideas about gratings and spectra are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:grt-prism (A grating works like a prism)
-Both spread white light into colours, but in opposite orders and for different reasons. A prism bends violet light most, because the index of glass is higher for short waves. A grating turns red light most, since $\sin\theta_m$ grows with $\lambda$ (@eq:grt-equation). A grating also makes several orders, and it sends part of the light straight on, uncoloured, in the order 0. Its angles follow from $d$ and $\lambda$ only, with no property of a material in them.
+Both spread white light into colours, but in opposite orders and for different reasons. A prism bends violet light most, because the index of glass is higher for short waves. A grating turns red light most, since $\sin\theta_m$ grows with $\lambda$ (@eq:grt-equation). A grating also makes several orders, and it sends part of the light straight on, uncoloured, in the order 0. Its angles follow from $d$ and $\lambda$ only, with no property of a material in them (@sec:grt-equation).
 :::
 
 ::: misconception mis:grt-more-lines (More lines per millimetre always resolve better)

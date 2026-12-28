@@ -1,7 +1,7 @@
 ---
 title: Máy quang phổ
 source: content/E3-optics/12-gratings/04-grt-spectrometer.md
-source_hash: "8a08bff6"
+source_hash: "d8402849"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,15 +21,15 @@ Hai máy quang phổ cách tử nhìn từ trên xuống, hình vẽ không theo
 ::: derivation der:grt-virtual-source (Chùm nhiễu xạ dường như đến từ đâu)
 Giữ bước sóng cố định, và cho hướng tới thay đổi một góc nhỏ $\Delta\theta_\mathrm{i}$. Vế trái của @eq:grt-equation phải luôn bằng $m\lambda$, nên $d\cos\theta_m\,\Delta\theta_m = d\cos\theta_\mathrm{i}\,\Delta\theta_\mathrm{i}$. Vậy hướng ra thay đổi một góc
 $$ \Delta\theta_m = \frac{\cos\theta_\mathrm{i}}{\cos\theta_m}\,\Delta\theta_\mathrm{i} . $$ {#eq:grt-slit-angle}
-Giờ lấy hai tia từ cùng một điểm của khe, tới cách tử ở hai chỗ cách nhau một khoảng nhỏ $\Delta x$. Theo phương ngang chùm, chúng cách nhau $\Delta x\cos\theta_\mathrm{i}$, nên hướng của chúng lệch nhau $\Delta\theta_\mathrm{i} = \Delta x\cos\theta_\mathrm{i}/L$. Sau cách tử, chúng cách nhau $\Delta x\cos\theta_m$ theo phương ngang chùm. Kéo dài ngược lại, hai tia gặp nhau ở khoảng cách $L' = \Delta x\cos\theta_m/\Delta\theta_m$ tính từ cách tử. Thay $\Delta\theta_m$ và $\Delta\theta_\mathrm{i}$ vào:
-$$ L' = L\,\frac{\cos^2\theta_m}{\cos^2\theta_\mathrm{i}} . $$ {#eq:grt-virtual-source}
+Giờ lấy hai tia từ cùng một điểm của khe, tới cách tử ở hai chỗ cách nhau một khoảng nhỏ $\Delta x$. Theo phương ngang chùm, chúng cách nhau $\Delta x\cos\theta_\mathrm{i}$, nên hướng của chúng lệch nhau $\Delta\theta_\mathrm{i} = \Delta x\cos\theta_\mathrm{i}/L$. Sau cách tử, chúng cách nhau $\Delta x\cos\theta_m$ theo phương ngang chùm. Kéo dài ngược lại, hai tia gặp nhau ở khoảng cách $L_\mathrm{a} = \Delta x\cos\theta_m/\Delta\theta_m$ tính từ cách tử. Thay $\Delta\theta_m$ và $\Delta\theta_\mathrm{i}$ vào:
+$$ L_\mathrm{a} = L\,\frac{\cos^2\theta_m}{\cos^2\theta_\mathrm{i}} . $$ {#eq:grt-virtual-source}
 :::
 
 Vậy camera thấy mỗi màu đến từ một khoảng cách riêng. Lấy đĩa DVD được chiếu vuông góc và khe ở $L = \qty{297}{mm}$. Khi đó hai vạch D, ở $52{,}8^\circ$, dường như đến từ \qty{109}{mm}. Vạch lam của thủy ngân ở \qty{436}{nm} dường như đến từ \qty{194}{mm}, còn ánh sáng đỏ \qty{700}{nm} đến từ \qty{31}{mm}. Mỗi lần camera chỉ lấy nét được ở một khoảng cách. Với điện thoại của Chương 4, lấy nét sai một điôp làm nhòe vạch trên $\qty{2.36}{mm} \times \qty{1}{m^{-1}} = \qty{2.36e-3}{rad}$, tức 7 điểm ảnh. Đặt ống kính cách đĩa DVD \qty{1}{cm} và lấy nét vào hai vạch D. Khi đó vạch ở \qty{436}{nm} bị nhòe trên 25 điểm ảnh, còn H$\alpha$ ở \qty{656}{nm} trên 37 điểm ảnh.
 
-Ống chuẩn trực chữa được điều này. Khi khe nằm ở mặt phẳng tiêu của nó, $L$ là vô cùng, và theo @eq:grt-virtual-source, $L'$ cũng vô cùng với mọi màu. Camera lấy nét ở vô cực khi đó vẽ mọi vạch đều sắc nét.
+Ống chuẩn trực chữa được điều này. Khi khe nằm ở mặt phẳng tiêu của nó, $L$ là vô cùng, và theo @eq:grt-virtual-source, $L_\mathrm{a}$ cũng vô cùng với mọi màu. Camera lấy nét ở vô cực khi đó vẽ mọi vạch đều sắc nét.
 
-Kính quang phổ của A1 không có ống chuẩn trực, và nó cũng không cần (@sec:spc-dvd-lab). Ánh sáng của nó tới đĩa DVD dưới góc $45^\circ$, nên $\cos^2\theta_\mathrm{i} = 1/2$ và $L' = 2L\cos^2\theta_m$. Camera của nó nhìn gần pháp tuyến, nơi các vạch ra trong khoảng từ $-9{,}2^\circ$ tới $13{,}8^\circ$. Với $L = \qty{150}{mm}$, $L'$ nằm trong khoảng từ 283 tới \qty{300}{mm} với mọi màu. Nên chỉ một vị trí lấy nét là đủ cho tất cả.
+Kính quang phổ của A1 không có ống chuẩn trực, và nó cũng không cần (@sec:spc-dvd-lab). Ánh sáng của nó tới đĩa DVD dưới góc $45^\circ$, nên $\cos^2\theta_\mathrm{i} = 1/2$ và $L_\mathrm{a} = 2L\cos^2\theta_m$. Camera của nó nhìn gần pháp tuyến, nơi các vạch ra trong khoảng từ $-9{,}2^\circ$ tới $13{,}8^\circ$. Với $L = \qty{150}{mm}$, $L_\mathrm{a}$ nằm trong khoảng từ 283 tới \qty{300}{mm} với mọi màu. Nên chỉ một vị trí lấy nét là đủ cho tất cả.
 
 Ở cả hai dụng cụ, chỉ một điều về khe là quan trọng. Đó là góc mà độ rộng $w$ của khe chắn khi nhìn từ cách tử. Với ống chuẩn trực tiêu cự $f_\mathrm{c}$, góc đó là $w/f_\mathrm{c}$, còn khi không có ống chuẩn trực thì là $w/L$.
 
@@ -66,7 +66,7 @@ Khác với độ rộng do khe, @eq:grt-pixel có chứa $\cos\theta_m$. Nên c
 ::: example ex:grt-phone-dispersion (Máy quang phổ điện thoại, tính bằng nanômét trên điểm ảnh)
 Ánh sáng tới vuông góc lên một đĩa DVD có $d = \qty{740}{nm}$. Một camera điện thoại có $f = \qty{4.25}{mm}$, f/1,8 và các điểm ảnh cách nhau \qty{1.41}{\micro m} nhìn vào bậc một của hai vạch D. Tìm bước tăng của bước sóng từ một điểm ảnh sang điểm ảnh kế tiếp, và hai vạch D cách nhau bao nhiêu điểm ảnh. So sánh với các độ rộng mà đồng tử và khe thêm vào. Khe rộng \qty{0.1}{mm}, đặt ở mặt phẳng tiêu của ống chuẩn trực \qty{333}{mm}.
 
-*Ước lượng.* Ống kính trải khoảng 3000 điểm ảnh cho mỗi radian. Bậc nằm gần $53^\circ$, nơi độ tán sắc khoảng $1/(\qty{740}{nm} \times 0{,}6) = \qty{1/450}{rad/nm}$. Vậy mỗi nanômét ứng với khoảng 7 điểm ảnh.
+*Ước lượng.* Ống kính trải khoảng 3000 điểm ảnh cho mỗi radian. Bậc nằm gần $53^\circ$, nơi độ tán sắc khoảng $1/(\qty{740}{nm} \times 0{,}6) = \qty{0.0022}{rad/nm}$. Vậy mỗi nanômét ứng với khoảng 7 điểm ảnh.
 
 *Lời giải.* Trung bình của hai vạch D là \qty{589.29}{nm}, nên $\sin\theta_1 = 589{,}29/740 = 0{,}79634$, $\theta_1 = 52{,}78^\circ$ và $\cos\theta_1 = 0{,}6048$. Ống kính có $f/p = \qty{4.25}{mm}/\qty{1.41}{\micro m} = 3014$ điểm ảnh. Theo @eq:grt-pixel,
 $$ \delta\lambda_\mathrm{px} = \frac{\qty{740}{nm} \times 0.6048}{3014} = \qty{0.1485}{nm} . $$
@@ -79,7 +79,7 @@ Khi đó mỗi vạch trên ảnh rộng chưa tới hai điểm ảnh ở nửa
 
 ## Hiệu chuẩn
 
-Ảnh cho ta điểm ảnh, nhưng ta cần bước sóng. Mối liên hệ giữa hai thứ cần bốn con số: $d$, góc của camera, tiêu cự tính bằng điểm ảnh và điểm ảnh của trục. Không con số nào được biết chính xác. Các rãnh ghi của đĩa DVD có thể lệch khỏi \qty{740}{nm} tới \qty{30}{nm} [@ecma267], và điện thoại được xoay bằng tay. Vì vậy ta xác định mối liên hệ bằng **hiệu chuẩn máy quang phổ**. Ta chụp các vạch đã biết bước sóng và khớp mối liên hệ với chúng. Đèn huỳnh quang cho năm vạch sắc nét của thủy ngân, từ \qty{404.66}{nm} tới \qty{579.07}{nm} trong không khí [@kramida2026].
+Ảnh cho ta điểm ảnh, nhưng ta cần bước sóng. Mối liên hệ giữa hai thứ cần bốn con số: $d$, góc của camera, tiêu cự tính bằng điểm ảnh và điểm ảnh của trục. Không con số nào được biết chính xác. Các rãnh ghi của đĩa DVD có thể lệch khỏi \qty{740}{nm} tới \qty{30}{nm} [@ecma267], và điện thoại được xoay bằng tay. Vì vậy ta xác định mối liên hệ bằng hiệu chuẩn máy quang phổ. Ta chụp các vạch đã biết bước sóng và khớp mối liên hệ với chúng. Đèn huỳnh quang cho năm vạch sắc nét của thủy ngân, từ \qty{404.66}{nm} tới \qty{579.07}{nm} trong không khí [@kramida2026].
 
 A1 khớp một đường thẳng, $\lambda = \bar{\lambda} + k(x - \bar{x})$, cho camera nhìn dọc theo pháp tuyến (@eq:spc-lab-line). Với camera xoay về một bậc ra dưới góc lớn, như thế chưa đủ tốt. Gọi $\theta_\mathrm{c}$ là góc giữa trục camera và pháp tuyến của cách tử. Khi đó một điểm ảnh ở vị trí $x$, đếm dọc theo một hàng, nhìn theo hướng $\theta = \theta_\mathrm{c} + \psi$. Ở đây $\tan\psi = (x - x_0)/f$, với $x_0$ là điểm ảnh của trục và $f$ là tiêu cự tính bằng điểm ảnh. Cả thừa số $\cos\theta$ của @eq:grt-pixel lẫn độ dốc của $\tan\psi$ đều thay đổi trên khắp ảnh. Với camera ở $50^\circ$, đường thẳng qua năm vạch thủy ngân lệch khỏi chúng tới \qty{2.3}{nm}.
 
