@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.04pt" height="135.04pt" viewBox="0 0 381.04 135.04">
 <!-- figure f6-02-unbinned from figs/F6/f6-02-unbinned.py, function unbinned; fig:lik-unbinned -->
-<metadata id="m3-figure">{"name": "f6-02-unbinned", "source": "figs/F6/f6-02-unbinned.py", "function": "unbinned", "labels": ["fig:lik-unbinned"], "sha256": "c5ebab8f446b0937273c5563ebb4bc6f3f3ad78c307a58b40f7ddcdff954e836", "sidecar": "d40b4bfcae6a81ba2b16a55bcbf41e7e6acbaadecfe5296b73a6a4189a1e0d83", "alt": "Two graphs. (a) The log-likelihood at the best fraction, minus its top, against the peak position M from 110 to 150 GeV. It is flat at minus 3.1 on both sides, a dashed line marks that level, and near 125 GeV it rises to a single smooth top at 124.6 GeV, marked by a dot; a small bump near 145 GeV reaches minus 1.7. (b) The fitted peak position against the width of the bins from 0.5 to 5 GeV, five dots: 124.6, 125.0, 124.8, 123.1 and 125.8 GeV, around a horizontal line at the unbinned 124.6 GeV."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-unbinned", "source": "figs/F6/f6-02-unbinned.py", "function": "unbinned", "labels": ["fig:lik-unbinned"], "sha256": "20520ba09f30d964ce541a528524231a86dc9da951d54100d12504ed55b5245a", "sidecar": "d40b4bfcae6a81ba2b16a55bcbf41e7e6acbaadecfe5296b73a6a4189a1e0d83", "alt": "Two graphs. (a) The log-likelihood at the best fraction, minus its top, against the peak position M from 110 to 150 GeV. It is flat at minus 3.1 on both sides, a dashed line marks that level, and near 125 GeV it rises to a single smooth top at 124.6 GeV, marked by a dot; a small bump near 145 GeV reaches minus 1.7. (b) The fitted peak position against the width of the bins from 0.5 to 5 GeV, five dots: 124.6, 125.0, 124.8, 123.1 and 125.8 GeV, around a horizontal line at the unbinned 124.6 GeV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,7 +296,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -65.77 L 221.84 -65.77 " transform="matrix(0.993, 0, 0, -0.993, -0.66, 2.229)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -44 L 221.84 -44 " transform="matrix(0.993, 0, 0, -0.993, -0.66, 2.229)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -22.22 L 221.84 -22.22 " transform="matrix(0.993, 0, 0, -0.993, -0.66, 2.229)"/>
-<path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 220.34 -51.88 L 338.2 -51.88 " transform="matrix(0.993, 0, 0, -0.993, -0.66, 2.229)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 220.34 -51.88 L 338.2 -51.88 " transform="matrix(0.993, 0, 0, -0.993, -0.66, 2.229)"/>
 <path fill="#1f2328" d="M 230.64 54.7 C 230.64 53.55 229.71 52.62 228.57 52.62 C 227.42 52.62 226.49 53.55 226.49 54.7 C 226.49 55.84 227.42 56.77 228.57 56.77 C 229.71 56.77 230.64 55.84 230.64 54.7 Z M 230.64 54.7 "/>
 <path fill="#1f2328" d="M 241.09 46.25 C 241.09 45.1 240.16 44.17 239.01 44.17 C 237.86 44.17 236.93 45.1 236.93 46.25 C 236.93 47.4 237.86 48.33 239.01 48.33 C 240.16 48.33 241.09 47.4 241.09 46.25 Z M 241.09 46.25 "/>
 <path fill="#1f2328" d="M 262 50.39 C 262 49.24 261.07 48.31 259.92 48.31 C 258.77 48.31 257.84 49.24 257.84 50.39 C 257.84 51.54 258.77 52.46 259.92 52.46 C 261.07 52.46 262 51.54 262 50.39 Z M 262 50.39 "/>

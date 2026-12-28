@@ -1,6 +1,6 @@
 """B2, Chapter 1, fig:enu-opening (index). The primary power of one person in 2025 in ten countries and the world,
-as horizontal bars in watts: the total energy supply per person of data/B2/owid-energy (the method of physical energy
-content of the Statistical Review of 2026) times 1000/8760. A dashed line marks 96.9 W, the power of 2000 kcal of
+as horizontal bars in watts: the total energy supply per person of data/B2/owid-energy (physical energy content, the
+count of the catalog of Our World in Data) times 1000/8760. A dashed line marks 96.9 W, the power of 2000 kcal of
 food a day. The asserts check the numbers of the text."""
 
 import os

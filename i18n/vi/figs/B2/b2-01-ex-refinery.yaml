@@ -1,0 +1,9 @@
+# The labels of figs/B2/b2-01-ex-refinery.py in Vietnamese.
+'crude oil': 'dầu thô'
+'668 057 TJ': '668 057 TJ'
+'620 729 TJ': '620 729 TJ'
+'refineries': 'nhà máy lọc dầu'
+'rejected 47 328 TJ': 'thải bỏ 47 328 TJ'
+'oil products': 'sản phẩm dầu'
+? 'A Sankey diagram of one node, drawn to scale. A band labelled crude oil 668 057 TJ enters at the left and meets a black bar labelled refineries. A band labelled oil products 620 729 TJ leaves at the right. A thin grey band labelled rejected 47 328 TJ turns up out of the node.'
+: 'Giản đồ Sankey của một nút, vẽ đúng tỉ lệ. Một dải ghi dầu thô 668 057 TJ đi vào từ bên trái và gặp một vạch đen ghi nhà máy lọc dầu. Một dải ghi sản phẩm dầu 620 729 TJ đi ra bên phải. Một dải xám mảnh ghi thải bỏ 47 328 TJ rẽ lên khỏi nút.'

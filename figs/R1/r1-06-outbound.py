@@ -48,4 +48,4 @@ def outbound(c):
     c.text((XP_MEET, CTP_MEET), "meeting", pos="above", gap=4)
     c.text((-0.8 * 9.0, 9.0), "Earth", pos="below left", gap=4)
     c.text((-9.0, CTP_TURN + 9.0 / 0.97561), "traveller", pos="above right", color="accent", gap=4)
-    c.text((X_STAR0, 0.0), "star", pos="above right", gap=3)
+    c.text((X_STAR0 - BETA * 1.5, 1.5), "star", pos="above right", gap=3)

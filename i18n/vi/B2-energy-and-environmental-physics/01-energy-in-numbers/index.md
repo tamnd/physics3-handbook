@@ -1,7 +1,7 @@
 ---
 title: Năng lượng qua những con số
 source: content/B2-energy-and-environmental-physics/01-energy-in-numbers/index.md
-source_hash: "e85154de"
+source_hash: "b0b8d26c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mỗi ngày một người ăn khoảng 2000 kilôcalo. Chia đều cho 24 giờ
 
 Tất cả công suất ấy đi đâu là câu hỏi của chương này. Nó không nằm trong cơ thể của mỗi người. Phần lớn được đốt trong nhà máy điện, động cơ, lò nung và bếp. Một phần lớn rời khỏi chúng dưới dạng nhiệt trước khi làm được việc gì mà con người cần. Để lần theo nó, chúng ta cần những con số so sánh được với nhau: năng lượng của một bữa ăn, một bình xăng, một nhà máy điện và cả một nước.
 
-Chương này xây dựng những con số đó. Trước hết là các đơn vị mà thống kê năng lượng dùng, và cách đổi năng lượng của một năm ra số oát cho mỗi người. Sau đó bạn đọc các số liệu thật của thế giới, Việt Nam và các nước khác, từ 1965 tới 2025. Cuối cùng, năng lượng của một nước được tách thành năng lượng sơ cấp, cuối cùng và hữu ích. Bạn sẽ thấy rằng ngay cả cách đếm năng lượng sơ cấp cũng phụ thuộc vào việc chọn phương pháp.
+Chương này xây dựng những con số đó. Trước hết là các đơn vị mà thống kê năng lượng dùng, và cách đổi năng lượng của một năm ra số oát cho mỗi người. Sau đó bạn đọc các số liệu thật của thế giới, Việt Nam và các nước khác, từ 1965 tới 2025. Tiếp theo, năng lượng của một nước được tách thành năng lượng sơ cấp, cuối cùng và hữu ích, và bạn sẽ thấy rằng ngay cả cách đếm năng lượng sơ cấp cũng phụ thuộc vào việc chọn phương pháp. Cuối cùng, bạn lần theo mọi dòng năng lượng của Việt Nam trên một giản đồ, tự làm các ước lượng, và đo điện năng của một ngôi nhà.
 
 ## Mục tiêu
 
@@ -24,7 +24,10 @@ Sau chương này bạn có thể:
 - đổi năng lượng của một nước ra công suất cho mỗi người, và so sánh nó với công suất của thức ăn, có ghi năm và nguồn của số liệu;
 - đọc sự tăng trưởng của năng lượng và điện năng của Việt Nam từ năm 1965, và nói được một giá trị trung bình của cả nước che giấu điều gì;
 - phân biệt năng lượng sơ cấp, cuối cùng và hữu ích, và lần theo một kilôoát giờ từ than tới nước nóng cùng với phần mất mát ở mỗi bước;
-- giải thích phương pháp thay thế và phương pháp hàm lượng năng lượng vật lí, và tính tỉ trọng của một nguồn theo cả hai cách.
+- giải thích phương pháp thay thế và phương pháp hàm lượng năng lượng vật lí, và tính tỉ trọng của một nguồn theo cả hai cách;
+- đọc và vẽ giản đồ Sankey của một nước từ cân bằng năng lượng của nó, và kiểm tra rằng mỗi nút bảo toàn năng lượng;
+- ước lượng năng lượng của một chuyến đi, một lần tắm hay một chuyến bay, sai không quá hai lần, và đối chiếu ước lượng với một giá trị trung bình;
+- đo điện năng của một ngôi nhà trong một ngày, và so sánh với giá trị trung bình của cả nước.
 
 ## Bạn đã sẵn sàng chưa?
 

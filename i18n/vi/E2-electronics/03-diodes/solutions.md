@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/03-diodes/solutions.md
-source_hash: "55b7952d"
+source_hash: "f0b6c97e"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,13 @@ reviewed_by: ""
 2. Giá trị đỉnh là $\sqrt{2} \times \qty{220}{V} = \qty{311}{V}$, và $\tfrac12 CV^2 = \tfrac12 \times 10^{-5} \times 311^2 = \qty{0.48}{J}$.
 3. Hiệu điện thế trên mỗi vòng dây là $\omega B_0 A/\sqrt2$. Với ít vòng dây hơn, mỗi vòng phải chịu hiệu điện thế lớn hơn, nên từ trường trong lõi phải dao động với biên độ lớn hơn, vượt quá mức $\qty{1.2}{T}$ mà ở đó sắt bị bão hoà. Một lõi nhỏ hơn ở $\qty{50}{Hz}$ cần nhiều vòng dây hơn, chứ không phải ít hơn.
 4. Điốt Schottky tiêu hao $\qty{0.45}{V} \times \qty{3.0}{A} = \qty{1.35}{W}$, bằng 9 % công suất ra $\qty{15}{W}$. Tranzito tiêu hao $(\qty{3.0}{A})^2 \times \qty{0.010}{Ω} = \qty{0.09}{W}$.
+:::
+
+::: answer chk:dio-zener-led
+1. Điện trở chịu $\qty{12}{V} - \qty{5.1}{V} = \qty{6.9}{V}$ và có dòng $\qty{6.9}{mA}$, tất cả đi qua điốt. Điốt tiêu thụ $\qty{6.9}{mA} \times \qty{5.1}{V} = \qty{35}{mW}$.
+2. $R = (\qty{5.0}{V} - \qty{2.4}{V})/\qty{10}{mA} = \qty{260}{Ω}$. Giá trị thông dụng $\qty{270}{Ω}$ cho $\qty{2.6}{V}/\qty{270}{Ω} = \qty{9.6}{mA}$.
+3. $\qty{1240}{eV nm}/\qty{940}{nm} = \qty{1.32}{eV}$, nên điện áp thuận vào khoảng $\qty{1.3}{V}$.
+4. Dòng điện là $0{,}2 \times \qty{75}{\mu A} = \qty{15}{\mu A}$. Nó cho $\qty{71}{mV}$ trên $\qty{4.7}{kΩ}$ và $\qty{1.5}{V}$ trên $\qty{100}{kΩ}$; điốt vẫn còn $\qty{3.5}{V}$ điện áp ngược.
 :::
 
 ## Bài tập
@@ -186,4 +193,86 @@ Hãy thiết kế cho trường hợp xấu nhất: giá trị đỉnh khi đi�
 (b) Hao phí giảm $\qty{0.80}{W} - \qty{0.04}{W} = \qty{0.76}{W}$, còn $\qty{0.60}{W}$. Hiệu suất trở thành $\qty{10}{W}/\qty{10.6}{W} = 0{,}94$, tức 94 %.
 
 (c) Toàn bộ công suất hao phí biến thành nhiệt trong các linh kiện, và nhiệt phải thoát ra qua lớp vỏ nhựa, vốn dẫn nhiệt kém. Mỗi oát hao phí làm bên trong nóng thêm nhiều kelvin. Hao phí ít hơn nghĩa là bộ sạc mát hơn và bền hơn, hoặc vỏ nhỏ hơn mà nhiệt độ vẫn như cũ.
+:::
+
+::: answer exr:dio-led-battery
+(a) $\qty{120}{Ω}$. (b) Khoảng $\qty{5}{mA}$. (c) $\qty{6.7}{mA}$, giảm một phần ba; trên $\qty{5.0}{V}$ chỉ giảm một phần tám.
+:::
+
+::: solution exr:dio-led-battery
+(a) $R = (\qty{3.0}{V} - \qty{1.8}{V})/\qty{10}{mA} = \qty{120}{Ω}$, một giá trị thông dụng.
+
+(b) $(\qty{2.4}{V} - \qty{1.8}{V})/\qty{120}{Ω} = \qty{5.0}{mA}$, bằng một nửa. Ở nửa dòng điện, LED cần hiệu điện thế nhỏ hơn một chút, theo mô hình là khoảng $\qty{1.73}{V}$, nên dòng điện gần $\qty{5.6}{mA}$ hơn.
+
+(c) $(\qty{3.0}{V} - \qty{2.2}{V})/\qty{120}{Ω} = \qty{6.7}{mA}$, kém $\qty{10}{mA}$ một phần ba. Trên $\qty{5.0}{V}$, cũng LED ấy chỉ giảm một phần tám. Độ thay đổi $\Delta V_\mathrm{F}$ làm dòng điện đổi một lượng $\Delta V_\mathrm{F}/R$, còn bản thân dòng điện là $(V_\mathrm{s} - V_\mathrm{F})/R$. Tỉ số của chúng là $\Delta V_\mathrm{F}/(V_\mathrm{s} - V_\mathrm{F})$: phần hiệu điện thế nguồn đặt lên điện trở càng lớn thì độ thay đổi càng nhỏ. Cái giá phải trả là công suất tiêu hao trên điện trở.
+:::
+
+::: answer exr:dio-zener-design
+(a) $\qty{380}{Ω}$; chọn $\qty{330}{Ω}$. (b) $\qty{69}{mW}$; từ $\qty{5.8}{mA}$ đến $\qty{13.6}{mA}$. (c) $\qty{63}{mV}$. (d) Khoảng $\qty{60}{h}$.
+:::
+
+::: solution exr:dio-zener-design
+(a) Ở $\qty{7.0}{V}$, điện trở phải cho qua $\qty{2.0}{mA} + \qty{3.0}{mA} = \qty{5.0}{mA}$ khi chịu $\qty{1.9}{V}$, nên $R \le \qty{1.9}{V}/\qty{5.0}{mA} = \qty{380}{Ω}$. Giá trị thông dụng ngay dưới là $\qty{330}{Ω}$, cho $\qty{5.8}{mA}$ ở $\qty{7.0}{V}$ và để lại $\qty{3.8}{mA}$ cho điốt.
+
+(b) Điốt tiêu thụ nhiều nhất khi pin mới và không có tải: $(\qty{9.6}{V} - \qty{5.1}{V})/\qty{330}{Ω} = \qty{13.6}{mA}$, và $\qty{13.6}{mA} \times \qty{5.1}{V} = \qty{69}{mW}$, thấp hơn nhiều so với $\qty{500}{mW}$. Pin cung cấp đúng dòng điện qua điện trở, từ $\qty{13.6}{mA}$ khi mới đến $\qty{5.8}{mA}$ khi gần hết, bất kể tải lấy bao nhiêu.
+
+(c) Đầu ra thấy $\qty{330}{Ω}$ mắc song song với $\qty{35}{Ω}$, tức $\qty{31.6}{Ω}$. Tải thay đổi $\qty{2.0}{mA}$ làm điện áp ra dịch đi $\qty{2.0}{mA} \times \qty{31.6}{Ω} = \qty{63}{mV}$.
+
+(d) Pin cung cấp trung bình khoảng $\qty{10}{mA}$, nên $\qty{600}{mA h}$ dùng được khoảng $\qty{60}{h}$, chừng hai ba ngày. Dòng điện chạy suốt, cả khi cảm biến ngủ và gần như không cần gì. Nguồn chuẩn cho một cảm biến như vậy phải chỉ tốn vài micrôampe, chứ không phải vài miliampe.
+:::
+
+::: answer exr:dio-led-colour
+(a) $\qty{1.91}{eV}$, $\qty{2.00}{eV}$ và $\qty{2.19}{eV}$; các hiệu là $\qty{-0.11}{V}$, $\qty{0.00}{V}$ và $\qty{+0.21}{V}$. (b) Đến khoảng $\qty{0.2}{V}$. (c) Khoảng $\qty{2.1}{V}$.
+:::
+
+::: solution exr:dio-led-colour
+(a) Với $hc = \qty{1240}{eV nm}$: $1240/648 = 1{,}91$, $1240/620 = 2{,}00$ và $1240/565 = 2{,}19$, tính bằng electronvôn. Điện áp thuận trừ đi các giá trị này là $\qty{1.8}{V} - \qty{1.91}{V} = \qty{-0.11}{V}$, $\qty{2.0}{V} - \qty{2.00}{V} = \qty{0.00}{V}$ và $\qty{2.4}{V} - \qty{2.19}{V} = \qty{+0.21}{V}$.
+
+(b) Quy tắc đúng đến khoảng $\qty{0.2}{V}$, cỡ một phần mười hiệu điện thế. LED đỏ thứ nhất phát photon có năng lượng lớn hơn $eV_\mathrm{F}$; nhiệt của tinh thể bù phần chênh lệch. LED xanh lục cần nhiều hơn năng lượng photon của nó, vì một phần hiệu điện thế rơi trên điện trở của tinh thể.
+
+(c) $\qty{1240}{eV nm}/\qty{590}{nm} = \qty{2.10}{eV}$, nên vào khoảng $\qty{2.1}{V}$, nằm giữa LED đỏ và LED xanh lục.
+:::
+
+::: answer exr:dio-photodiode-voc
+(b) $I_\mathrm{S} = \qty{5.7e-11}{A}$; $\qty{0.24}{V}$ ở $\qty{10}{lx}$ và $\qty{0.42}{V}$ ở $\qty{10}{klx}$. (c) $\qty{0.63}{A/W}$; 0,82 số photon.
+:::
+
+::: hint exr:dio-photodiode-voc
+Khi không có gì nối vào, dòng điện tổng qua điốt bằng không: dòng thuận của lớp chuyển tiếp phải bằng $I_\mathrm{ph}$. Với câu (c), dòng điện $I$ mang $I/e$ electron mỗi giây, còn chùm sáng công suất $P$ mang $P\lambda/(hc)$ photon mỗi giây.
+:::
+
+::: solution exr:dio-photodiode-voc
+(a) Dòng điện đi ra khỏi điốt bằng dòng thuận của lớp chuyển tiếp trừ đi dòng do ánh sáng, $I_\mathrm{S}(\mathrm{e}^{V/V_\mathrm{T}} - 1) - I_\mathrm{ph}$. Khi không có gì nối vào, dòng này bằng không, nên $\mathrm{e}^{V_\mathrm{oc}/V_\mathrm{T}} = I_\mathrm{ph}/I_\mathrm{S} + 1$ và $V_\mathrm{oc} = V_\mathrm{T}\ln(I_\mathrm{ph}/I_\mathrm{S} + 1)$. Khi $I_\mathrm{ph} \gg I_\mathrm{S}$, số hạng $1$ không đáng kể, và ánh sáng mạnh gấp mười thì hiệu điện thế tăng thêm $V_\mathrm{T}\ln 10 = \qty{59.2}{mV}$ ở $\qty{25}{°C}$.
+
+(b) $I_\mathrm{S} = \qty{47}{\mu A}/(\mathrm{e}^{0{,}350/0{,}02569} - 1) = \qty{47}{\mu A}/(8{,}25 \times 10^{5}) = \qty{5.7e-11}{A}$. Ở $\qty{10}{lx}$, $I_\mathrm{ph} = \qty{0.75}{\mu A}$ và $V_\mathrm{oc} = \qty{25.69}{mV} \times \ln(1{,}32 \times 10^{4}) = \qty{0.24}{V}$. Ở $\qty{10}{klx}$, $I_\mathrm{ph} = \qty{750}{\mu A}$ và $V_\mathrm{oc} = \qty{25.69}{mV} \times \ln(1{,}32 \times 10^{7}) = \qty{0.42}{V}$. Ánh sáng mạnh gấp nghìn lần chỉ thêm ba lần $\qty{59}{mV}$.
+
+(c) Cửa sổ nhận $\qty{1}{mW/cm^2} \times \qty{0.075}{cm^2} = \qty{75}{\mu W}$, nên điốt cho $\qty{47}{\mu A}/\qty{75}{\mu W} = \qty{0.63}{A/W}$. Một photon $\qty{950}{nm}$ mang $\qty{1240}{eV nm}/\qty{950}{nm} = \qty{1.31}{eV}$. Nếu mỗi photon cho một electron, một oát sẽ cho $1/\qty{1.31}{V} = \qty{0.77}{A}$. Điốt cho $0{,}63/0{,}77 = 0{,}82$ lượng đó: cứ năm photon thì bốn photon giải phóng được một electron đến được các chân điốt.
+:::
+
+::: answer exr:dio-lab-resolution
+(a) $\qty{3.3}{\mu A}$, $\pm 15$ %. (b) Khoảng $\qty{7.7}{mV}$. (c) Khoảng 6 % và $\qty{3}{mV}$. (d) Dưới $\qty{20}{mV}$, sai số của dòng điện vượt quá 10 %.
+:::
+
+::: solution exr:dio-lab-resolution
+(a) $I = \qty{33}{mV}/\qty{10}{kΩ} = \qty{3.3}{\mu A}$. Mỗi số đọc có thể lệch $\qty{2.4}{mV}$, nên hiệu có thể lệch đến $\qty{4.8}{mV}$, tức 15 % của $\qty{33}{mV}$.
+
+(b) Sai số 15 % của $I$ là sai số $0{,}15$ của $\ln I$. Dọc theo đường đặc trưng, nó ứng với $nV_\mathrm{T} \times 0{,}15 = 2{,}0 \times \qty{25.7}{mV} \times 0{,}15 = \qty{7.7}{mV}$ hiệu điện thế, một sai số lớn so với các điểm khác.
+
+(c) Hai sai số độc lập $\qty{1.5}{mV}$ cho $\sqrt2 \times \qty{1.5}{mV} = \qty{2.1}{mV}$ ở hiệu, tức 6 % của $\qty{33}{mV}$. Sai số này ứng với $2{,}0 \times \qty{25.7}{mV} \times 0{,}064 = \qty{3.3}{mV}$ dọc theo đường đặc trưng.
+
+(d) Với sai số $\qty{2.1}{mV}$, một hiệu dưới $\qty{20}{mV}$ cho dòng điện với sai số hơn 10 %. Những điểm như vậy kéo lệch đường khớp nhiều hơn là giúp ích. Các dòng lớn hơn lấy từ loạt đo với $\qty{1.0}{kΩ}$, khi hiệu đủ lớn.
+:::
+
+::: answer exr:dio-lab-fit
+(a) $n = 2{,}05$ từ cả hai cặp. (b) Khoảng $\qty{9}{nA}$. (c) $n = 2{,}01$ đến $2{,}02$. (d) $n$ tăng 1 %, thành $2{,}07$; các dòng điện cũng tăng 1 %.
+:::
+
+::: solution exr:dio-lab-fit
+(a) Theo @eq:dio-voltage, $n = \Delta V_\mathrm{D}/(V_\mathrm{T}\ln(I_2/I_1))$. Dòng thứ nhất và thứ ba cho $\qty{0.237}{V}/(\qty{25.69}{mV} \times \ln 90{,}9) = 2{,}046$. Dòng thứ hai và thứ tư cho $\qty{0.221}{V}/(\qty{25.69}{mV} \times \ln 66{,}2) = 2{,}052$. Làm tròn, cả hai đều là $2{,}05$.
+
+(b) Với $n = 2{,}046$ từ cặp thứ nhất, $I_\mathrm{S} = I\,\mathrm{e}^{-V_\mathrm{D}/(nV_\mathrm{T})} = \qty{300}{\mu A} \times \mathrm{e}^{-0{,}548/(2{,}046 \times 0{,}02569)} = \qty{8.9}{nA}$, gần với $\qty{8.2}{nA}$ của đường khớp qua cả bảy dòng.
+
+(c) Ở $\qty{30}{°C}$, $V_\mathrm{T} = \qty{25.69}{mV} \times 303{,}15/298{,}15 = \qty{26.12}{mV}$. Cùng một độ dốc khi đó cho $n = 2{,}046 \times 25{,}69/26{,}12 = 2{,}01$ từ cặp thứ nhất và $2{,}052 \times 25{,}69/26{,}12 = 2{,}02$ từ cặp thứ hai.
+
+(d) Mọi hiệu điện thế đều bị đọc thấp đi 1 %, theo tỉ số $4{,}95/5{,}00$. Các hiệu của $V_\mathrm{D}$ tăng 1 %, nên $n$ tăng 1 %, thành $2{,}07$. Các dòng điện cũng tăng 1 %, nhưng tỉ số giữa chúng không đổi. Sai số của nguồn là sai số về thang đo của $n$, và vì thế bài thực hành đo hiệu điện thế nguồn.
 :::

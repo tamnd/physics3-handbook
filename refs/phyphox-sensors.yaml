@@ -6,4 +6,4 @@ url: https://phyphox.org/sensors/
 year: 2026
 accessed: 2026-12-28
 open: true
-note: The page of phyphox on the sensors that the app can read. Its part "The coordinate system" says that the z axis is perpendicular to the screen and points out of it, the x axis points to the right and the y axis points up along the long side of a phone held upright. S15 Chapter 6 uses it in lab:imp-drop, where the phone lies flat with its screen up.
+note: The page of phyphox on the sensors that the app can read. Its part "The coordinate system" says that the z axis is perpendicular to the screen and points out of it, the x axis points to the right and the y axis points up along the long side of a phone held upright. S15 Chapter 6 uses it in lab:imp-drop, where the phone lies flat with its screen up. F4 Chapter 12 uses the same axes in lab:tns-phone-inertia, where the gyroscope times the twists of a phone hung on two threads.

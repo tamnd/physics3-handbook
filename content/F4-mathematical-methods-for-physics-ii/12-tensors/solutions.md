@@ -36,6 +36,24 @@ title: Solutions
 3. All the stresses go as $p$, so every entry falls to $0.6$ of its value: \qty{24.75}{MPa} along the axis and \qty{49.5}{MPa} round the can, and still no shear.
 :::
 
+::: answer chk:tns-media
+1. Along $x_2$. It is a principal axis, so $\mathbf{q} = (0, -6.21\,\partial_2T, 0)$, straight down the slope.
+2. The ratio of the half axes is $\sqrt{10.4/6.21} = 1.29$, so the ellipse is $13/1.29 = \qty{10.0}{mm}$ wide.
+3. The molecules point every way, and the mean of their tables is $\alpha\,\delta_{ij}$ with $\alpha = (\alpha_\parallel + 2\alpha_\perp)/3$, the same in all directions. The gas has one index for every field.
+:::
+
+::: answer chk:tns-invariants
+1. The trace is \qty{100}{MPa} and the determinant $80\times 20 - 40^2 = 0$. So $\lambda^2 - 100\lambda = 0$, and the principal stresses are \qty{100}{MPa} and $0$.
+2. No. A turn about $x_3$ leaves it as it is, but a turn about $x_1$ mixes the entries $2$ and $3$ and gives entries off the diagonal. A cubic crystal needs three equal entries. The table suits a crystal with one special axis, such as quartz.
+3. The torque is the cross product of two vectors, a pseudovector. In $\mathbf{L}\cdot\boldsymbol{\omega}$ both factors take the sign $\det\mathsf{R}$ in a mirror, and the two signs cancel: it is a true scalar, twice the kinetic energy.
+:::
+
+::: answer chk:tns-phone-lab
+1. The period goes as $1/d$, so it halves: $0.98/2 = \qty{0.49}{s}$.
+2. All the periods are taken with the same $m$, $g$, $d$ and $\ell$, so each moment is the same factor times $T^2$. The rule for the diagonal is a sum of moments, and the factor cancels from both sides.
+3. $\tan\theta = 0.50$, so $\theta = 26.6^\circ$.
+:::
+
 ## The opening
 
 ::: answer exr:tns-predict-check
@@ -264,4 +282,125 @@ $$ \tau = -(\sigma_{11} - \sigma_{22})\sin\theta\cos\theta + \sigma_{12}(\cos^2\
 (b) $(\sigma_\mathrm{n} - \sigma_\mathrm{c})^2 + \tau^2 = (\sigma_\mathrm{d}\cos 2\theta + \sigma_{12}\sin 2\theta)^2 + (-\sigma_\mathrm{d}\sin 2\theta + \sigma_{12}\cos 2\theta)^2 = \sigma_\mathrm{d}^2 + \sigma_{12}^2$, since the cross terms cancel.
 
 (c) $\sigma_\mathrm{c} = \qty{61.875}{MPa}$, $\sigma_\mathrm{d} = \qty{-20.625}{MPa}$ and $\sigma_{12} = 0$, so the circle runs from \qty{41.25}{MPa} to \qty{82.5}{MPa} on the axis. The normal of the scratch at $30^\circ$ is at $\theta = 120^\circ$, and @eq:tns-mohr gives $\sigma_\mathrm{n} = 61.875 + 20.625\times 0.5 = \qty{72.2}{MPa}$ and $\tau = 20.625\times\sin 240^\circ = \qty{-17.9}{MPa}$; the sign only says that the shear points back from the direction $90^\circ$ ahead of the normal. The scratch along the axis has $\theta = 90^\circ$, the right end of the circle, $(82.5, 0)$. The two points are $60^\circ$ apart on the circle, twice the $30^\circ$ between the scratches.
+:::
+
+## Tensors of a medium
+
+::: answer exr:tns-wax
+(a) \qty{9.27}{mm}. (b) A circle. (c) $1.21$.
+:::
+
+::: solution exr:tns-wax
+(a) The half axes are in the ratio $\sqrt{10.4/6.21} = 1.294$, the long one along the axis. So the ellipse is $12.0/1.294 = \qty{9.27}{mm}$ wide.
+
+(b) Every direction in the face of a plate cut across the axis is at right angles to the axis and has $k_\perp$. The equation of @sec:tns-media becomes that of glass, and the wax melts in a circle.
+
+(c) The ratio of the half axes is $\sqrt{k_\parallel/k_\perp} = 1.10$, so $k_\parallel/k_\perp = 1.10^2 = 1.21$.
+:::
+
+::: answer exr:tns-heat-angle
+(b) $\beta = 52.3^\circ$, and the largest angle is $14.6^\circ$.
+:::
+
+::: solution exr:tns-heat-angle
+(a) With $x_1$ along the axis, $-\nabla T = G(\cos\beta, \sin\beta)$, and @eq:tns-conduction gives $\mathbf{q} = G(k_\parallel\cos\beta,\ k_\perp\sin\beta)$. So $\tan\gamma = k_\perp\sin\beta/(k_\parallel\cos\beta) = (k_\perp/k_\parallel)\tan\beta$.
+
+(b) Write $r = k_\perp/k_\parallel$ and $t = \tan\beta$. The angle is $f = \beta - \arctan(rt)$, and
+$$ \frac{\mathrm{d}f}{\mathrm{d}\beta} = 1 - \frac{r\,(1 + t^2)}{1 + r^2t^2} = 0 \quad\Longrightarrow\quad 1 + r^2t^2 = r + rt^2 \quad\Longrightarrow\quad (1 - r)(1 - rt^2) = 0 . $$
+With $r \ne 1$, $t^2 = 1/r$, so $\tan\beta = \sqrt{k_\parallel/k_\perp}$. For quartz $\tan\beta = \sqrt{10.4/6.21} = 1.294$ and $\beta = 52.3^\circ$. Then $\tan\gamma = \sqrt{6.21/10.4} = 0.773$, $\gamma = 37.7^\circ$, and the largest angle is $14.6^\circ$, a little more than the $14.2^\circ$ of @ex:tns-quartz-heat.
+
+(c) $\mathbf{q}\cdot(-\nabla T) = G^2(k_\parallel\cos^2\beta + k_\perp\sin^2\beta)$, positive because both conductivities are positive. The flow may run off the slope, but never has a part up it. The rate at which a flow of heat makes entropy is $\mathbf{q}\cdot(-\nabla T)/T^2$ for each cubic metre, and the second law demands that it be positive for every slope. So every conductivity tensor has $n_ik_{ij}n_j > 0$ for every direction.
+:::
+
+::: answer exr:tns-gas-average
+(b) $\tfrac{1}{3}(\alpha_\parallel + 2\alpha_\perp)\,\delta_{ij}$. (c) \qty{7.61}{W/(m K)}.
+:::
+
+::: solution exr:tns-gas-average
+(a) The change $n_1 \to -n_1$ takes the set of all directions to itself and changes the sign of $n_1n_2$ and $n_1n_3$, so their means are zero, and in the same way the mean of $n_2n_3$. The means of $n_1^2$, $n_2^2$ and $n_3^2$ are equal, since no axis is special, and they add up to the mean of $n_in_i = 1$. So each is $1/3$, and the mean of $n_in_j$ is $\delta_{ij}/3$.
+
+(b) The mean of $\alpha_\perp\delta_{ij} + (\alpha_\parallel - \alpha_\perp)\,n_in_j$ is $\alpha_\perp\delta_{ij} + (\alpha_\parallel - \alpha_\perp)\,\delta_{ij}/3 = \tfrac{1}{3}(\alpha_\parallel + 2\alpha_\perp)\,\delta_{ij}$, a third of the trace times $\delta_{ij}$.
+
+(c) The mean of $n_ik_{ij}n_j$ is $k_{ij}\delta_{ij}/3 = k_{ii}/3 = (10.4 + 6.21 + 6.21)/3 = \qty{7.61}{W/(m K)}$.
+:::
+
+## Invariants
+
+::: answer exr:tns-invariants-phone
+(a) \qty{3.852e-4}{kg m^2} and \qty{2.300e-8}{kg^2 m^4}. (b) \qty{3.113e-4}{kg m^2} and \qty{7.39e-5}{kg m^2}. (c) \qty{7.69e-4}{kg m^2}.
+:::
+
+::: solution exr:tns-invariants-phone
+(a) The trace is $1.191\times 10^{-4} + 2.661\times 10^{-4} = \qty{3.852e-4}{kg m^2}$. The determinant is $1.191\times 10^{-4}\times 2.661\times 10^{-4} - (9.322\times 10^{-5})^2 = 3.169\times 10^{-8} - 0.869\times 10^{-8} = \qty{2.300e-8}{kg^2 m^4}$.
+
+(b) The principal moments are the roots of $\lambda^2 - J_1\lambda + J_2 = 0$:
+$$ \lambda = 1.926\times 10^{-4} \pm \sqrt{(1.926\times 10^{-4})^2 - 2.300\times 10^{-8}} = (1.926 \pm 1.187)\times 10^{-4}\,\unit{kg m^2} , $$
+which gives \qty{3.113e-4}{kg m^2} and \qty{7.39e-5}{kg m^2}, the $I_2$ and $I_1$ of @ex:tns-phone. The determinant is also $I_1I_2 = 7.39\times 10^{-5}\times 3.113\times 10^{-4} = 2.30\times 10^{-8}$.
+
+(c) $3.852\times 10^{-4} + 3.84\times 10^{-4} = \qty{7.69e-4}{kg m^2}$, the same as $I_1 + I_2 + I_3$.
+:::
+
+::: answer exr:tns-cubic
+(a) $T'_{11} = T_{22}$, $T'_{12} = -T_{21}$, $T'_{13} = T_{23}$, $T'_{23} = -T_{13}$. (b) $T_{ij} = T\,\delta_{ij}$. (c) A turn of the axes by $120^\circ$ moves the point of Mohr's circle by $240^\circ$, so the radius must be zero. (d) A half turn moves the point by $360^\circ$, back to where it was, whatever the table.
+:::
+
+::: solution exr:tns-cubic
+(a) The rows of $\mathsf{R}$ are the new axes in the old ones:
+$$ \mathsf{R} = \begin{pmatrix} 0 & 1 & 0 \\ -1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} . $$
+So $R_{12} = 1$, $R_{21} = -1$, $R_{33} = 1$, and @eq:tns-tensor-rule gives $T'_{11} = R_{12}R_{12}T_{22} = T_{22}$, $T'_{12} = R_{12}R_{21}T_{21} = -T_{21}$, $T'_{13} = R_{12}R_{33}T_{23} = T_{23}$ and $T'_{23} = R_{21}R_{33}T_{13} = -T_{13}$. Likewise $T'_{22} = T_{11}$ and $T'_{33} = T_{33}$.
+
+(b) $\mathsf{T}' = \mathsf{T}$ needs $T_{11} = T_{22}$, $T_{12} = -T_{21} = -T_{12}$, so $T_{12} = 0$, and $T_{13} = T_{23} = -T_{13}$, so $T_{13} = T_{23} = 0$. The quarter turn about $x_1$ gives in the same way $T_{22} = T_{33}$ and $T_{23} = 0$. The table is $T\,\delta_{ij}$, with $T = T_{11}$.
+
+(c) In the block across the axis, turn the axes by $\phi$. By @eq:tns-mohr the point $(k'_{11}, k'_{12})$ runs round a circle with its centre at $(k_{11} + k_{22})/2$ and the radius $\sqrt{(k_{11} - k_{22})^2/4 + k_{12}^2}$, through the angle $2\phi$. A third of a turn moves it by $240^\circ$. If the table is to stay the same, the point must come back to where it was, and a turn of $240^\circ$ round a circle does that only if the radius is zero. So $k_{11} = k_{22} = k_\perp$ and $k_{12} = 0$.
+
+(d) A half turn gives $2\phi = 360^\circ$, and every point of the circle comes back to itself. The half turn puts no condition on the block, so a crystal with only half-turn symmetry can have three different principal conductivities.
+:::
+
+::: answer exr:tns-pseudo
+(a) $\mathbf{a}\times\mathbf{b} = (6, -3, 1)$, and the cross product of the images is $(6, 3, -1)$. (b) It takes the factor $\det\mathsf{R} = -1$. (c) $\mathrm{d}\boldsymbol{\ell}$ and the force are vectors, $\mathbf{B}$ is a pseudovector.
+:::
+
+::: solution exr:tns-pseudo
+(a) $\mathbf{a}\times\mathbf{b} = (2\times 3 - 0\times 1,\ 0\times 0 - 1\times 3,\ 1\times 1 - 2\times 0) = (6, -3, 1)$. The images are $(-1, 2, 0)$ and $(0, 1, 3)$, and their cross product is $(2\times 3 - 0,\ 0 - (-1)\times 3,\ -1\times 1 - 0) = (6, 3, -1)$. @eq:tns-pseudo gives $\det\mathsf{R}\,\mathsf{R}\,(6, -3, 1) = -(-6, -3, 1) = (6, 3, -1)$, the same.
+
+(b) In the mirror $\mathbf{a}$ becomes $\mathsf{R}\mathbf{a}$ and $\mathbf{b}\times\mathbf{c}$ becomes $\det\mathsf{R}\,\mathsf{R}(\mathbf{b}\times\mathbf{c})$. A turn or a mirror keeps dot products, since $\mathsf{R}^\mathsf{T}\mathsf{R} = 1$, so the product becomes $\det\mathsf{R}\;\mathbf{a}\cdot(\mathbf{b}\times\mathbf{c}) = -\mathbf{a}\cdot(\mathbf{b}\times\mathbf{c})$. Three edges that make a right-handed box make a left-handed one in the mirror.
+
+(c) $\mathrm{d}\boldsymbol{\ell}$ points along the current and $\hat{\mathbf{r}}$ from the wire to the point, so both are vectors. Their cross product, and so $\mathbf{B}$, is a pseudovector. The force is the cross product of the vector $\mathrm{d}\boldsymbol{\ell}_2$ and the pseudovector $\mathbf{B}$, so it takes the factor $\det\mathsf{R}$ twice and is a vector, as a force must be.
+:::
+
+## The lab
+
+::: answer exr:tns-amplitude
+(c) By \qty{0.19}{\%} and by \qty{0.76}{\%}. (d) Yes.
+:::
+
+::: solution exr:tns-amplitude
+(a) Each lower end is $d/2$ from the upright line, so a twist by $\phi$ moves it along the chord $2(d/2)\sin(\phi/2) = d\sin(\phi/2)$. It rises by $d^2\sin^2(\phi/2)/(2\ell) = d^2(1 - \cos\phi)/(4\ell)$, and the whole phone with it, so $U = mgd^2(1 - \cos\phi)/(4\ell)$.
+
+(b) $-\mathrm{d}U/\mathrm{d}\phi = -mgd^2\sin\phi/(4\ell)$, which for small $\phi$ is $-mgd^2\phi/(4\ell)$, the torque of @sec:tns-phone-lab.
+
+(c) A pendulum of length $L$ has $U = mgL(1 - \cos\phi)$, the same form. A twist of $10^\circ$ is $0.1745$ rad, and $0.1745^2/16 = 0.0019$, so the period grows by \qty{0.19}{\%}. A twist of $20^\circ$ gives $0.349^2/16 = 0.0076$, \qty{0.76}{\%}.
+
+(d) Yes. \qty{0.19}{\%} is below the error of a period read from the gyroscope, and the twists are about the same for all four periods, so the factor nearly cancels from @eq:tns-lab-periods.
+:::
+
+::: answer exr:tns-other-corner
+(b) \qty{0.0382}{s^2}. (c) $0.72^\circ$. (d) $I_{11} = \qty{7.50e-5}{kg m^2}$, $I_{22} = \qty{3.09e-4}{kg m^2}$, $I_{12} = \qty{2.92e-6}{kg m^2}$.
+:::
+
+::: hint exr:tns-other-corner
+The corner B is the corner A with $\theta$ replaced by $-\theta$. The phone and the threads are the same for all four periods, so each moment is the same factor times $T^2$, and you can work in $\unit{s^2}$ until part (d).
+:::
+
+::: solution exr:tns-other-corner
+(a) The upright lines are $\hat{\mathbf{n}}_\mathrm{A} = (\cos\theta, \sin\theta)$ and $\hat{\mathbf{n}}_\mathrm{B} = (\cos\theta, -\sin\theta)$ in the face. By @eq:tns-moment-axis
+$$ I_\mathrm{A} = I_{11}\cos^2\theta + I_{22}\sin^2\theta + 2I_{12}\sin\theta\cos\theta , \qquad I_\mathrm{B} = I_{11}\cos^2\theta + I_{22}\sin^2\theta - 2I_{12}\sin\theta\cos\theta . $$
+
+(b) The difference is $I_\mathrm{A} - I_\mathrm{B} = 4I_{12}\sin\theta\cos\theta$, and $\sin\theta\cos\theta = 0.3927$ for $\theta = 25.9^\circ$. In units of $\unit{s^2}$, $T_\mathrm{A}^2 - T_\mathrm{B}^2 = 1.5926 - 1.5326 = 0.0600$, so $I_{12} = 0.0600/(4\times 0.3927) = \qty{0.0382}{s^2}$. The mean, $(T_\mathrm{A}^2 + T_\mathrm{B}^2)/2 = \qty{1.5626}{s^2}$, agrees with $0.8095\times 0.990^2 + 0.1905\times 2.010^2 = \qty{1.5630}{s^2}$ to \qty{0.03}{\%}, as the rule demands.
+
+(c) By the rule for the principal axes of @eq:tns-principal-stress, $\tan 2\theta_\mathrm{p} = 2I_{12}/(I_{11} - I_{22}) = 0.0764/(0.9801 - 4.0401) = -0.0250$. So $2\theta_\mathrm{p} = -1.43^\circ$ and $\theta_\mathrm{p} = -0.72^\circ$: the axis of the smallest moment is turned by $0.72^\circ$ from the long edge, toward $-x$, the side of B.
+
+(d) By @eq:tns-bifilar each moment is $T^2$ times
+$$ \frac{mgd^2}{16\pi^2\ell} = \frac{\qty{0.171}{kg}\times\qty{9.81}{m/s^2}\times(\qty{0.060}{m})^2}{16\pi^2\times\qty{0.50}{m}} = \qty{7.65e-5}{kg m^2/s^2} . $$
+So $I_{11} = 0.9801\times 7.65\times 10^{-5} = \qty{7.50e-5}{kg m^2}$, $I_{22} = 4.0401\times 7.65\times 10^{-5} = \qty{3.09e-4}{kg m^2}$ and $I_{12} = 0.0382\times 7.65\times 10^{-5} = \qty{2.92e-6}{kg m^2}$. The product of inertia is only \qty{1}{\%} of the difference $I_{22} - I_{11}$, yet it moves the two diagonal periods \qty{2}{\%} apart.
 :::

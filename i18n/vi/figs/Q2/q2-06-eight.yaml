@@ -1,0 +1,10 @@
+# The labels of figs/Q2/q2-06-eight.py in Vietnamese.
+'$0.500$': '$0{,}500$'
+'$0.524$': '$0{,}524$'
+'$0.568$': '$0{,}568$'
+'$0.598$': '$0{,}598$'
+'$0.707$': '$0{,}707$'
+'$1.500$': '$1{,}500$'
+'$1.670$': '$1{,}670$'
+'$2.627$': '$2{,}627$'
+'Eight columns. On top the shapes of eight wave functions, below them bars for the product of the spreads. The first five shapes have one hill, and their bars are 0.500, 0.524, 0.568, 0.598 and 0.707, near a dashed line at one half. The last three have nodes, and their bars are 1.500, 1.670 and 2.627.': 'Tám cột. Ở trên là hình dạng của tám hàm sóng, ở dưới là các thanh cho tích của hai độ tản. Năm hình đầu có một cái bướu, và các thanh của chúng là 0,500; 0,524; 0,568; 0,598 và 0,707, ở gần một đường đứt nét tại một nửa. Ba hình cuối có nút, và các thanh của chúng là 1,500; 1,670 và 2,627.'

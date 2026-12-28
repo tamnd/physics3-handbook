@@ -16,9 +16,13 @@ Paul Langevin told the story of the traveller at a congress of philosophy in Bol
 In the 1950s the philosopher Herbert Dingle argued in letters to Nature that the result must be wrong, since each twin could treat the other as the one that moved. Many physicists replied, with the asymmetry of the turn and with diagrams like @fig:twn-jump. The flights of atomic clocks of 1971 put the effect beyond doubt.
 :::
 
+::: note {for=history}
+Joseph Hafele, of Washington University in St. Louis, and Richard Keating, of the Time Service Division of the US Naval Observatory, flew their four clocks in October 1971 [@hafele1972a; @hafele1972b]. The clocks travelled on regular airliners, and the second paper notes that the effects can be seen with fairly cheap airline flights and with caesium clocks on sale to anyone. Before the flights the authors showed that clocks on airliners would gain or lose enough to be measured, and that the gap between a trip east and a trip west would test the effect of speed. The second paper ends: "there seems to be little basis for further arguments about whether clocks will indicate the same time after a round trip, for we find that they do not."
+:::
+
 ## Where it goes
 
-The rest of the chapter lets the twins send each other a signal once a year, and counts the signals that each receives. The counts agree with the clocks and show no jump at the turn. Atomic clocks flown round the Earth, muons in a storage ring and the clocks of the satellites of GPS show the effect in real clocks. A lab times a trip on foot. Chapter 7 uses the proper time to define the four-velocity, $dx^\mu/d\tau$. Chapter 12 follows a rocket with a constant proper acceleration and finds the times of a trip across the galaxy. General relativity adds gravity, under which clocks at different heights run at different rates.
+Chapter 7 uses the proper time to define the four-velocity, $dx^\mu/d\tau$. Chapter 10 finds the factor $\kappa$ of the signals again as the Doppler shift of light, at any angle. Chapter 12 follows a rocket with a constant proper acceleration and finds the times of a trip across the galaxy. It also finds the rate $gh/c^2$ of a clock at a height, which @sec:twn-clocks-flown took as given, and adds up both effects on a clock of GPS. General relativity, in R2, treats gravity in full, and the clocks of GPS need it.
 
 ## Other books
 

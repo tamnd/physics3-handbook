@@ -1,6 +1,6 @@
 """F4, Chapter 12, fig:tns-spin. The phone spun about two axes in the plane of its face, omega = 10 rad/s.
 
-The phone is drawn to 10 units per metre, its long edge along x; omega is drawn 0.95 units long and L to 600 units
+The phone is drawn to 14 units per metre, its long edge along x; omega is drawn 1.25 units long and L to 600 units
 per kg m^2/s. (a) omega along the long edge, a principal axis: L = I1 omega = 7.39e-4 kg m^2/s, along omega.
 (b) omega along the diagonal of the face, 25.9 degrees from the long edge: L = (I1 omega cos, I2 omega sin) =
 (6.65e-4, 1.36e-3) kg m^2/s, 63.9 degrees from the long edge and 38.0 degrees off the spin. The moving figure
@@ -15,7 +15,7 @@ from _f4_12 import DIAG, PA, PB, PI1, PI2, phone
 
 from phb.figlib import FULL, figure, style
 
-S, KL, W, KW = 10.0, 600.0, 10.0, 0.95
+S, KL, W, KW = 14.0, 600.0, 10.0, 1.25
 
 
 def spin(deg):
@@ -56,7 +56,7 @@ def spins(a, b):
     b.label(w, "\\boldsymbol{\\omega}", pos="right", gap=2)
     b.arrow((0, 0), lv, color="accent", width=style.CURVE)
     b.label(lv, "\\mathbf{L}", pos="right", gap=3)
-    b.path([(0, 0), (0.95, 0)], color="muted", width=style.CONSTR, dash="dashed")
+    b.path([(0, 0), (1.3, 0)], color="muted", width=style.CONSTR, dash="dashed")
     b.arc((0, 0), 0.62, 0, DIAG, color="ink", width=style.CTRL)
     m = math.radians(DIAG / 2)
     b.label(0.62 * np.array([math.cos(m), math.sin(m)]), f"{DIAG:.1f}^\\circ", pos="right", size="small", gap=2)

@@ -1,0 +1,10 @@
+# The labels of figs/B2/b2-01-lab-sankey.py in Vietnamese.
+'air conditioner 5.20': 'điều hoà 5,20'
+'rest of the home 2.17': 'phần còn lại của nhà 2,17'
+'water heater 1.25': 'bình nóng lạnh 1,25'
+'fridge 1.10': 'tủ lạnh 1,10'
+'cooking 0.88': 'nấu ăn 0,88'
+'meter 10.6': 'công tơ 10,6'
+'kW h in a simulated day': 'kW h trong một ngày mô phỏng'
+? 'A Sankey diagram drawn to scale. One band at the left, labelled meter 10.6 kWh, splits into five bands that end at the right: air conditioner 5.20, rest of the home 2.17, water heater 1.25, fridge 1.10 and cooking 0.88, all in kilowatt-hours. A note says the values are simulated.'
+: 'Giản đồ Sankey vẽ đúng tỉ lệ. Một dải bên trái, ghi công tơ 10,6 kW h, tách thành năm dải kết thúc ở bên phải: điều hoà 5,20; phần còn lại của nhà 2,17; bình nóng lạnh 1,25; tủ lạnh 1,10 và nấu ăn 0,88, tất cả tính bằng kilôoát giờ. Một dòng ghi chú nói rằng các giá trị là mô phỏng.'

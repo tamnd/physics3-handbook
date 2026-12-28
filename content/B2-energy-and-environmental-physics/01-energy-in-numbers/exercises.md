@@ -43,3 +43,45 @@ A country has the primary energy $F$ from fuels, counted the same way by both me
 ::: exercise exr:enu-gas-stove (A kettle or a gas stove) {level=2 kind=computation}
 To boil tea, $\qty{1.0}{kg}$ of water is heated from $\qty{25}{°C}$ to $\qty{100}{°C}$, with $c = \qty{4.19}{kJ/(kg.K)}$. (a) Find the useful energy. (b) Find the primary energy for the electric kettle of @ex:enu-chain, fed by the coal station of $38\,\%$ and the grid of $94\,\%$. (c) A gas stove puts $40\,\%$ of the energy of the gas into the water, a model value. Find the primary energy of the gas. (d) Repeat (b) for a gas power station of $55\,\%$. Say which way of boiling the water uses the least primary energy.
 :::
+
+## Flows, estimates and the lab
+
+::: exercise exr:enu-refinery-node (From crude oil to motion) {level=2 kind=data}
+In 2023 the refineries of Vietnam took in $\qty{668057}{TJ}$ of crude oil and sent out $\qty{620729}{TJ}$ of oil products [@unsd2025balances]. @fig:enu-ex-refinery draws the node. (a) Give both flows in TW h, and find the efficiency of the refineries. (b) A petrol motorbike turns $21\,\%$ of the energy of its fuel into motion, the efficiency of transport in @fig:enu-llnl. Find the part of the crude oil that ends as motion. (c) An electric motorbike turns $80\,\%$ of the electricity from the socket into motion, a model value. It is charged from the fuel power stations of @ex:enu-node through the grid of @sec:enu-flows, which delivers $\qty{252.0}{TW h}$ of each $\qty{277.6}{TW h}$. Find the part of the fuel that ends as motion, and compare the two motorbikes.
+:::
+
+::: figure fig:enu-ex-refinery {fig=b2-01-ex-refinery width=0.6}
+The node of the refineries of Vietnam in 2023, to scale [@unsd2025balances]. Crude oil enters at the left, oil products leave at the right, and a thin grey band of rejected energy turns up.
+:::
+
+::: exercise exr:enu-useful-vn (Useful energy in Vietnam) {level=2 kind=data}
+@fig:enu-ex-useful gives the final energy of each sector of Vietnam in 2023 [@unsd2025balances]. Above each bar it gives the efficiency of the users that the chart of @fig:enu-llnl takes for the United States [@llnl2026flow]. (a) Find the useful energy of each sector. (b) Find the useful energy of the country, as a share of its final energy, $\qty{826.6}{TW h}$, and of its supply, $\qty{1219.3}{TW h}$. (c) Add the energy that the users reject to the $\qty{361.7}{TW h}$ rejected before them. Give the share of the supply that is rejected in all, and compare it with the United States.
+:::
+
+::: figure fig:enu-ex-useful {fig=b2-01-ex-useful width=0.8}
+The final energy of four sectors of Vietnam in 2023, in TW h [@unsd2025balances; @llnl2026flow]. The efficiency of the users of each sector is written above its bar. The efficiencies are those that the Lawrence Livermore National Laboratory takes for the United States.
+:::
+
+::: exercise exr:enu-lab-home (A month of the model home) {level=2 kind=data}
+The model home of @lab:enu-home-day used $\qty{10.6}{kW h}$ on a hot day of June, of which the air conditioner used $\qty{5.20}{kW h}$. @fig:enu-ex-meter shows its meter at 6:00 on 1 June and at 6:00 on 1 July. (a) Find the mean energy of a day of June and compare it with the day of the lab. (b) An inverter air conditioner uses $35\,\%$ less electricity for the same cooling, a model value. Find what it would save in a day like that of the lab, and its share of that day. (c) Take the electricity of one night of the old air conditioner as made by the fuel power stations of @ex:enu-node. It is carried by the grid of @sec:enu-flows, which delivers $\qty{252.0}{TW h}$ of each $\qty{277.6}{TW h}$. Find the fuel that the power stations burn for it.
+:::
+
+::: figure fig:enu-ex-meter {fig=b2-01-ex-meter width=0.7}
+The electricity meter of the model home of the lab at 6:00 on 1 June, $\qty{4826.4}{kW h}$, and at 6:00 on 1 July, $\qty{5130.6}{kW h}$. The readings are simulated.
+:::
+
+::: exercise exr:enu-rice-cooker (A rice cooker that keeps warm) {level=1 kind=computation}
+@fig:enu-ex-cooker shows the power of a rice cooker, a model. It draws $\qty{600}{W}$ for $\qty{30}{min}$ to cook, and then $\qty{40}{W}$ for $\qty{3}{h}$ to keep the rice warm. (a) Find the energy of the cooking, of the keeping warm and of the whole meal. (b) Find the share of the keeping warm. (c) A home of four cooks two such meals a day. Find the energy for each person in a day. Give it as a share of the $\qty{2.34}{kW h}$ of electricity that a person in Vietnam uses at home in a day.
+:::
+
+::: figure fig:enu-ex-cooker {fig=b2-01-ex-cooker width=0.8}
+The power of a model rice cooker against the time: $\qty{600}{W}$ for $\qty{30}{min}$ to cook, then $\qty{40}{W}$ for $\qty{3}{h}$ to keep warm. The area under each part is its energy.
+:::
+
+::: exercise exr:enu-solar-roof (Panels on a roof in Hanoi) {level=2 kind=computation}
+A home in Hanoi puts $\qty{20}{m^2}$ of solar panels on its roof (@fig:enu-ex-roof). The sunlight on a level surface in Hanoi is about $\qty{1330}{kW h/m^2}$ a year [@gsa2026]; take the same on the panels. The panels turn $20\,\%$ of the sunlight into electricity, and the inverter and wires pass on $85\,\%$ of that, both model values. (a) Find the electricity of the roof in a year, and its mean in a day. (b) Compare it with the day of the model home of @lab:enu-home-day. (c) Explain why the roof still cannot run the air conditioner of that home at night without a battery or the grid.
+:::
+
+::: figure fig:enu-ex-roof {fig=b2-01-ex-roof width=0.65}
+A home with $\qty{20}{m^2}$ of solar panels on its roof, not to scale. Sunlight of $\qty{1330}{kW h/m^2}$ a year falls on the panels, which pass $20\,\%$ of it on as electricity. An inverter passes $85\,\%$ of that to the home.
+:::

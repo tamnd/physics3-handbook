@@ -1,0 +1,12 @@
+# The labels of figs/B2/b2-01-node.py in Vietnamese.
+'coal 397.3': 'than 397,3'
+'gas 52.9': 'khí 52,9'
+'biomass 13.6': 'sinh khối 13,6'
+'oil 7.4': 'dầu 7,4'
+'power stations 471.2': 'nhà máy điện 471,2'
+'rejected 316.6': 'thải bỏ 316,6'
+'electricity 154.6': 'điện 154,6'
+'efficiency 0.328': 'hiệu suất 0,328'
+'Vietnam 2023, TW h': 'Việt Nam 2023, TW h'
+? 'A Sankey diagram of one node, drawn to scale, in terawatt-hours. Four bands enter at the left: coal 397.3, gas 52.9, biomass 13.6 and oil 7.4. They join at a black bar labelled power stations 471.2. A band of electricity, 154.6, leaves at the right, and a grey band of rejected energy, 316.6, turns up. The words efficiency 0.328 stand under the electricity.'
+: 'Giản đồ Sankey của một nút, vẽ đúng tỉ lệ, đơn vị teraoát giờ. Bốn dải đi vào từ bên trái: than 397,3; khí 52,9; sinh khối 13,6 và dầu 7,4. Chúng gặp nhau tại một vạch đen ghi nhà máy điện 471,2. Một dải điện, 154,6, đi ra bên phải, và một dải xám năng lượng thải bỏ, 316,6, rẽ lên. Dòng chữ hiệu suất 0,328 nằm dưới dải điện.'
