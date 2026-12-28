@@ -792,6 +792,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the radius of a circle, or the distance of a point from the axis, in m'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the order of a symplectic method'
@@ -1829,6 +1832,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular velocity of a turning body, in rad/s'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the angular frequency of the oscillator'
@@ -2842,6 +2848,9 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular velocity at the start, in rad/s'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: '$\sqrt{g/L}$, the angular frequency of small swings'
@@ -2951,6 +2960,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the length of an arc, in m'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the power of the distance in another law of attraction'
@@ -5222,6 +5234,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the speed of a point of a turning body, in m/s'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the speed of the alpha particle inside the nucleus'
@@ -6986,6 +7001,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular acceleration, in rad/s²'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
         meaning: 'the constant of a bell'
@@ -7220,6 +7238,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the frequency, the number of turns in each second, in Hz'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the frequency of a vibration'
@@ -9110,6 +9131,10 @@ symbols:
     macro: '\Delta\theta'
     meaning: 'the full width of the pattern of a slit at half height'
     volume: Q1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 10
+      - scope: S15/10-turning-motion
+        meaning: 'the angular displacement of a body, in radians (rad)'
   - latex: '\Delta p_y'
     macro: '\Delta p_y'
     meaning: 'the full width of the distribution of $p_y$ at half height'
@@ -13699,6 +13724,11 @@ symbols:
     macro: 'F_W'
     meaning: 'the push of the wall on the top of a ladder, in N'
     concept: static-equilibrium-s15
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 10
+  - latex: 'a_t'
+    macro: 'a_t'
+    meaning: 'the tangential acceleration of a point of a turning body, in m/s²'
     volume: S15
   # M3 Analytical Mechanics, chapter 6
   - latex: 'q^0'
