@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-08-ex-momenta.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'Three curves against the momentum from 0 to 4, all starting at 1. The curve A falls fastest and passes 0.06 at 0.5. The curve for hydrogen, H, passes the same height at 1. The curve B is the widest and passes it at 3. A dashed level line is drawn at this height.': 'Ba đường cong theo động lượng từ 0 đến 4, tất cả bắt đầu ở 1. Đường A giảm nhanh nhất và qua độ cao 0,06 tại 0,5. Đường của hiđrô, H, qua cùng độ cao ấy tại 1. Đường B rộng nhất và qua độ cao ấy tại 3. Một đường đứt nét nằm ngang được vẽ ở độ cao này.'

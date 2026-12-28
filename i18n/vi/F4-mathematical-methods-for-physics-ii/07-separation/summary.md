@@ -38,7 +38,7 @@ reviewed_by: ""
 | $k$ | số sóng $n\pi/L$ của mode, cũng là độ dẫn nhiệt | @sec:sep-modes |
 | $\lambda$ | tốc độ tắt dần $Dk^2$ của mode, cộng thêm $\beta$ trong bài thực hành | @sec:sep-modes |
 | $\lambda_n$ | tốc độ tắt dần $D(n\pi/L)^2$ của mode $n$ | @sec:sep-modes |
-| $\tau_n$ | thời gian để mode $n$ giảm đi $e$ lần | @sec:sep-modes |
+| $\tau_n$ | thời gian để mode $n$ giảm còn $1/e$ | @sec:sep-modes |
 | $b_n$ | trọng số của mode sin thứ $n$ | @sec:sep-modes |
 | $f(x)$ | trạng thái lúc đầu của thanh | @sec:sep-series |
 | $\delta_{mn}$ | delta Kronecker, bằng $1$ khi $m = n$ và $0$ trong các trường hợp khác | @sec:sep-series |

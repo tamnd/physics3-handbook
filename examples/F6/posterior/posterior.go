@@ -104,6 +104,46 @@ func (g Grid) Below(x float64) float64 {
 	return c
 }
 
+// region hpd
+// HPD returns the interval of highest density that holds the probability p: the cells of the largest
+// density, taken in turn until they hold p. For a posterior with one peak the cells touch, and the
+// interval is the shortest one with the probability p.
+func (g Grid) HPD(p float64) (lo, hi float64) {
+	idx := make([]int, len(g.P))
+	for i := range idx {
+		idx[i] = i
+	}
+	sort.SliceStable(idx, func(a, b int) bool { return g.P[idx[a]] > g.P[idx[b]] })
+	lo, hi = math.Inf(1), math.Inf(-1)
+	c := 0.0
+	for _, i := range idx {
+		lo, hi = math.Min(lo, g.X[i]-g.DX/2), math.Max(hi, g.X[i]+g.DX/2)
+		if c += g.P[i] * g.DX; c >= p {
+			break
+		}
+	}
+	return lo, hi
+}
+
+// endregion
+
+// At returns the density at x, linear between the midpoints of the cells and zero outside the grid.
+func (g Grid) At(x float64) float64 {
+	f := (x - g.X[0]) / g.DX
+	if f < -0.5 || f > float64(len(g.X))-0.5 {
+		return 0
+	}
+	i := int(math.Floor(f))
+	switch {
+	case i < 0:
+		return g.P[0]
+	case i >= len(g.X)-1:
+		return g.P[len(g.X)-1]
+	}
+	w := f - float64(i)
+	return (1-w)*g.P[i] + w*g.P[i+1]
+}
+
 // region priors
 // The log of three priors of a Poisson mean, each up to a constant.
 func FlatPrior(mu float64) float64     { return 0 }                   // flat in mu
@@ -160,6 +200,32 @@ func Posterior2(logPost func(x, y float64) float64, xlo, xhi float64, nx int,
 }
 
 // endregion
+
+// region marginal
+// MarginalX returns the posterior of the first parameter by itself: at each X, the density summed over
+// the cells of the second parameter, times their width. The second parameter is integrated out.
+func (g Grid2) MarginalX() Grid {
+	m := Grid{X: g.X, P: make([]float64, len(g.X)), DX: g.DX}
+	for i := range g.P {
+		for j := range g.P[i] {
+			m.P[i] += g.P[i][j] * g.DY
+		}
+	}
+	return m
+}
+
+// endregion
+
+// MarginalY returns the posterior of the second parameter by itself.
+func (g Grid2) MarginalY() Grid {
+	m := Grid{X: g.Y, P: make([]float64, len(g.Y)), DX: g.DY}
+	for i := range g.P {
+		for j := range g.P[i] {
+			m.P[j] += g.P[i][j] * g.DX
+		}
+	}
+	return m
+}
 
 // Mode returns the cell of the largest density.
 func (g Grid2) Mode() (x, y float64) {
@@ -309,3 +375,49 @@ func LogLikeSN(sn []SN) func(delta, q0 float64) float64 {
 func H0(delta, m float64) float64 {
 	return 70 * math.Pow(10, (m-M70-delta)/5)
 }
+
+// region lab
+// MSH0ES is the absolute magnitude of a type Ia supernova that the SH0ES team calibrated with Cepheids
+// (Riess and others, 2022), and USH0ES its uncertainty.
+const (
+	MSH0ES = -19.253
+	USH0ES = 0.027
+)
+
+// PostH0 returns the posterior of H0 on n cells from lo to hi, with a flat prior on H0. The likelihood
+// of the supernovae enters through delta, the posterior of the offset with q0 integrated out. The
+// absolute magnitude has a Gaussian prior of mean m and width um, and is integrated out on nm cells
+// across six widths on either side.
+func PostH0(delta Grid, m, um, lo, hi float64, n, nm int) Grid {
+	dm := 12 * um / float64(nm)
+	return Posterior(func(h float64) float64 {
+		s := 0.0
+		for k := 0; k < nm; k++ {
+			mk := m - 6*um + (float64(k)+0.5)*dm
+			z := (mk - m) / um
+			s += delta.At(mk-M70-5*math.Log10(h/70)) * math.Exp(-z*z/2)
+		}
+		return math.Log(s)
+	}, lo, hi, n)
+}
+
+// endregion
+
+// region update
+// GammaUpdate returns the posterior of a Poisson mean for a gamma prior of shape a and rate b: the
+// prior times the likelihood of the counts is the gamma density of shape a plus the sum of the counts,
+// and rate b plus their number. Its mean is a/b, and its standard deviation is sqrt(a)/b.
+func GammaUpdate(a, b float64, counts []int) (shape, rate float64) {
+	shape, rate = a, b
+	for _, k := range counts {
+		shape += float64(k)
+		rate++
+	}
+	return shape, rate
+}
+
+// endregion
+
+// UpdateCounts are 20 simulated counts with the Poisson mean 6 per interval, the data of the moving
+// figure bay-update. TestUpdateCounts draws them again from the seed.
+var UpdateCounts = []int{5, 5, 6, 8, 5, 4, 5, 7, 9, 4, 7, 7, 6, 7, 10, 5, 5, 4, 6, 7}

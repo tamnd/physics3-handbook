@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/summary.md
-source_hash: "e4df0cc0"
+source_hash: "cca4a7cc"
 translator: agent
 reviewed_by: ""
 ---

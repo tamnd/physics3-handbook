@@ -107,3 +107,75 @@ R2 = float(((XS2[:, None] - MX2) * (YS2[None, :] - MY2) * W2).sum()) / (SX2 * SY
 assert len(Z5) == 955 and len(read_sn(0.1)[1]) == 197 and len(read_sn(2.0)[1]) == 1829
 assert abs(MX2 - 0.0317) < 0.0002 and abs(MY2 + 0.449) < 0.001
 assert abs(SX2 - 0.0082) < 0.0002 and abs(SY2 - 0.0267) < 0.0005 and abs(R2 - 0.835) < 0.005
+
+
+def hpd(x, p, dx, frac):
+    """The interval of highest density that holds frac: the cells of the largest density, taken in turn until they
+    hold frac, as HPD of the Go code."""
+    order = np.argsort(-p, kind="stable")
+    k = int(np.searchsorted(np.cumsum(p[order]) * dx, frac)) + 1
+    sel = x[order[:k]]
+    return float(sel.min() - dx / 2), float(sel.max() + dx / 2)
+
+
+def at(x, p, dx, v):
+    """The density at v, linear between the midpoints of the cells and zero outside the grid, as At."""
+    v = np.asarray(v, float)
+    out = np.interp(v, x, p)
+    return np.where((v < x[0] - dx / 2) | (v > x[-1] + dx / 2), 0.0, out)
+
+
+def moments(x, p, dx):
+    """The mean and the standard deviation of a grid posterior."""
+    m = float((x * p).sum() * dx)
+    return m, math.sqrt(float(((x - m) ** 2 * p).sum() * dx))
+
+
+def h0(delta, m):
+    """The Hubble constant for the offset delta and the absolute magnitude m, as H0 of the Go code."""
+    return 70 * 10 ** ((m - M70 - delta) / 5)
+
+
+def post_h0(xd, pd, dxd, m, um, lo, hi, n, nm):
+    """The posterior of H0 on n cells from lo to hi with a flat prior, the offset with the posterior pd and the
+    absolute magnitude with a Gaussian prior integrated out, as PostH0."""
+    dh = (hi - lo) / n
+    hs = lo + (np.arange(n) + 0.5) * dh
+    dm = 12 * um / nm
+    mk = m - 6 * um + (np.arange(nm) + 0.5) * dm
+    w = np.exp(-0.5 * ((mk - m) / um) ** 2)
+    p = (at(xd, pd, dxd, mk[None, :] - M70 - 5 * np.log10(hs[:, None] / 70)) * w[None, :]).sum(1)
+    return hs, p / (p.sum() * dh), dh
+
+
+U_MB = 0.027                                   # the uncertainty of MB_RIESS
+MARG2 = P2.sum(1) * DY2                        # the marginal of the offset, q0 integrated out
+
+
+def slice_q0(q0, z=Z5, m=MU5, u=U5):
+    """The posterior of the offset with q0 fixed, on 3000 cells from -0.1 to 0.2."""
+    f = sn_logpost(z, m, u)
+    return grid(lambda d: f(d, q0), -0.1, 0.2, 3000)
+
+
+SLICE_MODE, SLICE_SM = slice_q0(-0.449), slice_q0(-0.55)
+HS, PH, DH = post_h0(XS2, MARG2, DX2, MB_RIESS, U_MB, 60, 85, 1000, 200)
+_HM, _HS = moments(HS, PH, DH)
+_SM = moments(*SLICE_SM)
+_NEAR = moments(*slice_q0(-0.449, *read_sn(0.1)[1:]))
+
+
+def h0_sd(delta, sd):
+    """H0 for the offset delta and its total standard deviation, with the uncertainty of the absolute magnitude."""
+    h = h0(delta, MB_RIESS)
+    return h, h * math.log(10) / 5 * math.hypot(sd, U_MB)
+
+
+# Planck, the slice at q0 = -0.55, the 197 supernovae below z = 0.1, the marginal, SH0ES
+H0_FIVE = [(67.4, 0.5), h0_sd(*_SM), h0_sd(*_NEAR), (_HM, _HS), (73.04, 1.04)]
+
+assert abs(moments(*SLICE_MODE)[0] - 0.0317) < 0.0002 and abs(moments(*SLICE_MODE)[1] - 0.0045) < 0.0001
+assert abs(_SM[0] - 0.0052) < 0.0001 and abs(_SM[1] - 0.0045) < 0.0001
+assert abs(_HM - 71.27) < 0.01 and abs(_HS - 0.93) < 0.01
+assert all(abs(a - b) < 0.02 for a, b in zip(hpd(HS, PH, DH, 0.68), (70.33, 70.17 + 2)))
+assert abs(H0_FIVE[1][0] - 72.13) < 0.01 and abs(H0_FIVE[2][0] - 71.01) < 0.01

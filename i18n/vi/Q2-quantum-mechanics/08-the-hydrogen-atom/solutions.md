@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/solutions.md
-source_hash: "f8057ab8"
+source_hash: "f223da05"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,36 @@ reviewed_by: ""
 1. Hai số trả lời hai câu hỏi khác nhau. $|\psi|^2$ là xác suất cho mỗi đơn vị thể tích tại một điểm. $|u|^2$ là xác suất trong cả một lớp vỏ cho mỗi đơn vị độ dài, mà lớp vỏ có bán kính bằng không thì không có thể tích.
 2. Với $l = 9$, nó là $\frac12(300 - 90)\,a = 105\,a$. Với $l = 0$, nó là $150\,a$, tức là xa gấp 1,43 lần.
 3. 1s, rồi đến 2s. Cả hai có $l = 0$, nên không có quả đồi nào đứng trước proton.
+:::
+
+::: answer chk:hyd-orbitals
+1. Một đường tròn, vì $n - l - 1 = 1$, và một đường thẳng, vì $l = 1$. Đường thẳng ấy nằm ngang, tại $z = 0$.
+2. Mặt của 2s giấu việc $\psi$ đổi dấu ở $r = 2a$. Bên trong nó có một mặt cầu trống, còn 1s thì không có.
+3. Electron không phải là một quả bóng lúc nào cũng ở một trong hai nửa. Trạng thái có cả hai nửa cùng một lúc, và phép đo gặp electron ở một nửa. Không có gì phải bay qua cả.
+:::
+
+::: answer chk:hyd-means
+1. $E_3 = -\qty{1.51}{eV}$. Vậy động năng là $+\qty{1.51}{eV}$, và thế năng là $-\qty{3.02}{eV}$.
+2. Nhanh lên. Động năng tăng từ 1,51 lên $\qty{3.40}{eV}$. Photon nhận cũng chừng ấy, $\qty{1.89}{eV}$.
+3. Trạng thái 2s. Trong $1/r^2$, các vị trí gần proton có trọng lượng còn lớn hơn trong $1/r$. Ở đó 2s có một cái bướu nhỏ thứ hai, còn 2p hầu như không có gì.
+:::
+
+::: answer chk:hyd-relatives
+1. $a = \qty{52.9}{pm}/3 = \qty{17.6}{pm}$, và $9 \times \qty{13.6}{eV} = \qty{122}{eV}$.
+2. Ở hiđrô muon. Mật độ tại hạt nhân là $1/\pi a^3$, và ở đó $a$ nhỏ nhất.
+3. Kích thước nhân năng lượng là $\qty{0.72}{eV.nm}$. Vậy kích thước vào khoảng $\qty{72}{nm}$.
+:::
+
+::: answer chk:hyd-momentum
+1. Đám mây trong không gian nhỏ đi một nửa, nên đám mây động lượng rộng gấp đôi. Độ lớn dễ gặp nhất của động lượng là $2 \times 0{,}58\,\hbar/a_0$.
+2. @fig:hyd-point-shell. Ở đó $|\psi|^2$ lớn nhất tại proton, còn $|u|^2$ bằng không.
+3. $p_0 = \sqrt{800/13{,}6}\;\hbar/a = 7{,}67\,\hbar/a$, và $\sin 5° = 0{,}0872$. Vậy $q = 0{,}67$.
+:::
+
+::: answer chk:hyd-lab
+1. Nếu không hiệu chỉnh, $1/\lambda$ quá lớn 280 phần triệu. Vạch đóng góp phần lớn của $T_2$, 84 phần trăm với $n = 5$ và 92 phần trăm với $n = 7$. Vậy $T_2$ quá lớn chừng 230 đến 260 phần triệu.
+2. Độ lệch giảm gần như $1/n^3$. Từ $\qty{0.22}{cm^{-1}}$ với $n = 2$, độ lệch với $n = 7$ là $0{,}22 \times 8/343 = \qty{0.005}{cm^{-1}}$. Số này nhỏ hơn nhiều so với sai số của các vạch hiđrô.
+3. Nguyên nhân không nằm trong hạt nhân. Nó phải là thứ mà cả hai nguyên tử cùng có: electron và chuyển động của nó.
 :::
 
 ## Một hạt
@@ -287,4 +317,150 @@ Ta cần $\int_0^\infty\rho^k\,e^{-\rho}\,\mathrm{d}\rho = k!$.
 (c) Mức 2s. Electron của nó ở trong proton nhiều gấp $10^{11}$ lần. Ở đó lực hút yếu hơn phương trình giả thiết, nên mức dời lên một chút.
 
 (d) Nguyên tử có muon. Đám mây của nó nhỏ hơn 186 lần, nên $\rho_0$ lớn hơn 186 lần. Xác suất tăng gấp $186^3$, tức là hơn sáu triệu lần.
+:::
+
+## Các bức hình
+
+::: answer exr:hyd-read-cuts
+(a) 4f, 3p, 2s, 4d. (b) 2s, rồi 3p, rồi 4d và 4f cùng nhau. (c) 2s. (d) Trạng thái 3p dọc theo $x$.
+:::
+
+::: solution exr:hyd-read-cuts
+(a) Đếm các đường thẳng để có $l$ và các đường tròn để có $n - l - 1$. Ở (a) có ba đường thẳng và không có đường tròn, nên $l = 3$ và $n = 4$: 4f. Ở (b) có một đường thẳng và một đường tròn: $l = 1$, $n = 3$, 3p. Ở (c) không có đường thẳng và có một đường tròn: 2s. Ở (d) có hai đường thẳng và một đường tròn: $l = 2$, $n = 4$, 4d.
+
+(b) Năng lượng chỉ phụ thuộc $n$. Vậy 2s thấp nhất, kế đến là 3p, còn 4d và 4f có cùng năng lượng.
+
+(c) Chỉ ở 2s. Ở ba obitan kia, có một đường mà trên đó $\psi$ bằng không đi qua proton.
+
+(d) Đó là một trạng thái 3p có quả tạ chỉ dọc theo $x$. Nó có cùng năng lượng. Nói theo $m_l$ thì nó là tổng của $m_l = 1$ và $m_l = -1$ (@eq:agm-real).
+:::
+
+::: answer exr:hyd-home-dots
+(b) Chừng 16 trên 50. (c) Chừng 1,5.
+:::
+
+::: solution exr:hyd-home-dots
+(b) Theo @eq:hyd-share, tỉ lệ là 0,323, nên bạn chờ đợi 16 trên 50. Đây là phép đếm các sự kiện ngẫu nhiên. Hai phần ba số người làm thử sẽ được từ 13 đến 19.
+
+(c) Khoảng cách trung bình là $1{,}5a$. Từng khoảng cách tản quanh đó $0{,}87a$, nên trung bình của 50 khoảng cách tản $0{,}87a/\sqrt{50} = 0{,}12a$. Kết quả từ 1,4 đến 1,6 là bình thường.
+
+(d) Mỗi chấm là một phép đo trên một nguyên tử mới. Các nguyên tử không biết gì về nhau, nên các kết quả độc lập. Nếu bạn dùng lại các số cũ, bạn sẽ vẽ một nguyên tử hai lần.
+
+*Vì sao cách làm này đúng?* Mỗi $-\frac12\ln w$ là một độ dài ngẫu nhiên có mật độ $2e^{-2\rho}$. Tổng của ba độ dài như thế có mật độ $4\rho^2e^{-2\rho}$. Đó là @eq:hyd-shell. Và một $c = \cos\theta$ ngẫu nhiên giữa $-1$ và 1 cho mọi hướng cùng một khả năng (@sec:agm-angles).
+:::
+
+## Giá trị trung bình
+
+::: answer exr:hyd-mean-check
+(a) $\frac14$. (b) $\frac1{12}$. (c) $\qty{2.27}{eV}$ và $\qty{1.13}{eV}$. (d) $-\qty{5.44}{eV}$ thay vì $-\qty{6.80}{eV}$.
+:::
+
+::: solution exr:hyd-mean-check
+Ta có $u^2 = \frac1{24}\rho^4e^{-\rho}$, và $\int_0^\infty\rho^ke^{-\rho}\,\mathrm{d}\rho = k!$.
+
+(a) $\langle1/\rho\rangle = 3!/24 = \frac14$. Đó là $1/n^2$.
+
+(b) $\langle1/\rho^2\rangle = 2!/24 = \frac1{12}$. Công thức cho $2/(8 \times 3) = \frac1{12}$.
+
+(c) Đi quanh: $l(l + 1)\langle1/\rho^2\rangle = \frac16$ của $\qty{13.6}{eV}$, tức là $\qty{2.27}{eV}$. Toàn bộ động năng là $\frac14$ của $\qty{13.6}{eV}$, tức là $\qty{3.40}{eV}$. Vậy còn lại $\qty{1.13}{eV}$ cho chuyển động ra vào.
+
+(d) $-\frac25 \times \qty{13.6}{eV} = -\qty{5.44}{eV}$. Trung bình đúng là $-\frac24 \times \qty{13.6}{eV} = -\qty{6.80}{eV}$. Cách làm sai để mất một phần năm.
+:::
+
+::: answer exr:hyd-other-balance
+(b) Hai phần bằng nhau. (c) Một phần ba. (d) Năng lượng toàn phần sẽ bằng không.
+:::
+
+::: solution exr:hyd-other-balance
+(a) Nếu kéo giãn đám mây $b$ lần thì trung bình của $r^s$ tăng $b^s$ lần. Vậy $E(b) = \langle T\rangle/b^2 + b^s\langle U\rangle$. Lập luận về phép kéo giãn nhỏ không phụ thuộc dạng của $U$. Độ dốc tại $b = 1$ là $-2\langle T\rangle + s\langle U\rangle$, và nó phải bằng không.
+
+(b) Với dao động tử, $s = 2$. Vậy $\langle T\rangle = \langle U\rangle$, và mỗi phần là một nửa năng lượng. Điều này khớp với Chương 4.
+
+(c) Lực không đổi nghĩa là $U$ tăng tỉ lệ với $r$, nên $s = 1$ và $\langle U\rangle = 2\langle T\rangle$. Một phần ba năng lượng là động năng. Ở đây không tính các khối lượng nghỉ.
+
+(d) Khi ấy $\langle T\rangle = -\langle U\rangle$, và năng lượng toàn phần bằng không. Vậy không thể có trạng thái liên kết nào có năng lượng xác định dưới mức không. Trong @exr:hyd-other-pulls bạn đã thấy lí do: với $s = -2$, hai số hạng tăng theo cùng một cách khi đám mây co lại, và không có kích thước nào là tốt nhất.
+:::
+
+## Họ hàng
+
+::: answer exr:hyd-exciton
+(a) 0,38. (b) $\qty{1.04}{nm}$. (c) $\qty{0.65}{\micro m}$. (d) $\qty{0.15}{meV}$.
+:::
+
+::: solution exr:hyd-exciton
+(a) Lực hút yếu hơn nghĩa là $e^2/7{,}5$ thay cho $e^2$. Năng lượng tỉ lệ với $\mu e^4$, nên $\qty{0.092}{eV} = \qty{13.6}{eV} \times (\mu/m_\mathrm{e})/7{,}5^2$. Từ đó $\mu = 0{,}38\,m_\mathrm{e}$.
+
+(b) Độ dài tỉ lệ với $1/(\mu e^2)$, nên $a = \qty{52.9}{pm} \times 7{,}5/0{,}38 = \qty{1.04}{nm}$.
+
+(c) $625 \times \qty{1.04}{nm} = \qty{650}{nm}$. Theo @eq:hyd-mean-r, khoảng cách trung bình của một trạng thái s lớn hơn số này một nửa, chừng $\qty{1}{\micro m}$. Vậy cả đám mây rộng chừng $\qty{2}{\micro m}$.
+
+(d) $\qty{0.092}{eV}/625 = \qty{0.15}{meV}$. Ở $\qty{1}{K}$, năng lượng nhiệt $k_\mathrm{B}T$ là $\qty{0.09}{meV}$. Ở nhiệt độ cao hơn, các dao động của tinh thể sẽ xé cặp này ra.
+:::
+
+::: hint exr:hyd-tritium
+Ngay sau khi phân rã, hàm sóng vẫn như cũ. Chỉ có các năng lượng đã đổi. Vậy hãy viết hàm cũ thành tổng của các trạng thái mới, và tìm biên độ của trạng thái thấp nhất bằng một tích phân theo không gian. Với câu (d), hãy dùng việc động năng chỉ phụ thuộc hàm sóng.
+:::
+
+::: answer exr:hyd-tritium
+(b) 0,702. (d) $13{,}6 - \qty{54.4}{eV}$.
+:::
+
+::: solution exr:hyd-tritium
+(a) Trước: $\psi = e^{-r/a}/\sqrt{\pi a^3}$. Trạng thái cơ bản của He⁺ có độ dài $a/2$: $\psi' = \sqrt{8/\pi a^3}\;e^{-2r/a}$.
+
+(b) Biên độ là
+$$ \int\psi'\,\psi\,\mathrm{d}V = \frac{\sqrt8}{\pi a^3}\int_0^\infty 4\pi r^2\,e^{-3r/a}\,\mathrm{d}r = 4\sqrt8 \times \frac{2}{27} = 0.838 . $$
+Bình phương của nó là 0,702. Vậy 70 trên 100 ion mới ở trạng thái cơ bản.
+
+(c) Khi ấy electron ở một trạng thái cao hơn của He⁺, hoặc nó được tự do. Chỉ có thể là các trạng thái có $l = 0$, vì trước đó hàm sóng tròn đều và bây giờ vẫn thế. Sau đó, các ion bị kích thích phát ra ánh sáng.
+
+(d) Động năng trung bình thuộc về hàm sóng, nên nó vẫn là $+\qty{13.6}{eV}$. Điện tích hạt nhân đã tăng gấp đôi, nên thế năng trung bình đi từ $-27{,}2$ xuống $-\qty{54.4}{eV}$. Tổng là $-\qty{40.8}{eV}$. Trạng thái cơ bản của He⁺ có $-\qty{54.4}{eV}$. Trung bình nằm cao hơn vì 30 trên 100 ion không ở trạng thái này. Nói cách khác, đám mây cũ quá rộng đối với hạt nhân mới.
+:::
+
+## Động lượng
+
+::: answer exr:hyd-momentum-size
+(a) Còn $\frac1{16}$. (b) Ở $0{,}5$ và ở $3$. (c) $2a_0$ và $\frac13a_0$. (d) Li²⁺.
+:::
+
+::: solution exr:hyd-momentum-size
+(a) $1/(1 + q^2)^4$ bằng $\frac1{16} = 0{,}063$ tại $q = 1$.
+
+(b) Tìm độ cao 0,063 trên hai đường cong kia. Một đường xuống đến đó ở $0{,}5\,\hbar/a_0$, đường còn lại ở $3\,\hbar/a_0$.
+
+(c) Đường cong nào cũng xuống đến độ cao này ở $p = \hbar/a$. Vậy $a = \hbar/p$, tức là $2a_0$ và $\frac13a_0$.
+
+(d) Positronium có $a = 2a_0$. Ion có $a = a_0/Z$, nên $Z = 3$. Đó là Li²⁺. Nguyên tử càng nhỏ thì đường cong của nó càng rộng.
+:::
+
+::: answer exr:hyd-fast-electrons
+(b) Trong 2 trên $10^5$ phép đo. (d) Proton.
+:::
+
+::: solution exr:hyd-fast-electrons
+(a) Với $q$ lớn, có thể bỏ số 1 trong $1 + q^2$, và $P_q \approx \frac{32}{\pi}q^{-6}$. Tích phân từ $Q$ đến vô cùng là $\frac{32}{5\pi Q^5}$.
+
+(b) $\qty{2.2e7}{m/s}$ là mười lần tốc độ của Bohr, nên $Q = 10$. Khả năng là $\frac{32}{5\pi} \times 10^{-5} = 2 \times 10^{-5}$.
+
+(c) Từ phép đo. Trạng thái có năng lượng xác định thì không có động lượng xác định. Ai đo động lượng thì làm trạng thái thay đổi, và máy đo trả phần chênh lệch. Trong Mục 9, đó là electron nhanh của chùm tia. Dù vậy, động năng trung bình vẫn là $\qty{13.6}{eV}$, vì những kết quả như thế rất hiếm.
+
+(d) Động lượng lớn cần sóng ngắn, và chỉ ở gần chỗ gãy tại proton thì hàm sóng mới có những đoạn ngắn. Với $p = 10\,\hbar/a$, vùng ấy có kích thước chừng $\hbar/p = a/10$.
+:::
+
+## Các mức
+
+::: answer exr:hyd-lab-mistakes
+(a) (a) là $R_\infty$, (b) là số sai, (c) là không khí. (b) $+243$ và $-450$ phần triệu. (d) 8.
+:::
+
+::: solution exr:hyd-lab-mistakes
+(a) Bước sóng trong không khí ngắn hơn trong chân không. Vậy $1/\lambda$ và $T_2$ ra quá lớn, và mọi độ lệch đều dương: đồ thị (c). $R_\infty$ lớn hơn $R_\mathrm{H}$, nên mức tính được quá sâu, và các độ lệch đều âm: đồ thị (a). Một số $n$ sai chỉ làm hỏng một vạch: đồ thị (b).
+
+(b) *Không khí.* $10^7/434{,}0472 = 23038{,}97$, và cùng với $R_\mathrm{H}/25 = 4387{,}10$, tổng là $\qty{27426.07}{cm^{-1}}$. Mức đúng phải là 27419,40. Độ lệch là 6,68, tức là 243 phần triệu.
+
+*Hằng số sai.* $10^7/434{,}1692 = 23032{,}49$, và cùng với $R_\infty/25 = 4389{,}49$, tổng là $\qty{27421.99}{cm^{-1}}$. Ở đây $R_\infty/4 = 27434{,}33$. Độ lệch là $-12{,}34$, tức là $-450$ phần triệu.
+
+(c) Lỗi này tác động đến hai số hạng của $T_2 = 1/\lambda + R/n^2$ theo hai cách khác nhau. Với không khí, chỉ số hạng thứ nhất sai, và phần của nó trong $T_2$ tăng theo $n$. Với $R_\infty$, con số sai trong $R/n^2$ che bớt một phần của lỗi. Phần này nhỏ dần khi $n$ tăng.
+
+(d) $10^7/389{,}0166 = \qty{25705.84}{cm^{-1}}$. Mức $n = 2$ nằm ở 27419,40, nên mức trên nằm ở 1713,56. Khi ấy $n^2 = 109677{,}58/1713{,}56 = 64{,}0$ và $n = 8$. Một vạch có độ lệch 13 000 phần triệu giữa các độ lệch chừng 8 thì không phải là một phát minh. Đó là một chỗ nhầm.
 :::

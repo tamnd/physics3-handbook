@@ -49,7 +49,7 @@ title: Summary
 | $P_n$ | the Legendre polynomial of degree $n$ | @sec:stl-polynomials |
 | $H_n$ | the Hermite polynomial of degree $n$ | @sec:stl-polynomials |
 | $L_n$ | the Laguerre polynomial of degree $n$ | @sec:stl-polynomials |
-| $Z$ | the product $pX'$, a sideways pull | @sec:stl-shooting |
+| $Z$ | the product $pX'$, a sideways pull divided by $\mu g$ | @sec:stl-shooting |
 | $\Lambda$ | the eigenvalue of the chain times its length, $\lambda L$ | @sec:stl-shooting |
 | $T_1$ | the period of the first mode of the chain | @sec:stl-chain-lab |
 | $C$ | the factor $2\pi/\sqrt{g\lambda_1 L}$ in $T_1 = C\sqrt{L}$ | @sec:stl-chain-lab |
