@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ánh sáng chui hầm qua một khe hở"
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/09-tnl-prism-lab.md
-source_hash: "dd1a9b7b"
+source_hash: "2f2446eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Một mặt phẳng và một mặt cong tạo thành thấu kính có tiêu c�
 
 *Lí thuyết nói gì.* Trong khe, ánh sáng có một cái đuôi giống như của electron dưới rào. Theo @eq:frs-evanescent, mật độ của nó giảm $e$ lần trên độ sâu
 $$ \delta = \frac{1}{2\kappa} = \frac{\lambda}{4\pi\sqrt{n^2\sin^2 45^\circ - 1}} . $$ {#eq:tnl-lab-depth}
-Với ánh sáng lục, nó bằng $\qty{107}{nm}$. Với ánh sáng có điện trường song song với các mặt kính, phần truyền qua có đúng dạng của @eq:tnl-barrier. Nó chứa $\sinh^2\kappa d$ với một con số cố định đứng trước. Một nửa ánh sáng vượt qua được khe $0{,}30\,\lambda$, khoảng một lần rưỡi $\delta$. Khe rộng cả một micrômét thì chỉ cho qua 2 phần $10\,000$.
+Với ánh sáng lục, nó bằng $\qty{107}{nm}$. Với ánh sáng có điện trường song song với các mặt kính, phần truyền qua có đúng dạng của @eq:tnl-barrier. Nó chứa $\sinh^2\kappa d$ với một con số cố định đứng trước. Lấy trung bình trên mọi phương của điện trường, một nửa ánh sáng vượt qua được khe $0{,}30\,\lambda$, khoảng một lần rưỡi $\delta$. Ánh sáng của nhiều màn hình điện thoại chỉ có một phương điện trường. Khi đó khe ấy nằm giữa $0{,}25\,\lambda$ và $0{,}35\,\lambda$. Khe rộng cả một micrômét thì chỉ cho qua 2 phần $10\,000$.
 
 *Có phải đó là chỗ chạm nhau?* Bạn có thể ngờ rằng vết tối chỉ là chỗ hai miếng kính chạm nhau. Ba màu của bạn trả lời được điều này. Chỗ chạm có một cỡ, với ánh sáng nào cũng vậy. Nhưng vết tối ở màu đỏ rộng hơn ở màu lam. Sóng dài hơn có cái đuôi dài hơn, và vượt được khe rộng hơn. Vậy ở vành của vết, ánh sáng đi qua không khí.
 

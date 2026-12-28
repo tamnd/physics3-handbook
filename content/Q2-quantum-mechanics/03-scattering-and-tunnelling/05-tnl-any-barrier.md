@@ -19,7 +19,7 @@ $$ T \approx e^{-G} , \qquad G = 2\int_{x_1}^{x_2}\kappa(x)\,\mathrm{d}x . $$ {#
 
 The exponent $G$ is a pure number. In @fig:tnl-slices it is twice the area under the lower curve. You can find it by counting squares on graph paper.
 
-Take care what it is that multiplies. It is the decay inside each slice. It is not the $T$ of each slice, taken as a barrier of its own. Try it with the barrier of @ex:tnl-barrier, cut into ten equal slices. A single slice between two empty spaces would let 94 % of the electrons pass. Ten factors of 0.94 give 0.52, but the true value is 0.0235. A slice of its own has two sharp edges, and its wave is built by these edges. Inside the hill there are no edges. We made them with our cuts.
+Take care what it is that multiplies. It is the decay inside each slice. It is not the $T$ of each slice, taken as a barrier of its own. Try it with the barrier of @ex:tnl-barrier, cut into ten equal slices. A single slice between two empty spaces would let 93.7 % of the electrons pass. Ten factors of 0.937 give 0.52, but the true value is 0.0235. A slice of its own has two sharp edges, and its wave is built by these edges. Inside the hill there are no edges. We made them with our cuts.
 
 ## What the slices leave out
 

@@ -42,6 +42,9 @@ readout:
       vi: "Trung bình cứ bao nhiêu electron thì một electron qua được"
     digits: 0
 say:
+  none:
+    en: "There is no barrier here. Every electron passes, and the density is the same everywhere."
+    vi: "Ở đây không có rào. Mọi electron đều đi qua, và mật độ ở đâu cũng như nhau."
   clear:
     en: "At this energy the barrier is clear. The two waves that come back cancel."
     vi: "Ở năng lượng này, rào trong suốt. Hai sóng quay về triệt tiêu nhau."
@@ -65,3 +68,5 @@ checks:
     out: {t: 0.999996467866388, r: 0.000003532133612038635, n: 1.000003532146088, say: clear}
   - in: {e: 2.5, u: 2, a: 0.3}
     out: {t: 0.6147136484934577, r: 0.38528635150654233, n: 1.6267737058560574, say: over}
+  - in: {u: 0}
+    out: {t: 1, r: 0, n: 1, say: none}

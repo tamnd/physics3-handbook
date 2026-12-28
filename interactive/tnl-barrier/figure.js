@@ -38,7 +38,7 @@ phbFigure("tnl-barrier", (function () {
     model: function (v) {
       var t = wave(Math.sqrt(v.e / EPS), v.u, v.a).t;
       return { t: t, r: 1 - t, n: 1 / t,
-        say: t > 0.99 ? "clear" : v.e > v.u ? "over" : (v.u - v.e) * v.a * v.a / EPS > 4 ? "thick" : "thin" };
+        say: v.u < 0.05 ? "none" : t > 0.99 ? "clear" : v.e > v.u ? "over" : (v.u - v.e) * v.a * v.a / EPS > 4 ? "thick" : "thin" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + HT + '"/>'];
@@ -69,7 +69,7 @@ phbFigure("tnl-barrier", (function () {
       out.push(ln("axis", X0, Y0, X1, Y0), ln("axis", X0, Y0, X0, sd(4)));
       [0, 1, 2, 3].forEach(function (y) { out.push(tx("num", X0 - 5, sd(y) + 4, t.num(y, 0), "end")); });
       [-1, 0, 1].forEach(function (x) {
-        out.push(ln("tick", sx(x), Y0, sx(x), Y0 + 4), tx("num", sx(x), Y0 + 16, t.num(x, 0)));
+        out.push(ln("tick", sx(x), Y0, sx(x), Y0 + 4), tx("num", sx(x), Y0 + 16, t.num(x, 0).replace("-", "\u2212")));
       });
       out.push(tx("lab", X1 + 5, Y0 + 16, "nm", "start"));
       [0, 0.5, 1].forEach(function (y) {

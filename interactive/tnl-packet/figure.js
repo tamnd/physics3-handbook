@@ -64,7 +64,7 @@ phbFigure("tnl-packet", (function () {
       p.all.forEach(function (w) { t += w.g * w.g * w.t; e += w.g * w.g * w.t * EPS * w.k * w.k; });
       for (i = 0; i < 400; i++) b += density(p, v.a, v.a + 0.05 * (i + 0.5), v.t) * 0.05;
       return { b: 100 * b, t: 100 * t / p.norm, e: e / t,
-        say: v.t < 5 ? "before" : v.t < 17 ? "meets" : "after" };
+        say: Math.abs(v.u) < 0.05 ? "none" : v.t < 5 ? "before" : v.t < 17 ? "meets" : "after" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + HT + '"/>'];
@@ -88,7 +88,7 @@ phbFigure("tnl-packet", (function () {
       }
       out.push('<path class="path" fill="none" d="' + d + '"/>', ln("axis", X0, Y0, X1, Y0));
       [-10, -5, 0, 5, 10].forEach(function (y) {
-        out.push(ln("tick", sx(y), Y0, sx(y), Y0 + 4), tx("num", sx(y), Y0 + 16, t.num(y, 0)));
+        out.push(ln("tick", sx(y), Y0, sx(y), Y0 + 4), tx("num", sx(y), Y0 + 16, t.num(y, 0).replace("-", "\u2212")));
       });
       out.push(tx("lab", X1, Y0 + 16, "nm", "end"));
       out.push(tx("num", X1 - 4, sd(0.72), t.num(v.t, 1) + " fs", "end"));

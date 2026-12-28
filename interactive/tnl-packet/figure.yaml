@@ -43,6 +43,9 @@ readout:
       vi: "Năng lượng trung bình của các electron đi qua, tính bằng eV"
     digits: 3
 say:
+  none:
+    en: "There is no barrier here. The packet runs on and only gets wider."
+    vi: "Ở đây không có rào. Bó sóng cứ chạy tiếp và chỉ rộng dần ra."
   before:
     en: "The packet runs to the right and gets wider. It has not met the barrier yet."
     vi: "Bó sóng chạy sang phải và rộng dần ra. Nó chưa gặp rào."
@@ -63,3 +66,5 @@ checks:
     out: {b: 81.40590871820677, t: 81.40613791423381, e: 1.0134949898992063, say: after}
   - in: {t: 13.5, u: 4, a: 1}
     out: {b: 0.000006007700602970147, t: 0.00000666322973001167, e: 1.0681903252483573, say: meets}
+  - in: {t: 12, u: 0}
+    out: {b: 69.86674567439958, t: 100, e: 1.0042333131469996, say: none}

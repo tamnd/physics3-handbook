@@ -1,7 +1,7 @@
 ---
 title: Rào có hình dạng bất kì
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/05-tnl-any-barrier.md
-source_hash: "6c782f3e"
+source_hash: "3a6b0040"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ T \approx e^{-G} , \qquad G = 2\int_{x_1}^{x_2}\kappa(x)\,\mathrm{d}x . $$ {#
 
 Số mũ $G$ là một số không có đơn vị. Trong @fig:tnl-slices, nó gấp đôi diện tích dưới đường cong (b). Bạn có thể tìm nó bằng cách đếm ô trên giấy kẻ.
 
-Hãy cẩn thận xem cái gì được nhân với nhau. Đó là độ tắt dần bên trong mỗi lát. Đó không phải là $T$ của mỗi lát khi ta coi nó là một rào đứng riêng. Hãy thử với rào của @ex:tnl-barrier, cắt thành mười lát bằng nhau. Một lát đứng riêng giữa hai khoảng trống sẽ cho 94 % electron đi qua. Mười thừa số 0,94 nhân lại được 0,52, trong khi giá trị đúng là 0,0235. Lát đứng riêng thì có hai mép dựng đứng, và chính hai mép ấy tạo ra sóng của nó. Bên trong ngọn đồi không có mép nào. Những mép đó là do nhát cắt của ta mà có.
+Hãy cẩn thận xem cái gì được nhân với nhau. Đó là độ tắt dần bên trong mỗi lát. Đó không phải là $T$ của mỗi lát khi ta coi nó là một rào đứng riêng. Hãy thử với rào của @ex:tnl-barrier, cắt thành mười lát bằng nhau. Một lát đứng riêng giữa hai khoảng trống sẽ cho 93,7 % electron đi qua. Mười thừa số 0,937 nhân lại được 0,52, trong khi giá trị đúng là 0,0235. Lát đứng riêng thì có hai mép dựng đứng, và chính hai mép ấy tạo ra sóng của nó. Bên trong ngọn đồi không có mép nào. Những mép đó là do nhát cắt của ta mà có.
 
 ## Các lát bỏ sót điều gì
 

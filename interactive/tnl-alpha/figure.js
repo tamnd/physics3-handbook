@@ -84,7 +84,7 @@ phbFigure("tnl-alpha", (function () {
       out.push(ln("axis", XA, Y0, XA, 24));
       [-6, 0, 6, 12, 18].forEach(function (l) {
         out.push(ln("tick", XA - 4, sl(l), XA + 4, sl(l)),
-          tx("num", XA - 8, sl(l) + 4, l ? "10" + sup(t.num(l, 0)) : "1", "end"));
+          tx("num", XA - 8, sl(l) + 4, l ? "10" + sup(t.num(l, 0).replace("-", "\u2212")) : "1", "end"));
       });
       out.push(tx("lab", XA + 25, 16, vi ? "chu kì bán rã (s)" : "half-life (s)"));
       out.push('<circle class="fill-a" cx="' + f(XA + 14) + '" cy="' + f(sl(m.lc)) + '" r="4"/>');

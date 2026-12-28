@@ -72,7 +72,7 @@ A flat face and one curved face make a lens with this $f$ (@sec:ifr-films has th
 
 *What the theory says.* In the gap the light has the same kind of tail as an electron under a barrier. By @eq:frs-evanescent its density falls by the factor $e$ over
 $$ \delta = \frac{1}{2\kappa} = \frac{\lambda}{4\pi\sqrt{n^2\sin^2 45^\circ - 1}} . $$ {#eq:tnl-lab-depth}
-For green light this is $\qty{107}{nm}$. For light with its electric field along the faces, the transmission is @eq:tnl-barrier word for word. It has $\sinh^2\kappa d$ with a fixed number in front. Half of the light crosses a gap of $0.30\,\lambda$, about one and a half times $\delta$. A gap of a whole micrometre passes 2 parts in 10 000.
+For green light this is $\qty{107}{nm}$. For light with its electric field along the faces, the transmission is @eq:tnl-barrier word for word. It has $\sinh^2\kappa d$ with a fixed number in front. Averaged over all directions of the field, half of the light crosses a gap of $0.30\,\lambda$, about one and a half times $\delta$. The light of many phone screens has one direction of the field only. Then the gap lies between $0.25\,\lambda$ and $0.35\,\lambda$. A gap of a whole micrometre passes 2 parts in 10 000.
 
 *Is it the contact?* You may suspect that the spot is only the place where the two pieces of glass touch. Your three colours decide this. A contact has one size, whatever the light. But the spot is wider in red than in blue. The longer wave has the longer tail, and it crosses a wider gap. So at the rim of the spot light goes through air.
 
