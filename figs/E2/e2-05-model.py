@@ -33,11 +33,11 @@ def model(a, b):
     ground(a, p["bot"])
     a.caption = "the symbol"
     # the model: inputs that end in the air, and a controlled source to the ground
-    b.path([(0.15, -0.15), (2.1, -0.15), (2.1, 1.6), (0.15, 1.6)], color="muted", width=0.6, dash="dashed", closed=True)
+    b.path([(0.15, -0.15), (2.1, -0.15), (2.1, 1.72), (0.15, 1.72)], color="muted", width=0.6, dash="dashed", closed=True)
     for y, name in ((1.35, r"v_-"), (1.0, r"v_+")):
         terminal(b, (0.0, y), name, pos="left")
         ph.wire(b, [(0.0, y), (0.45, y)])
-    b.text((0.5, 1.175), "no current", pos="right", size="footnotesize", color="mutedtext")
+    b.text((0.3, 1.53), "no current", pos="right", size="footnotesize", color="mutedtext")
     x, y, d = 1.5, 0.6, 0.2
     b.path([(x, y + d), (x + d, y), (x, y - d), (x - d, y)], color="ink", width=PART, closed=True)
     b.label((x, y + 0.08), "+", pos="center", size="footnotesize")
