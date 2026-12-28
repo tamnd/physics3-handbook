@@ -1,0 +1,10 @@
+# The labels of figs/Q2/q2-02-grid-error.py in Vietnamese.
+'$0.002$': '$0{,}002$'
+'$0.005$': '$0{,}005$'
+'$0.01$': '$0{,}01$'
+'$0.02$': '$0{,}02$'
+'$0.05$': '$0{,}05$'
+'$0.0001$': '$0{,}0001$'
+'$0.001$': '$0{,}001$'
+'$0.1$': '$0{,}1$'
+'A graph with logarithmic scales. The step h runs from 0.002 to 0.05 nanometres and the error from 0.00005 to 0.2 electronvolts. Six squares lie on a straight line from 0.0076 at the smallest step to 0.13 at the largest. Six dots lie on a line twice as steep, from 0.00006 to 0.023.': 'Một đồ thị với các thang lôgarit. Bước h đi từ 0,002 đến 0,05 nanômét và sai số từ 0,00005 đến 0,2 electronvôn. Sáu ô vuông nằm trên một đường thẳng, từ 0,0076 ở bước nhỏ nhất đến 0,13 ở bước lớn nhất. Sáu chấm nằm trên một đường dốc gấp đôi, từ 0,00006 đến 0,023.'

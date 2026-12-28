@@ -1,0 +1,75 @@
+# Q2, chapter 2, fig:sst-over. Two wells of 0.5 nm and 10 eV with a barrier of the width b and the height w. e and o are
+# the levels of the even and the odd state in eV, d their distance in meV and t the time h/(2 d) for the way over in fs.
+inputs:
+  - key: b
+    label:
+      en: "Width of the barrier, in nm"
+      vi: "Bề rộng của rào, tính bằng nm"
+    min: 0.1
+    max: 0.4
+    step: 0.01
+    start: 0.2
+  - key: w
+    label:
+      en: "Height of the barrier, in eV"
+      vi: "Độ cao của rào, tính bằng eV"
+    min: 3
+    max: 10
+    step: 0.1
+    start: 10
+  - key: s
+    label:
+      en: "Time, in units of the time for the way over"
+      vi: "Thời gian, lấy thời gian đi sang làm đơn vị"
+    min: 0
+    max: 2
+    step: 0.02
+    start: 0
+readout:
+  - key: e
+    label:
+      en: "Level of the even state (solid), in eV"
+      vi: "Mức của trạng thái chẵn (nét liền), tính bằng eV"
+    digits: 3
+  - key: o
+    label:
+      en: "Level of the odd state (dashed), in eV"
+      vi: "Mức của trạng thái lẻ (nét đứt), tính bằng eV"
+    digits: 3
+  - key: d
+    label:
+      en: "Splitting, in meV"
+      vi: "Độ tách, tính bằng meV"
+    digits: 1
+  - key: t
+    label:
+      en: "Time for the way over, in fs"
+      vi: "Thời gian đi sang, tính bằng fs"
+    digits: 1
+say:
+  left:
+    en: "The electron is in the left well. The two states add on the left and cancel on the right."
+    vi: "Electron ở giếng trái. Hai trạng thái cộng lại ở bên trái và triệt tiêu nhau ở bên phải."
+  going:
+    en: "The electron is on its way to the right. The density flows through the barrier, with no jump."
+    vi: "Electron đang sang phải. Mật độ chảy qua rào, không có cú nhảy nào."
+  both:
+    en: "Both wells hold the same probability, one half each."
+    vi: "Hai giếng có xác suất như nhau, mỗi bên một nửa."
+  right:
+    en: "The electron is in the right well. One clock is now half a turn behind the other."
+    vi: "Electron ở giếng phải. Lúc này, một đồng hồ chậm hơn đồng hồ kia nửa vòng."
+  back:
+    en: "The electron is on its way back to the left well."
+    vi: "Electron đang trở về giếng trái."
+checks:
+  - in: {}
+    out: {e: 0.9442159144655463, o: 0.9771306667327767, d: 32.9147522672304, t: 62.823922550182544, say: left}
+  - in: {b: 0.1, s: 0.5}
+    out: {e: 0.8750226842171331, o: 1.0299179944402495, d: 154.89531022311633, t: 13.349880278598182, say: both}
+  - in: {b: 0.1, w: 3, s: 1}
+    out: {e: 0.5941101226960408, o: 1.0111971289574353, d: 417.0870062613945, t: 4.957799730397226, say: right}
+  - in: {b: 0.4, s: 0.25}
+    out: {e: 0.9602865031036479, o: 0.961797940519436, d: 1.511437415788075, t: 1368.124029215423, say: going}
+  - in: {b: 0.3, s: 1.7}
+    out: {e: 0.9575008699646208, o: 0.9645531013357252, d: 7.052231371104445, t: 293.2169604740415, say: back}

@@ -1,7 +1,7 @@
 ---
 title: Phương trình Schrödinger dừng
 source: content/Q2-quantum-mechanics/02-stationary-states/index.md
-source_hash: "f7a1a945"
+source_hash: "aa32d76f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,8 @@ Mỗi năng lượng như thế thuộc về một trạng thái đứng yên. K
 
 Mục 1 cho thấy vì sao một trạng thái có một năng lượng thì không thể chuyển động (@sec:sst-one-energy). Mục 2 viết một trạng thái ban đầu bất kì thành tổng các trạng thái của hộp (@sec:sst-many-states). Mục 3 để cho tổng ấy chạy theo thời gian, và electron đi qua đi lại giữa hai vách (@sec:sst-motion). Mục 4 hạ các vách xuống một độ cao hữu hạn, rồi tìm các năng lượng bằng một đường tròn và một chiếc máy tính bỏ túi (@sec:sst-finite-well). Mục 5 dạy bạn phác hoạ hàm sóng từ hình dạng của thế năng, trước khi tính toán gì (@sec:sst-shape).
 
+Phần lớn giếng thật không có công thức nào, và Mục 6 tìm các mức của chúng bằng một ma trận và một chương trình ngắn (@sec:sst-matrix). Mục 7 đặt hai giếng cạnh nhau, và electron đi từ giếng này sang giếng kia xuyên qua bức tường ở giữa (@sec:sst-double-well). Với những công cụ ấy, Mục 8 trở lại các lớp gali arsenua và tính các vạch của chúng (@sec:sst-quantum-wells). Trong bài thực hành, bạn làm một giếng đôi cho âm thanh từ hai cái ống (@lab:sst-double-pipe).
+
 ## Mục tiêu
 
 Học xong chương này, bạn có thể:
@@ -29,11 +31,14 @@ Học xong chương này, bạn có thể:
 - tính chuyển động của tổng ấy, chu kì và năng lượng trung bình của nó;
 - đoán được một phép đo năng lượng cho những kết quả nào, và mỗi kết quả thường gặp đến mức nào;
 - đếm số trạng thái liên kết của một giếng hữu hạn trước khi giải, rồi tự tay tìm năng lượng của chúng;
-- phác hoạ hàm sóng từ hình dạng của $U(x)$: các bước sóng, các đuôi và các nút.
+- phác hoạ hàm sóng từ hình dạng của $U(x)$: các bước sóng, các đuôi và các nút;
+- tìm các mức của một giếng bất kì bằng một cái lưới, và nói được bao nhiêu chữ số là đáng tin;
+- tính độ tách của một giếng đôi, và thời gian một hạt cần để sang bên kia;
+- tính ánh sáng mà một lớp tinh thể mỏng hấp thụ, và chỉ ra mô hình bỏ qua điều gì.
 
 ## Kiến thức cần có
 
-Từ Q1, bạn cần phương trình Schrödinger và hạt trong hộp ở Chương 13, cùng các mức năng lượng của nguyên tử (@sec:bhr-bohr-model). Từ M2, bạn cần các mode của sợi dây (@sec:stw-string-modes), tổng của chúng (@sec:stw-fourier-series), và phách (@sec:cpl-beats). Về toán, bạn cần tích phân của tích hai hàm sin và phương trình $f'' = \pm k^2 f$. Từ chương trước, bạn cần mật độ xác suất, dòng xác suất và giá trị trung bình của năng lượng (@sec:wfn-momentum).
+Từ Q1, bạn cần phương trình Schrödinger và hạt trong hộp ở Chương 13, cùng các mức năng lượng của nguyên tử (@sec:bhr-bohr-model). Từ M2, bạn cần các mode của sợi dây (@sec:stw-string-modes), tổng của chúng (@sec:stw-fourier-series), phách (@sec:cpl-beats), và dãy vật nối nhau (@sec:chn-matrix). Về toán, bạn cần tích phân của tích hai hàm sin và phương trình $f'' = \pm k^2 f$. Từ chương trước, bạn cần mật độ xác suất, dòng xác suất và giá trị trung bình của năng lượng (@sec:wfn-momentum).
 
 ## Dự đoán
 
@@ -44,3 +49,4 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn s
 3. Một electron ở trong tổng của hai trạng thái thấp nhất của hộp, hai phần bằng nhau. Bạn đo năng lượng của nó. Bạn có thể được một giá trị nằm giữa hai mức không?
 4. Một giếng có vách cao hữu hạn. Bạn làm cho nó nông dần. Ở độ sâu nào thì nó mất trạng thái liên kết cuối cùng?
 5. Hạt có nhiều khả năng ở đâu hơn: nơi nó chuyển động nhanh, hay nơi nó chuyển động chậm?
+6. Một electron bắt đầu ở giếng trái trong hai giếng giống nhau, với một bức tường mỏng ở giữa. Năng lượng của nó thấp hơn đỉnh tường. Sau một thời gian dài, nó ở đâu?

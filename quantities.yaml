@@ -7987,3 +7987,38 @@
   dim: L^-1/2
   unit: m^-1/2
   home: Q2/02-stationary-states
+- symbol: 'h'
+  name: step of a grid
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon'
+  name: energy unit of a grid
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: '\Delta'
+  name: tunnel splitting of a pair of levels
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'b'
+  name: width of a barrier between two wells
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{e}'
+  name: energy of the even state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{o}'
+  name: energy of the odd state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 't_\mathrm{over}'
+  name: time for the way over to the other well
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states

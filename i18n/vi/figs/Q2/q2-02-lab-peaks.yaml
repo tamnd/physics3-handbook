@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-02-lab-peaks.py in Vietnamese.
+'level, one mark is 20 dB': 'mức âm, mỗi vạch là 20 dB'
+'one pipe': 'một ống'
+'$6.4\,\mathrm{mm}$': '$6{,}4\,\mathrm{mm}$'
+'$8.4\,\mathrm{mm}$': '$8{,}4\,\mathrm{mm}$'
+'$10.5\,\mathrm{mm}$': '$10{,}5\,\mathrm{mm}$'
+'Four curves above each other against the frequency from 500 to 800 hertz. The top curve, of one pipe, has one peak at 572 hertz. Each of the other three has two peaks. The left one stays at 572 hertz. The right one lies at 698 hertz for the hole of 6.4 millimetres, at 732 for 8.4 and at 760 for 10.5.': 'Bốn đường cong nằm chồng lên nhau, theo tần số từ 500 đến 800 héc. Đường trên cùng, của một ống, có một đỉnh tại 572 héc. Mỗi đường trong ba đường còn lại có hai đỉnh. Đỉnh trái ở nguyên tại 572 héc. Đỉnh phải nằm tại 698 héc với lỗ 6,4 milimét, tại 732 với lỗ 8,4 và tại 760 với lỗ 10,5.'
