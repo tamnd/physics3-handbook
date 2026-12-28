@@ -598,3 +598,33 @@ symbols:
     concept: ""
     volume: E2/01-circuits-as-models
     local: true
+  - latex: 'H(\omega)'
+    macro: ""
+    meaning: frequency response of a network
+    concept: frequency-response
+    volume: E2/02-signals-in-time-and-frequency
+    local: false
+  - latex: '\omega_\mathrm{c}'
+    macro: ""
+    meaning: corner angular frequency of a first-order filter
+    concept: corner-frequency
+    volume: E2/02-signals-in-time-and-frequency
+    local: true
+  - latex: 'f_\mathrm{c}'
+    macro: ""
+    meaning: corner frequency of a first-order filter
+    concept: corner-frequency
+    volume: E2/02-signals-in-time-and-frequency
+    local: true
+  - latex: 'G_\mathrm{dB}'
+    macro: ""
+    meaning: gain in decibels
+    concept: decibel-gain
+    volume: E2/02-signals-in-time-and-frequency
+    local: false
+  - latex: 'x'
+    macro: ""
+    meaning: frequency over the resonance frequency
+    concept: ""
+    volume: E2/02-signals-in-time-and-frequency
+    local: true

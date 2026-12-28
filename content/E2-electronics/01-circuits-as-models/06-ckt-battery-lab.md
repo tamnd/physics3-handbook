@@ -7,7 +7,7 @@ The opening of this chapter showed a 9 V battery whose reading falls on a straig
 ::: lab lab:ckt-battery-thevenin (The Thévenin equivalent of a battery and of a closed box) {kind=home kit=maker}
 *Goal.* Measure the terminal voltage of a 9 V battery with five loads, test that it falls on a straight line, and find the emf and the internal resistance. Then find the Thévenin equivalent of a closed box from two loads, and test it with a third.
 
-*Kit.* A new 9 V alkaline battery and a snap connector with two leads. The multimeter of the maker kit. Resistors of $\qty{1.0}{kΩ}$ and $\qty{470}{Ω}$ of $\qty{0.25}{W}$, and resistors of $\qty{220}{Ω}$, $\qty{100}{Ω}$ and $\qty{47}{Ω}$ of $\qty{2}{W}$. A breadboard, jumper wires, and a push button or a jumper wire to join the load. A watch with seconds. For the box, one made by a friend: a second 9 V battery and two to four resistors of $\qty{1}{kΩ}$ or more, closed in a small box with two terminals outside.
+*Kit.* A new 9 V alkaline battery and a snap connector with two leads. The multimeter of the maker kit. Resistors of $\qty{1.0}{kΩ}$ and $\qty{470}{Ω}$ of $\qty{0.25}{W}$, and resistors of $\qty{220}{Ω}$, $\qty{100}{Ω}$ and $\qty{47}{Ω}$ of $\qty{2}{W}$. A breadboard, jumper wires, and a push button rated $\qty{0.5}{A}$ or more to join the load: with $\qty{47}{Ω}$ the load takes nearly $\qty{0.2}{A}$, and the small tactile buttons sold for breadboards are rated about $\qty{50}{mA}$. A jumper wire, put in and taken out by hand, does the same job. A watch with seconds. For the box, one made by a friend: a second 9 V battery and two to four resistors of $\qty{1}{kΩ}$ or more, closed in a small box with two terminals outside.
 
 *Set-up.* @fig:ckt-lab-setup shows the circuit.
 

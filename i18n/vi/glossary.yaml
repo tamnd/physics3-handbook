@@ -6362,3 +6362,41 @@ entries:
     vi: điốt quang
     home: E2
     source: university textbooks
+  # E2, chapter 2
+  - en: frequency response
+    vi: đáp ứng tần số
+    home: E2
+    source: university textbooks
+    note: the ratio H(ω) of the output phasor to the input phasor of a network, at each frequency
+  - en: corner frequency
+    vi: tần số gãy
+    home: E2
+    source: university textbooks
+    note: the corner of a first-order filter, 1/(2πRC), where the gain is 1/√2; the Bode sketch breaks there, as in the textbooks of control; many books of electronics say tần số cắt, which this handbook keeps for the cut-off frequency of M2
+  - en: high-pass filter
+    vi: bộ lọc thông cao
+    home: E2
+    source: university textbooks
+  - en: band-pass filter
+    vi: bộ lọc thông dải
+    home: E2
+    source: university textbooks
+  - en: gain in decibels
+    vi: hệ số khuếch đại tính theo đêxiben
+    home: E2
+    source: translation of the English term
+    note: 20 log10 |H|; for short, độ lợi theo dB is heard in workshops, but the text keeps hệ số khuếch đại
+  - en: Bode plot
+    vi: đồ thị Bode
+    home: E2
+    source: university textbooks
+  - en: decade
+    vi: đêcac
+    home: E2
+    source: university textbooks
+    note: a factor of ten in frequency, on a log axis
+  - en: octave
+    vi: quãng tám
+    home: E2
+    source: translation of the English term
+    note: a factor of two in frequency, the name it has in music
