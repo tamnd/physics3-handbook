@@ -31,5 +31,7 @@ title: Summary
 | $\mathbf{L}$ | the total angular momentum about the origin | @sec:noe-rotations |
 | $\alpha$ | the angle of a slope, or of the wall of a cone with its axis | @sec:noe-translations |
 | $h$ | the energy function | @sec:noe-energy |
-| $K_2$, $K_1$, $K_0$ | the parts of $K$ with two, one and no rates | @sec:noe-energy |
+| $K_2$ | the part of $K$ with two rates | @sec:noe-energy |
+| $K_1$ | the part of $K$ with one rate | @sec:noe-energy |
+| $K_0$ | the part of $K$ with no rates | @sec:noe-energy |
 | $\Omega$ | the rate at which a motor turns a hoop | @sec:noe-energy |

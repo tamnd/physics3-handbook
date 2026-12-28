@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/solutions.md
-source_hash: "1c915e70"
+source_hash: "2693c523"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ reviewed_by: ""
 (b) Không; $\ddot\phi = -gb/(a^2 + b^2)$. (c) Góc $\alpha$ với $\tan\alpha = b/a$.
 :::
 
-::: solution exr:noe-helix
+::: hint exr:noe-helix
 (a) Phép xoắn $\delta\phi = \varepsilon$, $\delta z = b\varepsilon$ giữ nguyên $\phi - z/b$ và $\rho$, và cả tốc độ. Vậy $\mathcal{L}$ không đổi. Trong các tọa độ $\rho$, $\psi = \phi - z/b$ và $z$, phép xoắn chỉ thay đổi $z$, nên $z$ là tọa độ cyclic. Động lượng của nó là $\partial\mathcal{L}/\partial\dot z$ khi giữ $\dot\psi$ cố định, tính ra bằng $P_z + L_z/b$, nên $L_z + bP_z$ được giữ. (b) Trên dây tốc độ là $\sqrt{a^2 + b^2}\,\dot\phi$, nên $\mathcal{L} = \tfrac12 m(a^2 + b^2)\dot\phi^2 - mgb\phi$. Góc có mặt, nên nó không phải tọa độ cyclic, và $\ddot\phi = -gb/(a^2 + b^2)$. (c) Dọc theo dây $s = \sqrt{a^2 + b^2}\,\phi$, và $\ddot s = -g\,b/\sqrt{a^2 + b^2} = -g\sin\alpha$, với $\tan\alpha = b/a$. Sợi dây là một mặt dốc quấn quanh một hình trụ.
 :::
 
@@ -130,6 +130,6 @@ reviewed_by: ""
 (b) $h = \tfrac12 ml^2\dot\theta^2 - \tfrac12 mu^2 + mg(ut - l\cos\theta)$ và $\mathrm{d}h/\mathrm{d}t = mgu$. (d) Không.
 :::
 
-::: solution exr:noe-rising-support
+::: hint exr:noe-rising-support
 (a) Quả nặng chuyển động với vận tốc $(l\cos\theta\,\dot\theta,\ u + l\sin\theta\,\dot\theta)$, từ đó có $K$; và $U = mg(ut - l\cos\theta)$. (b) $\partial\mathcal{L}/\partial\dot\theta = ml^2\dot\theta + mul\sin\theta$, nên $h = \tfrac12 ml^2\dot\theta^2 - \tfrac12 mu^2 + mg(ut - l\cos\theta)$, và $\mathrm{d}h/\mathrm{d}t = -\partial\mathcal{L}/\partial t = mgu$. (c) Các số hạng thêm vào là $\mathrm{d}F/\mathrm{d}t$ với $F = -mul\cos\theta + \tfrac12 mu^2t - \tfrac12 mgut^2$. (d) Các dao động là của một con lắc cố định. Sự tăng của $h$ là thế năng của cả con lắc, tăng với tốc độ $mgu$ khi điểm treo nâng nó lên.
 :::

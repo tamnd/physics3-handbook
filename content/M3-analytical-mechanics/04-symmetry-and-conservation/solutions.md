@@ -78,7 +78,7 @@ title: Solutions
 (b) No; $\ddot\phi = -gb/(a^2 + b^2)$. (c) The angle $\alpha$ with $\tan\alpha = b/a$.
 :::
 
-::: solution exr:noe-helix
+::: hint exr:noe-helix
 (a) The screw $\delta\phi = \varepsilon$, $\delta z = b\varepsilon$ leaves $\phi - z/b$ and $\rho$ unchanged, and the speed too. So $\mathcal{L}$ is unchanged. In the coordinates $\rho$, $\psi = \phi - z/b$ and $z$, the screw changes only $z$, which is then cyclic. Its momentum is $\partial\mathcal{L}/\partial\dot z$ at fixed $\dot\psi$, which works out to $P_z + L_z/b$, so $L_z + bP_z$ is kept. (b) On the wire the speed is $\sqrt{a^2 + b^2}\,\dot\phi$, so $\mathcal{L} = \tfrac12 m(a^2 + b^2)\dot\phi^2 - mgb\phi$. The angle appears, so it is not cyclic, and $\ddot\phi = -gb/(a^2 + b^2)$. (c) Along the wire $s = \sqrt{a^2 + b^2}\,\phi$, and $\ddot s = -g\,b/\sqrt{a^2 + b^2} = -g\sin\alpha$, with $\tan\alpha = b/a$. The wire is a slope wound round a cylinder.
 :::
 
@@ -126,6 +126,6 @@ title: Solutions
 (b) $h = \tfrac12 ml^2\dot\theta^2 - \tfrac12 mu^2 + mg(ut - l\cos\theta)$ and $\mathrm{d}h/\mathrm{d}t = mgu$. (d) No.
 :::
 
-::: solution exr:noe-rising-support
+::: hint exr:noe-rising-support
 (a) The bob moves at $(l\cos\theta\,\dot\theta,\ u + l\sin\theta\,\dot\theta)$, which gives $K$; and $U = mg(ut - l\cos\theta)$. (b) $\partial\mathcal{L}/\partial\dot\theta = ml^2\dot\theta + mul\sin\theta$, so $h = \tfrac12 ml^2\dot\theta^2 - \tfrac12 mu^2 + mg(ut - l\cos\theta)$, and $\mathrm{d}h/\mathrm{d}t = -\partial\mathcal{L}/\partial t = mgu$. (c) The extra terms are $\mathrm{d}F/\mathrm{d}t$ with $F = -mul\cos\theta + \tfrac12 mu^2t - \tfrac12 mgut^2$. (d) The swings are those of a fixed pendulum. The growth of $h$ is the potential energy of the whole pendulum, which rises at $mgu$ as the support lifts it.
 :::

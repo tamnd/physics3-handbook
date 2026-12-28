@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/summary.md
-source_hash: "8c445ee4"
+source_hash: "e8694b58"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -35,5 +35,7 @@ reviewed_by: ""
 | $\mathbf{L}$ | mômen động lượng toàn phần đối với gốc tọa độ | @sec:noe-rotations |
 | $\alpha$ | góc nghiêng của mặt dốc, hay góc giữa thành mặt nón và trục | @sec:noe-translations |
 | $h$ | hàm năng lượng | @sec:noe-energy |
-| $K_2$, $K_1$, $K_0$ | các phần của $K$ chứa hai, một và không tốc độ biến thiên | @sec:noe-energy |
+| $K_2$ | phần của $K$ chứa hai tốc độ biến thiên | @sec:noe-energy |
+| $K_1$ | phần của $K$ chứa một tốc độ biến thiên | @sec:noe-energy |
+| $K_0$ | phần của $K$ không chứa tốc độ biến thiên nào | @sec:noe-energy |
 | $\Omega$ | tốc độ góc mà động cơ quay vòng | @sec:noe-energy |

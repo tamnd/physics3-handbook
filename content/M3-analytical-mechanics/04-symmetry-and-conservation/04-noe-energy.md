@@ -52,7 +52,7 @@ with $L_z = mR^2\Omega\sin^2\theta$ the angular momentum of the bead about the a
 *Check.* The rate is above $\Omega_\mathrm{c} = \sqrt{g/R} = \qty{9.04}{rad/s}$, so the hollow of $U_\mathrm{eff}$ is at $\cos\theta_\mathrm{b} = g/(R\Omega^2)$, $\theta_\mathrm{b} = 55.4^\circ$. The bead swings about it, between $20^\circ$ and $78.7^\circ$, as it should. At $\theta_\mathrm{b}$, $h = \tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta_\mathrm{b})$ gives $\dot\theta = \qty{4.46}{rad/s}$, a speed of \qty{0.54}{m/s} along the wire.
 :::
 
-::: figure fig:noe-hoop-energy {fig=m3-04-hoop-energy width=0.8}
+::: figure fig:noe-hoop-energy {fig=m3-04-hoop-energy width=0.97}
 The bead of @ex:noe-hoop-energy, computed for \qty{1.6}{s}. (a) Its angle $\theta$, which swings between $20^\circ$ and $78.7^\circ$ in \qty{0.79}{s}. (b) The energy function $h$, level at \qty{-6.14}{mJ}, and the energy $E$. The energy climbs to \qty{3.83}{mJ} and falls back as the motor does work and takes it back.
 :::
 

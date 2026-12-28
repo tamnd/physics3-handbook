@@ -398,6 +398,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the rate at which a motor turns a hoop'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the rate of precession
@@ -4462,6 +4465,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the energy function'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the height of a fall, in metres'
@@ -4829,6 +4835,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the size of a small shift or turn'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the energy unit of a grid'
@@ -5286,6 +5295,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the distance from the axis'
       # T1 chapter 6, Engines
       - scope: T1/06-engines
         meaning: the cutoff ratio of the Diesel cycle
@@ -7120,10 +7132,18 @@ symbols:
     macro: 'K_1'
     meaning: 'the amplitude of the radial velocity of the first star of a binary'
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the part of $K$ with one rate'
   - latex: 'K_2'
     macro: 'K_2'
     meaning: 'the amplitude of the radial velocity of the second star of a binary'
     volume: A1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the part of $K$ with two rates'
   - latex: 'a_1'
     macro: 'a_1'
     meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
@@ -7565,6 +7585,10 @@ symbols:
     macro: '\mathbf{L}'
     meaning: 'the orbital angular momentum of an electron'
     volume: Q1
+    local:
+      # M3 Analytical Mechanics, chapter 4
+      - scope: M3/04-symmetry-and-conservation
+        meaning: 'the total angular momentum about the origin'
   - latex: '\omega_\mathrm{L}'
     macro: '\omega_\mathrm{L}'
     meaning: 'the Larmor angular frequency'
@@ -10280,6 +10304,35 @@ symbols:
   - latex: 'S_\mathrm{d}'
     macro: 'S_\mathrm{d}'
     meaning: 'the discrete action of a grid path'
+    volume: M3
+  # M3 Analytical Mechanics, chapter 4
+  - latex: 'p_j'
+    macro: 'p_j'
+    meaning: 'the generalized momentum of the coordinate $q_j$'
+    volume: M3
+  - latex: 'p_\phi'
+    macro: 'p_\phi'
+    meaning: 'the momentum of the angle round the axis, the angular momentum $L_z$'
+    volume: M3
+  - latex: 'v_\phi'
+    macro: 'v_\phi'
+    meaning: 'the speed round the axis'
+    volume: M3
+  - latex: '\mathbf{n}'
+    macro: '\mathbf{n}'
+    meaning: 'a unit vector along a shift or the axis of a turn'
+    volume: M3
+  - latex: '\mathbf{P}'
+    macro: '\mathbf{P}'
+    meaning: 'the total momentum of a system'
+    volume: M3
+  - latex: '\mathbf{R}'
+    macro: '\mathbf{R}'
+    meaning: 'the place of the centre of mass'
+    volume: M3
+  - latex: 'K_0'
+    macro: 'K_0'
+    meaning: 'the part of $K$ with no rates'
     volume: M3
   # F5 Computational Physics, chapter 1
   - latex: 't_n'
