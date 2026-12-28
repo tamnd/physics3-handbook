@@ -14,6 +14,11 @@ title: Summary
 - The energy function $h = \sum_j\dot q_j\,\partial\mathcal{L}/\partial\dot q_j - \mathcal{L}$ changes at the rate $-\partial\mathcal{L}/\partial t$. It is kept when the time is missing from $\mathcal{L}$.
 - With $K = K_2 + K_1 + K_0$, $h = K_2 - K_0 + U$. For fixed constraints, $h = K + U$.
 - On a hoop that turns at a fixed rate, $h$ is kept and $E$ is not: $E - h = \Omega L_z$. A bead of \qty{5.0}{g} on a hoop of \qty{0.12}{m} at \qty{12}{rad/s}, let go at $20^\circ$, swings out to $78.7^\circ$. Its $h$ stays at \qty{-6.14}{mJ}, while the motor raises $E$ from \qty{-4.92}{mJ} to \qty{3.83}{mJ}.
+- Noether's theorem: if the family $q_j \to q_j + \varepsilon K_j$ changes $\mathcal{L}$ by $\varepsilon\,\mathrm{d}F/\mathrm{d}t$ for every path, then $Q = \sum_j p_jK_j - F$ is kept. Cyclic coordinates, shifts, turns and the step in time are its cases.
+- A family may change $\mathcal{L}$ by a total derivative. A lift of a thrown ball keeps $m\dot z + mgt$, and a Galilean boost keeps $\mathbf{P}t - M\mathbf{R}$, so the centre of mass moves at a steady velocity. Carts of \qty{1.0}{kg} and \qty{3.0}{kg} on a spring keep $Q = \qty{-1.5}{kg.m}$, and their centre of mass moves at \qty{-0.05}{m/s}.
+- A puck tied to a pin by a spring that pulls the same in every direction keeps a table of constants, $A_{xx}$, $A_{yy}$ and $A_{xy}$, which fix the tilt and shape of its ellipse. A puck of \qty{0.10}{kg} on \qty{4.0}{N/m}, started at \qty{0.20}{m} with $(\qty{0.30}{m/s}, \qty{0.60}{m/s})$, keeps an ellipse of \qty{0.207}{m} by \qty{0.092}{m}, tilted by $7.6^\circ$.
+- The family $\delta x = \varepsilon\dot y$, $\delta y = \varepsilon\dot x$ keeps $A_{xy}$. It depends on the velocities, so it is not a motion of space: a hidden symmetry. The Kepler problem has one too, with the Runge-Lenz vector.
+- On a hoop of \qty{0.12}{m} the bead leaves the bottom above $\Omega_\mathrm{c} = \qty{9.04}{rad/s}$ and rests at $\cos\theta_\mathrm{b} = g/(R\Omega^2)$: $55^\circ$ at \qty{12}{rad/s}. Film it face on and read its height; a frame with the bead nearest the phone, at \qty{1.0}{m}, reads $56^\circ$ for $60^\circ$. Friction with $\mu = 0.1$ lets it rest anywhere from the bottom to $48^\circ$ at \qty{10}{rad/s}.
 
 ## Symbols
 
@@ -35,3 +40,14 @@ title: Summary
 | $K_1$ | the part of $K$ with one rate | @sec:noe-energy |
 | $K_0$ | the part of $K$ with no rates | @sec:noe-energy |
 | $\Omega$ | the rate at which a motor turns a hoop | @sec:noe-energy |
+| $K_j$ | the step of $q_j$ in a family of changes, per unit $\varepsilon$ | @sec:noe-theorem |
+| $F$ | the function whose rate is the change of $\mathcal{L}$, per unit $\varepsilon$ | @sec:noe-theorem |
+| $Q$ | the conserved quantity of Noether's theorem | @sec:noe-theorem |
+| $A_{xx}$ | the energy of the motion along $x$ of a puck on a round spring | @sec:noe-hidden |
+| $A_{yy}$ | the energy of the motion along $y$ of a puck on a round spring | @sec:noe-hidden |
+| $A_{xy}$ | the third constant of a puck on a round spring, $\tfrac12(m\dot x\dot y + kxy)$ | @sec:noe-hidden |
+| $\beta$ | the tilt of the long axis of an ellipse | @sec:noe-hidden |
+| $\mathbf{A}$ | the Runge-Lenz vector | @sec:noe-hidden |
+| $\kappa$ | the strength of a pull of $1/r^2$, in $U = -\kappa/r$ | @sec:noe-hidden |
+| $D$ | the distance from the phone to the axis of the hoop | @sec:noe-hoop-lab |
+| $\mu$ | the coefficient of friction between the bead and the wire | @sec:noe-hoop-lab |

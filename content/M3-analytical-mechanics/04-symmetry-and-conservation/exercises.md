@@ -63,3 +63,61 @@ The hoop of @ex:noe-hoop-energy turns at \qty{6.0}{rad/s} instead. The bead is l
 ::: exercise exr:noe-rising-support {level=3 kind=derivation}
 The support of a pendulum of length $l$ rises at the steady speed $u$, so the bob is at $(l\sin\theta,\ ut - l\cos\theta)$. (a) Show that $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mul\sin\theta\,\dot\theta + \tfrac12 mu^2 - mg(ut - l\cos\theta)$. (b) Find $h$ and $\mathrm{d}h/\mathrm{d}t$ from @eq:noe-energy-rate. (c) Show that $\mathcal{L}$ differs by a total derivative from the Lagrangian of a pendulum on a fixed support. So the swings are the same (@sec:act-constraints). (d) Is the change of $h$ in (b) a sign that the motion is new? What does it measure?
 :::
+
+## Noether's theorem
+
+::: exercise exr:noe-slope-shift {level=1 kind=computation}
+Take the pucks of @ex:noe-slope, of total mass \qty{0.50}{kg} on a slope at $10^\circ$. (a) A shift by $\varepsilon$ down the slope changes $\mathcal{L}$ by $Mg\sin\alpha\,\varepsilon$. Write this as $\varepsilon\,\mathrm{d}F/\mathrm{d}t$ and find the conserved $Q$ of @eq:noe-noether. (b) $P_y$ is zero at the start. Find it at \qty{0.50}{s}.
+:::
+
+::: exercise exr:noe-skaters {level=1 kind=computation}
+Two skaters of \qty{50}{kg} and \qty{75}{kg} stand at rest on smooth ice, at $x = 0$ and $x = \qty{1.0}{m}$. They push apart, and the lighter one moves off at \qty{-1.5}{m/s}. (a) Find the conserved quantity $Pt - MX$ of the boost. (b) Find the speed of the heavier skater, and where both are \qty{4.0}{s} later. (c) Check that the centre of mass has not moved.
+:::
+
+::: exercise exr:noe-plane-turn {level=2 kind=derivation}
+A Lagrangian $\mathcal{L}(x, y, \dot x, \dot y)$ of one particle in a plane does not change under the turn $\delta x = -\varepsilon y$, $\delta y = \varepsilon x$. (a) Show that $Q = xp_y - yp_x$ is kept. (b) For $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2) - U(x^2 + y^2)$, show that $Q = L_z$. (c) A charge $q$ in a uniform magnetic field $B$ along $z$ has $\mathcal{L} = \tfrac12 m(\dot x^2 + \dot y^2) + \tfrac12 qB(x\dot y - y\dot x)$. Take this as given. Check that it does not change under the turn, and find $Q$. Is it the angular momentum $m(x\dot y - y\dot x)$?
+:::
+
+::: exercise exr:noe-mercury {level=1 kind=context}
+The long axis of Mercury's orbit turns by about 43 seconds of arc a century more than the pulls of the other planets explain. (a) How long would this extra turning take to carry the axis once round? (b) Mercury goes round the Sun in 88 days. By how much does the axis turn in one orbit, from this extra part?
+:::
+
+## Hidden symmetries
+
+::: exercise exr:noe-ex-ey {level=2 kind=derivation}
+For the puck of @eq:noe-puck, take the family $\delta x = \varepsilon\dot x$, $\delta y = -\varepsilon\dot y$. (a) Show that it changes $\mathcal{L}$ by a total derivative, and find $F$. (b) Find the conserved $Q$, and say which of the constants of @sec:noe-hidden it is.
+:::
+
+::: exercise exr:noe-puck-axes {level=2 kind=derivation}
+(a) For the path $x = a\cos\omega t$, $y = b\sin\omega t$ of the puck of @eq:noe-puck, find $A_{xx}$, $A_{yy}$ and $A_{xy}$. (b) Turn the path by $\beta$. Why are the two values $\lambda$ with $(A_{xx} - \lambda)(A_{yy} - \lambda) = A_{xy}^2$ still $\tfrac12 ka^2$ and $\tfrac12 kb^2$? (c) Show that $L_z = m\omega ab$.
+:::
+
+::: exercise exr:noe-lissajous {level=2 kind=computation}
+A puck of \qty{0.10}{kg} on an air table is held by springs of $k_x = \qty{1.0}{N/m}$ along $x$ and $k_y = \qty{4.0}{N/m}$ along $y$. It starts at $(\qty{0.10}{m}, 0)$ with the velocity $(0, \qty{0.40}{m/s})$ (@fig:noe-exr-lissajous). (a) Find $x(t)$ and $y(t)$, and show that the path closes. After how long? (b) Find $L_z$ at the start and when the puck passes the pin. (c) Which of $A_{xx}$, $A_{yy}$, $A_{xy}$, $L_z$ are kept?
+:::
+
+::: figure fig:noe-exr-lissajous {fig=m3-04-exr-lissajous width=0.6}
+The puck of @exr:noe-lissajous, computed for one period. Its path is a figure of eight through the pin.
+:::
+
+::: exercise exr:noe-runge-lenz {level=3 kind=derivation}
+A planet of mass $m$ moves in the potential energy $U = -\kappa/r$, so $\dot{\mathbf{p}} = -\kappa\mathbf{r}/r^3$ and $\mathbf{L}$ is constant. (a) Show that $\mathbf{A}$ of @eq:noe-runge-lenz is constant. (b) Let $\phi$ be the angle between $\mathbf{r}$ and $\mathbf{A}$. From $\mathbf{A}\cdot\mathbf{r}$ show that $r = (L^2/m\kappa)/(1 + e\cos\phi)$ with $e = A/(m\kappa)$, an ellipse for $e < 1$. (c) Find $\mathbf{A}$ for a circular orbit.
+:::
+
+## The turning hoop
+
+::: exercise exr:noe-hoop-camera {level=2 kind=computation}
+A phone films the hoop of @sec:noe-hoop-lab, of radius \qty{0.12}{m}, from \qty{0.80}{m}, level with its centre. The bead rests at $50^\circ$ (@fig:noe-exr-camera). (a) Find its depth below the centre, and its greatest distance from the plane square to the camera through the axis. (b) Which angle does a frame give with the bead at its nearest, at its farthest, and with the hoop at $45^\circ$ to the camera? (c) How far must the phone be for the worst frame to be wrong by less than $1^\circ$?
+:::
+
+::: figure fig:noe-exr-camera {fig=m3-04-exr-camera width=0.8}
+The hoop of @exr:noe-hoop-camera seen from above, not to scale. As it turns, the bead moves on a circle round the axis, nearer to the phone and farther from it.
+:::
+
+::: exercise exr:noe-friction-band {level=2 kind=computation}
+The hoop of @sec:noe-hoop-lab turns at \qty{10}{rad/s}, and friction between the bead and the wire has $\mu = 0.1$. (a) Find the force per unit mass along the wire that gravity and the turning give at $20^\circ$, $35^\circ$ and $48^\circ$, and the press of the wire per unit mass. (b) Where can the bead rest? (@fig:noe-exr-band.) (c) Where can it rest at \qty{8}{rad/s}?
+:::
+
+::: figure fig:noe-exr-band {fig=m3-04-exr-band width=0.7}
+The hoop of @exr:noe-friction-band at \qty{10}{rad/s}, computed. The force per unit mass along the wire towards the bottom (ink) and $\mu$ times the press of the wire (grey, both signs). The bead can rest where the ink curve lies between the grey ones: from the bottom to $48^\circ$.
+:::
