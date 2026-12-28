@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và năng lượng nghỉ
 source: content/R1-special-relativity/08-energy-and-momentum/02-emc-energy.md
-source_hash: "63a812e1"
+source_hash: "e1cd068c"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,9 +95,9 @@ Mặt Trời phát ra $\qty{3.828e26}{W}$. Mỗi giây và mỗi năm nó mất 
 :::
 
 ::: example ex:emc-battery (Một chiếc điện thoại được sạc)
-Pin điện thoại chứa \qty{5000}{mAh} ở \qty{3.85}{V}. Khối lượng của nó tăng bao nhiêu khi được sạc từ cạn đến đầy?
+Pin điện thoại ghi 5000 miliampe giờ, tức điện tích \qty{18000}{C}, ở \qty{3.85}{V}. Khối lượng của nó tăng bao nhiêu khi được sạc từ cạn đến đầy?
 
-*Lời giải.* Năng lượng là $\qty{5}{Ah} \times \qty{3.85}{V} = \qty{19.25}{Wh}$. Một oát giờ bằng \qty{3600}{J}, nên năng lượng là $\qty{69300}{J}$. Khối lượng tăng thêm là $\qty{69300}{J}/c^2 = \qty{7.7e-13}{kg}$, chưa tới một nanogam.
+*Lời giải.* Một miliampe giờ bằng \qty{3.6}{C}, từ đó ra điện tích. Năng lượng bằng điện tích nhân với hiệu điện thế, $\qty{18000}{C} \times \qty{3.85}{V} = \qty{69300}{J}$. Khối lượng tăng thêm là $\qty{69300}{J}/c^2 = \qty{7.7e-13}{kg}$, chưa tới một nanogam.
 
 *Kiểm tra.* Pin có khối lượng khoảng \qty{70}{g}. Phần tăng thêm bằng một phần $9 \times 10^{10}$ khối lượng ấy, nhỏ hơn rất xa mức mà mọi cái cân có thể đo. Một phản ứng hoá học làm khối lượng thay đổi theo cùng quy tắc với một phản ứng hạt nhân, nhưng theo một tỉ lệ nhỏ hơn cả triệu lần.
 :::

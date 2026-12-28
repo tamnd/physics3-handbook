@@ -91,9 +91,9 @@ The Sun sends out $\qty{3.828e26}{W}$. How much mass does it lose each second an
 :::
 
 ::: example ex:emc-battery (A charged phone)
-A phone battery holds \qty{5000}{mAh} at \qty{3.85}{V}. How much mass does it gain when it is charged from empty to full?
+A phone battery is labelled 5000 milliampere hours, which is a charge of \qty{18000}{C}, at \qty{3.85}{V}. How much mass does it gain when it is charged from empty to full?
 
-*Solution.* The energy is $\qty{5}{Ah} \times \qty{3.85}{V} = \qty{19.25}{Wh}$. One watt hour is \qty{3600}{J}, so the energy is $\qty{69300}{J}$. The gain in mass is $\qty{69300}{J}/c^2 = \qty{7.7e-13}{kg}$, less than a nanogram.
+*Solution.* One milliampere hour is \qty{3.6}{C}, which gives the charge. The energy is the charge times the voltage, $\qty{18000}{C} \times \qty{3.85}{V} = \qty{69300}{J}$. The gain in mass is $\qty{69300}{J}/c^2 = \qty{7.7e-13}{kg}$, less than a nanogram.
 
 *Check.* The battery has a mass of about \qty{70}{g}. The gain is one part in $9 \times 10^{10}$ of it, far below what any balance can weigh. A chemical reaction changes the mass by the same rule as a nuclear one, but by a part that is a million times smaller.
 :::
