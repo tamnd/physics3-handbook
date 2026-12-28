@@ -13,7 +13,7 @@ With $F_\mathrm{T}$ known, every other dip of the lab is a prediction with no fr
 The cord should be elastic, and that is not a detail. A bag stretches the cord a little, since the two straight pieces of a tent are longer than the straight cord. A bag of \qty{50}{g} at \qty{30}{cm} lengthens the cord of the opening by \qty{0.75}{mm}. Suppose \qty{6.0}{N} stretches your cord by \qty{20}{cm}. Then its stiffness is \qty{30}{N/m}, and the extra \qty{0.75}{mm} adds \qty{0.023}{N}, \qty{0.4}{\%} of the tension. The tension stays put, and the cord is linear. A thin steel wire \qty{0.3}{mm} across has a stiffness of about \qty{12000}{N/m} over the same length, and the same \qty{0.75}{mm} would add \qty{8.9}{N}, more than the whole tension. On a wire the tension depends on the load, and the tents no longer add.
 
 ::: figure fig:grn-lab-setup {fig=f4-11-lab-setup width=1}
-The set-up of the lab. (a) From the front: the cord between two posts \qty{1.20}{m} apart, with tape flags at \qty{30}{cm}, \qty{60}{cm} and \qty{90}{cm}, a bag of coins hanging from a hook at one flag, and a ruler standing upright behind the cord at the flag where the dip is read. (b) From the side: the phone at the height of the cord, about \qty{50}{cm} in front of it, so that the cord and the ruler are seen edge on.
+The set-up of the lab. (a) From the front: the cord between two posts \qty{1.20}{m} apart, with tape flags at \qty{30}{cm}, \qty{60}{cm} and \qty{90}{cm}, a bag of coins hanging from a hook at one flag, and a ruler standing upright on a book behind the cord at the flag where the dip is read. (b) From the side: the phone at the height of the cord, about \qty{50}{cm} in front of it, so that the cord and the ruler are seen edge on.
 :::
 
 ## The lab
