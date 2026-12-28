@@ -193,6 +193,11 @@ entries:
     home: S15
     source: university textbooks
     note: a collision in which the bodies leave along different lines; also va chạm lệch tâm
+  - en: ballistic pendulum
+    vi: con lắc thử đạn
+    home: S15
+    source: university textbooks
+    note: a heavy block on strings that catches a bullet; its swing gives the speed of the bullet
   - en: video analysis
     vi: phân tích video
     home: S15

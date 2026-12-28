@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.54pt" height="136.25pt" viewBox="0 0 359.54 136.25">
 <!-- figure s15-07-dart from figs/S15/s15-07-dart.py, function fig; fig:mom-dart -->
-<metadata id="m3-figure">{"name": "s15-07-dart", "source": "figs/S15/s15-07-dart.py", "function": "fig", "labels": ["fig:mom-dart"], "sha256": "ac453d6081a62d37a6de0f762cb07f345c69ecf90705dd808f785306dcc57e3f", "alt": "Two panels, not to scale. (a) A large ball, marked Didymos, with a dashed circle around it, the orbit of a small ball, marked Dimorphos, which goes around counterclockwise, as a small arrow on the circle shows. A spacecraft, marked DART, comes from above and moves down toward Dimorphos, nearly against its motion. Short lines, marked ejecta, spray up from Dimorphos, back along the path of DART. (b) Arrows with hollow heads, with the positive direction to the right. Before: a short arrow, marked DART. After: a long arrow, marked Dimorphos, about three and a half times as long, and from its tip an arrow back to the left, marked ejecta, which ends below the tip of the DART arrow, as a dashed line shows."}</metadata>
+<metadata id="m3-figure">{"name": "s15-07-dart", "source": "figs/S15/s15-07-dart.py", "function": "fig", "labels": ["fig:mom-dart"], "sha256": "88a96ba43f9f78724c34cdd18c6ae35add43f87e4ac703c95c69a7387538aaf1", "alt": "Two panels, not to scale. (a) A large ball, marked Didymos, with a dashed circle around it, the orbit of a small ball, marked Dimorphos, which goes around counterclockwise, as a small arrow on the circle shows. A spacecraft, marked DART, comes from above and moves down toward Dimorphos, nearly against its motion. Short lines, marked ejecta, spray up from Dimorphos, back along the path of DART. (b) Arrows with hollow heads, with the positive direction to the right. Before: a short arrow, marked DART. After: a long arrow, marked Dimorphos, about three and a half times as long, and from its tip an arrow back to the left, marked ejecta, which ends below the tip of the DART arrow, as a dashed line shows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,12 +139,12 @@
 <use xlink:href="#glyph-0-6" x="164.054" y="64.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="68.975" y="9.335"/>
+<use xlink:href="#glyph-0-0" x="110.005" y="9.335"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="74.976" y="9.335"/>
-<use xlink:href="#glyph-0-11" x="81.174" y="9.335"/>
-<use xlink:href="#glyph-0-12" x="86.408" y="9.335"/>
+<use xlink:href="#glyph-0-10" x="116.006" y="9.335"/>
+<use xlink:href="#glyph-0-11" x="122.204" y="9.335"/>
+<use xlink:href="#glyph-0-12" x="127.438" y="9.335"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="127.653" y="43.068"/>

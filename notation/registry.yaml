@@ -95,6 +95,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the coefficient of restitution, the speed of separation over the speed of approach, with no unit'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the eccentricity of the orbit'
@@ -1607,6 +1610,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the chord of the swing, the straight line between the lowest and highest places of a point of the block, in m'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'half of the width of a hill at the energy $E$'
@@ -2091,6 +2097,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the distance from the axis of the pendulum to that point of the block, in m'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the distance from the opening to the screen'
@@ -3259,6 +3268,10 @@ symbols:
     macro: 'h_1'
     meaning: 'the height of the upper mark above the hole'
     volume: F1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m); $h$ is also the rise of the block of a ballistic pendulum'
   - latex: 'h_2'
     macro: 'h_2'
     meaning: 'the height of the lower mark above the hole'
@@ -4565,6 +4578,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the velocity of the ball before it hits the block, in m/s'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the speed of the alpha particle'
@@ -4702,6 +4718,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m); $h$ is also the rise of the block of a ballistic pendulum'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the width of a panel'
@@ -5977,6 +5996,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the distance that this point moves out sideways as it rises, in m'
       # E2 chapter 2, Signals in time and frequency
       - scope: E2/02-signals-in-time-and-frequency
         meaning: 'the frequency over the resonance frequency, $\omega/\omega_0$'
@@ -8075,6 +8097,10 @@ symbols:
     macro: 'p_y'
     meaning: 'the momentum along the width of a slit'
     volume: Q1
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the components of a momentum along the $x$ and $y$ axes, in kg m/s'
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -10796,6 +10822,10 @@ symbols:
     macro: 'p_x'
     meaning: 'the conserved quantity $\partial\mathcal{L}/\partial\dot x$ of the sliding support'
     volume: M3
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the components of a momentum along the $x$ and $y$ axes, in kg m/s'
   - latex: 'U_\mathrm{eff}'
     macro: 'U_\mathrm{eff}'
     meaning: 'the effective potential of a bead on a turning hoop'
@@ -10954,6 +10984,10 @@ symbols:
     macro: 'h_0'
     meaning: 'the best step of the central difference'
     volume: F5
+    local:
+      # S15 Energy, Momentum and Rotation, chapter 7
+      - scope: S15/07-momentum-is-conserved
+        meaning: 'the height to which a ball rises, the height from which it falls, and the height of its first bounce, in metres (m); $h$ is also the rise of the block of a ballistic pendulum'
   - latex: 'c_j'
     macro: 'c_j'
     meaning: 'the constant of the term in $h^{2j}$ of the central error'
@@ -11385,6 +11419,16 @@ symbols:
     macro: "K'"
     meaning: 'the total kinetic energy of the bodies before and after the hit, in joules (J)'
     concept: inelastic-collision-s15
+    volume: S15
+  - latex: 'v_{1x}'
+    macro: 'v_{1x}'
+    meaning: 'the components of the velocity of body 1 along the $x$ and $y$ axes, in m/s, and in the same way for body 2 and after the hit'
+    concept: conservation-of-momentum-s15
+    volume: S15
+  - latex: 'v_{1y}'
+    macro: 'v_{1y}'
+    meaning: 'the components of the velocity of body 1 along the $x$ and $y$ axes, in m/s, and in the same way for body 2 and after the hit'
+    concept: conservation-of-momentum-s15
     volume: S15
   # F6 Data Analysis for Physicists, chapter 1
   - latex: '\bar{A}'
