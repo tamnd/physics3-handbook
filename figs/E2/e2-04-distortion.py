@@ -84,8 +84,8 @@ def distortion(a, b):
     a.path([f(0, 1.0), f(2, 1.0)], color="light", width=style.GRID)
     f.curve(lambda t: 1 + X * math.cos(2 * math.pi * t), 0, 2, n=400, color="ink", dash="dashed", width=style.VECTOR)
     f.curve(lambda t: math.exp(X * math.cos(2 * math.pi * t)), 0, 2, n=400)
-    a.label(f(1.0, math.exp(X)), r"+48\%", pos="right", size="footnotesize", gap=4, halo=True)
-    a.label(f(1.5, math.exp(-X)), r"-32\%", pos="below", size="footnotesize", gap=3, halo=True)
+    a.label(f(1.0, math.exp(X)), r"+48\ \%", pos="right", size="footnotesize", gap=4, halo=True)
+    a.label(f(1.5, math.exp(-X)), r"-32\ \%", pos="below", size="footnotesize", gap=3, halo=True)
     a.caption = "the current, 10 mV at the base"
     g = ph.Frame(b, (0, 2), (0, 14), box=(0, 0, 2.1, 1.5))
     g.axes("V_\\mathrm{out}", r"\mathrm{HD}_2", "V", r"\%", xticks=[0, 0.5, 1, 1.5, 2],

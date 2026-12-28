@@ -79,7 +79,7 @@ The output curves of a 2N3904 with $\beta = 150$ and $V_\mathrm{A} = \qty{120}{V
 
 A transistor has two currents and two voltages, so one curve cannot show it. The usual plot fixes the base current and draws the collector current against $V_\mathrm{CE}$, one curve for each base current, as in @fig:trn-output. The plot has three regions.
 
-- In the *active region*, $V_\mathrm{CE}$ is above a few tenths of a volt. The collector current is close to $\beta I_\mathrm{B}$, whatever the voltage. The transistor acts as a current source controlled by the base. This is the region of amplifiers.
+- In the *active region*, $V_\mathrm{CE}$ is above a few tenths of a volt. The collector current is close to $\beta I_\mathrm{B}$, whatever the voltage. The transistor acts as a current source controlled by the base. This is the region of amplifiers, @sec:trn-bias.
 - In *saturation*, $V_\mathrm{CE}$ is below about $\qty{0.2}{V}$. Both junctions are forward biased, and the collector current is less than $\beta I_\mathrm{B}$. The outside circuit sets it. The transistor acts as a closed switch with a small drop.
 - In *cut-off*, no base current flows, and the collector current is tiny, at most $\qty{50}{nA}$ for the 2N3904 at $\qty{30}{V}$ [@onsemi2021bjt]. The transistor acts as an open switch.
 
