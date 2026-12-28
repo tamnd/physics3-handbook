@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/05-operational-amplifiers/exercises.md
-source_hash: "2cbde3dd"
+source_hash: "e26b7c47"
 translator: agent
 reviewed_by: ""
 ---
