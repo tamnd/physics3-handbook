@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.12pt" height="174.04pt" viewBox="0 0 370.12 174.04">
 <!-- figure f4-13-snell from figs/F4/f4-13-snell.py, function snell; fig:var-snell -->
-<metadata id="m3-figure">{"name": "f4-13-snell", "source": "figs/F4/f4-13-snell.py", "function": "snell", "labels": ["fig:var-snell"], "sha256": "a265791021e404cbecca1aab57f4513a09091b218a03f90c9265f21ba2ca13aa", "sidecar": "0dedbd9959cfedeeb5667594e4d1eb2d7615802d99a5d5def0026cc8c233a35c", "alt": "(a) A lamp above a pond and a pebble on its bottom, farther along. A ray goes from the lamp in a straight line to a point on the surface and bends there toward the upright line on its way down to the pebble. The angle from the upright line is 41.1 degrees in the air and 29.5 degrees in the water. A dashed straight line from the lamp to the pebble meets the surface a little nearer the lamp. (b) A graph of the time of the path against the point where it enters the water: a curve like a shallow bowl, lowest, 9.40 nanoseconds, at 1.047 metres, and 50 picoseconds higher at 0.90 metres, the point of the straight line."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-snell", "source": "figs/F4/f4-13-snell.py", "function": "snell", "labels": ["fig:var-snell"], "sha256": "7269133aa527e5827c0ebbbf0cb1d9e55db9d1a0f533be500fbfdaedc3134044", "sidecar": "0dedbd9959cfedeeb5667594e4d1eb2d7615802d99a5d5def0026cc8c233a35c", "alt": "(a) A lamp above a pond and a pebble on its bottom, farther along. A ray goes from the lamp in a straight line to a point on the surface and bends there toward the upright line on its way down to the pebble. The angle from the upright line is 41.1 degrees in the air and 29.5 degrees in the water. A dashed straight line from the lamp to the pebble meets the surface a little nearer the lamp. (b) A graph of the time of the path against the point where it enters the water: a curve like a shallow bowl, lowest, 9.40 nanoseconds, at 1.047 metres, and 50 picoseconds higher at 0.90 metres, the point of the straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -214,22 +214,22 @@
 <use xlink:href="#glyph-2-4" x="112.687" y="148.046"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="94.206" y="86.717"/>
-<use xlink:href="#glyph-2-9" x="98.772" y="86.717"/>
-<use xlink:href="#glyph-2-10" x="103.569" y="86.717"/>
-<use xlink:href="#glyph-2-2" x="108.064" y="86.717"/>
-<use xlink:href="#glyph-2-11" x="112.897" y="86.717"/>
+<use xlink:href="#glyph-2-8" x="40.276" y="86.717"/>
+<use xlink:href="#glyph-2-9" x="44.842" y="86.717"/>
+<use xlink:href="#glyph-2-10" x="49.64" y="86.717"/>
+<use xlink:href="#glyph-2-2" x="54.134" y="86.717"/>
+<use xlink:href="#glyph-2-11" x="58.967" y="86.717"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="119.585" y="86.717"/>
-<use xlink:href="#glyph-2-9" x="124.15" y="86.717"/>
-<use xlink:href="#glyph-2-12" x="128.948" y="86.717"/>
+<use xlink:href="#glyph-2-8" x="65.655" y="86.717"/>
+<use xlink:href="#glyph-2-9" x="70.22" y="86.717"/>
+<use xlink:href="#glyph-2-12" x="75.018" y="86.717"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="103.859" y="109.034"/>
-<use xlink:href="#glyph-2-13" x="108.692" y="109.034"/>
-<use xlink:href="#glyph-2-14" x="113.427" y="109.034"/>
-<use xlink:href="#glyph-2-15" x="117.895" y="109.034"/>
+<use xlink:href="#glyph-2-2" x="49.929" y="109.034"/>
+<use xlink:href="#glyph-2-13" x="54.763" y="109.034"/>
+<use xlink:href="#glyph-2-14" x="59.498" y="109.034"/>
+<use xlink:href="#glyph-2-15" x="63.965" y="109.034"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="4.046" y="65.699"/>

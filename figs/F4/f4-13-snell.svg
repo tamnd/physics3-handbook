@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.12pt" height="172.91pt" viewBox="0 0 370.12 172.91">
 <!-- figure f4-13-snell from figs/F4/f4-13-snell.py, function snell; fig:var-snell -->
-<metadata id="m3-figure">{"name": "f4-13-snell", "source": "figs/F4/f4-13-snell.py", "function": "snell", "labels": ["fig:var-snell"], "sha256": "a265791021e404cbecca1aab57f4513a09091b218a03f90c9265f21ba2ca13aa", "alt": "(a) A lamp above a pond and a pebble on its bottom, farther along. A ray goes from the lamp in a straight line to a point on the surface and bends there toward the upright line on its way down to the pebble. The angle from the upright line is 41.1 degrees in the air and 29.5 degrees in the water. A dashed straight line from the lamp to the pebble meets the surface a little nearer the lamp. (b) A graph of the time of the path against the point where it enters the water: a curve like a shallow bowl, lowest, 9.40 nanoseconds, at 1.047 metres, and 50 picoseconds higher at 0.90 metres, the point of the straight line."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-snell", "source": "figs/F4/f4-13-snell.py", "function": "snell", "labels": ["fig:var-snell"], "sha256": "7269133aa527e5827c0ebbbf0cb1d9e55db9d1a0f533be500fbfdaedc3134044", "alt": "(a) A lamp above a pond and a pebble on its bottom, farther along. A ray goes from the lamp in a straight line to a point on the surface and bends there toward the upright line on its way down to the pebble. The angle from the upright line is 41.1 degrees in the air and 29.5 degrees in the water. A dashed straight line from the lamp to the pebble meets the surface a little nearer the lamp. (b) A graph of the time of the path against the point where it enters the water: a curve like a shallow bowl, lowest, 9.40 nanoseconds, at 1.047 metres, and 50 picoseconds higher at 0.90 metres, the point of the straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,16 +193,16 @@
 <use xlink:href="#glyph-2-4" x="110.886" y="147.892"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="107.639" y="88.096"/>
-<use xlink:href="#glyph-2-6" x="111.727" y="88.096"/>
-<use xlink:href="#glyph-2-7" x="114.151" y="88.096"/>
+<use xlink:href="#glyph-2-1" x="53.541" y="88.096"/>
+<use xlink:href="#glyph-2-6" x="57.629" y="88.096"/>
+<use xlink:href="#glyph-2-7" x="60.053" y="88.096"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="102.098" y="107.63"/>
-<use xlink:href="#glyph-2-1" x="108.78" y="107.63"/>
-<use xlink:href="#glyph-2-9" x="112.868" y="107.63"/>
-<use xlink:href="#glyph-2-4" x="115.694" y="107.63"/>
-<use xlink:href="#glyph-2-7" x="119.693" y="107.63"/>
+<use xlink:href="#glyph-2-8" x="47.999" y="107.63"/>
+<use xlink:href="#glyph-2-1" x="54.681" y="107.63"/>
+<use xlink:href="#glyph-2-9" x="58.769" y="107.63"/>
+<use xlink:href="#glyph-2-4" x="61.596" y="107.63"/>
+<use xlink:href="#glyph-2-7" x="65.594" y="107.63"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="3.479" y="65.524"/>
