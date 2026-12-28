@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/summary.md
-source_hash: "31e57857"
+source_hash: "ee5cb98b"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 - Ở mọi trạng thái có năng lượng xác định, lực hút cho gấp đôi năng lượng của mức, và chuyển động lấy lại một nửa: $\langle U\rangle = -2\langle T\rangle$ (@eq:hyd-balance).
 - Trung bình của $1/\rho$ là $1/n^2$. Trung bình của $1/\rho^2$ là $2/n^3(2l + 1)$ (@eq:hyd-one-over-square).
 - Mọi nguyên tử gồm hai hạt có cùng một bức hình. Chỉ thang độ dài và thang năng lượng là khác nhau (@eq:hyd-scales). Với các điện tích $\pm e$, kích thước nhân năng lượng liên kết là $\qty{0.72}{eV.nm}$ (@eq:hyd-size-energy).
-- Các động lượng ở trạng thái cơ bản có mật độ $\propto 1/(1 + q^2)^4$ (@eq:hyd-momentum). Những thí nghiệm đánh bật electron ra xác nhận đường cong này (@fig:hyd-momentum). Động lượng bằng không là hay gặp nhất, còn động lượng của Bohr là căn trung bình bình phương.
+- Các động lượng ở trạng thái cơ bản có mật độ $\propto 1/(1 + q^2)^4$ (@eq:hyd-momentum). Những thí nghiệm đánh bật electron ra xác nhận đường cong này (@fig:hyd-momentum). Mật độ cao nhất ở động lượng bằng không. Độ lớn dễ gặp nhất là $0{,}58\,\hbar/a$, còn động lượng của Bohr $\hbar/a$ là căn trung bình bình phương.
 - Các mức đo được khớp với $1/n^2$ đến chừng một phần $10^5$. Chúng nằm sâu hơn một chút, và độ lệch giảm gần như $1/n^3$ (@tbl:hyd-lab-result). Nguyên nhân có lẽ là tốc độ của electron.
 
 ## Kí hiệu

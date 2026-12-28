@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:hyd-momentum
-1. The cloud in space is half as large, so the cloud of the momenta is twice as wide. The most frequent momentum is $2 \times 0.58\,\hbar/a_0$.
+1. The cloud in space is half as large, so the cloud of the momenta is twice as wide. The most frequent size of the momentum is $2 \times 0.58\,\hbar/a_0$.
 2. @fig:hyd-point-shell. There $|\psi|^2$ is largest at the proton, and $|u|^2$ is zero.
 3. $p_0 = \sqrt{800/13.6}\;\hbar/a = 7.67\,\hbar/a$, and $\sin 5° = 0.0872$. So $q = 0.67$.
 :::

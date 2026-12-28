@@ -25,7 +25,7 @@ title: Summary
 - In every state with a sharp energy the attraction gives twice the energy of the level, and the motion takes half of it back: $\langle U\rangle = -2\langle T\rangle$ (@eq:hyd-balance).
 - The mean of $1/\rho$ is $1/n^2$. The mean of $1/\rho^2$ is $2/n^3(2l + 1)$ (@eq:hyd-one-over-square).
 - All atoms with two particles have the same picture. Only the scales of length and energy differ (@eq:hyd-scales). For charges $\pm e$ the size times the binding energy is $\qty{0.72}{eV.nm}$ (@eq:hyd-size-energy).
-- The momenta in the ground state have the density $\propto 1/(1 + q^2)^4$ (@eq:hyd-momentum). Experiments that knock the electron out confirm the curve (@fig:hyd-momentum). The momentum zero is the most frequent one, and Bohr's momentum is the root of the mean square.
+- The momenta in the ground state have the density $\propto 1/(1 + q^2)^4$ (@eq:hyd-momentum). Experiments that knock the electron out confirm the curve (@fig:hyd-momentum). The density is highest at the momentum zero. The most frequent size is $0.58\,\hbar/a$, and Bohr's momentum $\hbar/a$ is the root of the mean square.
 - The measured levels agree with $1/n^2$ to about one part in $10^5$. They lie a little deeper, and the gap falls about as $1/n^3$ (@tbl:hyd-lab-result). The likely cause is the speed of the electron.
 
 ## Symbols

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/solutions.md
-source_hash: "89c09a8e"
+source_hash: "c013869e"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hyd-momentum
-1. Đám mây trong không gian nhỏ đi một nửa, nên đám mây động lượng rộng gấp đôi. Động lượng dễ gặp nhất là $2 \times 0{,}58\,\hbar/a_0$.
+1. Đám mây trong không gian nhỏ đi một nửa, nên đám mây động lượng rộng gấp đôi. Độ lớn dễ gặp nhất của động lượng là $2 \times 0{,}58\,\hbar/a_0$.
 2. @fig:hyd-point-shell. Ở đó $|\psi|^2$ lớn nhất tại proton, còn $|u|^2$ bằng không.
 3. $p_0 = \sqrt{800/13{,}6}\;\hbar/a = 7{,}67\,\hbar/a$, và $\sin 5° = 0{,}0872$. Vậy $q = 0{,}67$.
 :::

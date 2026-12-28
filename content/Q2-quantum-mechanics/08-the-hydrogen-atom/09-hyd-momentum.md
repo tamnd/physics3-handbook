@@ -64,7 +64,7 @@ Birgit Lohmann and Erich Weigold did this with hydrogen in 1981, with beams of 4
 The momentum in the ground state of hydrogen. (a) The density $|\Phi|^2$, measured with beams of three energies [@lohmann1981; @vos1996]. The curve is @eq:hyd-momentum and has no free number. An electron on Bohr's circle would always have $q = 1$. (b) The chance for each piece of $q$. The marks show the most frequent value, the median and the root of the mean square.
 :::
 
-Look at $q = 0$. There the count is highest. On Bohr's circle, or on any other path with one energy at a fixed distance, the electron would never be at rest. The experiment finds the electrons at rest most often of all.
+Look at $q = 0$. There the density is highest. Cut the space of the momenta into equal small pieces, and no piece gets more results than the one around rest. The most frequent *size* is still 0.58, because many more pieces have this size than a size near zero. You know this from the distance in Section 5. On Bohr's circle, or on any other path with one energy at a fixed distance, the electron would never be at rest. The piece around rest would stay empty.
 
 ## Two clouds of one state
 

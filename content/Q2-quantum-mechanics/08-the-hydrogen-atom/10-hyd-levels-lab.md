@@ -7,7 +7,7 @@ Every formula of this chapter hangs on one result, $E_n = -E_\mathrm{R}/n^2$. Yo
 ::: lab lab:hyd-levels (What is left over) {kind=data data=nist-h-lines}
 *Goal.* Find from measured lines how deep the first three levels of hydrogen lie, and compare with $1/n^2$. Do the same for deuterium. Then decide what kind of error the theory has.
 
-*Where the numbers come from.* The lines were measured in many laboratories, and NIST collects them [@kramida2026]. @tbl:hyd-lines gives some of them, for the vacuum. Each line is a narrow group, and the table has its middle. For the lines in air we have multiplied by the refractive index of air [@edlen1966].
+*Where the numbers come from.* The lines were measured in many laboratories, and NIST collects them [@kramida2026]. @tbl:hyd-lines gives some of them, for the vacuum. Each line is a narrow group, and the table has its middle. Only the first line of deuterium is an exception, and we come back to it. For the lines in air we have multiplied by the refractive index of air [@edlen1966].
 
 | Step | Hydrogen: $\lambda$ (nm) | Step | Deuterium: $\lambda$ (nm) |
 | --- | --- | --- | --- |
@@ -57,6 +57,8 @@ Now look at the levels. For $m = 2$ the four lines give 27419.60, 27419.65, 2741
 | deuterium, 2 | 27427.10 | 27426.86 | 0.25 | 9.1 |
 
 : The levels as wave numbers in $\mathrm{cm^{-1}}$. All of them lie deeper than the theory says. {#tbl:hyd-lab-result}
+
+The first level of deuterium seems to lie deeper than that of hydrogen, by $\qty{0.12}{cm^{-1}}$. This is not the work of the nucleus. The first line of deuterium is a pair, and its wavelength was measured so sharply that it belongs to the stronger member. By the levels in the NIST tables, this member lies $\qty{0.12}{cm^{-1}}$ above the middle of the pair. With the middle, the gap of deuterium falls to about 1.2, as for hydrogen.
 
 With all the lines of the tables the gaps are $0.215 \pm 0.010$ for $n = 2$ and $0.060 \pm 0.004$ for $n = 3$, @fig:hyd-lab-gaps. So the gaps are real. The theory is right to one part in $10^5$, and at the next digit it fails.
 

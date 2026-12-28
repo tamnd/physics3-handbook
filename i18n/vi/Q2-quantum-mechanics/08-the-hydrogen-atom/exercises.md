@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/exercises.md
-source_hash: "3810eb27"
+source_hash: "65e7ffef"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Lát cắt của bốn obitan, dùng cho @exr:hyd-read-cuts. Đỏ và xám là 
 :::
 
 ::: exercise exr:hyd-home-dots (Tự mình làm nguyên tử) {level=2 kind=home}
-Bạn cần một máy tính cho được số ngẫu nhiên giữa 0 và 1, và một tờ giấy kẻ ô. Hãy vẽ một dấu thập làm proton và lấy $\qty{2}{cm}$ làm độ dài $a$. Với mỗi chấm, lấy năm số ngẫu nhiên từ $w_1$ đến $w_5$. (a) Tính $\rho = -\frac12\ln(w_1w_2w_3)$. Đó là một khoảng cách như thiên nhiên chọn ở trạng thái cơ bản. Sau đó tính $c = 2w_4 - 1$, $z = \rho c$ và $x = \rho\sqrt{1 - c^2}\,\cos(360° \times w_5)$. Đánh chấm tại vị trí $(x, z)$. (b) Làm 50 chấm, có thể cùng làm với bạn bè. Bao nhiêu khoảng cách $\rho$ của bạn nhỏ hơn 1? So với @eq:hyd-share. (c) Tìm trung bình của các khoảng cách rồi so sánh. (d) Vì sao mỗi chấm mới cần các số ngẫu nhiên mới? Trong thí nghiệm, điều này ứng với cái gì?
+Bạn cần một máy tính cho được số ngẫu nhiên giữa 0 và 1, và một tờ giấy kẻ ô. Hãy vẽ một dấu thập làm proton và lấy $\qty{2}{cm}$ làm độ dài $a$. Tờ giấy nên rộng ít nhất $\qty{20}{cm}$, vì cứ khoảng một trăm khoảng cách thì có một lớn hơn $\qty{8.4}{cm}$. Với mỗi chấm, lấy năm số ngẫu nhiên từ $w_1$ đến $w_5$. (a) Tính $\rho = -\frac12\ln(w_1w_2w_3)$. Đó là một khoảng cách như thiên nhiên chọn ở trạng thái cơ bản. Sau đó tính $c = 2w_4 - 1$, $z = \rho c$ và $x = \rho\sqrt{1 - c^2}\,\cos(360° \times w_5)$. Đánh chấm tại vị trí $(x, z)$. (b) Làm 50 chấm, có thể cùng làm với bạn bè. Bao nhiêu khoảng cách $\rho$ của bạn nhỏ hơn 1? So với @eq:hyd-share. (c) Tìm trung bình của các khoảng cách rồi so sánh. (d) Vì sao mỗi chấm mới cần các số ngẫu nhiên mới? Trong thí nghiệm, điều này ứng với cái gì?
 :::
 
 ## Giá trị trung bình
