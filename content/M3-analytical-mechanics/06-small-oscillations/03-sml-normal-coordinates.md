@@ -53,11 +53,13 @@ $$ x_1 = \qty{1.6}{cm}\,\cos\omega_1 t + \qty{2.4}{cm}\,\cos\omega_2 t , \qquad 
 *Check.* At the start only the light bob is out and nothing moves. The energy is $\tfrac12(m_1g/l + k)(\qty{0.040}{m})^2 = \qty{4.739}{mJ}$, the sum of the two shares. The positions at $t = 0$ are $x_1 = \qty{4.0}{cm}$ and $x_2 = 0$.
 :::
 
-::: figure fig:sml-start {fig=m3-06-start width=1}
+::: figure fig:sml-start {fig=m3-06-start interactive=sml-modes width=1}
 The start of @ex:sml-start over \qty{8}{s}. (a) The shift of the light bob: it beats between \qty{0.8}{cm} and \qty{4.0}{cm}, and never stops. (b) The shift of the heavy bob: it beats between zero and \qty{3.2}{cm}. The beat period is \qty{3.94}{s}.
 :::
 
 Each bob is a sum of two cosines, so it beats, as in @sec:cpl-beats, with the period $2\pi/(\omega_2 - \omega_1) = \qty{3.94}{s}$. @fig:sml-start shows the new feature. In M2 the two bobs were equal, and the swing passed from one to the other in full. Here the heavy bob starts at zero, so its two cosines cancel at $t = 0$. They have equal sizes, and the heavy bob stops at each beat. The two cosines of the light bob have the sizes 1.6 and \qty{2.4}{cm}, so its swing never falls below \qty{0.8}{cm}. The energy of the modes stays put, while the motion of the bobs trades back and forth, and only in part.
+
+In the moving version of @fig:sml-start, you choose the start and the spring. Start in one mode, and the bobs keep their shape with no beat at all. Pull out only the light bob, and the heavy bob stops at each beat for any spring.
 
 ::: check chk:sml-normal-coordinates
 1. In @ex:sml-start, both bobs are pulled \qty{4.0}{cm} aside in the same direction and let go. Find $\zeta_1$ and $\zeta_2$.

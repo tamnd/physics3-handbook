@@ -1,0 +1,64 @@
+# M3, chapter 6, fig:sml-exchange. The Wilberforce pendulum of ex:sml-wilberforce-detune (m = 0.10 kg, k = 5.0 N/m,
+# beta = 2.22 s^-2). The reader sets omega_theta/omega_z and the time, and sees the bob, its bounce z and its turn
+# theta over 40 s from a bounce of 3 cm. At the start values (ratio 1, 40 s) the bounce stops at 10 and 30 s, as in
+# panel (a) of the still picture, figs/M3/m3-06-exchange.py; the ratio 0.98 gives its second curve.
+inputs:
+  - key: ratio
+    label:
+      en: "Turn over bounce, <var>ω</var><sub>θ</sub>/<var>ω</var><sub><var>z</var></sub>"
+      vi: "Tỉ số quay trên nảy, <var>ω</var><sub>θ</sub>/<var>ω</var><sub><var>z</var></sub>"
+    min: 0.94
+    max: 1.06
+    step: 0.005
+    start: 1
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: 0
+    max: 40
+    step: 0.1
+    start: 40
+readout:
+  - key: ratio
+    label: "<var>ω</var><sub>θ</sub>/<var>ω</var><sub><var>z</var></sub>"
+    unit: ""
+    digits: 3
+  - key: tb
+    label: "<var>T</var><sub>b</sub>"
+    unit: "s"
+    digits: 1
+  - key: share
+    label:
+      en: "most in the turn"
+      vi: "phần lớn nhất ở chuyển động quay"
+    unit: "%"
+    digits: 0
+  - key: low
+    label:
+      en: "least bounce"
+      vi: "độ nảy nhỏ nhất"
+    unit: "%"
+    digits: 0
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 1
+say:
+  tuned:
+    en: "At the tuning the bounce dies away completely after {th} s, when the turn holds all of the energy. A whole beat takes {tb} s."
+    vi: "Khi đã chỉnh khớp, độ nảy tắt hẳn sau {th} s, lúc chuyển động quay giữ toàn bộ năng lượng. Một phách trọn vẹn kéo dài {tb} s."
+  near:
+    en: "The turn gets at most {share} percent of the energy, and the bounce never falls below {low} percent of its start. A beat takes {tb} s."
+    vi: "Chuyển động quay nhận nhiều nhất {share} phần trăm năng lượng, và độ nảy không bao giờ giảm dưới {low} phần trăm lúc đầu. Một phách kéo dài {tb} s."
+  far:
+    en: "Far from the tuning the bob mostly bounces. The turn gets at most {share} percent of the energy, and a beat takes only {tb} s."
+    vi: "Khi lệch xa điểm chỉnh khớp, quả nặng chủ yếu nảy lên xuống. Chuyển động quay nhận nhiều nhất {share} phần trăm năng lượng, và một phách chỉ kéo dài {tb} s."
+checks:
+  - in: {ratio: 1, t: 40}
+    out: {tb: 20, th: 10, share: 100, low: 0, say: tuned}
+  - in: {ratio: 0.98, t: 40}
+    out: {wp: 7.172276939152125, wm: 6.8248401818728786, tb: 18.084400039831078, share: 83.42316321712782,
+          low: 40.71466171156552, say: near}
+  - in: {ratio: 1.06, t: 0}
+    out: {z: 3, ang: 0, say: far}

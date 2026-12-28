@@ -1,7 +1,7 @@
 ---
 title: Phương pháp nhảy cóc
 source: content/F5-computational-physics/07-hamiltonian-integrators/02-ham-leapfrog.md
-source_hash: "5f3e7147"
+source_hash: "18e4bc32"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Tách cú hích làm hai nửa, một nửa trước bước trôi và một n�
 
 $$ p_{n+1/2} = p_n + \tfrac{h}{2}\,a(q_n), \qquad q_{n+1} = q_n + h\,p_{n+1/2}, \qquad p_{n+1} = p_{n+1/2} + \tfrac{h}{2}\,a(q_{n+1}). $$ {#eq:ham-leapfrog}
 
-Đây là phương pháp *nhảy cóc*. Bước của nó đối xứng: đọc từ cuối lên cũng giống như đọc từ đầu xuống. Chạy nó với bước $-h$ từ $(q_{n+1}, p_{n+1})$ thì ta trở về $(q_n, p_n)$. Một mục sau của chương dùng tính chất này để chạy phương pháp nhảy cóc ngược thời gian.
+Đây là phương pháp *nhảy cóc*. Bước của nó đối xứng: đọc từ cuối lên cũng giống như đọc từ đầu xuống. Chạy nó với bước $-h$ từ $(q_{n+1}, p_{n+1})$ thì ta trở về $(q_n, p_n)$. @sec:ham-reversal dùng tính chất này để chạy phương pháp nhảy cóc ngược thời gian.
 
 Có thể bỏ nửa bước đi. Thay $p_{n+1/2}$ vào bước trôi, rồi cộng hai nửa cú hích lại. Kết quả là
 
