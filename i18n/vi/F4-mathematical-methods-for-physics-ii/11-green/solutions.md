@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/11-green/solutions.md
-source_hash: "bba91f5f"
+source_hash: "fd229313"
 translator: agent
 reviewed_by: ""
 ---
@@ -204,11 +204,11 @@ $T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}}
 :::
 
 ::: answer exr:grn-thunder
-(a) \qty{1.0}{km}, và ánh sáng mất \qty{3.4}{\micro s}. (b) Quy tắc đúng tới \qty{3}{\%}. (c) \qty{9.5}{dB}.
+(a) \qty{1.0}{km}, và ánh sáng mất \qty{3.4}{\micro s}. (b) Quy tắc đúng tới \qty{3}{\%}. (c) $9{,}5$ đêxiben.
 :::
 
 ::: solution exr:grn-thunder
-(a) Trên thực tế ánh sáng tới ngay lập tức, nên chỗ sét đánh cách $\qty{343}{m/s}\times\qty{3.0}{s} = \qty{1029}{m}$. Ánh sáng đi mất $\qty{1029}{m}/(\qty{3.00e8}{m/s}) = \qty{3.4}{\micro s}$. (b) Âm thanh đi một kilômét mất $\qty{1000}{m}/(\qty{343}{m/s}) = \qty{2.92}{s}$, nên ba giây một kilômét là chậm hơn thật \qty{3}{\%}, đủ tốt khi trời giông. (c) Theo @eq:grn-retarded, áp suất giảm như $1/R$, nên ở khoảng cách gấp ba nó còn một phần ba, và $20\log_{10}3 = \qty{9.5}{dB}$. Qua nhiều kilômét, không khí còn lấy bớt các âm cao, vì thế sấm ở xa thì ì ầm, sấm ở gần thì đanh và giòn.
+(a) Trên thực tế ánh sáng tới ngay lập tức, nên chỗ sét đánh cách $\qty{343}{m/s}\times\qty{3.0}{s} = \qty{1029}{m}$. Ánh sáng đi mất $\qty{1029}{m}/(\qty{3.00e8}{m/s}) = \qty{3.4}{\micro s}$. (b) Âm thanh đi một kilômét mất $\qty{1000}{m}/(\qty{343}{m/s}) = \qty{2.92}{s}$, nên ba giây một kilômét là chậm hơn thật \qty{3}{\%}, đủ tốt khi trời giông. (c) Theo @eq:grn-retarded, áp suất giảm như $1/R$, nên ở khoảng cách gấp ba nó còn một phần ba, và $20\log_{10}3 = 9{,}5$ đêxiben. Qua nhiều kilômét, không khí còn lấy bớt các âm cao, vì thế sấm ở xa thì ì ầm, sấm ở gần thì đanh và giòn.
 :::
 
 ::: answer exr:grn-flick
@@ -224,7 +224,7 @@ $T(0, t) = \frac{P}{\rho c_pA}\int_0^t\frac{\mathrm{d}t'}{\sqrt{4\pi D(t - t')}}
 :::
 
 ::: solution exr:grn-pop-wall
-(a) Một nguồn và ảnh gương cùng dấu của nó đẩy không khí ở tường từ hai phía như nhau, nên không khí ở đó chỉ chuyển động dọc theo tường. Ảnh nằm sau tường \qty{1.0}{m}, ngay đối diện quả bóng, cách quả bóng \qty{2.0}{m}. (b) Điện thoại cách quả bóng \qty{2.0}{m} dọc theo tường và cách ảnh \qty{2.0}{m} theo phương vuông góc với tường, nên tiếng vọng đi $\sqrt{2{,}0^2 + 2{,}0^2} = \qty{2.83}{m}$ và tới lúc $\qty{2.83}{m}/(\qty{343}{m/s}) = \qty{8.25}{ms}$. Tiếng nổ trực tiếp tới lúc \qty{5.83}{ms}, nên tiếng vọng theo sau \qty{2.42}{ms}. (c) Theo @eq:grn-retarded, độ cao tỉ lệ với $1/R$, nên tiếng vọng cao bằng $2{,}0/2{,}83 = 0{,}71$ tiếng nổ, kém \qty{3.0}{dB}. (d) Tấm kim loại nối đất giữ thế bằng không, và một cặp điện tích trái dấu cho đúng điều đó trên mặt phẳng giữa chúng. Bức tường cứng giữ dòng không khí đi qua nó bằng không, và một cặp cùng dấu cho điều đó. Một biên mềm giữ áp suất bằng không, như mặt nước nhìn từ bên dưới, sẽ cần một ảnh trái dấu.
+(a) Một nguồn và ảnh gương cùng dấu của nó đẩy không khí ở tường từ hai phía như nhau, nên không khí ở đó chỉ chuyển động dọc theo tường. Ảnh nằm sau tường \qty{1.0}{m}, ngay đối diện quả bóng, cách quả bóng \qty{2.0}{m}. (b) Điện thoại cách quả bóng \qty{2.0}{m} dọc theo tường và cách ảnh \qty{2.0}{m} theo phương vuông góc với tường, nên tiếng vọng đi $\sqrt{2{,}0^2 + 2{,}0^2} = \qty{2.83}{m}$ và tới lúc $\qty{2.83}{m}/(\qty{343}{m/s}) = \qty{8.25}{ms}$. Tiếng nổ trực tiếp tới lúc \qty{5.83}{ms}, nên tiếng vọng theo sau \qty{2.42}{ms}. (c) Theo @eq:grn-retarded, độ cao tỉ lệ với $1/R$, nên tiếng vọng cao bằng $2{,}0/2{,}83 = 0{,}71$ tiếng nổ, kém $3{,}0$ đêxiben. (d) Tấm kim loại nối đất giữ thế bằng không, và một cặp điện tích trái dấu cho đúng điều đó trên mặt phẳng giữa chúng. Bức tường cứng giữ dòng không khí đi qua nó bằng không, và một cặp cùng dấu cho điều đó. Một biên mềm giữ áp suất bằng không, như mặt nước nhìn từ bên dưới, sẽ cần một ảnh trái dấu.
 :::
 
 ## Hàm Green từ các mode
