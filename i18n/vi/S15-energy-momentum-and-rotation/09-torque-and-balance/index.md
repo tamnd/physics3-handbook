@@ -1,7 +1,7 @@
 ---
 title: Mômen lực và cân bằng
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/index.md
-source_hash: "00000000"
+source_hash: "48fa7fdc"
 translator: agent
 reviewed_by: ""
 ---

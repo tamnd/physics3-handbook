@@ -1,7 +1,7 @@
 ---
 title: Hai điều kiện cân bằng
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/03-trq-balance.md
-source_hash: "00000000"
+source_hash: "51df5b79"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giá sách, cây cầu và con mèo ngủ trên bờ tường đều nằm yên 
 
 Ở Tập S14, vật ở trạng thái cân bằng khi hợp lực tác dụng lên nó bằng không, @sec:inr-equilibrium. Khi đó khối tâm của vật không nhanh lên, không chậm lại và không đổi hướng. Nhưng hợp lực bằng không không ngăn được vật quay. Hãy đặt một cây thước nằm trên mặt bàn. Đẩy một đầu ra xa bạn và kéo đầu kia về phía bạn với lực bằng như thế, @fig:trq-couple. Hai lực triệt tiêu nhau nên hợp lực bằng không, vậy mà cây thước vẫn quay tròn.
 
-Hai lực tác dụng dọc theo hai giá khác nhau, nên mômen của chúng không triệt tiêu nhau. Xét hai lực \qty{5.0}{N} ở hai đầu một thanh dài \qty{0.40}{m}. Đối với trung điểm, mỗi lực có cánh tay đòn \qty{0.20}{m} và mômen \qty{1.0}{N m}. Cả hai lực đều làm thanh quay ngược chiều kim đồng hồ, nên mômen lực tổng bằng \qty{2.0}{N m}. Đối với một đầu thanh, lực ở đầu đó không có cánh tay đòn. Lực kia có cánh tay đòn \qty{0.40}{m}, và mômen lực tổng lại bằng \qty{2.0}{N m}. Cặp lực như vậy làm vật quay nhưng không làm khối tâm của vật dịch chuyển.
+Hai lực tác dụng dọc theo hai giá khác nhau, nên mômen của chúng không triệt tiêu nhau. Xét hai lực \qty{5.0}{N} ở hai đầu một thanh dài \qty{0.40}{m}. Đối với trung điểm, mỗi lực có cánh tay đòn \qty{0.20}{m} và mômen \qty{1.0}{N m}. Cả hai lực đều làm thanh quay ngược chiều kim đồng hồ, nên mômen lực tổng bằng \qty{2.0}{N m}. Đối với một đầu thanh, lực ở đầu đó không có cánh tay đòn. Lực kia có cánh tay đòn \qty{0.40}{m}, và mômen lực tổng lại bằng \qty{2.0}{N m}. Cặp lực như vậy làm vật quay nhưng không làm thay đổi chuyển động của khối tâm.
 
 ::: figure fig:trq-couple {fig=s15-09-couple width=0.5}
 Hai lực bằng nhau và ngược chiều, nằm trên hai giá khác nhau. Hợp lực bằng không, nhưng cả hai lực đều làm thanh quay theo cùng một chiều.
@@ -25,7 +25,7 @@ $$ F_\text{net} = 0 $$ {#eq:trq-force-balance}
 $$ \tau_\text{net} = 0 $$ {#eq:trq-torque-balance}
 Điều kiện thứ nhất đúng cho từng phương. Các lực hướng lên cân bằng với các lực hướng xuống, và các lực hướng sang trái cân bằng với các lực hướng sang phải. Trong điều kiện thứ hai, ta cộng các mômen lực đối với một trục quay, kèm theo dấu. Như ở @sec:trq-turning-effect, nhìn từ phía trước, mômen ngược chiều kim đồng hồ là dương, mômen cùng chiều kim đồng hồ là âm.
 
-Trọng lượng của vật đặt tại trọng tâm của vật, @sec:cmo-balance. Vậy mômen của trọng lượng bằng trọng lượng nhân với cánh tay đòn ứng với điểm đó. Phải dùng trục quay nào để tính các mômen lực? Trục nào cũng được. Nếu hợp lực bằng không và mômen lực tổng bằng không đối với một trục, thì nó bằng không đối với mọi trục. Ở đây ta không chứng minh điều này, nhưng thanh ở @fig:trq-couple cho thấy một phần của nó. Ở đó mômen lực tổng đối với trung điểm và đối với một đầu thanh là như nhau.
+Trọng lượng của vật đặt tại trọng tâm của vật, @sec:cmo-balance. Vậy cánh tay đòn của trọng lượng là khoảng cách từ trục quay đến đường thẳng đứng qua điểm đó. Phải dùng trục quay nào để tính các mômen lực? Trục nào cũng được. Nếu hợp lực bằng không và mômen lực tổng bằng không đối với một trục, thì nó bằng không đối với mọi trục. Ở đây ta không chứng minh điều này, nhưng thanh ở @fig:trq-couple cho thấy một phần của nó. Ở đó mômen lực tổng đối với trung điểm và đối với một đầu thanh là như nhau.
 
 ## Chọn trục quay
 

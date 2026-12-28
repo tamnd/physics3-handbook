@@ -1,7 +1,7 @@
 ---
 title: Tác dụng làm quay của lực
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/01-trq-turning-effect.md
-source_hash: "00000000"
+source_hash: "02860aa1"
 translator: agent
 reviewed_by: ""
 ---

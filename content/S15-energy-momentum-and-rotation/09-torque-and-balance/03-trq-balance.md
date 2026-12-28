@@ -8,7 +8,7 @@ A bookshelf, a bridge and a cat asleep on a wall all stay where they are. No par
 
 In S14 a body was in equilibrium when the net force on it was zero, @sec:inr-equilibrium. Then its centre of mass does not speed up, slow down or change direction. But zero net force does not stop a body from turning. Lay a ruler flat on a table. Push one end away from you and pull the other end toward you with an equal force, @fig:trq-couple. The two forces cancel, so the net force is zero, yet the ruler spins.
 
-The two forces act along different lines, so their torques do not cancel. Take forces of \qty{5.0}{N} at the two ends of a bar \qty{0.40}{m} long. About the middle, each force has a lever arm of \qty{0.20}{m} and a torque of \qty{1.0}{N m}. Both turn the bar counterclockwise, so the net torque is \qty{2.0}{N m}. About one end, the force at that end has no lever arm. The other force has a lever arm of \qty{0.40}{m}, and the net torque is again \qty{2.0}{N m}. A pair of forces like this turns a body but does not move its centre of mass.
+The two forces act along different lines, so their torques do not cancel. Take forces of \qty{5.0}{N} at the two ends of a bar \qty{0.40}{m} long. About the middle, each force has a lever arm of \qty{0.20}{m} and a torque of \qty{1.0}{N m}. Both turn the bar counterclockwise, so the net torque is \qty{2.0}{N m}. About one end, the force at that end has no lever arm. The other force has a lever arm of \qty{0.40}{m}, and the net torque is again \qty{2.0}{N m}. A pair of forces like this turns a body but does not change the motion of its centre of mass.
 
 ::: figure fig:trq-couple {fig=s15-09-couple width=0.5}
 Two equal and opposite forces on different lines. The net force is zero, but both forces turn the bar the same way.
@@ -21,7 +21,7 @@ $$ F_\text{net} = 0 $$ {#eq:trq-force-balance}
 $$ \tau_\text{net} = 0 $$ {#eq:trq-torque-balance}
 The first condition holds in each direction. The forces up balance the forces down, and the forces to the left balance the forces to the right. In the second condition we add the torques about one axis with their signs. Seen from the front, a counterclockwise torque is positive and a clockwise torque is negative, as in @sec:trq-turning-effect.
 
-The weight of a body acts at its centre of gravity, @sec:cmo-balance. So the torque of a weight is the weight times the lever arm of that point. Which axis must we use for the torques? Any axis will do. If the net force is zero and the net torque is zero about one axis, then the net torque is zero about every axis. We do not prove this fact here, but the bar of @fig:trq-couple shows a part of it. There the torque was the same about the middle and about one end.
+The weight of a body acts at its centre of gravity, @sec:cmo-balance. So the lever arm of a weight is the distance from the axis to the vertical line through that point. Which axis must we use for the torques? Any axis will do. If the net force is zero and the net torque is zero about one axis, then the net torque is zero about every axis. We do not prove this fact here, but the bar of @fig:trq-couple shows a part of it. There the torque was the same about the middle and about one end.
 
 ## Choosing the axis
 

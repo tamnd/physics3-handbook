@@ -67,11 +67,11 @@ Both pushes act at right angles to the door, so each lever arm is the distance f
 ::: solution exr:trq-pedal
 (a) *With the lever arm.* The push is straight down, so its line is upright. The lever arm is the level distance from the axis to that line. The pedal is a level distance $r\cos\alpha$ in front of the axis, so $r_\perp = r\cos\alpha$, and @eq:trq-torque gives $|\tau| = F r\cos\alpha$.
 
-*With the part across.* The crank makes the angle $\alpha$ with the level, so the push down makes the angle $\theta = \qty{90}{°} + \alpha$ with the crank. The part of the push across the crank is $F\sin(\qty{90}{°} + \alpha) = F\cos\alpha$, and its lever arm is $r$. So again $|\tau| = rF\cos\alpha$, as @eq:trq-angle gives.
+*With the part across.* The crank makes the angle $\alpha$ with the level. So the push down makes the angle $\theta = \qty{90}{°} + \alpha$ with the crank. The part of the push across the crank is $F\sin(\qty{90}{°} + \alpha) = F\cos\alpha$, and its lever arm is $r$. So again $|\tau| = rF\cos\alpha$, as @eq:trq-angle gives.
 
 (b) The lever arm is $r_\perp = \qty{0.17}{m} \times \cos\qty{30}{°} = \qty{0.1472}{m}$. The size of the torque is $\qty{300}{N} \times \qty{0.1472}{m} = \qty{44.2}{N m}$. Seen from the right side, the push turns the crank clockwise, so $\tau = -\qty{44}{N m}$.
 
-(c) The largest torque, with the crank level, is $rF = \qty{0.17}{m} \times \qty{300}{N} = \qty{51}{N m}$. Half of it needs $\cos\alpha = 0.50$, so $\alpha = \qty{60}{°}$. This holds with the crank \qty{60}{°} above the level and with it \qty{60}{°} below the level. Between these two positions the push keeps more than half of the largest torque, which is why a rider pushes hardest near the level.
+(c) The largest torque, with the crank level, is $rF = \qty{0.17}{m} \times \qty{300}{N} = \qty{51}{N m}$. Half of it needs $\cos\alpha = 0.50$, so $\alpha = \qty{60}{°}$. This holds with the crank \qty{60}{°} above the level and with it \qty{60}{°} below the level. Between these two positions the push keeps more than half of the largest torque, so a push near the level turns the crank best.
 :::
 
 ::: answer exr:trq-metre-stick
@@ -87,7 +87,7 @@ So $\qty{0.0400}{kg m} = \qty{0.0100}{kg m} + \qty{0.100}{kg} \times d$, and $d 
 
 (c) The stick is at rest, so by @eq:trq-force-balance the knife edge carries the whole weight. The total mass is $\qty{0.120}{kg} + \qty{0.200}{kg} + \qty{0.100}{kg} + \qty{0.100}{kg} = \qty{0.520}{kg}$. So the knife edge pushes up with $\qty{0.520}{kg} \times \const{g} = \qty{5.10}{N}$.
 
-(d) Take the axis at the \qty{0}{cm} end. All four weights now turn the stick clockwise. The sum of each mass times its distance is $\qty{0.200}{kg} \times \qty{0.300}{m} + \qty{0.120}{kg} \times \qty{0.500}{m} + \qty{0.100}{kg} \times \qty{0.600}{m} + \qty{0.100}{kg} \times \qty{0.800}{m} = \qty{0.260}{kg m}$. Their torques add to $-\qty{0.260}{kg m} \times \const{g} = -\qty{2.55}{N m}$. The knife edge pushes up \qty{0.500}{m} from the axis, with a torque of $+\qty{5.10}{N} \times \qty{0.500}{m} = +\qty{2.55}{N m}$. The torques add to zero about this axis too, as they must for a body at rest.
+(d) Take the axis at the \qty{0}{cm} end. All four weights now turn the stick clockwise. Multiply each mass by its distance from this axis, and add. The sum is $\qty{0.200}{kg} \times \qty{0.300}{m} + \qty{0.120}{kg} \times \qty{0.500}{m} + \qty{0.100}{kg} \times \qty{0.600}{m} + \qty{0.100}{kg} \times \qty{0.800}{m} = \qty{0.260}{kg m}$. Their torques add to $-\qty{0.260}{kg m} \times \const{g} = -\qty{2.55}{N m}$. The knife edge pushes up \qty{0.500}{m} from the axis, with a torque of $+\qty{5.10}{N} \times \qty{0.500}{m} = +\qty{2.55}{N m}$. The torques add to zero about this axis too, as they must for a body at rest.
 :::
 
 ::: answer exr:trq-tools
@@ -95,7 +95,7 @@ So $\qty{0.0400}{kg m} = \qty{0.0100}{kg m} + \qty{0.100}{kg} \times d$, and $d 
 :::
 
 ::: solution exr:trq-tools
-(a) A bottle opener rests on the top of the cap, the pivot. The hand lifts the far end, and the load, the edge of the cap, lies between them. So it is a lever of the second kind. A claw hammer turns about the curve of its head on the wood. The claw grips the nail on one side of this pivot, and the hand pulls the handle on the other side, so it is of the first kind. Tongs turn about the hinge at one end, and the food is at the other end. The fingers press in the middle, so tongs are of the third kind.
+(a) A bottle opener rests on the top of the cap, the pivot. The hand lifts the far end, and the load, the edge of the cap, lies between them. So it is a lever of the second kind. A claw hammer turns about the curve of its head on the wood. The claw grips the nail on one side of this pivot. The hand pulls the handle on the other side, so the hammer is of the first kind. Tongs turn about the hinge at one end, and the food is at the other end. The fingers press in the middle, so tongs are of the third kind.
 
 (b) The push of the ground on the wheel acts at the axle, so it has no torque about the axis. The weight acts \qty{0.45}{m} behind the axle and turns the wheelbarrow clockwise. The lift acts \qty{1.35}{m} behind it and turns it counterclockwise. By @eq:trq-torque-balance, $F \times \qty{1.35}{m} = \qty{700}{N} \times \qty{0.45}{m}$, so $F = \qty{233}{N}$. By @eq:trq-force-balance, the wheel carries the rest, $\qty{700}{N} - \qty{233}{N} = \qty{467}{N}$. The gardener lifts a third of the load, since the handles are three times as far from the axle.
 

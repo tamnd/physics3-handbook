@@ -47,7 +47,7 @@ A push at 60° to the handle of a spanner. (a) The lever arm is the distance fro
 The torque of a push of 40 N, 0.25 m from the axis, against its angle to the handle. Look at the flat top near 90° and at the dots for 60° and 90°.
 :::
 
-A net torque on a body makes it turn faster, as Chapter 10 shows. A body at rest needs its torques to cancel, and @sec:trq-balance turns this idea into the conditions for equilibrium. At university level, the torque becomes a vector along the axis, as in Chapters 8 and 10 of M1.
+A net torque on a body makes it turn faster or slower, as Chapter 10 shows. A body at rest needs its torques to cancel, and @sec:trq-balance turns this idea into the conditions for equilibrium. At university level, the torque becomes a vector along the axis, as in Chapters 8 and 10 of M1.
 
 ::: check chk:trq-angle
 1. A force of \qty{50}{N} acts \qty{0.40}{m} from an axis, at \qty{30}{°} to the line from the axis. Find the torque.

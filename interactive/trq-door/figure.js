@@ -102,13 +102,13 @@ phbFigure("trq-door", (function () {
         ' style="stroke:var(--ink, #1a1a1a);stroke-width:1.1"'));
       seg(HX - 90, HY - 15, HX - 12, HY - 15); seg(HX - 90, HY + 15, HX - 12, HY + 15);
       seg(HX - 90, HY - 15, HX - 90, HY + 15); seg(HX - 12, HY - 15, HX - 12, HY + 15);
+      boxes.push([HX - 90, HY - 15, HX - 12, HY + 15]);
       var xe = HX + K * W;
       out.push(pg("body", [[HX, HY - TH], [xe, HY - TH], [xe, HY + TH], [HX, HY + TH]], ' style="stroke-width:1.2"'));
       seg(HX, HY - TH, xe, HY - TH); seg(HX, HY + TH, xe, HY + TH); seg(xe, HY - TH, xe, HY + TH);
+      boxes.push([HX, HY - TH, xe, HY + TH]);
       out.push(ln("line", HX + 0.75 * K, HY + TH, HX + 0.75 * K, HY + TH + 14, ' style="stroke-width:2"'));
       seg(HX + 0.75 * K, HY + TH, HX + 0.75 * K, HY + TH + 14);
-      boxes.push(box(HX - 51, HY + 33, 7 * WORDS.hinge[vi].length, "middle"));
-      out.push(tx("lab", HX - 51, HY + 33, WORDS.hinge[vi]));
       boxes.push(box(12, 20, 6.6 * WORDS.above[vi].length, "start"));
       out.push(tx("lab", 12, 20, WORDS.above[vi], "start"));
       // the line of the push, dashed across the picture
@@ -143,15 +143,20 @@ phbFigure("trq-door", (function () {
           seg(p1[0], p1[1], p2[0], p2[1]);
         }
       }
-      // the push: its head at the face of the door below, or at the point itself when it runs along the door
+      // the push: its head at the face of the door below, or at the point itself when it runs along the door; when
+      // that arrow would run into the wall, the same force is drawn from the point outward along its line
       var d = s > 0.3 ? TH / s : 0, L = KF * v.F, hx = px - d * ux, hy = py - d * uy, tx0 = hx - L * ux, ty0 = hy - L * uy;
+      if (clip([HX - 93, HY - 18, HX - 9, HY + 18], [tx0, ty0, hx - 6 * ux, hy - 6 * uy])) {
+        tx0 = px + d * ux; ty0 = py + d * uy; hx = tx0 + L * ux; hy = ty0 + L * uy;
+      }
       var hh = 10, ww = 4, bx = hx - hh * ux, by = hy - hh * uy;
       out.push(ln("path", tx0, ty0, bx, by, ' style="stroke-width:2"'));
       out.push(pg("fill-a head", [[hx, hy], [bx - uy * ww, by + ux * ww], [bx + uy * ww, by - ux * ww]]));
       seg(tx0, ty0, hx, hy);
-      // the torque: a curved arrow round the hinge, 3 degrees for each N m from 12 degrees
+      // the torque: a curved arrow round the hinge, 3 degrees for each N m from 12 degrees (at least 15 degrees, so
+      // that a small torque still shows its arc)
       if (m.tau > 0.005) {
-        var a1 = 12 + 3 * m.tau;
+        var a1 = 12 + Math.max(3 * m.tau, 15);
         out.push(arcArrow(HX, HY, RA, 12, a1, "line", "fill-ink head"));
         for (k = 0; k < 16; k++) {
           var r1 = on(HX, HY, RA, 12 + (a1 - 12) * k / 16), r2 = on(HX, HY, RA, 12 + (a1 - 12) * (k + 1) / 16);
@@ -164,7 +169,7 @@ phbFigure("trq-door", (function () {
       var tl = it(A, "\u03c4") + '<tspan class="' + A + '"> = ' + (m.tau > 0.005 ? "+" + t.num(m.tau, dg) +
         " N m" : "0") + "</tspan>", tw = m.tau > 0.005 ? 74 : 38;
       if (m.tau > 0.005) {
-        var am = 12 + 1.5 * m.tau;
+        var am = 12 + Math.max(1.5 * m.tau, 7.5);
         [0, 14, -14, 28, -28].forEach(function (g) {
           [12, 24, 36].forEach(function (e) {
             var p = on(HX, HY, RA + e, am + g);
@@ -204,8 +209,19 @@ phbFigure("trq-door", (function () {
             cands.push([x, y + 4, Math.abs(nx * e) < 4 ? "middle" : nx * e > 0 ? "start" : "end"]);
           });
         });
+        // a short lever arm leaves little room beside it: then past its foot Q, away from the hinge
+        var gx = (qx - HX) / lq, gy = (qy - HY) / lq;
+        [14, 22, 30].forEach(function (e) {
+          var x = qx + e * gx, y = qy + e * gy + 4;
+          cands.push([x, y, gx > 0.5 ? "start" : gx < -0.5 ? "end" : "middle"]);
+          cands.push([x + 8, y, "start"], [x - 8, y, "end"]);
+        });
         place(cands, 14, sym(A, "r", "\u22a5"), A);
       }
+      // the word hinge under the hinge, else beside it
+      var hw = 7 * WORDS.hinge[vi].length;
+      place([[HX, HY + 26, "middle"], [HX - 6, HY + 26, "end"], [HX + 6, HY + 26, "start"], [HX - 51, HY + 32, "middle"],
+        [HX - 6, HY - 24, "end"], [HX - 51, HY - 22, "middle"]], hw, WORDS.hinge[vi], "lab");
       return out.join("");
     }
   };

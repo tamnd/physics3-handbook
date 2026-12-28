@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Archimedes of Syracuse proved the law of the lever by geometry in the first book of *On the Equilibrium of Planes*. He starts from a postulate: equal weights at equal distances balance, and equal weights at unequal distances do not, but sink on the side of the greater distance. His Propositions 6 and 7 then show that two weights balance at distances in the inverse ratio of the weights, as on the seesaw of @ex:trq-seesaw [@heath1897]. Much later writers told stories about him. Pappus reports the saying "Give me a place to stand on, and I can move the earth" [@heath1897].
+Archimedes of Syracuse proved the law of the lever by geometry in the first book of *On the Equilibrium of Planes*. He starts from a postulate: equal weights at equal distances balance. Equal weights at unequal distances do not balance, but sink on the side of the greater distance. His Propositions 6 and 7 then show that two weights balance at distances in the inverse ratio of the weights [@heath1897]. The seesaw of @ex:trq-seesaw follows this law. Much later writers told stories about him. Pappus reports the saying "Give me a place to stand on, and I can move the earth" [@heath1897].
 
 ## Uses today
 

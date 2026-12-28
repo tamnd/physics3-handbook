@@ -13,13 +13,13 @@ Ana and Ben push on the same door from its two sides, each at right angles to th
 ## Forces at an angle
 
 ::: exercise exr:trq-pedal (A push on a pedal) {level=2 kind=derivation}
-A rider pushes straight down with \qty{300}{N} on the pedal of a bicycle, at the end of a crank \qty{0.17}{m} long. The crank points forward, at an angle $\alpha$ above the level. Look at the crank from the right side of the bicycle, with its front on your right, and take the axis of the crank. (a) Show in two ways that the size of the torque is $rF\cos\alpha$: with the lever arm, and with the part of the force across the crank. (b) Find the torque, with its sign, for $\alpha = \qty{30}{°}$. (c) Find the two positions of the crank, in front of the axis, at which the push gives half the largest torque.
+A rider pushes straight down with \qty{300}{N} on the pedal of a bicycle, at the end of a crank \qty{0.17}{m} long. The crank points forward, at an angle $\alpha$ above the level. Look at the crank from the right side of the bicycle, with its front on your right, and take the axis of the crank. (a) Show in two ways that the size of the torque is $rF\cos\alpha$. Use the lever arm, and then the part of the force across the crank. (b) Find the torque, with its sign, for $\alpha = \qty{30}{°}$. (c) Find the two positions of the crank, in front of the axis, at which the push gives half the largest torque.
 :::
 
 ## Two conditions for balance
 
 ::: exercise exr:trq-metre-stick (Masses on a metre stick) {level=2 kind=data}
-A teacher balances a uniform metre stick of \qty{120}{g} on a knife edge at its \qty{50.0}{cm} mark, @fig:trq-exr-metre-stick. She hangs \qty{200}{g} at the \qty{30.0}{cm} mark and \qty{100}{g} at the \qty{60.0}{cm} mark, on light loops of thread. A pupil slides a second mass of \qty{100}{g} along the right half until the stick balances level. In three tries he reads its loop at 79.6, 80.3 and \qty{80.1}{cm}; the readings are simulated, made by a computer to show what the demonstration gives. The body is the stick, seen from the front. (a) Take the axis at the knife edge. Say why the weight of the stick and the push of the knife edge drop out, and predict the mark where the second \qty{100}{g} balances. (b) Find the mean and the half range of the readings, and compare them with your prediction. (c) Find the push of the knife edge on the stick. (d) Another pupil takes the axis at the \qty{0}{cm} end. Show that the torques about that axis also add to zero.
+A teacher balances a uniform metre stick of \qty{120}{g} on a knife edge at its \qty{50.0}{cm} mark, @fig:trq-exr-metre-stick. She hangs \qty{200}{g} at the \qty{30.0}{cm} mark and \qty{100}{g} at the \qty{60.0}{cm} mark, on light loops of thread. A pupil slides a second mass of \qty{100}{g} along the right half until the stick balances level. In three tries he reads its loop at 79.6, 80.3 and \qty{80.1}{cm}. These readings are simulated: a computer made them to show what the demonstration gives. The body is the stick, seen from the front. (a) Take the axis at the knife edge. Say why the weight of the stick and the push of the knife edge drop out, and predict the mark where the second \qty{100}{g} balances. (b) Find the mean and the half range of the readings, and compare them with your prediction. (c) Find the push of the knife edge on the stick. (d) Another pupil takes the axis at the \qty{0}{cm} end. Show that the torques about that axis also add to zero.
 :::
 
 ::: figure fig:trq-exr-metre-stick {fig=s15-09-exr-metre-stick width=0.8}
@@ -27,7 +27,7 @@ The metre stick of @exr:trq-metre-stick on its knife edge, seen from the front. 
 :::
 
 ::: exercise exr:trq-tools (Three tools and a wheelbarrow) {level=1 kind=context}
-(a) Name the kind of lever in each tool, and say where its pivot, its load and its effort are: a bottle opener that lifts a cap, a claw hammer that pulls out a nail, and a pair of kitchen tongs. (b) A wheelbarrow and its load weigh \qty{700}{N}, and their centre of gravity lies \qty{0.45}{m} behind the axle of the wheel. A gardener lifts the handles straight up, \qty{1.35}{m} behind the axle, until the legs leave the ground. The body is the wheelbarrow, seen from the side with the wheel on your left, and the axis is at the axle. Find the lift of the gardener and the push of the ground on the wheel. (c) Find how far the handles rise when the load rises \qty{1}{cm}.
+(a) Name the kind of lever in a bottle opener that lifts a cap, a claw hammer that pulls out a nail and kitchen tongs. Say where the pivot, the load and the effort of each tool are. (b) A wheelbarrow and its load weigh \qty{700}{N}, and their centre of gravity lies \qty{0.45}{m} behind the axle of the wheel. A gardener lifts the handles straight up, \qty{1.35}{m} behind the axle, until the legs leave the ground. The body is the wheelbarrow, seen from the side with the wheel on your left, and the axis is at the axle. Find the lift of the gardener and the push of the ground on the wheel. (c) Find how far the handles rise when the load rises \qty{1}{cm}.
 :::
 
 ## Beams and arms
@@ -37,7 +37,7 @@ A uniform footbridge \qty{6.0}{m} long, of mass \qty{150}{kg}, rests on supports
 :::
 
 ::: exercise exr:trq-diving-board (A diving board) {level=2 kind=context}
-A uniform diving board \qty{3.0}{m} long, of mass \qty{30}{kg}, is held by a bolt at its back end A and rests on a support B, \qty{1.0}{m} from A, @fig:trq-exr-diving-board. A diver of \qty{60}{kg} stands still at the front end. The body is the board, seen from the side with its front end on the right. (a) Take the axis at A, and find the push of the support B. (b) Find the force of the bolt on the board, with its direction, and explain why it points that way. (c) Check (b) with the axis at B. (d) The diver walks back along the board. Find where she stands when the bolt holds the board with no force at all.
+A uniform diving board \qty{3.0}{m} long, of mass \qty{30}{kg}, is held by a bolt at its back end A, @fig:trq-exr-diving-board. It rests on a support B, \qty{1.0}{m} from A. A diver of \qty{60}{kg} stands still at the front end. The body is the board, seen from the side with its front end on the right. (a) Take the axis at A, and find the push of the support B. (b) Find the force of the bolt on the board, with its direction, and explain why it points that way. (c) Check (b) with the axis at B. (d) The diver walks back along the board. Find where she stands when the bolt holds the board with no force at all.
 :::
 
 ::: figure fig:trq-exr-diving-board {fig=s15-09-exr-diving-board width=0.8}
