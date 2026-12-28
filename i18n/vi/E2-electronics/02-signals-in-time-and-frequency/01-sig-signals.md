@@ -1,7 +1,7 @@
 ---
 title: Tín hiệu và các hàm sin của nó
 source: content/E2-electronics/02-signals-in-time-and-frequency/01-sig-signals.md
-source_hash: "9f9c53c8"
+source_hash: "4de2cdba"
 translator: agent
 reviewed_by: ""
 ---

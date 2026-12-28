@@ -1,7 +1,7 @@
 ---
 title: Đáp ứng ở mỗi tần số
 source: content/E2-electronics/02-signals-in-time-and-frequency/02-sig-frequency-response.md
-source_hash: "ad2452b6"
+source_hash: "f2f7fe4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ f_\mathrm{c} = \frac{1}{2\pi \times \qty{1.0e-4}{s}} = \qty{1.59}{kHz} . $$
 Giản đồ phasor của bộ lọc thông thấp RC tại tần số gãy. Dòng điện $\hat{I}$ được vẽ dọc theo trục thực. Hiệu điện thế của điện trở $\hat{V}_R$ cùng phương với $\hat{I}$, hiệu điện thế của tụ điện $\hat{V}_C$ chậm pha $90^\circ$ so với nó, và hai cái cộng lại thành $\hat{V}_\mathrm{in}$. Tại tần số gãy, $\hat{V}_R$ và $\hat{V}_C$ có cùng độ lớn, bằng $0{,}707$ tín hiệu vào, và tín hiệu ra $\hat{V}_C$ chậm pha $45^\circ$ so với tín hiệu vào.
 :::
 
-Giản đồ phasor cho thấy vì sao tín hiệu ra không đơn giản là tín hiệu vào trừ đi hiệu điện thế trên điện trở. Dòng điện qua hai linh kiện là như nhau. Hiệu điện thế trên điện trở cùng pha với nó, còn hiệu điện thế trên tụ điện chậm hơn nó một phần tư chu kì. Vì vậy hai hiệu điện thế vuông góc với nhau, và chúng cộng lại thành tín hiệu vào như hai cạnh góc vuông của một tam giác vuông (@fig:sig-phasor-divider). Tại tần số gãy, hai cạnh bằng nhau, mỗi cạnh bằng $1/\sqrt{2}$ tín hiệu vào. Một đồng hồ ở thang vôn xoay chiều chỉ $\qty{0.71}{V}$ trên điện trở và $\qty{0.71}{V}$ trên tụ điện khi trên cả hai là $\qty{1.0}{V}$, và các số chỉ không cộng lại thành toàn bộ. Dưới tần số gãy, cạnh của tụ điện là cạnh dài, và tín hiệu ra gần bằng tín hiệu vào; trên tần số gãy, cạnh của điện trở là cạnh dài, và tín hiệu ra nhỏ, chậm pha gần $90^\circ$.
+Giản đồ phasor cho thấy vì sao độ lớn của tín hiệu ra không bằng độ lớn của tín hiệu vào trừ đi độ lớn của hiệu điện thế trên điện trở. Dòng điện qua hai linh kiện là như nhau. Hiệu điện thế trên điện trở cùng pha với nó, còn hiệu điện thế trên tụ điện chậm hơn nó một phần tư chu kì. Vì vậy hai hiệu điện thế vuông góc với nhau, và chúng cộng lại thành tín hiệu vào như hai cạnh góc vuông của một tam giác vuông (@fig:sig-phasor-divider). Tại tần số gãy, hai cạnh bằng nhau, mỗi cạnh bằng $1/\sqrt{2}$ tín hiệu vào. Một đồng hồ ở thang vôn xoay chiều chỉ $\qty{0.71}{V}$ trên điện trở và $\qty{0.71}{V}$ trên tụ điện khi trên cả hai là $\qty{1.0}{V}$, và các số chỉ không cộng lại thành toàn bộ. Dưới tần số gãy, cạnh của tụ điện là cạnh dài, và tín hiệu ra gần bằng tín hiệu vào; trên tần số gãy, cạnh của điện trở là cạnh dài, và tín hiệu ra nhỏ, chậm pha gần $90^\circ$.
 
 Độ lệch pha không phải lúc nào cũng là một độ trễ. Khi $\omega \ll \omega_\mathrm{c}$, độ lệch pha trong @eq:sig-lowpass-gain gần bằng $-\omega/\omega_\mathrm{c} = -\omega RC$, và theo @fig:sig-sine-terms, đó là một độ trễ $RC$ cho mọi hàm sin chậm: một tín hiệu chậm đi ra muộn một hằng số thời gian và giữ nguyên hình dạng. Ở tần số cao, độ lệch pha dừng ở $-90^\circ$ và không tăng theo $\omega$ nữa, nên các hàm sin của một tín hiệu nhanh bị dịch đi những độ trễ khác nhau, và hình dạng của nó thay đổi.
 
