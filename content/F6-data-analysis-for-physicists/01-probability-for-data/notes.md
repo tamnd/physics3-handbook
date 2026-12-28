@@ -16,11 +16,15 @@ Siméon Denis Poisson published the limit of the binomial distribution in 1837, 
 The papers of the discovery in 2012 [@chatrchyan2012; @aad2012] used the tools of this chapter on a larger scale. Each combined several decay channels, as @eq:prb-poisson-sum pools counts. Each modelled its background and quoted the tail probability in Gaussian standard deviations. The field had agreed to call a result a discovery only at five standard deviations, a tail of about $3 \times 10^{-7}$. Both experiments reached it by combining channels, though no single channel did.
 :::
 
+::: note {for=history}
+GW150914 arrived on 14 September 2015 at 09:50:45 UTC [@abbott2016], days before the first observing run of Advanced LIGO was due to begin. It reached Livingston about 7 ms before Hanford. A search for short bursts flagged it within three minutes. The teams then spent five months checking it, and much of that work was the study of the noise and its glitches that @sec:prb-gaussian began.
+:::
+
 ## Where it goes
 
-Chapter 2 replaces the flat background by a shape fitted to the whole spectrum, through the likelihood. Chapter 4 takes the degree of belief seriously and answers the question that the tail probability does not: how probable a signal is, given the data. Chapter 7 makes the tail probability a test with a stated level. Chapter 8 carries the uncertainty of $b$ into the result instead of showing it beside the result, as @fig:prb-tail-vs-b does. Chapter 9 counts the price of looking at many bins and choosing the window afterwards.
+Chapter 2 replaces the flat background by a shape fitted to the whole spectrum, through the likelihood. Chapter 4 takes the degree of belief seriously and answers the question that the tail probability does not: how probable a signal is, given the data. Chapter 7 makes the tail probability a test with a stated level. Chapter 8 carries the uncertainty of $b$ into the result instead of showing it beside the result, as @fig:prb-tail-vs-b does. Chapter 9 counts the price of looking at many bins and choosing the window afterwards. Chapter 11 builds the matched filter that finds GW150914 in the noise of @fig:prb-ligo-noise. Chapter 12 undoes the smearing of a detector resolution, the step from the natural line to the measured one in @fig:prb-z-peak.
 
-The rules of probability, the binomial and Poisson distributions and Bayes' theorem are treated as mathematics in math3:P1. The estimate of a proportion and its intervals are in math3:P2.
+The rules of probability, the binomial and Poisson distributions and Bayes' theorem are treated as mathematics in math3:P1. The estimate of a proportion and its intervals are in math3:P2. The central limit theorem and the density of a function of a variable are in math3:P1.
 
 ## Other books
 

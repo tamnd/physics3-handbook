@@ -1,0 +1,8 @@
+# The labels of figs/Q2/q2-03-clear.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'(a)~two barriers': '(a)~hai rào'
+'(b)~a well': '(b)~một giếng'
+'Two panels with T from 0 to 1. Panel a: T against the energy from 0 to 10 electronvolts. The solid curve is small below 1, 0.23 at 2, and touches 1 at 3.5 and at 8.0 with a shallow dip to 0.94 between them. The dashed curve stays near zero up to 1.6, then rises steeply and touches 1 at 2.4, 3.5, 5.4 and 8.0, with a dip to 0.69 after the first of these. Panel b: T against the energy from 0 to 16 electronvolts. It rises from zero to 1 at 3.5, dips to 0.85 near 7.4 and touches 1 again at 14.1.': 'Hai hình có T từ 0 đến 1. Hình a: T theo năng lượng từ 0 đến 10 electronvôn. Đường liền nét nhỏ ở dưới 1, bằng 0,23 ở 2, và chạm 1 ở 3,5 và 8,0, với một chỗ trũng nông đến 0,94 ở giữa. Đường đứt nét gần bằng không cho đến 1,6, rồi lên nhanh và chạm 1 ở 2,4, ở 3,5, ở 5,4 và ở 8,0, với một chỗ trũng đến 0,69 sau lần chạm đầu tiên. Hình b: T theo năng lượng từ 0 đến 16 electronvôn. Nó đi từ không lên 1 ở 3,5, trũng xuống 0,85 ở gần 7,4 và lại chạm 1 ở 14,1.'

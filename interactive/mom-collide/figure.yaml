@@ -1,0 +1,172 @@
+# S15, chapter 7, fig:mom-collide (03-mom-elastic.md, ex:mom-elastic-carts). Two carts on a level track, cart 1
+# behind cart 2, the positive direction to the right. The reader sets the masses m_1 and m_2 (0.50 kg to 3.0 kg), the
+# velocities v_1 and v_2 (-3.0 m/s to 3.0 m/s, signed, so that the carts can also move toward each other) and the
+# coefficient of restitution e of eq:mom-restitution (0 to 1). The start is the elastic collision of the text and of
+# the still figs/S15/s15-07-collide.py (EL_* of _s15_07b.py): 2.0 kg at 3.0 m/s on 1.0 kg at rest, e = 1, so
+# v_1' = 1.0 m/s, v_2' = 4.0 m/s, p_total = 6.0 kg m/s and K = 9.0 J before and after. With M = m_1 + m_2 and
+# p = m_1 v_1 + m_2 v_2, the velocities after are v_1' = (p - m_2 e (v_1 - v_2)) / M and
+# v_2' = (p + m_1 e (v_1 - v_2)) / M: they keep the total momentum, and v_2' - v_1' = e (v_1 - v_2). For e = 0 both
+# are p / M, eq:mom-sticky; for e = 1 and v_2 = 0 they are eq:mom-elastic-1 and eq:mom-elastic-2. If v_1 is not
+# above v_2, cart 1 never reaches cart 2: there is no collision and no after values.
+inputs:
+  - key: m1
+    label:
+      en: "Mass of cart 1, <var>m</var><sub>1</sub> (kg)"
+      vi: "Khối lượng xe lăn 1, <var>m</var><sub>1</sub> (kg)"
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 2
+  - key: m2
+    label:
+      en: "Mass of cart 2, <var>m</var><sub>2</sub> (kg)"
+      vi: "Khối lượng xe lăn 2, <var>m</var><sub>2</sub> (kg)"
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 1
+  - key: v1
+    label:
+      en: "Velocity of cart 1 before, <var>v</var><sub>1</sub> (m/s)"
+      vi: "Vận tốc xe lăn 1 trước va chạm, <var>v</var><sub>1</sub> (m/s)"
+    min: -3
+    max: 3
+    step: 0.5
+    start: 3
+  - key: v2
+    label:
+      en: "Velocity of cart 2 before, <var>v</var><sub>2</sub> (m/s)"
+      vi: "Vận tốc xe lăn 2 trước va chạm, <var>v</var><sub>2</sub> (m/s)"
+    min: -3
+    max: 3
+    step: 0.5
+    start: 0
+  - key: e
+    label:
+      en: "Coefficient of restitution, <var>e</var>"
+      vi: "Hệ số phục hồi, <var>e</var>"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: app
+    label:
+      en: "Speed of approach, <var>v</var><sub>1</sub> − <var>v</var><sub>2</sub>"
+      vi: "Tốc độ lại gần, <var>v</var><sub>1</sub> − <var>v</var><sub>2</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: u1
+    label:
+      en: "Velocity of cart 1 after, <var>v</var><sub>1</sub>′"
+      vi: "Vận tốc xe lăn 1 sau va chạm, <var>v</var><sub>1</sub>′"
+    unit: "m/s"
+    digits: 2
+  - key: u2
+    label:
+      en: "Velocity of cart 2 after, <var>v</var><sub>2</sub>′"
+      vi: "Vận tốc xe lăn 2 sau va chạm, <var>v</var><sub>2</sub>′"
+    unit: "m/s"
+    digits: 2
+  - key: sep
+    label:
+      en: "Speed of separation, <var>v</var><sub>2</sub>′ − <var>v</var><sub>1</sub>′"
+      vi: "Tốc độ tách ra, <var>v</var><sub>2</sub>′ − <var>v</var><sub>1</sub>′"
+    unit: "m/s"
+    digits: 2
+  - key: P
+    label:
+      en: "Total momentum before, <var>p</var><sub>total</sub>"
+      vi: "Động lượng tổng trước va chạm, <var>p</var><sub>total</sub>"
+    unit: "kg m/s"
+    digits: 2
+  - key: Pp
+    label:
+      en: "Total momentum after, <var>p</var><sub>total</sub>′"
+      vi: "Động lượng tổng sau va chạm, <var>p</var><sub>total</sub>′"
+    unit: "kg m/s"
+    digits: 2
+  - key: K
+    label:
+      en: "Kinetic energy before, <var>K</var>"
+      vi: "Động năng trước va chạm, <var>K</var>"
+    unit: "J"
+    digits: 2
+  - key: Kp
+    label:
+      en: "Kinetic energy after, <var>K</var>′"
+      vi: "Động năng sau va chạm, <var>K</var>′"
+    unit: "J"
+    digits: 2
+  - key: dK
+    label:
+      en: "Change of kinetic energy, Δ<var>K</var> = <var>K</var>′ − <var>K</var>"
+      vi: "Độ biến thiên động năng, Δ<var>K</var> = <var>K</var>′ − <var>K</var>"
+    unit: "J"
+    digits: 2
+# The say tells five cases apart: no collision (v_1 not above v_2), sticky (e = 0), equal masses with e = 1 (the carts
+# swap velocities), e = 1 with unequal masses, and e between 0 and 1. Each case states the rule with its condition:
+# with no net outside force the total momentum stays the same in every collision, and the kinetic energy stays the
+# same only when e = 1. Every number in a say is a readout of the model.
+say:
+  none:
+    en: "The velocity of cart 1 is not above that of cart 2, so cart 1 never reaches cart 2, and the carts do not collide. With no net outside force, each cart keeps its velocity, and the total momentum stays {P} kg m/s."
+    vi: "Vận tốc xe lăn 1 không lớn hơn vận tốc xe lăn 2, nên xe lăn 1 không bao giờ chạm tới xe lăn 2, và hai xe không va chạm. Khi không có ngoại lực tổng hợp, mỗi xe giữ nguyên vận tốc, và động lượng tổng vẫn là {P} kg m/s."
+  sticky:
+    en: "With e = 0 the carts stick and move on together at {u1} m/s. The total momentum stays {P} kg m/s, as in every collision with no net outside force. The kinetic energy falls from {K} J to {Kp} J, the largest loss that this momentum allows."
+    vi: "Với e = 0, hai xe dính vào nhau và cùng chuyển động tiếp với vận tốc {u1} m/s. Động lượng tổng vẫn là {P} kg m/s, như trong mọi va chạm không có ngoại lực tổng hợp. Động năng giảm từ {K} J xuống {Kp} J, mức giảm lớn nhất mà động lượng này cho phép."
+  swap:
+    en: "The masses are equal and e = 1, so the carts swap velocities: cart 1 leaves at {u1} m/s and cart 2 at {u2} m/s. The total momentum stays {P} kg m/s, as in every collision with no net outside force. The kinetic energy also stays {K} J, because e = 1."
+    vi: "Hai khối lượng bằng nhau và e = 1, nên hai xe đổi vận tốc cho nhau. Xe lăn 1 đi với vận tốc {u1} m/s, xe lăn 2 với {u2} m/s. Động lượng tổng vẫn là {P} kg m/s, như trong mọi va chạm không có ngoại lực tổng hợp. Động năng cũng vẫn là {K} J, vì e = 1."
+  elastic:
+    en: "With e = 1 the carts separate at {sep} m/s, as fast as they approached. Cart 1 leaves at {u1} m/s and cart 2 at {u2} m/s. The total momentum stays {P} kg m/s, as in every collision with no net outside force. The kinetic energy also stays {K} J, because e = 1."
+    vi: "Với e = 1, hai xe tách ra với tốc độ {sep} m/s, bằng tốc độ lại gần. Xe lăn 1 đi với vận tốc {u1} m/s, xe lăn 2 với {u2} m/s. Động lượng tổng vẫn là {P} kg m/s, như trong mọi va chạm không có ngoại lực tổng hợp. Động năng cũng vẫn là {K} J, vì e = 1."
+  partial:
+    en: "The carts separate at {sep} m/s, e times the {app} m/s at which they approached. The total momentum stays {P} kg m/s, as in every collision with no net outside force. The kinetic energy falls from {K} J to {Kp} J: it stays the same only when e = 1."
+    vi: "Hai xe tách ra với tốc độ {sep} m/s, bằng e lần tốc độ lại gần {app} m/s. Động lượng tổng vẫn là {P} kg m/s, như trong mọi va chạm không có ngoại lực tổng hợp. Động năng giảm từ {K} J xuống {Kp} J: động năng chỉ giữ nguyên khi e = 1."
+# The values, from python3 with the same steps as the model (mb12 col_vals.py), from the unrounded inputs.
+checks:
+  # the start: ex:mom-elastic-carts, 1.0 and 4.0 m/s, 6.0 kg m/s and 9.0 J before and after
+  - in: {}
+    out: {app: 3.0, u1: 1.0, u2: 4.0, sep: 3.0, P: 6.0, Pp: 6.0, K: 9.0, Kp: 9.0, dK: 0, say: elastic}
+  # e = 0: the sticky carts of ex:mom-sticky, eq:mom-sticky gives 2.0 m/s and K' = 6.0 J
+  - in: {e: 0}
+    out: {app: 3.0, u1: 2.0, u2: 2.0, sep: 0, P: 6.0, Pp: 6.0, K: 9.0, Kp: 6.0, dK: -3.0, say: sticky}
+  # e = 1, v2 = 0: eq:mom-elastic-1 and eq:mom-elastic-2, (1 - 3)/4 x 2 = -1.0 and 2 x 1/4 x 2 = 1.0 m/s
+  - in: {m1: 1, m2: 3, v1: 2}
+    out: {app: 2.0, u1: -1.0, u2: 1.0, sep: 2.0, P: 2.0, Pp: 2.0, K: 2.0, Kp: 2.0, dK: 0, say: elastic}
+  # e = 1, v2 = 0: chk:mom-elastic 2, 3.0 kg at 2.0 m/s on 1.0 kg, 1.0 and 3.0 m/s
+  - in: {m1: 3, m2: 1, v1: 2}
+    out: {app: 2.0, u1: 1.0, u2: 3.0, sep: 2.0, P: 6.0, Pp: 6.0, K: 6.0, Kp: 6.0, dK: 0, say: elastic}
+  # equal masses with e = 1 swap, also when both move
+  - in: {m1: 1, m2: 1, v1: 2, v2: -1}
+    out: {app: 3, u1: -1.0, u2: 2.0, sep: 3.0, P: 1, Pp: 1.0, K: 2.5, Kp: 2.5, dK: 0, say: swap}
+  # chk:mom-sticky 2: equal carts toward each other at 1.0 m/s stick and stop, 1.0 J lost
+  - in: {m1: 1, m2: 1, v1: 1, v2: -1, e: 0}
+    out: {app: 2, u1: 0, u2: 0, sep: 0, P: 0, Pp: 0, K: 1.0, Kp: 0.0, dK: -1.0, say: sticky}
+  # e = 0.5 on the carts of the text: 1.5 and 3.0 m/s
+  - in: {e: 0.5}
+    out: {app: 3.0, u1: 1.5, u2: 3.0, sep: 1.5, P: 6.0, Pp: 6.0, K: 9.0, Kp: 6.75, dK: -2.25, say: partial}
+  # the switches of the says next to e = 0 and e = 1
+  - in: {e: 0.05}
+    out: {app: 3.0, u1: 1.95, u2: 2.1, sep: 0.15000000000000013, P: 6.0, Pp: 6.0, K: 9.0, Kp: 6.0075, dK: -2.9924999999999997, say: partial}
+  - in: {e: 0.95}
+    out: {app: 3.0, u1: 1.05, u2: 3.9, sep: 2.8499999999999996, P: 6.0, Pp: 6.0, K: 9.0, Kp: 8.7075, dK: -0.2925000000000004, say: partial}
+  # no collision: cart 2 moves away faster, and the switch v1 = v2
+  - in: {v1: 1, v2: 2}
+    out: {app: null, u1: null, u2: null, sep: null, P: 4.0, Pp: null, K: 3.0, Kp: null, dK: null, say: none}
+  - in: {v1: 1, v2: 1}
+    out: {app: null, u1: null, u2: null, sep: null, P: 3.0, Pp: null, K: 1.5, Kp: null, dK: null, say: none}
+  - in: {v1: 1.5, v2: 1}
+    out: {app: 0.5, u1: 1.1666666666666667, u2: 1.6666666666666667, sep: 0.5, P: 4.0, Pp: 4.0, K: 2.75, Kp: 2.7500000000000004, dK: 0, say: elastic}
+  # the ends of the sliders: the longest arrows, e = 1
+  - in: {m1: 0.5, m2: 3, v1: 3, v2: -3}
+    out: {app: 6, u1: -7.285714285714286, u2: -1.2857142857142858, sep: 6.0, P: -7.5, Pp: -7.5, K: 15.75, Kp: 15.75, dK: 0, say: elastic}
+  - in: {m1: 3, m2: 0.5, v1: 3, v2: -3}
+    out: {app: 6, u1: 1.2857142857142858, u2: 7.285714285714286, sep: 6.0, P: 7.5, Pp: 7.5, K: 15.75, Kp: 15.75, dK: 0, say: elastic}
+  - in: {m1: 3, m2: 3, v1: 3, v2: -3}
+    out: {app: 6, u1: -3.0, u2: 3.0, sep: 6.0, P: 0, Pp: 0, K: 27.0, Kp: 27.0, dK: 0, say: swap}
+  - in: {m1: 3, m2: 3, v1: -2.5, v2: -3, e: 0}
+    out: {app: 0.5, u1: -2.75, u2: -2.75, sep: 0, P: -16.5, Pp: -16.5, K: 22.875, Kp: 22.6875, dK: -0.1875, say: sticky}
+  - in: {v1: -3, v2: -3}
+    out: {app: null, u1: null, u2: null, sep: null, P: -9.0, Pp: null, K: 13.5, Kp: null, dK: null, say: none}

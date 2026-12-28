@@ -1,0 +1,10 @@
+key: schoenberg1946
+type: article
+authors: [Isaac J. Schoenberg]
+title: Contributions to the Problem of Approximation of Equidistant Data by Analytic Functions
+journal: Quarterly of Applied Mathematics
+volume: 4
+year: 1946
+pages: "45-99, 112-141"
+open: false
+note: The two-part paper that named and studied splines, piecewise polynomials joined with continuous derivatives, for smoothing and interpolating tables. F5 Chapter 4 cites it for the history of cubic splines.

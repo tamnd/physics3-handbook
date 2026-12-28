@@ -1,12 +1,12 @@
 ---
 title: Dựng một hàm Green
 source: content/F4-mathematical-methods-for-physics-ii/11-green/02-grn-construction.md
-source_hash: "2a96195d"
+source_hash: "cd89da77"
 translator: agent
 reviewed_by: ""
 ---
 
-Hình lều được ghép từ hai đường thẳng, mỗi đường bằng không ở một đinh, nối với nhau dưới túi bằng một góc gãy. Trong lập luận ấy không chỗ nào cần các đường phải thẳng. Mọi phương trình tuyến tính cấp hai có một điều kiện ở mỗi đầu đều có hai nghiệm khi không có tải: một nghiệm thỏa điều kiện bên trái và một nghiệm thỏa điều kiện bên phải. Nối chúng tại chỗ đặt tải với góc gãy đúng mức, ta được hàm Green của phương trình. Mục này biến điều đó thành một công thức, dùng nó cho một sợi dây kim loại được nung nóng và mất nhiệt ra không khí, và thấy rằng đáp ứng không đổi khi đổi chỗ tải với chỗ ta nhìn.
+Hình lều được ghép từ hai đường thẳng, mỗi đường bằng không ở một cột, nối với nhau dưới túi bằng một góc gãy. Trong lập luận ấy không chỗ nào cần các đường phải thẳng. Mọi phương trình tuyến tính cấp hai có một điều kiện ở mỗi đầu đều có hai nghiệm khi không có tải: một nghiệm thỏa điều kiện bên trái và một nghiệm thỏa điều kiện bên phải. Nối chúng tại chỗ đặt tải với góc gãy đúng mức, ta được hàm Green của phương trình. Mục này biến điều đó thành một công thức, dùng nó cho một sợi dây kim loại được nung nóng và mất nhiệt ra không khí, và thấy rằng đáp ứng không đổi khi đổi chỗ tải với chỗ ta nhìn.
 
 ## Công thức
 

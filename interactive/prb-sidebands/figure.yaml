@@ -1,0 +1,112 @@
+# Chapter 1, fig:prb-lab-spectrum. A window and two sidebands on the spectrum of four leptons (sec:prb-cms-lab). The
+# sliders set the centre c and the width w of the window, the gap g between the window and each sideband, and the
+# width s of each sideband. At the start the window runs from 121 to 130 GeV and the sidebands from 103 to 118 and
+# from 133 to 148 GeV, as in the still picture: N = 12, n_sb = 14, b = 4.2 and P(12 or more | 4.2) = 0.00137. The
+# counts agree with Count of examples/F6/fourlep on the masses rebuilt to full precision, and the tail with Tail of
+# examples/F6/counts.
+inputs:
+  - key: c
+    label:
+      en: "Centre of the window, <var>c</var> (GeV)"
+      vi: "Tâm của cửa sổ, <var>c</var> (GeV)"
+    min: 110
+    max: 140
+    step: 0.5
+    start: 125.5
+  - key: w
+    label:
+      en: "Width of the window, <var>w</var> (GeV)"
+      vi: "Bề rộng của cửa sổ, <var>w</var> (GeV)"
+    min: 3
+    max: 15
+    step: 1
+    start: 9
+  - key: g
+    label:
+      en: "Gap between window and sideband, <var>g</var> (GeV)"
+      vi: "Khoảng hở giữa cửa sổ và dải biên, <var>g</var> (GeV)"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 3
+  - key: s
+    label:
+      en: "Width of each sideband, <var>s</var> (GeV)"
+      vi: "Bề rộng của mỗi dải biên, <var>s</var> (GeV)"
+    min: 3
+    max: 25
+    step: 1
+    start: 15
+readout:
+  - key: n
+    label:
+      en: "events in the window, <var>N</var>"
+      vi: "số sự kiện trong cửa sổ, <var>N</var>"
+    digits: 0
+  - key: nsb
+    label:
+      en: "events in the sidebands"
+      vi: "số sự kiện trong hai dải biên"
+    digits: 0
+  - key: b
+    label:
+      en: "background in the window, <var>b</var>"
+      vi: "phông trong cửa sổ, <var>b</var>"
+    digits: 2
+  - key: ub
+    label:
+      en: "its standard uncertainty"
+      vi: "độ bất định chuẩn của nó"
+    digits: 2
+  - key: p
+    label:
+      en: "probability of <var>N</var> or more events from background"
+      vi: "xác suất để phông cho từ <var>N</var> sự kiện trở lên"
+    digits: 6
+say:
+  peak:
+    en: "The left sideband reaches below 100 GeV, into the Z peak: it no longer measures a flat background."
+    vi: "Dải biên trái xuống dưới 100 GeV, chạm vào đỉnh Z: nó không còn đo một phông phẳng nữa."
+  thin:
+    en: "Fewer than 5 events in the sidebands: the estimate b is poorly known."
+    vi: "Hai dải biên có ít hơn 5 sự kiện: ước lượng b rất kém chắc chắn."
+  common:
+    en: "More than one time in 20: background by itself does this often."
+    vi: "Hơn một lần trong 20: riêng phông cũng thường cho kết quả này."
+  rare:
+    en: "Between one in 20 and one in 1000: rare, but a search that looks in many places will meet it."
+    vi: "Từ một lần trong 20 đến một lần trong 1000: hiếm, nhưng tìm ở nhiều chỗ thì sẽ gặp."
+  very:
+    en: "Less than one time in 1000: background by itself seldom does this."
+    vi: "Ít hơn một lần trong 1000: riêng phông hiếm khi cho kết quả này."
+checks:
+  # the start: the still picture, the window and the sidebands of the text
+  - in: {}
+    out: {n: 12, nsb: 14, b: 4.2, ub: 1.1224972160321824, p: 0.001373859615900866, say: rare}
+  # no gap: the same 14 events in the sidebands from 106 to 121 and from 130 to 145 GeV
+  - in: {g: 0}
+    out: {n: 12, nsb: 14, b: 4.2, p: 0.001373859615900866, say: rare}
+  # the single bin of 3 GeV with 7 events, as in sec:prb-poisson
+  - in: {w: 3}
+    out: {n: 7, nsb: 14, b: 1.4, ub: 0.37416573867739417, p: 0.0006223148820655159, say: very}
+  # a wide window
+  - in: {w: 15}
+    out: {n: 15, nsb: 18, b: 9, p: 0.04146632547290363, say: rare}
+  # narrow sidebands hold few events, and the tail looks far smaller
+  - in: {s: 5}
+    out: {n: 12, nsb: 2, b: 1.8, p: 4.625538095582582e-7, say: thin}
+  - in: {s: 7}
+    out: {n: 12, nsb: 3, b: 1.9285714285714286, p: 9.413845504481526e-7, say: thin}
+  # wide sidebands reach the Z peak
+  - in: {s: 25}
+    out: {n: 12, nsb: 33, b: 5.94, p: 0.01877370299014642, say: peak}
+  # the window away from the Higgs peak
+  - in: {c: 140}
+    out: {n: 7, nsb: 25, b: 7.5, ub: 1.5, p: 0.6218453056765301, say: common}
+  # the ends of the sliders
+  - in: {c: 110, w: 15, g: 0, s: 25}
+    out: {n: 3, nsb: 70, b: 21, p: 0.9999998161229102, say: peak}
+  - in: {c: 140, w: 15, g: 10, s: 25}
+    out: {n: 10, nsb: 32, b: 9.6, p: 0.49113793985364124, say: peak}
+  - in: {c: 110, w: 3, g: 0, s: 3}
+    out: {n: 2, nsb: 1, b: 0.5, ub: 0.5, p: 0.09020401043104992, say: thin}

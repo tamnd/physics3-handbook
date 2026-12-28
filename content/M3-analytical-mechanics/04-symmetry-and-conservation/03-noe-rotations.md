@@ -56,7 +56,7 @@ There the bead goes round at $v_0 z_0/z_\mathrm{low} = \qty{1.06}{m/s}$.
 The bead of @ex:noe-cone, computed. (a) The cone seen from the side, with the band between \qty{0.076}{m} and \qty{0.10}{m} in which the bead moves. (b) Its path seen from above for \qty{1.2}{s}. Each swing down and up carries it about $415^\circ$ round the axis.
 :::
 
-So a cone and a bowl keep the same quantity, for the same reason, and the predict of @fig:noe-predict has the same answer for both. The shapes differ only in $U_\mathrm{eff}$, which sets where the bead turns back.
+So a cone and a bowl keep the same quantity, for the same reason, and the question of @fig:noe-predict has the same answer for both. The shapes differ only in $U_\mathrm{eff}$, which sets where the bead turns back.
 
 ## The pucks on the slope
 

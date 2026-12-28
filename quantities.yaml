@@ -6268,6 +6268,71 @@
   dim: 1
   unit: 1
   home: Q1/11-matter-waves
+- symbol: T
+  name: temperature of a gas
+  dim: Θ
+  unit: K
+  home: Q1/11-matter-waves
+- symbol: M
+  name: mass of an atom or a molecule
+  dim: M
+  unit: kg
+  home: Q1/11-matter-waves
+- symbol: x
+  name: position of a detector across a beam
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: r
+  name: radius of an orbit
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: N
+  name: number of wavelengths on a circle
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: 'd_\mathrm{min}'
+  name: smallest distance that a microscope resolves
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: '\mathrm{NA}'
+  name: numerical aperture of an objective
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: '\alpha'
+  name: half-angle of the cone of light that an objective accepts
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: w
+  name: width of a hair or a slit
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: 'y_n'
+  name: distance of a dark place from the middle of a pattern
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: S
+  name: slope of the distance between dark places against their order
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: g
+  name: pitch of a mesh
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: b
+  name: spacing of the spots of a mesh
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
 
 # T1 Thermal Physics
 - symbol: T
@@ -8050,3 +8115,83 @@
   dim: T
   unit: s
   home: Q2/02-stationary-states
+- symbol: 'E'
+  name: energy of the particles of a beam
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'U_0'
+  name: height of a step or a barrier
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'k_1'
+  name: wave number in front of an edge
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'k_2'
+  name: wave number behind an edge
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'R'
+  name: reflection probability of a step or a barrier
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'T'
+  name: transmission probability of a step or a barrier
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'w'
+  name: width of a smooth step from 10 % to 90 %
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\kappa'
+  name: constant of the tail in a barrier
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\delta'
+  name: depth of the tail under a step
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\theta'
+  name: angle with the tangent kappa over k_1
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_0'
+  name: place of the hard wall that reflects like a step
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\tau'
+  name: delay of a packet reflected by a step
+  dim: T
+  unit: s
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'a'
+  name: width of a barrier or a well
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'E_n'
+  name: clear energies of a barrier
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'T_1'
+  name: transmission probability of one of two equal barriers
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'S'
+  name: height of a thin barrier times its width
+  dim: L^3 M T^-2
+  unit: J m
+  home: Q2/03-scattering-and-tunnelling

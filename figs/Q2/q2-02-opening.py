@@ -3,11 +3,13 @@ from data/Q2/dingle1974/extract/peaks.csv (read from a redrawn copy of the curve
 """
 
 import csv
+import os
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-with open("data/Q2/dingle1974/extract/peaks.csv") as fh:
+HERE = os.path.dirname(os.path.abspath(__file__))
+with open(os.path.join(HERE, "../../data/Q2/dingle1974/extract/peaks.csv")) as fh:
     ROWS = list(csv.DictReader(line for line in fh if not line.startswith("#")))
 PEAKS = {t: [float(r["energy_eV"]) for r in ROWS if r["thickness_nm"] == t] for t in ("400", "21", "14")}
 assert [len(v) for v in PEAKS.values()] == [1, 4, 3]

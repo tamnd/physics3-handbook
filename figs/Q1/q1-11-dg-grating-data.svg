@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.41pt" height="170.63pt" viewBox="0 0 364.41 170.63">
 <!-- figure q1-11-dg-grating-data from figs/Q1/q1-11-dg-grating-data.py, function dg_grating_data; fig:dbw-dg-grating-data -->
-<metadata id="m3-figure">{"name": "q1-11-dg-grating-data", "source": "figs/Q1/q1-11-dg-grating-data.py", "function": "dg_grating_data", "labels": ["fig:dbw-dg-grating-data"], "sha256": "67400692723f92a637102fade6b725e52690770739a8c1cf7206dc2598f2b4c3", "alt": "A graph of sine theta, from 0.80 to 1.05, against 1 over the square root of V, from 0.09 to 0.19. Two groups of points: eleven near 1 over root V of 0.15 to 0.18, from the azimuths 100 and 111, and five near 0.094 to 0.101, from the azimuth 110. Each group has a straight line through the origin, labelled d equals 0.215 nm and d equals 0.124 nm, with slopes 5.70 and 9.89. Most points lie a little below their line; one open circle at 0.169 lies further below."}</metadata>
+<metadata id="m3-figure">{"name": "q1-11-dg-grating-data", "source": "figs/Q1/q1-11-dg-grating-data.py", "function": "dg_grating_data", "labels": ["fig:dbw-dg-grating-data"], "sha256": "d1b997e20007af85e1182fd467786fa6a79fb710343af05a9e74cd1a47c0e036", "alt": "A graph of sine theta, from 0.80 to 1.05, against 1 over the square root of V, from 0.09 to 0.19. Two groups of points: eleven near 1 over root V of 0.15 to 0.18, from the azimuths 100 and 111, and five near 0.094 to 0.101, from the azimuth 110. Each group has a straight line through the origin, labelled d equals 0.215 nm and d equals 0.124 nm, with slopes 5.70 and 9.89. Most points lie a little below their line; one open circle at 0.169 lies further below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -293,23 +293,23 @@
 <use xlink:href="#glyph-2-4" x="110.917" y="25.378"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="206.619" y="43.794"/>
-<use xlink:href="#glyph-2-6" x="209.097" y="43.794"/>
-<use xlink:href="#glyph-2-7" x="213.258" y="43.794"/>
-<use xlink:href="#glyph-2-7" x="217.418" y="43.794"/>
-<use xlink:href="#glyph-2-8" x="221.578" y="43.794"/>
+<use xlink:href="#glyph-2-5" x="171.234" y="43.794"/>
+<use xlink:href="#glyph-2-6" x="173.712" y="43.794"/>
+<use xlink:href="#glyph-2-7" x="177.873" y="43.794"/>
+<use xlink:href="#glyph-2-7" x="182.033" y="43.794"/>
+<use xlink:href="#glyph-2-8" x="186.193" y="43.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="226.293" y="43.794"/>
-<use xlink:href="#glyph-2-3" x="230.382" y="43.794"/>
-<use xlink:href="#glyph-2-10" x="235.231" y="43.794"/>
+<use xlink:href="#glyph-2-9" x="190.908" y="43.794"/>
+<use xlink:href="#glyph-2-3" x="194.997" y="43.794"/>
+<use xlink:href="#glyph-2-10" x="199.846" y="43.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="241.995" y="43.794"/>
-<use xlink:href="#glyph-2-6" x="244.474" y="43.794"/>
-<use xlink:href="#glyph-2-6" x="248.634" y="43.794"/>
-<use xlink:href="#glyph-2-6" x="252.794" y="43.794"/>
-<use xlink:href="#glyph-2-8" x="256.955" y="43.794"/>
+<use xlink:href="#glyph-2-5" x="206.61" y="43.794"/>
+<use xlink:href="#glyph-2-6" x="209.089" y="43.794"/>
+<use xlink:href="#glyph-2-6" x="213.249" y="43.794"/>
+<use xlink:href="#glyph-2-6" x="217.409" y="43.794"/>
+<use xlink:href="#glyph-2-8" x="221.57" y="43.794"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="56.32" y="105.293"/>

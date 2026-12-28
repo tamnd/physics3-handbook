@@ -62,7 +62,7 @@ The rule of @sec:noe-cyclic and this rule look different, but they share a form.
 
 Whether $t$ appears in $\mathcal{L}$ depends on the coordinates, as cyclic coordinates did. A free particle seen from a frame that moves at the steady velocity $\mathbf{u}$ has $\mathbf{r} = \mathbf{r}' + \mathbf{u}t$. In the moving coordinates, $\mathcal{L} = \tfrac12 m(\dot{\mathbf{r}}' + \mathbf{u})^2$, which has no $t$, so $h' = \tfrac12 m\dot{\mathbf{r}}'^2 - \tfrac12 mu^2$ is kept. The energy in the ground frame, $\tfrac12 m\dot{\mathbf{r}}^2$, is kept too. The two constants differ, and neither is wrong: each is the energy function of its own coordinates.
 
-When $t$ does appear, $h$ changes at the rate @eq:noe-energy-rate. A pendulum whose support a motor moves up and down has a $t$ in its Lagrangian. Its swings can grow, as a child pumps a swing. The motor's work then has no constant to hide in.
+When $t$ does appear, $h$ changes at the rate @eq:noe-energy-rate. A pendulum whose support a motor moves up and down has a $t$ in its Lagrangian. Its swings can grow, as when a child pumps a swing. Then neither $h$ nor the energy is kept.
 
 ::: check chk:noe-energy
 1. Find $h$ for $\mathcal{L} = \tfrac12 ml^2\dot\theta^2 + mgl\cos\theta$. Is it the energy?

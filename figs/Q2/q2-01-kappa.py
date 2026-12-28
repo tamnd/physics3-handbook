@@ -3,11 +3,13 @@ from data/Q2/sinha2010/extract/kappa.csv, and the bound 0.01 that the authors gi
 """
 
 import csv
+import os
 
 from phb.figlib import WIDE, figure, style
 from phb.figlib import physics as ph
 
-with open("data/Q2/sinha2010/extract/kappa.csv") as fh:
+HERE = os.path.dirname(os.path.abspath(__file__))
+with open(os.path.join(HERE, "../../data/Q2/sinha2010/extract/kappa.csv")) as fh:
     ROWS = list(csv.DictReader(line for line in fh if not line.startswith("#")))
 K = [(float(r["kappa"]), float(r["standard_deviation"])) for r in ROWS]
 assert K == [(0.0073, 0.0018), (0.0034, 0.0038), (0.0064, 0.0119)]

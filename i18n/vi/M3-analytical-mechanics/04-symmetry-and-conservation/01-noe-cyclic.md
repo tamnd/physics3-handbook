@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cyclic
 source: content/M3-analytical-mechanics/04-symmetry-and-conservation/01-noe-cyclic.md
-source_hash: "db453bc9"
+source_hash: "c4ef0868"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Khi đã biết $p_\phi$, có thể tìm riêng chuyển động theo $\theta$. 
 
 $$ U_\mathrm{eff}(\theta) = \frac{p_\phi^2}{2mR^2\sin^2\theta} - mgR\cos\theta . $$ {#eq:noe-bowl-ueff}
 
-Số hạng đầu là động năng của chuyển động chạy vòng quanh bát, viết theo hằng số $p_\phi$. Nó tăng không giới hạn khi tới gần trục, nên viên bi có $p_\phi$ bất kì khác không không bao giờ tới đáy. Hãy thay $\dot\phi$ vào phương trình, không thay vào $\mathcal{L}$. Nếu thay vào $\mathcal{L}$, số hạng đầu sẽ mang dấu sai, như @exr:noe-wrong-sign cho thấy.
+Số hạng đầu là động năng của chuyển động chạy vòng quanh bát, viết theo hằng số $p_\phi$. Nó tăng không giới hạn khi tới gần trục, nên viên bi không bao giờ tới đáy, với mọi $p_\phi$ khác không. Hãy thay $\dot\phi$ vào phương trình, không thay vào $\mathcal{L}$. Nếu thay vào $\mathcal{L}$, số hạng đầu sẽ mang dấu sai, như @exr:noe-wrong-sign cho thấy.
 
 Bát không sinh công, nên $\tfrac12 mR^2\dot\theta^2 + U_\mathrm{eff}(\theta)$ là năng lượng, và nó giữ cố định. Viên bi chuyển động giữa hai góc mà ở đó $U_\mathrm{eff}$ bằng năng lượng, như trong các giản đồ năng lượng của M1 (@fig:noe-bowl-ueff). Với viên bi của @ex:noe-bowl hai góc đó là $60^\circ$, nơi nó xuất phát, và $24{,}5^\circ$, cách đáy \qty{0.0135}{m}. Ở đó nó chạy vòng theo phương ngang với tốc độ \qty{1.25}{m/s}. Nó đung đưa từ trên xuống đáy rồi trở lại trong \qty{0.42}{s}, trong khi đi được $215^\circ$ quanh trục, nên đường đi của nó không khép kín.
 

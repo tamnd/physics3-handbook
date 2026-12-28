@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/04-the-lorentz-transformation/summary.md
-source_hash: "311e62b8"
+source_hash: "e1d40856"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,13 @@ reviewed_by: ""
 - Khi thời gian tính bằng mét, một phép chuyển hệ là ma trận $\Lambda(\beta)$, với $\gamma$ trên đường chéo và $-\beta\gamma$ ở hai vị trí còn lại. Định thức của nó bằng 1, và ma trận nghịch đảo của nó là $\Lambda(-\beta)$.
 - Một phép chuyển hệ giữ nguyên từng tia sáng. Nó làm tia đi tới co lại theo hệ số $\gamma(1 - \beta)$ và làm tia đi lùi giãn ra theo hệ số $\gamma(1 + \beta)$, tức 0,5 và 2 ở tốc độ $0{,}6c$.
 - Hai phép chuyển hệ dọc theo một đường thẳng cho một phép chuyển hệ, với $\beta = (\beta_1 + \beta_2)/(1 + \beta_1\beta_2)$. Hai phép chuyển hệ $0{,}5c$ cho $0{,}8c$, và tàu thăm dò chuyển động với tốc độ $0{,}88c$ đối với Trái Đất.
+- Một vật chuyển động với vận tốc $u'$ trong $S'$ thì chuyển động với vận tốc $u = (u' + v)/(1 + u'v/c^2)$ trong $S$. Các hệ số $\gamma$ triệt tiêu, còn mẫu số đến từ độ trễ. Tàu thăm dò chuyển động với tốc độ $0{,}882c$ đối với Trái Đất, và một tàu thăm dò thứ hai phóng từ nó với tốc độ $0{,}6c$ chuyển động với tốc độ $0{,}969c$.
+- Ánh sáng có tốc độ $c$ trong một hệ quy chiếu thì cũng có tốc độ $c$ trong hệ kia. Hai tốc độ nhỏ hơn $c$ cộng lại cho một tốc độ nhỏ hơn $c$, vì $1 - \beta_u = (1 - \beta_1)(1 - \beta_2)/(1 + \beta_1\beta_2)$.
+- Theo phương ngang với chuyển động, vận tốc giảm đi $\gamma(1 + u'_x v/c^2)$ lần, vì khoảng thời gian giữa hai sự kiện trong $S$ dài hơn. Một tàu thăm dò phóng sang ngang với tốc độ $0{,}6c$ từ một tên lửa chạy $0{,}6c$ chuyển động với tốc độ $0{,}768c$ ở góc $38{,}7^\circ$.
+- Độ nhanh $\phi = \operatorname{artanh}\beta$ cộng được khi các phép chuyển hệ nối tiếp nhau dọc theo một đường thẳng. Khi đó $\gamma = \cosh\phi$ và $\beta\gamma = \sinh\phi$. Ba phép chuyển hệ $0{,}5c$ cho $0{,}929c$, và không số phép chuyển hệ nào đạt tới $c$.
+- Một tên lửa có gia tốc riêng không đổi $g$ có độ nhanh $g\tau/c$ sau thời gian $\tau$ trên đồng hồ của chính nó. Sau một năm với gia tốc \qty{9.81}{m/s^2}, nó chuyển động với tốc độ $0{,}775c$, cách Trái Đất 0,564 năm ánh sáng, và trên Trái Đất đã trôi qua 1,19 năm.
+- Theo phép cộng vận tốc, ánh sáng trong nước chảy với tốc độ $w$ đi với tốc độ $c/n + (1 - 1/n^2)w$. Với nước, hệ số kéo theo Fresnel bằng 0,437.
+- Trong các ống dài \qty{1.487}{m} của Fizeau, nước chảy \qty{7.059}{m/s} cho độ dịch kép 0,46 vân. Sự kéo theo hoàn toàn dự đoán 0,92, còn sự kéo theo của Fresnel dự đoán 0,40. Hệ số đo được, 0,46/0,92 = 0,50, giảm còn 0,43 nếu ánh sáng gặp dòng nước nhanh hơn trên trục ống. Năm 1886, Michelson và Morley tìm được 0,434.
 
 ## Kí hiệu
 
@@ -25,3 +32,14 @@ reviewed_by: ""
 | $\Lambda(\beta)$ | ma trận của phép chuyển hệ với tốc độ $\beta c$, tác dụng lên cột $(ct, x)$ | @sec:lrt-matrix |
 | $\beta_1$, $\beta_2$ | tốc độ của hai phép chuyển hệ nối tiếp, tính theo đơn vị $c$ | @sec:lrt-matrix |
 | $\gamma_1$, $\gamma_2$ | hệ số Lorentz của hai phép chuyển hệ ấy | @sec:lrt-matrix |
+| $u$ | vận tốc của một vật | @sec:lrt-velocities |
+| $u'$ | vận tốc của một vật trong hệ quy chiếu $S'$ | @sec:lrt-velocities |
+| $u_x$, $u_y$ | các thành phần vận tốc của một vật trong $S$ | @sec:lrt-velocities |
+| $u'_x$, $u'_y$ | các thành phần vận tốc của một vật trong $S'$ | @sec:lrt-velocities |
+| $\phi$ | độ nhanh của một phép chuyển hệ, $\tanh\phi = \beta$ | @sec:lrt-rapidity |
+| $g$ | độ lớn của một gia tốc riêng không đổi | @sec:lrt-rapidity |
+| $\tau$ | thời gian trên đồng hồ của một tên lửa có gia tốc | @sec:lrt-rapidity |
+| $n$ | chiết suất của nước | @sec:lrt-fizeau-lab |
+| $w$ | tốc độ của nước trong phòng thí nghiệm | @sec:lrt-fizeau-lab |
+| $f$ | hệ số kéo theo Fresnel, $1 - 1/n^2$ | @sec:lrt-fizeau-lab |
+| $\Delta N$ | độ dịch kép của các vân trong dụng cụ của Fizeau | @sec:lrt-fizeau-lab |

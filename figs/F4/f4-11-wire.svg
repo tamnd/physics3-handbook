@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.94pt" height="132.37pt" viewBox="0 0 375.94 132.37">
 <!-- figure f4-11-wire from figs/F4/f4-11-wire.py, function wire; fig:grn-wire -->
-<metadata id="m3-figure">{"name": "f4-11-wire", "source": "figs/F4/f4-11-wire.py", "function": "wire", "labels": ["fig:grn-wire"], "sha256": "f394c2d25d6ebb0ef50f71394b3adb068ddf917626b1f30abe3ec943897cb679", "alt": "(a) The rise of temperature along the wire, from zero at the block on the left to zero at the block on the right, with the heater at the middle: a highlighted peak of 21.9 kelvin with curved sides, under a dashed tent of two straight lines that peaks at 47.7 kelvin, the wire with no air. (b) The heater at 5 centimetres, highlighted, peaking at 17 kelvin, and at 15 centimetres, dashed. A dot on each curve marks 4.08 kelvin: the first at 15 centimetres, the second at 5 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-wire", "source": "figs/F4/f4-11-wire.py", "function": "wire", "labels": ["fig:grn-wire"], "sha256": "0f23d95b7c56cad00e3d3ee5c63f789ad27594bc86b35d8c1799a34a8abf4845", "alt": "(a) The rise of temperature along the wire, from zero at the block on the left to zero at the block on the right, with the heater at the middle: a highlighted peak of 21.9 kelvin with curved sides, under a dashed tent of two straight lines that peaks at 47.7 kelvin, the wire with no air. (b) The heater at 5 centimetres, highlighted, peaking at 17 kelvin, and at 15 centimetres, dashed. A dot on each curve marks 4.08 kelvin: the first at 15 centimetres, the second at 5 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
