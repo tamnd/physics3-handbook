@@ -152,6 +152,9 @@ type Result struct {
 }
 
 // small reports whether no parameter moved by more than tol times its size.
+// The fits use tol = 1e-8, the square root of the rounding error of a
+// float64: near a minimum the chi-square changes with the square of a
+// step, so it cannot tell apart two points closer than that.
 func small(delta, p []float64, tol float64) bool {
 	for j := range p {
 		if math.Abs(delta[j]) > tol*(math.Abs(p[j])+tol) {
@@ -164,7 +167,7 @@ func small(delta, p []float64, tol float64) bool {
 // region gn
 // GaussNewton takes up to max steps of Gauss-Newton from p0. Each step is
 // taken whatever it does to the chi-square. The fit has converged when a
-// step moves no parameter by more than 1e-10 of its size.
+// step moves no parameter by more than 1e-8 of its size.
 func GaussNewton(f Model, d Data, p0 []float64, max int) Result {
 	p := append([]float64(nil), p0...)
 	res := Result{Path: [][]float64{append([]float64(nil), p...)}}
@@ -178,7 +181,7 @@ func GaussNewton(f Model, d Data, p0 []float64, max int) Result {
 			p[j] += delta[j]
 		}
 		res.Path = append(res.Path, append([]float64(nil), p...))
-		if small(delta, p, 1e-10) {
+		if small(delta, p, 1e-8) {
 			res.Converged = true
 			break
 		}
@@ -193,7 +196,7 @@ func GaussNewton(f Model, d Data, p0 []float64, max int) Result {
 // LM fits by the Levenberg-Marquardt method from p0. A step that lowers
 // the chi-square is taken, and lambda falls tenfold; a step that raises
 // it is refused, and lambda grows tenfold. The fit has converged when a
-// step, taken or refused, would move no parameter by more than 1e-10 of
+// step, taken or refused, would move no parameter by more than 1e-8 of
 // its size. It gives up after 1000 steps taken, or when lambda passes
 // 1e20 without a step that lowers the chi-square.
 func LM(f Model, d Data, p0 []float64) Result {
@@ -208,7 +211,7 @@ func LM(f Model, d Data, p0 []float64) Result {
 				lambda *= 10
 				continue
 			}
-			if small(delta, p, 1e-10) {
+			if small(delta, p, 1e-8) {
 				res.Converged = true
 				break
 			}
