@@ -184,7 +184,7 @@
     en: four-momentum
   forms:
     en: [four-momenta]
-  home: R1/07-four-vectors
+  home: R1/07-four-vectors/04-fvc-four-momentum
   prerequisites: [lorentz-transformation, momentum, energy]
 - id: lorentz-factor
   term:
