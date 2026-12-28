@@ -1,0 +1,12 @@
+key: powell1966
+type: report
+authors: [R. W. Powell, C. Y. Ho, P. E. Liley]
+title: Thermal Conductivity of Selected Materials
+publisher: National Bureau of Standards
+address: Washington
+year: 1966
+number: NSRDS-NBS 8
+url: https://nvlpubs.nist.gov/nistpubs/legacy/nsrds/nbsnsrds8.pdf
+accessed: 2026-12-28
+open: true
+note: The recommended values of the thermal conductivity of selected materials, from the Thermophysical Properties Research Center, with the measurements they rest on. For a single crystal of quartz at 300 K it recommends 0.104 W/(cm K) along the axis of the crystal and 0.0621 W/(cm K) across it; other measurements lie within about ten per cent of these. F4 Chapter 12 takes 10.4 and 6.21 W/(m K) from it for the melted wax of Sénarmont and the heat in a quartz plate.

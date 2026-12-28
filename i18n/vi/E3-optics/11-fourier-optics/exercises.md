@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/11-fourier-optics/exercises.md
-source_hash: "0236abdf"
+source_hash: "6de5dfea"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,10 @@ Một cách tử có hệ số truyền qua $t = \frac{1}{2}[1 + \mu\cos(2\pi x'
 :::
 
 ::: exercise exr:fop-phase-grating {level=2 kind=derivation}
-Một tấm nhựa trong có các gờ mảnh. Tấm nhựa không hấp thụ ánh sáng. Nó làm trễ ánh sáng một pha thay đổi theo hàm cosin ngang qua tấm, sao cho $t = e^{i\phi_0\cos(2\pi x'/d)}$ với $\phi_0 = 0{,}20$ rad (@fig:fop-exr-phase-grating). (a) Với $\phi_0$ nhỏ, dùng $e^{iu} \approx 1 + iu$ để viết $t$ thành tổng của ba hàm mũ. (b) Tìm độ rọi năng lượng của mỗi chấm bên theo tỉ lệ so với chấm giữa. (c) Giải thích vì sao tấm nhựa tạo ra các chấm dù không hấp thụ gì. Giải thích thêm vì sao bạn không thấy các gờ của tấm trong một chùm tia rộng và đều.
+Một tấm nhựa trong có các gờ mảnh. Tấm nhựa không hấp thụ ánh sáng. Nó làm pha của ánh sáng dịch đi một lượng thay đổi theo hàm cosin ngang qua tấm, sao cho $t = e^{i\phi_0\cos(2\pi x'/d)}$ với $\phi_0 = 0{,}20$ rad (@fig:fop-exr-phase-grating). (a) Với $\phi_0$ nhỏ, dùng $e^{iu} \approx 1 + iu$ để viết $t$ thành tổng của ba hàm mũ. (b) Tìm độ rọi năng lượng của mỗi chấm bên theo tỉ lệ so với chấm giữa. (c) Giải thích vì sao tấm nhựa tạo ra các chấm dù không hấp thụ gì. Giải thích thêm vì sao bạn không thấy các gờ của tấm trong một chùm tia rộng và đều.
 
 ::: figure fig:fop-exr-phase-grating {fig=e3-11-exr-phase-grating width=0.75}
-(a) Độ trễ pha của một tấm trong có gờ theo $x'$, là một hàm cosin biên độ $\phi_0$ và chu kì $d$. (b) Các chấm sáng của tấm trong trường xa, với các chấm bên vẽ theo thang cao gấp mười lần chấm giữa.
+(a) Độ dịch pha của một tấm trong có gờ theo $x'$, là một hàm cosin biên độ $\phi_0$ và chu kì $d$. (b) Các chấm sáng của tấm trong trường xa, với các chấm bên vẽ theo thang cao gấp mười lần chấm giữa.
 :::
 :::
 
@@ -61,7 +61,7 @@ Hai khe rộng \qty{0.04}{mm}, có tâm cách nhau \qty{0.16}{mm}, đặt áp s�
 :::
 
 ::: exercise exr:fop-curtain {level=2 kind=context}
-Ban đêm, hãy nhìn một đèn đường ở xa qua một tấm rèm lưới mảnh giữ sát mắt. Bạn thấy ngọn đèn ở giữa một mạng nhỏ các vết sáng (@fig:fop-exr-curtain). Các sợi chỉ cách nhau \qty{0.25}{mm} theo cả hai hướng, và đèn phát ánh sáng vàng của natri, \qty{589}{nm}. (a) Mắt bạn điều tiết vào ngọn đèn ở xa. Giải thích vì sao võng mạc cho thấy ảnh nhiễu xạ ở xa của tấm rèm, và vì sao các vết sáng nằm trên một mạng vuông. (b) Tìm góc giữa hai vết sáng kề nhau, theo phút cung, và so sánh với Mặt Trăng, rộng khoảng $31'$. (c) Bạn xoay tấm rèm $30^\circ$ trong chính mặt phẳng chứa tấm rèm. Mạng vết sáng thay đổi thế nào?
+Ban đêm, hãy nhìn một đèn đường ở xa qua một tấm rèm lưới mảnh giữ sát mắt. Bạn thấy ngọn đèn ở giữa một mạng nhỏ các vết sáng (@fig:fop-exr-curtain). Các sợi chỉ cách nhau \qty{0.25}{mm} theo cả hai hướng, và đèn phát ánh sáng vàng của natri, \qty{589}{nm}. (a) Mắt bạn điều tiết vào ngọn đèn ở xa. Giải thích vì sao màng lưới cho thấy ảnh nhiễu xạ ở xa của tấm rèm, và vì sao các vết sáng nằm trên một mạng vuông. (b) Tìm góc giữa hai vết sáng kề nhau, theo phút cung, và so sánh với Mặt Trăng, rộng khoảng $31'$. (c) Bạn xoay tấm rèm $30^\circ$ trong chính mặt phẳng chứa tấm rèm. Mạng vết sáng thay đổi thế nào?
 
 ::: figure fig:fop-exr-curtain {fig=e3-11-exr-curtain width=0.75}
 Một đèn đường ở xa nhìn qua tấm rèm lưới sát mắt, vẽ như mắt nhìn thấy. Ngọn đèn nằm ở giữa một mạng vuông gồm các vết sáng mờ hơn.

@@ -1081,3 +1081,19 @@
     en: [observables]
   home: Q2/05-the-formalism/04-brk-observables
   prerequisites: [state-vector, born-rule]
+- id: quantum-measurement
+  term:
+    en: quantum measurement
+    vi: phép đo lượng tử
+  forms:
+    en: [quantum measurements]
+  home: Q2/05-the-formalism/05-brk-measurement
+  prerequisites: [observable]
+- id: hamiltonian-operator
+  term:
+    en: Hamiltonian operator
+    vi: toán tử Hamilton
+  forms:
+    en: [Hamiltonian operators]
+  home: Q2/05-the-formalism/08-brk-time
+  prerequisites: [observable, stationary-state]

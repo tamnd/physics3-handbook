@@ -1,7 +1,7 @@
 ---
 title: Một photon và ba tấm phim
 source: content/Q2-quantum-mechanics/05-the-formalism/01-brk-three-films.md
-source_hash: "f40ded5c"
+source_hash: "6b0d2dd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Một photon đã ra khỏi tấm thứ nhất đi qua hai tấm kia với xác 
 $$ P = \tfrac14\sin^2 2\theta . $$ {#eq:brk-third}
 @fig:brk-third vẽ xác suất này. Ở $45°$, nó bằng $\frac14$. Ở $20°$, nó bằng 0,10, vậy ánh sáng qua được ít hơn. Ở $0°$, không có gì qua được. Khi đó tấm giữa lặp lại tấm thứ nhất, và các photon giữ đúng cái hướng mà tấm cuối chặn lại. Trong ánh sáng từ cửa sổ, tấm thứ nhất cho qua một nửa. Vậy vùng sáng trong ô vuông ở @fig:brk-opening (b) có một phần tám ánh sáng của cửa sổ.
 
-::: figure fig:brk-third {fig=q2-05-third width=1}
+::: figure fig:brk-third {fig=q2-05-third width=1 interactive=brk-films}
 Ba tấm phim. (a) Hai bước khi $\theta = 30°$: từ hướng $0°$ tới tấm giữa, rồi từ đó tới tấm cuối. Các phần đứt nét bị giữ lại ở các tấm phim. (b) Xác suất đi qua tấm giữa và tấm cuối, theo góc của tấm giữa.
 :::
 

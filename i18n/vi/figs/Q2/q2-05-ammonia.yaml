@@ -1,0 +1,7 @@
+# The labels of figs/Q2/q2-05-ammonia.py in Vietnamese.
+'$-0.1$': '$-0{,}1$'
+'$0.1$': '$0{,}1$'
+'$0.5$': '$0{,}5$'
+'(a)~the levels': '(a)~các mức'
+'(b)~the favourable side': '(b)~phía có lợi'
+'Picture a: two curves against the field from 0 to 4 megavolts per metre. They start level at plus and minus 0.05 millielectronvolts and bend up and down towards two dashed straight lines that start together at zero. Picture b: one curve that starts at one half, rises steeply and comes close to 1 at the right.': 'Hình a: hai đường cong theo điện trường từ 0 đến 4 megavôn trên mét. Lúc đầu chúng nằm ngang ở cộng và trừ 0,05 milielectronvôn, rồi cong lên trên và xuống dưới, về phía hai đường thẳng đứt nét cùng xuất phát từ không. Hình b: một đường cong bắt đầu ở một nửa, lên rất dốc và tới gần 1 ở bên phải.'

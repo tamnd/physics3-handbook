@@ -9,4 +9,4 @@ year: 1999
 pages: 95-102
 doi: 10.1016/S0030-4018(99)00091-7
 open: false
-note: Sellmeier coefficients for the ordinary and the extraordinary index of calcite and of crystal quartz, fitted to measured indices. E3 Chapter 5 computes from them the indices at 589.3 nm and 632.8 nm, with the coefficients as given by refractiveindex.info.
+note: Sellmeier coefficients for the ordinary and the extraordinary index of calcite and of crystal quartz, fitted to measured indices. E3 Chapter 5 computes from them the indices at 589.3 nm and 632.8 nm, with the coefficients as given by refractiveindex.info. F4 Chapter 12 uses the indices of calcite at 589.3 nm for its permittivity tensor and the walk-off of a ray.

@@ -166,7 +166,7 @@ Dùng cùng bước gần đúng góc nhỏ cho $\sqrt{f^2 + X^2}$ như với đ
 :::
 
 ::: solution exr:fop-curtain
-(a) Ngọn đèn ở xa, nên ánh sáng của đèn tới tấm rèm dưới dạng sóng phẳng. Mắt điều tiết vào ngọn đèn ở xa là một thấu kính có võng mạc nằm trong mặt phẳng tiêu. Tấm rèm nằm sát thấu kính này, nên võng mạc cho thấy biến đổi Fourier của tấm rèm (@sec:fop-lens). Các sợi chỉ tạo thành một lưới có cùng chu kì theo cả hai hướng. Nên các vết sáng nằm trên một mạng vuông, như với lưới của @fig:fop-mesh.
+(a) Ngọn đèn ở xa, nên ánh sáng của đèn tới tấm rèm dưới dạng sóng phẳng. Mắt điều tiết vào ngọn đèn ở xa là một thấu kính có màng lưới nằm trong mặt phẳng tiêu. Tấm rèm nằm sát thấu kính này, nên màng lưới cho thấy biến đổi Fourier của tấm rèm (@sec:fop-lens). Các sợi chỉ tạo thành một lưới có cùng chu kì theo cả hai hướng. Nên các vết sáng nằm trên một mạng vuông, như với lưới của @fig:fop-mesh.
 
 (b) Các vết sáng thứ nhất nằm tại $\sin\theta = \lambda/d = 589 \times 10^{-9}/(0{,}25 \times 10^{-3}) = 2{,}36 \times 10^{-3}$, nên $\theta = 2{,}36 \times 10^{-3}$ rad, tức là $8{,}1'$. Góc này vào khoảng một phần tư bề rộng của Mặt Trăng.
 

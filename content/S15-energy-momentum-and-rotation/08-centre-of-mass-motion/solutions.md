@@ -36,6 +36,14 @@ title: Solutions
 5. The takeoff fixes the peak of her centre of mass, but not the shape of her body around it. In one jump she can arch over the bar, so that her parts cross it in turn while her centre of mass passes close to the bar or below it, as in the flop. Then the bar can sit higher for the same peak.
 :::
 
+::: answer chk:cmo-plumb-lab
+1. A wide hole lets the card turn freely, with little friction at the pin. So the card settles with its centre of gravity straight under the pin, and the thread marks a line through that point.
+2. Their lines meet at a small angle, about \qty{8}{°} for two holes \qty{2}{cm} apart at the top of the upright. A line drawn \qty{0.5}{mm} off then moves the crossing about \qty{3.5}{mm} along the other line.
+3. By @eq:cmo-line it moves $\qty{0.39}{g} \times \qty{5}{cm} / (\qty{3.6}{g} + \qty{0.39}{g}) = \qty{0.49}{cm}$, about \qty{5}{mm} toward the square. That is five to ten times the width of a pencil line, so a square taped off centre would spoil the lab.
+4. The mean of $x$ is $(6.6 + 6.4 + 6.5)/3 = \qty{6.50}{cm}$, and half the range is \qty{0.1}{cm}. The mean of $y$ is \qty{6.40}{cm}, with the same half range. So $x = \qty{6.5}{cm} \pm \qty{0.1}{cm}$ and $y = \qty{6.4}{cm} \pm \qty{0.1}{cm}$. The computed point, (6.44, 6.44) cm, lies inside both ranges, so they agree.
+5. At (7.0, 5.0) cm. The L is the same on both sides of the line $y = x$, so cutting the upright instead of the foot swaps $x$ and $y$ in the answer (5.0, 7.0) cm of @sec:cmo-plumb-lab.
+:::
+
 ## Problems
 
 ::: answer exr:cmo-dumbbell
@@ -78,6 +86,19 @@ $$ y_\text{cm} = \frac{\qty{27}{cm^2} \times \qty{4.5}{cm} + \qty{36}{cm^2} \tim
 (c) The stem reaches up to $y = \qty{9}{cm}$, so the centre of mass is inside the stem, about \qty{1.1}{cm} below the bar. Check: the bar has more area than the stem, so the centre lies closer to the bar than the middle of the whole height of \qty{12}{cm}, at \qty{6}{cm}.
 :::
 
+::: answer exr:cmo-roundabout
+(a) $(-0.15, 0.30)$ m, \qty{0.34}{m} from the middle; (b) at about $(0.67, -1.33)$ m, which is \qty{1.49}{m} from the middle.
+:::
+
+::: solution exr:cmo-roundabout
+(a) The platform is uniform, so its centre of mass is at the middle, the origin. The total mass is $M = \qty{80}{kg} + \qty{30}{kg} + \qty{40}{kg} + \qty{50}{kg} = \qty{200}{kg}$. By @eq:cmo-plane,
+$$ x_\text{cm} = \frac{\qty{30}{kg} \times \qty{1.5}{m} + \qty{50}{kg} \times (\qty{-1.5}{m})}{\qty{200}{kg}} = \frac{\qty{-30}{kg.m}}{\qty{200}{kg}} = \qty{-0.15}{m} , $$
+$$ y_\text{cm} = \frac{\qty{40}{kg} \times \qty{1.5}{m}}{\qty{200}{kg}} = \qty{0.30}{m} . $$
+Its distance from the middle is $\sqrt{0.15^2 + 0.30^2}$ m $= \qty{0.34}{m}$. It lies toward B and toward C, the heaviest child.
+
+(b) For the centre of mass to sit at the origin, each sum of mass times position must be zero. Along x the sum is now $\qty{200}{kg} \times (\qty{-0.15}{m}) = \qty{-30}{kg.m}$. So the fourth child needs $\qty{45}{kg} \times x = \qty{30}{kg.m}$, which gives $x = \qty{0.67}{m}$. Along y the sum is \qty{60}{kg.m}, so she needs $y = \qty{-60}{kg.m} / \qty{45}{kg} = \qty{-1.33}{m}$. That point is $\sqrt{0.667^2 + 1.333^2}$ m $= \qty{1.49}{m}$ from the middle, \qty{1}{cm} short of the rim. So she sits on the rim, on the side away from B and C.
+:::
+
 ::: answer exr:cmo-boat-walk
 (b) \qty{1.2}{m}, back, against the direction of her walk; (c) \qty{2.8}{m} forward.
 :::
@@ -90,6 +111,20 @@ $$ \qty{60}{kg} \times (\Delta x_\text{b} + \qty{4.0}{m}) + \qty{140}{kg} \times
 which gives $\Delta x_\text{b} = -\qty{240}{kg m} / \qty{200}{kg} = \qty{-1.2}{m}$. The boat moves \qty{1.2}{m} back.
 
 (c) She moves $\qty{4.0}{m} - \qty{1.2}{m} = \qty{2.8}{m}$ forward. Check: $\qty{60}{kg} \times \qty{2.8}{m} = \qty{140}{kg} \times \qty{1.2}{m} = \qty{168}{kg m}$, as the inverse ratio says.
+:::
+
+::: answer exr:cmo-rope-pull
+(a) \qty{4.0}{m} from where P starts; P moves \qty{4.0}{m} and Q moves \qty{6.0}{m}; (b) \qty{7.2}{m} from where P starts.
+:::
+
+::: solution exr:cmo-rope-pull
+(a) The pulls of the rope are internal forces, and no external force acts along the ice. The pair starts at rest, so by @eq:cmo-momentum its centre of mass stays where it is. By @eq:cmo-line,
+$$ x_\text{cm} = \frac{\qty{60}{kg} \times 0 + \qty{40}{kg} \times \qty{10.0}{m}}{\qty{100}{kg}} = \qty{4.0}{m} . $$
+When the skaters meet, both stand at the centre of mass. So they meet \qty{4.0}{m} from where P starts. P moves \qty{4.0}{m}, and Q moves $\qty{10.0}{m} - \qty{4.0}{m} = \qty{6.0}{m}$ toward P. Check: $\qty{60}{kg} \times \qty{4.0}{m} = \qty{40}{kg} \times \qty{6.0}{m} = \qty{240}{kg.m}$, so the heavier skater moves less.
+
+(b) Now the net external force is \qty{10}{N}. By @eq:cmo-motion, $a_\text{cm} = \qty{10}{N} / \qty{100}{kg} = \qty{0.10}{m/s^2}$. The centre of mass starts at rest, so by @eq:acc-x it moves $\frac{1}{2} \times \qty{0.10}{m/s^2} \times (\qty{8.0}{s})^2 = \qty{3.2}{m}$ in the \qty{8.0}{s}. They meet where the centre of mass is then, at $\qty{4.0}{m} + \qty{3.2}{m} = \qty{7.2}{m}$ from where P starts.
+
+(c) @eq:cmo-motion uses the net external force and nothing else. However the \qty{10}{N} is shared, its sum is the same, so the centre of mass moves in the same way. The sharing changes how each skater moves on the way. When they meet, both are at the centre of mass all the same.
 :::
 
 ::: answer exr:cmo-shell-parts
@@ -132,4 +167,81 @@ so $m_2 x_2 = (m_1 + m_2) R - m_1 R/2 = m_2 R + m_1 R/2$, and $x_2 = R + m_1 R/(
 (b) In the flop the bar can sit \qty{0.03}{m} above the peak, at $\qty{2.237}{m} + \qty{0.03}{m} = \qty{2.27}{m}$. In the older style it must sit \qty{0.04}{m} below the peak, at \qty{2.20}{m}. For the same takeoff, the flop clears a bar \qty{0.07}{m} higher.
 
 (c) No. In the air her weight is the only external force, so $a_\text{cm} = g$ by @eq:cmo-motion, and the parabola and its peak are fixed at the takeoff. A move in the air changes only which parts of her body are high and which are low.
+:::
+
+::: answer exr:cmo-arms
+(a) about \qty{6}{cm}; (b) about \qty{6}{cm} up compared with her centre of mass; (c) the low head and legs push the hips up above the centre of mass.
+:::
+
+::: solution exr:cmo-arms
+(a) The two arms hold 10 percent of \qty{60}{kg}, which is \qty{6.0}{kg}. The centre of each arm goes from \qty{0.30}{m} below the shoulder to \qty{0.30}{m} above it, a rise of \qty{0.60}{m}. The rest of the body stays still. By @eq:cmo-line, the centre of mass then rises by
+$$ \frac{\qty{6.0}{kg} \times \qty{0.60}{m}}{\qty{60}{kg}} = \qty{0.060}{m} , $$
+about \qty{6}{cm}.
+
+(b) In the air her weight is the only external force, so the swing cannot move her centre of mass off its parabola. The arms move \qty{0.60}{m} down compared with the shoulders. Compared with the centre of mass, the rest of the body, of \qty{54}{kg}, moves up while the arms move down. The two moves add up to \qty{0.60}{m}, and each times its mass gives the same amount, as in @eq:cmo-line. So the rest of the body takes the share of the arms, $\qty{6.0}{kg} / \qty{60}{kg} = 0.10$, of the \qty{0.60}{m}. It rises about \qty{0.060}{m}, or \qty{6}{cm}, compared with the centre of mass, and the arms fall \qty{0.54}{m}. Check: $\qty{54}{kg} \times \qty{0.060}{m} = \qty{6.0}{kg} \times \qty{0.54}{m} = \qty{3.24}{kg.m}$.
+
+(c) The head and the legs hang below the hips, on both sides of the bar. As in (b), when some parts go down compared with the centre of mass, the rest goes up. So the hips ride above the centre of mass. The centre of mass can then pass close to the bar, or a little below it, while the hips clear it, as in @sec:cmo-balance.
+:::
+
+::: answer exr:cmo-plumb-data
+(a) the crossing of lines 1 and 4; (b) $x = \qty{0.0}{cm} \pm \qty{0.1}{cm}$, $y = \qty{7.93}{cm} \pm \qty{0.05}{cm}$, which agrees with (0, 7.93) cm; (c) $y = \qty{8.00}{cm} \pm \qty{0.15}{cm}$, a range three times as wide.
+:::
+
+::: solution exr:cmo-plumb-data
+(a) Holes 1 and 4 lie only \qty{2.0}{cm} apart, at the same height. So their lines cross at a small angle, about \qty{13}{°}. A line drawn a little off then moves the crossing a long way along the other line, as in @sec:cmo-plumb-lab. The other pairs of lines cross at \qty{49}{°} to \qty{66}{°}. Indeed the crossing of lines 1 and 4 lies apart from the other three, up and to the left along line 1.
+
+(b) From the other three, the mean of $x$ is $(0.0 - 0.1 + 0.1)/3 = \qty{0.0}{cm}$, and half the range is $(0.1 + 0.1)/2 = \qty{0.1}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9)/3 = \qty{7.93}{cm}$, and half the range is \qty{0.05}{cm}. So $x = \qty{0.0}{cm} \pm \qty{0.1}{cm}$ and $y = \qty{7.93}{cm} \pm \qty{0.05}{cm}$. In @exr:cmo-t-shape the centre of mass is on the y axis, at $y = \qty{499.5}{cm^3} / \qty{63}{cm^2} = \qty{7.93}{cm}$. It lies inside both ranges, so the lab agrees with the computed point. Three readings are few, so take the uncertainty as a rough one.
+
+(c) With all four crossings, the mean of $x$ is $(0.0 - 0.1 + 0.1 - 0.4)/4 = \qty{-0.1}{cm}$, and half the range is $(0.1 + 0.4)/2 = \qty{0.25}{cm}$. The mean of $y$ is $(7.9 + 8.0 + 7.9 + 8.2)/4 = \qty{8.00}{cm}$, and half the range is \qty{0.15}{cm}. The computed point still lies inside both ranges, but each range is two and a half to three times as wide. One poor crossing spoils the result. It is better to drop that crossing and make a new hole far from the others.
+:::
+
+::: answer exr:cmo-cut-corner
+(b) $(13.0, 9.0)$ cm; (c) \qty{2.24}{cm}; (d) $(5, 10)$ cm.
+:::
+
+::: hint exr:cmo-cut-corner
+The card is uniform, so areas can stand in for masses. The missing square counts as a negative area at its own centre.
+:::
+
+::: solution exr:cmo-cut-corner
+(a) The card is uniform, so the mass of each part is in proportion to its area. So areas can stand in for masses in @eq:cmo-plane. The whole rectangle has an area of \qty{600}{cm^2} and its centre at $(15, 10)$ cm. The square has an area of $s^2$ and its centre at $(30 - s/2, 20 - s/2)$. The card is the rectangle less the square, so
+$$ x_\text{cm} = \frac{600 \times 15 - s^2 (30 - s/2)}{600 - s^2} . $$
+Take away 15 and put both terms over the same bottom line:
+$$ x_\text{cm} - 15 = \frac{600 \times 15 - s^2 (30 - s/2) - 15 (600 - s^2)}{600 - s^2} = -\frac{s^2 (15 - s/2)}{600 - s^2} . $$
+The same steps with 10 and 20 in place of 15 and 30 give the shift along y.
+
+(b) For $s = \qty{10}{cm}$, $s^2 = 100$ and $600 - s^2 = 500$. The shift along x is $-100 \times 10 / 500 = \qty{-2.0}{cm}$, and along y it is $-100 \times 5 / 500 = \qty{-1.0}{cm}$. So the centre of mass is at $(13.0, 9.0)$ cm. Check: cut the card into a lower strip, 30 cm by 10 cm, and an upper part, 20 cm by 10 cm. The strip has an area of \qty{300}{cm^2} with its centre at $(15, 5)$ cm. The upper part has \qty{200}{cm^2} with its centre at $(10, 15)$ cm. Then $x_\text{cm} = (300 \times 15 + 200 \times 10)/500 = \qty{13.0}{cm}$ and $y_\text{cm} = (300 \times 5 + 200 \times 15)/500 = \qty{9.0}{cm}$.
+
+(c) The two shifts in (a) are $-s^2/(600 - s^2)$ times $(15 - s/2, 10 - s/2)$. That pair is the step from the middle of the rectangle to the centre of the square. So the centre of mass moves straight away from the square, along the line through both centres. It moves by $s^2/(600 - s^2)$ times the distance between them. For $s = \qty{10}{cm}$ the factor is $100/500 = 0.20$, and the distance between the centres is $\sqrt{10^2 + 5^2}$ cm $= \qty{11.18}{cm}$. The shift is $0.20 \times \qty{11.18}{cm} = \qty{2.24}{cm}$. Check: $\sqrt{2.0^2 + 1.0^2}$ cm $= \qty{2.24}{cm}$.
+
+(d) For $s = \qty{20}{cm}$, $s^2 = 400$ and $600 - s^2 = 200$. The shift along x is $-400 \times 5 / 200 = \qty{-10}{cm}$, and along y it is $-400 \times 0 / 200 = 0$. So the centre of mass is at $(5, 10)$ cm. The cut leaves a strip 10 cm wide and 20 cm tall at the left. The middle of that strip is indeed at $(5, 10)$ cm.
+:::
+
+::: answer exr:cmo-hammer
+(a) \qty{24.6}{cm} from the free end; (b) no, it lies in the handle, about \qty{3.9}{cm} from the head; (c) \qty{2.25}{kg}, nine times the mass of the handle.
+:::
+
+::: solution exr:cmo-hammer
+(a) The handle is uniform, so its centre of mass is at its middle, at \qty{15}{cm}. The head is at \qty{30}{cm}. By @eq:cmo-line,
+$$ x_\text{cm} = \frac{\qty{0.25}{kg} \times \qty{15}{cm} + \qty{0.45}{kg} \times \qty{30}{cm}}{\qty{0.70}{kg}} = \frac{\qty{17.25}{kg.cm}}{\qty{0.70}{kg}} = \qty{24.6}{cm} . $$
+
+(b) The head runs from \qty{28.5}{cm} to \qty{31.5}{cm} along the handle. The centre of mass, at \qty{24.6}{cm}, lies in the handle, about $\qty{28.5}{cm} - \qty{24.6}{cm} = \qty{3.9}{cm}$ from the head. So the friend is wrong. The centre of mass is a weighted mean of positions. It lies between the parts and nearer the heavier one, but not always in it.
+
+(c) Call the mass of the head $m_2$. For the centre of mass to sit at \qty{28.5}{cm}, @eq:cmo-line needs
+$$ \frac{\qty{0.25}{kg} \times \qty{15}{cm} + m_2 \times \qty{30}{cm}}{\qty{0.25}{kg} + m_2} = \qty{28.5}{cm} . $$
+Multiply out: $\qty{3.75}{kg.cm} + m_2 \times \qty{30}{cm} = \qty{7.125}{kg.cm} + m_2 \times \qty{28.5}{cm}$. So $m_2 \times \qty{1.5}{cm} = \qty{3.375}{kg.cm}$, and $m_2 = \qty{2.25}{kg}$. That is nine times the mass of the handle, far more than any real hammer head.
+:::
+
+::: answer exr:cmo-diver
+(a) \qty{11.46}{m}; (b) \qty{1.83}{s}, \qty{2.20}{m} from the edge; (c) (a) and (b) stay the same, and she turns faster.
+:::
+
+::: solution exr:cmo-diver
+(a) In the air her weight is the only external force, so by @eq:cmo-motion her centre of mass moves like a thrown ball. By @eq:ffa-max-height it rises a further $v_0^2/(2g) = (\qty{3.0}{m/s})^2 / (2 \times \const{g}) = \qty{0.459}{m}$. So its top is $\qty{11.0}{m} + \qty{0.459}{m} = \qty{11.459}{m}$, about \qty{11.46}{m} above the water.
+
+(b) The centre of mass stops rising after $\qty{3.0}{m/s} / \const{g} = \qty{0.306}{s}$. It then falls \qty{11.459}{m} from rest. By @eq:acc-x, with $v_0 = 0$, the fall takes
+$$ \sqrt{\frac{2 \times \qty{11.459}{m}}{\const{g}}} = \qty{1.528}{s} . $$
+The whole time is $\qty{0.306}{s} + \qty{1.528}{s} = \qty{1.834}{s}$, about \qty{1.83}{s}. Along the water the velocity stays \qty{1.2}{m/s}. So the centre of mass is then $\qty{1.2}{m/s} \times \qty{1.834}{s} = \qty{2.20}{m}$ from the edge.
+
+(c) The tuck is made by her own muscles, so its forces are internal. Her weight is still the only external force, so her centre of mass follows the same parabola. The answers to (a) and (b) do not change. What changes is how fast she turns. In the tuck she spins faster, and Chapter 12 explains why.
 :::
