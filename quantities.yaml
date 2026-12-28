@@ -8419,6 +8419,26 @@
   dim: T^-1
   unit: Hz
   home: E2/03-diodes
+- symbol: 'V_\mathrm{Z}'
+  name: Zener voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/03-diodes
+- symbol: 'r_\mathrm{z}'
+  name: dynamic resistance of a Zener diode
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/03-diodes
+- symbol: 'I_\mathrm{Z}'
+  name: current through a Zener diode
+  dim: I
+  unit: A
+  home: E2/03-diodes
+- symbol: 'I_\mathrm{ph}'
+  name: current that light frees in a photodiode
+  dim: I
+  unit: A
+  home: E2/03-diodes
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T
@@ -8891,6 +8911,41 @@
   home: Q2/04-the-harmonic-oscillator
 - symbol: 'P_\mathrm{out}'
   name: chance to be beyond the turning points
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'd'
+  name: distance by which a state is moved
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\alpha'
+  name: number that belongs to a coherent state
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\bar{n}'
+  name: mean number of steps of an oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\chi'
+  name: anharmonicity of a molecule
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'D'
+  name: depth of the well of a molecule
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'b'
+  name: constant in the exponent of the Morse well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\rho'
+  name: factor of the frequency for a heavier isotope
   dim: 1
   unit: 1
   home: Q2/04-the-harmonic-oscillator

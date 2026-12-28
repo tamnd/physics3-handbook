@@ -26,8 +26,8 @@ ALT = ("A view from above. A small circle round the axis of the hoop is the path
 
 @figure("m3-04-exr-camera", size=(FULL * 0.8, 2.4), alt=ALT)
 def camera(a):
-    a.segment((-0.20, 0), (0.32, 0), color="muted", width=style.CONSTR, dash="dashed")
-    a.text((0.32, 0), "plane of the axis", pos="above left")
+    a.segment((-0.20, 0), (0.42, 0), color="muted", width=style.CONSTR, dash="dashed")
+    a.text((0.42, 0), "plane of the axis", pos="above left")
     a.circle((0, 0), RHO, color="series1", width=style.CTRL, dash="dashed")
     a.segment((-R, 0), (R, 0), color="ink", width=style.CURVE)
     a.point((0, 0), color="ink", r=1.6)
@@ -37,6 +37,6 @@ def camera(a):
     a.text((0, -RHO), "nearest", pos="below right")
     a.text((0, RHO), "farthest", pos="above right")
     a.rounded_rect(-0.035, -DS - 0.018, 0.035, -DS, 0.006, color="ink", width=style.VECTOR, fill="white")
-    a.text((0.035, -DS - 0.009), "phone", pos="right")
+    a.text((-0.035, -DS - 0.009), "phone", pos="left")
     a.segment(CAM, (0, RHO), color="muted", width=style.CONSTR)
     ph.dimension(a, (0, -DS), (0, 0), "D", offset=-0.28)

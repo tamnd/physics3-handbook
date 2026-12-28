@@ -92,7 +92,12 @@ phbFigure("std-order", (function () {
       out.push(arrow("path", "fill-a", px(b * (rt[1] - 0.3)), py(rt[1] - 0.3), px(b * rt[1]), py(rt[1])));
       out.push(ln("path", px(rx[0]), py(b * rx[0]), px(rx[1] - 0.3), py(b * (rx[1] - 0.3))));
       out.push(arrow("path", "fill-a", px(rx[1] - 0.3), py(b * (rx[1] - 0.3)), px(rx[1]), py(b * rx[1])));
-      out.push(tx("lab a", px(b * rt[1]) + (b > 0.5 ? -8 : 8), py(rt[1]) + 10, it("ct") + "′", b > 0.5 ? "end" : "start"));
+      // the label of ct', clear of its arrow head, of the label ct and of the numbers on the ct axis
+      var tipx = px(b * rt[1]), tipy = py(rt[1]), ctp = it("ct") + "′";
+      if (b > 0.5) { out.push(tx("lab a", tipx - 10 * b - 9, tipy + 10, ctp, "end")); }
+      else if (b >= 0) { out.push(tx("lab a", tipx + 8, tipy + 10, ctp, "start")); }
+      else if (rt[1] > YT - 1e-9) { out.push(tx("lab a", px(0) + 8, tipy + 10, ctp, "start")); }
+      else { out.push(tx("lab a", tipx + 4, tipy - 6, ctp, "start")); }
       var ex = px(rx[1]), ey = py(b * rx[1]), xl;               // where the x' axis leaves the window
       if (b * rx[1] > YT - 1e-9) { xl = tx("lab a", ex - 8, ey + 12, it("x") + "′", "end"); }
       else if (b * rx[1] < YB + 1e-9) { xl = tx("lab a", ex + 6, ey - 4, it("x") + "′", "start"); }

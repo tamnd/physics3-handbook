@@ -1438,6 +1438,10 @@ thermal voltage: điện áp nhiệt
 dynamic resistance of a diode: điện trở động của điốt
 peak of the AC voltage that feeds a rectifier: biên độ của điện áp xoay chiều cấp cho mạch chỉnh lưu
 frequency of the peaks at the output of a rectifier: tần số các đỉnh ở đầu ra của mạch chỉnh lưu
+Zener voltage: điện áp Zener
+dynamic resistance of a Zener diode: điện trở động của điốt Zener
+current through a Zener diode: dòng điện qua điốt Zener
+current that light frees in a photodiode: dòng điện do ánh sáng giải phóng trong điốt quang
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 
@@ -1518,3 +1522,10 @@ energy in steps of the oscillator: năng lượng tính theo bậc của dao đ�
 levels of the oscillator: các mức của dao động tử
 turning distance of a ball on a spring: khoảng cách quay lui của quả bóng trên lò xo
 chance to be beyond the turning points: xác suất ở ngoài các điểm quay lui
+distance by which a state is moved: khoảng cách mà trạng thái được dời đi
+number that belongs to a coherent state: số đặc trưng cho một trạng thái kết hợp
+mean number of steps of an oscillator: số bậc trung bình của dao động tử
+anharmonicity of a molecule: độ phi điều hoà của phân tử
+depth of the well of a molecule: độ sâu của giếng thế của phân tử
+constant in the exponent of the Morse well: hằng số ở số mũ của giếng Morse
+factor of the frequency for a heavier isotope: thừa số của tần số đối với đồng vị nặng hơn

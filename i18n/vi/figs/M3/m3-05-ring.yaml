@@ -1,0 +1,11 @@
+# The labels of figs/M3/m3-05-ring.py in Vietnamese.
+'$\Delta\varpi\;(\mathrm{arcsec/cy})$': '$\Delta\varpi\;(\text{giây cung/thế kỉ})$'
+'Venus': 'Sao Kim'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'leading term': 'số hạng đầu'
+'whole ring': 'cả vành'
+'Clemence': 'Clemence'
+'A bar chart with three bars for each of Venus, Earth, Mars, Jupiter and Saturn, in arcseconds a century from 0 to 300, and a key on the right for the three kinds of bar. For Venus the leading term gives 151, the whole ring 293 and Clemence 278. For Earth 71, 96 and 90. For Mars about 2 each. For Jupiter 159, 157 and 154. For Saturn about 7 or 8 each.': 'Biểu đồ cột với ba cột cho mỗi hành tinh Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc và Sao Thổ, theo giây cung mỗi thế kỉ từ 0 đến 300, và một chú giải bên phải cho ba loại cột. Với Sao Kim, số hạng đầu cho 151, cả vành 293 và Clemence 278. Với Trái Đất 71, 96 và 90. Với Sao Hỏa khoảng 2 mỗi loại. Với Sao Mộc 159, 157 và 154. Với Sao Thổ khoảng 7 hoặc 8 mỗi loại.'

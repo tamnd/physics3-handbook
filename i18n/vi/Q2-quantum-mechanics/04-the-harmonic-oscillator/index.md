@@ -1,7 +1,7 @@
 ---
 title: Dao động tử điều hoà
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/index.md
-source_hash: "d2f921b9"
+source_hash: "542d131d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,8 @@ Còn một câu đố thứ hai. Hãy làm lạnh khí này đến mức nào tu
 
 Mục 1 giải thích khẳng định ấy và tìm chiếc lò xo của cacbon monoxit (@sec:qho-everywhere). Mục 2 viết phương trình Schrödinger không còn một đơn vị nào. Khi đó trạng thái thấp nhất hiện ra chỉ sau hai dòng (@sec:qho-equation). Mục 3 tìm mọi mức còn lại bằng một chuỗi luỹ thừa bắt buộc phải kết thúc (@sec:qho-series). Mục 4 xem xét từng trạng thái và so chúng với một quả bóng trên lò xo (@sec:qho-states).
 
+Rồi ta nhìn cũng chiếc lò xo ấy từ một phía khác. Mục 5 tìm ra các mức lần thứ hai, bằng hai toán tử đưa ta lên xuống một chiếc thang (@sec:qho-ladder). Mục 6 lấy từ chiếc thang các giá trị kì vọng, và quy tắc cho biết phân tử nhận được ánh sáng nào (@sec:qho-means). Mục 7 tạo ra một sóng dao động như một quả bóng (@sec:qho-coherent). Mục 8 trở về với phân tử thật. Ở đó các bậc thấp dần, và chiếc thang có chỗ hết (@sec:qho-molecules). Trong phần thực hành, bạn tìm lò xo của cacbon monoxit từ các mức của nó, và dựng một phân tử bằng hai chai nước (@sec:qho-molecule-lab).
+
 ## Mục tiêu
 
 Học xong chương này, bạn có thể:
@@ -28,11 +30,15 @@ Học xong chương này, bạn có thể:
 - nói được độ dài nào và năng lượng nào gắn với một lò xo, trước khi giải bất cứ thứ gì;
 - giải thích vì sao không vật nào trên lò xo có thể nằm yên, và những phép đo nào cho thấy điều đó;
 - giải bài toán dao động tử bằng chuỗi luỹ thừa, và nói được vì sao chỉ một số năng lượng cho ta một trạng thái;
-- phác hoạ các trạng thái đầu tiên, và so một trạng thái cao với một quả bóng trên lò xo.
+- phác hoạ các trạng thái đầu tiên, và so một trạng thái cao với một quả bóng trên lò xo;
+- lên xuống các mức bằng hai toán tử bậc thang, và lấy từ chúng các giá trị kì vọng mà không cần tích phân;
+- nói được trạng thái kết hợp là gì, và vì sao một vật một gam trên lò xo vẫn dao động dù nó là sóng;
+- từ những bậc thấp nhất, tìm tần số, độ phi điều hoà và độ sâu cái giếng của một phân tử;
+- đoán trước dải của một đồng vị nặng hơn.
 
 ## Kiến thức cần có
 
-Từ Chương 2, bạn cần các trạng thái dừng (@sec:sst-one-energy), các quy tắc về hình dạng (@sec:sst-shape) và các đuôi của giếng hữu hạn (@sec:sst-finite-well). Từ M1, bạn cần dao động nhỏ quanh một cực tiểu (@eq:small-oscillation) và khối lượng rút gọn (@def:reduced-mass), còn từ M2 là vật nặng gắn vào lò xo (@eq:sho). Về toán, bạn cần chuỗi Taylor (math3:N1) và một chút kiên nhẫn với chuỗi luỹ thừa mà ta sẽ dựng lên từng bước.
+Từ Chương 2, bạn cần các trạng thái dừng (@sec:sst-one-energy), các quy tắc về hình dạng (@sec:sst-shape) và các đuôi của giếng hữu hạn (@sec:sst-finite-well). Nửa sau của chương dùng toán tử động lượng (@eq:wfn-p-operator) và tổng của các trạng thái (@eq:sst-sum). Từ M1, bạn cần dao động nhỏ quanh một cực tiểu (@eq:small-oscillation) và khối lượng rút gọn (@def:reduced-mass), còn từ M2 là vật nặng gắn vào lò xo (@eq:sho). Về toán, bạn cần chuỗi Taylor (math3:N1) và một chút kiên nhẫn với chuỗi luỹ thừa mà ta sẽ dựng lên từng bước.
 
 ## Dự đoán
 
@@ -44,3 +50,5 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn s
 4. Nếu khí đủ lạnh, hai nguyên tử của một phân tử có thể nằm yên không?
 5. Một quả bóng trên lò xo thường được tìm thấy nhất ở gần hai đầu của dao động. Hạt lượng tử ở trạng thái thấp nhất thường được tìm thấy nhất ở đâu?
 6. Một quả bóng có năng lượng cho trước không bao giờ ra xa hơn một điểm nhất định. Có khi nào bạn tìm thấy hạt lượng tử có cùng năng lượng ở phía ngoài điểm ấy không?
+7. Một vật một gam trên lò xo dao động qua lại. Có sóng nào cũng làm như vậy mà vẫn giữ nguyên hình dạng không?
+8. Bạn biết hai bậc thấp nhất của một phân tử. Bạn có nói được cần bao nhiêu năng lượng để phá vỡ nó không?

@@ -361,3 +361,49 @@
     en: Betz limit
   home: B2/07-wind-and-water
   prerequisites: [kinetic-energy]
+- id: tonne-of-oil-equivalent
+  term:
+    en: tonne of oil equivalent
+    vi: tấn dầu tương đương
+  forms:
+    en: [tonnes of oil equivalent]
+  home: B2/01-energy-in-numbers/01-enu-units
+  prerequisites: [joule, kilowatt-hour]
+- id: energy-per-person
+  term:
+    en: energy per person
+    vi: năng lượng bình quân đầu người
+  home: B2/01-energy-in-numbers/02-enu-one-person
+  prerequisites: [power, kilowatt-hour]
+- id: primary-energy
+  term:
+    en: primary energy
+    vi: năng lượng sơ cấp
+  home: B2/01-energy-in-numbers/03-enu-primary-final
+  prerequisites: [energy, sankey-diagram]
+- id: final-energy
+  term:
+    en: final energy
+    vi: năng lượng cuối cùng
+  home: B2/01-energy-in-numbers/03-enu-primary-final
+  prerequisites: [primary-energy]
+- id: useful-energy
+  term:
+    en: useful energy
+    vi: năng lượng hữu ích
+  home: B2/01-energy-in-numbers/03-enu-primary-final
+  prerequisites: [final-energy, efficiency-s15]
+- id: substitution-method
+  term:
+    en: substitution method
+    vi: phương pháp thay thế
+  home: B2/01-energy-in-numbers/03-enu-primary-final
+  prerequisites: [primary-energy, thermal-efficiency]
+- id: physical-energy-content-method
+  term:
+    en: physical energy content method
+    vi: phương pháp hàm lượng năng lượng vật lí
+  forms:
+    en: [method of physical energy content]
+  home: B2/01-energy-in-numbers/03-enu-primary-final
+  prerequisites: [primary-energy, substitution-method]

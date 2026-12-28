@@ -1,7 +1,7 @@
 ---
 title: Sự nhoè của một bó sóng tự do
 source: content/Q1-modern-physics/12-wave-packets/04-wpk-spreading.md
-source_hash: "82f87c8e"
+source_hash: "eb579e27"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ M2 đã tìm ra cùng định luật này cho mọi bó sóng có đường $\om
 
 Bó sóng trên @fig:wpk-spreading bắt đầu ở trạng thái đứng yên, với $k_0 = 0$. Nó giữ nguyên tâm và rộng dần ra. Đến $t = 3\tau$, nó rộng gấp $\sqrt{10} = 3{,}16$ lần và thấp đi cũng chừng ấy lần, vì diện tích của nó luôn bằng 1.
 
-::: figure fig:wpk-spreading {fig=q1-12-spreading width=1}
+::: figure fig:wpk-spreading {fig=q1-12-spreading width=1 interactive=wpk-spread}
 Một bó sóng Gauss tự do bắt đầu ở trạng thái đứng yên với độ rộng $\sigma_0$, vẽ tại các thời điểm 0; $\tau$; $2\tau$; $3\tau$ và $4\tau$, với $\tau = 2m\sigma_0^2/\hbar$. Độ rộng tăng theo $\sigma_0\sqrt{1 + (t/\tau)^2}$, còn độ cao giảm theo cùng tỉ lệ, nên diện tích dưới mỗi đường bằng 1.
 :::
 

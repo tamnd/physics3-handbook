@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.9pt" height="178.46pt" viewBox="0 0 359.9 178.46">
 <!-- figure r1-05-cone from figs/R1/r1-05-cone.py, function cone; fig:std-cone -->
-<metadata id="m3-figure">{"name": "r1-05-cone", "source": "figs/R1/r1-05-cone.py", "function": "cone", "labels": ["fig:std-cone"], "sha256": "d05ed0ce11acd7bf37a28554ece0c1aa503acd8a75291db2a4c8fe4b0d8bda88", "alt": "Two drawings side by side. The first shows a double cone with its tip at the event O, drawn in perspective, with c t up and two axes of space, x and y, across. The upper cone opens upward to a rim at the top and is shaded and labelled future; the lower cone opens downward and is shaded and labelled past; the space outside both is labelled elsewhere. The second shows the same with one axis of space, in metres: two grey dashed rays cross at O, the region above O between them is shaded and labelled future, the region below is labelled past, and the regions at the sides are labelled elsewhere. A dot A at x equal to 1 and c t equal to 2 lies in the future, and a dot B at x equal to 2 and c t equal to 1 lies in the elsewhere."}</metadata>
+<metadata id="m3-figure">{"name": "r1-05-cone", "source": "figs/R1/r1-05-cone.py", "function": "cone", "labels": ["fig:std-cone"], "sha256": "e62681f39606c61e2eec3e820d4081c4e5f83b7d4dfb5d8eba81d193d707b02f", "alt": "Two drawings side by side. The first shows a double cone with its tip at the event O, drawn in perspective, with c t up and two axes of space, x and y, across. The upper cone opens upward to a rim at the top and is shaded and labelled future; the lower cone opens downward and is shaded and labelled past; the space outside both is labelled elsewhere. The second shows the same with one axis of space, in metres: two grey dashed rays cross at O, the region above O between them is shaded and labelled future, the region below is labelled past, and the regions at the sides are labelled elsewhere. A dot A at x equal to 1 and c t equal to 2 lies in the future, and a dot B at x equal to 2 and c t equal to 1 lies in the elsewhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -129,20 +129,20 @@
 <use xlink:href="#glyph-0-4" x="75.048" y="88.223"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="72.165" y="40.91"/>
-<use xlink:href="#glyph-1-1" x="74.937" y="40.91"/>
-<use xlink:href="#glyph-1-2" x="79.683" y="40.91"/>
-<use xlink:href="#glyph-1-1" x="82.508" y="40.91"/>
-<use xlink:href="#glyph-1-3" x="87.255" y="40.91"/>
+<use xlink:href="#glyph-1-0" x="75.5" y="40.91"/>
+<use xlink:href="#glyph-1-1" x="78.272" y="40.91"/>
+<use xlink:href="#glyph-1-2" x="83.018" y="40.91"/>
+<use xlink:href="#glyph-1-1" x="85.843" y="40.91"/>
+<use xlink:href="#glyph-1-3" x="90.59" y="40.91"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="90.518" y="40.91"/>
+<use xlink:href="#glyph-1-4" x="93.853" y="40.91"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="75.817" y="128.002"/>
-<use xlink:href="#glyph-1-6" x="80.457" y="128.002"/>
-<use xlink:href="#glyph-1-7" x="84.542" y="128.002"/>
-<use xlink:href="#glyph-1-2" x="88.028" y="128.002"/>
+<use xlink:href="#glyph-1-5" x="79.152" y="128.002"/>
+<use xlink:href="#glyph-1-6" x="83.792" y="128.002"/>
+<use xlink:href="#glyph-1-7" x="87.877" y="128.002"/>
+<use xlink:href="#glyph-1-2" x="91.363" y="128.002"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="98.081" y="72.737"/>
