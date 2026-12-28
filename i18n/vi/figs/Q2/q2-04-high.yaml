@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-04-high.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'The density of the state 20 for x from minus 8 to 8 lengths x 0: twenty-one narrow bumps that touch zero between each other. In the middle they are 0.1 high, towards the ends they grow higher and wider, and the last ones reach 0.25 near 6. A dashed curve, for the ball, runs through the middle of the bumps at 0.05 and shoots up at two dotted lines, at minus 6.4 and 6.4. Beyond these lines the density drops to zero.': 'Mật độ của trạng thái 20 với x từ trừ 8 đến 8 lần độ dài x 0: hai mươi mốt bướu hẹp, giữa hai bướu mật độ chạm không. Ở giữa chúng cao 0,1, về hai đầu chúng cao hơn và rộng hơn, và các bướu cuối cùng lên đến 0,25 ở gần 6. Một đường đứt nét, dành cho quả bóng, đi qua khoảng giữa độ cao của các bướu ở 0,05 rồi vọt lên tại hai đường chấm chấm, ở trừ 6,4 và 6,4. Ở ngoài hai đường này, mật độ giảm về không.'

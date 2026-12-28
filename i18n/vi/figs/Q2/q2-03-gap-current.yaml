@@ -1,0 +1,13 @@
+# The labels of figs/Q2/q2-03-gap-current.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.0001$': '$0{,}0001$'
+'$0.001$': '$0{,}001$'
+'$0.01$': '$0{,}01$'
+'$0.6\,\mathrm{eV}$': '$0{,}6\,\mathrm{eV}$'
+'$3.2\,\mathrm{eV}$': '$3{,}2\,\mathrm{eV}$'
+'$4.5\,\mathrm{eV}$': '$4{,}5\,\mathrm{eV}$'
+'A graph with the opening of the gap from 0 to 0.5 nanometres and the current on a logarithmic scale from 1 down to ten to the minus 6. Three straight lines start at 1. The line for 0.6 electronvolts falls to 0.02 at 0.5. The lines for 3.2 and 4.5 fall to ten to the minus 4 and to two times ten to the minus 5.': 'Đồ thị có quãng mở rộng của khe từ 0 đến 0,5 nanômét và dòng điện trên thang logarit, từ 1 xuống mười mũ trừ 6. Ba đường thẳng bắt đầu từ 1. Đường cho 0,6 electronvôn giảm đến 0,02 tại 0,5. Các đường cho 3,2 và 4,5 giảm đến mười mũ trừ 4 và đến hai nhân mười mũ trừ 5.'

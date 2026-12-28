@@ -1,7 +1,7 @@
 ---
 title: Neutron, nguyên tử và phân tử
 source: content/Q1-modern-physics/11-matter-waves/05-dbw-neutrons-molecules.md
-source_hash: "a0048f5d"
+source_hash: "08a9efc8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Một lò ở 900 đến $\qty{1000}{K}$ tạo ra hơi C60 [@arndt1999]. Hai khe
 Số đếm cho một cực đại giữa và một cực đại phụ ở mỗi bên, @fig:dbw-c60-pattern (a). Khi không có cách tử, chùm chỉ có một cực đại hẹp, @fig:dbw-c60-pattern (b). Chùm mảnh đến mức các phân tử đi qua cách tử cách nhau rất xa. Cũng như electron của Tonomura, mỗi phân tử chỉ giao thoa với chính nó (@sec:dbw-one-at-a-time).
 
 ::: figure fig:dbw-c60-pattern {fig=q1-11-c60-pattern width=1}
-Phân tử C60 sau một cách tử chu kì $\qty{100}{nm}$, đọc từ hình của Arndt và các cộng sự [@arndt1999]. (a) Số đếm trong $\qty{50}{s}$, cùng mô hình các khe giống nhau rộng $\qty{38}{nm}$ với độ trải tốc độ đã đo; chỉ chiều cao và một nền không đổi được khớp. Các đường nét đứt đánh dấu bậc một ở tốc độ có xác suất lớn nhất, $\pm\qty{31.2}{\micro m}$. (b) Chùm khi đã bỏ cách tử ra, số đếm trong $\qty{1}{s}$.
+Phân tử C60 sau một cách tử chu kì $\qty{100}{nm}$, đọc từ hình của Arndt và các cộng sự [@arndt1999]. (a) Số đếm trong $\qty{50}{s}$, cùng mô hình các khe giống nhau rộng $\qty{38}{nm}$ với độ trải tốc độ đã đo; chỉ chiều cao và một nền không đổi được khớp. Đường mô hình gãy khúc vì nó được dựng từ biên dạng đo được của chùm ở (b), từng điểm một. Các đường nét đứt đánh dấu bậc một ở tốc độ có xác suất lớn nhất, $\pm\qty{31.2}{\micro m}$. (b) Chùm khi đã bỏ cách tử ra, số đếm trong $\qty{1}{s}$.
 :::
 
 ::: example ex:dbw-c60-peaks (Bậc một rơi vào đâu)

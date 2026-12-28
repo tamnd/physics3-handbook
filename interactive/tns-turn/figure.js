@@ -90,13 +90,13 @@ phbFigure("tns-turn", (function () {
       out.push(tx("lab vel", tipx + 9 * lo, tipy - 2, "v", lo > 0 ? "start" : "end"));
       // the table rho v'_i v'_j in pascals and its trace
       var X0 = 274, X1 = 332, Y0 = 70, p = [RHO * c[0] * c[0], m.p12, m.p12, RHO * c[1] * c[1]];
-      out.push(tx("lab", (X0 + X1) / 2, Y0 - 30, "ρ" + vname("i") + vname("j") + " (Pa)"));
+      out.push(tx("lab", (X0 + X1) / 2, Y0 - 30, "ρ" + vname("i") + '<tspan dy="-3">\u200b</tspan>' + vname("j") + '<tspan dy="-3">\u00a0(Pa)</tspan>'));
       out.push('<polyline class="line" points="' + f(X0 - 22) + "," + f(Y0 - 14) + " " + f(X0 - 26) + "," +
         f(Y0 - 14) + " " + f(X0 - 26) + "," + f(Y0 + 30) + " " + f(X0 - 22) + "," + f(Y0 + 30) + '"/>');
       out.push('<polyline class="line" points="' + f(X1 + 22) + "," + f(Y0 - 14) + " " + f(X1 + 26) + "," +
         f(Y0 - 14) + " " + f(X1 + 26) + "," + f(Y0 + 30) + " " + f(X1 + 22) + "," + f(Y0 + 30) + '"/>');
-      out.push(tx("num", X0, Y0, tr.num(c0(p[0]), 1)), tx("num", X1, Y0, tr.num(p[1], 1)));
-      out.push(tx("num", X0, Y0 + 22, tr.num(p[2], 1)), tx("num", X1, Y0 + 22, tr.num(c0(p[3]), 1)));
+      out.push(tx("num", X0, Y0, tr.num(c0(p[0]), 1)), tx("num", X1, Y0, tr.num(p[1], 1).replace("-", "\u2212")));
+      out.push(tx("num", X0, Y0 + 22, tr.num(p[2], 1).replace("-", "\u2212")), tx("num", X1, Y0 + 22, tr.num(c0(p[3]), 1)));
       out.push(tx("lab", (X0 + X1) / 2, Y0 + 56, (vi ? "vết " : "trace ") + tr.num(m.tr, 1)));
       out.push(tx("lab", (X0 + X1) / 2, Y0 + 80, (vi ? "độ dài " : "length ") + tr.num(m.speed, 2) + " m/s"));
       return out.join("");

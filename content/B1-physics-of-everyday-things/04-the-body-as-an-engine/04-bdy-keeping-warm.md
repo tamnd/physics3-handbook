@@ -125,7 +125,7 @@ At $\qty{-10}{°C}$ and a wind of $\qty{30}{km/h}$, $u^{0.16} = 30^{0.16} = 1.72
 The wind chill $T_\mathrm{wc}$ against the wind speed $v_{10}$ at $\qty{10}{m}$ height, by @eq:bdy-wind-chill, for air at $0$, $-10$, $-20$ and $\qty{-30}{°C}$ [@eccc2023windchill]. The formula holds from $\qty{5}{km/h}$ and for air at or below $\qty{0}{°C}$. The dot marks $\qty{-19.5}{°C}$ at $\qty{-10}{°C}$ and $\qty{30}{km/h}$.
 :::
 
-The wind chill is not the temperature of anything. A wet towel, a car or a bottle of water in the wind cools faster, but never below the temperature of the air, unless water evaporates from it. The wind chill describes the rate of heat loss of bare skin, through the temperature of calm air that would give the same loss.
+The wind chill is not the temperature of anything. A stone, a car or a bottle of water in the wind cools faster, but never below the temperature of the air, unless water evaporates from it. The wind chill describes the rate of heat loss of bare skin, through the temperature of calm air that would give the same loss.
 
 ::: check chk:bdy-keeping-warm
 1. Name the three ways in which heat leaves the skin, and say which of them still works when the air is warmer than the skin.

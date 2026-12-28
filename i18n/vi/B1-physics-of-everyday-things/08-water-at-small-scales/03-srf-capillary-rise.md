@@ -30,7 +30,7 @@ Young đã viết sự cân bằng này năm 1805 [@young1805]. Nếu chất r�
 |:---|---:|
 | nước và thủy tinh | 0 |
 | rượu etylic và thủy tinh | 0 |
-| dầu hỏa và thủy tinh | 26 |
+| dầu hoả và thủy tinh | 26 |
 | nước và bạc | 90 |
 | nước và sáp parafin | 107 |
 | thủy ngân và thủy tinh | 140 |

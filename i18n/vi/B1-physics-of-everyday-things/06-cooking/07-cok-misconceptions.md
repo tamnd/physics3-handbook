@@ -25,7 +25,7 @@ Người nấu học thời gian nấu từ công thức và từ thói quen, v�
 :::
 
 ::: misconception mis:cok-radiation (Vi sóng làm thức ăn bị nhiễm phóng xạ)
-"Thức ăn từ lò vi sóng bị nhiễm phóng xạ, hoặc các phân tử của nó bị bẻ gãy." Sóng mang năng lượng trong các photon $\const{h} \times \qty{2.45e9}{Hz} = \qty{1.62e-24}{J}$, khoảng $\qty{1e-5}{eV}$. Để bẻ gãy một liên kết hóa học cần từ khoảng $\qty{1}{eV}$ trở lên [@vollmer2004]. Vì thế sóng không bẻ gãy được liên kết, càng không thay đổi được hạt nhân. Chúng làm ấm nước trong thức ăn, như bếp đun vẫn làm (@sec:cok-microwave). Khi lò dừng, không còn sóng nào trong thức ăn.
+"Thức ăn từ lò vi sóng bị nhiễm phóng xạ, hoặc các phân tử của nó bị bẻ gãy." Sóng mang năng lượng trong các photon $\const{h} \times \qty{2.45e9}{Hz} = \qty{1.62e-24}{J}$, khoảng $\qty{1e-5}{eV}$. Để bẻ gãy một liên kết hoá học cần từ khoảng $\qty{1}{eV}$ trở lên [@vollmer2004]. Vì thế sóng không bẻ gãy được liên kết, càng không thay đổi được hạt nhân. Chúng làm ấm nước trong thức ăn, như bếp đun vẫn làm (@sec:cok-microwave). Khi lò dừng, không còn sóng nào trong thức ăn.
 :::
 
 ::: misconception mis:cok-cold-metal (Thìa kim loại lạnh hơn thìa gỗ)

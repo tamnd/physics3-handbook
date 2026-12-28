@@ -112,7 +112,7 @@ Step 6 shows how the speed varies. With $w = \qty{7.059}{m/s}$ and $d = \qty{5.3
 Fizeau ended his paper in favour of Fresnel's law. Michelson and Morley repeated the test with tubes \qty{28}{mm} wide and up to \qty{6}{m} long. With the speed on the axis they found $f = 0.434$, with a possible error of 0.02, against $1 - 1/n^2 = 0.437$ [@michelson1886]. The ether behind Fresnel's picture did not survive, but the law did, as a case of the addition of velocities.
 
 ::: figure fig:lrt-fizeau-shift {fig=r1-04-fizeau-shift width=1 interactive=lrt-fizeau}
-The double shift of the fringes against the speed of the water. Each prediction grows in proportion to the speed. At \qty{7.059}{m/s} it has the value of Fizeau's paper: zero for an ether at rest, 0.40 for the drag of Fresnel and of relativity, and 0.92 for the full drag. The observation, 0.46, is the mean of nineteen readings. The range from the last printed digit, 0.45 to 0.47, is smaller than the dot.
+The double shift of the fringes against the speed of the water. Each prediction grows in proportion to the speed, and its line runs on to \qty{8}{m/s}. At \qty{7.059}{m/s} it has the value of Fizeau's paper: zero for an ether at rest, 0.40 for the drag of Fresnel and of relativity, and 0.92 for the full drag. The observation, 0.46, is the mean of nineteen readings. It is drawn as a small open dot between two wide caps, at 0.45 and 0.47, the range from the last printed digit.
 :::
 
 ::: check chk:lrt-fizeau

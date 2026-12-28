@@ -27,7 +27,7 @@ Dùng các quy tắc của @sec:tns-index. (a) Chứng minh rằng $\varepsilon_
 :::
 
 ::: exercise exr:tns-storm-spin {level=1 kind=computation}
-Thành phần thẳng đứng của rota vận tốc mặt đất là $2\Omega\sin\lambda$, với $\Omega = \qty{7.292e-5}{rad/s}$. (a) Tính nó ở Sydney, tại vĩ độ $33{,}9^\circ$ nam, và tại vĩ độ $5^\circ$ bắc. (b) Dấu của nó ở Sydney cho biết các cơn bão ở đó xoay theo chiều nào? (c) Một cơn bão hút không khí từ một vòng tròn đường kính \qty{500}{km} vào một vòng tròn đường kính \qty{50}{km}. Nếu không khí giữ nguyên mômen động lượng đối với tâm, thì tốc độ xoay của nó tăng lên bao nhiêu lần?
+Thành phần thẳng đứng của rôta vận tốc mặt đất là $2\Omega\sin\lambda$, với $\Omega = \qty{7.292e-5}{rad/s}$. (a) Tính nó ở Sydney, tại vĩ độ $33{,}9^\circ$ nam, và tại vĩ độ $5^\circ$ bắc. (b) Dấu của nó ở Sydney cho biết các cơn bão ở đó xoay theo chiều nào? (c) Một cơn bão hút không khí từ một vòng tròn đường kính \qty{500}{km} vào một vòng tròn đường kính \qty{50}{km}. Nếu không khí giữ nguyên mômen động lượng đối với tâm, thì tốc độ xoay của nó tăng lên bao nhiêu lần?
 :::
 
 ## Quay các trục

@@ -102,11 +102,11 @@ phbFigure("tns-cut", (function () {
       [-50, 200, 450].forEach(function (s) {
         out.push(ln("tick", X(s), CY - 3, X(s), CY + 3));
         var an = s < 0 ? "end" : (s > 300 ? "start" : "middle"), dx = s < 0 ? -3 : (s > 300 ? 3 : 0);
-        out.push(tx("num", X(s) + dx, CY + 13, tr.num(s, 0), an));
+        out.push(tx("num", X(s) + dx, CY + 13, tr.num(s, 0).replace("-", "\u2212"), an));
       });
       [-250, 250].forEach(function (s) {
         out.push(ln("tick", MX - 3, Y(s), MX + 3, Y(s)));
-        out.push(tx("num", MX - 5, Y(s) + 3.5, tr.num(s, 0), "end"));
+        out.push(tx("num", MX - 5, Y(s) + 3.5, tr.num(s, 0).replace("-", "\u2212"), "end"));
       });
       out.push(tx("lab", X(540), CY - 7, SN, "end"), tx("lab", MX + 7, Y(310) + 8, TAU, "start"));
       out.push(tx("num", W - 6, 14, vi ? "đơn vị MPa" : "in MPa", "end"));

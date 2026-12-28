@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-02-chi2-bias.py in Vietnamese.
+'Neyman': 'Neyman'
+'Pearson': 'Pearson'
+'Poisson': 'Poisson'
+'A graph of the mean estimate divided by the true level, from 0.7 to 2.4, against the true level b on a logarithmic axis from 0.5 to 20 counts per bin. A dashed curve, Neyman, starts at 2.3, falls below 1 near b equal to 1.5, reaches about 0.8 at 5 and climbs back toward 1. A dotted curve, Pearson, starts at 1.7 and falls slowly toward 1, staying above it. A solid curve, Poisson, lies on 1 everywhere.': 'Một đồ thị của ước lượng trung bình chia cho mức thật, từ 0,7 đến 2,4, theo mức thật b trên một trục logarit từ 0,5 đến 20 số đếm mỗi khoảng. Một đường nét đứt, Neyman, bắt đầu ở 2,3, xuống dưới 1 gần b bằng 1,5, chạm khoảng 0,8 ở 5 rồi leo dần về 1. Một đường chấm chấm, Pearson, bắt đầu ở 1,7 và giảm chậm về 1, luôn ở trên nó. Một đường liền, Poisson, nằm trên 1 ở mọi nơi.'

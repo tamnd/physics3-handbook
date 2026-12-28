@@ -42,12 +42,12 @@ $$ f_1 = \frac{v}{2L_\mathrm{eff}} = \frac{\qty{343}{m/s}}{2 \times \qty{0.6114}
 The closed pipe has one open end, so $L_\mathrm{eff} = \qty{0.6057}{m}$, and @eq:mus-closed-pipe gives
 $$ f_1 = \frac{v}{4L_\mathrm{eff}} = \frac{\qty{343}{m/s}}{4 \times \qty{0.6057}{m}} = \qty{142}{Hz} . $$
 
-*Check.* Without the corrections the two notes would be $\qty{286}{Hz}$ and $\qty{143}{Hz}$. The correction lowers the open pipe by 1.9 percent, about a third of a fret, which a player hears. The closed pipe is a little more than an octave below the open one, because it has only one end to correct.
+*Check.* Without the corrections the two notes would be $\qty{286}{Hz}$ and $\qty{143}{Hz}$. The correction lowers the open pipe by 1.9 percent, about a third of a fret, which a player hears. The closed pipe is a little less than an octave below the open one, $281/142 = 1.98$. It has only one end to correct, so the correction lowers it less.
 :::
 
 ## The flute and the clarinet
 
-A concert flute is about $\qty{0.67}{m}$ long, and its lowest note is C4, at $\qty{262}{Hz}$. The player blows across the mouth hole, which is open to the room, and the far end is open too. So the flute is an open pipe, and it has all the harmonics. An open pipe of its length gives $\qty{252}{Hz}$, within 4 percent of the real note. The shape of the head and of the mouth hole makes up the rest.
+A concert flute is about $\qty{0.67}{m}$ long, and its lowest note is C4, at $\qty{262}{Hz}$. The player blows across the mouth hole, which is open to the room, and the far end is open too. So the flute is an open pipe, and it has all the harmonics. Give it the bore of @ex:mus-flute, of radius $\qty{9.5}{mm}$, with its two end corrections. Then an open pipe of its length gives $\qty{252}{Hz}$, within 4 percent of the real note. The shape of the head and of the mouth hole makes up the rest.
 
 A clarinet is about as long, but its lowest note is near $\qty{147}{Hz}$, far below the flute. The reed at the top closes the pipe for most of each cycle, so the clarinet acts as a pipe closed at one end. Its low notes are strong in the odd harmonics and weak in the even ones, as @eq:mus-closed-pipe says. That is part of why a clarinet sounds hollow and dark next to a flute.
 

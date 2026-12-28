@@ -1,0 +1,12 @@
+source: content/M3-analytical-mechanics/04-symmetry-and-conservation/chapter.yaml
+source_hash: "89272f58"
+translator: agent
+reviewed_by: ""
+title: Đối xứng và bảo toàn
+budget: 34
+concepts: [generalized-momentum, cyclic-coordinate, energy-function, noethers-theorem]
+figures: [m3-04-opening, m3-04-predict, m3-04-bowl, m3-04-bowl-ueff, m3-04-polar, m3-04-shift, m3-04-slope, m3-04-turn, m3-04-cone, m3-04-hoop-energy, m3-04-family, m3-04-boost, m3-04-oscillator, m3-04-lab-setup, m3-04-fork, m3-04-exr-hole, m3-04-exr-helix, m3-04-exr-rod, m3-04-exr-lissajous, m3-04-exr-camera, m3-04-exr-band]
+interactive: [noe-bowl, noe-hoop, noe-symmetry]
+sims: []
+data: []
+sources: [taylor2005, landau1976, goldstein2002classical, jose1998, kepler1609, newton1687, noether1918]

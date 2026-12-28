@@ -1,0 +1,10 @@
+# The labels of figs/E2/e2-02-lumped-map.py in Vietnamese.
+'A graph with the frequency on a logarithmic axis from 10 hertz to 10 gigahertz and the size of a circuit on a logarithmic axis from 1 centimetre to 3000 kilometres. A straight line falls from the top left to the bottom right: the size of a tenth of a wavelength in a cable. The region below it is marked lumped, the region above it waves. Below the line are the wiring of a house at 50 hertz, the speaker cable at 20 kilohertz and the breadboard at 20 kilohertz. Above the line are the antenna cable at 100 megahertz, a board track at 350 megahertz and a power line of 1000 kilometres at 50 hertz.': 'Một đồ thị có tần số trên một trục logarit từ 10 héc đến 10 gigahéc và kích thước của mạch trên một trục logarit từ 1 xentimét đến 3000 kilômét. Một đường thẳng đi xuống từ góc trên bên trái đến góc dưới bên phải: đó là độ dài một phần mười bước sóng trong cáp. Vùng dưới đường thẳng được ghi là thông số tập trung, vùng trên ghi là sóng. Dưới đường thẳng có hệ thống dây điện trong nhà ở 50 héc, cáp loa ở 20 kilôhéc và bảng cắm ở 20 kilôhéc. Trên đường thẳng có cáp ăng-ten ở 100 megahéc, một đường mạch in ở 350 megahéc và một đường dây tải điện dài 1000 kilômét ở 50 héc.'
+'house wiring': 'dây điện trong nhà'
+'power line': 'đường dây tải điện'
+'speaker cable': 'cáp loa'
+'breadboard': 'bảng cắm'
+'antenna cable': 'cáp ăng-ten'
+'board track': 'đường mạch in'
+'lumped': 'thông số tập trung'
+'waves': 'sóng'

@@ -4197,6 +4197,204 @@
   unit: 1/m
   home: E3/09-fabry-perot
 
+# E3 chapter 10, Diffraction
+
+- symbol: '\lambda'
+  name: wavelength of the light
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'k'
+  name: wavenumber of the light
+  dim: L^-1
+  unit: 1/m
+  home: E3/10-diffraction
+- symbol: 'E_A'
+  name: field of the light in an opening
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E_P'
+  name: field at a point beyond an opening
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E'
+  name: field of the diffracted light
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'E_0'
+  name: field straight ahead of an opening
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/10-diffraction
+- symbol: 'A'
+  name: area of an opening
+  dim: L^2
+  unit: m^2
+  home: E3/10-diffraction
+- symbol: 'r'
+  name: distance from a point of an opening
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\chi'
+  name: angle from the normal of an opening
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: 'K'
+  name: obliquity factor
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'L'
+  name: distance from an opening to the screen
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'b'
+  name: half-width of a slit or radius of a round hole
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'N_\mathrm{F}'
+  name: Fresnel number
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'x'''
+  name: place across a slit
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'X'
+  name: distance from the axis on a screen
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'f'
+  name: focal length of a lens
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'a'
+  name: width of a slit
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\theta'
+  name: angle of a far point from the axis
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: '\beta'
+  name: half phase across a slit
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: 'I'
+  name: irradiance of the diffracted light
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/10-diffraction
+- symbol: 'I_0'
+  name: irradiance straight ahead of an opening
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/10-diffraction
+- symbol: 'm'
+  name: order of a zero
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'y'
+  name: height of a point on the wall
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'W'
+  name: width of the central band
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'a_x'
+  name: width of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'a_y'
+  name: height of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: '\theta_x'
+  name: angle of a far point to the side
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: '\theta_y'
+  name: angle of a far point upwards
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: '\beta_x'
+  name: half phase across the width of a rectangular hole
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: '\beta_y'
+  name: half phase across the height of a rectangular hole
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: 'D'
+  name: diameter of a round hole
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 'u'
+  name: variable of the Airy pattern
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: '\theta_1'
+  name: angle of the first dark ring
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: '\theta_\mathrm{R}'
+  name: Rayleigh angle of an opening
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: '\alpha'
+  name: half-angle of the cone of an objective
+  dim: 1
+  unit: rad
+  home: E3/10-diffraction
+- symbol: 'n'
+  name: refractive index between the object and the objective
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: '\mathrm{NA}'
+  name: numerical aperture of an objective
+  dim: 1
+  unit: 1
+  home: E3/10-diffraction
+- symbol: 'd_\mathrm{min}'
+  name: smallest distance that a microscope resolves
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+- symbol: 's'
+  name: distance between two lights
+  dim: L
+  unit: m
+  home: E3/10-diffraction
+
 # A1 Astronomy
 
 - symbol: h
@@ -8195,3 +8393,143 @@
   dim: L^3 M T^-2
   unit: J m
   home: Q2/03-scattering-and-tunnelling
+- symbol: 'G'
+  name: exponent of the transmission through a hill
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_1'
+  name: inner turning point of a hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'x_2'
+  name: outer turning point of a hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\kappa_\mathrm{m}'
+  name: largest constant of the tail in a hill
+  dim: L^-1
+  unit: 1/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'b'
+  name: half of the width of a hill at its foot
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'c'
+  name: half of the width of a hill at the energy of the particle
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'Q'
+  name: energy that an alpha decay sets free
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_1'
+  name: inner turning point of the nuclear hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_2'
+  name: outer turning point of the nuclear hill
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_0'
+  name: constant of the nuclear radius
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\beta_1'
+  name: angle with the cosine of the root of r_1 over r_2
+  dim: 1
+  unit: 1
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 't_{1/2}'
+  name: half-life of an alpha decay
+  dim: T
+  unit: s
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 's'
+  name: distance between two pieces of metal
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\mathcal{E}'
+  name: field strength at the surface of a metal
+  dim: L M T^-3 I^-1
+  unit: V/m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: '\sigma_x'
+  name: width of a packet in front of a barrier
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'd'
+  name: gap between a prism and a lens
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'y'
+  name: distance from the middle of a dark spot
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'R_\mathrm{L}'
+  name: radius of curvature of the face of a lens
+  dim: L
+  unit: m
+  home: Q2/03-scattering-and-tunnelling
+- symbol: 'r_\mathrm{e}'
+  name: bond length of a molecule
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'k'
+  name: stiffness of the spring between two atoms
+  dim: M T^-2
+  unit: N/m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\mu'
+  name: reduced mass of a molecule
+  dim: M
+  unit: kg
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\omega'
+  name: angular frequency of an oscillator
+  dim: T^-1
+  unit: 1/s
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'x_0'
+  name: length of an oscillator
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\xi'
+  name: distance in units of the length of the oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: '\varepsilon'
+  name: energy in steps of the oscillator
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'E_n'
+  name: levels of the oscillator
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'A_n'
+  name: turning distance of a ball on a spring
+  dim: L
+  unit: m
+  home: Q2/04-the-harmonic-oscillator
+- symbol: 'P_\mathrm{out}'
+  name: chance to be beyond the turning points
+  dim: 1
+  unit: 1
+  home: Q2/04-the-harmonic-oscillator

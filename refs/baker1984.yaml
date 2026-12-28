@@ -1,0 +1,12 @@
+key: baker1984
+type: article
+authors: [Steve Baker, Robert D. Cousins]
+title: Clarification of the Use of Chi-Square and Likelihood Functions in Fits to Histograms
+journal: Nuclear Instruments and Methods in Physics Research
+volume: 221
+number: 2
+year: 1984
+pages: 437-442
+doi: 10.1016/0167-5087(84)90016-4
+open: false
+note: Shows the bias of the Neyman and Pearson chi-square in fits to histograms with few counts a bin and proposes the Poisson likelihood ratio as the quantity to minimise. F6 Chapter 2 cites it for the three rules of a histogram fit.

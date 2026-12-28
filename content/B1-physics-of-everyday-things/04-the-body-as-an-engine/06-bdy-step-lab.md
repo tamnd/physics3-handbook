@@ -18,7 +18,7 @@ Use a step that does not slide or tip, and wear shoes with a firm sole. Keep a r
 1. *Rest.* Sit quietly for five minutes, then measure the heart rate $f_\mathrm{rest}$ while still seated.
 2. *Walk.* Walk briskly on the level path for three minutes at $\qty{100}{m}$ a minute, $\qty{6.0}{km/h}$. Measure the heart rate $f_\mathrm{walk}$ at once when you stop. Sit and rest until your heart rate is back near $f_\mathrm{rest}$.
 3. *Step.* Set the metronome to 96 beats a minute. On four beats step up with one foot, up with the other, down with the first, down with the other. That is 24 climbs a minute. Step for three minutes, 72 climbs, then stand still and measure the heart rate $f_\mathrm{step}$ at once.
-4. *Recovery.* Sit down and measure the heart rate every $\qty{30}{s}$ for five minutes.
+4. *Recovery.* Sit down and measure the heart rate every $\qty{30}{s}$ for the first two minutes, and then every minute up to five minutes.
 
 To measure the heart rate, hold a fingertip on the camera and the flash for $\qty{15}{s}$. The light that comes back through the finger grows dimmer at each beat, when blood fills the small vessels (@fig:bdy-lab-ppg). Or count the pulse at the wrist for $\qty{15}{s}$ and multiply by 4.
 

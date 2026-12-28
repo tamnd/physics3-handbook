@@ -1,0 +1,49 @@
+# Chapter 5, fig:qdr-errors. The trapezoid rule and Simpson's rule for the integral of sin over [0, pi] = 2
+# (sec:qdr-gauss). The slider sets n, the number of panels, from 2 to 32 in steps of 2. The readout gives the number of
+# correct digits of each rule, -lg(|error|/2), with the errors of Trapezoid and Simpson of examples/F5/quad:
+# -1.039e-01 and 4.560e-03 at n = 4, as in ExampleTrapezoid. The say is coarse for n up to 4, mid from 6 to 12 and
+# fine from 14 on. The check values come from the same rules in Python.
+inputs:
+  - key: n
+    label:
+      en: "Panels: <var>n</var>"
+      vi: "Số khoảng: <var>n</var>"
+    min: 2
+    max: 32
+    step: 2
+    start: 4
+readout:
+  - key: dt
+    label:
+      en: "correct digits, trapezoid"
+      vi: "số chữ số đúng, hình thang"
+    digits: 1
+  - key: ds
+    label:
+      en: "correct digits, Simpson"
+      vi: "số chữ số đúng, Simpson"
+    digits: 1
+say:
+  coarse:
+    en: "With so few panels the chords cut well inside the arch. Simpson's parabolas, through the same values, give about twice as many correct digits."
+    vi: "Với ít khoảng như vậy, các dây cung nằm khá sâu bên trong vòm. Các parabol của Simpson, đi qua cùng các giá trị ấy, cho số chữ số đúng nhiều gấp khoảng hai lần."
+  mid:
+    en: "Each doubling of n makes the trapezoid error about 4 times smaller and the Simpson error about 16 times smaller."
+    vi: "Mỗi lần tăng gấp đôi n, sai số hình thang giảm khoảng 4 lần và sai số Simpson giảm khoảng 16 lần."
+  fine:
+    en: "The slivers are now hard to see. A doubling of n adds about 0.6 digits to the trapezoid rule and 1.2 to Simpson's rule."
+    vi: "Giờ các phần tô khó thấy. Mỗi lần tăng gấp đôi n thêm khoảng 0,6 chữ số đúng cho quy tắc hình thang và 1,2 cho quy tắc Simpson."
+checks:
+  # the start, 4 panels, as in fig:qdr-rules
+  - in: {}
+    out: {dt: 1.3, ds: 2.6, say: coarse}
+  - in: {n: 2}
+    out: {dt: 0.7, ds: 1.3, say: coarse}
+  - in: {n: 8}
+    out: {dt: 1.9, ds: 3.9, say: mid}
+  - in: {n: 12}
+    out: {dt: 2.2, ds: 4.6, say: mid}
+  - in: {n: 16}
+    out: {dt: 2.5, ds: 5.1, say: fine}
+  - in: {n: 32}
+    out: {dt: 3.1, ds: 6.3, say: fine}

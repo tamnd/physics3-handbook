@@ -46,10 +46,10 @@ Treo trên hai sợi chỉ, chiếc điện thoại xoắn quanh một trục th
 $$ I_{\hat{n}} = \sum m\,(r^2\,n_in_j\,\delta_{ij} - n_ix_i\,x_jn_j) = n_i\,I_{ij}\,n_j = \hat{\mathbf{n}}\cdot\mathsf{I}\,\hat{\mathbf{n}} . $$ {#eq:tns-moment-axis}
 Trong hệ các trục chính, nó có dạng $I_{\hat{n}} = I_1n_1^2 + I_2n_2^2 + I_3n_3^2$. Đây chính là mômen đối với trục $x'_1$ của một hệ trục đã xoay bất kì, tức $I'_{11}$ trong @eq:tns-tensor-rule, vì hàng đầu tiên của $\mathsf{R}$ là $\hat{\mathbf{n}}$. Mômen đối với một trục nghiêng là trung bình có trọng số của các mômen chính, với trọng số là bình phương các côsin chứ không phải các góc.
 
-Quy tắc này có một hình ảnh. Theo mỗi hướng $\hat{\mathbf{n}}$ từ tâm, đánh dấu điểm cách tâm $1/\sqrt{I_{\hat{n}}}$. Các điểm ấy nằm trên mặt $x_iI_{ij}x_j = 1$, một elipxôit có các trục dọc theo các trục chính, gọi là elipxôit quán tính (@fig:tns-ellipse). Nó dài nhất theo trục có mômen nhỏ nhất. Với chiếc điện thoại, một tấm mỏng, mặt cắt của elipxôit theo mặt màn hình có hai trục với tỉ số $\sqrt{I_2/I_1} = 2{,}05$, gần bằng tỉ số $2{,}06$ của hai cạnh điện thoại.
+Quy tắc này có một hình ảnh. Theo mỗi hướng $\hat{\mathbf{n}}$ từ tâm, đánh dấu điểm cách tâm $1/\sqrt{I_{\hat{n}}}$. Các điểm ấy nằm trên mặt $x_iI_{ij}x_j = 1$, một elipxoit có các trục dọc theo các trục chính, gọi là elipxoit quán tính (@fig:tns-ellipse). Nó dài nhất theo trục có mômen nhỏ nhất. Với chiếc điện thoại, một tấm mỏng, mặt cắt của elipxoit theo mặt màn hình có hai trục với tỉ số $\sqrt{I_2/I_1} = 2{,}05$, gần bằng tỉ số $2{,}06$ của hai cạnh điện thoại.
 
 ::: figure fig:tns-ellipse {fig=f4-12-ellipse width=0.8}
-Elip quán tính của chiếc điện thoại trong mặt phẳng màn hình, tức mặt cắt của elipxôit $x_iI_{ij}x_j = 1$, vẽ chồng lên đường viền của điện thoại. Theo mỗi trục qua tâm, bán kính của nó bằng $1/\sqrt{I_{\hat{n}}}$: dài nhất dọc theo cạnh dài, nơi mômen nhỏ nhất, và ngắn hơn $2{,}05$ lần dọc theo cạnh ngắn. Dọc theo đường chéo của mặt, bán kính bằng $1/\sqrt{\qty{1.19e-4}{kg m^2}}$, nên nó cho mômen của @ex:tns-phone.
+Elip quán tính của chiếc điện thoại trong mặt phẳng màn hình, tức mặt cắt của elipxoit $x_iI_{ij}x_j = 1$, vẽ chồng lên đường viền của điện thoại. Theo mỗi trục qua tâm, bán kính của nó bằng $1/\sqrt{I_{\hat{n}}}$: dài nhất dọc theo cạnh dài, nơi mômen nhỏ nhất, và ngắn hơn $2{,}05$ lần dọc theo cạnh ngắn. Dọc theo đường chéo của mặt, bán kính bằng $1/\sqrt{\qty{1.19e-4}{kg m^2}}$, nên nó cho mômen của @ex:tns-phone.
 :::
 
 ::: example ex:tns-phone (Quán tính của một chiếc điện thoại)

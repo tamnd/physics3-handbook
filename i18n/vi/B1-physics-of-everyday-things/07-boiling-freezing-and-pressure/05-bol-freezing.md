@@ -26,9 +26,9 @@ Muối làm được điều mà áp suất không làm được. Nước biển
 Nước đá và nước ở điểm nóng chảy, vẽ bằng các chấm, không theo tỉ lệ. (a) Nước tinh khiết: mỗi giây có bao nhiêu phân tử nhập vào nước đá thì có bấy nhiêu phân tử rời đi. (b) Nước muối: các ion chiếm một số chỗ trong chất lỏng, nên ít phân tử nước tới được nước đá hơn, và số rời đi nhiều hơn số nhập vào.
 :::
 
-Giờ hãy hòa tan một ít muối. Mỗi hạt muối tách thành các ion natri và clo, lan ra khắp nước. Chúng chiếm một số chỗ sát nước đá, nên mỗi giây có ít phân tử nước tới đó hơn. Bản thân nước đá không chứa muối, và các phân tử rời khỏi nó nhanh như trước. Số rời đi nhiều hơn số nhập vào, và nước đá tan. Muốn dừng sự tan, ta phải làm chậm sự rời đi, tức là làm lạnh. Điểm đông đặc hạ xuống cho tới khi hai dòng lại bằng nhau.
+Giờ hãy hoà tan một ít muối. Mỗi hạt muối tách thành các ion natri và clo, lan ra khắp nước. Chúng chiếm một số chỗ sát nước đá, nên mỗi giây có ít phân tử nước tới đó hơn. Bản thân nước đá không chứa muối, và các phân tử rời khỏi nó nhanh như trước. Số rời đi nhiều hơn số nhập vào, và nước đá tan. Muốn dừng sự tan, ta phải làm chậm sự rời đi, tức là làm lạnh. Điểm đông đặc hạ xuống cho tới khi hai dòng lại bằng nhau.
 
-Độ hạ phụ thuộc vào số hạt được hòa tan, không phụ thuộc vào chúng là hạt gì. Gọi $b$ là lượng chất tan, tính bằng mol, trong mỗi kilôgam nước. Mỗi đơn vị công thức vỡ thành $i$ hạt, nên $i = 2$ với muối ăn. Với dung dịch loãng, sự cân bằng của hai dòng cho
+Độ hạ phụ thuộc vào số hạt được hoà tan, không phụ thuộc vào chúng là hạt gì. Gọi $b$ là lượng chất tan, tính bằng mol, trong mỗi kilôgam nước. Mỗi đơn vị công thức vỡ thành $i$ hạt, nên $i = 2$ với muối ăn. Với dung dịch loãng, sự cân bằng của hai dòng cho
 $$ \Delta T_\mathrm{f} = i K_\mathrm{f}\, b , \qquad K_\mathrm{f} = \frac{R T_\mathrm{f}^2}{L_\mathrm{f}} , $$ {#eq:bol-freezing}
 trong đó $T_\mathrm{f} = \qty{273.15}{K}$ là điểm đông đặc của nước tinh khiết và $\Delta T_\mathrm{f}$ là độ hạ dưới điểm ấy. Bạn có thể suy ra nó từ áp suất hơi ở @exr:bol-freezing-derive. Với $L_\mathrm{f} = \qty{334}{kJ/kg}$, $K_\mathrm{f} = \qty{1.857}{K kg/mol}$.
 
@@ -48,7 +48,7 @@ Khi đó $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{0.900
 *Kiểm tra.* Ở 5 phần trăm, mô hình thấp hơn dữ liệu $\qty{0.3}{K}$, sai khoảng một phần mười. Các ion hút lẫn nhau, nên mỗi đơn vị muối tác dụng như ít hơn hai hạt tự do. Quy tắc này được lập cho dung dịch loãng, và 5 phần trăm thì không loãng.
 :::
 
-@tbl:bol-brine đặt mô hình cạnh dữ liệu trên cả khoảng nồng độ. Tới 10 phần trăm, độ hạ theo mô hình lớn hơn dữ liệu khoảng một phần mười. Giữa 15 và 20 phần trăm hai bên cắt nhau, và trên đó dữ liệu xuống thấp hơn mô hình. Trong nước muối đặc, mỗi ion giữ quanh mình một lớp vỏ phân tử nước. Chỗ nước ấy không còn tự do, nên muối tác dụng như thể nó được hòa tan trong ít nước hơn.
+@tbl:bol-brine đặt mô hình cạnh dữ liệu trên cả khoảng nồng độ. Tới 10 phần trăm, độ hạ theo mô hình lớn hơn dữ liệu khoảng một phần mười. Giữa 15 và 20 phần trăm hai bên cắt nhau, và trên đó dữ liệu xuống thấp hơn mô hình. Trong nước muối đặc, mỗi ion giữ quanh mình một lớp vỏ phân tử nước. Chỗ nước ấy không còn tự do, nên muối tác dụng như thể nó được hoà tan trong ít nước hơn.
 
 : Điểm đông đặc của nước muối theo @eq:bol-freezing và theo dữ liệu [@bodnar1993]. {#tbl:bol-brine}
 
@@ -79,7 +79,7 @@ Sự tan cần $L_\mathrm{f}$ cho mỗi kilôgam, và không có gì từ bên n
 Điểm đông đặc của nước muối theo lượng muối tính theo khối lượng. Đường liền là đường khớp với dữ liệu đo [@bodnar1993], và đường nét đứt là mô hình của @eq:bol-freezing. Đường cong kết thúc ở điểm cùng tinh, $\qty{-21.2}{°C}$ và 23,2 phần trăm muối. Dưới đường cong, nước đá hình thành trong nước muối. Dưới đường ở $\qty{-21.2}{°C}$, cả hỗn hợp là nước đá và muối ở thể rắn.
 :::
 
-Vì vậy một hỗn hợp nước đá và muối lạnh dần về phía $\qty{-21.2}{°C}$. Trong một cái bát thật, nó dừng lại còn cách vài kelvin, vì nhiệt rò vào từ không khí và từ tay. Như thế đã đủ lạnh để làm đông kem, vốn chủ yếu là nước có đường và chất béo hòa trong đó. Cũng vật lí ấy làm sạch băng trên đường ở các nước lạnh. Muối không làm tan được nước đá dưới $\qty{-21.2}{°C}$, và ở nhiệt độ cao hơn đó một khoảng thì nó tác dụng chậm, nên khi rét đậm người ta rải cát lên đường.
+Vì vậy một hỗn hợp nước đá và muối lạnh dần về phía $\qty{-21.2}{°C}$. Trong một cái bát thật, nó dừng lại còn cách vài kelvin, vì nhiệt rò vào từ không khí và từ tay. Như thế đã đủ lạnh để làm đông kem, vốn chủ yếu là nước có đường và chất béo hoà trong đó. Cũng vật lí ấy làm sạch băng trên đường ở các nước lạnh. Muối không làm tan được nước đá dưới $\qty{-21.2}{°C}$, và ở nhiệt độ cao hơn đó một khoảng thì nó tác dụng chậm, nên khi rét đậm người ta rải cát lên đường.
 
 ::: check chk:bol-freezing
 1. Một áp suất mười atmôtphe ép lên nước đá. Điểm nóng chảy của nó thay đổi bao nhiêu, và theo chiều nào?

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/solutions.md
-source_hash: "951e5acc"
+source_hash: "f9c40520"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-wet-bend
-(a) Theo @eq:bik-min-radius với $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0{,}45 \times \const{g} \times \qty{12}{m} = \qty{52.96}{m^2/s^2}$, nên $v = \qty{7.28}{m/s}$, tức là $\qty{26.2}{km/h}$.
+(a) Theo @eq:bik-min-radius với $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0{,}45 \times \const{g} \times \qty{12}{m} = \qty{52.97}{m^2/s^2}$, nên $v = \qty{7.28}{m/s}$, tức là $\qty{26.2}{km/h}$.
 
 (b) Ở giới hạn, $\tan\phi = \mu_s = 0{,}45$ theo @eq:bik-lean-limit, nên $\phi = 24{,}2°$.
 
@@ -118,7 +118,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-velodrome
-(a) Xe đạp đứng vuông góc với đường đua khi $\phi = \beta$. Theo @eq:bik-lean, $v^2 = \const{g}R\tan\beta = \const{g} \times \qty{25}{m} \times 0{,}9004 = \qty{220.7}{m^2/s^2}$, nên $v = \qty{14.86}{m/s}$, tức là $\qty{53.5}{km/h}$. Ở tốc độ này, lực của đường đua vuông góc với mặt đường. Không cần ma sát, như ở khúc cua nghiêng của @eq:banked-curve.
+(a) Xe đạp đứng vuông góc với đường đua khi $\phi = \beta$. Theo @eq:bik-lean, $v^2 = \const{g}R\tan\beta = \const{g} \times \qty{25}{m} \times 0{,}9004 = \qty{220.8}{m^2/s^2}$, nên $v = \qty{14.86}{m/s}$, tức là $\qty{53.5}{km/h}$. Ở tốc độ này, lực của đường đua vuông góc với mặt đường. Không cần ma sát, như ở khúc cua nghiêng của @eq:banked-curve.
 
 (b) $v = \qty{40}{km/h} = \qty{11.11}{m/s}$ và $v^2 = \qty{123.5}{m^2/s^2}$. Khi đó $\tan\phi = \qty{123.5}{m^2/s^2}/(\const{g} \times \qty{25}{m}) = 0{,}504$, và $\phi = 26{,}7°$. @eq:bik-lean vẫn đúng trên đường đua nghiêng. Nó chỉ dùng tổng lực của mặt đường, và lực này luôn hướng dọc theo xe tới khối tâm.
 
@@ -126,11 +126,11 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: answer exr:bik-rider-lean
-(a) Xem gợi ý. (b) $\phi_\mathrm{b} = 36{,}4°$. (c) Khoảng $12°$, theo chiều ngược lại.
+(a) Xem gợi ý. (b) $\phi_\mathrm{b} = 36{,}4°$. (c) Khoảng $13°$, theo chiều ngược lại.
 :::
 
 ::: hint exr:bik-rider-lean
-(a) Tìm khoảng cách ngang từ khối tâm chung tới đường tiếp xúc, và độ cao của khối tâm chung. Mỗi đại lượng là trung bình của hai vật, lấy trọng số theo khối lượng. (b) Nhân ra và dùng công thức $\sin(a - b)$ để được $m_\mathrm{b}h_\mathrm{b}\sin(\phi_\mathrm{b} - \phi) = m_\mathrm{r}h_\mathrm{r}\sin(\phi - \phi_\mathrm{r})$. Ở đây $m_\mathrm{r}h_\mathrm{r}/(m_\mathrm{b}h_\mathrm{b}) = 81{,}6/6{,}6 = 12{,}36$ và $\sin 1{,}5° = 0{,}02618$. (c) Khi hiệu góc nhỏ, $\sin x \approx x$.
+(a) Tìm khoảng cách ngang từ khối tâm chung tới đường tiếp xúc, và độ cao của khối tâm chung. Mỗi đại lượng là trung bình của hai vật, lấy trọng số theo khối lượng. (b) Nhân ra và dùng công thức $\sin(a - b)$ để được $m_\mathrm{b}h_\mathrm{b}\sin(\phi_\mathrm{b} - \phi) = m_\mathrm{r}h_\mathrm{r}\sin(\phi - \phi_\mathrm{r})$. Ở đây $m_\mathrm{r}h_\mathrm{r}/(m_\mathrm{b}h_\mathrm{b}) = 81{,}6/6{,}6 = 12{,}36$ và $\sin 1{,}5° = 0{,}02618$. (c) Lấy vi phân phương trình của (b) với $\phi$ giữ cố định: $\cos(\phi_\mathrm{b} - \phi)\,\mathrm{d}\phi_\mathrm{b} = -12{,}36\cos(\phi - \phi_\mathrm{r})\,\mathrm{d}\phi_\mathrm{r}$. Góc $\phi_\mathrm{b} - \phi$ không nhỏ.
 :::
 
 ::: answer exr:bik-wide-tyre

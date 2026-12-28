@@ -1,7 +1,7 @@
 ---
 title: Chân như lò xo
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/04-jmp-legs-as-springs.md
-source_hash: "e84e11ea"
+source_hash: "9914a541"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ t_\mathrm{c} = \left( \pi + 2 \arcsin \frac{mg}{F_\mathrm{max} - mg} \right) 
 
 Pha tiếp xúc kéo dài hơn một nửa chu kì của lò xo, vì trọng lực dời tâm dao động xuống dưới điểm chạm đất. Khối lượng ở dưới điểm đó trong hơn một nửa mỗi chu kì, và chân ở trên mặt đất trong toàn bộ thời gian đó. Khi lực đỉnh lớn so với trọng lượng, arcsin nhỏ, và
 $$ t_\mathrm{c} \approx \pi \sqrt{\frac{m}{k}} , $$ {#eq:jmp-half-period}
-nửa chu kì của lò xo. Điều kiện này quan trọng. Ở $F_\mathrm{max} = 3\,mg$, arcsin là $\arcsin(1/2) = \pi/6$, và thời gian tiếp xúc chính xác bằng $4/3 = 1{,}33$ lần nửa chu kì. Ở $5\,mg$ hệ số là 1,16, và ở $10\,mg$ nó là 1,07. Với các lực của một lần nhảy lò cò hoặc một bước chạy, từ 2 tới 5 lần trọng lượng, nửa chu kì ngắn hơn thực tế từ 15 tới 30 phần trăm. Blickhan cũng đã nêu điểm này: thời gian tiếp xúc không được xác định bởi tần số riêng của lò xo, mà còn phụ thuộc vào vận tốc chạm đất [@blickhan1989].
+nửa chu kì của lò xo. Điều kiện này quan trọng. Ở $F_\mathrm{max} = 3\,mg$, arcsin là $\arcsin(1/2) = \pi/6$, và thời gian tiếp xúc chính xác bằng $4/3 = 1{,}33$ lần nửa chu kì. Ở $5\,mg$ hệ số là 1,16, và ở $10\,mg$ nó là 1,07. Với các lực của một lần nhảy lò cò hoặc một bước chạy, từ 2 tới 5 lần trọng lượng, nửa chu kì ngắn hơn thực tế từ 14 tới 50 phần trăm. Blickhan cũng đã nêu điểm này: thời gian tiếp xúc không được xác định bởi tần số riêng của lò xo, mà còn phụ thuộc vào vận tốc chạm đất [@blickhan1989].
 
 ::: example ex:jmp-contact-time (Thời gian tiếp xúc của một lần nhảy lò cò)
 Một người có khối lượng $m = \qty{70}{kg}$ nhảy lò cò trên một chân có độ cứng $k = \qty{20}{kN/m}$ và chạm đất với $v_\mathrm{l} = \qty{1.5}{m/s}$. Tìm nửa chu kì, lực đỉnh và thời gian tiếp xúc chính xác.

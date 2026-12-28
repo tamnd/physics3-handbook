@@ -63,7 +63,7 @@ Xung va chạm theo mô hình lò xo của @der:saf-spring-front cho một chi�
 Xe không thể mềm ở mọi chỗ. Người ngồi trong xe cần khoảng trống, và động cơ hay bánh xe bị đẩy vào chân sẽ làm họ bị thương. Vì vậy xe được làm thành hai phần, như @fig:saf-cell cho thấy. Đầu xe và đuôi xe là các vùng biến dạng, mềm và dài. Quanh các ghế ngồi là một khoang cứng bằng thép chắc, được làm để giữ nguyên hình dạng. Đầu xe gập lại để khoang cứng không phải gấp. Sau thử nghiệm va chạm, đầu chiếc Camry ngắn đi hơn nửa mét. Thế nhưng cả hai cửa trước vẫn đóng trong lúc va chạm và mở bình thường sau đó [@mga2017camry].
 
 ::: figure fig:saf-cell {fig=b1-12-cell width=0.9}
-Phác họa một chiếc xe nhìn từ bên cạnh, không theo tỉ lệ. Đầu xe và đuôi xe là các vùng biến dạng, gập lại khi va chạm. Khoang cứng quanh các ghế giữ nguyên hình dạng, nên người bên trong vẫn còn chỗ của mình.
+Phác hoạ một chiếc xe nhìn từ bên cạnh, không theo tỉ lệ. Đầu xe và đuôi xe là các vùng biến dạng, gập lại khi va chạm. Khoang cứng quanh các ghế giữ nguyên hình dạng, nên người bên trong vẫn còn chỗ của mình.
 :::
 
 ## Bên trong xe: dây an toàn và túi khí

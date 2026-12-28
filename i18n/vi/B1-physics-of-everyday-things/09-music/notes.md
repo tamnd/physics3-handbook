@@ -43,7 +43,7 @@ reviewed_by: ""
 
 ## Ứng dụng ngày nay
 
-- **Ứng dụng lên dây.** Một máy lên dây trên điện thoại ghi một nốt, tìm tần số cơ bản của nó và cho thấy nó cách nốt gần nhất bao xa. Người chơi guitar khi đó vặn khóa, và điều đó thay đổi lực căng như @ex:mus-ten-percent mô tả.
+- **Ứng dụng lên dây.** Một máy lên dây trên điện thoại ghi một nốt, tìm tần số cơ bản của nó và cho thấy nó cách nốt gần nhất bao xa. Người chơi guitar khi đó vặn khoá, và điều đó thay đổi lực căng như @ex:mus-ten-percent mô tả.
 - **Dây đàn.** Người làm dây ghi lực căng của mỗi dây ở nốt và chiều dài của nó, tính từ $\mu$ theo @eq:mus-fundamental, như @tbl:mus-strings làm.
 - **Đàn organ.** Một cây organ có một ống cho mỗi nốt trên mỗi bộ âm. Người làm đàn cắt mỗi ống theo chiều dài. Rồi họ lên dây nó bằng một ống bọc hay một nắp lật ở đầu hở, và điều đó thay đổi phần hiệu chỉnh đầu ống.
 - **Loa.** Nhiều thùng loa có một ống ngắn ở mặt trước. Không khí trong ống và không khí trong thùng tạo thành một bình cộng hưởng Helmholtz, và nó làm tiếng trầm mạnh thêm gần tần số của nó.
