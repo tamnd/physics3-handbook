@@ -7,6 +7,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - F5 chapter 4, "Derivatives and interpolation", part 1 (en, vi): Bolt's splits in Berlin 2009 as the problem, forward, backward and central differences with their Taylor errors and conditions, the covariance of the forward and backward speeds at 50 m, round-off and the best step, and Richardson extrapolation with its error estimate; 7 problems with answers and solutions, 4 figures, the moving figure `drv-best-step`, and Go code in `examples/F5/diff`. Part of #60 (#964).
+- F5 chapter 4, "Derivatives and interpolation", part 2 (en, vi): Lagrange interpolation with its error term, Runge's function and Chebyshev nodes, natural cubic splines and the uncertainty of a spline slope on Bolt's splits, derivatives of noisy data with the best step and a least-squares line through a window, the home lab of a phone pushed across a table (simulated readings, data set `phone-push`), and three misconceptions; 5 more problems (12 in all), 4 figures, Go code in `examples/F5/spline` and `examples/F5/diff`, and the chapter budget set to its draft of 42 pages. Part of #60 (#971).
 
 ## [0.1.27] - 2026-12-28
 
