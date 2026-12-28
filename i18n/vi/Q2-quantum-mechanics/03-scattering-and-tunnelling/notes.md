@@ -22,7 +22,7 @@ Mỗi ô của bộ nhớ flash giữ điện tích của nó sau một lớp ox
 
 Điôt hai rào là những nguồn nhỏ nhất của sóng có tần số gần $\qty{1}{THz}$. Sóng như thế đi xuyên qua vải và giấy, và người ta đang dùng chúng để làm máy quét và đường truyền vô tuyến nhanh [@asada2021].
 
-Gương cho nơtron dùng cái bậc của @sec:tnl-step. Đối với một nơtron chậm, một miếng niken là một bậc cao khoảng một phần tư microelectronvôn. Một nơtron tới với góc nhỏ có ít năng lượng hơn thế theo hướng vuông góc với bề mặt, nên nó bị phản xạ toàn phần. Những ống thuỷ tinh có lớp phủ như vậy dẫn nơtron từ lò phản ứng đến các thí nghiệm ở xa một trăm mét.
+Gương cho nơtron dùng cái bậc của @sec:tnl-step. Đối với một nơtron chậm, một miếng niken là một bậc cao khoảng một phần tư micrôelectronvôn. Một nơtron tới với góc nhỏ có ít năng lượng hơn thế theo hướng vuông góc với bề mặt, nên nó bị phản xạ toàn phần. Những ống thuỷ tinh có lớp phủ như vậy dẫn nơtron từ lò phản ứng đến các thí nghiệm ở xa một trăm mét.
 
 ## Sách khác
 
