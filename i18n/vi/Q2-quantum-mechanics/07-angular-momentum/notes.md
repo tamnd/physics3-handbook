@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/07-angular-momentum/notes.md
-source_hash: "54f137de"
+source_hash: "7cb1629e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,13 @@ Các quang phổ đã biết đến số $l(l + 1)$ trước khi có ai giải t
 
 Năm 1970, ba nhà vật lí của Bell Laboratories mang đến Arizona một máy thu mới cho sóng vô tuyến ngắn. Họ hướng kính thiên văn vào tinh vân Lạp Hộ và chẳng bao lâu đã tìm thấy cacbon monoxit [@wilson1970]. Hai người trong số họ, Arno Penzias và Robert Wilson, năm năm trước đó đã phát hiện ra ánh vô tuyến yếu ớt của cả bầu trời. Vạch của CO trở thành công cụ quan trọng nhất để tìm khí lạnh. Trong những đám mây này, hiđrô nhiều gấp mười nghìn lần, nhưng nó gần như câm lặng, và CO nói thay cho nó.
 
-Các electron của một vòng cũng có lịch sử của chúng. Năm 1949, John Platt sắp xếp các dải của benzen và của những phân tử họ hàng lớn hơn bằng hình ảnh trong @ex:agm-benzene [@platt1949]. Ông biết rằng các con số không khớp. Nhưng những cái tên ông đặt cho các dải ấy ngày nay vẫn được dùng.
+Các electron của một vòng cũng có lịch sử của chúng. Năm 1949, John Platt sắp xếp các dải của benzen và của những phân tử họ hàng lớn hơn bằng hình ảnh trong @ex:agm-benzene [@platt1949]. Các con số không khớp lắm, nhưng những cái tên ông đặt cho các dải ấy ngày nay vẫn được dùng.
 
 ## Ứng dụng ngày nay
 
 Người ta vẽ cả những tấm bản đồ bầu trời bằng các vạch của @fig:agm-opening. Vạch ở $\qty{115.27}{GHz}$ cho thấy khí lạnh của một thiên hà nằm ở đâu, tức là những ngôi sao mới có thể sinh ra ở đâu. Nếu một thiên hà đi xa khỏi ta, mọi vạch của nó dịch đi cùng một thừa số. Chỉ cần hai vạch có tỉ số đã biết là tìm được thừa số ấy.
 
-Lò vi sóng trong bếp làm quay các phân tử nước. Nó không dùng một vạch rõ nét nào, vì trong nước lỏng mỗi phân tử bị các phân tử bên cạnh giữ lại. Nhưng vi sóng vẫn kéo vào chính hai đầu ấy của phân tử.
+Lò vi sóng trong bếp làm quay các phân tử nước. Nó không dùng một vạch rõ nét nào, vì trong nước lỏng mỗi phân tử bị các phân tử bên cạnh giữ lại. Nhưng vi sóng kéo được phân tử, vì một phía của nó hơi dương, phía kia hơi âm.
 
 Những tinh thể cỡ vài nanômét có trong các màn hình và bóng đèn bán ngoài cửa hàng. Electron của chúng sống trong một chiếc hộp ba cạnh, hoặc trong một quả cầu, và kích thước quyết định màu sắc. Tinh thể nhỏ sáng màu lam, tinh thể lớn hơn sáng màu đỏ, dù tất cả làm bằng cùng một chất.
 

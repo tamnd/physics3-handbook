@@ -45,7 +45,7 @@ The factor is $\hbar^2/(2mR^2) = \qty{1.95}{eV}$. So the levels are 0, 1.95 and 
 
 *The step.* From $m_l = \pm 1$ to $\pm 2$ it takes $7.81 - 1.95 = \qty{5.86}{eV}$. The light for it has a wavelength of $\qty{212}{nm}$, far in the ultraviolet.
 
-*Compare.* Benzene is clear like water, so it does not take up visible light. It has three bands in the ultraviolet, near 4.9, 6.2 and $\qty{6.9}{eV}$ [@feng2002]. The ring gives one number, and it lies in the middle of the three. In the model there are four jumps with the same energy, from $\pm 1$ to $\pm 2$. The electrons push each other, and this pulls the four apart [@platt1949].
+*Compare.* Benzene is clear like water, so it does not take up visible light. It has three bands in the ultraviolet, near 4.9, 6.2 and $\qty{6.9}{eV}$ [@feng2002]. The ring gives one number, and it lies between the lowest and the highest of the three. In the model there are four jumps with the same energy, from $\pm 1$ to $\pm 2$. The electrons push each other, and this pulls the four apart [@platt1949].
 :::
 
 ::: figure fig:agm-benzene {fig=q2-07-benzene width=1}

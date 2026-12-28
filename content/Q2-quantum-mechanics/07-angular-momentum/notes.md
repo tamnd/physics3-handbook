@@ -10,13 +10,13 @@ Spectra knew the number $l(l + 1)$ before anybody could explain it. Around 1920 
 
 In 1970 three physicists of Bell Laboratories brought a new receiver for short radio waves to Arizona. They pointed the telescope at the nebula in Orion and found carbon monoxide after a short time [@wilson1970]. Two of them, Arno Penzias and Robert Wilson, had discovered the faint radio glow of the whole sky five years before. The line of CO became the most important tool for finding cold gas. Hydrogen is ten thousand times as common in these clouds, but it is almost silent there, and CO speaks for it.
 
-The electrons of a ring have a history too. In 1949 John Platt sorted the bands of benzene and of its larger relatives with the picture of @ex:agm-benzene [@platt1949]. He knew that the numbers do not fit. But the names that he gave to the bands are still in use.
+The electrons of a ring have a history too. In 1949 John Platt sorted the bands of benzene and of its larger relatives with the picture of @ex:agm-benzene [@platt1949]. The numbers do not fit well, but the names that he gave to the bands are still in use.
 
 ## Uses today
 
 Whole maps of the sky are made with the lines of @fig:agm-opening. The line at $\qty{115.27}{GHz}$ shows where the cold gas of a galaxy is, and so where new stars can form. If a galaxy moves away from us, all its lines are shifted by the same factor. Two lines in a known ratio are enough to find this factor.
 
-The oven in a kitchen turns molecules of water. It does not use one sharp line, because in liquid water each molecule is held by its neighbours. But the microwaves pull at the same two ends of the molecule.
+The oven in a kitchen turns molecules of water. It does not use one sharp line, because in liquid water each molecule is held by its neighbours. But the microwaves can pull at the molecule, because one side of it is a little positive and the other a little negative.
 
 Crystals of a few nanometres are sold in screens and in lamps. Their electrons live in a box with three sides, or in a ball, and the size sets the colour. Small crystals shine blue and larger ones red, although all are made of the same material.
 

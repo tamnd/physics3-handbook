@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/07-angular-momentum/solutions.md
-source_hash: "9b8f46de"
+source_hash: "7486941c"
 translator: agent
 reviewed_by: ""
 ---
@@ -293,7 +293,7 @@ Ta được 323 và $\qty{582}{nm}$. Với $N = 6$ công thức cho 194, không 
 
 (d) Ánh sáng nhìn thấy bắt đầu ở gần $\qty{400}{nm}$, nên $N$ phải lớn hơn 12,4. Cái vòng đầu tiên có mức đầy là $N = 14$ với $\qty{452}{nm}$.
 
-(e) Mô hình đúng về xu hướng và về độ lớn. Vòng lớn hơn hấp thụ sóng dài hơn, và vòng có 18 nguyên tử thì có màu. Nhưng năng lượng của mô hình nhỏ hơn thực tế từ một phần tư đến một phần ba. Mô hình có một vạch, còn cái vòng thật có một vạch yếu và một vạch mạnh. Cũng như ở benzen, các electron đẩy nhau, và bốn bước nhảy bằng nhau bị tách ra.
+(e) Mô hình đúng về xu hướng và về độ lớn. Vòng lớn hơn hấp thụ sóng dài hơn, và vòng có 18 nguyên tử thì có màu. Nhưng các năng lượng không khớp. Mô hình cho $\qty{2.13}{eV}$, còn cái vòng hấp thụ ánh sáng ở 2,73 và $\qty{3.31}{eV}$. Mô hình có một vạch, còn cái vòng thật có một vạch yếu và một vạch mạnh. Cũng như ở benzen, các electron đẩy nhau, và bốn bước nhảy bằng nhau bị tách ra.
 :::
 
 ::: answer exr:agm-test-functions

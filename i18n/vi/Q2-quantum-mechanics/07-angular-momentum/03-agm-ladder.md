@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với dao động tử, ta đã tìm ra mọi mức mà không phải giải phương trình nào (@sec:qho-ladder). Một toán tử đưa từ trạng thái này sang trạng thái kế tiếp, bằng một bước lúc nào cũng như nhau. Cái thang ấy có một bậc thấp nhất, và từ đó ta đọc ra các năng lượng. Mômen động lượng cũng có một cái thang như vậy. Thang này hết cả ở trên lẫn ở dưới, và hai đầu ấy cho ta biết tất cả.
+Với dao động tử, ta đã tìm ra mọi mức mà không phải giải phương trình nào (@sec:qho-ladder). Một toán tử đưa từ trạng thái này sang trạng thái kế tiếp, bằng một bước lúc nào cũng như nhau. Cái thang ấy có một bậc thấp nhất, và từ đó ta đọc ra các năng lượng. Mômen động lượng cũng có một cái thang như vậy. Thang này hết ở phía dưới, và cũng hết ở phía trên, vì một thành phần của mũi tên không bao giờ dài hơn cả mũi tên. Có hai đầu, ta biết được nhiều hơn là chỉ có một.
 
 ## Một bước lên và một bước xuống
 

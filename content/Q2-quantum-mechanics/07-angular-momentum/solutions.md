@@ -289,7 +289,7 @@ This gives 323 and $\qty{582}{nm}$. For $N = 6$ it gives 194 and not $\qty{212}{
 
 (d) Visible light begins near $\qty{400}{nm}$, so $N$ must be larger than 12.4. The first ring with a full level is $N = 14$ with $\qty{452}{nm}$.
 
-(e) Right are the trend and the size. A larger ring takes up longer waves, and a ring with 18 atoms has a colour. But the energy of the model is too small by a quarter to a third. The model has one line, and the real ring has a weak one and a strong one. As in benzene, the electrons push each other, and the four equal jumps come apart.
+(e) Right are the trend and the size. A larger ring takes up longer waves, and a ring with 18 atoms has a colour. But the energies do not fit. The model gives $\qty{2.13}{eV}$, and the ring takes up light at 2.73 and $\qty{3.31}{eV}$. The model has one line, and the real ring has a weak one and a strong one. As in benzene, the electrons push each other, and the four equal jumps come apart.
 :::
 
 ::: answer exr:agm-test-functions

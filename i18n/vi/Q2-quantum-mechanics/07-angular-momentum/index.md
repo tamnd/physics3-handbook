@@ -1,7 +1,7 @@
 ---
 title: Ba chiều và mômen động lượng
 source: content/Q2-quantum-mechanics/07-angular-momentum/index.md
-source_hash: "a5e0e262"
+source_hash: "f3f6c4a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Các vạch vô tuyến của khí cacbon monoxit lạnh. Mỗi vạch đỏ đứng ở một tần số đo được [@pickett1998]. Con số phía trên là tần số ấy chia cho tần số đầu tiên. Bên dưới: phân tử, gồm một nguyên tử cacbon và một nguyên tử oxi, quay nhào lộn.
 :::
 
-Giữa các vì sao có những đám mây tối đen đối với mắt. Khí trong đó lạnh đến mức không phát ra chút ánh sáng nào. Năm 1970, ba nhà vật lí hướng một kính thiên văn vô tuyến vào một nơi như thế, gần tinh vân lớn trong chòm Lạp Hộ. Kính đặt trên đỉnh Kitt Peak ở Arizona, và ba người ấy là Robert Wilson, Keith Jefferts và Arno Penzias. Họ tìm thấy một vạch vô tuyến mạnh ở $\qty{115.27}{GHz}$ [@wilson1970].
+Giữa các vì sao có những đám mây tối đen đối với mắt. Khí trong đó lạnh đến mức không phát ra chút ánh sáng nhìn thấy nào. Năm 1970, ba nhà vật lí hướng một kính thiên văn vô tuyến vào một nơi như thế, gần tinh vân lớn trong chòm Lạp Hộ. Kính đặt trên đỉnh Kitt Peak ở Arizona, và ba người ấy là Robert Wilson, Keith Jefferts và Arno Penzias. Họ tìm thấy một vạch vô tuyến mạnh ở $\qty{115.27}{GHz}$ [@wilson1970].
 
 Vạch ấy là của cacbon monoxit, CO. Phân tử này là một quả tạ nhỏ, một đầu là nguyên tử cacbon, đầu kia là nguyên tử oxi. Nó còn nhiều vạch nữa, và @fig:agm-opening vẽ chín vạch đầu. Hãy chia mỗi tần số cho tần số đầu tiên. Bạn được 2,000; 3,000; 4,000; 4,999, cứ thế tiếp. Các vạch đứng gần như đúng ở những bội số nguyên.
 

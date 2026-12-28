@@ -6,7 +6,7 @@ title: Three dimensions and angular momentum
 Radio lines of cold carbon monoxide. Each red line stands at a measured frequency [@pickett1998]. The number above it is this frequency divided by the first one. Below: the molecule, one atom of carbon and one of oxygen, turns end over end.
 :::
 
-Between the stars there are clouds that are dark to the eye. Their gas is so cold that it gives no light at all. In 1970 three physicists pointed a radio telescope at such a place, near the great nebula in Orion. The telescope stood on Kitt Peak in Arizona, and the three were Robert Wilson, Keith Jefferts and Arno Penzias. They found a strong radio line at $\qty{115.27}{GHz}$ [@wilson1970].
+Between the stars there are clouds that are dark to the eye. Their gas is so cold that it gives no visible light. In 1970 three physicists pointed a radio telescope at such a place, near the great nebula in Orion. The telescope stood on Kitt Peak in Arizona, and the three were Robert Wilson, Keith Jefferts and Arno Penzias. They found a strong radio line at $\qty{115.27}{GHz}$ [@wilson1970].
 
 The line belongs to carbon monoxide, CO. This molecule is a small dumbbell with an atom of carbon at one end and an atom of oxygen at the other. It has more lines, and @fig:agm-opening shows the first nine. Divide each frequency by the first one. You get 2.000, 3.000, 4.000, 4.999, and so on. The lines stand almost exactly at whole multiples.
 

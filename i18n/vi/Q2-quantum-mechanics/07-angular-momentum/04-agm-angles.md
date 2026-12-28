@@ -1,7 +1,7 @@
 ---
 title: Quay theo các góc
 source: content/Q2-quantum-mechanics/07-angular-momentum/04-agm-angles.md
-source_hash: "642062a8"
+source_hash: "a456873d"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Thừa số là $\hbar^2/(2mR^2) = \qty{1.95}{eV}$. Vậy các mức là 0; 1,95
 
 *Bước nhảy.* Từ $m_l = \pm 1$ lên $\pm 2$ cần $7{,}81 - 1{,}95 = \qty{5.86}{eV}$. Ánh sáng làm được việc ấy có bước sóng $\qty{212}{nm}$, sâu trong vùng tử ngoại.
 
-*So sánh.* Benzen trong như nước, nên nó không hấp thụ ánh sáng nhìn thấy. Nó có ba dải trong vùng tử ngoại, gần 4,9; 6,2 và $\qty{6.9}{eV}$ [@feng2002]. Mô hình cái vòng cho một con số, và số ấy nằm giữa ba dải. Trong mô hình có bốn bước nhảy cùng năng lượng, từ $\pm 1$ lên $\pm 2$. Các electron đẩy nhau, và điều đó tách bốn bước nhảy ra [@platt1949].
+*So sánh.* Benzen trong như nước, nên nó không hấp thụ ánh sáng nhìn thấy. Nó có ba dải trong vùng tử ngoại, gần 4,9; 6,2 và $\qty{6.9}{eV}$ [@feng2002]. Mô hình cái vòng cho một con số, và số ấy nằm giữa dải thấp nhất và dải cao nhất. Trong mô hình có bốn bước nhảy cùng năng lượng, từ $\pm 1$ lên $\pm 2$. Các electron đẩy nhau, và điều đó tách bốn bước nhảy ra [@platt1949].
 :::
 
 ::: figure fig:agm-benzene {fig=q2-07-benzene width=1}
