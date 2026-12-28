@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- E2 chapter 4, "Transistors", part 1 (en, vi) (Part of #88): the opening with an Arduino that waters a plant through a relay, a pump of 2 A from 12 V against a pin of 20 mA, and the prediction of the collector current when $V_\mathrm{BE}$ rises by 10 % (from 0.60 V to 0.66 V, ten times the current). Three sections. The bipolar transistor: two junctions in one crystal, $I_\mathrm{E} = I_\mathrm{C} + I_\mathrm{B}$, the law $I_\mathrm{C} = I_\mathrm{S}\,\mathrm{e}^{V_\mathrm{BE}/V_\mathrm{T}}$ with $I_\mathrm{S} = 10$ fA for the 2N3904 (59 mV for each factor of ten), the current gain (100 to 300 at 10 mA), the output curves with the active region, saturation, cut-off and an Early voltage of about 120 V, and the limits of the data sheet (40 V, 200 mA, 625 mW, 200 K/W). The transistor as a switch: the base resistor from an Arduino pin (470 Ω, 6.7 to 9.3 mA for a lamp of 60 mA), the load line of a relay of 70 Ω (12 mW on, 87 mW half on), and the flyback diode (3 kV without it; 5.84 V and 2.8 ms with a 1N4148). The MOSFET: the gate on an oxide, the threshold of the 2N7000 (0.8 to 3.0 V), its curves and $R_\mathrm{on}$, whether a pin of 3.3 V of an ESP32 can switch it (an LED yes, a fan of 200 mA no), the gate as a capacitor, and a table of the two switches. With 10 exercises and their solutions, the summary, the notes, 11 figures with vi labels, six concepts (bipolar junction transistor, current gain, flyback diode, field-effect transistor, MOSFET, threshold voltage) with their vi terms, the symbols of the chapter, and the refs onsemi2021bjt, onsemi2025mosfet, atmel2015atmega328p, bardeen1948 and early1952. In e2-03-zener the label "5.7 mA" moves clear of the wire of the diode and "forward" clear of the axis; the vi labels of e2-01-ideal-parts and e2-01-thevenin-idea say "độ dốc"; the vi lab of chapter 3 says "số đọc" for readings.
+
 ## [0.1.29] - 2026-12-28
 
 ### Added
