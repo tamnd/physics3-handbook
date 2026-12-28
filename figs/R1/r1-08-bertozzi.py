@@ -89,7 +89,7 @@ def bertozzi(a, b):
     g.curve(lambda x: tof(beta_newton(10 ** x)), math.log10(K_NEW_T), LX1, color="ink", dash="dashed")
     for k, t in RUNS:
         g.point(math.log10(k), t, color="ink", r=2.2)
-    b.text(g(math.log10(3.0), 0.75), "Newton", pos="above", gap=4)
+    b.text(g(0.0, 2.802 / math.sqrt(2.0 / MC2)), "Newton", pos="below left", gap=6)
     b.text(g(math.log10(0.12), 4.6), "Einstein", pos="right", color="accent", gap=5)
     b.text(g(LX1, T_LIGHT), "light", pos="above left", gap=3)
     b.caption = "time of flight"

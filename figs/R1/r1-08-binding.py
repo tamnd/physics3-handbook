@@ -51,7 +51,7 @@ ALT = ("A graph of the binding energy for each nucleon, in MeV from 0 to 9, agai
 SYMBOL = {"2H": ("2", "H"), "3H": ("3", "H"), "4He": ("4", "He"), "56Fe": ("56", "Fe"), "62Ni": ("62", "Ni"),
           "92Kr": ("92", "Kr"), "141Ba": ("141", "Ba"), "235U": ("235", "U")}
 NAMES = {k: "^{%s}\\mathrm{%s}" % SYMBOL[k] for k in MARK}
-POS = {"2H": "right", "3H": "right", "4He": "above left", "56Fe": "below", "62Ni": "above", "92Kr": "above",
+POS = {"2H": "right", "3H": "right", "4He": "above", "56Fe": "below", "62Ni": "above", "92Kr": "above",
        "141Ba": "above", "235U": "below"}
 
 
@@ -64,7 +64,9 @@ def binding(c):
             f.point(a, BEST[a], color="ink", r=0.9)
     for k, (z, a) in MARK.items():
         f.point(a, V[k], color="accent", r=2.0)
-        c.label(f(a, V[k]), NAMES[k], pos=POS[k], gap=3, size="footnotesize")
+        # the label of helium 4 sits a little to the right, clear of the y axis and of beryllium 8
+        at = f(a + 2.0, V[k]) if k == "4He" else f(a, V[k])
+        c.label(at, NAMES[k], pos=POS[k], gap=3, size="footnotesize")
     for k in ("2H", "3H"):
         c.arrow(f(MARK[k][1] + 3, V[k] + 0.3), f(4 + 0.8, V["4He"] - 0.35), color="accent", width=style.VECTOR)
     for k in ("141Ba", "92Kr"):
