@@ -72,7 +72,7 @@ The pop of @ex:grn-pop. (a) The plane of the distance $r$ and the time $t$. The 
 
 ## Inside and outside the cone
 
-Put the three Green's functions of this section side by side. Each is zero before its source, as the causal $G$ of the oscillator was. The heat kernel is not zero anywhere after the touch, so a little heat is everywhere at once. The two wave Green's functions are zero outside the light cone, $\lvert\mathbf{r} - \mathbf{r}'\rvert > c(t - t')$: no part of the answer gets ahead of the speed $c$. On the cord the answer fills the inside of the cone. In space it sits on the edge of the cone alone. The cone is why a wave can carry a signal that arrives at a definite time, and heat cannot.
+Put the three Green's functions of this section side by side. Each is zero before its source, as the causal $G$ of the oscillator was. The heat kernel is not zero anywhere after the touch, so a little heat is everywhere at once. The two wave Green's functions are zero outside the light cone, $\lvert\mathbf{r} - \mathbf{r}'\rvert > c(t - t')$: no part of the answer gets ahead of the speed $c$. On the cord the answer fills the inside of the cone. In space it sits only on the edge of the cone. The cone is why a wave can carry a signal that arrives at a definite time, and heat cannot.
 
 ::: check chk:grn-heat-wave
 1. In @ex:grn-iron a third sensor sits at \qty{12}{cm}. When is it warmest, and by how much?

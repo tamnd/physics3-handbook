@@ -1,7 +1,7 @@
 ---
 title: Hàm Green từ các mode
 source: content/F4-mathematical-methods-for-physics-ii/11-green/06-grn-modes.md
-source_hash: "bb1da5ca"
+source_hash: "c2a872e3"
 translator: agent
 reviewed_by: ""
 ---
