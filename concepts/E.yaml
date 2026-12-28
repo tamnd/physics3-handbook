@@ -1320,6 +1320,30 @@
     vi: bộ khuếch đại xuyên trở
   home: E2/05-operational-amplifiers/03-opa-transimpedance
   prerequisites: [virtual-ground, photodiode]
+- id: op-amp-integrator
+  term:
+    en: integrator
+    vi: mạch tích phân
+  home: E2/05-operational-amplifiers/04-opa-integrator
+  prerequisites: [inverting-amplifier, capacitor]
+- id: active-filter
+  term:
+    en: active filter
+    vi: bộ lọc tích cực
+  home: E2/05-operational-amplifiers/05-opa-filters
+  prerequisites: [inverting-amplifier, voltage-follower, low-pass-filter, band-pass-filter]
+- id: gain-bandwidth-product
+  term:
+    en: gain-bandwidth product
+    vi: tích hệ số khuếch đại và dải thông
+  home: E2/05-operational-amplifiers/06-opa-real
+  prerequisites: [golden-rules-of-op-amps, bode-plot]
+- id: slew-rate
+  term:
+    en: slew rate
+    vi: tốc độ biến thiên
+  home: E2/05-operational-amplifiers/06-opa-real
+  prerequisites: [operational-amplifier]
 # E3 Optics
 # The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
 # Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
