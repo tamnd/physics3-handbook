@@ -23,7 +23,7 @@ def line(c, read):
     c.circle((AT, 0.42), 0.2, color="ink", width=style.VECTOR)
     c.circle((AT + STEP, 0.42), 0.2, color="ink", width=style.VECTOR)
     c.arrow((AT + 0.3, 0.42), (AT + STEP - 0.3, 0.42), color="ink", width=style.VECTOR)
-    c.label((AT + 1, 0.42), "d", pos="below", size="footnotesize", gap=3)
+    c.label((AT + 1, 0.42), "d", pos="above", size="footnotesize", gap=3)
     c.region([(read - 0.42, 1.05), (read + 0.42, 1.05), (read + 0.42, 1.75), (read - 0.42, 1.75)], color="accent", k=0.85, edge="accent")
     c.segment((read, 1.05), (read, 0.66), color="accent", width=style.VECTOR)
     c.label((read, 1.4), str(read), pos="center")

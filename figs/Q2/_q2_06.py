@@ -113,7 +113,7 @@ def box(n):
 HALF = math.pi / 2
 STATES = [  # name, function, half the width to draw, product of the spreads in hbar
     (r"e^{-x^2}", lambda x: math.exp(-x * x), 2.4, 0.5),
-    (r"\frac{1}{\cosh x}", lambda x: 1 / math.cosh(x), 4.2, math.pi / 6),
+    (r"1/\cosh x", lambda x: 1 / math.cosh(x), 4.2, math.pi / 6),
     (r"\cos x", lambda x: math.cos(x) if abs(x) < HALF else 0, 1.9, box(1)),
     (r"1 - x^2", lambda x: max(1 - x * x, 0), 1.25, math.sqrt(5 / 14)),
     (r"e^{-\lvert x\rvert}", lambda x: math.exp(-abs(x)), 4.0, math.sqrt(0.5)),

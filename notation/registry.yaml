@@ -822,6 +822,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'a quarter turn of a book on the table'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the period of the swing'
@@ -943,6 +946,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the distance by which a state is moved'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the electric dipole moment of a molecule'
@@ -3922,6 +3928,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the angle between the two components of a photon'
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the new variable with $\sin(\theta/2) = k\sin\varphi$'
@@ -4319,6 +4328,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the constant of the tail outside a well'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
@@ -4474,6 +4486,9 @@ symbols:
     meaning: the stiffness of a structure
     volume: M2
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'a tip of a book towards the reader'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the obliquity factor, $(1 + \cos\chi)/2$'
@@ -4548,6 +4563,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the width of a slit, or of a box'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the first component of the state of a photon'
@@ -5592,6 +5610,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the complex number $\langle f\vert g\rangle$ in the proof of the uncertainty relation'
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the product $h\lambda$'
@@ -10624,6 +10645,10 @@ symbols:
     macro: '\Delta A'
     meaning: the new surface
     volume: B1
+    local:
+      # Q2 chapter 6, Commutators and uncertainty
+      - scope: Q2/06-commutators-and-uncertainty
+        meaning: 'the spread of the quantity $A$'
   - latex: '\rho_\mathrm{s}'
     macro: '\rho_\mathrm{s}'
     meaning: the density of a solid body, such as steel or sand
@@ -12293,4 +12318,75 @@ symbols:
     macro: '\hat{U}(t)'
     meaning: 'the operator that moves a state by the time $t$'
     concept: hamiltonian-operator
+    volume: Q2
+  # Q2 chapter 6, Commutators and uncertainty
+  - latex: '\hat{B}'
+    macro: '\hat{B}'
+    meaning: 'the operator of a second quantity $B$'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '[\hat{A}, \hat{B}]'
+    macro: '[\hat{A}, \hat{B}]'
+    meaning: 'the commutator of $\hat{A}$ and $\hat{B}$'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{P}_\theta'
+    macro: '\hat{P}_\theta'
+    meaning: 'the projection of a film with the axis at the angle $\theta$'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{S}'
+    macro: '\hat{S}'
+    meaning: 'the matrix that stretches a drawing'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{R}'
+    macro: '\hat{R}'
+    meaning: 'the matrix of a quarter turn'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{C}'
+    macro: '\hat{C}'
+    meaning: 'the quantity that asks in which sense the light turns'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{G}'
+    macro: '\hat{G}'
+    meaning: 'the Hermitian operator in the commutator of two observables'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{D}'
+    macro: '\hat{D}'
+    meaning: 'the operator that moves a state by a distance'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\hat{M}'
+    macro: '\hat{M}'
+    meaning: 'the operator of a mirror'
+    concept: compatible-observables
+    volume: Q2
+  - latex: '\hat{M}_1'
+    macro: '\hat{M}_1'
+    meaning: 'the mirror that exchanges left and right'
+    concept: compatible-observables
+    volume: Q2
+  - latex: '\hat{M}_2'
+    macro: '\hat{M}_2'
+    meaning: 'the mirror that exchanges above and below'
+    concept: compatible-observables
+    volume: Q2
+  - latex: '\Delta B'
+    macro: '\Delta B'
+    meaning: 'the spread of the quantity $B$'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\lvert f\rangle'
+    macro: '\lvert f\rangle'
+    meaning: 'the part of $\hat{A}\lvert\psi\rangle$ across the state'
+    concept: commutator-of-operators
+    volume: Q2
+  - latex: '\lvert g\rangle'
+    macro: '\lvert g\rangle'
+    meaning: 'the part of $\hat{B}\lvert\psi\rangle$ across the state'
+    concept: commutator-of-operators
     volume: Q2

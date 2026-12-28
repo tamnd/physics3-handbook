@@ -13,7 +13,7 @@ In 2001 a group in Vienna tried it with C70, a hollow cage of 70 carbon atoms. A
 At first everything goes as expected. A slit of $\qty{18.6}{\micro m}$ gives a beam of $\qty{40}{\micro m}$. A slit of $\qty{7.6}{\micro m}$ gives $\qty{20}{\micro m}$. Then the beam stops getting thinner. Close the slit further, to a fifteenth of a micrometre, and the beam is $\qty{42}{\micro m}$ wide, @fig:cmt-opening. The narrowest slit gives the widest beam.
 
 ::: figure fig:cmt-setup {fig=q2-06-setup width=1}
-The path of the molecules, seen from above and not to scale. The first slit is $\qty{10}{\micro m}$ wide. The width $a$ of the second slit can be changed. A laser beam moves across the path of the molecules and counts them. (a) A wide second slit. (b) A very narrow one.
+The path of the molecules, seen from above and not to scale. The first slit is $\qty{10}{\micro m}$ wide. The width $a$ of the second slit can be changed. A laser beam moves across the path of the molecules and counts them. (a) A wide second slit. (b) A narrow one.
 :::
 
 Q1 has a short answer for this. The slit fixes the place of a molecule, and a sharp place has a wide spread of momenta (@thm:wpk-heisenberg). You know the relation, $\Delta x\,\Delta p \ge \hbar/2$. There it came from waves and their Fourier transform. This chapter finds a deeper root, and it is surprisingly small. It is the question whether two instructions may be exchanged. Turn a book, then tilt it. Or tilt it, then turn it. The book ends up in two different positions. In the same way "multiply by $x$" and "take the momentum" give two different results in the two orders. All of the uncertainty relation is in this difference.

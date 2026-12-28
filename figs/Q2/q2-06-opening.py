@@ -13,9 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _q2_06 import BEAM, balls, waves  # noqa: E402
 
 X0, KX, Y0, KY = math.log10(0.04), 3.0, math.log10(10), 6.2
-CURVE = [(a, waves(a)) for a in (0.055, 0.07, 0.09, 0.12, 0.16, 0.22, 0.3, 0.4, 0.55, 0.75, 1.0, 1.4, 2.0, 2.7, 3.6, 4.6, 5.8, 7.2,
-                                 9, 11, 13.5, 16.5, 20)]
-SHADOW = [(a, balls(a)) for a in (0.055, 1.5, 2.7, 3.6, 4.6, 5.8, 7.2, 9, 11, 13.5, 16.5, 20)]
+GRID = [0.055 * (20 / 0.055) ** (i / 60) for i in range(61)]
+CURVE, SHADOW = [(a, waves(a)) for a in GRID], [(a, balls(a)) for a in GRID]
 assert 1.0 <= min(CURVE, key=lambda q: q[1])[0] <= 2.0 and all(abs(waves(a) / w - 1) < 0.16 for a, w, _ in BEAM)
 ALT = ("A plot with equal factors on both axes. Across: the width of the slit from 0.05 to 20 micrometres. Up: the width of "
        "the beam from 10 to 60 micrometres. Twelve dots with bars make a valley. From the right they fall from 40 to 17, "

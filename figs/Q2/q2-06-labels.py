@@ -31,7 +31,7 @@ def labels(c):
             a, b = x + u * 0.95, y + w * 0.95
             for d in ((0.95, 0), (0, 0.95)):
                 if a + d[0] < x + 1 and b + d[1] < y + 1:
-                    c.segment((a, b), (a + d[0], b + d[1]), color="ink", width=style.AXIS)
+                    c.segment((a + 0.316 * d[0], b + 0.316 * d[1]), (a + 0.684 * d[0], b + 0.684 * d[1]), color="ink", width=style.AXIS)
             c.region([(a - 0.3, b - 0.3), (a + 0.3, b - 0.3), (a + 0.3, b + 0.3), (a - 0.3, b + 0.3)],
                      color="accent" if v > 0 else "muted", k=0.7, edge="ink")
             c.label((a, b), "+" if v > 0 else "-", pos="center")

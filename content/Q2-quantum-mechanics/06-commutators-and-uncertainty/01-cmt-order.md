@@ -2,7 +2,7 @@
 title: When the order matters
 ---
 
-You can put milk into the tea and then sugar, or first sugar and then milk. The cup does not care. But first open the window and then put out your head is not the same as the other way round. Quantum mechanics is full of instructions of the second kind. Before we look at $x$ and $p$, we practise with things that you can hold in your hand.
+You can put milk into the tea and then sugar, or first sugar and then milk. The cup does not care. But to open the window and then put your head out is not the same as the other way round. Quantum mechanics is full of instructions of the second kind. Before we look at $x$ and $p$, we practise with things that you can hold in your hand.
 
 ## Two turns of a book
 
@@ -11,7 +11,7 @@ Lay a book in front of you on the table, closed, with the cover up. Learn two in
 First do $T$ and then $K$. Put the book back, and do $K$ and then $T$. @fig:cmt-book shows both ways. In the first case the book stands on its spine, and its cover looks at you. In the second case it stands on its short edge, and its cover looks to the right. The same two turns lead to two different places.
 
 ::: figure fig:cmt-book {fig=q2-06-book width=1 interactive=cmt-order}
-A book and two quarter turns, a turn $T$ on the table and a tip $K$ towards you. (a) First $T$, then $K$. (b) First $K$, then $T$. The grey side is the cover, and the dot marks its upper left corner. In the moving figure, choose the two turns yourself, and see how the difference shrinks when the turns are small.
+A book and two quarter turns, a turn $T$ on the table and a tip $K$ towards you. (a) First $T$, then $K$. (b) First $K$, then $T$. The side with the two lines is the cover, and the dot marks its upper left corner. In the moving figure, choose the two turns yourself, and see how the difference shrinks when the turns are small.
 :::
 
 Is this true for all turns? Two turns about the same axis may be exchanged. So may two half turns about axes at a right angle, which is a small surprise (@exr:cmt-half-turns). For most pairs the order matters. And if both turns are small, it matters only a little. With two turns of $10°$ the two results differ by a turn of only about $1.7°$. With $1°$ the difference is $0.017°$. It shrinks like the product of the two angles. We shall need this in Chapter 7.

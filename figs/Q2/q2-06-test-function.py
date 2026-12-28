@@ -21,18 +21,17 @@ def slope(x):
 
 
 assert near(slope(0.7), (psi(0.7001) - psi(0.6999)) / 0.0002, 6)
-ALT = ("Picture a: a lopsided hill with its top at the right of zero and a shallow valley at the far left. Picture b: a dashed "
+ALT = ("Picture a: a lopsided hill with its top at the right of zero. It is not symmetric. Picture b: a dashed "
        "and a solid wavy curve. Red upright marks join them at five places. Picture c: the length of these marks against "
        "the place. It is the hill of picture a again, with five red dots.")
-MARKS = (-2.5, -0.8, 0, 0.8, 1.8)
+MARKS = (-1.1, -0.4, 0.2, 0.9, 1.8)
 
 
 @figure("q2-06-test-function", size=(FULL, 1.9), panels=3, share=True, alt=ALT)
 def orders(a, b, c):
     for k, p in enumerate((a, b, c)):
         g = ph.Frame(p, (-3.5, 3.5), (-1.4, 1.5), box=(0, 0, 3.4, 2.9))
-        g.axes("x", "", "", "", xticks=[-3, 0, 3], yticks=[-1, 0, 1], xat=0, yat=-3.5, over=(0.15, 0.1), grid=False,
-               xticklabels=["", "", ""])
+        g.axes("x", "", "", "", xticks=[], yticks=[-1, 0, 1], xat=0, yat=-3.5, over=(0.15, 0.1), grid=False)
         if k == 1:
             g.curve(lambda x: x * slope(x), color="ink", width=style.CURVE, dash="dashed")
             g.curve(lambda x: psi(x) + x * slope(x), color="ink", width=style.CURVE)

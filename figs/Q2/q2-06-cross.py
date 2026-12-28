@@ -18,7 +18,7 @@ def light(u):
 
 
 def shade(i):
-    return round(9 * i ** (1 / 2.8)) / 9
+    return round(16 * i ** (1 / 2.6)) / 16
 
 
 assert near(light(1), 0, 9) and near(light(0.4429), 0.5, 3)
@@ -31,8 +31,8 @@ ALT = ("Picture a: a dark sheet with a white opening four times as tall as it is
 def cross(a, b):
     a.region([(-2.6, -1.5), (2.6, -1.5), (2.6, 1.5), (-2.6, 1.5)], color="muted", k=0.45)
     a.region([(-0.2, -0.8), (0.2, -0.8), (0.2, 0.8), (-0.2, 0.8)], color="ink", k=1.0)
-    dx, dy = 0.08, 0.04
-    nx, ny = 32, 37
+    dx, dy = 0.05, 0.03
+    nx, ny = 51, 49
     for j in range(-ny, ny + 1):
         row = [shade(light(i * dx) * light(j * dy * TALL)) for i in range(-nx, nx + 1)]
         i = 0
