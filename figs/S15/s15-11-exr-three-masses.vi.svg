@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.65pt" height="82.37pt" viewBox="0 0 259.65 82.37">
 <!-- figure s15-11-exr-three-masses from figs/S15/s15-11-exr-three-masses.py, function picture; fig:moi-exr-three-masses -->
-<metadata id="m3-figure">{"name": "s15-11-exr-three-masses", "source": "figs/S15/s15-11-exr-three-masses.py", "function": "picture", "labels": ["fig:moi-exr-three-masses"], "sha256": "3a2c485ec0b1c5f440cba039c57c60b92ba227a51b28bdc8b2e32d798147fdb2", "sidecar": "27bff8e055352d9ab0a45e6d1a4a23ebdf7fdaaf7af0ac449898e998fe488d05", "alt": "A straight light rod drawn from left to right with three round bodies on it. At the left end, A, a body is labelled 0.30 kg. At B, in the middle, a larger body is labelled 0.60 kg. At the right end, C, a smaller body is labelled 0.20 kg. Dimension lines under the rod mark 0.40 m from A to B and 0.40 m from B to C. A small circle with a dot on A and another on B mark the two axes, at right angles to the page."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-exr-three-masses", "source": "figs/S15/s15-11-exr-three-masses.py", "function": "picture", "labels": ["fig:moi-exr-three-masses"], "sha256": "2960f89dd1981e282f32285261fdc1de68ee17f073771c543ce318564aeafa66", "sidecar": "27bff8e055352d9ab0a45e6d1a4a23ebdf7fdaaf7af0ac449898e998fe488d05", "alt": "A straight light rod drawn from left to right with three round bodies on it. At the left end, A, a body is labelled 0.30 kg. At B, in the middle, a larger body is labelled 0.60 kg. At the right end, C, a smaller body is labelled 0.20 kg. Dimension lines under the rod mark 0.40 m from A to B and 0.40 m from B to C. A small circle with a dot on A and another on B mark the two axes, at right angles to the page."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -51,7 +51,8 @@
 <path fill="#a6aab3" d="M 27.54 29.11 C 27.54 23.33 22.85 18.64 17.07 18.64 C 11.29 18.64 6.61 23.33 6.61 29.11 C 6.61 34.89 11.29 39.57 17.07 39.57 C 22.85 39.57 27.54 34.89 27.54 29.11 Z M 27.54 29.11 "/>
 <path fill="#a6aab3" d="M 143.33 29.11 C 143.33 21.56 137.21 15.44 129.66 15.44 C 122.11 15.44 115.98 21.56 115.98 29.11 C 115.98 36.66 122.11 42.78 129.66 42.78 C 137.21 42.78 143.33 36.66 143.33 29.11 Z M 143.33 29.11 "/>
 <path fill="#a6aab3" d="M 251.07 29.11 C 251.07 24.23 247.12 20.28 242.24 20.28 C 237.36 20.28 233.41 24.23 233.41 29.11 C 233.41 33.99 237.36 37.95 242.24 37.95 C 247.12 37.95 251.07 33.99 251.07 29.11 Z M 251.07 29.11 "/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 19.76 -28.18 L 246.65 -28.18 " transform="matrix(0.992, 0, 0, -0.992, -2.535, 1.147)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 30.3 -28.18 L 119.43 -28.18 " transform="matrix(0.992, 0, 0, -0.992, -2.535, 1.147)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 146.98 -28.18 L 237.71 -28.18 " transform="matrix(0.992, 0, 0, -0.992, -2.535, 1.147)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 30.3 -28.18 C 30.3 -22.35 25.58 -17.63 19.76 -17.63 C 13.93 -17.63 9.21 -22.35 9.21 -28.18 C 9.21 -34 13.93 -38.72 19.76 -38.72 C 25.58 -38.72 30.3 -34 30.3 -28.18 Z M 30.3 -28.18 " transform="matrix(0.992, 0, 0, -0.992, -2.535, 1.147)"/>
 </g>

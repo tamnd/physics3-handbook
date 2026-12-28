@@ -28,7 +28,8 @@ ALT = ("A straight light rod drawn from left to right with three round bodies on
 
 @figure("s15-11-exr-three-masses", size=(3.7, 1.5), alt=ALT)
 def picture(c):
-    c.segment((XS[0], 0.0), (XS[2], 0.0), color="ink", width=style.CURVE)
+    for i in range(2):                # the rod in two pieces, from body to body, so that it never covers a body
+        c.segment((XS[i] + RB[i], 0.0), (XS[i + 1] - RB[i + 1], 0.0), color="ink", width=style.CURVE)
     for x, r, m, n in zip(XS, RB, MASS, NAMES):
         ph.ball(c, (x, 0.0), r, fill="muted", k=0.4)
         c.label((x, r), m, pos="above", gap=2.0)

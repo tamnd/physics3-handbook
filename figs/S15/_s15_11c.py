@@ -105,7 +105,7 @@ BW_SPOKES = BW_N * ROD_END * BW_MS * BW_LS**2
 assert (s(BW_RING, ".4f"), s(BW_RING, ".2f")) == ("0.1307", "0.13")
 assert (s(BW_N * BW_MS, ".3f"), s(BW_SPOKES, ".4f")) == ("0.252", "0.0076")
 assert s(100 * BW_SPOKES / BW_RING, ".0f") == "6"
-assert s(BW_RING + BW_SPOKES, ".2f") == "0.14"
+assert s(BW_RING + BW_SPOKES, ".2f") == "0.14" and s(BW_N * BW_MS / BW_M, ".2f") == "0.21"   # about a fifth
 
 # ------------------------------------------------------------------------------------------- 03: roundabout
 RB_M, RB_R, RB_F = 200.0, 1.5, 60.0
@@ -119,6 +119,7 @@ assert (s(RB_I, ".0f"), s(RB_TAU, ".0f"), s(RB_A, ".2f")) == ("225", "90", "0.40
 assert (s(4 * math.pi, ".1f"), s(RB_T, ".2f"), s(RB_T, ".1f")) == ("12.6", "5.60", "5.6")
 assert (s(RB_W, ".2f"), s(RB_V, ".1f")) == ("2.24", "3.4")
 assert s(math.sqrt(2 * RB_A * 2 * math.pi), ".2f") == "2.24"        # omega^2 = 2 alpha theta, a check
+assert s(2 * RB_A * 2 * math.pi, ".2f") == "5.03" and s(12.6 / 0.40, ".1f") == "31.5"
 
 # ------------------------------------------------------------------------------------------- 03: wheel data
 WD_R = 0.050                          # m
@@ -131,14 +132,15 @@ assert all(abs(a - b) < 0.02 for a, b in zip(WD_A, WD_MODEL))
 WD_GA = tuple(G / a for a in WD_A)
 WD_IS = tuple(m * WD_R**2 * (G / a - 1) for m, a in zip(WD_M, WD_A))
 WD_IR2 = tuple(m * (G / a - 1) for m, a in zip(WD_M, WD_A))   # I/R^2, kg
-assert [s(x, ".2f") for x in WD_GA] == ["11.15", "5.95", "4.36"]
+assert [s(x, ".2f") for x in WD_GA] == ["11.15", "5.95", "4.36"] and s(WD_GA[0] - 1, ".2f") == "10.15"
 assert [s(x, ".2f") for x in WD_IR2] == ["1.01", "0.99", "1.01"]
 assert [s(x * 1e3, ".2f") for x in WD_IS] == ["2.54", "2.47", "2.52"]
 WD_I = sum(WD_IS) / 3
 WD_IR2_MEAN = WD_I / WD_R**2
 assert (s(WD_I * 1e3, ".2f"), s(WD_I * 1e3, ".1f"), s(WD_IR2_MEAN, ".2f")) == ("2.51", "2.5", "1.00")
 WD_PRED = 0.40 * G / (0.40 + WD_IR2_MEAN)
-assert s(WD_PRED, ".2f") == "2.79"
+assert s(WD_PRED, ".2f") == "2.79" and s(WD_PRED, ".1f") == "2.8"
+assert s(100 * (max(WD_IS) - min(WD_IS)) / WD_I, ".0f") == "3"                # the spread of the three values
 WD_LIGHT = tuple(G for _ in WD_M)                                 # a light wheel: a = g for every m
 assert s(WD_A[2] / WD_A[0], ".1f") == "2.6"                       # three times the mass, 2.6 times the a
 
@@ -152,6 +154,8 @@ BB_KR = 0.5 * (BB_K * BB_M * BB_R**2) * BB_W**2
 assert (s(BB_V, ".2f"), s(BB_W, ".1f")) == ("2.90", "26.4")
 assert (s(BB_E, ".1f"), s(BB_KT, ".1f"), s(BB_KR, ".1f")) == ("41.2", "29.4", "11.8")
 assert abs(BB_KT + BB_KR - BB_E) < 1e-9
+assert s(BB_K * BB_M * BB_R**2, ".4f") == "0.0339" and s(0.5 * 7.0 * 2.90**2, ".1f") == "29.4"
+assert s(0.5 * 0.0339 * 26.4**2, ".1f") == "11.8"                   # from the rounded values, as printed
 assert s(BB_KR / BB_E, ".3f") == "0.286" and s(2 / 7, ".3f") == "0.286"
 BB_SHARE = {"ball": rot_share(0.4), "disc": rot_share(0.5), "ring": rot_share(1.0)}
 assert [s(x, ".3f") for x in BB_SHARE.values()] == ["0.286", "0.333", "0.500"]
@@ -166,6 +170,7 @@ PR_D = 0.5 * PR_A_PIPE * PR_T_CYL**2
 assert (s(sind(PR_TH), ".4f"), s(PR_GS, ".3f")) == ("0.1392", "1.365")
 assert (s(PR_A_CYL, ".3f"), s(PR_A_PIPE, ".3f")) == ("0.910", "0.683")
 assert (s(PR_T_CYL, ".2f"), s(PR_T_PIPE, ".2f"), s(PR_T_PIPE - PR_T_CYL, ".2f")) == ("2.10", "2.42", "0.32")
+assert s(PR_A_PIPE / PR_A_CYL, ".2f") == "0.75" and s(PR_L - PR_D, ".2f") == "0.50"
 assert s(PR_D, ".2f") == "1.50" and s(PR_L * PR_A_PIPE / PR_A_CYL, ".2f") == "1.50"
 assert s(PR_T_PIPE / PR_T_CYL, ".3f") == s(math.sqrt(2 / 1.5), ".3f") == "1.155"
 assert all(slope_acc(PR_TH, k) <= PR_GS for k in (0.0, 0.04, 0.4, 0.5, 2 / 3, 1.0))

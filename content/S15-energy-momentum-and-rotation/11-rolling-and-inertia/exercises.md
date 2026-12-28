@@ -15,7 +15,7 @@ The light rod of @exr:moi-three-masses with its three bodies. The two axes, thro
 :::
 
 ::: exercise exr:moi-sliding-weights (Weights that slide out) {level=2 kind=computation}
-A light bar \qty{1.0}{m} long turns about a vertical axis through its middle. Two small weights of \qty{0.40}{kg} sit on the bar, one on each side, each \qty{0.10}{m} from the axis. A motor gives the bar a torque of \qty{0.20}{N m}, counterclockwise seen from above. (a) Find the moment of inertia and the angular acceleration of the bar. (b) The weights now slide out to the ends of the bar, \qty{0.50}{m} from the axis. Find the new moment of inertia and the new angular acceleration. (c) Say which arrangement is harder to turn. (d) The distance of each weight grew five times. Explain why the moment of inertia grew 25 times.
+A light bar \qty{1.0}{m} long turns about a vertical axis through its middle. Two small weights of \qty{0.40}{kg} sit on the bar, one on each side, each \qty{0.10}{m} from the axis. A motor gives the bar a torque of \qty{0.20}{N m}, counterclockwise seen from above. (a) Find the moment of inertia and the angular acceleration of the bar. (b) The bar is stopped, and the weights are moved out to the ends of the bar, \qty{0.50}{m} from the axis. They are held there, and the motor turns the bar again with the same torque. Find the new moment of inertia and the new angular acceleration. (c) Say which arrangement is harder to turn. (d) The distance of each weight became five times as large. Explain why the moment of inertia became 25 times as large.
 :::
 
 ## Bodies from the table
@@ -35,7 +35,7 @@ A playground roundabout is close to a solid disc of \qty{200}{kg} with a radius 
 :::
 
 ::: exercise exr:moi-wheel-data (A wheel from its data) {level=2 kind=data}
-A wheel turns on a fixed axle with little friction. A light string is wound on its rim, of radius \qty{0.050}{m}, and a mass $m$ hangs from the free end. A light gate measures the acceleration $a$ of the mass as it falls. For $m = 0.10$, 0.20 and \qty{0.30}{kg}, the readings are $a = 0.88$, 1.65 and \qty{2.25}{m/s^2}, @fig:moi-exr-wheel-data. These readings are simulated: a computer made them to show what such a run gives. (a) Start from @eq:moi-pulley and show that $I = m R^2 (g/a - 1)$. (b) Find $I$ from each reading, and the mean of the three values. (c) The mass grows three times, from \qty{0.10}{kg} to \qty{0.30}{kg}. Find the factor by which $a$ grows, and say why it is less than three. (d) Use the mean $I$ to predict $a$ for a mass of \qty{0.40}{kg}.
+A wheel turns on a fixed axle with little friction. A light string is wound on its rim, of radius \qty{0.050}{m}, and a mass $m$ hangs from the free end. A light gate gives the acceleration $a$ of the falling mass. For $m = 0.10$, 0.20 and \qty{0.30}{kg}, the readings are $a = 0.88$, 1.65 and \qty{2.25}{m/s^2}, @fig:moi-exr-wheel-data. These readings are simulated: a computer made them to show what such a run gives. (a) Start from @eq:moi-pulley and show that $I = m R^2 (g/a - 1)$. (b) Find $I$ from each reading, and the mean of the three values. (c) The mass becomes three times as large, from \qty{0.10}{kg} to \qty{0.30}{kg}. Find the factor by which $a$ grows, and say why it is less than three. (d) Use the mean $I$ to predict $a$ for a mass of \qty{0.40}{kg}.
 :::
 
 ::: figure fig:moi-exr-wheel-data {fig=s15-11-exr-wheel-data width=0.8}

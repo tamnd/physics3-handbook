@@ -16,7 +16,7 @@ phbFigure("moi-race", (function () {
   var TOL = 1e-9, PI = Math.PI, G = 9.81, L = 1.5, TMAX = 3.5;
   var KS = [0.04, 0.4, 0.9, 1.0], KEYS = ["F", "B", "E", "R"], KIND = ["full", "ball", "empty", "ring"];
   var SW = 560, SH = 268, K = 180, RB = 13, X0 = 120, X1 = X0 + K * L, NX = 100;
-  var LY = [68, 120, 172, 224], YA = 240, YT = 34, PX = 440;
+  var LY = [68, 120, 172, 224], YA = 240, YT = 34, PX = 452;
   var WORDS = {
     names: [["full can", "ball", "empty can", "ring"], ["lon \u0111\u1ea7y", "qu\u1ea3 c\u1ea7u \u0111\u1eb7c",
       "lon r\u1ed7ng", "v\u00f2ng"]],
@@ -175,7 +175,7 @@ phbFigure("moi-race", (function () {
         out.push(tx(A, xs, YA + 16, t.num(q[0], q[1]) + q[2], "middle", big));
       });
       // the board at theta, a small sketch, with a full can resting near the top
-      var fx = 548, fy = 100, bb = 100, tn = Math.tan(m.th * PI / 180), th = m.th * PI / 180;
+      var fx = 554, fy = 100, bb = 98, tn = Math.tan(m.th * PI / 180), th = m.th * PI / 180;
       out.push(pg("body", [[fx, fy], [fx - bb, fy], [fx - bb, fy - bb * tn]],
         ' style="fill:var(--grid0, #e4e4e4);stroke-width:1.2"'));
       var ra = 30;
@@ -189,7 +189,7 @@ phbFigure("moi-race", (function () {
       out.push(tx(A, PX, yp, it(A, "\u03b8") + sp(A, " = " + t.num(m.th, 0) + "\u00b0, ") + it(A, "L") +
         sp(A, " = " + t.num(L, 1) + " m"), "start", big));
       out.push(tx(A, PX, yp + dy, it(A, "h") + sp(A, " = " + t.num(m.h, 2) + " m"), "start", big));
-      out.push(tx(A, PX, yp + 2 * dy, it(A, "m") + sp(A, " = " + t.num(m.m, 1) + " kg"), "start", big));
+      out.push(tx(A, PX, yp + 2 * dy, it(A, "m") + sp(A, " = " + t.num(m.m, 2) + " kg"), "start", big));
       out.push(tx(A, PX, yp + 3 * dy, it(A, "m") + it(A, "g") + it(A, "h") + sp(A, " = " + t.num(m.E, 2) + " J"),
         "start", big));
       out.push(tx(A, PX, yp + 4.3 * dy, it(A, "t") + sp(A, " = " + t.num(m.t, 2) + " s"), "start", big));
