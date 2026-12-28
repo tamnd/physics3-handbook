@@ -40,11 +40,26 @@ calc3.py, on numpy arrays). No scipy. Wavelengths in nm.
   each channel clipped at 1, then ** 0.8.
 - SODIUM: the hex colour of 589.3 nm; SODIUM_FILL, a light tint of it (0.55 white), for fills under curves.
 - tint_hex(rgb, k): a colour (r, g, b) mixed with white, k the share of white, as "#RRGGBB".
+- The instrument kernel of part 2 (the writer's calc9.py). kernel(h, s, z, p, half=3.0): the line shape of a
+  spectrometer on a grid of step h (nm), x = k h for |x| <= half: a rectangle of full width s (the image of the slit),
+  convolved with a rectangle of full width p (one pixel), convolved with [sin(pi x/z)/(pi x/z)]^2 (the pupil, first
+  zero at z), cut at +-half and normalised to area 1 (sum times h = 1). The two rectangles make an exact trapezoid;
+  the pupil is convolved on a grid at most 0.0005 nm fine and sampled back at h. Returns (x, k).
+  LAB_K = (s, z, p) = (0.247, 0.112, 0.1485) nm, the lab spectrometer; A1_K = (1.047, 0.184, 0.2445) nm, the
+  spectroscope of A1. smooth(f, h, s, z, p): the samples f (step h) convolved with the kernel, divided at the ends
+  by the part of the kernel that falls inside (as calc9.py), so the caller should pass data that reach about 1.5 nm
+  beyond the plotted window.
+- eq_width(lam, f, a, b): the equivalent width (nm), the area between 1 and the flux f over a <= lam < b, by the
+  trapezoids of calc9.py.
+- solar(lo, hi, h=0.0005): the residual flux of the Sun on a uniform grid from lo to hi (nm, air) of step h: the full
+  0.0005 nm step of windows.csv (window "Na D") from 588.7 to 589.9 nm, and atlas.csv (0.01 nm boxes) linearly
+  interpolated outside it (data/A1/solar-spectrum, Kurucz 2005). Returns (lam, f).
 """
 
 from __future__ import annotations
 
 import math
+from pathlib import Path
 
 import numpy as np
 
@@ -182,6 +197,59 @@ def tint_hex(rgb, k):
 SODIUM = wl_hex(NA_MID)
 SODIUM_FILL = tint_hex(wl_rgb(NA_MID), 0.55)
 
+LAB_K = (0.247, 0.112, 0.1485)
+A1_K = (1.047, 0.184, 0.2445)
+SOLAR = Path(__file__).resolve().parents[2] / "data" / "A1" / "solar-spectrum" / "extract"
+
+
+def kernel(h, s, z, p, half=3.0):
+    """The instrument kernel on the grid x = k h, |x| <= half: rect(s) * rect(p) * sinc^2(pi x/z), area 1."""
+    m = max(1, math.ceil(h / 0.0005 - 1e-9))
+    hf = h / m
+    n = int(round(half / h)) * m
+    xf = np.arange(-n, n + 1) * hf
+    lo, hi = abs(s - p) / 2, (s + p) / 2
+    ax = np.abs(xf)
+    trap = np.where(ax <= lo, min(s, p), np.clip(hi - ax, 0.0, None))
+    pup = sinc2(np.pi * xf / z)
+    kf = np.convolve(trap, pup, mode="same")
+    x, k = xf[::m], kf[::m]
+    return x, k / (np.sum(k) * h)
+
+
+def smooth(f, h, s, z, p, half=3.0):
+    """The samples f (step h) through the kernel, normalised at the ends by the part of the kernel inside."""
+    _, k = kernel(h, s, z, p, half)
+    f = np.asarray(f, dtype=float)
+    return np.convolve(f, k, mode="same") / np.convolve(np.ones_like(f), k, mode="same")
+
+
+def eq_width(lam, f, a, b):
+    """The area between 1 and f over a <= lam < b (nm), trapezoids."""
+    lam, f = np.asarray(lam), np.asarray(f)
+    w = (lam[:-1] >= a) & (lam[:-1] < b)
+    return float(np.sum((1 - (f[:-1] + f[1:]) / 2)[w] * np.diff(lam)[w]))
+
+
+def _rows(path):
+    """The rows of a csv of data/, without the comment lines and the header."""
+    with open(path, encoding="utf-8") as fh:
+        rows = [ln.strip().split(",") for ln in fh if ln.strip() and not ln.startswith("#")]
+    return rows[1:]
+
+
+def solar(lo, hi, h=0.0005):
+    """The residual flux of the Sun from lo to hi (nm) at the step h: windows.csv (Na D) inside 588.7 to 589.9,
+    atlas.csv interpolated outside."""
+    at = np.array([(float(r[0]), float(r[1])) for r in _rows(SOLAR / "atlas.csv")])
+    wi = np.array([(float(r[1]), float(r[2])) for r in _rows(SOLAR / "windows.csv") if r[0] == "Na D"])
+    n = int(round((hi - lo) / h))
+    lam = lo + h * np.arange(n + 1)
+    f = np.interp(lam, at[:, 0], at[:, 1])
+    inside = (lam >= wi[0, 0] - 1e-9) & (lam <= wi[-1, 0] + 1e-9)
+    f[inside] = np.interp(lam[inside], wi[:, 0], wi[:, 1])
+    return lam, f
+
 
 # ---------------------------------------------------------------------------------------------- checks
 assert abs(array_factor(2 * math.pi * 3, 20) - 1) < 1e-12 and array_factor(0.0, 5) == 1.0
@@ -210,3 +278,8 @@ assert [round(x, 3) for x in BLAZE_HALF] == [0.693, 1.795] and [round(x, 2) for 
 assert maxima([0, 1, 0, 2, 2, 1]) == [1, 3]
 assert wl_rgb(600)[0] == 1.0 and 0 < wl_rgb(600)[1] < 1 and wl_rgb(600)[2] == 0.0
 assert wl_lin(300) == (0.0, 0.0, 0.0) and wl_rgb(650) == (1.0, 0.0, 0.0)
+for _K in (LAB_K, A1_K):
+    _x, _k = kernel(0.001, *_K)
+    assert abs(np.sum(_k) * 0.001 - 1) < 1e-12 and abs(_k[len(_k) // 2] - _k.max()) < 1e-12
+    assert abs(np.sum(kernel(0.01, *_K)[1]) * 0.01 - 1) < 1e-12
+assert abs(eq_width([0.0, 1.0, 2.0], [0.0, 0.0, 1.0], 0.0, 2.0) - 1.5) < 1e-12

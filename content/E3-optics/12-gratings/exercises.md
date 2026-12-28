@@ -115,7 +115,7 @@ Model a dark line as a rectangle: the flux drops to 0.05 of the continuum over a
 ## A DVD spectrometer
 
 ::: exercise exr:grt-wedge {level=2 kind=context}
-The two razor blades of a slit are not quite parallel. Along the slit its width grows from \qty{0.08}{mm} at the top to \qty{0.14}{mm} at the bottom (@fig:grt-exr-wedge). The slit stands \qty{297}{mm} from a DVD lit square on, and one pixel covers \qty{0.146}{nm} near the D lines. (a) Find the width of the image of the slit at the top and the bottom, in nanometres and in pixels. (b) At which width of the slit would its image be as wide as the distance of the D lines? (c) On which row of the photo are the D lines split best, and why must all the lines be read on one row?
+The two razor blades of a slit are not exactly parallel. Along the slit its width grows from \qty{0.08}{mm} at the top to \qty{0.14}{mm} at the bottom (@fig:grt-exr-wedge). The slit stands \qty{297}{mm} from a DVD lit square on, and one pixel covers \qty{0.146}{nm} near the D lines. (a) Find the width of the image of the slit at the top and the bottom, in nanometres and in pixels. (b) At which width of the slit would its image be as wide as the distance of the D lines? (c) On which row of the photo are the D lines split best, and why must all the lines be read on one row?
 
 ::: figure fig:grt-exr-wedge {fig=e3-12-exr-wedge width=0.8}
 A slit whose edges are not parallel, \qty{0.08}{mm} wide at the top and \qty{0.14}{mm} at the bottom, and the D lines in the photo, narrow at the top and wide at the bottom. Not to scale.

@@ -11,10 +11,10 @@ How wide is a line of a lamp? The atoms of a lamp move at some hundreds of metre
 @fig:grt-lamp-lines shows the lines of four lamps from the NIST database [@kramida2026]. Hydrogen gives the Balmer lines H$\alpha$ at \qty{656.279}{nm}, H$\beta$ at \qty{486.135}{nm} and two more in the violet. Helium gives a yellow line at \qty{587.562}{nm}, a red one at \qty{667.815}{nm}, and others in the green and the blue. Sodium gives the two D lines. Mercury gives the violet, blue, green and yellow lines of a fluorescent lamp.
 
 ::: figure fig:grt-lamp-lines {fig=e3-12-lamp-lines width=1}
-The lines of hydrogen, helium, sodium and mercury from \qty{380}{nm} to \qty{700}{nm} in air, from the NIST database [@kramida2026]. Each line is a stick whose height is its intensity, relative within each lamp only. The insets show three close pairs as a spectrometer with lines \qty{1}{nm} wide and one with lines \qty{0.25}{nm} wide record them: the yellow pair of mercury, the D lines, and the helium line beside D2.
+The lines of hydrogen, helium, sodium and mercury from \qty{380}{nm} to \qty{700}{nm} in air, from the NIST database [@kramida2026]. Each line is a stick whose height is its intensity, relative within each lamp only. The insets show three close pairs, each recorded with lines \qty{1}{nm} wide and with lines \qty{0.25}{nm} wide: the yellow pair of mercury, the D lines, and the helium line beside D2.
 :::
 
-The close pairs show which lines need the better instrument. The yellow lines of mercury lie \qty{2.106}{nm} apart, so even lines \qty{1}{nm} wide show them as two. The helium line lies \qty{1.433}{nm} below D2. So both instruments tell a helium lamp from a sodium lamp, though the cruder one only just. The D lines, \qty{0.597}{nm} apart, need the narrower lines of @sec:grt-spectrometer.
+The close pairs show which lines need the better instrument. The yellow lines of mercury lie \qty{2.106}{nm} apart, so even lines \qty{1}{nm} wide show them as two. The helium line lies \qty{1.433}{nm} below D2. So both instruments tell a helium lamp from a sodium lamp, though the cruder one barely does. The D lines, \qty{0.597}{nm} apart, need the narrower lines of @sec:grt-spectrometer.
 
 A fluorescent lamp shows the lines of mercury on top of broad bands. The mercury inside the tube gives most of its light in the ultraviolet. A coat of phosphor on the inside of the glass turns this into visible light, with bands many nanometres wide. The lines of mercury pass through the coat, so they show as sharp peaks on the bands (@sec:spc-dvd-lab). Only the sharp peaks serve as known lines for a calibration. The centre of a broad band depends on the phosphor, so it is not a fixed mark.
 
@@ -34,7 +34,7 @@ Convolution keeps the area of a dip, because the shape it smooths with has the a
 The D lines of the Sun from \qty{588.5}{nm} to \qty{590.2}{nm} in air. (a) The Kitt Peak atlas at its full step [@kurucz2005], with the NIST wavelengths of D2 and D1 [@kramida2026]. (b) The same light, computed through a spectrometer with lines about \qty{0.3}{nm} wide, as in @ex:grt-phone-dispersion: two shallow dips. (c) Through lines about \qty{1}{nm} wide, as in A1: one dip. The shaded area, the equivalent width, is nearly the same in all three.
 :::
 
-So a dark line never looks as dark through a small instrument as it is. A shallow dip does not mean that the Sun has little sodium. Only the area carries that, and only a model of the outer layers of the Sun turns it into a number of atoms (@sec:spc-sun-lines).
+So a dark line never looks as dark through a small instrument as it is. A shallow dip does not mean that the Sun has little sodium. Only the area carries that, and only a model of the outer layers of the Sun turns it into a count of atoms (@sec:spc-sun-lines).
 
 The centres of the dips also agree with the laboratory. In the atlas, the cores of K, H, H$\delta$, H$\beta$, b, E, D and H$\alpha$ lie within \qty{0.006}{nm} of their NIST wavelengths [@kurucz2005; @kramida2026]. The band B near \qty{687}{nm} is different. It comes from the oxygen of the Earth's air, not from the Sun.
 

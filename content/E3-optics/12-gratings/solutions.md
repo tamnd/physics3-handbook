@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:grt-lines
 1. Each line in the photo is the image of the slit, blurred by the pupil and cut into pixels. These widths, about \qty{0.25}{nm} together, are far larger than the true width of the line. So the photo shows the spectrometer, not the line.
-2. The two lines lie $588.995 - 587.562 = \qty{1.43}{nm}$ apart. Lines \qty{1}{nm} wide show them as two when both are present, though their images nearly touch. One line read alone, to about \qty{0.4}{nm} as in A1, is still closer to one of the two values. Lines \qty{0.25}{nm} wide split them by six widths.
+2. The two lines lie $588.995 - 587.562 = \qty{1.43}{nm}$ apart. Lines \qty{1}{nm} wide show them as two when both are present, though their images nearly touch. A single line, read to about \qty{0.4}{nm} as in A1, is still closer to one of the two values. Lines \qty{0.25}{nm} wide split them by six widths.
 3. The pressure widens the D lines over many nanometres, so they merge into one band. The cooler sodium near the wall absorbs the middle of that band.
 4. The area of the dip, its equivalent width. The spectrometer smooths the dip with a shape of area 1, which spreads the missing light but keeps its total.
 :::
@@ -318,7 +318,7 @@ Solving them gives $a = \qty{562.57}{nm}$ and $b = \qty{474.45}{nm}$. Then $d = 
 
 (b) NIST lists helium lines at \qty{447.148}{nm}, \qty{501.568}{nm}, \qty{587.562}{nm} and \qty{667.815}{nm} [@kramida2026]. All four match. The yellow line is not D2 of sodium: it lies \qty{1.43}{nm} below it, about ten pixels away.
 
-(c) The red line reads \qty{0.17}{nm} high. It lies far beyond the last line of mercury at \qty{579.07}{nm}, so the fit is an extrapolation there. The sample record holds a small tilt of the light and a shift of the axis, which the fit can take up only near its own lines (@sec:grt-spectrometer).
+(c) The red line reads \qty{0.17}{nm} high. It lies far beyond the last line of mercury at \qty{579.07}{nm}, so the fit is an extrapolation there. The sample record holds a small tilt of the light and a shift of the axis. The fit takes them up only near its own lines (@sec:grt-spectrometer).
 :::
 
 ::: answer exr:grt-equivalent-width
@@ -330,7 +330,7 @@ Solving them gives $a = \qty{562.57}{nm}$ and $b = \qty{474.45}{nm}$. Then $d = 
 
 (b) The recorded flux at each wavelength is the mean of the true flux over a window \qty{0.30}{nm} wide. While the window holds the whole line, the mean drop is $0.076/0.30 = 0.253$, so the flux is 0.747. This holds while the line lies inside the window, over $0.30 - 0.08 = \qty{0.22}{nm}$. On each side the drop falls in a straight line to zero over \qty{0.08}{nm}, as the line slides out of the window. The dip is a trapezoid \qty{0.38}{nm} wide at its base.
 
-(c) The trapezoid has the depth 0.253, a flat top \qty{0.22}{nm} wide and two ramps \qty{0.08}{nm} wide. Its area is $0.253 \times (0.22 + 0.08)\ \mathrm{nm} = \qty{0.076}{nm}$, the equivalent width. In general, each wavelength of the true dip is spread over the window with a total weight of 1, so no light is lost or gained.
+(c) The trapezoid has the depth 0.253, a flat top \qty{0.22}{nm} wide and two ramps \qty{0.08}{nm} wide. Its area is $0.253 \times (0.22 + 0.08)\ \mathrm{nm} = \qty{0.076}{nm}$, the equivalent width. In general, each wavelength of the true dip is spread over the window with the total weight 1. So no light is lost or gained.
 :::
 
 ::: answer exr:grt-d-vacuum

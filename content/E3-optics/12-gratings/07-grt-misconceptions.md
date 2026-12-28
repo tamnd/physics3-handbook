@@ -5,7 +5,7 @@ title: Misconceptions
 Five wrong ideas about gratings and spectra are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:grt-prism (A grating works like a prism)
-Both spread white light into colours, but in opposite orders and for different reasons. A prism bends violet light most, because the index of glass is higher for short waves. A grating turns red light most, since $\sin\theta_m$ grows with $\lambda$ (@eq:grt-equation). A grating also makes several orders, and it sends part of the light straight on, uncoloured, in the order 0. Its angles follow from $d$ and $\lambda$ alone, with no property of a material in them.
+Both spread white light into colours, but in opposite orders and for different reasons. A prism bends violet light most, because the index of glass is higher for short waves. A grating turns red light most, since $\sin\theta_m$ grows with $\lambda$ (@eq:grt-equation). A grating also makes several orders, and it sends part of the light straight on, uncoloured, in the order 0. Its angles follow from $d$ and $\lambda$ only, with no property of a material in them.
 :::
 
 ::: misconception mis:grt-more-lines (More lines per millimetre always resolve better)
@@ -21,5 +21,5 @@ The core of the line D2 of the Sun still holds 0.045 of the light of the band be
 :::
 
 ::: misconception mis:grt-no-calibration (A spectrometer measures the wavelength by itself)
-A spectrometer measures the place of a line in a photo. To turn places into wavelengths it needs $d$, the angle of the camera and its focal length in pixels, and none of these is known well enough. The tracks of a DVD may differ from their nominal spacing by 4 percent [@ecma267], which moves the D lines by many nanometres. So every spectrometer is calibrated on lines of known wavelength, and is trusted only near them (@sec:grt-spectrometer).
+A spectrometer measures the place of a line in a photo. To turn places into wavelengths it needs $d$, the angle of the camera and its focal length in pixels. None of these is known well enough. The tracks of a DVD may differ from their nominal spacing by 4 percent [@ecma267], which moves the D lines by many nanometres. So every spectrometer is calibrated on lines of known wavelength, and is trusted only near them (@sec:grt-spectrometer).
 :::

@@ -11,7 +11,7 @@ The numbers of @ex:grt-phone-dispersion set the design. A tube of black card rol
 No other order spoils the photo. With the light square on, the second order needs $\lambda \le d/2 = \qty{370}{nm}$, in the ultraviolet. The zero order goes straight on along the tube, $50^\circ$ from the axis of the camera and outside its field. Near the D lines one pixel covers \qty{0.15}{nm}, and the two lines lie 4 pixels apart.
 
 ::: figure fig:grt-lab-setup {fig=e3-12-lab-setup width=1}
-The DVD spectrometer of the lab seen from above, to scale except the slit. The slit, \qty{0.1}{mm} wide, closes the far end of a tube \qty{297}{mm} long. The piece of DVD closes the near end, square to the tube. The phone stands in front of the DVD, with its lens about \qty{1}{cm} from it and its camera turned by $50^\circ$ from the axis of the tube. The inset shows this end four times larger. The first order fans out from $32.7^\circ$ at \qty{400}{nm} to $71.1^\circ$ at \qty{700}{nm}, inside the field of the camera, shaded.
+The DVD spectrometer of the lab seen from above, to scale except the slit. The slit, \qty{0.1}{mm} wide, closes the far end of a tube \qty{297}{mm} long. The piece of DVD closes the near end, square to the tube. The phone stands in front of the DVD, with its lens about \qty{1}{cm} from it. Its camera is turned by $50^\circ$ from the axis of the tube. The inset shows this end four times larger. The first order fans out from $32.7^\circ$ at \qty{400}{nm} to $71.1^\circ$ at \qty{700}{nm}, inside the field of the camera, shaded.
 :::
 
 Light from the slit spreads over the whole end of the tube, so the DVD is lit over a strip far wider than the pupil. The pupil, \qty{2.36}{mm} across, sees \qty{3.9}{mm} of the DVD in the first order (@sec:grt-spectrometer). That is about 5300 lines, more than five times the 987 that the D lines need. So the grating is not the limit, and the slit is.
@@ -29,12 +29,12 @@ The lab needs light with the D lines in it. Three sources are safe at home. The 
 
 *Set-up.*
 
-1. Make a clear grating about \qty{4}{cm} across from the DVD, as in A1: split the two layers of plastic and lift the film of dye or metal off with tape (@lab:spc-dvd-spectroscope). Mark on it the direction of the tracks, which run along the circles of the disc.
+1. Make a clear grating about \qty{4}{cm} across from the DVD, as in A1. Split the two layers of plastic and lift the film of dye or metal off with tape (@lab:spc-dvd-spectroscope). Mark on it the direction of the tracks, which run along the circles of the disc.
 2. Roll the card along its long side into a tube about \qty{3}{cm} across, \qty{297}{mm} long, and tape it. Close one end with card that has a hole \qty{1}{cm} across.
 3. Make the slit across this hole. Hold the razor blades only by their metal backs. Lay one blade over the hole, sharp edge to the middle, and tape it down. Lay the strip of printer paper against its edge, and the second blade against the paper, with the two edges parallel. Tape the second blade, then pull the paper out. Printer paper is about \qty{0.1}{mm} thick, so the gap is about that wide.
 4. Tape the grating over the other end of the tube, with its tracks parallel to the slit.
 5. Read the focal length of the lens in the photo details, and the width of the photo in pixels. Find the size of a pixel from the specifications of the phone, or as in Chapter 3 (@sec:lns-torch-lab). Divide the focal length by the pixel size to get $f$, the focal length in pixels. It is 3014 for the phone of Chapter 4. The pixel of the axis $x_0$ is the middle of the row.
-6. With the protractor, set the phone so that its camera axis makes $50^\circ$ with the axis of the tube, and its lens lies about \qty{1}{cm} from the grating, near the edge of the tube on the side to which the colours go. The photo must show the spectrum from violet to red. If its red end is cut off, move the lens closer to the grating. Tape the phone to the tube so that it cannot move between photos. Turn off the flash and HDR, set the zoom to 1×, and lock the focus and the exposure.
+6. With the protractor, set the axis of the camera at $50^\circ$ to the axis of the tube. Put the lens about \qty{1}{cm} from the grating, near the edge of the tube on the side to which the colours go. The photo must show the spectrum from violet to red. If its red end is cut off, move the lens closer to the grating. Tape the phone to the tube so that it cannot move between photos. Turn off the flash and HDR, set the zoom to 1×, and lock the focus and the exposure.
 
 *Steps.*
 
@@ -82,7 +82,7 @@ All four agree with NIST [@kramida2026] within their uncertainty. In sunlight th
 The D lines in the sample record, simulated, not measured. (a) Sunlight on white paper: the band near \qty{589}{nm}, with the two dark lines dipping to about 0.72 and 0.78. (b) A low-pressure sodium lamp: two bright lines, D2 twice as bright as D1. In both, the dots are pixels, and the curve is the computed light of the spectrometer of @ex:grt-phone-dispersion.
 :::
 
-*Your record.* Give the focal length and pixel size you used, $f$ and $x_0$, the pixels of the five lines of mercury, the two coefficients of the fit, $s$, $d$ and $\theta_\mathrm{c}$. Then give the D lines with their uncertainties, their distance, and the NIST values you compare them with.
+*Your record.* Give the focal length and pixel size you used, with $f$ and $x_0$. Give the pixels of the five lines of mercury, the two coefficients of the fit, $s$, $d$ and $\theta_\mathrm{c}$. Then give the D lines with their uncertainties, their distance, and the NIST values you compare them with.
 
 *What the method cannot do.* Outside the lines of mercury the fit is an extrapolation. In the sample record H$\alpha$ at \qty{656.28}{nm} reads \qty{0.15}{nm} high. A helium lamp, with its red line at \qty{667.82}{nm}, would extend the calibration. A slit set with a strip of paper is only roughly \qty{0.1}{mm} wide and only roughly parallel. A wedge-shaped slit gives a wider line in one part of the photo than in another, so read every line on the same row. The camera of a phone processes its photos, and its colour filters make neighbouring pixels see different colours. A line in yellow light falls on both red and green pixels, so it can look a little wider than computed. A raw photo, if the phone can save one, avoids some of this.
 
