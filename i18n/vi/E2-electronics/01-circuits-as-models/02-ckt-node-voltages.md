@@ -1,7 +1,7 @@
 ---
 title: Điện thế nút
 source: content/E2-electronics/01-circuits-as-models/02-ckt-node-voltages.md
-source_hash: "0cdf4aa0"
+source_hash: "1689dbb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ trong đó $\mathbf{V}$ là danh sách các điện thế nút chưa biết, $\m
 - phần tử $G_{jk}$ ngoài đường chéo là điện dẫn của điện trở nằm giữa hai nút $j$ và $k$, lấy dấu âm, hoặc bằng không nếu không có điện trở nào;
 - phần tử $I_j$ là dòng điện mà các nguồn đẩy vào nút $j$: $I_\mathrm{s}$ với một nguồn dòng, và $V_\mathrm{s}/R$ với một nguồn áp $V_\mathrm{s}$ nối với nút qua một điện trở $R$.
 
-Vậy $\mathsf{G}$ đối xứng, vì điện trở giữa $j$ và $k$ cũng là điện trở giữa $k$ và $j$. Nếu mỗi nút được nối với nút gốc qua một đường nào đó gồm các điện trở, hệ có đúng một nghiệm: đó là kết quả của Kirchhoff mà E1 đã nêu ở @rem:cur-unique. Một chương trình mô phỏng như SPICE viết ma trận này cho một mạng hàng nghìn nút và giải nó trong chốc lát. Bằng tay, hai hay ba nút là giới hạn, như ba nút của mạch hình thang ở @fig:ckt-ladder.
+Vậy $\mathsf{G}$ đối xứng, vì điện trở giữa $j$ và $k$ cũng là điện trở giữa $k$ và $j$. Nếu mỗi nút được nối với nút gốc qua một đường nào đó gồm các điện trở, hệ có đúng một nghiệm: đó là kết quả của Kirchhoff mà E1 đã nêu ở @rem:cur-unique. Một chương trình mô phỏng như SPICE viết ma trận này cho một mạng hàng nghìn nút và giải nó trong chốc lát. Bằng tay, hai hay ba nút là giới hạn, như ba nút của mạch bậc thang ở @fig:ckt-ladder.
 
 ::: figure fig:ckt-ladder {fig=e2-01-ladder width=1}
 Một thang điện trở gồm các điện trở $\qty{1}{kΩ}$ và $\qty{2}{kΩ}$ được cấp bởi $\qty{8.0}{V}$, với ba nút chưa biết, và ma trận điện dẫn của nó tính bằng milisimen. Mỗi điện thế nút bằng một nửa điện thế nút trước nó: $\qty{4.0}{V}$, $\qty{2.0}{V}$ và $\qty{1.0}{V}$.
@@ -97,12 +97,12 @@ Khi $R_1/R_2 = R_3/R_4$, hai đầu ra bằng nhau, và đồng hồ chỉ khôn
 :::
 
 ::: example ex:ckt-bridge (Một cầu và một đồng hồ có lấy dòng điện)
-*Bài toán.* Một cầu có $V_\mathrm{s} = \qty{9.0}{V}$, $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, và một cảm biến $R_4 = \qty{1.010}{kΩ}$. (a) Tìm điện áp ra mà một đồng hồ không lấy dòng điện đọc được. (b) Một đồng hồ kim ở thang đo thấp nhất có $R_\mathrm{m} = \qty{10}{kΩ}$. Tìm số chỉ của nó.
+*Bài toán.* Một cầu có $V_\mathrm{s} = \qty{9.0}{V}$, $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, và một cảm biến $R_4 = \qty{1.010}{kΩ}$. (a) Tìm điện áp ra mà một đồng hồ không lấy dòng điện đọc được. (b) Một đồng hồ kim ở thang đo thấp nhất có $R_\mathrm{in} = \qty{10}{kΩ}$. Tìm số chỉ của nó.
 
 *Lời giải.* (a) Khi không có dòng điện qua đồng hồ, mỗi bên là một mạch chia điện áp: $V_\mathrm{a} = V_\mathrm{s}R_2/(R_1 + R_2) = \qty{4.500}{V}$ và $V_\mathrm{b} = V_\mathrm{s}R_4/(R_3 + R_4) = \qty{4.522}{V}$. Điện áp ra là $V_\mathrm{b} - V_\mathrm{a} = \qty{22.4}{mV}$.
 
 (b) Đồng hồ nối $a$ với $b$ qua $\qty{10}{kΩ}$, nên hai mạch chia điện áp không còn tách rời. Gọi các điện thế nút lúc này là $V_\mathrm{a}'$ và $V_\mathrm{b}'$. Quy tắc nút ở mỗi nút cho
-$$ \frac{V_\mathrm{a}' - V_\mathrm{s}}{R_1} + \frac{V_\mathrm{a}'}{R_2} + \frac{V_\mathrm{a}' - V_\mathrm{b}'}{R_\mathrm{m}} = 0 , \qquad \frac{V_\mathrm{b}' - V_\mathrm{s}}{R_3} + \frac{V_\mathrm{b}'}{R_4} + \frac{V_\mathrm{b}' - V_\mathrm{a}'}{R_\mathrm{m}} = 0 . $$
+$$ \frac{V_\mathrm{a}' - V_\mathrm{s}}{R_1} + \frac{V_\mathrm{a}'}{R_2} + \frac{V_\mathrm{a}' - V_\mathrm{b}'}{R_\mathrm{in}} = 0 , \qquad \frac{V_\mathrm{b}' - V_\mathrm{s}}{R_3} + \frac{V_\mathrm{b}'}{R_4} + \frac{V_\mathrm{b}' - V_\mathrm{a}'}{R_\mathrm{in}} = 0 . $$
 Nhân mỗi phương trình với $\qty{1}{kΩ}$: $2{,}1\,V_\mathrm{a}' - 0{,}1\,V_\mathrm{b}' - \qty{9}{V} = 0$ và $-0{,}1\,V_\mathrm{a}' + 2{,}0901\,V_\mathrm{b}' - \qty{9}{V} = 0$, là các hàng của ma trận điện dẫn tính bằng milisimen. Chúng cho $V_\mathrm{a}' = \qty{4.50102}{V}$ và $V_\mathrm{b}' = \qty{4.52137}{V}$, và đồng hồ đọc $V_\mathrm{b}' - V_\mathrm{a}' = \qty{20.35}{mV}$.
 
 *Kiểm tra.* Đồng hồ đọc thấp đi khoảng 9 %, vì nó lấy một dòng điện từ cầu. @sec:ckt-thevenin tìm ra cùng con số này với ít công sức hơn.

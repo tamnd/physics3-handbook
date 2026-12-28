@@ -4,7 +4,7 @@
    the probabilities as bars on a logarithmic axis, the bars from k on in the accent. The axes follow b and k: the
    count axis runs past both, and the probability axis goes down to the smallest bar drawn, so no bar is cut. */
 phbFigure("prb-poisson-tail", (function () {
-  var W = 400, H = 300, XL = 52, XR = 372, YT = 34, YB = 200;
+  var W = 400, H = 300, XL = 52, XR = 372, YT = 42, YB = 200;
   function f(x) { return Number(x).toFixed(2); }
   function tx(c, x, y, s, anchor) {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
@@ -67,13 +67,13 @@ phbFigure("prb-poisson-tail", (function () {
           tx("num", XL - 6, Y(Math.pow(10, e)) + 4, e === 0 ? "1" : "10" + sup(t.num(e, 0)), "end"));
       }
       out.push(ln("ref", X(m.b), YB, X(m.b), YT));
-      out.push(tx("lab", X(m.b) + 4, YT + 10, it("b"), "start"));
+      out.push(tx("lab", X(m.b), YT - 4, it("b")));
       out.push(tx("lab", XR, YB + 28, vi ? "số đếm " + it("j") : "count " + it("j"), "end"));
-      out.push(tx("lab", XL, YT - 8, it("P") + "(" + it("j") + " | " + it("b") + ")", "middle"));
+      out.push(tx("lab", 8, YT - 8, it("P") + "(" + it("j") + " | " + it("b") + ")", "start"));
       out.push(tx("num", 8, 250, it("b") + " = " + t.num(m.b, 1) + ",  " + it("k") + " = " + t.num(m.k, 0) + ",  " +
         it("P") + "(" + it("k") + " | " + it("b") + ") = " + sci(t, m.pk), "start"));
       out.push(tx("num", 8, 270, it("P") + "(" + it("j") + " ≥ " + it("k") + " | " + it("b") + ") = " +
-        sci(t, m.p) + (vi ? ",  khoảng một lần trong " : ",  about one in ") + t.num(m.one, 0), "start"));
+        sci(t, m.p) + (vi ? ",  khoảng một lần trong " : ",  about one in ") + (m.one < 1e5 ? t.num(m.one, 0) : sci(t, m.one)), "start"));
       return out.join("");
     },
   };

@@ -24,7 +24,7 @@ readout:
   - key: p
     label:
       en: "probability of <var>k</var> or more counts"
-      vi: "xác suất có từ <var>k</var> số đếm trở lên"
+      vi: "xác suất để số đếm từ <var>k</var> trở lên"
     digits: 6
   - key: one
     label:
@@ -34,7 +34,7 @@ readout:
   - key: pk
     label:
       en: "probability of exactly <var>k</var> counts"
-      vi: "xác suất có đúng <var>k</var> số đếm"
+      vi: "xác suất để số đếm đúng bằng <var>k</var>"
     digits: 6
 say:
   common:

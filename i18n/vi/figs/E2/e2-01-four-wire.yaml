@@ -1,0 +1,4 @@
+# The labels of figs/E2/e2-01-four-wire.py in Vietnamese.
+'A circuit. A battery on the left drives a current along the top wire through a resistor of 47 ohms, and down through the part R x on the right, then back along the bottom wire. Voltmeter 1 is joined across the 47 ohm resistor. Voltmeter 2 is joined by its own two wires to the part, at two points inside the points where the current wires join it.': 'Một mạch điện. Một cục pin ở bên trái đẩy dòng điện dọc theo dây trên qua một điện trở 47 ôm, rồi đi xuống qua linh kiện R x ở bên phải, và trở về theo dây dưới. Vôn kế 1 mắc giữa hai đầu điện trở 47 ôm. Vôn kế 2 nối vào linh kiện bằng hai dây riêng của nó, tại hai điểm nằm phía trong hai điểm mà các dây dẫn dòng nối vào.'
+'current wires': 'dây dẫn dòng'
+'sense wires': 'dây đo áp'

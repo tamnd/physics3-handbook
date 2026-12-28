@@ -13,7 +13,7 @@ Siméon Denis Poisson published the limit of the binomial distribution in 1837, 
 :::
 
 ::: note {for=history}
-The papers of the discovery in 2012 [@chatrchyan2012; @aad2012] used the tools of this chapter on a larger scale. Each combined several decay channels, as @eq:prb-poisson-sum pools counts. Each modelled its background and quoted the tail probability in Gaussian standard deviations. The field had agreed to call a result a discovery only at five standard deviations, a tail of about $3 \times 10^{-7}$. Both experiments passed it by combining channels, though no single channel did.
+The papers of the discovery in 2012 [@chatrchyan2012; @aad2012] used the tools of this chapter on a larger scale. Each combined several decay channels, as @eq:prb-poisson-sum pools counts. Each modelled its background and quoted the tail probability in Gaussian standard deviations. The field had agreed to call a result a discovery only at five standard deviations, a tail of about $3 \times 10^{-7}$. Both experiments reached it by combining channels, though no single channel did.
 :::
 
 ## Where it goes

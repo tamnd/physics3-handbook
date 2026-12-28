@@ -17,7 +17,7 @@ Gieo hai con xúc xắc cân đối. (a) Dùng quy tắc cộng có phần chồ
 :::
 
 ::: exercise exr:prb-base-rate {level=1 kind=computation}
-Phép nhận dạng của @ex:prb-lepton-id được dùng trên một mẫu mà cứ một nghìn ứng viên thì có một electron thật. (a) $P(\text{real} \mid \text{pass})$ bằng bao nhiêu? (b) Tỉ lệ vết giả phải bằng bao nhiêu để một nửa số ứng viên đạt là thật?
+Phép nhận dạng của @ex:prb-lepton-id được dùng trên một mẫu mà cứ một nghìn ứng viên thì có một electron thật. (a) $P(\text{thật} \mid \text{đạt})$ bằng bao nhiêu? (b) Tỉ lệ vết giả phải bằng bao nhiêu để một nửa số ứng viên đạt là thật?
 :::
 
 ::: exercise exr:prb-two-tags {level=2 kind=computation}
@@ -35,7 +35,7 @@ Mỗi lepton trong bốn lepton được tìm thấy với $\varepsilon = 0.95$,
 :::
 
 ::: exercise exr:prb-tag-probe-size {level=2 kind=computation}
-Một phép nhận dạng muon có hiệu suất gần 0,94. (a) Phép gắn thẻ và thăm dò cần bao nhiêu đầu dò để $u(\hat\varepsilon) = 0.001$? (b) Người ta muốn biết hiệu suất trong 10 khoảng xung lượng, mỗi khoảng chính xác tới 0,001. Khi đó cần bao nhiêu đầu dò? (c) Điều gì đặt một mức sàn dưới độ bất định mà thêm đầu dò cũng không hạ được?
+Một phép nhận dạng muon có hiệu suất gần 0,94. (a) Phép gắn thẻ và thăm dò cần bao nhiêu đầu dò để $u(\hat\varepsilon) = 0.001$? (b) Người ta muốn biết hiệu suất trong 10 khoảng động lượng, mỗi khoảng chính xác tới 0,001. Khi đó cần bao nhiêu đầu dò? (c) Điều gì đặt một mức sàn dưới độ bất định mà thêm đầu dò cũng không hạ được?
 :::
 
 ::: exercise exr:prb-rule-three {level=1 kind=computation}
@@ -45,7 +45,7 @@ Một bộ kích hoạt được thử trên 300 sự kiện, và không lần n
 ## Số đếm trên nền phông
 
 ::: exercise exr:prb-poisson-limit {level=2 kind=derivation}
-(a) Chứng tỏ rằng $(1 - \mu/n)^n$ tiến tới $e^{-\mu}$ khi $n$ tăng, bằng cách lấy lôgarit của nó và dùng $\ln(1 - x) = -x - x^2/2 - \cdots$. (b) Tính $(1 - \mu/n)^n$ với $\mu = 2$, $n = 10$ và $n = 1000$, rồi so với $e^{-2}$. (c) Ô (b) của @fig:prb-poisson-limit cho thấy cột nhị thức ở $k = 0$ thấp hơn hẳn chấm của nó. Cột đó là con số nào trong các số bạn vừa tính?
+(a) Chứng tỏ rằng $(1 - \mu/n)^n$ tiến tới $e^{-\mu}$ khi $n$ tăng, bằng cách lấy logarit của nó và dùng $\ln(1 - x) = -x - x^2/2 - \cdots$. (b) Tính $(1 - \mu/n)^n$ với $\mu = 2$, $n = 10$ và $n = 1000$, rồi so với $e^{-2}$. (c) Ô (b) của @fig:prb-poisson-limit cho thấy cột nhị thức ở $k = 0$ thấp hơn hẳn chấm của nó. Cột đó là con số nào trong các số bạn vừa tính?
 :::
 
 ::: exercise exr:prb-single-bin {level=1 kind=computation}

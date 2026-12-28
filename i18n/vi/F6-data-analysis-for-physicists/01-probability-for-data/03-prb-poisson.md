@@ -17,7 +17,7 @@ Bạn đã gặp phân bố Poisson ở @sec:dis-poisson. Một số đếm có 
 Trong những năm thu các dữ liệu này, LHC đã cho proton va chạm khoảng $10^{15}$ lần. Mỗi va chạm có cơ hội cỡ $10^{-13}$ để tạo ra một trong các sự kiện của tệp. Vậy số sự kiện là một số đếm nhị thức, với $n$ khổng lồ và $\varepsilon$ cực nhỏ. Tích của chúng, giá trị trung bình $\mu = n\varepsilon$, là một số vừa phải.
 
 Hãy theo dõi @eq:prb-binomial khi $n$ tăng mà $\mu$ giữ nguyên. Ba bước là đủ. Thứ nhất, khi $k$ nhỏ hơn $n$ rất nhiều, tỉ số $n!/(n-k)! = n(n-1)\cdots(n-k+1)$ gần bằng $n^k$. Vậy hệ số nhị thức gần bằng $n^k/k!$, và $n^k \varepsilon^k = \mu^k$. Thứ hai, $(1 - \varepsilon)^{n-k}$ gần bằng $(1 - \varepsilon)^n$, vì $k$ thừa số gần 1 hầu như không thay đổi gì. Thứ ba, $(1 - \mu/n)^n$ tiến tới $e^{-\mu}$, nhờ cùng bước $\ln(1 - x) \approx -x$ đã cho ta quy tắc số ba. Gộp lại,
-$$ \binom{n}{k} \varepsilon^k (1 - \varepsilon)^{n-k} \;\to\; \frac{\mu^k e^{-\mu}}{k!} \quad \text{as } n \to \infty \text{ with } n\varepsilon = \mu . $$ {#eq:prb-poisson-limit}
+$$ \binom{n}{k} \varepsilon^k (1 - \varepsilon)^{n-k} \;\to\; \frac{\mu^k e^{-\mu}}{k!} \quad \text{khi } n \to \infty \text{ với } n\varepsilon = \mu . $$ {#eq:prb-poisson-limit}
 Vế phải là @eq:dis-poisson. Phân bố Poisson là phân bố nhị thức của rất nhiều lần thử, mỗi lần hiếm khi thành công. Phương sai nhị thức $n\varepsilon(1 - \varepsilon)$ trở thành $\mu$, vì $1 - \varepsilon$ gần bằng 1.
 
 ::: figure fig:prb-poisson-limit {fig=f6-01-poisson-limit width=1}
@@ -128,7 +128,7 @@ func TestTailToys(t *testing.T) {
 ```
 
 ::: figure fig:prb-tail {fig=f6-01-tail width=1 interactive=prb-poisson-tail}
-Các xác suất Poisson $P(k \mid 4.2)$ với $k$ từ 0 đến 15, trên trục logarit. Các cột từ 12 trở đi, tô màu nhấn, cộng lại được 0,00137, là xác suất của 12 số đếm trở lên khi kì vọng là 4,2. Đường nét đứt đánh dấu giá trị trung bình 4,2.
+Các xác suất Poisson $P(k \mid 4.2)$ với $k$ từ 0 đến 15, trên trục logarit. Các cột từ 12 trở đi, tô màu nhấn, cộng lại được 0,00137, là xác suất để số đếm từ 12 trở lên khi kì vọng là 4,2. Đường nét đứt đánh dấu giá trị trung bình 4,2.
 :::
 
 @fig:prb-tail cho thấy phân bố trên trục logarit, nơi ta nhìn thấy được cái đuôi. Trong hình động, bạn chọn $b$ và số đếm quan sát được, và hình cho đuôi dưới dạng một con số và dưới dạng một lần trong bao nhiêu lần.
@@ -138,7 +138,7 @@ Các xác suất Poisson $P(k \mid 4.2)$ với $k$ từ 0 đến 15, trên trụ
 Đáp số phụ thuộc vào $b$, mà $b$ có độ bất định 1,12. @fig:prb-tail-vs-b vẽ đuôi theo $b$. Trên khoảng $b = 4.2 \pm 1.12$, đuôi chạy từ 0,00009 đến 0,0087, chênh nhau gần một trăm lần. Số đếm 12 là chính xác, nhưng phông mà nó được so sánh thì không.
 
 ::: figure fig:prb-tail-vs-b {fig=f6-01-tail-vs-b width=1}
-Xác suất của 12 số đếm trở lên, $P(k \ge 12 \mid b)$, theo phông kì vọng $b$ từ 2 đến 6,5, trên trục logarit. Chấm đặc là ước lượng từ dải biên $b = 4.2$, và dải màu trải theo độ bất định chuẩn 1,12 của nó. Các chấm rỗng là ước lượng từ các dải biên hẹp hơn, $b = 2.25$, và từ các dải biên rộng hơn, $b = 4.5$.
+Xác suất để số đếm từ 12 trở lên, $P(k \ge 12 \mid b)$, theo phông kì vọng $b$ từ 2 đến 6,5, trên trục logarit. Chấm đặc là ước lượng từ dải biên $b = 4.2$, và dải màu trải theo độ bất định chuẩn 1,12 của nó. Các chấm rỗng là ước lượng từ các dải biên hẹp hơn, $b = 2.25$, và từ các dải biên rộng hơn, $b = 4.5$.
 :::
 
 Việc chọn dải biên cũng làm $b$ dịch chuyển. Các dải biên hẹp, từ 112 đến 118 GeV và từ 133 đến 139 GeV, chứa 3 sự kiện trong 12 GeV, nên $b = 2.25$ và đuôi là $4.5 \times 10^{-6}$. Các dải biên rộng, từ 100 đến 118 GeV và từ 133 đến 151 GeV, chứa 18 sự kiện trong 36 GeV, nên $b = 4.5$ và đuôi là 0,0024. Cả hai lựa chọn đều trông hợp lí. Đáp số của chúng chênh nhau 500 lần. Một phép phân tích công bằng cố định các dải biên trước khi nhìn vào cửa sổ, và @exr:prb-sideband-choice yêu cầu bạn bảo vệ một lựa chọn.
@@ -156,5 +156,5 @@ Cuối cùng, đuôi là xác suất của dữ liệu nếu không có tín hi�
 ::: check chk:prb-poisson
 1. Hai số đếm độc lập có giá trị trung bình 1,5 và 2,5. Tổng của chúng tuân theo phân bố nào, và giá trị trung bình của nó là bao nhiêu?
 2. Các dải biên có tổng độ rộng 40 GeV chứa 20 sự kiện. Chúng cho phông nào, kèm độ bất định chuẩn, trong một cửa sổ rộng 10 GeV?
-3. Kì vọng một phông $b = 1$. Xác suất có từ 1 số đếm trở lên là bao nhiêu?
+3. Kì vọng một phông $b = 1$. Xác suất để số đếm từ 1 trở lên là bao nhiêu?
 :::

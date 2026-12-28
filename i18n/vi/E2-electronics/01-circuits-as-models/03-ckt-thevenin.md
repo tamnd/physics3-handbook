@@ -1,7 +1,7 @@
 ---
 title: Mạch tương đương Thévenin
 source: content/E2-electronics/01-circuits-as-models/03-ckt-thevenin.md
-source_hash: "9eb9fb64"
+source_hash: "6088fa4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,11 +60,11 @@ Mạch tương đương cho cùng hiệu điện thế và dòng điện ở đ�
 Mọi vôn kế đều là một tải. Ở @ex:cur-voltmeter-load, E1 thấy rằng một đồng hồ $\qty{10}{MΩ}$ đo một nửa của một mạch chia điện áp gồm hai điện trở $\qty{1.0}{MΩ}$ đọc thấp đi 5 %. Với mạch tương đương, sai số có một dạng đơn giản.
 
 ::: example ex:ckt-meter-divider (Một đồng hồ tốt trên một mạch chia điện áp có điện trở lớn)
-*Bài toán.* Hai điện trở, $R_1 = \qty{1.0}{MΩ}$ và $R_2 = \qty{1.0}{MΩ}$, mắc nối tiếp trên $V_\mathrm{s} = \qty{10.0}{V}$. Một vôn kế có $R_\mathrm{m} = \qty{10}{MΩ}$ đo hiệu điện thế giữa hai đầu $R_2$. Nó chỉ bao nhiêu, và thấp đi theo tỉ lệ nào?
+*Bài toán.* Hai điện trở, $R_1 = \qty{1.0}{MΩ}$ và $R_2 = \qty{1.0}{MΩ}$, mắc nối tiếp trên $V_\mathrm{s} = \qty{10.0}{V}$. Một vôn kế có $R_\mathrm{in} = \qty{10}{MΩ}$ đo hiệu điện thế giữa hai đầu $R_2$. Nó chỉ bao nhiêu, và thấp đi theo tỉ lệ nào?
 
-*Lời giải.* Nhìn từ đồng hồ, mạch chia điện áp có $V_\mathrm{Th} = V_\mathrm{s}R_2/(R_1 + R_2) = \qty{5.00}{V}$ và $R_\mathrm{Th} = R_1R_2/(R_1 + R_2) = \qty{0.50}{MΩ}$. Đồng hồ và $R_\mathrm{Th}$ tạo thành một mạch chia điện áp, và đồng hồ chỉ $V_\mathrm{Th}R_\mathrm{m}/(R_\mathrm{Th} + R_\mathrm{m}) = \qty{4.76}{V}$. Nó thấp đi theo tỉ lệ $R_\mathrm{Th}/(R_\mathrm{Th} + R_\mathrm{m}) = 0{,}048$, khoảng 5 %.
+*Lời giải.* Nhìn từ đồng hồ, mạch chia điện áp có $V_\mathrm{Th} = V_\mathrm{s}R_2/(R_1 + R_2) = \qty{5.00}{V}$ và $R_\mathrm{Th} = R_1R_2/(R_1 + R_2) = \qty{0.50}{MΩ}$. Đồng hồ và $R_\mathrm{Th}$ tạo thành một mạch chia điện áp, và đồng hồ chỉ $V_\mathrm{Th}R_\mathrm{in}/(R_\mathrm{Th} + R_\mathrm{in}) = \qty{4.76}{V}$. Nó thấp đi theo tỉ lệ $R_\mathrm{Th}/(R_\mathrm{Th} + R_\mathrm{in}) = 0{,}048$, khoảng 5 %.
 
-*Kiểm tra.* Đây là số chỉ của E1. Với một đồng hồ lớn hơn nhiều so với $R_\mathrm{Th}$, tỉ lệ gần bằng $R_\mathrm{Th}/R_\mathrm{m}$, ở đây là $0{,}05$: sai số chỉ phụ thuộc vào tỉ số của hai điện trở.
+*Kiểm tra.* Đây là số chỉ của E1. Với một đồng hồ lớn hơn nhiều so với $R_\mathrm{Th}$, tỉ lệ gần bằng $R_\mathrm{Th}/R_\mathrm{in}$, ở đây là $0{,}05$: sai số chỉ phụ thuộc vào tỉ số của hai điện trở.
 :::
 
 Vậy một số chỉ đáng tin khi điện trở vào của đồng hồ lớn so với điện trở Thévenin của thứ nó đo. Một đồng hồ vạn năng $\qty{10}{MΩ}$ là một đồng hồ hoàn hảo cho một cục pin, và là một đồng hồ kém cho một mạch chia điện áp cỡ megaôm. Một mục sau của chương này quay lại với đồng hồ đo và các giới hạn của nó.
@@ -73,8 +73,8 @@ Vậy một số chỉ đáng tin khi điện trở vào của đồng hồ lớ
 
 Bây giờ là chiếc hộp ở @fig:ckt-predict. Bên trong nó tuyến tính, gồm pin và điện trở, nên nó có một mạch tương đương Thévenin, và hai số chỉ của nó xác định mạch đó (@fig:ckt-two-loads).
 
-::: figure fig:ckt-two-loads {fig=e2-01-two-loads width=1}
-Chiếc hộp ở @fig:ckt-predict trên đồ thị $V$ theo $I$. Hai số chỉ, $\qty{6.0}{V}$ khi để hở và $\qty{4.0}{V}$ với $\qty{1.0}{kΩ}$, xác định đường $V = V_\mathrm{Th} - R_\mathrm{Th}I$ của hộp. Các đường mảnh qua gốc là các tải $\qty{1.0}{kΩ}$ và $\qty{2.0}{kΩ}$. Tải thứ hai cắt đường của hộp ở $\qty{4.8}{V}$.
+::: figure fig:ckt-two-loads {fig=e2-01-two-loads width=1 interactive=ckt-thevenin-box}
+Chiếc hộp ở @fig:ckt-predict trên đồ thị $V$ theo $I$. Hai số chỉ, $\qty{6.0}{V}$ khi để hở và $\qty{4.0}{V}$ với $\qty{1.0}{kΩ}$, xác định đường $V = V_\mathrm{Th} - R_\mathrm{Th}I$ của hộp. Các đường mảnh qua gốc là các tải $\qty{1.0}{kΩ}$ và $\qty{2.0}{kΩ}$. Tải thứ hai cắt đường của hộp ở $\qty{4.8}{V}$. Trên trang web, bạn có thể chỉnh tải và đọc dòng điện, hiệu điện thế và công suất trên nó.
 :::
 
 ::: example ex:ckt-box (Chiếc hộp của phần dự đoán)
@@ -108,11 +108,11 @@ Vậy công suất lớn nhất và cách dùng năng lượng tốt nhất khô
 Cầu ở @ex:ckt-bridge cần hai phương trình nút để tìm số chỉ của một đồng hồ $\qty{10}{kΩ}$. Mạch tương đương của nó làm việc đó bằng một mạch chia điện áp.
 
 ::: example ex:ckt-bridge-thevenin (Cầu qua mạch tương đương Thévenin của nó)
-*Bài toán.* Với cầu ở @ex:ckt-bridge, có $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, $R_4 = \qty{1.010}{kΩ}$ và điện áp ra khi để hở $V_\mathrm{Th} = \qty{22.39}{mV}$, tìm mạch tương đương Thévenin giữa $a$ và $b$, và số chỉ của các đồng hồ có $R_\mathrm{m} = \qty{10}{kΩ}$ và $R_\mathrm{m}' = \qty{10}{MΩ}$.
+*Bài toán.* Với cầu ở @ex:ckt-bridge, có $R_1 = \qty{1.000}{kΩ}$, $R_2 = \qty{1.000}{kΩ}$, $R_3 = \qty{1.000}{kΩ}$, $R_4 = \qty{1.010}{kΩ}$ và điện áp ra khi để hở $V_\mathrm{Th} = \qty{22.39}{mV}$, tìm mạch tương đương Thévenin giữa $a$ và $b$, và số chỉ của các đồng hồ có $R_\mathrm{in} = \qty{10}{kΩ}$ và $R_\mathrm{in}' = \qty{10}{MΩ}$.
 
 *Lời giải.* Thay nguồn bằng dây dẫn. Đỉnh và đáy của cầu khi đó là một nút. Nhìn từ $a$, $R_1$ và $R_2$ mắc song song; nhìn từ $b$, $R_3$ và $R_4$ mắc song song; và đồng hồ thấy hai cặp mắc nối tiếp:
 $$ R_\mathrm{Th} = \frac{R_1R_2}{R_1 + R_2} + \frac{R_3R_4}{R_3 + R_4} = \qty{1002.5}{Ω} . $$
-Đồng hồ $\qty{10}{kΩ}$ chỉ $V_\mathrm{Th}R_\mathrm{m}/(R_\mathrm{Th} + R_\mathrm{m}) = \qty{20.35}{mV}$, và đồng hồ $\qty{10}{MΩ}$ chỉ $V_\mathrm{Th}R_\mathrm{m}'/(R_\mathrm{Th} + R_\mathrm{m}') = \qty{22.39}{mV}$.
+Đồng hồ $\qty{10}{kΩ}$ chỉ $V_\mathrm{Th}R_\mathrm{in}/(R_\mathrm{Th} + R_\mathrm{in}) = \qty{20.35}{mV}$, và đồng hồ $\qty{10}{MΩ}$ chỉ $V_\mathrm{Th}R_\mathrm{in}'/(R_\mathrm{Th} + R_\mathrm{in}') = \qty{22.39}{mV}$.
 
 *Kiểm tra.* Số chỉ thứ nhất là kết quả của hai phương trình nút ở @ex:ckt-bridge. Một đồng hồ vạn năng $\qty{10}{MΩ}$ chỉ làm tải cầu đi 0,01 %, nên với nó, điện áp ra khi để hở chính là số chỉ.
 :::

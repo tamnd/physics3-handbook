@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-09-airy.py in Vietnamese.
+'$R = 0.04,\ F = 0.17$': '$R = 0{,}04;\ F = 0{,}17$'
+'$R = 0.50,\ F = 8.0$': '$R = 0{,}50;\ F = 8{,}0$'
+'$R = 0.90,\ F = 360$': '$R = 0{,}90;\ F = 360$'
+'A graph of the transmission I t over I 0, from 0 to 1, against the phase delta of one round trip, from minus pi to 5 pi, for three pairs of mirrors that absorb nothing. With R = 0.04, F = 0.17, the curve is a gentle ripple between 1 and 0.85. With R = 0.50, F = 8.0, it has rounded peaks of 1 at 0, 2 pi and 4 pi and falls to 0.11 halfway between. With R = 0.90, F = 360, it has narrow peaks of 1 at the same places and lies almost at 0 between them. A legend at the right names the three curves.': 'Đồ thị độ truyền qua I t chia cho I 0, từ 0 đến 1, theo pha delta của một lượt đi về, từ âm pi đến 5 pi, cho ba cặp gương không hấp thụ gì. Với R = 0,04, F = 0,17, đường cong là một gợn nhẹ giữa 1 và 0,85. Với R = 0,50, F = 8,0, nó có các đỉnh tròn bằng 1 tại 0, 2 pi và 4 pi và giảm xuống 0,11 ở giữa hai đỉnh. Với R = 0,90, F = 360, nó có các đỉnh hẹp bằng 1 tại cùng các chỗ đó và nằm gần sát 0 giữa chúng. Chú thích bên phải ghi tên ba đường cong.'

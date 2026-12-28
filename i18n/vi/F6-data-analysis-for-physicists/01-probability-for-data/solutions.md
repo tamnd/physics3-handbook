@@ -16,9 +16,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prb-rules
-1. $P(\text{not six}) = 1 - 1/6 = 5/6$.
-2. $P(\text{fail}) = 1 - 0.104 = 0.896$, hoặc $0.005 + 0.891$ từ các lá của @fig:prb-tree.
-3. $P(\text{real} \mid \text{fail}) = 0.005/0.896 = 0.0056$.
+1. $P(\text{không ra sáu}) = 1 - 1/6 = 5/6$.
+2. $P(\text{trượt}) = 1 - 0.104 = 0.896$, hoặc $0.005 + 0.891$ từ các lá của @fig:prb-tree.
+3. $P(\text{thật} \mid \text{trượt}) = 0.005/0.896 = 0.0056$.
 :::
 
 ::: answer chk:prb-binomial
@@ -64,7 +64,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:prb-two-tags
-(a) Nếu các phép thử độc lập, một electron thật đạt cả hai với xác suất $0.95^2 = 0.9025$, và một vết giả với $0.01^2 = 0.0001$. Khi đó $P(\text{real} \mid \text{both}) = 0.1 \times 0.9025/(0.1 \times 0.9025 + 0.9 \times 0.0001) = 0.09025/0.09034 = 0.9990$. (b) Một vết giả đã lừa được nhiệt lượng kế một lần, chẳng hạn một pion tạo thác hạt sớm, thường cũng lừa được nó lần thứ hai. Khi đó các vết giả đạt phép thử thứ nhất sẽ đạt phép thứ hai thường hơn 0,01 rất nhiều. Tỉ lệ của cặp nằm giữa $0.01^2$ và 0,01, và đáp số của (a) quá cao. Hiệu suất $0.95^2$ ít đáng ngờ hơn, nhưng nó cũng sẽ tăng vì cùng lí do.
+(a) Nếu các phép thử độc lập, một electron thật đạt cả hai với xác suất $0.95^2 = 0.9025$, và một vết giả với $0.01^2 = 0.0001$. Khi đó $P(\text{thật} \mid \text{đạt cả hai}) = 0.1 \times 0.9025/(0.1 \times 0.9025 + 0.9 \times 0.0001) = 0.09025/0.09034 = 0.9990$. (b) Một vết giả đã lừa được nhiệt lượng kế một lần, chẳng hạn một pion tạo thác hạt sớm, thường cũng lừa được nó lần thứ hai. Khi đó các vết giả đạt phép thử thứ nhất sẽ đạt phép thứ hai thường hơn 0,01 rất nhiều. Tỉ lệ của cặp nằm giữa $0.01^2$ và 0,01, và đáp số của (a) quá cao. Hiệu suất $0.95^2$ ít đáng ngờ hơn, nhưng nó cũng sẽ tăng vì cùng lí do.
 :::
 
 ## Hiệu suất và phân bố nhị thức
@@ -92,7 +92,7 @@ với $j = k - 1$. Tổng cuối là phân bố nhị thức của $n - 1$ lần
 :::
 
 ::: solution exr:prb-tag-probe-size
-(a) Từ @eq:prb-efficiency, $n = \varepsilon(1 - \varepsilon)/u^2 = 0.94 \times 0.06/0.001^2 = 56\,400$. (b) Mỗi khoảng cần ngần ấy, nên tổng cộng cần gấp mười, 564 000. (c) Một số đầu dò không phải là muon thật, vì vài cặp gần khối lượng Z là phông. Và các đầu dò chọn nhờ một thẻ có thể khác các muon của phép phân tích, về xung lượng hay về mức độ đông đúc của sự kiện. Các hiệu ứng này không giảm theo $n$. Chúng là các độ bất định hệ thống, chủ đề của Chương 8.
+(a) Từ @eq:prb-efficiency, $n = \varepsilon(1 - \varepsilon)/u^2 = 0.94 \times 0.06/0.001^2 = 56\,400$. (b) Mỗi khoảng cần ngần ấy, nên tổng cộng cần gấp mười, 564 000. (c) Một số đầu dò không phải là muon thật, vì vài cặp gần khối lượng Z là phông. Và các đầu dò chọn nhờ một thẻ có thể khác các muon của phép phân tích, về động lượng hay về mức độ đông đúc của sự kiện. Các hiệu ứng này không giảm theo $n$. Chúng là các độ bất định hệ thống, chủ đề của Chương 8.
 :::
 
 ::: answer exr:prb-rule-three
@@ -106,11 +106,11 @@ với $j = k - 1$. Tổng cuối là phân bố nhị thức của $n - 1$ lần
 ## Số đếm trên nền phông
 
 ::: answer exr:prb-poisson-limit
-(a) Lôgarit bằng $-\mu - \mu^2/(2n) - \cdots$, và nó tiến tới $-\mu$. (b) 0,1074 và 0,1351, so với 0,1353. (c) Cột đó là $0.8^{10} = 0.1074$, giá trị ứng với $n = 10$.
+(a) Logarit bằng $-\mu - \mu^2/(2n) - \cdots$, và nó tiến tới $-\mu$. (b) 0,1074 và 0,1351, so với 0,1353. (c) Cột đó là $0.8^{10} = 0.1074$, giá trị ứng với $n = 10$.
 :::
 
 ::: solution exr:prb-poisson-limit
-(a) $\ln (1 - \mu/n)^n = n \ln(1 - \mu/n) = n(-\mu/n - \mu^2/(2n^2) - \cdots) = -\mu - \mu^2/(2n) - \cdots$. Mọi số hạng sau số hạng đầu đều giảm theo $n$, nên lôgarit tiến tới $-\mu$ và luỹ thừa tiến tới $e^{-\mu}$. (b) $0.8^{10} = 0.1074$ và $0.998^{1000} = 0.1351$, còn $e^{-2} = 0.1353$. Sai số của số thứ nhất bằng $e^{-2}$ nhân với khoảng $\mu^2/(2n) = 0.2$, như (a) dự đoán. (c) Xác suất nhị thức để không lần nào đạt là $(1 - \varepsilon)^n$, tức $0.8^{10} = 0.1074$. Chấm là $e^{-2} = 0.1353$. Khoảng chênh, 0,028, gần bằng khoảng chênh lớn nhất trong ô; cột ở $k = 2$ cao hơn chấm của nó 0,031.
+(a) $\ln (1 - \mu/n)^n = n \ln(1 - \mu/n) = n(-\mu/n - \mu^2/(2n^2) - \cdots) = -\mu - \mu^2/(2n) - \cdots$. Mọi số hạng sau số hạng đầu đều giảm theo $n$, nên logarit tiến tới $-\mu$ và luỹ thừa tiến tới $e^{-\mu}$. (b) $0.8^{10} = 0.1074$ và $0.998^{1000} = 0.1351$, còn $e^{-2} = 0.1353$. Sai số của số thứ nhất bằng $e^{-2}$ nhân với khoảng $\mu^2/(2n) = 0.2$, như (a) dự đoán. (c) Xác suất nhị thức để không lần nào đạt là $(1 - \varepsilon)^n$, tức $0.8^{10} = 0.1074$. Chấm là $e^{-2} = 0.1353$. Khoảng chênh, 0,028, gần bằng khoảng chênh lớn nhất trong ô; cột ở $k = 2$ cao hơn chấm của nó 0,031.
 :::
 
 ::: answer exr:prb-single-bin

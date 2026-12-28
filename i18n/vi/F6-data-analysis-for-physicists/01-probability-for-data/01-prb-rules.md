@@ -25,10 +25,10 @@ Hai cách hiểu trả lời những câu hỏi khác nhau, và các nhà thốn
 Viết $P(A)$ cho xác suất của một mệnh đề $A$, chẳng hạn "ứng viên đạt", và $\bar{A}$ cho phủ định của nó. Hai quy tắc đúng trong cả hai cách hiểu. Quy tắc cộng nói rằng một mệnh đề và phủ định của nó chia nhau toàn bộ:
 $$ P(A) + P(\bar{A}) = 1 . $$ {#eq:prb-sum}
 Quy tắc nhân cho xác suất để hai mệnh đề cùng đúng. Nó cần xác suất có điều kiện $P(A \mid B)$, tức xác suất của $A$ khi đã biết $B$ đúng:
-$$ P(A \text{ and } B) = P(A \mid B)\,P(B) . $$ {#eq:prb-product}
-Hãy đọc nó như một phép đếm. Trong mọi ứng viên, một phần $P(B)$ là muon thật. Trong số đó, một phần $P(A \mid B)$ đạt. Vậy phần vừa thật vừa đạt là tích của hai phần ấy. Quy tắc này cũng là định nghĩa của xác suất có điều kiện, $P(A \mid B) = P(A \text{ and } B)/P(B)$ khi $P(B) > 0$.
+$$ P(A \text{ và } B) = P(A \mid B)\,P(B) . $$ {#eq:prb-product}
+Hãy đọc nó như một phép đếm. Trong mọi ứng viên, một phần $P(B)$ là muon thật. Trong số đó, một phần $P(A \mid B)$ đạt. Vậy phần vừa thật vừa đạt là tích của hai phần ấy. Quy tắc này cũng là định nghĩa của xác suất có điều kiện, $P(A \mid B) = P(A \text{ và } B)/P(B)$ khi $P(B) > 0$.
 
-Hai mệnh đề độc lập khi biết mệnh đề này không làm thay đổi xác suất của mệnh đề kia: $P(A \mid B) = P(A)$. Khi đó quy tắc nhân trở thành $P(A \text{ and } B) = P(A)\,P(B)$. Mục sau dùng điều này cho bốn lepton của một sự kiện. Với hai mệnh đề không thể cùng đúng, quy tắc cộng mở rộng thành $P(A \text{ or } B) = P(A) + P(B)$. Trong trường hợp chung, phần chồng lên nhau bị đếm hai lần, và $P(A \text{ or } B) = P(A) + P(B) - P(A \text{ and } B)$.
+Hai mệnh đề độc lập khi biết mệnh đề này không làm thay đổi xác suất của mệnh đề kia: $P(A \mid B) = P(A)$. Khi đó quy tắc nhân trở thành $P(A \text{ và } B) = P(A)\,P(B)$. Mục sau dùng điều này cho bốn lepton của một sự kiện. Với hai mệnh đề không thể cùng đúng, quy tắc cộng mở rộng thành $P(A \text{ hoặc } B) = P(A) + P(B)$. Trong trường hợp chung, phần chồng lên nhau bị đếm hai lần, và $P(A \text{ hoặc } B) = P(A) + P(B) - P(A \text{ và } B)$.
 
 ## Định lí Bayes
 
@@ -47,14 +47,14 @@ Trong các vết trông giống electron, cứ mười vết có một là elect
 
 *Ước lượng.* Phép thử tốt, nên đáp số phải cao. Nhưng vết giả nhiều gấp chín lần electron thật, nên nó không thể cao bằng 0,95.
 
-*Giải.* @fig:prb-tree theo dõi một ứng viên. Theo quy tắc nhân, xác suất để nó vừa thật vừa đạt là $0.95 \times 0.1 = 0.095$. Xác suất để nó vừa giả vừa đạt là $0.01 \times 0.9 = 0.009$. Theo @eq:prb-total, một ứng viên đạt với $P(\text{pass}) = 0.095 + 0.009 = 0.104$. Định lí Bayes cho
-$$ P(\text{real} \mid \text{pass}) = \frac{0.095}{0.104} = 0.913 . $$
+*Giải.* @fig:prb-tree theo dõi một ứng viên. Theo quy tắc nhân, xác suất để nó vừa thật vừa đạt là $0.95 \times 0.1 = 0.095$. Xác suất để nó vừa giả vừa đạt là $0.01 \times 0.9 = 0.009$. Theo @eq:prb-total, một ứng viên đạt với $P(\text{đạt}) = 0.095 + 0.009 = 0.104$. Định lí Bayes cho
+$$ P(\text{thật} \mid \text{đạt}) = \frac{0.095}{0.104} = 0.913 . $$
 Cứ khoảng mười một ứng viên đạt thì có một là giả.
 
 *Kiểm tra.* Bốn lá của cây cộng lại được $0.095 + 0.005 + 0.009 + 0.891 = 1$, đúng như quy tắc cộng đòi hỏi. Một phép thử hoàn toàn không để lọt vết giả sẽ cho 1. Một phép thử cho vết giả đạt thường như electron thật sẽ trả lại đúng tỉ lệ nền 0,1.
 :::
 
-Đáp số phụ thuộc vào tỉ lệ electron thật trước phép thử, ở đây $P(\text{real}) = 0.1$. Tỉ lệ này gọi là tỉ lệ nền. Trong một mẫu mà cứ một trăm ứng viên mới có một là thật, cùng phép thử ấy cho $P(\text{real} \mid \text{pass}) = 0.0095/(0.0095 + 0.0099) = 0.49$. Khi đó một nửa số ứng viên đạt là giả, dù phép thử không hề đổi. Một phép thử trông có vẻ tốt có thể vô dụng trên một mẫu mà thứ nó tìm là hiếm.
+Đáp số phụ thuộc vào tỉ lệ electron thật trước phép thử, ở đây $P(\text{thật}) = 0.1$. Tỉ lệ này gọi là tỉ lệ nền. Trong một mẫu mà cứ một trăm ứng viên mới có một là thật, cùng phép thử ấy cho $P(\text{thật} \mid \text{đạt}) = 0.0095/(0.0095 + 0.0099) = 0.49$. Khi đó một nửa số ứng viên đạt là giả, dù phép thử không hề đổi. Một phép thử trông có vẻ tốt có thể vô dụng trên một mẫu mà thứ nó tìm là hiếm.
 
 ## Khi nào các quy tắc thất bại
 
