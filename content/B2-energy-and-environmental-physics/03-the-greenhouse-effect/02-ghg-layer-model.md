@@ -58,7 +58,7 @@ A **layer model** of an atmosphere replaces the air by one or more thin layers. 
 - The planet. The infrared that leaves is the part of the ground that the layer lets through, and what the layer sends up: $(1-\varepsilon)\sigma T_\mathrm{s}^4 + \varepsilon\sigma T_\mathrm{a}^4 = F$.
 - The layer. It absorbs $\varepsilon\sigma T_\mathrm{s}^4$ and sends out $2\varepsilon\sigma T_\mathrm{a}^4$, so $\sigma T_\mathrm{a}^4 = \sigma T_\mathrm{s}^4/2$.
 
-::: figure fig:ghg-grey-flows {fig=b2-03-grey-flows width=0.8}
+::: figure fig:ghg-grey-flows {fig=b2-03-grey-flows width=0.85}
 A grey layer with the absorptivity $\varepsilon$. It absorbs the share $\varepsilon$ of the infrared of the surface and lets $1-\varepsilon$ through. It sends $\varepsilon\sigma T_\mathrm{a}^4$ up and the same down. The values are for $\varepsilon = 0.763$, the layer that gives a surface at $\qty{288}{K}$, in $\mathrm{W/m^2}$.
 :::
 
@@ -85,7 +85,7 @@ $$ \varepsilon\sigma T_\mathrm{a}^4 = 0.763 \times \const{sigma} \times (\qty{24
 *Check.* The surface sends out $\sigma T_\mathrm{s}^4 = \qty{390.1}{W/m^2}$. It takes in $\qty{241.2}{W/m^2}$ of sunlight and $\qty{148.8}{W/m^2}$ from the layer, which add to $\qty{390.0}{W/m^2}$, the same within rounding. To space go $0.237 \times \qty{390.1}{W/m^2} = \qty{92.4}{W/m^2}$ from the ground and $\qty{148.8}{W/m^2}$ from the layer, $\qty{241.2}{W/m^2}$ in all.
 :::
 
-The grey layer explains the $\qty{33}{K}$ of Chapter 2 (@sec:ebl-planets). An air that absorbs about three quarters of the infrared of the ground is enough. It lets one quarter through to space, and warms the ground from $\qty{255}{K}$ to $\qty{288}{K}$. Near this value the surface is sensitive to $\varepsilon$. A rise of 0.01 in $\varepsilon$ warms it by about $\qty{0.6}{K}$ (@exr:ghg-slope).
+The grey layer explains the $\qty{33}{K}$ of Chapter 2 (@sec:ebl-planets). An air that absorbs about three quarters of the infrared of the ground is enough. It lets one quarter through to space, and warms the ground from $\qty{255}{K}$ to $\qty{288}{K}$. Near this value the surface is sensitive to $\varepsilon$: a rise of 0.01 in $\varepsilon$ warms it by about $\qty{0.6}{K}$ (@exr:ghg-slope).
 
 The model does less well for the infrared that comes down. It gives $\qty{148.8}{W/m^2}$, but CERES finds $\qty{346.4}{W/m^2}$ (@sec:ghg-two-spectra). Most of the downward infrared reaching the real ground comes from the lowest air, which is nearly as warm as the ground. One layer at $\qty{242}{K}$ cannot stand for it.
 
@@ -103,20 +103,20 @@ $$ T_\mathrm{s} = (n+1)^{1/4}\,T_\mathrm{e} . $$ {#eq:ghg-layers}
 For $n = 1$ this is @eq:ghg-one-layer.
 :::
 
-::: figure fig:ghg-layers {fig=b2-03-layers width=0.9}
+::: figure fig:ghg-layers {fig=b2-03-layers width=1}
 Left: two black layers over a surface, with the net flow $F$ up through each gap. Right: the temperatures of the layers and of the surface for $n = 1$ to $4$, from @eq:ghg-layers with $T_\mathrm{e} = \qty{255.4}{K}$. The top layer is always at $T_\mathrm{e}$.
 :::
 
-Two black layers give the Earth a surface at $3^{1/4} \times \qty{255.4}{K} = \qty{336.1}{K}$, and four layers $\qty{381.9}{K}$. For Venus, $(737/226.6)^4 = 111.9$, so the model needs about 111 black layers. The air of Venus has a mass of $\qty{4.8e20}{kg}$, 94 times that of the air of the Earth. Of it, 96.5 percent is carbon dioxide [@williams2024venus; @williams2024earth]. Even a thin slice of it absorbs infrared strongly.
+Two black layers give the Earth a surface at $3^{1/4} \times \qty{255.4}{K} = \qty{336.1}{K}$, and four layers $\qty{381.9}{K}$. For Venus, $(737/226.6)^4 = 111.9$, so the model needs about 111 black layers. The air of Venus has a mass of $\qty{4.8e20}{kg}$, 94 times that of the air of the Earth. Of its molecules, 96.5 percent are carbon dioxide, so even a thin slice of it absorbs infrared strongly [@williams2024venus; @williams2024earth].
 
 ## What the model leaves out
 
-The layer model gets the size of the effect right with few numbers. It also leaves out much of the real air.
+The layer model gets the size of the effect right with few numbers, but it leaves out much of the real air.
 
 - **Convection.** Warm air rises and water evaporates and condenses in clouds. At the real surface the sunlight and the downward infrared bring $\qty{163.9}{W/m^2} + \qty{346.4}{W/m^2} = \qty{510.3}{W/m^2}$, and the upward infrared takes $\qty{398.8}{W/m^2}$. Apart from the small imbalance of Chapter 2, the other $\qty{111.5}{W/m^2}$ leaves the ground as rising warm air and vapour.
 - **A smooth fall of temperature.** The real air gets colder with height. The standard atmosphere cools by $\qty{6.5}{K}$ for each kilometre up to a height of $\qty{11}{km}$ [@ussa1976]. It is not a set of thin layers each at one temperature. The rest of the chapter uses this fall.
 - **Sunlight in the air.** The air absorbs $\qty{77.6}{W/m^2}$ of sunlight (@sec:ghg-two-spectra). The model sends all of it to the ground (@exr:ghg-sun-layer).
-- **One value of ε.** The real air is not grey. It is almost black at some wavelengths and almost clear at others, as the next section shows.
+- **One value of ε.** The real air is not grey, since it is almost black at some wavelengths and almost clear at others (@sec:ghg-absorbing-gases).
 
 ::: check chk:ghg-layer
 1. In the model with one black layer, what is the temperature of the layer, and why?

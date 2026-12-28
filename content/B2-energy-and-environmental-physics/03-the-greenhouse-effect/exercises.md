@@ -30,7 +30,7 @@ A grey layer with $\varepsilon = 0.5$ over a surface. The four infrared flows A,
 :::
 
 ::: exercise exr:ghg-venus (A hundred layers) {level=3 kind=estimation}
-Venus has $T_\mathrm{e} = \qty{226.6}{K}$ and a surface at $\qty{737}{K}$. (a) How many black layers does @eq:ghg-layers need to give this surface? (b) Each layer must absorb all infrared. The air of Venus has a surface pressure of $\qty{92}{bar}$ and is 96.5 percent carbon dioxide [@williams2024venus]. Estimate the mass of carbon dioxide above each square metre, with $g = \qty{8.87}{m/s^2}$, and compare it with the $\qty{6.66}{kg/m^2}$ of the Earth (@ex:ghg-column). (c) Give one reason why the real air of Venus is not a stack of thin layers.
+Venus has $T_\mathrm{e} = \qty{226.6}{K}$ and a surface at $\qty{737}{K}$. (a) How many black layers does @eq:ghg-layers need to give this surface? (b) Each layer must absorb all infrared. The air of Venus has a surface pressure of $\qty{92}{bar}$, and 96.5 percent of its molecules are carbon dioxide [@williams2024venus]. Estimate the mass of carbon dioxide above each square metre, with $g = \qty{8.87}{m/s^2}$, and compare it with the $\qty{6.66}{kg/m^2}$ of the Earth (@ex:ghg-column). (c) Give one reason why the real air of Venus is not a stack of thin layers.
 :::
 
 ::: exercise exr:ghg-sun-layer (A layer that takes sunlight) {level=3 kind=derivation}
@@ -44,7 +44,7 @@ The mean carbon dioxide at Mauna Loa was $\qty{315.98}{µmol/mol}$ in 1959 [@noa
 :::
 
 ::: exercise exr:ghg-cell (A cell of carbon dioxide) {level=2 kind=data}
-A student sends infrared of one wavelength, in the wing of the band at $\qty{15}{µm}$, through a cell of carbon dioxide. She changes the mass of gas $\Sigma$ on each square metre of the path and reads the share $P/P_0$ that gets through. @fig:ghg-ex-cell shows the readings. They are model values, not measurements.
+A student sends infrared of one wavelength, in the wing of the band at $\qty{15}{µm}$, through a cell of carbon dioxide. The student changes the mass of gas $\Sigma$ on each square metre of the path and reads the share $P/P_0$ that gets through. @fig:ghg-ex-cell shows the readings. They are model values, not measurements.
 
 | $\Sigma$ ($\mathrm{kg/m^2}$) | 0 | 0.2 | 0.4 | 0.6 | 0.8 | 1.0 |
 | --- | --- | --- | --- | --- | --- | --- |

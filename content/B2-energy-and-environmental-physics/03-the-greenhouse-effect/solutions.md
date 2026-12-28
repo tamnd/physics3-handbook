@@ -33,7 +33,7 @@ title: Solutions
 ## Problems
 
 ::: answer exr:ghg-wien
-(a) $\qty{3.93}{µm}$ and $\qty{13.2}{µm}$. (b) On the side of sunlight, just below $\qty{4}{µm}$.
+(a) $\qty{3.93}{µm}$ and $\qty{13.2}{µm}$. (b) On the side of sunlight, a little below $\qty{4}{µm}$.
 :::
 
 ::: solution exr:ghg-wien
@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: solution exr:ghg-half
-(a) By @eq:ghg-grey, $T_\mathrm{s} = \qty{255.4}{K} \times (2/1.5)^{1/4} = \qty{255.4}{K} \times 1.0746 = \qty{274.4}{K}$, and $T_\mathrm{a} = T_\mathrm{s}/2^{1/4} = \qty{230.8}{K}$. (b) A $= \sigma T_\mathrm{s}^4 = 2F/(2-\varepsilon) = \qty{482.5}{W/m^2}/1.5 = \qty{321.6}{W/m^2}$. B $= (1-\varepsilon)$A $= \qty{160.8}{W/m^2}$. The layer has $\sigma T_\mathrm{a}^4 = $ A$/2 = \qty{160.8}{W/m^2}$, so C = D $= \varepsilon\sigma T_\mathrm{a}^4 = \qty{80.4}{W/m^2}$. (c) B + C $= \qty{160.8}{W/m^2} + \qty{80.4}{W/m^2} = \qty{241.2}{W/m^2} = F$. The surface also balances: it takes in $F$ + D $= \qty{321.6}{W/m^2}$, which is A.
+(a) By @eq:ghg-grey, $T_\mathrm{s} = \qty{255.4}{K} \times (2/1.5)^{1/4} = \qty{255.4}{K} \times 1.0746 = \qty{274.4}{K}$, and $T_\mathrm{a} = T_\mathrm{s}/2^{1/4} = \qty{230.8}{K}$. (b) A $= \sigma T_\mathrm{s}^4 = 2F/(2-\varepsilon) = \qty{482.5}{W/m^2}/1.5 = \qty{321.6}{W/m^2}$. B $= (1-\varepsilon)$A $= \qty{160.8}{W/m^2}$. The layer has $\sigma T_\mathrm{a}^4 = \text{A}/2 = \qty{160.8}{W/m^2}$, so C = D $= \varepsilon\sigma T_\mathrm{a}^4 = \qty{80.4}{W/m^2}$. (c) B + C $= \qty{160.8}{W/m^2} + \qty{80.4}{W/m^2} = \qty{241.2}{W/m^2} = F$. The surface also balances: it takes in $F$ + D $= \qty{321.6}{W/m^2}$, which is A.
 :::
 
 ::: answer exr:ghg-slope
@@ -65,7 +65,7 @@ title: Solutions
 :::
 
 ::: answer exr:ghg-venus
-(a) About 111 layers. (b) About $\qty{1.0e6}{kg/m^2}$, some $\num{150000}$ times the column of the Earth. (c) Thick air does not stay in layers: it turns over by convection, and the temperature falls smoothly with height.
+(a) About 111 layers. (b) About $\qty{1.0e6}{kg/m^2}$, some $150\,000$ times the column of the Earth. (c) Thick air does not stay in layers: it turns over by convection, and the temperature falls smoothly with height.
 :::
 
 ::: hint exr:ghg-venus
@@ -89,11 +89,11 @@ The planet still sends $\sigma T_\mathrm{a}^4 = F$ to space. The layer takes in 
 :::
 
 ::: answer exr:ghg-cell
-(a) $\kappa = \qty{2.0}{m^2/kg}$. (b) $\qty{0.35}{kg/m^2}$. (c) $\num{1.6e-6}$.
+(a) $\kappa = \qty{2.0}{m^2/kg}$. (b) $\qty{0.35}{kg/m^2}$. (c) $1.6 \times 10^{-6}$.
 :::
 
 ::: solution exr:ghg-cell
-(a) The values of $\ln(P/P_0)$ are 0, −0.400, −0.801, −1.20, −1.60 and −2.00. They lie on a straight line through the origin with the slope $-\qty{2.0}{m^2/kg}$, so by @eq:ghg-beam $\kappa = \qty{2.0}{m^2/kg}$. (b) $P/P_0 = 1/2$ when $\kappa\Sigma = \ln 2$, so $\Sigma = 0.693/\qty{2.0}{m^2/kg} = \qty{0.35}{kg/m^2}$, about 5 percent of the column of the Earth. (c) $e^{-2.0 \times 6.66} = e^{-13.3} = \num{1.6e-6}$. Even in the wing of the band, the carbon dioxide of the air lets almost none of this wavelength through from the ground to space.
+(a) The values of $\ln(P/P_0)$ are 0, −0.400, −0.801, −1.20, −1.60 and −2.00. They lie on a straight line through the origin with the slope $-\qty{2.0}{m^2/kg}$, so by @eq:ghg-beam $\kappa = \qty{2.0}{m^2/kg}$. (b) $P/P_0 = 1/2$ when $\kappa\Sigma = \ln 2$, so $\Sigma = 0.693/\qty{2.0}{m^2/kg} = \qty{0.35}{kg/m^2}$, about 5 percent of the column of the Earth. (c) $e^{-2.0 \times 6.66} = e^{-13.3} = 1.6 \times 10^{-6}$. Even in the wing of the band, the carbon dioxide of the air lets almost none of this wavelength through from the ground to space.
 :::
 
 ::: answer exr:ghg-bt
