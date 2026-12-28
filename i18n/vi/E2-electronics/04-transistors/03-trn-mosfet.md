@@ -1,7 +1,7 @@
 ---
 title: MOSFET
 source: content/E2-electronics/04-transistors/03-trn-mosfet.md
-source_hash: "63180a30"
+source_hash: "c7a29cf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Bên trong, như @fig:trn-mosfet-structure (a) cho thấy, một đế silic lo�
 Hãy làm cho cực cổng dương so với cực nguồn và đế. Cực cổng và lớp silic dưới nó tạo thành một tụ điện, với lớp ôxit ở giữa. Điện tích dương trên cực cổng hút electron lên bề mặt silic. Khi có đủ electron, một lớp mỏng của đế p chuyển thành loại n. Kênh electron này nối cực nguồn với cực máng, và dòng điện có thể chạy giữa chúng. Hiệu điện thế của cực cổng càng lớn, kênh càng có nhiều electron, và điện trở của nó càng nhỏ.
 
 ::: definition def:trn-mosfet (MOSFET)
-**Tranzito hiệu ứng trường** là tranzito có dòng điện chạy dọc một kênh dẫn, được mở và đóng bởi điện trường của một cực thứ ba, cực cổng. **MOSFET** (tranzito hiệu ứng trường kim loại – ôxit – bán dẫn) là tranzito hiệu ứng trường có cực cổng cách điện với kênh dẫn bằng một lớp ôxit mỏng. Các cực của nó là cực nguồn, cực cổng và cực máng. Trong MOSFET kênh n, dòng điện cực máng $I_\mathrm{D}$ chạy vào cực máng, còn các hiệu điện thế $V_\mathrm{GS}$ và $V_\mathrm{DS}$ được tính từ cực nguồn.
+**Tranzito hiệu ứng trường** là tranzito có dòng điện chạy dọc một kênh dẫn, được mở và đóng bởi điện trường của một cực thứ ba, cực cổng. **MOSFET** (tranzito hiệu ứng trường kim loại-ôxit-bán dẫn) là tranzito hiệu ứng trường có cực cổng cách điện với kênh dẫn bằng một lớp ôxit mỏng. Các cực của nó là cực nguồn, cực cổng và cực máng. Trong MOSFET kênh n, dòng điện cực máng $I_\mathrm{D}$ chạy vào cực máng, còn các hiệu điện thế $V_\mathrm{GS}$ và $V_\mathrm{DS}$ được tính từ cực nguồn.
 :::
 
 Tranzito lưỡng cực và MOSFET khác nhau ở thứ điều khiển chúng. Tranzito lưỡng cực cần một dòng điện vào cực gốc, vì dòng điện cực gốc là một phần trong cách nó làm việc. MOSFET chỉ cần một hiệu điện thế trên cực cổng, và chỉ có dòng điện vào cực cổng khi điện tích của nó thay đổi. Bảng thông số của 2N7000 cho phép nhiều nhất $\qty{10}{nA}$ vào cực cổng ở $V_\mathrm{GS} = \qty{15}{V}$ [@onsemi2025mosfet]. Con số ấy nhỏ hơn dòng điện cực gốc của @ex:trn-lamp hơn nửa triệu lần.

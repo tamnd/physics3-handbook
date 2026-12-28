@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/04-transistors/solutions.md
-source_hash: "76b6308a"
+source_hash: "b0db6205"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:trn-law
-(a) Theo @eq:trn-ic, $V_\mathrm{BE} = V_\mathrm{T}\ln(I_\mathrm{C}/I_\mathrm{S}) = \qty{25.69}{mV} \times \ln(\num{2.0e11}) = \qty{0.669}{V}$.
+(a) Theo @eq:trn-ic, $V_\mathrm{BE} = V_\mathrm{T}\ln(I_\mathrm{C}/I_\mathrm{S}) = \qty{25.69}{mV} \times \ln(2{,}0\times10^{11}) = \qty{0.669}{V}$.
 
 (b) Muốn gấp đôi cần $\mathrm{e}^{\Delta V/V_\mathrm{T}} = 2$, nên $\Delta V = V_\mathrm{T}\ln 2 = \qty{17.8}{mV}$.
 

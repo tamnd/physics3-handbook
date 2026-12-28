@@ -43,7 +43,7 @@ To open the relay faster, a Zener diode with $V_\mathrm{Z} = \qty{24}{V}$ goes i
 ## The MOSFET
 
 ::: exercise exr:trn-gate-charge {level=2 kind=computation}
-A pin of an ESP32 drives the gate of a 2N7000 through $\qty{220}{Ω}$, as in @fig:trn-esp32. Take the largest input capacitance, $\qty{50}{pF}$, and neglect the resistor of $\qty{100}{kΩ}$. (a) The pin steps from 0 to $\qty{3.3}{V}$. How long does the gate take to reach $\qty{3.0}{V}$, the largest threshold? (b) How much energy does the pin give for one charge of the gate? (c) The pin switches the MOSFET on and off $\num{20000}$ times a second. Find the mean current that it gives to charge the gate, and compare with the current of the resistor of $\qty{100}{kΩ}$.
+A pin of an ESP32 drives the gate of a 2N7000 through $\qty{220}{Ω}$, as in @fig:trn-esp32. Take the largest input capacitance, $\qty{50}{pF}$, and neglect the resistor of $\qty{100}{kΩ}$. (a) The pin steps from 0 to $\qty{3.3}{V}$. How long does the gate take to reach $\qty{3.0}{V}$, the largest threshold? (b) How much energy does the pin give for one charge of the gate? (c) The pin switches the MOSFET on and off $20000$ times a second. Find the mean current that it gives to charge the gate, and compare with the current of the resistor of $\qty{100}{kΩ}$.
 :::
 
 ::: exercise exr:trn-square-law {level=3 kind=derivation}

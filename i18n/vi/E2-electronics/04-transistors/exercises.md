@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/04-transistors/exercises.md
-source_hash: "26ec8eaf"
+source_hash: "1ebcc025"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Rơle trên @fig:trn-opening có cuộn dây $\qty{70}{Ω}$ dùng cho $\qty{5}{V
 ## MOSFET
 
 ::: exercise exr:trn-gate-charge {level=2 kind=computation}
-Một chân của ESP32 điều khiển cực cổng của một 2N7000 qua $\qty{220}{Ω}$, như trên @fig:trn-esp32. Lấy điện dung vào lớn nhất, $\qty{50}{pF}$, và bỏ qua điện trở $\qty{100}{kΩ}$. (a) Chân nhảy từ 0 lên $\qty{3.3}{V}$. Cực cổng mất bao lâu để đạt $\qty{3.0}{V}$, tức ngưỡng lớn nhất? (b) Chân cấp bao nhiêu năng lượng cho một lần nạp cực cổng? (c) Chân bật và tắt MOSFET $\num{20000}$ lần mỗi giây. Tìm dòng điện trung bình mà nó cấp để nạp cực cổng, và so sánh với dòng điện qua điện trở $\qty{100}{kΩ}$.
+Một chân của ESP32 điều khiển cực cổng của một 2N7000 qua $\qty{220}{Ω}$, như trên @fig:trn-esp32. Lấy điện dung vào lớn nhất, $\qty{50}{pF}$, và bỏ qua điện trở $\qty{100}{kΩ}$. (a) Chân nhảy từ 0 lên $\qty{3.3}{V}$. Cực cổng mất bao lâu để đạt $\qty{3.0}{V}$, tức ngưỡng lớn nhất? (b) Chân cấp bao nhiêu năng lượng cho một lần nạp cực cổng? (c) Chân bật và tắt MOSFET $20000$ lần mỗi giây. Tìm dòng điện trung bình mà nó cấp để nạp cực cổng, và so sánh với dòng điện qua điện trở $\qty{100}{kΩ}$.
 :::
 
 ::: exercise exr:trn-square-law {level=3 kind=derivation}

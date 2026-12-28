@@ -40,7 +40,7 @@ title: Solutions
 :::
 
 ::: solution exr:trn-law
-(a) By @eq:trn-ic, $V_\mathrm{BE} = V_\mathrm{T}\ln(I_\mathrm{C}/I_\mathrm{S}) = \qty{25.69}{mV} \times \ln(\num{2.0e11}) = \qty{0.669}{V}$.
+(a) By @eq:trn-ic, $V_\mathrm{BE} = V_\mathrm{T}\ln(I_\mathrm{C}/I_\mathrm{S}) = \qty{25.69}{mV} \times \ln(2.0\times10^{11}) = \qty{0.669}{V}$.
 
 (b) Doubling needs $\mathrm{e}^{\Delta V/V_\mathrm{T}} = 2$, so $\Delta V = V_\mathrm{T}\ln 2 = \qty{17.8}{mV}$.
 
