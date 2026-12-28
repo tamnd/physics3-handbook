@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-02-pair.py in Vietnamese.
+'(a)~$0.3\,\mathrm{nm}$': '(a)~$0{,}3\,\mathrm{nm}$'
+'(b)~$0.2\,\mathrm{nm}$': '(b)~$0{,}2\,\mathrm{nm}$'
+'(c)~$0.1\,\mathrm{nm}$': '(c)~$0{,}1\,\mathrm{nm}$'
+'Three panels with two grey-edged wells each and a barrier between them that gets narrower from panel to panel. The solid curve has two bumps above the axis. The dashed curve has the same bump on the right and an equal one below the axis on the left. Between the bumps the solid curve sinks nearly to zero in panel a, to a third of its height in panel b and to two thirds in panel c. The dashed curve passes through zero.': 'Ba hình, mỗi hình có hai cái giếng và một cái rào ở giữa, rào hẹp dần từ hình này sang hình khác. Đường liền nét có hai bướu trên trục. Đường đứt nét có cùng bướu ấy ở bên phải và một bướu bằng như thế dưới trục ở bên trái. Giữa hai bướu, đường liền nét hạ xuống gần không ở hình a, xuống một phần ba độ cao của nó ở hình b và xuống hai phần ba ở hình c. Đường đứt nét đi qua số không.'

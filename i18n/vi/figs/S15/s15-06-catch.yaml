@@ -1,0 +1,9 @@
+# The labels of figs/S15/s15-06-catch.py in Vietnamese.
+'(a)~the catch': '(a)~cú bắt'
+'(b)~speed and time': '(b)~tốc độ và thời gian'
+'push of the hand': 'lực đẩy của bàn tay'
+'positive': 'chiều dương'
+'2 cm': '2 cm'
+'20 cm': '20 cm'
+'$v_\text{initial}$': '$v_\text{initial}$'
+'Two panels. (a) An egg moves right into a cupped hand at the end of an arm. An open arrow above the egg points right, marked v initial. An arrow from the point where the hand touches the egg points left, marked push of the hand. A dashed hand and a dashed egg further right show where they stop, and a double arrow between the two palms is marked d. A thin arrow at the lower left points right, marked positive. (b) A graph of the speed v of the egg in metres per second, from 0 to 6, against the time t in milliseconds, from 0 to 90. Two shaded triangles start at 5 metres per second at time zero. The narrow one falls to zero at 8 milliseconds and is marked 2 cm. The wide one falls to zero at 80 milliseconds and is marked 20 cm.': 'Hai hình. (a) Một quả trứng bay sang phải vào một bàn tay khum ở đầu cánh tay. Một mũi tên rỗng phía trên quả trứng chỉ sang phải, ghi v initial. Một mũi tên từ điểm bàn tay chạm quả trứng chỉ sang trái, ghi lực đẩy của bàn tay. Một bàn tay nét đứt và một quả trứng nét đứt ở xa hơn về bên phải cho biết nơi chúng dừng lại, và một mũi tên hai đầu giữa hai lòng bàn tay ghi d. Một mũi tên mảnh ở phía dưới bên trái chỉ sang phải, ghi chiều dương. (b) Đồ thị tốc độ v của quả trứng theo mét trên giây, từ 0 đến 6, theo thời gian t theo mili giây, từ 0 đến 90. Hai tam giác tô màu bắt đầu ở 5 mét trên giây tại thời điểm 0. Tam giác hẹp giảm về 0 tại 8 mili giây và ghi 2 cm. Tam giác rộng giảm về 0 tại 80 mili giây và ghi 20 cm.'

@@ -21,7 +21,9 @@ After this chapter you can:
 - predict how many muons survive a fall through the air, with and without time dilation, and compare with the counts of Frisch and Smith;
 - find the mean life of a muon in a storage ring from its Lorentz factor, and say what the ring tests that the air does not;
 - find the length of a moving rod from its length at rest, and say why lengths across the motion do not change;
-- describe the fall of a muon through the air from the frame of the Earth and from the frame of the muon, and show that the two agree on the count.
+- describe the fall of a muon through the air from the frame of the Earth and from the frame of the muon, and show that the two agree on the count;
+- explain why a photograph of a fast cube shows it turned and not flattened, and find the angle;
+- plan a count of muons on a roof and at its foot, and decide from the counts and their errors whether they show time dilation.
 
 ## Are you ready?
 

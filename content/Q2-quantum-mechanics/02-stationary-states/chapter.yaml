@@ -1,7 +1,7 @@
 title: The time-independent Schrödinger equation
-budget: 42
-concepts: [superposition-of-states, quantum-revival, bound-state, parity]
-figures: [q2-02-opening, q2-02-clock, q2-02-box-levels, q2-02-products, q2-02-tent, q2-02-doubled, q2-02-slosh, q2-02-mean, q2-02-revival, q2-02-circle, q2-02-count, q2-02-well-states, q2-02-shallow, q2-02-curvature, q2-02-ramp, q2-02-shooting, q2-02-gallery, q2-02-ex-half-box, q2-02-ex-odd-pair, q2-02-ex-circle, q2-02-ex-half-well, q2-02-ex-sketches, q2-02-ex-neutron]
+budget: 54
+concepts: [superposition-of-states, quantum-revival, bound-state, parity, tunnel-splitting, quantum-well]
+figures: [q2-02-opening, q2-02-clock, q2-02-box-levels, q2-02-products, q2-02-tent, q2-02-doubled, q2-02-slosh, q2-02-mean, q2-02-revival, q2-02-circle, q2-02-count, q2-02-well-states, q2-02-shallow, q2-02-curvature, q2-02-ramp, q2-02-shooting, q2-02-gallery, q2-02-second-difference, q2-02-four-points, q2-02-grid-error, q2-02-pair, q2-02-splitting, q2-02-over, q2-02-ammonia, q2-02-sandwich, q2-02-dingle-model, q2-02-lab-setup, q2-02-lab-peaks, q2-02-lab-modes, q2-02-ex-half-box, q2-02-ex-odd-pair, q2-02-ex-circle, q2-02-ex-half-well, q2-02-ex-sketches, q2-02-ex-neutron, q2-02-ex-vee, q2-02-ex-split, q2-02-ex-three, q2-02-ex-thickness]
 sims: []
 data: [dingle1974]
-sources: [dingle1974, yeazell1990, nesvizhevsky2002, schrodinger1926]
+sources: [dingle1974, yeazell1990, nesvizhevsky2002, schrodinger1926, cleeton1934, gordon1954, leo1991]

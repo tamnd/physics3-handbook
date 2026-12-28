@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q2-quantum-mechanics/02-stationary-states/summary.md
-source_hash: "fc71cac3"
+source_hash: "0e9ce416"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,11 @@ reviewed_by: ""
 - Bên ngoài vách. Đuôi giảm theo $e^{-\kappa x}$. Hạt ở bên ngoài với xác suất $(E/U_0)/(1 + \zeta)$ (@eq:sst-outside). Trong một chiều, giếng dù nông đến đâu cũng giữ được một trạng thái, và khi đó $B \approx z_0^2U_0$ (@eq:sst-shallow).
 - Đọc một thế năng. Nơi $E > U$, đường cong uốn về phía trục và tạo thành sóng. Nơi $E < U$, nó uốn ra xa và tạo thành đuôi (@eq:sst-curvature). Ở chỗ quả bóng đi chậm, sóng dài và cao (@eq:sst-local-wavelength, @eq:sst-slow). Chỉ ở một số năng lượng, cả hai đuôi mới cùng hạ xuống trục, và đó là các mức.
 - Nút và gương. Trạng thái số $n$ có $n - 1$ nút. Trong giếng có gương, các trạng thái lần lượt chẵn rồi lẻ, và trạng thái thấp nhất là chẵn.
+- Giếng bất kì trên lưới. Với các điểm cách nhau $h$, phương trình trở thành một ma trận, giống như của một dãy vật nối nhau (@eq:sst-second-difference, @eq:sst-grid). Đi từ điểm này sang điểm kia và đếm số lần đổi dấu, ta được số mức nằm dưới $E$ (@eq:sst-step). Sai số giảm theo $h^2$ (@eq:sst-grid-error). Hãy thử lại mỗi kết quả với bước nhỏ đi một nửa, với hai vách xa hơn, và với một phương pháp thứ hai.
+- Hai giếng. Mỗi mức trở thành một cặp, trạng thái chẵn nằm dưới trạng thái lẻ. Độ tách đường hầm $\Delta$ giảm theo $e^{-\kappa b}$ khi bề rộng $b$ của rào tăng (@eq:sst-splitting). Với hai giếng $\qty{0.5}{nm}$, $\qty{10}{eV}$, mỗi $\qty{0.1}{nm}$ làm nó nhỏ đi 4,7 lần.
+- Sang bên kia. Một hạt bắt đầu ở bên trái là tổng của hai trạng thái. Sau $t_\mathrm{over} = h/(2\Delta)$ nó ở bên phải, rồi nó quay về (@eq:sst-left, @eq:sst-over). Trong amoniac, $\Delta/h$ là $\qty{23.87}{GHz}$, và nguyên tử nitơ sang bên kia trong $\qty{21}{ps}$.
+- Các lớp tinh thể. Một lớp mỏng gali arsenua là một cái giếng cho electron và cho lỗ trống. Photon phải trả năng lượng bứt electron ra và một mức của mỗi hạt (@eq:sst-photon). Với lớp $\qty{14}{nm}$, khoảng cách tính được giữa các vạch khớp với thí nghiệm trong phạm vi $\qty{3}{meV}$. Mô hình thiếu lực hút giữa electron và lỗ trống.
+- Hai ống. Hai ống giống nhau nối qua một lỗ có một cặp cộng hưởng. Cộng hưởng chẵn không để ý đến lỗ, còn cộng hưởng lẻ nằm cao hơn (@eq:sst-lab-hole).
 
 ## Kí hiệu
 
@@ -46,3 +51,13 @@ reviewed_by: ""
 | $B$ | năng lượng liên kết, $U_0 - E$ | @sec:sst-finite-well |
 | $\lambda(x)$ | bước sóng tại chỗ | @sec:sst-shape |
 | $v$ | tốc độ của quả bóng có cùng năng lượng | @sec:sst-shape |
+| $h$ | bước của lưới; ở những chỗ khác là hằng số Planck | @sec:sst-matrix |
+| $\varepsilon$ | đơn vị năng lượng của lưới, $\hbar^2/(2mh^2)$ | @sec:sst-matrix |
+| $\psi_j$, $U_j$ | hàm sóng và thế năng tại điểm $j$ | @sec:sst-matrix |
+| $\psi_\mathrm{e}$, $\psi_\mathrm{o}$ | trạng thái chẵn và trạng thái lẻ của giếng đôi | @sec:sst-double-well |
+| $E_\mathrm{e}$, $E_\mathrm{o}$ | năng lượng của chúng | @sec:sst-double-well |
+| $\Delta$ | độ tách đường hầm, $E_\mathrm{o} - E_\mathrm{e}$ | @sec:sst-double-well |
+| $b$ | bề rộng của rào | @sec:sst-double-well |
+| $t_\mathrm{over}$ | thời gian để sang giếng bên kia | @sec:sst-double-well |
+| $E_\mathrm{g}$ | năng lượng để bứt một electron ra khỏi liên kết | @sec:sst-quantum-wells |
+| $E_n^\mathrm{e}$, $E_n^\mathrm{h}$ | các mức của electron và của lỗ trống trong một lớp | @sec:sst-quantum-wells |

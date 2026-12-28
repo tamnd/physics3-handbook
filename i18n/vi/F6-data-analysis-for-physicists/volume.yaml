@@ -1,0 +1,32 @@
+code: F6
+title: Phân tích dữ liệu cho nhà vật lí
+description: >-
+  Nhiều kết quả của vật lí hiện đại là những lập luận thống kê: một đỉnh trong phổ khối lượng, một tín hiệu chirp ẩn trong tạp âm của một máy dò, hai giá trị của hằng số Hubble không khớp nhau. Cuốn sách này dạy các phương pháp đứng sau những khẳng định như vậy, và bạn dùng chúng trên dữ liệu mở thật ngay từ trang đầu. Bạn bắt đầu từ xác suất của một số đếm và hiệu suất của một phép chọn lọc, viết hàm hợp lí của một tập dữ liệu và tìm cực đại của nó, rồi khớp các mô hình không phải đường thẳng. Sau đó bạn học suy luận Bayes với phân bố tiên nghiệm và hậu nghiệm, lấy mẫu một phân bố hậu nghiệm nhiều chiều bằng phương pháp Monte Carlo chuỗi Markov, và cho sai số của mọi con số Monte Carlo. Phần thứ ba nói về các phát hiện: kiểm định và giá trị p, ý nghĩa của năm sigma, các tham số phiền nhiễu và giới hạn trên, hiệu ứng nhìn chỗ khác và việc so sánh các mô hình. Phần cuối tìm chu kì trong dữ liệu lấy không đều và một dạng sóng đã biết trong tạp âm, giải chập một phổ bị nhoè, kết hợp các kết quả và đo độ vênh giữa chúng, và giữ cho một phép phân tích được làm mù và lặp lại được. Bạn viết mọi phép phân tích bằng Go và kiểm thử nó trên dữ liệu mô phỏng có đáp số đã biết trước khi chạy nó trên dữ liệu thật. Cuối sách, bạn tìm ra boson Higgs trong các sự kiện bốn lepton của dữ liệu mở CMS, với khối lượng, độ bất định và độ tin cậy thống kê của nó, và so sánh chúng với các giá trị đã công bố.
+slug: data-analysis-for-physicists
+level: undergraduate
+year: 2
+budget: 390  # the first budget of docs/plan/volumes/F6.md, section 2.4: 352 pages of chapters and 38 of apparatus
+prerequisites: [F2, F5]
+math3: [P2]
+units: SI
+status: draft
+# lean_lib: F6 waits until physics3-lean exports its ties of Physics3.F6 to lean/book.json.
+chapters:
+  - 01-probability-for-data
+  - 02-likelihood
+  - 03-fitting-nonlinear-models
+  - 04-bayesian-inference
+  - 05-markov-chain-monte-carlo
+  - 06-monte-carlo-errors
+  - 07-hypothesis-tests
+  - 08-nuisance-parameters
+  - 09-look-elsewhere-effect
+  - 10-model-comparison
+  - 11-signals-in-time
+  - 12-unfolding
+  - 13-combining-results
+  - 14-blind-analysis
+source: content/F6-data-analysis-for-physicists/volume.yaml
+source_hash: "276a8998"
+translator: agent:m1ch08
+reviewed_by: ""

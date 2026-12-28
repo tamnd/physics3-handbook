@@ -7559,11 +7559,6 @@
   dim: T
   unit: s
   home: R1/02-the-two-postulates
-- symbol: '\Delta t'
-  name: lag of the front clock behind the rear clock
-  dim: T
-  unit: s
-  home: R1/02-the-two-postulates
 - symbol: '\Psi'
   name: wave function in one dimension
   dim: L^-1/2
@@ -7767,19 +7762,6 @@
   dim: T
   unit: s
   home: Q2/01-the-wave-function
-
-# R1 chapter 3, Time dilation and length contraction
-
-- symbol: '\Delta t_0'
-  name: time between two events on the one clock that is present at both
-  dim: T
-  unit: s
-  home: R1/03-time-dilation-and-length-contraction
-- symbol: '\Delta t'
-  name: time between the same two events by the clocks of a frame in which that clock moves
-  dim: T
-  unit: s
-  home: R1/03-time-dilation-and-length-contraction
 - symbol: '\tau'
   name: mean life of an unstable particle at rest
   dim: T
@@ -7804,6 +7786,36 @@
   name: length of a rod in its own frame
   dim: L
   unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{near}'
+  name: width of the near face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'w_\mathrm{rear}'
+  name: width of the rear face of a moving cube in a photograph
+  dim: L
+  unit: m
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: '\alpha'
+  name: angle by which a moving cube seems turned
+  dim: 1
+  unit: rad
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{r}'
+  name: number of muons counted on the roof
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'N_\mathrm{f}'
+  name: number of muons counted at the foot
+  dim: 1
+  unit: 1
+  home: R1/03-time-dilation-and-length-contraction
+- symbol: 'R'
+  name: ratio of the rate at the foot to the rate on the roof
+  dim: 1
+  unit: 1
   home: R1/03-time-dilation-and-length-contraction
 - symbol: 'E'
   name: energy of a stationary state
@@ -7904,4 +7916,39 @@
   name: state number n of a well
   dim: L^-1/2
   unit: m^-1/2
+  home: Q2/02-stationary-states
+- symbol: 'h'
+  name: step of a grid
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon'
+  name: energy unit of a grid
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: '\Delta'
+  name: tunnel splitting of a pair of levels
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'b'
+  name: width of a barrier between two wells
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{e}'
+  name: energy of the even state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_\mathrm{o}'
+  name: energy of the odd state of a pair
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 't_\mathrm{over}'
+  name: time for the way over to the other well
+  dim: T
+  unit: s
   home: Q2/02-stationary-states
