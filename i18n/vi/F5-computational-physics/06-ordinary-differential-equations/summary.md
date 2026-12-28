@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computational-physics/06-ordinary-differential-equations/summary.md
-source_hash: "62082386"
+source_hash: "f30914c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,18 @@ reviewed_by: ""
 - Tại điểm cận nhật, sao chổi Encke chuyển động nhanh gấp 12 lần so với tại điểm viễn nhật, nên trên phần lớn quỹ đạo một bước cố định là lãng phí. Phép chia đôi bước ước lượng sai số của một bước bằng @eq:ode-doubling, với số chia $2^4 - 1 = 15$. Trên quỹ đạo, ước lượng này khớp với sai số thật đến 0,1 phần trăm.
 - Bước mới @eq:ode-new-step tăng hoặc giảm theo căn bậc năm của $\mathrm{Tol}/\mathrm{err}$, với hệ số an toàn 0,9. Một bước có ước lượng vượt quá dung sai sẽ được làm lại với bước ngắn hơn.
 - Với $\mathrm{Tol} = 10^{-10}$, các bước kéo dài từ 0,374 ngày tại điểm cận nhật đến 28,4 ngày tại điểm viễn nhật. Để đạt $10^{-8}$ của $a$, bước thích nghi cần số lần tính độ dốc ít hơn 12 lần so với bước cố định. Mỗi lần giảm dung sai mười lần, số bước tăng theo thừa số $10^{1/5} = 1{,}58$.
-- Dung sai chặn sai số của từng bước, chứ không chặn sai số ở cuối. Sau một vòng quỹ đạo, sai số ấy, tính theo phần của $a$, lớn gấp 650 đến 830 lần dung sai. Các sai số cộng dồn, và một sai số về năng lượng làm lệch chu kì. Chạy lại lần thứ hai với dung sai nhỏ hơn mười lần sẽ đo được sai số đó.
+- Dung sai chặn sai số của từng bước, chứ không chặn sai số ở cuối. Sau một vòng quỹ đạo, sai số ấy, tính theo phần của $a$, lớn gấp 650 đến 830 lần dung sai. Tính bằng au, nó lớn gấp 1440 đến 1840 lần, vì $a = 2{,}218$ au (@exr:ode-tol-steps). Các sai số cộng dồn, và một sai số về năng lượng làm lệch chu kì. Chạy lại lần thứ hai với dung sai nhỏ hơn mười lần sẽ đo được sai số đó.
 - Các thư viện ước lượng sai số bằng một cặp công thức lồng nhau bậc 4 và bậc 5, chẳng hạn cặp của Dormand và Prince. Bước thích nghi cũng thu ngắn lại khi đi gần một hành tinh, nơi thang thời gian là khoảng cách chia cho tốc độ tương đối.
+- Bismut-214 và poloni-214, @eq:ode-bipo, phân rã với các tốc độ chênh nhau $7{,}30 \times 10^6$ lần. Sau 5 ms, poloni bám theo bismut với tỉ số cố định @eq:ode-bipo-ratio, và nghiệm biến đổi trên thang thời gian 1723 s.
+- Với một hệ tuyến tính, một bước Runge-Kutta hiện nhân mỗi mode với hệ số $R(h\lambda)$ của nó, và mỗi hệ số phải nằm trong $[-1; 1]$. Khi đó phương pháp Euler cần $h \le 2/\lambda_\mathrm{Po}$, @eq:ode-euler-limit, còn RK4 cần $h \le 2{,}785/\lambda_\mathrm{Po}$. Một giờ tốn $7{,}63 \times 10^6$ và $5{,}48 \times 10^6$ bước. Với bước 0,48 ms thay cho 0,46 ms, phương pháp Euler cho lượng poloni âm.
+- Một phương trình là cứng khi độ ổn định, chứ không phải độ chính xác, quyết định bước của một phương pháp hiện. Miền ổn định của mọi phương pháp hiện đều bị chặn, vì $R(z)$ của nó là một đa thức.
+- Bước Euler ẩn @eq:ode-implicit lấy độ dốc ở cuối bước. Với $y' = \lambda y$, nó nhân với $1/(1 - z)$, @eq:ode-implicit-factor, có độ lớn không quá 1 với mọi $z$ có phần thực không lớn hơn 0. Nó ổn định A, và xoá một quá trình phân rã nhanh chỉ trong một bước. Với một hệ tuyến tính, mỗi bước giải $(I - hA)\mathbf{y}_{n+1} = \mathbf{y}_n$, còn với một hệ phi tuyến, nó cần đến phương pháp Newton.
+- Với các bước 600 s, dài gấp 1,27 triệu lần giới hạn của phương pháp Euler, bước ẩn vẫn cho nghiệm giảm dần. Nó có bậc 1: bismut lệch 3,6 phần trăm với bước 60 s và 35 phần trăm với bước 600 s, và poloni có cùng sai số phần trăm. Bài toán sao chổi không cứng: độ chính xác quyết định các bước của nó.
+- Sao chổi tuân theo @eq:ode-nbody, với phần đóng góp của các hành tinh @eq:ode-planet-pull, khí phụt @eq:ode-jets và tương đối tính @eq:ode-gr. Gần điểm cận nhật, Mặt Trời hút mạnh hơn Sao Kim 780 000 lần, và lực đẩy của khí phụt bằng $3{,}55 \times 10^{-7}$ lực hút ấy. Vào tháng 1 năm 2022, phần của Sao Mộc là 1,86 phần trăm.
+- Sau mười năm, với dung sai $10^{-12}$, sai số là 42 triệu km khi chỉ có riêng Mặt Trời. Sao Mộc và Sao Thổ đưa nó xuống 1,45 triệu km, và cả tám hành tinh đưa xuống 25 741 km. Khí phụt đưa nó xuống 1132 km và tương đối tính xuống 114 km. Phần lớn sai số nằm dọc theo quỹ đạo: ở cuối, sao chổi tính được đến muộn 3,1 s. Horizons biết sao chổi tới mức 96 đến 476 km.
+- Trong bài thực hành, bỏ bất kì hành tinh nào cũng để lại ít nhất 2954 km, và thứ hạng không theo độ lớn của các lực hút. Với các bước ngắn hơn, sai số giảm tới một sàn 2 đến 3 km, là chênh lệch giữa mô hình này và mô hình của Horizons. Vậy 114 km gần như toàn bộ là sai số của các bước.
+- Với mô hình đầy đủ, các bước cố định 0,125 ngày kết thúc ở mức lệch 4 km với 116 800 lần tính độ dốc, so với 13 km với 121 968 lần của bước thích nghi. Bộ giải đo sai số của cả trạng thái, nên Sao Thuỷ giữ bước trong khoảng từ 0,38 đến 0,80 ngày. Số bước tỉ lệ với độ dài của trạng thái mũ $-1/5$.
+- Một phương trình cứng không nhất thiết biến đổi nhanh, và một lực yếu hơn lực hấp dẫn cả triệu lần vẫn có thể đáng kể. Bước thích nghi có thể tốn kém hơn bước cố định. Sự khớp với một lịch thiên văn kiểm tra chương trình, chứ không kiểm tra bầu trời.
 
 ## Kí hiệu
 
@@ -39,3 +49,21 @@ reviewed_by: ""
 | $\mathbf{C}$ | hằng số của số hạng chính trong sai số của một bước | @sec:ode-adaptive |
 | $\mathrm{Tol}$ | dung sai cho sai số của một bước | @sec:ode-adaptive |
 | $\mathrm{err}$ | sai số ước lượng của một bước, so với trạng thái | @sec:ode-adaptive |
+| $N_\mathrm{Bi}$ | số nguyên tử bismut-214, tính theo phần của lượng bismut lúc đầu | @sec:ode-stiff |
+| $N_\mathrm{Po}$ | số nguyên tử poloni-214, tính theo phần của lượng bismut lúc đầu | @sec:ode-stiff |
+| $\lambda_\mathrm{Bi}$ | hằng số phân rã của bismut-214 | @sec:ode-stiff |
+| $\lambda_\mathrm{Po}$ | hằng số phân rã của poloni-214 | @sec:ode-stiff |
+| $P$ | giá trị của poloni mà một bước của phương pháp Euler giữ nguyên | @sec:ode-stiff |
+| $R(z)$ | hệ số mà một bước nhân vào $y_n$ khi $y' = \lambda y$ | @sec:ode-stiff |
+| $GM_j$ | tham số hấp dẫn của vật $j$ | @sec:ode-comet |
+| $\mathbf{r}_j$ | vị trí của vật $j$ | @sec:ode-comet |
+| $\mathbf{r}_\odot$ | vị trí của Mặt Trời | @sec:ode-comet |
+| $\mathbf{a}_j$ | phần đóng góp của hành tinh $j$ vào gia tốc của sao chổi so với Mặt Trời | @sec:ode-comet |
+| $A_1$ | cường độ theo phương bán kính của lực đẩy khí phụt tại 1 au | @sec:ode-comet |
+| $A_2$ | cường độ theo phương ngang của lực đẩy khí phụt tại 1 au | @sec:ode-comet |
+| $g(r)$ | tốc độ phụt khí theo khoảng cách tới Mặt Trời, bằng 1 tại 1 au | @sec:ode-comet |
+| $\hat{\mathbf{r}}$ | vectơ đơn vị hướng ra xa Mặt Trời | @sec:ode-comet |
+| $\hat{\mathbf{t}}$ | vectơ đơn vị vuông góc với nó trong mặt phẳng quỹ đạo, về phía chuyển động | @sec:ode-comet |
+| $c$ | tốc độ ánh sáng | @sec:ode-comet |
+| $\mathbf{a}_\mathrm{jet}$ | gia tốc do khí phụt | @sec:ode-comet |
+| $\mathbf{a}_\mathrm{GR}$ | gia tốc do tương đối tính | @sec:ode-comet |

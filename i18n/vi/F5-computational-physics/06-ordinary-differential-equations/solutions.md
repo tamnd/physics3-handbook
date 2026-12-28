@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/06-ordinary-differential-equations/solutions.md
-source_hash: "1dab51ed"
+source_hash: "403e4290"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,10 +33,22 @@ reviewed_by: ""
 3. Tăng $2^{1/5} = 1{,}15$ lần, vì số bước tỉ lệ với $\mathrm{Tol}^{-1/5}$.
 :::
 
+::: answer chk:ode-stiff
+1. Phương pháp Euler: $h \le 2/50 = 0{,}04$ s. RK4: $h \le 2{,}785/50 = 0{,}0557$ s.
+2. Phương pháp Euler cho $1 - 10 = -9$, còn bước ẩn cho $1/(1 + 10) = 0{,}0909$. Giá trị chính xác là $e^{-10} = 4{,}54 \times 10^{-5}$. Cả hai đều lệch xa, nhưng chỉ bước ẩn giữ được dấu và vẫn giảm dần.
+3. Không. Để theo một nghiệm biến đổi trong vòng 1 μs suốt 5 μs, phương pháp nào cũng cần các bước ngắn hơn nhiều so với 1 μs, vì độ chính xác. Độ ổn định không quyết định bước, nên hệ không cứng.
+:::
+
+::: answer chk:ode-comet
+1. $6{,}57 \times 10^{-6}/3{,}53 \times 10^{-4} = 1{,}86$ phần trăm. Tiếp theo là Sao Kim với $2{,}75 \times 10^{-8}$ và Sao Thổ với $2{,}49 \times 10^{-8}$, nhỏ hơn Sao Mộc 240 lần.
+2. $A_1 \times 20{,}04 = 8{,}711928501725 \times 10^{-11} \times 20{,}04 = 1{,}746 \times 10^{-9}\ \mathrm{m/s^2}$.
+3. $114/37{,}11 = 3{,}1$ s. Ở tốc độ 69,42 km/s, cùng độ trễ ấy ứng với $3{,}07 \times 69{,}42 = 214$ km.
+:::
+
 ## Hệ phương trình và phương pháp Euler
 
 ::: answer exr:ode-predict-check
-(a) Cách Mặt Trời 12,09 au, xa hơn cả Sao Thổ. (b) Khoảng 16 lần, từ 13,4 đến 15,7 với dao động tử và từ 18,3 đến 16,3 với quỹ đạo. (c) Khoảng 76 lần.
+(a) Cách Mặt Trời 12,09 au, xa hơn cả Sao Thổ. (b) Khoảng 16 lần, từ 13,4 đến 15,7 với dao động tử và từ 18,3 đến 16,3 với quỹ đạo. (c) Khoảng 76 lần. (d) $7{,}63 \times 10^6$ bước, do poloni quyết định.
 :::
 
 ::: solution exr:ode-predict-check
@@ -45,6 +57,8 @@ reviewed_by: ""
 (b) Với dao động tử, tỉ số giữa hai sai số liên tiếp lúc đầu là 13,45 và cuối cùng là 15,74. Với quỹ đạo, các tỉ số là 18,3; 17,2; 16,6 và 16,3. Cả hai dãy đều tiến tới $16 = 2^4$, ứng với bậc của RK4.
 
 (c) Với $\mathrm{Tol} = 10^{-10}$, các bước dài từ 0,374 ngày đến 28,41 ngày. Tỉ số là 76, gần với con số 80 của lựa chọn thứ ba.
+
+(d) Theo @ex:ode-stiff-limit, cần $7{,}63 \times 10^6$ bước, mỗi bước không quá $4{,}7167 \times 10^{-4}$ s, tức lựa chọn thứ ba. Poloni quyết định con số này, dù chỉ sau 5 ms nó đã đạt tỉ số cố định so với bismut. Nếu chỉ có bismut, các bước có thể dài cỡ giây.
 :::
 
 ::: answer exr:ode-drag
@@ -140,11 +154,11 @@ Nghiệm đúng có $y'' = \partial f/\partial t + f\,\partial f/\partial y$, n�
 :::
 
 ::: answer exr:ode-tol-steps
-(a) 1440, 1600, 1710, 1800 và 1840. (b) $\mathrm{Tol} \approx 5 \times 10^{-14}$ và khoảng 1100 bước. (c) 13 500 lần tính độ dốc, so với 217 560: ít hơn 16 lần.
+(a) 1440, 1600, 1710, 1800 và 1840, khi sai số tính bằng au. Chia cho $a = 2{,}218$ au thì được 650 đến 830, như trong phần tóm tắt. (b) $\mathrm{Tol} \approx 5 \times 10^{-14}$ và khoảng 1100 bước. (c) 13 500 lần tính độ dốc, so với 217 560: ít hơn 16 lần.
 :::
 
 ::: solution exr:ode-tol-steps
-(a) $1{,}44 \times 10^{-5}/10^{-8} = 1440$, rồi đến 1600, 1710, 1800 và 1840. Tỉ số tăng chậm khi dung sai giảm.
+(a) $1{,}44 \times 10^{-5}/10^{-8} = 1440$, rồi đến 1600, 1710, 1800 và 1840. Tỉ số tăng chậm khi dung sai giảm. Các tỉ số này ứng với sai số tính bằng au. Tính theo phần của $a$, sai số nhỏ hơn 2,218 lần, và các tỉ số trở thành khoảng 650, 720, 770, 810 và 830.
 
 (b) Với tỉ số gần 1850, sai số $10^{-10}$ au đòi hỏi $\mathrm{Tol} \approx 10^{-10}/1850 = 5{,}4 \times 10^{-14}$. Số bước tỉ lệ với $\mathrm{Tol}^{-1/5}$, nên cần $627 \times (10^{-12}/5{,}4 \times 10^{-14})^{1/5} = 627 \times 1{,}79 = 1124$ bước. Lượt chạy với 1123 bước xác nhận điều này.
 
@@ -169,4 +183,100 @@ Nghiệm đúng có $y'' = \partial f/\partial t + f\,\partial f/\partial y$, n�
 (d) Ở cuối lượt chạy, $E$ chỉ lệch $+3{,}6 \times 10^{-6}$. Chu kì tính từ giá trị này chỉ ngắn đi 0,0065 ngày, bằng một nửa khoảng đến sớm thật. Khoảng ấy tích luỹ dần trong suốt vòng quỹ đạo, theo năng lượng mà quỹ đạo có vào từng lúc. Phép kiểm tra ở cuối chỉ thấy năng lượng ở cuối, chứ không thấy năng lượng mà sao chổi đã có trên đường đi.
 
 (e) Không. Các phương trình bảo toàn $E$ và $L$ với mọi giá trị của $\mu$. Một chương trình dùng $\mu$ sai vẫn bảo toàn $E$ và $L$ của chính nó đến từng chữ số, nhưng chu kì vẫn sai. Một mô hình chỉ có riêng Mặt Trời bảo toàn $E$ chính xác, trong khi sao chổi thật, bị Sao Mộc kéo, thì không. Sự bảo toàn kiểm tra phương pháp, chứ không kiểm tra mô hình.
+:::
+
+## Phương trình cứng
+
+::: answer exr:ode-implicit-ratio
+(a) Chia bước của poloni cho lượng bismut mới. (b) Cả hai vế đều bằng $\lambda_\mathrm{Bi}(1 + h\lambda_\mathrm{Po})/(\lambda_\mathrm{Po} - \lambda_\mathrm{Bi})$. (c) Bằng $5{,}30 \times 10^{-7}$ lần tỉ số, ở phía dưới nó. (d) Cả poloni tính được lẫn poloni chính xác đều bằng lượng bismut nhân với cùng một tỉ số.
+:::
+
+::: solution exr:ode-implicit-ratio
+(a) Bước ẩn cho bismut là $N_{\mathrm{Bi},n+1} = N_{\mathrm{Bi},n}/(1 + h\lambda_\mathrm{Bi})$. Với poloni, nó cho $(1 + h\lambda_\mathrm{Po})N_{\mathrm{Po},n+1} = N_{\mathrm{Po},n} + h\lambda_\mathrm{Bi}N_{\mathrm{Bi},n+1}$. Chia đẳng thức này cho $N_{\mathrm{Bi},n+1}$. Khi đó $N_{\mathrm{Po},n}/N_{\mathrm{Bi},n+1} = (1 + h\lambda_\mathrm{Bi})\rho_n$, và ta được kết quả.
+
+(b) Đặt $\rho^* = \lambda_\mathrm{Bi}/(\lambda_\mathrm{Po} - \lambda_\mathrm{Bi})$ và thay $\rho_n = \rho^*$. Biểu thức trong ngoặc vuông trở thành $\lambda_\mathrm{Bi}\bigl[1 + h\lambda_\mathrm{Bi} + h(\lambda_\mathrm{Po} - \lambda_\mathrm{Bi})\bigr]/(\lambda_\mathrm{Po} - \lambda_\mathrm{Bi})$. Biểu thức đó bằng $\rho^*(1 + h\lambda_\mathrm{Po})$. Chia cho $1 + h\lambda_\mathrm{Po}$, ta được $\rho_{n+1} = \rho^*$, với mọi $h$.
+
+(c) Trừ đẳng thức ở (b) khỏi đẳng thức ở (a). Các số hạng $h\lambda_\mathrm{Bi}$ triệt tiêu, và $\rho_{n+1} - \rho^* = (\rho_n - \rho^*)(1 + h\lambda_\mathrm{Bi})/(1 + h\lambda_\mathrm{Po})$. Với $h = 600$ s, hệ số này là $1{,}348315/2\,544\,127 = 5{,}30 \times 10^{-7}$. Bismut tinh khiết có $\rho_0 = 0$, tức khoảng cách là $-\rho^*$. Sau một bước, khoảng cách còn $-5{,}30 \times 10^{-7}\rho^*$. Tỉ số khi đó là $1{,}3690949 \times 10^{-7}$, so với $\rho^* = 1{,}3690957 \times 10^{-7}$. Mỗi bước sau lại thu khoảng cách đi đúng hệ số ấy.
+
+(d) Sau bước đầu, lượng poloni tính được bằng $\rho^*$ nhân lượng bismut tính được, sai khác không quá $5{,}3 \times 10^{-7}$ lần chính nó. Sau 5 ms, lượng poloni chính xác bằng $\rho^*$ nhân lượng bismut chính xác, theo @eq:ode-bipo-exact. Chia hai đẳng thức cho nhau, ta thấy poloni có cùng tỉ số giữa giá trị tính được và giá trị chính xác như bismut. Vì vậy hai chất có cùng sai số phần trăm.
+:::
+
+::: answer exr:ode-trapezoid
+(a) $y_{n+1}(1 - z/2) = y_n(1 + z/2)$. (b) $|R| \le 1$ khi $\mathrm{Re}\,z \le 0$. (c) $R = 1 + z + z^2/2 + z^3/4 + \dots$, bậc 2. (d) Với poloni, $R = -0{,}99999843$. Khoảng cách tới giá trị cố định giữ nguyên độ lớn và đổi dấu sau mỗi bước. Bước Euler ẩn xoá được khoảng cách ấy.
+:::
+
+::: hint exr:ode-trapezoid
+Ở (b), viết $z = x + iy$ và chứng tỏ rằng $|1 + z/2|^2 - |1 - z/2|^2 = 2x$. Ở (d), dùng @eq:ode-euler-factor với hệ số $R$ thay cho $1 - h\lambda_\mathrm{Po}$. So sánh khoảng cách từ poloni tới $\rho^* N_\mathrm{Bi}$ sau một bước và sau sáu bước.
+:::
+
+::: solution exr:ode-trapezoid
+(a) Với $y' = \lambda y$, bước có dạng $y_{n+1} = y_n + (z y_n + z y_{n+1})/2$. Gom các số hạng chứa $y_{n+1}$: $(1 - z/2)y_{n+1} = (1 + z/2)y_n$. Chia cho $1 - z/2$.
+
+(b) Với $z = x + iy$, ta có $|1 + z/2|^2 = (1 + x/2)^2 + y^2/4$ và $|1 - z/2|^2 = (1 - x/2)^2 + y^2/4$. Hiệu của chúng là $2x$. Khi $x \le 0$, tử số của $R$ có độ lớn không vượt quá mẫu số, nên $|R| \le 1$. Cả nửa trái mặt phẳng đều ổn định, và phương pháp ổn định A.
+
+(c) Khai triển $1/(1 - z/2) = 1 + z/2 + z^2/4 + z^3/8 + \dots$, rồi nhân với $1 + z/2$. Ta được $R = 1 + z + z^2/2 + z^3/4 + \dots$, trong khi $e^z = 1 + z + z^2/2 + z^3/6 + \dots$. Hai chuỗi trùng nhau tới $z^2$, và mỗi bước chênh nhau $z^3/12$. Phương pháp có bậc 2.
+
+(d) Với poloni, $z = -600 \times 4240{,}2 = -2\,544\,126$, và $R = (1 - 1\,272\,063)/(1 + 1\,272\,063) = -0{,}99999843$. Mỗi bước nhân khoảng cách từ poloni tới giá trị cố định của nó với $R$. Với bismut tinh khiết, khoảng cách ấy lúc đầu là $-1{,}37 \times 10^{-7}$. Nó giữ nguyên độ lớn và đổi dấu sau mỗi bước. Sau một bước, poloni là $2{,}33 \times 10^{-7}$, và sau sáu bước là $-1{,}20 \times 10^{-7}$, trong khi $\rho^* N_\mathrm{Bi}$ chỉ bằng $1{,}66 \times 10^{-8}$. Với bismut, $z = -0{,}3483$ và $R = 0{,}70335$, so với $e^z = 0{,}70588$. Sáu bước cho kết quả thấp hơn 2,1 phần trăm, so với 35 phần trăm của bước Euler ẩn: bậc 2 so với bậc 1. Hệ số của bước Euler ẩn, $1/(1 - z)$, tiến tới 0 khi $z \to -\infty$, và xoá mode nhanh chỉ trong một bước. Hệ số của phương pháp hình thang tiến tới $-1$, và giữ mode ấy lại. Một phương pháp có hệ số tiến tới 0 ở đó được gọi là *ổn định L*.
+:::
+
+## Một sao chổi trong mười năm
+
+::: answer exr:ode-comet-pulls
+(a) 783 000 lần. (b) $8{,}04 \times 10^{-8}\ \mathrm{m/s^2}$, nhỏ hơn phần của Sao Mộc 82 lần. (c) Giảm 2,85 triệu lần, so với 145 lần của Mặt Trời.
+:::
+
+::: solution exr:ode-comet-pulls
+(a) $5{,}13 \times 10^{-2}/6{,}55 \times 10^{-8} = 783\,000$.
+
+(b) Phần đóng góp của Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả, Sao Thổ, Sao Thiên Vương và Sao Hải Vương cộng lại được $8{,}04 \times 10^{-8}\ \mathrm{m/s^2}$. Phần $6{,}57 \times 10^{-6}$ của Sao Mộc lớn hơn 82 lần. Các gia tốc là những vectơ chỉ về các hướng khác nhau, và chúng triệt tiêu nhau một phần. Theo bất đẳng thức tam giác, độ lớn của tổng không vượt quá tổng các độ lớn.
+
+(c) Lực đẩy của khí phụt giảm từ $1{,}82 \times 10^{-8}$ xuống $6{,}38 \times 10^{-15}\ \mathrm{m/s^2}$, tức 2,85 triệu lần. Lực hút của Mặt Trời giảm từ $5{,}13 \times 10^{-2}$ xuống $3{,}53 \times 10^{-4}$, tức 145 lần, bằng bình phương của $4{,}098/0{,}340$. Lực đẩy của khí phụt giảm nhiều hơn khoảng 20 000 lần, vì $g(r)$ tắt nhanh khi vượt quá $r_0 = 2{,}808$ au, nơi băng hầu như không còn thăng hoa.
+:::
+
+::: answer exr:ode-gr-size
+(a) Biểu thức trong ngoặc của @eq:ode-gr bằng $(4\mu/q - v^2)\mathbf{r}$. (b) $6{,}26 \times 10^{-8}$. (c) $8{,}97 \times 10^{-8}$. Mỗi thế kỉ, Sao Thuỷ qua điểm cận nhật 415 lần, còn sao chổi Encke 30 lần. (d) 1243 km và 1018 km, gần bằng nhau.
+:::
+
+::: solution exr:ode-gr-size
+(a) Với $\mathbf{r}\cdot\mathbf{v} = 0$, @eq:ode-gr trở thành $\mu(4\mu/q - v^2)\mathbf{r}/(c^2q^3)$. Độ lớn của nó là $\mu(4\mu/q - v^2)/(c^2q^2)$. Chia cho lực hút của Mặt Trời, $\mu/q^2$. Tỉ số là $(4\mu/q - v^2)/c^2$. Thay $v^2 = \mu(2/q - 1/a)$ vào. Khi đó $4\mu/q - v^2 = \mu(2/q + 1/a)$.
+
+(b) $2/0{,}3392 + 1/2{,}218 = 5{,}896 + 0{,}451 = 6{,}347$ trên au. Nhân với $\mu$, ta được $1{,}878 \times 10^{-3}\ \mathrm{au^2/day^2}$. Chia cho $c^2 = 29\,979\ \mathrm{au^2/day^2}$, ta được $6{,}26 \times 10^{-8}$. @sec:ode-comet cho $6{,}86 \times 10^{-8}$ vào ba ngày sau điểm cận nhật. Ở đó $\mathbf{r}\cdot\mathbf{v}$ không còn bằng 0, và số hạng $4(\mathbf{r}\cdot\mathbf{v})\mathbf{v}$ làm độ lớn tăng thêm.
+
+(c) $2/0{,}3075 + 1/0{,}3871 = 9{,}087$ trên au, và tỉ số là $8{,}97 \times 10^{-8}$. Số hạng này gấp 1,4 lần số hạng của sao chổi Encke. Nhưng Sao Thuỷ quay quanh Mặt Trời 88 ngày một vòng, tức 415 vòng mỗi thế kỉ, và mỗi lần qua điểm cận nhật quỹ đạo của nó lại quay đi một chút. Sao chổi Encke chỉ qua điểm cận nhật 30 lần mỗi thế kỉ.
+
+(d) Khi không có khí phụt, tương đối tính dời điểm cuối đi $25\,741 - 24\,498 = 1243$ km. Khi có khí phụt, nó dời đi $1132 - 114 = 1018$ km. Hai mức thay đổi có cùng cỡ. Khi không có khí phụt, sai số 25 741 km che lấp mức thay đổi, vốn chỉ bằng 5 phần trăm của nó. Một hiệu chỉnh chỉ lộ ra khi các sai số lớn hơn đã được loại bỏ.
+:::
+
+## Bài thực hành
+
+::: answer exr:ode-lab-cost
+(a) Số mũ 4,79, khoảng 79 700 lần tính độ dốc. (b) Số mũ 5,21, khoảng 63 000 lần tính độ dốc. (c) Bước cố định, rẻ hơn 1,27 lần. (d) 4 km đã gần sàn của mô hình.
+:::
+
+::: solution exr:ode-lab-cost
+(a) Viết sai số dưới dạng $C s^{-p}$, với $s$ là số lần tính độ dốc. Khi đó $p = \ln(114/13)/\ln(121\,968/77\,544) = 2{,}171/0{,}453 = 4{,}79$. Sai số 100 km cần $s = 77\,544 \times (114/100)^{1/4{,}79} = 79\,700$ lần tính độ dốc.
+
+(b) Lần này $p = \ln(148/4)/\ln 2 = 5{,}21$, và $s = 58\,400 \times (148/100)^{1/5{,}21} = 63\,000$ lần tính độ dốc.
+
+(c) Bước cố định rẻ hơn, với hệ số $79\,693/62\,965 = 1{,}27$.
+
+(d) Sai số 4 km chứa cả chênh lệch giữa hai mô hình, từ 2 đến 3 km, lẫn sai số của các bước. Ở bước ấy, riêng sai số của các bước nhỏ hơn 4 km. Vì vậy số mũ khớp được trộn lẫn hai loại sai số. Ở 114 km và 13 km, cái sàn chỉ là một phần nhỏ hơn của cả hai sai số.
+:::
+
+::: answer exr:ode-lab-norm
+(a) Số bước tỉ lệ với độ dài của trạng thái mũ $-1/5$. (b) 6675, so với 6700. (c) 1605, so với 1618. (d) Chia sai số của mỗi vật cho khoảng cách của chính nó tới khối tâm, hoặc chỉ kiểm soát sao chổi.
+:::
+
+::: hint exr:ode-lab-norm
+Theo @eq:ode-new-step, bước tỉ lệ với căn bậc năm của dung sai. Chia sai số cho một trạng thái dài hơn có tác dụng như một dung sai lớn hơn. Ở (c), hãy tự hỏi độ dài của trạng thái gồm những gì khi chỉ có riêng Mặt Trời, và nó thay đổi ra sao trong lượt chạy.
+:::
+
+::: solution exr:ode-lab-norm
+(a) Bộ giải giữ $\mathrm{err}/|\mathbf{y}| \le \mathrm{Tol}$, nên nó cho phép sai số $\mathrm{Tol}\,|\mathbf{y}|$. Bước tỉ lệ với $(\mathrm{Tol}\,|\mathbf{y}|)^{1/5}$, và số bước tỉ lệ với $|\mathbf{y}|^{-1/5}$.
+
+(b) $6461 \times (37{,}83/32{,}15)^{1/5} = 6461 \times 1{,}0331 = 6675$. Lượt chạy đi 6700 bước, nhiều hơn 0,4 phần trăm.
+
+(c) $2121 \times (1{,}398/5{,}628)^{1/5} = 2121 \times 0{,}7569 = 1605$. Lượt chạy đi 1618 bước, nhiều hơn 0,8 phần trăm. Khi chỉ có riêng Mặt Trời, sao chổi chiếm phần lớn trạng thái. Khoảng cách của nó thay đổi từ 0,34 au đến 4,1 au trong lượt chạy. Độ dài lúc đầu không đại diện cho cả lượt chạy. Khi có Sao Mộc, hành tinh này ở cách khoảng 5 au và giữ cho độ dài gần như không đổi.
+
+(d) Chia sai số của mỗi vật cho thang của chính nó, chẳng hạn khoảng cách của nó tới khối tâm, rồi lấy tỉ số lớn nhất. Hoặc chỉ kiểm soát sáu con số của sao chổi. Cách nào cũng chỉ tốn thêm vài phép tính mỗi bước, ít hơn nhiều so với việc tính các độ dốc. Khi đó các hành tinh nhận sai số theo các bước của sao chổi. Sai số của chúng chỉ ảnh hưởng ngược lại sao chổi qua lực hút của chúng, vốn nhỏ.
 :::
