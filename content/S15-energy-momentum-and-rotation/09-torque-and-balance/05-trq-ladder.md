@@ -93,7 +93,7 @@ The need for friction grows as the person climbs, so a ladder slips near the top
 
 ## The 75 degree rule
 
-Safety rules turn @eq:trq-ladder into a habit. On US building sites, the foot of a ladder must stand out from the wall by about a quarter of its length [@osha1990, paragraph (b)(5)(i)]. Then $\cos\theta = 1/4$ and $\theta = \qty{75.5}{°}$, which gives the 75 degree rule its name. Many guides say "one out for every four up", which gives $\tan\theta = 4$ and \qty{76.0}{°}, nearly the same angle.
+Safety rules turn @eq:trq-ladder into a habit. On US building sites, the foot of a ladder must stand out from the wall by about a quarter of its length [@osha1990, paragraph (b)(5)(i)]. Then $\cos\theta = 1/4$ and $\theta = \qty{75.5}{°}$, which gives the 75 degree rule its name. Seen the other way, $\tan\theta$ is about 3.7 at \qty{75}{°}, so the ladder rises 3.7 units for each unit that its foot stands out, close to four up for one out.
 
 At \qty{75.5}{°} a uniform ladder needs $\mu_s \ge 0.13$, and with the climber of @ex:trq-ladder-climber at the top, 0.24. Rubber feet on dry concrete give about 1.0 (@sec:frc-friction), a wide margin. Water, dust or ice can take that margin away.
 

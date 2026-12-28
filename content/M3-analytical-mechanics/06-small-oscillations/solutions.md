@@ -40,6 +40,26 @@ title: Solutions
 4. No. The mirror of a bent molecule swaps its two end atoms. It keeps the line from the corner to the middle of the two ends. A dipole along that line is the same in the mirror, so it can change in the stretch.
 :::
 
+::: answer chk:sml-zero-modes
+1. One. Both beads move round the ring together and the spring keeps its length. That zero mode keeps the angular momentum of the beads about the axis of the ring.
+2. The zero mode is $(1, 1)$: both atoms move together. The other frequency is $\omega = \sqrt{k/\mu}$, with $\mu = m_1m_2/(m_1 + m_2)$.
+3. The position $x$ of the cart does not appear in $U$, so every second derivative of $U$ with respect to $x$ is zero.
+4. Along the shape of a zero mode $U$ is flat to every order, so the approximation drops nothing along it. The shifts in the other modes stay small.
+:::
+
+::: answer chk:sml-stability
+1. No. The second coordinate has $\omega^2 = \qty{-3}{s^-2}$. The shape $(0, 1)$ grows with $\gamma = \sqrt3\,\mathrm{s^{-1}} = \qty{1.73}{s^-1}$.
+2. $\gamma = \sqrt3\,\Omega_\mathrm{c} = 1.73\,\Omega_\mathrm{c}$. At the tilted balances $\omega^2 = \gamma^2(1 + \tfrac14) = 3.75\,\Omega_\mathrm{c}^2$, so $\omega = 1.94\,\Omega_\mathrm{c}$.
+3. With no friction the bead keeps its energy function. It reaches $63.6^\circ$ at speed, so it swings on past the hollow and comes back. Only friction could take that energy away.
+4. The quadratic Lagrangian then gives no force along that shape. The terms of third or fourth order decide. At the fork of the hoop the term in $\theta^4$ is greater than zero and pulls the bead back. A potential $-\theta^4$ would push it away.
+:::
+
+::: answer chk:sml-lab
+1. Far from the tuning, $\Delta \gg \beta$, and the bounce passes almost none of its energy to the turn. The bob then bounces at almost $\omega_z$. Near the tuning the bob moves in two modes at once, and a timing gives neither $\omega_z$ nor $\omega_\theta$.
+2. $\beta \approx 2\pi\omega_z/T_\mathrm{b} = 2\pi(\qty{7.07}{rad/s})/(\qty{30}{s}) = \qty{1.48}{s^-2}$.
+3. It is off the tuning. The smallest bounce is $\Delta/\sqrt{\Delta^2 + \beta^2}$ of the first one, so half means $\Delta = \beta/\sqrt3$. The turn then gets at most three quarters of the energy, and the beat is fast. Move the nuts back to the tuning.
+:::
+
 ## Exercises
 
 ::: answer exr:sml-lj
@@ -120,4 +140,60 @@ HCl, N$_2$O and H$_2$O can. N$_2$ and Ar cannot.
 
 ::: solution exr:sml-gases
 N$_2$ has two equal atoms, so neither carries a charge, and its stretch moves no charge. Ar has no vibration. HCl has two different atoms, which carry charges, so its stretch moves charge along the bond. N$_2$O is straight, but its ends are different, so no mirror swaps them, and its stretches and bends can move charge. H$_2$O is bent, and all three of its vibrations move charge, as in the ozone of @chk:sml-molecule.
+:::
+
+::: answer exr:sml-ring
+(a) $\mathsf{M} = m\mathsf{I}$, and $\mathsf{K} = k$ times the matrix with rows $(2, -1, -1)$, $(-1, 2, -1)$ and $(-1, -1, 2)$. (b) $(1, 1, 1)$, which keeps the angular momentum about the axis. (c) $\omega = \sqrt{3k/m}$ twice. (d) For example $(1, -1, 0)$ and $(1, 1, -2)$.
+:::
+
+::: solution exr:sml-ring
+(a) Each bead moves along the ring, so $K = \tfrac12 m(\dot s_1^2 + \dot s_2^2 + \dot s_3^2)$. Each spring stretches by the difference of the moves of its two beads, so $U = \tfrac12 k[(s_2 - s_1)^2 + (s_3 - s_2)^2 + (s_1 - s_3)^2]$. Its second derivatives give $\mathsf{K}$. (b) Each row of $\mathsf{K}$ adds up to zero, so $\mathsf{K}(1, 1, 1) = \mathbf{0}$. All three beads move round the ring together and no spring changes. The momentum of this mode is a multiple of $m(\dot s_1 + \dot s_2 + \dot s_3)$, which is the angular momentum about the axis divided by the radius. (c) Write $\mathsf{K} = k(3\mathsf{I} - \mathsf{J})$, where every entry of $\mathsf{J}$ is 1. A shape with $b_1 + b_2 + b_3 = 0$ has $\mathsf{J}\mathbf{b} = \mathbf{0}$, so $\mathsf{K}\mathbf{b} = 3k\,\mathbf{b}$ and $\omega^2 = 3k/m$. Every shape in that plane is a mode, so the frequency comes twice. The ring looks the same after a turn of $120^\circ$, and a turned mode is a mode with the same frequency. (d) Both shapes add up to zero, and $m(1 - 1 + 0) = 0$.
+:::
+
+::: answer exr:sml-cart-kick
+(a) The share is $M/(M + m)$. (b) The drift is \qty{0.057}{m/s} and the amplitude \qty{0.0763}{rad}. The zero mode holds 28.6 percent, and the swing holds \qty{2.86}{mJ}, as after the flick. (c) $\omega \to \sqrt{g/l}$ for $M \gg m$, and $\omega \to \sqrt{gm/(lM)}$ for $M \ll m$.
+:::
+
+::: solution exr:sml-cart-kick
+(a) A flick of speed $v_0$ gives the momentum $Mv_0$ and the drift $V = Mv_0/(M + m)$. The zero mode holds $\tfrac12(M + m)V^2 = \tfrac12 Mv_0^2\cdot M/(M + m)$, the share $M/(M + m)$ of the energy $\tfrac12 Mv_0^2$. (b) Now $\dot x = 0$ and $\dot x + l\dot\theta = \qty{0.20}{m/s}$, so $\dot\theta = \qty{0.40}{rad/s}$. The momentum is $m \times \qty{0.20}{m/s} = \qty{0.040}{kg.m/s}$, and $V = \qty{0.040}{kg.m/s}/\qty{0.70}{kg} = \qty{0.057}{m/s}$. The amplitude is $(\qty{0.40}{rad/s})/(\qty{5.24}{rad/s}) = \qty{0.0763}{rad}$, as before. Of the energy \qty{4.0}{mJ}, the zero mode holds \qty{1.14}{mJ}, the share $m/(M + m) = 0.286$. The swing holds \qty{2.86}{mJ} in both cases. It equals $\tfrac12\mu v^2$ with $\mu = Mm/(M + m) = \qty{0.143}{kg}$, because the swing feels only the speed of the bob relative to the cart, \qty{0.20}{m/s} in both starts. (c) For $M \gg m$, @eq:sml-cart gives $\omega^2 \to g/l$: the cart barely moves, and the bob swings as on a fixed pivot. For $M \ll m$, $\omega^2 \to (g/l)(m/M)$, which is large. The heavy bob barely moves sideways, and the light cart darts back and forth above it.
+:::
+
+::: answer exr:sml-growth
+(a) $\gamma = \qty{7.14}{rad/s}$, and the time is \qty{0.140}{s}. (b) At \qty{0.61}{s}. (c) Up to about $5.7^\circ$ from the bottom.
+:::
+
+::: solution exr:sml-growth
+(a) $\Omega_\mathrm{c}^2 = g/R = \qty{49.05}{s^-2}$, so $\gamma^2 = \Omega^2 - \Omega_\mathrm{c}^2 = \qty{50.95}{s^-2}$ and $\gamma = \qty{7.14}{rad/s}$. A factor e takes $1/\gamma = \qty{0.140}{s}$. (b) $\theta_0 = \qty{0.50}{mm}/\qty{200}{mm} = \qty{0.0025}{rad}$, so $\cosh\gamma t = 40$, $\gamma t = 4.38$ and $t = \qty{0.61}{s}$. (c) In the turning frame a bead at rest feels the force $m(R\Omega^2\cos\theta - g)\sin\theta$ along the wire. This is the slope of $U_\mathrm{eff}$ in @sec:lag-turning-hoop divided by $R$. The wire presses on it with about $mg$ near the bottom. For small angles the push is $mR\gamma^2\theta$, and friction holds the bead while $R\gamma^2\theta < \mu g$, so up to $\theta = \mu g/(R\gamma^2) = \qty{0.096}{rad}$, or $5.5^\circ$. The exact forces give $5.7^\circ$. The bead can also rest between $53^\circ$ and $68^\circ$, around the hollow at $60.6^\circ$.
+:::
+
+::: answer exr:sml-balances
+(b) Both down: 0.586 and 3.414. The two mixed balances: $-1.414$ and $1.414$ each. Both up: $-0.586$ and $-3.414$. (c) None, one, one and two. Only the balance with both rods down is stable.
+:::
+
+::: solution exr:sml-balances
+(a) For point masses $K = \tfrac12 ml^2[2\dot\theta_1^2 + \dot\theta_2^2 + 2\cos(\theta_1 - \theta_2)\,\dot\theta_1\dot\theta_2]$ and $U = -mgl(2\cos\theta_1 + \cos\theta_2)$. At a balance the factors of the rates give $\mathsf{M}$. The second derivatives of $U$ are $2mgl\cos\theta_1$ and $mgl\cos\theta_2$, with no cross term. (b) At every balance $c^2 = 1$. With $\lambda = \omega^2 l/g$, @eq:sml-det reads $(2\cos\theta_1 - 2\lambda)(\cos\theta_2 - \lambda) - \lambda^2 = 0$, or $\lambda^2 - 2(\cos\theta_1 + \cos\theta_2)\lambda + 2\cos\theta_1\cos\theta_2 = 0$. Both down gives $\lambda^2 - 4\lambda + 2 = 0$, so $\lambda = 2 \mp \sqrt2$. Both up gives $\lambda^2 + 4\lambda + 2 = 0$, so $\lambda = -2 \pm \sqrt2$. A mixed balance gives $\lambda^2 - 2 = 0$, so $\lambda = \pm\sqrt2$. (c) Each value below zero is one direction of fall.
+:::
+
+::: answer exr:sml-wire
+(b) $\omega = \sqrt{g/a - \Omega^2}$ below $\Omega_0$, and $\gamma = \sqrt{\Omega^2 - g/a}$ above it. (c) There are no other balances. At $\Omega_0$ the bead can rest anywhere on the wire. (d) No: the period of a large swing is longer.
+:::
+
+::: hint exr:sml-wire
+On the wire $\dot z = \rho\dot\rho/a$. Write the kinetic energy from the speed along the wire and the speed $\Omega\rho$ round the axis. Move the term with no $\dot\rho$ into $U_\mathrm{eff}$, as in @sec:lag-turning-hoop. For (d), look at the factor in front of $\dot\rho^2$ in the kinetic energy.
+:::
+
+::: answer exr:sml-shaken
+(a) Yes: $a^2\omega_\mathrm{d}^2 = \qty{9.87}{m^2/s^2}$, against $2gl = \qty{1.96}{m^2/s^2}$. (b) About \qty{0.50}{m}. (c) $\omega_\mathrm{d} = \qty{314}{rad/s}$ against $\sqrt{g/l} = \qty{9.9}{rad/s}$, so the shake is fast.
+:::
+
+::: solution exr:sml-shaken
+(a) The half stroke is $a = \qty{0.010}{m}$, and 3000 strokes a minute are \qty{50}{Hz}, so $\omega_\mathrm{d} = 2\pi \times \qty{50}{Hz} = \qty{314}{rad/s}$. Then $a\omega_\mathrm{d} = \qty{3.14}{m/s}$, and $a^2\omega_\mathrm{d}^2 = \qty{9.87}{m^2/s^2}$. This is five times $2gl = \qty{1.96}{m^2/s^2}$, so the rod stands. (b) $l < a^2\omega_\mathrm{d}^2/(2g) = \qty{0.50}{m}$. (c) $\sqrt{g/l} = \qty{9.9}{rad/s}$ for \qty{0.10}{m}, a thirty-second part of $\omega_\mathrm{d}$. The rod turns little in one shake, so the average over the shake is fair.
+:::
+
+::: answer exr:sml-tolerance
+(a) $\beta = \qty{1.51}{s^-2}$. (b) By 1.4 percent either way. (c) \qty{23.6}{s}.
+:::
+
+::: solution exr:sml-tolerance
+(a) At the tuning $\omega_+ - \omega_- = 2\pi/T_\mathrm{b} = \qty{0.251}{rad/s}$, so $\beta \approx (\qty{0.251}{rad/s})(\qty{6.0}{rad/s}) = \qty{1.51}{s^-2}$. (b) A share of at least 0.9 in @eq:sml-share needs $\Delta^2 \le \beta^2/9$, so $\Delta \le \qty{0.503}{s^-2}$. Then $|\omega_z^2 - \omega_\theta^2| = 2\Delta \le \qty{1.005}{s^-2}$, out of $\omega_z^2 = \qty{36}{s^-2}$. So $\omega_\theta$ lies between 5.916 and \qty{6.083}{rad/s}, within 1.4 percent of $\omega_z$. (c) Take $\omega_\theta$ low. Then $\bar\omega^2 = \qty{35.50}{s^-2}$ and $\sqrt{\Delta^2 + \beta^2} = \qty{1.590}{s^-2}$, so $\omega_+ = \qty{6.090}{rad/s}$ and $\omega_- = \qty{5.823}{rad/s}$. The beat period is $2\pi/(\qty{0.267}{rad/s}) = \qty{23.6}{s}$.
 :::

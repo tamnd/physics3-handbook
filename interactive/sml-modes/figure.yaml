@@ -1,0 +1,68 @@
+# M3, chapter 6, fig:sml-start. The two pendulums of ex:sml-pendulums (l = 0.50 m, m1 = 0.20 kg, m2 = 0.30 kg) joined
+# by a spring k. The reader picks the start, the spring and the time, and sees the bobs and the shifts x1 and x2 over
+# 8 s. At the start values (start 3, k = 2.0 N/m, 8 s) the strips are the still picture, figs/M3/m3-06-start.py.
+inputs:
+  - key: start
+    label:
+      en: "Start: 1 mode 1, 2 mode 2, 3 light bob pulled out"
+      vi: "Cách bắt đầu: 1 mode 1, 2 mode 2, 3 kéo quả nhẹ ra"
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: k
+    label:
+      en: "Spring, <var>k</var>"
+      vi: "Lò xo, <var>k</var>"
+    min: 0.5
+    max: 4
+    step: 0.1
+    start: 2
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: 0
+    max: 8
+    step: 0.02
+    start: 8
+readout:
+  - key: k
+    label: "<var>k</var>"
+    unit: "N/m"
+    digits: 1
+  - key: w1
+    label: "<var>ω</var><sub>1</sub>"
+    unit: "rad/s"
+    digits: 2
+  - key: w2
+    label: "<var>ω</var><sub>2</sub>"
+    unit: "rad/s"
+    digits: 2
+  - key: tb
+    label: "<var>T</var><sub>b</sub>"
+    unit: "s"
+    digits: 2
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 2
+say:
+  mode1:
+    en: "Both bobs swing together with {w1} rad/s, the frequency of one pendulum. The spring keeps its length, so its stiffness does not matter."
+    vi: "Hai quả nặng dao động cùng nhau với {w1} rad/s, tần số của một con lắc. Lò xo giữ nguyên chiều dài, nên độ cứng của nó không ảnh hưởng."
+  mode2:
+    en: "The bobs swing against each other with {w2} rad/s, and the heavy bob moves two thirds as far as the light one. Their centre of mass stays still."
+    vi: "Hai quả nặng dao động ngược nhau với {w2} rad/s, và quả nặng hơn đi được hai phần ba quãng của quả nhẹ. Khối tâm của chúng đứng yên."
+  beat:
+    en: "The light bob starts at 4 cm and the heavy one at zero, so both modes are present. The heavy bob stops for an instant every {tb} s, while the light bob never stops."
+    vi: "Quả nặng nhẹ bắt đầu ở 4 cm và quả nặng hơn ở không, nên có cả hai mode. Quả nặng hơn dừng trong chốc lát sau mỗi {tb} s, còn quả nhẹ không bao giờ dừng."
+checks:
+  - in: {start: 3, k: 2, t: 8}
+    out: {w1: 4.4294469180700204, w2: 6.023841520713063, tb: 3.940796899816327, say: beat}
+  - in: {start: 1, k: 2, t: 0}
+    out: {x1: 3, x2: 3, say: mode1}
+  - in: {start: 2, k: 2, t: 0}
+    out: {x1: 3, x2: -2, say: mode2}
+  - in: {start: 3, k: 2, t: 0}
+    out: {x1: 4, x2: 0}

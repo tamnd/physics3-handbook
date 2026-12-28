@@ -1,0 +1,55 @@
+---
+title: Bài tập
+source: content/S15-energy-momentum-and-rotation/10-turning-motion/exercises.md
+source_hash: "0880da1e"
+translator: agent
+reviewed_by: ""
+---
+
+Hãy cho mỗi đáp số kèm đơn vị, với số chữ số có nghĩa mà dữ liệu cho phép. Với mỗi chuyển động quay, hãy nói rõ trục quay và phía bạn nhìn. Lấy chiều quay ngược chiều kim đồng hồ là dương, trừ khi bài nói khác. Trong $s = r\theta$, $v = \omega r$ và $a_t = \alpha r$, hãy dùng góc đo bằng radian.
+
+## Góc đo bằng radian
+
+::: exercise exr:rot-both-ways (Độ, radian và sợi dây) {level=1 kind=computation}
+(a) Đổi \qty{30}{°} và \qty{270}{°} sang radian, dưới dạng bội của $\pi$ và dưới dạng số thập phân. (b) Đổi \qty{0.25}{rad} và \qty{5.0}{rad} sang độ. (c) Một học sinh cắt các đoạn dây dài bằng bán kính đường tròn, rồi đặt chúng nối tiếp nhau dọc theo đường tròn. Tìm số đoạn trọn vẹn đặt vừa, và góc còn dư, theo radian và theo độ. (d) Giải thích vì sao đáp số của câu (c) như nhau với đồng xu và với bánh xe đạp.
+:::
+
+::: exercise exr:rot-measuring-wheel (Bánh xe đo đường) {level=2 kind=context}
+Người thợ xây đẩy bánh xe đo đường dọc theo sàn một hội trường, @fig:rot-exr-measuring-wheel. Bánh xe có bán kính \qty{0.159}{m} và lăn sang phải, không trượt. Hãy nhìn bánh xe từ phía như trong hình, và lấy chiều quay ngược chiều kim đồng hồ là dương. (a) Tìm quãng đường bánh xe lăn được trong một vòng. (b) Hội trường dài \qty{12.0}{m}. Tìm độ dịch chuyển góc của bánh xe trên chiều dài đó, kèm theo dấu, theo radian và theo vòng. (c) Sau nhiều năm dùng, lốp mòn đi, bán kính chỉ còn \qty{0.155}{m}. Bộ đếm vẫn cộng quãng đường ở câu (a) cho mỗi vòng. Tìm số đọc của bộ đếm trên quãng đường thật \qty{50.0}{m}, và cho biết số đọc sai bao nhiêu.
+:::
+
+::: figure fig:rot-exr-measuring-wheel {fig=s15-10-exr-measuring-wheel width=0.8}
+Bánh xe đo đường của @exr:rot-measuring-wheel, nhìn từ bên cạnh. Bánh xe lăn sang phải dọc theo sàn, và bộ đếm trên tay cầm đếm số vòng quay.
+:::
+
+## Vận tốc góc
+
+::: exercise exr:rot-drum (Lồng máy giặt) {level=1 kind=computation}
+Lồng máy giặt có bán kính \qty{0.250}{m}. Khi vắt, lồng quay 1400 rpm, cùng chiều kim đồng hồ khi nhìn từ phía trước. Lấy chiều quay ngược chiều kim đồng hồ nhìn từ phía trước là dương. (a) Tìm tần số, chu kì và vận tốc góc của lồng, kèm theo dấu. (b) Tìm tốc độ của thành lồng theo m/s và theo km/h. (c) Khi giặt nhẹ, lồng quay 50 rpm. Tìm tốc độ của thành lồng, và so sánh với tốc độ ở câu (b).
+:::
+
+::: exercise exr:rot-earth-orbit (Trái Đất trên quỹ đạo) {level=2 kind=estimation}
+Trái Đất đi một vòng quanh Mặt Trời trong 365,25 ngày, trên một quỹ đạo gần tròn bán kính \qty{1.50e11}{m}. Nhìn từ phía trên cực bắc, Trái Đất đi ngược chiều kim đồng hồ. Hãy coi đường thẳng nối Mặt Trời với Trái Đất như một nan hoa quay quanh Mặt Trời. (a) Tìm vận tốc góc của đường thẳng này. (b) Tìm tốc độ của Trái Đất trên quỹ đạo, theo km/s. (c) So sánh tốc độ này với tốc độ của mặt đất ở xích đạo, \qty{465}{m/s}, ở @ex:rot-equator. (d) Tìm góc mà đường thẳng quay được trong một ngày, theo radian và theo độ. Trái Đất tự quay cùng chiều, với vận tốc góc ở @ex:rot-equator. Tìm thời gian để Trái Đất tự quay thêm góc này, và cho biết đáp số giải thích điều gì.
+:::
+
+## Gia tốc góc
+
+::: exercise exr:rot-potter (Bàn xoay gốm khởi động) {level=2 kind=computation}
+Người thợ gốm bật bàn xoay đang đứng yên. Bàn xoay quay nhanh dần đều tới 90 rpm trong \qty{4.0}{s}, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Mặt bàn xoay hình tròn có bán kính \qty{0.15}{m}. (a) Tìm vận tốc góc lúc cuối và gia tốc góc của bàn xoay. (b) Tìm góc bàn xoay quay được trong \qty{4.0}{s} đó, theo radian và theo vòng. (c) Tìm tốc độ của vành bàn xoay lúc cuối, và gia tốc tiếp tuyến của vành. Kiểm tra gia tốc tiếp tuyến bằng một cách thứ hai.
+:::
+
+::: exercise exr:rot-centrifuge (Máy li tâm dừng lại) {level=3 kind=context}
+Máy li tâm trong phòng thí nghiệm được tắt, và chậm dần đều tới khi dừng trong \qty{10.0}{s}. Bộ đếm cho thấy rôto quay được 500 vòng trong lúc dừng. Nhìn từ trên xuống, rôto quay ngược chiều kim đồng hồ, và đáy một ống nghiệm trong rôto cách trục \qty{0.080}{m}. (a) Tìm vận tốc góc lúc đầu của rôto, theo rad/s và theo rpm. (b) Tìm gia tốc góc của rôto. (c) Tìm tốc độ và gia tốc tiếp tuyến của đáy ống nghiệm lúc đầu. (d) Tìm số vòng rôto còn quay sau khi giảm xuống 600 rpm, và thời gian quay số vòng đó.
+:::
+
+::: exercise exr:rot-spin-data (Bánh xe quay chậm dần) {level=2 kind=data}
+Một chiếc xe đạp được dựng ngược. Một học sinh dùng tay quay bánh trước rồi buông ra. Một cổng quang đếm các nan hoa đi qua, và máy tính đổi số đếm thành vận tốc góc của bánh xe. Nhìn từ bên phải xe đạp, bánh xe quay ngược chiều kim đồng hồ. Tại $t = 0$; 2,0; 4,0; 6,0; 8,0 và \qty{10.0}{s}, các số đọc là 12,1; 11,0; 10,2; 9,3; 8,3 và \qty{7.5}{rad/s}, @fig:rot-exr-spin-data. Đây là các số đọc mô phỏng: máy tính đã tạo ra chúng để cho thấy một lần đo như vậy cho kết quả gì. (a) Cho biết gia tốc góc có gần như không đổi không, và vì sao. (b) Vẽ đường thẳng khớp nhất qua các điểm, và tìm gia tốc góc từ độ dốc của đường thẳng. (c) Giả sử gia tốc góc giữ nguyên. Dự đoán khi nào bánh xe dừng, và số vòng bánh xe quay được tính từ $t = 0$. (d) Nêu một lí do khiến bánh xe có thể dừng vào thời điểm khác.
+:::
+
+::: figure fig:rot-exr-spin-data {fig=s15-10-exr-spin-data width=0.8}
+Các số đọc mô phỏng của @exr:rot-spin-data: vận tốc góc của bánh xe đạp đang quay chậm dần, cứ \qty{2.0}{s} một lần.
+:::
+
+::: exercise exr:rot-half-stop (Hai nửa của một lần dừng) {level=3 kind=derivation}
+Bánh xe chậm dần đều từ vận tốc góc $\omega_0$ tới khi dừng, trong thời gian $t$. (a) Chứng minh rằng trong nửa đầu của khoảng thời gian, bánh xe quay được góc gấp ba lần trong nửa sau. (b) Kiểm tra kết quả này bằng diện tích dưới đồ thị của $\omega$ theo thời gian, và bằng cái quạt ở @ex:rot-fan. (c) Chứng minh rằng phần tư cuối của khoảng thời gian chỉ chứa 1/16 của cả góc quay. (d) Người lái xe hãm phanh cho ô tô chậm dần đều tới khi dừng. Cho biết câu (a) nói gì về quãng đường xe đi trong hai nửa của thời gian hãm phanh.
+:::

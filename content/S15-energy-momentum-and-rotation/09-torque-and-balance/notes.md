@@ -10,7 +10,7 @@ Archimedes of Syracuse proved the law of the lever by geometry in the first book
 
 Many hand tools that turn something put the hand far from the axis. A spanner, the long handles of garden shears and the handles of a wheelbarrow give a large torque for a small push. A tower crane carries a heavy counterweight on its short arm. Its torque about the tower cancels much of the torque of the load on the long arm. In your body, the forearm is a lever of the third kind. Its muscles join the bones close to the joints and pull with forces many times the load, but the hand moves far and fast.
 
-The rules for ladders at work use the result of @sec:trq-ladder. The 75 degree rule puts the foot out by one unit for every four units of height [@osha1990]. At this angle, a ladder with no load needs a coefficient of static friction of only 0.13 at the floor. In Britain, a new bus must not tip over on a tilted platform. The test angle is \qty{28}{°} for a double-deck bus and \qty{35}{°} for a single-deck one [@ukpsv1981]. The bus of @sec:trq-stability passes this test with room to spare.
+The rules for ladders at work use the result of @sec:trq-ladder. The 75 degree rule puts the foot out from the wall by about a quarter of the length of the ladder [@osha1990]. At this angle, a ladder with no load needs a coefficient of static friction of only 0.13 at the floor. In Britain, a new bus must not tip over on a tilted platform. The test angle is \qty{28}{°} for a double-deck bus and \qty{35}{°} for a single-deck one [@ukpsv1981]. The bus of @sec:trq-stability passes this test with room to spare.
 
 ## What learners think
 
