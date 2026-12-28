@@ -37,7 +37,7 @@ def wells(c):
         c.path([g(*q) for q in pts if LOW <= q[1] <= TOP], color=col, width=style.CURVE, dash=dash)
         if l:
             c.point(g(l * (l + 1), well(l * (l + 1), l)), color=col, r=2.2)
-    c.label(g(2.35, well(2.35, 0)), "l = 0", pos="below right", size="footnotesize", gap=2)
+    c.label(g(3.1, well(3.1, 0)), "l = 0", pos="below right", size="footnotesize", gap=2)
     c.label(g(1.02, well(1.02, 1)), "1", pos="left", size="footnotesize", gap=3)
     c.label(g(2.0, well(2.0, 2)), "2", pos="above right", size="footnotesize", gap=2)
     c.label(g(3.6, well(3.6, 3)), "3", pos="above right", size="footnotesize", gap=2)

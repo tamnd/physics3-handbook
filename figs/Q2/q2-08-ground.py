@@ -26,7 +26,7 @@ def ground(a, b):
     a.path([g(x / 50, -1 + UP * u(x / 50)) for x in range(351)], color="accent", width=style.CURVE)
     a.helper(g(2, -1), g(2, -1 + UP * u(2)))
     a.point(g(2, -1 + UP * u(2)), color="accent", r=2.0)
-    a.label(g(1.45, -1 + UP * u(1.45)), "u", pos="above right", color="accent", size="footnotesize", gap=1)
+    a.label(g(1.0, -0.62), "u", pos="center", color="accent", size="footnotesize")
     a.label(g(0.95, -2.1), r"-2/\rho", pos="right", size="footnotesize", gap=4)
     h = ph.Frame(b, (-4, 4), (0, 1.08), box=(0, 0, 4.8, 4.0))
     h.axes("r/a", r"\psi/\psi(0)", "", "", xticks=[-4, -2, 0, 2, 4], yticks=[1], yat=0, over=(0.2, 0.2), grid=False)

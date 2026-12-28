@@ -27,4 +27,4 @@ def powers(c):
         c.path([g(*q) for q in pts if LOW <= q[1] <= TOP], color=col, width=style.CURVE)
     c.text(g(3.0, energy(3.0, 1)), "A", pos="above", size="footnotesize", gap=3)
     c.text(g(3.0, energy(3.0, 0.5)), "B", pos="below", size="footnotesize", color="series2", gap=3)
-    c.text(g(0.97, energy(0.97, 3) if energy(0.97, 3) > LOW else -1.0), "C", pos="right", size="footnotesize", color="series1", gap=4)
+    c.text(g(0.8, energy(0.8, 3)), "C", pos="right", size="footnotesize", color="series1", gap=4)

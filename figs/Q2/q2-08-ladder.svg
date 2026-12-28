@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.28pt" height="225.51pt" viewBox="0 0 374.28 225.51">
 <!-- figure q2-08-ladder from figs/Q2/q2-08-ladder.py, function ladder; no label -->
-<metadata id="m3-figure">{"name": "q2-08-ladder", "source": "figs/Q2/q2-08-ladder.py", "function": "ladder", "labels": [], "sha256": "70cc8be167deb242a279260ef4efd1462c70bbe0b8e0f29f7bebcbe2e23cf200", "alt": "The levels of hydrogen in five columns for l from 0 to 4, energy upwards. The column for 0 has levels at minus 13.60, minus 3.40, minus 1.51, minus 0.85 and minus 0.54 electronvolts. The next column begins at minus 3.40, the third at minus 1.51, and so on, always at the same heights. Each line carries a number: 1 in the first column, then 3, 5, 7 and 9. Three red arrows go from the third column down to the level at minus 3.40 in the second. Above zero everything is grey. The axis is broken between the lowest level and the others."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-ladder", "source": "figs/Q2/q2-08-ladder.py", "function": "ladder", "labels": [], "sha256": "1389902fecc78ed7d5ee48c257cc743fdc7bed511b721ecc63db39bc7e871950", "alt": "The levels of hydrogen in five columns for l from 0 to 4, energy upwards. The column for 0 has levels at minus 13.60, minus 3.40, minus 1.51, minus 0.85 and minus 0.54 electronvolts. The next column begins at minus 3.40, the third at minus 1.51, and so on, always at the same heights. Each line carries a number: 1 in the first column, then 3, 5, 7 and 9. Three red arrows go from the third column down to the level at minus 3.40 in the second. Above zero everything is grey. The axis is broken between the lowest level and the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,12 +121,12 @@
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 188.7 -60.12 L 226.52 -60.12 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 256.85 -60.12 L 294.67 -60.12 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 324.99 -60.12 L 362.81 -60.12 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 197.89 -99.13 L 143.41 -171.64 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(-0.599, 0.798, 0.798, 0.599, 139.025, 171.29)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 207.04 -72.45 L 149.79 -171.45 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.5, 0.864, 0.864, 0.5, 145.202, 170.98)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 216.23 -60.12 L 156.4 -171.41 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
-<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(-0.472, 0.879, 0.879, 0.472, 151.75, 170.909)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 188.7 -99.13 L 154.6 -171.34 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.426, 0.902, 0.902, 0.426, 149.864, 170.799)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 188.7 -72.45 L 146.15 -171.3 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.395, 0.916, 0.916, 0.395, 141.371, 170.732)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 188.7 -60.12 L 137.87 -171.33 " transform="matrix(0.998, 0, 0, -0.998, -5.192, 1.511)"/>
+<path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.415, 0.907, 0.907, 0.415, 133.151, 170.774)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="4.495" y="10.003"/>
 </g>
