@@ -72,6 +72,10 @@ $m\omega = \qty{6.64e-26}{kg} \times \qty{6.283e6}{s^{-1}} = \qty{4.17e-19}{kg/s
 (a) Multiply out: $\frac12m\omega^2(x - d)^2 = \frac12m\omega^2x^2 - m\omega^2d\,x + \frac12m\omega^2d^2$. The middle term is $-Fx$ if $d = F/(m\omega^2)$. (b) A parabola that has only moved has the same steps. (c) In units of $x_0$ and $\hbar\omega$ the distance is $d = F$, and the shift is $-\frac12F^2$. Both readings give $F = 1$, so they agree. (d) $m\omega^2 = \qty{2.62e-12}{N/m}$, and $F = \qty{1.60e-19}{N}$. A spring of this kind is so soft that a field of one volt per metre is a strong pull. People who trap ions spend much time on cancelling stray fields.
 :::
 
+::: hint exr:qho-quartic
+The motion of a wave with the spread $s$ costs at least $\hbar^2/(8ms^2)$ (@der:qho-cheapest), and a Gaussian costs exactly this. Add the mean of $U$ and look for the lowest point of the sum.
+:::
+
 ::: answer exr:qho-quartic
 (a) $\langle E\rangle = \hbar^2/(8ms^2) + 3\beta s^4$. (b) $s^6 = \hbar^2/(48m\beta)$. (c) 1.082, too high by 2 %. It can never be too low. (d) The lowest state of the spring is a Gaussian.
 :::

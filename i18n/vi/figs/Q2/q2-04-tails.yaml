@@ -7,4 +7,5 @@
 '$0.15$': '$0{,}15$'
 '(a)~the lowest state': '(a)~trạng thái thấp nhất'
 '(b)~the states up to 20': '(b)~các trạng thái đến 20'
+'$P_\mathrm{out}$': '$P_\mathrm{out}$'
 'Panel a: the density of the lowest state, a smooth hill around x = 0. The parts beyond minus 1 and 1 are shaded. Panel b: dots for the chance against n from 0 to 20. They fall from 0.16 to 0.11 and 0.10, then more and more slowly to 0.05.': 'Hình a: mật độ của trạng thái thấp nhất, một ngọn đồi trơn quanh x = 0. Các phần ở ngoài trừ 1 và 1 được tô đậm. Hình b: các chấm cho xác suất theo n từ 0 đến 20. Chúng giảm từ 0,16 xuống 0,11 rồi 0,10, sau đó mỗi lúc một chậm, đến 0,05.'

@@ -30,7 +30,7 @@ All the rules of @sec:sst-shape are there. The state $n$ has $n$ nodes, and even
 
 A ball with the energy $E_n$ turns back at the distance $A_n$ where all of its energy is in the spring, $\frac12m\omega^2A_n^2 = E_n$. So
 $$ A_n = \sqrt{2n + 1}\;x_0 . $$ {#eq:qho-turning}
-In the lowest state this is $x_0$ itself. In @fig:qho-states every wave runs on a little beyond the parabola. How often do you find the particle out there?
+In the lowest state this is $x_0$ itself. In @fig:qho-states every wave runs on a little beyond the parabola. How often do you find the particle out there, in the shaded parts of @fig:qho-tails?
 
 ::: example ex:qho-outside (One time in six)
 In the lowest state the chance to find the particle beyond its turning points is
@@ -44,7 +44,7 @@ The function $\operatorname{erf}$, the error function, is the name for this inte
 
 Does such a particle have a negative kinetic energy? The question looks for a ball inside the wave. The energy $E_0$ belongs to the whole wave. A measurement that finds the particle at one sharp place gives it a new wave function, and with it a new energy.
 
-In higher states the tails count for less, @fig:qho-tails. For $n = 1$ the chance is 0.112, and for $n = 20$ it is 0.048. It falls slowly, by one half when $n$ grows by a factor of 8. For a swing that you can see it is far too small to notice.
+In higher states the tails count for less, as panel (b) shows. For $n = 1$ the chance is 0.112, and for $n = 20$ it is 0.048. It falls slowly, by one half when $n$ grows by a factor of 8. For a swing that you can see it is far too small to notice.
 
 ## A high state looks like the spring
 

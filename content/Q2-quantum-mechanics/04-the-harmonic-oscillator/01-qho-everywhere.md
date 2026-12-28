@@ -24,7 +24,7 @@ So "everything is a spring" is a statement about small swings. It fails in two w
 
 ## Two atoms, one spring
 
-In a molecule both ends of the spring move. Stretch the bond by $x$. The spring pulls the carbon atom one way and the oxygen atom the other way, with equal forces. M1 showed that the distance between them then obeys the equation of one single body (@eq:two-body). Its mass is the reduced mass
+In a molecule both ends of the spring move. Stretch the bond by $x$, @fig:qho-two-atoms. The spring pulls the carbon atom one way and the oxygen atom the other way, with equal forces. M1 showed that the distance between them then obeys the equation of one single body (@eq:two-body). Its mass is the reduced mass
 $$ \mu = \frac{m_1m_2}{m_1 + m_2} . $$
 It is smaller than each of the two masses. For two equal atoms it is half of one.
 
@@ -32,7 +32,7 @@ It is smaller than each of the two masses. For two equal atoms it is half of one
 (a) The bond of carbon monoxide, longer by $x$ than at rest (dashed circles). The carbon atom is lighter and moves $\frac47$ of $x$, the oxygen atom moves $\frac37$. The cross marks the mass centre, which rests. (b) One body with the reduced mass $\mu$ on the same spring, with the other end at a wall. Its $x$ is the same at each moment.
 :::
 
-The energy splits in the same way (@eq:k-cm-mu). One part belongs to the flight of the whole molecule. The other part is the energy of one body with the mass $\mu$ on the spring, @fig:qho-two-atoms. Chapter 8 shows that the wave function of two particles splits like this too, and here we use it. The molecule can also turn. Chapter 7 deals with that, and until then our molecule only swings.
+The energy splits in the same way (@eq:k-cm-mu). One part belongs to the flight of the whole molecule. The other part is the energy of one body with the mass $\mu$ on the spring. Chapter 8 shows that the wave function of two particles splits like this too, and here we use it. The molecule can also turn. Chapter 7 deals with that, and until then our molecule only swings.
 
 How can light make it swing? In carbon monoxide the electrons are not shared evenly. One end is a little negative, the other a little positive. The electric field of the light pulls the two ends in opposite directions, and it pulls to and fro at its own frequency. In nitrogen and oxygen the two atoms are alike, and no end is charged. So the light finds nothing to pull at. This is why air, which is nearly all nitrogen and oxygen, lets infrared light pass.
 

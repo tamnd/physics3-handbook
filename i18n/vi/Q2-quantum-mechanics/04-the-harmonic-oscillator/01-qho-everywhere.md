@@ -1,7 +1,7 @@
 ---
 title: Vì sao nhiều thứ là lò xo đến thế
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/01-qho-everywhere.md
-source_hash: "736e5eec"
+source_hash: "bacdce62"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Vậy câu "mọi thứ đều là lò xo" là một câu nói về dao động 
 
 ## Hai nguyên tử, một lò xo
 
-Trong phân tử, cả hai đầu lò xo đều chuyển động. Hãy kéo dãn liên kết thêm $x$. Lò xo kéo nguyên tử cacbon về một phía và nguyên tử oxi về phía kia, bằng hai lực có độ lớn như nhau. M1 đã chứng minh rằng khi đó khoảng cách giữa chúng tuân theo phương trình của một vật duy nhất (@eq:two-body). Khối lượng của vật ấy là khối lượng rút gọn
+Trong phân tử, cả hai đầu lò xo đều chuyển động. Hãy kéo dãn liên kết thêm $x$, @fig:qho-two-atoms. Lò xo kéo nguyên tử cacbon về một phía và nguyên tử oxi về phía kia, bằng hai lực có độ lớn như nhau. M1 đã chứng minh rằng khi đó khoảng cách giữa chúng tuân theo phương trình của một vật duy nhất (@eq:two-body). Khối lượng của vật ấy là khối lượng rút gọn
 $$ \mu = \frac{m_1m_2}{m_1 + m_2} . $$
 Nó nhỏ hơn từng khối lượng trong hai khối lượng. Với hai nguyên tử giống nhau, nó bằng một nửa khối lượng của một nguyên tử.
 
@@ -36,7 +36,7 @@ Nó nhỏ hơn từng khối lượng trong hai khối lượng. Với hai nguy�
 (a) Liên kết của cacbon monoxit, dài hơn lúc nghỉ (các vòng tròn đứt nét) một đoạn $x$. Nguyên tử cacbon nhẹ hơn nên dịch $\frac47$ của $x$, nguyên tử oxi dịch $\frac37$. Dấu chéo đánh dấu khối tâm, nó đứng yên. (b) Một vật có khối lượng rút gọn $\mu$ gắn vào cùng chiếc lò xo ấy, đầu kia gắn vào tường. Tại mọi thời điểm, $x$ của nó đều bằng $x$ ở hình (a).
 :::
 
-Năng lượng cũng tách ra như thế (@eq:k-cm-mu). Một phần thuộc về chuyển động bay của cả phân tử. Phần kia là năng lượng của một vật có khối lượng $\mu$ trên lò xo, @fig:qho-two-atoms. Chương 8 chứng minh rằng hàm sóng của hai hạt cũng tách ra như vậy, còn ở đây ta dùng trước điều đó. Phân tử còn quay được nữa. Chuyện ấy để cho Chương 7, và từ đây đến đó phân tử của ta chỉ dao động.
+Năng lượng cũng tách ra như thế (@eq:k-cm-mu). Một phần thuộc về chuyển động bay của cả phân tử. Phần kia là năng lượng của một vật có khối lượng $\mu$ trên lò xo. Chương 8 chứng minh rằng hàm sóng của hai hạt cũng tách ra như vậy, còn ở đây ta dùng trước điều đó. Phân tử còn quay được nữa. Chuyện ấy để cho Chương 7, và từ đây đến đó phân tử của ta chỉ dao động.
 
 Ánh sáng làm cho nó dao động bằng cách nào? Trong cacbon monoxit, các electron không được chia đều. Một đầu hơi âm, đầu kia hơi dương. Điện trường của ánh sáng kéo hai đầu về hai phía ngược nhau, và kéo qua kéo lại theo tần số của chính nó. Trong nitơ và oxi, hai nguyên tử giống nhau, không đầu nào mang điện. Vì thế ánh sáng không tìm được chỗ nào để kéo. Đó là lí do không khí, gần như toàn nitơ và oxi, cho ánh sáng hồng ngoại đi qua.
 

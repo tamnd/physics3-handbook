@@ -1,7 +1,7 @@
 ---
 title: Các trạng thái và chiếc lò xo
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/04-qho-states.md
-source_hash: "ef42f442"
+source_hash: "b3b8413b"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Mọi quy tắc của @sec:sst-shape đều có mặt. Trạng thái $n$ có $n$
 
 Một quả bóng có năng lượng $E_n$ quay lại ở khoảng cách $A_n$, nơi toàn bộ năng lượng của nó nằm trong lò xo, $\frac12m\omega^2A_n^2 = E_n$. Vậy
 $$ A_n = \sqrt{2n + 1}\;x_0 . $$ {#eq:qho-turning}
-Ở trạng thái thấp nhất, nó chính là $x_0$. Trong @fig:qho-states, sóng nào cũng chạy ra ngoài parabol một chút. Có thường xuyên tìm thấy hạt ở ngoài ấy không?
+Ở trạng thái thấp nhất, nó chính là $x_0$. Trong @fig:qho-states, sóng nào cũng chạy ra ngoài parabol một chút. Có thường xuyên tìm thấy hạt ở ngoài ấy, trong các phần tô đậm của @fig:qho-tails, không?
 
 ::: example ex:qho-outside (Sáu lần thì một lần)
 Ở trạng thái thấp nhất, xác suất tìm thấy hạt ở ngoài hai điểm quay lui là
@@ -48,7 +48,7 @@ Hàm $\operatorname{erf}$, gọi là hàm sai số, là tên của tích phân n
 
 Một hạt như thế có động năng âm chăng? Câu hỏi này đi tìm một quả bóng ở bên trong sóng. Năng lượng $E_0$ thuộc về cả hàm sóng. Một phép đo tìm thấy hạt ở một chỗ xác định sẽ cho nó một hàm sóng mới, và cùng với đó là một năng lượng mới.
 
-Ở các trạng thái cao hơn, hai đuôi chiếm phần nhỏ hơn, @fig:qho-tails. Với $n = 1$, xác suất là 0,112, và với $n = 20$ là 0,048. Nó giảm chậm, khi $n$ tăng 8 lần thì nó còn một nửa. Với một dao động mà mắt bạn thấy được, nó quá nhỏ để nhận ra.
+Ở các trạng thái cao hơn, hai đuôi chiếm phần nhỏ hơn, như hình (b) cho thấy. Với $n = 1$, xác suất là 0,112, và với $n = 20$ là 0,048. Nó giảm chậm, khi $n$ tăng 8 lần thì nó còn một nửa. Với một dao động mà mắt bạn thấy được, nó quá nhỏ để nhận ra.
 
 ## Trạng thái cao trông giống lò xo
 

@@ -52,7 +52,7 @@ def bonds(a, b):
         ends = [math.log(1 + s * math.sqrt(e / DEPTH)) / -A + RE for s in (1, -1)]
         a.segment(g(ends[0], e), g(200, e), color=col, width=style.VECTOR)
         a.arrow(g(at, e), g(at, DEPTH), color=col, width=style.VECTOR)
-        a.label(g(at, 2.6), f"{LIFT[key]:.2f}", pos="right", size="footnotesize")
+        a.label(g(at, 1.6), f"{LIFT[key]:.2f}", pos="right", size="footnotesize")
         b.segment(h(ends[0], e), h(ends[1], e), color=col, width=style.VECTOR)
         b.label(h(ends[1], e), rf"\mathrm{{{key}}}_2", pos="right", gap=5, size="footnotesize")
     a.caption, b.caption = "the whole well", "the bottom"

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/04-the-harmonic-oscillator/solutions.md
-source_hash: "ee281180"
+source_hash: "e5ec8557"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,10 @@ $m\omega = \qty{6.64e-26}{kg} \times \qty{6.283e6}{s^{-1}} = \qty{4.17e-19}{kg/s
 
 ::: solution exr:qho-field
 (a) Khai triển: $\frac12m\omega^2(x - d)^2 = \frac12m\omega^2x^2 - m\omega^2d\,x + \frac12m\omega^2d^2$. Số hạng giữa bằng $-Fx$ nếu $d = F/(m\omega^2)$. (b) Một parabol chỉ bị dời chỗ thì có các bậc như cũ. (c) Theo đơn vị $x_0$ và $\hbar\omega$, đoạn dời là $d = F$, và độ dịch của các mức là $-\frac12F^2$. Cả hai lần đọc đều cho $F = 1$, vậy là chúng khớp nhau. (d) $m\omega^2 = \qty{2.62e-12}{N/m}$, và $F = \qty{1.60e-19}{N}$. Một lò xo như thế mềm đến nỗi điện trường một vôn trên mét đã là một lực kéo mạnh. Những người bẫy ion mất nhiều thời gian để khử các điện trường lạc.
+:::
+
+::: hint exr:qho-quartic
+Chuyển động của một sóng có độ tản mạn $s$ tốn ít nhất $\hbar^2/(8ms^2)$ (@der:qho-cheapest), và hàm Gauss tốn đúng bằng thế. Cộng thêm trung bình của $U$ rồi tìm điểm thấp nhất của tổng.
 :::
 
 ::: answer exr:qho-quartic
