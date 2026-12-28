@@ -16,12 +16,12 @@ K = 1.15e-3                       # units of the drawing per metre
 XB = K * D_TRAIN
 XL = K * D_TRAIN / G_T            # the moving train on the platform
 H = 0.24
-WIN = (-0.75, 3.0, -0.5, 0.62)
+WIN = (-0.45, 2.85, -0.5, 0.62)
 US = r"\ \mu\mathrm{s}"
 READ = {"trip": f"{T_TRIP * 1e6:.1f}", "train": f"{T_TRAIN * 1e6:.1f}", "lag": f"{LAG_T * 1e6:.1f}"}
 assert READ == {"trip": "10.0", "train": "8.0", "lag": "3.6"} and round(XL / K) == 1440
 
-ALT = ("Three panels, one above the other, all in the frame of the platform, with the train moving to the right at "
+ALT = ("Three panels, two above and one below, all in the frame of the platform, with the train moving to the right at "
        "0.6 c. In the first, a clock of the train passes clock A of the platform, both reading 0, and later clock B, "
        "1.80 kilometres further on. B reads 10.0 microseconds and the train clock 8.0. In the second, a train of rest "
        "length 1.80 kilometres has its two ends marked on the platform at one moment, 1.44 kilometres apart. In the "
@@ -42,7 +42,7 @@ def speed(c, x):
     c.arrow((x, 0.17), (x + 0.45, 0.17), color="ink", width=style.VECTOR, label=r"0.6c", pos="right")
 
 
-@figure("r1-04-three", size=(FULL, 3.5), panels=3, cols=1, alt=ALT)
+@figure("r1-04-three", size=(FULL, 2.4), panels=3, cols=2, alt=ALT)
 def three(a, b, cc):
     for c in (a, b, cc):
         c.view(*WIN)
