@@ -23,7 +23,7 @@ def lab_kit(c):
     c.rounded_rect(2.0, 0.55, 2.5, 1.25, 0.05, color="ink", width=0.8)
     c.circle((2.25, 1.0), 0.05, color="ink", width=0.6)
     c.circle((2.25, 0.8), 0.05, color="ink", width=0.6)
-    c.text((2.25, 1.33), "socket", pos="above")
+    c.text((2.25, 0.5), "socket", pos="below")
     c.rounded_rect(2.5, 0.45, 3.5, 1.35, 0.06, color="ink", width=0.8)
     c.rounded_rect(2.58, 0.72, 3.42, 1.27, 0.03, color="ink", width=0.6)
     c.label((3.0, 1.08), "1800\\ \\mathrm{W}", pos="center")

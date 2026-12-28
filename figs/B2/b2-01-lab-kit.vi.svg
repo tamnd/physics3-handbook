@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.82pt" height="138.09pt" viewBox="0 0 280.82 138.09">
 <!-- figure b2-01-lab-kit from figs/B2/b2-01-lab-kit.py, function lab_kit; fig:enu-lab-kit -->
-<metadata id="m3-figure">{"name": "b2-01-lab-kit", "source": "figs/B2/b2-01-lab-kit.py", "function": "lab_kit", "labels": ["fig:enu-lab-kit"], "sha256": "e1abf05ead29d0b8e407c6a4ba61e4869d08ca21606236e9fe22695b9ebc4944", "sidecar": "5b28ef3b106b8c6599b2764bc9dbb0586173971ce8e280c1172f800b01617dcb", "alt": "A drawing, not to scale. At the left, a box labelled meter of the home with a display that reads 4826.4 kW h. At the right, a wall socket, a plug-in meter with a display that reads 1800 W and 0.12 kW h, and a kettle joined to the meter by a cord. A note says the readings are simulated."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-lab-kit", "source": "figs/B2/b2-01-lab-kit.py", "function": "lab_kit", "labels": ["fig:enu-lab-kit"], "sha256": "002a3d5aba3e26130ddc9c40477e7363cb8c9df5a5cedc192913a9fe8bef263e", "sidecar": "5b28ef3b106b8c6599b2764bc9dbb0586173971ce8e280c1172f800b01617dcb", "alt": "A drawing, not to scale. At the left, a box labelled meter of the home with a display that reads 4826.4 kW h. At the right, a wall socket, a plug-in meter with a display that reads 1800 W and 0.12 kW h, and a kettle joined to the meter by a cord. A note says the readings are simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,12 +184,12 @@
 <use xlink:href="#glyph-1-14" x="78.321" y="9.68"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="125.083" y="32.353"/>
+<use xlink:href="#glyph-1-15" x="125.083" y="95.833"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="131.799" y="32.353"/>
-<use xlink:href="#glyph-1-16" x="135.612" y="32.353"/>
-<use xlink:href="#glyph-1-17" x="139.682" y="32.353"/>
+<use xlink:href="#glyph-1-3" x="131.799" y="95.833"/>
+<use xlink:href="#glyph-1-16" x="135.612" y="95.833"/>
+<use xlink:href="#glyph-1-17" x="139.682" y="95.833"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="166.509" y="53.878"/>

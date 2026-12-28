@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.82pt" height="135.97pt" viewBox="0 0 280.82 135.97">
 <!-- figure b2-01-lab-kit from figs/B2/b2-01-lab-kit.py, function lab_kit; fig:enu-lab-kit -->
-<metadata id="m3-figure">{"name": "b2-01-lab-kit", "source": "figs/B2/b2-01-lab-kit.py", "function": "lab_kit", "labels": ["fig:enu-lab-kit"], "sha256": "e1abf05ead29d0b8e407c6a4ba61e4869d08ca21606236e9fe22695b9ebc4944", "alt": "A drawing, not to scale. At the left, a box labelled meter of the home with a display that reads 4826.4 kW h. At the right, a wall socket, a plug-in meter with a display that reads 1800 W and 0.12 kW h, and a kettle joined to the meter by a cord. A note says the readings are simulated."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-lab-kit", "source": "figs/B2/b2-01-lab-kit.py", "function": "lab_kit", "labels": ["fig:enu-lab-kit"], "sha256": "002a3d5aba3e26130ddc9c40477e7363cb8c9df5a5cedc192913a9fe8bef263e", "alt": "A drawing, not to scale. At the left, a box labelled meter of the home with a display that reads 4826.4 kW h. At the right, a wall socket, a plug-in meter with a display that reads 1800 W and 0.12 kW h, and a kettle joined to the meter by a cord. A note says the readings are simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,14 +151,14 @@
 <use xlink:href="#glyph-1-4" x="73.588" y="9.767"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="124.208" y="30.532"/>
-<use xlink:href="#glyph-1-7" x="127.702" y="30.532"/>
+<use xlink:href="#glyph-1-9" x="124.208" y="93.887"/>
+<use xlink:href="#glyph-1-7" x="127.702" y="93.887"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="132.281" y="30.532"/>
-<use xlink:href="#glyph-1-0" x="136.116" y="30.532"/>
-<use xlink:href="#glyph-1-4" x="140.704" y="30.532"/>
-<use xlink:href="#glyph-1-5" x="144.71" y="30.532"/>
+<use xlink:href="#glyph-1-10" x="132.281" y="93.887"/>
+<use xlink:href="#glyph-1-0" x="136.116" y="93.887"/>
+<use xlink:href="#glyph-1-4" x="140.704" y="93.887"/>
+<use xlink:href="#glyph-1-5" x="144.71" y="93.887"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="166.664" y="52.184"/>

@@ -2,8 +2,8 @@
 balance of the UNSD (data/B2/vietnam-balance, physical energy content) through FLOW of _b2_01.py. Sources at the left;
 the power stations and the electricity of water, wind and sun in one node of generation; the fuels used directly in a
 second node; the grid; the sectors of final use and the non-energy use at the right. The rejected energy turns up out
-of the generation (316.6) and the grid (25.6), and down out of the fuels used directly (19.5, a net of other conversions and
-statistical differences), as in fig:enu-chain. Each node conserves energy."""
+of the generation (316.6) and the grid (25.6), and down out of the fuels used directly (19.5, a net of other
+conversions and statistical differences), as in fig:enu-chain. Each node conserves energy."""
 
 import math
 import os
@@ -36,12 +36,12 @@ NAMES = {"coal": "coal", "oil": "oil", "gas": "gas", "biomass": "biomass"}
 ALT = ("A Sankey diagram of Vietnam in 2023 in terawatt-hours, with bands as wide as the flows. At the left the "
        "sources: water, wind, sun 119.5, coal 589.0, gas 75.3, biomass 108.2 and oil 323.7. Bands of every fuel "
        "run to a node of generation, 590.7, and to a node of fuels used directly, 625.1. Out of generation a grey "
-       "band of 316.6 turns up as lost, and a band of 274.1 runs to the grid, 277.6, which also takes imports of "
-       "3.5 from above. Out of the grid a grey band of 25.6 turns up as lost, and bands run to industry, households "
-       "and other uses. Out of the fuels used directly, grey bands run to the five uses at the right, and a grey "
-       "band of 19.5 turns down as other conversions, net. At the right: industry 444.5, households 123.5, other "
-       "uses 80.5, transport 178.2 and non-energy use 31.0. At the top right: rejected 361.7 = 316.6 + 25.6 + "
-       "19.5. At the top left: Vietnam 2023, TW h.")
+       "band of 316.6 turns up as rejected, and a band of 274.1 runs to the grid, 277.6, which also takes imports "
+       "of 3.5 from above. Out of the grid a grey band of 25.6 turns up as rejected, and bands run to industry, "
+       "households and other uses. Out of the fuels used directly, grey bands run to the five uses at the right, "
+       "and a grey band of 19.5 turns down as other conversions, net. At the right: industry 444.5, households "
+       "123.5, other uses 80.5, transport 178.2 and non-energy use 31.0. At the top right: rejected 361.7 = "
+       "316.6 + 25.6 + 19.5. At the top left: Vietnam 2023, TW h.")
 
 
 def ribbon(c, x0, y0, x1, y1, v, color, k=0.45):
@@ -116,7 +116,7 @@ def sankey(c):
     sin = {s: Ports(yd[s]) for s in SEC + ("non_energy",)}
     xg = turn(c, XB + NW, gout.take(FLOW["plants_rej"]), FLOW["plants_rej"], True)
     ribbon(c, XB + NW, gout.take(GEN_EL), XC, cin.take(GEN_EL), GEN_EL, COLOR["electricity"])
-    c.region([(XC + NW / 2 - 0.006, 3.05), (XC + NW / 2 + 0.006, 3.05), (XC + NW / 2 + 0.006, yc),
+    c.region([(XC + NW / 2 - 0.006, TOP), (XC + NW / 2 + 0.006, TOP), (XC + NW / 2 + 0.006, yc),
               (XC + NW / 2 - 0.006, yc)], color=COLOR["electricity"], k=0.0)
     xc = turn(c, XC + NW, cout.take(FLOW["own_loss"]), FLOW["own_loss"], True)
     for s in SEC:
@@ -140,11 +140,11 @@ def sankey(c):
     c.text((XB + NW, yg + 0.03), f"generation {GEN_IN:.1f}", pos="above left")
     c.text((XB, BOT - 0.02), f"fuels used directly {sum(D.values()):.1f}", pos="below left")
     c.text((XC + NW + R + 0.15, yc + 0.03), f"grid {GRID:.1f}", pos="above right")
-    c.text((XC + NW / 2, 3.07), f"imports {FLOW['imports']:.1f}", pos="above")
-    c.text((xg, TOP + 0.02), f"lost {FLOW['plants_rej']:.1f}", pos="above")
-    c.text((xc + 0.06, TOP - 0.1), f"lost {FLOW['own_loss']:.1f}", pos="right")
+    c.text((XC + NW / 2 - 0.04, TOP + 0.02), f"imports {FLOW['imports']:.1f}", pos="above right")
+    c.text((xg, TOP + 0.02), f"rejected {FLOW['plants_rej']:.1f}", pos="above")
+    c.text((xc + 0.06, TOP - 0.2), f"rejected {FLOW['own_loss']:.1f}", pos="right")
     c.text((xd + 0.1, BOT - 0.02), f"other conversions, net {FLOW['other_conv']:.1f}", pos="below right")
     c.text(((XB + XC) / 2 + 0.25, yc - GEN_EL * K / 2), f"{GEN_EL:.1f}", pos="center")
     c.text((XA - 1.75, TOP + 0.05), "Vietnam 2023, TW h", pos="right")
-    c.text((XC + 0.35, 3.75), f"rejected {FLOW['rejected']:.1f} = {FLOW['plants_rej']:.1f} + "
+    c.text((XC + 0.35, 3.6), f"rejected {FLOW['rejected']:.1f} = {FLOW['plants_rej']:.1f} + "
            f"{FLOW['own_loss']:.1f} + {FLOW['other_conv']:.1f}", pos="right")
