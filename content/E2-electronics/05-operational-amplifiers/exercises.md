@@ -75,7 +75,7 @@ An integrator with $R$, $C$ and $R_\mathrm{p}$ is driven by a square wave of $\p
 ## A real op-amp
 
 ::: exercise exr:opa-gain-1000 {level=2 kind=computation}
-A preamplifier needs a gain of 1000 up to $\qty{20}{kHz}$, within $\qty{1}{dB}$. (a) Find the gain at $\qty{20}{kHz}$ of one non-inverting MCP6002 stage of 1000, of two equal stages, and of three. How many stages are needed? (b) Do the same for the OPA2134, with $f_\mathrm{GBW} = \qty{8}{MHz}$. (c) The output must reach $\qty{1}{V}$ in amplitude at $\qty{20}{kHz}$. Does the slew rate of the MCP6002 allow it? (d) Three stages of 10 are joined directly, each on $V_\mathrm{ref}$. Where can the worst offset of the first stage put the output? What cures it?
+A preamplifier needs a gain of 1000 up to $\qty{20}{kHz}$, within 1 dB. (a) Find the gain at $\qty{20}{kHz}$ of one non-inverting MCP6002 stage of 1000, of two equal stages, and of three. How many stages are needed? (b) Do the same for the OPA2134, with $f_\mathrm{GBW} = \qty{8}{MHz}$. (c) The output must reach $\qty{1}{V}$ in amplitude at $\qty{20}{kHz}$. Does the slew rate of the MCP6002 allow it? (d) Three stages of 10 are joined directly, each on $V_\mathrm{ref}$. Where can the worst offset of the first stage put the output? What cures it?
 :::
 
 ::: exercise exr:opa-slew-step {level=1 kind=estimation}

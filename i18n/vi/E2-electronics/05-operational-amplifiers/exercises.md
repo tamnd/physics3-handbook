@@ -79,7 +79,7 @@ Một mạch tích phân có $R$, $C$ và $R_\mathrm{p}$ được cấp một s�
 ## Một bộ khuếch đại thuật toán thật
 
 ::: exercise exr:opa-gain-1000 {level=2 kind=computation}
-Một bộ tiền khuếch đại cần hệ số khuếch đại 1000 tới $\qty{20}{kHz}$, sai khác không quá $\qty{1}{dB}$. (a) Tìm hệ số khuếch đại ở $\qty{20}{kHz}$ của một tầng không đảo dùng MCP6002 có hệ số khuếch đại 1000, của hai tầng giống nhau, và của ba tầng. Cần bao nhiêu tầng? (b) Làm như vậy với OPA2134, có $f_\mathrm{GBW} = \qty{8}{MHz}$. (c) Đầu ra phải đạt biên độ $\qty{1}{V}$ ở $\qty{20}{kHz}$. Tốc độ biến thiên của MCP6002 có cho phép điều đó không? (d) Ba tầng có hệ số khuếch đại 10 được nối thẳng với nhau, tầng nào cũng ở $V_\mathrm{ref}$. Điện áp lệch lớn nhất của tầng đầu có thể đặt đầu ra ở đâu? Cách chữa là gì?
+Một bộ tiền khuếch đại cần hệ số khuếch đại 1000 tới $\qty{20}{kHz}$, sai khác không quá 1 dB. (a) Tìm hệ số khuếch đại ở $\qty{20}{kHz}$ của một tầng không đảo dùng MCP6002 có hệ số khuếch đại 1000, của hai tầng giống nhau, và của ba tầng. Cần bao nhiêu tầng? (b) Làm như vậy với OPA2134, có $f_\mathrm{GBW} = \qty{8}{MHz}$. (c) Đầu ra phải đạt biên độ $\qty{1}{V}$ ở $\qty{20}{kHz}$. Tốc độ biến thiên của MCP6002 có cho phép điều đó không? (d) Ba tầng có hệ số khuếch đại 10 được nối thẳng với nhau, tầng nào cũng ở $V_\mathrm{ref}$. Điện áp lệch lớn nhất của tầng đầu có thể đặt đầu ra ở đâu? Cách chữa là gì?
 :::
 
 ::: exercise exr:opa-slew-step {level=1 kind=estimation}
