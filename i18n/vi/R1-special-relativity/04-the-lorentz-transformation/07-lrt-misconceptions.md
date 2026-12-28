@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/R1-special-relativity/04-the-lorentz-transformation/07-lrt-misconceptions.md
-source_hash: "0dc45b21"
+source_hash: "6fdcc909"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có sáu [quan niệm sai về phép biến đổi Lorentz và phép cộng vận tốc]{.idx key="misconceptions!about the Lorentz transformation"} thường gặp. Mỗi quan niệm dưới đây đi kèm với bằng chứng bác bỏ nó.
 
 ::: misconception mis:lrt-factors-cancel (Thời gian và độ dài thay đổi theo cùng một hệ số, nên vận tốc vẫn cộng như cũ)
-Một thanh chuyển động ngắn đi $\gamma$ lần, và một đồng hồ chuyển động chạy chậm đi $\gamma$ lần. Vậy một tốc độ, tức một quãng đường chia cho một khoảng thời gian, có vẻ như giữ nguyên giá trị Galilei. Trong @der:lrt-add, các hệ số $\gamma$ quả thật triệt tiêu nhau. Sự khác biệt đến từ độ trễ của các đồng hồ của hệ quy chiếu chuyển động, tức số hạng $v\,\Delta x'/c^2$ trong dòng thời gian. Chính số hạng ấy đặt $1 + u'v/c^2$ vào mẫu số của @eq:lrt-add. Hai tốc độ $0{,}6c$ cho $0{,}882c$, chứ không phải $1{,}2c$ (@ex:lrt-probe). Nếu không có độ trễ, ánh sáng phát về phía trước từ một tên lửa sẽ đi nhanh hơn $c$.
+Một thanh chuyển động ngắn đi $\gamma$ lần, và một đồng hồ chuyển động chạy chậm đi $\gamma$ lần. Vậy một tốc độ, tức một quãng đường chia cho một khoảng thời gian, có vẻ như giữ nguyên giá trị Galilei. Trong @der:lrt-add của @sec:lrt-velocities, các hệ số $\gamma$ quả thật triệt tiêu nhau. Sự khác biệt đến từ độ trễ của các đồng hồ của hệ quy chiếu chuyển động, tức số hạng $v\,\Delta x'/c^2$ trong dòng thời gian. Chính số hạng ấy đặt $1 + u'v/c^2$ vào mẫu số của @eq:lrt-add. Hai tốc độ $0{,}6c$ cho $0{,}882c$, chứ không phải $1{,}2c$ (@ex:lrt-probe). Nếu không có độ trễ, ánh sáng phát về phía trước từ một tên lửa sẽ đi nhanh hơn $c$.
 :::
 
 ::: misconception mis:lrt-many-boosts (Đủ nhiều phép chuyển hệ sẽ đưa một vật vượt tốc độ ánh sáng)
@@ -21,11 +21,11 @@ Mỗi phép chuyển hệ thêm vào cùng một độ nhanh, và độ nhanh t�
 :::
 
 ::: misconception mis:lrt-dragged-ether (Kết quả của Fizeau cho thấy nước chảy kéo theo ête)
-Năm 1818, Fresnel giải thích hệ số $1 - 1/n^2$ bằng một lớp ête mà vật chuyển động kéo theo một phần. Thuyết tương đối thu được cùng hệ số ấy từ @eq:lrt-add, với ánh sáng đi với tốc độ $c/n$ trong hệ quy chiếu của nước và hoàn toàn không có ête (@der:lrt-drag). Hệ số suy ra từ chiết suất của nước và quy tắc cộng vận tốc. Nó không nhắc gì tới ête. Phép thử của Fizeau với không khí chuyển động \qty{25}{m/s} không cho thấy vân dịch chuyển, và cùng quy tắc ấy cũng dự đoán không có dịch chuyển, vì với không khí $f$ chỉ bằng 0,0006.
+Năm 1818, Fresnel giải thích hệ số $1 - 1/n^2$ bằng một lớp ête mà vật chuyển động kéo theo một phần. Thuyết tương đối thu được cùng hệ số ấy từ @eq:lrt-add, với ánh sáng đi với tốc độ $c/n$ trong hệ quy chiếu của nước và hoàn toàn không có ête (@der:lrt-drag trong @sec:lrt-fizeau-lab). Hệ số suy ra từ chiết suất của nước và quy tắc cộng vận tốc. Nó không nhắc gì tới ête. Phép thử của Fizeau với không khí chuyển động \qty{25}{m/s} không cho thấy vân dịch chuyển, và cùng quy tắc ấy cũng dự đoán không có dịch chuyển, vì với không khí $f$ chỉ bằng 0,0006.
 :::
 
 ::: misconception mis:lrt-rapidity-speed (Độ nhanh là một tốc độ)
-Độ nhanh không có đơn vị, và nó không có giới hạn trên. Ở các tốc độ nhỏ, nó bằng tốc độ tính theo đơn vị $c$, và sự giống nhau ấy là gốc của quan niệm này. Ở $0{,}99c$ độ nhanh bằng 2,647, mà không vật nào chuyển động với tốc độ $2{,}647c$. Độ nhanh cộng được khi các phép chuyển hệ nối tiếp nhau dọc theo một đường thẳng; tốc độ thì không. Muốn tìm tốc độ từ một độ nhanh, hãy lấy $c\tanh\phi$.
+Độ nhanh không có đơn vị, và nó không có giới hạn trên. Ở các tốc độ nhỏ, nó bằng tốc độ tính theo đơn vị $c$, và sự giống nhau ấy là gốc của quan niệm này. Ở $0{,}99c$ độ nhanh bằng 2,647, mà không vật nào chuyển động với tốc độ $2{,}647c$. Độ nhanh cộng được khi các phép chuyển hệ nối tiếp nhau dọc theo một đường thẳng; tốc độ thì không. Muốn tìm tốc độ từ một độ nhanh, hãy lấy $c\tanh\phi$ (@sec:lrt-rapidity).
 :::
 
 ::: misconception mis:lrt-inverse-form (Phép biến đổi ngược có dạng khác)

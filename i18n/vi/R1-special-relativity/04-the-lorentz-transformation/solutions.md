@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/04-the-lorentz-transformation/solutions.md
-source_hash: "c8614fa9"
+source_hash: "0eb0f096"
 translator: agent
 reviewed_by: ""
 ---
@@ -230,6 +230,10 @@ Dùng dòng thứ hai của @eq:lrt-rocket để tìm $g\tau/c$ ở giữa chuy�
 
 ::: answer exr:lrt-drag-second-order
 (a) Khai triển $1/(1 + w/(nc))$ tới bậc hai cho kết quả. (b) \qty{5.5e-8}{m/s}, cỡ $2 \times 10^{-8}$ của $fw$.
+:::
+
+::: hint exr:lrt-drag-second-order
+Đặt $\epsilon = w/(nc)$, rồi dùng $1/(1 + \epsilon) = 1 - \epsilon + \epsilon^2$ tới bậc hai.
 :::
 
 ::: solution exr:lrt-drag-second-order

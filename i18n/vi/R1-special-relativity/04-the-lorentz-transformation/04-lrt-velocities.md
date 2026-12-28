@@ -1,7 +1,7 @@
 ---
 title: Cộng vận tốc
 source: content/R1-special-relativity/04-the-lorentz-transformation/04-lrt-velocities.md
-source_hash: "f137b567"
+source_hash: "2048c290"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ tức cũng quy tắc ấy với $-v$ thay cho $v$, đúng như nguyên lí tư�
 
 Khi đo tốc độ theo đơn vị $c$, quy tắc có dạng $\beta_u = (\beta_{u'} + \beta)/(1 + \beta_{u'}\beta)$. Đó chính là @eq:lrt-two-boosts với các tên gọi mới. Một vật chuyển động với vận tốc không đổi thì đứng yên trong một hệ quy chiếu quán tính nào đó, nên hai quy tắc phải trùng nhau. Cách suy ra mới không cần đến hệ quy chiếu của vật, và nó đúng cả cho một xung ánh sáng, vốn không có hệ quy chiếu nghỉ.
 
-Ở các tốc độ thường ngày, mẫu số bằng 1 tới rất nhiều chữ số. Một hành khách đi về phía trước với tốc độ \qty{1.5}{m/s} trên một máy bay bay với tốc độ \qty{250}{m/s}. Khi đó $u'v/c^2 = 1{,}5 \times 250/(2{,}998 \times 10^8)^2 = 4{,}2 \times 10^{-15}$. Tổng Galilei \qty{251.5}{m/s} chỉ lớn hơn cỡ một phần $10^{15}$, thấp hơn rất xa mọi thứ mà một đồng hồ tốc độ có thể hiện ra.
+Ở các tốc độ thường ngày, mẫu số bằng 1 tới rất nhiều chữ số. Một hành khách đi về phía trước với tốc độ \qty{1.5}{m/s} trên một máy bay bay với tốc độ \qty{250}{m/s}. Khi đó $u'v/c^2 = 1{,}5 \times 250/(2{,}998 \times 10^8)^2 = 4{,}2 \times 10^{-15}$. Tổng Galilei \qty{251.5}{m/s} chỉ lớn hơn cỡ một phần $10^{15}$, thấp hơn rất xa mọi thứ mà một đồng hồ tốc độ có thể hiện ra. @fig:lrt-add so sánh hai quy tắc ở mọi tốc độ.
 
 ::: figure fig:lrt-add {fig=r1-04-add width=1 interactive=lrt-add}
 Công thức cộng vận tốc tương đối tính so với tổng Galilei. (a) Cộng hai tốc độ bằng nhau $\beta_1 = \beta_2$. Tổng Galilei (nét đứt) vượt $c$ tại $\beta_1 = 0{,}5$; tổng tương đối tính luôn nhỏ hơn $c$. (b) Một vật chuyển động với vận tốc $u'$ trong một tên lửa chuyển động với tốc độ $0{,}6c$. Vận tốc $u$ của vật đối với Trái Đất chạy từ $-c$ tới $c$ khi $u'$ chạy từ $-c$ tới $c$.

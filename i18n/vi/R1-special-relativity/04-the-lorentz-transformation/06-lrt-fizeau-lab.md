@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ánh sáng trong nước chảy"
 source: content/R1-special-relativity/04-the-lorentz-transformation/06-lrt-fizeau-lab.md
-source_hash: "be152a50"
+source_hash: "6b7ae51d"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Bước 6 cho thấy tốc độ thay đổi ra sao. Với $w = \qty{7.059}{m/s}
 Fizeau kết thúc bài báo bằng việc ủng hộ định luật của Fresnel. Michelson và Morley lặp lại thí nghiệm với các ống có đường kính \qty{28}{mm} và dài tới \qty{6}{m}. Lấy tốc độ trên trục, họ tìm được $f = 0{,}434$, với sai số có thể tới 0,02, so với $1 - 1/n^2 = 0{,}437$ [@michelson1886]. Lớp ête đằng sau hình ảnh của Fresnel không đứng vững, nhưng định luật thì còn, như một trường hợp của phép cộng vận tốc.
 
 ::: figure fig:lrt-fizeau-shift {fig=r1-04-fizeau-shift width=1 interactive=lrt-fizeau}
-Độ dịch kép của các vân theo tốc độ của nước. Mỗi dự đoán tăng tỉ lệ với tốc độ và kết thúc ở giá trị trong bài báo của Fizeau cho \qty{7.059}{m/s}: không với ête đứng yên, 0,40 với sự kéo theo của Fresnel và của thuyết tương đối, 0,92 với sự kéo theo trọn vẹn. Quan sát, 0,46, là trung bình của mười chín số đọc. Vạch sai số cho khoảng do chữ số in cuối cùng.
+Độ dịch kép của các vân theo tốc độ của nước. Mỗi dự đoán tăng tỉ lệ với tốc độ và kết thúc ở giá trị trong bài báo của Fizeau cho \qty{7.059}{m/s}. Giá trị ấy bằng không với ête đứng yên, 0,40 với sự kéo theo của Fresnel và của thuyết tương đối, và 0,92 với sự kéo theo trọn vẹn. Quan sát, 0,46, là trung bình của mười chín số đọc. Vạch sai số cho khoảng do chữ số in cuối cùng.
 :::
 
 ::: check chk:lrt-fizeau

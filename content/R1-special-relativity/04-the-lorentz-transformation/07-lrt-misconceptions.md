@@ -5,7 +5,7 @@ title: Misconceptions
 Six [wrong ideas about the Lorentz transformation and the addition of velocities]{.idx key="misconceptions!about the Lorentz transformation"} are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:lrt-factors-cancel (Time and length change by the same factor, so speeds add as before)
-A moving rod is short by $\gamma$, and a moving clock is slow by $\gamma$. So a speed, a distance over a time, might seem to keep its Galilean value. In @der:lrt-add the factors $\gamma$ do cancel. The difference comes from the lag of the clocks of the moving frame, the term $v\,\Delta x'/c^2$ in the time line. It puts $1 + u'v/c^2$ in the denominator of @eq:lrt-add. Two speeds of $0.6c$ make $0.882c$, not $1.2c$ (@ex:lrt-probe). Without the lag, light sent forward from a rocket would move faster than $c$.
+A moving rod is short by $\gamma$, and a moving clock is slow by $\gamma$. So a speed, a distance over a time, might seem to keep its Galilean value. In @der:lrt-add of @sec:lrt-velocities the factors $\gamma$ do cancel. The difference comes from the lag of the clocks of the moving frame, the term $v\,\Delta x'/c^2$ in the time line. It puts $1 + u'v/c^2$ in the denominator of @eq:lrt-add. Two speeds of $0.6c$ make $0.882c$, not $1.2c$ (@ex:lrt-probe). Without the lag, light sent forward from a rocket would move faster than $c$.
 :::
 
 ::: misconception mis:lrt-many-boosts (Enough boosts carry a body past the speed of light)
@@ -17,11 +17,11 @@ The clocks and rulers of each frame work as they should, and each frame sets its
 :::
 
 ::: misconception mis:lrt-dragged-ether (Fizeau's result shows that moving water drags the ether)
-Fresnel explained the factor $1 - 1/n^2$ in 1818 with an ether that a moving body carries in part. Relativity gets the same factor from @eq:lrt-add, with light at $c/n$ in the frame of the water and no ether at all (@der:lrt-drag). The factor follows from the index of the water and the rule for adding velocities. It makes no reference to an ether. Fizeau's test with air at \qty{25}{m/s} showed no shift, and the same rule predicts none, since $f$ is only 0.0006 for air.
+Fresnel explained the factor $1 - 1/n^2$ in 1818 with an ether that a moving body carries in part. Relativity gets the same factor from @eq:lrt-add, with light at $c/n$ in the frame of the water and no ether at all (@der:lrt-drag in @sec:lrt-fizeau-lab). The factor follows from the index of the water and the rule for adding velocities. It makes no reference to an ether. Fizeau's test with air at \qty{25}{m/s} showed no shift, and the same rule predicts none, since $f$ is only 0.0006 for air.
 :::
 
 ::: misconception mis:lrt-rapidity-speed (Rapidity is a speed)
-Rapidity has no unit, and it has no upper limit. At small speeds it equals the speed in units of $c$, and that likeness is the source of the idea. At $0.99c$ the rapidity is 2.647, and no body moves at $2.647c$. A rapidity adds when boosts follow each other along one line; a speed does not. To find the speed from a rapidity, take $c\tanh\phi$.
+Rapidity has no unit, and it has no upper limit. At small speeds it equals the speed in units of $c$, and that likeness is the source of the idea. At $0.99c$ the rapidity is 2.647, and no body moves at $2.647c$. A rapidity adds when boosts follow each other along one line; a speed does not. To find the speed from a rapidity, take $c\tanh\phi$ (@sec:lrt-rapidity).
 :::
 
 ::: misconception mis:lrt-inverse-form (The transformation back has a different form)

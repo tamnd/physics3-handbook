@@ -228,6 +228,10 @@ Use the second line of @eq:lrt-rocket to find $g\tau/c$ at the middle of the tri
 (a) The series of $1/(1 + w/(nc))$ to the second order gives the result. (b) \qty{5.5e-8}{m/s}, about $2 \times 10^{-8}$ of $fw$.
 :::
 
+::: hint exr:lrt-drag-second-order
+Write $\epsilon = w/(nc)$, and use $1/(1 + \epsilon) = 1 - \epsilon + \epsilon^2$ to the second order.
+:::
+
 ::: solution exr:lrt-drag-second-order
 (a) Write $\epsilon = w/(nc)$. To the second order $1/(1 + \epsilon) = 1 - \epsilon + \epsilon^2$. Then
 
