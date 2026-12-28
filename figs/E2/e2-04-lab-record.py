@@ -114,8 +114,9 @@ def lab_record(a, b):
         g.point(vc, hd, r=1.6, color="ink")
     for _, vc, hd in WIRE:
         g.point(vc, hd, r=1.6, hollow=True)
-    b.label(g(0.55, 4.0), r"\text{wire across}", pos="left", size="footnotesize", gap=4, halo=True)
-    b.label(g(1.1, point(1.1 / RC_LOAD / GM * (1 + GM * RE1), RE1)[1]), r"100\ \Omega", pos="above", size="footnotesize",
+    b.label(g(0.8, 5.8), r"\text{wire across}", pos="above left", size="footnotesize", gap=3, halo=True)
+    y_deg = point(1.1 / RC_LOAD / GM * (1 + GM * RE1), RE1)[1]
+    b.label(g(1.1, y_deg), r"100\ \Omega", pos="above", size="footnotesize",
             gap=4, halo=True)
     b.text(g(0.95, 9.5), "simulated", size="footnotesize", color="muted")
     b.caption = "second-harmonic distortion"

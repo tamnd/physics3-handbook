@@ -78,28 +78,29 @@ ALT = ("Two graphs. The first shows the collector current divided by its steady 
 
 @figure("e2-04-distortion", size=(FULL, 2.0), panels=2, share=False, alt=ALT)
 def distortion(a, b):
-    f = ph.Frame(a, (0, 2), (0.5, 1.6), box=(0, 0, 2.1, 1.5))
+    f = ph.Frame(a, (0, 2), (0.35, 1.6), box=(0, 0, 2.1, 1.5))
     f.axes("t", r"i_\mathrm{C}/I_\mathrm{C}", "ms", "", xticks=[0, 1, 2], yticks=[0.6, 1.0, 1.4],
-           yticklabels=["0.6", "1.0", "1.4"], xat=0.5)
+           yticklabels=["0.6", "1.0", "1.4"], xat=0.35)
     a.path([f(0, 1.0), f(2, 1.0)], color="light", width=style.GRID)
     f.curve(lambda t: 1 + X * math.cos(2 * math.pi * t), 0, 2, n=400, color="ink", dash="dashed", width=style.VECTOR)
     f.curve(lambda t: math.exp(X * math.cos(2 * math.pi * t)), 0, 2, n=400)
     a.label(f(1.0, math.exp(X)), r"+48\ \%", pos="right", size="footnotesize", gap=4, halo=True)
-    a.label(f(1.5, math.exp(-X)), r"-32\ \%", pos="below", size="footnotesize", gap=3, halo=True)
+    a.label(f(1.5, 1 - X), r"-32\ \%", pos="below", size="footnotesize", gap=2, halo=True)
     a.caption = "the current, 10 mV at the base"
     g = ph.Frame(b, (0, 2), (0, 14), box=(0, 0, 2.1, 1.5))
     g.axes("V_\\mathrm{out}", r"\mathrm{HD}_2", "V", r"\%", xticks=[0, 0.5, 1, 1.5, 2],
            xticklabels=["0", "0.5", "1", "1.5", "2"], yticks=[0, 5, 10], grid=True)
     for ic, r, top, color, width in ((IC_B, 0.0, 14e-3, "accent", None), (IC_D, R_DEG, 60e-3, "ink", style.VECTOR)):
         pts = [point(v, ic, r) for v in [top * k / 48 for k in range(1, 49)]]
-        pts = [p for p in pts if p[0] <= 2.0]
+        pts = [(0.0, 0.0)] + [p for p in pts if p[0] <= 2.0]
         if width is None:
             g.curve(([p[0] for p in pts], [p[1] for p in pts]), color=color)
         else:
             g.curve(([p[0] for p in pts], [p[1] for p in pts]), color=color, width=width)
     g.point(1.0, HD_B1, r=1.6)
     g.point(1.0, HD_D1, r=1.6, color="ink")
-    b.label(g(1.0, HD_B1), r"\text{bypassed, gain } 155", pos="left", size="footnotesize", gap=4, halo=True)
+    b.label(g(1.3, at_output(1.3, IC_B, 0.0)), r"\text{bypassed, gain } 155", pos="above left",
+            size="footnotesize", gap=4, halo=True)
     b.label(g(1.4, at_output(1.4, IC_D, R_DEG)), r"100\ \Omega\text{, gain } 37", pos="above left", size="footnotesize",
             gap=3, halo=True)
     b.caption = "second-harmonic distortion"

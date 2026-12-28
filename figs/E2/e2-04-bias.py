@@ -56,7 +56,7 @@ def bias_fig(c):
     ph.resistor(c, (xd, base), (xd, 0.0), r"R_2\ 10\ \mathrm{k}\Omega", size=0.5, side=-1)
     ph.junction(c, (xd, base))
     ph.wire(c, [(xd, base), t["B"]])
-    c.label((xd + 0.12, base + 0.02), v(VB), pos="above", size="scriptsize", color="muted")
+    c.label((xd + 0.06, base + 0.03), v(VB), pos="above right", size="scriptsize", color="muted")
     ph.resistor(c, (xc, top), (xc, 1.62), r"R_\mathrm{C}\ 4.7\ \mathrm{k}\Omega", size=0.42, side=1)
     ph.wire(c, [(xc, 1.62), t["C"]])
     ph.current(c, (xc, 1.62), t["C"], label=r"0.877\ \mathrm{mA}", side=-1, length=0.12, off=0.1)

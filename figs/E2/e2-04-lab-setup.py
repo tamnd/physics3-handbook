@@ -40,7 +40,7 @@ def lab_setup(c):
     xs, xa, xd, xt = 0.0, 0.85, 1.6, 2.3
     t = npn(c, (xt, base), s=0.6)
     xc = t["C"][0]
-    xo, xi, xb = xc + 0.85, xc + 1.2, xc + 2.0
+    xo, xi, xb = xc + 1.0, xc + 1.35, xc + 2.3
     # the card output and the input divider
     ac_source(c, (xs, 0.0), (xs, base), None, side=1)
     c.text((xs - 0.3, base / 2), "output", pos="left", size="footnotesize")
@@ -52,7 +52,7 @@ def lab_setup(c):
     ph.resistor(c, (xa, base), (xa, 0.0), r"220\ \Omega", size=0.5, side=-1)
     ph.wire(c, [(xa, base), (xa, base + 0.45)])
     terminal(c, (xa, base + 0.45))
-    c.text((xa, base + 0.45), "left input", pos="above", size="footnotesize")
+    c.text((xa - 0.06, base + 0.45), "left input", pos="left", size="footnotesize")
     ph.capacitor(c, (0.95, base), (1.3, base), r"10\ \mu\mathrm{F}", side=1)
     c.label((1.25, base - 0.2), "+", pos="center", size="footnotesize")
     ph.wire(c, [(1.3, base), (xd, base)])
@@ -62,7 +62,7 @@ def lab_setup(c):
     ph.resistor(c, (xd, base), (xd, 0.0), r"10\ \mathrm{k}\Omega", size=0.5, side=-1)
     ph.junction(c, (xd, base))
     ph.wire(c, [(xd, base), t["B"]])
-    c.text((xt - 0.05, base - 0.42), "2N3904", pos="left", size="scriptsize", color="muted")
+    c.text((xt - 0.1, base - 0.36), "2N3904", pos="below", size="scriptsize", color="muted")
     ph.resistor(c, (xc, top), (xc, cy), r"4.7\ \mathrm{k}\Omega", size=0.42, side=-1)
     ph.wire(c, [(xc, cy), t["C"]])
     ph.junction(c, (xc, cy))
