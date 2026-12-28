@@ -1,7 +1,7 @@
 ---
 title: Đồ thị Bode
 source: content/E2-electronics/02-signals-in-time-and-frequency/03-sig-bode.md
-source_hash: "faad55d2"
+source_hash: "2dc8af8e"
 translator: agent
 reviewed_by: ""
 ---

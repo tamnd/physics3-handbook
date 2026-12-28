@@ -12,7 +12,7 @@ Five signals over the same stretch of time. (a) A steady voltage, DC. (b) A sine
 
 @fig:sig-waveforms shows five shapes that come back in every chapter of this volume. A *steady* voltage, as from a battery, is called DC (for direct current, even when it is a voltage). A *sine*, as from the mains or from a tuning fork in front of a microphone, goes up and down smoothly and repeats. A *square wave* jumps between two levels, as the pin of a microcontroller does when it switches on and off; E1 sent one into an RC circuit in @der:cur-rc-square. A *pulse* is a short change from a steady level, as a bit on a data line or the click of a Geiger counter. *Noise* changes at random, and Chapter 7 is about it.
 
-Most signals are a steady part plus a changing part. The steady part is the mean of the signal over a long time, and a meter on DC volts reads it, as @sec:ckt-multimeter showed for a square wave. The changing part is what is left: the signal less its mean. A circuit can treat the two parts very differently, and much of this chapter is about circuits that keep one and remove the other.
+Most signals are a steady part plus a changing part. The steady part is the mean of the signal over a long time, and a meter on DC volts reads it, as @sec:ckt-multimeter showed for a square wave. The changing part is what is left: the signal less its mean. A circuit can treat the two parts in quite different ways, and much of this chapter is about circuits that keep one and remove the other.
 
 ## Three numbers for a sine
 

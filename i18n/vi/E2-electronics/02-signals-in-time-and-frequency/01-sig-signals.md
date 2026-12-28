@@ -1,7 +1,7 @@
 ---
 title: Tín hiệu và các hàm sin của nó
 source: content/E2-electronics/02-signals-in-time-and-frequency/01-sig-signals.md
-source_hash: "deda0a54"
+source_hash: "9f9c53c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Phần lớn tín hiệu gồm một phần không đổi cộng với một ph�
 
 Một sóng hình sin là hiệu điện thế
 $$ V(t) = V_0\cos(\omega t + \varphi) . $$ {#eq:sig-sine}
-*Biên độ* $V_0$ là giá trị lớn nhất; khoảng dao động từ điểm thấp nhất đến điểm cao nhất, giá trị *đỉnh–đỉnh*, là $2V_0$. Tần số góc $\omega$ tính bằng radian trên giây, còn tần số $f = \omega/2\pi$ tính bằng héc đếm số chu kì trong mỗi giây; một chu kì kéo dài $T = 1/f$. *Pha* $\varphi$ cho biết hàm sin đang ở chỗ nào trong chu kì của nó tại $t = 0$. Pha là một góc: pha $90^\circ$ là một phần tư chu kì.
+*Biên độ* $V_0$ là giá trị lớn nhất; khoảng dao động từ điểm thấp nhất đến điểm cao nhất, giá trị *đỉnh-đỉnh*, là $2V_0$. Tần số góc $\omega$ tính bằng radian trên giây, còn tần số $f = \omega/2\pi$ tính bằng héc đếm số chu kì trong mỗi giây; một chu kì kéo dài $T = 1/f$. *Pha* $\varphi$ cho biết hàm sin đang ở chỗ nào trong chu kì của nó tại $t = 0$. Pha là một góc: pha $90^\circ$ là một phần tư chu kì.
 
 Giá trị hiệu dụng của một hàm sin là $V_0/\sqrt{2}$ (@eq:lac-rms), và nó quyết định công suất trên một điện trở. Điện lưới ở Việt Nam là $\qty{220}{V}$ hiệu dụng, nên biên độ của nó là $\qty{311}{V}$. Bảng thông số và đồng hồ đo cho giá trị hiệu dụng nếu không nói khác; chương này cho biên độ nếu không nói là hiệu dụng.
 
@@ -50,7 +50,7 @@ Công suất của một tổng các hàm sin có tần số khác nhau bằng t
 *Bài toán.* Một sóng vuông giữa $-A$ và $+A$ được đặt vào hai đầu một điện trở. Phần công suất nằm trong thành phần cơ bản là bao nhiêu? Phần nằm trong ba số hạng đầu, ở $f$, $3f$ và $5f$, là bao nhiêu?
 
 *Lời giải.* Sóng vuông luôn bằng $A$ hoặc $-A$, nên trung bình bình phương của nó là $A^2$. Thành phần cơ bản có biên độ $4A/\pi$, nên trung bình bình phương của nó là $(4A/\pi)^2/2 = 8A^2/\pi^2$. Tỉ lệ là
-$$ \frac{8}{\pi^2} = 0{,}811 . $$
+$$ \frac{8}{\pi^2} = 0.811 . $$
 Các hoạ âm ở $3f$ và $5f$ thêm $1/9$ và $1/25$ của thành phần cơ bản, nên ba số hạng đầu chứa $0{,}811 \times (1 + 1/9 + 1/25) = 0{,}933$ công suất.
 
 *Kiểm tra.* Tất cả các số hạng gộp lại phải cho toàn bộ công suất, nên $(8/\pi^2)(1 + 1/9 + 1/25 + \cdots) = 1$, và tổng nghịch đảo bình phương các số lẻ là $\pi^2/8 = 1{,}2337$. Cộng năm số hạng đầu: $1 + 0{,}1111 + 0{,}0400 + 0{,}0204 + 0{,}0123 = 1{,}1838$, và phần còn lại của chuỗi bù vào phần thiếu một cách chậm chạp, như các số hạng $1/n^2$ vẫn thế. Một sóng vuông giữ bốn phần năm công suất trong thành phần cơ bản, và một phần mười lăm ở phía trên hoạ âm bậc năm.
@@ -73,7 +73,7 @@ Vì sao lại tách tín hiệu thành các hàm sin mà không thành các són
 Các mạch này cũng tuyến tính, như @sec:ckt-node-voltages đã chỉ ra với điện trở: đáp ứng với một tổng các tín hiệu vào bằng tổng các đáp ứng với từng tín hiệu. Vậy kế hoạch là thế này. Tách tín hiệu vào thành các hàm sin. Tìm xem mạch làm gì với hàm sin ở mỗi tần số: một thay đổi biên độ và một độ dịch pha. Cộng các hàm sin đi ra. Bước thứ hai là việc của mục sau, và nó chỉ cần phasor của E1.
 
 ::: check chk:sig-signals
-1. Điện lưới $\qty{220}{V}$ hiệu dụng có tần số $\qty{50}{Hz}$. Cho biên độ, giá trị đỉnh–đỉnh, chu kì và tần số góc của nó.
+1. Điện lưới $\qty{220}{V}$ hiệu dụng có tần số $\qty{50}{Hz}$. Cho biên độ, giá trị đỉnh-đỉnh, chu kì và tần số góc của nó.
 2. Một hàm sin $\qty{2}{kHz}$ đến trễ $\qty{50}{\mu s}$. Pha của nó là bao nhiêu? Pha của một hàm sin $\qty{20}{kHz}$ có cùng độ trễ là bao nhiêu?
 3. Một sóng vuông giữa $\qty{0}{V}$ và $\qty{2.0}{V}$ có tần số $\qty{500}{Hz}$. Giá trị trung bình của nó là bao nhiêu? Cho tần số và biên độ của ba hàm sin đầu tiên trong phần biến thiên của nó.
 4. Một tín hiệu gồm $\qty{1.0}{V}$ không đổi cộng với một hàm sin biên độ $\qty{1.0}{V}$. Giá trị hiệu dụng của nó là bao nhiêu?

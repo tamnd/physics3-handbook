@@ -20,7 +20,7 @@ The two forms agree. A power in a resistor goes as the square of the voltage, so
 
 A few numbers are worth knowing by heart. A factor of 10 in voltage is 20 decibels; a factor of 2 is 6 decibels; a factor of $\sqrt{2}$, a factor of 2 in power, is 3 decibels. A gain below 1 has negative decibels. So the corner of a filter, where the gain is $1/\sqrt{2}$ and the power is half, is the $-3$ dB point, and engineers name a corner that way. The best use of decibels is in a chain. When stages follow one another, each taking the output of the last with no loading, their gains multiply, and the logarithm turns the product into a sum: an amplifier of $+40$ dB followed by a filter of $-3$ dB and an amplifier of $+20$ dB gives $+57$ dB.
 
-The decibel alone is a ratio and not an amount. A level in decibels needs a reference, and the reference is written after the letters: dBV is decibels relative to $\qty{1}{V}$ rms, and the level of a sound in decibels is relative to a small fixed pressure near the faintest sound that we hear. So "60 decibels" says nothing until one knows of what.
+A bare decibel is a ratio and not an amount. A level in decibels needs a reference, and the reference is written after the letters: dBV is decibels relative to $\qty{1}{V}$ rms, and the level of a sound in decibels is relative to a small fixed pressure near the faintest sound that we hear. So "60 decibels" says nothing until one knows of what.
 
 ## A logarithmic axis of frequency
 
@@ -32,7 +32,7 @@ On a logarithmic axis the same distance means the same factor. A factor of 10 in
 The Bode plot of the RC low-pass of @ex:sig-corner, with $f_\mathrm{c} = \qty{1.59}{kHz}$. (a) The gain in decibels against the frequency on a log axis: the true curve (solid) and the straight-line sketch (dashed), flat at $0$ dB up to the corner and falling at $20$ dB per decade above it. The two differ most at the corner, by $3.01$ dB. (b) The phase: the true curve and its sketch, $0^\circ$ below $f_\mathrm{c}/10$, $-90^\circ$ above $10f_\mathrm{c}$, and a straight line through $-45^\circ$ at the corner between them.
 :::
 
-A **Bode plot** is a pair of plots of a frequency response against the frequency on a log axis: the gain in decibels, and the phase in degrees. Hendrik Bode of Bell Labs used them in the 1930s to design the amplifiers of the long-distance telephone, and he showed how far the straight lines alone can take a designer [@bode1945]. @fig:sig-bode-rc is the Bode plot of the low-pass of @ex:sig-corner.
+A **Bode plot** is a pair of plots of a frequency response against the frequency on a log axis: the gain in decibels, and the phase in degrees. Hendrik Bode of Bell Labs used them in the 1930s to design the amplifiers of the long-distance telephone, and he showed how far a designer can get with the straight lines and nothing else [@bode1945]. @fig:sig-bode-rc is the Bode plot of the low-pass of @ex:sig-corner.
 
 ::: derivation der:sig-straight-lines (The straight lines of the RC low-pass)
 By @eq:sig-lowpass-gain the gain in decibels is
@@ -46,12 +46,12 @@ The two lines make the *straight-line sketch* of the gain: flat at 0 dB up to th
 
 The phase has a sketch too: $0^\circ$ up to a tenth of the corner, $-90^\circ$ from ten times the corner, and a straight line through $-45^\circ$ at the corner between the two. It is never off by more than $5.7^\circ$, the phase of @ex:sig-corner at a tenth of the corner. The high-pass of @eq:sig-highpass is the mirror image: its gain rises at $20$ dB per decade up to the corner and is flat above it, and its phase goes from $+90^\circ$ down to $0^\circ$.
 
-Why does the slope have the value $20$ dB per decade? Far above the corner the capacitor is nearly a wire, the current is set by $R$ alone, and the voltage of the capacitor is that current times $1/(\omega C)$: one factor of $\omega$ in the denominator. Each such factor gives $20$ dB per decade. A circuit with two capacitors, or a capacitor and a coil, can have $\omega^2$ there, and @sec:sig-second-order meets the slope of $40$ dB per decade that follows.
+Why does the slope have the value $20$ dB per decade? Far above the corner the capacitor is nearly a wire, the current is set by $R$ only, and the voltage of the capacitor is that current times $1/(\omega C)$: one factor of $\omega$ in the denominator. Each such factor gives $20$ dB per decade. A circuit with two capacitors, or a capacitor and a coil, can have $\omega^2$ there, and @sec:sig-second-order meets the slope of $40$ dB per decade that follows.
 
 ## Stages in a chain
 
 ::: figure fig:sig-cascade {fig=e2-02-cascade width=1}
-The straight-line sketches of a band of frequencies built from two filters in a chain, with no loading between them. (a) A high-pass with the corner $\qty{100}{Hz}$ and a low-pass with the corner $\qty{10}{kHz}$, each alone. (b) The chain: the decibels add, so the sketch rises at $20$ dB per decade up to $\qty{100}{Hz}$, is flat to $\qty{10}{kHz}$, and falls at $20$ dB per decade above. The true curve (solid) is $3$ dB down at each corner.
+The straight-line sketches of a band of frequencies built from two filters in a chain, with no loading between them. (a) A high-pass with the corner $\qty{100}{Hz}$ and a low-pass with the corner $\qty{10}{kHz}$, each on its own. (b) The chain: the decibels add, so the sketch rises at $20$ dB per decade up to $\qty{100}{Hz}$, is flat to $\qty{10}{kHz}$, and falls at $20$ dB per decade above. The true curve (solid) is $3$ dB down at each corner.
 :::
 
 The Bode plot earns its keep with filters in a chain. If the second stage takes almost no current from the first, the output of the first is the input of the second, and the frequency response of the chain is the product $H = H_1H_2$. On a Bode plot the decibels add and the phases add, so the plot of the chain is the sum of the plots of its stages, and so is its sketch.
@@ -73,7 +73,7 @@ The square wave of @fig:sig-predict through the low-pass with its corner at $\qt
 
 By its levels in time. The time constant is $RC = 1/(2\pi f_\mathrm{c}) = \qty{0.159}{ms}$, and each half period of $\qty{0.5}{ms}$ is $\pi$ time constants. By @eq:cur-rc-square of E1, with $\beta = \mathrm{e}^{-\pi} = 0.0432$, the output rises to $\qty{1}{V}/(1 + \beta) = \qty{0.959}{V}$ and falls to $\qty{1}{V} \times \beta/(1 + \beta) = \qty{0.041}{V}$. In each half period it moves along an exponential: it is a square wave with rounded corners.
 
-*Check.* The fundamental alone would swing $\qty{0.450}{V}$ either side of $\qty{0.5}{V}$, from $\qty{0.050}{V}$ to $\qty{0.950}{V}$. The harmonics, cut but not gone, take the swing a little farther, to $\qty{0.041}{V}$ and $\qty{0.959}{V}$. The two pictures describe one wave. The corner of a filter is not a wall: a square wave at the corner keeps nearly its full swing, and it is the sharp jumps, which live in the high harmonics, that are lost.
+*Check.* The fundamental by itself would swing $\qty{0.450}{V}$ either side of $\qty{0.5}{V}$, from $\qty{0.050}{V}$ to $\qty{0.950}{V}$. The harmonics, cut but not gone, take the swing a little farther, to $\qty{0.041}{V}$ and $\qty{0.959}{V}$. The two pictures describe one wave. The corner of a filter is not a wall: a square wave at the corner keeps nearly its full swing, and it is the sharp jumps, which live in the high harmonics, that are lost.
 :::
 
 ::: check chk:sig-bode

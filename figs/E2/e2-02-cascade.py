@@ -46,7 +46,7 @@ def cascade(a, b):
     f.curve(([0, 2, 6], [-40, 0, 0]), color="accent", dash="dashed", width=style.VECTOR)
     f.curve(([0, 4, 6], [0, 0, -40]), color="ink", dash="dashed", width=style.VECTOR)
     a.text(f(1.0, -30), "high-pass", pos="right", size="footnotesize", color="accent")
-    a.text(f(5.0, -30), "low-pass", pos="left", size="footnotesize")
+    a.text(f(4.3, -12), "low-pass", pos="left", size="footnotesize")
     a.caption = "each stage"
     g = frame(b)
     g.curve(([0, 2, 4, 6], [-40, 0, 0, -40]), color="ink", dash="dashed", width=style.VECTOR)

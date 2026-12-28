@@ -9182,6 +9182,10 @@ symbols:
     meaning: 'the transfer function'
     concept: transfer-function
     volume: F4
+    local:
+      # E2 Electronics, from chapter 2: H(\omega), the same symbol on the imaginary axis
+      - scope: E2
+        meaning: 'the frequency response of a network'
   - latex: 'X(s)'
     macro: 'X(s)'
     meaning: 'the transform of the input $x(t)$'
@@ -10716,11 +10720,6 @@ symbols:
     concept: input-resistance
     volume: E2
   # E2 Electronics, chapter 2
-  - latex: 'H(\omega)'
-    macro: 'H(\omega)'
-    meaning: 'the frequency response of a network, the output phasor over the input phasor'
-    concept: frequency-response
-    volume: E2
   - latex: 'G_\mathrm{dB}'
     macro: 'G_\mathrm{dB}'
     meaning: 'a gain in decibels, $20\log_{10}\lvert H\rvert$'

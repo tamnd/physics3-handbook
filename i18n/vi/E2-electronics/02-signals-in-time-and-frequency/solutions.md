@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/02-signals-in-time-and-frequency/solutions.md
-source_hash: "baf5bc54"
+source_hash: "7d408c40"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sig-signals
-1. Biên độ là $220\sqrt{2} = \qty{311}{V}$ và giá trị đỉnh–đỉnh là $\qty{622}{V}$. Chu kì là $1/50 = \qty{20}{ms}$, và $\omega = 2\pi \times 50 = \qty{314}{rad/s}$.
+1. Biên độ là $220\sqrt{2} = \qty{311}{V}$ và giá trị đỉnh-đỉnh là $\qty{622}{V}$. Chu kì là $1/50 = \qty{20}{ms}$, và $\omega = 2\pi \times 50 = \qty{314}{rad/s}$.
 2. Độ trễ bằng $0{,}1$ chu kì $\qty{0.5}{ms}$, nên độ lệch pha là $-0{,}1 \times 360^\circ = -36^\circ$. Ở $\qty{20}{kHz}$, độ trễ đúng bằng một chu kì, $-360^\circ$, và hàm sin trông y như không hề bị trễ.
 3. Giá trị trung bình là $\qty{1.0}{V}$. Phần biến thiên là một sóng vuông biên độ $\qty{1.0}{V}$, gồm các hàm sin ở $\qty{500}{Hz}$, $\qty{1500}{Hz}$ và $\qty{2500}{Hz}$ với biên độ $4/\pi = \qty{1.27}{V}$, $4/(3\pi) = \qty{0.424}{V}$ và $4/(5\pi) = \qty{0.255}{V}$.
 4. Bình phương trung bình là $1{,}0^2 + 1{,}0^2/2 = \qty{1.5}{V^2}$, nên giá trị hiệu dụng là $\qty{1.22}{V}$.
@@ -47,6 +47,10 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:sig-rms-sum
+(a) $\qty{2.92}{V}$. (b) $\qty{0.791}{V}$. (c) Với hai tần số khác nhau, các số hạng chéo có trung bình bằng không; với cùng một tần số thì các phasor cộng lại, được $\qty{1.06}{V}$ khi cùng pha và $\qty{0.354}{V}$ khi ngược pha.
+:::
+
+::: solution exr:sig-rms-sum
 (a) Bình phương trung bình là $2{,}0^2 + 3{,}0^2/2 = \qty{8.5}{V^2}$, nên giá trị hiệu dụng là $\qty{2.92}{V}$.
 
 (b) $1{,}0^2/2 + 0{,}50^2/2 = \qty{0.625}{V^2}$, nên giá trị hiệu dụng là $\qty{0.791}{V}$.
@@ -55,6 +59,10 @@ reviewed_by: ""
 :::
 
 ::: answer exr:sig-delay
+(a) $\qty{25.3}{ns}$. (b) $910^\circ$ ở $\qty{100}{MHz}$, $0{,}18^\circ$ ở $\qty{20}{kHz}$. (c) Cáp loa.
+:::
+
+::: solution exr:sig-delay
 (a) $t = 5{,}0/(0{,}66 \times 2{,}998 \times 10^8) = \qty{25.3}{ns}$.
 
 (b) Ở $\qty{100}{MHz}$: $360^\circ \times 10^8 \times 25{,}27 \times 10^{-9} = 910^\circ$, khoảng hai vòng rưỡi. Ở $\qty{20}{kHz}$: $360^\circ \times 2 \times 10^4 \times 25{,}27 \times 10^{-9} = 0{,}18^\circ$.
@@ -63,12 +71,20 @@ reviewed_by: ""
 :::
 
 ::: answer exr:sig-triangle
+(a) $A^2/3$. (b) $0{,}9855$ của nó, so với $0{,}811$ của sóng vuông.
+:::
+
+::: solution exr:sig-triangle
 (a) Trong một phần tư chu kì, sóng đi theo một đường thẳng từ $0$ đến $A$, $v = As$ với $s$ từ 0 đến 1, và các phần tư khác lặp lại điều đó với dấu thay đổi. Trung bình của $v^2$ là $A^2\int_0^1 s^2\,\mathrm{d}s = A^2/3$.
 
 (b) Thành phần cơ bản có biên độ $8A/\pi^2$ và bình phương trung bình $(8A/\pi^2)^2/2 = 32A^2/\pi^4$. Phần của nó là $96/\pi^4 = 0{,}9855$, so với $0{,}811$ của sóng vuông. Sóng tam giác không có bước nhảy, chỉ có các góc gãy, nên các hoạ âm của nó giảm như $1/n^2$ và mang rất ít: bản thân nó đã gần với hàm sin. Mọi số hạng cộng lại cho $(32A^2/\pi^4) \times \pi^4/96 = A^2/3$.
 :::
 
 ::: answer exr:sig-corner-design
+(a) $\qty{4681}{Ω}$. (b) $\qty{4.7}{kΩ}$, với $f_\mathrm{c} = \qty{3386}{Hz}$. (c) $0{,}321$, tức $-9{,}9$ dB.
+:::
+
+::: solution exr:sig-corner-design
 (a) $R = 1/(2\pi \times 3400 \times 10^{-8}) = \qty{4681}{Ω}$.
 
 (b) $\qty{4.7}{kΩ}$, với $f_\mathrm{c} = 1/(2\pi \times 4700 \times 10^{-8}) = \qty{3386}{Hz}$.
@@ -77,6 +93,10 @@ reviewed_by: ""
 :::
 
 ::: answer exr:sig-coupling
+(a) Không quá $\qty{6.99}{Hz}$. (b) $\qty{2.28}{\mu F}$. (c) Không dùng $\qty{2.2}{\mu F}$ ($-0{,}53$ dB ở $\qty{20}{Hz}$); dùng $\qty{4.7}{\mu F}$ ($-0{,}12$ dB).
+:::
+
+::: solution exr:sig-coupling
 (a) $-0{,}5$ dB là tỉ số $10^{-0{,}025} = 0{,}9441$. Hệ số khuếch đại của bộ lọc thông cao, $x/\sqrt{1 + x^2}$, đạt giá trị này khi $x^2 = 0{,}8913/0{,}1087 = 8{,}20$, $x = 2{,}86$. Vậy tần số gãy phải không quá $20/2{,}86 = \qty{6.99}{Hz}$.
 
 (b) $C = 1/(2\pi \times 10^4 \times 6{,}99) = \qty{2.28}{\mu F}$.
@@ -85,6 +105,10 @@ reviewed_by: ""
 :::
 
 ::: answer exr:sig-loaded-filter
+(a) $H = 1/(2 + \mathrm{i}\omega RC)$. (b) $0{,}5$, tức $-6{,}02$ dB. (c) $\qty{3.18}{kHz}$. (d) $V_\mathrm{Th} = V_\mathrm{in}/2$ và $R_\mathrm{Th} = \qty{5}{kΩ}$.
+:::
+
+::: solution exr:sig-loaded-filter
 (a) Tụ điện và tải mắc song song có $Z_\mathrm{p} = R/(1 + \mathrm{i}\omega RC)$. Mạch chia điện áp cho
 $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC) + 1} = \frac{1}{2 + \mathrm{i}\omega RC} . $$
 
@@ -96,6 +120,10 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 :::
 
 ::: answer exr:sig-db-chain
+(a) $40$ dB, nên tín hiệu ra là $\qty{1.0}{mV}$ hiệu dụng. (b) $60$ dB. (c) $40$ dB.
+:::
+
+::: solution exr:sig-db-chain
 (a) $20 - 6 + 26 = 40$ dB, tỉ số $100$, nên tín hiệu ra là $\qty{1.0}{mV}$ hiệu dụng.
 
 (b) Tín hiệu phải tăng thêm $1000$ lần nữa, tức $60$ dB.
@@ -104,6 +132,10 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 :::
 
 ::: answer exr:sig-rlc-design
+(a) $\qty{2.53}{\mu F}$. (b) $\qty{12.6}{Ω}$ và $\qty{200}{Hz}$. (c) $\qty{8.6}{Ω}$; hệ số khuếch đại ở đỉnh là $0{,}68$, tức $-3{,}3$ dB.
+:::
+
+::: solution exr:sig-rlc-design
 (a) $C = 1/(\omega_0^2L) = 1/((2\pi \times 1000)^2 \times 0{,}010) = \qty{2.53}{\mu F}$.
 
 (b) $R = \omega_0L/Q = \qty{62.8}{Ω}/5 = \qty{12.6}{Ω}$, và $\Delta f = f_0/Q = \qty{200}{Hz}$.
@@ -112,6 +144,10 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 :::
 
 ::: answer exr:sig-ringing
+(a) $f_0 = \qty{5033}{Hz}$, $Q = 15{,}8$. (b) $+24{,}0$ dB. (c) $\qty{1.91}{V}$; khoảng $\qty{3}{ms}$.
+:::
+
+::: solution exr:sig-ringing
 (a) $f_0 = \qty{5033}{Hz}$ như ở @ex:sig-bandpass, và $Q = \qty{316.2}{Ω}/\qty{20}{Ω} = 15{,}8$.
 
 (b) Theo @eq:sig-peak, đỉnh là $15{,}8/\sqrt{1 - 0{,}001} = 15{,}8$, tức $+24{,}0$ dB, gần như ngay tại $f_0$.
