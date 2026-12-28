@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.86pt" height="154.74pt" viewBox="0 0 158.86 154.74">
 <!-- figure s15-10-predict from figs/S15/s15-10-predict.py, function predict; fig:rot-predict -->
-<metadata id="m3-figure">{"name": "s15-10-predict", "source": "figs/S15/s15-10-predict.py", "function": "predict", "labels": ["fig:rot-predict"], "sha256": "bcb198a16e4ef61c972f118f233d2f3f83804b32be35015c369cfdc51e258a0c", "sidecar": "f1a642fc2dd7831990b2a500dad4c90365b4d5d4005a05afc0f2e6c601400d0e", "alt": "A bicycle wheel seen from the side, with twelve spokes and its axle at the centre, marked by a small circle with a dot. A curved arrow outside the rim at the upper left shows that the wheel turns counterclockwise. Two dots lie on the same spoke, up and to the right of the axle: point A near the hub, and point B on the rim."}</metadata>
+<metadata id="m3-figure">{"name": "s15-10-predict", "source": "figs/S15/s15-10-predict.py", "function": "predict", "labels": ["fig:rot-predict"], "sha256": "bcb198a16e4ef61c972f118f233d2f3f83804b32be35015c369cfdc51e258a0c", "sidecar": "8963182286e8e7449f9de90250bdb885f2e459a8a35dafd78b7367e50618ade8", "alt": "A bicycle wheel seen from the side, with twelve spokes and its axle at the centre, marked by a small circle with a dot. A curved arrow outside the rim at the upper left shows that the wheel turns counterclockwise. Two dots lie on the same spoke, up and to the right of the axle: point A near the hub, and point B on the rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
