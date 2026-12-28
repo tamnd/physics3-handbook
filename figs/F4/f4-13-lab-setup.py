@@ -19,14 +19,17 @@ from phb.figlib import physics as ph
 
 TOP, END_X = 0.50, 0.88
 BORE, WALL, BALL = 11.0, 9.0, 8.0
+PHONE = (DL ** 2 + (TOP - HL) ** 2 - TOP ** 2) / (2 * DL)
+assert round(PHONE, 3) == 0.250
 assert round(RL, 3) == 0.207 and round(2 * RL - HL, 3) == 0.014 and round(math.pi * RL, 3) == 0.650
 
 ALT = ("(a) Two pieces of cardboard stand on a table, one behind the other, seen from the front. The top edge of "
        "the front piece is the cycloid: it starts straight down from a point 50 centimetres up, dips a little below "
        "the end and rises to it, 40 centimetres lower and 80 centimetres along. The top edge of the piece behind is "
        "a straight ramp between the same points. A ruler lies across the start with a marble on it, a spoon "
-       "stands at the end, and a phone lies on the table halfway along. (b) A cut through a track: half a foam "
-       "tube, open upward, sits on the edge of the cardboard, and a marble lies in it, touching the bottom.")
+       "stands at the end, and a phone lies on the table as far from the start as from the end, a little before "
+       "halfway. (b) A cut through a track: half a foam tube, open upward, sits on the edge of the "
+       "cardboard, and a marble lies in it, touching the bottom.")
 
 
 @figure("f4-13-lab-setup", size=(FULL, 2.5), panels=2, ratios=(2.2, 0.9), share=False, alt=ALT)
@@ -46,9 +49,9 @@ def setup(a, b):
     a.label((-0.14, TOP + 0.011), "ruler", math=False, pos="left", size="small", gap=3)
     a.path([(DL + 0.012, TOP - HL - 0.005), (DL + 0.012, TOP - HL + 0.06)], color="ink", width=2.4)
     a.label((DL + 0.012, TOP - HL + 0.06), "spoon", math=False, pos="above right", size="small", gap=2)
-    a.path([(0.34, 0.0), (0.46, 0.0), (0.46, -0.014), (0.34, -0.014)], color="ink", width=style.CONSTR,
-           closed=True, fill=tint("ink", 0.3))
-    a.label((0.40, -0.014), "phone", math=False, pos="below", size="small", gap=3)
+    a.path([(PHONE - 0.06, 0.0), (PHONE + 0.06, 0.0), (PHONE + 0.06, -0.014), (PHONE - 0.06, -0.014)], color="ink",
+           width=style.CONSTR, closed=True, fill=tint("ink", 0.3))
+    a.label((PHONE, -0.014), "phone", math=False, pos="below", size="small", gap=3)
     a.label((0.47, TOP - 0.235), "ramp", math=False, pos="above right", size="small", gap=3)
     a.label((0.22, 0.09), "cycloid", math=False, pos="center", size="small", color="accent")
     ph.dimension(a, (0, TOP + 0.09), (DL, TOP + 0.09), "80\\,\\mathrm{cm}", offset=0.0)

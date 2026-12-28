@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng đi theo đường nhanh nhất
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/05-var-fermat.md
-source_hash: "d592f23d"
+source_hash: "f680e6b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,14 +53,14 @@ Dọc theo cả tia sáng, tích của chiết suất với cosin góc nghiêng 
 Hạt trượt trên đường đoản thời chính là một tia sáng như vậy. Thời gian @eq:var-time của hạt là @eq:var-light-time với $n$ tỉ lệ với $1/\sqrt{y}$, tức môi trường càng sâu càng nhanh. Khi đó @eq:var-ray-layers nói rằng $\cos\alpha$ tăng như $\sqrt{y}$. Trên đường cycloid, theo @eq:var-brach-first thì $\cos^2\alpha = 1/(1 + y'^2) = y/2R$, và $\cos\alpha/\sqrt{y} = 1/\sqrt{2R}$ như nhau tại mọi điểm. Năm 1697, Johann Bernoulli đã giải bài toán của chính mình theo cách này [@bernoulli1697]. Ông chia quãng rơi thành nhiều lớp mỏng và cho hạt đổi hướng từ lớp này sang lớp kia theo định luật Snell (@fig:var-layers).
 
 ::: figure fig:var-layers {fig=f4-13-layers width=0.8}
-Cách Johann Bernoulli tìm đường đoản thời. Quãng rơi được chia thành tám lớp, mỗi lớp có tốc độ $\sqrt{2gy}$ ứng với độ sâu ở giữa lớp, càng sâu càng nhanh. Tia sáng tuân theo định luật Snell tại mỗi mặt ranh giới (màu mực) ngả dần về phương ngang khi đi xuống. Nó nằm sát đường cycloid qua cùng hai đầu (màu nhấn). Góc $\theta$ so với phương thẳng đứng tăng dần qua từng lớp, với $\sin\theta/\sqrt{y}$ như nhau ở mọi lớp.
+Cách Johann Bernoulli tìm đường đoản thời. Quãng rơi được chia thành tám lớp, mỗi lớp có tốc độ $\sqrt{2gy}$ ứng với độ sâu ở giữa lớp, càng sâu càng nhanh. Tia sáng (màu mực) tuân theo định luật Snell tại mỗi mặt ranh giới, ngả dần về phương ngang khi đi xuống và nằm sát đường cycloid qua cùng hai đầu (màu nhấn). Góc $\theta$ so với phương thẳng đứng tăng dần qua từng lớp, với $\sin\theta/\sqrt{y}$ như nhau ở mọi lớp.
 :::
 
 ## Ảo ảnh trên mặt đường nóng
 
 Vào ngày nắng, mặt đường phía trước trông như ướt, và vũng nước ấy lùi xa dần khi bạn lái xe tới. Không khí ngay trên lớp nhựa đường nóng, nên khối lượng riêng và chiết suất ở đó thấp hơn ở lớp không khí phía trên. Lấy không khí sát mặt đường ở \qty{45}{°C}, còn không khí phía trên một lớp dày \qty{20}{cm} ở \qty{25}{°C}. Chiết suất của không khí ở \qty{0}{°C} là $1 + 2{,}93\times 10^{-4}$, và $n - 1$ tỉ lệ với khối lượng riêng, tức với $1/T$ ở áp suất cố định. Từ đó $n - 1 = 2{,}684\times 10^{-4}$ phía trên lớp và $2{,}516\times 10^{-4}$ ở mặt đường. Hiệu của chúng chỉ là $\Delta n = 1{,}69\times 10^{-5}$.
 
-Cho $n^2$ tăng tỉ lệ với độ cao trong lớp, từ $n_\text{đường}^2$ ở mặt đường đến $n_\text{đỉnh}^2$ ở đỉnh lớp. Bình phương @eq:var-ray-layers thành $n^2 = C^2(1 + y'^2)$ rồi lấy $\mathrm{d}/\mathrm{d}x$ cả hai vế:
+Cho $n^2$ tăng đều theo độ cao trong lớp, từ $n_\text{đường}^2$ ở mặt đường đến $n_\text{đỉnh}^2$ ở đỉnh lớp. Bình phương @eq:var-ray-layers thành $n^2 = C^2(1 + y'^2)$ rồi lấy $\mathrm{d}/\mathrm{d}x$ cả hai vế:
 $$ \frac{\mathrm{d}(n^2)}{\mathrm{d}y}\,y' = 2C^2y'y'' , \qquad y'' = \frac{n_\text{đỉnh}^2 - n_\text{đường}^2}{2hC^2} \approx \frac{\Delta n}{h} . $$ {#eq:var-mirage-parabola}
 Độ cong như nhau ở mọi chỗ trong lớp, nên mọi tia sáng trong đó là parabol, giống đường bay của quả bóng ném lên. Với mặt đường này, $y'' = \qty{8.4e-5}{m^{-1}}$, tức đường cong bán kính \qty{11.9}{km}.
 

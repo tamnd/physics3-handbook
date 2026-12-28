@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/summary.md
-source_hash: "03362539"
+source_hash: "419525d0"
 translator: agent
 reviewed_by: ""
 ---

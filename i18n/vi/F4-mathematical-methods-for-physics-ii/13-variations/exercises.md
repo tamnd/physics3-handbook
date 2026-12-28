@@ -125,7 +125,7 @@ Không khí làm cong những tia sáng gần nằm ngang ở mọi nơi trên T
 ## Sơ lược về nguyên lí Hamilton
 
 ::: exercise exr:var-small-swings {level=2 kind=computation}
-Với dao động nhỏ, lấy $1 - \cos\theta \approx \theta^2/2$ trong @eq:var-action. (a) Tìm phương trình Euler-Lagrange và nghiệm của nó với $\theta = 0$ tại $t = 0$ và $\theta = 0{,}50$ tại $t = \qty{0.40}{s}$, khi $\ell = \qty{1.00}{m}$. So sánh tốc độ góc lúc $t = 0$ với \qty{1.64}{rad/s} của con lắc tính chính xác. (b) Tìm biểu thức tường minh của tác dụng ứng với chuyển động quay đều $\theta = 0{,}50\,t/t_1$, và so sánh với \qty{30.21}{mJ.s} của @sec:var-action. (c) Lấy tích phân từng phần $\dot\theta^2$ trên chuyển động thật để chứng minh rằng tác dụng của nó là $\tfrac12 m\ell^2\theta_1\dot\theta(t_1)$, rồi tính giá trị ấy.
+Với dao động nhỏ, lấy $1 - \cos\theta \approx \theta^2/2$ trong @eq:var-action. (a) Tìm phương trình Euler-Lagrange và nghiệm của nó với $\theta = 0$ tại $t = 0$ và $\theta = 0{,}50$ tại $t = \qty{0.40}{s}$, khi $\ell = \qty{1.00}{m}$. So sánh tốc độ góc lúc $t = 0$ với \qty{1.64}{rad/s} khi không lấy gần đúng. (b) Tìm biểu thức tường minh của tác dụng ứng với chuyển động quay đều $\theta = 0{,}50\,t/t_1$, và so sánh với \qty{30.21}{mJ.s} của @sec:var-action. (c) Lấy tích phân từng phần $\dot\theta^2$ trên chuyển động thật để chứng minh rằng tác dụng của nó là $\tfrac12 m\ell^2\theta_1\dot\theta(t_1)$, rồi tính giá trị ấy.
 :::
 
 ::: exercise exr:var-angular-momentum {level=1 kind=derivation}

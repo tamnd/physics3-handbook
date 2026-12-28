@@ -339,7 +339,7 @@ Trong lớp thứ $i$, dày $h = 2R/N$, lấy $v_i = \sqrt{2g(i - \tfrac12)h}$. 
 
 (c) Tổng các $h/(v_i\cos\theta_i)$ cho \qty{0.673}{s} với $N = 8$, \qty{0.687}{s} với $16$, \qty{0.704}{s} với $64$ và \qty{0.715}{s} với $512$. Thời gian tăng dần về \qty{0.721}{s}, và mỗi lần $N$ tăng gấp tám thì độ chênh giảm khoảng $\sqrt 8$ lần.
 
-(d) Trong mỗi lớp, tốc độ được lấy ở giữa lớp, nhưng ở nửa trên của lớp hạt đi chậm hơn thế. Thời gian cho mỗi mét, $1/\sqrt{2gy}$, lớn nhất gần đỉnh mỗi lớp, nên giá trị ở giữa lớp quá nhỏ. Phần lớn sai số nằm ở lớp trên cùng, nơi hạt bắt đầu từ trạng thái nghỉ. Nếu hạt đi thẳng xuống, thời gian thật trong lớp ấy gấp $\sqrt 2 = 1{,}41$ lần thời gian tính theo lớp. Lớp trên cùng chỉ mỏng đi theo $1/N$, nên sai số giảm chậm, theo $1/\sqrt N$.
+(d) Trong mỗi lớp, tốc độ được lấy ở giữa lớp, nhưng ở nửa trên của lớp, hạt đi chậm hơn thế. Thời gian cho mỗi mét, $1/\sqrt{2gy}$, lớn nhất gần đỉnh mỗi lớp, nên giá trị ở giữa lớp quá nhỏ. Phần lớn sai số nằm ở lớp trên cùng, nơi hạt bắt đầu từ trạng thái nghỉ. Nếu hạt đi thẳng xuống, thời gian thật trong lớp ấy gấp $\sqrt 2 = 1{,}41$ lần thời gian tính theo lớp. Lớp trên cùng chỉ mỏng đi theo $1/N$, nên sai số giảm chậm, theo $1/\sqrt N$.
 :::
 
 ::: answer exr:var-crouch
@@ -371,15 +371,15 @@ $$ \frac{\mathrm{d}n}{\mathrm{d}y} = (n - 1)\left(\frac{1}{p}\frac{\mathrm{d}p}{
 ## Sơ lược về nguyên lí Hamilton
 
 ::: answer exr:var-small-swings
-(a) $\theta = 0{,}50\sin\omega t/\sin\omega t_1$ với $\omega = \qty{3.132}{s^{-1}}$; lúc đầu tốc độ góc là \qty{1.649}{rad/s}, cao hơn \qty{0.5}{\%} so với \qty{1.641}{rad/s}. (b) \qty{29.80}{mJ.s}. (c) \qty{25.77}{mJ.s}, so với \qty{26.35}{mJ.s} của con lắc tính chính xác.
+(a) $\theta = 0{,}50\sin\omega t/\sin\omega t_1$ với $\omega = \qty{3.132}{s^{-1}}$; lúc đầu tốc độ góc là \qty{1.649}{rad/s}, cao hơn \qty{0.5}{\%} so với \qty{1.641}{rad/s}. (b) \qty{29.80}{mJ.s}. (c) \qty{25.77}{mJ.s}, so với \qty{26.35}{mJ.s} khi không lấy gần đúng.
 :::
 
 ::: solution exr:var-small-swings
-(a) Với $L = \tfrac12 m\ell^2\dot\theta^2 - \tfrac12 mg\ell\theta^2$, phương trình Euler-Lagrange là $m\ell^2\ddot\theta = -mg\ell\theta$, hay $\ddot\theta = -\omega^2\theta$ với $\omega = \sqrt{g/\ell} = \qty{3.132}{s^{-1}}$. Nghiệm bằng không tại $t = 0$ là $\theta = A\sin\omega t$, và điều kiện ở đầu kia cho $A = 0{,}50/\sin(1{,}2528) = 0{,}526$. Lúc đầu $\dot\theta = A\omega = \qty{1.649}{rad/s}$. Con lắc tính chính xác cần ít hơn một chút, \qty{1.641}{rad/s}, vì mômen hồi phục $\sin\theta$ của nó yếu hơn $\theta$.
+(a) Với $L = \tfrac12 m\ell^2\dot\theta^2 - \tfrac12 mg\ell\theta^2$, phương trình Euler-Lagrange là $m\ell^2\ddot\theta = -mg\ell\theta$, hay $\ddot\theta = -\omega^2\theta$ với $\omega = \sqrt{g/\ell} = \qty{3.132}{s^{-1}}$. Nghiệm bằng không tại $t = 0$ là $\theta = A\sin\omega t$, và điều kiện ở đầu kia cho $A = 0{,}50/\sin(1{,}2528) = 0{,}526$. Lúc đầu $\dot\theta = A\omega = \qty{1.649}{rad/s}$. Khi không lấy gần đúng, con lắc cần ít hơn một chút, \qty{1.641}{rad/s}, vì mômen hồi phục $\sin\theta$ yếu hơn $\theta$.
 
 (b) Với $\theta = \theta_1t/t_1$,
 $$ S = \frac{m\ell^2\theta_1^2}{2t_1} - \frac{mg\ell\theta_1^2t_1}{6} = (62.5 - 32.7)\ \unit{mJ.s} = \qty{29.80}{mJ.s} , $$
-nhỏ hơn một chút so với \qty{30.21}{mJ.s} của con lắc tính chính xác, vì thế năng $mg\ell(1 - \cos\theta)$ của nó nhỏ hơn $\tfrac12 mg\ell\theta^2$.
+nhỏ hơn một chút so với \qty{30.21}{mJ.s} khi không lấy gần đúng, vì thế năng đúng $mg\ell(1 - \cos\theta)$ nhỏ hơn $\tfrac12 mg\ell\theta^2$.
 
 (c) Tích phân từng phần, $\int\dot\theta^2\,\mathrm{d}t = \bigl[\theta\dot\theta\bigr]_0^{t_1} - \int\theta\ddot\theta\,\mathrm{d}t = \theta_1\dot\theta(t_1) + \omega^2\int\theta^2\,\mathrm{d}t$. Số hạng cuối triệt tiêu phần thế năng của tác dụng, và $S = \tfrac12 m\ell^2\theta_1\dot\theta(t_1)$. Ở đây $\dot\theta(t_1) = A\omega\cos\omega t_1 = \qty{0.515}{rad/s}$, nên $S = \tfrac12\times 0{,}200\times 1{,}00^2\times 0{,}50\times 0{,}515\ \unit{J.s} = \qty{25.77}{mJ.s}$.
 :::
@@ -421,5 +421,5 @@ nhỏ hơn một chút so với \qty{30.21}{mJ.s} của con lắc tính chính x
 
 (c) Tiết diện ngang là $\pi\times(\qty{0.008}{m})^2 = \qty{2.01e-4}{m^2}$, và lực cản là $\tfrac12\times 1{,}2\times 0{,}47\times 2{,}01\times 10^{-4}\times 2{,}41^2\ \unit{N} = \qty{3.3e-4}{N}$, bằng \qty{0.63}{\%} trọng lượng. Với độ nhớt của không khí, \qty{1.8e-5}{Pa.s}, số Reynolds $\rho vD/\mu$ vào khoảng $2600$. Trong vùng này $C_\text{d} \approx 0{,}47$ vẫn đúng.
 
-(d) Trên máng thẳng, bình phương tốc độ tăng tỉ lệ với quãng đường, và lực cản cũng vậy. Công của lực cản bằng nửa lực cản ở cuối dốc nhân với chiều dài dốc: $\tfrac12\times\qty{3.2e-4}{N}\times\qty{0.894}{m} = \qty{1.4e-4}{J}$. Viên bi nhận được $mgH = \qty{0.021}{J}$, nên lực cản lấy đi \qty{0.7}{\%}. Tốc độ giảm chưa tới một nửa con số ấy, và thời gian tăng chưa tới \qty{0.4}{\%}. Phần \qty{3}{\%} dư ra trong bài thí nghiệm là do lớp xốp, không phải do không khí.
+(d) Trên máng thẳng, bình phương tốc độ tăng tỉ lệ với quãng đường, và lực cản cũng vậy. Công của lực cản bằng nửa lực cản ở cuối máng nhân với chiều dài máng: $\tfrac12\times\qty{3.2e-4}{N}\times\qty{0.894}{m} = \qty{1.4e-4}{J}$. Viên bi nhận được $mgH = \qty{0.021}{J}$, nên lực cản lấy đi \qty{0.7}{\%}. Tốc độ giảm chưa tới một nửa con số ấy, và thời gian tăng chưa tới \qty{0.4}{\%}. Phần \qty{3}{\%} dư ra trong bài thí nghiệm là do lớp xốp, không phải do không khí.
 :::

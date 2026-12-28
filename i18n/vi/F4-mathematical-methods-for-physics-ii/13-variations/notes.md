@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/notes.md
-source_hash: "39ea56df"
+source_hash: "d3befe16"
 translator: agent
 reviewed_by: ""
 ---

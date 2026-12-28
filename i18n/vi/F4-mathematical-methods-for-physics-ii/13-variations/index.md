@@ -1,7 +1,7 @@
 ---
 title: Phép tính biến phân
 source: content/F4-mathematical-methods-for-physics-ii/13-variations/index.md
-source_hash: "8cb60594"
+source_hash: "641cab55"
 translator: agent
 reviewed_by: ""
 ---

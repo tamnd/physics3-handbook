@@ -56,7 +56,7 @@ Johann Bernoulli's way to the brachistochrone. The fall is cut into eight layers
 
 On a sunny day the road ahead looks wet, and the wet patch moves away as you drive. The air right above the asphalt is hot, so its density and its index are lower than in the air above. Take the air touching the road at \qty{45}{°C} and the air above a layer \qty{20}{cm} thick at \qty{25}{°C}. The index of air is $1 + 2.93\times 10^{-4}$ at \qty{0}{°C}, and $n - 1$ goes as the density, as $1/T$ at a fixed pressure. That gives $n - 1 = 2.684\times 10^{-4}$ above the layer and $2.516\times 10^{-4}$ at the road, a difference of only $\Delta n = 1.69\times 10^{-5}$.
 
-Let $n^2$ grow in proportion to the height across the layer, from $n_\text{road}^2$ at the road to $n_\text{top}^2$ at its top. Square @eq:var-ray-layers as $n^2 = C^2(1 + y'^2)$ and take $\mathrm{d}/\mathrm{d}x$ of both sides:
+Let $n^2$ grow evenly with the height across the layer, from $n_\text{road}^2$ at the road to $n_\text{top}^2$ at its top. Square @eq:var-ray-layers as $n^2 = C^2(1 + y'^2)$ and take $\mathrm{d}/\mathrm{d}x$ of both sides:
 $$ \frac{\mathrm{d}(n^2)}{\mathrm{d}y}\,y' = 2C^2y'y'' , \qquad y'' = \frac{n_\text{top}^2 - n_\text{road}^2}{2hC^2} \approx \frac{\Delta n}{h} . $$ {#eq:var-mirage-parabola}
 The bend is the same everywhere in the layer, so every ray in it is a parabola, like the path of a ball thrown in the air. For the road $y'' = \qty{8.4e-5}{m^{-1}}$, a curve of radius \qty{11.9}{km}.
 

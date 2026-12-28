@@ -17,7 +17,7 @@ Phương trình chỉ nói rằng biến phân bậc nhất bằng không, nên 
 :::
 
 ::: misconception mis:var-chain-parabola (Sợi xích treo có dạng parabol)
-Sợi xích dài \qty{2.0}{m} treo giữa hai cái đinh cách nhau \qty{1.5}{m} có dạng đường dây xích $a\cosh(x/a)$. Nó võng \qty{0.589}{m} và nghiêng $61{,}0^\circ$ tại hai cái đinh. Parabol cùng chiều dài võng \qty{0.600}{m} và rời hai cái đinh dưới góc $58{,}0^\circ$ (@sec:var-constraints). Ở phần đáy, hai đường gần như trùng nhau, nên Galileo đã nhầm. Parabol là hình dạng của dây cáp chịu tải phân bố đều theo phương ngang, như mặt cầu của cầu treo.
+Sợi xích dài \qty{2.0}{m} treo giữa hai cái đinh cách nhau \qty{1.5}{m} có dạng đường dây xích $a\cosh(x/a)$. Nó võng \qty{0.589}{m} và nghiêng $61{,}0^\circ$ tại hai cái đinh. Parabol cùng chiều dài võng \qty{0.600}{m} và rời hai cái đinh dưới góc $58{,}0^\circ$ (@sec:var-constraints). Ở phần đáy, hai đường gần như trùng nhau, nên Galileo đã nhầm. Parabol là hình dạng của dây cáp đỡ một tải trải đều theo phương ngang, như dây cáp đỡ mặt cầu treo.
 :::
 
 ::: misconception mis:var-light-chooses (Ánh sáng chọn đường đi, như thể nó biết trước điểm cuối)
