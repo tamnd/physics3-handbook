@@ -1,5 +1,5 @@
 source: content/Q1-modern-physics/volume.yaml
-source_hash: "71dce28c"
+source_hash: "fc414e1b"
 translator: agent
 reviewed_by: ""
 code: Q1
@@ -9,7 +9,7 @@ description: >-
 slug: modern-physics
 level: undergraduate
 year: 1
-budget: 662
+budget: 658
 prerequisites: [M2, E1]
 math3: []
 units: SI
