@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="178.78pt" viewBox="0 0 378.1 178.78">
 <!-- figure q2-09-ball from figs/Q2/q2-09-ball.py, function ball; fig:spn-ball -->
-<metadata id="m3-figure">{"name": "q2-09-ball", "source": "figs/Q2/q2-09-ball.py", "function": "ball", "labels": ["fig:spn-ball"], "sha256": "b721a9c393c7363b3560dfc5880a083576da34a32b563e9cf8dd5d61f2e2f93a", "sidecar": "b0a75be05c0938225f9d155db545273881af6271403c1e0ada643def6d6aa27d", "alt": "Picture a: a ball seen a little from above, with its equator and three axes. The upper pole is marked plus z and the lower pole minus z. An arrow from the centre points to a place in the upper half, 60 degrees from the upper pole and 45 degrees around from the axis x towards y. Dashed lines lead from its tip to the plane of the equator. Picture b: two clocks. The hand of the first is 0.87 long and points to the right. The hand of the second is 0.50 long and points up to the right at 45 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-ball", "source": "figs/Q2/q2-09-ball.py", "function": "ball", "labels": ["fig:spn-ball"], "sha256": "60d67cc8e2065363dbedfead875cf2f596ea5fe7f4b1073a6b362e961df276bf", "sidecar": "b0a75be05c0938225f9d155db545273881af6271403c1e0ada643def6d6aa27d", "alt": "Picture a: a ball seen a little from above, with its equator and three axes. The upper pole is marked plus z and the lower pole minus z. An arrow from the centre points to a place in the upper half, 60 degrees from the upper pole and 45 degrees around from the axis x towards y. Dashed lines lead from its tip to the plane of the equator. Picture b: two clocks. The hand of the first is 0.87 long and points to the right. The hand of the second is 0.50 long and points up to the right at 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -203,12 +203,12 @@
 <use xlink:href="#glyph-0-4" x="85.837" y="99.207"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="68.292" y="35.64"/>
-<use xlink:href="#glyph-0-6" x="70.125" y="35.64"/>
-<use xlink:href="#glyph-0-2" x="75.922" y="35.64"/>
+<use xlink:href="#glyph-0-5" x="69.734" y="26.247"/>
+<use xlink:href="#glyph-0-6" x="71.568" y="26.247"/>
+<use xlink:href="#glyph-0-2" x="77.364" y="26.247"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="79.974" y="35.64"/>
+<use xlink:href="#glyph-0-7" x="81.416" y="26.247"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="82.377" y="148.96"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.12pt" height="122.18pt" viewBox="0 0 374.12 122.18">
 <!-- figure q2-09-ex-bars from figs/Q2/q2-09-ex-bars.py, function ex_bars; fig:spn-ex-bars -->
-<metadata id="m3-figure">{"name": "q2-09-ex-bars", "source": "figs/Q2/q2-09-ex-bars.py", "function": "ex_bars", "labels": ["fig:spn-ex-bars"], "sha256": "2091c51f2bd45a0fe5671d731d1005a369e46ddf3ef9bf20ce8baee0a99d0d63", "sidecar": "e79ec434c05fa8eff05dc42008b745c0084579a071d388115a917cd69aa4fb53", "alt": "Three pictures with three bars each, for magnets along x, y and z. Beam A: 0.8, 0.9 and 0.5. Beam B: 0.8, 0.5 and 0.9. Beam C: 0.9, 0.5 and 0.9."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-ex-bars", "source": "figs/Q2/q2-09-ex-bars.py", "function": "ex_bars", "labels": ["fig:spn-ex-bars"], "sha256": "fd1631684254f7d822e265e487d861f8dd2b0e211e91ff35efec939c74ae33c3", "sidecar": "e79ec434c05fa8eff05dc42008b745c0084579a071d388115a917cd69aa4fb53", "alt": "Three pictures with three bars each, for magnets along x, y and z. Beam A: 0.8, 0.9 and 0.5. Beam B: 0.8, 0.5 and 0.9. Beam C: 0.9, 0.5 and 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,9 +84,6 @@
 <path clip-rule="nonzero" d="M 359 77 L 372.44 77 L 372.44 94 L 359 94 Z M 359 77 "/>
 </clipPath>
 </defs>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 22.34 -84.5 L 109.67 -84.5 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 22.34 -50.29 L 109.67 -50.29 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 22.34 -16.05 L 109.67 -16.05 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 22.34 -84.5 L 110.69 -84.5 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.993, 0, 0, -0.993, 103.875, 85.129)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 22.34 -84.5 L 22.34 -8.79 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
@@ -154,9 +151,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-7" x="67.814" y="114.272"/>
 </g>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 154.35 -84.5 L 241.68 -84.5 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 154.35 -50.29 L 241.68 -50.29 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 154.35 -16.05 L 241.68 -16.05 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 154.35 -84.5 L 242.71 -84.5 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.993, 0, 0, -0.993, 235.006, 85.129)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 154.35 -84.5 L 154.35 -8.79 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
@@ -224,9 +218,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-9" x="199.689" y="114.272"/>
 </g>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 286.33 -84.5 L 373.67 -84.5 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 286.33 -50.29 L 373.67 -50.29 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 286.33 -16.05 L 373.67 -16.05 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 286.33 -84.5 L 374.69 -84.5 " transform="matrix(0.993, 0, 0, -0.993, -4.537, 1.19)"/>
 <path fill="#1f2328" d="M 369.48 85.13 L 366.93 84.2 L 367.78 85.13 L 366.93 86.06 Z M 369.48 85.13 "/>
 <g clip-path="url(#clip-0)">

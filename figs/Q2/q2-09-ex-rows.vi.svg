@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.06pt" height="145.12pt" viewBox="0 0 297.06 145.12">
 <!-- figure q2-09-ex-rows from figs/Q2/q2-09-ex-rows.py, function ex_rows; fig:spn-ex-rows -->
-<metadata id="m3-figure">{"name": "q2-09-ex-rows", "source": "figs/Q2/q2-09-ex-rows.py", "function": "ex_rows", "labels": ["fig:spn-ex-rows"], "sha256": "c23b538d214690007d3b21e2adb20a979c7cee08311a1c5be982aea613cc8c29", "sidecar": "ac835ff0e68af599cc75a45a26beb3f4abbc778f9124a47adfeee026dd114af8", "alt": "Three curves against the angle beta from 0 to 180 degrees. Curve 1 starts at 0, rises to 0.25 at 90 degrees and falls back to 0. Curve 2 starts at 0.5, rises to 0.73 at 45 degrees, is back at 0.5 at 90 degrees and falls to 0. Curve 3 starts at 1 and falls all the way to 0, with 0.25 at 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-ex-rows", "source": "figs/Q2/q2-09-ex-rows.py", "function": "ex_rows", "labels": ["fig:spn-ex-rows"], "sha256": "3fe497386036a4130a34cb4515bd0c553d30bc15758ce9f4d066f38d7c2b6d08", "sidecar": "ac835ff0e68af599cc75a45a26beb3f4abbc778f9124a47adfeee026dd114af8", "alt": "Three curves against the angle beta from 0 to 180 degrees. Curve 1 starts at 0, rises to 0.25 at 90 degrees and falls back to 0. Curve 2 starts at 0.5, rises to 0.73 at 45 degrees, is back at 0.5 at 90 degrees and falls to 0. Curve 3 starts at 1 and falls all the way to 0, with 0.25 at 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -176,6 +176,6 @@
 <use xlink:href="#glyph-1-5" x="123.433" y="55.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="54.176" y="19.666"/>
+<use xlink:href="#glyph-1-6" x="65.785" y="33.607"/>
 </g>
 </svg>
