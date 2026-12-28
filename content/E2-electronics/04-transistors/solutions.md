@@ -33,6 +33,25 @@ title: Solutions
 4. No. At its threshold it carries only $\qty{1}{mA}$, by the definition. The model of @fig:trn-mosfet-curves, moved to a threshold of $\qty{2.1}{V}$, gives at most $\qty{57}{mA}$ at $\qty{2.5}{V}$, with $R_\mathrm{on}$ about $\qty{4}{Ω}$. The data sheet promises nothing there.
 :::
 
+::: answer chk:trn-bias
+1. $V_\mathrm{Th} = \qty{9.0}{V} \times 12/59 = \qty{1.83}{V}$ and $R_\mathrm{Th} = \qty{9.56}{kΩ}$. Then $I_\mathrm{C} \approx (\qty{1.83}{V} - \qty{0.65}{V})/(\qty{1.0}{kΩ} + \qty{9.56}{kΩ}/151) = \qty{1.1}{mA}$. The collector falls to $\qty{9.0}{V} - \qty{1.1}{mA} \times \qty{4.7}{kΩ} = \qty{3.8}{V}$, below the middle.
+2. The current is the voltage across $R_\mathrm{E}$ divided by $R_\mathrm{E}$. A change of $V_\mathrm{BE}$ comes off that voltage, so it should be a small part of it. With $\qty{100}{Ω}$ at $\qty{0.88}{mA}$ the emitter sits at only $\qty{88}{mV}$. A fall of $\qty{0.1}{V}$ in $V_\mathrm{BE}$ would raise it to $\qty{188}{mV}$ and the current more than twofold. The term $R_\mathrm{Th}/(\beta + 1)$ would also no longer be small beside $R_\mathrm{E}$.
+3. With one base resistor the current doubles, to $\qty{1.7}{mA}$. In @fig:trn-bias it rises from $\qty{0.88}{mA}$ to $\qty{0.90}{mA}$, by a factor of 1.03.
+:::
+
+::: answer chk:trn-small-signal
+1. At $\qty{0.10}{mA}$, $g_\mathrm{m} = \qty{3.9}{mS}$ and $r_\pi = 200/g_\mathrm{m} = \qty{51}{kΩ}$. At $\qty{10}{mA}$, $g_\mathrm{m} = \qty{0.39}{S}$ and $r_\pi = \qty{514}{Ω}$.
+2. The gain doubles, to about $-300$. The steady collector voltage would be $\qty{9.0}{V} - \qty{0.88}{mA} \times \qty{9.4}{kΩ} = \qty{0.76}{V}$, below the emitter, so the transistor saturates. The gain $I_\mathrm{C}R_\mathrm{C}/V_\mathrm{T}$ grows only with the steady drop across $R_\mathrm{C}$, and the supply limits that drop.
+3. An ideal battery keeps its voltage whatever its current, so its terminals carry no signal voltage. A battery with a large internal resistance turns the signal current into a signal voltage on the supply. That voltage reaches the divider and the other stages, and may even make a circuit oscillate. A large capacitor across the supply keeps it a short for signals.
+4. By less than 1 %. The gain is $-R_\mathrm{C}/(R_\mathrm{E} + 1/g_\mathrm{m})$, and $1/g_\mathrm{m}$ changes only from $\qty{30}{Ω}$ to $\qty{28}{Ω}$ beside $\qty{1.0}{kΩ}$. The model gives $-4.52$ and $-4.56$.
+:::
+
+::: answer chk:trn-limits
+1. $V = 4 \times 0.05 \times \qty{25.7}{mV} = \qty{5.1}{mV}$, and the output is $155 \times \qty{5.1}{mV} = \qty{0.80}{V}$.
+2. Down. The collector voltage is $V_\mathrm{CC} - I_\mathrm{C}R_\mathrm{C}$, so the larger rise of the current is a larger fall of the voltage. For $\qty{10}{mV}$ the collector falls by $\qty{1.9}{V}$ and rises by only $\qty{1.3}{V}$.
+3. The capacitor sees $1 + A$ times the voltage of the base. With a gain of 10 it acts as $11 \times \qty{4}{pF} = \qty{44}{pF}$, fourteen times less than $\qty{620}{pF}$. The corner is fourteen times higher.
+:::
+
 ## Exercises
 
 ::: answer exr:trn-law
@@ -164,4 +183,84 @@ Put $x = V_\mathrm{GS} - V_\mathrm{th}$. The slope of the lower part at $V_\math
 (b) $x = \qty{2.4}{V}$, so $K = 1/(2 \times \qty{1.8}{Ω} \times \qty{2.4}{V}) = \qty{0.116}{A/V^2}$. The flat part is $Kx^2 = 0.116 \times 2.4^2 = \qty{0.67}{A}$. The model of @fig:trn-mosfet-curves gives $\qty{604}{mA}$ at $\qty{4.5}{V}$, 10 % less, because its current grows less steeply at large currents.
 
 (c) Now $x = \qty{0.3}{V}$ and $R_\mathrm{on} = 1/(2 \times 0.116 \times 0.3) = \qty{14}{Ω}$. With the LED at $\qty{1.76}{V}$, the current would be $(\qty{5.0}{V} - \qty{1.76}{V})/(\qty{330}{Ω} + \qty{14}{Ω}) = \qty{9.4}{mA}$. But the flat part is only $Kx^2 = \qty{10.4}{mA}$, so the channel is near its bend, and its resistance there is larger than $R_\mathrm{on}$. Solving the lower law with the line of the resistor gives $V_\mathrm{DS} = \qty{0.20}{V}$ and $\qty{9.2}{mA}$. The LED stays on, but with little margin. This simple model is more pessimistic than the model of the figure.
+:::
+
+::: answer exr:trn-bias-design
+(a) $\qty{1.2}{kΩ}$. (b) $\qty{5.6}{kΩ}$. (c) $R_\mathrm{Th} = \qty{12}{kΩ}$, $V_\mathrm{Th} = \qty{1.93}{V}$; $R_1 = \qty{82}{kΩ}$, $R_2 = \qty{15}{kΩ}$. (d) $\qty{0.90}{mA}$, $\qty{0.93}{mA}$ and $\qty{0.97}{mA}$; the collector at $\qty{7.0}{V}$, $\qty{6.8}{V}$ and $\qty{6.6}{V}$.
+:::
+
+::: solution exr:trn-bias-design
+(a) $R_\mathrm{E} = \qty{1.2}{V}/\qty{1.0}{mA} = \qty{1.2}{kΩ}$, with $I_\mathrm{E} \approx I_\mathrm{C}$.
+
+(b) The edge of saturation is at $\qty{1.4}{V}$, so the collector should sit at $(\qty{12}{V} + \qty{1.4}{V})/2 = \qty{6.7}{V}$. Then $R_\mathrm{C} = \qty{5.3}{V}/\qty{1.0}{mA} = \qty{5.3}{kΩ}$, and the nearest value is $\qty{5.6}{kΩ}$.
+
+(c) $R_\mathrm{Th} = 100 \times \qty{1.2}{kΩ}/10 = \qty{12}{kΩ}$. The base current is $\qty{1.0}{mA}/150 = \qty{6.7}{\mu A}$, so $V_\mathrm{Th} = \qty{1.2}{V} + \qty{0.65}{V} + \qty{6.7}{\mu A} \times \qty{12}{kΩ} = \qty{1.93}{V}$. From $R_\mathrm{Th} = R_1R_2/(R_1 + R_2)$ and $V_\mathrm{Th} = V_\mathrm{CC}R_2/(R_1 + R_2)$ follow $R_1 = R_\mathrm{Th}V_\mathrm{CC}/V_\mathrm{Th} = \qty{75}{kΩ}$ and $R_2 = R_\mathrm{Th}V_\mathrm{CC}/(V_\mathrm{CC} - V_\mathrm{Th}) = \qty{14.3}{kΩ}$. $R_2$ rounds to $\qty{15}{kΩ}$, and the same $V_\mathrm{Th}$ then needs $R_1 = \qty{78}{kΩ}$, so $\qty{82}{kΩ}$.
+
+(d) Now $V_\mathrm{Th} = \qty{12}{V} \times 15/97 = \qty{1.86}{V}$ and $R_\mathrm{Th} = \qty{12.7}{kΩ}$. For $\beta = 150$, @eq:trn-bias gives $I_\mathrm{E} = \qty{1.21}{V}/(\qty{1.2}{kΩ} + \qty{0.084}{kΩ}) = \qty{0.94}{mA}$, so $I_\mathrm{C} = \qty{0.93}{mA}$ and the collector sits at $\qty{12}{V} - \qty{0.93}{mA} \times \qty{5.6}{kΩ} = \qty{6.8}{V}$. For 100 and 300 the same steps give $\qty{0.90}{mA}$ and $\qty{0.97}{mA}$. The rounding lowered the current by 7 %, which is harmless. The spread of $\beta$ moves it by 7 % from end to end.
+:::
+
+::: answer exr:trn-input-resistance
+(c) The input resistance is $\qty{5.0}{kΩ}$, $\qty{5.8}{kΩ}$ and $\qty{6.8}{kΩ}$; the gain is $-36.7$, $-36.8$ and $-36.9$. The input resistance depends on $\beta$, the gain hardly.
+:::
+
+::: hint exr:trn-input-resistance
+The current $i_\mathrm{b}$ into the base and the current $\beta i_\mathrm{b}$ of the source both flow out through $R_\mathrm{E}$. Write $v_\mathrm{in}$ round the loop of the base and the emitter.
+:::
+
+::: solution exr:trn-input-resistance
+(a) The current of the base flows through $r_\pi$, so $v_\mathrm{be} = i_\mathrm{b}r_\pi$, and the source carries $g_\mathrm{m}v_\mathrm{be} = \beta i_\mathrm{b}$. Both leave through $R_\mathrm{E}$, which carries $(\beta + 1)i_\mathrm{b}$. Round the loop, $v_\mathrm{in} = i_\mathrm{b}r_\pi + (\beta + 1)i_\mathrm{b}R_\mathrm{E}$. So the base has the input resistance $v_\mathrm{in}/i_\mathrm{b} = r_\pi + (\beta + 1)R_\mathrm{E}$. The emitter resistor looks $\beta + 1$ times larger from the base.
+
+(b) The output is $v_\mathrm{out} = -\beta i_\mathrm{b}R_\mathrm{C}$, and with (a)
+$$ A = -\frac{\beta R_\mathrm{C}}{r_\pi + (\beta + 1)R_\mathrm{E}} = -\frac{R_\mathrm{C}}{1/g_\mathrm{m} + R_\mathrm{E}(\beta + 1)/\beta} , $$
+since $r_\pi/\beta = 1/g_\mathrm{m}$. For large $\beta$ this is @eq:trn-degen.
+
+(c) $g_\mathrm{m} = \qty{0.947}{mA}/\qty{25.69}{mV} = \qty{36.9}{mS}$. For $\beta = 150$, $r_\pi = \qty{4.07}{kΩ}$ and the base has $\qty{4.07}{kΩ} + 151 \times \qty{100}{Ω} = \qty{19.2}{kΩ}$. With the divider of $\qty{8.25}{kΩ}$ in parallel, the stage has $\qty{5.8}{kΩ}$. The gain is $-150 \times \qty{4.7}{kΩ}/\qty{19.2}{kΩ} = -36.8$. For $\beta = 100$ the base has $\qty{12.8}{kΩ}$, the stage $\qty{5.0}{kΩ}$, and the gain is $-36.7$. For $\beta = 300$ they are $\qty{38.2}{kΩ}$, $\qty{6.8}{kΩ}$ and $-36.9$. The input resistance changes by a third, the gain by half a percent.
+:::
+
+::: answer exr:trn-mic-distortion
+(a) About 5 %, with an output of $\qty{0.78}{V}$. (b) An output of $\qty{0.19}{V}$; the bypassed stage would have 1.2 % there, and the degenerated one about 0.25 %.
+:::
+
+::: solution exr:trn-mic-distortion
+(a) By @eq:trn-hd2, $\mathrm{HD}_2 \approx \qty{5}{mV}/(4 \times \qty{25.7}{mV}) = 4.9 \%$. The output is $155 \times \qty{5}{mV} = \qty{0.78}{V}$.
+
+(b) The output is $37 \times \qty{5}{mV} = \qty{0.19}{V}$. The bypassed stage gives that output from $\qty{0.19}{V}/155 = \qty{1.2}{mV}$, with $\qty{1.2}{mV}/\qty{103}{mV} = 1.2 \%$. The degenerated stage has about $1.2 \%/4.7 = 0.25 \%$. The model of @fig:trn-distortion gives 0.22 %. The degenerated stage gives a quarter of the output, with a twentieth of the distortion of (a).
+:::
+
+::: answer exr:trn-pickup
+(a) About $\qty{6.7}{MHz}$. (b) 5.5 %; about $\qty{0.19}{MHz}$. (c) About 360. The loss of signal in (b) matters far more.
+:::
+
+::: solution exr:trn-pickup
+(a) The capacitance acts as $(1 + 28) \times \qty{4}{pF} = \qty{116}{pF}$. It sees $\qty{212}{Ω} \parallel \qty{5.8}{kΩ} = \qty{204}{Ω}$, so the corner is $1/(2\pi \times \qty{204}{Ω} \times \qty{116}{pF}) = \qty{6.7}{MHz}$.
+
+(b) The pickup and the stage form a divider: $\qty{5.8}{kΩ}/(\qty{100}{kΩ} + \qty{5.8}{kΩ}) = 5.5 \%$. The capacitance acts as $38 \times \qty{4}{pF} = \qty{152}{pF}$, and it sees $\qty{100}{kΩ} \parallel \qty{5.8}{kΩ} = \qty{5.45}{kΩ}$. The corner is $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{152}{pF}) = \qty{0.19}{MHz}$.
+
+(c) A corner of $\qty{20}{kHz}$ needs $1/(2\pi \times \qty{5.45}{kΩ} \times \qty{20}{kHz}) = \qty{1.46}{nF}$, which is $365 \times \qty{4}{pF}$. So the gain would be about 360. The stage throws away 95 % of the signal of the pickup before any gain. A guitar needs an input resistance of about a megohm. A single common-emitter stage cannot give it, and an op-amp of Chapter 5 can.
+:::
+
+::: answer exr:trn-lab-corner
+(a) 28.0. (b) About $\qty{65}{Hz}$. (c) About $\qty{22}{\mu F}$. (d) About 3.8.
+:::
+
+::: solution exr:trn-lab-corner
+(a) The mean of 28.1, 27.9, 28.0, 28.2 and 28.0 is 28.0.
+
+(b) The target is $28.0/\sqrt2 = 19.8$. It lies between 17.2 at $\qty{50}{Hz}$ and 20.5 at $\qty{70}{Hz}$. On a log scale, $f = \qty{50}{Hz} \times 1.4^{(19.8 - 17.2)/(20.5 - 17.2)} = \qty{65}{Hz}$. The model of the stage gives $\qty{64.5}{Hz}$.
+
+(c) $R = \qty{820}{Ω} \parallel \qty{127}{Ω} = \qty{110}{Ω}$, so $C = 1/(2\pi \times \qty{110}{Ω} \times \qty{65}{Hz}) = \qty{22}{\mu F}$. This is the part on the breadboard. A real electrolytic capacitor may be 20 % off, and a lab record shows it here.
+
+(d) With the bypass open, the emitter has $\qty{920}{Ω}$, and the gain is $\qty{3.57}{kΩ}/(\qty{27}{Ω} + \qty{920}{Ω}) = 3.8$. The record at $\qty{20}{Hz}$, 8.9, is still on its way down.
+:::
+
+::: answer exr:trn-battery-power
+(a) $\qty{1.1}{mA}$; about 450 hours. (b) $\qty{10}{mW}$ and $\qty{3.4}{mW}$. (c) $\qty{2.5}{\mu W}$ and $\qty{9.3}{nW}$, a ratio of about 270. It comes from the battery.
+:::
+
+::: solution exr:trn-battery-power
+(a) The divider takes $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, and the collector $\qty{0.95}{mA}$. Together $\qty{1.1}{mA}$, so $\qty{500}{mAh}$ lasts $\qty{500}{mAh}/\qty{1.1}{mA} = 450$ hours, nearly three weeks.
+
+(b) The battery gives $\qty{9.0}{V} \times \qty{1.1}{mA} = \qty{10}{mW}$. The transistor has $V_\mathrm{CE} = \qty{4.5}{V} - \qty{0.88}{V} = \qty{3.6}{V}$, and takes $\qty{3.6}{V} \times \qty{0.95}{mA} = \qty{3.4}{mW}$.
+
+(c) A sine of peak $V$ gives $V^2/(2R)$. The output is $(\qty{0.29}{V})^2/(2 \times \qty{16.7}{kΩ}) = \qty{2.5}{\mu W}$, and the input $(\qty{10.4}{mV})^2/(2 \times \qty{5.8}{kΩ}) = \qty{9.3}{nW}$. The ratio is about 270. The signal at the base does not supply the output: it only steers the current of the battery. A four-thousandth of the $\qty{10}{mW}$ of the battery reaches the load as signal; the rest becomes heat.
 :::

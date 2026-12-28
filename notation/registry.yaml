@@ -3790,6 +3790,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the voltage gain of a stage, $v_\mathrm{out}/v_\mathrm{in}$'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'a quantity that can be measured'
@@ -12224,6 +12227,26 @@ symbols:
     macro: 'V_\mathrm{th}'
     meaning: 'the threshold voltage of a MOSFET'
     concept: threshold-voltage
+    volume: E2
+  - latex: 'g_\mathrm{m}'
+    macro: 'g_\mathrm{m}'
+    meaning: 'the transconductance, $I_\mathrm{C}/V_\mathrm{T}$'
+    concept: transconductance
+    volume: E2
+  - latex: 'r_\pi'
+    macro: 'r_\pi'
+    meaning: 'the small-signal resistance of the base, $\beta/g_\mathrm{m}$'
+    concept: transconductance
+    volume: E2
+  - latex: 'r_\mathrm{o}'
+    macro: 'r_\mathrm{o}'
+    meaning: 'the small-signal output resistance from the Early effect'
+    concept: transconductance
+    volume: E2
+  - latex: '\mathrm{HD}_2'
+    macro: '\mathrm{HD}_2'
+    meaning: 'the second-harmonic distortion'
+    concept: harmonic-distortion
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

@@ -1416,6 +1416,11 @@ threshold voltage of a MOSFET: điện áp ngưỡng của MOSFET
 current gain of a bipolar transistor: hệ số khuếch đại dòng điện của tranzito lưỡng cực
 drain current of a MOSFET: dòng điện cực máng của MOSFET
 saturation current of a transistor: dòng điện bão hoà của tranzito
+transconductance of a transistor: hỗ dẫn của tranzito
+small-signal resistance of the base of a bipolar transistor: điện trở tín hiệu nhỏ của cực gốc của tranzito lưỡng cực
+small-signal output resistance of a transistor: điện trở ra tín hiệu nhỏ của tranzito
+voltage gain of a stage: hệ số khuếch đại điện áp của một tầng
+second-harmonic distortion: độ méo hoạ âm bậc hai
 tick of a light clock in its own frame: nhịp của đồng hồ ánh sáng trong hệ quy chiếu của nó
 tick of a moving light clock by the clocks of the platform: nhịp của đồng hồ ánh sáng chuyển động theo các đồng hồ của sân ga
 
