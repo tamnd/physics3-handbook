@@ -1,0 +1,5 @@
+# The labels of figs/R1/r1-09-compton.py in Vietnamese.
+'17.4 keV': '17,4 keV'
+'662 keV': '662 keV'
+'10 MeV': '10 MeV'
+'A graph with the scattering angle across, from 0 to 180 degrees, and the share of its energy that the photon keeps up, from 0 to 1. Three curves start together at 1 for an angle of 0. The curve for 17.4 keV stays near the top and ends at 0.94 at 180 degrees. The curve for 662 keV falls to 0.44 at 90 degrees, marked by a dotted vertical line, and ends at 0.28. The curve for 10 MeV falls steeply, below 0.2 by 40 degrees, and ends near 0.02.': 'Một đồ thị với góc tán xạ nằm ngang, từ 0 đến 180 độ, và phần năng lượng mà photon giữ lại hướng lên, từ 0 đến 1. Ba đường cong cùng bắt đầu ở 1 khi góc bằng 0. Đường cong của 17,4 keV ở gần đỉnh và kết thúc ở 0,94 tại 180 độ. Đường cong của 662 keV giảm xuống 0,44 tại 90 độ, nơi có một đường thẳng đứng chấm chấm, và kết thúc ở 0,28. Đường cong của 10 MeV giảm nhanh, xuống dưới 0,2 khi góc mới tới 40 độ, và kết thúc gần 0,02.'
