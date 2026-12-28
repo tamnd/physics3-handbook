@@ -76,7 +76,7 @@ You can also treat the cut square as a missing mass. The cut card and the square
 
 So the centre of mass moves \qty{1.4}{cm} toward the upright and \qty{0.6}{cm} up, about \qty{1.5}{cm} in all. It is still in the gap, on the paper square, so the same square carries the new lines. Hole 2 goes with the cut square, so step 12 uses a new hole 4 at (15, 2) cm. The lines from holes 1 and 4 meet at \qty{49}{°}, a clear angle. A simulated test of this step put their crossing at (5.0, 7.0) cm, @fig:cmo-shape. In the moving version, you can change the size of the cut square and watch the centre and the lines move.
 
-::: figure fig:cmo-shape {fig=s15-08-shape interactive=cmo-shape width=0.8}
+::: figure fig:cmo-shape {fig=s15-08-shape interactive=cmo-shape width=0.6}
 The card L with a square cut off the end of its foot. The cut square is dashed, and the old centre of mass is a hollow dot. Look at the two plumb lines from holes 1 and 4: they cross at the new centre of mass, in the gap.
 :::
 

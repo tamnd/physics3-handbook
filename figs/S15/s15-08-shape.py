@@ -25,7 +25,7 @@ def ray(h, g, past=3.0):
     return h, (g[0] + past * dx / n, g[1] + past * dy / n)
 
 
-@figure("s15-08-shape", size=(3.4, 2.6), alt=ALT)
+@figure("s15-08-shape", size=(3.0, 3.0), alt=ALT)
 def shape(a):
     a.polygon(outline(CUT), fill="light", color="ink", width=style.VECTOR)
     x0 = L_L - CUT
@@ -36,7 +36,7 @@ def shape(a):
     a.label((23.5, 0), "x", pos="right")
     a.label((0, 23.0), "y", pos="above")
     a.label((0, 0), "O", pos="below left", math=False, gap=3)
-    for k, pos in ((1, "right"), (4, "above")):
+    for k, pos in ((1, "right"), (4, "below")):
         h = HOLES_CUT[k]
         p, q = ray(h, G_CUT)
         a.segment(p, q, color="accent", width=style.CTRL, dash="dashed")

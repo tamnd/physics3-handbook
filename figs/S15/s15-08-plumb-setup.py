@@ -74,14 +74,14 @@ def plumb_setup(a, b):
     a.segment((0.0, 0.0), (0.0, NUT_Y + 0.75), color="ink", width=style.CTRL)
     nut_front(a, 0.0, NUT_Y)
     a.text((0.9, NUT_Y), "nut", pos="right")
-    a.text((0.3, top - 5.0), "thread", pos="right")
     segs = paper_segments(HOLES[2], tuple(_v / np.linalg.norm(_v)), [OUTLINE, PATCH_POLY])
     far = segs[-1][1]
     for p in (turn(segs[0][0]), turn(far)):
         y = top - 4.5 if p[1] > top else p[1] + 1.2
         a.point((0.0, y), r=1.3)
     a.point((0.0, 0.0), r=1.6)
-    a.text((-R_CORK, -0.5), "pin", pos="left")
+    a.text((R_CORK + 0.7, 0.2), "pin", pos="right")
+    a.text((0.4, (turn(far)[1] + NUT_Y) / 2), "thread", pos="right")
     # (b) seen from the side: the table edge at x = 0, the cork, the pin, the card edge-on, the thread
     b.polygon([(-7.0, top), (0.0, top), (0.0, top - 3.0), (-7.0, top - 3.0)], fill="light", color="muted",
               width=style.CTRL)
