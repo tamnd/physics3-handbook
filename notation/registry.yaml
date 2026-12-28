@@ -9732,6 +9732,10 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the coefficient of the line at $\omega_n$'
+  - latex: 'c_k'
+    macro: 'c_k'
+    meaning: 'the coefficient of the power $k$ in a series'
+    volume: Q2
   - latex: '\sigma_n'
     macro: '\sigma_n'
     meaning: 'the factor of the harmonic $n$ in a smooth filter'
