@@ -1,7 +1,7 @@
 ---
 title: Trạng thái biến đổi ra sao
 source: content/Q2-quantum-mechanics/05-the-formalism/08-brk-time.md
-source_hash: "894bfb4e"
+source_hash: "3f5d17f2"
 translator: agent
 reviewed_by: ""
 ---

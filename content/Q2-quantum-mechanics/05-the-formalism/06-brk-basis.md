@@ -61,11 +61,11 @@ Now ask on which side the nitrogen atom is, with $+1$ for above and $-1$ for bel
 An electric field $\mathcal{E}$ makes the two questions compete. The nitrogen end of the molecule is a little negative, so the molecule is a dipole with $d = \qty{4.92e-30}{C.m}$ [@shimizu1970]. We hold its axis along the field. Then the two places get the energies $E_0 + d\mathcal{E}$ and $E_0 - d\mathcal{E}$ on the diagonal. The determinant condition @eq:brk-det gives the levels
 $$ E = E_0 \pm \sqrt{(\Delta/2)^2 + (d\mathcal{E})^2} . $$ {#eq:brk-ammonia-field}
 
+@fig:brk-ammonia shows what follows. Without a field both states sit half above and half below. In a weak field the levels hardly move. At $\qty{1.6}{MV/m}$ the two terms under the root are equal. In a much stronger field the nitrogen atom of the lower state sits on one side. The levels then follow the straight lines of a fixed dipole. A real molecule also turns in space, which makes the effect of a field smaller.
+
 ::: figure fig:brk-ammonia {fig=q2-05-ammonia width=1}
 Ammonia in an electric field along its axis. (a) The two levels, measured from $E_0$. The dashed lines are the energies of the two places without tunnelling. (b) The probability to find the nitrogen atom on its favourable side, in the lower state. The molecule goes from the basis of the energy to the basis of the places.
 :::
-
-@fig:brk-ammonia shows what follows. Without a field both states sit half above and half below. In a weak field the levels hardly move. At $\qty{1.6}{MV/m}$ the two terms under the root are equal. In a much stronger field the nitrogen atom of the lower state sits on one side. The levels then follow the straight lines of a fixed dipole. A real molecule also turns in space, which makes the effect of a field smaller.
 
 The upper level rises with the field, and the lower one falls. Take a field that is weak on an axis and grows outwards. It pushes molecules in the upper state towards the axis and pulls the others away. In 1954 James Gordon, Herbert Zeiger and Charles Townes sorted a beam of ammonia like this. The sorted molecules made a steady radio wave of their own, in the first maser [@gordon1954].
 

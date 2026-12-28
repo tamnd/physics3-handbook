@@ -67,7 +67,7 @@ Nothing has clicked, and yet the state has changed. Silence is an answer too. Ta
 
 Now we collect what the chapter has found. The last rule is the Schrödinger equation of the first chapters, and @sec:brk-time writes it in the new language.
 
-::: law law:brk-rules (The rules of quantum mechanics)
+::: law law:brk-rules (The rules of quantum mechanics) {evidence=lab:brk-films}
 1. *State.* The state of a system is a ket $\lvert\psi\rangle$ of length 1. A common phase factor makes no difference.
 2. *Quantity.* Each quantity $A$ that can be measured has a Hermitian operator $\hat{A}$.
 3. *Result.* A measurement of $A$ gives one of the eigenvalues $a_n$ of $\hat{A}$, and nothing else.

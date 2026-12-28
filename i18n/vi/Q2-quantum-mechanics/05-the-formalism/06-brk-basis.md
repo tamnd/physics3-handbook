@@ -1,7 +1,7 @@
 ---
 title: Đổi cơ sở
 source: content/Q2-quantum-mechanics/05-the-formalism/06-brk-basis.md
-source_hash: "3c392813"
+source_hash: "3970c907"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,11 +65,11 @@ Bây giờ hãy hỏi nguyên tử nitơ ở phía nào, với $+1$ cho phía tr
 Một điện trường $\mathcal{E}$ khiến hai câu hỏi tranh nhau. Đầu nitơ của phân tử hơi âm, nên phân tử là một lưỡng cực có $d = \qty{4.92e-30}{C.m}$ [@shimizu1970]. Ta giữ trục của nó dọc theo điện trường. Khi đó, hai vị trí có các năng lượng $E_0 + d\mathcal{E}$ và $E_0 - d\mathcal{E}$ trên đường chéo. Điều kiện định thức @eq:brk-det cho các mức
 $$ E = E_0 \pm \sqrt{(\Delta/2)^2 + (d\mathcal{E})^2} . $$ {#eq:brk-ammonia-field}
 
+@fig:brk-ammonia cho thấy hệ quả. Khi không có điện trường, cả hai trạng thái đều có một nửa ở trên và một nửa ở dưới. Trong điện trường yếu, các mức hầu như không nhúc nhích. Ở $\qty{1.6}{MV/m}$, hai số hạng dưới dấu căn bằng nhau. Trong điện trường mạnh hơn nhiều, nguyên tử nitơ của trạng thái dưới nằm hẳn về một phía. Khi đó các mức đi theo những đường thẳng của một lưỡng cực cố định. Phân tử thật còn quay trong không gian, và vì thế tác dụng của điện trường nhỏ hơn.
+
 ::: figure fig:brk-ammonia {fig=q2-05-ammonia width=1}
 Amoniac trong một điện trường dọc theo trục của nó. (a) Hai mức, tính từ $E_0$. Các đường đứt nét là năng lượng của hai vị trí khi không có hiệu ứng đường hầm. (b) Xác suất tìm thấy nguyên tử nitơ ở phía có lợi, trong trạng thái dưới. Phân tử đi từ cơ sở của năng lượng sang cơ sở của vị trí.
 :::
-
-@fig:brk-ammonia cho thấy hệ quả. Khi không có điện trường, cả hai trạng thái đều có một nửa ở trên và một nửa ở dưới. Trong điện trường yếu, các mức hầu như không nhúc nhích. Ở $\qty{1.6}{MV/m}$, hai số hạng dưới dấu căn bằng nhau. Trong điện trường mạnh hơn nhiều, nguyên tử nitơ của trạng thái dưới nằm hẳn về một phía. Khi đó các mức đi theo những đường thẳng của một lưỡng cực cố định. Phân tử thật còn quay trong không gian, và vì thế tác dụng của điện trường nhỏ hơn.
 
 Mức trên đi lên theo điện trường, còn mức dưới đi xuống. Hãy lấy một điện trường yếu ở trên trục và mạnh dần ra phía ngoài. Nó đẩy những phân tử ở trạng thái trên về phía trục và kéo những phân tử kia ra xa. Năm 1954, James Gordon, Herbert Zeiger và Charles Townes phân loại một chùm amoniac theo cách ấy. Các phân tử được chọn tự phát ra một sóng vô tuyến đều đặn, trong chiếc maser đầu tiên [@gordon1954].
 

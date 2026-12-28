@@ -10,7 +10,7 @@ Chapter 1 gave the Schrödinger equation for a wave function. In the language of
 $$ i\hbar\,\frac{\mathrm{d}}{\mathrm{d}t}\,\lvert\psi\rangle = \hat{H}\,\lvert\psi\rangle . $$ {#eq:brk-time}
 The operator $\hat{H}$ of the energy is called the **Hamiltonian operator**. It has two jobs. Its eigenvalues are the energies that a measurement can give, and it tells every state how to move. In the basis of the places you get the old equation back. For a photon or for ammonia you get two equations for two numbers.
 
-You know the solution in the basis of the energies. There each component turns at its own pace, $c_n(t) = c_n\,e^{-iE_nt/\hbar}$. In the last but one section we learned to write such a rule as an operator. It is a function of $\hat{H}$:
+You know the solution in the basis of the energies. There each component turns at its own pace, $c_n(t) = c_n\,e^{-iE_nt/\hbar}$. In @sec:brk-basis we learned to write such a rule as an operator. It is a function of $\hat{H}$:
 $$ \lvert\psi(t)\rangle = \hat{U}(t)\,\lvert\psi(0)\rangle , \qquad \hat{U}(t) = \sum_n e^{-iE_nt/\hbar}\,\lvert E_n\rangle\langle E_n\rvert = e^{-i\hat{H}t/\hbar} . $$ {#eq:brk-evolution}
 So here is a recipe for every system that does not change in time. Find the eigenvectors of $\hat{H}$, write the start as a sum of them, and let the hands turn.
 

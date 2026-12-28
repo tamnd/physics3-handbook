@@ -1,7 +1,7 @@
 ---
 title: Phép đo làm gì
 source: content/Q2-quantum-mechanics/05-the-formalism/05-brk-measurement.md
-source_hash: "4fe19479"
+source_hash: "d4ddb6ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Không có tiếng tách nào, thế mà trạng thái đã thay đổi. Im lặ
 
 Bây giờ ta gom lại những gì chương này đã tìm ra. Quy tắc cuối cùng là phương trình Schrödinger của các chương đầu, và @sec:brk-time viết nó bằng ngôn ngữ mới.
 
-::: law law:brk-rules (Các quy tắc của cơ học lượng tử)
+::: law law:brk-rules (Các quy tắc của cơ học lượng tử) {evidence=lab:brk-films}
 1. *Trạng thái.* Trạng thái của một hệ là một ket $\lvert\psi\rangle$ có độ dài 1. Một thừa số pha chung không tạo ra khác biệt nào.
 2. *Đại lượng.* Mỗi đại lượng $A$ đo được có một toán tử Hermite $\hat{A}$.
 3. *Kết quả.* Một phép đo $A$ cho một trong các giá trị riêng $a_n$ của $\hat{A}$, và không cho gì khác.
