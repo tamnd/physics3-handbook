@@ -76,7 +76,7 @@ The Z shows the same thing for electrons. Its rest energy is \qty{91.188}{GeV} [
 The energy $E_\mathrm{cm}$ in the centre-of-momentum frame against the kinetic energy of each proton beam, both on logarithmic axes. The upper line is a collider of two equal beams. The lower line is a beam on protons at rest. The dashed line marks $4 m_\mathrm{p} c^2 = \qty{3.753}{GeV}$, the threshold of the antiproton: the collider crosses it at \qty{0.938}{GeV}, the fixed target at \qty{5.63}{GeV}. The dots mark the Bevatron at \qty{6.2}{GeV} and the Large Hadron Collider of 2011 at \qty{3.5}{TeV}.
 :::
 
-Fixed targets are still in use. A block of metal holds far more nuclei in the path of a beam than a second beam does, so the collisions are many more. Beams of antiprotons, kaons, muons and neutrinos are made by striking targets with protons. The choice depends on what the experiment needs: the highest $E_\mathrm{cm}$, or the most collisions.
+Fixed targets are still in use. A block of metal holds far more nuclei in the path of a beam than a second beam does, so the collisions are many more. Beams of antiprotons, kaons, muons and neutrinos are made by sending protons onto targets. The choice depends on what the experiment needs: the highest $E_\mathrm{cm}$, or the most collisions.
 
 ::: check chk:cld-thresholds
 1. An electron and a positron collide head-on, each with the energy \qty{1}{GeV}. What is $E_\mathrm{cm}$? What invariant mass is available for new particles?

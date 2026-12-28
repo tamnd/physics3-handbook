@@ -1,7 +1,7 @@
 ---
 title: "Ngưỡng phản ứng: phản proton, bia cố định và máy va chạm"
 source: content/R1-special-relativity/09-collisions-and-decays/03-cld-thresholds.md
-source_hash: "de176705"
+source_hash: "dc52a25d"
 translator: agent
 reviewed_by: ""
 ---

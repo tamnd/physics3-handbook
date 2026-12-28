@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:cld-ready
-1. $E = 2 + 0.938272 = \qty{2.93827}{GeV}$, and $pc = \sqrt{2.93827^2 - 0.938272^2} = \qty{2.78444}{GeV}$, so $p = \qty{2.784}{GeV}/c$.
+1. $E = 2 + 0.938272 = \qty{2.93827}{GeV}$, and $pc = \sqrt{2.93827^2 - 0.938272^2} = \qty{2.78443}{GeV}$, so $p = \qty{2.784}{GeV}/c$.
 2. $mc^2 = \sqrt{25 - 9} = \qty{4}{GeV}$, so $m = \qty{4}{GeV}/c^2$.
 3. $\gamma = 1.25$, so $E' = 1.25\,(10 - 0.6 \times 8) = \qty{6.5}{GeV}$ and $p'_x c = 1.25\,(8 - 0.6 \times 10) = \qty{2.5}{GeV}$. In both frames $(mc^2)^2 = 100 - 64 = 42.25 - 6.25 = 36$, so $mc^2 = \qty{6}{GeV}$.
 4. The total energy is \qty{2}{MeV}. The momenta are equal and opposite, so the total momentum is zero.
@@ -13,7 +13,7 @@ title: Solutions
 
 ::: answer chk:cld-invariant-mass
 1. By @eq:cld-two-photons, $(Mc^2)^2 = 2 \times 100 \times 50 \times 0.5 = 5000$, so $Mc^2 = \qty{70.71}{MeV}$. At $180°$ the bracket is 2, and $Mc^2 = \sqrt{20000} = \qty{141.42}{MeV}$.
-2. The positron has $E = \qty{1.511}{MeV}$ and $pc = \sqrt{1.511^2 - 0.511^2} = \qty{1.42197}{MeV}$. The total energy is \qty{2.022}{MeV}, so $(Mc^2)^2 = 2.022^2 - 1.42197^2 = 2.06648$ and $Mc^2 = \qty{1.4375}{MeV}$. The frame moves at $1.42197/2.022 = 0.7032$ times $c$.
+2. The positron has $E = \qty{1.511}{MeV}$ and $pc = \sqrt{1.511^2 - 0.511^2} = \qty{1.42197}{MeV}$. The total energy is \qty{2.022}{MeV}, so $(Mc^2)^2 = 2.022^2 - 1.42197^2 = 2.06649$ and $Mc^2 = \qty{1.4375}{MeV}$. The frame moves at $1.42197/2.022 = 0.7032$ times $c$.
 3. Two photons that do not fly in the same direction have an invariant mass. A neutral pion at rest gives two photons of \qty{67.49}{MeV} that fly apart, and their invariant mass is \qty{134.98}{MeV}, the mass of the pion.
 :::
 
@@ -44,9 +44,9 @@ By @eq:cld-two-photons, $1 - \cos\theta = (Mc^2)^2/2E_1E_2 = 134.977^2/(2 \times
 :::
 
 ::: solution exr:cld-jpsi-event
-(a) The total energy is $E = \qty{11.3960}{GeV}$, and the total momentum times $c$ is $(0.3017, -8.8136, -6.5180)$ GeV. Its square is $|\mathbf{p}c|^2 = 0.0910 + 77.6795 + 42.4843 = 120.2549$ GeV². With $E^2 = 129.8688$ GeV², @eq:cld-invariant-mass gives $(Mc^2)^2 = 9.6139$ GeV² and $Mc^2 = \qty{3.1006}{GeV}$. The column gives \qty{3.1004}{GeV}. The difference comes from the rounding of the energies and momenta to 0.1 MeV in the file.
+(a) The total energy is $E = \qty{11.3960}{GeV}$, and the total momentum times $c$ is $(0.3017, -8.8136, -6.5180)$ GeV. Its square is $|\mathbf{p}c|^2 = 0.0910 + 77.6795 + 42.4843 = 120.2548$ GeV². With $E^2 = 129.8688$ GeV², @eq:cld-invariant-mass gives $(Mc^2)^2 = 9.6140$ GeV² and $Mc^2 = \qty{3.1006}{GeV}$. The column gives \qty{3.1004}{GeV}. The difference comes from the rounding of the energies and momenta to 0.1 MeV in the file.
 
-(b) By @eq:cld-v-cm, $v_\mathrm{cm}/c = \sqrt{120.2549}/11.3960 = 10.9661/11.3960 = 0.9623$.
+(b) By @eq:cld-v-cm, $v_\mathrm{cm}/c = \sqrt{120.2548}/11.3960 = 10.9661/11.3960 = 0.9623$.
 
 (c) The J/ψ, whose rest energy is \qty{3.0969}{GeV} [@navas2024].
 :::

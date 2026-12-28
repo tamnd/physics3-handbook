@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/09-collisions-and-decays/solutions.md
-source_hash: "b31f5292"
+source_hash: "544ce32d"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:cld-ready
-1. $E = 2 + 0{,}938272 = \qty{2.93827}{GeV}$, và $pc = \sqrt{2{,}93827^2 - 0{,}938272^2} = \qty{2.78444}{GeV}$, nên $p = \qty{2.784}{GeV}/c$.
+1. $E = 2 + 0{,}938272 = \qty{2.93827}{GeV}$, và $pc = \sqrt{2{,}93827^2 - 0{,}938272^2} = \qty{2.78443}{GeV}$, nên $p = \qty{2.784}{GeV}/c$.
 2. $mc^2 = \sqrt{25 - 9} = \qty{4}{GeV}$, nên $m = \qty{4}{GeV}/c^2$.
 3. $\gamma = 1{,}25$, nên $E' = 1{,}25\,(10 - 0{,}6 \times 8) = \qty{6.5}{GeV}$ và $p'_x c = 1{,}25\,(8 - 0{,}6 \times 10) = \qty{2.5}{GeV}$. Trong cả hai hệ quy chiếu, $(mc^2)^2 = 100 - 64 = 42{,}25 - 6{,}25 = 36$, nên $mc^2 = \qty{6}{GeV}$.
 4. Tổng năng lượng là \qty{2}{MeV}. Hai động lượng bằng nhau và ngược chiều, nên tổng động lượng bằng không.
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:cld-invariant-mass
 1. Theo @eq:cld-two-photons, $(Mc^2)^2 = 2 \times 100 \times 50 \times 0{,}5 = 5000$, nên $Mc^2 = \qty{70.71}{MeV}$. Ở $180°$, biểu thức trong ngoặc bằng 2, và $Mc^2 = \sqrt{20000} = \qty{141.42}{MeV}$.
-2. Positron có $E = \qty{1.511}{MeV}$ và $pc = \sqrt{1{,}511^2 - 0{,}511^2} = \qty{1.42197}{MeV}$. Tổng năng lượng là \qty{2.022}{MeV}, nên $(Mc^2)^2 = 2{,}022^2 - 1{,}42197^2 = 2{,}06648$ và $Mc^2 = \qty{1.4375}{MeV}$. Hệ quy chiếu khối tâm chuyển động với tốc độ bằng $1{,}42197/2{,}022 = 0{,}7032$ lần $c$.
+2. Positron có $E = \qty{1.511}{MeV}$ và $pc = \sqrt{1{,}511^2 - 0{,}511^2} = \qty{1.42197}{MeV}$. Tổng năng lượng là \qty{2.022}{MeV}, nên $(Mc^2)^2 = 2{,}022^2 - 1{,}42197^2 = 2{,}06649$ và $Mc^2 = \qty{1.4375}{MeV}$. Hệ quy chiếu khối tâm chuyển động với tốc độ bằng $1{,}42197/2{,}022 = 0{,}7032$ lần $c$.
 3. Hai photon không bay cùng một hướng thì có khối lượng bất biến. Một pion trung hòa đứng yên cho hai photon \qty{67.49}{MeV} bay ra xa nhau, và khối lượng bất biến của chúng là \qty{134.98}{MeV}, đúng bằng khối lượng của pion.
 :::
 
@@ -48,9 +48,9 @@ Theo @eq:cld-two-photons, $1 - \cos\theta = (Mc^2)^2/2E_1E_2 = 134{,}977^2/(2 \t
 :::
 
 ::: solution exr:cld-jpsi-event
-(a) Tổng năng lượng là $E = \qty{11.3960}{GeV}$, và tổng động lượng nhân $c$ là $(0{,}3017; -8{,}8136; -6{,}5180)$ GeV. Bình phương độ lớn của nó là $|\mathbf{p}c|^2 = 0{,}0910 + 77{,}6795 + 42{,}4843 = 120{,}2549$ GeV². Với $E^2 = 129{,}8688$ GeV², @eq:cld-invariant-mass cho $(Mc^2)^2 = 9{,}6139$ GeV² và $Mc^2 = \qty{3.1006}{GeV}$. Cột `M` cho \qty{3.1004}{GeV}. Chênh lệch này đến từ việc tệp làm tròn năng lượng và động lượng tới 0,1 MeV.
+(a) Tổng năng lượng là $E = \qty{11.3960}{GeV}$, và tổng động lượng nhân $c$ là $(0{,}3017; -8{,}8136; -6{,}5180)$ GeV. Bình phương độ lớn của nó là $|\mathbf{p}c|^2 = 0{,}0910 + 77{,}6795 + 42{,}4843 = 120{,}2548$ GeV². Với $E^2 = 129{,}8688$ GeV², @eq:cld-invariant-mass cho $(Mc^2)^2 = 9{,}6140$ GeV² và $Mc^2 = \qty{3.1006}{GeV}$. Cột `M` cho \qty{3.1004}{GeV}. Chênh lệch này đến từ việc tệp làm tròn năng lượng và động lượng tới 0,1 MeV.
 
-(b) Theo @eq:cld-v-cm, $v_\mathrm{cm}/c = \sqrt{120{,}2549}/11{,}3960 = 10{,}9661/11{,}3960 = 0{,}9623$.
+(b) Theo @eq:cld-v-cm, $v_\mathrm{cm}/c = \sqrt{120{,}2548}/11{,}3960 = 10{,}9661/11{,}3960 = 0{,}9623$.
 
 (c) Hạt J/ψ, có năng lượng nghỉ \qty{3.0969}{GeV} [@navas2024].
 :::
