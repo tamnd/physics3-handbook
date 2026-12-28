@@ -26,7 +26,7 @@ ALT = ("Three graphs of current against voltage, each with the true curve of the
 def panel(c, model, caption: str):
     f = ph.Frame(c, (-0.4, 1.0), (-2, 10), box=(0, 0, 1.45, 1.45))
     f.axes(r"V_\mathrm{D}", r"I_\mathrm{D}", "V", "mA", xticks=[-0.4, 0, 0.4, 0.7, 1.0],
-           xticklabels=["-0.4", "0", "0.4", "0.7", ""], yticks=[0, 5, 10], yat=0, xat=0, grid=False, over=0.12)
+           xticklabels=["-0.4", "", "0.4", "0.7", ""], yticks=[0, 5, 10], yat=0, xat=0, grid=False, over=0.12)
     f.curve(lambda v: 1e3 * i_of_v(v), -0.4, v_of_i(9.0e-3), color="light", width=2.4, n=300)
     f.curve(model, color="accent")
     c.caption = caption
@@ -37,7 +37,7 @@ def panel(c, model, caption: str):
 def models(a, b, c):
     f = panel(a, ([-0.4, 0, 0], [0, 0, 10]), "ideal diode")
     a.label(f(0, 6.5), r"V_\mathrm{D} = 0", pos="right", size="footnotesize", color="accent")
-    a.label(f(-0.22, 0.6), r"I_\mathrm{D} = 0", pos="above", size="footnotesize", color="accent")
+    a.label(f(-0.22, 1.4), r"I_\mathrm{D} = 0", pos="above", size="footnotesize", color="accent")
     f = panel(b, ([-0.4, 0.7, 0.7], [0, 0, 10]), "fixed drop")
     b.label(f(0.7, 6.5), r"V_\mathrm{F}", pos="right", size="footnotesize", color="accent")
     g = panel(c, ([-0.4, V0, V0 + 10e-3 * R_M], [0, 0, 10]), "drop with a resistance")

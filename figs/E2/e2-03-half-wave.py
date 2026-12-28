@@ -43,5 +43,5 @@ def half_wave(a, b):
     f.curve(v, 0, 40, color="ink", width=style.CTRL, n=400)
     f.curve(lambda t: max(v(t) - V_F, 0.0), 0, 40, n=800)
     b.text(f(15, -3.0), "source", pos="center", size="footnotesize")
-    b.text(f(5, 11.7), "load", pos="above", size="footnotesize", color="accent")
+    b.text(f(5, 5.5), "load", pos="center", size="footnotesize", color="accent")
     b.caption = "the voltages"

@@ -60,7 +60,7 @@ def charger(c):
     c.point((4.85, Y), hollow=True, r=2.0)
     c.label((4.85, Y), r"5.0\ \mathrm{V}", pos="right", size="footnotesize")
     # the gap of insulation and the feedback through the optocoupler
-    c.path([(3.1, -0.35), (3.1, 2.1)], color="muted", width=style.CTRL, dash="dashed")
+    c.path([(3.1, -0.2), (3.1, 2.1)], color="muted", width=style.CTRL, dash="dashed")
     c.text((3.1, 2.1), "insulation", pos="above", size="footnotesize", color="muted")
     fb = dict(color="accent", width=style.VECTOR)
     c.path([(4.7, Y), (4.7, -0.05), (3.35, -0.05)], **fb)

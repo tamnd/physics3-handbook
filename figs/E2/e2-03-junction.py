@@ -44,7 +44,8 @@ def bar(c, w: float, h: float, ends: tuple[str, str] | None, crossing: bool, fie
         while X1 - 0.1 - k * step > b + 0.05:
             c.point((X1 - 0.1 - k * step - (0.05 if j % 2 else 0), y), r=1.1, color="accent")
             k += 1
-    for j in range(3):
+    # in forward bias the middle row of signs makes way for the crossing arrows
+    for j in ((0, 2) if crossing else range(3)):
         y = Y0 + 0.17 + j * 0.18
         c.label(((a + m) / 2, y), "-", pos="center", size="footnotesize", gap=0)
         c.label(((m + b) / 2, y), "+", pos="center", size="footnotesize", gap=0)
@@ -58,8 +59,8 @@ def bar(c, w: float, h: float, ends: tuple[str, str] | None, crossing: bool, fie
         c.label((m, Y1 + 0.14), r"\mathbf{E}", pos="above", size="footnotesize")
     if crossing:
         # between the rows of signs: electrons to the left, holes to the right
-        c.arrow((m + 0.3, Y0 + 0.26), (m - 0.3, Y0 + 0.26), color="accent", width=style.VECTOR)
-        c.arrow((m - 0.3, Y0 + 0.44), (m + 0.3, Y0 + 0.44), color="ink", width=style.VECTOR)
+        c.arrow((m + 0.3, Y0 + 0.30), (m - 0.3, Y0 + 0.30), color="accent", width=style.VECTOR)
+        c.arrow((m - 0.3, Y0 + 0.41), (m + 0.3, Y0 + 0.41), color="ink", width=style.VECTOR)
     # the barrier for an electron, a smooth step down from the p side to the n side
     base, s = 0.05, w / 5
     pts = [(x, base + h / (1 + math.exp((x - m) / s))) for x in [X0 + k * (X1 - X0) / 200 for k in range(201)]]
@@ -71,7 +72,7 @@ def bar(c, w: float, h: float, ends: tuple[str, str] | None, crossing: bool, fie
 @figure("e2-03-junction", size=(FULL, 1.95), panels=3, alt=ALT)
 def junction(a, b, c):
     bar(a, *CASES[0], None, False, True)
-    a.text((X0, 0.05 + CASES[0][1] / 2), "barrier", pos="right", size="footnotesize", color="accent")
+    a.text((X0, 0.05 + 0.35 * CASES[0][1]), "barrier", pos="right", size="footnotesize", color="accent")
     a.caption = "no voltage"
     bar(b, *CASES[1], ("+", "-"), True, False)
     b.caption = "forward bias"
