@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.29pt" height="165.83pt" viewBox="0 0 377.29 165.83">
 <!-- figure q2-08-lab-gaps from figs/Q2/q2-08-lab-gaps.py, function gaps; fig:hyd-lab-gaps -->
-<metadata id="m3-figure">{"name": "q2-08-lab-gaps", "source": "figs/Q2/q2-08-lab-gaps.py", "function": "gaps", "labels": ["fig:hyd-lab-gaps"], "sha256": "599c574c1b9daa75460262badea3d97860ba2b3c122ad89a651fa83c159c2009", "sidecar": "775b79d3b99ec7aa0f0360bece3b9656080ef49d9a1c7fdb48688909d31f390e", "alt": "Two plots with the same scale. The gap in reciprocal centimetres goes from 0 to 0.4, and the level at the other end of the line goes along the bottom. a, for the level 2: the points scatter between 0.13 and 0.30 about a narrow band at 0.215. b, for the level 3: the points lie between 0.05 and 0.09, close to a band at 0.060. No point lies at zero or below."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-lab-gaps", "source": "figs/Q2/q2-08-lab-gaps.py", "function": "gaps", "labels": ["fig:hyd-lab-gaps"], "sha256": "599c574c1b9daa75460262badea3d97860ba2b3c122ad89a651fa83c159c2009", "sidecar": "80a41cd5df1907685050c478cc247d39ea6ad8893ec59a0097fc506f9036275e", "alt": "Two plots with the same scale. The gap in reciprocal centimetres goes from 0 to 0.4, and the level at the other end of the line goes along the bottom. a, for the level 2: the points scatter between 0.13 and 0.30 about a narrow band at 0.215. b, for the level 3: the points lie between 0.05 and 0.09, close to a band at 0.060. No point lies at zero or below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
