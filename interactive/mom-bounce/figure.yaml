@@ -1,0 +1,96 @@
+# S15, chapter 7, fig:mom-bounce (04-mom-restitution.md, ex:mom-tennis-e). A ball let go from rest at h_0 = 1.00 m
+# above a hard floor, g = 9.81 m/s^2 and no air drag; the reader sets the coefficient of restitution e of
+# eq:mom-restitution (0 to 1). The start is the simulated tennis ball of the text and of the still
+# figs/S15/s15-07-bounce.py (BN_* of _s15_07b.py): e = 0.75. The ball reaches the floor at v_0 = sqrt(2 g h_0) and
+# leaves bounce n at e^n v_0, so the time between clicks n and n + 1 is t_n = 2 e^n v_0 / g (eq:ffa-time-in-air) and
+# the top of that flight is h_n = e^(2n) h_0 (eq:ffa-max-height): t_1 = 0.677 s, t_2 = 0.508 s, h_1 = 0.5625 m and
+# h_2 = 0.3164 m at the start. The ratio of two times is e and the ratio of two heights is e^2. For e = 0 the ball
+# stops at the first click: the times and heights are 0, and their ratios do not exist.
+inputs:
+  - key: e
+    label:
+      en: "Coefficient of restitution, <var>e</var>"
+      vi: "Hệ số phục hồi, <var>e</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.75
+readout:
+  - key: h0
+    label:
+      en: "Height let go from, <var>h</var><sub>0</sub>"
+      vi: "Độ cao lúc thả, <var>h</var><sub>0</sub>"
+    unit: "m"
+    digits: 2
+  - key: t1
+    label:
+      en: "Time between clicks 1 and 2, <var>t</var><sub>1</sub>"
+      vi: "Khoảng thời gian giữa tiếng cộp 1 và 2, <var>t</var><sub>1</sub>"
+    unit: "s"
+    digits: 3
+  - key: t2
+    label:
+      en: "Time between clicks 2 and 3, <var>t</var><sub>2</sub>"
+      vi: "Khoảng thời gian giữa tiếng cộp 2 và 3, <var>t</var><sub>2</sub>"
+    unit: "s"
+    digits: 3
+  - key: et
+    label:
+      en: "<var>e</var> from the times, <var>t</var><sub>2</sub> / <var>t</var><sub>1</sub>"
+      vi: "<var>e</var> tính từ các khoảng thời gian, <var>t</var><sub>2</sub> / <var>t</var><sub>1</sub>"
+    digits: 3
+  - key: h1
+    label:
+      en: "Height of the first bounce, <var>h</var><sub>1</sub>"
+      vi: "Độ cao của lần nảy thứ nhất, <var>h</var><sub>1</sub>"
+    unit: "m"
+    digits: 2
+  - key: h2
+    label:
+      en: "Height of the second bounce, <var>h</var><sub>2</sub>"
+      vi: "Độ cao của lần nảy thứ hai, <var>h</var><sub>2</sub>"
+    unit: "m"
+    digits: 2
+  - key: hr
+    label:
+      en: "Ratio of the heights, <var>h</var><sub>2</sub> / <var>h</var><sub>1</sub> = <var>e</var><sup>2</sup>"
+      vi: "Tỉ số hai độ cao, <var>h</var><sub>2</sub> / <var>h</var><sub>1</sub> = <var>e</var><sup>2</sup>"
+    digits: 3
+  - key: eh
+    label:
+      en: "<var>e</var> from the heights, √(<var>h</var><sub>1</sub> / <var>h</var><sub>0</sub>)"
+      vi: "<var>e</var> tính từ các độ cao, √(<var>h</var><sub>1</sub> / <var>h</var><sub>0</sub>)"
+    digits: 3
+say:
+  none:
+    en: "With e = 0 the ball leaves the floor at no speed. It stops at the first click and never rises again, so there is no time or height to measure."
+    vi: "Với e = 0, quả bóng rời sàn với tốc độ bằng không. Quả bóng dừng ở tiếng cộp đầu tiên và không nảy lên nữa, nên không có thời gian bay hay độ cao để đo."
+  bounce:
+    en: "Each time between clicks is e times the one before: t₁ = {t1} s and t₂ = {t2} s, so t₂/t₁ = {et}. Each height is e² times the one before: h₁ = {h1} m and h₂ = {h2} m, so h₂/h₁ = {hr}. The heights give the same e as the times: √(h₁/h₀) = {eh}."
+    vi: "Mỗi khoảng thời gian bay bằng e lần khoảng trước: t₁ = {t1} s, t₂ = {t2} s, nên t₂/t₁ = {et}. Mỗi độ cao bằng e² lần độ cao trước: h₁ = {h1} m, h₂ = {h2} m, nên h₂/h₁ = {hr}. Các độ cao cho cùng giá trị e như các khoảng thời gian: √(h₁/h₀) = {eh}."
+  elastic:
+    en: "With e = 1 the ball leaves the floor as fast as it arrives, and no air drag slows it. Every flight lasts {t1} s, and every bounce rises back to {h1} m, the height it was let go from."
+    vi: "Với e = 1, quả bóng rời sàn nhanh đúng bằng lúc chạm sàn, và không có lực cản của không khí. Mọi lần bay đều kéo dài {t1} s, và mọi lần nảy đều lên lại {h1} m, đúng độ cao lúc thả."
+# The values, from python3 with the same steps as the model (mb12 bnc_vals.py), from the unrounded inputs.
+checks:
+  # the start: ex:mom-tennis-e, t1 0.677 s, t2 0.508 s, e 0.750, h1 0.5625 m, h2 0.3164 m
+  - in: {}
+    out: {h0: 1.0, t1: 0.6772854614785964, t2: 0.5079640961089473, et: 0.7500000000000001, h1: 0.5625, h2: 0.31640625, hr: 0.5625, eh: 0.75, say: bounce}
+  # e = 0: no bounce; the ratios show 0, the value they approach as e goes to 0
+  - in: {e: 0}
+    out: {h0: 1.0, t1: 0.0, t2: 0.0, et: 0.0, h1: 0.0, h2: 0.0, hr: 0.0, eh: 0.0, say: none}
+  # the switch next to e = 0
+  - in: {e: 0.01}
+    out: {h0: 1.0, t1: 0.009030472819714619, t2: 9.030472819714619e-05, et: 0.01, h1: 0.0001, h2: 0.00000001, hr: 9.999999999999999e-05, eh: 0.01, say: bounce}
+  # e = 0.5: each time halves, each height a quarter
+  - in: {e: 0.5}
+    out: {h0: 1.0, t1: 0.4515236409857309, t2: 0.22576182049286544, et: 0.5, h1: 0.25, h2: 0.0625, hr: 0.25, eh: 0.5, say: bounce}
+  # ex:cen-bounce, e near sqrt(0.60)
+  - in: {e: 0.77}
+    out: {h0: 1.0, t1: 0.6953464071180256, t2: 0.5354167334808797, et: 0.7699999999999999, h1: 0.5929, h2: 0.35153041, hr: 0.5929000000000001, eh: 0.77, say: bounce}
+  # the switch next to e = 1
+  - in: {e: 0.99}
+    out: {h0: 1.0, t1: 0.8940168091517472, t2: 0.8850766410602297, et: 0.9899999999999999, h1: 0.9801, h2: 0.96059601, hr: 0.9801, eh: 0.99, say: bounce}
+  # e = 1: every flight 0.903 s, every bounce back to h0
+  - in: {e: 1}
+    out: {h0: 1.0, t1: 0.9030472819714618, t2: 0.9030472819714618, et: 1.0, h1: 1.0, h2: 1.0, hr: 1.0, eh: 1.0, say: elastic}
