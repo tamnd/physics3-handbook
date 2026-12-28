@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Level 1 exercises use one idea of a section, and level 2 exercises join two or three. Level 3 exercises need a plan of your own. The solutions are at the end of the chapter. The counts and the list of levels in @exr:agm-which-box are calculated, not measured. The lines in @exr:agm-mixed-lines are measured.
+Level 1 exercises use one idea of a section, and level 2 exercises join two or three. Level 3 exercises need a plan of your own. The solutions are at the end of the chapter. The counts and the list of levels in @exr:agm-which-box are calculated, not measured. The lines in @exr:agm-mixed-lines are measured. The numbers in @exr:agm-two-clouds are calculated.
 
 ## Boxes
 
@@ -98,4 +98,64 @@ Apply the operator of @eq:agm-square-angles to these functions, and find $l$. (a
 
 ::: exercise exr:agm-square-angles (The square in angles) {level=3 kind=derivation}
 Let $\psi = \Theta(\theta)\,e^{im_l\phi}$. (a) Show that $\hat{L}_+\psi = \hbar\,\bigl(\Theta' - m_l\cot\theta\,\Theta\bigr)\,e^{i(m_l + 1)\phi}$, where $\cot\theta = \cos\theta/\sin\theta$. (b) Let $\hat{L}_-$ act on the result. (c) Add $\hat{L}_z^2 + \hbar\hat{L}_z$ and find $\hat{L}^2\psi$. (d) Show that this is @eq:agm-square-angles. (e) Which step would go wrong if you exchanged $\hat{L}_-$ and $\hat{L}_+$ and kept the rest?
+:::
+
+## Pictures on a ball
+
+::: exercise exr:agm-read-balls (Read the balls) {level=1 kind=computation}
+@fig:agm-ex-balls shows the real parts of four spherical harmonics. (a) Count the circles where the function is zero, and give $l$ and $|m_l|$ for each ball. (b) Which of them change their sign if you go to the opposite point? (c) How long is the arrow of the angular momentum in each state? (d) Light with a field along $z$ works like the factor $\cos\theta$. Which two of the four states can it join?
+:::
+
+::: figure fig:agm-ex-balls {fig=q2-07-ex-balls width=1}
+Four states for @exr:agm-read-balls. The real part of the function is positive in the red parts and negative in the white ones. The axis $z$ points up and a little towards you. On the hidden side the circles go on.
+:::
+
+::: exercise exr:agm-six-products (Six products, five states) {level=2 kind=derivation}
+Take the six functions $x^2$, $y^2$, $z^2$, $xy$, $yz$ and $zx$, each divided by $r^2$. (a) Which sign do they have on the opposite side? Which values of $l$ can they hold? (b) Write $xy/r^2$ with the angles. Which values of $L_z$ does it hold, and with which chances? (c) One sum of the six has $l = 0$. Find it. (d) How many independent states with $l = 2$ are left? (e) Do the same count for all products of three factors. Which values of $l$ do they hold?
+:::
+
+## The distance
+
+::: exercise exr:agm-round-one (The second column) {level=2 kind=derivation}
+Let $u = \frac{\sin kr}{kr} - \cos kr$. (a) Show that it solves @eq:agm-radial with $l = 1$ and $U = 0$, and that $E = \hbar^2k^2/2m$. (b) Show that $u \approx \frac13(kr)^2$ close to the centre, as @eq:agm-near-centre demands. (c) A hard wall stands at $r = R$. Show that $\tan kR = kR$. (d) Solve this by steps: put a guess into $kR = \pi + \arctan kR$, and repeat. The angle is in radians. Where does the next solution lie? (e) Give both levels in units of $h^2/8mR^2$, and find them in @fig:agm-round-well.
+:::
+
+::: exercise exr:agm-ball-or-cube (Ball or cube?) {level=1 kind=computation}
+A ball with the radius $R$ and a cube have the same volume. An electron is locked up in each of them. (a) Find the side of the cube. (b) Find the lowest level of both in units of $h^2/8mR^2$. In which one has the electron less energy? Give a reason without a calculation. (c) Compare the second levels and their numbers of states. (d) A million electrons fill the levels of each box from below. Does the shape still matter much?
+:::
+
+::: exercise exr:agm-sodium-clusters (Drops of sodium) {level=2 kind=data}
+In a small drop of sodium each atom gives one electron that moves through the whole drop. Treat the drop as a round well with hard walls. Each state has room for two electrons. (a) Fill the levels of @fig:agm-round-well from below. Which numbers of electrons fill a level completely? (b) @fig:agm-ex-clusters shows the energy of the last electron. After which numbers does it make a large jump? Why is a drop with such a number especially stable? (c) In a beam of sodium drops those with 8, 20, 40, 58 and 92 atoms are much more frequent than their neighbours [@knight1984]. What fits, and what does not? (d) At the rim of a real drop the potential rises slowly. Which states feel this most, those with a small or a large $l$? What does this do to the gap between 1f and 2p?
+:::
+
+::: figure fig:agm-ex-clusters {fig=q2-07-ex-clusters width=1}
+The energy of the last electron if $N$ electrons fill a round well with hard walls, for @exr:agm-sodium-clusters. The energy is in units of the lowest level.
+:::
+
+::: exercise exr:agm-first-bound (A hole that holds nothing) {level=3 kind=derivation}
+A round hole has the radius $R$ and the depth $U_0$. Outside $U = 0$. How deep must it be to hold a particle? Look at a state exactly at the edge, with $E = 0$. (a) Take $l = 0$. How does $u$ look outside? Show that the smallest depth is $\pi^2\hbar^2/8mR^2$. (b) Take $l = 1$. Show that $u \propto 1/r$ solves the equation outside. (c) Inside, the function of @exr:agm-round-one holds. Show that the smallest depth is now four times as large. (d) For a proton and a neutron the hole is about $\qty{34}{MeV}$ deep with $R = \qty{2.1}{fm}$ (@exr:sst-deuteron). Can they be bound with $l = 1$?
+:::
+
+::: figure fig:agm-ex-hole {fig=q2-07-ex-hole width=1}
+The function $u(r)$ at the energy zero for @exr:agm-first-bound. The hole is as deep as it must be to hold a first state. (a) $l = 0$. (b) $l = 1$, in a hole that is four times as deep.
+:::
+
+## Molecules
+
+::: exercise exr:agm-isotope (The rare relatives) {level=1 kind=data}
+Of 90 atoms of carbon about one has the mass 13.003 units, not 12.000. (a) Find the reduced mass of ${}^{13}$CO, with 15.995 units for oxygen. (b) The bond is the same. Where do you expect the first line? (c) Do the same for C${}^{18}$O, with 17.999 units for the oxygen. (d) The measured lines lie at 110.201 and $\qty{109.782}{GHz}$ [@pickett1998]. By how much is the bond of ${}^{13}$CO shorter than that of the common molecule? Think of a reason. (e) A common molecule moves away from us, and its line arrives at $\qty{110.201}{GHz}$. How fast must it be? Could an astronomer mix up the two?
+:::
+
+::: exercise exr:agm-two-clouds (Two clouds) {level=2 kind=data}
+@fig:agm-ex-cloud shows how the molecules of carbon monoxide are divided over the levels in two clouds. The numbers are calculated for gas at one temperature. (a) Find the temperature of each cloud from the levels 1 and 2. (b) Check your value for cloud A with the levels 0 and 1. (c) Suppose your ratio is wrong by 5 %. How wrong is the temperature of each cloud? Which levels would you use for a warm cloud? (d) The whole sky glows at $\qty{2.73}{K}$. Take a molecule that shares this temperature. How probable is it in the level 1?
+:::
+
+::: figure fig:agm-ex-cloud {fig=q2-07-ex-cloud width=1}
+The parts of the molecules in the levels $l = 0$ to 6, for the two clouds of @exr:agm-two-clouds.
+:::
+
+## Beams
+
+::: exercise exr:agm-three-magnets (Magnets in a row) {level=2 kind=computation}
+A beam with $m_l = 1$ along $z$ goes into a magnet that is tilted by $60°$. (a) Which parts go into the three beams? (b) Take only the middle beam and send it into a third magnet, along $z$ again. What comes out? How can $m_l = -1$ appear, although the first beam had none of it? (c) Instead, someone leads the three beams together again, with nobody looking which way an atom went. What does the third magnet show now? (d) Nine magnets stand in a row, each tilted by $10°$ against the last one. You always take the upper beam. Which part of the atoms arrives with $m_l = 1$ along $x$? Compare with a single magnet at $90°$.
 :::

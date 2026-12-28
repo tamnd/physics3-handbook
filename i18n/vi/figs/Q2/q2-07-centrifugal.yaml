@@ -1,0 +1,6 @@
+# The labels of figs/Q2/q2-07-centrifugal.py in Vietnamese.
+'energy': 'năng lượng'
+'(a)~a round well': '(a)~một giếng tròn'
+'(b)~a spring': '(b)~một lò xo'
+'(c)~an attraction as $1/r$': '(c)~lực hút có thế $1/r$'
+'Three pictures of the energy against the distance r, each with three curves. a: the curve for l equal to 0 lies on the axis up to a hard wall. The curves for 1 and 2 fall steeply from the left and are still above zero at the wall. b: the curve for 0 is half a bowl that starts at zero. The others come down from the left, have their lowest place at some distance and then rise with the bowl. c: the curve for 0 falls without end towards the centre. The curve for 1 has a trough below zero, and the curve for 2 a shallow one farther out.': 'Ba đồ thị của năng lượng theo khoảng cách r, mỗi đồ thị có ba đường cong. a: đường của l bằng 0 nằm trên trục cho đến một bức tường cứng. Các đường của 1 và 2 hạ xuống rất dốc từ bên trái và đến bức tường vẫn còn ở trên số không. b: đường của 0 là nửa cái bát bắt đầu từ số không. Hai đường kia hạ xuống từ bên trái, thấp nhất ở một khoảng cách nào đó rồi đi lên cùng cái bát. c: đường của 0 hạ xuống không có đáy khi đến gần tâm. Đường của 1 có một chỗ trũng nằm dưới số không, đường của 2 có một chỗ trũng nông hơn ở xa hơn.'

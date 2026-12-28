@@ -1,0 +1,83 @@
+# Q2, chapter 7, fig:agm-harmonics. One spherical harmonic on two balls: the real part of the wave with its sign, and the
+# density. The time runs in parts of one period of the phase, T = h/E. A number m beyond the end of the column is taken as
+# the end.
+inputs:
+  - key: l
+    label:
+      en: "l"
+      vi: "l"
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+  - key: m
+    label:
+      en: "m, the component along z in units of ħ"
+      vi: "m, thành phần theo z tính bằng ħ"
+    min: -6
+    max: 6
+    step: 1
+    start: 1
+  - key: tip
+    label:
+      en: "How far the axis z is tipped towards you, in degrees"
+      vi: "Trục z ngả về phía bạn bao nhiêu độ"
+    min: 0
+    max: 90
+    step: 5
+    start: 25
+  - key: t
+    label:
+      en: "Time, in parts of one period of the phase"
+      vi: "Thời gian, tính bằng phần của một chu kì pha"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+readout:
+  - key: poles
+    label:
+      en: "Zero circles of the real part through the poles"
+      vi: "Số vòng tròn không của phần thực đi qua hai cực"
+    digits: 0
+  - key: around
+    label:
+      en: "Zero circles around the axis"
+      vi: "Số vòng tròn không quanh trục"
+    digits: 0
+  - key: turn
+    label:
+      en: "The pattern has turned by, in degrees"
+      vi: "Hình đã quay được, tính bằng độ"
+    digits: 0
+say:
+  round:
+    en: "The function is the same in every direction. There is no energy of turning, and nothing changes in time."
+    vi: "Hàm như nhau theo mọi hướng. Không có năng lượng quay, và không có gì thay đổi theo thời gian."
+  outside:
+    en: "The column ends at l. The figure shows its last state."
+    vi: "Cột dừng ở l. Hình vẽ trạng thái cuối cùng."
+  stand:
+    en: "Nothing runs around the axis. The real part grows, shrinks and changes its sign in its place."
+    vi: "Không có gì chạy quanh trục. Phần thực lớn lên, nhỏ đi và đổi dấu tại chỗ."
+  left:
+    en: "Seen from above, the pattern runs to the left, against the clock. The density stands still."
+    vi: "Nhìn từ trên xuống, hình chạy ngược chiều kim đồng hồ. Mật độ đứng yên."
+  right:
+    en: "Seen from above, the pattern runs with the clock. The density stands still."
+    vi: "Nhìn từ trên xuống, hình chạy theo chiều kim đồng hồ. Mật độ đứng yên."
+checks:
+  - in: {}
+    out: {poles: 1, around: 1, turn: 0, say: left}
+  - in: {l: 0}
+    out: {poles: 0, around: 0, turn: 0, say: round}
+  - in: {l: 1, m: 1, t: 0.25}
+    out: {poles: 1, around: 0, turn: 90, say: left}
+  - in: {l: 3, m: 2, t: 0.5}
+    out: {poles: 2, around: 1, turn: 90, say: left}
+  - in: {l: 4, m: -1, tip: 90, t: 0.25}
+    out: {poles: 1, around: 3, turn: -90, say: right}
+  - in: {l: 1, m: 4}
+    out: {poles: 1, around: 0, turn: 0, say: outside}
+  - in: {l: 6, m: 0, t: 0.3}
+    out: {poles: 0, around: 6, turn: 0, say: stand}

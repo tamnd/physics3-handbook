@@ -6373,6 +6373,16 @@ entries:
     home: F5
     source: university textbooks
     note: units built from the scales of a model, as sigma, epsilon and tau for argon; rút gọn as in khối lượng rút gọn
+  - en: energy drift
+    vi: sự trôi năng lượng
+    home: F5
+    source: translation of the English term
+    note: a steady change of the computed energy that grows with the length of a run; trôi as in vận tốc trôi
+  - en: shadow Hamiltonian
+    vi: hàm Hamilton bóng
+    home: F5
+    source: translation of the English term
+    note: the nearby energy that a symplectic method keeps; bóng renders the English shadow
   # E2, chapter 1
   - en: ideal voltage source
     vi: nguồn áp lí tưởng

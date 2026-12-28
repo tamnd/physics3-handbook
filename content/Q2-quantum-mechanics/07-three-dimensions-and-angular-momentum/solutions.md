@@ -28,6 +28,36 @@ title: Solutions
 3. Near the poles, because the density goes as $\cos^2\theta$. Less than $45°$ from the axis there are 29 % of all directions, and 65 % of the probability. It is not at rest. $L^2 = 2\hbar^2$, and only the component along $z$ is zero.
 :::
 
+::: answer chk:agm-harmonics
+1. Five circles, and two of them run through the poles. $(-1)^5 = -1$, so the sign is opposite.
+2. Measure $L_z$. A magnet that sorts the atoms does it (@sec:agm-sum). Measuring the position again and again does not help, because the densities are equal.
+3. At $45°$ and at $135°$. The arrow has the length $\sqrt6\,\hbar$ and the component $\hbar$, so it is tilted by $66°$. The path is tilted by the same angle, and it stays $24°$ away from the poles. That fits. But the density is also zero at the equator, and no arrow explains this. It is a node.
+:::
+
+::: answer chk:agm-radial
+1. $\psi$ holds $u/r$. If $u$ did not go to zero, $\psi$ would be infinite at the centre. If $u$ goes to zero as $r$ does, $u/r$ stays finite and need not be zero.
+2. Yes, the term is $3\hbar^2/mr^2$. No force acts. The term is the kinetic energy of the motion around the centre.
+3. The level splits. The state with $m_l = 0$ has its two lobes along the short axis. It is squeezed and moves up. The states with $m_l = \pm 1$ keep one common energy, because the ball is still round about $z$.
+:::
+
+::: answer chk:agm-molecule
+1. Down. The reduced mass and the moment of inertia grow, and the frequency goes as $1/I$.
+2. The two atoms of nitrogen are equal, and so are those of oxygen. No end is positive, so no charge swings when they turn. In water one side must be positive and another one negative.
+3. It has more states. The level $l$ has $2l + 1$ of them, and each gets its own Boltzmann factor.
+:::
+
+::: answer chk:agm-sum
+1. $+\hbar$ and $-\hbar$, each in one half of all cases. $p_y$ has zero along $y$, and $x$ stands at a right angle to it. It is the same as $L_z$ in $p_x$.
+2. $p_x^2 + p_y^2 \propto \sin^2\theta$. This is a belt around the equator, the same as for $m_l = \pm 1$. It is round about $z$, and it has a gap at each pole.
+3. $\frac14 \cdot 1.5^2 = 0.5625$, $\frac12 \cdot 0.75 = 0.375$ and $\frac14 \cdot 0.5^2 = 0.0625$. The sum is 1.
+:::
+
+::: answer chk:agm-lab
+1. The points lie on a bent curve. From one point to the next the fall grows: 2.2, 3.7, 5.1 MHz, and so on.
+2. Only $r_0$. For $a$, $b$ and $f$ you need nothing but frequencies. The moment of inertia does not need the mass either, but the step from $I$ to $r_0$ does.
+3. Larger. By @eq:agm-lab-line $b$ goes as $1/(r_0^2k)$, and $k$ is small. A long bond would make $b$ smaller.
+:::
+
 ## Boxes
 
 ::: answer exr:agm-flat-box
@@ -343,4 +373,152 @@ $$ \hbar^2\Bigl(-\Theta'' - \cot\theta\,\Theta' - \frac{m_l}{\sin^2\theta}\,\The
 (d) $\frac{1}{\sin\theta}\frac{\partial}{\partial\theta}\sin\theta\,\Theta' = \Theta'' + \cot\theta\,\Theta'$, and $\partial^2/\partial\phi^2$ gives $-m_l^2$.
 
 (e) $\hat{L}_+\hat{L}_- = \hat{L}^2 - \hat{L}_z^2 + \hbar\hat{L}_z$. So in step (c) you must add $\hat{L}_z^2 - \hbar\hat{L}_z$. If you add the old sum, $2m_l\hbar^2\,\Theta$ too much stays in the result.
+:::
+
+## Pictures on a ball
+
+::: answer exr:agm-read-balls
+(a) A: $l = 2$, $|m_l| = 1$. B: $l = 3$, $|m_l| = 3$. C: $l = 3$, $|m_l| = 1$. D: $l = 4$, $|m_l| = 2$. (b) B and C. (c) $\sqrt6\,\hbar$, $\sqrt{12}\,\hbar$, $\sqrt{12}\,\hbar$, $\sqrt{20}\,\hbar$. (d) A and C.
+:::
+
+::: solution exr:agm-read-balls
+(a) Circles through the poles give $|m_l|$. The circles around the axis give the rest, $l - |m_l|$. A has one of each kind. B has three through the poles and none around the axis. C has one through the poles and two around the axis. D has two and two.
+
+(b) The sign is $(-1)^l$, so it changes for odd $l$.
+
+(c) The length is $\sqrt{l(l + 1)}\,\hbar$.
+
+(d) $l$ must change by one. That leaves A with B or C, and D with B or C. The factor $\cos\theta$ does not hold $\phi$, so the wave around the axis stays as it is, and $m_l$ does not change. Only A and C have the same $|m_l|$. Light with a field along $x$ holds the factor $\sin\theta\cos\phi$, and it changes $m_l$ by one.
+:::
+
+::: answer exr:agm-six-products
+(a) The same sign, so $l$ is even: 0 or 2. (b) $\frac12\sin^2\theta\sin 2\phi$, with $L_z = \pm 2\hbar$, each $\frac12$. (c) $x^2 + y^2 + z^2$. (d) Five. (e) Ten products: seven states with $l = 3$ and three with $l = 1$.
+:::
+
+::: solution exr:agm-six-products
+(a) Two factors change their signs, and the product does not. Two factors give at most $l = 2$.
+
+(b) $\sin^2\theta\cos\phi\sin\phi = \frac12\sin^2\theta\sin 2\phi$. The sine has equal parts of $e^{2i\phi}$ and $e^{-2i\phi}$.
+
+(c) $(x^2 + y^2 + z^2)/r^2 = 1$. This is the constant function.
+
+(d) The six functions are independent. One sum of them has $l = 0$, so five are left for $l = 2$. This is $2l + 1$. Chemists use $xy$, $yz$, $zx$, $x^2 - y^2$ and $3z^2 - r^2$.
+
+(e) There are ten: three of the kind $x^3$, six of the kind $x^2y$, and $xyz$. The sign on the opposite side changes, so $l$ is 3 or 1. The sums $x(x^2 + y^2 + z^2)$, and the same with $y$ and $z$ in front, are $x$, $y$ and $z$ in disguise. They have $l = 1$. Seven are left, and $2 \times 3 + 1 = 7$.
+:::
+
+## The distance
+
+::: answer exr:agm-round-one
+(d) 4.4934 and then 7.7253. (e) 2.046 and 6.047. These are 1p and 2p.
+:::
+
+::: solution exr:agm-round-one
+(a) Write $\rho = kr$. The first derivative of $\sin\rho/\rho$ is $\cos\rho/\rho - \sin\rho/\rho^2$. The second one is $-\sin\rho/\rho - 2\cos\rho/\rho^2 + 2\sin\rho/\rho^3$. The second derivative of $-\cos\rho$ is $\cos\rho$. So
+$$ u'' = k^2\left(\cos\rho - \frac{\sin\rho}{\rho} + \frac{2}{\rho^2}\Bigl(\frac{\sin\rho}{\rho} - \cos\rho\Bigr)\right) = -k^2u + \frac{2}{r^2}\,u . $$
+Multiply by $-\hbar^2/2m$. The last term moves to the other side as the barrier with $l(l + 1) = 2$, and $E = \hbar^2k^2/2m$ is left.
+
+(b) $\sin\rho/\rho \approx 1 - \rho^2/6$ and $\cos\rho \approx 1 - \rho^2/2$. The difference is $\rho^2/3$.
+
+(c) $u(R) = 0$ means $\sin kR = kR\cos kR$.
+
+(d) Start with 4.5. The steps give 4.4937, 4.4934 and 4.4934. For the next solution take $2\pi + \arctan kR$ and start with 7.8. It gives 7.7265 and 7.7253.
+
+(e) $(4.4934/\pi)^2 = 2.046$ and $(7.7253/\pi)^2 = 6.047$.
+:::
+
+::: answer exr:agm-ball-or-cube
+(a) $1.612\,R$. (b) Ball 1, cube 1.155. The ball. (c) Ball 2.046, cube 2.309, each with three states. (d) No.
+:::
+
+::: solution exr:agm-ball-or-cube
+(a) $a = (4\pi/3)^{1/3}R = 1.612\,R$.
+
+(b) For the ball @eq:agm-round-zero gives 1. For the cube $E = 3h^2/8ma^2$, and $3/1.612^2 = 1.155$. The wave must be zero on the whole wall. A ball has the smallest surface for its volume, and no corners in which the wave dies out. So the wave has more room and is less bent.
+
+(c) The cube has $6/1.612^2 = 2.309$, with the states 211, 121 and 112. The ball has 1p, also with three states. In both shapes the wave has got one flat node, and this can lie in three directions.
+
+(d) By @eq:agm-count the number of states below an energy depends on the volume. So the highest filled level is nearly the same. The small rest comes from the surface.
+:::
+
+::: answer exr:agm-sodium-clusters
+(a) 2, 8, 18, 20, 34, 40, 58, 68, 90, 92. (b) The largest jumps come after 92, 58 and 8, then after 34 and 2. (c) 8, 58 and 92 fit well. 20 and 40 are full levels, but the jumps are not the largest. 34 should be seen and is not. (d) A large $l$. The gap gets smaller.
+:::
+
+::: solution exr:agm-sodium-clusters
+(a) A level has room for $2(2l + 1)$ electrons: 2, 6, 10, 14, 18 and 22 for s, p, d, f, g and h. Add them in the order of the figure.
+
+(b) In units of the lowest level the largest jump is 2.00 after 92. Then come 1.60 after 58, 1.32 after 8, 1.10 after 34 and 1.05 after 2. After 20 it is 0.95, and after 40 it is 0.74. A drop with a full level holds its last electron at a low energy. One more atom brings an electron that must go far up, and it is bound more weakly. So a drop stops growing there, or falls back to this size.
+
+(c) All five measured numbers are full levels. That is much for such a simple model. But the order of the sizes is not right, and 34 does not appear in the measurement at all.
+
+(d) The barrier keeps states with a large $l$ away from the centre, so they live near the rim. There the slow rise lifts them. States with a small $l$ and more nodes are often further inside. So 1f moves up towards 2p. The jump after 34 shrinks, and the one after 40 grows. In the same way 1d moves up towards 2s, and 18 gives way to 20. In a round spring, @exr:agm-spring-ball, these pairs even have equal energies.
+:::
+
+::: hint exr:agm-first-bound
+At the edge $u$ and $u'$ must fit together (@sec:sst-finite-well). For $l = 1$ look at the product $r\,u$. What is its slope outside? For $E = 0$ the wave inside has $K^2 = 2mU_0/\hbar^2$.
+:::
+
+::: answer exr:agm-first-bound
+(a) $u$ is constant outside, and $KR = \pi/2$. (c) $KR = \pi$, so $U_0 = \pi^2\hbar^2/2mR^2$. (d) No. It would take $\qty{93}{MeV}$.
+:::
+
+::: solution exr:agm-first-bound
+(a) Outside $u'' = 0$, so $u$ is a straight line. A bound state must not grow, and a line that falls would cross zero and grow on the other side. So it is flat. A little below $E = 0$ it falls slowly. Inside $u = \sin Kr$. Its slope at $R$ must be zero, and the first time this happens is at $KR = \pi/2$. So $U_0 = \hbar^2K^2/2m = \pi^2\hbar^2/8mR^2$.
+
+(b) $(1/r)'' = 2/r^3$, and this is $\frac{2}{r^2} \cdot \frac1r$. The factor 2 is $l(l + 1)$.
+
+(c) Outside $r\,u$ is constant, so its slope is zero. Inside
+$$ r\,u = \frac{\sin Kr}{K} - r\cos Kr , \qquad (r\,u)' = \cos Kr - \cos Kr + Kr\sin Kr = Kr\sin Kr . $$
+At $R$ this is zero for the first time if $KR = \pi$. That is twice the value of (a), and the depth goes as its square.
+
+(d) By (a) the smallest depth for $l = 0$ is $\qty{23}{MeV}$. For $l = 1$ it is $4 \times 23.2 = \qty{93}{MeV}$. The hole has only 34. Nobody has found a deuteron with $l = 1$.
+:::
+
+## Molecules
+
+::: answer exr:agm-isotope
+(a) 7.172 units. (b) $\qty{110.189}{GHz}$. (c) 7.200 units and $\qty{109.769}{GHz}$. (d) By 0.005 %, or $\qty{0.006}{pm}$. (e) About $\qty{13000}{km/s}$. No.
+:::
+
+::: solution exr:agm-isotope
+(a) $13.003 \times 15.995/28.998 = 7.172$.
+
+(b) The frequency goes as $1/\mu$. So $\nu = 115.271 \times 6.856/7.172 = \qty{110.19}{GHz}$, or 110.189 with more digits in the masses.
+
+(c) $12.000 \times 17.999/29.999 = 7.200$, and $115.271 \times 6.856/7.200 = \qty{109.77}{GHz}$.
+
+(d) $\nu$ goes as $1/(\mu r_0^2)$. The measured line of ${}^{13}$CO is higher by the factor $110.201/110.189 = 1.00011$. So $r_0$ is smaller by half of this, 0.005 %. The heavier molecule has a smaller step $\hbar\omega$, and in its lowest state it sits lower in the well. The well is wider on the outer side. So the mean distance is a little shorter, further down.
+
+(e) The frequency is lower by the part $5.070/115.271 = 0.044$. So the simple rule for slow motion gives 4.4 % of the speed of light, about $\qty{13000}{km/s}$. The full rule of relativity gives 4.5 %. Clouds in our galaxy move at some hundred kilometres each second at most. There the two lines are never mixed up. For a distant galaxy one line is not enough.
+:::
+
+::: answer exr:agm-two-clouds
+(a) A: $\qty{12}{K}$. B: about $\qty{40}{K}$. (b) $\qty{12}{K}$. (c) A: 5 %. B: about 20 %. Higher levels are better. (d) 28 %.
+:::
+
+::: solution exr:agm-two-clouds
+(a) The ratio is $p_2/p_1 = \frac53e^{-11.06/T}$, with $T$ in kelvins. So $T = 11.06/\ln\frac{5p_1}{3p_2}$. For A: $0.268/0.404 = 0.663$, and $11.06/0.921 = 12.0$. For B: $0.223/0.177 = 1.26$, and $11.06/0.280 = 39.5$. The numbers in the figure are rounded, so 40 fits as well.
+
+(b) $p_1/p_0 = 3e^{-5.53/T}$. $0.404/0.213 = 1.897$, so $T = 5.53/\ln(3/1.897) = 12.1$.
+
+(c) An error of 5 % in the ratio changes the logarithm by 0.05. For A this is 0.05 of 0.92. For B it is 0.05 of 0.28, and the temperature can lie between 34 and $\qty{48}{K}$. The step between the two levels is small against $k_\mathrm{B}T$ there, so the ratio is nearly $\frac53$ and hardly depends on $T$. Take two levels that are further apart, for example 2 and 6.
+
+(d) $p_1/p_0 = 3e^{-5.53/2.73} = 0.395$ and $p_2/p_0 = 5e^{-16.6/2.73} = 0.011$. So $p_1 = 0.395/1.406 = 0.28$. The glow of the sky keeps more than a quarter of the molecules turning.
+:::
+
+## Beams
+
+::: answer exr:agm-three-magnets
+(a) 0.5625, 0.375 and 0.0625. (b) $\frac38$, $\frac14$ and $\frac38$. (c) All atoms have $m_l = 1$. (d) 87 %. A single magnet gives 25 %.
+:::
+
+::: solution exr:agm-three-magnets
+(a) Put $\beta = 60°$ into @eq:agm-tilted.
+
+(b) The middle beam is the dumbbell $p_{\mathbf{n}} = \sin 60°\,p_x + \cos 60°\,p_z$. The chance for $m_l = 0$ is $\cos^2 60° = \frac14$. The part with $p_x$ has the chance $\frac34$, and it is made of $m_l = 1$ and $-1$ in equal parts. The second magnet asked a new question, and its answer is not compatible with the old one. The state after it is a new state and no longer remembers the first beam.
+
+(c) With nobody looking, the three amplitudes add up again to the old state. This is the sum over a complete basis. So the third magnet finds $m_l = 1$ every time.
+
+(d) For each magnet $P_+ = \cos^4 5° = 0.9849$. Nine of them give $0.9849^9 = 0.87$. A single magnet at $90°$ gives $\cos^4 45° = \frac14$. With many small steps you can turn the state along and lose almost nothing.
 :::
