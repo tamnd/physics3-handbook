@@ -11507,8 +11507,8 @@ symbols:
     macro: '\mathbf{y}'
     meaning: 'the state, the vector of the unknowns'
     volume: F5
-  - latex: '\mathbf{f}'
-    macro: '\mathbf{f}'
+  - latex: '\mathbf{f}(t, \mathbf{y})'
+    macro: '\mathbf{f}(t, \mathbf{y})'
     meaning: 'the slope, the right side of the system'
     volume: F5
   - latex: '\mathbf{y}_0'
