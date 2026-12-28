@@ -1,0 +1,12 @@
+key: ragazzini1947
+type: article
+authors: [J. R. Ragazzini, R. H. Randall, F. A. Russell]
+title: "Analysis of problems in dynamics by electronic circuits"
+journal: Proceedings of the IRE
+volume: 35
+number: "5"
+year: 1947
+pages: "444-452"
+doi: 10.1109/JRPROC.1947.232616
+open: false
+note: "The paper that named the operational amplifier: a DC amplifier of high gain with feedback that adds, integrates and differentiates, for analog computers. E2 Chapter 5 cites it for the history of the op-amp."

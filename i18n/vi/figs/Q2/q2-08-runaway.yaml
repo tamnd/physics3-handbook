@@ -1,0 +1,11 @@
+# The labels of figs/Q2/q2-08-runaway.py in Vietnamese.
+'$-0.2$': '$-0{,}2$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$-1.05$': '$-1{,}05$'
+'$-1.01$': '$-1{,}01$'
+'$-1.001$': '$-1{,}001$'
+'$-0.999$': '$-0{,}999$'
+'$-0.99$': '$-0{,}99$'
+'$-0.95$': '$-0{,}95$'
+'Seven curves of u against rho from 0 to 9. All rise together from zero to a top of 0.37 at 1 and then fall together. The black curve in the middle, for minus 1, ends in a flat tail. Three curves with less energy leave it one after the other and run up. Three curves with more energy leave it in the same way and run down through zero.': 'Bảy đường cong của u theo rho từ 0 đến 9. Tất cả cùng đi lên từ không đến đỉnh 0,37 tại 1 rồi cùng hạ xuống. Đường màu đen ở giữa, ứng với trừ 1, kết thúc bằng một cái đuôi nằm ngang. Ba đường có ít năng lượng hơn lần lượt rời nó và chạy lên. Ba đường có nhiều năng lượng hơn cũng rời nó như thế và chạy xuống qua số không.'

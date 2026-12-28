@@ -865,3 +865,12 @@
     en: [levers]
   home: S15/09-torque-and-balance/03-trq-balance
   prerequisites: [static-equilibrium-s15]
+# tipping angle is homed in M1 (tipping-angle), which S15 cannot link to (C006).
+- id: tipping-angle-s15
+  term:
+    en: tipping angle
+    vi: góc lật
+  forms:
+    en: [tipping angles]
+  home: S15/09-torque-and-balance/06-trq-stability
+  prerequisites: [torque-s15, centre-of-gravity-s15]

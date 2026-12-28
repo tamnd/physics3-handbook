@@ -38,7 +38,7 @@ assert abs(eta(0.0)) < 1e-12 and abs(eta(3.0)) < 1e-12 and bump(X0 - 0.6) < 1e-6
 @figure("f4-13-variation", size=(WIDE, 2.7), alt=ALT)
 def variation(c):
     xs = np.linspace(0, 3, 200)
-    up = ph.Frame(c, (0, 3), (0, 1.7), box=(0, 1.85, 3.0, 3.55))
+    up = ph.Frame(c, (-0.12, 3), (0, 1.7), box=(0, 1.85, 3.0, 3.55))
     up.axes("x", "y", xticks=(0, 3), yticks=(), xticklabels=("x_1", "x_2"), grid=False)
     up.curve((xs, y(xs)), color="ink", label="y(x)", at=0.3, pos="below right")
     up.curve((xs, y(xs) + EPS * eta(xs)), color="accent", label="y + \\varepsilon\\eta", at=0.45, pos="above left")
@@ -47,7 +47,7 @@ def variation(c):
     c.path([up(XM, y(XM)), up(XM, y(XM) + EPS * eta(XM))], color="ink", width=style.CTRL, arrow="<->")
     c.label(up(XM, y(XM) + 0.5 * EPS * eta(XM)), "\\varepsilon\\eta", pos="right", gap=3)
 
-    lo = ph.Frame(c, (0, 3), (-0.15, 1.3), box=(0, 0, 3.0, 1.3))
+    lo = ph.Frame(c, (-0.12, 3), (-0.15, 1.3), box=(0, 0, 3.0, 1.3))
     lo.axes("x", "\\eta", xticks=(0, X0, 3), yticks=(), xticklabels=("x_1", "x_0", "x_2"), grid=False, xat=0)
     lo.curve((xs, eta(xs)), color="ink")
     fine = np.linspace(X0 - 0.6, X0 + 0.6, 121)

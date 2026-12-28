@@ -1,0 +1,12 @@
+key: laskar1989
+type: article
+authors: [Jacques Laskar]
+title: "A numerical experiment on the chaotic behaviour of the Solar System"
+journal: Nature
+volume: 338
+number: 6212
+year: 1989
+pages: "237-238"
+doi: 10.1038/338237a0
+open: false
+note: Integrates averaged equations for the eight planets over 200 million years and finds the motion chaotic. A small error grows by the factor e about every 5 million years. F5 Chapter 7 opens with it.

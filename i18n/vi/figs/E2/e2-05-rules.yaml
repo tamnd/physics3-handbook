@@ -1,0 +1,7 @@
+# The labels of figs/E2/e2-05-rules.py in Vietnamese.
+'The circuit of the non-inverting amplifier again, with its numbers. The plus input is at 0.2000000 volts and the minus input at 0.1999945 volts, and a small double arrow between them reads 5.5 microvolts. Above the op-amp, the currents into the two inputs are about 1 picoampere. The output is at 2.19994 volts. An arrow of 20 microamperes runs back along the resistor of 100 kilohms, from the output towards the minus input, and a second arrow of 20 microamperes runs down the resistor of 10 kilohms to the ground.': 'Lại mạch khuếch đại không đảo, lần này có các con số. Đầu vào không đảo ở 0,2000000 vôn và đầu vào đảo ở 0,1999945 vôn, và một mũi tên hai đầu nhỏ giữa chúng ghi 5,5 micrôvôn. Phía trên bộ khuếch đại thuật toán, dòng điện vào hai đầu vào chỉ khoảng 1 picôampe. Đầu ra ở 2,19994 vôn. Một mũi tên 20 micrôampe chạy ngược dọc điện trở 100 kilôôm, từ đầu ra về phía đầu vào đảo, và một mũi tên 20 micrôampe thứ hai chạy xuống qua điện trở 10 kilôôm tới đất.'
+'$0.20\ \mathrm{V}$': '$0{,}20\ \mathrm{V}$'
+'$2.19994\ \mathrm{V}$': '$2{,}19994\ \mathrm{V}$'
+'$5.5\ \mu\mathrm{V}$': '$5{,}5\ \mu\mathrm{V}$'
+'$0.2000000\ \mathrm{V}$': '$0{,}2000000\ \mathrm{V}$'
+'$0.1999945\ \mathrm{V}$': '$0{,}1999945\ \mathrm{V}$'
