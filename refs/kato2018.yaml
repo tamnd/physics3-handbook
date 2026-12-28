@@ -1,0 +1,12 @@
+key: kato2018
+type: article
+authors: [Seiji Kato, Fred G. Rose, David A. Rutan, Tyler J. Thorsen, Norman G. Loeb, David R. Doelling, Xianglei Huang, William L. Smith, Wenying Su, Seung-Hee Ham]
+title: "Surface Irradiances of Edition 4.0 Clouds and the Earth's Radiant Energy System (CERES) Energy Balanced and Filled (EBAF) Data Product"
+journal: Journal of Climate
+volume: 31
+number: 11
+year: 2018
+pages: 4501-4527
+doi: 10.1175/JCLI-D-17-0523.1
+open: true
+note: The method of the CERES EBAF record of the sunlight and the infrared at the surface, computed with a radiative transfer model from the measured clouds, aerosols and atmosphere and made to agree with the fluxes at the top of the air. B2 Chapter 2 uses Edition 4.2 (data/B2/ceres-ebaf) for the albedo of surfaces and the flows at the ground.
