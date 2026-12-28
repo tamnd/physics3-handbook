@@ -4,6 +4,7 @@ tbl:sst-dingle (asserted).
 """
 
 import csv
+import os
 import sys
 
 from phb.figlib import FULL, figure, style
@@ -12,7 +13,8 @@ from phb.figlib import physics as ph
 sys.path.insert(0, "figs/Q2")
 from _q2_02b import photons  # noqa: E402
 
-with open("data/Q2/dingle1974/extract/peaks.csv") as fh:
+HERE = os.path.dirname(os.path.abspath(__file__))
+with open(os.path.join(HERE, "../../data/Q2/dingle1974/extract/peaks.csv")) as fh:
     ROWS = list(csv.DictReader(line for line in fh if not line.startswith("#")))
 SEEN = {t: [1000 * float(r["energy_eV"]) for r in ROWS if r["thickness_nm"] == str(t)] for t in (14, 21)}
 MEAS = {t: [e - v[0] for e in v] for t, v in SEEN.items()}

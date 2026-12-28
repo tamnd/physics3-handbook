@@ -1358,3 +1358,21 @@ width of a barrier between two wells: bề rộng của rào giữa hai giếng
 energy of the even state of a pair: năng lượng của trạng thái chẵn trong cặp
 energy of the odd state of a pair: năng lượng của trạng thái lẻ trong cặp
 time for the way over to the other well: thời gian để sang giếng bên kia
+
+# Q2 chapter 3, Scattering and tunnelling in one dimension
+energy of the particles of a beam: năng lượng của các hạt trong chùm
+height of a step or a barrier: độ cao của bậc hoặc của rào
+wave number in front of an edge: số sóng ở phía trước bậc
+wave number behind an edge: số sóng ở phía sau bậc
+reflection probability of a step or a barrier: xác suất phản xạ của bậc hoặc của rào
+transmission probability of a step or a barrier: xác suất truyền qua của bậc hoặc của rào
+width of a smooth step from 10 % to 90 %: bề rộng của bậc thoải, từ 10 % đến 90 %
+constant of the tail in a barrier: hằng số của cái đuôi trong rào
+depth of the tail under a step: độ sâu của cái đuôi dưới bậc
+angle with the tangent kappa over k_1: góc có tang bằng kappa chia k_1
+place of the hard wall that reflects like a step: vị trí của vách cứng phản xạ giống như bậc
+delay of a packet reflected by a step: độ trễ của bó sóng phản xạ từ bậc
+width of a barrier or a well: bề rộng của rào hoặc của giếng
+clear energies of a barrier: các năng lượng trong suốt của rào
+transmission probability of one of two equal barriers: xác suất truyền qua của một trong hai rào giống nhau
+height of a thin barrier times its width: độ cao của một rào mỏng nhân với bề rộng của nó
