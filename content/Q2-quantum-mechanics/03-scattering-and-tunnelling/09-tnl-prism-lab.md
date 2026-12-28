@@ -7,7 +7,7 @@ The tail of an electron is a tenth of a nanometre deep. The tail of light is a t
 ::: lab lab:tnl-prism (A dark spot in a perfect mirror) {kind=home kit=optics}
 *Goal.* See light cross a gap of air that it should not cross. Find how wide the gap is where half of the light gets across.
 
-*Kit.* A right-angle prism of glass with three clear faces, the two short faces $\qty{25}{mm}$ wide. A plano-convex lens of glass with the focal length $\qty{1}{m}$, as wide as the prism or wider. Shops for school optics sell both. A phone that fills its screen with a picture of one plain colour: red, green or blue. A second phone with a close-up camera, or a magnifier. Black paper, a lens cloth, a soft brush and some books. Do not take a prism with a silvered or painted face.
+*Kit.* A right-angle prism of glass with three clear faces, the two short faces $\qty{25}{mm}$ wide. A plano-convex lens of glass with the focal length $\qty{1}{m}$, as wide as the prism or wider. Shops for school optics sell both. A phone that fills its screen with a picture of one plain colour: red, green or blue. A magnifier, or a second phone with a close-up camera. Black paper, a lens cloth, a soft brush, a ruler and some books. Do not take a prism with a silvered or painted face.
 
 *Which gap do you need?* Light reaches a few tenths of a micrometre into the air. A hair is about $\qty{70}{\micro m}$ thick, and a grain of house dust 5 to $\qty{50}{\micro m}$. No hand can hold two flat pieces of glass so close. The lens does it for you. It touches the prism at one point, and from there the gap opens slowly: $\qty{0.24}{\micro m}$ at half a millimetre from the contact, and $\qty{0.96}{\micro m}$ at one millimetre.
 
@@ -20,18 +20,19 @@ The tail of an electron is a tenth of a nanometre deep. The tail of light is a t
 
 *See the spot.*
 
-5. Fill the screen of the phone with green, at full brightness. Lean the phone against the books at $45^\circ$, a few centimetres from one short face, so that the screen faces it.
-6. Look straight into the other short face. Your line of sight now goes down at $45^\circ$. The long face shines in full green, as a mirror. Near its middle there is a dark spot, smaller than a millimetre. Look at it through the magnifier.
-7. Raise your head slowly. At some height the mirror turns dull, and thin rings appear around the spot. Go down again. The rings go away, and the spot stays.
-8. Press lightly with one finger on the top edge of the prism. The spot grows. Let go, and it shrinks.
+5. Pile up books to a height of about $\qty{8}{cm}$, with their edge $\qty{12}{cm}$ to the left of the prism. One short face of the prism must look to the books, and the other to you.
+6. Fill the screen of the phone with green, at full brightness. Lay the phone on the books with its screen down, so that it sticks out by $\qty{7}{cm}$ towards the prism. If it tips, put a book on its other end. Now the screen hangs above the prism, and its light falls at about $45^\circ$ on the near short face.
+7. Look straight into the other short face, from above at $45^\circ$. The long face shines in full green, as a mirror. Near its middle there is a dark spot, smaller than a millimetre. Look at it through the magnifier.
+8. Raise your head slowly. At some height the mirror turns dull, and thin rings appear around the spot. Go down again. The rings go away, and the spot stays.
+9. Press lightly with one finger on the top edge of the prism. The spot grows. Let go, and it shrinks.
 
 *Measure it.*
 
-9. Take a close-up picture through the short face, with the whole length of the prism in it. Change the screen to red and then to blue, and take the same picture. Move nothing else. Do this five times.
-10. At the end put a drop of water between the lens and the prism. Now the whole wet place is dark.
+10. Take a close-up picture through the short face, with the whole length of the prism in it. Change the screen to red and then to blue, and take the same picture. Move nothing else. Do this five times.
+11. At the end put a drop of water between the lens and the prism. Now the whole wet place is dark.
 
 ::: figure fig:tnl-lab-setup {fig=q2-03-lab-setup width=1}
-The lab from the side. The light of the screen enters one short face and meets the long face at $45^\circ$. The curve of the lens is drawn far too strong. In truth the gap at the edge of the prism is only $\qty{0.15}{mm}$.
+The lab from the side. The light of the screen enters one short face and meets the long face at $45^\circ$. The curve of the lens is drawn far too strong. In truth the gap under the edge of the prism is only $\qty{0.3}{mm}$.
 :::
 
 ::: safety
@@ -44,10 +45,10 @@ Never look at the Sun through a prism or a lens, and never let the Sun shine on 
 The long face returns all the light, except in the spot. There the light has gone down through the gap into the lens. Nobody lights the lens from below, so the spot is dark, @fig:tnl-lab-spot. It has no sharp edge, because the light that crosses gets weaker little by little as the gap opens.
 
 ::: figure fig:tnl-lab-spot {fig=q2-03-lab-spot width=1}
-(a) The spot in green light, computed. You look at the face at $45^\circ$, so the round spot appears as an ellipse. (b) The part of the light that is reflected, against the distance from the middle of the spot, for blue and red light. The line at one half marks the edge that you measure.
+(a) The spot in green light, computed. You look at the face at $45^\circ$, so the round spot appears as an ellipse. (b) The part of the light that is reflected, against the distance from the middle of the spot, for blue light (solid, $\qty{460}{nm}$) and red light (dashed, $\qty{625}{nm}$). The line at one half marks the edge that you measure.
 :::
 
-The rings of step 7 are the rings of Newton (@sec:ifr-films). They appear when the light meets the long face more steeply than at the critical angle of $41^\circ$. Then a real wave runs through the gap, and the waves from its two sides add or cancel. At $45^\circ$ there is no such wave. The light only gets weaker with the gap, and there are no rings. So the spot is not a pattern of interference.
+The rings of step 8 are the rings of Newton (@sec:ifr-films). They appear when the light meets the long face more steeply than at the critical angle of $41^\circ$. Then a real wave runs through the gap, and the waves from its two sides add or cancel. At $45^\circ$ there is no such wave. The light only gets weaker with the gap, and there are no rings. So the spot is not a pattern of interference.
 
 Water in the gap makes the critical angle $61^\circ$. At $45^\circ$ the light then passes into the water as a real wave, and from there into the lens. No tail is needed, and the thickness of the water does not matter.
 
@@ -75,7 +76,7 @@ For green light this is $\qty{107}{nm}$. For light with its electric field along
 
 *Is it the contact?* You may suspect that the spot is only the place where the two pieces of glass touch. Your three colours decide this. A contact has one size, whatever the light. But the spot is wider in red than in blue. The longer wave has the longer tail, and it crosses a wider gap. So at the rim of the spot light goes through air.
 
-*A constant error.* All three gaps are about $\qty{25}{nm}$ larger than the theory says. A constant error has a reason, and here it is the weight of the prism. It weighs $\qty{0.2}{N}$. That is enough to flatten the glass at the contact to a small disc, $\qty{0.24}{mm}$ across. So the two faces come closer around it, by $\qty{28}{nm}$ at most. A finger presses with some newtons and makes the disc three times as wide. That is what you saw in step 8, and that is why nobody touches the prism while you measure.
+*A constant error.* All three gaps are about $\qty{25}{nm}$ larger than the theory says. A constant error has a reason, and here it is the weight of the prism. It weighs $\qty{0.2}{N}$. That is enough to flatten the glass at the contact to a small disc, $\qty{0.24}{mm}$ across. So the two faces come closer around it, by $\qty{28}{nm}$ at most. A finger presses with some newtons and makes the disc three times as wide. That is what you saw in step 9, and that is why nobody touches the prism while you measure.
 
 *If it fails.* No spot at all: a grain of dust holds the two pieces apart, so clean them again. If a spot appears only while you press, it is dust too. The mirror is dull, with rings: you look from too high up. Many spots or a crooked one: there is grease or water in the gap. The spot does not change with the colour: something pressed on the prism, or the camera moved.
 
