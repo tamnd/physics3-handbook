@@ -108,6 +108,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the Q value of a decay'
+      # R1 chapter 8, Energy and momentum
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the energy that a reaction sets free'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -4253,6 +4256,9 @@ symbols:
       # R1 Special Relativity, chapter 1
       - scope: R1/01-the-problem
         meaning: 'the amplitude of the swing of the fringes'
+      # R1 chapter 8, Energy and momentum
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the mass number $Z + N$'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -8093,6 +8099,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the stiffness number of a string
+      # R1 chapter 8, Energy and momentum
+      - scope: R1/08-energy-and-momentum
+        meaning: 'the binding energy of a nucleus'
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
