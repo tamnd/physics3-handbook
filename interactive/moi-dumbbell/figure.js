@@ -136,14 +136,19 @@ phbFigure("moi-dumbbell", (function () {
       var up = [-s, -c], dn = [s, c];
       function seg(x1, y1, x2, y2) { segs.push([x1, y1, x2, y2]); }
       // a label of width w near (x, y): the first free place along the directions g, off px from the point
+      // (the box clears the point by off at least, whatever the direction; farther places are tried next)
       function place(x, y, w, str, cls, dirs, off) {
-        for (var j = 0; j < dirs.length; j++) {
-          var g = dirs[j], cx = x + g[0] * (off + w / 2 * Math.abs(g[0])), cy = y + g[1] * (off + 6 * Math.abs(g[1]));
-          var b = [cx - w / 2 - 1, cy - 7, cx + w / 2 + 1, cy + 6], ok = true, q;
-          if (b[0] < 3 || b[2] > PX - 6 || b[1] < 3 || b[3] > SH - 3) continue;
-          for (q = 0; q < boxes.length && ok; q++) if (meets(b, boxes[q])) ok = false;
-          for (q = 0; q < segs.length && ok; q++) if (clip(b, segs[q])) ok = false;
-          if (ok) { boxes.push(b); out.push(tx(cls, cx, cy + 3.5, str)); return true; }
+        var offs = [off, off + 8, off + 18, off + 30];
+        for (var o = 0; o < offs.length; o++) {
+          for (var j = 0; j < dirs.length; j++) {
+            var g = dirs[j], D = offs[o] + (w / 2 + 1) * Math.abs(g[0]) + 7 * Math.abs(g[1]);
+            var cx = x + g[0] * D, cy = y + g[1] * D;
+            var b = [cx - w / 2 - 1, cy - 7, cx + w / 2 + 1, cy + 6], ok = true, q;
+            if (b[0] < 3 || b[2] > PX - 6 || b[1] < 3 || b[3] > SH - 3) continue;
+            for (q = 0; q < boxes.length && ok; q++) if (meets(b, boxes[q])) ok = false;
+            for (q = 0; q < segs.length && ok; q++) if (clip(b, segs[q])) ok = false;
+            if (ok) { boxes.push(b); out.push(tx(cls, cx, cy + 3.5, str)); return true; }
+          }
         }
         return false;
       }
@@ -154,6 +159,10 @@ phbFigure("moi-dumbbell", (function () {
       }
       var u0 = m.axis ? 0 : -HALF, u1 = m.axis ? 2 * HALF : HALF;
       var um = [m.axis ? HALF - m.x : -m.x, m.axis ? HALF + m.x : m.x];
+      // the masses are drawn smaller when they come close, so that they never cover each other; about the middle they
+      // keep clear of the axis too, and its ring is left out when they come near it (the dot stays)
+      var rb = Math.min(RB, K * m.x - 0.5), ring = true;
+      if (!m.axis) { rb = Math.min(rb, K * m.x - 2.5); ring = K * m.x - rb >= 6.5; }
       // the start place of the rod, once it has turned
       if (th > 0.005) {
         var s0 = [AX + K * u0, AY], s1 = [AX + K * u1, AY];
@@ -179,12 +188,12 @@ phbFigure("moi-dumbbell", (function () {
       var pm2 = P(um[1]), d0 = [AX + DIM * dn[0], AY + DIM * dn[1]], d1 = [pm2[0] + DIM * dn[0], pm2[1] + DIM * dn[1]];
       var dl = K * m.r2;
       out.push(ln("muted", AX + 8 * dn[0], AY + 8 * dn[1], d0[0] + 4 * dn[0], d0[1] + 4 * dn[1], ' style="stroke-dasharray:2 2"'));
-      out.push(ln("muted", pm2[0] + (RB + 3) * dn[0], pm2[1] + (RB + 3) * dn[1], d1[0] + 4 * dn[0], d1[1] + 4 * dn[1],
+      out.push(ln("muted", pm2[0] + (rb + 3) * dn[0], pm2[1] + (rb + 3) * dn[1], d1[0] + 4 * dn[0], d1[1] + 4 * dn[1],
         ' style="stroke-dasharray:2 2"'));
       out.push(ln("tick", d0[0], d0[1], d1[0], d1[1]));
       seg(d0[0], d0[1], d1[0], d1[1]);
       seg(AX + 8 * dn[0], AY + 8 * dn[1], d0[0] + 4 * dn[0], d0[1] + 4 * dn[1]);
-      seg(pm2[0] + (RB + 3) * dn[0], pm2[1] + (RB + 3) * dn[1], d1[0] + 4 * dn[0], d1[1] + 4 * dn[1]);
+      seg(pm2[0] + (rb + 3) * dn[0], pm2[1] + (rb + 3) * dn[1], d1[0] + 4 * dn[0], d1[1] + 4 * dn[1]);
       if (dl > 16) {
         var ux = [c, -s], hw = 2.8, hl = 6;
         out.push(pg("fill-ink head", [d0, [d0[0] + hl * ux[0] + hw * up[0], d0[1] + hl * ux[1] + hw * up[1]],
@@ -195,15 +204,16 @@ phbFigure("moi-dumbbell", (function () {
       // the masses 1 and 2, and the axis on top
       var pm = [P(um[0]), pm2];
       for (k = 0; k < 2; k++) {
-        out.push(circ("body", pm[k][0], pm[k][1], RB, ' style="fill:var(--grid0, #e4e4e4);stroke-width:1.4"'));
-        out.push(tx(A, pm[k][0], pm[k][1] + 3.5, String(k + 1)));
-        boxes.push([pm[k][0] - RB, pm[k][1] - RB, pm[k][0] + RB, pm[k][1] + RB]);
+        out.push(circ("body", pm[k][0], pm[k][1], rb, ' style="fill:var(--grid0, #e4e4e4);stroke-width:1.4"'));
+        if (rb >= 9) out.push(tx(A, pm[k][0], pm[k][1] + 3.5, String(k + 1)));
+        boxes.push([pm[k][0] - rb, pm[k][1] - rb, pm[k][0] + rb, pm[k][1] + rb]);
       }
-      out.push(circ("body", AX, AY, 5, ' style="stroke-width:1.2"'), circ("dot", AX, AY, 1.6));
-      boxes.push([AX - 6, AY - 6, AX + 6, AY + 6]);
+      if (ring) out.push(circ("body", AX, AY, 5, ' style="stroke-width:1.2"'));
+      out.push(circ("dot", AX, AY, 1.6));
+      boxes.push(ring ? [AX - 6, AY - 6, AX + 6, AY + 6] : [AX - 2, AY - 2, AX + 2, AY + 2]);
       // the labels: the masses above the rod, the distance under its line, the torque by its arrow
       var mk = t.num(M, 1) + " kg", wm = 6.2 * mk.length;
-      for (k = 1; k >= 0; k--) place(pm[k][0], pm[k][1], wm, mk, "lab", around(up), RB + 4);
+      for (k = 1; k >= 0; k--) place(pm[k][0], pm[k][1], wm, mk, "lab", around(up), rb + 4);
       var rs = t.num(m.r2, 2) + " m", wr = 6.2 * rs.length, dm = [(d0[0] + d1[0]) / 2, (d0[1] + d1[1]) / 2];
       place(dm[0], dm[1], wr, rs, "lab", around(dn), 4);
       var am = (a0 + a1) / 2, qt = Q(am, RA);
