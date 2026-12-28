@@ -1,10 +1,9 @@
-"""B2, Chapter 1, fig:enu-population, Section 2 (one person). The countries of the world in 2024 as bars side by
-side, sorted by their primary power per person: the width of each bar is the population, the height the power per
-person in kilowatts, so the area of each bar is the energy of the country. Every country of countries.csv of
-data/B2/owid-energy with a population and an energy above zero in 2024 (method of 2026), power = kWh per person times
-1/8784, a year of 366 days. Bars above 12 kW (small countries such as Iceland and Qatar) are cut at the top. A dashed
-line marks the world mean, 164 494 TW h over 8.162 billion people, 2.29 kW. The asserts check the numbers of the
-text."""
+"""B2, Chapter 1, fig:enu-population, Section 2 (one person). The countries of the world in 2024 as bars side by side,
+sorted by their primary power per person: the width of each bar is the population, the height the power per person in
+kilowatts, so the area of each bar is the energy of the country. Every country of countries.csv of data/B2/owid-energy
+with a population and an energy above zero in 2024 (physical energy content), power = kWh per person times 1/8784, a
+year of 366 days. Bars above 12 kW (small countries such as Iceland and Qatar) are cut at the top. A dashed line marks
+the world mean, 164 494 TW h over 8.162 billion people, 2.29 kW. The asserts check the numbers of the text."""
 
 import os
 import sys
