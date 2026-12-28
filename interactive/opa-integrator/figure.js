@@ -21,7 +21,7 @@ phbFigure("opa-integrator", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dx="1" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dx="1" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   // the time runs over two periods; the input is drawn on +-1.2 V, the output on 0 to 5 V
   function X(ph) { return X0 + (X1 - X0) * ph / 2; }
   function TY(v) { return TY0 - (TY0 - TY1) * (v + 1.2) / 2.4; }

@@ -24,7 +24,7 @@ phbFigure("opa-gbw", (function () {
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
   function sub(s, rest) {
     return '<tspan class="sub" dx="1" dy="3">' + s + '</tspan><tspan dx="' + (rest ? 3 : 0) + '" dy="-3">' +
-      (rest || "") + "</tspan>";
+      (rest || "\u200b") + "</tspan>";
   }
   // x is log10 f from 0 to 7, y is log10 |G| from -1 to 6
   function X(lg) { return X0 + (X1 - X0) * lg / 7; }
