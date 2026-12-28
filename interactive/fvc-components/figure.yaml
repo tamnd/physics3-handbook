@@ -1,0 +1,106 @@
+# R1, chapter 7, fig:fvc-opening. The arrows A = (5, 4), L = (4, 4) and B = (2, 4) of the opening, in years and light
+# years, on the diagram of a frame S' that moves at beta c along x. Their components in S' follow from eq:fvc-boost;
+# the norms 9, 0 and -12 and the scalar product A.B = -6 are the same in every frame (ex:fvc-three-arrows). The time
+# component of B, gamma (2 - 4 beta), is zero at 0.5c and negative above it (exr:fvc-beacon). The start value is the
+# frame of the figure, 0.6c: A = (3.25, 1.25), L = (2, 2) and B = (-0.5, 3.5).
+inputs:
+  - key: beta
+    label:
+      en: "Speed of S′, <var>v</var>/<var>c</var>"
+      vi: "Tốc độ của S′, <var>v</var>/<var>c</var>"
+    min: -0.6
+    max: 0.8
+    step: 0.05
+    start: 0.6
+readout:
+  - key: gamma
+    label:
+      en: "Lorentz factor, <var>γ</var>"
+      vi: "Hệ số Lorentz, <var>γ</var>"
+    unit: ""
+    digits: 3
+  - key: a0
+    label:
+      en: "Time of the arrival in S′, <var>A</var>′⁰"
+      vi: "Thời điểm tới nơi trong S′, <var>A</var>′⁰"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: a1
+    label:
+      en: "Place of the arrival in S′, <var>A</var>′¹"
+      vi: "Vị trí tới nơi trong S′, <var>A</var>′¹"
+    unit:
+      en: "light years"
+      vi: "năm ánh sáng"
+    digits: 2
+  - key: b0
+    label:
+      en: "Time of the beacon in S′, <var>B</var>′⁰"
+      vi: "Thời điểm đèn hiệu lóe sáng trong S′, <var>B</var>′⁰"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 2
+  - key: b1
+    label:
+      en: "Place of the beacon in S′, <var>B</var>′¹"
+      vi: "Vị trí của đèn hiệu trong S′, <var>B</var>′¹"
+    unit:
+      en: "light years"
+      vi: "năm ánh sáng"
+    digits: 2
+  - key: nA
+    label:
+      en: "Norm of <var>A</var>, the same in every frame"
+      vi: "Chuẩn của <var>A</var>, như nhau trong mọi hệ quy chiếu"
+    unit:
+      en: "square years"
+      vi: "năm bình phương"
+    digits: 2
+  - key: nB
+    label:
+      en: "Norm of <var>B</var>, the same in every frame"
+      vi: "Chuẩn của <var>B</var>, như nhau trong mọi hệ quy chiếu"
+    unit:
+      en: "square years"
+      vi: "năm bình phương"
+    digits: 2
+  - key: ab
+    label:
+      en: "Scalar product <var>A</var>·<var>B</var>"
+      vi: "Tích vô hướng <var>A</var>·<var>B</var>"
+    unit:
+      en: "square years"
+      vi: "năm bình phương"
+    digits: 2
+say:
+  rest:
+    en: "This is the frame of the Earth. The ship arrives after {a0} years, {a1} light years away, and the beacon flashes {b0} years after the departure."
+    vi: "Đây là hệ quy chiếu của Trái Đất. Con tàu tới nơi sau {a0} năm, cách {a1} năm ánh sáng, còn đèn hiệu lóe sáng {b0} năm sau lúc khởi hành."
+  after:
+    en: "In S′ the ship arrives after {a0} years, and the beacon flashes {b0} years after the departure. Every component has changed, but the three norms have not."
+    vi: "Trong S′ con tàu tới nơi sau {a0} năm, còn đèn hiệu lóe sáng {b0} năm sau lúc khởi hành. Mọi thành phần đều đã đổi, nhưng ba chuẩn thì không."
+  once:
+    en: "In S′ the beacon flashes at the moment of the departure, {b1} light years away. This happens only in the frame at 0.5c."
+    vi: "Trong S′ đèn hiệu lóe sáng đúng lúc khởi hành, ở cách {b1} năm ánh sáng. Điều này chỉ xảy ra trong hệ quy chiếu ở 0,5c."
+  before:
+    en: "In S′ the beacon flashes before the departure. The pair is spacelike, so its order depends on the frame. The ship still arrives {a0} years after the departure."
+    vi: "Trong S′ đèn hiệu lóe sáng trước lúc khởi hành. Cặp sự kiện này thuộc kiểu không gian, nên thứ tự của chúng phụ thuộc hệ quy chiếu. Con tàu vẫn tới nơi {a0} năm sau lúc khởi hành."
+checks:
+  # the frame of the figure, 0.6c: A = (3.25, 1.25), L = (2, 2), B = (-0.5, 3.5)
+  - in: {}
+    out: {gamma: 1.25, a0: 3.25, a1: 1.25, l0: 2, b0: -0.4999999999999999, b1: 3.5, nA: 9, nL: 0, nB: -12, ab: -6, say: before}
+  # the frame of the Earth: A = (5, 4), B = (2, 4)
+  - in: {beta: 0}
+    out: {gamma: 1, a0: 5, a1: 4, l0: 4, b0: 2, b1: 4, nA: 9, nL: 0, nB: -12, ab: -6, say: rest}
+  # 0.5c: the beacon flashes at the departure, sqrt(12) = 3.46 light years away
+  - in: {beta: 0.5}
+    out: {gamma: 1.1547005383792517, a0: 3.4641016151377553, a1: 1.7320508075688776, l0: 2.3094010767585034, b0: 0, b1: 3.4641016151377553, nA: 9.000000000000004, nL: 0, nB: -12.000000000000005, ab: -6.000000000000003, say: once}
+  # the low end of the speed: S' moves to -x and every arrow grows
+  - in: {beta: -0.6}
+    out: {gamma: 1.25, a0: 9.25, a1: 8.75, l0: 8, b0: 5.5, b1: 6.5, nA: 9, nL: 0, nB: -12, ab: -6, say: after}
+  # the high end of the speed, the frame of the ship: A = (3, 0), B = (-2, 4)
+  - in: {beta: 0.8}
+    out: {gamma: 1.666666666666667, a0: 3.0000000000000004, a1: 0, l0: 1.3333333333333333, b0: -2.0000000000000004, b1: 4.000000000000001, nA: 9.000000000000004, nL: 0, nB: -12.000000000000005, ab: -6.000000000000003, say: before}

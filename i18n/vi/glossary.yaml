@@ -3758,6 +3758,26 @@ entries:
     home: R1
     source: university textbooks
     note: the time read by a clock that follows a world line between two events on it
+  - en: four-vector
+    vi: vectơ bốn chiều
+    home: R1
+    source: university textbooks
+    note: four components that change from one inertial frame to another by the Lorentz matrix, as (c dt, dx, dy, dz) does
+  - en: Minkowski metric
+    vi: mêtric Minkowski
+    home: R1
+    source: university textbooks
+    note: the table eta_{mu nu} = diag(1, -1, -1, -1) that gives the interval and the scalar product of four-vectors
+  - en: Lorentz invariant
+    vi: bất biến Lorentz
+    home: R1
+    source: university textbooks
+    note: a quantity that has the same value in every inertial frame
+  - en: four-velocity
+    vi: vận tốc bốn chiều
+    home: R1
+    source: university textbooks
+    note: the rate of change of the position four-vector of a body with its proper time, dx^mu/dtau
   - en: Terrell rotation
     vi: phép xoay Terrell
     home: R1
