@@ -26,7 +26,7 @@ Doctors use the shift between isotopes. A patient swallows a small amount of a s
 
 Single ions in a trap are the cleanest springs that exist. Laser light cools them to the lowest state and then lifts them step by step. Some of the best clocks and some quantum computers work with such ions.
 
-The mirrors of the detectors of gravitational waves hang on threads, and each of them has a mass of 40 kilograms. One detector watches its four mirrors with laser light and pushes against each motion. In 2021 it held their common swing so still that only about 11 steps were left in it [@whittle2021]. In the lowest state $\Delta x$ would be about $\qty{1e-19}{m}$.
+The mirrors of the detectors of gravitational waves hang on threads, and each of them has a mass of 40 kilograms. One detector watches its four mirrors with laser light and pushes against each motion. In 2021 it held their common swing so still that only about 11 steps were left in it [@whittle2021]. In the lowest state $\Delta x$ would be about $\qty{8e-20}{m}$.
 
 ## Other books
 
