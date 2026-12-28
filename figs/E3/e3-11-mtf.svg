@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.25pt" height="114.81pt" viewBox="0 0 365.25 114.81">
 <!-- figure e3-11-mtf from figs/E3/e3-11-mtf.py, function transfer; no label -->
-<metadata id="m3-figure">{"name": "e3-11-mtf", "source": "figs/E3/e3-11-mtf.py", "function": "transfer", "labels": [], "sha256": "5feb27882e30a716a75b10ca8c131308c6b7240fc75fd24671984d0fabc7f01a", "alt": "Two panels. (a) The contrast M against the spatial frequency f x, from 0 to 1100 per millimetre, for two lenses with no faults in green light of 550 nanometres. Both curves start at 1 and fall smoothly to 0: the solid curve of f/1.8 reaches 0 at its cut-off, 1010 per millimetre, and the dashed curve of f/8 already at 227 per millimetre. Dots on the curves at 100, 250 and 500 per millimetre. (b) Six small patches of vertical grey bars in two rows, f/1.8 above and f/8 below, and three columns, 100, 250 and 500 per millimetre, with 2, 5 and 10 bars across each patch. The contrast is printed under each: 0.87, 0.69 and 0.40 for f/1.8, where the bars fade but stay; 0.46, 0 and 0 for f/8, where only the bars of 100 per millimetre are left and the other two patches are plain grey."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-mtf", "source": "figs/E3/e3-11-mtf.py", "function": "transfer", "labels": [], "sha256": "caae162ac1c0642572db7219c89d62f2e45c7969e84a8af1f79111baf5cbfe17", "alt": "Two panels. (a) The contrast M against the spatial frequency f x, from 0 to 1100 per millimetre, for two lenses with no faults in green light of 550 nanometres. Both curves start at 1 and fall smoothly to 0: the solid curve of f/1.8 reaches 0 at its cut-off, 1010 per millimetre, and the dashed curve of f/8 already at 227 per millimetre. Dots on the curves at 100, 250 and 500 per millimetre. (b) Six small patches of vertical grey bars in two rows, f/1.8 above and f/8 below, and three columns, 100, 250 and 500 per millimetre, with 2, 5 and 10 bars across each patch. The contrast is printed under each: 0.87, 0.69 and 0.40 for f/1.8, where the bars fade but stay; 0.46, 0 and 0 for f/8, where only the bars of 100 per millimetre are left and the other two patches are plain grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -150,7 +150,7 @@
 </g>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 46.32 -80.56 L 46.32 -70.92 " transform="matrix(0.998, 0, 0, -0.998, -5.372, 0.229)"/>
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 100.32 -17.09 L 113.02 -17.09 " transform="matrix(0.998, 0, 0, -0.998, -5.372, 0.229)"/>
-<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 100.32 -25.06 L 113.02 -25.06 " transform="matrix(0.998, 0, 0, -0.998, -5.372, 0.229)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 100.32 -27.98 L 113.02 -27.98 " transform="matrix(0.998, 0, 0, -0.998, -5.372, 0.229)"/>
 <path fill="#1d4ed8" d="M 29.23 20.51 C 29.23 19.52 28.43 18.72 27.44 18.72 C 26.45 18.72 25.65 19.52 25.65 20.51 C 25.65 21.5 26.45 22.3 27.44 22.3 C 28.43 22.3 29.23 21.5 29.23 20.51 Z M 29.23 20.51 "/>
 <path fill="#1d4ed8" d="M 45.02 33.3 C 45.02 32.31 44.21 31.51 43.23 31.51 C 42.24 31.51 41.44 32.31 41.44 33.3 C 41.44 34.29 42.24 35.09 43.23 35.09 C 44.21 35.09 45.02 34.29 45.02 33.3 Z M 45.02 33.3 "/>
 <path fill="#1d4ed8" d="M 71.36 53.36 C 71.36 52.37 70.55 51.57 69.57 51.57 C 68.58 51.57 67.77 52.37 67.77 53.36 C 67.77 54.34 68.58 55.14 69.57 55.14 C 70.55 55.14 71.36 54.34 71.36 53.36 Z M 71.36 53.36 "/>
@@ -238,11 +238,11 @@
 <use xlink:href="#glyph-1-10" x="127.183" y="19.484"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="111.086" y="27.433"/>
+<use xlink:href="#glyph-1-0" x="111.086" y="30.347"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="116.356" y="27.433"/>
-<use xlink:href="#glyph-1-10" x="121.054" y="27.433"/>
+<use xlink:href="#glyph-1-8" x="116.356" y="30.347"/>
+<use xlink:href="#glyph-1-10" x="121.054" y="30.347"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="62.058" y="107.471"/>

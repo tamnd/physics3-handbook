@@ -73,7 +73,8 @@ def transfer(a, b):
         a.segment(f(fc, 0), f(fc, 0.14), color="ink", width=style.CONSTR, dash="dotted")
     a.label(f(FC[0], 0.14), str(round(FC[0])), pos="above", gap=1)
     a.label(f(FC[1], 0.14), str(round(FC[1])), pos="above right", gap=1)
-    key(a, 2.15, 1.75, [(col, dash, nm) for (col, dash), nm in zip(STY, ("f/1.8", "f/8"), strict=True)])
+    key(a, 2.15, 1.75, [(col, dash, nm) for (col, dash), nm in zip(STY, ("f/1.8", "f/8"), strict=True)],
+        step=0.3)
     a.caption = "the contrast"
     # --------------------------------------------------------------------------------------- (b) the patches
     for i, (n, mv) in enumerate(zip(NS, MV, strict=True)):
