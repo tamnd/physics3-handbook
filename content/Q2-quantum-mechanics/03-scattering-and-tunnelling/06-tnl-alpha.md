@@ -82,7 +82,7 @@ The half-lives of the 82 nuclei of @fig:tnl-opening. (a) The measured values aga
 
 @fig:tnl-alpha-fit shows the result. The half-lives span 25 powers of ten. The model with one fitted number misses them by a factor of 2.2 in the typical case. The largest miss of the 81 nuclei in the fit is a factor of 10, for polonium 210.
 
-The 82nd nucleus lies far off the line. For hassium 264 the table has a half-life of $\qty{0.7}{s}$, which is $\qty{1.0}{s}$ for alpha decay alone. The model gives $\qty{0.2}{ms}$. No other nucleus misses by more than a factor of 10, and this one misses by 4000. The group that saw the first atom of it decay, in 1986, found a half-life of $\qty{76}{\micro s}$ [@thoennessen2013]. So the entry in the table is probably a slip, with seconds in place of milliseconds. We left this nucleus out of the fit. When you leave out a point, always say so, and say why.
+The 82nd nucleus lies far off the line. For hassium 264 the table has a half-life of $\qty{0.7}{s}$, which makes $\qty{1.0}{s}$ when only alpha decay counts. The model gives $\qty{0.2}{ms}$. No other nucleus misses by more than a factor of 10, and this one misses by 4000. The group that saw the first atom of it decay, in 1986, found a half-life of $\qty{76}{\micro s}$ [@thoennessen2013]. So the entry in the table is probably a slip, with seconds in place of milliseconds. We left this nucleus out of the fit. When you leave out a point, always say so, and say why.
 
 ## What the model does not know
 

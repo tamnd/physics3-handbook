@@ -1,7 +1,7 @@
 ---
 title: Phân rã alpha
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/06-tnl-alpha.md
-source_hash: "965b46ab"
+source_hash: "2f67aa2b"
 translator: agent
 reviewed_by: ""
 ---
