@@ -1,7 +1,7 @@
 ---
 title: Một bộ khuếch đại thuật toán thật
 source: content/E2-electronics/05-operational-amplifiers/06-opa-real.md
-source_hash: "028d7c3f"
+source_hash: "a3aaa9e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Dòng phân cực chạy vào mỗi đầu vào, và chạy qua các điện tr�
 
 OPA2134 hơn ở tốc độ và hệ số khuếch đại, nhưng kém ở dải hiệu điện thế và dòng điện tiêu thụ. Trên nguồn $\qty{5}{V}$ của USB, các đầu vào của nó sẽ phải nằm cùng lúc trên $\qty{2.5}{V}$ và dưới $\qty{1.5}{V}$. Không hiệu điện thế nào làm được như vậy, nên vi mạch hoàn toàn không hoạt động. Trên một pin $\qty{9}{V}$, các đầu vào của nó hoạt động từ $\qty{2.5}{V}$ tới $\qty{5.5}{V}$, và đầu ra từ $\qty{0.5}{V}$ tới $\qty{7.8}{V}$. Một mức chuẩn ở giữa, $\qty{4.5}{V}$, nằm trong cả hai dải, như @fig:opa-ranges cho thấy.
 
-::: figure fig:opa-ranges {fig=e2-05-ranges width=0.8}
+::: figure fig:opa-ranges {fig=e2-05-ranges width=1.0}
 Dải hiệu điện thế của hai vi mạch, theo bảng thông số, với tải $\qty{10}{kΩ}$. Mỗi thanh là dải mà trong đó các đầu vào hoạt động (màu nhạt) hoặc đầu ra dao động được (màu đậm), giữa hai nguồn. (a) Trên $\qty{5}{V}$, MCP6002 dùng gần hết dải, còn OPA2134 không có dải đầu vào nào. (b) Trên $\qty{9}{V}$, OPA2134 hoạt động với đầu vào từ $\qty{2.5}{V}$ tới $\qty{5.5}{V}$, quanh một mức chuẩn ở $\qty{4.5}{V}$ (nét đứt).
 :::
 

@@ -1326,6 +1326,12 @@
     vi: mạch tích phân
   home: E2/05-operational-amplifiers/04-opa-integrator
   prerequisites: [inverting-amplifier, capacitor]
+- id: op-amp-differentiator
+  term:
+    en: differentiator
+    vi: mạch vi phân
+  home: E2/05-operational-amplifiers/04-opa-integrator
+  prerequisites: [op-amp-integrator]
 - id: active-filter
   term:
     en: active filter

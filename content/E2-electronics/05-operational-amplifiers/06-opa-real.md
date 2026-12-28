@@ -87,7 +87,7 @@ The output of the MCP6002 swings to within $\qty{25}{mV}$ of each supply. Its in
 
 The OPA2134 wins on speed and gain, and loses on range and current. On the $\qty{5}{V}$ of USB its inputs would have to sit above $\qty{2.5}{V}$ and below $\qty{1.5}{V}$ at once. No voltage does that, so the chip cannot work at all. On a battery of $\qty{9}{V}$ its inputs work from $\qty{2.5}{V}$ to $\qty{5.5}{V}$, and its output from $\qty{0.5}{V}$ to $\qty{7.8}{V}$. A reference at the middle, $\qty{4.5}{V}$, sits inside both ranges, as @fig:opa-ranges shows.
 
-::: figure fig:opa-ranges {fig=e2-05-ranges width=0.8}
+::: figure fig:opa-ranges {fig=e2-05-ranges width=1.0}
 The ranges of the voltages of the two chips, from the data sheets, with a load of $\qty{10}{kΩ}$. Each bar is the range in which the inputs work (light) or the output can swing (dark), between the two supplies. (a) On $\qty{5}{V}$, the MCP6002 uses nearly all of it, and the OPA2134 has no input range at all. (b) On $\qty{9}{V}$, the OPA2134 works between $\qty{2.5}{V}$ and $\qty{5.5}{V}$ at its inputs, around a reference at $\qty{4.5}{V}$ (dashed).
 :::
 

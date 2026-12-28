@@ -102,6 +102,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the Q value of a decay'
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the quality factor of a second-order filter'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -1018,6 +1021,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the cut-off spatial frequency of a filter or of a lens'
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the corner of a closed loop'
   - latex: 'v_\parallel'
     macro: 'v_\parallel'
     meaning: the part of the velocity along the magnetic field
@@ -2778,6 +2784,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the natural angular frequency'
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the corner of a second-order filter'
   - latex: '\gamma'
     macro: '\gamma'
     meaning: the damping rate R/(2L) of an RLC circuit
@@ -4317,6 +4326,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the step of $r_p^2$ from one ring to the next'
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the slew rate of an op-amp'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -11439,6 +11451,10 @@ symbols:
     macro: 'R_\mathrm{p}'
     meaning: 'the reflectance for p light'
     volume: E3
+    local:
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the resistor across the capacitor of an integrator'
   # A1 chapter 11, sections 04 to 07 (part B)
   - latex: 't_H'
     macro: 't_H'
@@ -13131,6 +13147,11 @@ symbols:
     macro: 'V_\mathrm{OS}'
     meaning: 'the input offset voltage of an op-amp'
     concept: operational-amplifier
+    volume: E2
+  - latex: 'f_\mathrm{GBW}'
+    macro: 'f_\mathrm{GBW}'
+    meaning: 'the gain-bandwidth product of an op-amp'
+    concept: gain-bandwidth-product
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'
