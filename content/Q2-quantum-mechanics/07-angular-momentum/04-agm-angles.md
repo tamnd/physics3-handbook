@@ -33,7 +33,7 @@ The real part of $e^{im\phi}$ around a circle, drawn as a distance from the dott
 :::
 
 ::: example ex:agm-benzene (The electrons of a ring)
-In the molecule benzene six carbon atoms make a ring with the radius $R = \qty{0.1397}{nm}$. Six electrons can run around the whole ring. Find the energy that lifts one of them to the next free level.
+In the molecule benzene six carbon atoms make a ring with the radius $R = \qty{0.1397}{nm}$, @fig:agm-benzene. Six electrons can run around the whole ring. Find the energy that lifts one of them to the next free level.
 
 *Levels.* An electron on a ring has $L_z = mvR$ and the energy $L_z^2/(2mR^2)$. With @eq:agm-whole
 $$ E = \frac{\hbar^2 m_l^2}{2mR^2} . $$ {#eq:agm-ring-levels}

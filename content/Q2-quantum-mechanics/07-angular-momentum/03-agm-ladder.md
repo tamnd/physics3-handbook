@@ -51,11 +51,11 @@ where $l$ is one of the numbers $0, \frac12, 1, \frac32, 2, \dots$ To each $l$ b
 
 The number $l$ is the **orbital quantum number**. It fixes the length of the arrow. The other one is the magnetic quantum number $m_l$ of @eq:stg-lz, and it fixes the component along $z$. The state now has the name $\lvert l, m_l\rangle$.
 
+This is all, @fig:agm-ladder. Three commutators have produced the whole list, with no wave function and no equation for one. The list even has columns that we did not ask for, those with half numbers. For a particle that moves in space they do not occur, and Section 4 shows why. But nature uses them. The spin of the electron is the column with $l = \frac12$.
+
 ::: figure fig:agm-ladder {fig=q2-07-ladder width=1}
 The ladders of the angular momentum. Each column belongs to one $l$, and each rung is a possible value of $L_z$. The dashed curves are $\pm\sqrt{l(l+1)}$, the length of the arrow. The rungs always stay inside. The columns with half numbers are drawn in grey.
 :::
-
-This is all, @fig:agm-ladder. Three commutators have produced the whole list, with no wave function and no equation for one. The list even has columns that we did not ask for, those with half numbers. For a particle that moves in space they do not occur, and Section 4 shows why. But nature uses them. The spin of the electron is the column with $l = \frac12$.
 
 ## Why $l(l+1)$ and not $l^2$
 
@@ -66,11 +66,11 @@ Must this be so? Suppose the arrow points exactly along $z$. Then $L_x$ and $L_y
 $$ \Delta L_x = \Delta L_y = \hbar\,\sqrt{l/2} , \qquad \Delta L_x\,\Delta L_y = \tfrac12\,l\,\hbar^2 . $$ {#eq:agm-top-spreads}
 The limit of @eq:agm-spreads is $\frac{\hbar}{2} \cdot l\hbar$, which is the same. The top rung is as sharp as the relation allows. The extra $l$ in $l(l+1)$ is the smallest price.
 
+You can express this as an angle. The cosine of the angle between the arrow and the axis is $m_l/\sqrt{l(l+1)}$, and at the top it is $\sqrt{l/(l+1)}$. For $l = 1$ the angle is $45°$, @fig:agm-tilt. It shrinks when $l$ grows, about as $1/\sqrt{l}$. A wheel with $\qty{1}{J.s}$ has $l \approx 10^{34}$. Its arrow can point along the axis up to an angle of $10^{-17}$ in radians. At the distance of the sun this is less than two thousandths of a millimetre. No wonder that nobody has noticed it on wheels.
+
 ::: figure fig:agm-tilt {fig=q2-07-tilt width=1 interactive=agm-cone}
 The arrow in the state with the largest $L_z$, for three values of $l$, all drawn with the same length. The angle with the axis is $45°$ for $l = 1$, $35.3°$ for $l = 2$ and $17.5°$ for $l = 10$. The dashed ellipse says that the other two components have no value. The arrow does not run around it. In the moving figure, choose $l$ and $m_l$, and measure the component along $x$ many times.
 :::
-
-You can express this as an angle. The cosine of the angle between the arrow and the axis is $m_l/\sqrt{l(l+1)}$, and at the top it is $\sqrt{l/(l+1)}$. For $l = 1$ the angle is $45°$, @fig:agm-tilt. It shrinks when $l$ grows, about as $1/\sqrt{l}$. A wheel with $\qty{1}{J.s}$ has $l \approx 10^{34}$. Its arrow can point along the axis up to an angle of $10^{-17}$ in radians. At the distance of the sun this is less than two thousandths of a millimetre. No wonder that nobody has noticed it on wheels.
 
 Now back to the telescope. The energy of a turning molecule with the moment of inertia $I$ is $L^2/2I$. The ladder gives
 $$ E_l = \frac{\hbar^2}{2I}\,l\,(l + 1) , $$ {#eq:agm-turning}

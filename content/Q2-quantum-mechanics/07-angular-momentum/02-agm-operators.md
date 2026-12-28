@@ -2,7 +2,7 @@
 title: Angular momentum as an operator
 ---
 
-A carbon monoxide molecule drifts through empty space and turns. Nothing pushes it, so its angular momentum must stay as it is. In mechanics this was the arrow $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ of @eq:angular-momentum, with three components that you could look up at any time. What becomes of this arrow when $\mathbf{r}$ and $\mathbf{p}$ are operators? You will see that you can no longer have all of it.
+A carbon monoxide molecule drifts through empty space and turns. Nothing pushes it, so its angular momentum must stay as it is. In mechanics this was the arrow $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ of @eq:angular-momentum, with three components that you could look up at any time (@fig:agm-arrow). What becomes of this arrow when $\mathbf{r}$ and $\mathbf{p}$ are operators? You will see that you can no longer have all of it.
 
 ## Three operators
 
@@ -112,11 +112,11 @@ $$ \Delta L_x\,\Delta L_y \ge \frac{\hbar}{2}\,\bigl|\langle L_z\rangle\bigr| . 
 
 Can all three be sharp in a single state? Suppose they are. Then by @eq:cmt-one-state each commutator must turn this state into zero. By @eq:agm-algebra all three components are then zero. So there is one way only: no angular momentum at all. You have seen such states, the functions $f(r)$ of @ex:agm-three-functions. They look the same from every side. As soon as there is some angular momentum, its arrow has no sharp direction.
 
+The energy fits in as well. Let a particle move in a force that always points to one centre. Then $U$ depends only on the distance $r$. If you turn the whole wave function about the centre, neither the kinetic energy nor $U(r)$ changes. So $\hat{H}$ commutes with every small turn, and that means with $\hat{L}_x$, $\hat{L}_y$ and $\hat{L}_z$. This is the reason why the angular momentum is conserved (@eq:cmt-rate). It also gives the names for the states, @fig:agm-compatible: the energy, the square of the angular momentum, and one component. We look for the possible values of the last two now.
+
 ::: figure fig:agm-compatible {fig=q2-07-compatible width=0.8}
 Which quantities can be sharp together, if the force points to a centre. A line joins two quantities that commute. Pick a triangle: its three values can be the name of a state.
 :::
-
-The energy fits in as well. Let a particle move in a force that always points to one centre. Then $U$ depends only on the distance $r$. If you turn the whole wave function about the centre, neither the kinetic energy nor $U(r)$ changes. So $\hat{H}$ commutes with every small turn, and that means with $\hat{L}_x$, $\hat{L}_y$ and $\hat{L}_z$. This is the reason why the angular momentum is conserved (@eq:cmt-rate). It also gives the names for the states, @fig:agm-compatible: the energy, the square of the angular momentum, and one component. We look for the possible values of the last two now.
 
 ::: check chk:agm-operators
 1. Find $\hat{L}_z\,(x + iy)^2$. Is the value sharp?

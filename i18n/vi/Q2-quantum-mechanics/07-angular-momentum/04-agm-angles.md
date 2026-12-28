@@ -1,7 +1,7 @@
 ---
 title: Quay theo các góc
 source: content/Q2-quantum-mechanics/07-angular-momentum/04-agm-angles.md
-source_hash: "a456873d"
+source_hash: "53972e98"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Phần thực của $e^{im\phi}$ quanh một vòng tròn, vẽ thành khoảng c
 :::
 
 ::: example ex:agm-benzene (Các electron của một vòng)
-Trong phân tử benzen, sáu nguyên tử cacbon làm thành một vòng bán kính $R = \qty{0.1397}{nm}$. Sáu electron có thể chạy quanh cả vòng. Hãy tìm năng lượng nâng một trong số chúng lên mức trống kế tiếp.
+Trong phân tử benzen, sáu nguyên tử cacbon làm thành một vòng bán kính $R = \qty{0.1397}{nm}$, @fig:agm-benzene. Sáu electron có thể chạy quanh cả vòng. Hãy tìm năng lượng nâng một trong số chúng lên mức trống kế tiếp.
 
 *Các mức.* Một electron trên vòng có $L_z = mvR$ và năng lượng $L_z^2/(2mR^2)$. Với @eq:agm-whole ta được
 $$ E = \frac{\hbar^2 m_l^2}{2mR^2} . $$ {#eq:agm-ring-levels}

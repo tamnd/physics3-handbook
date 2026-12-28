@@ -1,12 +1,12 @@
 ---
 title: Mômen động lượng là một toán tử
 source: content/Q2-quantum-mechanics/07-angular-momentum/02-agm-operators.md
-source_hash: "2a81703e"
+source_hash: "db0abcc3"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phân tử cacbon monoxit trôi trong không gian trống và quay. Không có gì đẩy nó, nên mômen động lượng của nó phải giữ nguyên. Trong cơ học, đó là mũi tên $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ của @eq:angular-momentum, có ba thành phần mà bạn có thể đọc ra bất cứ lúc nào. Mũi tên ấy sẽ ra sao khi $\mathbf{r}$ và $\mathbf{p}$ là toán tử? Bạn sẽ thấy rằng ta không còn có được trọn vẹn nó nữa.
+Một phân tử cacbon monoxit trôi trong không gian trống và quay. Không có gì đẩy nó, nên mômen động lượng của nó phải giữ nguyên. Trong cơ học, đó là mũi tên $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ của @eq:angular-momentum, có ba thành phần mà bạn có thể đọc ra bất cứ lúc nào (@fig:agm-arrow). Mũi tên ấy sẽ ra sao khi $\mathbf{r}$ và $\mathbf{p}$ là toán tử? Bạn sẽ thấy rằng ta không còn có được trọn vẹn nó nữa.
 
 ## Ba toán tử
 
@@ -116,11 +116,11 @@ $$ \Delta L_x\,\Delta L_y \ge \frac{\hbar}{2}\,\bigl|\langle L_z\rangle\bigr| . 
 
 Có trạng thái nào mà cả ba cùng xác định không? Giả sử có. Khi đó, theo @eq:cmt-one-state, mỗi giao hoán tử phải biến trạng thái ấy thành không. Theo @eq:agm-algebra, cả ba thành phần đều bằng không. Vậy chỉ có một cách: không có mômen động lượng nào hết. Bạn đã gặp những trạng thái như thế, đó là các hàm $f(r)$ của @ex:agm-three-functions. Nhìn từ phía nào chúng cũng như nhau. Hễ có một chút mômen động lượng, mũi tên của nó không còn hướng xác định.
 
+Năng lượng cũng hợp với bộ này. Cho một hạt chuyển động trong một lực luôn hướng về một tâm. Khi đó $U$ chỉ phụ thuộc vào khoảng cách $r$. Nếu bạn quay cả hàm sóng quanh tâm, động năng không đổi và $U(r)$ cũng không đổi. Vậy $\hat{H}$ giao hoán với mọi phép quay nhỏ, nghĩa là với $\hat{L}_x$, $\hat{L}_y$ và $\hat{L}_z$. Đó là lí do mômen động lượng được bảo toàn (@eq:cmt-rate). Điều này cũng cho ta tên của các trạng thái, @fig:agm-compatible: năng lượng, bình phương mômen động lượng, và một thành phần. Bây giờ ta đi tìm các giá trị có thể có của hai đại lượng sau.
+
 ::: figure fig:agm-compatible {fig=q2-07-compatible width=0.8}
 Những đại lượng nào có thể cùng xác định, nếu lực luôn hướng về một tâm. Mỗi đường nối hai đại lượng giao hoán với nhau. Hãy chọn một tam giác: ba giá trị của nó có thể làm tên cho một trạng thái.
 :::
-
-Năng lượng cũng hợp với bộ này. Cho một hạt chuyển động trong một lực luôn hướng về một tâm. Khi đó $U$ chỉ phụ thuộc vào khoảng cách $r$. Nếu bạn quay cả hàm sóng quanh tâm, động năng không đổi và $U(r)$ cũng không đổi. Vậy $\hat{H}$ giao hoán với mọi phép quay nhỏ, nghĩa là với $\hat{L}_x$, $\hat{L}_y$ và $\hat{L}_z$. Đó là lí do mômen động lượng được bảo toàn (@eq:cmt-rate). Điều này cũng cho ta tên của các trạng thái, @fig:agm-compatible: năng lượng, bình phương mômen động lượng, và một thành phần. Bây giờ ta đi tìm các giá trị có thể có của hai đại lượng sau.
 
 ::: check chk:agm-operators
 1. Tìm $\hat{L}_z\,(x + iy)^2$. Giá trị có xác định không?

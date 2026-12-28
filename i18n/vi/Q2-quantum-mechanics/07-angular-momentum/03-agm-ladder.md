@@ -1,7 +1,7 @@
 ---
 title: Cái thang có hai đầu
 source: content/Q2-quantum-mechanics/07-angular-momentum/03-agm-ladder.md
-source_hash: "9bb42052"
+source_hash: "e812dcc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,11 +55,11 @@ trong đó $l$ là một trong các số $0, \frac12, 1, \frac32, 2, \dots$ Mỗ
 
 Số $l$ là **số lượng tử quỹ đạo**. Nó định độ dài của mũi tên. Số kia là số lượng tử từ $m_l$ của @eq:stg-lz, và nó định thành phần dọc theo $z$. Bây giờ trạng thái có tên là $\lvert l, m_l\rangle$.
 
+Chỉ có thế thôi, @fig:agm-ladder. Ba giao hoán tử đã cho ra cả danh sách, không cần hàm sóng nào, cũng không cần phương trình cho hàm sóng. Danh sách thậm chí có những cột mà ta không đòi hỏi, là các cột có số nửa nguyên. Với một hạt chuyển động trong không gian, chúng không xuất hiện, và Mục 4 cho thấy vì sao. Nhưng tự nhiên có dùng chúng. Spin của electron chính là cột có $l = \frac12$.
+
 ::: figure fig:agm-ladder {fig=q2-07-ladder width=1}
 Các thang của mômen động lượng. Mỗi cột thuộc về một $l$, và mỗi bậc là một giá trị có thể có của $L_z$. Các đường cong nét đứt là $\pm\sqrt{l(l+1)}$, độ dài của mũi tên. Các bậc luôn nằm bên trong. Những cột có số nửa nguyên được vẽ bằng màu xám.
 :::
-
-Chỉ có thế thôi, @fig:agm-ladder. Ba giao hoán tử đã cho ra cả danh sách, không cần hàm sóng nào, cũng không cần phương trình cho hàm sóng. Danh sách thậm chí có những cột mà ta không đòi hỏi, là các cột có số nửa nguyên. Với một hạt chuyển động trong không gian, chúng không xuất hiện, và Mục 4 cho thấy vì sao. Nhưng tự nhiên có dùng chúng. Spin của electron chính là cột có $l = \frac12$.
 
 ## Vì sao là $l(l+1)$ mà không phải $l^2$
 
@@ -70,11 +70,11 @@ Có bắt buộc phải như vậy không? Giả sử mũi tên chỉ đúng the
 $$ \Delta L_x = \Delta L_y = \hbar\,\sqrt{l/2} , \qquad \Delta L_x\,\Delta L_y = \tfrac12\,l\,\hbar^2 . $$ {#eq:agm-top-spreads}
 Giới hạn của @eq:agm-spreads là $\frac{\hbar}{2} \cdot l\hbar$, đúng bằng thế. Bậc trên cùng xác định đến hết mức mà hệ thức cho phép. Số $l$ thêm vào trong $l(l+1)$ là cái giá nhỏ nhất phải trả.
 
+Bạn có thể diễn tả điều này bằng một góc. Côsin của góc giữa mũi tên và trục là $m_l/\sqrt{l(l+1)}$, và ở bậc trên cùng nó là $\sqrt{l/(l+1)}$. Với $l = 1$ góc ấy là $45°$, @fig:agm-tilt. Nó nhỏ dần khi $l$ tăng, gần như $1/\sqrt{l}$. Một bánh xe có $\qty{1}{J.s}$ thì có $l \approx 10^{34}$. Mũi tên của nó có thể chỉ dọc theo trục, chỉ lệch một góc $10^{-17}$ radian. Ở khoảng cách của Mặt Trời, độ lệch này chưa đến hai phần nghìn milimét. Chẳng lạ gì khi không ai nhận ra nó ở các bánh xe.
+
 ::: figure fig:agm-tilt {fig=q2-07-tilt width=1 interactive=agm-cone}
 Mũi tên trong trạng thái có $L_z$ lớn nhất, với ba giá trị của $l$, tất cả vẽ dài bằng nhau. Góc với trục là $45°$ khi $l = 1$, $35{,}3°$ khi $l = 2$ và $17{,}5°$ khi $l = 10$. Hình elip nét đứt nói rằng hai thành phần kia không có giá trị. Mũi tên không chạy vòng trên đó. Trong hình động, hãy chọn $l$ và $m_l$, rồi đo thành phần theo $x$ nhiều lần.
 :::
-
-Bạn có thể diễn tả điều này bằng một góc. Côsin của góc giữa mũi tên và trục là $m_l/\sqrt{l(l+1)}$, và ở bậc trên cùng nó là $\sqrt{l/(l+1)}$. Với $l = 1$ góc ấy là $45°$, @fig:agm-tilt. Nó nhỏ dần khi $l$ tăng, gần như $1/\sqrt{l}$. Một bánh xe có $\qty{1}{J.s}$ thì có $l \approx 10^{34}$. Mũi tên của nó có thể chỉ dọc theo trục, chỉ lệch một góc $10^{-17}$ radian. Ở khoảng cách của Mặt Trời, độ lệch này chưa đến hai phần nghìn milimét. Chẳng lạ gì khi không ai nhận ra nó ở các bánh xe.
 
 Bây giờ trở lại kính thiên văn. Năng lượng của một phân tử quay với mômen quán tính $I$ là $L^2/2I$. Cái thang cho
 $$ E_l = \frac{\hbar^2}{2I}\,l\,(l + 1) , $$ {#eq:agm-turning}
