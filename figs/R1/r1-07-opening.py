@@ -34,7 +34,7 @@ def opening(a, b):
         light(c, (-1.0, -1.0), (5.3, 5.3))
         light(c, (1.2, -1.2), (-1.0, 1.0))
         axes_st(c, -0.6, X1, -0.6 if not p else -1.0, TOP, xname="", yname="", over=OVER)
-        c.text((X1 + OVER, 0.0), f"$x{p}$ (light years)", pos="above left", gap=3 if not p else 10)
+        c.text((X1 + OVER, 0.0), f"$x{p}$ (light years)", pos="above left", gap=3 if not p else 13)
         c.text((0.0, TOP + OVER), f"$ct{p}$ (years)", pos="right", gap=4)
         for x in (2, 4):
             tick_label(c, (float(x), 0.0), (0, 1), str(x), "below" if not p else "above")
