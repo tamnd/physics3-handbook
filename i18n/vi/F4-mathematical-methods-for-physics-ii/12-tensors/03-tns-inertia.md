@@ -1,7 +1,7 @@
 ---
 title: Tenxơ quán tính
 source: content/F4-mathematical-methods-for-physics-ii/12-tensors/03-tns-inertia.md
-source_hash: "cf4f331a"
+source_hash: "86adf6bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Một quả tạ đôi gồm hai quả cầu \qty{0.50}{kg}, dài \qty{0.40}{m},
 
 Mômen động lượng nằm dọc theo trục quay khi $\mathsf{I}\boldsymbol{\omega} = \lambda\boldsymbol{\omega}$ với một số $\lambda$ nào đó. Đó là bài toán giá trị riêng của F3, Chương 11. Một bảng đối xứng có ba giá trị riêng thực và ba vectơ riêng vuông góc với nhau từng đôi một (math3:A1). Ba hướng vuông góc với nhau mà dọc theo chúng một tenxơ đối xứng tác dụng như một số bình thường là **các trục chính của tenxơ**. Với tenxơ quán tính, đó là các trục quán tính chính, và các giá trị riêng $I_1$, $I_2$, $I_3$ là các mômen quán tính chính. Trong hệ trục dọc theo chúng, bảng có dạng đường chéo:
 $$ \mathsf{I} = \begin{pmatrix} I_1 & 0 & 0 \\ 0 & I_2 & 0 \\ 0 & 0 & I_3 \end{pmatrix} , \qquad \mathbf{L} = (I_1\omega_1, I_2\omega_2, I_3\omega_3) . $$ {#eq:tns-principal}
-Quay dọc theo một trục chính thì $\mathbf{L}$ nằm dọc theo trục ấy. Quay theo một hướng nằm giữa hai trục có mômen khác nhau thì $\mathbf{L}$ ngả về phía trục có mômen lớn hơn.
+Quay dọc theo một trục chính thì $\mathbf{L}$ nằm dọc theo trục ấy. Quay theo một hướng nằm giữa hai trục có mômen khác nhau thì $\mathbf{L}$ ngả về phía trục có mômen lớn hơn (@fig:tns-spin).
 
 Tính đối xứng của vật cho biết các trục chính nằm ở đâu. Lấy một khối hộp đồng chất có các cạnh dọc theo các trục và tâm ở gốc tọa độ. Ứng với mỗi mẩu ở $(x_1, x_2, x_3)$ có một mẩu ở $(-x_1, x_2, x_3)$, nên $\sum m\,x_1x_2 = 0$, và mọi tích khác cũng vậy. Bảng có dạng đường chéo trong hệ trục dọc theo các cạnh, và đó là các trục chính. Với các cạnh $a$, $b$, $c$ dọc theo $x_1$, $x_2$, $x_3$, tích phân của $x_2^2$ trên khối hộp bằng $mb^2/12$, nên
 $$ I_1 = \frac{m(b^2 + c^2)}{12} , \qquad I_2 = \frac{m(a^2 + c^2)}{12} , \qquad I_3 = \frac{m(a^2 + b^2)}{12} . $$ {#eq:tns-box}
