@@ -1,0 +1,7 @@
+# The labels of figs/M3/m3-06-pendulums.py in Vietnamese.
+'$4.43\,\mathrm{rad/s}$': '$4{,}43\,\mathrm{rad/s}$'
+'$6.02\,\mathrm{rad/s}$': '$6{,}02\,\mathrm{rad/s}$'
+'$\omega\;(\mathrm{rad/s})$': '$\omega\;(\mathrm{rad/s})$'
+'(a)~the two modes': '(a)~hai mode'
+'(b)~against the spring': '(b)~theo lò xo'
+'Two panels. (a) Two pairs of pendulums hanging from a ceiling, each pair joined by a spring between the bobs; the right bob of each pair is the larger. In the left pair both bobs are pushed the same distance to the right, marked 4.43 radians per second. In the right pair the small bob is pushed right and the large bob left, two thirds as far, marked 6.02 radians per second. (b) A graph of angular frequency against the spring constant from 0 to 4 newtons per metre. A flat line at 4.43 is omega 1. A curve omega 2 starts at the same value at zero and rises, reaching 6.02 at 2 newtons per metre, where both curves carry a dot.': 'Hai ô. (a) Hai cặp con lắc treo dưới trần, mỗi cặp nối bằng một lò xo giữa hai quả lắc; quả bên phải của mỗi cặp lớn hơn. Ở cặp bên trái, cả hai quả bị đẩy sang phải một đoạn như nhau, ghi 4,43 rađian trên giây. Ở cặp bên phải, quả nhỏ bị đẩy sang phải còn quả lớn sang trái, xa bằng hai phần ba, ghi 6,02 rađian trên giây. (b) Đồ thị tần số góc theo hằng số lò xo từ 0 đến 4 niutơn trên mét. Một đường nằm ngang ở 4,43 là omega 1. Một đường cong omega 2 bắt đầu từ cùng giá trị đó tại 0 rồi đi lên, đạt 6,02 tại 2 niutơn trên mét, nơi cả hai đường có một chấm.'
