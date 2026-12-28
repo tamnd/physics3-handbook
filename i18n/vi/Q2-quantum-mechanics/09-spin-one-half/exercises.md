@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/09-spin-one-half/exercises.md
-source_hash: "d36fdba2"
+source_hash: "7ef5ca33"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Một electron có spin dọc theo $+z$. Người ta bật một từ trường 
 
 ## Hai vòng quay
 
-::: exercise exr:spn-plate (Chiếc đĩa trên bàn tay) {level=1 kind=home}
+::: exercise exr:spn-plate (Chiếc đĩa trên bàn tay) {level=1 kind=context}
 Lấy một chiếc đĩa nhựa không đựng gì và đặt nó nằm ngang trên lòng bàn tay mở. Hãy xoay đĩa theo một chiều và luôn giữ nó nằm ngang. Ở vòng đầu, đưa đĩa qua dưới cánh tay. (a) Sau một vòng trọn vẹn, cánh tay bạn trông thế nào? (b) Xoay tiếp theo cùng chiều ấy, và đưa đĩa qua phía trên đầu. Sau vòng thứ hai, cánh tay bạn trông thế nào? (c) Ở đây, cái gì đóng vai quyển sách trong @lab:spn-belt, cái gì là thắt lưng, và cái gì là khoá? (d) Trạng thái của một spin một nửa thay đổi thế nào trong hai vòng quay này?
 :::
 

@@ -98,7 +98,7 @@ An electron has its spin along $+z$. A field is switched on that points halfway 
 
 ## Two turns
 
-::: exercise exr:spn-plate (A plate on your hand) {level=1 kind=home}
+::: exercise exr:spn-plate (A plate on your hand) {level=1 kind=context}
 Take a plastic plate with nothing on it, and lay it flat on your open hand. Turn the plate in one sense and keep it level the whole time. For the first turn lead it under your arm. (a) How does your arm look after one full turn? (b) Go on in the same sense, and lead the plate over your head. How does your arm look after the second turn? (c) What plays the part of the book in @lab:spn-belt, what is the belt, and what is the buckle? (d) What does the state of a spin one half do in these two turns?
 :::
 
