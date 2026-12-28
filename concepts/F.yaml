@@ -1254,14 +1254,16 @@
 - id: stationary-path
   term:
     en: stationary path
+    vi: đường đi dừng
   forms:
     en: [stationary paths]
-  home: F4/13-variations
+  home: F4/13-variations/01-var-functionals
   prerequisites: []
 - id: brachistochrone-curve
   term:
     en: brachistochrone
-  home: F4/13-variations
+    vi: đường đoản thời
+  home: F4/13-variations/03-var-brachistochrone
   prerequisites: [stationary-path]
 - id: fermat-principle
   term:
