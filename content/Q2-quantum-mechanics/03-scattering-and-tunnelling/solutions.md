@@ -65,11 +65,11 @@ For (c) write $R = \left(\frac{1 - s}{1 + s}\right)^2$ with the small number $s 
 ## A step that is too high
 
 ::: answer exr:tnl-metal-tail
-(a) $\kappa = 5.123\sqrt{4.5} = \qty{10.9}{nm^{-1}}$, so $1/(2\kappa) = \qty{0.046}{nm}$. (b) $e^{-2\kappa x} = 10^{-6}$ gives $x = 13.8 \times 0.046 = \qty{0.64}{nm}$. (c) This is only two or three atoms away. A second piece of metal must come closer than a nanometre to catch any of these electrons.
+(a) $\kappa = 5.123\sqrt{4.5} = \qty{10.9}{nm^{-1}}$, so $1/(2\kappa) = \qty{0.0460}{nm}$. (b) $e^{-2\kappa x} = 10^{-6}$ gives $x = 13.82 \times 0.0460 = \qty{0.64}{nm}$. (c) This is only two or three atoms away. A second piece of metal must come closer than a nanometre to catch any of these electrons.
 :::
 
 ::: solution exr:tnl-metal-tail
-$\ln 10^6 = 13.8$. The electrons outside are the reason why a tunnelling microscope works, and also why its tip must be moved with great care. For each factor of ten the distance is $2.303 \times 0.046 = \qty{0.106}{nm}$. Section 7 comes back to this number.
+$\ln 10^6 = 13.82$. The electrons outside are the reason why a tunnelling microscope works, and also why its tip must be moved with great care. For each factor of ten the distance is $2.303 \times 0.0460 = \qty{0.106}{nm}$. Section 7 comes back to this number.
 :::
 
 ::: hint exr:tnl-well-again

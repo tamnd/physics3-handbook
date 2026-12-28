@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/solutions.md
-source_hash: "7f753335"
+source_hash: "747eff46"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,11 +69,11 @@ reviewed_by: ""
 ## Một bậc quá cao
 
 ::: answer exr:tnl-metal-tail
-(a) $\kappa = 5{,}123\sqrt{4{,}5} = \qty{10.9}{nm^{-1}}$, nên $1/(2\kappa) = \qty{0.046}{nm}$. (b) $e^{-2\kappa x} = 10^{-6}$ cho $x = 13{,}8 \times 0{,}046 = \qty{0.64}{nm}$. (c) Đó chỉ là hai hay ba khoảng cách nguyên tử. Một miếng kim loại thứ hai phải đến gần hơn một nanômét mới bắt được vài electron trong số này.
+(a) $\kappa = 5{,}123\sqrt{4{,}5} = \qty{10.9}{nm^{-1}}$, nên $1/(2\kappa) = \qty{0.0460}{nm}$. (b) $e^{-2\kappa x} = 10^{-6}$ cho $x = 13{,}82 \times 0{,}0460 = \qty{0.64}{nm}$. (c) Đó chỉ là hai hay ba khoảng cách nguyên tử. Một miếng kim loại thứ hai phải đến gần hơn một nanômét mới bắt được vài electron trong số này.
 :::
 
 ::: solution exr:tnl-metal-tail
-$\ln 10^6 = 13{,}8$. Nhờ những electron ở bên ngoài này mà kính hiển vi đường hầm hoạt động được, và cũng vì chúng mà đầu dò của nó phải được dịch chuyển thật cẩn thận. Mỗi lần giảm mười lần ứng với khoảng cách $2{,}303 \times 0{,}046 = \qty{0.106}{nm}$. Mục 7 sẽ trở lại với con số này.
+$\ln 10^6 = 13{,}82$. Nhờ những electron ở bên ngoài này mà kính hiển vi đường hầm hoạt động được, và cũng vì chúng mà đầu dò của nó phải được dịch chuyển thật cẩn thận. Mỗi lần giảm mười lần ứng với khoảng cách $2{,}303 \times 0{,}0460 = \qty{0.106}{nm}$. Mục 7 sẽ trở lại với con số này.
 :::
 
 ::: hint exr:tnl-well-again
