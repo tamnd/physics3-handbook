@@ -842,6 +842,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the distance over which a body stops, the give, in metres (m)'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the distance from the hanging point to the pulley'
@@ -4430,6 +4433,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 6
+      - scope: S15/06-impulse-and-crashes
+        meaning: 'the height of a fall, in metres'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the step of a grid; elsewhere the Planck constant'
