@@ -15,7 +15,6 @@ from _q2_05 import near  # noqa: E402
 DRAW = random.Random(5)
 RESULTS = [1 if DRAW.random() < 0.8 else -1 for _ in range(30)]
 MEAN = sum(RESULTS) / 30
-print(MEAN)
 assert 0.45 < MEAN < 0.75 and near(0.8 - 0.2, 0.6, 9)
 ALT = ("Picture a: a photon comes from the left to a slanted crystal with a short line, the mark. Two beams "
        "leave it at the right. The upper one ends at a detector labelled plus 1, the lower one at a detector "

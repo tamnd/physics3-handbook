@@ -13,7 +13,6 @@ from _q2_05 import ket, passes  # noqa: E402
 
 DRAW = random.Random(24)
 ROWS = [(t, [DRAW.random() < passes(ket(t), (1, 0)) for _ in range(40)]) for t in (0, 30, 45, 70, 90)]
-print([sum(d) for _, d in ROWS])
 ALT = ("Five rows of forty small dots, one row for each angle of the film. At 0 degrees all forty dots are "
        "filled. At 30, 45 and 70 degrees filled dots and rings follow each other without a pattern, with 30, 21 "
        "and 4 filled dots. At 90 degrees all forty are rings.")
