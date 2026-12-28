@@ -6380,6 +6380,18 @@ entries:
     vi: hàm hợp lí Poisson
     home: F6
     source: translation of the English term
+  - en: unbinned likelihood
+    vi: hàm hợp lí không chia khoảng
+    home: F6
+    source: translation of the English term
+  - en: likelihood interval
+    vi: khoảng hợp lí
+    home: F6
+    source: translation of the English term
+  - en: pull distribution
+    vi: phân bố độ lệch chuẩn hoá
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.77pt" height="138.15pt" viewBox="0 0 371.77 138.15">
 <!-- figure f6-02-three-times from figs/F6/f6-02-three-times.py, function three; fig:lik-three-times -->
-<metadata id="m3-figure">{"name": "f6-02-three-times", "source": "figs/F6/f6-02-three-times.py", "function": "three", "labels": ["fig:lik-three-times"], "sha256": "de5d7bc0db8297304414967427382585d5bfe7663025743244cd00b43d57587b", "alt": "Two graphs against the lifetime tau, from 0 to 10 microseconds. (a) Three curves, each rising from zero to a top and then falling slowly. The tallest has its top of about 0.47 at 0.79; the two lower ones have tops near 0.1 at 3.11 and 3.79. (b) One curve, the product of the three, with its top of 0.0030 at 2.56, marked by a dot."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-three-times", "source": "figs/F6/f6-02-three-times.py", "function": "three", "labels": ["fig:lik-three-times"], "sha256": "59abc2500308ef6f6608be0835c9da0f804013b206aca80a4dce6b7279baaaa6", "alt": "Two graphs against the lifetime tau, from 0 to 10 microseconds. (a) Three curves, each rising from zero to a top and then falling slowly. The tallest has its top of about 0.47 at 0.79; the two lower ones have tops near 0.1 at 3.11 and 3.79. (b) One curve, the product of the three, with its top of 0.0030 at 2.56, marked by a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

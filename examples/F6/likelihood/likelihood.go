@@ -1,6 +1,7 @@
-// Package likelihood holds the likelihood functions of F6 Chapter 2, part 1: the log-likelihood of a Poisson mean,
-// of a lifetime and of the position of a Gaussian peak; Newton's method on the score of a Breit-Wigner peak; and
-// three ways to fit a constant level to a histogram of few counts. Times are in microseconds and masses in GeV.
+// Package likelihood holds the likelihood functions of F6 Chapter 2: the log-likelihood of a Poisson mean, of a
+// lifetime and of the position of a Gaussian peak; Newton's method on the score of a Breit-Wigner peak; three ways
+// to fit a constant level to a histogram of few counts; and the interval where the log-likelihood has fallen by
+// 1/2, with its coverage for one count. Times are in microseconds and masses in GeV.
 package likelihood
 
 import (
@@ -151,6 +152,56 @@ func Times(n int, tau float64, r *rand.Rand) []float64 {
 		t[i] = tau * r.ExpFloat64()
 	}
 	return t
+}
+
+// endregion
+
+// region interval
+// Interval returns the values on each side of top, the maximum of the
+// log-likelihood l, where l has fallen by 1/2. It walks out from top in
+// steps of step and then halves the last step 50 times. If l has not
+// fallen by 1/2 at the limit lo or hi of the parameter, it returns the limit.
+func Interval(l func(float64) float64, top, step, lo, hi float64) (a, b float64) {
+	cut := l(top) - 0.5
+	edge := func(dir, limit float64) float64 {
+		in := top
+		for in != limit {
+			out := in + dir*step
+			if (out-limit)*dir > 0 {
+				out = limit
+			}
+			if l(out) < cut {
+				for i := 0; i < 50; i++ {
+					mid := (in + out) / 2
+					if l(mid) >= cut {
+						in = mid
+					} else {
+						out = mid
+					}
+				}
+				return (in + out) / 2
+			}
+			in = out
+		}
+		return limit
+	}
+	return edge(-1, lo), edge(1, hi)
+}
+
+// endregion
+
+// region coverage
+// Coverage returns the probability that the interval of one Poisson count
+// holds the true mean mu. The interval of the count k holds mu when
+// ln L(mu) lies within 1/2 of its top, ln L(k), so it need not be found.
+func Coverage(mu float64) float64 {
+	c := 0.0
+	for k := 0; k < int(mu+10*math.Sqrt(mu)+20); k++ {
+		if LogPoisson(k, mu) >= LogPoisson(k, float64(k))-0.5 {
+			c += math.Exp(LogPoisson(k, mu))
+		}
+	}
+	return c
 }
 
 // endregion

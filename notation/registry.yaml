@@ -1732,6 +1732,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the decay rate, $1/\tau$'
       # Q1 chapter 12, Wave packets and the uncertainty relation
       - scope: Q1/12-wave-packets
         meaning: 'the wavelength'
@@ -2591,6 +2594,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the fraction of the events that belong to the peak'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the slope of $D_m$ against $m$'
@@ -9858,6 +9864,10 @@ symbols:
     macro: 'I(s)'
     meaning: 'the transform of a current'
     volume: F4
+    local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the Fisher information, the mean curvature of $\ln L$'
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'
     macro: '\sigma_\text{max}'
@@ -11639,6 +11649,14 @@ symbols:
   - latex: '\chi^2(\theta)'
     macro: '\chi^2(\theta)'
     meaning: 'the chi-square, the sum of squared residuals in units of their uncertainties'
+    volume: F6
+  - latex: 'A(M)'
+    macro: 'A(M)'
+    meaning: 'the area of the Gaussian peak that lies inside the range of the fit'
+    volume: F6
+  - latex: '\hat\sigma'
+    macro: '\hat\sigma'
+    meaning: 'the uncertainty of $\hat\theta$ from the curvature of $\ln L$'
     volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'
