@@ -17,7 +17,7 @@ R = 1.0
 RAD = ("0", r"\pi/4", r"\pi/2", r"3\pi/4", r"\pi", r"5\pi/4", r"3\pi/2", r"7\pi/4")
 R0, R1 = 0.14, 1.05        # the spiral from R0 to R1
 K = (R1 - R0) / CV_RAD2
-WINDOW = (-1.55, 1.55, -1.6, 1.35)   # the same window, so the same scale, in both panels
+WINDOW = (-1.55, 1.55, -1.72, 1.35)   # the same window, so the same scale, in both panels
 
 ALT = ("Two panels. (a) A circular dial with a tick every 45 degrees. Outside the circle the ticks are marked 0, "
        "45, 90 and so on up to 315 degrees, counterclockwise from the right; inside they are marked 0, pi/4, pi/2, "
@@ -34,7 +34,7 @@ def dial(a, b):
     a.view(*WINDOW)
     b.view(*WINDOW)
     b.caption = "2.5 turns"
-    a.region([(0.0, 0.0)] + [tuple(0.62 * R * unit(t)) for t in np.linspace(0.0, CV_DEG, 16)])
+    a.region([(0.0, 0.0)] + [tuple(0.5 * R * unit(t)) for t in np.linspace(0.0, CV_DEG, 16)])
     a.circle((0.0, 0.0), R, color="ink", width=style.CURVE)
     for k in range(8):
         t = 45 * k
@@ -43,7 +43,7 @@ def dial(a, b):
         a.label(tuple(1.08 * R * u), rf"{t}^\circ", pos=t, gap=1.5)
         a.label(tuple(0.9 * R * u), RAD[k], pos=t + 180, gap=1.5)
     axis_mark(a, (0.0, 0.0), 0.05)
-    a.label((0.0, -1.42 * R), r"360^\circ = 2\pi\ \mathrm{rad} = 1\ \text{turn}", pos="center")
+    a.label((0.0, -1.56 * R), r"360^\circ = 2\pi\ \mathrm{rad} = 1\ \text{turn}", pos="center")
 
     t = np.linspace(0.0, CV_RAD2, 400)
     r = R0 + K * t

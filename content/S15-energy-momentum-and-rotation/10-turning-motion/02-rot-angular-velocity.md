@@ -10,7 +10,7 @@ Draw a line on the disc from the axis to the edge, and watch it sweep through an
 $$ \omega = \frac{\Delta\theta}{\Delta t} . $$ {#eq:rot-omega}
 Its unit is the radian per second, rad/s. A radian is a ratio of two lengths, so rad/s equals 1/s, but we keep the "rad" to show that an angle turned. A door that swings through \qty{1.2}{rad} in \qty{2.0}{s} has an average angular velocity of \qty{0.60}{rad/s}.
 
-Compare the average velocity of @sec:vel-average, a distance along a line divided by a time. Here an angle takes the place of the distance. Over a short time, @eq:rot-omega gives the angular velocity at an instant, as @sec:vel-instantaneous did for velocity.
+Compare the average velocity of @sec:vel-average, a displacement along a line divided by a time. Here an angular displacement takes its place. Over a short time, @eq:rot-omega gives the angular velocity at an instant, as @sec:vel-instantaneous did for velocity.
 
 Every line drawn on a rigid disc turns through the same angle in the same time. So the whole disc has one angular velocity, and that is the number we wanted. An angular velocity takes the sign of its angular displacement, with the rule of @sec:rot-angle. Seen from a stated side, a counterclockwise turn is positive and a clockwise turn is negative. The size of $\omega$, with no sign, is the angular speed.
 
@@ -57,6 +57,8 @@ The record of @ex:rot-record seen from above, turning clockwise at 3.49 rad/s. P
 :::
 
 In the moving version of @fig:rot-disc, you can change the rate of the disc and move the points, and watch each speed follow @eq:rot-speed.
+
+The same rule answers the question of the opening. At 1200 rpm, the wall of a washing machine drum, about \qty{0.25}{m} from the axis, moves at $\qty{125.7}{rad/s} \times \qty{0.25}{m} \approx \qty{31}{m/s}$. A drill bit at 1500 rpm turns faster, but the edge of a bit \qty{3}{mm} in radius moves at only $\qty{157}{rad/s} \times \qty{0.003}{m} \approx \qty{0.47}{m/s}$.
 
 ## The turning Earth
 
