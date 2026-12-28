@@ -171,7 +171,7 @@ The angle is $0.80'' = 0.80/206\,265 = 3.88 \times 10^{-6}$ rad. @eq:dif-rayleig
 ::: solution exr:dif-moon-laser
 (a) The first dark ring lies at $1.22\lambda/D = 1.22 \times 532 \times 10^{-9}/3.5 = 1.85 \times 10^{-7}$ rad from the axis. At $\qty{3.844e8}{m}$ its radius is \qty{71}{m}, so its diameter is \qty{143}{m}.
 
-(b) $1'' = 4.85 \times 10^{-6}$ rad, so the patch is $4.85 \times 10^{-6} \times \qty{3.844e8}{m} = \qty{1.9}{km}$ wide. This is 13 times the spread by diffraction. The air sets the size of the patch, not the telescope.
+(b) One second of arc is $4.85 \times 10^{-6}$ rad, so the patch is $4.85 \times 10^{-6} \times \qty{3.844e8}{m} = \qty{1.9}{km}$ wide. This is 13 times the spread by diffraction. The air sets the size of the patch, not the telescope.
 
 (c) The cube is the opening now. Its first dark ring has the diameter $2 \times 1.22 \times 532 \times 10^{-9} \times \qty{3.844e8}{m}/0.038 = \qty{13}{km}$. On the way out, the patch is \qty{1.9}{km} wide. Only the part that meets the reflector, a metre or so across, is sent back. On the way back, the telescope \qty{3.5}{m} across catches only a part of about $(3.5/13\,000)^2 = 7 \times 10^{-8}$ of the returning light. With the losses in the air and in the detector, only a few photons of each pulse, or fewer, come back.
 :::

@@ -44,9 +44,9 @@ A pinhole \qty{1.0}{mm} across stands in a red beam of \qty{650}{nm}. Find the d
 
 *Solution.* The hole has the radius $b = \qty{0.50}{mm}$. By @eq:dif-axis the middle is brightest where $N_\mathrm{F} = 1$, 3, 5 and so on, and dark where $N_\mathrm{F} = 2$, 4, 6. From $N_\mathrm{F} = b^2/(\lambda L)$, the distance is $L = b^2/(N_\mathrm{F}\lambda)$. For one zone,
 $$ L = \frac{(0.50 \times 10^{-3}\,\mathrm{m})^2}{650 \times 10^{-9}\,\mathrm{m}} = \qty{0.385}{m} . $$
-Two zones give a dark middle at \qty{0.192}{m}, and three a bright one at \qty{0.128}{m}. At \qty{2.0}{m}, $N_\mathrm{F} = 0.192$, and @eq:dif-axis gives $I_P = 4I_A\sin^2(0.302) = 0.354\,I_A$.
+Two zones give a dark middle at \qty{0.192}{m}, and three a bright one at \qty{0.128}{m}. At \qty{2.0}{m}, $N_\mathrm{F} = 0.192$, and @eq:dif-axis gives $I_P = 4I_A\sin^2(0.302) = 0.354\,I_A$. @fig:dif-pinhole-axis shows the whole curve.
 
-*Check.* Beyond \qty{0.385}{m} the hole holds less than one zone, and the light on the axis fades. Far away, $\sin x \approx x$ turns @eq:dif-axis into $I_P = (\pi N_\mathrm{F})^2 I_A$. This is $(\pi b^2/\lambda L)^2 I_A$, the centre of the Airy pattern of the hole. At \qty{2.0}{m} it gives $0.365\,I_A$, close to the exact value.
+*Check.* Beyond \qty{0.385}{m} the hole holds less than one zone, and the light on the axis fades. Far away, the sine of a small angle is close to the angle, and @eq:dif-axis turns into $I_P = (\pi N_\mathrm{F})^2 I_A$. This is $(\pi b^2/\lambda L)^2 I_A$, the centre of the Airy pattern of the hole. At \qty{2.0}{m} it gives $0.365\,I_A$, close to the exact value.
 :::
 
 ::: figure fig:dif-pinhole-axis {fig=e3-10-pinhole-axis width=1}
@@ -70,7 +70,7 @@ A zone plate has its first zone \qty{0.50}{mm} in radius, and 20 zones in all, o
 
 *Estimate.* The plate was made for red light at \qty{0.385}{m}, as in @ex:dif-pinhole. Green light has a shorter wavelength, so its focus lies a little further away.
 
-*Solution.* By @eq:dif-zone-plate, in red light $f = (0.50 \times 10^{-3})^2/(650 \times 10^{-9}) = \qty{0.385}{m}$. In green light, $f = (0.50 \times 10^{-3})^2/(532 \times 10^{-9}) = \qty{0.470}{m}$. The radii of the zones go as $\sqrt{n}$, so the outermost zone runs from $\rho_{19} = \sqrt{19} \times \qty{0.50}{mm} = \qty{2.179}{mm}$ to $\rho_{20} = \sqrt{20} \times \qty{0.50}{mm} = \qty{2.236}{mm}$. It is \qty{57}{\micro m} wide.
+*Solution.* By @eq:dif-zone-plate, in red light $f = (0.50 \times 10^{-3}\,\mathrm{m})^2/(650 \times 10^{-9}\,\mathrm{m}) = \qty{0.385}{m}$. In green light, $f = (0.50 \times 10^{-3}\,\mathrm{m})^2/(532 \times 10^{-9}\,\mathrm{m}) = \qty{0.470}{m}$. The radii of the zones go as $\sqrt{n}$, so the outermost zone runs from $\rho_{19} = \sqrt{19} \times \qty{0.50}{mm} = \qty{2.179}{mm}$ to $\rho_{20} = \sqrt{20} \times \qty{0.50}{mm} = \qty{2.236}{mm}$. It is \qty{57}{\micro m} wide.
 
 *Check.* The two foci differ by the ratio $650/532 = 1.22$ of the wavelengths. A zone \qty{57}{\micro m} wide can be printed on film. A plate for X-rays needs zones far narrower, since $\lambda$ is a thousand times smaller. Microscopes for X-rays use such plates, since no glass bends X-rays enough to make a lens.
 :::

@@ -33,7 +33,7 @@ The light that the hair sends into the bands is the light it blocks. The slit pa
 ::: example ex:dif-hair-zeros (The width of a hair from its zeros)
 A hair is taped across the beam of a red laser pointer of \qty{650}{nm}. On a wall \qty{2.00}{m} away, the fifth gap on the left and the fifth gap on the right are \qty{178}{mm} apart. Find the width of the hair.
 
-*Estimate.* The gaps are about $178/10 = \qty{17.8}{mm}$ apart. That is a little less than the \qty{18.6}{mm} of a hair \qty{70}{\micro m} thick, so this hair is a little thicker, near \qty{73}{\micro m}.
+*Estimate.* The gaps are about $\qty{178}{mm}/10 = \qty{17.8}{mm}$ apart. That is a little less than the \qty{18.6}{mm} of a hair \qty{70}{\micro m} thick, so this hair is a little thicker, near \qty{73}{\micro m}.
 
 *Solution.* The two gaps of order 5 lie at $y_5$ and $-y_5$, so their distance is $2y_5$. By @eq:dif-hair-zeros, $2y_5 = 10\lambda L/a$. Solve for the width:
 $$ a = \frac{10\lambda L}{2y_5} = \frac{10 \times 650 \times 10^{-9}\,\mathrm{m} \times 2.00\,\mathrm{m}}{0.178\,\mathrm{m}} = \qty{73.0}{\micro m} . $$

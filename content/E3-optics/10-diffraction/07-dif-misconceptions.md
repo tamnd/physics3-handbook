@@ -9,7 +9,7 @@ Newton thought that the matter of an edge pulls on particles of light that pass 
 :::
 
 ::: misconception mis:dif-narrow-slit (A narrower slit gives a narrower pattern)
-Rays would make the patch on the wall as narrow as the slit. Waves do the opposite. The central band has the width $2\lambda L/a$, so halving the slit doubles the band (@eq:dif-band-width). A slit of \qty{0.10}{mm} gives a band \qty{26}{mm} wide at \qty{2.0}{m}, and a slit of \qty{0.05}{mm} gives \qty{52}{mm} (@fig:dif-slit-widths). The band also grows dimmer, since less light passes.
+Rays would make the patch on the wall as narrow as the slit. Waves do the opposite (@sec:dif-slit). The central band has the width $2\lambda L/a$, so halving the slit doubles the band (@eq:dif-band-width). A slit of \qty{0.10}{mm} gives a band \qty{26}{mm} wide at \qty{2.0}{m}, and a slit of \qty{0.05}{mm} gives \qty{52}{mm} (@fig:dif-slit-widths). The band also grows dimmer, since less light passes.
 :::
 
 ::: misconception mis:dif-dark-shadows (The dark lines are shadows of the slit)
