@@ -1,7 +1,7 @@
 ---
 title: Những gì không đổi
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/06-cmt-conserved.md
-source_hash: "91c16cc4"
+source_hash: "1ac76f2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Nếu $\hat{A}$ giao hoán với $\hat{H}$ thì sao? Khi ấy vế phải của 
 ::: example ex:cmt-parity (Một bó sóng dao động và ảnh gương của nó)
 Trạng thái thấp nhất của một lò xo được dời sang bên một đoạn $x_0$ rồi được thả ra. Nó dao động. Trong các đại lượng vị trí, động lượng, năng lượng và tính chẵn lẻ, đại lượng nào biến đổi và đại lượng nào giữ nguyên?
 
-*Biến đổi.* Vị trí trung bình đi qua đi lại giữa $+x_0$ và $-x_0$, và động lượng theo sau nó một phần tư chu kì. Cả hai đều không giao hoán với $\hat{H}$.
+*Biến đổi.* Vị trí trung bình đi qua đi lại giữa $+x_0$ và $-x_0$, và động lượng dao động theo nó, sớm hơn một phần tư chu kì. Cả hai đều không giao hoán với $\hat{H}$.
 
 *Năng lượng.* Nó giữ nguyên ở $\frac12\hbar\omega + \frac12m\omega^2x_0^2 = 1{,}0\,\hbar\omega$.
 
@@ -68,7 +68,7 @@ Trạng thái thấp nhất của một lò xo được dời sang bên một đ
 $$ \langle M\rangle = \frac{1}{\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-(x-1)^2/2}\,e^{-(x+1)^2/2}\,\mathrm{d}x = e^{-1} = 0.37 . $$
 Xác suất của giá trị $+1$ là $\frac12(1 + 0{,}37) = 0{,}68$. Vậy 68 % nằm ở các mức chẵn 0, 2, 4, v.v.
 
-*Về sau.* Bó sóng chạy sang phía bên kia, và hình của nó trong gương thay đổi không ngừng. Nhưng 0,37 vẫn là 0,37. Khi bó sóng chạy qua điểm giữa, nó nằm chồng lên ảnh của mình, và bạn chờ đợi phần chồng nhau bằng 1. Lúc ấy hai cái bướu quả thật trùng nhau. Nhưng hai sóng thì không, vì bó sóng chạy sang trái còn ảnh của nó chạy sang phải. @fig:cmt-rates vẽ điều này.
+*Về sau.* Bó sóng chạy sang phía bên kia, còn ảnh gương của nó lúc nào cũng chạy ngược chiều. Nhưng 0,37 vẫn là 0,37. Khi bó sóng chạy qua điểm giữa, nó nằm chồng lên ảnh của mình, và bạn chờ đợi phần chồng nhau bằng 1. Lúc ấy hai cái bướu quả thật trùng nhau. Nhưng hai sóng thì không, vì bó sóng chạy sang trái còn ảnh của nó chạy sang phải. @fig:cmt-rates vẽ điều này.
 :::
 
 ::: figure fig:cmt-rates {fig=q2-06-rates width=1}

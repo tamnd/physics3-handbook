@@ -9,18 +9,18 @@ import sys
 from phb.figlib import FULL, figure, style
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _q2_06 import BEAM, H, L2, MASS, ROOT, balls  # noqa: E402
+from _q2_06 import BEAM, H, L2, ROOT, balls  # noqa: E402
 
-P = MASS * 200
+P = 2.79e-22                         # the numbers that the lab prints, in kg m/s, um and m
 MINE = []
 for a, w, e in BEAM[:5]:
-    q = math.sqrt(w * w - balls(a) ** 2)
-    MINE.append((a, P * q * 1e-6 / 0.886 / L2 * 1e27, w * e / q / q))        # slit, spread in 1e-27, relative error
+    q = math.sqrt(w * w - round(balls(a), 2) ** 2)
+    MINE.append((a, P * q * 1e-6 / 0.89 / L2 * 1e27, w * e / q / q))        # slit, spread in 1e-27, relative error
 with open(os.path.join(ROOT, "momentum.csv")) as fh:
     THEIRS = [tuple(float(v) for v in r) for r in csv.reader(fh) if r and r[0][0].isdigit()]
 C = H * 1e6 * 1e27                   # h / a for a in um
-assert [f"{a * p / C:.2f}" for a, p, _ in MINE] == ["0.93", "1.51", "1.49", "1.69", "1.97"]
-assert [f"{p:.1f}" for _, p, _ in MINE] == ["9.2", "3.7", "2.1", "1.7", "1.0"]
+assert [f"{a * p / C:.2f}" for a, p, _ in MINE] == ["0.93", "1.50", "1.48", "1.68", "1.95"]
+assert [f"{p:.2f}" for _, p, _ in MINE] == ["9.15", "3.70", "2.05", "1.67", "0.94"]
 assert [f"{a * p / C:.1f}" for a, p, _ in THEIRS[:5]] == ["1.0", "1.1", "0.9", "1.0", "0.7"]
 X0, Y0, KX, KY = math.log10(0.05), math.log10(0.15), 4.6, 1.9
 ALT = ("A plot with equal factors on both axes. Across: the slit from 0.05 to 2 micrometres. Up: the spread of the momentum "

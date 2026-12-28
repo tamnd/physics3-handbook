@@ -56,7 +56,7 @@ What if $\hat{A}$ commutes with $\hat{H}$? Then the right side of @eq:cmt-rate i
 ::: example ex:cmt-parity (A swinging packet and its mirror image)
 The lowest state of a spring is moved to the side by the length $x_0$ and let go. It swings. Which of the quantities place, momentum, energy and parity move, and which stay?
 
-*Move.* The mean place swings between $+x_0$ and $-x_0$, and the momentum follows it a quarter of a period later. Neither commutes with $\hat{H}$.
+*Move.* The mean place swings between $+x_0$ and $-x_0$, and the momentum swings with it, a quarter of a period ahead. Neither commutes with $\hat{H}$.
 
 *Energy.* It stays at $\frac12\hbar\omega + \frac12m\omega^2x_0^2 = 1.0\,\hbar\omega$.
 
@@ -64,7 +64,7 @@ The lowest state of a spring is moved to the side by the length $x_0$ and let go
 $$ \langle M\rangle = \frac{1}{\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-(x-1)^2/2}\,e^{-(x+1)^2/2}\,\mathrm{d}x = e^{-1} = 0.37 . $$
 The probability of the value $+1$ is $\frac12(1 + 0.37) = 0.68$. So 68 % sit in the even levels 0, 2, 4 and so on.
 
-*Later.* The packet swings to the other side and changes its shape in the mirror all the time. But 0.37 stays 0.37. When the packet runs through the middle, it lies on top of its image, and you would expect an overlap of 1. The hills do match then. The waves do not, for the packet runs to the left and its image runs to the right. @fig:cmt-rates shows it.
+*Later.* The packet swings to the other side, and its mirror image always moves the opposite way. But 0.37 stays 0.37. When the packet runs through the middle, it lies on top of its image, and you would expect an overlap of 1. The hills do match then. The waves do not, for the packet runs to the left and its image runs to the right. @fig:cmt-rates shows it.
 :::
 
 ::: figure fig:cmt-rates {fig=q2-06-rates width=1}

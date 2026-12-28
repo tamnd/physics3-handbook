@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đọc giới hạn từ những phân tử thật"
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/08-cmt-molecules-lab.md
-source_hash: "59efd2b0"
+source_hash: "a03505dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,11 +15,11 @@ reviewed_by: ""
 
 | Khe $a$ (µm) | $W$ đo được (µm) | Bóng $S$ (µm) | Sóng (µm) |
 | --- | --- | --- | --- |
-| 0,067 | $42{,}0 \pm 5{,}9$ | 16,0 | 42,7 |
-| 0,269 | $22{,}5 \pm 0{,}5$ | 16,0 | 19,2 |
-| 0,479 | $18{,}3 \pm 0{,}2$ | 16,0 | 17,5 |
-| 0,667 | $17{,}6 \pm 0{,}2$ | 16,1 | 17,0 |
-| 1,371 | $16{,}6 \pm 0{,}2$ | 16,2 | 16,6 |
+| 0,067 | $42{,}0 \pm 5{,}9$ | 16,02 | 42,74 |
+| 0,269 | $22{,}45 \pm 0{,}46$ | 16,03 | 19,18 |
+| 0,479 | $18{,}25 \pm 0{,}23$ | 16,04 | 17,47 |
+| 0,667 | $17{,}55 \pm 0{,}21$ | 16,05 | 17,00 |
+| 1,371 | $16{,}64 \pm 0{,}23$ | 16,15 | 16,55 |
 
 : Chùm C70 phía sau năm khe. {#tbl:cmt-beam}
 
@@ -39,13 +39,13 @@ Bốn khe đầu cho động lượng từ 9 đến $\qty{1.7e-27}{kg.m/s}$. Kh�
 
 | Khe $a$ (µm) | $q$ (µm) | $\Delta p$ ($10^{-27}\,\unit{kg.m/s}$) | $a\,\Delta p/h$ | Kiểm tra với sóng |
 | --- | --- | --- | --- | --- |
-| 0,067 | 38,8 | 9,2 | $0{,}93 \pm 0{,}15$ | 0,95 |
-| 0,269 | 15,7 | 3,7 | $1{,}5 \pm 0{,}1$ | 1,0 |
-| 0,479 | 8,7 | 2,1 | $1{,}5 \pm 0{,}1$ | 1,2 |
-| 0,667 | 7,1 | 1,7 | $1{,}7 \pm 0{,}1$ | 1,3 |
-| 1,371 | 4,0 | 1,0 | $2{,}0 \pm 0{,}5$ | 1,8 |
+| 0,067 | 38,8 | 9,15 | $0{,}93 \pm 0{,}15$ | 0,94 |
+| 0,269 | 15,7 | 3,70 | $1{,}5 \pm 0{,}1$ | 1,0 |
+| 0,479 | 8,7 | 2,05 | $1{,}5 \pm 0{,}1$ | 1,2 |
+| 0,667 | 7,1 | 1,67 | $1{,}7 \pm 0{,}1$ | 1,3 |
+| 1,371 | 4,0 | 0,94 | $2{,}0 \pm 0{,}5$ | 1,8 |
 
-: Kết quả cho năm khe, tính từ các số trước khi làm tròn. {#tbl:cmt-lab-result}
+: Kết quả cho năm khe, tính từ các số của @tbl:cmt-beam. {#tbl:cmt-lab-result}
 
 ::: figure fig:cmt-lab-momentum {fig=q2-06-lab-momentum width=1}
 Độ tản của động lượng phía sau khe. Các chấm đặc là kết quả của @tbl:cmt-lab-result, các chấm rỗng là của các tác giả. Đường thẳng là $\Delta p = h/a$.

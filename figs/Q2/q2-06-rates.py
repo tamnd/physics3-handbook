@@ -13,8 +13,8 @@ assert abs(sum(math.exp(-(x - 1) ** 2 / 2 - (x + 1) ** 2 / 2) * 0.01 for x in (-
            / math.sqrt(math.pi) - M) < 1e-9
 ALT = ("Panel a: three rows. In the first a filled hill stands at plus 1 and the line of its mirror image at minus 1. An "
        "eighth of a period later they are closer, and after a quarter they lie on top of each other. Panel b: the time from "
-       "0 to one period. The mean place is a cosine from 1 to minus 1 and back. The mean momentum follows a quarter period "
-       "behind it. The energy is a level line at 1.0, and the parity is a level line at 0.37.")
+       "0 to one period. The mean place is a cosine from 1 to minus 1 and back. The mean momentum is a quarter period "
+       "ahead of it: it first goes down to minus 1. The energy is a level line at 1.0, and the parity is a level line at 0.37.")
 
 
 @figure("q2-06-rates", size=(FULL, 2.7), panels=2, share=False, alt=ALT)

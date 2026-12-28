@@ -11,11 +11,11 @@ You do not have an oven for C70 at home. But the measured widths of the beam are
 
 | Slit $a$ (µm) | Measured $W$ (µm) | Shadow $S$ (µm) | Waves (µm) |
 | --- | --- | --- | --- |
-| 0.067 | $42.0 \pm 5.9$ | 16.0 | 42.7 |
-| 0.269 | $22.5 \pm 0.5$ | 16.0 | 19.2 |
-| 0.479 | $18.3 \pm 0.2$ | 16.0 | 17.5 |
-| 0.667 | $17.6 \pm 0.2$ | 16.1 | 17.0 |
-| 1.371 | $16.6 \pm 0.2$ | 16.2 | 16.6 |
+| 0.067 | $42.0 \pm 5.9$ | 16.02 | 42.74 |
+| 0.269 | $22.45 \pm 0.46$ | 16.03 | 19.18 |
+| 0.479 | $18.25 \pm 0.23$ | 16.04 | 17.47 |
+| 0.667 | $17.55 \pm 0.21$ | 16.05 | 17.00 |
+| 1.371 | $16.64 \pm 0.23$ | 16.15 | 16.55 |
 
 : The beam of C70 behind five slits. {#tbl:cmt-beam}
 
@@ -35,13 +35,13 @@ The first four slits give momenta between 9 and $\qty{1.7e-27}{kg.m/s}$. They ri
 
 | Slit $a$ (µm) | $q$ (µm) | $\Delta p$ ($10^{-27}\,\unit{kg.m/s}$) | $a\,\Delta p/h$ | Test with waves |
 | --- | --- | --- | --- | --- |
-| 0.067 | 38.8 | 9.2 | $0.93 \pm 0.15$ | 0.95 |
-| 0.269 | 15.7 | 3.7 | $1.5 \pm 0.1$ | 1.0 |
-| 0.479 | 8.7 | 2.1 | $1.5 \pm 0.1$ | 1.2 |
-| 0.667 | 7.1 | 1.7 | $1.7 \pm 0.1$ | 1.3 |
-| 1.371 | 4.0 | 1.0 | $2.0 \pm 0.5$ | 1.8 |
+| 0.067 | 38.8 | 9.15 | $0.93 \pm 0.15$ | 0.94 |
+| 0.269 | 15.7 | 3.70 | $1.5 \pm 0.1$ | 1.0 |
+| 0.479 | 8.7 | 2.05 | $1.5 \pm 0.1$ | 1.2 |
+| 0.667 | 7.1 | 1.67 | $1.7 \pm 0.1$ | 1.3 |
+| 1.371 | 4.0 | 0.94 | $2.0 \pm 0.5$ | 1.8 |
 
-: The result of the five slits, worked out from the numbers before rounding. {#tbl:cmt-lab-result}
+: The result of the five slits, worked out from the numbers of @tbl:cmt-beam. {#tbl:cmt-lab-result}
 
 ::: figure fig:cmt-lab-momentum {fig=q2-06-lab-momentum width=1}
 The spread of the momentum behind the slit. The filled dots are the results of @tbl:cmt-lab-result, and the open dots are those of the authors. The line is $\Delta p = h/a$.
