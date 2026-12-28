@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-03-filter.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'Two curves against the energy from 0 to 2.5 electronvolts. The dashed one, the incoming packet, is a hill with its top of 2.1 near 1.0. The solid one, the packet behind the barrier, is lower. Its top of 1.7 lies near 1.2, and it reaches farther to the right.': 'Hai đường cong theo năng lượng từ 0 đến 2,5 electronvôn. Đường đứt nét, cho bó sóng tới, là một ngọn đồi có đỉnh 2,1 ở gần 1,0. Đường liền nét, cho bó sóng ở sau rào, thấp hơn. Đỉnh 1,7 của nó nằm gần 1,2, và nó kéo dài hơn sang bên phải.'

@@ -51,4 +51,4 @@ def rapidity_fig(a, b):
     b.label(g(2, SPEEDS[2]), "0.8", pos="below right", gap=3)
     b.label(g(3, SPEEDS[3]), "0.929", pos="below right", gap=3)
     b.text(g(3, 1.5), "Galilean", pos="left", gap=6)
-    b.caption = "boosts of 0.5c in a row"
+    b.caption = "boosts of $0.5c$ in a row"

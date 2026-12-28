@@ -1,11 +1,11 @@
 source: content/E2-electronics/02-signals-in-time-and-frequency/chapter.yaml
-source_hash: "d8648f0c"
+source_hash: "8584c1e6"
 translator: agent
 reviewed_by: ""
 title: Tín hiệu theo thời gian và theo tần số
-budget: 36
-concepts: [frequency-response, corner-frequency, high-pass-filter, decibel-gain, bode-plot, band-pass-filter]
-figures: [e2-02-opening, e2-02-predict, e2-02-waveforms, e2-02-sine-terms, e2-02-square-sum, e2-02-spectra, e2-02-rc-filters, e2-02-rc-gain-phase, e2-02-phasor-divider, e2-02-bode-rc, e2-02-cascade, e2-02-predict-answer, e2-02-rlc-circuits, e2-02-rlc-gain, e2-02-rlc-step]
+budget: 42
+concepts: [frequency-response, corner-frequency, high-pass-filter, decibel-gain, bode-plot, band-pass-filter, rise-time, lumped-circuit-model]
+figures: [e2-02-opening, e2-02-predict, e2-02-waveforms, e2-02-sine-terms, e2-02-square-sum, e2-02-spectra, e2-02-rc-filters, e2-02-rc-gain-phase, e2-02-phasor-divider, e2-02-bode-rc, e2-02-cascade, e2-02-predict-answer, e2-02-rlc-circuits, e2-02-rlc-gain, e2-02-rlc-step, e2-02-two-pictures, e2-02-square-filters, e2-02-cable-ladder, e2-02-lumped-map, e2-02-card-input, e2-02-card-response, e2-02-lab-setup, e2-02-lab-bode]
 sims: []
 data: []
 sources: [fourier1822, bode1945, martin1929, horowitz2015, oppenheim1997]

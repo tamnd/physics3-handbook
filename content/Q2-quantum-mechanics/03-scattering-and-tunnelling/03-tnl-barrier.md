@@ -8,8 +8,8 @@ The tail under a high step dies away, and all electrons return. Now cut the step
 
 The barrier has the height $U_0$ and reaches from $x = 0$ to $x = a$, @fig:tnl-barrier. The energy $E$ is below the top. In front there are again an incoming wave $A$ and a reflected wave $B$. Behind there is one wave to the right, $\psi = Fe^{ik_1x}$, with the same wave number as in front. The electron has its old kinetic energy back.
 
-::: figure fig:tnl-barrier {fig=q2-03-barrier width=1}
-Above: a barrier of $U_0 = \qty{2.0}{eV}$ and $a = \qty{0.30}{nm}$, electrons of $E = \qty{1.0}{eV}$, and the three waves outside. Below: the density, with $|A|^2 = 1$. Behind the barrier it is $T = 0.169$.
+::: figure fig:tnl-barrier {fig=q2-03-barrier width=1 interactive=tnl-barrier}
+Above: a barrier of $U_0 = \qty{2.0}{eV}$ and $a = \qty{0.30}{nm}$, electrons of $E = \qty{1.0}{eV}$, and the three waves outside. Below: the density, with $|A|^2 = 1$. Behind the barrier it is $T = 0.169$. In the moving figure, change the energy, the height and the width, and watch $T$.
 :::
 
 Inside the barrier the solutions are $e^{-\kappa x}$ and $e^{\kappa x}$, with the $\kappa$ of @eq:tnl-kappa. This time the growing one may stay, because the barrier ends before it gets large. That makes four unknown amplitudes, and two conditions at each edge.
