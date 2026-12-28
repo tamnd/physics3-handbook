@@ -47,8 +47,8 @@ def benzene(a, b, c):
     b.label((2.75, -0.25), "m_l", pos="below", size="footnotesize", gap=3)
     b.arrow((1.2, k * UNIT + 0.3), (1.9, k * 4 * UNIT - 0.06), color="accent", width=style.VECTOR)
     q = 1.0
-    c.arrow((0, 0), (0, q * 4.1), color="ink", width=style.AXIS)
-    c.label((0, q * 4.1), r"E\ (\mathrm{eV})", pos="above", size="footnotesize")
+    c.arrow((0, 0), (0, q * 4.3), color="ink", width=style.AXIS)
+    c.label((0, q * 4.3), r"E\ (\mathrm{eV})", pos="above", size="footnotesize")
     for e in (4, 5, 6, 7, 8):
         c.tick((0, q * (e - 4)), (1, 0))
         c.label((0, q * (e - 4)), str(e), pos="left", size="footnotesize", gap=3, tick=True)

@@ -27,6 +27,6 @@ def poles(c):
         pts = [(t, p) for t, p in legendre(l) if p < TOP]
         assert whole or max(p for _, p in legendre(l)) > TOP
         c.path([g(t, p) for t, p in pts], color="ink" if whole else "accent", width=1.2, dash="solid" if whole else "dashed")
-    for l, t, dy, pos in ((1, 108, 0, "below left"), (2, 62, 0, "below left"), (1.2, 150, 0, "below left"), (1.8, 150, 0, "above left")):
+    for l, t, pos in ((1, 60, "above right"), (2, 62, "below left"), (1.2, 170, "above left"), (1.8, 173, "above left")):
         p = min(legendre(l), key=lambda q: abs(q[0] - t))
         c.label(g(*p), str(l), pos=pos, size="footnotesize", gap=2)

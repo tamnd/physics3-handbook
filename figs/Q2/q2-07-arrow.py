@@ -48,8 +48,8 @@ def arrow(a, b):
             b.segment(flat(q), flat(r), color="ink" if j == 0 else "muted", width=style.CURVE if j == 0 else style.CTRL,
                       dash="solid" if j == 0 else "dashed")
     b.arrow((0, 0), flat(L), color="accent", width=style.CURVE)
-    b.label(flat(L), r"\mathbf{L}", pos="above right", size="footnotesize", gap=3)
-    b.label(flat((L[0] / 2, 0, 0)), "L_x", pos="above left", size="footnotesize", gap=2)
-    b.label(flat((0, L[1] / 2, 0)), "L_y", pos="below", size="footnotesize", gap=5)
-    b.label(flat((0, 0, L[2] / 2)), "L_z", pos="left", size="footnotesize", gap=4)
+    b.label(flat(L), r"\mathbf{L}", pos="right", size="footnotesize", gap=4)
+    b.label(flat((L[0], 0, 0)), "L_x", pos="left", size="footnotesize", gap=4)
+    b.label(flat((0, L[1] * 0.83, 0)), "L_y", pos="above", size="footnotesize", gap=2)
+    b.label(flat((0, 0, L[2] / 2)), "L_z", pos="left", size="footnotesize", gap=2)
     a.caption, b.caption = "a particle on its way", "three components"

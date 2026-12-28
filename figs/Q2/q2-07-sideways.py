@@ -20,7 +20,7 @@ assert (chance(1, 1), chance(1, 0)) == (0.25, 0.5) and round(chance(4, 0), 2) ==
 def sideways(*canvases):
     for c, l, top, ticks, w in zip(canvases, (1, 4, 20), (0.55, 0.3, 0.138), ([0, 0.25, 0.5], [0, 0.1, 0.2], [0, 0.05, 0.1]),
                                    (0.16, 0.08, 0.018)):
-        g = ph.Frame(c, (-1.15, 1.15), (0, top), box=(0, 0, 3.6, 3.2))
+        g = ph.Frame(c, (-1.35, 1.35), (0, top), box=(0, 0, 3.6, 3.2))
         g.axes(r"L_x/l\hbar", "", "", "", xticks=[-1, 0, 1], yticks=ticks, over=(0.1, 0.06))
         for m in range(-l, l + 1):
             x, p = m / l, chance(l, m)
