@@ -1,0 +1,7 @@
+title: Integration
+budget: 26  # docs/plan/volumes/F5.md, until the draft sets it (#390)
+concepts: []
+figures: [f5-05-opening, f5-05-rules, f5-05-gauss, f5-05-errors, f5-05-pendulum, f5-05-lab]
+sims: [qdr-rules]
+data: [phone-push]
+sources: [woodman2007, simpson1743, davis1984, trefethen2014, golub1969, press2007, stefan1879, debye1912, newman2013, trefethen2019]
