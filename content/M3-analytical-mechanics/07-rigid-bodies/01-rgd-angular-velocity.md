@@ -2,7 +2,7 @@
 title: How a body turns
 ---
 
-A tossed phone flies on a parabola while it turns, and every point of it moves in its own way. A corner may move at several metres per second while the centre hardly moves at the top of the throw. Still, the phone is rigid, so all these velocities must fit together. This section shows that six numbers give the place of a rigid body. One vector, the angular velocity, then gives the turning part of every velocity at once.
+A tossed phone flies on a parabola while it turns, and every point of it moves in its own way. A corner may move at several metres per second while the centre hardly moves at the top of the throw. Still, the phone is rigid. How do all these velocities fit together? This section shows that six numbers give the place of a rigid body. One vector, the angular velocity, then gives the turning part of every velocity at once.
 
 ## Six numbers
 

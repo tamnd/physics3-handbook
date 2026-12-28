@@ -6357,6 +6357,38 @@ entries:
     home: M3
     source: university textbooks
     note: the vibration of a molecule that changes the angle between two bonds
+  # M3, chapter 7
+  - en: Chasles's theorem
+    vi: định lí Chasles
+    home: M3
+    source: university textbooks
+  - en: inertia tensor
+    vi: tenxơ quán tính
+    home: M3
+    source: university textbooks
+  - en: product of inertia
+    vi: tích quán tính
+    home: M3
+    source: university textbooks
+    note: an entry of the inertia tensor off the diagonal, minus the sum of m x_i x_j
+  - en: principal moment of inertia
+    vi: mômen quán tính chính
+    home: M3
+    source: university textbooks
+  - en: inertia ellipsoid
+    vi: elipxoit quán tính
+    home: M3
+    source: university textbooks
+  - en: symmetric top
+    vi: con quay đối xứng
+    home: M3
+    source: university textbooks
+    note: a body with two equal principal moments
+  - en: energy ellipsoid
+    vi: elipxoit năng lượng
+    home: M3
+    source: translation of the English term
+    note: the surface of fixed kinetic energy in the space of the angular momentum
   # F5, chapter 1
   - en: time step
     vi: bước thời gian

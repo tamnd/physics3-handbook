@@ -30,7 +30,7 @@ The tensor is positive. By its definition, $\boldsymbol\omega\cdot\mathsf{I}\bol
 
 ## Body axes and room axes
 
-The entries of $\mathsf{I}$ depend on the axes in which you write them. In axes fixed in the body they stay the same as the body turns, because the mass does not move in those axes. In the axes of the room they change. If $\mathsf{I}_\mathrm{b}$ is the table in body axes, the table in room axes is
+The entries of $\mathsf{I}$ depend on the axes in which you write them. Which axes should you use? In axes fixed in the body they stay the same as the body turns, because the mass does not move in those axes. In the axes of the room they change. If $\mathsf{I}_\mathrm{b}$ is the table in body axes, the table in room axes is
 
 $$ \mathsf{I}(t) = \mathsf{R}(t)\,\mathsf{I}_\mathrm{b}\,\mathsf{R}(t)^\mathsf{T} , $$ {#eq:rgd-room}
 

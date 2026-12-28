@@ -2,7 +2,7 @@
 title: Principal axes
 ---
 
-The inertia tensor is a symmetric table of real numbers, so it has three principal axes at right angles (@sec:eig-symmetric). F4 found them for a phone about its centre (@ex:tns-phone). This section asks what the axes do for the motion and what the symmetry of a body tells you about them before any sum. It also asks how they change when the body turns about a point other than its centre of mass.
+The inertia tensor is a symmetric table of real numbers, so it has three principal axes at right angles (@sec:eig-symmetric). F4 found them for a phone about its centre (@ex:tns-phone). What do the axes do for the motion? This section answers that, and it shows what the symmetry of a body tells you about them before any sum. It also asks how they change when the body turns about a point other than its centre of mass.
 
 ## The body in its own axes
 

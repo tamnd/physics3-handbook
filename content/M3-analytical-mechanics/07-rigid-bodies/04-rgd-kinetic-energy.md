@@ -2,7 +2,7 @@
 title: The kinetic energy of a body
 ---
 
-A tossed phone moves and turns at once. For a body that moves in a plane, M1 split the kinetic energy into two parts (@eq:kinetic-energy-split). One is for the centre of mass and one is for the turn. This section makes the split for any motion in space. It then holds the angular momentum fixed and asks how much energy a body can have, which answers the question of the book. The answer draws the paths that the angular momentum can take inside a free body.
+A tossed phone moves and turns at once. For a body that moves in a plane, M1 split the kinetic energy into two parts (@eq:kinetic-energy-split). One is for the centre of mass and one is for the turn. This section makes the split for any motion in space. It then holds the angular momentum fixed. How much energy can a body have with a given angular momentum? The answer settles the question of the book. It also draws the paths that the angular momentum can take inside a free body.
 
 ## Moving and turning
 
