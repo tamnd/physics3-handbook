@@ -1,7 +1,7 @@
 ---
 title: Lan ra và truyền đi
 source: content/F4-mathematical-methods-for-physics-ii/11-green/05-grn-heat-wave.md
-source_hash: "9cccd0fc"
+source_hash: "d95832a3"
 translator: agent
 reviewed_by: ""
 ---
