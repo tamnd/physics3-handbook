@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/11-green/notes.md
-source_hash: "7714f428"
+source_hash: "b9f18f8b"
 translator: agent
 reviewed_by: ""
 ---

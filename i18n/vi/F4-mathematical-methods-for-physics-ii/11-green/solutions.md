@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/11-green/solutions.md
-source_hash: "e78d202a"
+source_hash: "bba91f5f"
 translator: agent
 reviewed_by: ""
 ---

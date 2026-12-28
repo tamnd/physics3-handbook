@@ -1,0 +1,44 @@
+# F4, chapter 11, fig:grn-pop. The pop of ex:grn-pop as it spreads: the retarded Green's function eq:grn-retarded puts
+# the sound on a thin shell at r = ct, with a height that falls as 1/r. Sound runs at 343 m/s; the phones are at
+# 2.0 m and 5.0 m. The reader sets the time after the pop. The height is in units of the height at the near phone,
+# 2.0/r, so the far phone gets 0.40, as in panel (b) of the still picture figs/F4/f4-11-pop.py.
+inputs:
+  - key: t
+    label:
+      en: "Time after the pop, <var>t</var> (ms)"
+      vi: "Thời gian sau tiếng nổ, <var>t</var> (ms)"
+    min: 1
+    max: 20
+    step: 0.5
+    start: 10
+readout:
+  - key: r
+    label:
+      en: "radius of the shell"
+      vi: "bán kính lớp vỏ"
+    unit: "m"
+    digits: 2
+  - key: h
+    label:
+      en: "height of the shell (1 at the near phone)"
+      vi: "độ cao lớp vỏ (bằng 1 ở điện thoại gần)"
+    digits: 2
+say:
+  before:
+    en: "Computed from the retarded Green's function. The sound is a thin shell {r} m out. Neither phone has heard anything yet: before the shell arrives, the air at a phone has not moved at all."
+    vi: "Tính từ hàm Green trễ. Âm thanh là một lớp vỏ mỏng cách chỗ nổ {r} m. Chưa điện thoại nào nghe thấy gì: trước khi lớp vỏ tới, không khí ở chỗ điện thoại chưa hề động đậy."
+  between:
+    en: "Computed from the retarded Green's function. The shell is {r} m out. The near phone heard the pop for an instant as the shell passed and is quiet again; the far phone has not heard it yet."
+    vi: "Tính từ hàm Green trễ. Lớp vỏ đã ra tới {r} m. Điện thoại gần nghe thấy tiếng nổ trong một khoảnh khắc khi lớp vỏ đi qua, rồi lại im; điện thoại xa thì chưa nghe thấy."
+  past:
+    en: "Computed from the retarded Green's function. The shell is {r} m out and has passed both phones. Each heard the pop once, for an instant, the far one 0.40 as loud and 8.75 ms later."
+    vi: "Tính từ hàm Green trễ. Lớp vỏ đã ra tới {r} m và đi qua cả hai điện thoại. Mỗi chiếc nghe tiếng nổ một lần, trong một khoảnh khắc, chiếc xa nhỏ bằng 0,40 lần và muộn hơn 8,75 ms."
+# r = 0.343 t (t in ms, r in m) and h = 2.0/r. At 10 ms the shell is between the phones; the far phone is reached at
+# 14.58 ms.
+checks:
+  - in: {t: 10}
+    out: {r: 3.43, h: 0.5830904, say: between}
+  - in: {t: 5}
+    out: {r: 1.715, h: 1.1661808, say: before}
+  - in: {t: 20}
+    out: {r: 6.86, h: 0.2915452, say: past}

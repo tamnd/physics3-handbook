@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/11-green/summary.md
-source_hash: "c93fc012"
+source_hash: "83416e4d"
 translator: agent
 reviewed_by: ""
 ---
