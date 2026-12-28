@@ -1300,3 +1300,31 @@
     vi: đơn vị rút gọn
   home: F5/02-numbers-in-a-computer/05-flt-units
   prerequisites: []
+- id: bayes-theorem
+  term:
+    en: Bayes' theorem
+    vi: định lí Bayes
+  home: F6/01-probability-for-data/01-prb-rules
+  prerequisites: []
+- id: selection-efficiency
+  term:
+    en: selection efficiency
+    vi: hiệu suất chọn lọc
+  forms:
+    en: [selection efficiencies]
+  home: F6/01-probability-for-data/02-prb-binomial
+  prerequisites: [counting-statistics]
+- id: sideband-estimate
+  term:
+    en: sideband estimate
+    vi: ước lượng từ dải biên
+  home: F6/01-probability-for-data/03-prb-poisson
+  prerequisites: [background-count]
+- id: tail-probability
+  term:
+    en: tail probability
+    vi: xác suất đuôi
+  forms:
+    en: [tail probabilities]
+  home: F6/01-probability-for-data/03-prb-poisson
+  prerequisites: [sideband-estimate]

@@ -1,7 +1,7 @@
 ---
 title: Thanh chuyển động thì ngắn lại
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/04-tdl-length-contraction.md
-source_hash: "bbf1bcff"
+source_hash: "d557b728"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$
 Nếu đánh dấu cùng một lúc ở hai đầu thanh, hai dấu cũng cách nhau đúng quãng đó, vì mọi điểm của thanh chuyển động với cùng một tốc độ.
 :::
 
-::: figure fig:tdl-rod {fig=r1-03-rod width=1}
+::: figure fig:tdl-rod {fig=r1-03-rod width=1 interactive=tdl-rod}
 Một thanh dài $L_0$ nằm yên trên sân ga, và một đồng hồ chuyển động dọc theo thanh với tốc độ $v = 0{,}6c$. (a) Hệ quy chiếu của sân ga: đồng hồ đi hết thanh trong khoảng thời gian $L_0/v$, còn số đọc của chính nó tăng thêm $L_0/(\gamma v)$. (b) Hệ quy chiếu của đồng hồ: thanh chuyển động sang trái với tốc độ $v$, và hai đầu thanh đi qua đồng hồ cách nhau $L_0/(\gamma v)$. Thanh dài $L_0/\gamma$, ở đây là $0{,}8L_0$.
 :::
 

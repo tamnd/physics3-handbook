@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/03-time-dilation-and-length-contraction/exercises.md
-source_hash: "fa945b96"
+source_hash: "982b1e84"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,4 +60,34 @@ Một muon có năng lượng \qty{1}{GeV} được sinh ra ở độ cao \qty{1
 
 ::: exercise exr:tdl-earth {level=2 kind=estimation}
 (a) Chứng tỏ rằng khi $v \ll c$, một thanh dài $L_0$ ngắn đi chừng $L_0\beta^2/2$. (b) Trái Đất chuyển động quanh Mặt Trời với tốc độ \qty{29.8}{km/s}. Trong hệ quy chiếu của Mặt Trời, đường kính \qty{12742}{km} của Trái Đất theo phương chuyển động ngắn đi bao nhiêu? (c) Lượng đó bằng bao nhiêu phần của đường kính?
+:::
+
+## Máy ảnh thấy gì
+
+::: exercise exr:tdl-terrell-cube {level=1 kind=computation}
+Một khối lập phương cạnh \qty{2.0}{m} đi ngang qua một máy ảnh ở xa với tốc độ $0{,}9c$, vuông góc với hướng nhìn. (a) Trong ảnh, mặt gần và mặt sau của nó trông rộng bao nhiêu? (b) Khối lập phương trông như bị xoay đi một góc bao nhiêu? (c) Chứng tỏ rằng hai bề rộng ấy khớp với một khối lập phương cạnh \qty{2.0}{m} đứng yên.
+:::
+
+::: exercise exr:tdl-terrell-car {level=2 kind=estimation}
+Một chiếc ô tô dài \qty{4}{m} chạy qua một máy ảnh ở xa với tốc độ \qty{30}{m/s}. (a) Theo @eq:tdl-terrell-widths, mặt sau của xe trông rộng bao nhiêu trong ảnh? (b) Xe trông như bị xoay đi một góc bao nhiêu? Hãy tính theo độ. (c) Thành xe phía gần máy ảnh ngắn hơn \qty{4}{m} bao nhiêu? Vì sao trước năm 1959 không ai để ý tới phép xoay Terrell?
+:::
+
+## Bài thí nghiệm
+
+::: exercise exr:tdl-lab-time {level=2 kind=computation}
+Hai máy dò đếm được 0,28 muon mỗi giây trên mái của @sec:tdl-muon-lab. Khi mỗi chỗ đếm được chừng $N$ muon, sai số của tỉ số các tốc độ đếm là $\sigma_R \approx R\sqrt{2/N}$. (a) Mỗi chỗ phải đếm bao nhiêu muon để hai dự đoán 0,989 và 0,818 cách nhau năm lần sai số? Việc đó mất bao nhiêu giờ ở mỗi chỗ? (b) Muốn thấy độ giảm 0,011 so với 1 mà sự giãn thời gian vẫn để lại, ở mức ba lần sai số, thì cần bao nhiêu muon và bao nhiêu ngày ở mỗi chỗ?
+:::
+
+::: exercise exr:tdl-lab-mountain {level=2 kind=computation sim=muons}
+Với một máy dò trên đỉnh núi Washington và một máy dò ở mực nước biển, thấp hơn \qty{1907}{m}, chương trình `sims/R1/muons` cho tỉ số 0,771 nếu có sự giãn thời gian và 0,028 nếu không có. Chương trình lấy khối lượng riêng \qty{1.2}{kg/m^3} cho không khí suốt quãng đường xuống. (a) Trên đỉnh núi đếm được 0,28 muon mỗi giây. Trong một giờ, ở mực nước biển đếm được bao nhiêu muon trong mỗi trường hợp? (b) Frisch và Smith tìm được 0,722 cho dải tốc độ hẹp gần $0{,}995c$ của họ. Vì sao tỉ số cho mọi tốc độ lại cao hơn? (c) Chương trình dùng phổ của mực nước biển cho cả đỉnh núi. Phổ thật trên đỉnh núi có nhiều muon chậm hơn, vì ít muon đã phân rã hay dừng lại hơn. Điều đó đẩy tỉ số có sự giãn thời gian theo hướng nào?
+:::
+
+::: exercise exr:tdl-lab-floors {level=2 kind=estimation}
+Một bạn học sinh làm bài thí nghiệm bên trong một tòa tháp, ở tầng trên cùng và ở tầng trệt. Giữa hai chỗ có 30 sàn bê tông, mỗi sàn dày \qty{20}{cm} và nặng chừng \qty{46}{g/cm^2}. (a) Bao nhiêu mét không khí có khối lượng riêng \qty{1.2}{kg/m^3} nặng bằng chừng ấy? (b) Một muon mất chừng \qty{2}{MeV} khi đi qua mỗi \qty{1}{g/cm^2}. Nó cần năng lượng bao nhiêu để đi qua hết các sàn? (c) Chương trình cho tỉ số 0,40 ngay cả khi có sự giãn thời gian. Bạn ấy sẽ kết luận gì nếu so tỉ số này với các dự đoán cho \qty{100}{m} không khí?
+:::
+
+## Độ trễ của ánh sáng và sự giãn thời gian
+
+::: exercise exr:tdl-ticks {level=2 kind=computation}
+Một đồng hồ bay thẳng về phía bạn với tốc độ $0{,}6c$, rồi sau khi đi qua thì bay thẳng ra xa. Mỗi nhịp nó phát một chớp sáng, cứ mỗi giây theo thời gian của chính nó một lần. (a) Trong hệ quy chiếu của bạn, nơi các chớp được phát ra, hai chớp liên tiếp cách nhau bao lâu? (b) Trong khoảng thời gian ấy, đồng hồ lại gần thêm một đoạn bằng $v$ nhân với nó. Khi đồng hồ đang lại gần, các chớp tới chỗ bạn cách nhau bao lâu? (c) Khi nó đang ra xa thì cách nhau bao lâu? (d) Bỏ đi thời gian ánh sáng đi đường. Khoảng thời gian còn lại là bao nhiêu, theo cả hai chiều?
 :::
