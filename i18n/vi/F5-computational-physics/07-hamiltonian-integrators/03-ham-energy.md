@@ -1,7 +1,7 @@
 ---
 title: Năng lượng trong các lần chạy dài
 source: content/F5-computational-physics/07-hamiltonian-integrators/03-ham-energy.md
-source_hash: "c3dd9f5e"
+source_hash: "8b37fa82"
 translator: agent
 reviewed_by: ""
 ---
@@ -208,7 +208,7 @@ Mỗi lần bước giảm một nửa, sai số lớn nhất của $H$ giảm 4
 
 Cột cuối cho kết quả của RK4 với cùng các bước, mỗi bước tốn bốn lần tính lực. Tại $t = 1000$, sai số của nó nhỏ hơn sai số lớn nhất của phương pháp nhảy cóc ở mọi hàng. Nhưng đó là một sự trôi. Với $h = 0{,}2$, năng lượng của RK4 đã giảm $2{,}51 \times 10^{-3}$ tại $t = 1000$. Nó giảm $5{,}01 \times 10^{-3}$ tại $t = 2000$ và $9{,}99 \times 10^{-3}$ tại $t = 4000$, tỉ lệ thuận với thời gian. Đến $t = 4000$, mức giảm đã lớn hơn sai số lớn nhất của phương pháp nhảy cóc, $8{,}34 \times 10^{-3}$. Ở cùng chi phí, RK4 thua sớm hơn. RK4 với $h = 0{,}2$ tốn số lần tính lực bằng phương pháp nhảy cóc với $h = 0{,}05$. Sai số của nó tại $t = 1000$, $2{,}51 \times 10^{-3}$, đã gấp 4,8 lần sai số lớn nhất của phương pháp nhảy cóc ấy.
 
-Hàm Hamilton bóng giữ năng lượng, chứ không giữ pha. Với 64 bước mỗi chu kì, phương pháp nhảy cóc chạy nhanh 0,040 phần trăm (@sec:ham-leapfrog). Sau một triệu chu kì, nó đi trước dao động tử thật 402 chu kì. Trạng thái tính được nằm đúng trên đường cong, nhưng sai vị trí trên đường cong ấy. Các điều kiện của định lí cũng quan trọng. Một bước thay đổi từ bước này sang bước khác, hay một lực có chỗ gãy, sẽ phá vỡ hàm Hamilton bóng. Một mục sau của chương gặp điều kiện thứ nhất trên quỹ đạo của Trái Đất.
+Hàm Hamilton bóng giữ năng lượng, chứ không giữ pha. Với 64 bước mỗi chu kì, phương pháp nhảy cóc chạy nhanh 0,040 phần trăm (@sec:ham-leapfrog). Sau một triệu chu kì, nó đi trước dao động tử thật 402 chu kì. Trạng thái tính được nằm đúng trên đường cong, nhưng sai vị trí trên đường cong ấy. Các điều kiện của định lí cũng quan trọng. Một bước thay đổi từ bước này sang bước khác, hay một lực có chỗ gãy, sẽ phá vỡ hàm Hamilton bóng. @sec:ham-orbits gặp điều kiện thứ nhất trên quỹ đạo của Trái Đất.
 
 ::: check chk:ham-energy
 1. Phương pháp nhảy cóc đi 32 bước mỗi chu kì trên dao động tử. Dải năng lượng của nó rộng bao nhiêu?

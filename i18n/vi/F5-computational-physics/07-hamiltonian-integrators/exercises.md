@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computational-physics/07-hamiltonian-integrators/exercises.md
-source_hash: "f2f4eea4"
+source_hash: "09431bd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,4 +54,38 @@ RK4 theo dao động tử trong một triệu chu kì, với $n$ bước mỗi c
 
 ::: exercise exr:ham-energy-size {level=2 kind=computation}
 Trong một mô phỏng nước, liên kết giữa oxy và hiđrô dao động với số sóng $3700\ \mathrm{cm^{-1}}$. Chu kì của nó là $1/(c\tilde\nu)$, với $c = 2{,}99792458 \times 10^{10}\ \mathrm{cm/s}$. Một bước thường dùng là 1 fs. (a) Tìm chu kì và $\omega h$. (b) Tìm bề rộng $\omega^2h^2/4$ của dải năng lượng của liên kết khi dùng phương pháp nhảy cóc. (c) Tìm bước ổn định dài nhất. (d) Bước nào làm dải rộng 1 phần trăm?
+:::
+
+## Quỹ đạo
+
+::: exercise exr:ham-lrl {level=3 kind=derivation}
+Một hành tinh chuyển động trong mặt phẳng theo $\dot{\mathbf{q}} = \mathbf{p}$ và $\dot{\mathbf{p}} = -GM\,\mathbf{q}/r^3$. Đặt $\ell = q_xp_y - q_yp_x$, và gọi $\mathbf{A}$ là vectơ của @eq:ham-lrl. (a) Chứng tỏ rằng $\ell$ không đổi. (b) Chứng tỏ rằng $dA_x/dt = 0$. Các bước tương tự cho $dA_y/dt = 0$. (c) Tại điểm cận nhật, $\mathbf{q} = (a(1 - e), 0)$ và $\mathbf{p} = (0, v)$ với $v^2 = GM(1 + e)/(a(1 - e))$. Chứng tỏ rằng $\mathbf{A} = (GMe, 0)$. (d) Chứng tỏ rằng $\mathbf{A} \cdot \mathbf{q} = \ell^2 - GMr$. Gọi $\phi$ là góc giữa $\mathbf{A}$ và $\mathbf{q}$. Suy ra phương trình quỹ đạo $r = (\ell^2/GM)/(1 + e\cos\phi)$.
+:::
+
+::: exercise exr:ham-earth-step {level=1 kind=computation}
+Với 128 bước mỗi năm, bài kiểm tra `ExamplePerihelion` làm điểm cận nhật của Trái Đất quay $-3{,}7432 \times 10^{-3}$ rad mỗi vòng. (a) Viết độ quay dưới dạng $C/n^2$ và tìm $C$. (b) Dự đoán độ quay với 1000 bước mỗi năm. (c) Cần bao nhiêu bước mỗi năm để độ quay tính được nhỏ hơn 1 giây cung mỗi thế kỉ? (d) So $C$ với giá trị 71,32 của Sao Thuỷ trong @ex:ham-mercury-step. $C$ phụ thuộc vào kích thước của quỹ đạo hay vào hình dạng của nó?
+:::
+
+::: exercise exr:ham-adaptive-cost {level=2 kind=computation}
+Dùng @tbl:ham-adaptive. (a) Với 4000 bước mỗi vòng, sai số của bước theo $r$ tăng nhanh đến đâu sau mỗi vòng? Sau khoảng bao nhiêu vòng thì bước cố định đuổi kịp? So với con số 14 000 vòng tìm được cho 1000 bước. (b) Sai số của bước cố định giảm bao nhiêu lần khi đi từ 1000 lên 4000 bước mỗi vòng? Điều đó cho thấy bậc nào? (c) Mức tăng sau mỗi vòng của bước theo $r$ giảm bao nhiêu lần? (d) Một lần chạy phải theo sao chổi qua một triệu vòng. Bạn sẽ chọn bước nào, và vì sao?
+:::
+
+## Đảo ngược thời gian
+
+::: exercise exr:ham-reverse-euler {level=2 kind=derivation}
+Trên dao động tử, bước Euler có ma trận $E(h) = \begin{pmatrix} 1 & h \\ -h & 1 \end{pmatrix}$. (a) Tính $E(-h)E(h)$, và giải thích thừa số $1 + h^2$ của @sec:ham-reversal. (b) Phương pháp Euler symplectic @eq:ham-symplectic-euler hích trước rồi trôi sau. Chứng tỏ rằng một bước với $h$ rồi một bước với $-h$ không đưa dao động tử về lại điểm xuất phát. (c) Bây giờ hích rồi trôi với $h$, sau đó trôi rồi hích với $-h$. Chứng tỏ rằng cách này đưa mọi hệ về lại điểm xuất phát. (d) Chứng tỏ rằng một lần trôi rồi hích với $h/2$, đi sau một lần hích rồi trôi với $h/2$, tạo thành một bước nhảy cóc.
+:::
+
+::: exercise exr:ham-rk4-return {level=2 kind=context}
+RK4 cho dao động tử chạy từ $(1, 0)$ với $h = 0{,}2$ tới thời điểm $T$ rồi chạy về. (a) Dùng thừa số $|R(ih)|^2$ để tìm khoảng cách từ điểm cuối tới điểm đầu với $T = 10$ và $T = 1000$. (b) Trong `Example_reversal`, con lắc thả từ 90 độ trượt khỏi điểm đầu $8{,}7 \times 10^{-5}$ và 0,59. Lần chạy nào trong hai lần khớp với dao động tử, lần nào không? (c) Trên dao động tử, điểm cuối nằm trên đường thẳng đi từ gốc toạ độ qua điểm đầu. Vì sao? Vì sao điểm cuối của con lắc không nằm trên đường ấy?
+:::
+
+## Bài thực hành
+
+::: exercise exr:ham-lab-series {level=2 kind=computation}
+Với một con lắc thả từ góc $\theta_0$, chu kì có chuỗi $T = T_0\bigl(1 + \theta_0^2/16 + 11\theta_0^4/3072 + \dots\bigr)$, với $T_0 = 2\pi\sqrt{L/g}$. (a) Lấy $L = 0{,}75$ m, $g = 9{,}81$ m/s² và $\theta_0 = 89{,}55$ độ. Tìm $T$ từ hai số hạng đầu, rồi từ ba số hạng đầu. So cả hai với chu kì 2,0470 s của phương pháp nhảy cóc trong @tbl:ham-swing. (b) Dùng hai số hạng đầu để tìm biên độ mà tại đó công thức cho dao động nhỏ thiếu 1 phần trăm. (c) Vì sao bài thực hành dùng phương pháp nhảy cóc mà không dùng chuỗi?
+:::
+
+::: exercise exr:ham-lab-size {level=2 kind=context}
+Trong một lần chạy thật, điện thoại không phải là một chất điểm. Hãy coi nó là một thanh mảnh dài 15 cm, có tâm thấp hơn đường nối hai móc 0,75 m. Mômen quán tính của nó đối với tâm là $mb^2/12$, với $b$ là chiều dài của nó. (a) Con lắc hoạt động như một chất điểm ở chiều dài $L + I/(mL)$. Tìm phần chiều dài tăng thêm. (b) Điều này làm một chu kì 2,047 s dài thêm bao nhiêu phần, và bao nhiêu mili giây? (c) So kết quả với sai số chuẩn 0,04 ms của hiệu trung bình trong @sec:ham-pendulum-lab. Nó có lộ ra trong lần chạy của bạn không? (d) Bạn sẽ sửa phép phân tích thế nào để tính đến nó?
 :::

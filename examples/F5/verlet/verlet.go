@@ -165,3 +165,16 @@ func Axis(e float64) float64 {
 }
 
 // endregion
+
+// region perihelion
+
+// Perihelion returns the direction of the perihelion of the orbit through
+// (q, p), in radians. It is the angle of the Laplace-Runge-Lenz vector
+// (p_y l - GM q_x/r, -p_x l - GM q_y/r), with l = q_x p_y - q_y p_x.
+func Perihelion(q, p []float64) float64 {
+	l := q[0]*p[1] - q[1]*p[0]
+	r := math.Hypot(q[0], q[1])
+	return math.Atan2(-p[0]*l-GM*q[1]/r, p[1]*l-GM*q[0]/r)
+}
+
+// endregion
