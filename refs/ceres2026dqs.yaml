@@ -1,0 +1,11 @@
+key: ceres2026dqs
+type: report
+authors: [CERES Science Team]
+last_names: [CERES Science Team]
+title: "CERES_EBAF_Ed4.2 Data Quality Summary, version 8"
+publisher: NASA Langley Research Center
+year: 2026
+url: https://ceres.larc.nasa.gov/documents/DQ_summaries/CERES_EBAF_Ed4.2_DQS.pdf
+accessed: 2026-12-28
+open: true
+note: The data quality summary of CERES EBAF Edition 4.2, dated 10 September 2026. Its Section 3.3 says that the incoming solar flux of Edition 4.2 uses the community consensus TSI composite of G. Kopp, with TSIS-1/TIM appended from 7 May 2022, and that the record was energy balanced with the ocean heat storage of July 2005 to June 2015.

@@ -431,3 +431,51 @@ symbols:
     concept: efficiency-s15
     volume: B2/01-energy-in-numbers
     local: false
+  - latex: 'S_0'
+    macro: ""
+    meaning: total solar irradiance at the mean distance of the Earth, in W/m^2
+    concept: solar-constant
+    volume: B2/02-the-earths-energy-balance
+    local: false
+  - latex: '\alpha'
+    macro: ""
+    meaning: albedo, the share of the sunlight sent back
+    concept: albedo
+    volume: B2/02-the-earths-energy-balance
+    local: false
+  - latex: 'F'
+    macro: ""
+    meaning: flux of energy per area, in W/m^2; an index names the flux
+    concept: irradiance
+    volume: B2/02-the-earths-energy-balance
+    local: false
+  - latex: '\bar Q'
+    macro: ""
+    meaning: daily insolation at the top of the air, in W/m^2
+    concept: insolation
+    volume: B2/02-the-earths-energy-balance
+    local: true
+  - latex: '\theta_\mathrm{z}'
+    macro: ""
+    meaning: zenith angle of the Sun
+    concept: ""
+    volume: B2/02-the-earths-energy-balance
+    local: false
+  - latex: '\delta'
+    macro: ""
+    meaning: declination of the Sun
+    concept: ""
+    volume: B2/02-the-earths-energy-balance
+    local: true
+  - latex: 'h'
+    macro: ""
+    meaning: hour angle of the Sun, 15 degrees an hour from noon
+    concept: ""
+    volume: B2/02-the-earths-energy-balance
+    local: true
+  - latex: 'T_\mathrm{e}'
+    macro: ""
+    meaning: emission temperature of a planet, in K
+    concept: emission-temperature
+    volume: B2/02-the-earths-energy-balance
+    local: false

@@ -16,7 +16,7 @@ So the question of this chapter has two parts. How do you fit a curve such as a 
 
 You have met three pieces of the answer. F2 fitted straight lines by least squares, and the best line came from two linear equations (@sec:lsq-least-squares). Chapter 2 showed that least squares is the maximum likelihood for Gaussian errors, and read an uncertainty from the curvature of $\ln L$ (@sec:lik-least-squares, @sec:lik-intervals). F5 found the minimum of a function and showed that its position is known to only half the digits of the arithmetic (@sec:rts-minima). This chapter joins the three.
 
-@sec:nlf-models shows why the equations of F2 have no formula for a curve like the one above. @sec:nlf-gauss-newton improves a guess step by step and adds a damping that keeps the steps safe. @sec:nlf-covariance reads the uncertainties and the correlations of the fitted parameters from the shape of the chi-square at its minimum. Later sections look for false minima and test the program on three more problems of NIST. A lab fits the ring of a glass recorded with a phone. The code is the Go package `examples/F6/nlfit`, which uses only the standard library. It is tested on simulated data with a known answer first, and then on Eckerle4 against the certified values.
+@sec:nlf-models shows why the equations of F2 have no formula for a curve like the one above. @sec:nlf-gauss-newton improves a guess step by step and adds a damping that keeps the steps safe. @sec:nlf-covariance reads the uncertainties and the correlations of the fitted parameters from the shape of the chi-square at its minimum. @sec:nlf-traps looks for false minima and long flat valleys. @sec:nlf-nist tests the program on three more problems of NIST. The lab of @sec:nlf-resonance-lab fits the peak in the spectrum of a ringing glass, from simulated readings that your own phone can replace. The code is the Go package `examples/F6/nlfit`, which uses only the standard library. It is tested on simulated data with a known answer first, and then on Eckerle4 against the certified values.
 
 ## Goals
 
@@ -26,7 +26,10 @@ After this chapter you can:
 - take a step of the Gauss-Newton method by hand, and say when it lands near the minimum;
 - fit a model by the Levenberg-Marquardt method, and say when the fit should stop;
 - give the uncertainties and the correlations of the fitted parameters from the curvature of the chi-square;
-- decide whether to scale those uncertainties by the chi-square per degree of freedom.
+- decide whether to scale those uncertainties by the chi-square per degree of freedom;
+- recognise a false minimum, and guard against it with starts from the physics and several starts;
+- test a fitting program against the certified answers of NIST, and count the digits it reaches;
+- find the quality factor of a resonance from the peak of its spectrum, and say when the spectrum cannot resolve it.
 
 ## Are you ready?
 

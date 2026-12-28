@@ -1,7 +1,7 @@
 ---
 title: Gauss-Newton và Levenberg-Marquardt
 source: content/F6-data-analysis-for-physicists/03-fitting-nonlinear-models/02-nlf-gauss-newton.md
-source_hash: "6d9106bd"
+source_hash: "2ce818bf"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -190,7 +190,7 @@ Những thất bại như vậy có thường gặp không? Phép kiểm thử `
 
 ## Khi nào nó thất bại
 
-LM an toàn hơn Gauss-Newton nhiều, nhưng không hoàn toàn an toàn. Nó đi xuống dốc từ chỗ nó xuất phát, và dừng ở cực tiểu đầu tiên nó gặp, hoặc trên một vùng bằng nơi $\chi^2$ hầu như không đổi. Cả hai đều không nhất thiết là $\chi^2$ thấp nhất. Giá trị xuất phát tốt đến từ vật lí và từ một cái nhìn vào dữ liệu. Với Eckerle4, tâm là chỗ các số đọc lên đỉnh, và độ rộng suy ra từ chỗ chúng giảm còn một nửa (@exr:nlf-eckerle-start). Phần sau của chương dùng một bản đồ của $\chi^2$ để nhìn những cái bẫy như vậy từ trên cao.
+LM an toàn hơn Gauss-Newton nhiều, nhưng không hoàn toàn an toàn. Nó đi xuống dốc từ chỗ nó xuất phát, và dừng ở cực tiểu đầu tiên nó gặp, hoặc trên một vùng bằng nơi $\chi^2$ hầu như không đổi. Cả hai đều không nhất thiết là $\chi^2$ thấp nhất. Giá trị xuất phát tốt đến từ vật lí và từ một cái nhìn vào dữ liệu. Với Eckerle4, tâm là chỗ các số đọc lên đỉnh, và độ rộng suy ra từ chỗ chúng giảm còn một nửa (@exr:nlf-eckerle-start). @sec:nlf-traps vẽ một bản đồ của $\chi^2$ để nhìn những cái bẫy như vậy từ trên cao.
 
 ::: check chk:nlf-gauss-newton
 1. Mô hình $y = \theta x^2$ được khớp vào các số đọc $y = 1.2$ tại $x = 1$ và $y = 3.6$ tại $x = 2$, với $u = 1$. Một bước Gauss-Newton từ $\theta = 0$ rơi vào đâu?

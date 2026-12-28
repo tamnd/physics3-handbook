@@ -1,0 +1,10 @@
+key: heun1900
+type: article
+authors: [Karl Heun]
+title: "Neue Methode zur approximativen Integration der Differentialgleichungen einer unabhängigen Veränderlichen"
+journal: Zeitschrift für Mathematik und Physik
+volume: 45
+year: 1900
+pages: "23-38"
+open: true
+note: Methods with two and three slopes a step, of orders 2 and 3, among them the method now called Heun's method. F5 Chapter 6 cites it in the history of the Runge-Kutta methods.

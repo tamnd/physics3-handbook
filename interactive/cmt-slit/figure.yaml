@@ -1,0 +1,80 @@
+# Q2, chapter 6, fig:cmt-slit. The apparatus of Nairz, Arndt and Zeilinger (2002) with one speed. a is the slit, w the full
+# width at half height of the beam at the detector, z the same for balls that fly straight. Lengths in um.
+inputs:
+  - key: g
+    label:
+      en: "Second slit, step 1 (0.05 µm) to 18 (18 µm)"
+      vi: "Khe thứ hai, từ nấc 1 (0,05 µm) đến nấc 18 (18 µm)"
+    min: 1
+    max: 18
+    step: 1
+    start: 15
+  - key: v
+    label:
+      en: "Speed of the molecules, in m/s"
+      vi: "Tốc độ của phân tử, tính bằng m/s"
+    min: 100
+    max: 400
+    step: 20
+    start: 200
+  - key: s
+    label:
+      en: "First slit, in µm"
+      vi: "Khe thứ nhất, tính bằng µm"
+    min: 1
+    max: 10
+    step: 1
+    start: 10
+  - key: d
+    label:
+      en: "Laser at the detector, in µm"
+      vi: "Chùm laser ở máy dò, tính bằng µm"
+    min: 1.5
+    max: 13.5
+    step: 1
+    start: 13.5
+readout:
+  - key: a
+    label:
+      en: "Second slit, in µm"
+      vi: "Khe thứ hai, tính bằng µm"
+    digits: 2
+  - key: w
+    label:
+      en: "Width of the beam, in µm"
+      vi: "Độ rộng của chùm, tính bằng µm"
+    digits: 1
+  - key: z
+    label:
+      en: "Width of the shadow, in µm"
+      vi: "Độ rộng của bóng, tính bằng µm"
+    digits: 1
+say:
+  shadow:
+    en: "The slit is wide. The beam is as wide as the shadow, and closing the slit makes it thinner."
+    vi: "Khe rộng. Chùm rộng bằng cái bóng, và khép khe lại thì chùm hẹp đi."
+  floor:
+    en: "This is the floor. The first slit and the laser set the width. Make them finer."
+    vi: "Đây là đáy. Khe thứ nhất và chùm laser quyết định độ rộng. Hãy làm chúng nhỏ hơn."
+  both:
+    en: "The waves begin to show. The beam is wider than its shadow."
+    vi: "Sóng bắt đầu lộ ra. Chùm rộng hơn cái bóng của nó."
+  thin:
+    en: "The beam is thinner than its shadow. The waves gather in the middle, as in a pinhole camera."
+    vi: "Chùm hẹp hơn cái bóng của nó. Sóng dồn vào giữa, như trong máy ảnh lỗ kim."
+  waves:
+    en: "The waves rule. If you close the slit further, the beam gets wider."
+    vi: "Sóng chi phối. Khép khe thêm nữa thì chùm lại rộng ra."
+checks:
+  - in: {}
+    out: {a: 6.4, w: 18.847352345071442, z: 18.892521046391007, say: shadow}
+  - in: {g: 2}
+    out: {a: 0.07071067811865477, w: 40.54773481693718, z: 16.02415546835335, say: waves}
+  - in: {g: 6}
+    out: {a: 0.28284271247461906, w: 18.731469871705617, z: 16.028931228965856, say: both}
+  - in: {g: 10}
+    out: {a: 1.1313708498984762, w: 16.583796476300382, z: 16.106909212392807, say: floor}
+  - in: {g: 12, s: 1, d: 1.5}
+    out: {a: 2.2627416997969525, w: 3.3663536704977215, z: 4.926550189430775, say: thin}
+  - in: {g: 1, v: 100}
+    out: {a: 0.05, w: 105.31624411370055, z: 16.023588953493686, say: waves}

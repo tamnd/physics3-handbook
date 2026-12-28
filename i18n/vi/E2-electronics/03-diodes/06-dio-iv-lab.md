@@ -35,7 +35,7 @@ Mạch điện của @lab:dio-iv. Chân 9 cho một sóng vuông; bộ lọc g�
 *Cách làm.* Chương trình làm các bước dưới đây một lần cho mỗi loạt đo.
 
 1. Với $d$ từ 0 đến 255, mỗi bước tăng 5, nó gọi `analogWrite(9, d)` rồi chờ $\qty{1}{s}$.
-2. Nó đọc lần lượt A0 và A1 100 lần, và cộng dồn các số chỉ của từng đầu vào.
+2. Nó đọc lần lượt A0 và A1 100 lần, và cộng dồn các số đọc của từng đầu vào.
 3. Nó gửi lên máy tính một dòng gồm $d$ và hai giá trị trung bình, tính theo bước của đầu vào.
 
 Mỗi loạt đo mất khoảng một phút. Làm bốn loạt: 1N4148 với $\qty{10}{kΩ}$ và với $\qty{1.0}{kΩ}$, rồi LED với từng điện trở. Rút bo mạch ra trước mỗi lần thay đổi. Trong các loạt với $\qty{1.0}{kΩ}$, bạn có thể thấy LED sáng mờ.

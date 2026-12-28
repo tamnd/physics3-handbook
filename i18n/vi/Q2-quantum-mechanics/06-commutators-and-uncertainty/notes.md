@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/notes.md
-source_hash: "0a76f8a6"
+source_hash: "a030607d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,8 @@ Năm 1927, Heisenberg hỏi công thức ấy có nghĩa gì đối với các p
 
 Hai năm sau, Howard Robertson chứng minh hệ thức cho hai đại lượng bất kì, trên chưa đầy hai trang giấy [@robertson1929]. Chứng minh ở Mục 4 là của ông. Năm 1930, Erwin Schrödinger giữ lại phần mà Robertson đã vứt đi, và được một hệ thức mạnh hơn [@schrodinger1930]. Bạn gặp nó trong @exr:cmt-stronger.
 
+Năng lượng và thời gian thì gây rắc rối ngay từ đầu. Năm 1927, Heisenberg viết hệ thức của chúng bên cạnh hệ thức kia. Năm 1930, Einstein tấn công nó bằng một chiếc hộp đầy ánh sáng treo trên một cái cân, và Bohr mất cả một đêm để bảo vệ nó. $\Delta t$ có nghĩa gì thì vẫn chưa ai rõ, cho đến khi Leonid Mandelstam và Igor Tamm đưa ra dạng ở Mục 7 vào năm 1945 [@mandelstam1945]. Jan Hilgevoord có một bài viết rất rõ về những chỗ đúng và chỗ sai trong sách giáo khoa [@hilgevoord1996].
+
 Câu hỏi về chùm hạt hẹp nhất thì trẻ hơn. Năm 1999, một nhóm ở Viên cho thấy các phân tử C60 tạo ra vân sau một cách tử, như sóng vẫn làm [@arndt1999]. Hai năm sau, cũng nhóm ấy khép dần một khe trên đường đi của một chùm C70 và nhìn chùm hạt nở rộng ra [@nairz2002]. Với khối lượng gấp 840 lần nguyên tử hiđrô, đó là những vật nặng nhất mà hệ thức đã được kiểm tra theo cách này.
 
 ## Ứng dụng ngày nay
@@ -27,6 +29,10 @@ Tên của các trạng thái có ở khắp nơi trong hoá học và thiên v�
 Nếu hai đại lượng không tương thích thì không ai đọc được cả hai từ một photon. Các khoá bí mật ở Chương 5 dựa trên điều này. Người gửi chọn ngẫu nhiên giữa hai cơ sở ở $0°$ và ở $45°$. Kẻ nghe lén không thể biết cả hai câu trả lời, vì hai tinh thể không giao hoán.
 
 Những máy tính tính toán các phân tử phải cắt các bảng vô tận của chúng ở một chỗ nào đó. Người dùng chúng thuộc bài học của @fig:cmt-cut-ladder. Họ tính lại với một bảng lớn hơn, và chỉ tin những con số không thay đổi.
+
+Ánh sáng nén giúp ta nghe được các lỗ đen. Các máy dò của LIGO dùng ánh sáng laser để so độ dài của hai cánh tay, mỗi cánh dài bốn kilômét. Ánh sáng có độ tản riêng của nó, ngay cả ở nơi không có tia laser nào. Từ năm 2019, một tinh thể nén phần trống ấy, để độ tản nhỏ ở đúng đại lượng được đọc. Độ tản kia lớn lên, nhưng không ai đọc nó. Nhờ vậy, hai máy dò chờ đợi số sự kiện tăng thêm 40 % và 50 % so với trước [@tse2019].
+
+Người chế tạo thấu kính cho electron hay cho nguyên tử biết @eq:cmt-two-places như một quy tắc trong xưởng. Muốn có vệt nhỏ thì phải có thấu kính rộng. Kính thiên văn và kính hiển vi dùng ánh sáng cũng theo đúng quy tắc ấy.
 
 ## Sách khác
 
@@ -41,6 +47,8 @@ Griffiths và Schroeter chứng minh hệ thức ở chương ba cuốn sách c�
 - Một người bạn nói rằng electron có vị trí xác định và động lượng xác định, chỉ là ta không thể biết cả hai. Bạn sẽ chỉ cho bạn mình xem bước nào của chương này, và bước ấy chứng minh điều gì?
 - Mỗi cái tên chỉ nên thuộc về một người. Bạn làm gì khi hai người trùng tên, và nhà vật lí làm gì với hai trạng thái?
 - Bạn có gọi giao hoán tử là một đại lượng đo được không?
+- Một trạng thái nén có một độ tản nhỏ hơn ở trạng thái thấp nhất. Vì sao đó không phải là cách lách qua hệ thức?
+- Điện thoại của bạn nhận tin nhắn dưới dạng một xung ngắn. Độ dài của xung có liên quan gì đến bề rộng của kênh, và hằng số Planck nằm ở đâu trong chuyện này?
 
 ## Đi tiếp đến đâu
 

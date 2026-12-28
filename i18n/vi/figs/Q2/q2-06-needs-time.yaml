@@ -1,0 +1,5 @@
+# The labels of figs/Q2/q2-06-needs-time.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'(a)~above or below': '(a)~ở trên hay ở dưới'
+'(b)~still the same state': '(b)~vẫn là trạng thái cũ'
+'Panel a: a cosine from plus 1, above, to minus 1, below, and back, in 42 picoseconds. A band lies around it. It has no width at the turning points and is widest where the cosine crosses zero. Panel b: three curves start at 1. The curve for two equal levels falls to 0 along the dashed limit. The curve for two unequal levels turns back at 0.36. The curve for many levels falls to 0 a little above the limit.': 'Hình a: một đường côsin từ cộng 1, ở trên, xuống trừ 1, ở dưới, rồi trở lại, trong 42 picô giây. Quanh nó có một dải. Dải không có bề rộng ở các điểm quay đầu và rộng nhất ở nơi đường côsin đi qua số không. Hình b: ba đường cong bắt đầu ở 1. Đường của hai mức bằng nhau xuống đến 0 dọc theo giới hạn đứt nét. Đường của hai mức không bằng nhau quay lên từ 0,36. Đường của nhiều mức xuống đến 0, nằm trên giới hạn một chút.'

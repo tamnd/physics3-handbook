@@ -14,10 +14,10 @@ Hãy chọn một linh kiện có hai cực. Gọi $I$ là dòng điện đi và
 
 Mô hình được dùng nhiều nhất là mô hình của E1, @sec:cur-ohm. Một [[resistance|điện trở]] tuân theo [[ohms-law|định luật Ohm]], $V = IR$ (@eq:cur-ohm), với $R$ cố định. Một điện trở $\qty{1}{kΩ}$ bán ra với dung sai 1 % và công suất định mức $\qty{0.25}{W}$ tuân theo định luật đó tới 1 % khi nó còn dưới một phần tư oát và gần nhiệt độ phòng. Vượt quá mức đó, nó nóng lên, điện trở của nó trôi đi, và cuối cùng nó cháy. Vậy phạm vi là một phần của mô hình. Một mô hình không có phạm vi thì chưa phải là mô hình, mà chỉ là một hi vọng.
 
-Đồ thị của $V$ theo $I$ là hình ảnh rõ nhất của một mô hình, và chương này vẽ mọi linh kiện theo cùng một cách, với $I$ theo chiều ngang và $V$ theo chiều đứng, như E1 đã vẽ hiệu điện thế giữa hai cực ở @fig:cur-terminal-voltage. Một điện trở là một đường thẳng đi qua gốc, với hệ số góc $R$ (@fig:ckt-ideal-parts a).
+Đồ thị của $V$ theo $I$ là hình ảnh rõ nhất của một mô hình, và chương này vẽ mọi linh kiện theo cùng một cách, với $I$ theo chiều ngang và $V$ theo chiều đứng, như E1 đã vẽ hiệu điện thế giữa hai cực ở @fig:cur-terminal-voltage. Một điện trở là một đường thẳng đi qua gốc, với độ dốc $R$ (@fig:ckt-ideal-parts a).
 
 ::: figure fig:ckt-ideal-parts {fig=e2-01-ideal-parts width=1}
-Năm mô hình đơn giản nhất, mỗi mô hình là một đồ thị của hiệu điện thế $V$ theo dòng điện $I$. (a) Điện trở: một đường thẳng qua gốc với hệ số góc $R$. (b) Dây dẫn: $V = 0$ với mọi dòng điện. (c) Mạch hở: $I = 0$ với mọi hiệu điện thế. (d) Nguồn áp lí tưởng: $V = V_\mathrm{s}$ với mọi dòng điện. (e) Nguồn dòng lí tưởng: $I = I_\mathrm{s}$ với mọi hiệu điện thế.
+Năm mô hình đơn giản nhất, mỗi mô hình là một đồ thị của hiệu điện thế $V$ theo dòng điện $I$. (a) Điện trở: một đường thẳng qua gốc với độ dốc $R$. (b) Dây dẫn: $V = 0$ với mọi dòng điện. (c) Mạch hở: $I = 0$ với mọi hiệu điện thế. (d) Nguồn áp lí tưởng: $V = V_\mathrm{s}$ với mọi dòng điện. (e) Nguồn dòng lí tưởng: $I = I_\mathrm{s}$ với mọi hiệu điện thế.
 :::
 
 ## Dây dẫn và mạch hở
@@ -34,7 +34,7 @@ Một **nguồn dòng lí tưởng** giữ dòng điện $I_\mathrm{s}$ qua nó,
 
 ## Cục pin như một mô hình
 
-Một cục pin không phải là nguồn áp lí tưởng. Hiệu điện thế của nó giảm khi có tải, như ở @fig:ckt-opening. E1 đã mô hình hoá nó bằng một nguồn lí tưởng có [[electromotive-force|suất điện động]] $\mathcal{E}$ mắc nối tiếp với một điện trở $r$, là [[internal-resistance|điện trở trong]] của nó. Khi đó [[terminal-voltage|hiệu điện thế giữa hai cực]] là $V = \mathcal{E} - Ir$ (@eq:cur-terminal). Theo ngôn ngữ của mục này, mô hình là hai linh kiện lí tưởng mắc nối tiếp, và đồ thị của nó là một đường thẳng bắt đầu ở $\mathcal{E}$ khi $I = 0$ và đi xuống với hệ số góc $-r$ (@fig:ckt-real-source).
+Một cục pin không phải là nguồn áp lí tưởng. Hiệu điện thế của nó giảm khi có tải, như ở @fig:ckt-opening. E1 đã mô hình hoá nó bằng một nguồn lí tưởng có [[electromotive-force|suất điện động]] $\mathcal{E}$ mắc nối tiếp với một điện trở $r$, là [[internal-resistance|điện trở trong]] của nó. Khi đó [[terminal-voltage|hiệu điện thế giữa hai cực]] là $V = \mathcal{E} - Ir$ (@eq:cur-terminal). Theo ngôn ngữ của mục này, mô hình là hai linh kiện lí tưởng mắc nối tiếp, và đồ thị của nó là một đường thẳng bắt đầu ở $\mathcal{E}$ khi $I = 0$ và đi xuống với độ dốc $-r$ (@fig:ckt-real-source).
 
 ::: figure fig:ckt-real-source {fig=e2-01-real-source width=1}
 (a) Mô hình của một cục pin: một nguồn áp lí tưởng $\mathcal{E}$ mắc nối tiếp với một điện trở $r$, bên trong hộp nét đứt, với hai cực ở bên ngoài. (b) Hiệu điện thế giữa hai cực theo dòng điện của nó, với cục pin của @fig:ckt-opening, $\mathcal{E} = \qty{9.40}{V}$ và $r = \qty{4.0}{Ω}$ (nét liền), bên cạnh một nguồn áp lí tưởng $\qty{9.40}{V}$ (nét đứt). Đường của mô hình sẽ về không ở $\mathcal{E}/r = \qty{2.35}{A}$; ở đó một cục pin thật đã cách xa mô hình.
