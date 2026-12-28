@@ -598,6 +598,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'a parameter of a model'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the angle with the tangent $\kappa/k_1$'
@@ -1387,6 +1390,9 @@ symbols:
     concept: circulation
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the full width of a Breit-Wigner peak'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the full width at half maximum of a resonance'
@@ -2220,6 +2226,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the mass at the centre of a peak'
       # Q1 chapter 11, Matter waves
       - scope: Q1/11-matter-waves
         meaning: 'the mass of an atom or a molecule'
@@ -2335,6 +2344,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the mean lifetime of a decay'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the time of the clock of an accelerated rocket'
@@ -4823,6 +4835,9 @@ symbols:
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'half of the width of a hill at its foot'
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'a flat level: the expected count in each bin'
       # M3 Analytical Mechanics, chapter 3
       - scope: M3/03-hamiltons-principle
         meaning: 'the scale of a catenary'
@@ -5557,6 +5572,9 @@ symbols:
     meaning: the distribution of molecular speeds
     volume: F3
     local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the density of one value $x$ when the parameter is $\theta$'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the probability density of a reading $x$'
@@ -6492,6 +6510,10 @@ symbols:
   - latex: 'S(c)'
     meaning: 'the sum of squared deviations from a trial value $c$'
     volume: F2
+    local:
+      # F6 chapter 2, Likelihood
+      - scope: F6/02-likelihood
+        meaning: 'the score, the derivative of $\ln L$ with respect to $\theta$'
   - latex: 's(x)'
     meaning: 'the experimental standard deviation of $x$, as $s(q_k)$ of single readings and $s(\bar{q})$ of the mean'
     volume: F2
@@ -11189,6 +11211,25 @@ symbols:
   - latex: '\sigma_\mathrm{r}'
     macro: '\sigma_\mathrm{r}'
     meaning: 'the robust standard deviation'
+    volume: F6
+  # F6 chapter 2, Likelihood
+  - latex: 'L(\theta)'
+    macro: 'L(\theta)'
+    meaning: 'the likelihood: the probability of the data as a function of $\theta$'
+    concept: likelihood-function
+    volume: F6
+  - latex: '\hat\theta'
+    macro: '\hat\theta'
+    meaning: 'the maximum-likelihood estimate of $\theta$'
+    concept: maximum-likelihood-estimate
+    volume: F6
+  - latex: 't_i'
+    macro: 't_i'
+    meaning: 'the decay time of event $i$'
+    volume: F6
+  - latex: '\chi^2(\theta)'
+    macro: '\chi^2(\theta)'
+    meaning: 'the chi-square, the sum of squared residuals in units of their uncertainties'
     volume: F6
   # Q2 chapter 2, The time-independent Schrödinger equation
   - latex: '\psi_n'
