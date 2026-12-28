@@ -59,7 +59,7 @@ Sai số của vị trí của một cú sút phạt sau $\qty{1}{s}$ theo bư�
 
 ## Đường xoắn ốc
 
-Với một độ xoáy cố định, lực Magnus không tăng theo $v^2$. Dupeux và các đồng nghiệp mô hình hóa lực Magnus lên một quả bóng xoáy là tỉ lệ với $\omega v$ [@dupeux2010]. Theo kí hiệu của chúng ta, $C_\mathrm{L}$ tỉ lệ với $S$, nên $C_\mathrm{L} = C_\mathrm{L0}\, v_0/v$, trong đó $C_\mathrm{L0}$ là giá trị lúc sút. Khi lực cản làm quả bóng chậm lại, $C_\mathrm{L}$ tăng và bán kính của đường cong giảm.
+Với một độ xoáy cố định, lực Magnus không tăng theo $v^2$. Dupeux và các đồng nghiệp mô hình hoá lực Magnus lên một quả bóng xoáy là tỉ lệ với $\omega v$ [@dupeux2010]. Theo kí hiệu của chúng ta, $C_\mathrm{L}$ tỉ lệ với $S$, nên $C_\mathrm{L} = C_\mathrm{L0}\, v_0/v$, trong đó $C_\mathrm{L0}$ là giá trị lúc sút. Khi lực cản làm quả bóng chậm lại, $C_\mathrm{L}$ tăng và bán kính của đường cong giảm.
 
 ::: derivation der:kck-spiral (Đường xoắn ốc của một quả bóng xoáy)
 Lấy một đường nằm ngang với một trục quay thẳng đứng, bỏ qua trọng lực, và gọi $s$ là quãng đường dọc theo đường đi và $\theta$ là hướng của vận tốc. Lực cản tác dụng dọc theo đường đi, nên @eq:kck-speed-decay đúng với $s$ thay cho $x$: $v = v_0 e^{-s/L_\mathrm{D}}$. Hướng quay với tốc độ $\mathrm{d}\theta/\mathrm{d}s = 1/R$, với $R$ từ @eq:kck-curve-radius. Với $C_\mathrm{L} = C_\mathrm{L0}\, v_0/v$, bán kính là $R = R_\mathrm{k}\, v/v_0$, trong đó $R_\mathrm{k}$ là bán kính lúc sút. Vậy

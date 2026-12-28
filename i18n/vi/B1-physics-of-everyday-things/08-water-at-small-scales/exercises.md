@@ -55,7 +55,7 @@ Một giọt bán kính $R$ có độ chênh áp suất $\Delta p$ qua mặt ngo
 :::
 
 ::: exercise exr:srf-mercury (Sáp và thủy ngân) {level=2 kind=computation}
-(a) Một ống thủy tinh bán kính trong $\qty{0.50}{mm}$ được phủ sáp parafin bên trong và đứng trong nước ở $\qty{20}{°C}$. Dùng @tbl:srf-contact để tìm nước bên trong đứng ở đâu. (b) Một ống thủy tinh sạch bán kính trong $\qty{1.0}{mm}$ đứng trong thủy ngân, với $\gamma = \qty{0.465}{N/m}$ và $\rho = \qty{13600}{kg/m^3}$. Thủy ngân bên trong đứng ở đâu? (c) Hãy phác họa mặt khum trong mỗi ống.
+(a) Một ống thủy tinh bán kính trong $\qty{0.50}{mm}$ được phủ sáp parafin bên trong và đứng trong nước ở $\qty{20}{°C}$. Dùng @tbl:srf-contact để tìm nước bên trong đứng ở đâu. (b) Một ống thủy tinh sạch bán kính trong $\qty{1.0}{mm}$ đứng trong thủy ngân, với $\gamma = \qty{0.465}{N/m}$ và $\rho = \qty{13600}{kg/m^3}$. Thủy ngân bên trong đứng ở đâu? (c) Hãy phác hoạ mặt khum trong mỗi ống.
 :::
 
 ::: exercise exr:srf-plates (Một đồng xu giữa hai tấm kính) {level=2 kind=computation}

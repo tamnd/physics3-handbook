@@ -23,7 +23,7 @@ Hãy dùng bản trích `speed.csv` của bộ dữ liệu `speed-of-sound-air` 
 :::
 
 ::: exercise exr:mus-decibel (To và nhỏ) {level=1 kind=computation}
-Hãy dùng @eq:mus-decibel. (a) Một âm 94 dB có biên độ áp suất bao nhiêu? (b) Một buổi hòa nhạc rock ở 110 dB và một cuộc nói chuyện ở 60 dB. Biên độ áp suất của chúng khác nhau theo thừa số nào? (c) Biên độ áp suất của một âm 120 dB bằng bao nhiêu phần của $\const{atm}$?
+Hãy dùng @eq:mus-decibel. (a) Một âm 94 dB có biên độ áp suất bao nhiêu? (b) Một buổi hoà nhạc rock ở 110 dB và một cuộc nói chuyện ở 60 dB. Biên độ áp suất của chúng khác nhau theo thừa số nào? (c) Biên độ áp suất của một âm 120 dB bằng bao nhiêu phần của $\const{atm}$?
 :::
 
 ## Dây đàn

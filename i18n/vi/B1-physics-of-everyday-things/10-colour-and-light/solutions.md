@@ -295,7 +295,7 @@ Các giọt nằm khắp xung quanh máy bay, nên cả vòng tròn đều sáng
 
 (b) Như trong @ex:col-pixel, $L = \qty{3.15e-4}{m}/(2{,}909 \times 10^{-4}) = \qty{1.1}{m}$.
 
-(c) Một màn hình có số điểm ảnh theo bề ngang bằng một nửa, 1920, có các điểm ảnh cách nhau $\qty{0.630}{mm}$. Chúng hòa vào nhau khi xa hơn $\qty{6.30e-4}{m}/(2{,}909 \times 10^{-4}) = \qty{2.2}{m}$. Một chiếc sofa ở $\qty{3}{m}$ nằm xa hơn cả hai giới hạn, nên một con mắt tinh không thấy điểm ảnh trên màn hình nào và không phân biệt được hai màn hình.
+(c) Một màn hình có số điểm ảnh theo bề ngang bằng một nửa, 1920, có các điểm ảnh cách nhau $\qty{0.630}{mm}$. Chúng hoà vào nhau khi xa hơn $\qty{6.30e-4}{m}/(2{,}909 \times 10^{-4}) = \qty{2.2}{m}$. Một chiếc sofa ở $\qty{3}{m}$ nằm xa hơn cả hai giới hạn, nên một con mắt tinh không thấy điểm ảnh trên màn hình nào và không phân biệt được hai màn hình.
 :::
 
 ::: answer exr:col-filters

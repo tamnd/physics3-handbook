@@ -51,7 +51,7 @@ $$ f_1 = \frac{v}{4L_\mathrm{eff}} = \frac{\qty{343}{m/s}}{4 \times \qty{0.6057}
 
 ## Sáo và clarinet
 
-Một cây sáo hòa nhạc dài khoảng $\qty{0.67}{m}$, và nốt thấp nhất của nó là C4, ở $\qty{262}{Hz}$. Người chơi thổi ngang lỗ thổi, lỗ này hở ra phòng, và đầu xa cũng hở. Vậy cây sáo là một ống hở, và nó có mọi hoạ âm. Cho nó lòng ống của @ex:mus-flute, bán kính $\qty{9.5}{mm}$, cùng hai hiệu chỉnh đầu ống. Khi đó một ống hở cùng chiều dài cho $\qty{252}{Hz}$, trong vòng 4 phần trăm của nốt thật. Hình dạng của đầu sáo và của lỗ thổi bù phần còn lại.
+Một cây sáo hoà nhạc dài khoảng $\qty{0.67}{m}$, và nốt thấp nhất của nó là C4, ở $\qty{262}{Hz}$. Người chơi thổi ngang lỗ thổi, lỗ này hở ra phòng, và đầu xa cũng hở. Vậy cây sáo là một ống hở, và nó có mọi hoạ âm. Cho nó lòng ống của @ex:mus-flute, bán kính $\qty{9.5}{mm}$, cùng hai hiệu chỉnh đầu ống. Khi đó một ống hở cùng chiều dài cho $\qty{252}{Hz}$, trong vòng 4 phần trăm của nốt thật. Hình dạng của đầu sáo và của lỗ thổi bù phần còn lại.
 
 Một cây clarinet dài cỡ như vậy, nhưng nốt thấp nhất của nó gần $\qty{147}{Hz}$, thấp hơn cây sáo nhiều. Lưỡi gà ở đầu trên đóng ống trong phần lớn mỗi chu kì, nên clarinet hoạt động như một ống kín một đầu. Các nốt trầm của nó mạnh ở các hoạ âm lẻ và yếu ở các hoạ âm chẵn, như @eq:mus-closed-pipe cho biết. Đó là một phần lí do clarinet nghe rỗng và tối hơn khi đặt cạnh cây sáo.
 
