@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.72pt" height="147.28pt" viewBox="0 0 371.72 147.28">
 <!-- figure f6-02-poisson-12 from figs/F6/f6-02-poisson-12.py, function two; fig:lik-poisson-12 -->
-<metadata id="m3-figure">{"name": "f6-02-poisson-12", "source": "figs/F6/f6-02-poisson-12.py", "function": "two", "labels": ["fig:lik-poisson-12"], "sha256": "be3dc2c87c8d742d5937a138cd49cf4aaa718400dac5aed89c572ebd1de31b4a", "alt": "Two graphs with the same vertical scale, probability from 0 to 0.12. (a) Bars of P of k given 12 for the count k from 0 to 30; they rise to a top of 0.114 at k equal to 11 and 12 and fall away on both sides. (b) A smooth curve of P of 12 given mu for the mean mu from 0 to 30; it rises to a top of 0.114 at mu equal to 12, marked by a dot, and falls more slowly on the right than on the left."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-poisson-12", "source": "figs/F6/f6-02-poisson-12.py", "function": "two", "labels": ["fig:lik-poisson-12"], "sha256": "30b62e4c26e050c4fbc2521458fc851f226719996f7435eaa3b7cb907906756b", "alt": "Two graphs with the same vertical scale, probability from 0 to 0.12. (a) Bars of P of k given 12 for the count k from 0 to 30; they rise to a top of 0.114 at k equal to 11 and 12 and fall away on both sides. (b) A smooth curve of P of 12 given mu for the mean mu from 0 to 30; it rises to a top of 0.114 at mu equal to 12, marked by a dot, and falls more slowly on the right than on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

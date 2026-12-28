@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và hệ thức bất định
 source: content/Q1-modern-physics/12-wave-packets/index.md
-source_hash: "251cdb53"
+source_hash: "bb0a6e5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,10 @@ Mục 1 dựng một bó sóng từ các sóng phẳng và tìm tốc độ chuy
 - Phát biểu $\Delta x\,\Delta p_x \geq \hbar/2$ cùng các điều kiện của nó, và nói rõ hai độ rộng có nghĩa gì.
 - Giải thích kính hiển vi Heisenberg như một câu chuyện lịch sử, và ước lượng độ trải của động lượng sau một khe hẹp.
 - Tính độ rộng của một bó sóng Gauss tự do ở thời điểm bất kì và thời gian để nó rộng gấp đôi, cho một electron và một hạt bụi.
+- Dùng hệ thức để ước lượng kích thước của nguyên tử hiđrô, năng lượng điểm không của một lò xo và độ rộng tự nhiên của một vạch phổ, và nói rõ $\Delta t$ có nghĩa gì trong $\Delta E\,\Delta t \geq \hbar/2$.
+- Mô tả phép thử của Shull với neutron và tính độ trải của các hướng sau một khe từ $\Delta\theta = 0{,}886\,\lambda/a$.
+- Đo sự đánh đổi giữa hai độ rộng bằng các xung âm và một chùm laser qua khe, rồi khớp kết quả bằng các đường thẳng qua gốc.
+- Nhận ra sáu ý nghĩ sai thường gặp về hệ thức bất định và bằng chứng bác bỏ từng ý nghĩ.
 
 ## Kiến thức cần có
 

@@ -1,0 +1,182 @@
+# S15, chapter 8, fig:cmo-firework (02-cmo-motion.md, ex:cmo-shell). A shell is fired from flat ground at 20 m/s and
+# 60 degrees, without air and with g = 9.81 m/s^2. The reader sets the time of the burst t_b (0.20 s to 3.50 s, from
+# soon after the launch to shortly before the landing at 3.53 s) and the time t shown (0 to 6.60 s, past the last
+# landing for every burst). The burst is that of the text: two equal parts, part 1 stops and falls from rest, part 2
+# flies on at twice the velocity of the shell at the burst, so the total momentum stays the same. A part that lands
+# stays at rest. A burst time within 0.005 s of the top, 1.7656 s, counts as the top itself: the slider value 1.77 s
+# is the burst of the text, both parts land together at 3.53 s, part 1 at R/2 = 17.7 m and part 2 at 3R/2 = 53.0 m.
+# The centre of mass is the midpoint of the parts, eq:cmo-line; its velocity is the mean of their velocities,
+# eq:cmo-momentum. The start is the middle time of the still figs/S15/s15-08-firework.py (SH_* of _s15_08b.py), 1.3 s
+# after the burst at the top.
+inputs:
+  - key: tb
+    label:
+      en: "Time of the burst (s)"
+      vi: "Thời điểm nổ (s)"
+    min: 0.2
+    max: 3.5
+    step: 0.01
+    start: 1.77
+  - key: t
+    label:
+      en: "Time after the launch, <var>t</var> (s)"
+      vi: "Thời gian kể từ lúc bắn, <var>t</var> (s)"
+    min: 0
+    max: 6.6
+    step: 0.01
+    start: 3.07
+readout:
+  - key: t
+    label:
+      en: "Time after the launch, <var>t</var>"
+      vi: "Thời gian kể từ lúc bắn, <var>t</var>"
+    unit: "s"
+    digits: 2
+  - key: tb
+    label:
+      en: "Time of the burst"
+      vi: "Thời điểm nổ"
+    unit: "s"
+    digits: 2
+  - key: x1
+    label:
+      en: "Position of part 1, <var>x</var><sub>1</sub>"
+      vi: "Vị trí mảnh thứ nhất, <var>x</var><sub>1</sub>"
+    unit: "m"
+    digits: 1
+  - key: y1
+    label:
+      en: "Height of part 1, <var>y</var><sub>1</sub>"
+      vi: "Độ cao mảnh thứ nhất, <var>y</var><sub>1</sub>"
+    unit: "m"
+    digits: 1
+  - key: x2
+    label:
+      en: "Position of part 2, <var>x</var><sub>2</sub>"
+      vi: "Vị trí mảnh thứ hai, <var>x</var><sub>2</sub>"
+    unit: "m"
+    digits: 1
+  - key: y2
+    label:
+      en: "Height of part 2, <var>y</var><sub>2</sub>"
+      vi: "Độ cao mảnh thứ hai, <var>y</var><sub>2</sub>"
+    unit: "m"
+    digits: 1
+  - key: xcm
+    label:
+      en: "Position of the centre of mass, <var>x</var><sub>cm</sub>"
+      vi: "Vị trí khối tâm, <var>x</var><sub>cm</sub>"
+    unit: "m"
+    digits: 1
+  - key: ycm
+    label:
+      en: "Height of the centre of mass, <var>y</var><sub>cm</sub>"
+      vi: "Độ cao khối tâm, <var>y</var><sub>cm</sub>"
+    unit: "m"
+    digits: 1
+  - key: vcm
+    label:
+      en: "Speed of the centre of mass, <var>v</var><sub>cm</sub>"
+      vi: "Tốc độ của khối tâm, <var>v</var><sub>cm</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: L2
+    label:
+      en: "Landing point of part 2"
+      vi: "Điểm rơi của mảnh thứ hai"
+    unit: "m"
+    digits: 1
+# The say tells six cases apart: before the burst; both parts in the air; part 1 or part 2 landed first, the other
+# still in the air; both on the ground after landing together (the burst at the top); both on the ground after
+# landing at different moments. Each case states the rule with its condition: the burst forces are internal, so the
+# centre of mass keeps the parabola while weight is the sole outside force, and leaves it once the ground pushes on a
+# part. Every number in a say is a readout of the model.
+say:
+  before:
+    en: "The shell has not burst yet, so it flies along the parabola of a projectile at {vcm} m/s. Without air, only its weight acts on it. At {tb} s it will burst into two equal parts."
+    vi: "Quả pháo chưa nổ, nên nó bay theo parabol của vật ném với tốc độ {vcm} m/s. Khi bỏ qua không khí, chỉ có trọng lượng tác dụng lên quả pháo. Tại {tb} s, quả pháo sẽ nổ thành hai mảnh bằng nhau."
+  air:
+    en: "The shell burst at {tb} s into two equal parts. Part 1 stopped, and part 2 flew on at twice the velocity of the shell. The burst forces are internal, so while both parts fly, the centre of mass stays on the old parabola, halfway between them. Its speed is {vcm} m/s, as for the whole shell."
+    vi: "Quả pháo đã nổ tại {tb} s thành hai mảnh bằng nhau. Mảnh thứ nhất dừng lại, còn mảnh thứ hai bay tiếp với vận tốc gấp đôi vận tốc của quả pháo. Lực của vụ nổ là nội lực, nên khi cả hai mảnh còn bay, khối tâm vẫn nằm trên parabol cũ, ở chính giữa hai mảnh. Tốc độ của khối tâm là {vcm} m/s, bằng tốc độ mà cả quả pháo lẽ ra có."
+  land1:
+    en: "Part 1 has landed at {x1} m, and the ground pushes on it from outside. The centre of mass keeps to the parabola only while weight is the sole outside force. So it now leaves the parabola along the dashed line, while part 2 flies on."
+    vi: "Mảnh thứ nhất đã chạm đất tại {x1} m, và mặt đất tác dụng lên mảnh đó một ngoại lực. Khối tâm chỉ đi theo parabol khi trọng lượng là ngoại lực duy nhất. Vì vậy giờ khối tâm rời parabol theo đường nét đứt, trong khi mảnh thứ hai vẫn bay."
+  land2:
+    en: "Part 2 has landed at {L2} m, and the ground pushes on it from outside. The centre of mass keeps to the parabola only while weight is the sole outside force. So it now leaves the parabola along the dashed line, while part 1 falls on."
+    vi: "Mảnh thứ hai đã chạm đất tại {L2} m, và mặt đất tác dụng lên mảnh đó một ngoại lực. Khối tâm chỉ đi theo parabol khi trọng lượng là ngoại lực duy nhất. Vì vậy giờ khối tâm rời parabol theo đường nét đứt, trong khi mảnh thứ nhất vẫn rơi."
+  together:
+    en: "The shell burst at the top, so both parts left it with no vertical velocity and landed together. Part 2 is at {L2} m. The centre of mass is at {xcm} m, where the whole shell would have landed, because the ground pushed on neither part before both landed."
+    vi: "Quả pháo nổ ở đỉnh, nên cả hai mảnh rời đỉnh mà không có vận tốc theo phương thẳng đứng và chạm đất cùng lúc. Mảnh thứ hai ở {L2} m. Khối tâm ở {xcm} m, đúng chỗ cả quả pháo lẽ ra sẽ rơi, vì mặt đất chưa tác dụng lên mảnh nào trước lúc cả hai chạm đất."
+  down:
+    en: "Both parts are on the ground, part 1 at {x1} m and part 2 at {L2} m. They landed at different moments, so the ground pushed on one part while the other still flew. The centre of mass, at {xcm} m, lands where the whole shell would only when both parts land together."
+    vi: "Cả hai mảnh đều ở trên mặt đất, mảnh thứ nhất tại {x1} m và mảnh thứ hai tại {L2} m. Chúng chạm đất vào hai lúc khác nhau, nên mặt đất đã tác dụng lên một mảnh khi mảnh kia vẫn bay. Khối tâm, ở {xcm} m, chỉ rơi đúng chỗ cả quả pháo lẽ ra sẽ rơi khi hai mảnh chạm đất cùng lúc."
+# The values, from python3 with the same steps as the model (mb14 fw_vals.py), from the unrounded inputs.
+checks:
+  # the start, the middle time of the still: 1.3 s after the burst at the top, the centre of mass on the parabola
+  - in: {}
+    out: {t: 3.07, tb: 1.7655971534850938, x1: 17.65597153485094, y1: 6.944825292364527, x2: 43.74402846514907, y2: 6.944825292364527, xcm: 30.700000000000006, ycm: 6.944825292364527, vcm: 16.24015171615733, L2: 52.967914604552824, say: air}
+  # ex:cmo-shell: both parts land together, part 2 at 3R/2 = 52.97 m (53 m) and the centre of mass at R = 35.31 m
+  - in: {t: 3.54}
+    out: {t: 3.54, tb: 1.7655971534850938, x1: 17.65597153485094, y1: 0, x2: 52.967914604552824, y2: 0, xcm: 35.31194306970188, ycm: 0.0, vcm: 0.0, L2: 52.967914604552824, say: together}
+  - in: {t: 3.53}
+    out: {xcm: 35.300000000000004, ycm: 0.020679007181362508, vcm: 19.989854373634184, say: air}
+  - in: {t: 6.6}
+    out: {xcm: 35.31194306970188, ycm: 0.0, vcm: 0.0, L2: 52.967914604552824, say: together}
+  # the first time of the still, 0.7 s after the burst (to the slider step): x_cm = 10 t on the parabola
+  - in: {t: 2.47}
+    out: {x1: 17.65597153485094, y1: 12.856740446951262, x2: 31.74402846514907, y2: 12.856740446951262, xcm: 24.700000000000006, ycm: 12.856740446951262, vcm: 12.155276731971849, say: air}
+  # the launch, and the switch from before to after the burst at the top
+  - in: {t: 0}
+    out: {x1: 0.0, y1: 0.0, x2: 0.0, y2: 0.0, xcm: 0.0, ycm: 0.0, vcm: 20.0, say: before}
+  - in: {t: 1.76}
+    out: {xcm: 17.600000000000005, ycm: 15.290366213212236, vcm: 10.00015074370261, say: before}
+  - in: {t: 1.77}
+    out: {x1: 17.65597153485094, x2: 17.744028465149064, xcm: 17.700000000000003, ycm: 15.290424793969125, vcm: 10.00009327668126, say: air}
+  # the earliest burst: part 1 lands at 1.016 s and part 2 at 6.567 s, at 129.3 m
+  - in: {tb: 0.2, t: 0}
+    out: {xcm: 0.0, vcm: 20.0, L2: 129.340550606592, say: before}
+  - in: {tb: 0.2, t: 0.19}
+    out: {xcm: 1.9000000000000004, ycm: 3.1138260343808666, vcm: 18.409419686819227, say: before}
+  - in: {tb: 0.2, t: 0.2}
+    out: {tb: 0.2, xcm: 2.0000000000000004, ycm: 3.2679016151377542, vcm: 18.327132080906637, say: air}
+  - in: {tb: 0.2, t: 1.01}
+    out: {y1: 0.04973111513775352, xcm: 10.100000000000001, ycm: 12.49012265644566, vcm: 12.447642085171639, say: air}
+  - in: {tb: 0.2, t: 1.02}
+    out: {x1: 2.0000000000000004, y1: 0, x2: 18.400000000000006, y2: 25.15773285926734, xcm: 10.200000000000003, ycm: 12.57886642963367, vcm: 15.1166844267697, say: land1}
+  - in: {tb: 0.2, t: 6.56}
+    out: {x2: 129.20000000000002, y2: 0.22283633789893997, xcm: 65.60000000000001, ycm: 0.11141816894946999, vcm: 18.730184609230463, say: land1}
+  - in: {tb: 0.2, t: 6.57}
+    out: {x1: 2.0000000000000004, x2: 129.340550606592, xcm: 65.670275303296, ycm: 0.0, vcm: 0.0, L2: 129.340550606592, say: down}
+  - in: {tb: 0.2, t: 6.6}
+    out: {xcm: 65.670275303296, ycm: 0.0, vcm: 0.0, say: down}
+  # just before the top (no snap): part 1 lands first, at 3.526 s, part 2 at 3.537 s
+  - in: {tb: 1.76, t: 3.52}
+    out: {tb: 1.76, xcm: 35.20000000000001, ycm: 0.1932764264244664, vcm: 19.90497215555832, say: air}
+  - in: {tb: 1.76, t: 3.53}
+    out: {x1: 17.600000000000005, y1: 0, x2: 53.000000000000014, xcm: 35.30000000000001, vcm: 13.206972664673717, say: land1}
+  - in: {tb: 1.76, t: 3.54}
+    out: {x2: 53.1363615144101, xcm: 35.36818075720505, ycm: 0.0, vcm: 0.0, L2: 53.1363615144101, say: down}
+  # just after the top: part 2 lands first, at 3.517 s, part 1 at 3.546 s
+  - in: {tb: 1.78, t: 3.51}
+    out: {xcm: 35.10000000000001, ycm: 0.36489284566758684, vcm: 19.82021196576873, say: air}
+  - in: {tb: 1.78, t: 3.52}
+    out: {y1: 0.43912437472600985, x2: 52.53935376682086, y2: 0, xcm: 35.16967688341043, vcm: 8.5347, L2: 52.53935376682086, say: land2}
+  - in: {tb: 1.78, t: 3.55}
+    out: {xcm: 35.16967688341043, ycm: 0.0, vcm: 0.0, say: down}
+  # the latest burst: part 2 lands at 3.516 s, part 1 at 3.830 s
+  - in: {tb: 3.5, t: 0}
+    out: {xcm: 0.0, vcm: 20.0, L2: 35.31403755376558, say: before}
+  - in: {tb: 3.5, t: 3.49}
+    out: {xcm: 34.900000000000006, ycm: 0.7051826841538045, vcm: 19.651063984855945, say: before}
+  - in: {tb: 3.5, t: 3.5}
+    out: {xcm: 35.00000000000001, ycm: 0.5355282649107025, vcm: 19.73557537652379, say: air}
+  - in: {tb: 3.5, t: 3.51}
+    out: {xcm: 35.10000000000001, ycm: 0.36489284566759383, vcm: 19.820211965768728, say: air}
+  - in: {tb: 3.5, t: 3.52}
+    out: {x2: 35.31403755376558, y2: 0, xcm: 35.15701877688279, ycm: 0.26678313245535124, vcm: 0.09810000000000009, say: land2}
+  - in: {tb: 3.5, t: 3.83}
+    out: {y1: 0.001373764910702291, ycm: 0.0006868824553511454, vcm: 1.6186500000000004, say: land2}
+  - in: {tb: 3.5, t: 3.84}
+    out: {x1: 35.00000000000001, y1: 0, xcm: 35.15701877688279, ycm: 0.0, vcm: 0.0, say: down}
+  - in: {tb: 3.5, t: 6.6}
+    out: {xcm: 35.15701877688279, ycm: 0.0, vcm: 0.0, say: down}

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/12-wave-packets/notes.md
-source_hash: "52628695"
+source_hash: "27a61973"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,8 @@ Các từ tiếng Đức của Heisenberg mang nghĩa không chính xác và kh�
 Earle Hesse Kennard, một nhà vật lí Mĩ ở Đại học Cornell, đưa ra dạng chính xác ngay trong năm ấy [@kennard1927]. Ông định nghĩa các độ rộng là độ lệch chuẩn, chứng minh $\Delta x\,\Delta p_x \geq \hbar/2$, và chỉ ra rằng hàm Gauss đạt tới giới hạn đó. Trong cùng bài báo, ông tính sự nhoè của một bó sóng Gauss tự do, tức là kết quả của @thm:wpk-spreading. Năm 1929, Howard Percy Robertson mở rộng chứng minh cho hai đại lượng bất kì mà thứ tự đo chúng có ảnh hưởng tới kết quả [@robertson1929].
 
 Phần toán học có trước phần vật lí. Một hàm và biến đổi Fourier của nó không thể cùng hẹp. Các kĩ sư vô tuyến đã biết sự đánh đổi giữa độ dài của một tín hiệu và dải tần của nó. Năm 1946, Dennis Gabor viết điều này thành một hệ thức bất định cho tín hiệu, và ông lấy hệ thức lượng tử làm khuôn mẫu [@gabor1946]. Về sau Gabor nhận giải Nobel Vật lí năm 1971 cho phát minh ra phép chụp ảnh toàn kí.
+
+Từ cuối những năm 1940, Clifford Shull đã dùng neutron để tìm vị trí của các nguyên tử trong tinh thể, lúc đầu ở Oak Ridge cùng Ernest Wollan [@shull1995]. Ở Viện Công nghệ Massachusetts, ông chuyển sang nghiên cứu chính hạt neutron, và phép thử khe đơn năm 1969 là một trong những nghiên cứu ấy [@shull1969]. Ông cùng Bertram Brockhouse nhận giải Nobel Vật lí năm 1994 cho các công trình về tán xạ neutron.
 
 ## Ứng dụng ngày nay
 
@@ -39,6 +41,7 @@ Krane trình bày bó sóng và hệ thức bất định ở mức của tập 
 - Một bó sóng electron cỡ nguyên tử rộng gấp đôi trong một phần ba femtô giây. Vì sao các electron trong nguyên tử không nhoè ra mất?
 - Trong chân không, một hạt bụi sẽ nhoè ra sau khoảng một năm. Thế giới cổ điển với những vị trí xác định là hệ quả của kích thước, của va chạm, hay của cả hai?
 - Dạng của Kennard dùng độ lệch chuẩn có hằng số $\hbar/2$, còn khe hẹp cho $h$. Đó có phải là hai định luật khác nhau không?
+- Độ rộng tự nhiên của một vạch phổ thường được giải thích rằng một mức sống ngắn có thể vay mượn năng lượng trong chốc lát. Cách giải thích ấy sai ở chỗ nào?
 
 ## Đi tiếp đến đâu
 

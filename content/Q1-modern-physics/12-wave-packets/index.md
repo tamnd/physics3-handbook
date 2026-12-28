@@ -22,6 +22,10 @@ Section 1 builds a packet from plane waves and finds the speed at which it moves
 - State $\Delta x\,\Delta p_x \geq \hbar/2$ with its conditions, and say what the two widths mean.
 - Explain Heisenberg's microscope as history, and estimate the spread of momentum behind a single slit.
 - Compute the width of a free Gaussian packet at any time and its time to double, for an electron and a grain of dust.
+- Use the relation to estimate the size of hydrogen, the zero-point energy of a spring and the natural width of a spectral line, and state what $\Delta t$ means in $\Delta E\,\Delta t \geq \hbar/2$.
+- Describe Shull's test with neutrons and compute the spread of directions behind a slit from $\Delta\theta = 0.886\,\lambda/a$.
+- Measure the trade of widths with tone bursts and a laser behind slits, and fit the results with lines through zero.
+- Recognize six common wrong ideas about the uncertainty relation and the evidence against each.
 
 ## Prerequisites
 
