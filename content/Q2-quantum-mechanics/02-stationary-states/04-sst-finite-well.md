@@ -40,7 +40,7 @@ $$ z^2 + \zeta^2 = z_0^2 , \qquad z_0 = \frac{a}{2\hbar}\sqrt{2mU_0} . $$ {#eq:s
 The second is one of the branches
 $$ \zeta = z\tan z \quad \text{(even)} , \qquad \zeta = -z\cot z \quad \text{(odd)} , \qquad \zeta > 0 . $$ {#eq:sst-branches}
 
-The mass, the depth and the width enter only through the radius $z_0$. It is the depth in natural units: with the $\varepsilon_0$ of @eq:sst-units, $z_0 = \tfrac12\sqrt{U_0/\varepsilon_0}$. The branches are the same for every well in the world. You draw them once, and each new well is one new circle.
+The mass, the depth and the width enter only through the radius $z_0$. It is the depth in natural units: with the $\varepsilon_0$ of @eq:sst-units, $z_0 = \tfrac12\sqrt{U_0/\varepsilon_0}$. The branches are the same for every well in the world. You draw them once, and each new well is one new circle, as in @fig:sst-circle.
 
 ::: figure fig:sst-circle {fig=q2-02-circle width=0.8}
 The circle construction. The solid branches belong to even states, the dashed ones to odd states. The three circles are wells of the width $\qty{0.5}{nm}$ with the depths 1, 10 and $\qty{20}{eV}$ for an electron. Each crossing (dot) is one bound state.
@@ -94,7 +94,7 @@ Now make the well less and less deep. The circle shrinks. One state after anothe
 
 The state does change its look. For a small $z_0$ the crossing lies near $z = z_0$, and there $\zeta \approx z\tan z \approx z_0^2$. The electron is bound by the energy
 $$ B = U_0 - E = U_0\,\frac{\zeta^2}{z_0^2} \approx z_0^2\,U_0 . $$ {#eq:sst-shallow}
-The binding energy falls as the square of the depth, and the tail gets very long.
+The binding energy falls as the square of the depth, and the tail gets long. @fig:sst-shallow shows the state of the next example.
 
 ::: example ex:sst-shallow (A well of a tenth of an electronvolt)
 The well of $\qty{0.50}{nm}$ now has the depth $U_0 = \qty{0.100}{eV}$. How strongly is an electron bound?

@@ -7478,3 +7478,103 @@
   dim: L
   unit: m
   home: R1/03-time-dilation-and-length-contraction
+- symbol: 'E'
+  name: energy of a stationary state
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'E_n'
+  name: energy of the state number n
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'a'
+  name: width of a box or of a well
+  dim: L
+  unit: m
+  home: Q2/02-stationary-states
+- symbol: 'n'
+  name: number of a state
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'c_n'
+  name: amplitude of a state in a superposition
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\xi'
+  name: place in units of the width of a box
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\varepsilon_0'
+  name: natural unit of energy of a well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'T'
+  name: period of the density of two states
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states
+- symbol: 'T_\mathrm{rev}'
+  name: revival time of a box
+  dim: T
+  unit: s
+  home: Q2/02-stationary-states
+- symbol: 'U_0'
+  name: depth of a finite well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'k'
+  name: wave number inside a well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/02-stationary-states
+- symbol: '\kappa'
+  name: constant of the tail outside a well
+  dim: L^-1
+  unit: 1/m
+  home: Q2/02-stationary-states
+- symbol: 'z'
+  name: half of the phase of the wave across a well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: '\zeta'
+  name: half width of a well in tail lengths
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'z_0'
+  name: depth of a well as a pure number
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'N'
+  name: number of bound states of a well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'P_\mathrm{out}'
+  name: probability to find a bound particle outside its well
+  dim: 1
+  unit: 1
+  home: Q2/02-stationary-states
+- symbol: 'B'
+  name: binding energy of a particle in a well
+  dim: L^2 M T^-2
+  unit: J
+  home: Q2/02-stationary-states
+- symbol: 'v_\mathrm{max}'
+  name: largest speed of the mean position
+  dim: L T^-1
+  unit: m/s
+  home: Q2/02-stationary-states
+- symbol: '\psi_n'
+  name: state number n of a well
+  dim: L^-1/2
+  unit: m^-1/2
+  home: Q2/02-stationary-states

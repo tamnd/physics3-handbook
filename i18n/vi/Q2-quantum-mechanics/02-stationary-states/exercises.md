@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/02-stationary-states/exercises.md
-source_hash: "a9014ef2"
+source_hash: "19ef218f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Có người cộng cùng một hằng số $W$ vào thế năng ở mọi nơi.
 :::
 
 ::: exercise exr:sst-push (Lực đẩy lên vách) {level=2 kind=computation}
-Một electron ở trạng thái thấp nhất của một hộp $a = \qty{1.0}{nm}$. Bạn dịch vách phải ra ngoài rất chậm. Khi đó electron luôn ở trạng thái thấp nhất. (a) Năng lượng giảm khi hộp rộng ra. Chứng minh rằng electron đẩy vách với lực $F = 2E_1/a$, và tính lực ấy. (b) Một quả bóng có động năng $K$ bay qua bay lại giữa hai vách. Chứng minh rằng lực đẩy trung bình của nó lên một vách cũng là $2K/a$. (c) Khi hộp rộng $\qty{2.0}{nm}$, electron đã mất bao nhiêu năng lượng? (d) Trong @ex:sst-doubled, hộp cũng rộng ra từ $a$ đến $2a$, thế mà electron không mất gì. Giải thích sự khác nhau ấy.
+Một electron ở trạng thái thấp nhất của một hộp $a = \qty{1.0}{nm}$. Bạn dịch vách phải ra ngoài thật chậm, trong nhiều vòng quay của đồng hồ. Khi đó electron luôn ở trạng thái thấp nhất. (a) Năng lượng giảm khi hộp rộng ra. Chứng minh rằng electron đẩy vách với lực $F = 2E_1/a$, và tính lực ấy. (b) Một quả bóng có động năng $K$ bay qua bay lại giữa hai vách. Chứng minh rằng lực đẩy trung bình của nó lên một vách cũng là $2K/a$. (c) Khi hộp rộng $\qty{2.0}{nm}$, electron đã mất bao nhiêu năng lượng? (d) Trong @ex:sst-doubled, hộp cũng rộng ra từ $a$ đến $2a$, thế mà electron không mất gì. Giải thích sự khác nhau ấy.
 :::
 
 ## Dựng một trạng thái bất kì từ các trạng thái của hộp

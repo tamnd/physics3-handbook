@@ -8,11 +8,11 @@ Few wells can be solved with a formula. But every wave function follows a few ru
 
 Write @eq:sst-tise with the second derivative on one side:
 $$ \frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} = -\frac{2m}{\hbar^2}\,\bigl(E - U(x)\bigr)\,\psi . $$ {#eq:sst-curvature}
-The second derivative says how a curve bends. So the sign of $E - U$ decides the shape at each place.
+The second derivative says how a curve bends. So the sign of $E - U$ decides the shape at each place, as @fig:sst-curvature shows.
 
-- **Where $E > U$**, $\psi''$ has the opposite sign to $\psi$. Above the axis the curve bends down, below the axis it bends up. It always bends back towards the axis. This makes waves.
-- **Where $E < U$**, $\psi''$ has the same sign as $\psi$. The curve bends away from the axis. This makes tails, and it also makes curves that run off to infinity.
-- **Where $E = U$**, the curve is straight for a moment. A ball with the energy $E$ would turn back there, so this is called a turning point.
+- Where $E > U$, $\psi''$ has the opposite sign to $\psi$. Above the axis the curve bends down, below the axis it bends up. It always bends back towards the axis. This makes waves.
+- Where $E < U$, $\psi''$ has the same sign as $\psi$. The curve bends away from the axis. This makes tails, and it also makes curves that run off to infinity.
+- Where $E = U$, the curve is straight for a moment. A ball with the energy $E$ would turn back there, so this is called a turning point.
 
 The strength of the bending grows with $|E - U|$ and with $|\psi|$ itself. Near the axis every curve is nearly straight.
 

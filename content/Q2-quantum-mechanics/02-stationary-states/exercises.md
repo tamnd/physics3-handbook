@@ -15,7 +15,7 @@ Somebody adds the same constant $W$ to the potential energy everywhere. (a) Show
 :::
 
 ::: exercise exr:sst-push (The push on a wall) {level=2 kind=computation}
-An electron is in the lowest state of a box of $a = \qty{1.0}{nm}$. You move the right wall outward very slowly. The electron then stays in the lowest state all the time. (a) The energy falls as the box grows. Show that the electron pushes on the wall with the force $F = 2E_1/a$, and find it. (b) A ball with the kinetic energy $K$ flies to and fro between the walls. Show that its mean push on one wall is also $2K/a$. (c) How much energy has the electron lost when the box is $\qty{2.0}{nm}$ wide? (d) In @ex:sst-doubled the box also grows from $a$ to $2a$, and the electron loses nothing. Explain the difference.
+An electron is in the lowest state of a box of $a = \qty{1.0}{nm}$. You move the right wall outward slowly, over many turns of the clock. The electron then stays in the lowest state all the time. (a) The energy falls as the box grows. Show that the electron pushes on the wall with the force $F = 2E_1/a$, and find it. (b) A ball with the kinetic energy $K$ flies to and fro between the walls. Show that its mean push on one wall is also $2K/a$. (c) How much energy has the electron lost when the box is $\qty{2.0}{nm}$ wide? (d) In @ex:sst-doubled the box also grows from $a$ to $2a$, and the electron loses nothing. Explain the difference.
 :::
 
 ## Any state from the states of a box

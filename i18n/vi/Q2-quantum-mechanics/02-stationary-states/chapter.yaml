@@ -1,5 +1,5 @@
 source: content/Q2-quantum-mechanics/02-stationary-states/chapter.yaml
-source_hash: "49eebc42"
+source_hash: "b420eb28"
 translator: agent
 reviewed_by: ""
 title: Phương trình Schrödinger dừng
@@ -8,4 +8,4 @@ concepts: [superposition-of-states, quantum-revival, bound-state, parity]
 figures: [q2-02-opening, q2-02-clock, q2-02-box-levels, q2-02-products, q2-02-tent, q2-02-doubled, q2-02-slosh, q2-02-mean, q2-02-revival, q2-02-circle, q2-02-count, q2-02-well-states, q2-02-shallow, q2-02-curvature, q2-02-ramp, q2-02-shooting, q2-02-gallery, q2-02-ex-half-box, q2-02-ex-odd-pair, q2-02-ex-circle, q2-02-ex-half-well, q2-02-ex-sketches, q2-02-ex-neutron]
 sims: []
 data: [dingle1974]
-sources: [dingle1974, yeazell1990, nesvizhevsky2002]
+sources: [dingle1974, yeazell1990, nesvizhevsky2002, schrodinger1926]

@@ -1,7 +1,7 @@
 ---
 title: Tự tay giải giếng hữu hạn
 source: content/Q2-quantum-mechanics/02-stationary-states/04-sst-finite-well.md
-source_hash: "f9c34c28"
+source_hash: "5cb8ea05"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ z^2 + \zeta^2 = z_0^2 , \qquad z_0 = \frac{a}{2\hbar}\sqrt{2mU_0} . $$ {#eq:s
 Đường thứ hai là một trong các nhánh
 $$ \zeta = z\tan z \quad \text{(chẵn)} , \qquad \zeta = -z\cot z \quad \text{(lẻ)} , \qquad \zeta > 0 . $$ {#eq:sst-branches}
 
-Khối lượng, độ sâu và bề rộng chỉ có mặt trong bán kính $z_0$. Nó là độ sâu tính theo đơn vị tự nhiên: với $\varepsilon_0$ của @eq:sst-units, $z_0 = \tfrac12\sqrt{U_0/\varepsilon_0}$. Các nhánh thì như nhau cho mọi giếng trên đời. Bạn vẽ chúng một lần, và mỗi giếng mới là một đường tròn mới.
+Khối lượng, độ sâu và bề rộng chỉ có mặt trong bán kính $z_0$. Nó là độ sâu tính theo đơn vị tự nhiên: với $\varepsilon_0$ của @eq:sst-units, $z_0 = \tfrac12\sqrt{U_0/\varepsilon_0}$. Các nhánh thì như nhau cho mọi giếng trên đời. Bạn vẽ chúng một lần, và mỗi giếng mới là một đường tròn mới, như trong @fig:sst-circle.
 
 ::: figure fig:sst-circle {fig=q2-02-circle width=0.8}
 Cách dựng bằng đường tròn. Các nhánh liền nét thuộc về các trạng thái chẵn, các nhánh đứt nét thuộc về các trạng thái lẻ. Ba đường tròn là ba giếng rộng $\qty{0.5}{nm}$ của một electron, sâu 1, 10 và $\qty{20}{eV}$. Mỗi giao điểm (chấm) là một trạng thái liên kết.
@@ -98,7 +98,7 @@ Bây giờ hãy làm cho giếng nông dần. Đường tròn co lại. Hết tr
 
 Tuy thế, trạng thái ấy đổi dáng. Khi $z_0$ nhỏ, giao điểm nằm gần $z = z_0$, và ở đó $\zeta \approx z\tan z \approx z_0^2$. Electron được giữ lại với năng lượng liên kết
 $$ B = U_0 - E = U_0\,\frac{\zeta^2}{z_0^2} \approx z_0^2\,U_0 . $$ {#eq:sst-shallow}
-Năng lượng liên kết giảm theo bình phương của độ sâu, và đuôi trở nên rất dài.
+Năng lượng liên kết giảm theo bình phương của độ sâu, và đuôi trở nên dài. @fig:sst-shallow vẽ trạng thái của ví dụ tiếp theo.
 
 ::: example ex:sst-shallow (Giếng sâu một phần mười electronvôn)
 Giếng rộng $\qty{0.50}{nm}$ bây giờ có độ sâu $U_0 = \qty{0.100}{eV}$. Electron được giữ chặt đến mức nào?

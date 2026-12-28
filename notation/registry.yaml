@@ -108,6 +108,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the number of bound states of a well'
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the number of particles at the start and after a time $t$'
@@ -222,6 +225,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the wave number inside a well'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the product $Bz^3$, the same at every distance on the axis'
@@ -319,6 +325,10 @@ symbols:
     meaning: the vacuum permittivity
     concept: vacuum-permittivity
     volume: E1
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the natural unit of energy of a box or a well'
   - latex: '\mathbf{r}_{12}'
     macro: '\mathbf{r}_{12}'
     meaning: the vector from charge 2 to charge 1
@@ -701,6 +711,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the period of the density of two states'
       # R1 Special Relativity, chapter 2
       - scope: R1/02-the-two-postulates
         meaning: 'the tick of a moving light clock, by the clocks of the platform'
@@ -1275,6 +1288,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the number of a state, counted from the lowest one'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count in one strip'
@@ -1510,6 +1526,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the local wavelength in a potential'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the wavelength of a line'
@@ -2773,6 +2792,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the part of a stationary state that depends on the place'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the longitude of a spot from the central meridian'
@@ -3581,6 +3603,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy of a stationary state'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the eccentric anomaly'
@@ -3778,6 +3803,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the constant of the tail outside a well'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the ratio of $\varepsilon$ to the sum of the pair terms'
@@ -3983,6 +4011,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the width of a box or of a well'
       # S15 Energy, Momentum and Rotation, chapter 6
       - scope: S15/06-impulse-and-crashes
         meaning: 'the acceleration of a body, in metres per second squared'
@@ -4148,6 +4179,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the speed of a ball with the same energy at the same place'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the velocity of recession of a galaxy'
@@ -4237,6 +4271,9 @@ symbols:
     meaning: the variable x - vt
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the place in units of the width of a box'
       - scope: F3/02-series
         meaning: 'the unknown point of the remainder, between 0 and $x$'
       # F3 chapter 4, Multiple integrals
@@ -4733,6 +4770,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the energy of the state number $n$'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the energy of the level $n$'
@@ -4834,6 +4874,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'half of the phase of the wave across a well'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the distance from the centre of a magnet along its axis'
@@ -4944,6 +4987,10 @@ symbols:
     macro: 'U_0'
     meaning: the depth of the Lennard-Jones well
     volume: F3
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the depth of a finite well'
   # F3 Mathematical Methods for Physics I, chapter 3
   - latex: '\int_a^b f(x)\,\mathrm{d}x'
     macro: '\int_a^b f(x)\,\mathrm{d}x'
@@ -5665,6 +5712,9 @@ symbols:
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'half of the width of a well in units of its tail length'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the gap between two results in units of its standard uncertainty'
@@ -6498,6 +6548,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the binding energy of a particle in a well'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the amplitude of the wave that comes back'
@@ -6638,6 +6691,9 @@ symbols:
     meaning: the probability that light which enters a hole comes out again
     volume: Q1
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the probability to find a bound particle outside its well'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the power that leaves a fibre'
@@ -7984,6 +8040,9 @@ symbols:
     meaning: 'the complex Fourier coefficient of $e^{in\omega t}$'
     volume: F3
     local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the amplitude of the state $\psi_n$ in a superposition'
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the coefficient of the line at $\omega_n$'
@@ -8658,6 +8717,10 @@ symbols:
     macro: 'z_0'
     meaning: 'a point inside a closed path'
     volume: F4
+    local:
+      # Q2 chapter 2, The time-independent Schrödinger equation
+      - scope: Q2/02-stationary-states
+        meaning: 'the depth of a well as a pure number'
   - latex: 'f^{(n)}'
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
@@ -10092,3 +10155,19 @@ symbols:
     meaning: 'the resistance of a Thévenin equivalent'
     concept: thevenins-theorem
     volume: E2
+  # Q2 chapter 2, The time-independent Schrödinger equation
+  - latex: '\psi_n'
+    macro: '\psi_n'
+    meaning: 'the state number $n$ of a box or a well'
+    concept: bound-state
+    volume: Q2
+  - latex: '\langle E \rangle'
+    macro: '\langle E \rangle'
+    meaning: 'the mean energy of a state'
+    concept: superposition-of-states
+    volume: Q2
+  - latex: 'T_\mathrm{rev}'
+    macro: 'T_\mathrm{rev}'
+    meaning: 'the revival time of a box'
+    concept: quantum-revival
+    volume: Q2

@@ -1,7 +1,7 @@
 ---
 title: Đọc hàm sóng từ thế năng
 source: content/Q2-quantum-mechanics/02-stationary-states/05-sst-shape.md
-source_hash: "6d5d4a1b"
+source_hash: "d6dc8966"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ reviewed_by: ""
 
 Viết @eq:sst-tise với đạo hàm bậc hai ở một vế:
 $$ \frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} = -\frac{2m}{\hbar^2}\,\bigl(E - U(x)\bigr)\,\psi . $$ {#eq:sst-curvature}
-Đạo hàm bậc hai cho biết đường cong uốn thế nào. Vậy dấu của $E - U$ quyết định hình dạng tại mỗi chỗ.
+Đạo hàm bậc hai cho biết đường cong uốn thế nào. Vậy dấu của $E - U$ quyết định hình dạng tại mỗi chỗ, như @fig:sst-curvature cho thấy.
 
-- **Nơi $E > U$**, $\psi''$ trái dấu với $\psi$. Ở phía trên trục, đường cong uốn xuống, ở phía dưới trục, nó uốn lên. Nó luôn uốn trở về phía trục. Như thế tạo thành sóng.
-- **Nơi $E < U$**, $\psi''$ cùng dấu với $\psi$. Đường cong uốn ra xa trục. Như thế tạo thành các đuôi, và cũng tạo thành những đường chạy ra vô hạn.
-- **Nơi $E = U$**, đường cong thẳng trong chốc lát. Một quả bóng có năng lượng $E$ sẽ quay lại ở đó, nên chỗ này gọi là điểm quay lui.
+- Nơi $E > U$, $\psi''$ trái dấu với $\psi$. Ở phía trên trục, đường cong uốn xuống, ở phía dưới trục, nó uốn lên. Nó luôn uốn trở về phía trục. Như thế tạo thành sóng.
+- Nơi $E < U$, $\psi''$ cùng dấu với $\psi$. Đường cong uốn ra xa trục. Như thế tạo thành các đuôi, và cũng tạo thành những đường chạy ra vô hạn.
+- Nơi $E = U$, đường cong thẳng trong chốc lát. Một quả bóng có năng lượng $E$ sẽ quay lại ở đó, nên chỗ này gọi là điểm quay lui.
 
 Độ uốn mạnh lên theo $|E - U|$ và theo chính $|\psi|$. Gần trục, đường cong nào cũng gần như thẳng.
 
