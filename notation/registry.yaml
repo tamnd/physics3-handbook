@@ -6184,6 +6184,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the closed-loop gain of an amplifier, $v_\mathrm{out}/v_\mathrm{in}$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'half the exponent $2G$ of tunnelling through a Coulomb wall'
@@ -8156,6 +8159,10 @@ symbols:
     macro: 'R_\mathrm{f}'
     meaning: the resistance of a lamp filament
     volume: Q1
+    local:
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the feedback resistor of an op-amp circuit'
   - latex: 'R_{295}'
     macro: 'R_{295}'
     meaning: the resistance of a lamp filament at 295 K
@@ -8487,6 +8494,9 @@ symbols:
     meaning: 'the activity per gram of living carbon'
     volume: Q1
     local:
+      # E2 chapter 5, Operational amplifiers
+      - scope: E2/05-operational-amplifiers
+        meaning: 'the open-loop gain of an op-amp'
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the cross-section of the unstretched band'
@@ -13111,6 +13121,16 @@ symbols:
     macro: '\mathrm{HD}_2'
     meaning: 'the second-harmonic distortion'
     concept: harmonic-distortion
+    volume: E2
+  - latex: '\beta_\mathrm{f}'
+    macro: '\beta_\mathrm{f}'
+    meaning: 'the feedback fraction, the part of the output fed back to the input'
+    concept: golden-rules-of-op-amps
+    volume: E2
+  - latex: 'V_\mathrm{OS}'
+    macro: 'V_\mathrm{OS}'
+    meaning: 'the input offset voltage of an op-amp'
+    concept: operational-amplifier
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

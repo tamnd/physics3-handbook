@@ -7079,3 +7079,56 @@ entries:
     vi: hiệu ứng Miller
     home: E2
     source: university textbooks
+  - en: operational amplifier
+    vi: bộ khuếch đại thuật toán
+    home: E2
+    source: university textbooks
+    note: op-amp; vi mạch khuếch đại vi sai có hệ số khuếch đại rất lớn
+  - en: golden rules of op-amps
+    vi: hai quy tắc vàng của bộ khuếch đại thuật toán
+    home: E2
+    source: university textbooks
+  - en: virtual ground
+    vi: đất ảo
+    home: E2
+    source: university textbooks
+  - en: inverting amplifier
+    vi: bộ khuếch đại đảo
+    home: E2
+    source: university textbooks
+  - en: non-inverting amplifier
+    vi: bộ khuếch đại không đảo
+    home: E2
+    source: university textbooks
+  - en: voltage follower
+    vi: bộ lặp điện áp
+    home: E2
+    source: university textbooks
+    note: gain 1; also called a buffer
+  - en: transimpedance amplifier
+    vi: bộ khuếch đại xuyên trở
+    home: E2
+    source: university textbooks
+    note: current to voltage
+  - en: open-loop gain
+    vi: hệ số khuếch đại vòng hở
+    home: E2
+    source: university textbooks
+  - en: feedback fraction
+    vi: hệ số hồi tiếp
+    home: E2
+    source: university textbooks
+    note: beta_f
+  - en: input offset voltage
+    vi: điện áp lệch đầu vào
+    home: E2
+    source: university textbooks
+    note: V_OS
+  - en: summing amplifier
+    vi: bộ khuếch đại cộng
+    home: E2
+    source: university textbooks
+  - en: difference amplifier
+    vi: bộ khuếch đại hiệu
+    home: E2
+    source: university textbooks

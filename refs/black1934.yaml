@@ -1,0 +1,12 @@
+key: black1934
+type: article
+authors: [H. S. Black]
+title: "Stabilized feedback amplifiers"
+journal: Bell System Technical Journal
+volume: 13
+number: "1"
+year: 1934
+pages: "1-18"
+doi: 10.1002/j.1538-7305.1934.tb00652.x
+open: false
+note: "Black's paper on negative feedback: an amplifier with far more gain than needed, part of whose output is fed back, has a gain set by the feedback network and nearly free of the tubes. E2 Chapter 5 cites it for the history of feedback."
