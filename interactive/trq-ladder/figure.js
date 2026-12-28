@@ -8,15 +8,16 @@
    is the still (LAD_* of _s15_09d.py): 70 degrees and mu_s = 0.30, so the ladder stands and slips below 59.0 degrees.
    The drawing: the floor, the wall, the ladder with its rungs, the axis at the foot (a small circle with a dot), the
    angle theta at the foot, and the four forces at their points, on one fixed scale (1 px for each newton, so F_g
-   is 118 px); an arrow shorter than 10 px is drawn 10 px long so that its head shows. The dashed lines and the two
-   double arrows give the lever arms about the foot, (L/2) cos theta and L sin theta, as in the still. When the
-   floor cannot give the friction needed, the ladder slips: the friction is drawn in ink at its largest value
-   mu_s F_N, a faint dashed ladder 6 degrees lower shows the way it goes (the foot out, the top down), and the word
-   "slips" stands at the top left. The drawing shows whether the ladder slips, not how fast. */
+   is 118 px); an arrow shorter than 10 px is drawn 10 px long so that its head shows. The friction has its tail at
+   the foot and points toward the wall. The dashed lines and the two double arrows give the lever arms about the
+   foot, (L/2) cos theta and L sin theta, as in the still. When the floor cannot give the friction needed, the
+   ladder slips: the friction is drawn in ink at its largest value mu_s F_N, a faint dashed ladder 6 degrees lower
+   shows the way it goes (the foot out, the top down), and the word "slips" stands at the top left. The drawing
+   shows whether the ladder slips, not how fast. */
 phbFigure("trq-ladder", (function () {
   var G = 9.81, M = 12, TOL = 1e-9, SLIP = 6;
   var SW = 560, SH = 350, GY = 262, WX = 440, WT = 12, LP = 240, WD = 7, STEP = 22.4, KF = 1.0, AMIN = 10;
-  var YD = GY + 28, XL = WX + WT + 26;
+  var YD = GY + 40, XL = WX + WT + 26;
   var WORDS = {
     stays: ["stays", "\u0111\u1ee9ng y\u00ean"],
     edge: ["about to slip", "s\u1eafp tr\u01b0\u1ee3t"],
@@ -141,8 +142,8 @@ phbFigure("trq-ladder", (function () {
       // the lever arms about the foot: the line of the weight and the upright through the foot under the floor,
       // down to the level arm (L/2) cos theta (the arrow of the weight carries its line above the floor); the level of the foot and of the top behind the wall, with the upright
       // arm L sin theta between them
-      out.push(ln("muted", mid[0], GY + 8, mid[0], YD + 5, dash), ln("muted", foot[0], GY + 8, foot[0], YD + 5, dash));
-      seg(mid[0], GY + 8, mid[0], YD + 5); seg(foot[0], GY + 8, foot[0], YD + 5);
+      out.push(ln("muted", mid[0], GY + 27, mid[0], YD + 5, dash), ln("muted", foot[0], GY + 27, foot[0], YD + 5, dash));
+      seg(mid[0], GY + 27, mid[0], YD + 5); seg(foot[0], GY + 27, foot[0], YD + 5);
       if (mid[0] - foot[0] > 22) {
         var xm = (foot[0] + mid[0]) / 2;
         out.push(arrow("line", "fill-ink head", xm, YD, foot[0], YD, 1, 7), arrow("line", "fill-ink head", xm, YD, mid[0], YD, 1, 7));
@@ -164,12 +165,13 @@ phbFigure("trq-ladder", (function () {
         var e1 = on(foot[0], foot[1], ra, v.th * k / 10), e2 = on(foot[0], foot[1], ra, v.th * (k + 1) / 10);
         seg(e1[0], e1[1], e2[0], e2[1]);
       }
-      // the four forces at their points; when it slips, the friction in ink at its largest value mu_s F_N
+      // the four forces at their points; the friction from the edge of the axis mark toward the wall, and when it
+      // slips in ink at its largest value mu_s F_N
       out.push(circ("dot", mid[0], mid[1], 2));
       var fg = force("force", "force head", mid[0], mid[1], 0, 1, m.FN, false);
       var fn = force("force", "force head", foot[0], foot[1], 0, -1, m.FN, false);
-      var ff = slips ? force("vel", "fill-ink head", foot[0] - 5, foot[1], 1, 0, m.most, true, 2.6)
-        : force("force", "force head", foot[0] - 5, foot[1], 1, 0, m.need, true);
+      var ff = slips ? force("vel", "fill-ink head", foot[0] + 5, foot[1], 1, 0, m.most, false, 2.6)
+        : force("force", "force head", foot[0] + 5, foot[1], 1, 0, m.need, false);
       var fw = force("force", "force head", top[0], top[1], -1, 0, m.FW, false);
       out.push(circ("body", foot[0], foot[1], 4.6, ' style="stroke-width:1.2"'), circ("dot", foot[0], foot[1], 1.3));
       boxes.push([foot[0] - 6, foot[1] - 6, foot[0] + 6, foot[1] + 6]);
@@ -195,11 +197,11 @@ phbFigure("trq-ladder", (function () {
       });
       cands.push([foot[0], fn.b[1] - 5, "middle"], [foot[0] + 6, foot[1] - 0.7 * fn.L + 4, "start"]);
       place(cands, 17, sym(A, "F", "N"), A);
-      // the friction under its arrow, then above it, then past its tail
+      // the friction under its arrow, in the free band above the dashed lines, kept off the wall
       var fl = slips ? sym(A, "F", "f,s") + rm(A, " = ") + sym(A, "\u03bc", "s") + rm(A, " ") + sym(A, "F", "N")
         : sym(A, "F", "f,s"), fwid = slips ? 64 : 24, fx = (ff.a[0] + ff.b[0]) / 2;
-      cands = [[Math.min(fx, foot[0] - 8 - fwid / 2), GY + 21, "middle"], [Math.min(fx, foot[0] - 8 - fwid / 2), GY - 6, "middle"],
-        [ff.a[0] - 6, GY + 21, "end"], [ff.a[0] - 6, GY - 6, "end"], [foot[0] - 8, GY + 21, "end"]];
+      fx = Math.min(fx, WX - 3 - fwid / 2);
+      cands = [[fx, GY + 21, "middle"], [ff.a[0], GY + 21, "start"], [ff.b[0], GY + 21, "end"], [foot[0] - 8, GY + 21, "end"]];
       place(cands, fwid, fl, A);
       // F_W above its arrow, then under it, then past its head
       var wx = Math.min((fw.a[0] + fw.b[0]) / 2, WX - 4 - 9);
@@ -215,7 +217,7 @@ phbFigure("trq-ladder", (function () {
       place(cands, 16, sym(A, "F", "g"), A);
       // the lever arms: (L/2) cos theta under its double arrow, L sin theta beside its upright
       var dl = rm(A, "(") + it(A, "L") + rm(A, "/2) cos ") + it(A, "\u03b8"), dm = (foot[0] + mid[0]) / 2;
-      place([[dm, YD + 17, "middle"], [mid[0] + 6, YD + 17, "start"], [foot[0] - 6, YD + 17, "end"]], 56, dl, A);
+      place([[dm, YD + 16, "middle"], [mid[0] + 6, YD + 16, "start"], [foot[0] - 6, YD + 16, "end"]], 56, dl, A);
       place([[XL + 7, ym + 4, "start"]], 38, it(A, "L") + rm(A, " sin ") + it(A, "\u03b8"), A);
       return out.join("");
     }
