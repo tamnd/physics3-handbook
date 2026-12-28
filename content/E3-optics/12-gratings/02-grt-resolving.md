@@ -67,15 +67,15 @@ By @eq:grt-resolving the first order needs about 987 lit lines. At 600 lines per
 *Check.* The light of the last example fills \qty{2.0}{mm}, or 1200 lines. That is more than 987, as its two separate orders showed.
 :::
 
-@fig:grt-resolve shows the D lines in the first order through 500, 987 and 2000 lit lines. With 500 lines the two make one broad peak. With 987 lines the weaker line D1 stands out as a second top, with a shallow dip before it. Rayleigh's rule is meant for two equal lines, whose dip would fall to 0.81 of the tops. With 2000 lines the two lines stand apart, with a zero between them.
+@fig:grt-resolve shows the D lines in the first order through 500, 987 and 2000 lit lines. With 500 lines the two make one broad peak. With 987 lines the weaker line D1 shows only as a shoulder on the side of D2. The dip before it is 1 to 2 percent deep. That is why Rayleigh's rule is stated for two equal lines, whose dip falls to 0.81 of the tops. With 2000 lines the two lines stand apart, with a zero between them.
 
 ::: figure fig:grt-resolve {fig=e3-12-resolve width=1}
-The D lines of sodium in the first order, computed from @eq:grt-pattern, with D2 twice as bright as D1. (a) 500 lit lines: one peak. (b) 987 lit lines, the limit $\mathcal{R} = 987$: D1 shows as a second top. (c) 2000 lit lines: two separate peaks.
+The D lines of sodium in the first order, computed from @eq:grt-pattern, with D2 twice as bright as D1. (a) 500 lit lines: one peak. (b) 987 lit lines, the limit $\mathcal{R} = 987$: D1 shows as a shoulder, with a dip of 1 to 2 percent before it. (c) 2000 lit lines: two separate peaks.
 :::
 
 So the grating of a DVD can split the D lines, if the light fills a millimetre of it and nothing else blurs the lines. The DVD spectroscope of A1 blurred them all the same. The cause lies in its slit and its camera, which a later section of this chapter takes up.
 
-This also answers the question of @fig:grt-predict. The card leaves half of the lines lit, so $\mathcal{R}$ falls by half. The peaks keep their places, since the angles of @eq:grt-equation do not depend on $N$. But each one becomes twice as wide, and if $\mathcal{R}$ drops below 987, the two merge into one. A grating of the same width with twice as many lines per millimetre doubles $N$. In the first order it also doubles $\sin\theta_m$, so @eq:grt-resolving-max allows the larger $\mathcal{R}$.
+This also answers the question of @fig:grt-predict. The card leaves half of the lines lit, so $\mathcal{R}$ falls by half. The peaks keep their places, since the angles of @eq:grt-equation do not depend on $N$. But each one becomes twice as wide, and if $\mathcal{R}$ drops below 987, the two merge into one. A grating of the same width with twice as many lines per millimetre doubles $N$. In the first order it also doubles $\sin\theta_m$, so @eq:grt-resolving-max allows the larger $\mathcal{R}$. You see the two peaks more than twice as far apart, since both $m/d$ and $1/\cos\theta_m$ grow. Each order gets only a little wider, by about a third for 600 against 1200 lines per millimetre.
 
 ## Free spectral range
 

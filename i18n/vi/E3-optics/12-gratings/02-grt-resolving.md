@@ -1,7 +1,7 @@
 ---
 title: Độ tán sắc và năng suất phân giải
 source: content/E3-optics/12-gratings/02-grt-resolving.md
-source_hash: "70daae85"
+source_hash: "df6c143d"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,15 +71,15 @@ Theo @eq:grt-resolving, bậc một cần khoảng 987 vạch được chiếu s
 *Kiểm tra.* Ánh sáng của ví dụ trước phủ \qty{2.0}{mm}, tức là 1200 vạch. Con số này lớn hơn 987, đúng như hai bậc tách rời của ví dụ đó đã cho thấy.
 :::
 
-@fig:grt-resolve cho thấy hai vạch D ở bậc một qua 500, 987 và 2000 vạch được chiếu sáng. Với 500 vạch, hai vạch tạo thành một đỉnh rộng. Với 987 vạch, vạch yếu hơn là D1 nổi lên thành đỉnh thứ hai, với một chỗ trũng nông trước nó. Tiêu chuẩn Rayleigh dành cho hai vạch bằng nhau, và khi đó chỗ trũng sẽ hạ xuống 0,81 độ cao của các đỉnh. Với 2000 vạch, hai vạch tách hẳn nhau, với một điểm không ở giữa.
+@fig:grt-resolve cho thấy hai vạch D ở bậc một qua 500, 987 và 2000 vạch được chiếu sáng. Với 500 vạch, hai vạch tạo thành một đỉnh rộng. Với 987 vạch, vạch yếu hơn là D1 chỉ hiện ra như một chỗ gồ bên sườn của D2. Chỗ trũng trước nó chỉ sâu 1 đến 2 phần trăm. Vì thế tiêu chuẩn Rayleigh được phát biểu cho hai vạch bằng nhau, khi đó chỗ trũng hạ xuống 0,81 độ cao của các đỉnh. Với 2000 vạch, hai vạch tách hẳn nhau, với một điểm không ở giữa.
 
 ::: figure fig:grt-resolve {fig=e3-12-resolve width=1}
-Hai vạch D của natri ở bậc một, tính từ @eq:grt-pattern, với D2 sáng gấp đôi D1. (a) 500 vạch được chiếu sáng: một đỉnh. (b) 987 vạch được chiếu sáng, đúng giới hạn $\mathcal{R} = 987$: D1 hiện ra thành đỉnh thứ hai. (c) 2000 vạch được chiếu sáng: hai đỉnh tách rời.
+Hai vạch D của natri ở bậc một, tính từ @eq:grt-pattern, với D2 sáng gấp đôi D1. (a) 500 vạch được chiếu sáng: một đỉnh. (b) 987 vạch được chiếu sáng, đúng giới hạn $\mathcal{R} = 987$: D1 hiện ra như một chỗ gồ, với chỗ trũng sâu 1 đến 2 phần trăm trước nó. (c) 2000 vạch được chiếu sáng: hai đỉnh tách rời.
 :::
 
 Vậy cách tử của đĩa DVD tách được hai vạch D. Chỉ cần ánh sáng phủ một milimét đĩa và không có gì khác làm nhòe vạch. Dù vậy, kính quang phổ DVD của A1 vẫn làm nhòe chúng. Nguyên nhân nằm ở khe và máy ảnh của kính, và một mục sau của chương này sẽ xét tới.
 
-Điều này cũng trả lời câu hỏi của @fig:grt-predict. Tấm bìa chỉ để lại một nửa số vạch được chiếu sáng, nên $\mathcal{R}$ giảm một nửa. Các đỉnh giữ nguyên vị trí, vì các góc của @eq:grt-equation không phụ thuộc vào $N$. Nhưng mỗi đỉnh rộng gấp đôi, và nếu $\mathcal{R}$ giảm xuống dưới 987 thì hai đỉnh nhập làm một. Cách tử cùng bề rộng với số vạch trên milimét gấp đôi làm $N$ tăng gấp đôi. Ở bậc một, nó cũng làm $\sin\theta_m$ tăng gấp đôi, nên @eq:grt-resolving-max cho phép $\mathcal{R}$ lớn hơn.
+Điều này cũng trả lời câu hỏi của @fig:grt-predict. Tấm bìa chỉ để lại một nửa số vạch được chiếu sáng, nên $\mathcal{R}$ giảm một nửa. Các đỉnh giữ nguyên vị trí, vì các góc của @eq:grt-equation không phụ thuộc vào $N$. Nhưng mỗi đỉnh rộng gấp đôi, và nếu $\mathcal{R}$ giảm xuống dưới 987 thì hai đỉnh nhập làm một. Cách tử cùng bề rộng với số vạch trên milimét gấp đôi làm $N$ tăng gấp đôi. Ở bậc một, nó cũng làm $\sin\theta_m$ tăng gấp đôi, nên @eq:grt-resolving-max cho phép $\mathcal{R}$ lớn hơn. Bạn thấy hai đỉnh cách xa nhau hơn gấp đôi, vì cả $m/d$ lẫn $1/\cos\theta_m$ đều tăng. Mỗi bậc chỉ rộng thêm một chút, khoảng một phần ba khi so 1200 với 600 vạch trên milimét.
 
 ## Khoảng phổ tự do
 

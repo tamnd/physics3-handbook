@@ -1,7 +1,7 @@
 ---
 title: Rãnh ghi là cách tử
 source: content/E3-optics/12-gratings/03-grt-cd-dvd.md
-source_hash: "29d26ff5"
+source_hash: "c80263b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Lớp dữ liệu nằm bên trong lớp nhựa, cách mặt đĩa CD khoảng \
 
 ## Đo bước rãnh bằng bút laser
 
-Góc của các bậc cho biết bước rãnh $d$ khi đã biết bước sóng. Bút laser cho một bước sóng, còn một tấm bìa hứng các bậc (@fig:grt-disc-laser). Đục một lỗ nhỏ gần giữa một tấm bìa A4, kích thước \qty{210}{mm} nhân \qty{297}{mm}. Chiếu bút laser qua lỗ, vuông góc lên mặt sáng bóng của đĩa. Giữ đĩa song song với tấm bìa ở khoảng cách $L$. Xoay tấm bìa cho cạnh dài nằm dọc theo một bán kính của đĩa. Hai bậc một quay về tấm bìa thành hai chấm sáng, mỗi chấm một bên lỗ, cách nhau $2X$.
+Góc của các bậc cho biết bước rãnh $d$ khi đã biết bước sóng. Bút laser cho một bước sóng, còn một tấm bìa hứng các bậc (@fig:grt-disc-laser). Đục một lỗ nhỏ gần giữa một tấm bìa A4, kích thước \qty{210}{mm} nhân \qty{297}{mm}. Chiếu bút laser qua lỗ, vuông góc lên mặt sáng bóng của đĩa. Chỉ dùng bút laser loại 2, công suất dưới \qty{1}{mW}. Đừng dùng bút laser xanh lục rẻ tiền không có kính lọc hồng ngoại, vì nó có thể lọt ra ánh sáng không nhìn thấy ở \qty{1064}{nm}. Giữ đĩa song song với tấm bìa ở khoảng cách $L$. Xoay tấm bìa cho cạnh dài nằm dọc theo một bán kính của đĩa. Hai bậc một quay về tấm bìa thành hai chấm sáng, mỗi chấm một bên lỗ, cách nhau $2X$.
 
 ::: figure fig:grt-disc-laser {fig=e3-12-disc-laser width=1}
 Đo bước rãnh của đĩa DVD, nhìn từ bên cạnh, đúng tỉ lệ. Một bút laser đỏ chiếu qua lỗ trên tấm bìa A4 lên đĩa, cách bìa \qty{75}{mm}. Các bậc 1 và $-1$ ra ở góc $61{,}3^\circ$ và quay về tấm bìa thành hai chấm cách nhau \qty{274}{mm}, gần hai đầu bìa. Bậc 0 quay lại lỗ.
@@ -58,7 +58,7 @@ Giờ chiếu sáng đĩa bằng một ngọn đèn trắng. Mỗi bậc gửi m
 $$ \lambda = \frac{d\sin\theta}{m} $$
 và màu mắt thấy là hỗn hợp của các bước sóng này.
 
-Đĩa CD có $d = \qty{1.6}{\micro m}$. Bậc một trải các màu từ \qty{400}{nm} tới \qty{700}{nm} trên các góc từ $14{,}5^\circ$ tới $25{,}9^\circ$. Bậc hai trải chúng từ $30{,}0^\circ$ tới $61{,}0^\circ$. Bậc ba bắt đầu ở $48{,}6^\circ$ và tới \qty{533}{nm} ở góc sát mặt đĩa. Giữa $48{,}6^\circ$ và $61{,}0^\circ$, mắt thấy màu đỏ hoặc cam của bậc hai cùng với màu lam hoặc lục của bậc ba. Nên màu ở đó trông nhợt nhạt. Đĩa DVD, với $d = \qty{0.74}{\micro m}$, chỉ có bậc một của ánh sáng nhìn thấy, từ $32{,}7^\circ$ tới $71{,}1^\circ$. Bậc hai cần $\lambda \le d/2 = \qty{370}{nm}$, nằm trong vùng tử ngoại. Nên khi nghiêng, đĩa CD cho thấy nhiều dải màu, còn đĩa DVD cho thấy một dải màu rộng ở góc lớn (@fig:grt-disc-colours).
+Đĩa CD có $d = \qty{1.6}{\micro m}$. Bậc một trải các màu từ \qty{400}{nm} tới \qty{700}{nm} trên các góc từ $14{,}5^\circ$ tới $25{,}9^\circ$. Bậc hai trải chúng từ $30{,}0^\circ$ tới $61{,}0^\circ$. Bậc ba bắt đầu ở $48{,}6^\circ$ và tới \qty{533}{nm} ở góc sát mặt đĩa. Giữa $48{,}6^\circ$ và $61{,}0^\circ$, mắt thấy màu đỏ hoặc cam của bậc hai cùng với màu tím hoặc lam của bậc ba. Nên màu ở đó trông nhợt nhạt. Đĩa DVD, với $d = \qty{0.74}{\micro m}$, chỉ có bậc một của ánh sáng nhìn thấy, từ $32{,}7^\circ$ tới $71{,}1^\circ$. Bậc hai cần $\lambda \le d/2 = \qty{370}{nm}$, nằm trong vùng tử ngoại. Nên khi nghiêng, đĩa CD cho thấy nhiều dải màu, còn đĩa DVD cho thấy một dải màu rộng ở góc lớn (@fig:grt-disc-colours).
 
 ::: figure fig:grt-disc-colours {fig=e3-12-disc-colours width=1}
 Bước sóng tới mắt dưới góc $\theta$ so với pháp tuyến, với đèn trắng đặt thẳng phía trên đĩa. (a) Đĩa CD, với các bậc 1, 2 và 3. Bậc hai và bậc ba chồng nhau ở các góc trên $48{,}6^\circ$. (b) Đĩa DVD, chỉ có bậc một. Các dải phía trên các trục cho thấy màu nhìn thấy theo mỗi hướng.

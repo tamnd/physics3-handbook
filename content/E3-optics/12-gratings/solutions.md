@@ -188,7 +188,7 @@ In (a), find the amplitude of each order as the average over one period of the f
 
 (c) Both sines lie between $-1$ and 1, so $|\sin\theta_m - \sin\theta_\mathrm{i}| \le 2$. A first order needs $\lambda/d \le 2$, which gives $\lambda \le 2 \times \qty{320}{nm} = \qty{640}{nm}$.
 
-(d) A first order exists only when $\sin\theta_\mathrm{i}$ and $\sin\theta_{-1}$ have opposite signs and add up to more than 1.266 in size. So the light must come in at a slant and leave at a slant on the side of the lamp. The eye must then look from near the direction of the lamp. In the Littrow arrangement, for example, \qty{450}{nm} goes straight back at $44.7^\circ$.
+(d) A first order exists only when $\sin\theta_\mathrm{i}$ and $\sin\theta_{-1}$ have opposite signs and add up to more than $\lambda/d$ in size, which is 1.266 for \qty{405}{nm}. So the light must come in at a slant and leave at a slant on the side of the lamp. The eye must then look from near the direction of the lamp. In the Littrow arrangement, for example, \qty{450}{nm} goes straight back at $44.7^\circ$.
 :::
 
 ::: answer exr:grt-disc-colour

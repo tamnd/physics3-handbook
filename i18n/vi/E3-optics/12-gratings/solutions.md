@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/12-gratings/solutions.md
-source_hash: "2a57de2a"
+source_hash: "23551a64"
 translator: agent
 reviewed_by: ""
 ---
@@ -192,7 +192,7 @@ Phần ánh sáng là $\eta_m = |c_m|^2$, đúng là công thức đã cho. Tổ
 
 (c) Cả hai sin đều nằm giữa $-1$ và 1, nên $|\sin\theta_m - \sin\theta_\mathrm{i}| \le 2$. Bậc một cần $\lambda/d \le 2$, từ đó $\lambda \le 2 \times \qty{320}{nm} = \qty{640}{nm}$.
 
-(d) Bậc một chỉ tồn tại khi $\sin\theta_\mathrm{i}$ và $\sin\theta_{-1}$ trái dấu, với tổng độ lớn vượt quá 1,266. Nên ánh sáng phải tới xiên và ra xiên ở phía của đèn. Khi đó mắt phải nhìn từ gần hướng của đèn. Chẳng hạn, trong cách bố trí Littrow, ánh sáng \qty{450}{nm} quay thẳng ngược lại ở $44{,}7^\circ$.
+(d) Bậc một chỉ tồn tại khi $\sin\theta_\mathrm{i}$ và $\sin\theta_{-1}$ trái dấu, với tổng độ lớn vượt quá $\lambda/d$, tức 1,266 đối với \qty{405}{nm}. Nên ánh sáng phải tới xiên và ra xiên ở phía của đèn. Khi đó mắt phải nhìn từ gần hướng của đèn. Chẳng hạn, trong cách bố trí Littrow, ánh sáng \qty{450}{nm} quay thẳng ngược lại ở $44{,}7^\circ$.
 :::
 
 ::: answer exr:grt-disc-colour
