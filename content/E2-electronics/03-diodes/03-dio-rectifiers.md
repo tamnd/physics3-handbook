@@ -32,7 +32,7 @@ The output of the bridge is a train of bumps, now a hundred a second (@fig:dio-r
 
 ## The smoothing capacitor
 
-A train of bumps is still not a steady voltage. Put a large capacitor across the load. Near each peak the diodes conduct and charge the capacitor to the peak. Then the source falls away, the diodes block, and the capacitor alone feeds the load until the next peak (@fig:dio-ripple (a)). The capacitor discharges a little between peaks, and the output is a steady voltage with a small sawtooth on it, the **ripple**.
+A train of bumps is still not a steady voltage. Put a large capacitor across the load. Near each peak the diodes conduct and charge the capacitor to the peak. Then the source falls away, the diodes block, and the capacitor alone feeds the load until the next peak (@fig:dio-ripple (a)). The capacitor discharges a little between peaks, and the output is a steady voltage with a small sawtooth on it, the **ripple voltage**, or simply the ripple.
 
 ::: figure fig:dio-ripple {fig=e2-03-ripple width=1}
 A bridge rectifier from $\qty{9.0}{V}$ rms with $C = \qty{1000}{\mu F}$ and a steady load current of $\qty{100}{mA}$, computed step by step with the fixed drop of $\qty{1.0}{V}$. (a) The voltage of the capacitor, thick, over the bumps $\lvert v\rvert - 2V_\mathrm{F}$, thin: it charges to $\qty{10.7}{V}$ at each peak and falls by $\qty{0.88}{V}$ before the next. (b) The current through the diodes: a pulse of about $\qty{1.2}{ms}$ near each peak, up to $\qty{1.6}{A}$ for a source with no resistance of its own, and nothing between pulses.
