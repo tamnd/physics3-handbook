@@ -1,0 +1,53 @@
+# B2, chapter 2, fig:ebl-balance. The two sides of the energy balance against the temperature, as in
+# figs/B2/b2-02-balance.py: the absorbed sunlight S0 (1 - alpha)/4 and the infrared sigma T^4 of a black body. The
+# reader sets the total solar irradiance and the albedo; the readout gives the absorbed flux and the emission
+# temperature where the two cross (eq:ebl-te). At the start, 1361 W/m^2 and 0.291, it is the still picture.
+inputs:
+  - key: s0
+    label:
+      en: "Total solar irradiance, <var>S</var><sub>0</sub> (W/m²)"
+      vi: "Tổng độ rọi Mặt Trời, <var>S</var><sub>0</sub> (W/m²)"
+    min: 1000
+    max: 1800
+    step: 1
+    start: 1361
+  - key: alpha
+    label:
+      en: "Albedo, <var>α</var>"
+      vi: "Suất phản chiếu, <var>α</var>"
+    min: 0
+    max: 0.9
+    step: 0.001
+    start: 0.291
+readout:
+  - key: absorbed
+    label:
+      en: "absorbed sunlight"
+      vi: "ánh nắng được hấp thụ"
+    unit: "W/m²"
+    digits: 1
+  - key: te
+    label:
+      en: "emission temperature"
+      vi: "nhiệt độ phát xạ"
+    unit: "K"
+    digits: 1
+say:
+  earth:
+    en: "These are the values of the Earth: the lines cross at 255 K."
+    vi: "Đây là các giá trị của Trái Đất: hai đường cắt nhau ở 255 K."
+  warmer:
+    en: "The planet absorbs more sunlight than the Earth, so it must be warmer to send it all out."
+    vi: "Hành tinh hấp thụ nhiều ánh nắng hơn Trái Đất, nên nó phải nóng hơn để phát hết năng lượng đó ra."
+  colder:
+    en: "The planet absorbs less sunlight than the Earth, so it balances at a lower temperature."
+    vi: "Hành tinh hấp thụ ít ánh nắng hơn Trái Đất, nên nó cân bằng ở một nhiệt độ thấp hơn."
+# Section 3: 1361 (1 - 0.291)/4 = 241.2 W/m^2 and T_e = 255.4 K; a black planet (alpha = 0) is at 278.3 K and a
+# planet as white as fresh snow (alpha = 0.8) at 186.1 K (figs/B2/b2-02-te-albedo.py).
+checks:
+  - in: {s0: 1361, alpha: 0.291}
+    out: {absorbed: 241.23725000000002, te: 255.3967271274685, say: earth}
+  - in: {s0: 1361, alpha: 0}
+    out: {absorbed: 340.25, te: 278.3259939897755, say: warmer}
+  - in: {s0: 1361, alpha: 0.8}
+    out: {absorbed: 68.04999999999998, te: 186.12781010358825, say: colder}

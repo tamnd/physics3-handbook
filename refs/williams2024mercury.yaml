@@ -1,0 +1,10 @@
+key: williams2024mercury
+type: web
+authors: [David R. Williams]
+title: Mercury Fact Sheet
+publisher: NASA Goddard Space Flight Center, National Space Science Data Center
+year: 2024
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html
+accessed: 2026-12-29
+open: true
+note: The bulk and orbital data of Mercury, updated 11 January 2024. B2 Chapter 2 takes from it the solar irradiance, 9082.7 W/m^2, the Bond albedo, 0.068, the perihelion and aphelion distances, 46.0 and 69.8 million km, and the surface temperatures.
