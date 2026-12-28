@@ -15,7 +15,7 @@ Take a uniform ladder of length $L$ and weight $F_g$, with its foot on a rough f
 
 Our model has a smooth wall, with no friction at the top. Ladder rails slide easily on a painted wall, so the model is close to the truth. Friction at the wall would help to hold the top up, so a real ladder is a little safer. Why must the friction at the foot point toward the wall? The wall pushes the top away from it, and without friction this push would drive the foot out along the floor.
 
-::: figure fig:trq-ladder {fig=s15-09-ladder width=0.8 interactive=trq-ladder}
+::: figure fig:trq-ladder {fig=s15-09-ladder width=0.45 interactive=trq-ladder}
 The ladder by itself, with its four forces, each drawn at its point, and the axis at the foot. Look at the two lever arms about the foot: a level one for the weight and an upright one for the push of the wall.
 :::
 

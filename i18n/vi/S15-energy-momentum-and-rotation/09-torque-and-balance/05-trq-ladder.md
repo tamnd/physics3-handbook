@@ -19,7 +19,7 @@ Xét cái thang đồng chất dài $L$, trọng lượng $F_g$, chân đặt tr
 
 Mô hình của ta có tường nhẵn, không có ma sát ở đầu trên. Hai thanh dọc của thang trượt dễ dàng trên tường sơn, nên mô hình gần với thực tế. Ma sát ở tường sẽ giúp giữ đầu trên, nên thang thật an toàn hơn một chút. Vì sao lực ma sát ở chân thang phải hướng về phía tường? Tường đẩy đầu trên ra xa tường. Nếu không có ma sát, lực đẩy này sẽ làm chân thang trượt ra dọc theo sàn.
 
-::: figure fig:trq-ladder {fig=s15-09-ladder width=0.8 interactive=trq-ladder}
+::: figure fig:trq-ladder {fig=s15-09-ladder width=0.45 interactive=trq-ladder}
 Riêng cái thang với bốn lực tác dụng lên nó, mỗi lực vẽ tại điểm đặt của lực đó, và trục quay ở chân thang. Hãy nhìn hai cánh tay đòn đối với chân thang: cánh tay đòn nằm ngang của trọng lượng và cánh tay đòn thẳng đứng của lực đẩy của tường.
 :::
 
@@ -93,7 +93,7 @@ Mẫu số là $\qty{90}{kg} \times \qty{4.0}{m} \times 3{,}732 = \qty{1344}{kg 
 Kiểm tra: tại \qty{2.0}{m}, công thức cho 0,134, đúng giá trị của thang đồng chất. Ở đỉnh thang, cách chân thang \qty{4.0}{m}, công thức cho 0,246.
 :::
 
-Lượng ma sát cần có tăng dần khi người trèo lên cao. Vì vậy thang bị trượt khi người trèo gần tới đỉnh, chứ không phải lúc mới bắt đầu trèo. Đó là lí do một người phụ đứng trên bậc dưới cùng của cái thang dài. Trọng lượng của người phụ cộng thêm vào $F_N$, nên làm tăng lực ma sát lớn nhất mà sàn có thể cho. Trọng lượng này đặt tại chân thang, nên không thêm mômen lực nào.
+Lượng ma sát cần có tăng dần khi người trèo lên cao. Vì vậy thang bị trượt khi người trèo gần tới đỉnh, chứ không phải lúc mới bắt đầu trèo. Đó là lí do một người phụ đứng trên bậc dưới cùng của cái thang dài. Trọng lượng của người phụ cộng thêm vào $F_N$, nên làm tăng lực ma sát lớn nhất mà sàn có thể cho. Trọng lượng này đặt gần như tại chân thang, nên hầu như không thêm mômen lực nào.
 
 ## Quy tắc 75 độ
 

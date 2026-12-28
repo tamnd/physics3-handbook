@@ -44,6 +44,30 @@ title: Solutions
 5. The torques about the elbow cancel, so $F_\text{B} = \qty{2.0}{kg} \times \const{g} \times \qty{0.30}{m} / \qty{0.040}{m} = \qty{147}{N}$, about \qty{150}{N}.
 :::
 
+::: answer chk:trq-ladder
+1. By @eq:trq-ladder, $\mu_s \ge 1/(2\tan\qty{60}{°}) = 1/(2 \times 1.732) = 0.289$, so the floor needs at least 0.29.
+2. Both forces act at the foot, on the axis. Their lever arms are zero, so they have no torque about the foot.
+3. The ladder stays when $\tan\theta \ge 1/(2\mu_s) = 1/(2 \times 0.40) = 1.25$. So the smallest angle is \qty{51.3}{°}, about \qty{51}{°}.
+4. It does not change. The length and the weight cancel out of @eq:trq-ladder, so only the angle matters.
+5. As the person climbs, the lever arm $d\cos\theta$ of the weight of the person about the foot grows. So the push of the wall and the friction that the floor must give grow, while $F_N$ stays the total weight. In @ex:trq-ladder-climber the least coefficient grows from 0.078 at \qty{1.0}{m} to 0.246 at the top, so near the top it can pass the $\mu_s$ of the floor.
+:::
+
+::: answer chk:trq-stability
+1. $\tan\theta = \qty{0.30}{m} / \qty{0.60}{m} = 0.50$, so the tipping angle is \qty{26.6}{°}, about \qty{27}{°}.
+2. Both forces act along that edge, on the axis. They have no lever arm about it, so they have no torque.
+3. Take the axis on the bottom edge toward which the cabinet tips. Then $F \times \qty{1.5}{m} = \qty{30}{kg} \times \const{g} \times \qty{0.25}{m}$, so $F = \qty{49.05}{N}$, about \qty{49}{N}.
+4. Weights in the upper deck and none in the lower deck put the centre of gravity as high as it can go. This is the hardest case for the test.
+5. Feet apart in the direction of the jolt widen the base, and bent knees lower the centre of gravity. Both raise the tipping angle, so the line of the weight stays inside the base through a larger jolt or lean.
+:::
+
+::: answer chk:trq-ladder-lab
+1. By @eq:trq-ruler with $f = 0.500$, $\mu_s = \qty{18.0}{cm} / (2 \times \qty{25.0}{cm}) = 0.36$.
+2. A hand that pushes the foot along the table adds a force of its own, so the foot may slide because of the hand. Set down at each new place, the ruler stands or slips under its own four forces only.
+3. At the slip $\tan\theta = f/\mu_s = 0.62/0.40 = 1.55$, so the ruler slips at \qty{57}{°} to the table.
+4. Too large. Friction at the top helps to hold the ruler up, so it stands at a lower angle, and $f d/h$ comes out larger than $\mu_s$. Coins low show it most: the ruler then stands at its shallowest, where the friction at the top has its longest lever arm about the foot.
+5. The mean is $2.00/5 = 0.400$, and half the range is $(0.43 - 0.37)/2 = 0.03$. So $\mu_s = 0.40 \pm 0.03$.
+:::
+
 ## Problems
 
 ::: answer exr:trq-door-push
@@ -162,4 +186,149 @@ Put the axis at the base of the spine, where the unknown force of (c) acts. Then
 (c) The part of the pull along the back is $\qty{2202}{N} \times \cos\qty{12}{°} = \qty{2154}{N}$, toward the hips. The part up across the back is $\qty{2202}{N} \times \sin\qty{12}{°} = \qty{458}{N}$. By @eq:trq-force-balance, the spine pushes on the upper body with \qty{2154}{N} toward the head. It also pushes up with $\qty{540}{N} - \qty{458}{N} = \qty{82}{N}$. The two parts give about \qty{2.2}{kN}, almost all along the back. That is about 3 times the weight of a person of \qty{70}{kg}, and it presses on the discs of the lower back.
 
 (d) Now the box also acts \qty{0.30}{m} from the axis, so the sum is $\qty{55}{kg} \times \qty{0.30}{m} = \qty{16.5}{kg m}$. Then $F_\text{M} = \qty{16.5}{kg m} \times \const{g} / \qty{0.09356}{m} = \qty{1730}{N}$, about \qty{1.7}{kN}. A box close to the body has a short lever arm, so it needs less pull. With the back upright, the weights have almost no lever arm about the base of the spine, and the muscles have little torque to balance. The legs then do the lifting.
+:::
+
+::: answer exr:trq-ladder-angle
+(a) \qty{59.0}{°}; (b) 0.23, so it stands; (c) \qty{73.3}{°}.
+:::
+
+::: solution exr:trq-ladder-angle
+(a) By @eq:trq-ladder, the ladder stays at rest when $\tan\theta \ge 1/(2\mu_s) = 1/(2 \times 0.30) = 1.667$. So the smallest angle is \qty{59.0}{°}.
+
+(b) At \qty{65}{°}, $\tan\theta = 2.145$, so the ladder needs $\mu_s \ge 1/(2 \times 2.145) = 0.233$, about 0.23. This is less than the 0.30 of the floor, so the ladder stands.
+
+(c) Now $\tan\theta \ge 1/(2 \times 0.15) = 3.333$, so the smallest angle is \qty{73.3}{°}. Half the friction needs twice the tangent, and the ladder must stand about \qty{14}{°} steeper.
+:::
+
+::: answer exr:trq-ladder-painter
+(a) $F_N = \qty{785}{N}$, up; $F_W = \qty{186}{N}$, out from the wall; $F_{f,s} = \qty{186}{N}$, toward the wall; (b) 0.24; (c) \qty{3.7}{m}.
+:::
+
+::: solution exr:trq-ladder-painter
+(a) Up and down, by @eq:trq-force-balance, the floor carries both weights: $F_N = \qty{80}{kg} \times \const{g} = \qty{784.8}{N}$. Take the torques about the foot, where $F_N$ and $F_{f,s}$ act, so that they drop out. The weight of the ladder acts \qty{2.5}{m} along it, and the painter \qty{3.5}{m} along it. Each has a lever arm of its distance times $\cos\qty{70}{°}$, and both turn the ladder clockwise. The push of the wall has the lever arm $\qty{5.0}{m} \times \sin\qty{70}{°}$ and turns it counterclockwise. By @eq:trq-torque-balance,
+$$ F_W \times \qty{5.0}{m} \times \sin\qty{70}{°} = (\qty{20}{kg} \times \qty{2.5}{m} + \qty{60}{kg} \times \qty{3.5}{m}) \times \const{g} \times \cos\qty{70}{°} . $$
+The bracket is \qty{260}{kg m}. Divide by $\cos\qty{70}{°}$: $F_W = \qty{2551}{N m} / (\qty{5.0}{m} \times 2.747) = \qty{185.7}{N}$. Along the floor, $F_{f,s} = F_W = \qty{185.7}{N}$, toward the wall.
+
+(b) The floor must give $F_{f,s} \le \mu_s F_N$, so $\mu_s \ge \qty{185.7}{N} / \qty{784.8}{N} = 0.237$, about 0.24.
+
+(c) At the slip $F_W = 0.25 F_N$. With the painter at the distance $d$ along the ladder, $g$ cancels from the torque balance, and $0.25 \times \qty{80}{kg} \times \qty{5.0}{m} \times \tan\qty{70}{°} = \qty{50}{kg m} + \qty{60}{kg} \times d$. The left side is \qty{274.7}{kg m}, so $d = (\qty{274.7}{kg m} - \qty{50}{kg m}) / \qty{60}{kg} = \qty{3.7}{m}$. The last \qty{1.3}{m} of the ladder is out of reach: at the top the painter would need 0.32.
+:::
+
+::: answer exr:trq-ladder-rough-wall
+(a) Shown below; (c) \qty{47.7}{°}, \qty{3.6}{°} lower than the \qty{51.3}{°} for a smooth wall.
+:::
+
+::: hint exr:trq-ladder-rough-wall
+At the slip the foot slides out and the top slides down together, so both frictions have their largest values. The top would slide down, so the friction of the wall points up.
+:::
+
+::: solution exr:trq-ladder-rough-wall
+(a) The five forces are the weight $F_g$ at the middle, $F_N$ up and $\mu_s F_N$ toward the wall at the foot, and $F_W$ out from the wall and $\mu_w F_W$ up at the top. Along the floor, $F_W = \mu_s F_N$. Up and down, $F_N + \mu_w F_W = F_g$, so $F_g = (1 + \mu_s\mu_w) F_N$. About the foot, the push of the wall turns the ladder counterclockwise with $F_W L\sin\theta$. The friction of the wall acts on a vertical line at the level distance $L\cos\theta$, and it also turns the ladder counterclockwise. The weight turns it clockwise. By @eq:trq-torque-balance,
+$$ F_W L\sin\theta + \mu_w F_W L\cos\theta = F_g \frac{L}{2}\cos\theta . $$
+Divide by $L\cos\theta$, and put in $F_W = \mu_s F_N$ and $F_g = (1 + \mu_s\mu_w) F_N$. Then $\mu_s\tan\theta + \mu_s\mu_w = (1 + \mu_s\mu_w)/2$, so
+$$ \tan\theta = \frac{1 - \mu_s\mu_w}{2\mu_s} . $$
+
+(b) $L$ cancels when we divide by $L\cos\theta$, and $F_g$ cancels with $F_N$. For a smooth wall, $\mu_w = 0$, and the result becomes $\tan\theta = 1/(2\mu_s)$, the angle at which @eq:trq-ladder holds with equality.
+
+(c) $\mu_s\mu_w = 0.12$, so $\tan\theta = 0.88/0.80 = 1.10$ and $\theta = \qty{47.7}{°}$. A smooth wall gives $\tan\theta = 1.25$ and \qty{51.3}{°}. The friction of the wall lets the ladder stand \qty{3.6}{°} lower.
+
+(d) Nobody knows the friction of a wall in advance, since paint, dust and damp change it. A smooth wall needs the steepest angle of all walls. So a rule built on the smooth wall is safe at any wall.
+:::
+
+::: answer exr:trq-stance
+(a) About \qty{7}{°} with the feet together and \qty{17}{°} with them apart; (b) about \qty{21}{°}.
+:::
+
+::: solution exr:trq-stance
+As for the box of @sec:trq-stability, the tangent of the tipping angle is the distance from the line of the weight to the edge of the base, divided by the height of the centre of gravity.
+
+(a) With the feet together, $\tan\theta = \qty{0.12}{m} / \qty{1.0}{m} = 0.12$, so $\theta$ is about \qty{7}{°}. With the feet apart, $\tan\theta = 0.30$, and $\theta$ is about \qty{17}{°}.
+
+(b) Now $\tan\theta = \qty{0.30}{m} / \qty{0.80}{m} = 0.375$, so $\theta$ is about \qty{21}{°}. The wide, low stance triples the tipping angle of the feet together.
+
+(c) A person moves. On a bus that turns, a person leans into the turn and keeps the line of the weight inside the base, or steps out with one foot to widen it. A rigid body can do neither. The numbers are rough, since the base depends on the shoes and on the way a person stands.
+:::
+
+::: answer exr:trq-cabinet-drawer
+(a) $+\qty{73.6}{N m}$ for the cabinet and $-\qty{44.1}{N m}$ for the drawer, so it does not tip; (b) \qty{6.7}{cm} behind the front edge; (c) \qty{65}{N}.
+:::
+
+::: solution exr:trq-cabinet-drawer
+(a) The weight of the cabinet acts \qty{0.25}{m} behind the axis and turns it back, counterclockwise: $\tau_1 = \qty{30}{kg} \times \const{g} \times \qty{0.25}{m} = +\qty{73.6}{N m}$. The weight of the drawer acts \qty{0.30}{m} in front and turns it forward: $\tau_2 = -\qty{15}{kg} \times \const{g} \times \qty{0.30}{m} = -\qty{44.1}{N m}$. Together the weights give $(\qty{7.50}{kg m} - \qty{4.50}{kg m}) \times \const{g} = +\qty{29.4}{N m}$, which turns the cabinet back onto its base. The floor behind the edge balances this torque, so the cabinet stays.
+
+(b) Measure from the front edge toward the back. The centre of gravity lies at $(\qty{7.50}{kg m} - \qty{4.50}{kg m}) / \qty{45}{kg} = \qty{0.067}{m}$, so \qty{6.7}{cm} behind the front edge. It is inside the base, but close to its edge.
+
+(c) The press turns the cabinet forward with the torque $F \times \qty{0.45}{m}$. The cabinet tips when this torque reaches the \qty{29.4}{N m} of the weights, so $F = \qty{29.4}{N m} / \qty{0.45}{m} = \qty{65}{N}$. That is the weight of about \qty{6.7}{kg}, less than a small child.
+
+(d) A second open drawer adds a second forward torque, and it takes its mass from the part of the cabinet behind the edge. Its centre of gravity can then pass the front edge, and the cabinet tips with nobody touching it. With one drawer at a time, the line of the weight stays inside the base.
+:::
+
+::: answer exr:trq-tip-or-slide
+(a) \qty{245}{N}; (b) \qty{164}{N}, so the crate tips first; (c) \qty{0.60}{m} above the floor.
+:::
+
+::: solution exr:trq-tip-or-slide
+The weight is $F_g = \qty{50}{kg} \times \const{g} = \qty{490.5}{N}$, and before the crate moves $F_N = F_g$.
+
+(a) By @eq:frc-static the floor gives at most $\mu_s F_N = 0.50 \times \qty{490.5}{N} = \qty{245}{N}$. A larger push slides the crate.
+
+(b) As the crate starts to tip, the floor pushes only at the front edge, on the axis. The push turns the crate clockwise with $F \times \qty{0.90}{m}$. The weight acts \qty{0.30}{m} behind the edge and turns it counterclockwise with $\qty{490.5}{N} \times \qty{0.30}{m} = \qty{147.2}{N m}$. So $F = \qty{147.2}{N m} / \qty{0.90}{m} = \qty{164}{N}$. This is less than \qty{245}{N}, so a push at the top tips the crate before it slides.
+
+(c) At the height $h$ the torques balance when $F h = F_g w/2$, so $F = F_g w/(2h)$. The crate slides first when this push is larger than $\mu_s F_g$, which holds when $h < w/(2\mu_s) = \qty{0.60}{m} / (2 \times 0.50) = \qty{0.60}{m}$. So a push below \qty{0.60}{m}, two thirds of the way up, slides the crate.
+
+(d) Now $w/(2\mu_s) = \qty{0.60}{m} / 0.40 = \qty{1.5}{m}$, higher than the crate. Even at the top edge, the tipping push of \qty{164}{N} is larger than the sliding push of $0.20 \times \qty{490.5}{N} = \qty{98.1}{N}$. So the crate slides first, as the box of @ex:trq-box-tip does on ice.
+:::
+
+::: answer exr:trq-coach-tilt
+(a) \qty{40.0}{°}, so it passes; (b) \qty{1.50}{m}; (c) no, it tips at \qty{34.1}{°}.
+:::
+
+::: solution exr:trq-coach-tilt
+As for the bus of @sec:trq-stability, the coach tips when the line of its weight reaches the lower wheels. Then $\tan\theta$ is half the distance between the wheels divided by the height of the centre of gravity.
+
+(a) $\tan\theta = \qty{1.05}{m} / \qty{1.25}{m} = 0.84$, so $\theta = \qty{40.0}{°}$. This is more than \qty{35}{°}, so the coach passes.
+
+(b) The highest centre of gravity is $\qty{1.05}{m} / \tan\qty{35}{°} = \qty{1.05}{m} / 0.700 = \qty{1.50}{m}$.
+
+(c) Now $\tan\theta = \qty{1.05}{m} / \qty{1.55}{m} = 0.677$, so $\theta = \qty{34.1}{°}$. The coach fails, though only just. A load on the roof is the worst place for a heavy load.
+
+(d) On the low side the springs and the tyres squeeze, so the body of the coach leans further than the platform. Its centre of gravity moves toward the lower wheels, and the line of the weight reaches them at a smaller tilt.
+:::
+
+::: answer exr:trq-ruler-data
+(b) 0.293, 0.303, 0.298, 0.289 and 0.309, so $\mu_s = 0.30 \pm 0.01$; (c) \qty{65}{°}, with $d = \qty{13.4}{cm}$; (d) larger.
+:::
+
+::: solution exr:trq-ruler-data
+(a) $16.8^2 + 27.2^2 = 282.2 + 739.8 = \qty{1022}{cm^2}$, while $L^2 = \qty{1024}{cm^2}$. The square root is \qty{31.97}{cm}, within the reading of \qty{32.0}{cm}.
+
+(b) With $f = 0.500$, @eq:trq-ruler gives $\mu_s = d/(2h)$. Run 1 gives $16.2/(2 \times 27.6) = 0.293$, and the others give 0.303, 0.298, 0.289 and 0.309. The sum is 1.492, so the mean is 0.298, and half the range is $(0.309 - 0.289)/2 = 0.010$. So $\mu_s = 0.30 \pm 0.01$ for the ruler on card.
+
+(c) At the slip $\tan\theta = f/\mu_s = 0.650/0.298 = 2.18$, so $\theta = \qty{65}{°}$. Then $d = \qty{32.0}{cm} \times \cos\qty{65.3}{°} = \qty{13.4}{cm}$. The coins move the weight up the ruler, so it slips at a steeper angle than the bare ruler, closer to the box.
+
+(d) Larger. Without the plastic sheet, friction at the top helps to hold the ruler up, so it stands at a lower angle, with a larger $d$ and a smaller $h$. The formula $f d/h$ leaves this friction out, so it gives a value above the true $\mu_s$ (@exr:trq-ladder-rough-wall).
+:::
+
+::: answer exr:trq-mis-shallow
+(a) 0.27 at \qty{62}{°} and 0.11 at \qty{78}{°}, so only the ladder at \qty{78}{°} stays; (b) \qty{63.4}{°}.
+:::
+
+::: solution exr:trq-mis-shallow
+(a) By @eq:trq-ladder, at \qty{62}{°} the ladder needs $\mu_s \ge 1/(2 \times 1.881) = 0.266$, more than the 0.25 of the floor, so its foot slides out. At \qty{78}{°} it needs $1/(2 \times 4.705) = 0.106$, well under 0.25, so it stays. The shallow ladder is the one that falls.
+
+(b) The ladder stays when $\tan\theta \ge 1/(2 \times 0.25) = 2.0$, so at \qty{63.4}{°} or steeper.
+
+(c) A ladder that stands almost upright can tip back from the wall when the climber leans out, because the line of the weight can then pass behind the foot. The 75 degree rule of @sec:trq-ladder keeps clear of both dangers.
+:::
+
+::: answer exr:trq-mis-spanner
+(a) \qty{75}{N m}, so the nut does not turn; (b) \qty{300}{N}; (c) \qty{180}{N}.
+:::
+
+::: solution exr:trq-mis-spanner
+(a) By @eq:trq-torque, $\tau = \qty{250}{N} \times \qty{0.30}{m} = \qty{75}{N m}$, less than the \qty{90}{N m} that the nut needs. The nut stays.
+
+(b) At the same place you need $F = \qty{90}{N m} / \qty{0.30}{m} = \qty{300}{N}$, more than your hardest push.
+
+(c) Now $F = \qty{90}{N m} / \qty{0.50}{m} = \qty{180}{N}$, which you can give. Your full push of \qty{250}{N} now gives \qty{125}{N m}. Your friend thinks that the torque depends only on the size of the force (@sec:trq-misconceptions). The torque is the force times its lever arm, so a longer lever arm turns the nut with a smaller push.
 :::

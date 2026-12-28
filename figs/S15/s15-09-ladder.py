@@ -36,8 +36,8 @@ def ladder_alone(c):
     mid = 0.5 * LAD_LEN * u
     assert abs(mid[0] - LAD_LEN / 2 * math.cos(math.radians(LAD_THETA))) < 1e-12
     # the construction lines: the line of the weight, the level of the foot and the line of the wall push
-    c.segment((mid[0], mid[1] - UPDOWN), (mid[0], YD - 0.1), dash="dashed", color="muted", width=style.CONSTR)
-    c.segment((0.0, -0.07), (0.0, YD - 0.1), dash="dashed", color="muted", width=style.CONSTR)
+    c.segment((mid[0], mid[1] - UPDOWN), (mid[0], YD - 0.03), dash="dashed", color="muted", width=style.CONSTR)
+    c.segment((0.0, -0.07), (0.0, YD - 0.03), dash="dashed", color="muted", width=style.CONSTR)
     c.segment((0.07, 0.0), (XD + 0.1, 0.0), dash="dashed", color="muted", width=style.CONSTR)
     c.segment(tuple(top), (XD + 0.1, top[1]), dash="dashed", color="muted", width=style.CONSTR)
     ph.dimension(c, (0.0, YD), (mid[0], YD), r"(L/2)\cos\theta", offset=-0.001, ext=False)
