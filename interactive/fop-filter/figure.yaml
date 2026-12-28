@@ -11,7 +11,7 @@ inputs:
   - key: k
     label:
       en: "Card: 0 all pass, 1 iris, 2 slot along x, 3 slot along y, 4 slot along a diagonal, 5 dark spot, 6 clear"
-      vi: "Tấm chắn: 0 cho qua hết, 1 chắn sáng, 2 khe hở dọc x, 3 khe hở dọc y, 4 khe hở dọc đường chéo, 5 chấm chắn, 6 chặn hết"
+      vi: "Tấm chắn: 0 cho qua hết, 1 màn chắn sáng, 2 khe hở dọc x, 3 khe hở dọc y, 4 khe hở dọc đường chéo, 5 chấm tối, 6 chặn hết"
     min: 0
     max: 6
     step: 1
@@ -19,7 +19,7 @@ inputs:
   - key: D
     label:
       en: "Diameter of the iris <var>D</var> (mm)"
-      vi: "Đường kính chắn sáng <var>D</var> (milimét)"
+      vi: "Đường kính màn chắn sáng <var>D</var> (milimét)"
     min: 0.5
     max: 9
     step: 0.1
@@ -61,7 +61,7 @@ say:
     vi: "Chấm giữa và bốn chấm gần nhất đi qua. Các chấm sát chấm giữa mang chu kì của lưới, nên ảnh giữ chu kì 0,10 mm, với bờ mờ."
   iris:
     en: "The iris passes the dots out to the cut-off. Detail finer than 1/f_c = {pm} mm is lost, and the edges grow soft."
-    vi: "Chắn sáng cho qua các chấm tới tần số cắt. Chi tiết mịn hơn 1/f_c = {pm} mm bị mất, và bờ trở nên mờ."
+    vi: "Màn chắn sáng cho qua các chấm tới tần số cắt. Chi tiết mịn hơn 1/f_c = {pm} mm bị mất, và bờ trở nên mờ."
   slotx:
     en: "A slot along x passes only the middle row of dots. The image keeps the vertical lines only."
     vi: "Khe hở dọc x chỉ cho qua hàng chấm ở giữa. Ảnh chỉ còn các vạch đứng."
@@ -73,7 +73,7 @@ say:
     vi: "Khe hở dọc đường chéo cho qua các chấm có m = n. Các vạch của ảnh vuông góc với nó, cách nhau d/√2 = 0,071 mm."
   spot:
     en: "The dark spot blocks only the middle dot, which takes 0.49 from the field everywhere. The squares and the wires come out about equally grey, and each square shows as a dark outline."
-    vi: "Chấm chắn chỉ chặn chấm giữa, làm trường giảm 0,49 ở mọi nơi. Ô vuông và dây lưới xám gần như nhau, và mỗi ô vuông chỉ còn là một đường viền tối."
+    vi: "Chấm tối chỉ chặn chấm giữa, làm trường giảm 0,49 ở mọi nơi. Ô vuông và dây lưới xám gần như nhau, và mỗi ô vuông chỉ còn là một đường viền tối."
   clear:
     en: "The card blocks every dot, so the screen is dark. Tap a dot to let it through."
     vi: "Tấm chắn chặn mọi chấm, nên màn tối. Chạm vào một chấm để cho nó đi qua."

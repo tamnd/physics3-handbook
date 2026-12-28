@@ -135,5 +135,5 @@ Thấu kính đường kính $D$, tiêu cự $f$, tạo ảnh của một vật 
 :::
 
 ::: exercise exr:fop-lab-mesh {level=2 kind=context}
-Trong bài thực hành, lưới dây có các lỗ mở cách nhau \qty{0.25}{mm}, và kính đọc sách có $f = \qty{0.50}{m}$. Chùm tia \qty{650}{nm} có bán kính \qty{0.5}{mm}. Trong phép thử này, lưới dây đặt trước kính, cách kính \qty{0.625}{m}. (a) Hai dải giấy trong mặt phẳng tiêu để hở một khe rộng \qty{0.6}{mm} dọc theo hàng chấm giữa. Kiểm tra rằng khe cho qua hàng ấy và không cho qua hàng nào khác. (b) Sau mặt phẳng tiêu, ánh sáng lại loe ra. Tìm vị trí kính tạo ảnh của lưới dây, và ảnh lớn gấp bao nhiêu lần. Tìm khoảng cách giữa các vạch của vệt sáng ở đó khi không có khe. (c) Dự đoán khe làm gì với vệt sáng.
+Trong bài thực hành, lưới dây có các lỗ mở cách nhau \qty{0.25}{mm}, và kính lão có $f = \qty{0.50}{m}$. Chùm tia \qty{650}{nm} có bán kính \qty{0.5}{mm}. Trong phép thử này, lưới dây đặt trước kính, cách kính \qty{0.625}{m}. (a) Hai dải giấy trong mặt phẳng tiêu để hở một khe rộng \qty{0.6}{mm} dọc theo hàng chấm giữa. Kiểm tra rằng khe cho qua hàng ấy và không cho qua hàng nào khác. (b) Sau mặt phẳng tiêu, ánh sáng lại loe ra. Tìm vị trí kính tạo ảnh của lưới dây, và ảnh lớn gấp bao nhiêu lần. Tìm khoảng cách giữa các vạch của vệt sáng ở đó khi không có khe. (c) Dự đoán khe làm gì với vệt sáng.
 :::

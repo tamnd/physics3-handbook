@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương này khẳng định rằng ảnh nhiễu xạ là bình phương của một biến đổi Fourier, $|T|^2$. Chương 10 đã kiểm tra vị trí các khoảng tối của khe (@sec:dif-hair-lab). Vậy giữa các khoảng tối, hình dạng ảnh nhiễu xạ có theo $|T|^2$ không? Bài thực hành này đo độ cao các vân của khe từ một ảnh chụp bằng điện thoại. Sau đó bài kiểm tra các chấm sáng của cách tử. Bài cũng kiểm tra các chấm sáng của lưới trong mặt phẳng tiêu của kính đọc sách. Các bảng của mục này là số đọc mô phỏng, không phải phép đo, và @fig:fop-lab-setup cho thấy cách bố trí.
+Chương này khẳng định rằng ảnh nhiễu xạ là bình phương của một biến đổi Fourier, $|T|^2$. Chương 10 đã kiểm tra vị trí các khoảng tối của khe (@sec:dif-hair-lab). Vậy giữa các khoảng tối, hình dạng ảnh nhiễu xạ có theo $|T|^2$ không? Bài thực hành này đo độ cao các vân của khe từ một ảnh chụp bằng điện thoại. Sau đó bài kiểm tra các chấm sáng của cách tử. Bài cũng kiểm tra các chấm sáng của lưới trong mặt phẳng tiêu của kính lão. Các bảng của mục này là số đọc mô phỏng, không phải phép đo, và @fig:fop-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:fop-lab-setup {fig=e3-11-lab-setup width=1}
-Cách bố trí, không theo tỉ lệ. (a) Nhìn từ trên xuống: bút laser, khe làm từ hai lưỡi dao cạo, và tờ giấy trên tường cách một khoảng $L$. Thước kẻ được dán dưới ảnh nhiễu xạ. Điện thoại đặt trên chồng sách chụp tờ giấy từ bên cạnh chùm tia. (b) Lưới: lưới dây của cái rây lọc trà áp vào một mắt kính đọc sách. Tờ giấy đặt trong mặt phẳng tiêu của mắt kính, cách mắt kính một khoảng $f$.
+Cách bố trí, không theo tỉ lệ. (a) Nhìn từ trên xuống: bút laser, khe làm từ hai lưỡi dao cạo, và tờ giấy trên tường cách một khoảng $L$. Thước kẻ được dán dưới ảnh nhiễu xạ. Điện thoại đặt trên chồng sách chụp tờ giấy từ bên cạnh chùm tia. (b) Lưới: lưới dây của cái rây lọc trà áp vào một mắt kính lão. Tờ giấy đặt trong mặt phẳng tiêu của mắt kính, cách mắt kính một khoảng $f$.
 :::
 
 ## Mô hình
@@ -20,7 +20,7 @@ Các vân bên có đỉnh cao bằng 0,047; 0,016 và 0,008 lần tâm. Các đ
 
 Điện thoại không lưu độ rọi năng lượng. Nó lưu giá trị điểm ảnh $p$ từ 0 tới 255, được mã hóa sao cho các tông tối có nhiều giá trị hơn. Trong cách mã hóa thông dụng của điện thoại, độ rọi năng lượng gần bằng $(p/255)^{2{,}2}$, theo đơn vị của một điểm ảnh trắng. Vậy điểm ảnh 128 có độ rọi năng lượng bằng 0,22 lần điểm ảnh trắng, chứ không phải một nửa. Hãy trừ đi giá trị tối của phòng, đo theo cùng cách, trước khi chia cho tâm.
 
-Cách tử gửi các chấm sáng tới các góc $\sin\theta = m\lambda/d$. Trên tường, hai chấm bậc $m$ cách nhau $2X = 2L\tan\theta$. Với lưới, kính đọc sách đóng vai thấu kính của @sec:fop-lens. Kính $+2{,}0$ điôp có $f = \qty{0.50}{m}$. Khi đó lưới dây có các lỗ mở cách nhau \qty{0.25}{mm} cho các chấm cách nhau $\lambda f/d = \qty{1.30}{mm}$ trong mặt phẳng tiêu.
+Cách tử gửi các chấm sáng tới các góc $\sin\theta = m\lambda/d$. Trên tường, hai chấm bậc $m$ cách nhau $2X = 2L\tan\theta$. Với lưới, kính lão đóng vai thấu kính của @sec:fop-lens. Kính $+2{,}0$ điôp có $f = \qty{0.50}{m}$. Khi đó lưới dây có các lỗ mở cách nhau \qty{0.25}{mm} cho các chấm cách nhau $\lambda f/d = \qty{1.30}{mm}$ trong mặt phẳng tiêu.
 
 ::: lab lab:fop-patterns (Ảnh nhiễu xạ và biến đổi Fourier) {kind=home kit=optics}
 *Mục tiêu.* Chụp ảnh nhiễu xạ của khe, và so sánh độ cao các vân với $|T|^2$. Đo các chấm sáng của cách tử, và tìm chu kì của cách tử. Tìm chu kì của lưới dây từ các chấm sáng trong mặt phẳng tiêu của thấu kính.
@@ -36,7 +36,7 @@ Cách tử gửi các chấm sáng tới các góc $\sin\theta = m\lambda/d$. Tr
 5. Trong chương trình xử lý ảnh, kẻ một đường dọc giữa ảnh nhiễu xạ và đọc các giá trị điểm ảnh dọc đường ấy. Dùng thước kẻ trong ảnh để đổi điểm ảnh ra milimét.
 6. Đổi mỗi giá trị bằng $(p/255)^{2{,}2}$, trừ đi giá trị tối, rồi chia cho tâm. So sánh đỉnh các vân với mô hình.
 7. Đặt cách tử vào chùm tia, cách tường \qty{1.00}{m}. Dán hai tờ A4 đặt ngang cạnh nhau, được bề rộng \qty{594}{mm}. Đánh dấu các chấm, và đo $2X$ cho mỗi bậc.
-8. Cầm kính đọc sách trong chùm tia, với lưới dây áp phẳng vào một mắt kính. Tìm khoảng cách tại đó tờ giấy cho thấy các chấm nhỏ nhất. Đo khoảng cách ấy, và bề rộng của mười khoảng giữa các chấm.
+8. Cầm kính lão trong chùm tia, với lưới dây áp phẳng vào một mắt kính. Tìm khoảng cách tại đó tờ giấy cho thấy các chấm nhỏ nhất. Đo khoảng cách ấy, và bề rộng của mười khoảng giữa các chấm.
 9. Hướng kính về phía cửa sổ ở đầu kia căn phòng, và dịch tờ giấy cho tới khi thấy ảnh sắc nét của cửa sổ. Khoảng cách đó là $f$. Dùng kính lúp đếm số lỗ mở của lưới dây trên \qty{10}{mm}.
 
 ::: safety

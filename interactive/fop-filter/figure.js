@@ -46,7 +46,7 @@ phbFigure("fop-filter", (function () {
       names: ["all pass", "iris", "slot along x", "slot along y", "slot along a diagonal", "dark spot", "clear: all blocked"],
       wide: "width", across: "diameter", top: "1: top of the full mesh" },
     vi: { four: "(a) mặt phẳng Fourier: chạm một chấm", img: "(b) ảnh, thang tuyến tính", mine: "bạn tự chọn",
-      names: ["cho qua hết", "chắn sáng", "khe hở dọc x", "khe hở dọc y", "khe hở dọc đường chéo", "chấm chắn",
+      names: ["cho qua hết", "màn chắn sáng", "khe hở dọc x", "khe hở dọc y", "khe hở dọc đường chéo", "chấm tối",
         "chặn hết"],
       wide: "bề rộng", across: "đường kính", top: "1: đỉnh của cả lưới" },
   };
