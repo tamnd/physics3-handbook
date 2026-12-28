@@ -704,6 +704,9 @@ symbols:
       # F1 chapter 12, Checking answers
       - scope: F1/12-checking-answers
         meaning: 'the angle of launch above the horizontal'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'a parameter'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -2556,6 +2559,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the storage time of a cavity'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the mean time between counts, $1/\mu$'
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -3794,6 +3800,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 2
       - scope: M3/02-the-lagrangian
         meaning: 'the difference $\theta_1 - \theta_2$ of the angles of a double pendulum'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the offset of the moduli, $M - M_{70} - 5\log_{10}(H_0/70)$'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -4270,6 +4279,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the chemical potential, the Gibbs energy of a mole'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the mean of a Poisson count'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -5006,6 +5018,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the height of the Sun above the horizon
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the width of a cell of the grid'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -5889,6 +5904,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the density of a power-law tail'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the prior or the posterior density'
   - latex: '\operatorname{erf}'
     macro: '\operatorname{erf}'
     meaning: the error function
@@ -6896,6 +6914,9 @@ symbols:
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the share of the electrons that go the distance $x$ without a hit'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the evidence'
   - latex: '\bar{k}'
     meaning: 'the mean of a set of counts'
     volume: F2
@@ -8848,6 +8869,9 @@ symbols:
       # E3 chapter 9, Multiple-beam interference
       - scope: E3/09-fabry-perot
         meaning: 'the distance from the image of the focus to the card'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the data'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -10093,6 +10117,9 @@ symbols:
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the Fisher information, the mean curvature of $\ln L$'
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the Fisher information'
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'
     macro: '\sigma_\text{max}'
@@ -10122,6 +10149,10 @@ symbols:
   - latex: 'y_i'
     meaning: 'the $y$ of the $i$th point of a straight-line fit'
     volume: F2
+    local:
+      # F6 chapter 4, Bayesian inference
+      - scope: F6/04-bayesian-inference
+        meaning: 'the distance modulus of supernova $i$, as DES prints it'
   - latex: 'd_i'
     meaning: 'the residual of the $i$th point, $y_i - A - Bx_i$'
     volume: F2
@@ -12197,6 +12228,19 @@ symbols:
     meaning: 'the current that light frees in a photodiode'
     concept: photodiode
     volume: E2
+  # F6 Data Analysis for Physicists, chapter 4
+  - latex: 'd_L'
+    meaning: 'the luminosity distance'
+    volume: F6
+  - latex: 'q_0'
+    meaning: 'the deceleration of the expansion'
+    volume: F6
+  - latex: 'j_0'
+    meaning: 'the jerk of the expansion'
+    volume: F6
+  - latex: 'M_{70}'
+    meaning: 'the absolute magnitude that DES subtracts'
+    volume: F6
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'
     macro: '\lvert\psi\rangle'

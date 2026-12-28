@@ -14,7 +14,7 @@ A **prior distribution**, or prior, is the density $p(\theta)$ of @eq:bay-theore
 | Jeffreys | $\mu^{-1/2}$ | $\sqrt{\mu}$ | gamma of shape $k + \tfrac{1}{2}$ | $k + \tfrac{1}{2}$ |
 | flat in the logarithm | $1/\mu$ | $\ln \mu$ | gamma of shape $k$ | $k$ |
 
-The flat prior gives equal probability to equal steps in $\mu$. The prior flat in $\ln \mu$ gives equal probability to each factor of ten, as much to $1 < \mu < 10$ as to $10 < \mu < 100$. It suits a scale of which you do not know even the order of magnitude.
+The flat prior gives equal probability to equal steps in $\mu$. The prior flat in $\ln \mu$ gives equal probability to each factor of ten. It gives as much to $1 < \mu < 10$ as to $10 < \mu < 100$. It suits a scale of which you do not know even the order of magnitude.
 
 The middle prior is the one of Harold Jeffreys [@jeffreys1946]. He took the prior proportional to the square root of the Fisher information of @sec:lik-intervals. For a Poisson mean that information is $I(\mu) = 1/\mu$, so the prior is $\mu^{-1/2}$. His rule gives the same posterior probabilities whatever you call the parameter: $\mu$, $\tau = 1/\mu$ or $\sqrt{\mu}$ (@exr:bay-jeffreys). That cures the trouble at the end of @sec:bay-theorem, where the prior changed with the variable.
 
@@ -45,7 +45,7 @@ A search for a rare decay sees no events, and it expects no background. Find the
 - Jeffreys. The posterior is $\mu^{-1/2} e^{-\mu}/\sqrt{\pi}$, the gamma density of shape $\tfrac{1}{2}$. Put $\mu = z^2/2$. By @eq:prb-density-change, $z$ then has the Gaussian density $e^{-z^2/2}/\sqrt{2\pi}$ on each side of zero. So $\mu < \mu_{95}$ means $|z| < \sqrt{2\mu_{95}}$, which holds 95 percent for $\sqrt{2\mu_{95}} = 1.960$. That gives $\mu_{95} = 1.960^2/2 = 1.92$.
 - Flat in the logarithm. The posterior would be proportional to $e^{-\mu}/\mu$, whose area near $\mu = 0$ is infinite. There is no posterior, and no limit.
 
-*Check.* The flat limit 3.00 is the 3 of the rule of three of Chapter 1 (@eq:prb-rule-of-three), which comes from the same equation $e^{-\mu} = 0.05$. The Go tests find $\ln 20$ on a grid of 1000 cells, and 1.9207 on the grid in $\sqrt{\mu}$ of @sec:bay-grid.
+*Check.* The flat limit 3.00 is the 3 of the rule of three of Chapter 1 (@eq:prb-rule-of-three). That rule comes from the same equation $e^{-\mu} = 0.05$. The Go tests find $\ln 20$ on a grid of 1000 cells, and 1.9207 on the grid in $\sqrt{\mu}$ of @sec:bay-grid.
 :::
 
 @fig:bay-zero shows the two posteriors that exist. The two limits differ by a factor of 1.56, and both priors are ones a physicist might choose. With no events, the prior is a large part of the answer, and a report must state it.
@@ -74,7 +74,7 @@ So treat a prior as a statement that you write down and defend. Say what it is a
 
 ## Where it fails
 
-An improper prior can give an improper posterior, as the prior flat in $\ln \mu$ does for 0 counts, and a grid hides this by returning a number. A prior can also fail by being too sure. Where $p(\theta) = 0$, the posterior is 0 whatever the data say. A prior that allows only $\mu < 10$ can never find $\mu = 15$, however many counts arrive. So a prior should give some probability to every value that is physically possible.
+An improper prior can give an improper posterior, as the prior flat in $\ln \mu$ does for 0 counts. A grid hides this by returning a number anyway. A prior can also fail by being too sure. Where $p(\theta) = 0$, the posterior is 0 whatever the data say. A prior that allows only $\mu < 10$ can never find $\mu = 15$, however many counts arrive. So a prior should give some probability to every value that is physically possible.
 
 ::: check chk:bay-priors
 1. A run gives 10 counts. What are the posterior means under the flat prior, the prior of Jeffreys and the prior flat in $\ln \mu$?

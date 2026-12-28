@@ -2,7 +2,7 @@
 title: Posteriors on a grid
 ---
 
-The posteriors so far had a formula. Most posteriors do not. A grid computes any posterior of one or two parameters: evaluate the prior times the likelihood at many points, and scale the values so that they add up to 1.
+The posteriors so far had a formula. Most posteriors do not. A grid computes any posterior of one or two parameters. Evaluate the prior times the likelihood at many points, and scale the values so that they add up to 1.
 
 ## One parameter
 
@@ -65,15 +65,16 @@ Beyond $z = 0.1$ the law of Hubble needs a correction, and the supernovae measur
 $$ d_L = \frac{cz}{H_0} \left[ 1 + \frac{1 - q_0}{2}\, z - \frac{1 - q_0 - 3q_0^2 + j_0}{6}\, z^2 \right] . $$ {#eq:bay-dl}
 Here $q_0$ is the deceleration of the expansion today; a negative $q_0$ means that the expansion speeds up. The next term holds the jerk $j_0$, which the program fixes at 1, its value in the standard model of cosmology. The test `TestMu70` compares the series with the exact distance of that model. Out to $z = 0.5$ it is within 0.007 of a magnitude, or 0.3 percent in distance. So the grid uses the 955 supernovae below $z = 0.5$: 761 from DES and the 194 nearby ones.
 
-DES prints for each supernova the distance modulus $y_i = m_i - M_{70}$, with $M_{70} = -19.3232$, the absolute magnitude that makes $H_0 = 70$. Write @eq:bay-modulus with @eq:bay-dl and split off $H_0$:
+DES prints for each supernova the distance modulus $y_i = m_i - M_{70}$, where $m_i$ is its corrected peak magnitude. The release says that these moduli assume $H_0 = 70$, and the difference of two columns of its file gives $M_{70} = -19.3232$. Write @eq:bay-modulus with @eq:bay-dl and split off $H_0$:
 $$ y_i = 5 \log_{10} d_L(z_i;\, 70,\, q_0) + 25 + \Delta , \qquad \Delta = M - M_{70} - 5 \log_{10} \frac{H_0}{70} . $$ {#eq:bay-offset}
 Here $d_L(z;\, 70,\, q_0)$ is @eq:bay-dl with $H_0 = 70$, in megaparsecs. The offset $\Delta$ holds $M$ and $H_0$ together, and the supernovae fix only $\Delta$, as the chapter's opening found.
 
-Each $y_i$ has the uncertainty $u_i$ that DES prints. It holds the error of the measurement, the scatter of supernovae about the standard candle, and the chance that the object is not of type Ia. Take each $y_i$ as Gaussian about the model, with a flat prior in $\Delta$ and in $q_0$. Then the log of the posterior is $-\chi^2/2$, as in @eq:lik-chi2:
+Each $y_i$ has the uncertainty $u_i$ that DES prints. It holds the measurement error, the scatter of supernovae about the standard candle, and the chance that the object is not of type Ia. Take each $y_i$ as Gaussian about the model, with a flat prior in $\Delta$ and in $q_0$. Then the log of the posterior is $-\chi^2/2$, as in @eq:lik-chi2:
 
 ```go file=examples/F6/posterior/posterior.go region=model
-// C is the speed of light in km/s; M70 is the absolute magnitude for which DES-SN5YR
-// prints its distance moduli, the one that makes H0 = 70 km/s/Mpc.
+// C is the speed of light in km/s. M70 is the absolute magnitude that DES-SN5YR subtracts
+// from each corrected peak magnitude: mB_corr - MU in its metadata file, the same for every
+// supernova. The release says that its moduli assume H0 = 70 km/s/Mpc.
 const (
     C   = 299792.458
     M70 = -19.3232
@@ -144,7 +145,7 @@ func Posterior2(logPost func(x, y float64) float64, xlo, xhi float64, nx int,
 }
 ```
 
-The test `TestSimulated` first replaces each modulus by a simulated one, at the redshift and with the uncertainty of the real supernova, about $\Delta = 0.03$ and $q_0 = -0.45$. The grid finds both within three standard deviations. Then `TestDES` runs on the real moduli:
+The test `TestSimulated` first replaces each modulus by a simulated one, with $\Delta = 0.03$ and $q_0 = -0.45$. Each simulated supernova keeps the redshift and the uncertainty of the real one. The grid finds both within three standard deviations. Then `TestDES` runs on the real moduli:
 
 | Quantity | Value |
 | --- | --- |
@@ -158,12 +159,12 @@ The test `TestSimulated` first replaces each modulus by a simulated one, at the 
 @fig:bay-grid2 shows the posterior. The deceleration lies more than 16 standard deviations below zero: the expansion speeds up. That was the discovery of 1998 from the supernovae [@riess1998; @perlmutter1999]. Here it holds with the statistical uncertainties only, and with the jerk fixed. The value of $\chi^2$ is 0.90 times its number of degrees of freedom. That is low by about two of its standard deviations, $\sqrt{2/953} = 0.046$, so the printed $u_i$ are, if anything, a little generous.
 
 ::: figure fig:bay-grid2 {fig=f6-04-grid2 width=1}
-The posterior of the offset $\Delta$ of the moduli and the deceleration $q_0$, from the 955 supernovae of DES-SN5YR below $z = 0.5$, on a grid of 128 by 120 cells with flat priors. The two closed curves enclose 68 percent (inner) and 95 percent (outer) of the posterior; the dot is the mode. The curves above and to the right are the posteriors of $\Delta$ and of $q_0$ alone, the sums of the grid over the other parameter: $\Delta = 0.032 \pm 0.008$ and $q_0 = -0.449 \pm 0.027$.
+The posterior of the offset $\Delta$ of the moduli and the deceleration $q_0$, from the 955 supernovae of DES-SN5YR below $z = 0.5$, on a grid of 128 by 120 cells with flat priors. The two closed curves enclose 68 percent (inner) and 95 percent (outer) of the posterior; the dot is the mode. The curves above and to the right are the posteriors of $\Delta$ and of $q_0$ by themselves, the sums of the grid over the other parameter: $\Delta = 0.032 \pm 0.008$ and $q_0 = -0.449 \pm 0.027$.
 :::
 
 The two parameters are correlated by 0.835, and the ovals lean. A larger $\Delta$ lifts every modulus by the same amount. A larger $q_0$ lowers the distant moduli and leaves the near ones almost where they were. The distant supernovae fix the sum of the two effects, so a larger $\Delta$ goes with a larger $q_0$.
 
-The nearby supernovae hardly see $q_0$. A change of $q_0$ by 1 moves the modulus at $z = 0.1$ by 0.11 magnitude, about the scatter of one supernova. On the 197 supernovae below $z = 0.1$ alone, the posterior of $q_0$ still reaches the edges of a grid from $-1.5$ to $0.5$, and `TestDES` checks that. Near supernovae measure $\Delta$, and far ones measure $q_0$.
+The nearby supernovae hardly see $q_0$. A change of $q_0$ by 1 moves the modulus at $z = 0.1$ by 0.11 magnitude, about the scatter of one supernova. With only the 197 supernovae below $z = 0.1$, the posterior of $q_0$ still reaches the edges of a grid from $-1.5$ to $0.5$. `TestDES` checks that. Near supernovae measure $\Delta$, and far ones measure $q_0$.
 
 ## The cost in many dimensions
 

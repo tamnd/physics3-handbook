@@ -26,11 +26,11 @@ When the parameter has only two values, the integral of @eq:bay-theorem is a sum
 ::: example ex:bay-twelve (The posterior of a Poisson mean)
 A counter records 12 counts in a run. Take a prior that is flat in the mean $\mu$ for $\mu > 0$. Find the posterior, its mean, mode and median, and the probability that $\mu$ lies above 15.
 
-*Estimate.* The likelihood of Chapter 2 peaks at 12 and has the width $\sqrt{12} \approx 3.5$ (@sec:lik-intervals). A flat prior leaves its shape alone. So the posterior should sit near 12 and spread by about 3.5. A value of 15 lies less than one width above the peak, so between a fifth and a third of the posterior should lie beyond it.
+*Estimate.* The likelihood of Chapter 2 peaks at 12 and has the width $\sqrt{12} \approx 3.5$ (@sec:lik-intervals). A flat prior does not change its shape. So the posterior should sit near 12 and spread by about 3.5. A value of 15 lies less than one width above the peak, so a fifth to a third of the posterior should lie beyond it.
 
 *Solve.* The likelihood is $L(\mu) = \mu^{12} e^{-\mu}/12!$, and the prior is a constant. By @eq:bay-proportional the posterior is proportional to $\mu^{12} e^{-\mu}$. Its area is $\int_0^\infty \mu^{12} e^{-\mu}\,\mathrm{d}\mu = 12!$, so
 $$ p(\mu \mid 12) = \frac{\mu^{12} e^{-\mu}}{12!} . $$ {#eq:bay-gamma}
-A density proportional to $\mu^{a-1} e^{-b\mu}$ is called a gamma density of shape $a$ and rate $b$, and this one has $a = 13$ and $b = 1$. Its mean is 13, and its standard deviation is $\sqrt{13} = 3.61$ (@exr:bay-gamma). Its mode, the highest point, is at 12, and its median is 12.67. The area above 15 is
+A density proportional to $\mu^{a-1} e^{-b\mu}$ is called a gamma density of shape $a$ and rate $b$. This one has $a = 13$ and $b = 1$. Its mean is 13, and its standard deviation is $\sqrt{13} = 3.61$ (@exr:bay-gamma). Its mode, the highest point, is at 12, and its median is 12.67. The area above 15 is
 $$ P(\mu > 15 \mid 12) = \int_{15}^{\infty} \frac{\mu^{12} e^{-\mu}}{12!}\, \mathrm{d}\mu = 0.268 . $$
 
 *Check.* Integrate by parts twelve times and the area above 15 becomes $\sum_{k=0}^{12} e^{-15}\, 15^k/k!$. That is the probability of at most 12 counts for a Poisson mean of 15, which is also 0.268. The Go function `Posterior` of @sec:bay-grid computes the same posterior on 4000 cells from 0 to 40. Its test finds the mean 13 and the standard deviation $\sqrt{13}$ to within $10^{-4}$, and the median 12.668.

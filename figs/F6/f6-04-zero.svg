@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.17pt" height="135.57pt" viewBox="0 0 374.17 135.57">
-<!-- figure f6-04-zero from figs/F6/f6-04-zero.py, function zero; no label -->
-<metadata id="m3-figure">{"name": "f6-04-zero", "source": "figs/F6/f6-04-zero.py", "function": "zero", "labels": [], "sha256": "cd7a8cc009f2993ff71321d8009f327a1bbbbea1dbb64d01d755094456bf3f36", "alt": "A graph of probability density from 0 to 1.5 against the mean mu from 0 to 5. A solid curve falls from 1 at mu = 0 to almost nothing at 5; the area under it from 0 to 3 is shaded, and a vertical line marks 3.00. A dashed curve comes down from above the top of the graph near mu = 0, crosses the solid curve near 0.3, and stays below it; a dashed vertical line marks 1.92."}</metadata>
+<!-- figure f6-04-zero from figs/F6/f6-04-zero.py, function zero; fig:bay-zero -->
+<metadata id="m3-figure">{"name": "f6-04-zero", "source": "figs/F6/f6-04-zero.py", "function": "zero", "labels": ["fig:bay-zero"], "sha256": "cd7a8cc009f2993ff71321d8009f327a1bbbbea1dbb64d01d755094456bf3f36", "alt": "A graph of probability density from 0 to 1.5 against the mean mu from 0 to 5. A solid curve falls from 1 at mu = 0 to almost nothing at 5; the area under it from 0 to 3 is shaded, and a vertical line marks 3.00. A dashed curve comes down from above the top of the graph near mu = 0, crosses the solid curve near 0.3, and stays below it; a dashed vertical line marks 1.92."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

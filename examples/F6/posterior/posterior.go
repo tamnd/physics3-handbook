@@ -274,8 +274,9 @@ func ReadSN(path string, zmax float64) ([]SN, error) {
 }
 
 // region model
-// C is the speed of light in km/s; M70 is the absolute magnitude for which DES-SN5YR
-// prints its distance moduli, the one that makes H0 = 70 km/s/Mpc.
+// C is the speed of light in km/s. M70 is the absolute magnitude that DES-SN5YR subtracts
+// from each corrected peak magnitude: mB_corr - MU in its metadata file, the same for every
+// supernova. The release says that its moduli assume H0 = 70 km/s/Mpc.
 const (
 	C   = 299792.458
 	M70 = -19.3232

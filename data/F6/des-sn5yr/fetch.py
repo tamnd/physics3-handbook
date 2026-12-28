@@ -11,8 +11,9 @@ What the script does (standard library only):
 - extract/hd.csv is the Hubble diagram as it is in the zip, byte for byte: the columns CID, IDSURVEY, zCMB, zHD,
   zHEL, MU, MUERR_FINAL.
 - extract/conditions.json gives the source and the counts by survey, and M70: the standardised peak magnitude
-  mB_corr minus MU, read from the file DES-SN5YR_HD+MetaData.csv of the zip. It is the same for every supernova,
-  because the release computes MU = mB_corr - M70 with the absolute magnitude M70 that makes H0 = 70 km/s/Mpc.
+  mB_corr minus MU, read from the file DES-SN5YR_HD+MetaData.csv of the zip and averaged over its 1829 rows.
+  It is the same for every supernova to 0.0001: the README of 4_DISTANCES_COVMAT defines MU as mB_corr minus one
+  absolute magnitude, and says that the distances assume H0 = 70 km/s/Mpc. The release does not print M70.
 
 The covariance of the moduli with the systematic uncertainties (STAT+SYS, 16 MB compressed) is not kept: the
 chapters that use this extract use the uncertainty MUERR_FINAL of each supernova alone.

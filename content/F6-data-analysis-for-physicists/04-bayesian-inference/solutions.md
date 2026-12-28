@@ -49,7 +49,7 @@ title: Solutions
 (b) By @eq:prb-bayes with @eq:prb-total,
 $$ P(\text{none} \mid 12) = \frac{0.5 \times 9.43 \times 10^{-4}}{0.5 \times 9.43 \times 10^{-4} + 0.5 \times 0.114} = 0.0082 . $$
 
-(c) With the prior 0.99 for no signal and 0.01 for the signal, the numerator is $9.34 \times 10^{-4}$ and the second term $1.14 \times 10^{-3}$. Then $P(\text{none} \mid 12) = 0.45$. The same 12 events leave an unlikely signal nearly as probable as not.
+(c) Give no signal the prior 0.99 and the signal 0.01. Then the numerator is $9.34 \times 10^{-4}$ and the second term $1.14 \times 10^{-3}$. Then $P(\text{none} \mid 12) = 0.45$. The same 12 events leave an unlikely signal nearly as probable as not.
 
 (d) The tail 0.00137 is $P(k \ge 12 \mid \text{none})$. It is a probability of data, and it holds counts of 13 and more that were not seen. The probability of no signal needs a prior and an alternative hypothesis, and with them it ranges from 0.008 to 0.45 here. Mixing the two is the transposed conditional of @sec:prb-rules.
 :::
@@ -82,6 +82,10 @@ $$ P(\text{none} \mid 12) = \frac{0.5 \times 9.43 \times 10^{-4}}{0.5 \times 9.4
 
 ::: answer exr:bay-jeffreys
 (a) $I(\mu) = 1/\mu$. (b) $\tau^{-3/2}$. (c) $\sqrt{I}$ changes with the variable as a density does.
+:::
+
+::: hint exr:bay-jeffreys
+For (a), $I(\mu)$ is minus the mean of $\mathrm{d}^2 \ln L/\mathrm{d}\mu^2$, so take the mean over $k$ of the second derivative. For (b), differentiate $\ln L$ twice in $\tau$ with the chain rule. One term holds $\mathrm{d}\ln L/\mathrm{d}\mu = k/\mu - 1$, whose mean is zero. For (c), a density picks up the factor $|\mathrm{d}\mu/\mathrm{d}\tau|$ when the variable changes.
 :::
 
 ::: solution exr:bay-jeffreys

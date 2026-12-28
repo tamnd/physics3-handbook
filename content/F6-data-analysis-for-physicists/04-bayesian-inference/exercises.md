@@ -9,7 +9,7 @@ Return to your predictions at the start of the chapter. (a) Look at @fig:bay-pri
 :::
 
 ::: exercise exr:bay-signal {level=2 kind=computation}
-Chapter 1 found 12 events in a window where the background alone gives the mean 4.2, and the probability of 12 or more from the background was 0.00137 (@sec:prb-poisson). Compare two hypotheses: no signal, so that $\mu = 4.2$, and a signal of 8 events on top, so that $\mu = 12.2$. (a) Compute $P(12 \mid \mu)$ for both. (b) Before the data, you give the signal the probability 0.5. What is the probability that there is no signal, given the 12 events? (c) Repeat with the probability 0.01 for the signal, for a search with no reason to expect it. (d) Why is neither answer the tail probability 0.00137?
+Chapter 1 found 12 events in a window where the background by itself gives the mean 4.2, and the probability of 12 or more from the background was 0.00137 (@sec:prb-poisson). Compare two hypotheses: no signal, so that $\mu = 4.2$, and a signal of 8 events on top, so that $\mu = 12.2$. (a) Compute $P(12 \mid \mu)$ for both. (b) Before the data, you give the signal the probability 0.5. What is the probability that there is no signal, given the 12 events? (c) Repeat with the probability 0.01 for the signal, for a search with no reason to expect it. (d) Why is neither answer the tail probability 0.00137?
 :::
 
 ::: exercise exr:bay-gamma {level=2 kind=derivation}
