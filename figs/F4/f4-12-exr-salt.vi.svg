@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.19pt" height="156.43pt" viewBox="0 0 134.19 156.43">
 <!-- figure f4-12-exr-salt from figs/F4/f4-12-exr-salt.py, function salt; fig:tns-exr-salt -->
-<metadata id="m3-figure">{"name": "f4-12-exr-salt", "source": "figs/F4/f4-12-exr-salt.py", "function": "salt", "labels": ["fig:tns-exr-salt"], "sha256": "f7151fd117e7e4d12582fd3c6f21b74d26251d1199168e3794d249d869c154c7", "sidecar": "d5854b898007975d7fe4a8b1538b7de76153f1c493734fd6be4d2ad2fb58fa20", "alt": "A cube drawn in perspective with dots on its three faces in view, filled and hollow by turns, like the ions of sodium and chlorine in salt. Three arrows x1, x2 and x3 start at a top corner and run along the edges: x1 to the right, x2 back into the page and x3 up. An upright dashed line through the middle of the top face is the axis of a quarter turn, shown by a curved arrow round it marked 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-exr-salt", "source": "figs/F4/f4-12-exr-salt.py", "function": "salt", "labels": ["fig:tns-exr-salt"], "sha256": "3afdefea7e24b3a92451baad084b46c4f0d968f46164ed68a647babc127911f4", "sidecar": "d5854b898007975d7fe4a8b1538b7de76153f1c493734fd6be4d2ad2fb58fa20", "alt": "A cube drawn in perspective with dots on its three faces in view, filled and hollow by turns, like the ions of sodium and chlorine in salt. Three arrows x1, x2 and x3 start at a top corner and run along the edges: x1 to the right, x2 back into the page and x3 up. An upright dashed line through the middle of the top face is the axis of a quarter turn, shown by a curved arrow round it marked 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

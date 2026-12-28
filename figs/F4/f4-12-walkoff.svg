@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.52pt" height="78.8pt" viewBox="0 0 207.52 78.8">
 <!-- figure f4-12-walkoff from figs/F4/f4-12-walkoff.py, function walkoff; fig:tns-walkoff -->
-<metadata id="m3-figure">{"name": "f4-12-walkoff", "source": "figs/F4/f4-12-walkoff.py", "function": "walkoff", "labels": ["fig:tns-walkoff"], "sha256": "cb65303af4ca81d272fd019613427d0abce2efc83ed8c920ba83d7fe8a70a09b", "alt": "The axis of a calcite crystal is a dashed line across. From a point on it, the wave vector k points up to the right at 45 degrees, and D points up to the left at right angles to k. E points up to the left too, 6.23 degrees nearer the axis than D. The highlighted energy flow S points up to the right, 6.23 degrees farther from the axis than k, at right angles to E."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-walkoff", "source": "figs/F4/f4-12-walkoff.py", "function": "walkoff", "labels": ["fig:tns-walkoff"], "sha256": "5391a0f95e4de6a11cd86ee8f93c51451b200a40187346716fef069e345e076d", "alt": "The axis of a calcite crystal is a dashed line across. From a point on it, the wave vector k points up to the right at 45 degrees, and D points up to the left at right angles to k. E points up to the left too, 6.23 degrees nearer the axis than D. The highlighted energy flow S points up to the right, 6.23 degrees farther from the axis than k, at right angles to E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.38pt" height="122.16pt" viewBox="0 0 374.38 122.16">
 <!-- figure f4-12-spin from figs/F4/f4-12-spin.py, function spins; fig:tns-spin -->
-<metadata id="m3-figure">{"name": "f4-12-spin", "source": "figs/F4/f4-12-spin.py", "function": "spins", "labels": ["fig:tns-spin"], "sha256": "d6ed42affd5677598ca0833ee8a67e208e975bfcd1504dd61c431e29f2d089e0", "sidecar": "d8028550a5d4458847522cb0cf378c82f3c0506253f82d73a1e96c3bd65f73fd", "alt": "Two drawings of the phone seen face on, its long edge across. (a) The spin omega is an arrow along the long edge from the centre, and the highlighted angular momentum L lies along it. (b) The spin is along the diagonal of the face, 25.9 degrees above the long edge. L points more steeply, 63.9 degrees above the long edge, 38.0 degrees away from the spin, toward the short edge."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-spin", "source": "figs/F4/f4-12-spin.py", "function": "spins", "labels": ["fig:tns-spin"], "sha256": "4f9a171f697c612e4c4ffc0c7613ffe65cb25ecb408df44722d3921690ffe4a4", "sidecar": "d8028550a5d4458847522cb0cf378c82f3c0506253f82d73a1e96c3bd65f73fd", "alt": "Two drawings of the phone seen face on, its long edge across. (a) The spin omega is an arrow along the long edge from the centre, and the highlighted angular momentum L lies along it. (b) The spin is along the diagonal of the face, 25.9 degrees above the long edge. L points more steeply, 63.9 degrees above the long edge, 38.0 degrees away from the spin, toward the short edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
