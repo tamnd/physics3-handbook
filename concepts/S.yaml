@@ -819,3 +819,21 @@
     vi: con lắc thử đạn
   home: S15/07-momentum-is-conserved/07-mom-ballistic-pendulum
   prerequisites: [perfectly-inelastic-collision-s15, conservation-of-mechanical-energy-s15]
+- id: centre-of-mass-s15
+  term:
+    en: centre of mass
+    vi: khối tâm
+  home: S15/08-centre-of-mass-motion/01-cmo-finding
+  prerequisites: [mass-s14]
+- id: motion-of-the-centre-of-mass
+  term:
+    en: motion of the centre of mass
+    vi: chuyển động của khối tâm
+  home: S15/08-centre-of-mass-motion/02-cmo-motion
+  prerequisites: [centre-of-mass-s15, momentum-s15, conservation-of-momentum-s15]
+- id: centre-of-gravity-s15
+  term:
+    en: centre of gravity
+    vi: trọng tâm
+  home: S15/08-centre-of-mass-motion/03-cmo-balance
+  prerequisites: [centre-of-mass-s15, weight-s14]
