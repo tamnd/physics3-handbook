@@ -5660,6 +5660,9 @@ symbols:
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
     local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the current gain of a bipolar transistor, $I_\mathrm{C}/I_\mathrm{B}$'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the strength of a small extra term $-\beta/r^3$ in $U$'
@@ -12109,6 +12112,10 @@ symbols:
     meaning: 'the current through a diode, from anode to cathode'
     concept: diode
     volume: E2
+    local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the drain current of a MOSFET'
   - latex: 'V_\mathrm{D}'
     macro: 'V_\mathrm{D}'
     meaning: 'the voltage of a diode, anode minus cathode'
@@ -12124,6 +12131,10 @@ symbols:
     meaning: 'the saturation current of a diode'
     concept: diode
     volume: E2
+    local:
+      # E2 chapter 4, Transistors
+      - scope: E2/04-transistors
+        meaning: 'the saturation current of a transistor'
   - latex: 'V_\mathrm{T}'
     macro: 'V_\mathrm{T}'
     meaning: 'the thermal voltage, $k_\mathrm{B}T/e$'
@@ -12162,6 +12173,57 @@ symbols:
     macro: 'I_\mathrm{ph}'
     meaning: 'the current that light frees in a photodiode'
     concept: photodiode
+    volume: E2
+  # E2 Electronics, chapter 4
+  - latex: 'I_\mathrm{B}'
+    macro: 'I_\mathrm{B}'
+    meaning: 'the base current of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'I_\mathrm{C}'
+    macro: 'I_\mathrm{C}'
+    meaning: 'the collector current of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'I_\mathrm{E}'
+    macro: 'I_\mathrm{E}'
+    meaning: 'the emitter current of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{BE}'
+    macro: 'V_\mathrm{BE}'
+    meaning: 'the voltage from the base to the emitter of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{CE}'
+    macro: 'V_\mathrm{CE}'
+    meaning: 'the voltage from the collector to the emitter of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{A}'
+    macro: 'V_\mathrm{A}'
+    meaning: 'the Early voltage of a bipolar transistor'
+    concept: bipolar-junction-transistor
+    volume: E2
+  - latex: 'V_\mathrm{GS}'
+    macro: 'V_\mathrm{GS}'
+    meaning: 'the voltage from the gate to the source of a MOSFET'
+    concept: mosfet
+    volume: E2
+  - latex: 'V_\mathrm{DS}'
+    macro: 'V_\mathrm{DS}'
+    meaning: 'the voltage from the drain to the source of a MOSFET'
+    concept: mosfet
+    volume: E2
+  - latex: 'R_\mathrm{on}'
+    macro: 'R_\mathrm{on}'
+    meaning: 'the resistance of the channel of a MOSFET that is on'
+    concept: mosfet
+    volume: E2
+  - latex: 'V_\mathrm{th}'
+    macro: 'V_\mathrm{th}'
+    meaning: 'the threshold voltage of a MOSFET'
+    concept: threshold-voltage
     volume: E2
   # Q2 chapter 5, The formalism
   - latex: '\lvert\psi\rangle'

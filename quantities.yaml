@@ -8206,6 +8206,71 @@
   dim: I
   unit: A
   home: E2/03-diodes
+- symbol: 'I_\mathrm{B}'
+  name: base current of a bipolar transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{C}'
+  name: collector current of a bipolar transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{E}'
+  name: emitter current of a bipolar transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{BE}'
+  name: voltage from the base to the emitter of a bipolar transistor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{CE}'
+  name: voltage from the collector to the emitter of a bipolar transistor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{A}'
+  name: Early voltage of a bipolar transistor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{GS}'
+  name: voltage from the gate to the source of a MOSFET
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{DS}'
+  name: voltage from the drain to the source of a MOSFET
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: 'R_\mathrm{on}'
+  name: resistance of the channel of a MOSFET that is on
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E2/04-transistors
+- symbol: 'V_\mathrm{th}'
+  name: threshold voltage of a MOSFET
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E2/04-transistors
+- symbol: '\beta'
+  name: current gain of a bipolar transistor
+  dim: 1
+  unit: 1
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{D}'
+  name: drain current of a MOSFET
+  dim: I
+  unit: A
+  home: E2/04-transistors
+- symbol: 'I_\mathrm{S}'
+  name: saturation current of a transistor
+  dim: I
+  unit: A
+  home: E2/04-transistors
 - symbol: 'T_0'
   name: tick of a light clock in its own frame
   dim: T

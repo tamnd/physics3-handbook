@@ -6809,3 +6809,104 @@ entries:
     vi: pin mặt trời
     home: E2
     source: common use
+  # E2, chapter 4
+  - en: transistor
+    vi: tranzito
+    home: E2
+    source: university textbooks
+    note: E1 uses the same word
+  - en: bipolar transistor
+    vi: tranzito lưỡng cực
+    home: E2
+    source: university textbooks
+    note: also BJT
+  - en: emitter
+    vi: cực phát
+    home: E2
+    source: university textbooks
+    note: the terminal E of a bipolar transistor
+  - en: base (of a transistor)
+    vi: cực gốc
+    home: E2
+    source: university textbooks
+    note: the terminal B; some books say cực bazơ
+  - en: collector
+    vi: cực góp
+    home: E2
+    source: university textbooks
+    note: the terminal C; some books say cực colectơ
+  - en: current gain
+    vi: hệ số khuếch đại dòng điện
+    home: E2
+    source: university textbooks
+    note: beta or h_FE of a bipolar transistor
+  - en: active region
+    vi: vùng tích cực
+    home: E2
+    source: university textbooks
+    note: also vùng khuếch đại
+  - en: cut-off
+    vi: vùng ngắt
+    home: E2
+    source: university textbooks
+    note: the transistor carries no current
+  - en: saturation (of a transistor)
+    vi: bão hoà
+    home: E2
+    source: university textbooks
+    note: both junctions forward biased; the switch is fully on
+  - en: Early voltage
+    vi: điện áp Early
+    home: E2
+    source: university textbooks
+    note: after James Early
+  - en: field-effect transistor
+    vi: tranzito hiệu ứng trường
+    home: E2
+    source: university textbooks
+    note: also FET
+  - en: MOSFET
+    vi: MOSFET
+    home: E2
+    source: university textbooks
+    note: the English abbreviation is kept
+    kept: true
+  - en: gate
+    vi: cực cổng
+    home: E2
+    source: university textbooks
+    note: the terminal G of a field-effect transistor
+  - en: source (of a field-effect transistor)
+    vi: cực nguồn
+    home: E2
+    source: university textbooks
+    note: the terminal S
+  - en: drain
+    vi: cực máng
+    home: E2
+    source: university textbooks
+    note: the terminal D of a field-effect transistor
+  - en: threshold voltage
+    vi: điện áp ngưỡng
+    home: E2
+    source: university textbooks
+  - en: on resistance
+    vi: điện trở khi mở
+    home: E2
+    source: translation of the English term
+    note: the resistance of the channel of a MOSFET that is on
+  - en: flyback diode
+    vi: điốt dập
+    home: E2
+    source: common use
+    note: a diode across a coil; also điốt dập xung or điốt chống ngược
+  - en: relay
+    vi: rơle
+    home: E2
+    source: university textbooks
+    note: E1 uses the same word
+  - en: body diode
+    vi: điốt thân
+    home: E2
+    source: translation of the English term
+    note: the diode between the body and the drain of a MOSFET
