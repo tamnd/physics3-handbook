@@ -197,7 +197,7 @@ The integrand $y\sqrt{1 + y'^2}$ is the one of the hanging chain with no multipl
 :::
 
 ::: answer exr:var-huygens-clock
-(b) $R = \qty{0.248}{m}$ and $4R = \qty{0.994}{m}$. (c) About \qty{660}{s}, 11 minutes a day.
+(b) $R = \qty{0.248}{m}$ and $4R = \qty{0.994}{m}$. (c) About \qty{650}{s}, 11 minutes a day.
 :::
 
 ::: solution exr:var-huygens-clock
@@ -205,7 +205,7 @@ The integrand $y\sqrt{1 + y'^2}$ is the one of the hanging chain with no multipl
 
 (b) $4\pi\sqrt{R/g} = \qty{2.0}{s}$ gives $R = g/4\pi^2 = \qty{0.248}{m}$, and $4R = \qty{0.994}{m}$, the length of the seconds pendulum.
 
-(c) With $\theta_0 = 20^\circ = 0.349$ the period is longer by the factor $1 + 0.349^2/16 = 1.0076$. In a day of \qty{86400}{s} that is \qty{658}{s}, about 11 minutes. The cycloid clock keeps its rate whatever the swing.
+(c) With $\theta_0 = 20^\circ = 0.349$ the period is longer by the factor $1 + 0.349^2/16 = 1.0076$. In a day of \qty{86400}{s} the clock counts only $86400/1.0076$ periods, so it loses $86400\times(1 - 1/1.0076) = \qty{653}{s}$, about 11 minutes. The cycloid clock keeps its rate whatever the swing.
 :::
 
 ::: hint exr:var-huygens-clock
@@ -237,7 +237,7 @@ A full period is four times the time from an end of the swing to the bottom.
 
 (c) A parabola of that length sags \qty{4.0004}{m}, more by less than half a millimetre.
 
-(d) Here $x/a$ is at most $0.08$. The catenary $a\cosh(x/a)$ differs from $a + x^2/2a$ by the term $x^4/24a^3$, a few parts in a million of the sag. For the chain of @ex:var-chain $x/a$ reaches $1.35$, and that term is not small.
+(d) Here $x/a$ is at most $0.08$. The catenary $a\cosh(x/a)$ differs from $a + x^2/2a$ by the term $x^4/24a^3$, about \qty{2}{mm} at the ends of the span, or one part in 2000 of the sag. For the chain of @ex:var-chain $x/a$ reaches $1.35$, and that term is not small.
 :::
 
 ::: answer exr:var-short-chain

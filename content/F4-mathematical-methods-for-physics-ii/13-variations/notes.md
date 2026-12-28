@@ -21,7 +21,7 @@ Legendre asked in 1786 how to tell a minimum from a maximum, and found the condi
 :::
 
 ::: note {for=history}
-Galileo thought that a hanging chain is nearly a parabola [@galileo1638]. In 1669 Joachim Jungius showed by measurement that it is not, and in 1690 Jacob Bernoulli asked for its true shape. Leibniz, Huygens and Johann Bernoulli answered in the next year, all three with the catenary. The isoperimetric problem is far older: the legend of Dido, who was given as much land as an oxhide could enclose and cut it into a thin strip, tells it. The proof that the circle is best had to wait for the nineteenth century.
+Galileo thought that a hanging chain is nearly a parabola [@galileo1638]. Joachim Jungius showed by measurement that it is not, in a work printed in 1669, after his death. In 1690 Jacob Bernoulli asked for its true shape. Leibniz, Huygens and Johann Bernoulli answered in the next year, all three with the catenary. The isoperimetric problem is far older: the legend of Dido, who was given as much land as an oxhide could enclose and cut it into a thin strip, tells it. The proof that the circle is best had to wait for the nineteenth century.
 :::
 
 ## Where it goes

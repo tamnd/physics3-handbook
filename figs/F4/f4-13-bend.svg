@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.97pt" height="156.57pt" viewBox="0 0 379.97 156.57">
 <!-- figure f4-13-bend from figs/F4/f4-13-bend.py, function bend; fig:var-bend -->
-<metadata id="m3-figure">{"name": "f4-13-bend", "source": "figs/F4/f4-13-bend.py", "function": "bend", "labels": ["fig:var-bend"], "sha256": "92a759c8c16125df5dc2419fb9a37d212216a107af981d3325985ef6ecad4a45", "alt": "(a) The straight ramp from the start down to the end, 2 metres along and 1 metre lower, with four smooth bent tracks between the same ends: two bowed below the ramp by 0.10 and 0.20 metres at the middle, and two bowed above it by the same amounts. (b) A graph of the extra length in millimetres against the bend epsilon from minus 0.30 to 0.30 metres. It is a parabola that touches zero at epsilon = 0 with a level bottom, and reaches about 80 millimetres at the ends. The exact curve and the dashed estimate 0.883 epsilon squared lie on top of each other. Dots mark 8.83 millimetres at 0.10 metres and 35.3 at 0.20."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-bend", "source": "figs/F4/f4-13-bend.py", "function": "bend", "labels": ["fig:var-bend"], "sha256": "f8d85e3ad51de7e183014d956f527471bb7bcba59b0afebb33344a25a5167555", "alt": "(a) The straight ramp from the start down to the end, 2 metres along and 1 metre lower, with four smooth bent tracks between the same ends: two bowed below the ramp by 0.10 and 0.20 metres at the middle, and two bowed above it by the same amounts. (b) A graph of the extra length in millimetres against the bend epsilon from minus 0.30 to 0.30 metres. It is a parabola that touches zero at epsilon = 0 with a level bottom, and reaches about 80 millimetres at the ends. The exact curve and the dashed estimate 0.883 epsilon squared lie on top of each other. Dots mark 8.83 millimetres at 0.10 metres and 35.3 at 0.20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,16 +126,16 @@
 <path fill="#1f2328" d="M 6.46 27.16 C 6.46 26.06 5.58 25.17 4.48 25.17 C 3.38 25.17 2.49 26.06 2.49 27.16 C 2.49 28.26 3.38 29.14 4.48 29.14 C 5.58 29.14 6.46 28.26 6.46 27.16 Z M 6.46 27.16 "/>
 <path fill="#1f2328" d="M 172.24 110.02 C 172.24 108.92 171.35 108.03 170.25 108.03 C 169.15 108.03 168.26 108.92 168.26 110.02 C 168.26 111.11 169.15 112 170.25 112 C 171.35 112 172.24 111.11 172.24 110.02 Z M 172.24 110.02 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="73.024" y="94.799"/>
+<use xlink:href="#glyph-0-0" x="46.619" y="90.078"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="78.979" y="94.799"/>
+<use xlink:href="#glyph-0-1" x="52.574" y="90.078"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="87.259" y="94.799"/>
-<use xlink:href="#glyph-0-3" x="91.417" y="94.799"/>
-<use xlink:href="#glyph-0-4" x="93.384" y="94.799"/>
-<use xlink:href="#glyph-0-2" x="97.542" y="94.799"/>
+<use xlink:href="#glyph-0-2" x="60.854" y="90.078"/>
+<use xlink:href="#glyph-0-3" x="65.012" y="90.078"/>
+<use xlink:href="#glyph-0-4" x="66.979" y="90.078"/>
+<use xlink:href="#glyph-0-2" x="71.137" y="90.078"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="90.185" y="48.006"/>

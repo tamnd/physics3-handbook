@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.63pt" height="185.91pt" viewBox="0 0 249.63 185.91">
 <!-- figure f4-13-multiplier from figs/F4/f4-13-multiplier.py, function multiplier; fig:var-multiplier -->
-<metadata id="m3-figure">{"name": "f4-13-multiplier", "source": "figs/F4/f4-13-multiplier.py", "function": "multiplier", "labels": ["fig:var-multiplier"], "sha256": "73468f612a9f61f95f7e88a69d9220395abb257fb424e71cb6ed4a52ef3f1a56", "alt": "A graph with the radius r of a can across, 2 to 6 centimetres, and its height h up, 2 to 15 centimetres. Four curved contour lines of the area of metal, 200, 264, 340 and 420 square centimetres, run from the upper left to the lower right. A curve of the cans that hold 330 cubic centimetres falls steeply from the top. It touches the contour 264 at r = 3.74, h = 7.49, where two arrows, the gradients of the area and of the volume, point the same way. A second dot on the curve at r = 3.3 marks a can of the usual width."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-multiplier", "source": "figs/F4/f4-13-multiplier.py", "function": "multiplier", "labels": ["fig:var-multiplier"], "sha256": "6848c622c2058aa3cd2a2c4aa82d1ac05858aaf0069501fc3c00d87d531de024", "alt": "A graph with the radius r of a can across, 2 to 6 centimetres, and its height h up, 2 to 15 centimetres. Four curved contour lines of the area of metal, 200, 264, 340 and 420 square centimetres, run from the upper left to the lower right. A curve of the cans that hold 330 cubic centimetres falls steeply from the top. It touches the contour 264 at r = 3.74, h = 7.49, where two arrows, the gradients of the area and of the volume, point the same way. A second dot on the curve at r = 3.3 marks a can of the usual width."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -191,7 +191,7 @@
 <use xlink:href="#glyph-1-10" x="126.714" y="86.374"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="96.54" y="91.474"/>
-<use xlink:href="#glyph-1-11" x="101.768" y="91.474"/>
+<use xlink:href="#glyph-1-9" x="105.125" y="112.201"/>
+<use xlink:href="#glyph-1-11" x="110.353" y="112.201"/>
 </g>
 </svg>

@@ -62,6 +62,6 @@ def multiplier(c):
     c.arrow(p, p + 0.34 * u, color="ink", width=style.VECTOR)
     nrm = np.array([-u[1], u[0]])
     c.label(p + 0.62 * u, "\\nabla V", pos="right", gap=2, color="accent")
-    c.label(p + 0.3 * u + 0.02 * nrm, "\\nabla A", pos="above", gap=3)
+    c.label(p + 0.22 * u - 0.06 * nrm, "\\nabla A", pos="below right", gap=2)
     c.point(p, r=2.2)
     f.point(RU, HU, r=2.2)

@@ -48,7 +48,7 @@ def bend(a, b):
     a.path([(0, 0), (X, -1.0)], color="ink", width=style.CURVE)
     a.point((0, 0), r=2.0)
     a.point((X, -1.0), r=2.0)
-    a.label((1.0, -0.7), "\\varepsilon = 0.20", pos="below", gap=2.5)
+    a.label((0.9, -(0.45 + 0.2 * math.sin(0.45 * math.pi))), "\\varepsilon = 0.20", pos="below left", gap=3)
     a.label((1.0, -0.3), "\\varepsilon = -0.20", pos=63, gap=2.5)
     a.caption = "the ramp, bent"
 
