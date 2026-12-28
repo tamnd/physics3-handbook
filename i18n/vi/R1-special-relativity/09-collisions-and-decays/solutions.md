@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/09-collisions-and-decays/solutions.md
-source_hash: "544ce32d"
+source_hash: "efdbfa76"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,18 @@ reviewed_by: ""
 1. $E_\mathrm{cm} = \qty{2}{GeV}$. Toàn bộ năng lượng này đều dùng được: có thể tạo ra các hạt mới đứng yên với tổng khối lượng tới \qty{2}{GeV}/$c^2$.
 2. $E_a = \qty{10.938272}{GeV}$, nên $E_\mathrm{cm}^2 = 2 \times 0{,}938272^2 + 2 \times 10{,}938272 \times 0{,}938272 = 22{,}2869$ GeV², và $E_\mathrm{cm} = \qty{4.721}{GeV}$.
 3. Với bia cố định, các sản phẩm phải mang động lượng của chùm hạt, nên chúng chuyển động và có động năng. Trong một máy va chạm gồm hai chùm như nhau, tổng động lượng bằng không, và các sản phẩm có thể được tạo ra ở trạng thái đứng yên.
+:::
+
+::: answer chk:cld-compton
+1. Ở đây $E/mc^2 = 511/510{,}999 = 1{,}000$. Ở $90°$, $E' = 511/2 = \qty{255.5}{keV}$; ở $180°$, $E' = 511/3 = \qty{170.3}{keV}$.
+2. Chuẩn của một động lượng bốn chiều bằng $m^2c^2$ với mọi tốc độ và mọi hướng bay của hạt. Nó chỉ phụ thuộc vào khối lượng.
+3. Không. Photon và electron đứng yên có $(Mc^2)^2 = (E + mc^2)^2 - E^2 = (mc^2)^2 + 2Emc^2$, nên khối lượng bất biến của chúng lớn hơn $m$. Một electron duy nhất sau va chạm sẽ có khối lượng bất biến $m$, mà khối lượng bất biến được bảo toàn.
+:::
+
+::: answer chk:cld-peaks
+1. Theo @eq:cld-width, $\tau = \qty{6.582e-22}{MeV.s}/\qty{0.293}{MeV} = \qty{2.25e-21}{s}$.
+2. Không. Hạt J/ψ có độ rộng tự nhiên \qty{92.6}{keV}, nhỏ hơn 335 lần. Độ rộng \qty{31}{MeV} đến từ sai số của các động lượng mà máy dò đo.
+3. Một sai số chung nhân mọi khối lượng với cùng một hệ số. Khi đó một khối lượng gần \qty{9.5}{GeV} dịch đi nhiều gấp 17 lần so với hiệu \qty{0.56}{GeV}.
 :::
 
 ## Bài tập
@@ -169,4 +181,77 @@ $$
 tức là $1{,}1 \times 10^{20}$ eV. Các photon có năng lượng khác và đến từ các góc khác làm dịch ngưỡng này, nên đây chỉ là một ước lượng.
 
 (b) Một proton có năng lượng cao hơn mức này tạo ra pion khi va vào các photon của bức xạ phông, và mỗi lần như thế nó mất một phần năng lượng. Các proton có năng lượng cỡ đó không thể đến từ những nơi rất xa mà vẫn giữ nguyên năng lượng. Greisen, Zatsepin và Kuzmin đã tiên đoán giới hạn này năm 1966.
+:::
+
+::: answer exr:cld-cobalt-back
+$E' = \qty{209.81}{keV}$.
+:::
+
+::: solution exr:cld-cobalt-back
+Khi tán xạ ngược thẳng trở lại, $\theta = 180°$ và $1 - \cos\theta = 2$. Theo @eq:cld-compton-energy, $E' = E/(1 + 2E/mc^2)$. Ở đây $2E/mc^2 = 2 \times 1173{,}228/510{,}999 = 4{,}5919$, nên $E' = 1173{,}228/5{,}5919 = \qty{209.81}{keV}$.
+:::
+
+::: answer exr:cld-compton-edge
+(a) $K = \qty{477.33}{keV}$. (b) Ngược thẳng trở lại, ở $180°$.
+:::
+
+::: solution exr:cld-compton-edge
+(a) Electron nhận $K = E - E'$, lớn nhất khi $E'$ nhỏ nhất. Theo @eq:cld-compton-energy, $E'$ nhỏ nhất khi $1 - \cos\theta$ lớn nhất, tức là ở $\theta = 180°$. Khi đó $2E/mc^2 = 2 \times 661{,}657/510{,}999 = 2{,}58966$, nên $E' = 661{,}657/3{,}58966 = \qty{184.32}{keV}$ và $K = 661{,}657 - 184{,}32 = \qty{477.33}{keV}$. Phổ của caesium 137 có một mép sắc ở năng lượng này.
+
+(b) Photon bay ngược thẳng trở lại, còn electron bay thẳng về phía trước.
+:::
+
+::: answer exr:cld-inverse-compton
+(a) Như đề bài. (b) Như đề bài. (c) $x = 0{,}3569$ và $\varepsilon' = \qty{2.63}{GeV}$.
+:::
+
+::: hint exr:cld-inverse-compton
+Viết sự bảo toàn động lượng bốn chiều dưới dạng $P_\mathrm{e}' = P_\mathrm{e} + K - K'$, trong đó $K$ và $K'$ là động lượng bốn chiều của các photon, rồi lấy chuẩn hai vế như ở @der:cld-compton. Ở câu (b), dùng $1 - \beta \approx (mc^2)^2/2E^2$.
+:::
+
+::: solution exr:cld-inverse-compton
+(a) Gọi $P_\mathrm{e}$ và $P_\mathrm{e}'$ là động lượng bốn chiều của electron trước và sau va chạm, $K$ và $K'$ là động lượng bốn chiều của các photon. Khi đó $P_\mathrm{e}' = P_\mathrm{e} + K - K'$. Lấy chuẩn, vế trái bằng $m^2c^2$. Ở vế phải, $P_\mathrm{e} \cdot P_\mathrm{e} = m^2c^2$ và $K \cdot K = K' \cdot K' = 0$, nên
+$$ 0 = 2 P_\mathrm{e} \cdot K - 2 P_\mathrm{e} \cdot K' - 2 K \cdot K' . $$
+Cho electron chuyển động theo chiều $+x$. Photon $K$ chuyển động theo chiều $-x$, nên $P_\mathrm{e} \cdot K = (E\varepsilon + p c\, \varepsilon)/c^2 = E\varepsilon(1 + \beta)/c^2$. Photon $K'$ chuyển động theo chiều $+x$, nên $P_\mathrm{e} \cdot K' = E\varepsilon'(1 - \beta)/c^2$. Hai photon chuyển động ngược chiều nhau, nên $K \cdot K' = 2\varepsilon\varepsilon'/c^2$. Thay các giá trị này vào rồi nhân với $c^2/2$:
+$$ E\varepsilon(1 + \beta) = \varepsilon' \left[ E(1 - \beta) + 2\varepsilon \right] , $$
+từ đó ra $\varepsilon'$ như đề bài.
+
+(b) Với $E \gg mc^2$, $1 + \beta \approx 2$, và $1 - \beta = (1 - \beta^2)/(1 + \beta) \approx 1/2\gamma^2 = (mc^2)^2/2E^2$. Khi đó
+$$ \varepsilon' \approx \frac{2\varepsilon E}{(mc^2)^2/2E + 2\varepsilon} = \frac{4\varepsilon E^2}{(mc^2)^2 + 4\varepsilon E} = \frac{E x}{1 + x} . $$
+
+(c) $x = 4 \times \qty{2.33e-9}{GeV} \times \qty{10}{GeV}/(\qty{0.000511}{GeV})^2 = 9{,}32 \times 10^{-8}/2{,}6112 \times 10^{-7} = 0{,}3569$. Vậy $\varepsilon' = 10 \times 0{,}3569/1{,}3569 = \qty{2.63}{GeV}$. Một photon ánh sáng nhìn thấy bật trở lại thành một tia gamma mang một phần tư năng lượng của electron.
+:::
+
+::: answer exr:cld-z-lifetime
+(a) $\tau = \qty{2.64e-25}{s}$. (b) $\qty{7.9e-17}{m} = \qty{0.079}{fm}$, khoảng một phần mười bán kính của proton.
+:::
+
+::: solution exr:cld-z-lifetime
+(a) Theo @eq:cld-width, $\tau = \hbar/\Gamma = \qty{6.5821e-25}{GeV.s}/\qty{2.4955}{GeV} = \qty{2.64e-25}{s}$.
+
+(b) $c\tau = \qty{2.9979e8}{m/s} \times \qty{2.64e-25}{s} = \qty{7.9e-17}{m}$, tức là \qty{0.079}{fm}. Con số đó bằng $0{,}079/0{,}84 = 0{,}094$ lần bán kính của proton. Không máy dò nào thấy được vết của hạt Z; chỉ các sản phẩm của nó và khối lượng bất biến của chúng cho thấy nó.
+:::
+
+::: answer exr:cld-upsilon-gaps
+(a) \qty{0.556}{GeV} so với \qty{0.563}{GeV}, và \qty{0.896}{GeV} so với \qty{0.895}{GeV}. (b) $f = 0{,}00142$. (c) \qty{0.557}{GeV} và \qty{0.897}{GeV}; phần hiệu chỉnh nhỏ hơn độ bất định của phép khớp.
+:::
+
+::: solution exr:cld-upsilon-gaps
+(a) $10{,}003 - 9{,}447 = \qty{0.556}{GeV}$, so với $10{,}0234 - 9{,}4604 = \qty{0.5630}{GeV}$ theo Nhóm Dữ liệu Hạt. Và $10{,}343 - 9{,}447 = \qty{0.896}{GeV}$, so với $10{,}3551 - 9{,}4604 = \qty{0.8947}{GeV}$.
+
+(b) Một muon cỡ vài GeV có $E \approx pc$, vì năng lượng nghỉ của nó là \qty{0.106}{GeV}. Nếu mọi động lượng đều nhân với $1 - f$ thì mọi năng lượng cũng vậy, và theo @eq:cld-invariant-mass, $(Mc^2)^2$ nhân với $(1 - f)^2$. Vậy mọi khối lượng đều nhỏ đi một tỉ lệ $f$. Hạt Υ(1S) cho $f = (9{,}4604 - 9{,}447)/9{,}4604 = 0{,}00142$.
+
+(c) Mỗi khoảng cách tăng cùng một tỉ lệ: $0{,}556 \times 1{,}00142 = \qty{0.557}{GeV}$ và $0{,}896 \times 1{,}00142 = \qty{0.897}{GeV}$. Các thay đổi, khoảng \qty{1}{MeV}, nhỏ hơn mười lần so với độ bất định của các tâm theo phép khớp, \qty{9}{MeV} và \qty{11}{MeV}. Với một khoảng cách, sai số chung về thang đo không đáng kể.
+:::
+
+::: answer exr:cld-side-bands
+(a) $N_\mathrm{b} = 1206$, nên $N_\mathrm{s} = 1819$. (b) \qty{2.4}{MeV}. (c) Dải bên phía trên chứa một phần đỉnh Υ(2S), nên $N_\mathrm{s}$ ra nhỏ hơn thực tế khoảng 140.
+:::
+
+::: solution exr:cld-side-bands
+(a) Mỗi dải rộng \qty{0.15}{GeV}, gộp lại rộng \qty{0.30}{GeV}, bằng độ rộng của cửa sổ. Vậy chúng ước lượng phông trong cửa sổ là $N_\mathrm{b} = 481 + 725 = 1206$, và đỉnh chứa $N_\mathrm{s} = 3025 - 1206 = 1819$ sự kiện.
+
+(b) Theo @eq:cld-peak-error, $\delta\bar{M}_\mathrm{s} = 0{,}102/\sqrt{1819} = 0{,}102/42{,}65 = \qty{0.0024}{GeV}$, tức là \qty{2.4}{MeV}.
+
+(c) Hạt Υ(2S) nằm ở \qty{10.023}{GeV}, và đỉnh của nó rộng khoảng \qty{0.11}{GeV}. Dải bên kết thúc cách nó một độ rộng, nên đuôi của đỉnh lấn vào dải. Phép khớp ở @fig:cld-peaks cho thấy khoảng 140 sự kiện của Υ(2S) nằm ở đó. Chúng bị tính là phông, nên $N_\mathrm{b}$ lớn hơn thực tế khoảng 140 và $N_\mathrm{s}$ nhỏ hơn thực tế khoảng 140, gần 1960 thay vì 1819. Giữa hai đỉnh gần nhau, không dải nào hoàn toàn thoát khỏi cả hai đỉnh, và một phép khớp cả ba đỉnh cùng lúc cho kết quả tốt hơn.
 :::
