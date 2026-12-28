@@ -1,0 +1,59 @@
+# Q1, chapter 13, fig:sch-barrier. An electron of energy E at a barrier 2.0 eV high and a wide. The model gives
+# kappa a, the exact transmission T, the estimate of eq:sch-tunnel (est), lgT = log10 T and ratio = est/T.
+# Checks: ex:sch-tunnel-electron, E = 1.0 eV with a = 0.50 nm (T = 0.0235, the estimate 0.0238) and a = 1.0 nm
+# (T = 1.42e-4, the estimate equal to four figures); the corners of the sliders; a thin barrier where the estimate
+# overshoots.
+inputs:
+  - key: E
+    label:
+      en: "Energy of the electron, <var>E</var> in eV"
+      vi: "Năng lượng của electron, <var>E</var> tính bằng eV"
+    min: 0.05
+    max: 1.95
+    step: 0.05
+    start: 1
+  - key: a
+    label:
+      en: "Width of the barrier, <var>a</var> in nm"
+      vi: "Bề rộng hàng rào, <var>a</var> tính bằng nm"
+    min: 0.05
+    max: 1.5
+    step: 0.05
+    start: 0.5
+readout:
+  - key: ka
+    label: "<var>κa</var>"
+    digits: 2
+  - key: lgT
+    label: "log<sub>10</sub> <var>T</var>"
+    digits: 2
+  - key: ratio
+    label:
+      en: "estimate/exact"
+      vi: "gần đúng/chính xác"
+    digits: 2
+say:
+  thin:
+    en: "κa = {ka} is less than 1. The barrier is thin, and the estimate (dashed) fails: it is {ratio} times the exact T."
+    vi: "κa = {ka} nhỏ hơn 1. Hàng rào mỏng, và công thức gần đúng (nét đứt) không còn dùng được: nó bằng {ratio} lần T chính xác."
+  middle:
+    en: "κa = {ka}. The estimate (dashed) is {ratio} times the exact T."
+    vi: "κa = {ka}. Công thức gần đúng (nét đứt) bằng {ratio} lần T chính xác."
+  thick:
+    en: "κa = {ka} is large. The exponential sets the size of T, and the estimate is {ratio} times the exact value."
+    vi: "κa = {ka} lớn. Hàm mũ quyết định độ lớn của T, và công thức gần đúng bằng {ratio} lần giá trị chính xác."
+checks:
+  - in: {}
+    out: {ka: 2.561583609837465, T: 0.023547119918826926, est: 0.02382850183870663, lgT: -1.6280622044523476, ratio: 1.0119497382630955, say: middle}
+  - in: {a: 1.0}
+    out: {ka: 5.12316721967493, T: 0.00014193930069305132, est: 0.0001419493749693113, ratio: 1.0000709759468362, say: thick}
+  - in: {E: 0.05, a: 0.05}
+    out: {ka: 0.3577056841995453, T: 0.4220693874812761, ratio: 0.45183674179856054, say: thin}
+  - in: {E: 1.95, a: 1.5}
+    out: {ka: 1.7183625244937621, T: 0.013217131324975078, ratio: 0.9492414133272224, say: middle}
+  - in: {E: 0.05, a: 1.5}
+    out: {ka: 10.731170525986357, T: 1.862465856230232e-10, lgT: -9.72991168023697, say: thick}
+  - in: {E: 1.95, a: 0.05}
+    out: {ka: 0.05727875081645874, T: 0.9674111925394712, ratio: 0.35950241199345034, say: thin}
+  - in: {a: 0.15}
+    out: {ka: 0.7684750829512396, T: 0.5826299109141313, est: 0.8601437050638583, ratio: 1.4763123021169906, say: thin}

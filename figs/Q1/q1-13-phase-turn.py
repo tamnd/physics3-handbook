@@ -28,7 +28,8 @@ assert round(math.cos(math.pi / 4), 2) == 0.71
 def phase_turn(*panels):
     for c, (f, cap) in zip(panels, TIMES, strict=True):
         g = ph.Frame(c, (0, 1), (-1.2, 1.2), box=(0, 0, 1.6, 1.5))
-        g.axes("x", "", xticks=(0, 1), yticks=(), xticklabels=("0", "L"), grid=False, xat=0)
+        g.axes("x", "", xticks=(0, 1), yticks=(), xticklabels=("", "L"), grid=False, xat=0)
+        c.label(g(0, 0), "0", pos="below left", size="footnotesize", gap=2.6)
         cs, sn = math.cos(2 * math.pi * f), math.sin(2 * math.pi * f)
         g.curve(lambda u: math.sin(math.pi * u), 0, 1, color="muted", width=style.CTRL, dash="dotted", n=200)
         g.curve(lambda u, cs=cs: cs * math.sin(math.pi * u), 0, 1, color="accent", width=style.CURVE, n=200)

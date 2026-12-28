@@ -22,6 +22,8 @@ Now go backwards. Steps in the ratio 1, 2, 3, 4 belong to the energies 0, 2, 6, 
 
 First we need room. A molecule turns in space, and all our wave functions so far lived on a line. Section 1 puts a particle into a box with three sides (@sec:agm-box). There you meet different states with the same energy, and you learn to count states by the billion. Section 2 makes operators of the three components of the angular momentum, and finds that they do not commute (@sec:agm-operators). Section 3 climbs from one state to the next until the ladder ends, and reads $l(l+1)$ from its last step (@sec:agm-ladder). Section 4 goes back to wave functions, now with angles, and shows why half numbers drop out for a molecule (@sec:agm-angles).
 
+Then the pictures come. Section 5 draws the functions for each direction, the spherical harmonics (@sec:agm-harmonics). Section 6 asks for the distance, and turns a problem in space into one on a line (@sec:agm-radial). Section 7 returns to the telescope, measures a bond with it, and takes the temperature of a cloud (@sec:agm-molecule). Section 8 adds up states, tilts the axis, and sends a beam through two magnets (@sec:agm-sum). In the lab you find the stiffness of a molecule from fourteen radio lines (@sec:agm-carbon-monoxide-lab).
+
 ## Goals
 
 After this chapter you can:
@@ -34,11 +36,16 @@ After this chapter you can:
 - say which parts of an angular momentum can be sharp together;
 - derive the values $l(l+1)\hbar^2$ and $m_l\hbar$ with a ladder;
 - find the chances for a component that is not sharp;
-- use the angles $\theta$ and $\phi$, and tell why $m_l$ is a whole number for a particle in space.
+- use the angles $\theta$ and $\phi$, and tell why $m_l$ is a whole number for a particle in space;
+- sketch the spherical harmonics up to $l = 2$, and find $l$, $|m_l|$ and the parity from their nodes;
+- write the equation for the distance, and explain the centrifugal barrier;
+- find the length of a bond from a radio line, and the temperature of a gas from two lines;
+- say which steps light can cause in a molecule that turns, and why;
+- find the chances behind a tilted magnet for $l = 1$.
 
 ## Prerequisites
 
-From Chapter 2 you need the box (@eq:sst-box), and from Chapter 4 the ladder with its two operators (@eq:qho-step). Chapter 6 is needed most: the rules for commutators (@eq:cmt-rules, @eq:cmt-product), common states (@thm:cmt-common) and the limit for two spreads (@thm:cmt-robertson). From mechanics you need the angular momentum of a particle (@eq:angular-momentum). Partial derivatives and the angles of a ball are in math3:N2.
+From Chapter 2 you need the box (@eq:sst-box), and from Chapter 4 the ladder with its two operators (@eq:qho-step). From M1 you need the reduced mass (@eq:reduced-mass) and the effective potential (@eq:effective-potential). Chapter 6 is needed most: the rules for commutators (@eq:cmt-rules, @eq:cmt-product), common states (@thm:cmt-common) and the limit for two spreads (@thm:cmt-robertson). From mechanics you need the angular momentum of a particle (@eq:angular-momentum). Partial derivatives and the angles of a ball are in math3:N2.
 
 ## Predict
 
@@ -52,3 +59,5 @@ Before you read on, write down your answers. You check them in the chapter.
 6. A molecule has $l = 1$, and another one of the same kind has $l = 2$. How much more energy of turning has the second one: twice, three times or four times as much?
 7. The component along $z$ is $\hbar$ for sure, and $l = 1$. Someone measures the component along $x$. Which results can come out?
 8. An electron runs around a ring. Why do only whole numbers of waves fit?
+9. A particle has the angular momentum zero along $z$, for sure, and $l = 1$. In which direction do you find it most often: along $z$, or at a right angle to it?
+10. A molecule turns faster. Does its bond get longer, and could you notice it?

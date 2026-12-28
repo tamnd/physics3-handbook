@@ -1,7 +1,7 @@
 title: Transistors
-budget: 36
-concepts: [bipolar-junction-transistor, current-gain, flyback-diode, field-effect-transistor, mosfet, threshold-voltage]
-figures: [e2-04-opening, e2-04-predict, e2-04-structure, e2-04-vbe, e2-04-output, e2-04-switch, e2-04-saturation, e2-04-flyback, e2-04-mosfet-structure, e2-04-mosfet-curves, e2-04-esp32]
+budget: 40
+concepts: [bipolar-junction-transistor, current-gain, flyback-diode, field-effect-transistor, mosfet, threshold-voltage, transconductance, emitter-degeneration, harmonic-distortion]
+figures: [e2-04-opening, e2-04-predict, e2-04-structure, e2-04-vbe, e2-04-output, e2-04-switch, e2-04-saturation, e2-04-flyback, e2-04-mosfet-structure, e2-04-mosfet-curves, e2-04-esp32, e2-04-bias, e2-04-model, e2-04-amp, e2-04-distortion, e2-04-lab-setup, e2-04-lab-record]
 sims: []
 data: []
 sources: [atmel2015atmega328p, bardeen1948, early1952, horowitz2015, onsemi2021bjt, onsemi2025mosfet, sedra2015, shockley1949, vishay2024diode]

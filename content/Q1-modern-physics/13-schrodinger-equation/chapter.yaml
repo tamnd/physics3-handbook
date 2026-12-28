@@ -1,7 +1,7 @@
 title: The Schrödinger equation, a first look
-budget: 48
-concepts: [schrodinger-equation, wave-function, normalization, time-independent-schrodinger-equation, particle-in-a-box]
-figures: [q1-13-opening, q1-13-plane-wave, q1-13-born, q1-13-phase-turn, q1-13-curvature, q1-13-step-wall, q1-13-box-levels, q1-13-box-density, q1-13-box-sloshing]
+budget: 46
+concepts: [schrodinger-equation, wave-function, normalization, time-independent-schrodinger-equation, particle-in-a-box, potential-well, quantum-tunnelling, quantum-dot, free-electron-model-of-dyes]
+figures: [q1-13-opening, q1-13-plane-wave, q1-13-born, q1-13-phase-turn, q1-13-curvature, q1-13-step-wall, q1-13-box-levels, q1-13-box-density, q1-13-box-sloshing, q1-13-finite-well, q1-13-shooting, q1-13-barrier, q1-13-gamow, q1-13-dyes, q1-13-dot-fit, q1-13-oscillator, q1-13-hydrogen, q1-13-lab-setup, q1-13-lab-spectra]
 sims: []
-data: []
-sources: [schrodinger1926, born1926, yu2003, krane2019, eisberg1985, griffiths2018, feynman1965]
+data: [cyanine-dyes, yu2003-cdse, ame2020, nubase2020]
+sources: [schrodinger1926, born1926, yu2003, krane2019, eisberg1985, griffiths2018, feynman1965, kuhn1949, autschbach2007, gamow1928, binnig1982, brus1984, madelung2004, usda2019sr, britton2004, huber1979, kondev2021, kramida2026]

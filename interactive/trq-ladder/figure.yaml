@@ -1,0 +1,134 @@
+# S15, chapter 9, fig:trq-ladder (05-trq-ladder.md, der:trq-ladder, eq:trq-ladder and ex:trq-ladder). A uniform ladder
+# 3.0 m long, of mass 12 kg (ex:trq-ladder), leans on a smooth wall at the angle theta to the floor. The reader sets
+# theta (20 to 85 degrees) and the coefficient of static friction mu_s of the floor (0.05 to 1.0). As in
+# der:trq-ladder: F_N = F_g = m g, F_W = F_g/(2 tan theta), the friction needed F_f,s = F_W, the most the floor can
+# give mu_s F_N. The ladder stays when mu_s >= 1/(2 tan theta), that is at theta_min or steeper, with
+# tan theta_min = 1/(2 mu_s); else it slips. Neither the length nor the mass enters the rule. The start is the still
+# figs/S15/s15-09-ladder.py (LAD_* of _s15_09d.py): 70 degrees and mu_s = 0.30, F_W = 21.4 N, it slips below 59.0
+# degrees.
+inputs:
+  - key: th
+    label:
+      en: "Angle of the ladder to the floor, <var>θ</var> (°)"
+      vi: "Góc giữa thang và sàn, <var>θ</var> (°)"
+    min: 20
+    max: 85
+    step: 1
+    start: 70
+  - key: mu
+    label:
+      en: "Coefficient of static friction of the floor, <var>μ</var><sub>s</sub>"
+      vi: "Hệ số ma sát nghỉ của sàn, <var>μ</var><sub>s</sub>"
+    min: 0.05
+    max: 1.0
+    step: 0.01
+    start: 0.30
+readout:
+  - key: th
+    label:
+      en: "Angle of the ladder to the floor, <var>θ</var>"
+      vi: "Góc giữa thang và sàn, <var>θ</var>"
+    unit: "°"
+    digits: 0
+  - key: mu
+    label:
+      en: "Coefficient of static friction of the floor, <var>μ</var><sub>s</sub>"
+      vi: "Hệ số ma sát nghỉ của sàn, <var>μ</var><sub>s</sub>"
+    digits: 2
+  - key: FN
+    label:
+      en: "Push of the floor, <var>F</var><sub>N</sub> = <var>F</var><sub>g</sub> = <var>m</var><var>g</var>, with <var>m</var> = 12 kg"
+      vi: "Phản lực pháp tuyến của sàn, <var>F</var><sub>N</sub> = <var>F</var><sub>g</sub> = <var>m</var><var>g</var>, với <var>m</var> = 12 kg"
+    unit: "N"
+    digits: 1
+  - key: FW
+    label:
+      en: "Push of the wall, <var>F</var><sub>W</sub> = <var>F</var><sub>g</sub>/(2 tan <var>θ</var>)"
+      vi: "Lực đẩy của tường, <var>F</var><sub>W</sub> = <var>F</var><sub>g</sub>/(2 tan <var>θ</var>)"
+    unit: "N"
+    digits: 1
+  - key: need
+    label:
+      en: "Friction needed at the foot, <var>F</var><sub>f,s</sub> = <var>F</var><sub>W</sub>"
+      vi: "Lực ma sát cần có ở chân thang, <var>F</var><sub>f,s</sub> = <var>F</var><sub>W</sub>"
+    unit: "N"
+    digits: 1
+  - key: most
+    label:
+      en: "Most friction the floor can give, <var>μ</var><sub>s</sub><var>F</var><sub>N</sub>"
+      vi: "Lực ma sát lớn nhất sàn cho được, <var>μ</var><sub>s</sub><var>F</var><sub>N</sub>"
+    unit: "N"
+    digits: 1
+  - key: mumin
+    label:
+      en: "Least coefficient for this angle, 1/(2 tan <var>θ</var>)"
+      vi: "Hệ số ma sát nghỉ nhỏ nhất ở góc này, 1/(2 tan <var>θ</var>)"
+    digits: 3
+  - key: thmin
+    label:
+      en: "Least angle on this floor, <var>θ</var><sub>min</sub>, from tan <var>θ</var><sub>min</sub> = 1/(2<var>μ</var><sub>s</sub>)"
+      vi: "Góc nhỏ nhất trên sàn này, <var>θ</var><sub>min</sub>, từ tan <var>θ</var><sub>min</sub> = 1/(2<var>μ</var><sub>s</sub>)"
+    unit: "°"
+    digits: 1
+# The say tells three cases apart: the ladder stays (the floor can give more friction than it needs), it is exactly at
+# the least angle (theta = 45 degrees with mu_s = 0.50, the one such case on the sliders), or it slips. Every number
+# in a say is a readout of the model.
+say:
+  stays:
+    en: "The floor must give {need} N of friction and can give up to {most} N, so the ladder stays. A steeper ladder needs less friction. On this floor it slips below {thmin}°, whatever its weight or length."
+    vi: "Sàn phải cho lực ma sát {need} N và cho được nhiều nhất {most} N, nên thang đứng yên. Thang càng dốc thì càng cần ít ma sát. Trên sàn này, thang trượt khi góc nhỏ hơn {thmin}°, dù thang nặng hay nhẹ, dài hay ngắn."
+  edge:
+    en: "The floor must give {need} N of friction, the most it can give. The ladder stands at the least angle, {thmin}°, about to slip. Any shallower and it slips."
+    vi: "Sàn phải cho lực ma sát {need} N, đúng bằng mức lớn nhất sàn cho được. Thang đứng ở góc nhỏ nhất, {thmin}°, và sắp trượt. Nghiêng thêm một chút là thang trượt."
+  slips:
+    en: "The ladder needs {need} N of friction, but the floor gives at most {most} N, so the foot slides out. Below {thmin}° it slips on this floor, whatever its weight or length. The drawing shows that it slips, not how fast."
+    vi: "Thang cần lực ma sát {need} N, nhưng sàn chỉ cho được nhiều nhất {most} N, nên chân thang trượt ra. Trên sàn này, thang trượt khi góc nhỏ hơn {thmin}°, dù thang nặng hay nhẹ, dài hay ngắn. Hình chỉ cho biết thang có trượt hay không, không cho biết trượt nhanh hay chậm."
+# The values, from python3 with the same steps as the model (mb17 vals.py), from the unrounded inputs.
+checks:
+  # the start, the still: 70 degrees, mu_s = 0.30; ex:trq-ladder: F_g = 117.7 N, F_W = 21.4 N, the least mu_s 0.182
+  - in: {}
+    out: {th: 70, mu: 0.3, FN: 117.72, FW: 21.423287988908676, need: 21.423287988908676, most: 35.315999999999995, mumin: 0.18198511713310123, thmin: 59.03624346792648, say: stays}
+  # ex:trq-ladder: at 70 degrees the floor needs at least 0.182; 0.19 holds the ladder, 0.18 falls a little short
+  - in: {mu: 0.19}
+    out: {FW: 21.423287988908676, most: 22.3668, mumin: 0.18198511713310123, say: stays}
+  - in: {mu: 0.18}
+    out: {FW: 21.423287988908676, most: 21.1896, mumin: 0.18198511713310123, say: slips}
+  # a degree above and a degree below the least angle 59.0 degrees of mu_s = 0.30
+  - in: {th: 60}
+    out: {FW: 33.982836844501385, most: 35.315999999999995, mumin: 0.288675134594813, thmin: 59.03624346792648, say: stays}
+  - in: {th: 59}
+    out: {FW: 35.366656035962215, most: 35.315999999999995, mumin: 0.3004303095137803, thmin: 59.03624346792648, say: slips}
+  # the Predict of the opening: 75 degrees needs 0.134 and 55 degrees needs 0.350; on mu_s = 0.30 the shallow one slips
+  - in: {th: 75}
+    out: {FW: 15.771489466495881, mumin: 0.13397459621556135, say: stays}
+  - in: {th: 55}
+    out: {FW: 41.21421569902352, mumin: 0.3501037691048549, say: slips}
+  - in: {th: 75, mu: 0.13}
+    out: {mumin: 0.13397459621556135, thmin: 75.42578380196126, say: slips}
+  - in: {th: 75, mu: 0.14}
+    out: {mumin: 0.13397459621556135, thmin: 74.35775354279127, say: stays}
+  - in: {th: 55, mu: 0.36}
+    out: {most: 42.3792, mumin: 0.3501037691048549, thmin: 54.24611274556326, say: stays}
+  # chk:trq-ladder 1 and 3: 0.289 at 60 degrees; mu_s = 0.40 holds the ladder from 51.3 degrees
+  - in: {th: 52, mu: 0.4}
+    out: {FW: 45.986471976185385, most: 47.088, thmin: 51.34019174590991, say: stays}
+  - in: {th: 51, mu: 0.4}
+    out: {FW: 47.663888193858135, most: 47.088, thmin: 51.34019174590991, say: slips}
+  # exactly at the least angle: 45 degrees on mu_s = 0.50, the friction needed is the most the floor gives
+  - in: {th: 45, mu: 0.5}
+    out: {FW: 58.86000000000001, most: 58.86, mumin: 0.5000000000000001, thmin: 45.0, say: edge}
+  # the ends of the sliders, and the switches next to them
+  - in: {th: 20, mu: 0.05}
+    out: {FW: 161.71652090909907, most: 5.886, mumin: 1.3737387097273113, thmin: 84.28940686250037, say: slips}
+  - in: {th: 20, mu: 1.0}
+    out: {FW: 161.71652090909907, most: 117.72, mumin: 1.3737387097273113, thmin: 26.56505117707799, say: slips}
+  - in: {th: 85, mu: 0.05}
+    out: {FW: 5.149582735135884, most: 5.886, mumin: 0.04374433176296198, thmin: 84.28940686250037, say: stays}
+  - in: {th: 85, mu: 1.0}
+    out: {FW: 5.149582735135884, most: 117.72, thmin: 26.56505117707799, say: stays}
+  - in: {th: 27, mu: 1.0}
+    out: {FW: 115.51925435403317, most: 117.72, say: stays}
+  - in: {th: 26, mu: 1.0}
+    out: {FW: 120.68088411535737, most: 117.72, say: slips}
+  - in: {th: 84, mu: 0.05}
+    out: {FW: 6.186435287737715, most: 5.886, say: slips}
