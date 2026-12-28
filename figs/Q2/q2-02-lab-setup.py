@@ -33,7 +33,7 @@ def lab_setup(c):
     washer(c, L + T, 0.13)
     washer(c, end, 0.09)
     c.polygon([(-0.55, -0.2), (-0.2, -0.2), (-0.07, -0.1), (0.12, -0.1), (0.12, 0.1), (-0.07, 0.1), (-0.2, 0.2),
-               (-0.55, 0.2)], fill="page", color="ink", width=style.VECTOR)
+               (-0.55, 0.2)], fill="white", color="ink", width=style.VECTOR)
     c.path([(-0.55, 0), (-0.8, 0.05), (-0.95, 0.4), (-1.0, 1.0)], color="ink", width=style.VECTOR)
     c.text((-0.75, 0.75), "earphone", pos="right", size="footnotesize", gap=3)
     c.polygon([(end + 0.2, -0.13), (end + 2.2, -0.13), (end + 2.2, 0.13), (end + 0.2, 0.13)], fill="ink!80",

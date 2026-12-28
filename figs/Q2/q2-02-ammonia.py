@@ -41,7 +41,7 @@ def ammonia(a, b):
             a.segment(h, n, color="ink", width=style.CURVE)
         a.path([*hs, hs[0]], color="muted", width=style.CTRL, dash="dashed")
         for h in hs:
-            a.circle(h, 0.17, color="ink", fill="page", width=style.VECTOR)
+            a.circle(h, 0.17, color="ink", fill="white", width=style.VECTOR)
         a.circle(n, 0.27, color="accent", fill="accent!50", width=style.VECTOR)
         a.label((x + 0.27, n[1]), r"\mathrm{N}", pos="right", gap=4)
         a.label((x + 1.12, 0.12), r"\mathrm{H}", pos="right", gap=3)
