@@ -10,6 +10,10 @@ title: Summary
 - Two four-vectors are orthogonal when their scalar product is zero. The time and space axes of a moving frame, $e'_0 = (\gamma, \beta\gamma, 0, 0)$ and $e'_1 = (\beta\gamma, \gamma, 0, 0)$, are orthogonal, though on the diagram they lean towards each other. The scalar products of a four-vector with these two give its components in $S'$, the second with a minus sign. Lowering the index, $A_\mu = \eta_{\mu\nu} A^\nu$, changes the sign of the space components, and $A \cdot B = A_\mu B^\mu$.
 - The four-velocity of a body is $U^\mu = dx^\mu/d\tau = \gamma_u (c, \mathbf{u})$, with $\tau$ its proper time. Its norm is $c^2$ for every body, so its tip lies on a hyperbola. Its space part $\gamma_u \mathbf{u}$ has no upper limit: for a muon in the storage ring it is $29.313c$.
 - One boost of the four-velocity gives the rules for adding velocities, and its time component gives $\gamma_u = \gamma\gamma_{u'}(1 + u'_x v/c^2)$.
+- The four-momentum of a particle of mass $m$ is $P^\mu = mU^\mu = (E/c, \mathbf{p})$, with the energy $E = \gamma_u mc^2$ and the momentum $\mathbf{p} = \gamma_u m\mathbf{u}$. Its norm gives $E^2 = (pc)^2 + (mc^2)^2$: a beam proton of $\qty{24}{GeV}/c$ has $E = \qty{24.0183}{GeV}$. A particle without mass has $E = pc$.
+- If the total momentum is conserved in every inertial frame, so is the total energy, and the sum of the four-momenta is conserved. In the decay of a neutral kaon into two pions the four-momenta add up to that of the kaon in every frame, while the masses and the kinetic energies do not.
+- Scalar products of two four-vectors give invariants of a pair. $U_1 \cdot U_2 = \gamma_\mathrm{rel} c^2$ gives the relative speed, and $P_1 \cdot P_2/m_1$ the energy of particle 2 in the frame of particle 1. The norm of $P_1 + P_2$ gives the mass of the pair, 497.61 MeV/$c^2$ for the two pions.
+- A charge $q$ in a field $B$ runs on a circle of radius $r = p/(qB)$, and the radius measures $p = \gamma_u m u$. From a chord $L$ and its sagitta $s$, $r = L^2/(8s) + s/2$. An electron track of radius \qty{56}{mm} in the 2 m bubble chamber of CERN, at \qty{1.7}{T}, gives $\qty{28.5}{MeV}/c$ and $\gamma = 55.9$.
 
 ## Symbols
 
@@ -25,3 +29,4 @@ title: Summary
 | $e'_1$ | the four-vector from the origin to the first mark on the $x'$ axis of the frame $S'$, of norm $-1$ | @sec:fvc-scalar-product |
 | $U^\mu$ | the four-velocity of a body, $dx^\mu/d\tau$ | @sec:fvc-four-velocity |
 | $\gamma_u$ | the Lorentz factor of a body that moves at the speed $u$ | @sec:fvc-four-velocity |
+| $P^\mu$ | the four-momentum of a particle, $mU^\mu = (E/c, \mathbf{p})$ | @sec:fvc-four-momentum |
