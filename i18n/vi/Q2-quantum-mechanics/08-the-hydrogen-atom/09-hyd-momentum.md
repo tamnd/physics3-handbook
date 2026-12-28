@@ -1,7 +1,7 @@
 ---
 title: Electron chuyển động nhanh chừng nào?
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/09-hyd-momentum.md
-source_hash: "df0476c1"
+source_hash: "fd7ff372"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Birgit Lohmann và Erich Weigold đã làm việc này với hiđrô vào năm 1
 Động lượng ở trạng thái cơ bản của hiđrô. (a) Mật độ $|\Phi|^2$, đo với các chùm tia có ba năng lượng khác nhau [@lohmann1981; @vos1996]. Đường cong là @eq:hyd-momentum và không có con số nào tuỳ ý. Một electron trên đường tròn của Bohr sẽ luôn có $q = 1$. (b) Khả năng cho mỗi khoảng nhỏ của $q$. Các vạch cho biết giá trị dễ gặp nhất, trung vị và căn trung bình bình phương.
 :::
 
-Hãy nhìn ở $q = 0$. Số đếm ở đó cao nhất. Trên đường tròn của Bohr, hay trên bất kì đường đi nào có năng lượng xác định và khoảng cách không đổi, electron không bao giờ đứng yên. Còn trong thí nghiệm, electron lại đứng yên nhiều hơn cả.
+Hãy nhìn ở $q = 0$. Mật độ ở đó cao nhất. Nếu chia không gian động lượng thành những ô nhỏ bằng nhau thì không ô nào nhận được nhiều kết quả hơn ô ở quanh số không. Còn *độ lớn* dễ gặp nhất vẫn là 0,58, vì số ô có độ lớn này nhiều hơn hẳn số ô có độ lớn gần không. Bạn đã gặp điều tương tự với khoảng cách ở Mục 5. Trên đường tròn của Bohr, hay trên bất kì đường đi nào có năng lượng xác định và khoảng cách không đổi, electron không bao giờ đứng yên. Khi ấy ô ở quanh số không sẽ trống.
 
 ## Hai đám mây của một trạng thái
 

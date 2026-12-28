@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/Q2-quantum-mechanics/08-the-hydrogen-atom/11-hyd-misconceptions.md
-source_hash: "6003d62b"
+source_hash: "922d58b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,4 +40,4 @@ Bohr thì đúng là như vậy. Còn trong phương trình Schrödinger không 
 Khoảng cách trung bình của 2s là $6a$, của 2p là $5a$. Quả đồi giữ electron p cách xa tâm, nhưng không đẩy nó ra phía ngoài. Electron s được gặp nhiều hơn ở gần, và cũng nhiều hơn ở xa (@sec:hyd-radial).
 :::
 
-Còn một chỗ sai nữa, và đó là chỗ sai dễ thương nhất: "Bohr đúng, các đường tròn của ông chỉ hơi nhoè đi một chút." Các năng lượng khớp nhau. Nhưng đường tròn có mômen động lượng, còn trạng thái cơ bản thì không. Đường tròn có một động lượng duy nhất, còn trong thí nghiệm electron lại đứng yên nhiều hơn cả. Đường tròn thì phẳng, còn nguyên tử thì tròn như quả cầu. Trong bốn bài thử, nguyên tử của Bohr qua được một. Đó là nơi tốt để bắt đầu, và là nơi không nên dừng lại.
+Còn một chỗ sai nữa, và đó là chỗ sai dễ thương nhất: "Bohr đúng, các đường tròn của ông chỉ hơi nhoè đi một chút." Các năng lượng khớp nhau. Nhưng đường tròn có mômen động lượng, còn trạng thái cơ bản thì không. Trên đường tròn, động lượng luôn có cùng một độ lớn, còn mật độ đo được lại cao nhất ở động lượng bằng không. Đường tròn thì phẳng, còn nguyên tử thì tròn như quả cầu. Trong bốn bài thử, nguyên tử của Bohr qua được một. Đó là nơi tốt để bắt đầu, và là nơi không nên dừng lại.

@@ -101,7 +101,7 @@ Cuts through four orbitals, for @exr:hyd-read-cuts. Red and grey are the two sig
 :::
 
 ::: exercise exr:hyd-home-dots (Be the atom yourself) {level=2 kind=home}
-You need a calculator that gives random numbers between 0 and 1, and a sheet of graph paper. Draw a cross for the proton and let $\qty{2}{cm}$ be the length $a$. For each dot take five random numbers $w_1$ to $w_5$. (a) Compute $\rho = -\frac12\ln(w_1w_2w_3)$. This is a distance as nature chooses it in the ground state. Then compute $c = 2w_4 - 1$, $z = \rho c$ and $x = \rho\sqrt{1 - c^2}\,\cos(360° \times w_5)$. Draw the dot at the place $(x, z)$. (b) Make 50 dots, perhaps together with friends. How many of your distances $\rho$ are below 1? Compare with @eq:hyd-share. (c) Find the mean of your distances and compare. (d) Why does each new dot need new random numbers? What does this stand for in the experiment?
+You need a calculator that gives random numbers between 0 and 1, and a sheet of graph paper. Draw a cross for the proton and let $\qty{2}{cm}$ be the length $a$. The sheet should be at least $\qty{20}{cm}$ wide, since about one distance in a hundred is larger than $\qty{8.4}{cm}$. For each dot take five random numbers $w_1$ to $w_5$. (a) Compute $\rho = -\frac12\ln(w_1w_2w_3)$. This is a distance as nature chooses it in the ground state. Then compute $c = 2w_4 - 1$, $z = \rho c$ and $x = \rho\sqrt{1 - c^2}\,\cos(360° \times w_5)$. Draw the dot at the place $(x, z)$. (b) Make 50 dots, perhaps together with friends. How many of your distances $\rho$ are below 1? Compare with @eq:hyd-share. (c) Find the mean of your distances and compare. (d) Why does each new dot need new random numbers? What does this stand for in the experiment?
 :::
 
 ## Mean values

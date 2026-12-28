@@ -21,7 +21,7 @@ For an s state the density is largest at the nucleus. The electron of hydrogen i
 :::
 
 ::: misconception mis:hyd-cross-node (In a p state the electron must cross the plane without density to get to the other half)
-The sentence thinks of a small ball that is always at one place. The state has both halves at once. A measurement finds the electron in one of them, and before it there was no place that the electron had to leave. The same holds for the empty ball of 2s (@sec:hyd-radial).
+The sentence thinks of a small ball that is always at one place. The state has both halves at once. A measurement finds the electron in one of them, and before it there was no place that the electron had to leave. The same holds for the empty sphere of 2s (@sec:hyd-radial).
 :::
 
 ::: misconception mis:hyd-only-n (The energy of an electron in an atom depends only on $n$)
@@ -36,4 +36,4 @@ Bohr did. In the equation of Schrödinger there is no whole number at all. It ap
 The mean distance of 2s is $6a$, and that of 2p is $5a$. The hill keeps a p electron away from the centre, but it does not push it outwards. The s electron is found more often close in and also more often far out (@sec:hyd-radial).
 :::
 
-One error is left, and it is the friendliest one: "Bohr was right, his circles are only a little blurred." The energies agree. But the circle has an angular momentum, and the ground state has none. The circle has one momentum, and the experiment finds the electron at rest most often. The circle is flat, and the atom is round. Out of four tests Bohr's atom passes one. It is a good place to start and a bad place to stay.
+One error is left, and it is the friendliest one: "Bohr was right, his circles are only a little blurred." The energies agree. But the circle has an angular momentum, and the ground state has none. On the circle the momentum always has the same size, and the measured density is highest at the momentum zero. The circle is flat, and the atom is round. Out of four tests Bohr's atom passes one. It is a good place to start and a bad place to stay.

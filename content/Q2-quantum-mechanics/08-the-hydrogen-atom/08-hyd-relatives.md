@@ -8,7 +8,7 @@ There are many atoms with two particles and one attraction. The ion He⁺ is one
 
 No, you need none. @eq:hyd-unitless contains no mass and no charge. Everything that belongs to the special atom sits in the two units. If the nucleus has the charge $Ze$, the attraction is $Z$ times as strong, and $e^2$ becomes $Ze^2$ in @eq:hyd-units. So
 $$ a = \frac{m_\mathrm{e}}{\mu}\,\frac{a_0}{Z} , \qquad E_\mathrm{R} = Z^2\,\frac{\mu}{m_\mathrm{e}} \times \qty{13.606}{eV} . $$ {#eq:hyd-scales}
-Bohr's model gave the same factors (@eq:bhr-ions). But now they hold for more than the radii. The whole cloud shrinks or grows, with all its nodes and its peak, @fig:hyd-same-cloud. In each of these atoms the electron, or the muon, is inside the length $a$ in 32 of 100 measurements. In each of them 2s has its empty ball at $2a$.
+Bohr's model gave the same factors (@eq:bhr-ions). But now they hold for more than the radii. The whole cloud shrinks or grows, with all its nodes and its peak, @fig:hyd-same-cloud. In each of these atoms the electron, or the muon, is inside the length $a$ in 32 of 100 measurements. In each of them 2s has its empty sphere at $2a$.
 
 ::: figure fig:hyd-same-cloud {fig=q2-08-same-cloud width=1}
 Four atoms in the ground state. Each panel is drawn with its own scale, and the bar shows the scale. The clouds cannot be told apart.
