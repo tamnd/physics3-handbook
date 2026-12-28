@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="149.18pt" viewBox="0 0 378.1 149.18">
 <!-- figure q2-09-six from figs/Q2/q2-09-six.py, function six; fig:spn-six -->
-<metadata id="m3-figure">{"name": "q2-09-six", "source": "figs/Q2/q2-09-six.py", "function": "six", "labels": ["fig:spn-six"], "sha256": "0c6969dc4d8a7a2713133de835298583c3eca60b85e2ea75c31fc7e181649f41", "alt": "Six pairs of clocks in two rows, for plus and minus z, x and y. Plus z has a long hand to the right on the first clock and nothing on the second, minus z the other way round. In the other four pairs both hands have the same shorter length and the first one points to the right. The second one points to the right for plus x, to the left for minus x, up for plus y and down for minus y."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-six", "source": "figs/Q2/q2-09-six.py", "function": "six", "labels": ["fig:spn-six"], "sha256": "8190f9b352ae99431469103381a3019e304826e2c55f2ce518ec5b0f7d91ff95", "alt": "Six pairs of clocks in two rows, for plus and minus z, x and y. Plus z has a long hand to the right on the first clock and nothing on the second, minus z the other way round. In the other four pairs both hands have the same shorter length and the first one points to the right. The second one points to the right for plus x, to the left for minus x, up for plus y and down for minus y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

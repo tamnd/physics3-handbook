@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.01pt" height="161.18pt" viewBox="0 0 302.01 161.18">
 <!-- figure q2-09-ex-levels from figs/Q2/q2-09-ex-levels.py, function ex_levels; fig:spn-ex-levels -->
-<metadata id="m3-figure">{"name": "q2-09-ex-levels", "source": "figs/Q2/q2-09-ex-levels.py", "function": "ex_levels", "labels": ["fig:spn-ex-levels"], "sha256": "4e7906bc48576f75582f18614df39d93a4b362cd9d815ff8b690d8bd29f24176", "sidecar": "43ed841c5e4379fdaae0c0c88f2f317329ede44f246dd6bd1692826e8057dc78", "alt": "Simulated dots on a curve that is open upwards, against a current from minus 7 to 7 microamperes. The lowest dot is at 5.4 gigahertz at zero current. At 6 microamperes the dots are at 12.6. Far from the middle the two arms are almost straight."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-ex-levels", "source": "figs/Q2/q2-09-ex-levels.py", "function": "ex_levels", "labels": ["fig:spn-ex-levels"], "sha256": "8bd4c6cebf550ce00a29324df0fad0f28ed467138934c6fa737e58bc73d66558", "sidecar": "43ed841c5e4379fdaae0c0c88f2f317329ede44f246dd6bd1692826e8057dc78", "alt": "Simulated dots on a curve that is open upwards, against a current from minus 7 to 7 microamperes. The lowest dot is at 5.4 gigahertz at zero current. At 6 microamperes the dots are at 12.6. Far from the middle the two arms are almost straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

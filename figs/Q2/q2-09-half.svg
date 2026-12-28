@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.66pt" height="165.08pt" viewBox="0 0 375.66 165.08">
 <!-- figure q2-09-half from figs/Q2/q2-09-half.py, function half; fig:spn-half -->
-<metadata id="m3-figure">{"name": "q2-09-half", "source": "figs/Q2/q2-09-half.py", "function": "half", "labels": ["fig:spn-half"], "sha256": "f4672d9ac5f4a06589d2cec03358834ab99f41f6b5f18f21f608b23f36c92241", "alt": "Two rows with four pictures each. In the upper row an arrow in a circle points up, then 60, 120 and 180 degrees away from up, so the last one points down. In the lower row an arrow in a quarter of a circle has the axes plus z upwards and minus z to the right. It points up, then 30, 60 and 90 degrees away from up, so the last one points to the right. Dashed lines mark its two components."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-half", "source": "figs/Q2/q2-09-half.py", "function": "half", "labels": ["fig:spn-half"], "sha256": "c78f5d032266e099e2b7d68dbf7049337b483557bcece16d83046f419c8d0de8", "alt": "Two rows with four pictures each. In the upper row an arrow in a circle points up, then 60, 120 and 180 degrees away from up, so the last one points down. In the lower row an arrow in a quarter of a circle has the axes plus z upwards and minus z to the right. It points up, then 30, 60 and 90 degrees away from up, so the last one points to the right. Dashed lines mark its two components."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
