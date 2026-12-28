@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.01pt" height="174.77pt" viewBox="0 0 382.01 174.77">
 <!-- figure q2-08-momentum from figs/Q2/q2-08-momentum.py, function momentum; fig:hyd-momentum -->
-<metadata id="m3-figure">{"name": "q2-08-momentum", "source": "figs/Q2/q2-08-momentum.py", "function": "momentum", "labels": ["fig:hyd-momentum"], "sha256": "bd5344715eebefd9db32f48b35282830ff9724a16c21047c85eeae88224e8f8e", "sidecar": "0c8a1acadf38fc5665330a991d0b8bda0c0a25249933bf27282039de11bd4f18", "alt": "a: the density of the momentum against q from 0 to 1.5. A smooth curve starts at 0.81 and falls to 0.05 at 1 and to almost nothing at 1.5. Points in three colours with error bars lie on it. A dashed upright line stands at 1. b: the chance for each piece of q from 0 to 3. The curve starts at zero, has its top at 0.58 and falls slowly on the right. Three points on it mark 0.58, 0.74 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-momentum", "source": "figs/Q2/q2-08-momentum.py", "function": "momentum", "labels": ["fig:hyd-momentum"], "sha256": "f594b0c184ee049ca0d2b0f5d27d8075e9412eb8e80d8c0aad5088c1ec3454ed", "sidecar": "0c8a1acadf38fc5665330a991d0b8bda0c0a25249933bf27282039de11bd4f18", "alt": "a: the density of the momentum against q from 0 to 1.5. A smooth curve starts at 0.81 and falls to 0.05 at 1 and to almost nothing at 1.5. Points in three colours with error bars lie on it. A dashed upright line stands at 1. b: the chance for each piece of q from 0 to 3. The curve starts at zero, has its top at 0.58 and falls slowly on the right. Three points on it mark 0.58, 0.74 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -506,26 +506,26 @@
 <use xlink:href="#glyph-2-1" x="227.606" y="17.608"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-19" x="248.469" y="35.964"/>
-<use xlink:href="#glyph-3-20" x="252.994" y="35.964"/>
+<use xlink:href="#glyph-3-19" x="246.999" y="26.158"/>
+<use xlink:href="#glyph-3-20" x="251.524" y="26.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="259.227" y="35.964"/>
-<use xlink:href="#glyph-3-21" x="263.699" y="35.964"/>
-<use xlink:href="#glyph-3-22" x="267.786" y="35.964"/>
+<use xlink:href="#glyph-3-4" x="257.757" y="26.158"/>
+<use xlink:href="#glyph-3-21" x="262.229" y="26.158"/>
+<use xlink:href="#glyph-3-22" x="266.316" y="26.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="274.663" y="35.964"/>
-<use xlink:href="#glyph-3-10" x="279.511" y="35.964"/>
-<use xlink:href="#glyph-3-23" x="284.322" y="35.964"/>
-<use xlink:href="#glyph-3-5" x="288.409" y="35.964"/>
-<use xlink:href="#glyph-3-24" x="291.235" y="35.964"/>
+<use xlink:href="#glyph-3-3" x="273.193" y="26.158"/>
+<use xlink:href="#glyph-3-10" x="278.041" y="26.158"/>
+<use xlink:href="#glyph-3-23" x="282.852" y="26.158"/>
+<use xlink:href="#glyph-3-5" x="286.939" y="26.158"/>
+<use xlink:href="#glyph-3-24" x="289.765" y="26.158"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-25" x="295.438" y="35.964"/>
-<use xlink:href="#glyph-3-24" x="299.597" y="35.964"/>
-<use xlink:href="#glyph-3-26" x="301.564" y="35.964"/>
-<use xlink:href="#glyph-3-27" x="305.723" y="35.964"/>
+<use xlink:href="#glyph-3-25" x="293.969" y="26.158"/>
+<use xlink:href="#glyph-3-24" x="298.127" y="26.158"/>
+<use xlink:href="#glyph-3-26" x="300.095" y="26.158"/>
+<use xlink:href="#glyph-3-27" x="304.253" y="26.158"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-5" x="255.226" y="44.302"/>
