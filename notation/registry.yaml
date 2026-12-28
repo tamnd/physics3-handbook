@@ -437,6 +437,9 @@ symbols:
     concept: solid-angle
     volume: E1
     local:
+      # R1 Special Relativity, chapter 6
+      - scope: R1/06-the-twin-paradox
+        meaning: 'the rate at which the Earth turns'
       # M3 Analytical Mechanics, chapter 4
       - scope: M3/04-symmetry-and-conservation
         meaning: 'the rate at which a motor turns a hoop'
@@ -943,6 +946,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the electric dipole moment of a molecule'
       # Q2 chapter 4, The harmonic oscillator
       - scope: Q2/04-the-harmonic-oscillator
         meaning: 'the distance by which a state is moved'
@@ -1729,6 +1735,9 @@ symbols:
     meaning: the amplitude of the electric field of a sine wave
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the energy of ammonia without tunnelling'
       # F5 chapter 4, Derivatives and interpolation
       - scope: F5/04-derivatives-and-interpolation
         meaning: 'the bound on the error of the central difference'
@@ -2460,6 +2469,9 @@ symbols:
     concept: electromotive-force
     volume: E1
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the electric field'
       # Q2 chapter 3, Scattering and tunnelling in one dimension
       - scope: Q2/03-scattering-and-tunnelling
         meaning: 'the electric field strength'
@@ -3764,6 +3776,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the tunnel splitting'
       # Q2 chapter 2, The time-independent Schrödinger equation
       - scope: Q2/02-stationary-states
         meaning: 'the tunnel splitting of a pair of levels'
@@ -4313,6 +4328,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # R1 Special Relativity, chapter 6
+      - scope: R1/06-the-twin-paradox
+        meaning: 'the ratio of the time between signals received to the time between signals sent, $\sqrt{(1 + \beta)/(1 - \beta)}$'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the strength of a pull of $1/r^2$, in $U = -\kappa/r$'
@@ -6648,6 +6666,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the wave function in momentum space'
       # F6 chapter 1, Probability for data
       - scope: F6/01-probability-for-data
         meaning: 'the probability that a Gaussian variable of mean 0 and standard deviation 1 lies below $z$'
@@ -12112,6 +12133,10 @@ symbols:
     meaning: 'the operator of the energy'
     concept: ladder-operators
     volume: Q2
+    local:
+      # Q2 chapter 5, The formalism
+      - scope: Q2/05-the-formalism
+        meaning: 'the Hamiltonian operator, the operator of the energy'
   # E2 Electronics, chapter 3
   - latex: 'I_\mathrm{D}'
     macro: 'I_\mathrm{D}'
@@ -12232,4 +12257,55 @@ symbols:
     macro: '\lvert a_n\rangle'
     meaning: 'the eigenvector that belongs to the value $a_n$'
     concept: observable
+    volume: Q2
+  # Q2 chapter 5, The formalism
+  - latex: '\hat{P}_n'
+    macro: '\hat{P}_n'
+    meaning: 'the projection on the states with the value $a_n$'
+    concept: quantum-measurement
+    volume: Q2
+  - latex: '\hat{U}'
+    macro: '\hat{U}'
+    meaning: 'a unitary operator, the table of a change of basis'
+    concept: observable
+    volume: Q2
+  - latex: '\hat{U}^\dagger'
+    macro: '\hat{U}^\dagger'
+    meaning: 'the operator that undoes a unitary operator'
+    concept: observable
+    volume: Q2
+  - latex: '\lvert\mathrm{a}\rangle'
+    macro: '\lvert\mathrm{a}\rangle'
+    meaning: 'ammonia with the nitrogen atom above the plane'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{b}\rangle'
+    macro: '\lvert\mathrm{b}\rangle'
+    meaning: 'ammonia with the nitrogen atom below the plane'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{e}\rangle'
+    macro: '\lvert\mathrm{e}\rangle'
+    meaning: 'the even state of ammonia'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert\mathrm{o}\rangle'
+    macro: '\lvert\mathrm{o}\rangle'
+    meaning: 'the odd state of ammonia'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert x\rangle'
+    macro: '\lvert x\rangle'
+    meaning: 'the state of one exact place'
+    concept: state-vector
+    volume: Q2
+  - latex: '\lvert p\rangle'
+    macro: '\lvert p\rangle'
+    meaning: 'the state of one exact momentum'
+    concept: state-vector
+    volume: Q2
+  - latex: '\hat{U}(t)'
+    macro: '\hat{U}(t)'
+    meaning: 'the operator that moves a state by the time $t$'
+    concept: hamiltonian-operator
     volume: Q2

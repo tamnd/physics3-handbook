@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/05-the-formalism/solutions.md
-source_hash: "b52aa788"
+source_hash: "324dfa67"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,36 @@ reviewed_by: ""
 1. $(3 - \lambda)^2 - 1 = 0$, nên $\lambda = 4$ hoặc $\lambda = 2$. Giá trị thứ nhất ứng với hướng $45°$, giá trị thứ hai với hướng $135°$.
 2. $5\,P = 2$, nên giá trị 5 có xác suất 0,4 và giá trị 0 có xác suất 0,6.
 3. Chỉ bảng thứ hai. Lấy đối xứng bảng thứ nhất qua đường chéo rồi đặt dấu sao: số $i$ của nó thành $-i$. Ở bảng thứ ba, 2 và 3 đứng ở hai chỗ phải bằng nhau.
+:::
+
+::: answer chk:brk-measurement
+1. Nó là $\lvert\mathrm{H}\rangle$, dù trước đó nó là gì. Tinh thể ở $45°$ cho $+1$ hoặc $-1$ với khả năng như nhau.
+2. Máy dò im lặng với xác suất $0{,}36 + 0{,}2304 = 0{,}590$. Phần nằm trong mặt phẳng là $(0{,}60;\ 0{,}48;\ 0)$, có độ dài 0,768. Vậy trạng thái mới là $(0{,}781;\ 0{,}625;\ 0)$.
+3. Chỉ kết luận được rằng nó không phải là $\lvert\mathrm{V}\rangle$. Mọi trạng thái khác đều có thể cho $+1$. Một kết quả loại bỏ một trạng thái, không hơn.
+:::
+
+::: answer chk:brk-basis
+1. Các hàng là $\frac12(1, -i)$ và $\frac12(i, 1)$. Lấy đối xứng và đặt dấu sao thì bảng vẫn như cũ. Số đầu tiên của bình phương là $\frac14(1 + (-i)(i)) = \frac12$, và các số khác cũng tính như vậy.
+2. Các giá trị của $\hat{A}^3$ là 0 và 8, với cùng các trạng thái. Vậy $\hat{A}^3 = 4\hat{A}$.
+3. $d\mathcal{E} = \qty{9.2}{\micro eV}$, và $\sqrt{49{,}4^2 + 9{,}2^2} - 49{,}4 = 0{,}85$. Mức này lên cao thêm $\qty{0.85}{\micro eV}$, chưa đến một phần trăm của $\Delta$. Điện trường vẫn còn yếu.
+:::
+
+::: answer chk:brk-continuous
+1. Giá trị của $x^2$ tại không, tức là 0. Và $\cos\pi = -1$.
+2. Bình phương nhân với một độ dài là một xác suất, nên $\langle x\vert\psi\rangle$ có đơn vị $\unit{m^{-1/2}}$. Tương tự, $\langle p\vert\psi\rangle$ có đơn vị $(\unit{kg.m/s})^{-1/2}$. Với photon, mỗi hướng có một xác suất, còn một điểm trên đường thẳng thì không. Chỉ một đoạn của đường thẳng mới có xác suất.
+3. Chuẩn bị nhiều chiếc hộp giống nhau, bỏ các bức tường đi thật nhanh rồi đo động lượng. Những kết quả gần không nhất lại hay gặp nhất, và mọi giá trị ở giữa đều có thể xuất hiện.
+:::
+
+::: answer chk:brk-time
+1. $\cos^2$ bằng 0,75 ở góc $\pi/6$. Vậy $\pi t/(2t_\mathrm{over}) = \pi/6$, và $t = t_\mathrm{over}/3 = \qty{7.0}{ps}$.
+2. Pha của nó đã quay nhiều vòng. Không có gì đo được đã thay đổi: nó vẫn có năng lượng thấp, và nguyên tử nitơ ở trên hay ở dưới với khả năng như nhau.
+3. Không. Mỗi phần của $\lvert45°\rangle$ được sao chép riêng, nên đi ra là tổng của "cả hai là H" và "cả hai là V". Hai photon ở trạng thái $\lvert45°\rangle$ còn phải chứa cả "một H và một V". Chương 10 trở lại với những cặp như thế.
+:::
+
+::: answer chk:brk-lab
+1. Nhựa lấy bớt một phần ánh sáng ngay cả khi các mũi tên song song. Khi cả hai số chỉ đều có ba tấm phim, phần mất mát này triệt tiêu trong tỉ số.
+2. Không số nào. Chỉ các góc giữa những tấm phim là đáng kể, và chúng không đổi.
+3. Phía sau đĩa, ánh sáng có hướng $45°$. Tấm trên của cặp phim cho qua một nửa và để lại hướng $0°$, rồi tấm dưới, bắt chéo với nó, chặn hết. Phần đi qua bằng không.
 :::
 
 ## Dãy phim
@@ -228,4 +258,153 @@ $$ \int\phi^*\,(-i\hbar)\,\psi'\,\mathrm{d}x = +i\hbar\int(\phi^*)'\,\psi\,\math
 (c) $\hat{p}\,e^{ikx} = \hbar k\,e^{ikx}$ và $\frac{\mathrm{d}}{\mathrm{d}x}e^{ikx} = ik\,e^{ikx}$. Giá trị riêng thứ nhất là số thực và có thể là một kết quả đo. Giá trị thứ hai là số ảo.
 
 (d) Tích phân từng phần đem lại một dấu trừ. Dấu sao biến $i$ thành $-i$ và đem lại một dấu trừ nữa. Hai dấu trừ triệt tiêu nhau. Vì thế toán tử động lượng có số $i$.
+:::
+
+## Phép đo
+
+::: answer exr:brk-tree-count
+(a) Khoảng $+36°$ hoặc $-36°$. (b) Khoảng $30°$. (c) Khoảng 88 photon lên trên và 265 photon xuống dưới, và các số trên hình khớp. (d) Khoảng $+36°$. (e) Tinh thể thứ nhất không để photon nào ở lại trạng thái cũ.
+:::
+
+::: solution exr:brk-tree-count
+(a) $\cos^2\alpha = 0{,}647$, nên $\alpha = \pm36{,}5°$. Tinh thể không nói được dấu.
+
+(b) 647 photon của chùm trên bây giờ có hướng $0°$. Trong số đó, 481 photon lại lên trên, $481/647 = 0{,}743 = \cos^2\varphi$, và $\varphi = 30{,}4°$.
+
+(c) 353 photon của chùm dưới có hướng $90°$. Phần lên trên là $\sin^2 30° = \frac14$, tức 88 photon, còn 265 photon xuống dưới. Độ tản mạn là $\sqrt{353 \times 0{,}25 \times 0{,}75} = 8$, nên 86 và 267 khớp tốt.
+
+(d) Khi không có tinh thể thứ nhất, chỉ góc giữa photon và vạch là đáng kể. $\cos^2(\alpha - \varphi) = 0{,}981$ cho hiệu $8°$. Với $\alpha = 36{,}5°$ và $\varphi = 30°$, hiệu là $6{,}5°$, và như vậy là khớp. Với $\alpha = -36{,}5°$, nó sẽ là $66{,}5°$, và chỉ có 160 photon lên trên.
+
+(e) Các photon vốn gần như chắc chắn lên trên. Câu hỏi về $0°$ đã thay trạng thái của chúng bằng $\lvert\mathrm{H}\rangle$ hoặc $\lvert\mathrm{V}\rangle$, và không trạng thái nào trong hai trạng thái này ở gần $30°$. Số 567 gần với trung bình của 981 và 160: dấu của hướng đã mất.
+:::
+
+::: answer exr:brk-shared-value
+(a) Nó đổi chỗ $\lvert1\rangle$ và $\lvert2\rangle$, và giữ nguyên $\lvert3\rangle$. (b) $(1, -1, 0)/\sqrt2$ ứng với $-1$; $(1, 1, 0)/\sqrt2$ và $(0, 0, 1)$ ứng với $+1$. (c) Các hàng là $(\frac12, \frac12, 0)$, $(\frac12, \frac12, 0)$ và $(0, 0, 1)$. (d) 0,82, và sau đó là $(0{,}331;\ 0{,}331;\ 0{,}883)$. (e) 0,64.
+:::
+
+::: solution exr:brk-shared-value
+(a) Các cột của ma trận chính là câu trả lời: $\lvert2\rangle$, $\lvert1\rangle$ và $\lvert3\rangle$. (b) Tổng của $\lvert1\rangle$ và $\lvert2\rangle$ với hai biên độ bằng nhau không đổi khi hai ô đổi chỗ, còn hiệu của chúng nhận thừa số $-1$. Ô thứ ba để nguyên. (c) Cộng bảng của hai phép chiếu ứng với $+1$, như trong @eq:brk-plane. (d) Phép chiếu biến trạng thái thành $(0{,}3;\ 0{,}3;\ 0{,}8)$. Bình phương độ dài là $0{,}09 + 0{,}09 + 0{,}64 = 0{,}82$. Chia cho $\sqrt{0{,}82} = 0{,}906$. Phần ở ô 3 đã tăng lên, và một nửa phần còn lại đã sang ô 2. (e) $0{,}82 - 0{,}18 = 0{,}64$. Ma trận biến trạng thái thành $(0;\ 0{,}6;\ 0{,}8)$, và tích trong của nó với $(0{,}6;\ 0;\ 0{,}8)$ là 0,64.
+:::
+
+::: hint exr:brk-zeno
+Sau mỗi câu trả lời "ở trên", phân tử bắt đầu lại từ $\lvert\mathrm{a}\rangle$. Trong thời gian $t_\mathrm{over}/N$, nó đi được bao xa?
+:::
+
+::: answer exr:brk-zeno
+(a) $\frac14$. (b) $\bigl[\cos^2(\pi/2N)\bigr]^N$. (c) 0,78. (d) Nó tiến đến 1, và phân tử hầu như không nhúc nhích. (e) Dãy phim đưa ánh sáng đến $90°$ bằng $N$ bước đều nhau.
+:::
+
+::: solution exr:brk-zeno
+(a) Sau một nửa thời gian, xác suất của "ở trên" là $\cos^2 45° = \frac12$. Câu trả lời này đưa phân tử về lại $\lvert\mathrm{a}\rangle$. Nửa sau lại cho $\frac12$, và nhân lại ta được $\frac14$. Nếu không có lần nhìn ở giữa, nó sẽ bằng 0.
+
+(b) Trong thời gian $t_\mathrm{over}/N$, góc trong @eq:brk-above là $\pi/(2N)$. $N$ bước giống nhau và độc lập với nhau.
+
+(c) $\cos^2 9° = 0{,}9755$, và $0{,}9755^{10} = 0{,}780$.
+
+(d) Với góc nhỏ, $\cos^2 x \approx 1 - x^2$. Vậy xác suất để mất phân tử vào khoảng $N\pi^2/(4N^2) = \pi^2/(4N)$, và nó tiến đến không. Nguyên nhân nằm ở lúc bắt đầu chuyển động: xác suất của "ở dưới" tăng theo bình phương của thời gian. $N$ khoảng ngắn làm mất ít hơn một khoảng dài. Năm 1990, một nhóm ở Colorado thấy điều này ở các ion được những xung vô tuyến ngắn đưa từ mức này sang mức khác [@itano1990].
+
+(e) Dãy phim trong @ex:brk-row cho $\cos^2(90°/N)$ ở mỗi bước. Ở đó, các câu hỏi dắt trạng thái đi, còn ở đây, chúng giữ nó lại. Trong cả hai trường hợp, giữa hai lần nhìn, trạng thái và câu hỏi lệch nhau một góc $90°/N$.
+:::
+
+## Đổi cơ sở
+
+::: answer exr:brk-projections
+(a) 2 và $-3$. (b) $(2, 1)/\sqrt5$ và $(1, -2)/\sqrt5$. (c) Xem lời giải. (d) Bình phương có các hàng $(5, -2)$ và $(-2, 8)$, còn nghịch đảo có $(\frac13, \frac13)$ và $(\frac13, -\frac16)$. (e) Tích bằng 1.
+:::
+
+::: solution exr:brk-projections
+(a) $(1 - \lambda)(-2 - \lambda) - 4 = \lambda^2 + \lambda - 6 = 0$. (b) Với 2, hàng thứ nhất cho $-a + 2b = 0$. Với $-3$, nó cho $4a + 2b = 0$. (c) Các phép chiếu là
+$$ \hat{P}_1 = \tfrac15\begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix} , \qquad \hat{P}_2 = \tfrac15\begin{pmatrix} 1 & -2 \\ -2 & 4 \end{pmatrix} , \qquad \hat{A} = 2\hat{P}_1 - 3\hat{P}_2 . $$
+(d) Theo @eq:brk-function, bình phương là $4\hat{P}_1 + 9\hat{P}_2$, và nghịch đảo là $\frac12\hat{P}_1 - \frac13\hat{P}_2$. Số đầu tiên của nghịch đảo là $\frac15\bigl(2 - \frac13\bigr) = \frac13$. (e) Hàng thứ nhất của ma trận với cột thứ nhất của nghịch đảo cho $\frac13 + \frac23 = 1$. Với cột thứ hai, nó cho $\frac13 - \frac13 = 0$. Hàng thứ hai cho $\frac23 - \frac23 = 0$ và $\frac23 + \frac13 = 1$.
+:::
+
+::: answer exr:brk-circular-basis
+(a) Các hàng là $(1, -i)/\sqrt2$ và $(1, i)/\sqrt2$. (b) Xem lời giải. (c) Chúng nhận các thừa số $e^{-i\beta}$ và $e^{i\beta}$. (d) Xem lời giải. (e) Đường chéo của bảng bằng không.
+:::
+
+::: solution exr:brk-circular-basis
+(a) Mỗi hàng là bra của một trạng thái mới. Các cột của $\hat{U}^\dagger$ là các hàng ấy có dấu sao, $(1, i)/\sqrt2$ và $(1, -i)/\sqrt2$. Chúng có độ dài 1 và trực giao, và hai cột của $\hat{U}$ cũng thế. Đó chính là điều mà $\hat{U}^\dagger\hat{U} = 1$ nói.
+
+(b) Thành phần thứ nhất là $(\cos\alpha - i\sin\alpha)/\sqrt2 = e^{-i\alpha}/\sqrt2$. Thành phần thứ hai có dấu cộng.
+
+(c) $\alpha$ trở thành $\alpha + \beta$. Vậy phép xoay chỉ thêm pha cho các trạng thái tròn, với hai dấu ngược nhau. Khi chỉ có một trạng thái tròn, pha này là chung cho tất cả, và trạng thái không hề thay đổi. Phải như thế thôi, vì một đường tròn trông vẫn vậy khi bạn xoay nó.
+
+(d) Cho toán tử tác dụng lên $\lvert\mathrm{C}_-\rangle$. Với @eq:brk-crystal, các thành phần là $\bigl(\cos2\theta - i\sin2\theta,\ \sin2\theta + i\cos2\theta\bigr)/\sqrt2 = e^{-2i\theta}(1, i)/\sqrt2$. Đó là $e^{-2i\theta}\lvert\mathrm{C}_+\rangle$, cột thứ hai. Tương tự, $\lvert\mathrm{C}_+\rangle$ trở thành $e^{2i\theta}\lvert\mathrm{C}_-\rangle$.
+
+(e) Giá trị trung bình đối với $\lvert\mathrm{C}_+\rangle$ là số ở góc trên bên trái, và số này bằng 0. Một photon tròn không có hướng, nên không góc nào của tinh thể tốt hơn góc nào.
+:::
+
+::: answer exr:brk-field-line
+(a) $\qty{41}{\micro eV}$. (b) $\qty{50}{ps}$. (c) $\qty{3.0e-30}{C.m}$. (d) $\qty{1.1}{MV/m}$. (e) 0,97.
+:::
+
+::: solution exr:brk-field-line
+(a) Khi không có điện trường, vạch nằm ở $\qty{10}{GHz}$, và $\Delta = hf = \qty{6.63e-24}{J} = \qty{41}{\micro eV}$.
+
+(b) $t_\mathrm{over} = h/(2\Delta) = 1/(2f) = \qty{50}{ps}$.
+
+(c) Theo @eq:brk-ammonia-field, khoảng cách giữa hai mức là $\sqrt{\Delta^2 + (2d\mathcal{E})^2}$. Ở $\qty{3.0}{MV/m}$, tần số là $\qty{29}{GHz}$. Vậy $2d\mathcal{E}/h = \sqrt{29^2 - 10^2} = \qty{27.2}{GHz}$, và
+$$ d = \frac{\qty{6.63e-34}{J.s} \times \qty{27.2e9}{s^{-1}}}{2 \times \qty{3.0e6}{V/m}} = \qty{3.0e-30}{C.m} . $$
+
+(d) Ở đó $2d\mathcal{E} = \Delta$, nên $2d\mathcal{E}/h = \qty{10}{GHz}$. Điện trường khi ấy là $3{,}0 \times 10/27{,}2 = \qty{1.1}{MV/m}$.
+
+(e) Đặt $w = d\mathcal{E}$ và $s = \sqrt{(\Delta/2)^2 + w^2}$. Phía có lợi có năng lượng $-w$, phía kia $+w$. Trạng thái dưới có năng lượng $-s$. Với các thành phần của nó, @eq:brk-eigen cho $(-w + s)\,a = (\Delta/2)\,b$. Vậy $b^2/a^2 = (s - w)^2/(s^2 - w^2) = (s - w)/(s + w)$, và $a^2 = \frac12(1 + w/s)$. Với $w/s = 27{,}2/29 = 0{,}94$, kết quả là 0,97.
+:::
+
+## Vị trí và động lượng
+
+::: answer exr:brk-delta
+(a) 5. (b) $\unit{m^{-1}}$. (c) $\frac12 f(0)$. (d) Một bậc từ 0 lên 1 tại $x = 0$.
+:::
+
+::: solution exr:brk-delta
+(a) Đó là giá trị của $x^2 + 1$ tại $x = 2$. (b) Tích phân theo $\mathrm{d}x$ là một số thuần tuý. (c) Chiếc hộp $\delta(2x)$ có chiều cao $1/h$ ở những chỗ $2x$ nằm giữa $-h/2$ và $h/2$. Tính theo $x$, đoạn này dài $h/2$, nên diện tích chỉ bằng $\frac12$. (d) Ở bên trái số không, chưa có gì được cộng vào, còn ở bên phải thì đã có trọn diện tích 1. Độ dốc của một bậc bằng không ở mọi nơi, trừ ngay tại bậc. Vậy $\delta$ là đạo hàm của một bậc.
+:::
+
+::: answer exr:brk-two-places
+(a) $\qty{1.0}{nm}$. (b) $\qty{0.20}{nm}$. (c) $d = 5w$. (d) Theo $x$ không có gì thay đổi. Theo $p$, vân sáng và vân tối đổi chỗ cho nhau. (e) Một cái bướu rộng không có vân.
+:::
+
+::: solution exr:brk-two-places
+(a) Hai đoạn cho những biên độ có pha $\pm pd/(2\hbar)$, và mật độ nhận thêm thừa số $\cos^2(pd/2\hbar)$. Hai vân cách nhau $h/d$. Trên hình, năm khoảng vân chiếm $\qty{3.3e-24}{kg.m/s}$, nên một khoảng là $\qty{6.6e-25}{kg.m/s}$ và $d = \qty{1.0}{nm}$.
+
+(b) Cái bướu là hình nhiễu xạ của một đoạn, và nó kết thúc tại $h/w$ (@ex:wfn-slit-momentum). Chỗ ấy ở $\qty{3.3e-24}{kg.m/s}$, nên $w = \qty{0.20}{nm}$.
+
+(c) Vân thứ năm rơi đúng chỗ cái bướu bằng không: $5h/d = h/w$.
+
+(d) $|\psi|^2$ không biết đến dấu. Theo $p$, cosin trở thành sin. Một máy dò vị trí không phân biệt được hai trạng thái, còn một màn ở xa thì được.
+
+(e) Sau phép đo, trạng thái chỉ còn một đoạn. Mật độ là cái bướu rộng, cao bằng nửa đỉnh các vân. Diện tích dưới hai đường cong đều bằng 1. Đây lại là chuyện hai khe, có một máy dò đặt ở một khe.
+:::
+
+::: hint exr:brk-shift
+Viết $\psi$ thành tổng của các sóng phẳng bằng @eq:wfn-from-momentum, rồi xem điều gì xảy ra với từng sóng.
+:::
+
+::: answer exr:brk-shift
+(a) $e^{-ipb/\hbar}\,\lvert p\rangle$. (b) Xem lời giải. (c) Nó không phải là Hermite, nhưng là unita. (d) Xem lời giải. (e) $e^{iq\hat{x}/\hbar}$.
+:::
+
+::: solution exr:brk-shift
+(a) Hàm của một toán tử nhân mỗi vectơ riêng với giá trị của hàm tại giá trị riêng ấy (@eq:brk-function).
+
+(b) Trong @eq:wfn-from-momentum, mỗi sóng phẳng nhận thừa số của nó:
+$$ \frac{1}{\sqrt{2\pi\hbar}}\int \Phi(p)\,e^{-ipb/\hbar}\,e^{ipx/\hbar}\,\mathrm{d}p = \frac{1}{\sqrt{2\pi\hbar}}\int \Phi(p)\,e^{ip(x - b)/\hbar}\,\mathrm{d}p = \psi(x - b) . $$
+Sóng đã dịch sang phải một đoạn $b$.
+
+(c) Các giá trị riêng $e^{-ipb/\hbar}$ của nó không phải là số thực, nên nó không phải là một đại lượng quan sát được. Độ lớn của chúng bằng 1, nên nó giữ nguyên mọi độ dài và mọi tích trong. Dịch một bước sang bên không làm trạng thái trở thành thứ khác.
+
+(d) Với $b$ nhỏ, toán tử là $1 - i\hat{p}b/\hbar$, và $\psi(x - b) \approx \psi(x) - b\,\psi'(x)$. So sánh các số hạng có $b$: $i\hat{p}\,\psi/\hbar = \psi'$, nên $\hat{p}\,\psi = -i\hbar\,\psi'$. Động lượng là toán tử của những bước dịch nhỏ. Cũng theo cách ấy, @eq:brk-evolution cho thấy năng lượng là toán tử của những bước nhỏ theo thời gian.
+
+(e) Nhân $\psi$ với $e^{iqx/\hbar}$. Mỗi sóng phẳng có động lượng $p$ trở thành sóng phẳng có động lượng $p + q$.
+:::
+
+## Trạng thái theo thời gian
+
+::: answer exr:brk-hands
+(a) $\qty{2.0}{fs}$. (b) $(0{,}6;\ -0{,}8i)$ và $(0{,}6;\ -0{,}8)$. (c) Luôn bằng 0,64. (d) 0,54 và 0,078.
+:::
+
+::: solution exr:brk-hands
+(a) $T = h/\Delta E = \qty{4.136e-15}{eV.s}/\qty{2.07}{eV} = \qty{2.0e-15}{s}$. (b) Sau $T/4$, kim thứ hai đã quay một phần tư vòng, ứng với thừa số $e^{-i\pi/2} = -i$. Sau $T/2$, thừa số là $-1$. (c) $0{,}8^2 = 0{,}64$, vì một chiếc kim xoay vẫn giữ độ dài của nó. (d) Tích trong với trạng thái đầu là $0{,}36 + 0{,}64 \times (-i)$ tại $T/4$, có bình phương độ lớn $0{,}36^2 + 0{,}64^2 = 0{,}539$. Tại $T/2$, nó là $0{,}36 - 0{,}64 = -0{,}28$, có bình phương 0,078.
 :::
