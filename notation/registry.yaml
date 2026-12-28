@@ -941,6 +941,12 @@ symbols:
       # F4 chapter 6, The equations of physics
       - scope: F4/06-pde
         meaning: 'the ratio $D\,\Delta t/h^2$ of the explicit method'
+      # F4 chapter 9, Legendre polynomials and spherical harmonics
+      - scope: F4/09-legendre
+        meaning: 'the distance from the centre'
+      # F4 chapter 10, Bessel functions
+      - scope: F4/10-bessel
+        meaning: 'the distance from the centre'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -1247,6 +1253,9 @@ symbols:
       # F4 chapter 7, Separation of variables
       - scope: F4/07-separation
         meaning: 'the place of the pluck, its distance from an end'
+      # F4 chapter 11, Green's functions
+      - scope: F4/11-green
+        meaning: 'the depth of the cord under the bag'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -6752,6 +6761,18 @@ symbols:
       # Q2 chapter 1
       - scope: Q2/01-the-wave-function
         meaning: 'the shape of a wave function before it is normalized'
+      # F4 chapter 7, Separation of variables
+      - scope: F4/07-separation
+        meaning: 'the starting profile of the rod'
+      # F4 chapter 8, Sturm-Liouville problems
+      - scope: F4/08-sturm-liouville
+        meaning: 'the shape expanded in modes'
+      # F4 chapter 9, Legendre polynomials and spherical harmonics
+      - scope: F4/09-legendre
+        meaning: 'the pattern on a sphere'
+      # F4 chapter 11, Green's functions
+      - scope: F4/11-green
+        meaning: 'the load of the general equation'
   - latex: 'v_\text{p}'
     macro: 'v_\text{p}'
     meaning: the most likely speed
@@ -7323,6 +7344,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the half-angle of the cone of light that an objective takes in'
+      # F4 chapter 13, The calculus of variations
+      - scope: F4/13-variations
+        meaning: 'the angle of a ray above or below the horizontal'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -7606,6 +7630,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat flow rate
+      # F4 chapter 10, Bessel functions
+      - scope: F4/10-bessel
+        meaning: 'the angle part of a mode'
   - latex: '\mathrm{d}\mathbf{A}'
     macro: '\mathrm{d}\mathbf{A}'
     meaning: the vector area element of a surface
@@ -7810,6 +7837,9 @@ symbols:
       # F6 chapter 2, Likelihood
       - scope: F6/02-likelihood
         meaning: 'the score, the derivative of $\ln L$ with respect to $\theta$'
+      # F4 chapter 8, Sturm-Liouville problems
+      - scope: F4/08-sturm-liouville
+        meaning: 'the power series that gives the modes of the chain'
   - latex: 's(x)'
     meaning: 'the experimental standard deviation of $x$, as $s(q_k)$ of single readings and $s(\bar{q})$ of the mean'
     volume: F2
@@ -10103,6 +10133,9 @@ symbols:
       # F5 chapter 6, Ordinary differential equations
       - scope: F5/06-ordinary-differential-equations
         meaning: 'the factor by which a step multiplies $y_n$ for $y'' = \lambda y$'
+      # F4 chapter 10, Bessel functions
+      - scope: F4/10-bessel
+        meaning: 'the radial part of a mode'
   # F3 Mathematical Methods for Physics I, chapter 14
   - latex: 'a_n'
     macro: 'a_n'
@@ -10164,6 +10197,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: 'the amplitude of mode $n$ of a plucked string'
+      # F4 chapter 7, Separation of variables
+      - scope: F4/07-separation
+        meaning: 'the weight of the sine mode $n$'
   - latex: 'A_n'
     macro: 'A_n'
     meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
@@ -11199,6 +11235,9 @@ symbols:
       # T1 chapter 14, A first look at statistics
       - scope: T1/14-statistics
         meaning: 'the fraction of the molecules that are faster than $uv_\mathrm{p}$'
+      # F4 chapter 13, The calculus of variations
+      - scope: F4/13-variations
+        meaning: 'the integrand of the functional $J[y]$'
   - latex: '\mathcal{L}'
     macro: '\mathcal{L}'
     meaning: 'the Laplace transform'
@@ -11233,6 +11272,13 @@ symbols:
     macro: 'X(s)'
     meaning: 'the transform of the input $x(t)$'
     volume: F4
+    local:
+      # F4 chapter 7, Separation of variables
+      - scope: F4/07-separation
+        meaning: 'the shape of a mode, the factor in space'
+      # F4 chapter 8, Sturm-Liouville problems
+      - scope: F4/08-sturm-liouville
+        meaning: 'the shape of a mode, an eigenfunction'
   - latex: 'Y(s)'
     macro: 'Y(s)'
     meaning: 'the transform of the output $y(t)$'
@@ -11252,6 +11298,9 @@ symbols:
       # F6 chapter 4, Bayesian inference
       - scope: F6/04-bayesian-inference
         meaning: 'the Fisher information'
+      # F4 chapter 10, Bessel functions
+      - scope: F4/10-bessel
+        meaning: 'the brightness of the Airy pattern at the angle $\theta$'
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'
     macro: '\sigma_\text{max}'
@@ -13505,6 +13554,10 @@ symbols:
     meaning: 'the distribution of the energy in a packet'
     concept: transmission-probability
     volume: Q2
+    local:
+      # F4 chapter 8, Sturm-Liouville problems
+      - scope: F4/08-sturm-liouville
+        meaning: 'the weight function, which holds the inertia'
   - latex: 'L'''
     macro: 'L'''
     meaning: 'the inductance of a cable for each metre'
@@ -14103,34 +14156,21 @@ symbols:
     macro: 'G(x, t)'
     meaning: 'the heat kernel, the profile of a unit point release'
     volume: F4
+    local:
+      # F4 chapter 7, Separation of variables
+      - scope: F4/07-separation
+        meaning: 'the factor in time of a product solution'
+      # F4 chapter 11, Green's functions
+      - scope: F4/11-green
+        meaning: 'the Green''s function'
+      # F4 chapter 13, The calculus of variations
+      - scope: F4/13-variations
+        meaning: 'the integrand of the constraint functional $K[y]$'
   - latex: '\bar{T}'
     macro: '\bar{T}'
     meaning: 'the mean temperature of the ground'
     volume: F4
   # F4 Mathematical Methods for Physics II, chapter 7
-  - latex: 'X(x)'
-    macro: 'X(x)'
-    meaning: 'the shape of a mode, the factor in space'
-    volume: F4
-    local:
-      # F4 chapter 8, Sturm-Liouville problems
-      - scope: F4/08-sturm-liouville
-        meaning: 'the shape of a mode, an eigenfunction'
-  - latex: 'G(t)'
-    macro: 'G(t)'
-    meaning: 'the factor in time of a product solution'
-    volume: F4
-  - latex: 'f(x)'
-    macro: 'f(x)'
-    meaning: 'the starting profile of the rod'
-    volume: F4
-    local:
-      # F4 chapter 8, Sturm-Liouville problems
-      - scope: F4/08-sturm-liouville
-        meaning: 'the shape expanded in modes'
-      # F4 chapter 11, Green's functions
-      - scope: F4/11-green
-        meaning: 'the load of the general equation'
   - latex: '\delta_{mn}'
     macro: '\delta_{mn}'
     meaning: 'the Kronecker delta, $1$ for $m = n$ and $0$ otherwise'
@@ -14140,10 +14180,6 @@ symbols:
     meaning: 'the wave number $(2n - 1)\pi/2L$ of a mode with one end insulated'
     volume: F4
   # F4 Mathematical Methods for Physics II, chapter 8
-  - latex: 'S(z)'
-    macro: 'S(z)'
-    meaning: 'the power series that gives the modes of the chain'
-    volume: F4
   - latex: 'z_n'
     macro: 'z_n'
     meaning: 'the $n$th zero of $S$'
@@ -14156,10 +14192,6 @@ symbols:
       # F4 chapter 11, Green's functions
       - scope: F4/11-green
         meaning: 'the coefficient of the undifferentiated term'
-  - latex: 'w(x)'
-    macro: 'w(x)'
-    meaning: 'the weight function, which holds the inertia'
-    volume: F4
   - latex: 'N_n'
     macro: 'N_n'
     meaning: 'the norm of mode $n$'
@@ -14176,10 +14208,6 @@ symbols:
   - latex: 'P_\ell'
     macro: 'P_\ell'
     meaning: 'the Legendre polynomial of degree $\ell$'
-    volume: F4
-  - latex: 'f(\theta)'
-    macro: 'f(\theta)'
-    meaning: 'the pattern on a sphere'
     volume: F4
   - latex: 'c_\ell'
     macro: 'c_\ell'
@@ -14214,14 +14242,6 @@ symbols:
     meaning: 'the rate at which the node of an orbit turns'
     volume: F4
   # F4 Mathematical Methods for Physics II, chapter 10
-  - latex: 'R(r)'
-    macro: 'R(r)'
-    meaning: 'the radial part of a mode'
-    volume: F4
-  - latex: '\Phi(\varphi)'
-    macro: '\Phi(\varphi)'
-    meaning: 'the angle part of a mode'
-    volume: F4
   - latex: 'J_n'
     macro: 'J_n'
     meaning: 'the Bessel function of order $n$'
@@ -14250,19 +14270,11 @@ symbols:
     macro: 'z_{\ell,k}'
     meaning: 'the $k$th zero of $j_\ell''$'
     volume: F4
-  - latex: 'I(\theta)'
-    macro: 'I(\theta)'
-    meaning: 'the brightness of the Airy pattern at the angle $\theta$'
-    volume: F4
   - latex: '\sigma_\mathrm{air}'
     macro: '\sigma_\mathrm{air}'
     meaning: 'the mass per area that the moving air adds to a head'
     volume: F4
   # F4 Mathematical Methods for Physics II, chapter 11
-  - latex: 'G(x, x'')'
-    macro: 'G(x, x'')'
-    meaning: 'the Green''s function, the response to a unit point load'
-    volume: F4
   - latex: 'x_<'
     macro: 'x_<'
     meaning: 'the smaller of $x$ and $x''$'
@@ -14270,10 +14282,6 @@ symbols:
   - latex: 'x_>'
     macro: 'x_>'
     meaning: 'the larger of $x$ and $x''$'
-    volume: F4
-  - latex: 'G(t, t'')'
-    macro: 'G(t, t'')'
-    meaning: 'the causal Green''s function, the impulse response'
     volume: F4
   - latex: 'G_\omega(x, x'')'
     macro: 'G_\omega(x, x'')'
@@ -14361,10 +14369,6 @@ symbols:
     macro: 'J[y]'
     meaning: 'the functional, one number for each whole path'
     volume: F4
-  - latex: 'F(x, y, y'')'
-    macro: 'F(x, y, y'')'
-    meaning: 'the integrand of the functional $J[y]$'
-    volume: F4
   - latex: 'L[y]'
     macro: 'L[y]'
     meaning: 'the length of a curve'
@@ -14392,10 +14396,6 @@ symbols:
   - latex: 'K[y]'
     macro: 'K[y]'
     meaning: 'the constraint functional, held at a fixed value $K_0$'
-    volume: F4
-  - latex: 'G(x, y, y'')'
-    macro: 'G(x, y, y'')'
-    meaning: 'the integrand of the constraint functional $K[y]$'
     volume: F4
   - latex: 'S[\theta]'
     macro: 'S[\theta]'
