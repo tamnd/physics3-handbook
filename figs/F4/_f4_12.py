@@ -26,10 +26,22 @@ circle has its centre at 200 MPa and the radius 250 MPa, the principal stresses 
 turn(s11, s22, s12, deg)  the stress table in axes turned by deg, as (s11', s22', s12').
 mohr(s11, s22, s12, deg)  the normal stress and the shear on a cut whose normal is deg from x1, eq:tns-mohr.
 
+The media (section 5): quartz conducts 10.4 W/(m K) along its axis and 6.21 across it, so the lines of equal
+temperature round a hot wire are ellipses sqrt(10.4/6.21) = 1.29 times longer along the axis. Where the slope -grad T
+is at 45 degrees to the axis the point of the ellipse is at 30.8 degrees, and the flow runs along the radius, 14.2
+degrees off the slope. Calcite at 589.3 nm has n_o = 1.65834, n_e = 1.48613, eps_perp = 2.7501, eps_par = 2.2086;
+for k at 45 degrees to the axis, E is 38.77 degrees from the axis and the walk-off is 6.23 degrees.
+
+The lab (section 7): the periods of the phone are 0.983 s (long edge), 2.017 s (short edge), 2.239 s (flat) and
+1.248 s (diagonal); the gyroscope sees omega_x/omega_y = tan 25.9 = 0.485 when the phone hangs from a corner.
+
 Drawing: P3(x, y, z) is the oblique view used for the sketches of bodies in space (x to the right, z up, y into the
 page drawn at 30 degrees and half length). box3(c, centre, size) draws a box in that view with its three visible
 faces tinted. threads(c, tops, h) hangs a body from a ceiling on two threads h long. outline(w, h, r, deg, centre)
 is a rectangle with round corners turned by deg; phone(c, w, h, deg, centre) draws the phone with its screen.
+hung(c, side, up) draws the phone, in units of 10 cm, hanging from its top corner on the side +1 (+x) or -1 (-x) by a
+straw 7 cm long, with the threads 3.0 cm each side going up by `up`, the upright line through the corner (dashed),
+and the axes x and y of the gyroscope; it gives back the centre of the phone.
 """
 
 import math
@@ -116,6 +128,23 @@ assert [round(x, 3) for x in DLV] == [-0.173, 0.0, 0.100] and round(float(np.lin
 assert [round(x, 1) for x in turn(*CAN, 30)] == [51.6, 72.2, 17.9]
 assert [round(x, 1) for x in mohr(*BOLT, 0)] == [400.0, 150.0]
 
+# the media
+KPAR, KPER = 10.4, 6.21
+WAXR = math.sqrt(KPAR / KPER)
+WAXPT = math.degrees(math.atan(math.tan(math.radians(45.0)) * KPER / KPAR))
+NO, NE = 1.65834, 1.48613
+EPER, EPAR = NO ** 2, NE ** 2
+EANG = math.degrees(math.atan(EPAR / EPER))
+WALK = 45.0 - EANG
+
+assert round(WAXR, 2) == 1.29 and round(WAXPT, 1) == 30.8 and round(45.0 - WAXPT, 1) == 14.2
+assert round(EPER, 4) == 2.7501 and round(EPAR, 4) == 2.2086 and round(EANG, 2) == 38.77 and round(WALK, 2) == 6.23
+
+# the lab
+TP1, TP2, TP3, TPD = (period(i) for i in (PI1, PI2, PI3, moment(DIAG)))
+assert [round(t, 3) for t in (TP1, TP2, TP3, TPD)] == [0.983, 2.017, 2.239, 1.248]
+assert round(math.tan(math.radians(DIAG)), 3) == 0.485
+
 
 # drawing
 def P3(x, y=0.0, z=None):
@@ -158,3 +187,22 @@ def phone(c, w, h, deg=0.0, centre=(0.0, 0.0)):
     c.path(outline(w, h, 0.09, deg, centre), color="ink", width=style.CTRL, closed=True, fill=tint("ink", 0.75))
     c.path(outline(w - 0.08, h - 0.08, 0.06, deg, centre), color="ink", width=style.CONSTR, closed=True,
            fill=tint("ink", 0.92))
+
+
+def hung(c, side, up):
+    """The phone (units of 10 cm) hanging from its top corner on the side `side` (+1 or -1) by a straw 7 cm long
+    across the corner, the threads 3.0 cm each side going up by `up` to a ceiling. The corner is at (0, 0) and the
+    centre straight below it. Gives back the centre."""
+    deg = side * DIAG
+    r = 5 * math.hypot(PA, PB)
+    centre = np.array([0.0, -r])
+    phone(c, 10 * PB, 10 * PA, deg, centre)
+    c.path([(-0.35, 0), (0.35, 0)], color="ink", width=style.CURVE)
+    threads(c, [(-0.3, 0.0), (0.3, 0.0)], up, w=0.15)
+    c.path([(0, 0.0), (0, -2 * r - 0.15)], color="muted", width=style.CONSTR, dash="dashed")
+    t = math.radians(deg)
+    ex, ey = np.array([math.cos(t), math.sin(t)]), np.array([-math.sin(t), math.cos(t)])
+    for e, name in ((ex, "x"), (ey, "y")):
+        c.arrow(centre, centre + 0.32 * e, color="ink", width=style.VECTOR)
+        c.label(centre + 0.32 * e, name, pos=math.degrees(math.atan2(e[1], e[0])), gap=1.5)
+    return centre
