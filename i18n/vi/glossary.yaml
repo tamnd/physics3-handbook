@@ -6453,6 +6453,18 @@ entries:
     vi: hiệp phương sai từ độ cong
     home: F6
     source: translation of the English term
+  - en: Bayesian inference
+    vi: suy luận Bayes
+    home: F6
+    source: translation of the English term
+  - en: posterior distribution
+    vi: phân bố hậu nghiệm
+    home: F6
+    source: translation of the English term
+  - en: prior distribution
+    vi: phân bố tiên nghiệm
+    home: F6
+    source: translation of the English term
   - en: superposition of states
     vi: chồng chất trạng thái
     home: Q2

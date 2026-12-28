@@ -25,10 +25,10 @@ def dens(x, y):
     return float(np.exp(LP2(x, y) - TOP)) * P2.max()
 
 
-ALT = ("A map of q0, from -0.54 to -0.36, up, against delta, from 0.008 to 0.056, across. Two nested tilted ovals run from "
-       "lower left to upper right around a dot at delta = 0.032, q0 = -0.45; the inner one spans about 0.02 to 0.04 "
-       "in delta, the outer one about 0.016 to 0.048. Above the map a bell curve peaks over 0.032; to its right a "
-       "bell curve on its side peaks at -0.45.")
+ALT = ("A map of q0, from -0.54 to -0.36, up, against delta, from 0.008 to 0.056, across. Two nested tilted ovals "
+       "run from lower left to upper right around a dot at delta = 0.032, q0 = -0.45; the inner one spans about 0.02"
+       " to 0.04 in delta, the outer one about 0.016 to 0.048. Above the map a bell curve peaks over 0.032; to its "
+       "right a bell curve on its side peaks at -0.45.")
 
 
 @figure("f6-04-grid2", size=(FULL, 2.6), aspect="auto", alt=ALT)

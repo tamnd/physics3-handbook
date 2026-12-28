@@ -1,12 +1,12 @@
 """F6, Chapter 4, fig:bay-grid1. The posterior of Jeffreys for 0 counts on a grid, and where the grid fails.
 
 (a) The density mu^(-1/2) e^-mu / sqrt(pi) (curve) and its values at the midpoints of 20 cells of width 0.2 (bars),
-normalised so that the bars add up to 1. The first cell holds 0.47 of the probability under the curve but its bar,
-at the midpoint 0.1, has an area of only 0.32 before the bars are scaled. The scaling spreads what the first
-cell misses over all the cells, so every bar stands 19 percent above the curve at its midpoint. (b) The 95 percent point that the grid
-gives against the number of cells on [0, 20]: on a grid in mu it falls slowly from 2.07 for 100 cells to 1.93 for
-10 000 (dots); on a grid in s = sqrt(mu), where the density is 2 e^(-s^2) / sqrt(pi) and has no infinity, it is
-1.921 from 100 cells on (crosses). The exact value is 3.8415 / 2 = 1.9207.
+normalised so that the bars add up to 1. The first cell holds 0.47 of the probability under the curve but its bar, at
+the midpoint 0.1, has an area of only 0.32 before the bars are scaled. The scaling spreads what the first cell misses
+over all the cells, so every bar stands 19 percent above the curve at its midpoint. (b) The 95 percent point that the
+grid gives against the number of cells on [0, 20]: on a grid in mu it falls slowly from 2.07 for 100 cells to 1.93 for
+10 000 (dots); on a grid in s = sqrt(mu), where the density is 2 e^(-s^2) / sqrt(pi) and has no infinity, it is 1.921
+from 100 cells on (crosses). The exact value is 3.8415 / 2 = 1.9207.
 """
 import math
 
@@ -33,12 +33,11 @@ FIRST = math.erf(math.sqrt(0.2))           # the probability under the curve fro
 RAW = float(gamma_pdf(0.1, 0.5)) * 0.2     # the area of the first bar before the scaling
 assert round(FIRST, 2) == 0.47 and round(RAW, 2) == 0.32 and round(P[0] * DX / RAW, 2) == 1.19
 
-ALT = ("Two graphs. (a) A curve of density against mu from 0 to 4 falls from very high near zero towards zero, and "
-       "20 bars of width 0.2 follow it, each a little above the curve; the first bar stops at 1.9 while the curve "
-       "goes off the top of the graph. "
-       "(b) The 95 percent point, from 1.9 to 2.2, against the number of cells from 30 to 10 000 on a logarithmic "
-       "axis: dots fall from 2.07 at 100 cells towards a dashed line at 1.92 but are still above it at 10 000, while "
-       "crosses sit on the line from 100 cells on.")
+ALT = ("Two graphs. (a) A curve of density against mu from 0 to 4 falls from far above the top near zero towards "
+       "zero, and 20 bars of width 0.2 follow it, each a little above the curve; the first bar stops at 1.9 while "
+       "the curve goes off the top of the graph. (b) The 95 percent point, from 1.9 to 2.2, against the number of "
+       "cells from 30 to 10 000 on a logarithmic axis: dots fall from 2.07 at 100 cells towards a dashed line at "
+       "1.92 but are still above it at 10 000, while crosses sit on the line from 100 cells on.")
 
 
 @figure("f6-04-grid1", size=(FULL, 2.1), panels=2, share=False, alt=ALT)

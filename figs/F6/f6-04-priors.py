@@ -3,7 +3,7 @@
 The priors are flat in mu (solid), flat in the square root of mu, the prior of Jeffreys (dashed), and flat in ln mu
 (dotted), as the labels of panel (a) say. They give gamma posteriors of shapes k + 1, k + 1/2 and k. (a) For k = 3 the
 means are 4, 3.5 and 3, apart by a quarter of the width of 2. (b) For k = 300 the means are 301, 300.5 and 300, apart
-by a thirtieth of the width of 17.3: the curves lie on top of each other.
+by a thirty-fifth of the width of 17.3: the curves lie on top of each other.
 """
 import numpy as np
 
@@ -20,8 +20,8 @@ for k, lo, hi in ((3, 0, 30), (300, 180, 440)):
         assert abs((x * p).sum() * dx - (k + SHAPE[name])) < 1e-3
 
 ALT = ("Two graphs of probability density against the mean mu. (a) For 3 counts, mu from 0 to 12: three skewed "
-       "curves, solid, dashed and dotted, peak at 3, 2.5 and 2 with heights of about 0.22, 0.24 and 0.27; they are "
-       "clearly apart. (b) For 300 counts, mu from 240 to 360: three bell-shaped curves peak near 300 with a height "
+       "curves, solid, dashed and dotted, peak at 3, 2.5 and 2 with heights of about 0.22, 0.24 and 0.27; they stand "
+       "apart. (b) For 300 counts, mu from 240 to 360: three bell-shaped curves peak near 300 with a height "
        "of 0.023 and lie almost on top of each other.")
 
 

@@ -5,7 +5,7 @@ with its uncertainty MUERR_FINAL. The three lines are m = M + mu(z) for H0 = 65,
 absolute magnitude M = -19.253 of Riess and others (2022) and the deceleration q0 = -0.55. (b) The same points less
 the line of H0 = 70, with their means in six bins of log z (larger dots, with the standard error of each mean).
 The lines of 65 and 75 lie 0.161 above and 0.150 below. A change of M by the same amounts moves every line in the
-same way, so the points alone cannot tell H0 from M: they fix M - 5 log10 H0.
+same way, so the points cannot tell H0 from M: they fix M - 5 log10 H0.
 """
 import math
 
@@ -34,7 +34,7 @@ assert -0.05 < MEAN < -0.02  # the points sit between the lines of 70 and 75, ne
 
 ALT = ("Two graphs against redshift on a logarithmic axis from 0.025 to 0.1. (a) The magnitude of 197 supernovae, "
        "from about 15.8 to 19, rises along three nearly straight close parallel lines marked H0 = 65, 70 and 75; "
-       "the points scatter about the middle line by about 0.15. (b) The same points less the middle line scatter "
+       "the points scatter about the middle line by about 0.11. (b) The same points less the middle line scatter "
        "about zero between -0.5 and 0.5; three flat lines sit at 0.16, 0 and -0.15, and six larger dots, the "
        "means in bins, lie near zero, five of them a little below it.")
 

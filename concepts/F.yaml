@@ -1403,3 +1403,25 @@
     vi: hiệp phương sai từ độ cong
   home: F6/03-fitting-nonlinear-models/03-nlf-covariance
   prerequisites: [nonlinear-fit, likelihood-interval, covariance-matrix-of-estimates]
+- id: bayesian-inference
+  term:
+    en: Bayesian inference
+    vi: suy luận Bayes
+  home: F6/04-bayesian-inference/01-bay-theorem
+  prerequisites: [bayes-theorem, likelihood-function]
+- id: posterior-distribution
+  term:
+    en: posterior distribution
+    vi: phân bố hậu nghiệm
+  forms:
+    en: [posterior distributions]
+  home: F6/04-bayesian-inference/01-bay-theorem
+  prerequisites: [bayes-theorem, likelihood-function]
+- id: prior-distribution
+  term:
+    en: prior distribution
+    vi: phân bố tiên nghiệm
+  forms:
+    en: [prior distributions]
+  home: F6/04-bayesian-inference/02-bay-priors
+  prerequisites: [posterior-distribution]
