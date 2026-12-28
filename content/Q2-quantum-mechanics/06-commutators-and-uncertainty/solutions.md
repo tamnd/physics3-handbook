@@ -187,7 +187,7 @@ Yes for (a), (c) and (f). No for (b), (d) and (e).
 ::: solution exr:cmt-cube
 (a) In (a) each corner has three neighbours with $+1$. The operator makes $-3$ of it, so $E = -3$. In (b) each corner has two equal neighbours and one opposite one. The sum is $+1$ times its own sign, and $E = -1$. In (c) a corner with $+1$ has the neighbours $+1$, 0 and 0, and it gets $-1$. A corner with 0 has one plus, one minus and one 0, and it stays 0. So $E = -1$ again. In (d) all three neighbours are opposite, and $E = +3$.
 
-(b) In (a) all three values are $+1$. In (b) left and right have opposite signs: $M_1 = -1$, $M_2 = M_3 = +1$. In (d) all three are $-1$. The list (c) has a sharp $M_3 = +1$. But $M_1$ makes another list of it, which is not a multiple of the old one. It is a sum of the list (b) and of a list with plus above and minus below.
+(b) In (a) all three values are $+1$. In (b) left and right have opposite signs: $M_1 = -1$, $M_2 = M_3 = +1$. In (d) all three are $-1$. The list (c) has a sharp $M_3 = +1$. But $M_1$ makes another list of it, which is not a multiple of the old one. The list (c) is half of the sum of the list (b) and of a list with plus above and minus below.
 
 (c) A neighbour across a mirror with the value $+1$ lowers the energy by 1, and with $-1$ it raises the energy by 1. So $E = -(M_1 + M_2 + M_3)$. There are $2 \times 2 \times 2 = 8$ triples of values. One has $E = -3$, three have $-1$, three have $+1$, and one has $+3$.
 
