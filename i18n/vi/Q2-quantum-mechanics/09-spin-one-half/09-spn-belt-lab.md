@@ -68,7 +68,7 @@ Những số vòng xoắn mà bạn có thể đi từ số này đến số kia
 
 Hãy nhìn dọc theo thắt lưng, từ quyển sách đến khoá. Ở mỗi chỗ, thắt lưng nằm theo một tư thế trong không gian, hơi quay đi so với chỗ ngay trước. Vậy thắt lưng là một danh sách các phép quay, bắt đầu và kết thúc ở cùng một tư thế. Nếu bạn di chuyển thắt lưng, ở mỗi chỗ danh sách này thay đổi một chút. Hai đầu của nó giữ nguyên.
 
-Bây giờ hãy áp dụng cũng danh sách ấy cho một spin một nửa, lần lượt từng phép quay nhỏ. Cuối cùng, hướng của spin đã trở về, nên trạng thái có thừa số $+1$ hoặc $-1$ (@eq:spn-full-turn). Thừa số này ra sao khi bạn di chuyển thắt lưng? Một thay đổi nhỏ của danh sách chỉ có thể làm kết quả cuối cùng thay đổi một chút. Nhưng thừa số chỉ có thể là $+1$ hoặc $-1$. Bằng những bước nhỏ, không con đường nào đi được từ số này đến số kia. Vậy nó không thể thay đổi chút nào.
+Bây giờ hãy áp dụng chính danh sách ấy cho một spin một nửa, lần lượt từng phép quay nhỏ. Cuối cùng, hướng của spin đã trở về, nên trạng thái có thừa số $+1$ hoặc $-1$ (@eq:spn-full-turn). Thừa số này ra sao khi bạn di chuyển thắt lưng? Một thay đổi nhỏ của danh sách chỉ có thể làm kết quả cuối cùng thay đổi một chút. Nhưng thừa số chỉ có thể là $+1$ hoặc $-1$. Bằng những bước nhỏ, không con đường nào đi được từ số này đến số kia. Vậy nó không thể thay đổi chút nào.
 
 Thắt lưng phẳng nghĩa là không quay gì, và thừa số của nó là $+1$. Thắt lưng có một vòng xoắn có thừa số $-1$. Vậy không chuyển động nào của thắt lưng biến cái này thành cái kia được, và bạn có thể thôi không thử nữa. Đây là một chứng minh, và nó dùng các ma trận Pauli để nói một điều về thắt lưng. Với hai vòng xoắn, thừa số là $+1$, và không có gì cản trở. Còn việc chúng thật sự biến mất thì chính tay bạn đã cho thấy.
 

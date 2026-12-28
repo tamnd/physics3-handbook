@@ -30,7 +30,7 @@ Các neutron có spin đã biết là một công cụ để nhìn vào bên tro
 
 Chuyển động tuế sai Larmor của các proton tạo nên hình ảnh của máy chụp cộng hưởng từ trong bệnh viện. Cơ thể bạn chứa đầy hiđrô, và các proton của nó quay với tần số $\qty{42.6}{MHz}$ cho mỗi tesla. Máy làm cho từ trường ở mỗi chỗ khác nhau một chút. Vì thế tần số cho biết tín hiệu đến từ đâu. Ở Mục 8, từ trường không đều làm các spin toả ra mọi hướng. Ở đây, chính điều đó trở nên có ích.
 
-Cũng chuyển động quay ấy dùng để đo từ trường. Một chai nước đặt trong một cuộn dây đã đủ để đo từ trường Trái Đất, chính xác đến một phần nhiều nghìn. Bạn đếm số vòng quay của các proton trong một hoặc hai giây. Những dụng cụ như thế tìm sắt trong lòng đất và tìm những bức tường nằm dưới cánh đồng.
+Cũng chuyển động quay ấy dùng để đo từ trường. Một chai nước đặt trong một cuộn dây đã đủ để đo từ trường Trái Đất, chính xác đến cỡ một phần mấy nghìn. Bạn đếm số vòng quay của các proton trong một hoặc hai giây. Những dụng cụ như thế tìm sắt trong lòng đất và tìm những bức tường nằm dưới cánh đồng.
 
 ## Sách khác
 
