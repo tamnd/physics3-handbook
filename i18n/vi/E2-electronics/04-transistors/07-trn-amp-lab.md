@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một bộ khuếch đại chạy bằng pin"
 source: content/E2-electronics/04-transistors/07-trn-amp-lab.md
-source_hash: "39b7c914"
+source_hash: "c1d838bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,4 +78,8 @@ Bản ghi mẫu của @lab:trn-amp, mô phỏng. (a) Hệ số khuếch đại t
 :::
 
 Trong bản ghi mẫu, hệ số khuếch đại giảm một nửa trong khoảng từ $\qty{50}{Hz}$ xuống $\qty{30}{Hz}$, đúng như bước 5 đã dự kiến. Khi có $\qty{100}{Ω}$, độ méo ở dưới 1 % cho tới hơn nửa vôn. Khi có dây nối tắt, cùng đầu ra ấy chịu độ méo lớn gấp khoảng năm lần. Ở $\qty{0.29}{V}$, đường thẳng qua các chấm rỗng cho 2,1 %, gấp 4,6 lần 0,46 % khi có $\qty{100}{Ω}$. Con số ấy gần với $1 + g_\mathrm{m} \times \qty{100}{Ω} = 4{,}7$. Một card thật tự gây thêm một chút méo, thường gần 0,01 %. Một linh kiện thật cũng có $\beta$ và hiệu điện thế Early riêng của nó.
+
+::: safety
+Chỉ dùng điện một chiều từ $\qty{9}{V}$ trở xuống, lấy từ pin hoặc từ cổng USB, không bao giờ dùng điện lưới: đây là quy tắc cho mọi bài thực hành của tập này. Trong bài này, nguồn duy nhất là cục pin $\qty{9}{V}$. Không bao giờ nối hai cực của pin bằng một dây, vì chỗ chập làm dây và pin nóng lên. Mắc mỗi tụ điện hoá đúng chiều, như ở bước 2 của phần lắp đặt. Một tụ mắc ngược có thể nóng lên và nổ. Card chỉ được nhận tín hiệu của cực góp qua tụ ở đầu ra, không bao giờ nhận hiệu điện thế không đổi của nó. Bắt đầu mỗi lần ghi với âm lượng của card ở mức thấp. Rút card rồi mới tháo pin trước khi thay đổi mạch.
+:::
 :::

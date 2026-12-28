@@ -33,7 +33,7 @@ The stage of @fig:trn-bias made into an amplifier. A capacitor of $\qty{10}{\mu 
 
 For signals, each capacitor is a short, and so is the battery, whose voltage does not change. The base then sees $R_1$ and $R_2$ in parallel, both to the ground. The collector sees $R_\mathrm{C}$ to the ground. The model of @fig:trn-model gives $i_\mathrm{c} = g_\mathrm{m}v_\mathrm{in}$, and the transistor draws this current through $R_\mathrm{C}$ in parallel with $r_\mathrm{o}$. The collector voltage then falls by $i_\mathrm{c}(R_\mathrm{C} \parallel r_\mathrm{o})$, so the gain of the stage is
 $$ A = \frac{v_\mathrm{out}}{v_\mathrm{in}} = -g_\mathrm{m}(R_\mathrm{C} \parallel r_\mathrm{o}) \approx -g_\mathrm{m}R_\mathrm{C} . $$ {#eq:trn-gain}
-The minus sign says that the output is upside down: more current means a lower collector. For the stage of @fig:trn-amp, $A = -\qty{34.1}{mS} \times \qty{4.55}{kΩ} = -155$, or $\qty{43.8}{dB}$. A signal of $\qty{5}{mV}$ from a microphone becomes $\qty{0.78}{V}$.
+The minus sign says that the output is upside down: more current means a lower collector. For the stage of @fig:trn-amp, $A = -\qty{34.1}{mS} \times \qty{4.55}{kΩ} = -155$, or $43.8$ dB. A signal of $\qty{5}{mV}$ from a microphone becomes $\qty{0.78}{V}$.
 
 Where does a gain of 155 come from? $g_\mathrm{m}R_\mathrm{C} = I_\mathrm{C}R_\mathrm{C}/V_\mathrm{T}$ is the steady drop across the collector resistor in units of $V_\mathrm{T}$. Here that is $\qty{4.1}{V}/\qty{25.7}{mV} = 160$. A larger gain needs a larger drop, and a supply of $\qty{9}{V}$ limits it to a few hundred.
 

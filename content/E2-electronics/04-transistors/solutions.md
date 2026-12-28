@@ -258,7 +258,7 @@ since $r_\pi/\beta = 1/g_\mathrm{m}$. For large $\beta$ this is @eq:trn-degen.
 :::
 
 ::: solution exr:trn-battery-power
-(a) The divider takes $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, and the collector $\qty{0.95}{mA}$. Together $\qty{1.1}{mA}$, so $\qty{500}{mAh}$ lasts $\qty{500}{mAh}/\qty{1.1}{mA} = 450$ hours, nearly three weeks.
+(a) The divider takes $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, and the collector $\qty{0.95}{mA}$. Together $\qty{1.1}{mA}$, so $\qty{500}{mA h}$ lasts $\qty{500}{mA h}/\qty{1.1}{mA} = 450$ hours, nearly three weeks.
 
 (b) The battery gives $\qty{9.0}{V} \times \qty{1.1}{mA} = \qty{10}{mW}$. The transistor has $V_\mathrm{CE} = \qty{4.5}{V} - \qty{0.88}{V} = \qty{3.6}{V}$, and takes $\qty{3.6}{V} \times \qty{0.95}{mA} = \qty{3.4}{mW}$.
 

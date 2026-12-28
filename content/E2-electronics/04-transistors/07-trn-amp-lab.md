@@ -74,4 +74,8 @@ The sample record of @lab:trn-amp, simulated. (a) The gain against the frequency
 :::
 
 The gain halves between $\qty{50}{Hz}$ and $\qty{30}{Hz}$ in the sample record, as step 5 expected. With the $\qty{100}{Ω}$ in place the distortion stays below 1 % up to more than half a volt. With the wire, the same output costs about five times as much distortion. At $\qty{0.29}{V}$ the line through the open dots gives 2.1 %, 4.6 times the 0.46 % with the $\qty{100}{Ω}$. That is close to $1 + g_\mathrm{m} \times \qty{100}{Ω} = 4.7$. A real card adds a little distortion of its own, often near 0.01 %. A real part has its own $\beta$ and Early voltage too.
+
+::: safety
+Use only $\qty{9}{V}$ DC or less, from a battery or from USB, never the mains: this is the rule for every lab of this volume. In this lab the only supply is the $\qty{9}{V}$ battery. Never join its two poles with a wire, since the short makes the wire and the battery hot. Put each electrolytic capacitor in the right way round, as in step 2 of the set-up. A capacitor put in backwards can get hot and burst. The card must see the collector only through the output capacitor, never its steady voltage. Start each record with the volume of the card low. Unplug the card and then the battery before you change the circuit.
+:::
 :::

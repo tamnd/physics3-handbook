@@ -1,7 +1,7 @@
 ---
 title: Hệ số khuếch đại với tín hiệu nhỏ
 source: content/E2-electronics/04-transistors/05-trn-small-signal.md
-source_hash: "a476b423"
+source_hash: "9e7d004f"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Tầng trên @fig:trn-bias được biến thành bộ khuếch đại. Một t�
 
 Đối với tín hiệu, mỗi tụ điện là một dây nối tắt, và cục pin cũng vậy, vì hiệu điện thế của nó không đổi. Khi đó cực gốc thấy $R_1$ và $R_2$ mắc song song, cả hai xuống đất. Cực góp thấy $R_\mathrm{C}$ xuống đất. Mô hình trên @fig:trn-model cho $i_\mathrm{c} = g_\mathrm{m}v_\mathrm{in}$, và tranzito hút dòng điện này qua $R_\mathrm{C}$ mắc song song với $r_\mathrm{o}$. Hiệu điện thế cực góp khi đó giảm một lượng $i_\mathrm{c}(R_\mathrm{C} \parallel r_\mathrm{o})$, nên hệ số khuếch đại của tầng là
 $$ A = \frac{v_\mathrm{out}}{v_\mathrm{in}} = -g_\mathrm{m}(R_\mathrm{C} \parallel r_\mathrm{o}) \approx -g_\mathrm{m}R_\mathrm{C} . $$ {#eq:trn-gain}
-Dấu trừ cho biết đầu ra bị lộn ngược: dòng điện lớn hơn thì cực góp thấp hơn. Với tầng trên @fig:trn-amp, $A = -\qty{34.1}{mS} \times \qty{4.55}{kΩ} = -155$, tức $\qty{43.8}{dB}$. Một tín hiệu $\qty{5}{mV}$ từ micrô trở thành $\qty{0.78}{V}$.
+Dấu trừ cho biết đầu ra bị lộn ngược: dòng điện lớn hơn thì cực góp thấp hơn. Với tầng trên @fig:trn-amp, $A = -\qty{34.1}{mS} \times \qty{4.55}{kΩ} = -155$, tức $43{,}8$ dB. Một tín hiệu $\qty{5}{mV}$ từ micrô trở thành $\qty{0.78}{V}$.
 
 Hệ số khuếch đại 155 từ đâu mà có? $g_\mathrm{m}R_\mathrm{C} = I_\mathrm{C}R_\mathrm{C}/V_\mathrm{T}$ là sụt áp không đổi trên điện trở cực góp, tính theo đơn vị $V_\mathrm{T}$. Ở đây nó bằng $\qty{4.1}{V}/\qty{25.7}{mV} = 160$. Muốn hệ số khuếch đại lớn hơn thì cần sụt áp lớn hơn, và nguồn $\qty{9}{V}$ giới hạn nó ở vài trăm.
 

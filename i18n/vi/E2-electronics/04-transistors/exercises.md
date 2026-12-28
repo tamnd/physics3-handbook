@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E2-electronics/04-transistors/exercises.md
-source_hash: "23b93ace"
+source_hash: "d3337f3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,5 +77,5 @@ Dùng bản ghi mẫu của @lab:trn-amp. (a) Tìm hệ số khuếch đại ở
 :::
 
 ::: exercise exr:trn-battery-power {level=1 kind=computation}
-Tầng của bài thực hành chạy bằng pin $\qty{9.0}{V}$, với $I_\mathrm{C} = \qty{0.95}{mA}$ và cực góp ở $\qty{4.5}{V}$. (a) Tìm dòng điện của pin, kể cả cầu chia áp. Một cục pin $\qty{500}{mAh}$ dùng được bao lâu? (b) Tìm công suất pin cấp, và công suất của tranzito, với cực phát ở $\qty{0.88}{V}$. (c) Một đầu ra có đỉnh $\qty{0.29}{V}$ đi vào tải $\qty{16.7}{kΩ}$, từ một đầu vào có đỉnh $\qty{10.4}{mV}$ đặt lên $\qty{5.8}{kΩ}$. Tìm hai công suất tín hiệu và tỉ số của chúng. Công suất của đầu ra lấy từ đâu?
+Tầng của bài thực hành chạy bằng pin $\qty{9.0}{V}$, với $I_\mathrm{C} = \qty{0.95}{mA}$ và cực góp ở $\qty{4.5}{V}$. (a) Tìm dòng điện của pin, kể cả cầu chia áp. Một cục pin $\qty{500}{mA h}$ dùng được bao lâu? (b) Tìm công suất pin cấp, và công suất của tranzito, với cực phát ở $\qty{0.88}{V}$. (c) Một đầu ra có đỉnh $\qty{0.29}{V}$ đi vào tải $\qty{16.7}{kΩ}$, từ một đầu vào có đỉnh $\qty{10.4}{mV}$ đặt lên $\qty{5.8}{kΩ}$. Tìm hai công suất tín hiệu và tỉ số của chúng. Công suất của đầu ra lấy từ đâu?
 :::

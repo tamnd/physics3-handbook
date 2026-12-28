@@ -73,5 +73,5 @@ Use the sample record of @lab:trn-amp. (a) Find the gain in the middle of the ba
 :::
 
 ::: exercise exr:trn-battery-power {level=1 kind=computation}
-The stage of the lab runs on a $\qty{9.0}{V}$ battery, with $I_\mathrm{C} = \qty{0.95}{mA}$ and the collector at $\qty{4.5}{V}$. (a) Find the current of the battery, the divider included. How long does a battery of $\qty{500}{mAh}$ last? (b) Find the power that the battery gives, and the power of the transistor, with its emitter at $\qty{0.88}{V}$. (c) An output of $\qty{0.29}{V}$ peak goes into the load of $\qty{16.7}{kΩ}$, from $\qty{10.4}{mV}$ peak into $\qty{5.8}{kΩ}$. Find the two signal powers and their ratio. Where does the power of the output come from?
+The stage of the lab runs on a $\qty{9.0}{V}$ battery, with $I_\mathrm{C} = \qty{0.95}{mA}$ and the collector at $\qty{4.5}{V}$. (a) Find the current of the battery, the divider included. How long does a battery of $\qty{500}{mA h}$ last? (b) Find the power that the battery gives, and the power of the transistor, with its emitter at $\qty{0.88}{V}$. (c) An output of $\qty{0.29}{V}$ peak goes into the load of $\qty{16.7}{kΩ}$, from $\qty{10.4}{mV}$ peak into $\qty{5.8}{kΩ}$. Find the two signal powers and their ratio. Where does the power of the output come from?
 :::

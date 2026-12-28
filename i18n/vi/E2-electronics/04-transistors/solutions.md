@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/04-transistors/solutions.md
-source_hash: "9f1cf501"
+source_hash: "ae278315"
 translator: agent
 reviewed_by: ""
 ---
@@ -262,7 +262,7 @@ vì $r_\pi/\beta = 1/g_\mathrm{m}$. Khi $\beta$ lớn, đây chính là @eq:trn-
 :::
 
 ::: solution exr:trn-battery-power
-(a) Cầu chia áp lấy $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, và cực góp lấy $\qty{0.95}{mA}$. Tổng cộng là $\qty{1.1}{mA}$, nên pin $\qty{500}{mAh}$ dùng được $\qty{500}{mAh}/\qty{1.1}{mA} = 450$ giờ, gần ba tuần.
+(a) Cầu chia áp lấy $\qty{9.0}{V}/\qty{57}{kΩ} = \qty{0.16}{mA}$, và cực góp lấy $\qty{0.95}{mA}$. Tổng cộng là $\qty{1.1}{mA}$, nên pin $\qty{500}{mA h}$ dùng được $\qty{500}{mA h}/\qty{1.1}{mA} = 450$ giờ, gần ba tuần.
 
 (b) Pin cấp $\qty{9.0}{V} \times \qty{1.1}{mA} = \qty{10}{mW}$. Tranzito có $V_\mathrm{CE} = \qty{4.5}{V} - \qty{0.88}{V} = \qty{3.6}{V}$, và tiêu thụ $\qty{3.6}{V} \times \qty{0.95}{mA} = \qty{3.4}{mW}$.
 
