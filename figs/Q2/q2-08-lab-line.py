@@ -27,5 +27,5 @@ def line(c):
     for m, n, w, _, _ in USED:
         c.point(g(1 / m ** 2 - 1 / n ** 2, 100 / w), color=KIND[m], r=1.7)
     for m, x in ((1, 0.88), (2, 0.21), (3, 0.08)):
-        c.label(g(x, x * RH / 1e5), f"m = {m}", pos="above left" if m == 3 else "below right", size="footnotesize",
-                color=KIND[m], gap=7)
+        at = (0.065, 0.24) if m == 3 else (x, x * RH / 1e5)
+        c.label(g(*at), f"m = {m}", pos="center" if m == 3 else "below right", size="footnotesize", color=KIND[m], gap=7)
