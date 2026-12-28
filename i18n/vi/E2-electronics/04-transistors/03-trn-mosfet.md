@@ -1,7 +1,7 @@
 ---
 title: MOSFET
 source: content/E2-electronics/04-transistors/03-trn-mosfet.md
-source_hash: "49097a65"
+source_hash: "48434370"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Khoá ở @sec:trn-switch lấy $\qty{6.7}{mA}$ từ chân suốt thời gian r�
 (a) Mặt cắt của một MOSFET kênh n, phóng to rất nhiều. Hai đảo loại n, cực nguồn và cực máng, nằm trong một khối loại p. Giữa chúng, một lớp ôxit mỏng ngăn cách cực cổng với silic. Cực cổng dương hút electron vào một kênh dẫn mỏng dưới lớp ôxit, nối cực nguồn với cực máng. (b) Kí hiệu, cùng với điốt do khối và cực máng tạo thành. Bên cạnh là vỏ của 2N7000 nhìn từ mặt phẳng, với các chân S, G và D từ trái sang phải [@onsemi2025mosfet].
 :::
 
-@fig:trn-mosfet-structure (a) cho thấy bên trong. Một khối silic loại p có hai đảo loại n ở mặt trên, là cực nguồn và cực máng. Khi cực cổng không có hiệu điện thế, đường từ cực nguồn sang cực máng đi qua hai lớp chuyển tiếp pn quay lưng vào nhau, và không có dòng điện. Trên khe giữa hai đảo là một lớp silic điôxit dày vài chục nanômét. Trên lớp đó là một bản dẫn điện, gọi là cực cổng. Ôxit là chất cách điện tốt, nên không có dòng điện không đổi nào chạy vào cực cổng.
+Bên trong, như @fig:trn-mosfet-structure (a) cho thấy, một khối silic loại p có hai đảo loại n ở mặt trên, là cực nguồn và cực máng. Khi cực cổng không có hiệu điện thế, đường từ cực nguồn sang cực máng đi qua hai lớp chuyển tiếp pn quay lưng vào nhau, và không có dòng điện. Trên khe giữa hai đảo là một lớp silic điôxit dày vài chục nanômét. Trên lớp đó là một bản dẫn điện, gọi là cực cổng. Ôxit là chất cách điện tốt, nên không có dòng điện không đổi nào chạy vào cực cổng.
 
 Hãy làm cho cực cổng dương so với cực nguồn và khối. Cực cổng và lớp silic dưới nó tạo thành một tụ điện, với lớp ôxit ở giữa. Điện tích dương trên cực cổng hút electron lên bề mặt silic. Khi có đủ electron, một lớp mỏng của khối p chuyển thành loại n. Kênh electron này nối cực nguồn với cực máng, và dòng điện có thể chạy giữa chúng. Hiệu điện thế của cực cổng càng lớn, kênh càng có nhiều electron, và điện trở của nó càng nhỏ.
 
@@ -38,7 +38,7 @@ Bảng thông số của 2N7000 cho ngưỡng ít nhất là $\qty{0.8}{V}$, đi
 Các đường đặc trưng của một mô hình 2N7000, khớp với các đường đặc trưng ra điển hình trong bảng thông số [@onsemi2025mosfet]. (a) Dòng điện cực máng theo $V_\mathrm{GS}$ ở $V_\mathrm{DS} = \qty{10}{V}$. Đường liền là linh kiện điển hình, có ngưỡng $\qty{2.5}{V}$; các chấm được đọc từ bảng thông số. Đường đứt là một linh kiện có ngưỡng lớn nhất trong bảng thông số, $\qty{3.0}{V}$. Ở $\qty{3.3}{V}$, hai linh kiện mang nhiều nhất $\qty{152}{mA}$ và $\qty{36}{mA}$. (b) Dòng điện cực máng của linh kiện điển hình theo $V_\mathrm{DS}$, với bốn hiệu điện thế của cực cổng. Mỗi đường bắt đầu bằng một đoạn thẳng, tức là một điện trở, rồi nằm ngang. Đường đứt đánh dấu mức $\qty{200}{mA}$ của một quạt nhỏ.
 :::
 
-@fig:trn-mosfet-curves (a) cho thấy dòng điện theo hiệu điện thế của cực cổng. Dưới ngưỡng không có dòng điện. Trên ngưỡng, dòng điện tăng gần như theo bình phương của $V_\mathrm{GS} - V_\mathrm{th}$, và chậm hơn khi dòng điện lớn. Các đường đặc trưng điển hình trong bảng thông số cho $\qty{70}{mA}$ ở $\qty{3}{V}$ và $\qty{400}{mA}$ ở $\qty{4}{V}$. Chúng thuộc về một linh kiện có ngưỡng khoảng $\qty{2.5}{V}$, cao hơn giá trị điển hình trong bảng một chút. Một linh kiện có ngưỡng lớn nhất, $\qty{3.0}{V}$, có cùng đường cong ấy dịch sang phải nửa vôn.
+@fig:trn-mosfet-curves (a) cho thấy dòng điện theo hiệu điện thế của cực cổng. Dưới ngưỡng không có dòng điện; trên ngưỡng, dòng điện tăng gần như theo bình phương của $V_\mathrm{GS} - V_\mathrm{th}$, và chậm hơn khi dòng điện lớn. Các đường đặc trưng điển hình trong bảng thông số cho $\qty{70}{mA}$ ở $\qty{3}{V}$ và $\qty{400}{mA}$ ở $\qty{4}{V}$. Chúng thuộc về một linh kiện có ngưỡng khoảng $\qty{2.5}{V}$, cao hơn giá trị điển hình trong bảng một chút. Một linh kiện có ngưỡng lớn nhất, $\qty{3.0}{V}$, có cùng đường cong ấy dịch sang phải nửa vôn.
 
 Các đường đặc trưng ra trên @fig:trn-mosfet-curves (b) trông giống của tranzito lưỡng cực, với hiệu điện thế của cực cổng thay cho dòng điện cực gốc. Mỗi đường nằm ngang khi $V_\mathrm{DS}$ lớn: ở đó MOSFET là một nguồn dòng do cực cổng đặt ra. Khi $V_\mathrm{DS}$ nhỏ, mỗi đường là một đoạn thẳng qua gốc toạ độ, nên kênh dẫn là một điện trở. Điện trở ấy là *điện trở khi mở* $R_\mathrm{on}$, và khoá làm việc ở đó. Bảng thông số cho nhiều nhất $\qty{5.3}{Ω}$ ở $V_\mathrm{GS} = \qty{4.5}{V}$ và $\qty{5}{Ω}$ ở $\qty{10}{V}$; giá trị điển hình là $\qty{1.8}{Ω}$ và $\qty{1.2}{Ω}$ [@onsemi2025mosfet]. Như vậy MOSFET đang mở là một điện trở nhỏ, còn tranzito lưỡng cực bão hoà có một sụt áp cố định khoảng $\qty{0.2}{V}$.
 
@@ -48,17 +48,17 @@ Các đường đặc trưng ra trên @fig:trn-mosfet-curves (b) trông giống 
 Một chân của ESP32 đóng ngắt một LED đỏ từ nguồn $\qty{5.0}{V}$ qua một 2N7000. Điện trở $\qty{220}{Ω}$ nối tiếp với cực cổng giới hạn dòng điện ồ vào lúc đầu. Điện trở $\qty{100}{kΩ}$ giữ cực cổng ở mức đất khi chân bị thả nổi. LED của @fig:dio-led, cùng điện trở $\qty{330}{Ω}$ của nó, lấy $\qty{9.7}{mA}$.
 :::
 
-@fig:trn-esp32 là khoá ấy. Nó trông giống @fig:trn-switch, với một MOSFET thay cho tranzito lưỡng cực. Cực cổng không lấy dòng điện không đổi, nên chân giữ trọn $\qty{3.3}{V}$ của nó. Câu hỏi là $\qty{3.3}{V}$ có đủ hay không. Bảng trong bảng thông số chỉ cam kết $R_\mathrm{on}$ ở $\qty{4.5}{V}$ và $\qty{10}{V}$. Ở $\qty{3.3}{V}$, nó không cam kết gì, và ngưỡng có thể cao tới $\qty{3.0}{V}$.
+Khoá trên @fig:trn-esp32 trông giống @fig:trn-switch, với một MOSFET thay cho tranzito lưỡng cực. Cực cổng không lấy dòng điện không đổi, nên chân giữ trọn $\qty{3.3}{V}$ của nó. Nhưng $\qty{3.3}{V}$ có đủ không? Bảng trong bảng thông số chỉ cam kết $R_\mathrm{on}$ ở $\qty{4.5}{V}$ và $\qty{10}{V}$. Ở $\qty{3.3}{V}$, nó không cam kết gì, và ngưỡng có thể cao tới $\qty{3.0}{V}$.
 
 ::: example ex:trn-esp32 (Điều khiển 2N7000 từ một chân của ESP32)
 *Bài toán.* Một chân của ESP32 đặt $\qty{3.3}{V}$ vào cực cổng của một 2N7000. Nó có đóng ngắt được LED đỏ trên @fig:trn-esp32, ở khoảng $\qty{10}{mA}$ không? Nó có đóng ngắt được một quạt nhỏ $\qty{5}{V}$ lấy $\qty{200}{mA}$ không?
 
-*Lời giải.* Với linh kiện điển hình, mô hình của @fig:trn-mosfet-curves cho nhiều nhất $\qty{152}{mA}$ ở $V_\mathrm{GS} = \qty{3.3}{V}$ và $R_\mathrm{on} = \qty{2.66}{Ω}$ khi dòng điện nhỏ. Khi đó LED lấy $\qty{9.7}{mA}$, và MOSFET chỉ sụt $\qty{9.7}{mA} \times \qty{2.66}{Ω} = \qty{26}{mV}$. Một linh kiện có ngưỡng lớn nhất vẫn cho tới $\qty{36}{mA}$, với $R_\mathrm{on} = \qty{4.85}{Ω}$, và LED vẫn sáng hẳn. Cái quạt thì khác. Ngay cả linh kiện điển hình cũng chỉ cho tối đa $\qty{152}{mA}$, còn linh kiện tệ nhất cho $\qty{36}{mA}$. Quạt sẽ chỉ nhận một phần hiệu điện thế, còn MOSFET nhận phần còn lại và nóng lên.
+*Lời giải.* Với linh kiện điển hình, mô hình của @fig:trn-mosfet-curves cho nhiều nhất $\qty{152}{mA}$ ở $V_\mathrm{GS} = \qty{3.3}{V}$ và $R_\mathrm{on} = \qty{2.66}{Ω}$ khi dòng điện nhỏ. Khi đó LED lấy $\qty{9.7}{mA}$, và MOSFET chỉ sụt $\qty{9.7}{mA} \times \qty{2.66}{Ω} = \qty{26}{mV}$. Một linh kiện có ngưỡng lớn nhất vẫn cho tới $\qty{36}{mA}$, với $R_\mathrm{on} = \qty{4.85}{Ω}$, và LED vẫn sáng hẳn. Cái quạt thì khác: ngay cả linh kiện điển hình cũng chỉ cho tối đa $\qty{152}{mA}$, còn linh kiện tệ nhất cho $\qty{36}{mA}$. Quạt sẽ chỉ nhận một phần hiệu điện thế, còn MOSFET nhận phần còn lại và nóng lên.
 
 *Kiểm tra.* Các đáp số cho linh kiện tệ nhất đến từ mô hình, dịch tới ngưỡng $\qty{3.0}{V}$, chứ không phải từ một cam kết của bảng thông số. Khoảng dư cho LED rất lớn, nên đáp số vẫn đứng vững. Với cái quạt, hãy dùng một MOSFET mà bảng thông số cho $R_\mathrm{on}$ ở $V_\mathrm{GS} = \qty{2.5}{V}$ hoặc thấp hơn, hoặc điều khiển cực cổng từ $\qty{5}{V}$.
 :::
 
-Quy tắc của ví dụ là chung. MOSFET chỉ là một khoá an toàn khi bảng thông số của nó cho $R_\mathrm{on}$ ở hiệu điện thế cực cổng mà bạn có. Ngưỡng thấp hơn hiệu điện thế của chân là chưa đủ, vì ở ngưỡng linh kiện chỉ mang $\qty{1}{mA}$.
+Quy tắc này là chung: MOSFET chỉ là một khoá an toàn khi bảng thông số của nó cho $R_\mathrm{on}$ ở hiệu điện thế cực cổng mà bạn có. Ngưỡng thấp hơn hiệu điện thế của chân là chưa đủ, vì ở ngưỡng linh kiện chỉ mang $\qty{1}{mA}$.
 
 ## Cực cổng là một tụ điện
 
