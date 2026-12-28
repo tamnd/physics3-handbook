@@ -67,7 +67,7 @@ In the simulated check, the phone on the record player reads a mean of \qty{-3.4
 
 The readings fall on a straight line, so $\alpha$ stayed constant, as a friction that is nearly the same at every speed predicts. The offset of \qty{0.012}{rad/s} moves the stop by only $\qty{0.012}{rad/s}/\qty{0.200}{rad/s^2} = \qty{0.06}{s}$.
 
-In the check, both methods give \qty{3.47}{rad/s}, about 0.6 per cent below \qty{3.49}{rad/s}. A late start and an early stop of about \qty{0.1}{s} each make the interval wrong by about \qty{0.2}{s}. That is also 0.6 per cent of \qty{36.2}{s}. No source here gives how true the scale of a phone gyroscope is, so neither method alone settles this difference. Timing 100 turns, about 3 minutes, cuts the stopwatch error to about 0.1 per cent.
+In the check, both methods give \qty{3.47}{rad/s}, about 0.6 per cent below \qty{3.49}{rad/s}. A late start and an early stop of about \qty{0.1}{s} each make the interval wrong by about \qty{0.2}{s}. That is also 0.6 per cent of \qty{36.2}{s}. No source here gives how true the scale of a phone gyroscope is. The stopwatch is good to only 0.6 per cent, so these readings cannot show whether the player runs slow. Timing 100 turns, about 3 minutes, cuts the stopwatch error to about 0.1 per cent.
 
 ::: check chk:rot-gyroscope-lab
 1. A record player turns at 45 rpm, clockwise seen from above. What does a phone face up on it read for $\omega_z$?

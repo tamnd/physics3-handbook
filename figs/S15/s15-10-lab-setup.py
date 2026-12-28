@@ -44,19 +44,19 @@ def side(c):
 
 
 def above(c):
-    c.view(-1.15, 1.15, -1.05, 1.05)
+    c.view(-1.2, 1.2, -1.25, 1.05)
     c.circle((0.0, 0.0), 0.78, color="ink", width=style.CTRL, fill="muted!35")
     a = math.radians(-60.0)
     c.path([(0.68 * math.cos(a), 0.68 * math.sin(a)), (0.88 * math.cos(a), 0.88 * math.sin(a))], color="ink",
            width=3.0)
-    c.text((0.9 * math.cos(a) + 0.05, 0.9 * math.sin(a) - 0.04), "tape mark", pos="below")
+    c.text((0.9 * math.cos(a) + 0.08, 0.9 * math.sin(a) - 0.06), "tape mark", pos="below")
     c.rounded_rect(-0.17, -0.32, 0.17, 0.32, 0.04, color="ink", width=style.CTRL, fill="light")
     c.path([(0.0, 0.0), (0.55, 0.0)], color="ink", width=style.AXIS, arrow="->")
     c.label((0.55, 0.0), "x", pos="right")
     c.path([(0.0, 0.0), (0.0, 0.55)], color="ink", width=style.AXIS, arrow="->")
     c.label((0.0, 0.55), "y", pos="above")
     axis_mark(c, (0.0, 0.0), 0.05)
-    c.label((0.0, -0.06), "z", pos="below")
+    c.label((0.04, -0.04), "z", pos="below right")
     turn_arrow(c, (0.0, 0.0), 0.92, 100.0, 170.0, color="accent")
     c.label((0.92 * math.cos(math.radians(120)), 0.92 * math.sin(math.radians(120))), r"+\omega_z", pos="above")
 
