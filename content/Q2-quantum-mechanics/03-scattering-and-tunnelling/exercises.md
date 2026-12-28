@@ -85,3 +85,67 @@ Describe an argon atom by a square well of the width $\qty{0.40}{nm}$ on a line.
 ::: figure fig:tnl-ex-peaks {fig=q2-03-ex-peaks width=0.8}
 Transmission through two barriers against the energy, for @exr:tnl-peaks.
 :::
+
+## A barrier of any shape
+
+::: exercise exr:tnl-tent (A tent) {level=2 kind=derivation}
+A hill has the form of a tent: $U = U_0(1 - |x|/b)$ between $-b$ and $b$. (a) At the height $E$ the tent has the half width $c$. Show that $G = \frac83\kappa_\mathrm{m}c$, where $\kappa_\mathrm{m}$ belongs to the top. (b) Put the box, the round hill and the tent in order, for the same $\kappa_\mathrm{m}$ and the same $c$. (c) Find $e^{-G}$ for electrons of $\qty{1.0}{eV}$ with $U_0 = \qty{2.0}{eV}$ and $b = \qty{1.0}{nm}$. (d) A computer finds $T = 9.5 \times 10^{-4}$. By how much is the rule wrong?
+:::
+
+::: exercise exr:tnl-skew (A hill on graph paper) {level=2 kind=data}
+@fig:tnl-ex-hill shows the potential energy of an electron on its way between two places. The electron has $\qty{1.0}{eV}$. (a) Read the two turning points. (b) Cut the hill into slices of $\qty{0.2}{nm}$, starting at $x = 0$. Read $U$ in the middle of each slice, and find $\kappa$ there. (c) Add the slices to get $G$, and estimate $T$. (d) Repeat this for $\qty{1.5}{eV}$. By which factor does $T$ grow?
+:::
+
+::: figure fig:tnl-ex-hill {fig=q2-03-ex-hill width=0.8}
+A hill without symmetry, for @exr:tnl-skew.
+:::
+
+## Alpha decay
+
+::: exercise exr:tnl-radon (The radon in a cellar) {level=1 kind=computation}
+Radon 222 seeps out of the ground and collects in cellars. It decays into polonium 218, with $Q = \qty{5.590}{MeV}$. Take $r_1 = \qty{8.79}{fm}$ and $\mu c^2 = \qty{3661}{MeV}$. (a) Find the outer turning point. (b) Find $G$. (c) How often does the alpha particle knock each second? (d) Find the half-life, and compare it with the measured 3.82 days.
+:::
+
+::: exercise exr:tnl-uranium (An odd uranium) {level=2 kind=data}
+@fig:tnl-ex-uranium shows the half-lives of five isotopes of uranium with even numbers of neutrons. (a) Draw a straight line through them, and find its slope. (b) Which slope does the first term of @eq:tnl-gamow-short give, for powers of ten? (c) Uranium 235 has $Q = \qty{4.678}{MeV}$. Which half-life do you read from your line? (d) The measured half-life is $7.04 \times 10^8$ years. How is this difference good for us?
+:::
+
+::: figure fig:tnl-ex-uranium {fig=q2-03-ex-uranium width=0.8}
+Half-lives of the isotopes 230, 232, 234, 236 and 238 of uranium, for @exr:tnl-uranium. $Q$ is counted in MeV.
+:::
+
+::: exercise exr:tnl-sun (Two protons in the Sun) {level=2 kind=derivation}
+Two protons meet with the kinetic energy $E$ in all. (a) The protons are far smaller than the outer turning point. Let $r_1$ go to zero in @eq:tnl-gamow-hill, and show that
+$$ G = \frac{2\pi}{\hbar v}\,\frac{e^2}{4\pi\varepsilon_0} , $$
+where $v$ is their relative speed. (b) Find $G$ and $e^{-G}$ for $E = \qty{6.0}{keV}$. The reduced mass is half a proton mass, $\mu c^2 = \qty{469}{MeV}$. (c) In the centre of the Sun $k_\mathrm{B}T$ is $\qty{1.35}{keV}$. Find $e^{-G}$ for this energy. (d) Why do the few fast protons do most of the work?
+:::
+
+## Electrons that leave a metal
+
+::: exercise exr:tnl-scan (Read a scan) {level=2 kind=data}
+A tip moves over a metal at a constant height, and the current is recorded, @fig:tnl-ex-scan. The work function is $\qty{4.5}{eV}$. (a) How far apart are the atoms? (b) How much higher is the surface over one atom than between two atoms? (c) At the middle the tip passes the edge of one layer of atoms. Which side is higher, and by how much? (d) Why does one draw the current on a logarithmic scale?
+:::
+
+::: figure fig:tnl-ex-scan {fig=q2-03-ex-scan width=1}
+The current along a line of $\qty{4}{nm}$, for @exr:tnl-scan.
+:::
+
+::: exercise exr:tnl-cold-tip (A cold tip) {level=2 kind=computation}
+At the end of a tip with the radius $r$ the field is about $\mathcal E = V/(5r)$. A tungsten tip has $r = \qty{100}{nm}$ and $\phi = \qty{4.5}{eV}$. (a) Which voltage gives $\qty{4.0}{V/nm}$? (b) How wide is the barrier then? (c) Lower the voltage by 10 %. By which factor does $e^{-G}$ fall? (d) The current of such a tip is not steady: it changes when single atoms of gas settle on it. Explain this with $G$.
+:::
+
+## A packet meets a barrier
+
+::: exercise exr:tnl-two-energies (A mixture of two energies) {level=1 kind=computation}
+A packet contains two energies with equal weights, 0.90 and $\qty{1.10}{eV}$. It meets the barrier of $\qty{2.0}{eV}$ and $\qty{1.0}{nm}$. For the two energies $T$ is $8.5 \times 10^{-5}$ and $2.4 \times 10^{-4}$. (a) Find $T$ for the packet. (b) Find the mean energy behind the barrier. (c) Has any electron gained energy? (d) How many electrons must you send until about ten are behind the barrier?
+:::
+
+::: exercise exr:tnl-peak-time (The peak behind the barrier) {level=3 kind=derivation}
+A long packet meets a barrier, with energies close to $E$ below the top. (a) Behind the barrier the waves are $\psi_ae^{ik_1(x - a) - iEt/\hbar}$. As in @exr:tnl-delay, the peak is where the phases agree. Show that it leaves the back edge at the time $t = \hbar\,\mathrm{d}\alpha/\mathrm{d}E$, where $\alpha$ is the phase of $\psi_a/A$. The peak of the free packet would be at the front edge at $t = 0$. (b) Take a thick barrier and the formula for $A$ in @der:tnl-barrier. Show that $\alpha = \pi/2 - 2\theta$ with $\tan\theta = \kappa/k_1$, as in @sec:tnl-under-the-step. So the time is the $\tau$ of @eq:tnl-delay, and the width does not appear in it. (c) Find $\tau$ for $E = \qty{1.0}{eV}$ and $U_0 = \qty{2.0}{eV}$. Beyond which width would the peak be faster than light? (d) Estimate $T$ for this width. Why can nobody send a message in this way?
+:::
+
+## Light tunnels through a gap
+
+::: exercise exr:tnl-wax (Tunnelling by the centimetre) {level=1 kind=computation}
+Radio waves of $\lambda = \qty{3.0}{cm}$ go through two large prisms of wax with $n = 1.50$. The waves meet the gap between the prisms at $45^\circ$. (a) Find $\delta$ from @eq:tnl-lab-depth. (b) For waves with the electric field along the faces, @eq:tnl-barrier becomes $T = 1/(1 + 2.78\sinh^2\kappa d)$. Find $T$ for gaps of 1.0, 2.0 and $\qty{3.0}{cm}$. (c) Why is this experiment easier to do by hand than the one with light? (d) Name two changes, each of which lets almost nothing through.
+:::

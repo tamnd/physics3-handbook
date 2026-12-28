@@ -28,6 +28,36 @@ title: Solutions
 3. Down. A whole number of half waves must fit into the well. If the well is wider, the wave inside may be longer, and a longer wave has less energy.
 :::
 
+::: answer chk:tnl-any-barrier
+1. The round hill. Its exponent is $\pi/4$ of 20, which is 15.7. It lets $e^{4.3}$, about 70 times, more pass.
+2. $\kappa$ goes with the root of the mass, so it is twice as large everywhere, and so is $G$. $T$ becomes the square, $10^{-8}$.
+3. The hill is lower above the new energy, so $\kappa$ is smaller at each place. The turning points also move closer together, so the way is shorter.
+:::
+
+::: answer chk:tnl-alpha
+1. The first term is $3.93 \times 88/\sqrt{4.08} = 171$. It falls by one half of 1 %, which is 0.85. The half-life falls by the factor $e^{0.85} = 2.3$.
+2. $4.5 \times 10^9$ years are $\qty{1.42e17}{s}$. With $7.9 \times 10^{20}$ knocks a second this makes $1.1 \times 10^{38}$ knocks, and all have failed.
+3. No. The hill and the energy $Q$ belong to the nucleus. The cold only slows the motion of whole atoms, and its energies are some hundred million times smaller than $Q$.
+:::
+
+::: answer chk:tnl-microscope
+1. $\kappa = \qty{10.25}{nm^{-1}}$, and $e^{-2\kappa\,\Delta s} = 1/2$ gives $\Delta s = 0.693/20.5 = \qty{0.034}{nm}$.
+2. With twice the voltage the current is twice as large. With $\qty{0.5}{nm}$ more it falls by the factor $e^{-10.87} = 2 \times 10^{-5}$.
+3. In a hot wire some electrons have enough energy to go over the top of the barrier. In field emission the metal is cold, and electrons go through the barrier, because the field has made it thin.
+:::
+
+::: answer chk:tnl-packets
+1. Zero. There is one electron, and it has been found in front. The packet behind the barrier no longer describes anything.
+2. The mean over both packets stays the same: $1.004 = 0.171 \times 1.028 + 0.829\,E'$. So $E' = \qty{0.999}{eV}$.
+3. The packet is much longer, so its energies lie close together. $T$ is that of the beam, 0.169, and the mean energy stays at $\qty{1.00}{eV}$.
+:::
+
+::: answer chk:tnl-lab
+1. The gap must open slowly, so that it stays below a micrometre over a width that you can see. The lens with $f = \qty{5}{cm}$ is curved 20 times more. The spot would be $\sqrt{20} = 4.5$ times smaller, only $\qty{0.2}{mm}$.
+2. None. If the edge does not move with the colour, no tail has crossed air there. The glass is pressed flat, or something wet fills the gap.
+3. The angle is beyond the critical angle, as $E$ is below $U_0$: in the gap there is a tail and no travelling wave. The gap $d$ stands for the width $a$.
+:::
+
 ## A step
 
 ::: answer exr:tnl-both-ways
@@ -170,4 +200,106 @@ One window cannot fix the depth, because each whole number of half waves gives a
 
 ::: solution exr:tnl-peaks
 The figure was computed with a gap of $\qty{6.0}{nm}$, so the estimate is good. For the second peak the same correction fails: there $1/\kappa = \qty{4.8}{nm}$ is more than the barrier is thick. It is an accident that the ratio is so close to 4. A finite well has its levels closer together than a box, but the second peak is not held by a thick wall any more. For (e) you can also think in times. A narrow peak belongs to an electron that stays long in the gap, and a wide one to an electron that is soon gone.
+:::
+
+## A barrier of any shape
+
+::: hint exr:tnl-tent
+Above the energy $E$ the tent is again a tent, with the half width $c$. By symmetry you need only one side.
+:::
+
+::: answer exr:tnl-tent
+(a) See the solution. (b) In units of $\kappa_\mathrm{m}c$ the exponents are 4 for the box, $\pi = 3.14$ for the round hill and $8/3 = 2.67$ for the tent. So the tent lets the most through. (c) $c = \qty{0.50}{nm}$ and $\kappa_\mathrm{m} = \qty{5.123}{nm^{-1}}$, so $G = 6.83$ and $e^{-G} = 1.08 \times 10^{-3}$. (d) The rule is 14 % too high.
+:::
+
+::: solution exr:tnl-tent
+(a) At $|x| = c$ the tent has the height $E$, so $U - E = (U_0 - E)(1 - |x|/c)$. Then $\kappa(x) = \kappa_\mathrm{m}\sqrt{1 - |x|/c}$. The integral of the root from 0 to $c$ is $\frac23c$. There are two sides, and $G$ has a factor of 2 in front. This gives $2 \times 2 \times \frac23\kappa_\mathrm{m}c = \frac83\kappa_\mathrm{m}c$. (b) A pointed hill has the least area near its top, and the tail profits from this. (c) The half width at $\qty{1.0}{eV}$ is $c = b(1 - E/U_0)$, half of $b$.
+:::
+
+::: answer exr:tnl-skew
+(a) About 0.05 and $\qty{1.18}{nm}$. (b) In the middles 0.1, 0.3, 0.5, 0.7, 0.9 and $\qty{1.1}{nm}$ the hill has 1.87, 3.16, 2.98, 2.35, 1.71 and $\qty{1.18}{eV}$. This gives $\kappa = 4.8$, 7.5, 7.2, 6.0, 4.3 and $\qty{2.2}{nm^{-1}}$. (c) The sum is 32.0, and $G = 2 \times 0.2 \times 32.0 = 12.8$. So $T \approx 3 \times 10^{-6}$. (d) At $\qty{1.5}{eV}$ the values are 3.1, 6.6, 6.2, 4.7, 2.3 and 0. Then $G = 9.2$ and $T \approx 1 \times 10^{-4}$. It grows by a factor of about 40.
+:::
+
+::: solution exr:tnl-skew
+In the last slice of (d) the hill is lower than $\qty{1.5}{eV}$, so this slice adds nothing. Your own readings may differ by some hundredths of an electronvolt, and $G$ then moves by a few tenths. With very thin slices the exponents are 12.3 and 8.9. A computer that solves the Schrödinger equation finds $T = 8 \times 10^{-6}$ and $2.1 \times 10^{-4}$, a growth by a factor of 27. Six slices and a pencil get the power of ten.
+:::
+
+## Alpha decay
+
+::: answer exr:tnl-radon
+(a) $r_2 = 2 \times 84 \times 1.440/5.590 = \qty{43.3}{fm}$. (b) $\cos\beta_1 = \sqrt{8.79/43.3} = 0.4507$, $\beta_1 = 1.1033$ and $\sin\beta_1\cos\beta_1 = 0.4023$. The factor in front is 88.7, so $G = 88.7 \times 0.7010 = 62.2$. (c) $v = 0.0553\,c = \qty{1.66e7}{m/s}$, and $v/(2r_1) = 9.4 \times 10^{20}$ per second. (d) $t_{1/2} = 0.693 \times e^{62.2}/(9.4 \times 10^{20})$ seconds, which is about $\qty{7.6e5}{s}$ or 9 days. The measured half-life is 2.3 times shorter.
+:::
+
+::: solution exr:tnl-radon
+The factor in front is $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43.28 \times 202.3/197.3 = 88.7$. A factor of 2.3 is typical for the model. It corresponds to a mistake of 0.8 in $G$. The half-life of some days makes radon a danger. It is long enough for the gas to come up through the ground, and short enough for many atoms to decay while they are in your lungs.
+:::
+
+::: answer exr:tnl-uranium
+(a) The slope is about 145 powers of ten for each unit of $1/\sqrt Q$. (b) $3.93 \times 90/2.303 = 154$. (c) $1/\sqrt{4.678} = 0.4623$, and the line gives about $4 \times 10^6$ years. (d) Uranium 235 lives nearly 200 times longer than its neighbours suggest. With 4 million years nothing would be left of the uranium 235 that the Earth was born with.
+:::
+
+::: solution exr:tnl-uranium
+(a) The first and the last dot are $9.65 + 1.26 = 10.9$ powers of ten apart, over $0.4839 - 0.4085 = 0.0754$. This gives 145. (b) The daughter is thorium, so $Z_\mathrm{d} = 90$, and $\ln 10 = 2.303$ turns the exponent into powers of ten. The formula leaves out a part of the integral, and it is 6 % too steep. (d) The Earth is $4.5 \times 10^9$ years old. That is more than 1000 half-lives of 4 million years, but only 6.4 of the true ones. Nuclear reactors run on the odd neutron of uranium 235.
+:::
+
+::: hint exr:tnl-sun
+For $r_1 = 0$ the angle $\beta_1$ is $\pi/2$. Then write $E$ as $\frac12\mu v^2$.
+:::
+
+::: answer exr:tnl-sun
+(a) See the solution. (b) $v = c\sqrt{2 \times 6.0/(469 \times 10^3)} = 5.06 \times 10^{-3}\,c$. So $G = 2\pi/(137 \times 5.06 \times 10^{-3}) = 9.06$ and $e^{-G} = 1.2 \times 10^{-4}$. (c) $v = 2.40 \times 10^{-3}\,c$, $G = 19.1$ and $e^{-G} = 5 \times 10^{-9}$. (d) From $\qty{1.35}{keV}$ to $\qty{6}{keV}$ the Gamow factor grows 23 000 times. Fast pairs are rare, but not as rare as that.
+:::
+
+::: solution exr:tnl-sun
+(a) With $\beta_1 = \pi/2$, @eq:tnl-gamow-hill is $G = \pi r_2\sqrt{2\mu E}/\hbar = \pi r_2\mu v/\hbar$. For two protons $r_2 = \frac{e^2}{4\pi\varepsilon_0E}$, and $E = \frac12\mu v^2$. This gives the formula. In (b) use $\frac{e^2}{4\pi\varepsilon_0\hbar c} = \frac{1}{137}$. A classical proton of (c) would turn round at $r_2 = \qty{1070}{fm}$, a thousand times the reach of the strong force. (d) In a gas the number of pairs near the energy $E$ goes with $\sqrt E\,e^{-E/(k_\mathrm{B}T)}$. From 1.35 to $\qty{6}{keV}$ it falls by a factor of 15. The product with the Gamow factor still grows about 1500 times. A second step is needed for the fusion: one of the two protons must become a neutron, and this is far rarer than the tunnelling.
+:::
+
+## Electrons that leave a metal
+
+::: answer exr:tnl-scan
+(a) There are seven ripples on each $\qty{2}{nm}$, so the atoms are $\qty{0.29}{nm}$ apart. (b) The current changes by a factor of about 1.9 between a peak and a valley. $\ln 1.9 = 0.64$, and $2\kappa = \qty{21.7}{nm^{-1}}$, so the height differs by $\qty{0.03}{nm}$. (c) The right side is higher. The current is about 165 times larger there, and $\ln 165/21.7 = \qty{0.235}{nm}$. (d) The logarithm of the current goes with the height, so the curve is a picture of the surface.
+:::
+
+::: solution exr:tnl-scan
+On the right the surface is higher, so the gap is smaller and the current larger. For (c) compare peak with peak, or valley with valley. On a linear scale the left half of the curve would lie flat on the axis. In practice one does not scan a rough surface at a constant height, because a step of three layers is enough to break the tip. The control circuit lets the tip follow the surface.
+:::
+
+::: answer exr:tnl-cold-tip
+(a) $V = 5r\mathcal E = 5 \times 100 \times 4.0 = \qty{2000}{V}$. (b) $\phi/(e\mathcal E) = \qty{1.1}{nm}$. (c) $G$ grows from 16.3 to $16.3/0.9 = 18.1$. The factor is $e^{1.81} = 6.1$. (d) A foreign atom changes the work function at its place, and so it changes $G$.
+:::
+
+::: solution exr:tnl-cold-tip
+(d) By @eq:tnl-field $G$ goes with $\phi^{3/2}$. If $\phi$ rises by 1 %, $G$ rises by 1.5 %, which is 0.24. The current from this place falls by 22 %. A real tip therefore stands in the best vacuum that one can make, and its electronics must smooth the current.
+:::
+
+## A packet meets a barrier
+
+::: answer exr:tnl-two-energies
+(a) $T = \frac12(8.5 + 24) \times 10^{-5} = 1.6 \times 10^{-4}$. (b) $(0.90 \times 8.5 + 1.10 \times 24)/(8.5 + 24) = \qty{1.05}{eV}$. (c) No. More of the fast ones have passed. (d) About 60 000.
+:::
+
+::: solution exr:tnl-two-energies
+Behind the barrier the weights are no longer equal: $8.5/32.5 = 26$ % belong to $\qty{0.90}{eV}$ and 74 % to $\qty{1.10}{eV}$. In front almost nothing has changed. The mean energy there is lower by only $1.6 \times 10^{-4} \times \qty{0.05}{eV} = \qty{8}{\micro eV}$. For (d), $10/(1.6 \times 10^{-4}) \approx 62\,000$. You will not find exactly ten each time, but about 7 to 13.
+:::
+
+::: hint exr:tnl-peak-time
+In (b), use $\tan\theta - \cot\theta = -2\cot2\theta$.
+:::
+
+::: answer exr:tnl-peak-time
+(a), (b) See the solution. (c) $\tau = 0.658/\sqrt{1.0 \times 1.0} = \qty{0.66}{fs}$. Light goes $\qty{197}{nm}$ in this time, so the peak would win for a barrier wider than $\qty{197}{nm}$. (d) $2\kappa a = 10.25 \times 197 = 2020$, and $e^{-2020}$ is about $10^{-877}$. Nobody will ever see an electron there.
+:::
+
+::: solution exr:tnl-peak-time
+(a) The phase behind the barrier is $\alpha + k_1(x - a) - Et/\hbar$. At $x = a$ its derivative by $E$ is $\mathrm{d}\alpha/\mathrm{d}E - t/\hbar$, and it is zero at the given time. (b) For a thick barrier $\cosh\kappa a \approx \sinh\kappa a \approx \frac12e^{\kappa a}$. So $A/\psi_a \approx \frac12e^{\kappa a}\left[1 + \frac i2(\tan\theta - \cot\theta)\right] = \frac12e^{\kappa a}(1 - i\cot2\theta)$. The bracket is $-ie^{2i\theta}/\sin2\theta$, with the phase $2\theta - \pi/2$. The phase of $\psi_a/A$ is the opposite, and only $-2\theta$ depends on $E$. The width sits in the size $e^{\kappa a}$ and not in the phase. (d) A signal needs at least one electron behind the barrier. If you make the first packet so strong that one gets through, its own front has long been there. The formula also needs a packet so long that it is wide compared with the way that it wins. So the early peak always lies inside the front of the free packet.
+:::
+
+## Light tunnels through a gap
+
+::: answer exr:tnl-wax
+(a) $n^2\sin^2 45^\circ = 1.125$, so $\delta = 3.0/(4\pi\sqrt{0.125}) = \qty{0.68}{cm}$. (b) $\kappa = 1/(2\delta) = \qty{0.74}{cm^{-1}}$, and $T = 0.35$, 0.076 and 0.017. (c) You can set and read a gap of a centimetre with a ruler. (d) Pull the prisms some wavelengths apart, or let the waves meet the face at a flatter angle.
+:::
+
+::: solution exr:tnl-wax
+(b) $\kappa d = 0.74$, 1.48 and 2.22, so $\sinh^2\kappa d = 0.66$, 4.35 and 20.8. Jagadish Chandra Bose did this experiment with radio waves and two prisms in Calcutta before 1900. For (d): at $\qty{10}{cm}$ the factor $e^{-d/\delta}$ is $4 \times 10^{-7}$. At $70^\circ$ the root in @eq:tnl-lab-depth becomes 0.99 in place of 0.35, and the tail is three times shorter.
 :::
