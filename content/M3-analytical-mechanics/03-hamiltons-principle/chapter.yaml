@@ -1,5 +1,5 @@
 title: Hamilton's principle
-budget: 34
+budget: 36
 concepts: [action, hamiltons-principle, kinetic-focus, equivalent-lagrangians]
 figures: [m3-03-opening, m3-03-predict, m3-03-family, m3-03-integrand, m3-03-bend, m3-03-variation, m3-03-bump, m3-03-second-variation, m3-03-saddle, m3-03-focus, m3-03-fermat, m3-03-arrows, m3-03-exr-triangle, m3-03-exr-free-end, m3-03-chain, m3-03-shift, m3-03-grid, m3-03-energy, m3-03-lab-setup, m3-03-lab-path, m3-03-exr-lift, m3-03-exr-shelf, m3-03-exr-dido, m3-03-exr-two-step, m3-03-exr-leapfrog]
 interactive: [act-paths, act-oscillator-focus, act-grid]

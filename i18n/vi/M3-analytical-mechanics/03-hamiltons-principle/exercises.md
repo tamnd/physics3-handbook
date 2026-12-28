@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M3-analytical-mechanics/03-hamiltons-principle/exercises.md
-source_hash: "51df97f3"
+source_hash: "130d4961"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ Xét hàm Lagrange $\mathcal{L} = \mathrm{e}^{\gamma t}\bigl(\tfrac12 m\dot x^2 
 Đặt cú ném của @ex:act-grid-throw lên một lưới chỉ có $N = 2$ bước $\Delta t = \qty{0.5}{s}$, với một điểm bên trong $q_1$ (@fig:act-exr-two-step). (a) Viết $S_\mathrm{d}$ như một hàm của $q_1$. (b) Tìm $q_1$ làm nó dừng, và giá trị của $S_\mathrm{d}$ tại đó. (c) So sánh cả hai với @exr:act-triangle.
 :::
 
-::: figure fig:act-exr-two-step {fig=m3-03-exr-two-step width=0.6}
+::: figure fig:act-exr-two-step {fig=m3-03-exr-two-step width=1}
 (a) Một đường đi hai bước trên lưới cho một cú ném: hai đầu cố định và một điểm $q_1$ ở giữa tự do (nét mực), với parabol trơn vẽ nét đứt. (b) Tác dụng rời rạc theo $q_1$: một parabol có bề lõm hướng lên.
 :::
 

@@ -94,7 +94,7 @@ Take the Lagrangian $\mathcal{L} = \mathrm{e}^{\gamma t}\bigl(\tfrac12 m\dot x^2
 Put the throw of @ex:act-grid-throw on a grid of only $N = 2$ steps of $\Delta t = \qty{0.5}{s}$, with one inner point $q_1$ (@fig:act-exr-two-step). (a) Write $S_\mathrm{d}$ as a function of $q_1$. (b) Find the $q_1$ that makes it stationary, and the value of $S_\mathrm{d}$ there. (c) Compare both with @exr:act-triangle.
 :::
 
-::: figure fig:act-exr-two-step {fig=m3-03-exr-two-step width=0.6}
+::: figure fig:act-exr-two-step {fig=m3-03-exr-two-step width=1}
 (a) A grid path of two steps for a throw: the ends are fixed and one point $q_1$ in the middle is free (ink), with the smooth parabola dashed. (b) The discrete action against $q_1$: a parabola that opens upward.
 :::
 
