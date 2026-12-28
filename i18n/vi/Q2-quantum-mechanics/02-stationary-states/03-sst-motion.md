@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ những trạng thái đứng yên
 source: content/Q2-quantum-mechanics/02-stationary-states/03-sst-motion.md
-source_hash: "090be83a"
+source_hash: "7edc041b"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $$ T_\mathrm{rev} = \frac{h}{E_1} = \frac{4ma^2}{\pi\hbar} . $$ {#eq:sst-revival
 @fig:sst-revival theo dõi một bó sóng từ lúc loe ra đến lúc trở về. Ở nửa thời gian ấy, đồng hồ của các trạng thái chẵn chỉ như lúc đầu, còn đồng hồ của các trạng thái lẻ chỉ hướng ngược lại. Kết quả là ảnh gương của khởi đầu, nằm ở phía bên kia của hộp. Ở một phần tư thời gian ấy, có hai bản sao nhỏ hơn, mỗi bên một bản. Bạn sẽ tính cả hai trường hợp trong @exr:sst-mirror.
 
 ::: figure fig:sst-revival {fig=q2-02-revival width=1}
-Mật độ của một bó sóng hẹp trong hộp ở sáu thời điểm. Nó bắt đầu ở bên trái và chuyển động sang phải. (b) Nó vừa đập vào vách. (c) Nó lấp đầy hộp. (d) Ở một phần tư thời gian hồi sinh, có hai bản sao. (e) Ở một nửa thời gian ấy, có một bó sóng, là ảnh gương của lúc đầu. (f) Khi đủ thời gian, khởi đầu trở lại.
+Mật độ của một bó sóng hẹp trong hộp ở sáu thời điểm. Nó bắt đầu ở bên trái và chuyển động sang phải. (b) Nó đang đập vào vách. (c) Nó lấp đầy hộp. (d) Ở một phần tư thời gian hồi sinh, có hai bản sao. (e) Ở một nửa thời gian ấy, có một bó sóng, là ảnh gương của lúc đầu. (f) Khi đủ thời gian, khởi đầu trở lại.
 :::
 
 ::: example ex:sst-revival-times (Hai thời gian hồi sinh)

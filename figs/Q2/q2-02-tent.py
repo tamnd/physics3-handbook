@@ -29,7 +29,7 @@ def tent(a, b, d):
         g.curve(lambda x, ns=ns: sum(AMP[n] * box(n, x) for n in ns), n=161, color="accent")
         c.label(g(0, 0), "0", pos="below", size="footnotesize")
         c.label(g(1, 0), "a", pos="below", size="footnotesize")
-    g = ph.Frame(d, (0, 8), (-4, 0.3), box=(0, 0, 3.8, 2.8))
+    g = ph.Frame(d, (0, 8), (-4, 0.9), box=(0, 0, 3.8, 2.8))
     g.axes("n", r"|c_n|^2", "", "", xticks=[1, 3, 5, 7], yticks=[], over=(0.08, 0.05))
     for k, name in ((0, "1"), (-1, "0.1"), (-2, "0.01"), (-3, "0.001"), (-4, "0.0001")):
         d.label(g(0, k), name, pos="left", size="footnotesize", gap=4)

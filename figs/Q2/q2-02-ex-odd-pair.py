@@ -12,9 +12,9 @@ sys.path.insert(0, "figs/Q2")
 from _q2_02 import box  # noqa: E402
 
 ALT = ("Three panels, each a density over a box from 0 to a, and each its own mirror image. At the start there are "
-       "two humps, at a quarter and three quarters of the box, and zero in the middle. After a quarter of a period "
-       "three equal humps fill the box. After half a period one high narrow hump stands in the middle, with two low "
-       "ones near the walls.")
+       "two humps, at one fifth and four fifths of the box, and zero in the middle. After a quarter of a period "
+       "there are three humps, and the middle one is a little higher. After half a period one high narrow hump "
+       "stands in the middle, with two low ones near the walls.")
 WORDS = [r"$t = 0$", r"$t = T/4$", r"$t = T/2$"]
 
 

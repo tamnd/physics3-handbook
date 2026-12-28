@@ -47,5 +47,5 @@ def circle(c):
                color="accent", width=style.CURVE)
         for z in zeros(r):
             c.point(g(z, math.sqrt(r * r - z * z)), color="accent", r=2.4)
-        c.label(g(r * math.cos(1.35), r * math.sin(1.35)), rf"{u}\,\mathrm{{eV}}", pos="above", color="accent",
+        c.label(g(0.5, math.sqrt(r * r - 0.25)), rf"{u}\,\mathrm{{eV}}", pos="above", color="accent",
                 size="footnotesize", gap=3)

@@ -1,7 +1,7 @@
 ---
 title: Trạng thái có một năng lượng
 source: content/Q2-quantum-mechanics/02-stationary-states/01-sst-one-energy.md
-source_hash: "8178c245"
+source_hash: "d492a34a"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Ta viết $\Psi$ cho hàm sóng đầy đủ, và $\psi$ cho phần chỉ phụ 
 Thừa số $e^{-iEt/\hbar}$ làm gì? Hãy hình dung tại mỗi chỗ $x$ có một mũi tên, như trong @sec:wfn-two-slits. Thừa số này quay mũi tên đi một góc $-Et/\hbar$ và giữ nguyên độ dài của nó. Mọi mũi tên cùng quay, nhanh như nhau, giống kim của nhiều chiếc đồng hồ do cùng một bánh răng kéo. @fig:sst-clock vẽ các mũi tên ấy.
 
 ::: figure fig:sst-clock {fig=q2-02-clock width=1}
-Trạng thái thấp nhất của một hộp ở ba thời điểm. Các mũi tên là giá trị của $\Psi$ tại chín chỗ, vẽ trong mặt phẳng phức với trục thực hướng lên trên. Trong một chu kì $h/E$, mỗi mũi tên quay một vòng theo chiều kim đồng hồ. Độ dài của nó không bao giờ thay đổi. Đường cong đứt nét cho biết độ dài của các mũi tên. Nó như nhau trong cả ba hình.
+Trạng thái thấp nhất của một hộp ở ba thời điểm. Các mũi tên là giá trị của $\Psi$ tại năm chỗ, vẽ trong mặt phẳng phức với trục thực hướng lên trên. Trong một chu kì $h/E$, mỗi mũi tên quay một vòng theo chiều kim đồng hồ. Độ dài của nó không bao giờ thay đổi. Đường cong đứt nét cho biết độ dài của các mũi tên. Nó như nhau trong cả ba hình.
 :::
 
 Một vòng quay mất thời gian $h/E$. Với năng lượng $\qty{1}{eV}$, đó là $\qty{4.14}{fs}$. Bình phương của môđun không biết gì về chuyện quay:

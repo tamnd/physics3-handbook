@@ -88,7 +88,7 @@ $$ T_\mathrm{rev} = \frac{h}{E_1} = \frac{4ma^2}{\pi\hbar} . $$ {#eq:sst-revival
 @fig:sst-revival follows a packet through its spread to its return. At half the time, the clocks of the even states point as at the start, and those of the odd states point the opposite way. The result is the mirror image of the start, on the other side of the box. At a quarter of the time there are two smaller copies, one on each side. You work out both in @exr:sst-mirror.
 
 ::: figure fig:sst-revival {fig=q2-02-revival width=1}
-The density of a narrow packet in a box at six times. It starts on the left and moves to the right. (b) It has hit the wall. (c) It fills the box. (d) At a quarter of the revival time there are two copies. (e) At half the time there is one packet, mirrored. (f) At the full time the start is back.
+The density of a narrow packet in a box at six times. It starts on the left and moves to the right. (b) It hits the wall. (c) It fills the box. (d) At a quarter of the revival time there are two copies. (e) At half the time there is one packet, mirrored. (f) At the full time the start is back.
 :::
 
 ::: example ex:sst-revival-times (Two revival times)
