@@ -1,7 +1,7 @@
 ---
 title: Các mode chuẩn
 source: content/M3-analytical-mechanics/06-small-oscillations/02-sml-modes.md
-source_hash: "24b3caad"
+source_hash: "db1901a6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Vậy tại vị trí cân bằng bền, cả $n$ giá trị của $\omega^2$ đ
 
 $$ \omega^2 = \frac{\mathbf{a}^\mathsf{T}\mathsf{K}\,\mathbf{a}}{\mathbf{a}^\mathsf{T}\mathsf{M}\,\mathbf{a}} , $$ {#eq:sml-quotient}
 
-tức là hai lần thế năng chia cho hai lần động năng trên một đơn vị $\omega^2$, cả hai đều tính cho dạng $\mathbf{a}$. Nếu $\mathsf{K}$ có một hướng mà theo đó $U$ giảm, một vài $\omega^2$ có thể âm. Khi đó $\omega$ là số ảo, và độ lệch theo mode đó tăng theo hàm mũ. Nửa sau của chương này gặp một vị trí cân bằng như vậy trên một vòng quay.
+tức là hai lần thế năng chia cho hai lần động năng trên một đơn vị $\omega^2$, cả hai đều tính cho dạng $\mathbf{a}$. Nếu $\mathsf{K}$ có một hướng mà theo đó $U$ giảm, ít nhất một $\omega^2$ là số âm. Khi đó $\omega$ là số ảo, và độ lệch theo mode đó tăng theo hàm mũ. Nửa sau của chương này gặp một vị trí cân bằng như vậy trên một vòng quay.
 
 ## Trực giao có trọng số
 

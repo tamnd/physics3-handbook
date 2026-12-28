@@ -36,7 +36,7 @@ So at a stable balance all $n$ values of $\omega^2$ are real and positive, and e
 
 $$ \omega^2 = \frac{\mathbf{a}^\mathsf{T}\mathsf{K}\,\mathbf{a}}{\mathbf{a}^\mathsf{T}\mathsf{M}\,\mathbf{a}} , $$ {#eq:sml-quotient}
 
-twice the potential energy over twice the kinetic energy per unit $\omega^2$, both for the shape $\mathbf{a}$. If $\mathsf{K}$ has a direction in which $U$ falls, some $\omega^2$ can be negative. Then $\omega$ is imaginary, and the shift in that mode grows like an exponential. The second half of this chapter meets such a balance on a turning hoop.
+twice the potential energy over twice the kinetic energy per unit $\omega^2$, both for the shape $\mathbf{a}$. If $\mathsf{K}$ has a direction in which $U$ falls, at least one $\omega^2$ is negative. Then $\omega$ is imaginary, and the shift in that mode grows like an exponential. The second half of this chapter meets such a balance on a turning hoop.
 
 ## Orthogonal with a weight
 

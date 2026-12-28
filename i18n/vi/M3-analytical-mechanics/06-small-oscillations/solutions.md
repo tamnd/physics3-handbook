@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:sml-normal-coordinates
 1. Trạng thái ban đầu $(0{,}040, 0{,}040)$, tính bằng mét, có dạng của mode thứ nhất. Vậy $\zeta_1 = (m_1 + m_2)(0{,}040)/\sqrt{0{,}50} = \qty{0.0283}{m.kg^{1/2}}$, và $\zeta_2 = (m_1m_2 - m_2m_1)(0{,}040)/\sqrt{0{,}030} = 0$.
 2. Đạo hàm theo thời gian của nó là $\dot\zeta_\alpha(\ddot\zeta_\alpha + \omega_\alpha^2\zeta_\alpha) = 0$.
-3. Trạng thái ban đầu trực giao với dạng thứ hai, với trọng số $\mathsf{M}$, cả về độ dời lẫn về tốc độ biến thiên. Mode thứ hai không bao giờ được kích thích, và hệ chỉ chuyển động theo các mode còn lại.
+3. Trạng thái ban đầu trực giao với dạng thứ hai, với trọng số $\mathsf{M}$, cả về độ lệch lẫn về tốc độ biến thiên. Mode thứ hai không bao giờ được kích thích, và hệ chỉ chuyển động theo các mode còn lại.
 4. Quả lắc nhẹ. Nó xuất phát từ không, nên hai hàm cosin của nó triệt tiêu nhau tại $t = 0$, và nó dừng lại ở mỗi nhịp phách. Với độ kéo \qty{4.0}{cm}, $x_1 = \qty{2.4}{cm}\,(\cos\omega_1 t - \cos\omega_2 t)$, trong khi $x_2 = \qty{2.4}{cm}\,\cos\omega_1 t + \qty{1.6}{cm}\,\cos\omega_2 t$ không bao giờ dao động với biên độ nhỏ hơn \qty{0.8}{cm}.
 :::
 
@@ -83,7 +83,7 @@ $\mathsf{M}$ có $m_1$ và $m_2$ trên đường chéo, và $\mathsf{K}$ có cá
 :::
 
 ::: solution exr:sml-bounds
-Theo các độ dời, $\mathsf{K} = (mg/l)$ nhân với ma trận có các hàng $(3, -1)$ và $(-1, 1)$, và $\mathsf{M} = m\mathsf{I}$. (a) Với $(1, 2)$, tử số là $3 - 4 + 4 = 3$ và mẫu số là 5, nên $\omega_1^2 \le 0{,}6\,g/l$, và $\omega_1 \le 0{,}775\sqrt{g/l}$. Giá trị đúng là $0{,}765\sqrt{g/l}$, nên cận này cao hơn \qty{1.2}{\%}. (b) Với $(1, 1)$, tử số là $3 - 2 + 1 = 2$ và mẫu số là 2, nên $\omega_1 \le \sqrt{g/l}$, một cận kém hơn: thanh dưới dựng thẳng đứng thì xa dạng thật hơn. (c) Thương không bao giờ vượt quá $\omega^2$ lớn nhất, nên $\omega_2^2 \ge 3g/l$, và $\omega_2 \ge 1{,}732\sqrt{g/l}$. Giá trị đúng là $1{,}848\sqrt{g/l}$.
+Theo các độ lệch, $\mathsf{K} = (mg/l)$ nhân với ma trận có các hàng $(3, -1)$ và $(-1, 1)$, và $\mathsf{M} = m\mathsf{I}$. (a) Với $(1, 2)$, tử số là $3 - 4 + 4 = 3$ và mẫu số là 5, nên $\omega_1^2 \le 0{,}6\,g/l$, và $\omega_1 \le 0{,}775\sqrt{g/l}$. Giá trị đúng là $0{,}765\sqrt{g/l}$, nên cận này cao hơn \qty{1.2}{\%}. (b) Với $(1, 1)$, tử số là $3 - 2 + 1 = 2$ và mẫu số là 2, nên $\omega_1 \le \sqrt{g/l}$, một cận kém hơn: thanh dưới dựng thẳng đứng thì xa dạng thật hơn. (c) Thương không bao giờ vượt quá $\omega^2$ lớn nhất, nên $\omega_2^2 \ge 3g/l$, và $\omega_2 \ge 1{,}732\sqrt{g/l}$. Giá trị đúng là $1{,}848\sqrt{g/l}$.
 :::
 
 ::: answer exr:sml-least

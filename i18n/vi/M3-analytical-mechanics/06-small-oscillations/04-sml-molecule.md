@@ -30,7 +30,7 @@ F3 đã tìm các dao động co giãn từ những lò xo đặt dọc theo đ�
 
 $$ \delta = \frac{y_1 - y_2}{l} + \frac{y_3 - y_2}{l} = \frac{y_1 - 2y_2 + y_3}{l} $$
 
-khi các độ dời nhỏ, và thế năng đơn giản nhất là $U = \tfrac12\kappa\delta^2$. Hằng số $\kappa$ là độ cứng của góc, tính bằng jun trên radian bình phương.
+khi các độ lệch nhỏ, và thế năng đơn giản nhất là $U = \tfrac12\kappa\delta^2$. Hằng số $\kappa$ là độ cứng của góc, tính bằng jun trên radian bình phương.
 
 ::: figure fig:sml-bend {fig=m3-06-bend width=0.85}
 Dao động uốn của CO$_2$. (a) Các nguyên tử dời vuông góc với đường thẳng các đoạn $y_1$, $y_2$ và $y_3$, và đường thẳng bị gập một góc $\delta$ ở nguyên tử cacbon. (b) Dạng của dao động uốn: cả hai nguyên tử ôxi dời về một phía, còn nguyên tử cacbon dời về phía kia, xa gấp $2m_\mathrm{O}/m_\mathrm{C}$ lần. Khối tâm đứng yên và phân tử không quay.

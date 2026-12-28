@@ -18,7 +18,7 @@ reviewed_by: ""
 - Quả lắc nhẹ bị kéo lệch \qty{4.0}{cm} đặt 26,5 phần trăm năng lượng vào mode thứ nhất và 73,5 phần trăm vào mode thứ hai. Quả lắc nặng dừng lại ở mỗi phách dài \qty{3.94}{s}, và quả lắc nhẹ không bao giờ dao động với biên độ nhỏ hơn \qty{0.8}{cm}.
 - Một phân tử gồm $N$ nguyên tử có ba chuyển động tịnh tiến và ba chuyển động quay với $\omega = 0$. Số mode dao động của nó là $3N - 6$, hoặc $3N - 5$ nếu phân tử thẳng: bốn với CO$_2$, ba với nước, một với nitơ.
 - Dao động uốn của CO$_2$, với $U = \tfrac12\kappa\delta^2$, có dạng mode $(1, -2m_\mathrm{O}/m_\mathrm{C}, 1)$ vuông góc với trục phân tử và $\omega_\mathrm{b}^2/\omega_\mathrm{a}^2 = 2\kappa/(kl^2)$, không chứa khối lượng nào. Các giá trị đo được 667 và \qty{2349}{cm^-1} cho $\kappa/l^2 = 0{,}040k$.
-- Carbon-13 để nguyên dao động co giãn đối xứng, và hạ dao động co giãn phản đối xứng cùng dao động uốn theo cùng một thừa số 0,9715.
+- Cacbon-13 để nguyên dao động co giãn đối xứng, và hạ dao động co giãn phản đối xứng cùng dao động uốn theo cùng một thừa số 0,9715.
 - Một mode chỉ hấp thụ ánh sáng hồng ngoại nếu nó làm dịch chuyển điện tích. Dao động co giãn đối xứng của CO$_2$ giữ nguyên đối xứng gương và không làm dịch chuyển điện tích nào, còn dao động co giãn phản đối xứng và các dao động uốn thì có. N$_2$, O$_2$ và Ar không có mode nào như vậy.
 - Dao động uốn ở \qty{667}{cm^-1} nằm ngay trên đỉnh phát xạ của mặt đất ở \qty{288}{K}, đỉnh này ở gần \qty{565}{cm^-1}. Dải từ 600 đến \qty{750}{cm^-1} chứa \qty{15.6}{\%} lượng phát xạ đó.
 
@@ -41,6 +41,6 @@ reviewed_by: ""
 | $\mathsf{\Omega}^2$ | ma trận đường chéo của các giá trị $\omega_\alpha^2$ | @sec:sml-normal-coordinates |
 | $\zeta_\alpha$ | tọa độ chuẩn của mode $\alpha$ | @sec:sml-normal-coordinates |
 | $N$ | số nguyên tử trong một phân tử | @sec:sml-molecule |
-| $\delta$ | góc uốn của CO$_2$ tại nguyên tử carbon | @sec:sml-molecule |
+| $\delta$ | góc uốn của CO$_2$ tại nguyên tử cacbon | @sec:sml-molecule |
 | $\kappa$ | độ cứng ứng với góc đó | @sec:sml-molecule |
 | $\omega_\mathrm{a}$, $\omega_\mathrm{b}$ | tần số góc của dao động co giãn phản đối xứng và của dao động uốn | @sec:sml-molecule |

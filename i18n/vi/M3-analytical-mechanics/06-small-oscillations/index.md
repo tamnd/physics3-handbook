@@ -44,7 +44,7 @@ Chương này dùng chuỗi Taylor, định thức của các ma trận nhỏ, c
 ## Dự đoán
 
 ::: figure fig:sml-predict {fig=m3-06-predict width=0.7}
-Một phân tử CO$_2$ có nguyên tử carbon thường, và một phân tử có nguyên tử carbon-13, nặng hơn một phần mười hai. Các liên kết ở hai phân tử như nhau. Bên dưới là ba dải hấp thụ của phân tử thường. Những dải nào dịch chuyển khi carbon nặng hơn?
+Một phân tử CO$_2$ có nguyên tử cacbon thường, và một phân tử có nguyên tử cacbon-13, nặng hơn một phần mười hai. Các liên kết ở hai phân tử như nhau. Bên dưới là ba dải hấp thụ của phân tử thường. Những dải nào dịch chuyển khi cacbon nặng hơn?
 :::
 
-Trước khi đọc tiếp, hãy nhìn @fig:sml-predict. Carbon-13 có nhiều hơn carbon thường một neutron, và có cùng các electron, nên nó tạo ra cùng các liên kết. Đặt nó vào giữa một phân tử CO$_2$, thì các lò xo giữ nguyên còn một khối lượng tăng lên. Khối lượng lớn hơn chắc hẳn sẽ làm dao động chậm lại. Nhưng nó có làm chậm cả ba dao động không? Bao nhiêu trong ba dải dịch về phía số sóng thấp hơn: cả ba, hai, một hay không dải nào? Hãy viết ra dự đoán của bạn kèm một lí do. @sec:sml-molecule trả lời câu hỏi này.
+Trước khi đọc tiếp, hãy nhìn @fig:sml-predict. Cacbon-13 có nhiều hơn cacbon thường một neutron, và có cùng các electron, nên nó tạo ra cùng các liên kết. Đặt nó vào giữa một phân tử CO$_2$, thì các lò xo giữ nguyên còn một khối lượng tăng lên. Khối lượng lớn hơn chắc hẳn sẽ làm dao động chậm lại. Nhưng nó có làm chậm cả ba dao động không? Bao nhiêu trong ba dải dịch về phía số sóng thấp hơn: cả ba, hai, một hay không dải nào? Hãy viết ra dự đoán của bạn kèm một lí do. @sec:sml-molecule trả lời câu hỏi này.
