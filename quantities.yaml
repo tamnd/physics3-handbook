@@ -6088,6 +6088,116 @@
   dim: M
   unit: kg
   home: Q1/10-space-quantization
+- symbol: '\lambda'
+  name: de Broglie wavelength of a particle
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: p
+  name: momentum of a particle and of its matter wave
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q1/11-matter-waves
+- symbol: E
+  name: total energy of a free particle
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/11-matter-waves
+- symbol: '\nu'
+  name: frequency of a matter wave
+  dim: T^-1
+  unit: Hz
+  home: Q1/11-matter-waves
+- symbol: V
+  name: accelerating voltage of an electron beam
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: K
+  name: kinetic energy of an accelerated electron
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/11-matter-waves
+- symbol: 'v_\mathrm{p}'
+  name: phase velocity of a matter wave
+  dim: L T^-1
+  unit: m/s
+  home: Q1/11-matter-waves
+- symbol: 'v_\mathrm{g}'
+  name: group velocity of a matter wave
+  dim: L T^-1
+  unit: m/s
+  home: Q1/11-matter-waves
+- symbol: '\omega'
+  name: angular frequency of a matter wave
+  dim: T^-1
+  unit: rad/s
+  home: Q1/11-matter-waves
+- symbol: k
+  name: wave number of a matter wave
+  dim: L^-1
+  unit: rad/m
+  home: Q1/11-matter-waves
+- symbol: '\theta'
+  name: angle of a diffracted beam from the incoming beam
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: d
+  name: spacing of the rows or planes of atoms of a crystal
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: n
+  name: order of a diffracted beam
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
+- symbol: 'V_0'
+  name: inner potential of a crystal for electrons
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: '\theta_\mathrm{B}'
+  name: Bragg angle of a set of planes
+  dim: 1
+  unit: rad
+  home: Q1/11-matter-waves
+- symbol: L
+  name: distance from a film or from slits to the plate
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: D
+  name: diameter of a diffraction ring
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: a
+  name: side of the cubic cell of a crystal
+  dim: L
+  unit: m
+  home: Q1/11-matter-waves
+- symbol: P
+  name: voltage from the spark gap of Thomson's camera
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: Q1/11-matter-waves
+- symbol: k
+  name: product of the diameter of a ring and the square root of the corrected voltage
+  dim: M^1/2 L^2 T^-3/2 I^-1/2
+  unit: m V^1/2
+  home: Q1/11-matter-waves
+- symbol: '\psi'
+  name: probability amplitude of a particle
+  dim: L^-3/2
+  unit: m^-3/2
+  home: Q1/11-matter-waves
+- symbol: '\mathrm{d}P'
+  name: probability of finding a particle in a small volume
+  dim: 1
+  unit: 1
+  home: Q1/11-matter-waves
 
 # T1 Thermal Physics
 - symbol: T

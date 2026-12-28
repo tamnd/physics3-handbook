@@ -231,12 +231,15 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
-      # Q1 chapter 10, Space quantization
-      - scope: Q1/10-space-quantization
-        meaning: 'the product $Bz^3$, the same at every distance on the axis'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the wave number of a plane wave'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the wave number; in Section 3, the second index of a set of planes, and the product $D\sqrt{P(1 + eP/2m_\mathrm{e}c^2)}$'
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the product $Bz^3$, the same at every distance on the axis'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the number of runs of a bisection'
@@ -463,6 +466,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the accelerating voltage; in $\mathrm{d}V$, a small volume'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'Michelson''s speed of light in air'
@@ -817,6 +823,9 @@ symbols:
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the distance between the centres of two slits'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the spacing of rows or planes of atoms, or the distance between two slits'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the distance of a galaxy'
@@ -1299,6 +1308,9 @@ symbols:
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the count in one strip'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the order of a diffracted beam'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the number of full swings since the release'
@@ -1534,12 +1546,15 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
-      # Q1 chapter 10, Space quantization
-      - scope: Q1/10-space-quantization
-        meaning: 'the wavelength of a line'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the wavelength of the electrons'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the de Broglie wavelength of a particle'
+      # Q1 chapter 10, Space quantization
+      - scope: Q1/10-space-quantization
+        meaning: 'the wavelength of a line'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the wavelength
@@ -1887,6 +1902,9 @@ symbols:
       # R1 Special Relativity, chapter 3
       - scope: R1/03-time-dilation-and-length-contraction
         meaning: 'the length of the rod in a frame in which it moves along its length'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the distance from the film or the slits to the plate'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the length of a pendulum'
@@ -2540,6 +2558,9 @@ symbols:
     meaning: the amplitude of a voltage
     volume: E1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the inner potential of a crystal'
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the stopping potential
@@ -2589,6 +2610,9 @@ symbols:
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the probability that an electron lands in one strip, or the momentum of a particle'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the momentum of a particle and of its wave'
       # F5 chapter 1, Go for physicists
       - scope: F5/01-go-for-physicists
         meaning: 'the order of a method'
@@ -2673,6 +2697,9 @@ symbols:
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the period of the orbit'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the voltage from the spark gap of the camera of Thomson'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the fraction of the moments'
@@ -2797,6 +2824,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the probability amplitude of a particle'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the longitude of a spot from the central meridian'
@@ -3005,6 +3035,9 @@ symbols:
     meaning: the frequency of light
     volume: A1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the frequency of a matter wave, $E/h$'
       - scope: F2
         meaning: the degrees of freedom of an uncertainty
       # F2 chapter 9, Fitting a straight line
@@ -3614,6 +3647,9 @@ symbols:
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the eccentric anomaly'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the total energy of a free particle'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the mechanical energy of a system, $K + U_g + U_s$'
@@ -3951,6 +3987,9 @@ symbols:
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: 'the bound on $\lvert f'''' \rvert/(2\lvert f'' \rvert)$ near the root'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the kinetic energy of the electron'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the kinetic energy of a body'
@@ -4022,6 +4061,9 @@ symbols:
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the width of one slit'
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the side of the cubic cell of a crystal'
       # S15 Energy, Momentum and Rotation, chapter 4
       - scope: S15/04-energy-is-conserved
         meaning: 'the size of an acceleration'
@@ -4184,6 +4226,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the speed of the particle'
       # A1 chapter 11, sections 04 to 07 (part B)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the velocity of recession of a galaxy'
@@ -4297,6 +4342,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the Planck constant; in Section 3, the first index of a set of planes'
       # F2 chapter 13, Reporting a result
       - scope: F2/13-reporting-a-result
         meaning: 'the height above the ellipsoid'
@@ -7373,6 +7421,23 @@ symbols:
     macro: '\mu'''
     meaning: 'the moment of the second magnet in the lab'
     volume: Q1
+  # Q1 Modern Physics, chapter 11
+  - latex: 'v_\mathrm{g}'
+    macro: 'v_\mathrm{g}'
+    meaning: 'the group velocity of a matter wave'
+    volume: Q1
+  - latex: '\mathrm{d}P'
+    macro: '\mathrm{d}P'
+    meaning: 'the probability of finding the particle in the small volume $\mathrm{d}V$'
+    volume: Q1
+  - latex: '\psi_1'
+    macro: '\psi_1'
+    meaning: 'the amplitude at the screen with only slit 1 open'
+    volume: Q1
+  - latex: '\psi_2'
+    macro: '\psi_2'
+    meaning: 'the amplitude at the screen with only slit 2 open'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -7725,6 +7790,9 @@ symbols:
     meaning: 'the glancing angle of the unshifted peak'
     volume: Q1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the Bragg angle of a set of planes'
       # E3 chapter 6, The Fresnel equations, part 2
       - scope: E3/06-fresnel
         meaning: 'Brewster''s angle'
@@ -7747,6 +7815,9 @@ symbols:
       # B1 chapter 11, Weather at home
       - scope: B1/11-weather-at-home
         meaning: the depth of a layer of air
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the diameter of a diffraction ring'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the length of the magnet'
@@ -8979,6 +9050,9 @@ symbols:
     meaning: 'the length of a limb or of a tube'
     volume: F1
     local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the third index of a set of planes'
       # Q1 chapter 10, Space quantization
       - scope: Q1/10-space-quantization
         meaning: 'the orbital quantum number'
@@ -9055,6 +9129,10 @@ symbols:
     macro: 'v_\mathrm{p}'
     meaning: 'the most likely speed of a molecule'
     volume: T1
+    local:
+      # Q1 chapter 11, Matter waves
+      - scope: Q1/11-matter-waves
+        meaning: 'the phase velocity of a matter wave'
   - latex: 'v_\mathrm{m}'
     macro: 'v_\mathrm{m}'
     meaning: 'the speed at the peak of the intensity behind the drum'
