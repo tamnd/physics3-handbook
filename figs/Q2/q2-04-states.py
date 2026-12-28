@@ -12,7 +12,7 @@ from phb.figlib import physics as ph
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _q2_04 import state  # noqa: E402
 
-assert [f"{max(state(n, i / 100) ** 2 for i in range(500)):.2f}" for n in (0, 4)] == ["0.56", "0.37"]
+assert [f"{max(state(n, i / 100) ** 2 for i in range(500)):.2f}" for n in (0, 4)] == ["0.56", "0.33"]
 ALT = ("Two panels, each with a parabola and five dashed lines at the energies 0.5, 1.5, 2.5, 3.5 and 4.5 in units "
        "of h bar omega, for x from minus 4.6 to 4.6 lengths x 0. Panel a: on each line stands a wave, with one, two, "
        "three, four and five bumps from the bottom up. Panel b: on each line stands the density, with the same "

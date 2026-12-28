@@ -42,12 +42,12 @@ def bonds(a, b):
     g = ph.Frame(a, (30, 250), (0, 5.6), box=(0, 0, 4.4, 4.0))
     g.axes("r", "U", "pm", "eV", xticks=[50, 100, 150, 200, 250], yticks=[0, 1, 2, 3, 4, 5], over=(0.12, 0.1))
     a.segment(g(30, DEPTH), g(250, DEPTH), color="muted", width=style.CTRL, dash="dashed")
-    a.curve(points(g, -44, 176, 5.6), color="ink")
+    a.curve(points(g, -44, 176, 5.6), color="muted")
     h = ph.Frame(b, (55, 100), (0, 0.5), box=(0, 0, 4.4, 4.0))
     h.axes("r", "U", "pm", "eV", xticks=[60, 70, 80, 90, 100], yticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5],
            over=(0.12, 0.1))
-    b.curve(points(h, -19, 26, 0.5), color="ink")
-    for key, at, col in (("H", 145, "accent"), ("D", 190, "series3")):
+    b.curve(points(h, -19, 26, 0.5), color="muted")
+    for key, at, col in (("H", 145, "accent"), ("D", 190, "ink")):
         e = LOW[key]
         ends = [math.log(1 + s * math.sqrt(e / DEPTH)) / -A + RE for s in (1, -1)]
         a.segment(g(ends[0], e), g(200, e), color=col, width=style.VECTOR)

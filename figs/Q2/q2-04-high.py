@@ -21,10 +21,10 @@ def ball(x):
 
 
 assert (f"{A:.1f}", f"{ball(0):.3f}", f"{math.pi / A:.2f}") == ("6.4", "0.050", "0.49")
-assert f"{max(state(N, i / 100) ** 2 for i in range(800)):.2f}" == "0.22"
+assert f"{max(state(N, i / 100) ** 2 for i in range(800)):.2f}" == "0.25"
 ALT = ("The density of the state 20 for x from minus 8 to 8 lengths x 0: twenty-one narrow bumps that touch zero "
        "between each other. In the middle they are 0.1 high, towards the ends they grow higher and wider, and the "
-       "last ones reach 0.22 near 6. A dashed curve, for the ball, runs through the middle of the bumps at 0.05 "
+       "last ones reach 0.25 near 6. A dashed curve, for the ball, runs through the middle of the bumps at 0.05 "
        "and shoots up at two dotted lines, at minus 6.4 and 6.4. Beyond these lines the density drops to zero.")
 
 

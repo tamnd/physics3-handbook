@@ -15,7 +15,7 @@ CASES = [("2.4", 2.4), ("2.5", 2.5), ("2.6", 2.6)]
 LOW, HIGH = -1.6, 1.6
 assert shot(2.4, 3.6) < LOW and abs(shot(2.5, 4.4)) < 0.01 and shot(2.6, 3.8) > HIGH
 ALT = ("Three panels, each with a curve against x from 0 to 4.5 that starts at 1, falls through zero near 0.7 and "
-       "has a valley near 1.6 with the depth 0.9. Panel a: from the valley the curve comes up a little and then "
+       "has a valley near 1.6 with the depth 1.1. Panel a: from the valley the curve comes up a little and then "
        "runs away downwards. Panel b: the curve comes back to zero from below and stays there. Panel c: the curve "
        "comes back through zero and runs away upwards.")
 

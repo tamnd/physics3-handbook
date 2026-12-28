@@ -31,7 +31,7 @@ def spring(c, a, b, y, coils=8, lead=0.15):
 
 def ball(c, x, rest, r, name):
     c.circle((rest, 0), r, color="muted", width=style.CTRL, dash="dashed")
-    c.circle((x, 0), r, color="ink", width=style.VECTOR, fill="paper")
+    c.circle((x, 0), r, color="ink", width=style.VECTOR, fill="white")
     c.label((x, 0), name, pos="center")
 
 
