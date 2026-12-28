@@ -10,8 +10,8 @@ Ferdinand Braun found in 1874 that a metal point pressed on some crystals of met
 
 ## Where it goes
 
-The second half of this chapter uses the breakdown of a junction for a reference of voltage, turns a junction into a source of light and a detector of light, and measures the curve of a diode with a microcontroller. Chapter 4 joins two junctions into a transistor, and its exponential law is the law of this chapter. Chapter 5 turns the current of a photodiode into a voltage. Chapter 7 shows that the current through a junction is grainy, and uses its noise to measure the charge of the electron. The physics of the junction, with the energy bands that this chapter only names, is in C5.
+The second half of this chapter uses the breakdown of a junction for a reference of voltage. It turns a junction into a source of light and a detector of light, and measures the curve of a diode with a microcontroller. Chapter 4 joins two junctions into a transistor, and its exponential law is the law of this chapter. Chapter 5 turns the current of a photodiode into a voltage. Chapter 7 shows that the current through a junction is grainy, and uses its noise to measure the charge of the electron. The physics of the junction, with the energy bands that this chapter only names, is in C5.
 
 ## Other books
 
-Horowitz and Hill [@horowitz2015, Chapter 1] treat the diode as a working part, with rectifiers and the rules of thumb of people who build supplies, and return to switching supplies in their chapter on power. Sedra and Smith [@sedra2015, Chapter 4] give the diode law, the models and the small-signal resistance with many worked problems, for a reader who wants each step.
+Horowitz and Hill [@horowitz2015, Chapter 1] treat the diode as a working part, with rectifiers and the rules of thumb of people who build supplies. They return to switching supplies in their chapter on power. Sedra and Smith [@sedra2015, Chapter 4] give the diode law, the models and the small-signal resistance with many worked problems, for a reader who wants each step.

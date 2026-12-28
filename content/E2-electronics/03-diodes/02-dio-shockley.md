@@ -2,7 +2,7 @@
 title: The exponential law
 ---
 
-The readings of the 1N4148 in @sec:dio-one-way had a pattern. From $\qty{0.1}{mA}$ to $\qty{1}{mA}$ the voltage grew by $\qty{0.13}{V}$, from $\qty{1}{mA}$ to $\qty{10}{mA}$ by $\qty{0.11}{V}$, and from $\qty{10}{mA}$ to $\qty{100}{mA}$ by $\qty{0.14}{V}$. Each factor of ten in the current adds about the same voltage. A rule of that kind has a name: the voltage is a logarithm of the current, and the current is an exponential of the voltage. This section gives the exponential law of the diode, says where it comes from, and uses it to answer three questions: how the voltage changes with the current, how a diode treats a small signal, and what the temperature does.
+The readings of the 1N4148 in @sec:dio-one-way had a pattern. From $\qty{0.1}{mA}$ to $\qty{1}{mA}$ the voltage grew by $\qty{0.13}{V}$, from $\qty{1}{mA}$ to $\qty{10}{mA}$ by $\qty{0.11}{V}$, and from $\qty{10}{mA}$ to $\qty{100}{mA}$ by $\qty{0.14}{V}$. Each factor of ten in the current adds about the same voltage. A rule of that kind has a name: the voltage is a logarithm of the current, and the current is an exponential of the voltage. This section gives the exponential law of the diode and says where it comes from. Then it answers three questions: how the voltage changes with the current, how a diode treats a small signal, and what the temperature does.
 
 ## A straight line on a log scale
 
@@ -10,7 +10,7 @@ The readings of the 1N4148 in @sec:dio-one-way had a pattern. From $\qty{0.1}{mA
 The forward current of the 1N4148 at $\qty{25}{°C}$ on a log scale, from $\qty{1}{\mu A}$ to $\qty{100}{mA}$, against its voltage. The points are read from the data sheet [@vishay2024diode]. The solid line is @eq:dio-shockley with $n = 2.0$ and $I_\mathrm{S} = \qty{6.8}{nA}$, with a series resistance of $\qty{0.2}{Ω}$ that bends it at the top. Over most of the range it is straight, with a rise of $\qty{118}{mV}$ for each factor of ten in the current. The dashed line has the slope of an ideal diode, $n = 1$: $\qty{59}{mV}$ for each factor of ten.
 :::
 
-Draw the current on a log scale, as @fig:dio-log-curve does. The curve that bent so sharply on a linear scale becomes a straight line. It runs over five factors of ten in the current, from $\qty{1}{\mu A}$ to $\qty{10}{mA}$, and bends only at the top, where the resistance of the silicon and of the leads starts to take a part of the voltage. A straight line on this plot means $\ln I = a + bV$, so $I$ is an exponential of $V$. The same law holds for every silicon diode, and also for the diodes made of other materials, each with its own two numbers.
+Draw the current on a log scale, as @fig:dio-log-curve does. The curve that bent so sharply on a linear scale becomes a straight line. It runs over five factors of ten in the current, from $\qty{1}{\mu A}$ to $\qty{10}{mA}$, and bends only at the top. There the resistance of the silicon and of the leads starts to take a part of the voltage. A straight line on this plot means $\ln I = a + bV$, so $I$ is an exponential of $V$. The same law holds for every silicon diode, and also for the diodes made of other materials, each with its own two numbers.
 
 ::: law law:dio-shockley (The diode law) {lean="none: an empirical law with a fitted ideality factor; the evidence is the measured curve of each diode, as in the data sheet of the 1N4148"}
 The current of a diode at the voltage $V_\mathrm{D}$ is
@@ -40,7 +40,7 @@ At $\qty{3}{mA}$, $V_\mathrm{D} = \qty{0.62}{V} + 1.86 \times \qty{25.69}{mV} \t
 *Check.* Ten times the current adds $\qty{0.11}{V}$ to the voltage, not ten times the voltage. That is the answer to the question of @fig:dio-predict. The readings are good to about $\qty{0.01}{V}$ each, so their difference is good to about $\qty{0.014}{V}$, and $n$ only to about $\pm 0.2$. The fit through all four readings, with the series resistance, gives $n = 2.0$, inside that range. $I_\mathrm{S}$ changes much more: the fit gives $\qty{6.8}{nA}$, three times as much. $I_\mathrm{S}$ is a number that makes the fit work, not a current that you can measure.
 :::
 
-The last line of the check is worth a second look. The reverse current of a real 1N4148 is about $\qty{10}{nA}$ at $\qty{20}{V}$ [@vishay2024diode]. That is the same size as $I_\mathrm{S}$, but not the same number, because a part of the reverse current comes from the surface of the crystal and from carriers made in the junction. A fitted $I_\mathrm{S}$ belongs to the forward curve.
+The last line of the check is worth a second look. The reverse current of a real 1N4148 is about $\qty{10}{nA}$ at $\qty{20}{V}$ [@vishay2024diode]. That is the same size as $I_\mathrm{S}$, but not the same number. A part of the reverse current comes from the surface of the crystal and from carriers made in the junction. A fitted $I_\mathrm{S}$ belongs to the forward curve.
 
 ## A small signal on a diode
 
@@ -69,16 +69,16 @@ The forward voltage of the 1N4148 against the temperature of its junction, from 
 
 The law has $T$ in it twice. The thermal voltage grows with the temperature, so a hot diode should need more voltage. But $I_\mathrm{S}$ grows much faster, because the heat frees more carriers. In silicon $I_\mathrm{S}$ grows by roughly a tenth for each kelvin, and it doubles every 5 to 10 kelvin. So at a fixed current the voltage of a diode falls as it warms. The data sheet of the 1N4148 shows it (@fig:dio-temperature). At $\qty{1}{mA}$ the voltage falls by about $\qty{1.8}{mV}$ for each kelvin, and at smaller currents by a little more. The rule of thumb for any silicon diode is $\qty{-2}{mV/K}$.
 
-That makes a diode a cheap thermometer. Feed a 1N4148 with a steady $\qty{1}{mA}$, and a meter that reads to $\qty{1}{mV}$ resolves about half a kelvin. Many chips measure their own temperature in this way. Two currents in a fixed ratio do even better, because by @eq:dio-voltage their difference of voltage is $nV_\mathrm{T}\ln(I_2/I_1)$: it is proportional to $T$ itself, and $I_\mathrm{S}$ drops out.
+That makes a diode a cheap thermometer. Feed a 1N4148 with a steady $\qty{1}{mA}$, and a meter that reads to $\qty{1}{mV}$ resolves about half a kelvin. Many chips measure their own temperature in this way. Two currents in a fixed ratio do even better. By @eq:dio-voltage their difference of voltage is $nV_\mathrm{T}\ln(I_2/I_1)$: it is proportional to $T$ itself, and $I_\mathrm{S}$ drops out.
 
-The temperature that counts is that of the junction, not of the room. A diode warms itself with the power $I_\mathrm{D}V_\mathrm{D}$. The data sheet gives the thermal resistance from the junction to the air, $\qty{350}{K/W}$ for a 1N4148 with short leads: each watt in the diode lifts the junction $\qty{350}{K}$ above the air.
+The temperature that counts is that of the junction, not of the room. A diode warms itself with the power $I_\mathrm{D}V_\mathrm{D}$. The data sheet gives the thermal resistance from the junction to the air, $\qty{350}{K/W}$ for a 1N4148 with short leads. Each watt in the diode lifts the junction $\qty{350}{K}$ above the air.
 
 ::: example ex:dio-self-heating (A diode that warms itself)
 *Problem.* A 1N4148 carries a steady $\qty{100}{mA}$ in air at $\qty{25}{°C}$. Its voltage at first is $\qty{0.87}{V}$. Find the power in it, the rise of the temperature of its junction, and the voltage once it is warm.
 
 *Solution.* The power is $\qty{100}{mA} \times \qty{0.87}{V} = \qty{87}{mW}$. The junction rises by $\qty{87}{mW} \times \qty{350}{K/W} = \qty{30}{K}$, to $\qty{55}{°C}$. At $\qty{100}{mA}$ the voltage falls by $\qty{1.1}{mV/K}$, so it falls by $\qty{30}{K} \times \qty{1.1}{mV/K} = \qty{0.033}{V}$, to $\qty{0.84}{V}$.
 
-*Check.* The power is a fifth of the limit of $\qty{500}{mW}$, and the junction stays far below its limit of $\qty{175}{°C}$. The change of the voltage is small, but it is about as large as the effect of doubling the current, $2.0 \times \qty{25.69}{mV} \times \ln 2 = \qty{0.036}{V}$. A reading of a diode at a large current drifts for some seconds while the junction warms, and the lab of this chapter keeps the currents small for that reason.
+*Check.* The power is a fifth of the limit of $\qty{500}{mW}$, and the junction stays far below its limit of $\qty{175}{°C}$. The change of the voltage is small, but it is about as large as the effect of doubling the current, $2.0 \times \qty{25.69}{mV} \times \ln 2 = \qty{0.036}{V}$. A reading of a diode at a large current drifts for some seconds while the junction warms. For that reason the lab of this chapter keeps the currents small.
 :::
 
 The fall of the voltage with the temperature has one danger. Two diodes in parallel, meant to share a current, never share it fairly. The one that carries more warms more, its voltage falls, and it takes still more of the current. So diodes are not put in parallel to carry a larger current without a small resistor in series with each.
