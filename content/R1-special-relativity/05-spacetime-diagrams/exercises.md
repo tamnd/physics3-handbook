@@ -81,7 +81,7 @@ A device sends a signal at a speed $u = Uc$ with $U > 1$ in the frame of the sen
 :::
 
 ::: exercise exr:std-barn-stop {level=3 kind=derivation}
-Take the pole and the barn of @ex:std-barn at $0.8c$, but with the back door shut and as strong as a wall. In the frame of the barn the front of the pole hits the back door at $x = \qty{6}{m}$, $ct = 0$, and stops there at once. (a) The news of the stop runs back along the pole no faster than light. Where and when can it reach the rear end at the earliest? (b) Until then the rear moves on at $0.8c$. How long is the pole at least when all of it has stopped, and is it inside the barn? (c) What does the answer say about a rigid body in relativity?
+Take the pole and the barn of @ex:std-barn at $0.8c$, but with the back door shut and as strong as a wall. In the frame of the barn the front of the pole hits the back door at $x = \qty{6}{m}$, $ct = 0$, and stops there at once. (a) The news of the stop runs back along the pole no faster than light. Where and when can it reach the rear end at the earliest? (b) Until then the rear moves on at $0.8c$. How long is the pole at most when all of it has stopped, and is it inside the barn? (c) What does the answer say about a rigid body in relativity?
 :::
 
 ## The lab

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/R1-special-relativity/05-spacetime-diagrams/summary.md
-source_hash: "c2a1f8bf"
+source_hash: "e0a602ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 - Nón ánh sáng của một sự kiện chia không thời gian thành tương lai, quá khứ và nơi khác của sự kiện ấy. Mọi hệ quy chiếu đều giữ nguyên thứ tự của một cặp kiểu thời gian hay kiểu ánh sáng. Một cặp kiểu không gian đổi thứ tự khi tốc độ vượt quá $c^2\Delta t/\Delta x$, và không tín hiệu nào nối được hai sự kiện của nó.
 - Một tín hiệu nhanh hơn ánh sáng sẽ tới nơi trước khi được gửi đi trong một số hệ quy chiếu, và nếu có câu trả lời, nó có thể về tới bên gửi trước khi bên gửi phát đi. Thuyết tương đối cùng với tính nhân quả cấm điều đó.
 - Một cây sào \qty{10}{m} ở $0{,}8c$ nằm vừa một nhà kho \qty{6}{m} trong hệ quy chiếu của nhà kho, nhưng không bao giờ vừa trong hệ quy chiếu của chính nó. Hai lần đóng cửa là một cặp kiểu không gian, xảy ra cùng lúc đối với nhà kho và cách nhau \qty{26.7}{ns} đối với cây sào.
-- Một lần đi bộ do điện thoại ghi lại chỉ nghiêng vài nanôradian trên một giản đồ có tỉ lệ bằng nhau, và đầu xa của một quãng đường \qty{280}{m} cách điểm đầu \qty{0.93}{\micro s} thời gian ánh sáng. Mọi cặp sự kiện đời thường mà điện thoại đo được thời gian đều nằm trong nón ánh sáng, và mọi hệ quy chiếu đều đồng ý về thứ tự của chúng.
+- Một lần đi bộ do điện thoại ghi lại chỉ nghiêng vài nanôradian trên một giản đồ có tỉ lệ bằng nhau, và đầu xa của một quãng đường \qty{280}{m} cách điểm đầu \qty{0.93}{\micro s} thời gian ánh sáng. Mọi cặp sự kiện đời thường mà điện thoại xếp được thứ tự đều nằm trong nón ánh sáng, và mọi hệ quy chiếu đều đồng ý về thứ tự của chúng.
 
 ## Kí hiệu
 

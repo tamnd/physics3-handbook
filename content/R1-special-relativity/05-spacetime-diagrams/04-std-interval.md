@@ -16,7 +16,7 @@ s^2 = c^2\,\Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2 .
 $$ {#eq:std-interval}
 :::
 
-For the ship and the star of @ex:std-star, with $\Delta y = \Delta z = 0$, the interval between the departure and the explosion is $3^2 - 5^2 = -16$ square light years. The name $s^2$ is only a name. The interval can be negative, and then no real $s$ squares to it.
+For the ship and the star of @ex:std-star, with $\Delta y = \Delta z = 0$, the interval between the departure and the explosion is $3^2 - 5^2 = -16$ square light years. The name $s^2$ is only a name. The interval can be negative, and then no real $s$ squares to it. Some books define the interval with the opposite signs, $\Delta x^2 + \Delta y^2 + \Delta z^2 - c^2\Delta t^2$. The physics is the same, but check the signs when you compare two books.
 
 ::: derivation der:std-interval (The interval is the same in all frames)
 Let $S'$ move at $\beta c$ along $x$. Multiply the time line of @eq:lrt-differences by $c$:

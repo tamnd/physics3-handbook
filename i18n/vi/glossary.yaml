@@ -6556,3 +6556,127 @@ entries:
     vi: tụ ghép
     home: E2
     source: university textbooks
+  # E2, chapter 3
+  - en: anode
+    vi: anốt
+    home: E2
+    source: university textbooks
+    note: the lead of a diode on the side of the triangle; current enters a conducting diode here
+  - en: cathode
+    vi: catốt
+    home: E2
+    source: university textbooks
+    note: the lead of a diode marked by the band; some books write catôt
+  - en: forward biased
+    vi: phân cực thuận
+    home: E2
+    source: university textbooks
+    note: a diode with its anode more positive than its cathode
+  - en: reverse biased
+    vi: phân cực ngược
+    home: E2
+    source: university textbooks
+  - en: ideal diode
+    vi: điốt lí tưởng
+    home: E2
+    source: university textbooks
+    note: the model of a diode as a perfect switch
+  - en: fixed drop
+    vi: sụt áp cố định
+    home: E2
+    source: translation of the English term
+    note: the model of a diode as a switch with a constant forward voltage
+  - en: drop with a resistance
+    vi: sụt áp kèm điện trở
+    home: E2
+    source: translation of the English term
+    note: the model of a diode as a fixed drop in series with a resistor
+  - en: n-type
+    vi: loại n
+    home: E2
+    source: university textbooks
+    note: a semiconductor doped to have free electrons, bán dẫn loại n
+  - en: p-type
+    vi: loại p
+    home: E2
+    source: university textbooks
+    note: a semiconductor doped to have holes, bán dẫn loại p
+  - en: pn junction
+    vi: lớp chuyển tiếp pn
+    home: E2
+    source: university textbooks
+    note: school books write lớp chuyển tiếp p-n
+  - en: depletion region
+    vi: vùng nghèo
+    home: E2
+    source: university textbooks
+    note: the layer of a junction with no free carriers; some books say miền nghèo
+  - en: thermal voltage
+    vi: điện áp nhiệt
+    home: E2
+    source: university textbooks
+    note: k_B T/e, 25.7 mV at 25 °C
+  - en: saturation current
+    vi: dòng bão hoà
+    home: E2
+    source: university textbooks
+    note: the constant I_S of the diode law
+  - en: ideality factor
+    vi: hệ số lí tưởng
+    home: E2
+    source: university textbooks
+    note: the number n of the diode law, between 1 and 2
+  - en: dynamic resistance
+    vi: điện trở động
+    home: E2
+    source: university textbooks
+    note: the slope dV/dI of a curve at an operating point
+  - en: rectifier
+    vi: mạch chỉnh lưu
+    home: E2
+    source: university textbooks
+    note: to rectify is chỉnh lưu
+  - en: half-wave rectifier
+    vi: mạch chỉnh lưu nửa chu kì
+    home: E2
+    source: university textbooks
+  - en: full-wave rectifier
+    vi: mạch chỉnh lưu hai nửa chu kì
+    home: E2
+    source: university textbooks
+    note: here the version with a centre tap on the transformer
+  - en: bridge rectifier
+    vi: mạch chỉnh lưu cầu
+    home: E2
+    source: university textbooks
+    note: four diodes; sold as one part, cầu điốt
+  - en: ripple voltage
+    vi: điện áp gợn sóng
+    home: E2
+    source: university textbooks
+    note: the small sawtooth left on a smoothed output; also độ gợn sóng
+  - en: switching power supply
+    vi: nguồn xung
+    home: E2
+    source: common use
+    note: a supply that chops a DC voltage fast; books also say nguồn chuyển mạch
+  - en: bulk capacitor
+    vi: tụ lọc nguồn
+    home: E2
+    source: common use
+    note: the large capacitor after the rectifier on the mains side of a supply
+  - en: optocoupler
+    vi: bộ ghép quang
+    home: E2
+    source: university textbooks
+    note: an LED and a light detector in one package; often called opto
+  - en: reverse recovery time
+    vi: thời gian phục hồi ngược
+    home: E2
+    source: university textbooks
+    note: the time a diode takes to stop conducting when its voltage turns round
+  - en: Schottky diode
+    vi: điốt Schottky
+    home: E2
+    source: university textbooks
+    note: a junction of a metal and a semiconductor

@@ -10,11 +10,11 @@ Every body has a world line, and so do you. In this lab a phone logs your place 
 *Steps.*
 
 1. Mark the start of the path, and pick a mark near its far end, such as a tree or a bench.
-2. Open "Location (GPS)" in phyphox at the start, and wait until the accuracy it shows is below \qty{5}{m}. The accuracy improves in the first minute.
+2. Open "Location (GPS)" in phyphox at the start, and wait until the accuracy it shows is about \qty{5}{m} or stops improving. The accuracy improves in the first minute.
 3. Start the recording. Stand still for \qty{30}{s}. Walk at a steady pace to the far mark, stand there for \qty{60}{s}, and walk back faster. Stand still at the start for \qty{30}{s}, and stop the recording.
 4. Export the data as a CSV file. Each row holds the time in seconds, the latitude and the longitude in degrees, the height, the speed and the accuracy.
 5. Turn each fix into metres from the start. With the radius of the Earth $R = \qty{6.371e6}{m}$, a fix is $R\,\Delta\varphi$ north of the start and $R\cos\varphi\,\Delta\lambda$ east of it, with the latitude $\varphi$ and the longitude $\lambda$ in radians. Take $x$ as the distance along the line from the start to the far mark.
-6. Draw $x$ across and $t$ up, with one dot for each fix. This is your world line, in metres and seconds. Fit a straight line to each leg of the walk, and read your speeds from the slopes.
+6. Draw $x$ across and $t$ up, with one dot for each fix. This is your world line, in metres and seconds. Fit a straight line to each leg of the walk, and find your speed on it as $\Delta x/\Delta t$.
 7. Find the angle $\theta$ by which your world line leans on a spacetime diagram, with both axes in metres, from @eq:std-tilt. Compare your speed on each leg with the speed column of the log.
 
 ::: safety
@@ -56,7 +56,7 @@ A clock carried on the leg reads \qty{2.2}{fs} less than \qty{200}{s}.
 
 The lean of every walk, drive and flight is a few nanoradians to a microradian. So on a spacetime diagram in metres every world line of daily life is upright, and every pair of events on it is timelike by a huge margin.
 
-The diagram also shows why the order of events seemed absolute. The far mark of the path is \qty{280}{m} from the start. Light covers that in \qty{0.93}{\micro s}. Of the events at the far mark, only those within \qty{0.93}{\micro s} of an event at the start lie in its elsewhere. Only for those can the order depend on the frame. The phone stamps each fix to a millisecond, a thousand times coarser. On the scale of a park, every pair of events that we can time in daily life is timelike or lightlike, and all frames agree on its order.
+The diagram also shows why the order of events seemed absolute. The far mark of the path is \qty{280}{m} from the start. Light covers that in \qty{0.93}{\micro s}. Of the events at the far mark, only those within \qty{0.93}{\micro s} of an event at the start lie in its elsewhere. Only for those can the order depend on the frame. The phone stamps each fix to a millisecond, a thousand times coarser. On the scale of a park, every pair of events that a phone can put in order is timelike, and all frames agree on its order.
 
 ::: check chk:std-walk-lab
 1. A cyclist rides at \qty{8}{m/s}. By what angle does the world line lean on a diagram in metres?

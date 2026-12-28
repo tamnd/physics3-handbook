@@ -1,0 +1,11 @@
+key: einstein1916
+type: article
+authors: [Albert Einstein]
+title: "Die Grundlage der allgemeinen Relativitätstheorie"
+journal: Annalen der Physik
+volume: 49
+year: 1916
+pages: "769-822"
+doi: 10.1002/andp.19163540702
+open: false
+note: Einstein's full account, in German, of the general theory of relativity, written in the tensor calculus of Ricci and Levi-Civita. In it he agrees to leave out the sign of summation over an index that appears twice in a term, the summation convention. F4 Chapter 12 cites it for that convention.

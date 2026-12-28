@@ -1446,6 +1446,9 @@ symbols:
       # F5 chapter 5, Integration
       - scope: F5/05-integration
         meaning: 'the number of panels, or of the points of a Gauss rule'
+      # E2 chapter 3, Diodes
+      - scope: E2/03-diodes
+        meaning: 'the ideality factor of a diode'
       # R1 Special Relativity, chapter 4
       - scope: R1/04-the-lorentz-transformation
         meaning: 'the refractive index of water'
@@ -11690,3 +11693,43 @@ symbols:
     meaning: 'the Hermite polynomial of the degree $n$'
     concept: quantum-harmonic-oscillator
     volume: Q2
+  # E2 Electronics, chapter 3
+  - latex: 'I_\mathrm{D}'
+    macro: 'I_\mathrm{D}'
+    meaning: 'the current through a diode, from anode to cathode'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{D}'
+    macro: 'V_\mathrm{D}'
+    meaning: 'the voltage of a diode, anode minus cathode'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{F}'
+    macro: 'V_\mathrm{F}'
+    meaning: 'the fixed forward drop of a diode in a simple model'
+    concept: diode
+    volume: E2
+  - latex: 'I_\mathrm{S}'
+    macro: 'I_\mathrm{S}'
+    meaning: 'the saturation current of a diode'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{T}'
+    macro: 'V_\mathrm{T}'
+    meaning: 'the thermal voltage, $k_\mathrm{B}T/e$'
+    volume: E2
+  - latex: 'r_\mathrm{d}'
+    macro: 'r_\mathrm{d}'
+    meaning: 'the dynamic resistance of a diode, $nV_\mathrm{T}/I_\mathrm{D}$'
+    concept: diode
+    volume: E2
+  - latex: 'V_\mathrm{p}'
+    macro: 'V_\mathrm{p}'
+    meaning: 'the peak of the AC voltage that feeds a rectifier'
+    concept: rectifier
+    volume: E2
+  - latex: 'f_\mathrm{r}'
+    macro: 'f_\mathrm{r}'
+    meaning: 'the frequency of the peaks at the output of a rectifier'
+    concept: ripple-voltage
+    volume: E2

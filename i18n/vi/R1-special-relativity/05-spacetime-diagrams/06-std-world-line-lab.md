@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đường vũ trụ của bạn"
 source: content/R1-special-relativity/05-spacetime-diagrams/06-std-world-line-lab.md
-source_hash: "deff6b1f"
+source_hash: "28eb76d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ Mọi vật đều có một đường vũ trụ, và bạn cũng vậy. Trong b
 *Các bước.*
 
 1. Đánh dấu điểm đầu của lối đi, và chọn một mốc gần đầu kia, chẳng hạn một cái cây hay một chiếc ghế đá.
-2. Mở "Location (GPS)" trong phyphox tại điểm đầu, và chờ cho tới khi độ chính xác mà nó hiển thị nhỏ hơn \qty{5}{m}. Độ chính xác tốt dần lên trong phút đầu tiên.
+2. Mở "Location (GPS)" trong phyphox tại điểm đầu, và chờ cho tới khi độ chính xác mà nó hiển thị còn khoảng \qty{5}{m} hoặc không tốt lên nữa. Độ chính xác tốt dần lên trong phút đầu tiên.
 3. Bắt đầu ghi. Đứng yên \qty{30}{s}. Đi đều tới mốc ở đầu kia, đứng đó \qty{60}{s}, rồi đi về nhanh hơn. Đứng yên ở điểm đầu \qty{30}{s}, rồi dừng ghi.
 4. Xuất dữ liệu thành một tệp CSV. Mỗi dòng chứa thời gian tính bằng giây, vĩ độ và kinh độ tính bằng độ, độ cao, tốc độ và độ chính xác.
 5. Đổi mỗi điểm định vị thành số mét tính từ điểm đầu. Với bán kính Trái Đất $R = \qty{6.371e6}{m}$, một điểm định vị nằm cách điểm đầu $R\,\Delta\varphi$ về phía bắc và $R\cos\varphi\,\Delta\lambda$ về phía đông, với vĩ độ $\varphi$ và kinh độ $\lambda$ tính bằng radian. Lấy $x$ là khoảng cách dọc theo đường thẳng từ điểm đầu tới mốc ở đầu kia.
-6. Vẽ $x$ theo phương ngang và $t$ theo phương đứng, mỗi điểm định vị là một chấm. Đó là đường vũ trụ của bạn, tính bằng mét và giây. Khớp một đường thẳng với mỗi chặng đi, và đọc các tốc độ của bạn từ hệ số góc.
+6. Vẽ $x$ theo phương ngang và $t$ theo phương đứng, mỗi điểm định vị là một chấm. Đó là đường vũ trụ của bạn, tính bằng mét và giây. Khớp một đường thẳng với mỗi chặng đi, và tìm tốc độ của bạn trên chặng đó bằng $\Delta x/\Delta t$.
 7. Tìm góc $\theta$ mà đường vũ trụ của bạn nghiêng trên một giản đồ không thời gian có cả hai trục tính bằng mét, theo @eq:std-tilt. So sánh tốc độ của bạn trên mỗi chặng với cột tốc độ của bản ghi.
 
 ::: safety
@@ -58,12 +58,12 @@ Một đồng hồ mang theo trên chặng này chỉ ít hơn \qty{200}{s} mộ
 *Kiểm tra.* Chặng này là một cặp kiểu thời gian với khoảng dư rất lớn: $c\,\Delta t = \qty{6.00e10}{m}$ so với $\Delta x = \qty{280}{m}$. Không điện thoại nào cho thấy được hiệu số ở (c). Đồng hồ của nó đếm tới mili giây.
 :::
 
-Độ nghiêng của mọi lần đi bộ, lái xe hay bay chỉ từ vài nanôradian tới một micrôradian. Vậy trên một giản đồ không thời gian tính bằng mét, mọi đường vũ trụ của đời thường đều thẳng đứng, và mọi cặp sự kiện trên đó đều là kiểu thời gian với khoảng dư khổng lồ.
+Độ nghiêng của mọi lần đi bộ, lái xe hay bay chỉ từ vài nanôradian tới một micrôradian. Vậy trên một giản đồ không thời gian tính bằng mét, mọi đường vũ trụ của đời thường đều thẳng đứng, và mọi cặp sự kiện trên đó đều thuộc kiểu thời gian với khoảng dư khổng lồ.
 
-Giản đồ cũng cho thấy vì sao thứ tự của các sự kiện từng có vẻ tuyệt đối. Mốc ở đầu kia của lối đi cách điểm đầu \qty{280}{m}. Ánh sáng đi quãng đó trong \qty{0.93}{\micro s}. Trong các sự kiện tại mốc đầu kia, chỉ những sự kiện cách một sự kiện ở điểm đầu không quá \qty{0.93}{\micro s} mới nằm trong nơi khác của nó. Chỉ với những sự kiện ấy thứ tự mới có thể phụ thuộc vào hệ quy chiếu. Điện thoại ghi thời điểm của mỗi điểm định vị chính xác tới mili giây, thô hơn cả nghìn lần. Trên quy mô một công viên, mọi cặp sự kiện mà ta đo được thời gian trong đời thường đều là kiểu thời gian hoặc kiểu ánh sáng, và mọi hệ quy chiếu đều công nhận cùng một thứ tự cho chúng.
+Giản đồ cũng cho thấy vì sao thứ tự của các sự kiện từng có vẻ tuyệt đối. Mốc ở đầu kia của lối đi cách điểm đầu \qty{280}{m}. Ánh sáng đi quãng đó trong \qty{0.93}{\micro s}. Trong các sự kiện tại mốc đầu kia, chỉ những sự kiện cách một sự kiện ở điểm đầu không quá \qty{0.93}{\micro s} mới nằm trong nơi khác của nó. Chỉ với những sự kiện ấy thứ tự mới có thể phụ thuộc vào hệ quy chiếu. Điện thoại ghi thời điểm của mỗi điểm định vị chính xác tới mili giây, thô hơn cả nghìn lần. Trên quy mô một công viên, mọi cặp sự kiện mà điện thoại xếp được thứ tự đều thuộc kiểu thời gian, và mọi hệ quy chiếu đều công nhận cùng một thứ tự cho chúng.
 
 ::: check chk:std-walk-lab
 1. Một người đạp xe với tốc độ \qty{8}{m/s}. Trên một giản đồ tính bằng mét, đường vũ trụ nghiêng một góc bao nhiêu?
 2. Vì sao đường vũ trụ của bản ghi vẫn thẳng đứng khi người đi đứng ở mốc đầu kia?
-3. Hai người bạn đứng cách nhau \qty{3}{km} và vỗ tay cùng một lúc theo điện thoại của họ, chính xác tới mili giây. Cặp tiếng vỗ tay là kiểu thời gian, kiểu ánh sáng hay kiểu không gian, hay điện thoại không phân biệt được?
+3. Hai người bạn đứng cách nhau \qty{3}{km} và vỗ tay cùng một lúc theo điện thoại của họ, chính xác tới mili giây. Cặp tiếng vỗ tay thuộc kiểu thời gian, kiểu ánh sáng hay kiểu không gian, hay điện thoại không phân biệt được?
 :::

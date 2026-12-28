@@ -199,7 +199,7 @@ $$
 :::
 
 ::: answer exr:std-barn-stop
-(a) At $x = \qty{2.67}{m}$ and $ct = \qty{3.33}{m}$, \qty{11.1}{ns} after the stop. (b) At least \qty{3.33}{m} long, inside the barn. (c) No body can be rigid.
+(a) At $x = \qty{2.67}{m}$ and $ct = \qty{3.33}{m}$, \qty{11.1}{ns} after the stop. (b) At most \qty{3.33}{m} long, inside the barn. (c) No body can be rigid.
 :::
 
 ::: hint exr:std-barn-stop

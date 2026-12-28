@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/R1-special-relativity/05-spacetime-diagrams/solutions.md
-source_hash: "efbb4e3b"
+source_hash: "a47efae7"
 translator: agent
 reviewed_by: ""
 ---
@@ -203,7 +203,7 @@ $$
 :::
 
 ::: answer exr:std-barn-stop
-(a) Tại $x = \qty{2.67}{m}$ và $ct = \qty{3.33}{m}$, \qty{11.1}{ns} sau lúc dừng. (b) Dài ít nhất \qty{3.33}{m}, nằm trong nhà kho. (c) Không vật nào có thể rắn tuyệt đối.
+(a) Tại $x = \qty{2.67}{m}$ và $ct = \qty{3.33}{m}$, \qty{11.1}{ns} sau lúc dừng. (b) Dài nhiều nhất \qty{3.33}{m}, nằm trong nhà kho. (c) Không vật nào có thể rắn tuyệt đối.
 :::
 
 ::: hint exr:std-barn-stop

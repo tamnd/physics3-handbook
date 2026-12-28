@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/R1-special-relativity/05-spacetime-diagrams/exercises.md
-source_hash: "bba37fb2"
+source_hash: "3afdd8e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Một thiết bị gửi tín hiệu với tốc độ $u = Uc$, với $U > 1$, 
 :::
 
 ::: exercise exr:std-barn-stop {level=3 kind=derivation}
-Lấy cây sào và nhà kho của @ex:std-barn ở $0{,}8c$, nhưng cửa sau đóng kín và chắc như một bức tường. Trong hệ quy chiếu của nhà kho, đầu trước của cây sào đâm vào cửa sau tại $x = \qty{6}{m}$, $ct = 0$, và dừng lại ngay ở đó. (a) Tin về sự dừng lại chạy ngược dọc theo cây sào không nhanh hơn ánh sáng. Sớm nhất nó có thể tới đầu sau ở đâu và lúc nào? (b) Cho tới lúc ấy, đầu sau vẫn tiếp tục chuyển động với tốc độ $0{,}8c$. Khi cả cây sào đã dừng, nó dài ít nhất bao nhiêu, và nó có nằm trong nhà kho không? (c) Kết quả này nói gì về một vật rắn trong thuyết tương đối?
+Lấy cây sào và nhà kho của @ex:std-barn ở $0{,}8c$, nhưng cửa sau đóng kín và chắc như một bức tường. Trong hệ quy chiếu của nhà kho, đầu trước của cây sào đâm vào cửa sau tại $x = \qty{6}{m}$, $ct = 0$, và dừng lại ngay ở đó. (a) Tin về sự dừng lại chạy ngược dọc theo cây sào không nhanh hơn ánh sáng. Sớm nhất nó có thể tới đầu sau ở đâu và lúc nào? (b) Cho tới lúc ấy, đầu sau vẫn tiếp tục chuyển động với tốc độ $0{,}8c$. Khi cả cây sào đã dừng, nó dài nhiều nhất bao nhiêu, và nó có nằm trong nhà kho không? (c) Kết quả này nói gì về một vật rắn trong thuyết tương đối?
 :::
 
 ## Thực hành

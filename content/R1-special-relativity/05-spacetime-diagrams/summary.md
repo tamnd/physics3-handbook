@@ -16,7 +16,7 @@ title: Summary
 - The light cone of an event splits spacetime into its future, its past and its elsewhere. Every frame keeps the order of a timelike or lightlike pair. A spacelike pair changes its order above the speed $c^2\Delta t/\Delta x$, and no signal can link it.
 - A signal faster than light would arrive before it is sent in some frames, and with an answer it could reach its sender before it left. Relativity with causality forbids it.
 - A pole of \qty{10}{m} at $0.8c$ fits a barn of \qty{6}{m} in the frame of the barn and never fits in its own frame. The shutting of the two doors is a spacelike pair, at once for the barn and \qty{26.7}{ns} apart for the pole.
-- A walk logged by a phone leans by a few nanoradians on a diagram with equal scales, and the far end of a path of \qty{280}{m} is \qty{0.93}{\micro s} of light time away. Every pair of events of daily life that a phone can time lies inside the light cone, and all frames agree on its order.
+- A walk logged by a phone leans by a few nanoradians on a diagram with equal scales, and the far end of a path of \qty{280}{m} is \qty{0.93}{\micro s} of light time away. Every pair of events of daily life that a phone can put in order lies inside the light cone, and all frames agree on its order.
 
 ## Symbols
 

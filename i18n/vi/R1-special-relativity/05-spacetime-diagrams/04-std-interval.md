@@ -1,7 +1,7 @@
 ---
 title: Khoảng không thời gian
 source: content/R1-special-relativity/05-spacetime-diagrams/04-std-interval.md
-source_hash: "aa571ae6"
+source_hash: "3a2cf2d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ s^2 = c^2\,\Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2 .
 $$ {#eq:std-interval}
 :::
 
-Với con tàu và ngôi sao của @ex:std-star, $\Delta y = \Delta z = 0$, nên khoảng không thời gian giữa chuyến khởi hành và vụ nổ là $3^2 - 5^2 = -16$ năm ánh sáng bình phương. Kí hiệu $s^2$ chỉ là một cái tên. Khoảng không thời gian có thể âm, và khi đó không có số thực $s$ nào mà bình phương bằng nó.
+Với con tàu và ngôi sao của @ex:std-star, $\Delta y = \Delta z = 0$, nên khoảng không thời gian giữa chuyến khởi hành và vụ nổ là $3^2 - 5^2 = -16$ năm ánh sáng bình phương. Kí hiệu $s^2$ chỉ là một cái tên. Khoảng không thời gian có thể âm, và khi đó không có số thực $s$ nào mà bình phương bằng nó. Một số sách định nghĩa khoảng không thời gian với các dấu ngược lại, $\Delta x^2 + \Delta y^2 + \Delta z^2 - c^2\Delta t^2$. Vật lí vẫn như nhau, nhưng hãy xem kĩ các dấu khi bạn so sánh hai cuốn sách.
 
 ::: derivation der:std-interval (Khoảng không thời gian như nhau trong mọi hệ quy chiếu)
 Cho $S'$ chuyển động với tốc độ $\beta c$ dọc theo trục $x$. Nhân dòng thời gian của @eq:lrt-differences với $c$:
@@ -44,9 +44,9 @@ Khoảng không thời gian đối với không thời gian giống như khoản
 
 Dấu của khoảng không thời gian như nhau trong mọi hệ quy chiếu, nên nó chia các cặp sự kiện theo một cách mà mọi hệ quy chiếu đều chấp nhận. Chỉ xét một phương của không gian, với $\Delta y = \Delta z = 0$, và so sánh $c\,|\Delta t|$ với $|\Delta x|$.
 
-- Nếu $c\,|\Delta t| > |\Delta x|$ thì $s^2 > 0$. Ánh sáng kịp đi từ sự kiện này tới sự kiện kia mà vẫn còn dư thời gian. Cặp sự kiện là kiểu thời gian.
-- Nếu $c\,|\Delta t| = |\Delta x|$ thì $s^2 = 0$. Một tia sáng có thể nối hai sự kiện, còn mọi thứ chậm hơn thì không. Cặp sự kiện là kiểu ánh sáng.
-- Nếu $c\,|\Delta t| < |\Delta x|$ thì $s^2 < 0$. Ngay cả ánh sáng cũng không kịp đi từ sự kiện này tới sự kiện kia. Cặp sự kiện là kiểu không gian.
+- Nếu $c\,|\Delta t| > |\Delta x|$ thì $s^2 > 0$. Ánh sáng kịp đi từ sự kiện này tới sự kiện kia mà vẫn còn dư thời gian. Cặp sự kiện thuộc kiểu thời gian.
+- Nếu $c\,|\Delta t| = |\Delta x|$ thì $s^2 = 0$. Một tia sáng có thể nối hai sự kiện, còn mọi thứ chậm hơn thì không. Cặp sự kiện thuộc kiểu ánh sáng.
+- Nếu $c\,|\Delta t| < |\Delta x|$ thì $s^2 < 0$. Ngay cả ánh sáng cũng không kịp đi từ sự kiện này tới sự kiện kia. Cặp sự kiện thuộc kiểu không gian.
 
 Trên giản đồ của $S$, đặt sự kiện thứ nhất tại gốc $O$. Hai tia sáng qua $O$ chia mặt giấy thành bốn phần (@fig:std-interval). Các sự kiện ở phía trên $O$, giữa hai tia, tạo với $O$ một cặp *kiểu thời gian*, và các sự kiện ở phía dưới $O$ cũng vậy. Các sự kiện nằm trên hai tia tạo thành các cặp *kiểu ánh sáng*. Các sự kiện ở bên trái và bên phải hai tia tạo thành các cặp *kiểu không gian*. Các hypebol của @sec:std-moving-axes là những đường có cùng một khoảng không thời gian tính từ $O$: $s^2 = \qty{1}{m^2}$ trên các nhánh trên và dưới, $s^2 = \qty{-1}{m^2}$ trên các nhánh hai bên.
 
@@ -73,7 +73,7 @@ Một cặp kiểu ánh sáng có khoảng không thời gian bằng không tron
 
 *Lời giải.* Dùng giây và giây ánh sáng, đặt Trái Đất tại $x = 0$ và Mặt Trăng tại $x = 384400/299792{,}458 = 1{,}282$ giây ánh sáng. Gọi lần lóe sáng trên Mặt Trăng là $M$, tại $x = 1{,}282$ và $ct = 0$.
 
-(a) Ánh sáng tới Trái Đất tại $ct = 1{,}282$, nên $c\,\Delta t = 1{,}282$ và $\Delta x = -1{,}282$. Khoảng không thời gian là $1{,}282^2 - 1{,}282^2 = 0$. Cặp sự kiện là kiểu ánh sáng, như mọi cặp gồm lúc phát và lúc tới của cùng một lần lóe sáng.
+(a) Ánh sáng tới Trái Đất tại $ct = 1{,}282$, nên $c\,\Delta t = 1{,}282$ và $\Delta x = -1{,}282$. Khoảng không thời gian là $1{,}282^2 - 1{,}282^2 = 0$. Cặp sự kiện thuộc kiểu ánh sáng, như mọi cặp gồm lúc phát và lúc tới của cùng một lần lóe sáng.
 
 (b) Với ngọn đèn tại $x = 0$, $ct = 1{,}000$,
 
@@ -81,9 +81,9 @@ $$
 s^2 = 1.000^2 - 1.282^2 = -0.644 \text{ giây ánh sáng bình phương} .
 $$
 
-Cặp sự kiện là kiểu không gian. Không tín hiệu nào từ $M$ có thể gây ra lần lóe sáng thứ hai. Hệ quy chiếu trong đó hai lần lóe sáng xảy ra cùng lúc có $c\,\Delta t' = \gamma(c\,\Delta t - \beta\,\Delta x) = 0$, nên $\beta = c\,\Delta t/\Delta x = 1{,}000/(-1{,}282) = -0{,}780$. Nó chuyển động với tốc độ $0{,}780c$ từ Mặt Trăng về phía Trái Đất. Trong hệ quy chiếu đó hai lần lóe sáng cách nhau $\sqrt{0{,}644} = 0{,}803$ giây ánh sáng, tức \qty{240600}{km}.
+Cặp sự kiện thuộc kiểu không gian. Không tín hiệu nào từ $M$ có thể gây ra lần lóe sáng thứ hai. Hệ quy chiếu trong đó hai lần lóe sáng xảy ra cùng lúc có $c\,\Delta t' = \gamma(c\,\Delta t - \beta\,\Delta x) = 0$, nên $\beta = c\,\Delta t/\Delta x = 1{,}000/(-1{,}282) = -0{,}780$. Nó chuyển động với tốc độ $0{,}780c$ từ Mặt Trăng về phía Trái Đất. Trong hệ quy chiếu đó hai lần lóe sáng cách nhau $\sqrt{0{,}644} = 0{,}803$ giây ánh sáng, tức \qty{240600}{km}.
 
-(c) Với ngọn đèn tại $ct = 2{,}000$, $s^2 = 2{,}000^2 - 1{,}282^2 = 2{,}356$ giây ánh sáng bình phương. Cặp sự kiện là kiểu thời gian. Hệ quy chiếu trong đó hai lần lóe sáng xảy ra tại cùng một chỗ có $\Delta x' = \gamma(\Delta x - \beta\,c\,\Delta t) = 0$, nên $\beta = -1{,}282/2{,}000 = -0{,}641$. Một tên lửa đi qua Mặt Trăng đúng lúc lóe sáng thứ nhất và bay về Trái Đất với tốc độ $0{,}641c$ có mặt ở cả hai lần lóe sáng. Theo @eq:std-interval-time, đồng hồ của nó chỉ
+(c) Với ngọn đèn tại $ct = 2{,}000$, $s^2 = 2{,}000^2 - 1{,}282^2 = 2{,}356$ giây ánh sáng bình phương. Cặp sự kiện thuộc kiểu thời gian. Hệ quy chiếu trong đó hai lần lóe sáng xảy ra tại cùng một chỗ có $\Delta x' = \gamma(\Delta x - \beta\,c\,\Delta t) = 0$, nên $\beta = -1{,}282/2{,}000 = -0{,}641$. Một tên lửa đi qua Mặt Trăng đúng lúc lóe sáng thứ nhất và bay về Trái Đất với tốc độ $0{,}641c$ có mặt ở cả hai lần lóe sáng. Theo @eq:std-interval-time, đồng hồ của nó chỉ
 
 $$
 \frac{s}{c} = \sqrt{2.356} = \qty{1.535}{s}
@@ -95,7 +95,7 @@ giữa hai lần ấy, so với \qty{2.000}{s} trong $S$ (@fig:std-moon).
 :::
 
 ::: figure fig:std-moon {fig=r1-05-moon width=0.8}
-Các lần lóe sáng của @ex:std-moon trên giản đồ của hệ quy chiếu gắn với Trái Đất và Mặt Trăng, tính bằng giây và giây ánh sáng. Lần lóe sáng $M$ trên Mặt Trăng phát ánh sáng tới Trái Đất lúc 1,282 s, theo tia đứt nét: một cặp kiểu ánh sáng. Lần lóe sáng $L_1$ trên Trái Đất lúc 1,000 s nằm dưới tia, và tạo với $M$ một cặp kiểu không gian. Lần lóe sáng $L_2$ lúc 2,000 s nằm trên tia, và tạo với $M$ một cặp kiểu thời gian. Đường từ $M$ tới $L_2$ là đường vũ trụ của một tên lửa bay với tốc độ $0{,}641c$, mà đồng hồ chỉ 1,535 s giữa hai lần lóe sáng.
+Các lần lóe sáng của @ex:std-moon trên giản đồ của hệ quy chiếu gắn với Trái Đất và Mặt Trăng, tính bằng giây và giây ánh sáng. Lần lóe sáng $M$ trên Mặt Trăng phát ánh sáng tới Trái Đất lúc 1,282 s, theo tia đứt nét: một cặp kiểu ánh sáng. Lần lóe sáng $L_1$ trên Trái Đất lúc 1,000 s nằm dưới tia, và tạo với $M$ một cặp kiểu không gian. Lần lóe sáng $L_2$ lúc 2,000 s nằm phía trên tia, và tạo với $M$ một cặp kiểu thời gian. Đường từ $M$ tới $L_2$ là đường vũ trụ của một tên lửa bay với tốc độ $0{,}641c$, mà đồng hồ chỉ 1,535 s giữa hai lần lóe sáng.
 :::
 
 ::: check chk:std-interval

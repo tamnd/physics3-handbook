@@ -1,7 +1,7 @@
 ---
 title: Nón ánh sáng và thứ tự của các sự kiện
 source: content/R1-special-relativity/05-spacetime-diagrams/05-std-causality.md
-source_hash: "6d2a062a"
+source_hash: "0b936519"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho một ngọn đèn lóe sáng tại sự kiện $O$, ở gốc tọa độ. 
 **Nón ánh sáng** của một sự kiện $O$ là tập hợp các sự kiện mà một tia sáng qua $O$ tới được hoặc xuất phát từ đó. Nó gồm hai phần: nón của ánh sáng rời $O$ và nón của ánh sáng tới $O$.
 :::
 
-Nón ánh sáng chia mọi sự kiện thành ba phần (@fig:std-cone). Các sự kiện bên trong nón trên tạo với $O$ những cặp kiểu thời gian và xảy ra sau $O$ trong $S$. Chúng là *tương lai* của $O$. Các sự kiện bên trong nón dưới là *quá khứ* của nó. Các sự kiện bên ngoài cả hai nón tạo với $O$ những cặp kiểu không gian. Chúng là *nơi khác* của $O$. Theo tiên đề thứ hai, nón ánh sáng như nhau đối với mọi người quan sát. Các phần của nó cũng như nhau, vì mỗi phần được xác định bởi dấu của khoảng không thời gian, mà @der:std-interval đã cho thấy là như nhau trong mọi hệ quy chiếu. Trên một giản đồ chỉ có một phương của không gian, nón ánh sáng trở thành hình chữ V của hai tia sáng qua $O$ cùng với ảnh đối xứng của nó ở phía dưới.
+Nón ánh sáng chia mọi sự kiện thành ba phần (@fig:std-cone). Các sự kiện bên trong nón trên tạo với $O$ những cặp kiểu thời gian và xảy ra sau $O$ trong $S$. Chúng là *tương lai* của $O$. Các sự kiện bên trong nón dưới là *quá khứ* của nó. Các sự kiện bên ngoài cả hai nón tạo với $O$ những cặp kiểu không gian. Chúng là *nơi khác* của $O$. Theo tiên đề thứ hai, nón ánh sáng như nhau đối với mọi người quan sát. Phần bên trong và phần bên ngoài nón cũng như nhau, vì mỗi phần được xác định bởi dấu của khoảng không thời gian, mà @der:std-interval đã cho thấy là như nhau trong mọi hệ quy chiếu. Việc tương lai và quá khứ không đổi chỗ cho nhau được chứng tỏ ở dưới. Trên một giản đồ chỉ có một phương của không gian, nón ánh sáng trở thành hình chữ V của hai tia sáng qua $O$ cùng với ảnh đối xứng của nó ở phía dưới.
 
 ::: figure fig:std-cone {fig=r1-05-cone width=1 interactive=std-cone}
 Nón ánh sáng của sự kiện $O$. (a) Với hai phương của không gian theo phương ngang và $ct$ theo phương đứng, ánh sáng của một lần lóe sáng tại $O$ lấp đầy nón trên, còn ánh sáng tới $O$ lấp đầy nón dưới. Tương lai của $O$ nằm bên trong nón trên, quá khứ của nó nằm bên trong nón dưới, và nơi khác của nó nằm bên ngoài cả hai nón. (b) Cũng như vậy với một phương của không gian, tính bằng mét. Sự kiện $A$ tại $x = \qty{1}{m}$, $ct = \qty{2}{m}$ nằm trong tương lai của $O$, còn sự kiện $B$ tại $x = \qty{2}{m}$, $ct = \qty{1}{m}$ nằm trong nơi khác của nó.
@@ -24,7 +24,7 @@ Nón ánh sáng của sự kiện $O$. (a) Với hai phương của không gian 
 
 ## Thứ tự của hai sự kiện
 
-Trong @ex:std-star, vụ nổ $E$ xảy ra sau chuyến khởi hành $O$ trong một số hệ quy chiếu và trước nó trong những hệ quy chiếu khác. Cặp sự kiện này có $s^2 = -16$; nó là kiểu không gian. Thứ tự của một cặp sự kiện trong một hệ quy chiếu $S'$ là dấu của $\Delta t'$, và @eq:lrt-differences cho biết dấu đó.
+Trong @ex:std-star, vụ nổ $E$ xảy ra sau chuyến khởi hành $O$ trong một số hệ quy chiếu và trước nó trong những hệ quy chiếu khác. Cặp sự kiện này có $s^2 = -16$; nó thuộc kiểu không gian. Thứ tự của một cặp sự kiện trong một hệ quy chiếu $S'$ là dấu của $\Delta t'$, và @eq:lrt-differences cho biết dấu đó.
 
 ::: derivation der:std-order (Những cặp nào giữ nguyên thứ tự)
 Cho sự kiện thứ hai xảy ra sau sự kiện thứ nhất trong $S$, tức $\Delta t > 0$. Cho $S'$ chuyển động với tốc độ $\beta c$ dọc theo trục $x$, với $|\beta| < 1$. Theo @eq:lrt-differences,
@@ -41,10 +41,10 @@ $$
 @fig:std-order cho thấy cả hai trường hợp trên giản đồ của Trái Đất. Vụ nổ $E$ nằm trong nơi khác của $O$. Trục $x'$ của một hệ quy chiếu ngóc lên khi hệ quy chiếu đó chuyển động nhanh hơn về phía ngôi sao, và ở $0{,}6c$ nó đi qua $E$. Trên tốc độ đó, $E$ xảy ra trước $O$. Một sự kiện thứ hai $L$, tại $x = 3$ năm ánh sáng và $ct = 5$ năm, nằm trong tương lai của $O$, với $s^2 = 25 - 9 = +16$. Muốn đặt $L$ trước $O$, trục $x'$ phải đi phía trên $L$. Điều đó không thể xảy ra, vì trục $x'$ không bao giờ dốc bằng tia sáng.
 
 ::: figure fig:std-order {fig=r1-05-order width=0.8 interactive=std-order}
-Thứ tự của hai cặp sự kiện trên giản đồ của Trái Đất, tính bằng năm và năm ánh sáng. Vụ nổ $E$ tại $x = 5$, $ct = 3$ nằm trong nơi khác của chuyến khởi hành $O$. Sự kiện $L$ tại $x = 3$, $ct = 5$ nằm trong tương lai của nó. Các đường qua $O$ là các trục $x'$ của những hệ quy chiếu chuyển động về phía ngôi sao với tốc độ $0{,}3c$, $0{,}6c$ và $0{,}8c$. $E$ nằm trên trục thứ nhất, nằm ngay trên trục thứ hai và nằm dưới trục thứ ba, nên thứ tự của nó với $O$ thay đổi. $L$ nằm trên cả ba trục, và trên trục $x'$ của mọi hệ quy chiếu.
+Thứ tự của hai cặp sự kiện trên giản đồ của Trái Đất, tính bằng năm và năm ánh sáng. Vụ nổ $E$ tại $x = 5$, $ct = 3$ nằm trong nơi khác của chuyến khởi hành $O$. Sự kiện $L$ tại $x = 3$, $ct = 5$ nằm trong tương lai của nó. Các đường qua $O$ là các trục $x'$ của những hệ quy chiếu chuyển động về phía ngôi sao với tốc độ $0{,}3c$, $0{,}6c$ và $0{,}8c$. $E$ nằm phía trên trục thứ nhất, nằm đúng trên trục thứ hai và nằm phía dưới trục thứ ba, nên thứ tự của nó với $O$ thay đổi. $L$ nằm phía trên cả ba trục, và phía trên trục $x'$ của mọi hệ quy chiếu.
 :::
 
-Kết quả xảy ra sau nguyên nhân của nó, trong mọi hệ quy chiếu. Một tín hiệu hay một vật mang nguyên nhân đi nhanh nhất là bằng $c$, nên nó chỉ tới được những sự kiện trong tương lai của nguyên nhân, hoặc trên nón ánh sáng của nguyên nhân. Những cặp như vậy là kiểu thời gian hoặc kiểu ánh sáng, và theo @der:std-order thứ tự của chúng như nhau trong mọi hệ quy chiếu. Quy tắc này là **tính nhân quả** trong thuyết tương đối: một sự kiện chỉ có thể tác động tới những sự kiện ở bên trong hoặc trên nón ánh sáng tương lai của nó. Nơi khác của nó nằm ngoài tầm với, và thứ tự của một cặp kiểu không gian không mang thông điệp nào. Vậy con tàu của @fig:std-opening có thể thấy vụ nổ xảy ra trước, mà không có gì sai cả. Không điều gì xảy ra lúc khởi hành có thể tới được ngôi sao trước lúc vụ nổ xảy ra, như tia sáng trong @fig:std-star đã cho thấy.
+Kết quả xảy ra sau nguyên nhân của nó, trong mọi hệ quy chiếu. Một tín hiệu hay một vật mang nguyên nhân đi nhanh nhất là bằng $c$, nên nó chỉ tới được những sự kiện trong tương lai của nguyên nhân, hoặc trên nón ánh sáng của nguyên nhân. Những cặp như vậy thuộc kiểu thời gian hoặc kiểu ánh sáng, và theo @der:std-order thứ tự của chúng như nhau trong mọi hệ quy chiếu. Quy tắc này là **tính nhân quả** trong thuyết tương đối: một sự kiện chỉ có thể tác động tới những sự kiện ở bên trong hoặc trên nón ánh sáng tương lai của nó. Nơi khác của nó nằm ngoài tầm với, và thứ tự của một cặp kiểu không gian không mang thông điệp nào. Vậy con tàu của @fig:std-opening có thể thấy vụ nổ xảy ra trước, mà không có gì sai cả. Không điều gì xảy ra lúc khởi hành có thể tới được ngôi sao trước lúc vụ nổ xảy ra, như tia sáng trong @fig:std-star đã cho thấy.
 
 ## Một tín hiệu nhanh hơn ánh sáng
 
@@ -84,7 +84,7 @@ Hai cách kể khớp nhau ở mọi sự kiện: mỗi cửa đóng ở đâu, 
 Cây sào và nhà kho của @ex:std-barn, tính bằng mét. (a) Trong hệ quy chiếu của nhà kho, các cửa là những đường thẳng đứng tại $x = 0$ và $x = \qty{6}{m}$. Cây sào chuyển động với tốc độ $0{,}8c$ và chiếm dải tô màu, rộng \qty{6}{m}. Các cửa đóng tại $F$ và $B$, cùng tại $ct = 0$, khi cây sào ở bên trong. (b) Trong hệ quy chiếu của cây sào, cây sào đứng yên từ $x' = 0$ tới $x' = \qty{10}{m}$, còn nhà kho chuyển động sang trái. Cửa sau đóng tại $B$, lúc $ct' = \qty{-8}{m}$, khi đầu trước của cây sào đi qua nó, và cửa trước đóng tại $F$, lúc $ct' = 0$, phía sau đầu sau của cây sào.
 :::
 
-Giả sử cửa sau vẫn đóng. Trong $S$, đầu trước của cây sào va vào nó tại $B$. Phần còn lại của cây sào không thể biết về cú va trước khi một tín hiệu từ $B$ tới được nó, và không tín hiệu nào nhanh hơn ánh sáng. Vậy đầu sau vẫn tiếp tục chuyển động sau khi đầu trước đã dừng, và cây sào bị nén lại. Trong thuyết tương đối không có vật nào cứng tuyệt đối, vì một vật cứng tuyệt đối sẽ truyền tin về một cú đẩy từ đầu này sang đầu kia ngay lập tức.
+Giả sử cửa sau vẫn đóng. Trong $S$, đầu trước của cây sào va vào nó tại $B$. Phần còn lại của cây sào không thể biết về cú va trước khi một tín hiệu từ $B$ tới được nó, và không tín hiệu nào nhanh hơn ánh sáng. Vậy đầu sau vẫn tiếp tục chuyển động sau khi đầu trước đã dừng, và cây sào bị nén lại. Trong thuyết tương đối không có vật nào rắn tuyệt đối, vì một vật rắn tuyệt đối sẽ truyền tin về một cú đẩy từ đầu này sang đầu kia ngay lập tức.
 
 ::: check chk:std-causality
 1. Một sự kiện $P$ có $x = \qty{3}{m}$ và $ct = \qty{-5}{m}$ trên giản đồ của $S$. $P$ nằm trong tương lai, quá khứ hay nơi khác của $O$? Thứ tự của nó với $O$ có thể đổi không?

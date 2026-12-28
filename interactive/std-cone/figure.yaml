@@ -64,10 +64,10 @@ say:
     vi: "Khoảng không thời gian dương, nên P nằm trong quá khứ của O. Chính S thấy hai sự kiện ở cùng một chỗ, cách nhau {root} m thời gian ánh sáng. Mọi hệ quy chiếu đều thấy P trước O."
   else:
     en: "The interval is negative, so P is in the elsewhere of O. A frame at {speed}c finds both at one time, {root} m apart. Frames that move faster in the same direction find them in the other order."
-    vi: "Khoảng không thời gian âm, nên P nằm trong vùng nơi khác của O. Một hệ quy chiếu chuyển động với tốc độ {speed}c thấy hai sự kiện cùng một lúc, cách nhau {root} m. Các hệ quy chiếu chuyển động nhanh hơn theo cùng chiều thấy chúng theo thứ tự ngược lại."
+    vi: "Khoảng không thời gian âm, nên P nằm trong nơi khác của O. Một hệ quy chiếu chuyển động với tốc độ {speed}c thấy hai sự kiện cùng một lúc, cách nhau {root} m. Các hệ quy chiếu chuyển động nhanh hơn theo cùng chiều thấy chúng theo thứ tự ngược lại."
   else0:
     en: "The interval is negative, so P is in the elsewhere of O. S itself finds both at one time, {root} m apart. Frames that move one way find P first, and frames that move the other way find O first."
-    vi: "Khoảng không thời gian âm, nên P nằm trong vùng nơi khác của O. Chính S thấy hai sự kiện cùng một lúc, cách nhau {root} m. Các hệ quy chiếu chuyển động theo một chiều thấy P trước, còn các hệ quy chiếu chuyển động theo chiều kia thấy O trước."
+    vi: "Khoảng không thời gian âm, nên P nằm trong nơi khác của O. Chính S thấy hai sự kiện cùng một lúc, cách nhau {root} m. Các hệ quy chiếu chuyển động theo một chiều thấy P trước, còn các hệ quy chiếu chuyển động theo chiều kia thấy O trước."
 checks:
   # the event A of fig:std-cone: s^2 = 3 m^2, at one place in the frame at 0.5c, 1.73 m of light time apart
   - in: {}
