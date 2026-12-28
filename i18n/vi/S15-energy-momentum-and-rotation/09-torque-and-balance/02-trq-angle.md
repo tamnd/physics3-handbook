@@ -1,7 +1,7 @@
 ---
 title: Lực đặt xiên góc
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/02-trq-angle.md
-source_hash: "65a239bb"
+source_hash: "46d0d7da"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ tức \qty{8.7}{N m} khi làm tròn tới hai chữ số. Lực đẩy làm con 
 
 Đơn vị: $\mathrm{m} \times \mathrm{N} = \mathrm{N\,m}$; sin không có đơn vị.
 
-Kiểm tra: ở \qty{90}{°}, $\sin\theta = 1$ và mômen lực bằng \qty{10}{N m}, như ở @ex:trq-spanner. Ở \qty{0}{°}, lực đẩy hướng dọc theo cán vào trục quay và không có mômen. Lực đẩy ở \qty{60}{°} giữ được 87 phần trăm mômen lực lớn nhất.
+Kiểm tra: ở \qty{90}{°}, $\sin\theta = 1$ và mômen lực bằng \qty{10}{N m}, như ở @ex:trq-spanner. Ở \qty{0}{°}, lực đẩy hướng dọc theo cán, ra xa trục quay, và không có mômen. Lực đẩy ở \qty{60}{°} giữ được 87 phần trăm mômen lực lớn nhất.
 :::
 
 ::: figure fig:trq-angle {fig=s15-09-angle width=0.9}

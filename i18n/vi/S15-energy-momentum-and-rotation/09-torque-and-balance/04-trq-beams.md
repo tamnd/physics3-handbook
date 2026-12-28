@@ -1,7 +1,7 @@
 ---
 title: Dầm và cánh tay
 source: content/S15-energy-momentum-and-rotation/09-torque-and-balance/04-trq-beams.md
-source_hash: "310396c1"
+source_hash: "158fd140"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,14 +17,14 @@ Ta làm theo các bước này cho ba vật, từ tấm ván tới chính cánh 
 
 ## Tấm ván trên hai giá đỡ
 
-Người thợ sơn đứng trên tấm ván đặt trên hai giá đỡ, và mỗi giá đỡ đẩy tấm ván lên. Trọng lượng của tấm ván đặt tại điểm giữa ván. Người thợ sơn đè xuống chỗ anh đứng, với lực bằng trọng lượng của anh. @fig:trq-plank vẽ tấm ván và giản đồ lực của nó. Vì sao đặt trục quay tại một giá đỡ? Lực đẩy của giá đỡ đó chưa biết, và khi trục quay đặt ở đó, lực này bị loại ra. Khi đó phương trình cân bằng mômen lực chỉ còn một ẩn, là lực đẩy của giá đỡ kia.
+Người thợ sơn đứng trên tấm ván đặt trên hai giá đỡ, và mỗi giá đỡ đẩy tấm ván lên. Trọng lượng của tấm ván đặt tại điểm giữa ván. Người thợ sơn đè xuống chỗ người đó đứng, với lực bằng trọng lượng của chính người đó. @fig:trq-plank vẽ tấm ván và giản đồ lực của nó. Vì sao đặt trục quay tại một giá đỡ? Lực đẩy của giá đỡ đó chưa biết, và khi trục quay đặt ở đó, lực này bị loại ra. Khi đó phương trình cân bằng mômen lực chỉ còn một ẩn, là lực đẩy của giá đỡ kia.
 
 ::: example ex:trq-plank (Người thợ sơn trên tấm ván)
 Tấm ván đồng chất dài \qty{4.0}{m}, khối lượng \qty{20}{kg}, đặt trên hai giá đỡ ở hai đầu. Người thợ sơn \qty{70}{kg} đứng cách đầu trái \qty{1.0}{m}. Tìm lực đẩy lên của mỗi giá đỡ.
 
 Dữ kiện: $L = \qty{4.0}{m}$; tấm ván $M = \qty{20}{kg}$; người thợ sơn $m = \qty{70}{kg}$ ở $x = \qty{1.0}{m}$ tính từ đầu trái; $g = \const{g}$.
 
-Ước lượng: mỗi giá đỡ chịu một nửa tấm ván, khoảng \qty{100}{N}. Người thợ sơn đứng ở một phần tư chiều dài ván. Vậy giá đỡ gần anh hơn chịu khoảng ba phần tư trọng lượng của anh, khoảng \qty{520}{N}. Dự kiến khoảng \qty{620}{N} ở bên trái và \qty{270}{N} ở bên phải.
+Ước lượng: mỗi giá đỡ chịu một nửa tấm ván, khoảng \qty{100}{N}. Người thợ sơn đứng ở một phần tư chiều dài ván. Vậy giá đỡ gần người thợ hơn chịu khoảng ba phần tư trọng lượng của người thợ, khoảng \qty{520}{N}. Dự kiến khoảng \qty{620}{N} ở bên trái và \qty{270}{N} ở bên phải.
 
 *Các trọng lượng.* Trọng lượng của tấm ván là $Mg = \qty{196}{N}$, đặt tại điểm giữa, và của người thợ sơn là $mg = \qty{687}{N}$.
 
@@ -44,7 +44,7 @@ Kiểm tra: lấy trục quay tại giá đỡ bên phải. Khi đó $F_\text{L}
 (a) Người thợ sơn trên tấm ván. (b) Giản đồ lực của tấm ván, với trục quay tại giá đỡ bên trái.
 :::
 
-Các bước này cũng dùng được cho cây cầu trên hai trụ hay cái bàn trên các chân bàn. Xe tải nặng ở gần một đầu cầu đè nhiều nhất lên trụ gần nó. Người thợ sơn cũng đè nhiều nhất lên giá đỡ gần anh hơn.
+Các bước này cũng dùng được cho cây cầu trên hai trụ hay cái bàn trên các chân bàn. Xe tải nặng ở gần một đầu cầu đè nhiều nhất lên trụ gần nó. Người thợ sơn cũng đè nhiều nhất lên giá đỡ gần người đó hơn.
 
 ## Giá sách trên giá đỡ chữ L
 
@@ -74,7 +74,7 @@ $$ F_\text{B}\, r_\text{B} = m g\, r + m_\text{a} g\, r_\text{a} , $$
 $$ F_\text{B} = \frac{(m r + m_\text{a} r_\text{a})\, g}{r_\text{B}} = \qty{484}{N} . $$
 
 *Cân bằng lực.* Cơ nhị đầu kéo lên với lực lớn hơn nhiều so với hai trọng lượng, có tổng là \qty{63.8}{N}. Vì vậy khuỷu tay phải đẩy cẳng tay xuống:
-$$ F_\text{E} = F_\text{B} - (m + m_\text{a})\, g = \qty{420}{N} . $$
+$$ F_\text{E} = F_\text{B} - (m + m_\text{a})\, g = \qty{421}{N} . $$
 
 Đơn vị: $\mathrm{kg\,m} \times \mathrm{m/s^2} \div \mathrm{m} = \mathrm{N}$.
 

@@ -32,7 +32,7 @@ or \qty{8.7}{N m} to two figures. The push turns the nut counterclockwise, so $\
 
 Units: $\mathrm{m} \times \mathrm{N} = \mathrm{N\,m}$; a sine has no unit.
 
-Check: at \qty{90}{°}, $\sin\theta = 1$ and the torque is \qty{10}{N m}, as in @ex:trq-spanner. At \qty{0}{°}, the push points along the handle at the axis and gives no torque. The push at \qty{60}{°} keeps 87 percent of the largest torque.
+Check: at \qty{90}{°}, $\sin\theta = 1$ and the torque is \qty{10}{N m}, as in @ex:trq-spanner. At \qty{0}{°}, the push points along the handle, away from the axis, and gives no torque. The push at \qty{60}{°} keeps 87 percent of the largest torque.
 :::
 
 ::: figure fig:trq-angle {fig=s15-09-angle width=0.9}

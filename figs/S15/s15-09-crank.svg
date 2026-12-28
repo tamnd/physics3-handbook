@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.49pt" height="136.83pt" viewBox="0 0 230.49 136.83">
 <!-- figure s15-09-crank from figs/S15/s15-09-crank.py, function crank_fig; fig:trq-crank -->
-<metadata id="m3-figure">{"name": "s15-09-crank", "source": "figs/S15/s15-09-crank.py", "function": "crank_fig", "labels": ["fig:trq-crank"], "sha256": "6ea8a046ff8f34e6618863e4bc31b03a79e96f5cb35b1d83418f678d58788d0b", "alt": "Two panels, each with the chain wheel of a bicycle, a circle, round an axis marked by a small circle with a dot. A crank, marked r, runs from the axis to a pedal. An arrow marked F points straight down from the pedal, and a dashed vertical line runs along it. (a) The crank points to the right and a little up. A level line from the axis meets the dashed line at a right angle and is marked r perpendicular. A curved arrow turns clockwise round the axis. (b) The crank points straight down, and the dashed line passes through the axis. It is marked tau equals 0."}</metadata>
+<metadata id="m3-figure">{"name": "s15-09-crank", "source": "figs/S15/s15-09-crank.py", "function": "crank_fig", "labels": ["fig:trq-crank"], "sha256": "73fb9129143415f64f592d379cd1bff53ba774bc95015bb183b407109d9515d4", "alt": "Two panels, each with the chain wheel of a bicycle, a circle, round an axis marked by a small circle with a dot. A crank, marked r, runs from the axis to a pedal. An arrow marked F points straight down from the pedal, and a dashed vertical line runs along it. (a) The crank points to the right and a little up. A level line from the axis meets the dashed line at a right angle and is marked r perpendicular. A curved arrow turns clockwise round the axis. (b) The crank points straight down, and the dashed line passes through the axis. It is marked tau equals 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,7 +82,7 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.851, -0.52, -0.52, -0.851, 12.947, 43.987)"/>
 <path fill="#1f2328" d="M 30.49 63.12 C 30.49 62.52 30 62.03 29.39 62.03 C 28.79 62.03 28.3 62.52 28.3 63.12 C 28.3 63.73 28.79 64.21 29.39 64.21 C 30 64.21 30.49 63.73 30.49 63.12 Z M 30.49 63.12 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="37.345" y="47.115"/>
+<use xlink:href="#glyph-0-0" x="44.331" y="43.07"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="65.14" y="81.798"/>
@@ -130,7 +130,7 @@
 <path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.998, 0.998, 0, 188.636, 102.137)"/>
 <path fill="#1f2328" d="M 189.73 36.59 C 189.73 35.99 189.24 35.5 188.64 35.5 C 188.03 35.5 187.54 35.99 187.54 36.59 C 187.54 37.2 188.03 37.68 188.64 37.68 C 189.24 37.68 189.73 37.2 189.73 36.59 Z M 189.73 36.59 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="196.125" y="56.895"/>
+<use xlink:href="#glyph-0-0" x="196.125" y="65.012"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="192.533" y="110.479"/>

@@ -93,8 +93,7 @@ BI_FE = BI_FB - (BI_M + BI_MA) * G                                            # 
 assert f"{BI_M * G:.1f}" == "49.1" and f"{BI_MA * G:.1f}" == "14.7"
 assert f"{BI_M * G * BI_R:.1f}" == "17.2" and f"{BI_MA * G * BI_RA:.2f}" == "2.21"
 assert f"{BI_TAU:.1f}" == "19.4" and f"{BI_FB:.0f}" == "484" and f"{BI_FE:.0f}" == "421"
-assert f"{(BI_M + BI_MA) * G:.1f}" == "63.8" and f"{484 - 63.8:.0f}" == "420"
-assert f"{BI_FE:.2g}" == "4.2e+02"                                              # printed as 420 N (two figures)
+assert f"{(BI_M + BI_MA) * G:.1f}" == "63.8"                                 # 484.37 - 63.77 = 420.6, printed as 421 N
 assert f"{BI_R / BI_RB * 1:.0f}" == "9"                                           # the hand moves 9 cm for 1 cm
 assert f"{19.4 / 0.040:.0f}" == "485"                                         # the printed torque, rounded
 assert f"{BI_R / BI_RB:.2f}" == "8.75" and f"{BI_FB / (BI_M * G):.1f}" == "9.9"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.06pt" height="115.53pt" viewBox="0 0 184.06 115.53">
 <!-- figure s15-09-couple from figs/S15/s15-09-couple.py, function couple; fig:trq-couple -->
-<metadata id="m3-figure">{"name": "s15-09-couple", "source": "figs/S15/s15-09-couple.py", "function": "couple", "labels": ["fig:trq-couple"], "sha256": "b048833d3e2672d137fa78515dfa7296267aced0b8f6011f07677a82354ab644", "sidecar": "a0e136aba45f2608df3491a3298f00d8c1636ecbe973804c3cb5ca6c127f9ce6", "alt": "A long thin bar seen from above. At its left end an arrow marked F points down, and at its right end an arrow of the same length marked F points up. A small circle with a dot marks the middle of the bar, and a curved arrow around it turns counterclockwise. Below the bar a double arrow marked d spans the distance between the lines of the two forces."}</metadata>
+<metadata id="m3-figure">{"name": "s15-09-couple", "source": "figs/S15/s15-09-couple.py", "function": "couple", "labels": ["fig:trq-couple"], "sha256": "362609508b53c19a9ee0812789c76db2786c83495ed7f38a578604f129b9f2ea", "sidecar": "a0e136aba45f2608df3491a3298f00d8c1636ecbe973804c3cb5ca6c127f9ce6", "alt": "A long thin bar seen from above. At its left end an arrow marked F points down, and at its right end an arrow of the same length marked F points up. A small circle with a dot marks the middle of the bar, and a curved arrow around it turns counterclockwise. Below the bar a double arrow marked d spans the distance between the lines of the two forces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

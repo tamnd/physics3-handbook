@@ -1,7 +1,7 @@
 title: Torque and equilibrium
 budget: 26
 concepts: [torque-s15, lever-arm-s15, static-equilibrium-s15, lever-s15]
-figures: []
+figures: [s15-09-opening, s15-09-predict, s15-09-door, s15-09-spanner, s15-09-crank, s15-09-angle, s15-09-sine, s15-09-couple, s15-09-seesaw, s15-09-levers, s15-09-plank, s15-09-shelf, s15-09-forearm, s15-09-exr-metre-stick, s15-09-exr-diving-board, s15-09-exr-back]
 sims: []
 data: []
-sources: [ortiz2005]
+sources: [ortiz2005, sokoloff1997, urone2022, heath1897, ling2016]

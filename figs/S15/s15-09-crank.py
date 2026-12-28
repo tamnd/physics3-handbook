@@ -30,7 +30,7 @@ def crank(c, angle):
     c.polygon([(p[0] - 0.035, p[1] - 0.008), (p[0] + 0.035, p[1] - 0.008), (p[0] + 0.035, p[1] + 0.008),
                (p[0] - 0.035, p[1] + 0.008)], fill="white", color="ink", width=style.VECTOR)
     axis_mark(c, (0.0, 0.0), 0.012)
-    c.label(tuple(0.5 * p + 2.2 * n), "r", pos=angle + 90, gap=2)
+    c.label(tuple(0.72 * p + 2.2 * n), "r", pos=angle + 90, gap=2)
     return p
 
 

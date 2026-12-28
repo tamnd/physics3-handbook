@@ -41,7 +41,7 @@ def angle_fig(a, b):
     p = base(a)
     q = p + np.dot(-p, D) * D                              # the foot of the line from the axis, at right angles
     assert f"{np.hypot(*q):.4f}" == f"{SA_RPERP:.4f}"
-    a.path([tuple(p + 1.1 * L * D), tuple(q - 0.05 * D)], color="muted", width=style.CTRL, dash="dashed")
+    a.path([tuple(p + 0.6 * L * D), tuple(q - 0.05 * D)], color="muted", width=style.CTRL, dash="dashed")
     a.path([(0.0, 0.0), tuple(q)], color="ink", width=style.VECTOR)
     a.right_angle(tuple(q), (0.0, 0.0), tuple(p))
     a.label(tuple(q / 2), r"r_\perp", pos="above right", gap=3)

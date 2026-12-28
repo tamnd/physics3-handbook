@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.63pt" height="128.74pt" viewBox="0 0 216.63 128.74">
 <!-- figure s15-09-sine from figs/S15/s15-09-sine.py, function sine; fig:trq-sine -->
-<metadata id="m3-figure">{"name": "s15-09-sine", "source": "figs/S15/s15-09-sine.py", "function": "sine", "labels": ["fig:trq-sine"], "sha256": "45670a2fb17f819ca3c8a1e369f49fe41c71156fdbf917333d8e70fbbdd16972", "alt": "A graph of the torque in newton metres, from 0 to 10, against the angle theta, from 0 to 180 degrees. The curve starts at 0, rises to a flat top of 10 at 90 degrees and falls back to 0 at 180 degrees, the same on both sides. A dot at 60 degrees is marked 8.7, and a dot at the top, at 90 degrees, is marked 10."}</metadata>
+<metadata id="m3-figure">{"name": "s15-09-sine", "source": "figs/S15/s15-09-sine.py", "function": "sine", "labels": ["fig:trq-sine"], "sha256": "b9b5f0330049151d1aa6ac491c666fffa4fa3a42c725aa9837a220a8748fa558", "alt": "A graph of the torque in newton metres, from 0 to 10, against the angle theta, from 0 to 180 degrees. The curve starts at 0, rises to a flat top of 10 at 90 degrees and falls back to 0 at 180 degrees, the same on both sides. A dot at 60 degrees is marked 8.7, and a dot at the top, at 90 degrees, is marked 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -70,7 +70,7 @@ $$ F_\text{B}\, r_\text{B} = m g\, r + m_\text{a} g\, r_\text{a} , $$
 $$ F_\text{B} = \frac{(m r + m_\text{a} r_\text{a})\, g}{r_\text{B}} = \qty{484}{N} . $$
 
 *The force balance.* The biceps pulls up with much more than the two weights, which add up to \qty{63.8}{N}. So the elbow must push down on the forearm:
-$$ F_\text{E} = F_\text{B} - (m + m_\text{a})\, g = \qty{420}{N} . $$
+$$ F_\text{E} = F_\text{B} - (m + m_\text{a})\, g = \qty{421}{N} . $$
 
 Units: $\mathrm{kg\,m} \times \mathrm{m/s^2} \div \mathrm{m} = \mathrm{N}$.
 
