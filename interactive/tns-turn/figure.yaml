@@ -1,0 +1,66 @@
+# F4, chapter 12, fig:tns-axes. The wind of 10.0 m/s from the north, v = (0, -10.0) in east and north, seen in axes
+# turned by phi from east. The reader turns the axes; the components v'_i = R_ij v_j change, and the length of the
+# wind and the trace of the momentum flux rho v'_i v'_j (rho = 1.20 kg/m^3) stay. At the start, phi = 60 degrees, it
+# is panel (b) of the still picture figs/F4/f4-12-axes.py and the lower table of figs/F4/f4-12-table.py (a).
+inputs:
+  - key: phi
+    label:
+      en: "Angle of the axes <var>φ</var> (°)"
+      vi: "Góc của các trục <var>φ</var> (°)"
+    min: 0
+    max: 180
+    step: 1
+    start: 60
+readout:
+  - key: v1
+    label:
+      en: "component v′₁"
+      vi: "thành phần v′₁"
+    unit: "m/s"
+    digits: 2
+  - key: v2
+    label:
+      en: "component v′₂"
+      vi: "thành phần v′₂"
+    unit: "m/s"
+    digits: 2
+  - key: speed
+    label:
+      en: "length of v"
+      vi: "độ dài của v"
+    unit: "m/s"
+    digits: 2
+  - key: p12
+    label:
+      en: "entry off the diagonal ρv′₁v′₂"
+      vi: "phần tử ngoài đường chéo ρv′₁v′₂"
+    unit: "Pa"
+    digits: 1
+  - key: tr
+    label:
+      en: "trace of ρv′ᵢv′ⱼ"
+      vi: "vết của ρv′ᵢv′ⱼ"
+    unit: "Pa"
+    digits: 1
+say:
+  across:
+    en: "Computed from v′ᵢ = Rᵢⱼvⱼ. The axis x′₁ runs east and west, so the whole wind lies along x′₂, and the table has nothing off its diagonal. The length stays {speed} m/s and the trace {tr} Pa."
+    vi: "Tính từ v′ᵢ = Rᵢⱼvⱼ. Trục x′₁ chạy theo hướng đông tây, nên cả cơn gió nằm dọc theo x′₂, và bảng không có gì ngoài đường chéo. Độ dài vẫn là {speed} m/s và vết vẫn là {tr} Pa."
+  along:
+    en: "Computed from v′ᵢ = Rᵢⱼvⱼ. The axis x′₁ points north, so the whole wind lies along it, and again the table has nothing off its diagonal. The length stays {speed} m/s and the trace {tr} Pa."
+    vi: "Tính từ v′ᵢ = Rᵢⱼvⱼ. Trục x′₁ chỉ về phía bắc, nên cả cơn gió nằm dọc theo nó, và bảng lại không có gì ngoài đường chéo. Độ dài vẫn là {speed} m/s và vết vẫn là {tr} Pa."
+  turned:
+    en: "Computed from v′ᵢ = Rᵢⱼvⱼ. The components are {v1} and {v2} m/s and the entry off the diagonal is {p12} Pa; they change as the axes turn. The length of the wind stays {speed} m/s and the trace of the table {tr} Pa."
+    vi: "Tính từ v′ᵢ = Rᵢⱼvⱼ. Các thành phần là {v1} và {v2} m/s, phần tử ngoài đường chéo là {p12} Pa; chúng đổi khi các trục xoay. Độ dài của gió vẫn là {speed} m/s và vết của bảng vẫn là {tr} Pa."
+# phi = 60 is the runway of the text: v' = (-8.66, -5.00) and 52.0 Pa off the diagonal, as in section 2 of the chapter.
+checks:
+  - in: {phi: 60}
+    out: {v1: -8.660254037844386, v2: -5.000000000000001, speed: 10.0, p12: 51.96152422706632, tr: 120.0, say: turned}
+  - in: {phi: 0}
+    out: {v1: 0.0, v2: -10.0, speed: 10.0, p12: 0.0, tr: 120.0, say: across}
+  - in: {phi: 90}
+    out: {v1: -10.0, v2: 0.0, speed: 10.0, p12: 0.0, tr: 120.0, say: along}
+  - in: {phi: 135}
+    out: {v1: -7.0710678118654755, v2: 7.071067811865475, speed: 10.0, p12: -59.99999999999999, tr: 120.0, say: turned}
+  - in: {phi: 180}
+    out: {v1: 0.0, v2: 10.0, speed: 10.0, p12: 0.0, tr: 120.0, say: across}
