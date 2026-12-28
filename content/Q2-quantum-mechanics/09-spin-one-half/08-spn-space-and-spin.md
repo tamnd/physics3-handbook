@@ -60,7 +60,7 @@ Look at @fig:spn-fan again. Nothing has been destroyed. At each height the spin 
 
 It is different when something else takes note of the path. Let a detector go into the state $\lvert D_+\rangle$ for the upper beam and into $\lvert D_-\rangle$ for the lower one. Then the state of all is
 $$ \psi_+\,\lvert{+z}\rangle\,\lvert D_+\rangle + \psi_-\,\lvert{-z}\rangle\,\lvert D_-\rangle . $$ {#eq:spn-trace}
-In the mean of $S_x$ each product $\psi_+^*\psi_-$ now has the factor $\langle D_+\vert D_-\rangle$. If the detector is any good, its two states are orthogonal. Then the factor is zero, and it stays zero when you join the beams. To bring the old answer back, you would have to undo the detector too, with all its electrons and all the light and heat that it has given off.
+In the mean of $S_x$ each product $\psi_+^*\psi_-$ now has the factor $\langle D_+\vert D_-\rangle$. If the detector is any good, its two states are orthogonal. Then the factor is zero, and it stays zero when you join the beams. To bring the old answer back, you would have to undo the detector too. That means all its electrons, and all the light and heat that it has given off.
 
 In practice nobody can do that. So here is the honest rule for the sentence "the magnet has measured the spin". The magnet joins the spin to the path. The measurement is done when the path is joined to so many other things that nobody can take it back. Where exactly this line lies, and whether nature draws one, is a question for Volume Q5.
 

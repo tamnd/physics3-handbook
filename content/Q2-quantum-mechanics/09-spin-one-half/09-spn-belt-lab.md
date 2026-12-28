@@ -66,7 +66,7 @@ Look along the belt from the book to the buckle. At each place the belt stands i
 
 Now give the same list of turns to a spin one half, one small turn after the other. At the end the direction is back, so the state has the factor $+1$ or $-1$ (@eq:spn-full-turn). What happens to this factor when you move the belt? A small change of the list can change the end of the calculation only a little. But the factor can be only $+1$ or $-1$, and there is no way from one to the other in small steps. So it cannot change at all.
 
-A flat belt means no turn, and its factor is $+1$. The belt with one twist has the factor $-1$. So no movement of the belt can take one into the other, and you may stop trying. This is a proof, and it uses the Pauli matrices to say something about a belt. For two twists the factor is $+1$, and nothing is in the way. That it really works is what your hands have shown.
+A flat belt means no turn, and its factor is $+1$. The belt with one twist has the factor $-1$. So no movement of the belt can take one into the other, and you may stop trying. This is a proof, and it uses the Pauli matrices to say something about a belt. For two twists the factor is $+1$, and nothing is in the way. That it does go away is what your hands have shown.
 
 *What the lab does not show.* No spin was measured here. The belt shows a fact about turns in space: one full turn is something else than no turn, and two full turns are not. A spin one half is a thing that feels the difference. That nature has such things is shown by the magnet and by the neutrons, and not by a belt.
 

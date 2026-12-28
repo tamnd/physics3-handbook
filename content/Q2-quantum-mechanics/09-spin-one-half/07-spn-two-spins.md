@@ -34,7 +34,7 @@ The sign matters as soon as you ask for the angle between the spins. Square the 
 $$ \hat{\mathbf{S}}^2 = \hat{\mathbf{S}}_1^2 + \hat{\mathbf{S}}_2^2 + 2\,\hat{\mathbf{S}}_1\cdot\hat{\mathbf{S}}_2 . $$
 Each of the first two squares is $\frac34\hbar^2$. The total is $2\hbar^2$ in the triplet and 0 in the singlet. So
 $$ \hat{\mathbf{S}}_1\cdot\hat{\mathbf{S}}_2 = +\tfrac14\hbar^2 \quad \text{(triplet)} , \qquad \hat{\mathbf{S}}_1\cdot\hat{\mathbf{S}}_2 = -\tfrac34\hbar^2 \quad \text{(singlet)} . $$ {#eq:spn-scalar}
-Think of two arrows of the length $\sqrt{3/4}\,\hbar$, @fig:spn-two-arrows. In the singlet they are exactly opposite. In the triplet they lie at $70.5°$ to each other, in all three states. The words "parallel" and "antiparallel" are common for these cases. The first one is not quite true.
+Think of two arrows of the length $\sqrt{3/4}\,\hbar$, @fig:spn-two-arrows. In the singlet they are exactly opposite. In the triplet they lie at $70.5°$ to each other, in all three states. The words "parallel" and "antiparallel" are common for these cases. The first one is not exact.
 
 ::: figure fig:spn-two-arrows {fig=q2-09-two-arrows width=0.9}
 Two spins as arrows. The angle follows from @eq:spn-scalar. (a) In a triplet state the total has the length $\sqrt2\,\hbar$. (b) In the singlet state the total is zero.
@@ -95,7 +95,7 @@ With equal directions the two results are always opposite. At $90°$ they have n
 
 Does it matter which filter is reached first? No. The formula contains only the angle, and you get the same if you begin on the right. Can the person on the left send a message with it? No again. Whatever is done on the left, the right side sees one half and one half. The order appears only when both lists of results are brought together.
 
-It is tempting to think that the two spins agreed on their answers at the start, as two gloves in two boxes are left and right before anybody looks. For equal filters this idea works well. For all angles together it does not, and experiments can decide. That is the subject of Volume Q5.
+Did the two spins agree on their answers at the start? Two gloves in two boxes are left and right before anybody looks. For equal filters this idea works well. For all angles together it does not, and experiments can decide. That is the subject of Volume Q5.
 
 ::: check chk:spn-two-spins
 1. Two spins are in the state $(\lvert{+}{+}\rangle + \lvert{-}{-}\rangle)/\sqrt2$. Is this a triplet state, a singlet state or neither?
