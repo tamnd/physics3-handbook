@@ -6536,6 +6536,16 @@ entries:
     home: Q2
     source: university textbooks
     note: the operator of the energy; it moves every state in time
+  - en: commutator of two operators
+    vi: giao hoán tử của hai toán tử
+    home: Q2
+    source: university textbooks
+    note: AB - BA; the running text says giao hoán tử after the first use
+  - en: compatible observables
+    vi: các đại lượng quan sát được tương thích
+    home: Q2
+    source: university textbooks
+    note: observables with a common basis; their operators commute
   - en: "Norton's theorem"
     vi: định lí Norton
     home: E2

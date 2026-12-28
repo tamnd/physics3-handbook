@@ -293,7 +293,7 @@ For (a) start with $(\Delta A - \Delta B)^2$. For (b) call the components $a$ an
 
 (c) The squares of all results are 1. So $(\Delta A)^2 = 1 - \langle A\rangle^2$, and the same for $B$. The sum is $2 - \langle A\rangle^2 - \langle B\rangle^2 = 1 + \langle C\rangle^2$. It is never smaller than 1. This is stronger than (a), which gives only $2|\langle C\rangle|$.
 
-(d) At $0°$, $A$ is sharp and $\Delta B = 1$. At $22.5°$ both means are $\cos 45° = 0.707$, so both squares of the spreads are $\frac12$. The sum is 1 both times. If one quantity gets sharper, the other one gets wider by the same amount.
+(d) At $0°$, $A$ is sharp and $\Delta B = 1$. At $22.5°$ both means are $\cos 45° = 0.707$, so both squares of the spreads are $\frac12$. The sum is 1 both times. What the square of one spread loses, the square of the other one gains.
 
 (e) For $\langle C\rangle = \pm1$. In the circular states both quantities are as uncertain as they can be.
 :::
