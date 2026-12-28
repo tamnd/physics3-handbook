@@ -38,4 +38,4 @@ This chapter uses the Galilean transformation, the Lorentz factor, the two effec
 
 ## Predict
 
-Before you read on, make a guess about the probe of @fig:lrt-opening. Its speed for the Earth must be more than $0.6c$, since it moves forward from the rocket. The failure of the Galilean rule for light suggests that it is not $1.2c$. Is it nearer $0.6c$ or nearer $c$? Write down a number and a reason. @sec:lrt-matrix finds a first answer from two boosts, and the fourth section of the chapter finds the rule for any two speeds.
+Before you read on, make a guess about the probe of @fig:lrt-opening. Its speed for the Earth must be more than $0.6c$, since it moves forward from the rocket. The failure of the Galilean rule for light suggests that it is not $1.2c$. Is it nearer $0.6c$ or nearer $c$? Write down a number and a reason. @sec:lrt-matrix finds a first answer from two boosts, and @sec:lrt-velocities finds the rule for any two speeds.

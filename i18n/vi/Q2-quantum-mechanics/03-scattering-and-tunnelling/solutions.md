@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/03-scattering-and-tunnelling/solutions.md
-source_hash: "747eff46"
+source_hash: "8940d11d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,36 @@ reviewed_by: ""
 1. $h^2/(8ma^2) = 0{,}376/0{,}25^2 = \qty{6.02}{eV}$, nên năng lượng là $2{,}0 + 6{,}0 = \qty{8.0}{eV}$.
 2. Với bóng, $0{,}10/(2 - 0{,}10) = 0{,}053$. Với sóng, tất cả có thể đi qua, $T = 1$, ở một năng lượng khớp với một mức nằm giữa hai rào.
 3. Giảm. Giếng phải chứa vừa một số nguyên nửa sóng. Nếu giếng rộng hơn thì sóng ở bên trong được phép dài hơn, và sóng dài hơn có ít năng lượng hơn.
+:::
+
+::: answer chk:tnl-any-barrier
+1. Ngọn đồi tròn. Số mũ của nó bằng $\pi/4$ của 20, tức là 15,7. Nó cho số hạt đi qua nhiều hơn $e^{4{,}3}$, khoảng 70 lần.
+2. $\kappa$ tỉ lệ với căn bậc hai của khối lượng, nên nó lớn gấp đôi ở mọi chỗ, và $G$ cũng vậy. $T$ được bình phương lên, thành $10^{-8}$.
+3. Phần đồi nằm trên mức năng lượng mới thấp hơn, nên ở mỗi chỗ $\kappa$ đều nhỏ hơn. Hai điểm quay lui cũng xích lại gần nhau, nên đường đi ngắn hơn.
+:::
+
+::: answer chk:tnl-alpha
+1. Số hạng thứ nhất là $3{,}93 \times 88/\sqrt{4{,}08} = 171$. Nó giảm nửa phần trăm, tức là 0,85. Chu kì bán rã giảm $e^{0{,}85} = 2{,}3$ lần.
+2. $4{,}5 \times 10^9$ năm là $\qty{1.42e17}{s}$. Mỗi giây có $7{,}9 \times 10^{20}$ lần gõ cửa, nên tất cả là $1{,}1 \times 10^{38}$ lần, và chưa lần nào thành công.
+3. Không. Ngọn đồi và năng lượng $Q$ là của hạt nhân. Cái lạnh chỉ làm cả nguyên tử chuyển động chậm lại, và năng lượng của chuyển động ấy nhỏ hơn $Q$ khoảng một trăm triệu lần.
+:::
+
+::: answer chk:tnl-microscope
+1. $\kappa = \qty{10.25}{nm^{-1}}$, và $e^{-2\kappa\,\Delta s} = 1/2$ cho $\Delta s = 0{,}693/20{,}5 = \qty{0.034}{nm}$.
+2. Điện áp gấp đôi thì dòng điện gấp đôi. Khe rộng thêm $\qty{0.5}{nm}$ thì dòng điện nhân với $e^{-10{,}87} = 2 \times 10^{-5}$.
+3. Trong sợi dây nóng, một số electron có đủ năng lượng để vượt qua đỉnh rào. Trong phát xạ trường, kim loại nguội, và electron đi xuyên qua rào, vì điện trường đã làm rào mỏng đi.
+:::
+
+::: answer chk:tnl-packets
+1. Bằng không. Chỉ có một electron, và người ta đã tìm thấy nó ở phía trước. Bó sóng ở sau rào không còn mô tả gì nữa.
+2. Trung bình của cả hai bó sóng vẫn như cũ: $1{,}004 = 0{,}171 \times 1{,}028 + 0{,}829\,E'$. Vậy $E' = \qty{0.999}{eV}$.
+3. Bó sóng này dài hơn nhiều, nên các năng lượng của nó nằm sát nhau. $T$ bằng giá trị của chùm hạt, 0,169, và năng lượng trung bình vẫn là $\qty{1.00}{eV}$.
+:::
+
+::: answer chk:tnl-lab
+1. Khe phải mở ra từ từ, để nó vẫn hẹp hơn một micrômét trên một bề rộng mà mắt bạn thấy được. Thấu kính $f = \qty{5}{cm}$ cong hơn 20 lần. Vết tối sẽ nhỏ đi $\sqrt{20} = 4{,}5$ lần, chỉ còn $\qty{0.2}{mm}$.
+2. Bằng không. Nếu mép vết không đổi theo màu thì ở đó không có cái đuôi nào vượt qua không khí. Hoặc hai mặt kính bị ép sát vào nhau, hoặc khe chứa đầy một chất lỏng.
+3. Góc tới lớn hơn góc giới hạn, cũng như $E$ thấp hơn $U_0$: trong khe có một cái đuôi và không có sóng nào chạy. Khe $d$ đóng vai trò của bề rộng $a$.
 :::
 
 ## Một bậc thế năng
@@ -174,4 +204,106 @@ Một năng lượng trong suốt không xác định được độ sâu, vì m
 
 ::: solution exr:tnl-peaks
 Hình được tính với khe $\qty{6.0}{nm}$, nên ước lượng này là tốt. Với đỉnh thứ hai, cách sửa ấy không dùng được: ở đó $1/\kappa = \qty{4.8}{nm}$, lớn hơn cả bề dày của rào. Tỉ số gần bằng 4 đến thế chỉ là tình cờ. Các mức của giếng hữu hạn nằm gần nhau hơn các mức của hộp, nhưng đỉnh thứ hai không còn được một bức tường dày giữ lại nữa. Ở câu (e), bạn cũng có thể nghĩ theo thời gian. Đỉnh hẹp thuộc về một electron ở lâu trong khe, còn đỉnh rộng thuộc về một electron chẳng mấy chốc đã đi.
+:::
+
+## Rào có hình dạng bất kì
+
+::: hint exr:tnl-tent
+Phần lều nằm trên mức năng lượng $E$ lại là một chiếc lều, có nửa bề rộng $c$. Vì nó đối xứng, bạn chỉ cần tính một bên.
+:::
+
+::: answer exr:tnl-tent
+(a) Xem lời giải. (b) Tính theo $\kappa_\mathrm{m}c$, số mũ là 4 với chiếc hộp, $\pi = 3{,}14$ với ngọn đồi tròn và $8/3 = 2{,}67$ với chiếc lều. Vậy chiếc lều cho nhiều hạt đi qua nhất. (c) $c = \qty{0.50}{nm}$ và $\kappa_\mathrm{m} = \qty{5.123}{nm^{-1}}$, nên $G = 6{,}83$ và $e^{-G} = 1{,}08 \times 10^{-3}$. (d) Quy tắc cho kết quả lớn hơn 14 %.
+:::
+
+::: solution exr:tnl-tent
+(a) Tại $|x| = c$, lều cao đúng bằng $E$, nên $U - E = (U_0 - E)(1 - |x|/c)$. Khi đó $\kappa(x) = \kappa_\mathrm{m}\sqrt{1 - |x|/c}$. Tích phân của căn thức từ 0 đến $c$ là $\frac23c$. Có hai bên, và $G$ có thừa số 2 đứng trước. Vậy ta được $2 \times 2 \times \frac23\kappa_\mathrm{m}c = \frac83\kappa_\mathrm{m}c$. (b) Ngọn đồi nhọn có ít diện tích nhất ở gần đỉnh, và cái đuôi được lợi nhờ điều đó. (c) Ở mức $\qty{1.0}{eV}$, nửa bề rộng là $c = b(1 - E/U_0)$, bằng một nửa của $b$.
+:::
+
+::: answer exr:tnl-skew
+(a) Khoảng 0,05 và $\qty{1.18}{nm}$. (b) Ở giữa các lát, tại 0,1; 0,3; 0,5; 0,7; 0,9 và $\qty{1.1}{nm}$, đồi cao 1,87; 3,16; 2,98; 2,35; 1,71 và $\qty{1.18}{eV}$. Từ đó $\kappa = 4{,}8$; 7,5; 7,2; 6,0; 4,3 và $\qty{2.2}{nm^{-1}}$. (c) Tổng là 32,0, và $G = 2 \times 0{,}2 \times 32{,}0 = 12{,}8$. Vậy $T \approx 3 \times 10^{-6}$. (d) Ở $\qty{1.5}{eV}$, các giá trị là 3,1; 6,6; 6,2; 4,7; 2,3 và 0. Khi đó $G = 9{,}2$ và $T \approx 1 \times 10^{-4}$. Nó tăng khoảng 40 lần.
+:::
+
+::: solution exr:tnl-skew
+Trong lát cuối của câu (d), đồi thấp hơn $\qty{1.5}{eV}$, nên lát này không góp gì. Số đọc của bạn có thể lệch vài phần trăm electronvôn, và khi đó $G$ thay đổi vài phần mười. Với những lát mỏng hơn nhiều, số mũ là 12,3 và 8,9. Máy tính giải phương trình Schrödinger và tìm được $T = 8 \times 10^{-6}$ và $2{,}1 \times 10^{-4}$, tức là tăng 27 lần. Sáu lát và một cây bút chì là đủ để tìm đúng bậc độ lớn.
+:::
+
+## Phân rã alpha
+
+::: answer exr:tnl-radon
+(a) $r_2 = 2 \times 84 \times 1{,}440/5{,}590 = \qty{43.28}{fm}$. (b) $\cos\beta_1 = \sqrt{8{,}79/43{,}28} = 0{,}4507$, $\beta_1 = 1{,}1033$ và $\sin\beta_1\cos\beta_1 = 0{,}4023$. Thừa số đứng trước là 88,7, nên $G = 88{,}7 \times 0{,}7010 = 62{,}2$. (c) $v = 0{,}0553\,c = \qty{1.66e7}{m/s}$, và $v/(2r_1) = 9{,}4 \times 10^{20}$ lần mỗi giây. (d) $t_{1/2} = 0{,}693 \times e^{62{,}2}/(9{,}4 \times 10^{20})$ giây, khoảng $\qty{7.6e5}{s}$ hay 9 ngày. Chu kì bán rã đo được ngắn hơn 2,3 lần.
+:::
+
+::: solution exr:tnl-radon
+Thừa số đứng trước là $2r_2\sqrt{2\mu c^2Q}/(\hbar c) = 2 \times 43{,}28 \times 202{,}3/197{,}33 = 88{,}7$. Lệch 2,3 lần là chuyện thường gặp với mô hình này. Nó ứng với một sai lệch 0,8 trong $G$. Chu kì bán rã vài ngày làm cho radon nguy hiểm. Nó đủ dài để khí kịp lên khỏi mặt đất. Nó cũng đủ ngắn để nhiều nguyên tử phân rã ngay trong phổi bạn.
+:::
+
+::: answer exr:tnl-uranium
+(a) Độ dốc vào khoảng 145 bậc độ lớn cho mỗi đơn vị của $1/\sqrt Q$. (b) $3{,}93 \times 90/2{,}303 = 154$. (c) $1/\sqrt{4{,}678} = 0{,}4623$, và đường thẳng cho khoảng $4 \times 10^6$ năm. (d) Urani 235 sống lâu gấp gần 200 lần so với điều mà các đồng vị bên cạnh gợi ý. Với 4 triệu năm thì số urani 235 có từ khi Trái Đất ra đời nay không còn chút nào.
+:::
+
+::: solution exr:tnl-uranium
+(a) Chấm đầu và chấm cuối cách nhau $9{,}65 + 1{,}26 = 10{,}9$ bậc độ lớn, trên đoạn $0{,}4839 - 0{,}4085 = 0{,}0754$. Từ đó được 145. (b) Hạt nhân còn lại là thori, nên $Z_\mathrm{d} = 90$, và $\ln 10 = 2{,}303$ đổi số mũ thành số bậc độ lớn. Công thức này bỏ bớt một phần của tích phân, và nó dốc hơn 6 %. (d) Trái Đất đã $4{,}5 \times 10^9$ năm tuổi. Như thế là hơn 1000 chu kì bán rã nếu mỗi chu kì là 4 triệu năm, nhưng chỉ là 6,4 chu kì thật. Các lò phản ứng hạt nhân chạy được nhờ neutron lẻ của urani 235.
+:::
+
+::: hint exr:tnl-sun
+Khi $r_1 = 0$, góc $\beta_1$ bằng $\pi/2$. Sau đó hãy viết $E$ thành $\frac12\mu v^2$.
+:::
+
+::: answer exr:tnl-sun
+(a) Xem lời giải. (b) $v = c\sqrt{2 \times 6{,}0/(469 \times 10^3)} = 5{,}06 \times 10^{-3}\,c$. Vậy $G = 2\pi/(137 \times 5{,}06 \times 10^{-3}) = 9{,}06$ và $e^{-G} = 1{,}2 \times 10^{-4}$. (c) $v = 2{,}40 \times 10^{-3}\,c$, $G = 19{,}1$ và $e^{-G} = 5 \times 10^{-9}$. (d) Từ $\qty{1.35}{keV}$ đến $\qty{6}{keV}$, hệ số Gamow tăng $23\,000$ lần. Các cặp nhanh thì hiếm, nhưng không hiếm đến mức ấy.
+:::
+
+::: solution exr:tnl-sun
+(a) Với $\beta_1 = \pi/2$, @eq:tnl-gamow-hill trở thành $G = \pi r_2\sqrt{2\mu E}/\hbar = \pi r_2\mu v/\hbar$. Với hai proton, $r_2 = \frac{e^2}{4\pi\varepsilon_0E}$, và $E = \frac12\mu v^2$. Từ đó có công thức. Ở câu (b), hãy dùng $\frac{e^2}{4\pi\varepsilon_0\hbar c} = \frac{1}{137}$. Một proton cổ điển ở câu (c) sẽ quay lại ở $r_2 = \qty{1070}{fm}$, xa gấp nghìn lần tầm tác dụng của lực mạnh. (d) Trong chất khí, số cặp có năng lượng gần $E$ tỉ lệ với $\sqrt E\,e^{-E/(k_\mathrm{B}T)}$. Từ 1,35 đến $\qty{6}{keV}$, nó giảm 15 lần. Nhân với hệ số Gamow thì tích vẫn tăng khoảng 1500 lần. Phản ứng tổng hợp còn cần thêm một bước: một trong hai proton phải biến thành neutron, và chuyện này hiếm hơn hiệu ứng đường hầm rất nhiều.
+:::
+
+## Những electron rời kim loại
+
+::: answer exr:tnl-scan
+(a) Cứ $\qty{2}{nm}$ có bảy gợn, nên các nguyên tử cách nhau $\qty{0.29}{nm}$. (b) Giữa một đỉnh và một chỗ trũng, dòng điện thay đổi khoảng 1,9 lần. $\ln 1{,}9 = 0{,}64$, và $2\kappa = \qty{21.7}{nm^{-1}}$, nên độ cao chênh nhau $\qty{0.03}{nm}$. (c) Bên phải cao hơn. Ở đó dòng điện lớn hơn khoảng 165 lần, và $\ln 165/21{,}7 = \qty{0.235}{nm}$. (d) Logarit của dòng điện thay đổi theo độ cao, nên đường cong là hình vẽ của bề mặt.
+:::
+
+::: solution exr:tnl-scan
+Ở bên phải, bề mặt cao hơn, nên khe hẹp hơn và dòng điện lớn hơn. Ở câu (c), hãy so đỉnh với đỉnh, hoặc chỗ trũng với chỗ trũng. Trên thang đều, nửa trái của đường cong sẽ nằm sát trục hoành. Trong thực tế, người ta không quét một bề mặt gồ ghề ở độ cao không đổi, vì một bậc cao ba lớp nguyên tử là đủ làm hỏng mũi kim. Mạch điều khiển cho đầu dò men theo bề mặt.
+:::
+
+::: answer exr:tnl-cold-tip
+(a) $V = 5r\mathcal{E} = 5 \times 100 \times 4{,}0 = \qty{2000}{V}$. (b) $\phi/(e\mathcal{E}) = \qty{1.1}{nm}$. (c) $G$ tăng từ 16,3 lên $16{,}3/0{,}9 = 18{,}1$. $e^{-G}$ giảm $e^{1{,}81} = 6{,}1$ lần. (d) Một nguyên tử lạ làm công thoát ở chỗ của nó thay đổi, và do đó làm $G$ thay đổi.
+:::
+
+::: solution exr:tnl-cold-tip
+(d) Theo @eq:tnl-field, $G$ tỉ lệ với $\phi^{3/2}$. Nếu $\phi$ tăng 1 % thì $G$ tăng 1,5 %, tức là 0,24. Dòng điện từ chỗ ấy giảm 22 %. Vì vậy mũi kim thật phải đặt trong chân không tốt nhất mà người ta làm được, và mạch điện tử của nó phải làm cho dòng điện đều lại.
+:::
+
+## Bó sóng gặp rào
+
+::: answer exr:tnl-two-energies
+(a) $T = \frac12(8{,}5 + 24) \times 10^{-5} = 1{,}6 \times 10^{-4}$. (b) $(0{,}90 \times 8{,}5 + 1{,}10 \times 24)/(8{,}5 + 24) = \qty{1.05}{eV}$. (c) Không. Chỉ là số electron nhanh đi qua được nhiều hơn. (d) Khoảng $60\,000$.
+:::
+
+::: solution exr:tnl-two-energies
+Ở sau rào, hai phần không còn bằng nhau: $8{,}5/32{,}5 = 26$ % thuộc về $\qty{0.90}{eV}$ và 74 % thuộc về $\qty{1.10}{eV}$. Ở phía trước hầu như không có gì thay đổi. Năng lượng trung bình ở đó chỉ giảm $1{,}6 \times 10^{-4} \times \qty{0.05}{eV} = \qty{8}{\micro eV}$. Ở câu (d), $10/(1{,}6 \times 10^{-4}) \approx 62\,000$. Không phải lần nào bạn cũng tìm thấy đúng mười hạt, mà khoảng 7 đến 13 hạt.
+:::
+
+::: hint exr:tnl-peak-time
+Ở câu (b), hãy dùng $\tan\theta - \cot\theta = -2\cot2\theta$.
+:::
+
+::: answer exr:tnl-peak-time
+(a), (b) Xem lời giải. (c) $\tau = 0{,}658/\sqrt{1{,}0 \times 1{,}0} = \qty{0.66}{fs}$. Trong thời gian đó, ánh sáng đi được $\qty{197}{nm}$, nên đỉnh sóng sẽ thắng nếu rào rộng hơn $\qty{197}{nm}$. (d) $2\kappa a = 10{,}25 \times 197 = 2020$, và $e^{-2020}$ vào khoảng $10^{-877}$. Sẽ không bao giờ có ai thấy một electron ở đó.
+:::
+
+::: solution exr:tnl-peak-time
+(a) Pha ở sau rào là $\alpha + k_1(x - a) - Et/\hbar$. Tại $x = a$, đạo hàm của nó theo $E$ là $\mathrm{d}\alpha/\mathrm{d}E - t/\hbar$, và đạo hàm này bằng không đúng vào thời điểm đã cho. (b) Với rào dày, $\cosh\kappa a \approx \sinh\kappa a \approx \frac12e^{\kappa a}$. Vậy $A/\psi_a \approx \frac12e^{\kappa a}\left[1 + \frac i2(\tan\theta - \cot\theta)\right] = \frac12e^{\kappa a}(1 - i\cot2\theta)$. Biểu thức trong ngoặc bằng $-ie^{2i\theta}/\sin2\theta$, có pha $2\theta - \pi/2$. Pha của $\psi_a/A$ trái dấu với nó, và chỉ $-2\theta$ phụ thuộc vào $E$. Bề rộng nằm trong độ lớn $e^{\kappa a}$ chứ không nằm trong pha. (d) Muốn có tín hiệu thì phải có ít nhất một electron ở sau rào. Nếu bạn làm bó sóng ban đầu mạnh đến mức có một hạt đi qua được, thì phần đầu của chính bó sóng ấy đã đến đó từ lâu. Công thức cũng chỉ đúng cho một bó sóng dài, rộng hơn nhiều so với quãng đường mà nó thắng được. Vì vậy cái đỉnh đến sớm luôn nằm bên trong phần đầu của bó sóng tự do.
+:::
+
+## Ánh sáng chui hầm qua một khe hở
+
+::: answer exr:tnl-wax
+(a) $n^2\sin^2 45^\circ = 1{,}125$, nên $\delta = 3{,}0/(4\pi\sqrt{0{,}125}) = \qty{0.68}{cm}$. (b) $\kappa = 1/(2\delta) = \qty{0.74}{cm^{-1}}$, và $T = 0{,}35$; 0,076 và 0,017. (c) Bạn có thể đặt và đọc một khe cỡ xentimét bằng thước kẻ. (d) Kéo hai lăng kính ra xa nhau vài bước sóng, hoặc cho sóng tới mặt lăng kính xiên hơn.
+:::
+
+::: solution exr:tnl-wax
+(b) $\kappa d = 0{,}74$; 1,48 và 2,22, nên $\sinh^2\kappa d = 0{,}66$; 4,35 và 20,8. Trước năm 1900, ở Calcutta, Jagadish Chandra Bose đã làm thí nghiệm này với sóng vô tuyến và hai lăng kính. Ở câu (d): với khe $\qty{10}{cm}$, thừa số $e^{-d/\delta}$ là $4 \times 10^{-7}$. Ở góc $70^\circ$, căn thức trong @eq:tnl-lab-depth bằng 0,99 chứ không còn là 0,35, và cái đuôi ngắn đi gần ba lần.
 :::

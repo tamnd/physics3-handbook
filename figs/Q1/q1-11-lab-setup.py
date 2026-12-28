@@ -40,7 +40,7 @@ def lab_setup(a, b):
                   width=style.CONSTR)
     b.circle((0, 0), 0.07, fill="accent", color="accent", width=style.CONSTR)
     b.text((0.0, 0.6), "card", pos="above", size="footnotesize", gap=3)
-    b.text((0.67, 0.18), "tape", pos="above", size="footnotesize", gap=2)
-    b.text((-0.3, -0.03), "hair", pos="below", size="footnotesize", gap=4)
+    b.text((0.64, -0.18), "tape", pos="below", size="footnotesize", gap=5)
+    b.text((0.1, 0.03), "hair", pos="above", size="footnotesize", gap=4)
     a.caption = "side view"
     b.caption = "the card along the beam"

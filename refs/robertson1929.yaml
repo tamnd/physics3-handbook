@@ -1,0 +1,12 @@
+key: robertson1929
+type: article
+authors: [Howard Percy Robertson]
+title: "The uncertainty principle"
+journal: Physical Review
+volume: 34
+number: 1
+year: 1929
+pages: 163-164
+doi: 10.1103/PhysRev.34.163
+open: false
+note: Extends the relation to any two observables A and B, Delta A Delta B >= |<[A, B]>|/2. Q1 Chapter 12 names it, and Q2 derives it.

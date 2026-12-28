@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-12-microscope.py in Vietnamese.
+'photon': 'photon'
+'lens': 'thấu kính'
+'recoil': 'giật lùi'
+'electron': 'electron'
+'A sketch of a microscope seen from the side. An electron, a small dot, sits on a horizontal line at the bottom. A photon arrives from the left along the line, drawn as a wavy arrow. Above the electron a lens is drawn as a flat ellipse; two lines from the electron to the rims of the lens make the half-angle alpha with the vertical. Two arrows from the electron to the two rims show two possible paths of the scattered photon. A small arrow labelled recoil points from the electron to the lower right.': 'Hình vẽ một kính hiển vi nhìn từ bên cạnh. Một electron, một chấm nhỏ, nằm trên một đường nằm ngang ở phía dưới. Một photon đi tới từ bên trái dọc theo đường đó, vẽ bằng một mũi tên lượn sóng. Phía trên electron là một thấu kính, vẽ thành một hình elip dẹt; hai đường nối electron với hai mép thấu kính tạo với phương thẳng đứng nửa góc mở alpha. Hai mũi tên từ electron tới hai mép thấu kính chỉ hai đường đi có thể của photon tán xạ. Một mũi tên nhỏ ghi giật lùi chỉ từ electron xuống phía dưới bên phải.'
