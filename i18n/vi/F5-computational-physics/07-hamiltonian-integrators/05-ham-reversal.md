@@ -43,7 +43,6 @@ Phương pháp nhảy cóc đã về lại $(1, 0)$. Với RK4, $|R(0{,}5i)|^2 =
 Phép kiểm tra phát biểu rất gọn. Cho chương trình chạy tới $n$ bước. Sau đó cho nó chạy lui $n$ bước với $-h$, hoặc với các động lượng đã đảo chiều. Một phương pháp khả nghịch phải dừng đúng nơi nó bắt đầu, sai khác sai số làm tròn. Bài kiểm tra cho con lắc chạy từ góc 90 độ ở trạng thái nghỉ tới thời điểm $T$ rồi chạy về, bằng cả hai phương pháp. Nó in ra trạng thái cuối trừ đi trạng thái đầu:
 
 ```go file=examples/F5/verlet/reversal_test.go region=reversal
-```go file=examples/F5/verlet/reversal_test.go region=reversal
 func Example_reversal() {
     pend := func(t float64, y, dy []float64) {
         dy[0], dy[1] = y[1], -math.Sin(y[0])
@@ -77,7 +76,6 @@ func Example_reversal() {
     //  0.1     100          -7.3e-15    6.2e-14        -1.585e-05  1.811e-04
     //  0.1    1000           2.6e-14   -6.2e-12        -3.220e-04  1.810e-02
 }
-```
 ```
 
 Ở mọi hàng, phương pháp nhảy cóc quay về cách điểm đầu không quá $6{,}2 \times 10^{-12}$. Phần còn lại là sai số làm tròn, mà không bước nào hoàn tác được, vì mỗi lần làm tròn đều làm mất một chút của con số. RK4 quay về thiếu. Tại $T = 10$, sai số của nó giảm 32 lần khi $h$ giảm một nửa. Mỗi cặp bước, một tới và một lui, để lại một sai số cỡ $h^6$, giống thừa số $1 - h^6/72$ ở trên. Có $T/h$ cặp bước, nên sai số tỉ lệ với $Th^5$, và $2^5 = 32$. Sai số về $p$ của nó tăng khoảng 100 lần từ $T = 100$ đến $T = 1000$. Năng lượng của RK4 trôi tỉ lệ với $T$, và chu kì của con lắc phụ thuộc vào năng lượng của nó. Vì thế pha tụt lại ngày càng nhanh. @fig:ham-reversal cho thấy toàn bộ xu hướng ấy.

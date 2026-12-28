@@ -43,7 +43,6 @@ Mô hình treo điện thoại thấp hơn đường nối hai móc 0,75 m, vớ
 Với mỗi chu kì, bài kiểm tra cho phương pháp nhảy cóc của @sec:ham-leapfrog chạy từ biên độ đó, ở trạng thái nghỉ. Nó tìm thời điểm đầu tiên góc bằng 0, tức một phần tư chu kì:
 
 ```go file=examples/F5/verlet/swing_test.go region=period
-```go file=examples/F5/verlet/swing_test.go region=period
 // LeapfrogPeriod returns the period of the pendulum p²/2 - cos q released at
 // rest from the angle a, in units of 1/omega0. It runs the leapfrog with the
 // step h until q first crosses 0, places the crossing by a straight line
@@ -70,7 +69,6 @@ func ExactPeriod(a float64) float64 {
     }
     return 2 * math.Pi / x
 }
-```
 ```
 
 Con lắc ở đây có $\omega_0 = 1$. Muốn có chu kì tính bằng giây, ta chia kết quả cho $\omega_0 = \sqrt{g/L} = 3{,}617$ s⁻¹. Bước $h = 0{,}001$ là ngắn: theo @sec:ham-leapfrog, khi đó phương pháp nhảy cóc chạy nhanh hơn khoảng $h^2/24 = 4 \times 10^{-8}$ chu kì. Hàm thứ hai cho chu kì chính xác của con lắc bằng trung bình cộng nhân của Gauss. Đó là một phép đối chiếu, phương pháp nhảy cóc không cần đến nó.

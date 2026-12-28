@@ -19,7 +19,6 @@ $$ \mathbf{A} = \Bigl(p_y \ell - \frac{GM\,q_x}{r},\ -p_x \ell - \frac{GM\,q_y}{
 Vectơ này hướng từ Mặt Trời tới điểm cận nhật, và có độ dài $GM e$. Dưới lực $1/r^2$, nó không đổi (@exr:ham-lrl). Vì vậy góc của $\mathbf{A}$, đọc mỗi vòng một lần, cho ta hướng của điểm cận nhật:
 
 ```go file=examples/F5/verlet/verlet.go region=perihelion
-```go file=examples/F5/verlet/verlet.go region=perihelion
 // Perihelion returns the direction of the perihelion of the orbit through
 // (q, p), in radians. It is the angle of the Laplace-Runge-Lenz vector
 // (p_y l - GM q_x/r, -p_x l - GM q_y/r), with l = q_x p_y - q_y p_x.
@@ -29,11 +28,9 @@ func Perihelion(q, p []float64) float64 {
     return math.Atan2(-p[0]*l-GM*q[1]/r, p[1]*l-GM*q[0]/r)
 }
 ```
-```
 
 Bài kiểm tra cho Trái Đất chạy 1000 vòng với ba bước khác nhau. Sau mỗi vòng, nó đọc góc, bỏ đi các bước nhảy $2\pi$, và cộng dồn các độ quay:
 
-```go file=examples/F5/verlet/orbits_test.go region=precession
 ```go file=examples/F5/verlet/orbits_test.go region=precession
 func ExamplePerihelion() {
     fmt.Println("the Earth, 1000 orbits")
@@ -55,7 +52,6 @@ func ExamplePerihelion() {
     //       64        -1.5045e-02      -0.862   3.88
     //      128        -3.7432e-03      -0.214   4.02
 }
-```
 ```
 
 Mỗi lần bước giảm một nửa, độ quay giảm khoảng 4 lần, dấu hiệu của một sai số bậc $h^2$. Dấu trừ cho biết điểm cận nhật quay lùi, ngược chiều chuyển động của hành tinh. Với 32 bước mỗi năm, điểm cận nhật quay 3,35 độ mỗi năm. Nó quay hết một vòng trong 108 năm. Thế nhưng trong cùng những năm ấy, kích thước quỹ đạo vẫn nằm trong khoảng 0,1 phần trăm quanh 1 au. Phương pháp nhảy cóc giữ năng lượng, và nhờ đó giữ kích thước quỹ đạo. Nó không giữ hướng của quỹ đạo, cũng như nó không giữ pha của dao động tử (@sec:ham-energy).
