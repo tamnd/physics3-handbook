@@ -1,7 +1,7 @@
 ---
 title: Vị trí và động lượng
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/02-cmt-xp.md
-source_hash: "cb059974"
+source_hash: "e8a3bb53"
 translator: agent
 reviewed_by: ""
 ---

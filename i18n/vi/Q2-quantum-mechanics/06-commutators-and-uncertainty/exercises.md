@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/exercises.md
-source_hash: "62e82620"
+source_hash: "1573f9c2"
 translator: agent
 reviewed_by: ""
 ---

@@ -15,7 +15,7 @@ from _q2_06 import BEAM, balls, waves  # noqa: E402
 X0, KX, Y0, KY = math.log10(0.04), 3.0, math.log10(10), 6.2
 GRID = [0.055 * (20 / 0.055) ** (i / 60) for i in range(61)]
 CURVE, SHADOW = [(a, waves(a)) for a in GRID], [(a, balls(a)) for a in GRID]
-assert 1.0 <= min(CURVE, key=lambda q: q[1])[0] <= 2.0 and all(abs(waves(a) / w - 1) < 0.16 for a, w, _ in BEAM)
+assert 1.6 <= min(CURVE, key=lambda q: q[1])[0] <= 1.9 and all(abs(waves(a) / w - 1) < 0.16 for a, w, _ in BEAM)
 ALT = ("A plot with equal factors on both axes. Across: the width of the slit from 0.05 to 20 micrometres. Up: the width of "
        "the beam from 10 to 60 micrometres. Twelve dots with bars make a valley. From the right they fall from 40 to 17, "
        "stay near 17 between 4 and 1 micrometre, and rise on the left to 42 at 0.07 micrometres. A solid curve runs "

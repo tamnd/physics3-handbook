@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/solutions.md
-source_hash: "b16ec1fd"
+source_hash: "fcd84160"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:cmt-unknown-films
-(a) $F$: $35°$ hoặc $-35°$. $G$: $65°$ hoặc $-65°$. (b) $30°$, vậy chúng ở cùng một phía. (c) Chừng 39 photon, và chừng $0{,}3°$. (d) $50°$ hoặc $140°$. Hai tấm phim không giao hoán.
+(a) $F$: $35°$ hoặc $-35°$. $G$: $65°$ hoặc $-65°$. (b) $30°$, vậy chúng ở cùng một phía. (c) Chừng 39 photon, và chừng $0{,}3°$. (d) $50°$ hoặc $140°$ (hoặc các ảnh gương). Hai tấm phim không giao hoán.
 :::
 
 ::: solution exr:cmt-unknown-films
@@ -73,7 +73,7 @@ reviewed_by: ""
 
 (c) Theo quy tắc của @ex:brk-count, độ tản là $\sqrt{10000 \times 0{,}183 \times 0{,}817} = 39$. Đó là 0,0039 của tổng số photon. $\cos^2\beta$ thay đổi $\sin 2\beta = 0{,}77$ cho mỗi radian. Vậy sai số của $\beta$ là $0{,}0039/0{,}77 = 0{,}005$, tức là $0{,}3°$.
 
-(d) Tấm phim thứ hai cho qua 0,75 theo cả hai thứ tự. Vậy hai tấm phim khi đứng đầu phải cho qua cùng một phần, và photon phải làm với hai trục những góc bằng nhau. Đó là $50°$, ở chính giữa $35°$ và $65°$, hoặc $140°$, vuông góc với nó. Hai tấm phim không giao hoán, dù các số đếm trùng nhau. Theo thứ tự này, các photon đi ra với hướng của $G$, còn theo thứ tự kia, với hướng của $F$.
+(d) Tấm phim thứ hai cho qua 0,75 theo cả hai thứ tự. Vậy hai tấm phim khi đứng đầu phải cho qua cùng một phần, và photon phải làm với hai trục những góc bằng nhau. Đó là $50°$, ở chính giữa $35°$ và $65°$, hoặc $140°$, vuông góc với nó. Nếu cả hai trục nằm ở phía bên kia của $0°$, thì đó là $-50°$ hoặc $40°$. Hai tấm phim không giao hoán, dù các số đếm trùng nhau. Theo thứ tự này, các photon đi ra với hướng của $G$, còn theo thứ tự kia, với hướng của $F$.
 :::
 
 ## Vị trí và động lượng

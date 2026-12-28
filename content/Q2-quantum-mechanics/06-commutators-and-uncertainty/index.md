@@ -3,7 +3,7 @@ title: Commutators and uncertainty
 ---
 
 ::: figure fig:cmt-opening {fig=q2-06-opening width=1}
-A beam of large molecules behind a slit. Each dot is the measured width of the beam at the detector for one width of the slit [@nairz2002]. Both scales go up in equal factors. The dotted curve is the shadow that small balls would make. The solid curve is calculated for waves. Its smallest value belongs to a slit of about $\qty{1.5}{\micro m}$.
+A beam of large molecules behind a slit. Each dot is the measured width of the beam at the detector for one width of the slit [@nairz2002]. Both scales go up in equal factors. The dotted curve is the shadow that small balls would make. The solid curve is calculated for waves. Its smallest value belongs to a slit of about $\qty{1.7}{\micro m}$.
 :::
 
 How do you make a thin beam? Take a wide one and put a slit in its way. The narrower the slit, the thinner the beam. That works for the light of a lamp in a dusty room, and for peas that roll through a gap.

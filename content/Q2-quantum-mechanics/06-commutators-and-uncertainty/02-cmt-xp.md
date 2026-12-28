@@ -86,6 +86,6 @@ Max Born found @eq:cmt-xp in the summer of 1925, in the tables of Heisenberg, be
 
 ::: check chk:cmt-xp
 1. Find $[\hat{p}, \hat{x}]$, $[\hat{x}, \hat{x}^3]$ and $[\hat{x}, \hat{p}^2]$ without a test function.
-2. A friend writes $\hat{p}\hat{x} = -i\hbar$, "because the derivative of $x$ is 1". What has she forgotten?
+2. A friend writes $\hat{p}\hat{x} = -i\hbar$, "because the derivative of $x$ is 1". What was forgotten?
 3. The ladder operators are cut after six levels. What does the diagonal of $[\hat{a}, \hat{a}^\dagger]$ look like?
 :::

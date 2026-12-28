@@ -89,7 +89,7 @@ Reports of six groups, for @exr:cmt-groups. Both scales go up in equal factors. 
 :::
 
 ::: exercise exr:cmt-peak (A wave function with a peak) {level=2 kind=computation}
-A narrow well holds an electron in the state $\psi(x) = \sqrt\kappa\,e^{-\kappa|x|}$. (a) Find $\Delta x$. Use $\int_0^\infty x^2 e^{-2\kappa x}\,\mathrm{d}x = 1/(4\kappa^3)$. (b) Find $\langle p^2\rangle$ from $\hbar^2\int |\psi'|^2\,\mathrm{d}x$, and the product $\Delta x\,\Delta p$. (c) The binding energy is $\hbar^2\kappa^2/(2m) = \qty{0.50}{eV}$. Find $\Delta x$ and $\Delta p$ in numbers. (d) A friend takes the mean of $-\hbar^2\psi''$ instead, with $\psi'' = \kappa^2\psi$, and finds $\langle p^2\rangle = -\hbar^2\kappa^2$. How can you see at once that this is wrong? What has she overlooked?
+A narrow well holds an electron in the state $\psi(x) = \sqrt\kappa\,e^{-\kappa|x|}$. (a) Find $\Delta x$. Use $\int_0^\infty x^2 e^{-2\kappa x}\,\mathrm{d}x = 1/(4\kappa^3)$. (b) Find $\langle p^2\rangle$ from $\hbar^2\int |\psi'|^2\,\mathrm{d}x$, and the product $\Delta x\,\Delta p$. (c) The binding energy is $\hbar^2\kappa^2/(2m) = \qty{0.50}{eV}$. Find $\Delta x$ and $\Delta p$ in numbers. (d) A friend takes the mean of $-\hbar^2\psi''$ instead, with $\psi'' = \kappa^2\psi$, and finds $\langle p^2\rangle = -\hbar^2\kappa^2$. How can you see at once that this is wrong? What was overlooked?
 :::
 
 ::: exercise exr:cmt-sum-of-squares (A limit that never sleeps) {level=3 kind=derivation}

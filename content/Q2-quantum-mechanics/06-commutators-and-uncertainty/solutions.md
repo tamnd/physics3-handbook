@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:cmt-xp
 1. $[\hat{p}, \hat{x}] = -i\hbar$ by @eq:cmt-rules. $[\hat{x}, \hat{x}^3] = 0$. The product rule gives $[\hat{x}, \hat{p}^2] = 2i\hbar\,\hat{p}$.
-2. She has forgotten the function at the right end. The derivative acts on $x\psi$, and not only on $x$. The right result is $\hat{p}\hat{x} = -i\hbar + \hat{x}\hat{p}$.
+2. The function at the right end is missing. The derivative acts on $x\psi$, and not only on $x$. The right result is $\hat{p}\hat{x} = -i\hbar + \hat{x}\hat{p}$.
 3. Five times 1 and then $-5$. The trace is zero again.
 :::
 
@@ -59,7 +59,7 @@ title: Solutions
 :::
 
 ::: answer exr:cmt-unknown-films
-(a) $F$: $35°$ or $-35°$. $G$: $65°$ or $-65°$. (b) $30°$, so they are on the same side. (c) About 39 photons, and about $0.3°$. (d) $50°$ or $140°$. The films do not commute.
+(a) $F$: $35°$ or $-35°$. $G$: $65°$ or $-65°$. (b) $30°$, so they are on the same side. (c) About 39 photons, and about $0.3°$. (d) $50°$ or $140°$ (or the mirror images). The films do not commute.
 :::
 
 ::: solution exr:cmt-unknown-films
@@ -69,7 +69,7 @@ title: Solutions
 
 (c) By the rule of @ex:brk-count, the spread is $\sqrt{10000 \times 0.183 \times 0.817} = 39$. This is 0.0039 of all photons. $\cos^2\beta$ changes by $\sin 2\beta = 0.77$ for each radian. So the error of $\beta$ is $0.0039/0.77 = 0.005$, or $0.3°$.
 
-(d) The second film passes 0.75 in both orders. So the first films must pass the same part, and the photons must make the same angle with both axes. This is $50°$, in the middle between $35°$ and $65°$, or $140°$, at a right angle to it. The films do not commute, although the counts agree. In one order the photons leave with the direction of $G$, and in the other one with the direction of $F$.
+(d) The second film passes 0.75 in both orders. So the first films must pass the same part, and the photons must make the same angle with both axes. This is $50°$, in the middle between $35°$ and $65°$, or $140°$, at a right angle to it. If both axes lie on the other side of $0°$, it is $-50°$ or $40°$. The films do not commute, although the counts agree. In one order the photons leave with the direction of $G$, and in the other one with the direction of $F$.
 :::
 
 ## Position and momentum
@@ -265,7 +265,7 @@ For (b) let both products act on $(u, v, w)$ and compare the two lists. For (c) 
 :::
 
 ::: answer exr:cmt-peak
-(a) $\Delta x = 1/(\sqrt2\,\kappa)$. (b) $\langle p^2\rangle = \hbar^2\kappa^2$, and the product is $\hbar/\sqrt2 = 0.707\,\hbar$. (c) $\qty{0.20}{nm}$ and $\qty{3.8e-25}{kg.m/s}$. (d) A mean of squares cannot be negative. She has overlooked the peak.
+(a) $\Delta x = 1/(\sqrt2\,\kappa)$. (b) $\langle p^2\rangle = \hbar^2\kappa^2$, and the product is $\hbar/\sqrt2 = 0.707\,\hbar$. (c) $\qty{0.20}{nm}$ and $\qty{3.8e-25}{kg.m/s}$. (d) A mean of squares cannot be negative. The peak was overlooked.
 :::
 
 ::: solution exr:cmt-peak

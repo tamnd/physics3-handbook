@@ -1,13 +1,13 @@
 ---
 title: Giao hoán tử và nguyên lí bất định
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/index.md
-source_hash: "6f8caa67"
+source_hash: "0c47acd1"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: figure fig:cmt-opening {fig=q2-06-opening width=1}
-Một chùm phân tử lớn phía sau một khe. Mỗi chấm là bề rộng đo được của chùm tại máy dò, ứng với một bề rộng của khe [@nairz2002]. Cả hai thang đo đều tăng theo những thừa số bằng nhau. Đường chấm chấm là cái bóng mà những viên bi nhỏ sẽ tạo ra. Đường liền được tính cho sóng. Giá trị nhỏ nhất của nó ứng với một khe rộng chừng $\qty{1.5}{\micro m}$.
+Một chùm phân tử lớn phía sau một khe. Mỗi chấm là bề rộng đo được của chùm tại máy dò, ứng với một bề rộng của khe [@nairz2002]. Cả hai thang đo đều tăng theo những thừa số bằng nhau. Đường chấm chấm là cái bóng mà những viên bi nhỏ sẽ tạo ra. Đường liền được tính cho sóng. Giá trị nhỏ nhất của nó ứng với một khe rộng chừng $\qty{1.7}{\micro m}$.
 :::
 
 Làm thế nào để có một chùm thật mảnh? Hãy lấy một chùm rộng rồi đặt một cái khe chắn đường nó. Khe càng hẹp thì chùm càng mảnh. Cách ấy dùng được với ánh sáng của ngọn đèn trong căn phòng nhiều bụi, và với những hạt đậu lăn qua một kẽ hở.

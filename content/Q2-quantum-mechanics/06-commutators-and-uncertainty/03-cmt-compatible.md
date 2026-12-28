@@ -42,7 +42,7 @@ $\hat{M}$ is the mirror, which exchanges the first and the last well. Find the c
 :::
 
 ::: figure fig:cmt-three-wells {fig=q2-06-three-wells width=1}
-The common states of the energy and the mirror for three wells in a row. The bars are the amplitudes for the three wells. The energy is in units of the number beside the diagonal, and $M$ is the value of the mirror.
+The common states of the energy and the mirror for three wells in a row. The bars are the amplitudes for the three wells. The energy is in units of the size of the numbers beside the diagonal, and $M$ is the value of the mirror.
 :::
 
 Look back at @der:sst-parity. The states of a well with a mirror in its middle are even or odd. That was this theorem, for the energy and the mirror. A level with one state only must have a value of the mirror.

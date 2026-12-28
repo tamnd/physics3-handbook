@@ -1,7 +1,7 @@
 ---
 title: Những đại lượng có thể cùng xác định
 source: content/Q2-quantum-mechanics/06-commutators-and-uncertainty/03-cmt-compatible.md
-source_hash: "2f8e9d53"
+source_hash: "78a8f9df"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $\hat{M}$ là chiếc gương, nó đổi chỗ giếng đầu và giếng cuố
 :::
 
 ::: figure fig:cmt-three-wells {fig=q2-06-three-wells width=1}
-Các trạng thái chung của năng lượng và gương với ba giếng thành một hàng. Các cột là biên độ ứng với ba giếng. Đơn vị của năng lượng là con số nằm cạnh đường chéo, và $M$ là giá trị của gương.
+Các trạng thái chung của năng lượng và gương với ba giếng thành một hàng. Các cột là biên độ ứng với ba giếng. Đơn vị của năng lượng là độ lớn của các số nằm cạnh đường chéo, và $M$ là giá trị của gương.
 :::
 
 Hãy nhìn lại @der:sst-parity. Các trạng thái của một giếng có gương ở chính giữa thì chẵn hoặc lẻ. Đó chính là định lí này, áp dụng cho năng lượng và gương. Một mức chỉ có một trạng thái thì phải có một giá trị của gương.
