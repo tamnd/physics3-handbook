@@ -1,6 +1,6 @@
 ---
 title: Lời giải
-source: content/Q2-quantum-mechanics/07-angular-momentum/solutions.md
+source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/solutions.md
 source_hash: "7486941c"
 translator: agent
 reviewed_by: ""

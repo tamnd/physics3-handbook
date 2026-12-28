@@ -1,6 +1,6 @@
 ---
 title: Chiếc hộp có ba cạnh
-source: content/Q2-quantum-mechanics/07-angular-momentum/01-agm-box.md
+source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/01-agm-box.md
 source_hash: "150d81b5"
 translator: agent
 reviewed_by: ""

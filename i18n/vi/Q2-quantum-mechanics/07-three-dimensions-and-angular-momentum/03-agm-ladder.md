@@ -1,6 +1,6 @@
 ---
 title: Cái thang có hai đầu
-source: content/Q2-quantum-mechanics/07-angular-momentum/03-agm-ladder.md
+source: content/Q2-quantum-mechanics/07-three-dimensions-and-angular-momentum/03-agm-ladder.md
 source_hash: "e812dcc6"
 translator: agent
 reviewed_by: ""

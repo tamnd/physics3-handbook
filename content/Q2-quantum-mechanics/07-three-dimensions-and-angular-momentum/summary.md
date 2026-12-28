@@ -42,5 +42,6 @@ title: Summary
 | $m_l$ | magnetic quantum number | @sec:agm-ladder |
 | $\lvert l, m_l\rangle$ | state with sharp $L^2$ and $L_z$ | @sec:agm-ladder |
 | $I$ | moment of inertia | @sec:agm-ladder |
+| $E_l$ | energy of a turning molecule | @sec:agm-ladder |
 | $\theta$, $\phi$ | angle from the axis $z$, and angle around it | @sec:agm-angles |
 | $\Theta$ | part of a wave function that depends on $\theta$ | @sec:agm-angles |
