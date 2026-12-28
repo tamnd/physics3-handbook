@@ -26,7 +26,7 @@ có đỉnh tại khối lượng $M_0$ và giảm còn một nửa chiều cao 
 
 ## Độ rộng do máy dò thêm vào
 
-CMS đo động lượng của mỗi muon từ độ cong của vết hạt trong từ trường, với sai số khoảng một phần trăm ở các năng lượng này. Sai số ấy truyền sang $M$. Một đỉnh trong dữ liệu là đường cong của @eq:cld-bw bị sai số này làm nhòe đi, và một đường hình chuông có độ rộng $\sigma$ mô tả được sự nhòe ấy. Ở đây $\sigma$ không phải là độ rộng toàn phần: một đường hình chuông giảm còn một nửa chiều cao ở cách tâm $1{,}18\sigma$, nên độ rộng toàn phần tại nửa chiều cao đỉnh của nó là $2{,}35\sigma$. Với hạt J/ψ, $\sigma$ gấp 335 lần độ rộng tự nhiên $\Gamma$, nên đỉnh chỉ cho thấy máy dò.
+CMS đo động lượng của mỗi muon từ độ cong của vết hạt trong từ trường, với sai số khoảng một phần trăm ở các năng lượng này. Sai số ấy truyền sang $M$. Một đỉnh trong dữ liệu là đường cong của @eq:cld-bw bị sai số này làm nhòe đi, và một đường hình chuông có độ rộng $\sigma$ mô tả được sự nhòe ấy. Ở đây $\sigma$ không phải là độ rộng toàn phần. Một đường hình chuông giảm còn một nửa chiều cao ở cách tâm $1{,}18\sigma$, nên độ rộng toàn phần tại nửa chiều cao đỉnh của nó là $2{,}35\sigma$. Với hạt J/ψ, $\sigma$ gấp 335 lần độ rộng tự nhiên $\Gamma$, nên đỉnh chỉ cho thấy máy dò.
 
 @fig:cld-peaks vẽ ba vùng của phổ với các khoảng có độ rộng cố định, và một đường khớp cho mỗi vùng: một đường hình chuông trên một phông thẳng. Phép khớp làm cho tổng các bình phương độ lệch, mỗi bình phương chia cho số đếm, nhỏ nhất có thể.
 
