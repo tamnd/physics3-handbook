@@ -1,0 +1,11 @@
+# The labels of figs/E3/e3-11-highpass.py in Vietnamese.
+'(a)~the mask': '(a)~mặt nạ'
+'(b)~the Fourier plane, log scale': '(b)~mặt phẳng Fourier, thang logarit'
+'(c)~the image': '(c)~ảnh'
+'$x''\;(\mathrm{mm})$': '$x''\;(\mathrm{mm})$'
+'$y''\;(\mathrm{mm})$': '$y''\;(\mathrm{mm})$'
+'$X\;(\mathrm{mm})$': '$X\;(\mathrm{mm})$'
+'$Y\;(\mathrm{mm})$': '$Y\;(\mathrm{mm})$'
+'$x\;(\mathrm{mm})$': '$x\;(\mathrm{mm})$'
+'$y\;(\mathrm{mm})$': '$y\;(\mathrm{mm})$'
+'Three square panels, each 2 mm across. (a) The mask: a white square 1.0 mm wide on black. (b) Its transform in the Fourier plane, shaded on a logarithmic scale: a bright centre with arms of spots along the two axes, and over the centre a grey disc 0.5 mm across, the dark spot. (c) The image, computed: the middle of the square is dark, its edges are bright lines, brightest at the four corners, and faint ripples lie outside.': 'Ba hình vuông, mỗi hình rộng 2 mm. (a) Mặt nạ: một hình vuông trắng rộng 1,0 mm trên nền đen. (b) Biến đổi của nó trong mặt phẳng Fourier, tô theo thang logarit: tâm sáng với các nhánh vết sáng dọc theo hai trục, và trên tâm là một đĩa xám rộng 0,5 mm, chấm tối. (c) Ảnh, tính toán: giữa hình vuông tối, các cạnh là những đường sáng, sáng nhất ở bốn góc, và các gợn mờ nằm bên ngoài.'

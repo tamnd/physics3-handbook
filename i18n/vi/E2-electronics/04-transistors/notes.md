@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E2-electronics/04-transistors/notes.md
-source_hash: "ade75cc0"
+source_hash: "2d55461e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Tháng 12 năm 1947, John Bardeen và Walter Brattain ở Bell Labs ấn hai ti�
 
 ## Đi tiếp về đâu
 
-Nửa sau của chương biến tranzito thành bộ khuếch đại. Nó đặt điểm làm việc sao cho điểm này không phụ thuộc vào $\beta$. Nó tìm hệ số khuếch đại với tín hiệu nhỏ từ độ dốc của định luật hàm mũ. Chương 5 giấu vài chục tranzito trong một bộ khuếch đại thuật toán và dùng nó như một linh kiện. Chương 6 tìm hiểu vì sao một bộ khuếch đại có hồi tiếp có thể tự dao động. Chương 8 lắp các cổng logic từ những cặp MOSFET, chính là các khoá của chương này, và tính năng lượng mà mỗi lần đóng ngắt tiêu tốn. Vật lí của lớp chuyển tiếp và của kênh dẫn, cùng các vùng năng lượng của silic, được trình bày ở C5.
+Tầng của chương này có hệ số khuếch đại phụ thuộc vào dòng điện, làm méo các tín hiệu lớn và mất các tần số cao vì hiệu ứng Miller. Chương 5 giấu vài chục tranzito trong một bộ khuếch đại thuật toán và dùng nó như một linh kiện, với hệ số khuếch đại do hai điện trở quyết định. Chương 6 cho thấy hồi tiếp đổi hệ số khuếch đại lấy độ tuyến tính và độ ổn định ra sao, cũng là sự đổi chác mà hồi tiếp âm ở cực phát đã làm ở đây trên quy mô nhỏ. Chương ấy còn tìm hiểu vì sao một bộ khuếch đại có hồi tiếp có thể tự dao động. Chương 8 lắp các cổng logic từ những cặp MOSFET, chính là các khoá của chương này, và tính năng lượng mà mỗi lần đóng ngắt tiêu tốn. Vật lí của lớp chuyển tiếp và của kênh dẫn, cùng các vùng năng lượng của silic, được trình bày ở C5.
 
 ## Các sách khác
 
