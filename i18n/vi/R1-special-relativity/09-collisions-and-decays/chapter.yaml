@@ -1,9 +1,9 @@
 source: content/R1-special-relativity/09-collisions-and-decays/chapter.yaml
-source_hash: "381c250f"
+source_hash: "c69bd747"
 translator: agent
 reviewed_by: ""
 title: Va chạm và phân rã
-budget: 28
+budget: 26
 concepts: [invariant-mass, two-body-decay, threshold-energy]
 figures: [r1-09-opening, r1-09-decay, r1-09-threshold, r1-09-compton, r1-09-peaks]
 sources: [mccauley2017, navas2024, chamberlain1955, french1968, taylor1992, morin2017, compton1923, aubert1974, augustin1974, herb1977, arnison1983]
