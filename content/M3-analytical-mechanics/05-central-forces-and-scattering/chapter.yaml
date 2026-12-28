@@ -1,8 +1,8 @@
 title: Central forces and scattering
-budget: 38
-concepts: [apsidal-angle, bertrands-theorem]
-figures: [m3-05-opening, m3-05-predict, m3-05-two-body, m3-05-ueff, m3-05-fall, m3-05-stability, m3-05-ellipses, m3-05-rosettes, m3-05-apsidal, m3-05-j2, m3-05-mercury, m3-05-ring, m3-05-exr-circle]
-interactive: []
+budget: 42
+concepts: [apsidal-angle, bertrands-theorem, classical-cross-section]
+figures: [m3-05-opening, m3-05-predict, m3-05-two-body, m3-05-ueff, m3-05-fall, m3-05-stability, m3-05-ellipses, m3-05-rosettes, m3-05-apsidal, m3-05-j2, m3-05-mercury, m3-05-ring, m3-05-deflection, m3-05-coulomb, m3-05-beam-ring, m3-05-cross-section, m3-05-gm-fit, m3-05-lab-angles, m3-05-exr-circle, m3-05-exr-well]
+interactive: [orb-effective, orb-precession, orb-rutherford]
 sims: []
-data: [mercury-perihelion]
-sources: [taylor2005, goldstein2002classical, landau1976, jose1998, newton1687, bertrand1873, clemence1947, berche2024, nobili1986, will2014, geiger1909, geiger1913, rutherford1911, rutherford1938]
+data: [mercury-perihelion, geiger-marsden1913]
+sources: [taylor2005, goldstein2002classical, landau1976, jose1998, newton1687, bertrand1873, clemence1947, berche2024, nobili1986, will2014, geiger1909, geiger1913, rutherford1911, rutherford1938, clairaut1749a, clairaut1749b, leverrier1859, newcomb1882, einstein1915, moseley1913]

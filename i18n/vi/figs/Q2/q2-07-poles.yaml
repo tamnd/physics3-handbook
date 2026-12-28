@@ -1,0 +1,4 @@
+# The labels of figs/Q2/q2-07-poles.py in Vietnamese.
+'$1.2$': '$1{,}2$'
+'$1.8$': '$1{,}8$'
+'Four curves against the angle theta from 0 to 180 degrees. All start at 1. The curve for l equal to 1 falls to minus 1 at 180 degrees. The curve for 2 falls to minus one half at 90 degrees and rises to 1. The curves for 1.2 and 1.8 are dashed. They fall at first and then turn upwards. Close to 180 degrees both leave the picture at the top.': 'Bốn đường cong theo góc theta từ 0 đến 180 độ. Tất cả bắt đầu ở 1. Đường của l bằng 1 hạ xuống trừ 1 tại 180 độ. Đường của l bằng 2 hạ xuống trừ một nửa tại 90 độ rồi lên lại 1. Các đường của 1,2 và 1,8 là đường đứt nét. Lúc đầu chúng hạ xuống, rồi quay lên. Gần 180 độ, cả hai ra khỏi hình ở phía trên.'

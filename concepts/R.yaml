@@ -149,12 +149,43 @@
     vi: thời gian riêng
   home: R1/06-the-twin-paradox/01-twn-proper-time
   prerequisites: [lorentz-transformation]
+- id: four-vector
+  term:
+    en: four-vector
+    vi: vectơ bốn chiều
+  forms:
+    en: [four-vectors]
+  home: R1/07-four-vectors/01-fvc-four-vectors
+  prerequisites: [lorentz-transformation, spacetime-interval]
+- id: minkowski-metric
+  term:
+    en: Minkowski metric
+    vi: mêtric Minkowski
+  home: R1/07-four-vectors/02-fvc-scalar-product
+  prerequisites: [four-vector, spacetime-interval]
+- id: lorentz-invariant
+  term:
+    en: Lorentz invariant
+    vi: bất biến Lorentz
+  forms:
+    en: [Lorentz invariants]
+  home: R1/07-four-vectors/02-fvc-scalar-product
+  prerequisites: [four-vector, lorentz-transformation]
+- id: four-velocity
+  term:
+    en: four-velocity
+    vi: vận tốc bốn chiều
+  forms:
+    en: [four-velocities]
+  home: R1/07-four-vectors/03-fvc-four-velocity
+  prerequisites: [four-vector, proper-time]
 - id: four-momentum
   term:
     en: four-momentum
+    vi: động lượng bốn chiều
   forms:
     en: [four-momenta]
-  home: R1/07-four-vectors
+  home: R1/07-four-vectors/04-fvc-four-momentum
   prerequisites: [lorentz-transformation, momentum, energy]
 - id: lorentz-factor
   term:

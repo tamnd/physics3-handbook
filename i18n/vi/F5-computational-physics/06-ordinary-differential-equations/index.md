@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân thường
 source: content/F5-computational-physics/06-ordinary-differential-equations/index.md
-source_hash: "b948a398"
+source_hash: "62b180b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vậy chương này đặt câu hỏi: liệu vài dòng mã có theo được m
 
 @fig:ode-opening (b) cho câu trả lời. Với riêng Mặt Trời, sao chổi tính được lệch 42 triệu km sau mười năm, hơn một phần tư khoảng cách từ Trái Đất đến Mặt Trời. Thêm Sao Mộc và Sao Thổ, sai số giảm xuống còn 1,4 triệu km. Với cả tám hành tinh, các luồng khí phụt và một số hạng nhỏ của thuyết tương đối, chương trình bám sát Horizons trong phạm vi 114 km. Bản thân vị trí của sao chổi cũng có độ bất định từ 100 đến 500 km.
 
-Chương này xây dựng chương trình theo từng bước. @sec:ode-first-order viết mọi phương trình chuyển động thành một hệ cấp một, và nhắc lại phương pháp Euler. @sec:ode-runge-kutta xây dựng phương pháp điểm giữa và phương pháp Runge-Kutta bậc 4, thường gọi là RK4. @sec:ode-adaptive cho bước thu ngắn lại gần Mặt Trời và giãn dài khi ở xa. Các mục sau bàn về phương trình cứng, rồi theo dõi sao chổi và so với dữ liệu.
+Chương này xây dựng chương trình theo từng bước. @sec:ode-first-order viết mọi phương trình chuyển động thành một hệ cấp một, và nhắc lại phương pháp Euler. @sec:ode-runge-kutta xây dựng phương pháp điểm giữa và phương pháp Runge-Kutta bậc 4, thường gọi là RK4. @sec:ode-adaptive cho bước thu ngắn lại gần Mặt Trời và giãn dài khi ở xa. @sec:ode-stiff bàn về phương trình cứng, nơi độ ổn định chứ không phải độ chính xác giới hạn bước, và dùng bước Euler ẩn cho chúng. @sec:ode-comet lần lượt thêm các hành tinh, khí phụt và tương đối tính vào lực tác dụng lên sao chổi. Trong bài thực hành ở @sec:ode-encke-lab, bạn chạy chương trình so với dữ liệu, và cân sai số của các bước với sai số của mô hình. @sec:ode-misconceptions khép lại chương với bốn ý nghĩ sai.
 
 ## Mục tiêu
 
@@ -49,4 +49,4 @@ Chương này dùng phương pháp Euler từ Chương 1 (@sec:gop-types-functio
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. (1) Phương pháp Euler theo sao chổi Encke đi hết một vòng quỹ đạo kể từ điểm cận nhật, với bước một ngày. Sao chổi tính được dừng lại ở đâu: lại gần điểm cận nhật, cách đó vài phần mười au, hay cách Mặt Trời hơn 10 au? (2) Bước của RK4 giảm đi một nửa. Sai số ở cuối giảm đi bao nhiêu lần: 2, 4 hay 16? (3) Một cách chọn bước giữ sai số của mỗi bước ở một mức cố định theo sao chổi Encke đi hết vòng quỹ đạo. Bước dài nhất dài hơn bước ngắn nhất bao nhiêu lần: khoảng 2 lần, 10 lần hay 80 lần? @sec:ode-first-order, @sec:ode-runge-kutta và @sec:ode-adaptive cho câu trả lời, và @exr:ode-predict-check đề nghị bạn kiểm tra lại câu trả lời của mình.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. (1) Phương pháp Euler theo sao chổi Encke đi hết một vòng quỹ đạo kể từ điểm cận nhật, với bước một ngày. Sao chổi tính được dừng lại ở đâu: lại gần điểm cận nhật, cách đó vài phần mười au, hay cách Mặt Trời hơn 10 au? (2) Bước của RK4 giảm đi một nửa. Sai số ở cuối giảm đi bao nhiêu lần: 2, 4 hay 16? (3) Một cách chọn bước giữ sai số của mỗi bước ở một mức cố định theo sao chổi Encke đi hết vòng quỹ đạo. Bước dài nhất dài hơn bước ngắn nhất bao nhiêu lần: khoảng 2 lần, 10 lần hay 80 lần? (4) Bismut-214 phân rã với chu kì bán rã 20 phút thành poloni-214, chất có chu kì bán rã 163 micrô giây. Phương pháp Euler cần bao nhiêu bước để theo cặp chất này trong một giờ: khoảng 100, 10 000 hay hàng triệu? @sec:ode-first-order, @sec:ode-runge-kutta, @sec:ode-adaptive và @sec:ode-stiff cho câu trả lời, và @exr:ode-predict-check đề nghị bạn kiểm tra lại câu trả lời của mình.

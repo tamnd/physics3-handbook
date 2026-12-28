@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-11-exr-slot.py in Vietnamese.
+'log scale': 'thang logarit'
+'$X\;(\mathrm{mm})$': '$X\;(\mathrm{mm})$'
+'$Y\;(\mathrm{mm})$': '$Y\;(\mathrm{mm})$'
+'A square Fourier plane, X and Y from minus 4.2 to 4.2 mm, shaded on a logarithmic scale: on black, a square grid of small dots 1.3 mm apart, brightest in the middle. A slot 0.8 mm wide runs along the diagonal from the bottom left to the top right through the middle, between two dashed white lines; the card outside it is grey, so that only the dots on the diagonal show at full strength.': 'Một mặt phẳng Fourier hình vuông, X và Y từ âm 4,2 đến 4,2 mm, tô theo thang logarit: trên nền đen, một lưới vuông các chấm sáng nhỏ cách nhau 1,3 mm, sáng nhất ở giữa. Một khe hở rộng 0,8 mm chạy dọc đường chéo từ dưới trái lên trên phải qua tâm, giữa hai đường nét đứt màu trắng; phần tấm chắn bên ngoài tô xám, nên chỉ các chấm sáng trên đường chéo hiện rõ đủ độ sáng.'

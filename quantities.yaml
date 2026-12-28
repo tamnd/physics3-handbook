@@ -4475,6 +4475,309 @@
   unit: m
   home: E3/10-diffraction
 
+# E3 chapter 11, Fourier optics
+
+- symbol: '\lambda'
+  name: wavelength of the light
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'k'
+  name: wavenumber of the light
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 't'
+  name: transmission of a mask
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'x'''
+  name: place across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'y'''
+  name: place up a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'E'
+  name: field of the light beyond a mask
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/11-fourier-optics
+- symbol: 'f_x'
+  name: spatial frequency to the side
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'f_y'
+  name: spatial frequency upwards
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'f_r'
+  name: spatial frequency from the centre of a pattern
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'L'
+  name: distance from a mask to a wall
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'X'
+  name: distance from the axis to the side
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'Y'
+  name: distance from the axis upwards
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'd'
+  name: period of a grating
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\theta'
+  name: angle of a far point from the axis
+  dim: 1
+  unit: rad
+  home: E3/11-fourier-optics
+- symbol: 'a'
+  name: width of a slit
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'a_x'
+  name: width of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'a_y'
+  name: height of a rectangular hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'D'
+  name: diameter of a round hole
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'x_0'
+  name: sideways shift of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 's'
+  name: factor of widening of a mask
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'b'
+  name: half-width of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f'
+  name: focal length of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\rho'
+  name: distance from the axis of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\Delta_0'
+  name: thickness of a lens on its axis
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'n'
+  name: refractive index of the glass of a lens
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'R'
+  name: radius of a face of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'R_1'
+  name: radius of the first face of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'R_2'
+  name: radius of the second face of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\ell'
+  name: extra optical path
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_\mathrm{L}'
+  name: transmission of a thin lens
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'r'
+  name: distance from a point of a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_1'
+  name: transmission of one opening
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'h'
+  name: row of spikes
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: 'T_1'
+  name: transform of one opening
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'H'
+  name: transform of a row of spikes
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'I'
+  name: irradiance of a pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'I_0'
+  name: irradiance at the centre of a pattern
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'm'
+  name: order of a dot
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'N'
+  name: number of slits
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'g'
+  name: profile of a beam
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'w'
+  name: radius of a Gaussian beam
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'G'
+  name: transform of the profile of a Gaussian beam
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'T'
+  name: Fourier transform of the transmission of a mask
+  dim: L^2
+  unit: m^2
+  home: E3/11-fourier-optics
+- symbol: 'u'
+  name: variable of integration across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'v'
+  name: second variable of integration across a mask
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'X_w'
+  name: radius of the spot of a Gaussian beam
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'x'
+  name: place on the screen of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f_1'
+  name: focal length of the first lens of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'f_2'
+  name: focal length of the second lens of a 4f system
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 't_\mathrm{F}'
+  name: transmission of a card in the Fourier plane
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'f_\mathrm{c}'
+  name: cut-off spatial frequency
+  dim: L^-1
+  unit: 1/m
+  home: E3/11-fourier-optics
+- symbol: '\mathrm{NA}'
+  name: numerical aperture of an objective
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: '\alpha'
+  name: half-angle of the cone of an objective
+  dim: 1
+  unit: rad
+  home: E3/11-fourier-optics
+- symbol: 'd_\mathrm{min}'
+  name: finest period that an objective shows
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: '\mathcal{V}'
+  name: contrast of a pattern of bars
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: 'I_\mathrm{max}'
+  name: largest irradiance of a pattern of bars
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'I_\mathrm{min}'
+  name: smallest irradiance of a pattern of bars
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/11-fourier-optics
+- symbol: 'M'
+  name: modulation transfer function
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+- symbol: '\Delta\rho'
+  name: distance between two points of the pupil of a lens
+  dim: L
+  unit: m
+  home: E3/11-fourier-optics
+- symbol: 'p'
+  name: value of a pixel
+  dim: 1
+  unit: 1
+  home: E3/11-fourier-optics
+
 # A1 Astronomy
 
 - symbol: h

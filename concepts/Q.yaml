@@ -1081,3 +1081,59 @@
     en: [observables]
   home: Q2/05-the-formalism/04-brk-observables
   prerequisites: [state-vector, born-rule]
+- id: quantum-measurement
+  term:
+    en: quantum measurement
+    vi: phép đo lượng tử
+  forms:
+    en: [quantum measurements]
+  home: Q2/05-the-formalism/05-brk-measurement
+  prerequisites: [observable]
+- id: hamiltonian-operator
+  term:
+    en: Hamiltonian operator
+    vi: toán tử Hamilton
+  forms:
+    en: [Hamiltonian operators]
+  home: Q2/05-the-formalism/08-brk-time
+  prerequisites: [observable, stationary-state]
+- id: commutator-of-operators
+  term:
+    en: commutator of two operators
+    vi: giao hoán tử của hai toán tử
+  forms:
+    en: [commutators of two operators]
+  home: Q2/06-commutators-and-uncertainty/01-cmt-order
+  prerequisites: [observable]
+- id: compatible-observables
+  term:
+    en: compatible observables
+    vi: các đại lượng quan sát được tương thích
+  forms:
+    en: [compatible observable]
+  home: Q2/06-commutators-and-uncertainty/03-cmt-compatible
+  prerequisites: [observable, commutator-of-operators]
+- id: squeezed-state
+  term:
+    en: squeezed state
+    vi: trạng thái nén
+  forms:
+    en: [squeezed states]
+  home: Q2/06-commutators-and-uncertainty/05-cmt-least
+  prerequisites: [commutator-of-operators, quantum-harmonic-oscillator, position-momentum-uncertainty]
+- id: degeneracy
+  term:
+    en: degeneracy
+    vi: độ suy biến
+  forms:
+    en: [degeneracies]
+  home: Q2/07-three-dimensions-and-angular-momentum/01-agm-box
+  prerequisites: [stationary-state, superposition-of-states]
+- id: orbital-quantum-number
+  term:
+    en: orbital quantum number
+    vi: số lượng tử quỹ đạo
+  forms:
+    en: [orbital quantum numbers]
+  home: Q2/07-three-dimensions-and-angular-momentum/03-agm-ladder
+  prerequisites: [magnetic-quantum-number, angular-momentum, commutator-of-operators]

@@ -1,4 +1,4 @@
-# Primary energy in 2024 by the substitution method, from the legacy file of owid/energy-data at commit e7897ae; Our World in Data, CC BY 4.0, by data/B2/owid-energy/fetch.py; energy in TWh, per person in kWh
+# Primary energy in 2024, the last substitution count of Our World in Data, from the legacy file of owid/energy-data at commit e7897ae; Our World in Data, CC BY 4.0, by data/B2/owid-energy/fetch.py; energy in TWh, per person in kWh
 country,year,population,energy_twh,energy_per_person_kwh,coal_energy_twh,oil_energy_twh,gas_energy_twh,nuclear_energy_twh,hydro_energy_twh,solar_energy_twh,wind_energy_twh,biofuel_energy_twh,other_renewable_energy_twh,coal_elec_twh,oil_elec_twh,gas_elec_twh,nuclear_elec_twh,hydro_elec_twh,solar_elec_twh,wind_elec_twh,biofuel_elec_twh,other_renewable_exc_biofuel_elec_twh
 World,2024,8161972574,176737.094,21653.7,45850.543,55292.082,41278.270,6871.835,10860.753,5150.569,6124.465,1366.878,2476.357,10538.940,853.840,6882.730,2777.110,4433.650,2142.650,2509.500,703.370,88.440
 Vietnam,2024,100987685,1476.252,14618.1,693.435,388.967,60.988,0.000,216.398,63.078,31.090,0.000,3.225,152.770,0.620,21.830,0.000,88.720,25.860,12.750,1.030,

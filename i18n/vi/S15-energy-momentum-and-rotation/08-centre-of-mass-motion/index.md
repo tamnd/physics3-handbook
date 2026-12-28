@@ -1,7 +1,7 @@
 ---
 title: Khối tâm
 source: content/S15-energy-momentum-and-rotation/08-centre-of-mass-motion/index.md
-source_hash: "5ae531a8"
+source_hash: "3f94fb26"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Vận động viên nhảy cầu rời ván, co người ở tư thế bó gối
 
 Hãy quan sát vận động viên nhảy cầu rời ván cao, @fig:cmo-opening. Cô gập người ở hông, kéo đầu gối sát ngực, lộn người rồi duỗi thẳng ra trước khi chạm nước. Tay và chân cô đi theo những đường rất phức tạp. Thế nhưng có một điểm trên cơ thể cô đi theo đường cong đơn giản, đúng là parabol của quả bóng được ném. Vì sao riêng điểm này lại đi theo đường đơn giản như vậy?
 
-Chương này tìm ra điểm đó, gọi là khối tâm, rồi sử dụng nó. Mục đầu tiên tìm khối tâm của hai hay nhiều vật và của các hình phẳng. @sec:cmo-motion cho thấy khối tâm chuyển động như một vật duy nhất có khối lượng bằng tổng khối lượng. @sec:cmo-balance dùng khối tâm để giải thích sự cân bằng và môn nhảy cao.
+Chương này tìm ra điểm đó, gọi là khối tâm, rồi sử dụng nó. Mục đầu tiên tìm khối tâm của hai hay nhiều vật và của các hình phẳng. @sec:cmo-motion cho thấy khối tâm chuyển động như một vật duy nhất có khối lượng bằng tổng khối lượng. @sec:cmo-balance dùng khối tâm để giải thích sự cân bằng và môn nhảy cao. Trong bài thực hành ở @sec:cmo-plumb-lab, bạn tìm khối tâm của tấm bìa bằng dây dọi. @sec:cmo-misconceptions làm rõ bốn quan niệm sai.
 
 ::: note {for=teachers}
 Mục tiêu: mỗi vật hay mỗi hệ có một điểm chuyển động như một vật duy nhất. Nhiều học sinh nghĩ rằng khối tâm là điểm chính giữa của hình, hoặc khối tâm luôn nằm bên trong vật. Cách giúp: đặt cây búa thăng bằng trên một ngón tay, ở gần đầu búa nặng. Sau đó cho xem chiếc móc áo bằng dây thép bị uốn cong, có khối tâm nằm giữa khoảng không, bên ngoài dây thép. Trước mỗi lần cho xem, hãy yêu cầu học sinh viết ra dự đoán, như trong thí nghiệm biểu diễn tương tác [@sokoloff1997].

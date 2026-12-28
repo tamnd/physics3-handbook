@@ -1922,18 +1922,19 @@
     vi: tần số không gian
   forms:
     en: [spatial frequencies]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/01-fop-transform
   prerequisites: [wave-number, fourier-transform]
 - id: fourier-transform-by-a-lens
   term:
     en: Fourier transform by a lens
-  home: E3/11-fourier-optics
+    vi: phép biến đổi Fourier bằng thấu kính
+  home: E3/11-fourier-optics/02-fop-lens
   prerequisites: [fraunhofer-diffraction, focal-length]
 - id: fourier-plane
   term:
     en: Fourier plane
     vi: mặt phẳng Fourier
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/04-fop-4f
   prerequisites: [fourier-transform-by-a-lens]
 - id: four-f-system
   term:
@@ -1941,19 +1942,19 @@
     vi: hệ 4f
   forms:
     en: [4f systems]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/04-fop-4f
   prerequisites: [fourier-plane]
 - id: spatial-filtering
   term:
     en: spatial filtering
     vi: lọc không gian
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/04-fop-4f
   prerequisites: [four-f-system, spatial-frequency]
 - id: abbe-imaging-theory
   term:
     en: Abbe theory of imaging
-    vi: lý thuyết tạo ảnh Abbe
-  home: E3/11-fourier-optics
+    vi: lí thuyết tạo ảnh Abbe
+  home: E3/11-fourier-optics/05-fop-imaging
   prerequisites: [spatial-frequency, fourier-plane]
 - id: optical-transfer-function
   term:
@@ -1961,7 +1962,7 @@
     vi: hàm truyền quang học
   forms:
     en: [optical transfer functions]
-  home: E3/11-fourier-optics
+  home: E3/11-fourier-optics/05-fop-imaging
   prerequisites: [spatial-frequency, transfer-function]
 - id: diffraction-grating
   term:

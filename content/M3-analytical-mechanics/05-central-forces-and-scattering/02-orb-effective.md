@@ -22,11 +22,13 @@ $$ E = \tfrac12\mu\dot r^2 + U_\mathrm{eff}(r) . $$ {#eq:orb-radial-energy}
 
 This is the energy of a particle of mass $\mu$ on a line, in the potential $U_\mathrm{eff}$. All the tools of the energy diagrams of M1 apply. The body can be only where $U_\mathrm{eff}(r) \le E$. It turns back in $r$ where $U_\mathrm{eff}(r) = E$, at a [[turning-point]]. A bound orbit swings between a near point $r_1$ and a far point $r_2$ (@fig:orb-ueff a). The two points are the apses of the orbit. At each of them $\dot r = 0$, so the velocity is at right angles to the radius.
 
-::: figure fig:orb-ueff {fig=m3-05-ueff width=1}
+::: figure fig:orb-ueff {fig=m3-05-ueff interactive=orb-effective width=1}
 Effective potentials, in units with $\mu = 1$. (a) For $U = -\kappa/r$ with $\kappa = 1$, and three values of $\ell$. The level $E = -0.42$ meets the curve of $\ell = 1$ at the turning points $r_1 = 0.714$ and $r_2 = 1.667$. (b) For $U = \tfrac12 kr^2$ with $k = 1$ and $\ell = 1$: the potential (dashed), the barrier (dotted) and their sum. The level $E = 1.5$ meets it at $0.618$ and $1.618$.
 :::
 
 For the pull of gravity, $U = -\kappa/r$, the barrier wins near the centre and $U$ wins far away. The curve has one minimum, and each $E$ between that minimum and zero gives a bound orbit between two apses. For a spring, $U = \tfrac12 kr^2$, the curve rises at both ends, so every orbit is bound.
+
+In the moving version of @fig:orb-ueff you set $\ell$ and $E$ for the pull $U = -1/r$, in units with $\mu = \kappa = 1$. The level line meets the curve at the turning points, and the orbit beside it swings between them. At $\ell = 1$ and $E = -0.42$ they are $0.714$ and $1.667$, as in (a). Lower $E$ to the minimum $-1/(2\ell^2)$ and the orbit becomes a circle. Raise $E$ to zero or above and the far point is gone: the orbit opens.
 
 ::: example ex:orb-puck (The puck on a spring)
 *Problem.* The puck of @ex:noe-puck, of mass \qty{0.10}{kg}, is tied to a pin by a spring of $k = \qty{4.0}{N/m}$ and of zero length when slack, so that $U = \tfrac12 kr^2$. It starts at $(\qty{0.20}{m}, 0)$ with the velocity $(\qty{0.30}{m/s}, \qty{0.60}{m/s})$. Find its nearest and farthest distances from the pin.

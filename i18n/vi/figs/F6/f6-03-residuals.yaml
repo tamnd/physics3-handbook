@@ -1,0 +1,5 @@
+# The labels of figs/F6/f6-03-residuals.py in Vietnamese.
+'(a)~the resonance': '(a)~đường cộng hưởng'
+'(b)~Eckerle4': '(b)~Eckerle4'
+'$\text{wavelength (nm)}$': '$\text{bước sóng (nm)}$'
+'Two graphs of residuals. (a) Against frequency from 860 to 900 Hz, 41 dots scatter on both sides of zero, mostly between -1 and 1, without any pattern. (b) Against wavelength from 400 to 500 nm, 35 dots in thousandths, with a light band from -6.8 to 6.8: the dots on the left rise from zero to 10 and stay above zero up to 444 nm, then swing between -15 and 18 near the peak, then come back to small positive values on the right.': 'Hai đồ thị của phần dư. (a) Theo tần số từ 860 đến 900 Hz, 41 chấm tản mát ở cả hai phía của không, phần lớn trong khoảng từ -1 đến 1, không theo quy luật nào. (b) Theo bước sóng từ 400 đến 500 nm, 35 chấm tính bằng phần nghìn, với một dải nhạt từ -6,8 đến 6,8: các chấm bên trái tăng từ không lên 10 và nằm trên không cho tới 444 nm, rồi dao động giữa -15 và 18 gần đỉnh, rồi trở lại những giá trị dương nhỏ ở bên phải.'

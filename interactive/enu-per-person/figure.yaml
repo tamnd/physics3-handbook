@@ -1,0 +1,66 @@
+# B2, chapter 1, fig:enu-per-person. The primary energy per person as a mean power, 1965 to 2025, of
+# figs/B2/b2-01-per-person.py: the total energy supply per person of data/B2/owid-energy (physical energy content),
+# in kW h a year, times 1000/8760. The reader sets the last year drawn, and the readout gives the power per person in
+# that year. The dashed line is the power of 2000 kcal of food a day, 96.9 W. At the start, 2025, the lines are those
+# of the still picture.
+inputs:
+  - key: year
+    label:
+      en: "Year"
+      vi: "Năm"
+    min: 1965
+    max: 2025
+    step: 1
+    start: 2025
+readout:
+  - key: vn
+    label:
+      en: "Vietnam"
+      vi: "Việt Nam"
+    unit: "W"
+    digits: 0
+  - key: world
+    label:
+      en: "world"
+      vi: "thế giới"
+    unit: "W"
+    digits: 0
+  - key: cn
+    label:
+      en: "China"
+      vi: "Trung Quốc"
+    unit: "W"
+    digits: 0
+  - key: ind
+    label:
+      en: "India"
+      vi: "Ấn Độ"
+    unit: "W"
+    digits: 0
+  - key: uk
+    label:
+      en: "United Kingdom"
+      vi: "Vương quốc Anh"
+    unit: "W"
+    digits: 0
+  - key: us
+    label:
+      en: "United States"
+      vi: "Hoa Kỳ"
+    unit: "W"
+    digits: 0
+say:
+  times:
+    en: "In {year} a person in Vietnam used {vnr} W, about {times} times the power of food."
+    vi: "Năm {year}, mỗi người ở Việt Nam dùng {vnr} W, khoảng {times} lần công suất của thức ăn."
+  near:
+    en: "In {year} a person in Vietnam used {vnr} W, less than twice the power of food."
+    vi: "Năm {year}, mỗi người ở Việt Nam dùng {vnr} W, chưa tới hai lần công suất của thức ăn."
+# Section 2: Vietnam used 116 W per person in 1990 and 1467 W in 2025; China 761 W in 1990 and 3632 W in 2025; the
+# United Kingdom 2869 W and India 847 W in 2025.
+checks:
+  - in: {year: 2025}
+    out: {vn: 1466.5867579908677, cn: 3631.89497716895, uk: 2868.584474885845, ind: 846.9520547945206, vnr: 1467,
+          say: times}
+  - in: {year: 1990}
+    out: {vn: 116.0958904109589, cn: 761.0388127853881, vnr: 116, say: near}
