@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-11-lowpass.py in Vietnamese.
+'log scale': 'thang logarit'
+'(a)~no iris': '(a)~không có chắn sáng'
+'(b)~iris 3.0 mm': '(b)~chắn sáng 3,0 mm'
+'(c)~iris 2.0 mm': '(c)~chắn sáng 2,0 mm'
+'$X\;(\mathrm{mm})$': '$X\;(\mathrm{mm})$'
+'Three columns, each with a Fourier plane at the top and an image below. The Fourier plane, X and Y from minus 4.2 to 4.2 mm, shaded on a logarithmic scale, shows on black a square grid of small dots 1.3 mm apart, brightest in the middle. The image shows 4 by 4 periods of the mesh, 0.40 mm across. (a) No iris: all the dots, and the image is the sharp mesh, white open squares on black. (b) A round iris 3.0 mm across, the card outside it grey, passes the middle dot and the four nearest dots: the image is a soft grid of light patches with the same period. (c) An iris 2.0 mm across passes only the middle dot: the image is evenly lit, a plain white square in a thin frame.': 'Ba cột, mỗi cột có mặt phẳng Fourier ở trên và ảnh ở dưới. Mặt phẳng Fourier, X và Y từ âm 4,2 đến 4,2 mm, tô theo thang logarit, cho thấy trên nền đen một lưới vuông các chấm sáng nhỏ cách nhau 1,3 mm, sáng nhất ở giữa. Ảnh cho thấy 4 nhân 4 chu kỳ của lưới, rộng 0,40 mm. (a) Không có chắn sáng: mọi chấm sáng, và ảnh là lưới sắc nét, các lỗ vuông trắng trên nền đen. (b) Chắn sáng tròn rộng 3,0 mm, phần tấm chắn bên ngoài tô xám, cho qua chấm giữa và bốn chấm gần nhất: ảnh là lưới mờ gồm các mảng sáng cùng chu kỳ. (c) Chắn sáng rộng 2,0 mm chỉ cho qua chấm giữa: ảnh được chiếu sáng đều, một hình vuông trắng trơn trong khung mảnh.'

@@ -1,0 +1,11 @@
+# The labels of figs/E3/e3-11-pinhole.py in Vietnamese.
+'pinhole': 'lỗ kim'
+'not to scale': 'không theo tỉ lệ'
+'before': 'trước'
+'after': 'sau'
+'(a)~the set-up': '(a)~bố trí thí nghiệm'
+'(b)~the focal plane': '(b)~mặt phẳng tiêu'
+'(c)~before and after': '(c)~trước và sau'
+'$X\;(\text{µm})$': '$X\;(\text{µm})$'
+'$x\;(\mathrm{mm})$': '$x\;(\mathrm{mm})$'
+'Three panels. (a) A sketch, not to scale: a narrow beam comes from the left into a lens marked 50 mm, which brings it to a point in the small hole of a plate marked pinhole, 60 micrometres; behind it the beam spreads to a lens marked 200 mm and leaves it parallel and four times as wide. (b) A graph of the irradiance across the focal plane on a logarithmic scale, from 10 to the minus 6 to 1, against X from minus 400 to 400 micrometres: a tall narrow peak in the middle, between two dashed lines at plus and minus 30 micrometres, the edges of the pinhole, and two small peaks near 6 times 10 to the minus 4, 325 micrometres out on each side, where the light of the ripple lands. (c) Two small graphs, each in units of its own peak: before, the beam across 3 mm, a bell curve with a fine ripple on it; after, across 12 mm, a smooth bell curve four times as wide.': 'Ba hình. (a) Sơ đồ, không theo tỉ lệ: một chùm tia hẹp từ bên trái đi vào thấu kính ghi 50 mm, thấu kính hội tụ nó về một điểm trong lỗ nhỏ của tấm chắn ghi lỗ kim, 60 micromét; sau đó chùm tia loe ra tới thấu kính ghi 200 mm và rời thấu kính song song, rộng gấp bốn lần. (b) Đồ thị cường độ sáng ngang qua mặt phẳng tiêu theo thang logarit, từ 10 mũ âm 6 đến 1, theo X từ âm 400 đến 400 micromét: một đỉnh cao hẹp ở giữa, nằm giữa hai đường nét đứt tại cộng và trừ 30 micromét, mép của lỗ kim, và hai đỉnh nhỏ gần 6 nhân 10 mũ âm 4, cách 325 micromét về mỗi bên, nơi ánh sáng của gợn rơi tới. (c) Hai đồ thị nhỏ, mỗi đồ thị tính theo đỉnh của chính nó: trước, chùm tia trên bề rộng 3 mm, đường hình chuông có gợn nhỏ; sau, trên bề rộng 12 mm, đường hình chuông trơn rộng gấp bốn lần.'

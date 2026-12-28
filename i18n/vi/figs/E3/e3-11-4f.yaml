@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-11-4f.py in Vietnamese.
+'mask': 'mặt nạ'
+'lens 1': 'thấu kính 1'
+'Fourier plane': 'mặt phẳng Fourier'
+'lens 2': 'thấu kính 2'
+'screen': 'màn chắn'
+'not to scale': 'không theo tỉ lệ'
+'A side view, not to scale, of two lenses in a row. From the left a plane wave falls on a mask, an upright line of dashes, with a small upward arrow on it as the object. Lens 1 stands a distance f1 behind the mask, a dashed upright line marked Fourier plane stands f1 behind lens 1, lens 2 stands f2 behind that plane, and a screen stands f2 behind lens 2; f2 is drawn one and a half times f1. Two rays leave the tip of the object: one parallel to the axis, which crosses the axis at the Fourier plane and leaves lens 2 parallel to the axis below it, and one straight through the middle of lens 1, which lens 2 bends. Both meet on the screen at the tip of the image, a downward arrow longer than the object.': 'Hình nhìn từ bên, không theo tỉ lệ, của hai thấu kính nối tiếp. Từ bên trái, sóng phẳng chiếu tới mặt nạ, một đường thẳng đứng nét đứt, trên đó có mũi tên nhỏ hướng lên làm vật. Thấu kính 1 đặt sau mặt nạ một khoảng f1, đường thẳng đứng nét đứt ghi mặt phẳng Fourier đặt sau thấu kính 1 một khoảng f1, thấu kính 2 đặt sau mặt phẳng đó một khoảng f2, và màn chắn đặt sau thấu kính 2 một khoảng f2; f2 được vẽ bằng một lần rưỡi f1. Hai tia rời đầu mũi tên vật: một tia song song với trục, cắt trục tại mặt phẳng Fourier và rời thấu kính 2 song song với trục ở phía dưới, và một tia đi thẳng qua tâm thấu kính 1, bị thấu kính 2 bẻ cong. Cả hai gặp nhau trên màn chắn tại đầu mũi tên ảnh, một mũi tên hướng xuống dài hơn vật.'
