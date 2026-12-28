@@ -1,7 +1,7 @@
 ---
 title: Khi dây dẫn không chỉ là dây dẫn
 source: content/E2-electronics/02-signals-in-time-and-frequency/06-sig-lumped.md
-source_hash: "41b4ea34"
+source_hash: "2aef36c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,11 +46,11 @@ Một bước nhảy ở nguồn không thể đến đầu xa ngay lập tức.
 
 ## Ranh giới nằm ở đâu
 
+@fig:sig-lumped-map đặt một số mạch ở cả hai phía của đường ranh giới. Điện lưới $\qty{50}{Hz}$ có bước sóng $\qty{6000}{km}$ dọc theo một đường dây trên không, nơi tốc độ gần bằng $c$. Hệ thống dây điện trong nhà thoả điều kiện thông số tập trung với dư rất nhiều lần, nhưng một đường dây tải điện dài $\qty{1000}{km}$ dài bằng một phần sáu bước sóng, và các kĩ sư lưới điện coi nó là một đường dây có sóng. Một đường mạch in dài $\qty{10}{cm}$ trên bo mạch mang các sườn của một chip logic nhanh, tăng trong khoảng $\qty{1}{ns}$. Các sườn này có các hàm sin đến $\qty{350}{MHz}$, tốc độ trên bo mạch khoảng $\qty{1.5e8}{m/s}$, và bước sóng là $\qty{43}{cm}$: đường mạch dài bằng một phần tư bước sóng, vượt xa giới hạn, và người thiết kế bo mạch coi mỗi đường mạch nhanh là một đường truyền có $Z_0$ riêng. Bảng cắm của bài thực hành trong chương này rộng $\qty{10}{cm}$ và mang tín hiệu cao nhất là $\qty{20}{kHz}$; nó thoả điều kiện thông số tập trung với dư $10^4$ lần.
+
 ::: figure fig:sig-lumped-map {fig=e2-02-lumped-map width=1}
 Kích thước của mạch theo tần số cao nhất của tín hiệu, cả hai trên trục logarit. Đường kẻ là $\ell = \lambda/10$ trong một sợi cáp, với $v = \qty{2.0e8}{m/s}$. Bên dưới đường này mô hình thông số tập trung đúng; bên trên nó, dây dẫn là đường đi của sóng. Cáp loa, hệ thống dây điện trong nhà và bảng cắm của bài thực hành nằm xa bên dưới đường này; cáp ăng-ten, một đường mạch in trên bo mạch với các sườn $\qty{1}{ns}$ và một đường dây tải điện trên không dài $\qty{1000}{km}$ nằm bên trên.
 :::
-
-@fig:sig-lumped-map đặt một số mạch ở cả hai phía của đường ranh giới. Điện lưới $\qty{50}{Hz}$ có bước sóng $\qty{6000}{km}$ dọc theo một đường dây trên không, nơi tốc độ gần bằng $c$. Hệ thống dây điện trong nhà thoả điều kiện thông số tập trung với dư rất nhiều lần, nhưng một đường dây tải điện dài $\qty{1000}{km}$ dài bằng một phần sáu bước sóng, và các kĩ sư lưới điện coi nó là một đường dây có sóng. Một đường mạch in dài $\qty{10}{cm}$ trên bo mạch mang các sườn của một chip logic nhanh, tăng trong khoảng $\qty{1}{ns}$. Các sườn này có các hàm sin đến $\qty{350}{MHz}$, tốc độ trên bo mạch khoảng $\qty{1.5e8}{m/s}$, và bước sóng là $\qty{43}{cm}$: đường mạch dài bằng một phần tư bước sóng, vượt xa giới hạn, và người thiết kế bo mạch coi mỗi đường mạch nhanh là một đường truyền có $Z_0$ riêng. Bảng cắm của bài thực hành trong chương này rộng $\qty{10}{cm}$ và mang tín hiệu cao nhất là $\qty{20}{kHz}$; nó thoả điều kiện thông số tập trung với dư $10^4$ lần.
 
 Một dây dài còn có thể làm mô hình thất bại theo một cách thứ hai, mà tập sách này chỉ gọi tên chứ không đi sâu. Một vòng dây hay một thanh dẫn dài bằng một phần đáng kể của bước sóng sẽ bức xạ một phần năng lượng của nó ra không gian, và khi đó nó là một ăng-ten. Ở $\qty{20}{kHz}$, không mạch nào trên bàn thí nghiệm đủ lớn để bức xạ đáng kể.
 

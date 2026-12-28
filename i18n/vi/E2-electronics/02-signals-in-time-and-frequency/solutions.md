@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E2-electronics/02-signals-in-time-and-frequency/solutions.md
-source_hash: "da788311"
+source_hash: "d3437b23"
 translator: agent
 reviewed_by: ""
 ---
@@ -189,13 +189,13 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 :::
 
 ::: answer exr:sig-square-design
-(a) $RC \le \qty{109}{\mu s}$ và $f_\mathrm{c} \ge \qty{1.46}{kHz}$. (b) $\qty{239}{\mu s}$. (c) $1{,}46$ lần.
+(a) $RC \le \qty{109}{\mu s}$ và $f_\mathrm{c} \ge \qty{1.46}{kHz}$. (b) $\qty{240}{\mu s}$. (c) $1{,}46$ lần.
 :::
 
 ::: solution exr:sig-square-design
 (a) Tín hiệu ra đạt đến $V_\text{max} = 1/(1 + a)$, và $V_\text{max} \ge 0{,}99$ đòi hỏi $a \le 0{,}0101$. Vậy $T/(2RC) = \pi f_\mathrm{c}/f \ge -\ln 0{,}0101 = 4{,}60$. Với $T/2 = \qty{0.50}{ms}$, điều này cho $RC \le \qty{109}{\mu s}$ và $f_\mathrm{c} \ge 4{,}60 \times \qty{1.0}{kHz}/\pi = \qty{1.46}{kHz}$. Mức thấp nhất là $a/(1 + a) \le 0{,}01$, với cùng con số đó.
 
-(b) $t_\mathrm{r} = RC\ln 9 = 2{,}20 \times \qty{109}{\mu s} = \qty{239}{\mu s}$, khoảng một nửa của nửa chu kì.
+(b) $t_\mathrm{r} = RC\ln 9 = 2{,}20 \times \qty{109}{\mu s} = \qty{240}{\mu s}$, khoảng một nửa của nửa chu kì.
 
 (c) Tần số gãy chỉ bằng $1{,}46$ lần tần số của sóng: hoạ âm bậc ba nằm phía trên nó và bị cắt còn $0{,}44$ độ lớn ban đầu. Vậy mà mỗi đỉnh vẫn đạt 99 % của bước nhảy. Sóng không còn vuông ở các sườn, vốn kéo dài một phần tư mili giây, nhưng nó vẫn đạt đến các mức của mình. Một sóng phải giữ vuông đến đâu là tuỳ vào điều ta đòi hỏi ở nó, và một bộ lọc chỉ giữ lại thành phần cơ bản cùng một hoạ âm bậc ba đã yếu đi là đủ cho một tín hiệu số chỉ được đọc ở giữa mỗi bit.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đồ thị Bode của hai bộ lọc"
 source: content/E2-electronics/02-signals-in-time-and-frequency/08-sig-bode-lab.md
-source_hash: "cddf9073"
+source_hash: "7b081690"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các bộ lọc của chương này cho đến giờ được vẽ từ phương
 1. *Tải của đầu vào.* Kênh phải mắc qua đầu ra của bộ lọc, nên $\qty{20}{kΩ}$ của nó song song với tụ điện. Khi đó bộ lọc thông thấp ở @ex:sig-corner, gồm $\qty{10}{kΩ}$ và $\qty{10}{nF}$, có $H = 1/(1 + R/R_\mathrm{in} + \mathrm{i}\omega RC)$: hệ số khuếch đại ở tần số thấp là $2/3$, tức $-3{,}5$ dB, và tần số gãy tăng thêm một nửa, lên $\qty{2.39}{kHz}$. Đó đã là một bộ lọc khác. Với $\qty{1.0}{kΩ}$ và $\qty{100}{nF}$, tần số gãy vẫn là $\qty{1.59}{kHz}$, nhưng tải chỉ gây ra $R/R_\mathrm{in} = 5$ phần trăm: hệ số khuếch đại ở tần số thấp là $-0{,}42$ dB và tần số gãy là $\qty{1.67}{kHz}$. Hãy lắp bộ lọc này, và giữ tải trong mô hình. Mắc qua $\qty{100}{Ω}$ của bộ lọc thông dải, cùng đầu vào ấy chỉ làm điện trở thay đổi $0{,}5$ phần trăm, có thể bỏ qua.
 2. *Nguồn.* Kênh trái đọc hiệu điện thế ở đầu vào của bộ lọc, không phải hiệu điện thế mà card định cấp. Vì vậy điện trở Thévenin của đầu ra, vốn cộng thêm vào các điện trở của bộ lọc, bị triệt tiêu khi lấy tỉ số. Nó chỉ có ý nghĩa với dòng điện: tại tâm, bộ lọc thông dải có tổng trở khoảng $\qty{130}{Ω}$, và với $\qty{0.5}{V}$ trên nó, card cấp $\qty{4}{mA}$, mức mà một đầu ra tai nghe cấp được dễ dàng.
 3. *Xén đỉnh.* Đặt mức sao cho tín hiệu vào của bộ lọc có biên độ $\qty{0.5}{V}$, bằng nửa toàn thang. Cả hai bộ lọc đều thụ động và có hệ số khuếch đại dưới 1, nên kênh phải cũng ở dưới $\qty{0.5}{V}$. Đừng lấy tín hiệu ra của mạch RLC trên tụ điện mà không cân nhắc lại: tại tâm, hiệu điện thế đó bằng $Q$ lần tín hiệu vào, khoảng $\qty{1.6}{V}$ với $Q = 3{,}16$, và vẫn còn $\qty{1.2}{V}$ khi điện trở của cuộn cảm hạ $Q$ xuống khoảng $2{,}4$, nên nó sẽ bị xén đỉnh.
-4. *Dải tần.* Với $48000$ mẫu mỗi giây và một bộ lọc thông thấp gần $\qty{20}{kHz}$ trước bộ chuyển đổi, hãy giữ các tần số không vượt quá $\qty{20}{kHz}$. Bộ lọc thông cao của mỗi kênh làm mất $0{,}6$ dB ở $\qty{20}{Hz}$ và chưa tới $0{,}03$ dB ở $\qty{100}{Hz}$, tần số thấp nhất trong các kế hoạch đo ở dưới, và nó làm vậy trên cả hai kênh, và tỉ số loại bỏ được nó trong chừng mực hai kênh giống nhau. Bước 5 của phần hiệu chuẩn đo xem chúng giống nhau đến đâu.
+4. *Dải tần.* Với $48000$ mẫu mỗi giây và một bộ lọc thông thấp gần $\qty{20}{kHz}$ trước bộ chuyển đổi, hãy giữ các tần số không vượt quá $\qty{20}{kHz}$. Bộ lọc thông cao của mỗi kênh làm mất $0{,}6$ dB ở $\qty{20}{Hz}$ và chưa tới $0{,}03$ dB ở $\qty{100}{Hz}$, tần số thấp nhất trong các kế hoạch đo ở dưới. Nó tác động như nhau lên cả hai kênh, nên tỉ số loại bỏ được nó trong chừng mực hai kênh giống nhau. Bước 5 của phần hiệu chuẩn đo xem chúng giống nhau đến đâu.
 5. *Tín hiệu nhỏ nhất.* Ở $\qty{20}{kHz}$, bộ lọc thông thấp cho khoảng $-22$ dB, tức $\qty{40}{mV}$ với tín hiệu vào $\qty{0.5}{V}$, vẫn lớn gấp nghìn lần nhiễu của một card. Bộ lọc thông dải cho khoảng $-24$ dB ở $\qty{1}{kHz}$, cũng ổn.
 6. *Điểm đất.* Cả hai bộ lọc đều có tín hiệu ra lấy trên một linh kiện có đầu dưới nối với đất của card: tụ điện của bộ lọc thông thấp, và điện trở của bộ lọc thông dải, vì thế điện trở này phải đứng cuối chuỗi, sau cuộn cảm và tụ điện (@fig:sig-lab-setup).
 

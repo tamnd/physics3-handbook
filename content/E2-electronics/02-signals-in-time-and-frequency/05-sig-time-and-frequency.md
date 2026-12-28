@@ -45,11 +45,11 @@ The swing in the steady state follows from the pieces. Let the input go from $0$
 $$ V_\text{max} = \frac{V_0}{1 + a} , \qquad V_\text{min} = \frac{aV_0}{1 + a} , \qquad a = \mathrm{e}^{-T/(2RC)} = \mathrm{e}^{-\pi f_\mathrm{c}/f} . $$ {#eq:sig-square-levels}
 At $f_\mathrm{c} = f$, $a = \mathrm{e}^{-\pi} = 0.043$, and the output swings from $\qty{0.041}{V}$ to $\qty{0.959}{V}$ for a step of $\qty{1}{V}$: the answer of @ex:sig-predict-square, found there from the sines.
 
+@fig:sig-square-filters(a) shows three corners. With the corner at $\qty{10}{kHz}$, ten times the frequency of the wave, the rise time is $0.35/\qty{10}{kHz} = \qty{35}{\mu s}$, a fourteenth of the half period, and the wave still looks square. With the corner at the frequency of the wave, the corners are round, but the swing is nearly full. With the corner at $\qty{0.3}{kHz}$, below the fundamental, the output never comes close to either level: it is a small wave of rising and falling curves about the mean $\qty{0.5}{V}$, nearly a triangle. The mean always comes through, because the gain at $0$ Hz is 1.
+
 ::: figure fig:sig-square-filters {fig=e2-02-square-filters width=1}
 Square waves through RC filters. (a) A square wave of $\qty{1}{kHz}$ from $\qty{0}{V}$ to $\qty{1}{V}$ (thin grey line) through a low-pass with its corner at $\qty{0.3}{kHz}$ (dashed), $\qty{1}{kHz}$ (colour) and $\qty{10}{kHz}$ (solid). The swing is $\qty{0.28}{V}$ to $\qty{0.72}{V}$, $\qty{0.04}{V}$ to $\qty{0.96}{V}$, and the full $\qty{0}{V}$ to $\qty{1}{V}$ with edges that rise in $\qty{35}{\mu s}$. (b) A square wave of $\qty{100}{Hz}$ between $\qty{-1}{V}$ and $\qty{1}{V}$ through a high-pass with its corner at $\qty{8}{Hz}$: the edges keep their full height of $\qty{2}{V}$, but each flat top sags by a quarter of the amplitude.
 :::
-
-@fig:sig-square-filters(a) shows three corners. With the corner at $\qty{10}{kHz}$, ten times the frequency of the wave, the rise time is $0.35/\qty{10}{kHz} = \qty{35}{\mu s}$, a fourteenth of the half period, and the wave still looks square. With the corner at the frequency of the wave, the corners are round, but the swing is nearly full. With the corner at $\qty{0.3}{kHz}$, below the fundamental, the output never comes close to either level: it is a small wave of rising and falling curves about the mean $\qty{0.5}{V}$, nearly a triangle. The mean always comes through, because the gain at $0$ Hz is 1.
 
 So the sines and the edges say the same thing in two languages. To keep a square wave square, a filter must pass its harmonics up to about the tenth; in time, its rise time must be a small part of a half period. Both lead to a corner about ten times the frequency of the wave.
 

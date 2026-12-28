@@ -185,13 +185,13 @@ $$ H = \frac{Z_\mathrm{p}}{R + Z_\mathrm{p}} = \frac{1}{(1 + \mathrm{i}\omega RC
 :::
 
 ::: answer exr:sig-square-design
-(a) $RC \le \qty{109}{\mu s}$ and $f_\mathrm{c} \ge \qty{1.46}{kHz}$. (b) $\qty{239}{\mu s}$. (c) $1.46$ times.
+(a) $RC \le \qty{109}{\mu s}$ and $f_\mathrm{c} \ge \qty{1.46}{kHz}$. (b) $\qty{240}{\mu s}$. (c) $1.46$ times.
 :::
 
 ::: solution exr:sig-square-design
 (a) The output reaches $V_\text{max} = 1/(1 + a)$, and $V_\text{max} \ge 0.99$ needs $a \le 0.0101$. So $T/(2RC) = \pi f_\mathrm{c}/f \ge -\ln 0.0101 = 4.60$. With $T/2 = \qty{0.50}{ms}$ this gives $RC \le \qty{109}{\mu s}$ and $f_\mathrm{c} \ge 4.60 \times \qty{1.0}{kHz}/\pi = \qty{1.46}{kHz}$. The lowest level is $a/(1 + a) \le 0.01$ by the same number.
 
-(b) $t_\mathrm{r} = RC\ln 9 = 2.20 \times \qty{109}{\mu s} = \qty{239}{\mu s}$, about half of the half period.
+(b) $t_\mathrm{r} = RC\ln 9 = 2.20 \times \qty{109}{\mu s} = \qty{240}{\mu s}$, about half of the half period.
 
 (c) The corner is only $1.46$ times the frequency of the wave: the third harmonic is above it and is cut to $0.44$ of its size. Yet each top reaches 99 percent of the step. The wave is not square at its edges, which take a quarter of a millisecond, but it reaches its levels. How square a wave must stay depends on what is asked of it, and a filter that keeps only the fundamental and a weakened third harmonic is enough for a digital signal that is read only in the middle of each bit.
 :::

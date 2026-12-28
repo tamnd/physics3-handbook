@@ -1,7 +1,7 @@
 ---
 title: Một mạch, hai bức tranh
 source: content/E2-electronics/02-signals-in-time-and-frequency/05-sig-time-and-frequency.md
-source_hash: "f7a6ba1f"
+source_hash: "f3f8a659"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,11 +49,11 @@ Khoảng dao động ở trạng thái dừng suy ra được từ các đoạn 
 $$ V_\text{max} = \frac{V_0}{1 + a} , \qquad V_\text{min} = \frac{aV_0}{1 + a} , \qquad a = \mathrm{e}^{-T/(2RC)} = \mathrm{e}^{-\pi f_\mathrm{c}/f} . $$ {#eq:sig-square-levels}
 Khi $f_\mathrm{c} = f$, $a = \mathrm{e}^{-\pi} = 0{,}043$, và với bước nhảy $\qty{1}{V}$, tín hiệu ra dao động từ $\qty{0.041}{V}$ đến $\qty{0.959}{V}$: đó chính là đáp số của @ex:sig-predict-square, mà ở đó ta tìm được từ các hàm sin.
 
+@fig:sig-square-filters(a) cho thấy ba tần số gãy. Với tần số gãy $\qty{10}{kHz}$, gấp mười lần tần số của sóng, thời gian tăng là $0{,}35/\qty{10}{kHz} = \qty{35}{\mu s}$, bằng một phần mười bốn nửa chu kì, và sóng vẫn trông vuông. Với tần số gãy bằng tần số của sóng, các góc bị bo tròn, nhưng khoảng dao động gần như trọn vẹn. Với tần số gãy $\qty{0.3}{kHz}$, thấp hơn thành phần cơ bản, tín hiệu ra không bao giờ đến gần mức nào trong hai mức: nó là một sóng nhỏ gồm những đường cong lên xuống quanh giá trị trung bình $\qty{0.5}{V}$, gần như một sóng tam giác. Giá trị trung bình luôn đi qua, vì hệ số khuếch đại ở $0$ Hz bằng 1.
+
 ::: figure fig:sig-square-filters {fig=e2-02-square-filters width=1}
 Sóng vuông qua các bộ lọc RC. (a) Một sóng vuông $\qty{1}{kHz}$ từ $\qty{0}{V}$ đến $\qty{1}{V}$ (nét mảnh màu xám) qua một bộ lọc thông thấp có tần số gãy $\qty{0.3}{kHz}$ (nét đứt), $\qty{1}{kHz}$ (nét màu) và $\qty{10}{kHz}$ (nét liền). Khoảng dao động lần lượt là từ $\qty{0.28}{V}$ đến $\qty{0.72}{V}$, từ $\qty{0.04}{V}$ đến $\qty{0.96}{V}$, và trọn vẹn từ $\qty{0}{V}$ đến $\qty{1}{V}$ với các sườn tăng trong $\qty{35}{\mu s}$. (b) Một sóng vuông $\qty{100}{Hz}$ giữa $\qty{-1}{V}$ và $\qty{1}{V}$ qua một bộ lọc thông cao có tần số gãy $\qty{8}{Hz}$: các sườn giữ nguyên độ cao $\qty{2}{V}$, nhưng mỗi đoạn đỉnh phẳng bị sụt đi một phần tư biên độ.
 :::
-
-@fig:sig-square-filters(a) cho thấy ba tần số gãy. Với tần số gãy $\qty{10}{kHz}$, gấp mười lần tần số của sóng, thời gian tăng là $0{,}35/\qty{10}{kHz} = \qty{35}{\mu s}$, bằng một phần mười bốn nửa chu kì, và sóng vẫn trông vuông. Với tần số gãy bằng tần số của sóng, các góc bị bo tròn, nhưng khoảng dao động gần như trọn vẹn. Với tần số gãy $\qty{0.3}{kHz}$, thấp hơn thành phần cơ bản, tín hiệu ra không bao giờ đến gần mức nào trong hai mức: nó là một sóng nhỏ gồm những đường cong lên xuống quanh giá trị trung bình $\qty{0.5}{V}$, gần như một sóng tam giác. Giá trị trung bình luôn đi qua, vì hệ số khuếch đại ở $0$ Hz bằng 1.
 
 Như vậy các hàm sin và các sườn nói cùng một điều bằng hai ngôn ngữ. Muốn một sóng vuông vẫn giữ được dạng vuông, bộ lọc phải cho qua các hoạ âm của nó đến khoảng hoạ âm thứ mười; xét theo thời gian, thời gian tăng của bộ lọc chỉ được chiếm một phần nhỏ của nửa chu kì. Cả hai cách đều dẫn tới một tần số gãy cỡ mười lần tần số của sóng.
 

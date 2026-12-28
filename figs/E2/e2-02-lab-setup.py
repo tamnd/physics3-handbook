@@ -33,7 +33,7 @@ def card_out(c, top):
 def lab_setup(a, b):
     top = 1.2
     card_out(a, top)
-    ph.resistor(a, (0.6, top), (1.7, top), r"1.0\ \mathrm{k}\Omega", size=0.5)
+    ph.resistor(a, (0.6, top), (1.7, top), r"1.0\ \mathrm{k}\Omega", size=0.5, side=-1)
     ph.wire(a, [(1.7, top), (2.6, top)])
     ph.junction(a, (2.2, top))
     ph.capacitor(a, (2.2, top), (2.2, 0), r"100\ \mathrm{nF}", side=1)

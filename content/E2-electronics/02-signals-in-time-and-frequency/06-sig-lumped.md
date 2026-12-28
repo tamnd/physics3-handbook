@@ -42,11 +42,11 @@ A step at the source cannot reach the far end at once. It must first charge the 
 
 ## Where the line falls
 
+@fig:sig-lumped-map places some circuits on both sides of the line. The mains at $\qty{50}{Hz}$ have a wavelength of $\qty{6000}{km}$ along an overhead line, where the speed is close to $c$. The wiring of a house is lumped many times over, but a power line of $\qty{1000}{km}$ is a sixth of a wavelength long, and the engineers of a grid treat it as a line with waves. A track on a circuit board, $\qty{10}{cm}$ long, carries the edges of a fast logic chip, which rise in about $\qty{1}{ns}$. These edges have sines up to $\qty{350}{MHz}$, the speed on the board is about $\qty{1.5e8}{m/s}$, and the wavelength is $\qty{43}{cm}$: the track is a quarter of a wavelength, well above the limit, and the designers of boards treat each fast track as a line with its own $Z_0$. The breadboard of the lab of this chapter is $\qty{10}{cm}$ across and carries at most $\qty{20}{kHz}$; it is lumped by a factor of $10^4$.
+
 ::: figure fig:sig-lumped-map {fig=e2-02-lumped-map width=1}
 The size of a circuit against the highest frequency of its signal, both on log axes. The line is $\ell = \lambda/10$ in a cable, with $v = \qty{2.0e8}{m/s}$. Below it the lumped model holds; above it the wires are paths for waves. The speaker cable, the wiring of a house and the breadboard of the lab lie far below the line; the antenna cable, a track on a board with edges of $\qty{1}{ns}$ and an overhead power line of $\qty{1000}{km}$ lie above it.
 :::
-
-@fig:sig-lumped-map places some circuits on both sides of the line. The mains at $\qty{50}{Hz}$ have a wavelength of $\qty{6000}{km}$ along an overhead line, where the speed is close to $c$. The wiring of a house is lumped many times over, but a power line of $\qty{1000}{km}$ is a sixth of a wavelength long, and the engineers of a grid treat it as a line with waves. A track on a circuit board, $\qty{10}{cm}$ long, carries the edges of a fast logic chip, which rise in about $\qty{1}{ns}$. These edges have sines up to $\qty{350}{MHz}$, the speed on the board is about $\qty{1.5e8}{m/s}$, and the wavelength is $\qty{43}{cm}$: the track is a quarter of a wavelength, well above the limit, and the designers of boards treat each fast track as a line with its own $Z_0$. The breadboard of the lab of this chapter is $\qty{10}{cm}$ across and carries at most $\qty{20}{kHz}$; it is lumped by a factor of $10^4$.
 
 A long wire fails in a second way, which this volume names but does not treat. A loop or a rod that is a good part of a wavelength long radiates part of its energy into space, and then it is an antenna. At $\qty{20}{kHz}$ no circuit on a bench is large enough to radiate much.
 
