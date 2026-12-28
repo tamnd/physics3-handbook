@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F4 chapter 12, "Cartesian tensors", part 1 (en, vi) (Part of #59): sections 1 to 4. A phone on two threads whose periods are 0.98 s, 2.02 s and 2.24 s about its edges and 1.25 s about the diagonal of its face, not near the average. Index notation (repeated indices, the Levi-Civita symbol and the identity for two of them). Turning the axes (components in turned axes, a wind of 10.0 m/s from the north over a runway, the transformation rule for a table, and the momentum flux of the wind, 120 Pa in one corner, beside a table that is not a tensor). The inertia tensor (a tilted dumbbell whose angular momentum leaves the axis and loads the bearings, the principal axes, the phone spun about its diagonal with L 38.0 degrees off the spin, and the moment about any axis). Stress (the traction on a slanted cut of a bar, the stress tensor, a drink can at 82.5 MPa and 41.25 MPa turned to a scratch at 30 degrees, a bolt at 400 MPa and 150 MPa with principal stresses 450 MPa and -50 MPa, and Mohr's circle). The concepts `tensor-transformation-rule`, `principal-axes-method` and `traction-on-a-plane`; 16 exercises with hints and solutions, 16 figures with Vietnamese labels, and the moving figures `tns-turn`, `tns-spin` and `tns-cut`; budget 35. The Vietnamese labels of `f4-11-lab-setup` are redrawn clear of the posts.
+
 ## [0.1.28] - 2026-12-28
 
 ### Added
