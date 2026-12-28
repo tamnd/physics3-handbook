@@ -407,6 +407,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the wavenumber, $2\pi/\lambda$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the step in wavelength across one pixel near a line'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -1003,6 +1006,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the cut-off spatial frequency of a filter or of a lens'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the focal length of the collimator'
   - latex: 'v_\parallel'
     macro: 'v_\parallel'
     meaning: the part of the velocity along the magnetic field
@@ -1307,6 +1313,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the radius of a Gaussian beam, where its irradiance falls to $1/e^2$'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the width of the slit'
   - latex: 't'
     meaning: time
     volume: E1
@@ -2494,7 +2503,7 @@ symbols:
         meaning: 'the distance from the mask to a wall'
       # E3 chapter 12, Gratings and spectroscopy
       - scope: E3/12-gratings
-        meaning: 'the distance from the disc to the card'
+        meaning: 'the distance from the disc to the card, or from the slit to the grating'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -2972,6 +2981,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the factor by which a mask is made wider'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the standard deviation of the residuals of a fit'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -3250,6 +3262,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the value of a pixel of a photo, from 0 to 255'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the size of a pixel'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -3437,6 +3452,9 @@ symbols:
       # M3 Analytical Mechanics, chapter 1
       - scope: M3/01-constraints
         meaning: 'the heading of a rolling coin or of a car'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of a pixel from the axis of the camera'
   - latex: 'T_\mathrm{syn}'
     macro: 'T_\mathrm{syn}'
     meaning: the synodic month
@@ -4295,6 +4313,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the distance by which a mask moves sideways'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the pixel of the axis of the camera'
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -6700,6 +6721,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the place on the screen of a 4f system, or in an image'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the position of a pixel along a row of the photo'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -7010,6 +7034,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the focal length of a lens'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the focal length of the camera, in length or in pixels'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -9262,6 +9289,9 @@ symbols:
       # E3 chapter 11, Fourier optics
       - scope: E3/11-fourier-optics
         meaning: 'the diameter of a round hole, an iris or a pupil'
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the diameter of the pupil of the camera'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -10115,6 +10145,9 @@ symbols:
       # B1 chapter 10, Colour and light
       - scope: B1/10-colour-and-light
         meaning: the critical angle
+      # E3 chapter 12, Gratings and spectroscopy
+      - scope: E3/12-gratings
+        meaning: 'the angle of the axis of the camera from the normal of the grating'
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
@@ -11555,6 +11588,14 @@ symbols:
   - latex: '\Delta\lambda_\mathrm{FSR}'
     macro: '\Delta\lambda_\mathrm{FSR}'
     meaning: 'the free spectral range in wavelength'
+    volume: E3
+  - latex: '\Delta\lambda_\mathrm{s}'
+    macro: '\Delta\lambda_\mathrm{s}'
+    meaning: 'the range of wavelengths that the image of the slit covers'
+    volume: E3
+  - latex: '\delta\lambda_\mathrm{px}'
+    macro: '\delta\lambda_\mathrm{px}'
+    meaning: 'the step in wavelength from one pixel to the next'
     volume: E3
   - latex: '\delta\nu'
     macro: '\delta\nu'
