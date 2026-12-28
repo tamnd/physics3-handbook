@@ -15,7 +15,7 @@ The ring between two cuts is called a **Fresnel zone** (@fig:dif-zones (a)). Acr
 The zones have equal areas. The $n$-th zone has the area $\pi\rho_n^2 - \pi\rho_{n-1}^2 = \pi n\lambda L - \pi(n - 1)\lambda L = \pi\lambda L$. In red light of \qty{650}{nm}, seen from \qty{1.0}{m}, the first zone is a disc of radius \qty{0.81}{mm}. The next cuts lie at 1.14 and \qty{1.40}{mm}, closer and closer together. A hole of radius $b$ holds $b^2/(\lambda L)$ zones. This is the Fresnel number of @eq:dif-fresnel-number. So $N_\mathrm{F}$ counts the zones that a round hole lays open.
 
 ::: figure fig:dif-zones {fig=e3-10-zones width=1 interactive=dif-zones}
-The Fresnel zones of a point $P$ on the axis, \qty{1.0}{m} behind a round hole, in light of \qty{650}{nm}, computed. (a) The first eight zones, shaded in turn. They have equal areas, so they grow narrower outwards. (b) The phasors of thin rings of the hole, tip to tail. Each zone makes half a turn. The chord across the first half turn is the field of one open zone. The chord from the start to the centre is the field of the open wave.
+The Fresnel zones of a point $P$ on the axis, \qty{1.0}{m} behind a round hole, in light of \qty{650}{nm}, computed. (a) The first eight zones, shaded in turn. They have equal areas, so they grow narrower outwards. (b) The phasors of thin rings of the hole, tip to tail. Each zone makes half a turn. The chord across the first half turn is the field of one open zone. The chord from the start to the centre is the field of the open wave. In the moving figure, open the hole zone by zone, and watch the light on the axis rise and fall.
 :::
 
 ## The light on the axis
@@ -59,10 +59,10 @@ If the zones of opposite phase cancel, then a screen that stops every second zon
 
 The zone plate is made for one distance $L$, which is its focal length $f$. The first zone has the radius $\rho_1 = \sqrt{\lambda f}$, so
 $$ f = \frac{\rho_1^2}{\lambda} . $$ {#eq:dif-zone-plate}
-The focal length depends on the colour. Red light comes to a focus closer to the plate than blue light, the other way round from a lens of glass. The plate also has weaker foci at $f/3$, $f/5$ and so on. At $f/3$ each open zone of the plate holds three zones of the new point. Two of them cancel, and one is left.
+The focal length depends on the colour. Red light comes to a focus closer to the plate than blue light, the other way round from a lens of glass. The plate also has foci at $f/3$, $f/5$ and so on. At $f/3$ each open zone of the plate holds three zones of the new point. Two of them cancel, and one is left. So each open zone still adds $2E_A$, and the axis is as bright as at $f$. But the zones of the new point are narrower, so the spot is three times smaller and holds less of the light.
 
 ::: figure fig:dif-zone-plate {fig=e3-10-zone-plate width=1}
-A zone plate with the first zone \qty{0.50}{mm} in radius, computed. (a) The plate with 20 zones, the even ones black. It is \qty{4.5}{mm} across. (b) The irradiance on its axis in light of \qty{650}{nm}, relative to the open beam, against the distance $L$. The main focus lies at $f = \qty{0.385}{m}$, with about 400 times the open beam. Weaker foci lie at $f/3$ and $f/5$.
+A zone plate with the first zone \qty{0.50}{mm} in radius, computed. (a) The plate with 20 zones, the even ones black. It is \qty{4.5}{mm} across. (b) The irradiance on its axis in light of \qty{650}{nm}, relative to the open beam, against the distance $L$. The main focus lies at $f = \qty{0.385}{m}$, with 400 times the open beam. Further foci lie at $f/3$ and $f/5$, as bright on the axis but narrower.
 :::
 
 ::: example ex:dif-zone-plate-focus (The focal length of a zone plate)
