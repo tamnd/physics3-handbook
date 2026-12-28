@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-07-reversal.py in Vietnamese.
+'leapfrog': 'nhảy cóc'
+'RK4': 'RK4'
+'$h = 0.2$': '$h = 0{,}2$'
+'$h = 0.1$': '$h = 0{,}1$'
+'One panel with log axes: the time T across from 1 to 1000, and the distance d of the end from the start up from 10 to the -18 to 1. Two accent lines labelled RK4, one solid and one dashed, rise from left to right: the solid one from about 10 to the -6 at T = 1 to about 0.6 at T = 1000, the dashed one about 30 times lower at first and ending near 0.02. Two black lines labelled leapfrog, solid and dashed, wander between 10 to the -17 and 10 to the -12 across the whole width, far below the accent lines. A key: solid h = 0.2, dashed h = 0.1.': 'Một hình với các trục logarit: thời gian T theo chiều ngang từ 1 đến 1000, và khoảng cách d từ điểm cuối tới điểm đầu theo chiều dọc từ 10 mũ −18 đến 1. Hai đường màu nhấn có nhãn RK4, một liền và một đứt nét, đi lên từ trái sang phải: đường liền từ khoảng 10 mũ −6 tại T = 1 tới khoảng 0,6 tại T = 1000, đường đứt nét lúc đầu thấp hơn khoảng 30 lần và kết thúc gần 0,02. Hai đường đen có nhãn nhảy cóc, một liền và một đứt nét, lượn giữa 10 mũ −17 và 10 mũ −12 suốt chiều rộng, nằm rất xa bên dưới các đường màu nhấn. Một chú giải: nét liền là h = 0,2, nét đứt là h = 0,1.'

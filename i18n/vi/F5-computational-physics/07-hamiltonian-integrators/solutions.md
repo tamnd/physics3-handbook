@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computational-physics/07-hamiltonian-integrators/solutions.md
-source_hash: "98030f0c"
+source_hash: "c678f57b"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,18 @@ reviewed_by: ""
 1. Ở đây $\omega h = 2\pi/32 = 0{,}196$, và $\omega^2h^2/4 = 0{,}00964$, vào khoảng 0,96 phần trăm.
 2. Mỗi bước làm mất $h^6/72 - h^8/576 = 8{,}84 \times 10^{-7}$ năng lượng. Một chu kì có $2\pi/0{,}2 = 31{,}4$ bước, nên mỗi chu kì mất $2{,}78 \times 10^{-5}$.
 3. Nó giữ $\tilde H = p^2/2 + (1 - h^2/4)\,q^2/2$ của @eq:ham-shadow-osc. Nó không giữ $H$: $H$ dao động bên trong dải của nó. Nó cũng không giữ pha: dao động tử tính được chạy nhanh hơn dao động tử thật.
+:::
+
+::: answer chk:ham-orbits
+1. Độ quay tỉ lệ với $h^2$, và bước ngắn đi 4 lần. Vậy độ quay là $-0{,}0150/16 = -9{,}4 \times 10^{-4}$ rad mỗi vòng.
+2. Kích thước $a$ của một quỹ đạo do năng lượng quyết định, $a = -GM/(2E)$. Phương pháp nhảy cóc giữ năng lượng trong một dải hẹp, nên $a$ vẫn đúng. Không đại lượng nào mà nó giữ lại quyết định hướng của quỹ đạo. Lực của hàm Hamilton bóng không đúng bằng $1/r^2$, nên $\mathbf{A}$ không cố định. Sai số về hướng cộng dồn từ vòng này sang vòng khác, giống như pha của dao động tử.
+3. Chọn mỗi bước theo cả hai đầu của nó, để quy tắc đọc ngược cũng như đọc xuôi. Hoặc đổi thời gian, để một bước cố định trong thời gian mới trở nên ngắn khi gần điểm cận nhật.
+:::
+
+::: answer chk:ham-reversal
+1. Nửa cú hích với $-1$ cho $p = -0{,}75 + 0{,}5 \times 0{,}5 = -0{,}5$. Bước trôi cho $q = 0{,}5 + 0{,}5 = 1$. Nửa cú hích thứ hai cho $p = -0{,}5 + 0{,}5 \times 1 = 0$. Bước đã về lại $(1, 0)$.
+2. Mỗi cặp bước nhân biên độ với $|R(0{,}5i)|^2 = 0{,}999790$. Sau 1000 cặp, thừa số là $0{,}999790^{1000} = 0{,}810$.
+3. Mỗi phép tính đều làm tròn kết quả, nên mỗi con số mất đi một chút. Bước lui làm việc trên các số đã làm tròn, và không lấy lại được phần đã mất.
 :::
 
 ## Không gian pha
@@ -205,4 +217,110 @@ Viết $H$ qua $\tilde H$ của @eq:ham-shadow-osc, dưới dạng $H = \tilde H
 (c) $h < 2/\omega = 2{,}87$ fs. Bước 1 fs vào khoảng một phần ba giá trị đó.
 
 (d) Để $\omega^2h^2/4 = 0{,}01$ thì cần $\omega h = 0{,}2$, nên $h = 0{,}2/0{,}6970 = 0{,}287$ fs. Các mô phỏng nước thường giữ cố định độ dài của liên kết này, để bước được quyết định bởi một chuyển động chậm hơn.
+:::
+
+## Quỹ đạo
+
+::: answer exr:ham-lrl
+(c) $\mathbf{A} = (GMe, 0)$. (d) $r = (\ell^2/GM)/(1 + e\cos\phi)$, một elip nhận Mặt Trời làm một tiêu điểm.
+:::
+
+::: hint exr:ham-lrl
+Ở câu (b), viết $\dot r = (q_xp_x + q_yp_y)/r$, quy mọi số hạng về mẫu $r^3$, rồi dùng $q_x^2 + q_y^2 = r^2$.
+:::
+
+::: solution exr:ham-lrl
+(a) Theo quy tắc đạo hàm của tích, $\dot \ell = \dot q_xp_y + q_x\dot p_y - \dot q_yp_x - q_y\dot p_x$. Thay các phương trình chuyển động vào. Các số hạng $p_xp_y$ triệt tiêu nhau, các số hạng $GMq_xq_y/r^3$ cũng vậy. Do đó $\dot \ell = 0$.
+
+(b) Vì $\ell$ không đổi, số hạng thứ nhất của $A_x$ có đạo hàm $\dot p_y\ell = -GMq_y(q_xp_y - q_yp_x)/r^3$. Số hạng thứ hai $GMq_x/r$ có đạo hàm $GM(p_x/r - q_x\dot r/r^2)$. Với $\dot r = (q_xp_x + q_yp_y)/r$, đạo hàm này bằng $GM\bigl(p_xr^2 - q_x^2p_x - q_xq_yp_y\bigr)/r^3$.
+
+Lấy đạo hàm thứ nhất trừ đạo hàm thứ hai. Các số hạng $q_xq_yp_y$ triệt tiêu, và phần còn lại là $-GMp_x(r^2 - q_x^2 - q_y^2)/r^3$. Biểu thức trong ngoặc bằng 0, nên $dA_x/dt = 0$.
+
+(c) Ở đây $\ell = a(1 - e)v$. Do đó $A_x = v\ell - GM = a(1 - e)v^2 - GM$. Giá trị $v^2$ đã cho làm $a(1 - e)v^2 = GM(1 + e)$, nên $A_x = GMe$. Mỗi số hạng của $A_y$ đều chứa $p_x = 0$ hoặc $q_y = 0$, nên $A_y = 0$. Vectơ hướng dọc theo $\mathbf{q}$, tới điểm cận nhật, và có độ dài $GMe$.
+
+(d) $\mathbf{A} \cdot \mathbf{q} = \ell(q_xp_y - q_yp_x) - GM(q_x^2 + q_y^2)/r = \ell^2 - GMr$. Vế trái cũng bằng $GMe\,r\cos\phi$. Vậy $r(GM + GMe\cos\phi) = \ell^2$, và ta được phương trình quỹ đạo. Giá trị nhỏ nhất của $r$ đạt tại $\phi = 0$, nên $\mathbf{A}$ hướng tới điểm cận nhật.
+:::
+
+::: answer exr:ham-earth-step
+(a) $C = 61{,}33$ rad. (b) $-6{,}13 \times 10^{-5}$ rad mỗi vòng. (c) Khoảng 35 600 bước mỗi năm. (d) Chỉ phụ thuộc vào hình dạng.
+:::
+
+::: solution exr:ham-earth-step
+(a) $C = 3{,}7432 \times 10^{-3} \times 128^2 = 61{,}33$ rad. Các hàng với 32 và 64 bước cho 59,80 và 61,62, nên quy luật $C/n^2$ chỉ đúng tốt từ khoảng 64 bước trở lên.
+
+(b) $61{,}33/1000^2 = 6{,}13 \times 10^{-5}$ rad mỗi vòng, theo chiều lùi. Con số đó bằng 0,0035 độ.
+
+(c) Một thế kỉ có 100 vòng quỹ đạo của Trái Đất. Một giây cung mỗi thế kỉ là $4{,}848 \times 10^{-6}/100 = 4{,}848 \times 10^{-8}$ rad mỗi vòng. Vậy $n^2 \ge 61{,}33/(4{,}848 \times 10^{-8}) = 1{,}265 \times 10^9$, và $n \ge 35\,567$. Cần khoảng 35 600 bước mỗi năm.
+
+(d) Đo độ dài theo đơn vị $a$ và thời gian theo đơn vị chu kì. Khi đó mọi quỹ đạo có cùng $e$ tuân theo cùng các phương trình, và cùng một số bước mỗi vòng gây ra cùng một sai số. Do đó $C$ chỉ phụ thuộc vào $e$. Nó bằng 61,33 với Trái Đất, có $e = 0{,}0167$, và 71,32 với Sao Thuỷ, có $e = 0{,}2056$.
+:::
+
+::: answer exr:ham-adaptive-cost
+(a) $1{,}0 \times 10^{-7}$ mỗi vòng, nên sau khoảng 58 000 vòng. (b) 16,2, bậc 2. (c) 65. (d) Bước cố định, hoặc một bước thay đổi theo cách khả nghịch.
+:::
+
+::: solution exr:ham-adaptive-cost
+(a) Sai số của bước theo $r$ là $9{,}99 \times 10^{-5}$ sau 1000 vòng. Nó tăng khoảng $1{,}0 \times 10^{-7}$ mỗi vòng. Nó đạt tới mức $5{,}76 \times 10^{-3}$ của bước cố định sau $5{,}76 \times 10^{-3}/(9{,}99 \times 10^{-8}) \approx 58\,000$ vòng. Số vòng đó gấp bốn lần so với khi dùng 1000 bước. Bước ngắn hơn làm điểm giao đến muộn hơn, nhưng không xoá được nó.
+
+(b) $9{,}33 \times 10^{-2}/5{,}76 \times 10^{-3} = 16{,}2$. Bước ngắn đi 4 lần và sai số nhỏ đi 16 lần, đúng như một phương pháp bậc 2.
+
+(c) Mức tăng mỗi vòng giảm từ $6{,}52 \times 10^{-6}$ xuống $9{,}99 \times 10^{-8}$, tức 65 lần. Con số này gần với $4^3 = 64$.
+
+(d) Với 4000 bước mỗi vòng, bước theo $r$ trôi khoảng $1{,}0 \times 10^{-7} \times 10^6 = 0{,}1$ sau một triệu vòng. Bước cố định vẫn ở mức $5{,}76 \times 10^{-3}$, nhỏ hơn 17 lần. Bước cố định thắng. Tốt hơn nữa là một bước thay đổi nhưng vẫn giữ phương pháp khả nghịch, như ở cuối @sec:ham-orbits. Bước ấy ngắn ở điểm cận nhật và vẫn giữ một hàm Hamilton bóng.
+:::
+
+## Đảo ngược thời gian
+
+::: answer exr:ham-reverse-euler
+(a) $(1 + h^2)$ nhân với ma trận đơn vị. (b) Tích là $\begin{pmatrix} 1 - h^2 + h^4 & -h^3 \\ -h^3 & 1 + h^2 \end{pmatrix}$, không phải ma trận đơn vị.
+:::
+
+::: solution exr:ham-reverse-euler
+(a) $E(-h)E(h) = \begin{pmatrix} 1 & -h \\ h & 1 \end{pmatrix}\begin{pmatrix} 1 & h \\ -h & 1 \end{pmatrix} = \begin{pmatrix} 1 + h^2 & 0 \\ 0 & 1 + h^2 \end{pmatrix}$. Một bước tới và một bước lui nhân cả $q$ lẫn $p$ với $1 + h^2$. Vì thế trạng thái kết thúc xa gốc toạ độ gấp $1 + h^2$ lần.
+
+(b) Trên dao động tử, phương pháp Euler symplectic có ma trận $S(h) = \begin{pmatrix} 1 - h^2 & h \\ -h & 1 \end{pmatrix}$. Nhân $S(-h)S(h)$. Kết quả có $1 - h^2 + h^4$ và $1 + h^2$ trên đường chéo, và $-h^3$ ở ngoài đường chéo. Với $h = 0{,}5$, xuất phát từ $(1, 0)$, lần chạy dừng ở $(0{,}8125, -0{,}125)$.
+
+(c) Cú hích và bước trôi cho $p' = p + h\,a(q)$ và $q' = q + h\,p'$. Bước trôi với $-h$ cho $q' - h\,p' = q$. Sau đó cú hích với $-h$ cho $p' - h\,a(q) = p$. Mỗi giai đoạn hoàn tác giai đoạn cuối cùng trước nó, theo thứ tự ngược lại. Ta không dùng tính chất nào của $a$, nên điều này đúng với mọi hệ.
+
+(d) Cú hích và bước trôi với $h/2$ cho $p_1 = p + \tfrac{h}{2}a(q)$ và $q_1 = q + \tfrac{h}{2}p_1$. Bước trôi với $h/2$ cho $q + h\,p_1$. Cú hích với $h/2$ cho $p_1 + \tfrac{h}{2}a(q + h\,p_1)$. Đó chính là ba dòng của @eq:ham-leapfrog: nửa cú hích, một bước trôi trọn vẹn và nửa cú hích. Vậy phương pháp nhảy cóc là Euler symplectic trong nửa bước, tiếp theo là phép đảo của nó trong nửa bước.
+:::
+
+::: answer exr:ham-rk4-return
+(a) $4{,}4 \times 10^{-5}$ với $T = 10$ và $4{,}4 \times 10^{-3}$ với $T = 1000$. (b) Lần chạy tới $T = 10$ khớp về độ lớn; lần chạy tới $T = 1000$ trượt xa gấp 130 lần.
+:::
+
+::: solution exr:ham-rk4-return
+(a) Với $h = 0{,}2$, $|R(0{,}2i)|^2 = 1 - 8{,}889 \times 10^{-7} + 4{,}4 \times 10^{-9} = 1 - 8{,}844 \times 10^{-7}$. Một lần chạy tới $T = 10$ rồi về gồm 50 cặp bước. Nó nhân trạng thái với $(1 - 8{,}844 \times 10^{-7})^{50} = 0{,}999956$, nên điểm cuối cách điểm đầu $4{,}4 \times 10^{-5}$. Một lần chạy tới $T = 1000$ gồm 5000 cặp bước. Thừa số là 0,995588, và điểm cuối cách điểm đầu $4{,}4 \times 10^{-3}$.
+
+(b) Với $T = 10$, con lắc trượt $8{,}7 \times 10^{-5}$, cùng cỡ. Với $T = 1000$, nó trượt 0,59, xa gấp khoảng 130 lần so với dao động tử.
+
+(c) $R(-ih)R(ih) = |R(ih)|^2$ là một số thực dương. Vì thế một lần chạy tới rồi lui chỉ nhân trạng thái của dao động tử với một số, chứ không làm nó quay. Chu kì của dao động tử không phụ thuộc vào biên độ. Chu kì của con lắc thì phụ thuộc vào năng lượng của nó. RK4 làm thay đổi năng lượng ấy trên đường đi, nên lượt về đi với một nhịp khác. Phần pha mất đi trên đường đi không được lấy lại, và điểm cuối nằm lệch dọc theo đường cong đi qua điểm đầu.
+:::
+
+## Bài thực hành
+
+::: answer exr:ham-lab-series
+(a) 2,0025 s và 2,0397 s, thiếu 2,2 và 0,36 phần trăm. (b) 0,40 rad, tức 22,9 độ.
+:::
+
+::: solution exr:ham-lab-series
+(a) $T_0 = 2\pi\sqrt{0{,}75/9{,}81} = 1{,}7373$ s, và $\theta_0 = 1{,}5629$ rad. Số hạng thứ hai là $\theta_0^2/16 = 0{,}1527$, nên hai số hạng cho $1{,}1527 \times 1{,}7373 = 2{,}0025$ s. Số hạng thứ ba là $11\theta_0^4/3072 = 0{,}0214$, và ba số hạng cho 2,0397 s. Phương pháp nhảy cóc cho 2,0470 s. Hai tổng thiếu 2,2 phần trăm và 0,36 phần trăm.
+
+(b) Công thức cho dao động nhỏ thiếu 1 phần trăm khi $\theta_0^2/16 = 0{,}01$. Khi đó $\theta_0 = 0{,}40$ rad, tức 22,9 độ. Chu kì chính xác cho 22,8 độ.
+
+(c) Ở 90 độ, chuỗi cần nhiều số hạng. Ngay cả với ba số hạng, nó vẫn thiếu 7 ms, gấp chín lần độ phân tán 0,82 ms giữa chu kì đo được và chu kì của phương pháp nhảy cóc. Gần 180 độ, chu kì tăng không giới hạn, và chuỗi không dùng được nữa. Phương pháp nhảy cóc với $h = 0{,}001$ cho chu kì ở mọi biên độ, chính xác tới khoảng $4 \times 10^{-8}$ giá trị của nó.
+:::
+
+::: answer exr:ham-lab-size
+(a) 2,5 mm. (b) 0,17 phần trăm, tức 3,4 ms. (c) Nó bằng 22 lần sai số chuẩn, nên sẽ lộ ra.
+:::
+
+::: solution exr:ham-lab-size
+(a) $I/(mL) = b^2/(12L) = 0{,}15^2/(12 \times 0{,}75) = 0{,}0025$ m, tức 2,5 mm.
+
+(b) Chu kì tỉ lệ với $\sqrt L$. Vì thế một phần chiều dài nhỏ tăng thêm $\Delta L$ làm chu kì dài thêm một phần $\Delta L/(2L) = 0{,}0025/1{,}5 = 0{,}0017$. Một chu kì 2,047 s dài thêm 3,4 ms.
+
+(c) $3{,}4/0{,}15 \approx 22$. Mọi chu kì đo được sẽ dài hơn chu kì của phương pháp nhảy cóc khoảng 3,4 ms. Khi đó hiệu trung bình cách 0 tới 22 lần sai số chuẩn, nên nó sẽ lộ ra.
+
+(d) Dùng chiều dài $L + I/(mL)$ trong $\omega_0 = \sqrt{g/L}$. Hoặc tìm chiều dài hiệu dụng từ chính bản ghi, bằng cách chọn chiều dài làm hiệu trung bình bằng 0.
 :::

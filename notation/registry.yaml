@@ -107,6 +107,9 @@ symbols:
     concept: elementary-charge
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the eccentricity of an orbit'
       # S15 Energy, Momentum and Rotation, chapter 7
       - scope: S15/07-momentum-is-conserved
         meaning: 'the coefficient of restitution, the speed of separation over the speed of approach, with no unit'
@@ -251,6 +254,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the factor in the step $\eta r^{3/2}$ that changes along an orbit'
       # F5 chapter 3, Roots and minima
       - scope: F5/03-roots-and-minima
         meaning: '$\kappa a$ in a finite well'
@@ -2169,6 +2175,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the constant in the turn $C/n^2$ of the perihelion per orbit'
       # E3 chapter 10, Diffraction
       - scope: E3/10-diffraction
         meaning: 'the Fresnel integral of the cosine'
@@ -2352,6 +2361,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the length of the pendulum, from the hook to the centre of the phone'
       # S15 Energy, Momentum and Rotation, chapter 9
       - scope: S15/09-torque-and-balance
         meaning: 'the length of a ladder, in m'
@@ -2764,6 +2776,9 @@ symbols:
     concept: lc-circuit
     volume: E1
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: '$\sqrt{g/L}$, the angular frequency of small swings'
       - scope: M2
         meaning: the natural angular frequency
       # F4 chapter 4, The Dirac delta
@@ -5343,6 +5358,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the angular momentum of a planet per unit mass'
       # M3 Analytical Mechanics, chapter 5
       - scope: M3/05-central-forces-and-scattering
         meaning: 'the length of $\boldsymbol{\ell}$, $\mu r^2\dot\phi$'
@@ -6895,6 +6913,9 @@ symbols:
     meaning: the heat flux density
     volume: F3
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the position of a planet'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the column of the lean and the steer
@@ -9229,6 +9250,10 @@ symbols:
     macro: '\mathbf{p}'
     meaning: 'the momentum of the photon before the collision'
     volume: Q1
+    local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the momentum of a planet per unit mass'
   - latex: '\mathbf{p}'''
     macro: '\mathbf{p}'''
     meaning: 'the momentum of the photon after the collision'
@@ -9688,6 +9713,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the acceleration of gravity'
       # S15 Energy, Momentum and Rotation, chapter 8
       - scope: S15/08-centre-of-mass-motion
         meaning: 'the acceleration of free fall, in metres per second squared (m/s²)'
@@ -11931,6 +11959,10 @@ symbols:
     macro: '\mathbf{A}'
     meaning: 'the Runge-Lenz vector'
     volume: M3
+    local:
+      # F5 chapter 7, Hamiltonian integrators
+      - scope: F5/07-hamiltonian-integrators
+        meaning: 'the Laplace-Runge-Lenz vector, pointing to the perihelion'
   # M3 Analytical Mechanics, chapter 5
   - latex: '\boldsymbol{\ell}'
     macro: '\boldsymbol{\ell}'

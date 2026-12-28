@@ -1,0 +1,11 @@
+key: levesque1993
+type: article
+authors: [Dominique Levesque, Loup Verlet]
+title: "Molecular dynamics and time reversibility"
+journal: Journal of Statistical Physics
+volume: 72
+year: 1993
+pages: "519-537"
+doi: 10.1007/BF01048022
+open: false
+note: "They run the leapfrog in integer arithmetic, so that every step can be undone exactly. A chaotic system of many particles then returns to its starting state bit for bit. F5 Chapter 7 cites it for exact reversibility."
