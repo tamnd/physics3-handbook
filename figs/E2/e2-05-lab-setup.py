@@ -37,7 +37,7 @@ def lab_setup(c):
     ph.wire(c, [(1.3, ym), p["-"]])
     ph.junction(c, (xn, ym))
     # C and R_p over the top
-    yc, yr = 2.3, 2.8
+    yc, yr = 2.3, 2.9
     ph.wire(c, [(xn, ym), (xn, yr), (2.25, yr)])
     ph.resistor(c, (2.25, yr), (3.05, yr), r"1\ \mathrm{M}\Omega", size=0.55, side=1)
     ph.wire(c, [(3.05, yr), (xo, yr), (xo, 1.5)])
@@ -59,15 +59,15 @@ def lab_setup(c):
     ground(c, p["bot"])
     # the divider and its capacitor
     xd, yn = 1.2, 0.9
-    terminal(c, (xd, 1.5))
-    c.label((xd, 1.5), r"5\mathrm{V}", pos="left", size="footnotesize", gap=4)
-    ph.resistor(c, (xd, 1.45), (xd, 1.0), r"10\ \mathrm{k}\Omega", size=0.35, side=-1)
-    ph.wire(c, [(xd, 1.0), (xd, 0.85)])
+    terminal(c, (xd, 1.4))
+    c.label((xd, 1.4), r"5\mathrm{V}", pos="left", size="footnotesize", gap=4)
+    ph.resistor(c, (xd, 1.35), (xd, 0.97), r"10\ \mathrm{k}\Omega", size=0.35, side=-1)
+    ph.wire(c, [(xd, 0.97), (xd, 0.85)])
     ph.junction(c, (xd, yn))
     ph.resistor(c, (xd, 0.85), (xd, 0.4), r"10\ \mathrm{k}\Omega", size=0.35, side=-1)
     ground(c, (xd, 0.4))
     ph.wire(c, [(xd, yn), (0.55, yn), (0.55, 0.78)])
-    ph.capacitor(c, (0.55, 0.78), (0.55, 0.52), r"100\ \mathrm{nF}", side=1)
+    ph.capacitor(c, (0.55, 0.78), (0.55, 0.52), r"100\ \mathrm{nF}", side=-1)
     ground(c, (0.55, 0.52))
     ph.wire(c, [(xd, yn), (1.95, yn), (1.95, yp), p["+"]])
     c.label((1.95, yn), r"V_\mathrm{ref}", pos="below right", size="footnotesize", gap=2)

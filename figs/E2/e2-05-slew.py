@@ -50,4 +50,5 @@ def slew(c):
             width=style.CTRL)
     c.path([f(t, v) for t, v in OUT], color="accent", width=style.CURVE)
     c.label(f(2.5, VP), r"\mathrm{asked}", pos="above", size="footnotesize", gap=2)
-    c.label(f(7.6, -PEAK), r"\mathrm{output}", pos="below", size="footnotesize", gap=3, color="accent")
+    t_, v_ = min(OUT, key=lambda pt: abs(pt[0] - 10.5))         # on the rising ramp, clear of the dashed sine
+    c.label(f(t_, v_), r"\mathrm{output}", pos="below right", size="footnotesize", gap=3, color="accent")

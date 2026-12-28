@@ -46,7 +46,7 @@ def active_filters(a, b):
     xn, xo = 1.3, 2.7
     ph.wire(a, [(1.05, ym), p["-"]])
     ph.junction(a, (xn, ym))
-    yr, yc = 1.4, 1.9
+    yr, yc = 1.4, 2.0
     ph.wire(a, [(xn, ym), (xn, yr), (1.6, yr)])
     ph.resistor(a, (1.6, yr), (2.4, yr), r"R_\mathrm{f}", size=0.5, side=1)
     ph.wire(a, [(2.4, yr), (xo, yr), (xo, 0.75)])

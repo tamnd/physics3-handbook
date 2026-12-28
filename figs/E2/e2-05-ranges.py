@@ -38,7 +38,7 @@ def panel(c, vdd):
     for y, name in ((0.0, "0"), (top, rf"{vdd:g}\ \mathrm{{V}}")):
         c.path([(-0.1, y), (2.2, y)], color="ink", width=style.CTRL)
         c.label((-0.1, y), name, pos="left", size="footnotesize", gap=3)
-    for x0, name in ((0.25, "MCP6002"), (1.3, "OPA2134")):
+    for x0, name in ((0.25, r"\mathrm{MCP6002}"), (1.3, r"\mathrm{OPA2134}")):
         c.label((x0 + W, -0.3 * SCALE - 0.02), name, pos="below", size="footnotesize", gap=3)
     if vdd <= 6.0:
         bar(c, 0.25, MCP_IN[0], vdd + MCP_IN[1], False)
