@@ -1,0 +1,28 @@
+code: F6
+title: Data Analysis for Physicists
+description: >-
+  Many results of modern physics are statistical arguments: a peak in a spectrum of masses, a chirp hidden in the noise of a detector, two values of the Hubble constant that do not agree. This volume teaches the methods behind such claims, and you use them on real, open data from the first page. You start from the probability of a count and the efficiency of a selection, write the likelihood of a data set and find its maximum, and fit models that are not straight lines. Then you learn Bayesian inference with priors and posteriors, sample a posterior in many dimensions with Markov chain Monte Carlo, and give the error of every Monte Carlo number. The third part is about discoveries: tests and p-values, the meaning of five sigma, nuisance parameters and upper limits, the look-elsewhere effect and the comparison of models. The last part finds periods in uneven data and a known waveform in noise, unfolds a smeared spectrum, combines results and measures their tensions, and keeps an analysis blind and reproducible. You write every analysis in Go and test it on simulated data with a known answer before you run it on the real data. At the end you find the Higgs boson in the four-lepton events of the CMS open data, with its mass, its uncertainty and its significance, and you compare them with the published values.
+slug: data-analysis-for-physicists
+level: undergraduate
+year: 2
+budget: 390  # the first budget of docs/plan/volumes/F6.md, section 2.4: 352 pages of chapters and 38 of apparatus
+prerequisites: [F2, F5]
+math3: [P2]
+units: SI
+status: draft
+# lean_lib: F6 waits until physics3-lean exports its ties of Physics3.F6 to lean/book.json.
+chapters:
+  - 01-probability-for-data
+  - 02-likelihood
+  - 03-fitting-nonlinear-models
+  - 04-bayesian-inference
+  - 05-markov-chain-monte-carlo
+  - 06-monte-carlo-errors
+  - 07-hypothesis-tests
+  - 08-nuisance-parameters
+  - 09-look-elsewhere-effect
+  - 10-model-comparison
+  - 11-signals-in-time
+  - 12-unfolding
+  - 13-combining-results
+  - 14-blind-analysis
