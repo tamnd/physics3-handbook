@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Q2 chapter 8, "The hydrogen atom", part 2 (en, vi) (Part of #113), which completes the chapter. Pictures of an atom: a cut with its $n - 1$ borders, a cloud of dots and a surface, and what each of them hides. Mean values: a small stretch of the wave gives $\langle U\rangle = -2\langle T\rangle$, and the kinetic energy splits into a part in and out and a part around. Relatives: hydrogen, He⁺, positronium and hydrogen with a muon have the same cloud on different scales, and size times energy is $\qty{0.72}{eV.nm}$ for all pairs of charges $\pm e$. Momentum: the density $(1 + q^2)^{-4}$ beside the counts of Lohmann and Weigold. A data lab finds the first levels of hydrogen and deuterium from measured lines, and a gap of about one part in $10^5$ is left for Chapter 11. Eight misconceptions, 9 more exercises (25 in all), 12 figures, the moving figure `hyd-dots`, the concept `atomic-orbital`, and the data sets `lohmann1981` and `nist-d-lines`.
+
 ## [0.1.30] - 2026-12-29
 
 ### Added

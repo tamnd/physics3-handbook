@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the momentum in units of $\hbar/a$'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the position, or the angle of the pendulum'
@@ -57,6 +60,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'a large momentum in units of $\hbar/a$'
       # F6 chapter 3, Fitting nonlinear models
       - scope: F6/03-fitting-nonlinear-models
         meaning: 'the quality factor $f_0/\Gamma$'
@@ -527,6 +533,9 @@ symbols:
     concept: electric-potential-energy
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the potential energy'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the potential energy of the particle'
@@ -930,6 +939,9 @@ symbols:
     meaning: a period
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the kinetic energy'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the temperature of a gas'
@@ -1310,7 +1322,7 @@ symbols:
     local:
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
-        meaning: 'the root of $\alpha$'
+        meaning: 'the root of $\alpha$; elsewhere a random number'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the width of a spot at half height'
@@ -1510,6 +1522,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the number of the lower level of a line'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'the mass of a particle; elsewhere the number of a value of $L_z$'
@@ -1876,7 +1891,7 @@ symbols:
     local:
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
-        meaning: 'a coefficient of a series'
+        meaning: 'the speed of light; in an exercise a coefficient of a series'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: '$1 - h^2/4$, the factor of $q^2$ in the shadow of the oscillator'
@@ -2238,6 +2253,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'a constant of a potential energy'
       # F5 chapter 7, Hamiltonian integrators
       - scope: F5/07-hamiltonian-integrators
         meaning: 'the constant in the turn $C/n^2$ of the perihelion per orbit'
@@ -2977,7 +2995,7 @@ symbols:
         meaning: 'the length of an arc, in m'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
-        meaning: 'the power of the distance in another law of attraction'
+        meaning: 'the power of the distance in another law of attraction; elsewhere a small stretch'
       # Q2 chapter 7, Three dimensions and angular momentum
       - scope: Q2/07-three-dimensions-and-angular-momentum
         meaning: 'a small step to the side; in the lab, the amount by which a bond gets longer'
@@ -3196,6 +3214,9 @@ symbols:
     concept: impedance
     volume: E1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the charge of the nucleus in units of $e$'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'the charge number of the nucleus'
@@ -3772,6 +3793,9 @@ symbols:
     meaning: 'the pressure of the air ahead of the shock'
     volume: F1
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the momentum of an electron of the beam'
       # Q2 chapter 1, The wave function and its meaning
       - scope: Q2/01-the-wave-function
         meaning: 'the part of the electrons in the dark strip if the counts of the slits add'
@@ -4341,6 +4365,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the angle by which one detector is turned around the beam'
       # Q2 chapter 6, Commutators and uncertainty
       - scope: Q2/06-commutators-and-uncertainty
         meaning: 'the angle between the two components of a photon'
@@ -5252,6 +5279,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the speed of the electron, as the root of the mean square'
       # S15 Energy, Momentum and Rotation, chapter 10
       - scope: S15/10-turning-motion
         meaning: 'the speed of a point of a turning body, in m/s'
@@ -7027,7 +7057,7 @@ symbols:
         meaning: 'the angular acceleration, in rad/s²'
       # Q2 chapter 8, The hydrogen atom
       - scope: Q2/08-the-hydrogen-atom
-        meaning: 'the constant of a bell'
+        meaning: 'the fine-structure constant; in an exercise the constant of a bell'
       # Q1 chapter 13, The Schrödinger equation, a first look
       - scope: Q1/13-schrodinger-equation
         meaning: 'a phase angle'
@@ -7372,6 +7402,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the wave function of the momentum'
       # Q2 chapter 5, The formalism
       - scope: Q2/05-the-formalism
         meaning: 'the wave function in momentum space'
@@ -8806,10 +8839,18 @@ symbols:
     macro: 'R_\mathrm{H}'
     meaning: 'the Rydberg constant of hydrogen, from the lines'
     volume: Q1
+    local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the Rydberg constant of hydrogen'
   - latex: 'T_n'
     macro: 'T_n'
     meaning: 'the term of the level $n$, a wave number'
     volume: Q1
+    local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the depth of the level $n$ as a wave number'
   - latex: 'r_n'
     macro: 'r_n'
     meaning: 'the radius of the orbit $n$'
@@ -8877,10 +8918,18 @@ symbols:
     macro: 'R_M'
     meaning: 'the Rydberg constant for a nucleus of mass $M$'
     volume: Q1
+  - latex: 'G_m'
+    macro: 'G_m'
+    meaning: 'the gap between the measured and the calculated depth of the level $m$'
+    volume: Q2
   - latex: 'R_\mathrm{D}'
     macro: 'R_\mathrm{D}'
     meaning: 'the Rydberg constant of deuterium'
     volume: Q1
+    local:
+      # Q2 chapter 8, The hydrogen atom
+      - scope: Q2/08-the-hydrogen-atom
+        meaning: 'the Rydberg constant of deuterium'
   - latex: 'R_\mathrm{He}'
     macro: 'R_\mathrm{He}'
     meaning: 'the Rydberg constant of ionized helium'
