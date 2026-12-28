@@ -119,5 +119,5 @@ So for a smooth periodic integrand over a full period, use the trapezoid rule an
 ::: check chk:qdr-romberg
 1. The trapezoid rule gives 1.896119 with 4 panels and 1.974232 with 8 panels for $\int_0^\pi \sin x\,\mathrm{d}x$. Compute $T_{3,1}$ by @eq:qdr-romberg, and compare with the table.
 2. Why is the entry $T_{1,1}$ of Romberg's table exact for every cubic?
-3. The trapezoid rule for $\int_0^{2\pi} \cos^2\theta\,\mathrm{d}\theta$ with 4 panels uses the values at 0, $\pi/2$, $\pi$ and $3\pi/2$, and $2\pi$. Compute it, and compare with the exact value $\pi$.
+3. The trapezoid rule for $\int_0^{2\pi} \cos^2\theta\,\mathrm{d}\theta$ with 4 panels uses the values at 0, $\pi/2$, $\pi$, $3\pi/2$ and $2\pi$. Compute it, and compare with the exact value $\pi$.
 :::

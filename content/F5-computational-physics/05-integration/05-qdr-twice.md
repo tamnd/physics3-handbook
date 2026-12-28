@@ -52,7 +52,7 @@ The position is $\Delta t$ times the sum of the velocities. The error $e_i$ ente
 
 $$ \sigma_x = \sigma\sqrt{\frac{\Delta t\, t^3}{3}}. $$ {#eq:qdr-noise-x}
 
-These two formulas need independent errors. A sensor that filters its readings makes neighbouring errors correlated, and then the factors change [@woodman2007].
+Woodman derives @eq:qdr-offset-drift and @eq:qdr-noise-x in the same way for the accelerometers of a navigator [@woodman2007]. The formulas need independent errors. A sensor that filters its readings makes neighbouring errors correlated, and then the factors change.
 
 ## An hour at rest
 
@@ -93,7 +93,7 @@ The residual offset wins when the motion lasts longer than the rest that measure
 
 ## Integration smooths
 
-The derivative of noisy data is noisier than the data (@sec:drv-noisy-data). The integral is the other way round. Each step adds one reading times $\Delta t$, and the random errors partly cancel in the sum. Over the 0.75 s of the phone's slide, the noise of 0.0314 m/s² in each reading leaves $\sigma_v = 0.0027$ m/s and $\sigma_x = 0.0012$ m. The phone reaches 1.18 m/s and slides 0.36 m. So the noise is 0.2 percent of the speed and 0.3 percent of the distance. Each reading carries noise of 0.2 percent of the push's peak and 1.3 percent of the friction. What spoils an integral is the error that does not average out: the offset.
+The derivative of noisy data is noisier than the data (@sec:drv-noisy-data). The integral is the other way round. Each step adds one reading times $\Delta t$, and the random errors partly cancel in the sum. Over the 0.75 s of the phone's motion, the noise of 0.0314 m/s² in each reading leaves $\sigma_v = 0.0027$ m/s and $\sigma_x = 0.0012$ m. The phone reaches 1.18 m/s and moves 0.36 m. So the noise is 0.2 percent of the speed and 0.3 percent of the distance. Each reading carries noise of 0.2 percent of the push's peak and 1.3 percent of the friction. What spoils an integral is the error that does not average out: the offset.
 
 ::: check chk:qdr-twice
 1. An accelerometer has the offset 0.01 m/s². After how long has the position drifted by 1 m? By 1 km?

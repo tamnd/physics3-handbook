@@ -5,7 +5,7 @@ title: "Lab: how far did the phone move?"
 In the lab of @sec:drv-phone-lab, a finger pushed a phone across a table, and its accelerometer recorded the push, the slide and the stop. That lab found the speed at the start of the slide from the friction. It could not say how far the phone moved during the push. This lab integrates the whole record twice. It answers the question of the chapter: how far did the phone move, by its own accelerometer and nothing else?
 
 ::: lab lab:qdr-phone-push (The distance of a pushed phone) {kind=home kit=phone}
-*Goal.* Find the distance that a phone slides after a push from its own record of acceleration, with an uncertainty. Compare it with the distance on a ruler.
+*Goal.* Find the distance that a phone moves during and after a push from its own record of acceleration, with an uncertainty. Compare it with the distance on a ruler.
 
 *Kit.* A phone with the free app phyphox. A smooth, level table at least 1 m long. Masking tape, a pencil, and a ruler or a tape measure. A computer to read the file that phyphox exports.
 
@@ -95,7 +95,7 @@ The third integral uses only the window from 0.95 s to 1.70 s, from rest to rest
 $$ x = 0.3627\ \mathrm{m}. $$
 
 ::: figure fig:qdr-lab {fig=f5-05-lab width=1}
-Simulated readings of a phone pushed across a table, from the data set phone-push, integrated twice by the trapezoid rule. (a) The acceleration after the offset of 0.0163 m/s² is subtracted. (b) The velocity over the whole record, with the offset left in (grey) and subtracted (black). (c) The position, the same way, and from the window between 0.95 s and 1.70 s only (accent). The bar at the right marks the ruler, $0.363 \pm 0.002$ m.
+Simulated readings of a phone pushed across a table, from the data set phone-push, integrated twice by the trapezoid rule. (a) The acceleration after the offset of 0.0163 m/s² is subtracted. (b) The velocity over the whole record, with the offset left in (grey) and subtracted (black). (c) The position, the same way, and from the window between 0.95 s and 1.70 s only (in colour). The bar at the right marks the ruler, $0.363 \pm 0.002$ m.
 :::
 
 ## The uncertainty
