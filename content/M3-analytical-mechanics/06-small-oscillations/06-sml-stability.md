@@ -10,9 +10,9 @@ So far every balance in this chapter was a minimum of $U$. The bead on a turning
 
 $$ \boldsymbol\eta(t) = \mathbf{a}\left(C\,\mathrm{e}^{\gamma t} + D\,\mathrm{e}^{-\gamma t}\right) . $$ {#eq:sml-runaway}
 
-Almost every start has $C \neq 0$. The shift then grows by a factor e in each time $1/\gamma$, until it is too large for the quadratic Lagrangian. So a balance is a [[stable-equilibrium|stable balance]] only if every $\omega^2$ is greater than zero, which means that $\mathsf{K}$ is positive. One value below zero is enough to make it unstable.
+Almost every start has $C \neq 0$. The shift then grows by a factor e in each time $1/\gamma$, until it is too large for the quadratic Lagrangian. So if every $\omega^2$ is greater than zero, which means that $\mathsf{K}$ is positive, the balance is a [[stable-equilibrium|stable balance]]. One value below zero is enough to make it unstable. A value of zero is left to the terms of higher order.
 
-The number of values below zero counts the directions in which the system can fall off the balance. It is the same in all coordinates, because $U$ falls along the same motions however they are described. The bottom of the hoop has none below $\Omega_\mathrm{c}$ and one above it. The top of the hoop has one at every rate, with $\omega^2 = -(\Omega_\mathrm{c}^2 + \Omega^2)$ from @eq:lag-hoop-omega. A value of exactly zero sits on the edge, and the terms of higher order decide.
+The number of values below zero counts the directions in which the system can fall off the balance. It is the same in all coordinates, because $U$ falls along the same motions however they are described. The bottom of the hoop has none below $\Omega_\mathrm{c}$ and one above it. The top of the hoop has one at every rate, with $\omega^2 = -(\Omega_\mathrm{c}^2 + \Omega^2)$ from @eq:lag-hoop-omega. A value of exactly zero sits on the edge between the two.
 
 ## The bead leaves the bottom
 
@@ -31,7 +31,7 @@ The tilted balances sit at $\cos\theta_\mathrm{b} = (\Omega_\mathrm{c}/\Omega)^2
 :::
 
 ::: figure fig:sml-runaway {fig=m3-06-runaway width=1}
-The bead of @ex:sml-hoop-runaway, let go \qty{1.0}{mm} from the bottom of a hoop of \qty{0.12}{m} that turns at $1.5\,\Omega_\mathrm{c}$. (a) The first \qty{0.55}{s}. The cosh of the quadratic Lagrangian (dashed) and the full motion agree within 1 percent up to about \qty{0.3}{rad}. Then the full motion falls behind. (b) The full motion over \qty{3}{s}. With no friction the bead swings past the tilted balance at $63.6^\circ$ (dashed) to $96^\circ$, and comes back to where it started every \qty{1.38}{s}.
+The bead of @ex:sml-hoop-runaway, let go \qty{1.0}{mm} from the bottom of a hoop of \qty{0.12}{m} that turns at $1.5\,\Omega_\mathrm{c}$. (a) The first \qty{0.55}{s}. The cosh of the quadratic Lagrangian (dashed) and the full motion agree within 1 percent up to about \qty{0.25}{rad}. Then the full motion falls behind. (b) The full motion over \qty{3}{s}. With no friction the bead swings past the tilted balance at $63.6^\circ$ (dashed) to $96^\circ$, and comes back to where it started every \qty{1.38}{s}.
 :::
 
 @fig:sml-runaway (b) shows what happens next. With no friction the bead does not stop at the tilted balance. It keeps the energy function of @sec:noe-energy, which it had at the bottom. So it swings out to $96^\circ$ and back to where it started, \qty{1.0}{mm} from the bottom. The quadratic Lagrangian about the bottom only describes the first \qty{0.4}{s}, and the one about the tilted balance only describes small swings about it. Friction would take the large swing away and leave the bead in the hollow, where it would swing at \qty{12.15}{rad/s} as it settles.

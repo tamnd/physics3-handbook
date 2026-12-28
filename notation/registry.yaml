@@ -886,7 +886,7 @@ symbols:
         meaning: 'the distance from a point of the mask to a point of the focal plane, or the radius of a pinhole'
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
-        meaning: 'the distance of a nut from the axis'
+        meaning: 'the distance of a pair of nuts from the axis'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -3168,7 +3168,7 @@ symbols:
         meaning: 'the irradiance at the centre of the pattern'
       # M3 Analytical Mechanics, chapter 6
       - scope: M3/06-small-oscillations
-        meaning: 'the moment of inertia of the bob without the nuts'
+        meaning: 'the moment of inertia of the bob and the rod without the nuts'
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -13444,5 +13444,5 @@ symbols:
     volume: M3
   - latex: 'm_\mathrm{nut}'
     macro: 'm_\mathrm{nut}'
-    meaning: 'the mass of one nut'
+    meaning: 'the mass of one locked pair of nuts'
     volume: M3

@@ -1,8 +1,8 @@
 """M3, Chapter 6, fig:sml-runaway. The bead of ex:sml-hoop-runaway: a hoop of R = 0.12 m turning at 1.5 Omega_c
 (Omega_c = 9.04 rad/s, gamma = 10.11 rad/s), the bead let go at rest 1.0 mm along the wire from the bottom
 (theta_0 = 0.0083 rad). (a) The first 0.55 s: theta_0 cosh(gamma t) (dashed) against the full motion
-theta'' = (Omega^2 cos theta - Omega_c^2) sin theta, which agree within 1 percent up to about 0.3 rad (0.29 rad
-against 0.29 at 0.42 s) and part after (0.62 against 0.65 rad at 0.50 s). (b) The full motion over 3 s in degrees:
+theta'' = (Omega^2 cos theta - Omega_c^2) sin theta, which agree within 1 percent up to about 0.25 rad (they part
+by 1 percent at 0.27 rad and 0.41 s) and part after (0.62 against 0.65 rad at 0.50 s). (b) The full motion over 3 s in degrees:
 the bead swings past the tilted balance at 63.6 degrees (dashed) to 96.4 degrees at 0.69 s and comes back to its
 start at 1.38 s."""
 
@@ -18,9 +18,10 @@ T_COSH = math.acosh(1.2 / k.TH0) / k.GAM
 _i = [i for i in range(1, len(k.RUN_TH) - 1) if k.RUN_TH[i] <= k.RUN_TH[i - 1] and k.RUN_TH[i] < k.RUN_TH[i + 1]]
 T_BACK = float(k.RUN_T[_i[0]])
 assert round(T_BACK, 2) == 1.38 and round(k.PEAK_DEG, 1) == 96.4
-assert abs(float(np.interp(0.42, k.RUN_T, k.RUN_TH)) / (k.TH0 * math.cosh(k.GAM * 0.42)) - 1) < 0.012
+assert abs(float(np.interp(0.40, k.RUN_T, k.RUN_TH)) / (k.TH0 * math.cosh(k.GAM * 0.40)) - 1) < 0.01
+assert abs(float(np.interp(0.43, k.RUN_T, k.RUN_TH)) / (k.TH0 * math.cosh(k.GAM * 0.43)) - 1) > 0.01
 ALT = ("Two graphs. (a) Angle in radians against time from 0 to 0.55 seconds. A dashed cosh curve and a solid curve "
-       "of the full motion both stay near zero, then rise steeply together after 0.3 seconds; above about 0.3 "
+       "of the full motion both stay near zero, then rise steeply together after 0.3 seconds; above about 0.25 "
        "radians the solid curve falls behind the dashed one. (b) Angle in degrees against time from 0 to 3 seconds. "
        "The solid curve rises from near zero to about 96 degrees, falls back to near zero at 1.4 seconds, and "
        "repeats, crossing a dashed flat line at 63.6 degrees.")

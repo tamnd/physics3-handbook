@@ -60,9 +60,12 @@ phbFigure("sml-co2", (function () {
         out.push(circ("body", p[0], p[1], j === 1 ? RC : RO));
         out.push(tx("lab", p[0], p[1] + 4, j === 1 ? "C" : "O"));
       });
-      out.push(tx("num", CX - BOND, CY - 32, "−<tspan class=\"it\">ε</tspan>"),
-               tx("num", CX, CY - 32, "+2<tspan class=\"it\">ε</tspan>"),
-               tx("num", CX + BOND, CY - 32, "−<tspan class=\"it\">ε</tspan>"));
+      // the charges stand above the highest place of each atom, so that no atom runs into its label
+      at.forEach(function (p, j) {
+        var top = CY - (across ? A * Math.abs(m.steps[j]) : 0) - (j === 1 ? RC : RO) - 8;
+        out.push(tx("num", p[0], top,
+                    (j === 1 ? "+2" : "−") + "<tspan class=\"it\">ε</tspan>"));
+      });
       // the dipole: a dot when it is zero, else an arrow along or across the line
       out.push(circ("dot", PX, CY, 2.2));
       var L = PS * m.p;

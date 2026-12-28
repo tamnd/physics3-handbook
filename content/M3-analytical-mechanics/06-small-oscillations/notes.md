@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Lagrange treated the small oscillations of any system of bodies in the second part of his *Méchanique analitique* [@lagrange1788, Part 2]. He wrote the shifts from a balance in the coordinates that suit the constraints and kept the terms of the lowest order. He was left with linear equations with constant factors. That is the route of @sec:sml-linearize, a century and a half before the first spectrum of a molecule.
+Lagrange treated the small oscillations of any system of bodies in the second part of his *Méchanique analitique* [@lagrange1788, Part 2]. He wrote the shifts from a balance in the coordinates that suit the constraints and kept the terms of the lowest order. He was left with linear equations with constant factors. That is the route of @sec:sml-linearize.
 :::
 
 ::: note {for=history}

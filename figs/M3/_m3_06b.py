@@ -155,15 +155,28 @@ def bounce_size(t, ratio):
 assert abs(float(bounce_size(TB0 / 2, 1.0))) < 1e-6
 assert round(float(bounce_size(TB_DET / 2, 0.98)), 2) == 0.41
 
-# the bob of the lab: k_theta, the inertia of the bob without the nuts, and two nuts of 2.5 g
-K_TH, I0, M_NUT = 3.7e-4, 4.0e-6, 2.5e-3
+# the bob of the lab: a coil 20 mm across, so k_theta = 0.325 D^2 k for steel (E/G = 2.6); a steel bob of 85 g and
+# 16 mm across; an M4 rod of 10 cm and 7.8 g; a locked pair of M4 nuts (2 x 0.8 g, 6.4 mm long) on each side
+D_COIL = 0.020
+K_TH = 0.325 * D_COIL**2 * KW
+I_BOB = 0.5 * 0.085 * 0.008**2
+I_ROD = 7.8e-3 * 0.10**2 / 12
+I0 = I_BOB + I_ROD
+M_NUT = 2 * 0.8e-3                          # the mass of one locked pair
+R_IN, R_END = 0.008 + 0.0032, 0.050 - 0.0032  # the centre of a pair wound in, and at the end of the rod
 R_TUNE = math.sqrt((K_TH / WZ**2 - I0) / (2 * M_NUT))
 R_98 = math.sqrt((K_TH / (0.98 * WZ) ** 2 - I0) / (2 * M_NUT))
 TH_MAX = math.sqrt(2 * 0.5 * KW * 0.03**2 / K_TH)
-assert round(100 * R_TUNE, 2) == 2.61 and round(1000 * (R_98 - R_TUNE), 1) == 1.1
-assert round(TH_MAX, 1) == 3.5 and round(4e-4 / (K_TH / WZ**2)) == 54
+W_IN = math.sqrt(K_TH / (I0 + 2 * M_NUT * R_IN**2))
+D_IN = (WZ**2 - W_IN**2) / 2
+assert round(K_TH, 6) == 6.5e-4 and round(I0, 7) == 9.2e-6 and round(K_TH / WZ**2, 7) == 1.3e-5
+assert round(100 * R_TUNE, 2) == 3.44 and round(1000 * (R_98 - R_TUNE), 1) == 2.4
+assert R_IN + 0.01 < R_TUNE < R_END - 0.01
+assert round(W_IN / WZ, 2) == 1.16 and round(abs(D_IN) / BETA, 1) == 4.0
+assert round(BETA**2 / (BETA**2 + D_IN**2), 2) == 0.06
+assert round(TH_MAX, 2) == 2.63 and round(math.degrees(TH_MAX)) == 151 and round(4e-4 / (K_TH / WZ**2)) == 31
 
 
 def inv_w2(r2_cm2):
-    """1/omega_theta^2 (s^2) for both nuts at r, with r^2 in cm^2."""
+    """1/omega_theta^2 (s^2) for both pairs of nuts at r, with r^2 in cm^2."""
     return (I0 + 2 * M_NUT * np.asarray(r2_cm2, dtype=float) * 1e-4) / K_TH

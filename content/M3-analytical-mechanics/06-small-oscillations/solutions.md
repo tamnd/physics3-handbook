@@ -57,7 +57,7 @@ title: Solutions
 ::: answer chk:sml-lab
 1. Far from the tuning, $\Delta \gg \beta$, and the bounce passes almost none of its energy to the turn. The bob then bounces at almost $\omega_z$. Near the tuning the bob moves in two modes at once, and a timing gives neither $\omega_z$ nor $\omega_\theta$.
 2. $\beta \approx 2\pi\omega_z/T_\mathrm{b} = 2\pi(\qty{7.07}{rad/s})/(\qty{30}{s}) = \qty{1.48}{s^-2}$.
-3. It is far from the tuning. The smallest bounce is $\Delta/\sqrt{\Delta^2 + \beta^2}$ of the first one, so half means $\Delta = \beta/\sqrt3$. The turn then gets at most three quarters of the energy, and the beat is fast. Move the nuts back to the tuning.
+3. It is off the tuning. The smallest bounce is $\Delta/\sqrt{\Delta^2 + \beta^2}$ of the first one, so half means $\Delta = \beta/\sqrt3$. The turn then gets at most three quarters of the energy, and the beat is fast. Move the nuts back to the tuning.
 :::
 
 ## Exercises

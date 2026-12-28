@@ -19,7 +19,7 @@ title: Summary
 - The bend at \qty{667}{cm^-1} sits a little above the peak of the emission of the ground at \qty{288}{K}, near \qty{565}{cm^-1}. The band from 600 to \qty{750}{cm^-1} holds \qty{15.6}{\%} of that emission.
 - A symmetry of $U$ along a column $\mathbf{a}$ gives $\mathsf{K}\mathbf{a} = \mathbf{0}$, a zero mode. Its normal coordinate $\zeta_0$ is cyclic and drifts at a steady rate, and its momentum is the total momentum or the angular momentum.
 - A pendulum on a free cart has $\omega^2 = (g/l)(1 + m/M)$ besides $\omega = 0$. With \qty{0.50}{kg}, \qty{0.20}{kg} and \qty{0.50}{m} the swing is at \qty{5.24}{rad/s}. A flick of the cart puts the share $M/(M + m)$ of its energy, here 71.4 percent, into the drift.
-- A balance is stable only if every $\omega^2$ is greater than zero. A value $\omega^2 = -\gamma^2$ makes the shift grow as $\mathrm{e}^{\gamma t}$, and the number of such values counts the directions of fall.
+- A balance is stable if every $\omega^2$ is greater than zero, and one value below zero makes it unstable. A value of zero is left to the terms of higher order. A value $\omega^2 = -\gamma^2$ makes the shift grow as $\mathrm{e}^{\gamma t}$, and the number of such values counts the directions of fall.
 - At the bottom of a hoop turning at $1.5\,\Omega_\mathrm{c}$, $\gamma = 1.118\,\Omega_\mathrm{c}$. On a hoop of \qty{0.12}{m} a shift of \qty{1.0}{mm} reaches \qty{0.2}{rad} in \qty{0.38}{s}. The tilted balances at $63.6^\circ$ swing at \qty{12.15}{rad/s}.
 - Near a fork with a mirror symmetry, $\omega^2 = \Omega_\mathrm{c}^2 - \Omega^2$ at the bottom and $\omega^2 \approx 2(\Omega^2 - \Omega_\mathrm{c}^2)$ at the new balances. At the fork the potential is quartic, and the period $10.49/(A\Omega_\mathrm{c})$ grows as the swing shrinks.
 - A fast shake of the pivot can hold a pendulum upright if $a^2\omega_\mathrm{d}^2 > 2gl$. A Lagrangian that depends on the time has no fixed $\mathsf{K}$, and this needs an average over the shake.
@@ -72,6 +72,6 @@ title: Summary
 | $\bar\omega$ | the mean angular frequency of the two modes | @sec:sml-wilberforce-lab |
 | $\Delta$ | half the difference $\omega_z^2 - \omega_\theta^2$ | @sec:sml-wilberforce-lab |
 | $T_\mathrm{b}$ | the beat period | @sec:sml-wilberforce-lab |
-| $I_0$ | the moment of inertia of the bob without the nuts | @sec:sml-wilberforce-lab |
-| $m_\mathrm{nut}$ | the mass of one nut | @sec:sml-wilberforce-lab |
-| $r$ | the distance of a nut from the axis | @sec:sml-wilberforce-lab |
+| $I_0$ | the moment of inertia of the bob and the rod without the nuts | @sec:sml-wilberforce-lab |
+| $m_\mathrm{nut}$ | the mass of one locked pair of nuts | @sec:sml-wilberforce-lab |
+| $r$ | the distance of a pair of nuts from the axis | @sec:sml-wilberforce-lab |

@@ -13,11 +13,11 @@ They are orthogonal with the weight $\mathsf{M}$, not in the plain sense. The tw
 :::
 
 ::: misconception mis:sml-any-balance (Small oscillations happen about any balance)
-They happen only where every $\omega^2$ is greater than zero, at a minimum of $U$ (@sec:sml-stability). At the bottom of a hoop turning at $1.5\,\Omega_\mathrm{c}$, $\omega^2 = -1.25\,\Omega_\mathrm{c}^2$, and a shift of \qty{1}{mm} grows like a cosh to \qty{24}{mm} in \qty{0.38}{s} (@ex:sml-hoop-runaway). At the fork itself $\omega^2 = 0$ and the potential is quartic. The bead still swings, but its period grows as the swing shrinks, @eq:sml-quartic, so no small oscillation exists.
+They happen where every $\omega^2$ is greater than zero, at a minimum of $U$ (@sec:sml-stability). One value below zero makes the balance unstable. At the bottom of a hoop turning at $1.5\,\Omega_\mathrm{c}$, $\omega^2 = -1.25\,\Omega_\mathrm{c}^2$, and a shift of \qty{1}{mm} grows like a cosh to \qty{24}{mm} in \qty{0.38}{s} (@ex:sml-hoop-runaway). At the fork itself $\omega^2 = 0$ and the potential is quartic. The bead still swings, but its period grows as the swing shrinks, @eq:sml-quartic, so no small oscillation exists.
 :::
 
 ::: misconception mis:sml-bonds (The frequencies of a molecule are those of each bond by itself)
-Each mode moves the whole molecule. A single C=O bond with the reduced mass of carbon and oxygen would vibrate at $\omega_\mathrm{s}\sqrt{1 + m_\mathrm{O}/m_\mathrm{C}} = 1.53\,\omega_\mathrm{s}$, with $\omega_\mathrm{s}$ of @eq:cpl-co2. That is near \qty{2036}{cm^-1}, where CO$_2$ has no band. The two stretches of the molecule share the two bonds, and they sit at 1333 and \qty{2349}{cm^-1}. The bend at \qty{667}{cm^-1} moves all three atoms across the line (@sec:sml-molecule).
+Each mode moves the whole molecule. A single C=O bond with the reduced mass of carbon and oxygen would vibrate at $\omega_\mathrm{s}\sqrt{1 + m_\mathrm{O}/m_\mathrm{C}} = 1.53\,\omega_\mathrm{s}$, with $\omega_\mathrm{s}$ of @eq:cpl-co2. That is near \qty{2036}{cm^-1}, where CO$_2$ has none of its three fundamental bands. The two stretches of the molecule share the two bonds, and they sit at 1333 and \qty{2349}{cm^-1}. The bend at \qty{667}{cm^-1} moves all three atoms across the line (@sec:sml-molecule).
 :::
 
 ::: misconception mis:sml-large (Linear modes stay separate for large swings)

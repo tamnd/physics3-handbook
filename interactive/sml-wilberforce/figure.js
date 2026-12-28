@@ -4,16 +4,18 @@
    the lab, and the time. The bob starts with a bounce of 3 cm and no turn. In the coordinates sqrt(m) z and
    sqrt(I) theta the stiffness matrix has rows (omega_z^2, beta) and (beta, omega_theta^2) (eq:sml-wilberforce-modes),
    and the motion is the sum of its two modes. The turn in radians uses I = k_theta/omega_theta^2 with
-   k_theta = 3.7e-4 N m, as in the text: at the tuning the turn reaches 3.5 rad. The strips draw the bounce z and the
+   k_theta = 6.5e-4 N m, as in the text: at the tuning the turn reaches 2.63 rad. The strips draw the bounce z and the
    turn theta over 40 s, grey for the whole motion and red up to the time of the slider. At the ratio 1 and 0.98 the
    bounce is panel (a) of the still picture, figs/M3/m3-06-exchange.py, which draws its size. */
 phbFigure("sml-wilberforce", (function () {
-  var M = 0.10, K = 5.0, KTH = 3.7e-4, Z0 = 3, TB0 = 20;       // kg, N/m, N m, cm, s
+  var M = 0.10, K = 5.0, KTH = 6.5e-4, Z0 = 3, TB0 = 20;       // kg, N/m, N m, cm, s
   var WZ = Math.sqrt(K / M), D0 = 2 * Math.PI / TB0, BETA = D0 * Math.sqrt(WZ * WZ - D0 * D0 / 4);
   var W = 340, H = 250, X0 = 150, XS = 4.4, TMAX = 40;        // strips: t = 0 at X0, 4.4 px per second
   var STRIPS = [{ y: 62, h: 30, r: 3.3, n: "z", u: "cm", tick: 3 },
-                { y: 152, h: 30, r: 4.2, n: "θ", u: "rad", tick: 3 }];
-  var XB = 56, YB = 118, PXCM = 6, ROD = 42, NUT = 26;          // the bob: its place at rest, px per cm of bounce
+                { y: 152, h: 30, r: 3.0, n: "θ", u: "rad", tick: 2 }];
+  // the bob: its place at rest and px per cm of bounce; the rod of 10 cm is 84 px wide, so the bob of 16 mm is 14 px
+  // wide and the pairs of nuts at 3.44 cm sit 29 px from the axis
+  var XB = 56, YB = 118, PXCM = 6, ROD = 42, NUT = 29;
 
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2) {
@@ -60,7 +62,7 @@ phbFigure("sml-wilberforce", (function () {
       out.push('<circle class="body" cx="' + XB + '" cy="16" r="7"/>');
       out.push(ln("ref", XB - 34, YB, XB + 34, YB));
       out.push(spring(XB, 23, yb - 15));
-      out.push('<rect class="body" x="' + f(XB - 12) + '" y="' + f(yb - 15) + '" width="24" height="30"/>');
+      out.push('<rect class="body" x="' + f(XB - 7) + '" y="' + f(yb - 15) + '" width="14" height="30"/>');
       out.push(ln("line", XB - ROD * c, yb, XB + ROD * c, yb));
       [-1, 1].forEach(function (g) {
         var xn = XB + g * NUT * c;

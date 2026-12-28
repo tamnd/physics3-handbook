@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M3-analytical-mechanics/06-small-oscillations/solutions.md
-source_hash: "061e0ae6"
+source_hash: "855de15e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -42,6 +42,26 @@ reviewed_by: ""
 2. Ma trận $\mathsf{K}$ bằng $\kappa/l^2$ nhân với ma trận cố định $\mathbf{v}\mathbf{v}^\mathsf{T}$. Thay đổi $\kappa$ làm co giãn toàn bộ $\mathsf{K}$, và do đó mọi giá trị của $\omega^2$, nhưng không làm thay đổi các dạng mode. Dạng của dao động uốn được xác định bởi tính trực giao của nó với hai mode không.
 3. Có. Cacbon và ôxi dùng chung electron không đều nhau, nên mỗi nguyên tử mang một điện tích, và dao động co giãn đưa điện tích dọc theo liên kết.
 4. Không. Phép phản xạ gương của phân tử gấp khúc đổi chỗ hai nguyên tử ở hai đầu, nhưng giữ nguyên đường thẳng nối đỉnh góc với trung điểm của hai đầu. Lưỡng cực dọc theo đường đó không đổi qua phép phản xạ, nên nó có thể thay đổi trong dao động co giãn.
+:::
+
+::: answer chk:sml-zero-modes
+1. Một. Cả hai hạt cùng đi quanh vòng và lò xo giữ nguyên chiều dài. Mode không đó giữ không đổi mômen động lượng của các hạt đối với trục của vòng.
+2. Mode không là $(1, 1)$: cả hai nguyên tử chuyển động cùng nhau. Tần số còn lại là $\omega = \sqrt{k/\mu}$, với $\mu = m_1m_2/(m_1 + m_2)$.
+3. Vị trí $x$ của xe không xuất hiện trong $U$, nên mọi đạo hàm bậc hai của $U$ theo $x$ đều bằng không.
+4. Dọc theo dạng của một mode không, $U$ phẳng ở mọi bậc, nên phép gần đúng không bỏ đi gì dọc theo nó. Các độ lệch trong những mode khác vẫn nhỏ.
+:::
+
+::: answer chk:sml-stability
+1. Không. Tọa độ thứ hai có $\omega^2 = \qty{-3}{s^-2}$. Dạng $(0, 1)$ tăng với $\gamma = \sqrt3\,\mathrm{s^{-1}} = \qty{1.73}{s^-1}$.
+2. $\gamma = \sqrt3\,\Omega_\mathrm{c} = 1{,}73\,\Omega_\mathrm{c}$. Tại các vị trí cân bằng nghiêng $\omega^2 = \gamma^2(1 + \tfrac14) = 3{,}75\,\Omega_\mathrm{c}^2$, nên $\omega = 1{,}94\,\Omega_\mathrm{c}$.
+3. Khi không có ma sát, hạt cườm giữ nguyên hàm năng lượng của nó. Nó tới $63{,}6^\circ$ khi vẫn đang có tốc độ, nên nó đi tiếp qua chỗ trũng rồi quay lại. Chỉ có ma sát mới lấy đi được năng lượng đó.
+4. Khi đó hàm Lagrange bậc hai không cho lực nào dọc theo dạng đó. Các số hạng bậc ba hoặc bậc bốn quyết định. Tại chỗ rẽ nhánh của vòng, số hạng chứa $\theta^4$ lớn hơn không và kéo hạt cườm trở lại. Một thế năng $-\theta^4$ sẽ đẩy nó ra xa.
+:::
+
+::: answer chk:sml-lab
+1. Ở xa điểm chỉnh khớp, $\Delta \gg \beta$, và dao động nảy hầu như không truyền năng lượng sang chuyển động quay. Khi đó quả nặng nảy với tần số gần bằng $\omega_z$. Gần điểm chỉnh khớp, quả nặng chuyển động theo hai mode cùng lúc, và một lần bấm giờ không cho $\omega_z$ cũng không cho $\omega_\theta$.
+2. $\beta \approx 2\pi\omega_z/T_\mathrm{b} = 2\pi(\qty{7.07}{rad/s})/(\qty{30}{s}) = \qty{1.48}{s^-2}$.
+3. Nó lệch khỏi điểm chỉnh khớp. Độ nảy nhỏ nhất bằng $\Delta/\sqrt{\Delta^2 + \beta^2}$ lần độ nảy ban đầu, nên một nửa nghĩa là $\Delta = \beta/\sqrt3$. Khi đó chuyển động quay nhận nhiều nhất ba phần tư năng lượng, và phách nhanh. Hãy đưa các đai ốc trở về điểm chỉnh khớp.
 :::
 
 ## Bài tập
@@ -124,4 +144,60 @@ HCl, N$_2$O và H$_2$O có dao động như vậy. N$_2$ và Ar thì không.
 
 ::: solution exr:sml-gases
 N$_2$ có hai nguyên tử giống nhau, nên không nguyên tử nào mang điện tích, và dao động co giãn của nó không đưa điện tích đi đâu. Ar không có dao động. HCl có hai nguyên tử khác nhau, mang điện tích, nên dao động co giãn của nó đưa điện tích dọc theo liên kết. N$_2$O có dạng thẳng, nhưng hai đầu của nó khác nhau, nên không có phép phản xạ gương nào đổi chỗ chúng, và các dao động co giãn và dao động uốn của nó có thể đưa điện tích đi. H$_2$O có dạng gấp khúc, và cả ba dao động của nó đều đưa điện tích đi, như với ozon trong @chk:sml-molecule.
+:::
+
+::: answer exr:sml-ring
+(a) $\mathsf{M} = m\mathsf{I}$, và $\mathsf{K}$ bằng $k$ nhân với ma trận có các hàng $(2, -1, -1)$, $(-1, 2, -1)$ và $(-1, -1, 2)$. (b) $(1, 1, 1)$, mode này giữ không đổi mômen động lượng đối với trục. (c) $\omega = \sqrt{3k/m}$, hai lần. (d) Chẳng hạn $(1, -1, 0)$ và $(1, 1, -2)$.
+:::
+
+::: solution exr:sml-ring
+(a) Mỗi hạt chuyển động dọc theo vòng, nên $K = \tfrac12 m(\dot s_1^2 + \dot s_2^2 + \dot s_3^2)$. Mỗi lò xo giãn một đoạn bằng hiệu các quãng đường của hai hạt ở hai đầu nó, nên $U = \tfrac12 k[(s_2 - s_1)^2 + (s_3 - s_2)^2 + (s_1 - s_3)^2]$. Các đạo hàm bậc hai của nó cho $\mathsf{K}$. (b) Tổng mỗi hàng của $\mathsf{K}$ bằng không, nên $\mathsf{K}(1, 1, 1) = \mathbf{0}$. Cả ba hạt cùng đi quanh vòng và không lò xo nào thay đổi. Xung lượng của mode này là một bội của $m(\dot s_1 + \dot s_2 + \dot s_3)$, tức mômen động lượng đối với trục chia cho bán kính. (c) Viết $\mathsf{K} = k(3\mathsf{I} - \mathsf{J})$, trong đó mọi phần tử của $\mathsf{J}$ đều bằng 1. Một dạng có $b_1 + b_2 + b_3 = 0$ cho $\mathsf{J}\mathbf{b} = \mathbf{0}$, nên $\mathsf{K}\mathbf{b} = 3k\,\mathbf{b}$ và $\omega^2 = 3k/m$. Mọi dạng trong mặt phẳng đó đều là một mode, nên tần số này xuất hiện hai lần. Vòng trông như cũ sau một phép quay $120^\circ$, và một mode bị quay đi vẫn là một mode với cùng tần số. (d) Tổng các thành phần của cả hai dạng đều bằng không, và $m(1 - 1 + 0) = 0$.
+:::
+
+::: answer exr:sml-cart-kick
+(a) Tỉ phần là $M/(M + m)$. (b) Chuyển động trôi có tốc độ \qty{0.057}{m/s} và biên độ là \qty{0.0763}{rad}. Mode không chứa 28,6 phần trăm, và dao động chứa \qty{2.86}{mJ}, như sau cú búng. (c) $\omega \to \sqrt{g/l}$ khi $M \gg m$, và $\omega \to \sqrt{gm/(lM)}$ khi $M \ll m$.
+:::
+
+::: solution exr:sml-cart-kick
+(a) Một cú búng với tốc độ $v_0$ cho động lượng $Mv_0$ và tốc độ trôi $V = Mv_0/(M + m)$. Mode không chứa $\tfrac12(M + m)V^2 = \tfrac12 Mv_0^2\cdot M/(M + m)$, tức tỉ phần $M/(M + m)$ của năng lượng $\tfrac12 Mv_0^2$. (b) Bây giờ $\dot x = 0$ và $\dot x + l\dot\theta = \qty{0.20}{m/s}$, nên $\dot\theta = \qty{0.40}{rad/s}$. Động lượng là $m \times \qty{0.20}{m/s} = \qty{0.040}{kg.m/s}$, và $V = \qty{0.040}{kg.m/s}/\qty{0.70}{kg} = \qty{0.057}{m/s}$. Biên độ là $(\qty{0.40}{rad/s})/(\qty{5.24}{rad/s}) = \qty{0.0763}{rad}$, như trước. Trong năng lượng \qty{4.0}{mJ}, mode không chứa \qty{1.14}{mJ}, tức tỉ phần $m/(M + m) = 0{,}286$. Dao động chứa \qty{2.86}{mJ} trong cả hai trường hợp. Nó bằng $\tfrac12\mu v^2$ với $\mu = Mm/(M + m) = \qty{0.143}{kg}$, vì dao động chỉ cảm nhận tốc độ của quả lắc so với xe, bằng \qty{0.20}{m/s} trong cả hai cách khởi động. (c) Khi $M \gg m$, @eq:sml-cart cho $\omega^2 \to g/l$: xe hầu như không chuyển động, và quả lắc dao động như trên một điểm treo cố định. Khi $M \ll m$, $\omega^2 \to (g/l)(m/M)$, một giá trị lớn. Quả lắc nặng hầu như không dịch sang ngang, và chiếc xe nhẹ lao tới lao lui bên dưới nó.
+:::
+
+::: answer exr:sml-growth
+(a) $\gamma = \qty{7.14}{rad/s}$, và thời gian là \qty{0.140}{s}. (b) Tại \qty{0.61}{s}. (c) Tới khoảng $5{,}7^\circ$ tính từ đáy.
+:::
+
+::: solution exr:sml-growth
+(a) $\Omega_\mathrm{c}^2 = g/R = \qty{49.05}{s^-2}$, nên $\gamma^2 = \Omega^2 - \Omega_\mathrm{c}^2 = \qty{50.95}{s^-2}$ và $\gamma = \qty{7.14}{rad/s}$. Tăng lên e lần mất $1/\gamma = \qty{0.140}{s}$. (b) $\theta_0 = \qty{0.50}{mm}/\qty{200}{mm} = \qty{0.0025}{rad}$, nên $\cosh\gamma t = 40$, $\gamma t = 4{,}38$ và $t = \qty{0.61}{s}$. (c) Trong hệ quy chiếu quay, một hạt cườm nằm yên chịu lực $m(R\Omega^2\cos\theta - g)\sin\theta$ dọc theo dây. Đây là độ dốc của $U_\mathrm{eff}$ trong @sec:lag-turning-hoop chia cho $R$. Gần đáy, dây ép lên hạt một lực khoảng $mg$. Với góc nhỏ, lực đẩy là $mR\gamma^2\theta$, và ma sát giữ được hạt chừng nào $R\gamma^2\theta < \mu g$, tức tới $\theta = \mu g/(R\gamma^2) = \qty{0.096}{rad}$, hay $5{,}5^\circ$. Các lực chính xác cho $5{,}7^\circ$. Hạt cũng có thể nằm yên trong khoảng từ $53^\circ$ đến $68^\circ$, quanh chỗ trũng ở $60{,}6^\circ$.
+:::
+
+::: answer exr:sml-balances
+(b) Cả hai chúc xuống: 0,586 và 3,414. Hai vị trí hỗn hợp: mỗi vị trí $-1{,}414$ và $1{,}414$. Cả hai dựng lên: $-0{,}586$ và $-3{,}414$. (c) Không, một, một và hai. Chỉ vị trí cân bằng có cả hai thanh chúc xuống là bền.
+:::
+
+::: solution exr:sml-balances
+(a) Với các chất điểm, $K = \tfrac12 ml^2[2\dot\theta_1^2 + \dot\theta_2^2 + 2\cos(\theta_1 - \theta_2)\,\dot\theta_1\dot\theta_2]$ và $U = -mgl(2\cos\theta_1 + \cos\theta_2)$. Tại một vị trí cân bằng, các hệ số của các vận tốc góc cho $\mathsf{M}$. Các đạo hàm bậc hai của $U$ là $2mgl\cos\theta_1$ và $mgl\cos\theta_2$, không có số hạng chéo. (b) Tại mọi vị trí cân bằng $c^2 = 1$. Với $\lambda = \omega^2 l/g$, @eq:sml-det trở thành $(2\cos\theta_1 - 2\lambda)(\cos\theta_2 - \lambda) - \lambda^2 = 0$, hay $\lambda^2 - 2(\cos\theta_1 + \cos\theta_2)\lambda + 2\cos\theta_1\cos\theta_2 = 0$. Cả hai chúc xuống cho $\lambda^2 - 4\lambda + 2 = 0$, nên $\lambda = 2 \mp \sqrt2$. Cả hai dựng lên cho $\lambda^2 + 4\lambda + 2 = 0$, nên $\lambda = -2 \pm \sqrt2$. Một vị trí hỗn hợp cho $\lambda^2 - 2 = 0$, nên $\lambda = \pm\sqrt2$. (c) Mỗi giá trị nhỏ hơn không là một hướng rơi.
+:::
+
+::: answer exr:sml-wire
+(b) $\omega = \sqrt{g/a - \Omega^2}$ khi tốc độ quay dưới $\Omega_0$, và $\gamma = \sqrt{\Omega^2 - g/a}$ khi trên giá trị đó. (c) Không có vị trí cân bằng nào khác. Tại $\Omega_0$, hạt cườm có thể nằm yên ở bất cứ đâu trên dây. (d) Không: chu kì của một dao động lớn dài hơn.
+:::
+
+::: hint exr:sml-wire
+Trên dây $\dot z = \rho\dot\rho/a$. Viết động năng từ tốc độ dọc theo dây và tốc độ $\Omega\rho$ quanh trục. Chuyển số hạng không chứa $\dot\rho$ vào $U_\mathrm{eff}$, như trong @sec:lag-turning-hoop. Với (d), hãy nhìn vào hệ số đứng trước $\dot\rho^2$ trong động năng.
+:::
+
+::: answer exr:sml-shaken
+(a) Có: $a^2\omega_\mathrm{d}^2 = \qty{9.87}{m^2/s^2}$, so với $2gl = \qty{1.96}{m^2/s^2}$. (b) Khoảng \qty{0.50}{m}. (c) $\omega_\mathrm{d} = \qty{314}{rad/s}$ so với $\sqrt{g/l} = \qty{9.9}{rad/s}$, nên các lần rung là nhanh.
+:::
+
+::: solution exr:sml-shaken
+(a) Một nửa hành trình là $a = \qty{0.010}{m}$, và 3000 lần một phút là \qty{50}{Hz}, nên $\omega_\mathrm{d} = 2\pi \times \qty{50}{Hz} = \qty{314}{rad/s}$. Khi đó $a\omega_\mathrm{d} = \qty{3.14}{m/s}$, và $a^2\omega_\mathrm{d}^2 = \qty{9.87}{m^2/s^2}$. Giá trị này gấp năm lần $2gl = \qty{1.96}{m^2/s^2}$, nên thanh đứng được. (b) $l < a^2\omega_\mathrm{d}^2/(2g) = \qty{0.50}{m}$. (c) $\sqrt{g/l} = \qty{9.9}{rad/s}$ với thanh \qty{0.10}{m}, bằng một phần ba mươi hai của $\omega_\mathrm{d}$. Thanh quay rất ít trong một lần rung, nên phép lấy trung bình theo các lần rung là hợp lí.
+:::
+
+::: answer exr:sml-tolerance
+(a) $\beta = \qty{1.51}{s^-2}$. (b) 1,4 phần trăm về mỗi phía. (c) \qty{23.6}{s}.
+:::
+
+::: solution exr:sml-tolerance
+(a) Tại điểm chỉnh khớp $\omega_+ - \omega_- = 2\pi/T_\mathrm{b} = \qty{0.251}{rad/s}$, nên $\beta \approx (\qty{0.251}{rad/s})(\qty{6.0}{rad/s}) = \qty{1.51}{s^-2}$. (b) Một tỉ phần ít nhất 0,9 trong @eq:sml-share đòi hỏi $\Delta^2 \le \beta^2/9$, nên $\Delta \le \qty{0.503}{s^-2}$. Khi đó $|\omega_z^2 - \omega_\theta^2| = 2\Delta \le \qty{1.005}{s^-2}$, trên $\omega_z^2 = \qty{36}{s^-2}$. Vậy $\omega_\theta$ nằm giữa 5,916 và \qty{6.083}{rad/s}, cách $\omega_z$ không quá 1,4 phần trăm. (c) Lấy $\omega_\theta$ ở phía thấp. Khi đó $\bar\omega^2 = \qty{35.50}{s^-2}$ và $\sqrt{\Delta^2 + \beta^2} = \qty{1.590}{s^-2}$, nên $\omega_+ = \qty{6.090}{rad/s}$ và $\omega_- = \qty{5.823}{rad/s}$. Chu kì phách là $2\pi/(\qty{0.267}{rad/s}) = \qty{23.6}{s}$.
 :::

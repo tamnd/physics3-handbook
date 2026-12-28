@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.52pt" height="146.4pt" viewBox="0 0 370.52 146.4">
 <!-- figure m3-06-runaway from figs/M3/m3-06-runaway.py, function runaway; fig:sml-runaway -->
-<metadata id="m3-figure">{"name": "m3-06-runaway", "source": "figs/M3/m3-06-runaway.py", "function": "runaway", "labels": ["fig:sml-runaway"], "sha256": "ff788b9c8f5f92767d10679f2f28f03da214c7b4108e27e0a17e536ddefb4dfe", "alt": "Two graphs. (a) Angle in radians against time from 0 to 0.55 seconds. A dashed cosh curve and a solid curve of the full motion both stay near zero, then rise steeply together after 0.3 seconds; above about 0.3 radians the solid curve falls behind the dashed one. (b) Angle in degrees against time from 0 to 3 seconds. The solid curve rises from near zero to about 96 degrees, falls back to near zero at 1.4 seconds, and repeats, crossing a dashed flat line at 63.6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-runaway", "source": "figs/M3/m3-06-runaway.py", "function": "runaway", "labels": ["fig:sml-runaway"], "sha256": "9f342b28bad38a11ba5da7aa70b84e4607f823d8b65243b63e3cd085e73a7e6b", "alt": "Two graphs. (a) Angle in radians against time from 0 to 0.55 seconds. A dashed cosh curve and a solid curve of the full motion both stay near zero, then rise steeply together after 0.3 seconds; above about 0.25 radians the solid curve falls behind the dashed one. (b) Angle in degrees against time from 0 to 3 seconds. The solid curve rises from near zero to about 96 degrees, falls back to near zero at 1.4 seconds, and repeats, crossing a dashed flat line at 63.6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
