@@ -4708,6 +4708,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the length of a circuit or a cable'
       # Q1 chapter 9, Levels seen in collisions
       - scope: Q1/09-franck-hertz
         meaning: 'the mean free path'
@@ -8187,6 +8190,10 @@ symbols:
     macro: 'Z_0'
     meaning: 'the crossing of the fitted line with the axis of $Z$'
     volume: Q1
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the characteristic impedance of a cable'
   - latex: '\sigma_{Z_0}'
     macro: '\sigma_{Z_0}'
     meaning: 'the standard error of $Z_0$'
@@ -8886,6 +8893,10 @@ symbols:
     macro: 'C'''
     meaning: the capacitance per unit length
     volume: F4
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the capacitance of a cable for each metre'
   # E3 Optics, chapter 1
   - latex: '\alpha_\odot'
     macro: '\alpha_\odot'
@@ -10777,6 +10788,10 @@ symbols:
     macro: 't_\mathrm{r}'
     meaning: 'the time at which light reaches the rear door'
     volume: R1
+    local:
+      # E2 chapter 2, Signals in time and frequency
+      - scope: E2/02-signals-in-time-and-frequency
+        meaning: 'the rise time of a step response, from 10 to 90 percent'
   # R1 Special Relativity, chapter 3
   - latex: '\Delta t_0'
     macro: '\Delta t_0'
@@ -11192,4 +11207,16 @@ symbols:
     macro: 'G_\mathrm{dB}'
     meaning: 'a gain in decibels, $20\log_{10}\lvert H\rvert$'
     concept: decibel-gain
+    volume: E2
+  - latex: 'L'''
+    macro: 'L'''
+    meaning: 'the inductance of a cable for each metre'
+    volume: E2
+  - latex: 'f_\mathrm{L}'
+    macro: 'f_\mathrm{L}'
+    meaning: 'the corner of a high-pass at the low end of a band'
+    volume: E2
+  - latex: 'C_\mathrm{in}'
+    macro: 'C_\mathrm{in}'
+    meaning: 'the coupling capacitor of an input'
     volume: E2
