@@ -26,7 +26,7 @@ Chương này có hai bài thực hành. Ở bài thứ nhất, bạn lấy các
 
 *Các bước làm.*
 
-1. Lấy mỗi mức trừ khỏi mức kế tiếp. Bạn được mười bậc, từ $n = 0$ đến $n = 9$.
+1. Lấy mỗi mức trừ đi mức đứng ngay trước nó. Bạn được mười bậc, từ $n = 0$ đến $n = 9$.
 2. Vẽ độ lớn của mỗi bậc theo $n + 1$. Cho trục đứng chạy từ 1900 đến $\qty{2200}{cm^{-1}}$, nếu không bạn sẽ chẳng thấy gì nhiều. Ở bên trái, chừa chỗ cho $n + 1 = 0$.
 3. Đặt thước dọc theo mười điểm và kẻ đường thẳng khớp nhất. Trong bảng tính thì hãy cho nó khớp đường thẳng.
 4. Đọc giá trị của đường thẳng tại $n + 1 = 0$. Theo @eq:qho-shrink, đó là $\hbar\omega$ viết theo số sóng. Ở chỗ này không có bậc nào. Đó là bậc mà phân tử sẽ có nếu nó ở mãi dưới đáy giếng.
